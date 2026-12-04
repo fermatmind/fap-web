@@ -1,0 +1,577 @@
+{
+  "pairId": "loss-prevention-managers-vs-security-managers",
+  "locale": "en",
+  "title": "Loss Prevention Managers vs. Security Managers: Inventory or Site Protection?",
+  "shortTitle": "Loss Prevention Managers vs. Security Managers",
+  "description": "Compare loss prevention and physical security managers in the United States by responsibilities, pay evidence, credentials and working conditions.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A store counts fewer units than its records show. One manager follows the stock trail; another checks whether the site incident record contains relevant information. Loss prevention centers on inventory and process exceptions, while physical security management coordinates the people, policy and protection of a site. Both may investigate and train, so ask which deliverable you would own and who approves action.",
+    "roleA": {
+      "badgeTitle": "Loss Prevention Managers",
+      "riasecLabel": "Holland CEI",
+      "aliases": "Loss prevention manager",
+      "keywords": "Inventory reconciliation, exception review, training, controls"
+    },
+    "roleB": {
+      "badgeTitle": "Security Managers",
+      "riasecLabel": "Holland CEI",
+      "aliases": "Physical security manager",
+      "keywords": "Security personnel, incident handoffs, emergency planning, policy"
+    },
+    "interviewBoundaryTitle": "Clarify the handoff",
+    "interviewBoundaryQuestions": [
+      "Which inventory discrepancy would I reconcile and who validates the correction?",
+      "Who owns incident summaries, shift coverage and approval of changes to site procedures?"
+    ],
+    "riasecBoundaryNote": "The badges rank the three largest FermatMind interest dimensions. The independent short codes are CE for loss prevention and EC for security. Interests help exploration; they do not establish skill, qualification or authority."
+  },
+  "topology": {
+    "title": "How one exception moves between teams",
+    "summary": "A shared case may involve stock records and a site incident record. The assigned owner and actual organizational procedures govern what each team may access and approve.",
+    "ariaLabel": "Inventory and site records move through a documented handoff.",
+    "leftZoneTitle": "Loss prevention",
+    "leftSteps": [
+      {
+        "title": "Record variance",
+        "detail": "Compare the count and ledger."
+      },
+      {
+        "title": "Check movement",
+        "detail": "Request transfer and receipt evidence."
+      },
+      {
+        "title": "Submit reconciliation",
+        "detail": "Separate explained and open quantities."
+      }
+    ],
+    "centerZoneTitle": "Same stock record",
+    "upperBridge": {
+      "title": "To security",
+      "line1": "Scope and time window",
+      "line2": "Authorized request"
+    },
+    "lowerBridge": {
+      "title": "To inventory",
+      "line1": "Scoped incident summary",
+      "line2": "Unanswered questions"
+    },
+    "rightZoneTitle": "Physical security",
+    "rightSteps": [
+      {
+        "title": "Receive request",
+        "detail": "Check authorization and scope."
+      },
+      {
+        "title": "Review report",
+        "detail": "Separate recorded facts from gaps."
+      },
+      {
+        "title": "Hand off",
+        "detail": "Route summary to the assigned lead."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the deliverables",
+    "summary": "The same employer can combine duties. Compare ownership, working conditions and how a reviewer checks the work.",
+    "roleAColumn": "Loss Prevention Managers",
+    "roleBColumn": "Security Managers",
+    "expandButtonLabel": "Show 3 more dimensions",
+    "collapseButtonLabel": "Hide extra dimensions",
+    "rows": [
+      {
+        "id": "0",
+        "dimension": "Retail inventory",
+        "roleA": "A store finds a mismatch between its count and records. Loss prevention compares counts, receiving, returns and transfer documentation, then records the unresolved amount and the next review. An exception is not proof of theft or a basis to name a person responsible.",
+        "roleB": "Physical security reviews the incident reports it is authorized to see and makes a bounded handoff. It coordinates protection work and staff response according to employer procedures; it does not decide inventory value merely because an exception exists.",
+        "defaultVisible": true
+      },
+      {
+        "id": "1",
+        "dimension": "Distribution and shipments",
+        "roleA": "A distribution operation needs an accurate record of stock moving between locations. A loss prevention manager can review how receiving and dispatch records line up and arrange follow-up on an unexplained variance. The practical artifact is a traceable exception list, not simply a total on a dashboard.",
+        "roleB": "A security manager can coordinate protection of a distribution facility and direct the handoff of relevant incident records. The employer determines whether site operations, contractors or another security team own each part. A shipment review is not itself authorization to investigate a person.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Institutional facilities",
+        "roleA": "Some organizations combine loss prevention with financial controls, audit or operational risk. In an institutional setting ask whether the job includes inventory analysis, process training and follow-up ownership or only report production.",
+        "roleB": "In a campus, business or institutional facility, a physical security manager may coordinate personnel, policies and emergency response with other leaders. The site owner determines the plan and the authorized response. This occupational profile is about physical security, not a cybersecurity manager.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Deliverables and sign-off",
+        "roleA": "The useful deliverable is a reconciliation with its source, count date, evidence gaps and a named follow-up owner. A loss prevention manager may recommend a control or training change; a designated organizational decision maker determines approval.",
+        "roleB": "The useful deliverable is a scoped incident summary, staffing handoff or security plan review. It separates observed facts from open questions and gives the relevant authorized leader a decision to make. An incident report is not the same as a legal finding.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Environment and trade-offs",
+        "roleA": "Count deadlines, store visits and conflicting records can interrupt a planned day. Work may require walking a site, explaining variance to operations staff and resolving disagreement without assuming intent. Ask about travel, evening counts and who owns the record corrections.",
+        "roleB": "Security leadership can involve shift coverage, on-call interruptions, incident escalation and difficult conversations. Walking facilities, supervising dispersed staff and coordinating an emergency plan may be part of the role. Ask for the actual schedule, paid callout rules and who supports the next shift.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Tools and materials",
+        "roleA": "Inventory count sheets, point-of-sale exception reports, receiving records and transfer logs help connect a variance to its source. A spreadsheet can calculate quantities and cost, but its result is only as reliable as the records, cutoff and count behind it.",
+        "roleB": "Incident reports, staffing rosters, emergency plans and controlled access records support a security handoff. A report system can organize a timeline; a manager still checks its scope, access permissions and whether it answers the operational question.",
+        "defaultVisible": false
+      },
+      {
+        "id": "6",
+        "dimension": "Entry and development",
+        "roleA": "A candidate can build evidence through supervised inventory review, retail operations or audit support. O*NET classifies the occupation in a considerable-preparation job zone, not as a promise of a particular degree. Check whether the first assignment includes investigating an exception and receiving feedback.",
+        "roleB": "A candidate can build evidence through supervised security operations, incident documentation and coordination. O*NET describes considerable preparation; an employer determines its education and experience requirements. Verify the path to team leadership and whether a regulated service requires separate authorization.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Authority and credentials",
+        "roleA": "Inventory analysis and employer training do not automatically confer a license or authority to conduct a regulated security business. Separate the employee job description, company authorization, investigative scope and the person who makes personnel decisions.",
+        "roleB": "Physical security is not synonymous with a private patrol business. California and Texas distinguish particular regulated entities and personnel. An employer-specific certification preference is a hiring signal, while a regulator decides whether an actual activity requires an authorization.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A stock variance needs a bounded handoff",
+    "summary": "This paper scenario assigns roles for illustration; real organizations set their own approval and privacy rules.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "A ledger shows 30 units, a count shows 24, and a four-unit transfer awaits receipt confirmation. The shift report contains no related incident entry in the stated period.",
+    "triggerCaveat": "All records and roles are synthetic. The absence of a report does not establish what happened.",
+    "rows": [
+      {
+        "stage": "Inventory review",
+        "roleLabel": "Loss prevention",
+        "tone": "roleA",
+        "verifiedFacts": "The ledger and count differ by six units.",
+        "openGaps": "Whether the four-unit transfer was received and whether it relates to the count.",
+        "actionAndApproval": "The manager requests receipt evidence and submits the reconciliation to the assigned site lead."
+      },
+      {
+        "stage": "Incident handoff",
+        "roleLabel": "Physical security",
+        "tone": "roleB",
+        "verifiedFacts": "The shift report has no related entry in the specified period.",
+        "openGaps": "Whether other authorized records contain relevant information.",
+        "actionAndApproval": "The security manager sends the scope and report result to the site lead, without declaring the cause."
+      },
+      {
+        "stage": "Decision and closure",
+        "roleLabel": "Site lead",
+        "tone": "roleA",
+        "verifiedFacts": "The count, transfer status and report scope have been recorded.",
+        "openGaps": "Any unresolved quantity and evidence requested by the lead.",
+        "actionAndApproval": "In this example the site lead decides whether the evidence is adequate and authorizes any operational change."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes closure reviewable?",
+    "recoveryAcceptanceCriteria": "Record the verified count and receipt evidence, the unresolved quantity, the decision maker and any follow-up owner. If evidence remains missing, leave the issue open rather than inventing a cause.",
+    "defenseLayerNote": "Inventory reconciliation, incident documentation and authorization are separate steps; a report alone does not authorize a change to physical security."
+  },
+  "payAndCerts": {
+    "title": "Pay and authorization",
+    "summary": "Separate wage data, offer terms and the authority required for actual work.",
+    "salaryHeading": "What the 2025 data can and cannot tell you",
+    "salaryBody": "The two national distributions overlap, but neither is a distribution for the exact job title. For 2025, O*NET maps loss prevention managers to the broad Managers, All Other group: its U.S. annual 10th, 25th, median, 75th and 90th percentiles are $74,300, $102,880, $141,900, $186,300 and $238,270. Security managers map to Facilities Managers, with $64,480, $82,020, $106,660, $138,870 and $176,120. The former group's 25th percentile and the latter group's median are close, illustrating overlap in the broad groups, not a comparison of actual loss prevention and security roles. OEWS covers wage and salary employees; straight-time gross pay excludes overtime premium and benefits.\n\nThe same 2025 California percentiles are $98,280, $132,000, $174,560, $221,560 and $303,680 for Managers, All Other, and $70,690, $85,870, $118,620, $157,810 and $203,400 for Facilities Managers. Texas Facilities Managers show $56,960, $74,360, $99,430, $133,730 and $173,460. The Texas Managers, All Other page could not be verified. These are same-year, annual-dollar state or national aggregates but combine different occupations; do not subtract them to estimate an occupational wage gap. A specific employee offer may include base salary, written bonus terms, on-call pay and benefit contributions. An employer's level can depend on assigned teams, scope, experience and authorized responsibility; verify the actual evaluation criteria and whether a bonus is guaranteed.\n\nFor a reproducible illustration only, assume candidate A works five years in paid inventory roles at $45,000, $47,000, $49,000, $52,000 and $55,000 with $2,000 total training costs, and candidate B works five years in paid security roles at $42,000, $45,000, $48,000, $51,000 and $54,000 with $4,000 training costs. A's gross cash less training is $248,000 − $2,000 = $246,000; B's is $240,000 − $4,000 = $236,000. Assume full-year employment, no bonus, borrowing, interest or educational grant, and exclude taxes, living costs and benefits for both. This is a made-up comparison, not a forecast or implied manager salary. If a degree route requires $20,000 net tuition and two unpaid years, replace rather than add those years' pay, account separately for borrowing and interest, and recalculate. Neither route guarantees promotion to manager. Compare offers using the same city, paid hours and weeks, guaranteed salary, bonus rules, on-call expectations, health contributions and training costs.",
+    "certs": [
+      {
+        "name": "California private patrol operator",
+        "officialScope": "A regulated private patrol operator business needs its own California license; BSIS also describes a qualified manager certificate for the designated person in active charge.",
+        "workplaceBoundary": "This does not require every employee called a security or loss prevention manager to hold a PPO credential.",
+        "verificationTips": "Check the business and individual category with BSIS for the actual duties.",
+        "officialLinks": [
+          {
+            "label": "California PPO application",
+            "href": "https://www.bsis.ca.gov/forms_pubs/ppo_app.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Texas internal security department",
+        "officialScope": "Texas DPS describes notice and registry requirements for internal departments employing specified security officers.",
+        "workplaceBoundary": "Registry does not authorize the business to sell third-party regulated security services.",
+        "verificationTips": "Check the officer category and whether the business offers regulated services to others.",
+        "officialLinks": [
+          {
+            "label": "Texas internal security notice",
+            "href": "https://www.dps.texas.gov/section/private-security/private-business-internal-security-registration-requirement"
+          }
+        ]
+      },
+      {
+        "name": "Employer professional credentials",
+        "officialScope": "A professional certification can document a course or assessment; its award is distinct from state authority.",
+        "workplaceBoundary": "An employer can prefer a credential without making it a universal legal requirement.",
+        "verificationTips": "Ask which certificate, experience and continuing costs the opening actually requires."
+      }
+    ],
+    "interviewChecklistTitle": "Compare the written terms",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Compensation",
+        "question": "Which base, bonus, paid callouts and benefits are guaranteed?"
+      },
+      {
+        "label": "Level",
+        "question": "Which team, sites and decision boundaries determine the grade?"
+      },
+      {
+        "label": "Substantive work",
+        "question": "Will a new hire own a supervised reconciliation or incident handoff?"
+      },
+      {
+        "label": "Conditions",
+        "question": "How are travel, on-call coverage and training expenses recorded and paid?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day work sample",
+    "summary": "Use synthetic information and public documents only. Each week ends in an artifact a reviewer can check; neither portfolio authorizes work at a real facility.",
+    "tracks": [
+      {
+        "id": "loss",
+        "title": "Inventory exception portfolio",
+        "badge": "Loss prevention",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Map stock number, quantity, unit cost and extension to the Arizona count sheet. Deliver a glossary whose four fields a reviewer can locate on the public form."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a three-item synthetic ledger and count comparison with quantity and cost differences. Show arithmetic, distinguish count date and unconfirmed transfers, and have another person recompute the totals."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a one-page exception memo that separates observations, possible explanations and missing receipt evidence. Name a fictional follow-up owner and a decision maker without attributing blame."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Package the glossary, calculations and memo with source references and a revision log. A reviewer should trace each conclusion to a supplied figure or an explicit unknown."
+          }
+        ]
+      },
+      {
+        "id": "security",
+        "title": "Physical security handoff portfolio",
+        "badge": "Physical security",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Map the O*NET physical security manager tasks to incident records, people coordination and policy. Deliver a one-page responsibility map that separates organizational decisions from individual preparation."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a synthetic incident handoff template with time window, observed facts, source, outstanding questions and fictional recipient. Leave out real site layouts, names and system settings."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a tabletop checklist distinguishing emergency escape and critical-area access questions, citing the scope of CISA’s faith-community guidance. Identify a reviewer without proposing changes to a real site."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble a decision log, escalation map and source list. A reviewer should distinguish a report, recommendation, designated approval and the evidence required for closure."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Skills and conditions are separate decisions",
+    "summary": "Choose a skill to practice and independently decide whether the work conditions fit.",
+    "skillsHeading": "Skills to build",
+    "skillsOptions": [
+      {
+        "id": "s1",
+        "track": "roleA",
+        "label": "Reconcile inventory",
+        "summary": "Trace a count difference to source records and identify missing evidence.",
+        "interviewQuestions": [
+          "Which record would I reconcile with supervision?"
+        ]
+      },
+      {
+        "id": "s2",
+        "track": "roleA",
+        "label": "Explain an exception",
+        "summary": "Separate verified facts from possible explanations.",
+        "interviewQuestions": [
+          "Who reviews an exception and closes the record?"
+        ]
+      },
+      {
+        "id": "s3",
+        "track": "roleB",
+        "label": "Write an incident handoff",
+        "summary": "Set out the period, source and open questions for an authorized recipient.",
+        "interviewQuestions": [
+          "What does a useful shift handoff contain?"
+        ]
+      },
+      {
+        "id": "s4",
+        "track": "roleB",
+        "label": "Coordinate people",
+        "summary": "Practice assigning a follow-up without inventing authority.",
+        "interviewQuestions": [
+          "Who owns staffing decisions and emergency-plan approval?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to evaluate",
+    "conditionsOptions": [
+      {
+        "id": "c1",
+        "track": "roleA",
+        "label": "Counts and travel",
+        "summary": "Check store travel and timing around count deadlines.",
+        "interviewQuestions": [
+          "What did the last count schedule and travel week look like?"
+        ]
+      },
+      {
+        "id": "c2",
+        "track": "roleA",
+        "label": "Difficult conversations",
+        "summary": "Check how disputes over discrepancies are escalated and reviewed.",
+        "interviewQuestions": [
+          "Who supports staff when records conflict?"
+        ]
+      },
+      {
+        "id": "c3",
+        "track": "roleB",
+        "label": "Shifts and on-call",
+        "summary": "Ask how coverage, callouts and paid handoffs are arranged.",
+        "interviewQuestions": [
+          "What was the most recent published rotation?"
+        ]
+      },
+      {
+        "id": "c4",
+        "track": "roleB",
+        "label": "Physical site work",
+        "summary": "Compare walking requirements and the time spent coordinating on site.",
+        "interviewQuestions": [
+          "Which duties take place at a facility versus a desk?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring an opening and ask who reviews its main deliverable."
+    ],
+    "crossTrackNote": "Interest in a task and tolerance for the schedule are separate choices.",
+    "offlinePrintHint": "Save the questions alongside each job description."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute desk handoff",
+    "summary": "Pick one track and work on paper from the synthetic inputs. No facility visit, real records or security-system operation is required.",
+    "publicLinksHeading": "Public form: ",
+    "publicLinks": [
+      {
+        "label": "Arizona inventory count sheet",
+        "href": "https://www.azauditor.gov/sites/default/files/2024-06/USFR062824.pdf#page=175"
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "Stock S-14 has a ledger balance of 30 units at $8 each and a physical count of 24. A four-unit transfer is listed but receipt is unconfirmed. The shift report records no related incident in the stated period; that is not proof none occurred. The fictional site lead assigns loss prevention to reconcile the count and security to summarize the shift report. Only the lead can authorize closure or operational changes in this example. The Arizona form supplies field names; it is a school-district form, not a retail requirement.",
+    "taskA": {
+      "title": "Track A: reconciliation",
+      "instruction": "Show the initial quantity difference and cost. Explain what the transfer could account for and what remains unknown. Give the lead a next verification without assigning blame."
+    },
+    "taskB": {
+      "title": "Track B: incident handoff",
+      "instruction": "State the count difference and the limited report information. Request the next authorized check and name the recipient. Do not change physical security settings or claim an incident was ruled out."
+    },
+    "rubricTitle": "Check your work",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Count both shared checks and both checks for your selected track.",
+    "rubricItems": [
+      "Both: Identify stock S-14 and the six-unit difference between ledger and physical count.",
+      "Both: Treat the four-unit transfer and cause as unverified; send the next step to the site lead without claiming closure authority.",
+      "Track A: Calculate the initial $48 book-value difference using six units at $8, without calling it a confirmed loss.",
+      "Track A: Request receipt confirmation and verify whether the four units explain this discrepancy at the relevant accounting and count times; only then show two units still need reconciliation.",
+      "Track B: State that the shift report records no related incident in the period, without concluding none happened.",
+      "Track B: Request an authorized check for any relevant report or receipt record, and avoid proposing a change to site controls."
+    ],
+    "sampleAnswerALabel": "Sample track A: ",
+    "sampleAnswerA": "Stock S-14 has 30 units on the ledger and 24 counted, a six-unit difference with an initial book value of $48 at $8 each. The four-unit transfer is not confirmed, and the cause is unknown. I would ask the site lead to arrange receipt verification before closing anything. If receipt and accounting and count times confirm the four units explain this discrepancy, two units still need reconciliation. I would retain both source records and the count for review, without assigning blame or calling the full $48 a confirmed loss.",
+    "sampleAnswerBLabel": "Sample track B: ",
+    "sampleAnswerB": "For stock S-14, the ledger shows 30 units and the physical count 24, a six-unit difference. The four-unit transfer remains unconfirmed and the cause is unknown. The shift report records no related incident during the stated period; it does not establish that no incident happened. I would send that limited summary to the assigned site lead and request an authorized check for relevant incident or receipt records. The lead decides whether further action or closure is appropriate; I would not alter site controls."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use the tool that answers your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Find activities you want to try",
+        "description": "Find activities you want to try.",
+        "purposeHint": "Choose this when that is your next decision.",
+        "ctaLabel": "Open tool",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Reflect on working conditions",
+        "description": "Reflect on working conditions.",
+        "purposeHint": "Choose this when that is your next decision.",
+        "ctaLabel": "Open tool",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Put two occupations side by side",
+        "description": "Put two occupations side by side.",
+        "purposeHint": "Choose this when that is your next decision.",
+        "ctaLabel": "Open tool",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Prepare a focused interview",
+        "description": "Prepare a focused interview.",
+        "purposeHint": "Choose this when that is your next decision.",
+        "ctaLabel": "Open tool",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Loss Prevention Managers",
+        "href": "/en/career/jobs/loss-prevention-managers"
+      },
+      {
+        "label": "Security Managers",
+        "href": "/en/career/jobs/security-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare actual offers?",
+      "answer": "Compare guaranteed base pay and written bonus terms with on-call compensation, paid weeks, health and retirement contributions, and your own training and travel costs. A larger job title does not establish a larger pay package. Ask what work and responsibility determine the grade, which outcomes influence a discretionary bonus, and whether a new hire can own a supervised reconciliation or security handoff rather than only copying data. Put two offers in the same city and period, then calculate cash without optional bonus before adding documented variable amounts. Parent-group wage tables provide context, not an occupation-specific gap."
+    },
+    {
+      "id": "license",
+      "question": "Does every security manager need a license?",
+      "answer": "No single nationwide credential follows automatically from the title. Actual duties and the state determine the rules. California distinguishes the license for a regulated private patrol operator business from the certificate for its qualified manager. Texas requires notice and inclusion in its registry for a private internal security department employing officers within the described categories. That registry does not allow the business to sell regulated services to others. Check the regulator and the actual employer arrangement before paying for a credential."
+    },
+    {
+      "id": "degree",
+      "question": "Do I need a degree before starting?",
+      "answer": "Not necessarily for every starting position, but the actual employer sets hiring requirements and both O*NET profiles describe considerable preparation. Experience in inventory operations, supervised incident reporting or team leadership can build relevant work examples. Compare the net tuition after grants and the opportunity cost of time in school with paid experience and any employer-funded training. Neither a course nor an entry job automatically makes someone a manager. Ask who reviews your work and how progression is evaluated."
+    },
+    {
+      "id": "incident",
+      "question": "Does a missing item prove theft?",
+      "answer": "No. A mismatch starts an evidence review, not a finding about a person. Counts, receiving, transfers and returns can require confirmation. Record the quantity, period and source of each observation, preserve uncertainty and send the matter through the employer’s authorized process. A shift report that contains no related entry is a statement about the report and its period, not proof that nothing happened."
+    },
+    {
+      "id": "switch",
+      "question": "Can I move from loss prevention to physical security?",
+      "answer": "Yes, the skills can transfer, but the deliverable changes. A loss prevention manager can bring investigation discipline, training and exception documentation; a physical security manager needs to develop personnel coordination, site policy and emergency response knowledge for the target employer. In the opposite direction, a security leader can build inventory reconciliation and process-control skills. Ask for a supervised sample assignment and verify the state rules for the actual work."
+    },
+    {
+      "id": "automation",
+      "question": "What can software or AI assist in 2026?",
+      "answer": "A spreadsheet can calculate count differences and sort exceptions; incident software can organize reports and timestamps. An AI assistant may draft a summary of supplied material, but the manager must check the underlying records, missing context, confidentiality rules and who is authorized to receive it. No tool establishes a cause from an unexplained variance or grants approval to modify a facility. This is a workflow boundary, not a measured replacement rate."
+    },
+    {
+      "id": "choice",
+      "question": "Which role should I test first?",
+      "answer": "Try loss prevention if tracing quantities and improving an inventory process sounds satisfying. Try physical security management if you want to coordinate staff, incident records and emergency planning. Read two real job descriptions before deciding: overlap can be substantial, and a single title does not tell you whether the work is mostly analysis, shift management, site travel or a mix. Compare a work sample, manager support and conditions separately."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "sources",
+      "title": "U.S. sources and scope",
+      "links": [
+        {
+          "label": "O*NET loss prevention tasks",
+          "href": "https://www.onetonline.org/link/summary/11-9199.08"
+        },
+        {
+          "label": "O*NET physical security manager tasks",
+          "href": "https://www.onetonline.org/link/summary/11-3013.01"
+        },
+        {
+          "label": "National loss prevention wage proxy",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.08"
+        },
+        {
+          "label": "National security wage proxy",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.01"
+        },
+        {
+          "label": "California manager proxy",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.08?st=CA"
+        },
+        {
+          "label": "California facilities manager proxy",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.01?st=CA"
+        },
+        {
+          "label": "Texas facilities manager proxy",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.01?st=TX"
+        },
+        {
+          "label": "California PPO application",
+          "href": "https://www.bsis.ca.gov/forms_pubs/ppo_app.pdf"
+        },
+        {
+          "label": "Texas internal security notice",
+          "href": "https://www.dps.texas.gov/section/private-security/private-business-internal-security-registration-requirement"
+        },
+        {
+          "label": "Arizona inventory count sheet",
+          "href": "https://www.azauditor.gov/sites/default/files/2024-06/USFR062824.pdf#page=175"
+        },
+        {
+          "label": "CISA faith-community security guidance",
+          "href": "https://www.cisa.gov/sites/default/files/2023-12/physical-security-performance-goals-faith-based-communities-508c.pdf#page=8"
+        },
+        {
+          "label": "OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "OEWS percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm"
+        }
+      ]
+    }
+  ]
+}

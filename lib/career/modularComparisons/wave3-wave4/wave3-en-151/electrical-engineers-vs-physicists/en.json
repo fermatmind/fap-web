@@ -1,0 +1,650 @@
+{
+  "pairId": "electrical-engineers-vs-physicists",
+  "locale": "en",
+  "title": "Electrical Engineer vs. Physicist: Would You Verify the Instrument or Explain the Drift?",
+  "description": "Compare U.S. electrical design verification and physics research, including lab work, graduate routes, wage distributions and a five-minute paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "The reading rises every time an instrument warms. Would you first check whether the instrument still meets its accuracy target, or work out whether the change came from the instrument or the sample? The electrical engineer owns design verification for specified conditions. The physicist owns the research claim and explains which interpretations survive the evidence. Applied research teams may ask one person to develop instruments and also analyze results, so the job title can hide the pay and training question. Find out whether the opening will make you responsible for a product decision or for evidence about a physical effect.",
+    "roleA": {
+      "badgeTitle": "Electrical Engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Electrical Design Engineer is a search term for design ownership. Identify the instrument or product first.",
+      "keywords": "Acceptance criterion, instrument requirements and design verification."
+    },
+    "roleB": {
+      "badgeTitle": "Physicist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Physicist and Research Physicist are labels to screen for work that actually involves physical questions.",
+      "keywords": "Instrument baseline, competing hypothesis, uncertainty and reproducibility."
+    },
+    "interviewBoundaryTitle": "Two questions that reveal who owns the work",
+    "interviewBoundaryQuestions": [
+      "Which measurable requirement will I own and what happens when the evidence falls outside the approved criterion?",
+      "What research conclusion would I be expected to defend, and can you show me the kind of comparison the team accepts?"
+    ],
+    "riasecBoundaryNote": "Holland RIC and IRC indicate interest priorities in the career profiles. Interest in analysis or equipment gives you a starting point. It does not predict laboratory judgment, engineering competence or graduate admission."
+  },
+  "topology": {
+    "title": "Design verification and research inference",
+    "summary": "An instrument can produce data that lead to two separate decisions. A product group needs an acceptance criterion and observations that cover it. A research team needs controls, measurement context and a way to distinguish competing explanations.",
+    "ariaLabel": "Three engineering verification steps and three physics research steps linked by the instrument record.",
+    "leftZoneTitle": "Design verification",
+    "leftSteps": [
+      {
+        "title": "Define the requirement",
+        "detail": "Locate the current acceptance criterion, design revision and scope of intended use."
+      },
+      {
+        "title": "Check the evidence",
+        "detail": "Connect each measured result to the condition in the specification. Explain which data can support a design decision."
+      },
+      {
+        "title": "Report the status",
+        "detail": "Send open and covered criteria to the design authority with measurement and record limits visible."
+      }
+    ],
+    "centerZoneTitle": "Instrument and conditions",
+    "upperBridge": {
+      "title": "Design evidence",
+      "line1": "Acceptance criterion and instrument baseline",
+      "line2": "Recorded condition and version"
+    },
+    "lowerBridge": {
+      "title": "Research evidence",
+      "line1": "Control condition and competing hypothesis",
+      "line2": "Residual and uncertainty budget"
+    },
+    "rightZoneTitle": "Physics research",
+    "rightSteps": [
+      {
+        "title": "Frame the question",
+        "detail": "Write two possible explanations and state what would count against either of them."
+      },
+      {
+        "title": "Compare observations",
+        "detail": "Check residuals under the recorded conditions and identify what the measurement uncertainty means for the comparison."
+      },
+      {
+        "title": "Bound the claim",
+        "detail": "Report which observations can be reproduced and what additional record would distinguish remaining explanations."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "A working day in engineering or physics",
+    "summary": "Both roles can require math, measurement, writing and disagreement with coworkers. Choose by the deliverable you want to defend and the setting that supports it.",
+    "roleAColumn": "Electrical Engineer",
+    "roleBColumn": "Physicist",
+    "expandButtonLabel": "Show 2 more: Where the work goes, Review and approval",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Primary deliverable",
+        "roleA": "A specification, design record or verification report explains whether the electrical instrument can meet a known requirement. A reader should be able to look up which version was evaluated and why the conclusion follows. The decision may be bounded to one product or use condition.",
+        "roleB": "A research note, model or paper states what a set of observations says about a physical phenomenon. It gives a colleague the conditions, analysis and uncertainty needed to judge the claim. A careful negative result can matter when it rules out a specific explanation under a documented comparison.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Questions across projects",
+        "roleA": "In equipment development the engineer negotiates measurable requirements with the people who need the instrument. In sustaining work the same engineer may revisit a criterion after a customer or manufacturing issue. An answer is useful when it helps the decision owner see what the current version can be expected to do.",
+        "roleB": "In a research group the physicist may develop a model, collect data with colleagues or interpret why a result departs from a prediction. A good analysis identifies what would change the conclusion. The relevant deliverable can be a reusable result, a claim to review, or evidence that helps the lab decide what to pursue.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Frontline tools and records",
+        "roleA": "Engineering teams can use electrical CAD, simulation, document change control and verification matrices. KiCad illustrates the design record for electronics. An equipment engineer may use the evidence table and schematic together when discussing a changed requirement or when an older test is requested for a new version.",
+        "roleB": "A research notebook can link observations, plots and uncertainty notes. Python in a computational notebook such as Jupyter can retain data transformations and calculation steps. A theoretical physicist may work mostly with a model or calculation, while an experimental role requires comparable records from measurements and controls.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Work setting and trade-offs",
+        "roleA": "An engineering role can combine office work with equipment integration or visits to a client or project site. Product schedules can pull an engineer toward coordination just when a test result needs analysis. Check who resolves conflicts between design reviews and a production calendar and whether the job includes travel.",
+        "roleB": "Experimental research can depend on shared equipment and collaborator time. Theory and computational work can involve long periods of modeling and revision. Academic or postdoctoral appointments may make another move necessary. Ask about funding duration, how research credit is assigned and whether uncertainty in the work is matched by good mentoring.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Education and paid entry",
+        "roleA": "BLS describes a related bachelor's degree and values co-op or internship experience. Working while studying can help with costs. To move from physics, build evidence of design and verification, check the specific degree requirement and find a role that will supervise engineering work you have yet to do.",
+        "roleB": "BLS says a Ph.D. is typical for research and academia, with some federal positions accessible with a bachelor's degree. Physics graduates can pursue engineering or other technical work. Distinguish the field of study from the occupation. For a research application, show ownership of analysis, not just course completion.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Where the work goes",
+        "roleA": "Equipment makers, engineering services firms and utilities can use design skills in different settings. At one employer you may see a product through release; at another you may turn a supplier result into evidence for a design owner. Ask where the last completed report was used.",
+        "roleB": "Government laboratories, universities and industrial R&D evaluate physics work for different purposes. An academic group may want a publication or more research funding. An industrial team may use a result to decide which line of inquiry to finance. Ask whether the work involves independent study, support or both.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Review and approval",
+        "roleA": "The technical owner prepares the acceptance case and may approve a routine internal decision if delegated. Some work requires state professional licensure or signature. A product director or a scientist cannot confer regulated authority just by accepting the evidence.",
+        "roleB": "A research lead or scientific reviewer checks whether the method and evidence support a claim. Their agreement can move a scientific deliverable forward. A design owner separately decides what can go into a product or be claimed for it. Research authorship, lab permission and product release follow different assignments.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One drift record, two things to resolve",
+    "summary": "The team has digital thermometer I7's revision C verification record and two observations. The instrument has a written tolerance for the warm case. The second observation uses a different reference condition.",
+    "triggerLabel": "Discrepancy review: ",
+    "triggerBody": "The design owner requests a verification entry for the warm condition in I7 revision C. The research lead needs a separate record explaining what evidence would distinguish a sample temperature change from readout drift.",
+    "triggerCaveat": "Role assignments and review authority in this example are defined for paper review.",
+    "rows": [
+      {
+        "stage": "Draft the research scope",
+        "roleLabel": "Physicist",
+        "tone": "roleB",
+        "verifiedFacts": "I7's recorded warm-sample temperature differs from its baseline. The second temperature observation used an unmatched reference condition.",
+        "openGaps": "The resulting comparisons do not distinguish two plausible explanations. The evidence lacks a documented uncertainty estimate.",
+        "actionAndApproval": "The physicist records both explanations and asks the research lead to review the proposed scope of the research claim."
+      },
+      {
+        "stage": "Draft the verification status",
+        "roleLabel": "Electrical Engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The I7 revision C verification record names the product criterion and the warm observation.",
+        "openGaps": "The engineering record needs a verified connection between the required condition and the evidence. A recorded difference cannot close unrelated criteria.",
+        "actionAndApproval": "The engineer documents an exception and identifies the evidence the design authority needs for disposition."
+      },
+      {
+        "stage": "Review the two statements",
+        "roleLabel": "Electrical Engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The I7 revision C record keeps both temperature observations labeled by condition.",
+        "openGaps": "Physical explanation and product acceptance can remain open on different schedules.",
+        "actionAndApproval": "The research lead signs the scope statement within the example assignment. The design authority decides the product disposition. The coordinator files each approved note."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close each conclusion on its own evidence",
+    "recoveryAcceptanceCriteria": "The verification entry identifies the current requirement, version, conditions, evidence and design disposition. The research note names a comparable control, uncertainty and what the comparison can show. If a review is incomplete, an owner and a specific evidence request stay visible.",
+    "defenseLayerNote": "An engineering requirement can be met without knowing the entire physical mechanism. Research can reach a supported result within its scope while a product review remains open."
+  },
+  "payAndCerts": {
+    "title": "What the published wages and training time tell you",
+    "summary": "These roles have separate detailed U.S. occupation rows. Research entry can entail much more time in training, which changes the meaning of a wage comparison early in your career.",
+    "salaryHeading": "May 2025 U.S. wages and what an offer adds",
+    "salaryBody": "The physicist median is higher, but electrical engineers at the 75th percentile are above physicists at the 25th. Neither number rates a new graduate's prospects. At the 10th, 25th, 50th, 75th and 90th percentiles, Electrical Engineers earned $76,550, $92,830, $120,630, $152,950 and $184,300. The separate Physicists SOC reported $82,110, $111,720, $172,250, $222,760 and $274,110. These are same-market, same-period annual estimates of gross straight-time wages for OEWS-covered employees. The measure excludes self-employed workers, overtime premiums, shift differentials and employer-paid benefits. Differences between these rows describe occupational distributions; they cannot price a same-level offer or starting salary.\n\nElectrical product and design roles may pay base salary plus an incentive tied to written company terms. An industrial physicist may also earn salary and be eligible for an incentive. A postdoctoral appointment can have a fixed term and specified funding. A research assistantship has its own stipend, fees and appointment conditions. The same May 2025 state data show California medians of $144,040 for electrical engineers and $207,490 for physicists, versus $119,010 and $181,970 in New York. The state medians still include different industries and levels. Physics graduates working in engineering, computing or other occupations are outside the Physicists row.\n\nDraw a five-year comparison for the electrical bachelor's route, a physics bachelor's route with an adjacent technical job, and the research route if it requires graduate school. Enter net tuition, living and financing costs, verified co-op pay, guaranteed stipend, fees and unfunded months at the point they occur. Compare an actual same-city, same-level offer on guaranteed pay, normal hours, vesting, benefits and funded months. Price the cost of moving for another term separately.",
+    "certs": [
+      {
+        "name": "Professional Engineer",
+        "officialScope": "State boards grant U.S. PE licenses. NCEES describes the education, exam and experience path. When a licensed electrical engineer prepares or oversees final electrical calculations and reports in California, the final documents carry that licensee's dated signature and seal.",
+        "workplaceBoundary": "Texas separately exempts qualified scientists conducting physical or natural science research, including usual physicist work. A research role based on that provision and a design role with a regulated signature deliverable call for different authority checks.",
+        "verificationTips": "Find the responsible license holder and jurisdiction. If the position cites an exemption, confirm the actual entity and kind of work.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure",
+            "href": "https://ncees.org/licensure/"
+          },
+          {
+            "label": "California PE Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf"
+          },
+          {
+            "label": "Texas engineering law and rules",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+          }
+        ]
+      },
+      {
+        "name": "FE and program accreditation",
+        "officialScope": "The NCEES FE exam belongs to a common licensure pathway. ABET accredits engineering programs, and state boards decide whether an applicant's education and experience qualify.",
+        "workplaceBoundary": "Coursework in physics can help with technical engineering assignments. A job with a PE path may require a different educational or experience record.",
+        "verificationTips": "Compare the board's requirements with the exact program and ask how the job records supervised experience.",
+        "officialLinks": [
+          {
+            "label": "ABET program accreditation",
+            "href": "https://www.abet.org/accreditation/what-is-accreditation/what-programs-does-abet-accredit/"
+          }
+        ]
+      },
+      {
+        "name": "Research appointment and education",
+        "officialScope": "BLS describes Ph.D. preparation for research and academic physicists and distinguishes some federal roles available with a bachelor's.",
+        "workplaceBoundary": "A research degree shows educational preparation. The employer or lab still decides what the post includes and whether it authorizes independent research or instrument access.",
+        "verificationTips": "Check the specific discipline, appointment structure and funding terms. Confirm that the research scope gives you a result you can own.",
+        "officialLinks": [
+          {
+            "label": "BLS physicists education",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/physicists-and-astronomers.htm#tab-4"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask what the first year actually includes",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Work product",
+        "question": "Will I complete a product requirement, an analysis for publication or a separate piece of the instrument project?"
+      },
+      {
+        "label": "Funding",
+        "question": "Which months and benefits does the offer guarantee and which depend on renewed funding?"
+      },
+      {
+        "label": "Approval",
+        "question": "Who can accept the particular verification or research result, and what is expected from me at the next level?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build an equipment review file or a research file",
+    "summary": "Use the free O*NET tasks, NIST traceability reference and APS career options linked below. Make paper-based work samples with benign classroom observations. Label their inputs so a second reader can trace your claims.",
+    "tracks": [
+      {
+        "id": "electrical",
+        "title": "Instrument design file",
+        "badge": "Electrical track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Requirements brief. Use O*NET design tasks to choose four useful equipment criteria. Give each a clearly identified device version and expected evidence type."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Record map. Read the KiCad overview for schematic vocabulary. Make a paper chart showing how a drawing, design note, test report and acceptance decision connect."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Verification audit. Use the NIST traceability FAQ to mark measurement conditions and uncertainty on a practice result. Leave unverified coverage visible in the evidence table."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Release note. Ask a peer to challenge one pass or exception. Describe the revised scope and the decision owner who can close it."
+          }
+        ]
+      },
+      {
+        "id": "specialty",
+        "title": "Research evidence file",
+        "badge": "Specialty track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Question page. Use O*NET physicist tasks as prompts and choose a benign observation. Write two explanations and one observation that would challenge each."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Provenance audit. Read NIST's traceability section and describe which inputs, units and context an analysis would need to retain."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Reproducibility sheet. With paper data or an openly described dataset, make a table of residuals against a stated prediction. Ask a reader to recalculate one row."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Short scientific memo. Choose a research setting from the APS career paths and write a constrained conclusion, limitation and next comparison suitable for a peer in that setting."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate evidence skills from the conditions you want",
+    "summary": "A person can enjoy difficult physics problems and choose a job with predictable funding. A person can value practical design and choose a research instrument team. Focus on the evidence you want to own and the conditions you want to accept.",
+    "skillsHeading": "Skills you can show",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Interpret an acceptance criterion",
+        "summary": "Pair a requirement with a result and specify which design version is affected.",
+        "interviewQuestions": [
+          "Where do you document an exception?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleA",
+        "label": "Report a design decision",
+        "summary": "Write a short decision memo when a numerical result cannot support release.",
+        "interviewQuestions": [
+          "Who reviews my first requirement-to-evidence record?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Challenge an explanation",
+        "summary": "Show at least two interpretations that a recorded observation still permits.",
+        "interviewQuestions": [
+          "How do you document a disagreement about measurement conditions?"
+        ]
+      },
+      {
+        "id": "skill-4",
+        "track": "roleB",
+        "label": "Make a calculation auditable",
+        "summary": "Label the data, units and model behind a result.",
+        "interviewQuestions": [
+          "Could I see how the team shares a reproducible analysis?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can choose",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Release calendar",
+        "summary": "Consider whether you want to negotiate test time against a delivery date.",
+        "interviewQuestions": [
+          "How is an engineering deadline revised when verification is incomplete?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleA",
+        "label": "Work at a site",
+        "summary": "Check what schedule is required by the equipment and who covers travel.",
+        "interviewQuestions": [
+          "How much time did the last new engineer spend away from the main office?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleB",
+        "label": "Appointment terms",
+        "summary": "Know whether you can accept a fixed-term offer or relocate at its end.",
+        "interviewQuestions": [
+          "How long are funding, supervision and facility access arranged for?"
+        ]
+      },
+      {
+        "id": "condition-4",
+        "track": "roleB",
+        "label": "Research iteration",
+        "summary": "Consider how much open-ended work you enjoy when a comparison stays inconclusive.",
+        "interviewQuestions": [
+          "Who helps decide when to revise a question or publish a limited result?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What document best represents a junior employee's work here?",
+      "Who decides when a first result is good enough to share?"
+    ],
+    "crossTrackNote": "Keep work conditions independent of your confidence in the skills.",
+    "offlinePrintHint": "Print the questions for a lab visit or conversation with an engineering or physics adviser."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a drift comparison",
+    "summary": "Choose one track. Use the paper baseline and two observations to write the kind of note your reviewer needs. Leave time to check what the numbers say about the criterion and what they can explain about the phenomenon. Everything needed is in the card.",
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "Use digital thermometer I7's simulated verification record, revision C, modeled on NIST's public record examples. The approved baseline is 20 °C. The product rule allows an absolute change of at most 2 °C for the recorded warm condition. The warm sample reads 23 °C. A separate reference reads 21 °C under an unmatched condition. The record contains no uncertainty estimate. The temperatures and limit are practice values.\n\nDana owns product disposition. Rui reviews the research conclusion. A records coordinator may file an approved note. Neither reviewer has approved a conclusion. The public reference illustrates the record type. All facts needed to score the exercise are in this card.",
+    "publicLinks": [
+      {
+        "label": "O*NET Physicists tasks",
+        "href": "https://www.onetonline.org/link/summary/19-2012.00#Tasks",
+        "note": "See research data analysis and reporting."
+      },
+      {
+        "label": "NIST traceability and policy",
+        "href": "https://www.nist.gov/metrology/metrological-traceability",
+        "note": "See uncertainty and intended purpose."
+      },
+      {
+        "label": "NIST digital thermometer verification records",
+        "href": "https://www.nist.gov/pml/sensor-science/thermodynamic-metrology/mercury-thermometer-alternatives/mercury-thermometer-7",
+        "note": "Read the context about sensor and readout drift and recordkeeping. Use the values in this card."
+      }
+    ],
+    "taskA": {
+      "title": "Write a design verification entry",
+      "instruction": "Calculate the absolute temperature departure in the I7 revision C record and compare it with the warm-condition limit. State what remains open, why the reference cannot clear it and who decides disposition."
+    },
+    "taskB": {
+      "title": "Write a research scope entry",
+      "instruction": "Record both temperature offsets against the baseline. Give two plausible explanations and name the evidence that could distinguish them. Route the claim for review."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Keep warm sample and unmatched reference separate.",
+      "Common: Keep product disposition open with Dana and attribute no cause.",
+      "Track A: Calculate the 3 °C warm change against the 2 °C limit and record a numerical exception.",
+      "Track A: Describe what remains to be reviewed for the warm condition without reusing unmatched evidence as a pass.",
+      "Track B: State both offsets and offer two plausible explanations.",
+      "Track B: Route to Rui and request a matched control with uncertainty."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "I7 revision C records a warm-sample temperature of 23 °C against the 20 °C baseline. The absolute change is 3 °C, 1 °C above the 2 °C limit. Record a numerical exception and keep the product disposition open. The 21 °C observation came from an unmatched condition and cannot clear the exception. Uncertainty is missing and the cause is unresolved. Dana decides after reviewing matched verification evidence.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "In I7 revision C, the warm sample is 3 °C above the 20 °C baseline and the unmatched reference is 1 °C above it. Either the sample temperature changed or the readout shifted under the warm condition. I would request matched control evidence with uncertainty and send the scope note to Rui. The records establish neither cause. Dana retains the open product disposition.",
+    "collapseAnswersInitially": true
+  },
+  "tools": {
+    "title": "Match an action to your decision",
+    "summary": "You can review degree routes, check work conditions or prepare for a specific employer conversation.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "Holland 60",
+        "tone": "neutral",
+        "title": "Explore the work that interests you",
+        "description": "Use the interest assessment if you are deciding which types of activities to explore first.",
+        "purposeHint": "Identify which analysis and design tasks you would like to explore.",
+        "ctaLabel": "Open Holland 60",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "Career 94",
+        "tone": "accent",
+        "title": "Compare the conditions you want",
+        "description": "Use the career assessment to reflect on your preferred work activities, style and conditions.",
+        "purposeHint": "Compare how you feel about term funding, release dates and lab scheduling.",
+        "ctaLabel": "Open Career 94",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next comparison",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two more roles",
+        "description": "Compare a physics or engineering role with instrumentation, a lab role or an adjacent technical job.",
+        "purposeHint": "Use this after you identify a specific adjacent job.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Interest worksheet",
+        "tone": "roleA",
+        "title": "Keep your questions in one place",
+        "description": "List one funding question and one evidence ownership question before an interview.",
+        "purposeHint": "Use the worksheet when you have an opening or a person to interview.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full job profiles",
+    "profileLinks": [
+      {
+        "label": "Electrical Engineers",
+        "href": "/en/career/jobs/electrical-engineers"
+      },
+      {
+        "label": "Physicists",
+        "href": "/en/career/jobs/physicists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "degree",
+      "question": "Can I work in technology with a bachelor's in physics?",
+      "answer": "Yes. Check what occupation or role you are applying for. Some federal physicist roles can accept a bachelor's. Other technical or engineering positions may value specific software, design and testing experience. The BLS physicist median covers the occupation and cannot describe the earnings of all physics graduates."
+    },
+    {
+      "id": "pay",
+      "question": "How can I compare a research appointment with a product engineering offer?",
+      "answer": "Compare guaranteed salary or funding and separate contingent payments. Find the pay grade for research leadership or instrument design ownership and the route to the next grade. Screen for openings limited to collecting or cleaning data with no role in interpreting it. Compare same-city, same-level offers on normal hours, benefits, contract length and access to responsibility for a deliverable."
+    },
+    {
+      "id": "automation",
+      "question": "What can 2026 tools take off the team's plate?",
+      "answer": "A Jupyter notebook can remake figures and recalculate residuals given the data and model. A schematic editor can flag design rules. An assistant may propose headings for the review. People still verify inputs, choose a defensible control, review limitations and take responsibility for the engineering or research conclusion."
+    },
+    {
+      "id": "hybrid",
+      "question": "Can one role combine physics and electrical engineering?",
+      "answer": "Yes, if the employer assigns both evidence streams. An instrument development post can include a specification alongside research on the instrument's behavior. Ask which deliverable takes priority when time is short and which reviewer approves it."
+    },
+    {
+      "id": "phd",
+      "question": "Should I apply for a Ph.D. before a job?",
+      "answer": "Consider it if your target is original physics research and the positions you want routinely request doctoral training. A direct technical or engineering job can fit if you want to work toward instrument and product ownership. Compare actual supervision, funding and chances to produce the evidence you want to show later."
+    },
+    {
+      "id": "transfer",
+      "question": "What portfolio shows I can cross from one field to the other?",
+      "answer": "Show the missing kind of reasoning. From physics toward electrical engineering, trace a design requirement into a documented disposition. From engineering toward physics, explain how a measurable observation could support two explanations and what evidence would distinguish them. Make the key calculation reproducible."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "U.S. tasks, education and work settings",
+      "links": [
+        {
+          "label": "Electrical Engineers tasks",
+          "href": "https://www.onetonline.org/link/summary/17-2071.00#Tasks"
+        },
+        {
+          "label": "Physicists tasks and preparation",
+          "href": "https://www.onetonline.org/link/summary/19-2012.00#Tasks"
+        },
+        {
+          "label": "Electrical Engineers education and work settings",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm"
+        },
+        {
+          "label": "BLS physicists and astronomers",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/physicists-and-astronomers.htm",
+          "note": "How to Become One, including research and federal distinctions."
+        },
+        {
+          "label": "APS career options",
+          "href": "https://www.aps.org/careers/options",
+          "note": "Research and work pathways."
+        },
+        {
+          "label": "SPS physics and engineering essay",
+          "href": "https://students.aip.org/observer/the-physics-engineering-debate",
+          "note": "First-person near-intent article on shifting from engineering to physics."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 OEWS wage tables",
+      "links": [
+        {
+          "label": "BLS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "See Concepts: gross straight-time employee wages, included and excluded elements."
+        },
+        {
+          "label": "Electrical Engineers U.S. percentiles",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00"
+        },
+        {
+          "label": "Physicists wage mapping and U.S. percentiles",
+          "href": "https://www.onetonline.org/link/localwages/19-2012.00",
+          "note": "Exact detailed occupation."
+        },
+        {
+          "label": "Electrical Engineers in California",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00?st=CA"
+        },
+        {
+          "label": "Physicists in California",
+          "href": "https://www.onetonline.org/link/localwages/19-2012.00?st=CA"
+        },
+        {
+          "label": "Electrical Engineers in New York",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00?st=NY"
+        },
+        {
+          "label": "Physicists in New York",
+          "href": "https://www.onetonline.org/link/localwages/19-2012.00?st=NY"
+        },
+        {
+          "label": "Federal Student Aid net price guidance",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    },
+    {
+      "id": "licensure",
+      "title": "Education and authority",
+      "links": [
+        {
+          "label": "NCEES licensure overview",
+          "href": "https://ncees.org/licensure/"
+        },
+        {
+          "label": "ABET program accreditation",
+          "href": "https://www.abet.org/accreditation/what-is-accreditation/what-programs-does-abet-accredit/"
+        },
+        {
+          "label": "California Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf",
+          "note": "California Professional Engineers Act (2026), §6735.3(a), printed p. 13. Electrical documents and signing scope."
+        },
+        {
+          "label": "Texas engineering practice act and rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf",
+          "note": "TBPELS Acts and Rules, effective June 18, 2026, §1001.059, printed p. 13. Conditions and limits of the cited exemption."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice, tools and evidence",
+      "links": [
+        {
+          "label": "NIST metrological traceability",
+          "href": "https://www.nist.gov/metrology/metrological-traceability"
+        },
+        {
+          "label": "KiCad PCB editor",
+          "href": "https://www.kicad.org/discover/pcb-design/"
+        },
+        {
+          "label": "Jupyter documentation",
+          "href": "https://docs.jupyter.org/en/latest/",
+          "note": "Computational notebooks and their ability to combine code and explanatory text."
+        },
+        {
+          "label": "NIST Verification Methods for Alternative Thermometers",
+          "href": "https://www.nist.gov/pml/sensor-science/thermodynamic-metrology/mercury-thermometer-alternatives/mercury-thermometer-7",
+          "note": "Introductory drift discussion and validation-record context. The I7 revision, observations and acceptance limit are simulated."
+        }
+      ]
+    }
+  ]
+}

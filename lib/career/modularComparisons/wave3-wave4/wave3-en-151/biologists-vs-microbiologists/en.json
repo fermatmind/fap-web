@@ -1,0 +1,633 @@
+{
+  "pairId": "biologists-vs-microbiologists",
+  "locale": "en",
+  "title": "Biologist vs. Microbiologist: Read the Habitat or Verify the Microbial Result?",
+  "shortTitle": "Biologist vs. Microbiologist",
+  "description": "Compare habitat evidence and microbial record review, including U.S. pay, clinical testing boundaries, and a five-minute monitoring exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A vegetation report says one stretch of shore changed. Next to it sits an environmental monitoring result labeled only June. The station and date within June are unknown. Should the two records go on the same chart? A biologist can explain what changed in the habitat observations and whether survey coverage supports the comparison. A microbiologist can establish what a reported microbial measurement represents, where it was recorded and which quality limits travel with it. The professional split shows up in environmental monitoring, research and industry, while the clinical testing branch has separate duties and qualifications.",
+    "roleA": {
+      "badgeTitle": "Biologist",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Research Biologist · Biological Scientist",
+      "keywords": "Vegetation observations, site boundaries, ecological interpretation"
+    },
+    "roleB": {
+      "badgeTitle": "Microbiologist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Quality Control Microbiologist · Research Microbiologist",
+      "keywords": "Results review, environmental records, reporting limits"
+    },
+    "interviewBoundaryTitle": "Read the job through the report it owns",
+    "interviewBoundaryQuestions": [
+      "Which organism, station or habitat measure would my first report describe, and who checks the interpretation?",
+      "Does the job own environmental results, internal quality records or patient-facing reports, and which role releases them?"
+    ],
+    "riasecBoundaryNote": "FermatMind interest vectors give Holland ICR and IRC here. Investigative or hands-on interests can direct you toward a work sample. They cannot establish laboratory access, results authority or job qualifications."
+  },
+  "topology": {
+    "title": "Compare records before comparing changes",
+    "summary": "An environmental project can hold vegetation and water records at different scales. Each specialist first checks what their row describes. A review then decides whether a joint summary is possible and whether it should use a wider or narrower label.",
+    "ariaLabel": "Three-step workflows for Biologist and Microbiologist",
+    "leftZoneTitle": "Biologist",
+    "leftSteps": [
+      {
+        "title": "Read the survey geometry",
+        "detail": "Connect observation date, site and vegetation record to the mapped survey boundary. Where visits differ, keep the effort visible alongside the recorded cover."
+      },
+      {
+        "title": "Separate evidence from explanation",
+        "detail": "Describe the observed change and examine observation timing or coverage that could affect it. Make clear whether a claim concerns the visited stretch or a wider habitat."
+      },
+      {
+        "title": "Hand over an ecological summary",
+        "detail": "Send the site map, the observation method and known gaps so a reader can decide whether a second source actually refers to the same place."
+      }
+    ],
+    "centerZoneTitle": "A shoreline review packet",
+    "upperBridge": {
+      "title": "Context for the result",
+      "line1": "Survey map, timing and site reference",
+      "line2": "Use the mapped boundary to check overlap."
+    },
+    "lowerBridge": {
+      "title": "Context for the ecology claim",
+      "line1": "Indicator, unit and uncertainty",
+      "line2": "Record which comparisons have enough provenance."
+    },
+    "rightZoneTitle": "Microbiologist",
+    "rightSteps": [
+      {
+        "title": "Identify the result type",
+        "detail": "Use the report and its data dictionary to identify the named indicator, reporting unit, monitoring location and measurement status."
+      },
+      {
+        "title": "Check comparability",
+        "detail": "Compare the report dates, methods as documented and result flags. A number, a below-limit result and a missing record tell three different stories."
+      },
+      {
+        "title": "Give reviewers a checked results note",
+        "detail": "Create an exception log for unidentified locations, omitted units or unresolved quality control entries. Release depends on the team's review process."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Environmental science, quality review and clinical work",
+    "summary": "Use the first four rows to compare day-to-day fit. Expand for employer settings, degree paths and authority to clear a report.",
+    "roleAColumn": "Biologist",
+    "roleBColumn": "Microbiologist",
+    "expandButtonLabel": "Show 3: hiring settings, preparation, report authority",
+    "collapseButtonLabel": "Hide 3: hiring settings, preparation, report authority",
+    "rows": [
+      {
+        "id": "compare-0",
+        "dimension": "Deliverable",
+        "roleA": "A site evidence memo with a documented survey effort and an ecological interpretation. The reviewer must be able to tell whether the report describes a plant observation, a change on a local stretch or evidence for a wider process.",
+        "roleB": "An interpretation or quality review that tells the reader what a microbial observation means within the sample and reporting context. Results can be presented with source identity, reporting units, flags and an explicit decision about which comparisons are defensible.",
+        "defaultVisible": true
+      },
+      {
+        "id": "compare-1",
+        "dimension": "Daily tools and materials",
+        "roleA": "Survey sheets, species references, spreadsheets and GIS can connect an observation to a site. Revisit notes tell the reader whether a map change reflects a real difference or a change in how much ground was covered.",
+        "roleB": "A laboratory information management system, or LIMS, may store existing records and review status. For public environmental data, WQX and the Water Quality Portal expose data from different organizations. The unit, detection limit and qualification flags matter even when labels match.",
+        "defaultVisible": true
+      },
+      {
+        "id": "compare-2",
+        "dimension": "Work friction",
+        "roleA": "Field time can mean standing, walking or transporting equipment before the desk work begins. Weather may force visits to move. A clean map can still take hours of data review when dates or effort entries disagree.",
+        "roleB": "A results queue can require concentrated work resolving identifiers, checking review records or waiting for clarification before release. Jobs differ in their desk and on-site mix. If a role supports a facility schedule, ask how time-sensitive reviews and coverage are shared.",
+        "defaultVisible": true
+      },
+      {
+        "id": "compare-3",
+        "dimension": "Source of uncertainty",
+        "roleA": "A vegetation change may reflect actual cover, day of observation or the portion of a site included in the route. A worthwhile next visit clarifies which of those possibilities the current survey does not address.",
+        "roleB": "A diagnostic flag or an absent location can prevent use of an otherwise complete environmental entry. A numeric report doesn't answer whether the unit, limit and method description are comparable across monitoring partners. Treat that as a documentation question before interpreting the result.",
+        "defaultVisible": true
+      },
+      {
+        "id": "compare-4",
+        "dimension": "Hiring settings",
+        "roleA": "Biology skill may be used on an ecology team, a university project or an agency monitoring program. The mix of observation, explanation and publication depends on the project. Compare a scheduled monitoring contract with a research role that follows a study question.",
+        "roleB": "Microbiology work can sit in environmental monitoring, industrial quality programs or university research. A clinical branch involves separate testing oversight and qualifications. Determine which output the employer expects you to own and whether a site schedule or research calendar controls it.",
+        "defaultVisible": false
+      },
+      {
+        "id": "compare-5",
+        "dimension": "Preparation",
+        "roleA": "The O*NET Biologists specialty is in an extensive preparation zone. The BLS residual group is broader and its educational category doesn't establish the requirement for a biologist opening. Paid research or monitoring support can build experience when it includes real review.",
+        "roleB": "BLS lists a bachelor's as typical entry education for microbiologists, with graduate degrees preferred for some positions. A useful application sample here would explain the meaning and limits of an existing aggregate observation, with its source and review status visible.",
+        "defaultVisible": false
+      },
+      {
+        "id": "compare-6",
+        "dimension": "Report authority",
+        "roleA": "A surveyor might provide an evidence memo to a team lead without being cleared to publish locations or accept a partner's result. The data agreement and project roles govern the output.",
+        "roleB": "Research interpretation and release of patient test results sit under different oversight. Check the facility's authority, the worker's qualifications and the designated reviewer before treating clinical report clearance as part of a microbiologist job.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A station code holds up a shoreline briefing",
+    "summary": "In the simulated case, two vegetation visits describe the north shore. A results table also lists an environmental microbial indicator for June. The result's monitoring location is blank.",
+    "triggerLabel": "The question for the meeting: ",
+    "triggerBody": "Can the existing microbial result share a line with the north shoreline observations? The vegetation map and environmental export are separate records and use different site labels.",
+    "triggerCaveat": "The project gave the ecology lead authority over the ecology memo and the monitoring supervisor authority over the microbial record clarification. Publishing a joint briefing belongs to the project editor after the appropriate signoffs.",
+    "rows": [
+      {
+        "stage": "Check the route",
+        "roleLabel": "Biologist",
+        "tone": "roleA",
+        "verifiedFacts": "The north-shore survey has defined dates and a mapped boundary. The plant cover change is an observation within that survey.",
+        "openGaps": "The microbial record has a month but no location. The vegetation survey cannot supply the missing code.",
+        "actionAndApproval": "Release a vegetation-only interpretation after ecology review. Preserve the boundary for comparison if location evidence arrives."
+      },
+      {
+        "stage": "Check the export",
+        "roleLabel": "Microbiologist",
+        "tone": "roleB",
+        "verifiedFacts": "The report defines the indicator, units and date range.",
+        "openGaps": "The monitoring location and overlap with the survey window need verification. The record may describe another stretch or timing.",
+        "actionAndApproval": "Keep the result separate pending a corrected source entry. Send the request to the monitoring supervisor."
+      },
+      {
+        "stage": "Review the briefing",
+        "roleLabel": "Project editor",
+        "tone": "roleA",
+        "verifiedFacts": "The two records can be discussed separately with their source references.",
+        "openGaps": "Any combined portrayal needs a confirmed location and comparable times, units and interpretation.",
+        "actionAndApproval": "Publish the separate summaries when each owner clears them. Open a combined review when the missing metadata have been confirmed."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close with auditable location and review status",
+    "recoveryAcceptanceCriteria": "Retain the original version and the corrected location entry if it arrives. Link dates, units and the station to the published source record. Only use a combined figure after the team verifies overlap and keeps scope and review decisions with the figure. A location match still leaves the cause of the two patterns open.",
+    "defenseLayerNote": "Overlap is a prerequisite for comparison. It does not itself explain what caused either observation. The field report and the result record each need to retain their own quality limits."
+  },
+  "payAndCerts": {
+    "title": "Compare scope, shifts and degree investment",
+    "summary": "Annual employee wages help anchor a search. Whether you enter on a field contract, in a lab or in a further degree changes the first several paychecks.",
+    "salaryHeading": "What the wage table and written offers cover",
+    "salaryBody": "Microbiologists at the 75th percentile clear the broader biological scientist median. The microbiologist median, however, sits below that broader benchmark. May 2025 BLS OEWS national annual wages in U.S. dollars, P10 / P25 / P50 / P75 / P90: Biological Scientists, All Other (19-1029) $60,430 / $76,800 / $98,920 / $127,670 / $168,010. Microbiologists (19-1022) $54,670 / $67,100 / $87,990 / $122,350 / $150,000. These are contemporaneous employee wage distributions in the same national market and units. The first row is a residual SOC group and the second is a detailed occupation, so subtracting them cannot estimate the job-title pay gap. OEWS uses straight-time gross pay and excludes overtime premiums, employer benefit costs and the self-employed. California and New York state medians for the residual group are $113,530 and $104,120, respectively. Microbiologist medians are $108,530 in California and $81,090 in New York. These examples use the same May 2025 definitions and do not control for local employer mix.\n\nA field biology position may pay by the hour or use a salaried research appointment tied to field and reporting commitments. An environmental or industry microbiology role may pay a base plus shift or on-call premiums where written. Do not treat a quoted differential as guaranteed if the schedule changes. Roles with grant funding can specify appointment dates. Add employer insurance and retirement as their own lines and ask whether field expenses are reimbursed.\n\nMatch responsibility and metro. For an hourly offer, record guaranteed hours and shift mix. For a higher degree, add tuition after grant aid, borrowing and interest, and compare any guaranteed funding with employee wages from a paid bachelor's-level position. Plot year-by-year cash through year five, allowing for months between contracts or after graduation. If you need clinical qualifications for the target work, count required training and the actual date you can start the paid duties.",
+    "certs": [
+      {
+        "name": "Clinical laboratory rules",
+        "officialScope": "CMS describes Clinical Laboratory Improvement Amendments requirements for covered human testing. California's public health department lists professional lab license categories, and Washington uses its state Medical Test Site program for covered settings. Washington administers its own CMS-recognized state program. The state license displays the CLIA number.",
+        "workplaceBoundary": "A facility credential and a person's qualifications are distinct. Environmental observation and research-only work are different from issuing a patient test report. Requirements depend on the duties and location.",
+        "verificationTips": "Ask if the job tests human material for a health purpose, which site program applies, and which personal qualification and report review are required.",
+        "officialLinks": [
+          {
+            "label": "CMS CLIA",
+            "href": "https://www.cms.gov/medicare/quality/clinical-laboratory-improvement-amendments",
+            "note": "Federal scope for covered human testing."
+          },
+          {
+            "label": "California Clinical Laboratory Professional Licensing",
+            "href": "https://www.cdph.ca.gov/Programs/OSPHLD/LFS/Pages/ClinicalLaboratoryPersonnel.aspx",
+            "note": "State licensure categories."
+          },
+          {
+            "label": "Washington Medical Test Site applications",
+            "href": "https://doh.wa.gov/licenses-permits-and-certificates/facilities-z/medical-test-sites-mts/licensing-information",
+            "note": "State facility oversight and personnel evidence."
+          }
+        ]
+      },
+      {
+        "name": "Research training and authorized access",
+        "officialScope": "Education expectations for biology and microbiology depend on the job. Employers assign access and result review under their own program and supervision. A training requirement at one site does not transfer to another site.",
+        "workplaceBoundary": "Access to a LIMS account does not give the account holder permission to clear every result. Ask which records a new employee can review independently and which go to a designated quality reviewer.",
+        "verificationTips": "Check the title of the role, who delegates responsibilities and the output in the written position description.",
+        "officialLinks": [
+          {
+            "label": "BLS Microbiologists handbook",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/microbiologists.htm",
+            "note": "Degree and workplace scope."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Record the parts of a real offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Time",
+        "question": "Which hours are guaranteed, and what does a revised review schedule do to the shift premium?"
+      },
+      {
+        "label": "Promotion",
+        "question": "Does higher classification require interpreting exceptions, reviewing records or leading an investigation?"
+      },
+      {
+        "label": "Support",
+        "question": "What travel or field costs are reimbursed and what time is paid?"
+      },
+      {
+        "label": "Requirements",
+        "question": "Will the job fund any training or credential it requires, and is training time paid?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Desk portfolio",
+    "title": "Build a portfolio around existing public records",
+    "summary": "Use environmental summaries and reference material at a desk. Focus on comparing observations, audit trails and the clarity of a review.",
+    "tracks": [
+      {
+        "id": "portfolio-0",
+        "title": "Vegetation evidence",
+        "badge": "Ecology route",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Choose a public plant observation extract from USA-NPN. Save the filters and write one sentence about the observation unit, coverage and time span."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a coverage table from the release. List what is known about the visited area and mark an absence of records separately from a reported absence."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a short cross-source comparison plan with timing and location requirements. Use Water Quality Portal data fields to explain what would be needed before combining sources."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Publish a one-page ecological briefing with provenance. Ask another reader to trace an observation back to the public data and find the sentence that limits extrapolation."
+          }
+        ]
+      },
+      {
+        "id": "portfolio-1",
+        "title": "Results information",
+        "badge": "Environmental record review",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Open the WQX reference material and identify the fields behind site, date, indicator, result unit and status. Build a glossary with five traceable entries."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Choose a small, already published environmental extract. Note which result rows have a documented unit and location. Keep extracts unchanged and flag exceptions separately."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a comparability matrix between two published summaries. Use their recorded sampling periods and units and mark any unverified overlap. Write a two-sentence description of what can be compared."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create an archive with the source links and a review queue for unclear records. Check that a reader can distinguish which flags originate in the source and which are questions you added."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check your interest in the work and your tolerance for its bottlenecks",
+    "summary": "Try an ecological evidence note or an environmental result note. Treat the setting and the review schedule as separate choices.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Read a survey boundary",
+        "summary": "Explain which area a vegetation count covers and what is outside it. Sketch how you would communicate that on a map.",
+        "interviewQuestions": [
+          "What reference lets your readers check the sites shown in a vegetation summary?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleA",
+        "label": "Explain timing and effort",
+        "summary": "Identify when two observations can be described side by side and when different visits change what their counts mean.",
+        "interviewQuestions": [
+          "Which effort details are required before your team reports a comparison?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Use a result dictionary",
+        "summary": "Trace a public record to its field definitions, including reporting unit, location and any flag.",
+        "interviewQuestions": [
+          "What quality code causes a result to be held for review?"
+        ]
+      },
+      {
+        "id": "skill-4",
+        "track": "roleB",
+        "label": "Write a precise review request",
+        "summary": "Name the missing evidence and why it matters. Give the next reviewer enough information to identify the source row.",
+        "interviewQuestions": [
+          "Who receives a question about a location or unit discrepancy and tracks the resolution?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "work-1",
+        "track": "roleA",
+        "label": "Site schedules",
+        "summary": "Consider transport, walking, exposure to weather and how late a site schedule can change.",
+        "interviewQuestions": [
+          "What happened to the workday during the last canceled visit?"
+        ]
+      },
+      {
+        "id": "work-2",
+        "track": "roleA",
+        "label": "Evidence cleanup",
+        "summary": "Determine how much control you have over follow-up when a field record is incomplete or delayed.",
+        "interviewQuestions": [
+          "Which missing inputs would I be expected to chase myself?"
+        ]
+      },
+      {
+        "id": "work-3",
+        "track": "roleB",
+        "label": "Quality queues",
+        "summary": "Check the volume of scheduled result review, after-hours coverage and the time available for hard cases.",
+        "interviewQuestions": [
+          "How do you staff the queue when release deadlines and exceptions coincide?"
+        ]
+      },
+      {
+        "id": "work-4",
+        "track": "roleB",
+        "label": "Access restrictions",
+        "summary": "Ask whether record access requires being at a particular site, qualification or credential.",
+        "interviewQuestions": [
+          "Which review tasks can the employee do and which have to be escalated?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring one report example from the work you want and ask who verified the location, units and release."
+    ],
+    "crossTrackNote": "A candidate can enjoy auditing evidence and prefer a field schedule. Think about the work product and the schedule before making a single decision.",
+    "offlinePrintHint": "Save the question you want to ask about the reporting queue or the survey schedule."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Can these two shoreline records share a chart?",
+    "summary": "Choose one track for five minutes. This is a desk-only comparison of completed observations. Public material supplies the field concepts. The two records and team permissions below are simulated.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Original reference: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "EPA Water Quality Data",
+        "href": "https://www.epa.gov/waterdata/water-quality-data",
+        "note": "The page describes WQX data sharing and the public Water Quality Portal."
+      }
+    ],
+    "factSummaryHeading": "Offline exercise card: ",
+    "factSummary": "Public reference. The Water Quality Portal brings records together from monitoring organizations. A result needs its own station and date context.\n\nSimulated review card. A north-shore vegetation report records two June visits, on June 5 and June 19, and notes less visible cover at the second visit. A report of an environmental microbial indicator says June but lacks a monitoring location and exact date. Under this team's rules, the ecology lead clears the vegetation note for release by the survey writer. The monitoring supervisor clears any correction for release by the record steward.",
+    "taskA": {
+      "title": "Track A · ecological scope",
+      "instruction": "Write one observed change, the visits behind it, the limit of the comparison and what would permit the records to be reviewed together. State the vegetation note's release route."
+    },
+    "taskB": {
+      "title": "Track B · results review",
+      "instruction": "Write a request to resolve the missing record fields, preserve the reported period, and explain what a confirmed location would and wouldn't establish. State the correction's review and release route."
+    },
+    "rubricTitle": "Check your handoff",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Choose one track. Meet both common checks and both checks for your track.",
+    "rubricItems": [
+      "Common: Identify the June 5 and June 19 north-shore records and the microbial report's June period.",
+      "Common: Keep the cause unresolved and the reports separate pending location and date evidence.",
+      "Track A: Describe less visible cover as a survey observation without assuming a wider effect.",
+      "Track A: Distinguish vegetation clearance and release.",
+      "Track B: Request the missing monitoring location and exact date, and explain why a match would not show causation.",
+      "Track B: Distinguish correction approval and release."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "On the north shore, there was less visible cover on June 19 than on June 5. That is a difference between the two survey observations. The environmental microbial report is labeled June, with location and exact date unknown, so I would leave it off the chart. Matching station and date evidence would allow a comparison review and leave the cause unresolved. I would give the note to the ecology lead. The survey writer can release it after clearance.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "I would ask the record steward for the June indicator's monitoring location and exact date and keep the original entry. The vegetation note concerns June 5 and June 19 on the north shore. Until the location and timing can be checked I would keep the reports separate. Even matching metadata would not establish the cause of the vegetation change. The monitoring supervisor clears the correction and then the record steward can release the revised entry."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Pick the comparison you still need or carry your paper note into the next conversation.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore your interest in direct observation, analysis or documentation.",
+        "purposeHint": "Find a work activity you want to try.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Check preferences for field work and structured results review, including different schedules.",
+        "purposeHint": "Use this when the setting or work style is your open question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Put two job profiles side by side",
+        "description": "Compare an environmental technician or a clinical laboratory role to see how the job duties change.",
+        "purposeHint": "Use it when you have another title on your shortlist.",
+        "ctaLabel": "Compare two jobs",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your next step",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Prepare for your next conversation",
+        "description": "Record the site duties, report approvals and shift terms you need to verify.",
+        "purposeHint": "Use this when you already know what you want to verify.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Biologist",
+        "href": "/en/career/jobs/biologists"
+      },
+      {
+        "label": "Microbiologist",
+        "href": "/en/career/jobs/microbiologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Do all biologists have to work outdoors, and all microbiologists in a lab?",
+      "answer": "No. Biology work can include field science, indoor evidence review or both. Microbiology can include computer-based examination of environmental or quality records as well as lab work. Read the actual position duties. A wetlands monitoring group and a clinical results group will have different assignments and authorizations even if both hire microbiologists."
+    },
+    {
+      "id": "transfer",
+      "question": "Can a biologist move into environmental microbiology work?",
+      "answer": "Yes, if you add skills in interpreting the source's microbial measures and review workflow to your existing evidence training. Start by documenting the meaning of a measure in a published environmental record and explaining who owns the unresolved metadata. Clinical roles are a separate decision, because site authority and individual requirements can change what work you may do."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare a salary with a role that pays shift differentials?",
+      "answer": "Break both contracts into guaranteed pay, any differential and contributions outside cash. A premium is worth its scheduled paid hours, which can change when rotation changes. Check whether a level increase recognizes investigation of flagged results, responsibility for a comparable survey or permission to review a defined class of records. Avoid repetitive data entry if the position offers no access to interpretation or substantive review. In the same metro and at the same level, estimate actual paid weeks, travel, premium hours, base and benefits before comparing."
+    },
+    {
+      "id": "automation",
+      "question": "What can record tools automate in 2026?",
+      "answer": "Database joins can surface stations that fail to match, and a LIMS can store values and review states in a configured workflow. Software can group public results by documented field and flag missing labels. A person still has to decide whether observations share a reporting definition and whether the combined interpretation is supported. A tool flag is an input to review. It doesn't clear a result for publication."
+    },
+    {
+      "id": "clinical",
+      "question": "Does a microbiology degree let me issue clinical results?",
+      "answer": "The degree may be relevant to an employer, but issuing covered clinical results depends on the duties, the site and who may perform or review the work. California offers specific laboratory personnel licenses. Washington regulates covered testing sites under its Medical Test Site program. Ask the employer to identify the role, the governing credentials and the responsible reviewer for the tasks in the offer."
+    },
+    {
+      "id": "portfolio",
+      "question": "What should I put in my portfolio without access to a laboratory?",
+      "answer": "Start from existing public records. For ecology, present a logged source and a bounded finding about an observed habitat. For environmental microbiology, give a traceable description of a reported indicator and a clear rule for holding a comparison when a source field is absent. A reviewer can evaluate the judgment in a well-documented record without seeing you perform lab work."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "jobs",
+      "title": "Occupations, preparation and wage tables",
+      "links": [
+        {
+          "label": "O*NET: Biologist",
+          "href": "https://www.onetonline.org/link/summary/19-1029.04",
+          "note": "Occupation-level tasks, job titles and Job Zone."
+        },
+        {
+          "label": "O*NET: Microbiologist",
+          "href": "https://www.onetonline.org/link/summary/19-1022.00",
+          "note": "Occupation-level tasks, job titles and Job Zone."
+        },
+        {
+          "label": "O*NET preparation: Biologist",
+          "href": "https://www.onetonline.org/link/summary/19-1029.04#JobZone",
+          "note": "Preparation categories apply to the O*NET specialty."
+        },
+        {
+          "label": "O*NET preparation: Microbiologist",
+          "href": "https://www.onetonline.org/link/summary/19-1022.00#JobZone",
+          "note": "Experience and training scope."
+        },
+        {
+          "label": "BLS OEWS survey notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "May 2025 wage definition, coverage and exclusions."
+        },
+        {
+          "label": "BLS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Interpreting the distributions and median."
+        },
+        {
+          "label": "National wage table for Biologist",
+          "href": "https://www.onetonline.org/link/localwages/19-1029.04",
+          "note": "May 2025 BLS residual SOC 19-1029."
+        },
+        {
+          "label": "California wage table for Biologist",
+          "href": "https://www.onetonline.org/link/localwages/19-1029.04?st=CA",
+          "note": "Same occupation or parent scope as the national table."
+        },
+        {
+          "label": "New York wage table for Biologist",
+          "href": "https://www.onetonline.org/link/localwages/19-1029.04?st=NY",
+          "note": "Same occupation or parent scope as the national table."
+        },
+        {
+          "label": "National wage table for Microbiologist",
+          "href": "https://www.onetonline.org/link/localwages/19-1022.00",
+          "note": "May 2025 BLS detailed SOC."
+        },
+        {
+          "label": "California wage table for Microbiologist",
+          "href": "https://www.onetonline.org/link/localwages/19-1022.00?st=CA",
+          "note": "Same occupation or parent scope as the national table."
+        },
+        {
+          "label": "New York wage table for Microbiologist",
+          "href": "https://www.onetonline.org/link/localwages/19-1022.00?st=NY",
+          "note": "Same occupation or parent scope as the national table."
+        },
+        {
+          "label": "Federal Student Aid: compare aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Costs, grant aid, earned income and loans belong on separate lines."
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "Work materials, tools and authority",
+      "links": [
+        {
+          "label": "BLS Microbiologists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/microbiologists.htm",
+          "note": "Education and workplace."
+        },
+        {
+          "label": "EPA Water Quality Data",
+          "href": "https://www.epa.gov/waterdata/water-quality-data",
+          "note": "WQX and partner submissions."
+        },
+        {
+          "label": "Water Quality Portal",
+          "href": "https://www.waterqualitydata.us/portal/",
+          "note": "Public environmental data discovery."
+        },
+        {
+          "label": "USA-NPN Observational Data",
+          "href": "https://www.usanpn.org/data/observational",
+          "note": "Public plant records."
+        },
+        {
+          "label": "pandas merge",
+          "href": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.merge.html",
+          "note": "Source indicators and validation."
+        },
+        {
+          "label": "CMS CLIA",
+          "href": "https://www.cms.gov/medicare/quality/clinical-laboratory-improvement-amendments",
+          "note": "Covered human laboratory testing."
+        },
+        {
+          "label": "California laboratory personnel",
+          "href": "https://www.cdph.ca.gov/Programs/OSPHLD/LFS/Pages/ClinicalLaboratoryPersonnel.aspx",
+          "note": "Professional license categories."
+        },
+        {
+          "label": "Washington Medical Test Sites",
+          "href": "https://doh.wa.gov/licenses-permits-and-certificates/facilities-z/medical-test-sites-mts/licensing-information",
+          "note": "Facility license and personnel forms."
+        }
+      ]
+    }
+  ]
+}

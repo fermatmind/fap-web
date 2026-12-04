@@ -1,0 +1,622 @@
+{
+  "pairId": "hosts-and-hostesses-restaurant-lounge-and-coffee-shop-vs-meeting-convention-and-event-planners",
+  "locale": "en",
+  "title": "Restaurant Host vs. Event Planner: Seating Guests or Coordinating the Whole Event?",
+  "shortTitle": "Restaurant Host vs. Event Planner",
+  "description": "Compare guest seating with event coordination, pay, entry routes and a real venue chart in a five-minute exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A group reaches the door just as the next session is about to start. The host checks the waitlist and which tables are ready; the event planner checks how a seating change affects catering, the agenda and the people who must approve it. Choose hosting if you enjoy a visible, immediate handoff between guests and a service team. Explore planning if you prefer building a coordinated plan across a longer timeline and revising it as needs change. Some openings combine duties, so read the actual assignment and authority rather than relying on the title.",
+    "roleA": {
+      "badgeTitle": "Restaurant Host",
+      "riasecLabel": "Holland SEC",
+      "aliases": "Host, hostess, greeter, dining coordinator",
+      "keywords": "Guest arrivals, waitlist, table rotation, service handoff"
+    },
+    "roleB": {
+      "badgeTitle": "Meeting, Convention, and Event Planner",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Event coordinator, conference planner, convention services manager",
+      "keywords": "Venue, catering, vendors, budget, agenda"
+    },
+    "interviewBoundaryTitle": "What would I own?",
+    "interviewBoundaryQuestions": [
+      "Would I manage the arrival list and table rotation, or build the venue and catering plan?",
+      "Who may approve a seating change, a revised event schedule or additional spending?"
+    ],
+    "riasecBoundaryNote": "The Holland badges rank the top three dimensions of the six-axis FermatMind interest vectors. Interests are prompts for exploration, not a measure of ability, hiring suitability or authority."
+  },
+  "topology": {
+    "title": "One group, two work cycles",
+    "summary": "In a simulated group meal, a host and a planner use the same headcount for different decisions. The organization and venue determine the real approval and execution assignments.",
+    "ariaLabel": "Guest count and seating information move from host to planner and back after a decision.",
+    "leftZoneTitle": "Host: the arrival",
+    "leftSteps": [
+      {
+        "title": "Confirm the count",
+        "detail": "Check the party size, waiting list and available seating information."
+      },
+      {
+        "title": "Report the seating status",
+        "detail": "Tell the planner or shift lead what is ready and what remains uncertain."
+      },
+      {
+        "title": "Seat under the plan",
+        "detail": "Use the approved arrangement and report mismatches to the designated lead."
+      }
+    ],
+    "centerZoneTitle": "Shared count",
+    "upperBridge": {
+      "title": "Host to planner",
+      "line1": "Guest count",
+      "line2": "Seating status"
+    },
+    "lowerBridge": {
+      "title": "Planner to host",
+      "line1": "Approved plan",
+      "line2": "Updated instructions"
+    },
+    "rightZoneTitle": "Planner: the event",
+    "rightSteps": [
+      {
+        "title": "Review the event",
+        "detail": "Compare headcount, agenda, venue and meal requirements."
+      },
+      {
+        "title": "Propose options",
+        "detail": "Describe layout, cost and schedule implications to the decision maker."
+      },
+      {
+        "title": "Coordinate after approval",
+        "detail": "Confirm venue and catering instructions, then share the agreed version."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the welcome",
+    "summary": "Both roles serve guests, but the immediate product and time horizon differ. Employers can combine responsibilities; ask to see the duties and the person who signs off on changes.",
+    "roleAColumn": "Restaurant Host",
+    "roleBColumn": "Meeting, Convention, and Event Planner",
+    "expandButtonLabel": "Show 3 more dimensions: Tools, Entry and Authority",
+    "collapseButtonLabel": "Hide 3 extra dimensions",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core deliverable",
+        "roleA": "Keep arrivals intelligible: greet guests, check a reservation or waitlist, assign an appropriate table and tell the service team about changes. A useful seating record shows party size and status so a colleague can continue the handoff. The specific restaurant sets the rotation and escalation rules.",
+        "roleB": "Translate a client or organization’s requirements into a workable event plan: venue, catering, attendees, budget, suppliers and timing. The output may include a run of show and an updated task list, with decisions and changes visible to the people carrying them out.",
+        "defaultVisible": true
+      },
+      {
+        "id": "venue",
+        "dimension": "Employers and settings",
+        "roleA": "Restaurants, lounges and coffee shops employ hosts. A hotel dining room or a private dining operation may combine greeting with phone, reservation or other service tasks. Read the actual posting to distinguish a door role from a broader service position.",
+        "roleB": "Events may be produced for businesses, associations, hotels, venues or other clients. A meeting, conference or convention can involve different suppliers and longer lead times. The planner’s role may cover a single event or several projects; ask about the actual portfolio and support.",
+        "defaultVisible": true
+      },
+      {
+        "id": "service",
+        "dimension": "Flow and deadlines",
+        "roleA": "The work is anchored in current arrivals and available tables. A clear estimate depends on accurate information from servers and the shift lead; a host should not invent a table-ready time. Guest requests can require a practical adjustment while keeping the service team informed.",
+        "roleB": "The planner works backward from program milestones, venue access and supplier deadlines. A change in attendance can affect room setup, catering quantities, registration, signs and costs. The planner records dependencies and asks the person with authority to choose an option.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "Decisions and coordination",
+        "roleA": "A host may use an approved table rotation and report a count or a seating constraint. A different person may approve exceptions, discounts or a change to the event plan. The employer’s allocation of responsibility matters more than the job title.",
+        "roleB": "O*NET lists negotiating and coordination among planner tasks, but a particular planner’s spending and contract authority depend on the organization. A proposed layout is not a confirmed booking; the venue and designated client or manager must confirm the actual arrangement.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and trade-offs",
+        "roleA": "Standing, walking, busy arrival periods and face-to-face complaints can make a shift physically and emotionally demanding. Ask about breaks, expected standing time, weekend schedules and how a lead supports a difficult guest interaction. An appealing service environment still needs a workable schedule.",
+        "roleB": "Planning combines desk work, supplier conversations and possible on-site event work. Deadlines, revisions, travel or evenings can disrupt a predictable week, while responsibility may extend beyond a single shift. Ask for a recent event schedule, paid travel terms and the support available when plans change.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Front-line tools and materials",
+        "roleA": "A reservation system or paper waitlist, table map, menus and server rotation record connect the guest at the door with the dining room. The host verifies the current status with the team; a stale screen does not establish that a table is ready.",
+        "roleB": "A venue capacity chart, budget worksheet, catering order, vendor contact list and run of show connect requirements with delivery. Version dates and owners make a plan useful. Software can organize information, but the venue and authorized decision maker determine whether the plan may be used.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and development",
+        "roleA": "BLS lists no formal educational credential and short-term on-the-job training as typical for this occupation. A paid role can let a newcomer practice guest communication and table rotation. Training, schedule and extra tasks vary by employer; this is not a promise that every opening has no requirements.",
+        "roleB": "BLS identifies a bachelor’s degree as typical for planners, not as a universal legal condition. A hospitality or event support role can provide relevant evidence alongside education. Build a sample timeline and budget, then compare tuition after grants, borrowing and paid experience during study.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Credentials and scope",
+        "roleA": "Food handler requirements depend on actual duties and local rules. California material includes hosts who handle food; greeting or seating alone does not establish that every host is covered. An employer must identify the tasks, facility and requirements before the worker relies on a card.",
+        "roleB": "A planner title alone does not establish a nationwide food-handler requirement. A planner who also handles unpackaged food or food-contact equipment may fall within a state’s food employee rules. A voluntary event credential may signal knowledge but does not approve a floor plan or replace the venue’s authorization.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When 72 guests need a meal",
+    "summary": "In this simulated event, the group count is 72 and the team consults a public convention-center capacity chart. The example illustrates a handoff, not an actual booking.",
+    "triggerLabel": "The question: ",
+    "triggerBody": "The chart lists room 101 at 60 banquet seats and the combined rooms 101–102 at 80 banquet or 90 classroom seats. Room availability, the final floor plan and approval are unknown. The organizer is the designated decision maker for this exercise.",
+    "triggerCaveat": "A listed capacity is not a reservation, a venue approval or proof that a particular layout is safe and available.",
+    "rows": [
+      {
+        "stage": "Arrival information",
+        "roleLabel": "Restaurant Host",
+        "tone": "roleA",
+        "verifiedFacts": "The exercise has 72 attendees and room 101 has 60 charted banquet seats.",
+        "openGaps": "The actual room assignment and the number of tables ready have not been confirmed.",
+        "actionAndApproval": "The host reports the headcount and 12-seat shortfall to the designated lead, without promising unapproved tables."
+      },
+      {
+        "stage": "Option review",
+        "roleLabel": "Meeting, Convention, and Event Planner",
+        "tone": "roleB",
+        "verifiedFacts": "The combined rooms are listed at 80 banquet and 90 classroom seats.",
+        "openGaps": "Availability, service arrangement, cost, accessibility and the venue’s actual approved setup remain unknown.",
+        "actionAndApproval": "The planner proposes a banquet configuration to the organizer and seeks the venue’s confirmation. A proposal is not an approved arrangement."
+      },
+      {
+        "stage": "Communicate the decision",
+        "roleLabel": "Organizer and venue",
+        "tone": "roleA",
+        "verifiedFacts": "A decision and venue confirmation are separate from a chart entry.",
+        "openGaps": "The team needs the confirmed layout and instructions for its particular event.",
+        "actionAndApproval": "The organizer decides, the venue confirms the arrangement, and authorized staff share the approved instructions with the host and catering team."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the handoff can close",
+    "recoveryAcceptanceCriteria": "For this simulation, record the organizer’s decision, the venue’s confirmation of the actual layout, the final count and the version communicated to the host and catering team. Until those items are confirmed, keep the plan open and identify the person following up.",
+    "defenseLayerNote": "The public chart distinguishes banquet rounds of ten from classroom seating. Their numerical capacities support a comparison, not a claim that either setup is available or approved for a particular meal."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry costs and food-handling boundaries",
+    "summary": "National occupational distributions establish a useful baseline; the pay in an offer also depends on paid hours, duties and the employer’s terms.",
+    "salaryHeading": "What the wage numbers do and do not say",
+    "salaryBody": "The May 2025 national employee estimates overlap: the host 90th percentile, $43,990, is above the planner 10th percentile, $36,830. In 10th / 25th / median / 75th / 90th order, hosts earn $22,340 / $27,570 / $31,200 / $36,250 / $43,990 and planners $36,830 / $46,970 / $61,160 / $78,790 / $101,700. For the same May 2025 employee series, California medians are $36,640 for hosts and $71,120 for planners; Texas medians are $27,080 and $57,470, respectively. State figures describe different labor markets, not individual offers. These are separate precise occupational categories for the same year, country and annual unit. The $29,960 difference between medians is descriptive of the two employee distributions, not a matched-person premium or expected starting gap. OEWS describes covered wage and salary workers, excludes self-employed workers and overtime premiums and benefits; annualized figures do not promise a host full-time hours.\n\nA host offer can specify an hourly rate, variable scheduled hours, tips or tip-sharing where lawful and employer benefits. A planner offer can state salary or hourly pay, a contingent bonus and travel terms. No component is automatic. The typical host route can start paid work earlier; the typical planner education path may involve tuition, grants, living expenses and borrowing, though a person may also work while studying. For illustration, assume a host earns $20,000 each year, while a planner spends two unpaid years studying and earns $40,000 in each of the next three years, with $25,000 in net tuition paid without borrowing. By year five, gross earnings less tuition total $100,000 and $95,000, respectively. These assumptions are not predictions and omit taxes and living costs. For your own comparison subtract yearly living expenses and loan payments, and use explicit assumptions for future pay; work during school, grants and interest can change the result.\n\nCompare same-city offers at similar responsibility using guaranteed base and realistic paid hours. List tips, bonus, overtime, employer benefits, paid leave, commute, travel and training costs separately. Check whether a pay grade recognizes independent guest-flow responsibility, supplier coordination, budget ownership or credentials. Ask whether a new starter can learn seating decisions or participate in a real event plan rather than only copying names or formatting lists; the useful evidence and advancement path matter alongside the first rate.",
+    "certs": [
+      {
+        "name": "California food handler card",
+        "officialScope": "Los Angeles County explains that food handlers include people involved in preparation, storage or service of food, including hosts who handle food.",
+        "workplaceBoundary": "A host or planner title alone does not establish coverage. Facility type, actual duties and relevant exceptions matter; verify the current requirement with the employer and local health authority.",
+        "verificationTips": "Read the current county guidance and identify the food-handling tasks before selecting a training program.",
+        "officialLinks": [
+          {
+            "label": "Los Angeles County food handler card",
+            "href": "https://publichealth.lacounty.gov/eh/docs/permit/food-facility-information-packet.pdf#page=5",
+            "note": "Food preparation, storage and service, including hosts who handle food."
+          }
+        ]
+      },
+      {
+        "name": "Texas food handler training",
+        "officialScope": "Texas DSHS describes training for food employees, including people working with unpackaged food, food equipment, utensils or food-contact surfaces, generally within 30 days of employment.",
+        "workplaceBoundary": "The agency lists exceptions, including certified food managers, establishments serving only prepackaged food and some supervised categories. It does not say all hosts and planners need the same credential.",
+        "verificationTips": "Match the actual tasks and establishment to the state FAQ and check local requirements.",
+        "officialLinks": [
+          {
+            "label": "Texas food handler FAQ",
+            "href": "https://www.dshs.texas.gov/licensing-food-handler-training-programs/frequently-asked-questions-food-handler-education-or-training-programs",
+            "note": "Food employee definition, training and exemptions."
+          }
+        ]
+      },
+      {
+        "name": "Event education and professional credentials",
+        "officialScope": "BLS describes a bachelor’s degree as typical entry education for meeting, convention and event planners; this is an occupational description, not a universal license.",
+        "workplaceBoundary": "An employer may request a credential or experience. A certificate does not itself approve a contract, food service or venue layout.",
+        "verificationTips": "Check the employer’s entry requirements and the credential issuer’s eligibility and costs before enrolling.",
+        "officialLinks": [
+          {
+            "label": "BLS event planner outlook",
+            "href": "https://www.bls.gov/ooh/business-and-financial/meeting-convention-and-event-planners.htm",
+            "note": "Work, education and occupational outlook."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four offer questions",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Base and hours",
+        "question": "What is the guaranteed rate, expected paid schedule and overtime treatment?"
+      },
+      {
+        "label": "Review and level",
+        "question": "Which guest-flow or event responsibilities affect the grade and review?"
+      },
+      {
+        "label": "Substantive work",
+        "question": "Will a beginner practice a seating decision or contribute to a real event plan with supervision?"
+      },
+      {
+        "label": "Total package",
+        "question": "How are tips, bonuses, benefits, travel and training costs treated?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day sample without a login",
+    "summary": "Choose one track. Use public sources and invented names, counts and situations on paper or in a local file. Do not book a venue, contact customers or include private information. A portfolio demonstrates reasoning and communication; it is not a credential or a guarantee of work.",
+    "tracks": [
+      {
+        "id": "host",
+        "title": "Guest-flow portfolio",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Input: the O*NET host task list. Make a one-page map of six tasks grouped into greeting, seating and communication. Acceptance: identify the source task for each line and mark one decision whose local approval you would need to confirm. Explain which tasks interest you and which would need practice."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Input: the public Tampa capacity chart. Create a paper comparison of four room-and-layout entries, each with its named setup and charted capacity. Acceptance: a reader can locate all four figures on the chart, and your sheet states that a capacity is not a booking or an approved floor plan."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Input: O*NET host tasks and a made-up list of six parties. Create a waitlist and a table rotation with party sizes, arrival order and a status column. Acceptance: every invented party appears once, no guest names or private details are used, and an unresolved seating request is visibly handed to a lead."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Input: the Los Angeles County and Texas food-handler guidance. Write a two-state decision checklist for an invented host who may also serve food. Acceptance: distinguish the actual duties, establishment and possible exceptions from job title, cite both official sources, and leave the final legal determination to the responsible authority."
+          }
+        ]
+      },
+      {
+        "id": "planner",
+        "title": "Event coordination portfolio",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Input: O*NET planner tasks. Create an event brief with objectives, participants, venue, catering and two open decisions. Acceptance: connect four fields to listed occupational tasks and identify an organizer who approves the plan. Use a fully invented event and no real customer details."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Input: the Tampa chart. Compare three different rooms and two layout types in a decision table for an invented audience size. Acceptance: copy each capacity accurately, calculate the spare or missing seats, and label availability, pricing and floor-plan approval as unknown. Do not contact the venue."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Input: O*NET planner tasks and your invented event brief. Build a run of show with at least six timed milestones, an owner and a dependency for each. Acceptance: include venue access, catering handoff and guest arrival, and mark every time as an assumption rather than a real reservation."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Input: your brief, capacity table and run of show. Prepare a one-page decision memo with two layout options, an estimated budget structure using invented amounts, unresolved questions and an approval line. Acceptance: calculations add up, assumptions are labeled, the decision owner is named, and no option is described as booked or approved."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the skills from the conditions",
+    "summary": "Select what you want to practice, then independently consider working conditions. These are prompts, not a combined score or a hiring prediction.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "count",
+        "track": "roleA",
+        "label": "Track arrivals",
+        "summary": "Keep party size, status and handoff clear.",
+        "interviewQuestions": [
+          "Who checks the waitlist and table rotation?"
+        ]
+      },
+      {
+        "id": "service",
+        "track": "roleA",
+        "label": "Communicate with service staff",
+        "summary": "Explain a seating constraint without promising unconfirmed timing.",
+        "interviewQuestions": [
+          "How does the host get a table-ready update?"
+        ]
+      },
+      {
+        "id": "plan",
+        "track": "roleB",
+        "label": "Build a timeline",
+        "summary": "Connect venue, catering and attendee milestones.",
+        "interviewQuestions": [
+          "Which part of an event plan would a beginner own?"
+        ]
+      },
+      {
+        "id": "change",
+        "track": "roleB",
+        "label": "Explain an option",
+        "summary": "Show an estimate, uncertainty and a decision owner.",
+        "interviewQuestions": [
+          "Who reviews a proposed budget or layout change?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "standing",
+        "track": "roleA",
+        "label": "Standing and guest contact",
+        "summary": "Consider time on your feet and handling a queue.",
+        "interviewQuestions": [
+          "How are breaks and difficult guest situations handled?"
+        ]
+      },
+      {
+        "id": "shift",
+        "track": "roleA",
+        "label": "Shift timing",
+        "summary": "Compare evening and weekend shifts with your availability.",
+        "interviewQuestions": [
+          "What schedule and paid hours were offered recently?"
+        ]
+      },
+      {
+        "id": "deadlines",
+        "track": "roleB",
+        "label": "Project deadlines",
+        "summary": "Consider revisions and competing event dates.",
+        "interviewQuestions": [
+          "How many projects does the team support at once?"
+        ]
+      },
+      {
+        "id": "travel",
+        "track": "roleB",
+        "label": "On-site work and travel",
+        "summary": "Consider event-day hours and paid travel.",
+        "interviewQuestions": [
+          "How are event-day hours, travel and time off arranged?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring an actual opening and mark its deliverable, decision owner and working conditions."
+    ],
+    "crossTrackNote": "Guest-flow experience can inform event planning; planning experience can help explain a group’s requirements. Neither transfers approval authority automatically.",
+    "offlinePrintHint": "Save the questions and record each employer’s answers separately."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a seating decision in five minutes",
+    "summary": "Choose one track and work on paper. Use the real capacity chart and the simulated 72-person meal below. Do not contact a venue, make a booking or use real guest information.",
+    "publicLinksHeading": "Public source: ",
+    "publicLinks": [
+      {
+        "label": "Tampa Convention Center capacity chart",
+        "href": "https://www.tampa.gov/sites/default/files/document/2023/room_capacities_6-26-23.pdf",
+        "note": "Page 2, room 101 and combined 101–102."
+      }
+    ],
+    "factSummaryHeading": "Exercise facts: ",
+    "factSummary": "A 72-person group needs a seated meal. The public chart lists room 101 at 60 banquet seats and 60 classroom seats. Combined rooms 101–102 are listed at 80 banquet and 90 classroom seats. Banquet is rounds of ten; classroom is a different layout.\n\nThe organizer is the designated decision maker in this simulation. Whether rooms can be combined or booked, and whether the venue approves the actual floor plan, remain unknown. The printed capacity does not prove availability, accessibility or approval.",
+    "taskA": {
+      "title": "Track A: host handoff",
+      "instruction": "Report the count and room 101 banquet shortfall. Tell the lead the seating status, and identify what must be confirmed before using a changed arrangement."
+    },
+    "taskB": {
+      "title": "Track B: planner option",
+      "instruction": "Compare the two combined-room layouts, propose a meal arrangement to the organizer and identify the venue confirmation needed before issuing instructions."
+    },
+    "rubricTitle": "Check your response",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Meet both shared checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Both: Use the 72-person count and charted capacities without claiming a booking.",
+      "Both: Name the organizer’s decision and venue confirmation as unresolved before execution.",
+      "Track A: Report the 12-seat shortfall in room 101 banquet.",
+      "Track A: Communicate the count and seating status without promising unapproved tables.",
+      "Track B: Calculate combined banquet surplus 8 and classroom surplus 18.",
+      "Track B: Propose banquet for the meal and seek the organizer’s decision and venue confirmation."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "The group has 72 people, but room 101’s charted banquet capacity is 60, leaving 12 without seats. I would tell the organizer the count and the seating shortfall and keep the arrival team informed that the current plan does not seat everyone. I would not direct all guests into another room or promise tables yet. The organizer must decide on an alternative and the venue must confirm availability and the actual layout before the team uses it.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "For 72 guests, room 101 banquet is short by 12. The chart lists combined rooms 101–102 at 80 banquet seats, eight spare, and 90 classroom seats, 18 spare. I would propose the combined banquet layout for the seated meal rather than assume classroom seating serves the same purpose. The organizer needs to decide, and the venue must confirm availability, the combined-room configuration and the actual floor plan before I issue a revised seating instruction."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Choose the tool that answers your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore six interest dimensions and activities to try.",
+        "purposeHint": "Start here if your direction is still open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on activities, work style and conditions.",
+        "purposeHint": "Use this when working conditions are your question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put another pair of career profiles side by side.",
+        "purposeHint": "Use this for an adjacent role on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record actions",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Keep interview questions",
+        "description": "Record duties, conditions and evidence to check.",
+        "purposeHint": "Use this when you are ready to follow up.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Restaurant Host",
+        "href": "/en/career/jobs/hosts-and-hostesses-restaurant-lounge-and-coffee-shop"
+      },
+      {
+        "label": "Meeting, Convention, and Event Planner",
+        "href": "/en/career/jobs/meeting-convention-and-event-planners"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare the pay and growth in these jobs?",
+      "answer": "Compare how an offer pays you and what work it lets you learn. A host offer may include hourly pay, scheduled hours and lawful tip-sharing; a planner offer may include salary, a contingent bonus and travel arrangements. Check whether the employer includes guest-flow responsibility, vendor coordination, budget ownership or a relevant credential in grades and reviews; none guarantees a raise. A role limited to copying a waitlist or formatting event documents may offer less evidence of independent decisions than supervised substantive work. For same-city, similar-level offers, calculate guaranteed base using realistic paid hours and list tips, overtime and contingent bonus separately. Add benefits, paid leave, commuting, travel and training costs, then compare again without uncertain extras."
+    },
+    {
+      "id": "entry",
+      "question": "Can a restaurant host move into event planning?",
+      "answer": "Yes. Host experience provides evidence of guest communication, counts and handoffs. Add a simulated event brief, supplier timeline, budget and a decision memo showing how a change affects the event. BLS identifies a bachelor’s degree as typical for planners, while a particular employer may accept a different combination of education and experience. Compare the net price of study, grants, borrowing, paid hours during training and the responsibilities available in an entry event job. Experience does not automatically grant contract or budget approval."
+    },
+    {
+      "id": "education",
+      "question": "Do I need a degree to become a host or planner?",
+      "answer": "A degree is not a universal legal condition for either occupation in the sources used here. BLS describes no formal educational credential and short-term on-the-job training as typical for hosts, and a bachelor’s degree as typical for planners. Typical entry requirements describe an occupation, not every job advertisement. Check the actual role, whether training is paid, and the qualifications requested by that employer."
+    },
+    {
+      "id": "food",
+      "question": "Does either job require a food handler card?",
+      "answer": "It depends on the actual food work and jurisdiction. California guidance includes hosts who handle food in food facilities; Texas defines food employees by contact with unpackaged food, equipment, utensils or food-contact surfaces and lists exceptions. A job title by itself does not establish whether either worker is covered. Check the establishment, duties, local rules and current agency guidance before treating a credential as required."
+    },
+    {
+      "id": "schedule",
+      "question": "Which schedule and environment should I expect?",
+      "answer": "The opening determines the schedule. A host role can involve standing through guest arrivals and evening or weekend shifts; a planner can face event-day hours, travel and deadlines across several suppliers. Ask for a recent schedule, break and travel arrangements, and who supports the employee during a difficult service period. Compare these conditions separately from your interest in the tasks."
+    },
+    {
+      "id": "automation",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "A reservation tool or spreadsheet can organize a waitlist, and a text tool can help draft an agenda from information it is authorized to receive. A person must check the actual headcount, room setup, source and venue instructions; the designated organizer and venue decide and confirm the change. An automated suggestion cannot book or approve a layout by itself. Do not enter private guest or client information into a tool without the organization’s permission."
+    },
+    {
+      "id": "exercise",
+      "question": "What does the five-minute exercise tell me?",
+      "answer": "It lets you compare reporting an immediate seating constraint with proposing an event option. The figures come from a real public chart, while the 72-person scenario and assignments are simulated. It does not measure professional competence or confirm a real venue’s availability. Use the result to choose a longer paper portfolio and interview questions."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupational tasks and wages",
+      "links": [
+        {
+          "label": "O*NET: Restaurant hosts",
+          "href": "https://www.onetonline.org/link/summary/35-9031.00",
+          "note": "2026 occupational tasks and scope."
+        },
+        {
+          "label": "O*NET: Event planners",
+          "href": "https://www.onetonline.org/link/summary/13-1121.00",
+          "note": "2026 occupational tasks and scope."
+        },
+        {
+          "label": "O*NET: Host national wages",
+          "href": "https://www.onetonline.org/link/localwages/35-9031.00",
+          "note": "May 2025 OEWS, annual percentiles."
+        },
+        {
+          "label": "O*NET: Planner national wages",
+          "href": "https://www.onetonline.org/link/localwages/13-1121.00",
+          "note": "May 2025 OEWS, annual percentiles."
+        },
+        {
+          "label": "California host wages",
+          "href": "https://www.onetonline.org/link/localwages/35-9031.00?st=CA",
+          "note": "May 2025 state employee estimates."
+        },
+        {
+          "label": "California planner wages",
+          "href": "https://www.onetonline.org/link/localwages/13-1121.00?st=CA",
+          "note": "May 2025 state employee estimates."
+        },
+        {
+          "label": "Texas host wages",
+          "href": "https://www.onetonline.org/link/localwages/35-9031.00?st=TX",
+          "note": "May 2025 state employee estimates."
+        },
+        {
+          "label": "Texas planner wages",
+          "href": "https://www.onetonline.org/link/localwages/13-1121.00?st=TX",
+          "note": "May 2025 state employee estimates."
+        },
+        {
+          "label": "BLS event planner outlook",
+          "href": "https://www.bls.gov/ooh/business-and-financial/meeting-convention-and-event-planners.htm",
+          "note": "Work, education and occupational outlook."
+        },
+        {
+          "label": "BLS OEWS survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "May 2025 survey scope and wages."
+        },
+        {
+          "label": "BLS percentile wages",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Interpretation of wage percentiles."
+        },
+        {
+          "label": "BLS occupational projections Table 1.2",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Occupational entry education and training."
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "Food handling guidance",
+      "links": [
+        {
+          "label": "Los Angeles County food handler card",
+          "href": "https://publichealth.lacounty.gov/eh/docs/permit/food-facility-information-packet.pdf#page=5",
+          "note": "Food preparation, storage and service, including hosts who handle food."
+        },
+        {
+          "label": "Texas food handler FAQ",
+          "href": "https://www.dshs.texas.gov/licensing-food-handler-training-programs/frequently-asked-questions-food-handler-education-or-training-programs",
+          "note": "Food employee definition, training and exemptions."
+        }
+      ]
+    },
+    {
+      "id": "exercise-source",
+      "title": "Public venue chart",
+      "links": [
+        {
+          "label": "Tampa Convention Center capacity chart",
+          "href": "https://www.tampa.gov/sites/default/files/document/2023/room_capacities_6-26-23.pdf",
+          "note": "Page 2, room 101 and combined 101–102."
+        }
+      ]
+    }
+  ]
+}

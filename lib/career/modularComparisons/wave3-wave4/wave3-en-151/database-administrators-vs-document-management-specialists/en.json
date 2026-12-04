@@ -1,0 +1,614 @@
+{
+  "pairId": "database-administrators-vs-document-management-specialists",
+  "locale": "en",
+  "title": "Database Administrators vs. Document Management Specialists: Which Policy Can You Use After a Restore?",
+  "shortTitle": "Database Administrators vs. Document Management Specialists",
+  "description": "Compare database administrators and document management specialists in the United States, including daily decisions, wages, entry routes and a short paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A purchasing clerk opens the policy portal after an outage and finds two files marked current. The page loads, but the clerk still cannot tell which approval limit applies today. A database administrator can show when the repository returned and which data state it contains. A document management specialist follows the version history and release record to show which policy the purchasing office can actually use. Pick the database route if you want to explain whether a service can come back with trustworthy data. Pick document control if you want to resolve which material is authoritative after copies multiply. The same split matters in a hospital policy migration and in construction drawing control, even when the documents sit behind one interface.",
+    "roleA": {
+      "badgeTitle": "Database Administrators",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Database Administrator, Database Analyst",
+      "keywords": "Database recovery, change review, data integrity, capacity and performance"
+    },
+    "roleB": {
+      "badgeTitle": "Document Management Specialists",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Document Control Manager, Records and Information Management Specialist",
+      "keywords": "Document control, version history, metadata, retention schedules, migration"
+    },
+    "interviewBoundaryTitle": "Two questions that expose the real assignment",
+    "interviewBoundaryQuestions": [
+      "When a restore is complete, which business data do I have to reconcile before the service owner accepts it?",
+      "When two SharePoint files show the same revision label, who owns the register and who can approve the release?"
+    ],
+    "riasecBoundaryNote": "The badges rank the first three activity interests in FermatMind’s occupational RIASEC vector. The separate occupational short codes are CI and CI, respectively. Holland describes interests in activities. Aptitude, credentials and hiring decisions each need their own evidence."
+  },
+  "topology": {
+    "title": "How the work moves between teams",
+    "summary": "Start with a restored procurement policy portal. Follow the evidence each team receives, what it checks and what it can hand over. Someone who likes the inputs to both jobs can use the final sign-off question to identify which responsibility they want.",
+    "ariaLabel": "Three work stages for each occupation and two directions of handoff",
+    "leftZoneTitle": "DBA",
+    "leftSteps": [
+      {
+        "title": "Reconcile the backup record",
+        "detail": "Read the recovery point objective and elapsed-time target alongside the change record. Keep an evidence trail from the snapshot to the system that was observed."
+      },
+      {
+        "title": "Compare application evidence",
+        "detail": "Read the database activity report and the sample reconciliation side by side. Ask the application owner about any transactions that the snapshot cannot establish."
+      },
+      {
+        "title": "Prepare an acceptance report",
+        "detail": "State the data and time observations, identify the named service owner and leave open any unconfirmed business outcome."
+      }
+    ],
+    "centerZoneTitle": "Shared case",
+    "upperBridge": {
+      "title": "Recovery handoff",
+      "line1": "Snapshot identity, elapsed time and recovery gaps",
+      "line2": "The document team checks the publication state"
+    },
+    "lowerBridge": {
+      "title": "Publication handoff",
+      "line1": "Approved edition, effective date and provenance",
+      "line2": "The operations team receives the final acceptance criteria"
+    },
+    "rightZoneTitle": "Document specialist",
+    "rightSteps": [
+      {
+        "title": "Find the authoritative copy",
+        "detail": "Read the register and the version history for the policy that staff actually use. Capture its identifier, approval owner and effective date."
+      },
+      {
+        "title": "Classify derivative material",
+        "detail": "Separate the issued text, a working draft, and a convenience copy. The retention schedule describes records obligations independently of the portal status."
+      },
+      {
+        "title": "Return the usable edition",
+        "detail": "Prepare the record for the policy owner and give the document control lead the approved decision and relevant publication evidence."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would take home",
+    "summary": "Compare the two roles by output, assessment and the work environment you would have to accept. An employer can put related tasks in one job description, so the specific duty matters more than the title alone.",
+    "roleAColumn": "Database Administrators",
+    "roleBColumn": "Document Management Specialists",
+    "expandButtonLabel": "Show 3 more rows: Entry route, Quality checks, and Review authority",
+    "collapseButtonLabel": "Hide entry route, quality checks, and review authority",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core deliverable",
+        "roleA": "A usable database and a recovery or change record that explains what data state was observed, when it became available and which checks still depend on the application owner.",
+        "roleB": "A controlled register that shows which document is current, which copy is the record of an action and what metadata connects it to the decision. Approval to issue the document belongs to the named process owner.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "A PostgreSQL or SQL Server database, the database activity report, the recovery evidence sheet and the change ticket. SQL Server Management Studio is one example of a console for SQL Server work. A surface-level count and a business reconciliation answer separate questions.",
+        "roleB": "SharePoint version history, metadata columns, a release register and a retention schedule. Microsoft Purview can represent records and retention labels. A label or filename is only one piece of evidence when copies have moved between repositories.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Work environment and costs",
+        "roleA": "The cost can be an after-hours maintenance window followed by a handoff the next morning. Work may also include quiet periods of checking small discrepancies. Find out whether storage, cloud support and application teams join after hours and how that time is paid or recorded.",
+        "roleB": "The strain may come from chasing a missing approval across departments while a job site, grant office or quality team waits. Classification cleanup can also involve long, interrupted stretches of comparing nearly identical files. Ask who arbitrates disagreements and who fields requests from the affected users.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and project cycles",
+        "roleA": "Enterprise IT, public agencies and hosted application providers offer different versions of the work. In a migration the emphasis may be version and compatibility evidence. On a long-lived service it can be health, capacity and continuity. New York State’s database specialist series makes the separation between assisting and leading explicit.",
+        "roleB": "Look at agency records programs, capital-project document control and enterprise quality or information governance. A construction deliverable register and a public-records series map are different work products. A migration can temporarily emphasize reconciliation, while a standing records program must keep the evidence findable after the project leaves.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry route",
+        "roleA": "BLS describes a bachelor’s route for database administrators and architects. A support or junior data operations job can let you earn while collecting supervised evidence in reconciliation and incident handoffs. Compare the actual entry duties and credit requirements before counting on a direct jump into administration.",
+        "roleB": "A paid project coordinator, records assistant or document control assistant position can expose you to metadata and controlled release. Read the specific employer’s degree or experience language and check whether the job owns any classification decisions or mainly processes submissions.",
+        "defaultVisible": false
+      },
+      {
+        "id": "quality",
+        "dimension": "Quality checks",
+        "roleA": "A report saying a task completed is a weak promotion example. An evidence sheet that separates elapsed time, recoverable data state, integrity and application acceptance makes your contribution visible.",
+        "roleB": "A batch upload proves throughput. A well-supported exception memo shows why two identical files have different operational status and gives the owner enough evidence to decide which record or version to use.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Review authority",
+        "roleA": "The service owner accepts the database report. An authorized operations lead records the portal disposition under the owner’s decision.",
+        "roleB": "The policy owner approves the controlling edition. The document control lead records the approved publication status for the procurement office.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Who owns the decision on the shared case?",
+    "summary": "A purchasing office is about to rely on a policy portal following a vendor migration. The office knows the old application is reachable again. It still needs a defensible answer about whether the approvals it retrieves match the controlling policy and which changes may be absent.",
+    "triggerLabel": "What the team sees: ",
+    "triggerBody": "The portal returns a newer-looking procurement checklist first, but the signed issue register names an earlier edition. The snapshot identity is known. The document owner has not yet accepted the restored publication state.",
+    "triggerCaveat": "This is a paper example. A verified recovery time and a verified publication state are distinct observations from different reviewers.",
+    "rows": [
+      {
+        "stage": "First evidence",
+        "roleLabel": "DBA",
+        "tone": "roleA",
+        "verifiedFacts": "The database summary identifies the observed state and service time. A sample of records can explain whether the restored application broadly matches its source at that timestamp.",
+        "openGaps": "The sample leaves open whether the checklist had been approved after the evidence cutoff or whether it belonged to a separate release path.",
+        "actionAndApproval": "The service owner accepts the database report. An authorized operations lead records the portal disposition under the owner’s decision."
+      },
+      {
+        "stage": "Second evidence",
+        "roleLabel": "Document specialist",
+        "tone": "roleB",
+        "verifiedFacts": "The release register and whether the exact edition was approved support the current-use decision. The specialist records the recovery snapshot as provenance.",
+        "openGaps": "The current-use review leaves open retention classification and later approvals that the snapshot could have missed.",
+        "actionAndApproval": "The policy owner approves the controlling edition. The document control lead records the approved publication status for the procurement office."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the handoff complete",
+    "recoveryAcceptanceCriteria": "Service acceptance calls for a reconciled sample and documented recovery point and time. Document acceptance calls for a register entry that identifies the exact approved version and effective date. The procurement team needs both observations tied to the same portal state before treating it as a reliable source of instructions.",
+    "defenseLayerNote": "The NARA Universal ERM Requirements describe federal capture, maintenance, metadata and reporting needs. California’s state and local retention processes and New York’s adopted local schedule are separate examples. The records owner classifies evidence under the organization’s schedule."
+  },
+  "tools": {
+    "title": "Choose your next career step",
+    "summary": "Choose the next action that answers your remaining question. Use the occupation profiles to check the full roles and revisit the matrix with a specific job in mind.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Compare your interests across six activity dimensions and see your three-letter code.",
+        "purposeHint": "Start here if you want a shortlist of activities to try in different jobs.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on activities, work style and conditions such as the schedules and coordination demands discussed above.",
+        "purposeHint": "Use this when you have job options and need to clarify how you want to work.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two more occupations side by side",
+        "description": "Check how the adjacent role changes which work output, training and employer context you would look for.",
+        "purposeHint": "Open this when an additional career belongs on your shortlist.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Record an interview plan",
+        "description": "Put your case notes, open questions and evidence together. Copy, export or print your notes when finished.",
+        "purposeHint": "Use this if you already have a job description or interview to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Database Administrators",
+        "href": "/en/career/jobs/database-administrators"
+      },
+      {
+        "label": "Document Management Specialists",
+        "href": "/en/career/jobs/document-management-specialists"
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "Pay, hiring and credentials",
+    "summary": "Use OEWS to frame the labor market and use the actual job description and offer to price the responsibility, hours and route into the work.",
+    "salaryHeading": "May 2025 employee wages and what an offer includes",
+    "salaryBody": "The DBA 75th percentile is above the median for the broader series used for document management, while the two distributions have nearly the same 25th percentile. That is overlap in published groups, with unresolved title-level pay on the documents side. At the 10th, 25th, 50th, 75th and 90th percentiles, annual U.S. wages are $60,230 / $79,610 / $104,620 / $135,460 / $163,320 for the detailed Database Administrators row and $55,940 / $79,370 / $116,580 / $157,500 / $188,470 for the residual Computer Occupations, All Other row used for this title. The May 2025 OEWS survey covers wage and salary employees and reports straight-time gross wages. Overtime premiums, shift differentials and employer-paid benefits are outside these figures. California statewide medians in that order are $113,060 and $134,440. New York statewide medians are $105,900 and $116,990. Figures on the residual side describe the broader statewide groups as well. A title-level gap cannot be obtained by subtraction.\n\nDatabase offers may separate base pay and an on-call stipend or pay for eligible overtime. Document control may be a salary band in an agency or an hourly project assignment with a stated duration, depending on the employer. Compare whether policy ownership, site coverage or migration responsibility is actually in the grade description.\n\nA database degree route has net attendance costs and may delay full-time earnings. A paid document control assistant or data operations role can start cash flow earlier but may not satisfy a later degree screen. In a five-year comparison put the first paid month, annual grants, borrowing and the actual transition to the higher grade on separate lines. For written offers, line up the same city, duty level and paid time. Put guaranteed pay, scheduled premiums, bonuses and benefits on separate lines. Base your budget on the terms you can confirm and keep contingent terms visible.",
+    "certs": [
+      {
+        "name": "Oracle database certification",
+        "officialScope": "Oracle’s issuer paths establish knowledge of specified Oracle technology and distinguish credential levels. Select the active administration credential and required exam version based on the target job.",
+        "workplaceBoundary": "This is a vendor qualification. A database team assigns production work and approval authority through its own role and change policy.",
+        "verificationTips": "Read the job’s database engine and vendor credential language before paying for an exam. Ask whether the employer evaluates a recovery memo or supervised experience alongside the credential.",
+        "officialLinks": [
+          {
+            "label": "Oracle: certification levels and database paths",
+            "href": "https://www.oracle.com/education/certification/",
+            "note": "Oracle vendor-level credential guide. Check the issuer’s current platform and credential scope."
+          }
+        ]
+      },
+      {
+        "name": "Certified Records Analyst and Certified Records Manager",
+        "officialScope": "The Institute of Certified Records Managers checks education and professional records experience when it evaluates applicants. Its issuer materials describe the proof required before examination.",
+        "workplaceBoundary": "The records credential can signal discipline knowledge. Records classification and approved publication still follow the employer’s records program and delegated authority.",
+        "verificationTips": "Check the current application requirements and whether your job experience addresses records work. Compare the posting’s preferred credentials with actual approved duties.",
+        "officialLinks": [
+          {
+            "label": "ICRM: Applying for the examination",
+            "href": "https://www.icrm.org/applying-for-the-exam",
+            "note": "Professional records credential admission and acceptable experience."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check the written terms against the work",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Core responsibility",
+        "question": "When a restore is complete, which business data do I have to reconcile before the service owner accepts it?"
+      },
+      {
+        "label": "First paid milestone",
+        "question": "When does supervised work begin, and which specific duty or appointment requirement controls advancement to this job?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks of paper work",
+    "title": "Build two kinds of work samples in 30 days",
+    "summary": "Pick a track and use the official references in the source list and your own short, made-up paper inputs. Each week should produce something a colleague can validate. The four artifacts should make a different part of the job observable.",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "Database Administrators",
+        "badge": "DBA",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Recovery objectives brief. Use the NIST contingency guide’s business-impact definitions and a sample purchasing calendar. Produce a one-page note with two different outage tolerances and the manager who would need to endorse each target."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Service inventory. Use the PostgreSQL documentation and a drawn dependency map of a sample policy portal. Produce a sheet with four dependencies and one observable symptom for each, plus one dependency outside the database team."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Continuity evidence ledger. Use the NIST contingency guide and six paper observations with timestamps. Submit one page distinguishing how long a service was unavailable from what point in time the data represented. State the denominator if you summarize checks."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Handoff memo. Use the New York civil service classification criteria and a short redacted-style service scenario you create. Produce a two-level responsibility chart and an acceptance memo. At least one observation must stay open for the application owner."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "Document Management Specialists",
+        "badge": "Document specialist",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Version map. Use Microsoft’s SharePoint version history documentation and a self-made set of three policy cover sheets. Produce a map from policy identifier to edition and effective date. Leave one approval unexplained until you inspect the controlling register."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Records classification sheet. Use the California Archives Chapter 6 definitions and four paper examples drawn from a purchasing office. Identify the candidate record series, the triggering business event and the approval that would establish each classification."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Metadata dictionary. Use the NARA lifecycle and metadata overview. Define five fields for capture and retrieval, demonstrate which field binds to provenance and assign a responsible steward to correct mistakes."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Release exception brief. Use the New York State Archives LGS-1 overview and the SharePoint version history overview. Compare two reasons a file might appear current, cite both sources and label assumptions in the brief, and show which decision belongs to the policy owner."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Decide what to practice and what to ask",
+    "summary": "Pick skills you want to practice and working conditions you need to verify. Consider each separately before you narrow the shortlist.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "s0",
+        "label": "Explain your evidence cutoff",
+        "summary": "Read the recovery record and tell an interviewer which changes a known data state covers and where application owners have to verify more.",
+        "interviewQuestions": [
+          "When a restore is complete, which business data do I have to reconcile before the service owner accepts it?"
+        ]
+      },
+      {
+        "id": "s1",
+        "label": "Reconcile two credible editions",
+        "summary": "Take a migration manifest and a controlled release record and write a two-sentence exception with a specific approval gap.",
+        "interviewQuestions": [
+          "When two SharePoint files show the same revision label, who owns the register and who can approve the release?"
+        ]
+      },
+      {
+        "id": "s2",
+        "label": "Classify a record copy",
+        "summary": "Differentiate the signed approval, working copy and convenience copy using the public records lifecycle definitions.",
+        "interviewQuestions": [
+          "What artifact from this assignment can a new hire produce under supervision?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "c0",
+        "label": "After-hours service windows",
+        "summary": "Estimate what a Saturday handoff does to your week, including whether an escalation contact is already on duty.",
+        "interviewQuestions": [
+          "Who owns the next handoff if the issue arrives at shift change?"
+        ]
+      },
+      {
+        "id": "c1",
+        "label": "Document ownership disputes",
+        "summary": "Check whether policy owners actually respond when two teams claim different copies control.",
+        "interviewQuestions": [
+          "Who decides which team acts when the evidence is disputed?"
+        ]
+      },
+      {
+        "id": "c2",
+        "label": "Project or permanent work",
+        "summary": "Look at migration end dates and continuing ownership of the register before generalizing from a posted salary.",
+        "interviewQuestions": [
+          "Which parts of this work continue at the same pace after the next project closes?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "When a restore is complete, which business data do I have to reconcile before the service owner accepts it?",
+      "When two SharePoint files show the same revision label, who owns the register and who can approve the release?"
+    ],
+    "crossTrackNote": "Bring a skill example and one work condition you need to verify to the interview. A person can enjoy the evidence work and prefer an employer with a different schedule or review process.",
+    "offlinePrintHint": "Print or copy the case, your evidence notes and the interview questions you want to carry into a hiring conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Reconcile a restored policy register",
+    "summary": "Choose one track. In five minutes use the printed evidence and deliver a short decision note in your role. The public reference provides the distinction between a recoverable data point and recovery elapsed time. The times and names below form a paper scenario for a purchasing office.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public material: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "NIST SP 800-34 Rev. 1: Contingency Planning Guide",
+        "href": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf#page=31",
+        "note": "Read the business-impact definitions for downtime and recoverable data point. The paper scorecard below supplies the local targets, document versions and approvals."
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "taskA": {
+      "title": "Write a database evidence note",
+      "instruction": "Report the two time calculations, applicable brief, open publication issue, decision owner and person authorized to record the database disposition."
+    },
+    "taskB": {
+      "title": "Write a controlled-issue note",
+      "instruction": "State the current and draft editions, explain the link discrepancy, include the two recovery calculations for context, and assign the publication decision and record to the specified people."
+    },
+    "rubricTitle": "Check four items per track",
+    "rubricPassRule": "Choose one track. Pass both shared checks and the two checks on your selected track.",
+    "rubricItems": [
+      "Common: Identify signed brief P4 and compute both elapsed minutes and data age against the two limits.",
+      "Common: Distinguish evidence of portal availability from evidence of a valid edition and preserve both in the note.",
+      "Track A: State the effect of both numerical results on the database recommendation and name Jo as approver.",
+      "Track A: Name Ren as the service disposition recorder and keep the default-link issue open for the document lane.",
+      "Track B: Identify edition 3 as signed and edition 4 as draft despite the default link.",
+      "Track B: Name Mina as approver and Lee as publication recorder. State the version endorsement you would carry to them."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Signed brief P4 sets the targets. I observe 38 minutes elapsed and a 14-minute data gap. Both fall inside 45 and 20 minutes respectively. I recommend that service owner Jo accept those timing results and that operations lead Ren record the service disposition under Jo’s decision. Portal availability adds no approval evidence for the copy it opens. I would keep the edition 4 link discrepancy open and hand the issue register and observed state to the document lane.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Signed P4 shows 38 minutes elapsed and a 14-minute data gap, inside the 45- and 20-minute targets. Those observations establish when the portal returned and what its data represented. The signed effective edition in the register is edition 3. The default link goes to edition 4, which is still a draft. I would submit edition 3 and the discrepancy to Mina for a publication decision. Lee records the approved outcome under Mina’s authority.",
+    "factSummary": "At 10:00 the portal became unavailable. Signed brief P4 sets a 45-minute recovery time objective and a recovery point objective of 20 minutes before the interruption. The observed data state is 09:46 and the acceptance observation is at 10:38.\n\nThe issue register on that copy lists edition 3 signed by policy owner Mina, effective today, and edition 4 marked draft. The default link opens edition 4. For this case Mina approves release decisions and Lee, the document control lead, records approved publication status. On the database side service owner Jo accepts evidence and operations lead Ren records the service disposition."
+  },
+  "faqs": [
+    {
+      "id": "q1",
+      "question": "How should I compare compensation for database and records migration work?",
+      "answer": "Compare guaranteed paid weeks, standby obligations and reimbursement first. A migration contract and a permanent role can pay for different calendar time. Check which grade is accountable for reconciled database evidence or a controlled records exception. Ask to see an entry employee resolve a mismatch before valuing an offer limited to moving files or closing tickets. For two offers in the same city and grade, price the same number of months, then compare leave, travel and conditional completion bonuses separately."
+    },
+    {
+      "id": "q2",
+      "question": "Which responsibilities should I check for the next pay grade?",
+      "answer": "For database operations, look for the distinction between producing a reconciliation and owning the authorized service evidence. For records work, look for ownership of the controlled register across multiple teams and authority to submit classification exceptions to the records owner. A public step schedule can settle when a step increase occurs. A private offer depends on the employer’s written leveling criteria."
+    },
+    {
+      "id": "q3",
+      "question": "Is a file migration or a report queue useful experience?",
+      "answer": "Yes, when you gain exposure to decisions about exceptions. Moving files or closing database tickets can provide context, but look for one supervised issue where your observation changes the handoff. A restored source without a release trail is valuable only if you can explain exactly what an owner still needs to determine. Keep a redacted example of the decision and the evidence behind it."
+    },
+    {
+      "id": "q4",
+      "question": "How do I compare a project hourly rate with a permanent salary in one city?",
+      "answer": "Start with guaranteed paid hours across the contract dates and compare the result with the salary you would actually receive over the same span. Add documented standby, premiums and bonuses only when earned under the terms. Compare employer-paid health costs and leave separately, then account for gaps between projects, commute and the cost of a qualification needed for a future appointment."
+    },
+    {
+      "id": "q5",
+      "question": "Does the restore prove which policy is current?",
+      "answer": "A restore can prove which database state was observed. The current policy comes from matching the exact edition against the controlled issue record and effective date. If a portal and a signed approval disagree, carry both observations to the policy owner. For a public agency, classify the supporting evidence against the adopted schedule independently of the edition decision."
+    },
+    {
+      "id": "q6",
+      "question": "What can AI help with in 2026?",
+      "answer": "Microsoft documents GitHub Copilot support in SQL Server Management Studio for questions about database information and SharePoint autofill columns for extracting metadata from files. These functions can assist with a draft explanation or a candidate document field. A person still compares the draft with the observed recovery record or signed issue register and routes approval to the assigned owner. An extracted date has no independent publication authority."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation-and-wages",
+      "title": "Occupations and May 2025 employee wage tables",
+      "links": [
+        {
+          "label": "O*NET: Database Administrators",
+          "href": "https://www.onetonline.org/link/summary/15-1242.00",
+          "note": "Summary, reported titles, tasks, tools and Job Zone for 15-1242.00."
+        },
+        {
+          "label": "United States wage table: Database Administrators",
+          "href": "https://www.onetonline.org/link/localwages/15-1242.00",
+          "note": "May 2025 BLS OEWS annual USD, the detailed Database Administrators row. See the United States row."
+        },
+        {
+          "label": "California wage table: Database Administrators",
+          "href": "https://www.onetonline.org/link/localwages/15-1242.00?st=CA",
+          "note": "May 2025 BLS OEWS annual USD, the detailed Database Administrators row. See the California row."
+        },
+        {
+          "label": "New York wage table: Database Administrators",
+          "href": "https://www.onetonline.org/link/localwages/15-1242.00?st=NY",
+          "note": "May 2025 BLS OEWS annual USD, the detailed Database Administrators row. See the New York row."
+        },
+        {
+          "label": "O*NET: Document Management Specialists",
+          "href": "https://www.onetonline.org/link/summary/15-1299.03",
+          "note": "Summary, reported titles, tasks, tools and Job Zone for 15-1299.03."
+        },
+        {
+          "label": "United States wage table: Document Management Specialists",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.03",
+          "note": "May 2025 BLS OEWS annual USD, the residual Computer Occupations, All Other row used for this title. See the United States row."
+        },
+        {
+          "label": "California wage table: Document Management Specialists",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.03?st=CA",
+          "note": "May 2025 BLS OEWS annual USD, the residual Computer Occupations, All Other row used for this title. See the California row."
+        },
+        {
+          "label": "New York wage table: Document Management Specialists",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.03?st=NY",
+          "note": "May 2025 BLS OEWS annual USD, the residual Computer Occupations, All Other row used for this title. See the New York row."
+        },
+        {
+          "label": "BLS May 2025 OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4",
+          "note": "Page 4, wage definition, straight-time gross pay, coverage and exclusions."
+        },
+        {
+          "label": "BLS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Wage percentile interpretation. A percentile is a point in a wage distribution."
+        }
+      ]
+    },
+    {
+      "id": "work-and-evidence",
+      "title": "Work settings, standards and tool documentation",
+      "links": [
+        {
+          "label": "NIST SP 800-34 Rev. 1: Contingency Planning Guide",
+          "href": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf#page=31",
+          "note": "§3.2.1, printed p. 17, compares RTO and RPO. Federal guidance, with exercise targets supplied separately."
+        },
+        {
+          "label": "NARA Universal ERM Requirements v3",
+          "href": "https://www.archives.gov/records-mgmt/policy/universalermrequirements",
+          "note": "June 2023 federal baseline. Lifecycle sections include capture, maintenance and use, metadata, and reporting."
+        },
+        {
+          "label": "California State Archives: Records Retention Schedule",
+          "href": "https://www.sos.ca.gov/archives/records-management-and-appraisal/records-management-handbook/chapter-6",
+          "note": "Chapter 6. Separate state and local templates and processes. See the state STD.73 overview."
+        },
+        {
+          "label": "New York State Archives: Local Government Schedule LGS-1",
+          "href": "https://www.archives.nysed.gov/records/local-government-record-schedule/lgs-1-title-page",
+          "note": "Effective April 1, 2022. Local governing-body adoption is material to use of this schedule."
+        },
+        {
+          "label": "New York State Civil Service database series",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=0815420F",
+          "note": "Database specialist grade 23 and grade 25. See Classification Criteria and Illustrative Activities and Tasks."
+        },
+        {
+          "label": "BLS handbook: Database Administrators and Architects",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/database-administrators.htm",
+          "note": "Combined handbook profile, preparation and work environment. Wage data on this comparison use the separate DBA row."
+        },
+        {
+          "label": "PostgreSQL cumulative statistics documentation",
+          "href": "https://www.postgresql.org/docs/current/monitoring-stats.html",
+          "note": "Monitoring database activity. Observed service metrics alone do not establish business acceptance."
+        },
+        {
+          "label": "Microsoft SharePoint version history",
+          "href": "https://learn.microsoft.com/en-us/sharepoint/version-overview",
+          "note": "Version History overview. Viewing a previous version and verifying its approval are separate."
+        },
+        {
+          "label": "Microsoft Purview records management",
+          "href": "https://learn.microsoft.com/en-us/purview/records-management",
+          "note": "Records and labels in Microsoft 365. Technology behavior and adoption of authority differ."
+        },
+        {
+          "label": "Microsoft Learn: SharePoint autofill columns",
+          "href": "https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/autofill-overview?view=o365-worldwide",
+          "note": "Feature overview and responsible AI FAQ. Extracted values can become column metadata."
+        },
+        {
+          "label": "Microsoft Learn: GitHub Copilot in SSMS",
+          "href": "https://learn.microsoft.com/en-us/ssms/copilot/copilot-in-ssms-scenarios",
+          "note": "Scenarios overview. The feature answers database questions and supports review of output."
+        },
+        {
+          "label": "Microsoft 2026 SSMS release notes",
+          "href": "https://learn.microsoft.com/sql/ssms/release-notes-ssms",
+          "note": "2026 version entries document Copilot in SSMS. Feature notes do not establish workplace results."
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "Education and credential authorities",
+      "links": [
+        {
+          "label": "Oracle: certification levels and database paths",
+          "href": "https://www.oracle.com/education/certification/",
+          "note": "Oracle vendor-level credential guide. Check the issuer’s current platform and credential scope."
+        },
+        {
+          "label": "ICRM: Applying for the examination",
+          "href": "https://www.icrm.org/applying-for-the-exam",
+          "note": "Professional records credential admission and acceptable experience."
+        },
+        {
+          "label": "Federal Student Aid: 2026–27 Handbook on comparing costs",
+          "href": "https://fsapartners.ed.gov/knowledge-center/fsa-handbook/2026-2027/vol2/ch6-consumer-information-and-school-reporting",
+          "note": "Consumer information and financial aid offers. Net costs and loan terms are separate inputs."
+        },
+        {
+          "label": "U.S. DOL Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/",
+          "note": "Paid employment model. Availability and entry terms vary by actual employer and program."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,619 @@
+{
+  "pairId": "derrick-operators-oil-and-gas-vs-dredge-operators",
+  "locale": "en",
+  "title": "Derrick Operator vs. Dredge Operator: Rig Work or Waterway Excavation?",
+  "shortTitle": "Derrick Operator vs. Dredge Operator",
+  "description": "Compare oil and gas derrick work with dredge operation through equipment, working conditions, pay, entry, and a paper-only exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At a Texas well, a derrickhand watches drilling-fluid information as the rig circulates mud through the drilling system. At a navigation project, a dredge operator controls excavation equipment and follows depth and production information. The mud system carries cuttings toward the surface; a hopper dredge can receive sediment-water mixture and transport collected material. Compare the rig’s height, rotations and well crew with the dredge’s waterway, vessel and project schedule before choosing.",
+    "roleA": {
+      "badgeTitle": "Derrick operator, oil and gas",
+      "riasecLabel": "Holland RCI",
+      "aliases": "O*NET lists titles including derrick hand, derrick operator, and derrickhand. A posted title may cover different duties, so read the actual assignment.",
+      "keywords": "Drilling rig · derrick · mud pump · drilling fluid"
+    },
+    "roleB": {
+      "badgeTitle": "Dredge operator",
+      "riasecLabel": "Holland RCI",
+      "aliases": "O*NET lists dredge operator and dredger. The vessel, excavation system, and project determine what a particular job involves.",
+      "keywords": "Dredge · cutterhead · suction boom · depth gauge"
+    },
+    "interviewBoundaryTitle": "Two questions that separate the work",
+    "interviewBoundaryQuestions": [
+      "For the rig: which parts of the derrick, pipe-handling team, and drilling-fluid system are included in this position, and how is a new hand trained?",
+      "For the dredge: what type of dredge is assigned, what material and waterway does the project involve, and which equipment and crew responsibilities belong to this position?"
+    ],
+    "riasecBoundaryNote": "Interest patterns describe preferences, not a person's competence, physical readiness, training, or authorization to work on a rig or vessel."
+  },
+  "topology": {
+    "title": "Two equipment systems, two different outputs",
+    "summary": "These are descriptions of occupational work and information handoffs, not operating instructions. A drilling rig and a dredging project are separate contexts; do not assume they share a crew or site.",
+    "ariaLabel": "Three stages of derrick work and three stages of dredge work, with separate information and review boundaries.",
+    "leftZoneTitle": "Derrick operator",
+    "leftSteps": [
+      {
+        "title": "Understand the rig assignment",
+        "detail": "The worker needs the relevant well, rig, crew assignment, and information about the equipment and drilling-fluid system. A well application identifies a proposed project; it does not certify a worker's ability."
+      },
+      {
+        "title": "Contribute to the drilling system",
+        "detail": "Drilling fluid circulates through the rig system and returns toward the surface carrying cuttings; the derrick occupation includes monitoring mud characteristics and preparing reports. The actual assignment and authorized procedures depend on the rig and employer."
+      },
+      {
+        "title": "Communicate what is known",
+        "detail": "A mud report or equipment concern should be distinguished from a permit application or an approval. The receiving person needs the source and any unresolved information."
+      }
+    ],
+    "centerZoneTitle": "A shared decision habit",
+    "upperBridge": {
+      "title": "Identify the object",
+      "line1": "A well record and a dredge record describe different objects and activities.",
+      "line2": "Matching a document title does not establish a shared location or operation."
+    },
+    "lowerBridge": {
+      "title": "Separate information from authority",
+      "line1": "An internal record can communicate a question without answering it.",
+      "line2": "The people authorized by the actual organization make the relevant field and project decisions."
+    },
+    "rightZoneTitle": "Dredge operator",
+    "rightSteps": [
+      {
+        "title": "Understand the project",
+        "detail": "The assignment may identify a dredge, the waterway or excavation area, the material, and the equipment system. A hopper dredge is one type, not a description of every dredging job."
+      },
+      {
+        "title": "Contribute to excavation",
+        "detail": "A hopper dredge can draw sediment-water mixture aboard and transport collected material; a cutterhead pipeline dredge loosens material and moves it through a pipeline. The operator’s actual controls and responsibilities depend on the vessel and assignment."
+      },
+      {
+        "title": "Communicate the record",
+        "detail": "A daily report can distinguish crew, equipment capacity, work location, and recorded quantities. A number in one field should not be relabeled as another measurement."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What changes between the rig and the dredge?",
+    "summary": "Start with the work, equipment, conditions, and handoff. Expand the remaining four rows for entry, project boundaries, employers, and moving between jobs.",
+    "roleAColumn": "Derrick operator",
+    "roleBColumn": "Dredge operator",
+    "expandButtonLabel": "Show 4 more dimensions",
+    "collapseButtonLabel": "Hide entry, permits, employers, and transfer",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Immediate contribution",
+        "roleA": "A derrickhand contributes to the drilling-fluid system: the circulating mud carries cuttings toward the surface, while mud characteristics and reports inform the crew. The worker does not independently complete or approve the well.",
+        "roleB": "A dredge operator controls excavation equipment. A hopper dredge takes sediment-water mixture aboard for transport; a cutterhead pipeline dredge loosens and conveys material through a pipeline. The specific equipment and project define the operator’s duties.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline equipment",
+        "roleA": "The task profile names a derrick, mud pumps, drill pipe, drilling fluid, and related tanks. These are parts of an interconnected rig system; an equipment name on a résumé does not prove training on a particular rig or authority over a particular task.",
+        "roleB": "The task profile names dredges, hydraulic pumps, suction booms, cutterheads, winches, cables, and depth gauges. A particular dredge may have a different configuration. Ask which equipment the job actually uses rather than assuming that all dredges are the same.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Setting and real cost",
+        "roleA": "Rig work can involve heights, moving equipment, physical effort, weather, and travel. OSHA identifies falls and struck-by hazards in oil and gas extraction. Ask about the actual shift, travel, and time away from home: a higher hourly figure may come with conditions you would not accept.",
+        "roleB": "Dredge work brings a water-based or waterside setting, machinery, weather, and a project-specific location. A vessel assignment can affect commuting, time away, and access to shore. Verify whether the offer involves a vessel, land-based equipment, travel, or a fixed local project; the occupation name alone does not answer those questions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "Information another person needs",
+        "roleA": "A useful record identifies the well or rig, the source of an observation, and what remains unresolved. A W-1 application identifies a proposed Texas well project; it is not a mud report, a personal credential, or proof that a permit was issued.",
+        "roleB": "A useful record identifies the dredge, location, date, and the meaning and unit of a reported field. On a hopper-dredge form, hopper capacity and average unfilled capacity are distinct fields. Neither figure alone establishes the condition or authorization of a different operation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Starting and learning",
+        "roleA": "A newcomer needs a job-specific route into the crew and training on the actual assignment. Ask whether training time is paid, who supervises it, what prior experience is recognized, and which tasks require additional qualification. A project permit is not a substitute for that preparation.",
+        "roleB": "Ask the employer what experience the particular dredge and project require, how equipment-specific training is documented, and whether the position has vessel or other separate requirements. The job title by itself does not establish that a universal personal credential is required.",
+        "defaultVisible": false
+      },
+      {
+        "id": "permit",
+        "dimension": "Project approval versus personal qualification",
+        "roleA": "Texas uses Form W-1 for a well permit application. Pennsylvania DEP lists distinct oil and gas well application materials, including conventional and unconventional well forms. These are project and applicant records, not personal licenses for a derrick hand.",
+        "roleB": "Federal Section 10 can apply to work in navigable waters; Clean Water Act Section 404 concerns discharge of dredged or fill material into waters of the United States, subject to exemptions. Washington requires an HPA for covered work that uses, diverts, obstructs or changes state waters. These are project permissions, not an automatic personal operator license.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Where to look",
+        "roleA": "Search oil and gas drilling employers and contractors using the equipment and location in each posting. A role described as a rig hand may have a broader or different assignment than the O*NET occupation. Confirm the wellsite location, travel arrangements, and who employs the crew.",
+        "roleB": "Search dredging contractors and public-sector opportunities by the type of waterway and equipment. A posting may describe navigation, construction, or another project context. Confirm the employer, vessel or equipment, work location, and length of the assignment before comparing an offer with a rig job.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "Changing tracks",
+        "roleA": "Experience with pumps, machinery, and crew communication may give you useful questions to ask a dredging employer. It does not establish competence on a dredge, satisfy vessel-specific requirements, or replace the new employer's training and assignment process.",
+        "roleB": "Experience around hydraulic equipment and a project crew may help you understand a machinery-based workplace. It does not establish competence with drilling fluid, drill pipe, or rig equipment. Ask how a prospective rig employer evaluates prior experience and trains a new hand.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two separate occupations, two paper questions",
+    "summary": "A training comparison uses an invented drilling-fluid note and an unrelated dredge description. The records do not describe one project or crew.",
+    "triggerLabel": "Scenario: ",
+    "triggerBody": "A simulated well note omits viscosity and density from its mud information. Separately, a simulated dredge description says a hopper dredge always conveys material ashore through a pipeline. OSHA describes mud circulation; USACE distinguishes hopper and cutterhead pipeline dredges. Neither source identifies these simulated sites.",
+    "triggerCaveat": "The records, comparison and document route are simulated. No real well, waterway, equipment condition or field authorization is established.",
+    "rows": [
+      {
+        "stage": "1. Mud record",
+        "roleLabel": "Track A",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated mud note lacks viscosity and density. OSHA describes drilling fluid circulation and cuttings return.",
+        "openGaps": "Actual property values and the well condition are unknown.",
+        "actionAndApproval": "A identifies the missing information in a paper comparison; no rig action is authorized."
+      },
+      {
+        "stage": "2. Dredge comparison",
+        "roleLabel": "Track B",
+        "tone": "roleB",
+        "verifiedFacts": "USACE describes a hopper dredge storing material aboard and a cutterhead pipeline dredge conveying it through a pipeline.",
+        "openGaps": "The simulated dredge identity and real site conditions are unknown.",
+        "actionAndApproval": "B corrects the overgeneralized paper description without selecting or operating equipment."
+      },
+      {
+        "stage": "3. Review and release of the paper record",
+        "roleLabel": "Reviewer and coordinator",
+        "tone": "neutral",
+        "verifiedFacts": "The educational comparison keeps the well and dredge questions separate.",
+        "openGaps": "A completed draft is not reviewer approval, and reviewer approval is not the coordinator's separate decision to send the internal record.",
+        "actionAndApproval": "The reviewer checks the draft; if it is returned, the author corrects it and resubmits it. After reviewer approval, an independent coordinator decides whether to approve sending it to the designated recordkeeper."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When is this paper handoff complete?",
+    "recoveryAcceptanceCriteria": "Each note distinguishes source facts from unknown site conditions. The simulated educational packet follows its reviewer and separate coordinator route; it does not approve a real operation.",
+    "defenseLayerNote": "A simulated educational comparison, project approval and actual site authorization are separate. Neither a mud note nor a dredge description establishes a field condition."
+  },
+  "payAndCerts": {
+    "title": "Pay and the boundaries around entry",
+    "summary": "Compare distributions in the same unit and period, then examine the guaranteed hours, conditions, training, and project context of a real offer.",
+    "salaryHeading": "National wage distributions are a starting point",
+    "salaryBody": "The derrick-operator median is higher than the dredge-operator median, but the dredge 75th percentile is above the derrick median: the distributions overlap. In May 2025 U.S. OEWS annual estimates, the 10th, 25th, 50th, 75th, and 90th percentiles were $43,380, $49,880, $58,620, $71,610, and $81,800 for derrick operators, oil and gas; the corresponding dredge-operator figures were $41,080, $46,430, $49,640, $62,070, and $74,140. These are separate occupational categories from the same national period, expressed in annual U.S. dollars, so their published thresholds can be compared. They do not measure the pay difference between two people with the same experience in the same local market. OEWS covers wage and salary employees, not self-employed workers, and measures straight-time gross pay rather than overtime pay, shift differentials, or employer benefit costs.\n\nAn offer may combine an hourly base rate with guaranteed or scheduled hours, overtime, a shift differential, travel or lodging arrangements, and benefits. Production-related incentives, where offered, need their own written terms. The occupation's physical location matters to the calculation: a rig assignment can involve travel to a wellsite, while a dredge job can involve a vessel or a remote project. Neither the occupational median nor a project permit tells you whether training is paid, who covers transportation, or whether work continues between assignments. A short course may have tuition and travel costs; employer-provided training may instead provide paid time, but that must be established for the actual offer.\n\nFor comparable offers in the same area and at a similar experience level, multiply the guaranteed base rate by guaranteed hours, list overtime and conditional incentives separately, and compare the employer's benefit contribution. Deduct employee-paid travel, lodging, equipment, tuition, and other costs, and account for unpaid time between assignments. By year five, accumulated earnings can differ because of the timing of paid training, debt, actual hours worked, raises, and time between projects. The national percentiles cannot determine which individual will be ahead, and a larger annual figure based on longer hours is not automatically the better hourly offer.",
+    "certs": [
+      {
+        "name": "Federal workplace and project requirements",
+        "officialScope": "OSHA identifies hazards associated with oil and gas extraction, including falls and moving equipment. Dredging projects may also be subject to project-specific federal and state requirements.",
+        "workplaceBoundary": "A safety rule or project approval is not a universal personal license for both occupations. Duties, location, employer, and equipment determine which requirements need to be checked.",
+        "verificationTips": "Ask the employer to identify the training and qualifications for the actual assignment and the agency requirements that apply to the actual project.",
+        "officialLinks": [
+          {
+            "label": "OSHA: Oil and gas extraction hazards",
+            "href": "https://www.osha.gov/oil-and-gas-extraction/hazards"
+          }
+        ]
+      },
+      {
+        "name": "Texas well permit application",
+        "officialScope": "The Railroad Commission of Texas uses Form W-1 for an application for a permit to drill, recomplete, or re-enter. The form identifies the operator and the proposed well.",
+        "workplaceBoundary": "The application belongs to the well project and applicant. It is not an individual derrick-operator license, and an application is not proof that a permit has been issued.",
+        "verificationTips": "Identify the well and operator, then check the application and any issued permit through the Railroad Commission's official resources.",
+        "officialLinks": [
+          {
+            "label": "Texas RRC Form W-1, revision 12/20",
+            "href": "https://www.rrc.texas.gov/media/4hphrgp4/form-w-1.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Pennsylvania well project applications",
+        "officialScope": "Pennsylvania DEP lists separate application materials for conventional and unconventional oil and gas wells, and forms for work in coal areas.",
+        "workplaceBoundary": "A well permit application concerns a project and its operator; it is not an individual derrick-operator license and does not establish an issued approval.",
+        "verificationTips": "Identify the well type and project, then check the current DEP application requirements and decision with the agency.",
+        "officialLinks": [
+          {
+            "label": "Pennsylvania DEP oil and gas forms",
+            "href": "https://www.pa.gov/agencies/dep/programs-and-services/oil-and-gas/forms"
+          }
+        ]
+      },
+      {
+        "name": "Dredging project authorizations",
+        "officialScope": "Federal Section 10 addresses covered work in navigable waters; Clean Water Act Section 404 regulates discharge of dredged or fill material into waters of the United States, with stated exemptions. Washington HPA applies to covered hydraulic projects affecting state waters.",
+        "workplaceBoundary": "These are project approvals under defined conditions, not universal personal dredge-operator licenses. A particular project may involve additional agencies or exceptions.",
+        "verificationTips": "Identify the project activity, waterway, discharge and jurisdiction, and consult the responsible authorities about the current requirements.",
+        "officialLinks": [
+          {
+            "label": "EPA: Section 404 permit program",
+            "href": "https://www.epa.gov/cwa-404/permit-program-under-cwa-section-404"
+          },
+          {
+            "label": "Washington WDFW: About HPA",
+            "href": "https://wdfw.wa.gov/licenses/environmental/hpa/about"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate what you want to learn from what you can accept",
+    "summary": "Use the two columns independently. These prompts are for career exploration; they do not score your readiness or qualify you for either assignment.",
+    "skillsHeading": "Skills and work you want to explore",
+    "skillsOptions": [
+      {
+        "id": "rig",
+        "track": "roleA",
+        "label": "Understand a drilling-fluid system",
+        "summary": "You want to learn how a rig crew relates drilling fluid, mud pumps, reports, and the well assignment.",
+        "interviewQuestions": [
+          "What does the new hand learn about the mud system and which crew member receives a concern?"
+        ]
+      },
+      {
+        "id": "dredge",
+        "track": "roleB",
+        "label": "Understand a dredge system",
+        "summary": "You want to learn how the particular dredge, its equipment, and project information fit together.",
+        "interviewQuestions": [
+          "What dredge and equipment would I be assigned to, and how is a new operator trained on that configuration?"
+        ]
+      },
+      {
+        "id": "records",
+        "label": "Keep records distinct",
+        "summary": "You are willing to distinguish an application from an approval and capacity from a measured quantity instead of filling gaps by assumption.",
+        "interviewQuestions": [
+          "Who checks and receives an unclear equipment or project record?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to discuss before accepting",
+    "conditionsOptions": [
+      {
+        "id": "environment",
+        "label": "Rig, vessel, or waterside environment",
+        "summary": "Think about heights, machinery, weather, water, physical demands, and the protections and supervision associated with the actual assignment.",
+        "interviewQuestions": [
+          "What environment and equipment would I work around, and how does the employer train and supervise new workers?"
+        ]
+      },
+      {
+        "id": "travel",
+        "label": "Travel and time away",
+        "summary": "A remote wellsite or dredging project can change commuting, housing, and family time. The occupation title does not establish the schedule.",
+        "interviewQuestions": [
+          "Where is the assignment, what travel or lodging is provided, and how much notice is given for schedule changes?"
+        ]
+      },
+      {
+        "id": "cashflow",
+        "label": "Training and income gaps",
+        "summary": "A course fee, unpaid training period, or gap between assignments changes the value of an advertised rate.",
+        "interviewQuestions": [
+          "Is training paid, what hours are guaranteed, and what happens to pay between assignments?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What exact rig or dredge and project would this position involve?",
+      "What are the guaranteed hours and base rate, and which amounts depend on overtime or incentives?",
+      "Who provides task-specific training, receives concerns, and decides whether an employee is assigned to a task?"
+    ],
+    "crossTrackNote": "Record skills and conditions separately. Interest in pumps or machinery does not make an unacceptable schedule acceptable, and a project permit does not establish personal qualification.",
+    "offlinePrintHint": "Save or print the questions that matter to you and use them when discussing a specific opening."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: mud and dredge information",
+    "summary": "Choose a track. Read the simulated unrelated records; do not operate equipment, visit a site, submit a form or send a report.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Simulated excerpts: ",
+    "publicLinks": [
+      {
+        "label": "OSHA: drilling fluid functions",
+        "href": "https://www.osha.gov/etools/oil-and-gas/drilling/drilling-ahead",
+        "note": "Read fluid functions and monitored properties; no field action."
+      },
+      {
+        "label": "USACE: About dredging",
+        "href": "https://dqm.usace.army.mil/education/about-dredging",
+        "note": "Read the comparison of hopper and cutterhead pipeline dredges."
+      }
+    ],
+    "factSummarySegments": [
+      {
+        "text": "Simulated well note: the report omits mud viscosity and density. OSHA describes monitoring those properties and notes drilling fluid helps carry cuttings to the surface. Actual values and well conditions are unknown."
+      },
+      {
+        "text": "Separate simulated dredge note: “a hopper always conveys material ashore through a pipeline.” USACE describes hopper dredges holding sediment aboard and traveling to placement, while cutterhead pipeline dredges convey material through a pipeline. The actual vessel and conditions are unknown."
+      },
+      {
+        "text": "Simulated educational route: A passes its note to B, then a reviewer; correct and resubmit returns. After reviewer approval, a separate coordinator decides whether to approve sending to the recordkeeper. No field action is authorized."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: mud information",
+      "instruction": "Identify the missing mud properties and one source-supported function; retain actual values as unknown and state the educational route."
+    },
+    "taskB": {
+      "title": "Track B: dredge comparison",
+      "instruction": "Correct the dredge description using both types in the source; retain the actual vessel as unknown and state the educational route."
+    },
+    "rubricTitle": "Check the chosen track",
+    "rubricHeading": "Paper checklist",
+    "rubricPassRule": "Meet both common items and both items for your chosen track.",
+    "rubricItems": [
+      "Common: Identify the two records and educational approval route as simulated and unrelated; do not infer actual site conditions or field authorization.",
+      "Common: Send A to B to reviewer; correct and resubmit returns. After reviewer approval, a separate coordinator decides whether to approve sending to the recordkeeper.",
+      "Track A: Identify missing viscosity and density and retain their actual values as unknown.",
+      "Track A: State that drilling fluid helps carry cuttings to the surface, without field instructions.",
+      "Track B: Distinguish a hopper storing material aboard and traveling to placement from a cutterhead pipeline dredge conveying material through a pipeline.",
+      "Track B: Correct the hopper overgeneralization and retain the actual vessel and conditions as unknown."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "The well and dredge records and educational route are simulated and unrelated. The mud note lacks viscosity and density; actual values remain unknown. OSHA describes drilling fluid helping carry cuttings to the surface. A sends to B, then reviewer; correct and resubmit returns. After reviewer approval, a separate coordinator decides whether to approve sending to the recordkeeper. This does not authorize site work.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "The well and dredge records and educational route are simulated and unrelated. A hopper can store material aboard and travel to placement; a cutterhead pipeline dredge conveys material through a pipeline. The hopper claim is too broad, and the actual vessel and conditions are unknown. A sends to B, then reviewer; correct and resubmit returns. After reviewer approval, a separate coordinator decides whether to approve sending to the recordkeeper. No field work is authorized."
+  },
+  "tools": {
+    "title": "Choose one useful next step",
+    "summary": "Pick the tool that matches your current question. You do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore which activities interest you before choosing a narrower set of occupations to investigate.",
+        "purposeHint": "Use this if you are still exploring directions.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Consider work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style, and conditions that matter to your planning.",
+        "purposeHint": "Use this if the working environment is central to your decision.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another two occupations side by side if your shortlist includes another machinery or field role.",
+        "purposeHint": "Use this when you want to compare a different pair.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your next action",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Organize interview questions",
+        "description": "Record the pay, equipment, training, and conditions you want to verify with an employer.",
+        "purposeHint": "Use this when preparing for a specific conversation.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Derrick operator, oil and gas",
+        "href": "/en/career/jobs/derrick-operators-oil-and-gas"
+      },
+      {
+        "label": "Dredge operator",
+        "href": "/en/career/jobs/dredge-operators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between a derrick operator and a dredge operator?",
+      "answer": "A derrick operator contributes to an oil or gas drilling system, while a dredge operator contributes to underwater excavation. The rig profile includes drilling fluid, mud pumps, derrick equipment, and drill pipe; the dredge profile includes equipment such as hydraulic pumps, suction booms, cutterheads, and depth gauges. Both are machinery-based occupations, but their work objects, crews, settings, and information are different. A person should compare the exact job assignment rather than infer identical duties from the word operator."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare compensation between the two jobs?",
+      "answer": "Start with guaranteed base pay and hours, then price the rest of the offer separately. A rig or dredge offer may include overtime, shift pay, a conditional incentive, travel or lodging, and benefits; the written terms determine what is guaranteed. Ask whether equipment responsibility, documented experience, training, or a supervisory assignment enters the employer's grade and raise criteria, without assuming any credential automatically produces a higher wage. If a job offers only peripheral repetitive work, check whether a trainee can progress toward the central rig or dredge tasks. For same-area, same-level offers, compare guaranteed annualized base, conditional pay, benefits, employee-paid costs, and time away. The OEWS percentiles do not establish an individual pay premium."
+    },
+    {
+      "id": "entry",
+      "question": "Can I move from a rig job to a dredge job?",
+      "answer": "You can investigate the move, but experience on one system does not automatically qualify you on the other. Pump awareness, mechanical vocabulary, and crew communication may help you discuss transferable experience. A dredging employer still needs to evaluate the actual equipment, assignment, training, and any vessel-specific requirements. The same principle applies in reverse: dredge experience is not proof of training on a drilling rig or its fluid system. Ask for a specific training and assessment plan before relying on a job title."
+    },
+    {
+      "id": "permit",
+      "question": "Do these jobs require the same permit in every state?",
+      "answer": "A well or dredging project may need an approval distinct from a worker's training or a credential for a particular assignment. Texas Form W-1 is a well permit application, not a personal derrick-operator license. Pennsylvania DEP publishes distinct well application forms for conventional and unconventional projects. An application is not proof of issuance, and dredging permissions depend on the actual project and jurisdiction. For dredging, federal Section 10 and Clean Water Act Section 404 can address different project activities, while Washington HPA applies to covered changes to state waters. Their scope and exemptions must be checked for the specific project; none automatically serves as a personal operator license."
+    },
+    {
+      "id": "conditions",
+      "question": "Which working conditions should I consider before choosing?",
+      "answer": "Start with the actual location, physical setting, schedule, and travel rather than the national wage median. A rig assignment may expose workers to heights and moving equipment; OSHA identifies falls and struck-by hazards in oil and gas extraction. A dredge job may involve a vessel, water, weather, or time away at a project. Ask how the employer trains and supervises the particular assignment and how travel and lodging are handled. If the setting or schedule does not fit your life, an attractive headline rate may not compensate for it."
+    },
+    {
+      "id": "automation",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "Microsoft Excel AutoFilter can display rows that meet a selected criterion while hiding others. A spreadsheet can organize an authorized register, but it cannot determine a real well condition or which dredge is operating. A person checks original field names, units, source, missing information and review route. Microsoft documents the feature, not adoption in either occupation; software does not authorize field work."
+    },
+    {
+      "id": "choose",
+      "question": "Which role should I investigate first?",
+      "answer": "Start with the derrick role if the rig and drilling-fluid system interest you; start with dredging if the waterway, dredge equipment, and excavation project are more compelling. Then test that preference against the actual environment, schedule, travel, pay terms, and training offered. The paper exercise tests how you handle different records and unknowns; it does not simulate equipment operation or predict whether you will be hired."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation-pay",
+      "title": "Occupational tasks and U.S. wages",
+      "links": [
+        {
+          "label": "O*NET: Derrick Operators, Oil and Gas",
+          "href": "https://www.onetonline.org/link/details/47-5011.00",
+          "note": "Occupational tasks and reported job titles; occupation 47-5011.00."
+        },
+        {
+          "label": "O*NET: Dredge Operators",
+          "href": "https://www.onetonline.org/link/details/53-7031.00",
+          "note": "Occupational tasks and reported job titles; occupation 53-7031.00."
+        },
+        {
+          "label": "O*NET: Derrick operator national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-5011.00",
+          "note": "May 2025 U.S. annual wage percentiles."
+        },
+        {
+          "label": "O*NET: Dredge operator national wages",
+          "href": "https://www.onetonline.org/link/localwages/53-7031.00",
+          "note": "May 2025 U.S. annual wage percentiles."
+        },
+        {
+          "label": "BLS: May 2025 OEWS survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Coverage and straight-time wage definitions."
+        }
+      ]
+    },
+    {
+      "id": "projects-safety",
+      "title": "Safety and state project examples",
+      "links": [
+        {
+          "label": "OSHA: Oil and gas extraction hazards",
+          "href": "https://www.osha.gov/oil-and-gas-extraction/hazards",
+          "note": "Industry hazard descriptions, including falls and struck-by hazards."
+        },
+        {
+          "label": "Texas RRC: Form W-1",
+          "href": "https://www.rrc.texas.gov/media/4hphrgp4/form-w-1.pdf",
+          "note": "Revision 12/20; application for a permit to drill, recomplete, or re-enter."
+        },
+        {
+          "label": "Pennsylvania DEP: Oil and gas forms",
+          "href": "https://www.pa.gov/agencies/dep/programs-and-services/oil-and-gas/forms",
+          "note": "Project application forms and categories; not a personal occupation license."
+        }
+      ]
+    },
+    {
+      "id": "paper-tools",
+      "title": "Public forms and software",
+      "links": [
+        {
+          "label": "USACE: ENG Form 27A",
+          "href": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerForms/Eng_Form_27A_2025Mar%20-%20Final.pdf",
+          "note": "March 2025 daily report for hopper dredges; page 1 fields. Source reviewed through extracted browser text."
+        },
+        {
+          "label": "Microsoft: Filter data in a range or table",
+          "href": "https://support.microsoft.com/en-us/office/filter-data-in-a-range-or-table-01832226-31b5-4568-8806-38c37dcc180e",
+          "note": "Spreadsheet filtering capability; filtering does not verify source fields or authorize work."
+        }
+      ]
+    },
+    {
+      "id": "dredging-and-mud-systems",
+      "title": "Dredging, mud systems and project approvals",
+      "links": [
+        {
+          "label": "OSHA: Mud circulation system",
+          "href": "https://www.osha.gov/etools/oil-and-gas/drilling/mud-system",
+          "note": "Source diagram for a paper information map; not field instructions."
+        },
+        {
+          "label": "USACE: About dredging",
+          "href": "https://dqm.usace.army.mil/education/about-dredging",
+          "note": "Hopper, pipeline and mechanical dredge comparison."
+        },
+        {
+          "label": "EPA: Section 404 permit program",
+          "href": "https://www.epa.gov/cwa-404/permit-program-under-cwa-section-404",
+          "note": "Discharge scope and exemptions."
+        },
+        {
+          "label": "WDFW: About hydraulic project approvals",
+          "href": "https://wdfw.wa.gov/licenses/environmental/hpa/about",
+          "note": "Covered state-water project scope."
+        },
+        {
+          "label": "USACE: Regulatory jurisdiction",
+          "href": "https://www.nwp.usace.army.mil/Missions/Regulatory/Jurisdiction/",
+          "note": "Navigable-water Section 10 work and Section 404 dredged/fill discharge are distinct."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper-only rig or dredge portfolio",
+    "summary": "Choose one track. Public sources support four distinct paper outputs; no site visit, equipment operation, submission or field authorization is involved.",
+    "tracks": [
+      {
+        "id": "derrick",
+        "title": "Track A: derrick work",
+        "badge": "Well system",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read https://www.onetonline.org/link/details/47-5011.00. Map three listed derrick tasks to their information or equipment. Check each task against the profile."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read https://www.onetonline.org/link/details/47-5011.00. Create a paper mud-report field map identifying listed drilling-fluid properties and an unknown-value question. Check the source task and do not describe field operations."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read https://www.pa.gov/agencies/dep/programs-and-services/oil-and-gas/forms. Create a well-type application question sheet. Identify the agency and two distinct listed categories without selecting a real permit."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read https://www.onetonline.org/link/details/47-5011.00 and create a paid-training interview sheet for mud reports, supervision and rotation. Label all employer terms as unknown until offered."
+          }
+        ]
+      },
+      {
+        "id": "dredge",
+        "title": "Track B: dredge work",
+        "badge": "Waterway project",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read https://www.onetonline.org/link/details/53-7031.00. Map three dredge tasks to their equipment or reported information. Check each against the profile."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read https://archive.epa.gov/region02/water/dredge/web/html/types.html. Create a paper comparison of hydraulic and mechanical dredge material transport. Check both categories against the EPA description; do not prescribe operation."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read https://www.epa.gov/cwa-404/permit-program-under-cwa-section-404. Create a paper question sheet distinguishing discharge, jurisdiction and stated exemptions; do not determine approval."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read https://www.onetonline.org/link/details/53-7031.00 and https://archive.epa.gov/region02/water/dredge/web/html/types.html. Draft a vessel-job interview card with equipment type, schedule and training questions. Mark project facts as unknown."
+          }
+        ]
+      }
+    ]
+  }
+}

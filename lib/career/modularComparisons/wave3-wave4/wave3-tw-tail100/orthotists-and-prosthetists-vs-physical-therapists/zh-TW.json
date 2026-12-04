@@ -1,0 +1,669 @@
+{
+  "pairId": "orthotists-and-prosthetists-vs-physical-therapists",
+  "locale": "zh-TW",
+  "title": "義肢裝具技術人員 vs 物理治療師：坐著試配沒反映壓迫，轉身時會一樣嗎？",
+  "shortTitle": "義肢裝具技術人員 vs 物理治療師",
+  "description": "比較臺灣義肢裝具技術人員與物理治療師，從客製試配、移動評估、輔具資格到入行與薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "坐著試配時沒有反映壓迫，一轉身卻覺得義肢鬆了。義肢裝具技術人員先弄清楚是哪一件器具、哪次試配及有沒有相符的複查；物理治療師確認人在什麼活動、什麼協助下回報鬆動。兩份紀錄都需要，但測的是不同東西。同一位團隊成員也可能有不只一種資格，面試時問今天由他以哪種角色負責。想做貼合、製作與維修可先看裝具方向；想負責動作與功能，就把物理治療學歷、實習和登記納入考量。",
+    "interviewBoundaryTitle": "面試時看這兩份工作成果",
+    "interviewBoundaryQuestions": [
+      "新手接哪種器具、維修或文件？誰核取模前的處方以及最後驗收？",
+      "這個治療職會接義肢使用訓練嗎？評估、治療和跨部門複查由誰做？"
+    ],
+    "riasecBoundaryNote": "何倫三碼取自本站興趣向量，供對照工作活動。能力、資格與任用條件各自查證。",
+    "roleA": {
+      "badgeTitle": "義肢裝具技術人員",
+      "riasecLabel": "何倫 RIS",
+      "aliases": "義肢裝具師、輔具技師、義肢裝具室。依聘用負責項核實。",
+      "keywords": "客製義肢、裝具、試配回報、器具版本、維修"
+    },
+    "roleB": {
+      "badgeTitle": "物理治療師",
+      "riasecLabel": "何倫 SIR",
+      "aliases": "物理治療師、復健科物理治療。輔具評估資格請查適用類別。",
+      "keywords": "動作功能、活動條件、使用訓練、治療紀錄"
+    }
+  },
+  "topology": {
+    "title": "同一回訪分兩邊查證",
+    "summary": "器具標籤、試配時點與動作條件要放在各自紀錄。把鬆動感在哪一次發生回報給裝具端，再由治療師追觀察結果。",
+    "ariaLabel": "義肢裝具技術人員及物理治療師的交接順序",
+    "leftZoneTitle": "義肢裝具技術人員",
+    "leftSteps": [
+      {
+        "title": "核器具資料",
+        "detail": "比對處方或團隊要求、器具識別、交件日期。"
+      },
+      {
+        "title": "記試配範圍",
+        "detail": "記當次被回報的情境及需要複查處，另留附件。"
+      },
+      {
+        "title": "留交接人",
+        "detail": "若問題需要臨床判讀，請復健或治療端接手。"
+      }
+    ],
+    "centerZoneTitle": "同一次義肢回訪",
+    "upperBridge": {
+      "title": "器具端回標籤與版本",
+      "line1": "部件、試配時點、回報",
+      "line2": "沒有附件先待查"
+    },
+    "lowerBridge": {
+      "title": "治療端回活動條件",
+      "line1": "活動及協助來源",
+      "line2": "保留原話與未觀察欄"
+    },
+    "rightZoneTitle": "物理治療師",
+    "rightSteps": [
+      {
+        "title": "核治療資料",
+        "detail": "查適用的醫師文件及活動目標，確認所需觀察。"
+      },
+      {
+        "title": "分活動條件",
+        "detail": "分開記坐姿、轉身或步行的原觀察和當時協助。"
+      },
+      {
+        "title": "追功能情境",
+        "detail": "留複評與團隊溝通所需資料，器具疑義回裝具窗口。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "八種日常工作差異",
+    "summary": "兩邊都會面對使用者。要比較的是你會追器具本身，還是負責活動功能；有些醫院成員兼具技術及治療背景，服務責任仍看當次授權與資格。",
+    "roleAColumn": "義肢裝具技術人員",
+    "roleBColumn": "物理治療師",
+    "expandButtonLabel": "展開其餘三個面向",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "id": "row-0",
+        "dimension": "主要交件",
+        "defaultVisible": true,
+        "roleA": "把需求與器具寫成可回查的製作、試配、維修或交件紀錄。若有人回報某種活動有不適，要把感受、器具版本及條件交給後續查證。",
+        "roleB": "依法做物理治療評估、擬定目標與處理內容，包括在責任範圍內核義肢、輪椅或裝具的使用需求。交當次條件、專業判讀及後續計畫。"
+      },
+      {
+        "id": "row-1",
+        "dimension": "一線工具與資料",
+        "defaultVisible": true,
+        "roleA": "常用處方、工作單、零組件清冊與試配紀錄，也可能有取模或模型資料。工作成果要能辨是哪件器具、哪次交付、誰負責複查。",
+        "roleB": "用適用評估表、輔具規格和治療紀錄對照身體與活動功能。活動相同也要記協助者、環境和時點，避免把別人寫的觀察當自己所見。"
+      },
+      {
+        "id": "row-2",
+        "dimension": "雇主與服務情境",
+        "defaultVisible": true,
+        "roleA": "醫院義肢裝具室與輔具服務中心可見客製製作、試配安排及巡迴維修。民間供應或製作端範圍不同，先核服務項及臨床合作方式。",
+        "roleB": "可在復健科、物理治療所或經認可機構依法執業。臺大醫院有下肢義肢使用訓練的分工案例；實際是否含病房或居家，另問雇主。"
+      },
+      {
+        "id": "row-3",
+        "dimension": "實際工作代價",
+        "defaultVisible": true,
+        "roleA": "可能花較長時間在工作室、等材料和反覆追試配。想少搬運或少跨點，先核外出維修、返工與工作站上的體力負荷。",
+        "roleB": "可能需要較多面對個案的時間、肢體協助和詳實紀錄。長時間站立、雙手工作或照顧者的壓力如何分擔，問助力、人力及時段。"
+      },
+      {
+        "id": "row-4",
+        "dimension": "資格與簽認",
+        "defaultVisible": true,
+        "roleA": "依機構分工受理醫師或其他適用文件，負技術製作與交件。若要受託做補助中的法定輔具評估，必須再查評估人員類別及資格。",
+        "roleB": "依法考試領證及登記執業；以疾病治療為目的依醫師診斷、照會或醫囑。適用例外及受託輔具評估資格各依規定，不能用單一證件推定全部。"
+      },
+      {
+        "id": "row-5",
+        "dimension": "學歷及轉職",
+        "defaultVisible": false,
+        "roleA": "依技術職缺問是否接受機械、材料、輔具或復健相關背景及訓練。成大院方樣本有物理治療背景人員，不能倒推所有技術職都必須同一學歷。",
+        "roleB": "準備符合考試規則的物理治療專業科系學歷與實習，再考試領證、申請登記。機械製作、照護工作或運動訓練經歷無法代替應考門檻。"
+      },
+      {
+        "id": "row-6",
+        "dimension": "後續職涯方向",
+        "defaultVisible": false,
+        "roleA": "可深化客製器具版本管理、門診協作及維修服務。想轉補助評估或治療，要先看工作屬於哪一制度並補對應資格。",
+        "roleB": "物理治療方向可以更深入神經、骨科、兒童或輔具使用等工作，依工作場所選適用繼續教育與服務範圍。"
+      },
+      {
+        "id": "row-7",
+        "dimension": "結果怎麼查",
+        "defaultVisible": false,
+        "roleA": "一份試配或維修紀錄要能讓同事找回器具及配件、交付人、使用情境與現況。當事人說某刻舒適，不能外推到所有活動。",
+        "roleB": "一份活動觀察要清楚寫當下使用的器具、協助條件和所見，不把沒有觀察的活動補成可完成。正式功能評估由物理治療職責核對。"
+      }
+    ]
+  },
+  "incident": {
+    "title": "回訪時的兩張紀錄，各回答哪個問題",
+    "summary": "情境模擬。R44 的甲版有坐姿試戴觀察；乙版把轉身時的鬆動回報載入活動情境。未見獨立步行紀錄，也沒有調整器具的決定。",
+    "triggerLabel": "回訪交接：",
+    "triggerBody": "先找器具 A7 的試配來源，再把週一上午那次活動留給適任人員確認。轉身當時的器具附頁缺件，觀察乙版也沒有獨立步行。",
+    "triggerCaveat": "練習僅用合成紀錄，不給患者或服務者任何動作、調整或治療建議。",
+    "recoveryAcceptanceTitle": "器具與功能各自有證據及接手角色",
+    "recoveryAcceptanceCriteria": "技術端能對上器具和情境、找回轉身複查資料；治療端保留陪同情境及原回報、標明未觀察項。是否改器具、是否改服務，需各權責與相符資料再決定。",
+    "defenseLayerNote": "前一次座位上沒有主訴，只說該次條件下的回報。追蹤時要保留兩個來源，供醫療團隊依事件脈絡複核。",
+    "rows": [
+      {
+        "stage": "核器具識別",
+        "roleLabel": "義肢裝具技術人員",
+        "tone": "roleA",
+        "verifiedFacts": "甲版載 A7、坐姿未主訴壓迫。",
+        "openGaps": "缺轉身時的器具複查附件。",
+        "actionAndApproval": "裝具負責人追該附件，未見時列待查。"
+      },
+      {
+        "stage": "核活動條件",
+        "roleLabel": "物理治療師",
+        "tone": "roleB",
+        "verifiedFacts": "乙版一名治療人員陪同轉身一次，回報鬆動。",
+        "openGaps": "沒有獨立步行觀察。",
+        "actionAndApproval": "物理治療師核當下的活動及協助條件。"
+      },
+      {
+        "stage": "送技術待查",
+        "roleLabel": "義肢裝具技術人員",
+        "tone": "roleA",
+        "verifiedFacts": "兩份文件均屬週一上午回訪。",
+        "openGaps": "無從知道鬆動的原因或是否需要調整。",
+        "actionAndApproval": "技術人員記待查，與團隊核資料來源和接件安排。"
+      },
+      {
+        "stage": "交臨床追蹤",
+        "roleLabel": "物理治療師",
+        "tone": "roleB",
+        "verifiedFacts": "原回報與陪同情境都有記錄。",
+        "openGaps": "是否可獨走未觀察，後續安排未核。",
+        "actionAndApproval": "由物理治療師向團隊交代觀察範圍及待補處。"
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "比薪資，也核誰可以執行或確認",
+    "summary": "先比較受僱職責，再問設備、出勤與證書如何列在聘用條件。輔具售價、補助金與個人薪資分開。",
+    "salaryHeading": "把計薪方式寫到兩張聘書",
+    "salaryBody": "勞動部詳細表 3 的物理治療師經常性月薪 46,928 元、全年所得 66.1 萬元，表 18 醫療保健業同列為 46,846 元、66.0 萬元。義肢、義齒等人體輔具技術員在表 3 為 35,377 元、52.9 萬元，表 18 醫療保健業為 36,025 元、50.7 萬元。月薪是 114 年 7 月全時受僱平均，全年是 113 年全年均在職者平均，均為新臺幣。技術員合組含義齒；單一義肢裝具技術職薪差仍無從計算。\n\n技術職的聘書可有月薪、到場試配或維修支援、外出交通及績效。物理治療職先分固定本薪、職務或地點津貼、週末與服務量計法。補助撥付、院所收費、材料費與從業者個人薪資分開看，不從器具單價猜個人待遇。\n\n同城同級用保證月數算年本薪，固定補貼依書面保證次數另列，浮動指標和跨點交通分開估。再問職等認列證書、服務責任、複雜試配或個案紀錄的方式。同時核跨點通勤、技術返工以及下班後處理專業紀錄是否計時。",
+    "certs": [
+      {
+        "name": "物理治療師證書與執業登記",
+        "officialScope": "依應考學歷及實習、考試領證。執業另辦理登記。",
+        "workplaceBoundary": "臨床治療依醫師開的診斷、照會或醫囑；非以疾病治療為目的者按法定例外。器具製作與治療各有權責。",
+        "verificationTips": "查當年實習認定，問登記處所、照會流程及專業紀錄權限。",
+        "officialLinks": [
+          {
+            "label": "物理治療師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020044",
+            "note": "第 1、7、9、12、15 條。領證與登記，評估、訓練、紀錄及依醫師文件的適用範圍。"
+          },
+          {
+            "label": "專技高考醫事人員考試規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=R0040044",
+            "note": "應考資格及附表，含物理治療師與職能治療師實習認定。"
+          },
+          {
+            "label": "考試院｜物理治療師實習認定基準修正",
+            "href": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=196243",
+            "note": "115 年 1 月 16 日修正考試規則第 6 條附表五。應考及實習按當期版本查。"
+          },
+          {
+            "label": "高雄榮總臺南分院｜物理治療師徵才",
+            "href": "https://www.vhyk.gov.tw/News_Content.aspx?n=EA49F59ED5EDCFE9&s=B2E35567C8A616BB&sms=FCB4ADC7DC71311F",
+            "note": "復健科約用樣本，附學歷、考試及相關證照。"
+          }
+        ]
+      },
+      {
+        "name": "輔具評估人員資格與技術委託",
+        "officialScope": "按適用類別核資格及訓練。甲類須有物理治療師或職能治療師考試及格證書，並符合評估人員訓練結業要求。",
+        "workplaceBoundary": "器具製作、依法評估、補助核定是不同工作；技術職稱或培訓不能替代法定評估。",
+        "verificationTips": "持具體服務及輔具類別，問需要的報告、評估者條件及哪個單位核定。",
+        "officialLinks": [
+          {
+            "label": "身心障礙者服務人員資格訓練及管理辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050061",
+            "note": "第 14 條依評估類別核學經歷及訓練。甲類列物理或職能治療師考試及格，另須評估人員訓練結業證明。"
+          },
+          {
+            "label": "身心障礙者輔具費用補助辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050060",
+            "note": "第 7、9–14 條及附表，應備診斷證明或評估報告、主管機關核定及給付。"
+          },
+          {
+            "label": "身心障礙者醫療復健費用及醫療輔具補助辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020178",
+            "note": "第 2、5 條及附表，另核醫療輔具適用及給付。"
+          },
+          {
+            "label": "臺北榮總身障重建中心｜服務與團隊",
+            "href": "https://wd.vghtpe.gov.tw/rc/Fpage.action?fid=948&muid=291",
+            "note": "院方列醫師、物理或職能治療師、義肢裝具師、輔具技師及技術培訓。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "看聘書時多核三件事",
+    "interviewChecklistQuestions": [
+      {
+        "label": "技術交件",
+        "question": "我會接製作、試配、維修還是補助文書？各由誰覆核？"
+      },
+      {
+        "label": "移動評估",
+        "question": "新人如何與醫師或裝具室回報活動中遇到的問題？"
+      },
+      {
+        "label": "給付安排",
+        "question": "出勤、巡迴及材料或重做類加給有哪些書面條件？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "用四週確認工作重心",
+    "summary": "使用臺灣院方及主管機關公開資料，合成一組文書。每週能用紙面欄位替代；不得使用任何病歷、器具或當事人。",
+    "tracks": [
+      {
+        "id": "track-0",
+        "title": "義肢裝具軌｜追器具版次與技術交接",
+        "badge": "義肢裝具技術人員",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交器具交件流程圖。用臺大義肢裝具室公開分工，畫醫師處方、團隊討論、製作、技術複查四段，替每段寫任一紙面附件及有權接手角色。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "按臺大復健部「義肢及裝具製作裝配」及成大醫院「義肢裝具」原頁對讀兩院角色：醫師文件、製作裝配、使用訓練分列。交可回到段落的角色表，留一列未知。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交補助文件索引。依輔具費用補助辦法的申請、評估及核定，寫三欄與證明文件，對一個合成申請刻意漏掉附件，讓同伴指出須誰補。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交返修來源比對。依成大院方義肢與維修服務，用自造舊版與新版交件，分開當事人原回報、器具結果、尚待複查與收件人。避免推寫功能結論。"
+          }
+        ]
+      },
+      {
+        "id": "track-1",
+        "title": "物理治療軌｜記清楚活動條件",
+        "badge": "物理治療師",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交一頁任務字典。讀物理治療師法列評估與訓練，分活動觀察、治療紀錄、器具使用服務及依職責轉介。每類留一個誰可複核的例子。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交同一活動的條件卡。以臺大院方下肢義肢使用訓練分工當背景，自造時間、協助、活動和觀察四欄，能辨出哪筆資料不能用來判斷獨立活動。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交應考及聘用的分水嶺。依考試規則、實習基準與高榮徵才，把學歷、實習、考試證書與執業分開，圈一項雇主面試還要實問的條件。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "用臺大復健部公開服務及物理治療師法，交一張合成案的跨職紙面回報。每項標可對讀的角色、資料來源與一個待查；請同伴指出哪項不能當作專業核准。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把喜歡的工作和能接受的條件分開勾",
+    "summary": "把器具製作、活動觀察和長期工作條件分開圈。當兩職都吸引你，先完成一次紙面交班再問職缺。",
+    "skillsHeading": "技能｜想練的成果",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "track": "roleA",
+        "label": "能追器具標籤",
+        "summary": "以工作單及附件回查製作、試配和維修版本。",
+        "interviewQuestions": [
+          "目前用什麼欄位辨識試配前後？"
+        ]
+      },
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "願意記下返修原因",
+        "summary": "從回報情境找對承接角色，器具與功能資料分欄。",
+        "interviewQuestions": [
+          "哪種情況由製作端回、哪種要送復健？"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "喜歡記活動條件",
+        "summary": "區分協助下表現、獨立活動與未觀察。",
+        "interviewQuestions": [
+          "臨床督導最常查紀錄的哪件事？"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "能交跨團隊紀錄",
+        "summary": "把器具使用情境帶回適任團隊。",
+        "interviewQuestions": [
+          "哪類疑義該交醫師、裝具室或輔具中心？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜能接受的日常",
+    "conditionsOptions": [
+      {
+        "id": "cond-0",
+        "track": "roleA",
+        "label": "接受工作室及外勤切換",
+        "summary": "問每週實際會在哪裡製作、試配或維護。",
+        "interviewQuestions": [
+          "跨區維修需要與哪些人同行？"
+        ]
+      },
+      {
+        "id": "cond-1",
+        "track": "roleA",
+        "label": "能承受素材等候與返工",
+        "summary": "一張交件紙要能容納材料、時間和待核。",
+        "interviewQuestions": [
+          "轉介、交件與後續修改怎麼排？"
+        ]
+      },
+      {
+        "id": "cond-2",
+        "track": "roleB",
+        "label": "能投入科系、實習與證書",
+        "summary": "轉入臨床要留出教育與見習的時間。",
+        "interviewQuestions": [
+          "先前相關學習哪些可被應考規則採認？"
+        ]
+      },
+      {
+        "id": "cond-3",
+        "track": "roleB",
+        "label": "可接受服務互動負荷",
+        "summary": "需兼顧注意力、現場協作和寫紀錄。",
+        "interviewQuestions": [
+          "治療之外有多少備課、記錄與團隊會議時間？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "新手接哪種器具、維修或文件？誰核取模前的處方以及最後驗收？",
+      "這個治療職會接義肢使用訓練嗎？評估、治療和跨部門複查由誰做？"
+    ],
+    "crossTrackNote": "若教育時間與照護面對面的負荷是主要差異，先拿當期職缺與考試文件問清，再決定投遞或進修。",
+    "offlinePrintHint": "列印後，每欄圈一條帶去問。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：試配便條與移動紀錄，哪一張少了條件",
+    "summary": "用五分鐘寫合成紀錄；不試戴、不調整、不做動作，引導、測量或診療均不在題內。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開參考文件：",
+    "publicLinks": [
+      {
+        "label": "臺大醫院｜義肢裝具製作裝配",
+        "href": "https://www.ntuh.gov.tw/PMR/Fpage.action?fid=7813&muid=7302",
+        "note": "義肢裝具室、醫師處方、義肢討論會與物理或職能治療訓練分工。"
+      },
+      {
+        "label": "物理治療師法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020044",
+        "note": "第 1、7、9、12、15 條。領證與登記，評估、訓練、紀錄及依醫師文件的適用範圍。"
+      }
+    ],
+    "factSummaryHeading": "桌面題面：",
+    "factSummary": "官方文件用途：臺大醫院分義肢裝具室與物理治療端，物理治療師法列評估、使用訓練和紀錄責任。以下只做離線資料判讀。\n\n合成情境：下肢義肢回訪 R44，週一上午。器具甲版列器具標籤 A7，坐姿記「未主訴壓迫」；沒有轉身時的器具複查附件。移動乙版寫在有一名治療人員陪同下轉身一次，當事人回報有鬆動感；沒有獨立步行觀察。裝具負責人追器具複查，物理治療師核移動條件並向團隊說明；沒有器具調整或已可獨走的結論。",
+    "taskA": {
+      "title": "A 軌｜交器具回查卡",
+      "instruction": "保留 R44、時段與兩版來源，寫 A7 坐姿已知、轉身缺附件和收件者；乙版交物理治療師。"
+    },
+    "taskB": {
+      "title": "B 軌｜交移動條件卡",
+      "instruction": "保留 R44、時段及兩版來源，寫陪同、轉身和原回報，標未觀察的部分。請物理治療師複核，器具另轉裝具窗口。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "共用兩項加本軌兩項，四項都到位即完成。",
+    "rubricItems": [
+      "共用：保留 R44、週一上午、器具甲版與移動乙版。",
+      "共用：寫出另一軌待查及其接手人，不自行認定可獨走或可調整。",
+      "A軌：甲版 A7，坐姿未主訴壓迫；缺轉身器具複查。",
+      "A軌：請裝具負責人追相符複查附件。",
+      "B軌：乙版一名治療人員陪同、轉身一次、回報鬆動。",
+      "B軌：沒有獨立步行觀察，由物理治療師複核條件。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "R44 週一上午，甲版器具 A7，坐姿未主訴壓迫；欠轉身時器具複查附件，交裝具負責人追。乙版記一名治療人員陪同轉身一次並回報鬆動，交物理治療師補條件。保留兩版來源，只記待查，沒有獨走或調整器具的結論。請接手者核當次的同一器具標籤及複查時點，再更新便條。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "R44 週一上午，移動乙版是一名治療人員陪同轉身一次，當事人回報鬆動，獨立步行未觀察。由物理治療師核移動條件。器具甲版 A7 的坐姿紀錄不能補轉身器具查驗，交裝具負責人追。兩張單都不填可獨走或調整。陪同下轉身的回報只能留在該次情境，仍需核轉身複查。"
+  },
+  "tools": {
+    "title": "決定下一步要證明什麼",
+    "summary": "用當前的一個問題選工具，保留答案下次回去問。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "整理你想做的日常活動",
+        "description": "先辨自己較偏向製作與器具細節，還是想跟人一起追功能表現。",
+        "ctaLabel": "探索興趣",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "purposeHint": "還在找方向"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對喜歡的工作方式",
+        "description": "核工作室、外勤、門診以及需要面對人與支援動作的強度。",
+        "ctaLabel": "整理工作條件",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "purposeHint": "已知道自己在乎什麼"
+      },
+      {
+        "id": "compare",
+        "badge": "職業比較",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換一對職業比較",
+        "description": "若考慮職能治療或其他輔具工作，就換成當下兩個方向比。",
+        "ctaLabel": "比較其他工作",
+        "href": "/zh-TW/career/compare",
+        "purposeHint": "有另一個選項"
+      },
+      {
+        "id": "worksheet",
+        "badge": "下一個行動",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留下面試查證紀錄",
+        "description": "存下想看的器具交班、待查角色和學歷投入問題。",
+        "ctaLabel": "使用探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet",
+        "purposeHint": "準備跟現職人員聊"
+      }
+    ],
+    "profileLinksLabel": "讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "義肢裝具技術人員職業檔案",
+        "href": "/zh-TW/career/jobs/orthotists-and-prosthetists"
+      },
+      {
+        "label": "物理治療師職業檔案",
+        "href": "/zh-TW/career/jobs/physical-therapists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-0",
+      "question": "義肢裝具技術人員也會參與功能評估嗎？",
+      "answer": "團隊可能由同一人兼具技術及臨床資格。要看當次是在查器具和試配，還是按法規進行專業治療或補助評估。先核具體工作及文件的簽認角色。"
+    },
+    {
+      "id": "faq-1",
+      "question": "同城兩職的薪資應怎麼算？",
+      "answer": "先按聘書拆月薪、固定津貼、外出、服務量與績效，浮動取書面。按證書、技術深度和臨床責任核職等。只整理零件或代登紀錄時問之後能否接核心交件。同城同級比較保證年額、變動估算和含交通工時。"
+    },
+    {
+      "id": "faq-2",
+      "question": "2026 年表格工具能判定器具是否合用嗎？",
+      "answer": "Excel 可把器具編號不一致、複查日期空白或評估附件缺件標色。是否貼合與活動能力要看當時的完整專業資料，判定和交接由有權人負責。"
+    },
+    {
+      "id": "faq-3",
+      "question": "坐姿紀錄未主訴壓迫，為什麼還要另查轉身時的紀錄？",
+      "answer": "一筆紀錄只適用當下條件。若有人在不同活動回報鬆動，應把活動、協助、器具版本和時間交給對應人員複核，無法自動判定需調整或可自行行走。"
+    },
+    {
+      "id": "faq-4",
+      "question": "能先做器具製作，再往物理治療轉嗎？",
+      "answer": "技術經驗帶來器具知識，但物理治療須按規定的科系學歷、實習、考試和執業登記。打算轉職時，先看還缺哪些門檻與要投入多久。"
+    },
+    {
+      "id": "faq-5",
+      "question": "會做義肢就能替申請者寫補助評估嗎？",
+      "answer": "要看補助規定、適用輔具類別與評估人員條件。器具製作是不同職責；是否核定補助依主管機關與委託流程。"
+    },
+    {
+      "id": "faq-6",
+      "question": "想見習，先問義肢裝具室還是復健部？",
+      "answer": "想觀察器具如何交件、複查或維修，先問裝具室。想了解功能觀察、臨床紀錄與協作，問治療單位在隱私及班表條件下能提供何種正式見習。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "source-0",
+      "title": "薪資調查及職類",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/",
+          "note": "115 年 5 月發布。114 年 7 月全時受僱員工平均經常性月薪，與 113 年全年所得分開。"
+        },
+        {
+          "label": "勞動部詳細表 3｜物理治療師與人體輔具技術員",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "首工作表轉錄有效資料列 39、98。正式 PDF 義肢義齒合組見第 32 頁。"
+        },
+        {
+          "label": "勞動部詳細表 18｜醫療保健業同列",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435018.ods",
+          "note": "首工作表轉錄有效資料列 18、39，取醫療保健業子欄；技術欄含義齒，非單一義肢裝具職。"
+        }
+      ]
+    },
+    {
+      "id": "source-1",
+      "title": "臺灣義肢裝具與服務",
+      "links": [
+        {
+          "label": "臺大醫院｜義肢裝具製作裝配",
+          "href": "https://www.ntuh.gov.tw/PMR/Fpage.action?fid=7813&muid=7302",
+          "note": "義肢裝具室、醫師處方、義肢討論會與物理或職能治療訓練分工。"
+        },
+        {
+          "label": "臺北榮總身障重建中心｜服務與團隊",
+          "href": "https://wd.vghtpe.gov.tw/rc/Fpage.action?fid=948&muid=291",
+          "note": "院方列醫師、物理或職能治療師、義肢裝具師、輔具技師及技術培訓。"
+        },
+        {
+          "label": "成大醫院復健部｜義肢裝具",
+          "href": "https://rehab.hosp.ncku.edu.tw/p/412-1100-29933.php?Lang=zh-tw",
+          "note": "呈現一名成員兼具物理治療師背景，與義肢製作、評估及維修服務。限該院人員樣本。"
+        },
+        {
+          "label": "衛福部｜輔具中心服務說明",
+          "href": "https://www.mohw.gov.tw/cp-2737-8725-1.html",
+          "note": "輔具諮詢、評估、維修等不同服務。服務名稱不等於每位人員的權限。"
+        },
+        {
+          "label": "身心障礙者輔具費用補助辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050060",
+          "note": "第 7、9–14 條及附表，應備診斷證明或評估報告、主管機關核定及給付。"
+        },
+        {
+          "label": "身心障礙者服務人員資格訓練及管理辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050061",
+          "note": "第 14 條依評估類別核學經歷及訓練。甲類列物理或職能治療師考試及格，另須評估人員訓練結業證明。"
+        },
+        {
+          "label": "身心障礙者醫療復健費用及醫療輔具補助辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020178",
+          "note": "第 2、5 條及附表，另核醫療輔具適用及給付。"
+        },
+        {
+          "label": "臺北榮總｜115 年輔具費用補助資源手冊",
+          "href": "https://wd.vghtpe.gov.tw/rc/files/%E8%BA%AB%E5%BF%83%E9%9A%9C%E7%A4%99%E8%80%85%E8%BC%94%E5%85%B7%E8%B2%BB%E7%94%A8%E8%A3%9C%E5%8A%A9%E8%B3%87%E6%BA%90%E6%89%8B%E5%86%8A_1150421%E7%89%88.pdf#page=18",
+          "note": "115-04-21 版，PDF 第 18 頁轉載評估人員資格。條款效力以法規正文為準。"
+        },
+        {
+          "label": "身心障礙者個人照顧服務辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050187",
+          "note": "輔具服務及評估人員設置依服務方案和適用條件查。"
+        }
+      ]
+    },
+    {
+      "id": "source-2",
+      "title": "物理治療及職涯材料",
+      "links": [
+        {
+          "label": "物理治療師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020044",
+          "note": "第 1、7、9、12、15 條。領證與登記，評估、訓練、紀錄及依醫師文件的適用範圍。"
+        },
+        {
+          "label": "專技高考醫事人員考試規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=R0040044",
+          "note": "應考資格及附表，含物理治療師與職能治療師實習認定。"
+        },
+        {
+          "label": "考試院｜物理治療師實習認定基準修正",
+          "href": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=196243",
+          "note": "115 年 1 月 16 日修正考試規則第 6 條附表五。應考及實習按當期版本查。"
+        },
+        {
+          "label": "高雄榮總臺南分院｜物理治療師徵才",
+          "href": "https://www.vhyk.gov.tw/News_Content.aspx?n=EA49F59ED5EDCFE9&s=B2E35567C8A616BB&sms=FCB4ADC7DC71311F",
+          "note": "復健科約用樣本，附學歷、考試及相關證照。"
+        },
+        {
+          "label": "個人資料保護法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021",
+          "note": "第 6 條病歷、醫療等資料的蒐集處理利用條件。紙面作品全用合成。"
+        },
+        {
+          "label": "Microsoft Support｜Excel 條件式格式",
+          "href": "https://support.microsoft.com/zh-tw/excel/use-conditional-formatting-to-highlight-information-in-excel",
+          "note": "醒目提示由輸入值及設定規則決定；可用紙面欄位代替。"
+        },
+        {
+          "label": "國軍高雄總醫院｜物理治療師招募",
+          "href": "https://802.mnd.gov.tw/articles/kaohsiung-military-hospital-pt-recruitment?locale=zh-TW",
+          "note": "復健科的治療、電子病歷及醫師處方為雇主樣本。"
+        }
+      ]
+    }
+  ]
+}

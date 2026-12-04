@@ -1,0 +1,573 @@
+{
+  "pairId": "facilities-managers-vs-security-managers",
+  "locale": "en",
+  "title": "Facilities Managers vs. Security Managers: Which Building Problems Do You Want to Own?",
+  "shortTitle": "Facilities vs. Security Managers",
+  "description": "Compare facilities and security management through deliverables, working conditions, pay evidence, licensing, and a practical desk exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A leaking lobby needs a repair and a way to receive visitors safely. One manager coordinates the building's condition; the other coordinates the protective response and communication. Choose facilities if you want to connect maintenance, vendors, budgets, and usable space. Choose security if you want to organize protective policies, staff, incident reporting, and escalation. Neither title alone grants authority to reopen a space, operate equipment, or override a site's procedures. Both can work at offices, campuses, and institutions, but their deliverables make a useful first distinction.",
+    "roleA": {
+      "badgeTitle": "Facilities manager",
+      "riasecLabel": "Holland Enterprising · Conventional · Realistic",
+      "aliases": "Facilities manager; facilities director",
+      "keywords": "Building services · maintenance planning · vendors"
+    },
+    "roleB": {
+      "badgeTitle": "Security manager",
+      "riasecLabel": "Holland Enterprising · Conventional · Investigative",
+      "aliases": "Security manager; security director",
+      "keywords": "Protective operations · people · incident coordination"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the actual role",
+    "interviewBoundaryQuestions": [
+      "Which maintenance records and vendor decisions will this facilities position own, and who approves spending or reopening?",
+      "Which protective policies, staff decisions, and incident reports belong to this security position, and who authorizes changes?"
+    ],
+    "riasecBoundaryNote": "These are the three highest dimensions in the site’s six-axis interest vectors, not a test result, qualification, or prediction of performance. Ties retain the published axis order."
+  },
+  "topology": {
+    "title": "Two routes through the same building",
+    "summary": "The handoff is a decision chain, not a claim that one manager controls the other. Each organization assigns its own authority and escalation procedure.",
+    "ariaLabel": "Facilities and security work routes",
+    "leftZoneTitle": "Facilities route",
+    "leftSteps": [
+      {
+        "title": "1. Define service needs",
+        "detail": "Translate a building complaint or planned inspection into a work order, scope, priority, and affected service. Separate what is observed from what requires a qualified diagnosis."
+      },
+      {
+        "title": "2. Coordinate the work",
+        "detail": "Arrange an authorized vendor or maintenance team, document the scheduled window, and communicate disruption to occupants. The manager coordinates rather than assuming every technical trade duty."
+      },
+      {
+        "title": "3. Record the result",
+        "detail": "Collect completion and inspection information, note unresolved conditions, and provide the designated decision maker with a clear status. A closed work order alone is not permission to resume use."
+      }
+    ],
+    "centerZoneTitle": "Shared handoff",
+    "upperBridge": {
+      "title": "Conditions and timing",
+      "line1": "Facilities supplies the repair and inspection status.",
+      "line2": "Security supplies the status of the temporary protective arrangement."
+    },
+    "lowerBridge": {
+      "title": "Authority and communication",
+      "line1": "A site-designated lead applies the organization’s acceptance procedure.",
+      "line2": "Authorized staff communicate the decision and update the relevant records."
+    },
+    "rightZoneTitle": "Security route",
+    "rightSteps": [
+      {
+        "title": "1. Define the protective concern",
+        "detail": "Document the reported event, people affected, and information gaps without treating an unverified report as a confirmed threat or revealing sensitive details."
+      },
+      {
+        "title": "2. Coordinate the response",
+        "detail": "Work within an approved plan to communicate with reception and authorized personnel. A manager’s role may involve staffing and policy, while physical actions remain with designated staff."
+      },
+      {
+        "title": "3. Report and hand over",
+        "detail": "Record what was communicated, identify unresolved questions, and give the site lead the information needed for a decision. The organization determines who can change protective arrangements."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before comparing titles",
+    "summary": "The examples explain work structure; employers allocate these duties differently.",
+    "roleAColumn": "Facilities manager",
+    "roleBColumn": "Security manager",
+    "expandButtonLabel": "Show 3 more rows",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "r0",
+        "dimension": "Primary output",
+        "roleA": "A maintenance plan, documented work order, budget or vendor service review connects an asset to its service condition. The useful result is a building service that can be checked against the agreed scope.",
+        "roleB": "A protective policy, staffing plan or incident report connects a risk concern to assigned responsibilities and escalation. The useful result is a documented response that authorized people can understand.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r1",
+        "dimension": "People and employers",
+        "roleA": "Organizations with buildings, including schools, offices and health facilities, need services and contractors coordinated. Scope can range from one property to a portfolio; ask what assets and staff are actually assigned.",
+        "roleB": "Organizations with people and property may use in-house security or buy regulated services. Ask whether the job manages internal policy, a contracted service, or a licensed security business; those arrangements are not interchangeable.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r2",
+        "dimension": "Work cycle",
+        "roleA": "Preventive maintenance, service requests, contractor windows and budget review combine planned work with interruptions. An urgent fault can reorder the day; the calendar alone does not show who is on call.",
+        "roleB": "Staff coverage, policy reviews and incident communication can combine planned work with urgent escalation. Coverage, shifts and after-hours responsibility depend on the employer and its protective arrangements.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r3",
+        "dimension": "First-line tools and materials",
+        "roleA": "A computerized maintenance management system (CMMS), HVAC service records, work orders, vendor proposals and asset lists help track conditions and outstanding work. A record is a management aid, not a technical inspection.",
+        "roleB": "Access-control policies, staffing schedules, incident report forms and communication logs can organize protective work. Authorization and the actual system configuration remain with the employer; an example form does not grant access.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r4",
+        "dimension": "Approval and handoff",
+        "roleA": "The manager can prepare repair information and recommend a next step within delegated authority. Spending approval, inspection sign-off and the decision to reopen depend on the organization and any required qualified professional.",
+        "roleB": "The manager can present protective status and coordinate staff under the organization’s plan. A change to an access arrangement or a reopening decision requires the person designated by that plan.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r5",
+        "dimension": "Work environment and tradeoffs",
+        "roleA": "Walkthroughs, contractor meetings and desk-based records may compete for attention. The friction is switching between detailed maintenance follow-up, occupant complaints and budget limits; ask about travel, lifting expectations and emergency coverage.",
+        "roleB": "The work can include coordination with people under stress, sensitive reports and staffing decisions as well as desk work. Emotional demands and irregular response expectations merit a direct discussion; ask about actual shift and escalation coverage.",
+        "defaultVisible": false
+      },
+      {
+        "id": "r6",
+        "dimension": "Entry and mobility",
+        "roleA": "BLS describes a bachelor’s degree and related experience for facilities managers, though employer requirements vary. A facilities coordinator or maintenance administration role can expose a newcomer to work orders, contractors and budgets.",
+        "roleB": "O*NET places security managers in Job Zone Four, indicating considerable preparation. Experience in security operations or related work may help, but a title or desk exercise does not establish eligibility for regulated duties.",
+        "defaultVisible": false
+      },
+      {
+        "id": "r7",
+        "dimension": "Cost of a poor fit",
+        "roleA": "A person who dislikes tracking incomplete repairs, procurement constraints or repeated service requests may find the work draining even if they enjoy buildings. Ask to see the responsibilities attached to a representative role.",
+        "roleB": "A person who dislikes handling confidential reports, communicating during uncertainty or scheduling people may find protective management difficult. Ask how reports are reviewed and who carries after-hours decisions.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A lobby interruption: who hands off what?",
+    "summary": "This is an editorial simulation for an office, not an operating instruction or a real building plan.",
+    "triggerLabel": "Scenario: ",
+    "triggerBody": "A leak is reported in a lobby before visitors arrive. The site has an already approved temporary reception arrangement. Maintenance reports repair completion, but the required inspection has not yet been recorded.",
+    "triggerCaveat": "No reader is asked to enter a site, test a control, route people, or operate equipment. Local procedure and the site-designated decision maker govern real incidents.",
+    "rows": [
+      {
+        "stage": "Assess",
+        "roleLabel": "Facilities manager",
+        "tone": "roleA",
+        "verifiedFacts": "A leak was reported; maintenance completion is reported.",
+        "openGaps": "Inspection result and remaining building condition are unknown.",
+        "actionAndApproval": "Request the authorized maintenance and inspection status, then provide it to the site lead; do not represent an unsigned check as complete."
+      },
+      {
+        "stage": "Coordinate",
+        "roleLabel": "Security manager",
+        "tone": "roleB",
+        "verifiedFacts": "An approved temporary reception arrangement exists in this simulation.",
+        "openGaps": "The duration and notification status need confirmation.",
+        "actionAndApproval": "Record the status and coordinate communication through authorized staff; the site lead retains the decision under the stated procedure."
+      },
+      {
+        "stage": "Decide",
+        "roleLabel": "Site lead",
+        "tone": "roleA",
+        "verifiedFacts": "Both managers have supplied their status reports.",
+        "openGaps": "Any missing inspection or protective confirmation remains open.",
+        "actionAndApproval": "The designated lead decides under the site procedure; authorized staff communicate the decision and update the record."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the handoff complete?",
+    "recoveryAcceptanceCriteria": "The required inspection result is documented, the temporary arrangement and communication status are confirmed, unresolved items have an owner, and the designated lead records the decision. If a condition is missing, the paper record stays open.",
+    "defenseLayerNote": "A repair record and a protective status report answer different questions; neither independently proves the entire site is ready."
+  },
+  "payAndCerts": {
+    "title": "Pay, qualifications and the limits of the data",
+    "summary": "A job title is not a pay series, a license, or a promise of signing authority.",
+    "salaryHeading": "One national wage distribution, not two salaries",
+    "salaryBody": "Both O*NET occupations map to the same BLS OEWS facilities managers category, SOC 11-3013. Its May 2025 U.S. annual 10th, 25th, median, 75th and 90th percentiles are $64,480, $82,020, $106,660, $138,870 and $176,120. These are one distribution for covered wage and salary employees, not two role-specific distributions. The $111,640 spread between the 10th and 90th percentiles describes this parent category; it does not measure a facilities-versus-security pay gap. OEWS straight-time gross wage estimates exclude overtime premiums and benefits.\n\nAn offer may combine base salary with a bonus, shift or on-call payment, and benefits; which elements exist and how they are calculated depend on the written offer and employer policy. Facilities work can be graded around building scope, service budgets and vendor responsibility, while a security role may be graded around staffing, protective policy and incident accountability. These are dimensions to check in a specific employer’s grading system, not proven causes of a higher salary.\n\nCompare offers in the same city, level and period. Annualize guaranteed base pay consistently, list variable compensation separately, and account for employee benefit costs, expected hours, on-call arrangements and commuting. A higher headline amount may buy more coverage or require substantial travel. Compare the actual assignment and the written terms rather than subtracting the single national series from itself.",
+    "certs": [
+      {
+        "name": "California private patrol operator and qualified manager",
+        "officialScope": "California BSIS regulates the private patrol operator business and its qualified manager requirements. The application packet identifies qualifications and the business licensing process.",
+        "workplaceBoundary": "This is not a universal license for every in-house security manager. Determine whether the employer offers regulated private patrol services and which role you would hold.",
+        "verificationTips": "Read the current BSIS packet and confirm the employer and individual role with the bureau.",
+        "officialLinks": [
+          {
+            "label": "California BSIS licensing packet",
+            "href": "https://www.bsis.ca.gov/forms_pubs/ppo_app.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Texas private security company representative",
+        "officialScope": "Texas DPS sets experience, eligibility and examination requirements for company representatives; service categories affect the required qualifications.",
+        "workplaceBoundary": "A designated representative of a regulated company is different from an internal security management title. The title alone does not establish a statutory duty to qualify.",
+        "verificationTips": "Check the company’s service category, representative designation and current DPS requirements.",
+        "officialLinks": [
+          {
+            "label": "Texas DPS company representative requirements",
+            "href": "https://www.dps.texas.gov/section/private-security/company-representative-experience-and-examination-information"
+          }
+        ]
+      },
+      {
+        "name": "Facilities training and technical credentials",
+        "officialScope": "A management title does not itself authorize regulated trade work; credentials and technical licenses have their own issuing bodies and scopes.",
+        "workplaceBoundary": "An employer may value management training while retaining licensed contractors for technical work. An employer preference is not automatically a legal prerequisite.",
+        "verificationTips": "Identify the actual duties and jurisdiction first, then verify any required credential with its issuing authority."
+      }
+    ],
+    "interviewChecklistTitle": "Read the offer and the authority together",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Which buildings, staff, vendors and budget are assigned to the position?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who approves spending, professional inspection and a return to normal use?"
+      },
+      {
+        "label": "Coverage",
+        "question": "What are the written hours, after-hours rotation and compensation terms?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Select any statements that fit. The columns are separate prompts, not a combined score or diagnosis.",
+    "skillsHeading": "Skills to test",
+    "skillsOptions": [
+      {
+        "id": "s1",
+        "track": "roleA",
+        "label": "Maintain a service record",
+        "summary": "Can you turn an incomplete maintenance request into an understandable work order and follow it through?",
+        "interviewQuestions": [
+          "What information is required to close a work order?"
+        ]
+      },
+      {
+        "id": "s2",
+        "track": "roleA",
+        "label": "Compare vendor work",
+        "summary": "Can you compare scope, timing and evidence of completion without pretending to be a licensed technician?",
+        "interviewQuestions": [
+          "Who accepts contractor work?"
+        ]
+      },
+      {
+        "id": "s3",
+        "track": "roleB",
+        "label": "Write a clear incident summary",
+        "summary": "Can you distinguish verified details, unknowns and the next authorized recipient?",
+        "interviewQuestions": [
+          "Who reviews incident records?"
+        ]
+      },
+      {
+        "id": "s4",
+        "track": "roleB",
+        "label": "Coordinate people",
+        "summary": "Can you explain a policy and track an assigned action without overstating your authority?",
+        "interviewQuestions": [
+          "How are protective responsibilities assigned?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "c1",
+        "label": "Interruptions",
+        "summary": "Find out how service requests or incident reports interrupt planned work.",
+        "interviewQuestions": [
+          "Who takes escalation when several issues arrive together?"
+        ]
+      },
+      {
+        "id": "c2",
+        "label": "Schedule",
+        "summary": "Ask for the actual coverage calendar and on-call agreement, including compensation.",
+        "interviewQuestions": [
+          "How is after-hours coverage shared?"
+        ]
+      },
+      {
+        "id": "c3",
+        "label": "Location",
+        "summary": "Clarify site visits, travel between buildings and any physical requirements.",
+        "interviewQuestions": [
+          "How many locations will I visit?"
+        ]
+      },
+      {
+        "id": "c4",
+        "label": "Decision support",
+        "summary": "Understand who resolves a conflict between operational continuity, spending and protective measures.",
+        "interviewQuestions": [
+          "Who has final decision authority?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "How is this role evaluated?"
+    ],
+    "crossTrackNote": "Liking one skill does not settle your willingness to accept a particular schedule or workplace.",
+    "offlinePrintHint": "Write down the questions you want answered and use them to compare actual job descriptions."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute paper handoff",
+    "summary": "Choose either track. Read the EIA table or offline excerpt, then write a paper handoff. Track B also uses the stated simulation and CISA communication guidance. No real site is involved.",
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "EIA 2018 CBECS Table B21",
+        "href": "https://www.eia.gov/consumption/commercial/data/2018/bc/html/b21.php",
+        "note": "Office row; number of buildings in thousands; released 2021, revised 2022."
+      },
+      {
+        "label": "CISA Security Planning Workbook, communications, pages 30–31",
+        "href": "https://www.cisa.gov/sites/default/files/2023-09/CISA_Security_Planning_Workbook_508-FINAL.pdf#page=30",
+        "note": "Identifies initial notification, personnel updates and public messaging approval as planning considerations."
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "In 2018 the estimated U.S. office-building count was 970 thousand. Of that total, 939 thousand used energy for cooling and 139 thousand for electricity generation. More than one use may apply to a building. The table does not identify a particular site or describe its condition."
+      }
+    ],
+    "taskA": {
+      "title": "Track A — facilities handoff",
+      "instruction": "Calculate both proportions using 970 as the denominator. Write a short planning note naming one maintenance information gap and the person who would authorize any next step. Do not assume the survey describes your building."
+    },
+    "taskB": {
+      "title": "Track B — security handoff",
+      "instruction": "Calculate both proportions using 970 as denominator. Simulation: a service interruption is reported, visitors are expected, and no public message has been approved. The designated site lead can approve messages; an assigned communications staff member may distribute approved messages. Decide what to tell the lead and whether to send an unapproved message. A real organization’s authority is unknown. Do not identify or inspect a real site."
+    },
+    "rubricTitle": "Check your handoff",
+    "rubricHeading": "Each track checks four items",
+    "rubricPassRule": "Meet both common checks plus both checks for your chosen track.",
+    "rubricItems": [
+      "Both: Use 970 thousand office buildings as the denominator and calculate approximately 96.8% cooling and 14.3% electricity generation.",
+      "Both: State that categories overlap and that survey estimates do not establish any specific building’s equipment.",
+      "Track A: Identify a facilities maintenance information gap without asserting a site condition.",
+      "Track A: Send the note to the designated site lead for authorization; do not assign yourself technical approval.",
+      "Track B: Tell the site lead the reported interruption and pending visitors; distinguish the report from verified conditions and withhold an unapproved public message.",
+      "Track B: Request the designated lead’s decision and identify assigned communications staff as the distributor only after approval; real authority remains unknown."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "The 2018 office row estimates 970 thousand buildings; 939 divided by 970 is about 96.8%, and 139 divided by 970 is about 14.3%. Energy uses can overlap, and these survey estimates cannot tell us what equipment a particular building has. My facilities question is whether the site has an accurate, authorized maintenance inventory. I would send the planning note and that unanswered question to the designated site lead, who determines whether and how authorized staff should obtain the information.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The office estimate is 970 thousand: 939/970 is about 96.8% for cooling, and 139/970 is about 14.3% for electricity generation. Categories overlap, and estimates do not establish a particular building’s equipment. In this simulation I would tell the designated site lead that an interruption was reported and visitors are expected, while the facts and public message remain unverified. I would withhold the unapproved public message and request the lead’s decision; assigned communications staff would distribute only an approved message. Real authority is unknown."
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day exploration",
+    "title": "Build a paper portfolio in four weeks",
+    "summary": "Choose a track and use the linked public materials without an account. These exercises demonstrate how you organize information; they do not qualify you for a job or authorize site work.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Facilities track",
+        "badge": "Paper only",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the public O*NET facilities tasks page to make a one-page task map. Acceptance: list four tasks and identify a possible output for each, with source link and access date."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the BLS Occupational Outlook Handbook to draft an entry-path comparison. Acceptance: show education and related-experience guidance separately from an example employer’s unverified requirements; cite the handbook."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build on your Week 1 task map and Week 2 entry comparison. Read GSA PBS Safety and Health Management, section 3(b)(7), on a building manager’s log of reports, dates, actions and resolution. Make a paper record for a made-up service request. Acceptance: show receipt date, reported condition, action, resolution status and one unresolved item; label it a simulation, not a GSA form or requirement for every employer."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use your Week 3 record and read the same GSA policy, section 5(d)(2), on service contract representatives documenting performance and deficiencies. Write a one-page handoff for the invented request. Acceptance: distinguish reported work from inspection evidence, list one outstanding deficiency and its recipient, and leave the actual approval authority unresolved until the organization identifies it. The federal policy is a reference, not a rule for all workplaces."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Security track",
+        "badge": "Paper only",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the public O*NET security tasks page to make a one-page task map. Acceptance: identify four tasks, one possible record for each, and the source link and access date."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the California BSIS packet and Texas DPS representative page. Acceptance: write two short jurisdiction-specific notes distinguishing regulated business roles from an internal manager title."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build on your Week 1 task map and Week 2 licensing comparison. Read CISA Security Planning Workbook pages 30–31, Communications: initial notification, personnel updates and public messaging. Prepare a paper communication record for a made-up service interruption. Acceptance: distinguish initial report, internal update, public message and designated recipient; leave real authority unknown and include no real site or controls."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use your Week 3 record and CISA Workbook page 31, Guidance on Public Messaging. Draft a paper handoff for the same invented interruption. Acceptance: distinguish verified facts from unknowns, identify the proposed approval decision and the person assigned to distribute only after approval, and record an update for personnel. State that real assignment and procedure must be confirmed; do not send a message."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Each tool serves a different stage; use only the one that answers your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore interests",
+        "description": "Start with activities you may want to explore.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Explore work style",
+        "description": "Consider work preferences and conditions.",
+        "purposeHint": "Use when conditions need clarity.",
+        "ctaLabel": "Explore work style",
+        "href": "/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two careers",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put different occupations side by side.",
+        "purposeHint": "Use when your shortlist changes.",
+        "ctaLabel": "Compare careers",
+        "href": "/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Action",
+        "meta": "Worksheet",
+        "tone": "neutral",
+        "title": "Record your next action",
+        "description": "Keep questions and evidence in one place.",
+        "purposeHint": "Use when preparing interviews.",
+        "ctaLabel": "Open worksheet",
+        "href": "/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Facilities managers",
+        "href": "/career/jobs/facilities-managers"
+      },
+      {
+        "label": "Security managers",
+        "href": "/career/jobs/security-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "f0",
+      "question": "Which career pays more?",
+      "answer": "The available national wage table does not answer that question: both profiles map to the same SOC 11-3013 distribution. An offer can contain a guaranteed base, variable bonus, on-call or shift compensation and benefits. Examine the employer’s grade and whether building scope, vendor budgets, staffing, protective responsibilities or required credentials are part of its evaluation. Avoid a job that only asks you to copy records without access to the core work you want to learn. Compare same-city, same-level offers by annual guaranteed pay, realistic hours, variable terms, benefits cost and travel. These steps reveal the package; they do not prove a universal pay ranking."
+    },
+    {
+      "id": "f1",
+      "question": "Can I enter either field without being a manager first?",
+      "answer": "Yes. Look for an entry role that exposes you to the relevant work while matching your actual qualifications. Facilities coordination can introduce work orders and vendor communication; a security operations role can introduce reporting and assigned procedures. Confirm the duties, training and applicable licensing for the specific position. A portfolio helps demonstrate organization and judgment but is not a substitute for experience or any required license."
+    },
+    {
+      "id": "f2",
+      "question": "Do security managers need a state license?",
+      "answer": "It depends on the work and jurisdiction. California’s private patrol operator rules address a regulated business and its qualified manager, while Texas specifies requirements for company representatives of regulated private security companies. Neither example makes every in-house security manager subject to those same requirements. Identify the employer’s services and your proposed role, then consult the relevant state authority."
+    },
+    {
+      "id": "f3",
+      "question": "Do facilities managers personally repair HVAC systems?",
+      "answer": "Not necessarily. The management role can coordinate maintenance, budgets and service providers, but the actual division of technical work depends on the employer and the qualifications required for each task. A facilities manager should understand the record and ask for evidence of completion without assuming that a management title authorizes trade work."
+    },
+    {
+      "id": "f4",
+      "question": "What happens when facilities and security disagree?",
+      "answer": "The organization’s designated decision maker resolves the issue under its procedure. Facilities can supply the condition and inspection status; security can supply the protective and communication status. A written handoff should distinguish confirmed facts from unanswered questions so the authorized lead can decide whether conditions for use have been met."
+    },
+    {
+      "id": "f5",
+      "question": "How can software or AI help in 2026?",
+      "answer": "A CMMS can organize work orders and a reporting tool can structure incident records; AI may help draft or summarize text for review. These tools do not independently verify a repair, establish a building’s configuration, grant access, or authorize reopening. A person must check the source information, protect sensitive details and follow the organization’s approval chain. Tool use and access depend on employer policy; no replacement percentage follows from this comparison."
+    },
+    {
+      "id": "f6",
+      "question": "How should I compare training costs?",
+      "answer": "Compare the net cost and time of each route before choosing a program. List tuition after grants, borrowing and interest separately, then add the income and experience you could gain during paid work. A degree, employer training and a regulated company representative qualification serve different purposes; none guarantees a manager position. Compare a realistic five-year budget with written program and job information rather than assuming either route pays for itself."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "primary",
+      "title": "Original sources and scope",
+      "links": [
+        {
+          "label": "O*NET Facilities Managers",
+          "href": "https://www.onetonline.org/link/summary/11-3013.00",
+          "note": "Tasks and preparation."
+        },
+        {
+          "label": "O*NET Security Managers",
+          "href": "https://www.onetonline.org/link/summary/11-3013.01",
+          "note": "Tasks and preparation."
+        },
+        {
+          "label": "O*NET national wage table",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.00",
+          "note": "2025 BLS wage percentiles; shared 11-3013 category."
+        },
+        {
+          "label": "BLS occupational handbook",
+          "href": "https://www.bls.gov/ooh/management/administrative-services-managers.htm",
+          "note": "Facilities pay, entry and working conditions."
+        },
+        {
+          "label": "EIA CBECS Table B21",
+          "href": "https://www.eia.gov/consumption/commercial/data/2018/bc/html/b21.php",
+          "note": "2018 estimated number of buildings, in thousands."
+        },
+        {
+          "label": "California BSIS PPO packet",
+          "href": "https://www.bsis.ca.gov/forms_pubs/ppo_app.pdf",
+          "note": "Private patrol operator business and qualified manager."
+        },
+        {
+          "label": "Texas DPS company representatives",
+          "href": "https://www.dps.texas.gov/section/private-security/company-representative-experience-and-examination-information",
+          "note": "Regulated company representative qualifications."
+        },
+        {
+          "label": "CISA Security Planning Workbook, pages 30–31",
+          "href": "https://www.cisa.gov/sites/default/files/2023-09/CISA_Security_Planning_Workbook_508-FINAL.pdf#page=30",
+          "note": "Communication planning, notification, updates and public messaging."
+        },
+        {
+          "label": "GSA PBS Safety and Health Management",
+          "href": "https://www.gsa.gov/directives-library/pbs-safety-and-health-management",
+          "note": "Sections 3(b)(7) and 5(d)(2): federal building records and service contract oversight; scope limited to GSA facilities."
+        }
+      ]
+    }
+  ]
+}

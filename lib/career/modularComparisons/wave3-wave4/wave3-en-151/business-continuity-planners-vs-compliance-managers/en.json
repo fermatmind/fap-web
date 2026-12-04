@@ -1,0 +1,604 @@
+{
+  "pairId": "business-continuity-planners-vs-compliance-managers",
+  "locale": "en",
+  "title": "Business Continuity Planners vs. Compliance Managers: Restore the Service or Verify the Control?",
+  "shortTitle": "Business Continuity Planners vs. Compliance Managers",
+  "description": "Compare U.S. continuity planning and compliance management by recovery evidence, control ownership, entry routes, pay and an outage exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A clinic’s appointment screen is back. The staff still can’t confirm which callers are on the list or who can see the emergency intake log. A continuity planner works out when intake is usable and how to clear the backlog. A compliance manager checks whether the temporary process observed the governing requirements and how to close a documented gap. Choose the job by the question you want to own on a difficult day: can people use the service again, or can the organization show how it handled its obligations?",
+    "roleA": {
+      "badgeTitle": "Business Continuity Planners",
+      "riasecLabel": "Holland ECI",
+      "aliases": "Continuity coordinator or business resilience planner as search terms",
+      "keywords": "Essential functions, recovery time, dependencies and exercises"
+    },
+    "roleB": {
+      "badgeTitle": "Compliance Managers",
+      "riasecLabel": "Holland CES",
+      "aliases": "Compliance program manager or compliance officer as search terms",
+      "keywords": "Obligations, control evidence, reporting and remediation"
+    },
+    "interviewBoundaryTitle": "Ask who owns each recovery decision",
+    "interviewBoundaryQuestions": [
+      "Would I conduct the exercise and write the recovery findings, or review the exception record and monitor remedial actions?",
+      "If a work-around meets the service recovery target but lacks a policy check, whose decision do I prepare and who signs?"
+    ],
+    "riasecBoundaryNote": "FermatMind’s Holland badges rank the three highest interest dimensions in each profile. Use them to identify activities to try. Verify preparation, performance and authorization separately."
+  },
+  "topology": {
+    "title": "Two decisions during the same interruption",
+    "summary": "A plan points to priority services, dependencies and viable work-arounds. A control register points to the obligation, its owner and the evidence required for monitoring. The temporary service can move forward only under the organization’s recovery rules and its actual obligations.",
+    "ariaLabel": "Work passes between Business Continuity Planners and Compliance Managers.",
+    "leftZoneTitle": "Business Continuity Planners",
+    "leftSteps": [
+      {
+        "title": "Identify essential work",
+        "detail": "Record who needs it and when."
+      },
+      {
+        "title": "Exercise the dependencies",
+        "detail": "Check alternate capacity and handoffs."
+      },
+      {
+        "title": "Present readiness evidence",
+        "detail": "Request business owner acceptance."
+      }
+    ],
+    "centerZoneTitle": "Service interruption",
+    "upperBridge": {
+      "title": "Continuity to compliance",
+      "line1": "Alternate intake workflow",
+      "line2": "Roles and time logs"
+    },
+    "lowerBridge": {
+      "title": "Compliance to continuity",
+      "line1": "Permitted workflow limits",
+      "line2": "Outstanding control evidence"
+    },
+    "rightZoneTitle": "Compliance Managers",
+    "rightSteps": [
+      {
+        "title": "Identify the requirement",
+        "detail": "Trace it to its policy or authority."
+      },
+      {
+        "title": "Compare records",
+        "detail": "Check use, approval and exceptions."
+      },
+      {
+        "title": "Track corrective action",
+        "detail": "Retain a separate closure decision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare an operations plan with a control program",
+    "summary": "Both roles turn interviews into records. Read the rows for what each record answers, the workplace where you might use it and the tradeoff of getting it signed off.",
+    "roleAColumn": "Business Continuity Planners",
+    "roleBColumn": "Compliance Managers",
+    "expandButtonLabel": "Show Day-to-day tools, Entry and mobility (2 more)",
+    "collapseButtonLabel": "Hide 2 extra dimensions",
+    "rows": [
+      {
+        "id": "work-1",
+        "dimension": "Essential functions or obligations",
+        "roleA": "In a hospital, public agency or service company, conduct a business impact analysis (BIA) with process owners. Identify which activity has to continue, its dependencies and the impact when deferred. Technology is one resource alongside staffing, suppliers and working space.",
+        "roleB": "In healthcare or another regulated organization, maintain a current record of obligations, which business process each touches and who owns the relevant control. Check sector guidance and route interpretations that need counsel or delegated authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-2",
+        "dimension": "Evidence in ordinary operations",
+        "roleA": "Tie recovery time objective (RTO) to elapsed time and recovery point objective (RPO) to tolerable data loss stated in time. Exercise whether staff can complete critical work within the documented target. Record a dependency whose behavior has never been tested.",
+        "roleB": "Select a control to monitor and specify which evidence would demonstrate it worked over the review period. Record scope and exceptions, then assign corrective work. A policy attestation can cover awareness while leaving the operation of the control itself untested.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-3",
+        "dimension": "Supplier and partner work",
+        "roleA": "Map whether a call service, delivery partner or alternate site can sustain the target. A supplier recovery promise becomes useful when the planner maps it to work the internal team must actually complete.",
+        "roleB": "A vendor contract may define evidence and access expectations alongside internal policies. Record which party supplies each artifact, restrict sensitive details under company rules and ask the named owner to resolve conflicting evidence.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-4",
+        "dimension": "Ownership at handoff",
+        "roleA": "A planner can facilitate a tabletop exercise and write the after-action report. Business owners accept functional recovery when the plan delegates that decision to them. Technology staff and other owners implement approved steps under their own authority.",
+        "roleB": "A compliance manager can manage a review and submit a remediation recommendation. A policy-designated official can decide an internal exception within that authority. An external obligation cannot be waived through a company form.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-5",
+        "dimension": "Work conditions and tradeoffs",
+        "roleA": "Exercises depend on making several departments’ calendars line up. A live interruption can interrupt a project week. Ask how activation duty is staffed, whether plans require site travel and how much of the job is set aside to retest missing dependencies.",
+        "roleB": "The calendar may reflect audits, executive reporting and unplanned concerns. Be prepared to ask for missing evidence from somebody with competing priorities. Check whether escalation goes to a named official and who handles sensitive or disputed reports.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-6",
+        "dimension": "Day-to-day tools",
+        "roleA": "A BIA worksheet, dependency register, time-stamped exercise log and after-action tracker make recovery evidence reviewable. The FEMA framework describes essential functions and dependencies. Translate a plan’s targets into observable user or staff work.",
+        "roleB": "A control register and an issue tracker connect an obligation to a test and its remedy. Microsoft Purview Compliance Manager records assessments, improvement actions and a progress score. HHS OIG guidance gives healthcare examples for monitoring and response.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-7",
+        "dimension": "Entry and mobility",
+        "roleA": "Operations, emergency management or project coordination can supply samples of dependency mapping and exercise support. Look for a role with a business owner who can review your first report and explain how decisions move from practice to live activation.",
+        "roleB": "Internal audit, quality improvement and operations can supply practice with records and corrective actions. Learn the relevant sector before making a rule claim. Ask whether the first year includes observing monitoring reviews and helping write a defensible corrective action.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Intake is reachable. Can staff use it under the rules?",
+    "summary": "In this tabletop scenario a community clinic temporarily routes intake through a backup schedule. The continuity lead wants to confirm service availability. The compliance lead needs a reviewable intake and authorization record before closing the policy issue.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "The scheduling application responds again. At 10:10 staff create and retrieve one appointment in the backup workflow. One handoff still uses a temporary intake log whose access-review record has not reached the clinic’s reviewer.",
+    "triggerCaveat": "Names, assignments and policy conditions in this example are synthetic. A real clinic follows its own policy and governing obligations.",
+    "rows": [
+      {
+        "stage": "Confirm the function",
+        "roleLabel": "Business Continuity Planners",
+        "tone": "roleA",
+        "verifiedFacts": "Staff created and retrieved one test appointment in the backup workflow at 10:10. This check covers one transaction. Cutover and wider service restoration remain unverified.",
+        "openGaps": "It remains unclear whether the temporary records can be reconciled with the restored queue.",
+        "actionAndApproval": "The planner submits the exercise result. The business owner decides which intake service is ready, and the authorized scheduler carries out the approved transition."
+      },
+      {
+        "stage": "Confirm the constraint",
+        "roleLabel": "Compliance Managers",
+        "tone": "roleB",
+        "verifiedFacts": "The temporary intake log has an assigned owner and a specified access group.",
+        "openGaps": "Review of the recorded access remains incomplete.",
+        "actionAndApproval": "The compliance manager documents the missing artifact. The policy official evaluates a proposed internal exception and assigns closure conditions if permitted."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Record service readiness and control closure separately",
+    "recoveryAcceptanceCriteria": "The exercise verifies that staff can schedule and retrieve the booking, meet the time target and reconcile the backup list without a missing or duplicate case. The control record shows review of the temporary access evidence and names the person who closed the issue. Any remaining issue is visible with a due date and decision owner.",
+    "defenseLayerNote": "Declaring the application reachable answers a technology question. Verify an actual booking before accepting the function. Resolve policy evidence as a separate action, with a reviewer who understands which obligation or policy it addresses."
+  },
+  "payAndCerts": {
+    "title": "Pay benchmarks, entry routes and decision authority",
+    "summary": "For a first move into either field, separate the wage benchmark from the level of responsibility and the cost of acquiring relevant experience.",
+    "salaryHeading": "Wages and the cost of getting in",
+    "salaryBody": "The continuity parent group’s 90th percentile exceeds the manager parent group’s median. That overlap matters more for a job seeker than a rank ordering of unrelated titles. May 2025 U.S. BLS Occupational Employment and Wage Statistics (OEWS) annual percentiles, 10th through 90th in 10/25/50/75/90 order, are $47,880, $62,640, $83,050, $114,010, $150,010 for Business Operations Specialists, All Other (13-1199) and $74,300, $102,880, $141,900, $186,300, $238,270 for Managers, All Other (11-9199). The same-period state medians are California $87,570 and $174,560, respectively and New York $83,450 and $167,200, respectively. These are two residual parent groups. Their published values can be compared as benchmarks for those groups only. The data leave the named job-title pay gap unknown. OEWS covers wage and salary employment and measures straight-time gross wages. It excludes overtime premiums, shift differentials and employer benefit costs.\n\nA continuity offer may put most of the cash in base salary, with separate bonus criteria or defined activation coverage. A compliance role may pair a base with incentive eligibility tied to the employer’s stated program. Read the assessment criteria and what triggers payment. In continuity the level might depend on business units covered and ownership of major exercises. In compliance it might reflect process breadth, reporting relationships or responsibility for corrective action. A manager title alone sheds little light on budget, staff or decision authority.\n\nBuild a five-year budget using net program cost, fees, work hours given up and loan payments if more school is a condition. Compare it with a paid operations or audit route that lets you support reviewed artifacts while working. For offers in the same city and at the same level, normalize base cash over a full year, then compare activation pay, travel reimbursement, retirement contributions and insurance in separate rows. Count project gaps for contract work. Assign variable pay only under the stated conditions.",
+    "certs": [
+      {
+        "name": "Continuity authority",
+        "officialScope": "FEMA’s Continuity Guidance Circular describes essential functions, readiness and reconstitution. It is a planning framework.",
+        "workplaceBoundary": "A planning course can strengthen a portfolio. The employer defines who may activate plans, accept functional recovery and approve related spending.",
+        "verificationTips": "Ask for the responsibilities of the continuity planner, service owner and emergency coordinator.",
+        "officialLinks": [
+          {
+            "label": "FEMA continuity program",
+            "href": "https://www.fema.gov/emergency-managers/national-preparedness/continuity",
+            "note": "Agency continuity program, document library and explanation of essential functions."
+          },
+          {
+            "label": "Ready Business impact analysis worksheet",
+            "href": "https://www.ready.gov/sites/default/files/2020-07/business-impact-analysis-worksheet.pdf#page=1",
+            "note": "Public worksheet on timing, duration and operational impact."
+          }
+        ]
+      },
+      {
+        "name": "Healthcare compliance oversight",
+        "officialScope": "HHS OIG General Compliance Program Guidance describes voluntary elements for healthcare compliance programs, including monitoring and corrective action.",
+        "workplaceBoundary": "The guidance supports program design. Organization policy and the governing law define the authority of a manager, counsel or compliance officer.",
+        "verificationTips": "Confirm the sector, reporting line and authority to decide an internal exception. An external requirement has its own source.",
+        "officialLinks": [
+          {
+            "label": "HHS OIG General Compliance Program Guidance",
+            "href": "https://oig.hhs.gov/compliance/general-compliance-program-guidance/",
+            "note": "November 2023 voluntary healthcare guidance, especially Section III."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Read the written terms",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Responsibility",
+        "question": "Will I own a relief plan for one operation or readiness across several units?"
+      },
+      {
+        "label": "Review work",
+        "question": "Am I accountable for tracking evidence, presenting conclusions or managing a program budget?"
+      },
+      {
+        "label": "Paid preparation",
+        "question": "Does the employer fund required coursework and allow work time for it?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Four weeks of recovery planning or control review",
+    "summary": "Use the public materials in the sources and create paper outputs with synthetic entities and times. A colleague should be able to review every conclusion without access to anyone’s records.",
+    "tracks": [
+      {
+        "id": "portfolio-a",
+        "title": "Business Continuity Planners",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the Ready Business Business Impact Analysis Worksheet. Choose three synthetic clinic services. Document how a disruption affects them at two time points and rank the services by consequence."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the FEMA Business Process Analysis discussion. Draw one service across staff, systems and outside partners and assign an alternate resource to each critical dependency."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use FEMA’s reconstitution discussion. Write a tabletop schedule with two decision points and observable recovery evidence for each. Specify who checks the recovered workflow."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make an after-action memo from invented exercise observations. Assign two corrective actions, an owner and a retest date, and describe what will demonstrate that each gap has closed."
+          }
+        ]
+      },
+      {
+        "id": "portfolio-b",
+        "title": "Compliance Managers",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the HHS OIG guidance on program elements. Draft a control register for three sample processes and identify an owner, evidence type and scope for each."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the public Purview Compliance Manager overview to sketch an assessment and improvement-action record. Create two example review states and give each a source ID somebody else could match."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the OIG description of corrective action. Write an escalation briefing that distinguishes an allegation, the known evidence and an unresolved issue without including personal details."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build a closeout memo for two synthetic corrective actions, one of which has no verification. Provide a date, owner and reason for holding the open item."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the kind of evidence you like from the calendar you can carry",
+    "summary": "You may like tracing an unmet requirement and still prefer stable hours. Or you may enjoy exercises and get frustrated waiting for five department owners to respond. Work through each column on its own.",
+    "skillsHeading": "Which skills would you like to develop?",
+    "skillsOptions": [
+      {
+        "id": "item-0-1",
+        "track": "roleA",
+        "label": "Map an essential function",
+        "summary": "Show which people and information are needed to complete one business action at an alternate site.",
+        "interviewQuestions": [
+          "Which function would I map first, and who validates the dependencies?"
+        ]
+      },
+      {
+        "id": "item-0-2",
+        "track": "roleB",
+        "label": "Trace a requirement to evidence",
+        "summary": "Name a rule or policy, describe the artifact somebody should check and identify what that artifact leaves unanswered.",
+        "interviewQuestions": [
+          "Which control would I help monitor in my first review cycle?"
+        ]
+      },
+      {
+        "id": "item-0-3",
+        "track": "roleA",
+        "label": "Write an exercise finding",
+        "summary": "Distinguish what worked, what missed its target and which person can propose a retest.",
+        "interviewQuestions": [
+          "Can a new planner help design the exercise and write the closeout?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Which conditions can you take on?",
+    "conditionsOptions": [
+      {
+        "id": "item-1-1",
+        "track": "roleA",
+        "label": "Disruption duty",
+        "summary": "Check expectations for calls, exercise weekends and site rotations.",
+        "interviewQuestions": [
+          "If a site is down overnight, who needs to be available and when?"
+        ]
+      },
+      {
+        "id": "item-1-2",
+        "track": "roleB",
+        "label": "Sensitive conversations",
+        "summary": "Decide whether you want to present uncomfortable evidence to a team whose deadline is affected.",
+        "interviewQuestions": [
+          "Who receives a disputed report and decides how to escalate it?"
+        ]
+      },
+      {
+        "id": "item-1-3",
+        "track": "roleB",
+        "label": "Review calendar",
+        "summary": "Look at the work concentration around audit and reporting deadlines.",
+        "interviewQuestions": [
+          "When do planned reviews and unscheduled issues compete for the same people?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which business owner would read my first report, and which decision should it enable?"
+    ],
+    "crossTrackNote": "Choose a skill to try this month and a separate condition to verify in a conversation. Changing sectors can change both the obligations and the operating rhythm.",
+    "offlinePrintHint": "Write down one skill you want to practice and one work condition you need to verify before you talk to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes: Reopen intake and keep the exception visible",
+    "summary": "Pick a track. Write a four-line record with an owner and evidence using the source card and the paper facts. All case IDs and times are made up for this exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Desk packet: ",
+    "factSummary": "Reference idea: interruption impact changes with time. A control follow-up can remain open independently of readiness.\n\nSimulation: Clinic intake stopped at 09:00. It has a 90-minute recovery time objective. At the 10:10 checkpoint, staff created and retrieved one appointment in the backup workflow. The packet leaves cutover and wider service restoration unverified. Access approval for the temporary log exists, but access-review evidence is absent. The operations lead approves service use. The scheduler carries out the approved switch. The policy officer decides the internal exception. The assigned reviewer records the control result.",
+    "publicLinks": [
+      {
+        "label": "Ready Business impact analysis worksheet",
+        "href": "https://www.ready.gov/sites/default/files/2020-07/business-impact-analysis-worksheet.pdf#page=1",
+        "note": "The form pairs an interrupted function with timing, duration and consequences."
+      },
+      {
+        "label": "HHS OIG compliance program guidance",
+        "href": "https://oig.hhs.gov/compliance/general-compliance-program-guidance/",
+        "note": "Section III outlines program elements including monitoring and corrective action."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Readiness record",
+      "instruction": "Calculate elapsed time and remaining margin. Name the function shown and the decision you submit."
+    },
+    "taskB": {
+      "title": "Track B · Control follow-up record",
+      "instruction": "Describe the existing approval and missing artifact. Name the exception decision-maker and who records verification."
+    },
+    "rubricTitle": "Check the common items and your track",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose one track. Meet both common checks plus the two checks for your chosen track.",
+    "rubricItems": [
+      "Common: Keep the missing temporary log access review visible.",
+      "Common: Distinguish the operations lead who authorizes service use from the scheduler who carries out the switch.",
+      "Track A: Compute 70 minutes elapsed against 90 minutes, with 20 minutes remaining.",
+      "Track A: Identify that the observed backup function was making and retrieving a booking.",
+      "Track B: Distinguish an existing approval from evidence of review.",
+      "Track B: Name the policy officer and assigned reviewer in separate roles and retain open status."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "At the 10:10 checkpoint, 70 minutes had elapsed since intake stopped at 09:00. Twenty minutes remained before the 10:30 recovery target. Staff had created and retrieved one appointment in the backup workflow. The result covers one transaction, with cutover and broader restoration awaiting evidence and authorization. I present it to the operations lead, who can approve service use. The scheduler carries out an approved switch. The temporary log access review remains open.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The temporary log has a recorded access approval. The packet contains no review showing how access was verified, so I keep that control item open. The policy officer decides any internal exception. The assigned reviewer records the verification once evidence is available. Operational readiness is a separate record: the operations lead approves service use and the scheduler carries out the approved switch. I route the open review item with its missing artifact identified."
+  },
+  "tools": {
+    "title": "Use the next tool for the question you still have",
+    "summary": "Compare the individual profiles if the work sounds right and you need more detail on entry. Choose a single tool if your remaining question is about interests, conditions, a different pair or the evidence you will take into an interview.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "accent",
+        "title": "Holland career interest test",
+        "description": "Explore the activities that attract you before committing to a job family.",
+        "purposeHint": "Use this if the two jobs sound interesting for different reasons and you want to describe that difference.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Career and work style test",
+        "description": "Consider the work activities, conditions and ways of working you would prefer.",
+        "purposeHint": "Use this if you know the kind of task you enjoy and still need to check the working conditions.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Place a different pair of careers next to each other.",
+        "purposeHint": "Use this if one role remains on your list and the other is no longer a useful comparison.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Notes",
+        "meta": "Interview planning",
+        "tone": "roleB",
+        "title": "Career interest worksheet",
+        "description": "Record and export the evidence and questions you want to bring to a conversation.",
+        "purposeHint": "Use this when you have a next step and want to record what you still need to learn.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupational profiles",
+    "profileLinks": [
+      {
+        "label": "Business Continuity Planners",
+        "href": "/en/career/jobs/business-continuity-planners"
+      },
+      {
+        "label": "Compliance Managers",
+        "href": "/en/career/jobs/compliance-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "question-1",
+      "question": "Does restoring the application mean the business recovered?",
+      "answer": "A restored application is evidence about the system. The recovery decision rests on the essential function the business agreed to measure. For a call center, that could mean staff can accept a call, reach the relevant schedule and record the result so the next shift can see it. Put the function and the observation on the same line. If alternate staff can only handle part of the workload, the planner should show that limit."
+    },
+    {
+      "id": "question-2",
+      "question": "Can a business continuity plan override a compliance requirement?",
+      "answer": "An internal plan cannot waive an external obligation. A work-around can still operate if it satisfies the governing requirements, or an authorized official has approved an internal policy exception within their remit. Identify the source of the constraint first. Bring the temporary process, its duration and the open evidence to the people responsible for both service and policy decisions. Leave the distinct decisions in the record."
+    },
+    {
+      "id": "question-3",
+      "question": "How do I compare what these roles actually pay?",
+      "answer": "List fixed base, guaranteed allowances and any on-call, travel or performance terms defined in writing. Ask how the next level evaluates multi-site exercise ownership or program monitoring and escalation. Look for a supervised BIA or control review to avoid a job limited to updating contact lists or forwarding audit requests. Compare annual cash, hours, benefits and activation burden for same-city, same-seniority roles, with incentive eligibility and dates in a separate column."
+    },
+    {
+      "id": "question-4",
+      "question": "What can software or AI handle in 2026?",
+      "answer": "Microsoft Purview Compliance Manager can track improvement actions and score progress under its configuration. Microsoft Excel can calculate the elapsed time between an interruption and a witnessed recovery check. A person still determines whether a worksheet time measures the actual function and whether evidence meets the controlling obligation. Give an authorized reviewer the source records when using generated summaries or dashboard scores in a decision."
+    },
+    {
+      "id": "question-5",
+      "question": "Do I need to study law to manage a compliance program?",
+      "answer": "The answer depends on the opening’s responsibilities. Program work can emphasize monitoring, training, operations and corrective action. A legal interpretation or decision requiring legal authority belongs with the appropriate reviewer. In healthcare the voluntary HHS OIG guidance gives program elements to learn. Check the employer’s qualifications and ask where its compliance program sends a question it cannot resolve through existing policy."
+    },
+    {
+      "id": "question-6",
+      "question": "Can an operations coordinator move into continuity?",
+      "answer": "Yes. Pick an actual service and practice describing what makes it usable, when interruptions begin to matter and which supplier or staff role it depends on. Exercise support can give you a reviewable work sample before you own an entire plan. Look for a position that lets an experienced planner review your first BIA and lets you observe how a department accepts a recovery result."
+    },
+    {
+      "id": "question-7",
+      "question": "Where do the two roles overlap during an exercise?",
+      "answer": "They can review the same alternate workflow. The continuity planner captures what staff completed and the time and capacity achieved. The compliance manager identifies the relevant controls and whether the records demonstrate they operated. One exercise can furnish both kinds of evidence. Write separate closure criteria before running it so employees know what they are recording and who reviews each result."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupational duties and preparation",
+      "links": [
+        {
+          "label": "O*NET occupation profile · Business Continuity Planners",
+          "href": "https://www.onetonline.org/link/summary/13-1199.04",
+          "note": "Tasks, preparation, work activities and titles. The O*NET occupation code identifies the profile."
+        },
+        {
+          "label": "O*NET occupation profile · Compliance Managers",
+          "href": "https://www.onetonline.org/link/summary/11-9199.02",
+          "note": "Tasks, preparation, work activities and titles. The O*NET occupation code identifies the profile."
+        }
+      ]
+    },
+    {
+      "id": "oews",
+      "title": "U.S. national and state wage data",
+      "links": [
+        {
+          "label": "Business Continuity Planners · national OEWS view",
+          "href": "https://www.onetonline.org/link/localwages/13-1199.04",
+          "note": "Business Operations Specialists, All Other (13-1199). United States annual 10th, 25th, 50th, 75th and 90th percentiles."
+        },
+        {
+          "label": "Compliance Managers · national OEWS view",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.02",
+          "note": "Managers, All Other (11-9199). United States annual 10th, 25th, 50th, 75th and 90th percentiles."
+        },
+        {
+          "label": "California · Business Continuity Planners",
+          "href": "https://www.onetonline.org/link/localwages/13-1199.04?st=CA",
+          "note": "Business Operations Specialists, All Other (13-1199). Annual median in the named state."
+        },
+        {
+          "label": "California · Compliance Managers",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.02?st=CA",
+          "note": "Managers, All Other (11-9199). Annual median in the named state."
+        },
+        {
+          "label": "New York · Business Continuity Planners",
+          "href": "https://www.onetonline.org/link/localwages/13-1199.04?st=NY",
+          "note": "Business Operations Specialists, All Other (13-1199). Annual median in the named state."
+        },
+        {
+          "label": "New York · Compliance Managers",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.02?st=NY",
+          "note": "Managers, All Other (11-9199). Annual median in the named state."
+        },
+        {
+          "label": "BLS May 2025 OEWS tables",
+          "href": "https://www.bls.gov/oes/tables.htm",
+          "note": "May 2025 national and state dataset downloads. Use the named SOC categories."
+        },
+        {
+          "label": "BLS technical notes · May 2025",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey coverage, wage components, exclusions and annual wages."
+        },
+        {
+          "label": "BLS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "How to interpret percentiles."
+        },
+        {
+          "label": "Federal Student Aid · comparing offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Compare net education cost and financing separately."
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Public standards, work materials and eligibility",
+      "links": [
+        {
+          "label": "FEMA continuity program",
+          "href": "https://www.fema.gov/emergency-managers/national-preparedness/continuity",
+          "note": "Agency continuity program, document library and explanation of essential functions."
+        },
+        {
+          "label": "Ready Business impact analysis worksheet",
+          "href": "https://www.ready.gov/sites/default/files/2020-07/business-impact-analysis-worksheet.pdf#page=1",
+          "note": "Public worksheet on timing, duration and operational impact."
+        },
+        {
+          "label": "HHS OIG General Compliance Program Guidance",
+          "href": "https://oig.hhs.gov/compliance/general-compliance-program-guidance/",
+          "note": "November 2023 voluntary healthcare guidance, especially Section III."
+        },
+        {
+          "label": "Microsoft Purview Compliance Manager",
+          "href": "https://learn.microsoft.com/en-us/purview/compliance-manager",
+          "note": "Controls, assessments, improvement actions and progress scoring."
+        },
+        {
+          "label": "FEMA announcement of 2024 circular",
+          "href": "https://content.govdelivery.com/accounts/USDHSFEMA/bulletins/3b15f99",
+          "note": "August 27, 2024 agency announcement and original publication link."
+        },
+        {
+          "label": "FEMA reconstitution phase",
+          "href": "https://www.ready.gov/sites/default/files/2020-03/continuity_guidance_circular.pdf#page=67",
+          "note": "FEMA circular on Ready.gov. Reconstitution, transition and after-action review."
+        },
+        {
+          "label": "Microsoft Excel elapsed time",
+          "href": "https://support.microsoft.com/en-us/excel/calculate-the-difference-between-two-times-in-excel",
+          "note": "Arithmetic on start and end times. A person decides which event marks service recovery."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,630 @@
+{
+  "pairId": "petroleum-engineers-vs-wellhead-pumpers",
+  "locale": "zh-TW",
+  "title": "油氣探採工程師 vs 油氣井口巡查與紀錄人員：生產班次、工程判讀與薪資口徑",
+  "shortTitle": "油氣探採工程師 vs 油氣井口巡查與紀錄人員",
+  "description": "油氣探採工程與井口巡查有何不同？從班次紀錄、回簽、圖表與臺灣探採用人樣本辨別日常成果、學歷與輪班，並試寫一份紙面備忘。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "本週七張班次紀錄只有五張回簽，巡查與紀錄人員要先整理哪兩張還缺證，探採工程師要判斷五張是否足以回答主管的趨勢問題。前者交一份接班便條，後者交一份資料覆蓋與限制說明。想追跨日報表、解釋推論如何成立，先看探採工程；喜歡固定範圍逐筆做完，考慮探採班組的紀錄、現場巡查或生產支援。臺灣中油職缺有不同類別，輸配氣與油料物流也各自有任務。 工程端交油氣生產或潛能評估備忘，分期間、來源和待證假設。井口班別的交接只回報原單的量測與回簽狀態。",
+    "roleA": {
+      "badgeTitle": "油氣探採工程師",
+      "riasecLabel": "何倫 RIC",
+      "aliases": "職缺搜尋可從：石油開採、探採工程、工程支援、地質工程",
+      "keywords": "資料覆蓋、趨勢備忘、異常標註、權責覆核"
+    },
+    "roleB": {
+      "badgeTitle": "油氣井口巡查與紀錄人員",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "職缺搜尋可從：探採事業部、班組巡查、值勤紀錄、生產支援",
+      "keywords": "班次紀錄、原單、回簽、未結"
+    },
+    "interviewBoundaryTitle": "用相同的一週，問兩個窗口各交什麼",
+    "interviewBoundaryQuestions": [
+      "工程職要負責自己下結論，還是先整理給另一位覆核？從哪些報表開始？",
+      "巡查職最早可單獨處理哪部分紀錄，設有固定班、輪替或跨點嗎？"
+    ],
+    "riasecBoundaryNote": "何倫碼依本站職業興趣向量前三碼排列。可用來辨認感興趣的工作活動；學歷、聘任與授權另查實際條件。"
+  },
+  "topology": {
+    "title": "生產班次的證據怎麼進工程報表",
+    "summary": "巡查班先分已回簽與待補。工程端據有效的班次、來源和期間整理報表。主管要看長期變化時，先把缺列和比較限制說清楚；兩邊更新各自文件，共用原始證據。",
+    "ariaLabel": "油氣探採工程師與油氣井口巡查與紀錄人員的文件交接",
+    "leftZoneTitle": "油氣探採工程師",
+    "leftSteps": [
+      {
+        "title": "查資料覆蓋",
+        "detail": "核期間、班次和回簽狀態"
+      },
+      {
+        "title": "限定可解讀範圍",
+        "detail": "只把可用紀錄寫進比較"
+      },
+      {
+        "title": "保留待查",
+        "detail": "主管覆核後才採用新結論"
+      }
+    ],
+    "centerZoneTitle": "工作交接",
+    "upperBridge": {
+      "title": "交本週可用證據",
+      "line1": "日期與單據來源",
+      "line2": "核定或待核狀態"
+    },
+    "lowerBridge": {
+      "title": "回傳資料缺口",
+      "line1": "工程備忘待補",
+      "line2": "班內回簽待辦"
+    },
+    "rightZoneTitle": "油氣井口巡查與紀錄人員",
+    "rightSteps": [
+      {
+        "title": "保留每班原單",
+        "detail": "依日期與班別依序列存"
+      },
+      {
+        "title": "標明缺列及回簽",
+        "detail": "把空欄列待證，留承辦人"
+      },
+      {
+        "title": "交下一班續追",
+        "detail": "取得回覆後按授權更新"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "比較八種工作差異",
+    "summary": "同一家公司的探採、天然氣輸配及油料物流各有分工。只看到油氣字樣還不夠，先從實際場站、雇主類型與交付判斷。",
+    "roleAColumn": "油氣探採工程師",
+    "roleBColumn": "油氣井口巡查與紀錄人員",
+    "expandButtonLabel": "展開其餘 3 項",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "日常交付",
+        "roleA": "製作油氣生產趨勢或探採評估備忘，對齊期間及資料範圍，區分生產統計和地質資料。未回簽的輸入不得悄悄併到正式工程摘要。",
+        "roleB": "留下日期、班別、已回簽與未回簽的巡查交接。原始紀錄有缺就留待查，不能為讓下一位省事自行填成完成。這份證據要能跨班回查。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "雇主與環境",
+        "roleA": "中油曾以井對比、震測解釋及盆地資料評估礦區。生產工程另可讀彙總供給表，判斷需再追的異常內容。面試要問哪份工程報告由你負責。",
+        "roleB": "在探採生產找生產支援、值勤或場站紀錄，核有多少是現場、有多少回辦公室。井口巡查是職業功能；中油探採鑽井類是鄰近工作，不能直接當成美國同名職位。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "讀數字的代價",
+        "roleA": "工程評估遇到資料期、班次或定義變更，應把能與不能相比一起留痕。平均比較前先問有沒有缺列、哪些資料可用，跨週有新版本再追標示。",
+        "roleB": "記錄以實際取得的文件為準。漏一張回簽就保留該班缺口，既不用推定沒巡，也不替別班填完。給接班者看清楚缺哪份原件、誰正在追。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "責任與核准",
+        "roleA": "工程師可整理比較和限制，依指派交負責人複核。看到突變不以個人摘要當新作業指令。適用礦場安全管理的法定職務另查任用。",
+        "roleB": "可以標班次進度、轉交、修正有原件的紀錄。判作已完成或需對外更新時以適用的權責流程承接，收件與回簽是兩種證據。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "何時工作完成",
+        "roleA": "交出的報表應說明來源、版本、統計單位及覆蓋率。若主管要估全期但只有部分班次，先列不足，避免以未回簽班次估可用資料。",
+        "roleB": "本班要讓接手人知道已有哪幾張、缺哪幾張、何時回查。寫了交班便條不代表待補件已處理，讓狀態可更新同時保留原版。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "學歷與轉職",
+        "roleA": "經濟部 114 年石油開採職員甄試要求專科以上並符合該類科系限制，另有工程專業考科。各期按實際簡章。已有機械、地質或資源背景，可先做兩期公開報表的可比較性便條。",
+        "roleB": "中油探採高中職獎學金甄選是雇主案例，既有僱員簡章的探採鑽井類 2 另規定證書或具證年資。從現場支援轉紀錄主責，問訓練後是否能核班報和與工程端交接。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "一線資料工具",
+        "roleA": "用有區間和單位的產量摘要對照來源版次，以班次清冊、井資料索引和 Power Query 追缺列。跨週要先確認範圍，才看工程指標。",
+        "roleB": "紙本或數位交接單、班次代號、回簽欄及原件索引。建立假資料作品時可以從日期、班別、證據與覆核人起手，著重可追查而非記工具名稱。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "半年後的工作代價",
+        "roleA": "班表資料不一定按分析時程到齊，要接受重查、跨點協調與解釋看似矛盾的數字。若希望自己長期專做模型，先確認工作是否有設計責任還是主要待場。",
+        "roleB": "巡查或場站工作日可能受值勤、交通及現場安排影響，問清實際班段和代班。若不喜歡依同一標準持續留痕，紀錄職即使文件簡單，也可能逐週消耗注意力。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "一週班次資料沒有全回簽，值不值得出報表？",
+    "summary": "情境模擬：主管催一份週次摘要，清冊已有七筆，但回簽齊全的只有五筆。兩條工作線都要保留資訊缺口。",
+    "triggerLabel": "已送來七張，有效回簽五張：",
+    "triggerBody": "十二月二日十時彙整甲週班次，清冊七筆，五筆簽名已核，其餘兩筆未回簽。沒有相同口徑的前週報表，也未經主管核發週摘要。",
+    "triggerCaveat": "題目只處理核對表和班內文件，沒有井場作業、設備資料或應變指令。礦場責任按組織及適用法規辦理。",
+    "rows": [
+      {
+        "stage": "把欠件列出",
+        "roleLabel": "油氣井口巡查與紀錄人員",
+        "tone": "roleB",
+        "verifiedFacts": "同週七筆中五筆簽名可回查，兩筆只有送件紀錄。",
+        "openGaps": "未回簽原因未知，無法判是否發生在同一類班次。",
+        "actionAndApproval": "接班承辦交當班負責人追原單，收到確認才更新回簽狀態。"
+      },
+      {
+        "stage": "再看報表能說什麼",
+        "roleLabel": "油氣探採工程師",
+        "tone": "roleA",
+        "verifiedFacts": "已確認的五筆適用這次覆蓋統計。",
+        "openGaps": "前週同口徑資料缺，無法說任何週趨勢。",
+        "actionAndApproval": "工程先用七作查核分母寫摘要，交工程主管覆核；不使用未回簽資料來補推論。"
+      },
+      {
+        "stage": "保留兩種覆核",
+        "roleLabel": "指定文件承辦",
+        "tone": "roleA",
+        "verifiedFacts": "班組待查已登記，原本七張與日期已保留。",
+        "openGaps": "班組回簽及工程報表核發都還未完成。",
+        "actionAndApproval": "班組補原單後由授權人更新回簽；工程報表另按核發權責留最後版本。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "何時可以把週摘要交出去？",
+    "recoveryAcceptanceCriteria": "交付的摘要可指到甲週七筆、兩筆待查和五筆有效回簽。用於比較的班次要有版本、同一統計定義及核准紀錄。日後若補齊兩份，重新記覆蓋數與新版日期；前週資料若仍缺，趨勢一樣維持待確認。",
+    "defenseLayerNote": "班次回簽完成，和工程報表取得核發，是兩種狀態。分別留原始單號及負責人，下一次更新才不會同步改錯。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資與資格怎麼看？",
+    "summary": "工程可能落在地質採礦鑽探廣組；生產巡查、紀錄及安全管理各有責任，任何近似職群都不能當精確薪酬。",
+    "salaryHeading": "工程職類與相關技術職類各自看，井口職名沒有對照",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3 的地質、採礦、鑽探、冶金工程師，114 年 7 月平均經常性薪資新臺幣 76,082 元，113 年全年均在職者平均薪資所得 128.3 萬元；表 4 石油及天然氣礦業子欄為 72,121 元及 125.9 萬元。表 3 的地質、採礦、鑽探、冶金技術員依序為 53,755 元及 89.6 萬元，表 4 同子欄為 57,541 元及 98.8 萬元。後兩列只支撐技術廣組，不能當成本頁井口巡查職薪資。月與年各按其在職及期間，不用同市場的廣組相減，不換算美國同名職業。\n\n工程受僱可有月薪、駐點或專案獎金，分清團隊獎金及公司績效。巡查或紀錄職若有輪班、跨點及待命，分列固定班別給付及依實際班次計發的加班。訓練期、正式聘用與承攬計價不同，交通與住宿核銷先從報酬中拆出。\n\n同城、相近年資的正式聘用先列本薪及各津貼的保證次數，再用同一工作日數回算。待命需要到場的距離與通知頻率，應在工時中記一筆。問工程定級能否負責資料覆蓋與方案覆核，班組可否帶班或處理待查。職等須按真正責任，不把某次補助或一張證明當固定加給。",
+    "certs": [
+      {
+        "name": "探採鑽井僱員甄試",
+        "officialScope": "中油探採甄試依梯次和工作類別列條件。114 年探採鑽井類 2 有經濟部鑿井技工或地下水鑿井技工考驗合格證明，也接受有指定佐證的一年相關經歷。",
+        "workplaceBoundary": "雇主招聘條件，不等於每位井口巡查或資料人員的法定個人執照。實際工作線及帶訓回雇主。",
+        "verificationTips": "看目標簡章的資格時間和證明欄；輸配天然氣與探採不同職缺，不共用門檻。",
+        "officialLinks": [
+          {
+            "label": "台灣中油｜探採鑽井僱員甄試簡章",
+            "href": "https://ws.cpc.com.tw/Download.ashx?n=MTE05bm05YOx55So5Lq65ZOh55SE6Kmm57Ch56ugLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzg5NjkvODI0LzE1YTYxMjcyLTRjNGUtNDg2Ny05Yzg0LTJhNGViNTdhZmQxNS5wZGY%3D#page=10",
+            "note": "現場工作與學經歷的近似樣本。"
+          }
+        ]
+      },
+      {
+        "name": "礦場安全管理員、督察員與安全主管",
+        "officialScope": "依礦場安全人員任免辦法，相關科系專科以上者，走管理員路徑須至少一年礦場技術年資；走督察員路徑至少六個月。兩路徑均須通過主管機關或受託機構的安全訓練結業考試，其他學經歷另有條件。",
+        "workplaceBoundary": "礦業權者遴用安全管理人員須報核。礦場負責人指派一名安全管理員當主管，自己有管理員或督察員資格也可兼任或兼代。各類礦場資格分別取得，轉類另核訓練。",
+        "verificationTips": "查礦場、工作內容及責任範圍，具名核是安全管理員、督察員還是工程內部複核。",
+        "officialLinks": [
+          {
+            "label": "全國法規資料庫｜礦場安全法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0020008"
+          },
+          {
+            "label": "礦場安全管理人員資格及任免管理辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0020016",
+            "note": "第 3–5 條查資格、跨類訓練；第 6 條查遴用提報；第 7 條查安全主管指派或兼任。"
+          },
+          {
+            "label": "經濟部｜礦場安全法施行細則",
+            "href": "https://law.moea.gov.tw/LawContent.aspx?id=FL010988"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "對照書面聘用與工作指派",
+    "interviewChecklistQuestions": [
+      {
+        "label": "專案責任",
+        "question": "週摘要由誰核發，工程端是從資料整理還是自行估計起步？"
+      },
+      {
+        "label": "班組帶訓",
+        "question": "新人從哪種去識別的交接單學，何時由前輩覆核第一份？"
+      },
+      {
+        "label": "聘期與津貼",
+        "question": "駐點、交班時間、代班和叫回是否有書面規則？"
+      },
+      {
+        "label": "結果版本",
+        "question": "班組補件後，哪個人可以改原始名單，週報要重新核准嗎？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "想做的技能、能接受的條件分開選",
+    "summary": "習慣辦公分析和能接受輪班是兩個不同選擇。先挑想交的成果，另挑能維持半年的工作環境。",
+    "skillsHeading": "技能｜你想交出哪份成果",
+    "skillsOptions": [
+      {
+        "id": "check-1",
+        "track": "roleA",
+        "label": "核統計覆蓋",
+        "summary": "能把班次和資料缺口寫成一段主管讀得懂的備忘。",
+        "interviewQuestions": [
+          "團隊如何辨認不可比較的兩期報表？"
+        ]
+      },
+      {
+        "id": "check-2",
+        "track": "roleA",
+        "label": "解釋不能推論的事",
+        "summary": "有相同字眼也先比期間、單位、版次再讀差異。",
+        "interviewQuestions": [
+          "工程端如何保存未採用的假設？"
+        ]
+      },
+      {
+        "id": "check-3",
+        "track": "roleB",
+        "label": "保留班次狀態",
+        "summary": "交接要能看懂誰已回簽、誰只有送件紀錄。",
+        "interviewQuestions": [
+          "對方口頭說已處理時，要等哪份文件？"
+        ]
+      },
+      {
+        "id": "check-4",
+        "track": "roleB",
+        "label": "交改版前後的原件",
+        "summary": "修正有明確授權及日期，之前原單不改寫。",
+        "interviewQuestions": [
+          "主管在班中還是隔天複核？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜可以接受的工作安排",
+    "conditionsOptions": [
+      {
+        "id": "check-1",
+        "track": "roleA",
+        "label": "願意等原始證據再答",
+        "summary": "分析會被追時間，仍需說明有限的資訊。",
+        "interviewQuestions": [
+          "緊急週報的待查欄是誰決定可發布？"
+        ]
+      },
+      {
+        "id": "check-2",
+        "track": "roleB",
+        "label": "接受據點和班別差異",
+        "summary": "工作場地、交通及值勤時段按部署，先把休息安排算進去。",
+        "interviewQuestions": [
+          "一個月怎麼輪，跨班接回覆是否算工時？"
+        ]
+      },
+      {
+        "id": "check-3",
+        "track": "roleB",
+        "label": "能反覆維護同一組欄位",
+        "summary": "日常一筆未回簽也須保留，即使對方只看摘要。",
+        "interviewQuestions": [
+          "交班是固定在場、線上或兩者並行？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "工程職要負責自己下結論，還是先整理給另一位覆核？從哪些報表開始？",
+      "巡查職最早可單獨處理哪部分紀錄，設有固定班、輪替或跨點嗎？"
+    ],
+    "crossTrackNote": "對資料和班組都感興趣，可看生產工程支援，但先分清會負責資料製作、現場交接或報表核發的哪一段。",
+    "offlinePrintHint": "把兩欄各圈一個想核的條件，帶去看同城、同職責的職缺。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "七筆班次紀錄，五筆回簽能支持什麼？",
+    "summary": "用五分鐘任選工程或紀錄一軌，寫一份四行便條。閱讀能源署公開統計的期間概念，以下班次、日期和權責皆為情境模擬，完全以紙面紀錄進行。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開資料：",
+    "publicLinks": [
+      {
+        "label": "能源署｜能源統計手冊供給表",
+        "href": "https://ea01.moeaea.gov.tw/a0303/02/attachments/handbook/2025/docs/2-01.%E8%83%BD%E6%BA%90%E4%BE%9B%E7%B5%A6%28114%29.pdf#page=1",
+        "note": "PDF 第 1 頁可核年度、數量與百分比欄。只用期間與單位作文件示例。"
+      },
+      {
+        "label": "全國法規資料庫｜礦場安全法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0020008"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummarySegments": [
+      {
+        "text": "原件卡：能源署供給表讀得到統計期間、數量與百分比。下方仿期間和單位欄做合成班次清冊；回簽比例與產量分列。"
+      },
+      {
+        "text": "共同卡：十二月二日十時彙整甲週清冊，共七筆；五筆回簽可查，另兩筆已有送件紀錄但未回簽，原因未知。全部原單留存，目前週摘要未核發。"
+      },
+      {
+        "text": "工程卡：用七筆作本週查核分母，只說覆蓋，前週同範圍資料還沒收到。你把摘要交工程主管覆核，暫不比較兩週。"
+      },
+      {
+        "text": "紀錄卡：不能把兩筆已送件當成已回簽。交當班負責人查回簽原件；取得確認後由授權班次承辦更新。"
+      }
+    ],
+    "taskA": {
+      "title": "A軌｜寫週摘要",
+      "instruction": "列日期、時間和甲週狀態，算覆蓋比例、說不能推論什麼，註明缺的來源及送誰覆核。"
+    },
+    "taskB": {
+      "title": "B軌｜寫班次交接",
+      "instruction": "列日期、時間及本週總數、已回簽與未回簽數；記留存和未知、交誰追、何時可由誰更新。"
+    },
+    "rubricTitle": "展開評分與雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌交一份便條。共用兩點和所選軌兩點都找得到，即完成這一軌。",
+    "rubricItems": [
+      "共用：十二月二日十時甲週七筆，已有五筆回簽、兩筆已送件未回簽。",
+      "共用：原因未知、全留原單，週摘要尚未核發。",
+      "A軌：以七筆為分母算五比七，約 71.4%。",
+      "A軌：前週同範圍資料缺，暫不作趨勢，送工程主管覆核。",
+      "B軌：兩筆維持送件未回簽，請當班負責人補查原件。",
+      "B軌：取得相應確認後由授權班次承辦更新。"
+    ],
+    "sampleAnswerALabel": "A軌樣答：",
+    "sampleAnswerA": "十二月二日十時，甲週七筆已有五筆回簽、兩筆已送未回簽，原因未知，原單留存。七筆作分母，覆蓋是五比七，約 71.4%。前週同範圍資料缺，暫不作兩週趨勢。週摘要未核發，送工程主管覆核。",
+    "sampleAnswerBLabel": "B軌樣答：",
+    "sampleAnswerB": "十二月二日十時，甲週七筆、五筆回簽，兩筆已送件未回簽，原因待查，原單全留。週摘要尚未核發，班次狀態維持待補，請當班負責人查回簽原件；確認後由授權班次承辦更新，不先記為完成。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週把資料覆蓋與接班證據交清楚",
+    "summary": "任選一軌，只做公開資料識讀與模擬文件，以覆核者能重算或尋得依據驗收。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "油氣探採工程師",
+        "badge": "油氣探採工程師",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交能源來源口徑表。讀能源署 114 年供給概況與統計月報入口，分能源別、年度與來源類型；離線用 114 年自產 527 萬、進口 10,859 萬公噸油當量，分年度及來源，另寫一筆與民國 114 年不同期間時不能直接比較的欄。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交一張比率與限制表。按官方資料的能源別及期間欄自編兩組年度資料，寫出分子、分母與兩個範圍不同的原因，不用全國資料猜場站。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交一頁公開招聘對照。用 114 年經濟部石油開採考科及中油探採簡章，分工程考科、僱員工作、附加證明三欄；離線可先用石油工程、岩石力學、鑿井技工或具證年資分類。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交一頁比對日誌。讀 Power Query 原廠合併文件，以自編週報摘要和日期索引核三個鍵。把兩個缺列輸出為待查，再請同學用紙表定位。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "油氣井口巡查與紀錄人員",
+        "badge": "油氣井口巡查與紀錄人員",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交法律與組織對照卡。用礦場安全法和施行細則寫礦場負責人、安全管理人員、班組紀錄及原件所在。離線可先分法定職責與內部工作。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交三天紙面交接簿。由雇主公開類別辨工作名稱，自編早晚兩班的已送、已回簽、需追三欄，各有日期、接手角色與原件備註，不記設備操作。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交一份資料缺漏表。用 Microsoft 原廠欄鍵合併概念和兩份自編名單，排入已簽、缺簽及代號重複。讓同伴按單號和日期重查三種狀態。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交班表限制一頁稿。用能源統計公開報表的期間與資料來源欄做形式參考，設一筆已回簽改版與一筆仍待核，留下誰能更新、何時回查和舊版。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "把對照轉成下一步",
+    "summary": "把資料思考、交班與生活方式的偏好拆開，再挑一個工具。",
+    "cards": [
+      {
+        "id": "compare",
+        "badge": "另選職業",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換成眼前想投的兩個方向",
+        "description": "拿探採工程、場站維護或生產支援的實際工作名稱換一對比較。",
+        "purposeHint": "有兩個選擇，想對照。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談備忘",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留下要查的工作證據",
+        "description": "記下你想看到的班次紀錄、彙整表與實際值勤時點。",
+        "purposeHint": "已有方向，想記下核對事項。",
+        "ctaLabel": "打開探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      },
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "先看哪些活動值得多試",
+        "description": "從何倫六個興趣面向整理偏好，回頭核喜不喜歡資料分析、原單核對和接班。",
+        "purposeHint": "還沒定方向。",
+        "ctaLabel": "開始何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對想保留的工作條件",
+        "description": "用工作方式和條件題辨認你偏好分析時間、現場交接或固定據點。",
+        "purposeHint": "有感興趣的工作，想核環境。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      }
+    ],
+    "profileLinksLabel": "分開讀職業檔案",
+    "profileLinks": [
+      {
+        "label": "油氣探採工程師職業檔案",
+        "href": "/zh-TW/career/jobs/petroleum-engineers"
+      },
+      {
+        "label": "油氣井口巡查與紀錄人員職業檔案",
+        "href": "/zh-TW/career/jobs/wellhead-pumpers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "想做油氣生產工作，怎麼分工程與班組職？",
+      "answer": "看交付是追問資料對工程的意義，還是把一班的原始狀態交完整。前者有資料分析及評估，後者有排班、原單、回簽和接班。兩條線也可能同時在一個據點。"
+    },
+    {
+      "id": "entry",
+      "question": "看到天然氣操作類可以當井口職缺嗎？",
+      "answer": "先核服務範圍。輸配氣設備、探採鑽井、器材場務及生產巡查都可能用油氣相關詞，但雇主安排差很多。優先找提供實際任務、所在班組與帶訓條件的徵才。"
+    },
+    {
+      "id": "authority",
+      "question": "補上班次原單就可以發布工程週報嗎？",
+      "answer": "補原單只讓有效覆蓋能重新計算。發布要另查是否依同一期間與資料定義重算、由誰覆核及是否可核發。待查、已回簽、已核發分欄。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "工程月薪與輪班給付放在一起要怎麼比？",
+      "answer": "把基薪和每月固定給付放在保證欄，專案、駐點、夜班及加班按書面條件另列。能否主責報表、覆核或帶班是否計職等，先查雇主規則。只做轉抄而不能讀原件的職缺按支援評估。同城同級加總保證年額，再分列返家交通、實際時數及浮動情境。"
+    },
+    {
+      "id": "workday",
+      "question": "巡查職就不會寫資料分析嗎？",
+      "answer": "有些班組會先摘要缺件或簡單統計，工程也會整理原始表。分野在報表採用的條件和誰能對完整比較負責。先確認工作是回報、分析或核發。"
+    },
+    {
+      "id": "transition",
+      "question": "從交班紀錄轉工程有什麼可帶走？",
+      "answer": "帶走的是能追到原件的工作方式。用虛擬資料做帶版次的覆蓋報表並說清楚未知，再補目標工程職需要的學科與聘用條件，不把原工作授權延伸到新職。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年工具能直接把差一筆的班次表補齊嗎？",
+      "answer": "Power Query 能按多欄鍵合併、篩出缺列，試算表能重算覆蓋比例。缺回簽的原因、原件真偽、補件認定和是否核發仍得由相應人員判定。自動產的意見只能當待覆核的摘要。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "勞動部職類別薪資調查",
+      "links": [
+        {
+          "label": "勞動部｜114 年統計結果",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "表 3｜工程師廣組",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "表 3｜技術員廣組",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=32"
+        },
+        {
+          "label": "表 4｜石油及天然氣礦業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=37"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "招募與探採業務",
+      "links": [
+        {
+          "label": "經濟部｜114 年新進職員石油開採簡章",
+          "href": "https://mnscdn.moea.gov.tw/MNS/populace/news/wHandNews_File.ashx?file_id=120353#page=9"
+        },
+        {
+          "label": "台灣中油｜探採鑽井僱員甄試簡章",
+          "href": "https://ws.cpc.com.tw/Download.ashx?n=MTE05bm05YOx55So5Lq65ZOh55SE6Kmm57Ch56ugLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzg5NjkvODI0LzE1YTYxMjcyLTRjNGUtNDg2Ny05Yzg0LTJhNGViNTdhZmQxNS5wZGY%3D#page=10",
+          "note": "現場工作與學經歷的近似樣本。"
+        },
+        {
+          "label": "中油探採事業部高中職獎學金甄選",
+          "href": "https://www.cpc.com.tw/News_Content.aspx?n=32&s=113023&sms=8969"
+        },
+        {
+          "label": "中油業務簡介",
+          "href": "https://ws.cpc.com.tw/cpcannual/2025/files/basic-html/page12.html"
+        },
+        {
+          "label": "台灣石油工會｜錦青礦場員工生涯例",
+          "href": "https://www.tpwu.org.tw/oil-workers/363-issue-484-march-and-april-2015/9829-introduction-to-model-workers-excellent-deeds-of-being-selected-as-model-workers-of-2014-training-department.html"
+        },
+        {
+          "label": "台灣中油｜探採研究所業務案例",
+          "href": "https://ws.cpc.com.tw/cpcannual/2025/files/basic-html/page31.html",
+          "note": "2025 業務簡介網頁第 31 頁、印刷第 29 頁。井對比與震測解釋作潛能評估的來源例，限文件角色。"
+        },
+        {
+          "label": "政府資料開放平臺｜中油石油工程服務欄位",
+          "href": "https://data.gov.tw/dataset/152786",
+          "note": "主要欄位分部門、服務名稱和計價單位。資料集是對外服務資料，非井場內部交接。"
+        }
+      ]
+    },
+    {
+      "id": "law",
+      "title": "礦場範圍及法定安全任用",
+      "links": [
+        {
+          "label": "全國法規資料庫｜礦場安全法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0020008"
+        },
+        {
+          "label": "經濟部｜礦場安全法施行細則",
+          "href": "https://law.moea.gov.tw/LawContent.aspx?id=FL010988"
+        },
+        {
+          "label": "礦場安全管理人員資格及任免管理辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0020016",
+          "note": "第 3–5 條查資格、跨類訓練；第 6 條查遴用提報；第 7 條查安全主管指派或兼任。"
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "title": "公開能源統計及表格工具",
+      "links": [
+        {
+          "label": "能源署｜能源供給概況",
+          "href": "https://www.moeaea.gov.tw/ECW/populace/content/Content.aspx?menu_id=14435"
+        },
+        {
+          "label": "能源署｜能源統計月報入口",
+          "href": "https://ea01.moeaea.gov.tw/a0303/02/newest/monthly/"
+        },
+        {
+          "label": "Microsoft｜Power Query 合併查詢",
+          "href": "https://learn.microsoft.com/zh-tw/power-query/merge-queries-overview"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,585 @@
+{
+  "pairId": "property-real-estate-and-community-association-managers-vs-real-estate-sales-agents",
+  "locale": "en",
+  "title": "Property, Real Estate, and Community Association Managers vs. Real Estate Sales Agents: Who Owns the Repair Record and Who Owns the Offer?",
+  "description": "Compare property operations and real estate sales by budgets, client authority, U.S. wage data and a five-minute document exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A buyer wants to know whether a shared-area repair will happen before closing. The property manager checks what the board authorized and what the repair ledger shows. The sales agent tells the client what is documented, identifies what remains open and tracks the client’s response. Choose property or association management if you want responsibility for keeping buildings, contractors, budgets and resident services organized over time. Choose real estate sales if you want to help buyers or sellers compare properties, submit offers and coordinate a transaction. Both jobs can discuss the same building, while the manager’s operating authority and the agent’s representation authority answer different questions.",
+    "roleA": {
+      "badgeTitle": "Property, Real Estate, and Community Association Managers",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Property Manager, Community Association Manager, Real Estate Manager",
+      "keywords": "Work order, commitment ledger, owner or board approval"
+    },
+    "roleB": {
+      "badgeTitle": "Real Estate Sales Agents",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Real Estate Salesperson, Real Estate Agent",
+      "keywords": "Broker supervision, MLS, purchase agreement"
+    },
+    "interviewBoundaryTitle": "Ask who owns the work",
+    "interviewBoundaryQuestions": [
+      "Which expenses can I authorize, and which work or resident commitments require an owner or board decision?",
+      "Which client decisions and milestones would I document, and how does the broker review representations about the property?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests in work activities. Choose tasks to explore from them. Qualifications and work performance depend on other evidence."
+  },
+  "topology": {
+    "title": "A property record enters a transaction",
+    "summary": "Managers verify operating records. Sales agents translate verified status into a transaction update. A client still decides whether to act on the information.",
+    "ariaLabel": "A property record enters a transaction",
+    "leftZoneTitle": "Property, Real Estate, and Community Association Managers",
+    "leftSteps": [
+      {
+        "title": "Check the operating record",
+        "detail": "Find the work order, latest approved scope and committed ledger amount."
+      },
+      {
+        "title": "Separate pending and authorized costs",
+        "detail": "Compare the current budget with work that is already authorized. Mark quotes and unresolved decisions separately."
+      },
+      {
+        "title": "Send a bounded update",
+        "detail": "Have the appropriate authority review any pending request. Share the approved status through the required channel."
+      }
+    ],
+    "centerZoneTitle": "Approved repair status and outstanding items",
+    "upperBridge": {
+      "title": "From management",
+      "line1": "Send scope, approval status, date and any remaining uncertainty.",
+      "line2": "Do not present a quote or a proposed assessment as an authorized commitment."
+    },
+    "lowerBridge": {
+      "title": "From sales",
+      "line1": "Return the client’s question and relevant transaction deadline.",
+      "line2": "Keep the property facts and the client’s offer decision separate."
+    },
+    "rightZoneTitle": "Real Estate Sales Agents",
+    "rightSteps": [
+      {
+        "title": "Identify the requested record",
+        "detail": "Check the buyer or seller’s question, relevant contract dates and what the broker permits you to share."
+      },
+      {
+        "title": "Record the transaction impact",
+        "detail": "Separate confirmed information from pending review. Send the verified update and identify the next owner."
+      },
+      {
+        "title": "Preserve the agreement record",
+        "detail": "Track any offer or change authorized by the client. A property update alone does not modify a purchase agreement."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "A building can need the two services at the same time. Compare who hires you, which approvals you can make and whether your work continues after a closing.",
+    "roleAColumn": "Property, Real Estate, and Community Association Managers",
+    "roleBColumn": "Real Estate Sales Agents",
+    "expandButtonLabel": "Show Work mix and Changing roles",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "A reliable operating record, including work orders, budget status, vendor performance and resident or tenant communications. Common-area decisions may require board review.",
+        "roleB": "A coordinated sale or purchase process with verified listing information, client communications, offers and documented deadlines. The relevant party decides whether to accept or change terms.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Documents and tools",
+        "roleA": "Work orders, contracts, maintenance and commitment ledgers, association records, and property management software. A system can show the last recorded approval, while an authorized person still needs to confirm its scope.",
+        "roleB": "MLS or other listing and comparable sales records, showings, agency documents, offer terms, purchase agreement and amendments. Transaction tools help keep drafts and signed versions distinct.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Authority",
+        "roleA": "The property owner or association board defines authority and review. A manager can carry out assigned operating work. Certain activities on behalf of another party may trigger real estate licensing rules in the applicable state.",
+        "roleB": "The agent works through a licensed broker and within client and state authority. The seller or buyer decides acceptable terms. The agent cannot authorize the association’s repair work or promise an unconfirmed expense decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Setting and trade-offs",
+        "roleA": "A property portfolio can combine office work, site visits, resident concerns and irregular emergencies. Board or owner approvals can extend the time needed to close an item. Ask who covers after hours.",
+        "roleB": "Showings, proposals and deadlines can follow client availability. Work spent on a listing or showing may produce no closing. Ask about marketing costs, brokerage support and schedule coverage.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Education and entry",
+        "roleA": "BLS describes high school or equivalent and some related experience as a usual starting profile, with duties and qualifications changing by setting. Onboarding can involve budgets, complaints and property operations.",
+        "roleB": "BLS lists high school or equivalent, state licensure and working with a broker. Coursework and exams depend on the state. Check whether the opening has an approved supervision and training route.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Work mix",
+        "roleA": "A rental-property manager may focus on tenants, vendors and leases. An association manager can support a board’s decisions about shared assets. Ask which agreements and activities apply to the role.",
+        "roleB": "A seller-side role can emphasize listing evidence and offers. Buyer-side work can emphasize property comparison and negotiation. Some work centers on documentation rather than lead generation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Changing roles",
+        "roleA": "Property operations knowledge helps a sales agent explain which maintenance records the client received. Add brokerage, agency, transaction and state licensing preparation where required.",
+        "roleB": "A sales agent can bring property knowledge and organized follow-ups. Add budget, vendor and resident management and check what authority or licensing attaches to assigned activities.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A shared repair request enters a pending transaction",
+    "summary": "A synthetic association ledger and client information request describe the same repair without an approved new commitment. The desk case allows only document review.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "The board has a $10,000 maintenance budget with $7,000 already committed. The remaining repair quote is $4,500 and has not been approved. A buyer requests the verified status before deciding what to do.",
+    "triggerCaveat": "The participants, approval policy and deadline are invented. No repair, brokerage negotiation or transaction action takes place in the exercise.",
+    "rows": [
+      {
+        "stage": "Reconcile the ledger",
+        "roleLabel": "Property manager",
+        "tone": "roleA",
+        "verifiedFacts": "The budget and existing commitments are documented.",
+        "openGaps": "The quote exceeds uncommitted budget and is not accepted.",
+        "actionAndApproval": "Keep the quote pending and send both the ledger and funding gap to the board for decision."
+      },
+      {
+        "stage": "Prepare the client status",
+        "roleLabel": "Real estate sales agent",
+        "tone": "roleB",
+        "verifiedFacts": "The buyer has requested information and the work is pending.",
+        "openGaps": "There is no repair approval, schedule or buyer instruction to change the offer.",
+        "actionAndApproval": "Send verified status for broker review before any client-facing update. Keep the client’s offer decision separate."
+      },
+      {
+        "stage": "Check both scopes before sending",
+        "roleLabel": "Ledger reviewer and supervising broker",
+        "tone": "roleB",
+        "verifiedFacts": "The operative records can be separately verified.",
+        "openGaps": "The board and client have not approved new actions.",
+        "actionAndApproval": "Have the ledger reviewer verify the figures. Obtain board approval for the repair and broker review for the update as separate steps. The buyer retains authority over its own offer."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Do not confuse a quote with a commitment",
+    "recoveryAcceptanceCriteria": "Keep the remaining budget, quote, uncovered amount and decision owner visible. The sales file should show which official status was received, which dates are unknown and whether the buyer instructed any change. Preserve the unapproved state until the proper owner acts.",
+    "defenseLayerNote": "A managed property and a pending transaction have different timing pressures. The manager’s status does not add a term to an offer."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "The national employee wage rows cover both exact occupations. Agent compensation and property operations make employer-by-employer cash flow worth checking.",
+    "salaryHeading": "What the U.S. wage figures measure",
+    "salaryBody": "The property manager median of $69,990 falls between the sales agent median of $52,830 and 75th percentile of $82,020. May 2025 U.S. BLS OEWS annual p10, p25, p50, p75 and p90 for Property, Real Estate, and Community Association Managers (11-9141) were $41,010, $50,720, $69,990, $97,910 and $139,680. For Real Estate Sales Agents (41-9022) they were $32,970, $40,040, $52,830, $82,020 and $123,590. Both are exact same-period national annual straight-time gross wages for covered employees. The estimates exclude self-employed workers, overtime premiums and benefits. The $17,160 median difference describes the national employee rows and does not establish a change in someone’s earnings.\n\nProperty managers can be paid a fixed salary or hourly wage, with separate terms for availability or extra responsibilities. An agent may receive a brokerage split or other compensation under a written agreement. Transaction revenue, management fees paid to a company and owner profit are different from compensation paid to the worker.\n\nCompare same-city positions at similar stages on guaranteed cash, paid hours, fees, commissions if applicable, benefits and expenses. Map coursework after aid, exam and renewal costs, paid training and regular earnings over five years. Test delayed closings, unpaid review time and expenses under a slower season before treating variable pay as available.",
+    "certs": [
+      {
+        "name": "California operating and brokerage boundaries",
+        "officialScope": "California DRE publishes the real estate law and salesperson pathway. The law distinguishes covered compensated activities for another person, such as certain leasing or listing work, from specified exclusions or exemptions.",
+        "workplaceBoundary": "Property operations do not all have the same authority. A salesperson license has grant and employer conditions, and a board’s authority is distinct from licensing.",
+        "verificationTips": "Read the relevant activities, employer structure and any actual statutory exception before comparing a role.",
+        "officialLinks": [
+          {
+            "label": "California DRE real estate law volume",
+            "href": "https://www.dre.ca.gov/Publications/RealEstateLaw.html"
+          },
+          {
+            "label": "California statutory scope and exclusions",
+            "href": "https://www.dre.ca.gov/files/pdf/relaw/2026/relaw.pdf#page=12"
+          },
+          {
+            "label": "California salesperson pathway",
+            "href": "https://www.dre.ca.gov/files/pdf/StepstoGetlicensed.pdf"
+          }
+        ]
+      },
+      {
+        "name": "New York salesperson and broker scope",
+        "officialScope": "New York DOS describes salesperson licensing and sponsorship. Real Property Law Article 12-A distinguishes broker and salesperson activities and licensing requirements.",
+        "workplaceBoundary": "The job title does not resolve coverage for third-party leasing or management. The relationship and specific duties matter.",
+        "verificationTips": "Ask the broker or state regulator how an actual role’s activities are classified.",
+        "officialLinks": [
+          {
+            "label": "New York DOS salesperson",
+            "href": "https://dos.ny.gov/real-estate-agent"
+          },
+          {
+            "label": "New York RPL section 440",
+            "href": "https://www.nysenate.gov/legislation/laws/RPP/440"
+          },
+          {
+            "label": "New York RPL section 440-a",
+            "href": "https://www.nysenate.gov/legislation/laws/RPP/440-A"
+          }
+        ]
+      },
+      {
+        "name": "Association and transaction documents",
+        "officialScope": "Texas’s real estate commission publishes a resale certificate form for property subject to mandatory membership. It provides a public example of association information that can enter a sale.",
+        "workplaceBoundary": "The form has its own setting. It does not authorize a repair, decide an offer or impose the same rule in another state.",
+        "verificationTips": "Check whether the needed approval belongs to the association, property owner, broker or client.",
+        "officialLinks": [
+          {
+            "label": "Texas TREC resale certificate",
+            "href": "https://www.trec.texas.gov/forms/subdivision-information-including-resale-certificate-property-subject-mandatory-membership"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to check before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Approved scope",
+        "question": "Which activities are delegated to the employee, and who approves exceptions?"
+      },
+      {
+        "label": "Pay timing",
+        "question": "What is guaranteed, when is variable compensation earned, and what fees or expenses apply?"
+      },
+      {
+        "label": "Coverage",
+        "question": "Who handles unresolved site or transaction issues outside assigned hours?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolio",
+    "title": "Four weeks with public forms and synthetic property records",
+    "summary": "Use invented property identifiers and invented business records. Keep the work at the document level and make each deliverable independently checkable.",
+    "tracks": [
+      {
+        "id": "plan-1",
+        "title": "Property management track",
+        "badge": "Operating responsibility",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use a synthetic five-line budget and vendor register to create a commitment report. Provide dates, remaining balances and an answer key for a reviewer."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read an official association disclosure form and draft a scope list for five invented items. Label the team that supplies each record and where approval is required."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a mock maintenance status board with open, quoted, approved and closed items. Include independently verifiable review dates and deliberately leave one owner unknown."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build a review packet for a synthetic board meeting with a cover note, discrepancy log and unresolved decision list. Have a second reader confirm who could accept each item."
+          }
+        ]
+      },
+      {
+        "id": "plan-2",
+        "title": "Sales agent track",
+        "badge": "Property information and offer control",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the New York DOS real estate salesperson requirements linked below. For a simulated applicant who has completed the course but has no exam result or sponsoring broker yet, make a three-row eligibility record. Separately identify the course evidence, exam status and sponsoring-broker requirement."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a transparent property fact sheet from invented listing notes. Separate confirmed statements, an unverified disclosure and two questions for broker review."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a milestone tracker for an invented sale. Record five dates, the version of each controlling document and the party who can approve changes."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Draft two status messages for synthetic client instructions. In one a draft offer has not changed. In the other there is a documented client instruction. Ask a reader to identify which record supports each sentence."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Which work would you want to handle next week?",
+    "summary": "Use the examples to test interest in responsibility and documents. Make a separate comparison of workload, pay risk and learning support.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Reconcile a ledger",
+        "summary": "Distinguish existing commitments, unapproved quotes and remaining balances.",
+        "interviewQuestions": [
+          "Who checks whether a budget item is actually committed?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Read the client’s authority",
+        "summary": "Identify what a communication request allows and what would require approval.",
+        "interviewQuestions": [
+          "Which communications need broker or owner review?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Explain an open status",
+        "summary": "Document the gap without promising an outcome.",
+        "interviewQuestions": [
+          "What is the usual way to communicate uncertainty to residents or clients?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Availability",
+        "summary": "Ask whether on-call issues, showings or evenings are part of the job.",
+        "interviewQuestions": [
+          "Which availability is paid or scheduled?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Cash flow",
+        "summary": "Check how regular pay and variable amounts arrive.",
+        "interviewQuestions": [
+          "Which dollars are guaranteed and which depend on later work?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Experience opportunity",
+        "summary": "Look for the work you want to learn, from budget review to client advice.",
+        "interviewQuestions": [
+          "Which real documents would I take responsibility for after onboarding?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which expenses can I authorize, and which work or resident commitments require an owner or board decision?",
+      "Which client decisions and milestones would I document, and how does the broker review representations about the property?"
+    ],
+    "crossTrackNote": "Overlapping property knowledge does not remove differences in who approves work or income timing.",
+    "offlinePrintHint": "Save a synthetic record and one question about delegated authority to discuss with an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a repair quote and client timeline",
+    "summary": "Choose one track. Take one minute to read, three to write and one to check. The property, client and records are synthetic. This exercise uses paperwork only.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Ledger L1 lists $10,000 in the maintenance budget and $7,000 committed. Quote Q2 is $4,500 and unapproved. No start date or assessment is documented. The ledger reviewer checks the figures. The board can approve a new commitment at its 2 p.m. Thursday review."
+      },
+      {
+        "text": "The buyer has requested verified status by 4 p.m. Thursday. The supervising broker reviews any update. No client instruction changes the offer. The buyer retains the authority to decide whether to change it."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "Texas TREC public resale certificate example",
+        "href": "https://www.trec.texas.gov/forms/subdivision-information-including-resale-certificate-property-subject-mandatory-membership"
+      },
+      {
+        "label": "New York Department of State salesperson overview",
+        "href": "https://dos.ny.gov/real-estate-agent"
+      }
+    ],
+    "taskA": {
+      "title": "A. Draft a property status note",
+      "instruction": "Show funds remaining and the quote gap, preserve the open matters and name both review deadlines and owners."
+    },
+    "taskB": {
+      "title": "B. Draft a transaction update",
+      "instruction": "Give the figures with their approved or pending status, identify the unknowns and preserve the buyer and broker decision boundaries."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass by meeting every Common check and every check for your selected track.",
+    "rubricItems": [
+      "Common: Show $10,000 minus $7,000 equals $3,000 and quote gap $1,500.",
+      "Common: Keep quote, start date and assessment unconfirmed.",
+      "Track A: Route figures to ledger review and board at 2 p.m. Thursday.",
+      "Track A: Preserve broker-reviewed buyer update by 4 p.m. Thursday.",
+      "Track B: Name ledger and board review and broker review by the buyer deadline.",
+      "Track B: State that no offer change is authorized."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "L1 shows $10,000 less $7,000 committed, leaving $3,000. Q2 is $4,500, which is $1,500 over that amount. The quote is unapproved, and start date and assessment are unknown. Send the arithmetic to the ledger reviewer and the pending commitment to the board for its 2 p.m. Thursday review. The broker reviews the buyer update before 4 p.m. Thursday. No client instruction changes the offer.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The ledger leaves $3,000 from $10,000 minus $7,000. Q2 is still an unapproved $4,500 quote, a $1,500 gap. No start date or assessment is confirmed. The ledger reviewer checks the figures, and the board owns approval at its 2 p.m. Thursday review. The broker reviews the status update before the 4 p.m. Thursday buyer deadline. The buyer may decide on the offer, but there is no authorized change."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Save one question about authority and one about pay timing, then use the career tools to see which working conditions matter to you.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Property, Real Estate, and Community Association Managers",
+        "href": "/en/career/jobs/property-real-estate-and-community-association-managers"
+      },
+      {
+        "label": "Real Estate Sales Agents",
+        "href": "/en/career/jobs/real-estate-sales-agents"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "scope",
+      "question": "Can a property manager also handle sales or leasing?",
+      "answer": "Duties determine the licensing question. Managing repairs and facilitating a paid listing or leasing activity can fall under different rules. Review the employer, state and any narrow exception before assuming authority."
+    },
+    {
+      "id": "record",
+      "question": "Can a sales agent confirm that a repair will happen?",
+      "answer": "The agent can relay approved property information under the applicable arrangement. The owner, association or authorized manager confirms the scope and approval. A quote and date discussed are not a verified commitment."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare property salary and sales commission?",
+      "answer": "Compare guaranteed pay, variable pay, stated expenses and timing. Ask whether progression means authority over bigger budgets or transactions rather than additional administrative volume. For comparable roles in the same city, compare paid hours and benefits and separate brokerage revenue or owner profit from your pay."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "Approved tools can list work orders, find missing fields or summarize an existing transaction timeline. The assigned people verify records, approval and permissions before sharing information. Draft wording does not authorize spending, a contract change or any representation to the client."
+    },
+    {
+      "id": "path",
+      "question": "Which experience carries over between the two jobs?",
+      "answer": "Property records and clear communication carry across. Operations adds budgets and vendor or board relationships. Sales adds agency, pricing and agreement responsibilities. Check the licensing requirements of the new role."
+    },
+    {
+      "id": "interview",
+      "question": "What should I take to a hiring conversation?",
+      "answer": "A synthetic budget note or clear transaction tracker can show attention to status and authority. Ask which real decisions a newer employee can make and what a supervisor reviews."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occ",
+      "title": "U.S. occupational and wage evidence",
+      "links": [
+        {
+          "label": "O*NET property and association managers",
+          "href": "https://www.onetonline.org/link/summary/11-9141.00#Tasks"
+        },
+        {
+          "label": "O*NET real estate sales agents",
+          "href": "https://www.onetonline.org/link/summary/41-9022.00#Tasks"
+        },
+        {
+          "label": "National manager wage row",
+          "href": "https://www.onetonline.org/link/localwages/11-9141.00"
+        },
+        {
+          "label": "National sales agent wage row",
+          "href": "https://www.onetonline.org/link/localwages/41-9022.00"
+        },
+        {
+          "label": "BLS property management",
+          "href": "https://www.bls.gov/ooh/management/property-real-estate-and-community-association-managers.htm"
+        },
+        {
+          "label": "BLS brokers and sales agents",
+          "href": "https://www.bls.gov/ooh/sales/real-estate-brokers-and-sales-agents.htm"
+        },
+        {
+          "label": "May 2025 wage tables",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "label": "BLS wage methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "states",
+      "title": "State licensing and public form examples",
+      "links": [
+        {
+          "label": "California DRE real estate law",
+          "href": "https://www.dre.ca.gov/Publications/RealEstateLaw.html"
+        },
+        {
+          "label": "California 2026 statute compilation",
+          "href": "https://www.dre.ca.gov/files/pdf/relaw/2026/relaw.pdf#page=12"
+        },
+        {
+          "label": "California salesperson steps",
+          "href": "https://www.dre.ca.gov/files/pdf/StepstoGetlicensed.pdf"
+        },
+        {
+          "label": "New York salesperson requirements",
+          "href": "https://dos.ny.gov/real-estate-agent"
+        },
+        {
+          "label": "New York RPL broker and salesperson definitions",
+          "href": "https://www.nysenate.gov/legislation/laws/RPP/440"
+        },
+        {
+          "label": "New York RPL licensing requirements",
+          "href": "https://www.nysenate.gov/legislation/laws/RPP/440-A"
+        },
+        {
+          "label": "Texas TREC association resale form",
+          "href": "https://www.trec.texas.gov/forms/subdivision-information-including-resale-certificate-property-subject-mandatory-membership"
+        }
+      ]
+    }
+  ]
+}

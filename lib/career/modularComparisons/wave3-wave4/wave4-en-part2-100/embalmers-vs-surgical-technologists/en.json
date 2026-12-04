@@ -1,0 +1,609 @@
+{
+  "pairId": "embalmers-vs-surgical-technologists",
+  "locale": "en",
+  "title": "Embalmers vs. Surgical Technologists: Which Kind of Technical Care Fits You?",
+  "shortTitle": "Embalmers vs. Surgical Technologists",
+  "description": "Compare funeral preparation with operating-room support, training, pay and working conditions.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "One professional prepares a deceased person for funeral arrangements; the other helps a surgical team prepare and maintain a safe operating environment for a living patient. An embalmer works in funeral preparation within legal and professional requirements. A surgical technologist organizes sterile supplies and assists the operating team under its direction. The practical choice is between care after death and coordinated work during an operation, not simply between two jobs requiring steady hands.",
+    "roleA": {
+      "badgeTitle": "Embalmers",
+      "riasecLabel": "Holland RCS",
+      "aliases": "Embalmer; licensed embalmer; trade embalmer",
+      "keywords": "Mortuary science, case record, restoration, sanitation"
+    },
+    "roleB": {
+      "badgeTitle": "Surgical Technologists",
+      "riasecLabel": "Holland RCS",
+      "aliases": "Surgical technologist; OR tech; surgical scrub technologist",
+      "keywords": "Operating room, sterile field, instruments, team checks"
+    },
+    "interviewBoundaryTitle": "Ask about the real work",
+    "interviewBoundaryQuestions": [
+      "Who verifies the funeral authorization, and how is an apprentice supervised in the preparation room?",
+      "Who leads instrument counts and resolves a missing item when the surgical team prepares a room?"
+    ],
+    "riasecBoundaryNote": "RCS describes a pattern of interests, not competence, legal qualification or emotional readiness. Sharing a code does not make these two occupations interchangeable."
+  },
+  "topology": {
+    "title": "Two separate care pathways",
+    "summary": "These are parallel processes at different organizations, not a routine handoff between the two occupations. Each has its own subject, records and authorized team.",
+    "ariaLabel": "A funeral preparation sequence and an operating-room support sequence shown separately.",
+    "leftZoneTitle": "Funeral preparation",
+    "leftSteps": [
+      {
+        "title": "Review the case",
+        "detail": "Confirm identity, authorization and preparation requirements before proceeding."
+      },
+      {
+        "title": "Prepare with care",
+        "detail": "A qualified worker prepares and restores the deceased person in an equipped preparation room."
+      },
+      {
+        "title": "Record and hand off",
+        "detail": "Document the work and communicate the case status to the funeral team."
+      }
+    ],
+    "centerZoneTitle": "Separate safeguards",
+    "upperBridge": {
+      "title": "Different subjects",
+      "line1": "Deceased person",
+      "line2": "Living surgical patient"
+    },
+    "lowerBridge": {
+      "title": "Different decisions",
+      "line1": "Funeral authorization",
+      "line2": "Surgical team readiness"
+    },
+    "rightZoneTitle": "Surgical support",
+    "rightSteps": [
+      {
+        "title": "Set up the room",
+        "detail": "Prepare instruments, supplies and the sterile field with the surgical team."
+      },
+      {
+        "title": "Support the operation",
+        "detail": "Anticipate instruments and assist the team while maintaining sterile technique."
+      },
+      {
+        "title": "Complete team checks",
+        "detail": "Participate in counts and communicate discrepancies according to the facility’s process."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the actual work",
+    "summary": "The subject, output, training and team are different even though both paths demand careful technical work.",
+    "roleAColumn": "Embalmers",
+    "roleBColumn": "Surgical Technologists",
+    "expandButtonLabel": "Show 3 more rows: Entry and transition, Employers and setting, Evidence of readiness",
+    "collapseButtonLabel": "Hide 3 extra dimensions",
+    "rows": [
+      {
+        "id": "row-0",
+        "dimension": "Deliverable",
+        "roleA": "Prepared remains and a preparation record support a funeral arrangement. The work can include preservation, restorative appearance, dressing and sanitation; permission and the identity of the deceased matter before work begins.",
+        "roleB": "An organized sterile setup and assistance with instruments support a surgical procedure. The output belongs to a larger team: the technologist does not independently decide the operation or replace the surgeon or circulating nurse.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-1",
+        "dimension": "Person and workflow",
+        "roleA": "The subject is a deceased person. Preparation is coordinated with the funeral establishment’s documented arrangements and the legal authority to make disposition decisions. An embalmer’s role is distinct from the complete range of funeral-director duties.",
+        "roleB": "The subject is a living patient. The team verifies the procedure and prepares the room, supports the operation and completes checks before the patient leaves. Patient care and decisions remain with the appropriately authorized clinical professionals.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Tools and materials",
+        "roleA": "Preparation uses a case record, protective equipment, sanitation supplies and specialized embalming and restorative instruments. The work requires training and appropriate facilities; a public form does not teach a person to prepare human remains.",
+        "roleB": "An operating room may use sterile instrument trays, drapes, sponges and counting records. The technologist helps set up and maintain the field and communicates a discrepancy to the team. Equipment and procedures vary by operation and facility.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Authority and escalation",
+        "roleA": "A licensed worker or supervised apprentice acts within the relevant state rules. If authorization or identity is unclear, the funeral establishment must resolve the question through its own authorized process before work proceeds.",
+        "roleB": "A technologist works with licensed professionals. New York requires direction and supervision by an appropriately licensed professional participating in the surgery. The team follows its facility’s escalation procedure if an instrument count or sterile field is in question.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Environment and friction",
+        "roleA": "The work involves direct contact with human remains, exposure control, chemicals, physical movement and potentially emotionally difficult circumstances. Ask about lifting equipment, ventilation, protective supplies, after-hours coverage and access to supervision.",
+        "roleB": "Work in an operating room can involve prolonged standing, close coordination, exposure precautions and time-sensitive procedures. Ask about shift length, breaks, call obligations, orientation and how the team handles unexpected changes or discrepancies.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Entry and transition",
+        "roleA": "California’s standard route combines approved mortuary education, a two-year apprenticeship, at least 100 assisted cases and examinations, with specified exceptions. New York’s funeral director pathway has a separate supervised residency and law examination.",
+        "roleB": "A surgical technology program can lead to a certificate or associate degree. National certification is distinct from state or facility conditions. New York lists accredited education and certification as one route, alongside military and other statutory pathways.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-6",
+        "dimension": "Employers and setting",
+        "roleA": "Funeral establishments may divide arrangement, removal and preparation work among employees differently. One person may hold more than one credential, but a title alone does not establish the scope of a particular job or its on-call schedule.",
+        "roleB": "Hospitals and outpatient surgical centers use teams whose staffing and specialty mix differ. Ask whether the position is assigned to one specialty, how new instruments are introduced and who teaches a new hire the facility’s protocols.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Evidence of readiness",
+        "roleA": "A source-linked fictional case log can show careful record reading and recognition of supervision. It cannot prove practical preparation skills or replace mortuary education, supervised experience and a state license.",
+        "roleB": "A paper checklist map can show awareness of timing and team communication. It cannot demonstrate sterile technique, instrument handling, clinical competence or eligibility to work in a surgical suite.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two independent discrepancies",
+    "summary": "These fictional examples occur at separate organizations. They do not describe a routine transfer from a surgical technologist to an embalmer.",
+    "triggerLabel": "Pause point: ",
+    "triggerBody": "A funeral apprentice case entry lacks the supervisor’s initials. Separately, an operating-room team finds that its instrument count is unresolved. Neither blank can be repaired by guessing.",
+    "triggerCaveat": "The actions below are an educational paper simulation; actual facilities use their own policies and legally authorized staff.",
+    "rows": [
+      {
+        "stage": "Funeral log",
+        "roleLabel": "Apprentice and supervising embalmer",
+        "tone": "roleA",
+        "verifiedFacts": "The fictional entry records a procedure date and assistance but lacks the supervising embalmer’s initials.",
+        "openGaps": "The supervising embalmer’s verification and any other required record checks remain outstanding.",
+        "actionAndApproval": "Refer the entry to the designated supervising embalmer for verification. The apprentice cannot supply another person’s initials or sign for them."
+      },
+      {
+        "stage": "Operating room",
+        "roleLabel": "Surgical technologist and clinical team",
+        "tone": "roleB",
+        "verifiedFacts": "The team has identified an unresolved count in a fictional case.",
+        "openGaps": "The location and status of the missing item and the facility’s resolution steps are unknown.",
+        "actionAndApproval": "Report the discrepancy to the circulating nurse and surgical team. Follow the team’s facility-specific count and escalation procedure; do not invent the result."
+      },
+      {
+        "stage": "Separate review",
+        "roleLabel": "Designated reviewers",
+        "tone": "roleA",
+        "verifiedFacts": "Each discrepancy concerns a different organization and a different subject.",
+        "openGaps": "A reader working on paper cannot verify a real case, certify a log or clear a surgical count.",
+        "actionAndApproval": "The supervising embalmer verifies the funeral record; the surgical team resolves its own count. Neither reviewer approves the other organization’s work."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes each paper issue?",
+    "recoveryAcceptanceCriteria": "In the simulated log, the supervisor verifies the original case details and adds their own initials if appropriate. In the surgical scenario, the team documents the discrepancy and its resolution under its own policy. A completed exercise does not establish a real clearance.",
+    "defenseLayerNote": "Never combine these fictional records or use real patient or decedent information."
+  },
+  "payAndCerts": {
+    "title": "Pay, training costs and credentials",
+    "summary": "Compare distributions, education expenses and the responsibilities in a real offer.",
+    "salaryHeading": "The wage distributions overlap",
+    "salaryBody": "The 2025 U.S. embalmer 90th percentile, $77,570, is above the surgical technologist median of $64,650. At the 10th, 25th, 50th, 75th and 90th percentiles, embalmer annual wages are $38,310, $48,010, $58,780, $66,130 and $77,570; surgical technologist figures are $45,940, $54,690, $64,650, $79,750 and $96,940. These are exact occupational groups in the same national market and year. The $5,870 median difference is arithmetic, not an individual pay increase. O*NET attributes the figures to BLS OEWS, which measures wage-and-salary employees and excludes overtime premiums and benefits. For surgical technologists, California’s median is $81,310 and New York’s is $79,550; these state samples describe that occupation only and are not a two-occupation comparison.\n\nA written offer may specify an hourly rate or salary and separately describe on-call pay, shift differentials, overtime, bonuses or benefits. None is guaranteed by an occupation title. Funeral preparation may include trade work, restoration or apprentice supervision; surgical positions may distinguish specialty equipment, orientation or call coverage. Ask whether a particular employer includes those duties and credentials in its grading or compensation review, rather than assuming a skill automatically raises pay.\n\nCompare offers in the same city and at the same level using guaranteed hours, paid leave, health coverage, commuting and any written differentials. Estimate each program’s net tuition, fees, borrowing cost and unpaid time, and ask whether apprenticeship or clinical placement is paid. For a five-year comparison, list projected pay, training costs and any time without earnings for each year; subtract costs from pay under explicit assumptions. Neither a quicker first paycheck nor a national median proves which route yields more accumulated income.",
+    "certs": [
+      {
+        "name": "California embalmer license",
+        "officialScope": "The standard California route includes approved mortuary science education, two years of apprenticeship, at least 100 assisted embalming cases and examinations; the bureau lists an exception for qualifying prior licensed practice.",
+        "workplaceBoundary": "Apprentice registration is not an independent embalmer license. Supervision and documentation remain essential.",
+        "verificationTips": "Verify the current route and school before paying fees.",
+        "officialLinks": [
+          {
+            "label": "California funeral bureau",
+            "href": "https://www.cfb.ca.gov/licensee/embalmer.shtml"
+          }
+        ]
+      },
+      {
+        "name": "New York surgical technology",
+        "officialScope": "The statute requires direction and supervision and lists accredited education plus a nationally accredited credential as one route, with military, prior-practice and federal service routes and a 12-month graduate provision.",
+        "workplaceBoundary": "New York reserves wound closure and other listed services to licensed professions. A national credential does not remove supervision or expand scope.",
+        "verificationTips": "Read the law and facility’s current hiring rules, including exceptions.",
+        "officialLinks": [
+          {
+            "label": "New York public health law",
+            "href": "https://www.nysenate.gov/legislation/laws/PBH/2824%2A2"
+          }
+        ]
+      },
+      {
+        "name": "Certified Surgical Technologist",
+        "officialScope": "NBSTSA describes eligibility routes for the CST examination, including qualifying accredited education and military training. Passing the examination and maintaining a credential are separate steps.",
+        "workplaceBoundary": "Exam eligibility is not a state license, a job offer or proof of authority to perform every surgical task.",
+        "verificationTips": "Check the current eligibility and renewal requirements and the employer’s requirements.",
+        "officialLinks": [
+          {
+            "label": "NBSTSA eligibility",
+            "href": "https://www.nbstsa.org/cst-eligibility"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare written offers",
+    "interviewChecklistQuestions": [
+      "What are guaranteed hours, call coverage and separately paid differentials?",
+      "Are program, exam and credential fees reimbursed, and is supervised training paid?",
+      "Which duties and credentials enter this employer’s grade and review?"
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day project",
+    "title": "Make two paper portfolios",
+    "summary": "Explore either track using public, no-login sources and fictional information. These are paper artifacts, not clinical or funeral practice; never include real patient or decedent details.",
+    "tracks": [
+      {
+        "id": "funeral",
+        "title": "Funeral preparation",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read page 2 of the California apprenticeship report. Make a field map with at least six labels, including procedure date, assisted versus embalmed and both sets of initials; distinguish the apprentice signature from initials."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Compare California’s license instructions (https://www.cfb.ca.gov/licensee/embalmer.shtml) with the New York Department of Health funeral director FAQ (https://healthweb-back.health.ny.gov/professionals/funeral_director/faq.htm). Make a two-column entry timeline naming education, supervised experience and examinations in each, and cite both sources. Mark exceptions as separate questions."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create three wholly fictional log entries: one complete, one missing the supervisor’s initials and one missing the procedure date. For each, write the missing information and a referral note without signing for another person."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble a one-page case-log review template with six fields: fictional case ID, date, role, apprentice initials, supervisor initials and unresolved question. Add a source link and a boundary note explaining that verification belongs to the supervisor."
+          }
+        ]
+      },
+      {
+        "id": "surgical",
+        "title": "Surgical team support",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the WHO checklist and map its three phases to a timeline. Identify one named check in each phase and cite the checklist. Do not treat the checklist as permission to perform a procedure."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read New York’s surgical technology law and NBSTSA eligibility guidance. Make a comparison of education, credential, supervision and the statutory graduate period; cite both and flag the other legal pathways."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create three fictional checklist cards, one for each phase, and add one deliberately unresolved check. Write a brief escalation to the surgical team without assigning a universal clearance authority or making a clinical decision."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a one-page team communication template with six fields: fictional case ID, phase, check, discrepancy, recipient and documented follow-up. Check each field against the WHO example or label it an educational addition."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from conditions",
+    "summary": "Use these lists to prepare questions; they do not score suitability or replace qualifications.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "o0",
+        "track": "roleA",
+        "label": "Read a case record",
+        "summary": "Find the procedure, date and supervision fields without signing for anyone.",
+        "interviewQuestions": [
+          "Who gives apprentices feedback on case documentation?"
+        ]
+      },
+      {
+        "id": "o1",
+        "track": "roleA",
+        "label": "Plan preparation",
+        "summary": "Understand how a case moves from authorization to preparation and handoff.",
+        "interviewQuestions": [
+          "How do you teach preparation and restorative work?"
+        ]
+      },
+      {
+        "id": "o2",
+        "track": "roleB",
+        "label": "Organize instruments",
+        "summary": "Connect a setup list with the procedure and raise a missing item.",
+        "interviewQuestions": [
+          "Who checks a new technologist’s setup?"
+        ]
+      },
+      {
+        "id": "o3",
+        "track": "roleB",
+        "label": "Communicate with the team",
+        "summary": "Report a discrepancy clearly and listen to the team’s response.",
+        "interviewQuestions": [
+          "How is a count concern escalated?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "o0",
+        "track": "roleA",
+        "label": "Contact with remains",
+        "summary": "Consider the emotional demands of direct work with a deceased person.",
+        "interviewQuestions": [
+          "How is an apprentice supported in the preparation room?"
+        ]
+      },
+      {
+        "id": "o1",
+        "track": "roleA",
+        "label": "Exposure and coverage",
+        "summary": "Consider chemicals, protective equipment, lifting and potential call coverage.",
+        "interviewQuestions": [
+          "How are exposure controls and after-hours work handled?"
+        ]
+      },
+      {
+        "id": "o2",
+        "track": "roleB",
+        "label": "Operating-room teamwork",
+        "summary": "Consider sustained attention, sterile-field discipline and close coordination.",
+        "interviewQuestions": [
+          "How is a new hire introduced to different specialties?"
+        ]
+      },
+      {
+        "id": "o3",
+        "track": "roleB",
+        "label": "Standing and shifts",
+        "summary": "Consider prolonged standing and the actual shift and call schedule.",
+        "interviewQuestions": [
+          "How are breaks and call rotations arranged?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who supervises new workers and resolves a discrepancy?",
+      "How are physical demands, breaks and exposure controls managed?"
+    ],
+    "crossTrackNote": "Careful documentation can transfer; funeral and surgical credentials and procedures do not transfer automatically.",
+    "offlinePrintHint": "Take your questions to a program or employer without recording private case information."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try two independent paper reviews",
+    "summary": "Choose either track for five minutes. Use the public examples and fictional cards below; no login, real personal data, signing, contact with remains or invasive activity is needed. Each organization follows its own rules.",
+    "publicLinksHeading": "Public originals: ",
+    "publicLinks": [
+      {
+        "label": "California apprenticeship report, page 2",
+        "href": "https://www.cfb.ca.gov/licensee/ae_report.pdf",
+        "note": "Section D records the date, assisted or embalmed, and initials; Section E is the apprentice certification."
+      },
+      {
+        "label": "WHO surgical safety checklist, page 1",
+        "href": "https://cdn.who.int/media/docs/default-source/patient-safety/9789241598590-eng-checklist.pdf",
+        "note": "The checklist has checks before anesthesia, before incision and before the patient leaves the operating room."
+      }
+    ],
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Fictional offline cards: ",
+    "factSummarySegments": [
+      {
+        "text": "Funeral log F-12 lists three fictional cases. F1: June 1, assisted, apprentice and supervisor initials present. F2: June 3, embalmed, apprentice initials present, supervisor initials blank. F3: June 4, assisted, both initials present. For this exercise the supervisor must verify a blank before adding their own initials."
+      },
+      {
+        "text": "Surgical card S-9 lists three phases: before anesthesia, before incision, and before the patient leaves. The first two are documented complete in this simulation; the final instrument count is unresolved. The circulating nurse and surgical team follow their facility’s count process. No single reviewer is assumed to clear every checklist item."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Apprenticeship note",
+      "instruction": "Count the entries with both sets of initials, identify the exception and its date and procedure, and write a referral with the condition for completing the record."
+    },
+    "taskB": {
+      "title": "Track B: Team note",
+      "instruction": "Count the documented phases, name the unresolved phase and issue, and write a factual escalation identifying the team and the missing resolution."
+    },
+    "rubricTitle": "Check your work",
+    "rubricHeading": "Each track checks four items",
+    "rubricPassRule": "Choose one track; check both common items plus the two for that track.",
+    "rubricItems": [
+      "Both: Identify the fictional record and accurately report the unresolved item without guessing.",
+      "Both: Identify the appropriate recipient and a documented condition for resolving the issue.",
+      "Track A: Count two of three entries with both sets of initials and identify F2’s June 3 embalmed entry.",
+      "Track A: State that the supervising embalmer verifies and supplies their own initials.",
+      "Track B: Count two of three documented phases and identify the unresolved final count.",
+      "Track B: Escalate to the circulating nurse and surgical team without claiming unilateral clearance."
+    ],
+    "sampleAnswerALabel": "Funeral sample answer: ",
+    "sampleAnswerA": "For F-12, two of three entries have both sets of initials. F2 records embalming on June 3, but the supervisor’s initials are blank; F1 and F3 have both. Refer F2 to the supervising embalmer and identify the missing field without adding another person’s initials. Under the exercise rule, the supervisor verifies the original case details and enters their own initials if appropriate. This paper review does not establish that any real case was supervised, authorize preparation or certify an apprenticeship.",
+    "sampleAnswerBLabel": "Surgical sample answer: ",
+    "sampleAnswerB": "For S-9, two of the three phases are documented complete. The final phase, before the patient leaves the operating room, has an unresolved instrument count. Tell the circulating nurse and surgical team that the count remains unresolved and record the status without guessing where an item is. The team follows its facility’s count procedure and documents the resolution before considering that issue closed. The paper reader cannot clear the count, decide clinical readiness or assign one person authority over every checklist item."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Pick the tool that fits your current decision; you do not need to complete every assessment.",
+    "cards": [
+      {
+        "id": "interest",
+        "badge": "Interest",
+        "meta": "Not sure where to start?",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore which activities attract you before comparing job titles.",
+        "purposeHint": "Not sure where to start?",
+        "ctaLabel": "Holland career interest test",
+        "href": "/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "workstyle",
+        "badge": "Work style",
+        "meta": "You have a direction but need conditions",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Consider your work preferences and constraints with the career planning test.",
+        "purposeHint": "You have a direction but need conditions",
+        "ctaLabel": "Career planning test",
+        "href": "/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "You have another pair",
+        "tone": "neutral",
+        "title": "Compare careers",
+        "description": "Compare a different pair of occupations using their own duties and entry paths.",
+        "purposeHint": "You have another pair",
+        "ctaLabel": "Compare careers",
+        "href": "/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Action",
+        "meta": "You are preparing a conversation",
+        "tone": "neutral",
+        "title": "Open worksheet",
+        "description": "Record questions and next actions in a career interest worksheet.",
+        "purposeHint": "You are preparing a conversation",
+        "ctaLabel": "Open worksheet",
+        "href": "/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Embalmers",
+        "href": "/career/jobs/embalmers"
+      },
+      {
+        "label": "Surgical technologists",
+        "href": "/career/jobs/surgical-technologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-0",
+      "question": "Which role works with living patients?",
+      "answer": "A surgical technologist supports an operating team caring for a living patient; an embalmer prepares a deceased person. The technologist’s interaction with the patient varies by assignment and stage of care, while funeral work may involve staff and families as well as remains. Ask to understand the actual division of contact, technical work and documentation at a prospective employer."
+    },
+    {
+      "id": "faq-1",
+      "question": "Can experience in one role replace the other’s training?",
+      "answer": "No. Record accuracy, exposure-control habits and communication can be useful foundations, but they do not replace mortuary education, apprenticeship or state licensure, or a surgical technology program and its clinical training. Check the receiving state’s requirements and ask a program how it evaluates prior education. A paper portfolio is a conversation starter rather than proof of hands-on competence."
+    },
+    {
+      "id": "faq-2",
+      "question": "Are the state requirements the same everywhere?",
+      "answer": "No. California’s embalmer route and New York’s funeral director route have different education, supervision and examination details. New York also restricts surgical technology in healthcare facilities and requires direction and supervision; its law lists several qualifying routes and a time-limited graduate provision. A California school catalog hosted by the state education regulator says state certification is not required for employment there; ask the facility about its own training and credential requirements. This school statement is not a complete legal survey. National certification, state law and employer hiring requirements are separate checks. Consult the relevant regulator before enrolling."
+    },
+    {
+      "id": "faq-3",
+      "question": "How should I compare pay and progression?",
+      "answer": "Start with guaranteed base pay and hours, then list any written on-call payments, shift differentials, bonuses and benefits separately. Ask whether the funeral employer grades restoration, trade work or apprentice supervision, and whether the surgical employer recognizes specialty work, credential or call responsibility. Those are employer-specific questions, not proven causes of higher earnings. Avoid jobs limited to copying records without access to core supervised work if skill development matters to you. Normalize same-city, same-level offers for paid training, fees, hours, leave, travel and benefits."
+    },
+    {
+      "id": "faq-4",
+      "question": "Can a surgical technologist close a wound in New York?",
+      "answer": "Not under New York’s surgical technology definition. The statute lists applying sutures and assisting with or performing wound closure among services within licensed professions. It requires an appropriately licensed healthcare professional participating in the surgery to direct and supervise the technologist. Other professionals must act within their own scope; a certificate alone does not expand the technologist’s statutory tasks."
+    },
+    {
+      "id": "faq-5",
+      "question": "What can automation or AI assist with in 2026?",
+      "answer": "A record system can organize a case list or flag a missing field, and surgical software can help display a checklist or equipment list. The supervising embalmer still verifies and signs their own record, and the clinical team evaluates a count or readiness issue under local policy. A flag is not proof of a correct resolution. This is a possible division of work, not a claim about adoption or jobs replaced."
+    },
+    {
+      "id": "faq-6",
+      "question": "Can a paper project qualify me for either occupation?",
+      "answer": "No. A source-linked log or checklist shows how you identify a missing item, cite a source and refer a concern. It does not demonstrate safe handling of remains, sterile technique or clinical skill, and it cannot replace supervised training, licensing or employer assessment. Use the project to prepare specific questions for schools and workplaces."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET embalmer duties",
+          "href": "https://www.onetonline.org/link/details/39-4011.00"
+        },
+        {
+          "label": "O*NET surgical technologist duties",
+          "href": "https://www.onetonline.org/link/details/29-2055.00"
+        },
+        {
+          "label": "O*NET embalmer wages",
+          "href": "https://www.onetonline.org/link/localwages/39-4011.00"
+        },
+        {
+          "label": "O*NET surgical wages, New York",
+          "href": "https://www.onetonline.org/link/localwages/29-2055.00?st=NY"
+        },
+        {
+          "label": "O*NET surgical wages, California",
+          "href": "https://www.onetonline.org/link/localwages/29-2055.00?st=CA"
+        },
+        {
+          "label": "OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "state",
+      "title": "Training and state rules",
+      "links": [
+        {
+          "label": "California embalmer license",
+          "href": "https://www.cfb.ca.gov/licensee/embalmer.shtml"
+        },
+        {
+          "label": "New York funeral director FAQ",
+          "href": "https://healthweb-back.health.ny.gov/professionals/funeral_director/faq.htm"
+        },
+        {
+          "label": "California school catalog, page 80",
+          "href": "https://bppe.ca.gov/webapplications/annualReports/2025/document/2207ed4c-315e-410b-a5fb-fbfd9cea12e3#page=80"
+        },
+        {
+          "label": "New York surgical technology law",
+          "href": "https://www.nysenate.gov/legislation/laws/PBH/2824%2A2"
+        },
+        {
+          "label": "NBSTSA CST eligibility",
+          "href": "https://www.nbstsa.org/cst-eligibility"
+        }
+      ]
+    },
+    {
+      "id": "forms",
+      "title": "Public materials",
+      "links": [
+        {
+          "label": "California apprenticeship report",
+          "href": "https://www.cfb.ca.gov/licensee/ae_report.pdf"
+        },
+        {
+          "label": "WHO checklist and final count",
+          "href": "https://cdn.who.int/media/docs/default-source/patient-safety/9789241598590-eng-checklist.pdf"
+        },
+        {
+          "label": "WHO checklist starter kit",
+          "href": "https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/psf/safe-surgery/starter_kit-sssl.pdf"
+        },
+        {
+          "label": "OSHA bloodborne pathogens",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1030"
+        },
+        {
+          "label": "CDC disinfection guidance",
+          "href": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/summary-recommendations.html"
+        }
+      ]
+    }
+  ]
+}

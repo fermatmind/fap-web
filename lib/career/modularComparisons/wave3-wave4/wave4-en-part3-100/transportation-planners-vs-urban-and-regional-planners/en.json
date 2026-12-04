@@ -1,0 +1,555 @@
+{
+  "pairId": "transportation-planners-vs-urban-and-regional-planners",
+  "locale": "en",
+  "title": "Transportation Planner vs. Urban Planner: Study Mobility or Shape Land Use?",
+  "shortTitle": "Transportation Planner vs. Urban Planner",
+  "description": "Compare mobility and land-use planning, U.S. pay, state authority, education costs and the work behind each career.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A neighborhood wants more homes near a station. One planner asks how people could reach the station and what travel evidence is missing; another asks how housing, land use and community facilities fit together. Transportation planners examine mobility needs and network alternatives. Urban and regional planners connect land use, development and public priorities. Their assignments can overlap, and neither job title alone establishes who approves a plan.",
+    "roleA": {
+      "badgeTitle": "Transportation planner",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Transportation planner; transportation analyst",
+      "keywords": "Mobility needs, travel data, network alternatives, public input"
+    },
+    "roleB": {
+      "badgeTitle": "Urban and regional planner",
+      "riasecLabel": "Holland IEC",
+      "aliases": "City planner; community planner; regional planner",
+      "keywords": "Land use, housing, zoning, community facilities, public input"
+    },
+    "interviewBoundaryTitle": "Find the actual assignment",
+    "interviewBoundaryQuestions": [
+      "Would I analyze travel patterns, land-use applications, a long-range plan, or a combination?",
+      "Who reviews the analysis, and which body or official has authority to adopt or approve the resulting action?"
+    ],
+    "riasecBoundaryNote": "Holland labels describe interests to explore; they do not establish ability, credentials or suitability for a particular job."
+  },
+  "topology": {
+    "title": "One station area, two planning questions",
+    "summary": "The same area can require a mobility analysis and a land-use analysis. These are possible contributions, not a fixed organizational chart.",
+    "ariaLabel": "Three transportation-planning steps and three land-use-planning steps connected by shared assumptions and review",
+    "leftZoneTitle": "Transportation planning",
+    "leftSteps": [
+      {
+        "title": "Define the travel question",
+        "detail": "Identify the population and destinations under study, the travel modes of interest and the period the analysis is meant to cover."
+      },
+      {
+        "title": "Examine the network",
+        "detail": "Organize available travel data and compare possible service or access alternatives. Note missing ridership, connections and time-of-day information before drawing conclusions."
+      },
+      {
+        "title": "Prepare a mobility recommendation",
+        "detail": "Explain the assumptions, tradeoffs and unresolved questions in a report for the people responsible for review and any subsequent decision."
+      }
+    ],
+    "centerZoneTitle": "Shared planning record",
+    "upperBridge": {
+      "title": "Align the geography",
+      "line1": "Use a clearly defined planning area and identify the date and source of each population or travel measure.",
+      "line2": "A census-based resident count is not a count of station passengers."
+    },
+    "lowerBridge": {
+      "title": "Carry open questions forward",
+      "line1": "Compare the travel assumptions with housing, land-use and facilities information.",
+      "line2": "Public input and the responsible authority's decision remain separate from the analyst's recommendation."
+    },
+    "rightZoneTitle": "Urban and regional planning",
+    "rightSteps": [
+      {
+        "title": "Describe the area",
+        "detail": "Read population and household measures alongside the study boundary, land-use information and the relevant planning question."
+      },
+      {
+        "title": "Compare development choices",
+        "detail": "Consider housing, zoning, community facilities and public priorities; identify which evidence is missing from any comparison."
+      },
+      {
+        "title": "Prepare a planning handoff",
+        "detail": "Summarize options and unresolved issues for the relevant planning body. Adoption and implementation depend on the applicable process and authority."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the titles",
+    "summary": "Both roles can involve data, public engagement and written recommendations. The main distinction is the question each assignment asks the planner to answer.",
+    "roleAColumn": "Transportation planner",
+    "roleBColumn": "Urban and regional planner",
+    "expandButtonLabel": "Show 4 more rows: entry, conditions, authority and handoff",
+    "collapseButtonLabel": "Hide 4 rows: entry, conditions, authority and handoff",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "A transportation study or recommendation that explains a mobility problem and compares possible network or service responses.",
+        "roleB": "A land-use analysis, plan or recommendation that connects development, housing, facilities and community priorities.",
+        "defaultVisible": true
+      },
+      {
+        "id": "evidence",
+        "dimension": "Evidence and assumptions",
+        "roleA": "Travel demand, network connections and available observations; a population table alone does not establish ridership.",
+        "roleB": "Population and household measures, land-use rules and development information; dates, geography and estimate types must match the question.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Everyday tools",
+        "roleA": "Spreadsheets and GIS can organize travel data, map networks and make assumptions visible in a report.",
+        "roleB": "Spreadsheets and GIS can organize demographic data and map land-use patterns alongside planning documents.",
+        "defaultVisible": true
+      },
+      {
+        "id": "collaboration",
+        "dimension": "People and handoffs",
+        "roleA": "Work may involve engineers, agency staff and the public when developing or discussing transportation proposals.",
+        "roleB": "Work may involve residents, applicants, agency staff and planning boards when reviewing land use or developing plans.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry route",
+        "roleA": "Relevant education and experience depend on the posted assignment; review the analysis and communication skills the employer requests.",
+        "roleB": "Planning education and experience can support entry, but the degree and experience requested depend on the employer and level.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work setting and tradeoff",
+        "roleA": "An assignment can combine desk analysis, field observation and public meetings. A detailed travel study may require repeated work when data or assumptions change.",
+        "roleB": "An assignment can combine application review, writing and public meetings. The tradeoff can be explaining a complex rule or unpopular recommendation to several audiences.",
+        "defaultVisible": false
+      },
+      {
+        "id": "limits",
+        "dimension": "Authority",
+        "roleA": "Prepare analysis within the assignment; the title alone does not give authority to adopt a transportation plan.",
+        "roleB": "Prepare or review planning material within the assignment; the title alone does not give authority to adopt a land-use plan.",
+        "defaultVisible": false
+      },
+      {
+        "id": "handoff",
+        "dimension": "What the other side needs",
+        "roleA": "Share the study area, travel assumptions, network evidence and unresolved gaps with the land-use team.",
+        "roleB": "Share the development assumptions, land-use context, facilities questions and unresolved gaps with the transportation team.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "Pay, education costs and decision authority",
+    "summary": "National wage distributions, individual job offers and state responsibilities answer different questions.",
+    "salaryHeading": "Read the overlap before comparing titles",
+    "salaryBody": "The national wage distributions overlap: the 75th percentile for urban and regional planners exceeds the 10th percentile of the broad group used as the transportation-planner reference. In May 2025, the reference group's 10th, 25th, 50th, 75th and 90th annual percentiles were $66,120, $80,860, $101,110, $129,960 and $160,300. For urban and regional planners they were $60,010, $72,020, $89,320, $110,030 and $134,490. The transportation figure covers a broader social-science group and is not a separate estimate for transportation planners. OEWS estimates cover employees and exclude self-employed income, benefits and overtime premiums; percentiles are not career stages.\n\nAn offer may quote annual salary or hourly pay. Separate guaranteed base pay and paid hours from benefits, overtime treatment and any conditional payments. A Jersey City transportation-planner posting listed $60,000–$65,000 annually; an Eugene land-use posting listed $82,347.20–$87,859.20 for assistant and $89,814.40–$116,729.60 for associate. These are different locations, grades and assignments, not a controlled occupational pay comparison; the Eugene deadline has passed and current hiring status needs checking.\n\nCompare offers in the same labor market and at similar levels by putting guaranteed pay and paid hours on the same annual basis. As a calculation, $30 an hour for 2,080 paid hours is $62,400 before premiums; at 1,800 paid hours it is $54,000. These are examples, not predicted offers. Separately list benefits, overtime, conditional pay and costs. For either education route, compare net tuition after grants, borrowing interest and income during study with the actual program and offer; a national percentile is not a starting salary.",
+    "certs": [
+      {
+        "name": "New Jersey professional planner license",
+        "officialScope": "New Jersey law regulates the defined practice of professional planning and use of the professional-planner title, with statutory boundaries and exceptions.",
+        "workplaceBoundary": "The requirement depends on the actual work and circumstances; a transportation-planner job title alone does not prove that every holder needs this license.",
+        "verificationTips": "Read the statutory definition and exceptions, then verify the assignment and current requirements with the state board.",
+        "officialLinks": [
+          {
+            "label": "New Jersey professional planners law",
+            "href": "https://www.njconsumeraffairs.gov/Statutes/professional-planners-law.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Oregon transportation-system plan adoption",
+        "officialScope": "Oregon DOT guidance describes a process in which a planning commission makes a recommendation and the city council, county commissioners or county court adopts the plan.",
+        "workplaceBoundary": "A planner's analysis or recommendation is separate from the governing body's adoption decision.",
+        "verificationTips": "Check the applicable local process and the actual decision-maker for the assignment. This example does not establish a universal individual planner-license requirement.",
+        "officialLinks": [
+          {
+            "label": "Oregon DOT: Transportation System Plan adoption",
+            "href": "https://www.oregon.gov/odot/planning/tsp-guidelines/pages/adopt.aspx",
+            "note": "Official guidance on governing-body adoption."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the offer and the assignment",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Compensation",
+        "question": "What is the base-pay range for this level, and how are benefits and any additional pay described?"
+      },
+      {
+        "label": "Education",
+        "question": "Which education or experience requirements apply to this particular position?"
+      },
+      {
+        "label": "Responsibility",
+        "question": "Who reviews my analysis, and who has authority to adopt or approve the resulting action?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: one station-area table, two planning questions",
+    "summary": "Choose one track and make a short desk-only handoff. The assignment and review are simulated; the published table is historical evidence, not a current plan or approval.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Penn Station Area socioeconomic study, Table 4-2",
+        "href": "https://esd.ny.gov/sites/default/files/PSACLUIP-FEIS-04-Socio.pdf#page=20",
+        "note": "Open PDF page 20, printed page 4-16. Read the table and its notes."
+      }
+    ],
+    "factSummaryHeading": "What the table actually says: ",
+    "factSummarySegments": [
+      {
+        "text": "The study area's residential population is 17,410 in the 2010 census and 25,120 in the 2020 census. The table reports household figures of 7,990 and 10,015."
+      },
+      {
+        "text": "The household figures are five-year American Community Survey estimates for 2006–2010 and 2014–2018, respectively; the second is not a 2020 census household count. The table's notes describe how margins of error affect interpretation of change."
+      },
+      {
+        "text": "These numbers describe the study area's historical population and households. They do not establish current station ridership, travel mode, service capacity, zoning or a decision to build housing."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: transportation handoff",
+      "instruction": "Write a short note identifying one travel question, two kinds of additional travel evidence and why the table alone cannot answer the question. Record the source period and leave any decision to the responsible authority."
+    },
+    "taskB": {
+      "title": "Track B: land-use handoff",
+      "instruction": "Write a short note distinguishing population from household estimates, identify two kinds of additional housing or facilities evidence, and explain why the table alone cannot decide a development option. Leave any decision to the responsible authority."
+    },
+    "rubricTitle": "Check your handoff",
+    "rubricHeading": "Two common checks and two track checks",
+    "rubricPassRule": "Meet both shared checks and the two checks for your chosen track. There are six listed checks in total; each track uses four.",
+    "rubricItems": [
+      "Common: Report a population figure with its census year and the study-area context.",
+      "Common: Identify the household figures as ACS five-year estimates, not 2020 census counts, and leave approval to the responsible authority.",
+      "Track A: State a specific mobility question and name at least two needed travel measures.",
+      "Track A: Explain why the population and household table cannot establish ridership or service capacity.",
+      "Track B: Identify at least two additional housing, land-use or community-facility measures.",
+      "Track B: Explain why the table alone cannot establish a development option or current local conditions."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "In the study area, the 2020 census counted 25,120 residents. The household figures are ACS five-year estimates, including 10,015 for 2014–2018, not a 2020 census count. For a mobility review, I would ask how residents reach the station and request travel-mode information and ridership by time period. I would also seek service and capacity information. This table does not count passengers or establish available capacity, so it cannot select a service change. I would send the evidence gaps to the review team; any decision belongs to the responsible authority.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "The study area had 17,410 residents in the 2010 census and 25,120 in the 2020 census. Its household figures come from ACS five-year estimates, with 10,015 for 2014–2018 rather than a 2020 census count. To assess a housing option, I would request the applicable land-use rules and information on housing supply and community-facility capacity. The historical table does not establish present conditions or show that any option is feasible. I would document the gaps for review and leave any approval to the responsible authority."
+  },
+  "incident": {
+    "title": "A historical station-area table arrives for review",
+    "summary": "A simulated team uses a published Penn Station Area table to prepare two paper handoffs. The table is real; the assignment and review are simulated.",
+    "triggerLabel": "Published record: ",
+    "triggerBody": "Table 4-2 reports 17,410 residents in the 2010 census and 25,120 in the 2020 census for the study area. It also reports household estimates of 7,990 and 10,015 from the 2006–2010 and 2014–2018 American Community Survey five-year periods.",
+    "triggerCaveat": "The household estimates are not 2010 and 2020 census household counts. The historical table does not establish current ridership, service capacity, zoning, a current development proposal or an approval.",
+    "rows": [
+      {
+        "stage": "Frame the mobility question",
+        "roleLabel": "Transportation planner",
+        "tone": "roleA",
+        "verifiedFacts": "The population counts describe residents in the study area in 2010 and 2020.",
+        "openGaps": "The table does not report station ridership, mode of travel, service frequency or capacity.",
+        "actionAndApproval": "Prepare a paper request for the travel evidence needed to assess station access. Do not infer current demand or approve a service change."
+      },
+      {
+        "stage": "Frame the land-use question",
+        "roleLabel": "Urban and regional planner",
+        "tone": "roleB",
+        "verifiedFacts": "The two household figures are ACS five-year estimates from different periods, as the table notes.",
+        "openGaps": "The table does not establish present housing supply, applicable zoning or community-facility capacity.",
+        "actionAndApproval": "Prepare a paper list of land-use and facilities evidence needed to evaluate a housing option. Do not treat the historical table as approval."
+      },
+      {
+        "stage": "Return a shared handoff",
+        "roleLabel": "Both planning tracks",
+        "tone": "roleA",
+        "verifiedFacts": "Both notes use the same study-area table and distinguish census population counts from ACS household estimates.",
+        "openGaps": "The actual current project, reviewer, applicable local procedure and decision-maker are not established by the exercise.",
+        "actionAndApproval": "Keep the evidence gaps visible and identify the responsible authority before any real decision. No field work or implementation is requested."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Paper handoff complete",
+    "recoveryAcceptanceCriteria": "Each note identifies the source and time period, distinguishes the census counts from ACS household estimates, names the evidence missing for its track and leaves any real approval to the responsible authority.",
+    "defenseLayerNote": "A historical source can support a bounded analysis; the simulated handoff does not establish current conditions or authorize a plan."
+  },
+  "checklist": {
+    "title": "Compare the work and conditions separately",
+    "summary": "Use these prompts to explore assignments and prepare questions. They are not a qualification test or hiring recommendation.",
+    "skillsHeading": "Work to explore",
+    "skillsOptions": [
+      {
+        "id": "mobility-question",
+        "track": "roleA",
+        "label": "Frame a mobility question",
+        "summary": "You want to connect a travel problem with the evidence needed to understand it.",
+        "interviewQuestions": [
+          "Which travel questions and data sources would a new planner work with?"
+        ]
+      },
+      {
+        "id": "transport-handoff",
+        "track": "roleA",
+        "label": "Explain a transportation alternative",
+        "summary": "You want to document the assumptions and tradeoffs behind a network or service comparison.",
+        "interviewQuestions": [
+          "How are alternative scenarios reviewed, and who decides what goes forward?"
+        ]
+      },
+      {
+        "id": "land-use-evidence",
+        "track": "roleB",
+        "label": "Connect land use and community needs",
+        "summary": "You want to interpret demographic and land-use information in the context of a place.",
+        "interviewQuestions": [
+          "Would this role focus on development applications, long-range policy, housing or several of these?"
+        ]
+      },
+      {
+        "id": "planning-review",
+        "track": "roleB",
+        "label": "Prepare a planning recommendation",
+        "summary": "You want to explain evidence, public input and unresolved issues to the people reviewing a proposal.",
+        "interviewQuestions": [
+          "Who reviews staff recommendations, and which body makes the final decision?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to consider separately",
+    "conditionsOptions": [
+      {
+        "id": "work-mix",
+        "label": "Desk, field and public work",
+        "summary": "The mix of analysis, observation and public engagement depends on the assignment.",
+        "interviewQuestions": [
+          "How would this position divide its time among data work, field visits and meetings?"
+        ]
+      },
+      {
+        "id": "deadlines",
+        "label": "Schedule and revision",
+        "summary": "Hearings, review cycles and changing evidence can affect a planning team's schedule.",
+        "interviewQuestions": [
+          "What meeting hours and review deadlines apply, and how is additional work compensated?"
+        ]
+      },
+      {
+        "id": "education-costs",
+        "label": "Education and training costs",
+        "summary": "Compare net tuition, borrowing, paid work during study and employer-supported training over the same period.",
+        "interviewQuestions": [
+          "Which qualifications are required for this level, and what training costs does the employer cover?"
+        ]
+      },
+      {
+        "id": "authority",
+        "label": "Review and authority",
+        "summary": "Preparing analysis, reviewing it and adopting a plan are distinct responsibilities.",
+        "interviewQuestions": [
+          "Who supervises the role, and what authority or credential applies to the assigned work?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would a successful first assignment produce, and who would review it?",
+      "Which decisions can this position make, and which go to another official or governing body?"
+    ],
+    "crossTrackNote": "An interest in travel analysis can coexist with an interest in housing and land use. Compare the actual assignments rather than treating the titles as mutually exclusive.",
+    "offlinePrintHint": "Save or print the questions and record each employer's answers alongside the job description."
+  },
+  "tools": {
+    "title": "Choose a source for your next question",
+    "summary": "Choose the tool that matches the question you are exploring.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Holland 60",
+        "tone": "neutral",
+        "title": "Start with work interests",
+        "description": "Explore the kinds of activities you may want to learn more about.",
+        "purposeHint": "Useful when you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "Career 94",
+        "tone": "accent",
+        "title": "Consider work-style conditions",
+        "description": "Explore work preferences and conditions alongside the actual requirements of a role.",
+        "purposeHint": "Useful when the working environment is your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Put another pair of occupations side by side to clarify their different outputs and responsibilities.",
+        "purposeHint": "Useful when you already have two alternatives.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Interest worksheet",
+        "tone": "roleB",
+        "title": "Record your next questions",
+        "description": "Turn what you learned into a short list of questions and actions.",
+        "purposeHint": "Useful before an interview or further research.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual FermatMind profiles",
+    "profileLinks": [
+      {
+        "label": "Transportation planners",
+        "href": "/en/career/jobs/transportation-planners"
+      },
+      {
+        "label": "Urban and regional planners",
+        "href": "/en/career/jobs/urban-and-regional-planners"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between these occupations?",
+      "answer": "Transportation planners examine mobility needs and transportation alternatives. Urban and regional planners connect land use, housing, facilities and community priorities. Both can analyze data and engage the public, and an employer may combine these responsibilities. Compare the assignment and decision authority as well as the title."
+    },
+    {
+      "id": "pay",
+      "question": "Which role pays more, and how should I compare offers?",
+      "answer": "The May 2025 national median was $101,110 for the broad social-science group used as the transportation-planner wage reference and $89,320 for urban and regional planners. The first figure is not transportation-planner-only pay, and the distributions overlap, so the two medians do not establish a specialty pay advantage. Compare guaranteed base pay, paid hours, benefits and conditional compensation separately. An employer may distinguish levels by experience, study complexity and review responsibility; request its written classification and promotion criteria. If a role offers only repeated data transfer without context or feedback, ask whether it includes supervised analysis and opportunities to learn before treating the title as evidence of advancement. Compare offers in the same labor market and at similar levels on a common annual paid-hour basis, keeping benefits, expenses and conditional payments separate."
+    },
+    {
+      "id": "education",
+      "question": "Do both roles require the same degree?",
+      "answer": "Not necessarily. An employer's requirements depend on the assignment and level, and a particular role may require or value a planning degree or other relevant education and experience. Compare the actual entry requirements, net tuition after grants, borrowing costs and time in paid work; a title alone does not determine your education costs or future earnings."
+    },
+    {
+      "id": "license",
+      "question": "Does every planner need a state license?",
+      "answer": "Requirements depend on the jurisdiction and the work performed. New Jersey regulates the defined practice of professional planning and the professional-planner title, subject to statutory boundaries and exceptions. That does not establish that every job called transportation planner requires the license. Check the current state rules and the actual assignment."
+    },
+    {
+      "id": "approval",
+      "question": "Can a planner approve a transportation or land-use plan?",
+      "answer": "Preparing or recommending a plan is distinct from adopting it. Oregon DOT's transportation-system-plan guidance identifies the city council, board of commissioners or county court as the authority to adopt or amend a local transportation system plan. Local procedures and the decision-maker must be checked for the particular plan; the example does not describe every U.S. planning decision."
+    },
+    {
+      "id": "overlap",
+      "question": "Can an urban planner work in transportation planning?",
+      "answer": "Yes. The City of Alexandria has advertised an Urban Planner II position with a transportation-planning assignment. That is one employer's example of overlapping titles and duties; it does not establish a current vacancy or mean all jobs combine the same responsibilities."
+    },
+    {
+      "id": "ai-2026",
+      "question": "How should planners think about AI tools in 2026?",
+      "answer": "An AI tool may help draft a summary or organize material when the employer permits its use. A planner still needs to check source dates, geography, calculations and unsupported statements, and follow the assignment's privacy and review rules. NIST's generative AI guidance discusses human review and oversight; it does not establish a measured adoption rate, job-loss rate or productivity gain for either occupation."
+    },
+    {
+      "id": "try",
+      "question": "How can I test the work before choosing a direction?",
+      "answer": "Read the Penn Station Area study's Table 4-2 and notes. For a transportation exercise, identify the missing travel data needed to assess access. For a land-use exercise, identify the housing, zoning and facilities information needed to evaluate an option. Keep the exercise on paper: the historical table does not establish current ridership, current conditions or approval."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-pay",
+      "title": "Occupation profiles and national wages",
+      "links": [
+        {
+          "label": "O*NET: Transportation Planners",
+          "href": "https://www.onetonline.org/link/summary/19-3099.01",
+          "note": "Occupation tasks and description for O*NET 19-3099.01."
+        },
+        {
+          "label": "O*NET: Urban and Regional Planners",
+          "href": "https://www.onetonline.org/link/summary/19-3051.00",
+          "note": "Occupation tasks and description for O*NET 19-3051.00."
+        },
+        {
+          "label": "O*NET: Transportation Planners national wage reference",
+          "href": "https://www.onetonline.org/link/localwages/19-3099.01",
+          "note": "May 2025 BLS wage percentiles for the broader Social Scientists and Related Workers, All Other group; not transportation-planner-only estimates."
+        },
+        {
+          "label": "O*NET: Urban and Regional Planners national wages",
+          "href": "https://www.onetonline.org/link/localwages/19-3051.00",
+          "note": "May 2025 BLS national employee wage percentiles for urban and regional planners."
+        }
+      ]
+    },
+    {
+      "id": "public-study",
+      "title": "Historical station-area exercise",
+      "links": [
+        {
+          "label": "Empire State Development: Penn Station Area socioeconomic study",
+          "href": "https://esd.ny.gov/sites/default/files/PSACLUIP-FEIS-04-Socio.pdf#page=20",
+          "note": "PDF page 20, printed page 4-16, Table 4-2 and notes. Population counts and ACS household estimates have different periods and methods."
+        }
+      ]
+    },
+    {
+      "id": "state-boundaries",
+      "title": "State-specific practice and adoption boundaries",
+      "links": [
+        {
+          "label": "New Jersey: Professional Planners Law",
+          "href": "https://www.njconsumeraffairs.gov/Statutes/professional-planners-law.pdf",
+          "note": "Sections 45:14A-1 through 45:14A-3 address defined professional planning practice, responsible charge and specified boundaries."
+        },
+        {
+          "label": "Oregon DOT: Transportation System Plan Adopt Phase",
+          "href": "https://www.oregon.gov/odot/Planning/TSP-Guidelines/Pages/Adopt.aspx",
+          "note": "Legislative Hearings section identifies the local governing body responsible for adopting or amending a transportation system plan."
+        }
+      ]
+    },
+    {
+      "id": "employer-examples",
+      "title": "Public employer examples",
+      "links": [
+        {
+          "label": "Jersey City: Transportation Planner",
+          "href": "https://www.governmentjobs.com/careers/cityofjerseycity/jobs/5520047-0/transportation-planner",
+          "note": "2026 posting listed $60,000–$65,000 annually. Current hiring status is unverified."
+        },
+        {
+          "label": "Eugene: Land Use Planner",
+          "href": "https://www.governmentjobs.com/careers/eugene/jobs/newprint/5464493",
+          "note": "2026 posting lists separate assistant and associate salary ranges; the application deadline was September 20, 2026."
+        },
+        {
+          "label": "Alexandria: Urban Planner II, Transportation Planner",
+          "href": "https://www.governmentjobs.com/careers/alexandria/jobs/newprint/5341523",
+          "note": "An example of a transportation assignment under an urban-planner title; current hiring status is unverified."
+        }
+      ]
+    },
+    {
+      "id": "ai-governance",
+      "title": "AI oversight",
+      "links": [
+        {
+          "label": "NIST: Generative Artificial Intelligence Profile",
+          "href": "https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf",
+          "note": "General guidance on generative AI risks and human oversight; not an occupation-specific adoption or employment study."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,550 @@
+{
+  "pairId": "parts-salespersons-vs-retail-salespersons",
+  "locale": "en",
+  "title": "Parts Salespersons vs. Retail Salespersons: Verify the Fit or Compare the Choices?",
+  "description": "Compare parts counter and retail sales work through catalog checks, customer service, training, pay and a paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A customer brings a vehicle model to the counter and also needs a toolbox for a 60-pound kit. One answer depends on the exact application and part number. The other depends on what the customer must carry and whether the product actually fits. A parts salesperson connects the application, catalog reference and inventory record before the sale. A retail salesperson translates the customer’s intended use into a product comparison and completes or routes the transaction. A store can combine both assignments, so ask which work fills the shift and who approves exceptions.",
+    "roleA": {
+      "badgeTitle": "Parts Salespersons",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Parts counter salesperson, parts specialist, parts clerk",
+      "keywords": "Part number, model, fitment, catalog, stock"
+    },
+    "roleB": {
+      "badgeTitle": "Retail Salespersons",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Sales associate, retail salesperson, sales consultant",
+      "keywords": "Customer need, product features, point of sale, returns"
+    },
+    "interviewBoundaryTitle": "Find the actual work behind the title",
+    "interviewBoundaryQuestions": [
+      "Which catalog and stock decisions can a new parts hire make before a lead reviews the application?",
+      "How much of the retail shift involves product advice, checkout, replenishment and returns?"
+    ],
+    "riasecBoundaryNote": "Holland labels are FermatMind’s three highest interest dimensions. They describe interests, not aptitude, sales performance or authorization to handle a transaction."
+  },
+  "topology": {
+    "title": "One visit, two kinds of evidence",
+    "summary": "The customer’s vehicle and tool kit create related requests. Each route needs a different check before anyone promises a result.",
+    "ariaLabel": "Three parts counter steps and three retail steps connect through the same customer request.",
+    "leftZoneTitle": "Parts counter",
+    "leftSteps": [
+      {
+        "title": "Identify the application",
+        "detail": "Record year, model, engine and the customer’s description. A model name alone may not distinguish engines or production changes."
+      },
+      {
+        "title": "Cross-check the catalog",
+        "detail": "Read the application row and part number together. Check whether the catalog is current and whether further vehicle identifiers are needed."
+      },
+      {
+        "title": "Check stock and route the exception",
+        "detail": "Separate a catalog match from an inventory count. Escalate uncertain application or substitution before promising that a part fits."
+      }
+    ],
+    "centerZoneTitle": "Shared customer",
+    "upperBridge": {
+      "title": "Two requests",
+      "line1": "Replacement filter",
+      "line2": "Storage for tools"
+    },
+    "lowerBridge": {
+      "title": "Two open checks",
+      "line1": "Current vehicle application",
+      "line2": "Interior dimensions and final terms"
+    },
+    "rightZoneTitle": "Sales floor",
+    "rightSteps": [
+      {
+        "title": "Clarify the need",
+        "detail": "Ask about load, dimensions, portability and the space where the item must fit. A rating is useful only when compared with the customer’s actual use."
+      },
+      {
+        "title": "Compare the options",
+        "detail": "Put load rating and dimensions side by side. Do not infer that a heavy-duty label answers a size question."
+      },
+      {
+        "title": "Complete or refer the transaction",
+        "detail": "Explain the listed product terms and refer a requested price override to the assigned supervisor. Preserve the unresolved measurement if the customer needs to return."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the transaction",
+    "summary": "A sale can include both product advice and a technical lookup. The evidence each task needs is the practical difference.",
+    "roleAColumn": "Parts salesperson",
+    "roleBColumn": "Retail salesperson",
+    "expandButtonLabel": "Show 3 more rows: decisions and approvals, training and entry, and moving between roles",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core deliverable",
+        "roleA": "A part number supported by model and application information, with the available quantity and a traceable catalog reference. If the source is ambiguous, the useful output is an explicit question for the lead, not an unsupported substitute.",
+        "roleB": "A comparison based on the customer’s intended use, a transaction or referral, and a clear explanation of remaining product questions. An item can meet a weight requirement yet fail a size requirement.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Vehicle or equipment identification, application catalog, part numbers, stock ledger, supplier status and return records. The catalog and inventory system answer different questions; a quantity on hand does not establish compatibility.",
+        "roleB": "Product specifications, point-of-sale system, inventory lookup, store policies and displays. Record dimensions and ratings in the same units so the customer can compare the options without translating a vague sales label.",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "Work setting and trade-offs",
+        "roleA": "A counter can combine face-to-face questions with inventory lookups and interruptions from the phone or service desk. A back order can leave a customer waiting. Ask who handles the escalation and whether the role includes receiving, lifting or delivery.",
+        "roleB": "The selling floor can involve standing, replenishment, customer questions and checkout while priorities change during the day. Ask how breaks are covered, who handles difficult returns and what happens when a promotion changes during a shift.",
+        "defaultVisible": true
+      },
+      {
+        "id": "customers",
+        "dimension": "Customer and handoff",
+        "roleA": "A technician, repair shop or individual owner may arrive with a model, a worn component or an incomplete description. Confirm the input before selecting a catalog row. Hand a technician the part reference and any remaining application question. Parts stores, automobile dealerships, wholesalers and repair businesses are employer types identified by BLS. A parts counter serving repair work has a different customer queue from a dealership parts department; compare the products and service mix before selecting an employer. The sources reviewed do not establish how a repair-cycle or vehicle-sales cycle changes parts-counter staffing. Ask whether the specific employer has stable hours and which customer segments support the position.",
+        "roleB": "An individual shopper can compare features, price and availability across options. In a specialty store the salesperson may refer a fitment question to a counter specialist rather than guess. Give the customer a clear next step when dimensions are missing. Retail sales jobs exist in stores selling merchandise such as clothing, furniture and vehicles. BLS describes extra shifts in some peak sales periods. Check whether a posted role is seasonal or has stable year-round hours, and how the store allocates hours after the peak.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Decisions and approvals",
+        "roleA": "A catalog result supports a recommendation; it is not authorization to accept every return or promise every delivery. Ask who can approve substitutions, warranty decisions and a hold on the last unit.",
+        "roleB": "A sales associate may explain the stated price and policy while a supervisor handles an override or exception. Verify the assigned limits rather than assuming a job title gives authority to change a policy.",
+        "defaultVisible": false
+      },
+      {
+        "id": "training",
+        "dimension": "Training and entry",
+        "roleA": "National occupational training tables identify no formal education credential and moderate-term on-the-job training as typical for parts sales. Ask for supervised practice with the catalog, parts returns and the point where an uncertain match is escalated.",
+        "roleB": "The national benchmark also lists no formal credential, with short-term on-the-job training. Ask how product knowledge is taught, how checkout is supervised and whether the schedule supports a new hire’s practice during busy periods.",
+        "defaultVisible": false
+      },
+      {
+        "id": "movement",
+        "dimension": "Moving between roles",
+        "roleA": "Customer conversation, transaction accuracy and stock knowledge can transfer to general retail. Add examples of comparing product attributes for different uses rather than relying only on catalog matching.",
+        "roleB": "Customer discovery, merchandising and transaction experience can transfer to a parts counter. Add a source-linked catalog lookup and show how you would stop when the model or engine information is incomplete.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The last filter and a heavy tool kit",
+    "summary": "In this desk simulation a customer requests one filter and a storage box. The WIX application list is a captured source, the stock count is simulated and no price exception has been approved.",
+    "triggerLabel": "What needs a second check: ",
+    "triggerBody": "One filter appears in stock, but the vehicle identification number has not been confirmed. The two-drawer unit rating is lower than the customer’s stated load.",
+    "triggerCaveat": "The counter lead and retail supervisor are assigned in this simulation. A real store defines who can confirm fitment, hold stock and approve an override. In the simulation, the counter lead has assigned a trained catalog associate to perform the current application check.",
+    "rows": [
+      {
+        "stage": "Catalog handoff",
+        "roleLabel": "Parts salesperson",
+        "tone": "roleA",
+        "verifiedFacts": "The captured WIX application list has a row for the stated model and engine, while the simulated stock sheet has a single unit of that part number.",
+        "openGaps": "The VIN and current catalog have not been checked. A different item has a larger simulated count but has no application information in this packet.",
+        "actionAndApproval": "The assigned trained catalog associate checks the current application using the confirmed vehicle information. The counter lead reviews and approves that check before the seller promises fitment."
+      },
+      {
+        "stage": "Storage comparison",
+        "roleLabel": "Retail salesperson",
+        "tone": "roleB",
+        "verifiedFacts": "The customer says the tools weigh 60 lb. The two-drawer option is rated 55 lb total and the wheeled option 80 lb.",
+        "openGaps": "Weight does not establish that the tools fit inside. The customer has not supplied their dimensions and no price override has been approved.",
+        "actionAndApproval": "Compare the interior space with the customer’s measurements. Refer any requested price exception to the supervisor and keep the pending decision visible."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A useful next handoff",
+    "recoveryAcceptanceCriteria": "For the part, the lead can see the confirmed vehicle information, current source and stock status before approving a recommendation. For the box, the customer can compare both the load rating and measured interior space, and the supervisor’s response to any requested override is recorded.",
+    "defenseLayerNote": "A search result, stock count and approved exception are separate states. A helpful note lets the next person see which of those states is still open."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and the limits of business permits",
+    "summary": "The national distributions overlap. Compare the actual offer and the work it pays for before drawing a conclusion about either route.",
+    "salaryHeading": "Read the five wage points",
+    "salaryBody": "The parts-sales 75th percentile exceeds the retail-sales 90th percentile, while the parts median is $3,220 higher. May 2025 national annual OEWS wages for SOC 41-2022 are $28,240, $33,110, $38,630, $49,850 and $62,890 at the 10th, 25th, 50th, 75th and 90th percentiles. For SOC 41-2031 they are $27,210, $29,900, $35,410, $38,670 and $47,890 at the same points. These are distributions for covered wage and salary employees, not a progression for one person. OEWS excludes self-employment, overtime premiums and employer benefits.\n\nA counter job and a sales-floor job can use different base schedules and incentive arrangements. Ask whether the offered hourly rate applies during training and whether commission, bonus or overtime is guaranteed or conditional. A title alone does not tell you whether time at the register, receiving stock or resolving a return counts toward an incentive. Compare the work assigned to each grade, the training provided and the written conditions for a later rate change. A retailer’s pricing or return policy is a separate question from how the employee is paid.\n\nFor each offer calculate guaranteed weekly hours times the offered base rate, then subtract the employee share of benefits and commuting costs. List variable pay separately and ask for its written calculation period, return adjustments and payment conditions. Both national entry benchmarks identify on-the-job training, so compare the paid start date and training schedule rather than assuming an unpaid school term. If a course is required or chosen, include tuition, equipment, borrowing cost and hours away from paid work. For a five-year comparison keep raises and bonuses as optional scenarios instead of assuming they will occur.",
+    "certs": [
+      {
+        "name": "Employer product and catalog training",
+        "officialScope": "BLS describes typical entry education and on-the-job training, rather than a universal professional certificate for these job titles.",
+        "workplaceBoundary": "A manufacturer or employer course can demonstrate familiarity with a catalog or product. Verify what the employer authorizes the employee to recommend or approve.",
+        "verificationTips": "Ask for the training schedule, who reviews early matches and whether course time is paid."
+      },
+      {
+        "name": "California seller permit",
+        "officialScope": "California CDTFA describes a seller permit for a person or business engaged in specified taxable sales, including covered wholesale and retail sellers.",
+        "workplaceBoundary": "The permit belongs to the relevant seller; it is not evidence that every employee at the counter needs a separate personal occupational license.",
+        "verificationTips": "Identify the seller and transaction before deciding which permit obligation applies.",
+        "officialLinks": [
+          {
+            "label": "California CDTFA seller permit FAQ",
+            "href": "https://cdtfa.ca.gov/taxes-and-fees/faqseller.htm",
+            "note": "Who must obtain a permit."
+          }
+        ]
+      },
+      {
+        "name": "Texas resale certificate",
+        "officialScope": "Texas Comptroller guidance distinguishes a resale certificate from a taxpayer’s sales tax permit number.",
+        "workplaceBoundary": "A resale certificate is a transaction document, not a sales associate credential. An employee should follow the employer’s process for receiving and recording it.",
+        "verificationTips": "Check the actual transaction and the employer’s tax procedure instead of treating a permit number alone as a certificate.",
+        "officialLinks": [
+          {
+            "label": "Texas resale certificate FAQ",
+            "href": "https://comptroller.texas.gov/taxes/sales/faq/resale.php",
+            "note": "Resale records and certificate distinction."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions to take to an interview",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Supervision",
+        "question": "Who reviews an uncertain catalog match or a product return during a new hire’s first month?"
+      },
+      {
+        "label": "Pay",
+        "question": "How are paid training, guaranteed hours and any incentive formula recorded in the offer?"
+      },
+      {
+        "label": "Work mix",
+        "question": "How is time divided among customer questions, stock handling, phones and checkout?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions separately",
+    "summary": "Try the kind of decision you would make during a shift, then consider the conditions under which you want to make it.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "catalog",
+        "label": "Read a catalog row",
+        "summary": "Keep the model, engine, year and part number together. Note when the evidence is historical or incomplete.",
+        "interviewQuestions": [
+          "Can a new hire see a reviewed example of an uncertain application?"
+        ]
+      },
+      {
+        "id": "compare",
+        "label": "Compare product specifications",
+        "summary": "Use the same units for weight and dimensions, and keep separate questions separate.",
+        "interviewQuestions": [
+          "How does the team learn specifications across product categories?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Write a useful handoff",
+        "summary": "Record what was checked, what is still unknown and who needs to make the next decision.",
+        "interviewQuestions": [
+          "Where do staff record a pending return or stock question?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions",
+    "conditionsOptions": [
+      {
+        "id": "interrupt",
+        "label": "Handle interruptions",
+        "summary": "A customer question can arrive while another lookup or return is open. Consider how much task switching you want during a shift.",
+        "interviewQuestions": [
+          "How do staff preserve an unfinished lookup when a second customer arrives?"
+        ]
+      },
+      {
+        "id": "standing",
+        "label": "Standing and movement",
+        "summary": "The job can include time on your feet and moving stock. The actual load and availability of help depend on the employer and assignment.",
+        "interviewQuestions": [
+          "What are the physical tasks and what help is available for heavy items?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Schedule and demand",
+        "summary": "Sales shifts can include time outside a standard weekday. Compare written hours, predictability and coverage before accepting.",
+        "interviewQuestions": [
+          "How far ahead is the schedule posted and how are changes communicated?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What decision does a new hire make independently, and what goes to a lead?"
+    ],
+    "crossTrackNote": "Interest in helping customers can fit both roles. A preference for catalog verification or open-ended product comparison can help you choose where to practice first.",
+    "offlinePrintHint": "Circle one skill and one condition, then bring the corresponding questions to a conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "One customer, two counter decisions",
+    "summary": "Choose one track and spend five minutes with the desk card. Work on paper. Stock and approvals are simulated.",
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "WIX application list for 57502XP",
+        "href": "https://www2.wixfilters.com/Lookup/PartApplications.aspx?Part=57502XP",
+        "note": "Read the Transit-150 rows and compare the 3.2L and 3.5L engines."
+      },
+      {
+        "label": "DEWALT two-drawer and wheeled boxes",
+        "href": "https://www.dewalt.com/en-us/product/dwst08520/toughsystem-20-dxl-30-2-drawers",
+        "note": "The two-drawer unit has a total 55 lb rating; the separate wheeled box is rated 80 lb."
+      }
+    ],
+    "factSummaryHeading": "Desk card: ",
+    "factSummary": "A customer says the vehicle is a 2016 Ford Transit-150 with a 3.2L engine and wants one filter. WIX lists part 57502XP for Transit-150 model years 2015–2019 with L5 3.2L and separately lists 2015–2027 with V6 3.5L. A simulated stock sheet shows one 57502XP and four units of a different part, X-101, for which this packet supplies no application data. The customer needs storage for 60 lb of tools. The DEWALT two-drawer unit has a 55 lb total rating, while the separate wheeled box is rated 80 lb. The VIN and whether the tools fit inside the wheeled box are unknown. A trained catalog associate is assigned to check current fitment; the counter lead must approve it. The retail supervisor decides price overrides. Neither approval has occurred.",
+    "taskA": {
+      "title": "Track A: Record the catalog match",
+      "instruction": "Identify the listed part and stock count, explain the unverified alternative, and identify who performs and approves the fitment check."
+    },
+    "taskB": {
+      "title": "Track B: Compare storage choices",
+      "instruction": "Use the stated load and ratings to recommend a next conversation. Identify one dimension-related unknown and who decides any request for a price override."
+    },
+    "rubricTitle": "Check the shared items and your selected track",
+    "rubricPassRule": "Choose one track. Meet both shared checks and the two checks for your track.",
+    "rubricItems": [
+      "Common: Separate a source fact from the simulated stock or approval state.",
+      "Common: Name the unresolved check and avoid presenting an approval as completed.",
+      "Track A: Identify 57502XP and its count; keep X-101 unverified.",
+      "Track A: Assign the current fitment check to the trained catalog associate and route approval to the counter lead.",
+      "Track B: Compare 60 lb against both capacity ratings.",
+      "Track B: Keep interior fit open and route any price override to the supervisor."
+    ],
+    "sampleAnswerALabel": "Parts note: ",
+    "sampleAnswerA": "The captured WIX application list associates 57502XP with the 2015–2019 Transit-150 L5 3.2L. The simulated stock sheet shows one unit. Four units of X-101 are shown, but this packet has no application evidence for that part. Request the VIN and have the assigned trained catalog associate check the current application before the counter lead approves it. A listed row and simulated stock are different facts. Neither check nor approval has occurred.",
+    "sampleAnswerBLabel": "Retail note: ",
+    "sampleAnswerB": "The customer states a 60 lb load. That exceeds the two-drawer unit’s 55 lb total rating and falls below the wheeled box’s 80 lb rating, so discuss the wheeled box first. Its weight rating does not prove the tools fit inside. Ask for tool dimensions and compare them with the relevant interior dimensions before recommending a purchase. The ratings come from public manufacturer listings. A price override is a separate decision for the retail supervisor and has not been approved."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Portfolio exercise",
+    "title": "Build a small, checkable sales portfolio",
+    "summary": "Choose one track. Use public product documents and simulated customers and stock. Keep all research and comparison on paper; do not order, reserve or install products.",
+    "tracks": [
+      {
+        "id": "parts",
+        "title": "Build an application note",
+        "badge": "Parts counter",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the public WIX application list and record three model, year and engine rows for the same part number. Add the source date and explain why a current fitment check is still needed."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Construct a simulated intake form with vehicle year, model, engine and a VIN field. Add a route for a missing or inconsistent field without entering a real person’s data."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Prepare a paper stock log with two part numbers, different quantities and one back order. Write a note that keeps catalog match and availability separate."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Ask a reader to trace each recommendation to a row and identify the unresolved current-fitment check. Revise your note and add a version date."
+          }
+        ]
+      },
+      {
+        "id": "retail",
+        "title": "Build a product comparison",
+        "badge": "Sales floor",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the two public DEWALT product listings and record load ratings and available dimensions with source dates in a comparison sheet."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create two simulated customer profiles with different load and space requirements. Mark which measurements are known and which still require a question."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a one-page handoff explaining one suitable next option for each profile and one question that could change the recommendation. Include a supervisor referral for a proposed price exception."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Give the sheet to a reader who has not seen your work. Ask them to verify the units and find each product specification; correct any ambiguous comparison and date the final version."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Pick the tool that answers your remaining question.",
+    "profileLinksLabel": "Read the two occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Parts Salespersons",
+        "href": "/en/career/jobs/parts-salespersons"
+      },
+      {
+        "label": "Retail Salespersons",
+        "href": "/en/career/jobs/retail-salespersons"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore the activities you want to try.",
+        "purposeHint": "Use when your direction is still open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on your working preferences and conditions.",
+        "purposeHint": "Use when the structure of the shift matters.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Investigate another pair of jobs.",
+        "purposeHint": "Use when an adjacent role interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save questions",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Prepare for a conversation",
+        "description": "Record an example and a question to ask an employer.",
+        "purposeHint": "Use before an interview or job shadow.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the difference between parts sales and retail sales?",
+      "answer": "Parts sales centers on identifying a specific application and product reference. General retail sales centers on matching a customer’s needs to available merchandise. A specialty retailer may assign both, so examine the actual catalog and customer responsibilities."
+    },
+    {
+      "id": "switch",
+      "question": "Can a retail associate move into parts sales?",
+      "answer": "Yes. Customer discovery, stock checks and accurate transactions carry across. Add practice with model, engine, part number and catalog date, and show when you would ask a lead to review an uncertain match."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare the pay in two offers?",
+      "answer": "Separate the guaranteed base rate and hours from bonuses, commissions and overtime. Ask which responsibilities count toward grade changes and how the employer documents a training rate. Avoid a role described as catalog training if the only work shown is scanning boxes with no reviewed lookup practice. Compare offers in the same city and at the same level, then account for benefit contributions, commute and schedule."
+    },
+    {
+      "id": "license",
+      "question": "Does a sales associate need a seller permit?",
+      "answer": "The answer depends on who is making the taxable sale and the jurisdiction. California’s seller permit applies to the covered seller, while Texas resale certificates document a different transaction question. Neither example establishes a personal occupational license for every employee at a counter."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A catalog search can surface a candidate part number and a product comparison tool can organize listed specifications. Both can use incomplete inputs or an outdated source. Verify the model, engine, source date and inventory separately, and refer an uncertain fit or policy exception to the authorized lead."
+    },
+    {
+      "id": "sample",
+      "question": "What is a useful interview sample?",
+      "answer": "Bring a simulated product comparison or catalog note that a reviewer can trace back to an accessible source. State what you do not know, distinguish stock from fit and identify who would approve an exception. Do not bring a real customer’s vehicle or payment details."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "tasks",
+      "title": "Occupations and national wages",
+      "links": [
+        {
+          "label": "Parts salesperson tasks",
+          "href": "https://www.onetonline.org/link/details/41-2022.00",
+          "note": "O*NET detailed occupation."
+        },
+        {
+          "label": "Retail salesperson tasks",
+          "href": "https://www.onetonline.org/link/details/41-2031.00",
+          "note": "O*NET detailed occupation."
+        },
+        {
+          "label": "Parts national wages",
+          "href": "https://www.onetonline.org/link/localwages/41-2022.00",
+          "note": "BLS 2025 annual wage percentiles."
+        },
+        {
+          "label": "Retail national wages",
+          "href": "https://www.onetonline.org/link/localwages/41-2031.00",
+          "note": "BLS 2025 annual wage percentiles."
+        },
+        {
+          "label": "BLS education and training",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Typical entry education and training."
+        },
+        {
+          "label": "BLS retail sales workers",
+          "href": "https://www.bls.gov/ooh/sales/retail-sales-workers.htm",
+          "note": "Work environment, employer categories and peak-period shifts."
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Product and state references",
+      "links": [
+        {
+          "label": "California seller permit",
+          "href": "https://cdtfa.ca.gov/taxes-and-fees/faqseller.htm",
+          "note": "Seller permit scope."
+        },
+        {
+          "label": "Texas resale certificates",
+          "href": "https://comptroller.texas.gov/taxes/sales/faq/resale.php",
+          "note": "Certificate and permit distinction."
+        },
+        {
+          "label": "NHTSA VIN decoder",
+          "href": "https://www.nhtsa.gov/vin-decoder",
+          "note": "Vehicle identifier overview."
+        },
+        {
+          "label": "WIX 57502XP applications",
+          "href": "https://www2.wixfilters.com/Lookup/PartApplications.aspx?Part=57502XP",
+          "note": "Transit-150 application rows."
+        },
+        {
+          "label": "DEWALT two-drawer unit",
+          "href": "https://www.dewalt.com/en-us/product/dwst08520/toughsystem-20-dxl-30-2-drawers",
+          "note": "55 lb total drawer capacity."
+        },
+        {
+          "label": "DEWALT wheeled toolbox",
+          "href": "https://www.dewalt.com/en-us/product/dwst28100/28-711mm-tool-box-wheels",
+          "note": "80 lb capacity."
+        }
+      ]
+    }
+  ]
+}

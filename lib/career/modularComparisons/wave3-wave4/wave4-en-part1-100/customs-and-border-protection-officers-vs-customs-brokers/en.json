@@ -1,0 +1,587 @@
+{
+  "pairId": "customs-and-border-protection-officers-vs-customs-brokers",
+  "locale": "en",
+  "title": "Customs Officers vs. Customs Brokers: Public Authority or Client-Side Trade Work?",
+  "shortTitle": "Customs Officers vs. Customs Brokers",
+  "description": "Compare US CBP officer and customs broker roles, federal qualifications, broad wage groups and trade records.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A shipment of brass valves is due at a U.S. port. The invoice says twelve pieces, while a packing note says ten. A customs broker working for an importer needs reliable facts for the entry process. A Customs and Border Protection officer works for the federal government and may inspect people, conveyances or merchandise as part of assigned duties. Both must handle information carefully, but they serve different institutions and do not exercise the same authority.\n\nChoose the officer path if you want a federal law-enforcement career, can meet the hiring process and accept port assignments, shift work and public accountability. Consider brokerage if you want to help businesses navigate customs information, communicate with clients and maintain documentation under federal broker rules. Ask what a specific position actually does: a brokerage employee is not automatically an individually licensed broker, and not every CBP officer spends every shift reviewing cargo documents.\n",
+    "roleA": {
+      "badgeTitle": "Customs and Border Protection officer",
+      "riasecLabel": "Holland CER",
+      "aliases": "CBP officer, customs officer",
+      "keywords": "Inspection, port, agency review, enforcement"
+    },
+    "roleB": {
+      "badgeTitle": "Customs broker",
+      "riasecLabel": "Holland CER",
+      "aliases": "Licensed customs broker, customs brokerage specialist",
+      "keywords": "Importer, entries, records, tariff"
+    },
+    "interviewBoundaryTitle": "Who has which authority?",
+    "interviewBoundaryQuestions": [
+      "What decisions belong to the federal officer?",
+      "Who verifies importer information and supervises brokerage work?"
+    ],
+    "riasecBoundaryNote": "Three-letter labels order six occupational scores; O*NET separately publishes broker short code CE. Interests do not establish eligibility."
+  },
+  "topology": {
+    "title": "One packet, two responsibilities",
+    "summary": "An entry record list helps identify missing facts; authority remains separate.",
+    "ariaLabel": "Officer and broker paths",
+    "leftZoneTitle": "CBP officer",
+    "leftSteps": [
+      {
+        "title": "Observe",
+        "detail": "Identify the reported discrepancy."
+      },
+      {
+        "title": "Review",
+        "detail": "Ask about missing evidence."
+      },
+      {
+        "title": "Refer",
+        "detail": "Use an authorized agency review."
+      }
+    ],
+    "centerZoneTitle": "Paper packet",
+    "upperBridge": {
+      "title": "Invoice",
+      "line1": "12 valves at $25 each: $300.",
+      "line2": "Packing note says 10."
+    },
+    "lowerBridge": {
+      "title": "Missing",
+      "line1": "Origin and tariff number are blank.",
+      "line2": "No classification or release follows."
+    },
+    "rightZoneTitle": "Broker",
+    "rightSteps": [
+      {
+        "title": "Read",
+        "detail": "Compare the source records."
+      },
+      {
+        "title": "Request",
+        "detail": "Ask for verified quantity and origin."
+      },
+      {
+        "title": "Refer",
+        "detail": "Actual filing requires proper authorization."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "Agency authority and client-side work share records but have different decision rights.",
+    "roleAColumn": "CBP officer",
+    "roleBColumn": "Customs broker",
+    "expandButtonLabel": "Show 3 more rows: real work cost, entry and boundary",
+    "collapseButtonLabel": "Hide 3 rows: real work cost, entry and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main role",
+        "roleA": "Assigned federal inspection and enforcement duties.",
+        "roleB": "Authorized customs business for others under federal broker rules.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Accountability",
+        "roleA": "Agency procedures, federal law and public responsibility.",
+        "roleB": "Client, employer and federal customs requirements.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Discrepancy",
+        "roleA": "Record and refer facts through agency channels.",
+        "roleB": "Request source documentation and resolve questions before filing.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Agency systems, inspection equipment and communications.",
+        "roleB": "Entry systems, tariff references, invoices and document controls.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Work setting",
+        "roleA": "Ports, airports, terminals and assigned locations.",
+        "roleB": "Brokerage or trade offices; location and remote work vary.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Real work cost",
+        "roleA": "Shift work, screening and decisions affecting travelers or cargo.",
+        "roleB": "Deadline pressure, records, corrections and client communication.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Entry",
+        "roleA": "Federal hiring, suitability review and training.",
+        "roleB": "Individual exam, application and approval; brokerage employee roles vary.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A training note is not an inspection or enforcement action.",
+        "roleB": "A broker does not release cargo and an importer retains reasonable care.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A discrepancy in an invented packet",
+    "summary": "The 2025 19 CFR part 163 appendix lists entry-record information, including quantity, origin, tariff number and value, with applicability caveats.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "A simulated invoice lists 12 brass valves at $25 each; a packing note lists 10. Origin and tariff number are blank. The invoice arithmetic is $300, but the true quantity is unknown.",
+    "triggerCaveat": "The paper packet cannot establish a violation, classification or release.",
+    "rows": [
+      {
+        "stage": "Agency",
+        "roleLabel": "CBP officer",
+        "tone": "roleA",
+        "verifiedFacts": "The two simulated quantities conflict.",
+        "openGaps": "Correct quantity and origin are unverified.",
+        "actionAndApproval": "Ask an authorized supervisor on paper; no inspection or enforcement."
+      },
+      {
+        "stage": "Trade",
+        "roleLabel": "Customs broker",
+        "tone": "roleB",
+        "verifiedFacts": "The invoice’s 12 × $25 equals $300.",
+        "openGaps": "Origin and tariff number are blank.",
+        "actionAndApproval": "Request support from the simulated importer; no filing or release."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Preserve responsibility and uncertainty",
+    "recoveryAcceptanceCriteria": "Both notes identify gaps and do not decide classification or release.",
+    "defenseLayerNote": "The importer retains reasonable-care responsibility and the exercise grants no operational authority."
+  },
+  "payAndCerts": {
+    "title": "Broad wage groups and federal entry",
+    "summary": "Neither available OEWS series is specific to the two job titles.",
+    "salaryHeading": "May 2025 broader employee wage groups",
+    "salaryBody": "May 2025 OEWS annual wage-rate percentiles at the 10th, 25th, median, 75th and 90th points were $47,510, $59,290, $76,210, $97,600 and $115,120 for the broad Police and Sheriff’s Patrol Officers group, and $48,220, $61,280, $80,730, $109,010 and $133,720 for broad Compliance Officers. O*NET maps CBP officers and customs brokers to these respective groups, but neither distribution is specific to the named career. The groups overlap: patrol P75 exceeds compliance P25; this cannot establish an individual wage. Neither distribution is a specific offer, and comparing their medians as an exact broker-versus-CBP salary gap would mislead. OEWS measures wage-and-salary employees; where annual wages are calculated from hourly rates they assume 2,080 hours. Real earnings vary with actual hours. Certain commissions and bonuses may be included; overtime pay, shift differentials and employer benefits are excluded.\n\nA CBP applicant should inspect the current announcement's grade, locality and special pay details, as well as training and shift conditions. A brokerage applicant should ask whether the offer is hourly or salaried, whether exam preparation and fees are reimbursed, and what responsibilities are supervised. Passing the broker exam is not itself a license. Federal application review and approval remain separate steps, and eligibility for the exam is not identical to eligibility to apply for a license.\n\nFor a transparent illustration, assume one candidate earns $45,000 each year for five years while progressing through a paid federal role: $225,000 before tax. Another earns $40,000 per year in a brokerage position for five years and pays $2,000 in study and exam costs from savings: $200,000 minus $2,000 equals $198,000 before tax. This invented example assumes no wage growth, overtime, financing or reimbursement; neither amount is an offer or a prediction. For similar-level offers in the same locality, multiply a guaranteed hourly base by paid hours and weeks or compare written salary, then list locality and shift premiums, overtime, benefits, exam costs and paid training separately. Compare actual terms, not just these hypothetical totals.",
+    "certs": [
+      {
+        "name": "Federal officer appointment",
+        "officialScope": "CBP describes federal officer hiring, eligibility, screening and training; details depend on the announcement.",
+        "workplaceBoundary": "A paper exercise does not confer agency authority.",
+        "verificationTips": "Check the actual grade, location and current vacancy.",
+        "officialLinks": [
+          {
+            "label": "CBP officer career",
+            "href": "https://careers.cbp.gov/s/career-paths/ofo/cbpo?sourceid=ORGSOC"
+          }
+        ]
+      },
+      {
+        "name": "Federal customs broker license and permit",
+        "officialScope": "CBP distinguishes examination eligibility, individual license application and approval, and national permit. It identifies citizenship, age before application, examination and federal employment conditions.",
+        "workplaceBoundary": "A brokerage employee is not automatically an individually licensed broker.",
+        "verificationTips": "Verify current CBP instructions, fees and status.",
+        "officialLinks": [
+          {
+            "label": "CBP broker guidance",
+            "href": "https://www.cbp.gov/sites/default/files/2025-08/Version%202.0%20-%20Customs%20Broker%20Guidance.pdf#page=17"
+          }
+        ]
+      },
+      {
+        "name": "California and New York entity examples",
+        "officialScope": "The California and New York authorities describe LLC formation in their states.",
+        "workplaceBoundary": "Entity formation is not a federal customs broker license or national permit, and an LLC is not required for every broker.",
+        "verificationTips": "Check the actual business structure and federal requirements.",
+        "officialLinks": [
+          {
+            "label": "California business structures",
+            "href": "https://www.sos.ca.gov/business-programs/business-entities/starting-business/types"
+          },
+          {
+            "label": "New York LLC formation",
+            "href": "https://dos.ny.gov/forming-limited-liability-company-new-york"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask before applying",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Agency",
+        "question": "What are the actual grade, location and duties?"
+      },
+      {
+        "label": "Brokerage",
+        "question": "Which tasks are supervised and who holds the license?"
+      },
+      {
+        "label": "Pay",
+        "question": "What base, training and locality terms are guaranteed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore public and client-side trade work",
+    "summary": "Use simulated documents and public sources only; no official activity.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "CBP officer",
+        "badge": "Federal",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET’s officer task list (https://www.onetonline.org/link/details/33-3051.04). Make a one-page map linking three distinct officer tasks to their purpose, a source of information and an authority question to verify with the agency. This paper map is not an inspection or a hiring determination."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the simulated valve discrepancy to write a neutral paper observation and three questions for an authorized reviewer. Record what you do not know and avoid any finding of a violation. Public source: https://www.govinfo.gov/content/pkg/CFR-2025-title19-vol2/pdf/CFR-2025-title19-vol2-part163.pdf#page=19"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a simulated shift handoff that separates observed facts from unverified statements and identifies the next authorized review. Do not script a real inspection. Public source: https://www.onetonline.org/link/details/33-3051.04"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble your mission map, neutral observation and handoff into a two-page portfolio. Invite a reader to flag language that claims authority the exercise does not grant. Public source: https://www.govinfo.gov/content/pkg/CFR-2025-title19-vol2/pdf/CFR-2025-title19-vol2-part163.pdf#page=19"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Customs broker",
+        "badge": "Brokerage",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read CBP's broker qualification page and build a separate timeline that distinguishes exam eligibility, license application and approval. Mark information you must verify before spending money. Public source: https://www.cbp.gov/sites/default/files/2025-08/Version%202.0%20-%20Customs%20Broker%20Guidance.pdf#page=17"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a simulated document checklist using the federal entry-record appendix, identifying which facts in the invoice need clarification. Mark that the list does not require every item for every entry. Public source: https://www.govinfo.gov/content/pkg/CFR-2025-title19-vol2/pdf/CFR-2025-title19-vol2-part163.pdf#page=19"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a simulated importer request for corrected quantity, product description and origin support. Include a record of when and how a reply would be checked, without asking anyone to send actual private data. Public source: https://www.onetonline.org/link/details/13-1041.08"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble the qualification timeline, checklist and importer request; invite a reader to find assumptions presented as facts. Compare which kind of responsibility and correction you want to practice again. Neither portfolio is a license, clearance, hiring qualification or substitute for supervised work. Public source: https://www.govinfo.gov/content/pkg/CFR-2025-title19-vol2/pdf/CFR-2025-title19-vol2-part163.pdf#page=19"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare responsibility and work conditions",
+    "summary": "**Officer focus:** an assigned inspection, a question about an arrival and the agency process for recording and escalating an issue. **Officer cost:** an operational schedule may include nights, weekends or holidays, and a decision can affect a traveler or the movement of goods. A public-facing role calls for accuracy and composure, not a promise of constant action.\n\n**Broker focus:** a commercial invoice, importer instructions, product information, classification research and a documented handoff. **Broker cost:** an urgent client deadline does not make missing facts true. A broker may need to ask for a correction, explain a delay and preserve the basis for a claim. The practical work varies with commodity, employer and job seniority.\n\nThe FermatMind six-score vectors order Conventional, Enterprising and Realistic first for both occupations (Holland CER). O*NET separately publishes the shorter CE code for customs brokers; the three-letter label here is a score ordering, not a claim that O*NET publishes CER as its short code. Interest codes describe activities, not your eligibility, performance or likelihood of being hired. Test whether you want to perform the real work and meet each path's distinct requirements.\n\nSuppose the invoice shows twelve valves at $25 each, while the packing note lists ten. A broker can ask the importer and supplier for records that explain the inconsistency and the origin and product details. A simulated broker should not guess an HTS number merely to make an exercise look complete. In actual practice, the responsible parties must resolve the information and follow the applicable rules before filing.\n\nAn officer's public role is different. An officer might identify a discrepancy for review through assigned agency procedures, but a practice note is neither an official inspection nor a decision to release, search or seize anything. A document discrepancy alone does not establish that a violation occurred. In both roles, clarity about uncertainty is more useful than a confident invented answer.\n\nCBP explains that an individual broker license applicant must be a U.S. citizen, be at least 21 before application, be of good character, pass the required examination within the stated period and meet the other federal conditions; the applicant cannot be an officer or employee of the U.S. government. The application and background process are separate from passing the exam. A national permit is also distinct from the individual license. Check the current CBP instructions for dates, fees and eligibility instead of relying on a stale exam schedule.\n\nIn California, forming a California LLC involves filing articles of organization with the Secretary of State. In New York, organizers file articles of organization with the Department of State to form an LLC. These are examples of entity formation, not substitutes for federal customs broker licensing or a CBP officer appointment. They do not mean every broker must form an LLC. A firm's proposed structure and activity determine which additional federal, state and local requirements deserve review.\n\nStart with the employer and the actual position, not the occupational title alone. The federal announcement defines the grade, duty location, eligibility and screening for that opening. A brokerage advertisement may describe entry preparation, customer communication, compliance research or supervision. Ask which parts belong to the entry-level employee and which are reserved for a license holder or an authorized supervisor.\n\nThen compare the flow of evidence. In a trade office, a missing product description may send a broker back to the importer or supplier for documentation. In an agency setting, an officer follows agency procedures and refers matters within the chain of authority. Both may record the source and uncertainty, but the purpose of the note and the next decision maker are different. A well-organized checklist is useful only if someone verifies the facts behind it.\n\nFinally, compare the conditions around the work: the location, schedule, training period, supervision and how errors are corrected. Ask whether travel or shift rotation is expected and whether a new hire receives feedback on actual cases. A role that looks attractive on a salary chart may be a poor fit if the shift or the pace of deadlines conflicts with what you need.\n\n**Which career pays more?** The available national distributions represent broader occupation groups, so they cannot establish an exact pay advantage for these two occupations. Compare actual offers at the same location and experience level. Ask whether pay is hourly or salaried, expected hours and overtime eligibility, bonuses and benefits; how the position's grade or level is set; and what work and progression are expected for higher pay. For a CBP posting inspect grade, locality and any specific premium. For brokerage ask whether credentials or commodity expertise affect the offered level.\n\n**Is a customs broker a federal officer?** No. A customs broker is authorized under federal rules to conduct customs business on behalf of others within the scope of the license and permit. A CBP officer is a federal employee with assigned agency duties. Both interact with trade rules, but their responsibilities and authority differ.\n\n**Can I work for a brokerage before I am licensed?** Brokerage firms employ people in varied roles, and being an employee is not the same as holding an individual broker license. Ask the firm who supervises the work, what tasks are authorized and whether it supports exam preparation. Do not assume an unlicensed employee can independently perform every activity reserved to a licensed broker.\n\n**Do California and New York have their own customs broker licenses?** The federal CBP process governs the individual customs broker license and national permit discussed here. California and New York examples above concern formation of an LLC and do not establish a separate state customs broker license. Other business requirements can depend on the entity and activity; confirm the specific facts with official sources.\n\n**Will AI replace either role in 2026?** CBP describes ACE Cargo Release receiving entry data through ABI and applying automated admissibility and disposition rules to certain submissions. This documented automation is not a claim that generative AI replaces either role or that every entry is cleared automatically. The responsible people still check the underlying records and permissions; the importer retains reasonable-care obligations, and CBP retains its agency responsibilities.\n\n**Can I switch from one path to the other?** Document analysis, communication and attention to rules may be useful in either direction, but eligibility and conflicts matter. A federal employee considering an individual broker application must check CBP's current eligibility rules and agency ethics requirements. A licensed broker considering government employment must meet the relevant hiring and ethics requirements. Do not assume the two roles can be held simultaneously.\n\n**What should I ask in an interview?** Ask about the normal shift, the kinds of records or inspections handled by a new hire, training, escalation and who reviews difficult decisions. A brokerage candidate can ask about commodity specialization and exam support. An officer candidate can ask about the specific port, mobility and shift requirements described in the announcement. The answers reveal whether the real assignment fits your life as well as your interests.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who reviews the evidence and makes the decision?"
+    ],
+    "crossTrackNote": "A paper note is not a filing, inspection or release.",
+    "offlinePrintHint": "Bring these questions to an employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Public review",
+        "summary": "Identify facts for agency review.",
+        "interviewQuestions": [
+          "Who supervises a new officer?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Entry records",
+        "summary": "Compare importer documents and request support.",
+        "interviewQuestions": [
+          "Who may file?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Communication",
+        "summary": "Document an issue without a finding.",
+        "interviewQuestions": [
+          "How is it escalated?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Trade research",
+        "summary": "Separate product facts from classification.",
+        "interviewQuestions": [
+          "Who reviews the record?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Federal appointment",
+        "summary": "Check screening and port location.",
+        "interviewQuestions": [
+          "Which shifts are required?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Client deadlines",
+        "summary": "Ask about cases and supervision.",
+        "interviewQuestions": [
+          "Are exam costs reimbursed?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Shift work",
+        "summary": "Check nights and holidays.",
+        "interviewQuestions": [
+          "What locality applies?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Licensing",
+        "summary": "Separate exam, license and permit.",
+        "interviewQuestions": [
+          "Who holds the license?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try an entry-record comparison",
+    "summary": "Choose a track and write to Jordan.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "19 CFR part 163 appendix",
+        "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title19-vol2/pdf/CFR-2025-title19-vol2-part163.pdf#page=19",
+        "note": "2025 edition, printed page 303 / PDF page 19; read applicability on preceding page."
+      },
+      {
+        "label": "CBP importer and broker guidance",
+        "href": "https://www.cbp.gov/sites/default/files/2025-08/Version%202.0%20-%20Customs%20Broker%20Guidance.pdf#page=8",
+        "note": "Importer responsibility."
+      },
+      {
+        "label": "CBP officer tasks",
+        "href": "https://www.onetonline.org/link/details/33-3051.04",
+        "note": "Track A."
+      },
+      {
+        "label": "Customs broker tasks",
+        "href": "https://www.onetonline.org/link/details/13-1041.08",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "An invented commercial invoice says twelve brass water valves at $25 each. A packing note says ten. Country of origin and tariff number are blank. No one has established the correct quantity. Jordan approves the paper exercise; each writer corrects their own note. No real shipment, filing, inspection, release or enforcement action is authorized. The 2025 public record list is a learning reference, not a substitute for current rules.",
+    "taskA": {
+      "title": "Track A · Officer",
+      "instruction": "As a simulated officer, write two review questions about the discrepancy and missing information for an authorized supervisor to assess. Explain why your training note is not an official inspection or enforcement decision."
+    },
+    "taskB": {
+      "title": "Track B · Broker",
+      "instruction": "As a simulated broker, draft two requests to the importer for support to reconcile quantity and document origin or classification. Explain that the importer retains responsibility and refer a real filing to a properly authorized professional. Do not invent a tariff number or duty."
+    },
+    "rubricTitle": "Check the paper note",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common and your selected-track checks.",
+    "rubricItems": [
+      "Common: Address Jordan, cite the federal list and role task, calculate $300, state 12 versus 10 and blank origin and tariff number, and withhold classification or release.",
+      "Common: Jordan approves the exercise and the writer corrects it; no real shipment, filing, inspection, search, seizure, duty assessment or enforcement is authorized.",
+      "Track A: Give two review questions and explain the paper note is not an official inspection or decision.",
+      "Track B: Request two pieces of support, identify importer responsibility and authorized filing, and invent no classification or duty."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Jordan, the federal list identifies manifest quantity, origin and the tariff number; the O*NET officer tasks involve inspecting and documenting matters within agency procedures. Twelve times $25 is $300, but the packing note says ten. Origin and tariff number are blank. What record explains the discrepancy, and what verified origin and product information is available? The packet cannot establish classification or release. Please refer these questions to the authorized supervisor. You approved the paper exercise; I correct my note. This is not an official inspection or enforcement decision. No real shipment, filing, inspection, search, seizure, duty assessment or enforcement is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Jordan, the entry-record list includes quantity, origin and tariff information, and O*NET describes brokers' customs-document work. Twelve times $25 is $300; the note says ten. Please ask the importer for the supplier's count or corrected documents and for origin and product specifications that support classification. Neither the origin nor the tariff number is in this packet, so I cannot decide classification or release. The importer retains reasonable-care responsibility; a real filing requires a properly authorized professional. You approved the paper exercise; I correct my note. No real shipment, filing, inspection, search, seizure, duty assessment or enforcement is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Customs Officers",
+        "href": "/en/career/jobs/customs-and-border-protection-officers"
+      },
+      {
+        "label": "Customs Brokers",
+        "href": "/en/career/jobs/customs-brokers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which career pays more nationally?",
+      "answer": "Available OEWS series are for broader police and sheriff’s patrol officers and compliance officers, not CBP officers or customs brokers alone. Their 2025 employee distributions overlap and cannot establish an exact salary advantage for these careers."
+    },
+    {
+      "id": "2",
+      "question": "Are the lower percentiles starting pay?",
+      "answer": "No. Percentiles are points in broader employee wage-rate distributions, not starting offers. Check the actual federal grade and locality or brokerage role and paid training."
+    },
+    {
+      "id": "3",
+      "question": "Do the wage rates include overtime and benefits?",
+      "answer": "OEWS excludes overtime pay, shift differentials and employer benefits and does not cover self-employed earnings; certain commissions and production bonuses are included. List actual locality, shift and overtime components separately."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare pay and advancement?",
+      "answer": "Compare similar-level local offers using guaranteed hourly base times paid hours and weeks or written salary; list locality and shift premiums, overtime, benefits and exam costs separately. Ask CBP about grade, locality and supervised inspection work; ask a brokerage about salary or hourly base, client or credential criteria, exam support and supervised entry preparation instead of indefinite clerical transfers."
+    },
+    {
+      "id": "5",
+      "question": "Is passing the broker exam the same as a license?",
+      "answer": "No. CBP separates examination, individual license application, approval and national permit. Exam eligibility and license-application conditions differ; verify current rules and actual status."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace either role in 2026?",
+      "answer": "CBP describes ACE Cargo Release receiving data transmitted through ABI and applying automated admissibility and disposition rules to certain submissions. That is a real system workflow, not a claim that every entry is cleared automatically or that generative AI replaces either occupation. A broker or authorized employee must verify the underlying records, permissions and entry data; the importer retains reasonable-care obligations. CBP retains its agency responsibilities, and a simulated note does not authorize a filing or inspection."
+    },
+    {
+      "id": "7",
+      "question": "Does a state LLC replace federal broker authorization?",
+      "answer": "No. California and New York examples concern entity formation, not the federal individual license or national permit. An LLC is not required for every broker; actual business requirements depend on the facts."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "sources",
+      "title": "Trade, occupation and state sources",
+      "links": [
+        {
+          "label": "CBP officer tasks",
+          "href": "https://www.onetonline.org/link/details/33-3051.04"
+        },
+        {
+          "label": "Customs broker tasks",
+          "href": "https://www.onetonline.org/link/details/13-1041.08"
+        },
+        {
+          "label": "19 CFR 163 appendix",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title19-vol2/pdf/CFR-2025-title19-vol2-part163.pdf#page=19"
+        },
+        {
+          "label": "CBP broker guidance",
+          "href": "https://www.cbp.gov/sites/default/files/2025-08/Version%202.0%20-%20Customs%20Broker%20Guidance.pdf#page=17"
+        },
+        {
+          "label": "CBP importer responsibility",
+          "href": "https://www.cbp.gov/sites/default/files/2025-08/Version%202.0%20-%20Customs%20Broker%20Guidance.pdf#page=8"
+        },
+        {
+          "label": "CBP officer career",
+          "href": "https://careers.cbp.gov/s/career-paths/ofo/cbpo?sourceid=ORGSOC"
+        },
+        {
+          "label": "California business structures",
+          "href": "https://www.sos.ca.gov/business-programs/business-entities/starting-business/types"
+        },
+        {
+          "label": "New York LLC formation",
+          "href": "https://dos.ny.gov/forming-limited-liability-company-new-york"
+        },
+        {
+          "label": "Patrol wage group",
+          "href": "https://www.onetonline.org/link/localwages/33-3051.04"
+        },
+        {
+          "label": "Compliance wage group",
+          "href": "https://www.onetonline.org/link/localwages/13-1041.08"
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "CBP ACE Cargo Release business rules",
+          "href": "https://www.cbp.gov/sites/default/files/2025-03/ACR%20Business%20Rules%20Document%20for%20Trade%202025_508c.pdf#page=6"
+        }
+      ]
+    }
+  ]
+}

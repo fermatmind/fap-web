@@ -1,0 +1,615 @@
+{
+  "pairId": "loan-officers-vs-real-estate-sales-agents",
+  "locale": "en",
+  "title": "Loan Officers vs. Real Estate Sales Agents: Who Owns the Loan and Who Owns the Deal Timeline?",
+  "description": "Compare U.S. loan officers and real estate sales agents by responsibilities, licensing, wages and a short test of an earlier closing.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "The buyer asks to close on Wednesday instead of Friday. The agent can check whether both parties have agreed to the new date. The loan officer can check whether the lender has what it needs to meet it. A loan officer moves a financing request through a lender’s evidence, disclosures and approval process. A real estate sales agent helps clients act on property choices, offers and the purchase agreement under the broker’s supervision. Both need to explain constraints without promising a result. Choose based on which problem you want to own: getting a credit file to an authorized decision, or helping people negotiate and carry out a property transaction.",
+    "roleA": {
+      "badgeTitle": "Loan Officers",
+      "riasecLabel": "Holland CES",
+      "aliases": "Loan Officer, Mortgage Loan Officer, Commercial Loan Officer",
+      "keywords": "Loan Estimate, NMLS, credit and conditions"
+    },
+    "roleB": {
+      "badgeTitle": "Real Estate Sales Agents",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Real Estate Agent, Real Estate Salesperson",
+      "keywords": "MLS, offer, purchase agreement and deadlines"
+    },
+    "interviewBoundaryTitle": "Ask about the work you would own",
+    "interviewBoundaryQuestions": [
+      "Which parts of the loan file can I evaluate, what status can I communicate and who actually decides when the file is ready?",
+      "Which client tasks would I own from first meeting to closing, and how does the broker review agreements or deadlines before I communicate them?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests in work activities. Use them to choose tasks to explore. Qualifications, performance and hiring depend on other evidence."
+  },
+  "topology": {
+    "title": "Two workflows that meet at the closing date",
+    "summary": "Financing and the property contract can progress at different speeds. A new date is an input to the lender’s review and the parties’ contract process. For a financing handoff, share the dates and status the recipient is allowed to see.",
+    "ariaLabel": "Two workflows that meet at the closing date",
+    "leftZoneTitle": "Loan Officers",
+    "leftSteps": [
+      {
+        "title": "Understand the request",
+        "detail": "On a residential mortgage, collect application information within your role, explain the products the lender offers and confirm what information is still needed."
+      },
+      {
+        "title": "Check evidence and timing",
+        "detail": "Track disclosures, appraisal and underwriting conditions. Check status with the people who can verify each item and record whether it can affect timing."
+      },
+      {
+        "title": "Communicate loan status",
+        "detail": "Provide a bounded update such as condition open or review pending. If the responsible lending authority confirms readiness, update the file and communicate it through the approved channel."
+      }
+    ],
+    "centerZoneTitle": "Contract date and financing status",
+    "upperBridge": {
+      "title": "From the agent",
+      "line1": "Share the proposed date or verified amendment status.",
+      "line2": "Use the customer’s permission and broker-approved process."
+    },
+    "lowerBridge": {
+      "title": "From the lender",
+      "line1": "Send a permitted status summary and time for the next update.",
+      "line2": "Keep borrower documents and credit details in the lending process."
+    },
+    "rightZoneTitle": "Real Estate Sales Agents",
+    "rightSteps": [
+      {
+        "title": "Understand the property decision",
+        "detail": "Help the client identify needs, compare properties or prepare a listing. The MLS supplies a set of listing and comparable records to check."
+      },
+      {
+        "title": "Track the buyer and seller agreement",
+        "detail": "Record offers, objections and dates as they move through the process. Distinguish agreement in conversation from an amendment that is effective under the parties’ process."
+      },
+      {
+        "title": "Coordinate follow-through",
+        "detail": "Keep a record of the active deadline, unresolved items and their owners. Route legal, lender or title questions to the people responsible for those decisions."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Focus on the work behind the title. Mortgage and commercial loan officers deal with different lending files, and agents may work mainly on either side of a real estate transaction. The roles meet at milestones with separate decision owners.",
+    "roleAColumn": "Loan Officers",
+    "roleBColumn": "Real Estate Sales Agents",
+    "expandButtonLabel": "Show Which client or file and Transferable skills",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "A loan request with documented terms and processing status, or an evaluation and recommendation within the officer’s authority. In residential work, the file can include a Loan Estimate and Closing Disclosure for covered transactions. Issuance and review follow the creditor’s process.",
+        "roleB": "A prepared listing, showing or offer process and a transaction record that tells the client what has been agreed, signed or left open. This can include coordinating inspections and tracking deadlines in the purchase agreement. The agent’s supporting role depends on the agency relationship.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Tools and source material",
+        "roleA": "Application documents, a loan origination system, disclosure records and an underwriting findings report such as Fannie Mae Desktop Underwriter when used. Findings can guide the documents to review. The lender remains responsible for satisfying applicable underwriting requirements.",
+        "roleB": "An MLS, property facts, comparative pricing materials, purchase agreement, signed amendments and transaction checklist. The MLS can help identify listings and sales. The agent still has to check context, the source of property details and what the parties actually signed.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Who decides",
+        "roleA": "A loan officer can organize, evaluate or recommend an application within the employer’s process. An assigned underwriter, credit officer or other delegated authority may own the lending decision. Confirm which action the vacancy allows. An approval is distinct from a borrower asking to change a date.",
+        "roleB": "The parties decide whether to accept an offer or modify the contract. The agent supports negotiation and communication, working under the broker’s supervision and the scope of the representation. The agent can log milestones without confirming funds or giving an underwriting decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Setting and trade-offs",
+        "roleA": "Retail and commercial lending can involve borrower contact, referral development and a file queue. Missing documents can hold up a decision after substantial work. A borrower may call repeatedly as deadlines approach. Verify whether the job includes business development, evenings or production targets.",
+        "roleB": "Showings and negotiations can occur around clients’ availability. Time spent prospecting, preparing a property or following up may generate no transaction. Revenue and expenses can arrive in different months. Ask about lead arrangements, coverage and who carries marketing or travel costs.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Employers and entry",
+        "roleA": "Banks, credit unions, mortgage companies and other lenders hire loan officers. BLS lists a bachelor’s degree as typical, with job training. The U.S. mortgage origination route depends on employer and duties. Commercial and consumer lending can have different skill and employer pathways.",
+        "roleB": "Real estate sales agents work with licensed brokers. BLS lists high school education as typical preparation, with state prelicensing steps. Early work can involve lead follow-up, showing appointments and supervised transaction coordination before a steady volume of closings is possible.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Which client or file",
+        "roleA": "Mortgage work may involve disclosure calendars and residential collateral. Commercial lending can turn on a business’s financials, cash flow and underwriting policy. Client development and credit review can appear in very different proportions across job listings.",
+        "roleB": "Buy-side work may start with needs, showings, purchase terms and representation agreements. Seller-side work may start with listing information and comparing offers. Both can include transaction coordination. Ask whether the position specializes by property type or by stage.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Transferable skills",
+        "roleA": "An agent brings familiarity with contract milestones and expectation-setting. Build evidence of financial documentation, accurate borrower communications, and what a lender may disclose or commit to at each stage.",
+        "roleB": "A loan officer can bring knowledge of financing milestones and disciplined follow-up. Add agency responsibilities, property and negotiation work, and state licensure. Familiarity with a lender’s requirements never supplies broker supervision or a salesperson license.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An earlier closing that depends on two separate confirmations",
+    "summary": "In this simulated purchase the parties are discussing an earlier date. The property paperwork and the loan conditions each have their own gate. The parties need a status that says what is confirmed today and what might change.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "The buyer requests Wednesday instead of Friday. The agent has a draft amendment with no verified signatures. The loan officer sees an outstanding appraisal review and has no confirmation that disclosure timing allows Wednesday.",
+    "triggerCaveat": "These approval rules belong to the simulation. Actual closing depends on the specific transaction, the parties’ documents and the lender’s checks. Borrower records are not part of the agent’s handoff.",
+    "rows": [
+      {
+        "stage": "Check the contract status",
+        "roleLabel": "Real estate sales agent",
+        "tone": "roleB",
+        "verifiedFacts": "The earlier date is requested. The draft is not evidence that both parties accepted and signed it.",
+        "openGaps": "The signatures and brokerage verification are still missing.",
+        "actionAndApproval": "Keep Friday in the confirmed timeline while you route the draft through broker-approved review. Communicate Wednesday as proposed and share only permitted milestone data with the lender."
+      },
+      {
+        "stage": "Check the credit file",
+        "roleLabel": "Loan officer",
+        "tone": "roleA",
+        "verifiedFacts": "An appraisal review is outstanding. No one in the file has yet confirmed the earlier date.",
+        "openGaps": "Neither underwriting readiness nor the creditor’s disclosure timing for Wednesday is confirmed.",
+        "actionAndApproval": "Ask the lender’s authorized reviewers to confirm condition and timing status. Tell the permitted recipients what is pending and give a next update time without sharing appraisals or credit details."
+      },
+      {
+        "stage": "Agree on a confirmed schedule",
+        "roleLabel": "Parties, brokerage and creditor",
+        "tone": "roleB",
+        "verifiedFacts": "Each side can independently report its own milestone and time of last verification.",
+        "openGaps": "Both workstreams need compatible dates before the proposed change is treated as ready.",
+        "actionAndApproval": "The parties authorize a contract change, and the creditor’s authorized staff confirm financing readiness for the timing. The agent and loan officer update their own records and give a consistent status to the permitted recipients."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Acceptance needs a contract date and finance confirmation",
+    "recoveryAcceptanceCriteria": "The agreement record shows the confirmed date and authorization. The lender’s record shows the condition disposition and a timing check for that date. The two statuses match before staff present the date as confirmed across the workflow. If one check is unresolved, report the pending item and its owner and avoid making a joint readiness promise.",
+    "defenseLayerNote": "A signed amendment provides contractual evidence. A lender confirmation provides financing evidence. Keeping both records separate helps recover when one deadline moves and the other workstream has to be checked again."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "Use the national wages as a reference for employee distributions. Then compare income timing at a lender with the cash and costs that may come with working under a brokerage.",
+    "salaryHeading": "U.S. employee wages and offer cash flow",
+    "salaryBody": "The May 2025 U.S. OEWS national medians differ and the five-percentile distributions overlap. Loan Officers (13-2072) earned $39,430, $52,730, $76,690, $104,080 and $153,180 at the 10th, 25th, 50th, 75th and 90th percentiles. Real Estate Sales Agents (41-9022) earned $32,970, $40,040, $52,830, $82,020 and $123,590. Both are exact same-period U.S. rows and annual straight-time gross wages for covered employees. Overtime premiums, employer benefits and self-employed workers are outside this comparison. The $23,860 median difference describes the survey distributions. It cannot substitute for a comparison of two offers or tell you what a self-employed agent keeps.\n\nA lender may combine base salary or draw with permitted production incentives, or offer a salary and discretionary award. Residential mortgage originator compensation has specific federal restrictions on the way covered pay can depend on transaction terms. A brokerage agreement can specify how compensation is shared and earned and which expenses the agent pays. Time spent on a client who never closes still has an opportunity cost. The terms that set an agent’s compensation with the client and the agent’s own pay arrangement are different records.\n\nFor two same-city openings at a similar level, write five calendar columns. Put state coursework, exams, renewal fees, net degree tuition after any grants, financing costs and foregone earnings in the years they occur. Enter salary or expected paid time separately from funded-loan or closings income. Put broker splits, recurring expenses and reserves on their own lines. Check a year-one scenario with few closings and delayed payment, then compare the guaranteed base and lower-volume case through year five before relying on higher production.",
+    "certs": [
+      {
+        "name": "Residential mortgage origination and NMLS",
+        "officialScope": "The SAFE Act framework ties the pathway to the activity and employer. CFPB Regulation G governs federal registration for covered financial-institution employees. Regulation H addresses state licensing for other covered originators.",
+        "workplaceBoundary": "The applicable NMLS registration or license route is independent of a company delegation to decide credit or give an approval. Commercial and other loan officer duties can have different requirements.",
+        "verificationTips": "Use the regulator and employer to identify the covered duties. In California the DRE describes an endorsement path for its relevant real estate licensees. New York DFS lists its mortgage industry licensing resources.",
+        "officialLinks": [
+          {
+            "label": "CFPB Regulation G",
+            "href": "https://www.consumerfinance.gov/rules-policy/regulations/1007/103/"
+          },
+          {
+            "label": "CFPB Regulation H",
+            "href": "https://www.consumerfinance.gov/rules-policy/regulations/1008/103/"
+          },
+          {
+            "label": "California DRE MLO endorsement",
+            "href": "https://www.dre.ca.gov/Licensees/MLOLicense.html"
+          },
+          {
+            "label": "New York DFS mortgage resources",
+            "href": "https://www.dfs.ny.gov/apps_and_licensing/mortgage_companies"
+          }
+        ]
+      },
+      {
+        "name": "Real estate sales agent license",
+        "officialScope": "State agencies regulate the salesperson path. California DRE provides course, exam and application steps, while New York DOS describes education, the examination and a sponsoring broker.",
+        "workplaceBoundary": "A salesperson license permits regulated work within the state path and the broker’s supervision. It does not create residential mortgage origination authority.",
+        "verificationTips": "Verify both state requirements and brokerage affiliation before treating a listed sales role as ready to start.",
+        "officialLinks": [
+          {
+            "label": "California DRE salesperson steps",
+            "href": "https://www.dre.ca.gov/files/pdf/StepstoGetlicensed.pdf"
+          },
+          {
+            "label": "New York DOS salesperson requirements",
+            "href": "https://dos.ny.gov/real-estate-agent"
+          }
+        ]
+      },
+      {
+        "name": "Broker supervision and client engagement",
+        "officialScope": "BLS describes sales agents working with a broker. The broker can explain which agreements and processes the role uses. Industry rules can also apply to particular MLS participants or memberships.",
+        "workplaceBoundary": "Buy-side services and compensation can be set out in a written buyer agreement. That agreement and the purchase contract answer different questions.",
+        "verificationTips": "Ask the broker to show a current anonymized process and explain when documents are required, which fees are negotiable and who reviews them.",
+        "officialLinks": [
+          {
+            "label": "BLS brokers and sales agents",
+            "href": "https://www.bls.gov/ooh/sales/real-estate-brokers-and-sales-agents.htm"
+          },
+          {
+            "label": "NAR written buyer agreements",
+            "href": "https://www.nar.realtor/the-facts/written-buyer-agreements-101"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check these terms before you accept",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Loan credit authority",
+        "question": "Which loan stages will I document or recommend, and which will be checked by an underwriter or other authorized reviewer?"
+      },
+      {
+        "label": "Production and expense",
+        "question": "Which payments or splits are guaranteed, when is each earned, and which charges apply before the first transaction pays?"
+      },
+      {
+        "label": "Status handoff",
+        "question": "When a deadline changes, which date is confirmed in your records and who owns the next status update?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolio",
+    "title": "Four weeks of transaction-work samples",
+    "summary": "Use public disclosures and synthetic records. Build examples of the work, with approval and verification spelled out. Leave real buyers, property records and personal financial data outside the exercise.",
+    "tracks": [
+      {
+        "id": "portfolio-1",
+        "title": "Loan officer",
+        "badge": "Financing documentation",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the CFPB Loan Estimate explainer to annotate a mock borrower question. Locate three items in the form and distinguish the question you could answer from a change only the lender can confirm."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a document checklist for two synthetic files with different open items. Label source, owner and as-of date for each condition. Ask a reader to identify which item is verified and which stays pending."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read Fannie Mae’s DU documentation and prepare a synthetic findings review note. Explain the responsibility that stays with an authorized lender even when a system has produced findings. Trace each open item to one supporting record."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the CFPB Closing Disclosure explainer to create a sample timeline with planned date, confirmed milestones and open conditions. Have someone identify why moving one date by itself does not make the file ready."
+          }
+        ]
+      },
+      {
+        "id": "portfolio-2",
+        "title": "Real estate sales agent",
+        "badge": "Transaction coordination",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use a public mock property description to draft a listing fact sheet. Separate observable facts, copies of third-party statements and unverified details. Mark at least two items that need review before a client sees the sheet."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the NAR buyer agreement guidance. Make a one-page scenario showing services, compensation questions and who reviews the agreement. Keep your sample separate from any live contract or client recommendation."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a contract milestone log for a simulated purchase. Track written status, owner and dates for an inspection, a financing check and a final confirmation. Have a reader find the current date without reading the whole narrative."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build a mock bilingual or plain-language status handoff that distinguishes a requested date from an authorized change. Remove borrower financial information and make the rights and responsibilities of each recipient clear."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "What would make you want to manage a second transaction?",
+    "summary": "Try the skills as separate activities. Work conditions such as variable income or repeated follow-up can drive a career decision even when the paperwork is satisfying.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Explain a bounded status",
+        "summary": "Write what changed, what remains open and when the next update will come. Use plain language and disclose only what the recipient should know.",
+        "interviewQuestions": [
+          "Will I communicate decisions or only track and relay their status?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Recognize a reliance gap",
+        "summary": "Find the precise condition or signature needed before the next action. Record who can acknowledge that it is cleared.",
+        "interviewQuestions": [
+          "How do staff show a condition is closed rather than simply discussed?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Compare the source documents",
+        "summary": "Distinguish a listing, draft, final contract and a disclosure. Practice finding the particular date or number that drives the next decision.",
+        "interviewQuestions": [
+          "Which documents in this role would I personally prepare and who reviews them?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Income timing",
+        "summary": "Compensation, training costs and recurring charges can accumulate on separate schedules. Decide how much timing risk you can carry.",
+        "interviewQuestions": [
+          "What are the first guaranteed paycheck and first potential variable payment dates?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Evening and weekend work",
+        "summary": "Borrowers, buyers and sellers may be available outside regular hours. Ask about the actual team’s coverage before assuming either track has a fixed schedule.",
+        "interviewQuestions": [
+          "Who takes over a live file or client conversation when I am off?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Lead generation and review",
+        "summary": "Find out whether the position primarily generates new clients, processes work, leads negotiations or owns credit decisions.",
+        "interviewQuestions": [
+          "Can I describe a recent junior assignment and the reviewer who signed off on it?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which parts of the loan file can I evaluate, what status can I communicate and who actually decides when the file is ready?",
+      "Which client tasks would I own from first meeting to closing, and how does the broker review agreements or deadlines before I communicate them?"
+    ],
+    "crossTrackNote": "Keep schedule, income and training decisions separate from how much you enjoy reading documents or speaking with clients.",
+    "offlinePrintHint": "Record one example of a held decision and its owner. It is an easy way to discuss work boundaries without using client data."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a closing-date request",
+    "summary": "Choose either track and use this synthetic file. Read for a minute, draft a short status note in three minutes, then check it for one minute. The public resources show the kinds of forms used. All facts required for the exercise are below.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Closing is confirmed for Friday under the current agreement. The buyer asks for Wednesday. An amendment naming Wednesday is still a draft. Neither signature has been verified. In the exercise, both parties must approve the change and the agent’s broker confirms the paperwork before it goes in the transaction timeline."
+      },
+      {
+        "text": "The lender’s status shows appraisal review pending. The authorized lender reviewer must verify loan readiness and disclosure timing for Wednesday. The borrower has authorized the lender to share a status and next update time with the agent, but no credit details or appraisal values. The next scheduled review update is Tuesday at noon."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "CFPB Loan Estimate explainer",
+        "href": "https://www.consumerfinance.gov/owning-a-home/loan-estimate/"
+      },
+      {
+        "label": "CFPB Closing Disclosure explainer",
+        "href": "https://www.consumerfinance.gov/owning-a-home/closing-disclosure/"
+      }
+    ],
+    "taskA": {
+      "title": "A. Write a lender status update",
+      "instruction": "Name the active and proposed dates, condition and timing gaps, next update time and approval boundary. Use only the information the borrower has authorized the lender to share."
+    },
+    "taskB": {
+      "title": "B. Write a transaction timeline update",
+      "instruction": "Name the active and proposed dates. Record what is missing from the contract file and who will verify it. Add the lender update time and state the limit of what it would confirm for the agent."
+    },
+    "rubricTitle": "Check your work",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass when your response satisfies every Common check and every check for your selected track.",
+    "rubricItems": [
+      "Common: Keep Friday confirmed and Wednesday proposed.",
+      "Common: Include the next lender update Tuesday at noon without private details.",
+      "Track A: Name appraisal and disclosure timing checks and the finance decision owner.",
+      "Track A: Keep Wednesday financing unconfirmed.",
+      "Track B: State the signature and broker verification requirements.",
+      "Track B: Keep accommodation of the proposed date separate from contract approval."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Friday remains the confirmed contract date and Wednesday is a request. For Wednesday financing, appraisal review is still pending and the authorized lender reviewer has to check readiness and disclosure timing. My next update is Tuesday at noon. I can share the open status and expected update time with the agent under the borrower’s authorization. I would leave Wednesday financing unconfirmed and communicate no appraisal values or credit details.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Keep Friday as confirmed and list Wednesday as proposed. Neither party’s signature has been verified. Both parties must approve the draft amendment, and the agent’s broker verifies the paperwork before the agent updates the timeline. The next lender update is Tuesday at noon. Record only the permitted status and update time, with no credit details or appraisal values. The lender still needs to verify readiness and disclosure timing for Wednesday. That status cannot authorize a change to the contract."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Choose one next action based on the question you still have. Consider recording a licensing or income-timing question before you compare two actual vacancies.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Loan Officers",
+        "href": "/en/career/jobs/loan-officers"
+      },
+      {
+        "label": "Real Estate Sales Agents",
+        "href": "/en/career/jobs/real-estate-sales-agents"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "same",
+      "question": "Does a real estate agent get the mortgage approved?",
+      "answer": "The lender owns the financing review. An agent can coordinate dates and relay permitted updates. A loan officer can help an applicant prepare a file and communicate status. For a decision such as a loan approval, determine who has delegated credit authority and whether separate reviews or conditions still apply."
+    },
+    {
+      "id": "requires",
+      "question": "Can one person hold both credentials?",
+      "answer": "The state, employer, activities and transaction structure determine what is permitted. California’s real estate licensee endorsement route illustrates that the underlying real estate license and mortgage authority are distinct. Ask compliance which credentials are required, whether duties can be combined and how client relationships and compensation are handled under the relevant rules."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare lender incentives and agent commissions?",
+      "answer": "Start with payment terms. A loan officer may have base pay and an incentive under the lender plan. An agent may be paid through a brokerage split when compensation is earned, with marketing or other expenses separate. Determine whether promotion means higher credit or client authority instead of only more prospecting and status updates. For equivalent jobs in the same city, compare guaranteed cash, timing of contingent pay, clawback or draw terms, brokerage and licensing costs, and how much cash remains if volumes are low."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "Lender software can flag missing information and Fannie Mae DU can produce an assessment and findings for covered workflows. Real estate tools can filter listings and approved writing tools can help draft a summary. The lender must verify the evidence and make its own decisions under its rules. The agent checks property claims, client permissions and documents against the actual transaction. An output from a tool cannot establish party approval or credit readiness."
+    },
+    {
+      "id": "timing",
+      "question": "Can closing move earlier once a new date is signed?",
+      "answer": "It may, if the financing and other requirements can be met for that date. For covered mortgages, the creditor checks disclosure timing and its own readiness separately. Ask about the exact conditions and responsible reviewer. The lender’s target, the parties’ agreement and the final closing confirmation are useful as distinct milestones."
+    },
+    {
+      "id": "fit",
+      "question": "Which route gives me more practice evaluating evidence?",
+      "answer": "Lender work is a direct route if you want to evaluate applications and work on credit files. Agent work gives more contact with property and client decisions. Read the actual job description for time spent originating, verifying documents, showing property or negotiating. A junior role that spends most of the day following leads can look very different from one that practices the core work you want."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occ",
+      "title": "Occupations and U.S. employee wages",
+      "links": [
+        {
+          "label": "O*NET loan officer tasks",
+          "href": "https://www.onetonline.org/link/summary/13-2072.00#Tasks"
+        },
+        {
+          "label": "O*NET real estate sales agent tasks",
+          "href": "https://www.onetonline.org/link/summary/41-9022.00#Tasks"
+        },
+        {
+          "label": "May 2025 loan officer annual percentiles",
+          "href": "https://www.onetonline.org/link/localwages/13-2072.00"
+        },
+        {
+          "label": "May 2025 real estate sales agent annual percentiles",
+          "href": "https://www.onetonline.org/link/localwages/41-9022.00"
+        },
+        {
+          "label": "BLS loan officer entry and work",
+          "href": "https://www.bls.gov/ooh/business-and-financial/loan-officers.htm"
+        },
+        {
+          "label": "BLS sales agent entry, earnings and work",
+          "href": "https://www.bls.gov/ooh/sales/real-estate-brokers-and-sales-agents.htm"
+        },
+        {
+          "label": "BLS May 2025 wage methodology",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "loan",
+      "title": "Mortgage process and rules",
+      "links": [
+        {
+          "label": "CFPB Regulation G registration",
+          "href": "https://www.consumerfinance.gov/rules-policy/regulations/1007/103/"
+        },
+        {
+          "label": "CFPB Regulation H licensing",
+          "href": "https://www.consumerfinance.gov/rules-policy/regulations/1008/103/"
+        },
+        {
+          "label": "CFPB Regulation Z timing",
+          "href": "https://www.consumerfinance.gov/rules-policy/regulations/1026/19/"
+        },
+        {
+          "label": "CFPB Regulation Z originator compensation",
+          "href": "https://www.consumerfinance.gov/rules-policy/regulations/1026/36/"
+        },
+        {
+          "label": "CFPB Loan Estimate",
+          "href": "https://www.consumerfinance.gov/owning-a-home/loan-estimate/"
+        },
+        {
+          "label": "CFPB Closing Disclosure",
+          "href": "https://www.consumerfinance.gov/owning-a-home/closing-disclosure/"
+        },
+        {
+          "label": "CFPB closing disclosure timing",
+          "href": "https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-if-i-do-not-get-a-closing-disclosure-three-days-before-my-mortgage-closing-en-1911/"
+        },
+        {
+          "label": "Fannie Mae Desktop Underwriter guide",
+          "href": "https://selling-guide.fanniemae.com/sel/b3-2-01/general-information-du"
+        }
+      ]
+    },
+    {
+      "id": "state",
+      "title": "State licensing and transaction practice",
+      "links": [
+        {
+          "label": "California DRE salesperson steps",
+          "href": "https://www.dre.ca.gov/files/pdf/StepstoGetlicensed.pdf"
+        },
+        {
+          "label": "California DRE MLO endorsement",
+          "href": "https://www.dre.ca.gov/Licensees/MLOLicense.html"
+        },
+        {
+          "label": "New York DOS salesperson license",
+          "href": "https://dos.ny.gov/real-estate-agent"
+        },
+        {
+          "label": "New York DFS mortgage industry",
+          "href": "https://www.dfs.ny.gov/apps_and_licensing/mortgage_companies"
+        },
+        {
+          "label": "NAR written buyer agreement guidance",
+          "href": "https://www.nar.realtor/the-facts/written-buyer-agreements-101"
+        }
+      ]
+    }
+  ]
+}

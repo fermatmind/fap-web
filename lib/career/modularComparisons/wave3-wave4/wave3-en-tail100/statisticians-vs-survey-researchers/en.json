@@ -1,0 +1,623 @@
+{
+  "pairId": "statisticians-vs-survey-researchers",
+  "locale": "en",
+  "title": "Statisticians vs. Survey Researchers: What Can You Publish When Response Is Uneven?",
+  "description": "Compare designing a defensible estimate with designing and running the survey that supplies it. Try one side of a mock release in five minutes.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A questionnaire dashboard shows stronger reported satisfaction from one group, even though that group returned fewer questionnaires. A second problem appears in the paper form: a routing instruction may have kept eligible people from seeing a question. The statistician asks how the target estimate would change under different assumptions and whether it supports publication. The survey researcher checks how the question was asked and which eligible people could have supplied an answer. Both may analyze data or help design the sample. What differs is the work the reviewer asks you to defend. A statistician may explain how uncertainty, missing data and weights affect the estimate. A survey researcher may explain why a version change is justified and how responses collected under the old version will be identified.",
+    "roleA": {
+      "badgeTitle": "Statisticians",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Statistical analyst, mathematical statistician",
+      "keywords": "Estimands, sampling variation, modeling, validation"
+    },
+    "roleB": {
+      "badgeTitle": "Survey Researchers",
+      "riasecLabel": "Holland ICE",
+      "aliases": "Survey methodologist, survey researcher",
+      "keywords": "Questionnaires, recruitment, fieldwork, coverage and response"
+    },
+    "interviewBoundaryTitle": "Find out what you would own",
+    "interviewBoundaryQuestions": [
+      "Would I own the analysis plan and justify how the answer changes when a subgroup responds less often?",
+      "Would I own a questionnaire test, field monitoring and an instrument correction when some eligible people never see an item?"
+    ],
+    "riasecBoundaryNote": "The Holland codes describe possible interests. They tell you which activities you may want to explore. Work samples, training and employer requirements establish readiness and eligibility."
+  },
+  "topology": {
+    "title": "From an instrument to a result",
+    "summary": "The survey researcher makes collection and its limits visible. The statistician makes the proposed inference and its assumptions visible. Both jobs need a versioned record to tell which conclusions can travel.",
+    "ariaLabel": "Statisticians and Survey Researchers handoff diagram",
+    "leftZoneTitle": "Statisticians",
+    "leftSteps": [
+      {
+        "title": "Define the estimand",
+        "detail": "Write what population, period and outcome the analysis aims to describe. Identify the denominator and whether the data actually represent the chosen target."
+      },
+      {
+        "title": "Stress-test the analysis",
+        "detail": "Check how weights, missing values and design choices affect an estimate. A sensitivity calculation can be useful even when a confidence interval is unavailable."
+      },
+      {
+        "title": "Control interpretation",
+        "detail": "Give the statistical reviewer results, reproducible inputs, assumptions and limitations. Call for a narrower release if the evidence supports less than the original statement."
+      }
+    ],
+    "centerZoneTitle": "The versioned survey file",
+    "upperBridge": {
+      "title": "Estimate requirements",
+      "line1": "Send the target outcome, denominator and assumptions that need field evidence.",
+      "line2": "Identify which missing values could change interpretation."
+    },
+    "lowerBridge": {
+      "title": "Collection evidence",
+      "line1": "Return disposition definitions, frame coverage and questionnaire version.",
+      "line2": "Flag eligible respondents who may not have seen the item."
+    },
+    "rightZoneTitle": "Survey Researchers",
+    "rightSteps": [
+      {
+        "title": "Build the instrument",
+        "detail": "Choose collection modes and operational definitions, then plan question wording, order, routing and testing. Check the instrument against target cases."
+      },
+      {
+        "title": "Inspect collection",
+        "detail": "Review eligibility, response and question paths by mode or sample group. Keep skipped-by-design records separate from missing answers where the documentation supports it."
+      },
+      {
+        "title": "Deliver a method record",
+        "detail": "Give the research lead a traceable instrument and fieldwork record with deviations, revision rules and unresolved coverage problems."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Whose work changes when an answer comes back blank?",
+    "summary": "A blank entry can raise an estimation question, an instrument question or both. These specialties work through different artifacts to determine what happened.",
+    "roleAColumn": "Statisticians",
+    "roleBColumn": "Survey Researchers",
+    "expandButtonLabel": "Show Errors to distinguish, Employers and cycles, Switching responsibilities",
+    "collapseButtonLabel": "Hide additional work dimensions",
+    "rows": [
+      {
+        "id": "dimension-0",
+        "dimension": "Core work product",
+        "roleA": "A methods plan, analysis notebook, estimate table and uncertainty statement. The records let a peer rerun an estimate and identify which assumptions could change it.",
+        "roleB": "A questionnaire, testing record, sample or recruitment specification and fieldwork report. The pack lets a reviewer connect a response or missing answer to the version, mode and intended population.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-1",
+        "dimension": "Decision boundary",
+        "roleA": "Choose or recommend the modeling approach, estimand and how much to claim from a result. The statistical reviewer may approve release or request a different sensitivity check.",
+        "roleB": "Design and verify how questions reach people. The survey lead may approve a change to question flow or collection. Approval of a form revision leaves the published estimate subject to statistical review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "First-line tools",
+        "roleA": "R, SAS or other statistical packages can implement weights, simulation, uncertainty estimates and reproducible analysis. A codebook explains whether blanks mean missing or outside the question universe.",
+        "roleB": "A questionnaire platform, CATI or web instrument, case disposition codes, field dashboard and revision notes support collection. Add cognitive testing or a routing test before relying on a revised path.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Work setting and cost",
+        "roleA": "Federal statistics, research and quality teams can involve extended modeling and peer review. A result can still be withheld after weeks of analysis because a key design element is unknown.",
+        "roleB": "Research vendors, public agencies and academic groups can involve field schedules, version testing and calls about participation gaps. A small wording change may require a round of testing and a separate documentation trail.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Training and entry evidence",
+        "roleA": "BLS's Mathematicians and Statisticians handbook describes a master’s as typical for statisticians, with a bachelor’s sufficient for some entry jobs. Show a reproducible estimator comparison with a documented assumption and its effect.",
+        "roleB": "BLS lists a master’s as typical for survey researchers and says some entry roles accept a bachelor’s. Show a two-path questionnaire pilot, a version-specific routing defect and a proposed test to verify a correction.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Errors to distinguish",
+        "roleA": "An unstable estimate may come from sample size, unequal selection, design effects or incorrect assumptions. Separate sampling variation from potential bias and record the limits of the diagnostics.",
+        "roleB": "A low item completion count can reflect routing, item refusal, mode or wording. Record whether the item was displayed and who was eligible before calling it refusal.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Employers and cycles",
+        "roleA": "Compare government statistics, university research and quantitative product or quality research. Ask which analyses go into formal release, how long peer review takes and how reanalysis is budgeted.",
+        "roleB": "Compare survey institutes, polling organizations, market research and state health surveys. Ask which projects have seasonal fieldwork and how much of the role is questionnaire design versus vendor coordination.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Switching responsibilities",
+        "roleA": "Survey operations experience can reveal how weighting assumptions arise. A move into statistics adds model diagnostics, design-based reasoning and taking responsibility for uncertainty.",
+        "roleB": "Statistical skill helps diagnose differential response. A move into survey research adds instrument ownership, respondent-centered testing and quality checks on how the data were collected.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The numbers and the questionnaire disagree",
+    "summary": "A release team has different response patterns by group. A paper form might have skipped an item for eligible people. The issue is open when the review starts.",
+    "triggerLabel": "Two things to document: ",
+    "triggerBody": "The team can compute what appeared in returned records. It cannot automatically decide why someone did not see an item or estimate the population outcome from these counts.",
+    "triggerCaveat": "The case is a simulation of statistical and instrument review with assigned editors. Its calculations describe the provided records.",
+    "rows": [
+      {
+        "stage": "Define evidence for the estimate",
+        "roleLabel": "Statisticians",
+        "tone": "roleA",
+        "verifiedFacts": "Response and item counts support a descriptive comparison. A different mix of respondent groups can change the combined percentage.",
+        "openGaps": "Design weights, validated missingness and sampling variance information are absent.",
+        "actionAndApproval": "The statistician drafts a limited analysis and a sensitivity check. A statistical lead approves any release wording after seeing the underlying evidence."
+      },
+      {
+        "stage": "Define evidence for the instrument",
+        "roleLabel": "Survey Researchers",
+        "tone": "roleB",
+        "verifiedFacts": "The version history shows a suspected mismatch in the form’s branch instruction. Some eligible response paths may be incomplete.",
+        "openGaps": "The lead needs a reproduction showing the affected version, eligible paths and whether the question displayed or was skipped.",
+        "actionAndApproval": "The survey researcher prepares a test result and revision proposal. The survey lead approves any replacement wording and how to identify older records."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Evidence to close both holds",
+    "recoveryAcceptanceCriteria": "The estimate needs a documented denominator, appropriate design or weighting information and a stated treatment of unresolved missingness. The form needs an accepted version and a result showing exactly which eligible paths display the item. Review the two independently before a combined release.",
+    "defenseLayerNote": "A questionnaire fix can improve future collection without recovering a past missing answer. The analysis has to retain the break in the record."
+  },
+  "payAndCerts": {
+    "title": "National pay and the cost of moving into methods work",
+    "summary": "These rows are national wage categories for the two occupations. Sector, appointment term and responsibility for release matter to an actual offer.",
+    "salaryHeading": "National pay and your five-year cash flow",
+    "salaryBody": "The May 2025 U.S. Survey Researchers P90 of $130,860 is higher than the Statisticians median of $105,650 and lower than the Statisticians P75 of $141,490. National BLS OEWS annual P10, P25, P50, P75 and P90 are $64,000, $82,220, $105,650, $141,490 and $174,050 for exact Statisticians (15-2041), and $39,260, $51,270, $69,460, $99,760 and $130,860 for exact Survey Researchers (19-3022). The figures use annual U.S. dollars and cover employee gross straight-time wages in the same national period. Benefits, overtime premiums and shift differentials are excluded, and self-employment is outside the survey. The $36,190 gap between medians describes the two reporting groups without adjusting for local market, sector or contract.\n\nAn analyst’s base pay may come from a recurring salaried position with internal grades or a time-limited research study. A survey researcher may have a similar base structure but face more fixed collection deadlines and coordination duties. Ask how methods ownership, responsibility for a release or vendor quality and instrument decisions enter promotion. Include paid testing time, appointment renewal and any separate travel costs. Consulting earnings involve billing, benefits and nonbillable time, which need their own comparison.\n\nPut two offers into the same city and five-year starting window. Count paid work or an assistantship, net tuition after grants, foregone hours, debt interest, commute and gaps between funded projects. Compare salary with a salary, and count hourly work only for the weeks it is guaranteed. Include retirement and health benefits separately. Test a degree route with realistic completion and hiring dates against a paid research role that starts sooner. A later salary is useful only in the months or years the evidence supports.",
+    "certs": [
+      {
+        "name": "ASA voluntary statistical accreditation",
+        "officialScope": "The American Statistical Association offers voluntary peer accreditation through published criteria for training, experience and professional practice.",
+        "workplaceBoundary": "PStat can document experience in an employer or project context. The project defines who may approve an analysis or release.",
+        "verificationTips": "Check the ASA criteria and whether the opening values this credential or an independent methods review.",
+        "officialLinks": [
+          {
+            "label": "ASA Guidelines for Voluntary Professional Accreditation",
+            "href": "https://www.amstat.org/asa/files/pdfs/accreditation/Guidelines.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "name": "California and New York collection examples",
+        "officialScope": "The UCLA California Health Interview Survey describes stratified address-based sampling and multiple collection modes. New York State DOH's 2021 overview describes landline and cellular BRFSS coverage.",
+        "workplaceBoundary": "For California CHIS-style work, an instrument lead checks web and phone behavior alongside the address frame. In New York BRFSS work, document the telephone sample and question context. These are program designs, with hiring and research obligations set separately.",
+        "verificationTips": "Read the specific methods and determine who accepts instrument tests and who signs off on estimates.",
+        "officialLinks": [
+          {
+            "label": "UCLA California Health Interview Survey methods",
+            "href": "https://healthpolicy.ucla.edu/our-work/california-health-interview-survey-chis/access-chis-data/resources"
+          },
+          {
+            "label": "New York State DOH 2021 BRFSS overview",
+            "href": "https://health.data.ny.gov/api/views/tt9h-ik5c/files/2ebb1c42-cf39-4f91-9d9f-b3903b8e8e8d?download=true&filename=NYSDOH_BRFSS_Overview_2021.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "name": "Disclosure and professional practice",
+        "officialScope": "AAPOR disclosure guidance addresses the evidence readers should have when interpreting a published survey. BLS distinguishes survey research certificates from occupational licensing.",
+        "workplaceBoundary": "A team can require a methods note or ethics training. Read what the sponsor expects before assuming a certificate satisfies instrument or release review.",
+        "verificationTips": "Compare the organization's stated review procedure with the public disclosure checklist.",
+        "officialLinks": [
+          {
+            "label": "AAPOR Disclosure Standards",
+            "href": "https://aapor.org/standards-and-ethics/disclosure-standards/"
+          },
+          {
+            "label": "BLS Survey Researchers",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/survey-researchers.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Bring concrete questions to the offer call",
+    "interviewChecklistQuestions": [
+      {
+        "label": "First artifact",
+        "question": "Would I own an estimand and sensitivity note, or write and test a form revision? What gets reviewed first?"
+      },
+      {
+        "label": "Pay and deadlines",
+        "question": "Who approves time and expense for late field changes, and how much of the role is funded next year?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test the judgment, then check the calendar",
+    "summary": "Choose the work samples you genuinely want to produce and verify the schedule separately.",
+    "skillsHeading": "Skills you want to practice",
+    "skillsOptions": [
+      {
+        "id": "option-0",
+        "label": "Separate two denominators",
+        "summary": "Compare a completion rate and an outcome among completed cases. Write both as explicit fractions so another person can check the units.",
+        "interviewQuestions": [
+          "Which denominators are documented for every public release here?"
+        ]
+      },
+      {
+        "id": "option-1",
+        "label": "Audit query routing",
+        "summary": "Write down which eligible path sees the item and which path bypasses it. Give an expected result for each without redesigning the whole form.",
+        "interviewQuestions": [
+          "Can I see the test artifacts retained when a questionnaire version changes?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "label": "Write a short limitation",
+        "summary": "Name the missing design or measurement detail that could change how you read an estimate. Give the next test that addresses it.",
+        "interviewQuestions": [
+          "What uncertainty statements require review and who signs them off?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you’re willing to accept",
+    "conditionsOptions": [
+      {
+        "id": "option-0",
+        "label": "Long quantitative reviews",
+        "summary": "You may spend days reproducing small differences and explaining a model to someone who needs a direct answer. Ask how peer feedback is delivered and tracked.",
+        "interviewQuestions": [
+          "How many reviewers can require changes before the first release?"
+        ]
+      },
+      {
+        "id": "option-1",
+        "label": "Fieldwork and deadline changes",
+        "summary": "Collection review can concentrate around questionnaire launches or follow-up periods. Learn how work changes when a new mode or revision arrives late.",
+        "interviewQuestions": [
+          "How much of my week is planned in advance and what changes during collection?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "label": "Funding or audience pressure",
+        "summary": "A sponsor may want an answer before quality review is complete. Check who can revise release timing and whether the project provides funding for further review.",
+        "interviewQuestions": [
+          "Who decides to narrow the claim or move the delivery date?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Would I own the analysis plan and justify how the answer changes when a subgroup responds less often?",
+      "Would I own a questionnaire test, field monitoring and an instrument correction when some eligible people never see an item?"
+    ],
+    "crossTrackNote": "The strongest clue is which document you want to defend yourself: the estimate and its assumptions, or the instrument and field record that made the estimate possible.",
+    "offlinePrintHint": "Keep a paper copy of the questions you selected and add the answer or artifact you receive."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes before a survey release",
+    "summary": "Choose one five-minute paper track. The Census material anchors field names and analysis practice. Use only the synthetic record below.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Census Statistical Quality Standards, E1 Analyzing Data",
+        "href": "https://www2.census.gov/about/policies/quality/quality-standards.pdf#page=120"
+      },
+      {
+        "label": "Census 2025 ACS English paper questionnaire",
+        "href": "https://www2.census.gov/programs-surveys/acs/methodology/questionnaires/2025/quest25.pdf"
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Packet T3, 2 p.m. release review. Invited: 50 in each group. A returned 40 forms with 20 yes. B returned 20 forms with 15 yes. Counts use valid answers on returned forms. No population group proportions, weights or variance inputs are supplied. "
+      },
+      {
+        "text": "An unverified paper routing defect may have hidden the item for eligible people. Named roles: statistician drafts the analysis and the stats lead approves release wording. Survey researcher drafts the instrument test and the survey lead approves revisions."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Check the estimate",
+      "instruction": "Compute overall yes among observed respondents and an equal-group sensitivity using the two observed group proportions. Say what can be released."
+    },
+    "taskB": {
+      "title": "Track B · Check the questionnaire",
+      "instruction": "Compute return rates and describe the test needed to trace the suspected routing defect. Name the evidence needed to accept a revision."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Record T3, the 2 p.m. deadline and that the paper defect and population design inputs are unverified or missing.",
+      "Common: Name both draft owners and both approving leads.",
+      "Track A: Compute 35 of 60, about 58.3%, and the equal-group scenario of 62.5%.",
+      "Track A: Scope the first to observed answers and the second to a sensitivity assumption, with no population estimate or confidence interval.",
+      "Track B: Compute A’s 80% and B’s 40% return rates using 50 invitations each.",
+      "Track B: Compare an eligible and deliberately ineligible path in the same paper version, preserving the evidence and approval gate."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "T3, 2 p.m. The observed yes share is 35 of 60, about 58.3%. Equal weighting of group yes shares, 50% and 75%, gives 62.5% as a sensitivity check. Neither supports a population estimate or confidence interval with group shares, design weights and variance inputs missing. The paper routing defect is unverified. The statistician drafts this analysis for the stats lead to approve release wording. The survey researcher drafts the instrument test and the survey lead approves revisions.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "T3, 2 p.m. Return rates are A: 40 of 50 or 80%, and B: 20 of 50 or 40%. The paper defect is unverified and population shares, weights and variance inputs are missing. Test an eligible and intentionally ineligible path on the same paper version and preserve versions and observed display results. The survey researcher drafts the test and the survey lead approves any revision after seeing it. The statistician drafts the analysis, and the stats lead approves release wording."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Choose one tool that helps you decide whether you want to own the estimate, own the survey that produced it or compare a neighboring role.",
+    "profileLinksLabel": "Read the individual job profiles",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Use this if the two jobs both sound plausible and you want language for the activities you prefer. Focus on the kinds of work you would seek out without an assignment.",
+        "purposeHint": "Start with interests",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-test",
+        "badge": "Check work preferences",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Test",
+        "description": "Use this if the tasks appeal to you but the review cadence, schedule or work setting may change your decision. Identify the conditions you would need to do the work consistently.",
+        "purposeHint": "Check work conditions",
+        "ctaLabel": "Explore work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Career Comparison",
+        "description": "Use this if a different role came up in your search. Put that role next to your current favorite and compare the outputs you would be accountable for.",
+        "purposeHint": "Compare a different pair",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record an action",
+        "meta": "Exploration worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Use this if you already know which employer or job to investigate. Record the posting, one concrete question and the evidence that would help you decide.",
+        "purposeHint": "Record the next conversation",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinks": [
+      {
+        "label": "Statisticians",
+        "href": "/en/career/jobs/statisticians"
+      },
+      {
+        "label": "Survey Researchers",
+        "href": "/en/career/jobs/survey-researchers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "overlap",
+      "question": "Can the same person design the survey and analyze it?",
+      "answer": "Yes. Smaller research teams can combine instruments and analysis. The work still needs different checks: what each participant was asked, what a blank means and what the estimate can support. Ask who would review each artifact if you prepare both. That tells you whether a role is mainly running a survey, developing an estimator or carrying both responsibilities."
+    },
+    {
+      "id": "pay",
+      "question": "How can I see whether a role offers growth into methods work?",
+      "answer": "Start with guaranteed salary, hourly or term pay and extra work rules. Ask which responsibilities move the role up a grade, such as setting an estimand, approving an inference, owning instrument testing or monitoring nonresponse. Request a redacted output and identify which judgment you would make after onboarding. If you only export standard tables or enter questionnaire changes for another methodologist, check what work you can grow into. Compare same-city offers after tuition, paid months, benefit dates and review timing."
+    },
+    {
+      "id": "inference",
+      "question": "Can I weight a sample to fix low response?",
+      "answer": "Weights can adjust for known selection and observed response patterns under assumptions. They cannot prove that unobserved outcomes look like observed ones. A statistician can test credible scenarios and describe how conclusions move. A survey researcher can investigate recruitment, mode and question paths to explain what is missing. Both records matter before treating an adjusted number as a population result."
+    },
+    {
+      "id": "states",
+      "question": "Do the California and New York examples use the same survey design?",
+      "answer": "Check the individual program. UCLA’s California Health Interview Survey uses a geographically stratified address-based design with web and phone collection. New York DOH’s 2021 BRFSS overview documents landline and cellular coverage, and excludes adults in group homes or congregate settings. Those are different design contexts. A recruiter can use the words population survey for both, so ask which frame and mode you would actually work with."
+    },
+    {
+      "id": "test",
+      "question": "Can a sound analysis compensate for a faulty question path?",
+      "answer": "First establish which people saw the item and whether the old version can still be identified. Some data can support a narrower estimate after a documented analysis. A present-day correction does not add information about people who never saw the earlier question. Keep the version boundary visible and disclose the resulting limits."
+    },
+    {
+      "id": "automation",
+      "question": "What can AI and survey software do in 2026?",
+      "answer": "Use statistical software to run a documented model and an instrument test suite to check planned paths. A language model can suggest potential wording variations in an approved environment. A person still verifies interpretation, representativeness and allowed disclosure, and a designated reviewer accepts a revised instrument or release. Start from a verified source and retain the versions behind any generated summary."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Role, qualification and national pay",
+      "links": [
+        {
+          "label": "O*NET Statisticians",
+          "href": "https://www.onetonline.org/link/summary/15-2041.00"
+        },
+        {
+          "label": "O*NET Survey Researchers",
+          "href": "https://www.onetonline.org/link/summary/19-3022.00"
+        },
+        {
+          "label": "BLS Mathematicians and Statisticians",
+          "href": "https://www.bls.gov/ooh/math/mathematicians-and-statisticians.htm"
+        },
+        {
+          "label": "BLS Survey Researchers",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/survey-researchers.htm"
+        },
+        {
+          "label": "Statisticians national wage table",
+          "href": "https://www.onetonline.org/link/localwages/15-2041.00"
+        },
+        {
+          "label": "Survey Researchers national wage table",
+          "href": "https://www.onetonline.org/link/localwages/19-3022.00"
+        },
+        {
+          "label": "BLS OEWS FAQ, wage and employee definitions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        },
+        {
+          "label": "BLS May 2025 OEWS Survey Methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "BLS Percentile Wages",
+          "href": "https://www.bls.gov/oes/oes_perc.htm"
+        },
+        {
+          "label": "ASA Guidelines for Voluntary Professional Accreditation",
+          "href": "https://www.amstat.org/asa/files/pdfs/accreditation/Guidelines.pdf#page=1"
+        },
+        {
+          "label": "AAPOR Disclosure Standards",
+          "href": "https://aapor.org/standards-and-ethics/disclosure-standards/"
+        }
+      ]
+    },
+    {
+      "id": "method",
+      "title": "Public instruments and methods",
+      "links": [
+        {
+          "label": "Census Statistical Quality Standards, E1 Analyzing Data",
+          "href": "https://www2.census.gov/about/policies/quality/quality-standards.pdf#page=120"
+        },
+        {
+          "label": "Census Statistical Quality Standard A2",
+          "href": "https://www.census.gov/about/policies/quality/standards/standarda2.html"
+        },
+        {
+          "label": "Census Questionnaire Testing and Evaluation Methods",
+          "href": "https://www.census.gov/about/policies/quality/standards/appendixa2.html"
+        },
+        {
+          "label": "Census 2025 ACS English paper questionnaire",
+          "href": "https://www2.census.gov/programs-surveys/acs/methodology/questionnaires/2025/quest25.pdf"
+        },
+        {
+          "label": "Census Bureau ACS Design and Methodology Report",
+          "href": "https://www.census.gov/programs-surveys/acs/methodology/design-and-methodology.html"
+        },
+        {
+          "label": "Census ACS Response Rates Definitions",
+          "href": "https://www.census.gov/programs-surveys/acs/methodology/sample-size-and-data-quality/response-rates-definitions.html"
+        },
+        {
+          "label": "UCLA California Health Interview Survey methods",
+          "href": "https://healthpolicy.ucla.edu/our-work/california-health-interview-survey-chis/access-chis-data/resources"
+        },
+        {
+          "label": "New York State DOH 2021 BRFSS overview",
+          "href": "https://health.data.ny.gov/api/views/tt9h-ik5c/files/2ebb1c42-cf39-4f91-9d9f-b3903b8e8e8d?download=true&filename=NYSDOH_BRFSS_Overview_2021.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Portfolio sources",
+      "links": [
+        {
+          "label": "Census Bureau ACS Design and Methodology Report",
+          "href": "https://www.census.gov/programs-surveys/acs/methodology/design-and-methodology.html"
+        },
+        {
+          "label": "Census Statistical Quality Standards, E1 Analyzing Data",
+          "href": "https://www2.census.gov/about/policies/quality/quality-standards.pdf#page=120"
+        },
+        {
+          "label": "Census 2025 ACS English paper questionnaire",
+          "href": "https://www2.census.gov/programs-surveys/acs/methodology/questionnaires/2025/quest25.pdf"
+        },
+        {
+          "label": "Census Questionnaire Testing and Evaluation Methods",
+          "href": "https://www.census.gov/about/policies/quality/standards/appendixa2.html"
+        },
+        {
+          "label": "Census ACS Response Rates Definitions",
+          "href": "https://www.census.gov/programs-surveys/acs/methodology/sample-size-and-data-quality/response-rates-definitions.html"
+        },
+        {
+          "label": "UCLA California Health Interview Survey methods",
+          "href": "https://healthpolicy.ucla.edu/our-work/california-health-interview-survey-chis/access-chis-data/resources"
+        },
+        {
+          "label": "New York State DOH 2021 BRFSS overview",
+          "href": "https://health.data.ny.gov/api/views/tt9h-ik5c/files/2ebb1c42-cf39-4f91-9d9f-b3903b8e8e8d?download=true&filename=NYSDOH_BRFSS_Overview_2021.pdf#page=2"
+        }
+      ],
+      "requiresPlugin": "thirtyDay"
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Four weeks of methods artifacts",
+    "summary": "Work from public documents or the complete synthetic numbers. Keep the method, version and expected result visible to an independent reader.",
+    "tracks": [
+      {
+        "id": "portfolio-0",
+        "title": "Statisticians",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 · Write an estimand",
+            "deliverable": "Use ACS 2024 design Chapter 4, Sample Design and Selection. For synthetic data on 30 responding addresses in one district during May, write distinct estimands for responding addresses and all addresses in the district. Pass when population, unit and period are explicit and no missing district denominator is invented."
+          },
+          {
+            "weekLabel": "Week 2 · Document weighting",
+            "deliverable": "Use ACS 2024 Chapter 11, Weighting and Estimation. For a teaching table one yes with weight 3 and one no with weight 1, compute observed and weighted proportions. Pass with 50% and 75%, both denominators and a note that these are supplied teaching weights."
+          },
+          {
+            "weekLabel": "Week 3 · Edit a precision claim",
+            "deliverable": "Use ACS 2024 Chapter 12 introduction on sampling error. Given two published synthetic estimates of 42% and 45%, no covariance or standard error, draft an uncertainty note. Pass with the 3 percentage-point difference and a separate open question about uncertainty."
+          },
+          {
+            "weekLabel": "Week 4 · Review an analysis record",
+            "deliverable": "Use Census E1, the requirements on analysis documentation. A teaching memo says four of eleven records met its threshold. Add the numerator, denominator, threshold rule given as score at least 5, and missing software version. Pass when the missing item is labeled rather than made up."
+          }
+        ]
+      },
+      {
+        "id": "portfolio-1",
+        "title": "Survey Researchers",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 · Audit who is counted",
+            "deliverable": "Read the English 2025 ACS paper form p1, Start Here. Make a checklist for an example household: a parent at the address, a roommate at the address, and a college student living away. Pass with two included, one excluded and references to the displayed instructions."
+          },
+          {
+            "weekLabel": "Week 2 · Design a cognitive probe",
+            "deliverable": "Use Census Appendix A2, Cognitive Interviews. For a synthetic question asking about ‘regular visits’, write a neutral probe and a revised question with a 30-day period. Pass with the original ambiguity, nonleading probe and clear period."
+          },
+          {
+            "weekLabel": "Week 3 · Plan a mode comparison",
+            "deliverable": "Use the UCLA CHIS Resources description of web and phone and New York DOH BRFSS summary. Draft two checks for comparable question interpretation across web and phone: one on prompts, one on response availability. Pass with an expected test document for each and both original mode references."
+          },
+          {
+            "weekLabel": "Week 4 · Define a field disposition table",
+            "deliverable": "Use Census ACS Response Rates Definitions, discussion of unit nonresponse. Classify synthetic records R1 returned, R2 eligible refusal and R3 vacant verified out of scope. Make an unweighted teaching numerator and denominator. Pass with one return out of two eligible cases, separate from the official ACS rate."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,627 @@
+{
+  "pairId": "procurement-clerks-vs-purchasing-managers",
+  "locale": "zh-TW",
+  "title": "採購助理 vs 採購經理：比價單差一百元，誰決定跟哪一家買？",
+  "shortTitle": "採購助理 vs 採購經理",
+  "description": "用採購助理、採購經理在臺灣的職能、用人、薪資和交期，拆解詢價、採購單、供應風險與核決，再做五分鐘試題。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "兩家都能供貨，便宜一百元的那家週五能交的只有四十個，而門市週五至少要六十件。採購助理把條件寫到同張可查的比價表；採購經理要提出能兼顧到貨和風險的方案，並確認誰能核決。喜歡追詢價、整理採購單及查收件，先看採購助理；願意對供應策略、交期及例外負責，再看採購經理。公司小時可能同一人做兩段，問清最終送簽、對廠商承諾及驗收誰負責。",
+    "roleA": {
+      "badgeTitle": "採購助理",
+      "riasecLabel": "何倫 CER",
+      "aliases": "職缺搜尋可從：採購助理、採購跟單、採購行政",
+      "keywords": "詢價、比價、採購單、收件"
+    },
+    "roleB": {
+      "badgeTitle": "採購經理",
+      "riasecLabel": "何倫 ECS",
+      "aliases": "職缺搜尋可從：採購經理、採購主管、資深採購管理",
+      "keywords": "供應策略、總成本、核決、履約"
+    },
+    "interviewBoundaryTitle": "請雇主拿一份實際詢價或例外來說",
+    "interviewBoundaryQuestions": [
+      "新人能比價與查異常，還是只輸入已決定的採購單？第一份成果誰讀？",
+      "主管有多大核決額度，交期和供應中斷能否替代，何時要再送簽？"
+    ],
+    "riasecBoundaryNote": "何倫碼是本站依職業興趣向量取前三碼，可用來辨認想試的活動；能力、學歷及授權仍以工作證據判斷。"
+  },
+  "topology": {
+    "title": "從同版詢價到供應風險與核決",
+    "summary": "採購助理整理品號、有效期、到貨與費用，回頭核是否同一需求。經理比較總價、急需量及替代供應，將採用理由與適用簽核送出；建議、核決與下單各留版本。",
+    "ariaLabel": "採購助理與採購經理的交接",
+    "leftZoneTitle": "採購助理",
+    "centerZoneTitle": "文件交接",
+    "rightZoneTitle": "採購經理",
+    "leftSteps": [
+      {
+        "title": "統一詢價條件",
+        "detail": "同品號、數量和需要日"
+      },
+      {
+        "title": "釐清不同欄",
+        "detail": "另列運費、到貨與報價有效期"
+      },
+      {
+        "title": "備待核單",
+        "detail": "沒有核決時只交對照及缺口"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "選風險與成本",
+        "detail": "先看需求、缺貨及備援"
+      },
+      {
+        "title": "確認核決層級",
+        "detail": "留下建議、什麼條件才可採用"
+      },
+      {
+        "title": "交實際執行",
+        "detail": "同意後才按授權下單及追交付"
+      }
+    ],
+    "upperBridge": {
+      "title": "交來源可查的報價",
+      "line1": "價格、交期與運費",
+      "line2": "公司尚未承諾的狀態"
+    },
+    "lowerBridge": {
+      "title": "回優先條件及方案",
+      "line1": "建議理由與待核欄",
+      "line2": "交期、合約及驗收承辦"
+    }
+  },
+  "matrix": {
+    "title": "比較八種工作差異",
+    "summary": "比較的是臺灣公司內部採購分工。政府表單可用來理解文件責任，民間雇主仍按自身流程、核決額度及契約來分工。",
+    "roleAColumn": "採購助理",
+    "roleBColumn": "採購經理",
+    "expandButtonLabel": "展開其餘 3 項",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "主要交件",
+        "roleA": "收需求、建詢價表、對品號、交期、付款或運費，再依核決結果建採購單。到貨後協助追缺件、錯單、退換或發票。",
+        "roleB": "按需求和庫存訂供應策略、備援與成本目標，把比價摘要、交期風險和替代供應寫成決策備忘，配合同組談判與核決。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "向誰負責",
+        "roleA": "對內和使用部門、倉庫、會計確認原件及數量；對外可詢問報價、交期與資料，不能未經授權代公司承諾。",
+        "roleB": "和財務、需求單位、品質及供應商協商條件。決定權若在上級或評選程序，經理交建議及風險，保留正式決定。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "學歷和經驗",
+        "roleA": "採購助理的對應職能基準列依組織規範協助採購及管理資料。開展電子的助理缺列高中職、專科或大學、經驗不拘；日月鑫樣本列高中、無經驗可。待遇與詢價跟單責任看該次公告。",
+        "roleB": "採購主管 V4 建議大專以上加五年、或大學以上加三年採購經歷；豆府採購經理列至少五年相關經驗；頁面學歷欄與附加資格的大學要求不一致，面談查哪一欄適用。餐飲、食品或類似經驗為優先。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "一線工具",
+        "roleA": "ERP 採購單、詢價比較表、到貨／收貨佐證、Power Query 多欄配對。記錄報價 revision、未確認量及需要日，確保例外能訂正。",
+        "roleB": "用供應商分層、採購支出分類、總成本和交付表，將不同交期與成本情境一起呈現。儀表板當資料證據，核決與談妥的合約另留。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "便宜不等於適用",
+        "roleA": "採購表先核品號、幣別、稅與運費，以及是否同一批量和交期。尚未報價或未確認的金額都不能當零。",
+        "roleB": "用可交付量、時點、品質約束與總價考量。低報價若無法達需求，提出替代或分批的選項，沒有權批時不能擅改運送時點。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "驗收與履約",
+        "roleA": "把實際到貨、入庫、缺件、退補與發票分開登。辦政府採購另依機關分工，協助整理不代表能主持驗收。",
+        "roleB": "追交付、品質和付款條件，設誰來驗及何時追。經理核價也不等於完成實物或合約成果的驗收。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "下一層工作",
+        "roleA": "從助理累積例外修正、資料原單及比價理由。要轉主管，除追單外補供應商開發、需求預估與可接受的替代方案。",
+        "roleB": "要確保團隊接得住：分配追件、談判、品質與交付責任，留決策紀錄。資深主管仍要說明價格背後的供應落差。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "半年工作代價",
+        "roleA": "缺貨時要向倉儲及供應商重查同一交期，時間花在跟單與回找原單。若想先學核心採購，確認是否能接選供應商或比較方案。",
+        "roleB": "遇缺貨、品質與預算相衝會被催決定，還要對失敗方案說得清。只有職稱或管理責任但沒有核決或可核資料，容易變成單純追責人。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "便宜的一家不夠週五到貨",
+    "summary": "情境模擬。兩份報價均送達，交易仍在比較。助理要整理書面證據，經理要給出符合需求的選擇。",
+    "triggerLabel": "同規格一百個，週五至少六十個：",
+    "triggerBody": "星期三十時，文件盒一百個。甲每個 180 元加運費 900 元，週五可交四十個，其餘下週。乙每個 190 元含運，週五可交一百個。兩報價同規格、同稅基均有效。尚未核決也未下單。",
+    "triggerCaveat": "品項、費用、日期與公司權責均為自編。沒有真的詢價、談判或下單。",
+    "rows": [
+      {
+        "stage": "備妥比價",
+        "roleLabel": "採購助理",
+        "tone": "roleA",
+        "verifiedFacts": "甲含運 18,900 元、乙含運 19,000 元。",
+        "openGaps": "有效報價可讀，沒有任何已核採購單。",
+        "actionAndApproval": "保留來源及交期，交採購經理審。"
+      },
+      {
+        "stage": "明確供應風險",
+        "roleLabel": "採購經理",
+        "tone": "roleB",
+        "verifiedFacts": "甲週五四十，少二十；乙一百符合需求。",
+        "openGaps": "主管可建議，預算權責人尚未核決。",
+        "actionAndApproval": "建議乙，送預算權責人，待核後由授權承辦下單。"
+      },
+      {
+        "stage": "核對下一次狀態",
+        "roleLabel": "文件承辦",
+        "tone": "roleA",
+        "verifiedFacts": "現為已報價；可用但尚待核決。",
+        "openGaps": "交貨及驗收均未發生。",
+        "actionAndApproval": "核決後使用同版採購單，待收到到貨證據再更新履約。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "什麼時候才可下單及登記收貨？",
+    "recoveryAcceptanceCriteria": "先取得同版需求、運費和交期。預算權責人核先後，授權承辦依同一版下單；到貨與驗收必須另等相應文件，不能由報價直接寫成已採購。",
+    "defenseLayerNote": "收到報價後可以提出建議。預算核決、下單、收貨和驗收在系統或表格要各有狀態。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資與資格怎麼看？",
+    "summary": "臺灣採購員有受僱職類。公開調查按主管職等列統計，採購經理沒有獨立一列。",
+    "salaryHeading": "採購員廣組和中階經理廣組，分開讀取",
+    "salaryBody": "勞動部 114 年職類別薪資調查詳細表 3 採購員，114 年 7 月平均經常性薪資 47,231 元、113 年全年均在職者平均薪資所得 69.5 萬元；表 9 批發業子欄 46,178 元、63.0 萬元。表 3 中階主管（經理）為 98,774 元、162.5 萬元；表 9 批發業子欄 98,315 元、148.9 萬元。主管組跨多部門，採購員也包含不同職級，各有統計期間，不能用差額估同城升遷加薪或換算美國職稱。\n\n助理書面待遇拆底薪、保證月數、值勤及加班，跟料、急單和差旅按實際安排；主管再問部門績效、個人獎金、節省金額怎麼計，以及領取或返還條件。公司列供應商付款或採購預算不能混到報酬，固定與浮動依契約及獎金制度。\n\n同城同級的書面錄用先對齊保證年額、工時及待命，再把年終和實際達標情境另估。查是否能從只登採購單走到短缺、比價及供應風險，主管是否負責策略或僅追時限。若採購品類和供應權限不同，不拿同一職名替代責任差。",
+    "certs": [
+      {
+        "name": "採購助理與採購主管職能基準",
+        "officialScope": "採購助理的對應職能基準列依組織規範協助採購及管理資料。採購主管另有供應管理與採購策略能力，雇主的經驗條件看實際職缺。",
+        "workplaceBoundary": "職能基準提供訓練、用人與能力盤點的參照，未授予簽約、核價或驗收權。",
+        "verificationTips": "查公司需要負責的品類、職級、核決矩陣和作品貢獻，分清公告的硬條件及加分。",
+        "officialLinks": [
+          {
+            "label": "勞動力發展署｜採購助理 V3",
+            "href": "https://icap.wda.gov.tw/File/datum/106094001v3.pdf#page=1"
+          },
+          {
+            "label": "iCAP｜採購主管 V4：採購策略",
+            "href": "https://icap.wda.gov.tw/File/datum/104045001v4.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "name": "政府採購專業人員與驗收分工",
+        "officialScope": "政府採購法有採購專業人員制度，另由資格辦法規範考試、訓練及發證。機關驗收應派員主驗、通知使用或接管單位會驗，機關承辦採購單位的人員不得作為所辦採購的主驗人或樣品及材料檢驗人。",
+        "workplaceBoundary": "適用政府採購的程序，與民間公司日常採購主管權限分開。民間可參考表件但依自己的有效授權。",
+        "verificationTips": "查機關業務及訓練要求、法定例外、採購單或驗收紀錄的正式權責。",
+        "officialLinks": [
+          {
+            "label": "政府採購法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057"
+          },
+          {
+            "label": "採購專業人員資格管理辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030059"
+          },
+          {
+            "label": "公共工程委員會｜驗收紀錄表",
+            "href": "https://www.pcc.gov.tw/content/list?eid=5318"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "到面談時核對書面條件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "角色層級",
+        "question": "第一季能交哪些比價、例外及替代方案？"
+      },
+      {
+        "label": "核決責任",
+        "question": "例外費用由哪個層級核，誰能對供應商發出承諾？"
+      },
+      {
+        "label": "驗收責任",
+        "question": "到貨後物流、品質及會計各要核哪些材料？"
+      },
+      {
+        "label": "薪資與值勤",
+        "question": "急單需夜間跨時區時，哪些工時、交通及加班列進書面？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "想做的事與能接受的條件分開選",
+    "summary": "一份採購職缺可以同時有試算和談判，先圈最想負責的交件與最不想承受的節奏。",
+    "skillsHeading": "技能｜想交什麼成果",
+    "conditionsHeading": "條件｜可以維持的工作方式",
+    "skillsOptions": [
+      {
+        "id": "check-1",
+        "track": "roleA",
+        "label": "會把原件連到記錄",
+        "summary": "知道誰給報價、何時到期和總價怎麼對。",
+        "interviewQuestions": [
+          "主管會查哪些文件？"
+        ]
+      },
+      {
+        "id": "check-2",
+        "track": "roleA",
+        "label": "能把異常交清楚",
+        "summary": "表上已回覆、已下單或待入庫不互相跳級。",
+        "interviewQuestions": [
+          "多久能自己追兩家？"
+        ]
+      },
+      {
+        "id": "check-3",
+        "track": "roleB",
+        "label": "會說哪筆風險值得花錢",
+        "summary": "能明確連需求量、到貨、備援和成本。",
+        "interviewQuestions": [
+          "要對哪種延誤負責？"
+        ]
+      },
+      {
+        "id": "check-4",
+        "track": "roleB",
+        "label": "了解組織授權",
+        "summary": "知道如何送簽、記決策及安排履約與驗收。",
+        "interviewQuestions": [
+          "額度超過時由誰接？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "check-1",
+        "track": "roleA",
+        "label": "能重查細節",
+        "summary": "有些日子大半時間比更新時間、單號和庫存。",
+        "interviewQuestions": [
+          "有沒有專人覆核初學者？"
+        ]
+      },
+      {
+        "id": "check-2",
+        "track": "roleB",
+        "label": "接受議價及跨組協商",
+        "summary": "意見不一時要解釋成本及交付取捨。",
+        "interviewQuestions": [
+          "哪種案要升級主管？"
+        ]
+      },
+      {
+        "id": "check-3",
+        "track": "roleB",
+        "label": "能承受急單及預算",
+        "summary": "貨期或需求臨時變動，書面須跟上。",
+        "interviewQuestions": [
+          "聯繫時段及備援班怎麼分配？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "新人能比價與查異常，還是只輸入已決定的採購單？第一份成果誰讀？",
+      "主管有多大核決額度，交期和供應中斷能否替代，何時要再送簽？"
+    ],
+    "crossTrackNote": "同時喜歡數字與追物流，可以看採購專員或供應管理。先核可不可以負責完整支出分析及供應商評估。",
+    "offlinePrintHint": "兩欄各圈一項，帶實際職缺來核對。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜差一百元，週五到底到幾個？",
+    "summary": "五分鐘選一軌交四行便條。讀工程會標價清單的數量與單價，再對照價格分析中的履約條件。下面是自編民間採購，交期、證據及誰可核決請按離線題面。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開材料：",
+    "publicLinks": [
+      {
+        "label": "工程會｜財物採購電子報價清單第 1 頁",
+        "href": "https://www.pcc.gov.tw/DL.aspx?icon=.pdf&n=5YWs6ZaL5Y%2BW5b6X6Zu75a2Q5aCx5YO55Zau5oqV5qiZ5qiZ5YO55riF5Zau56%2BE5pysKOiyoeeJqeaOoeizvCkucGRm&nodeid=2712&sitessn=297&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS8wZjkxZWMyMC1lODVlLTQ5MzctYmNjZi05ZmU3ZmFlNmQyMzQucGRm#page=1"
+      },
+      {
+        "label": "工程會｜底價及價格分析教材第 19 頁",
+        "href": "https://www.pcc.gov.tw/content/Download.ashx?icon=.pdf&n=5bqV5YO557Sa5YO55qC85YiG5p6Q5pWZ5p2QXzEwODA1MjPmoLjlrpoucGRm&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS8yNDM1N2FiNy0yZWFjLTRkMWUtODVmMS03NjRmODJjYjYzODQucGRm#page=19"
+      },
+      {
+        "label": "工程會｜驗收紀錄 em27 第 1 頁",
+        "href": "https://www.pcc.gov.tw/downloadFile?fpath=VXBsb2FkLzI5Ny9yZWxmaWxlLzAvNTMxOC82YmI2NWZkMy1lZDMzLTQ0MGEtYTcxMC00MTFkN2E5MzNlMTgucGRm&sname=em27.pdf#page=1"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：星期三十時，同規格文件盒一百個，週五至少六十個。報價同稅基均有效，兩份原件留存，尚未核決和下單。"
+      },
+      {
+        "text": "甲報價：每個 180 元、運費 900 元，週五四十個、其餘下週。乙報價：每個 190 元含運，週五一百個。"
+      },
+      {
+        "text": "助理交採購經理，補總價和兩家交期。經理建議給預算權責人；核決後才由授權承辦下單。"
+      }
+    ],
+    "taskA": {
+      "title": "A軌｜列比價交接",
+      "instruction": "寫時間、總需求與週五最低量、兩份原件、有效與未核狀態；寫兩家含運算式和金額、各自週五與剩餘交貨情況、交誰。"
+    },
+    "taskB": {
+      "title": "B軌｜給採購建議",
+      "instruction": "寫時間、總需求與週五最低量、兩份原件及有效與未核狀態；算含運價差與甲週五短缺，建議一家，寫核決及誰何時下單。"
+    },
+    "rubricTitle": "展開評分及雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌交便條。共用兩點和所選軌的兩點都找得到，即完成該軌。",
+    "rubricItems": [
+      "共用：星期三十時，一百個同規格，週五最低六十。",
+      "共用：報價同稅基且有效、留原件，未核決和下單。",
+      "A軌：甲 180×100＋900＝18,900；乙 190×100＝19,000。",
+      "A軌：甲週五四十、下週六十，乙週五一百、無餘量；交採購經理。",
+      "B軌：乙貴 100，甲週五少 20；建議乙。",
+      "B軌：交預算權責人，核決後才由授權承辦下單。"
+    ],
+    "sampleAnswerALabel": "A軌樣答：",
+    "sampleAnswerA": "星期三十時，同規格需一百，週五最低六十。兩報價同稅基有效，留原件，未核決及下單。甲 180×100＋900＝18,900 元，週五四十個、下週六十個；乙 190×100＝19,000 元含運，週五一百個、餘零個。交採購經理比對。",
+    "sampleAnswerBLabel": "B軌樣答：",
+    "sampleAnswerB": "星期三十時，同規格一百個、週五至少六十。兩報價同稅基有效且留原件，還沒核決或下單。乙含運 19,000 減甲 18,900，貴 100 元。甲週五四十短二十，乙一百符合，建議乙；給預算權責人，核決後由授權承辦下單。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週做完整詢價卷或供應方案",
+    "summary": "用官方職能表、驗收欄或工具文件。所有廠商、價格和採購單自行編寫，保留原件與可核條件。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "採購助理",
+        "badge": "採購助理",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交一份詢價欄表。讀工程會電子報價範本第 1 頁，抄需求標的、規格、數量和單價的欄名；另外自設需求日、運費、付款與來源。讓同伴分辨原表和補欄。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交兩份書面報價和一頁比對。各寫有效期、產品同等與不同之處，做出一筆需要補證。試算表或紙筆都可重算。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交驗收與到貨證據表。讀工程會驗收紀錄，離線用標的及數量摘要、日期、履約期限、完成日、驗收結果及改善或退換期限，示範一筆到貨未驗收與一筆待補。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交原單追查卡。參考 Power Query 合併，以品號和版本配兩張自編表，留一項重複識別碼，讓同伴追到原單。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "採購經理",
+        "badge": "採購經理",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交採購案一頁摘要。讀工程會價格分析教材 PDF 第 19 頁 10.2.2 的數量、時間與履約條件。用自編民間採購拆需求、實到、風險與成本，另留主管待決。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交可替代供應方案。用自己設一個普通消耗品，列固定費、每件費和交期。有三方案供比較，做一張要件與選擇矩陣。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交核決及驗收責任表。政府採購法的驗收設計和工程會表件作參照，紙上分內部建議、預算核決、下單、收貨和驗收。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交有備援的決策書。以自編營運情境寫可接受條件和換供應商的時間點，由同伴指出有無核決越權，反面頁保存被淘汰的方案。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "把職業差異變成下一步",
+    "summary": "用想做的工作、核決責任、實際班表和報酬，選下一個行動。",
+    "cards": [
+      {
+        "id": "compare",
+        "badge": "另選職業",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換成眼前想投的兩個方向",
+        "description": "把眼前的採購助理、專員或主管換進同一對照。",
+        "purposeHint": "已有兩個職缺，想放一起查。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談備忘",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留下要查的工作證據",
+        "description": "記下最想查的原件、權限、進貨與財務分工，帶去面談。",
+        "purposeHint": "已有方向，想記下核對事項。",
+        "ctaLabel": "打開探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      },
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "挑想實際試的工作活動",
+        "description": "挑比較表、追供應或協商哪一種活動更想長期做。",
+        "purposeHint": "想整理興趣。",
+        "ctaLabel": "開始何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對想保留的工作條件",
+        "description": "核你偏好例行對帳、變動急單或跨部門協商的比例。",
+        "purposeHint": "有興趣，想核工作環境。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      }
+    ],
+    "profileLinksLabel": "分開讀職業檔案",
+    "profileLinks": [
+      {
+        "label": "採購助理職業檔案",
+        "href": "/zh-TW/career/jobs/procurement-clerks"
+      },
+      {
+        "label": "採購經理職業檔案",
+        "href": "/zh-TW/career/jobs/purchasing-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "比較會談價格，是做採購經理的訊號嗎？",
+      "answer": "經理還要把需求、風險、供應商和核決放在同一張決策表。喜歡先把每筆真實條件核完整，採購助理同樣有可累積的專長。"
+    },
+    {
+      "id": "entry",
+      "question": "採購助理都要有一年經驗嗎？",
+      "answer": "採購助理職能基準談作業與資料管理。雇主有經驗不拘，也有要求 ERP 或行政經驗的職缺；主管看實際決策或品類責任。應徵前查明具體門檻。"
+    },
+    {
+      "id": "authority",
+      "question": "經理說要選一家，助理可以下單嗎？",
+      "answer": "先查經理是否可核這一金額，以及還缺預算或契約決定。知道偏好供應商只到建議，核決後才由被授權者按相同條件下單。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "主管待遇怎樣核才知道有沒有升級？",
+      "answer": "用書面劃分保證底薪、固定給付和達標獎金，查哪些績效由本人能控制。能管理哪類供應、品質及議價才接近定級。只有幫人追單而無原件或建議權的主管稱號按實際責任。同城同級比較保證年額、工時、差旅及浮動三種情境。"
+    },
+    {
+      "id": "workday",
+      "question": "兩職都會看庫存和供應商嗎？",
+      "answer": "追貨時助理核已承諾量、收到資料和回寫；經理也用庫存，但要決定供應中斷與替代策略。會交接，不一定同人做兩件事。"
+    },
+    {
+      "id": "transition",
+      "question": "助理轉主管，作品怎麼呈現？",
+      "answer": "放一件具有兩種供應選項的自編案：先有來源可查的報價，再有需求、成本、後續與核決建議，交代本人在真實工作負責哪段。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年工具可以直接決定最便宜供應商嗎？",
+      "answer": "Power Query 能按鍵配對以及標出未匹配；ERP 可留下下單狀態。交期及條件能否履約、縮量的影響、例外及核決權依授權者和原件判斷。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "勞動部職類別薪資調查",
+      "links": [
+        {
+          "label": "114 年統計結果",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "表 3｜中階主管廣組",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "表 3｜採購員",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=32"
+        },
+        {
+          "label": "表 9｜批發業主管子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=99"
+        },
+        {
+          "label": "表 9｜批發業採購員子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=101"
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "title": "採購職能與雇主樣本",
+      "links": [
+        {
+          "label": "iCAP｜採購主管 V4：採購策略",
+          "href": "https://icap.wda.gov.tw/File/datum/104045001v4.pdf#page=2"
+        },
+        {
+          "label": "iCAP｜採購人員及主管的學經歷",
+          "href": "https://icap.wda.gov.tw/File/datum/104045001v4.pdf#page=7"
+        },
+        {
+          "label": "開展電子｜採購助理徵才",
+          "href": "https://www.1111.com.tw/corp/2875100/?agent=ETTCzone_fans"
+        },
+        {
+          "label": "豆府｜採購經理徵才",
+          "href": "https://www.1111.com.tw/job/131935600/"
+        },
+        {
+          "label": "工程會｜財物採購電子報價清單第 1 頁",
+          "href": "https://www.pcc.gov.tw/DL.aspx?icon=.pdf&n=5YWs6ZaL5Y%2BW5b6X6Zu75a2Q5aCx5YO55Zau5oqV5qiZ5qiZ5YO55riF5Zau56%2BE5pysKOiyoeeJqeaOoeizvCkucGRm&nodeid=2712&sitessn=297&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS8wZjkxZWMyMC1lODVlLTQ5MzctYmNjZi05ZmU3ZmFlNmQyMzQucGRm#page=1",
+          "note": "第 1 頁列需求標的、需求規格、投標規格、數量、單價及本項總價。"
+        },
+        {
+          "label": "工程會｜底價及價格分析教材第 19 頁",
+          "href": "https://www.pcc.gov.tw/content/Download.ashx?icon=.pdf&n=5bqV5YO557Sa5YO55qC85YiG5p6Q5pWZ5p2QXzEwODA1MjPmoLjlrpoucGRm&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS8yNDM1N2FiNy0yZWFjLTRkMWUtODVmMS03NjRmODJjYjYzODQucGRm#page=19",
+          "note": "PDF 第 19 頁 10.2.2，數量、時間及履約條件影響比價。機關教材，僅供辨認文件欄。"
+        },
+        {
+          "label": "勞動力發展署｜採購助理 V3",
+          "href": "https://icap.wda.gov.tw/File/datum/106094001v3.pdf#page=1",
+          "note": "第 1 頁 BAS3323-003v3，級別 2，協助採購作業與資料管理。"
+        },
+        {
+          "label": "台灣就業通｜日月鑫採購開發助理",
+          "href": "https://job.taiwanjobs.gov.tw/internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=2510811&jumpArea=TuJobList",
+          "note": "2026 年 10 月 27 日單一雇主，公告高中、無工作經驗可、詢比與訂單追蹤。"
+        }
+      ]
+    },
+    {
+      "id": "proc",
+      "title": "政府採購及資料工具",
+      "links": [
+        {
+          "label": "政府採購法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057",
+          "note": "第 71 條驗收分工、第 95 條採購專業人員。"
+        },
+        {
+          "label": "採購專業人員資格管理辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030059"
+        },
+        {
+          "label": "公共工程委員會｜驗收紀錄表",
+          "href": "https://www.pcc.gov.tw/content/list?eid=5318"
+        },
+        {
+          "label": "Microsoft｜Power Query 合併查詢",
+          "href": "https://learn.microsoft.com/zh-tw/power-query/merge-queries-overview"
+        }
+      ]
+    }
+  ]
+}

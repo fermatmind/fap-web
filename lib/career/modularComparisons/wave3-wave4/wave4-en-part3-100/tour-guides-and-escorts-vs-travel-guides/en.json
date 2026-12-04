@@ -1,0 +1,550 @@
+{
+  "pairId": "tour-guides-and-escorts-vs-travel-guides",
+  "locale": "en",
+  "title": "Tour Guide vs. Travel Guide: Interpret the Site or Coordinate the Trip?",
+  "shortTitle": "Tour Guide vs. Travel Guide",
+  "description": "Compare visitor interpretation, itinerary coordination, U.S. wages, registration boundaries, and the working conditions behind tour and travel guide roles.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "At a museum entrance, one guide helps visitors understand what they are about to see and answers questions along the route. On a multi-stop trip, another checks how the group gets from one visit to the next and what happens when a booking needs attention. Tour guides and escorts are a useful starting point if you want to lead and interpret a site or excursion. Travel guides are a useful starting point if you want to coordinate an itinerary as well as accompany travelers. These are overlapping occupation descriptions, not mutually exclusive job titles: the offer determines which tasks you actually own.",
+    "roleA": {
+      "badgeTitle": "Tour guides and escorts",
+      "riasecLabel": "Holland SEA",
+      "aliases": "Tour guide; escort",
+      "keywords": "Visitor interpretation, site route, group questions and venue rules"
+    },
+    "roleB": {
+      "badgeTitle": "Travel guides",
+      "riasecLabel": "Holland SEC",
+      "aliases": "Travel guide",
+      "keywords": "Itinerary planning, accommodations, transportation and service changes"
+    },
+    "interviewBoundaryTitle": "Find out what you will deliver",
+    "interviewBoundaryQuestions": [
+      "Will I develop and lead the visitor interpretation, or follow a fixed script while someone else controls the route?",
+      "Will I coordinate transportation and accommodations across stops, or accompany a group whose itinerary another team already owns?"
+    ],
+    "riasecBoundaryNote": "The Holland labels show the leading dimensions in the site interest vectors, not proof of skill, qualifications or hiring chances. The tour-guide profile also uses the shorter interest label SE."
+  },
+  "topology": {
+    "title": "From a visitor question to the next stop",
+    "summary": "Both tracks serve the same travelers. The site explanation and the trip itinerary meet when the group moves between activities.",
+    "ariaLabel": "Three site-guiding steps and three travel-guiding steps connected by a visitor handoff and an itinerary update.",
+    "leftZoneTitle": "Tour guides and escorts",
+    "leftSteps": [
+      {
+        "title": "Prepare the visit",
+        "detail": "Review the site route and visitor information"
+      },
+      {
+        "title": "Lead and interpret",
+        "detail": "Explain points of interest and answer questions"
+      },
+      {
+        "title": "Hand off",
+        "detail": "Share the agreed meeting point and open questions"
+      }
+    ],
+    "centerZoneTitle": "Shared group",
+    "upperBridge": {
+      "title": "Visitor handoff",
+      "line1": "Site route and meeting point",
+      "line2": "Group check-in and onward plan"
+    },
+    "lowerBridge": {
+      "title": "Change information",
+      "line1": "Site or visitor constraint",
+      "line2": "Itinerary decision and group message"
+    },
+    "rightZoneTitle": "Travel guides",
+    "rightSteps": [
+      {
+        "title": "Plan the trip",
+        "detail": "Arrange itinerary, transport and accommodations"
+      },
+      {
+        "title": "Coordinate the group",
+        "detail": "Check the next stop and participant needs"
+      },
+      {
+        "title": "Resolve and report",
+        "detail": "Escalate service changes and communicate the confirmed plan"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the title",
+    "summary": "Use the deliverable, not the title alone, to distinguish a site-centered assignment from one that also carries a multi-stop itinerary. An employer may combine the duties.",
+    "roleAColumn": "Tour guides and escorts",
+    "roleBColumn": "Travel guides",
+    "expandButtonLabel": "Show 2 more rows: entry and switching",
+    "collapseButtonLabel": "Hide 2 rows: entry and switching",
+    "hybridRoleNote": "A single assignment can combine interpretation, group escorting and logistics. Ask which decisions you can make yourself and which belong to the operator or venue.",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "Lead visitors through a route or point of interest, explain what they are seeing, and respond to questions. The output is an understandable, usable visitor experience rather than a completed transport booking.",
+        "roleB": "Prepare or carry out a trip itinerary and coordinate details such as transportation, accommodations and participant needs. The output includes a workable sequence of stops and information the group can act on.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and working materials",
+        "roleA": "Work from a site map, interpretive material, visitor instructions and the venue's route or safety rules. A guide must translate these into directions and explanations that visitors can follow.",
+        "roleB": "Work from an itinerary, group check-in information, supplier contacts and transport or accommodation details. A route change requires the guide to distinguish a proposed alternative from a confirmed arrangement.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Who controls the change",
+        "roleA": "Identify a site issue and communicate its effect on the visit. A venue's rules and the assignment determine who may authorize a different route or access to a space.",
+        "roleB": "Trace the effect on later stops, contact the responsible operator or supplier, and communicate the confirmed decision. A travel guide's title alone does not confer authority to change a reservation or promise a service.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and friction",
+        "roleA": "Leading groups can involve standing or walking, repeating explanations and handling questions while keeping visitors together. Check the site's physical demands, weather exposure and whether the schedule includes weekends or seasonal work.",
+        "roleB": "An itinerary can put a guide between travelers, suppliers and an operator when plans change. Check travel duration, time away from home, on-call expectations and who takes over when a problem remains unresolved.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Where the work can sit",
+        "roleA": "Explore assignments at historic sites, attractions and sightseeing operators. One Maryland county's closed part-time seasonal posting shows a public-site example; it does not establish the pay or hours of the occupation as a whole.",
+        "roleB": "Explore tour operators and organizations arranging or conducting multi-stop trips. Ask whether the role plans the itinerary before departure, escorts the group, handles supplier communication, or combines those responsibilities.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and evidence of skill",
+        "roleA": "Prepare a short, accurate interpretation of a real place and a clear answer to a visitor's route question. Check the employer's training, language and site-access requirements before paying for a credential.",
+        "roleB": "Build a sample itinerary with transport, accommodations, a group message and a list of details needing confirmation. Check whether the employer trains new guides in reservations and service recovery or expects prior experience.",
+        "defaultVisible": false
+      },
+      {
+        "id": "switching",
+        "dimension": "Moving between tracks",
+        "roleA": "A site guide moving toward travel guiding can carry over live group communication and add evidence of supplier coordination, itinerary changes and handoffs between stops.",
+        "roleB": "A travel guide moving toward site interpretation can carry over group coordination and build a site-specific explanation, route plan and visitor-question practice. Either transition depends on the actual employer's scope and training.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One group, two departure sides",
+    "summary": "In this simulated assignment, a group considering a visit to Liberty Island and Ellis Island has not yet chosen whether to depart from New York or New Jersey. The map and route order come from National Park Service materials; the group, its decision process and the approval roles are simulated.",
+    "triggerLabel": "What needs a decision: ",
+    "triggerBody": "Some travelers are looking at the New York ticket location at Castle Clinton in The Battery. Others are looking at the New Jersey ticket location at the Railroad Terminal in Liberty State Park. The operator has not confirmed a departure side, sailing time, return plan or accessibility arrangements.",
+    "triggerCaveat": "The NPS map identifies the ticket locations and islands. NPS directions describe the island order from each departure side. Neither source establishes a booking or authorizes a guide to change one.",
+    "rows": [
+      {
+        "stage": "Explain the site choices",
+        "roleLabel": "Tour guides and escorts",
+        "tone": "roleA",
+        "verifiedFacts": "The New York route reaches Liberty Island first and then Ellis Island. The New Jersey route reaches Ellis Island first and then Liberty Island.",
+        "openGaps": "The group has not chosen a departure side, and the available information does not establish a sailing time or return plan.",
+        "actionAndApproval": "Prepare a visitor-facing explanation of the two route orders and ticket locations. Pass the group's questions to the travel guide. In this simulation, the site guide does not promise a sailing or approve the itinerary."
+      },
+      {
+        "stage": "Prepare the itinerary choice",
+        "roleLabel": "Travel guides",
+        "tone": "roleB",
+        "verifiedFacts": "The two departure sides use different ticket locations and reach the islands in a different order.",
+        "openGaps": "The operator still needs to confirm the departure side, sailing, return arrangements and any accessibility needs with the relevant service providers.",
+        "actionAndApproval": "Draft two clearly labeled route options and identify the missing confirmations. In this simulation, send the proposed itinerary to the tour operator; do not present the proposal as a reservation."
+      },
+      {
+        "stage": "Confirm the group message",
+        "roleLabel": "Tour operator and assigned guides",
+        "tone": "roleB",
+        "verifiedFacts": "The route explanation and proposed itinerary refer to the same two departure locations and the same island order.",
+        "openGaps": "The message cannot include an unconfirmed sailing, return instruction or service arrangement.",
+        "actionAndApproval": "In this simulation, the operator approves the itinerary after the relevant providers confirm the details. The authorized travel guide communicates that confirmed plan to the group, and the site guide aligns the visitor explanation with it."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When is the handoff ready?",
+    "recoveryAcceptanceCriteria": "The operator has confirmed the departure side, sailing and return arrangements with the relevant providers, recorded any accessibility arrangements, and given the guides the same approved group message. The site guide can then explain the matching route, and the travel guide can give travelers the confirmed meeting and onward instructions.",
+    "defenseLayerNote": "This is a simulated division of responsibility, not an NPS operating procedure. A real employer's contract, venue rules and service-provider instructions determine who can approve and communicate a change."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay and the boundaries of travel registration",
+    "summary": "Start with the shared national wage distribution, then compare the written pay terms and the activities the role actually performs.",
+    "salaryHeading": "One national wage group, not two occupational salaries",
+    "salaryBody": "The available May 2025 U.S. OEWS figures for these two detailed occupations refer to the same broader tour and travel guides group, SOC 39-7010. Its annual wage thresholds are $28,520 at the 10th percentile, $32,910 at the 25th, $38,120 at the median, $47,700 at the 75th, and $60,930 at the 90th. This is one employee wage distribution, not separate estimates for site guides and travel guides. It cannot establish a pay difference between them. OEWS excludes self-employed workers; its wage estimates exclude overtime premium pay and employer benefit costs. Percentiles describe a distribution, not named experience levels or guaranteed offers.\n\nAn employee offer may be expressed as an hourly rate or salary; the written terms determine paid hours and any separate premium, bonus or gratuity treatment. A seasonal or part-time schedule can make a quoted hourly rate look stronger than the annual income actually available. A Maryland county advertised one part-time seasonal tour-guide position at $18.80 an hour for 6–24 hours a week; that closed posting is one employer example, not a current vacancy or a rate for all guides. For a trip involving several stops, distinguish paid preparation and travel time from the time spent leading travelers. For independent work, a quoted client fee is business revenue before expenses and taxes, not directly comparable with an employee wage.\n\nCompare offers in the same local market and at similar responsibility levels. Calculate guaranteed hourly or annual pay from the written schedule, then separately list variable tips or bonuses, overtime treatment, benefits, unpaid gaps between tours, travel costs and any required training. Ask whether leading interpretation, handling supplier changes or taking responsibility for a group across stops affects the employer's grade or pay review. A role limited to repeating a script or passing messages may provide less opportunity to build evidence of interpretation or itinerary coordination. Compare training costs and paid work time as well as headline rates. A degree is not a universal prerequisite shown by these occupational descriptions; if a program is required by a particular employer, compare tuition and time without earnings with paid on-the-job training when estimating the first-year cash flow.",
+    "certs": [
+      {
+        "name": "California seller-of-travel registration",
+        "officialScope": "California DOJ describes covered sellers as offering air or sea transportation, or land or other water transportation when the total passenger charge exceeds $300, alone or with other travel services. A qualifying agent of a registered seller is among the listed exceptions; the actual statutory definition and circumstances matter.",
+        "workplaceBoundary": "A person who guides visitors at a site is not automatically shown to be a seller of travel merely because of the guide title. Conversely, an assignment involving the sale or arrangement of covered travel services needs its actual business activities checked against the state rules.",
+        "verificationTips": "Identify who sells or arranges the travel, who receives payment, and whether an exemption applies. Check the operator's registration and the current official guidance before representing a registration as covering the role.",
+        "officialLinks": [
+          {
+            "label": "California Department of Justice: Seller of Travel",
+            "href": "https://oag.ca.gov/travel/reg-faqs",
+            "note": "Registration guidance for sellers of travel."
+          }
+        ]
+      },
+      {
+        "name": "Hawaii travel agency registration",
+        "officialScope": "Hawaii describes a travel agency as an entity acting for compensation or other consideration as an intermediary between travel-service buyers and sellers. Its listed travel services include air, sea or rail transportation, related ground transportation, hotel accommodations and package tours; stated exclusions apply to certain hotels and air carriers.",
+        "workplaceBoundary": "A guide's job title alone does not establish that the individual must register as a travel agency. If the role also sells, arranges or intermediates travel services, identify the legal actor and activities before deciding how the rule applies.",
+        "verificationTips": "Compare the actual services, payment flow and business relationship with the current Hawaii Department of Commerce and Consumer Affairs guidance and statutory exemptions. Confirm venue permission and employer policy separately from state registration.",
+        "officialLinks": [
+          {
+            "label": "Hawaii DCCA: Travel Agency Program",
+            "href": "https://www.cca.hawaii.gov/wp-content/uploads/2026/01/Travel-Agency-Instructions-Application_10.24R.pdf",
+            "note": "DCCA application instructions, PDF page 1, include definitions and limits."
+          }
+        ]
+      },
+      {
+        "name": "Employer training and site permission",
+        "officialScope": "A venue's onboarding, site access or interpretation requirements are conditions of a particular assignment; they are distinct from state registration for covered travel-selling activities.",
+        "workplaceBoundary": "A training certificate or employer preference can demonstrate preparation without being a nationwide individual guide license. Ask what the credential permits, who recognizes it and whether the employer will provide required training.",
+        "verificationTips": "Request the written job duties and site rules. Check who can approve a route change, whether the guide may communicate directly with a supplier, and who pays for required training or access.",
+        "officialLinks": [
+          {
+            "label": "O*NET: Tour Guides and Escorts",
+            "href": "https://www.onetonline.org/link/summary/39-7011.00",
+            "note": "U.S. occupational tasks and work context."
+          },
+          {
+            "label": "O*NET: Travel Guides",
+            "href": "https://www.onetonline.org/link/summary/39-7012.00",
+            "note": "U.S. occupational tasks and work context."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare two written offers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Guaranteed pay",
+        "question": "Which hours are guaranteed and paid, including preparation, travel between stops and time spent resolving a service problem?"
+      },
+      {
+        "label": "Variable income",
+        "question": "How are tips, bonuses or other variable payments handled, and which amounts are not guaranteed?"
+      },
+      {
+        "label": "Responsibility and progression",
+        "question": "Can a new guide prepare interpretation or coordinate an itinerary, and does the employer recognize those responsibilities in its pay grades or reviews?"
+      },
+      {
+        "label": "Costs and activity boundary",
+        "question": "Who pays for training, travel and required access, and does the job include selling or arranging travel services that need a separate state registration check?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the skills you want to practice from the conditions you can accept",
+    "summary": "Review the two columns independently. Interest in guiding visitors and willingness to travel or work a seasonal schedule are different decisions.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "interpret",
+        "track": "roleA",
+        "label": "Explain a point of interest",
+        "summary": "Turn a site map and verified visitor information into a concise explanation that helps a group understand where it is going.",
+        "interviewQuestions": [
+          "Will I help prepare the interpretation, and who checks the facts before I lead visitors?"
+        ]
+      },
+      {
+        "id": "visitor-questions",
+        "track": "roleA",
+        "label": "Respond to visitor questions",
+        "summary": "Practice giving a useful answer while distinguishing an established site fact from a detail that needs confirmation.",
+        "interviewQuestions": [
+          "What should I do when a visitor asks about access or a route change that I cannot confirm?"
+        ]
+      },
+      {
+        "id": "itinerary",
+        "track": "roleB",
+        "label": "Build an itinerary handoff",
+        "summary": "Put departure points, stops, supplier details and open questions in an order another person can follow.",
+        "interviewQuestions": [
+          "Will I prepare the itinerary, follow one created by another team, or update it during the trip?"
+        ]
+      },
+      {
+        "id": "disruption",
+        "track": "roleB",
+        "label": "Communicate a service change",
+        "summary": "Separate a possible alternative from a confirmed booking, then prepare a clear message for the group.",
+        "interviewQuestions": [
+          "Who may approve an alternative service, and who contacts the travelers after it is confirmed?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "standing",
+        "track": "roleA",
+        "label": "Time on your feet",
+        "summary": "Check the walking, standing, outdoor exposure and group-size requirements for the actual site and route.",
+        "interviewQuestions": [
+          "What does a full shift involve physically, and what breaks or route adjustments are available?"
+        ]
+      },
+      {
+        "id": "season",
+        "track": "roleA",
+        "label": "Seasonal or part-time hours",
+        "summary": "A posted hourly rate does not by itself show how many paid hours will be available across the year.",
+        "interviewQuestions": [
+          "How many hours are guaranteed, and what happens when tours are canceled or the season ends?"
+        ]
+      },
+      {
+        "id": "travel",
+        "track": "roleB",
+        "label": "Time away from home",
+        "summary": "A multi-stop assignment may involve travel and overnight stays. Establish the duration and paid time in the written offer.",
+        "interviewQuestions": [
+          "How long are trips, which travel hours are paid, and who covers lodging and meals?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleB",
+        "label": "Handling unresolved changes",
+        "summary": "A supplier or itinerary issue can require communication after a scheduled activity ends. Check the support and handoff arrangements.",
+        "interviewQuestions": [
+          "Who is available when a booking problem remains unresolved, and when does responsibility pass to that person?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can you show me a typical assignment and explain which route, interpretation and itinerary decisions the guide owns?"
+    ],
+    "crossTrackNote": "Keep both columns separate. You can enjoy explaining a site while preferring a predictable schedule, or enjoy itinerary coordination while wanting a clear limit on time away.",
+    "offlinePrintHint": "Print the checklist and mark one skill to try and one working condition to verify before accepting an offer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try one harbor handoff in five minutes",
+    "summary": "Choose one track. Use the offline card to write a short visitor explanation or itinerary handoff. The group, its needs, and the approval roles below are simulated; the map and route order come from National Park Service materials.",
+    "publicLinksHeading": "Public references: ",
+    "publicLinks": [
+      {
+        "label": "NPS harbor map, PDF page 1",
+        "href": "https://www.nps.gov/npgallery/GetAsset/b3ada9e9-639e-4c14-964c-79dfc8ebb2c9",
+        "note": "Use the New York Harbor map, page 1, for the ticket locations and islands."
+      },
+      {
+        "label": "NPS directions to Ellis Island",
+        "href": "https://www.nps.gov/elis/planyourvisit/directions.htm",
+        "note": "Check the island order for departures from New York and New Jersey."
+      }
+    ],
+    "factSummaryHeading": "Offline map and simulated assignment: ",
+    "factSummarySegments": [
+      {
+        "text": "The map places the New York ferry ticket location at Castle Clinton in The Battery and the New Jersey ticket location at the Railroad Terminal in Liberty State Park. It labels Liberty Island and Ellis Island. The NPS directions state that the New York route reaches Liberty Island first and then Ellis Island; the New Jersey route reaches Ellis Island first and then Liberty Island."
+      },
+      {
+        "text": "A simulated group has confused the two departure sides. Its organizer has not confirmed a departure time, accessibility arrangements, or the return plan. For this exercise, the site guide may explain the map, while the travel guide prepares an itinerary note for the operator to review. Neither guide may promise a sailing or change a booking on this information."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: explain the map",
+      "instruction": "Write a visitor-facing explanation that names both ticket locations and the first island on each route. End with one question you cannot answer from the card and the person who should confirm it."
+    },
+    "taskB": {
+      "title": "Track B: prepare the handoff",
+      "instruction": "Write a two-route itinerary note with the departure side, ticket location, and island order for each option. Identify an unresolved detail and send the proposed note to the simulated operator for review."
+    },
+    "rubricTitle": "Check the handoff",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Meet both shared checks and both checks for the track you chose.",
+    "rubricItems": [
+      "Common: Correctly identify the New York and New Jersey ticket locations.",
+      "Common: State an unresolved detail and identify who must confirm or review it.",
+      "Track A: Explain the first island for each departure side in language a visitor can follow.",
+      "Track A: Avoid promising an unconfirmed sailing, booking, or return plan.",
+      "Track B: List the two islands in the correct order for each departure side.",
+      "Track B: Treat the itinerary as a proposal for operator review, not an approved booking."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "The New York ticket point is at Castle Clinton in The Battery. From that side, the route reaches Liberty Island first. The New Jersey ticket point is at the Railroad Terminal in Liberty State Park; from there, Ellis Island comes first. The two departure sides therefore start with different islands. I would not promise a sailing or return plan from this map. The travel operator needs to confirm the group's departure time and return arrangements.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "Proposed route note for operator review: New York departure, ticket point at Castle Clinton in The Battery, then Liberty Island followed by Ellis Island. New Jersey departure, ticket point at the Railroad Terminal in Liberty State Park, then Ellis Island followed by Liberty Island. The group has not chosen a side. Please confirm the departure time, return plan, and accessibility arrangements before this note becomes an itinerary. It is not an approved booking.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": true
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use the tool that matches your current decision; you do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work interests across the six RIASEC dimensions and identify activities you want to investigate.",
+        "purposeHint": "Start here when you have not yet chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions that matter to your decision.",
+        "purposeHint": "Use this when the way you work and the conditions around the job need a closer look.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Choose another pair of occupations and compare their work.",
+        "purposeHint": "Use this when a third occupation belongs on your shortlist.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your next action",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Prepare an interview or observation plan",
+        "description": "Record the route, interpretation, itinerary and working-condition questions you want to investigate.",
+        "purposeHint": "Use this when you have an employer, site or trip operator in mind.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Tour guides and escorts",
+        "href": "/en/career/jobs/tour-guides-and-escorts"
+      },
+      {
+        "label": "Travel guides",
+        "href": "/en/career/jobs/travel-guides"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the difference between a tour guide and a travel guide?",
+      "answer": "A tour guide or escort can focus on leading visitors and explaining a site or excursion. A travel guide can also accompany travelers while planning or coordinating the itinerary, transportation and other trip details. The occupation descriptions overlap, and one employer can combine the work. Compare the assignment's deliverables: who prepares the site explanation, who checks the next stop and who handles an itinerary problem?"
+    },
+    {
+      "id": "pay-structure",
+      "question": "Which role pays more, and what does the offer guarantee?",
+      "answer": "The available OEWS estimates cannot rank the roles: both share the same broader tour and travel guides group. Separate guaranteed hourly or salaried pay from tips, bonuses and other variable amounts. Ask whether preparation, travel between stops and time resolving a problem are paid. An hourly rate without guaranteed hours is not an annual salary. Ask how site interpretation, group leadership or supplier coordination affects the employer’s grade and pay reviews, and request the written progression criteria. If a role only repeats a fixed script or forwards messages, ask when you can learn and practice core guiding work with feedback. Compare same-market, similar-responsibility offers by calculating guaranteed pay and paid hours on the same annual basis, then list benefits, travel and training costs, overtime and uncertain tips separately."
+    },
+    {
+      "id": "pay-progression",
+      "question": "How does a guide move into higher responsibility and pay?",
+      "answer": "Ask how the employer assigns grades, reviews pay and trains guides to develop interpretation, lead groups or coordinate suppliers. The same title can cover different responsibilities, so request examples of promotion criteria and how pay is reviewed. A higher percentile in a national survey is not a named promotion or an experience level."
+    },
+    {
+      "id": "pay-quality",
+      "question": "How can I avoid a role with little opportunity to build guiding skills?",
+      "answer": "Ask what a new guide may research, explain, plan or coordinate. Repeating a fixed script or relaying messages may still be part of a job, but an assignment limited to those tasks can offer less opportunity to build interpretation or itinerary experience. Find out who checks your work, what training is paid and whether responsibilities can grow."
+    },
+    {
+      "id": "pay-offer",
+      "question": "How do I compare two guiding offers on the same basis?",
+      "answer": "Compare the same local market and similar responsibilities. Multiply guaranteed paid hours by the stated hourly rate, or use the stated salary, then separately record overtime treatment, benefits, travel costs, unpaid gaps and required training. Keep unguaranteed tips apart. A self-employed guide’s client fee is business revenue before expenses and taxes, not an employee wage."
+    },
+    {
+      "id": "entry",
+      "question": "What can I show an employer if I have not worked as a guide?",
+      "answer": "A paper sample can show how you explain a site or organize a trip. For an interpretation-focused application, prepare a short explanation based on a public source and identify a visitor question that needs confirmation. For an itinerary-focused application, show the sequence of stops, a group message and the details still requiring a provider's confirmation. Label the work as simulated and identify the sources. It demonstrates your approach without claiming professional experience or an actual booking."
+    },
+    {
+      "id": "registration",
+      "question": "Do I need a travel registration to work as a guide?",
+      "answer": "California identifies covered selling of air or sea transportation and, certain land or other water transportation when the total charge to the passenger exceeds $300. Its guidance lists exceptions including qualifying agents of registered sellers. Hawaii defines a travel agency around compensated intermediation for listed travel services, with specified exclusions for certain hotels and air carriers. Neither rule makes every guide a registered travel business by title alone. Identify who sells, receives payment and meets any exemption, and check the current state text. Venue permission and employer training are separate."
+    },
+    {
+      "id": "automation-2026",
+      "question": "What can software and AI help a guide do in 2026?",
+      "answer": "A spreadsheet can organize itinerary details or sort a check-in list, and a generative AI tool can help draft a message from supplied information. A guide still needs to verify route details, service availability and accessibility arrangements with the appropriate sources or providers. Protect travelers' personal information and communicate the plan approved for the assignment. A draft does not create a reservation, authorize a change or replace an accountable person's judgment when a traveler needs assistance."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupational-tasks",
+      "title": "U.S. occupational tasks and shared wage context",
+      "links": [
+        {
+          "label": "O*NET: Tour Guides and Escorts",
+          "href": "https://www.onetonline.org/link/summary/39-7011.00",
+          "note": "Occupation tasks and wage information; the wage data use the broader tour and travel guides group."
+        },
+        {
+          "label": "O*NET: Travel Guides",
+          "href": "https://www.onetonline.org/link/summary/39-7012.00",
+          "note": "Occupation tasks and wage information; the wage data use the same broader group."
+        },
+        {
+          "label": "BLS occupational projections and characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "National occupation table, including the combined tour and travel guides category."
+        },
+        {
+          "label": "Charles County Government: Tour Guide",
+          "href": "https://www.governmentjobs.com/careers/charlescountymd/jobs/newprint/5508728",
+          "note": "Closed seasonal part-time position; one employer and period."
+        }
+      ]
+    },
+    {
+      "id": "harbor-materials",
+      "title": "Public map and route information",
+      "links": [
+        {
+          "label": "National Park Service: Statue of Liberty maps",
+          "href": "https://www.nps.gov/npgallery/GetAsset/b3ada9e9-639e-4c14-964c-79dfc8ebb2c9",
+          "note": "Public harbor map, PDF page 1."
+        },
+        {
+          "label": "National Park Service: Directions to Ellis Island",
+          "href": "https://www.nps.gov/elis/planyourvisit/directions.htm",
+          "note": "Directions describe the island order from the New York and New Jersey departure sides."
+        }
+      ]
+    },
+    {
+      "id": "travel-registration",
+      "title": "State travel business registration",
+      "links": [
+        {
+          "label": "California Department of Justice: Seller of Travel",
+          "href": "https://oag.ca.gov/travel/reg-faqs",
+          "note": "California seller-of-travel registration information."
+        },
+        {
+          "label": "Hawaii Department of Commerce and Consumer Affairs: Travel Agency",
+          "href": "https://www.cca.hawaii.gov/wp-content/uploads/2026/01/Travel-Agency-Instructions-Application_10.24R.pdf",
+          "note": "Application instructions page 1: definition and stated exclusions."
+        }
+      ]
+    }
+  ]
+}

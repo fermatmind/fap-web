@@ -1,0 +1,608 @@
+{
+  "pairId": "compliance-managers-vs-regulatory-affairs-specialists",
+  "locale": "en",
+  "title": "Compliance Managers vs. Regulatory Affairs Specialists: Fix the Review Process or Prepare the Filing?",
+  "description": "Compare internal compliance oversight with regulatory submission work, including U.S. pay benchmarks, credentials and two paper exercises.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "The team finds two different numbers the day before a filing leaves the company. One person traces the number back to its source, while another asks how it cleared review in the first place. A regulatory affairs specialist prepares the source-mapped filing and coordinates technical review. A compliance manager maps the control failure, assigns corrective action through the organization and verifies whether the fix holds. The same discrepancy can land on both desks, with different definitions of finished. In a product company, the regulatory specialist may work across labeling, change assessment and reviewer correspondence. In a health system, the compliance manager may spend more time on policy, training and monitoring. A sponsor’s delegated signatory and the organization’s control owner carry their own responsibilities.",
+    "roleA": {
+      "badgeTitle": "Compliance Managers",
+      "riasecLabel": "Holland CES",
+      "aliases": "Compliance Manager, Compliance Director",
+      "keywords": "Control testing, audit findings, corrective action"
+    },
+    "roleB": {
+      "badgeTitle": "Regulatory Affairs Specialists",
+      "riasecLabel": "Holland CEI",
+      "aliases": "Regulatory Affairs Specialist, Regulatory Affairs Associate",
+      "keywords": "Submission publishing, source mapping, version control"
+    },
+    "interviewBoundaryTitle": "Ask who owns the deliverable",
+    "interviewBoundaryQuestions": [
+      "Compliance: Tell me about a finding that reopened. Who could require a retest, and what evidence finally closed it?",
+      "Regulatory affairs: Show the difference between the technical reviewer, submission publisher and sponsor representative in a recent package."
+    ],
+    "riasecBoundaryNote": "These Holland codes describe the top three interest dimensions in the career profiles. Use them to choose activities to explore. Qualifications, authorization and hiring depend on other evidence."
+  },
+  "topology": {
+    "title": "Two review paths for one evidence file",
+    "summary": "The reviewer’s guide helps an agency reviewer navigate the package. The compliance workpaper records whether the organization can rely on the underlying review process. Keep those records linked when a revision changes both.",
+    "ariaLabel": "Three steps for Compliance Managers, two handoff arrows, and three steps for Regulatory Affairs Specialists",
+    "leftZoneTitle": "Compliance Managers",
+    "leftSteps": [
+      {
+        "title": "Define the control",
+        "detail": "Identify the owner, intended check, time period and evidence to retain."
+      },
+      {
+        "title": "Test what happened",
+        "detail": "Compare records against that control and distinguish a missing attachment from a skipped check."
+      },
+      {
+        "title": "Verify corrective action",
+        "detail": "Review the retest after the process owner implements the change and take the closure recommendation to the authorized approver."
+      }
+    ],
+    "centerZoneTitle": "Controlled source record",
+    "upperBridge": {
+      "title": "Filing exception",
+      "line1": "Draft value and reference",
+      "line2": "Open source discrepancy"
+    },
+    "lowerBridge": {
+      "title": "Control follow-up",
+      "line1": "Owner and next review date",
+      "line2": "Verified retest evidence"
+    },
+    "rightZoneTitle": "Regulatory Affairs Specialists",
+    "rightSteps": [
+      {
+        "title": "Map the filing",
+        "detail": "Record the approved source, unit, revision and destination for each key claim."
+      },
+      {
+        "title": "Resolve version questions",
+        "detail": "Route any mismatch to the technical source owner and document which items can proceed."
+      },
+      {
+        "title": "Prepare for release",
+        "detail": "Hand the approved version and open-item register to the designated sponsor representative."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What the job owns and what can make it hard",
+    "summary": "A good job description names the expected artifact. Compare how much of the work involves designing a review, checking evidence, publishing a package or coordinating a decision before a deadline.",
+    "roleAColumn": "Compliance Managers",
+    "roleBColumn": "Regulatory Affairs Specialists",
+    "expandButtonLabel": "Show 2 more: Education and entry, Growth and mobility",
+    "collapseButtonLabel": "Hide 2: Education and entry, Growth and mobility",
+    "rows": [
+      {
+        "id": "work-1",
+        "dimension": "Core deliverable",
+        "roleA": "A control testing workpaper connects intended policy, sample selection, observed exceptions, accountable owners and the closure check. A manager may also own the reporting calendar and a versioned corrective action register. If the next reviewer cannot tell which population was tested, the workpaper is incomplete even when every selected row looks orderly.",
+        "roleB": "A reviewer’s guide, source map or response draft ties each statement to an approved record and identifies the version the reviewer should see. The specialist may coordinate submission publishing with technical and quality reviewers. A fully linked draft can still be held because the source owner has not confirmed the substance.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-2",
+        "dimension": "Employers and work cycles",
+        "roleA": "Look at health systems, financial services or other regulated organizations with internal controls and oversight functions. Annual risk planning competes for time with reported concerns, audits and follow-up. In consulting, the client may own corrective action while the team delivers a review with a recommendation and evidence trail.",
+        "roleB": "Look at pharmaceutical and device manufacturers or regulatory service providers. A filing milestone can drive weeks of document assembly, followed by technical questions or product-change review. The FDA eCTD example here concerns certain drug and biologic pathways. A device or other regulatory program can use a different set of materials and routes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-3",
+        "dimension": "Tools and materials",
+        "roleA": "Excel can filter an exception register by owner, review step or due date. A controlled record retains the full population and filter definition. Alongside a governance or case-management system, the work still depends on usable interview notes, a written sampling basis and a visible trail from observed issue to assigned action.",
+        "roleB": "Use the eCTD hierarchy, a controlled document repository and a source-reference spreadsheet to manage document versions and package navigation. Form and placement checks concern the package. Technical reviewers still need to reconcile the words and figures with released reports, and the specialist needs to preserve which version each reviewer saw.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-4",
+        "dimension": "Work environment and costs",
+        "roleA": "A scheduled review can be interrupted by a concern that has to be handled carefully with counsel, HR or internal audit. Coordinating evidence from other departments can mean repeated uncomfortable follow-up. Ask whether you will interview owners, travel to sites or inherit overdue cases, and how the team handles escalation when an owner disputes a finding.",
+        "roleB": "A deadline can bring late source updates, competing technical reviewers and multiple handoffs across time zones. The draining part can be rereading similar files after someone has made a substantive change. Confirm how publishing coverage is staffed, who can pause an incomplete package and whether the team splits writing, coordination and document operations.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-5",
+        "dimension": "Authority and handoff",
+        "roleA": "The manager frames the issue and routes the disposition under policy. The process owner executes the fix. The person with delegated authority accepts closure or risk. Third parties need enough evidence to understand what was checked, when, why it matters and who accepted the next step.",
+        "roleB": "The specialist works with the owner of the technical evidence and may prepare the response. Submitting, signing and substantively approving a record are separately delegated responsibilities. The sponsor’s process determines who authorizes a package and who transmits it. Preserve the release evidence so the submitted version can be identified later.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-6",
+        "dimension": "Education and entry",
+        "roleA": "O*NET places this work in Job Zone Four. An audit, controls, quality or investigations background can provide evidence of readiness for leadership. A practical entry artifact is a reviewed workpaper that correctly identifies a population, a disputed finding and the independent verification owner rather than just stating that a checklist was completed.",
+        "roleB": "O*NET also places regulatory affairs specialists in Job Zone Four. Scientific literacy matters when reviewers use specialized evidence, while prior document coordination can show version discipline. Ask which product area and technical baseline the employer trains. An entry portfolio can document how a source ambiguity was escalated without pretending to resolve its content.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-7",
+        "dimension": "Growth and mobility",
+        "roleA": "Moving from single control tests to cross-team monitoring adds decisions about sampling, resources, escalation and verification. A regulatory specialist can transfer source discipline into this lane by learning how to test consistent execution across a population and manage an issue that stays open after the document is repaired.",
+        "roleB": "Moving from document assembly into a product or market responsibility can add strategy and change assessment. A compliance reviewer can transfer careful documentation into this lane by learning how to identify the right pathway, construct a source map and distinguish the reviewer’s question from the broader quality-system problem.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The package has the wrong revision",
+    "summary": "In this simulated case, a cross-functional team has to choose what to pause and what to keep moving. The filing defect is bounded to one claim at first. The control question includes other files that shared the same checklist.",
+    "triggerLabel": "Trigger: ",
+    "triggerBody": "A reviewer spots a draft figure from revision 2. Revision 3 is marked approved in the register, and six other drafts used the same check. The outgoing package has not been released.",
+    "triggerCaveat": "The team and exact delegation are part of the case. FDA eCTD standards govern covered CDER and CBER submissions. They do not establish the internal team’s authority.",
+    "rows": [
+      {
+        "stage": "Review control",
+        "roleLabel": "Compliance Managers",
+        "tone": "roleA",
+        "verifiedFacts": "The checklist was shared across seven drafts; a source version differed in one draft.",
+        "openGaps": "Whether the other six checks occurred or captured the approved version.",
+        "actionAndApproval": "The manager proposes a bounded check of the seven drafts. After direction from the compliance lead, the process owner reviews the controls and reports the retest evidence."
+      },
+      {
+        "stage": "Filing preparation",
+        "roleLabel": "Regulatory Affairs Specialists",
+        "tone": "roleB",
+        "verifiedFacts": "The claim references an earlier revision and the package remains unreleased.",
+        "openGaps": "Whether the prior value was carried over or the source changes its interpretation.",
+        "actionAndApproval": "The technical owner verifies substance. The sponsor release lead approves the disposition, and the submission publisher moves only the approved package under that decision."
+      }
+    ],
+    "recoveryAcceptanceTitle": "The filing and control review close separately",
+    "recoveryAcceptanceCriteria": "For the filing, the key claim can be followed to the confirmed approved source and the released package record identifies exactly what was sent. For the control, a retest covers the defined files, the discrepancy and exceptions are recorded, and the delegated compliance approver accepts the verification evidence.",
+    "defenseLayerNote": "A technical check can confirm that a table opens and a cross-reference points somewhere. Technical and compliance reviewers still have to judge whether it points to the right evidence and whether the review worked across the affected population."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay, job grades and credentials",
+    "summary": "The wage rows cover broader occupations. Use them to orient yourself, then compare sector, individual contributor or manager level, work schedule, and the employment terms on the written offer.",
+    "salaryHeading": "How the wages compare",
+    "salaryBody": "The broad compliance officer row’s 90th percentile is above the broad managers row’s 25th percentile. Even these differently composed wage distributions overlap. May 2025 U.S. Bureau of Labor Statistics OEWS annual percentiles (10th, 25th, 50th, 75th, 90th) are $74,300, $102,880, $141,900, $186,300, $238,270 for Managers, All Other (11-9199) and $48,220, $61,280, $80,730, $109,010, $133,720 for Compliance Officers (13-1041). All figures are USD per year. OEWS covers employee straight-time gross wages, including certain incentives, and excludes overtime pay, shift premiums, nonproduction bonuses, employer benefits and self-employment. These are broad occupational benchmarks where named. Their arithmetic difference describes the published groups and cannot isolate a pay gap between these career titles. Statewide medians for the same rows are $174,560 and $96,980 in California, and $167,200 and $90,080 in New York. Each is a state example; city, grade and schedule can change a real comparison.\n\nAn internal compliance job can include fixed salary, a management or program grade and a performance award when the employer offers one. Regulatory affairs can be a salaried role or a contract assignment priced by hours or milestones. Some employers also offer annual bonus, equity or project travel reimbursement. Separate guaranteed cash from policy-based or contingent awards. Compare the grade for owning a program or product area with the grade for preparing the underlying work. For covered nonexempt employees, the federal overtime baseline is at least 1.5 times the regular rate beyond 40 hours in a workweek. Exemption and rules outside that federal baseline depend on the job and jurisdiction.\n\nCompare candidates in the same city and job level using base cash, scheduled hours, written bonus conditions, travel expenses, paid leave and employer benefits. Compare year-one cash separately from a five-year entry plan. Build the plan with actual course or degree costs after grants, loan interest and time without pay. A paid analyst or quality position can preserve income while you gain sector experience. A specialized degree can unlock some screens, but higher net cost or a delayed first paycheck can remain material in year five. Compare both using employment start dates, guaranteed earnings, debt remaining and expense assumptions.",
+    "certs": [
+      {
+        "name": "RAPS Regulatory Affairs Certification",
+        "officialScope": "RAPS sets the eligibility and examination requirements for the RAC, with Drugs and Devices credentials.",
+        "workplaceBoundary": "A professional signal in the matching product area. Submission approval and signatory authority follow employer delegation and the pathway.",
+        "verificationTips": "Check the current route based on education and relevant experience. Confirm which product work the target listing actually assigns.",
+        "officialLinks": [
+          {
+            "label": "RAPS Regulatory Affairs Certification",
+            "href": "https://www.raps.org/certify-advance/credentials/rac.html",
+            "note": "Credential scope and eligibility for regulatory professionals."
+          }
+        ]
+      },
+      {
+        "name": "Certified in Healthcare Compliance",
+        "officialScope": "CHC is a healthcare compliance credential with experience and continuing-education requirements. CCB describes alternate eligibility for graduates of accredited programs.",
+        "workplaceBoundary": "Relevant to healthcare compliance hiring. The organization still sets the managerial scope and who can decide an issue’s disposition.",
+        "verificationTips": "Read the current candidate rules and whether the specific employer recognizes CHC, reimburses the exam or requires it for a grade.",
+        "officialLinks": [
+          {
+            "label": "HCCA Certified in Healthcare Compliance",
+            "href": "https://help.corporatecompliance.org/support/solutions/articles/47001285068-work-experience-and-ceu-requirements-for-eligibility-exam-requirements-",
+            "note": "Healthcare focus, experience and continuing-education eligibility."
+          }
+        ]
+      },
+      {
+        "name": "Publisher and regulatory signatory",
+        "officialScope": "FDA identifies the applicable submission pathways and versions for covered products.",
+        "workplaceBoundary": "An approval delegation is a live role assignment. Software access or skill preparing an eCTD package alone gives no signing authority.",
+        "verificationTips": "Ask who certifies the content, who approves release and who is authorized to transmit for this product area.",
+        "officialLinks": [
+          {
+            "label": "FDA electronic common technical document",
+            "href": "https://www.fda.gov/drugs/electronic-regulatory-submission-and-review/electronic-common-technical-document-ectd",
+            "note": "Requirements, pathway, supported versions, and October 2026 forward compatibility."
+          },
+          {
+            "label": "FDA eCTD v4.0 Technical Conformance Guide",
+            "href": "https://www.fda.gov/media/179700/download#page=19",
+            "note": "June 2026, reviewer’s guide and evidence-location example on PDF pages 19–20."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Details to verify in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Career grade",
+        "question": "Is the grade tied to staff management, product scope, audit program ownership or functional depth?"
+      },
+      {
+        "label": "Cash and hours",
+        "question": "Which amounts are guaranteed, and how do approval deadlines or travel affect paid hours and expenses?"
+      },
+      {
+        "label": "Education funding",
+        "question": "What cost will the employer cover, and when is reimbursement earned or subject to repayment?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Try the work before committing to the title",
+    "summary": "Use the skill column to identify evidence you can show a recruiter. Use the conditions column to find friction you are willing to accept. Mark the columns independently.",
+    "skillsHeading": "Skills you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "label": "Write a testable finding",
+        "summary": "State what the policy required, what the file shows and who can produce the missing evidence.",
+        "interviewQuestions": [
+          "What would you accept as a complete junior workpaper?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "skill-1",
+        "label": "Map a fact to its source",
+        "summary": "Identify the exact approved version and what remains unresolved when a draft says something else.",
+        "interviewQuestions": [
+          "When do technical reviewers sign off relative to publishing?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "skill-2",
+        "label": "Hand off without losing uncertainty",
+        "summary": "Write the unresolved issue in a way someone in another department can act on.",
+        "interviewQuestions": [
+          "How does the receiving team acknowledge ownership?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can accept",
+    "conditionsOptions": [
+      {
+        "id": "condition-0",
+        "label": "Uncomfortable follow-up",
+        "summary": "A finding can affect people whose cooperation you still need.",
+        "interviewQuestions": [
+          "Who intervenes when a manager disputes or delays an agreed action?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "condition-1",
+        "label": "Version pressure",
+        "summary": "A source update near a deadline can restart part of a review.",
+        "interviewQuestions": [
+          "How are late changes staffed and who can delay release?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "condition-2",
+        "label": "Long closure cycles",
+        "summary": "The evidence of a fix can arrive weeks after you drafted the finding.",
+        "interviewQuestions": [
+          "Who tracks overdue evidence and sets the closeout date?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Compliance: Tell me about a finding that reopened. Who could require a retest, and what evidence finally closed it?",
+      "Regulatory affairs: Show the difference between the technical reviewer, submission publisher and sponsor representative in a recent package."
+    ],
+    "crossTrackNote": "If you enjoy tracing one record but dislike owning the follow-up process, look for filing roles where the review and publishing boundaries are explicit. If you enjoy finding the repeated failure, look for jobs with actual monitoring and retest ownership.",
+    "offlinePrintHint": "Print the work conditions and take one concrete question into an informational interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Draft a control note or a filing hold",
+    "summary": "Choose one track and spend five minutes writing a short handoff. The complete simulated record is below. You can use paper or a local text document. The original is for reference.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "FDA eCTD v4.0 Technical Conformance Guide",
+        "href": "https://www.fda.gov/media/179700/download#page=19",
+        "note": "June 2026, reviewer’s guide and evidence-location example on PDF pages 19–20."
+      },
+      {
+        "label": "HHS OIG General Compliance Program Guidance",
+        "href": "https://oig.hhs.gov/compliance/general-compliance-program-guidance/",
+        "note": "Voluntary guidance for healthcare compliance programs."
+      }
+    ],
+    "factSummaryHeading": "Case facts: ",
+    "factSummary": "Simulated review snapshot, Tuesday at 10:00 a.m. Eastern. Seven draft records used the same checklist from Monday through Tuesday morning. Only one has been compared with its source so far. The draft for item Q says 12 records; the register identifies approved revision 3, whose table shows 10 records. The reason for the difference is unknown. The package is unreleased.\n\nThe technical owner validates the source and its meaning. The sponsor release lead can authorize release. The publisher executes that written decision. The compliance lead authorizes a retest; the process owner runs it. The FDA example shows where a reviewer’s guide can point to information in a submission.",
+    "taskA": {
+      "title": "Track A · Control workpaper",
+      "instruction": "Write a finding and a retest request. Describe the denominator and limits of the review, what to check across the population and which result would justify closing. State who authorizes and who performs the retest."
+    },
+    "taskB": {
+      "title": "Track B · Filing disposition",
+      "instruction": "Write a brief release note for item Q. Name the conflicting values and versions, specify whose confirmation is missing, and assign the approval and transmittal decisions."
+    },
+    "rubricTitle": "Check your handoff",
+    "rubricPassRule": "Pass all common items and all items for your chosen track. Leave the other track unchecked.",
+    "rubricItems": [
+      "Common: Include the 10:00 a.m. Eastern snapshot and distinguish one compared draft from seven in scope.",
+      "Common: Keep the cause of the difference open.",
+      "Track A: Name the checklist evidence and condition for a defensible retest.",
+      "Track A: Separate the compliance lead’s authorization from the process owner’s execution.",
+      "Track B: Preserve both values, approved revision 3 and the unreleased state.",
+      "Track B: Identify the technical owner, sponsor release lead and publisher accurately."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "At 10:00 a.m. Eastern Tuesday, one of seven drafts had been compared against its source. Draft Q lists 12 records and approved revision 3 lists 10. The cause remains open. The compliance lead approves a retest. The process owner compares all seven items with their checklist and approved source version, then records the results. Recommend closure only when the differences are corrected and a documented retest confirms the control works. Unresolved exceptions stay open for authorized disposition.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "At 10:00 a.m. Eastern Tuesday, item Q was the only draft compared among seven in scope. Q’s draft says 12 records and approved revision 3 shows 10. The cause and correct interpretation remain open, so recommend keeping Q in the unreleased package on hold. Ask the technical owner to confirm the source value and meaning. The sponsor release lead then authorizes the disposition in writing, and the publisher transmits only the authorized package."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Choose a tool based on your remaining decision. If both lanes appeal, use the worksheet to capture which part of the case you wanted to own.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Name the kinds of work you want to investigate across more than one job family.",
+        "purposeHint": "Start here when the work activities themselves are still unclear.",
+        "ctaLabel": "Explore work interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Explore which work activities, work style and work conditions deserve a closer look.",
+        "purposeHint": "Use this when the two jobs are clear and the day-to-day conditions are your open question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Career comparison tool",
+        "description": "Place another pair side by side after narrowing the kind of work you want.",
+        "purposeHint": "Use it when one role stays on your list and you have a different second choice.",
+        "ctaLabel": "Compare another pair",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next action",
+        "meta": "Worksheet",
+        "tone": "roleB",
+        "title": "Career interest worksheet",
+        "description": "Capture one example of work you enjoyed and one question to ask in an interview.",
+        "purposeHint": "Use it when you want a written action for the next conversation.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Compliance Managers",
+        "href": "/en/career/jobs/compliance-managers"
+      },
+      {
+        "label": "Regulatory Affairs Specialists",
+        "href": "/en/career/jobs/regulatory-affairs-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "q1",
+      "question": "What decides the value of a compliance or regulatory affairs offer?",
+      "answer": "Pay close attention to the tasks that are being priced. A compliance offer may combine salaried program ownership with a defined performance bonus. A regulatory offer may value recurring coordination, milestone coverage or a specified product scope in different ways. For progression, look for control plans, retest oversight or product-change judgment reflected in documented grades. Avoid a role that pays for coordination while offering only data transfers or archive cleanup if you need substantive work. In the same city and grade, compare first-year base, realistic contingent compensation, benefits, paid time, travel and contract gaps."
+    },
+    {
+      "id": "q2",
+      "question": "What can software do for these jobs in 2026?",
+      "answer": "Excel can filter an open-item table to show rows for a given owner. A submission format check can flag structural issues at the level described by FDA. These tools help a compliance manager prepare a queue of findings and a specialist find incomplete package material. The human review still needs a completeness check on the input rows and confirmation that the approved source supports the claim. The release lead remains responsible for a release decision, and an approver still needs the evidence behind a corrective action recommendation."
+    },
+    {
+      "id": "q3",
+      "question": "Should I start in a compliance support role or a filing support role?",
+      "answer": "Start with compliance support if you want to learn how findings are selected, documented and tested across a process. Start with filing support if you want to learn how technical evidence moves from its author to a reviewer. Ask for one artifact you can own under supervision and one named reviewer. A job that gives you a traceable part of the real process can be more useful than a title that sounds senior but provides no access to reviewed work."
+    },
+    {
+      "id": "q4",
+      "question": "Does a regulatory affairs specialist need to know every FDA submission type?",
+      "answer": "Prioritize the pathway used by the target product team. CDER and CBER support specific eCTD versions and the FDA identifies which submissions are covered. The agency began supporting forward compatibility for listed types in October 2026. Other sectors and products can follow different paths. During an interview, ask which recurring changes, draft reviews or responses a new hire will support. Learning how to check pathway and version is more useful than memorizing a navigation structure outside your target scope."
+    },
+    {
+      "id": "q5",
+      "question": "Can a public-sector compliance role show what every compliance manager may do?",
+      "answer": "A public-sector description shows the authority of that specific program. A California health-facility survey posting and New York’s standing Code Compliance Specialist classification illustrate two different enforcement assignments. A health system’s compliance staff, a sponsor’s regulatory team and a state inspector have different roles. Read which officials can issue findings and who can approve, sign or submit responses in that setting."
+    },
+    {
+      "id": "q6",
+      "question": "How can I explain the distinction when a job combines both functions?",
+      "answer": "Ask which deliverable is yours when a source error is found. If you own both the corrected submission register and the control retest record, ask who independently reviews each and who makes the external release decision. The key difference remains the evidence you produce for each audience. A reviewer needs a way to trace facts. An internal approver also needs to know how the process failed and whether it worked after correction."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations, standards and workplace examples",
+      "links": [
+        {
+          "label": "O*NET Compliance Managers tasks",
+          "href": "https://www.onetonline.org/link/summary/11-9199.02#Tasks",
+          "note": "Work tasks, related titles and preparation. The fixed career is identified by the FermatMind slug."
+        },
+        {
+          "label": "O*NET Regulatory Affairs Specialists tasks",
+          "href": "https://www.onetonline.org/link/summary/13-1041.07#Tasks",
+          "note": "Work tasks, related titles and preparation. The fixed career is identified by the FermatMind slug."
+        },
+        {
+          "label": "FDA electronic common technical document",
+          "href": "https://www.fda.gov/drugs/electronic-regulatory-submission-and-review/electronic-common-technical-document-ectd",
+          "note": "Requirements, pathway, supported versions, and October 2026 forward compatibility."
+        },
+        {
+          "label": "FDA eCTD v4.0 Technical Conformance Guide",
+          "href": "https://www.fda.gov/media/179700/download#page=19",
+          "note": "June 2026, reviewer’s guide and evidence-location example on PDF pages 19–20."
+        },
+        {
+          "label": "HHS OIG General Compliance Program Guidance",
+          "href": "https://oig.hhs.gov/compliance/general-compliance-program-guidance/",
+          "note": "Voluntary guidance for healthcare compliance programs."
+        },
+        {
+          "label": "RAPS Regulatory Affairs Certification",
+          "href": "https://www.raps.org/certify-advance/credentials/rac.html",
+          "note": "Credential scope and eligibility for regulatory professionals."
+        },
+        {
+          "label": "HCCA Certified in Healthcare Compliance",
+          "href": "https://help.corporatecompliance.org/support/solutions/articles/47001285068-work-experience-and-ceu-requirements-for-eligibility-exam-requirements-",
+          "note": "Healthcare focus, experience and continuing-education eligibility."
+        },
+        {
+          "label": "Microsoft Excel filter documentation",
+          "href": "https://support.microsoft.com/en-us/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "note": "Filtering displays matching rows and hides others."
+        },
+        {
+          "label": "California health facilities surveyor posting",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=512093",
+          "note": "Public inspection work. This is an adjacent hiring example, separate from the compared employer roles."
+        },
+        {
+          "label": "New York Code Compliance Specialist classification",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=7862100F",
+          "note": "Standing classification 7862100F. Adjacent example of how a defined government building-code enforcement program assigns duties."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "Wages, hours and education cost",
+      "links": [
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "See Concepts for surveyed employment, straight-time wages and excluded premiums."
+        },
+        {
+          "label": "Compliance Managers U.S. wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.02",
+          "note": "May 2025 annual wage columns, linked O*NET occupation and underlying OEWS population."
+        },
+        {
+          "label": "Regulatory Affairs Specialists U.S. wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/13-1041.07",
+          "note": "May 2025 annual wage columns, linked O*NET occupation and underlying OEWS population."
+        },
+        {
+          "label": "Compliance Managers California wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.02?st=CA",
+          "note": "May 2025 OEWS annual wage estimate through O*NET. State example, not a metro offer."
+        },
+        {
+          "label": "Regulatory Affairs Specialists California wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/13-1041.07?st=CA",
+          "note": "May 2025 OEWS annual wage estimate through O*NET. State example, not a metro offer."
+        },
+        {
+          "label": "Compliance Managers New York wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.02?st=NY",
+          "note": "May 2025 OEWS annual wage estimate through O*NET. State example, not a metro offer."
+        },
+        {
+          "label": "Regulatory Affairs Specialists New York wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/13-1041.07?st=NY",
+          "note": "May 2025 OEWS annual wage estimate through O*NET. State example, not a metro offer."
+        },
+        {
+          "label": "BLS occupational projections and worker characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Table 1.2 distinguishes occupational education from job-specific screens."
+        },
+        {
+          "label": "U.S. Department of Labor overtime fact sheet",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay",
+          "note": "Federal overtime baseline for covered nonexempt employees."
+        },
+        {
+          "label": "Federal Student Aid offer worksheet",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Use grants and scholarships to calculate net price and track borrowing separately."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Optional portfolio work",
+    "title": "Build a review file or a submission navigation packet",
+    "summary": "Use the free public FDA and HHS OIG documents. Write static examples with invented record IDs and simple office figures. Keep all four artifacts and annotate the approval assumptions.",
+    "tracks": [
+      {
+        "id": "track-0",
+        "title": "Compliance Managers",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the HHS OIG compliance elements to draft a one-page roles chart for a training-review program. Show a check owner, record owner, escalation contact and reviewer."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a sampling workpaper using eight numbered practice records that you create. Define the reviewed population, method, known gaps and review period so the selection can be reproduced."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the voluntary OIG guidance to design a three-item corrective action register. Include for every action a process owner, a due date and evidence accepted at retest."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Present a closure memo showing one resolved item, one open exception and one management decision required. Each status should point to the dated record justifying it."
+          }
+        ]
+      },
+      {
+        "id": "track-1",
+        "title": "Regulatory Affairs Specialists",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the FDA reviewer’s guide discussion to sketch a navigation outline for a practice package. Include three labeled links represented as text, each with an owner, version and purpose."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Compare the FDA supported-versions page and guide title page. Write a two-column pathway memo stating the product scope, version and which eligibility decisions would still need confirmation."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a version register with a changed claim, two source revisions and three reviewer roles. A peer should be able to retrace exactly what changed and what remains undecided."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Deliver a practice release cover sheet and response index for internal review. Show the verified source, technical reviewer, release decision owner and authorized publisher without submitting material anywhere."
+          }
+        ]
+      }
+    ]
+  }
+}

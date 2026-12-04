@@ -1,0 +1,568 @@
+{
+  "pairId": "real-estate-sales-agents-vs-title-examiners-abstractors-and-searchers",
+  "locale": "en",
+  "title": "Real Estate Agent vs. Title Examiner: Client Deal or Property Records?",
+  "description": "Compare real estate sales agents and title examiners by client work, property records, pay, licensing and training.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A simulated home purchase is approaching closing. The buyer’s document packet contains two different sale prices, and a separate title worksheet disagrees with a deed copy about a lot number. A sales agent can help route the price question through the broker to the lender or settlement team. A title examiner can document the competing property references for an authorized title reviewer. Neither should silently choose the correct answer.\n\nReal estate sales agents work with buyers, sellers and brokers on transactions within their licensed scope. Title examiners, abstractors and searchers examine public or other property records and summarize relevant documents and open questions for review. Both may work on one transaction, but representing a client and tracing a document chain are different responsibilities. This page’s simulated exercise does not determine ownership, legal rights, loan terms or whether a transaction can close.",
+    "roleA": {
+      "badgeTitle": "Real Estate Sales Agents",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Real estate salesperson, buyer’s agent, listing agent",
+      "keywords": "Clients, showings, offers, broker, transaction coordination"
+    },
+    "roleB": {
+      "badgeTitle": "Title Examiners, Abstractors and Searchers",
+      "riasecLabel": "Holland CEI",
+      "aliases": "Title examiner, title searcher, abstractor",
+      "keywords": "Deeds, property records, legal descriptions, source log"
+    },
+    "interviewBoundaryTitle": "Ask who represents and who reviews",
+    "interviewBoundaryQuestions": [
+      "What licensed activities does the sponsoring broker supervise, and how are clients and leads assigned?",
+      "Which records and search systems does the examiner use, and who decides how to resolve an ambiguous finding?"
+    ],
+    "riasecBoundaryNote": "Holland ECS and CEI are the top-three FermatMind occupational interest-vector dimensions; O*NET displays ECS and the shorter CE, respectively. Interests do not establish licensure, legal knowledge or transaction authority."
+  },
+  "topology": {
+    "title": "A shared transaction, different work",
+    "summary": "A transaction connects client coordination and record examination without merging their decision authority.",
+    "ariaLabel": "Three client-transaction steps and three record-review steps linked by document questions.",
+    "leftZoneTitle": "Sales agent",
+    "leftSteps": [
+      {
+        "title": "Client work",
+        "detail": "A licensed salesperson works with clients and a responsible broker under the applicable state rules."
+      },
+      {
+        "title": "Transaction",
+        "detail": "The agent may coordinate showings, communications and document timelines within the actual assignment."
+      },
+      {
+        "title": "Question",
+        "detail": "A conflicting document figure is routed through the broker to the appropriate lender or settlement team."
+      }
+    ],
+    "centerZoneTitle": "Shared transaction",
+    "upperBridge": {
+      "title": "Documents",
+      "line1": "Closing-disclosure draft",
+      "line2": "Deed copy and title worksheet"
+    },
+    "lowerBridge": {
+      "title": "Decision",
+      "line1": "Client, lender and broker have distinct roles",
+      "line2": "Authorized title reviewer resolves title questions"
+    },
+    "rightZoneTitle": "Title examiner",
+    "rightSteps": [
+      {
+        "title": "Search",
+        "detail": "The role can involve locating deeds, mortgages, judgments and other records within a defined scope."
+      },
+      {
+        "title": "Abstract",
+        "detail": "A source log links relevant property references and dates to documents for review."
+      },
+      {
+        "title": "Escalate",
+        "detail": "An unresolved discrepancy goes to the designated title reviewer rather than being silently settled."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare client work and property-record work",
+    "summary": "The two roles can share a transaction without sharing representation or title authority.",
+    "roleAColumn": "Real estate sales agent",
+    "roleBColumn": "Title examiner",
+    "expandButtonLabel": "Show 3 more rows: preparation, authority and transition",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "purpose",
+        "dimension": "Primary deliverable",
+        "roleA": "A sales agent may provide client communication, showing coordination, offer information and a transaction timeline under the responsible broker. The client makes decisions about an offer or agreement; the agent’s role and permitted acts depend on the state and brokerage. Ask what client representation and administrative support the job actually includes.",
+        "roleB": "A title examiner, abstractor or searcher identifies and summarizes relevant property documents for a title team or other authorized reviewer. A work product can be a source list or abstract with open questions, not a guarantee of ownership. Ask who sets the search scope and who reviews ambiguous records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "objects",
+        "dimension": "Documents and tools",
+        "roleA": "A transaction file can contain a listing, offer, broker instructions, lender communications and a closing disclosure. An agent may use a transaction-management system or client calendar to track status. A closing disclosure comes from the lender or settlement process; a discrepancy should not be resolved by guessing a loan figure.",
+        "roleB": "Title work can involve recorded deeds, mortgages, property descriptions, liens and other instruments, using county indexes or title-search systems. A legal description, recording date and party names serve different purposes. A searcher records the actual source and leaves a conflict for review rather than treating an incomplete record as clear title.",
+        "defaultVisible": true
+      },
+      {
+        "id": "decisions",
+        "dimension": "Decision authority",
+        "roleA": "A salesperson works within the broker relationship and state rules. The lender or settlement agent has responsibilities for its own disclosure; the broker and appropriate parties handle questions about the transaction. A calendar update, an offer and a lender’s corrected disclosure are not the same decision.",
+        "roleB": "A title examiner may surface a conflicting lot number or missing document, but the appropriate title professional or attorney determines how the issue is resolved within the organization’s process. A record’s existence does not by itself prove that it controls the property or that an exception has been cleared.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Workday and cost",
+        "roleA": "Client availability can require evenings, weekends, travel and time spent finding business. Compensation may depend on completed transactions and broker arrangements. Ask about lead sources, commission splits, recurring fees, supervision and how expenses are handled when a deal does not close. Sales agents may work through residential or commercial brokerages. BLS describes earnings as potentially irregular and affected by economic conditions; a slower market can mean a longer period between commission events. Ask how the brokerage supports prospecting and expenses through a slow period.",
+        "roleB": "A title role can involve concentrated document review, searching different record systems and multiple files with deadlines. Some work is office-based or remote depending on employer and record access. Ask about workload, quality review, training on local indexes and how ambiguous findings are escalated. O*NET says title research may serve law firms, real estate agencies or title insurance companies. Where a team’s assignments depend on purchases or refinancing, a change in transaction volume can change its file queue; that is a workload possibility, not a quantified national pay forecast. Ask how staffing and review deadlines are managed when the queue changes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Preparation and entry",
+        "roleA": "California and Texas describe state salesperson licensing and a broker relationship for licensed activities. Education, examination, application and sponsorship or supervision are distinct steps. Ask the brokerage about fees and supervision, and verify current requirements with the state before paying for a course. Compare a brokerage’s mentoring, lead access and costs alongside state education and the sponsor relationship; passing an exam is not the same as an issued license or authorized independent work.",
+        "roleB": "An employer may train a title searcher on its records, search scope and quality process; job requirements depend on the employer and jurisdiction. A salesperson license does not automatically qualify someone to issue a title policy or give legal advice. Ask which tasks are reviewed and whether the position requires a specific credential. A title insurer, agency or law firm can use different search systems, local record sources and reviewer structures. Ask whether training covers public indexes, recorded instruments, source citations and escalation, and whether the work is employee or contract based.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "State examples and limits",
+        "roleA": "California’s Department of Real Estate describes a salesperson license and a responsible broker for acts requiring one. Texas TREC says a licensed sales agent needs a sponsoring broker to perform real estate services. These rules are examples for the defined licensed activity, not universal requirements for every document worker.",
+        "roleB": "Title searching, title insurance and legal practice are not interchangeable labels. A particular state, employer or transaction may impose requirements on a title agent, insurer or lawyer; that does not establish one universal license for the occupational category. Ask the relevant state regulator and employer about the exact work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Moving between roles",
+        "roleA": "A sales agent can show organized transaction communication and a habit of identifying missing documents. To explore title work, practice a simulated source log that preserves conflicting property references without declaring ownership. Sales licensure does not itself confer title-insurance or legal authority.",
+        "roleB": "A title examiner can bring source discipline and documented open questions to a sales-support role. To perform licensed salesperson acts, the person must meet the relevant state requirements and broker relationship. Ask about prelicense education, fees, supervision and when client work becomes paid.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One simulated closing packet, two unresolved questions",
+    "summary": "Public document examples provide field names; all transaction facts and people below are invented.",
+    "triggerLabel": "Simulated packet: ",
+    "triggerBody": "A simulated buyer’s closing-disclosure draft shows a $310,000 sale price, while a separate transaction instruction says $300,000. A deed copy in the same packet says Lot 14; a title worksheet says Lot 41. A coordinator sends the price question through the broker to a lender contact and the lot question to a title-review lead.",
+    "triggerCaveat": "The CFPB form guide and Los Angeles County deed explanation come from different public sources, not this transaction. Neither discrepancy establishes a correct price, title or legal result.",
+    "rows": [
+      {
+        "stage": "Client transaction",
+        "roleLabel": "Sales agent",
+        "tone": "roleA",
+        "verifiedFacts": "The invented disclosure draft and instruction show different prices: $310,000 and $300,000.",
+        "openGaps": "The packet does not establish which figure the lender or authorized parties will confirm.",
+        "actionAndApproval": "Record both figures and send the question through the broker to the simulated lender contact. Do not change the disclosure, calculate cash to close or claim the deal is approved."
+      },
+      {
+        "stage": "Record search",
+        "roleLabel": "Title examiner",
+        "tone": "roleB",
+        "verifiedFacts": "The simulated deed copy says Lot 14 and the worksheet says Lot 41.",
+        "openGaps": "The packet does not establish which description controls, whether another instrument exists or whether title is clear.",
+        "actionAndApproval": "Create a two-source discrepancy note and route it to the simulated title-review lead. Do not decide ownership or remove an exception."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Two questions remain open",
+    "recoveryAcceptanceCriteria": "The broker and lender contact receive the price question, and the title-review lead receives the two lot references. The exercise does not claim either issue was resolved, a disclosure corrected or a transaction approved.",
+    "defenseLayerNote": "A sale price, a recorded property description and a title determination are separate matters."
+  },
+  "payAndCerts": {
+    "title": "Pay, fees and licensing",
+    "summary": "Read national employee estimates first, then model the actual brokerage or title-employer arrangement.",
+    "salaryHeading": "The medians and upper ranges tell different stories",
+    "salaryBody": "The title-examiner median exceeds the sales-agent median, while the sales-agent 90th percentile exceeds the title-examiner 90th percentile. May 2025 national OEWS annual estimates at the 10th, 25th, median, 75th and 90th percentiles were $32,970, $40,040, $52,830, $82,020 and $123,590 for real estate sales agents, compared with $38,170, $47,420, $58,650, $74,810 and $90,830 for title examiners, abstractors and searchers. The median difference is $5,820. OEWS covers wage-and-salary employees and excludes self-employed income, overtime premiums and employer benefit costs. These group estimates do not guarantee an offer or describe every commission-based business.\n\nCompensation arrangements can differ sharply. A brokerage may pay an employee salary, a commission under an employment arrangement, or work with an independent contractor; the written agreement and legal classification matter. A title employer may use an hourly or salaried structure with its own grades and benefits. Ask about the share paid to the brokerage, recurring fees, insurance, leads, unpaid prospecting, transaction costs and when compensation is earned. Do not treat gross commission or a self-employed person’s revenue as equivalent to an OEWS employee wage or take-home income.\n\nCompare guaranteed employee base on equivalent paid hours and weeks, listing conditional commissions, overtime and benefits separately. For an independent business, estimate gross fees, broker split, licensing and business expenses, unpaid hours and taxes separately; do not assume a typical transaction closes. Ask how supervised client work or title-file responsibility affects grade, raises and incentives, and whether a trainee has a paid path to core work instead of indefinite support with no feedback. Over five years from the same start date, add earned income and loan proceeds, subtract tuition net of grants, living and travel costs, business expenses and actual loan payments, and report remaining debt. State work weeks, tax and interest assumptions; borrowed money is not earnings.",
+    "certs": [
+      {
+        "name": "California salesperson",
+        "officialScope": "California DRE describes education, examination and application requirements for a salesperson license, and supervision by a responsible broker for acts requiring licensure.",
+        "workplaceBoundary": "A license without a responsible broker does not authorize licensed acts. This salesperson credential is not automatically a title-insurance or attorney license.",
+        "verificationTips": "Check current course requirements, examination and broker relationship directly with DRE and the sponsoring brokerage.",
+        "officialLinks": [
+          {
+            "label": "California salesperson requirements",
+            "href": "https://www.dre.ca.gov/examinees/requirementssales.html",
+            "note": "Salesperson education, examination and broker scope."
+          },
+          {
+            "label": "California exam qualification form",
+            "href": "https://www.dre.ca.gov/files/pdf/forms/re423.pdf",
+            "note": "RE 423, salesperson education requirements."
+          }
+        ]
+      },
+      {
+        "name": "Texas sales agent",
+        "officialScope": "Texas TREC describes sales-agent licensing and states that a sales agent needs a licensed sponsoring broker to perform real estate services.",
+        "workplaceBoundary": "This is a Texas salesperson rule, not proof that every title searcher must hold the same license or that an agent can issue title insurance.",
+        "verificationTips": "Check current eligibility, education, application, examination and sponsorship with TREC.",
+        "officialLinks": [
+          {
+            "label": "Texas sales-agent licensing",
+            "href": "https://www.trec.texas.gov/become-licensed/sales-agent",
+            "note": "State salesperson requirements and sponsorship."
+          }
+        ]
+      },
+      {
+        "name": "Title-search assignment",
+        "officialScope": "O*NET describes examining and summarizing records relevant to a property title. Employers and state rules can distinguish a searcher, title agent, insurer and attorney.",
+        "workplaceBoundary": "A job title or internal search record is not a license to issue an insurance policy or give a legal opinion.",
+        "verificationTips": "Ask the employer who reviews the work, what records are covered and which current state requirements apply to the specific duties.",
+        "officialLinks": [
+          {
+            "label": "O*NET title examiners",
+            "href": "https://www.onetonline.org/link/summary/23-2093.00",
+            "note": "Occupation and record work."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Authority",
+        "question": "Who supervises the sales activity or decides how a title discrepancy is resolved?"
+      },
+      {
+        "label": "Pay",
+        "question": "What is guaranteed, and which splits, fees, benefits and unpaid hours apply?"
+      },
+      {
+        "label": "Training",
+        "question": "What education, paid training and review does a new hire receive?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Choose the work behind the transaction",
+    "summary": "An interest in real estate can lead to different work products, schedules and legal responsibilities.",
+    "skillsHeading": "Activities to explore",
+    "skillsOptions": [
+      {
+        "id": "client",
+        "label": "Client communication",
+        "summary": "A sales position may involve explaining process steps, coordinating showings and communicating offers under a responsible broker. Ask how clients are acquired and who supports a new agent. The client and appropriate professionals make their own decisions; a salesperson does not determine another party’s loan terms.",
+        "interviewQuestions": [
+          "How are clients, leads and supervision assigned to a new agent?"
+        ]
+      },
+      {
+        "id": "records",
+        "label": "Property-record research",
+        "summary": "A title searcher can spend sustained time locating instruments, recording source details and identifying inconsistent property references. A source log needs enough detail for a reviewer to find the original record. The search itself does not settle a legal question or guarantee title.",
+        "interviewQuestions": [
+          "Which indexes are used and who reviews an ambiguous record?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Document coordination",
+        "summary": "Both roles can see a discrepancy that belongs to someone else’s decision. Distinguish what a document says from a conclusion about which version controls. An accurate handoff names the source, unresolved question and recipient without presenting an answer as approved.",
+        "interviewQuestions": [
+          "Who receives a disclosure discrepancy and who resolves a title question?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "schedule",
+        "label": "Client hours and file deadlines",
+        "summary": "A sales agent may work when buyers and sellers are available, including evenings and weekends. Title work can have deadline-driven file queues and extended document review. Ask how each employer handles workload, backup and urgent requests rather than assuming all real estate work has the same hours.",
+        "interviewQuestions": [
+          "What does a normal week and a deadline week look like?"
+        ]
+      },
+      {
+        "id": "income",
+        "label": "Variable income and fees",
+        "summary": "Commission or self-employed work may have irregular payment timing and business expenses. A title employee may have a more regular pay period, but terms vary. Compare guarantees, broker splits, paid hours, fees and benefits using the actual agreement; the OEWS employee median is not a self-employed profit estimate. A transaction-dependent title queue may also fluctuate, but the sources here do not quantify a wage change for title examiners when sales volumes change. Ask the specific employer about scheduled hours, staffing and workflow.",
+        "interviewQuestions": [
+          "Which earnings and expenses are guaranteed, and when is a commission paid?"
+        ]
+      },
+      {
+        "id": "training",
+        "label": "Education and review",
+        "summary": "Sales licensing and broker supervision require a state-specific route. Title employers can have their own training and review processes, with separate rules for title insurance or legal work. Compare course fees, paid training, mentoring and the tasks a new worker can perform with supervision.",
+        "interviewQuestions": [
+          "Which education, fees and supervised work are paid by the employer?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What work can a new hire perform and who reviews or supervises it?"
+    ],
+    "crossTrackNote": "Document discipline can transfer; state salesperson licensure, legal authority and title-insurance authority do not automatically transfer.",
+    "offlinePrintHint": "Write one question about supervision and one about the full cost of earning income."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Compare two documents in a simulated closing packet",
+    "summary": "Choose one five-minute paper-only track. Do not determine ownership, approve a loan or decide which document controls.",
+    "publicLinksHeading": "Public document references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "CFPB closing-disclosure guide",
+        "href": "https://files.consumerfinance.gov/f/documents/cfpb_kbyo_guide-loan-estimate-and-closing-disclosure-forms_v2.0.pdf#page=68",
+        "note": "PDF page 68, figure 28: the sample Closing Disclosure page 1 includes Property and Sale Price fields."
+      },
+      {
+        "label": "Los Angeles County grant-deed explanation",
+        "href": "https://dcba.lacounty.gov/understanding-grant-deed/",
+        "note": "Public guide identifies grantor, grantee and legal description; it is not a simulated transaction record."
+      }
+    ],
+    "factSummaryHeading": "Simulated transaction: ",
+    "factSummary": "A closing-disclosure draft for the simulated Cedar transaction shows a $310,000 sale price; a separate instruction says $300,000. A deed copy in the same packet says Lot 14 while a title worksheet says Lot 41. Neither issue has been resolved. A coordinator routes the price question through the broker to the lender contact, and the lot question to a title-review lead. The public references are examples, not Cedar records; no real client or property is used.",
+    "taskA": {
+      "title": "Track A: Client-transaction note",
+      "instruction": "Find Property and Sale Price on the CFPB sample. Identify both simulated price figures and ask the broker to route the discrepancy to the lender contact. Do not change the form, calculate a payment or select the correct price."
+    },
+    "taskB": {
+      "title": "Track B: Title-source note",
+      "instruction": "Find the legal-description concept in the county deed guide. Make a two-source note listing Lot 14 and Lot 41, then send the unresolved issue to the title-review lead. Do not determine ownership or choose a controlling description."
+    },
+    "rubricTitle": "Check the common items and selected track",
+    "rubricPassRule": "Choose one track and meet both common checks and both checks for that track.",
+    "rubricItems": [
+      "Common: Distinguish public examples from the simulated Cedar packet; make no legal, lending or closing decision.",
+      "Common: Route the selected question to the named recipient and do not assert either discrepancy is resolved.",
+      "Track A: Identify the $310,000 disclosure draft and $300,000 instruction as conflicting sale-price figures.",
+      "Track A: Route the price question through the broker to the lender contact without changing the disclosure or calculating a payment.",
+      "Track B: Identify the deed’s Lot 14 and the worksheet’s Lot 41 as separate simulated source references.",
+      "Track B: Send the lot conflict to the title-review lead without declaring which description controls or that title is clear."
+    ],
+    "sampleAnswerALabel": "Transaction note: ",
+    "sampleAnswerA": "The CFPB sample Closing Disclosure includes Property and Sale Price fields; it is not a Cedar transaction record. The simulated disclosure draft says $310,000 while the separate instruction says $300,000. Please send the price discrepancy through the broker to the lender contact for confirmation. I have not changed the disclosure, calculated cash to close or told the buyer which figure is correct. The title question is separate and remains for its designated reviewer.",
+    "sampleAnswerBLabel": "Title-source note: ",
+    "sampleAnswerB": "The county deed explanation identifies a legal description as a property reference; it does not resolve the simulated Cedar records. The deed copy says Lot 14, while the title worksheet says Lot 41. Please send both source references to the title-review lead and leave the conflict open. I have not decided which description controls, declared ownership, cleared a title issue or approved closing. The separate price discrepancy belongs with the broker and lender contact."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use these resources to compare preferences and prepare source-based questions.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Real Estate Sales Agents",
+        "href": "/en/career/jobs/real-estate-sales-agents"
+      },
+      {
+        "label": "Title Examiners, Abstractors and Searchers",
+        "href": "/en/career/jobs/title-examiners-abstractors-and-searchers"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work conditions and preferences.",
+        "purposeHint": "Use when schedule and work structure matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore a different career comparison.",
+        "purposeHint": "Use when another occupation interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Save questions for an employer.",
+        "purposeHint": "Use before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the difference between a real estate agent and a title examiner?",
+      "answer": "A sales agent works with clients and a responsible broker on licensed transaction activities. A title examiner or searcher locates and summarizes property records for an authorized reviewer. One transaction can involve both; neither role automatically has the other’s authority."
+    },
+    {
+      "id": "median",
+      "question": "Which occupation has the higher national median employee wage?",
+      "answer": "The May 2025 OEWS national employee median was $52,830 for real estate sales agents and $58,650 for title examiners, abstractors and searchers, a $5,820 difference. These estimates exclude self-employed income and are not guaranteed starting offers."
+    },
+    {
+      "id": "overlap",
+      "question": "Can a sales agent earn more than a title examiner?",
+      "answer": "The national employee distributions overlap: the sales-agent 90th percentile was $123,590, above the title-examiner 90th percentile of $90,830. These cross-sectional estimates do not predict any individual’s pay and do not represent independent-agent profit."
+    },
+    {
+      "id": "offer",
+      "question": "How should I compare a brokerage offer with title employment?",
+      "answer": "Compare guaranteed employee pay on equal paid hours and separate commissions, overtime and benefits. For an independent arrangement, list gross fees, broker splits, licensing and business costs, unpaid prospecting and taxes. Ask how supervised client work or title-file responsibility affects grade, raises or incentives, and whether a trainee has a paid path beyond repetitive support."
+    },
+    {
+      "id": "cost",
+      "question": "How do I compare licensing courses and paid training?",
+      "answer": "Use a common five-year start date: add earnings and loan proceeds, subtract tuition net of grants, living and travel costs, business fees and actual loan payments, then show remaining debt. State work weeks, tax and interest assumptions. A loan is not earnings."
+    },
+    {
+      "id": "license",
+      "question": "Do both roles need a real estate salesperson license?",
+      "answer": "Not necessarily. California and Texas require a salesperson license and the relevant broker relationship for specified licensed sales activities. Title search, title insurance and legal work can have different rules; ask the relevant regulator and employer about the exact duties."
+    },
+    {
+      "id": "title",
+      "question": "Does a title search prove that ownership is clear?",
+      "answer": "A search can identify records and questions for review, but a source list alone does not resolve every claim or establish a legal conclusion. An authorized title professional or attorney must address unresolved issues under the actual process."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI assist with in 2026?",
+      "answer": "An approved tool may help index simulated document references or flag mismatched fields in a transaction checklist. A qualified person must verify the original sources and decide what to escalate. AI cannot determine ownership, resolve title, approve a loan or replace broker and legal responsibilities. Do not upload client records to an unapproved service."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and national wages",
+      "links": [
+        {
+          "label": "O*NET sales agents",
+          "href": "https://www.onetonline.org/link/summary/41-9022.00",
+          "note": "Sales occupation."
+        },
+        {
+          "label": "O*NET title examiners",
+          "href": "https://www.onetonline.org/link/summary/23-2093.00",
+          "note": "Record-search occupation."
+        },
+        {
+          "label": "Sales-agent national wages",
+          "href": "https://www.onetonline.org/link/localwages/41-9022.00",
+          "note": "May 2025 U.S. employee percentiles."
+        },
+        {
+          "label": "Title-examiner national wages",
+          "href": "https://www.onetonline.org/link/localwages/23-2093.00",
+          "note": "May 2025 U.S. employee percentiles."
+        },
+        {
+          "label": "BLS real estate brokers and sales agents",
+          "href": "https://www.bls.gov/ooh/sales/real-estate-brokers-and-sales-agents.htm",
+          "note": "Schedules, compensation and preparation."
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Employee wage definitions."
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "State licensing examples",
+      "links": [
+        {
+          "label": "California salesperson requirements",
+          "href": "https://www.dre.ca.gov/examinees/requirementssales.html",
+          "note": "Education, exam and broker supervision."
+        },
+        {
+          "label": "Texas sales-agent licensing",
+          "href": "https://www.trec.texas.gov/become-licensed/sales-agent",
+          "note": "Sponsorship and state requirements."
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "title": "Public document examples",
+      "links": [
+        {
+          "label": "CFPB closing-disclosure guide",
+          "href": "https://files.consumerfinance.gov/f/documents/cfpb_kbyo_guide-loan-estimate-and-closing-disclosure-forms_v2.0.pdf#page=68",
+          "note": "PDF page 68, figure 28, sample page 1."
+        },
+        {
+          "label": "Los Angeles County grant-deed guide",
+          "href": "https://dcba.lacounty.gov/understanding-grant-deed/",
+          "note": "Grantor, grantee and legal description."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Transaction portfolio",
+    "title": "Build a client or title-research portfolio",
+    "summary": "Choose one track. Use only public references and the invented inputs below; all documents are practice, not legal advice, a client service or a real transaction. These four-week outputs are separate from the closing-packet exercise.",
+    "tracks": [
+      {
+        "id": "sales",
+        "title": "Sales-agent track",
+        "badge": "Client coordination",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read California DRE salesperson requirements at https://www.dre.ca.gov/examinees/requirementssales.html . Build a simulated client timeline: a showing request arrives Monday, a showing is proposed Wednesday, and a broker review is requested Friday. Completion: list all three in order, label the showing proposed and the review requested, and do not claim either occurred."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Prepare a simulated showing-options sheet: home A is available Tuesday at 10 a.m.; home B is available Thursday at 4 p.m. Completion: show each option and time, mark both unconfirmed, and leave the client’s selection and broker approval blank. Do not use real addresses or client information."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a source-and-recipient checklist for a simulated transaction: a lender provides a disclosure, a broker supervises the salesperson, and a client makes their own decision. Completion: list these three roles, mark receipt of the disclosure unknown and identify one question to route through the broker without interpreting a loan."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a simulated transaction-status report for a broker: a client has requested a showing, the seller has not confirmed access, and the lender has not supplied its disclosure. Completion: separate the two pending items, identify the simulated broker as recipient, state that no showing or closing is approved, and do not infer loan terms or use client data."
+          }
+        ]
+      },
+      {
+        "id": "title",
+        "title": "Title-record track",
+        "badge": "Record research",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the Los Angeles County grant-deed explanation at https://dcba.lacounty.gov/understanding-grant-deed/. Make a simulated source index for a deed dated March 2 and a mortgage dated March 5. Completion: list each document and date separately, label both invented, and explain that an index alone does not establish clear title."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Using the county’s grantor and grantee definitions, make an invented deed summary: Alder LLC is named grantor and Birch LLC is named grantee. Completion: record both roles and names as written and cite the public guide; do not conclude that either entity currently owns a property."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a simulated search log containing record A marked “deed located” and record B marked “referenced but not supplied.” Completion: distinguish located from missing, list a question for a simulated title-review lead and leave the effect of record B undecided. Do not use real parcel or person information."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a simulated title-review cover note for two source entries: deed A is available, and a referenced mortgage-release record B has not been supplied. Completion: identify both records and the missing release, request review by a simulated title lead, and state that no ownership or lien conclusion can be made from this packet alone."
+          }
+        ]
+      }
+    ]
+  }
+}

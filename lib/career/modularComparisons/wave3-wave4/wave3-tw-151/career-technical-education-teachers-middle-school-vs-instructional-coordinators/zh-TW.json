@@ -1,0 +1,624 @@
+{
+  "pairId": "career-technical-education-teachers-middle-school-vs-instructional-coordinators",
+  "locale": "zh-TW",
+  "title": "國中技藝教育教師 vs 課程與教學統籌人員：你想把一堂課教好，還是讓整學期排得下？",
+  "description": "用一張國中技藝課程表對比國中技藝教育教師與課程與教學統籌人員的工作、任用及待遇。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "國中技藝教育教師直接顧一堂課能否被學完，工作產出有示範、替代方案、評量和回饋。課程與教學統籌人員把不同教師的規劃、進度、課時與資源整理到能審議的課程計畫。若你想盯住學生第一次實作是否成功，先看技藝教學；若你更願意釐清教師時段衝突、整理版本並追備查，先看課程統籌。以臺灣校內課程為例，承辦人協調和提案，學校課程發展委員會負責集體審議。",
+    "roleA": {
+      "badgeTitle": "國中技藝教育教師",
+      "riasecLabel": "何倫 SCA",
+      "aliases": "職群實作教師、國中技藝班教師",
+      "keywords": "備課、實作評量、場地替代"
+    },
+    "roleB": {
+      "badgeTitle": "課程與教學統籌人員",
+      "riasecLabel": "何倫 SEI",
+      "aliases": "課程統籌、課程協調人員",
+      "keywords": "課程計畫、課發會、備查"
+    },
+    "interviewBoundaryTitle": "從一個調整問到誰有決策權",
+    "interviewBoundaryQuestions": [
+      "合作場地臨時無法使用，能擬哪種替代教案？誰核？",
+      "這個缺負責修訂課程或只彙整教師送件？誰安排審議和備查？"
+    ],
+    "riasecBoundaryNote": "費馬現行何倫向量前三碼為 SCA、SEI，獨立簡碼為 S、SEI。SCA 偏教學中的示範和課堂秩序，SEI 偏凝聚不同人的計畫與論證。興趣結果可提示想做哪種任務，不能代替實際任用或審議。"
+  },
+  "topology": {
+    "title": "一堂職群課怎麼寫進課程計畫",
+    "summary": "老師把學生應有的操作經驗寫成可驗證證據，統籌人員逐欄比對資源與課時，將異動形成議程。審議通過後由校方依規辦理。",
+    "ariaLabel": "從技藝教案到學校課程計畫的交接",
+    "leftZoneTitle": "國中技藝教育教師",
+    "leftSteps": [
+      {
+        "title": "選情境和可觀察目標",
+        "detail": "把職群原理化為可以練習的工作，備課時注明年級、課程班型、課時和可接觸的器材。安排小組每人都能練到關鍵環節，而非只看示範。"
+      },
+      {
+        "title": "看場地和教具能不能支撐",
+        "detail": "先核教師、各站安全、移動時間與器材數。合作場地有變動時，改用同等習得目標的紙本或替代實作，原案與替案各自明列。"
+      },
+      {
+        "title": "留下學生學習與改課理由",
+        "detail": "用同一評量規準看關鍵動作或說明，收完課後記下班級困難和必要改進。若同一教案授課者不同，確認評量名稱和條件一致。"
+      }
+    ],
+    "centerZoneTitle": "課程資料與審議",
+    "upperBridge": {
+      "title": "教案可對照的欄位",
+      "line1": "每次教學填節數、場地、學習重點與評量資料。",
+      "line2": "統籌人員額外核實施期程和資源，明示仍需誰確認。"
+    },
+    "lowerBridge": {
+      "title": "要審的版本",
+      "line1": "課發會依規審議學校課程計畫，同意前原安排仍保留。",
+      "line2": "核可後教務承辦按授權備查，教師拿同一版備課。"
+    },
+    "rightZoneTitle": "課程與教學統籌人員",
+    "rightSteps": [
+      {
+        "title": "盤點整校計畫及資源衝突",
+        "detail": "從領域及教學研究會取得課程架構、進度、評量、教具與場地資料。共用教室和課表先查時段，同時計算未落實的課時或人力。"
+      },
+      {
+        "title": "把待審異動變成決議材料",
+        "detail": "核對現行版和提案版，列明變更原因、影響班級、缺件及替代結果。教務組與課發會所需內容不同，要確保會議知道選擇與限制。"
+      },
+      {
+        "title": "追附件、決議和學期實施",
+        "detail": "依會議紀錄確認何版已通過，提報與對學生說明按校內程序。再查看實際開課和預計是否相符，保留上版可回查。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "兩種工作哪裡分線",
+    "summary": "教學由學習現場回傳證據，課程統籌要把多份證據和資源接成可以協作的一版。實際職缺也可能讓教師兼任行政，問清每項工時與核決權。",
+    "roleAColumn": "國中技藝教育教師",
+    "roleBColumn": "課程與教學統籌人員",
+    "expandButtonLabel": "展開 3 項",
+    "collapseButtonLabel": "收合進階對照",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "最終要交的東西",
+        "roleA": "有活動步驟、時間、可觀察成果的職群教案，還有可實施的場地或教具備援。",
+        "roleB": "具開設情形、各課課時、時程、評量與待查資料的計畫版本，及可追溯的審議紀錄。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "同一張課表看什麼",
+        "roleA": "看教案能不能在給定的三節內做完，場地與器材取消時要有學生仍能練習的方式。",
+        "roleB": "看同一時段是否撞場、合計節數及場地是否有授權。若哪一週未確定，會議資料別先填已核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "一線工具",
+        "roleA": "學習單、計時表、示範步驟、器材點檢及評量規準。用同材料可呈現設計、比較和回饋。",
+        "roleB": "課程計畫模板、版本比較表、課發會議程及會議紀錄、資源共用排程。從總綱抓應有欄位。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "工作代價",
+        "roleA": "一個場地臨時變更就要重排器材、評量時間和學生移動，仍要維持安全。教案花時間修改，學生作品也需實際回饋。",
+        "roleB": "期初要在資源沒確定時整理計畫，晚交文件連帶影響同一批資料。會議前得來回釐清內容，之後還要核是否照核定版執行。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "如何說已完成",
+        "roleA": "替代教案的學習目標與證據可示範，實施者知道條件、準備與臨時中止標準。",
+        "roleB": "課發會決議、出席及版本存檔對得起來，依規報備並說明，待確認之處有責任人。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "招聘條件",
+        "roleA": "若正式聘為國中教師，看該校科別與中等師資。合作職群教學另核實務證明及教育端需求。",
+        "roleB": "校內統籌可能是教務或教師兼行政，外部方案也可能另聘課程專案人員；依任用類別分看資格。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "轉職要補",
+        "roleA": "從教室協作往整校工作，補會議治理、時數規範、教務溝通與版本資料。",
+        "roleB": "統籌改做教學，補現場組織、實作安全及回饋，若直入正式教職還得符合相應資格。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "有效分工",
+        "roleA": "老師能說清什麼改動會犧牲學習目標，回傳經核實的場地或安全條件。",
+        "roleB": "統籌先問清教學底線，再組成可審議的版本，與各窗口確認何時可以往下走。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "合作場地少一週，課程怎麼接",
+    "summary": "一學期的週四課程因外校場地少開一次。教師得拿替代方案，統籌人員得把待確認的版本呈給會議。",
+    "triggerLabel": "接到通知：",
+    "triggerBody": "空間承辦通知目前只肯定五個場地時段，原課表有六次；宜先保留原安排逐項核對。",
+    "triggerCaveat": "紙面開課仍有時間，但合作方沒有書面答應第六次。排進課表不是已取得場地，出席及同意不足也未可備查。",
+    "rows": [
+      {
+        "stage": "先核課堂需求",
+        "roleLabel": "國中技藝教育教師",
+        "tone": "roleA",
+        "verifiedFacts": "原案六個週四，每次三節；合作端目前只確定五次。",
+        "openGaps": "第六次場地和實際可帶隊人員還沒定。",
+        "actionAndApproval": "安排課內可進行的替代任務，請召集人確認內容、需要教具與使用範圍。"
+      },
+      {
+        "stage": "準備課發會議程",
+        "roleLabel": "課程與教學統籌人員",
+        "tone": "roleB",
+        "verifiedFacts": "計畫有十八節，但其中三節場地待核；手上有一個替案。",
+        "openGaps": "未決場地、教具及課發會支持程度未知。",
+        "actionAndApproval": "教務組長核卡件與可提供範圍，由承辦按授權列入議程。"
+      },
+      {
+        "stage": "落實核定版本",
+        "roleLabel": "國中技藝教育教師",
+        "tone": "roleA",
+        "verifiedFacts": "會前把六次、五次及一次待查分開，老師已知道哪週可沿用原案。",
+        "openGaps": "未通過時是否增開只能等校方重新處理。",
+        "actionAndApproval": "授權教務交通過版給實施者，課前教師核當次實際場地與工具。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "復核後的有效證據",
+    "recoveryAcceptanceCriteria": "替案有目標、可觀察評量，以及資源確認方式。議程可看出節數差、哪週待核及課發會結果。",
+    "defenseLayerNote": "教學召集人核替代教案；教務組長核會議資料。課發會才審議課程計畫，教務承辦按通過版與授權處理。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資與任用條件",
+    "summary": "臺灣學校工作應先分職缺身分、實際工作內容及聘期。兩個職名的相對待遇要回到可以取得的聘書條件。",
+    "salaryHeading": "薪資數字與實際聘書",
+    "salaryBody": "勞動部 114 年職類別薪資調查月薪取 114 年 7 月底在職、年薪取 113 年全年均在職，均限全時受僱；不含政府機關、小學以上公私立學校、兼職與自營。查完整表 3 沒有本組在校職務的可比列；教育業表 17 只有學前教育、教育輔助及其他教育業，補教業教師和學前從業者不可代替兩份學校聘書。因此校內技藝任教與承辦課程規劃均缺可靠同條件數字，學校以外的教材專案也不能用補教業平均推估。\n\n適用《教師待遇條例》的任用按本薪或年功薪、加給及獎金計。正式教師兼任教務要問是否有主管或其他加給、減授與服務時段。課程統籌若是學校約用或外部專案，先問定級、可採計的課務或教學年資、續約依據及是否包含週末活動工時。技藝合作師資則另問鐘點。\n\n同一縣市的兩個聘書，先看一年可確定的按月給付、聘期及加給。把每輪備課、器材檢點、跨校移動、會議及版本修訂時間一起估入工時。若缺僅要求收件和系統填報，問可否提出設計變更、誰寫審議意見和誰簽。自己能負責的範圍，應反映在待遇與職級。",
+    "certs": [
+      {
+        "name": "國中正式教職及技藝合作師資",
+        "officialScope": "正式國中教職核中等師資的任用及聘任資格。國中技藝教育實施辦法第 6 條可用具職群專長教師或行業實務專家，並優先進用有合格教師證及相關證照或實務經驗者。",
+        "workplaceBoundary": "合作到校示範、技藝班任教及正式中等教職可能是不同的聘任型態。取得行業證照只支援相關專長的查驗。",
+        "verificationTips": "先找當年度甄選或合作簡章，查教育階段、科別、聘期、應繳文件及考核職責。",
+        "officialLinks": [
+          {
+            "label": "《國民中學技藝教育實施辦法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070005",
+            "note": "112-11-17，第 2、4–7 條；合作模式、遴輔、規劃核可和任教條件。"
+          },
+          {
+            "label": "《教師法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0020040",
+            "note": "高級中等以下教師資格檢定及聘任制度。"
+          },
+          {
+            "label": "《教育人員任用條例》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0150017",
+            "note": "國小、國中及高中資格依各教育階段與類別。"
+          }
+        ]
+      },
+      {
+        "name": "課程統籌任用與課發會權責",
+        "officialScope": "總綱柒之一載課發會組織、計畫、審議及備查。統籌職名可能對應到教師兼辦行政、約聘承辦或課程專案工作。",
+        "workplaceBoundary": "課程統籌可整理跨組資訊及擬提案，不能以職名代替集體審議；參與會議也不等同主管機關備查。",
+        "verificationTips": "確認職務性質、要否教師資格、是否真有委員或召集責任，並回查該校授權。",
+        "officialLinks": [
+          {
+            "label": "國教院十二年國教課綱總綱",
+            "href": "https://stv.naer.edu.tw/data/course_outline/%28111%E5%AD%B8%E5%B9%B4%E5%BA%A6%E5%AF%A6%E6%96%BD%29%E5%8D%81%E4%BA%8C%E5%B9%B4%E5%9C%8B%E6%95%99%E8%AA%B2%E7%A8%8B%E7%B6%B1%E8%A6%81%E7%B8%BD%E7%B6%B1.pdf#page=37",
+            "note": "實體 PDF 37，柒之一課發會審議及課程計畫欄位與備查；區分審議和單人草擬。"
+          },
+          {
+            "label": "國教署高級中等學校課程計畫資料",
+            "href": "https://course.k12ea.gov.tw/courseinformation/data.asp",
+            "note": "現行公開手冊、技高課程計畫空白格式；讀者可查頁面列出的版本。"
+          },
+          {
+            "label": "《教師法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0020040",
+            "note": "高級中等以下教師資格檢定及聘任制度。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "待遇與工作面談清單",
+    "interviewChecklistQuestions": [
+      {
+        "label": "授課和備課",
+        "question": "替代場地改課、器材及帶隊是否能排進正常工時，按鐘點案件的準備另計嗎？"
+      },
+      {
+        "label": "行政責任",
+        "question": "課程統籌只是彙整資料，還是要研商課程、主持會前對照或追蹤實施？職級依何認列？"
+      },
+      {
+        "label": "比較聘期",
+        "question": "教師減授、職務加給、專案合約期限及學期交接期如何寫入書面？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週桌面作品",
+    "title": "四週從教案走到可審版本",
+    "summary": "用公開規範和匿名自製資料做兩個工作樣本。會議與審核只在紙上演示。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "國中技藝教育教師",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀高雄市技藝教育公開課程段，為兩個不同職群各列一個可觀察成果，說明場地條件。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "按國中技藝教育實施辦法第六至七條列班型、節數、任教與需核准者，交課時與安全表。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀總綱第三十七頁課程設計段，寫有場地與無場地兩個活動方案，對應同一學習目標。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "用總綱教學實施段的目標與評量邏輯，交一頁週進度和教學回饋表。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "課程與教學統籌人員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀總綱第三十七頁課程計畫欄，畫出架構、教學重點、評量及進度的版本清單。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀國中技藝教育實施辦法第六條，將三個自編職群場地和教具需求填成對照矩陣。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀總綱同頁課發會組織與運作，做會議議程及決定留痕，用自編票數驗算。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "按照總綱同頁備查與說明要求，交備查前核對表及學生家長可讀的一頁改課摘要。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你要交可以教的課，還是可以審的計畫？",
+    "summary": "回想兩張卡哪種最想做下去。帶一份無學生資料的材料去面談，讓主管說明真正的操作窗口。",
+    "skillsHeading": "我願意投入的工作",
+    "skillsOptions": [
+      {
+        "id": "lesson",
+        "track": "roleA",
+        "label": "願意改一堂課",
+        "summary": "場地不夠時會主動重排教案，讓學習目標、示範和評量一致。",
+        "interviewQuestions": [
+          "學習目標通常由任教者還是跨校團隊共同定？"
+        ]
+      },
+      {
+        "id": "map",
+        "track": "roleB",
+        "label": "願意確認整體資源",
+        "summary": "課時和場地對不上時想找依據，能整理每週安排與審議差異。",
+        "interviewQuestions": [
+          "承辦人可提出變動，還是只能彙整和填報？"
+        ]
+      },
+      {
+        "id": "trace",
+        "label": "習慣保留版本",
+        "summary": "知道何時應留下原資料，能告訴下一位怎麼找到通過的決議。",
+        "interviewQuestions": [
+          "新的課程或教材由哪個會議確認？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我會先核對的條件",
+    "conditionsOptions": [
+      {
+        "id": "space",
+        "track": "roleA",
+        "label": "教具及合作場地",
+        "summary": "看可用人力、移動及安全配置，不把會議表上有名字視為已借到場地。",
+        "interviewQuestions": [
+          "臨時改地點時誰有權通知和調整課程？"
+        ]
+      },
+      {
+        "id": "desk",
+        "track": "roleB",
+        "label": "共同審議",
+        "summary": "把擬稿、審議與備查分開，核聘書的責任。",
+        "interviewQuestions": [
+          "排課衝突誰出方案，哪個版本能公告？"
+        ]
+      },
+      {
+        "id": "pay",
+        "label": "工作時間與報酬",
+        "summary": "教務、課後及場地輪值是否有補休或津貼，依正式條件估工時。",
+        "interviewQuestions": [
+          "評量、會議與準備資料平常誰做、工時怎麼列？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "合作場地臨時無法使用，能擬哪種替代教案？誰核？",
+      "這個缺負責修訂課程或只彙整教師送件？誰安排審議和備查？"
+    ],
+    "crossTrackNote": "把學習成果和計畫進度都留一份，但核可對象與實施責任分開向兩個主管問。",
+    "offlinePrintHint": "把面談答覆寫成可回讀紀錄，附聘任類別、日期和仍待確認的範圍。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘：一個時段少了，怎麼回報？",
+    "summary": "任選一軌。國教院總綱 PDF 第三十七頁列課發會通過與備查，國中專法另規範技藝課。題面含所有數字，無須登入。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "國教院十二年國教課綱總綱",
+        "href": "https://stv.naer.edu.tw/data/course_outline/%28111%E5%AD%B8%E5%B9%B4%E5%BA%A6%E5%AF%A6%E6%96%BD%29%E5%8D%81%E4%BA%8C%E5%B9%B4%E5%9C%8B%E6%95%99%E8%AA%B2%E7%A8%8B%E7%B6%B1%E8%A6%81%E7%B8%BD%E7%B6%B1.pdf#page=37",
+        "note": "實體 PDF 37，柒之一課發會審議及課程計畫欄位與備查；區分審議和單人草擬。"
+      },
+      {
+        "label": "《國民中學技藝教育實施辦法》",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070005",
+        "note": "112-11-17，第 2、4–7 條；合作模式、遴輔、規劃核可和任教條件。"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummary": "四月二日紙面版：原定六個週四各三節，合作端目前只確定五次，第六次場地未核。可提校內紙面匹配活動，保留原版的職群辨識與工作步驟排序。原因及實際場地安排都未知。\n\n課發會有十二席，八席出席，三票同意。題面依總綱以全體三分之二出席、出席二分之一同意核對。召集人核教案與可提供範圍，教務組長核議程包及範圍，授權人員交。",
+    "taskA": {
+      "title": "A 軌交三節替案",
+      "instruction": "算總節數、已確定與待核節數，交一個方法、一項觀察證據及授權。"
+    },
+    "taskB": {
+      "title": "B 軌交審議核對",
+      "instruction": "算原定、已確定與待核節數；寫兩道票數門檻和現在能否報備。"
+    },
+    "rubricTitle": "核對交付",
+    "rubricHeading": "共用與各軌檢核",
+    "rubricPassRule": "選一軌作答，通過共用及所選軌的所有評分條件。",
+    "rubricItems": [
+      "共用：留四月二日版原數與未知的原因及場地，說明授權承辦交。",
+      "A軌：十八節、十五節、三節；紙面匹配及排序證據，召集人核卡和範圍。",
+      "B軌：同三數；八出席達標、需四同意而僅三，未通過；教務組長核卡和範圍。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "保留四月二日版，原有十八節，十五節場地已確定，另三節待核，變動原因與實際場地未知。提校內紙面匹配，讓學員辨識職群並排序工作步驟，以能說明排序理由作觀察證據。教學召集人核卡及可提供範圍，授權承辦交。把替案標成待核，勿覆蓋原課表。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "四月二日版原數保留，十八節內十五節確定、三節待核，原因與場地未知。十二席至少八人出席；八出席至少須四票同意，只得三票，尚未通過，不能依本次結果報備。教務組長核議程卡和可提供範圍，由授權承辦交。將未過的票數紀錄帶回下一次審議。"
+  },
+  "tools": {
+    "title": "做完試做後的下一步",
+    "summary": "用一張桌面作品確認哪一種交付值得再做，再把現場要問的條件留在工具中。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "整理興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "accent",
+        "title": "看想投入的工作活動",
+        "description": "用何倫結果回想自己更偏好調整課堂實作或整理整校計畫。",
+        "purposeHint": "記下一個可以用公開材料做的練習。",
+        "ctaLabel": "開始職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核對工作方式",
+        "meta": "費馬職業測驗 94 題",
+        "tone": "roleB",
+        "title": "核對日常工作節奏",
+        "description": "把課堂時間、會議與協調窗口與版本覆核放在一起，比較偏好的工作方式。目前作答頁與完整興趣報告範例使用簡體中文。",
+        "purposeHint": "確認自己願意負責到哪個階段。",
+        "ctaLabel": "查看職業測驗入口",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "繼續比較",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "比較附近的職務",
+        "description": "對照技高課程任教、校內教務及特教課程分工，看哪種需要持續到場。",
+        "purposeHint": "用同一份證據比較，再回頭查資格和薪資。",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下求職行動",
+        "meta": "職涯探索工作表",
+        "tone": "neutral",
+        "title": "記下面談要核對的條件",
+        "description": "把誰核教學、誰審議計畫和誰負責備查分成三行。",
+        "purposeHint": "保留工作負責人、聘任身分及下次追蹤時間。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "國中技藝教育教師職業檔案",
+        "href": "/zh-TW/career/jobs/career-technical-education-teachers-middle-school"
+      },
+      {
+        "label": "課程與教學統籌人員職業檔案",
+        "href": "/zh-TW/career/jobs/instructional-coordinators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay-level",
+      "question": "兩份學校工作能查到全臺薪資差嗎？",
+      "answer": "表 3 沒有可比單列，表 17 只及學前與教育輔助及其他教育業，且調查不含國小以上公私校。待遇組成應依教師或約用聘書看本薪、加給、獎金或鐘點。"
+    },
+    {
+      "id": "pay-different",
+      "question": "課程統籌怎麼定級，技藝教師怎麼認年資？",
+      "answer": "按任用類型問人事。正式教師查薪級、採計年資、加給或減授，外部約聘查專案等級與職責、年度續約調整。鐘點合作要另查場次與備課。"
+    },
+    {
+      "id": "pay-talk",
+      "question": "怎麼識別只發教材或填表的職缺？",
+      "answer": "請對方用去年一次課程變動示範誰改設計與評量、誰核議程與追實施。再問這份聘用要不要對結果負責，以及準備與溝通是否算工時。"
+    },
+    {
+      "id": "pay-compare",
+      "question": "同個縣市怎麼比兩份 offer？",
+      "answer": "先以同期間保障的底薪、加給及月數比較，估課堂、器材、跨校、會議和版本修訂時間，另外核未保證的專案獎或加給。"
+    },
+    {
+      "id": "job",
+      "question": "統籌人員能決定全校開哪些課嗎？",
+      "answer": "可安排資料、歸納方案、擬工作分配，但課發會審議學校課程計畫，由校方依規報備。職務的授權應看實際流程。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 可以代寫兩邊的交付嗎？",
+      "answer": "可以用匿名自編材料起草節次對照或版本核對清單。教師核學習目標、工具與安全，統籌核時間和決議，課發會和校方完成依法審議的工作。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "臺灣任用與職務來源",
+      "links": [
+        {
+          "label": "《國民中學技藝教育實施辦法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070005",
+          "note": "112-11-17，第 2、4–7 條；合作模式、遴輔、規劃核可和任教條件。"
+        },
+        {
+          "label": "《技術及職業教育法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0040028",
+          "note": "108-12-31，第 3、10 條，職業試探及職業準備。"
+        },
+        {
+          "label": "《教師法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0020040",
+          "note": "高級中等以下教師資格檢定及聘任制度。"
+        },
+        {
+          "label": "《教育人員任用條例》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0150017",
+          "note": "國小、國中及高中資格依各教育階段與類別。"
+        },
+        {
+          "label": "國教署國中生涯發展教育及技藝教育",
+          "href": "https://www.k12ea.gov.tw/Tw/Station/AffairDetail?filter=63F293A9-0155-41A3-97B7-46E43E4685FE&id=741eb58e-8cb3-4051-a1cc-eabbe6085f50",
+          "note": "依據、對象及國中兩類工作。"
+        },
+        {
+          "label": "國教署國中生涯與技藝教育補助原則",
+          "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=FL045424",
+          "note": "113 年發布版本，方案目的及工作範圍。"
+        },
+        {
+          "label": "國教院十二年國教課綱總綱",
+          "href": "https://stv.naer.edu.tw/data/course_outline/%28111%E5%AD%B8%E5%B9%B4%E5%BA%A6%E5%AF%A6%E6%96%BD%29%E5%8D%81%E4%BA%8C%E5%B9%B4%E5%9C%8B%E6%95%99%E8%AA%B2%E7%A8%8B%E7%B6%B1%E8%A6%81%E7%B8%BD%E7%B6%B1.pdf#page=37",
+          "note": "實體 PDF 37，柒之一課發會審議及課程計畫欄位與備查；區分審議和單人草擬。"
+        },
+        {
+          "label": "國教署高級中等學校課程計畫資料",
+          "href": "https://course.k12ea.gov.tw/courseinformation/data.asp",
+          "note": "現行公開手冊、技高課程計畫空白格式；讀者可查頁面列出的版本。"
+        },
+        {
+          "label": "國教署技高課程推動工作圈",
+          "href": "https://www.k12ea.gov.tw/Tw/Station/AffairDetail?filter=63F293A9-0155-41A3-97B7-46E43E4685FE&id=868fd3b4-9225-4f4b-95eb-5c15f27d7005",
+          "note": "群科課程、實習技能領域；臺灣工作背景。"
+        }
+      ]
+    },
+    {
+      "id": "salary",
+      "title": "勞動部調查及教師待遇",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查方法",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/",
+          "note": "全時受僱、觀察期間及產業排除。"
+        },
+        {
+          "label": "勞動部調查摘要",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/114summary.pdf#page=6",
+          "note": "PDF 6 調查排除小學以上公私立學校、政府機關、兼職、自營。"
+        },
+        {
+          "label": "勞動部 114 年職類別薪資表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30",
+          "note": "PDF 30–35 完整核查，31 頁補教業教師 26,103／37,254 元／45.7 萬；無本頁學校職名單列，不能代理。ODS XML 實體第 64 列。"
+        },
+        {
+          "label": "勞動部 114 年職類別薪資表 17",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=160",
+          "note": "PDF 160–163 教育業只列學前及教育輔助與其他教育業；ODS 第 17 列補教 26,082／37,253／45.7，不是校內人員資料。"
+        },
+        {
+          "label": "《教師待遇條例》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=H0150046",
+          "note": "第 3、4 條；適用對象及本薪、年功薪、加給、獎金。"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "公開原件與桌面練習",
+      "links": [
+        {
+          "label": "高雄市國中技藝教育課程簡介",
+          "href": "https://jhskills.kh.edu.tw/script1/index015.asp",
+          "note": "免登入可讀三年級、職群、師資、遴輔及進路，地方案例。"
+        },
+        {
+          "label": "花蓮縣教育處 115 學年度技藝課程公告",
+          "href": "https://news.hlc.edu.tw/modules/news/index.php?id=126557&page=department",
+          "note": "115-04-09 公文；頁面列抽離式申請及計畫書附件，備援用法規與離線題面。"
+        },
+        {
+          "label": "國教院十二年國教課綱總綱",
+          "href": "https://stv.naer.edu.tw/data/course_outline/%28111%E5%AD%B8%E5%B9%B4%E5%BA%A6%E5%AF%A6%E6%96%BD%29%E5%8D%81%E4%BA%8C%E5%B9%B4%E5%9C%8B%E6%95%99%E8%AA%B2%E7%A8%8B%E7%B6%B1%E8%A6%81%E7%B8%BD%E7%B6%B1.pdf#page=37",
+          "note": "實體 PDF 37，柒之一課發會審議及課程計畫欄位與備查；區分審議和單人草擬。"
+        },
+        {
+          "label": "國教署高級中等學校課程計畫資料",
+          "href": "https://course.k12ea.gov.tw/courseinformation/data.asp",
+          "note": "現行公開手冊、技高課程計畫空白格式；讀者可查頁面列出的版本。"
+        },
+        {
+          "label": "教育部技術型高中設計群課綱",
+          "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL002103&kw=",
+          "note": "110-08-19 修正，自 111 學年度起逐年實施；技能領域、專題實作。"
+        }
+      ]
+    }
+  ]
+}

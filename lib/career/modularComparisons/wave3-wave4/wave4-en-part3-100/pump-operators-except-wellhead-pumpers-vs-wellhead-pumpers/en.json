@@ -1,0 +1,518 @@
+{
+  "pairId": "pump-operators-except-wellhead-pumpers-vs-wellhead-pumpers",
+  "locale": "en",
+  "title": "Pump Operator vs. Wellhead Pumper: Transfer Materials or Follow Producing Wells?",
+  "description": "Compare pump operators and wellhead pumpers by work setting, pay, field travel, training and reporting boundaries.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "At a simulated oil-producing lease, a monthly report draft has two empty fields: one for production and one for disposition. The report covers a lease with more than one well. A production record and a transfer record can concern the same operation, but neither blank reveals a volume or who may approve a real action.\n\nA pump operator in the federal category excluding wellhead pumpers works with powered pumps and related equipment that transfer materials in a range of industries. A wellhead pumper works with producing oil or gas wells and their associated field equipment. Both may work around pumps, but the federal occupations are separate: compare a station or transfer assignment with a route involving individual wells. This page uses simulated administrative examples only; it does not teach equipment operation, site inspection, measurement, hazard assessment or response.\n\nA transfer position can focus on equipment serving a station or tank farm. A wellhead position may cover several producing wells, with gauges, flowlines and production records at different locations. O*NET describes monitoring equipment and maintenance among wellhead duties; exactly who performs them depends on the employer and training. These are descriptions of work, not procedures to attempt.",
+    "roleA": {
+      "badgeTitle": "Pump Operators",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Pump operator, pump station operator",
+      "keywords": "Transfer station, manifolds, materials, shift records"
+    },
+    "roleB": {
+      "badgeTitle": "Wellhead Pumpers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Well tender, lease operator, field pumper",
+      "keywords": "Producing wells, field routes, production records, handoffs"
+    },
+    "interviewBoundaryTitle": "Ask about the actual assignment",
+    "interviewBoundaryQuestions": [
+      "What material and transfer facility does this pump position cover, and who supervises a new hire?",
+      "How many producing sites are on a field route, and what training, travel and coverage does the employer provide?"
+    ],
+    "riasecBoundaryNote": "Holland RCI is the top-three FermatMind interest-vector ranking for both roles; O*NET displays the shorter code RC. An interest code does not establish technical competence or authorization."
+  },
+  "topology": {
+    "title": "Two records across a possible operation",
+    "summary": "An oil operation can use both well production and transfer records; the actual job and reporting authority depend on the employer.",
+    "ariaLabel": "Three transfer-work contexts and three producing-well contexts connected by separate documentation.",
+    "leftZoneTitle": "Pump operator",
+    "leftSteps": [
+      {
+        "title": "Workplace",
+        "detail": "A pump job may be at a transfer station, terminal or industrial facility and may handle different materials."
+      },
+      {
+        "title": "Work object",
+        "detail": "The assigned equipment can include powered pumps and manifold systems used to move material between processes."
+      },
+      {
+        "title": "Handoff",
+        "detail": "A transfer-record question goes to the person designated by the employer; a title does not grant authority to release a transfer."
+      }
+    ],
+    "centerZoneTitle": "Simulated lease",
+    "upperBridge": {
+      "title": "Distinct information",
+      "line1": "Transfer or disposition record",
+      "line2": "Well or lease production record"
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "Reporting and operating authority are separate",
+      "line2": "Actual site rules identify responsible personnel"
+    },
+    "rightZoneTitle": "Wellhead pumper",
+    "rightSteps": [
+      {
+        "title": "Workplace",
+        "detail": "The wellhead occupation centers on producing oil and gas wells, sometimes along a field route."
+      },
+      {
+        "title": "Work object",
+        "detail": "The worker’s assignment can involve producing-well equipment and records for the employer."
+      },
+      {
+        "title": "Handoff",
+        "detail": "A production-record gap is directed to the designated reporting team without inferring a value."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare transfer work and producing-well routes",
+    "summary": "One pump vocabulary covers different occupations, employers and reporting scopes.",
+    "roleAColumn": "Pump operator",
+    "roleBColumn": "Wellhead pumper",
+    "expandButtonLabel": "Show 3 more rows: entry, authority and transition",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "scope",
+        "dimension": "What the title covers",
+        "roleA": "O*NET describes powered stationary or portable pumps and manifolds that transfer gases, oil, other liquids, slurries or powders. This specific federal category excludes wellhead pumpers. An opening could be in an industrial operation, pipeline or another setting; ask what material the employer handles.",
+        "roleB": "The separate wellhead-pumper category concerns power pumps and auxiliary equipment used in oil or gas production from wells. The job can be organized around a field route and producing sites rather than one transfer station. Ask what locations, recordkeeping and employer supervision belong to the particular vacancy.",
+        "defaultVisible": true
+      },
+      {
+        "id": "objects",
+        "dimension": "Equipment and information",
+        "roleA": "A transfer job can involve pump stations, lines, manifolds, vessels and records associated with material movement. A job may be based in oil and gas or an unrelated industry. The form of a transfer record varies by employer; a report of disposition is not necessarily a record of one pump or one movement. Transfer operators may deal with gauges, manifolds and records associated with material movement between vessels. Their shift can involve coordinating with dispatch or other staff rather than following a route among producing wells.",
+        "roleB": "A wellhead assignment can involve individual well sites, production-related equipment and field records. An individual well record and a lease-wide monthly report have different scopes. A lease containing several wells cannot identify one well’s output merely from its combined total, and a missing field is not a field measurement. O*NET describes monitoring well equipment and gauges, recording production and maintenance-related work. A worker may move between sites with different records and conditions; a report prepared for an entire lease cannot substitute for a separate well record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "Crew and handoffs",
+        "roleA": "A pump worker may coordinate with a station crew, dispatcher or supervisor, depending on the operation. Ask who receives missing documentation and who is responsible for a transfer decision. Receiving a record is not permission to operate equipment or approve a shipment.",
+        "roleB": "A wellhead pumper can communicate with field leads, production staff or a reporting team. A company may have employees who collect information and different personnel who prepare or certify regulatory reports. Ask who supervises the route and who handles unresolved documentation; do not infer filing authority from the title.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "The cost of the schedule",
+        "roleA": "A fixed station and a portable or multi-site pump role can have different travel, shifts and work environments. Some jobs require nights or standby coverage. Ask about guaranteed hours, paid travel, relief and exposure to weather or remote locations, then compare the actual offer rather than a national median alone.",
+        "roleB": "A producing-well route may involve travel between sites and changes in weather, terrain or driving conditions. Hours, on-call work, vehicle arrangements and support vary by employer. Ask for an ordinary route, paid travel policy, coverage and how the organization provides training and supervision; do not attempt field tasks from an online example. O*NET respondents report outdoor work, vehicle use and exposure to contaminants and hazardous conditions. OSHA notes that oil and gas sites can involve flammable gases and hydrogen sulfide. Ask the employer about paid training, support and actual working conditions; this page provides no hazard assessment or field response instruction.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Learning and supervision",
+        "roleA": "BLS lists high school or equivalent and moderate-term on-the-job training as typical for the non-wellhead pump category, with no related work experience as its typical entry category. A specific employer may set additional conditions. Ask when training starts, whether it is paid and what happens before core work is assigned.",
+        "roleB": "BLS lists high school or equivalent and moderate-term on-the-job training for wellhead pumpers, with less than five years of related experience as its typical category. That is a national classification rather than a requirement for every vacancy. Request the employer’s paid training, supervision, work schedule and progression criteria.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Regulation and authority",
+        "roleA": "A transfer site’s requirements depend on its material, facility and jurisdiction. A public water or industrial assignment may be regulated differently from an oil-producing lease. Employer training and site procedures govern actual duties; the federal occupation name is not itself an individual operating license.",
+        "roleB": "Texas and North Dakota publish oil and gas production reporting requirements for defined producers or operators. A regulated company or reporting operator is not automatically the individual employee with the title wellhead pumper. Ask who prepares, approves and files reports and whether a particular assignment has additional credentials.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Moving between roles",
+        "roleA": "Experience communicating about material transfers may help an applicant describe relevant work at a producing operation. It does not qualify the person to perform well-site duties. Ask which prior experience the employer credits, what training is paid and how the new site assigns supervision and authority.",
+        "roleB": "A wellhead pumper may bring experience with field records and shift communication to a transfer employer, but a new site can involve another material and equipment. Ask about travel, paid retraining, the actual material and the employer’s assigned work. A paper record exercise does not establish readiness for either job.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A lease report with two different gaps",
+    "summary": "The public Texas form is a monthly lease report; the case and all people are simulated.",
+    "triggerLabel": "Simulated packet: ",
+    "triggerBody": "Simulated Cedar Lease includes producing wells W1 and W2 and a transfer station S1. Its July monthly report draft leaves oil production and disposition volume blank. A coordinator sends the production gap to a production-records lead, the disposition gap to a transfer-records lead, and informs the shift lead that both remain pending.",
+    "triggerCaveat": "The public Form PR is an example of distinct monthly report fields, not a Cedar Lease filing or proof of who may operate equipment or certify a report.",
+    "rows": [
+      {
+        "stage": "Transfer information",
+        "roleLabel": "Pump operator",
+        "tone": "roleA",
+        "verifiedFacts": "The invented lease report has no disposition-volume entry for July.",
+        "openGaps": "The production field does not provide a missing disposition volume or establish whether a particular transfer occurred.",
+        "actionAndApproval": "The simulated coordinator sends the documentation question to the transfer-records lead and flags the pending gap to the shift lead. Actual operating and reporting approvers are not identified."
+      },
+      {
+        "stage": "Production information",
+        "roleLabel": "Wellhead pumper",
+        "tone": "roleB",
+        "verifiedFacts": "The invented lease report has no production entry for July, and the simulated lease contains two wells.",
+        "openGaps": "The disposition field does not provide the missing production total or reveal W1’s individual output.",
+        "actionAndApproval": "The coordinator sends the gap to the production-records lead and flags it to the shift lead. No person is asserted to be authorized to operate or sign a filing."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A documentation handoff, not a filing",
+    "recoveryAcceptanceCriteria": "Identify the two separate missing monthly fields, route each through the coordinator to its designated records lead and tell the shift lead both remain pending. No amount, equipment state, shipment, operation or regulatory filing is inferred.",
+    "defenseLayerNote": "Lease production, disposition and an authorized certification are different matters."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and reporting responsibilities",
+    "summary": "Compare national employee estimates, then ask about a specific employer and site.",
+    "salaryHeading": "The ranges overlap",
+    "salaryBody": "The pump-operator 90th percentile exceeds the wellhead-pumper median, although the wellhead median is higher. May 2025 national OEWS annual estimates at the 10th, 25th, median, 75th and 90th percentiles were $39,420, $47,560, $61,770, $77,210 and $91,820 for pump operators excluding wellhead pumpers, compared with $44,100, $52,330, $69,960, $82,200 and $98,170 for wellhead pumpers. The median gap is $8,190. OEWS describes wage-and-salary employees and excludes self-employed income, overtime premiums and employer benefit costs. These cross-sectional distributions do not promise a starting salary or predict a person’s earnings trajectory.\n\nThe location, material and employer change the comparison. A pump role may serve an industrial transfer site outside oil and gas, while a wellhead job is connected to producing wells. National medians combine employees with different experience and workplaces. Ask whether an offer guarantees a base rate and hours, whether travel between sites is paid, how nights and callouts are handled and who supplies a vehicle. An advertised annual amount may reflect assumptions that are not identical to another employer’s schedule.\n\nPut employee offers on a comparable number of guaranteed paid hours and weeks: multiply an hourly base by guaranteed hours or divide annual base by those hours. List conditional overtime, standby, travel, benefits and equipment costs separately. Ask how assigned site, experience and training affect grade, raises and incentives, and whether a trainee has a paid route to supervised core work rather than indefinite repetitive support without feedback. For a five-year comparison from the same start date, add paid earnings and loan proceeds, subtract tuition net of grants, living and travel costs and actual loan payments, and show remaining debt separately. Compare optional schooling against paid employer training using stated work weeks, taxes and interest; borrowed money is not earnings.",
+    "certs": [
+      {
+        "name": "Texas oil and gas reporting",
+        "officialScope": "The Railroad Commission of Texas describes monthly production and disposition reports for covered oil and gas producers or operators. Form PR contains a certification by an authorized reporting party.",
+        "workplaceBoundary": "A regulated producer or operator may be a company or reporting entity; the reporting requirement does not automatically mean an employee with the title wellhead pumper holds a personal state license or signs the form.",
+        "verificationTips": "Ask the employer who prepares, approves and files reports, and confirm current obligations with the Railroad Commission.",
+        "officialLinks": [
+          {
+            "label": "Texas oil and gas filing checklist",
+            "href": "https://www.rrc.texas.gov/oil-and-gas/oil-and-gas-forms/oil-gas-filing-checklist/",
+            "note": "Reporting by covered operators."
+          },
+          {
+            "label": "Texas Form PR",
+            "href": "https://www.rrc.texas.gov/media/vurjvrzb/formprf.pdf",
+            "note": "Public monthly report example."
+          }
+        ]
+      },
+      {
+        "name": "North Dakota producer reporting",
+        "officialScope": "North Dakota’s Tax Commissioner describes monthly oil and gas tax reporting for producers, operators and in-kind interests, with a waiver process in defined circumstances.",
+        "workplaceBoundary": "A tax-reporting obligation for a producer or operator is not proof of a personal license for every field employee. The state and exact duties matter.",
+        "verificationTips": "Confirm the employer’s reporting entity, current requirements and any role-specific qualification with the state and employer.",
+        "officialLinks": [
+          {
+            "label": "North Dakota reporting instructions",
+            "href": "https://www.tax.nd.gov/sites/www/files/documents/forms/business/oil-gas/oil-and-gas-reporting-instructions.pdf",
+            "note": "Physical page 4, producer/operator scope."
+          }
+        ]
+      },
+      {
+        "name": "Employer training and assigned work",
+        "officialScope": "BLS describes typical education and on-the-job training for the two federal occupational categories. Actual employers can impose additional training and qualification requirements.",
+        "workplaceBoundary": "Completing a general course or reading a form does not authorize work at a station or well site.",
+        "verificationTips": "Request the written paid-training plan, assigned material and site, supervision and progression criteria.",
+        "officialLinks": [
+          {
+            "label": "BLS occupation data",
+            "href": "https://www.bls.gov/ooh/about/data-for-occupations-not-covered-in-detail.htm",
+            "note": "Typical preparation categories."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Site",
+        "question": "What material, station or producing wells are assigned to this position?"
+      },
+      {
+        "label": "Travel",
+        "question": "How are field travel, vehicle use, standby and night coverage paid?"
+      },
+      {
+        "label": "Training",
+        "question": "Which training is paid and who supervises a new employee?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the work around the pump",
+    "summary": "An interest in machinery does not establish field or station qualification.",
+    "skillsHeading": "Activities to explore",
+    "skillsOptions": [
+      {
+        "id": "transfer",
+        "label": "Material-transfer setting",
+        "summary": "A pump role may involve one facility or several locations and can handle materials outside oil and gas. Ask what the position covers and what records are part of its work. A public report example does not describe every station.",
+        "interviewQuestions": [
+          "What material and transfer facility are assigned to this job?"
+        ]
+      },
+      {
+        "id": "well",
+        "label": "Producing-well setting",
+        "summary": "A wellhead-pumper assignment is tied to oil or gas production from wells. Routes and responsibility vary by employer. Ask how many locations a shift covers and what supervision a new worker receives; a career page cannot qualify a person to enter or work at a site. The occupation may combine time in a vehicle, work around producing equipment and documented handoffs; ask which parts of that mix are expected in the specific job.",
+        "interviewQuestions": [
+          "How is a field route organized and who supports a trainee?"
+        ]
+      },
+      {
+        "id": "records",
+        "label": "Recordkeeping and handoffs",
+        "summary": "Both roles can involve records that must be routed accurately. A monthly lease total is not an individual well log, and a disposition field does not establish the condition of equipment. Actual reporting and operating processes belong to the organization and authorized personnel.",
+        "interviewQuestions": [
+          "Who receives a documentation gap and who is authorized to resolve it?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "travel",
+        "label": "Location and travel",
+        "summary": "A fixed station and a well route can require very different commuting and travel. Ask whether work time includes driving between sites, whether a vehicle is supplied and where a shift begins and ends. Individual positions vary, so compare a real roster rather than a job title.",
+        "interviewQuestions": [
+          "How much travel is typical and when does paid time begin?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Shifts and standby",
+        "summary": "Both kinds of operation can include night, weekend or standby work. Ask how often a worker is called, what notice is given and who provides relief. A national employee wage distribution cannot tell you how many hours or callouts are required in a specific vacancy.",
+        "interviewQuestions": [
+          "What are guaranteed hours, call frequency and relief coverage?"
+        ]
+      },
+      {
+        "id": "training",
+        "label": "Paid learning and progression",
+        "summary": "Employers use site-specific training and supervision. Compare the paid start date, instruction, assessment and the opportunity to progress to supervised core responsibilities. A generic online certificate or paper exercise is not authorization to operate equipment.",
+        "interviewQuestions": [
+          "Which training is paid and how does a new hire progress?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which facility, material and supervised duties are attached to this job?"
+    ],
+    "crossTrackNote": "Accurate communication can help a transition, but site-specific authorization and employer training do not automatically transfer.",
+    "offlinePrintHint": "Record one question about paid travel and one about supervision."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Compare production and disposition fields",
+    "summary": "Choose one five-minute paper-only track. Do not measure, calculate, operate equipment, assess hazards or submit a report.",
+    "publicLinksHeading": "Public report reference: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Texas Form PR monthly production report",
+        "href": "https://www.rrc.texas.gov/media/vurjvrzb/formprf.pdf#page=1",
+        "note": "PDF page 1: lease name, Production column 6, Disposition Volume column 7 and authorized certification."
+      },
+      {
+        "label": "Texas Form PR instructions",
+        "href": "https://www.rrc.texas.gov/media/mxcpw5vn/form-pr-instructions-01-25-2022.pdf#page=1",
+        "note": "Page 1 describes monthly lease-level reporting; it is not an individual shift log."
+      }
+    ],
+    "factSummaryHeading": "Invented packet: ",
+    "factSummary": "Simulated Cedar Lease has wells W1 and W2 and transfer station S1. A July lease-report draft has no production entry and no disposition-volume entry. The coordinator sends the production question to a production-records lead and the disposition question to a transfer-records lead, then flags both to the shift lead. The public form is a field reference, not a Cedar filing. The packet supplies no volume or authorization.",
+    "taskA": {
+      "title": "Track A: Transfer-side record",
+      "instruction": "Find Disposition Volume in Form PR column 7. Identify the missing July disposition entry and explain why a separate production field cannot supply it. Route a note through the coordinator to the transfer-records lead; do not enter or infer a value."
+    },
+    "taskB": {
+      "title": "Track B: Production-side record",
+      "instruction": "Find Production in Form PR column 6. Identify the missing July production entry and explain why a lease total would not by itself give W1 output. Route a note through the coordinator to the production-records lead; do not calculate or file."
+    },
+    "rubricTitle": "Check the common and chosen-track items",
+    "rubricPassRule": "Choose one track and meet both common checks and both checks for that track.",
+    "rubricItems": [
+      "Common: Distinguish the public monthly lease form from simulated Cedar Lease; do not infer a volume, equipment state or operating decision.",
+      "Common: Send the relevant gap through the coordinator to its named records lead and flag it to the shift lead without claiming filing or approval.",
+      "Track A: Identify July’s blank Disposition Volume field using Form PR column 7.",
+      "Track A: Explain that a production field does not supply the missing disposition entry.",
+      "Track B: Identify July’s blank Production field using Form PR column 6.",
+      "Track B: Explain that a lease total for W1 and W2 would not by itself reveal W1’s individual output."
+    ],
+    "sampleAnswerALabel": "Transfer record note: ",
+    "sampleAnswerA": "Texas Form PR separates monthly Production from Disposition Volume; it is a public lease report, not a Cedar Lease filing. In the simulated July draft, disposition volume is blank, and the separate production field cannot supply that missing entry. Please send the question through the coordinator to the transfer-records lead and flag it to the shift lead. I have not entered a volume, concluded that a transfer occurred, operated equipment or claimed approval.",
+    "sampleAnswerBLabel": "Production record note: ",
+    "sampleAnswerB": "Texas Form PR has a Production column for a monthly lease report; it is not an individual well shift log. The simulated July production entry for Cedar Lease is blank. Even if a lease total were known, it would not by itself show W1 output when W1 and W2 are included. Please send the gap through the coordinator to the production-records lead and flag it to the shift lead. I have not calculated a volume or filed or approved a report."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use these resources to compare preferences and prepare source-based questions.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Pump Operators, Except Wellhead Pumpers",
+        "href": "/en/career/jobs/pump-operators-except-wellhead-pumpers"
+      },
+      {
+        "label": "Wellhead Pumpers",
+        "href": "/en/career/jobs/wellhead-pumpers"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work conditions and preferences.",
+        "purposeHint": "Use when schedule and work structure matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore a different career comparison.",
+        "purposeHint": "Use when another occupation interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Save questions for an employer.",
+        "purposeHint": "Use before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the difference between a pump operator and a wellhead pumper?",
+      "answer": "The federal pump-operator category here covers powered pumps and manifolds transferring materials and excludes wellhead pumpers. Wellhead pumpers work with producing oil or gas wells and associated equipment. A job’s actual material, site and duties determine its scope."
+    },
+    {
+      "id": "median",
+      "question": "Which role has the higher national median wage?",
+      "answer": "The May 2025 OEWS national employee median was $61,770 for pump operators excluding wellhead pumpers and $69,960 for wellhead pumpers, an $8,190 difference. These estimates combine employers and experience levels and do not guarantee a starting offer."
+    },
+    {
+      "id": "overlap",
+      "question": "Can a pump operator earn more than a wellhead pumper?",
+      "answer": "The national distributions overlap: the pump-operator 90th percentile was $91,820, above the wellhead-pumper median of $69,960. These are group estimates at one date, not a prediction for two people or evidence that one career will follow a specific pay path."
+    },
+    {
+      "id": "offer",
+      "question": "How should I compare offers?",
+      "answer": "Put guaranteed base pay on equal paid hours and weeks; list conditional overtime, standby, field travel, benefits and vehicle costs separately. Ask how assigned sites, experience and qualifications affect grade, raises and incentives, and whether a paid trainee can progress to supervised core work instead of indefinite repetitive support."
+    },
+    {
+      "id": "cost",
+      "question": "How should I compare school and paid training?",
+      "answer": "Use a common five-year start date: add earned pay and loan proceeds, subtract tuition net of grants, living and travel costs and actual loan payments, then show remaining debt. Compare optional schooling with employer-paid training using stated work-week, tax and interest assumptions. A loan is not earnings."
+    },
+    {
+      "id": "report",
+      "question": "Does every wellhead pumper file a state production report?",
+      "answer": "No. Texas reporting requirements apply to defined operators and production; the authorized reporting party may be a company or designated employee. A job title alone does not identify the filer or authorize a person to sign a report."
+    },
+    {
+      "id": "record",
+      "question": "Can a lease total reveal an individual well’s output?",
+      "answer": "Not by itself when the lease includes multiple wells. The Texas public report identifies monthly lease-level fields; an individual-well record and any authorized allocation process are separate. The simulated example supplies no production values."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI assist with in 2026?",
+      "answer": "An approved tool might organize a list of existing transfer or production records and flag a blank field for a responsible employee to review. It cannot infer volumes, evaluate equipment or hazards, choose settings, operate a well or certify a filing. Verify the original source and keep confidential facility data out of unapproved services."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and national wages",
+      "links": [
+        {
+          "label": "O*NET pump operators",
+          "href": "https://www.onetonline.org/link/summary/53-7072.00",
+          "note": "Federal category excludes wellhead pumpers."
+        },
+        {
+          "label": "O*NET wellhead pumpers",
+          "href": "https://www.onetonline.org/link/summary/53-7073.00",
+          "note": "Producing-well occupation."
+        },
+        {
+          "label": "Pump-operator national wages",
+          "href": "https://www.onetonline.org/link/localwages/53-7072.00?st=ND",
+          "note": "May 2025 United States row."
+        },
+        {
+          "label": "Wellhead-pumper national wages",
+          "href": "https://www.onetonline.org/link/localwages/53-7073.00",
+          "note": "May 2025 United States percentiles."
+        },
+        {
+          "label": "BLS occupation data",
+          "href": "https://www.bls.gov/ooh/about/data-for-occupations-not-covered-in-detail.htm",
+          "note": "Typical education and training."
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Employee wage definitions."
+        },
+        {
+          "label": "OSHA oil and gas extraction hazards",
+          "href": "https://www.osha.gov/oil-and-gas-extraction/hazards",
+          "note": "Industry hazards and employer context; not a field procedure."
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Regulatory reporting examples",
+      "links": [
+        {
+          "label": "Texas oil and gas filing checklist",
+          "href": "https://www.rrc.texas.gov/oil-and-gas/oil-and-gas-forms/oil-gas-filing-checklist/",
+          "note": "Operator reporting scope."
+        },
+        {
+          "label": "North Dakota reporting instructions",
+          "href": "https://www.tax.nd.gov/sites/www/files/documents/forms/business/oil-gas/oil-and-gas-reporting-instructions.pdf#page=4",
+          "note": "Producer/operator reporting, physical page 4."
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "title": "Public paper reference",
+      "links": [
+        {
+          "label": "Texas Form PR",
+          "href": "https://www.rrc.texas.gov/media/vurjvrzb/formprf.pdf#page=1",
+          "note": "Physical page 1; monthly production and disposition fields."
+        },
+        {
+          "label": "Texas Form PR instructions",
+          "href": "https://www.rrc.texas.gov/media/mxcpw5vn/form-pr-instructions-01-25-2022.pdf#page=1",
+          "note": "Monthly lease reporting context."
+        }
+      ]
+    }
+  ]
+}

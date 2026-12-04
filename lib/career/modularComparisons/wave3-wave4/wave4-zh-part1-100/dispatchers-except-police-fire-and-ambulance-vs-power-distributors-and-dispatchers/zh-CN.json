@@ -1,0 +1,579 @@
+{
+  "pairId": "dispatchers-except-police-fire-and-ambulance-vs-power-distributors-and-dispatchers",
+  "locale": "zh-CN",
+  "title": "普通调度员 vs 电力调度员：改一张派工单，还是接一班授权记录？",
+  "description": "普通调度和电力调度都要留交班记录，责任和资格从何而来？用两张离线单比较业务改派与受权限约束的文书核验。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "车队值班台收到客户改约，要重算可用人手和承诺。电网值班资料少了一条签收，要分清谁有权限复核、哪个时点的记录能交给下班。普通调度的关键交付是业务可执行的派工版本。电力调度在有规定的机构和管辖范围内工作，值班记录须能追到状态来源和授权身份。\n\n若你喜欢一通电话就能把一班人和两个任务排齐，先看普通调度的岗位边界。若你更适应规定场景下持续观察、值班记录、培训考核和高精度交接，再核电力调度的录用和上岗条件。电力公司的商业客服、工单流转和电网值班各有分工。面试先问该岗位属于什么机构，实际交哪张表以及谁签收。",
+    "roleA": {
+      "badgeTitle": "调度员（不含警务、消防和救护）",
+      "riasecLabel": "霍兰德 CRE",
+      "aliases": "普通派工、车队、现场服务与维修工单调度。",
+      "keywords": "资源可用窗口 · 工单 · 发布 · 接单回执"
+    },
+    "roleB": {
+      "badgeTitle": "电力调度员",
+      "riasecLabel": "霍兰德 RCE",
+      "aliases": "电网调度机构中的电力调度、调控与值班角色。",
+      "keywords": "电网调度机构 · 值班日志 · 培训考核 · 调度管辖范围"
+    },
+    "interviewBoundaryTitle": "用一次交班问清楚岗位真实性",
+    "interviewBoundaryQuestions": [
+      "谁批业务窗口，谁发布，谁拿到现场服务的完成凭据？",
+      "培训结业、合格证明、批准值班和实际工作管辖范围要过哪些节点？"
+    ],
+    "riasecBoundaryNote": "霍兰德三字母概括这个站点的职业兴趣向量。实际选择还要看用工、场景、职责与工作条件。"
+  },
+  "topology": {
+    "title": "一个缺回执，两套工作证据",
+    "summary": "企业派工顺着承诺和人员排程核实。电力轨只比纸面文书的接收与核验权，用角色清单划出记录范围。",
+    "ariaLabel": "一个缺回执，两套工作证据",
+    "leftZoneTitle": "企业服务排班",
+    "centerZoneTitle": "同号差异记录",
+    "rightZoneTitle": "电力值班文书",
+    "leftSteps": [
+      {
+        "title": "筛可行安排",
+        "detail": "核客户改约书面时间、供服务队的窗口和合同约束，留原记录。"
+      },
+      {
+        "title": "写报批的派工单",
+        "detail": "分列新约、可用人和超窗候选，经理批后才把有效版送执行队。"
+      },
+      {
+        "title": "追完工证据",
+        "detail": "已回接收可说明接单。将计划完成状态留给实际服务记录，交班写出尚待谁回单。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "对照来源",
+        "detail": "按时点区分上一班准备稿和最新资料，查看附件存在性和签名，保留每一版。"
+      },
+      {
+        "title": "判断文书权限",
+        "detail": "从实际岗位职责核对由谁接手、谁复核，能登记的人员保留记录缺口。"
+      },
+      {
+        "title": "交待核项",
+        "detail": "只交给具备权限的核验岗位，回执另记时点、编号及签字角色，对未核事项不加工为结论。"
+      }
+    ],
+    "upperBridge": {
+      "title": "先写下问题",
+      "line1": "使用各自业务编号和核对时间",
+      "line2": "不同业务审批角色不互用"
+    },
+    "lowerBridge": {
+      "title": "交班表分已知和待核",
+      "line1": "保留来源、提交、收件、复核等字段",
+      "line2": "收件后还需授权角色核实实际情况"
+    }
+  },
+  "matrix": {
+    "title": "8 项差异，区分调度的场景与权限",
+    "summary": "普通调度不只在车队，电力调度属于专门的调度系统。默认先看交付物、雇主、工具、授权和代价。",
+    "roleAColumn": "调度员（不含警务、消防和救护）",
+    "roleBColumn": "电力调度员",
+    "rows": [
+      {
+        "id": "matrix-1",
+        "dimension": "交付物",
+        "roleA": "排程、更新时窗、派工与收件回执。下一班能找到谁确认过承诺、任务由谁接了、客户何时还要回报。",
+        "roleB": "值班时点、交接信息与待核证据清单。按机构的规定记来源和人员，不让两个版本的不同状态挤在一个字段。",
+        "defaultVisible": true
+      },
+      {
+        "id": "matrix-2",
+        "dimension": "雇主与工位",
+        "roleA": "物流仓储、上门维修、车队或机构现场服务，每处的排班资源和对客规则不同。先问岗位如何处理到期任务。",
+        "roleB": "看电网调度机构及层级、单位的正式值班设置。供电企业内的客服派单、市场协同与调度岗位名称不能互代。",
+        "defaultVisible": true
+      },
+      {
+        "id": "matrix-3",
+        "dimension": "一线工具",
+        "roleA": "TMS、任务工单、共享班表和待接单列表。系统显示已派只证明它已登记派发；执行队收到或确认任务仍应核回执。",
+        "roleB": "调度自动化系统属于岗位环境，实际工作配值班日志、业务规程和人员权限目录。这里仅比较记录和证据权限。",
+        "defaultVisible": true
+      },
+      {
+        "id": "matrix-4",
+        "dimension": "系统与责任",
+        "roleA": "商业条件由雇主和合同决定，改约、改派、通知、闭环都可能分权限。要能从记录找到谁负责回应。",
+        "roleB": "按现行规则实行统一调度、分级管理。调度机构与岗位各自受管理和职责范围约束，值班人员训练和批准单列。",
+        "defaultVisible": true
+      },
+      {
+        "id": "matrix-5",
+        "dimension": "劝退代价",
+        "roleA": "迟到、改约和重复催办同时出现，很多琐碎消息要能快速归整并按承诺回告。问每个班有多少待续单。",
+        "roleB": "岗位要求轮班与持续专注。交班时省略来源或授权角色会让后续人员无法确认记录能否使用。查班次、异地派驻及跟班要求。",
+        "defaultVisible": true
+      },
+      {
+        "id": "matrix-6",
+        "dimension": "入门路径",
+        "roleA": "从服务、运输文员或资源协调切入，先练同单号和多窗口复核；按制度获得发布权限。",
+        "roleB": "核专业教育、单位筛选、调度系统值班培训和考核，到实际值班批准仍有门槛。证据应能说明跟的是哪一层级和角色。",
+        "defaultVisible": false
+      },
+      {
+        "id": "matrix-7",
+        "dimension": "复盘的对象",
+        "roleA": "漏约和重复派工从预约、资源和发单版本查起，识别谁已接收、谁尚待回交及当时排程依据。",
+        "roleB": "按时点、记录来源、文书收件和指定核验职能分层记录，避免把待核或未收到写成可签结论。",
+        "defaultVisible": false
+      },
+      {
+        "id": "matrix-8",
+        "dimension": "成长路径",
+        "roleA": "从一类服务到跨点协调，关注冲突解决、资源利用和承担可验证的履约承诺；向管理再核对人和预算权。",
+        "roleB": "从学习和受训到被批准的值班分工，角色和管辖变化按单位要求确认，单独的文书作品只能体现表达与证据意识。",
+        "defaultVisible": false
+      }
+    ],
+    "expandButtonLabel": "展开其余 3 项",
+    "collapseButtonLabel": "收起扩展比较"
+  },
+  "incident": {
+    "title": "客户改时间与值班资料少签字",
+    "summary": "在同一纸面练习里做两条独立交接。普通业务要追承诺，电力文书只追证据。",
+    "triggerLabel": "两套记录：",
+    "triggerBody": "周一八点四十 L42 业务排程和 P42 电力文书分别进记录。八点四十五客户把十二点改为十三点；P42 第二版把对照签字差异标为待核。两线均有八点五十的独立批准。",
+    "triggerCaveat": "电力轨只使用匿名文书、虚拟人员代号和纸面权限。未提供真实业务数据或设备执行权限。",
+    "rows": [
+      {
+        "stage": "新约派单",
+        "roleLabel": "普通调度",
+        "tone": "roleA",
+        "verifiedFacts": "主管批十三点甲队；甲队八点五十五回执。",
+        "openGaps": "服务结果未收到。",
+        "actionAndApproval": "普通调度发第二版，由下班收完工时间和客户回执。"
+      },
+      {
+        "stage": "移交待核文书",
+        "roleLabel": "纸面值班员甲",
+        "tone": "roleB",
+        "verifiedFacts": "E01已签，E02缺对照签，E03无收件凭据。",
+        "openGaps": "文书确证待丁回核，丙无此权限。",
+        "actionAndApproval": "负责人乙批准文书移交，由甲登记并送九点当班核验席丁。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "接收和事项核验是两关",
+    "recoveryAcceptanceCriteria": "L42 由甲队接受只证实任务可派，工作完成须另收时间和客户确认。P42 有当班批准和交件，员工回交实际凭据号、收件时间、签字角色及结论后才改各自证据状态。",
+    "defenseLayerNote": "交班线索应能定位哪个版本当时能看到什么，留下不能判断的事实和对应的人。"
+  },
+  "payAndCerts": {
+    "title": "同一份工资表如何读两种调度",
+    "summary": "利用行业代理判断统计背景，同一城市应回职位合同、单位层级和真实轮班。",
+    "salaryHeading": "薪酬与条件",
+    "salaryBody": "国家统计局2025年规模以上企业表7，全国交通运输、仓储和邮政业全体就业人员税前年平均为127,560元，电力、热力、燃气及水生产和供应业为164,371元，单位人民币元。不同门类的总体背景不能相减作岗位差。普通岗按真实雇主主营活动归类，同门类也没有按这两岗分列的两套数。\n\n普通业务调度可拆固定、轮班和履约质量奖励，问返工、催办或调度权限对绩效计分的影响。电力岗要核夜间或假日班段津贴、试用或培训期间薪酬、福利及书面考核。受训、考核、具备岗位条件与待遇层级并不等义，向目标单位看实际招聘。\n\n对同城同级同类型聘用，算税前年保障及保证补助。另列额外班的补偿、轮休规则、通勤、排班稳定程度和训练周期。用书面触发项目演算绩效，留没有明确承诺的字段。跨省录用则分别列当地生活和到岗条件。",
+    "certs": [
+      {
+        "name": "普通调度的单位权限",
+        "officialScope": "实例中业务派工由岗位分工和已批准商业安排确定。",
+        "workplaceBoundary": "碰到受其他法规约束的兼岗，须核实际工作使用的独立资格。",
+        "verificationTips": "请岗位给正常发单、改派和收回执的审批路径。",
+        "officialLinks": [
+          {
+            "label": "56助理｜调度员角色操作帮助",
+            "href": "https://new.56zhuli.com/help/role-dispatcher/",
+            "note": "商用角色样本，任务分派、发布约束随具体产品和服务。"
+          },
+          {
+            "label": "华为云文档｜G7运输管理系统操作说明",
+            "href": "https://support.huaweicloud.com/g7e6tms-logistics/g7e6tms_09.html",
+            "note": "该产品文档支持派单、司机端确认及节点记录，非全行业岗位许可。"
+          }
+        ]
+      },
+      {
+        "name": "电网值班人员条件",
+        "officialScope": "条例第十一条规定调度系统值班人员培训、考核和取得合格证后上岗。",
+        "workplaceBoundary": "不把一般职业技能评价或系统培训结业当作已经正式值班。",
+        "verificationTips": "核合格证、负责审批的主管部门、当班角色与适用范围。",
+        "officialLinks": [
+          {
+            "label": "司法部法规库｜电网调度管理条例",
+            "href": "https://xzfg.moj.gov.cn/law/download?LawID=378&type=pdf#page=2",
+            "note": "2011修订版，第4、9–11条的分级、管辖与值班人员条件。"
+          },
+          {
+            "label": "国家发改委｜电网调度管理条例实施办法",
+            "href": "https://zfxxgk.ndrc.gov.cn/upload/images/202111/202111171811286.pdf#page=4",
+            "note": "PDF第4页第六、七条，专业素质、培训考核与相应主管部门批准。"
+          }
+        ]
+      },
+      {
+        "name": "管辖与岗位分工",
+        "officialScope": "条例和运行规则明确机构的分级管理及规程。",
+        "workplaceBoundary": "相邻组或业务部门的人员不能因记同一张表就拥有同等权限。",
+        "verificationTips": "核具体岗位属于什么层级的哪个班，训练和管理文件由谁解释。",
+        "officialLinks": [
+          {
+            "label": "司法部法规库｜电网调度管理条例",
+            "href": "https://xzfg.moj.gov.cn/law/download?LawID=378&type=pdf#page=2",
+            "note": "2011修订版，第4、9–11条的分级、管辖与值班人员条件。"
+          },
+          {
+            "label": "国家发改委｜电网运行规则（试行）",
+            "href": "https://zfxxgk.ndrc.gov.cn/web/iteminfo.jsp?id=20325",
+            "note": "根据2024年第11号令修订，§3–5、§23、§29及§31，仅用于岗位管理和自动化系统术语。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面试或报价时核这三件事",
+    "interviewChecklistQuestions": [
+      {
+        "label": "班段条件",
+        "question": "固定保障月数是否含培训和跟班，轮班津贴如何确认？"
+      },
+      {
+        "label": "岗位等级",
+        "question": "独立值班、差异复核和书面职责变化是否涉及重新核级？"
+      },
+      {
+        "label": "工时与成本",
+        "question": "晚班、跨点赶班、调休、食宿或通勤归谁承担？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "先看可转技能，再问要承担的班段",
+    "summary": "用一张纸讲明同样是缺一份回执的两步处理，准备可实际向用人方核对的问题。",
+    "skillsHeading": "技能向",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "锁资源窗口",
+        "summary": "如果甲可十三点、乙只十四点，用承诺约束判断；记录候选何以被放弃。",
+        "interviewQuestions": [
+          "多个客户时间冲突时谁有权改约？"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "查两版来源",
+        "summary": "列同号两版的填报人、时点及签章差异，保留缺项。",
+        "interviewQuestions": [
+          "接受新稿、批准和有权签结论如何分？"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "指定有权接收人",
+        "summary": "文书交接给有权限的人，补凭据和校验意见，不猜实质事项。",
+        "interviewQuestions": [
+          "新员工怎么知道是谁负责该类证据？"
+        ]
+      }
+    ],
+    "conditionsHeading": "条件向",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "并行催办",
+        "summary": "已有三单在等，仍能及时找出上次反馈与下一步。",
+        "interviewQuestions": [
+          "新单、超时和待批按什么优先级？"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "稳定值班",
+        "summary": "核目标单位夜班、休息、交班所有时间段以及培训周期。",
+        "interviewQuestions": [
+          "固定排班是否变动，未独立前能做什么？"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "专门责任",
+        "summary": "愿意持续按给定流程核证、接受差异未关闭时继续留痕。",
+        "interviewQuestions": [
+          "目标岗位终审人是否在本班？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "谁批业务窗口，谁发布，谁拿到现场服务的完成凭据？",
+      "培训结业、合格证明、批准值班和实际工作管辖范围要过哪些节点？"
+    ],
+    "crossTrackNote": "可以迁移的是证据时间线与责任写法，不能用普通服务发布的授权证明可以在电力岗位当班。",
+    "offlinePrintHint": "使用匿名编号和公开术语做离线文书，不进入值班系统。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "同一缺签提示，两份交班单",
+    "summary": "选五分钟一轨，只写模拟记录。A 需要确认服务队能否承接新时间，B 需要查交班文书的接收与核验权限。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "材料原件：",
+    "factSummaryHeading": "离线题卡：",
+    "showPublicLinkNotes": false,
+    "factSummarySegments": [
+      {
+        "text": "周一八点四十登记 L42 业务纸面单，第一版约客户十二点。客户八点四十五书面改十三点，甲队十三点可用、乙队十四点可用。业务主管八点五十批准甲队十三点，普通调度发第二版，甲队八点五十五回执；服务结果无回单。"
+      },
+      {
+        "text": "同在八点四十登记 P42 文书单。资料室八点四十五更新第二版：E01已签，E02缺对照签字，E03无接收凭据。模拟甲能写、能移交文书，负责人乙八点五十仅批移交，相邻组丙无核验权。九点有核验权限的席位丁接班，回交凭据编号、签字角色、接收时点与核验结果。"
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "华为云文档｜G7运输管理系统操作说明",
+        "href": "https://support.huaweicloud.com/g7e6tms-logistics/g7e6tms_09.html",
+        "note": "该产品文档支持派单、司机端确认及节点记录，非全行业岗位许可。"
+      },
+      {
+        "label": "司法部法规库｜电网调度管理条例",
+        "href": "https://xzfg.moj.gov.cn/law/download?LawID=378&type=pdf#page=2",
+        "note": "2011修订版，第4、9–11条的分级、管辖与值班人员条件。"
+      },
+      {
+        "label": "国家发改委｜电网调度管理条例实施办法",
+        "href": "https://zfxxgk.ndrc.gov.cn/upload/images/202111/202111171811286.pdf#page=4",
+        "note": "PDF第4页第六、七条，专业素质、培训考核与相应主管部门批准。"
+      }
+    ],
+    "taskA": {
+      "title": "A轨 · 写派工交班单",
+      "instruction": "写确认旧约、新约与甲乙两队时窗。列批准、发出、接单与完工缺项，说明下一班查谁和哪份回执。"
+    },
+    "taskB": {
+      "title": "B轨 · 写文书差异单",
+      "instruction": "写 P42 资料版本及三项证据状态。保留哪些职责获批、谁执行与谁核验，注明回交字段。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricPassRule": "任选一轨。核对两项共用与所选轨两项。",
+    "rubricItems": [
+      "共用：保留本轨单号、八点四十登记及八点四十五版本变化。",
+      "共用：八点五十批准，区分批准、执行与回执。",
+      "A轨：甲队十三点可接单，乙十四点超窗。",
+      "A轨：甲八点五十五接；完工时点与客户回执留给下班核。",
+      "B轨：E01已签、E02缺签、E03无接收凭据。",
+      "B轨：甲写交班单给九点当班丁，列回交字段，丙无权限。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "L42 八点四十登记十二点原约，八点四十五客户改十三点，甲队十三点可用。主管八点五十批甲队，乙队十四点超窗。普通调度发第二版，甲八点五十五已接。下一班调度收实际完工时点、客户回执；若另有迟到证据才补说明，当前不能填完成。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "P42 八点四十登记，八点四十五第二版 E01已签、E02缺对照签字、E03无收件凭据。负责人乙八点五十仅批文书移交，甲交九点当班核验席丁，丙无权核。请丁回凭据编号、签字角色、接收时间及核验结果，缺项继续待核。"
+  },
+  "tools": {
+    "title": "做完纸面交班，再核实际入岗条件",
+    "summary": "选测评或工作表找出适合继续核对的岗位信息，不用提交任何受控工作材料。",
+    "cards": [
+      {
+        "id": "tool-1",
+        "badge": "兴趣探索",
+        "meta": "六类兴趣",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测评",
+        "description": "比较临场切换与稳态查证的兴趣。",
+        "purposeHint": "把偏好对照两条见习路径。",
+        "ctaLabel": "开始兴趣测评",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "tool-2",
+        "badge": "工作风格",
+        "meta": "工作方式与条件",
+        "tone": "roleB",
+        "title": "职业测试（94题）",
+        "description": "自查是否享受按记录约束持续决策。",
+        "purposeHint": "结合轮班与交班样例。",
+        "ctaLabel": "开始职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "tool-3",
+        "badge": "任务对照",
+        "meta": "岗位与能力",
+        "tone": "neutral",
+        "title": "职业并排比较",
+        "description": "打开调度相关职业，辨认两个固定工作对象。",
+        "purposeHint": "比较任务、资格和资源约束。",
+        "ctaLabel": "打开职业对比",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "tool-4",
+        "badge": "行动记录",
+        "meta": "纸面练习",
+        "tone": "neutral",
+        "title": "职业探索工作表",
+        "description": "记录两种试做的投入感、文书产出和收到的反馈。",
+        "purposeHint": "面试时请招聘方说明值班培训考核和正式岗位批准如何衔接。",
+        "ctaLabel": "打开工作表",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "接着读两个固定职业",
+    "profileLinks": [
+      {
+        "label": "调度员（不含警务、消防和救护）",
+        "href": "/zh/career/jobs/dispatchers-except-police-fire-and-ambulance"
+      },
+      {
+        "label": "电力调度员",
+        "href": "/zh/career/jobs/power-distributors-and-dispatchers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "普通调度经历可以直接转电力调度吗？",
+      "answer": "沟通排班、对比两版和记录接收状态是可迁移技能。调度系统值班工作另看本单位制度、培训考核、合格证明和正式批准。实际职位先问机构和管辖范围，别只看名称是否相似。"
+    },
+    {
+      "id": "faq-2",
+      "question": "都在电力公司，为什么还要确认是不是调度岗？",
+      "answer": "公司里可能同时存在商业服务、工单协调、市场协作和调度系统值班岗位。看交付是改服务窗口、做数据材料，还是在有明确定义的机构内承担值班。面试让用人部门解释轮班和职责。"
+    },
+    {
+      "id": "faq-3",
+      "question": "两岗收入哪些是固定，哪些跟班质有关？",
+      "answer": "固定月薪、兑现月数和书面保障津贴先核定。普通调度再列工单质量、轮班和赔付责任，电力岗位问受训、跟班、正式值班时期以及补贴。考核分只在了解兑现条件后算。"
+    },
+    {
+      "id": "faq-4",
+      "question": "怎样问定级，怎样避免只做边缘录单？",
+      "answer": "普通岗问能否独立协调资源、做批准前方案和追回执。电力岗问该职责的值班、核验和交接权限，是否有正式培养和考核。只转截图又拿不到原始证据的岗位难积累可展示职责。"
+    },
+    {
+      "id": "faq-5",
+      "question": "同城比较两个 Offer 应该保留什么差异？",
+      "answer": "分别列税前年保障、实际工时、轮休、夜班津贴、培训期待遇和通勤。角色的独立程度与职级按各自书面条款确认，是否会多值班或临时调岗也单列，绩效不要混入保底。"
+    },
+    {
+      "id": "faq-6",
+      "question": "2026 年系统能自动判断工作已闭环吗？",
+      "answer": "商业调度工具可展示已登记时点并更新已接单状态，表格可标明显缺项。电网运行规则里的调度自动化是电力二次系统的一部分，实际职责和授权依规。系统记录不替人判断凭据是否真实、等哪个角色签回。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "source-1",
+      "title": "电网法规版本与职责",
+      "links": [
+        {
+          "label": "司法部法规库｜电网调度管理条例",
+          "href": "https://xzfg.moj.gov.cn/law/download?LawID=378&type=pdf#page=2",
+          "note": "2011修订版，第4、9–11条的分级、管辖与值班人员条件。"
+        },
+        {
+          "label": "国家发改委｜电网调度管理条例实施办法",
+          "href": "https://zfxxgk.ndrc.gov.cn/upload/images/202111/202111171811286.pdf#page=4",
+          "note": "PDF第4页第六、七条，专业素质、培训考核与相应主管部门批准。"
+        },
+        {
+          "label": "国家发改委｜电网运行规则（试行）",
+          "href": "https://zfxxgk.ndrc.gov.cn/web/iteminfo.jsp?id=20325",
+          "note": "根据2024年第11号令修订，§3–5、§23、§29及§31，仅用于岗位管理和自动化系统术语。"
+        },
+        {
+          "label": "国家发改委｜2024修订电网运行规则 PDF",
+          "href": "https://zfxxgk.ndrc.gov.cn/upload/images/20240/202402517388.pdf#page=8",
+          "note": "第8页§23为调度自动化术语，第9页§29、第10页§31支撑机构和管辖。"
+        }
+      ]
+    },
+    {
+      "id": "source-2",
+      "title": "商业派工工具样本",
+      "links": [
+        {
+          "label": "56助理｜调度员角色操作帮助",
+          "href": "https://new.56zhuli.com/help/role-dispatcher/",
+          "note": "商用角色样本，任务分派、发布约束随具体产品和服务。"
+        },
+        {
+          "label": "华为云文档｜G7运输管理系统操作说明",
+          "href": "https://support.huaweicloud.com/g7e6tms-logistics/g7e6tms_09.html",
+          "note": "该产品文档支持派单、司机端确认及节点记录，非全行业岗位许可。"
+        },
+        {
+          "label": "Microsoft｜对单元格应用数据验证",
+          "href": "https://support.microsoft.com/zh-cn/excel/get-started/apply-data-validation-to-cells",
+          "note": "数据验证可限制所列输入与提示错误，不能查外部回执、判断执行或授权。"
+        }
+      ]
+    },
+    {
+      "id": "source-3",
+      "title": "全国工资统计",
+      "links": [
+        {
+          "label": "国家统计局｜2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "2026-05-15发布，表7为规模以上企业分行业与岗位大类税前年平均，单位人民币元。"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 天试做选配",
+    "title": "用四周做一份离线交班作品",
+    "summary": "全部案例使用虚拟文书编号，只比较证据、工作节奏和责任。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "调度员（不含警务、消防和救护）",
+        "badge": "A轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "交 U01 派工字段表。给预约 O1 周二10:00一单，O2周二11:00一单，待核队伍，回执均未回。列单号、窗口、资源、证据状态。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "交 U02 资源表。O1只准甲队10:00，O2可选甲或乙11:00；甲只能接一票，乙只能11:00。给出无冲突组合及理由。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "交 U03 版本日志。O2 周一14:00要求改周二12:00，乙可，主管14:10批、调度14:15发、乙14:20回。保留前后时点与签批。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "交 U04 班后报告。O1 周二10:30回单齐，O2只有接单无服务回执，以两单为分母，列完成一单、未闭一单和补证对象。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "电力调度员",
+        "badge": "B轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "交 E11 纸面角色图。读条例第4、11条。模拟允许甲登记、乙批文书流转、丁核验；列三类任务与角色，真实权限另看单位。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "交 E12 文书字典。卡 U1–U3 均应有编号、交班时间、状态和附件号。U1齐，U2附件号缺，U3状态缺但已有 K3 附件号，列两类未齐。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "交 E13 来源比对。沿 E12，U2 周三10:00补到附件 K2，U3状态仍未核。乙10:15批给下一班丁，保留前后版及未闭项。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "交 E14 验收索引。沿 E12–13，U3 周四08:30补录状态，K3已有编号但仍缺核验签名。区分有条目与有签证，给出由丁回签和记录接收时间的待办。"
+          }
+        ]
+      }
+    ]
+  }
+}

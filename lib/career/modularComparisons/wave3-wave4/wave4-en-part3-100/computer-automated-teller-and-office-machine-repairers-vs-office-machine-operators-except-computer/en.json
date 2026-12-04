@@ -1,0 +1,586 @@
+{
+  "pairId": "computer-automated-teller-and-office-machine-repairers-vs-office-machine-operators-except-computer",
+  "locale": "en",
+  "title": "Office Machine Repairers vs. Office Machine Operators: Restore the Machine or Deliver the Order?",
+  "shortTitle": "Office Machine Repair vs. Operation",
+  "description": "Compare machine service and document production through tasks, pay, training and a paper-only copier exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A copier displays a paper-jam message while a document order is waiting. Would you rather investigate what the machine is reporting, or protect the order’s quantity, quality and delivery while the issue is assessed? Repairers work on equipment problems and service records across computers, automated teller machines and office machines. Office machine operators use equipment to produce, assemble and deliver work. Their tasks can overlap around routine machine care, but a production record and a service diagnosis answer different questions. Choose by the work you want to learn, not simply by the machine’s name.",
+    "roleA": {
+      "badgeTitle": "Computer, ATM, and Office Machine Repairers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Office machine repairer; computer repairer",
+      "keywords": "Service requests, diagnostic information, parts, customer sites and repair records"
+    },
+    "roleB": {
+      "badgeTitle": "Office Machine Operators",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Copy machine operator; office machine operator",
+      "keywords": "Job orders, page counts, photocopiers, production records and completed work"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the assignment",
+    "interviewBoundaryQuestions": [
+      "For repair: which machines will a beginner learn to assess, and who reviews an uncertain diagnosis or proposed service?",
+      "For operation: will the role include reading orders, checking completed work and recording output, or only one stage of production?"
+    ],
+    "riasecBoundaryNote": "The three-letter labels use the highest three values in each FermatMind interest vector; the separate interest codes are RC for repair and CR for operation. Interests are prompts for exploration, not proof of competence or a hiring prediction."
+  },
+  "topology": {
+    "title": "One copier, two different deliverables",
+    "summary": "A shared machine can connect a service request and a document order. The job, the organization and the actual authorization determine who does what.",
+    "ariaLabel": "Three repair steps, a shared order and three production steps",
+    "leftZoneTitle": "Machine service",
+    "leftSteps": [
+      {
+        "title": "Receive the report",
+        "detail": "Identify the machine and record what the customer or operator says. A displayed status is useful information, but it does not by itself establish the cause of a problem."
+      },
+      {
+        "title": "Assess the service question",
+        "detail": "The occupational profile includes examining equipment, using diagnostic information and repairing components. The actual assessment and permitted work depend on the machine and employer."
+      },
+      {
+        "title": "Document the handoff",
+        "detail": "Service records can describe the reported problem, work and parts. Separate an observation from an inference, and identify who can review or approve the next step."
+      }
+    ],
+    "centerZoneTitle": "Shared paper order",
+    "upperBridge": {
+      "title": "A status and a deadline",
+      "line1": "A status message concerns the machine; the copy order also has a requested quantity and delivery requirement.",
+      "line2": "A message alone does not establish actual output, the cause of a fault or permission to work."
+    },
+    "lowerBridge": {
+      "title": "Review before sending",
+      "line1": "The service note and the production note protect different information.",
+      "line2": "In the exercise, a simulated reviewer can return or approve the combined paper request."
+    },
+    "rightZoneTitle": "Document production",
+    "rightSteps": [
+      {
+        "title": "Read the order",
+        "detail": "Identify the requested work, quantity and material. An order can also specify how completed pages are to be assembled and delivered."
+      },
+      {
+        "title": "Protect the output",
+        "detail": "The occupation includes operating office machines and sorting and proofing completed work. If the record is incomplete, report the missing count rather than inventing a finished quantity."
+      },
+      {
+        "title": "Record and deliver",
+        "detail": "Production records can include volumes, materials and backlogs. Actual handling, release and delivery follow the workplace’s instructions and permissions."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences that change the choice",
+    "summary": "The first four rows compare outputs, tools, working conditions and entry. Expand four more for responsibility, workplaces, work cycles and reasons to reconsider.",
+    "roleAColumn": "Machine repair",
+    "roleBColumn": "Machine operation",
+    "expandButtonLabel": "Show four more differences",
+    "collapseButtonLabel": "Hide four differences",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "A service assessment and documented repair or other assigned service. The record connects a reported problem, observations and work performed; a customer’s description is not itself a diagnosis.",
+        "roleB": "A completed document or other machine-produced order, checked and delivered as specified. The record can show volume, materials and backlog rather than a technical diagnosis.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Service information, diagnostic software, hand tools and measuring devices such as voltmeters appear in the occupational task description. The actual tools depend on the equipment and assignment.",
+        "roleB": "High-speed photocopiers, scanners, paper, folding or binding equipment and job orders are examples in the occupational profile. A specific vacancy may cover only some of these.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Environment and real trade-offs",
+        "roleA": "Service can take place at customer offices or stores and can involve travel, equipment handling and conversations about incomplete problem reports. Uncertain causes and travel may be tiring even when technical variety appeals.",
+        "roleB": "A copy center or office production setting can involve standing, handling materials, repeated checks and deadline pressure. If maintaining accuracy across repeated orders feels draining, the finished output may not offset that friction.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Training and entry",
+        "roleA": "Compare instruction in machine fundamentals, service records and supervised assessment. A course can introduce concepts, but a certificate alone does not establish permission to service a particular machine.",
+        "roleB": "O*NET places the occupation in a job zone ranging from very little to some preparation. A high school diploma or GED is usual for that zone, though some occupations may not require one; check the actual vacancy and paid instruction.",
+        "defaultVisible": true
+      },
+      {
+        "id": "responsibility",
+        "dimension": "Responsibility and review",
+        "roleA": "The repairer distinguishes a reported symptom from supported findings and records assigned service. Customer approval, technical review and return-to-service decisions can belong to different people.",
+        "roleB": "The operator identifies the requested quantity, checks and records output, and reports a major repair need. O*NET also lists minor repairs; their presence does not grant authority for a specific repair.",
+        "defaultVisible": false
+      },
+      {
+        "id": "workplaces",
+        "dimension": "Workplaces and customers",
+        "roleA": "Investigate equipment service businesses and roles supporting machines at customer locations. Ask whether the work is in a shop, at customer sites or both, and which machines a new employee actually services.",
+        "roleB": "Investigate copy centers and office production roles. Ask whether the work covers receiving an order, copying, finishing and delivery, or only one portion of that sequence.",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "Work cycle",
+        "roleA": "A service request may move through problem reporting, assessment, parts or approval and a service record. Downtime or an unavailable part can leave an issue unresolved while the customer needs an update.",
+        "roleB": "A production order moves from instructions and materials to output, proofing and delivery. A backlog or unclear page count affects the order even when the operator cannot determine the machine’s condition.",
+        "defaultVisible": false
+      },
+      {
+        "id": "friction",
+        "dimension": "A reason to reconsider",
+        "roleA": "If you dislike tracing incomplete information or explaining that a cause remains unknown, do not choose repair solely for the national median. Check whether the employer teaches the assessment work rather than only dispatching calls.",
+        "roleB": "If you want your main responsibility to be diagnosing electronics, a production role may disappoint even if it uses sophisticated machines. Ask what proportion of the assignment involves order quality and what technical tasks are actually taught.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A service history and a waiting print order",
+    "summary": "A historical patent describes actual and almost faults; a public print form lists order fields. The case, counts, roles and approvals below are simulated.",
+    "triggerLabel": "Public source: ",
+    "triggerBody": "Simulated order C-17 requests 40 copies of a two-page original, one-sided, with finishing unspecified. That is 80 printed page sides if the order is produced as stated. A separate simulated history lists two actual faults and one almost fault, with the opportunity count missing. The actual machine state, completed output and personnel authority are unknown.",
+    "triggerCaveat": "The patent and blank form do not establish a real fault, an installed machine, a completed order or permission to work.",
+    "rows": [
+      {
+        "stage": "A: service history",
+        "roleLabel": "Repair",
+        "tone": "roleA",
+        "verifiedFacts": "The historical patent distinguishes actual faults from almost faults. The exercise supplies two actual-fault entries and one almost-fault entry as simulated data.",
+        "openGaps": "The opportunity count, actual machine state, cause and authorized personnel are unknown.",
+        "actionAndApproval": "A keeps the categories separate, leaves any rate unknown, requests the opportunity count and sends the service note to B."
+      },
+      {
+        "stage": "B: production order",
+        "roleLabel": "Operation",
+        "tone": "roleB",
+        "verifiedFacts": "The simulated request is two pages × 40 copies, one-sided: 80 printed page sides; finishing is unspecified.",
+        "openGaps": "Finishing choice, completed count, delivery status and actual authorization are unknown.",
+        "actionAndApproval": "B attaches A's note, requests the finishing choice and submits the combined information request to the simulated reviewer without claiming output was produced."
+      },
+      {
+        "stage": "Review and issue",
+        "roleLabel": "Simulated reviewer and coordinator",
+        "tone": "neutral",
+        "verifiedFacts": "The combined record preserves the two fault categories and the 80-side calculation.",
+        "openGaps": "The denominator, finishing choice, actual machine condition and authority remain unknown.",
+        "actionAndApproval": "The reviewer returns the request or approves it; after reviewer approval, the coordinator separately approves before sending."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Paper request accepted for sending",
+    "recoveryAcceptanceCriteria": "The notes separate the two fault categories, leave the rate unknown, calculate 80 printed sides, request the finishing choice and record reviewer approval followed by coordinator approval before sending.",
+    "defenseLayerNote": "This paper exercise does not authorize opening, operating, testing or repairing equipment or producing copies."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and the scope of repair rules",
+    "summary": "Start with national employee wages, then compare actual offers in the same labor market. Business obligations, product-specific repair rights and an employee’s qualifications are distinct.",
+    "salaryHeading": "Read the distribution before comparing offers",
+    "salaryBody": "For 2025, national annual employee wages at the 10th, 25th, 50th, 75th and 90th percentiles were $35,910, $38,900, $47,810, $59,870 and $71,730 for computer, ATM and office machine repairers. For office machine operators they were $31,750, $36,090, $40,960, $47,910 and $57,960. The repair median is $6,850 higher, yet the distributions overlap: the operator 75th percentile is slightly above the repair median. These are positions in two employee wage distributions, not starting offers or a ladder of individual seniority. OEWS measures straight-time gross wages and excludes overtime premium pay, shift differentials and employer supplementary benefits; it excludes self-employed workers.\n\nAn employee’s pay is not the price charged to a customer. A service invoice must cover business costs; an operator’s production charge is likewise not the operator’s wage. Compare hourly or salaried pay, realistic paid hours, overtime terms, benefits and paid travel. Ask whether training time is paid and who buys required tools. A quoted annual rate without expected hours or personal costs can conceal an expensive entry route.\n\nFor a five-year comparison, make five annual rows for each route. For an hourly offer, multiply actual paid hours by the written hourly rate. For a salaried offer, use the written annual salary adjusted for the period actually employed and paid; do not multiply an annual salary by hours. List any documented overtime premium separately without counting the same pay twice, subtract personal tuition, fees, required tools and travel, then add the five annual rows; keep benefits and taxes separate. Enter documented employer-paid training and wage terms rather than assuming them. Where later pay or hours are unknown, label them unknown and test a range rather than presenting a predicted return. Compare offers in the same place and at a similar experience level.",
+    "certs": [
+      {
+        "name": "California electronic and appliance repair dealer rules",
+        "officialScope": "California’s Bureau of Household Goods and Services regulates service dealers and repair of major home appliances and electronic equipment used for personal or home office use, among other specified activities.",
+        "workplaceBoundary": "That business and equipment scope is not a universal personal license for every office machine repairer, every commercial copier or an office machine operator.",
+        "verificationTips": "Identify the equipment, its use and the business activity, then check current bureau guidance and registration requirements for that activity.",
+        "officialLinks": [
+          {
+            "label": "California BHGS consumer guide",
+            "href": "https://bhgs.dca.ca.gov/consumers/ear.shtml"
+          }
+        ]
+      },
+      {
+        "name": "New York State Digital Fair Repair Act",
+        "officialScope": "New York’s attorney general says the law took effect December 28, 2023 and covers digital products made or sold in New York after July 1, 2023, subject to product exclusions.",
+        "workplaceBoundary": "The law concerns access to repair information and other covered resources; it is not an individual repair credential or proof that every copier or ATM is covered. The attorney general lists exclusions including home appliances, medical devices and power tools.",
+        "verificationTips": "Check the particular product, sale or manufacture date, statutory exclusions and current official guidance. Do not infer permission to perform a workplace task from a general repair-access rule.",
+        "officialLinks": [
+          {
+            "label": "New York attorney general: digital repair law",
+            "href": "https://ag.ny.gov/press-release/2024/attorney-general-james-reminds-consumers-its-easier-ever-get-electronics"
+          }
+        ]
+      },
+      {
+        "name": "Employer training and equipment-specific authorization",
+        "officialScope": "The occupational profiles describe work activities and general preparation, not a national certificate that authorizes every task on every machine.",
+        "workplaceBoundary": "A training credential, a business registration and permission to perform a particular task answer different questions.",
+        "verificationTips": "Ask a prospective employer which instruction is paid, what a trainee can document or perform, who reviews it and whether a particular manufacturer credential is required.",
+        "officialLinks": [
+          {
+            "label": "O*NET repairer profile and preparation",
+            "href": "https://www.onetonline.org/link/summary/49-2011.00"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the offer in practical terms",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid hours",
+        "question": "Which travel, training and waiting hours are paid, and what schedule is expected?"
+      },
+      {
+        "label": "Personal costs",
+        "question": "Who pays for tuition, required tools and fees, and is any reimbursement conditional?"
+      },
+      {
+        "label": "Core learning",
+        "question": "When will I learn to assess a service request or manage an order from intake to checked output?"
+      },
+      {
+        "label": "Review",
+        "question": "Who helps a trainee when a reported machine status or an order count cannot be confirmed?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare your interests and working conditions",
+    "summary": "Consider skills and conditions separately. These prompts do not score suitability or determine a career outcome.",
+    "skillsHeading": "Work you want to learn",
+    "skillsOptions": [
+      {
+        "id": "service",
+        "track": "roleA",
+        "label": "Service information",
+        "summary": "You want to turn a machine report into a clear service question without assuming its cause.",
+        "interviewQuestions": [
+          "How does a trainee learn to document an uncertain report?",
+          "Who reviews the proposed next step?"
+        ]
+      },
+      {
+        "id": "production",
+        "track": "roleB",
+        "label": "Production records",
+        "summary": "You want to connect an order’s quantity and materials with checked output and delivery.",
+        "interviewQuestions": [
+          "How does a trainee learn to read and check an order?",
+          "How are backlogs and incomplete counts recorded?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Clear handoffs",
+        "summary": "You can identify a known fact, a missing fact and a decision that belongs to someone else.",
+        "interviewQuestions": [
+          "How are service and production notes shared?",
+          "Who can approve a customer-facing update?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "travel",
+        "label": "Travel and location",
+        "summary": "Compare customer-site service with a production role based at an office or copy center.",
+        "interviewQuestions": [
+          "Where does a new hire work?",
+          "Is travel time paid?"
+        ]
+      },
+      {
+        "id": "pace",
+        "label": "Deadlines and repetition",
+        "summary": "Consider whether unresolved service requests or repeated production checks are more comfortable for you.",
+        "interviewQuestions": [
+          "How are backlogs prioritized?",
+          "What support is available when an order or service request is unclear?"
+        ]
+      },
+      {
+        "id": "costs",
+        "label": "Paid learning and personal costs",
+        "summary": "A training opportunity is easier to compare when you know paid hours, tuition and required tools.",
+        "interviewQuestions": [
+          "Which training hours are paid?",
+          "What must the employee purchase?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does a new employee document or deliver in the first month?",
+      "Who reviews the work and explains corrections?"
+    ],
+    "crossTrackNote": "Both tracks use accurate records, but machine service and production output require different learning and workplace permissions.",
+    "offlinePrintHint": "Save or print the questions you want to ask an employer or training provider."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: service history and print order",
+    "summary": "Choose A or B. Use the public sources and simulated record to make a paper decision. Do not operate, inspect or repair equipment, or enter personal data.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Simulated record C-17: ",
+    "factSummary": "A historical patent describes recording actual faults and almost faults. A blank county printing request form includes number of pages, number of copies, one- or two-sided printing and finishing choices. These sources describe a design and a form, not a live machine or order.\n\nFor this exercise only, a service history has two actual-fault entries and one almost-fault entry; the number of opportunities is missing. A print order requests a two-page original, 40 copies, one-sided, with finishing blank. No completed count or delivery status is supplied. Actual machine condition and personnel authority are unknown. A sends a service note to B; B attaches a production note. The simulated reviewer returns or approves the combined request, and the coordinator approves before it is sent.",
+    "publicLinks": [
+      {
+        "label": "US5023817A: fault-history design",
+        "href": "https://patents.google.com/patent/US5023817A/en",
+        "note": "Historical design; the counts in this exercise are simulated."
+      },
+      {
+        "label": "San Bernardino County printing request",
+        "href": "https://workforce.sbcounty.gov/wp-content/uploads/sites/104/WorkforceDevelopmentStaff/Forms/Administrative/PrintingServicesForm.pdf",
+        "note": "Blank form fields support the paper order; no customer data is needed."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: service-history decision",
+      "instruction": "Separate the two fault categories. Decide whether a rate can be calculated, request the missing information and send your service note to B."
+    },
+    "taskB": {
+      "title": "Track B: production-order decision",
+      "instruction": "Calculate the requested printed page sides, identify the missing finishing choice and attach A's note. Do not claim any copies are complete."
+    },
+    "rubricTitle": "Check your answer",
+    "rubricHeading": "Paper checklist",
+    "rubricPassRule": "Choose one track: include both common checks and both checks for that track.",
+    "rubricItems": [
+      "Common: Distinguish public source facts from simulated counts and order; keep actual machine state and authority unknown.",
+      "Common: Send A to B and then to a reviewer who may return or approve; after reviewer approval, the coordinator separately approves before sending.",
+      "Track A: Keep two actual faults separate from one almost fault; do not treat three entries as one fault rate.",
+      "Track A: Leave the rate unknown and request the missing opportunity count; send the service note to B.",
+      "Track B: Calculate 2 × 40 = 80 printed page sides for the one-sided request and leave completed output unknown.",
+      "Track B: Request the finishing choice, attach A's note and submit both without claiming delivery."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "The historical patent distinguishes actual and almost faults. C-17's counts are simulated: two actual-fault entries and one almost-fault entry. I keep them separate and do not calculate a rate because the number of opportunities is missing; I request that denominator. The actual machine condition and authority are unknown. I send my service note to B, without diagnosing a machine. The reviewer may return or approve the combined request; after reviewer approval, the coordinator separately approves before sending.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "The county form has page, copy, sidedness and finishing fields. For simulated C-17, two pages times 40 copies is 80 printed page sides under the stated one-sided choice. Finishing is blank, so I request that choice; completed output and delivery are unknown. I attach A's service note and submit both. This is not evidence of a real machine's condition or personnel authority. The reviewer may return or approve the request; after reviewer approval, the coordinator separately approves before sending."
+  },
+  "tools": {
+    "title": "Choose the next useful step",
+    "summary": "Choose the tool that fits your question; you do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "Interest",
+        "tone": "roleA",
+        "title": "Explore work interests",
+        "description": "Use the Holland interest test when you are still choosing the kinds of work to investigate.",
+        "purposeHint": "Start here if the direction is unclear.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Reflect",
+        "meta": "Work style",
+        "tone": "roleB",
+        "title": "Consider work style",
+        "description": "Explore work activities and conditions relevant to your career planning.",
+        "purposeHint": "Choose this when your main question concerns work conditions.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Another pair",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair if neither occupation answers your current question.",
+        "purposeHint": "Use it when you have another realistic option.",
+        "ctaLabel": "Choose careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "Next actions",
+        "tone": "accent",
+        "title": "Record your questions",
+        "description": "Collect the questions you want to take to an employer or training provider.",
+        "purposeHint": "Use it when you are ready to follow up.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Computer, ATM, and Office Machine Repairers",
+        "href": "/en/career/jobs/computer-automated-teller-and-office-machine-repairers"
+      },
+      {
+        "label": "Office Machine Operators",
+        "href": "/en/career/jobs/office-machine-operators-except-computer"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the practical difference between the jobs?",
+      "answer": "Repair centers on an equipment problem and a service record; operation centers on producing and delivering the requested work. O*NET lists minor repairs among operator tasks, so the boundary is not an absolute ban on all machine care. The specific assignment and authorization decide what a worker can do."
+    },
+    {
+      "id": "entry",
+      "question": "Can I enter without a college degree?",
+      "answer": "A college degree is not the only possible route into either occupation, but requirements vary by employer. Compare paid instruction, technical preparation, supervision, required tools and fees. Ask whether the training develops service assessment or end-to-end production skills, depending on the role you want."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare pay and progression?",
+      "answer": "Compare an employee’s paid hours, base rate, benefits and any documented premiums, not the customer’s repair invoice or copying charge. For progression, ask which service responsibilities, equipment knowledge or production-quality duties the employer uses for grades and raises; the national percentiles do not prove what causes higher pay. Avoid an offer that charges for training while giving no clear path to learning the work. Convert two same-location, similar-experience offers to comparable annual paid hours, then subtract personal tuition, tools and travel and consider benefits separately."
+    },
+    {
+      "id": "rules",
+      "question": "Do repair laws make every technician individually licensed?",
+      "answer": "No: the two state examples address different questions. California BHGS describes regulated repair dealers and specified equipment used for personal or home office use. New York’s Digital Fair Repair Act concerns covered digital products and repair access, with a date boundary and exclusions. Neither establishes a universal individual credential for these occupations."
+    },
+    {
+      "id": "overlap",
+      "question": "Can an operator move into repair?",
+      "answer": "Yes, as a training route rather than an automatic change of authority. Familiarity with orders, machine status and handoffs can make service conversations easier, but a prospective repairer still needs the employer’s technical instruction and task-specific authorization. Ask how a trainee learns assessment and who reviews uncertain work."
+    },
+    {
+      "id": "ai",
+      "question": "Will AI replace these jobs in 2026?",
+      "answer": "A spreadsheet or software assistant can help organize structured service or production records, but its output needs checking against the original order or report. A person still has to distinguish a message from a diagnosis, establish the count and decide who is authorized to act. The sources here do not establish an adoption rate or a percentage of either occupation that AI will replace."
+    },
+    {
+      "id": "conditions",
+      "question": "Which role is less physically demanding?",
+      "answer": "There is no supported universal ranking. Repair may involve travel and equipment handling, while operation may involve standing, materials and repeated production checks. Ask about the actual equipment, lifting support, travel, shift and assigned duties before deciding which conditions fit you."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupational tasks and national wages",
+      "links": [
+        {
+          "label": "O*NET: Computer, Automated Teller, and Office Machine Repairers",
+          "href": "https://www.onetonline.org/link/summary/49-2011.00",
+          "note": "Occupational tasks, including customer-site service and service records."
+        },
+        {
+          "label": "O*NET: Office Machine Operators, Except Computer",
+          "href": "https://www.onetonline.org/link/summary/43-9071.00",
+          "note": "Occupational tasks, including job orders, completed work and production records."
+        },
+        {
+          "label": "O*NET: repairer national wages",
+          "href": "https://www.onetonline.org/link/localwages/49-2011.00",
+          "note": "2025 national annual employee wage percentiles."
+        },
+        {
+          "label": "O*NET: operator national wages",
+          "href": "https://www.onetonline.org/link/localwages/43-9071.00",
+          "note": "2025 national annual employee wage percentiles."
+        },
+        {
+          "label": "BLS May 2025 OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4",
+          "note": "Page 4 defines employee scope and wage exclusions."
+        }
+      ]
+    },
+    {
+      "id": "state-rules",
+      "title": "State repair-scope examples",
+      "links": [
+        {
+          "label": "California BHGS electronic and appliance repair guide",
+          "href": "https://bhgs.dca.ca.gov/consumers/ear.shtml",
+          "note": "Bureau scope for specified service dealers and equipment; not a universal personal credential."
+        },
+        {
+          "label": "New York attorney general: Digital Fair Repair Act",
+          "href": "https://ag.ny.gov/press-release/2024/attorney-general-james-reminds-consumers-its-easier-ever-get-electronics",
+          "note": "January 29, 2024 guidance on effective date, product date and exclusions."
+        }
+      ]
+    },
+    {
+      "id": "exercise-source",
+      "title": "Public copier design",
+      "links": [
+        {
+          "label": "US6243682B1: Universal access photocopier",
+          "href": "https://patents.google.com/patent/US6243682B1/en",
+          "note": "Description of displayed and spoken status messages; the paper order is an editorial simulation."
+        },
+        {
+          "label": "U.S. patent US5023817A: fault history",
+          "href": "https://patents.google.com/patent/US5023817A/en",
+          "note": "Historical design distinguishes actual and almost faults and opportunity counts."
+        },
+        {
+          "label": "San Bernardino County printing request",
+          "href": "https://workforce.sbcounty.gov/wp-content/uploads/sites/104/WorkforceDevelopmentStaff/Forms/Administrative/PrintingServicesForm.pdf",
+          "note": "Blank request form fields, not an actual customer order."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper-only portfolio",
+    "summary": "Choose one track and make four distinct artifacts from free public sources. Work only on paper: do not operate, open, test or repair equipment, and do not use real customer documents or personal data. These artifacts do not confer a qualification or permission.",
+    "tracks": [
+      {
+        "id": "repair",
+        "title": "Track A: machine repair",
+        "badge": "Service work",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read https://www.onetonline.org/link/summary/49-2011.00. Prepare a simulated service intake for R1: reported symptom 'intermittent output', machine ID blank, service date unknown. Record these gaps and request the machine ID and date from the information owner; cite a relevant service-record task. Check that the symptom remains a report rather than a diagnosis. No real equipment or personal data."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the parts-inventory task at https://www.onetonline.org/link/summary/49-2011.00. Prepare a paper parts requisition for a simulated service kit: the kit list calls for 3 feed rollers and 2 separation pads; inventory lists 1 roller and 2 pads available. Calculate a shortage of 2 rollers and no pads, then request the missing rollers. Check each item against the kit list; compatibility and purchasing authority are unknown. Do not handle or install parts."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the time-card and expense-report task at https://www.onetonline.org/link/summary/49-2011.00. Prepare a paper time card for simulated service record R3: travel 20 minutes, customer discussion 25 minutes and documentation 15 minutes. Calculate 60 minutes total, show each activity separately and request supervisor review before submitting the card. Check that the three entries add to 60 minutes and do not describe a repair as completed. All activities are simulated; do not visit a customer or operate equipment."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use https://www.onetonline.org/link/summary/49-2011.00. Draft a paper service handoff for R4: machine ID M4, reported symptom 'output unclear', previous note missing the date, and a separate report saying 'resolved' without evidence. List both conflicts, ask for the date and the basis for resolution, and leave status unconfirmed. Check that the record distinguishes reported symptoms from verified findings; no real repair is claimed."
+          }
+        ]
+      },
+      {
+        "id": "operator",
+        "title": "Track B: office machine operation",
+        "badge": "Production work",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the sorting and proofing task at https://www.onetonline.org/link/summary/43-9071.00. Create a paper proofing exception slip for simulated sets P11, P12 and P13. The approved page sequence is A-B-C; the recorded sequences are P11 A-B-C, P12 A-C-B and P13 A-B. Identify P11 as matching, P12 as out of order and P13 as missing C; request correction and rechecking of the latter two. Include every set ID once. These are simulated records, not physical copies or delivery authorization."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the supply-stock task at https://www.onetonline.org/link/summary/43-9071.00. Prepare a paper supply requisition for a simulated shift: the plan calls for 5 reams of white paper and 3 boxes of staples; stock lists 3 reams and 4 boxes. Request 2 reams and no staples, and check that fulfilling the request leaves stock equal to planned paper while staples remain one box above it. Do not order or handle supplies."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the billing-information task at https://www.onetonline.org/link/summary/43-9071.00. Draft a paper billing worksheet for simulated job P31 with printing $6.00, folding $2.50 and a previously applied credit of $1.00. Calculate $7.50 due before unknown tax, show each line and ask whether tax applies. Recheck 6.00 + 2.50 − 1.00 = 7.50; do not present these as actual prices, collect payment or claim delivery."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the order and checking tasks at https://www.onetonline.org/link/summary/43-9071.00. Draft a paper production handoff for P4: 30 copies requested, 18 recorded complete, 4 recorded for review and 8 unrecorded; finishing is blank. Verify 18 + 4 + 8 = 30, ask for the finishing choice and disposition of the four, and leave delivery unconfirmed. Do not claim the job is complete."
+          }
+        ]
+      }
+    ]
+  }
+}

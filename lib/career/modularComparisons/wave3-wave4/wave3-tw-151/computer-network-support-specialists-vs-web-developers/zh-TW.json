@@ -1,0 +1,629 @@
+{
+  "pairId": "computer-network-support-specialists-vs-web-developers",
+  "locale": "zh-TW",
+  "title": "網路技術支援專員 vs 網頁開發人員：活動頁可讀，表單錯誤仍看不見時誰交證據",
+  "shortTitle": "網路技術支援專員 vs 網頁開發人員",
+  "description": "比較網路支援與網頁開發對臺灣網站入口、鍵盤、欄位錯誤與無障礙驗收的工作分配。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "網路技術支援記使用者可讀的頁面、時點、待回應和告知範圍。網頁開發人員則要確定表單可操作，出錯時能知道哪一欄要改、鍵盤焦點在哪、是否仍保留內容。使用者成功打開說明頁，僅證明看見這個頁面。",
+    "roleA": {
+      "badgeTitle": "網路技術支援專員",
+      "riasecLabel": "何倫 CIR",
+      "aliases": "駐點網路支援、使用者服務台",
+      "keywords": "回報、範圍、待查訊息"
+    },
+    "roleB": {
+      "badgeTitle": "網頁開發人員",
+      "riasecLabel": "何倫 CIA",
+      "aliases": "網頁開發、前端工程",
+      "keywords": "表單、鍵盤焦點、驗收"
+    },
+    "interviewBoundaryTitle": "先把看得到活動和能完成報名分開",
+    "interviewBoundaryQuestions": [
+      "通報與讀回證明由我主責嗎，能否追到使用者？",
+      "會主責欄位與錯誤狀態、鍵盤驗收，還是只排版？"
+    ],
+    "riasecBoundaryNote": "網路支援前三為事務、研究、實作；網頁開發是事務、研究、藝術。試作看是喜歡落實服務交接，還是改善介面行為。"
+  },
+  "topology": {
+    "title": "一張服務紀錄可以接到表單設計，兩件各有驗收",
+    "summary": "先對頁面與時間、使用者從哪裡開始的描述，再交設計與測試職務。測完內容只支持某個版本和範圍，不能認定全站。",
+    "ariaLabel": "左為使用者入口，右為表單及無障礙行為，中間是交接與核可。",
+    "leftZoneTitle": "服務台交活動入口狀態",
+    "leftSteps": [
+      {
+        "title": "寫使用者看到什麼",
+        "detail": "同一項活動可有說明頁與報名表，各自記頁名、裝置或輸入方式、回報時間和已確認範圍。"
+      },
+      {
+        "title": "先分已知與待回",
+        "detail": "甲使用說明頁正常，乙若連哪個畫面都未知，不要替使用者補文字。安排可以追問的對口。"
+      },
+      {
+        "title": "把尚不能承諾寫前面",
+        "detail": "例如只知道活動說明可讀，提交成功需另核；主管同意草稿後再依權限轉交，不推全站。"
+      }
+    ],
+    "centerZoneTitle": "回寫待查內容及版本",
+    "upperBridge": {
+      "title": "支援交使用情境",
+      "line1": "說明、報名、限制及需求對口",
+      "line2": "只附授權且不帶個資的範例"
+    },
+    "lowerBridge": {
+      "title": "開發回檢查依據",
+      "line1": "哪一欄、哪一個操作狀態、哪一版",
+      "line2": "區分待驗、已驗和實際上架"
+    },
+    "rightZoneTitle": "開發端交表單行為與可驗條件",
+    "rightSteps": [
+      {
+        "title": "寫預期操作順序",
+        "detail": "「場次」必填，不能確認空白時送出。需求紙可先寫錯誤訊息、焦點與欄位之間的關係。"
+      },
+      {
+        "title": "以不同操作方式驗收",
+        "detail": "以鍵盤及人工閱讀輔助試驗，記哪些用例有證明。畫面長得對和可操作是兩個檢查；紙上先看規格。"
+      },
+      {
+        "title": "保留未送與核可",
+        "detail": "一致的版本、差異、修正及測試由開發交審。採用、發布、標章依法或組織規則分辦。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列查入口支援及表單開發",
+    "summary": "先看五列的交付、工具、協作、工作代價和授權。展開 2 列查雇主門檻與成長。",
+    "roleAColumn": "網路技術支援專員",
+    "roleBColumn": "網頁開發人員",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合入行和成長",
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "要交付什麼",
+        "roleA": "交連線及使用回報、分工、尚待確認與下一班接手。服務台寫清楚可提供的服務資訊、可回覆範圍及書面批准。",
+        "roleB": "交頁面、使用者操作與錯誤狀態的實作及驗收證明。能看到鍵盤焦點、正確標示及錯誤後內容，才有相關的使用證據。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具",
+        "roleA": "服務台票單、狀態回覆表、班表、去識別畫面記錄、內部公告草稿。留人工回報的有效時間和下一個窗口。",
+        "roleB": "使用瀏覽器檢查介面、紙面互動規格、版次差異、鍵盤或輔助工具與驗收表。每份驗收留頁面、版本、已驗及待驗。",
+        "defaultVisible": true
+      },
+      {
+        "id": "collab",
+        "dimension": "日常找誰",
+        "roleA": "跟使用者、服務主管、值班與網站服務對口合作。連線查到一部分時要說明界線，留後續由誰核實和是否需回報。",
+        "roleB": "跟設計、內容、業務、前端、後端與測試人員查文案、規則、鍵盤操作與提交。對公家標章及驗收另找負責人。",
+        "defaultVisible": true
+      },
+      {
+        "id": "load",
+        "dimension": "工時及勸退代價",
+        "roleA": "可能遇短時大量同案；跨夜和外勤要留狀態。支援可能要重複追問誰在何環境，還需照原授權提供回覆。先確認是否待命。",
+        "roleB": "需求與相容性不一致往返耗時。修正一個錯誤文字也有焦點、版面及測試，排版外的查核是否算工時要先問。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "批准權",
+        "roleA": "可準備公告及交班，依單位權限正式宣告狀態。支援註記不能推報名成功或網頁符合無障礙規範。",
+        "roleB": "可修改與交審。真正上線與正式驗收由權責人員核；各級政府及其附屬機關、機構、學校建置的網站須通過第一優先等級以上的無障礙檢測並取得認證標章。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "雇主初篩及作品",
+        "roleA": "威策電腦新竹駐點支援樣本列高職以上、經驗不拘與重型機車駕照。面試可交可讀頁面及缺回證據，職缺明細可能各地不同。",
+        "roleB": "華苓科技刊登之前端樣本列大學以上、響應式設計及切版經驗兩年以上，科系不拘、無證照要求。作品可附不同操作方式與錯誤狀態的示意。",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "往哪裡承擔更多",
+        "roleA": "從入口到受理、交班與服務品質可追全程。若職位只收訊息，入職前問是否可以接近驗收證據和看回覆。",
+        "roleB": "從頁面切版過渡到元件、語意、使用流程、測試及改版交接。問是否接觸設計決策與發現的問題如何確認。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "活動說明可讀，鍵盤填表仍有缺欄",
+    "summary": "紙面快照區分入口回報與表單的預期行為。兩份只交內部書面，活動頁保持原狀。",
+    "triggerLabel": "第九版活動報名卡：",
+    "triggerBody": "A 值班站窗口在 09:40 已回活動說明頁可讀，乙窗口未回報名表是否可用。B 紙面觀察：「選擇場次」未選，按「確認報名」後沒有「請選擇場次」，焦點留在按鈕。",
+    "triggerCaveat": "A 服務主管核草稿，服務承辦依准登錄；B 網頁驗收人核候選的書面修正，開發承辦依准登錄。未准對外公告、正式上線及無障礙驗收。",
+    "rows": [
+      {
+        "stage": "使用者回覆",
+        "roleLabel": "網路技術支援專員",
+        "tone": "roleA",
+        "verifiedFacts": "值班站 09:40 確認能讀活動說明。",
+        "openGaps": "另一路表單可用仍未知。",
+        "actionAndApproval": "送服務主管核，承辦依准登錄，找乙窗口補表單回覆。"
+      },
+      {
+        "stage": "欄位錯誤和焦點",
+        "roleLabel": "網頁開發人員",
+        "tone": "roleB",
+        "verifiedFacts": "空場次時錯誤文字缺，焦點還在按鈕。",
+        "openGaps": "紙面提出修正，不能宣稱已在所有裝置適用。",
+        "actionAndApproval": "網頁驗收人核候選書面，開發承辦依准登錄。"
+      },
+      {
+        "stage": "保留核定狀態",
+        "roleLabel": "網頁開發人員",
+        "tone": "roleB",
+        "verifiedFacts": "共同的來源是第九版紙。",
+        "openGaps": "對外公告、上線、無障礙驗收皆未核。",
+        "actionAndApproval": "另等組織正式流程和有權者。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "同一頁留部分證明與設計差異",
+    "recoveryAcceptanceCriteria": "說明頁或新錯誤文字能否採用，各承辦都能指出證明只到哪一點。保留尚無回覆與候選待驗，讓下一班可核。",
+    "defenseLayerNote": "單一案例只支援紙面推演。"
+  },
+  "payAndCerts": {
+    "title": "支援與開發薪資比較受僱條件及責任",
+    "summary": "網頁開發有產品團隊、代建站或接案。技術支援可能派駐、在服務公司或企業內部，不用同一薪資範圍代用。",
+    "salaryHeading": "寬職類與電腦程式設計相關服務業對照",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3，114 年 7 月底在職全時受僱員工 7 月平均經常性薪資，資訊管理及維護技術員 47,234 元；資訊及通訊專業人員（含系統分析、程式設計、資料庫及網路專業人員）75,442 元。表 12 電腦程式設計、諮詢及相關服務業同兩列 44,357 與 75,138 元。均新臺幣，未單列網路支援及網頁開發。排除金門、連江、公共行政業、軍事機關工廠，以及免辦工商登記的部分福利社、學校實習場所等；不含部分工時、自營、未支薪雇主、無酬家屬。\n\n支援問底薪、外勤、交通、班務、待命與跨站點津貼。網頁開發問本薪、驗收、重作、品牌或客戶版本、績效及固定交付風險。固定受僱和接案各按約定計，營運費用、軟體及外包費不是個人收入。\n\n同地、同聘別、同職等比書面保證收入和現場、等待、改版、跨瀏覽器覆核等有效工時。官方 113 年全年薪資所得只計 113 年全年均在職的全時受僱人員，與 114 年 7 月底在職口徑不同。",
+    "certs": [
+      {
+        "name": "政府及附屬機關、學校網站之無障礙要求",
+        "officialScope": "《身心障礙者權益保障法》要求各級政府及其附屬機關、機構、學校建置的網站通過第一優先等級以上的無障礙檢測並取得認證標章。",
+        "workplaceBoundary": "《各級機關機構學校網站無障礙檢測及認證標章核發辦法》另規定檢測及核發。政府正式驗收、專案費用及標章不可與一張畫面檢查等同。",
+        "verificationTips": "問是否是受適用規範的網站，法定範圍內誰組織檢測與申請。",
+        "officialLinks": [
+          {
+            "label": "身心障礙者權益保障法",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050046&flno=52-2",
+            "note": "第 52 條之 2。"
+          },
+          {
+            "label": "網站無障礙檢測及標章核發辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0060095",
+            "note": "適用機關、檢測及認證。"
+          }
+        ]
+      },
+      {
+        "name": "新版網站無障礙規範",
+        "officialScope": "數發部修正的《網站無障礙規範》自 115 年 11 月 30 日生效。",
+        "workplaceBoundary": "標章核發另依正式流程，本頁有限紙面題只驗指定狀態。一般網站仍可依實際需求、業務或契約採行。",
+        "verificationTips": "問採哪個版本及是否需完整範圍的驗證。",
+        "officialLinks": [
+          {
+            "label": "數發部修正公報",
+            "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/Eg.pdf#page=1",
+            "note": "生效日 115.11.30。"
+          },
+          {
+            "label": "115.11 網站無障礙規範附件",
+            "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/images/Eg01.pdf#page=5",
+            "note": "實體第 5 頁，替代文字、鍵盤與版面。"
+          },
+          {
+            "label": "鍵盤介面",
+            "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/images/Eg01.pdf#page=30",
+            "note": "附件實體第 30 頁。"
+          },
+          {
+            "label": "焦點順序",
+            "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/images/Eg01.pdf#page=34",
+            "note": "附件實體第 34 頁。"
+          },
+          {
+            "label": "以文字識別輸入錯誤",
+            "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/images/Eg01.pdf#page=42",
+            "note": "附件實體第 42 頁。"
+          }
+        ]
+      },
+      {
+        "name": "雇主能力需求依職缺",
+        "officialScope": "威策電腦與華苓科技的在地歷史樣本分別可看駐點支援和前端工作。",
+        "workplaceBoundary": "學經歷、作品資歷及是否具證照都要看工作內容、採用流程及聘用約件。",
+        "verificationTips": "帶合成介面與明確紙面紀錄，問有無日常驗收職責。",
+        "officialLinks": [
+          {
+            "label": "威策電腦駐點技術支援",
+            "href": "https://job.taiwanjobs.gov.tw/Internet/Index/JobDetail.aspx?EMPLOYER_ID=610587&HIRE_ID=14144631&R2=1&R2Tag=",
+            "note": "職缺 14144631。"
+          },
+          {
+            "label": "華苓科技前端工程師",
+            "href": "https://job.taiwanjobs.gov.tw/internet/index/JobDetail.aspx?EMPLOYER_ID=396344&HIRE_ID=14790719&R2=11",
+            "note": "職缺 14790719。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談看自己能做哪些決定",
+    "interviewChecklistQuestions": [
+      {
+        "label": "時間",
+        "question": "是否輪班、候覆，多久結算改版與驗收？"
+      },
+      {
+        "label": "證據",
+        "question": "能問當事人、提選項及看到採用原因嗎？"
+      },
+      {
+        "label": "版次",
+        "question": "誰核表單狀態、誰核採用與標章？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週做一件能重讀的客服交接或表單紙面驗收",
+    "summary": "採數發部公開指引、雇主職缺與無障礙規範現行版，案例已離線。每週只做自己的匿名紙面。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "網路技術支援專員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀數發部網站服務管理「評估目標、受眾及需求」，為兩個使用對口列所見頁面、時點及未知。材料是下方的 09:40 記錄與乙窗口待回。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "看威策電腦樣本的使用者支援責任，寫一則只說明一頁可讀的內部回覆，附下一個確認人。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "借同頁「易用介面與流程」以及「明確權責分工」，把名單、報名狀態與公告三欄分開。職缺若下架仍能靠紙面輸入。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "借同頁的服務衡量及維護調整原則，將第九版交給同學演服務主管，標待查與實際上線未核。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "網頁開發人員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀《網站無障礙規範》115.11 公報附件第 5 個頁面的鍵盤與結構，由下方紙卡畫欄位、按鈕與錯誤三格，不下載元件。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "對照公報附件實體第 30 頁的鍵盤介面、第 34 頁的焦點順序及第 42 頁以文字識別錯誤。再用題卡自訂的「請選擇場次」和焦點回場次欄畫驗收格。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "再看附件中的替代文字與簡明配置，用自己的活動說明與表單畫面做兩列檢查，留各自待驗。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "讀標章核發辦法的正式檢測範圍，交一頁鍵盤及錯誤文字案給同學驗收，寫版本、採用待核與未取得標章。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "用一個表單錯誤來問平常工作",
+    "summary": "把服務入口、欄位行為與正式採用分開。先找可獨立展示、也可驗收的工作。",
+    "skillsHeading": "想練的交付",
+    "skillsOptions": [
+      {
+        "id": "entry",
+        "track": "roleA",
+        "label": "用支援表寫明頁面範圍",
+        "summary": "說明閱讀成功只對這一頁及一個時點。",
+        "interviewQuestions": [
+          "我有機會查不同使用者的回覆嗎？"
+        ]
+      },
+      {
+        "id": "listen",
+        "track": "roleA",
+        "label": "會有同一位現場對口可追",
+        "summary": "追乙窗口的表單可用與否。",
+        "interviewQuestions": [
+          "需要輪值接到最後一步嗎？"
+        ]
+      },
+      {
+        "id": "form",
+        "track": "roleB",
+        "label": "在紙上安排可操作的錯誤提示",
+        "summary": "一列寫欄位、文字和焦點。",
+        "interviewQuestions": [
+          "我能否主責人工檢查與互動規格？"
+        ]
+      },
+      {
+        "id": "publish",
+        "track": "roleB",
+        "label": "有可交審的版本與驗收",
+        "summary": "交期望、現況及待確認。",
+        "interviewQuestions": [
+          "誰有權報正式上線？"
+        ]
+      }
+    ],
+    "conditionsHeading": "可能影響工作方式的安排",
+    "conditionsOptions": [
+      {
+        "id": "shift",
+        "track": "roleA",
+        "label": "接受當班反覆詢問",
+        "summary": "出錯時也要準確記得證據與時點。",
+        "interviewQuestions": [
+          "待命及離場如何核？"
+        ]
+      },
+      {
+        "id": "proof",
+        "track": "roleB",
+        "label": "接受欄位和瀏覽器測試重工",
+        "summary": "快開、能讀和可用不是同一件。",
+        "interviewQuestions": [
+          "驗收需求能否先確認？"
+        ]
+      },
+      {
+        "id": "team",
+        "track": "roleB",
+        "label": "願意跨設計和系統合作",
+        "summary": "內容、焦點和後續存檔都需協調。",
+        "interviewQuestions": [
+          "能拿到使用者回饋或只接版面？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "近期有無一次表單異動，誰查原件與簽權責，候選有沒有影響正式對外？"
+    ],
+    "crossTrackNote": "支援可以看來回通報，開發可修體驗；請明確哪一份證明目前可驗、哪一份要進正式流程。",
+    "offlinePrintHint": "寫自己願意查的畫面、日期與一筆未核。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：說明頁已讀，場次必填怎麼驗",
+    "summary": "選一軌，拿第九版紙卡寫可說的狀態與未准的行動。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可公開直讀的現行資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "網站無障礙規範 115.11 公報附件",
+        "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/images/Eg01.pdf#page=5",
+        "note": "鍵盤與配置原則；題面已附，不用碰實際表單。"
+      },
+      {
+        "label": "附件鍵盤介面",
+        "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/images/Eg01.pdf#page=30",
+        "note": "實體第 30 頁。"
+      },
+      {
+        "label": "附件焦點順序",
+        "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/images/Eg01.pdf#page=34",
+        "note": "實體第 34 頁。"
+      },
+      {
+        "label": "附件以文字識別輸入錯誤",
+        "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/images/Eg01.pdf#page=42",
+        "note": "實體第 42 頁；題面的文字與焦點目標為自訂。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "第九版報名卡。A 值班站窗口在 09:40 回覆活動說明頁可讀；乙窗口尚未回覆報名表是否可用，需向乙窗口確認。B 先留空「選擇場次」，用鍵盤按「確認報名」，畫面沒顯示「請選擇場次」，焦點留在按鈕；題卡自訂期望為顯示該文字且焦點回場次欄。服務主管核 A 內部件，服務承辦依准登錄；網頁驗收人核 B 候選書面，開發承辦依准登錄。正式公告、上線、無障礙驗收皆未核。",
+    "taskA": {
+      "title": "A 軌｜交標明範圍的支援草稿",
+      "instruction": "寫回覆的頁面及時點，列待確認和批准人。"
+    },
+    "taskB": {
+      "title": "B 軌｜替鍵盤報名做錯誤驗收筆記",
+      "instruction": "寫實際與期望，列誰核、誰登以及哪些未驗。"
+    },
+    "rubricTitle": "用四條對照你的一軌",
+    "rubricHeading": "按題紙核可，再查各軌",
+    "rubricPassRule": "兩條共用與本軌兩條。紙上交件，不改狀態。",
+    "rubricItems": [
+      "共用：第九版內部書面，正式公告、上線、無障礙驗收都未核。",
+      "共用：各軌指定人核書面，承辦依准登錄。",
+      "A軌：09:40 值班站只確認活動說明頁可讀。",
+      "A軌：報名表是否可用未知，找乙窗口補。",
+      "B軌：空場次鍵盤確認時缺錯誤文案，焦點仍在按鈕。",
+      "B軌：期望顯示「請選擇場次」，鍵盤焦點回場次，再交審。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "第九版內部服務回覆只寫九時四十分值班站回報活動說明頁可讀。報名表是否能用還不知道，列待確認並向乙窗口追。送服務主管核草稿，服務承辦依准登錄。先保留原狀，這次正式公告、上線及無障礙驗收都沒有獲得批准。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "第九版紙上試驗將場次留空，用鍵盤按確認報名，未顯示請選擇場次，焦點還在按鈕。提案是補這句並讓焦點回場次欄，請網頁驗收人核候選書面，開發承辦依准登錄，現況與期望分欄。維持原狀，正式公告、上線或無障礙驗收尚未獲准。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "看看你願意改善哪個環節",
+        "description": "從支援使用者與調整可用介面中找興趣。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "整理工作條件",
+        "description": "比排班、改版、跨組與驗收。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "看相鄰的支援和網頁職",
+        "description": "看看要簽交件的實際內容。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "帶出一份可問的驗收紙",
+        "description": "寫想核的證據、未決與責任。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "網路技術支援專員職業檔案",
+        "href": "/zh-TW/career/jobs/computer-network-support-specialists"
+      },
+      {
+        "label": "網頁開發人員職業檔案",
+        "href": "/zh-TW/career/jobs/web-developers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "division",
+      "question": "說明頁能開是不是表單也正常？",
+      "answer": "能開只支持這一頁與時間。表單有輸入、鍵盤、錯誤提示和提交路徑，要各查實際行為。"
+    },
+    {
+      "id": "pay",
+      "question": "比較薪資與定級時要問哪些細項？",
+      "answer": "問範圍、固定本薪、輪班外勤、績效和加班。定級問哪些年資有效，誰主責服務交班、規格、採用或驗收。請對方描述近期表單問題，問可否看原件、提作法和追核決，辨認只轉單或排表的工作。按同地、聘別、職等算保底及有效工時。"
+    },
+    {
+      "id": "credential",
+      "question": "做無障礙網頁是否先要個人證照？",
+      "answer": "各級政府及其附屬機關、機構、學校建置的網站依法需通過第一優先等級以上的無障礙檢測並取得認證標章。雇主個人學經歷與技能初篩另看聘缺及契約。"
+    },
+    {
+      "id": "standard",
+      "question": "做完鍵盤和錯誤文字就能掛標章嗎？",
+      "answer": "兩項可以當介面檢查的部分證據。應適用的網站須按新版及主管機關程序做所需檢測，取得核發後才掛相應標章。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 可以自動判定表單可用嗎？",
+      "answer": "可協助列待驗狀態、整理文字或語意。是否能只用鍵盤、讀到適當文字、完成主要任務及符合正式規範，仍依實際驗證與批准。"
+    },
+    {
+      "id": "portfolio",
+      "question": "沒有上線作品，如何呈現這兩項能力？",
+      "answer": "用合成活動頁做一份支援回報，加一個紙面可讀的錯誤狀態。清楚寫設計限制、哪部分未實驗及誰能審。"
+    },
+    {
+      "id": "practice",
+      "question": "一般商業站也應注意鍵盤嗎？",
+      "answer": "鍵盤、易辨識文字和可用流程能幫助使用者。商業站個案如有適用要求或契約另核；公部門等依法取得標章有專門程序。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "臺灣工作與服務材料",
+      "links": [
+        {
+          "label": "威策電腦駐點支援職缺",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/Index/JobDetail.aspx?EMPLOYER_ID=610587&HIRE_ID=14144631&R2=1&R2Tag=",
+          "note": "雇主樣本。"
+        },
+        {
+          "label": "華苓科技前端職缺",
+          "href": "https://job.taiwanjobs.gov.tw/internet/index/JobDetail.aspx?EMPLOYER_ID=396344&HIRE_ID=14790719&R2=11",
+          "note": "雇主樣本。"
+        },
+        {
+          "label": "數發部數位服務指引與網站服務管理",
+          "href": "https://web.moda.gov.tw/digital-affairs/digital-service/guide/380",
+          "note": "公開索引、服務及營運。"
+        }
+      ]
+    },
+    {
+      "id": "law",
+      "title": "新版無障礙規範及法定範圍",
+      "links": [
+        {
+          "label": "數發部修正公報",
+          "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/Eg.pdf#page=1",
+          "note": "115 年 11 月 30 日生效。"
+        },
+        {
+          "label": "現行網站無障礙規範附件",
+          "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/images/Eg01.pdf#page=5",
+          "note": "實體第 5 頁。"
+        },
+        {
+          "label": "附件鍵盤介面說明",
+          "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/images/Eg01.pdf#page=30",
+          "note": "實體第 30 頁。"
+        },
+        {
+          "label": "附件焦點順序",
+          "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/images/Eg01.pdf#page=34",
+          "note": "實體第 34 頁。"
+        },
+        {
+          "label": "附件以文字識別輸入錯誤",
+          "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/images/Eg01.pdf#page=42",
+          "note": "實體第 42 頁。"
+        },
+        {
+          "label": "身心障礙者權益保障法",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050046&flno=52-2",
+          "note": "第 52 條之 2。"
+        },
+        {
+          "label": "各級機關機構學校網站無障礙檢測及認證標章核發辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0060095",
+          "note": "負責機關及標章。"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "臺灣職類統計",
+      "links": [
+        {
+          "label": "勞動部 114 年職類薪資調查",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "表 3、12 電腦程式設計、諮詢及相關服務業。"
+        }
+      ]
+    }
+  ]
+}

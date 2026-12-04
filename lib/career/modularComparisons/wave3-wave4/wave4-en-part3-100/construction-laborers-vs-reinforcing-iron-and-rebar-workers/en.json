@@ -1,0 +1,554 @@
+{
+  "pairId": "construction-laborers-vs-reinforcing-iron-and-rebar-workers",
+  "locale": "en",
+  "title": "Construction Laborers vs. Reinforcing Iron and Rebar Workers: General Site Work or a Steel Trade?",
+  "shortTitle": "Construction Laborers vs. Rebar Workers",
+  "description": "Compare construction laborers and reinforcing iron workers by tasks, physical demands, entry routes, 2025 wages and licensing.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A construction site needs materials, equipment and work areas ready for several crews. A laborer may help prepare the site, tend equipment and assist with those changing needs; a reinforcing iron worker concentrates on the steel reinforcement specified for concrete work. Both jobs can mean demanding outdoor work, heavy materials and changing locations. Choose the laborer route if you want to explore a broader range of construction tasks; explore rebar if you want to build a specialized trade around drawings, steel and concrete structures.",
+    "roleA": {
+      "badgeTitle": "Construction Laborers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Construction laborer; construction worker",
+      "keywords": "Site preparation, materials, pumps, equipment support"
+    },
+    "roleB": {
+      "badgeTitle": "Reinforcing Iron and Rebar Workers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Rebar worker; reinforcing iron worker",
+      "keywords": "Reinforcing steel, drawings, bar schedules, wire and pliers"
+    },
+    "interviewBoundaryTitle": "What will I actually do?",
+    "interviewBoundaryQuestions": [
+      "On this laborer crew, which site-preparation, equipment-support and material tasks would a new hire learn, and who checks the work?",
+      "On this reinforcing crew, how would an apprentice learn to read a bar schedule and report a discrepancy, and who makes the final project decision?"
+    ],
+    "riasecBoundaryNote": "The badges show the three highest dimensions in FermatMind’s occupational interest vectors. Both occupations also have the shorter O*NET interest code RC. An interest code describes activities to explore; it does not establish physical capacity, training, qualifications or hiring suitability."
+  },
+  "topology": {
+    "title": "Where the two jobs meet",
+    "summary": "A concrete project brings several trades together. The laborer’s assignment can include site and equipment support; the reinforcing worker’s assignment centers on the steel shown in project documents. A crew lead or other designated project authority coordinates the work and resolves questions through the project’s actual process.",
+    "ariaLabel": "Site support and reinforcing work meet around a concrete construction project.",
+    "leftZoneTitle": "Construction laborer",
+    "leftSteps": [
+      {
+        "title": "Read the assignment",
+        "detail": "Identify the work area, instructions and assigned support tasks."
+      },
+      {
+        "title": "Support site work",
+        "detail": "Help prepare areas and handle the materials or equipment assigned to the crew."
+      },
+      {
+        "title": "Report observations",
+        "detail": "Tell the designated lead about a missing item or conflict."
+      }
+    ],
+    "centerZoneTitle": "Shared concrete project",
+    "upperBridge": {
+      "title": "Site information",
+      "line1": "Work area and material record",
+      "line2": "Assigned crew and contact"
+    },
+    "lowerBridge": {
+      "title": "Trade information",
+      "line1": "Drawing and schedule references",
+      "line2": "Question for the project lead"
+    },
+    "rightZoneTitle": "Reinforcing worker",
+    "rightSteps": [
+      {
+        "title": "Read project information",
+        "detail": "Identify the steel and relevant drawing or schedule."
+      },
+      {
+        "title": "Carry out assigned trade work",
+        "detail": "Work with reinforcement under the crew’s instructions and training."
+      },
+      {
+        "title": "Report a discrepancy",
+        "detail": "Identify conflicting information for the assigned reviewer."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before comparing the titles",
+    "summary": "The same project can contain both roles, but the daily mix and the evidence of a completed assignment differ. An individual posting can combine duties, so ask for examples from the hiring crew.",
+    "roleAColumn": "Construction laborer",
+    "roleBColumn": "Reinforcing iron and rebar worker",
+    "expandButtonLabel": "Show 3 more: tools, entry and responsibility",
+    "collapseButtonLabel": "Hide tools, entry and responsibility",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Work and output",
+        "roleA": "Prepare and support construction work according to the assignment: a site area, material movement or equipment-support task may be ready for another part of the crew. The work varies with the project and employer.",
+        "roleB": "Work with reinforcing bars, rods, mesh or related materials for concrete structures. The trade task is to produce reinforcement positioned and secured according to the project’s instructions and documents.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and project settings",
+        "roleA": "Construction contractors employ laborers on building, highway and other construction work. A worker may move between tasks as the job changes, so ask what the particular crew does between project phases.",
+        "roleB": "Reinforcing contractors and construction crews work on concrete structures, including buildings and infrastructure. Ask whether the opening is for one project, a sequence of projects or work across a region.",
+        "defaultVisible": true
+      },
+      {
+        "id": "documents",
+        "dimension": "Reading and communication",
+        "roleA": "Read instructions and identify the area or material named in the assignment. A useful handoff tells the lead what was observed, what is missing and where the information came from.",
+        "roleB": "Read drawings, sketches and instructions relating to reinforcement. When a schedule and another document conflict, identify both references and send the question to the person assigned to resolve it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Conditions and reasons to reconsider",
+        "roleA": "Expect a physically demanding construction environment that can include outdoor weather, dust, noise, lifting and changing work areas. Travel, gaps between jobs and repetitive support assignments may be deal-breakers.",
+        "roleB": "Steel work can involve bending, kneeling, physical exertion and exposed construction environments. The trade’s precision and repetition may appeal to you, but its physical demands, project travel and time spent waiting for the next assignment deserve an honest check.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Assignments can involve hand tools, pumps, compressors or generators and materials used by several construction crews. Training and the employer’s authorization determine the equipment a new hire may use.",
+        "roleB": "The material is reinforcing steel: bars, rods or mesh. Drawings, bar schedules, tie wire and pliers are recognizable parts of the trade. The list describes the work; it is not an instruction to handle steel or equipment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and training",
+        "roleA": "BLS lists no formal educational credential and short-term on-the-job training as the typical entry profile for construction laborers. An actual employer may set additional requirements or offer a structured training route.",
+        "roleB": "BLS lists a high school diploma or equivalent and apprenticeship as the typical entry profile for reinforcing iron and rebar workers. An apprenticeship is a paid training route when a sponsor hires you; admission and progression are not automatic.",
+        "defaultVisible": false
+      },
+      {
+        "id": "responsibility",
+        "dimension": "Responsibility and progression",
+        "roleA": "A new worker completes assigned support work and reports exceptions to the crew lead. Ask when the job moves beyond basic cleanup or repetitive material support into supervised equipment or site-preparation assignments.",
+        "roleB": "A worker reads the relevant trade information and raises a conflict rather than deciding that a drawing is wrong. Ask how training progresses from assisting the crew to supervised drawing interpretation and more complex assignments.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A material record and a bar reference disagree",
+    "summary": "A simulated paper packet contains a material question and a trade-document question. The public WSDOT table supplies reference values; the project records and review roles below are simulated.",
+    "triggerLabel": "The packet shows: ",
+    "triggerBody": "Material list M1 labels bundle B7 as #3 and records 0.668 lb/ft, but its receipt field is blank. Schedule S1 calls mark R7 #4 while drawing register D2 calls it #3. The WSDOT table associates 0.668 lb/ft with #4, not #3. It cannot establish what was delivered or which project document governs.",
+    "triggerCaveat": "This is a document exercise. A reference table is not a site inspection, a design decision or permission to handle steel.",
+    "rows": [
+      {
+        "stage": "Record the material question",
+        "roleLabel": "Laborer",
+        "tone": "roleA",
+        "verifiedFacts": "M1 labels B7 #3 at 0.668 lb/ft, while the reference table lists that weight for #4. The receipt field is blank.",
+        "openGaps": "The correct M1 entry and independent evidence of receipt.",
+        "actionAndApproval": "The laborer records the inconsistency and sends the note internally to the reinforcing worker. The note does not claim that B7 arrived."
+      },
+      {
+        "stage": "Record the trade-document question",
+        "roleLabel": "Reinforcing worker",
+        "tone": "roleB",
+        "verifiedFacts": "S1 identifies R7 as #4; D2 identifies it as #3.",
+        "openGaps": "The released project information and an authorized disposition of the conflict.",
+        "actionAndApproval": "The reinforcing worker adds the document discrepancy without selecting a design size and sends both notes internally to the reviewer."
+      },
+      {
+        "stage": "Review and route the packet",
+        "roleLabel": "Reviewer, coordinator and record owner",
+        "tone": "neutral",
+        "verifiedFacts": "The packet contains separate material and document questions.",
+        "openGaps": "Receipt evidence, an authorized project disposition and the approvals needed to distribute the completed packet.",
+        "actionAndApproval": "The reviewer returns an incomplete packet for correction and re-review. After reviewer approval, the coordinator separately approves sending it to Morgan, the designated record owner, who acknowledges receipt."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What completes the paper handoff?",
+    "recoveryAcceptanceCriteria": "The completed packet preserves M1 and the conflicting R7 references, identifies receipt evidence and the authorized disposition, records reviewer approval and records the coordinator’s separate approval to send it to Morgan. Missing evidence sends the packet back for correction and re-review.",
+    "defenseLayerNote": "Completing the paper handoff does not approve a design, establish site conditions, authorize field work or release concrete placement."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and licensing",
+    "summary": "Compare employee wages and the cost of entering each route before treating either national median as an offer.",
+    "salaryHeading": "What the 2025 national wage distribution says",
+    "salaryBody": "The distributions overlap: the 75th-percentile laborer estimate of $59,740 is above the reinforcing worker median of $58,970. In May 2025, the national annual 10th, 25th, 50th, 75th and 90th percentile estimates were $35,090, $38,620, $47,120, $59,740 and $78,090 for construction laborers. For reinforcing iron and rebar workers they were $43,310, $47,990, $58,970, $77,320 and $104,540. These are distributions across workers, not starting salaries or a ladder of experience levels. OEWS estimates cover wage and salary employees; straight-time gross pay excludes overtime premiums and benefits. Annual estimates generally use 2,080 hours and do not guarantee that many paid hours.\n\nA written offer may specify an hourly base, scheduled hours, shift or overtime premiums, and benefits. Both routes can start without a four-year degree; a registered apprenticeship combines paid work and instruction after admission. Ask whether training hours are paid, when wage steps take effect, and who pays for tools, travel, books and training. Weather interruptions or variable schedules can reduce paid weeks.\n\nFor offers in the same location and at a comparable experience level, multiply each guaranteed hourly base by its expected paid hours on the same annual basis. Show conditional overtime, shift premiums and benefits separately; subtract employee-paid commuting, tools and training. Compare the written start date and actual paid weeks. Over five years, accumulated cash flow depends on paid training, hours and actual raises, not the national percentile alone.",
+    "certs": [
+      {
+        "name": "Registered apprenticeship",
+        "officialScope": "A registered apprenticeship combines paid work, progressive wage increases, instruction and mentorship under a registered program.",
+        "workplaceBoundary": "Acceptance into a program is separate from a job offer and from any business license. Sponsors set their application process and training arrangements.",
+        "verificationTips": "Ask for the start date, wage schedule, paid hours, instruction costs and how training progress is recorded.",
+        "officialLinks": [
+          {
+            "label": "U.S. Department of Labor: Registered Apprenticeship",
+            "href": "https://www.apprenticeship.gov/",
+            "note": "Program overview and search."
+          }
+        ]
+      },
+      {
+        "name": "California C-50 reinforcing steel contractor",
+        "officialScope": "California’s Contractors State License Board defines C-50 as a contractor classification covering fabrication, placement and tying of reinforcing steel for concrete structures.",
+        "workplaceBoundary": "A contractor classification concerns the contracting business and its qualifying requirements; it is not proof that every employee holds an individual C-50 license.",
+        "verificationTips": "Check the business and its classification with CSLB and ask who qualifies the company for the contracted scope.",
+        "officialLinks": [
+          {
+            "label": "California CSLB: C-50 classification",
+            "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C50"
+          }
+        ]
+      },
+      {
+        "name": "Oregon construction contractor license",
+        "officialScope": "Oregon’s Construction Contractors Board provides the requirements and licensing process for construction contracting, including business endorsement, bond and insurance information.",
+        "workplaceBoundary": "A company’s CCB license is distinct from an employee’s training, site authorization and any occupation-specific requirement. The precise business scope and exceptions need individual verification.",
+        "verificationTips": "Look up the business with the CCB and confirm its endorsement, current status and scope before relying on a contractor’s claim.",
+        "officialLinks": [
+          {
+            "label": "Oregon CCB: How to get a license",
+            "href": "https://www.oregon.gov/ccb/pages/ccb%20license.aspx"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four offer details to get in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Cash and benefits",
+        "question": "What are the hourly base, overtime rules, health and retirement contributions, and any travel payments?"
+      },
+      {
+        "label": "Hours and project gaps",
+        "question": "How many paid hours and weeks are expected, and what happened between the crew’s last two projects?"
+      },
+      {
+        "label": "Training progression",
+        "question": "What tasks will a new hire learn under supervision, and what documented milestone changes the wage step?"
+      },
+      {
+        "label": "Costs",
+        "question": "Who pays for required instruction, tools, travel and other entry costs, and when are those costs due?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the skills you want from the conditions you can accept",
+    "summary": "The two lists are prompts for investigation, not a score or a hiring assessment. You can want a skill while deciding that a particular schedule or physical environment is unsuitable.",
+    "skillsHeading": "Skills I want to build",
+    "skillsOptions": [
+      {
+        "id": "site-support",
+        "track": "roleA",
+        "label": "Understand a changing site assignment",
+        "summary": "Identify the work area, materials, instructions and the person who receives an exception.",
+        "interviewQuestions": [
+          "What site-preparation task would a new laborer learn first, and how is it reviewed?"
+        ]
+      },
+      {
+        "id": "equipment-support",
+        "track": "roleA",
+        "label": "Learn equipment-support responsibilities",
+        "summary": "Ask what training and supervision precede any assigned work around pumps, compressors or other equipment.",
+        "interviewQuestions": [
+          "Which equipment-related tasks are taught to new hires, and who determines when they are ready?"
+        ]
+      },
+      {
+        "id": "drawing",
+        "track": "roleB",
+        "label": "Read reinforcement information",
+        "summary": "Practice identifying a bar mark and the document that gives its information, without treating a practice note as a construction decision.",
+        "interviewQuestions": [
+          "How does an apprentice learn to read drawings and bar schedules on this crew?"
+        ]
+      },
+      {
+        "id": "discrepancy",
+        "track": "roleB",
+        "label": "Describe a document conflict",
+        "summary": "Separate the two source references, the unresolved question and the person authorized to resolve it.",
+        "interviewQuestions": [
+          "When project documents disagree, who receives the question and who issues the resolution?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions I need to investigate",
+    "conditionsOptions": [
+      {
+        "id": "weather",
+        "label": "Outdoor conditions and physical work",
+        "summary": "Consider weather, noise, dust, bending and sustained physical activity across an actual shift.",
+        "interviewQuestions": [
+          "What did a full shift look like on the crew’s most recent comparable job?"
+        ]
+      },
+      {
+        "id": "travel",
+        "label": "Travel and project location",
+        "summary": "A wage comparison changes when commuting, travel expenses and time away from home differ.",
+        "interviewQuestions": [
+          "Where were the last two projects, and which travel expenses and travel hours were paid?"
+        ]
+      },
+      {
+        "id": "continuity",
+        "label": "Hours between projects",
+        "summary": "A high hourly rate does not describe unpaid gaps, weather interruptions or uncertain start dates.",
+        "interviewQuestions": [
+          "How were workers assigned between the last two projects, and how much notice did they receive?"
+        ]
+      },
+      {
+        "id": "learning",
+        "label": "Supervision and progression",
+        "summary": "Compare the amount of teaching and feedback with the share of repetitive support work.",
+        "interviewQuestions": [
+          "Who supervises a new worker, and what work can they expect to learn after the first few months?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring the actual job posting and ask about one assignment, its supervisor and the conditions of a normal shift."
+    ],
+    "crossTrackNote": "Skills can transfer between construction roles, but a move into reinforcing work still requires the training and authorization for the new assignment.",
+    "offlinePrintHint": "Save the questions and compare two offers using the same expected hours and costs."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute construction handoff on paper",
+    "summary": "Choose a track and compare the public table with simulated records. Work on paper only; do not visit a site, handle steel or perform construction.",
+    "publicLinksHeading": "Official industry reference: ",
+    "publicLinks": [
+      {
+        "label": "WSDOT Highway Engineering Field Formulas, reinforcing steel table",
+        "href": "https://www.wsdot.wa.gov/publications/manuals/fulltext/M22-24/FieldFormulas.pdf#page=37",
+        "note": "1998 reference, PDF p. 37, printed p. 35; bar size, diameter and weight."
+      }
+    ],
+    "factSummaryHeading": "Table excerpt and simulated packet: ",
+    "factSummary": "The WSDOT reinforcing steel table lists #3 as 0.375 inches nominal diameter and 0.376 lb/ft; #4 is 0.500 inches and 0.668 lb/ft. These reference values are not measurements of a delivered bundle.\n\nIn the simulated packet, material list M1 labels bundle B7 “#3, 0.668 lb/ft”; its receipt field is blank. Schedule S1 calls mark R7 #4; drawing register D2 calls R7 #3. There is no released clarification. The laborer sends a material note to the reinforcing worker, who adds a document note and sends both internally to the reviewer. An incomplete packet returns for correction and re-review. After reviewer approval, the coordinator separately approves sending it to Morgan, the designated record owner.",
+    "taskA": {
+      "title": "Laborer track: prepare the material note",
+      "instruction": "Compare B7’s designation and listed weight with the table. State the discrepancy and missing receipt evidence, then send your note internally to the reinforcing worker. Keep the R7 conflict visible without deciding which project document is correct."
+    },
+    "taskB": {
+      "title": "Reinforcing track: prepare the document note",
+      "instruction": "Compare R7 in S1 and D2 and use the table to identify the two nominal diameters. Preserve the B7 issue, send the combined notes to the reviewer and identify the approvals before sending to Morgan. Do not choose a bar size."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Paper checklist",
+    "rubricPassRule": "Count the two common checks and the two checks for your chosen track.",
+    "rubricItems": [
+      "Common: Identify B7’s blank receipt and weight mismatch, and the R7 conflict with no released clarification.",
+      "Common: A sends to B and B to the reviewer; a return requires correction and re-review. After reviewer approval, the coordinator separately approves sending to Morgan.",
+      "Track A: State that #3 is 0.376 lb/ft and retain M1 for receipt verification.",
+      "Track A: Send the note to B without claiming B7 arrived.",
+      "Track B: Identify #3 as 0.375 inches and #4 as 0.500 inches without selecting a project size.",
+      "Track B: Submit both notes to the reviewer and preserve the unresolved project conflict."
+    ],
+    "sampleAnswerALabel": "Sample laborer note: ",
+    "sampleAnswerA": "M1 lists B7 as #3 at 0.668 lb/ft, but the WSDOT table lists #3 at 0.376 lb/ft and #4 at 0.668 lb/ft. The receipt field is blank, so I cannot say B7 arrived. Preserve M1 and request receipt confirmation. S1 says R7 is #4 while D2 says #3, with no released clarification. I would send this material note internally to the reinforcing worker, who adds the trade question and sends both to the reviewer. If returned, the reviewer requires correction and re-review; after reviewer approval the coordinator separately approves sending to Morgan.",
+    "sampleAnswerBLabel": "Sample reinforcing note: ",
+    "sampleAnswerB": "A sends the B7 note to B. S1 calls R7 #4 and D2 calls it #3; WSDOT lists their nominal diameters as 0.500 and 0.375 inches. No clarification identifies the governing record, so I choose neither. M1 labels B7 #3 at 0.668 lb/ft, the #4 weight; receipt is unconfirmed. B sends both notes to the reviewer; a return requires correction and re-review. After reviewer approval, the coordinator separately approves sending to Morgan.",
+    "collapseAnswersInitially": true
+  },
+  "tools": {
+    "title": "Choose the next question to answer",
+    "summary": "Use one tool for the decision in front of you; you do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore the kinds of work activities that interest you.",
+        "purposeHint": "Start here if you are still deciding which broad directions to investigate.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities and the conditions you want to consider.",
+        "purposeHint": "Use this when how you work and the environment matter to your decision.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of occupations side by side.",
+        "purposeHint": "Use this when a related construction role is also on your shortlist.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your questions",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Prepare your next conversation",
+        "description": "Record the assignments, training questions and offer details you want to investigate.",
+        "purposeHint": "Use this before speaking with an employer or apprenticeship sponsor.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Construction Laborers",
+        "href": "/en/career/jobs/construction-laborers"
+      },
+      {
+        "label": "Reinforcing Iron and Rebar Workers",
+        "href": "/en/career/jobs/reinforcing-iron-and-rebar-workers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "Which job pays more, and how should I compare offers?",
+      "answer": "The national 2025 median was higher for reinforcing workers: $58,970 versus $47,120 for construction laborers, although the distributions overlap. Compare hourly base, expected paid hours, overtime terms, benefits and travel payments. For covered nonexempt workers, federal overtime generally requires at least one and one-half times the regular rate after 40 hours in a workweek; a different agreement or rule may add terms. Ask which documented training or responsibility changes the pay step, and whether the first months include supervised learning rather than only repetitive support. Convert both offers to the same expected paid weeks, then compare a no-overtime scenario and list benefits, commuting and training costs separately."
+    },
+    {
+      "id": "entry",
+      "question": "Can I enter either job without a college degree?",
+      "answer": "Yes. BLS identifies no formal educational credential as the typical entry education for construction laborers and high school or equivalent for reinforcing iron and rebar workers. It identifies short-term on-the-job training for laborers and apprenticeship for reinforcing workers. These national profiles do not guarantee a particular opening: employers and sponsors set hiring and admission requirements. Check the actual start date, training schedule and costs before leaving another job."
+    },
+    {
+      "id": "apprenticeship",
+      "question": "Is an apprenticeship a paid job?",
+      "answer": "A registered apprenticeship is a paid work-and-learning route, but you must first be accepted and hired under the program’s arrangements. It combines workplace learning and instruction, with progressive wage increases. Ask the sponsor how hours are recorded, when wage steps occur and whether books, travel or other costs are yours. Compare the program with a direct laborer offer using the same expected paid hours and start date."
+    },
+    {
+      "id": "license",
+      "question": "Do workers need a contractor license?",
+      "answer": "An employee’s training and a contractor’s business license are different questions. California’s C-50 classification describes reinforcing steel contracting; Oregon’s CCB licenses construction contractors under its own system. Neither example establishes that every employee must personally hold a contractor business license. Check the company’s license, the state and local rules for its work, and any separate requirement for the specific task."
+    },
+    {
+      "id": "switch",
+      "question": "Can a construction laborer move into reinforcing work?",
+      "answer": "Yes. Site experience can help you understand construction sequences, material records and communication between crews. It does not automatically replace trade training or qualify you for a particular assignment. Ask an apprenticeship sponsor or employer how experience is evaluated, what supervised instruction is provided and how progression is documented."
+    },
+    {
+      "id": "conditions",
+      "question": "Which role is less physically demanding?",
+      "answer": "Neither title guarantees light work. Construction laborers can face lifting, changing site tasks and outdoor conditions; reinforcing workers work with steel in a physically demanding construction environment. The actual assignment, equipment, schedule and site matter. Ask the employer to describe a full shift and its physical demands, then consider those conditions against your own needs and any accommodation discussion."
+    },
+    {
+      "id": "automation-2026",
+      "question": "What can digital tools or AI change in these jobs in 2026?",
+      "answer": "Microsoft Excel’s documented AutoFilter can narrow a register to rows matching a selected value, such as a document type or a missing entry. A team could use that rule-based feature to organize a project record; the official documentation does not establish adoption in these occupations. A generative summary may omit a revision or confuse a record with an approved decision. A person must inspect the source, resolve discrepancies and follow the project’s approval route; software does not establish a site condition or authorize work."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupational tasks and entry",
+      "links": [
+        {
+          "label": "O*NET: Construction Laborers",
+          "href": "https://www.onetonline.org/link/details/47-2061.00#Tasks",
+          "note": "U.S. occupational tasks."
+        },
+        {
+          "label": "O*NET: Reinforcing Iron and Rebar Workers",
+          "href": "https://www.onetonline.org/link/details/47-2171.00#Tasks",
+          "note": "U.S. occupational tasks."
+        },
+        {
+          "label": "BLS: Occupational projections and worker characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Rows 47-2061 and 47-2171; typical entry education and training."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 national wages",
+      "links": [
+        {
+          "label": "O*NET: Construction Laborers wage table",
+          "href": "https://www.onetonline.org/link/localwages/47-2061.00",
+          "note": "BLS 2025 national wage percentiles."
+        },
+        {
+          "label": "O*NET: Reinforcing Iron and Rebar Workers wage table",
+          "href": "https://www.onetonline.org/link/localwages/47-2171.00",
+          "note": "BLS 2025 national wage percentiles."
+        },
+        {
+          "label": "BLS: OEWS survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Employee coverage, wage definition and annual estimates."
+        },
+        {
+          "label": "U.S. Department of Labor: Overtime",
+          "href": "https://www.dol.gov/agencies/whd/overtime",
+          "note": "Federal overtime rules and coverage."
+        }
+      ]
+    },
+    {
+      "id": "training-safety-and-licensing",
+      "title": "Training, safety and state licensing",
+      "links": [
+        {
+          "label": "U.S. Department of Labor: Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/"
+        },
+        {
+          "label": "OSHA: Construction industry",
+          "href": "https://www.osha.gov/construction",
+          "note": "Construction hazards and safety resources."
+        },
+        {
+          "label": "California CSLB: C-50 classification",
+          "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C50"
+        },
+        {
+          "label": "Oregon CCB: How to get a license",
+          "href": "https://www.oregon.gov/ccb/pages/ccb%20license.aspx"
+        }
+      ]
+    },
+    {
+      "id": "industry-reference",
+      "title": "Public industry reference for the paper exercise",
+      "links": [
+        {
+          "label": "WSDOT: Highway Engineering Field Formulas, reinforcing steel table",
+          "href": "https://www.wsdot.wa.gov/publications/manuals/fulltext/M22-24/FieldFormulas.pdf#page=37",
+          "note": "1998 reference, PDF page 37, printed page 35: bar size, nominal diameter and unit weight. The exercise’s project records and approvals are simulated."
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "title": "Software capability",
+      "links": [
+        {
+          "label": "Microsoft: Filter data in a range or table in Excel",
+          "href": "https://support.microsoft.com/en-us/office/filter-data-in-a-range-or-table-01832226-31b5-4568-8806-38c37dcc180e",
+          "note": "AutoFilter selects records matching column criteria; this does not establish site adoption or authorize field decisions."
+        }
+      ]
+    }
+  ]
+}

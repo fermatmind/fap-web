@@ -1,0 +1,589 @@
+{
+  "pairId": "concierges-vs-hosts-and-hostesses-restaurant-lounge-and-coffee-shop",
+  "locale": "en",
+  "title": "Concierges vs. Restaurant Hosts: Coordinate a Guest’s Trip or the Dining Room?",
+  "shortTitle": "Concierge vs. Restaurant Host",
+  "description": "Compare guest coordination and dining-room hosting through daily work, pay, entry and a paper-only hospitality exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A lodging guest asks where to eat tonight. Would you rather gather reliable options for that guest, or welcome arriving diners and organize the dining room’s seating? A concierge coordinates guest requests and information across services. A restaurant host greets guests, manages seating and communicates with the dining team. Both need tact and accurate information, but their immediate deliverables differ: a useful guest-service handoff versus an orderly arrival and seating process.",
+    "roleA": {
+      "badgeTitle": "Concierges",
+      "riasecLabel": "Holland SEC",
+      "aliases": "Concierge; guest services concierge",
+      "keywords": "Guest requests, lodging, local information, reservations and service handoffs"
+    },
+    "roleB": {
+      "badgeTitle": "Restaurant, Lounge, and Coffee Shop Hosts",
+      "riasecLabel": "Holland SEC",
+      "aliases": "Restaurant host; hostess",
+      "keywords": "Dining room, greetings, waitlist, table assignment and meal periods"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the actual job",
+    "interviewBoundaryQuestions": [
+      "For concierge work, which guest requests would I research or coordinate, and who can approve a booking or promise?",
+      "For hosting, would I manage a waitlist and table assignments, and who confirms availability during a busy meal period?"
+    ],
+    "riasecBoundaryNote": "Both labels use the top three values in FermatMind’s interest vectors; each separate interest code is also SEC. Interests suggest questions to explore, not competence, qualifications or a hiring outcome."
+  },
+  "topology": {
+    "title": "One guest request, two service responsibilities",
+    "summary": "A guest can move between lodging and dining, but information, availability and permission belong to different parts of the operation.",
+    "ariaLabel": "Three concierge steps, a shared guest request and three host steps",
+    "leftZoneTitle": "Concierge: coordinate the request",
+    "leftSteps": [
+      {
+        "title": "Understand the request",
+        "detail": "Clarify what the guest wants, such as a meal period or information about dining. Record only information needed for the task and follow the employer’s privacy practices."
+      },
+      {
+        "title": "Research and check",
+        "detail": "Use reliable information about the property or local services. A published description can establish that a dining room exists; it cannot establish that a table is available now."
+      },
+      {
+        "title": "Prepare the handoff",
+        "detail": "Separate verified information from questions for the dining team. A booking or promise requires the relevant workplace authority and a real confirmation."
+      }
+    ],
+    "centerZoneTitle": "Shared guest request",
+    "upperBridge": {
+      "title": "A meal at the lodge",
+      "line1": "A guest asks about dining during a stay. The property information and the guest’s request are different kinds of evidence.",
+      "line2": "The restaurant’s present hours, seating and reservation policy need confirmation."
+    },
+    "lowerBridge": {
+      "title": "Review before communicating",
+      "line1": "The concierge prepares a guest-information note; the host prepares a dining-room intake note.",
+      "line2": "In the paper exercise, a reviewer may return or approve their combined information request."
+    },
+    "rightZoneTitle": "Host: organize arrivals",
+    "rightSteps": [
+      {
+        "title": "Receive the party",
+        "detail": "Greet guests and establish the information needed for seating. The guest’s preferred time is a request, not a confirmed table."
+      },
+      {
+        "title": "Check the dining room",
+        "detail": "A host may use a seating chart, waitlist or reservation record. Current table status and who can make an exception depend on the establishment."
+      },
+      {
+        "title": "Communicate the next step",
+        "detail": "Share a confirmed seating decision or explain what remains unknown. Keep the dining team informed when an arriving party’s needs affect the handoff."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences that change the choice",
+    "summary": "The first four rows cover the work, tools, conditions and entry. Expand four more for authority, employers, the work cycle and reasons to reconsider.",
+    "roleAColumn": "Concierge",
+    "roleBColumn": "Restaurant host",
+    "expandButtonLabel": "Show four more differences",
+    "collapseButtonLabel": "Hide four differences",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "A useful response to a guest request: researched information, a service arrangement when authorized, or a clear handoff identifying what still needs confirmation. The request may concern lodging, transportation, dining or local attractions.",
+        "roleB": "A clear arrival and seating process for a dining party. The host greets guests, considers seating information and communicates with the dining room; a request for a table is not itself a confirmed assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Front-line tools and materials",
+        "roleA": "Guest request notes, telephone, property information and reservation records help organize information and follow-up. The actual systems and permissions vary by employer; a screen entry alone does not prove a reservation was accepted.",
+        "roleB": "A seating chart, waitlist, reservation record and menu are practical materials for greeting and directing diners. Check which tools a particular workplace uses and whether a host can change assignments independently.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Environment and real trade-offs",
+        "roleA": "A guest-facing desk or service setting can involve interruptions, changing requests and the emotional work of responding when an answer is incomplete. A polished recommendation may require several checks before it is safe to communicate.",
+        "roleB": "A dining-room entrance can involve standing, repeated greetings and handling disappointed guests while the team manages a meal period. If you dislike immediate face-to-face pressure, a busy seating queue may be a genuine drawback.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and entry",
+        "roleA": "A degree is not the only way to explore concierge work. Compare vacancies for guest-service experience, local knowledge, language requirements, paid training and the authority given to a new hire.",
+        "roleB": "Hosting can be an entry route into restaurant service, but vacancies differ. Look for paid instruction in greeting, seating and communicating with servers, and check the schedule before paying for a course.",
+        "defaultVisible": true
+      },
+      {
+        "id": "responsibility",
+        "dimension": "Responsibility and review",
+        "roleA": "Research and communication do not automatically give a concierge authority to spend money, book another business or promise a specific table. Establish who can approve the response and who sends it.",
+        "roleB": "The host’s seating decisions depend on the restaurant’s actual rules and current information. A manager or designated team member may need to resolve exceptions; do not promise a wait time without a basis.",
+        "defaultVisible": false
+      },
+      {
+        "id": "workplaces",
+        "dimension": "Employers and routes",
+        "roleA": "Investigate lodging properties and other guest-service employers. Ask whether the work centers on local recommendations, arrangements, a desk queue or a combination, rather than assuming every concierge has the same remit.",
+        "roleB": "Investigate restaurants, lounges and coffee shops with host duties. A title alone does not tell you whether the assignment includes reservations, walk-ins, a waitlist, menus or support for other front-of-house work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "Work cycle and demand",
+        "roleA": "A request can move from intake to research, confirmation, guest communication and follow-up. Some properties have seasonal operating patterns; ask how staffing and paid hours change across the year.",
+        "roleB": "The cycle follows arrivals and meal service: greet, check the seating situation, coordinate with the dining team and update the queue. Breakfast, lunch and dinner are distinct service periods at some properties, not a guarantee of identical schedules everywhere.",
+        "defaultVisible": false
+      },
+      {
+        "id": "friction",
+        "dimension": "A reason to reconsider",
+        "roleA": "If researching an uncertain request and following up across several services sounds frustrating, do not choose the role solely for the guest-service title. Ask how many requests a trainee owns and where escalation begins.",
+        "roleB": "If you want time to investigate each request in depth, a stream of arrivals may feel restrictive. Ask how the team supports a host when guests are waiting and seating information changes.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A guest chooses between two dining experiences",
+    "summary": "The National Park Service describes Yosemite dining venues. The guest, preferences, staff and approval steps below are simulated.",
+    "triggerLabel": "Public source: ",
+    "triggerBody": "An anonymous guest wants dinner for two and prefers a fine dining experience; a food court is an acceptable backup. NPS describes The Ahwahnee Dining Room as fine dining and Base Camp Eatery as a food court. Current hours, seating, reservation arrangements and staff authority have not been verified.",
+    "triggerCaveat": "The venue descriptions are public information, not live operating or seating data. The guest request and handoff are simulated.",
+    "rows": [
+      {
+        "stage": "A: recommend and pass the request",
+        "roleLabel": "Concierge",
+        "tone": "roleA",
+        "verifiedFacts": "NPS describes The Ahwahnee Dining Room as fine dining and Base Camp Eatery as a food court.",
+        "openGaps": "The guest's preferred time, current hours, seating, reservation arrangements and actual authority are unknown.",
+        "actionAndApproval": "The simulated concierge recommends The Ahwahnee as the closer match and identifies Base Camp as the guest's stated backup. A records the unanswered questions and passes the note to B without booking."
+      },
+      {
+        "stage": "B: prepare dining intake",
+        "roleLabel": "Host",
+        "tone": "roleB",
+        "verifiedFacts": "The simulated party has two people and prefers The Ahwahnee; Base Camp is a backup, not an assigned table.",
+        "openGaps": "Preferred time, live availability, venue policy and authority to accept a reservation are unknown.",
+        "actionAndApproval": "B records the party size and preferred venue, leaves time and seating unconfirmed, and asks the dining team to verify the missing conditions. B attaches A's recommendation and submits both notes to the simulated reviewer."
+      },
+      {
+        "stage": "Review and handoff",
+        "roleLabel": "Simulated reviewer and coordinator",
+        "tone": "neutral",
+        "verifiedFacts": "Both notes concern the same simulated party and distinguish a venue description from live seating information.",
+        "openGaps": "No real availability, reservation or authority has been established.",
+        "actionAndApproval": "The reviewer may return the combined request for correction or approve it. The simulated coordinator sends it only after approval; no real message is sent."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When is the paper handoff complete?",
+    "recoveryAcceptanceCriteria": "The notes retain the party size, preference and backup, identify the missing time and live operating conditions, and record simulated reviewer approval before the coordinator sends.",
+    "defenseLayerNote": "This paper scenario does not reserve a table, confirm availability or authorize contact with a real guest or venue."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry costs and workplace rules",
+    "summary": "Compare national employee wage distributions first, then examine the actual pay, hours and costs of an offer. An establishment permit and an employee’s training are separate questions.",
+    "salaryHeading": "Read both distributions",
+    "salaryBody": "For 2025, U.S. national annual employee wages at the 10th, 25th, 50th, 75th and 90th percentiles were $31,620, $35,660, $38,950, $47,350 and $57,570 for concierges. For restaurant, lounge and coffee shop hosts they were $22,340, $27,570, $31,200, $36,250 and $43,990. The concierge median is $7,750 higher, but the host 75th percentile exceeds the concierge 25th percentile. These overlapping distributions are not starting salaries, individual promises or automatic seniority levels. The corresponding hourly percentiles are $15.20, $17.15, $18.73, $22.76 and $27.68 for concierges, and $10.74, $13.25, $15.00, $17.43 and $21.15 for hosts.\n\nOEWS covers full-time and part-time wage and salary employees in nonfarm industries, not self-employed workers. Its straight-time gross wage measure includes tips and certain incentive pay, but excludes overtime premium pay, shift differentials and employer-paid supplementary benefits. Annual estimates generally use a 2,080-hour work year; they are not a guarantee that a part-time or seasonal worker receives that annual amount. For an actual hourly offer, compare the written rate and realistic paid hours, and ask how tips are distributed. A guest’s bill is not the employee’s wage. For a concierge offer, ask whether the base rate covers time researching and coordinating requests; for a host offer, ask how assigned shifts, seating duties and any tip pool affect actual cash pay. Ask each employer whether documented coordination or dining-room responsibilities enter its grade or pay review; those are employer-specific conditions, not a guaranteed premium.\n\nFor a five-year education and work comparison, make one row per year for each route. For an hourly offer, multiply the rate by expected paid hours; for an annual salary, use the salary adjusted for the period actually paid rather than multiplying it by hours. Add documented tips and premiums only when they are not already included, and subtract personal tuition, fees and other unreimbursed costs. Keep benefits and taxes separate. Mark later wages, hours and tip amounts unknown and test a range instead of presenting a forecast. In California, the labor agency says an employer must pay for a required uniform; do not assume that cost belongs to the employee.",
+    "certs": [
+      {
+        "name": "U.S. entry and employer training",
+        "officialScope": "O*NET describes occupational tasks and preparation; its profiles do not establish one nationwide personal credential for every concierge or host job.",
+        "workplaceBoundary": "An employer’s training requirement or permission to use a reservation system is distinct from a government-issued personal license.",
+        "verificationTips": "Check the exact duties, paid training, supervision and any credential requested in the vacancy before paying for a course.",
+        "officialLinks": [
+          {
+            "label": "O*NET concierge profile",
+            "href": "https://www.onetonline.org/link/summary/39-6012.00"
+          },
+          {
+            "label": "O*NET host profile",
+            "href": "https://www.onetonline.org/link/summary/35-9031.00"
+          }
+        ]
+      },
+      {
+        "name": "New York food service establishment permit",
+        "officialScope": "New York State describes a food service establishment permit for covered food preparation and sales, obtained through the local health department, with stated exceptions.",
+        "workplaceBoundary": "This concerns operating a covered establishment; it is not proof that each restaurant host must hold a personal food service permit.",
+        "verificationTips": "Identify the establishment, activity and local health authority. If an employee handles food, check the current rules for the actual duties rather than assuming every host is a food handler.",
+        "officialLinks": [
+          {
+            "label": "New York State food safety permit requirements",
+            "href": "https://healthweb-back.health.ny.gov/environmental/indoors/food_safety/guidance.htm"
+          }
+        ]
+      },
+      {
+        "name": "California tips and required uniforms",
+        "officialScope": "California’s labor agency explains rules on gratuities and says an employer must pay for a required uniform.",
+        "workplaceBoundary": "These are employment rules, not a concierge or host license. Tip pooling and eligibility depend on the applicable facts and rules.",
+        "verificationTips": "Review the written pay and tip policy and identify any required uniform. Check the agency’s current guidance for the specific situation.",
+        "officialLinks": [
+          {
+            "label": "California wage deductions",
+            "href": "https://dir.ca.gov/dlse/faq_deductions.htm"
+          },
+          {
+            "label": "California tips and gratuities",
+            "href": "https://www.dir.ca.gov/dlse/FAQ_tipsandgratuities.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the offer in practical terms",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Hours",
+        "question": "What paid hours are expected across weekdays, weekends and seasonal changes?"
+      },
+      {
+        "label": "Tips",
+        "question": "Is this position included in a tip arrangement, and how is the distribution explained in writing?"
+      },
+      {
+        "label": "Training",
+        "question": "Which training hours are paid, and who reviews a new employee’s guest or seating decisions?"
+      },
+      {
+        "label": "Costs",
+        "question": "What costs would I actually pay for transport, education or required clothing?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the work you enjoy from the conditions you accept",
+    "summary": "Use these as independent prompts, not a score or a prediction of suitability.",
+    "skillsHeading": "Work you want to learn",
+    "skillsOptions": [
+      {
+        "id": "research",
+        "track": "roleA",
+        "label": "Guest research",
+        "summary": "Turn an open-ended request into verified options and a clear follow-up question.",
+        "interviewQuestions": [
+          "Where does a new concierge find reliable property information?",
+          "Who approves a guest-facing recommendation or booking?"
+        ]
+      },
+      {
+        "id": "seating",
+        "track": "roleB",
+        "label": "Dining-room flow",
+        "summary": "Keep party details, a waitlist and table information clear while guests arrive.",
+        "interviewQuestions": [
+          "How does a host learn the seating plan?",
+          "Who handles a conflict between a request and the available tables?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Accurate handoffs",
+        "summary": "Distinguish a guest’s request from a confirmed arrangement and identify the next information owner.",
+        "interviewQuestions": [
+          "How are unresolved requests passed between teams?",
+          "Who can approve an exception?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "schedule",
+        "label": "Schedule and season",
+        "summary": "Compare the paid hours and shift patterns of the specific lodging and dining employers.",
+        "interviewQuestions": [
+          "How do shifts change across the week or season?",
+          "How far ahead is the schedule available?"
+        ]
+      },
+      {
+        "id": "pace",
+        "label": "Interruptions and queues",
+        "summary": "Consider whether changing guest requests or a visible line of arriving diners feels more manageable.",
+        "interviewQuestions": [
+          "What support is available during a busy period?",
+          "How are competing requests prioritized?"
+        ]
+      },
+      {
+        "id": "physical",
+        "label": "Standing and movement",
+        "summary": "Ask about the actual workstation, breaks and movement rather than assuming either job is entirely seated.",
+        "interviewQuestions": [
+          "Where does the employee work during a shift?",
+          "How are breaks and coverage arranged?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does a new employee deliver during the first month?",
+      "Who reviews an uncertain request and explains corrections?"
+    ],
+    "crossTrackNote": "Both roles involve service and communication, but coordinating a guest request and managing dining arrivals are different work products.",
+    "offlinePrintHint": "Save or print the questions you want to ask an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: recommend a venue, prepare an intake",
+    "summary": "Choose one track. Use the shared record for a paper note; do not contact or book.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Simulated dinner request D-17: ",
+    "factSummary": "An anonymous guest wants dinner for two and prefers a fine dining experience. A food court is an acceptable backup. NPS describes The Ahwahnee Dining Room as fine dining and Base Camp Eatery as a food court at Yosemite Valley Lodge. These descriptions are not a live seating chart. The guest's preferred time, current hours, table availability, reservation arrangements and actual staff authority are unknown. The concierge chooses a recommendation and sends a note to the host. The host records the dining request and submits both notes to a simulated reviewer. The reviewer may return or approve the request; only after approval does the simulated coordinator send it.",
+    "publicLinks": [
+      {
+        "label": "NPS: Food and dining in Yosemite",
+        "href": "https://www.nps.gov/yose/planyourvisit/dining.htm",
+        "note": "Venue descriptions are not live seating information."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: concierge recommendation",
+      "instruction": "Choose the better match for the stated preference and name the backup. Explain your choice using the source, identify the missing decision details, and pass your note to B without making a booking."
+    },
+    "taskB": {
+      "title": "Track B: host intake",
+      "instruction": "Receive A's note. Prepare an intake for the preferred venue that records party size and preference, identifies the information needed before any seating decision, and attaches A's note for review. Do not assign a table or quote a wait."
+    },
+    "rubricTitle": "Check your answer",
+    "rubricHeading": "Paper checklist",
+    "rubricPassRule": "Choose one track. Check both common items and both items for that track: four checks per track.",
+    "rubricItems": [
+      "Common: Identify D-17 as simulated and distinguish the NPS venue descriptions from current operating and seating information.",
+      "Common: Leave actual availability and authority unknown; the reviewer may return or approve the request, and the coordinator sends only after approval.",
+      "Track A: Recommend The Ahwahnee for the stated fine dining preference and identify Base Camp as the acceptable backup.",
+      "Track A: Ask for the preferred time and verification of operating and reservation conditions, then pass the note to B without booking.",
+      "Track B: Record dinner for two and the preferred venue, while leaving time and seating unconfirmed.",
+      "Track B: Attach A's recommendation and request verification before a seating decision; do not assign a table or invent a wait."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "D-17 is a simulated dinner request for two. I recommend The Ahwahnee Dining Room because NPS describes it as fine dining, matching the stated preference. Base Camp Eatery is the acceptable food-court backup. Actual table availability and staff authority are unknown. I ask for the preferred time and for current operating and reservation conditions to be verified, then pass my note to B without booking. The reviewer may return or approve the combined request; the coordinator sends only after approval.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "For simulated request D-17, I record dinner for two at the preferred venue, The Ahwahnee, and retain A's Base Camp backup. NPS venue descriptions do not establish current operations or seating. Time, availability and authority are unknown. I attach A's note and request verification before seating; I assign no table or wait. The reviewer may return or approve the request, and the coordinator sends it only after approval."
+  },
+  "tools": {
+    "title": "Choose the next useful step",
+    "summary": "Choose the tool that fits your question; you do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "Interest",
+        "tone": "roleA",
+        "title": "Explore work interests",
+        "description": "Use the Holland interest test when you are still choosing kinds of work to investigate.",
+        "purposeHint": "Start here if your direction is unclear.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Reflect",
+        "meta": "Work style",
+        "tone": "roleB",
+        "title": "Consider work style",
+        "description": "Explore work activities and conditions relevant to career planning.",
+        "purposeHint": "Choose this when your main question concerns work conditions.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Another pair",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair if neither occupation answers your current question.",
+        "purposeHint": "Use it when you have another realistic option.",
+        "ctaLabel": "Choose careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "Next actions",
+        "tone": "accent",
+        "title": "Record your questions",
+        "description": "Collect the questions you want to take to an employer or training provider.",
+        "purposeHint": "Use it when you are ready to follow up.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Concierges",
+        "href": "/en/career/jobs/concierges"
+      },
+      {
+        "label": "Restaurant, Lounge, and Coffee Shop Hosts",
+        "href": "/en/career/jobs/hosts-and-hostesses-restaurant-lounge-and-coffee-shop"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the practical difference between a concierge and a restaurant host?",
+      "answer": "A concierge coordinates information and services for a guest; a host manages the arrival and seating side of a dining experience. Duties can overlap around reservations and guest communication, so read the actual assignment. The useful distinction is the work product: a researched guest-service response versus a dining-room intake and seating handoff."
+    },
+    {
+      "id": "degree",
+      "question": "Do I need a college degree to enter either job?",
+      "answer": "A college degree is not the only possible route into either occupation. Compare the employer’s actual requirements, paid training and opportunities to practice the duties you want. A course may be useful preparation, but paying for one does not itself guarantee a job or authority to make bookings."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare pay and progression?",
+      "answer": "Compare base pay, realistic paid hours, documented tips, premiums and benefits rather than the guest’s bill. For progression, look at the employer’s grades and whether added responsibility means coordinating complex guest requests, training colleagues or managing a dining-room flow; do not assume those duties automatically produce a raise. Avoid paying for vague training that offers no clear instruction or recognized workplace value. Compare offers in the same location and at similar experience levels, calculate annual paid hours consistently, and subtract genuine personal education and commuting costs without double-counting tips. Ask whether paid training lets a concierge handle guest coordination or a host learn table assignment and dining-room handoffs, rather than only mechanical greetings or copying messages. Ask whether those core responsibilities enter the employer’s pay grade or review; a title alone does not guarantee an increase."
+    },
+    {
+      "id": "license",
+      "question": "Does a restaurant permit mean every host needs an individual license?",
+      "answer": "No. A permit for a food service establishment concerns the covered business activity, while individual training requirements depend on actual duties and jurisdiction. New York’s state guidance describes an establishment permit through the local health department; it does not establish a universal personal host license. Check current local rules if the role includes food handling."
+    },
+    {
+      "id": "tips",
+      "question": "Can tips change the value of an offer?",
+      "answer": "Yes, if the employee actually receives them, but the amount and allocation need to be understood. OEWS includes tips in its wage measure, so adding an assumed tip amount to its published wage would double-count. Ask for the establishment’s written policy and compare actual paid hours; in California, the labor agency states that tips cannot be used as a credit against the employer’s minimum-wage obligation."
+    },
+    {
+      "id": "ai",
+      "question": "Will AI replace these jobs in 2026?",
+      "answer": "Software can help organize a waitlist or draft a response, but the information still needs to be checked against the current operation. A person must resolve an unclear guest request, confirm what the dining team can actually provide and follow the workplace’s authority for a promise or booking. The sources here do not establish an adoption rate or a percentage of either occupation that AI will replace."
+    },
+    {
+      "id": "move",
+      "question": "Can a host move into concierge work?",
+      "answer": "Yes, as a possible training route rather than an automatic transfer of authority. Greeting guests and recording requests are useful experience; concierge work can also require researching services and coordinating follow-up across a wider set of requests. Look for an employer that explains how a trainee learns those tasks and who reviews the response."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupational tasks and national wages",
+      "links": [
+        {
+          "label": "O*NET: Concierges",
+          "href": "https://www.onetonline.org/link/summary/39-6012.00",
+          "note": "Occupational tasks and preparation; occupation code 39-6012.00."
+        },
+        {
+          "label": "O*NET: Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",
+          "href": "https://www.onetonline.org/link/summary/35-9031.00",
+          "note": "Occupational tasks and preparation; occupation code 35-9031.00."
+        },
+        {
+          "label": "O*NET: concierge national wages",
+          "href": "https://www.onetonline.org/link/localwages/39-6012.00",
+          "note": "2025 U.S. national annual and hourly employee wage percentiles."
+        },
+        {
+          "label": "O*NET: host national wages",
+          "href": "https://www.onetonline.org/link/localwages/35-9031.00",
+          "note": "2025 U.S. national annual and hourly employee wage percentiles."
+        },
+        {
+          "label": "BLS May 2025 OEWS survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4",
+          "note": "Page 4 describes employee coverage, wage inclusions and exclusions, and the typical annual-hours conversion."
+        }
+      ]
+    },
+    {
+      "id": "state-rules",
+      "title": "State examples",
+      "links": [
+        {
+          "label": "New York State: food safety regulations and permits",
+          "href": "https://healthweb-back.health.ny.gov/environmental/indoors/food_safety/guidance.htm",
+          "note": "Food service establishment permit scope and local health department."
+        },
+        {
+          "label": "California: deductions from wages",
+          "href": "https://dir.ca.gov/dlse/faq_deductions.htm",
+          "note": "California labor guidance on gratuities, required uniforms and other deductions."
+        },
+        {
+          "label": "California: tips and gratuities",
+          "href": "https://www.dir.ca.gov/dlse/FAQ_tipsandgratuities.html",
+          "note": "California rules on gratuities and the minimum-wage tip credit."
+        }
+      ]
+    },
+    {
+      "id": "exercise-source",
+      "title": "Public hospitality example",
+      "links": [
+        {
+          "label": "National Park Service: Bryce Canyon Lodge",
+          "href": "https://www.nps.gov/places/000/bryce-canyon-lodge.htm",
+          "note": "Property description updated August 15, 2026: lodging capacity and dining meal periods. The guest and review process are editorial simulations."
+        },
+        {
+          "label": "NPS Yosemite dining",
+          "href": "https://www.nps.gov/yose/planyourvisit/dining.htm",
+          "note": "Venue descriptions; not current availability or a reservation."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper-only hospitality portfolio",
+    "summary": "Choose one track and create four distinct work samples from free public sources. Use anonymous simulated requests only. Do not contact venues or guests, send real messages, or make bookings.",
+    "tracks": [
+      {
+        "id": "concierge",
+        "title": "Track A: concierge",
+        "badge": "Guest coordination",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the concierge task of ordering flowers at https://www.onetonline.org/link/summary/39-6012.00. A simulated guest requests birthday flowers with a $40 maximum for tomorrow, but supplies no delivery location or scent preferences. Prepare a paper order brief and hold the request pending those answers and a verified price. Check that the brief records budget, deadline, both questions and the next verification step. Do not contact a florist, spend money or order."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read https://www.nps.gov/places/000/bryce-canyon-lodge.htm. A simulated guest asks whether breakfast is described at the lodge and whether a room is available tonight. Prepare a paper information sheet stating the source describes breakfast and that current room availability is unknown. Cite the source and request the date and a live inventory check; do not book or treat lodging reservation advice as a dining policy."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read https://www.nps.gov/brca/planyourvisit/shuttle.htm. Draft a transport-information note for an anonymous simulated Bryce visitor whose date is missing. Include the published typical 15-minute interval and seasonal operation, explain that neither guarantees an arrival, and make the date question the next step. Cite the page without contacting the park."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the concierge luggage task at https://www.onetonline.org/link/summary/39-6012.00. A simulated guest says a bag has not arrived and needs it before morning departure; its location and authorized recipient are unknown. Draft a missing-bag handoff recording the deadline, asking where the bag was last confirmed and who may receive it, and holding delivery pending verification and authority. Check both unknowns and a next question. Do not search, deliver or contact anyone."
+          }
+        ]
+      },
+      {
+        "id": "host",
+        "title": "Track B: restaurant host",
+        "badge": "Dining-room flow",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the host tasks at https://www.onetonline.org/link/summary/35-9031.00. For a simulated arrival of parties of two and four, produce an anonymous intake sheet with party sizes, requested times marked unknown and a question for the dining team before seating. Connect the sheet to two listed host tasks; leave tables and wait times unassigned and identify the next information check."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use host tasks at https://www.onetonline.org/link/summary/35-9031.00. In a simulated dining chart, one table seats two and another seats four; parties of two and three arrive, and both tables are marked available in the paper scenario. Draft a seating proposal matching the party of two to the two-seat table and the party of three to the four-seat table. Ask the simulated reviewer to confirm the chart before any communication; no real table is assigned."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read https://www.nps.gov/brca/planyourvisit/shuttle.htm. A simulated party wants dinner near Bryce Canyon Lodge and asks whether the shuttle will arrive exactly 15 minutes after they leave the dining room. Draft a host's paper reply: identify the lodge stop and typical interval, ask for the visit date, and avoid promising an arrival or a meal time. Cite the source and leave actual service and dining hours unverified."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the host task of inspecting dining and serving areas for cleanliness and proper setup at https://www.onetonline.org/link/summary/35-9031.00. For a simulated dining room, use this pre-shift record: two menus are marked damaged, one table setting is incomplete, and floor condition has not been reported. Prepare a paper readiness handoff identifying both reported issues, keeping floor condition unknown and asking the responsible team to check and resolve each before a reviewer decides whether the record is complete. Include all three inputs and a next action for each. Do not inspect a real venue, handle items or contact staff."
+          }
+        ]
+      }
+    ]
+  }
+}

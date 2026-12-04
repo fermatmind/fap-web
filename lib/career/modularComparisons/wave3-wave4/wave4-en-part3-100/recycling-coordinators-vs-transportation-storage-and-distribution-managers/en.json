@@ -1,0 +1,500 @@
+{
+  "pairId": "recycling-coordinators-vs-transportation-storage-and-distribution-managers",
+  "locale": "en",
+  "title": "Recycling Coordinator vs. Distribution Manager: Program Reporting or Freight Decisions?",
+  "description": "Compare recycling coordinators and transportation, storage and distribution managers by work, pay, training and state requirements.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "At a simulated recovery facility, a program report lists six tons of paper and two tons of metal recovered, plus eight tons disposed. A separate freight draft names Alder as shipper and 6,000 pounds as shipment weight but leaves the consignee blank. A recycling coordinator’s question is whether the program’s material account makes sense; a distribution manager’s question is whether the information for an assigned movement is complete. The packet does not establish that the draft represents any of the reported totals.\n\nRecycling coordinators can organize collection services, material records and communication with service partners or the public. Transportation, storage and distribution managers coordinate an assigned movement or storage operation, which can involve staff, inventory, capacity and carriers. A job title does not establish who may approve a program change, commit resources or release a shipment. Ask what each employer assigns and who reviews exceptions.",
+    "roleA": {
+      "badgeTitle": "Recycling Coordinators",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Recycling program coordinator, recycling manager",
+      "keywords": "Curbside, drop-off, recovered materials, service records"
+    },
+    "roleB": {
+      "badgeTitle": "Transportation, Storage and Distribution Managers",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Transportation manager, warehouse manager, distribution manager",
+      "keywords": "Inventory, carriers, capacity, freight records"
+    },
+    "interviewBoundaryTitle": "Ask about the decision behind the title",
+    "interviewBoundaryQuestions": [
+      "Who checks program totals and decides how a reporting discrepancy is resolved?",
+      "Who owns the operating plan when inventory, carriers or shipment details do not line up?"
+    ],
+    "riasecBoundaryNote": "Holland interest patterns suggest activities to explore; they do not establish skill, credentials or an employer’s hiring decision."
+  },
+  "topology": {
+    "title": "Two ways to coordinate materials",
+    "summary": "A program account and a freight record answer distinct questions.",
+    "ariaLabel": "Three recycling-program steps and three distribution-management steps connected by simulated records.",
+    "leftZoneTitle": "Recycling coordinator",
+    "leftSteps": [
+      {
+        "title": "Define",
+        "detail": "Identify the collection program, accepted materials and reporting period."
+      },
+      {
+        "title": "Reconcile",
+        "detail": "Distinguish recovered material from disposal in the supplied records."
+      },
+      {
+        "title": "Explain",
+        "detail": "Present a traceable note for the appropriate program reviewer."
+      }
+    ],
+    "centerZoneTitle": "Simulated facility",
+    "upperBridge": {
+      "title": "Two records",
+      "line1": "Material report",
+      "line2": "Freight draft"
+    },
+    "lowerBridge": {
+      "title": "Different questions",
+      "line1": "Recovery calculation",
+      "line2": "Missing consignee"
+    },
+    "rightZoneTitle": "Distribution manager",
+    "rightSteps": [
+      {
+        "title": "Plan",
+        "detail": "Coordinate assigned inventory, staffing, space and carrier needs."
+      },
+      {
+        "title": "Check",
+        "detail": "Identify information missing from a particular movement record."
+      },
+      {
+        "title": "Hand off",
+        "detail": "Route an exception to the person authorized to review it."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the decisions and the workday",
+    "summary": "Both jobs use records, but their deliverables and authority differ.",
+    "roleAColumn": "Recycling coordinator",
+    "roleBColumn": "Distribution manager",
+    "expandButtonLabel": "Show 3 more rows: conditions, entry and authority",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Primary deliverable",
+        "roleA": "A coordinator can organize a collection program and explain how recovered materials are accounted for. Curbside service and a drop-off program can have different partners, accepted materials and reporting definitions. Ask who owns program decisions, who checks source records and whether the position includes public education or service-provider coordination. A useful report preserves the period and category behind each total.",
+        "roleB": "A manager plans or coordinates an assigned transportation, storage or distribution function. The scope can be a warehouse, fleet, transport service or a wider operation. Success may depend on inventory, staffing, service commitments and capacity. Ask which resources the position controls, which decisions require approval and how the employer measures the operation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "problem",
+        "dimension": "Problem on the desk",
+        "roleA": "Collection and processor records may be incomplete or describe different periods. A coordinator needs to locate the source of a figure, explain a discrepancy and avoid presenting an unverified rate as an established outcome. Ask what a typical reporting cycle looks like, who maintains the definitions and how disputes with service partners are handled.",
+        "roleB": "A distribution team may have a service deadline but lack a recipient, carrier or confirmed capacity. A manager must coordinate the people who can clarify the information and make a decision within assigned authority. Ask what happens when a shipment record is incomplete and who may approve an exception or commit additional resources.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline materials",
+        "roleA": "Program staff can work with collection schedules, material-weight reports, service requests and spreadsheets. EPA’s historical guide distinguishes recovered material from disposal in a municipal solid-waste account. A summary cannot replace the underlying records or establish that different collection streams share a denominator. Ask whether staff have time and access to trace a published number.",
+        "roleB": "Inventory records, carrier information, schedules and a shipment document are common management evidence. A bill of lading identifies parties and weight in a particular freight context; a missing consignee cannot be inferred from a program total. Ask which systems the employer uses, how exceptions are documented and who verifies a recipient before an authorized release.",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "People and handoffs",
+        "roleA": "The position can connect residents, businesses, collection workers, processors and a local government or private employer. A coordinator may have to explain a service repeatedly and resolve conflicting records without authority to change every contract. Ask how much time is spent with the public, what support exists for complaints and who approves a program change.",
+        "roleB": "A manager can coordinate warehouse staff, customers, carriers and other departments. Competing deadlines and information across shifts can create pressure. Ask about staffing, customer commitments, after-hours contacts and who is accountable when a scheduled movement cannot proceed. The same title can describe very different numbers of staff or levels of decision authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Setting and real work cost",
+        "roleA": "A role may combine desk work with visits to collection points or processing locations. Early service schedules, travel, public communication and interruptions can affect a week. Verify the physical setting, transport, paid hours and reporting deadlines in the actual posting rather than assuming an environmental title means only planning work.",
+        "roleB": "A distribution role may combine planning with time in a warehouse or other operating location. Shift coverage, service interruptions, travel and responsibility for staffing can shape the position. Ask which hours are scheduled, whether on-call coverage is expected and what support is provided when a carrier or facility problem crosses a shift change.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Preparation and progression",
+        "roleA": "Program-facing entry work may develop recordkeeping, communication and coordination skills. Individual employers can request education, prior experience or a combination of both. Ask whether paid training gives a new worker experience tracing discrepancies and preparing reviewed program notes, rather than limiting the role to copying totals indefinitely.",
+        "roleB": "Management openings can seek prior operating or supervisory experience. An entry position can expose a worker to inventory, transport or scheduling, but does not guarantee a management appointment. Ask whether paid progression includes reviewed decisions about staffing, inventory or capacity and how the employer evaluates readiness for a higher grade.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Authority and state rules",
+        "roleA": "California CalRecycle describes facility permitting tiers; New York DEC describes permits or registrations for defined waste-management activities. These are examples of site and activity requirements, not a universal personal license for recycling coordinators. The materials, facility and location matter. Ask the employer and responsible agency about the actual operation.",
+        "roleB": "A manager can work at a regulated facility or with regulated transportation, but a facility authorization does not automatically license an employee or authorize a particular movement. Ask who may approve an exception, release freight and verify any operator or site requirements. The job title alone does not determine the responsible authority.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One facility, two incomplete records",
+    "summary": "The program calculation and freight question need separate evidence.",
+    "triggerLabel": "Simulated facility packet: ",
+    "triggerBody": "For one defined period, a program record lists 6 tons paper and 2 tons metal recovered, plus 8 tons disposed. A separate freight draft names Alder as shipper and 6,000 pounds as weight but has no consignee. The draft’s relation to the material totals is unknown. A simulated manager authorizes a program analyst and freight analyst to prepare and exchange paper notes for review.",
+    "triggerCaveat": "EPA and GSA examples are public documents, not records of this facility. No real shipment, program rate or approval is established.",
+    "rows": [
+      {
+        "stage": "Program account",
+        "roleLabel": "Recycling coordinator",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated period lists 6 tons paper and 2 tons metal recovered, plus 8 tons disposed.",
+        "openGaps": "The inputs are invented; they do not establish a verified facility rate.",
+        "actionAndApproval": "The simulated manager asks a program analyst for a note to the program lead and freight analyst: 8 recovered tons out of 16 total, or 50%. The manager reviews the paper note."
+      },
+      {
+        "stage": "Freight record",
+        "roleLabel": "Distribution manager",
+        "tone": "roleB",
+        "verifiedFacts": "The separate draft identifies Alder as shipper and gives a 6,000-pound weight; the consignee is blank.",
+        "openGaps": "The recipient and relationship to the program totals are unknown.",
+        "actionAndApproval": "The simulated manager asks a freight analyst for a note to the freight lead and program analyst about the missing consignee. No shipment release is authorized."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review two paper notes",
+    "recoveryAcceptanceCriteria": "The program lead can review the simulated 8-of-16 calculation, and the freight lead can review the missing consignee. The notes preserve their distinct scopes and do not assert a real facility rate or shipment.",
+    "defenseLayerNote": "The period totals and the separate shipment draft are not established as the same material."
+  },
+  "payAndCerts": {
+    "title": "Wages, education and facility requirements",
+    "summary": "The coordinator wage display represents a broader group, not a specialist-only distribution.",
+    "salaryHeading": "One role lacks a separate published wage distribution",
+    "salaryBody": "The May 2025 75th percentile for the broader supervisory group shown as a recycling-coordinator wage proxy was $78,160, above the $65,120 10th percentile for transportation, storage and distribution managers. That overlap does not establish a coordinator-to-manager wage gap. In 10th, 25th, median, 75th and 90th percentile order, the coordinator display’s broader group shows $43,360, $50,070, $62,890, $78,160 and $96,150; the manager occupation shows $65,120, $82,440, $107,230, $146,770 and $194,900. Both are national annual OEWS estimates for wage-and-salary employees. OEWS excludes self-employed income, overtime premiums and employer benefit costs; the broader group prevents a specialist-only comparison.\n\nA municipal coordinator classification may quote an annual range and benefits, while a distribution employer may offer a different base, schedule or contingent award. Nashville lists $63,660–$82,755 for one coordinator classification; that is one employer’s range, not a national percentile or proof of an open vacancy. Ask for guaranteed cash, hours, leave, benefits and any bonus terms in writing. Check whether program scope, supervision, inventory or capacity responsibility enters the employer’s grade and pay review; the table does not guarantee a raise for a title change.\n\nCompare same-location offers using paid hours, reliable premiums, overtime eligibility, commute, benefits and variable awards. Ask whether paid training progresses from copying figures or forwarding messages to reviewed program analysis or operating decisions. For a purely illustrative five-year comparison, suppose a degree route earns $15,000 in each of four study years and $42,000 in year five, with $10,000 net tuition in each study year: $102,000 wages minus $40,000 tuition leaves $62,000. Suppose a paid-training route earns $40,000 in each of five years and costs $2,000 in total fees: $200,000 minus $2,000 leaves $198,000, or $136,000 more in this example. Both scenarios assume no borrowing, identical living costs, no taxes or wage changes and no interest; they are not forecasts or typical offers. If borrowing is used, list loan proceeds separately from wages, subtract actual payments and show remaining debt. Change the assumptions to fit your own offers and expenses.",
+    "certs": [
+      {
+        "name": "California facility tiers",
+        "officialScope": "CalRecycle describes regulatory tiers for solid-waste facilities based on the facility and its activities.",
+        "workplaceBoundary": "A facility classification does not establish a personal license for every coordinator or distribution manager.",
+        "verificationTips": "Identify the activity and facility, then check with the operator and the relevant agency.",
+        "officialLinks": [
+          {
+            "label": "CalRecycle facility permitting",
+            "href": "https://calrecycle.ca.gov/SWFacilities/Permitting/Facts/",
+            "note": "Facility permitting tiers."
+          }
+        ]
+      },
+      {
+        "name": "New York facility rules",
+        "officialScope": "New York DEC describes permits or registration for defined waste-management and recyclables-handling activities.",
+        "workplaceBoundary": "A facility authorization does not automatically authorize an individual shipment or establish a universal personal credential.",
+        "verificationTips": "Ask DEC and the employer about the specific materials, activities and location.",
+        "officialLinks": [
+          {
+            "label": "New York DEC permits",
+            "href": "https://dec.ny.gov/regulatory/permits-licenses/waste-management-composting-recycling-permits",
+            "note": "Facility permit and registration categories."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Before choosing an offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Work",
+        "question": "Which material-reporting or distribution decisions does the role own?"
+      },
+      {
+        "label": "Pay",
+        "question": "What base pay, paid hours and contingent awards are written into the offer?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who approves a reporting change, facility activity or freight release?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Choose the work you want to investigate",
+    "summary": "Separate activities you want to practice from conditions you can accept.",
+    "skillsHeading": "Activities to explore",
+    "skillsOptions": [
+      {
+        "id": "records",
+        "label": "Trace a material account",
+        "summary": "A program total is more useful when a colleague can find the source, category and period behind it. A coordinator can help reconcile collection and disposal information, but a local reporting rule may use definitions different from a historical national example. Ask how the employer validates inputs and who approves a public figure. A simulated paper calculation is not evidence of a real program result.",
+        "interviewQuestions": [
+          "Who defines the material categories and reviews a reported rate?"
+        ]
+      },
+      {
+        "id": "freight",
+        "label": "Resolve a freight gap",
+        "summary": "A shipment draft can identify a shipper, weight and consignee, but an incomplete field requires a source rather than a guess. A manager may coordinate the people who hold that information while someone else approves release. Ask how the team records exceptions, who can commit a carrier and what happens when a service deadline conflicts with missing information.",
+        "interviewQuestions": [
+          "Who verifies the consignee and approves an exception?"
+        ]
+      },
+      {
+        "id": "communication",
+        "label": "Explain uncertainty",
+        "summary": "Both tracks require people to communicate with partners who may have different priorities. A useful handoff names the source, recipient and unresolved question. Program records and freight documents can cover different scopes even at the same facility. Ask how a new employee learns the organization’s definitions and how incomplete evidence is escalated.",
+        "interviewQuestions": [
+          "How are unresolved questions transferred across teams or shifts?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "hours",
+        "label": "Schedules and interruptions",
+        "summary": "Collection schedules, public meetings, warehouse shifts and carrier deadlines can each change the shape of a working week. Ask for the expected paid hours, travel, after-hours contact and backup staffing. A position that looks similar on paper may differ substantially in commute, interruptions and the responsibility retained after a shift ends.",
+        "interviewQuestions": [
+          "What is the actual schedule and who covers urgent work?"
+        ]
+      },
+      {
+        "id": "scope",
+        "label": "Responsibility and authority",
+        "summary": "An employer may give a coordinator responsibility for a report but retain program approval elsewhere. A distribution manager may control a team but require approval for a contract or exception. Ask for an example of a recent decision and identify who prepared the evidence, who reviewed it and who could commit resources. Do not infer authority from a title alone.",
+        "interviewQuestions": [
+          "Which decisions can this position make independently?"
+        ]
+      },
+      {
+        "id": "growth",
+        "label": "Training and pay review",
+        "summary": "An entry role can lead to useful experience when a worker receives feedback and access to progressively more substantial work. Compare supervised program analysis with inventory, staffing and transport planning. Ask how progression is assessed, whether training time is paid and how duties, benefits and hours affect the written offer. A transfer between tracks is possible but is not automatic.",
+        "interviewQuestions": [
+          "What paid work and review can lead to the next level?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What deliverable does this position own, and who approves its decisions?"
+    ],
+    "crossTrackNote": "Communication and coordination may transfer; program definitions and freight authority remain specific to the employer.",
+    "offlinePrintHint": "Write one question about paid hours and one about who reviews a missing record."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Account for material or flag a freight gap",
+    "summary": "Choose one paper-only track and allow about five minutes. Do not contact a carrier, submit a document or release a shipment.",
+    "publicLinksHeading": "Public examples: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "EPA historical measurement guide",
+        "href": "https://archive.epa.gov/wastes/conserve/tools/recmeas/web/pdf/guide.pdf#page=33",
+        "note": "PDF page 33 / printed page 26, Table 8 distinguishes recovered and disposed municipal solid waste."
+      },
+      {
+        "label": "GSA government bill of lading",
+        "href": "https://www.gsa.gov/system/files/SF_1103.pdf#page=1",
+        "note": "PDF page 1 identifies shipper, consignee, description and weight; this is a government overseas-transport example."
+      }
+    ],
+    "factSummaryHeading": "Simulated facility packet: ",
+    "factSummary": "For one defined period, a program lists 6 tons of paper and 2 tons of metal recovered, plus 8 tons disposed. A separate draft names Alder as shipper and gives a 6,000-pound shipment weight, but the consignee is blank. The packet does not establish whether the freight draft relates to the program totals. A simulated manager authorizes a program analyst and freight analyst to prepare and exchange paper notes for review. The EPA guide and GSA form are public examples, not this facility’s records.",
+    "taskA": {
+      "title": "Track A: Recovery account",
+      "instruction": "Using the EPA example’s recovered-versus-disposed distinction, calculate the recovered total and share of recovered plus disposed for this packet. Prepare a simulated note to the program lead and freight analyst; do not present a real facility rate."
+    },
+    "taskB": {
+      "title": "Track B: Freight handoff",
+      "instruction": "Using the GSA form as a public field example, identify the known simulated shipper and weight and the missing recipient. Prepare a simulated note to the freight lead and program analyst; do not infer the consignee or release freight."
+    },
+    "rubricTitle": "Check both common items and your track",
+    "rubricPassRule": "Meet both common checks and both checks for the selected track.",
+    "rubricItems": [
+      "Common: Distinguish public examples from simulated records; the freight draft’s relation to the program totals is unknown.",
+      "Common: Address both named recipients without claiming a real rate, actual shipment or release authority.",
+      "Track A: Calculate 6 + 2 = 8 recovered tons and 8 + 8 = 16 total tons.",
+      "Track A: State 8/16 = 50% only for the simulated period and definition.",
+      "Track B: Identify Alder as shipper, 6,000 pounds as weight and the consignee as missing.",
+      "Track B: Ask the freight lead to review the missing consignee and inform the program analyst without assuming a recipient."
+    ],
+    "sampleAnswerALabel": "Program account: ",
+    "sampleAnswerA": "The EPA guide is a public example, not this facility’s record. Program lead and freight analyst: the simulated period lists 6 tons paper plus 2 tons metal, or 8 tons recovered. Adding 8 tons disposed gives 16 tons, so the simulated recovery share is 8/16, or 50%. This is not a verified facility rate. The separate freight draft’s relationship to the totals is unknown; no shipment is released.",
+    "sampleAnswerBLabel": "Freight note: ",
+    "sampleAnswerB": "The GSA form is a public example, not this facility’s draft. Freight lead: the invented draft names Alder as shipper and lists 6,000 pounds, but its consignee is blank. Please identify the recipient from the appropriate source for review. Program analyst: the draft’s relationship to the period totals is unknown. I have not inferred a consignee, reported a real rate or released a shipment."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use these resources to compare preferences and prepare source-based questions.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Recycling Coordinators",
+        "href": "/en/career/jobs/recycling-coordinators"
+      },
+      {
+        "label": "Transportation, Storage and Distribution Managers",
+        "href": "/en/career/jobs/transportation-storage-and-distribution-managers"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work conditions and preferences.",
+        "purposeHint": "Use when schedule and work structure matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore a different career comparison.",
+        "purposeHint": "Use when another occupation interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Save questions for an employer.",
+        "purposeHint": "Use before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between these jobs?",
+      "answer": "A recycling coordinator can organize a program and its material account. A transportation, storage and distribution manager coordinates an assigned movement or storage operation. A facility can have both, with distinct records and decision authority."
+    },
+    {
+      "id": "median",
+      "question": "Which has the higher national median wage?",
+      "answer": "The manager occupation had a May 2025 median of $107,230. The $62,890 coordinator display median belongs to a broader supervisory group, not recycling coordinators alone. A specialist-to-manager median difference is not established by those figures."
+    },
+    {
+      "id": "overlap",
+      "question": "Do the published wage distributions overlap?",
+      "answer": "The broader coordinator proxy group’s 75th percentile was $78,160, above the manager 10th percentile of $65,120. The first figure represents a wider occupational group, so it cannot predict either person’s offer or a specialist-only range."
+    },
+    {
+      "id": "offer",
+      "question": "How should I compare offers and advancement?",
+      "answer": "Compare guaranteed base, paid hours and written variable awards. Ask how program scope, supervision, inventory or capacity affects the employer’s grade and review. Check that paid training leads to reviewed program analysis or operating decisions rather than only copying or forwarding records. For a concrete same-city comparison, Nashville’s $63,660 classification minimum divided by 2,080 paid hours is about $30.61 per hour; divided by 2,340 hours it is about $27.21. These are arithmetic illustrations of the same annual amount, not offers, overtime determinations or evidence of actual schedules. Compare benefits, commute and reliable premiums separately."
+    },
+    {
+      "id": "education",
+      "question": "How can I compare a degree and paid training?",
+      "answer": "The salary example assumes four study years earning $15,000 each and a fifth earning $42,000, less $40,000 net tuition: $62,000. A paid-training path at $40,000 a year for five years less $2,000 fees yields $198,000, a $136,000 difference under the stated assumptions. Both assume no borrowing and omit taxes and equal living costs; neither predicts a real offer. If you borrow, list proceeds separately from wages, subtract actual payments and report remaining debt."
+    },
+    {
+      "id": "facility",
+      "question": "Does a facility permit license every employee?",
+      "answer": "No. California and New York examples concern defined facilities and activities. A site authorization is distinct from an employee’s qualification and internal decision authority; check the specific operation with the employer and responsible agency."
+    },
+    {
+      "id": "rate",
+      "question": "Can recovered tons alone establish a recycling rate?",
+      "answer": "No. A rate needs a compatible denominator, material scope and period. EPA’s historical guide distinguishes recovery from disposal, but the local program’s definitions and underlying records must be verified before a figure is reported."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI assist with in 2026?",
+      "answer": "Microsoft’s Copilot in Excel documentation describes generating summaries, trends and formulas from workbook data. In 2026, if an employer has approved the tool and data use, it could assist with a permitted spreadsheet; the worker must verify the inputs, definitions and output against source records. It cannot authorize freight or establish a real facility rate. Do not upload confidential data to an unapproved service; availability and employer approval are not assumed."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wage evidence",
+      "links": [
+        {
+          "label": "O*NET recycling coordinators",
+          "href": "https://www.onetonline.org/link/details/53-1042.01",
+          "note": "Program duties."
+        },
+        {
+          "label": "Coordinator wage display",
+          "href": "https://www.onetonline.org/link/localwages/53-1042.01",
+          "note": "Broader supervisor group, not coordinator-specific."
+        },
+        {
+          "label": "Distribution-manager wages",
+          "href": "https://www.onetonline.org/link/localwages/11-3071.00",
+          "note": "May 2025 national employee percentiles."
+        },
+        {
+          "label": "BLS distribution managers",
+          "href": "https://www.bls.gov/ooh/management/transportation-storage-and-distribution-managers.htm",
+          "note": "Work, industry wages and experience."
+        },
+        {
+          "label": "Nashville coordinator classification",
+          "href": "https://www.governmentjobs.com/careers/nashville/classspecs/49677",
+          "note": "One municipal classification and salary range."
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Employee wage definitions."
+        },
+        {
+          "label": "Microsoft Copilot in Excel: data insights",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel",
+          "note": "Vendor description of summaries, trends and formulas; verify AI output."
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "Facility examples",
+      "links": [
+        {
+          "label": "California facility tiers",
+          "href": "https://calrecycle.ca.gov/SWFacilities/Permitting/Facts/",
+          "note": "Facility regulation."
+        },
+        {
+          "label": "New York DEC permits",
+          "href": "https://dec.ny.gov/regulatory/permits-licenses/waste-management-composting-recycling-permits",
+          "note": "Defined facility activities."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Public examples",
+      "links": [
+        {
+          "label": "EPA historical guide",
+          "href": "https://archive.epa.gov/wastes/conserve/tools/recmeas/web/pdf/guide.pdf#page=33",
+          "note": "Table 8, PDF p.33 / printed p.26."
+        },
+        {
+          "label": "GSA bill of lading",
+          "href": "https://www.gsa.gov/system/files/SF_1103.pdf#page=1",
+          "note": "PDF p.1; overseas government freight example."
+        }
+      ]
+    }
+  ]
+}

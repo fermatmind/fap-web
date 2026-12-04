@@ -1,0 +1,629 @@
+{
+  "pairId": "administrative-services-managers-vs-document-management-specialists",
+  "locale": "zh-TW",
+  "title": "行政服務經理 vs 企業文件與知識管理專員：你要讓服務順利交接，還是讓文件版本可追？",
+  "description": "從臺灣總務主管、行政服務部主管與 DCC 文管職缺切入，比較預算、資產與履約驗收，以及文件版次、權限和知識庫的日常工作。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "星期一新廠商要進辦公室巡檢，現場拿到兩份不同的檢查表。行政服務經理要弄清楚廠商應做哪幾件事、誰驗收、缺件是否影響付款；文件與知識管理專員要查哪一版已核准、何時生效、現場去哪裡找。想管人力、廠商與預算，先看總務主管。喜歡解決查得到卻用錯版的問題，先找 DCC 或企業文件管理。",
+    "roleA": {
+      "badgeTitle": "行政服務經理",
+      "riasecLabel": "何倫 ECS",
+      "aliases": "行政服務部主管、總務主管、總務經理。部分職缺也會寫管理部主管，須查實際帶人和費用權限。",
+      "keywords": "委外服務、固定資產台帳、ERP、預算及履約驗收"
+    },
+    "roleB": {
+      "badgeTitle": "企業文件與知識管理專員",
+      "riasecLabel": "何倫 CIE",
+      "aliases": "DCC 文件管制專員、文管專員、文件管理師。知識管理另看有沒有知識入口和內容維護責任。",
+      "keywords": "受控文件、版次、ECN、存取權限、知識庫"
+    },
+    "interviewBoundaryTitle": "用一件成果把職缺問清楚",
+    "interviewBoundaryQuestions": [
+      "服務主管：上次據點啟用，需要提交哪份時程、成本及驗收材料？超出權限的變更交給誰？",
+      "文管專員：哪種文件每次改版要重新會簽？可以看到哪一類文件的無機密發行與撤版紀錄？"
+    ],
+    "riasecBoundaryNote": "何倫碼描述工作活動偏好。對管理或制度有興趣，仍要靠實際交付、訓練和單位權限驗證適任。"
+  },
+  "topology": {
+    "title": "同一份巡檢表如何走向現場",
+    "summary": "行政端先說清楚服務要解決的問題、資源和承諾。文管端把已核准的做法變成現場能找到的受控文件。另一種情境是製造端的工程變更，文管要連起工程負責人、發行紀錄和使用單位，行政主管仍管各據點資源。",
+    "ariaLabel": "行政端管理服務範圍和驗收，文管端管理核准、生效及發行。",
+    "leftZoneTitle": "行政服務｜讓人力和服務到位",
+    "leftSteps": [
+      {
+        "title": "定義服務範圍",
+        "detail": "向使用部門問交付工項、服務時段與驗收所需證據，把必要條件放進合約管理。"
+      },
+      {
+        "title": "安排資源與簽核",
+        "detail": "核費用額度、廠商可到日期和受影響據點，列出須由哪個角色決定。"
+      },
+      {
+        "title": "追差異至驗收",
+        "detail": "現場回報和書面承諾逐筆對照，待補先留清單，驗收及付款按權責處理。"
+      }
+    ],
+    "centerZoneTitle": "共同使用的巡檢文件",
+    "upperBridge": {
+      "title": "服務端交需求",
+      "line1": "說清適用據點、服務內容及預計切換日。",
+      "line2": "實質內容由文件負責人修訂。"
+    },
+    "lowerBridge": {
+      "title": "文管回傳依據",
+      "line1": "交核准版次、生效日及分發位置。",
+      "line2": "驗收另查現場證據。"
+    },
+    "rightZoneTitle": "文管與知識管理｜讓資訊有可查來源",
+    "rightSteps": [
+      {
+        "title": "辨識文件",
+        "detail": "對文件編號、適用範圍、擁有者及使用者，釐清需換掉哪些入口。"
+      },
+      {
+        "title": "核修訂與存取條件",
+        "detail": "對會簽、核准和版本。需要改權限時，依授權請正確的人處理。"
+      },
+      {
+        "title": "發行並驗證可找回",
+        "detail": "生效後發行受控版，查既有連結及知識索引，留下過往版本狀態與分發紀錄。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "預算與服務證據，對照版次與權限證據",
+    "summary": "同一件事可以有兩種不同的結案條件。行政要看服務有沒有按承諾到位，文管要看同仁能不能查到仍適用、且對自己開放的內容。",
+    "roleAColumn": "行政服務經理",
+    "roleBColumn": "企業文件與知識管理專員",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "核心交付",
+        "roleA": "年度預算與差異表、固定資產台帳、委外服務分工與履約驗收紀錄。例如把設備維護延誤寫出受影響據點和補做期限。",
+        "roleB": "受控文件索引、修訂與發行紀錄、知識庫入口及權限旁證。例如回報程序何時生效、被哪個新版取代、誰可以讀取。",
+        "defaultVisible": true
+      },
+      {
+        "id": "sectors",
+        "dimension": "雇主與工作場景",
+        "roleA": "集團總部可整合多據點行政與採購需求。單一廠區可重資產、委外維護及臨時修繕；有服務台的單位也可能重案件分派和完成時間。",
+        "roleB": "電子製造 DCC 可協助工程變更與生產文件發行；大學或其他設有管理系統的機構有正式文件程序。知識庫任務另要處理搜尋、標籤與內容到期。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具與材料",
+        "roleA": "ERP 的採購與資產資料、費用試算表、合約清冊、維修工單和驗收證據是各自有用的資料。資產移點有台帳，維修延誤有單號，兩件要能接起來。",
+        "roleB": "文件管理系統、DCC 版次表、ECN 與會簽紀錄是製造文管職缺列出的材料。SharePoint 文件庫可依組織設定提供版本歷程和核准狀態，讀取與能編改仍是不同權限。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "卡住你的一天可能是跨點找廠商、處理故障、趕支付文件，或在搬遷前協調誰先讓出空間。有夜間施工窗口的職缺要問到場、事後補休和代理。",
+        "roleB": "細節密集，要回查看似相同的檔名和索引。改版期間要追會簽、通知與舊連結，稽核前的補件可能擠進原排程。若不想長時間盯證據，先確認是否還負責知識設計。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "核准與執行",
+        "roleA": "主管能分派、彙整費用及提出建議。對外承諾、正式驗收和付款須核金額與職權。公部門驗收另依指派，承辦人不能用管理職稱取代主驗。",
+        "roleB": "可查版次、推進會簽與執行發行。文件內容由權責者確認，技術變更須由有權人員核准，資料權限亦由指定人員核定。文管留版本及分發紀錄。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "轉職與門檻",
+        "roleA": "行政承辦能帶來採購、核銷或資產資料經驗。要往主管，作品需看得出排優先次序、處理例外和帶人的能力。有相同工作清單的承辦職也可能完全無管理責任。",
+        "roleB": "從部門文件、品保或知識庫支援進入時，拿得出文件索引、換版追蹤、查找失敗的修正更能說明能力。製造缺會另查產業變更流程及系統操作。",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycles",
+        "dimension": "年度與變更週期",
+        "roleA": "預算編列、盤點、租約續約與搬遷切點會改變工作節奏。到職前先核跨據點頻率，並問例外維修有無值班窗口。",
+        "roleB": "稽核、產品改版和資料庫移轉會改變工作密度。以移轉為例，除了匯入檔案，還得核分享範圍、過期內容以及檢索結果指向哪一版。",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "下一步專長",
+        "roleA": "可向跨點設施、採購治理或共享服務發展。先查你是否要為支出與服務結果負責，或僅按表追進度。",
+        "roleB": "可走品質系統文件管制、工程變更協調或內部知識治理。三者都重可追溯，前兩者更接近受控生產和稽核，後者要證明資訊能被找到及有效更新。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "模擬切換｜新廠商明天到，現場有兩版表",
+    "summary": "企業更換辦公據點巡檢廠商。文管收到新表，行政端還缺一據點的服務確認。這裡比較同一件事怎麼從版本管理走到履約，哪些狀態仍然要分開看。",
+    "triggerLabel": "當日異常：",
+    "triggerBody": "群組中有人轉寄較新的巡檢表，受控資料庫卻只查得到先前核准版。新廠商已排好到場時間，第二據點沒回本週可服務時段。",
+    "triggerCaveat": "模擬公司的文件內容由服務權責人核准，文管受指派發行。服務變更須循公司授權；既有合約與實際安全條件由現場權責人決定。",
+    "rows": [
+      {
+        "stage": "行政服務確認範圍",
+        "roleLabel": "行政服務經理",
+        "tone": "roleA",
+        "verifiedFacts": "廠商到場時間已提報，第一據點有人接待，第二據點尚未確認。",
+        "openGaps": "新版所列巡檢內容是否已納入服務約定，第二據點時段是否可交付。",
+        "actionAndApproval": "先分已承諾和待確認，找第二據點及廠商取得佐證。須變更合約時由指定核准者處理，經理依授權安排。"
+      },
+      {
+        "stage": "文件版次與分發",
+        "roleLabel": "企業文件與知識管理專員",
+        "tone": "roleB",
+        "verifiedFacts": "舊版可從受控庫查到核准狀態，群組有新版檔案。",
+        "openGaps": "新版的內容核准與生效日尚未對上，轉寄來源不足以當發行紀錄。",
+        "actionAndApproval": "核對申請、會簽及核准。等權責人確認生效，再由文管更新原件入口，通知使用者並留下版次與分發記錄。"
+      },
+      {
+        "stage": "兩端可以結案嗎",
+        "roleLabel": "總務與文管",
+        "tone": "roleA",
+        "verifiedFacts": "兩端能定位服務範圍、正確文件入口和待辦人。",
+        "openGaps": "可能有正式新版本卻尚未完成廠商交付，也可能是服務已做、紀錄未齊。",
+        "actionAndApproval": "管理端整理現場證據交有權人員驗收。文管檢查現場透過索引可定位生效版；分別記完兩項結果。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "切換可結案的兩份證據",
+    "recoveryAcceptanceCriteria": "可核准版次和生效日，指定讀者能從受控入口找得到。已約定的服務日期、據點與應交資料對上驗收紀錄，缺件有責任人和期限。",
+    "defenseLayerNote": "表單能讀取、內容正式生效、廠商服務通過驗收各有證據。這三種狀態分開留記錄，財務和下一位接手者才知道可以做哪一步。"
+  },
+  "payAndCerts": {
+    "title": "薪酬與證明｜主管職級和文管專長各自核",
+    "summary": "先讀職缺的責任深度，再看證明放在哪一層。總務可以從行政承辦到跨據點主管，文管也可以從掃描歸檔到負責受控發行，每一層需查的聘用條件不同。",
+    "salaryHeading": "兩張官方表只有主管職級背景",
+    "salaryBody": "勞動部 114 年正式職類別薪資全體表，「中階主管（經理）」7 月經常性薪資為新臺幣 98,774 元、113 年全年薪資所得 162.5 萬元；製造業表總計同職類是 101,419 元與 182.1 萬元。這是含多種經理的職級代理，沒有行政服務經理單列，也查不到企業文件與知識管理專員或 DCC 的獨立列。表欄的市場、資料期和單位一致，月、年仍是各自定義；兩表不能相減為同城兩職差額。\n\n行政主管的受僱薪酬可拆本薪、職務加給與績效。是否負責跨點或需要週末到場，要跟津貼及工時計算一起看。文管專員可看本薪、專業職等和考核，出差、移轉支援或配合稽核的安排要逐條核。受僱月薪和限期移轉或整理委任的報酬不同，外包案另有工時、改稿及續約成本。\n\n拿同城同級職缺書面條件，先累加保證本薪、固定給付及保證月數，再另算有前提的年終、分紅或考核。加上跨點通勤、夜間施工窗口、稽核加班和培訓時段；若有試用或短期聘用，用實際期間重算，而非拿全年公告價硬對。",
+    "certs": [
+      {
+        "name": "行政總務職能基準",
+        "officialScope": "勞動部 iCAP 列規劃與管理行政庶務的職能，用品項清冊、文件和作業等產出描述工作能力。",
+        "workplaceBoundary": "可以拿來對照工作深度。雇主可列採購或資產相關證明為加分，企業的費用與帶人權限仍由任用及內部分工決定。",
+        "verificationTips": "用目標職缺與職能基準對讀，圈出你能提供的預算、資產、合約或協調成果。",
+        "officialLinks": [
+          {
+            "label": "勞動部行政總務管理人員職能基準 v4",
+            "href": "https://icap.wda.gov.tw/File/datum/104066001v4.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "name": "ISO 9001 文件管制經驗",
+        "officialScope": "ISO 公開頁有 2026 版；舊版的臺灣官方教學可用來理解文件識別、修訂、審查與保護的概念。",
+        "workplaceBoundary": "品質管理系統標準用於組織。個人的參訓或文件管制經歷可作聘用證明，核准及發行另按公司分工。",
+        "verificationTips": "先查徵才或稽核用的是哪個版本、哪一種文件、是否要主持內部稽核。",
+        "officialLinks": [
+          {
+            "label": "ISO 9001:2026 正式標準頁",
+            "href": "https://www.iso.org/standard/9001"
+          },
+          {
+            "label": "食藥署 ISO 文件化資訊教材",
+            "href": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?cid=27656&id=f636706332255285165&type=2#page=7"
+          }
+        ]
+      },
+      {
+        "name": "公部門主驗指派",
+        "officialScope": "適用政府採購法的驗收由機關首長或其授權人員指派主驗，並通知接管或使用單位會驗。承辦者不得擔任自己承辦採購的主驗。",
+        "workplaceBoundary": "機關的主驗指派是具體程序權限。私人委外採購依契約及內部授權分工，不能將公部門規則直接當成企業的職位條件。",
+        "verificationTips": "做機關案時核適用法與指派，做企業案時回用印、驗收及付款權限表。",
+        "officialLinks": [
+          {
+            "label": "政府採購法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0030057"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "一份資訊分給三個問題",
+    "interviewChecklistQuestions": [
+      {
+        "label": "職級",
+        "question": "這份薪資對應哪種金額、團隊或文件責任？"
+      },
+      {
+        "label": "時間",
+        "question": "跨據點、改版窗口和配合稽核可以怎麼申報？"
+      },
+      {
+        "label": "成長",
+        "question": "入職半年可否從例行處理走到預算差異或完整受控發行？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 天作品",
+    "title": "做出行政服務包或文管查核包",
+    "summary": "任選一軌。材料只用公開資料和自建表格，作品不含實際合約、人事名單或系統權限。兩條軌道各有四份可交付成果。",
+    "tracks": [
+      {
+        "id": "admin",
+        "title": "行政服務軌",
+        "badge": "預算與履約",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交一張總務服務分工圖。以勞動部行政總務職能基準及台灣航業工作欄為材料，整理三類服務、承辦者、成果與要送的上級。驗收時能指出哪兩處是承辦、哪處需另核授權。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交固定資產台帳及差異表。參考台灣航業的登錄、保管、盤點與報廢四環節。如果網頁打不開，可用離線欄：編號、地點、保管人、清點狀態、差異處理。以實驗用的六件虛擬物品驗證，至少有一件移點和一筆待查。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交一頁委外服務需求。參考工程會勞動派遣採購契約範本的驗收章，取服務標的、完成通知、數量及證明方式作為參考欄。用自造的兩據點需求，寫三件應交成果，每件能回答何時、由誰、用哪張紀錄查。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交模擬驗收摘要。參照工程會驗收作業程序使用表單，離線欄為標的、交付證據、缺失、責任、複核。為三筆交付各寫一條處理依據，再把無法對上的一筆寫進補件清單。驗收者能從清單回查到原交付。"
+          }
+        ]
+      },
+      {
+        "id": "document",
+        "title": "企業文件與知識管理軌",
+        "badge": "版次與查找",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交一份文件分類索引。依食藥署公開舊版教學的識別、格式與審查欄，加上文件負責人，替五份自造檔案編碼分類。每筆可找到日期、所有者和原件位置。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交一張歸檔完整性核對卡。讀檔案管理局公開的本文／附件媒體規則，自備電子檔、紙本和另附圖件；判讀哪項合併計頁，哪項單列媒體與數量。網站暫時不可用時，可用本段分欄摘要起草。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交紙面權限矩陣與查找測試。照 Microsoft 文件庫與版本權限說明，以讀者、編輯者、核准者三個模擬身分，逐一對照可讀正式版本、可查看草稿、可發行之差異。公開說明若改版，保留閱讀、變更及核准三欄並註明設定假設。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交文件修訂與知識入口包。用文化大學公開申請表的識別資訊、核准人與生效日作欄位來源。用一個自造流程改版，附申請、發行與舊入口重新指向的新路徑。驗收時用兩個搜尋詞試找同一核准版，並保留權限與草稿狀態。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "先驗證想做的工作，再核對能接受的條件",
+    "summary": "技能看能不能拿出成果。條件看一天到一季的安排是否可持續。兩欄各自勾選。",
+    "skillsHeading": "技能｜手邊想做哪種工作",
+    "skillsOptions": [
+      {
+        "id": "cost",
+        "track": "roleA",
+        "label": "把三類庶務費用變成預算",
+        "summary": "把租賃、活動或維護的來源分列，能解釋哪一筆為什麼改期。",
+        "interviewQuestions": [
+          "預算差異由誰看、哪一種例外要另外報？"
+        ]
+      },
+      {
+        "id": "vendor",
+        "track": "roleA",
+        "label": "把廠商的交付證據對回合約",
+        "summary": "從報修工單到驗收紀錄，讓下一位知道缺一份什麼資料。",
+        "interviewQuestions": [
+          "上次服務交付不全，誰能要求補件，什麼文件才結案？"
+        ]
+      },
+      {
+        "id": "rev",
+        "track": "roleB",
+        "label": "判斷同名檔案哪份有效",
+        "summary": "核對識別碼、核准、生效與分發，再留可查的版次線。",
+        "interviewQuestions": [
+          "一份文件同時出現在共享硬碟和系統，哪裡是正式入口？"
+        ]
+      },
+      {
+        "id": "search",
+        "track": "roleB",
+        "label": "讓使用者找得到合適內容",
+        "summary": "看索引、標籤與權限；用職務不同的兩種使用者測查找結果。",
+        "interviewQuestions": [
+          "知識庫維護者怎麼知道舊版連結已被換掉？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜我的時間怎麼被占用",
+    "conditionsOptions": [
+      {
+        "id": "sites",
+        "track": "roleA",
+        "label": "願意偶爾跨據點處理交付",
+        "summary": "現場、廠商窗口和辦公室之間切換，可能改變下班時間。",
+        "interviewQuestions": [
+          "辦公室搬遷和緊急維修時，誰輪值、多久得回現場？"
+        ]
+      },
+      {
+        "id": "conflict",
+        "track": "roleA",
+        "label": "願意在成本和需求之間協調",
+        "summary": "排三位部門主管的需求時，仍留出驗收、報價與簽核時間。",
+        "interviewQuestions": [
+          "當全年額度不足，哪個角色做取捨？"
+        ]
+      },
+      {
+        "id": "focus",
+        "track": "roleB",
+        "label": "有耐心查一串看似相同的文件",
+        "summary": "稽核前可能連續追誰核過、何時有效和發給誰。",
+        "interviewQuestions": [
+          "作業中最難查的版次差異如何被發現？"
+        ]
+      },
+      {
+        "id": "release",
+        "track": "roleB",
+        "label": "可配合特定文件發行窗口",
+        "summary": "製造工程變更或文件庫移轉時，要配合使用單位的切換時段。",
+        "interviewQuestions": [
+          "會需要出差或在原班外等待發行嗎？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "這個職級可以自主處理哪些例外？",
+      "如果合約或文件漏送，第一個找我的是誰？"
+    ],
+    "crossTrackNote": "兩邊都想做，可找流程管理與行政服務系統協調，但仍要讀清楚職缺的主要交付和權責。",
+    "offlinePrintHint": "把技能和條件各圈一條帶去面試。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜巡檢換版前，把兩種缺口分清",
+    "summary": "任選一軌，先核紙面兩份表與服務資料，再寫三行。材料借用公開的文件修訂與驗收欄位。案例中的公司、廠商、權責與日期都是情境設定。只讀與書寫，不改正式系統。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "文化大學｜文件修訂申請表",
+        "href": "https://esh.pccu.edu.tw/var/file/19/1019/img/2128/150120968.pdf#page=5"
+      },
+      {
+        "label": "工程會｜驗收作業與表單",
+        "href": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=SlAxMempl%2BaUti3kv67mraPlvowucGRm&u=LzAwMS9VcGxvYWQvb2xkL2hvbWUvcGNjYXAvdXBsb2FkL2ZpbGVzL291dGVyL0QyMDA4MDAwMDAyL0pQMTHpqZfmlLYt5L%2Bu5q2j5b6MLnBkZg%3D%3D#page=6"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "官方材料摘要。修訂表有文件識別、會簽、核准、生效日和文管處理。驗收以服務證明與可追的紀錄為材料。\n\n情境：廠商當日需交甲、乙兩據點的巡檢紀錄。甲已附具名紀錄；乙只有到場回報。巡檢表 F-07 第二版已核准且生效，第三版已收件但核准欄空白，未訂生效日。\n\n本案權責：服務主管確認缺件及補送窗口；指定驗收人決定服務驗收；文件內容由權責人核准，文管依生效日發行。尚未收到別的附件。",
+    "taskA": {
+      "title": "行政軌｜寫履約核對便條",
+      "instruction": "寫明兩據點證據與當下有效的文件。再寫一筆要追的具體資料，以及由誰決定服務是否完成驗收。"
+    },
+    "taskB": {
+      "title": "文管軌｜寫版本核對便條",
+      "instruction": "寫明兩據點證據與當下有效的文件。再寫第三版目前應標什麼狀態、缺什麼，以及誰核准、誰執行發行。"
+    },
+    "rubricTitle": "展開核對點與雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，共用加本軌，每軌四個核對點都能在便條上找到。",
+    "rubricItems": [
+      "共用：甲有具名紀錄，乙只有到場回報。",
+      "共用：F-07 第二版核准且已生效，現在使用第二版。",
+      "A軌：要求乙補具名巡檢紀錄，交服務主管追。",
+      "A軌：指出指定驗收人決定是否完成驗收，當下先保留缺件。",
+      "B軌：第三版待核，缺核准及生效日。",
+      "B軌：權責人核准、文管依生效日發行。"
+    ],
+    "sampleAnswerALabel": "行政軌樣答：",
+    "sampleAnswerA": "甲已交具名紀錄，乙只有到場回報，當下使用已核准且生效的巡檢表第二版。服務主管請廠商補乙據點具名巡檢紀錄，保留缺件和追蹤人，不把到場記成已履約。等證據補齊後交指定驗收人依約核定，便條保持驗收未完成。",
+    "sampleAnswerBLabel": "文管軌樣答：",
+    "sampleAnswerB": "甲已有具名紀錄，乙只有到場回報，仍用已核准且生效的巡檢表第二版。第三版標待核，核准欄空白、也沒訂生效日，先留在修訂流程中。由文件權責人核准，文管依生效日發行並留版本紀錄；乙的服務缺件維持原狀，分開記錄，不當成發行證據。"
+  },
+  "tools": {
+    "title": "把職缺判斷變成一個下一步",
+    "summary": "看手上已有多少資訊，再選一個工具。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "探索興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "想知道自己偏管理、整理還是研究",
+        "description": "用何倫六個向度整理願意投入的工作活動。",
+        "purposeHint": "尚未選定方向。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "釐清用什麼方式工作比較持久",
+        "description": "把活動、工作方式和環境條件的偏好帶回跨點服務與文管工作。",
+        "purposeHint": "想先理清工作環境。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "候選已定",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換兩個即將投遞的職業",
+        "description": "例如把行政服務經理和採購經理放在一起看。",
+        "purposeHint": "已有兩個候選。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記錄行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "把資料和下一步放在同一頁",
+        "description": "寫兩條職缺條件、一件能展示的作品，以及下一次要核的授權問題。",
+        "purposeHint": "準備踏出下一步。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "分開讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "行政服務經理職業檔案",
+        "href": "/zh-TW/career/jobs/administrative-services-managers"
+      },
+      {
+        "label": "企業文件與知識管理專員職業檔案",
+        "href": "/zh-TW/career/jobs/document-management-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "titles",
+      "question": "總務主管和總務專員，只差職稱嗎？",
+      "answer": "看團隊、費用上限和交付責任。行政服務主管可因編列預算及管理委外服務而負責安排優先次序。部分總務承辦職也做資產、採購和請款，公開徵才卻明列無管理責任。碰到混合職缺，對三件事問清楚：誰提案、誰決定、誰要對服務結果交代。"
+    },
+    {
+      "id": "knowledge",
+      "question": "DCC 文管和知識管理可以一起做嗎？",
+      "answer": "可以共用資料庫和索引，交付責任要先切清楚。DCC 重受控版、核准和舊版；知識管理還要改資訊架構、搜尋與內容維護。如果知識頁轉述程序，需查連到哪個受控版本和怎麼跟著更新，避免員工收藏的答案和正式程序分開走。"
+    },
+    {
+      "id": "iso",
+      "question": "求職前先去拿一張 ISO 9001 證書有用嗎？",
+      "answer": "職缺需要操作文件管制或參與稽核時，可以先用課程和實例證明你會做哪部分。ISO 9001 是品質管理系統標準，組織用在哪些流程、正採哪一版要看其範圍。面試可帶一份自造的版次與核准紀錄，談自己怎麼核有效版，而非只列上課時數。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "行政服務經理和文管專員，怎麼比固定薪資和獎金？",
+      "answer": "先按責任分成主管、一般承辦和專業職，再看各自固定與浮動構成。總務的主管加給看是否涵蓋分工、合約或預算責任；文管的職等看是否能獨立處理稽核證據、工程變更、資料庫移轉或權限查核。只負責搬文件、掃描或催單的工作，可按其交付的深度估成長，不宜套參與完整發行或管理服務的職級。比較同城同級書面條件時，對齊保證發放、績效門檻、出差、稽核工時、跨點通勤與必要培訓，再用一個年度做低高兩種試算。"
+    },
+    {
+      "id": "authority",
+      "question": "有權在文件庫按發布，就能核准工程變更嗎？",
+      "answer": "先看內容與系統各自的權限。文件庫有發行權，可以在核准、生效等條件滿足時發行；工程變更本身仍須由內容權責人依流程核對。若要臨時撤回一版，先記留下來的是哪個受控版本、誰批准，以及哪一群使用者需要通知。"
+    },
+    {
+      "id": "moves",
+      "question": "從行政或品保轉職，先準備哪份成果？",
+      "answer": "有外包、資產和費用經驗，可以做一頁預算差異及驗收案例。曾處理文件或品保，可做一頁版次、核准、分發及舊版追溯紀錄。只用自造資料或公開表格，說清楚你的交付、同事的複核及自己沒有簽核權時的處理方式。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年，SharePoint 或 AI 能幫兩職做到哪一步？",
+      "answer": "工具可先整理摘要、比對草稿或產生欄位；可用性依組織設定及授權。Microsoft 的 SharePoint Copilot 公開說明可摘要或比較檔案。行政服務人員要回合約、實物與驗收紀錄核數量和付款條件。文管要回原件查文件負責人、核准版、生效日及有權讀取的人。AI 提出的重點或草稿不能自動成為已發行文件或正式驗收證據。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "臺灣薪資與職能基準",
+      "links": [
+        {
+          "label": "勞動部 114 職類別薪資表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部同本表 5 製造業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=40"
+        },
+        {
+          "label": "勞動部行政總務管理人員職能基準 v4",
+          "href": "https://icap.wda.gov.tw/File/datum/104066001v4.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "兩種職務的雇主樣本",
+      "links": [
+        {
+          "label": "聖東營造行政服務部主管公告",
+          "href": "https://www.104.com.tw/company/aorxyts?jobsource=changejob"
+        },
+        {
+          "label": "台灣航業總務人員徵才",
+          "href": "https://www.taiwanline.com.tw/Recruitment",
+          "note": "承辦而無管理責任"
+        },
+        {
+          "label": "仁寶伺服器 DCC 文件管制專員公告",
+          "href": "https://www.1111.com.tw/job/133058779/?mid=searchlist"
+        }
+      ]
+    },
+    {
+      "id": "responsibility",
+      "title": "履約驗收、修訂與文件權限",
+      "links": [
+        {
+          "label": "政府採購法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0030057"
+        },
+        {
+          "label": "工程會驗收作業程序",
+          "href": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=SlAxMempl%2BaUti3kv67mraPlvowucGRm&u=LzAwMS9VcGxvYWQvb2xkL2hvbWUvcGNjYXAvdXBsb2FkL2ZpbGVzL291dGVyL0QyMDA4MDAwMDAyL0pQMTHpqZfmlLYt5L%2Bu5q2j5b6MLnBkZg%3D%3D#page=6"
+        },
+        {
+          "label": "中國文化大學文件與資料管制程序 QP-07",
+          "href": "https://esh.pccu.edu.tw/var/file/19/1019/img/2128/150120968.pdf#page=5"
+        },
+        {
+          "label": "ISO 9001:2026 正式標準頁",
+          "href": "https://www.iso.org/standard/9001"
+        },
+        {
+          "label": "ISO 9001:2015 歷史標準頁",
+          "href": "https://www.iso.org/standard/62085.html"
+        },
+        {
+          "label": "食藥署 ISO 文件化資訊教材",
+          "href": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?cid=27656&id=f636706332255285165&type=2#page=7"
+        },
+        {
+          "label": "Microsoft SharePoint 版本設定",
+          "href": "https://support.microsoft.com/zh-tw/sharepoint/lists/documents-and-library/how-versioning-works-in-lists-and-libraries"
+        },
+        {
+          "label": "Microsoft SharePoint 版本權限",
+          "href": "https://support.microsoft.com/zh-tw/sharepoint/libraries/what-permissions-do-i-need-for-sharepoint-versioning"
+        },
+        {
+          "label": "Microsoft SharePoint Copilot 功能",
+          "href": "https://support.microsoft.com/zh-tw/sharepoint/copilot-in-sharepoint/copilot-in-sharepoint-an-overview"
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "四週作品追加材料",
+      "links": [
+        {
+          "label": "檔案管理局機關歸檔點收",
+          "href": "https://www.archives.gov.tw/tw/arctw/337-8468.html"
+        },
+        {
+          "label": "工程會勞動派遣採購契約範本",
+          "href": "https://www.pcc.gov.tw/DL.aspx?icon=.pdf&n=5Yue5YuV5rS%2B6YGj5o6h6LO85aWR57SE56%2BE5pysLeaPreW8iuiAheS%2Fneitty5wZGY%3D&nodeid=2712&sitessn=297&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS8xZTBlN2UwZS1lNWM2LTQ5MGEtOGEzMy05M2VlNmRlMDk4MDkucGRm#page=21"
+        },
+        {
+          "label": "Microsoft SharePoint 文件庫概覽",
+          "href": "https://support.microsoft.com/zh-tw/sharepoint/libraries/introduction-to-libraries"
+        }
+      ],
+      "requiresPlugin": "thirtyDay"
+    }
+  ]
+}

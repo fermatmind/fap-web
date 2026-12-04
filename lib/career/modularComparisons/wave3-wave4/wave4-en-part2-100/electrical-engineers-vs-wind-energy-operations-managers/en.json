@@ -1,0 +1,582 @@
+{
+  "pairId": "electrical-engineers-vs-wind-energy-operations-managers",
+  "locale": "en",
+  "title": "Electrical Engineers vs. Wind Energy Operations Managers: Design or Run the Plant?",
+  "description": "Compare electrical engineering and wind plant operations by work, pay, qualifications and a practical paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A wind turbine is unavailable: one person investigates the electrical question while another reorganizes the maintenance window and the people needed to address it. Both need reliable information, but they own different deliverables. An electrical engineer develops or reviews electrical designs, calculations and specifications for an assigned system; the wind operations manager coordinates people, maintenance, performance and site resources. Electrical engineers also work outside wind, including industrial facilities and utilities. A plant manager does not automatically perform engineering or field switching. Ask which decisions and reviews the employer assigns before choosing between technical depth and operational coordination.",
+    "roleA": {
+      "badgeTitle": "Electrical Engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Electrical engineer, electrical design engineer",
+      "keywords": "Single-line diagram, substation, grid interconnection, specifications"
+    },
+    "roleB": {
+      "badgeTitle": "Wind Energy Operations Manager",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Wind plant manager, site manager, operations supervisor",
+      "keywords": "Turbine, maintenance schedule, SCADA, availability, crews"
+    },
+    "interviewBoundaryTitle": "Ask where responsibility actually sits",
+    "interviewBoundaryQuestions": [
+      "Which electrical system and design deliverable would I own, and who reviews or signs it?",
+      "Which wind assets, staff and contractors would I coordinate, and who makes technical and return-to-service decisions?"
+    ],
+    "riasecBoundaryNote": "Holland labels rank the top three axes of FermatMind’s occupation vectors. The separate interest codes are RIC and ECR. Interests suggest activities to explore; they do not establish competence, licensure or hiring outcomes."
+  },
+  "topology": {
+    "title": "From electrical question to a coordinated response",
+    "summary": "These are different contributions to a shared plant, not automatic authority to work on equipment.",
+    "ariaLabel": "Electrical analysis and wind operations coordination meet at a documented handoff",
+    "leftZoneTitle": "Electrical engineering",
+    "leftSteps": [
+      {
+        "title": "Define the system",
+        "detail": "Identify the equipment, design basis, drawings and question. A single-line diagram shows the intended electrical relationships, not the present state of a device."
+      },
+      {
+        "title": "Develop technical work",
+        "detail": "Analyze assigned requirements, prepare calculations or specifications, and record assumptions and unresolved questions for the responsible reviewer."
+      },
+      {
+        "title": "Hand off reviewed information",
+        "detail": "Give the operations team the relevant equipment identifier, technical boundaries and outstanding evidence. Approval follows the project’s actual delegation and applicable law."
+      }
+    ],
+    "centerZoneTitle": "One equipment record",
+    "upperBridge": {
+      "title": "Technical handoff",
+      "line1": "Equipment identity and reviewed engineering question",
+      "line2": "Missing evidence stays open"
+    },
+    "lowerBridge": {
+      "title": "Operational handoff",
+      "line1": "Work window, qualified crew and resource constraints",
+      "line2": "Authorization and acceptance remain separate"
+    },
+    "rightZoneTitle": "Wind plant operations",
+    "rightSteps": [
+      {
+        "title": "Understand plant impact",
+        "detail": "Connect the equipment record to availability, maintenance priorities and the operating schedule without diagnosing the fault."
+      },
+      {
+        "title": "Coordinate resources",
+        "detail": "Plan a proposed window with qualified crews and contractors, equipment access and other site constraints. A calendar entry is not permission to work."
+      },
+      {
+        "title": "Record the decision",
+        "detail": "Route technical evidence and the proposed plan to the designated decision maker; communicate the outcome and retain unresolved items."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before choosing a title",
+    "summary": "The roles intersect at wind facilities, but electrical engineering extends across industries and wind operations includes business and people coordination. Four additional rows cover conditions, entry, authority and transfer.",
+    "roleAColumn": "Electrical Engineer",
+    "roleBColumn": "Wind Energy Operations Manager",
+    "expandButtonLabel": "Show 4 more rows: conditions, entry, authority and transfer",
+    "collapseButtonLabel": "Hide 4 rows: conditions, entry, authority and transfer",
+    "rows": [
+      {
+        "id": "object",
+        "dimension": "Work object",
+        "roleA": "Design or evaluate electrical equipment and systems, such as plant distribution, controls or grid interconnection. Outside wind, an engineer can work on buildings, industrial systems or utility infrastructure.",
+        "roleB": "Manage the operation of a wind facility: turbines, supporting equipment, maintenance, staff and contractors. DOE’s site manager profile also includes performance and community relationships.",
+        "defaultVisible": true
+      },
+      {
+        "id": "output",
+        "dimension": "Main deliverable",
+        "roleA": "A calculation, drawing, specification or technical review states its design basis and outstanding assumptions. The actual project defines who can approve or seal a particular deliverable.",
+        "roleB": "A maintenance plan, staffing arrangement or operating report connects the available resources and plant priorities. The manager coordinates the work; a schedule does not replace a technical review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Use single-line diagrams, drawings, specifications, calculations and equipment documentation to follow the electrical system. Software can support analysis, but inputs and results require review.",
+        "roleB": "Use plant SCADA information, maintenance records and a computerized maintenance management system to coordinate work. A dashboard signal is information for review, not a diagnosis by itself.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "Employers and work cycle",
+        "roleA": "Utilities, engineering firms and industrial employers can assign design, project, testing or maintenance-related engineering work. Projects move between requirements, review and implementation.",
+        "roleB": "A wind owner, operator or service company can assign responsibility for a plant or portfolio. Maintenance and staffing must be coordinated with equipment availability and the employer’s service commitments.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Conditions and trade-offs",
+        "roleA": "Detailed calculations, revisions and extended drawing review can require concentration at a desk; site visits and travel depend on the assignment. A technically correct solution may still need changes to satisfy project constraints.",
+        "roleB": "Operational priorities can change when equipment is unavailable. Coordinating contractors, crews and stakeholders can involve scheduling pressure, travel or irregular hours. Ask about the particular site and on-call coverage.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and transition",
+        "roleA": "Engineering roles require substantial mathematics and electrical-system preparation; BLS identifies a bachelor’s degree as the typical entry-level education. Some activities require a state license, while others may fall within an exception.",
+        "roleB": "DOE describes site management as a mid-level role where a bachelor’s degree is preferred but not always required, with experience in wind, electrical, mechanical or field service work relevant. It is not an assumed first job after a short course.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Review and responsibility",
+        "roleA": "The assigned technical reviewer checks assumptions, evidence and any design changes. State law and project delegation determine whether a licensed engineer must seal a specific work product.",
+        "roleB": "The manager coordinates the plan and communicates operational implications. The person authorized to approve a return and the qualified people authorized to execute field work are established by the site, not by this job title alone.",
+        "defaultVisible": false
+      },
+      {
+        "id": "move",
+        "dimension": "Transfer and limits",
+        "roleA": "Electrical knowledge can support work at a wind plant, but moving into operations management also requires people, resource and maintenance-planning responsibilities. A PE license alone does not demonstrate those responsibilities.",
+        "roleB": "Plant experience can help identify operational constraints, but it does not by itself confer engineering licensure or authorize signing an engineering design. A move into engineering requires the education and experience demanded by the role and jurisdiction.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One substation device, two different handoffs",
+    "summary": "This fictional example illustrates documentation and decision boundaries, not a site procedure.",
+    "triggerLabel": "The shared event: ",
+    "triggerBody": "A site report identifies a concern involving fictional substation feeder device F-21. Its present condition and cause are unverified. The electrical engineer is assigned to assemble the relevant drawing and technical questions; the wind operations manager is assigned to coordinate a proposed maintenance window for that same device. The site has designated a fictional plant duty manager as approval authority and a separately qualified, site-authorized crew as executor.",
+    "triggerCaveat": "The roles, device and decision process are invented for this example. Actual site procedures, engineering obligations and authorizations govern real work.",
+    "rows": [
+      {
+        "stage": "Prepare the technical handoff",
+        "roleLabel": "Electrical Engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The report identifies device F-21 and describes a concern, not its cause or status.",
+        "openGaps": "The applicable drawing revision, technical assessment and verified status are missing.",
+        "actionAndApproval": "Provide the device identifier, relevant available drawing and explicit gaps to the operations manager and assigned technical reviewer. Do not declare the device safe or approve its return."
+      },
+      {
+        "stage": "Plan the window",
+        "roleLabel": "Wind Energy Operations Manager",
+        "tone": "roleB",
+        "verifiedFacts": "The planned work concerns the same F-21 device.",
+        "openGaps": "Crew availability, technical disposition and the approved work plan are not yet recorded.",
+        "actionAndApproval": "Coordinate the proposed window and qualified crew; submit the plan and engineering handoff to the fictional duty manager. A schedule alone does not authorize field work."
+      },
+      {
+        "stage": "Decide and execute",
+        "roleLabel": "Duty manager and authorized crew",
+        "tone": "roleB",
+        "verifiedFacts": "The project has assigned the duty manager approval authority and the qualified authorized crew execution responsibility.",
+        "openGaps": "Required evidence, completion records and the decision against the preapproved acceptance criteria are outstanding.",
+        "actionAndApproval": "The duty manager reviews the complete records against criteria approved before work and either records acceptance or routes an exception for resolution. Only the qualified authorized crew performs assigned work under site procedures; missing evidence means no return to service."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Acceptance before return",
+    "recoveryAcceptanceCriteria": "For this fictional case, the preapproved criteria require the correct F-21 identity, completed authorized work record, technical review and a documented acceptable result against the approved project criteria. The duty manager records acceptance or an exception. If any evidence or decision is absent, the device remains out of service.",
+    "defenseLayerNote": "Neither a SCADA display, engineering handoff nor calendar entry alone proves equipment condition or authorizes work."
+  },
+  "payAndCerts": {
+    "title": "Pay and professional boundaries",
+    "summary": "National employee estimates describe groups, while an offer prices a particular role, employer and location.",
+    "salaryHeading": "May 2025 national annual wage percentiles",
+    "salaryBody": "For electrical engineers, the 10th, 25th, median, 75th and 90th percentiles were $76,550, $92,830, $120,630, $152,950 and $184,300. For the broader Managers, All Other group used by O*NET for wind energy operations managers, they were $74,300, $102,880, $141,900, $186,300 and $238,270. Both are U.S. May 2025 annual employee wage estimates, but the second population includes many other managers and is not a wind-manager distribution. The $21,270 difference between those group medians is not a wage gap between these two specialties. OEWS excludes self-employed workers, overtime premiums and benefits.\n\nA Pennsylvania public Electrical Engineer 2 posting listed $80,646–$104,959 annually for a specific position and closed in 2026. In Texas, the May 2025 OEWS median for electrical engineers was $129,450 annually across covered employees. The Pennsylvania posting and Texas statewide estimate cover different places and populations; neither is a current personal offer or a wind-manager wage. They cannot establish which career pays more. Engineering offers may specify a salary grade and project responsibilities; operations offers may include base salary and terms for travel or other compensation. The actual fixed and variable components depend on the written offer.\n\nFor comparable offers in the same market and at a similar level, calculate guaranteed cash for the same 12 months and paid hours. Separately list benefits, bonus conditions, overtime eligibility, travel reimbursement, required tools, relocation, training costs and unpaid periods. For a longer transition, map the first 60 months of known or explicitly assumed pay and costs; mark uncertain raises and employment as assumptions rather than guarantees. A higher posted maximum is not a substitute for a written offer or evidence of a matching assignment.",
+    "certs": [
+      {
+        "name": "California professional engineering",
+        "officialScope": "California’s Professional Engineers Act defines professional engineering and includes licensing provisions and specified exemptions. Its treatment of electrical engineering and particular activities must be read in context.",
+        "workplaceBoundary": "The title or a wind-management assignment alone does not prove that every task requires a PE. Requirements depend on the activity, employer, applicable exception and whether a document must be signed or sealed.",
+        "verificationTips": "Read the state Act and ask the board about the actual service, exemption and document responsibility.",
+        "officialLinks": [
+          {
+            "label": "California Professional Engineers Act, 2026",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf"
+          }
+        ]
+      },
+      {
+        "name": "New York professional engineering",
+        "officialScope": "New York’s licensing authority describes education, experience and examination requirements for a professional engineering license and publishes practice rules and exceptions.",
+        "workplaceBoundary": "A license is distinct from an employer’s assignment or preference. Do not infer that every employee engineer or wind operations manager needs to be a PE solely from the title.",
+        "verificationTips": "Check the actual engineering service, applicable exemptions and license status with New York’s Office of the Professions.",
+        "officialLinks": [
+          {
+            "label": "New York engineering license requirements",
+            "href": "https://www.op.nysed.gov/professions/engineering/license-requirements"
+          }
+        ]
+      },
+      {
+        "name": "FE and PE examination pathway",
+        "officialScope": "NCEES describes state licensure and the Fundamentals of Engineering and Principles and Practice of Engineering examinations within that process. State boards decide eligibility and licensing.",
+        "workplaceBoundary": "Passing an exam is not itself a professional engineering license or permission to seal work. A course certificate is likewise not the same as state registration.",
+        "verificationTips": "Check the applicable board’s education, experience and examination rules before choosing a pathway.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure",
+            "href": "https://ncees.org/licensure/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Make the offer and authority concrete",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Engineering",
+        "question": "What design and review work would I receive, and is a PE license required for this specific assignment?"
+      },
+      {
+        "label": "Wind operations",
+        "question": "Which assets and people would I coordinate, how much travel is expected, and who approves return to service?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Choose questions that matter to you. A paper exercise is a way to explore the work, not a qualification to perform it.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "diagram",
+        "track": "roleA",
+        "label": "Read an electrical system map",
+        "summary": "Trace the relationship between a source, equipment and connection on a public conceptual diagram; note what a diagram does not establish about present equipment condition.",
+        "interviewQuestions": [
+          "Who reviews the calculations and drawing revisions for a new engineer?"
+        ]
+      },
+      {
+        "id": "planning",
+        "track": "roleB",
+        "label": "Connect maintenance to availability",
+        "summary": "Make a fictional schedule showing a work item, the people needed, missing inputs and an owner for each open item.",
+        "interviewQuestions": [
+          "How does the team prioritize maintenance when an asset is unavailable?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleB",
+        "label": "Write a clear handoff",
+        "summary": "Identify one device, its reported concern, a technical question, a decision owner and an unresolved operational constraint.",
+        "interviewQuestions": [
+          "How do engineering and operations share equipment records?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "desk",
+        "track": "roleA",
+        "label": "Design review and site work",
+        "summary": "Ask how the role divides time between calculations, drawing review, meetings and site visits, and how a junior engineer receives feedback.",
+        "interviewQuestions": [
+          "What does the first reviewed deliverable look like?"
+        ]
+      },
+      {
+        "id": "travel",
+        "track": "roleB",
+        "label": "Sites, travel and coverage",
+        "summary": "Ask which plants the role covers, the expected travel and on-call arrangements, and how time away from home is handled.",
+        "interviewQuestions": [
+          "What travel and coverage are specified for this position?"
+        ]
+      },
+      {
+        "id": "people",
+        "track": "roleB",
+        "label": "People and decisions",
+        "summary": "Clarify staffing, contractor coordination, budget responsibility and which technical or operational decisions are delegated elsewhere.",
+        "interviewQuestions": [
+          "Who makes a return-to-service decision after an equipment issue?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which specific deliverables, review authority and training would I have in the first year?"
+    ],
+    "crossTrackNote": "Engineering and operations share information, but technical approval, site decision-making and field execution can belong to different people.",
+    "offlinePrintHint": "Bring a fictional handoff and one question about the actual position to an interview."
+  },
+  "tools": {
+    "title": "Choose the next step that fits",
+    "summary": "Each tool answers a different question; choose the one useful to you.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore activities that interest you before selecting a direction.",
+        "purposeHint": "Use it when your shortlist is still open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work style and conditions relevant to your decision.",
+        "purposeHint": "Use it to consider how you prefer to work.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare careers",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put a different pair of occupations side by side.",
+        "purposeHint": "Use it when another role is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next steps",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Save your interview questions",
+        "description": "Record evidence and questions about actual roles.",
+        "purposeHint": "Use it to prepare a next action or interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read both occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Electrical Engineers",
+        "href": "/en/career/jobs/electrical-engineers"
+      },
+      {
+        "label": "Wind Energy Operations Managers",
+        "href": "/en/career/jobs/wind-energy-operations-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "What should I look for in the pay structure?",
+      "answer": "Start with guaranteed base pay and identify any separately stated bonus, travel compensation or other variable terms; the written offer defines the arrangement. In engineering, check whether technical scope, design responsibility and relevant licensure enter the employer’s grade or review process. In operations, check whether site coverage, staff and contractor responsibility or availability targets enter grade and bonus assessment. Avoid a role that promises development but offers only indefinite drawing copying or administrative tracking: ask when you can contribute to a reviewed engineering deliverable or substantive maintenance plan. Compare same-area, similar-level offers for the same period, separating guaranteed cash, benefits, paid hours, travel, tools and costs. A broad national manager category cannot price a wind-only job."
+    },
+    {
+      "id": "entry",
+      "question": "Which role is easier to enter immediately after school?",
+      "answer": "Electrical engineering has an identifiable entry route through engineering education and supervised work, subject to the employer’s requirements. Wind plant management is a mid-level responsibility in DOE’s profile and calls for relevant experience; look at technician, operations or engineering pathways first rather than assuming a short course makes you a plant manager."
+    },
+    {
+      "id": "license",
+      "question": "Does either job automatically require a PE license?",
+      "answer": "No universal answer follows from either title. Licensing is determined by jurisdiction, the services offered or performed, applicable exceptions and the specific signing responsibility. California and New York have their own statutes and board rules; an employer may also set a qualification beyond the legal minimum."
+    },
+    {
+      "id": "wind",
+      "question": "Must an electrical engineer work in wind energy?",
+      "answer": "No. Electrical engineering includes equipment and systems for commercial, industrial, military and scientific uses. A wind plant is one possible setting; compare the actual electrical system and deliverable instead of treating one industry as the entire occupation."
+    },
+    {
+      "id": "field",
+      "question": "Does a wind operations manager personally repair the turbine?",
+      "answer": "The title does not establish that assignment. DOE describes a manager coordinating plant operations, employees and contractors. A particular employer may assign additional duties, but qualification and authorization for specific field work remain separate from the management title."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A permitted document tool can organize a draft maintenance handoff or summarize a drawing change for review; engineering and plant software can help organize data and apply defined calculations. A person must verify the source, inputs and output, decide whether the result fits the real equipment and follow the site’s approval process. A generated summary cannot diagnose an asset or authorize field work or return to service."
+    },
+    {
+      "id": "try",
+      "question": "How can I explore both without access to a wind farm?",
+      "answer": "Use the public DOE roadmap and the paper exercise below to write one technical question and one operations handoff. Then build a small portfolio from public sources. Do not access plant controls, inspect equipment or treat a paper exercise as training authorization."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build a two-track paper portfolio",
+    "summary": "Use the free public sources linked below without an account. Choose either track or explore both. These are fictional records and desktop analysis only; do not operate, inspect or repair equipment.",
+    "tracks": [
+      {
+        "id": "engineering",
+        "title": "Electrical engineering track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET electrical engineer profile. Make a one-page map of three distinct engineering tasks and two possible employers; cite the profile and identify one question about supervision. Completion means each task has an associated output or decision."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Using DOE’s offshore wind roadmap, draw a conceptual plant map with turbine, balance-of-plant equipment and grid. Label it as a learning diagram, not a design; add two unknowns that an actual project drawing would resolve."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a fictional drawing-review log for a building or industrial electrical project distinct from W-21. List three assumptions, the input needed for each and a reviewer question. No circuit sizing, field work or safety determination is required."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the California and New York board sources. Make a two-column comparison identifying the authority, one licensing pathway question and one activity or exception to verify in each state. Cite the sources and distinguish exam passage from licensure."
+          }
+        ]
+      },
+      {
+        "id": "operations",
+        "title": "Wind operations track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read DOE’s site manager profile. Make a responsibility map with three operational duties, two stakeholders and a technical question to route to another role. Cite the profile and do not claim universal authority."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use DOE’s roadmap to create a one-page list of three offshore maintenance considerations, including downtime and resources. Mark the page and distinguish general source statements from a fictional project’s unknowns."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build a fictional one-week maintenance calendar for two generic assets unrelated to W-21. Show a proposed window, crew availability as unknown, dependency and decision owner for each. A calendar does not authorize work."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a mock operations briefing with one availability question, one staffing constraint and one contractor handoff. Compare it with the DOE role profile and identify two questions for an actual employer about travel and decision authority."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupation tasks and work settings",
+      "links": [
+        {
+          "label": "O*NET electrical engineers",
+          "href": "https://www.onetonline.org/link/summary/17-2071.00"
+        },
+        {
+          "label": "O*NET wind energy operations managers",
+          "href": "https://www.onetonline.org/link/details/11-9199.09"
+        },
+        {
+          "label": "DOE site and plant manager career map",
+          "href": "https://www.energy.gov/cmei/systems/career-map-siteplant-manager"
+        },
+        {
+          "label": "BLS electrical and electronics engineers",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "Wage estimates and historical examples",
+      "links": [
+        {
+          "label": "2025 electrical engineer wage estimates",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00"
+        },
+        {
+          "label": "2025 broad manager wage estimates used for wind operations managers",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.09"
+        },
+        {
+          "label": "OEWS wage methodology",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "Pennsylvania electrical engineer position, closed",
+          "href": "https://www.governmentjobs.com/careers/pabureau/jobs/newprint/5519669"
+        },
+        {
+          "label": "Texas electrical engineers 2025 wage table",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00?st=TX"
+        }
+      ]
+    },
+    {
+      "id": "licenses",
+      "title": "Engineering licensing",
+      "links": [
+        {
+          "label": "California Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf"
+        },
+        {
+          "label": "New York engineering licensing",
+          "href": "https://www.op.nysed.gov/professions/engineering/license-requirements"
+        },
+        {
+          "label": "NCEES licensure overview",
+          "href": "https://ncees.org/licensure/"
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Public offshore wind source",
+      "links": [
+        {
+          "label": "DOE offshore wind operations and maintenance roadmap, PDF page 25",
+          "href": "https://www.energy.gov/sites/default/files/2024-05/operations-maintenance-roadmap-us-offshore-wind.pdf#page=25"
+        }
+      ]
+    }
+  ],
+  "desktopExercise": {
+    "sectionTitle": "An offshore equipment question and a maintenance window",
+    "summary": "Choose one paper-only track. This fictional record is not permission to operate, repair or release equipment.",
+    "publicLinksHeading": "Public material: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "DOE offshore wind operations and maintenance roadmap, section 3, PDF page 25",
+        "href": "https://www.energy.gov/sites/default/files/2024-05/operations-maintenance-roadmap-us-offshore-wind.pdf#page=25",
+        "note": "Read the discussion of turbine components, balance-of-plant equipment and offshore replacement costs."
+      }
+    ],
+    "factSummaryHeading": "Fictional record card: ",
+    "factSummarySegments": [
+      {
+        "text": "DOE’s offshore wind roadmap explains that a wind plant includes turbines and balance-of-plant equipment that delivers generated power to the grid. It notes that replacing some large components offshore can involve heavy-lift vessels, labor and lost revenue from associated downtime. The source does not establish the condition, failure cause or cost for a particular fictional project."
+      },
+      {
+        "text": "A fictional site report W-21 identifies an electrical equipment concern but contains no diagnosis or verified equipment status. The operations calendar shows a proposed work window, but crew availability and any required vessel arrangements remain unconfirmed. The project assigns the electrical lead to receive engineering questions and the site operations lead to receive scheduling questions. No one has approved a return to service. In this exercise the electrical lead reviews technical questions, the operations lead reviews scheduling, and neither lead is given authority to release equipment."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Electrical engineering handoff",
+      "instruction": "Identify the reported equipment question, one missing technical input and the appropriate recipient. Explain why the roadmap’s general description cannot prove the actual condition of W-21. Do not specify a repair or approve operation."
+    },
+    "taskB": {
+      "title": "Track B: Operations planning handoff",
+      "instruction": "Identify two logistical or cost items raised by the source or fictional calendar and one unresolved scheduling input. Route the open question to the operations lead without claiming a vessel is required for this particular component."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Pass both common checks and both checks for the chosen track.",
+    "rubricItems": [
+      "Common: Label W-21 and its calendar as fictional; do not invent a diagnosis, condition or approval.",
+      "Common: Send the question to the assigned lead without authorizing physical work or operation.",
+      "Track A: Identify the electrical concern and a missing technical input without inferring actual condition from the roadmap.",
+      "Track A: Explain the relationship between turbine equipment and balance-of-plant delivery to the grid.",
+      "Track B: Identify two source-supported logistical or cost considerations without asserting they necessarily apply to W-21.",
+      "Track B: Identify an unconfirmed crew or vessel scheduling input and route it to the operations lead."
+    ],
+    "sampleAnswerALabel": "Engineering note: ",
+    "sampleAnswerA": "W-21 and its calendar are fictional. The report identifies an electrical concern, but neither diagnosis nor verified condition is supplied. I would send the electrical lead a request for the equipment identifier and relevant drawing. DOE describes turbines and balance-of-plant equipment that delivers generated power to the grid; that general description does not establish W-21’s status. The calendar does not prove crew availability. I do not authorize physical work, operation or return to service.",
+    "sampleAnswerBLabel": "Operations note: ",
+    "sampleAnswerB": "W-21 and its calendar are fictional; the equipment concern is not a diagnosis or verified condition. DOE identifies labor and lost revenue from downtime as considerations for some offshore replacements, and also discusses heavy-lift vessels for some components. None proves that W-21 requires a vessel. The proposed calendar leaves crew and vessel availability unconfirmed, so I would send that scheduling question to the site operations lead. This note does not approve physical work, operation or return to service."
+  }
+}

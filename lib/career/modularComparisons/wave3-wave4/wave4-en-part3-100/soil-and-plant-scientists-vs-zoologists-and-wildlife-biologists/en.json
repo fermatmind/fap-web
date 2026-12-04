@@ -1,0 +1,601 @@
+{
+  "pairId": "soil-and-plant-scientists-vs-zoologists-and-wildlife-biologists",
+  "locale": "en",
+  "title": "Soil and Plant Scientists vs. Wildlife Biologists: Study the Ground or the Animals?",
+  "description": "Compare soil and plant scientists with zoologists and wildlife biologists through fieldwork, pay, qualifications and a salt-marsh monitoring exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A restored marsh is covered in plants, and birds are using it. Would you rather explain the vegetation and the ground beneath it, or document which animals were observed and how the survey was conducted?\n\nSoil and plant scientists investigate soils, vegetation and the conditions affecting plant growth. Zoologists and wildlife biologists investigate animals and their relationships with habitats. The two can contribute different evidence to the same project, but neither job title automatically gives a person authority to approve a management decision. Farm research, habitat restoration and ecological consulting can all offer different versions of this work.",
+    "roleA": {
+      "badgeTitle": "Soil and Plant Scientists",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Soil scientist, plant scientist",
+      "keywords": "Soil sampling, vegetation cover, soil map unit"
+    },
+    "roleB": {
+      "badgeTitle": "Zoologists and Wildlife Biologists",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Zoologist, wildlife biologist",
+      "keywords": "Animal observations, habitat, survey effort"
+    },
+    "interviewBoundaryTitle": "Ask what your work would produce",
+    "interviewBoundaryQuestions": [
+      "Would I analyze soil and vegetation data, collect samples, or support a larger study?",
+      "Would I plan animal surveys, record observations, analyze existing data, or assist another researcher?"
+    ],
+    "riasecBoundaryNote": "Holland labels describe work interests. They do not establish competence, licensing eligibility or a hiring outcome."
+  },
+  "topology": {
+    "title": "One marsh, two questions",
+    "summary": "A vegetation record and an animal observation record need different context before they can be discussed together.",
+    "ariaLabel": "Three soil and plant steps and three wildlife steps meet at a shared marsh monitoring report.",
+    "leftZoneTitle": "Soil and vegetation",
+    "leftSteps": [
+      {
+        "title": "Locate",
+        "detail": "Identify the site, transect and quadrat."
+      },
+      {
+        "title": "Describe",
+        "detail": "Record vegetation cover and its measurement method."
+      },
+      {
+        "title": "Explain",
+        "detail": "Hand over the vegetation summary with its limits."
+      }
+    ],
+    "centerZoneTitle": "Shared habitat",
+    "upperBridge": {
+      "title": "Location",
+      "line1": "Restoration site",
+      "line2": "Reference site"
+    },
+    "lowerBridge": {
+      "title": "Context",
+      "line1": "Dates and methods",
+      "line2": "Questions for review"
+    },
+    "rightZoneTitle": "Wildlife",
+    "rightSteps": [
+      {
+        "title": "Observe",
+        "detail": "Identify the survey and animals recorded."
+      },
+      {
+        "title": "Check effort",
+        "detail": "Preserve the number and duration of visits."
+      },
+      {
+        "title": "Explain",
+        "detail": "Hand over observations without claiming unique animals."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the field notes",
+    "summary": "Both paths use evidence from living systems, but they differ in the observations, decisions and records they emphasize.",
+    "roleAColumn": "Soil and plant scientists",
+    "roleBColumn": "Zoologists and wildlife biologists",
+    "expandButtonLabel": "Show 3 more rows: conditions, entry and authority",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core work and deliverable",
+        "roleA": "A soil or plant scientist can investigate how soil properties, vegetation and management relate to plant growth. A useful deliverable may be a set of soil observations, a vegetation analysis or a research report that states where and how the measurements were made. In agricultural research the question may concern crops; in restoration it may concern a habitat and its site conditions. Do not assume that every plant scientist routinely performs soil surveys.",
+        "roleB": "A zoologist or wildlife biologist investigates animals, their behavior, populations or relationships with their environment. A deliverable may be an animal survey summary or analysis of habitat use. It should explain the survey method and what the records can support. A list of observations is not automatically a count of unique animals, and a local survey is not a complete inventory of all wildlife at a site.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and project settings",
+        "roleA": "Agricultural research, government programs, universities and environmental consulting offer different possible settings. A research project may focus on plant growth; a restoration assignment may require a site history and vegetation records. Ask whether the role is attached to a seasonal project, ongoing research or client-funded work, and whether time is divided among field observations, laboratory work and reporting.",
+        "roleB": "Wildlife work can be found in government, research and consulting settings. A position could focus on a species, a habitat or a monitoring program. Ask which animals and places are covered, whether work continues outside the field season, and how much of the assignment involves surveys, data analysis and writing. One job posting cannot establish how frequently any schedule occurs across the occupation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and records",
+        "roleA": "A vegetation survey can use a transect to organize locations and quadrats to define observation areas. A soil map unit can give background about mapped soils, while actual soil sampling answers a separate site question. At Bar Beach, the historical report tabulates quadrats and mean vegetation cover. Ask what methods, data checks and laboratory resources the employer actually uses rather than assuming one tool defines every job.",
+        "roleB": "An animal survey can use a point count, a species list, a clock and a record of survey effort. The historical Bar Beach report describes timed observations and records weather and tide conditions. A wildlife scientist must understand what the protocol included and excluded before comparing numbers. Ask what identification skills, survey methods and data tools the position requires, and what training is provided.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "Shared decisions and review",
+        "roleA": "The soil or plant specialist can provide site identifiers, vegetation methods and measurements to a colleague. A cover percentage is not by itself a measure of soil health, nor does it establish why animals appeared at a site. In a project, ask who checks the data, who interprets the results and who has authority to approve a final recommendation.",
+        "roleB": "The wildlife specialist can provide the animal observations, survey duration and limits. Before joining the records, the team needs to understand whether the sites and periods are comparable. A simulated handoff is useful practice, but it does not prove that the historical Bar Beach project employed these exact job titles or followed the imagined approval process.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and real costs",
+        "roleA": "Field assignments can mean travel, outdoor weather, uneven ground and work scheduled around a growing season. Laboratory or desk work can involve careful data entry and repetitive quality checks. Ask about the physical requirements, travel reimbursement, field schedules and how much time goes to analysis and writing. Someone who loves plants may still dislike the work if the actual assignment offers little independent research.",
+        "roleB": "Wildlife fieldwork can involve outdoor conditions, travel, early or irregular hours and repeated observations with few animals detected. Some positions also require extended analysis and report writing. Ask whether work is seasonal, where fieldwork takes place, how travel is paid and what happens between surveys. Enjoying animals is not the same as enjoying a long survey or checking an incomplete dataset.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and transition",
+        "roleA": "A relevant bachelor's degree can provide an entry route, while research responsibilities and employers may require additional study or experience. Compare the actual coursework, field skills and supervision described in each posting. A plant-science degree and experience with vegetation records can be useful starting points for habitat work, but they do not automatically establish expertise in animal identification or wildlife survey design.",
+        "roleB": "A bachelor's degree can be an entry route for wildlife work. Some roles require graduate study, and leading independent research can require a doctorate. Moving from wildlife into vegetation work may require learning plant identification, quadrat methods and soil concepts. Ask whether the position offers supervised analysis or consists mainly of short-term field support, and how those experiences count toward the next role.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Licenses and project permissions",
+        "roleA": "State rules can regulate defined soil-science practice. Maine law requires licensure for practice within the statutory scope unless an exemption applies. North Carolina's soil scientist board publishes a licensing route and qualifications. Neither example means every person with a plant-science job title needs a soil license. Compare the actual duties, location and current agency guidance.",
+        "roleB": "A wildlife job title alone does not identify the permissions needed for a specific study. Species, location and whether a project handles or collects wildlife can change the question. Ask the project lead which permissions and training cover the assigned work. A desk-based review of an existing public report does not authorize fieldwork, capture or collection.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A shared marsh report, two simulated notes",
+    "summary": "The historic evidence is real; the handoff and decision roles below are invented for practice.",
+    "triggerLabel": "Historical report and simulated assignment: ",
+    "triggerBody": "The Bar Beach year-one report compares a restoration site with a reference site. Table 2 reports mean total vegetation cover of 83.9% and 83.0%. Table 5 reports 44 and 6 bird observations across nine visits in 2004. Each site was observed for 20 minutes per visit. Imagine a project lead asks a soil and plant scientist and a wildlife biologist to prepare separate paper notes before the team discusses the report.",
+    "triggerCaveat": "The report describes a historical study. The two job assignments, project lead and review process are simulated. The exercise does not authorize access, sampling, wildlife handling or a management action.",
+    "rows": [
+      {
+        "stage": "Vegetation note",
+        "roleLabel": "Soil and plant scientist",
+        "tone": "roleA",
+        "verifiedFacts": "Mean total cover was 83.9% at the restoration site and 83.0% at the reference site, a difference of 0.9 percentage point.",
+        "openGaps": "The cover comparison alone does not establish soil condition, a later trend or the cause of the bird observations.",
+        "actionAndApproval": "In this simulation, the soil and plant scientist sends the source-labeled cover note to the wildlife biologist. The simulated project lead may approve wording of a paper summary; no field action is authorized."
+      },
+      {
+        "stage": "Bird observation note",
+        "roleLabel": "Zoologist or wildlife biologist",
+        "tone": "roleB",
+        "verifiedFacts": "The report gives 44 and 6 observations and rounded means of 4.9 and 0.7 per visit, with nine 20-minute observations at each site.",
+        "openGaps": "An animal may have been observed more than once. Detection and habitat differences limit the interpretation; the table cannot establish vegetation as the cause.",
+        "actionAndApproval": "The wildlife biologist adds observation effort and limits to the same paper summary and returns it to the simulated lead. If the lead approves the wording, a designated records analyst attaches the approved summary; no wildlife handling or fieldwork follows."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Acceptance of the paper handoff",
+    "recoveryAcceptanceCriteria": "The simulated analyst records the lead's approval and attaches the reviewed summary. Check that both site labels, cover values, bird observation totals, survey effort and open questions remain distinct. This closes a paper review, not a real management action.",
+    "defenseLayerNote": "A similar total plant cover does not establish similar plant composition, soil conditions or animal populations."
+  },
+  "payAndCerts": {
+    "title": "Compare wages, education costs and state scope",
+    "summary": "National wage distributions describe employee groups; an actual offer depends on its paid time and terms.",
+    "salaryHeading": "The national distributions overlap",
+    "salaryBody": "The May 2025 soil and plant scientist median was $78,850, while the wildlife biologist median was $76,780. The wildlife 75th percentile of $96,100 exceeds the soil and plant median, so the median comparison does not determine an individual's offer. In 10th, 25th, median, 75th and 90th percentile order, annual estimates were $48,680, $61,660, $78,850, $103,740 and $138,120 for soil and plant scientists; and $49,100, $61,180, $76,780, $96,100 and $126,440 for zoologists and wildlife biologists. These OEWS estimates describe covered wage-and-salary employees and exclude self-employed income, overtime premiums and employer benefit costs.\n\nTwo specific government examples illustrate different roles and grades, not paired offers. A USDA State Soil Scientist announcement in West Virginia lists GS-13 annual pay of $106,437–$138,370 for a position directing a state technical soil-services program. An Alaska Wildlife Biologist 1/2 posting lists $27.46–$31.54 per hour for a supervised role including habitat assessment and wildlife data work. Qualifications, location and recruitment dates differ. Compare the offer's guaranteed pay, paid hours and months, benefits, travel and contingent payments; ask how responsibility and experience enter the actual grade and review.\n\nCompare same-location offers with similar responsibility by calculating guaranteed base over the paid hours and months in each written offer. List variable field or travel payments, employee benefit costs and unpaid gaps separately. For illustration, $60,000 over 2,080 paid hours is about $28.85 per hour; the same base over 2,340 hours is about $25.64, before premiums. Those invented figures do not determine overtime eligibility. Compare education costs and borrowing separately, and ask whether paid training leads to reviewed core research rather than indefinite support work.",
+    "certs": [
+      {
+        "name": "Maine soil scientist licensure",
+        "officialScope": "Maine Title 32, section 4903 addresses licensure for the statutory practice of soil science and contains exceptions.",
+        "workplaceBoundary": "The statutory definition and exemptions matter. A plant-science title alone does not establish that the law applies.",
+        "verificationTips": "Compare the exact duties and current law with the state board's guidance.",
+        "officialLinks": [
+          {
+            "label": "Maine Title 32, section 4903",
+            "href": "https://legislature.maine.gov/statutes/32/title32sec4903.html",
+            "note": "Defined practice and exceptions."
+          }
+        ]
+      },
+      {
+        "name": "North Carolina soil scientist licensing",
+        "officialScope": "The North Carolina soil scientist licensing board publishes information about its licensing route and qualifications.",
+        "workplaceBoundary": "Licensing depends on defined practice and applicable rules; it is not a blanket credential for every wildlife or plant role.",
+        "verificationTips": "Check the board's current requirements and ask about the specific duties and any exemption.",
+        "officialLinks": [
+          {
+            "label": "North Carolina soil scientist board",
+            "href": "https://ncblss.wordpress.ncsu.edu/get-licensed/",
+            "note": "Board licensing information."
+          }
+        ]
+      },
+      {
+        "name": "Wildlife project permissions",
+        "officialScope": "USFWS describes a federal scientific collecting permit for covered migratory-bird collection, transport or possession, with a listed exception for wholly observational work without take.",
+        "workplaceBoundary": "That federal exception does not settle state, site or other species requirements. An occupational title or desk exercise does not authorize contact or collection.",
+        "verificationTips": "Ask the project lead which current federal and state permissions cover the assigned activity.",
+        "officialLinks": [
+          {
+            "label": "USFWS migratory bird scientific collecting",
+            "href": "https://www.fws.gov/service/3-200-7-migratory-bird-and-eagle-scientific-collecting",
+            "note": "Federal scope and listed observational exception; check current rules and other permissions."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the offer and the work",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay",
+        "question": "How many paid months and hours are guaranteed, and which payments are conditional?"
+      },
+      {
+        "label": "Training",
+        "question": "What supervised field, laboratory or analytical work will I learn?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who reviews the findings and which duties require a license or project permission?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate activities from working conditions",
+    "summary": "Use these prompts to investigate the role. They are not a score or a hiring test.",
+    "skillsHeading": "Activities to explore",
+    "skillsOptions": [
+      {
+        "id": "plants",
+        "label": "Interpret vegetation records",
+        "summary": "A plant-focused assignment may ask you to understand locations, quadrats and cover estimates. Practice preserving site labels and units before drawing a conclusion. Ask who checks the measurements and whether the job includes fieldwork, analysis or both.",
+        "interviewQuestions": [
+          "What vegetation methods and review process does the team use?"
+        ]
+      },
+      {
+        "id": "wildlife",
+        "label": "Interpret animal observations",
+        "summary": "A wildlife assignment may involve identifying animals, recording observations or analyzing existing surveys. The duration and conditions of a survey are part of the evidence. Ask how new staff learn the method and how uncertain identification is documented.",
+        "interviewQuestions": [
+          "How are survey effort and uncertain observations recorded?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Explain evidence to another specialist",
+        "summary": "Both paths require a clear distinction between a measurement and a conclusion. A short note that identifies a site, source and open question can help another team member use the data without claiming more than it shows.",
+        "interviewQuestions": [
+          "Who reviews the analysis before the team makes a recommendation?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "season",
+        "label": "Field season and paid months",
+        "summary": "A position tied to a field season can have a different income pattern from a year-round role. Ask about the guaranteed dates, paid preparation and reporting time, travel and the work available after the survey ends.",
+        "interviewQuestions": [
+          "What paid work is available outside the field season?"
+        ]
+      },
+      {
+        "id": "environment",
+        "label": "Field and desk balance",
+        "summary": "Weather, travel, uneven ground and long observation periods may matter alongside laboratory or desk work. Ask for the actual conditions and accommodations rather than assuming a job title guarantees a particular balance.",
+        "interviewQuestions": [
+          "How much time is spent outdoors, in a laboratory and writing reports?"
+        ]
+      },
+      {
+        "id": "progress",
+        "label": "Supervision and development",
+        "summary": "A first role can provide valuable experience when the worker receives feedback and understands how records are used. Ask what decisions a new employee can make, who reviews their work and what education or experience is needed for the next level.",
+        "interviewQuestions": [
+          "How does supervised work develop into responsibility for analysis?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What will I produce, who reviews it and what work conditions should I expect?"
+    ],
+    "crossTrackNote": "Site records and clear data handoffs transfer between tracks; species identification, soil expertise and legal authority do not transfer automatically.",
+    "offlinePrintHint": "Write one question about paid field time and one about who reviews the final analysis."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read one marsh, choose one evidence note",
+    "summary": "Choose one five-minute paper-only track. Use the historical report and the offline facts below. Do not visit the site, collect samples, handle wildlife or make a real management decision.",
+    "publicLinksHeading": "Historical report: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Bar Beach salt-marsh monitoring report",
+        "href": "https://www.cerc.usgs.gov/orda_docs/DocHandler.ashx?ID=352&task=get",
+        "note": "Table 2 is PDF page 10, printed page 6; Table 5 and survey method are PDF page 18, printed page 14."
+      }
+    ],
+    "factSummaryHeading": "Offline evidence card: ",
+    "factSummary": "Table 2 reports mean total vegetation cover of 83.9% at the restoration site and 83.0% at the reference site. Table 5 reports 44 and 6 bird observations, respectively, with rounded means of 4.9 and 0.7 per observation. In 2004 an observer visited each site nine times, spending 20 minutes at each site per visit. An animal may have been observed more than once. The historical study is real; the following assignment and project lead are simulated. The lead asks both specialists for a paper note before discussing the report. Neither note approves a field visit or a management action.",
+    "taskA": {
+      "title": "Track A: Vegetation note",
+      "instruction": "Calculate the difference in mean total cover in percentage points. Address the wildlife colleague and simulated project lead. State the two site values, one relevant limit and one question the team should examine before interpreting the bird observations."
+    },
+    "taskB": {
+      "title": "Track B: Wildlife note",
+      "instruction": "State the two observation totals and rounded means. Calculate the total observation time at each site across the nine visits. Address the vegetation colleague and simulated project lead, and explain why the records do not establish unique animal totals or a vegetation cause."
+    },
+    "rubricTitle": "Check the common items and your selected track",
+    "rubricPassRule": "Meet both common checks and both checks for the selected track.",
+    "rubricItems": [
+      "Common: Identify the restoration and reference sites and address both named recipients.",
+      "Common: Treat the handoff as simulated and claim no field or management approval.",
+      "Track A: State 83.9% and 83.0% and calculate a 0.9 percentage-point difference.",
+      "Track A: Identify a limit and ask a question before linking vegetation to bird observations.",
+      "Track B: State 44 and 6 observations, means of 4.9 and 0.7, and 180 minutes at each site.",
+      "Track B: Explain that observations can repeat individuals and cannot establish a vegetation cause."
+    ],
+    "sampleAnswerALabel": "Vegetation note: ",
+    "sampleAnswerA": "Wildlife colleague and simulated project lead: Table 2 reports mean total vegetation cover of 83.9% at the restoration site and 83.0% at the reference site, a difference of 0.9 percentage point. Total cover does not describe all differences in plant composition or soil conditions. Before relating it to the bird observations, what survey and habitat differences should the team consider? This is a simulated paper handoff, not approval for fieldwork or a management change.",
+    "sampleAnswerBLabel": "Wildlife note: ",
+    "sampleAnswerB": "Vegetation colleague and simulated project lead: Table 5 reports 44 bird observations at the restoration site and 6 at the reference site, with rounded means of 4.9 and 0.7 per observation. Nine visits of 20 minutes give 180 minutes at each site. An animal may have been counted on more than one visit, and these observations cannot establish that vegetation caused the difference. This simulated note authorizes no fieldwork or management change."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use the tool that fits the question you are trying to answer.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Soil and Plant Scientists",
+        "href": "/en/career/jobs/soil-and-plant-scientists"
+      },
+      {
+        "label": "Zoologists and Wildlife Biologists",
+        "href": "/en/career/jobs/zoologists-and-wildlife-biologists"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore the work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on the work conditions you prefer.",
+        "purposeHint": "Use when work structure matters.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Look at another pair of occupations.",
+        "purposeHint": "Use when another direction interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Record questions and next actions.",
+        "purposeHint": "Use before an interview or research conversation.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between these careers?",
+      "answer": "Soil and plant scientists investigate soils, vegetation and plant growth; zoologists and wildlife biologists investigate animals and their relationships with habitats. A restoration project can need both perspectives, but the assigned tasks and review authority depend on the project."
+    },
+    {
+      "id": "degree",
+      "question": "Do both jobs require graduate school?",
+      "answer": "Not for every entry role. A relevant bachelor's degree can be an entry route, while some research and specialist positions require graduate study. Wildlife research leadership can require a doctorate. Compare the actual posting and the responsibilities you want."
+    },
+    {
+      "id": "wages",
+      "question": "Which occupation has the higher national median wage?",
+      "answer": "In May 2025, the national employee median was $78,850 for soil and plant scientists and $76,780 for zoologists and wildlife biologists. The distributions overlap: the wildlife 75th percentile was $96,100. These figures do not predict a particular offer or assign experience levels to percentiles."
+    },
+    {
+      "id": "offer",
+      "question": "How should I compare pay and progression?",
+      "answer": "Compare guaranteed base, paid months and hours, then separate benefits, travel and conditional payments. Ask how the employer grades education, experience and research responsibility, and whether paid training leads to reviewed core work instead of indefinite support. A seasonal schedule changes annual cash: in a hypothetical example, $4,000 per month for nine paid months is $36,000; twelve paid months at the same rate is $48,000. Neither figure includes benefits or predicts a particular offer."
+    },
+    {
+      "id": "education-cost",
+      "question": "How can I compare the early cost of study and work?",
+      "answer": "For illustration, four study years each with $15,000 wages plus one $42,000 work year yield $102,000; after $40,000 net tuition, $62,000 remains. Five paid years at $40,000 less $2,000 in fees yield $198,000, a $136,000 difference under invented assumptions. This predicts neither occupation and excludes taxes and living costs. If borrowing, separate loan proceeds from wages, include payments and show remaining debt."
+    },
+    {
+      "id": "license",
+      "question": "Does every soil or wildlife job require a license?",
+      "answer": "No single occupational title answers that question. Maine regulates defined soil-science practice subject to exceptions, and North Carolina publishes soil scientist licensing requirements. Wildlife project permissions depend on the activity, species and jurisdiction. Check the exact duties and current authority before undertaking regulated work."
+    },
+    {
+      "id": "birds",
+      "question": "Do similar vegetation percentages mean similar bird populations?",
+      "answer": "No. At Bar Beach, mean total cover and bird observations were different measures collected for a particular historical study. The observations can include repeated animals, and the figures alone do not establish a population size or show that vegetation caused the bird difference."
+    },
+    {
+      "id": "ai",
+      "question": "What can software and AI assist with in 2026?",
+      "answer": "Microsoft describes Copilot in Excel features that summarize workbook data and suggest formulas or trends. An employer-approved tool may assist with permitted non-sensitive records, but a person must verify site labels, survey effort, units and source values. It cannot establish unique animals, a causal relationship or permission for fieldwork. Do not upload restricted data to an unapproved tool."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and national wages",
+      "links": [
+        {
+          "label": "O*NET soil and plant scientists",
+          "href": "https://www.onetonline.org/link/summary/19-1013.00",
+          "note": "Occupational tasks."
+        },
+        {
+          "label": "O*NET zoologists and wildlife biologists",
+          "href": "https://www.onetonline.org/link/summary/19-1023.00",
+          "note": "Occupational tasks."
+        },
+        {
+          "label": "Soil and plant scientist national wages",
+          "href": "https://www.onetonline.org/link/localwages/19-1013.00",
+          "note": "May 2025 national employee percentiles."
+        },
+        {
+          "label": "Wildlife biologist national wages",
+          "href": "https://www.onetonline.org/link/localwages/19-1023.00",
+          "note": "May 2025 national employee percentiles."
+        },
+        {
+          "label": "BLS agricultural and food scientists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/agricultural-and-food-scientists.htm",
+          "note": "Education and occupational context."
+        },
+        {
+          "label": "BLS zoologists and wildlife biologists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/zoologists-and-wildlife-biologists.htm",
+          "note": "Education and occupational context."
+        },
+        {
+          "label": "Microsoft Copilot in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel",
+          "note": "Vendor description; verify outputs and employer authorization."
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "State soil-science examples",
+      "links": [
+        {
+          "label": "Maine Title 32, section 4903",
+          "href": "https://legislature.maine.gov/statutes/32/title32sec4903.html",
+          "note": "Defined practice and exceptions."
+        },
+        {
+          "label": "North Carolina soil scientist board",
+          "href": "https://ncblss.wordpress.ncsu.edu/get-licensed/",
+          "note": "Licensing route and qualifications."
+        },
+        {
+          "label": "USFWS migratory-bird scientific collecting",
+          "href": "https://www.fws.gov/service/3-200-7-migratory-bird-and-eagle-scientific-collecting",
+          "note": "Federal permit scope and listed observational exception."
+        }
+      ]
+    },
+    {
+      "id": "marsh",
+      "title": "Historical monitoring report",
+      "links": [
+        {
+          "label": "Bar Beach year-one monitoring report",
+          "href": "https://www.cerc.usgs.gov/orda_docs/DocHandler.ashx?ID=352&task=get",
+          "note": "Table 2: PDF page 10; Table 5 and bird-survey method: PDF page 18."
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Portfolio references",
+      "requiresPlugin": "thirtyDay",
+      "links": [
+        {
+          "label": "Bar Beach year-one monitoring report",
+          "href": "https://www.cerc.usgs.gov/orda_docs/DocHandler.ashx?ID=352&task=get",
+          "note": "Historical vegetation and bird tables."
+        },
+        {
+          "label": "O*NET soil and plant scientists",
+          "href": "https://www.onetonline.org/link/summary/19-1013.00",
+          "note": "Soil and plant occupational tasks."
+        },
+        {
+          "label": "O*NET zoologists and wildlife biologists",
+          "href": "https://www.onetonline.org/link/summary/19-1023.00",
+          "note": "Wildlife occupational tasks."
+        }
+      ]
+    },
+    {
+      "id": "employer-examples",
+      "title": "Government position examples",
+      "links": [
+        {
+          "label": "USDA State Soil Scientist announcement",
+          "href": "https://www.usajobs.gov/job/894070900",
+          "note": "GS-13 state program leadership example; terms and availability may change."
+        },
+        {
+          "label": "Alaska Wildlife Biologist 1/2 posting",
+          "href": "https://www.governmentjobs.com/careers/alaska/jobs/newprint/5412061",
+          "note": "Specific state position and advertised hourly range; recruitment may have closed."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build a four-week evidence portfolio",
+    "summary": "Choose one track. Use the historical report and occupational profile to build paper-only work. Do not visit the site, collect samples, contact or handle wildlife, or present the work as an authorized project.",
+    "tracks": [
+      {
+        "id": "soil-plants",
+        "title": "Soil and vegetation track",
+        "badge": "Vegetation",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET soil and plant scientist profile and Bar Beach Table 2 on PDF page 10. Create a one-page data dictionary defining site, transect, quadrat, vegetation category and mean total cover. Completion: identify the historical source and distinguish an observed cover value from a soil measurement."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Transcribe the quadrat counts for all ten Table 2 transects. Calculate 40 quadrats across restoration transects 1–7 and 10 across reference transects 8–10. Completion: show the addition, retain both site labels and explain why the number of quadrats is not a count of independent projects."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the Table 2 mean rows to compare the two vegetation categories: 83.4% versus 71.5% excluding Phragmites, and 0.5% versus 11.5% Phragmites cover. Create a labeled two-site comparison. Completion: preserve the category definitions and avoid treating similar total cover as identical plant composition."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a one-page simulated handoff containing your source, quadrat-count check and category comparison. Identify one question about soil or site history that the table does not answer. Completion: distinguish historical observations from the simulated recipient and state that no new soil sampling or site work was performed."
+          }
+        ]
+      },
+      {
+        "id": "wildlife",
+        "title": "Wildlife observation track",
+        "badge": "Wildlife",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET wildlife profile and the Bar Beach bird-survey method on PDF page 18. Create a method card recording nine visits, the 2004 survey period, 20 minutes at each site per visit, and the conditions noted by the observer. Completion: distinguish survey effort from the number of animals."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "From Table 5, transcribe the reported species-richness values of 8 at the restoration site and 5 at the reference site. Make a two-column source table with the report's site labels. Completion: explain that species richness is a count of recorded species, not a count of individual animals."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use Table 5 to compare red-winged blackbird observations: 15 at the restoration site and 0 at the reference site. Create a labeled chart and a note that an observation may repeat an individual. Completion: identify the historical survey period and avoid describing the figures as a current population census."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a simulated report note combining your method card, species-richness table and one-species chart. Include two limitations about detection, repeat observations or site comparability. Completion: identify the simulated reviewer and state that the portfolio involved no site visit, animal contact, collection or real management decision."
+          }
+        ]
+      }
+    ]
+  }
+}

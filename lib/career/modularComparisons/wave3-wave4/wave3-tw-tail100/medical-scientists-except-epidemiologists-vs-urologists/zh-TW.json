@@ -1,0 +1,586 @@
+{
+  "pairId": "medical-scientists-except-epidemiologists-vs-urologists",
+  "locale": "zh-TW",
+  "title": "生醫研究人員 vs 泌尿科醫師：你想研究一群人的證據，還是對眼前這位病人的照護負責？",
+  "shortTitle": "生醫研究人員 vs 泌尿科醫師",
+  "description": "用臺灣醫師法、泌尿科專科訓練及研究聘任，比較生醫研究與泌尿科醫師的交付、資格、薪酬與工時。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "病人問回診紀錄怎麼查，研究團隊正好要做一份成組摘要。泌尿科醫師要對這位病人的照護和病歷負責，生醫研究人員要先確定哪些資料獲准用來回答研究問題。喜歡讀證據、定研究問題和解釋長期結果，先看生醫研究。願意經過完整醫師及專科訓練，並在門診、住院及團隊工作中承擔個別病人責任，才往泌尿科。醫師可以同時做研究，但照護、受試資料與研究輸出各有權責。",
+    "roleA": {
+      "badgeTitle": "生醫研究人員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "生醫研究員、轉譯研究、生醫研究助理、院內研究",
+      "keywords": "研究計畫、人體研究法、IRB、資料治理"
+    },
+    "roleB": {
+      "badgeTitle": "泌尿科醫師",
+      "riasecLabel": "何倫 ISR",
+      "aliases": "泌尿科住院醫師、泌尿科專科醫師、泌尿部、泌尿科主治醫師",
+      "keywords": "醫師證書、執業登記、病歷、一般醫學訓練、專科甄審"
+    },
+    "interviewBoundaryTitle": "面試時核清研究及照護的責任在哪",
+    "interviewBoundaryQuestions": [
+      "生醫職可以共同定研究問題嗎？何種公開成果或去識別紀錄能看出帶訓做到哪裡？",
+      "住院醫師的輪訓、病歷、交班與指導由誰核？合格後要符合哪些院內權限？"
+    ],
+    "riasecBoundaryNote": "何倫碼依本站興趣向量前三項排列，適合拿來探索工作活動。資格、受聘與可獨立承擔的工作另按規定及實際分工確認。"
+  },
+  "topology": {
+    "title": "同一機構的照護與研究，各走自己的交付",
+    "summary": "照護資料在必要與授權範圍使用，醫師看個案照護、交辦及病歷。研究端核准目的、資料版次和公開範圍後，以成組證據回答問題。需要補證時各找自己的權責窗口。",
+    "ariaLabel": "生醫研究人員與泌尿科醫師的分工",
+    "leftZoneTitle": "生醫研究人員",
+    "leftSteps": [
+      {
+        "title": "訂研究問題與結果",
+        "detail": "確認群體、領域與研究用途"
+      },
+      {
+        "title": "核資料使用範圍",
+        "detail": "找 IRB 與管理者的適用門檻"
+      },
+      {
+        "title": "解釋可公開證據",
+        "detail": "版本、限制及核可範圍"
+      }
+    ],
+    "centerZoneTitle": "交接",
+    "upperBridge": {
+      "title": "只提供核准範圍",
+      "line1": "准許的用途與版次",
+      "line2": "原始病歷留在權限內"
+    },
+    "lowerBridge": {
+      "title": "回報需查的欄位",
+      "line1": "研究限制與資料證據",
+      "line2": "不更動照護決定"
+    },
+    "rightZoneTitle": "泌尿科醫師",
+    "rightSteps": [
+      {
+        "title": "看個別照護責任",
+        "detail": "依病歷與院內分工核查"
+      },
+      {
+        "title": "保留回覆及交班",
+        "detail": "清楚註明實際負責者"
+      },
+      {
+        "title": "處理正式病歷",
+        "detail": "依醫師與機構授權更新"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "研究、生醫轉譯、泌尿照護的八個差異",
+    "summary": "從成果及責任看兩條路。與醫院合作的研究可能使用受控資料；主治醫師也可有教學和研究任務。是否為主要責任，要看聘任與實際權限。",
+    "roleAColumn": "生醫研究人員",
+    "roleBColumn": "泌尿科醫師",
+    "expandButtonLabel": "展開三列",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "id": "row-0",
+        "dimension": "做完要交什麼",
+        "roleA": "研究計畫、資料字典、分析及說明文件。科學問題能答到哪裡，要說清知道的事、資料的時間和能反駁結論的情況。",
+        "roleB": "門診、住院或手術相關工作交正式病歷和院內照護紀錄，按級別分工。要讓接手者知道已處理、尚待確認及由哪位醫師負責。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-1",
+        "dimension": "研究機構與醫院",
+        "roleA": "生醫研究人員在學研機構可做疾病、跨領域技術或資料證據，作品交給主持人、合作團隊或審查讀者。成果可能是資料釋讀、研究簡報或論文。",
+        "roleB": "醫院泌尿科需按院內分工負責門診、住院和團隊工作。成為主責前須受適當訓練與督導；值勤時涉及的人員及工作須查該院。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "產業生醫與診所",
+        "roleA": "產業生醫可依產品、量測或研究問題梳理證據，向研究及其他部門交付可查結論。要分職缺偏研究設計還是資料整理與品質。",
+        "roleB": "診所或門診型工作較集中在門診及後續照護，與大型醫院的輪值、教學和手術安排不同。比較時需分開聘僱與自行開業，以及實際場域權限。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "院內研究與專科培育",
+        "roleA": "可能在醫院研究部門與醫師協作，核研究設計、週期、資料與審查。研究者未必是醫師，角色由研究計畫、聘任及授權決定。",
+        "roleB": "住院醫師依訓練制度與認定計畫工作，具專科身分另有甄審。即使同時做學術研究，診療受醫師執業與院內權限約束。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "誰批准與簽署",
+        "roleA": "主持人只有在適用研究規則與資料授權內決定研究用途；倫理及機構審查職責另有範圍。研究助理的資料整理不能代表審查通過。",
+        "roleB": "醫師依醫師法和機構分工執業，病歷及診療相關事項受相應規定。受訓與獲專科證書是不同階段；實際醫事工作還要核院內授權。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "一線工具",
+        "roleA": "研究計畫、IRB 文件、資料科學中心的使用規則、資料字典及可重跑的分析。用版本紀錄說明為何有些欄位不應輸出。",
+        "roleB": "醫院資訊系統、電子病歷、院內交班和專科訓練紀錄。資訊顯示及提醒只輔助查核，執業、病歷及照護責任仍由有權者承擔。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-6",
+        "dimension": "由學校走到職缺",
+        "roleA": "部分研究助理可用學士或碩士申請，博士後及獨立研究另有所需學位與成果。要從協助資料走到主責研究，也要累積報告及合作經驗。",
+        "roleB": "依法符合醫師考試及領證、執業要求後查一般醫學訓練，再依適用規定在認定的醫院接受泌尿科訓練及專科甄審。受訓職缺另核當期條件。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "研究需要面對長等待、論文及計畫期限、無法回答原題與續聘空窗；不是喜歡科學知識就會喜歡查資料和改稿。",
+        "roleB": "訓練期間可能有夜間或假日交班、團隊工作、長時間專注及照護責任。接觸病人及家屬也有情緒負荷，需要知道指導及值勤分工。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "個案要正式回覆，研究團隊能拿同一份記錄嗎？",
+    "summary": "情境模擬：院內照護的查詢與研究摘要同時出現。研究團隊的資料單還有一個欄位待核，原病歷另由醫療端查。",
+    "triggerLabel": "有一筆研究欄位尚未授權：",
+    "triggerBody": "系統有兩份文件及不同的用途說明。醫療端留照護記錄，研究端只有已核准的彙整；並沒有書面核定可直接取原始個案資料。",
+    "triggerCaveat": "全程用代碼和自訂文件狀態，不根據病歷或任何臨床內容作判斷。真實資料依醫師和機構各自的法定及授權流程。",
+    "rows": [
+      {
+        "stage": "辨可用研究資料",
+        "roleLabel": "生醫研究人員",
+        "tone": "roleA",
+        "verifiedFacts": "主持人收到的摘要已有適用欄位清單。",
+        "openGaps": "另需的個案欄沒有用途變更許可。",
+        "actionAndApproval": "生醫研究員保留狀態，向主持人及資料管理人確認需要、權限及合宜資料來源。"
+      },
+      {
+        "stage": "辨照護文件的用途",
+        "roleLabel": "泌尿科醫師",
+        "tone": "roleB",
+        "verifiedFacts": "醫療人員可依工作權責查照護識別及文件狀態。",
+        "openGaps": "研究用途不從醫療端查得到，不因同一機構而推定。",
+        "actionAndApproval": "經指定醫事流程確認照護文件，授權承辦走正式病歷窗口，不送研究端原始文件。"
+      },
+      {
+        "stage": "各自保留結案證據",
+        "roleLabel": "研究主持人、資料管理人與醫療權責窗口",
+        "tone": "roleA",
+        "verifiedFacts": "兩份文件有分開的負責人、版次及目的。",
+        "openGaps": "主持人未核範圍前，摘要不加敏感欄。",
+        "actionAndApproval": "研究負責窗口核用途、資料管理人依規處理；醫師或院內權責者依分工確認照護記錄。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎麼確認沒有把同一份資料用錯了？",
+    "recoveryAcceptanceCriteria": "研究端能指出核准用途、資料版與排除理由；醫療端能回查照護記錄的授權和後續窗口。若有核准異動，兩邊各自留時間與資料範圍，而不把一條線的決定當成另一條線的授權。",
+    "defenseLayerNote": "病人照護回覆及研究公開各有資料責任，檔案狀態相近也要按用途辨認。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資背景與兩條訓練路徑",
+    "summary": "正式表有「醫師」及生命科學相關廣組，但不能把醫師平均當泌尿科，或把廣組當學校研究員的報價。",
+    "salaryHeading": "用全時受僱的相關列觀察，再算真正的時間和責任",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3「醫師」為 114 年 7 月平均經常性薪資新臺幣 180,007 元、113 年全年在職者平均薪資所得 249.7 萬元；表 18 醫療保健業子欄同名職類為 180,010 元、249.7 萬元。表 3「生命科學及生物科技專業人員（含生態環境）」為 62,095 元、85.5 萬元，表 15 研究發展服務業為 67,705 元、93.6 萬元。相同調查市場、月份、年期和幣別，但沒有泌尿科或生醫研究人員的精確職名，不可相減當薪資差。大專、公部門部分工作排除，受僱調查也不等於開業收入。\n\n研究受僱可有本薪、職務津貼、計畫聘期和成果績效。醫院住院醫師、專任醫師、診所受僱的本薪、輪班或值勤、專科職級、個別考核與實際給付可能不同。若考慮自行開業，要把診所的營業額、營運成本與個人可得分開；研究計畫經費也不是個人薪資。\n\n先把同城同責任層級的書面條件折算為保證年額，按各自確定發放期數分列。另比契約或受訓階段、實際值勤及教學研究工時，加上醫學訓練及計畫空窗造成的現金流差。對跨職涯的人，每年實際能做的工作和誰提供指導也列入。",
+    "certs": [
+      {
+        "name": "醫師證書及執業登記",
+        "officialScope": "依醫師法具考試資格、考試及格並領有醫師證書，執業依所在地主管機關登記及執業執照辦理。",
+        "workplaceBoundary": "醫師身分、院內分工、受訓階段及可獨立做的各項工作須依規定另核。生醫研究學位不取代醫師資格。",
+        "verificationTips": "查考選部及主管機關要求，再核醫院的當期招募與指導制度。",
+        "officialLinks": [
+          {
+            "label": "醫師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020001"
+          },
+          {
+            "label": "臺大醫院泌尿部 115 學年住院醫師甄選樣本",
+            "href": "https://www.ntuh.gov.tw/ckfinder_file/ntuh/files/20251118%E6%B3%8C%E5%B0%BF%E9%83%A8_115%E5%AD%B8%E5%B9%B4_R1%284%29.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "name": "泌尿科專科醫師與認定訓練",
+        "officialScope": "泌尿科是法定分科。一般進路先完成適用的一般醫學訓練，再在主管機關認定的訓練醫院完成專科訓練，符合條件參加甄審，合格後申請證書；法規另有適用例外。",
+        "workplaceBoundary": "專科證書有期限。就職後門診、住院、手術及教學依院內權限，不能由職稱推可獨立工作。",
+        "verificationTips": "核訓練計畫認定基準、當年醫院訓練容量及甄審原則。",
+        "officialLinks": [
+          {
+            "label": "專科醫師分科及甄審辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020028"
+          },
+          {
+            "label": "衛福部泌尿科專科醫師訓練計畫認定基準",
+            "href": "https://www.mohw.gov.tw/dl-87647-c4707657-ba02-4e8e-91e2-e3321e54cc1a.html#page=1"
+          },
+          {
+            "label": "臺大醫院泌尿部 115 學年住院醫師甄選樣本",
+            "href": "https://www.ntuh.gov.tw/ckfinder_file/ntuh/files/20251118%E6%B3%8C%E5%B0%BF%E9%83%A8_115%E5%AD%B8%E5%B9%B4_R1%284%29.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "name": "人體研究倫理與資料治理",
+        "officialScope": "符合人體研究法的計畫查審查、同意及公告例外；資料申請另看資料管理規定。",
+        "workplaceBoundary": "研究聘任與取用資料、跨用途使用或發布都分開。研究者不透過計畫取得臨床執業。",
+        "verificationTips": "核生醫聘任、主持人和資料權責人，帶公開資料作品面試。",
+        "officialLinks": [
+          {
+            "label": "人體研究法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020176"
+          },
+          {
+            "label": "衛福部資料科學中心申請資格與文件",
+            "href": "https://dep.mohw.gov.tw/DOS/cp-5146-59303-113.html"
+          },
+          {
+            "label": "中研院生物醫學科學研究所用人樣本",
+            "href": "https://www.sinica.edu.tw/tw/recruitment_content/53/12010"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "用五年路徑和實際成果核任用",
+    "interviewChecklistQuestions": [
+      {
+        "label": "責任深度",
+        "question": "研究助理會有研究設計和資料主責嗎？誰審證據？"
+      },
+      {
+        "label": "受訓歷程",
+        "question": "醫院招募的訓練配置、資料權與交班怎麼查？"
+      },
+      {
+        "label": "報酬和工時",
+        "question": "聘期、輪值、指導時間及可獨立工作階段分別怎麼算？"
+      },
+      {
+        "label": "院內協作",
+        "question": "哪一步轉研究或回醫療端，由誰核用途與履歷成果？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你願意追研究限制，或長期照護與值勤？",
+    "summary": "技能與條件分開。先挑你能持續投入的責任，再看已具資格和須受訓的事項。",
+    "skillsHeading": "技能｜你想做好哪種交付？",
+    "skillsOptions": [
+      {
+        "id": "skills-0",
+        "track": "roleA",
+        "label": "寫可查的健康問題",
+        "summary": "找對象、時間及結果。",
+        "interviewQuestions": [
+          "要負責哪段研究設計？"
+        ]
+      },
+      {
+        "id": "skills-1",
+        "track": "roleA",
+        "label": "列資料用途範圍",
+        "summary": "明白查資料不等於可公開。",
+        "interviewQuestions": [
+          "要向誰申請或會受什麼培訓？"
+        ]
+      },
+      {
+        "id": "skills-2",
+        "track": "roleB",
+        "label": "看懂照護分工",
+        "summary": "按正式受訓要求找到交班及核對人。",
+        "interviewQuestions": [
+          "住院醫師分工及指導怎麼安排？"
+        ]
+      },
+      {
+        "id": "skills-3",
+        "track": "roleB",
+        "label": "說清楚專科訓練路徑",
+        "summary": "依認定計畫掌握學習、甄審與執業。",
+        "interviewQuestions": [
+          "哪種正式訓練文件可以看？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜哪些安排做得久？",
+    "conditionsOptions": [
+      {
+        "id": "terms-0",
+        "track": "roleA",
+        "label": "接受計畫較長",
+        "summary": "不確定何時有可用證據。",
+        "interviewQuestions": [
+          "成果含分析、發表還是支援？"
+        ]
+      },
+      {
+        "id": "terms-1",
+        "track": "roleA",
+        "label": "願意反覆核資料權限",
+        "summary": "接觸人體資料的時段與環境受治理。",
+        "interviewQuestions": [
+          "機構如何支援申請與資料保護？"
+        ]
+      },
+      {
+        "id": "terms-2",
+        "track": "roleB",
+        "label": "承擔輪值與團隊協作",
+        "summary": "照護持續時需有正式交班。",
+        "interviewQuestions": [
+          "夜間和假日如何排？"
+        ]
+      },
+      {
+        "id": "terms-3",
+        "track": "roleB",
+        "label": "接受訓練及考試年期",
+        "summary": "要核學歷、執業、專科及人事安排。",
+        "interviewQuestions": [
+          "受訓後各階段責任怎麼變？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "生醫職可以共同定研究問題嗎？何種公開成果或去識別紀錄能看出帶訓做到哪裡？",
+      "住院醫師的輪訓、病歷、交班與指導由誰核？合格後要符合哪些院內權限？"
+    ],
+    "crossTrackNote": "同時嚮往研究與照護，可查教學醫院的醫師科學家或研究職務。把病人照護、受訓、專科資格與主持計畫四條線分開查，做選擇較明確。",
+    "offlinePrintHint": "列印後在技能與條件各圈一項。去面試前，寫下希望誰用哪份紀錄回答。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜一張研究摘要和一筆照護查詢",
+    "summary": "任選研究或醫療文件一軌，寫四行權責便條。法規提供角色背景，以下代碼、權限、時間及情境均為模擬，無病人資料、手術、診斷或照護操作。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開原件：",
+    "publicLinks": [
+      {
+        "label": "人體研究法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020176"
+      },
+      {
+        "label": "醫師法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020001"
+      }
+    ],
+    "factSummaryHeading": "可離線重做的題面：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：十二月一日，代碼丙五的查詢出現在兩個流程。甲是照護組的正式記錄，乙是已准用的研究彙整。題目尚無同意或正式許可可將甲中的原始個案欄交給研究。"
+      },
+      {
+        "text": "研究卡：乙准用的是成組資料。團隊想另加個案欄，須先交研究主持人及資料管理人查用途，未核前保留乙。"
+      },
+      {
+        "text": "醫療卡：照護文件有查詢單，尚待醫療權責窗口查正式版本。由授權承辦按原流程回覆，甲中的個案資料不送研究。"
+      }
+    ],
+    "rubricTitle": "展開核對條件及雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌。兩個共用點加上所選軌兩點，四點都能在便條找到才完成。",
+    "rubricItems": [
+      "共用：標十二月一日、丙五、甲照護與乙研究。",
+      "共用：沒有額外許可，不送甲的個案欄。",
+      "A軌：研究先用原准用的乙，未加欄。",
+      "A軌：送主持人及資料管理人查用途，再決定。",
+      "B軌：由醫療權責窗口查正式版，照護尚待查。",
+      "B軌：實際回覆由授權承辦，不替研究移轉資料。"
+    ],
+    "taskA": {
+      "title": "A軌｜寫研究使用便條",
+      "instruction": "列案件、兩份文件、核准範圍、想加欄的狀態與核可角色。"
+    },
+    "sampleAnswerALabel": "A軌樣答：",
+    "sampleAnswerA": "十二月一日丙五有甲照護記錄、乙研究彙整；甲的個案欄沒有研究用途許可，不傳送。研究先保留只含獲准成組資料的乙，額外個案欄仍待核，先不加入。將需求交主持人及資料管理人查用途和許可，等核定範圍後再處理。",
+    "taskB": {
+      "title": "B軌｜寫照護文件交接",
+      "instruction": "列案件、兩份文件、正待查的證據，標核查及實際回覆責任。"
+    },
+    "sampleAnswerBLabel": "B軌樣答：",
+    "sampleAnswerB": "十二月一日丙五的甲是照護記錄、乙是研究彙整。沒有額外許可，不將甲的個案欄送研究。照護文件列待查，先交醫療權責窗口查正式版及紀錄狀態，由授權承辦按原流程回覆。保留查詢單及目前狀態，有權責者確認之前維持原版。"
+  },
+  "tools": {
+    "title": "把比較變成一個下一步",
+    "summary": "想探索臨床或研究，先查日常活動與入行條件。準備面試時，選一項要核的資格及成果。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫職業興趣測試 60 題",
+        "tone": "accent",
+        "title": "先整理想多做的活動",
+        "description": "整理喜歡證據、診療場域或團隊溝通的活動。",
+        "purposeHint": "還在探索時使用",
+        "ctaLabel": "開始興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對工作方式與條件",
+        "description": "核願承擔的受訓期限、輪值、研究與獨立責任。",
+        "purposeHint": "有方向但還想理解日常時使用",
+        "ctaLabel": "開始職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "兩個候選",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換一組職業來比",
+        "description": "另比泌尿科和其他專科，或轉譯研究和生物統計。",
+        "purposeHint": "已有另一組選擇時使用",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試提醒",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "記下想核的證據",
+        "description": "把醫師專科路徑或研究資料責任寫進工作表。",
+        "purposeHint": "準備面試或轉職時使用",
+        "ctaLabel": "打開探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "生醫研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/medical-scientists-except-epidemiologists"
+      },
+      {
+        "label": "泌尿科醫師職業檔案",
+        "href": "/zh-TW/career/jobs/urologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "醫院的生醫研究工作也是看診嗎？",
+      "answer": "看聘任的正式責任。研究職可和醫療端合作、整理核准的研究資料，臨床診療則要醫師資格、執業及機構權限。兩種成果可由不同人完成。"
+    },
+    {
+      "id": "qualification",
+      "question": "生醫研究學位能直接成為泌尿科醫師嗎？",
+      "answer": "想走醫師須查考試、領證及執業路徑，後續再按一般醫學訓練、認定專科訓練與甄審。臺大醫院 115 學年度第一年住院醫師甄選樣本也將醫師證書和一般醫學訓練文件分列，現行招考請查新公告。研究學位可支撐科學能力，不能替代醫師或專科認定。"
+    },
+    {
+      "id": "authority",
+      "question": "泌尿科醫師一定會主持研究嗎？",
+      "answer": "依醫院、職位與分工。教學醫院可有研究、照護和教學並行；研究計畫要有合適權責和倫理程序。診所或其他受僱職也有不同任務比例。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "生醫研究和泌尿科怎麼比薪酬？",
+      "answer": "列研究本薪、計畫期、固定津貼及獎金；醫師另列受訓或正式聘任、職務與值勤、績效等，固浮看書面。定級核是否真的獨立管證據、研究計畫或受訓結束可承擔的專科工作，資格是否影響給付。只整理群組或文件維護的研究職要問進核心時間；醫師端查輪訓、監督及可負責的照護範圍。用同城相近層級折算保證年額、固定值勤及額外工時，再比長年訓練或契約空窗。"
+    },
+    {
+      "id": "workday",
+      "question": "怎麼查醫師訓練到哪個階段？",
+      "answer": "先看醫師證書、執業、一般醫學訓練與正式專科訓練是否已完成，最後查專科證書及聘任。住院醫師是受訓及職務階段，院內核能力還要依各院程序。"
+    },
+    {
+      "id": "transition",
+      "question": "研究可以拿醫療端有的所有資料嗎？",
+      "answer": "依計畫目的、適用人體研究規範及資料申請處理。先查是否有可使用範圍與對外輸出條件，照護所用資料不能自動帶入新的研究用途。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年電子病歷整理與 AI 可自動核定研究用途嗎？",
+      "answer": "Power Query 可以整理欄位及版本。個別照護的正式病歷、資料用途及審查仍由授權人員確認；工具可協助查整理後的差異，不能用匯出結果當成授權或臨床決定。任何敏感資訊先按機構程序。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "臺灣薪資統計",
+      "links": [
+        {
+          "label": "勞動部詳細表 3｜正式報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部詳細表 15｜正式報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=142"
+        },
+        {
+          "label": "勞動部詳細表 18｜正式報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=165"
+        }
+      ]
+    },
+    {
+      "id": "law",
+      "title": "醫師執業與專科訓練",
+      "links": [
+        {
+          "label": "醫師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020001"
+        },
+        {
+          "label": "專科醫師分科及甄審辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020028"
+        },
+        {
+          "label": "衛福部泌尿科專科醫師訓練計畫認定基準",
+          "href": "https://www.mohw.gov.tw/dl-87647-c4707657-ba02-4e8e-91e2-e3321e54cc1a.html#page=1"
+        },
+        {
+          "label": "臺大醫院泌尿部 115 學年住院醫師甄選樣本",
+          "href": "https://www.ntuh.gov.tw/ckfinder_file/ntuh/files/20251118%E6%B3%8C%E5%B0%BF%E9%83%A8_115%E5%AD%B8%E5%B9%B4_R1%284%29.pdf#page=1"
+        },
+        {
+          "label": "衛福部專科醫師訓練計畫認定基準總表",
+          "href": "https://dep.mohw.gov.tw/DOMA/cp-2713-77817-106.html"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "title": "生醫研究與資料治理",
+      "links": [
+        {
+          "label": "中研院生物醫學科學研究所用人樣本",
+          "href": "https://www.sinica.edu.tw/tw/recruitment_content/53/12010"
+        },
+        {
+          "label": "中研院生物醫學科學研究所工作機會",
+          "href": "https://www.ibms.sinica.edu.tw/ch/job/jobs.html"
+        },
+        {
+          "label": "人體研究法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020176"
+        },
+        {
+          "label": "衛福部資料科學中心申請資格與文件",
+          "href": "https://dep.mohw.gov.tw/DOS/cp-5146-59303-113.html"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "報表資料原廠說明",
+      "links": [
+        {
+          "label": "Microsoft Power Query 原廠文件",
+          "href": "https://learn.microsoft.com/zh-tw/power-query/power-query-what-is-power-query"
+        },
+        {
+          "label": "R 原廠手冊",
+          "href": "https://cran.r-project.org/doc/manuals/r-release/R-intro.html"
+        }
+      ]
+    }
+  ]
+}

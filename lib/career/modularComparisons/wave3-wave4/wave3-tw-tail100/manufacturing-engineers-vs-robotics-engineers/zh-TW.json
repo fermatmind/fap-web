@@ -1,0 +1,669 @@
+{
+  "pairId": "manufacturing-engineers-vs-robotics-engineers",
+  "locale": "zh-TW",
+  "title": "製造工程師 vs 機器人工程師：末站還在排隊，機器手臂更快有幫助嗎？",
+  "shortTitle": "製造工程師 vs 機器人工程師",
+  "description": "比較臺灣製造工程、工業自動化與機器人系統整合。看整線節拍和機器人工作站的設計驗收、工作代價、薪資與技術資格。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "裝箱手臂已把箱子放好，下一站貼標卻來不及收件。再買一支更快的手臂，若貼標還是同樣速度，最後一站未必出得更快。製造工程師先看整條線的節拍、等待和可出貨數量，機器人工程師則核工作站本身的介面、取放表現與設計驗證。想把多個站點串成穩定生產，適合探索製造工程；想設計工作站並證明它能和上下游配合，可看機器人系統整合。",
+    "roleA": {
+      "badgeTitle": "製造工程師",
+      "riasecLabel": "何倫 RIC",
+      "aliases": "製造工程、智慧生產、產線導入、製程整合。",
+      "keywords": "MES、OEE、工站節拍、產線瓶頸、驗收"
+    },
+    "roleB": {
+      "badgeTitle": "機器人工程師",
+      "riasecLabel": "何倫 RIC",
+      "aliases": "機器人機電整合、工業自動化、機器人系統整合。",
+      "keywords": "PLC、介面表、機器人模擬、FAT、SAT"
+    },
+    "interviewBoundaryTitle": "把職缺名稱換成兩個面試問題",
+    "interviewBoundaryQuestions": [
+      "填報產能改善前，這個團隊會看哪一段等待，如何核實總出貨？",
+      "機器人整合人員做的是工作站設計還是現地驗收？模擬、廠內及現場試驗由誰複核？"
+    ],
+    "riasecBoundaryNote": "何倫碼取六個興趣維度的前三項。可用來分辨喜歡的活動，技能、任用與實作表現各有另外的證據。"
+  },
+  "topology": {
+    "title": "整線產能與工作站能力，先用同一物料對齊",
+    "summary": "把相同料號與工單放在桌上，兩邊先說定 同一件產品怎麼算一次，再各交自己的驗證。",
+    "ariaLabel": "製造工程師與機器人工程師的工作交接",
+    "leftZoneTitle": "製造工程師",
+    "leftSteps": [
+      {
+        "title": "看整線順序",
+        "detail": "了解每站如何收件、停等及交件。對照 MES 紀錄與品質退件，避免速度好看但出貨沒變。"
+      },
+      {
+        "title": "拆上游和下游",
+        "detail": "同一口徑下記加工時間、排隊及重工，先把該補測的站點分清楚。"
+      },
+      {
+        "title": "定整線交付",
+        "detail": "用可追溯報表提交產能、品質及變更後觀察。由製造責任人決定是否採納。"
+      }
+    ],
+    "centerZoneTitle": "同一件貨的交接",
+    "upperBridge": {
+      "title": "產線告知",
+      "line1": "需達成的瓶頸站能力",
+      "line2": "輸送、換線與品質限制"
+    },
+    "lowerBridge": {
+      "title": "設計回覆",
+      "line1": "工作站試驗覆蓋哪些情況",
+      "line2": "逐項列模擬與現地待核"
+    },
+    "rightZoneTitle": "機器人工程師",
+    "rightSteps": [
+      {
+        "title": "定義工作站介面",
+        "detail": "把手臂、夾具、感測和 PLC 控制分成子系統，界定依賴與交件。"
+      },
+      {
+        "title": "建立驗收證據",
+        "detail": "在廠內驗收與現場驗收前，分別整理測試範圍、場地、版本與風險複核。"
+      },
+      {
+        "title": "交出技術邊界",
+        "detail": "說明模擬能支持什麼、哪些條件尚缺，讓設計主管安排適用複核。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "八列看你要為整線還是工作站負責",
+    "summary": "兩邊都有現場和文件工作。先看要交的資料與工作環境，再看入門後何時能承擔設計或整線取捨。",
+    "roleAColumn": "製造工程師",
+    "roleBColumn": "機器人工程師",
+    "expandButtonLabel": "展開其餘 3 列",
+    "collapseButtonLabel": "收合進一步比較",
+    "rows": [
+      {
+        "id": "row-0",
+        "dimension": "主要交付",
+        "roleA": "產線節拍表、製程能力與品質報告、等料及重工原因、量產導入的驗收清單。能說明瓶頸究竟在哪站、節拍如何定義。",
+        "roleB": "工作站需求、機構及控制介面、離線檢視或模擬報告、FAT 廠內驗收與 SAT 現場驗收證據。共同設備按責任釐清待補。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-1",
+        "dimension": "一線工具",
+        "roleA": "MES 工單和過站資料、OEE 設備綜合效率報表、品質紀錄、輸送與流程配置圖。追改善時把量、時間和品質定義一併留存。",
+        "roleB": "PLC 是可程式控制器，控制介面表用來對齊工作站訊號。配置圖、機器人模擬與測試記錄用來說明介面和動作需求。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "雇主與業務週期",
+        "roleA": "工廠內部製造、製程整合、設備導入與承接生產都可能要看全線。產能爬坡、換線或大量新品進站時，需反覆核資料。",
+        "roleB": "設備商、工具機廠、機器人整合商和廠內自動化團隊有設計與導入情境。從需求、廠內驗收到裝機，工作量會跟專案節點走。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "環境與勸退代價",
+        "roleA": "良率或交貨被下游影響時，進度會被現場問題打斷。可能要跨班問資料、在產線和會議室來回，且改善成果仍需等多批觀察。",
+        "roleB": "若需要在客戶廠區裝機，出差、離峰窗口、現場訊息反覆或與工安人員協調都是成本。偏研發的工作也要能接受試驗反覆和進度改期。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "權責與安全",
+        "roleA": "提交整線改動建議與產品放行資料。變更、量產和安全核准依工廠權限，節拍合理不表示可以批准設備或產品放行。",
+        "roleB": "工程師準備設計和設備驗證，安全防護、教育訓練與受訓作業依現行法規及雇主安排；模擬和工程證據應交各自權責人。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "入行證明",
+        "roleA": "機械、工業工程、電機、材料背景可能對應不同工廠；拿一份站點比較或保留待查的批次查核，能證明你理解製造實況。",
+        "roleB": "電機、控制或機構可從工作站介面入門。兩種子系統要能在圖面和需求連起來，其他技能按雇主的開發或整合範圍確認。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-6",
+        "dimension": "下一段工作",
+        "roleA": "從一條線往多線量產、設備導入和工廠配置走。較重要的發展是能說明受影響產品、工時和成本，而非只做畫面標記。",
+        "roleB": "從單一取放工作站延伸至整合整區、設計備援或機器人產品研發；也可長期走產線自動化架構或專案交付。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "成效看什麼",
+        "roleA": "將好品數、排隊、停機、速度和品質分開。不能拿某個站的理想節拍當整線的實際產出。",
+        "roleB": "設備達到單站動作要求，也要核上下游介面及現場條件。廠內驗收記錄不能證明後續安裝一定符合。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "裝箱站模擬提速，整線是否因此過關",
+    "summary": "情境模擬。乙版模擬只縮短裝箱時間，兩版貼標一件都要 18 秒。現場的實際產出和驗收仍待補。",
+    "triggerLabel": "回顧整線驗收：",
+    "triggerBody": "工程端先準備單站模擬資料，製造端計算同一假設下的整線理論能力。設備配置和現場安全資料由權責角色另核。",
+    "triggerCaveat": "以下為單站與整線的紙面比較。現場實際節拍、驗收及運轉由相應授權角色按程序辦理。",
+    "rows": [
+      {
+        "stage": "列瓶頸證據",
+        "roleLabel": "製造工程師",
+        "tone": "roleA",
+        "verifiedFacts": "題設甲版裝箱 12 秒，乙版單站模擬 10 秒；貼標兩版都是 18 秒。",
+        "openGaps": "尚未量到換線、停機及不合格造成的影響。",
+        "actionAndApproval": "製造工程師交節拍上限和前提，產線主管另查停機、換線與實際產出。"
+      },
+      {
+        "stage": "查工作站條件",
+        "roleLabel": "機器人工程師",
+        "tone": "roleB",
+        "verifiedFacts": "新手臂的節拍來自離線模擬，有版次但缺現場驗收紀錄。",
+        "openGaps": "上下游訊號驗收與安全複核狀態未見。",
+        "actionAndApproval": "機器人工程師標明不能延伸到現場，請指定測試窗口補佐證，交整合主管。"
+      },
+      {
+        "stage": "接續品質查核",
+        "roleLabel": "製造工程師",
+        "tone": "roleA",
+        "verifiedFacts": "題設只提供用來比較節拍的數字，未給生產品質或出貨紀錄。",
+        "openGaps": "如通過件比例不同，需另外核抽樣和生產條件。",
+        "actionAndApproval": "製造工程師補記可能影響好品產出的資料，按品質權責交驗收。"
+      },
+      {
+        "stage": "追技術驗收",
+        "roleLabel": "機器人工程師",
+        "tone": "roleB",
+        "verifiedFacts": "乙版只有離線模擬，現場設備配置與相符的驗收紀錄待核。",
+        "openGaps": "待補現場驗收，須能把模擬版次、實際配置和受驗範圍連起來；安全複核另列。",
+        "actionAndApproval": "機器人測試窗口補現場紀錄，整合主管複核技術驗收，安全責任人另核。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "兩份驗證一起才看得到交付全貌",
+    "recoveryAcceptanceCriteria": "整線交料號、節拍定義、出貨與品質資料；工作站交同版介面、廠內／現場驗收、尚缺和安全審核狀態。兩組都寫下一步，但依各自權責做判定。",
+    "defenseLayerNote": "機器人工作站的動作時間只是全線的一段。急著消除排隊時，要先核資料是在比較需求、單站、整線或已完成驗收的實際生產。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資與資格",
+    "summary": "機械與電機都有兩類職缺，薪資表給的是產業和職族參照。",
+    "salaryHeading": "共用寬組查市場，別把職稱各配一個平均",
+    "salaryBody": "勞動部詳細表 3，機械工程師（含造船、輪機、鑄造）為新臺幣 63,098 元，電機、電子工程師為 75,649 元。表 5 在機械設備製造業的同兩發表組為 53,140 元及 61,782 元。是臺灣 114 年 7 月全時受僱員工平均經常性月薪，月份與單位一致。兩個職名在機械或電機都可能出現，沒有各自兩套精確薪資，不能用兩列相減。\n\n製造端的聘書拆本薪、固定日班或輪班津貼、改善或績效獎金；整合商和設備商另核專案交付、駐場、差旅、跨日協調的安排。買方付的裝機或整合契約費包含設備、維護與團隊支出，個人報酬依錄取條件計算。\n\n同城同級逐項用書面給付金額乘保障次數。確認保十四個月是否只以本薪計，績效和出差津貼另估。比較夜間、通勤、跨廠及駐場總時間，再確認製造端定級看獨立承擔哪段驗收，機器人端定級看設計整合或現場交付的責任。",
+    "certs": [
+      {
+        "name": "機械工程技師、電機工程技師",
+        "officialScope": "專技高考有具名類科。依法執行技師業務及簽證的案件，要核科別與執業執照。",
+        "workplaceBoundary": "一般內部產線及設計由雇主分工。法定簽證、內部批准和設備運轉的權限各有門檻。",
+        "verificationTips": "查職缺是否指明法定簽證、獨立設計或現場支援。",
+        "officialLinks": [
+          {
+            "label": "技師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022",
+            "note": "取得技師資格、執業執照與法定簽證分開，適用專業執業。"
+          },
+          {
+            "label": "專技高考技師考試規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=R0040049",
+            "note": "115 年 3 月 30 日修正；機械、電機、電子及造船等具名類科。應考資格另核附表。"
+          }
+        ]
+      },
+      {
+        "name": "機電整合技術士",
+        "officialScope": "勞動部 17000 職類檢定，級別及報考以現行公告為準。",
+        "workplaceBoundary": "可作機構、控制與介面技能證明，實際設備授權和職安訓練仍由雇主辦理。",
+        "verificationTips": "核工作是整合設計、現場驗證或輪班維護，再對照檢定內容。",
+        "officialLinks": [
+          {
+            "label": "技能檢定中心現行技能檢定規範",
+            "href": "https://www.wdasec.gov.tw/News.aspx?Create=1&n=51954D6AB42BECBF&sms=4C9F24535BA50B1F",
+            "note": "核職類 01300 工業配線及 17000 機電整合。應考級別、最新適用版及功用分查。"
+          },
+          {
+            "label": "工業用機器人危害預防標準",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060025",
+            "note": "查雇主義務、特定工作防護與勞工教育訓練。本文練習只讀現成文件。"
+          }
+        ]
+      },
+      {
+        "name": "iPAS 智慧生產工程師",
+        "officialScope": "經濟部具名能力鑑定。報名與考制以當年度資料為準。",
+        "workplaceBoundary": "可補量產、流程與智慧生產的履歷。工作站安全驗收及操作依各業務角色安排。",
+        "verificationTips": "請雇主說明證明屬報考限制、必備能力或任用偏好。",
+        "officialLinks": [
+          {
+            "label": "iPAS 115 年智慧生產工程師能力鑑定簡章",
+            "href": "https://www.ipas.org.tw/api/proxy/uploads/certification_attachment/26de7cfabaa746ec92f6ba8e678e6c9c/115%E5%B9%B4%E5%BA%A6%E6%99%BA%E6%85%A7%E7%94%9F%E7%94%A2%E5%B7%A5%E7%A8%8B%E5%B8%AB%E8%83%BD%E5%8A%9B%E9%91%91%E5%AE%9A%E7%B0%A1%E7%AB%A0%28%E5%88%9D%E3%80%81%E4%B8%AD%E7%B4%9A%29_0410_20260410140827.pdf",
+            "note": "初級、中級，115 年 4 月版。鑑定、報考與雇用授權分開。"
+          },
+          {
+            "label": "iCAP 智慧生產工程師職能基準",
+            "href": "https://icap.wda.gov.tw/File/datum/108003001v2.pdf",
+            "note": "版本 v2，工作任務與工作產出；用於產線、品質、生產規劃和介面辨識。 部分連線可能逾時，試做另附可讀官方材料及離線摘要。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿聘書核清給付與責任",
+    "interviewChecklistQuestions": [
+      {
+        "label": "單站還是整線",
+        "question": "第一次考核看整線產出、工作站證據、專案交期，還是各按比重？"
+      },
+      {
+        "label": "差旅及值勤",
+        "question": "出差、離峰裝機、夜間回應會按日或按次計，書面可否查？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週分別做整線規劃或工作站整合",
+    "summary": "先選一軌。依各週公開資料做合成版次、工作證據及文字規格。不進工廠、不接設備，紙筆與公開文件即可完成。",
+    "tracks": [
+      {
+        "id": "track-0",
+        "title": "製造工程：驗證裝箱線的交付",
+        "badge": "製造工程師",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "用工研院產線數位轉型服務畫一張四站流程圖。各站標作業、上下游和會收到哪些紀錄。複核時能用料號從頭追到末站。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "以勞動部智慧機械職務介紹中的製程工作分工造兩種料號的站別資料表。列件數、時段、品質狀態和限制，請同伴說哪種情況無法一起比較。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "讀 ISA-95 公開概覽後交一張資訊層級對照。以假工單連兩筆站點輸出，說明哪些證明給產線、哪些給管理層。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "用工研院工廠資料分析介紹設計改善前後報告。附件預留實際停機和好品率，驗收時能說明未量測的品質資料如何限制結論。"
+          }
+        ]
+      },
+      {
+        "id": "track-1",
+        "title": "機器人工程：驗收工作站的交付",
+        "badge": "機器人工程師",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "用勞動部機器人工程職務介紹和工研院產線整合資料 畫子系統邊界圖。選三種資料介面，逐一列歸屬、需核紀錄與人員。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "依工研院數位雙生案例寫一頁離線模擬驗證需求，列模擬範圍、兩項未考慮條件與不能替代的現地佐證，不執行軟體。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "比對工業用機器人危害預防標準的角色與雇主責任，交一張安全文件索引。寫角色、適用範圍與需補件，不設計現場防護。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "參考機器人整合與產線公開案例，交一份廠內和現場驗收差異卡。每邊各列兩種必需佐證與版次，特別標出一項未能跨場使用的資料。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "這些技能可先試，工作條件可先問",
+    "summary": "技能和可接受的工作條件各記一欄。先挑一項做小樣，再拿遇到的具體情況去核實職缺。",
+    "skillsHeading": "我想練的技能",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "label": "練節拍與等料分欄",
+        "summary": "找一段自造流程，列各站加工時間和排隊時間，不加總成單站速度。",
+        "interviewQuestions": [
+          "新人能核 MES 站點及放行紀錄嗎？"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "skill-1",
+        "label": "練介面對照",
+        "summary": "畫手臂、夾具、上下游設備三個方塊，標需交換哪類訊息和各自誰驗收。",
+        "interviewQuestions": [
+          "工作站設計如何交設備與產線？"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "skill-2",
+        "label": "練報告適用範圍",
+        "summary": "拿模擬、廠內試驗、現地驗收三種文件，各寫可支持哪一結論。",
+        "interviewQuestions": [
+          "驗收證據有異版時，會和哪些人複核？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我可接受的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "condition-0",
+        "label": "接受量產打斷排程",
+        "summary": "先核試產週、量產週和異常處理週的投入時間。",
+        "interviewQuestions": [
+          "要跟幾條線或幾個班別？"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "condition-1",
+        "label": "接受用戶場地規範",
+        "summary": "核出差、工安訓練及晚間施工時段是否在可承擔範圍。",
+        "interviewQuestions": [
+          "一年會安排多長的現場支援或待命？"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "condition-2",
+        "label": "接受反覆修改",
+        "summary": "考量一個介面變動可能要重新比對多份文件。",
+        "interviewQuestions": [
+          "變更說定後，誰追每次決策和返工時數？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "填報產能改善前，這個團隊會看哪一段等待，如何核實總出貨？",
+      "機器人整合人員做的是工作站設計還是現地驗收？模擬、廠內及現場試驗由誰複核？"
+    ],
+    "crossTrackNote": "兩欄分開比較。看完職缺再確認哪些技能可在工作中累積，哪些條件影響你長期投入。",
+    "offlinePrintHint": "把選中的技能、工作條件和面試後拿到的證據寫在同一張紙。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：裝箱快兩秒，整線改進了嗎",
+    "summary": "任選一軌做五分鐘。讀公開職能文件的工作分工後，直接用離線題面交一張備查卡。資料全是情境合成，無需能操作機台。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開參考文件：",
+    "publicLinks": [
+      {
+        "label": "勞動部智慧機械職業訓練及職務介紹",
+        "href": "https://course.taiwanjobs.gov.tw/about/introduction?folkName=%E6%99%BA%E6%85%A7%E6%A9%9F%E6%A2%B0&nid=9fea0d9a-2391-48ab-b2de-5238c9a89549",
+        "note": "製程改善、機器人工程和技術技能列表。職缺由各雇主定義，不是強制職務資格。"
+      },
+      {
+        "label": "工研院全場域數位單元互動系統技術",
+        "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=13_content&MmmID=1036233405427625204&SiteID=1&Trt_idx=11108",
+        "note": "數位單元及產線場景整合的技術說明。"
+      }
+    ],
+    "factSummaryHeading": "桌面題面：",
+    "factSummary": "官方資料摘要：勞動部的智慧機械資料分列製程規劃與機器人工程；工研院全場域技術是公開的產線與設備整合案例。\n\n情境模擬：箱件工單 P22，甲版裝箱十二秒一件，貼標十八秒一件。乙版裝箱模擬十秒一件；貼標未改，仍十八秒。題設每站單件流、無平行站，只比較穩定工作且無停機時的節拍上限。未給實際現場驗收及安全複核。產線主管複核整線結果；機器人測試窗口補現場紀錄，整合主管複核技術驗收，安全責任人另外複核安全資料。",
+    "taskA": {
+      "title": "A 軌｜算整線理論節拍",
+      "instruction": "保留 P22、兩版秒數與題設假設。列兩版整線慢站及理論每小時最大件數，寫清楚還要看哪些實際資料，轉整合主管追驗收。"
+    },
+    "taskB": {
+      "title": "B 軌｜寫單站證據邊界",
+      "instruction": "保留 P22 及甲乙版。指出乙僅模擬，列缺現場與安全紀錄、誰要補或複核。交產線主管續看整線，不替實際產量背書。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，完成共用兩項和本軌兩項即可。",
+    "rubricItems": [
+      "共用：P22，甲裝箱十二秒，乙模擬十秒，貼標兩版皆十八秒。",
+      "共用：分清理論、模擬和實際，寫明另一軌接手角色。",
+      "A軌：貼標是慢站，兩版理論每小時兩百件（以三千六百秒除以十八）。",
+      "A軌：說明沒有平行站且不計停機，產線主管複核。",
+      "B軌：乙版僅模擬，缺現場驗收和安全複核紀錄。",
+      "B軌：機器人測試窗口補、整合主管核技術驗收，安全責任人另核。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "P22，甲裝箱 12 秒／件，乙模擬 10 秒／件，貼標兩版皆 18 秒／件，都是整線瓶頸。單件流、穩定運作、無平行站且不計停機時，3,600 ÷ 18＝每小時 200 件的理論上限。產線主管複核實際停機與產出；現場驗收待補，由整合主管追；安全資料由安全責任人另核。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "工單 P22 的裝箱甲版十二秒，乙版模擬十秒，貼標均十八秒。乙未附現場驗收與安全複核。請機器人測試窗口補現場紀錄，整合主管核技術驗收，安全責任人另核。產線主管續查整線，模擬先留在設計證據欄，目前仍等現場佐證，不把這筆計成整線實際產量。"
+  },
+  "tools": {
+    "title": "挑一個工具，把下一步做完",
+    "summary": "依自己現在的求職階段選用。",
+    "cards": [
+      {
+        "id": "interest",
+        "badge": "方向未定",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "找出想多做的工作活動",
+        "description": "用六個興趣面向和三字碼整理你願意反覆做的活動，再對照兩邊的日常交付。",
+        "purposeHint": "還在找方向。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work",
+        "badge": "核工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleA",
+        "title": "確認在乎的工作條件",
+        "description": "用工作活動、工作方式和工作條件題目整理偏好，再拿一條去問實際班表和工作分工。",
+        "purposeHint": "對工作有興趣，想核日常。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "已有兩個方向",
+        "meta": "雙職業對比",
+        "tone": "roleB",
+        "title": "把另一對職缺放在一起看",
+        "description": "從目前的兩個候選出發，比較日常工作與投入，再找一項條件核查。",
+        "purposeHint": "眼前另有兩個方向。",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "保留行動",
+        "meta": "職業興趣工作表",
+        "tone": "neutral",
+        "title": "留下求職查證紀錄",
+        "description": "整理一件想看的產出、一項想問的工作條件和下一個驗證時間。",
+        "purposeHint": "已有一項需要查證。",
+        "ctaLabel": "打開職業興趣工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "分別讀兩份職業檔案",
+    "profileLinks": [
+      {
+        "label": "製造工程師職業檔案",
+        "href": "/zh-TW/career/jobs/manufacturing-engineers"
+      },
+      {
+        "label": "機器人工程師職業檔案",
+        "href": "/zh-TW/career/jobs/robotics-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-0",
+      "question": "製造工程和機器人工程，哪個方向要先會寫控制程式？",
+      "answer": "若職缺要求機器人工作站整合或控制驗證，程式與介面能力重要。若工作重心是產線品質和工序安排，先會讀製造資料、理解流程，之後再按職缺補控制。"
+    },
+    {
+      "id": "faq-1",
+      "question": "兩個工程職的薪酬結構怎麼換算？",
+      "answer": "固定月薪與保證年終先核基數，製造端另看班別、績效，整合端另看專案、駐場、離峰給付和差旅，固浮比依書面。看承擔整線驗收或獨立整合是否影響定級。只做表格登錄、跟著運送設備的職缺，要查是否能接觸核心交付。同城同級列保證年額、浮動估算及交通、夜間和出差總時間。"
+    },
+    {
+      "id": "faq-2",
+      "question": "2026 年模擬工具能驗收機器人或整條線嗎？",
+      "answer": "離線工具可比較設備設計方案、候選節拍與可能的干涉，工研院數位雙生案例說明虛實對照如何用於研發。現地介面、安全複核與實際品質仍須用相應證據，並由有權人員確認。"
+    },
+    {
+      "id": "faq-3",
+      "question": "沒有技師證書，可以面試機器人工程嗎？",
+      "answer": "一般內部工程或整合職依雇主甄選，若工作包含法定技師簽證，才依案核技師類科與有效執業資格。機電整合技術士可作技能證明，安全訓練及工作授權另行確認。"
+    },
+    {
+      "id": "faq-4",
+      "question": "裝機工程師和廠內工程師的作息怎麼比較？",
+      "answer": "做客戶現場導入先看出差、入場時段和是否要待命，廠內製造工作則核輪班、量產異常與假日生產。先問遇到驗收延後時，下班時間和接手角色如何安排。"
+    },
+    {
+      "id": "faq-5",
+      "question": "兩職轉行可以拿同一個作品嗎？",
+      "answer": "可以共用同一個物料場景，但作品要投對重點。製造方向交全線節拍與品質核對，機器人方向交工作站介面和驗收證據。兩者都要標明自己負責的部分。"
+    },
+    {
+      "id": "faq-6",
+      "question": "招募說製造自動化，何時算混合職？",
+      "answer": "若同時負責製造流程與工站整合，請逐一釐清預期交出哪些文件、誰複核現場驗收、班表與績效如何分配。選能累積你想要的那一種決策責任。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "group-0",
+      "title": "臺灣統計",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查統計結果",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/",
+          "note": "115 年 5 月 29 日發布；調查方法、全時受僱母體、114 年 7 月月薪與 113 年全年所得分列。"
+        },
+        {
+          "label": "勞動部詳細表 3：全體按職類分",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "印刷頁 6–11。機械工程師列 19、電機電子工程師列 26、電機電子技術員列 75、機械技術員列 78、船舶艙面水手列 231、數理工程及地球科學研究人員列 9。"
+        },
+        {
+          "label": "勞動部詳細表 5：製造業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods",
+          "note": "按電子零組件、機械設備、其他運輸工具及其零件等行業讀表；各列都保留寬組。"
+        }
+      ]
+    },
+    {
+      "id": "group-1",
+      "title": "製造、控制與產線",
+      "links": [
+        {
+          "label": "iCAP 智慧生產工程師職能基準",
+          "href": "https://icap.wda.gov.tw/File/datum/108003001v2.pdf",
+          "note": "版本 v2，工作任務與工作產出；用於產線、品質、生產規劃和介面辨識。 部分連線可能逾時，試做另附可讀官方材料及離線摘要。"
+        },
+        {
+          "label": "台積電人才招募與職涯介紹",
+          "href": "https://www.tsmc.com/static/chinese/careers/index.htm",
+          "note": "半導體製程整合、研發與製造分工的雇主說明。不能推所有工廠的工作比例。"
+        },
+        {
+          "label": "工研院產線數位轉型應用服務模組",
+          "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=13_content&MmmID=1036233405427625204&SiteID=1&Trt_idx=6274",
+          "note": "工廠資料採集、資訊傳遞與生產改善場景；產量無法外推。"
+        },
+        {
+          "label": "工研院工業大數據智能分析與管理系統",
+          "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=13_content&MmmID=1036233405427625204&SiteID=1&Trt_idx=5980",
+          "note": "公開技術案展示監測及分析；沒有宣告跨廠效益。"
+        },
+        {
+          "label": "ISA-95 企業與控制系統整合標準入口",
+          "href": "https://www.isa.org/standards-and-publications/isa-standards/isa-95-standard",
+          "note": "製造營運與企業、控制資料的角色。只用公開概覽。"
+        },
+        {
+          "label": "勞動部智慧機械職業訓練及職務介紹",
+          "href": "https://course.taiwanjobs.gov.tw/about/introduction?folkName=%E6%99%BA%E6%85%A7%E6%A9%9F%E6%A2%B0&nid=9fea0d9a-2391-48ab-b2de-5238c9a89549",
+          "note": "製程改善、機器人工程和技術技能列表。職缺由各雇主定義，不是強制職務資格。"
+        }
+      ]
+    },
+    {
+      "id": "group-2",
+      "title": "機器人整合與工作安全",
+      "links": [
+        {
+          "label": "iCAP 機器人機電整合工程師職能基準 v5",
+          "href": "https://icap.wda.gov.tw/File/datum/101005002v5.pdf",
+          "note": "標示 SET2151-002v5，動力、傳動、感測、電控子系統設計整合驗證。 部分連線可能逾時，試做另附可讀官方材料及離線摘要。"
+        },
+        {
+          "label": "iCAP 機器人機電整合工程師職能入口",
+          "href": "https://icap.wda.gov.tw/ap/resources_datum_list_detail.php?I=SET2151-002v5",
+          "note": "職能基準識別及適用工作。職能描述與法定執照不同。 部分連線可能逾時，試做另附可讀官方材料及離線摘要。"
+        },
+        {
+          "label": "工業用機器人危害預防標準",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060025",
+          "note": "查雇主義務、特定工作防護與勞工教育訓練。本文練習只讀現成文件。"
+        },
+        {
+          "label": "全國技能競賽機電整合職種",
+          "href": "https://worldskillstw.wdasec.gov.tw/about/adaptive-testing",
+          "note": "機構、PLC、圖說與團隊分工。競賽準備對應技能，非設備或人員授權。 部分連線可能逾時，試做另附可讀官方材料及離線摘要。"
+        },
+        {
+          "label": "工研院基於數位雙生的智慧機器人大腦研發",
+          "href": "https://jictcms.itri.org.tw/xcdoc/cont?sid=0P360540229745651004&sq=&xsmsid=0M236556470056558161",
+          "note": "臺灣工研院虛實整合研發例；數位模擬須另做部署與現地驗證。"
+        },
+        {
+          "label": "工研院全場域數位單元互動系統技術",
+          "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=13_content&MmmID=1036233405427625204&SiteID=1&Trt_idx=11108",
+          "note": "數位單元及產線場景整合的技術說明。"
+        },
+        {
+          "label": "工研院機器人與控制器技術示例",
+          "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=13_content&MmmID=1036233405427625204&SiteID=1&Trt_idx=5868",
+          "note": "控制器與設備整合實例，不用於現場操作。"
+        },
+        {
+          "label": "勞動部機械設備器具安全標準沿革",
+          "href": "https://laws.mol.gov.tw/FLAW/FLAWDAT07.aspx?id=FL015046",
+          "note": "機械設備器具安全標準沿革與現行法規連結；設備依其適用範圍另查，不將標準直接當作個人授權。"
+        },
+        {
+          "label": "ISA-62381:2026／IEC 62381:2024 官方預覽",
+          "href": "https://www.isa.org/getmedia/06672241-0e0c-442b-af8a-d22dcda61ba2/ANSI-ISA-62381-2011-IEC-62381-Modified-Preview.pdf",
+          "note": "FAT 是工廠驗收測試，SAT 是現場驗收測試。取製程自動化標準的通行詞義，不推為所有臺灣產線法規。"
+        }
+      ]
+    },
+    {
+      "id": "group-3",
+      "title": "證照與職能",
+      "links": [
+        {
+          "label": "技師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022",
+          "note": "取得技師資格、執業執照與法定簽證分開，適用專業執業。"
+        },
+        {
+          "label": "專技高考技師考試規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=R0040049",
+          "note": "115 年 3 月 30 日修正；機械、電機、電子及造船等具名類科。應考資格另核附表。"
+        },
+        {
+          "label": "技能檢定中心現行技能檢定規範",
+          "href": "https://www.wdasec.gov.tw/News.aspx?Create=1&n=51954D6AB42BECBF&sms=4C9F24535BA50B1F",
+          "note": "核職類 01300 工業配線及 17000 機電整合。應考級別、最新適用版及功用分查。"
+        },
+        {
+          "label": "iPAS 115 年智慧生產工程師能力鑑定簡章",
+          "href": "https://www.ipas.org.tw/api/proxy/uploads/certification_attachment/26de7cfabaa746ec92f6ba8e678e6c9c/115%E5%B9%B4%E5%BA%A6%E6%99%BA%E6%85%A7%E7%94%9F%E7%94%A2%E5%B7%A5%E7%A8%8B%E5%B8%AB%E8%83%BD%E5%8A%9B%E9%91%91%E5%AE%9A%E7%B0%A1%E7%AB%A0%28%E5%88%9D%E3%80%81%E4%B8%AD%E7%B4%9A%29_0410_20260410140827.pdf",
+          "note": "初級、中級，115 年 4 月版。鑑定、報考與雇用授權分開。"
+        },
+        {
+          "label": "技能檢定中心 115 年 17000 與 01300 開辦例",
+          "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=CA85DA96A4E3C796&s=7134285DBD66871E&sms=E5CBABCA05395724",
+          "note": "115-01-28 公告，丙級機電整合與工業配線職類具名樣本；全國報考與級別回正式規範。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,592 @@
+{
+  "hero": {
+    "directAnswer": "When a conference tour loses access to one gallery, the event planner coordinates the program change and the tour guide checks what the group can actually visit. The planner needs a revised run of show and a decision on what participants should hear about the afternoon schedule. The guide needs a route they can actually lead, with a credible headcount and meeting point. If you like resolving dependencies across a whole event, start with planning. If you prefer interpreting a place in real time with a group in front of you, try guiding.",
+    "roleA": {
+      "badgeTitle": "Event Planner",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Conference Planner, Meeting Planner",
+      "keywords": "Run of show, attendee app, venue services"
+    },
+    "roleB": {
+      "badgeTitle": "Tour Guide",
+      "riasecLabel": "Holland SEA",
+      "aliases": "Museum Guide, Sightseeing Guide",
+      "keywords": "Interpretation, route brief, group headcount"
+    },
+    "interviewBoundaryTitle": "Ask which decisions come with the job",
+    "interviewBoundaryQuestions": [
+      "Which parts of the program, vendor budgets and attendee messages would I own?",
+      "How much of this job is route interpretation, group oversight or managing bookings across several trips?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe work interests. Use venue experience, role requirements and separate work samples to assess readiness."
+  },
+  "topology": {
+    "title": "A gallery closure creates two kinds of work",
+    "summary": "The venue confirms its available route. The guide works out what the visit can deliver. The planner reconciles it with the wider event and gets the approved version to participants.",
+    "ariaLabel": "Conference route and schedule coordination",
+    "leftZoneTitle": "Event planning",
+    "leftSteps": [
+      {
+        "title": "Find the fixed commitments",
+        "detail": "Open the current run of show. Check the mandatory start time, the handoff to a session lead and the services that must be in place first."
+      },
+      {
+        "title": "Check the new option against the clock",
+        "detail": "Ask for duration, participant capacity and transfer time. Account for participants whose access depends on a specific route or service."
+      },
+      {
+        "title": "Publish the approved change",
+        "detail": "Secure the named event lead's decision. Align the attendee app, signs, registration staff briefing and any affected vendor instructions."
+      }
+    ],
+    "centerZoneTitle": "Conference gallery visit",
+    "upperBridge": {
+      "title": "Planning handoff",
+      "line1": "Confirmed next checkpoint and notice owner",
+      "line2": "Versioned schedule for staff and participants"
+    },
+    "lowerBridge": {
+      "title": "Guiding handoff",
+      "line1": "Approved route, headcount and time estimate",
+      "line2": "Clear instructions to the group"
+    },
+    "rightZoneTitle": "Leading the visit",
+    "rightSteps": [
+      {
+        "title": "Confirm the venue's terms",
+        "detail": "Ask venue staff about open rooms, occupancy limits, access route and meeting location before announcing a change."
+      },
+      {
+        "title": "Revise the interpretation",
+        "detail": "Build a visit around what the group can see. Preserve clear directions, one worthwhile interpretive stop and time for the handoff."
+      },
+      {
+        "title": "Report arrival and open questions",
+        "detail": "Pass the actual count and any route issues to the next checkpoint. Which message goes into the conference program remains a separate decision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "The job you own when plans change",
+    "summary": "Compare the tangible output, the work pressure and the kind of judgment each employer needs.",
+    "roleAColumn": "Event Planner",
+    "roleBColumn": "Tour Guide",
+    "expandButtonLabel": "Show 3 more rows",
+    "collapseButtonLabel": "Hide 3 rows",
+    "rows": [
+      {
+        "id": "primary-output",
+        "dimension": "Primary output",
+        "roleA": "A usable run of show, service and staffing arrangements, and consistent attendee information. A conference planner may own the whole program or one area such as registration.",
+        "roleB": "An interpreted visit with a workable path, group handoffs and timely notice of obstacles. A museum guide, sightseeing guide and travel escort can have different duties.",
+        "defaultVisible": true
+      },
+      {
+        "id": "frontline-tools",
+        "dimension": "Frontline tools",
+        "roleA": "An agenda, speaker grid, venue diagram, registration data and event platform such as Cvent keep commitments visible. Materials need owners and revision times so an old copy cannot silently become the program.",
+        "roleB": "A route map, accessible entrance notes, group manifest and interpretive outline help keep the group together. A venue briefing may give instructions the guide needs to relay before entering.",
+        "defaultVisible": true
+      },
+      {
+        "id": "pressure-and-tradeoffs",
+        "dimension": "Pressure and tradeoffs",
+        "roleA": "A change can affect venue staff, signage, interpreters, transport, speakers and the next room. Budget and timing pressure can land at once. Long setup windows and evening teardown can make the calendar uneven.",
+        "roleB": "You may repeat a route several times with short paid preparation windows. Weather, noise, standing, questions and route closures change the work quickly. Some employers have uneven tour volumes or seasonal bookings.",
+        "defaultVisible": true
+      },
+      {
+        "id": "decision-authority",
+        "dimension": "Decision authority",
+        "roleA": "The planner proposes and coordinates alternative schedules. The contract owner or event lead decides changes outside delegated authority. Venue staff control which spaces and services are available.",
+        "roleB": "The guide chooses how to tell the story and can adapt timing within assigned limits. Venue staff control access and group limits. Sending conference-wide notices requires the event team's authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "completion-evidence",
+        "dimension": "Completion evidence",
+        "roleA": "The app, staff brief and venue schedule agree. A named person has acknowledged the new transfer, the access arrangements and the participant message.",
+        "roleB": "The recorded headcount matches the handoff. The guide can identify where the route was approved, what was communicated and any participant needs still awaiting a response.",
+        "defaultVisible": true
+      },
+      {
+        "id": "first-job",
+        "dimension": "First job",
+        "roleA": "Look for event coordinator or meeting services work where you can prepare a schedule, reconcile a change and talk to venue staff. Ask how much of the role is sales, logistics or on-site operations.",
+        "roleB": "Learn a place well enough to interpret it without reading a script. A venue may want a live audition or internal training. A regulated city may require a license for covered guiding.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-setting",
+        "dimension": "Work setting",
+        "roleA": "Association offices, venues, hotels and agencies can all employ planners. The field schedule follows the event calendar, so ask about travel, staffing cover and how often days exceed normal hours.",
+        "roleB": "Museum, visitor attraction and walking tour work have different routes and schedules. Ask whether your next group follows immediately, where breaks happen and how bookings affect earnings.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Progression",
+        "roleA": "Move from part of an event toward ownership of vendors, budget or a program. Inspect who approves contracts and whose feedback decides readiness for a larger event.",
+        "roleB": "Build deeper interpretation, repeatable route delivery and the ability to brief another guide. Ask whether experienced staff advance into training, tour design, scheduling or a different pay grade.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The gallery route changes before the next session",
+    "summary": "A synthetic conference schedule has a group visit and a fixed session start. The former gallery closes and the venue confirms a shorter route with a capacity limit.",
+    "triggerLabel": "Change record: ",
+    "triggerBody": "The guide gets a route update from venue staff. The planner asks how it affects the transfer and the time participants need before the next session.",
+    "triggerCaveat": "An apparently usable route still needs an access check and a realistic split or alternative if the available capacity is smaller than the group.",
+    "rows": [
+      {
+        "stage": "Choose an event option",
+        "roleLabel": "Event Planner",
+        "tone": "roleA",
+        "verifiedFacts": "The next session has a fixed start, and a transfer needs its own time. The venue has confirmed a maximum group size for the alternative.",
+        "openGaps": "The event team still needs a decision and staff ownership for any participants who cannot use a proposed route.",
+        "actionAndApproval": "Give the event lead the timing calculation, capacity and recommended schedule choice. Update participant channels only after the decision."
+      },
+      {
+        "stage": "Deliver the visitor handoff",
+        "roleLabel": "Tour Guide",
+        "tone": "roleB",
+        "verifiedFacts": "The venue authorizes one specific route. The guide has a participant count and can brief a single approved group before departure.",
+        "openGaps": "The guide needs confirmation of where participants with different arrival needs will go and who receives people waiting or skipping the visit.",
+        "actionAndApproval": "Ask venue staff to confirm the route and entrance. Tell the planner what is feasible and brief only the group assigned under the approved plan."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Acceptance follows the people and the clock",
+    "recoveryAcceptanceCriteria": "Event staff can read one published version and know where to direct attendees. The guide can give the current group clear timing and access instructions. The receiving lead knows the expected number and who owns people taking the alternative.",
+    "defenseLayerNote": "Keep venue permission, program approval and guide delivery on separate lines in the change log."
+  },
+  "payAndCerts": {
+    "title": "Compare offers by paid time and scope",
+    "summary": "Event and guiding jobs can differ in hours worked and in how paid work is counted. The national guide figure is a broader published category.",
+    "salaryHeading": "May 2025 U.S. employee wage percentiles",
+    "salaryBody": "In May 2025, the national 90th-percentile wage for the combined Tour and Travel Guides group was $60,930, just $230 below the $61,160 median for meeting and event planners. BLS OEWS national annual P10, P25, P50, P75 and P90 for Meeting, Convention, and Event Planners (13-1121) were $36,830, $46,970, $61,160, $78,790 and $101,700. The published Tour and Travel Guides row (39-7010) was $28,520, $32,910, $38,120, $47,700 and $60,930. It combines guide types and cannot provide separate wages for local Tour Guides and Escorts (39-7011.00). The measured groups have a $23,040 median gap. Their dates, geography and annual units match. The gap does not estimate what you would earn by switching. The survey measures employee straight-time gross wages, excludes self-employed income and does not capture overtime premiums or employer benefits.\n\nA planner might receive salary, hourly pay or a base with a performance award. Ask how on-site work, travel, deadlines and peak-week hours appear in the contract. A guide might be paid hourly, per tour or by a separate contractor agreement. Ask about paid preparation, travel between tours, a booked tour that cancels, minimum shifts, gratuities and seasonal demand. Some compensation components belong to one offer only. Request written terms and mark each amount as guaranteed, conditional or an expense reimbursement.\n\nBuild a calendar with busy and quiet months and compare actual annual paid work, benefits contributions and uncovered travel. Count school tuition net of aid, venue training, license fees where applicable and any foregone wages. For each of five years, enter paid months, guaranteed pay and cash expenses. Record seasonal tips separately. Compare cumulative cash after tuition, permit fees and unpaid time. Ask whether progression adds ownership of accounts, larger programs, specialty tours or training. Use offers matched by metro, employer setting and level before comparing per-hour cash or accepted annual earnings.",
+    "certs": [
+      {
+        "name": "Certified Meeting Professional",
+        "officialScope": "Events Industry Council offers the Certified Meeting Professional credential. The provider describes an eligibility review and an exam.",
+        "workplaceBoundary": "This is professional certification. Employers can set their own experience and hiring requirements for the job and a venue can set separate operating terms.",
+        "verificationTips": "Read the current applicant FAQs and confirm which experience and documentation count for your application.",
+        "officialLinks": [
+          {
+            "label": "Events Industry Council CMP applicant FAQs",
+            "href": "https://eventscouncil.org/CMP/FAQs/CMP-Applicant-FAQs"
+          }
+        ]
+      },
+      {
+        "name": "Sightseeing guide licensing",
+        "officialScope": "In New York, NYC DCWP describes covered sightseeing within the city. In Louisiana, the City of New Orleans requires a local permit for tour guides and an exam for initial applicants. The District of Columbia DLCP separately describes individual and business licensing.",
+        "workplaceBoundary": "These are local cases for the stated work. A city license does not grant museum access, program change authority or transfer to a different locality.",
+        "verificationTips": "Start with the jurisdiction and service, then check the current regulator and any venue or operator onboarding requirements.",
+        "officialLinks": [
+          {
+            "label": "NYC sightseeing guide licensing checklist",
+            "href": "https://www.nyc.gov/assets/dca/downloads/pdf/businesses/LicensingChecklist-SightseeingGuide-English.pdf#page=1"
+          },
+          {
+            "label": "NYC 311 sightseeing guide license",
+            "href": "https://portal.311.nyc.gov/article/?kanumber=KA-01872"
+          },
+          {
+            "label": "District of Columbia individual tour guide licensing",
+            "href": "https://dlcp.dc.gov/page/tour-guides-program"
+          },
+          {
+            "label": "District of Columbia tour business licensing",
+            "href": "https://dlcp.dc.gov/page/tour-guide"
+          },
+          {
+            "label": "New Orleans Ground Transportation Bureau tour guide requirements",
+            "href": "https://nola.gov/next/ground-transportation-bureau/topics/driver-tour-guide-requirements/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the work before pricing the offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Coverage",
+        "question": "Who handles participant updates when an event goes long?"
+      },
+      {
+        "label": "Paid time",
+        "question": "Which waiting, preparation, travel and cancellation hours are paid or guaranteed?"
+      },
+      {
+        "label": "Agreements",
+        "question": "Who approves changes that affect a venue, client or vendor agreement?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the work with an actual calendar",
+    "summary": "Find an example of a difficult schedule or visit and ask which source, decision and handoff made it work.",
+    "skillsHeading": "Work samples to try",
+    "skillsOptions": [
+      {
+        "id": "revise-a-run-of-show",
+        "track": "roleA",
+        "label": "Revise a run of show",
+        "summary": "Mark the changed time, dependencies, approving person and channel owner in one versioned document.",
+        "interviewQuestions": [
+          "Which fields are mandatory when a session or location changes?"
+        ]
+      },
+      {
+        "id": "draft-an-accessible-route-brief",
+        "track": "roleB",
+        "label": "Draft an accessible route brief",
+        "summary": "Use a public venue map and its access page to explain the meeting point and record questions for staff.",
+        "interviewQuestions": [
+          "How are guide updates checked when the venue closes a space?"
+        ]
+      },
+      {
+        "id": "check-your-interpretation",
+        "track": "roleB",
+        "label": "Check your interpretation",
+        "summary": "Use an official object label and write two ways to explain one detail for different audiences.",
+        "interviewQuestions": [
+          "How is accuracy reviewed before you lead a group alone?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "event-week-schedule",
+        "track": "roleA",
+        "label": "Event-week schedule",
+        "summary": "Compare normal office days with setup, show days and teardown.",
+        "interviewQuestions": [
+          "What does a full conference week look like for someone at this level?"
+        ]
+      },
+      {
+        "id": "between-tours",
+        "track": "roleB",
+        "label": "Between tours",
+        "summary": "Count waiting and transit as part of the time the job takes.",
+        "interviewQuestions": [
+          "What is paid when a tour books late, cancels or extends?"
+        ]
+      },
+      {
+        "id": "customer-changes",
+        "track": "roleA",
+        "label": "Customer changes",
+        "summary": "Find out whether a project lead or individual planner handles a late request with cost or accessibility implications.",
+        "interviewQuestions": [
+          "When was the most recent handoff that needed manager approval?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does a newcomer own when the original plan stops working?"
+    ],
+    "crossTrackNote": "Compare one event day with one tour day, including the minutes that never appear on the public timetable.",
+    "offlinePrintHint": "Bring a program question, a route question and a pay calculation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes to save the visit or handoff",
+    "summary": "Choose one track. Read the cards for one minute, write for three and check for one. The synthetic event uses public planning and tour materials as models.",
+    "publicLinks": [
+      {
+        "label": "PCMA contingency communications template",
+        "href": "https://www.pcma.org/wp-content/uploads/2021/04/Contingency-Communications-Plan-template.pdf#page=1"
+      },
+      {
+        "label": "Smithsonian American Art Museum tour formats",
+        "href": "https://americanart.si.edu/visit/tours"
+      }
+    ],
+    "factSummary": "Conference E31 has 24 participants. The next conference session begins at 14:00. The program requires everyone at the receiving room by 13:55. The visit can start at 13:25. Venue staff have closed the east gallery and approved the west route for at most 12 participants at once. The west visit takes 18 minutes, and the walk to the receiving room takes 8 minutes. The venue confirms a step-free path and designates the west gallery entrance as the meeting point.\n\nThere is one guide. Participants who skip the gallery can wait in the accessible foyer with a host and make the same eight-minute transfer. The event lead must approve any split or cancellation. The registration lead owns the published update. The guide can brief a group under the approved visit plan, and the session lead receives both groups at the room. No group assignment has been approved yet.",
+    "taskA": {
+      "title": "Protect the next session",
+      "instruction": "Calculate when a first group and a consecutive second group would reach the room. Recommend one feasible plan, name its approver and identify who publishes it."
+    },
+    "taskB": {
+      "title": "Brief the west route",
+      "instruction": "Draft a welcome and handoff for one eligible group if the split is approved. Include capacity, route, time and meeting point, and tell the planner what remains open."
+    },
+    "rubricTitle": "Check the changes before briefing guests",
+    "rubricPassRule": "Use both Common items and both items for your track.",
+    "rubricItems": [
+      "Common: Name E31 and keep the 13:55 arrival requirement.",
+      "Common: Say who owns the decision and who receives the handoff.",
+      "Track A: Compare the two consecutive groups with the deadline.",
+      "Track A: Name the foyer host and registration lead's roles.",
+      "Track B: State the confirmed cap, access and time.",
+      "Track B: Keep pending group assignments open."
+    ],
+    "sampleAnswerA": "E31 can send one group of up to 12 through the west gallery if the event lead approves the split. An on-time 13:25 departure reaches the session room at 13:51. The deadline for every attendee is 13:55. A second gallery group starting at 13:43 or later arrives at 14:09 or later and misses it. Put the remaining participants with the foyer host and have the host start the transfer by 13:47. The event lead approves, and the registration lead publishes the message for the session lead and attendees.",
+    "sampleAnswerB": "For E31, once the event lead authorizes the split, confirm which participants the planner assigned before briefing up to 12. The venue has cleared the step-free west route. Meet at the west gallery entrance at 13:25, visit for 18 minutes and walk eight minutes to the session room for a 13:51 handoff. All attendees must reach the room by 13:55. Give the receiving session lead our count. The event team still owns group assignments, the foyer alternative and the shared schedule notice. I will report any delay to the planner.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "thirtyDayPlugin": {
+    "badge": "Portfolio practice",
+    "title": "Create a schedule or a route portfolio",
+    "summary": "Work from published venue information and synthetic program changes. Availability and venue permission still need confirmation for a real event.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Run of show",
+        "badge": "Event planning",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the DOJ accessible meetings guide's meeting-site section. For a mock two-session agenda with a 20-minute break, make an access request list covering the rooms, the connection between them and the person who verifies each."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the PCMA contingency communications template for its contact and notice headings only. Make a channel directory for a mock speaker substitution with three contacts, one approving owner and a delivery check for each audience."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build a contractor-receipt tracker from these mock commitments: captioning confirmed Monday in the accessibility coordinator's status note, signage due Wednesday without confirmation, and room confirmation missing. Turn in a versioned table that shows three separate owners, due dates and confirmation states."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use your Week 1 access list and Week 3 tracker to build a one-page readiness brief. A peer should be able to identify a confirmed service, name the party still responsible for the missing item and find the date of each source."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Visitor route brief",
+        "badge": "Tour guiding",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read Smithsonian American Art Museum Tours and Accessibility. Make a venue facts card that separates published access information, what a guide can tell a visitor and two questions only the venue can answer."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the Smithsonian's public tour description and Accessibility page to build two 45-second interpretive introductions for a general group and a first-time museum group. Both must name one specific theme and use no unverified facility detail."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Using the Smithsonian Accessibility page, make a previsit access plan for a group with a written-material request and another with a step-free-route request. Cite one published fact per request and leave unresolved features in a venue-confirmation column."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use Smithsonian Group Tours to compare a school group and an adult group. Give a peer a two-row comparison of booking responsibility, the published group-policy evidence and missing confirmations. The peer must trace each claim to the page."
+          }
+        ]
+      }
+    ]
+  },
+  "pairId": "meeting-convention-and-event-planners-vs-tour-guides-and-escorts",
+  "locale": "en",
+  "title": "Event Planner vs. Tour Guide: Who Keeps the Schedule When the Gallery Closes?",
+  "description": "Compare event planning and tour guiding through one gallery closure, with U.S. wage groups, local licenses and a five-minute paper exercise.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "tools": {
+    "title": "Choose the tool for your next decision",
+    "summary": "Pick the action that fits where you are in the search.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore interest in coordination and visitor-facing work.",
+        "purposeHint": "Use when considering both paths."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Compare public-facing work, shift predictability and decisions under pressure.",
+        "purposeHint": "Use alongside real calendars."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Read another pair with overlapping visitor duties.",
+        "purposeHint": "Use to check the next shortlist."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Save questions about time, access and the first project.",
+        "purposeHint": "Use before a venue interview."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Event Planner",
+        "href": "/en/career/jobs/meeting-convention-and-event-planners"
+      },
+      {
+        "label": "Tour Guide",
+        "href": "/en/career/jobs/tour-guides-and-escorts"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "can-a-tour-guide-change-what-the-event-app-tells-participants",
+      "question": "Can a tour guide change what the event app tells participants?",
+      "answer": "A guide can report the approved route, time, headcount and what participants need to know during the visit. In the example the event lead approves a program change and the registration lead updates the app. One employer may combine roles. Verify which authority the job delegates and how the update gets into the staff brief."
+    },
+    {
+      "id": "how-do-i-compare-planning-and-guiding-pay",
+      "question": "How do I compare planning and guiding pay?",
+      "answer": "Start with guaranteed base, rate or shifts and separate bonuses, tips and conditional booking income. Check whether larger accounts, a specialty route or training duties change the next rate. If an entry job rarely lets you schedule a program or guide visitors, ask how you would build that experience. Compare offers within the same metro, employer setting and seniority after accounting for gaps, preparation, travel and benefits."
+    },
+    {
+      "id": "is-the-broader-tour-and-travel-guides-wage-a-museum-guide-rate",
+      "question": "Is the broader Tour and Travel Guides wage a museum guide rate?",
+      "answer": "The BLS Tour and Travel Guides series includes more than the O*NET Tour Guides and Escorts occupation. A museum job also may be salaried, hourly, seasonal or staffed by volunteer docents. Read the specific listing and use the national rows as context for asking what the job actually guarantees."
+    },
+    {
+      "id": "when-does-a-guide-need-a-license",
+      "question": "When does a guide need a license?",
+      "answer": "Start with the actual route and service. NYC DCWP covers sightseeing work within New York City. The City of New Orleans, Louisiana, requires a local tour guide permit and tests first-time applicants. The District of Columbia lists individual and operator requirements separately. Check the local issuer and venue before taking an assignment across jurisdictions."
+    },
+    {
+      "id": "what-can-ai-or-event-software-help-with-in-2026",
+      "question": "What can AI or event software help with in 2026?",
+      "answer": "An event platform can help distribute a versioned update, and a drafting assistant can generate message variants or an outline for interpretation. A planner still needs the approved timing and a person who owns publication. A guide still needs a verified route, correct facts, suitable language and real-time awareness of the people following."
+    },
+    {
+      "id": "which-job-fits-someone-who-enjoys-speaking-to-a-group",
+      "question": "Which job fits someone who enjoys speaking to a group?",
+      "answer": "Guiding makes speaking central to many shifts. Planning can include presentations and host work, but vendor meetings, contracts and staff coordination often fill much of the calendar. Ask the employer for one ordinary shift and one difficult shift so you can see whether the actual balance suits you."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "u-s-occupations-and-wages",
+      "title": "U.S. occupations and wages",
+      "links": [
+        {
+          "label": "O*NET Meeting, Convention, and Event Planners",
+          "href": "https://www.onetonline.org/link/summary/13-1121.00"
+        },
+        {
+          "label": "O*NET Tour Guides and Escorts",
+          "href": "https://www.onetonline.org/link/summary/39-7011.00"
+        },
+        {
+          "label": "May 2025 OEWS Meeting, Convention, and Event Planners",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=130000&measure=01&occupation=131121&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Tour and Travel Guides",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=390000&measure=01&occupation=397010&year=2025"
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        },
+        {
+          "label": "O*NET Tour Guides and Escorts wage mapping",
+          "href": "https://www.onetonline.org/link/localwages/39-7011.00"
+        }
+      ]
+    },
+    {
+      "id": "program-decisions-and-group-visits",
+      "title": "Program decisions and group visits",
+      "links": [
+        {
+          "label": "PCMA contingency communications template",
+          "href": "https://www.pcma.org/wp-content/uploads/2021/04/Contingency-Communications-Plan-template.pdf#page=1"
+        },
+        {
+          "label": "U.S. DOJ accessible meeting planning",
+          "href": "https://www.ada.gov/business/accessiblemtg.htm"
+        },
+        {
+          "label": "Cvent event planning checklist",
+          "href": "https://www.cvent.com/en/blog/events/event-planning-checklist"
+        },
+        {
+          "label": "Cvent event planning guide",
+          "href": "https://www.cvent.com/en/blog/events/event-planning-guide"
+        },
+        {
+          "label": "Smithsonian American Art Museum tour formats",
+          "href": "https://americanart.si.edu/visit/tours"
+        },
+        {
+          "label": "Smithsonian American Art Museum accessibility",
+          "href": "https://americanart.si.edu/visit/accessibility"
+        },
+        {
+          "label": "Smithsonian American Art Museum adult group request",
+          "href": "https://americanart.si.edu/visit/tours/request"
+        }
+      ]
+    },
+    {
+      "id": "professional-certification-and-local-licensing",
+      "title": "Professional certification and local licensing",
+      "links": [
+        {
+          "label": "Events Industry Council CMP applicant FAQs",
+          "href": "https://eventscouncil.org/CMP/FAQs/CMP-Applicant-FAQs"
+        },
+        {
+          "label": "NYC sightseeing guide licensing checklist",
+          "href": "https://www.nyc.gov/assets/dca/downloads/pdf/businesses/LicensingChecklist-SightseeingGuide-English.pdf#page=1"
+        },
+        {
+          "label": "NYC 311 sightseeing guide license",
+          "href": "https://portal.311.nyc.gov/article/?kanumber=KA-01872"
+        },
+        {
+          "label": "District of Columbia individual tour guide licensing",
+          "href": "https://dlcp.dc.gov/page/tour-guides-program"
+        },
+        {
+          "label": "District of Columbia tour business licensing",
+          "href": "https://dlcp.dc.gov/page/tour-guide"
+        },
+        {
+          "label": "New Orleans Ground Transportation Bureau tour guide requirements",
+          "href": "https://nola.gov/next/ground-transportation-bureau/topics/driver-tour-guide-requirements/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,613 @@
+{
+  "pairId": "biostatisticians-vs-preventive-medicine-physicians",
+  "locale": "en",
+  "title": "Biostatisticians vs. Preventive Medicine Physicians: Who Decides Whether to Expand a Program?",
+  "shortTitle": "Biostatisticians vs. Preventive Medicine Physicians",
+  "description": "Compare the U.S. careers behind a prevention program: who measures reach, who recommends a change, and how pay and training compare.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A neighborhood wellness class fills more seats this month. The director wants to offer it at a second site. A biostatistician checks whether the class actually reached more of the people it was meant to serve. A preventive medicine physician weighs that evidence alongside the program's purpose, staffing and ability to reach a different neighborhood. Pick biostatistics if you want to own how the result was produced and interpreted. Explore preventive medicine if you want medical training and responsibility for recommendations about population health or individual preventive care within your assigned scope. Ask who decides about the second site. That authority may sit with an agency leader, separately from the physician's recommendation.",
+    "roleA": {
+      "badgeTitle": "Biostatisticians",
+      "riasecLabel": "Holland ICS",
+      "aliases": "Biostatistician, biostatistical consultant, biometrician",
+      "keywords": "Study design, analysis plans, denominators, uncertainty"
+    },
+    "roleB": {
+      "badgeTitle": "Preventive Medicine Physicians",
+      "riasecLabel": "Holland ISC",
+      "aliases": "Public health physician, preventive medicine physician",
+      "keywords": "Program reach, prevention planning, medical practice, evaluation"
+    },
+    "interviewBoundaryTitle": "Separate the judgment calls",
+    "interviewBoundaryQuestions": [
+      "If the evidence for expanding a wellness class is weak, who presents the estimates, and who writes the recommendation for the department?",
+      "Are the physician duties clinical, population-based, or a mix, and who approves service and budget decisions?"
+    ],
+    "riasecBoundaryNote": "FermatMind takes the top three Holland interest dimensions for each badge. Use them to explore the work that attracts you. Medical education, licensure, analysis skills and appointment decisions follow separate rules."
+  },
+  "topology": {
+    "title": "Who turns counts into a program decision?",
+    "summary": "The CDC Program Evaluation Framework distinguishes gathering evidence, supporting conclusions and acting on findings. An organization can assign these tasks across a team. Look for the boundary where the analysis ends and a recommendation or approval starts.",
+    "ariaLabel": "Evaluation findings move from statistical analysis to a prevention recommendation. The decision owner returns the feasibility and follow-up questions.",
+    "leftZoneTitle": "Biostatistical evaluation",
+    "leftSteps": [
+      {
+        "title": "Define measures",
+        "detail": "Separate attendance, reach and outcomes."
+      },
+      {
+        "title": "Validate denominators",
+        "detail": "Document missing data and comparison limits."
+      },
+      {
+        "title": "Summarize findings",
+        "detail": "Write what the evidence supports."
+      }
+    ],
+    "centerZoneTitle": "Program evaluation",
+    "upperBridge": {
+      "title": "Evidence to program",
+      "line1": "Validated table",
+      "line2": "Scope and uncertainty"
+    },
+    "lowerBridge": {
+      "title": "Program to evidence",
+      "line1": "Who should be served?",
+      "line2": "What needs follow-up?"
+    },
+    "rightZoneTitle": "Prevention program",
+    "rightSteps": [
+      {
+        "title": "Assess need",
+        "detail": "Review population and service goal."
+      },
+      {
+        "title": "Recommend",
+        "detail": "Weigh evidence and feasibility."
+      },
+      {
+        "title": "Plan follow-up",
+        "detail": "Route for approval and name the next measure."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Where the jobs diverge",
+    "summary": "Research and medicine can use the same evidence. Compare who specifies the measure, reviews the result, and is expected to deal with resources, patients or the public after the meeting.",
+    "roleAColumn": "Biostatisticians",
+    "roleBColumn": "Preventive Medicine Physicians",
+    "expandButtonLabel": "Show 3 more dimensions: Training, State Job Samples and Approval",
+    "collapseButtonLabel": "Hide 3 additional dimensions",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "Core work and deliverable",
+        "roleA": "Turn a program question into an estimand and analysis plan. State whether a figure counts sessions, unique participants or participation among eligible people. Produce a reproducible summary with a denominator, time interval and limitations that a colleague can review before making a public claim.",
+        "roleB": "Interpret the evidence for a prevention goal and prepare a recommendation with a follow-up measure. A physician role may also include licensed clinical work with individual patients. Program authority comes from the position and its delegation. A medical recommendation and the budget approval may be recorded separately.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Workplaces and project cycles",
+        "roleA": "A university research group, health system evaluation office or public agency can employ someone to clarify measures and run an analysis. In a grant-funded study, deadlines can follow the protocol and presentation schedule. A health services team may also need repeatable administrative extracts across reporting periods.",
+        "roleB": "A health department can run a population program, while an occupational or clinical role may address prevention in a different setting. Ask whether the job follows an agency program cycle, scheduled clinical sessions, or a combination. Also check who handles questions from partners, leadership and community participants.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Tools and source materials",
+        "roleA": "Use R or SAS to reproduce grouped summaries, SQL to reconcile records and an analysis plan to log decisions about incomplete data. A sensitivity analysis can show how the interpretation changes under different assumptions about who was unobserved. Record which assumptions the available data can check.",
+        "roleB": "Use service and population summaries, program logic models and a decision memo. In the CDC Program Evaluation Framework, a measure is tied to the question and evidence. Documentation needs the service goal, affected groups, constraints, and the action owner. Clinical records belong only in appropriately authorized work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Daily friction and personal cost",
+        "roleA": "Work can return to your desk late in a review because eligibility rules changed or someone found duplicates. Deep concentration alternates with meetings where you have to explain that a count answers a narrower question than the team hoped. The pressure increases when the report date is fixed.",
+        "roleB": "A physician may need to explain a prevention recommendation to agency leadership, service partners and clinicians with different priorities. Clinical duties can add scheduled sessions or coverage responsibilities. Ask what time is protected for program work and how much of the position’s calendar comes from care or supervision obligations.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Overlap and mobility",
+        "roleA": "Program evaluation can include interviewing the service team, defining reach and helping plan data collection. Choose an analytical job if you want the evidence and inference to be the core artifact, even when colleagues ask you to help present options.",
+        "roleB": "A physician may analyze data directly as part of prevention work or share that responsibility with an analyst. If statistical programming is the work you most want to do, ask who writes and maintains the code and what clinical or program duties will continue after the analysis is delivered.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "Education and first assignment",
+        "roleA": "A statistics, biostatistics or closely related quantitative program can prepare you to own study design and analysis. BLS lists a master’s as typical for its statistician group. A relevant undergraduate background may also lead to a supervised analytic job under the employer’s written criteria.",
+        "roleB": "Medical education is followed by postgraduate training and state licensure for practice. The American Board of Preventive Medicine (ABPM) sets separate specialty certification pathways. Its Public Health and General Preventive Medicine residency route includes accredited training and graduate public health study. Read the current ACGME and program requirements for the position you want.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "What state job samples show",
+        "roleA": "California’s Research Data Specialist I exam asks candidates about statistical software and presenting data in charts and tables. New York’s Health Systems Analysis research series includes organizing quantitative data and using it to evaluate health programs. These are two public-employer examples of analytical work.",
+        "roleB": "California and New York provide separate physician licensure rules through their medical licensing authorities. Whether a government appointment includes patient care, program supervision or both is a distinct job question. Staffing, funding and authorization can vary between organizations within the same state.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "Who reviews and approves",
+        "roleA": "The biostatistician can recommend how to handle a discrepancy and make the statistical limitations clear. The research or evaluation owner clears the analytic output and the appropriate authority controls what data may be published or shared.",
+        "roleB": "The physician can make a clinical or prevention recommendation within their assigned scope. Budget authority, program go-ahead and authority to deliver a clinical service have different owners. Find the relevant written delegation and follow how the institution assigns work to practitioners.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Attendance went up. What do we know about reach?",
+    "summary": "In this simulated health department example, a class offers general sleep and wellness education. A funding review asks whether the program should add a venue. The evidence packet contains monthly aggregate attendance.",
+    "triggerLabel": "The proposed expansion: ",
+    "triggerBody": "The second month has a larger attendance count. The report lacks the second month’s invitation count, and the team did not record how many eligible residents attended at least once across both months.",
+    "triggerCaveat": "The department designates the program director to approve the venue change and an operations coordinator to schedule an approved expansion. The two roles below submit evidence and a recommendation under that example policy.",
+    "rows": [
+      {
+        "stage": "Check the comparison",
+        "roleLabel": "Biostatistician",
+        "tone": "roleA",
+        "verifiedFacts": "Two counts of recorded attendance are available in the same units.",
+        "openGaps": "The later invitation denominator, participation by eligible residents and repeated attendance.",
+        "actionAndApproval": "Calculate only supported rates and name their denominators. Request reconciled aggregates from the reporting owner for review."
+      },
+      {
+        "stage": "Set the decision criteria",
+        "roleLabel": "Preventive medicine physician",
+        "tone": "roleB",
+        "verifiedFacts": "The program has a specified education goal and existing attendance records.",
+        "openGaps": "How much of the eligible population it actually reaches, why some groups may have difficulty attending, and whether staffing can support a second site.",
+        "actionAndApproval": "Write a recommendation and conditions for reconsideration. Ask the service team to document timing and accessibility barriers."
+      },
+      {
+        "stage": "Clear the change",
+        "roleLabel": "Program director",
+        "tone": "roleB",
+        "verifiedFacts": "The analysis and recommendation are available for formal review.",
+        "openGaps": "Whether the missing reach information and proposed staffing plan meet the program’s decision criteria.",
+        "actionAndApproval": "The director records whether the proposal is approved, deferred or returned for evidence. The designated coordinator acts only after that decision."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What a useful decision record contains",
+    "recoveryAcceptanceCriteria": "Map the measure to the period, target population and collection method. Record the denominators the team actually verified, the unknowns that affect the recommendation, and the owner and date for follow-up. The decision record should name any resources the director approved and the operations owner implementing the decision.",
+    "defenseLayerNote": "Attendance is a service-use measure. Program reach asks how many unique members of the eligible group were served. Neither measure, by itself, establishes an improvement in health outcomes."
+  },
+  "payAndCerts": {
+    "title": "Compare pay, training and authority",
+    "summary": "These are U.S. wage categories and example training routes. The specialty requirements below show where approval comes from, including when a state license is required to practice medicine.",
+    "salaryHeading": "U.S. wage benchmarks and entry costs",
+    "salaryBody": "The 25th percentile for Physicians, All Other falls below the Statisticians median, even though the physicians category has a much higher median. In BLS May 2025 national OEWS, annual USD at the 10th, 25th, 50th, 75th and 90th percentiles in order: Statisticians (SOC 15-2041): $64,000, $82,220, $105,650, $141,490, $174,050. Physicians, All Other (SOC 29-1229): $69,170, $102,930, $265,930, $378,770, $452,360. The two rows use the same U.S. period and annual units. Both are broader than the specialties on this page. Subtracting their medians would show a difference between source categories and cannot estimate a preventive physician versus biostatistician pay gap. OEWS covers wage and salary employees and measures straight-time gross pay. Overtime premiums, shift differentials, employer-paid benefits and self-employment are outside that measure.\n\nResearch jobs can combine salary with a funded appointment at a specified fraction of full-time work. A prevention role can be a public salary grade or a salary with clinical, administrative or leadership time explicitly allocated. Put the statistical degree and medical route on separate timelines. Record net tuition after grants, living costs and borrowing during school. Compare paid research work or a graduate assistantship with the medical student years followed by paid postgraduate training. The transition to residency pay and later practice pay can fall in different years.\n\nBy year five from your own starting point, tally what you have earned and what you owe. Include any school prerequisites, unpaid application or relocation time, exam fees, guaranteed funding and interest. A working analyst in year five may already have several years of earnings while a prospective physician may still be in school or training, depending on the starting point. For comparable employment offers, separate guaranteed base, allocated FTE or session hours, and contingent amounts, and use the same city and cost assumptions.",
+    "certs": [
+      {
+        "name": "State physician license",
+        "officialScope": "Medical practice is licensed by the relevant state authority. California’s Medical Board and New York’s State Education Department set their own education, postgraduate training, examination and other requirements.",
+        "workplaceBoundary": "Holding a license can allow medical practice within its scope. The organization separately assigns clinical privileges and program or budget responsibilities.",
+        "verificationTips": "Check your training route, current application instructions and the state where you would practice. Ask the institution which duties require credentialing.",
+        "officialLinks": [
+          {
+            "label": "Medical Board of California physician license",
+            "href": "https://www.mbc.ca.gov/Licensing/Physicians-and-Surgeons/Apply/Physicians-and-Surgeons-License/default.aspx",
+            "note": "Eligibility and initial renewal requirements."
+          },
+          {
+            "label": "New York State physician license",
+            "href": "https://www.op.nysed.gov/professions/physicians/license-requirements",
+            "note": "NYSED application guidance. If this page is unavailable, see the linked state statutes for eligibility and authority."
+          },
+          {
+            "label": "New York Education Law §6522, practice of medicine",
+            "href": "https://www.nysenate.gov/legislation/laws/EDN/6522",
+            "note": "Licensure or other authorization to practice medicine and use the title."
+          },
+          {
+            "label": "New York Education Law §6524, physician license requirements",
+            "href": "https://www.nysenate.gov/legislation/laws/EDN/6524",
+            "note": "Statutory education, experience, examination and other licensure requirements."
+          }
+        ]
+      },
+      {
+        "name": "ABPM Public Health and General Preventive Medicine certification",
+        "officialScope": "ABPM sets its certification requirements, including a current unrestricted medical license, relevant graduate coursework and pathway-specific training. State licensing authorities administer the separate licensure requirements. ABPM’s residency route specifies accredited training and supervised work.",
+        "workplaceBoundary": "Certification and state licensure are separate. The employer determines whether board status is a condition of employment, a preferred credential or a requirement for certain duties.",
+        "verificationTips": "Use the current eligibility table and check the route against your transcript and training records.",
+        "officialLinks": [
+          {
+            "label": "ABPM Public Health and General Preventive Medicine",
+            "href": "https://www.theabpm.org/become-certified/specialties/public-health-general-preventive-medicine/",
+            "note": "General Requirements and Residency Pathway."
+          }
+        ]
+      },
+      {
+        "name": "GS-1530 and state biostatistics hiring",
+        "officialScope": "Federal statistics and state research positions can specify coursework, experience and grade or appointment criteria.",
+        "workplaceBoundary": "A relevant degree and supervised research help demonstrate qualifications for a statistics position. They do not authorize medical practice or program spending.",
+        "verificationTips": "Read the specific vacancy and identify who evaluates the methods work in the position.",
+        "officialLinks": [
+          {
+            "label": "OPM Statistics Series 1530",
+            "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1500/statistics-series-1530/",
+            "note": "Basic Requirements, including different requirements by specialization."
+          },
+          {
+            "label": "New York Program Research Specialist, Health Systems Analysis",
+            "href": "https://www.cs.ny.gov/pco/pco-title-details/title-info.cfm?jobcode=2456027&type=Select",
+            "note": "Official civil-service title. Duties and Minimum Qualifications distinguish applied health-system research, evaluation and level-specific experience."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Read the training or employment offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Training clock",
+        "question": "How many paid months are guaranteed at each stage, and when can the next stage start?"
+      },
+      {
+        "label": "Work allocation",
+        "question": "Does the position specify hours for clinical sessions, evaluation and program leadership?"
+      },
+      {
+        "label": "Authority",
+        "question": "Does the job require current board certification, a license at appointment or particular credentials for clinical privileges?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check analytical skills and the work you want",
+    "summary": "Select work evidence separately from lifestyle conditions. You can be interested in prevention and still prefer an analytical career with no medical duties.",
+    "skillsHeading": "Skills you can show",
+    "skillsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "Reconcile one denominator",
+        "summary": "Take an aggregate public table and define which people enter a ratio. Write how you would spot a difference between counts of visits and people.",
+        "interviewQuestions": [
+          "How does the team identify repeated attendance before publishing a reach estimate?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleB",
+        "label": "Write a recommendation",
+        "summary": "Use a program goal, an operational limit and a follow-up signal to explain a provisional recommendation.",
+        "interviewQuestions": [
+          "Which program recommendations would I write, and who decides whether to adopt them?"
+        ]
+      },
+      {
+        "id": "option-3",
+        "track": "roleA",
+        "label": "Explain uncertainty in plain English",
+        "summary": "Practice describing the direction and size of a reported difference and where the evidence runs out.",
+        "interviewQuestions": [
+          "How much interpretation is expected in the statistical output that leaves the team?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can work with",
+    "conditionsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleB",
+        "label": "Multi-year preparation",
+        "summary": "A medical route changes when you can work independently, when you are paid and where you may have to train.",
+        "interviewQuestions": [
+          "Which assigned duties depend on licensure, board status or previous supervised training?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleB",
+        "label": "Meetings and service delivery",
+        "summary": "Ask about the calendar, travel between sites and division of time among partners and care.",
+        "interviewQuestions": [
+          "If a clinic session and program meeting conflict, how does the team cover both?"
+        ]
+      },
+      {
+        "id": "option-3",
+        "track": "roleA",
+        "label": "Iterating on definitions",
+        "summary": "Expect to work through data revisions before you have a clean result. Check whether time and review are built into the contract.",
+        "interviewQuestions": [
+          "What percentage of the assignment is supported evaluation work versus repeated production reporting?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who checks the definition before a summary is released?",
+      "Can I see a redacted example of the core work product?"
+    ],
+    "crossTrackNote": "Look for the biggest gap on each list. An appealing work setting does not settle whether you want medical qualification and accountability.",
+    "offlinePrintHint": "Take one unresolved evidence question and one work-condition question into a conversation with each team."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a wellness class attendance report",
+    "summary": "Choose one path and spend five minutes on paper. Use the CDC evaluation guidance to distinguish an evidence question from a program decision. Open the sample only after you write a handoff.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Official evaluation guide: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Case figures: ",
+    "factSummary": "Paper example: wellness classes in April and May, report V2. April recorded 40 attendances from 100 invited people, with at most one attendance per person during April. May recorded 55 attendances, also at most one per person in May. The May invitation count is missing. Unique eligible residents across the two months and the eligible population size are unknown. No health outcome was measured.\n\nThe program director authorizes an expansion. An operations coordinator schedules the approved change. No expansion has been approved.",
+    "publicLinks": [
+      {
+        "label": "CDC Program Evaluation Framework, 2024",
+        "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11444645/?report=classic",
+        "note": "Same CDC MMWR 73(6), 2024, in the NLM full-text view. See Box 1 and Steps 4–6 for evidence, conclusions and use."
+      }
+    ],
+    "taskA": {
+      "title": "Track A | Scope the table",
+      "instruction": "Write one line with the April rate and the change in attendance counts. Explain which May comparison remains open. Hand the corrected indicator note to the program director. Keep the expansion decision and scheduling roles separate."
+    },
+    "taskB": {
+      "title": "Track B | Scope the recommendation",
+      "instruction": "Decide what evidence is needed for the expansion recommendation. Distinguish reach from health outcome and identify who can authorize and then implement the change."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricHeading": "Score your own handoff",
+    "rubricPassRule": "Choose one track. Pass all common checks and both checks for your track before opening its sample answer.",
+    "rubricItems": [
+      "Common: Use V2 and identify the two monthly counts and the missing May invitations.",
+      "Common: Preserve the program director’s decision and the operations coordinator’s execution boundary.",
+      "Track A: Compute April’s rate and the change in recorded attendances with their units.",
+      "Track A: Label the May rate unavailable and identify the input needed to complete it.",
+      "Track B: Request both components of a unique eligible-person reach measure.",
+      "Track B: Keep the recommendation conditional and preserve the unmeasured health outcome."
+    ],
+    "sampleAnswerALabel": "Analysis handoff: ",
+    "sampleAnswerA": "Report V2 shows 40 April and 55 May attendances, up 15 attendances. April reports 40/100 invited people, or 40%. May’s number of invitees is missing. May attendance among invitees and the difference between April and May attendance rates among invitees remain unknown. These are attendance figures, with no health outcome measured. I would send the corrected indicator note to the program director, who decides whether to expand. The operations coordinator schedules only approved changes.",
+    "sampleAnswerBLabel": "Program handoff: ",
+    "sampleAnswerB": "V2 records 40 April attendances and 55 in May. May invitations are unknown. Before recommending an expansion I would get May’s invitation count, the number of distinct eligible residents served across both months and the size of the eligible population. I would keep the recommendation conditional on those checks and a review of staffing. This report measures attendance and cannot tell us whether health changed. The program director authorizes expansion, and the operations coordinator schedules it only after approval."
+  },
+  "tools": {
+    "title": "Choose your next career step",
+    "summary": "Pick the next question you need answered before making a commitment to medical training or an analytical specialty.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Compare your interests across six types of work activity.",
+        "purposeHint": "Choose this if you want language for your interest in investigation or service.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on the activities, work styles and conditions you want from your next role.",
+        "purposeHint": "Try it if clinical schedules and analytical working conditions are your immediate concern.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two careers side by side",
+        "description": "Compare duties and work settings when another role belongs on your shortlist.",
+        "purposeHint": "Open it if epidemiology or program evaluation is another role you want to compare.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next steps",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Take a question into an interview",
+        "description": "Collect your work sample and the questions you want a team to answer.",
+        "purposeHint": "Save your training-cost questions and your difference between a rate and a decision.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Biostatisticians",
+        "href": "/en/career/jobs/biostatisticians"
+      },
+      {
+        "label": "Preventive Medicine Physicians",
+        "href": "/en/career/jobs/preventive-medicine-physicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How do I price a research offer against a physician offer?",
+      "answer": "Separate the research appointment’s funding, effort and term from the physician contract’s scheduled clinical and program time. Record guaranteed base, then list conditional compensation by written rule. Check whether leading evaluations, supervising a prevention program or holding a specialty credential is part of grading or bonus eligibility. If an analyst job is only running extracts, it offers a different path toward analysis-plan ownership. If a physician opening is mostly production visits, it may offer little program authority. Compare same-city, comparable seniority offers using guaranteed annual cash, expected hours, benefits and any separate incentive formula."
+    },
+    {
+      "id": "license",
+      "question": "Does a master’s in public health let me enter preventive medicine as a physician?",
+      "answer": "A public health graduate degree can prepare you for a range of analytic and program roles. Physician practice requires the relevant medical education, supervised training, examinations and state authorization. The ABPM residency pathway for Public Health and General Preventive Medicine also uses graduate public health study and specific supervised preparation. If you already have clinical training, read the board’s pathway requirements and confirm which training is credited before planning an application."
+    },
+    {
+      "id": "authority",
+      "question": "Who gets to recommend or approve a program change?",
+      "answer": "A prevention physician can make a recommendation within their assigned position. Statisticians and other evaluation staff can recommend interpretation and further data collection. The agency or employer determines whose approval releases staff time or money and whose authority covers clinical services. In an interview, ask for the decision route of a recent expansion and how the team documented a deferral, then compare it with the authority listed in the role description."
+    },
+    {
+      "id": "tools-2026",
+      "question": "What can software and AI help with in 2026?",
+      "answer": "R can apply a specified rule and update an aggregate table. A spreadsheet can recalculate simple attendance measures, and a drafting tool can format a decision memo if the employer approves the tool and input. The analyst owns denominator checks and interpretation. The physician and program team must verify the health context, feasibility, and authority behind a recommendation. A generated summary cannot supply an invitation count that was never collected or substitute for the approval record."
+    },
+    {
+      "id": "switch",
+      "question": "What transfers across the roles?",
+      "answer": "Study design, interpretation and communication can transfer. To move from medicine into a quantitative role, show reproducible work and how it handles incomplete data. To move from biostatistics into physician work, medical education and licensing remain a separate path. If the appealing part is public program design, explore non-physician evaluation and management roles alongside these two jobs before assuming medical school is the only route to that work."
+    },
+    {
+      "id": "work",
+      "question": "Does preventive medicine always include a clinic schedule?",
+      "answer": "Check the job. Preventive medicine work can involve population programs, occupational or environmental health, or patient-facing preventive services. The mix determines call, documentation, travel and protected time. Read the position description with the relevant specialty in mind. Ask who handles direct care in a sample workweek and how a program leader’s meeting or field visit would be covered. A broad occupational title does little to answer those staffing questions."
+    },
+    {
+      "id": "result",
+      "question": "Can higher attendance show a preventive program is effective?",
+      "answer": "Higher attendance supports a description of service use when the collection rules are consistent. It may help answer a reach question if you know how many eligible people were served and what population was eligible. A preventive outcome needs a measure of the intended change, a defined comparison and evidence suitable for that interpretation. Program leaders can still act on operational findings when they state which evidence they used and what they will measure next."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "U.S. occupation definitions and wage tables",
+      "links": [
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey scope, straight-time wages and exclusions."
+        },
+        {
+          "label": "BLS wage percentile definitions",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentiles describe the surveyed wage distribution."
+        },
+        {
+          "label": "Federal Standard Occupational Classification",
+          "href": "https://www.bls.gov/soc/2018/major_groups.htm",
+          "note": "SOC detailed occupations and residual groups."
+        },
+        {
+          "label": "Biostatisticians duties and preparation",
+          "href": "https://www.onetonline.org/link/summary/15-2041.01",
+          "note": "O*NET-SOC 15-2041.01, Tasks and Job Zone."
+        },
+        {
+          "label": "Statisticians national wages",
+          "href": "https://www.onetonline.org/link/localwages/15-2041.01",
+          "note": "US BLS May 2025 annual percentiles as displayed for O*NET-SOC 15-2041.01. Published wage occupation: Statisticians."
+        },
+        {
+          "label": "Statisticians wages in California",
+          "href": "https://www.onetonline.org/link/localwages/15-2041.01?st=CA",
+          "note": "California table, BLS May 2025. State benchmark for Statisticians."
+        },
+        {
+          "label": "Statisticians wages in New York",
+          "href": "https://www.onetonline.org/link/localwages/15-2041.01?st=NY",
+          "note": "New York table, BLS May 2025. State benchmark for Statisticians."
+        },
+        {
+          "label": "Preventive Medicine Physicians duties and preparation",
+          "href": "https://www.onetonline.org/link/summary/29-1229.05",
+          "note": "O*NET-SOC 29-1229.05, Tasks and Job Zone."
+        },
+        {
+          "label": "Physicians, All Other national wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1229.05",
+          "note": "US BLS May 2025 annual percentiles as displayed for O*NET-SOC 29-1229.05. Published wage occupation: Physicians, All Other."
+        },
+        {
+          "label": "Physicians, All Other wages in California",
+          "href": "https://www.onetonline.org/link/localwages/29-1229.05?st=CA",
+          "note": "California table, BLS May 2025. State benchmark for Physicians, All Other."
+        },
+        {
+          "label": "Physicians, All Other wages in New York",
+          "href": "https://www.onetonline.org/link/localwages/29-1229.05?st=NY",
+          "note": "New York table, BLS May 2025. State benchmark for Physicians, All Other."
+        }
+      ]
+    },
+    {
+      "id": "law-training",
+      "title": "Medical practice and specialty preparation",
+      "links": [
+        {
+          "label": "BLS physicians and surgeons work and training",
+          "href": "https://www.bls.gov/ooh/healthcare/physicians-and-surgeons.htm",
+          "note": "U.S. physician group, medical school, residency and licensure."
+        },
+        {
+          "label": "Medical Board of California physician license",
+          "href": "https://www.mbc.ca.gov/Licensing/Physicians-and-Surgeons/Apply/Physicians-and-Surgeons-License/default.aspx",
+          "note": "Eligibility and initial renewal requirements."
+        },
+        {
+          "label": "New York State physician license",
+          "href": "https://www.op.nysed.gov/professions/physicians/license-requirements",
+          "note": "NYSED application guidance. If this page is unavailable, see the linked state statutes for eligibility and authority."
+        },
+        {
+          "label": "New York Education Law §6522, practice of medicine",
+          "href": "https://www.nysenate.gov/legislation/laws/EDN/6522",
+          "note": "Licensure or other authorization to practice medicine and use the title."
+        },
+        {
+          "label": "New York Education Law §6524, physician license requirements",
+          "href": "https://www.nysenate.gov/legislation/laws/EDN/6524",
+          "note": "Statutory education, experience, examination and other licensure requirements."
+        },
+        {
+          "label": "ABPM Public Health and General Preventive Medicine",
+          "href": "https://www.theabpm.org/become-certified/specialties/public-health-general-preventive-medicine/",
+          "note": "General Requirements and Residency Pathway."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net cost and aid by type."
+        }
+      ]
+    },
+    {
+      "id": "program-work",
+      "title": "Program evidence and state research work",
+      "links": [
+        {
+          "label": "CDC Program Evaluation Framework, 2024",
+          "href": "https://www.cdc.gov/mmwr/volumes/73/rr/rr7306a1.htm",
+          "note": "CDC publishing original, MMWR 73(6), 2024. Box 1, Table 2 and Steps 4–6."
+        },
+        {
+          "label": "R manual for missing-value handling",
+          "href": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/na.fail.html",
+          "note": "Versioned R stats function reference for omit, exclude and fail."
+        },
+        {
+          "label": "BLS mathematician and statistician work and entry",
+          "href": "https://www.bls.gov/ooh/math/mathematicians-and-statisticians.htm",
+          "note": "Duties, employers and education for the two occupations."
+        },
+        {
+          "label": "OPM Statistics Series 1530",
+          "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1500/statistics-series-1530/",
+          "note": "Basic Requirements, including different requirements by specialization."
+        },
+        {
+          "label": "California Research Data Specialist I examination",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=2360",
+          "note": "Training and Experience Exam Preview, Section 1, tasks 4, 5 and 11 cover data files, named tools and charts."
+        },
+        {
+          "label": "New York Program Research Specialist, Health Systems Analysis",
+          "href": "https://www.cs.ny.gov/pco/pco-title-details/title-info.cfm?jobcode=2456027&type=Select",
+          "note": "Official civil-service title. Duties and Minimum Qualifications distinguish applied health-system research, evaluation and level-specific experience."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,635 @@
+{
+  "pairId": "information-security-engineers-vs-security-managers",
+  "locale": "en",
+  "title": "Information Security Engineers vs. Security Managers: Work and Choices",
+  "shortTitle": "Information Security Engineers vs. Security Managers",
+  "description": "Compare information security engineering and physical security management by duties, U.S. wages, credentials, and a safe paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A visitor arrives at a building, but the access record is missing. An information security engineer examines whether the system recorded and protected the right information; a security manager coordinates the people and procedures controlling entry. The security manager in this comparison is the physical security occupation, not an assumed cybersecurity manager. Choose the technical track to investigate controls and test evidence; choose site management to coordinate staff, procedures and protective operations. Job descriptions may mix tasks, so verify the deliverables and decision rights.",
+    "roleA": {
+      "badgeTitle": "Information security engineer",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Security engineer, infrastructure security engineer",
+      "keywords": "Access controls, monitoring, vulnerability assessment, test evidence"
+    },
+    "roleB": {
+      "badgeTitle": "Security manager",
+      "riasecLabel": "Holland ECI",
+      "aliases": "Physical security manager, corporate security manager",
+      "keywords": "Staffing, site protection, budgets, emergency planning"
+    },
+    "interviewBoundaryTitle": "Which handoff would I own?",
+    "interviewBoundaryQuestions": [
+      "Would I prepare the permission matrix and test findings or coordinate the site briefing and staffing?",
+      "Who makes the release decision and who is authorized to execute the change?"
+    ],
+    "riasecBoundaryNote": "The badges rank the top three dimensions in FermatMind’s occupation vectors. O*NET’s separate interest codes are CIR and EC. Interests help identify activities to explore; they do not establish competence, eligibility or authority."
+  },
+  "topology": {
+    "title": "How one access change crosses teams",
+    "summary": "A simulated visitor-system change links a technical control to a staffed facility. Each team supplies evidence to a separately assigned release owner; the organization defines actual roles and procedures.",
+    "ariaLabel": "Technical and operational work join at a release decision.",
+    "leftZoneTitle": "System assurance",
+    "leftSteps": [
+      {
+        "title": "Define permissions",
+        "detail": "Record each role and approved access requirement."
+      },
+      {
+        "title": "Check controls",
+        "detail": "Record expected and observed results within authorized scope."
+      },
+      {
+        "title": "Send findings",
+        "detail": "Identify open defects and evidence for retest."
+      }
+    ],
+    "centerZoneTitle": "Shared visitor access",
+    "upperBridge": {
+      "title": "Technical to site",
+      "line1": "Test record",
+      "line2": "Open items"
+    },
+    "lowerBridge": {
+      "title": "Site to technical",
+      "line1": "Operational requirements",
+      "line2": "Shift readiness"
+    },
+    "rightZoneTitle": "Site operations",
+    "rightSteps": [
+      {
+        "title": "Plan coverage",
+        "detail": "Record staffing and visitor procedures."
+      },
+      {
+        "title": "Brief shifts",
+        "detail": "Document completion and open questions."
+      },
+      {
+        "title": "Hand over readiness",
+        "detail": "Send the decision owner a status and contingency."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work and its costs",
+    "summary": "The same word security covers different assets, evidence and people. These eight dimensions help distinguish the day-to-day work and the conditions in which it happens.",
+    "roleAColumn": "Information security engineer",
+    "roleBColumn": "Security manager",
+    "expandButtonLabel": "Show Environment and friction, Entry and switching, Employer and career context (3 more)",
+    "collapseButtonLabel": "Hide extra 3 dimensions",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "Work product",
+        "roleA": "Translate a system risk into a control requirement, record tests and open defects, and hand evidence to a reviewer. A pass for a test case is a finding about that case, not blanket proof that the whole system is safe.",
+        "roleB": "Plan protective activities for people and property, coordinate staff and procedures, and prepare budgets or contingency records. Record what can be carried out and where a decision is needed.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Enterprise systems",
+        "roleA": "Review access permissions, monitor security indicators, assess controls and coordinate remediation for an information system. Testing a live service requires explicit authorization, scope and a safe procedure.",
+        "roleB": "A building’s protective plan may depend on that system, but the manager’s concern includes staffing, visitors, physical access, an outage plan and the organization’s policies. Coordinate the technology handoff rather than assuming ownership of technical changes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Incident and continuity",
+        "roleA": "Collect and interpret system evidence within assigned authority, distinguish an observed event from a cause, and communicate open technical questions to the response owner. A separate response plan governs containment and recovery.",
+        "roleB": "Coordinate site-level protection and the people who respond, preserve a record of decisions and handoffs, and plan continuity. A missing access record can trigger both a technical investigation and an operational assessment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Frontline tools",
+        "roleA": "A role-permission matrix, system configuration and audit records, control-testing notes, vulnerability findings and a ticket or change record. Specific platforms vary by employer. NIST CSF organizes outcomes; SP 800-53 specifies controls and organization-defined parameters.",
+        "roleB": "A staffing roster, post instructions, visitor and access records, incident report, budget and contingency plan. An electronic access system is a shared tool, but permission to administer it is an assigned responsibility, not a consequence of the title.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Authority and handoff",
+        "roleA": "Document control behavior and evidence; route a proposed configuration change for the owner’s decision. An engineer may be authorized to implement a change, but the title alone does not establish approval or production access.",
+        "roleB": "Propose operational arrangements and identify coverage gaps. The organization determines who accepts risk, approves release, supervises guards and controls the budget. A manager’s operational plan is not automatic authorization to alter a system.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "Environment and friction",
+        "roleA": "Screen-based analysis and documentation can involve sustained concentration, interruptions, coordination across system owners and pressure around incident or change windows. Check the actual on-call rotation, escalation and remote-work policy.",
+        "roleB": "Site coordination can include walking facilities, staffing coverage and dealing with visitors, incidents or difficult conversations. Check shift coverage, emergency calls, site travel and who relieves the manager. These are possible conditions, not a claim about their frequency.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Entry and switching",
+        "roleA": "O*NET places the occupation in Job Zone Four, indicating considerable preparation. Build demonstrable knowledge of systems, control evidence and written analysis; compare education costs and experience requirements for the actual opening. Moving from site management means acquiring technical depth without using a real system for practice.",
+        "roleB": "O*NET also places the occupation in Job Zone Four. Site operations, incident documentation, coordination and management are relevant preparation; the manager role may require experience and responsibility beyond an entry-level guard role. An engineer moving across should build evidence of operational planning and people coordination.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "Employer and career context",
+        "roleA": "A range of organizations protect information systems; a specific opening might focus on cloud identity, network controls or assessment. Ask whether the first assignment produces a reviewed control or only routes alerts. Check what the employer does when work is delayed or a vendor owns part of the system.",
+        "roleB": "Employers protecting people and premises can assign security to an internal team or contract a provider. Ask whether the job controls a budget and schedules, supervises a vendor, or mainly communicates decisions. A job title alone cannot establish seniority or business licensing.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A visitor-system update is not ready yet",
+    "summary": "This synthetic scenario illustrates how technical and operational readiness can meet at a decision. No real facility or system is involved.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "A report permission requires a retest and the evening shift has not received the revised visitor procedure. The release owner has not decided whether to proceed.",
+    "triggerCaveat": "The roles and facts are assigned for this scenario; real authorization follows the organization’s documented policy.",
+    "rows": [
+      {
+        "stage": "Record technical evidence",
+        "roleLabel": "Information security engineer",
+        "tone": "roleA",
+        "verifiedFacts": "Two access tests passed; a supervisor report test remains open.",
+        "openGaps": "The result of the retest and the designated decision owner’s acceptance.",
+        "actionAndApproval": "The engineer reports results, preserving the pending status. The designated release owner decides whether to accept the evidence."
+      },
+      {
+        "stage": "Prepare site coverage",
+        "roleLabel": "Security manager",
+        "tone": "roleB",
+        "verifiedFacts": "The day shift received the briefing; the evening shift has not.",
+        "openGaps": "A recorded evening briefing and any unresolved operational questions.",
+        "actionAndApproval": "The manager coordinates the briefing and hands readiness to the release owner; this is not release approval."
+      },
+      {
+        "stage": "Decide and document",
+        "roleLabel": "Release owner and authorized operator",
+        "tone": "roleA",
+        "verifiedFacts": "Both work streams have supplied their status.",
+        "openGaps": "Approval and the completed retest and briefing records.",
+        "actionAndApproval": "The owner decides under the scenario’s rules. The authorized operator implements only after approval; neither title alone grants that authority."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close the handoff",
+    "recoveryAcceptanceCriteria": "Keep the completed retest, evening briefing, owner decision and operator acknowledgment in the change record. Record any unresolved item separately; the case does not prescribe a real system recovery procedure.",
+    "defenseLayerNote": "NIST PE-2 and PE-3 address physical authorization and controls, including audit logs and visitor arrangements with organization-defined details. CISA’s federal guidance describes coordination among physical, cyber and information-security teams."
+  },
+  "payAndCerts": {
+    "title": "Pay and credentials in the United States",
+    "summary": "Parent-group statistics give context, not an occupation-specific wage comparison. Offers and legal requirements depend on the actual job and its jurisdiction.",
+    "salaryHeading": "Read the distributions before comparing offers",
+    "salaryBody": "The 2025 national wage distributions overlap substantially: the 90th percentile of the facilities managers group is $176,120, above the 25th percentile of the computer occupations, all other group, $79,370. These are two wider groups, not wage estimates for the two detailed occupations, so their difference is not an engineer-versus-security-manager pay gap. The O*NET pages display BLS OEWS annual 10th, 25th, 50th, 75th and 90th percentiles as $55,940 / $79,370 / $116,580 / $157,500 / $188,470 for Computer Occupations, All Other and $64,480 / $82,020 / $106,660 / $138,870 / $176,120 for Facilities Managers. Estimates cover surveyed employees’ straight-time gross pay, excluding overtime premiums, shift differentials and employer-paid benefits. For context in California, the respective parent-group medians are $134,440 and $118,620; in Texas they are $111,530 and $99,430. These state figures remain broad-group estimates, not the wages of these detailed jobs. The two series have the same year, national market and unit but represent different broad groups; do not subtract them as the pay difference for these roles.\n\nAn engineering offer may include base salary, incentive compensation and a defined on-call payment; a site-security offer may include salary or hourly wages, shift or callout terms and an incentive. These are possible contract components, not promised benefits. Review the actual offer for the pay basis, guaranteed hours, bonus conditions, leave and health and retirement contributions. Federal overtime rules and exemption depend on pay and duties, not the job title alone. A security contractor’s business revenue also includes costs and is not an employee’s wage. For an illustrative five-year comparison, assume one person borrows $40,000 for four years of net tuition, has no earnings in those years, then earns $60,000 gross in year five. Assume no interest or repayment during those five years: their five-year gross earnings are $60,000 and the loan balance remains $40,000. A second person earns $30,000 gross in each of five years in an entry-level paid security or IT role, has no education cost or loan by assumption, and earns $150,000 gross over five years. These invented amounts are arithmetic inputs, not wages or promised access to either occupation; neither is an estimate derived from the broad wage groups. Actual taxes, living costs, interest, repayment, financial aid, work hours and hiring outcomes change the comparison. Do not subtract the borrowed tuition again from earnings while also counting the entire loan as a liability.\n\nCompare offers in the same metro and responsibility level using guaranteed annual cash first, and show uncertain bonuses and paid overtime separately. Add commuting or travel, on-call obligations, training and credential costs. For engineering, check whether the role includes control design, test evidence and remediation ownership beyond forwarding alerts. For management, check whether you can plan staffing, investigate an event and propose a budget beyond relaying instructions. Ask how an employer grades those responsibilities; no source here establishes that a particular skill causes a particular pay ceiling.",
+    "certs": [
+      {
+        "name": "California proprietary private security employer registration",
+        "officialScope": "California BSIS defines a PSE by the specified employer and unarmed uniformed public-facing security work. Its January 2025 fact sheet describes employer registration and separate officer training.",
+        "workplaceBoundary": "This is an employer registration for defined work, not a universal individual license for every manager. Separate rules can apply to other security activities.",
+        "verificationTips": "Identify the employer and personnel duties, then consult BSIS before treating the registration as relevant.",
+        "officialLinks": [
+          {
+            "label": "California BSIS PSE fact sheet",
+            "href": "https://www.bsis.ca.gov/forms_pubs/ppse_fact.pdf",
+            "note": "January 2025, pages 1–2, defined employer registration"
+          }
+        ]
+      },
+      {
+        "name": "Texas internal security department registry",
+        "officialScope": "Texas DPS describes registry requirements for a private business department employing listed commissioned or personal protection officers and noncommissioned officers meeting all listed conditions.",
+        "workplaceBoundary": "Registry notice is not a personal license for every manager and does not authorize provision of licensed security services to third parties.",
+        "verificationTips": "Check the business model, officer duties and current DPS requirements for the actual operation.",
+        "officialLinks": [
+          {
+            "label": "Texas DPS internal security registration",
+            "href": "https://www.dps.texas.gov/section/private-security/private-business-internal-security-registration-requirement",
+            "note": "Department registry and specified conditions"
+          }
+        ]
+      },
+      {
+        "name": "Certified Protection Professional",
+        "officialScope": "ASIS CPP is a private professional credential. The handbook sets education-dependent experience routes and at least three years in responsible charge.",
+        "workplaceBoundary": "Passing an exam is a professional signal, not a state license or employer’s delegation of approval authority. Eligibility and recertification must be checked with ASIS.",
+        "verificationTips": "Compare the handbook requirements and fees with the responsibilities and employer support in a written offer.",
+        "officialLinks": [
+          {
+            "label": "ASIS certification handbook",
+            "href": "https://www.asisonline.org/globalassets/certification/documents/certification-handbook_final.pdf",
+            "note": "CPP eligibility, page 18"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four offer terms to document",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay components",
+        "question": "Which cash amounts are guaranteed and which depend on bonus, shifts or on-call work?"
+      },
+      {
+        "label": "Grade and growth",
+        "question": "Which control ownership, staffing or budget decisions are assessed for progression?"
+      },
+      {
+        "label": "Substantive work",
+        "question": "What reviewed test, investigation or operational plan will I complete beyond repetitive routing?"
+      },
+      {
+        "label": "Comparable total",
+        "question": "How do expected paid hours, benefits, travel and training costs compare in the same metro?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day work sample",
+    "summary": "Choose one track and use only invented records and public materials. No real systems, people or facilities are involved; a portfolio is not a professional authorization.",
+    "tracks": [
+      {
+        "id": "engineering",
+        "title": "Information security engineering",
+        "badge": "Technical track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Inventory four invented system assets and their data classifications, with a one-sentence reason and an unknown owner for each. Deliver a one-page asset register. A reader can trace each classification to the stated case and see which unknowns need confirmation."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read NIST SP 800-53 Rev. 5.1 PE-3 on printed page 169. Create a three-role by three-resource paper permission matrix for an invented facility and visitor system. Mark each cell allowed, denied or unconfirmed, and identify the organization-defined entry point and who must verify authorization. Deliver nine cells and three owner questions; do not connect to any system."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Using the invented PE-3 entry point, draft six paper checks: two for authorization before entry, two for the designated access log and two for the organization-defined visitor escort rule. Record input and expected result for each; leave actual results untested. A reviewer can trace all six checks to a stated control or organization-defined assumption."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Package a simulated findings register with two invented discrepancies, an evidence field, owner, proposed next check and decision gate. Show the release authority separately from the person who would execute an approved change. A reviewer can trace both discrepancies to a test case in the packet."
+          }
+        ]
+      },
+      {
+        "id": "management",
+        "title": "Physical security management",
+        "badge": "Operations track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use a fictional public-facing site and list four protective objectives, the people affected and a decision owner to be confirmed. Deliver a one-page scope statement without drawings or details of a real location."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Produce a two-shift staffing and handoff table for a simulated change. Specify a named role for each shift, briefing status and an escalation contact represented only by a role. A reviewer can identify each pending briefing and handoff."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a visitor procedure with an authorization check, a logging step, a simulated escort rule and a missing-policy list. Mark each organization-defined choice as an assumption, with NIST PE-3 as its reference; do not assert it is a universal legal requirement."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a tabletop contingency memo for an invented system outage. Include two options, an operational tradeoff, owner, decision time and a closure record for each outstanding action. A reviewer can distinguish the proposed plan from an approved plan and find every open item."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Skills and conditions are separate decisions",
+    "summary": "Pick skills to practice, then assess whether the actual work conditions are sustainable. Do not add the two lists into a single score.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "permission",
+        "track": "roleA",
+        "label": "Explain a permission",
+        "summary": "Connect a role to a resource, expected result and evidence.",
+        "interviewQuestions": [
+          "Who reviews the first access-control test I write?"
+        ]
+      },
+      {
+        "id": "evidence",
+        "track": "roleA",
+        "label": "Document a finding",
+        "summary": "Separate observation, impact, uncertainty and next check.",
+        "interviewQuestions": [
+          "How are open defects handed to the control owner?"
+        ]
+      },
+      {
+        "id": "staff",
+        "track": "roleB",
+        "label": "Plan coverage",
+        "summary": "Prepare a shift handoff and identify a missing briefing.",
+        "interviewQuestions": [
+          "Who owns scheduling and relief when a shift is short?"
+        ]
+      },
+      {
+        "id": "incident",
+        "track": "roleB",
+        "label": "Write an operational plan",
+        "summary": "Name the decision, alternatives and outstanding actions.",
+        "interviewQuestions": [
+          "What authority would I have during a site incident?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "focus",
+        "track": "roleA",
+        "label": "Concentration and interruption",
+        "summary": "Compare review deadlines and incident escalation during focused technical work.",
+        "interviewQuestions": [
+          "What does the on-call rotation look like?"
+        ]
+      },
+      {
+        "id": "change",
+        "track": "roleA",
+        "label": "Change windows",
+        "summary": "Find out how release work and after-hours support are scheduled and compensated.",
+        "interviewQuestions": [
+          "Who approves and implements a change?"
+        ]
+      },
+      {
+        "id": "site",
+        "track": "roleB",
+        "label": "Site movement and visitors",
+        "summary": "Compare walking, location, visitor contact and physical demands.",
+        "interviewQuestions": [
+          "Which sites and shifts would I cover?"
+        ]
+      },
+      {
+        "id": "coverage",
+        "track": "roleB",
+        "label": "Emergencies and coverage",
+        "summary": "Compare the actual callout arrangement and backup staffing.",
+        "interviewQuestions": [
+          "Who takes over if I am unavailable?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring one posting and identify a deliverable, reviewer and condition to verify."
+    ],
+    "crossTrackNote": "Technical and operational work meet at shared decisions. Skills can transfer, but access and approval still follow the organization’s authorization.",
+    "offlinePrintHint": "Save these questions to compare two real openings."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a physical access handoff in five minutes",
+    "summary": "Choose either track using this separate invented paper case. No real people, facilities or systems are involved. NIST provides the control concepts; the case assigns the entry point, escort rule and decision rights.",
+    "publicLinksHeading": "Public control: ",
+    "publicLinks": [
+      {
+        "label": "NIST SP 800-53 Rev. 5.1",
+        "href": "https://csrc.nist.gov/CSRC/media/Projects/risk-management/800-53%20Downloads/800-53r5/SP_800-53_v5_1-derived-OSCAL.pdf",
+        "note": "PE-3 control, printed page 169 / PDF page 187."
+      }
+    ],
+    "factSummaryHeading": "Offline control and case: ",
+    "factSummary": "NIST SP 800-53 Rev. 5.1 PE-3, printed page 169, calls for verifying individual authorization before facility access, keeping physical access logs at organization-defined points, and escorting visitors in organization-defined circumstances. In this invented case the organization designates the North door for logging every admitted person and requires an escort for every visitor there. Three synthetic records: employee A has authorization and an entry log; employee B has authorization and entered, but the log is missing; visitor V has authorization pending and no escort assigned and has not entered. Maya alone decides release of the proposed process change. Lee is the authorized operator only after Maya approves. The engineer reports technical evidence; the security manager coordinates site procedures. No release is approved.",
+    "taskA": {
+      "title": "Track A: technical evidence handoff",
+      "instruction": "Count authorized employees and their existing North-door logs. Identify the missing record, how to verify it, and the visitor and release boundaries."
+    },
+    "taskB": {
+      "title": "Track B: site operations handoff",
+      "instruction": "State whether V may enter and which two separate conditions remain unresolved. Identify the next site coordination and record, and state the release and execution boundaries."
+    },
+    "rubricTitle": "Check your handoff",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Meet the two shared checks plus both checks for your chosen track.",
+    "rubricItems": [
+      "Both: Keep V out while authorization is pending and the case-required escort is unassigned; distinguish the organization’s escort choice from the NIST control.",
+      "Both: Name Maya as release decision owner and Lee as authorized operator after approval; do not claim approval has occurred.",
+      "Track A: Count two authorized employees and one existing North-door log; identify B’s missing entry log.",
+      "Track A: Flag the missing log for verified reconstruction or review without inventing a time or marking the check passed.",
+      "Track B: Separate V’s pending authorization from the missing escort and coordinate each with its responsible site role.",
+      "Track B: Record the pending conditions and the proposed handoff; do not equate a briefing or escort assignment with release approval."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Both employees are authorized, but only one of their two North-door entries has a log. B entered without the required record; I would flag it for an authorized review and reconstruction from verified evidence, leaving the time unknown rather than marking the check passed. V stays out while authorization and the case-required escort remain pending; the all-visitor escort rule is this organization’s choice. Maya alone decides the process release, and Lee may operate only after her approval. No approval has been recorded.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "V has not entered and stays out: the authorization is pending and no escort is assigned. I would coordinate the authorization check and escort assignment with the responsible site roles, then record each status separately in the handoff. The all-visitor escort rule is this organization’s choice. I would also flag B’s missing North-door entry log for review. Maya decides the process release; Lee is authorized to operate only after she approves. Neither a briefing nor an escort assignment is that approval."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Each tool answers a different question; choose the one that fits your current decision.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore the activities you want to try.",
+        "purposeHint": "Use when your direction is still open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work style and conditions.",
+        "purposeHint": "Use when your work environment is the question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put two other career profiles side by side.",
+        "purposeHint": "Use when another occupation is on your shortlist.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your plan",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Save interview questions",
+        "description": "Record the evidence and next actions you want to collect.",
+        "purposeHint": "Use when you are ready to investigate an opening.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Information Security Engineers",
+        "href": "/en/career/jobs/information-security-engineers"
+      },
+      {
+        "label": "Security Managers",
+        "href": "/en/career/jobs/security-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "Which role pays more and how should I compare offers?",
+      "answer": "The available May 2025 wage columns describe the broader Computer Occupations, All Other and Facilities Managers groups, not these detailed jobs, so they cannot establish a role-specific pay gap. Compare guaranteed salary or hourly pay at expected paid hours, then list conditional bonuses, shift or callout payments and benefits separately. A role’s level may reflect its authorized technical decisions, site coverage, staffing or budget responsibility; check the employer’s grade criteria rather than assuming a skill guarantees a higher ceiling. Avoid a position limited to forwarding alerts or paperwork if you need substantive practice: ask for a reviewed control test or operational plan. Compare same-metro offers with travel, training costs and overtime rules shown explicitly; exemptions depend on actual duties and pay."
+    },
+    {
+      "id": "entry",
+      "question": "Which path should I start with?",
+      "answer": "Start with the work you can test safely: a permission matrix for engineering or a shift and contingency plan for physical security management. O*NET places both in Job Zone Four, a broad preparation category rather than a universal entry requirement. A degree route has tuition, fees and living costs; subtract grants and scholarships but keep borrowing as debt. A paid security or IT support role may provide income while you learn, but its duties and advancement are specific to the employer. At year five compare cumulative net earnings, remaining debt, documented assignments and qualifications, not an assumed guaranteed promotion. A manager position can require substantial previous experience even if an entry-level site job is available sooner."
+    },
+    {
+      "id": "licenses",
+      "question": "Do I need a state license to be a security manager?",
+      "answer": "It depends on the actual work and jurisdiction. California’s PSE registration applies to a defined proprietary employer; Texas DPS describes notice and registry for specified internal-security departments and officer duties. Neither source says every individual with this title needs the same license. If the business offers regulated services to third parties, investigate the separate business authorization and individual requirements with the relevant state agency. ASIS CPP is a voluntary professional credential and does not replace legal authorization."
+    },
+    {
+      "id": "switch",
+      "question": "Can I move from physical security to information security engineering?",
+      "answer": "Yes, but plan a change in evidence and technical depth. A site manager can bring incident communication, risk thinking and operational context; engineering work additionally calls for system concepts, access controls and verified technical findings. Build a paper permissions matrix and a test plan, then seek supervised opportunities with clear authorization. Moving the other way means building evidence of staffing, contingency planning and operational decision-making. An existing title does not automatically grant either system access or site-management authority."
+    },
+    {
+      "id": "same",
+      "question": "Is a security manager the same as a cybersecurity manager?",
+      "answer": "Not in this comparison. O*NET 11-3013.01 describes management of organizational security including physical security and employee and facility safety. A cybersecurity manager posting may cover a different set of systems, people and responsibilities. Read the deliverables and reporting lines instead of mapping a job title to an occupation automatically. A shared access-control system can require both technical and physical teams without merging their approval rights."
+    },
+    {
+      "id": "automation",
+      "question": "What can software automate in 2026?",
+      "answer": "Tools can collect logs, sort records and help organize repeatable checks where configured for those tasks. NIST assessment guidance describes support for automated assessment, while the NIST cybersecurity framework states outcomes rather than assigning a single process. People still need to verify inputs, interpret exceptions, coordinate site coverage and act within their assigned decision rights. This does not establish a replacement percentage or predict staffing. An automated finding is evidence to review, not permission to release a change."
+    },
+    {
+      "id": "handoff",
+      "question": "Who approves a visitor-system change?",
+      "answer": "The organization’s designated change or release owner decides under its own procedure. An engineer may supply permission tests and unresolved defects; the security manager may supply briefing and staffing readiness. An authorized operator executes an approved change. In the paper exercise those roles are assigned expressly; an actual employer may arrange the handoff differently. Ask how the decision and any outstanding risks are recorded."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Occupation, wages and controls",
+      "links": [
+        {
+          "label": "O*NET Information Security Engineers",
+          "href": "https://www.onetonline.org/link/summary/15-1299.05",
+          "note": "Tasks and Job Zone"
+        },
+        {
+          "label": "O*NET Security Managers",
+          "href": "https://www.onetonline.org/link/summary/11-3013.01",
+          "note": "Physical security tasks and Job Zone"
+        },
+        {
+          "label": "Engineering wage group, California",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.05?st=CA",
+          "note": "BLS May 2025, Computer Occupations, All Other"
+        },
+        {
+          "label": "Engineering wage group, Texas",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.05?st=TX",
+          "note": "BLS May 2025, Computer Occupations, All Other"
+        },
+        {
+          "label": "Management wage group, California",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.01?st=CA",
+          "note": "BLS May 2025, Facilities Managers"
+        },
+        {
+          "label": "Management wage group, Texas",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.01?st=TX",
+          "note": "BLS May 2025, Facilities Managers"
+        },
+        {
+          "label": "BLS wage concepts",
+          "href": "https://www.bls.gov/news.release/ocwage.htm",
+          "note": "Employee scope and wage exclusions"
+        },
+        {
+          "label": "BLS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentile interpretation"
+        },
+        {
+          "label": "California BSIS PSE fact sheet",
+          "href": "https://www.bsis.ca.gov/forms_pubs/ppse_fact.pdf",
+          "note": "January 2025, pages 1–2, defined employer registration"
+        },
+        {
+          "label": "Texas DPS internal security registration",
+          "href": "https://www.dps.texas.gov/section/private-security/private-business-internal-security-registration-requirement",
+          "note": "Department registry and specified conditions"
+        },
+        {
+          "label": "NIST SP 800-53 Rev. 5.1",
+          "href": "https://csrc.nist.gov/CSRC/media/Projects/risk-management/800-53%20Downloads/800-53r5/SP_800-53_v5_1-derived-OSCAL.pdf",
+          "note": "PE-3 control, printed page 169 / PDF page 187: verify authorization, designated-point logs and organization-defined visitor escort circumstances."
+        },
+        {
+          "label": "NIST Cybersecurity Framework 2.0",
+          "href": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+          "note": "Six functions and outcomes"
+        },
+        {
+          "label": "CISA security convergence",
+          "href": "https://www.cisa.gov/sites/default/files/publications/Security%2520Convergence%2520-%2520Achieving%2520Integrated%2520Security%25202022%2520Edition.final_.pdf",
+          "note": "2022 federal interagency guidance"
+        },
+        {
+          "label": "ASIS certification handbook",
+          "href": "https://www.asisonline.org/globalassets/certification/documents/certification-handbook_final.pdf",
+          "note": "CPP eligibility, page 18"
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net cost and loans"
+        },
+        {
+          "label": "U.S. Department of Labor overtime advisor",
+          "href": "https://webapps.dol.gov/elaws/whd/flsa/overtime/cr6.htm",
+          "note": "Duties and compensation determine exemption"
+        },
+        {
+          "label": "NIST assessment procedures",
+          "href": "https://csrc.nist.gov/news/2022/security-privacy-control-assessment-procedures",
+          "note": "Assessment and automation support"
+        },
+        {
+          "label": "BLS estimate calculation",
+          "href": "https://www.bls.gov/opub/hom/oews/calculation.htm",
+          "note": "May 2025 panels and annualization"
+        },
+        {
+          "label": "NIST physical access overlay",
+          "href": "https://csrc.nist.gov/CSRC/media/Projects/risk-management/documents/overlayRepo/Electronic%20Physical%20Access%20Control%20Systems/ePACS%20Overlay_v1_SP800-53rev5-April2021.pdf",
+          "note": "PE-3 access authorization and logs"
+        },
+        {
+          "label": "DOL administrative exemption",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/17c-overtime-administrative",
+          "note": "Exemption depends on duties and pay"
+        }
+      ]
+    }
+  ]
+}

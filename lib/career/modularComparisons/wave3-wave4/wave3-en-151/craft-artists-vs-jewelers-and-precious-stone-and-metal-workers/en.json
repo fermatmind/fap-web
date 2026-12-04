@@ -1,0 +1,656 @@
+{
+  "pairId": "craft-artists-vs-jewelers-and-precious-stone-and-metal-workers",
+  "locale": "en",
+  "title": "Craft Artist vs. Jeweler: Design the Brooch or Make the Repair Fit?",
+  "shortTitle": "Craft Artist vs. Jeweler",
+  "description": "Compare studio craft with jewelry making and repair. Follow a brooch from an approved appearance to a measured fit and a supportable materials claim.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A museum shop approves the face of a commemorative brooch. On the back, the planned clasp covers part of the inscription. The craft artist can show what shape, finish and orientation make the piece recognizable. The jeweler can document a fit or repair change, check the relevant dimensions and deliver an inspected piece within the approved work order. Explore studio craft if you want material expression to drive the brief. Explore jewelry work if you want small, measurable differences to drive decisions about fit, finishing or repair.",
+    "roleA": {
+      "badgeTitle": "Craft Artist",
+      "riasecLabel": "Holland ARE",
+      "aliases": "Craftsperson, studio maker and wearable artist may describe medium-specific work. Look for an identifiable object or edition.",
+      "keywords": "Object studies, finish samples, limited editions and commissions."
+    },
+    "roleB": {
+      "badgeTitle": "Jeweler",
+      "riasecLabel": "Holland RAC",
+      "aliases": "Jeweler is used here for Jewelers and Precious Stone and Metal Workers. Bench jeweler and jewelry repair technician can describe making or servicing work. Check sales, repair and quality duties separately.",
+      "keywords": "Work order, clasp clearance, component fit and inspection."
+    },
+    "interviewBoundaryTitle": "Ask where your work goes",
+    "interviewBoundaryQuestions": [
+      "Which part of a commissioned piece do I get to redesign after a client review, and how do we record the accepted version?",
+      "Which repair or production checks can a trainee document, and who clears a piece for return to the customer?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests suggested by the role profile. Demonstrated skills, working conditions and credentials need separate evidence."
+  },
+  "topology": {
+    "title": "How the back of a brooch can change the work",
+    "summary": "Jewelry is a medium some craft artists use. A wearable craft studio can assign the same person to design and fabrication. In a production or repair shop the decision trail matters even more because the person who checks the piece may be separate from the person who priced or made it. Separate what the buyer wants to see from what the shop can actually accept.",
+    "ariaLabel": "Three work steps each for Craft Artist and Jeweler with their shared handoff",
+    "leftZoneTitle": "Craft Artist",
+    "leftSteps": [
+      {
+        "title": "Explore form and finish",
+        "detail": "Compare two visual studies and record front, back and orientation."
+      },
+      {
+        "title": "Record a reference",
+        "detail": "Record the accepted finish and protect the visible inscription."
+      },
+      {
+        "title": "Hand off fixed attributes",
+        "detail": "Send the reference and any appearance changes for client approval."
+      }
+    ],
+    "centerZoneTitle": "Appearance and fit",
+    "upperBridge": {
+      "title": "Craft handoff",
+      "line1": "Approved face and protected inscription",
+      "line2": "Limits of acceptable appearance changes"
+    },
+    "lowerBridge": {
+      "title": "Jewelry review back to design",
+      "line1": "Measured space and proposed placement",
+      "line2": "Unverified material or release criteria"
+    },
+    "rightZoneTitle": "Jeweler",
+    "rightSteps": [
+      {
+        "title": "Read intake and record claims",
+        "detail": "Record the requested work and known or unverified material claims."
+      },
+      {
+        "title": "Check fit on the available record",
+        "detail": "Check clasp clearance against the recorded space and orientation."
+      },
+      {
+        "title": "Prepare for acceptance",
+        "detail": "Record shop approval, inspection and the seller’s claim status separately."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the studio brief and the bench work order",
+    "summary": "Both roles use close visual judgment. A craft edition can tolerate intentional surface variation. In repair and production, a small dimensional or claim discrepancy can block delivery even when the piece looks right.",
+    "roleAColumn": "Craft Artist",
+    "roleBColumn": "Jeweler",
+    "expandButtonLabel": "Show 2 more: Approval and execution and Learning curve and progression",
+    "collapseButtonLabel": "Show fewer dimensions",
+    "rows": [
+      {
+        "id": "comparison-1",
+        "dimension": "Core deliverable",
+        "roleA": "A finished object or a signed-off visual reference for a commission or edition. A good specification records surface, orientation and which variation the customer accepts. It gives a second worker the approved reference without requiring them to copy an accidental feature.",
+        "roleB": "A completed item or repair plus a traceable work order and inspection information. The receiver can see which geometry, fit or authorized changes were reviewed, and which material descriptions have a documented basis. A repair description is separate from a sales listing.",
+        "defaultVisible": true
+      },
+      {
+        "id": "comparison-2",
+        "dimension": "Employers and project cycles",
+        "roleA": "Craft studios, shops selling their own wares or commissioned artists can work across retail drops and private orders. Demand can vary by show or client. An employed studio maker has different scheduling and collections exposure from someone selling their own work.",
+        "roleB": "Retail repair shops, jewelry manufacturers and custom production studios create different mixes of duties. There are bench roles that examine and repair items and separate production roles with order queues and quality review. Ask whether the job includes intake, design and inspection or one link in the chain.",
+        "defaultVisible": true
+      },
+      {
+        "id": "comparison-3",
+        "dimension": "Tools and working materials",
+        "roleA": "Use drawings, finish swatches, ruler and consistent visual records to communicate intent. For wearable craft, a paper card or photo comparison can document orientation without proving wear, composition or any physical quality. Confirm what a buyer is approving in plain terms.",
+        "roleB": "A bench jeweler may use magnification such as a loupe plus dimensional inspection and job records. CAD such as Rhino can give distance between design points. GIA Quality Assurance Benchmarks illustrate checking workmanship against a criterion in a specific material and task, not using a generic visual guess.",
+        "defaultVisible": true
+      },
+      {
+        "id": "comparison-4",
+        "dimension": "Working conditions and trade-offs",
+        "roleA": "There can be long stretches of handwork, up-front sample cost and client rounds that are hard to bill. Independent artists also spend time selling and documenting goods. Compare the income pattern and studio conditions before treating a satisfying weekend practice as a workable business.",
+        "roleB": "Close bench attention and repeated inspection can be physically demanding, and a damaged customer item adds emotional stakes. Some retail jobs combine counter discussion with bench assignments. Ask about work rotation, error review and exactly when a reviewer takes over a difficult job.",
+        "defaultVisible": true
+      },
+      {
+        "id": "comparison-5",
+        "dimension": "Preparation and switch point",
+        "roleA": "The BLS entry table lists no formal educational credential as typical for Craft Artists and long-term on-the-job training. Show how a material or design decision changed the result. A photo is stronger when accompanied by a finish, accepted variation and cost note.",
+        "roleB": "BLS lists high school or equivalent and long-term on-the-job training as typical for jeweler work. Bench supervision and suitable education can teach different skills. Show you understand intake, measurement and acceptance as a sequence before paying for a program that mainly teaches one software package.",
+        "defaultVisible": true
+      },
+      {
+        "id": "comparison-6",
+        "dimension": "Approval and execution",
+        "roleA": "The artist may propose a changed visible design. The named client or studio lead decides if it stays within the accepted commission. If the same artist is also the marketer, the duty to support material descriptions is additional work.",
+        "roleB": "The jeweler may propose a fix and a price basis. The shop and customer’s authorized change process governs the new scope and cost. The shop lead assigns execution and checks release. The seller or marketer owns the description used in the sales channel.",
+        "defaultVisible": false
+      },
+      {
+        "id": "comparison-7",
+        "dimension": "Learning curve and progression",
+        "roleA": "From one attractive piece, grow toward a costed edition, a stable finish standard and client revisions you can control. If you only finish a standard object all day, ask whether you can learn to create the reference, plan an edition or estimate the work.",
+        "roleB": "From intake and repeat tasks, grow toward documenting unusual fit constraints, review readiness and inspection decisions. A role that only does sales intake or image retouching may have limited exposure to how finished or repaired pieces are accepted or sent back.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The brooch passes the front view, then fails the back view",
+    "summary": "In this simulated U.S. museum-shop commission, a designer wants to preserve the front and a dated inscription. A bench team receives two clasp sketches against a stated clear area. A sales draft also includes a material statement whose support has not arrived.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "One clasp fits the measured footprint on paper. The other does not. Neither the correct fit nor an accepted photo proves the material statement.",
+    "triggerCaveat": "The scenario concerns a paper work order and release conditions. It contains no bench operation or method for treating or identifying materials.",
+    "rows": [
+      {
+        "stage": "Record visual scope",
+        "roleLabel": "Craft Artist",
+        "tone": "roleA",
+        "verifiedFacts": "The client accepts the front reference and wants the back inscription visible.",
+        "openGaps": "The designer has yet to see the paper change in its mounted orientation.",
+        "actionAndApproval": "The artist sends the registered sketch. The client accepts any change in orientation or visible appearance before the shop acts on that part of the scope."
+      },
+      {
+        "stage": "Record fit and claim status",
+        "roleLabel": "Jeweler",
+        "tone": "roleB",
+        "verifiedFacts": "One clasp candidate has positive room within the recorded clear span.",
+        "openGaps": "A plausible fit is separate from physical verification and the materials file is incomplete.",
+        "actionAndApproval": "The jeweler prepares a dimension comparison and holds the unsupported claim for the seller’s review. The shop lead must clear any work order before the assigned bench jeweler takes it."
+      },
+      {
+        "stage": "Clear release or keep the hold",
+        "roleLabel": "Jeweler",
+        "tone": "roleB",
+        "verifiedFacts": "The customer and shop can refer to the same signed-off version and acceptance criteria.",
+        "openGaps": "The seller still needs evidence appropriate to the claim it plans to make.",
+        "actionAndApproval": "The shop lead clears work when the fit scope is accepted. The seller’s designated reviewer separately clears supported wording before the product coordinator uses it."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What clears the hold",
+    "recoveryAcceptanceCriteria": "Keep the selection conditional until the recorded clearance, front orientation and unobstructed inscription have been verified for the approved design. Tie any public material disclosure to documentary evidence. A paper dimension clears only the fit screen, leaving real workmanship and marketing decisions with their respective reviewers.",
+    "defenseLayerNote": "Customer approval preserves what the object means to its owner. The work order and material record preserve what the shop and seller can substantiate."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry routes and who can approve",
+    "summary": "Read the employee wage tables separately from the cost of getting into either role. Use the U.S. and state sources below to verify the work you would actually be hired to do.",
+    "salaryHeading": "May 2025 wages and how to compare offers",
+    "salaryBody": "At the national median the jewelry employee wage is higher, but the craft 90th percentile is above the jewelry 75th. In May 2025 OEWS, the 10th, 25th, 50th, 75th and 90th percentiles were $25,960 / $35,020 / $46,080 / $58,240 / $71,990 for Craft Artists and $35,580 / $39,520 / $52,540 / $69,810 / $87,540 for Jewelers and Precious Stone and Metal Workers. These are exact U.S. occupation rows, measured in USD/year in the same period. California medians were $100,540 and $60,790. New York medians were $49,020 and $61,720, respectively. The differences describe each state’s employee medians. An individual’s switching outcome depends on the actual opportunity. OEWS covers gross straight-time wages, excluding overtime premiums and benefits. Self-employed earnings are outside OEWS.\n\nA jewelry employee may have hourly or salary pay, plus separately stated sales or production incentives when the job includes them. An owner bills for a project, unit or repair, and pays for materials, inspections, rejected work, insurance, shipping and time between orders. A studio commission may require deposits and later installments. Learning to own a difficult intake or final inspection can change the scope an employer assigns. Check how that scope maps to pay levels and whether sales targets are really part of the job.\n\nMap five years from the first paid month. A paid bench trainee route can gain review time sooner. A program can offer structured practice but requires net tuition, equipment and possibly income forgone. Compare hours actually paid, assistance or debt and whether a mentor signs off on relevant experience. A craft business needs a reserve for sample time, materials and seasons with slower sales. For two local employee offers, separate annual guaranteed pay, terms for commissions or overtime, benefits, commute and any repayment clause for training. Compare first-year cash and the year-five total rather than adding expected commissions to base as if guaranteed.",
+    "certs": [
+      {
+        "name": "Bench training and shop responsibility",
+        "officialScope": "The BLS describes jewelry training and routes that can include work alongside a bench jeweler. GIA’s Quality Assurance Benchmarks illustrate workmanship review. They are separate from authority to accept a customer’s item or release a repair.",
+        "workplaceBoundary": "A shop can link training to supervised tasks and restrict independent work by assignment. Documented inspection creates evidence that the intended change meets the agreed criteria.",
+        "verificationTips": "Ask who reviews a beginner’s work, how rework is escalated, and which work orders the role can prepare, approve or release.",
+        "officialLinks": [
+          {
+            "label": "BLS jewelers",
+            "href": "https://www.bls.gov/ooh/production/jewelers-and-precious-stone-and-metal-workers.htm",
+            "note": "workshop/retail work, role routes and training."
+          },
+          {
+            "label": "GIA quality assurance benchmark purpose",
+            "href": "https://www.gia.edu/quality-assurance-benchmark-intro",
+            "note": "inspection against criteria and repair/alteration scope, no process instruction copied."
+          }
+        ]
+      },
+      {
+        "name": "Product descriptions and seller registration",
+        "officialScope": "The FTC Jewelry Guides address truthful product representations and material disclosures. California’s seller permit guidance can apply to temporary craft sales, and New York describes a Certificate of Authority for taxable show sales.",
+        "workplaceBoundary": "The seller or responsible marketer checks descriptions. State registration concerns the business and taxable sales, independent of hiring or bench skill. A supplier description or a requested finish is not proof of material composition.",
+        "verificationTips": "Ask how the shop keeps support for metal or stone statements and who reviews the public wording before a listing goes live. Check state requirements by transaction type.",
+        "officialLinks": [
+          {
+            "label": "FTC Jewelry Guides",
+            "href": "https://www.ftc.gov/news-events/topics/tools-consumers/jewelry-guides",
+            "note": "How to describe material and quality accurately in jewelry marketing."
+          },
+          {
+            "label": "FTC advertising diamonds, gemstones and pearls",
+            "href": "https://www.ftc.gov/business-guidance/resources/loupe-advertising-diamond-gemstones-pearls",
+            "note": "representations of weight and origin/provenance descriptions tied to product characteristics."
+          },
+          {
+            "label": "16 CFR Part 23",
+            "href": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23",
+            "note": "federal Guides on jewelry marketing, not a trade credential or production test."
+          },
+          {
+            "label": "California CDTFA seller registration",
+            "href": "https://cdtfa.ca.gov/formspubs/pub51/getting-started-and-filing-your-return.htm",
+            "note": "temporary sales including craft fairs can trigger seller's permit."
+          },
+          {
+            "label": "New York Department of Taxation and Finance sales tax registration",
+            "href": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/how_to_register_for_nys_sales_tax.htm",
+            "note": "taxable sales at shows, regular Certificate of Authority, separate from credential for worker."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Two questions before accepting an offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Entry assignment",
+        "question": "Which concrete sample or work order will I prepare first, and what skill would it demonstrate?"
+      },
+      {
+        "label": "Review and progression",
+        "question": "Who approves progression, and which added responsibility or compensation level goes with it?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks",
+    "title": "Four weeks of design and work-order evidence",
+    "summary": "Use the public Copyright Office, FTC and GIA material below as paper references. Use safe drawings or existing reference photos. All acceptance exercises are simulated and no real jewelry bench processing is needed.",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "Craft Artist",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make an annotated reference sheet from two visual studies of a wearable object. Use the Copyright Office distinction to flag one creative element and one utilitarian feature. Label what the client could approve."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a small edition ledger with a finish reference and an allowed variation for three hypothetical copies. Ask someone else to identify the one copy that needs review."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the FTC Jewelry Guides and prepare three proposed descriptors with an evidence column. Change one field to pending and remove that statement from a simulated sales card."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a commission change record showing which approved design attribute a requested change affects and who needs to approve it. Have a reader point to both old and new references."
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "Jeweler",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read GIA’s introduction to Quality Assurance Benchmarks. Make a simulated inspection card with condition, criterion, evidence and reviewer. Use one documented deviation as an example."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the Rhino distance documentation to draw a paper envelope with two candidate geometries. Check one pair of endpoints by hand and state the model unit and limitation."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a repair-intake decision tree on paper. Include the accepted scope, newly found condition, customer decision and a named release checkpoint. Mark two branches that remain held."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the FTC material descriptions guidance to audit a paper work order against a proposed product card. Record which descriptions are supported, which are held and who owns the release decision."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Find out what you would get to do",
+    "summary": "Check one skill at a time and separately mark each condition that could affect your job choice. Being able to inspect jewelry does not decide whether you want daily intake or repeated bench work.",
+    "skillsHeading": "Skills to demonstrate",
+    "skillsOptions": [
+      {
+        "id": "surface",
+        "label": "Express a finish clearly",
+        "summary": "Compare two safe visual studies and write the observable finish difference a customer can review.",
+        "interviewQuestions": [
+          "What reference does the client accept before we price the next change?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "fit",
+        "label": "Check a dimensional claim",
+        "summary": "Show an annotated dimension, its unit and how the available envelope limits a component.",
+        "interviewQuestions": [
+          "Which tolerance or inspection criteria does a trainee learn first?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "claim",
+        "label": "Trace one materials statement",
+        "summary": "Identify evidence and distinguish verified information from a description that still needs a check.",
+        "interviewQuestions": [
+          "How does the shop flag unsupported claims for follow-up?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can accept",
+    "conditionsOptions": [
+      {
+        "id": "business",
+        "label": "Selling and unpaid time",
+        "summary": "Check when client messages, photography or packing would interrupt work you expected to reserve for making.",
+        "interviewQuestions": [
+          "What happens to the schedule if a buyer wants a second revision?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "bench",
+        "label": "Precision and pace",
+        "summary": "Decide whether close-up attention and time at one workstation are sustainable across a busy week.",
+        "interviewQuestions": [
+          "How are difficult inspection or repair cases rotated and reviewed?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "intake",
+        "label": "Customer accountability",
+        "summary": "Decide whether short, precise updates on someone’s valuable item sound acceptable under pressure.",
+        "interviewQuestions": [
+          "Who contacts a customer when an estimate has to change?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which concrete sample or work order will I prepare first, and what skill would it demonstrate?",
+      "Who approves progression, and which added responsibility or compensation level goes with it?"
+    ],
+    "crossTrackNote": "Visual judgment can transfer both ways. Let evidence quality, customer responsibility and the pace of the work guide the choice.",
+    "offlinePrintHint": "Write one object you could discuss in an interview, one condition you need to verify and one question for a lead."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes: one brooch, two clasp drawings",
+    "summary": "Choose either track. Work on paper or in plain text. The public references show why shop acceptance and a material description require different kinds of evidence. The work order, dimensions and role assignments are simulated.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Paper brief: ",
+    "publicLinks": [
+      {
+        "label": "GIA quality assurance benchmark purpose",
+        "href": "https://www.gia.edu/quality-assurance-benchmark-intro",
+        "note": "inspection against criteria and repair/alteration scope, no process instruction copied."
+      },
+      {
+        "label": "FTC Jewelry Guides",
+        "href": "https://www.ftc.gov/news-events/topics/tools-consumers/jewelry-guides",
+        "note": "How to describe material and quality accurately in jewelry marketing."
+      }
+    ],
+    "taskA": {
+      "title": "Track A • Preserve the look",
+      "instruction": "Write the F2 visual handoff with the eligible count over both clasp candidates. Show the dimension calculation for the selected candidate. Explain when the client would need to review a change and who approves work versus performs it."
+    },
+    "taskB": {
+      "title": "Track B • Record fit and a claims hold",
+      "instruction": "Write a fit line for each drawing. Compare the required room with the clear span in millimeters. Name which proposal can advance on paper and who clears work, performs it and handles the missing statement."
+    },
+    "rubricTitle": "Check your selected track",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose either track. Meet both common checks and both checks for your track.",
+    "rubricItems": [
+      "Common: Identify B4, one eligible clasp out of two, and A’s remaining 1 millimeter.",
+      "Common: Separate shop lead approval from execution by the assigned bench jeweler and keep the paperwork conditional.",
+      "Track A: Name F2, unchanged orientation and the fully visible inscription.",
+      "Track A: Return visible changes to the client and avoid claiming a material property.",
+      "Track B: Show B is short of space by 3 millimeters and extends into the inscription.",
+      "Track B: Hold material wording pending evidence and route it to the seller’s reviewer."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "For B4 keep face reference F2, its orientation and the full inscription visible. A is the one paper candidate of two: 24 minus 23 leaves 1 millimeter, and the drawing keeps the inscription clear. If a proposed change affects visible appearance, return it to the client. Paper fit supports further review only. The shop lead approves the work order and the assigned bench jeweler performs only approved work. I make no material claim from the drawing.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "B4 has one candidate out of two for further review. A leaves 1 millimeter (24 minus 23) in the clear span. B is short by 3 millimeters (24 minus 27) and extends into the inscription. Record A as conditional on shop lead approval of the work order, with the assigned bench jeweler executing only approved work. The supplier statement is missing. Keep the material wording held for the seller’s reviewer until evidence supports it.",
+    "factSummary": "Work order B4 covers one commemorative brooch. The client accepts face reference F2 and requires the same orientation and a fully visible inscription. The approved drawing identifies one clear span of 24 millimeters. Within that span only, clasp A needs 23 millimeters including all clearance, and clasp B needs 27 millimeters including all clearance. The drawing places A clear of the inscription. B extends into it. Both sketches are candidates. A supplier material statement is missing.\n\nThe client approves changes to visible appearance. The shop lead approves any work order and the assigned bench jeweler executes only approved work. The seller’s reviewer clears supported product wording. Here a fit on the page qualifies a candidate for further review. It does not clear fabrication, repair or public wording."
+  },
+  "tools": {
+    "title": "Pick the next step that fits your decision",
+    "summary": "Choose one tool for the question you still have. Read the job profiles for a closer look at each role’s tasks and entry routes.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Use the interest profile when several kinds of work appeal to you and you need a starting vocabulary.",
+        "purposeHint": "Pick an activity to investigate from your interest pattern.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Use this when the role sounds appealing but the working conditions may decide whether you can sustain it.",
+        "purposeHint": "Identify a work condition worth testing in a real job description.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Choose another pair if you found a related title that owns a different part of the handoff.",
+        "purposeHint": "Put two job profiles side by side.",
+        "ctaLabel": "Choose a pair",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Interview worksheet",
+        "tone": "accent",
+        "title": "Career interest worksheet",
+        "description": "Capture your target role, the evidence that changed your mind, and one concrete follow-up for a recruiter or mentor.",
+        "purposeHint": "Record a question you can use.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each career profile",
+    "profileLinks": [
+      {
+        "label": "Craft Artist",
+        "href": "/en/career/jobs/craft-artists"
+      },
+      {
+        "label": "Jeweler",
+        "href": "/en/career/jobs/jewelers-and-precious-stone-and-metal-workers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare a paid bench role with an independent craft practice?",
+      "answer": "Start with guaranteed bench wages and written terms for sales incentives or paid extra shifts. Calculate studio income after materials, rejected work, fees, returns and time you cannot invoice. Check whether documenting a difficult repair or owning final inspection enters the shop’s grade decisions. If the opening mostly involves labeling jobs at a counter, ask what bench evidence you would be trained to review. For same-city offers compare hours, training terms, benefits and travel. Then price the craft practice separately under low- and high-order volumes."
+    },
+    {
+      "id": "ai",
+      "question": "What can software and AI actually help with in 2026?",
+      "answer": "Rhino’s documented Distance command returns a dimension between modeled points. Illustrator’s Generative Recolor can propose a palette for colored vectors, so a craft artist can consider alternatives without changing the original reference. Measurement in a file depends on scale, units and geometry, and a color variation depends on the supplied image. A human verifies the physical fit and work quality and checks evidence for claims about metal or stones. Keep the shop lead’s acceptance separate from a CAD report or generated listing draft."
+    },
+    {
+      "id": "switch",
+      "question": "Can a craft artist switch into jewelry repair?",
+      "answer": "An object portfolio can demonstrate form, finish and patient iteration. Add evidence that you can intake an existing item, explain a measured limitation and track approval of a change without assuming a material claim. A shop may expect supervised experience to establish bench competence. If a school or job promises that exposure, identify who reviews condition records and work after an error, not just which tools trainees see."
+    },
+    {
+      "id": "role",
+      "question": "Can a jeweler also be the artist?",
+      "answer": "Yes. An independent wearable artist may design, make and market a piece. Make the work products visible even if the same person owns them. Start with the accepted design, then keep a distinct dimensions or inspection record and verified sales language. A customer who buys a finished statement piece can care about visual intent. A repair customer will also want the object’s history and the agreed intervention respected."
+    },
+    {
+      "id": "customer",
+      "question": "Who approves a repair that changes appearance?",
+      "answer": "Follow the work order and the shop’s decision process. The customer or designated owner accepts a material change in the agreed visible result. A bench lead checks whether the work can be accepted under the shop’s standards and assigns work when the scope is clear. A revised quote or drawing is evidence for consent, while a completion record documents what actually happened under that approved scope."
+    },
+    {
+      "id": "proof",
+      "question": "What is the best first portfolio piece for either path?",
+      "answer": "For craft, show an accepted appearance reference with the intended variation and why it matters. For jewelry, show a simulated intake and acceptance record with dimensions, the remaining fit question and evidence needed before release. Add a claim you deliberately left out because the support was missing. Those records give a mentor more to discuss than a polished photo with no account of decisions."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "U.S. occupation tasks and entry routes",
+      "links": [
+        {
+          "label": "Craft Artist O*NET task profile",
+          "href": "https://www.onetonline.org/link/summary/27-1012.00"
+        },
+        {
+          "label": "Jeweler O*NET task profile",
+          "href": "https://www.onetonline.org/link/summary/51-9071.00"
+        },
+        {
+          "label": "BLS craft and fine artists",
+          "href": "https://www.bls.gov/OOH/arts-and-design/craft-and-fine-artists.htm",
+          "note": "distinguish exact craft data from broad article title, employee versus independent."
+        },
+        {
+          "label": "BLS jewelers",
+          "href": "https://www.bls.gov/ooh/production/jewelers-and-precious-stone-and-metal-workers.htm",
+          "note": "workshop/retail work, role routes and training."
+        },
+        {
+          "label": "BLS occupational projections and characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Detailed SOCs and typical education and training for entry."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 U.S. and state employee wages",
+      "links": [
+        {
+          "label": "Craft Artist national annual percentiles",
+          "href": "https://www.onetonline.org/link/localwages/27-1012.00",
+          "note": "United States annual wages table, p10 through p90, BLS May 2025."
+        },
+        {
+          "label": "Jeweler national annual percentiles",
+          "href": "https://www.onetonline.org/link/localwages/51-9071.00",
+          "note": "United States annual wages table, p10 through p90, BLS May 2025."
+        },
+        {
+          "label": "Craft Artist California wages",
+          "href": "https://www.onetonline.org/link/localwages/27-1012.00?st=CA",
+          "note": "Annual wages table, state row, May 2025 OEWS."
+        },
+        {
+          "label": "Craft Artist New York wages",
+          "href": "https://www.onetonline.org/link/localwages/27-1012.00?st=NY",
+          "note": "Annual wages table, state row, May 2025 OEWS."
+        },
+        {
+          "label": "Jeweler California wages",
+          "href": "https://www.onetonline.org/link/localwages/51-9071.00?st=CA",
+          "note": "Annual wages table, state row, May 2025 OEWS."
+        },
+        {
+          "label": "Jeweler New York wages",
+          "href": "https://www.onetonline.org/link/localwages/51-9071.00?st=NY",
+          "note": "Annual wages table, state row, May 2025 OEWS."
+        },
+        {
+          "label": "BLS May 2025 technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "OEWS wage definition, survey coverage and reporting method."
+        },
+        {
+          "label": "BLS statewide May 2025 tables",
+          "href": "https://www.bls.gov/oes/2025/may/oessrcst.htm",
+          "note": "geographic tables and downloads."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "How to compare net price, grants and loans."
+        }
+      ]
+    },
+    {
+      "id": "practice-authority",
+      "title": "U.S. guidance and named state examples",
+      "links": [
+        {
+          "label": "FTC Jewelry Guides",
+          "href": "https://www.ftc.gov/news-events/topics/tools-consumers/jewelry-guides",
+          "note": "How to describe material and quality accurately in jewelry marketing."
+        },
+        {
+          "label": "FTC advertising diamonds, gemstones and pearls",
+          "href": "https://www.ftc.gov/business-guidance/resources/loupe-advertising-diamond-gemstones-pearls",
+          "note": "representations of weight and origin/provenance descriptions tied to product characteristics."
+        },
+        {
+          "label": "16 CFR Part 23",
+          "href": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-23",
+          "note": "federal Guides on jewelry marketing, not a trade credential or production test."
+        },
+        {
+          "label": "U.S. Copyright Office Useful Articles",
+          "href": "https://www.copyright.gov/register/va-useful.html",
+          "note": "The distinction between separately identifiable artistic expression and the function of an object."
+        },
+        {
+          "label": "California CDTFA seller registration",
+          "href": "https://cdtfa.ca.gov/formspubs/pub51/getting-started-and-filing-your-return.htm",
+          "note": "temporary sales including craft fairs can trigger seller's permit."
+        },
+        {
+          "label": "New York Department of Taxation and Finance sales tax registration",
+          "href": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/how_to_register_for_nys_sales_tax.htm",
+          "note": "taxable sales at shows, regular Certificate of Authority, separate from credential for worker."
+        },
+        {
+          "label": "California Arts Council fellowship",
+          "href": "https://arts.ca.gov/grant_program/individual-artists-fellowship/",
+          "note": "Regional application routes and applicant residency. Check the regional program for timing."
+        },
+        {
+          "label": "NYSCA individual artist resources",
+          "href": "https://arts.ny.gov/resources/individual-artist-resources",
+          "note": "Artist entrepreneurship resources, including planning, finance and marketing."
+        }
+      ]
+    },
+    {
+      "id": "practice-material",
+      "title": "Practice materials and documented tools",
+      "links": [
+        {
+          "label": "GIA quality assurance benchmark purpose",
+          "href": "https://www.gia.edu/quality-assurance-benchmark-intro",
+          "note": "inspection against criteria and repair/alteration scope, no process instruction copied."
+        },
+        {
+          "label": "McNeel Rhino 9 Distance command",
+          "href": "https://docs.mcneel.com/rhino/9/help/en-us/commands/distance.htm",
+          "note": "two points, output units, model geometry only."
+        },
+        {
+          "label": "Adobe Illustrator Generative Recolor",
+          "href": "https://helpx.adobe.com/illustrator/desktop/use-generative-ai/recolor-artwork-with-generative-recolor.html",
+          "note": "October 27 2025, colored vector variation and designer selection."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,603 @@
+{
+  "pairId": "construction-laborers-vs-operating-engineers-and-other-construction-equipment-operators",
+  "locale": "en",
+  "title": "Construction Laborers vs. Construction Equipment Operators: Prepare the Site or Run the Machine?",
+  "shortTitle": "Construction Laborers vs. Construction Equipment Operators",
+  "description": "Compare construction labor and equipment operation, wages, training, safety and work conditions.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At the start of a simulated utility job, a six-foot-deep excavation is shown on a paper site record. A ladder is recorded 30 lateral feet from a planned work position, and the record says the excavation is not stable rock. A laborer preparing a handoff can flag the reported access distance and missing inspection information. An equipment operator can flag the need for an authorized machine and work-area plan. Neither note makes the trench safe, selects a protective system or allows entry.\n\nConstruction laborers support crews by preparing sites, moving materials and performing assigned physical work. Operating engineers and other construction equipment operators operate equipment such as excavators, graders and loaders, following the work plan and employer procedures. A laborer may use tools and an operator may inspect equipment, but the recurring output, machine responsibility and training can differ. Ask what a specific employer assigns rather than assuming a fixed boundary from the title.\n\nFermatMind ranks the six-axis interest vectors of both occupations as Holland RCI. O*NET separately lists the shorter RC for construction laborers and RCI for operating engineers and other construction equipment operators. Interests describe activity preferences, not safety competence, a license or an authorization to operate equipment.\n",
+    "roleA": {
+      "badgeTitle": "Construction laborer",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Construction worker, construction craft laborer",
+      "keywords": "Site, materials, hand tools, crew"
+    },
+    "roleB": {
+      "badgeTitle": "Construction equipment operator",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Operating engineer, heavy equipment operator",
+      "keywords": "Excavator, grader, loader, machinery"
+    },
+    "interviewBoundaryTitle": "Who approves the work?",
+    "interviewBoundaryQuestions": [
+      "Who inspects the excavation and reviews access?",
+      "Who assigns equipment and approves machine movements?"
+    ],
+    "riasecBoundaryNote": "Interest patterns describe preferences, not safety competence or authorization."
+  },
+  "topology": {
+    "title": "One excavation record, two handoffs",
+    "summary": "The laborer and operator flag different questions in a shared simulated site record.",
+    "ariaLabel": "Excavation access and machine handoff",
+    "leftZoneTitle": "Laborer",
+    "leftSteps": [
+      {
+        "title": "Read",
+        "detail": "Identify the reported position and ladder distance."
+      },
+      {
+        "title": "Flag",
+        "detail": "Compare the report with OSHA’s lateral travel limit."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Ask the designated supervisor for an access review."
+      }
+    ],
+    "centerZoneTitle": "Shared record",
+    "upperBridge": {
+      "title": "Distance",
+      "line1": "A planned position is reported 30 feet from a listed ladder.",
+      "line2": "The actual nearest safe egress is unknown."
+    },
+    "lowerBridge": {
+      "title": "Depth",
+      "line1": "The trench is six feet and not entirely stable rock.",
+      "line2": "Protective-system and inspection details are unknown."
+    },
+    "rightZoneTitle": "Operator",
+    "rightSteps": [
+      {
+        "title": "Read",
+        "detail": "Identify the machine assignment and site status."
+      },
+      {
+        "title": "Flag",
+        "detail": "Note the protection requirement and unknowns."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Request an authorized equipment and excavation review."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "Some employers use paid apprenticeships or combine ground and equipment tasks. Compare the actual machine, supervision, training and decision rights rather than the broad label.",
+    "roleAColumn": "Construction laborer",
+    "roleBColumn": "Equipment operator",
+    "expandButtonLabel": "Show 3 more rows: work cost, preparation and boundary",
+    "collapseButtonLabel": "Hide 3 rows: work cost, preparation and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main purpose",
+        "roleA": "Prepare work areas and support construction tasks.",
+        "roleB": "Operate assigned earthmoving or other construction machinery.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Work product",
+        "roleA": "A prepared area, material movement or crew handoff.",
+        "roleB": "Assigned equipment work and a machine or site-condition handoff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Site instructions, material locations, access and changing conditions.",
+        "roleB": "Equipment status, work limits, site conditions and communication plan.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Shovels, concrete tools and other job-specific hand equipment.",
+        "roleB": "Excavators, graders or loaders and the machine's operating controls.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Crew leaders, tradespeople and delivery workers.",
+        "roleB": "Supervisors, ground crews, equipment mechanics and other operators.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Physical exertion, weather, dust and shifting assignments.",
+        "roleB": "Vibration, equipment checks, confined work areas and long concentration.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "BLS assigns no formal educational credential and short-term on-the-job training as typical.",
+        "roleB": "BLS assigns a high school diploma and moderate-term on-the-job training as typical for this detailed occupation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A paper record does not permit entering an excavation.",
+        "roleB": "A job title does not authorize operating any particular machine.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A six-foot excavation record",
+    "summary": "OSHA's trenching fact sheet says a trench five feet deep or more needs a protective system unless made entirely in stable rock. At 20 feet or more, the protective system must be designed by a registered professional engineer or based on that engineer's prepared or approved tabulated data. The six-foot simulated example is not described as stable rock, so the paper handoff identifies the protective-system requirement without selecting or approving a system.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "OSHA also describes a safe means of egress for trench excavations four feet or deeper, located so workers have no more than 25 feet of lateral travel. The simulated 30-foot figure exceeds that limit by five feet if it represents the actual route from the planned work position to the nearest safe means of egress. The record does not establish the actual nearest exit, its safety, an inspection, the soil type or any authorization to enter.",
+    "triggerCaveat": "This is a paper scenario; no real excavation, entry or equipment movement is authorized.",
+    "rows": [
+      {
+        "stage": "Access handoff",
+        "roleLabel": "Construction laborer",
+        "tone": "roleA",
+        "verifiedFacts": "The record reports a six-foot trench and a ladder 30 lateral feet away.",
+        "openGaps": "The actual nearest safe egress and inspection status are unknown.",
+        "actionAndApproval": "Ask the designated supervisor for an access review."
+      },
+      {
+        "stage": "Machine handoff",
+        "roleLabel": "Equipment operator",
+        "tone": "roleB",
+        "verifiedFacts": "The simulated excavation is six feet and not entirely stable rock.",
+        "openGaps": "Protective system and machine work plan are unknown.",
+        "actionAndApproval": "Request authorized review without selecting a system or moving equipment."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review the paper handoffs",
+    "recoveryAcceptanceCriteria": "A competent person and employer handle actual site duties under applicable requirements; neither note establishes safe entry or approves work.",
+    "defenseLayerNote": "A laborer can draft a paper access concern for the designated supervisor. An operator can document that the machine, access and work-area plan still need authorized review. A competent person has specified excavation inspection duties; the paper exercise does not grant the writer that designation. Lead Morgan Lee approves paper drafts and each writer corrects their own. No trench entry, measurement, excavation, equipment movement, communication with a crew or protective-system installation is authorized."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and state scope",
+    "summary": "Compare employee wages, guaranteed time and the actual equipment.",
+    "salaryHeading": "National wages",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $35,090, $38,620, $47,120, $59,740 and $78,090 for construction laborers. For operating engineers and other construction equipment operators the corresponding figures were $42,190, $48,680, $59,850, $77,170 and $101,090. The medians differ by $12,730, yet the distributions overlap: the laborer 90th percentile exceeds the operator 75th percentile. These points do not predict an individual's offer or progression.\n\nOEWS measures employee wages and excludes self-employed earnings, overtime premiums, shift differentials, employer-provided benefits and nonproduction bonuses; certain production bonuses and commissions are included. Construction jobs can involve variable hours, weather interruptions, travel, union agreements or project gaps. Ask whether travel, training, waiting time and protective equipment are paid or supplied; compare guaranteed pay and employment months before counting variable premiums.\n\nBLS assigns no formal credential and short-term on-the-job training as typical for laborers and a high school diploma with moderate-term training to 47-2073 operators; an actual employer may offer an apprenticeship or require other preparation. In an invented five-year comparison, a laborer earns $40,000 each year and pays $1,000 in fees, leaving $199,000 in gross wages less fees. An operator trainee earns $34,000 in year one and $50,000 in each of four later years, paying $4,000 in fees, leaving $230,000 on that limited basis. The figures are illustrative assumptions, not offers, forecasts or after-tax income; they omit taxes, benefits, living costs, borrowing and layoffs. For offers in the same area and at a comparable grade, multiply guaranteed hourly base by guaranteed paid hours per week and paid weeks to estimate guaranteed gross pay; calculate paid training on the same basis. List overtime, bonuses, benefits, commuting and training costs separately, and ask about unpaid project gaps.",
+    "certs": [
+      {
+        "name": "Education and training assignments",
+        "officialScope": "BLS assigns no formal educational credential and short-term on-the-job training to construction laborers, and a high school diploma and moderate-term on-the-job training to operating engineers and other construction equipment operators. Actual vacancies and apprenticeships differ.",
+        "workplaceBoundary": "These statistical assignments do not grant site or machine authority.",
+        "verificationTips": "Ask which training, practice and evaluation the employer pays for.",
+        "officialLinks": [
+          {
+            "label": "BLS education and training assignments",
+            "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+          }
+        ]
+      },
+      {
+        "name": "California covered crane work and road driving",
+        "officialScope": "California Title 8 section 5006.2 addresses training, certification and evaluation for covered construction crane and derrick operators. DMV defines Class A for specified heavy vehicle combinations.",
+        "workplaceBoundary": "Crane and road-driving rules are conditional on equipment and activity and do not automatically apply to every laborer or excavator operator.",
+        "verificationTips": "Ask the state and employer about the specific vehicle and work.",
+        "officialLinks": [
+          {
+            "label": "California construction crane rule",
+            "href": "https://www.dir.ca.gov/Title8/5006_2.html"
+          },
+          {
+            "label": "California CDL classes",
+            "href": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/commercial-driver-licenses-cdl/commercial-driver-license-classes-certifications/"
+          }
+        ]
+      },
+      {
+        "name": "Washington crane rule",
+        "officialScope": "Washington L&I describes employer duties for training, certification or licensing and evaluation of construction crane operators under its state rules.",
+        "workplaceBoundary": "A crane program is not a universal operator license for every construction machine.",
+        "verificationTips": "Verify the equipment and work with L&I and the employer.",
+        "officialLinks": [
+          {
+            "label": "Washington crane rulemaking",
+            "href": "https://www.lni.wa.gov/safety-health/safety-rules/rulemaking-stakeholder-information/cranesrigging"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the job",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Site",
+        "question": "Who inspects excavation and authorizes work?"
+      },
+      {
+        "label": "Equipment",
+        "question": "Which machine and supervised training are assigned?"
+      },
+      {
+        "label": "Pay",
+        "question": "What hours, travel and training are paid?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a construction handoff portfolio",
+    "summary": "Use public sources and paper scenarios; no entry, equipment use or site contact.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Construction labor",
+        "badge": "Site",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET construction laborer Tasks. Create a task-to-handoff chart with three assigned activities, the expected output and a supervisor question for each. Cite the source and label the site simulated."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read OSHA’s daily excavation inspection guide. Build a blank paper observation index with inspection date, inspector role, water and access fields. Mark every condition unknown and verify that it is not an inspection or permission to enter."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read OSHA construction equipment rules on obstructed rear views. Draw a paper work-zone communication chart with a machine, ground crew and designated reviewer; identify two questions on communication and visibility. Do not direct an actual maneuver."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California DMV CDL classes and Washington L&I crane-rule summary. Prepare an activity/scope comparison naming the agency, a vehicle or crane activity and one question for each; do not describe either as a universal laborer license."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Equipment operation",
+        "badge": "Machine",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET 47-2073 Tasks. Create a machine work-order card for a simulated grader or excavator: assigned area, machine, output, two unknowns and supervisor. Do not operate or inspect a real machine."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read OSHA 1926.602(a)(9) on obstructed rear views. Create a paper comparison of the specified reverse alarm and observer conditions, with a source citation and a field for an employer’s plan. Do not test an alarm or signal a vehicle."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read BLS construction equipment operator Work Environment. Draft an interview card about weather, travel, supervision and machine-specific training with four distinct questions. Check that no practice time or schedule is assumed guaranteed."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California Title 8 section 5006.2 and Washington L&I crane-rule summary. Build a two-state scope card distinguishing covered crane operator duties from a general excavator title. Cite both and ask one employer question per state."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the working day",
+    "summary": "The BLS occupations do not imply one national license for every piece of construction equipment. Ask the employer how new workers learn hazard recognition, equipment checks and site communication; who supervises; how skill is evaluated; and whether classroom hours and equipment time are paid. Construction equipment operation may be learned on the job or through an apprenticeship, and a person should ask what equipment the program covers instead of treating completion as authority to operate everything.\n\nCalifornia's construction crane rule, Title 8 section 5006.2, addresses operator training, certification and employer evaluation for covered cranes and derricks. Its scope and exceptions depend on the equipment and use; it is not a blanket crane license for a laborer or excavator operator. California's DMV describes Class A commercial driving for specified heavy vehicle combinations, a separate road-driving activity that may arise when transporting equipment, not a certificate to use it on site.\n\nWashington L&I states that its construction crane rules address employers' duties concerning crane-operator training, certification or licensing and evaluation. These conditional crane examples do not mean all graders, loaders or excavation machines fall under the crane rules. For the actual site, ask the state and employer about the equipment, role and requirements. A permit, license or certificate is separate from site-specific assignment and permission.\n\nOn a utility excavation, a laborer may help prepare the work area, move materials and report changing conditions. An equipment operator may use an assigned excavator under the project's instructions. OSHA requires a competent person to inspect excavations and protective systems at specified times, including before work and as conditions warrant. A paper alert records an apparent gap for the responsible person; it is not a declaration that an excavation is safe.\n\nOn a road project, a grader or loader may form or move material while ground crews handle tasks around the work zone. OSHA's construction equipment rules address an obstructed rear view, including a reverse alarm distinguishable from surrounding noise or an observer signaling that it is safe to back. The rule's scope matters, and a paper example cannot verify an alarm, designate an observer or decide a maneuver. Ask how the employer separates moving machines from people and who has authority to stop work.\n\nIn a concrete or building assignment, laborers may handle materials, cleaning or tools while an operator's specific equipment and work order vary. The handoff should state the assigned area, known restrictions, equipment status and who reviews the record. Never treat a clearance on one shift as permanent proof that conditions are unchanged. If the role includes hauling machinery on a public road, vehicle class and road-driver requirements are a separate question from site equipment training.\n\nLaborers may lift, carry, work in awkward positions and move among tasks as the job changes. Operators can sit for long periods while maintaining attention to equipment, terrain and nearby people. Both can work outside in heat, cold, rain and noise. Ask about protective equipment, sanitary facilities, travel, shift timing and how new hires report a hazard without taking unauthorized corrective action.\n\nFor an operator role, ask which exact machines a new hire will learn, how much supervised seat time is provided, how assessment works and whether the employer pays for training. For a laborer role, ask which work areas and tools are assigned, what field mentoring is available and whether a later move into equipment training has an objective process. Ask who performs excavations inspections and who coordinates machine movement; do not assume the ground worker owns every safety decision.\n\nCompare offers using written base rates, guaranteed hours and expected paid weeks. List overtime, prevailing-wage or project premiums, benefits, travel and equipment costs separately. Ask which responsibilities enter the employer's grade and how workers become eligible for higher-responsibility work. A position that mostly moves materials can still offer a route into core site work if the employer provides supervised assignments and records progress; ask for that route rather than assuming a pay ceiling.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who inspects excavation and approves machine work?"
+    ],
+    "crossTrackNote": "A paper handoff neither certifies safety nor authorizes site work.",
+    "offlinePrintHint": "Bring these questions to an employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Site handoff",
+        "summary": "Report access facts and unknowns.",
+        "interviewQuestions": [
+          "Who reviews access?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Equipment record",
+        "summary": "Identify assignment and machine status.",
+        "interviewQuestions": [
+          "Who approves operation?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Tools",
+        "summary": "Ask about assigned hand tools.",
+        "interviewQuestions": [
+          "What training is paid?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Machine controls",
+        "summary": "Ask about the particular machine.",
+        "interviewQuestions": [
+          "Who evaluates operators?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Physical work",
+        "summary": "Ask about lifting and varied tasks.",
+        "interviewQuestions": [
+          "What gear is supplied?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Machine work",
+        "summary": "Ask about vibration and visibility.",
+        "interviewQuestions": [
+          "What are shift hours?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Weather",
+        "summary": "Ask about work interruptions.",
+        "interviewQuestions": [
+          "Are hours guaranteed?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Travel",
+        "summary": "Ask about sites and hauling.",
+        "interviewQuestions": [
+          "Is travel time paid?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try an excavation handoff",
+    "summary": "Read the OSHA Trenching and Excavation Safety fact sheet, OSHA 1926.651(c)(2), and the O*NET task page for your selected role. Choose one track; this is a five-minute paper exercise. OSHA requirements are contextual, and a real excavation requires employer procedures and competent-person review.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "OSHA Trenching and Excavation Safety",
+        "href": "https://www.osha.gov/sites/default/files/publications/TRENCH_EXCAVATION_FS.pdf",
+        "note": "Protection and access/egress."
+      },
+      {
+        "label": "Construction laborer tasks",
+        "href": "https://www.onetonline.org/link/details/47-2061.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Equipment operator tasks",
+        "href": "https://www.onetonline.org/link/details/47-2073.00",
+        "note": "Track B."
+      },
+      {
+        "label": "OSHA 1926.651(c)(2): access and egress",
+        "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.651",
+        "note": "Track A: trenches four feet deep or more; 25-foot lateral travel limit."
+      }
+    ],
+    "factSummary": "A simulated trench is six feet deep and not entirely stable rock. A record says a planned work position is 30 lateral feet from the nearest listed ladder. Actual nearest safe egress, soil type, inspection status, protective system, employer approval and site conditions are unknown. Lee approves paper drafts; each writer corrects their own. No entry, measurement, excavation, machine movement, crew contact or installation is authorized.",
+    "taskA": {
+      "title": "Track A · Access handoff",
+      "instruction": "Write Lee a laborer handoff citing OSHA and an O*NET task. Compare the reported distance with OSHA 1926.651(c)(2)'s 25-foot lateral travel rule, give two unknowns and ask the designated supervisor to review access. Explain why the paper record does not authorize entry."
+    },
+    "taskB": {
+      "title": "Track B · Machine handoff",
+      "instruction": "Write Lee an equipment-operator handoff citing OSHA and an O*NET task. Identify the five-foot cave-in-protection threshold and stable-rock exception and apply them to the six-foot scenario, give two unknowns, and request an authorized review of equipment and excavation plans. Do not select a system, operate equipment or declare the trench safe."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common checks and your chosen track checks.",
+    "rubricItems": [
+      "Common: Address Lee, cite OSHA and the role task, give two unknowns and remain paper-only.",
+      "Common: Lee approves drafts and each writer corrects their own. No entry, measurement, excavation, machine movement, crew contact or installation is authorized.",
+      "Track A: Compare the reported 30 feet with the 25-foot lateral limit, preserve the nearest-safe-exit uncertainty and request review.",
+      "Track B: State the five-foot protective-system rule and stable-rock exception, request an authorized review and do not select a system."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Lee, O*NET lists preparing construction sites as a laborer task. OSHA describes safe egress within 25 lateral feet for trenches four feet deep or more. The reported 30-foot distance is five feet beyond that limit if it is the actual travel distance to the nearest safe exit. The nearest safe egress and inspection status are unknown. Please ask the designated supervisor to review access. You approve this paper draft and I correct it; no entry, measurement, excavation, machine movement, crew contact or installation is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Lee, O*NET describes operating excavation equipment. OSHA says a trench at least five feet deep requires a protective system unless entirely in stable rock. The simulated trench is six feet and not entirely stable rock, so the requirement applies to this scenario, but the protective system and inspection status are unknown. Please request an authorized review of the excavation and machine plan; I do not select a system or claim it is safe. You approve this paper draft and I correct it; no entry, measurement, excavation, machine movement, crew contact or installation is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Construction Laborers",
+        "href": "/en/career/jobs/construction-laborers"
+      },
+      {
+        "label": "Construction Equipment Operators",
+        "href": "/en/career/jobs/operating-engineers-and-other-construction-equipment-operators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which career pays more nationally?",
+      "answer": "May 2025 OEWS medians were $47,120 for construction laborers and $59,850 for operating engineers and other construction equipment operators, a $12,730 difference. The distributions overlap and do not predict an individual offer."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting wages?",
+      "answer": "No. OEWS percentiles include workers across experience and employers. Ask about the actual entry grade, paid training, guaranteed hours and expected work weeks."
+    },
+    {
+      "id": "3",
+      "question": "Do these figures include overtime and benefits?",
+      "answer": "OEWS excludes overtime premiums, shift differentials, employer benefits, nonproduction bonuses and self-employed earnings. Certain production bonuses and commissions are included. Compare variable project pay, insurance, travel and gaps separately."
+    },
+    {
+      "id": "4",
+      "question": "How do I compare wage structure and advancement?",
+      "answer": "Separate guaranteed salary or hourly base and paid weeks from variable overtime, project premiums and bonuses. Ask how each is calculated and whether it is guaranteed; compare same-area offers and employer benefits. Ask whether new hires can contribute to site handoffs or supervised machine work, how documented skills enter the grade, and what training enables progression. If an assignment is mostly material handling, ask for an actual development path rather than assuming it sets a wage ceiling."
+    },
+    {
+      "id": "5",
+      "question": "Can a laborer become an equipment operator?",
+      "answer": "Crew experience can help a candidate understand construction sites, but machine-specific training, assessment and employer authorization remain necessary. Ask about supervised seat time and paid apprenticeship options."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these jobs in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize a document in its chat pane, according to Microsoft; an eligible license or organization setting may be needed. An operator or laborer could use a summary as a draft index to a written handoff, then compare each point with the original and current site records. NIST warns generative systems can produce false content or citations. People must verify conditions and follow employer safety procedures: a summary does not inspect a trench, authorize machine work or predict either occupation’s disappearance."
+    },
+    {
+      "id": "7",
+      "question": "Which path fits me?",
+      "answer": "Compare varied physical site support with responsibility for a specific machine, its controls and work-area coordination. Ask about field conditions, paid training, travel and advancement at the actual employer."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Occupational, safety and state sources",
+      "links": [
+        {
+          "label": "Construction laborer tasks",
+          "href": "https://www.onetonline.org/link/details/47-2061.00"
+        },
+        {
+          "label": "Equipment operator tasks",
+          "href": "https://www.onetonline.org/link/details/47-2073.00"
+        },
+        {
+          "label": "Laborer wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2061.00"
+        },
+        {
+          "label": "Equipment operator wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2073.00"
+        },
+        {
+          "label": "OSHA trenching fact sheet",
+          "href": "https://www.osha.gov/sites/default/files/publications/TRENCH_EXCAVATION_FS.pdf"
+        },
+        {
+          "label": "OSHA daily excavation inspection guide",
+          "href": "https://www.osha.gov/etools/construction/trenching/excavation-check"
+        },
+        {
+          "label": "OSHA construction equipment rule",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.602"
+        },
+        {
+          "label": "BLS education assignments",
+          "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+        },
+        {
+          "label": "BLS equipment operators",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/construction-equipment-operators.htm"
+        },
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "California construction crane rule",
+          "href": "https://www.dir.ca.gov/Title8/5006_2.html"
+        },
+        {
+          "label": "California CDL classes",
+          "href": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/commercial-driver-licenses-cdl/commercial-driver-license-classes-certifications/"
+        },
+        {
+          "label": "Washington crane rules",
+          "href": "https://www.lni.wa.gov/safety-health/safety-rules/rulemaking-stakeholder-information/cranesrigging"
+        },
+        {
+          "label": "NIST generative AI profile",
+          "href": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+        },
+        {
+          "label": "OSHA 1926.651(c)(2): access and egress",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.651"
+        },
+        {
+          "label": "Microsoft: summarize a document with Copilot in Word",
+          "href": "https://support.microsoft.com/en-us/word/copilot/create-a-summary-of-your-document-with-copilot-in-word"
+        }
+      ]
+    }
+  ]
+}

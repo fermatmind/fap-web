@@ -1,0 +1,564 @@
+{
+  "hero": {
+    "directAnswer": "A farm team finds blank areas on its yield layer just before a plot comparison. The precision agriculture technician checks the georeferenced field records and the equipment data behind the map. The soil and plant scientist asks whether plot history, soil properties and field-study observations support the proposed comparison. Choose the technician path if you want to work with farm guidance, sensors, yield records and their maps. Choose soil and plant science if you want to investigate differences in soil or crop conditions and explain what the field evidence supports.",
+    "roleA": {
+      "badgeTitle": "Precision Agriculture Technician",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Precision Agriculture Technician, Precision Farming Technician",
+      "keywords": "GIS, yield coverage, metadata"
+    },
+    "roleB": {
+      "badgeTitle": "Soil and Plant Scientist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Soil Scientist, Plant Scientist",
+      "keywords": "Plot history, map units, interpretation"
+    },
+    "interviewBoundaryTitle": "Ask what the team actually uses",
+    "interviewBoundaryQuestions": [
+      "Would my first assignment involve checking a data source, delivering a layer or interpreting a plot result?",
+      "Who decides when an agronomic interpretation is suitable for the audience or regulated scope?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests. Compare actual work samples, eligibility and responsibilities before choosing an assignment."
+  },
+  "topology": {
+    "title": "A map has to survive two reviews",
+    "summary": "A release-ready data layer needs known coverage. A research claim also needs comparable plot evidence.",
+    "ariaLabel": "Yield layer and research evidence review",
+    "leftZoneTitle": "Map and metadata review",
+    "leftSteps": [
+      {
+        "title": "Check the source record",
+        "detail": "Name the layer version, plotting system and denominator. Find which cells were expected and which contained observations."
+      },
+      {
+        "title": "Separate coverage from yield",
+        "detail": "Calculate coverage for each block. Record coverage gaps and keep cells with no observations distinct from a measured low value."
+      },
+      {
+        "title": "Request legend review",
+        "detail": "Give the mapping lead a revision note with the confirmed data and any unresolved checks. Keep a proposed layer version visible."
+      }
+    ],
+    "centerZoneTitle": "Two research blocks",
+    "upperBridge": {
+      "title": "Map artifact",
+      "line1": "Layer and coverage exception",
+      "line2": "Mapping lead"
+    },
+    "lowerBridge": {
+      "title": "Study artifact",
+      "line1": "Comparison and confounding factors",
+      "line2": "Study lead"
+    },
+    "rightZoneTitle": "Research interpretation",
+    "rightSteps": [
+      {
+        "title": "Read the map at its documented scale",
+        "detail": "Check which soil map unit covers the blocks and what the source can describe at that resolution."
+      },
+      {
+        "title": "Compare the plot histories",
+        "detail": "Keep separate dates, histories and gaps visible. Ask which difference would change the interpretation of the observed pattern."
+      },
+      {
+        "title": "Write a scoped recommendation",
+        "detail": "Send a note explaining what can be supported now and which evidence the study lead needs before approving a claim."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What you deliver when the map has gaps",
+    "summary": "The two jobs can use one GIS export and still be accountable for different conclusions.",
+    "roleAColumn": "Precision Agriculture Technician",
+    "roleBColumn": "Soil and Plant Scientist",
+    "expandButtonLabel": "Show 3 rows: Entry route, Work setting, Progression",
+    "collapseButtonLabel": "Hide 3 rows: Entry route, Work setting, Progression",
+    "rows": [
+      {
+        "id": "primary-output",
+        "dimension": "Primary output",
+        "roleA": "A georeferenced field map or technical handoff based on GPS guidance, equipment records, imagery and yield-monitor data. A crew needs to know which fields, versions and observations the layer represents.",
+        "roleB": "An interpretation of soil or plant measurements, mapped site characteristics and field-study results. A reviewer needs the measured soil or plant properties, field conditions and limits of the comparison.",
+        "defaultVisible": true
+      },
+      {
+        "id": "frontline-tools",
+        "dimension": "Frontline tools",
+        "roleA": "GPS or GNSS guidance, sensors, yield monitors, GIS and remote imagery. Equipment-facing assignments can involve checking or documenting sensor calibration under assigned supervision. Desk assignments can focus on mapped records.",
+        "roleB": "Soil descriptions, physical and chemical measurement records, plot-study results, statistics and soil maps at a stated scale. The scientist examines those records against the study design and field conditions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction-and-cost",
+        "dimension": "Friction and cost",
+        "roleA": "An incorrect layer can waste a producer's time. The role can involve repeated checks, customer support and uneven seasonal workloads. Ask what happens when a stale export is discovered in a busy period.",
+        "roleB": "A scientific report can stall while missing records are traced. Some appointments combine desk review with seasonal travel or field responsibilities. Writing the final limitation can take longer than calculating a contrast.",
+        "defaultVisible": true
+      },
+      {
+        "id": "accountable-decisions",
+        "dimension": "Accountable decisions",
+        "roleA": "The technician documents processing choices within assigned authority. The mapping lead can approve data edits or a versioned release. A technician can explain a spatial pattern without deciding its cause.",
+        "roleB": "The scientist evaluates the conclusion and its limits. A study lead or land manager has assigned decision authority. Regulated professional work can need an authorized professional under the applicable state rules.",
+        "defaultVisible": true
+      },
+      {
+        "id": "completion-evidence",
+        "dimension": "Completion evidence",
+        "roleA": "A reviewer can recover source, date, coordinate system, covered cells and the meaning of blanks. The legend describes coverage before it is used to interpret outcomes.",
+        "roleB": "The memo names the map unit, plot histories, source coverage and which claim remains unresolved. The reader can see why the proposed contrast is or is not supported.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry-route",
+        "dimension": "Entry route",
+        "roleA": "Look for training in agriculture, geospatial information and tools used by your employer. Demonstrate that you can explain a mismatch and document how a layer was assembled.",
+        "roleB": "Study soil science, agronomy, plant science or a related field. Check the specific research, professional and academic requirements for the vacancy. Some independent roles ask for graduate preparation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-setting",
+        "dimension": "Work setting",
+        "roleA": "Service providers, equipment businesses and farms may divide support, mapping and record-management work differently. Ask which employer trains you and who reviews data before a customer sees it.",
+        "roleB": "Universities, government, industry and consulting can split research, reporting and staff time differently. Read the actual assignment and where approvals enter it.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Progression",
+        "roleA": "Ask what earns ownership of a mapping workflow or dataset, including whether you will document acceptance and train other staff.",
+        "roleB": "Ask what earns responsibility for a study, report or regulated project and how the organization documents the experience.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A coverage difference starts to look like a yield explanation",
+    "summary": "Two plot exports display incomplete coverage. Someone wants a map legend and a sentence explaining why the blocks differ.",
+    "triggerLabel": "Review request: ",
+    "triggerBody": "The record shows two fractions and dated histories. It does not provide conditions for the unobserved cells or comparable site observations.",
+    "triggerCaveat": "The exercise checks labels and evidence limits. No operation or site decision is part of it.",
+    "rows": [
+      {
+        "stage": "Prepare the map exception",
+        "roleLabel": "Precision Agriculture Technician",
+        "tone": "roleA",
+        "verifiedFacts": "Each block has a count of observed cells and a count of expected cells. Both layers use the same recorded project coordinate system.",
+        "openGaps": "The missing cells have no verified value. A shared coordinate system does not establish that the data represent the same conditions.",
+        "actionAndApproval": "Send the corrected coverage legend to the mapping lead and keep the export pending until reviewed."
+      },
+      {
+        "stage": "Prepare the scientific limitation",
+        "roleLabel": "Soil and Plant Scientist",
+        "tone": "roleB",
+        "verifiedFacts": "The map places both blocks in the same mapped soil unit. The histories differ in dates and reported management.",
+        "openGaps": "The available observations cannot isolate the cause of a difference. A shared map unit does not establish equal conditions.",
+        "actionAndApproval": "Give the study lead a separate memo. Ask for comparable records and keep any explanatory claim open."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review the layer before using the comparison",
+    "recoveryAcceptanceCriteria": "The legend reports correct coverage. The memo preserves the map scale, dates and missing evidence. A reader can tell who can accept each artifact.",
+    "defenseLayerNote": "Layer review and approval of an interpretation are distinct steps."
+  },
+  "payAndCerts": {
+    "title": "Employee wage groups and the real calendar",
+    "summary": "The published technician series is wider than precision agriculture. Use it as context for comparing actual offers.",
+    "salaryHeading": "May 2025 U.S. annual wage percentiles",
+    "salaryBody": "The 90th percentile for Agricultural Technicians was $76,480, below the $78,850 median for Soil and Plant Scientists in the May 2025 national employee tables. BLS OEWS annual P10, P25, P50, P75 and P90 for Agricultural Technicians (19-4012) were $35,980, $40,950, $49,630, $63,630 and $76,480. O*NET maps Precision Agriculture Technicians (19-4012.01) to that broader category. Soil and Plant Scientists (19-1013) were $48,680, $61,660, $78,850, $103,740 and $138,120. These are aligned in date, geography and annual dollars. The reported median difference across the categories is $29,220. It cannot isolate a standalone precision agriculture wage. OEWS covers straight-time gross employee wages and excludes employer benefits, overtime premiums and shift differentials.\n\nRead the offer's paid hours first. A technician offer can have an hourly guarantee, seasonal variation and a travel or mileage arrangement. A science offer may have salary, fixed-term funding, a performance award or separate support for travel. Keep additional hours, bonus and reimbursement on separate lines. Find out who pays when a scheduled service visit is moved or when a project pauses.\n\nCompare offers in a matched market, sector and level. Put tuition after funding, existing portfolio expenses, commuting and foregone pay in a first-year and five-year forecast. Ask what gets you to the next role, for example owning a map delivery or reviewing a study claim. If a job offers little direct experience in that responsibility, estimate how long you may remain at its starting pay. Compare guaranteed annual cash, actual work time and benefits with the same assumptions.",
+    "certs": [
+      {
+        "name": "Soil science practice in North Carolina and Virginia",
+        "officialScope": "North Carolina § 89F-7(b)(1) exempts people who work solely in soil science teaching or research. Virginia § 54.1-2205(A) requires licensure for the practice of soil evaluation defined by the chapter, with separately stated exceptions.",
+        "workplaceBoundary": "General agricultural mapping or research duties do not by themselves establish regulated practice. A client-facing soil evaluation or an offer to perform one can trigger a different review.",
+        "verificationTips": "Ask what document you would sign, where it is used and who has responsible charge. Check the board and law for the particular duty.",
+        "officialLinks": [
+          {
+            "label": "North Carolina Board's Chapter 89F text, §89F-7(b)(1), page 4",
+            "href": "https://ncblss.wordpress.ncsu.edu/files/2019/04/chapter-89F.pdf#page=4"
+          },
+          {
+            "label": "Virginia 2026 enacted Chapter 460, amending §54.1-2205",
+            "href": "https://lis.virginia.gov/bill-details/20261/HB1254/text/CHAP0460"
+          }
+        ]
+      },
+      {
+        "name": "Hiring and school preparation",
+        "officialScope": "O*NET describes the work of both roles. The U.S. Office of Personnel Management publishes education standards for federal Soil Science Series 0470.",
+        "workplaceBoundary": "A federal series standard, industry training and professional licensure answer different questions. Check which one an actual posting invokes.",
+        "verificationTips": "Find a posting and compare credential, field or GIS skills, and what counts as reviewable experience.",
+        "officialLinks": [
+          {
+            "label": "O*NET Precision Agriculture Technicians",
+            "href": "https://www.onetonline.org/link/summary/19-4012.01"
+          },
+          {
+            "label": "O*NET Soil and Plant Scientists",
+            "href": "https://www.onetonline.org/link/summary/19-1013.00"
+          },
+          {
+            "label": "OPM Soil Science 0470 qualifications",
+            "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/0400/soil-science-series-0470/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask for the first assignment and its review",
+    "interviewChecklistQuestions": [
+      {
+        "label": "First map",
+        "question": "Which deliverable shows that the GIS work is complete?"
+      },
+      {
+        "label": "Study review",
+        "question": "Who reviews the first soil or plant interpretation?"
+      },
+      {
+        "label": "Terms",
+        "question": "Which months and travel hours actually appear on payroll?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare one day using the same evidence",
+    "summary": "Pick a target workplace. Ask about the version and approval details behind the examples it shows.",
+    "skillsHeading": "Evidence to prepare",
+    "skillsOptions": [
+      {
+        "id": "explain-a-blank-cell",
+        "track": "roleA",
+        "label": "Explain a blank cell",
+        "summary": "Write a short note distinguishing missing data, a recorded zero and a known exclusion.",
+        "interviewQuestions": [
+          "Who checks what no-data means before putting a layer in a client report?"
+        ]
+      },
+      {
+        "id": "set-a-comparison-limit",
+        "track": "roleB",
+        "label": "Set a comparison limit",
+        "summary": "Use dated plot records to write the narrowest statement they support.",
+        "interviewQuestions": [
+          "What records must match before the team uses a contrast?"
+        ]
+      },
+      {
+        "id": "read-a-public-map-note",
+        "track": "roleB",
+        "label": "Read a public map note",
+        "summary": "State which information a map unit summarizes and what needs separate evidence.",
+        "interviewQuestions": [
+          "Who establishes scope for a site-level opinion?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "seasonal-workload",
+        "track": "roleA",
+        "label": "Seasonal workload",
+        "summary": "Ask how the schedule and client visits change across the year.",
+        "interviewQuestions": [
+          "What is a typical busy week and how much time is paid?"
+        ]
+      },
+      {
+        "id": "review-load",
+        "track": "roleB",
+        "label": "Review load",
+        "summary": "Find out who has time to review decisions and incomplete records.",
+        "interviewQuestions": [
+          "Which reports require an additional professional or study review?"
+        ]
+      },
+      {
+        "id": "equipment-and-data-access",
+        "track": "roleA",
+        "label": "Equipment and data access",
+        "summary": "Ask who supplies software, devices and source layers.",
+        "interviewQuestions": [
+          "Which skills or tools would I use in the first month?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which file comes back when the result needs a second look?"
+    ],
+    "crossTrackNote": "Keep the work sample and offer calendar visible together.",
+    "offlinePrintHint": "Bring a map legend or study note and a question about supervision."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with two incomplete map blocks",
+    "summary": "Read for one minute, write for three and check for one. Use only the synthetic tables. USDA's mapping and soil sources show documentation context.",
+    "publicLinks": [
+      {
+        "label": "USDA NASS 2025 Cropland Data Layer metadata",
+        "href": "https://www.nass.usda.gov/research-and-science/cropland/metadata/metadata-cdl25-fgdc-std-001-1998"
+      },
+      {
+        "label": "USDA NRCS Web Soil Survey",
+        "href": "https://websoilsurvey.nrcs.usda.gov/app/"
+      }
+    ],
+    "factSummary": "Packet M61 has export L2 in coordinate reference system CRS-Q. West block has 24 recorded cells out of 30 expected. East has 15 recorded out of 20 expected. The draft legend reads “complete coverage.” Cells without a recorded observation have no verified yield. There is no approved corrected legend.\n\nSoil map record S1 places both blocks in map unit U9 at the layer's documented map scale. The West history H1 is dated August 4 and lists one maintenance visit. East history H2 is dated August 18 and has no maintenance entry. Neither record verifies conditions at an unobserved cell. The draft says a management difference caused a yield change. Both handoffs are due at 14:10. The mapping lead accepts any revised legend and the study lead decides whether the interpretation can advance. Neither has approved the draft.",
+    "taskA": {
+      "title": "Write the coverage exception",
+      "instruction": "Cite the export, compute both percentages and propose a new legend. Keep the meaning of blanks and both approval roles visible."
+    },
+    "taskB": {
+      "title": "Write the study limitation",
+      "instruction": "Cite S1, H1 and H2 and relate them to the coverage numbers. Explain what is unknown and who controls each decision."
+    },
+    "rubricTitle": "Check the calculation and claim scope",
+    "rubricPassRule": "Use the two Common items and both items for your chosen track.",
+    "rubricItems": [
+      "Common: Identify M61, 14:10 and both review owners.",
+      "Common: Keep unobserved conditions and causation unverified.",
+      "Track A: Cite L2, CRS-Q and both coverage calculations.",
+      "Track A: Replace complete coverage with a proposed conditional legend.",
+      "Track B: Cite S1, H1 and H2 with dates and map limit.",
+      "Track B: Use the coverage figures and state why the inference remains open."
+    ],
+    "sampleAnswerA": "M61 to the mapping lead by 14:10. L2 uses CRS-Q. West coverage is 24/30 or 80%. East coverage is 15/20 or 75%. Propose “partial coverage, unobserved cells have unknown yield” as a legend. The mapping lead must accept it. Actual conditions of the missing cells and the cause of any yield difference remain unknown. The study lead separately decides whether an interpretation can advance. Neither decision is approved. Keep the proposed wording with the source version.",
+    "sampleAnswerB": "M61 to the study lead by 14:10. S1 puts both blocks in U9 at its map scale. H1 is August 4 with a maintenance visit. H2 is August 18 with no entry. L2 covers 80% of West and 75% of East. Conditions in unobserved cells and causation remain unknown. A shared map unit cannot resolve different histories and gaps. Keep the explanation on hold with the study lead. The mapping lead decides the proposed legend separately.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "thirtyDayPlugin": {
+    "badge": "Portfolio practice",
+    "title": "Build independent map and interpretation evidence",
+    "summary": "Use the named public chapters or the complete desk inputs given for each week. Each artifact can be checked offline from its cited record.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Layer documentation",
+        "badge": "Precision agriculture",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the USDA NASS 2025 Cropland Data Layer metadata sections Data Quality and Spatial Reference. Deliver a metadata card with the product year, stated resolution and exact source section."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the QGIS coordinate reference systems chapter. Deliver a one-page glossary distinguishing layer CRS from project CRS, with one source citation for each term."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use paper records P, date May 5, units acres, version 3, and Q, date missing, units missing, version 4. Deliver an exception ticket with the two missing fields and a proposed owner."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the FSA GIS fact sheet heading on geographic data. Deliver a handoff template with named layer, edition, owner and limit fields. Check it can cite the FSA page without assuming parcel rights."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Research evidence",
+        "badge": "Soil and plant science",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the Web Soil Survey home page's map and report sections. Deliver a short source card with what the page offers and a separate site-level question it cannot settle."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read North Carolina Chapter 89F page 4, § 89F-7(b)(1), and Virginia's enacted Chapter 460, § 54.1-2205(A). Make a two-state scope note with the North Carolina teaching or research exemption and the activity named in Virginia's licensing requirement. Cite the clause beside each row."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use synthetic history card X, July 3, north, observation noted, and Y, July 18, south, no observation. Deliver a two-row comparability table marking the date, place and missing result."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the OPM Soil Science Series 0470 qualification page. Deliver a study-to-employment memo distinguishing its stated education basis from your portfolio's documented skills."
+          }
+        ]
+      }
+    ]
+  },
+  "pairId": "precision-agriculture-technicians-vs-soil-and-plant-scientists",
+  "locale": "en",
+  "title": "Precision Agriculture Technician vs. Soil and Plant Scientist: Can the Yield Map Support the Claim?",
+  "description": "Compare preparing a usable yield map with reviewing soil and plant evidence, including U.S. pay and a five-minute desk exercise.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "tools": {
+    "title": "Choose the tool for your next decision",
+    "summary": "Pick the action that fits where you are in the search.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore interest in maps and scientific interpretation.",
+        "purposeHint": "Use while building a shortlist."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Compare seasonal work and review responsibility.",
+        "purposeHint": "Use with an actual employer's schedule."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Check related mapping or research roles.",
+        "purposeHint": "Use to compare the next two titles."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Save questions on data quality and paid time.",
+        "purposeHint": "Use before the interview."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Precision Agriculture Technician",
+        "href": "/en/career/jobs/precision-agriculture-technicians"
+      },
+      {
+        "label": "Soil and Plant Scientist",
+        "href": "/en/career/jobs/soil-and-plant-scientists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "can-both-people-work-on-the-same-map",
+      "question": "Can both people work on the same map?",
+      "answer": "Yes. A technician can prepare a layer, describe coverage and flag an inconsistent field. A soil or plant scientist can bring in plot histories, map scale and other records to evaluate a proposed explanation. Ask who publishes the layer and who owns interpretation in the actual workplace."
+    },
+    {
+      "id": "how-should-i-compare-pay-for-these-paths",
+      "question": "How should I compare pay for these paths?",
+      "answer": "Write down base or guaranteed hours and separate seasonal extras, bonuses and reimbursements. Ask the hiring manager who authors the coverage exception or signs the study memo on an ordinary week, and which of those responsibilities changes the next rate. If the job mostly copies rows, request a recent anonymized handoff or a supervised assignment before assuming it develops that skill. Match region, employer and level, then compare annual cash, hours and benefits."
+    },
+    {
+      "id": "does-a-precision-agriculture-technician-have-a-separate-wage-series-here",
+      "question": "Does a precision agriculture technician have a separate wage series here?",
+      "answer": "O*NET points to the BLS Agricultural Technicians group, which includes more than this specialty. Use the broader row as an employee market reference. Check actual offers for the work, travel time and gear the particular employer expects."
+    },
+    {
+      "id": "does-a-soil-scientist-need-a-license-for-every-map",
+      "question": "Does a soil scientist need a license for every map?",
+      "answer": "The state rules focus on defined activity. North Carolina has an express exception for work solely in teaching or research. Virginia requires licensure for its defined practice of soil evaluation. For a real assignment, identify the intended deliverable, applicable scope and approval owner before promising an opinion."
+    },
+    {
+      "id": "what-can-ai-or-software-help-with-in-2026",
+      "question": "What can AI or software help with in 2026?",
+      "answer": "GIS tools can tabulate missing cells and identify metadata differences. A drafting tool can assemble a short description. A person checks the source and legend. The research reviewer still decides whether the evidence supports the claim and leaves unknown conditions unresolved."
+    },
+    {
+      "id": "which-path-fits-someone-who-enjoys-maps",
+      "question": "Which path fits someone who enjoys maps?",
+      "answer": "Look at whether the hiring team needs a dependable layer, an interpretation or both. Compare a typical mapping request with a study memo and ask which kind of review you want to own when the records are incomplete."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-wage-coverage",
+      "title": "Occupations and wage coverage",
+      "links": [
+        {
+          "label": "O*NET Precision Agriculture Technicians",
+          "href": "https://www.onetonline.org/link/summary/19-4012.01"
+        },
+        {
+          "label": "O*NET Soil and Plant Scientists",
+          "href": "https://www.onetonline.org/link/summary/19-1013.00"
+        },
+        {
+          "label": "O*NET precision agriculture wage classification",
+          "href": "https://www.onetonline.org/link/localwages/19-4012.01"
+        },
+        {
+          "label": "May 2025 OEWS Agricultural Technicians",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=190000&measure=01&occupation=194012&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Soil and Plant Scientists",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=190000&measure=01&occupation=191013&year=2025"
+        },
+        {
+          "label": "OPM Soil Science 0470 qualifications",
+          "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/0400/soil-science-series-0470/"
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    },
+    {
+      "id": "geospatial-and-soil-documents",
+      "title": "Geospatial and soil documents",
+      "links": [
+        {
+          "label": "USDA NASS 2025 Cropland Data Layer metadata",
+          "href": "https://www.nass.usda.gov/research-and-science/cropland/metadata/metadata-cdl25-fgdc-std-001-1998"
+        },
+        {
+          "label": "USDA Farm Service Agency GIS fact sheet",
+          "href": "https://www.fsa.usda.gov/Internet/FSA_File/11_gis.pdf"
+        },
+        {
+          "label": "USDA NRCS Web Soil Survey",
+          "href": "https://websoilsurvey.nrcs.usda.gov/app/"
+        },
+        {
+          "label": "QGIS project coordinate reference systems documentation",
+          "href": "https://docs.qgis.org/latest/en/docs/user_manual/working_with_projections/working_with_projections.html"
+        }
+      ]
+    },
+    {
+      "id": "state-practice-authority",
+      "title": "State practice authority",
+      "links": [
+        {
+          "label": "North Carolina Board's Chapter 89F text, §89F-7(b)(1), page 4",
+          "href": "https://ncblss.wordpress.ncsu.edu/files/2019/04/chapter-89F.pdf#page=4"
+        },
+        {
+          "label": "Virginia 2026 enacted Chapter 460, amending §54.1-2205",
+          "href": "https://lis.virginia.gov/bill-details/20261/HB1254/text/CHAP0460"
+        }
+      ]
+    }
+  ]
+}

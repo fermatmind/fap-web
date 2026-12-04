@@ -1,0 +1,663 @@
+{
+  "pairId": "chemical-engineers-vs-materials-scientists",
+  "locale": "en",
+  "title": "Chemical Engineer vs. Materials Scientist: Can a Good Sample Scale?",
+  "shortTitle": "Chemical Engineer vs. Materials Scientist",
+  "description": "Compare U.S. chemical engineering and materials science by pilot runs, characterization, education, five wage percentiles, and a sample-to-line exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A sample of a new packaging film holds up in the lab. The first production rolls come off uneven. A materials scientist explains what the samples reveal about the film and its structure. A chemical engineer explains why the line did or did not reproduce it. Pick materials science if you want to compare different materials or find the cause of a failure. Pick chemical engineering if you want to turn a specification into a repeatable production process.",
+    "roleA": {
+      "badgeTitle": "Chemical Engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Process Engineer, Process Control Engineer, Development Engineer",
+      "keywords": "Process design, manufacturing, pilot work, process controls"
+    },
+    "roleB": {
+      "badgeTitle": "Materials Scientist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Applications Scientist, Polymer Materials Consultant, Research Scientist",
+      "keywords": "Material characterization, structure and properties, candidate selection, failure analysis"
+    },
+    "interviewBoundaryTitle": "Ask who owns the next failed trial",
+    "interviewBoundaryQuestions": [
+      "When a test works on a coupon and the line misses it, will I own the process history, the characterization report, or both?",
+      "What would make you stop at a research recommendation instead of advancing a candidate into production?"
+    ],
+    "riasecBoundaryNote": "The Holland labels show FermatMind’s leading interest dimensions for each occupation. Investigative and hands-on activities can be part of both. The badge offers a starting point for exploring work. Look separately at your skills and the job’s entry criteria."
+  },
+  "topology": {
+    "title": "How a material candidate becomes a production question",
+    "summary": "Sample genealogy lets the materials scientist tie conclusions to the specimens actually tested. The engineer brings the production history, checks which process assumptions apply, and hands back a specific comparison request. Approved product specifications and a repeatable process require separate evidence.",
+    "ariaLabel": "Chemical Engineer and Materials Scientist each follow three work stages. The exchange centers on a candidate film.",
+    "leftZoneTitle": "Chemical Engineer",
+    "leftSteps": [
+      {
+        "title": "Define the target",
+        "detail": "Translate the desired property into a design requirement."
+      },
+      {
+        "title": "Compare run records",
+        "detail": "Trace the process window, equipment and input history."
+      },
+      {
+        "title": "Propose scale evidence",
+        "detail": "Set out what another engineering team would need to verify."
+      }
+    ],
+    "centerZoneTitle": "A candidate film",
+    "upperBridge": {
+      "title": "Science to process",
+      "line1": "Property result",
+      "line2": "Conditions tested"
+    },
+    "lowerBridge": {
+      "title": "Process to science",
+      "line1": "Run history",
+      "line2": "Sample origin"
+    },
+    "rightZoneTitle": "Materials Scientist",
+    "rightSteps": [
+      {
+        "title": "Define the property",
+        "detail": "Choose the comparison that addresses the intended use."
+      },
+      {
+        "title": "Characterize samples",
+        "detail": "Keep sample conditions, measurement method and result linked."
+      },
+      {
+        "title": "State what transfers",
+        "detail": "Explain where the finding applies and what remains untested."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the job behind each report",
+    "summary": "Manufacturing, polymer development and semiconductor research all use measurements. The split becomes clearer when a report has to justify either a specific material choice or a factory’s ability to make it again.",
+    "roleAColumn": "Chemical Engineer",
+    "roleBColumn": "Materials Scientist",
+    "expandButtonLabel": "Show degree paths, sign-off, and career direction",
+    "collapseButtonLabel": "Hide degree paths, sign-off, and career direction",
+    "rows": [
+      {
+        "id": "record",
+        "dimension": "Core deliverable",
+        "roleA": "The design basis describes what the process has to accomplish. A prototype can move to an engineering trial when inputs, scope and evidence are clear enough to review. A mass balance and process window tie the production discussion to recorded assumptions.",
+        "roleB": "A material characterization report links structure or composition to useful performance. The recommendation may explain why a polymer, alloy or ceramic makes sense for one use condition. It also names the property or characterization that would change the ranking.",
+        "defaultVisible": true
+      },
+      {
+        "id": "sector",
+        "dimension": "Employers and project rhythm",
+        "roleA": "At a manufacturer, engineering time can follow plant needs, equipment work and continuous improvement. A design firm puts more emphasis on drawing reviews and client-defined scope. Development work needs a chain from a pilot study to production evidence.",
+        "roleB": "A polymer developer may compare candidate batches or check a customer’s use conditions. Semiconductor research can rely on data about structures or interfaces. Metals failure analysis starts with the returned part and a testable explanation for what happened.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "P&ID revisions connect a proposed design to specific equipment. A DWSIM simulation can show how an assumption shapes a model result. Compare the model version and inputs with the actual records before using a calculated value to support scale-up.",
+        "roleB": "A tensile test provides a mechanical response under stated conditions. X-ray diffraction helps characterize crystalline structure where the method fits the material and question. Sample genealogy makes it possible to ask whether differences track material, lot, processing or sample preparation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Working environment and friction",
+        "roleA": "Working between drawings, production meetings and site checks can break up long analysis blocks. Expect coordination work when another shift owns part of the evidence. A capital review that waits on procurement or validation can slow a project you thought was nearly finished.",
+        "roleB": "Waiting for instrument access or returning to an inconclusive comparison can stretch a research assignment. A narrowly scoped characterization job can spend substantial time on sample metadata and review. Judge whether that work fits before choosing a role for the title alone.",
+        "defaultVisible": true
+      },
+      {
+        "id": "good",
+        "dimension": "What a strong junior sample shows",
+        "roleA": "A design review note distinguishes one successful run from a repeatable process. Include a clearly labeled assumption, an owner for a missing datum and the operating context it would affect. Sketch the document boundaries before presenting any result.",
+        "roleB": "A strong sample contrasts two properties under the same reported conditions, includes a clear limitation, and asks for another comparison only where it would change the recommendation. The material story improves when data disagree and the author shows which comparison survived inspection.",
+        "defaultVisible": true
+      },
+      {
+        "id": "education",
+        "dimension": "Degree paths",
+        "roleA": "Chemical engineering roles use an engineering bachelor’s degree as an entry benchmark. Design courses, co-ops and process control give a reader specific items to compare across programs. For a potential PE route, check the particular ABET program and board path.",
+        "roleB": "A related bachelor’s degree can lead to entry work in materials characterization or development. BLS notes that some research jobs need a master’s or Ph.D. Read a posting for the difference between running a lab program and contributing to an existing one.",
+        "defaultVisible": false
+      },
+      {
+        "id": "signoff",
+        "dimension": "Sign-off",
+        "roleA": "A chemical engineer may prepare the technical case for a design change. The design lead, site or licensed professional approves according to project scope. Process approval and product qualification can remain with different people on the same project.",
+        "roleB": "A scientist can own an interpretation and make a candidate recommendation within assigned scope. A research lead can review how broad that claim is. The customer, product owner or site quality team makes a separate qualification or release decision.",
+        "defaultVisible": false
+      },
+      {
+        "id": "move",
+        "dimension": "Career direction",
+        "roleA": "Look for an engineering path where the scope grows from checking individual inputs to writing the basis for a full trial. A plant job can also lead toward projects, automation or operations support. Compare what decisions you will be exposed to in the first year.",
+        "roleB": "Look for work that lets you form a hypothesis, choose the discriminating measurement and explain competing failure modes. An application scientist may work closer to product teams than a research scientist. An equipment-support role may prioritize instrument operation over research ownership.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When a strong coupon becomes an uneven roll",
+    "summary": "In this simulated development case, a film coupon meets the lab target, but a pilot roll contains sections from two production intervals. The roll summary mixes both intervals. The product team needs to know whether it has a candidate problem or a process repeatability problem.",
+    "triggerLabel": "What comes in: ",
+    "triggerBody": "The materials report identifies one prepared coupon and its test conditions. The pilot summary lists film taken after two different record revisions but presents a single combined value.",
+    "triggerCaveat": "The scenario separates scientific review, the engineering decision to run another paper-planned trial, and the manufacturing authorization needed for any real change.",
+    "rows": [
+      {
+        "stage": "Protect the specimen claim",
+        "roleLabel": "Materials Scientist",
+        "tone": "roleB",
+        "verifiedFacts": "The coupon is identified and its measurement has an approved method entry.",
+        "openGaps": "The coupon’s material history cannot yet be placed in one of the intervals in the pilot record.",
+        "actionAndApproval": "The scientist records the result for the specific coupon and asks for linked specimen genealogy. The research lead reviews any recommendation to advance the material."
+      },
+      {
+        "stage": "Separate the production intervals",
+        "roleLabel": "Chemical Engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The run record lists timestamps and two revision identifiers.",
+        "openGaps": "The team does not yet have paired roll slices and results for each interval.",
+        "actionAndApproval": "The engineer requests an interval-by-interval table and marks the scale claim open. The process lead approves the revised trial brief and assigns a records analyst to reconcile the two intervals."
+      },
+      {
+        "stage": "Decide what to reopen",
+        "roleLabel": "Chemical Engineer",
+        "tone": "roleA",
+        "verifiedFacts": "Both groups can now state what their existing record covers.",
+        "openGaps": "A revised specimen comparison may still leave the production issue unresolved.",
+        "actionAndApproval": "The product owner handles the candidate gate. A designated site lead authorizes work on the line after engineering review and documented conditions are met. Only the site-assigned operations team carries out authorized line work."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the handoff",
+    "recoveryAcceptanceCriteria": "A reader can link every reported result to a specimen, a method version and a production interval. If the line claim remains open, record what would establish repeatability and which reviewer owns it. Limit any candidate recommendation to its evidence. Keep the authorized execution step distinct from the two reports.",
+    "defenseLayerNote": "Measurement traceability can support confidence in a result while leaving the production comparison unresolved. NIST distinguishes traceability from fitness for the measurement purpose. Formal OSHA change-control duties are scoped to covered processes."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay and routes into the work",
+    "summary": "Research titles and plant job grades can use different levels even inside the same company. Start with the occupation distribution, then map the offer to the responsibility being paid for.",
+    "salaryHeading": "A higher median and a different upper tail",
+    "salaryBody": "Chemical engineers had the higher national median, $125,040 against $117,790, while materials scientists had the higher 90th percentile, $197,290 against $182,880. The ordering changes across the two distributions. May 2025 national Bureau of Labor Statistics Occupational Employment and Wage Statistics (OEWS) annual percentiles, from the 10th through the 90th in the order 10th, 25th, 50th, 75th and 90th, were $79,420 / $97,820 / $125,040 / $157,190 / $182,880 for the chemical engineer series (SOC 17-2041) and $66,820 / $89,990 / $117,790 / $150,550 / $197,290 for the materials scientist comparison series (SOC 19-2032), in U.S. dollars per year. Both BLS series describe detailed occupations. They pool employee jobs across employers, settings, and career levels. The estimates cover employee jobs and report gross straight-time wages. Overtime pay, shift differentials, nonproduction bonuses, and employer-paid benefits sit outside the measure. Self-employed workers fall outside the survey. The same-year national percentiles can be compared at the group level. Subtracting them does not give a same-city offer or a causal premium for changing careers.\n\nA plant role can put guaranteed salary alongside an annual incentive, a travel policy or on-call responsibility. A materials research job can have a salary and bonus, while a graduate assistantship or fellowship can use a stipend and a tuition arrangement. Compare each for what is actually committed and for how responsibilities are evaluated. California lists Chemical and Metallurgical Engineering among its title-act branches. Texas exempts qualified scientists engaged in scientific research and investigation of the physical or natural sciences from its engineering licensure requirements, as well as certain qualifying private-entity work. These rules address scope and title, not how far a research salary will go.\n\nDraw a timeline to month 60. Subtract net tuition and required fees after grants. Give each co-op, assistantship or paid research appointment a start and end date and state whether tuition is included. A materials bachelor’s graduate who starts paid work right away can accumulate more paid months than a doctoral student. The relative picture changes if the research program covers tuition and pays a stipend. Compare same-metro, same-level offers using guaranteed salary, cash bonus conditions, employer-paid benefits, time at the plant or in the lab, commute and loan costs. Keep the balance on any loan visible at year five.",
+    "certs": [
+      {
+        "name": "Engineering licensure and program accreditation",
+        "officialScope": "The national NCEES framework uses education, practice experience and examinations. ABET lists accredited programs by institution and degree.",
+        "workplaceBoundary": "An engineering design assignment can have a separate legal sign-off step. A materials characterization report in a research team has a scientific review path.",
+        "verificationTips": "Check the exact program and ask which document would require a state credential.",
+        "officialLinks": [
+          {
+            "label": "NCEES engineering licensure",
+            "href": "https://ncees.org/licensure/",
+            "note": "Education, qualifying experience and examination pathway."
+          },
+          {
+            "label": "ABET accredited program search",
+            "href": "https://www.abet.org/accreditation/find-programs/",
+            "note": "Verify the individual program for the relevant period."
+          }
+        ]
+      },
+      {
+        "name": "California and Texas discipline boundaries",
+        "officialScope": "California lists Chemical and Metallurgical as engineering title-act branches. Texas exempts specified private-entity work and qualified scientific research under separate provisions.",
+        "workplaceBoundary": "A materials scientist title describes work in research. A posting that includes protected engineering practice or a particular engineering title needs its own scope check.",
+        "verificationTips": "Read the state board’s criteria with the exact job wording and document scope.",
+        "officialLinks": [
+          {
+            "label": "California engineering license categories",
+            "href": "https://bpelsg.ca.gov/applicants/appintrope.shtml",
+            "note": "Chemical, Metallurgical and Petroleum appear in the title-act list."
+          },
+          {
+            "label": "Texas engineering act and rules",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf#page=13",
+            "note": "Effective June 18, 2026. Section 1001.057 private-entity scope; §1001.059 qualified scientist research."
+          }
+        ]
+      },
+      {
+        "name": "Research preparation and the instrument sign-off",
+        "officialScope": "BLS describes bachelor’s entry and advanced degrees for some research work. NIST materials programs give examples of structured characterization and metrology.",
+        "workplaceBoundary": "A hiring preference for an advanced degree is separate from employer authorization on an instrument or to finalize a report.",
+        "verificationTips": "Check if the opening asks for independent research design, interpretation, or work within a principal investigator’s plan.",
+        "officialLinks": [
+          {
+            "label": "NIST Materials Data Curation System",
+            "href": "https://www.nist.gov/programs-projects/materials-data-curation-system",
+            "note": "Structured data and record templates."
+          },
+          {
+            "label": "NIST CHIPS research programs",
+            "href": "https://www.nist.gov/chips/research-development-programs",
+            "note": "Examples of semiconductor research and metrology programs."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms worth confirming in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Funding horizon",
+        "question": "How many months of graduate funding or employer-paid education does the letter cover?"
+      },
+      {
+        "label": "Decision ownership",
+        "question": "What does advancement look like after taking ownership of a pilot package or a material characterization report?"
+      },
+      {
+        "label": "Time on site",
+        "question": "Which plant or lab duties are scheduled outside the core workday and how is that time recorded?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "What kind of evidence would you like to defend?",
+    "summary": "Use the skills list to pick a task to practice and the working conditions list to decide what you can sustain. The comparison gets clearer when you make both lists specific.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "a-1",
+        "track": "roleA",
+        "label": "Translate a property into a process requirement",
+        "summary": "Take a manufacturing claim and name the records that would have to agree before another site could reproduce it.",
+        "interviewQuestions": [
+          "Who reviews a junior engineer’s design basis?"
+        ]
+      },
+      {
+        "id": "a-2",
+        "track": "roleA",
+        "label": "Link plant records to an output",
+        "summary": "Look at a versioned log and preserve which run each conclusion covers.",
+        "interviewQuestions": [
+          "How is the first pilot handoff structured?"
+        ]
+      },
+      {
+        "id": "b-3",
+        "track": "roleB",
+        "label": "Explain a property difference",
+        "summary": "Choose a comparison that could separate a change in material structure from a change in test conditions.",
+        "interviewQuestions": [
+          "Who picks the next characterization question?"
+        ]
+      },
+      {
+        "id": "b-4",
+        "track": "roleB",
+        "label": "Write a bounded recommendation",
+        "summary": "Practice saying where a result applies and what would invalidate transfer to a new use.",
+        "interviewQuestions": [
+          "Which customer or research review reads the resulting report?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to weigh",
+    "conditionsOptions": [
+      {
+        "id": "a-1",
+        "track": "roleA",
+        "label": "Site and desk work in the same week",
+        "summary": "An engineering assignment may alternate between line support and long blocks of calculations.",
+        "interviewQuestions": [
+          "How much of the last project involved site visits or standby work?"
+        ]
+      },
+      {
+        "id": "b-2",
+        "track": "roleB",
+        "label": "Waiting for a measurement",
+        "summary": "Allow for queues, user training and failed runs in a shared instrument facility.",
+        "interviewQuestions": [
+          "Who gets priority when several teams need the same equipment?"
+        ]
+      },
+      {
+        "id": "b-3",
+        "track": "roleB",
+        "label": "A research deadline with negative data",
+        "summary": "Consider whether publishing or presenting a well-supported result showing no difference would still feel worthwhile.",
+        "interviewQuestions": [
+          "How does the team handle a result that prevents the next stage?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "When a test works on a coupon and the line misses it, will I own the process history, the characterization report, or both?",
+      "What would make you stop at a research recommendation instead of advancing a candidate into production?"
+    ],
+    "crossTrackNote": "If both appeal, take one process course and one materials characterization assignment as a test. Compare which report you are more willing to revise after a tough review.",
+    "offlinePrintHint": "Print your choices or copy them into notes before a job shadow."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute review of a film coupon and pilot roll",
+    "summary": "Read the card, choose a track and write a short handoff. This exercise uses inert dimensions and simulated records. The public NIST references explain the unit conversion and the value of preserving the sample and measurement context. A calculator or pencil is enough.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Offline record: ",
+    "factSummary": "Sample C7 measures 0.040 in at 10:00 on August 4. The pilot report R2 lists a 1.02 mm mean at 15:00 the same day for two strips, S1 and S2. An inch is exactly 25.4 mm. R2 does not show individual strip readings. S1 comes from interval P1. S2’s interval and C7’s pilot linkage are unknown. The paper screening range is 0.98–1.05 mm inclusive.\n\nThe research lead approves a limited specimen conclusion. The process lead approves the next record review and a records analyst carries it out. The site manager controls actual production authorization. No production decision is due today.",
+    "publicLinks": [
+      {
+        "label": "NIST length units",
+        "href": "https://www.nist.gov/pml/owm/si-units-length",
+        "note": "U.S. customary length and SI relationship, including the international inch."
+      },
+      {
+        "label": "NIST Materials Data Curation System",
+        "href": "https://www.nist.gov/programs-projects/materials-data-curation-system",
+        "note": "Structured data and record templates."
+      }
+    ],
+    "taskA": {
+      "title": "Engineering track",
+      "instruction": "Write a request for a reviewable pilot dataset. Convert C7, show what the mean can establish, and name the approver and executor of the records review."
+    },
+    "taskB": {
+      "title": "Materials track",
+      "instruction": "Write a bounded statement about the coupon. Convert C7, contrast it with the pilot record, and name the reviewer of the specimen conclusion."
+    },
+    "rubricTitle": "Check your decision note",
+    "rubricPassRule": "Choose one track. Pass every common check plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Calculate 1.016 mm for C7 and check it against the screening range.",
+      "Common: Keep the August 4 times and distinguish one coupon from a two-strip mean.",
+      "Track A: Request both strip readings and S2 interval. Name the process lead and records analyst.",
+      "Track B: Limit the result to C7, flag its unknown pilot linkage, and name the research lead."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "C7 at 10:00 on August 4 is 1.016 mm after applying 25.4 mm per inch. It sits inside the screening range. At 15:00 R2 reports one mean of 1.02 mm across S1 and S2. I would request both individual readings and the S2 interval because a mean alone cannot establish that both strips meet the range. The process lead approves a records analyst’s review. Actual production authorization stays with the site manager.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "C7 at 10:00 on August 4 converts to 1.016 mm and falls within 0.98–1.05 mm. The statement applies to that single coupon. Its link to the pilot remains unknown. The 15:00 R2 value of 1.02 mm represents two strips and tells me nothing about the individual C7-to-strip relationship. I would give the research lead the limited specimen statement for approval. No material or line release follows from the paper result."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Four weeks from a property claim to an auditable file",
+    "summary": "Build one artifact per week. The linked sources explain public document structures. Use the offline input where given and avoid equipment, experimental procedures and live production records.",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "Chemical Engineer",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Write a design-basis index for an inert packaging example. Use 400 finished packs per day as the request and leave raw input units and process efficiency unknown. Separate evidence from requirements in two columns."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Review the DWSIM introduction for the distinction between model inputs and outputs. Sketch a versioned input register for a mathematical model without building a live process or entering operating conditions. Include version ID, input provenance and signoff."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draw a genealogy map for three sample IDs, two run times and one unmatched lot. Route the unmatched observation to a records reviewer and state exactly which conclusion it prevents."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use OSHA’s public change-control headings to organize a one-page decision memo. In a clearly labeled desk simulation, point out which evidence would need engineering review and which step needs separate authorization."
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "Materials Scientist",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the NIST Materials Data Curation System description to draft a template with sample ID, study source, method, unit and condition fields. Create two records with mismatched unit labels. Keep the original entries."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read NIST’s traceability guidance. Make a two-column comparison of calibration chain and fitness-for-purpose evidence. Give at least two properties or fields that belong to one column but not the other."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Choose any nonclinical Standard Reference Material certificate from NIST’s public listings and write a provenance card. Identify the property, value type and intended use. State whether the value supports a broad production conclusion."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a research recommendation with a small evidence table. Use the two records from week one, maintain their provenance, and name a missing comparison that would change your view. Limit the recommendation to one use."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Pick your next step",
+    "summary": "Continue with the work you want to test next. Save a question about pilot ownership or independent research for your next conversation.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Compare the six RIASEC interest dimensions.",
+        "purposeHint": "Use this when you are deciding which work activities to try first.",
+        "ctaLabel": "Explore Holland interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check the work setting",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Review your preferences for work activities, work style and conditions.",
+        "purposeHint": "Use this when a work environment or schedule is driving your choice.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Widen the comparison",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two occupations",
+        "description": "Choose two occupations for another side-by-side look.",
+        "purposeHint": "Use this when you want to check a third role against one from this page.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record a next action",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Save the details you want to bring to a job shadow or interview.",
+        "purposeHint": "Use this after you have chosen a career question to investigate.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full career profiles",
+    "profileLinks": [
+      {
+        "label": "Chemical Engineer",
+        "href": "/en/career/jobs/chemical-engineers"
+      },
+      {
+        "label": "Materials Scientist",
+        "href": "/en/career/jobs/materials-scientists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Who owns the result when a material fails?",
+      "answer": "The materials scientist can own the explanation of the failed sample. The chemical engineer can own the process investigation if the failure may come from how the material was produced. The two need to exchange the specimen history and plant records. If a customer returns a film, a property mismatch, a method problem and a process shift could all fit the first observation. The job becomes clearer when you ask which explanation your work would have to rule out and which document you would deliver."
+    },
+    {
+      "id": "major",
+      "question": "Should I major in chemical engineering or materials science?",
+      "answer": "Choose chemical engineering for process design, balances and production constraints. Choose materials science for how structure maps to properties and what that means for a use. A shared polymer class can fit both paths. Look at the capstone and judge whether its main product is a design basis or a characterization and material choice. If you want independent research, compare funded graduate routes and the preparation employers list for those posts."
+    },
+    {
+      "id": "pay",
+      "question": "How can I tell whether a higher quote is really the better role?",
+      "answer": "Price the guaranteed work first, including salary or paid appointment months, and treat award, bonus and stipend conditions separately. On the engineering side, check whether the grade rewards owning a project scope or completing a reviewable process change. In materials science, check whether it values method ownership, interpretation or customer-facing qualification. A role that only transfers simulation outputs or copies instrument tables may offer less evidence of growth. Compare offers in the same metro and grade, including commute, benefits, tuition support, scheduled hours, reasonable bonus assumptions and any period without pay."
+    },
+    {
+      "id": "license",
+      "question": "Does materials science require a professional engineer license?",
+      "answer": "A research role and a separate engineering engagement have different checks. In the U.S., state engineering rules control professional licensure. Texas identifies a qualified scientist research exemption. California treats several branches, including Metallurgical and Chemical, as title-act branches. Check the duties and title as written, the governing state and the document to be submitted. A graduate degree, employer research title and state authorization perform different functions."
+    },
+    {
+      "id": "high",
+      "question": "How do I know a scientist role includes interpreting data?",
+      "answer": "Look for an expected claim or recommendation with a named reviewer. A scientist who owns an investigation can explain why an instrument or an alternative property result would matter. A role providing a testing service can also be skilled, with success defined by reproducible records and throughput. Ask which part of a prior report a newcomer writes, and who chooses the follow-up method when data for two materials disagree. Make the same check on an engineering role that could be mostly drawing administration."
+    },
+    {
+      "id": "automation",
+      "question": "Where can software help these roles in 2026?",
+      "answer": "Process modeling software can recalculate a balance after an input is revised. Materials data systems can collect and search structured records with consistent tags. Neither automatically repairs a wrong sample lineage or decides that the conditions in a lab match a production decision. The engineer checks the actual model inputs and process context. The scientist checks specimen identity, instrument record and whether the reported property bears on the claim. The designated owner approves the next use of the evidence."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "U.S. occupations and wage definitions",
+      "links": [
+        {
+          "label": "O*NET Chemical Engineer",
+          "href": "https://www.onetonline.org/link/summary/17-2041.00",
+          "note": "Occupational tasks, sample titles, tools and work activities."
+        },
+        {
+          "label": "BLS handbook: Chemical Engineer",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/chemical-engineers.htm",
+          "note": "U.S. duties, work setting and education."
+        },
+        {
+          "label": "May 2025 OEWS: Chemical Engineer",
+          "href": "https://www.onetonline.org/link/localwages/17-2041.00",
+          "note": "United States annual 10th, 25th, 50th, 75th and 90th percentiles."
+        },
+        {
+          "label": "O*NET Materials Scientist",
+          "href": "https://www.onetonline.org/link/summary/19-2032.00",
+          "note": "Occupational tasks, sample titles, tools and work activities."
+        },
+        {
+          "label": "BLS handbook: Materials Scientist",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/chemists-and-materials-scientists.htm",
+          "note": "U.S. duties, work setting and education."
+        },
+        {
+          "label": "May 2025 OEWS: Materials Scientist",
+          "href": "https://www.onetonline.org/link/localwages/19-2032.00",
+          "note": "United States annual 10th, 25th, 50th, 75th and 90th percentiles."
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey concepts and exclusions, including treatment of premium pay."
+        },
+        {
+          "label": "BLS percentile wages guide",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentiles describe the distribution across sampled employee jobs."
+        },
+        {
+          "label": "BLS May 2025 occupation structure",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm",
+          "note": "Detailed wage rows and the 29-2010 combined clinical group."
+        },
+        {
+          "label": "Federal Student Aid net price guide",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Separate gift aid from loans and other financing."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice, state and work records",
+      "links": [
+        {
+          "label": "NCEES engineering licensure",
+          "href": "https://ncees.org/licensure/",
+          "note": "Education, qualifying experience and examination pathway."
+        },
+        {
+          "label": "ABET accredited program search",
+          "href": "https://www.abet.org/accreditation/find-programs/",
+          "note": "Verify the individual program for the relevant period."
+        },
+        {
+          "label": "California engineering license categories",
+          "href": "https://bpelsg.ca.gov/applicants/appintrope.shtml",
+          "note": "Chemical, Metallurgical and Petroleum appear in the title-act list."
+        },
+        {
+          "label": "Texas engineering act and rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf#page=13",
+          "note": "Effective June 18, 2026. Section 1001.057 private-entity scope; §1001.059 qualified scientist research."
+        },
+        {
+          "label": "OSHA process safety management",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119",
+          "note": "Covered processes, paragraph (d) information and paragraph (l) management of change."
+        },
+        {
+          "label": "NIST gauge R&R handbook",
+          "href": "https://www.itl.nist.gov/div898/handbook/mpc/section4/mpc4.htm",
+          "note": "Distinguishes repeatability, reproducibility, bias and stability."
+        },
+        {
+          "label": "NIST metrological traceability policy",
+          "href": "https://www.nist.gov/metrology/metrological-traceability",
+          "note": "Definition, calibration chain, uncertainty and fit for purpose."
+        },
+        {
+          "label": "DWSIM process modeling guide",
+          "href": "https://dwsim.org/help/main/03-introduction.html",
+          "note": "Process simulation capabilities and model scope."
+        },
+        {
+          "label": "NIST CHIPS research programs",
+          "href": "https://www.nist.gov/chips/research-development-programs",
+          "note": "Examples of semiconductor research and metrology programs."
+        },
+        {
+          "label": "NIST Materials Data Curation System",
+          "href": "https://www.nist.gov/programs-projects/materials-data-curation-system",
+          "note": "Structured data and record templates."
+        },
+        {
+          "label": "NIST Standard Reference Materials",
+          "href": "https://www.nist.gov/srm",
+          "note": "Certified reference materials and supporting documentation."
+        },
+        {
+          "label": "NIST length units",
+          "href": "https://www.nist.gov/pml/owm/si-units-length",
+          "note": "U.S. customary length and SI relationship, including the international inch."
+        },
+        {
+          "label": "California 2026 Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf",
+          "note": "Sections 6732 and 6747 distinguish protected titles and the defined industrial work exemption."
+        },
+        {
+          "label": "NIST X-ray diffraction instrument overview",
+          "href": "https://www.nist.gov/laboratories/tools-instruments/synchrotron-x-ray-diffraction-xrd",
+          "note": "Materials characterization of crystal and interface structure."
+        }
+      ]
+    }
+  ]
+}

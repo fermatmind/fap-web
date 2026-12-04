@@ -1,0 +1,592 @@
+{
+  "pairId": "lodging-managers-vs-spa-managers",
+  "locale": "en",
+  "title": "Lodging Managers vs. Spa Managers: Can the Whole Package Move?",
+  "description": "Compare managing hotel stays with running a spa’s staff, appointments and treatment rooms, including U.S. pay limits and a booking exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A guest moves a weekend stay. The hotel has a room the next night, but the spa has not confirmed the appointment in the package. The lodging manager protects the room commitment and the booking terms. The spa manager has to match the promised duration to an available room and a qualified provider, then keep the rest of the schedule workable. If you want to lead a resort team, the choice is whether to own the whole stay across departments or the service operation where people and spaces must line up one appointment at a time.",
+    "roleA": {
+      "badgeTitle": "Lodging Managers",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Hotel manager, resort manager, rooms division manager where scope fits",
+      "keywords": "PMS, room inventory, package folio, housekeeping handoff"
+    },
+    "roleB": {
+      "badgeTitle": "Spa Managers",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Spa manager, spa director where scope fits",
+      "keywords": "Treatment room, provider roster, turnaround buffer, utilization, establishment license"
+    },
+    "interviewBoundaryTitle": "Check both calendars",
+    "interviewBoundaryQuestions": [
+      "If a package moves dates, who owns the room rate, folio and guest update?",
+      "Who verifies a provider’s availability and credentials and approves a new spa time when a room is unavailable?"
+    ],
+    "riasecBoundaryNote": "The same Holland code can fit different day-to-day responsibilities. Use work samples and actual conditions to see which is more appealing."
+  },
+  "topology": {
+    "title": "Two operating calendars",
+    "summary": "A package depends on confirmed room inventory and service capacity.",
+    "ariaLabel": "Three hotel work steps and three spa work steps connected by a package decision",
+    "leftZoneTitle": "Lodging calendar",
+    "leftSteps": [
+      {
+        "title": "Check rooms and terms",
+        "detail": "Read the PMS, room type, rate, pickup pattern and the original package folio. Identify what the guest was guaranteed."
+      },
+      {
+        "title": "Check the exception",
+        "detail": "Use the hotel’s approval rules for a rate, credit or stay change. Coordinate housekeeping and front-desk capacity for the revised dates."
+      },
+      {
+        "title": "Reconfirm the stay",
+        "detail": "Record what has changed, what is pending and who owes the next guest update. Verify any add-on separately."
+      }
+    ],
+    "centerZoneTitle": "One guest, two commitments",
+    "upperBridge": {
+      "title": "Hotel to spa",
+      "line1": "Send the requested date and guest time constraint.",
+      "line2": "Leave appointment confirmation with the spa."
+    },
+    "lowerBridge": {
+      "title": "Spa to hotel",
+      "line1": "Share the service time, duration and status.",
+      "line2": "The hotel handles its own package terms."
+    },
+    "rightZoneTitle": "Spa appointment book",
+    "rightSteps": [
+      {
+        "title": "Review the service request",
+        "detail": "Check duration, provider type, room needs and any guest timing requirement. Use only approved service definitions."
+      },
+      {
+        "title": "Match staff and room",
+        "detail": "Confirm that a qualified person and the right room are available for the same slot, including any turnaround buffer."
+      },
+      {
+        "title": "Confirm and update the team",
+        "detail": "Record guest acceptance, approved time and the new handoff in the spa schedule. Keep the guest update consistent with what was actually booked."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the decisions behind each schedule",
+    "summary": "The five opening rows compare daily responsibilities. Three more cover entry, operating measures and shared packages.",
+    "roleAColumn": "Lodging Managers",
+    "roleBColumn": "Spa Managers",
+    "expandButtonLabel": "Show 3 more: Entry routes, Operating measures and Package and fee disputes",
+    "collapseButtonLabel": "Hide Entry routes, Operating measures and Package and fee disputes",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Main deliverable",
+        "roleA": "A room and staffing plan, guest communications, and a clear folio or booking record. Managers resolve exceptions with the teams that must act between check-in and checkout.",
+        "roleB": "An appointment and capacity plan that matches room, provider and service. Staff see which bookings are confirmed, what changed and what must happen between clients. The manager can also own service quality, budget, staffing and retail products depending on the practice.",
+        "defaultVisible": true
+      },
+      {
+        "id": "scope",
+        "dimension": "Employers and settings",
+        "roleA": "Hotels, motels and resorts vary by occupancy pattern, operations and management layers. Some jobs focus on front office or room divisions. A general-manager role may bring more authority over budgets, staffing and other service departments.",
+        "roleB": "Day spas, resort and hotel spas, and other service settings have different appointment mixes and staffing. A spa operations or director title can involve payroll and retail decisions. Clinical or medical services have separate rules and should be checked directly if present.",
+        "defaultVisible": true
+      },
+      {
+        "id": "materials",
+        "dimension": "Frontline tools and materials",
+        "roleA": "PMS, room and arrival reports, housekeeping board, package folio and guest message history. A change in the booking record can affect capacity, housekeeping and charges. Verify both the policy and the record before promising it.",
+        "roleB": "Appointment book, provider roster, service menu and durations, room and equipment availability, and proof of role-specific qualifications. Check the time the live schedule reserves for the service and for room turnover. A free room alone does not ensure availability.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Approvals and responsibility",
+        "roleA": "A manager handles staffing and delegated exceptions. The hotel verifies the room price and package terms. A designated approver can own larger credits or changes.",
+        "roleB": "A manager can schedule or supervise administrative work within the job. Performing a service can require an individual license. If the facility needs an establishment license, verify that requirement separately. Approval of a booking does not establish practice authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and deal-breakers",
+        "roleA": "Evenings, weekends and holidays can include unresolved guest issues. Ask who makes the final call when rooms and staffing are tight at the same time.",
+        "roleB": "Operations can be busiest just when multiple staff and rooms are already assigned. Managing guest complaints, staff gaps and rooms coming out of use can stretch the schedule. Ask about the actual rota, which weekends are covered and whether a manager is also expected to perform services.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry routes",
+        "roleA": "BLS describes experience-led, certificate or degree routes. Ask which jobs lead to real rooms, staffing or budget responsibility. A guest-service role alone may offer little practice with cross-department decisions.",
+        "roleB": "Look for progression from front desk, scheduling or team supervision into budget and staffing work. If hands-on services are required, verify entry timing and state practice authorization separately. Training that covers administration need not qualify you to perform a service.",
+        "defaultVisible": false
+      },
+      {
+        "id": "metrics",
+        "dimension": "Operating measures",
+        "roleA": "The hotel can track sold rooms, occupancy, rate and service outcomes together. The position’s budget focus depends on whether it owns front office, revenue or the whole property. Ask how management reviews a full hotel with limited staff.",
+        "roleB": "Look at service utilization, provider availability, cancellations, retention and sales within the assigned scope. Define utilization before comparing reports, because staff hours and room hours answer different questions. Ask if the budget includes retail or only appointments.",
+        "defaultVisible": false
+      },
+      {
+        "id": "bundle",
+        "dimension": "Package and fee disputes",
+        "roleA": "The hotel can reconcile the booking terms, guest folio and written promises. A missed or moved spa appointment may need a separate decision about its value or terms from the people who can approve it.",
+        "roleB": "The spa confirms what it offered and what the guest accepted. A spa manager can propose a feasible replacement and record status. Hotel room pricing or a wider package credit stays with the appropriate team.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One room changes dates, across two appointment books",
+    "summary": "In this example, a hotel guest moves a Saturday reservation to Sunday. The room remains available. The spa loses its original provider for the morning and looks at an afternoon slot.",
+    "triggerLabel": "What the front desk can promise: ",
+    "triggerBody": "The PMS confirms the room category. The room price difference needs internal review. The spa can see a matching provider and treatment room later in the day. The guest has yet to accept it.",
+    "triggerCaveat": "The scenario uses invented capacity and approval rules to show responsibility. Actual reservations and qualifications have their own workplace and state checks.",
+    "rows": [
+      {
+        "stage": "Update the lodging decision",
+        "roleLabel": "Lodging manager",
+        "tone": "roleA",
+        "verifiedFacts": "Sunday room inventory can accommodate the stay. The original package and the rate change are visible to the desk.",
+        "openGaps": "The price change and guest acceptance still need confirmation.",
+        "actionAndApproval": "Record a room hold under the scenario policy and route the change to the lodging approver. Keep spa status separate from room status."
+      },
+      {
+        "stage": "Update the service decision",
+        "roleLabel": "Spa manager",
+        "tone": "roleB",
+        "verifiedFacts": "The afternoon provider and treatment room are aligned for the service and turnaround.",
+        "openGaps": "The guest has yet to accept that time.",
+        "actionAndApproval": "Hold or offer the slot within the spa policy. Confirm only when the guest accepts and the assigned spa staff updates the appointment record."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When to send one clean itinerary",
+    "recoveryAcceptanceCriteria": "Send confirmed information from both teams in one guest update. On the hotel side, verify approved rate, dates and charges. On the spa side, verify accepted time and assigned resources. If either element remains open, state the review owner and the next update time.",
+    "defenseLayerNote": "A provisional room or appointment can be useful to the other team. The message must preserve its provisional status."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay and the authority behind the job",
+    "summary": "Spa Managers have role-specific industry survey data, and BLS provides a broader wage group for national context.",
+    "salaryHeading": "Read lodging wages and the spa proxy differently",
+    "salaryBody": "The survey median for Lodging Managers lies near the median of a wider personal-service management group. The similarity says little about spa-manager pay. In the 2024 ISPA U.S. Spa Industry Study, responding day spas reported average annual compensation of $53,600 for full-time spa managers, including gratuities. Resort and hotel spas reported $67,200 on the same basis. These historical setting averages use a different population and measure from BLS wages. Use them to ask how the work and compensation vary by setting. BLS May 2025 OEWS national annual employee wages, at the 10th, 25th, 50th, 75th and 90th percentiles, were $40,070, $49,530, $69,250, $94,030 and $128,880 for Lodging Managers (11-9081). The five values for Personal Service Managers, All Other (11-9179) were $44,910, $54,130, $69,770, $94,440 and $118,710. O*NET uses that broader group for Spa Managers (11-9179.02). Both series are annual U.S. dollars for the same national market and period. The occupations differ in scope, so the figures cannot measure an exact title-to-title difference. OEWS excludes self-employed earnings, benefits and overtime premiums.\n\nA hotel management offer can include salary, property incentives and coverage commitments. A spa operations offer can include salary and documented service, retail or utilization incentives. A hands-on assignment can have different terms from management work, depending on duties and eligibility. Compare compensation to you rather than revenue collected by the department. Ask how the employer treats paid admin time, an extended closing shift and a shift when appointments are canceled.\n\nUse the same city, responsibility and scheduled hours when comparing offers. Enter base, incentives, gratuities if relevant to the actual assignment, health benefits, travel, training funds and any duties included outside paid appointment time. Put both entry routes on a five-year calendar. Compare paid hotel or spa-desk experience with net tuition, exams, equipment and unpaid training time if the role also requires an individual service credential. Use the actual dates when you become eligible for each type of work.",
+    "certs": [
+      {
+        "name": "Hospitality education and professional credentials",
+        "officialScope": "BLS describes multiple lodging education and work routes. AHLA provides examples of optional professional certifications for hospitality employers and workers.",
+        "workplaceBoundary": "An employer may use an industry credential as an advancement signal. Actual authority over room rates, expenses and staffing follows the job’s delegation.",
+        "verificationTips": "Ask which certificate the employer recognizes and whether paid experience counts before committing time or tuition.",
+        "officialLinks": [
+          {
+            "label": "BLS Lodging Managers",
+            "href": "https://www.bls.gov/ooh/management/lodging-managers.htm"
+          },
+          {
+            "label": "American Hotel and Lodging Association certifications",
+            "href": "https://www.ahla.com/certifications"
+          }
+        ]
+      },
+      {
+        "name": "New York individual massage authorization",
+        "officialScope": "NYSED publishes licensing requirements for massage therapy, including education and examinations. Check the profession if the proposed job requires the person to practice.",
+        "workplaceBoundary": "A scheduling manager can handle operations within their job authority. An employee performing massage must independently qualify under the relevant rules.",
+        "verificationTips": "Confirm the actual services, provider credentials and state rules for an advertised dual position.",
+        "officialLinks": [
+          {
+            "label": "New York State Education Department massage therapy licensing",
+            "href": "https://www.op.nysed.gov/professions/massage-therapy/license-requirements"
+          }
+        ]
+      },
+      {
+        "name": "Texas establishment and practitioner scope",
+        "officialScope": "Texas TDLR publishes separate establishment and individual massage requirements, with exceptions discussed in its guidance.",
+        "workplaceBoundary": "Where the establishment requirement applies, a facility’s approval does not substitute for the practitioner’s authorization. The manager checks staffing and records for the actual services offered.",
+        "verificationTips": "Confirm the business format and the qualifications for each booked service, including any applicable exemption.",
+        "officialLinks": [
+          {
+            "label": "Texas TDLR massage establishment licensing",
+            "href": "https://www.tdlr.texas.gov/mas/apply-establishment.htm"
+          },
+          {
+            "label": "Texas TDLR massage practitioner and establishment FAQ",
+            "href": "https://www.tdlr.texas.gov/mas/masfaq.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Offer questions",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Department economics",
+        "question": "Does the incentive use spa revenue, margin or another formula, and who controls that measure?"
+      },
+      {
+        "label": "Coverage",
+        "question": "Do I cover the desk, the provider schedule or the wider hotel after normal hours?"
+      },
+      {
+        "label": "Credential cost",
+        "question": "Which tasks require a service license, and what is the paid-work plan while eligibility is pending?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Decide what work you want to own",
+    "summary": "Choose one skill and one condition to check without adding them into a common score.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Work conditions",
+    "skillsOptions": [
+      {
+        "id": "rooms",
+        "track": "roleA",
+        "label": "Protect the stay record",
+        "summary": "Write one update that keeps the room, folio and ancillary service status accurate.",
+        "interviewQuestions": [
+          "How often does a room change also affect a package entry?"
+        ]
+      },
+      {
+        "id": "capacity",
+        "track": "roleB",
+        "label": "Calculate bookable service time",
+        "summary": "Use a paper schedule to fit provider, room and turnaround before offering an appointment.",
+        "interviewQuestions": [
+          "Who validates a bookable slot under peak demand?"
+        ]
+      },
+      {
+        "id": "issues",
+        "label": "Record a changed promise",
+        "summary": "Show who approved a change and how another team would verify it before answering the guest.",
+        "interviewQuestions": [
+          "Which approval is easy to miss when booking changes quickly?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "night",
+        "track": "roleA",
+        "label": "Handle overnight responsibility",
+        "summary": "Check how the duty manager covers late arrivals and guest issues.",
+        "interviewQuestions": [
+          "What would reach me after the front desk’s normal escalation window?"
+        ]
+      },
+      {
+        "id": "floor",
+        "track": "roleB",
+        "label": "Manage service peak pressure",
+        "summary": "Check whether provider coverage, room changes and complaints reach the same person.",
+        "interviewQuestions": [
+          "Which tasks can someone else take when room and provider capacity are both tight?"
+        ]
+      },
+      {
+        "id": "money",
+        "label": "Own the performance measures you are paid for",
+        "summary": "Compare the scope of the job with the conditions attached to its incentives.",
+        "interviewQuestions": [
+          "Can I see a sample review and which parts the role could influence?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can you describe a recent package change and who owned each decision?"
+    ],
+    "crossTrackNote": "The operating schedule often reveals more than the title about the kind of authority the job gives you.",
+    "offlinePrintHint": "Record one verified promise and who confirmed it."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes to move a room-and-spa package",
+    "summary": "Choose one track. Read the paper fixture, complete a short handoff and check it against the decision owner. The bookings and prices are invented. All relevant resource and approval facts are included and you need no real system access.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Zenoti appointment booking reference",
+        "href": "https://answers.zenoti.com/help/v2/front-desk-appointment-book/book-an-appointment-with-the-new-booking-experience.html",
+        "note": "The public guide shows booking records for service, provider and time. This exercise supplies its own duration and approval rules."
+      }
+    ],
+    "factSummaryHeading": "Paper inputs: ",
+    "factSummary": "The hotel has one queen room for Sunday. Moving Saturday’s room would add $30. The duty manager alone may approve a waiver. The front desk may record a provisional room hold. The guest has asked for the change but has not accepted a price or requested time.\n\nThe requested spa service lasts 45 minutes. The room must stay free for 15 more minutes for turnaround. The guest wants to finish by 15:05. The 12:30 option lacks a qualified provider. The 14:10 option matches a qualified provider and a room free until 15:15. Only the spa desk can confirm after guest acceptance.",
+    "taskA": {
+      "title": "Track A — Write the hotel handoff",
+      "instruction": "Spend one minute reading, three minutes writing the room and price status, and one minute checking. Include who can waive the charge and why the service should be listed separately."
+    },
+    "taskB": {
+      "title": "Track B — Write the appointment offer",
+      "instruction": "Spend one minute reading, three minutes finding a feasible appointment and recording finish and turnaround times, and one minute checking. Keep guest acceptance and confirmation separate."
+    },
+    "rubricTitle": "Review your record",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track and meet both common checks and both checks for your selected track.",
+    "rubricItems": [
+      "Common: Distinguish available or approved information from pending items.",
+      "Common: Leave decisions with the assigned owner.",
+      "Track A: Record the Sunday room and $30 difference. State that no waiver has been approved.",
+      "Track A: Keep spa confirmation separate from the room hold.",
+      "Track B: Choose the qualified 14:10 start and calculate both end times.",
+      "Track B: Leave final booking pending with guest acceptance and spa desk confirmation."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Sunday has one queen room available and the front desk can record a provisional hold. The change would add $30. No waiver is approved. Only the duty manager can approve one. The guest still needs to accept the price and timing. Keep the spa item on its own status line. An open room neither confirms a provider nor authorizes the spa desk to mark the appointment booked.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Offer the 14:10 appointment because it has both a qualified provider and room availability. The service ends at 14:55, before 15:05. The room’s turnaround ends at 15:10, five minutes before the room’s 15:15 availability limit. The 12:30 option lacks the required provider. This is an offer subject to guest acceptance. Record final confirmation with the spa desk and keep the hotel’s terms on the separate hotel record."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks",
+    "title": "Four weeks with hotel and spa operating records",
+    "summary": "Make documents another person can audit using public references and fictitious inputs.",
+    "tracks": [
+      {
+        "id": "hotel",
+        "title": "Hotel operations",
+        "badge": "Rooms",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Sketch a room inventory from a public PMS guide. Include a date change and show how a provisional hold affects the record."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a one-page folio review for fictitious lodging and add-on services. Identify which adjustments have a named approver."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a duty-manager decision log for a late arrival, unavailable room and rate dispute. Keep each unresolved task assigned."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Produce a weekly summary with room counts, pending credits and message status. Ask someone to trace two totals and two decisions to the source rows."
+          }
+        ]
+      },
+      {
+        "id": "spa",
+        "title": "Spa operations",
+        "badge": "Appointments",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Using a public appointment guide, make a resource calendar for three providers and two rooms with imaginary names. Mark availability, turnaround and role requirements separately."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a menu capacity sheet that compares three service blocks. Describe briefly which constraints are staff, time or physical resources."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a mock qualification and facility register using New York and Texas examples as jurisdiction boundaries. Verify that individual authorization and facility approval have distinct evidence fields."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Produce a weekly capacity review with one room closure. Give a reader the conditions and ask them to reproduce which changes can be offered and which need approval."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose your next career step",
+    "summary": "Choose your next step.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Find an activity you want to try, such as coordinating room inventory or a provider schedule.",
+        "purposeHint": "Name an activity to explore.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Identify which working conditions to verify, including interruptions or weekend coverage.",
+        "purposeHint": "Identify a work condition to verify.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Career Compare",
+        "description": "Compare another career if you would rather lead a different hospitality team.",
+        "purposeHint": "Put a different pair side by side.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record an action",
+        "meta": "Career exploration worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Save the operating measure, credential or coverage detail you verified in an interview.",
+        "purposeHint": "Record one observation and a follow-up.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the two occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Lodging Managers",
+        "href": "/en/career/jobs/lodging-managers"
+      },
+      {
+        "label": "Spa Managers",
+        "href": "/en/career/jobs/spa-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "distinct",
+      "question": "Is a resort spa manager a hotel manager?",
+      "answer": "Both may work for the same resort. The spa manager owns appointments and service resources. The lodging manager owns overnight guest and room operations. Check the actual scope and escalation paths."
+    },
+    {
+      "id": "license",
+      "question": "Does a spa manager need a massage license?",
+      "answer": "Check the job and the state. Administrative management differs from performing regulated massage. New York’s individual rules and Texas’s practitioner and establishment rules illustrate why this needs more than one check. Verify the actual services and whether the manager also treats clients."
+    },
+    {
+      "id": "shift",
+      "question": "What changes during a busy weekend?",
+      "answer": "Hotel demand can put pressure on arrivals, room turns and guest messages at once. Spa demand can fill rooms and provider time with little margin for delay. Ask whether a second manager is available and which operations take priority after a service or staffing change."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare offers when spa pay data are broad?",
+      "answer": "The historical 2024 ISPA study shows different full-time spa manager averages across day and resort or hotel spas. Ask how the setting affects your job’s terms. Separate guaranteed salary, variable pay, expenses and actual cash dates. Ask which assignments influence salary grade, such as managing a department budget, scheduling providers or handling operations across locations. Verify whether an entry job owns staffing or only rekeys appointments. Compare local offers by hours, authority, commission triggers, paid admin time, coverage and benefits. Use costs and unpaid time if a license or travel affects the job."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI do for these jobs in 2026?",
+      "answer": "An approved tool can suggest a formula for a capacity report or draft a guest status message. Someone still has to check the actual room, package terms, provider and credential records, turnaround and authorization. Keep the decision with staff who can check both calendars. Software support is different from a promise that a place or provider is available."
+    },
+    {
+      "id": "transfer",
+      "question": "Can a front desk role lead into spa management?",
+      "answer": "Yes when the role gives experience scheduling services, handling exceptions and coordinating with staff. Seek responsibility for an appointment book, provider roster or operating report if that is the next job you want. Check any additional practice or education requirements independently."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations, national wages and historical spa compensation",
+      "links": [
+        {
+          "label": "BLS Lodging Managers",
+          "href": "https://www.bls.gov/ooh/management/lodging-managers.htm"
+        },
+        {
+          "label": "O*NET Spa Managers duties and wage mapping",
+          "href": "https://www.onetonline.org/link/details/11-9179.02"
+        },
+        {
+          "label": "O*NET Lodging Managers",
+          "href": "https://www.onetonline.org/link/summary/11-9081.00#Tasks"
+        },
+        {
+          "label": "BLS national May 2025 occupational index",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm"
+        },
+        {
+          "label": "BLS wage coverage",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        },
+        {
+          "label": "2024 ISPA U.S. study, full-time spa manager compensation (printed p. 49)",
+          "href": "https://experienceispa.com/wp-content/uploads/2024/07/2024-US-Spa-Industry-Study-7.3.24.pdf#page=50"
+        },
+        {
+          "label": "2024 ISPA U.S. study, spa manager compensation by setting (printed p. 52)",
+          "href": "https://experienceispa.com/wp-content/uploads/2024/07/2024-US-Spa-Industry-Study-7.3.24.pdf#page=53"
+        }
+      ]
+    },
+    {
+      "id": "licenses",
+      "title": "Education, state rules and other credentials",
+      "links": [
+        {
+          "label": "American Hotel and Lodging Association certifications",
+          "href": "https://www.ahla.com/certifications"
+        },
+        {
+          "label": "New York State Education Department massage therapy licensing",
+          "href": "https://www.op.nysed.gov/professions/massage-therapy/license-requirements"
+        },
+        {
+          "label": "Texas TDLR massage establishment licensing",
+          "href": "https://www.tdlr.texas.gov/mas/apply-establishment.htm"
+        },
+        {
+          "label": "Texas TDLR massage practitioner and establishment FAQ",
+          "href": "https://www.tdlr.texas.gov/mas/masfaq.htm"
+        },
+        {
+          "label": "Texas TDLR massage program",
+          "href": "https://www.tdlr.texas.gov/mas/"
+        },
+        {
+          "label": "Federal Student Aid aid offer comparisons",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "Room and provider operating tools",
+      "links": [
+        {
+          "label": "Cloudbeds hotel daily operations guide",
+          "href": "https://myfrontdesk.cloudbeds.com/hc/en-us/articles/40771665486363-Your-Cloudbeds-PMS-Daily-Operations-Guide"
+        },
+        {
+          "label": "Cloudbeds hotel policies",
+          "href": "https://myfrontdesk.cloudbeds.com/hc/en-us/articles/218513087-Policies-overview"
+        },
+        {
+          "label": "Zenoti appointment book overview",
+          "href": "https://answers.zenoti.com/help/v2/front-desk-appointment-book/front-desk-appointment-book-overview.html"
+        },
+        {
+          "label": "Zenoti appointment booking reference",
+          "href": "https://answers.zenoti.com/help/v2/front-desk-appointment-book/book-an-appointment-with-the-new-booking-experience.html"
+        },
+        {
+          "label": "Zenoti create and schedule appointments",
+          "href": "https://answers.zenoti.com/help/v2/front-desk-appointment-book/create-and-schedule-appointments.html"
+        },
+        {
+          "label": "Microsoft Copilot in Excel data insights",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,614 @@
+{
+  "pairId": "computer-network-support-specialists-vs-computer-systems-analysts",
+  "locale": "en",
+  "title": "Computer Network Support Specialists vs. Computer Systems Analysts: Restore the Link or Redesign the Workflow?",
+  "description": "Compare network support and systems analysis through service recovery, workflow requirements, U.S. wages and a short paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "The connection comes back. Someone clicks Submit again on an expense form when its confirmation stays blank. Neither attempt has a verified transaction result. One person reports what is reachable, and another works out what users should see after submitting. A computer network support specialist owns the evidence for connectivity and the service desk handoff. A computer systems analyst follows the business transaction and writes changes the process owner can accept. You could meet both jobs in a systems integrator, a university IT department or a public agency. If a posting uses a broad IT specialist title, look for the work the hiring manager expects you to deliver first.",
+    "roleA": {
+      "badgeTitle": "Computer Network Support Specialists",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Network Support Specialist, Network Technician",
+      "keywords": "Network operations, service desk, incident handoff"
+    },
+    "roleB": {
+      "badgeTitle": "Computer Systems Analysts",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Systems Analyst, Business Systems Analyst",
+      "keywords": "Requirements, process mapping, user acceptance testing"
+    },
+    "interviewBoundaryTitle": "Ask who owns the deliverable",
+    "interviewBoundaryQuestions": [
+      "Support: Which service categories am I expected to own through confirmation, and what evidence lets me close a ticket?",
+      "Analysis: Who signs the workflow rules, and will I write the user acceptance testing criteria or just schedule the sessions?"
+    ],
+    "riasecBoundaryNote": "These Holland codes describe the top three interest dimensions in the career profiles. Use them to choose activities to explore. Qualifications, authorization and hiring depend on other evidence."
+  },
+  "topology": {
+    "title": "From disrupted service to a workable process",
+    "summary": "Connectivity and business completion are separate facts. A clear handoff links observations with requirements and returns the acceptance outcome to the people who first heard the problem.",
+    "ariaLabel": "Three steps for Computer Network Support Specialists, two handoff arrows, and three steps for Computer Systems Analysts",
+    "leftZoneTitle": "Computer Network Support Specialists",
+    "leftSteps": [
+      {
+        "title": "Scope the service",
+        "detail": "Separate a single application report from a shared LAN or WAN problem using authorized observations."
+      },
+      {
+        "title": "Document restoration",
+        "detail": "Record the affected group, new evidence and check time against the service owner’s criteria."
+      },
+      {
+        "title": "Transfer the exception",
+        "detail": "Link recurring transaction reports to the original event and pass the open question to the receiving owner."
+      }
+    ],
+    "centerZoneTitle": "Service and process records",
+    "upperBridge": {
+      "title": "From support",
+      "line1": "Scope and recovery status",
+      "line2": "Open transaction reports"
+    },
+    "lowerBridge": {
+      "title": "From analysis",
+      "line1": "Agreed workflow expectations",
+      "line2": "Acceptance result and owner"
+    },
+    "rightZoneTitle": "Computer Systems Analysts",
+    "rightSteps": [
+      {
+        "title": "Model the workflow",
+        "detail": "Interview the process owner and mark what the application should do before and after an interruption."
+      },
+      {
+        "title": "Write acceptance checks",
+        "detail": "Tie each observable scenario to a requirement and state which cases need separate results."
+      },
+      {
+        "title": "Bring the decision back",
+        "detail": "Record user acceptance testing and route the business owner’s decision to the delivery team and support desk."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Where your working week goes",
+    "summary": "Compare the units of work. Support handles a service and the people affected by it. Analysis handles a business process, the systems supporting it and a set of people who have to agree on how it should change.",
+    "roleAColumn": "Computer Network Support Specialists",
+    "roleBColumn": "Computer Systems Analysts",
+    "expandButtonLabel": "Show 2 more: Education and entry, Growth and mobility",
+    "collapseButtonLabel": "Hide 2: Education and entry, Growth and mobility",
+    "rows": [
+      {
+        "id": "work-1",
+        "dimension": "Core deliverable",
+        "roleA": "An incident record states the affected service, timing, groups observed, handoff and outcome. The next support person should know whether to keep the issue open or pass it on without repeating the initial conversation. Packet delivery and service reachability can be useful evidence, while a business transaction needs separate confirmation.",
+        "roleB": "A requirements baseline describes users, current and future workflow, exceptions and acceptance criteria. The analyst connects the business request to a change that developers, testers and approvers can work on. A useful requirements map shows who decides when an operation is complete, what happens if it is repeated, and how the user gets a reliable status.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-2",
+        "dimension": "Employers and work cycles",
+        "roleA": "BLS lists computer systems design, educational services, telecommunications, government and finance among network specialists’ larger employer groups. A school term, retail deadline or vendor queue can change the pattern of priority and service coverage. Compare a dedicated campus team with a provider responsible for multiple clients before deciding which pace suits you.",
+        "roleB": "In an internal business technology group, analysts can work on a long-term operational system, while a consultancy assignment may start with discovery and end with rollout. Examples include enrollment, purchasing, claims and accounting workflows. The change cycle includes agreeing on what counts as a valid transaction and helping test where several systems meet.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-3",
+        "dimension": "Tools and materials",
+        "roleA": "Service desk ticket fields, an authorized monitoring summary and a network diagram make a problem legible. A LAN symptom and a WAN service incident may begin with similar user reports. A useful record details which segment or user group the observation covers and whether success was observed, assumed or delegated for confirmation.",
+        "roleB": "The process map, requirements traceability table and user acceptance testing record show links from need to evidence. Azure Boards can display assigned work and query-based charts. A picture of open tickets helps plan next steps when it carries the date range and inclusion rules. It cannot replace a business owner signing the meaning of a requirement.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-4",
+        "dimension": "Work environment and costs",
+        "roleA": "Queue work can break up concentration. BLS describes onsite, travel, nights and weekends for parts of support work. Some assignments involve access to equipment rooms and coordination with field staff. Ask what happens during classes, business peaks or a broad outage, and whether new hires have coverage when two problems compete for attention.",
+        "roleB": "Analysis can mean repeated interview rounds, conflicting definitions or a long review wait after a workshop. A deployment milestone can make acceptance work time sensitive even in a desk role. Verify whether the analyst gets access to people who actually know the exception paths and who resolves disagreement between departments when their preferred workflows differ.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-5",
+        "dimension": "Authority and handoff",
+        "roleA": "The network service owner assigns change authority and defines the acceptance evidence. The support specialist records the user impact and recovery result, then sends a separate unresolved transaction issue to the reviewer responsible for that application. A network closure record should identify whether anyone accepted the handoff or the queue still owns it.",
+        "roleB": "The analyst recommends rules and connects them to a reviewable change. The business owner determines which rules the organization accepts. The assigned delivery team implements the approved work. A test report can show whether a scenario passed; the release decision also depends on who accepts the operational effect and any known open risk.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-6",
+        "dimension": "Education and entry",
+        "roleA": "BLS describes an associate degree as typical for network support, with hiring alternatives depending on role and employer. A supported pathway can start with a campus desk, managed service queue or supervised internal position. Bring a concise coverage record and an example of a clear escalation; the job is as dependent on that communication as on terminology.",
+        "roleB": "BLS identifies a bachelor’s degree as typical for computer systems analysts. Organizations also value knowledge of the process being changed. A financial system can require understanding approvals and reconciliation; a university system can require knowing term and enrollment cycles. Bring a small requirements set that traces each acceptance check back to a business decision.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-7",
+        "dimension": "Growth and mobility",
+        "roleA": "Support work builds evidence discipline, customer communication and a view of where process breakdowns repeat. If you want to move toward analysis, translate a series of categorized tickets into one explicit problem statement, including rejected explanations and a measurable outcome. Avoid confusing a request for a ticket dashboard with a requirement for the workflow itself.",
+        "roleB": "Analysis can broaden into integration, domain ownership or project delivery. The shift from support can be hard when the analyst must gain agreement from people who were never involved in restoring the underlying service. Look for a chance to observe the workflow and practice having a process owner approve one precise exception rule.",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "A broad public IT title can include several specialties. ",
+      "linkLabel": "New York IT Specialist 1 and 2 classification",
+      "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=0815200FMinimum",
+      "suffix": " shows an example. Inspect the assigned function and grade before matching the title to either occupation."
+    }
+  },
+  "incident": {
+    "title": "A connection incident leaves an expense-form problem behind",
+    "summary": "In this simulated office, the support queue sees several denied expense attempts. After the connection returns, an expense clerk reports a second problem: a traveler can submit again without seeing whether the first submission was stored.",
+    "triggerLabel": "Trigger: ",
+    "triggerBody": "The service desk has a post-recovery reachability record and a separate record of possible duplicate expenses.",
+    "triggerCaveat": "Treat reachability and expense completion as different observations. The business owner needs evidence before changing whether users may retry.",
+    "rows": [
+      {
+        "stage": "Record network recovery",
+        "roleLabel": "Computer Network Support Specialists",
+        "tone": "roleA",
+        "verifiedFacts": "The connection interruption had a defined floor and time window; the follow-up record shows service reachability for the agreed group.",
+        "openGaps": "Whether submissions initiated during the interruption were completed or retried.",
+        "actionAndApproval": "The service owner approves the scoped closure and assigns the operator to record it. Support forwards the transaction reports without deciding the accounting outcome."
+      },
+      {
+        "stage": "Define retry behavior",
+        "roleLabel": "Computer Systems Analysts",
+        "tone": "roleB",
+        "verifiedFacts": "The expense team can show a user who retried without receiving a definitive status.",
+        "openGaps": "Which stage stored the form and what receipt or status a user should see.",
+        "actionAndApproval": "The analyst drafts expected outcomes for pending, accepted and rejected cases. The process owner approves the rules, and the delivery lead assigns implementation."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Verify the service and the business result",
+    "recoveryAcceptanceCriteria": "Close the connectivity incident against the agreed reachability scope. Accept the workflow change when a pending record has a clear status, an accepted record is understandable to the submitter, and a permitted retry does not create a second approved expense. Test evidence must mark each scenario and any exception.",
+    "defenseLayerNote": "A connection report explains whether users can reach a service. Finance records and approved workflow criteria explain whether the expense process achieved its intended result."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay, job grades and credentials",
+    "summary": "Compare U.S. employee wage distributions and then build a cash and work-schedule comparison for the specific job level you can enter.",
+    "salaryHeading": "How the wages compare",
+    "salaryBody": "Network support’s 90th percentile is above the systems analyst median, while the analyst row’s 75th percentile is above support’s 90th. The distributions overlap without matching at the same percentile. May 2025 U.S. Bureau of Labor Statistics OEWS annual percentiles (10th, 25th, 50th, 75th, 90th) are $47,120, $58,240, $76,220, $98,750, $127,780 for Computer Network Support Specialists (15-1231) and $67,340, $82,860, $105,850, $134,110, $167,710 for Computer Systems Analysts (15-1211). All figures are USD per year. OEWS covers employee straight-time gross wages, including certain incentives, and excludes overtime pay, shift premiums, nonproduction bonuses, employer benefits and self-employment. These distinct SOC estimates share market, period and units. Subtracting like percentiles describes the two employee distributions, with no adjustment for level, city or individual offer. Statewide medians for the same rows are $79,190 and $127,720 in California, and $77,540 and $109,610 in New York. Each is a state example; city, grade and schedule can change a real comparison.\n\nSupport compensation can include hourly or salaried base pay and separately written shift, standby or call-back terms. Analyst pay can be salary at a business or technical grade or contract pay around a defined project. The grade may depend on whether the job owns discovery, acceptance or just coordination. For covered nonexempt employees, federal overtime starts after 40 hours in a workweek at at least 1.5 times the regular rate. A late deployment window does not on its own establish overtime eligibility or pay.\n\nBuild two timelines. For a support program, enter community-college net tuition, certification fees, aid, loan terms and paid work you can actually expect to keep. For a degree or transfer path toward analysis, record forgone earnings and when internships or full-time pay could begin. At year five compare cumulative cash after school and work expenses, and show outstanding debt separately. Then compare two same-city offers with similar grade, base cash, written premiums or bonus, work hours, benefits and travel. A better annual figure can arrive later on the timeline.",
+    "certs": [
+      {
+        "name": "Cisco CCNA",
+        "officialScope": "Cisco’s certification covers networking fundamentals and related concepts.",
+        "workplaceBoundary": "A hiring signal for networking knowledge. An employer assigns access, supervision and change authority separately.",
+        "verificationTips": "Match the exam topics to the named assignment and ask which next role or pay grade recognizes the credential.",
+        "officialLinks": [
+          {
+            "label": "Cisco CCNA certification",
+            "href": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html",
+            "note": "Credential exam scope and official certification information."
+          }
+        ]
+      },
+      {
+        "name": "IIBA ECBA",
+        "officialScope": "IIBA describes ECBA as an entry business-analysis credential.",
+        "workplaceBoundary": "It can signal familiarity with analysis concepts. Employers establish experience thresholds; the business owner approves process changes.",
+        "verificationTips": "Read the current candidate requirements and test whether a sample requirements artifact is more relevant to your target position.",
+        "officialLinks": [
+          {
+            "label": "IIBA Entry Certificate in Business Analysis",
+            "href": "https://www.iiba.org/business-analysis-certifications/ECBA",
+            "note": "Entry credential scope and candidate materials."
+          }
+        ]
+      },
+      {
+        "name": "Civil-service classification",
+        "officialScope": "California and New York designate grades and publish minimum qualifications for specific IT classifications.",
+        "workplaceBoundary": "A class or qualifying exam can determine eligibility for those public positions. The assignment and delegated authority come from the hiring organization.",
+        "verificationTips": "Read both minimum qualifications and the posting’s duty statement. The same broad IT title may be attached to different specialties.",
+        "officialLinks": [
+          {
+            "label": "CalCareers Information Technology Specialist I exam bulletin",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=5621",
+            "note": "California classification 1402. Scope and alternative minimum qualifications."
+          },
+          {
+            "label": "New York IT Specialist 1 and 2 classification",
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=0815200FMinimum",
+            "note": "Class scope and open-competitive education or experience alternatives."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Details to verify in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Coverage",
+        "question": "Which periods are regular, and which are rotation, callback or scheduled change time?"
+      },
+      {
+        "label": "Level",
+        "question": "Which deliverable, responsibility or worked example demonstrates the level used in the offer?"
+      },
+      {
+        "label": "Nonbase terms",
+        "question": "How do overtime classification, bonus timing, benefits and training support appear in writing?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check your evidence and your preferred pace",
+    "summary": "Mark one skill you can demonstrate and one work condition that matters. The two lists answer different questions, so keep the results separate.",
+    "skillsHeading": "Skills you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "label": "Bound a service claim",
+        "summary": "Label the users observed and the time of evidence on a service note.",
+        "interviewQuestions": [
+          "What evidence would a shift lead accept for a status update?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "skill-1",
+        "label": "Write a verifiable requirement",
+        "summary": "Identify how a user should recognize a saved, pending or rejected item.",
+        "interviewQuestions": [
+          "Can an analyst talk directly to the people who approve the process?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "skill-2",
+        "label": "Preserve traceability",
+        "summary": "Link a reported symptom to a later owner and one checkable acceptance condition.",
+        "interviewQuestions": [
+          "Where can a new employee see the result of a handoff?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can accept",
+    "conditionsOptions": [
+      {
+        "id": "condition-0",
+        "label": "Unplanned queue pressure",
+        "summary": "A broad interruption can displace planned work and create repeated requests for updates.",
+        "interviewQuestions": [
+          "When does a shift hand over unfinished investigations?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "condition-1",
+        "label": "Meeting-heavy ambiguity",
+        "summary": "Analysis may require several discussions before one rule is ready for tests.",
+        "interviewQuestions": [
+          "Who settles process disputes and how are decisions preserved?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "condition-2",
+        "label": "Deadline windows",
+        "summary": "Changes can be scheduled outside the normal workday or near a transaction cutoff.",
+        "interviewQuestions": [
+          "Which windows are staffed and what are the compensatory terms?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Support: Which service categories am I expected to own through confirmation, and what evidence lets me close a ticket?",
+      "Analysis: Who signs the workflow rules, and will I write the user acceptance testing criteria or just schedule the sessions?"
+    ],
+    "crossTrackNote": "If scoping the disruption held your attention, look for support with an evidence-based handoff. If defining the retry outcome was the interesting part, look for analysis roles with access to users and authority to document testable requirements.",
+    "offlinePrintHint": "Print the work conditions and take one concrete question into an informational interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Triage a restored service and a repeated form",
+    "summary": "Choose one track and spend five minutes writing a short handoff. The complete simulated record is below. You can use paper or a local text document. The original is for reference.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "Microsoft Azure DevOps work-tracking dashboards",
+        "href": "https://learn.microsoft.com/en-us/azure/devops/report/dashboards/overview?view=azure-devops",
+        "note": "Shared work items and query-based reports."
+      },
+      {
+        "label": "New York IT Specialist 1 and 2 classification",
+        "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=0815200FMinimum",
+        "note": "Class scope and open-competitive education or experience alternatives."
+      }
+    ],
+    "factSummaryHeading": "Case facts: ",
+    "factSummary": "Practice ticket export as of 2:15 p.m. Eastern on Thursday. Six affected staff were assigned a post-interruption access check. Four confirmed the expense landing page opened. Two have no result. Separately, finance recorded two form-only reports from those four responders between 2:05 and 2:15. Both say the status was blank after pressing Submit. No transaction outcome is verified.\n\nThe service owner authorizes changing ticket status and the duty operator records it. The finance process owner approves workflow requirements and assigns implementation to the application team. The workbook contains only these aggregate counts. Microsoft’s public work-item dashboard reference describes status charts, which can summarize a selected ticket set.",
+    "taskA": {
+      "title": "Track A · Service desk update",
+      "instruction": "Write a scoped status for the incident record. Include the observation window, access denominator, and follow-up for unresolved network observations. Send the form reports to the correct owner and name the approver and executor for any status change."
+    },
+    "taskB": {
+      "title": "Track B · Expense requirement",
+      "instruction": "Write a testable requirement for what a user should see after sending the form. Include the observation time and denominators, what remains open, and which roles approve and implement the requirement."
+    },
+    "rubricTitle": "Check your handoff",
+    "rubricPassRule": "Pass all common items and all items for your chosen track. Leave the other track unchecked.",
+    "rubricItems": [
+      "Common: Use Thursday 2:15 p.m. Eastern, four of six assigned staff, and two form-only reports from the four responders.",
+      "Common: Keep actual transaction outcomes unknown.",
+      "Track A: Preserve two outstanding access checks and route the form issue.",
+      "Track A: Name the service owner and duty operator.",
+      "Track B: State an observable status acceptance check.",
+      "Track B: Name the finance owner and the application team."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "As of Thursday at 2:15 p.m. Eastern, four of six affected staff confirmed the expense page opens and two checks are outstanding. There were two blank-status reports from the four responders between 2:05 and 2:15, with actual transaction outcomes unknown. Leave the two access checks pending and route the form reports to the finance process owner. The service owner can authorize a scoped ticket status update, and the duty operator records it after that direction.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "At 2:15 p.m. Eastern Thursday, four of six staff confirmed access. The packet gives two blank-status reports from the four responders. The actual transaction outcomes and two access checks remain unknown. Acceptance requires a user to see a distinct recorded or pending state after submitting, with the shown state traceable to the application’s receipt status in the test record. Finance approves the requirement. The application team implements the approved change and provides acceptance evidence for review."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Use one tool when you have a question about breadth of interests, work schedule, another technical role or the next interview.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Name the kinds of work you want to investigate across more than one job family.",
+        "purposeHint": "Start here when the work activities themselves are still unclear.",
+        "ctaLabel": "Explore work interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Explore which work activities, work style and work conditions deserve a closer look.",
+        "purposeHint": "Use this when the two jobs are clear and the day-to-day conditions are your open question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Career comparison tool",
+        "description": "Place another pair side by side after narrowing the kind of work you want.",
+        "purposeHint": "Use it when one role stays on your list and you have a different second choice.",
+        "ctaLabel": "Compare another pair",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next action",
+        "meta": "Worksheet",
+        "tone": "roleB",
+        "title": "Career interest worksheet",
+        "description": "Capture one example of work you enjoyed and one question to ask in an interview.",
+        "purposeHint": "Use it when you want a written action for the next conversation.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Computer Network Support Specialists",
+        "href": "/en/career/jobs/computer-network-support-specialists"
+      },
+      {
+        "label": "Computer Systems Analysts",
+        "href": "/en/career/jobs/computer-systems-analysts"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "q1",
+      "question": "How do offers differ across support and systems analysis?",
+      "answer": "Evaluate a support offer against guaranteed pay, paid shift provisions, callback and roster workload. An analyst offer can be tied to a project or business grade, with a separate performance award where specified. Progression questions should ask whether you will own difficult service records or traceable process decisions. Beware of a support job that passes every escalated ticket away or an analyst job limited to taking minutes if you need artifact ownership. Compare same-city, same-level base, hours, overtime terms, variable awards, travel and benefits."
+    },
+    {
+      "id": "q2",
+      "question": "What can software automate in 2026?",
+      "answer": "Azure Boards can build work-item charts from selected queries and add them to team dashboards. The support team can see how many tickets match a category, and analysts can view the work still open on a change. A human defines the category and reporting window before relying on the count. The system cannot tell the finance owner which transactions settled or choose the expected status after an interrupted submission. People still verify evidence and accept the change."
+    },
+    {
+      "id": "q3",
+      "question": "Can I move from a service desk into systems analysis?",
+      "answer": "Yes, if you can show how you turned recurring user evidence into a requirement that someone accepted. Start by describing who used the process, which exception repeated and how to judge a different result. Public state classifications show that broader IT titles can span both functions. California names several technical domains within a class, while a New York series includes business analysis and support in its possible responsibilities. That overlap does not establish that one posting covers all duties."
+    },
+    {
+      "id": "q4",
+      "question": "Will I need to code as a systems analyst?",
+      "answer": "Expect to read and test how the system behaves. Some jobs also include programming or hands-on configuration, while others separate business analysis from implementation. Check whether you need to create reporting queries, model interfaces, discuss data fields or maintain code after release. Ask for a walkthrough of the last change so you can see who owned the requirement, who wrote the implementation, and who accepted the result. Those are better clues than the title alone."
+    },
+    {
+      "id": "q5",
+      "question": "Does a bachelor’s degree rule out entering support first?",
+      "answer": "Support is a viable starting route when it provides supervised technical work and exposure to evidence-based handoffs. BLS describes an associate degree as typical for network support and a bachelor’s for systems analysis, with employer-specific variations. New York’s public IT Specialist 1 class publishes both education and qualifying experience alternatives. Compare the role you can obtain now, what it teaches and the true cost of further study before assuming a degree path must be all or nothing."
+    },
+    {
+      "id": "q6",
+      "question": "Which job is a better fit if I want predictable work?",
+      "answer": "Compare the team’s schedule and decision process before comparing occupations. A shift may have a clear handoff time with unpredictable ticket arrivals. An analyst may work regular hours while project reviews and stakeholder decisions move around. Ask about scheduled rollout support, overnight coverage and whether you can finish work when another team delays a decision. Then decide which uncertainty you can live with: urgent service requests or extended ambiguity in business rules."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations, standards and workplace examples",
+      "links": [
+        {
+          "label": "O*NET Computer Network Support Specialists tasks",
+          "href": "https://www.onetonline.org/link/summary/15-1231.00#Tasks",
+          "note": "Work tasks, related titles and preparation. The fixed career is identified by the FermatMind slug."
+        },
+        {
+          "label": "O*NET Computer Systems Analysts tasks",
+          "href": "https://www.onetonline.org/link/summary/15-1211.00#Tasks",
+          "note": "Work tasks, related titles and preparation. The fixed career is identified by the FermatMind slug."
+        },
+        {
+          "label": "BLS Computer Support Specialists",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/computer-support-specialists.htm",
+          "note": "Network support rows, schedule, preparation and certification."
+        },
+        {
+          "label": "Cisco CCNA certification",
+          "href": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html",
+          "note": "Credential exam scope and official certification information."
+        },
+        {
+          "label": "CalCareers Information Technology Specialist I exam bulletin",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=5621",
+          "note": "California classification 1402. Scope and alternative minimum qualifications."
+        },
+        {
+          "label": "California Department of Technology hiring guide",
+          "href": "https://www.cdt.ca.gov/wp-content/uploads/2023/02/CDT-Career-Opportunities-Guide.pdf#page=4",
+          "note": "Pages 4–5 show nine classes and six domains."
+        },
+        {
+          "label": "New York IT Specialist 1 and 2 classification",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=0815200FMinimum",
+          "note": "Class scope and open-competitive education or experience alternatives."
+        },
+        {
+          "label": "BLS Computer Systems Analysts",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/computer-systems-analysts.htm",
+          "note": "Systems testing, employer settings and education."
+        },
+        {
+          "label": "Microsoft Azure DevOps work-tracking dashboards",
+          "href": "https://learn.microsoft.com/en-us/azure/devops/report/dashboards/overview?view=azure-devops",
+          "note": "Shared work items and query-based reports."
+        },
+        {
+          "label": "IIBA Entry Certificate in Business Analysis",
+          "href": "https://www.iiba.org/business-analysis-certifications/ECBA",
+          "note": "Entry credential scope and candidate materials."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "Wages, hours and education cost",
+      "links": [
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "See Concepts for surveyed employment, straight-time wages and excluded premiums."
+        },
+        {
+          "label": "Computer Network Support Specialists U.S. wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/15-1231.00",
+          "note": "May 2025 annual wage columns, linked O*NET occupation and underlying OEWS population."
+        },
+        {
+          "label": "Computer Systems Analysts U.S. wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00",
+          "note": "May 2025 annual wage columns, linked O*NET occupation and underlying OEWS population."
+        },
+        {
+          "label": "Computer Network Support Specialists California wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/15-1231.00?st=CA",
+          "note": "May 2025 OEWS annual wage estimate through O*NET. State example, not a metro offer."
+        },
+        {
+          "label": "Computer Systems Analysts California wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00?st=CA",
+          "note": "May 2025 OEWS annual wage estimate through O*NET. State example, not a metro offer."
+        },
+        {
+          "label": "Computer Network Support Specialists New York wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/15-1231.00?st=NY",
+          "note": "May 2025 OEWS annual wage estimate through O*NET. State example, not a metro offer."
+        },
+        {
+          "label": "Computer Systems Analysts New York wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00?st=NY",
+          "note": "May 2025 OEWS annual wage estimate through O*NET. State example, not a metro offer."
+        },
+        {
+          "label": "BLS occupational projections and worker characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Table 1.2 distinguishes occupational education from job-specific screens."
+        },
+        {
+          "label": "U.S. Department of Labor overtime fact sheet",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay",
+          "note": "Federal overtime baseline for covered nonexempt employees."
+        },
+        {
+          "label": "Federal Student Aid offer worksheet",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Use grants and scholarships to calculate net price and track borrowing separately."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Optional portfolio work",
+    "title": "Build a recovery file or a requirements portfolio",
+    "summary": "Use the free Azure Boards documentation, O*NET task material and public state class descriptions. Draft new offline evidence each week so the final set covers several forms of work.",
+    "tracks": [
+      {
+        "id": "track-0",
+        "title": "Computer Network Support Specialists",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Build a service desk evidence file · Use the O*NET task description and a public state IT class description. Draft a ticket for a practice service scope with six status records, an observation window and two explicitly unknown entries. Confirm a reader can reconstruct the denominator."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draw a service responsibility map · Use the state work description and the Azure Boards reporting overview as reference. On paper, assign each of four incoming reports to a service team, mark escalation conditions and show where a receiving owner acknowledges it."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a coverage handoff · Read the BLS work-schedule description and create a mock shift handoff. Cover three open issues, a promised update time for each, and a named role to ask for approval. Include one case needing an independent owner."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a scoped closure record · Make a fresh example with six different evidence rows and a before/after comparison. Document time, tested population, unresolved group and acceptance signer. A peer must be able to explain what was left open from the document alone."
+          }
+        ]
+      },
+      {
+        "id": "track-1",
+        "title": "Computer Systems Analysts",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the public New York IT class description to build a one-page current-state workflow for a practice purchasing form. Include three roles, two decisions and one unresolved exception."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a requirements traceability sheet from that workflow. Include three distinct requirements, a source for each and a measurable acceptance test. Use the Azure Boards vocabulary for work-item status without opening a project."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the Azure DevOps dashboard overview to design a mock status report for six work items. Define the date range and filters, list an intentionally excluded item and explain how a reviewer would reconstruct the chart."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a user acceptance testing decision memo for a new scenario with one failed test and two passed tests. Include the process owner’s decision options and a named result owner."
+          }
+        ]
+      }
+    ]
+  }
+}

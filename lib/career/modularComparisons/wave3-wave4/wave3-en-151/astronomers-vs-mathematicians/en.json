@@ -1,0 +1,673 @@
+{
+  "pairId": "astronomers-vs-mathematicians",
+  "locale": "en",
+  "title": "Astronomers vs. Mathematicians: Explain a Signal or Prove the Method Works?",
+  "shortTitle": "Astronomers vs. Mathematicians",
+  "description": "Compare astronomy and math careers through telescope data, numerical methods, hiring pathways and two five-minute tasks.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "You plot a star’s brightness and there is a dip beside a gap. One colleague asks whether the telescope should look again. Another asks which very different light curves could fit those same points. If you want evidence about a source in the sky to be the center of the work, start with astronomy. If you want the assumption, proof or method itself to be the deliverable, start with mathematics. There are jobs at the intersection. A collaborator can use the same notebook while writing a very different final claim.",
+    "roleA": {
+      "badgeTitle": "Astronomers",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Observational astronomer, computational astronomy researcher",
+      "keywords": "TESS, FITS, observing cadence, physical inference"
+    },
+    "roleB": {
+      "badgeTitle": "Mathematicians",
+      "riasecLabel": "Holland ICA",
+      "aliases": "Mathematician, applied mathematics researcher",
+      "keywords": "Proof, numerical analysis, reproducibility, counterexample"
+    },
+    "interviewBoundaryTitle": "Ask what you would own",
+    "interviewBoundaryQuestions": [
+      "Which decision from a light curve or simulation would this role defend, and where does instrument or archive support stop?",
+      "Will this team expect a proof, an implementation or a numerical error study, and who evaluates it?"
+    ],
+    "riasecBoundaryNote": "Holland codes here reflect the strongest three interest dimensions in FermatMind’s occupational profile. Use them to explore activities. Qualifications, job performance and hiring require separate evidence."
+  },
+  "topology": {
+    "title": "Two claims built from one curve",
+    "summary": "The astronomer connects measurements to a source. The mathematician identifies what the observations and assumptions can determine. Each makes a claim someone else can contest.",
+    "ariaLabel": "Astronomers and Mathematicians workflows",
+    "leftZoneTitle": "Astronomers",
+    "leftSteps": [
+      {
+        "title": "Read the measurements",
+        "detail": "Verify FITS metadata, observing cadence and quality flags."
+      },
+      {
+        "title": "Separate alternate causes",
+        "detail": "Compare an astronomical explanation with instrument and sampling effects."
+      },
+      {
+        "title": "Propose a test",
+        "detail": "Specify what follow-up or independent data would change the inference."
+      }
+    ],
+    "centerZoneTitle": "What crosses the handoff",
+    "upperBridge": {
+      "title": "From the observatory",
+      "line1": "Bring the sampling and data quality constraints.",
+      "line2": "A numerical fit alone leaves the source uncertain."
+    },
+    "lowerBridge": {
+      "title": "From the method",
+      "line1": "Return usable assumptions and a failure case.",
+      "line2": "The science team decides what observation to pursue."
+    },
+    "rightZoneTitle": "Mathematicians",
+    "rightSteps": [
+      {
+        "title": "Write the problem",
+        "detail": "State the data, definitions and assumptions a method will use."
+      },
+      {
+        "title": "Challenge the method",
+        "detail": "Construct a counterexample or test a numerical error bound."
+      },
+      {
+        "title": "State the valid scope",
+        "detail": "Document when the result holds and where it stops being reliable."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Two different standards for a convincing result",
+    "summary": "Look at the result you can explain to a reviewer. The same code can support an astronomical conclusion or a general statement about a method.",
+    "roleAColumn": "Astronomers",
+    "roleBColumn": "Mathematicians",
+    "expandButtonLabel": "Show Degree and hiring filter, Crossing from one field and Risk of a shallow first role",
+    "collapseButtonLabel": "Show key differences",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "The finished work",
+        "roleA": "A scientific case ties a finding to a celestial phenomenon, describes what was measured and records the excluded alternatives. In a time-domain project it might end in a light curve with an observing log, processing choices and a recommendation for whose instrument should collect the next measurement.",
+        "roleB": "A pure math result can be a precise statement and proof. Applied work may end in an algorithm, tested numerical error behavior or a model limits memo. A particular star can provide data to motivate the method. The core claim might concern every array with a defined sampling pattern rather than that star.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Tools and materials",
+        "roleA": "TESS light curves from MAST can be opened in FITS-aware software such as Astropy or Lightkurve. A useful analysis keeps time coordinates, normalization, selected data column, cadence and QUALITY flags with the plot. In theory work, a numerical simulation may stand alongside an observation or motivate one.",
+        "roleB": "A mathematician may use pencil and paper, a proof assistant, or a numerical notebook. Explicitly check definitions and edge cases. For numerical analysis, comparing a reference solution to approximate answers can reveal error from an algorithm rather than the data. The result needs enough setup for someone else to run it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Where the work sits",
+        "roleA": "Universities and observatories can combine research, teaching and instrument projects. Public and federal facilities can combine archive stewardship, user support and research. Arizona’s Steward Observatory hosts detector and instrument projects, including NIRCam work. A telescope project can move in proposal, observing and later data-release phases.",
+        "roleB": "Universities support work in proofs and analysis. A laboratory can fund a numerical method because it needs more reliable simulation or experimental data analysis. At Berkeley Lab in California, applied math teams develop methods in collaboration with the science groups that will use them. Compare the funding and release calendar of the target group.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Schedules and tradeoffs",
+        "roleA": "An instrument proposal can be rejected after weeks of preparation. Even after allocation, observation time, access and archive lag can control what you can finish. Projects using a public archive may leave more schedule control than a job with overnight operations. Ask about site travel and night blocks separately.",
+        "roleB": "Proof and simulation projects can consume long periods before an idea works or fails. Applied math can add software reviews, coauthor deadlines and the need to explain an error bound to another discipline. Ask how a project records a dead end and whether the employer supports method maintenance after initial delivery.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Who accepts the result",
+        "roleA": "A paper is evaluated through the team’s and publication’s review. An observing plan has separate controls for allocation, scheduling and execution. An analyst can recommend a test or lead the analysis without being authorized to run an observatory or approve release of observations.",
+        "roleB": "A reviewer checks a proof against a stated claim. An applied project lead may accept an implementation against a separately written performance or error target. Acceptance for one dataset or release does not establish a theorem. A proof assistant confirms formal claims under the definitions and assumptions supplied to it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Degree and hiring filter",
+        "roleA": "BLS describes the doctorate as typical preparation for research and academia. Look at coursework, observational or theoretical projects and the kind of public data you will use. Some federal positions have their own education and experience rules. An archive support position can have very different duties from an independent research post.",
+        "roleB": "A graduate degree can develop specialized research skills. A program may focus on theory, computation or applications with other disciplines. BLS distinguishes graduate preparation from some federal entry routes. Review the transcript requirements for the actual vacancy, then check which work you can show through a proof, analysis or tested implementation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Crossing from one field",
+        "roleA": "An astronomer moving into applied math can take a familiar method and show where its assumptions fail under a new pattern of missing observations. Strengthen analysis, proof and reproducibility so a reviewer can understand what applies beyond the telescope project.",
+        "roleB": "A mathematician entering astronomy can bring strong modeling and proof skills. Build experience with physical units, detector response, background subtraction, calibration and a source question. Explaining why an observed variation is physically meaningful requires evidence about the instrument as well as a method.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "Risk of a shallow first role",
+        "roleA": "Plotting predefined outputs can teach the archive and tools. Aim for a project where you can decide on a mask, compare another physical explanation and explain the cost of getting it wrong. Ask who reviews the interpretation and whether you will take part.",
+        "roleB": "A job that only reruns a method offers little practice deciding when it can fail. Look for responsibility over tests, review and performance criteria. An applied team can give you a useful path to research if you can propose a change and verify whether it improves the result.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A light curve drops at the edge of a gap",
+    "summary": "A simulated group is preparing an observing request after reviewing an archival light curve. Its algorithm reports a possible period but the observations miss a critical interval.",
+    "triggerLabel": "Claim to review: ",
+    "triggerBody": "A dip is visible in the retained measurements and there is a gap. An alternate period could place a minimum inside the missing interval. The pipeline flag log is available but the cause of the gap is unresolved.",
+    "triggerCaveat": "The case is a simplified planning meeting. The group uses the documented NASA and MAST data conventions, while actual observing and publication decisions follow the relevant institution’s allocation and release rules.",
+    "rows": [
+      {
+        "stage": "Make a science case",
+        "roleLabel": "Astronomers",
+        "tone": "roleA",
+        "verifiedFacts": "The curve contains retained measurements and a missing interval. Data quality flags must remain attached to any clipped plot.",
+        "openGaps": "Will an apparent period survive inspection of the timestamps, flagged observations and other possible physical explanations?",
+        "actionAndApproval": "The astronomer drafts a proposed time window to distinguish two plausible periods. The proposal lead decides whether to request time. The observatory schedules and executes approved observations."
+      },
+      {
+        "stage": "Check identifiability",
+        "roleLabel": "Mathematicians",
+        "tone": "roleB",
+        "verifiedFacts": "Several candidate curves can match available values. The code only saw the points it received.",
+        "openGaps": "Which assumptions on shape or period were needed to select the fitted answer?",
+        "actionAndApproval": "The mathematician supplies an example that produces an ambiguous fit and a test that documents the limits. The project lead reviews the claim before it enters a research memo or code release."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the result ready to circulate",
+    "recoveryAcceptanceCriteria": "Another analyst can recover the time and flux columns, the flag treatment and the disputed time span, then distinguish the mathematical limit from the observational recommendation. A reported period is still a hypothesis until evidence discriminates among viable explanations.",
+    "defenseLayerNote": "Repeating the same fit on the same retained points can verify reproducibility without adding any observational evidence. Calibration metadata and a model stress test solve different problems."
+  },
+  "payAndCerts": {
+    "title": "Pay, qualifications and the first five years",
+    "summary": "The salary distributions are close at the median, while funded degree years and the ability to enter an earlier paid role can make the first five years look very different.",
+    "salaryHeading": "U.S. wages and offer comparison",
+    "salaryBody": "Astronomy and mathematics have especially close national medians here, and their 90th percentile thresholds coincide in the published estimates. May 2025 national BLS OEWS annual P10/P25/P50/P75/P90 in USD were $78,010 / $99,920 / $128,820 / $166,000 / $195,190 for Astronomers (19-2011) and $69,240 / $88,570 / $126,710 / $157,020 / $195,190 for Mathematicians (15-2021). These are separate detailed occupations and the same market, period and unit. The medians differ by $2,110 at the national occupational level. That arithmetic says little about a starting offer or a specific degree route. OEWS covers employee straight-time gross wages and excludes overtime premiums, employer benefits and self-employment.\n\nAstronomy departments can fund graduate students through assistantships and grants. A research staff offer may be tied to a project term or paid on a public pay schedule. Mathematics career options include graduate assistantships, university teaching or a salaried staff role in a lab. Compare contract length, time funded, tuition remission, teaching or facility support and summer work before annualizing a semester or nine-month figure. For a federal job, identify grade, step and locality under the relevant pay system.\n\nAt year five, a funded astronomy PhD student may still be receiving support rather than a permanent research salary. A mathematician who found an earlier industry or federal role could have more years of regular wages. A borrowed master’s may reverse that cash-flow advantage. Build both scenarios from tuition and fees net of grants, assistantship or internship income, loan interest and wage start dates. A paid apprenticeship in a separate career can serve as a budget benchmark for earning earlier. It does not substitute for the research degree or transcript the target posting requires.",
+    "certs": [
+      {
+        "name": "Astronomy research doctorate and postdoctoral appointments",
+        "officialScope": "A doctorate establishes graduate research training, not a national license. Federal astronomy has a distinct qualification standard.",
+        "workplaceBoundary": "An observatory can ask for training on an instrument or a role on a proposal even if a candidate has a PhD. On a term appointment, who supervises you and who owns facility time can affect the work you can publish.",
+        "verificationTips": "Check subject and coursework in the actual opening, then look for commitment to a data program, advising and an answer about funding beyond year one.",
+        "officialLinks": [
+          {
+            "label": "BLS Occupational Outlook Handbook: physicists and astronomers",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/physicists-and-astronomers.htm",
+            "note": "How to Become and Pay, November 2026 edition. Research preparation, federal entry and May 2025 wages."
+          },
+          {
+            "label": "OPM Astronomy and Space Science Series 1330",
+            "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1300/astronomy-and-space-science-series-1330/",
+            "note": "Federal educational requirements, not a general practice license."
+          }
+        ]
+      },
+      {
+        "name": "Mathematics degrees and the federal series",
+        "officialScope": "The federal mathematics standard describes required education, including mathematics coursework. Universities and private labs set separate requirements for their specific openings.",
+        "workplaceBoundary": "An applied group can use a reproducible implementation to assess your work. A proof-heavy role may care about a different writing sample. Neither a toolbox certificate nor a degree automatically authorizes a release for the employer.",
+        "verificationTips": "Ask which coursework or equivalent evidence qualifies, and prepare a result in the form they review.",
+        "officialLinks": [
+          {
+            "label": "BLS Occupational Outlook Handbook: mathematicians and statisticians",
+            "href": "https://www.bls.gov/ooh/math/mathematicians-and-statisticians.htm",
+            "note": "How to Become and May 2025 pay. Keep mathematics separate from statistics."
+          },
+          {
+            "label": "OPM Mathematics Series 1520",
+            "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1500/mathematics-series-1520/",
+            "note": "Individual Occupational Requirements, including required curriculum."
+          },
+          {
+            "label": "University of Arizona applied mathematics graduate track",
+            "href": "https://math.arizona.edu/academics/graduate/applied-mathematics",
+            "note": "Numerical analysis, applied analysis and interdisciplinary training example."
+          }
+        ]
+      },
+      {
+        "name": "Facility and project eligibility",
+        "officialScope": "Research user access, time allocation and local training depend on the facility or project terms. They are distinct from professional entry credentials.",
+        "workplaceBoundary": "A scientist can hold a research appointment without site operating authorization. A mathematician can access a public dataset without permission to change the observatory’s analysis pipeline.",
+        "verificationTips": "Ask which data and versions you can use, which experiments are local and who approves a public or methods release.",
+        "officialLinks": [
+          {
+            "label": "MAST public TESS archive",
+            "href": "https://archive.stsci.edu/missions-and-data/tess",
+            "note": "Mission and publicly available data products."
+          },
+          {
+            "label": "University of Arizona Steward Observatory instrumentation",
+            "href": "https://astro.arizona.edu/research-areas/instrumentation-and-detectors",
+            "note": "Arizona employer and training example; NIRCam and detectors, not a market frequency."
+          },
+          {
+            "label": "California Berkeley Lab applied mathematics",
+            "href": "https://cs.lbl.gov/what-we-do/applied-mathematics/",
+            "note": "AMCR research on algorithm development and cross-disciplinary analysis."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Get these answers before you commit",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Funding months",
+        "question": "Does the letter fund a summer, assistantship or a full year, and what remains to pay after remission?"
+      },
+      {
+        "label": "Core evidence",
+        "question": "Which plot, proof, code change or benchmark would I personally write and defend before the next review?"
+      },
+      {
+        "label": "Review cycle",
+        "question": "If the data never arrive or a method fails, what is the alternate deliverable and who accepts it?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare what you can learn and what you can live with",
+    "summary": "A research interest can be real while its work schedule is a poor fit. Compare the ability to challenge a result and the conditions needed to see that challenge through.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Read data provenance",
+        "summary": "Identify which clock, field and flag policy sit behind a plot.",
+        "interviewQuestions": [
+          "Where would I record changes to the measurement and quality handling?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Break an assumption",
+        "summary": "Write a simple input that defeats a conclusion while preserving the stated data.",
+        "interviewQuestions": [
+          "What would count as a useful counterexample in the interview?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Test a numerical method",
+        "summary": "Compare an approximate result with a case that has a known answer.",
+        "interviewQuestions": [
+          "Who reviews the test coverage and limits for a reusable method?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Access calendar",
+        "summary": "Decide what level of site travel, time-zone overlap or night duty you can accept.",
+        "interviewQuestions": [
+          "How much of the first project depends on an observing schedule I cannot control?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Collaboration time",
+        "summary": "Look at how much focus time survives methods discussions and software support.",
+        "interviewQuestions": [
+          "How are weeks split between mathematical work, implementation and responding to users?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleA",
+        "label": "Training runway",
+        "summary": "Check how graduate work and subsequent contracts fit your funding needs.",
+        "interviewQuestions": [
+          "What was the funding plan for the most recent person through the first project transition?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [],
+    "crossTrackNote": "If both tracks are attractive, try a spectroscopy, inverse problems or scientific computing team where an actual opening states which claims it expects you to own.",
+    "offlinePrintHint": "Record an observation task and a method task you could attempt with public data. Bring a different funding question for each program."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute desk exercise: one gap, two possible curves",
+    "summary": "Choose a track and sketch a short note. The NASA and MAST links explain the public file conventions. The values below form a simplified paper case, so no download is needed.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "Public material. TESS light curves include time, flux and quality information. Visible gaps and flagged observations require an explicit selection rule. The example below uses simplified normalized values and an exercise-only policy.\n\nSynthetic rows in days and relative flux: day 0 is 1.00, day 1 is 0.98, day 2 has no retained sample, day 3 is 0.98, and day 4 is 1.00. All retained rows pass this exercise’s quality check. Two candidate curves agree on all four observed points. Curve X has 0.96 at day 2 and curve Y has 1.00. Imagine one comparable observation can be proposed within this window. The research lead reviews proposals and an authorized observer executes an allocated observation. A methods lead reviews changes to the written model assumptions.",
+    "publicLinks": [
+      {
+        "label": "NASA TESS light-curve introduction",
+        "href": "https://heasarc.gsfc.nasa.gov/docs/tess/TESS-Intro.html",
+        "note": "Section 2 on light curves, time and flux, and the Quality Flags section."
+      },
+      {
+        "label": "MAST Read and Plot a TESS Light Curve File",
+        "href": "https://spacetelescope.github.io/mast_notebooks/notebooks/TESS/beginner_how_to_use_lc/beginner_how_to_use_lc.html",
+        "note": "Read the data columns, compare SAP and PDCSAP and inspect information on flags."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Recommend the next observation",
+      "instruction": "Identify a time when the predictions differ, state both expected relative fluxes and describe one instrumental or quality check. Name who reviews and executes."
+    },
+    "taskB": {
+      "title": "Track B · Make a non-uniqueness case",
+      "instruction": "Show that the observed values cannot choose a curve. Name the change in the missing interval, one assumption that could rule out a curve, and who reviews the claim."
+    },
+    "rubricTitle": "Check your work",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Pick one track. Pass by meeting both common checks and the two checks for your selected track.",
+    "rubricItems": [
+      "Common: Identify the missing day and use relative flux.",
+      "Common: Keep the statement limited to the four retained points and the proposed candidates.",
+      "Track A: Choose a discriminating observation and name a measurement check.",
+      "Track A: Distinguish the research lead from the authorized observer.",
+      "Track B: State that the same observed points admit two different predictions.",
+      "Track B: Give a testable assumption and say who reviews it."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "There is a gap on day 2, where curve X predicts 0.96 relative flux and curve Y predicts 1.00. I would propose a comparable measurement at that time and retain its quality information. Before comparing the value, I would check that the new measurement can be put on the same relative flux scale without changing the target or aperture meaning. Current agreement covers four observed points and these two candidates. The research lead reviews the request. An authorized observer executes any allocation.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The four retained points agree for both X and Y. At missing day 2, their relative flux values differ, 0.96 versus 1.00. The observed rows alone leave both extensions possible. As one additional model choice, requiring the value at the midpoint to be no greater than either adjacent value would admit X and reject Y. That is a model constraint, not a measurement. The methods lead reviews whether that assumption is defensible before anyone writes a stronger claim."
+  },
+  "tools": {
+    "title": "Choose your next career tool",
+    "summary": "Pick the tool that answers the question you still have.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "accent",
+        "title": "Holland Career Interest Test",
+        "description": "Explore activity preferences before ruling out either path.",
+        "purposeHint": "Use this when you still need a vocabulary for the work that attracts you.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleA",
+        "title": "Career Planning and Work Style Test",
+        "description": "Check preferences for everyday work, pace and working conditions.",
+        "purposeHint": "Choose this step when the job environments matter more than the titles.",
+        "ctaLabel": "Explore work conditions",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "roleB",
+        "title": "Career Compare",
+        "description": "Put a different pair of careers side by side when your shortlist changes.",
+        "purposeHint": "Use it when you have a new comparison in mind.",
+        "ctaLabel": "Open Career Compare",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Worksheet",
+        "tone": "neutral",
+        "title": "Career Interest Worksheet",
+        "description": "Record the question you want to resolve and save your interview notes.",
+        "purposeHint": "Use this once you know what evidence you want to collect.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Astronomers",
+        "href": "/en/career/jobs/astronomers"
+      },
+      {
+        "label": "Mathematicians",
+        "href": "/en/career/jobs/mathematicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "what",
+      "question": "Can astronomers and mathematicians solve the same problem?",
+      "answer": "Yes. An astronomer and a mathematician can use the same set of light-curve measurements while working toward different results. The astronomy question may be which model of a star warrants more observation. The mathematical question may be which regularity assumption makes the inverse problem identifiable or how sensitive the method is to gaps. In a collaborative project, ask who owns the observation model and who owns the approximation or proof that another analysis will reuse."
+    },
+    {
+      "id": "research",
+      "question": "Do astronomers always work at a telescope?",
+      "answer": "No. Observing roles, archive research and simulation all exist. A time-domain researcher can use public TESS data from MAST to investigate a source without scheduling each exposure. An instrument role may include time at a facility, and a data project may depend on a release schedule. Ask if the posting expects acquisition, calibration, proposal work or science analysis before drawing conclusions about nights and travel."
+    },
+    {
+      "id": "pay",
+      "question": "How should I evaluate funding and pay in mathematics or astronomy?",
+      "answer": "Write down recurring base pay or stipend, the term it covers, funding for summer and the value of health coverage or remission. Keep any funding conditional on a renewal separate. Check whether delivery of a tested method, a publication or observatory leadership is part of review for a higher role. In an early offer, avoid taking on years of plot regeneration or routine maintenance with no ownership of a research or methods result. Compare same-city offers at the same level with the same funded term, total work hours, degree costs and time to a first full-time appointment."
+    },
+    {
+      "id": "entry",
+      "question": "Should I start with physics, astronomy or math as an undergraduate?",
+      "answer": "Start with the subjects the target work uses every week. Astronomy needs physical reasoning about sources, measurements and instruments. Mathematical research needs a strong foundation in definitions, proof or numerical analysis. You can leave options open with calculus, linear algebra, programming and a project where a mentor asks you to defend a claim. Choose later coursework by looking at the admission and hiring rules of the roles you actually want."
+    },
+    {
+      "id": "switch",
+      "question": "Could I move toward math after working in astronomy?",
+      "answer": "Yes, particularly through methods work, if you can abstract the problem beyond one instrument. Take an analysis you know and explain why its conclusion survives, or fails, when gaps, noise and choices of basis change. State the result with definitions someone outside the project can understand. Contrast that with an astronomy portfolio, where the value lies in linking the method to real sources and measurement conditions and pursuing an observation that could settle an open issue."
+    },
+    {
+      "id": "ai",
+      "question": "What can code assistants automate in 2026?",
+      "answer": "In the TESS workflow, a code assistant such as GitHub Copilot can draft a FITS reader or plotting call that you check against the public documentation. Astronomy researchers still need to validate time and flux conventions and decide if a proposed masking choice makes physical sense. In mathematics, an assistant can suggest proof steps or test cases, and Lean can check a formal proof. A mathematician must verify that the encoded statement, premises and numerical tests actually match the claim the team wants to make."
+    },
+    {
+      "id": "practice",
+      "question": "What should I put in a public portfolio?",
+      "answer": "Show one decision with evidence. For astronomy, give the data release, units and comparison that support a bounded physical conclusion. For mathematics, provide the exact claim, counterexample or error study and a way to reproduce it. Keep instrument settings, data licensing and author contributions clear. A plot alone hides the reasoning both kinds of reviewer want to see."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "u.s.-roles-and-wage-evidence",
+      "title": "U.S. roles and wage evidence",
+      "links": [
+        {
+          "label": "O*NET: Astronomers",
+          "href": "https://www.onetonline.org/link/summary/19-2011.00",
+          "note": "Tasks, work activities and occupation identity."
+        },
+        {
+          "label": "O*NET: Mathematicians",
+          "href": "https://www.onetonline.org/link/summary/15-2021.00",
+          "note": "Tasks, work activities and occupation identity."
+        },
+        {
+          "label": "O*NET national wages for Astronomers",
+          "href": "https://www.onetonline.org/link/localwages/19-2011.00",
+          "note": "BLS May 2025 annual national 10th, 25th, 50th, 75th and 90th percentiles. See wage crosswalk and scope in the pay section."
+        },
+        {
+          "label": "O*NET national wages for Mathematicians",
+          "href": "https://www.onetonline.org/link/localwages/15-2021.00",
+          "note": "BLS May 2025 annual national 10th, 25th, 50th, 75th and 90th percentiles. See wage crosswalk and scope in the pay section."
+        },
+        {
+          "label": "BLS May 2025 national release, Table 1",
+          "href": "https://www.bls.gov/news.release/ocwage.t01.htm",
+          "note": "Use the detailed six-digit SOC rows. The release gives the hourly median, employment and means; the linked O*NET wage view gives all five annual percentiles."
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Concepts: covered employees and straight-time wage inclusions and exclusions."
+        }
+      ]
+    },
+    {
+      "id": "research-workflows-and-datasets",
+      "title": "Research workflows and datasets",
+      "links": [
+        {
+          "label": "NASA TESS light-curve introduction",
+          "href": "https://heasarc.gsfc.nasa.gov/docs/tess/TESS-Intro.html",
+          "note": "Section 2 on light curves, time and flux, and the Quality Flags section."
+        },
+        {
+          "label": "NASA TESS data products",
+          "href": "https://heasarc.gsfc.nasa.gov/docs/tess/data-products.html",
+          "note": "Light Curve Files and Target Pixel Files sections."
+        },
+        {
+          "label": "MAST Read and Plot a TESS Light Curve File",
+          "href": "https://spacetelescope.github.io/mast_notebooks/notebooks/TESS/beginner_how_to_use_lc/beginner_how_to_use_lc.html",
+          "note": "Read the data columns, compare SAP and PDCSAP and inspect information on flags."
+        },
+        {
+          "label": "MAST public TESS archive",
+          "href": "https://archive.stsci.edu/missions-and-data/tess",
+          "note": "Mission and publicly available data products."
+        },
+        {
+          "label": "Astropy FITS handling",
+          "href": "https://docs.astropy.org/en/stable/io/fits/index.html",
+          "note": "Opening FITS data and inspecting header and table metadata."
+        },
+        {
+          "label": "NIST DLMF numerical methods",
+          "href": "https://dlmf.nist.gov/3.3",
+          "note": "Section 3.3 interpolation, including the Lagrange interpolation setup."
+        },
+        {
+          "label": "Theorem Proving in Lean 4",
+          "href": "https://lean-lang.org/theorem_proving_in_lean4/",
+          "note": "Introduction and Propositions and Proofs explain the formal proof workflow."
+        },
+        {
+          "label": "GitHub Copilot inline suggestions",
+          "href": "https://docs.github.com/en/copilot/responsible-use/inline-suggestions",
+          "note": "Code and unit-test suggestion capabilities and responsibility to review output."
+        }
+      ]
+    },
+    {
+      "id": "training-and-workplace-examples",
+      "title": "Training and workplace examples",
+      "links": [
+        {
+          "label": "BLS Occupational Outlook Handbook: physicists and astronomers",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/physicists-and-astronomers.htm",
+          "note": "How to Become and Pay, November 2026 edition. Research preparation, federal entry and May 2025 wages."
+        },
+        {
+          "label": "BLS Occupational Outlook Handbook: mathematicians and statisticians",
+          "href": "https://www.bls.gov/ooh/math/mathematicians-and-statisticians.htm",
+          "note": "How to Become and May 2025 pay. Keep mathematics separate from statistics."
+        },
+        {
+          "label": "OPM Astronomy and Space Science Series 1330",
+          "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1300/astronomy-and-space-science-series-1330/",
+          "note": "Federal educational requirements, not a general practice license."
+        },
+        {
+          "label": "OPM Mathematics Series 1520",
+          "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1500/mathematics-series-1520/",
+          "note": "Individual Occupational Requirements, including required curriculum."
+        },
+        {
+          "label": "University of Arizona Steward Observatory instrumentation",
+          "href": "https://astro.arizona.edu/research-areas/instrumentation-and-detectors",
+          "note": "Arizona employer and training example; NIRCam and detectors, not a market frequency."
+        },
+        {
+          "label": "University of Arizona applied mathematics graduate track",
+          "href": "https://math.arizona.edu/academics/graduate/applied-mathematics",
+          "note": "Numerical analysis, applied analysis and interdisciplinary training example."
+        },
+        {
+          "label": "California Berkeley Lab applied mathematics",
+          "href": "https://cs.lbl.gov/what-we-do/applied-mathematics/",
+          "note": "AMCR research on algorithm development and cross-disciplinary analysis."
+        },
+        {
+          "label": "OPM General Schedule classification and pay",
+          "href": "https://www.opm.gov/policy-data-oversight/pay-leave/pay-systems/general-schedule/",
+          "note": "Federal grade, step and geographic pay apply to relevant positions only."
+        }
+      ]
+    },
+    {
+      "id": "training-costs",
+      "title": "Training costs",
+      "links": [
+        {
+          "label": "Federal Student Aid: evaluate offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Separate grant aid from loans and compare net price."
+        },
+        {
+          "label": "U.S. Department of Labor: Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/",
+          "note": "Shows the paid apprenticeship model used as a cash-flow comparison, not a qualifying graduate pathway."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Thirty days with open observations and numerical methods",
+    "summary": "Use a public data workflow to assemble four reviewable artifacts. Choose the track whose hard parts you want to practice. Keep a dated evidence log and show where every choice entered the result.",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "Astronomers",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the MAST TESS archive and NASA data-products guide to write a one-page data dictionary for a public target product. Record the target identifier, product, release context and units, and distinguish the available light-curve columns."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Follow the MAST notebook on reading a FITS product and submit two plots of the same data with different valid quality selections. Label the exact filter, show the number of retained points, and mark one visible change."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the TESS introduction’s aperture discussion to write a comparison of the target’s aperture and background choices. Add an annotation to one public product image and describe what might contaminate the result."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Turn your real figure into a short follow-up rationale. Include the archive reference, one plausible physical explanation, one non-astronomical alternative and a proposed independent check that could change your conclusion."
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "Mathematicians",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the NIST DLMF interpolation overview and make a worked two-node linear example. Record the nodes, the exact calculation and the interval, and check the output at both endpoints."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make your own known quadratic function and compare the two-node linear interpolant against it at a midpoint and an extrapolated point. Provide a table with exact answers and numerical errors and explain their sign."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Construct a distinct smallest-case example in which duplicate nodes violate the assumptions of ordinary Lagrange interpolation. Document where the expression fails and how your implementation or written procedure would reject the input."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use a public TESS product’s observed sampling pattern as a test shape for your own synthetic function. Publish a method note with a selection rule, expected output, observed error and a reproducible check on a known benchmark."
+          }
+        ]
+      }
+    ]
+  }
+}

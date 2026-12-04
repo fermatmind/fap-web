@@ -1,0 +1,521 @@
+{
+  "pairId": "correspondence-clerks-vs-word-processors-and-typists",
+  "locale": "en",
+  "title": "Correspondence Clerk vs. Word Processor and Typist: Which Office Role Fits?",
+  "shortTitle": "Correspondence Clerk vs. Word Processor",
+  "description": "Compare correspondence clerks and word processors and typists by their documents, decisions, pay, entry paths, and everyday working conditions in the United States.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A customer disputes a charge; a report also needs to be prepared from corrected copy. The correspondence clerk works on the response to the dispute, gathering records and composing or routing a reply. The word processor or typist turns supplied material into a usable document, checking its text and format. Both handle written information, but one role centers on the correspondence and its disposition while the other centers on producing and managing the document.",
+    "roleA": {
+      "badgeTitle": "Correspondence clerk",
+      "riasecLabel": "Holland CES",
+      "aliases": "Reported titles include correspondence coordinator and claims correspondence clerk.",
+      "keywords": "Correspondence · billing inquiry · claims · case records"
+    },
+    "roleB": {
+      "badgeTitle": "Word processor and typist",
+      "riasecLabel": "Holland CRA",
+      "aliases": "Reported titles include word processing specialist and clerk typist.",
+      "keywords": "Word processing · corrected copy · formatting · proofreading"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the work",
+    "interviewBoundaryQuestions": [
+      "Will the correspondence role gather records and draft replies, or mainly route incoming messages?",
+      "Will the word processing role prepare and check complete documents, or mainly enter text under a fixed template?"
+    ],
+    "riasecBoundaryNote": "Interest descriptions are prompts for exploration, not proof of typing skill, judgment, or suitability for a particular employer."
+  },
+  "topology": {
+    "title": "From incoming information to a usable document",
+    "summary": "These are two occupational work patterns, not a claim that every employer assigns both jobs to the same team.",
+    "ariaLabel": "Three stages of correspondence work and three stages of word processing connected by document information and review.",
+    "leftZoneTitle": "Correspondence clerk",
+    "leftSteps": [
+      {
+        "title": "Identify the concern",
+        "detail": "Read an inquiry or complaint and identify the issue to be addressed or routed."
+      },
+      {
+        "title": "Gather and draft",
+        "detail": "Find pertinent records, review them for completeness, and prepare correspondence using the information available. At an insurer, an inquiry can relate to a claim; in a physician office, it can concern billing or a service question. The assigned employer determines the work and authority."
+      },
+      {
+        "title": "Record and hand off",
+        "detail": "Maintain the correspondence record and route work requiring another department or an authorized signature."
+      }
+    ],
+    "centerZoneTitle": "Shared document",
+    "upperBridge": {
+      "title": "Source information",
+      "line1": "A draft and its supporting records provide the material to be prepared.",
+      "line2": "Missing facts remain questions for the responsible person."
+    },
+    "lowerBridge": {
+      "title": "Review",
+      "line1": "The document can be checked for text and format.",
+      "line2": "A finished layout does not establish that a disputed claim is resolved."
+    },
+    "rightZoneTitle": "Word processor and typist",
+    "rightSteps": [
+      {
+        "title": "Receive the copy",
+        "detail": "Gather the material and instructions for a letter, report, form, or other document."
+      },
+      {
+        "title": "Prepare and format",
+        "detail": "Type or revise the text, arrange paragraphs or columns, and apply the specified page layout. A school or local government office may need reports, forms or letters, while a legal-services employer may prepare case documents. These examples do not describe every position."
+      },
+      {
+        "title": "Check and store",
+        "detail": "Check spelling, punctuation, and format; store or transmit the completed work as instructed."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences that affect the decision",
+    "summary": "Start with the output, tools, handoff, and real working cost. Expand the remaining dimensions for entry and progression.",
+    "roleAColumn": "Correspondence clerk",
+    "roleBColumn": "Word processor and typist",
+    "expandButtonLabel": "Show 4 more dimensions",
+    "collapseButtonLabel": "Hide entry, judgment, employers, and progression",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core output",
+        "roleA": "A response, routed inquiry, and correspondence record tied to the writer's concern. The work may involve billing inquiries, damage claims, service complaints, or other requests.",
+        "roleB": "A typed, revised, formatted, and stored document made from source material such as rough drafts, corrected copy, or voice recordings.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and material",
+        "roleA": "Incoming correspondence, claim records, invoices, electronic messages, and correspondence-control records supply the information for a reply.",
+        "roleB": "A computer or word processor, keyboard, source copy, document files, and printer support preparation, proofreading, and storage. The employer determines the actual software.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "What gets handed on",
+        "roleA": "The receiving department needs the original issue, the pertinent records, and the question that still needs a response. A clear file makes later follow-up possible.",
+        "roleB": "The recipient needs the requested document, correct version, and any unresolved ambiguity in the source copy. Formatting an uncertain number cannot verify it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Real work cost",
+        "roleA": "Complaint or billing correspondence can require careful reading of incomplete or conflicting information and repeated follow-up. If unresolved questions and written disputes drain you, inspect the actual queue before accepting.",
+        "roleB": "Sustained keyboard work and repeated corrections can be demanding even when the subject matter is interesting. If close proofreading and reformatting feel intolerable, a title promising office work may conceal the part you dislike.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and training",
+        "roleA": "The supplied evidence identifies duties but does not establish a national education or training assignment for this occupation. Check the job's requirements directly rather than assuming they match the other role.",
+        "roleB": "BLS assigns a high school diploma or equivalent and short-term on-the-job training as the typical national entry profile. A particular employer may ask for a typing demonstration or other skills.",
+        "defaultVisible": false
+      },
+      {
+        "id": "judgment",
+        "dimension": "Judgment and authority",
+        "roleA": "Identify the concern, collect records, and prepare or route correspondence. The job description alone does not establish authority to settle a claim or sign on behalf of an employer.",
+        "roleB": "Check the work against the source and instructions, and flag uncertainty. Producing a polished document does not give the typist authority to change the underlying business decision.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Where to search",
+        "roleA": "In the May 2024 BLS industry table, correspondence clerks appeared in insurance carriers, consulting services, physician offices and local government, among other employers. Insurance correspondence may follow claims and renewal work; health offices may handle patient or billing inquiries. The table is an employment snapshot, not a forecast of any local opening.",
+        "roleB": "In the same May 2024 BLS industry table, word processors and typists appeared in local and state government, elementary and secondary schools, business support and legal services. School calendars, government document demand and legal deadlines can shape work, but a national industry table does not establish a particular employer’s schedule or hiring cycle.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Learning and transfer",
+        "roleA": "Organizing case records and writing clear replies can be relevant to other administrative work, but a job title alone does not establish eligibility for a specialist or supervisory role.",
+        "roleB": "Accurate document preparation and version handling can transfer to other office tasks. Ask whether the position provides feedback on more complex documents or confines the work to unchanged templates.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One letter, two kinds of work",
+    "summary": "This exercise applies the occupational descriptions to a paper handoff. Actual assignments and approval rules depend on the employer.",
+    "triggerLabel": "Work question: ",
+    "triggerBody": "An incoming billing inquiry needs a response, and the response must be prepared as a document. The relevant records have not yet been established in this exercise.",
+    "triggerCaveat": "The occupational sources describe tasks; they do not establish the facts or approval outcome of an individual billing dispute.",
+    "rows": [
+      {
+        "stage": "1. Establish the issue",
+        "roleLabel": "Correspondence clerk",
+        "tone": "roleA",
+        "verifiedFacts": "The occupational description includes reading correspondence, gathering records, and preparing replies to billing inquiries.",
+        "openGaps": "The source does not identify an actual customer's account, amount, or entitlement to an adjustment.",
+        "actionAndApproval": "Identify the concern, collect the relevant records, and prepare or route the reply under the employer's actual procedures. Do not present an unknown adjustment as an approved decision."
+      },
+      {
+        "stage": "2. Prepare the document",
+        "roleLabel": "Word processor and typist",
+        "tone": "roleB",
+        "verifiedFacts": "The occupational description includes preparing text from supplied copy and checking spelling, punctuation, and formatting.",
+        "openGaps": "The source does not supply a completed reply or authorize changing the substance of the response.",
+        "actionAndApproval": "Prepare the text from the supplied copy, check it against that copy, and return an unclear passage for clarification rather than silently changing its meaning."
+      },
+      {
+        "stage": "3. Review the handoff",
+        "roleLabel": "Designated reviewer",
+        "tone": "neutral",
+        "verifiedFacts": "O*NET includes submitting correspondence to an authorized official for signature among the clerk's listed tasks.",
+        "openGaps": "The identity of the reviewer, the approval decision, and permission to send depend on the real organization.",
+        "actionAndApproval": "The designated person reviews the prepared response under the actual process. A returned document needs correction and review before any separately authorized sending step."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the handoff usable?",
+    "recoveryAcceptanceCriteria": "The response addresses the stated inquiry, uses the relevant confirmed records, preserves the substance of the supplied copy, and identifies unresolved questions. Review and any signature or sending authority follow the employer's actual process.",
+    "defenseLayerNote": "Text preparation, factual confirmation, a business decision, signature, and sending are separate responsibilities; the same person may hold more than one only when the employer assigns them."
+  },
+  "payAndCerts": {
+    "title": "Pay and entry: compare the offer, not the title",
+    "summary": "Use national wage distributions as context, then compare guaranteed pay, training, and the actual scope of work.",
+    "salaryHeading": "What the 2025 wage distributions show",
+    "salaryBody": "The word processor median is higher, but the distributions overlap: the correspondence clerk 75th percentile exceeds the word processor median. May 2025 U.S. annual OEWS estimates at the 10th, 25th, 50th, 75th, and 90th percentiles were $33,300, $38,610, $46,800, $56,090, and $64,510 for correspondence clerks, and $36,810, $40,800, $49,280, $57,670, and $65,150 for word processors and typists. These are separate occupation categories, the same national period, and the same annual-dollar unit. They describe covered wage and salary employees' straight-time gross wages, excluding overtime premiums and benefits; the differences between corresponding thresholds are not a controlled estimate for two people with the same experience.\n\nA written offer can combine an hourly or salary base with scheduled hours, benefits, and any separately stated overtime or incentives. BLS identifies a high school diploma or equivalent and short-term on-the-job training as the typical national entry profile for word processors and typists; this does not determine a particular employer's selection criteria or whether its training is paid. The supplied evidence does not establish the corresponding national assignment for correspondence clerks. A private course may have value to an applicant, but its tuition, equipment, and lost work time should be weighed against the actual job's requirements.\n\nFor two same-area offers at a comparable level, calculate annual guaranteed base pay from the written rate and guaranteed hours; show variable pay and benefits separately. Include commuting, childcare, course fees, and any unpaid time. Over five years, actual hours, raises, paid training, tuition, and borrowing can change accumulated earnings. A national percentile is not a promise of an entry salary or a forecast that one individual will earn more.",
+    "certs": [
+      {
+        "name": "Education and employer skill requirements",
+        "officialScope": "BLS lists a high school diploma or equivalent and short-term on-the-job training as the typical entry profile for word processors and typists.",
+        "workplaceBoundary": "A statistical entry profile is not a license or a guarantee of employment. A typing test, training course, or software credential has the value the hiring organization assigns to it.",
+        "verificationTips": "Check the actual job's education, typing, document-production, and training requirements before paying for a course.",
+        "officialLinks": [
+          {
+            "label": "BLS education and training assignments",
+            "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+          }
+        ]
+      },
+      {
+        "name": "California state office technician typing example",
+        "officialScope": "California's Office Technician (Typing) examination lists qualification routes and a minimum ability to type 40 words per minute for that state classification.",
+        "workplaceBoundary": "This is a California state employment classification, not a universal occupational license for all clerks and typists.",
+        "verificationTips": "Read the current classification, examination and specific job notice, including acceptable typing proof.",
+        "officialLinks": [
+          {
+            "label": "California CalCareers: Office Technician exam",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=2012"
+          }
+        ]
+      },
+      {
+        "name": "Texas state administrative assistant example",
+        "officialScope": "The Texas State Auditor's administrative assistant series describes clerical experience, education and office software skills as qualification guidelines for that classification.",
+        "workplaceBoundary": "The classification concerns state administrative roles and does not establish a universal license or the exact requirements of every employer.",
+        "verificationTips": "Check the classification level and the actual agency vacancy for current requirements.",
+        "officialLinks": [
+          {
+            "label": "Texas State Auditor: Administrative Assistant, page 3",
+            "href": "https://hr.sao.texas.gov/Compensation/Archives/2025/JobDescriptions/R0150.pdf#page=3"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare skills and conditions separately",
+    "summary": "Use these prompts to decide what to investigate; they do not score your fitness for either occupation.",
+    "skillsHeading": "Which work would you like to practice?",
+    "skillsOptions": [
+      {
+        "id": "inquiry",
+        "track": "roleA",
+        "label": "Trace an inquiry",
+        "summary": "Read a request, identify its issue, and locate records needed for a response.",
+        "interviewQuestions": [
+          "How much of this position involves gathering records and preparing replies?"
+        ]
+      },
+      {
+        "id": "document",
+        "track": "roleB",
+        "label": "Prepare accurate documents",
+        "summary": "Turn source material into a checked, consistently formatted document.",
+        "interviewQuestions": [
+          "What types of source copy, documents, and quality checks are part of the position?"
+        ]
+      },
+      {
+        "id": "uncertainty",
+        "label": "Flag an unresolved detail",
+        "summary": "Separate what the record shows from what needs confirmation.",
+        "interviewQuestions": [
+          "Who resolves questions when a source document is incomplete or unclear?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Which conditions matter to you?",
+    "conditionsOptions": [
+      {
+        "id": "repetition",
+        "label": "Repetition and screen work",
+        "summary": "Consider your tolerance for sustained reading, keyboard work, and repeated corrections.",
+        "interviewQuestions": [
+          "How is work divided across reading, typing, checking, and other duties?"
+        ]
+      },
+      {
+        "id": "complaints",
+        "label": "Complaint-related material",
+        "summary": "Consider whether you want to work with written billing or service disputes.",
+        "interviewQuestions": [
+          "What types of inquiries will I handle, and what support is available for difficult cases?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Schedule and training",
+        "summary": "The value of an offer depends on hours, learning time, and the working arrangement as well as its title.",
+        "interviewQuestions": [
+          "What hours are guaranteed, and is initial training paid?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What documents will I produce, and what will a reviewer check?",
+      "What are the guaranteed hours, pay, and training arrangements?",
+      "Which decisions belong to this position, and which are referred elsewhere?"
+    ],
+    "crossTrackNote": "A task can interest you while its schedule or working conditions do not. Consider those choices separately.",
+    "offlinePrintHint": "Save or print the questions you want to take to an employer conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: a dispute and a tracked edit",
+    "summary": "Choose one track. Read the public sources and simulated notes; do not use personal account data or send a real letter.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Simulated intake and draft: ",
+    "publicLinks": [
+      {
+        "label": "FTC: Sample letter disputing credit or debit card charges",
+        "href": "https://consumer.ftc.gov/articles/sample-letter-disputing-credit-and-debit-card-charges",
+        "note": "FTC sample identifies amount, date, explanation and supporting copies; it does not decide the dispute."
+      },
+      {
+        "label": "Microsoft: Accept tracked changes in Word",
+        "href": "https://support.microsoft.com/en-us/word/training/accept-tracked-changes",
+        "note": "Accept makes a tracked edit permanent; reject removes it."
+      }
+    ],
+    "factSummarySegments": [
+      {
+        "text": "Simulated inquiry: a customer says a $90 charge concerns goods not delivered. The charge date and supporting receipt are not supplied. The FTC sample calls for an amount, date, explanation and copies of supporting information; it does not settle this simulated dispute."
+      },
+      {
+        "text": "Simulated draft: a tracked edit proposes changing the charge from $90 to $900 without supporting evidence. Microsoft explains that accepting a tracked change makes it permanent and rejecting it removes the proposed change. The case owner must resolve the amount before a final business decision."
+      },
+      {
+        "text": "Simulated route: A sends to B, B to reviewer; correct and resubmit returns. After reviewer approval, a separate coordinator decides whether to approve sending to the recordkeeper."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: correspondence note",
+      "instruction": "Prepare an intake note using the FTC source. Identify the known amount and concern, the missing date and supporting record, and the paper route. Do not claim a refund is approved."
+    },
+    "taskB": {
+      "title": "Track B: document-production note",
+      "instruction": "Prepare a document-review note using the Word source. Identify the disputed edit and missing authority or evidence, explain accept versus reject, and state the paper route."
+    },
+    "rubricTitle": "Check the chosen track",
+    "rubricHeading": "Paper checklist",
+    "rubricPassRule": "Choose one track and meet both shared checks plus the two checks for that track. The full list contains six checks.",
+    "rubricItems": [
+      "Common: Identify the inquiry, draft edit and approval route as simulated; do not claim the dispute or refund is decided.",
+      "Common: Send A to B to reviewer; correct and resubmit returns. After reviewer approval, a separate coordinator decides whether to approve sending to the recordkeeper.",
+      "Track A: Identify the $90 charge and nondelivery concern, and retain the missing charge date and supporting receipt.",
+      "Track A: Use the FTC source to distinguish required inquiry information from an approved remedy.",
+      "Track B: Identify the unsupported $90-to-$900 proposed edit and the unresolved source amount.",
+      "Track B: State that accepting makes a change permanent while rejecting removes it; a reviewer must resolve the discrepancy."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "In these simulated records and approval route, the customer disputes a $90 charge for goods not delivered. The charge date and supporting receipt are missing; the FTC sample identifies these categories of information but does not approve a refund. A sends the note to B and then reviewer; correct and resubmit returns. After reviewer approval, a separate coordinator decides whether to approve sending to the recordkeeper. The $90-to-$900 draft edit remains unresolved.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "In these simulated records and approval route, the draft proposes changing $90 to $900 without evidence; the correct amount remains unresolved; the reviewer must resolve the discrepancy from evidence. Word's accept action makes a tracked change permanent and reject removes it, but neither settles the dispute. A sends to B and then reviewer; correct and resubmit returns. After reviewer approval, a separate coordinator decides whether to approve sending to the recordkeeper. No refund is established."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Pick the tool that answers your current question; you do not need to take both tests.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore activities that interest you before narrowing your occupation list.",
+        "purposeHint": "Use this when you are still choosing a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Consider work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on the activities and conditions that matter to your planning.",
+        "purposeHint": "Use this when the way you work is your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Examine a different pair when another occupation is on your shortlist.",
+        "purposeHint": "Use this when you have another comparison in mind.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record an action",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Organize your questions",
+        "description": "Record the pay, training, duties, and conditions you want to verify.",
+        "purposeHint": "Use this when preparing for an employer conversation.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Correspondence clerks",
+        "href": "/en/career/jobs/correspondence-clerks"
+      },
+      {
+        "label": "Word processors and typists",
+        "href": "/en/career/jobs/word-processors-and-typists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between the two roles?",
+      "answer": "A correspondence clerk works on the substance and handling of incoming correspondence, including gathering records and preparing or routing replies. A word processor or typist prepares documents from supplied material and checks their text and format. An employer may combine clerical duties, so inspect the actual assignment rather than relying on the title alone."
+    },
+    {
+      "id": "pay",
+      "question": "What should I check when comparing pay?",
+      "answer": "Start with guaranteed pay and hours, then separate benefits, overtime, and conditional incentives. For correspondence work, check whether gathering records and drafting responses affect the employer's grade; for document work, check whether complex document preparation or proofreading changes the grade. Avoid assuming that a job titled specialist offers those duties: ask what work a new hire actually performs. Compare two offers in the same area and at similar levels after including commuting, training costs, schedule, and benefits."
+    },
+    {
+      "id": "education",
+      "question": "Do I need a college degree?",
+      "answer": "BLS identifies a high school diploma or equivalent as the typical entry education for word processors and typists, rather than a college degree. A specific employer can set additional requirements. The frozen evidence for this comparison does not establish the corresponding BLS assignment for correspondence clerks."
+    },
+    {
+      "id": "license",
+      "question": "Is a certificate the same as an occupational license?",
+      "answer": "A typing or software certificate can demonstrate a tested skill; it is not automatically a professional license. California's state Office Technician (Typing) classification specifies at least 40 words per minute and other examination qualifications. Texas's state administrative assistant series gives experience, education and office software guidelines. These are named public-employer examples, not universal licensing rules; check the actual vacancy."
+    },
+    {
+      "id": "automation",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "Microsoft Word's Track Changes can display proposed edits and allow an authorized reviewer to accept or reject them. A language tool could suggest wording, but someone must compare names, dates and amounts with the source and resolve uncertain instructions. A fluent draft does not establish that a disputed bill is correct or a claim is approved; do not assume a software feature proves adoption in these occupations."
+    },
+    {
+      "id": "choose",
+      "question": "Which role should I investigate first?",
+      "answer": "Start with correspondence if you prefer interpreting written inquiries, collecting records, and shaping a response. Start with word processing if you prefer producing, checking, and organizing documents from source material. In either case, compare the actual workload, pay, schedule, and training before deciding."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupational definitions and tasks",
+      "links": [
+        {
+          "label": "O*NET: Correspondence Clerks",
+          "href": "https://www.onetonline.org/link/summary/43-4021.00",
+          "note": "Occupation definition, reported titles, and task list."
+        },
+        {
+          "label": "O*NET: Word Processors and Typists",
+          "href": "https://www.onetonline.org/link/summary/43-9022.00",
+          "note": "Occupation definition, reported titles, and task list."
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "Wages and entry",
+      "links": [
+        {
+          "label": "O*NET: Correspondence clerk national wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4021.00",
+          "note": "2025 BLS annual wage percentiles for the United States."
+        },
+        {
+          "label": "O*NET: Word processor and typist national wages",
+          "href": "https://www.onetonline.org/link/localwages/43-9022.00",
+          "note": "2025 BLS annual wage percentiles for the United States."
+        },
+        {
+          "label": "BLS education and training assignments",
+          "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm",
+          "note": "Word processors and typists: national education and training assignment."
+        },
+        {
+          "label": "BLS OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Survey coverage and wage concepts; the methods document was not included in this pair's frozen prewrite and needs direct verification."
+        }
+      ]
+    },
+    {
+      "id": "states-exercise-software",
+      "title": "State examples and document sources",
+      "links": [
+        {
+          "label": "California CalCareers: Office Technician exam",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=2012"
+        },
+        {
+          "label": "Texas State Auditor: Administrative Assistant, page 3",
+          "href": "https://hr.sao.texas.gov/Compensation/Archives/2025/JobDescriptions/R0150.pdf#page=3"
+        },
+        {
+          "label": "FTC: Sample letter disputing credit or debit card charges",
+          "href": "https://consumer.ftc.gov/articles/sample-letter-disputing-credit-and-debit-card-charges",
+          "note": "The sample identifies a disputed amount, charge date, explanation and supporting copies; it is a consumer letter, not an employer decision."
+        },
+        {
+          "label": "Microsoft: Accept tracked changes in Word",
+          "href": "https://support.microsoft.com/en-us/word/training/accept-tracked-changes",
+          "note": "Accept makes a tracked change permanent; reject removes it. A software action does not establish authority to settle a claim."
+        }
+      ]
+    },
+    {
+      "id": "industry-context",
+      "title": "Industry examples",
+      "links": [
+        {
+          "label": "BLS: May 2024 occupation industry employment chart",
+          "href": "https://www.bls.gov/oes/2024/may/occ_ind_emp_chart/occ_ind_emp_chart.htm",
+          "note": "Correspondence clerks and word processors and typists, respective industry employment tables. Historical snapshot, not a 2025 forecast."
+        }
+      ]
+    }
+  ]
+}

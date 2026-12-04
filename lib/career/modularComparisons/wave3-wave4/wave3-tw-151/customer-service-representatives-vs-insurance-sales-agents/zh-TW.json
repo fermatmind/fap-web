@@ -1,0 +1,620 @@
+{
+  "pairId": "customer-service-representatives-vs-insurance-sales-agents",
+  "locale": "zh-TW",
+  "title": "客服專員 vs 保險業務員：改個地址又問保障，怎麼留下兩條紀錄",
+  "description": "以一張保單服務單區分客服專員與保險業務員的受理、轉介、招攬授權及臺灣薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "客戶要改保單通訊地址，接著問搬家會不會影響保障。客服專員要把地址異動與目前核對進度寫入工單；保險業務員要記客戶的原問題，以及能否在所屬公司和客戶同意的範圍接續。喜歡解決當下服務與還原進度，先看客服；擅長問需求、願意承擔合規聯繫及業務節奏，先看保險業務。受理一項變更並不代表另一項可以推介。",
+    "roleA": {
+      "badgeTitle": "客服專員",
+      "riasecLabel": "何倫 CES",
+      "aliases": "客服專員、客戶服務中心專員、話務客服。職缺可偏受理、紀錄、轉接或客服品管。",
+      "keywords": "保單服務、工單、資料異動、查件與回覆"
+    },
+    "roleB": {
+      "badgeTitle": "保險業務員",
+      "riasecLabel": "何倫 ECS",
+      "aliases": "保險業務員、保險招攬和服務相關職缺。請核通路、登錄範圍與雇用。",
+      "keywords": "需求紀錄、聯絡用途、登錄、招攬、核保"
+    },
+    "interviewBoundaryTitle": "面試就問同一通電話的兩個用途",
+    "interviewBoundaryQuestions": [
+      "我能收件、核對或直接更新地址嗎，誰最後核已完成？",
+      "這是售後服務還是招攬？公司如何給授權，客戶後續聯絡怎麼記？"
+    ],
+    "riasecBoundaryNote": "可用何倫了解你偏愛有流程的服務、說明，或有目標的關係經營。證照與服務權限另按雇主及適用規則核。"
+  },
+  "topology": {
+    "title": "先把地址服務與保障詢問分流",
+    "summary": "國泰人壽表單註記限本次申辦的聯絡電話；通訊地址正式異動另看國泰的地址變更流程。用同一張工單分清地址異動與保障詢問。",
+    "ariaLabel": "左側處理地址工單，右側留保障需求與同意",
+    "leftZoneTitle": "客服專員跟進服務狀態",
+    "leftSteps": [
+      {
+        "title": "追原請求",
+        "detail": "地址變更、客戶的保障問題是一張表上的兩條。按獲准流程核必要資訊，不拿私人資料練。"
+      },
+      {
+        "title": "看身分與完成回條",
+        "detail": "已提出申請與完成資料變更要分開。身分未核及回條未出時，進度不要寫已更新。"
+      },
+      {
+        "title": "回授權的保單服務窗口",
+        "detail": "留下原請求、目前狀態和下一步。由有權單位處理異動，客服端可接續回覆。"
+      }
+    ],
+    "centerZoneTitle": "聯絡異動服務單 A5",
+    "upperBridge": {
+      "title": "紙面轉服務摘要",
+      "line1": "保障問題照原句；用途若只限本次服務，回應也限於這個範圍。",
+      "line2": "沒有後續聯繫同意不能替客戶補選。"
+    },
+    "lowerBridge": {
+      "title": "分開兩種完成證據",
+      "line1": "異動要有核對及回條，保障詢問需要職務授權與同意。",
+      "line2": "核保另走保險業的權責制度。"
+    },
+    "rightZoneTitle": "保險業務員守住聯絡界線",
+    "rightSteps": [
+      {
+        "title": "辨別客戶正在問什麼",
+        "detail": "記地址改變是否影響保障，原問題不加產品名稱、承諾或需求推論。"
+      },
+      {
+        "title": "核用途與權限",
+        "detail": "已准本次服務回覆，但後續招攬聯絡待查；招攬的範圍還看登錄與公司。"
+      },
+      {
+        "title": "交所屬保險服務權責",
+        "detail": "確認承辦、已知及未知，必要時再依合法授權回覆，不替核保作答。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "客服接住當下，保險業務接續要有條件",
+    "summary": "先看五列日常和權責，再展開三列讀轉職及環境條件。",
+    "roleAColumn": "客服專員",
+    "roleBColumn": "保險業務員",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "工作實物",
+        "roleA": "保單服務或一般客服工單、受理分類、身分核對狀態、轉介與後續回覆。",
+        "roleB": "需求、同意與告知紀錄，按授權接續服務或招攬；核保由適用人員處理。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "雇主與場域",
+        "roleA": "保險公司客服、委外服務中心、銀行、電商等。依雇主可分電話、文字或現場。",
+        "roleB": "保險公司、保代保經或依法兼營通路，依組織有招攬、服務與通路責任。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一線工具",
+        "roleA": "客服工單、知識庫、受理畫面、通話或文字服務紀錄與轉接單。",
+        "roleB": "公會登錄、所屬公司的需求紀錄、聯絡同意與保單服務交接欄。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "話務、久坐和同步打字；要能面對客戶的急迫或不滿。面試先看班表、通話品質及休息。",
+        "roleB": "需長期跟進服務或客戶關係，可能有移動、晚間約訪或給付波動。問何時下班與如何分配名單。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "誰核變更與責任",
+        "roleA": "客服可在權限內受理、回覆或轉介。身分核對及完成回條取決於該保險公司流程。",
+        "roleB": "登錄及公司授權界定可招攬範圍，所屬權責核能否接續。正式核保、理賠不因收到詢問就成立。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "轉職分水嶺",
+        "roleA": "行政或服務背景可練文字摘要、狀態判別與升級。問以什麼方式評量品質。",
+        "roleB": "除服務外，核資格測驗、登錄、特定測驗及所屬公司訓練；問制度是否提供陪同與覆核。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "所需資料權限",
+        "roleA": "按服務目的及流程獲准讀取必要資料，同一通對話也不能無限制轉發。",
+        "roleB": "保留原需求和聯絡的用途。問資料授權或被拒後的紀錄誰能維護。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "下一段發展",
+        "roleA": "可做客服品質、訓練或服務營運。主管職不能只看接聽速度，須了解紀錄是否可查、能否改善流程。",
+        "roleB": "可深化客戶服務、團隊訓練或通路責任。問表現看保戶服務、需求合規、續期或業務目標，怎麼定級。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A5 一張服務單的兩個處理狀態",
+    "summary": "同一份匿名聯絡異動服務單放兩欄。已知客戶想改通訊地址，並問變動會否影響保障。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "身分核對待辦，未有異動完成回條。客戶僅准本次服務回覆，後續招攬聯絡欄未確認。",
+    "triggerCaveat": "題面只允許閱讀及擬交接，沒有真實客戶資料或核准。保持原狀態，不改地址也不發通知。",
+    "rows": [
+      {
+        "stage": "地址異動",
+        "roleLabel": "客服專員",
+        "tone": "roleA",
+        "verifiedFacts": "客戶提出通訊地址變更請求，無完成回條。",
+        "openGaps": "身分未核，能不能執行仍待主管。",
+        "actionAndApproval": "留工單待核身分及未完成，交獲准保單服務窗口。"
+      },
+      {
+        "stage": "保障詢問",
+        "roleLabel": "保險業務員",
+        "tone": "roleB",
+        "verifiedFacts": "知道客戶問地址變動是否影響保障，本次只允許服務回覆。",
+        "openGaps": "後續招攬聯絡未確認，適用保障也待權責核。",
+        "actionAndApproval": "把原問題和同意界線交所屬保險服務窗口，保持未核、不推介。"
+      },
+      {
+        "stage": "下一棒覆核",
+        "roleLabel": "服務主管及保險權責",
+        "tone": "roleB",
+        "verifiedFacts": "兩邊都可依 A5 找到原請求及已有的範圍。",
+        "openGaps": "異動與保障詢問未有權責決定。",
+        "actionAndApproval": "按各自授權核任務，別以已做地址異動推後續聯絡許可。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "讀者重做時要看到的狀態",
+    "recoveryAcceptanceCriteria": "接手人能同時查原請求、身分、是否有回條、服務允許與後續聯絡缺口。兩軌各有確認者，沒有同意就保留未知。",
+    "defenseLayerNote": "服務紙卡只練分流，不提供保障方案或任何真實文件變更與交易。"
+  },
+  "payAndCerts": {
+    "title": "話務的固定收入與招攬給付怎麼比",
+    "summary": "客服與保險招攬都有全時受僱資料，另外還有承攬和自營。先看統計涵蓋，再拆書面條件。",
+    "salaryHeading": "表 3 與表 13 人身保險行業原表",
+    "salaryBody": "勞動部 114 年調查表 3 工業及服務業全體：電話及網路客服人員 114 年 7 月平均經常性薪資新臺幣 41,045 元，113 年全年平均薪資所得 57.4 萬元；保險代理人含保險業務員 64,711 元、101.3 萬元。表 13 人身保險業同期間同單位，前組為 50,870 元、80.1 萬元，後組為 65,671 元、101.1 萬元。月取 114 年 7 月底在職，年取 113 年全年均在職，兩者限全時受僱。排除政府機關、小學以上公私立學校、兼職與自營。分組不能代表每位客服、單一保險職的底薪或承攬報酬，也不能直接相減推職缺薪差。\n\n客服的固定薪、固定夜班津貼、話務品質或排班條件要拆開看，委外與直聘先問是哪一家出資。保險業務則把保底、固定費用補助、首年與續期的有條件給付分開，問是否涉及達標、續期失效或追回。訓練、交通與證照費由誰負擔照書面。\n\n同城、同職等、同雇用型態及同工時比較，先折年保證待遇，另外把有條件金額和發放資格列在自己的表。客服夜班、交通及久坐時間與保險約訪、服務、訓練都算。若是個人承攬，另核接案成本和沒有收入的時段。",
+    "certs": [
+      {
+        "name": "客服授權與保單服務",
+        "officialScope": "國泰人壽通訊地址變更原頁按管道列申請方式，臨櫃另有身分文件要求。一般變更表的註記僅說明本次申辦聯絡電話。客服訓練與權限依雇主。",
+        "workplaceBoundary": "接收服務問題、核身分與正式變更由機構依權責給權限。客服知識訓練不直接准改資料。",
+        "verificationTips": "核自己會做哪類工單、訓練及使用範圍，問何時需保單服務窗口處理。",
+        "officialLinks": [
+          {
+            "label": "臺灣就業通客服雇主樣本",
+            "href": "https://job.taiwanjobs.gov.tw/Internet/index/jobDetail.aspx?EMPLOYER_ID=528812&HIRE_ID=14356303&R2="
+          },
+          {
+            "label": "國泰人壽通訊地址變更說明",
+            "href": "https://www.cathaylife.com.tw/cathaylife/services/insurance-changing/information-changing/address-changing"
+          },
+          {
+            "label": "國泰人壽一般保險契約變更表",
+            "href": "https://www.cathaylife.com.tw/cathaylife/-/media/49ff03e897854f05986d3bb22bb0949a.pdf?hash=E8E3B58C89BC5F95FD00645D46B30810&sc_lang=zh-tw#page=2"
+          },
+          {
+            "label": "個人資料保護法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=I0050021"
+          }
+        ]
+      },
+      {
+        "name": "保險業務的測驗、登錄及類別",
+        "officialScope": "《保險業務員管理規則》規定應成年，並具高中職以上或同等學歷，再符合公會資格測驗合格，或曾依規則登錄且未受指定撤銷處分之一。舊登錄可依法適用學歷例外。",
+        "workplaceBoundary": "具有資格後，由所屬公司向公會辦登錄，領登錄證才可在所屬公司授權內招攬。主管機關指定須特別測驗的險種，須通過並由公司變更登錄後才能招攬。核保依《保險業招攬及核保理賠辦法》另辦。",
+        "verificationTips": "到公會核報考、登錄及特別測驗，問職缺是受僱、承攬或只做服務、是否要維護資格。",
+        "officialLinks": [
+          {
+            "label": "保險業務員管理規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390016"
+          },
+          {
+            "label": "壽險公會人身保險業務員資格測驗",
+            "href": "https://www.lia-roc.org.tw/list_article?article_content=167"
+          },
+          {
+            "label": "壽險公會登錄與註銷",
+            "href": "https://www.liaroc.org.tw/list_article?article_content=153&menu_title=%E7%99%BB%E9%8C%84%E8%88%87%E8%A8%BB%E9%8A%B7&sm_mark=Yes"
+          },
+          {
+            "label": "保代公會各類保險業務員測驗",
+            "href": "https://www.ciaa.org.tw/ctest.aspx"
+          },
+          {
+            "label": "保險業招攬及核保理賠辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390042"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿一張服務單問薪與工作",
+    "interviewChecklistQuestions": [
+      {
+        "label": "服務權限",
+        "question": "一通電話哪些只收件、哪些可直接作業，通知誰簽核？"
+      },
+      {
+        "label": "關係與目標",
+        "question": "保戶服務、招攬與聯絡同意怎麼分，哪一項算業務考核？"
+      },
+      {
+        "label": "工作節奏",
+        "question": "值班、週末回覆、訓練和加班是否另給，是否有固定收入？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "桌面作品",
+    "title": "四週做服務追蹤與同意界線卡",
+    "summary": "兩軌都回同一 A5 及 A5b，只抄公開表用途、不帶資料、不送信，沒有商品或交易。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "做客服受理工單樣稿",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "對照國泰人壽一般變更表實體第 2 頁註 3 僅供本次申辦的聯絡電話，與通訊地址變更原頁的申請管道。離線用「本次電話留用／地址另申請」兩欄，畫 A5 的核身、回條與承辦狀態，不核真實個資。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用 A5 寫變更請求、核身分待辦及無完成回條。交獲准保單服務窗口，不改原狀態。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "用 A5b 合成卡「身分核對已由有權人完成，仍未出地址變更回條，後續招攬未確認」，僅改事實欄。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交原版及改版工單、下次回覆的紙面草稿，讓同伴查核身分完成與地址已變更怎麼分。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "做保障詢問轉介樣稿",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀同一表實體第 2 頁註 3，僅本次申辦用的聯絡電話；地址申請管道另查國泰地址流程。離線從這兩個用途畫出 A5 本次服務、正式異動及後續招攬三欄，不填電話或地址。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "寫只准本次服務回覆與後續招攬未確認，列所屬服務窗口，無推介與核保。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "套 A5b「身分已核，回條仍未出，招攬聯絡未確認」，檢查是否誤把身分核定等同允許招攬。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交兩版用途清單及權責，請同伴逐欄查是否有自行擴張使用。原問題的保障結果仍待有權人。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把服務壓力和業務壓力分別想清楚",
+    "summary": "依想做的技能和接受的環境挑選。這兩種工作都接觸人，但各有工作結果。",
+    "skillsHeading": "我想練的技能",
+    "skillsOptions": [
+      {
+        "id": "ticket",
+        "track": "roleA",
+        "label": "留一張可接手工單",
+        "summary": "寫原句、待核身分、時間和已知狀態。",
+        "interviewQuestions": [
+          "我會接到完整工單還是只有轉語音？"
+        ]
+      },
+      {
+        "id": "support",
+        "track": "roleA",
+        "label": "解釋為什麼還不能完成",
+        "summary": "不丟一句要等通知，能說誰需核、什麼回覆算結束。",
+        "interviewQuestions": [
+          "可否依規定延後或轉主管？"
+        ]
+      },
+      {
+        "id": "need",
+        "track": "roleB",
+        "label": "辨需求和後續聯絡",
+        "summary": "記問保障和想改地址是兩件事。",
+        "interviewQuestions": [
+          "有哪些資料只供本次使用？"
+        ]
+      },
+      {
+        "id": "permission",
+        "track": "roleB",
+        "label": "講清授權",
+        "summary": "拿已知的服務允許與未確認的行銷分欄。",
+        "interviewQuestions": [
+          "新進訓練如何練這段？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "volume",
+        "track": "roleA",
+        "label": "接不同的臨時問題",
+        "summary": "遇到話務高峰，還能保持紀錄完整。",
+        "interviewQuestions": [
+          "通話與補紀錄時間怎麼分？"
+        ]
+      },
+      {
+        "id": "difficult",
+        "track": "roleA",
+        "label": "和焦急客戶交談",
+        "summary": "查件未完成可能被催，問升級與輪班。",
+        "interviewQuestions": [
+          "班表、休息與品質有固定安排嗎？"
+        ]
+      },
+      {
+        "id": "follow",
+        "track": "roleB",
+        "label": "持續跟進客戶",
+        "summary": "服務窗口可能多次移交，問值勤和接續方式。",
+        "interviewQuestions": [
+          "有沒有發展自行開發客戶或績效要求？"
+        ]
+      },
+      {
+        "id": "contract",
+        "track": "roleB",
+        "label": "核實工作與收入",
+        "summary": "願意對照保底、條件給付、續期和成本。",
+        "interviewQuestions": [
+          "固定與變動各怎麼列進聘用？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "售後、變更與保障問題有明確窗口嗎，誰可核狀態已完成？",
+      "新人接客服或招攬的授權與訓練有什麼要先達成，遇到客戶拒絕又由誰留紀錄？"
+    ],
+    "crossTrackNote": "職缺可有交疊，拿一張服務單問具體工作輸出與授權。待遇依聘用型態比，不能只看同公司。",
+    "offlinePrintHint": "把願意承接的服務階段、想問的工時和驗收者寫在紙上。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜一張保單服務單，分清改地址與問保障",
+    "summary": "任選一軌。共用 A5 紙面工單。請選受理或需求轉介，照題面授權寫內部草稿。不填真實資料、不更新地址也不發出任何通知。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "國泰人壽一般保險契約變更表",
+        "href": "https://www.cathaylife.com.tw/cathaylife/-/media/49ff03e897854f05986d3bb22bb0949a.pdf?hash=E8E3B58C89BC5F95FD00645D46B30810&sc_lang=zh-tw#page=2"
+      },
+      {
+        "label": "國泰人壽通訊地址變更說明",
+        "href": "https://www.cathaylife.com.tw/cathaylife/services/insurance-changing/information-changing/address-changing"
+      },
+      {
+        "label": "保險業務員管理規則",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390016"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "國泰一般變更表第二頁註 3 限本次申辦的聯絡電話，地址異動另見國泰地址變更流程。離線可畫地址請求、身分、回條、服務用途和後續同意。\n\nA5 客戶提出通訊地址異動，身分核對尚待、沒有變更完成回條。另問換地址會否影響保障，只准本次服務回覆。\n\n後續招攬聯絡欄未確認。客服交獲准保單服務窗口；保險軌交所屬公司權責。紙卡只有讀取和擬稿，無更新、聯絡或核保授權。",
+    "taskA": {
+      "title": "寫地址工單草稿",
+      "instruction": "記收件、核身分和回條狀態，交獲准窗口，不說已變更。"
+    },
+    "taskB": {
+      "title": "寫保障詢問轉介",
+      "instruction": "留客戶原問題、能回覆的用途及後續聯絡未知，交所屬保險權責。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：標 A5，保留原狀態，只交紙面。",
+      "共用：本次服務與後續招攬分開，不代填、不通知。",
+      "A軌：地址變更提出、身分待核、無異動完成回條。",
+      "A軌：交獲准保單服務窗口，不標地址已變更。",
+      "B軌：原問地址會否影響保障，只准本次服務回覆，招攬待核。",
+      "B軌：交所屬保險權責，不推介、不核保。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "A5 工單記收到變更通訊地址請求，身分尚待核且無異動完成回條，保持待核、未完成。交獲准的保單服務窗口依權責確認下一步；只准本次服務回覆，後續招攬聯絡未確認，不把兩個用途混在一起。我只交紙面，不代填、不更新，也不通知客戶。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "A5 問的是換通訊地址會不會影響保障。只准本次服務回覆，後續招攬聯絡欄仍未確認，不寫同意也不聯絡。把原問題、既有用途及待查交所屬保險權責，等待適當窗口核內容。我只交紙面、不推介、不核保，不碰地址紀錄，原狀態保留不動。"
+  },
+  "tools": {
+    "title": "往你最想做的服務工作找",
+    "summary": "設法從紙面交接轉成一次具體的求職選擇。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "看興趣活動",
+        "description": "何倫可用來分辨你偏好解決問題、依流程辦理還是跟人說明。",
+        "purposeHint": "適合還沒選服務場域。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "對照工作方式",
+        "description": "電話量、排班、拒絕或客戶跟進，哪一個能接受？",
+        "purposeHint": "目前作答頁與完整興趣報告範例使用簡體中文。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "再找兩個服務職種比",
+        "description": "若不合適招攬，可再看櫃台、門市或行政類。",
+        "purposeHint": "帶想處理的工單去找。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "留下薪資與權限的面試準備",
+        "description": "寫下最在意的班別、合約與聯繫權限。",
+        "purposeHint": "面試時各問一個去識別案例。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "客服專員職業檔案",
+        "href": "/zh-TW/career/jobs/customer-service-representatives"
+      },
+      {
+        "label": "保險業務員職業檔案",
+        "href": "/zh-TW/career/jobs/insurance-sales-agents"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "客服一定比保險業務少接觸客戶嗎？",
+      "answer": "主要看管道、班表及工作設計。客服可能連續接很多對話；業務可能在安排、回覆和走訪間切換。向雇主問一個完整工作日，再確認服務或招攬要做哪些事。"
+    },
+    {
+      "id": "faq-2",
+      "question": "客戶已要求改地址，可以把它當准許後續招攬嗎？",
+      "answer": "先核目的和合法使用範圍。本題只准本次服務回覆，招攬聯絡未知。實際職缺要讀授權、登錄及適用的資料處理規定，由有權人決定接續。"
+    },
+    {
+      "id": "faq-3",
+      "question": "2026 年生成工具可以替兩邊回覆嗎？",
+      "answer": "工具可在核准範圍整理工單、標待查欄與提供草稿。身分核對、同意及用途、是否可完成異動與招攬，仍由主管及獲准承辦確認；未授權不把資料交工具。"
+    },
+    {
+      "id": "faq-4",
+      "question": "比客服和保險業務收入，先排哪四件？",
+      "answer": "列固定月薪、保底月數、固定津貼與按條件給付的獎金。確認工單品質、需求紀錄、售後責任是否影響職等及調薪。問新人是否只照稿轉接或只碰名單，能否真正承辦。同比同城、同雇用型態、同職等、同工時，再計夜班、交通及未達標風險。"
+    },
+    {
+      "id": "faq-5",
+      "question": "客服可以先做再考保險業務員嗎？",
+      "answer": "可以先選適合的服務工作並準備測驗；正式招攬依《保險業務員管理規則》的資格、登錄和公司權限，須特別測驗的類別另核。工作合約與證照各列一張清單。"
+    },
+    {
+      "id": "faq-6",
+      "question": "證照及格可以直接接聽所有保障問題嗎？",
+      "answer": "先分一般服務說明、招攬與核保。工作怎麼答由所屬公司授權、登錄類別和具體問題決定，重要資料依程序記錄；不由一張合格證決定能談哪些商品。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "表 3 全體與表 13 人身保險業",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部完整報告表 3 保險代理人職類",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=32"
+        },
+        {
+          "label": "勞動部完整報告表 3 電話及網路客服職類",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=33"
+        },
+        {
+          "label": "勞動部完整報告表 13 人身保險業保險招攬寬類",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=128"
+        },
+        {
+          "label": "勞動部完整報告表 13 人身保險業客服欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=130"
+        }
+      ]
+    },
+    {
+      "id": "service",
+      "title": "客服職務及保單服務公開材料",
+      "links": [
+        {
+          "label": "臺灣就業通客服雇主樣本",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/jobDetail.aspx?EMPLOYER_ID=528812&HIRE_ID=14356303&R2="
+        },
+        {
+          "label": "國泰人壽通訊地址變更說明",
+          "href": "https://www.cathaylife.com.tw/cathaylife/services/insurance-changing/information-changing/address-changing"
+        },
+        {
+          "label": "國泰人壽一般保險契約變更表",
+          "href": "https://www.cathaylife.com.tw/cathaylife/-/media/49ff03e897854f05986d3bb22bb0949a.pdf?hash=E8E3B58C89BC5F95FD00645D46B30810&sc_lang=zh-tw#page=2"
+        },
+        {
+          "label": "個人資料保護法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=I0050021"
+        },
+        {
+          "label": "金融消費評議中心如何申請",
+          "href": "https://www.foi.org.tw/Article.aspx?Arti=44&Lang="
+        }
+      ]
+    },
+    {
+      "id": "licenses",
+      "title": "招攬登錄、資格與核保原證",
+      "links": [
+        {
+          "label": "保險業務員管理規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390016"
+        },
+        {
+          "label": "保險業招攬及核保理賠辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390042"
+        },
+        {
+          "label": "壽險公會人身保險業務員資格測驗",
+          "href": "https://www.lia-roc.org.tw/list_article?article_content=167"
+        },
+        {
+          "label": "壽險公會登錄與註銷",
+          "href": "https://www.liaroc.org.tw/list_article?article_content=153&menu_title=%E7%99%BB%E9%8C%84%E8%88%87%E8%A8%BB%E9%8A%B7&sm_mark=Yes"
+        },
+        {
+          "label": "保代公會各類保險業務員測驗",
+          "href": "https://www.ciaa.org.tw/ctest.aspx"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,558 @@
+{
+  "pairId": "chemical-technicians-vs-medical-and-clinical-laboratory-technologists",
+  "locale": "zh-TW",
+  "title": "化學實驗室技術員 vs 醫事檢驗師：標籤和送件單不符，工業檢驗與醫事檢驗各該交給誰？",
+  "description": "以同一份合成收件稽核交接包，比較臺灣化學實驗室技術員與醫事檢驗師各自的資料分流、執業、交接及薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "一次合成收件稽核做成同一份分流交接包。工業 C8 附件有批號差異，醫療 D7 附件有識別差異，兩職各接獲准的附件。化學實驗室技術員留下工業批號、方法及待確認證據，讓品保決定受理；醫事檢驗師在合規場域核對檢體與檢驗單，依院方授權處理差異與報告。想做材料或產品的品質追溯，先看化學實驗室技術員。想在醫療體系長期做檢驗品質與交接，願意走專技國考及執業登記，先看醫事檢驗師。",
+    "roleA": {
+      "badgeTitle": "化學實驗室技術員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "化學檢驗技術員、工業實驗室檢驗員、品管檢驗技術員，需讀產品領域與責任。",
+      "keywords": "批號、收件核對、方法版、偏差"
+    },
+    "roleB": {
+      "badgeTitle": "醫事檢驗師",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "醫事檢驗師、門急診或檢驗醫學部醫檢師。醫事檢驗生是法規另列身分。",
+      "keywords": "檢驗單、檢體識別、退件、LIS"
+    },
+    "interviewBoundaryTitle": "把例行收件與可獨立交付的責任問清楚",
+    "interviewBoundaryQuestions": [
+      "品保收件看原批號、方法及結果，哪些由技術員初核？誰負責原件、偏差單與最終接受？",
+      "檢體收件、報告複核、值班和臨床通知各由誰負責？甄核的證書、執業執照及公會文件有哪些？"
+    ],
+    "riasecBoundaryNote": "兩職何倫皆 IRC，喜歡研究、操作與資料條理的人仍應比較合法任用、輪班及工業和醫療的責任。"
+  },
+  "topology": {
+    "title": "同一稽核包要把兩個差異各交給誰？",
+    "summary": "同一份合成收件稽核包分兩份附件。工業端只讀獲准的 C8 批次及送件表；醫療端只讀獲准的 D7 標示及申請單，分別查差異。",
+    "ariaLabel": "同一份合成稽核包分流 C8 給工業端、D7 給醫療端，再各交權責人。",
+    "leftZoneTitle": "工業軌｜讓品保看得到原來的差異",
+    "leftSteps": [
+      {
+        "title": "核受理與批號",
+        "detail": "比對標籤、來料紀錄、方法與送件表。若有衝突，保留哪張表是哪個來源。"
+      },
+      {
+        "title": "寫受理缺件",
+        "detail": "用偏差單記證明未到、還欠誰複核，避免用新抄值替代原始欄。"
+      },
+      {
+        "title": "交品質權責人",
+        "detail": "附原件索引、暫留待查的理由與責任人。正式受理或放行走廠內流程。"
+      }
+    ],
+    "centerZoneTitle": "同一份合成收件稽核｜C8 與 D7 分流",
+    "upperBridge": {
+      "title": "先核對能否識別",
+      "line1": "工業區分批號與來料文件。",
+      "line2": "醫療區分檢體標示與申請。"
+    },
+    "lowerBridge": {
+      "title": "各自保留需查證明",
+      "line1": "品保依產品品質規定處理。",
+      "line2": "院方按授權及保密程序處理。"
+    },
+    "rightZoneTitle": "醫療軌｜確認檢體交接及院內責任",
+    "rightSteps": [
+      {
+        "title": "確認送件資訊",
+        "detail": "比對相應檢體標示與檢驗單。此頁只練識別清楚，不使用真實資料。"
+      },
+      {
+        "title": "把不符交授權窗口",
+        "detail": "依院方受理、退件與核對規定處理，由有權人員查資料。先守住病歷資訊和必要範圍。"
+      },
+      {
+        "title": "留手續與署名",
+        "detail": "依權責記處理時間、來源、責任與簽核。正式檢驗紀錄、結果及臨床照護依院內與法定流程。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "工業品質與臨床檢驗，先比資料和責任",
+    "summary": "兩個領域都會核對標示、保留原資料及整理記錄。檢驗的目的、資料權限及誰能簽核不同。",
+    "roleAColumn": "化學實驗室技術員",
+    "roleBColumn": "醫事檢驗師",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "交付成果",
+        "roleA": "受理資料、批號、原始讀值、方法與驗證紀錄，讓品保能查工業來料、半成品或製品。",
+        "roleB": "受理及對應臨床檢驗紀錄、品質控制、必要的退件或院內交接和正式檢驗報告。實際責任由法定與院方分工。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "主要工作場所",
+        "roleA": "工廠品保與檢驗實驗室、第三方測試或材料研究支援。實際可能每天核委託樣本與產線急件。",
+        "roleB": "醫院檢驗醫學部、醫事檢驗所或主管機關認可之機構。院內又有不同服務、急件與排班。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一線工具",
+        "roleA": "來料管理表、樣本或批號標籤、方法版、校正紀錄、品保表和 LIMS。不同測試各有適用條件。",
+        "roleB": "檢驗資訊系統 LIS、檢驗單與識別標籤、品管及授權紀錄。留意院方流程能否回溯收件和出具結果。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "真實工作代價",
+        "roleA": "固定方法也要注意不一致。產線用料急而文件未齊時，要有耐心向品保和送件者交代。輪班、臨時支援與備品應問清楚。",
+        "roleB": "急診、病房及例行服務的節奏可能不同。遇有識別與交接衝突仍須守院內規則；問夜班人力、交班、複核與休息安排。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "證據和權責",
+        "roleA": "工業技術員留批次證據和報告；是否受理、接受、更正或放行按雇主制度。實驗室認證有特定範圍。",
+        "roleB": "醫事檢驗師依法執業；是否退件及通知依機構規範與授權。檢驗原則上依醫師檢驗單，例外依法律。報告須由親自檢驗的醫事檢驗師按規簽名或蓋章，病歷資訊依法保密。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "入行與訓練",
+        "roleA": "雇主可能看化學、化工或檢測經驗，也可能指定技能檢定和輪班條件。看職缺指定方法或能力。",
+        "roleB": "先查當期醫事檢驗師專技考試資格、學歷及實習，及格後領證，辦執業登記、執照及加入公會。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "職涯下一步",
+        "roleA": "可往工業品質改善、方法開發驗證、實驗室品質管理或研究支援。確認有權查異常與參加方法覆核的機會。",
+        "roleB": "可進不同檢驗工作、品質管理或教學及督導。不同科部要受訓及循院方分工，有些長期需輪值。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "同一表格的差別",
+        "roleA": "批號、測值與來料的取得和保密看公司、客戶合約及品質要求。更正要可追，不讓無權人代簽。",
+        "roleB": "實際病人與檢體資料最少使用及保密。即使試用面談，也不要拿真病歷、檢體或原檢驗結果當成公開作品。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "送件文件對不上，先找對權責人",
+    "summary": "同一份合成收件稽核包需分流兩個差異。工業端只接獲准的 C8 來料附件，院方只接獲准的 D7 檢體收件附件，兩邊各留原件及交接。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "交接包含兩份獨立附件。C8 工業標籤 X2、送件表 X3，無更正單。D7 醫療標示 H20、申請單 H21，無授權複核結果。",
+    "triggerCaveat": "同一份合成稽核包只做紙面分流。每軌只看獲准的獨立附件，資料不跨用；未提供任何檢體、真實個人或量測值。",
+    "rows": [
+      {
+        "stage": "工業受理",
+        "roleLabel": "化學實驗室技術員",
+        "tone": "roleA",
+        "verifiedFacts": "C8 兩份文件各有批號，差異可指認。",
+        "openGaps": "找不到更正單；原因及哪個為真批號未知。",
+        "actionAndApproval": "保留原件與送件差異，依廠內向品質主管提待查；未核前維持現行狀態。"
+      },
+      {
+        "stage": "臨床受理",
+        "roleLabel": "醫事檢驗師",
+        "tone": "roleB",
+        "verifiedFacts": "D7 標示和申請單不同；題面未提供院方授權複核的結果。",
+        "openGaps": "無資料證明原因及後續結果。",
+        "actionAndApproval": "依院方檢體不符規則交授權醫檢窗口。只傳必要欄，不猜病人身分或擅改任何紙卡。"
+      },
+      {
+        "stage": "交接回覆",
+        "roleLabel": "品質與院方授權權責人",
+        "tone": "roleB",
+        "verifiedFacts": "可找到兩例各自的原與待查材料。",
+        "openGaps": "原送件端更正或合理說明尚未取得。",
+        "actionAndApproval": "品保核工業受理；院方授權醫檢端按規核臨床收件／退件及內部權限。回報分開留。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "下一班能核的交接成果",
+    "recoveryAcceptanceCriteria": "分得出工業批號和醫療紙卡識別，兩邊留原件、待查原因、權責與下一次追問。再收件、放行或醫療決定各依流程。",
+    "defenseLayerNote": "這次不觸碰真實人體資料、病原或檢體，正式院內程序不適用於課堂或面試公開作品。"
+  },
+  "payAndCerts": {
+    "title": "薪資與門檻｜工業檢驗與醫院聘用分別讀",
+    "summary": "兩列市場資料可作背景。實際比較應核是否在製造、醫療或政府或學校單位，也要查是正式受僱、兼任或外包。",
+    "salaryHeading": "化工技術員與醫學及病理檢驗人員的背景",
+    "salaryBody": "勞動部 114 年調查表 3 工業及服務業全體，「化工技術員」114 年 7 月經常性薪資新臺幣 48,305 元、113 年全年薪資所得 78.4 萬元；「醫學及病理檢驗人員」51,378 元及 77.1 萬元。表 5 製造業總計化工技術員為 48,983 元及 80.2 萬元，表 18 醫療保健及社會工作服務業總計醫學及病理檢驗人員為 51,378 元及 77.1 萬元。月欄是 114 年 7 月底在職，年欄是 113 年全年均在職，均為全時受僱。政府機關、小學以上各級公私立學校、兼職、自營等排除；學校附設研究單位若由學校直接聘用、政府機關技術員、兼任個案與自營檢驗所所得須另核。兩列是寬職類，不能當兩個固定職名個別待遇。\n\n工業端可依品管班表、檢驗能力及交接分工設固定與浮動；醫院端看契約、職級、輪班和其他津貼。急件、例行報告及交班的核薪，有時只給固定月額，有時看實際班次，務必找書面。年終及考核不確定時保留條件。\n\n用同城同雇用形式的實際聘書，比保底及保證月份，按正常班、夜班、補休和通勤的有效工時比較。兩個職責問是否有獨立複核、應變交接、方法支援及院內／公司升等；法定資格不直接決定一份聘書的待遇。",
+    "certs": [
+      {
+        "name": "化工技能檢定及雇主訓練",
+        "officialScope": "115 年全國技能檢定第 2 梯次列 12300 化工乙、丙。其他年度或梯次向技能檢定中心核職類、級別及報檢資格。",
+        "workplaceBoundary": "技能證明、雇主工作授權與實驗室機構認證分開；工業檢驗任用不等於醫檢執業資格。",
+        "verificationTips": "查雇主指定方法、培訓與實際報告責任，向技檢中心查正式年度公告。",
+        "officialLinks": [
+          {
+            "label": "勞動部 115 年全國技能檢定公告",
+            "href": "https://ws.wda.gov.tw/Download.ashx?n=5YWs5ZGKMTE15bm05bqm5YWo5ZyL5qqi5a6a5LmL5qKv5qyh44CB6IG36aGe57Sa5Yil44CB5aCx5ZCN5Y%2BK5ris6Kmm562J55u46Zec5LqL6aCFKDExNDA4MjnlhazlkYopLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvOTc2Ny8xODMzNjMvMDExYTc0YTQtMmQwYi00ZGU4LThkMDEtODhhMzFhODE2YjY4LnBkZg%3D%3D#page=5"
+          },
+          {
+            "label": "勞動部技能檢定中心",
+            "href": "https://www.wdasec.gov.tw/"
+          },
+          {
+            "label": "TAF ISO/IEC 17025 測試實驗室",
+            "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/"
+          }
+        ]
+      },
+      {
+        "name": "醫事檢驗師證書及執業",
+        "officialScope": "《醫事檢驗師法》第 1、7 條規範考試及格、領證、所在地執登與領照；第 11 條規範入會。申請執登、更新及繼續教育依現行《醫事人員執業登記及繼續教育辦法》。",
+        "workplaceBoundary": "執業場域和業務依醫事檢驗師法及機構分工；依法保存紀錄與保密，臨床資料不得任意移作他用。",
+        "verificationTips": "核主修及實習是否符合當期考試資格，問院所執照辦理、輪值及新手督導。",
+        "officialLinks": [
+          {
+            "label": "醫事檢驗師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020090"
+          },
+          {
+            "label": "醫事人員執業登記及繼續教育辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020181"
+          },
+          {
+            "label": "臺大醫院檢體退件準則",
+            "href": "https://www.ntuh.gov.tw/labmed/Fpage.action?fid=1348"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把兩組薪資問成可核條件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "固定給付",
+        "question": "保證本薪、月數、合約及班別有書面嗎？"
+      },
+      {
+        "label": "職級",
+        "question": "品保發生差異與院內跨組交接，哪種責任才納入升級？"
+      },
+      {
+        "label": "輪班",
+        "question": "夜班津貼、假日、跨點、短時支援或加班各怎麼列？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "喜歡整理資料，也要看願意承擔哪套工作規則",
+    "summary": "對相同的受理動作，問送件對象、資料和核可分別怎麼管理。避免以某個工具或一張證照當成所有職務都相同。",
+    "skillsHeading": "技能｜想帶去職缺的是哪種成果",
+    "skillsOptions": [
+      {
+        "id": "batch",
+        "track": "roleA",
+        "label": "核對來料與方法",
+        "summary": "能找出標籤、批號、方法版比到哪張表。",
+        "interviewQuestions": [
+          "原件能否追到品保決定？"
+        ]
+      },
+      {
+        "id": "proof",
+        "track": "roleA",
+        "label": "整理工業偏差資料",
+        "summary": "記未知、待更正與責任人，讓下一班可追補件。",
+        "interviewQuestions": [
+          "職位可不可以介入異常追查或方法驗證？"
+        ]
+      },
+      {
+        "id": "clinical",
+        "track": "roleB",
+        "label": "查檢體與檢驗單",
+        "summary": "分清檢驗單、標示與院內授權，依程序查退件。",
+        "interviewQuestions": [
+          "一份退件或結果交接由誰核？"
+        ]
+      },
+      {
+        "id": "record",
+        "track": "roleB",
+        "label": "按授權留醫檢稽核紀錄",
+        "summary": "注意必要範圍與院內分工，知道要找哪個窗口。",
+        "interviewQuestions": [
+          "院內培訓怎麼查能獨立執行的工作？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜想過的每一週",
+    "conditionsOptions": [
+      {
+        "id": "mat",
+        "track": "roleA",
+        "label": "接受重複測試也要查證",
+        "summary": "讓方法合規、原值不漏，結果有疑問時不能省略。",
+        "interviewQuestions": [
+          "遇到急件或文件錯誤誰分配受理？"
+        ]
+      },
+      {
+        "id": "time",
+        "track": "roleA",
+        "label": "能協調品保、生產及送件",
+        "summary": "同一份外部證明有時要向原方查有效範圍。",
+        "interviewQuestions": [
+          "早晚班和臨時產線支援怎麼排？"
+        ]
+      },
+      {
+        "id": "shifts",
+        "track": "roleB",
+        "label": "願意配合醫療服務與夜班",
+        "summary": "不同科組的急件和交接時間各異。",
+        "interviewQuestions": [
+          "排班、技術支援及院內交班如何設？"
+        ]
+      },
+      {
+        "id": "privacy",
+        "track": "roleB",
+        "label": "能日常遵守保密及核可",
+        "summary": "即使資料要快到下一科，仍按權限流程，避免一人代填。",
+        "interviewQuestions": [
+          "新手有哪些能看及不能看、能簽及不能簽的責任？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "面談可否用去識別的表格說明覆核角色？",
+      "問一件低複雜度實務，哪些日常做、哪些須尋求主管？"
+    ],
+    "crossTrackNote": "如果喜歡兩種品質活動，可先查工業技術員與醫事檢驗師的教育成本、授權與臨床責任，再排順序。",
+    "offlinePrintHint": "圈出哪一軌的缺件由你追，主管各是誰。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜寫工業收件便條或院內轉交便條",
+    "summary": "任選一軌。用同一份合成稽核包做分流，每軌只讀獲准的附件。參考工研院公開欄位與臺大識別準則。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "工研院測試驗證服務",
+        "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=14&MmmID=1036233405457223112&SiteID=1"
+      },
+      {
+        "label": "臺大醫院檢體退件準則",
+        "href": "https://www.ntuh.gov.tw/labmed/Fpage.action?fid=1348"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "工研院測試服務列測試與規格；臺大退件準則關注標示及檢驗單不符。下列是同一份合成收件稽核包。\n\n工業附件 C8 僅交工業軌，標籤 X2、送件表 X3，無更正單。臨床附件 D7 僅交院方軌，標示 H20、申請單 H21，無授權複核。差異原因均未知。\n\n兩軌各保存獲准的原件，不跨用。工業交品質主管，臨床交院方授權醫檢窗口；未核不改原件或給正式結果。",
+    "taskA": {
+      "title": "工業軌｜交收件待查",
+      "instruction": "寫原批號、差異與缺件，說是否能依現有證據受理及找誰查。"
+    },
+    "taskB": {
+      "title": "臨床軌｜寫院內轉交",
+      "instruction": "寫兩個識別原值、待查和核可人，說明送件資料範圍。不作檢驗或臨床判定。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：只用本軌獲准附件，保留原標籤、原表及代號。",
+      "共用：兩案只作待查，不自行更正或猜原因。",
+      "A軌：C8，X2／X3，無更正單，暫不判可受理。",
+      "A軌：找原送件資料，品質主管核受理或放行。",
+      "B軌：D7，H20／H21，授權複核未到，按院方規則交。",
+      "B軌：交院方授權醫檢窗口，只提供必要資訊。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "我只接工業附件 C8，保留標籤批號 X2 與送件表 X3，未附更正單。差異原因未知，不改原值，暫不判可受理。請原送件窗口補正式更正或原始批號證明，交品質主管核受理及放行，未核前留待查。交下一班時記補件來源和狀態，不能把其中一張當正確原件。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "我只接院方附件 D7，原標示 H20，申請單 H21，兩份照留，寫尚未獲授權複核。不推測身分或原因，不自行更正或給結果。依院方收件規定把不一致交授權的醫檢窗口，僅提供查核所需資料。後續由院方依規核受理或退件，回覆到授權的交接紀錄，保留後續查核狀態。"
+  },
+  "tools": {
+    "title": "先區分想做的檢驗場域",
+    "summary": "把工作興趣及作息想像帶進教育門檻和職缺，比單看薪資簡表更有用。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "看你喜歡的資料與實作",
+        "description": "把六個興趣面向對照工業品質和醫療檢驗。",
+        "purposeHint": "在選科或職涯。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "看看兩種班表是否適合自己",
+        "description": "把工作方式與環境偏好用於面談和選擇。",
+        "purposeHint": "已在考慮實驗室工作。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "另比品保或醫療工作",
+        "description": "換一個實際想投的職業，併排看本業。",
+        "purposeHint": "已有候選。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "留下資格和班務的查證題",
+        "description": "寫清要查的考試、執業或雇主授權。",
+        "purposeHint": "打算採取下一步。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "化學實驗室技術員職業檔案",
+        "href": "/zh-TW/career/jobs/chemical-technicians"
+      },
+      {
+        "label": "醫事檢驗師職業檔案",
+        "href": "/zh-TW/career/jobs/medical-and-clinical-laboratory-technologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "兩職是不是都只負責儀器和數據？",
+      "answer": "不能只看工具。工業職面對材料、試樣、方法與產品品質，醫檢屬執業及醫療團隊支持。實務也含交接、品質、查驗與跨組協作。"
+    },
+    {
+      "id": "faq-2",
+      "question": "化工檢定考過可以到醫院當醫事檢驗師嗎？",
+      "answer": "醫事檢驗師另有法定考試與資格、證書和執照。化工技能檢定可用在雇主採認的職務，不能代替專技國考與醫事執登。"
+    },
+    {
+      "id": "faq-3",
+      "question": "檢體標示不符，是否能直接改正？",
+      "answer": "按所在院方受理、退件與授權流程。臺大公開例有對識別不清和不一致的條文。工作內容是讓證據回到適當的人員，不以紙面結果推測病人或擅改原資料。"
+    },
+    {
+      "id": "faq-4",
+      "question": "兩份聘書如何看班表、給付和實際成長？",
+      "answer": "拆保底薪資、固定津貼、保證月數和浮動獎金。問異常複核、工業方法驗證、臨床交接與定級調薪的關係。看去識別工作物辨只有登錄轉交，還是能核證據、交待查及跟到授權覆核。最後用同城同雇用方式的有效工時比較，把夜班、急件、補休和交通算入。"
+    },
+    {
+      "id": "faq-5",
+      "question": "醫院與第三方實驗室的認證相同嗎？",
+      "answer": "TAF 有 ISO/IEC 17025 測試實驗室及 ISO 15189 醫學實驗室兩個方案。各自查範圍及機構，再核個人是否合格、有哪些授權。"
+    },
+    {
+      "id": "faq-6",
+      "question": "2026 年 AI 可整理退件與不符紀錄嗎？",
+      "answer": "在允許的合成或授權資料上可先整理欄位和文字。工業端仍回原批號及文件，醫檢端仍回規定與授權核查。不要將醫療或可識別資料送入未獲機構授權的工具，不能讓工具補猜身分或結果。"
+    },
+    {
+      "id": "faq-7",
+      "question": "只有紙面試做，還能判斷工作偏好嗎？",
+      "answer": "可以比較喜不喜歡追文件、規則和責任。現實上工業操作需場域培訓，醫事檢驗尚須合格資格與執業；此處只試兩種受理交接。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "臺灣全體、製造與醫療職類資料",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查定義",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部完整報告表 3 技術與檢驗",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=32"
+        },
+        {
+          "label": "勞動部完整報告表 5 技術",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=42"
+        },
+        {
+          "label": "勞動部完整報告表 18 醫療",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=164"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "工業技能檢定與醫事法定資格",
+      "links": [
+        {
+          "label": "勞動部 115 年全國技能檢定公告",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=5YWs5ZGKMTE15bm05bqm5YWo5ZyL5qqi5a6a5LmL5qKv5qyh44CB6IG36aGe57Sa5Yil44CB5aCx5ZCN5Y%2BK5ris6Kmm562J55u46Zec5LqL6aCFKDExNDA4MjnlhazlkYopLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvOTc2Ny8xODMzNjMvMDExYTc0YTQtMmQwYi00ZGU4LThkMDEtODhhMzFhODE2YjY4LnBkZg%3D%3D#page=5"
+        },
+        {
+          "label": "勞動部技能檢定中心",
+          "href": "https://www.wdasec.gov.tw/"
+        },
+        {
+          "label": "醫事檢驗師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020090"
+        },
+        {
+          "label": "醫事人員執業登記及繼續教育辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020181"
+        }
+      ]
+    },
+    {
+      "id": "desk",
+      "title": "受理規格、實驗室權責和雇主樣本",
+      "links": [
+        {
+          "label": "TAF ISO/IEC 17025 測試實驗室",
+          "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/"
+        },
+        {
+          "label": "工研院測試驗證服務",
+          "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=14&MmmID=1036233405457223112&SiteID=1"
+        },
+        {
+          "label": "台灣就業通雇主檢驗職務樣本",
+          "href": "https://job.taiwanjobs.gov.tw/internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=2452469"
+        },
+        {
+          "label": "台灣就業通檢法開發技術員職務",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/company_desc2.aspx?BRANCH_ID=&EMPLOYER_ID=50797"
+        },
+        {
+          "label": "臺大醫院檢體退件準則",
+          "href": "https://www.ntuh.gov.tw/labmed/Fpage.action?fid=1348"
+        },
+        {
+          "label": "臺大癌醫中心檢體退件準則",
+          "href": "https://www.ntucc.gov.tw/ntucc/files/%E6%AA%A2%E9%A9%97%E9%86%AB%E5%AD%B8%E9%83%A8/%E6%AA%A2%E9%AB%94%E9%80%80%E4%BB%B6%E6%BA%96%E5%89%87.pdf#page=1"
+        },
+        {
+          "label": "中國醫藥大學附醫不良檢體退件標準",
+          "href": "https://www.cmuh.cmu.edu.tw/Department/CustomPage/489"
+        },
+        {
+          "label": "TAF ISO 15189 醫學實驗室",
+          "href": "https://www.taftw.org.tw/applyCert/field/iso15189MedLab/"
+        }
+      ]
+    }
+  ]
+}

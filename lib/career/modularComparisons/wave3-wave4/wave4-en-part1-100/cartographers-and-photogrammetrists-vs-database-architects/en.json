@@ -1,0 +1,605 @@
+{
+  "pairId": "cartographers-and-photogrammetrists-vs-database-architects",
+  "locale": "en",
+  "title": "Cartographers vs. Database Architects: Communicate a Place or Design the Data Behind It?",
+  "shortTitle": "Cartographers vs. Database Architects",
+  "description": "Compare cartography and database architecture through work, wages, preparation and a water-data handoff.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A water-data team has two measurements from one station at the same time: a flow rate and a water height. A map reader needs labels that do not confuse the two. A database designer needs records that keep the parameter, value and unit together. A cartographer can turn geographic evidence into a useful visual product; a database architect can define the structures that let systems store and retrieve information consistently. Both must ask what the data actually mean.\n\nCartographers and photogrammetrists research and prepare maps and spatial data, using sources such as aerial imagery and survey information. Database architects design database strategies, models and structures for organizations. Some mapping systems use databases and some database projects contain coordinates, but a map's audience and a database's consumers pose different design questions. Compare the finished work, the evidence needed and the consequences of a mistake.\n\nFermatMind ranks the occupational interest vectors as Holland CIR for cartographers and Holland CIE for database architects. O*NET separately publishes CIR and CI as their interest codes. These patterns describe work interests, not competence or a professional license.\n",
+    "roleA": {
+      "badgeTitle": "Cartographer or photogrammetrist",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Cartographer, photogrammetrist, mapping specialist",
+      "keywords": "Map, place, audience, sources"
+    },
+    "roleB": {
+      "badgeTitle": "Database architect",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Database architect, data architect, database designer",
+      "keywords": "Entities, relationships, data, access"
+    },
+    "interviewBoundaryTitle": "What does this job own?",
+    "interviewBoundaryQuestions": [
+      "Who reviews the source, map or database model?",
+      "Does the assignment involve regulated surveying?"
+    ],
+    "riasecBoundaryNote": "FermatMind vector rankings and O*NET interest codes describe interests, not qualifications or authority."
+  },
+  "topology": {
+    "title": "Two quantities, two decisions",
+    "summary": "A simulated station report can support a map legend and a database design note.",
+    "ariaLabel": "Cartography and database design handoff",
+    "leftZoneTitle": "Cartography",
+    "leftSteps": [
+      {
+        "title": "Identify",
+        "detail": "Separate discharge from gage height."
+      },
+      {
+        "title": "Assess",
+        "detail": "Ask for coordinates and quality flags."
+      },
+      {
+        "title": "Communicate",
+        "detail": "Draft distinct labels and units."
+      }
+    ],
+    "centerZoneTitle": "Shared evidence",
+    "upperBridge": {
+      "title": "Parameters",
+      "line1": "00060 denotes discharge in cubic feet per second.",
+      "line2": "00065 denotes gage height in feet."
+    },
+    "lowerBridge": {
+      "title": "Limits",
+      "line1": "The site and values are simulated.",
+      "line2": "The example does not establish flood conditions."
+    },
+    "rightZoneTitle": "Database architecture",
+    "rightSteps": [
+      {
+        "title": "Model",
+        "detail": "Retain site, time, code, value and unit."
+      },
+      {
+        "title": "Check",
+        "detail": "Identify the site-and-time collision."
+      },
+      {
+        "title": "Ask",
+        "detail": "Obtain source-specific key and access rules."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "The decision at a glance",
+    "summary": "The two roles can cooperate on one project without owning the same decision. A cartographer may ask whether station locations and measurement dates are fit for a particular map. An architect may ask how a station, observation and parameter are related and who may change records. A shared glossary and a source citation make the handoff easier; a visually plausible map or a successful database query does not by itself establish accuracy.",
+    "roleAColumn": "Cartographer or photogrammetrist",
+    "roleBColumn": "Database architect",
+    "expandButtonLabel": "Show 3 more rows: work cost, preparation and authority",
+    "collapseButtonLabel": "Hide 3 rows: work cost, preparation and authority",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Central deliverable",
+        "roleA": "A geographic product that communicates an intended place and purpose.",
+        "roleB": "A data model and database design that supports agreed storage and use.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Initial inquiry",
+        "roleA": "What area, source, coordinate reference, scale and audience are involved?",
+        "roleB": "Which entities, relationships, rules, users and access requirements must be represented?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Typical tools",
+        "roleA": "GIS, imagery, maps, spatial datasets and, in some work, photogrammetric software.",
+        "roleB": "Data modeling tools, database management systems, SQL and design documentation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Meaning check",
+        "roleA": "A map symbol, legend or coordinate system must fit the source and use.",
+        "roleB": "A field, key or relationship must retain the meaning and identity of each record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Employers and industries",
+        "roleA": "Local government, engineering services and utilities employ cartographers; project needs vary by employer.",
+        "roleB": "Computer systems design, finance and insurance, and publishing are among database architect employer industries; team focus varies.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Environment and work cost",
+        "roleA": "Mapping is often office-based, with some field travel and long days; misaligned sources can require revisions.",
+        "roleB": "Computer-based design can require repeated coordination and redesign when definitions or access requirements change; ask about on-call demands.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "Geographic study and a portfolio of source-aware mapping examples can help.",
+        "roleB": "Database and computing study plus related experience can help.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Limit of authority",
+        "roleA": "Regulated surveying and boundary certification depend on the actual activity and state.",
+        "roleB": "Designing a schema does not independently grant access to sensitive data or authority to certify a survey.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One station, two different measurements",
+    "summary": "A USGS dataRetrieval reference lists parameter code 00060 for discharge in cubic feet per second and 00065 for gage height in feet. The codes describe different quantities. A height is not a flow rate, and the two values cannot be converted into one another from their labels alone. A station's identity and measurement time also matter when deciding what a record represents.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "Imagine simulated site R-17 has a reported discharge of 120 ft³/s and gage height of 4.2 ft at the same stated time. The numbers are invented for practice; they are not a USGS observation. A map note might use distinct legend labels for flow and height, then flag that coordinates and quality information are missing. Those two numbers alone cannot establish whether a flood is occurring or whether a present-day map is accurate.",
+    "triggerCaveat": "The numbers and station are simulated, not USGS observations.",
+    "rows": [
+      {
+        "stage": "Map note",
+        "roleLabel": "Cartographer",
+        "tone": "roleA",
+        "verifiedFacts": "The two parameter codes describe different quantities and units.",
+        "openGaps": "Coordinates, quality flags and map purpose are missing.",
+        "actionAndApproval": "Propose distinct labels and request source details."
+      },
+      {
+        "stage": "Database sketch",
+        "roleLabel": "Database architect",
+        "tone": "roleB",
+        "verifiedFacts": "Both simulated measurements share a site and time but have different codes.",
+        "openGaps": "Actual uniqueness, revision and access rules are missing.",
+        "actionAndApproval": "Retain each parameter and unit; ask the data owner about real keys."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review the paper handoff",
+    "recoveryAcceptanceCriteria": "A paper database sketch could keep site ID, time, parameter code, value and unit for each observation. If the only key were site plus time, the two records in this example would collide despite describing different parameters. Adding the parameter code distinguishes these two simulated rows, but a real system's uniqueness rules may also depend on source, revisions, measurement method or other fields. Ask the data owner instead of declaring a universal key.",
+    "defenseLayerNote": "Imagine simulated site R-17 has a reported discharge of 120 ft³/s and gage height of 4.2 ft at the same stated time. The numbers are invented for practice; they are not a USGS observation. A map note might use distinct legend labels for flow and height, then flag that coordinates and quality information are missing. Those two numbers alone cannot establish whether a flood is occurring or whether a present-day map is accurate."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry and regulated work",
+    "summary": "Compare national wage distributions, preparation and the actual task.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual wages at the 10th, 25th, median, 75th and 90th percentiles are $53,740, $65,670, $81,390, $101,960 and $126,950 for cartographers and photogrammetrists. For database architects the five figures are $86,240, $109,370, $139,500, $169,290 and $204,000. The database-architect median is $58,110 higher, while the cartographer 90th percentile exceeds the database-architect 25th percentile. Neither distribution predicts a particular person's offer.\n\nOEWS covers employee wages, excludes self-employed earnings, overtime, shift differentials and nonproduction bonuses, and includes certain production bonuses and commissions. A local employer may structure base pay, benefits, travel, on-call coverage or bonuses differently. Ask for written details and compare scheduled hours and benefits, not only annual headlines. A person working independently must make a separate estimate of business expenses, unpaid time and revenue variability. Mapping and database offers may use salaried or hourly base pay and employer-specific benefits, bonuses or premiums. Ask which parts are guaranteed, whether travel or on-call hours are paid, and what each role actually entails; OEWS does not supply a specific offer.\n\nBLS assigns a bachelor's degree as typical entry education for both occupations and lists related work experience for database architects. Individual requirements differ. For a five-year budget, list tuition after grants, fees, borrowing costs and expected gross pay during study and employment. Compare a paid internship or related job with an unpaid period of study, and model a delayed start. The national median is not a starting salary or a guarantee that training will lead to a position. For example, a simulated route with five paid years at $50,000 and $4,000 net tuition yields $246,000 gross wages less tuition. A route with one unpaid year and four years at $65,000 less $15,000 net tuition yields $245,000 on the same limited basis. These are invented scenarios, not forecasts or after-tax income, and omit living costs, borrowing, wage changes and benefits.",
+    "certs": [
+      {
+        "name": "Preparation",
+        "officialScope": "Cartography education may include geography, geomatics, surveying, spatial analysis or map design. A useful portfolio explains the audience, source, projection, dates, design choices and uncertainty for each example. Ask how a prospective team reviews map accuracy, whether it uses imagery or field collection, and what help a new hire receives. An attractive map can still be misleading if its source, scale or labels are inappropriate for the decision. Database architects need to understand how data are modeled and used across systems. They may define relationships, standards, performance expectations or security requirements with other specialists. Entry postings may ask for experience with database development or administration as well as a degree or equivalent background. A portfolio might include a small simulated model, field definitions and tests for duplicate or missing records. It should not use private data without authorization.",
+        "workplaceBoundary": "Individual hiring requirements vary by assignment.",
+        "verificationTips": "Ask about required experience, paid training and examples of the work.",
+        "officialLinks": [
+          {
+            "label": "BLS education assignments",
+            "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+          },
+          {
+            "label": "O*NET database architect tasks",
+            "href": "https://www.onetonline.org/link/details/15-1243.00"
+          }
+        ]
+      },
+      {
+        "name": "California and Washington surveying",
+        "officialScope": "California Professional Land Surveyors’ Act section 8775 restricts use of the titles photogrammetrist and photogrammetric surveyor, including abbreviations, to a registered civil engineer, licensed land surveyor or licensed photogrammetric surveyor. Section 8775.1 sets conditions for field surveys and certification of topographic maps showing property corners or boundaries. Washington RCW 18.43.020 defines land surveying; ask the responsible board about the actual work, title and supervision.",
+        "workplaceBoundary": "General mapping and database design are distinct from regulated survey work.",
+        "verificationTips": "Ask the state board about the actual service and any required professional supervision.",
+        "officialLinks": [
+          {
+            "label": "California Professional Land Surveyors’ Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pls_act.pdf#page=26"
+          },
+          {
+            "label": "California board guide",
+            "href": "https://www.bpelsg.ca.gov/pubs/consumer_guide.pdf#page=12"
+          },
+          {
+            "label": "Washington surveying definition",
+            "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=18.43.020"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the assignment",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Output",
+        "question": "Who reviews the map or database design?"
+      },
+      {
+        "label": "Authority",
+        "question": "Does the position involve survey certification or boundaries?"
+      },
+      {
+        "label": "Data",
+        "question": "Who defines source meaning and grants access?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a source-cited portfolio",
+    "summary": "Choose one track. Use the public sources and simulated values; keep your assumptions and questions visible. A portfolio does not authorize publication, access to a restricted system or regulated survey work.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Cartography",
+        "badge": "Map",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET cartography Tasks. Choose a simulated reader and write a map brief naming the intended area, purpose, source date and unresolved accuracy question. Explain why the audience matters to the symbols and scale you might choose."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the USGS Topographic Map Symbols pamphlet. Create a paper legend for a simulated trail map, selecting and naming three symbols from the source and identifying the publication and intended audience. Check that each symbol appears in the cited guide and state that a paper legend is not a current route or safety map."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the USGS National Map data-delivery page and the USGS Geodata PDF Digital Data Formats section. Make a source-selection sheet for a simulated transportation map, listing two relevant data themes, a source date, intended audience and two questions about coverage or accuracy. Cite both sources and leave unknown details marked as unknown. Source note: USGS describes The National Map Downloader as its primary download application and lists themes including elevation, hydrography and transportation; products are offered in different formats and sizes. Its metadata FAQ says product-level metadata accompanies Download Client downloads and may include source citations and processing information. Use this note to complete the paper exercise if the source page is unavailable; dates, coverage, owner and update rules for any specific product remain unknown until verified."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California Professional Land Surveyors’ Act sections 8775 and 8775.1. Create a one-page map-project routing sheet identifying the proposed public title, whether field surveys are required and whether a topographic map shows property boundaries. Cite both sections and identify which questions need a qualified professional, without asserting that every general map requires a license."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Database architecture",
+        "badge": "Database",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET database architect Tasks. Sketch entities and relationships for a simulated library catalog with books, copies and loans. Label one key and one relationship, cite a relevant O*NET task and list one question for the data owner; do not use real patron information."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the USGS Water API migration guide peak-data field mapping. Make a two-field source-to-target mapping with field names, proposed types, definition, owner question and a missing-value check. Cite the guide and label the model a paper example rather than the USGS production schema."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the USGS National Map data-delivery page and the USGS Geodata PDF Digital Data Formats section to draft a metadata table for simulated geographic files. Include source, collection date, data theme, access owner and update rule, and add one test for a missing source. Cite both sources and record unknown values without inventing them. Source note: USGS describes The National Map Downloader as its primary download application and lists themes including elevation, hydrography and transportation; products are offered in different formats and sizes. Its metadata FAQ says product-level metadata accompanies Download Client downloads and may include source citations and processing information. Use this note to complete the paper exercise if the source page is unavailable; dates, coverage, owner and update rules for any specific product remain unknown until verified."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use your library sketch and O*NET database-architect tasks to create a paper change-review record: add a simulated new edition, show how a copy links to it, list a duplicate-key check and an access question, and identify an owner for review. State that the paper exercise does not modify or secure a real database."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the working day",
+    "summary": "A map project begins with a question: who needs the information and what action will it support? The cartographer gathers source material, checks whether dates and geographic references fit, chooses a representation and reviews the result for clarity. For an imagery-based product, quality and acquisition conditions matter as well as the look of the final image. Some roles involve travel or field work; others focus on office-based mapping. Ask about the actual mix before assuming a schedule.\n\nA database project begins with the information an organization needs to retain and retrieve. The architect works with owners and users to define entities, fields, relationships and constraints. A design must handle missing or changing requirements and work with the chosen database technology. Depending on the organization, other teams implement, operate, secure and monitor the system. Ask where design ends, who approves access, and who resolves failures after a release.\n\nThe work cost is often a disagreement about meaning. A map may label a station without making clear which quantity or date it represents. A database may use a convenient identifier that fails when two valid records share it. Fixing either problem can require returning to a source owner and revising previous work. The person who enjoys explaining a spatial result may favor cartography; someone who enjoys negotiating definitions and structure across systems may favor database architecture. Test both tasks before treating a preference as a prediction of success. Cartographers also prepare elevation, transportation and land-use maps for public agencies, engineering teams or utilities. Database architects can design records for applications, business reporting or inventory; ask which data models, access controls and users the specific team owns. Project demands and deadlines vary with the employer.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Map purpose",
+        "summary": "Define a reader and distinguish quantities.",
+        "interviewQuestions": [
+          "Who tests a map with readers?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Data model",
+        "summary": "Keep entity identity and units distinct.",
+        "interviewQuestions": [
+          "Who approves data definitions?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Source quality",
+        "summary": "Check coordinates and measurement quality.",
+        "interviewQuestions": [
+          "How are source conflicts resolved?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Key design",
+        "summary": "Identify duplicate or revision rules.",
+        "interviewQuestions": [
+          "Who owns the uniqueness rules?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Revision",
+        "summary": "Ask how maps are reviewed.",
+        "interviewQuestions": [
+          "How many review cycles are typical?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "On-call duties",
+        "summary": "Ask how incidents and changes are handled.",
+        "interviewQuestions": [
+          "Are on-call hours paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Surveying",
+        "summary": "Ask whether regulated work is involved.",
+        "interviewQuestions": [
+          "Who signs boundary work?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Data access",
+        "summary": "Ask how permissions are controlled.",
+        "interviewQuestions": [
+          "Who approves production access?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who checks source definitions and reviews the finished work?"
+    ],
+    "crossTrackNote": "A simulated sketch does not establish a current flood, map accuracy or database security.",
+    "offlinePrintHint": "Bring these questions to a hiring team."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a water-data handoff",
+    "summary": "Read the public USGS parameter table and your occupation’s O*NET tasks; choose a paper track.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "USGS parameter codes, page 5 Table 2",
+        "href": "https://pubs.usgs.gov/tm/04/a10/pdf/tm4A10_appendix_1.pdf#page=5",
+        "note": "00060 and 00065."
+      },
+      {
+        "label": "Cartographer tasks",
+        "href": "https://www.onetonline.org/link/details/17-1021.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Database architect tasks",
+        "href": "https://www.onetonline.org/link/details/15-1243.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated note shows two observations at simulated site R-17 at the same stated time: code 00060, value 120 ft³/s; code 00065, value 4.2 ft. The site and numbers are invented. Coordinates, a current station record, quality flags, observation method and intended map purpose are missing. Lead Morgan Lee approves paper notes; each writer corrects their own. No map publication, real data access or database change is authorized.",
+    "taskA": {
+      "title": "Track A · Map note",
+      "instruction": "Address Lee as a cartographer. Identify the quantities and units using USGS. Explain why they cannot be combined as one value or establish flood conditions from these numbers alone. Cite an O*NET cartography task and name two missing geographic or quality inputs before a real map. Describe distinct paper legend labels without claiming map accuracy."
+    },
+    "taskB": {
+      "title": "Track B · Database sketch",
+      "instruction": "Address Lee as a database architect. Identify both quantities and units, then propose a paper structure retaining site ID, time, parameter code, value and unit for each observation. Explain the site-and-time key collision and why a real key depends on source rules. Cite an O*NET database-architect task, name two missing implementation requirements, distinguish Lee's approval from writer correction, and explain why the sketch cannot prove a real database correct or secure."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet common checks and the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite USGS and your O*NET task, match both codes, values and units, name two missing inputs, address Lee and escalate gaps.",
+      "Common: Lee approves the paper note and each writer corrects their own; no real publication or database change is authorized.",
+      "Track A: Separate legend labels and state map accuracy and flood-condition limits.",
+      "Track B: Retain five field meanings, explain the site-and-time collision and conditional key, and state the correctness and security limits."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: USGS Table 2 identifies 00060 as discharge, so the simulated value is 120 ft³/s; 00065 is gage height, here 4.2 ft. The paper legend needs separate labels for discharge and gage height. O*NET lists compiling data for map preparation. Before a real map I need verified station coordinates and quality flags. Different quantities cannot be combined as one value; the example does not establish flood conditions or map accuracy. Escalate missing or conflicting evidence to Lee. Lee approves the paper note and its writer corrects it; no real publication is authorized. No real database change is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "To Morgan Lee: USGS Table 2 identifies 00060 as discharge, 120 ft³/s in this example, and 00065 as gage height, 4.2 ft. Keep site ID, time, parameter code, value and unit on each paper record. Site plus time alone collides; adding code separates these rows, while a real key needs source and revision rules. O*NET includes designing data models. We need duplicate/version rules and access requirements. Lee approves the note; the writer corrects it. The sketch proves neither database correctness nor security. Escalate conflicts to Lee. No real database change is authorized. No real map publication is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Cartographers",
+        "href": "/en/career/jobs/cartographers-and-photogrammetrists"
+      },
+      {
+        "label": "Database Architects",
+        "href": "/en/career/jobs/database-architects"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which role has the higher national median?",
+      "answer": "In May 2025 OEWS, database architects had a median of $139,500 and cartographers and photogrammetrists $81,390, a $58,110 difference. These are national employee estimates for occupations, not a promise for a person or vacancy."
+    },
+    {
+      "id": "2",
+      "question": "Do the pay ranges overlap?",
+      "answer": "The cartographer 90th percentile, $126,950, is higher than the database-architect 25th percentile, $109,370. The points describe separate employee distributions and do not tell you where an individual will fall or what a promotion pays."
+    },
+    {
+      "id": "3",
+      "question": "Are overtime and self-employment included?",
+      "answer": "OEWS excludes overtime, shift differentials and self-employed earnings, along with nonproduction bonuses; certain production bonuses and commissions are included. Ask whether an offer pays on-call time, field travel or bonuses and compare benefits separately."
+    },
+    {
+      "id": "4",
+      "question": "How should I evaluate advancement?",
+      "answer": "Compare offers in the same city and at the same level by guaranteed hourly or annual base pay, scheduled paid hours, overtime or on-call rules, benefits, training and variable bonuses. Convert hourly pay to annual base using the actual guaranteed weekly hours and paid weeks; keep variable compensation separate. Ask how the employer grades responsibility for source selection, map review, database design or security and how raises are decided. Request a real sample assignment and ask whether an entry role that mainly repeats label edits or data entry offers supervised progression into quality review, modeling and ownership. Compare written duties and mentorship as well as pay; a national percentile is not a promised raise. Mapping compensation may pair employee base wages with employer-set travel reimbursement or field premiums; database roles may pair base wages with employer-set bonuses or on-call compensation. These are questions to verify in a specific written offer, not universal entitlements. Pay grades can depend on employer, location, required experience and the scope of map review or system design; OEWS distributions alone cannot isolate the effect of any one factor."
+    },
+    {
+      "id": "5",
+      "question": "Can I become a database architect directly after college?",
+      "answer": "Some employers may hire for a pathway into architecture, while others require prior database or related work experience. BLS lists related experience for the occupation. Check actual postings and compare the cost and pay of intermediate roles."
+    },
+    {
+      "id": "6",
+      "question": "Must a cartographer hold a survey license?",
+      "answer": "The answer depends on the actual work and jurisdiction. California and Washington regulate particular surveying activities and credentials. Confirm with the state board and employer before accepting work involving boundaries or professional certification."
+    },
+    {
+      "id": "7",
+      "question": "Can database architects work on maps?",
+      "answer": "They can design systems that store geographic information, while cartographers may use spatial databases. The database design must retain source meanings and access restrictions; storing coordinates alone does not establish their accuracy or authorize a survey certification."
+    },
+    {
+      "id": "8",
+      "question": "What can AI change in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public document; this example does not establish that an employer uses the product. A generative tool may suggest a map label, SQL or a schema, but it can invent source fields, confuse units or expose sensitive data. Verify outputs against source definitions, test with authorized data and follow the organization's security and review procedures. AI output does not prove a map accurate or a database secure."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Official occupational, water-data and state sources",
+      "links": [
+        {
+          "label": "Cartographer tasks",
+          "href": "https://www.onetonline.org/link/details/17-1021.00"
+        },
+        {
+          "label": "Database architect tasks",
+          "href": "https://www.onetonline.org/link/details/15-1243.00"
+        },
+        {
+          "label": "Cartographer wages",
+          "href": "https://www.onetonline.org/link/localwages/17-1021.00"
+        },
+        {
+          "label": "Database architect wages",
+          "href": "https://www.onetonline.org/link/localwages/15-1243.00"
+        },
+        {
+          "label": "BLS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS occupational education",
+          "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+        },
+        {
+          "label": "USGS parameter codes page 5",
+          "href": "https://pubs.usgs.gov/tm/04/a10/pdf/tm4A10_appendix_1.pdf#page=5"
+        },
+        {
+          "label": "USGS water API migration",
+          "href": "https://api.waterdata.usgs.gov/docs/ogcapi/migration/"
+        },
+        {
+          "label": "California survey law",
+          "href": "https://www.bpelsg.ca.gov/laws/pls_act.pdf#page=26"
+        },
+        {
+          "label": "California board guide",
+          "href": "https://www.bpelsg.ca.gov/pubs/consumer_guide.pdf#page=12"
+        },
+        {
+          "label": "Washington surveying definition",
+          "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=18.43.020"
+        },
+        {
+          "label": "USGS topographic symbols",
+          "href": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf"
+        },
+        {
+          "label": "USGS National Map delivery",
+          "href": "https://www.usgs.gov/the-national-map-data-delivery/gis-data-download"
+        },
+        {
+          "label": "USGS Geodata digital formats",
+          "href": "https://pubs.usgs.gov/gip/geodata/geodata.pdf"
+        },
+        {
+          "label": "BLS database architect employers",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/database-administrators.htm"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

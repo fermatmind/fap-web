@@ -1,0 +1,584 @@
+{
+  "pairId": "business-continuity-planners-vs-loss-prevention-managers",
+  "locale": "zh-TW",
+  "title": "營運持續規劃人員 vs 零售防損主管：門店暫時怎麼接單，兩筆盤點差異要追哪張單",
+  "shortTitle": "營運持續規劃人員 vs 零售防損主管",
+  "description": "臺灣門店作業中，營運持續要維持服務，防損要查帳物差異。從替代條件、調撥退貨及工時比較兩職。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "門店工作暫停，短時紙單已備妥，跨店支援卻還沒確認；同班次還有兩筆盤點差異。營運持續規劃把可替代服務和正式啟動條件交給下一班。零售防損主管查盤點切點、進銷退存憑證、未解原因和庫存更正權。喜歡前者的取捨，或後者的細查，都可先用匿名表試。",
+    "roleA": {
+      "badgeTitle": "營運持續規劃人員",
+      "riasecLabel": "何倫 ECI",
+      "aliases": "營運持續管理、業務持續規劃、營運韌性專員",
+      "keywords": "最小服務、班次、代理和核准"
+    },
+    "roleB": {
+      "badgeTitle": "零售防損主管",
+      "riasecLabel": "何倫 CEI",
+      "aliases": "門市防損主管、區域防損、零售損耗管理",
+      "keywords": "進銷退存、盤點差異、報告"
+    },
+    "interviewBoundaryTitle": "問門店主管交給誰才算完成",
+    "interviewBoundaryQuestions": [
+      "哪條替代流程有事前備妥，遇改期由誰通知？",
+      "你有哪一種盤點資料權限？庫存更正和會計確認各由誰負責？"
+    ],
+    "riasecBoundaryNote": "營運持續前三是企業、事務、研究；零售防損是事務、企業、研究。何倫是探索工作興趣，履歷初篩及資料權限後續核對。"
+  },
+  "topology": {
+    "title": "門店先撐住服務，原始帳據仍可回查",
+    "summary": "替代流程即使只維持最小服務，也要留原始時點與交接。回復後，盤點人員才好分辨數量變化的出處。",
+    "ariaLabel": "左為營運替代與依存，右為庫存盤點證據，中間留文件介面。",
+    "leftZoneTitle": "列替代方式和可以接手的人",
+    "leftSteps": [
+      {
+        "title": "列最小服務",
+        "detail": "跟營運人確認哪些業務先維持，什麼是不能跳過的確認。"
+      },
+      {
+        "title": "排依存",
+        "detail": "先問替代所需的門店工具、接班人力及外部窗口。誰能代班和何時開始是不同欄。"
+      },
+      {
+        "title": "記狀態",
+        "detail": "把備妥、已啟動及別的部門尚未回覆分開，將決定交營運主管。"
+      }
+    ],
+    "centerZoneTitle": "用日期和班次保持證據連續",
+    "upperBridge": {
+      "title": "營運給盤點",
+      "line1": "替代方式與開始時間",
+      "line2": "讓盤點人知道哪些紙單在切點內"
+    },
+    "lowerBridge": {
+      "title": "盤點回營運",
+      "line1": "未對回原證的庫存差額",
+      "line2": "找調撥、退貨和帳務責任人"
+    },
+    "rightZoneTitle": "先讓帳和盤點時間相同",
+    "rightSteps": [
+      {
+        "title": "同基準核單",
+        "detail": "對商品編號、盤點時點、帳面與實物數量，處理早晚班不同快照。"
+      },
+      {
+        "title": "還原出入紀錄",
+        "detail": "把進出貨、退貨和調撥的原始單據按切點對照，未知原因保留不猜。"
+      },
+      {
+        "title": "由權責人覆核",
+        "detail": "把差額與材料交有權角色。紙面清單列明沒有調帳批准。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列對照門店復原和盤點證據",
+    "summary": "前五列看交付、合作、工具、時段及權責。展開其餘 2 列看學歷及發展。",
+    "roleAColumn": "營運持續規劃人員",
+    "roleBColumn": "零售防損主管",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合學歷與發展",
+    "rows": [
+      {
+        "id": "result",
+        "dimension": "交付內容",
+        "roleA": "交服務待恢復的短表、門店與供應商的依存、替代窗口及先後順序。最小服務可維持什麼，要讓下一班知道可用範圍和正式開始條件。",
+        "roleB": "交盤點切點、帳物差異及原因待核表。要追到進貨、銷貨、退貨、調撥及對應時點。盤點差額先依原證核對，不從件數推論人員責任。",
+        "defaultVisible": true
+      },
+      {
+        "id": "teams",
+        "dimension": "合作對象",
+        "roleA": "會與營運、物流、資訊、客服及各店主管合作，掌握哪個門店或服務可為他店承接，替代方式何時要停下。",
+        "roleB": "在零售總部、區域或門店分工，可能與收貨、倉儲、會計和營運單位查資料。依職級看是否能抽複核、有無跨店處理權。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tool",
+        "dimension": "一線工具及資料欄",
+        "roleA": "營運持續管理系統、演練表和聯絡清單讓回復時間與依存可重建。設工作入口、接手人、書面核准及確認日期。",
+        "roleB": "用庫存系統、銷售時點系統及盤點差異表查數量，欄位核商品編號、原帳列、盤點時間、單據日和覆核人。資料範圍以門店分工為準。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作節奏和勸退點",
+        "roleA": "服務中斷可能跨班，錯過時間要縮小可服務範圍，或跟其他部門再協調。桌上演練與平日流程不同，協作狀態也要輪替確認。",
+        "roleB": "季末和檔期的盤點費的是清點與逐一補單，工作可能跨區、跨店、搭夜間清點。若收到互相矛盾的單據，不能只改數量就交班。",
+        "defaultVisible": true
+      },
+      {
+        "id": "rights",
+        "dimension": "正式決策由誰做",
+        "roleA": "可提復原順位、補足代理、盤點演練結果。替代服務或對外說明，由營運核決角色按適用安排確認開始。",
+        "roleB": "防損彙整進銷存原證和異動原因，原始憑證誰出具、帳務調整誰核、有多少營運影響各需分開。內部報告保留未知原因。",
+        "defaultVisible": true
+      },
+      {
+        "id": "hire",
+        "dimension": "學歷初篩及作品",
+        "roleA": "凱基金控相鄰營運管理專案職樣本列大學以上，公告區分內控等加分。面談帶門店持續服務、兩種依存和一個未核準方案。",
+        "roleB": "台灣屈臣氏公布的區域防損人員樣本需大專以上、科系不拘、三年以上經驗，且限具原住民身分者應徵。工作督導區域門店，沒有直屬人員。零售管理職另依實際公告核團隊、地區、資料及調整權限。",
+        "defaultVisible": false
+      },
+      {
+        "id": "career",
+        "dimension": "工作愈做愈熟的方向",
+        "roleA": "可往企業韌性、復原協作或門店營運規劃。確認是否從名單更新進到主持演練、核依存及提改善。",
+        "roleB": "可走店務、庫存行政、區域防損與稽核支援。職權取決於接觸哪些證據、管理哪些店和是否可參與改善決策。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "門店交班前，備妥和啟用仍是兩回事",
+    "summary": "情境模擬。門店暫停原服務，兩個替代選項和兩筆盤點差異在同張第二版交接表。",
+    "triggerLabel": "下午交班資料第二版：",
+    "triggerBody": "本店紙單有材料及代理人，跨店接單沒有對方確認。P1 帳二十件實十九件，有一件退貨原證；P2 帳十五實十三，調撥單未到。",
+    "triggerCaveat": "用紙面計算，店務主管核交件、交班員登錄。沒有正式啟動或調帳批准。",
+    "rows": [
+      {
+        "stage": "比較門店替代狀態",
+        "roleLabel": "營運持續規劃人員",
+        "tone": "roleA",
+        "verifiedFacts": "短時紙單已備妥。",
+        "openGaps": "跨店接單的窗口尚未確認。",
+        "actionAndApproval": "交店務主管看兩案，未核正式啟動前均不寫已開始。"
+      },
+      {
+        "stage": "盤點證據按切點分開",
+        "roleLabel": "零售防損主管",
+        "tone": "roleB",
+        "verifiedFacts": "P1 一件退貨的原始單據可解釋差異。",
+        "openGaps": "P2 兩件差額無正式調撥單，原因未知。",
+        "actionAndApproval": "向物流承辦追單。兩筆皆不直接改帳。"
+      },
+      {
+        "stage": "交班與保管",
+        "roleLabel": "零售防損主管",
+        "tone": "roleB",
+        "verifiedFacts": "第二版可查準備狀態、已解與未解差異。",
+        "openGaps": "正式啟動、庫存更正權尚未給。",
+        "actionAndApproval": "店務主管核交件，交班員登錄。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "哪張單已可交，哪個核決仍留待辦",
+    "recoveryAcceptanceCriteria": "下一班能算兩筆差額、知道哪件已具資料、哪個原因未知；也能辨認備妥、未確認和未核正式啟動。",
+    "defenseLayerNote": "紙單和帳表分別保留日期與切點。不同班次比較時若貨品已移轉，先回單據核對。"
+  },
+  "payAndCerts": {
+    "title": "臺灣待遇分市場與主管責任",
+    "summary": "兩種角色可能在總部、區域和門店，也可能在不同產業。先查僱用場域和是否直接管人。",
+    "salaryHeading": "零售業子群與工業及服務業全體",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本表 3，114 年 7 月底在職全時受僱員工 7 月平均經常性薪資，專案管理師（含經營管理顧問）新臺幣 67,709 元、中階主管（經理）98,774 元。表 9 批發及零售業項下零售業，同兩列為 63,835 元和 83,363 元。均是表列寬群，沒有單列營運持續規劃或零售防損；不將兩個大組數字按角色各發一個差額。排除金門、連江、公共行政業，並排除自營作業者、無酬家屬工作者及未領薪雇主等。\n\n營運持續規劃可有固定月薪、管理或職務津貼與績效，另查輪值和臨時啟動的工時。門店防損可能按月薪，另有晚班、跨店交通、獎金或級別津貼。若雇主為服務供應商，先查工作地點及排班是否由店方或雇主指定，委託費不當個人所得。\n\n同城及同職級先算保障月數和固定津貼，再扣交通及實際工時差，另外保留浮動獎酬。113 年全年薪資所得取 113 年全年均在職的全時受僱員工，與次年 7 月底在職全時受僱員工不同，不能用七月平均乘十二做保證。",
+    "certs": [
+      {
+        "name": "營運與防損的招聘門檻",
+        "officialScope": "營運管理專案職有大學以上的招聘樣本。屈臣氏區域防損人員這一則公告要求大專以上、科系不拘、三年以上經驗，並限定原住民身分。",
+        "workplaceBoundary": "該防損職督導區域門店、無直屬人員，需要出差。企業內部的盤點、調帳及跨店權限仍依實際職級與分工。",
+        "verificationTips": "找該職級的公告確認學歷、經驗與文件權限。",
+        "officialLinks": [
+          {
+            "label": "台灣屈臣氏區域防損人員招募",
+            "href": "https://www.1111.com.tw/job/132841098/",
+            "note": "學歷、年資、原住民定額僱用及區域督導。"
+          },
+          {
+            "label": "就業通零售公司職缺",
+            "href": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=153071",
+            "note": "門市主管與商品進退盤點範例。"
+          }
+        ]
+      },
+      {
+        "name": "會計憑證與正式登錄",
+        "officialScope": "《商業會計法》有原始憑證與記帳憑證，以及文件簽名或蓋章相關責任。",
+        "workplaceBoundary": "門店可做帳物差異與原證彙整，正式帳務、簽章及更正由公司範圍內的權責角色辦理。",
+        "verificationTips": "面談查是做原證與調整建議，還是依法正式經辦。",
+        "officialLinks": [
+          {
+            "label": "商業會計法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080009",
+            "note": "第14–16、33條。"
+          }
+        ]
+      },
+      {
+        "name": "保全業法的範圍",
+        "officialScope": "《保全業法》規範保全業及其保全人員。",
+        "workplaceBoundary": "零售企業內部盤點與差異管理，不能僅因防損職名套用保全業人員規則。個別僱用先辨實際業務。",
+        "verificationTips": "核店務管理和委外保全有何界線，門店是否有另外劃分資料權限。",
+        "officialLinks": [
+          {
+            "label": "保全業法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080081",
+            "note": "第3、4條及人員規定。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談查排班、權限、核薪",
+    "interviewChecklistQuestions": [
+      {
+        "label": "保障",
+        "question": "固定月數、夜班或待命給付、交通怎麼算？"
+      },
+      {
+        "label": "職等",
+        "question": "做跨店盤點還是主管業務，會有幾位協作者？"
+      },
+      {
+        "label": "權責",
+        "question": "近期如何把差異查到結案？你可看什麼單據、誰可調帳？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週做一張門店替代單或帳物差異報告",
+    "summary": "兩軌用紙面虛擬店碼、件數和時點，不用真實帳據、現場、人員資料。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "營運持續規劃人員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀台新銀行營運持續頁的管理機制及權責，借用角色概念為模擬門店列三項核心服務與代理。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀凱基永續報告第34頁業務衝擊分析一段，為自訂停業情境寫三個受影響的交付與最小服務條件。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "再用台新公開頁定義緊急事件和程序的觀念，把下方案例的紙單與跨店工作填成兩行備妥、未確認及准啟動的狀態。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "按凱基公開報告定期演練概念，寫一紙交班及回查計畫，請同學找出錯把備妥當啟動的一列。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "零售防損主管",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀財政部公用財產手冊第41、42點的盤點、記錄、實量和登記差異。借欄，先寫自訂商品、日期、帳面與實物。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀法務部商業會計法第14–16條，畫一張退貨和調撥的紙面原始文件索引，附日期、來源及缺件欄。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "按台灣就業通的門市主管進銷退存文字，拿離線卡的兩筆紙面資料回算，註明缺調撥憑證時不可自行調帳。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "再看財政部手冊第42點的結果紀錄與核閱，交一頁差異備忘，留調帳角色、待追單據與原資料留存。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "選一個你想往下查的問題",
+    "summary": "先記想練的能力，再記希望維持的工作安排。帶上具體文件才能問到真實職責。",
+    "skillsHeading": "有一張紙可展示的能力",
+    "skillsOptions": [
+      {
+        "id": "ready",
+        "track": "roleA",
+        "label": "能標替代方案的準備狀態",
+        "summary": "列可用與未確認，保留負責人及批核日期。",
+        "interviewQuestions": [
+          "替代誰可先做、誰要先簽？"
+        ]
+      },
+      {
+        "id": "simple",
+        "track": "roleA",
+        "label": "能把核心服務縮到可維持範圍",
+        "summary": "繁忙時不是只通知，要能說清業務可做到哪。",
+        "interviewQuestions": [
+          "替代曾因什麼不足而停用？"
+        ]
+      },
+      {
+        "id": "recount",
+        "track": "roleB",
+        "label": "能用同一切點核差異",
+        "summary": "帳、實物與原證在同一時間界線比較。",
+        "interviewQuestions": [
+          "有哪類單據不向防損開放？"
+        ]
+      },
+      {
+        "id": "proof",
+        "track": "roleB",
+        "label": "能備妥差額和待補單",
+        "summary": "當原因未明，寫補件人及何時重核。",
+        "interviewQuestions": [
+          "缺單、錯帳及調帳分別由誰辦？"
+        ]
+      }
+    ],
+    "conditionsHeading": "門店時段和持續成本",
+    "conditionsOptions": [
+      {
+        "id": "night",
+        "track": "roleA",
+        "label": "可承擔少數臨時交班",
+        "summary": "演練與實際事件都可能跨班。",
+        "interviewQuestions": [
+          "下班後出現狀況有備援窗口嗎？"
+        ]
+      },
+      {
+        "id": "seasonal",
+        "track": "roleB",
+        "label": "可接受高峰期反覆盤點",
+        "summary": "檔期與季末要補件、調人及跑店。",
+        "interviewQuestions": [
+          "年末盤點會有不同工時規則嗎？"
+        ]
+      },
+      {
+        "id": "paper",
+        "track": "roleB",
+        "label": "能接受看似小差額也要追原證",
+        "summary": "原因及責任未明時，仍要耐心留下紀錄。",
+        "interviewQuestions": [
+          "看不到單據時有正式追件管道嗎？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請用匿名例子說明近期一項可追的替代流程或盤點差異。"
+    ],
+    "crossTrackNote": "店務也可能兼作兩種工作。問週末、夜間的時間怎麼分，及哪個結果需要由其他角色核。",
+    "offlinePrintHint": "把你問的事項落在一個班次、一張清單或一張單據。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：兩個替代方案與兩筆帳物差額",
+    "summary": "任選一軌寫第二版交接。計算及批准順序只按離線資料，填完後才展開樣答。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開財物盤點文件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "財政部國有公用財產管理手冊",
+        "href": "https://law-out.mof.gov.tw/LawContent.aspx?KeyWord=&id=GL009990",
+        "note": "借盤點日期和量值欄；零售紙面案例適用自訂規則。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "第二版交接。短時紙單已備妥表及代理，跨店接單欠對方有權窗口確認。兩方案都未核准正式啟動，營運承辦找對店窗口追確認。P1 同切點帳 20 件、實物 19，有一件退貨原單且可解釋差額。P2 帳 15、實物 13，沒有調撥原單，原因未知，找物流承辦。正式調帳未核。兩軌交件均由店務主管核後，交班員依核錄入。這份紙只核對資料和權責。",
+    "taskA": {
+      "title": "A 軌｜交門店替代方式狀態表",
+      "instruction": "記兩案備妥與未確認，補追確認的人、正式啟動狀態和核交件順序。"
+    },
+    "taskB": {
+      "title": "B 軌｜交兩筆盤點差額表",
+      "instruction": "寫每筆短少幾件與已知或未知的原因、找誰，並說明交件及正式調帳狀態。"
+    },
+    "rubricTitle": "用兩個共用條件及各自兩條對照",
+    "rubricHeading": "先依角色核交件",
+    "rubricPassRule": "共用兩項加本軌兩項均可回查便合格。",
+    "rubricItems": [
+      "共用：第二版交接，正式啟動、正式調帳皆未核。",
+      "共用：店務主管先核交件，交班員登錄。",
+      "A軌：紙單已備妥表與代理，但未啟動。",
+      "A軌：跨店接單欠對方窗口確認，由營運承辦追。",
+      "B軌：P1 短少一件，已有退貨原單可解釋。",
+      "B軌：P2 短少兩件，無調撥原單、原因未知，找物流承辦。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "第二版交接列兩項替代方案。短時紙單的表和代理已備妥，正式啟動仍未核准。跨店接單欠對方有權窗口確認，由營運承辦聯絡該窗口，交接表留待確認。店務主管先核本次交件，交班員依核可登錄兩案的狀態。正式啟動和庫存調帳都還未獲核准。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "第二版交接分列兩筆盤點差異。P1 以同一切點核，帳二十件、實物十九件，差一件，有退貨原單可解釋。P2 帳十五件、實物十三件，差兩件，缺調撥原單且原因未知，由物流承辦追單。店務主管先核本次交件，交班員依核可登錄。正式調帳及替代作業啟動都未獲核准。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "看看較喜歡哪一種門店工作",
+        "description": "先選協調替代服務，或核同一切點的盤點證據。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "檢查跟班和跨店合作方式",
+        "description": "考量你能否接臨時通知、盤點及不同責任人的回覆。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "再看其他管理職務",
+        "description": "可和店務主管、營運助理或稽核工作比。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留一張你做過的盤點或交班表",
+        "description": "記核決、缺件、日期及想問的工時。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "營運持續規劃人員職業檔案",
+        "href": "/zh-TW/career/jobs/business-continuity-planners"
+      },
+      {
+        "label": "零售防損主管職業檔案",
+        "href": "/zh-TW/career/jobs/loss-prevention-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "營運持續規劃和零售防損都支援門店，差在哪裡？",
+      "answer": "前者規劃服務受阻時能維持到哪一級，交替代與回復。後者追進銷存的盤點和原證，交差額、原因與補件。店務核決與會計處理各有權責。"
+    },
+    {
+      "id": "pay",
+      "question": "兩種門店管理工作，薪資應怎麼比？",
+      "answer": "先拆底薪、固定月數、職務或跨店津貼、輪班和績效。定級問負責店數、演練及決策權、差異回查和管理人數。面談請主管舉近期一次交付，問能否核原單、提改善或重排計畫，辨認只抄數字或轉寄回覆的職缺。同城同級以保底年額和實際工時計，另列車程及浮動報酬。"
+    },
+    {
+      "id": "cert",
+      "question": "防損職缺一定要保全的證照嗎？",
+      "answer": "要查雇主實際業務和任務。零售內部盤點和差異管理依公司分工，保全業及保全人員另有規範。屈臣氏這一則區域防損公告列大專以上、三年以上經驗，且只接受具原住民身分者應徵，屬該職缺的定額僱用安排。"
+    },
+    {
+      "id": "account",
+      "question": "帳比實物多兩件，可以直接改庫存嗎？",
+      "answer": "先確認同一盤點切點、商品與收退調撥原證。未明寫待核，交原單承辦及權責人。正式更正要依公司批准及帳務流程。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 可以幫忙盤點與排替代方案嗎？",
+      "answer": "可協助整理匿名欄位、找缺單與寫待確認草案。工具不決定何時啟動，也不能把差額推責，須由有權人核證據、日期及調整。"
+    },
+    {
+      "id": "begin",
+      "question": "我沒有門店管理經歷，可以怎麼確認有興趣？",
+      "answer": "用匿名門店資料先做交班或盤點。如果願意追下次確認和原證，再找面談機會了解實際權限及班別。"
+    },
+    {
+      "id": "approval",
+      "question": "短時紙單已備好，能跟下一班說正式開始嗎？",
+      "answer": "可以回報準備狀況和代理人。正式開始看店務主管或指定有權人確認，交班表寫核准狀態及時間，避免上下班各自猜測。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "jobs",
+      "title": "臺灣營運與零售職務樣本",
+      "links": [
+        {
+          "label": "凱基金控公開營運專案職",
+          "href": "https://tw.linkedin.com/jobs/view/%E5%87%B1%E5%9F%BA%E9%87%91%E6%8E%A7-%E7%87%9F%E9%81%8B%E7%AE%A1%E7%90%86%E8%99%95-%E5%B0%88%E6%A1%88%E7%AE%A1%E7%90%86%E4%BA%BA%E5%93%A1-at-%E5%87%B1%E5%9F%BA%E9%87%91%E6%8E%A7-kgi-financial-4441505453",
+          "note": "相鄰工作與學歷。"
+        },
+        {
+          "label": "台灣屈臣氏區域防損人員招募",
+          "href": "https://www.1111.com.tw/job/132841098/",
+          "note": "2026-10-29 雇主刊登，大專以上、三年以上經驗及原住民定額僱用。"
+        },
+        {
+          "label": "台灣就業通門市職缺",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=153071",
+          "note": "盤點及營運分工。"
+        },
+        {
+          "label": "國發會零售人才報告",
+          "href": "https://ws.ndc.gov.tw/001/administrator/18/relfile/6037/9935/7c21c36c-d017-42a8-88bd-8eaf184c8bb0.pdf#page=24",
+          "note": "前線與管理的背景。"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "臺灣公開行政與法規",
+      "links": [
+        {
+          "label": "台新營運持續性",
+          "href": "https://www.taishinbank.com.tw/TSB/about-taishin/brief-introduction-to-the-bank/esg/governance/BCM/",
+          "note": "職場分工。"
+        },
+        {
+          "label": "凱基永續報告",
+          "href": "https://www.kgi.com/zh-tw/-/media/files/cdf/esg/download/reports-and-certificates/reports/2024esgreport.pdf#page=34",
+          "note": "衝擊分析和演練。"
+        },
+        {
+          "label": "財政部國有公用財產管理手冊",
+          "href": "https://law-out.mof.gov.tw/LawContent.aspx?KeyWord=&id=GL009990",
+          "note": "借行政記錄，依適用範圍區分。"
+        },
+        {
+          "label": "商業會計法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080009",
+          "note": "會計憑證。"
+        },
+        {
+          "label": "保全業法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080081",
+          "note": "適用範圍。"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "薪資統計",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查合訂本",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "表3及表9零售業。"
+        }
+      ]
+    }
+  ]
+}

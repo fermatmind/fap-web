@@ -1,0 +1,495 @@
+{
+  "pairId": "retail-loss-prevention-specialists-vs-retail-salespersons",
+  "locale": "en",
+  "title": "Retail Loss Prevention Specialist vs. Retail Salesperson: Audit Findings or Customer Advice?",
+  "description": "Compare retail loss prevention and sales by store work, pay, training and state security requirements.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A simulated store has a notebook on its shelf. Its inventory report lists 14, while a count note lists 11. A separate shelf label shows $12 and a checkout record shows $15. The loss-prevention question is what evidence explains the three-unit difference; the sales question is how to address a shopper’s product and price question. Neither record establishes theft, the correct price or current availability.\n\nRetail loss prevention specialists may audit procedures and investigate or document losses within their assigned authority. Retail salespersons help customers choose merchandise and complete transactions according to store policy. The same product can appear in both jobs, but an audit finding and a customer recommendation have different recipients and different evidence needs. Ask the actual employer who may inspect records, resolve prices and approve actions.",
+    "roleA": {
+      "badgeTitle": "Retail Loss Prevention Specialists",
+      "riasecLabel": "Holland CER",
+      "aliases": "Asset protection specialist, loss prevention specialist",
+      "keywords": "Audit checklists, inventory records, loss prevention"
+    },
+    "roleB": {
+      "badgeTitle": "Retail Salespersons",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Sales associate, retail salesperson",
+      "keywords": "Product questions, customer service, point-of-sale system"
+    },
+    "interviewBoundaryTitle": "Find the decision behind the title",
+    "interviewBoundaryQuestions": [
+      "Which audits, investigations and training tasks does the employer assign to the specialist?",
+      "Which product recommendations and transaction decisions can the salesperson make independently?"
+    ],
+    "riasecBoundaryNote": "Holland codes summarize O*NET interest dimensions and are exploration prompts, not a qualification, security credential or prediction of success."
+  },
+  "topology": {
+    "title": "One product, two distinct handoffs",
+    "summary": "A quantity variance and a price discrepancy need separate review.",
+    "ariaLabel": "Three loss prevention steps and three sales steps around simulated store records.",
+    "leftZoneTitle": "Loss prevention",
+    "leftSteps": [
+      {
+        "title": "Examine",
+        "detail": "Review the assigned stock report and count note."
+      },
+      {
+        "title": "Describe",
+        "detail": "Record a variance without assigning a cause."
+      },
+      {
+        "title": "Refer",
+        "detail": "Identify the inventory lead who can review evidence."
+      }
+    ],
+    "centerZoneTitle": "Notebook records",
+    "upperBridge": {
+      "title": "Separate questions",
+      "line1": "Quantity record",
+      "line2": "Shelf and checkout prices"
+    },
+    "lowerBridge": {
+      "title": "Separate recipients",
+      "line1": "Inventory lead",
+      "line2": "Sales lead"
+    },
+    "rightZoneTitle": "Retail sales",
+    "rightSteps": [
+      {
+        "title": "Understand",
+        "detail": "Identify what the shopper needs from the product."
+      },
+      {
+        "title": "Compare",
+        "detail": "Use known features and acknowledge missing facts."
+      },
+      {
+        "title": "Refer",
+        "detail": "Ask the sales lead to review the price question."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare store responsibilities",
+    "summary": "The same merchandise supports different work products.",
+    "roleAColumn": "Loss prevention specialist",
+    "roleBColumn": "Retail salesperson",
+    "expandButtonLabel": "Show 3 more rows: learning, authority and transition",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "mission",
+        "dimension": "Work product",
+        "roleA": "O*NET describes specialists implementing loss prevention procedures and conducting audits or investigations. Assignments can include reviewing records, documenting findings, teaching employees or coordinating with store leaders. An inventory discrepancy calls for an evidence-based question; a difference by itself does not identify a person or prove theft. Ask what the employer permits an entry-level worker to inspect, record and escalate.",
+        "roleB": "Retail salespersons help customers select merchandise and may explain features, prices, warranties or use. Product knowledge and a clear conversation can help a customer compare choices. Transaction authority varies by store, so ask which questions an associate can answer and when a price issue goes to a lead. A customer-facing role is not simply a smaller version of an audit job.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and evidence",
+        "roleA": "Audit checklists, stock reports and receiving records can help a specialist compare what a process says should have happened with what a record shows. A missing record, an untimed receipt or a count difference needs review in its own context. The specialist should not fill a gap with an assumption. Ask who has access to records and what a reviewed finding contains.",
+        "roleB": "A salesperson may use shelf labels, product information and a point-of-sale system to explain options or complete an assigned transaction. A label and a checkout record can disagree without showing which price the store will honor. Ask what information is available on the sales floor, who reviews a discrepancy and whether employees can make any adjustment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "Conversations and handoffs",
+        "roleA": "Specialists can work with store managers and employees on audits, prevention procedures and training. An analyst’s written finding should identify its scope and the recipient who can verify the underlying records. A useful handoff states what remains unknown and does not expand a paper exercise into actual access, surveillance or an investigation.",
+        "roleB": "Sales associates often begin with a shopper’s needs and communicate with a supervisor or other department when an answer is unavailable. Good service can include explaining a limitation rather than promising availability. Ask whether the store provides product training, time for customer questions and a clear route for resolving a disputed label.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Hours and pressure",
+        "roleA": "The working day may include competing audit deadlines, sensitive records and communication across departments or stores. Some positions include investigation or observation duties, but duties and permitted actions must be established from the employer rather than assumed from the title. Ask about travel, scheduled shifts, training and the process for raising a concern without making an unsupported accusation.",
+        "roleB": "Retail schedules can include evenings, weekends and busy seasonal periods. A sales associate may balance several customers, replenishment and transaction tasks. A sales target or commission plan can change the pressure of an offer; ask whether targets affect guaranteed hours, how returns are handled and when paid training occurs. Actual terms depend on the employer and location.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Learning the work",
+        "roleA": "An entry route can include store experience, supervised record review or training in procedures. The specialist profile encompasses more than counting stock: audits, loss-prevention policies and coordination may also matter. Ask what a new hire does during paid training, how findings are checked and whether the role can progress toward supervised audit responsibilities.",
+        "roleB": "A store may train a new salesperson on merchandise, customer conversations and the checkout system. Experience in a particular product line can also matter. Ask how quickly new associates are expected to meet a target, what assistance is available and whether paid instruction includes product knowledge and price questions rather than only repetitive transactions.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Rules and authority",
+        "roleA": "California BSIS describes registration for a defined proprietary private security officer category, including specified security duties, distinctive uniform and public interaction. New York describes requirements for defined security guards. Neither source establishes that every person titled loss prevention specialist must register. Identify the actual duties and ask the relevant agency and employer about the correct category.",
+        "roleB": "A salesperson is not automatically a security guard merely because the store uses loss-prevention procedures. If a position includes defined security work, the actual activities and agency rules matter. Separately, store policy and law may govern a price dispute; do not assume an associate can choose a price without a verified policy or an authorized reviewer.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Moving between tracks",
+        "roleA": "Sales experience can help a future specialist understand products, customer service and store routines. Audit work adds structured evidence review and careful communication about uncertainty. Ask whether a transfer includes paid instruction and supervised practice in records and procedures, and whether any specific security duties change the qualification question.",
+        "roleB": "A specialist can bring knowledge of merchandise flow and store procedures to a sales role. The new position may require customer consultation, product knowledge and a different compensation arrangement. Ask how the employer develops those skills and whether guaranteed pay, commission conditions, hours and advancement criteria are clear before accepting the transition.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two unanswered questions about one notebook",
+    "summary": "A paper review separates a stock finding from a customer’s price question.",
+    "triggerLabel": "Simulated store packet: ",
+    "triggerBody": "A shopper needs a notebook with at least 100 pages and a $16 limit. Notebook A has 80 pages and a $10 label. Notebook B has 120 pages, a $12 shelf label and a $15 checkout record. B’s stock report lists 14 while a count note lists 11. A separate two-unit adjustment has no matching log entry. B’s warranty, actual availability and the cause of each difference are unknown.",
+    "triggerCaveat": "The simulated manager authorizes only preparation and exchange of paper notes for review. Public examples are not this store’s records and no actual customer, price, inventory or security decision is involved.",
+    "rows": [
+      {
+        "stage": "Stock finding",
+        "roleLabel": "Loss prevention specialist",
+        "tone": "roleA",
+        "verifiedFacts": "For B, the record says 14 and the count note says 11; the difference is 3. A two-unit adjustment lacks a matching log entry.",
+        "openGaps": "The cause, adjustment authorization and actual availability are not established.",
+        "actionAndApproval": "In the simulation, a manager asks an analyst to prepare a finding for the inventory lead and sales associate. The manager reviews the note; it does not authorize stock changes."
+      },
+      {
+        "stage": "Customer question",
+        "roleLabel": "Retail salesperson",
+        "tone": "roleB",
+        "verifiedFacts": "A has 80 pages at $10. B has 120 pages, a $12 label and a $15 checkout record.",
+        "openGaps": "The correct price, warranty, current availability and causes of both differences are unknown.",
+        "actionAndApproval": "The simulated manager asks a sales associate to prepare a note for the sales lead and analyst. It does not authorize a price change or sale."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Notes for simulated review",
+    "recoveryAcceptanceCriteria": "The inventory lead receives the quantity finding, while the sales lead receives the price question. Both notes identify uncertainty; the manager reviews the paper packet without claiming a real transaction or stock adjustment.",
+    "defenseLayerNote": "The stock record and the price record concern the same simulated product but do not explain each other."
+  },
+  "payAndCerts": {
+    "title": "Pay and state requirements",
+    "summary": "National employee estimates need a careful occupational boundary.",
+    "salaryHeading": "What the wage distributions can and cannot tell you",
+    "salaryBody": "The May 2025 retail sales 90th percentile of $47,890 exceeds the $42,540 median of the broader protective-service group shown for loss prevention specialists, but that overlap does not establish a specialist-to-salesperson gap. OEWS annual employee estimates for retail salespersons were $27,210 at the 10th percentile, $29,900 at the 25th, $35,410 at the median, $38,670 at the 75th and $47,890 at the 90th. O*NET displays a broader protective-service group, not specialist-only estimates: $32,470, $35,420, $42,540, $54,910 and $74,590 at the same five points. OEWS covers wage-and-salary employees; it excludes self-employed income, overtime premiums and the value of employer-provided benefits, and does not predict a particular offer.\n\nA sales offer may combine guaranteed hourly pay and a commission arrangement; ask for the rate, eligible sales, returns, chargebacks and paid hours in writing. A loss-prevention offer may use a different pay structure and include audits, training or other assigned responsibilities. The broad protective-service data cannot establish a typical specialist bonus. Ask how job grade and raise decisions recognize verified audit work, store leadership, product expertise or responsibility for customer advice.\n\nCompare offers in the same location and period using guaranteed cash and expected paid hours. Show benefits, variable commission, overtime, travel and required fees separately. Ask whether paid training moves beyond routine transactions or copied counts toward supervised product advice or audit review. To compare a degree with paid training over five years, list wages and loan proceeds as separate cash inflows, subtract tuition after grants, living and travel costs and actual loan payments, and show remaining debt. State assumptions about weeks, taxes and interest; a loan is financing, not earnings.",
+    "certs": [
+      {
+        "name": "California defined proprietary security work",
+        "officialScope": "BSIS describes a proprietary private security officer category with specified security duties, a distinctive uniform and public interaction.",
+        "workplaceBoundary": "The fact sheet does not establish that every retail loss prevention specialist falls within that category.",
+        "verificationTips": "Describe the actual duties and employment arrangement to the employer and BSIS before assuming registration applies.",
+        "officialLinks": [
+          {
+            "label": "BSIS fact sheet",
+            "href": "https://www.bsis.ca.gov/forms_pubs/ppso_fact",
+            "note": "Defined proprietary private security officer category."
+          }
+        ]
+      },
+      {
+        "name": "New York security guard training",
+        "officialScope": "New York Department of State describes training requirements for defined security guards.",
+        "workplaceBoundary": "A retail sales title or a general loss-prevention title alone does not prove the person is a security guard.",
+        "verificationTips": "Ask the employer and Department of State how the actual activities are classified.",
+        "officialLinks": [
+          {
+            "label": "New York DOS requirements",
+            "href": "https://dos.ny.gov/security-guard-training-requirements",
+            "note": "Training for the regulated security-guard category."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for a written offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay",
+        "question": "What cash, hours and any commission terms are guaranteed?"
+      },
+      {
+        "label": "Duties",
+        "question": "Which customer, audit or security tasks are actually assigned?"
+      },
+      {
+        "label": "Review",
+        "question": "Who verifies a discrepancy and can approve a decision?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test the tasks behind the job title",
+    "summary": "Compare the work, support and terms you would actually receive.",
+    "skillsHeading": "Activities to investigate",
+    "skillsOptions": [
+      {
+        "id": "evidence",
+        "label": "Working with evidence",
+        "summary": "Loss prevention can involve audits, procedure review, employee training and investigation within the employer’s rules. A stock report and a count note can reveal a difference, but do not by themselves identify its cause. Ask to see a nonconfidential example of a finding and learn who checks it. Good judgment includes preserving uncertainty and recognizing when access or action belongs to someone else.",
+        "interviewQuestions": [
+          "How are new specialists trained to document and review a finding?"
+        ]
+      },
+      {
+        "id": "customer",
+        "label": "Product advice",
+        "summary": "Sales associates can learn a customer’s needs and explain product features or price information. An effective recommendation distinguishes a known feature from a warranty or availability claim that has not been verified. Ask how the store teaches its product range, handles disputed information and supports a worker when more than one customer needs attention.",
+        "interviewQuestions": [
+          "What product training and support does a new associate receive?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Written handoffs",
+        "summary": "Both occupations may need a clear handoff, but an inventory lead and a sales lead are not interchangeable recipients. A useful note states its source, names its unanswered questions and avoids claiming approval that is not present. In the simulated exercise, the notes are prepared only for simulated review. At work, use the employer’s actual policy and approved systems.",
+        "interviewQuestions": [
+          "Who receives a discrepancy and who may resolve it?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "schedule",
+        "label": "Schedule and interruptions",
+        "summary": "A retail store can be busiest outside a standard weekday schedule. Customer traffic, seasonal peaks and audit deadlines can interrupt planned work in different ways. Ask for a realistic example of a shift, how far ahead schedules are set, whether travel is expected and which on-call or extra hours are paid. Compare this with the hours stated in the written offer.",
+        "interviewQuestions": [
+          "How are shifts, travel and extra hours scheduled and paid?"
+        ]
+      },
+      {
+        "id": "compensation",
+        "label": "Pay structure",
+        "summary": "A commission promise is not equivalent to guaranteed cash. Ask whether eligibility depends on individual sales, store performance, returns or other conditions, and how those terms are calculated. For a loss-prevention job, identify the guaranteed rate and any contingent payment separately. Benefits and employer discounts can matter, but an offer should not depend on assuming an unverified bonus.",
+        "interviewQuestions": [
+          "Can I review the guaranteed pay and variable-pay rules in writing?"
+        ]
+      },
+      {
+        "id": "growth",
+        "label": "Training and progression",
+        "summary": "Both tracks can start with foundational tasks. A useful training path also identifies who provides feedback and when responsibility can grow. Compare supervised audit work with training in merchandise and customer advice. Ask how an employer decides readiness for a different job level and whether a transfer changes the duties that might trigger a state security requirement.",
+        "interviewQuestions": [
+          "What reviewed work and paid training lead to the next level?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which decisions and resources does the employer assign to this role?"
+    ],
+    "crossTrackNote": "Store knowledge may transfer; authorization to conduct security work or change a price depends on the actual assignment.",
+    "offlinePrintHint": "Write down one question about guaranteed pay and one about who reviews an unresolved finding."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Review a notebook’s records on paper",
+    "summary": "Choose one track and allow about five minutes. This is a simulated, paper-only exercise: do not contact a shopper, inspect a store, change records or complete a transaction.",
+    "publicLinksHeading": "Public examples: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "NYSED/CUNY retail CareerKit",
+        "href": "https://www.cuny.edu/wp-content/uploads/sites/4/page-assets/academics/academic-programs/model-programs/cuny-college-transition-programs/adult-literacy/cuny-careerkit-for-hse-esl-learners/8-RE-CUNY-CK2018-U1-F.pdf#page=8",
+        "note": "2018, PDF page 8 / printed page 14 describes loss-prevention work in retail."
+      },
+      {
+        "label": "GAO inventory research guide",
+        "href": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-01-763G/pdf/GAOREPORTS-GAO-01-763G.pdf#page=47",
+        "note": "2001, PDF page 47 / printed page 46 discusses researching inventory record differences."
+      }
+    ],
+    "factSummaryHeading": "Simulated notebook packet: ",
+    "factSummary": "A shopper needs at least 100 pages and can spend up to $16. Notebook A has 80 pages and a $10 shelf label. Notebook B has 120 pages, a $12 shelf label and a $15 checkout record. B’s stock report lists 14; a count note lists 11. A separate two-unit adjustment lacks a matching log entry. B’s warranty and actual availability, as well as both discrepancy causes, are unknown. A simulated manager authorizes an analyst and associate to prepare and exchange paper notes for review. The public references are not this store’s records.",
+    "taskA": {
+      "title": "Track A: Inventory finding",
+      "instruction": "Use the GAO guide as a public example of researching record differences. Prepare a simulated note for the inventory lead and sales associate: identify the quantity difference and the missing adjustment entry. Do not actually send it, infer a cause or change stock."
+    },
+    "taskB": {
+      "title": "Track B: Product and price note",
+      "instruction": "Compare both notebooks with the shopper’s limits. Prepare a simulated note for the sales lead and analyst about B’s price question and stock finding. State the unknown warranty. Do not actually send it, choose a valid price or claim a sale."
+    },
+    "rubricTitle": "Check both common items and your chosen track",
+    "rubricPassRule": "Meet both common checks and both checks for the selected track.",
+    "rubricItems": [
+      "Common: Distinguish public examples from simulated records; actual availability and both discrepancy causes are unknown.",
+      "Common: Address both named recipients without changing a record, deciding a price or claiming a sale.",
+      "Track A: State the record of 14, count of 11, difference of 3 and missing adjustment-log entry.",
+      "Track A: Ask the inventory lead and sales associate to review the finding without attributing a cause.",
+      "Track B: Compare A’s 80 pages and $10 with B’s 120 pages and two prices against both limits; B’s warranty is unknown.",
+      "Track B: Ask the sales lead to review B’s $12/$15 price question and the analyst for the stock finding."
+    ],
+    "sampleAnswerALabel": "Inventory finding: ",
+    "sampleAnswerA": "The GAO guide discusses research into inventory differences; it is not this store’s record. Inventory lead and sales associate: B’s simulated report lists 14, the count note lists 11, and the difference is 3. The two-unit adjustment has no matching log entry. Please review the finding. The causes of the stock and price discrepancies and actual availability are unknown. No stock record has been changed, no price selected and no sale claimed.",
+    "sampleAnswerBLabel": "Product and price note: ",
+    "sampleAnswerB": "The public retail and inventory examples are not this simulated store’s records. Sales lead and analyst: A costs $10 but its 80 pages fall below the 100-page requirement. B has 120 pages; its $12 label and $15 checkout record are both within $16, but its valid price and warranty are unknown. Sales lead, please review the price question; analyst, please provide the stock finding. Actual availability and both discrepancy causes are unknown. No record was changed and no sale is claimed."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use these resources to compare preferences and prepare source-based questions.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Retail Loss Prevention Specialists",
+        "href": "/en/career/jobs/retail-loss-prevention-specialists"
+      },
+      {
+        "label": "Retail Salespersons",
+        "href": "/en/career/jobs/retail-salespersons"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work conditions and preferences.",
+        "purposeHint": "Use when schedule and work structure matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore a different career comparison.",
+        "purposeHint": "Use when another occupation interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Save questions for an employer.",
+        "purposeHint": "Use before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "How do these retail jobs differ?",
+      "answer": "A loss prevention specialist can implement procedures, review records and conduct assigned audits or investigations. A salesperson helps customers compare merchandise and may complete transactions. The employer defines the actual assignment and decision authority."
+    },
+    {
+      "id": "median",
+      "question": "Which job has the higher national median wage?",
+      "answer": "The sales median was $35,410 in May 2025 OEWS. O*NET displays $42,540 for a broader protective-service group when showing the specialist profile; it does not establish a separate specialist median. The difference between the two specific occupations is therefore not known from those figures."
+    },
+    {
+      "id": "overlap",
+      "question": "Do the national wage ranges overlap?",
+      "answer": "The sales 90th percentile was $47,890, above the broader protective-service group median of $42,540. The latter group includes workers other than the specialist occupation, so this is a comparison of published groups, not a prediction for either individual job offer."
+    },
+    {
+      "id": "offer",
+      "question": "How should I compare an hourly offer with commission?",
+      "answer": "Compare guaranteed cash for the same paid hours and location first. Then list commission eligibility, returns, chargebacks, overtime, benefits and fees separately. Ask whether product advice, customer service, documented audits or employee training affects the employer’s job level and raise review. Do not treat a possible commission as guaranteed pay. Ask which paid training leads from routine transactions or copied counts to supervised product advice or a reviewed audit finding, and who evaluates that work."
+    },
+    {
+      "id": "education",
+      "question": "How can I compare education with paid training?",
+      "answer": "Use the same five-year starting point for both paths. Add wages and loan proceeds separately, subtract tuition after grants, living and travel costs and actual loan payments, and show remaining debt. Include paid weeks and tax and interest assumptions. Borrowed money is financing, not earnings."
+    },
+    {
+      "id": "license",
+      "question": "Does every loss prevention specialist need a security license?",
+      "answer": "A title alone does not answer that question. California and New York describe requirements for defined security roles; whether a particular job falls into a regulated category depends on its actual duties and employment arrangement. Check with the employer and relevant state agency."
+    },
+    {
+      "id": "variance",
+      "question": "Does an inventory difference prove theft?",
+      "answer": "No. A difference between a stock report and count note is a question for an authorized review. Missing entries, timing or other record issues may require examination; the simulated exercise does not establish the cause or authorize an investigation."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI help with in 2026?",
+      "answer": "An approved tool could help summarize a public guide or flag a missing field in a simulated note. A person must check the underlying evidence and employer policy. AI cannot establish a discrepancy’s cause, decide a price or authorize an investigation; do not upload sensitive records to an unapproved service."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and national wages",
+      "links": [
+        {
+          "label": "O*NET loss prevention",
+          "href": "https://www.onetonline.org/link/details/33-9099.02",
+          "note": "Specialist duties."
+        },
+        {
+          "label": "O*NET loss-prevention wage display",
+          "href": "https://www.onetonline.org/link/localwages/33-9099.02",
+          "note": "Broad protective-service group, not specialist-specific."
+        },
+        {
+          "label": "O*NET retail sales wages",
+          "href": "https://www.onetonline.org/link/localwages/41-2031.00",
+          "note": "May 2025 national employee percentiles."
+        },
+        {
+          "label": "BLS retail sales workers",
+          "href": "https://www.bls.gov/ooh/sales/retail-sales-workers.htm",
+          "note": "Compensation and training."
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Employee wage scope."
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "State examples",
+      "links": [
+        {
+          "label": "California BSIS fact sheet",
+          "href": "https://www.bsis.ca.gov/forms_pubs/ppso_fact",
+          "note": "Defined proprietary security officer."
+        },
+        {
+          "label": "New York DOS training",
+          "href": "https://dos.ny.gov/security-guard-training-requirements",
+          "note": "Covered activities and exemptions."
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "title": "Public examples",
+      "links": [
+        {
+          "label": "NYSED/CUNY Retail CareerKit",
+          "href": "https://www.cuny.edu/wp-content/uploads/sites/4/page-assets/academics/academic-programs/model-programs/cuny-college-transition-programs/adult-literacy/cuny-careerkit-for-hse-esl-learners/8-RE-CUNY-CK2018-U1-F.pdf#page=8",
+          "note": "2018, PDF page 8 / printed page 14; retail career context."
+        },
+        {
+          "label": "GAO inventory research",
+          "href": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-01-763G/pdf/GAOREPORTS-GAO-01-763G.pdf#page=47",
+          "note": "2001, PDF page 47 / printed page 46; variance research and management review."
+        },
+        {
+          "label": "NIST price verification",
+          "href": "https://www.nist.gov/pml/owm/faqs/price-verification-faqs",
+          "note": "Displayed and checkout price; procedure scope."
+        }
+      ]
+    }
+  ]
+}

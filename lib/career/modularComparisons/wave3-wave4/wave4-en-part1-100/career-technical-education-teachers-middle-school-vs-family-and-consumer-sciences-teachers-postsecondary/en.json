@@ -1,0 +1,589 @@
+{
+  "pairId": "career-technical-education-teachers-middle-school-vs-family-and-consumer-sciences-teachers-postsecondary",
+  "locale": "en",
+  "title": "Middle School CTE Teachers vs. College FCS Teachers: Introduce a Skill or Teach It in Depth?",
+  "shortTitle": "Middle School CTE Teachers vs. College FCS Teachers",
+  "description": "Compare middle school CTE and college family and consumer sciences teaching by learners, pay and credentials.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A middle-school class is learning how to read a sample food label during a career exploration unit. At a college, a family and consumer sciences instructor uses the same public table to assess how adult learners explain serving sizes and daily values. Both teachers plan, explain and assess. Their students, course expectations, classroom supports and hiring pathways differ, so the useful question is not simply which age group you prefer.\n\nMiddle-school career and technical education teachers introduce occupational and technical content in a school setting. Postsecondary family and consumer sciences teachers teach college-level subjects that can include nutrition, family studies, consumer topics or human development. Some positions also involve research or service. A food-label lesson is one possible shared example, not the entire scope of either occupation. Ask what courses, learners, facilities and responsibilities a specific employer assigns.\n\nFermatMind's occupational interest vectors rank the activities as Holland SCA for the first role and Holland SIA for the second. The separately published O*NET interest codes are S and SI; a shorter published code is not missing data to be filled in. Interest codes describe occupational activities, not an individual teacher's competence, credentials or hiring prospects. Both teachers can design questions and assess learning; no single assessment task belongs exclusively to one level.\n",
+    "roleA": {
+      "badgeTitle": "Middle-school CTE teacher",
+      "riasecLabel": "Holland SCA",
+      "aliases": "Career and technical education teacher",
+      "keywords": "Middle school, skills, classroom"
+    },
+    "roleB": {
+      "badgeTitle": "College FCS teacher",
+      "riasecLabel": "Holland SIA",
+      "aliases": "Family and consumer sciences instructor",
+      "keywords": "College, assessment, family studies"
+    },
+    "interviewBoundaryTitle": "Who are the learners?",
+    "interviewBoundaryQuestions": [
+      "What course, students and materials does this position cover?",
+      "Which credentials and assigned academic duties apply?"
+    ],
+    "riasecBoundaryNote": "These three-letter labels summarize the top three dimensions of FermatMind’s occupational vectors; the separately published O*NET codes may contain fewer letters. Interests do not establish competence, credentials or permission."
+  },
+  "topology": {
+    "title": "One FDA table, two teaching notes",
+    "summary": "Two teachers adapt the same sample data for different learners and send paper questions for review.",
+    "ariaLabel": "Teaching note handoff",
+    "leftZoneTitle": "Middle-school CTE",
+    "leftSteps": [
+      {
+        "title": "Identify",
+        "detail": "Read the FDA serving-size example."
+      },
+      {
+        "title": "Design",
+        "detail": "Draft a numeracy question for middle-school learners."
+      },
+      {
+        "title": "Review",
+        "detail": "Send the paper question and missing class inputs to Lee."
+      }
+    ],
+    "centerZoneTitle": "Shared source",
+    "upperBridge": {
+      "title": "Food label",
+      "line1": "Both notes cite the same sample lasagna table.",
+      "line2": "The sample is not a real student meal."
+    },
+    "lowerBridge": {
+      "title": "Review",
+      "line1": "Lee approves paper notes; each teacher corrects their own.",
+      "line2": "No real lesson or personal advice is authorized."
+    },
+    "rightZoneTitle": "Postsecondary FCS",
+    "rightSteps": [
+      {
+        "title": "Identify",
+        "detail": "Read sodium values in the same FDA example."
+      },
+      {
+        "title": "Design",
+        "detail": "Draft a college assessment question."
+      },
+      {
+        "title": "Review",
+        "detail": "Return the paper note and missing course requirements."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Both positions can use a rubric, explain a concept more than once and adapt to learners. A middle-school teacher may need to align a short activity with school policy and student readiness. A college instructor may need to connect an assessment to a course outcome and departmental expectations. Ask how much planning time, lab support, grading and mentoring the job includes instead of inferring those duties from the title.",
+    "roleAColumn": "Middle-school CTE",
+    "roleBColumn": "Postsecondary FCS",
+    "expandButtonLabel": "Show entry and training, working cost and credentials",
+    "collapseButtonLabel": "Hide entry and training, working cost and credentials",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main output",
+        "roleA": "Age-appropriate career or technical lessons, student feedback and classroom records.",
+        "roleB": "College-level family and consumer sciences instruction, assessment and assigned academic work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Learners",
+        "roleA": "Middle-school students with varying prior knowledge and support needs.",
+        "roleB": "Postsecondary learners in courses or programs with institution-specific expectations.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "A lesson plan, assessment rubric and learning management system; an FCS lesson may use the FDA Nutrition Facts Label when it fits the curriculum.",
+        "roleB": "A course syllabus, assessment rubric and learning management system; the O*NET task list can help identify teaching and assessment work, and the FDA Nutrition Facts Label may support a relevant FCS lesson.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "People",
+        "roleA": "Students, families, school staff and administrators.",
+        "roleB": "Students, department colleagues, academic support staff and, in some roles, research partners.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Assessment",
+        "roleA": "Adjust a task to learner readiness and school requirements.",
+        "roleB": "Assess course outcomes at the required level; teaching and assessment also occur in K–12.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Entry and training",
+        "roleA": "Public-school authorization depends on state and assignment; California and Washington have CTE pathways.",
+        "roleB": "Degree, subject experience and other requirements depend on institution and appointment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Working cost",
+        "roleA": "School-district classrooms and some supervised program facilities require materials setup, student management and family communication; interruptions can displace preparation time.",
+        "roleB": "University or community-college classrooms and assigned teaching facilities bring grading and student support alongside course preparation and any research or service in the appointment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Credentials",
+        "roleA": "California CTC offers a Designated Subjects CTE credential; Washington OSPI describes Plan 1 and Plan 2 routes. Plan 1 includes FCS, while Plan 2 does not grant the FCS Education endorsement. Check the authorization for the actual school assignment.",
+        "roleB": "Do not assume every college FCS instructor needs the same K–12 teaching credential.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One source, two teaching notes",
+    "summary": "An invented curriculum coordinator receives one request to make instructional material from the FDA's sample food-label table. Middle-school CTE teacher Ana drafts an age-appropriate numeracy question and sends it with the source reference to postsecondary FCS instructor Ben. Ben returns a separate assessment question that compares sodium amounts and percentages, along with the missing course requirements. Coordinator Morgan Lee reviews the two paper notes. The sample table is not a real student's meal or individual dietary advice.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "Lee may close the simulated handoff when both notes identify the same FDA table, Ana's question and Ben's response are recorded, missing learner and course information remains visible and a next reviewer is named. Ana and Ben correct their own notes; Lee approves the paper handoff. A source reference does not approve a real lesson or establish what an individual should eat. Conflicting values or missing course requirements remain open for correction and escalation.",
+    "triggerCaveat": "This invented handoff authorizes no real lesson or dietary advice.",
+    "rows": [
+      {
+        "stage": "Middle-school note",
+        "roleLabel": "CTE teacher",
+        "tone": "roleA",
+        "verifiedFacts": "Ana uses the FDA sample to prepare a numeracy question.",
+        "openGaps": "Current learner readiness and course requirements are unknown.",
+        "actionAndApproval": "Ana sends the paper question for review and corrects her own note."
+      },
+      {
+        "stage": "College note",
+        "roleLabel": "FCS instructor",
+        "tone": "roleB",
+        "verifiedFacts": "Ben uses the same table to compare sodium amounts and percentages.",
+        "openGaps": "The actual course outcome and assessment requirements are unknown.",
+        "actionAndApproval": "Ben returns a separate question and corrects his own note."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review or escalate the paper notes",
+    "recoveryAcceptanceCriteria": "Lee may close the simulated handoff when both notes identify the same FDA table, Ana's question and Ben's response are recorded, missing learner and course information remains visible and a next reviewer is named. Ana and Ben correct their own notes; Lee approves the paper handoff. A source reference does not approve a real lesson or establish what an individual should eat. Conflicting values or missing course requirements remain open for correction and escalation.",
+    "defenseLayerNote": "A real school or college uses its own approved curriculum, accessibility supports, safety practices and instructor-review process. The FDA example is useful for checking serving-size arithmetic, but it cannot establish a particular student's needs. The five-minute exercise below uses only a public sample table and paper notes; it does not involve food preparation, health records or a real class."
+  },
+  "payAndCerts": {
+    "title": "Pay, credentials and state pathways",
+    "summary": "Compare national employee wages and the actual teaching assignment.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS annual 10th, 25th, median, 75th and 90th percentiles for middle-school career and technical education teachers are $49,200, $58,690, $65,030, $79,990 and $101,890. Postsecondary family and consumer sciences teachers have corresponding national figures of $47,830, $57,410, $75,870, $99,320 and $130,790. The college category's 10th percentile is below the middle-school category's 10th percentile, while its median is higher. The distributions overlap across institutions, appointment types and experience; they do not predict a particular starting salary.\n\nOEWS measures gross straight-time wages of wage and salary workers, excluding self-employed people, overtime and shift differentials. Certain production bonuses and commissions are included; nonproduction bonuses are excluded. Benefits are not the quoted wage. School and college offers may differ in contract length, paid preparation, summer work, course load and benefits. Compare written annual compensation for comparable paid periods; do not assume that an annual figure represents identical months, workload or job security.\n\nFor illustration, suppose a paid CTE teacher earns $55,000 each year for five years: $275,000 before tax. A future college instructor has one year with no wages and $15,000 net tuition paid from savings, followed by four years at $70,000: $280,000 in wages less $15,000 equals a simplified $265,000 difference between gross wages and cash tuition, not after-tax income; calculate taxes separately. This assumes no loan, interest, outside income or later pay changes. Real funding, contract lengths and entry dates differ; compare actual offers and net education costs.",
+    "certs": [
+      {
+        "name": "Education and appointment",
+        "officialScope": "BLS says career and technical education teachers typically need at least a bachelor's degree and work experience in the subject, while public-school positions may require a state-issued teaching certificate or license. Routes vary by state and assignment. College FCS hiring depends on the institution and subject; BLS describes postsecondary teachers generally as needing a PhD at four-year institutions, with a master's degree sometimes sufficient at community colleges. These are general patterns, not a guarantee for a particular FCS opening. Ask each employer about degree field, teaching experience, workload and research or service expectations.",
+        "workplaceBoundary": "A general pathway does not decide an individual appointment.",
+        "verificationTips": "Ask the school or college about the actual role.",
+        "officialLinks": [
+          {
+            "label": "BLS CTE teachers",
+            "href": "https://www.bls.gov/ooh/education-training-and-library/career-and-technical-education-teachers.htm"
+          },
+          {
+            "label": "BLS postsecondary teachers",
+            "href": "https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm"
+          }
+        ]
+      },
+      {
+        "name": "California CTE",
+        "officialScope": "California's Commission on Teacher Credentialing describes a designated-subject CTE pathway based on specified industry experience and a high-school diploma, with credential requirements and sector-specific authorization. Other California teaching credentials may authorize particular CTE assignments under different conditions. This is a state pathway for designated K–12 and adult CTE instruction, not a blanket statement that all college FCS instructors need the same credential. Check the actual course and authorization with the school and commission.",
+        "workplaceBoundary": "A designated-subject CTE pathway is not a blanket college credential.",
+        "verificationTips": "Check the course and authorization with CTC.",
+        "officialLinks": [
+          {
+            "label": "California CTC pathway",
+            "href": "https://www.ctc.ca.gov/aspiring-educators/roadmap-to-teaching/quick-facts/cte/"
+          }
+        ]
+      },
+      {
+        "name": "Washington CTE",
+        "officialScope": "Washington's Office of Superintendent of Public Instruction describes university and business-and-industry routes to an initial CTE teacher certificate, with requirements tied to the vocational area. A Washington district's assignment and the applicant's experience matter. These two states illustrate different CTE routes; they do not establish a universal rule for private schools or college appointments. Ask the state agency and employer about the specific course, grade level and documentation before paying for a program.",
+        "workplaceBoundary": "Requirements depend on the actual CTE assignment.",
+        "verificationTips": "Check the grade, subject and applicant experience.",
+        "officialLinks": [
+          {
+            "label": "Washington OSPI CTE certificate",
+            "href": "https://ospi.k12.wa.us/certification/first-time-certification/cte-teacher"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the appointment",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Students",
+        "question": "Which learners, courses and materials are assigned?"
+      },
+      {
+        "label": "Credentials",
+        "question": "What authorization or degree does this role require?"
+      },
+      {
+        "label": "Time",
+        "question": "How are preparation, grading and benefits handled?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two teaching portfolios",
+    "summary": "Use public sources and invented learners. Do not collect health records, prepare food or present a sample as personal advice. Cite the source and mark missing course and learner information; the portfolio does not replace a school-approved lesson, credential or institutional appointment.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Middle-school CTE",
+        "badge": "Middle school",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's middle-school CTE teacher Tasks. Create a one-page lesson-planning map that cites one planning task, one assessment task and one communication task. Add a question about classroom materials and age-appropriate supports."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Washington OSPI's CTE teacher page describes an initial certificate after either Plan 1 university preparation or Plan 2 business-and-industry preparation, with required experience for the requested vocational code. Its Plan 1 includes Family and Consumer Sciences; the right route depends on the assignment. Use this source note and California CTC's CTE credential information. Prepare a source-cited comparison of each agency and the named route, with the proposed subject, grade and applicant experience marked unknown. Ask each agency which authorization a real assignment needs."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read FDA's Nutrition Facts Label page section on added and total sugars. Draft an invented teacher note explaining the relationship shown in the agency's yogurt example, cite the relevant section and write one question for a supervisor about adapting it for a middle-school class. Do not ask for or infer a student's diet."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read BLS's career and technical education teacher career guide. Make a source-cited interview sheet about paid planning time, school schedule, subject experience, materials and credential support. Separate BLS's general description from terms that only an employer can provide."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Postsecondary FCS",
+        "badge": "College",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's postsecondary FCS teacher Tasks. Map one teaching task, one assessment task and one scholarly or program task listed in the source; mark which duties an invented appointment has not specified. Do not assume research is required in every job."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read BLS's postsecondary teacher career guide. Create a source-cited comparison of general four-year and community-college education pathways, noting that subject and institution requirements differ. List two questions for a specific FCS department and mark its actual hiring requirements unknown."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read FDA's Nutrition Facts Label page section on added and total sugars. Draft a short assessment question using the agency's yogurt example, give a source-cited answer and identify one potential misconception about included added sugars. This is not personal dietary advice or a real course assessment."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the O*NET FCS wage table and BLS postsecondary guide to prepare a written-offer comparison card with contract length, course load, paid preparation, research or service duties and benefits. State that a national percentile is not an individual offer; leave employer-specific terms unknown."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare teaching work and conditions",
+    "summary": "Middle-school CTE can introduce several career areas or teach a specific approved subject, depending on the school. The teacher plans activities for young learners, manages materials and behavior, checks progress and communicates with families and colleagues. Ask how equipment is supplied, how much preparation time is scheduled, whether classes share a room and what support is available for accessibility or student safety. A short classroom activity may require substantial preparation and follow-up.\n\nPostsecondary FCS instruction varies by institution and program. One appointment may focus on teaching and advising; another may combine courses with scholarly work, laboratory supervision or service. A community college and a research university can have different degree requirements, contract terms and workloads. Ask how many courses and students are assigned, whether grading or lab assistance is available, whether the position is full time or per course, and how research or service is evaluated. Do not assume every FCS instructor teaches nutrition or has the same route to promotion.\n\nA middle-school CTE teacher can bring instructional design and student feedback skills to a college role, then acquire the subject depth or degree required for a specific appointment. A college instructor can bring disciplinary knowledge to a school position, then meet the state and district requirements for that assignment and adapt instruction for younger learners. A completed degree or a teaching title does not automatically transfer authorization. Compare the time, paid work and expense of each route before making a change.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Learner readiness",
+        "summary": "Adapt a question for younger learners.",
+        "interviewQuestions": [
+          "How is readiness assessed?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Course assessment",
+        "summary": "Connect an assessment to a course outcome.",
+        "interviewQuestions": [
+          "Who reviews assessment criteria?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Classroom planning",
+        "summary": "Prepare materials and supports.",
+        "interviewQuestions": [
+          "What preparation time is paid?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Subject depth",
+        "summary": "Explain the basis for an assessment.",
+        "interviewQuestions": [
+          "What subject expertise is required?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "School setting",
+        "summary": "Ask about materials and class support.",
+        "interviewQuestions": [
+          "What classroom support is available?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Appointment",
+        "summary": "Ask about course load and academic duties.",
+        "interviewQuestions": [
+          "Are research and service assigned?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "State credential",
+        "summary": "Check the subject and grade authorization.",
+        "interviewQuestions": [
+          "Which credential applies?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "College requirements",
+        "summary": "Check the actual institution and degree.",
+        "interviewQuestions": [
+          "What does the department require?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews the course and materials?"
+    ],
+    "crossTrackNote": "A paper example does not authorize a lesson or personal advice.",
+    "offlinePrintHint": "Bring these questions to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Make two lessons from one FDA table",
+    "summary": "Choose one track and spend five minutes. Read the FDA serving-information example and the relevant O*NET task. This is a paper exercise, not individual dietary advice.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "FDA Nutrition Facts Label: serving information",
+        "href": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label",
+        "note": "Read section 1, including the sample lasagna example table."
+      },
+      {
+        "label": "Middle-school CTE tasks",
+        "href": "https://www.onetonline.org/link/details/25-2023.00",
+        "note": "Read the teacher task description."
+      },
+      {
+        "label": "Postsecondary FCS tasks",
+        "href": "https://www.onetonline.org/link/details/25-1192.00",
+        "note": "Read the instructor task description."
+      }
+    ],
+    "factSummary": "An invented curriculum lead Morgan Lee asks each teacher for a separate note on the FDA sample table. Lee approves the notes; each assigned teacher corrects their own. No real class, food preparation, health record or individual advice is authorized.",
+    "taskA": {
+      "title": "Track A · Middle-school numeracy",
+      "instruction": "Ask one middle-school question using one and two cups, state their calorie values and address Lee. Explain why serving size is not a recommendation and name two current class inputs needed before use."
+    },
+    "taskB": {
+      "title": "Track B · College assessment",
+      "instruction": "Ask a college question comparing sodium amounts and daily values for one and two servings. State the four figures, identify two missing course inputs, distinguish approval from correction and explain the personal-needs limit."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite FDA, the document title and section 1 Example table; name the sample food, give two missing current inputs and avoid individual advice.",
+      "Track A: Write a middle-school numeracy question, give cup and calorie values, address Lee and explain that serving size is not a recommendation.",
+      "Track B: Write a college assessment question, give both sodium amounts and daily values, distinguish approval from correction and state the individual-needs limit."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: Using the FDA's “How to Understand and Use the Nutrition Facts Label,” section 1 Example table for sample lasagna, I would ask middle-school students: “If one cup has 280 Calories, how many Calories are in two cups?” The table gives one cup as 280 and two cups as 560 Calories. A serving size is a label reference, not an instruction about how much a student should eat. I need the current learning objective and students' prior numeracy knowledge. Missing or conflicting information stays open for Lee; this gives no individual dietary advice.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "For a postsecondary assessment using the FDA's “How to Understand and Use the Nutrition Facts Label,” section 1 Example table for sample lasagna, I would ask: “Compare the sodium amount and % Daily Value for one serving and two servings.” The table gives 850 mg and 37% for one, and 1,700 mg and 74% for two. I need the current course outcome and assessment requirements. Morgan Lee approves the paper note; the assigned instructor corrects it. The sample cannot establish an individual's dietary needs. Missing or conflicting information stays open for Lee; no personal advice is given."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Middle School CTE Teachers",
+        "href": "/en/career/jobs/career-technical-education-teachers-middle-school"
+      },
+      {
+        "label": "College FCS Teachers",
+        "href": "/en/career/jobs/family-and-consumer-sciences-teachers-postsecondary"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher national median?",
+      "answer": "May 2025 OEWS reports $65,030 for middle-school CTE teachers and $75,870 for postsecondary FCS teachers. These are national employee estimates across different institutions and experience levels, not starting offers."
+    },
+    {
+      "id": "2",
+      "question": "Do the wage distributions overlap?",
+      "answer": "Yes. The FCS 10th percentile is $47,830, below the middle-school CTE 10th percentile of $49,200, while the FCS median is higher. These are separate national distributions and do not determine the pay of an individual appointment."
+    },
+    {
+      "id": "3",
+      "question": "Are overtime and bonuses included?",
+      "answer": "OEWS measures gross straight-time employee wages and excludes overtime, shift differentials and self-employment. Certain production bonuses and commissions are included; nonproduction bonuses are excluded. Ask how the offer treats summer work, additional courses, benefits and unpaid preparation."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare offers and advancement?",
+      "answer": "Compare written pay over comparable contract periods and list course load, paid preparation, benefits, additional classes and materials separately. Ask whether degree level, verified industry experience, seniority, course responsibility, research or service affects salary grade, promotion or incentives. Routine records and grading matter; ask whether a new teacher can develop and deliver supervised lessons rather than only administer materials. A title or degree does not guarantee a particular pay step. BLS describes CTE school-year schedules and both full-time and part-time college appointments, but the actual pay formula comes from each written offer. Ask the school for the fixed contract amount and months, and whether summer work pays separately; ask the college whether this appointment pays an annual contract or per course, what load is guaranteed and whether extra courses receive separate pay. Verify benefits and unpaid preparation rather than assuming either structure."
+    },
+    {
+      "id": "5",
+      "question": "How should I estimate education costs?",
+      "answer": "Add assumed gross pay for paid months over five years and subtract net tuition, credential fees and borrowing costs. Compare taxes, benefits and unpaid preparation separately. Check whether an industry-based CTE route allows paid work during training and whether a graduate program offers funding; do not treat a national median as first-year income."
+    },
+    {
+      "id": "6",
+      "question": "Does a California or Washington CTE credential apply to every college instructor?",
+      "answer": "No. The cited state pathways concern specified CTE teaching assignments and authorizations. A postsecondary FCS employer sets requirements for its own appointment, subject to applicable rules; ask the institution and relevant agency about the actual role."
+    },
+    {
+      "id": "7",
+      "question": "Can AI do these jobs in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public document; this example does not establish that any employer uses the product. A summary may misread a serving size, invent a standard or propose a task that does not fit the learners. Teachers must verify sources, adapt the work and follow school or college policies; generated text cannot hold a credential, independently assess a learner or provide individual nutrition advice."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "Middle-school CTE tasks",
+          "href": "https://www.onetonline.org/link/details/25-2023.00"
+        },
+        {
+          "label": "Middle-school CTE wages",
+          "href": "https://www.onetonline.org/link/localwages/25-2023.00"
+        },
+        {
+          "label": "Postsecondary FCS tasks",
+          "href": "https://www.onetonline.org/link/details/25-1192.00"
+        },
+        {
+          "label": "Postsecondary FCS wages",
+          "href": "https://www.onetonline.org/link/localwages/25-1192.00"
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Federal and state sources",
+      "links": [
+        {
+          "label": "FDA Nutrition Facts Label",
+          "href": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"
+        },
+        {
+          "label": "California CTE pathway",
+          "href": "https://www.ctc.ca.gov/aspiring-educators/roadmap-to-teaching/quick-facts/cte/"
+        },
+        {
+          "label": "Washington CTE pathway",
+          "href": "https://ospi.k12.wa.us/certification/first-time-certification/cte-teacher"
+        },
+        {
+          "label": "BLS CTE teachers",
+          "href": "https://www.bls.gov/ooh/education-training-and-library/career-and-technical-education-teachers.htm"
+        },
+        {
+          "label": "BLS postsecondary teachers",
+          "href": "https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

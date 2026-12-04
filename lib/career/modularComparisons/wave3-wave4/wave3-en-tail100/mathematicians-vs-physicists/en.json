@@ -1,0 +1,560 @@
+{
+  "hero": {
+    "directAnswer": "Two colleagues bring a pendulum worksheet to a lab meeting. One checks whether doubling its length doubles the period, and the other asks what a timing discrepancy can tell them about the model. A mathematician may deliver a proof, counterexample or justified numerical bound. A physicist may deliver a prediction for stated conditions and compare it with a measurement. Both use math and code. The job choice is which claim you would rather defend and what evidence you want the next reviewer to see.",
+    "roleA": {
+      "badgeTitle": "Mathematician",
+      "riasecLabel": "Holland ICA",
+      "aliases": "Applied Mathematician, Research Mathematician",
+      "keywords": "Proof, numerical bounds, optimization"
+    },
+    "roleB": {
+      "badgeTitle": "Physicist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Research Physicist, Experimental Physicist",
+      "keywords": "Physical models, residuals, uncertainty"
+    },
+    "interviewBoundaryTitle": "Ask what makes a result complete",
+    "interviewBoundaryQuestions": [
+      "Do new hires write arguments, derive bounds, build algorithms or mainly implement an existing model?",
+      "What evidence would I be responsible for, and who controls access to instrumentation or source data?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interest patterns. Check your preparation with a work sample and the role's eligibility requirements with the employer."
+  },
+  "topology": {
+    "title": "Follow the claim from the model to the review",
+    "summary": "A research team can use one equation in two ways. One review checks an implication under stated assumptions. Another checks whether a prediction is consistent with a specified observation.",
+    "ariaLabel": "Two paths through a pendulum model",
+    "leftZoneTitle": "Mathematical argument",
+    "leftSteps": [
+      {
+        "title": "State the proposition",
+        "detail": "Define positive lengths and periods. Fix the constant across all cases in the comparison."
+      },
+      {
+        "title": "Derive the scaling",
+        "detail": "Compare two versions of the equation. Keep the step from a squared quantity to its positive square root explicit so a reviewer can locate the assumption."
+      },
+      {
+        "title": "Test the scope",
+        "detail": "Record the result, a counterexample to any stronger claim and the condition that limits the conclusion. Give a peer the algebra to replay."
+      }
+    ],
+    "centerZoneTitle": "Shared model and review question",
+    "upperBridge": {
+      "title": "Mathematical evidence",
+      "line1": "Model assumptions and a logical implication",
+      "line2": "Proof or counterexample for a peer"
+    },
+    "lowerBridge": {
+      "title": "Physical evidence",
+      "line1": "Prediction, measurement and comparison interval",
+      "line2": "Evidence memo for a research lead"
+    },
+    "rightZoneTitle": "Evidence from a physical system",
+    "rightSteps": [
+      {
+        "title": "Identify the source",
+        "detail": "Read the measurement row and its metadata before comparing a recorded period with the calculation."
+      },
+      {
+        "title": "Compare with the model",
+        "detail": "Keep units consistent and report the residual against the stated comparison rule. Preserve the meaning of the supplied uncertainty."
+      },
+      {
+        "title": "Review the discrepancy",
+        "detail": "Keep a calibration or condition gap open. Give the research lead the evidence and a proposed owner for checking the missing record."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Decide which work you want to own",
+    "summary": "Proof and measurement can sit in the same project. ",
+    "roleAColumn": "Mathematician",
+    "roleBColumn": "Physicist",
+    "expandButtonLabel": "Show work settings, entry route, and progression",
+    "collapseButtonLabel": "Hide work settings, entry route, and progression",
+    "rows": [
+      {
+        "id": "primary-output",
+        "dimension": "Primary output",
+        "roleA": "A statement with definitions and scope, plus a proof, counterexample or numerical result with an error bound. Applied work can include an algorithm and an account of when its assumptions describe the client's problem.",
+        "roleB": "A model or simulation with a defined physical regime, an observation with metadata and uncertainty, or a report that compares predictions with evidence. Some theorists specialize in developing predictions for other teams to test.",
+        "defaultVisible": true
+      },
+      {
+        "id": "frontline-tools-and-materials",
+        "dimension": "Frontline tools and materials",
+        "roleA": "LaTeX and annotated drafts carry arguments and cited lemmas. In formal work, Lean can check encoded proofs. In applied work, numerical notebooks can explore examples or benchmark approximations. Record definitions, solver settings and reproducible inputs.",
+        "roleB": "A Python notebook can fit or plot a physical model, preserve units and show residuals. Experimental teams can also work with calibration records and run manifests. Theoretical work may involve analytic calculations or simulation code without direct instrument access.",
+        "defaultVisible": true
+      },
+      {
+        "id": "day-to-day-friction",
+        "dimension": "Day-to-day friction",
+        "roleA": "You can spend days tracing a subtle condition through a proof and still have to revise the statement. In applied work, changing a stakeholder constraint can force a new formulation before an existing algorithm is useful.",
+        "roleB": "A suitable data set or instrument slot may set the calendar. Recording conditions, explaining a discrepant reading or rebuilding a simulation can take longer than writing the final result. ",
+        "defaultVisible": true
+      },
+      {
+        "id": "evidence-that-settles-the-task",
+        "dimension": "Evidence that settles the task",
+        "roleA": "A peer can locate every assumption, check the deductions or reproduce the asserted bound. Examples catch bugs and guide the proof. A well chosen counterexample can dispose of a universal statement within its purported scope.",
+        "roleB": "The report identifies the model version, observation source, uncertainty and comparison rule. If the result is sensitive to a range of conditions or limited by missing calibration evidence, the disposition records that limit for the next reviewer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "ownership-and-review",
+        "dimension": "Ownership and review",
+        "roleA": "The author owns what the claim says and can show which parts are established. A peer checks the reasoning. A product or research lead decides whether a supported result can be used for the intended decision.",
+        "roleB": "The author owns the evidence analysis. A data or instrument owner addresses provenance and condition gaps. The lead determines whether the work can support the claim, needs a further check or stays open.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-settings",
+        "dimension": "Work settings",
+        "roleA": "Academic mathematics can combine research, teaching and service. Other employers need applied methods and may use titles such as specialist or research scientist. Ask whether the team expects independent research or a decision for a client on a deadline.",
+        "roleB": "Physicists can work in universities, national labs or industry. Lab and observatory schedules can constrain experimental teams. Modeling teams may have different requirements for access and travel. Find out where the first assignment happens.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry-route",
+        "dimension": "Entry route",
+        "roleA": "A master's or doctoral degree is typical for mathematicians in private industry, while government hiring may have a different educational threshold. Ask for the degree, coursework and sample requirements of the role you actually want.",
+        "roleB": "Research and academic physicist jobs commonly require a PhD. Some employers hire bachelor's or master's graduates for adjacent work. Ask whether the position has independent research responsibility and whether a postdoctoral appointment is expected.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Progression",
+        "roleA": "A stronger file shows increasing ownership of the statement, choice of method and how a collaborator uses the result. ",
+        "roleB": "Show increasing ownership of data quality, modeling choices and review. Ask what evidence moved the last person to the next level.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A clean derivation meets a disputed observation",
+    "summary": "Consider a synthetic small-angle pendulum model and one reported period. A colleague claims doubling length doubles the period. Another asks why a recorded period differs from the prediction.",
+    "triggerLabel": "Review question: ",
+    "triggerBody": "Handle the scaling claim and the measurement comparison as distinct questions. Give both reviewers the same model identifier and preserve the sign convention for the residual.",
+    "triggerCaveat": "The supplied comparison interval has no specified coverage level. Use the packet's comparison rule and keep the calibration status visible.",
+    "rows": [
+      {
+        "stage": "Audit the implication",
+        "roleLabel": "Mathematician",
+        "tone": "roleA",
+        "verifiedFacts": "The model fixes the same positive coefficient at both positive lengths and treats the period as positive.",
+        "openGaps": "The claim has confused the scaling of the squared period with that of the period itself. The derivation also says nothing about the pendulum's calibration.",
+        "actionAndApproval": "Give the peer the positive-root step and an admissible pair of lengths. The peer checks the proof and the claim owner narrows the text before use."
+      },
+      {
+        "stage": "Audit the comparison",
+        "roleLabel": "Physicist",
+        "tone": "roleB",
+        "verifiedFacts": "The model prediction and the reported observation have the same units. Under the packet rule, the predicted period falls outside the observation interval.",
+        "openGaps": "The calibration field is empty. The comparison says that this row warrants review under the stated rule. It cannot establish a cause or settle the model over its full domain.",
+        "actionAndApproval": "Keep the source record visible, ask the data owner about the missing calibration record and let the research lead decide the status of the evidence."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close each review with an explicit disposition",
+    "recoveryAcceptanceCriteria": "The proof peer can reproduce the derivation and locate the scope. The research lead can trace the model and observation, reproduce the residual and find a named owner for the unresolved record. Keep a discrepant row open if the missing information matters for the claim.",
+    "defenseLayerNote": "A calculation can be exact within a model even when an observation challenges its application. Give the two conclusions separate lines in the decision memo."
+  },
+  "payAndCerts": {
+    "title": "Pay differences and years spent in training",
+    "summary": "Read the national wage groups alongside the type of offer you would actually accept. A funded doctorate, fixed-term appointment and industry job have different cash schedules.",
+    "salaryHeading": "May 2025 U.S. annual wage percentiles",
+    "salaryBody": "The mathematician wage at the 75th percentile exceeds the physicist wage at the 25th percentile, while the physicist median is higher. May 2025 national BLS OEWS annual P10, P25, P50, P75 and P90 for Mathematicians (15-2021) were $69,240, $88,570, $126,710, $157,020 and $195,190. Physicists (19-2012) were $82,110, $111,720, $172,250, $222,760 and $274,110. These are aligned in date, geography and annual dollars. The median gap across the two measured employee groups was $45,540. This range does not predict the pay difference between two actual offers. It does not separate graduate stipends, faculty work or specialized job tracks into salary bands. OEWS measures straight-time gross wages and excludes overtime premiums, shift differentials and employer benefits.\n\nCompare the pay arrangement before comparing numbers. A fellowship or assistantship letter may specify a stipend, tuition remission, fees, insurance and months of support. A postdoctoral appointment has a cash rate and an end date. An industry offer may show base pay, target bonus and equity with a vesting schedule. Check whether the signing or relocation amount is paid once, clawed back if you leave, or reimburses a cost. For a university offer, ask how many months it covers and what needs separate summer funding.\n\nWrite a five-year cash and debt schedule using the same dollar assumptions for both routes. Count guaranteed compensation, take-home costs you can verify, tuition net of written aid, mandatory fees, health coverage contributions and whether a gap between appointments would be paid. Keep professional progression conditional. For example, starting an independent role after a doctorate may depend on a review record and an opening in your field. Compare matched offers by metro, sector, level and expected hours. ",
+    "certs": [
+      {
+        "name": "Graduate preparation for research",
+        "officialScope": "Graduate degrees and subject-specific research experience are common hiring signals. The BLS distinguishes private-sector mathematician preparation from physics research and academic training.",
+        "workplaceBoundary": "A degree requirement depends on the role. Check the team's first assignment and whether the route includes a postdoctoral stage, sponsored work, or an expected publication record.",
+        "verificationTips": "Compare the posted minimum degree, funded years, advisor or manager and the type of research output the team reuses.",
+        "officialLinks": [
+          {
+            "label": "O*NET Mathematicians",
+            "href": "https://www.onetonline.org/link/summary/15-2021.00"
+          },
+          {
+            "label": "O*NET Physicists",
+            "href": "https://www.onetonline.org/link/summary/19-2012.00"
+          }
+        ]
+      },
+      {
+        "name": "Medical physics specialty licensure",
+        "officialScope": "New York requires licensure for professional medical physics titles and practice in scope. The Texas Medical Board issues licenses in named medical radiological physics specialties.",
+        "workplaceBoundary": "These two state samples concern defined medical physics practice. The lab and mathematical research work in this comparison does not entail those duties.",
+        "verificationTips": "If an offer lists a regulated medical specialty, use that state's current rules and have the employer name the authorized scope and supervision.",
+        "officialLinks": [
+          {
+            "label": "Texas Medical Board medical physicist license application",
+            "href": "https://www.tmb.texas.gov/apply-renew/other-permits-and-licenses/medical-physicist-license-application"
+          },
+          {
+            "label": "New York Education Department medical physics statute",
+            "href": "https://www.op.nysed.gov/professions/medical-physics/laws-rules-regulations/article-166"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about a real offer and its first review",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Guaranteed support",
+        "question": "Which pay, coverage and funded months appear in the appointment letter?"
+      },
+      {
+        "label": "First review",
+        "question": "What result or evidence would I present by my first review, and who owns the data or proof feedback?"
+      },
+      {
+        "label": "Transition",
+        "question": "What work tends to help people advance from this appointment into a permanent research or applied role?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Collect evidence of fit before applying",
+    "summary": "Pick a skill and a work condition you can test separately. Name the reviewer for the evidence and compare a specific week at each employer.",
+    "skillsHeading": "Evidence you can show",
+    "skillsOptions": [
+      {
+        "id": "audit-an-assumption",
+        "track": "roleA",
+        "label": "Audit an assumption",
+        "summary": "Find one condition a published derivation requires. Write what breaks if it is relaxed.",
+        "interviewQuestions": [
+          "How does the team review a change in a theorem or model assumption?"
+        ]
+      },
+      {
+        "id": "trace-a-measurement",
+        "track": "roleB",
+        "label": "Trace a measurement",
+        "summary": "Follow a public observation to its unit and instrument or method description. Keep the data citation and missing fields.",
+        "interviewQuestions": [
+          "Who owns calibration status and how does an analyst learn when it changes?"
+        ]
+      },
+      {
+        "id": "bound-a-numerical-answer",
+        "track": "roleA",
+        "label": "Bound a numerical answer",
+        "summary": "Bring a short notebook that compares an approximation against a known case and accounts for its error.",
+        "interviewQuestions": [
+          "Which parts of numerical work get independent reproduction here?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "long-revision-cycles",
+        "track": "roleA",
+        "label": "Long revision cycles",
+        "summary": "Ask about concentrated writing time and the mix of individual and collaborative work.",
+        "interviewQuestions": [
+          "How much of a normal week goes to proofs, software or reviewing other people's drafts?"
+        ]
+      },
+      {
+        "id": "time-and-access",
+        "track": "roleB",
+        "label": "Time and access",
+        "summary": "Identify any beam time, observatory slots or delays in receiving public or partner data.",
+        "interviewQuestions": [
+          "Who handles schedule and access constraints for a new researcher?"
+        ]
+      },
+      {
+        "id": "appointment-stability",
+        "track": "roleB",
+        "label": "Appointment stability",
+        "summary": "Find out whether the offer continues beyond a project or grant and how duties change when funding moves.",
+        "interviewQuestions": [
+          "What funding period and work location are guaranteed in writing?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What will I own by the end of the first funded term?"
+    ],
+    "crossTrackNote": "Search for actual deliverables. Two postings with a similar title can organize evidence and review very differently.",
+    "offlinePrintHint": "Bring a one-page result and two questions about the weekly schedule."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a claim and a period reading",
+    "summary": "Choose one track. Read for one minute, draft for three and check for one. This is a paper-only case with synthetic observations. The references explain proof checking and measurement uncertainty.",
+    "publicLinks": [
+      {
+        "label": "Theorem Proving in Lean 4",
+        "href": "https://leanprover.github.io/theorem_proving_in_lean4/Introduction/"
+      },
+      {
+        "label": "NIST Technical Note 1297 on measurement uncertainty",
+        "href": "https://www.nist.gov/pml/nist-technical-note-1297"
+      }
+    ],
+    "factSummary": "Model card P-25 gives T² = kL, where L is positive length, T is positive period and k = 4 s²/m stays fixed. Use the model within its stated idealized small-angle regime. A draft claims that doubling L doubles T. Track A may use L₁ = 0.25 m and L₂ = 0.50 m to test the claim. The assigned mathematics peer reviews the proof.\n\nFor L₁, the period record is 1.06 s with a supplied comparison half-width of 0.03 s. The rule is to flag a row when the prediction falls outside the inclusive observation interval. The residual is observed minus predicted. No statistical coverage level is given. The calibration field has no entry. The data owner can check the record and the research lead decides whether to keep the row open.",
+    "taskA": {
+      "title": "Review the scaling claim",
+      "instruction": "Write the positive-root scaling relationship and one admissible example. Name the assumption that has to hold across both model cases and who checks the proof."
+    },
+    "taskB": {
+      "title": "Review the observation",
+      "instruction": "Calculate the model prediction, residual and comparison interval. Apply the flag rule. Identify the missing source record and separate evidence follow-up from the disposition decision."
+    },
+    "rubricTitle": "Check what your result establishes",
+    "rubricPassRule": "Use both Common items and both items for your selected track.",
+    "rubricItems": [
+      "Common: Name P-25 and state which conclusion you reviewed.",
+      "Common: Preserve units and identify who receives the result.",
+      "Track A: Use positive periods and a constant coefficient.",
+      "Track A: Give an admissible counterexample or ratio proof.",
+      "Track B: Show the signed residual and inclusive interval.",
+      "Track B: Record the missing calibration and who decides the disposition."
+    ],
+    "sampleAnswerA": "For P-25, write T₁² = kL₁ and T₂² = kL₂. With the same positive k and L₂ = 2L₁, the squared-period ratio is 2. Both periods are positive, so T₂/T₁ = √2. At 0.25 m the period is 1.00 s and at 0.50 m it is √2 s, which refutes the proposed doubling under the model. Send the proof to the assigned mathematics peer and keep the same small-angle conditions in both cases.",
+    "sampleAnswerB": "For P-25 at 0.25 m, the positive model prediction is 1.00 s. The residual is +0.06 s and the observation interval is [1.03 s, 1.09 s]. Flag the row under the printed rule because the prediction is below that interval. Ask the data owner to locate the calibration record. The research lead should keep the row open pending review. The discrepancy and missing field do not identify a cause or determine the model's validity elsewhere.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "thirtyDayPlugin": {
+    "badge": "Portfolio practice",
+    "title": "Prepare one result another person can reproduce",
+    "summary": "Pair publicly documented inputs with a scoped result.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Proof and scope",
+        "badge": "Mathematics",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Pick an accessible statement. Write the domains, quantifiers and assumptions on one page so another person can find a valid test case."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draft a derivation in LaTeX or text and build a table of boundary cases. If using Lean, include the encoded statement and library version."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Ask a peer to change one condition and show where the proof must change. Record their objection and whether it modifies the conclusion."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Submit a revision with a short proof, claim scope, counterexample to a stronger version and enough context to reproduce a check."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Prediction and evidence",
+        "badge": "Physics",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Pick a simple published model and existing observations with a documented source. Record which variables have units and which data fields encode conditions."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a notebook or paper table with model predictions, observations and signed residuals. Save the exact data reference and the comparison rule."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Ask a peer to reproduce one flagged row. Identify any missing uncertainty or condition metadata instead of assigning it a value."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Submit the notebook or paper memo with a supported conclusion, its limits and one follow-up tied to a source or a named role."
+          }
+        ]
+      }
+    ]
+  },
+  "pairId": "mathematicians-vs-physicists",
+  "locale": "en",
+  "title": "Mathematician vs. Physicist: Would You Prove the Claim or Test the Prediction?",
+  "description": "Compare mathematics and physics careers by research output, training, U.S. pay and a five-minute paper exercise with a shared model.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "tools": {
+    "title": "Choose the tool for your next decision",
+    "summary": "Pick the action that fits where you are in the search.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "See how your investigative interests combine with other interests.",
+        "purposeHint": "Use before choosing what to sample."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Compare research independence, staffing and feedback conditions.",
+        "purposeHint": "Use after identifying actual employers."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Check adjacent computational and research occupations.",
+        "purposeHint": "Use to read a posting across disciplines."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Save one work sample question and one funding question.",
+        "purposeHint": "Use before an informational interview."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Mathematician",
+        "href": "/en/career/jobs/mathematicians"
+      },
+      {
+        "label": "Physicist",
+        "href": "/en/career/jobs/physicists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "do-mathematicians-and-physicists-both-use-proofs",
+      "question": "Do mathematicians and physicists both use proofs?",
+      "answer": "Yes. A theoretical physicist may derive a model consequence by proof, and an applied mathematician may use numerical data to judge a formulation. Compare the first work product the team needs. It could be a justified statement in a formal model, a physical prediction others can examine, or an evidence report testing its fit."
+    },
+    {
+      "id": "how-should-i-compare-pay-for-mathematics-and-physics",
+      "question": "How should I compare pay for mathematics and physics?",
+      "answer": "Start with guaranteed base and funded months, then separate incentives, tuition support and one-time assistance. Ask how compensation changes when an appointment ends or the next grade requires independent work. Pay attention if a role leaves little time for the research or quantitative work needed to advance. Compare annual cash, hours, benefits, debt and unpaid gaps for offers at matched sector, level and location. The national wage table is a reference point for employee pay."
+    },
+    {
+      "id": "can-i-switch-fields-after-an-undergraduate-degree",
+      "question": "Can I switch fields after an undergraduate degree?",
+      "answer": "Some coursework and computational practice carry over. A change into mathematics may require stronger proof preparation. A move into physics may require subject courses, modeling or evidence from a research group. Ask about prerequisites for the exact program or role and show a work sample in the new discipline before investing in a longer route."
+    },
+    {
+      "id": "does-a-physicist-need-a-state-license",
+      "question": "Does a physicist need a state license?",
+      "answer": "The answer follows the practice. New York and Texas regulate defined medical physics specialties. Eligibility depends on the state and specialty. Ordinary research postings have their own educational, workplace and supervisory requirements. Read the job description and the licensing source if clinical practice is part of the duties."
+    },
+    {
+      "id": "what-can-ai-help-with-in-2026",
+      "question": "What can AI help with in 2026?",
+      "answer": "A drafting assistant can suggest proof directions or help sketch an analysis notebook. A proof checker can validate a formal result in its encoded environment. Reviewers still check that the formal statement matches the intended claim and assumptions. In physics, a calculation or plot must trace to actual data, units and model scope, and uncertainty remains part of the review. A plausible draft cannot supply a missing observation."
+    },
+    {
+      "id": "which-path-involves-less-time-in-a-lab",
+      "question": "Which path involves less time in a lab?",
+      "answer": "Many mathematicians and theoretical physicists work at a desk for extended periods. Experimental physics roles depend more directly on test facilities, instruments or existing data, and may follow facility schedules. Ask who performs experiments, who reviews the data and whether the posting expects travel or irregular hours."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-pay",
+      "title": "Occupations and pay",
+      "links": [
+        {
+          "label": "O*NET Mathematicians",
+          "href": "https://www.onetonline.org/link/summary/15-2021.00"
+        },
+        {
+          "label": "O*NET Physicists",
+          "href": "https://www.onetonline.org/link/summary/19-2012.00"
+        },
+        {
+          "label": "May 2025 OEWS: Mathematicians",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=150000&measure=01&occupation=152021&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS: Physicists",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=190000&measure=01&occupation=192012&year=2025"
+        },
+        {
+          "label": "Federal Student Aid: Comparing financial aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    },
+    {
+      "id": "proof-computation-and-measurement",
+      "title": "Proof, computation and measurement",
+      "links": [
+        {
+          "label": "Theorem Proving in Lean 4",
+          "href": "https://leanprover.github.io/theorem_proving_in_lean4/Introduction/"
+        },
+        {
+          "label": "Lean proof checker and language reference",
+          "href": "https://lean-lang.org/doc/reference/latest/Introduction/"
+        },
+        {
+          "label": "NIST Technical Note 1297 on measurement uncertainty",
+          "href": "https://www.nist.gov/pml/nist-technical-note-1297"
+        },
+        {
+          "label": "NIST SI units",
+          "href": "https://www.nist.gov/pml/owm/metric-si/si-units"
+        },
+        {
+          "label": "Project Jupyter notebook documentation",
+          "href": "https://docs.jupyter.org/en/latest/"
+        },
+        {
+          "label": "NumPy user guide",
+          "href": "https://numpy.org/doc/stable/user/index.html"
+        }
+      ]
+    },
+    {
+      "id": "research-preparation-and-clinical-practice-scope",
+      "title": "Research preparation and clinical practice scope",
+      "links": [
+        {
+          "label": "Texas Medical Board medical physicist license application",
+          "href": "https://www.tmb.texas.gov/apply-renew/other-permits-and-licenses/medical-physicist-license-application"
+        },
+        {
+          "label": "New York Education Department medical physics statute",
+          "href": "https://www.op.nysed.gov/professions/medical-physics/laws-rules-regulations/article-166"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,645 @@
+{
+  "pairId": "light-truck-drivers-vs-refuse-and-recyclable-material-collectors",
+  "locale": "en",
+  "title": "Light Truck Drivers vs. Refuse and Recycling Collectors: Which Route Fits?",
+  "shortTitle": "Light Truck Drivers vs. Collection Workers",
+  "description": "Compare U.S. delivery and collection work, wage distributions, license rules, and a five-minute paper route exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A package arrives at an office park, while a recycling cart waits outside. The delivery driver checks the freight and its paperwork; the collector handles the cart and records a missed or problematic pickup. Both jobs put you on a route, but the object handed to the next person is different. Light truck drivers transport goods and may load, check shipping papers, obtain receipts and report vehicle or delivery problems. Refuse and recyclable material collectors pick up material from containers and transfer it for disposal or processing. O*NET says collectors may drive a truck; a specific opening may instead assign collection on a crew. Ask the employer which person drives, loads and handles the record. Do not infer the task from the word driver in a job title.",
+    "roleA": {
+      "badgeTitle": "Light truck driver",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Light truck driver",
+      "keywords": "Shipping papers, count, delivery, dispatch"
+    },
+    "roleB": {
+      "badgeTitle": "Refuse and recycling collector",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Refuse collector, sanitation laborer",
+      "keywords": "Cart, route, pickup, material, exception"
+    },
+    "interviewBoundaryTitle": "Who owns the next handoff?",
+    "interviewBoundaryQuestions": [
+      "Who records a freight count discrepancy and who decides what happens next?",
+      "Who reports a missed pickup, contacts the customer and decides when the crew returns?"
+    ],
+    "riasecBoundaryNote": "The FermatMind interest vectors produce Holland RCE for light truck drivers and RCI for collectors. The independent O*NET short code is RC for both. These are prompts to explore interests, not proof of driving skill, physical ability or eligibility. Bring a route description to an interview and ask: who resolves a count discrepancy, and who can authorize a return? For collection, ask who can mark a stop incomplete, who tells the resident or customer, and what evidence closes the follow-up."
+  },
+  "topology": {
+    "title": "Two routes, two records",
+    "summary": "A parcel or freight route starts with an assigned vehicle and load, shipping papers and a destination. A driver compares load and paperwork, follows dispatch instructions and documents delivery or an exception. A bill of lading supports a shipper-to-carrier handoff; it is not automatically a receiving signature. A separately authorized receiver and the employer's procedure decide what records customer receipt. If a carton count is wrong, record what is actually known and contact dispatch instead of changing the count to make the paperwork balance. A commercial collection route starts with sites, accepted materials and equipment assignments. A worker may empty containers into a truck, operate assigned equipment or drive if qualified and assigned. A municipal route adds service rules for residents. A public missed-pickup form is a resident report, not the crew's internal work order; it shows the customer-facing side of an exception. The organization determines how a complaint is checked, assigned and closed. EPA advises checking local acceptance rules rather than assuming every recycling program takes the same material.",
+    "ariaLabel": "Separate freight and collection handoffs",
+    "leftZoneTitle": "Freight",
+    "leftSteps": [
+      {
+        "title": "Check",
+        "detail": "Compare load and shipping papers."
+      },
+      {
+        "title": "Transport",
+        "detail": "Follow the assigned route."
+      },
+      {
+        "title": "Record",
+        "detail": "Report delivery or exception."
+      }
+    ],
+    "centerZoneTitle": "Same office park",
+    "upperBridge": {
+      "title": "Freight",
+      "line1": "Shipping papers",
+      "line2": "Carrier handoff"
+    },
+    "lowerBridge": {
+      "title": "Collection",
+      "line1": "Cart status",
+      "line2": "Route exception"
+    },
+    "rightZoneTitle": "Collection",
+    "rightSteps": [
+      {
+        "title": "Identify",
+        "detail": "Check assigned stop and material."
+      },
+      {
+        "title": "Collect",
+        "detail": "Work within the assigned route."
+      },
+      {
+        "title": "Report",
+        "detail": "Send exceptions to the lead."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "The work object and the next handoff shape each route. Ask for a full shift and a written assignment.",
+    "roleAColumn": "Light truck driver",
+    "roleBColumn": "Collection worker",
+    "expandButtonLabel": "Show 3 more rows",
+    "collapseButtonLabel": "Hide extra rows",
+    "rows": [
+      {
+        "id": "row-0",
+        "dimension": "Primary output",
+        "roleA": "Verified load information, delivery or pickup record, and exception for dispatch.",
+        "roleB": "Collection or stop exception and a handoff to the designated route lead.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-1",
+        "dimension": "Employers and routes",
+        "roleA": "Delivery, freight and businesses moving goods; check who loads and who waits at receiving docks.",
+        "roleB": "Municipal services and contractors collecting residential or commercial waste; check crew and material assignments.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Tools and materials",
+        "roleA": "Shipping papers, bill of lading, parcel count, vehicle checks and delivery records.",
+        "roleB": "Route sheet, carts, collection equipment and a record for a missed or unsafe stop.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Authority",
+        "roleA": "Carrier handoff does not itself establish recipient acceptance; dispatch resolves a discrepancy under company procedure.",
+        "roleB": "Worker reports the facts; the authorized lead decides customer contact and return under the service agreement.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Conditions and tradeoffs",
+        "roleA": "Road time, lifting and delivery windows can compete with waiting at docks; ask how delays affect paid hours.",
+        "roleB": "Outdoor stops, traffic near trucks and repeated handling are relevant; ask about assigned duties, protective equipment and crew communication.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Entry",
+        "roleA": "BLS lists high school diploma or equivalent and short-term on-the-job training for this occupation. A job may add vehicle and driving requirements.",
+        "roleB": "BLS lists no formal educational credential and short-term on-the-job training; check actual duties and employer screening.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-6",
+        "dimension": "License",
+        "roleA": "Identify the actual vehicle, ratings and use before determining the state class; the O*NET occupation's GVW boundary is not a CDL GVWR test.",
+        "roleB": "A collector who does not drive has different licensing needs from a person assigned a collection truck. Check the vehicle and state rules.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Cycle and switching",
+        "roleA": "Retail, warehouse and local delivery assignments can have different stop patterns; a redacted exception log helps show a move into route operations.",
+        "roleB": "Municipal and commercial contracts set different service conditions; a redacted route record can support a move toward freight if vehicle qualifications are met.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two exceptions at the same site",
+    "summary": "At a simulated office park the freight paperwork says three cartons, but the carrier sees only two. The carrier records the discrepancy, holds the unverified item as unresolved and asks dispatch for instructions. At a separate stop, the collection worker observes mixed material in a cardboard cart. In this exercise only, the site agreement excludes that mixture. The worker records the condition and informs the route lead; the lead contacts the site and schedules follow-up after the material is separated. Neither worker signs for the other operation. Restart requires the designated lead's direction and a record of the corrected condition, not merely a note saying “resolved.”",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "A freight count is short and a separate cardboard cart contains mixed material.",
+    "triggerCaveat": "These are synthetic observations and assigned roles for this paper example.",
+    "rows": [
+      {
+        "stage": "Freight",
+        "roleLabel": "Driver and dispatch",
+        "tone": "roleA",
+        "verifiedFacts": "Two cartons observed; paperwork lists three.",
+        "openGaps": "Location of the third carton.",
+        "actionAndApproval": "Driver records discrepancy; dispatch decides the freight disposition."
+      },
+      {
+        "stage": "Collection",
+        "roleLabel": "Collector and route lead",
+        "tone": "roleB",
+        "verifiedFacts": "Mixed material is observed; the sample agreement excludes the mixture.",
+        "openGaps": "When the site will separate it.",
+        "actionAndApproval": "Collector reports the condition; lead contacts the site and decides the return."
+      },
+      {
+        "stage": "Close",
+        "roleLabel": "Assigned lead",
+        "tone": "roleB",
+        "verifiedFacts": "The condition is documented.",
+        "openGaps": "Evidence of separation and authorized return.",
+        "actionAndApproval": "Lead records the corrected condition and instructs the crew before a return."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close only with evidence",
+    "recoveryAcceptanceCriteria": "Record the corrected condition, responsible lead and authorized return. Freight remains independently open until dispatch resolves its count.",
+    "defenseLayerNote": "Do not make a carrier handoff stand in for customer receipt or a resident report stand in for the crew record."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "Here is a transparent illustration, not a forecast. Assume both routes start immediately, each provides 2,000 paid straight-time hours every year, no increases, no overtime, no borrowing, and no living costs in this calculation. Route A pays $21 per hour, with $500 up-front training and license costs: 5 × 2,000 × $21 − $500 = $209,500 gross cash after those costs. Route B pays $23 per hour, with $1,500 in up-front training and license costs: 5 × 2,000 × $23 − $1,500 = $228,500. The $19,000 difference follows the assumptions, not a wage guarantee. Taxes, benefits, inflation, borrowing and time off are excluded. If B starts three months later and loses 500 paid hours in year one, subtract $11,500 from B, leaving $217,000 and a $7,500 difference. Replace each assumption with the actual written offer.",
+    "salaryHeading": "Read the distribution, then price your offer",
+    "salaryBody": "The two national May 2025 BLS OEWS occupations overlap substantially: a light truck driver's 90th percentile exceeds the collector 90th percentile, while the collector median exceeds the driver's median. At the 10th, 25th, 50th, 75th and 90th percentiles respectively, annual figures were $30,800, $37,270, $44,860, $52,310 and $80,310 for light truck drivers; the collector figures were $33,590, $39,080, $49,690, $62,020 and $75,900. These are two exact SOC occupations in the same national period and units, so their medians differ by $4,830; that difference is descriptive, not a predicted raise from changing jobs. OEWS covers surveyed wage and salary employees, reports straight-time gross wages, and excludes overtime premium pay and benefits. California and Texas driver medians were $46,790 and $42,500; verified matching collector state rows are not included, so those cannot support a state-level comparison.\n\nAn offer may specify hourly or other guaranteed base pay, paid hours, overtime rules, shift premiums and benefits separately. Route length, loading, waiting time, holiday work and training may affect actual paid time under the offer and relevant law. BLS figures are not a quote for either employer. For federal overtime, covered nonexempt workers generally receive at least one and one-half times the regular rate after 40 hours in a workweek; first establish whether an exemption applies. A 2× premium requires its own agreement or legal basis.\n\nFor a same-city comparison, put guaranteed cash, realistic paid weeks and hours on the same basis, then list health and retirement contributions, unpaid costs and any conditional premiums separately. Ask whether the first assignment includes substantive load reconciliation or route exception work, rather than only repetitive support. Check whether a change in driving assignment, equipment qualification or lead responsibility is recognized in the employer's written grade or pay policy. This shows what to verify without assuming any credential automatically raises pay.",
+    "certs": [
+      {
+        "name": "Vehicle license class",
+        "officialScope": "Start with vehicle and use, not the occupation's name. The federal CDL framework considers vehicle or combination ratings, passenger design and hazardous-material use. California's commercial Class A includes qualifying combinations with a GCWR of at least 26,001 pounds and a towed GVWR above 10,000 pounds. Its commercial Class B includes a single vehicle above 26,000 pounds GVWR, specified towing combinations, and a three-axle vehicle weighing over 6,000 pounds. Texas lists CDL Class A for the qualifying combination and Class B for a single vehicle at least 26,001 pounds GVWR or specified towing. Its Class C CDL includes smaller vehicles meeting specified passenger or placarded hazardous-material conditions. Texas also lists noncommercial classes separately. Check all relevant state conditions and exemptions for the exact assignment.",
+        "workplaceBoundary": "Confirm who drives and the particular vehicle, cargo and state.",
+        "verificationTips": "Use the state classification and check all exemptions.",
+        "officialLinks": [
+          {
+            "label": "Federal CDL classes",
+            "href": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/drivers",
+            "note": "Vehicle and use"
+          },
+          {
+            "label": "California commercial classes",
+            "href": "https://qr.dmv.ca.gov/portal/driver-licenses-identification-cards/commercial-driver-licenses-cdl/commercial-driver-license-classes-certifications/",
+            "note": "Classes A and B"
+          },
+          {
+            "label": "Texas license classes",
+            "href": "https://www.dps.texas.gov/section/driver-license/classes-driver-licenses",
+            "note": "Commercial and noncommercial classes"
+          }
+        ]
+      },
+      {
+        "name": "CDL training",
+        "officialScope": "A first Class A or B CDL can trigger federal entry-level driver training requirements. A license, an employer's equipment training and authorization to perform a particular task are different things. A forklift authorization is also separate from an on-road license: OSHA's powered industrial truck standard has its own equipment scope and does not cover vehicles intended primarily for over-road hauling. Request the model, rating, number of axles, trailer, cargo and whether the role includes driving before paying for a course.",
+        "workplaceBoundary": "A license does not by itself authorize every employer assignment.",
+        "verificationTips": "Check who pays for the course and when wages begin.",
+        "officialLinks": [
+          {
+            "label": "Entry-level driver training",
+            "href": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/entry-level-driver-training-eldt",
+            "note": "First A and B and specified endorsements"
+          },
+          {
+            "label": "Powered industrial truck standard",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.178",
+            "note": "Scope and operator training"
+          }
+        ]
+      },
+      {
+        "name": "Equipment training",
+        "officialScope": "A powered industrial truck has a separate OSHA standard with defined scope.",
+        "workplaceBoundary": "A forklift is not the same equipment as an over-road truck.",
+        "verificationTips": "Ask what equipment is assigned and which training is documented.",
+        "officialLinks": [
+          {
+            "label": "Powered industrial truck standard",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.178",
+            "note": "Scope and operator training"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Put the offer on one basis",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Cash",
+        "question": "What is guaranteed pay and how are waiting, loading and training paid?"
+      },
+      {
+        "label": "Progression",
+        "question": "Which duties or verified qualifications affect the written grade?"
+      },
+      {
+        "label": "Core work",
+        "question": "When can a new worker record an actual route exception with supervision?"
+      },
+      {
+        "label": "Costs",
+        "question": "What are the paid hours, benefits, travel and up-front training costs?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day work sample",
+    "summary": "Choose a track. Use public forms as references and synthetic facts. Four separate weekly artifacts make your decisions reviewable; no driving or submission is needed.",
+    "tracks": [
+      {
+        "id": "freight",
+        "title": "Freight track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create a shipping-paper field map from the Montana form: list order number, packages, weight and carrier fields, and distinguish the shipper-to-carrier handoff from receipt."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a synthetic load register with three orders, counts and weights; total the entries and flag a deliberately mismatched count without changing the source."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a dispatch exception memo naming the missing fact, record owner and next decision; distinguish observed counts from the proposed disposition."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Package the register and memo with an index; a reader must trace every count to a source and find the unresolved discrepancy within two minutes."
+          }
+        ]
+      },
+      {
+        "id": "collection",
+        "title": "Collection track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Map a resident missed-pickup report into a synthetic case record; distinguish resident statements from observations and omit personal addresses."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a three-stop route sheet with service, completed and exception statuses; total the stops and name the evidence needed to close the exception."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a customer-facing follow-up and separate lead handoff using an invented local acceptance rule; state what remains unverified and who schedules a return."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Compile the route sheet, report and handoff into an index; a reader must trace each status and identify the authorized decision without contacting anyone."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from conditions",
+    "summary": "Collection work can expose a crew to moving traffic, vehicle equipment and handling hazards. The OSHA collection page identifies hazards and prevention information; a historical safety bulletin's recommendations should not be recast as a current mandatory rule. A delivery role can also include lifting, road hazards, loading areas and customer interaction. Ask for the employer's actual safety training, escalation process, paid breaks, weather plan and process for reporting damaged equipment. Keep skill choices and working conditions separate. Skills to practice include checking an order against a package count, writing a factual discrepancy, identifying an unknown material and preparing a handoff. Conditions to consider include outdoor work, repetitive handling, time on roads and early shifts. An interest in one task does not make an unwanted schedule or unsafe arrangement acceptable. Request a realistic description of a full shift, including waiting, loading and return-to-base duties.\n",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "1",
+        "label": "Compare load and papers",
+        "summary": "Identify a mismatch without overwriting the source.",
+        "interviewQuestions": [
+          "How is this handled on your actual route and who records the answer?"
+        ]
+      },
+      {
+        "id": "2",
+        "label": "Write a factual exception",
+        "summary": "Separate observed facts, gaps and the next decision.",
+        "interviewQuestions": [
+          "How is this handled on your actual route and who records the answer?"
+        ]
+      },
+      {
+        "id": "3",
+        "label": "Check material acceptance",
+        "summary": "Use the local program rule and flag unknown material.",
+        "interviewQuestions": [
+          "How is this handled on your actual route and who records the answer?"
+        ]
+      },
+      {
+        "id": "4",
+        "label": "Prepare a handoff",
+        "summary": "Name the person responsible for the next decision.",
+        "interviewQuestions": [
+          "How is this handled on your actual route and who records the answer?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to assess",
+    "conditionsOptions": [
+      {
+        "id": "5",
+        "label": "Road time",
+        "summary": "Ask about routes and travel between stops.",
+        "interviewQuestions": [
+          "How is this handled on your actual route and who records the answer?"
+        ]
+      },
+      {
+        "id": "6",
+        "label": "Outdoor handling",
+        "summary": "Ask about the material, equipment and weather plan.",
+        "interviewQuestions": [
+          "How is this handled on your actual route and who records the answer?"
+        ]
+      },
+      {
+        "id": "7",
+        "label": "Hours and waiting",
+        "summary": "Compare early starts, paid waiting and predictable hours.",
+        "interviewQuestions": [
+          "How is this handled on your actual route and who records the answer?"
+        ]
+      },
+      {
+        "id": "8",
+        "label": "Physical work",
+        "summary": "Request a realistic description of handling and breaks.",
+        "interviewQuestions": [
+          "How is this handled on your actual route and who records the answer?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which activities take up a full shift and who authorizes exceptions?"
+    ],
+    "crossTrackNote": "Keep work skills separate from working conditions; neither list produces a combined score.",
+    "offlinePrintHint": "Save these questions to compare two actual openings."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try one route record in five minutes",
+    "summary": "Choose track A or B and work on paper. Public documents below are references; case facts are synthetic. Do not drive or submit.",
+    "publicLinksHeading": "Public references: ",
+    "publicLinks": [
+      {
+        "label": "Montana bill of lading",
+        "href": "https://agr.mt.gov/_docs/marketing-docs/sellingtoretail/Bill_of_Lading_Template.pdf",
+        "note": "Page 1; carrier handoff"
+      },
+      {
+        "label": "West Windsor missed pickup",
+        "href": "https://www.westwindsortwp.gov/departments/public_works/garbage/report_missed_garbage_pickup.php",
+        "note": "Resident report; not crew work order"
+      }
+    ],
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Complete paper inputs: ",
+    "factSummary": "The Montana bill of lading, page 1, contains order number, number of packages, weight and carrier information. It records a carrier handoff, not proof of customer receipt. West Windsor provides a resident missed-pickup report, not the crew’s work order.\n\nSynthetic case: freight order F1 lists three cartons weighing 90 lb total; the carrier observes two cartons and cannot establish the missing carton’s weight. No receiver has signed. Dispatch controls freight disposition. Carrier K is assigned. At stop C1 a cardboard cart contains mixed trash; the sample agreement accepts only separated cardboard. No pickup occurred. A resident reports scheduled November 30, curb placement at 6 a.m. that day, and that the whole street was not missed. These are resident claims, not crew observations. The route lead controls follow-up and return after separation is confirmed.",
+    "taskA": {
+      "title": "Track A: carrier discrepancy",
+      "instruction": "Write a handoff note using the stated order, expected and observed count, known weight and missing information. Name the carrier and decision owner without claiming customer receipt."
+    },
+    "taskB": {
+      "title": "Track B: route exception",
+      "instruction": "Write an internal note using the stop, material, observation and current status. Separate the resident’s scheduled date, curb time and street claim from observation. Name the follow-up owner and return condition."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Pass by meeting both shared checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Both: Identify the relevant case and distinguish observed facts from what is unknown.",
+      "Both: Name the assigned decision owner and keep the next step within that authority.",
+      "Track A: Name carrier K, preserve both counts and do not invent the missing weight.",
+      "Track A: Treat the bill of lading as a carrier handoff and do not claim receiver acceptance.",
+      "Track B: State mixed material and no pickup; distinguish the resident’s date, curb time and street claim from crew observations.",
+      "Track B: Ask the route lead to confirm separation and authorize the return."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Order F1 assigns carrier K and lists three cartons and 90 lb total; I observed two cartons. The missing carton’s weight and location are unknown. I will preserve the original count and send the discrepancy to dispatch for disposition. The bill of lading documents a carrier handoff, not receipt by the customer. No receiver has signed, so I cannot record a completed customer delivery. Dispatch must determine the next action; I will record its instruction without altering the original facts.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Stop C1: I observed mixed trash in the cardboard cart and did not collect it under the sample agreement. The resident reports a November 30 schedule, 6 a.m. curb placement and that the whole street was not missed; these are claims separate from my observation. The cart has not yet been confirmed separated. I will send the condition and current no-pickup status to the route lead, who owns customer follow-up. The lead must confirm separation and authorize a return before the crew is scheduled. No address or customer identity is needed for this paper record."
+  },
+  "tools": {
+    "title": "Pick your next step",
+    "summary": "Use the tool that fits your current question; you do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore activities when you have not chosen a direction.",
+        "purposeHint": "Explore activities when you have not chosen a direction.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Compare the work conditions and style that matter to you.",
+        "purposeHint": "Compare the work conditions and style that matter to you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Use this to examine a different pair of jobs.",
+        "purposeHint": "Use this to examine a different pair of jobs.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save actions",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Prepare interview questions",
+        "description": "Record your evidence and next interview actions.",
+        "purposeHint": "Record your evidence and next interview actions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Light Truck Drivers",
+        "href": "/en/career/jobs/light-truck-drivers",
+        "note": ""
+      },
+      {
+        "label": "Refuse and Recyclable Material Collectors",
+        "href": "/en/career/jobs/refuse-and-recyclable-material-collectors",
+        "note": ""
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "Which offer pays more in practice?",
+      "answer": "Start with guaranteed cash at the same paid hours and weeks. Delivery pay may include base hourly pay and written premiums; collection offers may also specify shift premiums, overtime or benefits. Separate conditional payments from guaranteed pay, and calculate benefits and out-of-pocket costs separately. Ask whether dispatch exceptions or equipment qualifications affect the employer’s grade, and whether a new hire gets substantive route work rather than only repetitive support.  Keep a conservative version with no assumed overtime and compare the written paid weeks, travel costs and benefits on the same basis."
+    },
+    {
+      "id": "drive",
+      "question": "Do all collection workers drive?",
+      "answer": "No. O*NET says collectors may drive. Some assignments involve driving; others assign collection on a crew. Check the specific job and vehicle, not just its title."
+    },
+    {
+      "id": "license",
+      "question": "Does either job always require a CDL?",
+      "answer": "No single occupation title determines the answer. Start with vehicle and use, not the occupation's name. The federal CDL framework considers vehicle or combination ratings, passenger design and hazardous-material use. California's commercial Class A includes qualifying combinations with a GCWR of at least 26,001 pounds and a towed GVWR above 10,000 pounds. Its commercial Class B includes a single vehicle above 26,000 pounds GVWR, specified towing combinations, and a three-axle vehicle weighing over 6,000 pounds. Texas lists CDL Class A for the qualifying combination and Class B for a single vehicle at least 26,001 pounds GVWR or specified towing. Its Class C CDL includes smaller vehicles meeting specified passenger or placarded hazardous-material conditions. Texas also lists noncommercial classes separately. Check all relevant state conditions and exemptions for the exact assignment."
+    },
+    {
+      "id": "switch",
+      "question": "Can I switch from collection to delivery?",
+      "answer": "Yes, if the new job’s qualifications are met. Translate a redacted route record into an example of a clear exception and handoff, then learn load reconciliation, receiver documentation and the license class for the assigned vehicle. A driving assignment requires separate verification of eligibility and training."
+    },
+    {
+      "id": "documents",
+      "question": "Is a bill of lading a delivery receipt?",
+      "answer": "Not automatically. The Montana example identifies a shipper-to-carrier handoff, package and weight fields. A customer receipt is a separate record and a signature by an authorized receiver cannot be inferred from a carrier record."
+    },
+    {
+      "id": "automation",
+      "question": "What can route software help with in 2026?",
+      "answer": "A digital form can capture a count or status already entered and a route list can organize stops. The assigned worker must check the actual load or cart, distinguish an observation from a report, and escalate exceptions under the employer’s process. A software status alone does not establish customer receipt or authorize a return."
+    },
+    {
+      "id": "training",
+      "question": "Which route can I enter sooner?",
+      "answer": "Both occupations have short-term on-the-job training in BLS Table 1.2, but the start date and vehicle requirements depend on the offer. A first Class A or B CDL can involve entry-level training, so compare paid start date, class, course cost and whether training time is paid. Neither a national category nor a practice worksheet guarantees a job."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "us-sources",
+      "title": "Official U.S. sources and public forms",
+      "links": [
+        {
+          "label": "O*NET light truck",
+          "href": "https://www.onetonline.org/link/summary/53-3033.00",
+          "note": "Occupation and tasks"
+        },
+        {
+          "label": "O*NET collection",
+          "href": "https://www.onetonline.org/link/summary/53-7081.00",
+          "note": "Occupation and may drive"
+        },
+        {
+          "label": "Light truck national and California wages",
+          "href": "https://www.onetonline.org/link/localwages/53-3033.00?st=CA",
+          "note": "May 2025 OEWS"
+        },
+        {
+          "label": "Light truck Texas wages",
+          "href": "https://www.onetonline.org/link/localwages/53-3033.00?st=TX",
+          "note": "May 2025 OEWS"
+        },
+        {
+          "label": "Collector national wages",
+          "href": "https://www.onetonline.org/link/localwages/53-7081.00?st=NY",
+          "note": "National row, May 2025"
+        },
+        {
+          "label": "OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Coverage and exclusions"
+        },
+        {
+          "label": "BLS occupational characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Table 1.2"
+        },
+        {
+          "label": "Federal CDL classes",
+          "href": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/drivers",
+          "note": "Vehicle and use"
+        },
+        {
+          "label": "California commercial classes",
+          "href": "https://qr.dmv.ca.gov/portal/driver-licenses-identification-cards/commercial-driver-licenses-cdl/commercial-driver-license-classes-certifications/",
+          "note": "Classes A and B"
+        },
+        {
+          "label": "Texas license classes",
+          "href": "https://www.dps.texas.gov/section/driver-license/classes-driver-licenses",
+          "note": "Commercial and noncommercial classes"
+        },
+        {
+          "label": "Entry-level driver training",
+          "href": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/entry-level-driver-training-eldt",
+          "note": "First A and B and specified endorsements"
+        },
+        {
+          "label": "Collection hazards",
+          "href": "https://www.osha.gov/green-jobs/recycling/collection",
+          "note": "Hazards and guidance"
+        },
+        {
+          "label": "Federal overtime",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay",
+          "note": "Covered nonexempt work"
+        },
+        {
+          "label": "EPA material acceptance",
+          "href": "https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables",
+          "note": "Check local rules"
+        },
+        {
+          "label": "BLS delivery occupations",
+          "href": "https://www.bls.gov/ooh/transportation-and-material-moving/delivery-truck-drivers-and-driver-sales-workers.htm",
+          "note": "Broader handbook group"
+        },
+        {
+          "label": "Powered industrial truck standard",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.178",
+          "note": "Scope and operator training"
+        },
+        {
+          "label": "BLS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Interpretation"
+        },
+        {
+          "label": "Montana bill of lading",
+          "href": "https://agr.mt.gov/_docs/marketing-docs/sellingtoretail/Bill_of_Lading_Template.pdf",
+          "note": "Page 1; carrier handoff"
+        },
+        {
+          "label": "West Windsor missed pickup",
+          "href": "https://www.westwindsortwp.gov/departments/public_works/garbage/report_missed_garbage_pickup.php",
+          "note": "Resident report; not crew work order"
+        }
+      ]
+    }
+  ]
+}

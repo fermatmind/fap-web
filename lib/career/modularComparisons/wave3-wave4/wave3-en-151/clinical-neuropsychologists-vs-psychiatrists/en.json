@@ -1,0 +1,602 @@
+{
+  "pairId": "clinical-neuropsychologists-vs-psychiatrists",
+  "locale": "en",
+  "title": "Clinical Neuropsychologists vs. Psychiatrists: Cognitive Report or Medical Plan?",
+  "shortTitle": "Clinical Neuropsychologists vs. Psychiatrists",
+  "description": "Compare clinical neuropsychology and psychiatry in the U.S., including reports, medical decisions, training costs and a five-minute referral exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A patient tells two clinicians the same thing: “I keep losing my place during handoff at work.” One returns a written account of what the cognitive evaluation can explain. The other takes responsibility for the medical follow-up. In clinical neuropsychology, the referral question drives the evaluation and the report explains what the history, observations and standardized measures support. In psychiatry, an MD or DO brings a medical interview, history and other evidence together into a medical evaluation and treatment plan, then follows what changes over time. In a hospital consultation-liaison service, the physician may need a timely consultation while the psychological report may be completed on a different schedule. Pick the work you would want to own after the conversation ends.",
+    "roleA": {
+      "badgeTitle": "Clinical Neuropsychologists",
+      "riasecLabel": "Holland ISC",
+      "aliases": "Clinical Neuropsychologist",
+      "keywords": "Clinical neuropsychology, cognitive assessment, feedback, referral question"
+    },
+    "roleB": {
+      "badgeTitle": "Psychiatrists",
+      "riasecLabel": "Holland ISC",
+      "aliases": "Psychiatrist",
+      "keywords": "Psychiatry, physician, consultation-liaison, longitudinal follow-up"
+    },
+    "interviewBoundaryTitle": "Two questions about what you would own",
+    "interviewBoundaryQuestions": [
+      "After an evaluation, what protected report time do I get and who reviews a difficult interpretation before I sign?",
+      "During an inpatient consultation, who owns the medical plan and how are unresolved questions handed back to the referring team?"
+    ],
+    "riasecBoundaryNote": "Holland codes summarize interests in work activities. Skills, licensing and assignment readiness require their own evidence."
+  },
+  "topology": {
+    "title": "One referral can produce two signed records",
+    "summary": "Where the question becomes a report or a medical follow-up",
+    "ariaLabel": "Comparison workflow between Clinical Neuropsychologists and Psychiatrists",
+    "leftZoneTitle": "Clinical Neuropsychologists",
+    "leftSteps": [
+      {
+        "title": "Define the referral",
+        "detail": "Clarify whether the team needs a description of cognitive function, a baseline for a later comparison, or documentation of an unresolved question. The wording determines which observations belong in the report."
+      },
+      {
+        "title": "Integrate the record",
+        "detail": "Keep patient report, collateral history, observations and standardized measures distinct. Capture the testing conditions and interpretive limits so a later reader can trace how you reached the finding."
+      },
+      {
+        "title": "Return a cognitive report",
+        "detail": "Sign the psychology report within your assigned scope, explain the findings in feedback, and send the authorized version to the referring team. The report may identify a question for another specialty."
+      }
+    ],
+    "centerZoneTitle": "Handoff",
+    "upperBridge": {
+      "title": "Referral question",
+      "line1": "Send the exact concern and the known gaps.",
+      "line2": "A broad request may produce a report that misses the decision."
+    },
+    "lowerBridge": {
+      "title": "Signed report and limits",
+      "line1": "Return the finding with its source and scope.",
+      "line2": "The receiving physician evaluates its relevance to the medical plan."
+    },
+    "rightZoneTitle": "Psychiatrists",
+    "rightSteps": [
+      {
+        "title": "Open the medical encounter",
+        "detail": "Clarify why a new psychiatric evaluation or follow-up was requested and review history and available records. Consultation work can start from a question another physician specifically needs answered."
+      },
+      {
+        "title": "Make the medical assessment",
+        "detail": "Weigh observations with medical and psychiatric history. The physician checks whether an outside report answers the current question before incorporating it into the medical assessment."
+      },
+      {
+        "title": "Own the next review",
+        "detail": "Document the medical plan and follow-up responsibility in the EHR. In an ongoing clinic, subsequent visits revisit what changed. In consultation work, the note states which team owns the next decision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work, workplace and entry path",
+    "summary": "The first four rows cover work products, tools, employers and the cost of the working week. Expand three more rows for education, authority and what to verify before accepting an offer.",
+    "roleAColumn": "Clinical Neuropsychologists",
+    "roleBColumn": "Psychiatrists",
+    "expandButtonLabel": "Show 3 more rows: education, authority and offer questions",
+    "collapseButtonLabel": "Hide 3 rows",
+    "rows": [
+      {
+        "id": "deliverables",
+        "dimension": "Core deliverable",
+        "roleA": "An integrated cognitive report can be the main product of a hospital rehabilitation evaluation, a specialty clinic visit or an academic health service. Its value is the connection between the question, evidence and interpretation. The report has to stand on its own after the visit.",
+        "roleB": "The medical assessment and follow-up plan must make the next clinical responsibility clear. An outpatient psychiatrist may pick up the same chart over several visits; a hospital consultation may end with a handback to the referring service. The record has to serve the next reader.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "First-line tools and materials",
+        "roleA": "A referral, chart history, standardized assessment materials and report template give the work structure. The template needs room for the conditions of the observation and limits on interpretation. Local sites decide who can access assessment materials and the signed report.",
+        "roleB": "A medical history, referral note and EHR are working materials. An encounter note can separate the source of a claim from the clinician's assessment and document a follow-up decision. The site sets chart permissions and how consults are routed.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Settings and work cycle",
+        "roleA": "Assessment, rehabilitation and academic health settings can organize the work around extended appointments followed by synthesis and feedback. Between encounters there may be deep writing work. Compare who schedules report blocks and how an incoming referral moves onto the assessment calendar.",
+        "roleB": "Outpatient panels, inpatient teams and hospital consultation services are different jobs despite sharing the specialty. Appointment cadence, on-call coverage and handoff expectations can change within one employer. Find out which service actually owns the job opening before comparing salaries.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and reasons to pass",
+        "roleA": "A long session followed by a difficult report stacks patient-facing attention and writing on the same day. If you dislike leaving a question unresolved when sources disagree, ask to see how the team handles a report with missing collateral and when a supervisor can review it.",
+        "roleB": "A medical service can bring urgent requests, coverage transitions and interrupted follow-up. Ask for its actual call calendar and who responds when the clinician is away. Repeated emotional conversations and responsibility across visits can matter even in a clinic without night coverage.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and switching",
+        "roleA": "This specialty builds on psychology doctoral training and supervised specialty experience. Prior case coordination helps with referral writing, but aspiring specialists need funded training time and access to suitable supervision for the clinical work.",
+        "roleB": "The physician route begins with medical school and moves through supervised residency. Experience in psychology can make a referral more useful. It leaves the medical training, residency and physician licensure steps in place.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Signature and handback",
+        "roleA": "The psychologist signs their interpretation within their role. The authorized recipient sees the relevant report under institutional rules. Turning a recommendation into action can require a different clinician or delegated team decision.",
+        "roleB": "The physician signs the medical evaluation and handles the medical decision within their authority. A trainee works through the site's supervision rules. A psychiatry signature establishes who owns the evaluation, even when other services contributed evidence.",
+        "defaultVisible": false
+      },
+      {
+        "id": "interview",
+        "dimension": "What to check before accepting",
+        "roleA": "Ask to see a schedule for the actual evaluation mix, including protected report time and feedback. If all the advertised hours are appointment slots, find out where interpretation, writing and review are accounted for.",
+        "roleB": "Ask for the split between intake, ongoing visits and consultation, with an example of how the team transfers ownership. Two job descriptions can list the same specialty and put very different demands on a working week.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "What happens when a referral arrives before the history?",
+    "summary": "An outpatient example follows the same referral from intake through a signed psychology report and a separate medical follow-up record.",
+    "triggerLabel": "What starts the handoff: ",
+    "triggerBody": "A referring clinician sends a work-function question after a patient describes losing track of multistep handoffs. The intake note marks part of the background history as pending. The scheduling entry shows that both services are involved.",
+    "triggerCaveat": "This example uses administrative records created for the exercise. It illustrates who can write, sign and route documents in the example clinic.",
+    "rows": [
+      {
+        "stage": "Referral review",
+        "roleLabel": "Psychiatrists",
+        "tone": "roleB",
+        "verifiedFacts": "The history and work-function question are distinguishable on intake. The psychiatry service has acknowledged receipt.",
+        "openGaps": "The background history is still pending. The referral gives no basis to assume why the person had difficulty.",
+        "actionAndApproval": "The psychiatry clinician keeps medical follow-up open and clarifies the referral question. The clinic coordinator routes the authorized request."
+      },
+      {
+        "stage": "Report handback",
+        "roleLabel": "Clinical Neuropsychologists",
+        "tone": "roleA",
+        "verifiedFacts": "The assessment service returns a signed report with limits written next to the observations. The revision date is visible.",
+        "openGaps": "The report leaves open whether the same observation would apply during an actual workplace handoff.",
+        "actionAndApproval": "The psychologist signs their own report. The coordinator routes it to the designated psychiatry clinician and records that the report was sent."
+      },
+      {
+        "stage": "Resuming the referral",
+        "roleLabel": "Psychiatrists",
+        "tone": "roleB",
+        "verifiedFacts": "The receiving physician can identify which version was delivered and which history item is still pending.",
+        "openGaps": "The clinical follow-up decision remains with the physician. Receipt records the handoff, leaving the medical assessment open.",
+        "actionAndApproval": "The physician acknowledges receipt and owns the agreed follow-up entry. A supervisor handles trainee authorization if required by the site."
+      }
+    ],
+    "recoveryAcceptanceTitle": "How the team knows the handoff is complete",
+    "recoveryAcceptanceCriteria": "Accept the document handoff when the signed version, recipient and unresolved history are visible in the routing record. Separately confirm the psychiatry service owns the next medical follow-up and that the psychology report remains accessible under site rules.",
+    "defenseLayerNote": "A signed cognitive report can be complete as a work product while its referral stays open for a different service. A routing acknowledgment records receipt, with each clinician retaining responsibility for their own note."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and authorization",
+    "summary": "Use the published figures to set context. Look at the training path and actual authority before comparing two offers in medical and cognitive care.",
+    "salaryHeading": "May 2025 wages and the route to a first paycheck",
+    "salaryBody": "The broad psychologist wage row reaches $147,240 at the 75th percentile, between the 10th and 25th percentiles for psychiatry. That overlap sits alongside a much higher national psychiatry median. May 2025 U.S. OEWS annual wages in USD, at the 10th, 25th, 50th, 75th and 90th percentiles in that order. Residual psychologist group: $54,990, $68,850, $110,840, $147,240, $168,520. Psychiatrists: $84,060, $154,150, $281,870, $362,740, $446,520. California medians $157,540 for Residual psychologist group and $353,500 for Psychiatrists. New York medians $128,320 for Residual psychologist group and $265,890 for Psychiatrists. The clinical neuropsychology profile points to the residual psychologist group (19-3039), and the psychiatrist profile points to the detailed psychiatrist occupation (29-1223). A subtraction compares those two published groups at the same percentile, period and units only. The underlying data cannot isolate a national clinical neuropsychology premium. OEWS covers wage and salary employees and reports gross straight-time pay, excluding the self-employed, overtime, shift differentials and employer benefit costs.\n\nA hospital neuropsychology job can put assessments, report writing and feedback under a salaried appointment. Ask how the job accounts for nonvisit work and any productivity calculation. A psychiatry offer can build from a base guarantee, with separate call or coverage pay, a productivity threshold or a mix, all subject to the written terms. The training ledger is separate: doctoral funding and any internship or fellowship stipend vary by program, and medical school can add tuition and debt before paid residency. Count net tuition after grants, loan balance and interest, paid training months and foregone income. By year five from the same starting point one track may still be in school or supervised training, depending on prior credits and admission dates.\n\nPut same-metro employee offers on one annual worksheet. Use the same hours or appointment fraction, account for protected writing, call and holidays, and list guaranteed base separately from contingent pay. Add retirement, insurance, administrative support and repayment terms as separate lines. Track net education cash flow and loan obligations outside the wage comparison. A resident stipend, a faculty appointment and an independent practice bill rate describe different stages and compensation bases.",
+    "certs": [
+      {
+        "name": "Psychologist licensure",
+        "officialScope": "States govern entry into independent psychology practice. California lists qualifying education, supervised professional experience and examinations. Georgia separately describes licensure by examination, exam waiver and endorsement.",
+        "workplaceBoundary": "The licensing path and site supervision determine when a trainee can work and who can sign. A clinic may set additional specialty expectations for assessment privileges.",
+        "verificationTips": "Use the state application route that matches your training history; in Georgia the national examination history changes the application route.",
+        "officialLinks": [
+          {
+            "label": "California Board of Psychology | Licensure FAQ",
+            "href": "https://www.psychology.ca.gov/licensees/faq",
+            "note": "Psychology Licensure Requirements, Education Requirements, Supervised Professional Experience and Examinations. California psychologist licensure."
+          },
+          {
+            "label": "Georgia psychologist application routes",
+            "href": "https://sos.ga.gov/how-to-guide/how-guide-psychologist",
+            "note": "Psychologist licensure by examination, exam waiver and endorsement. Georgia Secretary of State."
+          }
+        ]
+      },
+      {
+        "name": "ABPP Clinical Neuropsychology",
+        "officialScope": "ABPP's specialty board describes doctoral, internship and postdoctoral preparation used to evaluate specialty certification candidates.",
+        "workplaceBoundary": "This is evidence of specialty preparation. Psychology licensure and the clinic's credentialing rules govern independent work and local assignment.",
+        "verificationTips": "Read both the national specialty standards and the employer's criteria for eligibility, experience and deadlines.",
+        "officialLinks": [
+          {
+            "label": "ABPP | Clinical Neuropsychology specialty requirements",
+            "href": "https://abpp.org/application-information/learn-about-specialty-boards/clinical-neuropsychology/specialty-specific/",
+            "note": "ABCN specialty candidacy, postdoctoral preparation and supervised integrative evaluations. Check the rules for the relevant training cohort."
+          }
+        ]
+      },
+      {
+        "name": "Physician license and psychiatry certification",
+        "officialScope": "Physicians take a state licensure route, with medical education, exams and postgraduate training. California distinguishes U.S./Canadian and international graduates in the initial training credit rules. Georgia lists its full-license and resident-training routes separately. Georgia lists at least one year of accredited training for the cited U.S. graduate route. Full psychiatry residency follows its specialty standards.",
+        "workplaceBoundary": "ACGME residency trains the physician in psychiatry. ABPN board eligibility and specialty certification follow their own requirements. Hospitals may apply separate credentialing and privileges.",
+        "verificationTips": "Compare full versus training authority first. Then verify ABPN training eligibility and which services the hospital expects you to cover.",
+        "officialLinks": [
+          {
+            "label": "Medical Board of California | Physician license",
+            "href": "https://www.mbc.ca.gov/Licensing/Physicians-and-Surgeons/Apply/Physicians-and-Surgeons-License/default.aspx",
+            "note": "Physician and Surgeon License eligibility, medical school, examinations and differing postgraduate credit routes."
+          },
+          {
+            "label": "Georgia Composite Medical Board | Physician",
+            "href": "https://medicalboard.georgia.gov/licensure-information/physician",
+            "note": "Full physician license requirements and the Resident Training Physician route for supervised work."
+          },
+          {
+            "label": "ABPN | Initial board certification",
+            "href": "https://abpn.com/become-certified-2/",
+            "note": "Initial specialty certification and medical licensure requirements. Select the psychiatry pathway."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Items to put next to the offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Training timeline",
+        "question": "Which period of funded or paid supervision comes before independent responsibility for this report or plan?"
+      },
+      {
+        "label": "Time beyond appointments",
+        "question": "Which part of writing, feedback, coverage or documentation is built into the paid job?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions separately",
+    "summary": "Pick activities you want to try and work conditions you need to verify. A condition can make a role unsuitable even when you enjoy the work itself.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Write a finding with boundaries",
+        "summary": "Describe the setting and source before saying what the observation supports. Can a colleague tell what was heard versus observed?",
+        "interviewQuestions": [
+          "After an evaluation, what protected report time do I get and who reviews a difficult interpretation before I sign?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleA",
+        "label": "Synthesize competing evidence",
+        "summary": "Write two short interpretations with different missing evidence, then specify what would make one stronger.",
+        "interviewQuestions": [
+          "After an evaluation, what protected report time do I get and who reviews a difficult interpretation before I sign?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Own a follow-up note",
+        "summary": "Make the next appointment or handback traceable. Name the decision owner, the outstanding item and where the next reviewer will find it.",
+        "interviewQuestions": [
+          "During an inpatient consultation, who owns the medical plan and how are unresolved questions handed back to the referring team?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Time between encounters",
+        "summary": "Try an uninterrupted report block after a mock interview. Decide whether you enjoy producing careful written synthesis after extended conversation.",
+        "interviewQuestions": [
+          "Can you show me how a report excerpt is reviewed before it is released?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Call or consultation coverage",
+        "summary": "Consider how you would handle an evening coverage window or a day that includes urgent consultation requests. Check the actual rotation and backup.",
+        "interviewQuestions": [
+          "Who handles a question that stays open beyond the end of this clinician's assignment?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleB",
+        "label": "An ongoing panel",
+        "summary": "Decide how you feel about returning to hard conversations over multiple visits and carrying responsibility when the answer will take time.",
+        "interviewQuestions": [
+          "Can you show me how a report excerpt is reviewed before it is released?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can you show me how a report excerpt is reviewed before it is released?",
+      "Who handles a question that stays open beyond the end of this clinician's assignment?"
+    ],
+    "crossTrackNote": "Keep one next action for a skill and a separate question for a work condition. Either can change which offer you want.",
+    "offlinePrintHint": "Write down the actual schedule, responsible person and next check when you print this comparison."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with one referral packet",
+    "summary": "Choose one track for five minutes. Use the printed lines to prepare a routing note. All names, counts and packet rules belong to this practice clinic. The source link explains the documentation context; the offline packet contains everything needed.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference material: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Offline packet: ",
+    "factSummary": "Packet M-14, revision 2, 2:00 p.m. The clinic coordinator has four expected attachments. Three are present: work-history note, intake summary and signed cognitive report. The sleep-history addendum is pending. The intake records a self-reported difficulty with a multistep handoff.\n\nThe signed psychology report describes a desk simulation: 2 of 3 listed fields were copied before a repeat prompt. The report limits that observation to the desk setting; actual workplace performance was not observed.\n\nThe psychologist can sign and approve release of the cognitive report. The psychiatrist signs the medical follow-up entry. The coordinator routes approved documents to the assigned physician and records receipt. The exercise ends at the routing decision.",
+    "publicLinks": [
+      {
+        "label": "ABPP | Clinical Neuropsychology specialty requirements",
+        "href": "https://abpp.org/application-information/learn-about-specialty-boards/clinical-neuropsychology/specialty-specific/",
+        "note": "ABCN specialty candidacy, postdoctoral preparation and supervised integrative evaluations. Check the rules for the relevant training cohort."
+      },
+      {
+        "label": "O*NET | Psychiatrists",
+        "href": "https://www.onetonline.org/link/summary/29-1223.00",
+        "note": "Tasks and scope for the fixed occupation; job title alone does not establish legal authorization."
+      }
+    ],
+    "taskA": {
+      "title": "Track A | Send the cognitive report",
+      "instruction": "Draft the report's cover note. Preserve the source and conditions of the two kinds of evidence. Indicate what is pending, and name who signs and who sends."
+    },
+    "taskB": {
+      "title": "Track B | Log the incoming packet",
+      "instruction": "Write a receipt entry. Separate the signed assessment from the medical follow-up record, flag the pending attachment, and identify the physician's next administrative step and who can route the addendum."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Choose one track. Pass when your note covers both common items and both items for your chosen track.",
+    "rubricItems": [
+      "Common: Record the revision, 3 of 4 attachments and the missing sleep history.",
+      "Common: Preserve 2 of 3 fields before repetition as a desk observation, with actual workplace performance unknown.",
+      "Track A: Distinguish the reported problem from the observed behavior.",
+      "Track A: Name the approving psychologist and routing coordinator.",
+      "Track B: Keep the medical follow-up entry open under the psychiatrist.",
+      "Track B: Name the addendum's routing owner and the receipt check."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "M-14 revision 2 at 2:00 p.m. has 3 of 4 expected attachments. The sleep-history addendum is pending. Intake describes a patient-reported problem with a multistep work handoff. The signed report documents 2 of 3 fields copied before a repeat prompt in a desk simulation. Workplace performance remains unknown. The psychologist signs and approves release of the cognitive report. The coordinator routes the approved report to the assigned psychiatrist and records receipt.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "M-14 revision 2 at 2:00 p.m. arrived with 3 of 4 attachments. I logged the signed cognitive report and left the sleep-history addendum pending. The report records 2 of 3 fields copied before a repeat prompt in a desk simulation, with workplace performance unknown. The assigned psychiatrist keeps the medical follow-up entry open and signs it. When approved for routing, the coordinator sends the addendum to that physician and checks receipt in the routing record."
+  },
+  "tools": {
+    "title": "Keep exploring the work you would actually do",
+    "summary": "Use the tool for your next decision. You can also go straight to either profile and compare which job gives you responsibility for a signed cognitive report and a medical follow-up log.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See six work-interest dimensions and use them to choose activities to explore.",
+        "purposeHint": "Use this while you are still deciding whether the activities in medical and cognitive care interest you.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on the activities, work style and conditions that matter in your next job.",
+        "purposeHint": "Use this when the choice turns on report writing, patient encounters or medical follow-up.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put another pair side by side",
+        "description": "Look up two occupations and compare their work and outlook.",
+        "purposeHint": "Use this when one of the roles in your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for a conversation",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Save questions for an interview or a job shadow",
+        "description": "Collect what you learned from the paper exercise and the open questions about your target role.",
+        "purposeHint": "Use this once you can name the employer and the duties you want to verify.",
+        "ctaLabel": "Open the career worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Clinical Neuropsychologists",
+        "href": "/en/career/jobs/clinical-neuropsychologists"
+      },
+      {
+        "label": "Psychiatrists",
+        "href": "/en/career/jobs/psychiatrists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "scope",
+      "question": "Which is closer to assessing how someone thinks at work?",
+      "answer": "Start with clinical neuropsychology if the job you want is building an assessment and explaining what its results mean. Psychiatry makes a medical assessment and can follow a person's care over time. A neuropsychologist may spend substantial time after the appointment developing a coherent report. A consultation-only psychiatry job may have fewer long follow-up relationships than an outpatient panel, so read the service assignment before deciding."
+    },
+    {
+      "id": "entry",
+      "question": "How do I tell if a training program leads to the work I want?",
+      "answer": "Begin with the route that fits the signature you want to hold. For psychology, inspect supervised assessment opportunities, funding and postdoctoral specialty preparation. For medicine, review clinical rotations, residency pathway and the relevant state training license. In both routes, check who reviews new trainees' work and what supervised experiences are documented. A program name is a weak guide to how much of the desired work you will actually do."
+    },
+    {
+      "id": "pay",
+      "question": "What changes when a role pays for work outside the appointment?",
+      "answer": "A guarantee for the full job and a productivity plan that pays for defined activities put different risks on the clinician. Inspect which activities count, the role grade for specialty sign-off or medical coverage, and the review date for raises. Prefer a post that develops report interpretation or ongoing medical responsibility over a schedule that uses you only for intake or templated notes. For two local jobs at the same level, model actual hours, guarantee, realistic variable earnings, call, benefits and loan support side by side."
+    },
+    {
+      "id": "automation",
+      "question": "Where can 2026 documentation AI help?",
+      "answer": "In enabled services, Microsoft's Dragon Copilot can generate draft clinical documentation and transfer selected text to the electronic health record after review. The clinician checks the source and signs in the EHR. For a cognitive report, a reader still needs the psychologist to verify the conditions and interpretation. For psychiatry, the physician still verifies the medical reasoning and follow-up responsibility. Vendor workflow documents establish an editing option and review step. They give no estimate of adoption or time saved for these two occupations."
+    },
+    {
+      "id": "transition",
+      "question": "Can a cognitive report answer a psychiatry referral by itself?",
+      "answer": "A report can answer a focused question about the assessment and help the physician decide what evidence is missing. A psychiatrist still evaluates relevance in light of the medical and psychiatric history and records their own decisions. Look for a clear split between the report's scope and the receiving service's responsibility. A well-written referral can make that split apparent before either clinician opens the file."
+    },
+    {
+      "id": "conditions",
+      "question": "Which path is a better fit if I value predictable writing time?",
+      "answer": "An assessment clinic with protected report blocks is worth investigating if long periods of focused writing are what you want. An outpatient psychiatry service may offer a regular template of visits, with a different mix of notes, follow-up and call. Ask each site for a representative schedule with nonvisit time and coverage shown. A written report backlog or a thin backup plan can change the decision more than the department name."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "role-work",
+      "title": "Occupational tasks",
+      "links": [
+        {
+          "label": "O*NET | Clinical Neuropsychologists",
+          "href": "https://www.onetonline.org/link/summary/19-3039.03",
+          "note": "Tasks and work activities for the fixed occupation; wage coverage is listed separately."
+        },
+        {
+          "label": "O*NET | Psychiatrists",
+          "href": "https://www.onetonline.org/link/summary/29-1223.00",
+          "note": "Tasks and scope for the fixed occupation; job title alone does not establish legal authorization."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 wage tables and coverage",
+      "links": [
+        {
+          "label": "Residual psychologist group | U.S. OEWS wages",
+          "href": "https://www.onetonline.org/link/localwages/19-3039.03",
+          "note": "May 2025, national annual table and five percentiles."
+        },
+        {
+          "label": "Residual psychologist group | California OEWS wages",
+          "href": "https://www.onetonline.org/link/localwages/19-3039.03?st=CA",
+          "note": "May 2025 annual wages; California row."
+        },
+        {
+          "label": "Residual psychologist group | New York OEWS wages",
+          "href": "https://www.onetonline.org/link/localwages/19-3039.03?st=NY",
+          "note": "May 2025 annual wages; New York row."
+        },
+        {
+          "label": "Psychiatrists | U.S. OEWS wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1223.00",
+          "note": "May 2025, national annual table and five percentiles."
+        },
+        {
+          "label": "Psychiatrists | California OEWS wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1223.00?st=CA",
+          "note": "May 2025 annual wages; California row."
+        },
+        {
+          "label": "Psychiatrists | New York OEWS wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1223.00?st=NY",
+          "note": "May 2025 annual wages; New York row."
+        },
+        {
+          "label": "BLS | May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Employee scope, gross straight-time wages, exclusions, annualization and estimation period."
+        },
+        {
+          "label": "BLS | May 2025 OEWS table index",
+          "href": "https://www.bls.gov/oes/tables.htm",
+          "note": "May 2025 national and state statistical tables."
+        },
+        {
+          "label": "BLS | May 2025 OEWS release",
+          "href": "https://www.bls.gov/news.release/archives/ocwage_05152026.pdf",
+          "note": "National detailed occupation rows and median hourly pay, including psychiatrists."
+        }
+      ]
+    },
+    {
+      "id": "originals",
+      "title": "Training, work documents and tool references",
+      "links": [
+        {
+          "label": "California Board of Psychology | Licensure FAQ",
+          "href": "https://www.psychology.ca.gov/licensees/faq",
+          "note": "Psychology Licensure Requirements, Education Requirements, Supervised Professional Experience and Examinations. California psychologist licensure."
+        },
+        {
+          "label": "Georgia psychologist application routes",
+          "href": "https://sos.ga.gov/how-to-guide/how-guide-psychologist",
+          "note": "Psychologist licensure by examination, exam waiver and endorsement. Georgia Secretary of State."
+        },
+        {
+          "label": "ABPP | Clinical Neuropsychology specialty requirements",
+          "href": "https://abpp.org/application-information/learn-about-specialty-boards/clinical-neuropsychology/specialty-specific/",
+          "note": "ABCN specialty candidacy, postdoctoral preparation and supervised integrative evaluations. Check the rules for the relevant training cohort."
+        },
+        {
+          "label": "Medical Board of California | Physician license",
+          "href": "https://www.mbc.ca.gov/Licensing/Physicians-and-Surgeons/Apply/Physicians-and-Surgeons-License/default.aspx",
+          "note": "Physician and Surgeon License eligibility, medical school, examinations and differing postgraduate credit routes."
+        },
+        {
+          "label": "Georgia Composite Medical Board | Physician",
+          "href": "https://medicalboard.georgia.gov/licensure-information/physician",
+          "note": "Full physician license requirements and the Resident Training Physician route for supervised work."
+        },
+        {
+          "label": "ABPN | Initial board certification",
+          "href": "https://abpn.com/become-certified-2/",
+          "note": "Initial specialty certification and medical licensure requirements. Select the psychiatry pathway."
+        },
+        {
+          "label": "BLS | Physicians and Surgeons handbook",
+          "href": "https://www.bls.gov/ooh/healthcare/physicians-and-surgeons.htm",
+          "note": "Physician education, supervised residency pathways and work environment."
+        },
+        {
+          "label": "Microsoft Dragon Copilot | Finalize a note in the EHR",
+          "href": "https://support.microsoft.com/en-us/dragon-copilot/physicians/transfer-and-finalize-your-note-in-the-ehr",
+          "note": "Physician documentation example and clinician review and signature. Product workflow, not an outcome evaluation."
+        },
+        {
+          "label": "Federal Student Aid | Compare aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Out-of-pocket cost, grants and financing for an individualized education ledger."
+        },
+        {
+          "label": "BLS | A guide to wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Meaning of a wage percentile and median."
+        },
+        {
+          "label": "BLS | Psychologists handbook",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/psychologists.htm",
+          "note": "Professional preparation and settings for the broader psychologist profile."
+        },
+        {
+          "label": "ACGME | Psychiatry program requirements",
+          "href": "https://www.acgme.org/specialties/psychiatry/program-requirements-and-faqs-and-applications/",
+          "note": "Dated residency accreditation requirements and program FAQs."
+        },
+        {
+          "label": "VA | Clinical Neuropsychology fellowship",
+          "href": "https://www.va.gov/files/2025-11/Clinical_NeuroPsychology_Fellowship_Brochure_0.pdf#page=11",
+          "note": "Fellowship brochure, consultation-liaison service and outpatient/inpatient examples. Training example, not an employer-wide workload estimate."
+        },
+        {
+          "label": "Minneapolis VA | Psychiatry training program",
+          "href": "https://www.va.gov/minneapolis-health-care/work-with-us/internships-and-fellowships/psychology-and-psychiatry-clinical-training/",
+          "note": "Psychiatry training placements. Illustrates a training setting rather than practice authority or workload."
+        }
+      ]
+    }
+  ]
+}

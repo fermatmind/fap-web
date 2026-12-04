@@ -1,0 +1,568 @@
+{
+  "pairId": "paralegals-and-legal-assistants-vs-title-examiners-abstractors-and-searchers",
+  "locale": "en",
+  "title": "Paralegals and Legal Assistants vs. Title Examiners: Build a Case or Trace a Property Claim?",
+  "description": "Compare paralegal and title examiner work, from case chronologies and deed records to training costs, employee wages, and a sample title-file exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A home sale is supposed to close Friday. The seller sends a release, but its document number does not match the lien in the file. A paralegal turns the conflicting records and correspondence into a question the attorney can decide. A title examiner traces the instruments against the legal description and flags what still needs review before the title company can proceed. Choose legal support if you want to build the record for a case, matter, or transaction; choose title examination if you want the property record itself to be your main problem. The broader title occupation also includes abstractors and searchers, whose assignments may stop before examination or coverage review.",
+    "roleA": {
+      "badgeTitle": "Paralegals and Legal Assistants",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Legal assistant, litigation paralegal, real estate paralegal",
+      "keywords": "Case chronology, affidavit, exhibits, legal research"
+    },
+    "roleB": {
+      "badgeTitle": "Title Examiners, Abstractors, and Searchers",
+      "riasecLabel": "Holland CEI",
+      "aliases": "Title searcher, title abstractor, commercial title examiner",
+      "keywords": "Legal description, instrument number, chain of title, title plant"
+    },
+    "interviewBoundaryTitle": "Ask to see the work that gets reviewed",
+    "interviewBoundaryQuestions": [
+      "Who reads a new paralegal’s draft before anything goes to a client, court, or opposing counsel?",
+      "Does a new title hire retrieve records, examine exceptions, or also support closing? Who clears an unresolved item?"
+    ],
+    "riasecBoundaryNote": "These Holland badges rank the top three FermatMind interest dimensions. The shared letters suggest overlap in what might hold your attention. Use the job samples to check the work itself, and verify training, qualifications, and employer authorization separately."
+  },
+  "topology": {
+    "title": "Two routes through the same property file",
+    "summary": "The legal team follows a matter and its deadlines. The title team follows the identified land and the instruments recorded against it. Their notes can point to the same release with a different next decision.",
+    "ariaLabel": "Three paralegal steps and three title examination steps connect through a shared document discrepancy.",
+    "leftZoneTitle": "The attorney’s matter",
+    "leftSteps": [
+      {
+        "title": "Frame the attorney’s question",
+        "detail": "Identify the decision, deadline, and source the attorney asked you to verify. A document list by itself gives the reviewer no reason to prioritize one gap over another."
+      },
+      {
+        "title": "Build the chronology",
+        "detail": "Attach a source to each event. Separate what a client or seller reported from what the signed document actually says."
+      },
+      {
+        "title": "Deliver the draft for review",
+        "detail": "State which claim is open and what document could resolve it. Carry the reviewer’s decision back into the matter file."
+      }
+    ],
+    "centerZoneTitle": "Shared handoff",
+    "upperBridge": {
+      "title": "One discrepancy",
+      "line1": "Same lot, different lien reference",
+      "line2": "Preserve both records and both dates"
+    },
+    "lowerBridge": {
+      "title": "Two decisions",
+      "line1": "Counsel approves the response",
+      "line2": "Authorized title reviewer determines commitment status"
+    },
+    "rightZoneTitle": "The property record",
+    "rightSteps": [
+      {
+        "title": "Anchor to the land",
+        "detail": "Start from the legal description. A matching street address does not by itself establish that the recorded document covers the right land."
+      },
+      {
+        "title": "Build a source trail",
+        "detail": "Link each instrument to its recorded reference and identify the corresponding deed, mortgage, easement, or release when the evidence supports that link."
+      },
+      {
+        "title": "Escalate the exception",
+        "detail": "Deliver the relevant record locations and preserve uncertain status. Enter the final disposition after the authorized reviewer resolves it."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the deliverables before the job titles",
+    "summary": "The difference becomes clear when someone asks what to do with an important document that conflicts with the rest of the packet.",
+    "roleAColumn": "Paralegals and Legal Assistants",
+    "roleBColumn": "Title Examiners",
+    "expandButtonLabel": "Show 3 more rows: review and signing authority, training and entry route, and what carries across",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core output",
+        "roleA": "A chronology with linked exhibits, a research memo with sources, or a marked-up document for an attorney. A litigation team may also need an exhibit list or an affidavit draft. Keep draft status visible so each reader can tell what went through review.",
+        "roleB": "A record search log, property abstract, instrument chain, or exception list. A searcher may supply the references while an examiner interprets them for the title file. Track whether a finding is supported by an index hit, an instrument image, or a reviewer’s decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and source material",
+        "roleA": "A docket calendar, case management system, legal research database, word processor, and annotated exhibit set. A citation must let the attorney get back to the original passage without guessing which edition or draft you used.",
+        "roleB": "A county recorder index, a title plant, images of recorded deeds and releases, and the legal description used to tie the records together. The instrument number lets another reviewer reopen the precise record even when two parties have similar names.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Work setting and trade-offs",
+        "roleA": "Long screen sessions alternate with deadlines, review cycles, and follow-up with people who have incomplete information. Litigation support can involve distressing facts. Compare who covers the calendar and what happens when a document arrives after the review queue has closed.",
+        "roleB": "Long screen sessions involve repeated name, date, and property checks. A closing deadline can arrive with incomplete records. Ask what the team does if an index is incomplete, an image is unavailable, or the same address appears on records with different legal descriptions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "Employers and workflow",
+        "roleA": "Law firms and in-house legal teams can use this work on disputes or transactions. A litigation group and a real estate group can assign different deliverables under the same job title. Request an example from the team you would actually join. A Brooklyn prosecution posting illustrates trial preparation and digital evidence work. That queue follows cases and court dates; a real estate legal team can instead follow transaction deadlines. Both use source-linked work, and the assignments have different kinds of interruptions.",
+        "roleB": "Title companies, law firms, real estate agencies, and records providers are possible settings. A buyer-side transaction team works to a closing date; a search vendor may deliver a defined set of record references with a separate client review. The City of Los Angeles class specification gives another path: title examination for public property acquisition. Private closing queues can change when transactions move; a public acquisition file runs to the project’s evidence and approval milestones. Those are different examples of how work enters the queue.",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "Review and signing authority",
+        "roleA": "The supervising attorney reviews legal advice and decides the response. Ask whether you submit a reviewed filing, coordinate signatures, or prepare the packet only. The work can be valuable even when the attorney keeps final responsibility.",
+        "roleB": "The search and abstract are evidence for a later decision. Ask which person can approve an exception change, who may issue the commitment, and whether the job also includes regulated escrow activities such as countersigning specified forms.",
+        "defaultVisible": false
+      },
+      {
+        "id": "training",
+        "dimension": "Training and entry route",
+        "roleA": "Compare formal schooling, certificate prerequisites, and the kinds of reviewed writing a program will help you produce. An associate degree is the typical education in the referenced national series; compare job requirements in the office you want. Moving from litigation to property work also means learning how the receiving team checks legal descriptions and title exceptions.",
+        "roleB": "The national benchmark lists high school or equivalent and moderate on-the-job training. Test whether the employer offers supervised practice with real legal descriptions and escalation examples, including when a record search must stop for a reviewer. A municipal acquisition group and a private title company can both value traceable records. Compare whether training covers the documents and review decisions specific to the employer.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "What carries across",
+        "roleA": "A source-linked chronology and careful use of names, dates, and versions transfer directly. Add a record log indexed by property and instrument rather than simply repackaging a matter timeline.",
+        "roleB": "Record retrieval and document comparison transfer directly. Add legal research and structured writing that explains why the cited evidence matters to the attorney’s decision, with a clear limit on the advice you are giving.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A release arrives just before closing",
+    "summary": "Editorial simulation. A property transaction is waiting on a recorded release. The law office and title company are looking at the same property packet but need different evidence to move forward.",
+    "triggerLabel": "What stops the handoff: ",
+    "triggerBody": "A checklist marks the release received. The seller attachment points to a different instrument. The title commitment still shows the release requirement open.",
+    "triggerCaveat": "In this example the parties use a Texas-style commitment. The assigned roles and work queue are simulation rules; a real employer defines who may request, approve, and issue each document.",
+    "rows": [
+      {
+        "stage": "Legal intake",
+        "roleLabel": "Paralegal",
+        "tone": "roleA",
+        "verifiedFacts": "The checklist and the seller attachment exist. Record who sent each item and when, and preserve both versions with their visible references.",
+        "openGaps": "The supplied attachment does not establish that the required lien was released. The client still needs a reviewed answer about the open condition.",
+        "actionAndApproval": "Prepare a short chronology and a draft note. The attorney approves the response and can authorize the assigned coordinator to request the missing record."
+      },
+      {
+        "stage": "Property examination",
+        "roleLabel": "Title examiner",
+        "tone": "roleB",
+        "verifiedFacts": "The title packet identifies the land and has a tracked requirement for the release. The seller attachment identifies a different lien reference.",
+        "openGaps": "No matching recorded release has been verified for the tracked requirement. A similarly named party or the same lot label cannot substitute for matching legal description and record references.",
+        "actionAndApproval": "Preserve the open status and route a traceable exception note to the designated title reviewer. That reviewer decides whether the commitment changes; escrow work is assigned separately."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the file can move again",
+    "recoveryAcceptanceCriteria": "The reviewer can reopen the source record, tie it to the intended property and lien, and document why the condition was cleared or retained. Carry that disposition into the reviewed commitment version and communicate the remaining condition to the authorized participants.",
+    "defenseLayerNote": "Keep the unreviewed seller attachment and the approved disposition in distinguishable places. An inbox checkmark should never overwrite the original record or make the next reader infer that someone approved a release."
+  },
+  "payAndCerts": {
+    "title": "Employee wages, training costs, and authorization",
+    "summary": "Start with the national employee benchmark, then separate your actual offer from the authority it grants you. The California and Texas examples show why the identity of the license holder and the assigned duty matter.",
+    "salaryHeading": "What the national percentiles can tell you",
+    "salaryBody": "The 90th percentile for title examiners, abstractors, and searchers exceeds the 75th percentile for paralegals, even though the title occupation’s median is lower. The sealed US May 2025 OEWS records for SOC 23-2011 show annual P10, P25, P50, P75 and P90 of $44,740, $50,340, $62,890, $80,080 and $101,500. For SOC 23-2093 the five corresponding annual points are $38,170, $47,420, $58,650, $74,810 and $90,830. The published medians for the two detailed occupations are $4,240 apart. These are national straight-time gross wage estimates for covered employees, not an employer’s pay ladder. They exclude self-employment, overtime premiums and the value of employer benefits.\n\nCompare what each employer is buying. One legal opening might have you maintain litigation files and help draft motions; a real estate opening might instead pay you to prepare a matter packet for transactions. A title search opening may pay by scheduled hours while a posted title examination grade may expect you to handle escalated record mismatches. Check which duties sit in the grade, whether extra hours are paid, and whether contingent compensation is defined in writing. Compare the net cost of schooling, including fees after grants and missed earnings, with the earnings and timing of paid on-the-job training. Neither occupation’s training benchmark establishes that a registered apprenticeship is available.\n\nBuild a five-year side-by-side cash-flow estimate. In the first year list tuition, fees, borrowing costs and paid work you can keep while training. For a paid trainee role use the written trainee rate and scheduled hours, plus the date and conditions for moving to the next rate. Then compare city, job level, guaranteed hours, paid leave, insurance contributions and any bonus formula for two offers; model an uncertain bonus as a separate scenario. See how many paid months you would need to recover the entry cost without assuming either route gets a raise. A small national median difference can be less relevant to this calculation than an extra unpaid term or a guaranteed schedule.",
+    "certs": [
+      {
+        "name": "NALA Certified Paralegal and formal education",
+        "officialScope": "NALA’s Certified Paralegal (CP) is a voluntary professional credential with eligibility requirements and an exam. A school certificate is a different award. The national associate-degree benchmark describes typical entry education.",
+        "workplaceBoundary": "A credential can demonstrate training or exam performance. It does not authorize independent legal advice or change who approves the work.",
+        "verificationTips": "Ask a program for total net cost and a writing example. Ask the employer what work a junior hire can prepare, who reviews it, and how review changes after training.",
+        "officialLinks": [
+          {
+            "label": "NALA CP exam eligibility",
+            "href": "https://nala.org/eligibility-requirements-for-certification/",
+            "note": "Check the education and experience pathways before paying for exam preparation."
+          }
+        ]
+      },
+      {
+        "name": "Texas escrow officer",
+        "officialScope": "Texas generally requires a license, appointment and required bond or deposit for covered escrow duties. The rule provides an exception for an attorney acting as escrow officer and sets additional conditions for work in the name of a title agent or direct operation. Non-attorney employees of an attorney performing those duties require licensing and appointment.",
+        "workplaceBoundary": "Searching an instrument and signing an escrow check are distinct duties. A real estate file may pass through both work queues even if one individual only searches records.",
+        "verificationTips": "Verify the appointment, the employer or attorney relationship, and the named entity under which escrow work occurs. A title record search has no authority to sign a check or close a transaction.",
+        "officialLinks": [
+          {
+            "label": "Texas Department of Insurance rule L-2",
+            "href": "https://www.tdi.texas.gov/title/titlem6a.html",
+            "note": "General requirements and appointment provisions."
+          }
+        ]
+      },
+      {
+        "name": "California title company and marketing registration",
+        "officialScope": "California CDI distinguishes licensing of the underwritten title company from registration for a person whose primary duty is marketing title insurance.",
+        "workplaceBoundary": "Preparing an abstract at a title company is distinct from holding the company license or soliciting title insurance under individual registration.",
+        "verificationTips": "Find the employing entity on the official site. Clarify whether the opening involves records work, sales, or a separate closing assignment.",
+        "officialLinks": [
+          {
+            "label": "California Department of Insurance terms",
+            "href": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/03-res/Title-Insurance.cfm",
+            "note": "Underwritten title company, title plant and title marketing representative."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for an offer conversation",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Early supervision",
+        "question": "Which example work product can a new hire own in the first month, and who reviews it before it leaves the team?"
+      },
+      {
+        "label": "Grade and compensation",
+        "question": "Which duties change at the next grade, and how will the employer document training pay and reassess the grade?"
+      },
+      {
+        "label": "Queue pressure",
+        "question": "What happens to the queue when a closing date moves up or a missing source delays the next decision?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skill fit and working conditions separately",
+    "summary": "The artifact you enjoyed making is evidence about the work you want to try. The hours, screen time and kind of interruption still deserve a separate decision.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "sequence",
+        "label": "Summarize a timeline",
+        "summary": "Try turning overlapping emails and source documents into dated entries. Attach only what supports each entry and keep quoted claims separate from the original record.",
+        "interviewQuestions": [
+          "Can you describe how the office checks chronology entries against the exhibit packet?"
+        ]
+      },
+      {
+        "id": "lookup",
+        "label": "Reopen a source record",
+        "summary": "Practice recording the identifier and evidence type with sufficient detail for someone else to retrieve it. A title record reference should survive the loss of your working link.",
+        "interviewQuestions": [
+          "What evidence does the team require alongside a record hit before it is eligible for review?"
+        ]
+      },
+      {
+        "id": "escalate",
+        "label": "Send a clean escalation",
+        "summary": "Write one question that says what decision is blocked, what you already know and what source would change the decision. The person receiving it should know where to start.",
+        "interviewQuestions": [
+          "Can you walk me through one assignment that was escalated rather than completed by the first reviewer?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "calendar",
+        "label": "Shared deadlines",
+        "summary": "Hold an open issue through a deadline without silently changing its status. If that pressure drains you, look for the team’s coverage and review process.",
+        "interviewQuestions": [
+          "How are urgent items handed off at the end of a shift or before a closing?"
+        ]
+      },
+      {
+        "id": "screen",
+        "label": "Detail work on screen",
+        "summary": "Read successive document versions long enough to see whether exact comparison holds your attention. Look for a clear process for taking a break and resuming the review.",
+        "interviewQuestions": [
+          "How are interrupted searches, review notes and incomplete images tracked?"
+        ]
+      },
+      {
+        "id": "client",
+        "label": "Attention to difficult facts",
+        "summary": "A law matter can involve distressed clients. A property file can involve money and timing pressure. Compare how the team routes client questions and protects focus during review.",
+        "interviewQuestions": [
+          "How much direct client or counterparty contact is assigned to a new hire?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What is the last document a new hire can put in the shared queue without a reviewer?"
+    ],
+    "crossTrackNote": "A preference for orderly evidence can fit both roles; the difference is what you want the evidence to answer.",
+    "offlinePrintHint": "Print the tracks and circle one skill and one working condition to check in the interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try the same release discrepancy in two roles",
+    "summary": "Set a five-minute timer and choose one track. Work only from the text below. This desk exercise models the handoff before a property file can move forward.",
+    "publicLinksHeading": "Public form: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Texas title commitment, Schedule C on PDF page 6",
+        "href": "https://www.tdi.texas.gov/title/documents/form_t-07.pdf#page=6",
+        "note": "Read the heading and its purpose. The short case below supplies all transaction facts."
+      }
+    ],
+    "factSummaryHeading": "Desk case: ",
+    "factSummary": "The July 3 file checklist says release R-114 was received for lien D-204 on Lot 8. The July 5 document supplied by the seller is R-141. Its face lists Lot 8 but cites lien D-240. No image or index entry for R-114 is in the packet. The training copy of Schedule C says the release for D-204 is outstanding. For this exercise the supervising attorney approves the legal response, and the designated title reviewer decides whether to revise the commitment. An assigned coordinator can request more records after review.",
+    "taskA": {
+      "title": "Track A: Build an attorney-facing note",
+      "instruction": "Write a two-entry chronology, then one question about what counsel needs before sending a response. Name the open item and identify who approves the response and who may request a missing record."
+    },
+    "taskB": {
+      "title": "Track B: Build an abstract exception note",
+      "instruction": "Write a short instrument cross-reference with the property identifier and both lien references. Recommend a status for the Schedule C requirement and specify what evidence the title reviewer would need before deciding to revise it."
+    },
+    "rubricTitle": "Check the shared items and your track",
+    "rubricPassRule": "Choose one track. Meet the shared checks and your own track’s checks.",
+    "rubricItems": [
+      "Common: Separate the checklist claim from the document supplied.",
+      "Common: Keep release of D-204 open and name the missing proof.",
+      "Track A: Put both events in date order.",
+      "Track A: Identify who approves the response and who may request records.",
+      "Track B: Index the two release references against the stated lien references.",
+      "Track B: Preserve the open status for the authorized title reviewer."
+    ],
+    "sampleAnswerALabel": "Attorney note: ",
+    "sampleAnswerA": "July 3: the checklist says R-114 was received for D-204 on Lot 8, but the file has no image or index entry for R-114. July 5: the seller supplies R-141 for Lot 8, with D-240 as the referenced lien. D-204 stays open. Would you approve asking the assigned coordinator for the recorded R-114 or another record that directly ties a release to D-204 and the correct legal description? I would hold the draft response for the supervising attorney’s approval.",
+    "sampleAnswerBLabel": "Abstract note: ",
+    "sampleAnswerB": "Lot 8, D-204: checklist cites R-114 on July 3, with no record image or index entry supplied. Lot 8, D-240: seller’s July 5 document R-141 identifies this separate lien reference. Retain the D-204 item in Schedule C. After authorization, the assigned coordinator can request a recorded release identifying D-204 and the property. Submit the matching instrument and source reference to the designated title reviewer, who decides whether the requirement can be revised."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Portfolio exercise",
+    "title": "Make one reviewable artifact in 30 days",
+    "summary": "Pick one track. Use the public Closing Disclosure explainer and the public Texas commitment form listed below. All exercises use invented names and record identifiers. They require no client files, accounts, contact with agencies, or real title searches.",
+    "tracks": [
+      {
+        "id": "matter",
+        "title": "Build a matter handoff memo",
+        "badge": "Attorney support",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the CFPB example to identify which closing-document fields a client could flag. Create a blank inquiry log with a source and recipient field."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a simulated attorney-facing chronology with a conflict unrelated to the desk exercise, such as inconsistent borrower names on two draft versions. Preserve both draft dates and flag the gap."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a one-page review memo separating verified differences, client questions and instructions that require counsel. Have a reader identify the blocked decision using the memo alone."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Reconcile the reader’s comments and finish a versioned packet. Include an exhibit index and mark each item as source, draft or approved example."
+          }
+        ]
+      },
+      {
+        "id": "records",
+        "title": "Build an instrument review packet",
+        "badge": "Title records",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the public TDI commitment explanations. Map the distinct purposes of Schedules A, B and C on a blank worksheet."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a small paper set describing a simulated parcel with two legal descriptions and an easement. Separate instrument references from any decisions about policy treatment."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Produce a record index and two flagged items. Ask a reader to match each flagged item to the underlying simulated record using identifiers alone."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Revise the index, document what remains open, and deliver the worksheet and a one-page index guide with version dates."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Pick the next step that helps you decide",
+    "summary": "Choose the tool that answers the question you still have. Bring a short work sample or one interview question with you.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Paralegals and Legal Assistants",
+        "href": "/en/career/jobs/paralegals-and-legal-assistants"
+      },
+      {
+        "label": "Title Examiners, Abstractors, and Searchers",
+        "href": "/en/career/jobs/title-examiners-abstractors-and-searchers"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "See how your interests relate to research, document organization, and other work activities.",
+        "purposeHint": "Use it when deciding what kinds of tasks to try.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work style and conditions before comparing specific employers.",
+        "purposeHint": "Use it when deadlines, contact, or work structure drive your decision.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Explore adjacent roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Try a second comparison if one side of this page appealed to you and you want an alternative.",
+        "purposeHint": "Use this when you have another job title in mind.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare your questions",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Save your interview questions",
+        "description": "Record the source check you liked and one working condition you want to verify.",
+        "purposeHint": "Use this when preparing an interview or shadowing conversation.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "work",
+      "question": "What is the main difference between a paralegal and a title examiner?",
+      "answer": "A paralegal supports a legal matter under supervision, while a title examiner investigates the property record for an authorized title decision. Both may read the same deed. A reviewer on the legal side wants to know what the deed means for the client’s question; a title reviewer wants to know how it lines up with the land description and the other documents in the chain."
+    },
+    {
+      "id": "switch",
+      "question": "Can a paralegal move into title work?",
+      "answer": "Yes, especially when the applicant can show traceable property research and explain how the team reviews an exception. A matter chronology is a useful starting artifact. Add a property index that distinguishes a source reference from a substantive finding, and be ready to explain when you would request a document instead of making an assumption."
+    },
+    {
+      "id": "pay",
+      "question": "How can I compare pay when both postings have broad wage ranges?",
+      "answer": "Compare compensation for the duties the two offers actually include. Separate base pay, overtime or bonuses and any trainee rates. For a grade change, look for named duties such as handling a reviewed affidavit draft or escalating a complex instrument conflict. Ask to see the reviewed deliverable so a document scanning assignment does not get mistaken for training in examination. Put both offers on the same city, level and guaranteed-hour basis, then add benefit costs and expected commute separately."
+    },
+    {
+      "id": "credential",
+      "question": "Does a title searcher need an escrow license?",
+      "answer": "A records-only job and a job with covered escrow duties are different assignments. Start with the actions in the posting and who authorizes them. Texas has a limited attorney exception and separate licensing and appointment rules for covered non-attorney staff. California licenses the underwritten title company and separately registers people hired primarily to market title insurance. Find out which work queue you would actually join."
+    },
+    {
+      "id": "ai",
+      "question": "Which tasks can software or AI help with in 2026?",
+      "answer": "Use software to narrow a search, find duplicate references, or surface candidate differences between two drafts. A scanned index image can contain a wrong character after OCR, and similar instrument identifiers may refer to different burdens. Compare the output to the record image and the legal description. The accountable attorney still decides the legal response, and the authorized title reviewer still decides what to do with a coverage-related item."
+    },
+    {
+      "id": "sample",
+      "question": "What should a junior candidate bring to an interview?",
+      "answer": "Bring a short simulated artifact and the records or annotations someone would need to check it. For legal support, use an evidence memo with one unresolved question; for title work, use an index and an exception note. Leave real client and transaction records out of your sample. Be ready to describe one decision you would route for approval and how you would identify the reviewer."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "US tasks and wage evidence",
+      "links": [
+        {
+          "label": "O*NET paralegal tasks",
+          "href": "https://www.onetonline.org/link/details/23-2011.00",
+          "note": "Task categories and example titles."
+        },
+        {
+          "label": "O*NET title examination tasks",
+          "href": "https://www.onetonline.org/link/details/23-2093.00",
+          "note": "Occupation and sample job titles."
+        },
+        {
+          "label": "May 2025 OEWS tables",
+          "href": "https://www.bls.gov/oes/tables.htm",
+          "note": "National detailed occupation release."
+        },
+        {
+          "label": "BLS education and projections",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Education and training fields by occupation."
+        },
+        {
+          "label": "OEWS data definitions",
+          "href": "https://download.bls.gov/pub/time.series/oe/oe.txt",
+          "note": "Section 1 describes employee scope."
+        },
+        {
+          "label": "Paralegals and Legal Assistants national wages",
+          "href": "https://www.onetonline.org/link/localwages/23-2011.00",
+          "note": "United States annual wage percentiles, source BLS 2025."
+        },
+        {
+          "label": "Title Examiners, Abstractors, and Searchers national wages",
+          "href": "https://www.onetonline.org/link/localwages/23-2093.00",
+          "note": "United States annual wage percentiles, source BLS 2025."
+        }
+      ]
+    },
+    {
+      "id": "state",
+      "title": "State authorization and public forms",
+      "links": [
+        {
+          "label": "California CDI title insurance terms",
+          "href": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/03-res/Title-Insurance.cfm",
+          "note": "Company license and marketing registration distinctions."
+        },
+        {
+          "label": "Texas TDI escrow officer requirements",
+          "href": "https://www.tdi.texas.gov/title/titlem6a.html",
+          "note": "Administrative Rule L-2."
+        },
+        {
+          "label": "Texas TDI Form T-7",
+          "href": "https://www.tdi.texas.gov/title/documents/form_t-07.pdf#page=6",
+          "note": "PDF page 6, Schedule C."
+        },
+        {
+          "label": "CFPB Closing Disclosure explainer",
+          "href": "https://www.consumerfinance.gov/owning-a-home/closing-disclosure/",
+          "note": "Public references for working with a separate disclosure."
+        }
+      ]
+    },
+    {
+      "id": "practice-and-training",
+      "title": "Professional credentials and employer examples",
+      "links": [
+        {
+          "label": "NALA CP eligibility",
+          "href": "https://nala.org/eligibility-requirements-for-certification/",
+          "note": "Professional certification with its own eligibility routes."
+        },
+        {
+          "label": "Kings County District Attorney paralegal specialist",
+          "href": "https://cityjobs.nyc.gov/job/paralegal-specialist-in-brooklyn-jid-49269",
+          "note": "Public posting, November 16, 2026. An example of prosecution support."
+        },
+        {
+          "label": "Los Angeles municipal title examiner",
+          "href": "https://personnel.lacity.gov/jobs/position-information/index.cfm?job_id=1943",
+          "note": "Class specification for municipal title duties, not an opening count."
+        }
+      ]
+    }
+  ]
+}

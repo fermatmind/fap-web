@@ -1,0 +1,605 @@
+{
+  "pairId": "chemical-technicians-vs-nanotechnology-engineering-technologists-and-technicians",
+  "locale": "en",
+  "title": "Chemical Technicians vs. Nanotechnology Technicians: Track the Chemistry or the Nanoscale Process?",
+  "shortTitle": "Chemical Technicians vs. Nanotechnology Technicians",
+  "description": "Compare chemical and nanotechnology technician work, measurement records, pay and training.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A team receives two reports about a material. One records a gold mass fraction; another describes particle diameter using two measurement methods. The numbers answer different questions, use different units and may not share the same evidence status. A chemical technician might help document an analytical result and its method. A nanotechnology technician might work with imaging, particle characterization or process equipment under an engineering team's supervision. A reported number is useful only when the sample, method and limits remain attached.\n\nChemical technicians support chemical and physical testing, research or production by preparing records, using instruments and communicating results. Nanotechnology engineering technologists and technicians may operate production equipment, produce images or measurements and document nanoscale materials or devices. Chemistry and nanotechnology overlap: the actual employer determines whether a role focuses on lab analysis, manufacturing, characterization or a combination.\n\nO*NET lists chemical technicians as Holland IRC and nanotechnology engineering technologists and technicians as Holland RIC. These interest codes describe work activities, not lab competence, exposure tolerance or permission to operate equipment. Review a real job's training, supervision and safety procedures before drawing conclusions about fit.\n",
+    "roleA": {
+      "badgeTitle": "Chemical technician",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Chemical technician, laboratory technician, quality technician",
+      "keywords": "Sample, chemistry, method, result"
+    },
+    "roleB": {
+      "badgeTitle": "Nanotechnology technician",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Nanotechnology technician, process technician, research technician",
+      "keywords": "Nanoscale, microscopy, measurement, process"
+    },
+    "interviewBoundaryTitle": "Which result does the role own?",
+    "interviewBoundaryQuestions": [
+      "Which samples, instruments and records does the job use?",
+      "Who reviews results and authorizes equipment use?"
+    ],
+    "riasecBoundaryNote": "Interest codes describe activities, not lab competence or equipment authority."
+  },
+  "topology": {
+    "title": "One report, two quantities",
+    "summary": "Chemical and nanoscale notes preserve different methods and evidence limits.",
+    "ariaLabel": "Chemical and nanoscale data handoff",
+    "leftZoneTitle": "Chemical data",
+    "leftSteps": [
+      {
+        "title": "Identify",
+        "detail": "Name sample, analyte and source."
+      },
+      {
+        "title": "Record",
+        "detail": "Keep value, unit and information status together."
+      },
+      {
+        "title": "Escalate",
+        "detail": "Request current sample and method records."
+      }
+    ],
+    "centerZoneTitle": "Shared source",
+    "upperBridge": {
+      "title": "Identity",
+      "line1": "Use the same archived NIST report.",
+      "line2": "Distinguish mass fraction from particle diameter."
+    },
+    "lowerBridge": {
+      "title": "Limits",
+      "line1": "Mark expired values and unknown current inputs.",
+      "line2": "A paper note cannot validate or calibrate."
+    },
+    "rightZoneTitle": "Nanoscale data",
+    "rightSteps": [
+      {
+        "title": "Identify",
+        "detail": "Name each measurement method and sample form."
+      },
+      {
+        "title": "Compare",
+        "detail": "Record diameter and uncertainty without overclaiming."
+      },
+      {
+        "title": "Escalate",
+        "detail": "Request current instrument and sample records."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "The useful distinction is the question a result answers. A mass fraction describes the amount of an element relative to sample mass; a particle diameter describes a dimension under a particular measurement method. The same employee may work with both in some organizations, but one result does not automatically validate the other. Ask which records connect a sample, method, instrument and reviewer.",
+    "roleAColumn": "Chemical technician",
+    "roleBColumn": "Nanotechnology technician",
+    "expandButtonLabel": "Show 3 more rows",
+    "collapseButtonLabel": "Hide 3 rows",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main output",
+        "roleA": "A chemical or physical test record, result or exception for review.",
+        "roleB": "A measurement, image, process record or material/device characterization for an engineering team.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "Which sample, analyte, method and quality checks define the result?",
+        "roleB": "Which specimen, nanoscale feature, instrument and process history define the observation?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Sample identity, analytical method, units, controls and uncertainty.",
+        "roleB": "Sample identity, preparation history, imaging or measurement method, units and uncertainty.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Analytical instruments, laboratory records and approved data systems.",
+        "roleB": "Microscopy, particle-size analysis, process equipment and approved records, depending on the job.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Review",
+        "roleA": "Check that the reported chemical quantity and quality flags match the method.",
+        "roleB": "Check whether an image or dimension corresponds to the intended sample and method.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Employers and settings",
+        "roleA": "Testing laboratories, manufacturers, research organizations and other chemical operations.",
+        "roleB": "Research and development, manufacturing and engineering organizations using nanoscale materials or devices.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Environment and cost",
+        "roleA": "Lab or manufacturing work can involve chemical exposure controls, sample deadlines and production shifts.",
+        "roleB": "Research or production work can involve controlled spaces, supervised equipment use and repeated sample or process checks.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Entry and authority",
+        "roleA": "BLS says an associate's degree or two years of postsecondary education is typical, with on-the-job training.",
+        "roleB": "O*NET describes equipment and microscopy work under nanoengineering staff; education and paid training depend on the actual post.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One report, two quantities",
+    "summary": "NIST's archived Report of Investigation for Reference Material 8013 describes nominal 60-nanometer gold nanoparticles. Its Table 1 reports a TEM mean diameter for dry particles deposited on a substrate and a DLS result for a liquid suspension; its Table 2 reports chemical information values. The report's reference-value assignment expired on October 25, 2018, and NIST lists the material as discontinued. It is useful here only as a historical paper source, not for present calibration.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "An imagined education team asks a chemical technician and a nanotechnology technician to prepare separate notes from that report. Coordinator Morgan Lee approves the notes' wording; each assigned writer corrects their own. The team has not supplied a current reference material, instrument calibration, raw measurements or a laboratory procedure. No sample handling, experiment, equipment operation, calibration or safety determination is authorized.",
+    "triggerCaveat": "The archived report cannot validate a present sample or instrument.",
+    "rows": [
+      {
+        "stage": "Chemical note",
+        "roleLabel": "Chemical technician",
+        "tone": "roleA",
+        "verifiedFacts": "Table 2 reports a gold mass fraction as an information value.",
+        "openGaps": "Current sample and analytical method are not supplied.",
+        "actionAndApproval": "The technician records the value and traceability limit."
+      },
+      {
+        "stage": "Nanoscale note",
+        "roleLabel": "Nanotechnology technician",
+        "tone": "roleB",
+        "verifiedFacts": "Table 1 lists method-specific particle diameters and uncertainties.",
+        "openGaps": "Current instrument and reference-material records are absent.",
+        "actionAndApproval": "The technician records methods, sample forms and the comparison limit."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review or escalate the notes",
+    "recoveryAcceptanceCriteria": "Both notes identify the archived NIST report and expiration. The chemical note preserves the mass-fraction information-value and traceability limits; the nano note preserves method, sample form, uncertainty and central-value difference. Leave current inputs unknown; assigned writers correct notes and Lee approves only paper.",
+    "defenseLayerNote": "The chemical note can identify the reported gold mass fraction and its information-value status. The nano note can identify the two diameter methods, sample forms and a difference between their central values. NIST says information values in Table 2 cannot establish metrological traceability. A historical report or a comparison of two numbers does not validate a new sample or prove that a method is suitable for a current assignment."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and workplace scope",
+    "summary": "Compare employee wage categories and the actual workplace assignment.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual wages for chemical technicians are $41,740 at the 10th percentile, $48,530 at the 25th, $60,390 at the median, $75,900 at the 75th and $92,040 at the 90th. O*NET displays the broader Industrial Engineering Technologists and Technicians group for its nanotechnology profile: $47,300, $55,760, $66,120, $80,280 and $99,150 at those same points. The broader group's median is not a nano-specific median, so the two medians do not establish an exact pay gap between these jobs. The distributions overlap, and a national percentile is not a starting offer.\n\nOEWS reports gross straight-time employee wages. It excludes self-employment, overtime, shift differentials, nonproduction bonuses and employer costs for supplementary benefits; certain production bonuses and commissions are included. A research lab, testing company or production facility may use different schedules and pay structures. Ask for the written base rate, scheduled paid hours, any applicable shift premium or overtime, benefits and training time.\n\nFor a five-year comparison, add assumed gross pay for expected paid months and subtract net tuition, required fees and borrowing costs. List taxes, benefits, travel and equipment separately. A paid trainee period, an associate program or a longer degree can change when earnings begin. Use actual offers and program prices, and model a later start rather than treating a national wage point as guaranteed take-home pay.",
+    "certs": [
+      {
+        "name": "Education and supervised training",
+        "officialScope": "BLS says chemical technicians typically need an associate's degree or two years of postsecondary education, and they generally receive on-the-job training. A specific employer may expect a different combination of education and experience. The nanotechnology job can involve research, characterization or production equipment; ask whether the opening requires a degree, prior instrument experience, supervised training or a particular manufacturing process. The title alone does not establish a universal education requirement for every nano position.",
+        "workplaceBoundary": "The actual role and employer determine preparation and duties.",
+        "verificationTips": "Ask which instruction and equipment training are paid.",
+        "officialLinks": [
+          {
+            "label": "BLS chemical technicians",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/chemical-technicians.htm"
+          },
+          {
+            "label": "O*NET nanotechnology technicians",
+            "href": "https://www.onetonline.org/link/details/17-3026.01"
+          }
+        ]
+      },
+      {
+        "name": "Federal, California and Washington workplace rules",
+        "officialScope": "Federal OSHA's laboratory standard addresses defined laboratory use of hazardous chemicals and requires covered employers to implement a chemical hygiene plan. Its scope does not cover every activity in every laboratory: production and some quality-control uses may fall under other requirements. California's occupational-safety rules similarly define covered laboratory use, while Washington's rule defines an employer's chemical hygiene plan and designated officer. These are workplace duties and scope examples, not evidence of a universal personal license for both job titles. Ask the employer which safety rules apply to the actual activity, what training is paid, who maintains the written procedures and how employees report an equipment or exposure concern. A paper exercise is not training to handle a chemical or operate a microscope. Do not infer that an old NIST document authorizes present use of an expired material, or that a state workplace standard substitutes for the employer's current procedures.",
+        "workplaceBoundary": "These defined employer workplace duties do not establish a universal personal license.",
+        "verificationTips": "Ask the employer and responsible agency about the actual activity.",
+        "officialLinks": [
+          {
+            "label": "OSHA laboratory standard",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1450"
+          },
+          {
+            "label": "California laboratory rule",
+            "href": "https://www.dir.ca.gov/title8/5191.html"
+          },
+          {
+            "label": "Washington laboratory definitions",
+            "href": "https://app.leg.wa.gov/wac/default.aspx?cite=296-828-099"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the assignment",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Tasks",
+        "question": "Is the role focused on chemical testing, characterization or production?"
+      },
+      {
+        "label": "Training",
+        "question": "What supervised instrument and safety instruction is paid?"
+      },
+      {
+        "label": "Review",
+        "question": "Who reviews records and authorizes actual work?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two paper portfolios",
+    "summary": "Use public documents and paper notes only. Do not prepare or handle samples, operate instruments, perform a test or calibration, or treat the expired RM 8013 as a current standard. Record sources and unresolved questions with each artifact.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Chemical technician",
+        "badge": "Chemistry",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read OSHA's Chemical Hygiene Plan fact sheet and O*NET's chemical technician Tasks. Draft a workplace-question card distinguishing an employer's written plan from a technician's assigned procedures. Acceptance: cite both sources, identify two questions for a lab supervisor and do not claim a real workplace is compliant."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read NIST's archived RM 8013 report Table 2. Create a paper data dictionary comparing the reported pH and electrolytic conductivity entries, including units or measurement conditions where supplied, and label them information values. Acceptance: distinguish those entries from the gold mass fraction used in the five-minute exercise and state the report's historical expiration and traceability limit."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California's laboratory standard §5191 and Washington's WAC 296-828-099 definition of chemical hygiene plan. Make a source-cited comparison of each rule's described workplace scope or definition and list one question for each state authority. Acceptance: distinguish employer duties from a personal occupational license and do not assess a real lab."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read BLS's chemical technician profile and OSHA's lab-standard page. Prepare an employer-interview sheet about sample records, paid training, reviewer authority and which rules govern the actual activity. Acceptance: identify one lab-standard scope limitation and label unknown employer procedures as unknown; do not design or perform an experiment."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Nanotechnology technician",
+        "badge": "Nanoscale",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read NIST's archived RM 8013 report Table 1. Make a paper comparison card for AFM and SEM values, sample forms and expanded uncertainties, separate from the exercise's TEM and DLS comparison. Acceptance: cite the table, identify the material's expired status and do not claim a new measurement."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read NIST's 2008 article on gold reference materials. Draw a source-cited workflow card listing two measurement methods NIST names and a question about why sample form or method should accompany a reported particle size. Acceptance: distinguish the historical reference materials from an available current calibration product; no sample or software is needed."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read NIOSH's “Measuring the Small Things” bulletin. Prepare an exposure-assessment question sheet identifying two particle properties NIOSH discusses and why a real workplace needs its own assessment. Acceptance: cite NIOSH and do not pronounce an exposure safe or unsafe."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read O*NET's nanotechnology technician Tasks and Thermo Fisher's Amira features page. Prepare an engineering-team handoff card about one measurement task, an image-analysis capability and two questions a supervisor must resolve before using an automated output. Acceptance: cite both sources and do not claim a specific product is required or that an image alone validates a sample."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare skills and conditions",
+    "summary": "A chemical technician may work with samples arriving from a production line, an environmental program or a research project. The technician may prepare or test materials under the lab's procedures, record results and alert a reviewer when a control or record is missing. Ask how sample identities are maintained, which instruments are used, how errors are investigated and whether shifts follow a production schedule. Accuracy includes knowing when a result cannot be released yet.\n\nA nanotechnology technician may work with microscopes, particle-size analysis or production equipment under nanoengineering staff. The assignment may involve maintaining records, checking process conditions and associating a measurement with the correct specimen. Sample form and method matter: a dry deposited particle image and a liquid-suspension measurement need context before their values are compared. Ask how equipment time is scheduled, who reviews images and how a trainee progresses from routine preparation to supervised characterization.\n\nMoving between these paths may reuse careful documentation, measurement and troubleshooting, but the work is not interchangeable. A chemistry technician can learn the employer's imaging or nanoscale process with supervision. A nano technician can learn an analytical method and its quality controls in a chemical lab. Ask for a representative record, paid training and the tasks a new employee is allowed to perform before assuming a change requires no preparation.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Chemical record",
+        "summary": "Keep analyte, unit and method together.",
+        "interviewQuestions": [
+          "Who reviews a flagged result?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Nanoscale measurement",
+        "summary": "Keep method, sample form and uncertainty together.",
+        "interviewQuestions": [
+          "Who reviews an image?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Sample identity",
+        "summary": "Check records and unresolved controls.",
+        "interviewQuestions": [
+          "How are missing records handled?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Process record",
+        "summary": "Connect specimen, equipment and process history.",
+        "interviewQuestions": [
+          "Who authorizes changes?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Lab or production",
+        "summary": "Ask about shifts, sample queues and training.",
+        "interviewQuestions": [
+          "Which hours are paid?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Shared equipment",
+        "summary": "Ask about scheduling and supervised practice.",
+        "interviewQuestions": [
+          "Who trains new staff?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Safety scope",
+        "summary": "Ask which employer procedures cover the actual activity.",
+        "interviewQuestions": [
+          "Who maintains the plan?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Review",
+        "summary": "Ask how process and image results are checked.",
+        "interviewQuestions": [
+          "Who may release the result?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews a result and authorizes the actual work?"
+    ],
+    "crossTrackNote": "Archived values and paper notes cannot validate a new sample or calibrate equipment.",
+    "offlinePrintHint": "Bring these questions to an employer or program."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try an archived measurement report",
+    "summary": "Choose one track: five minutes.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "NIST RM 8013 archived report",
+        "href": "https://tsapps.nist.gov/srmext/certificates/archives/8013.pdf",
+        "note": "Pages 1–3."
+      },
+      {
+        "label": "NIST discontinued status",
+        "href": "https://shop.nist.gov/ccrz__ProductDetails?sku=8013",
+        "note": "Historical material."
+      },
+      {
+        "label": "Chemical technician tasks",
+        "href": "https://www.onetonline.org/link/details/19-4031.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Nanotechnology technician tasks",
+        "href": "https://www.onetonline.org/link/details/17-3026.01",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "An imagined education team needs two notes explaining different kinds of reported measurement. The team has no current reference material, instrument calibration, raw measurements, laboratory procedure or authorization to handle samples. Lead Morgan Lee approves paper notes; each assigned writer corrects their own note. No lab work, chemical handling, instrument use, calibration or safety determination is authorized.",
+    "taskA": {
+      "title": "Track A · Chemical data",
+      "instruction": "Write a chemical-data note to Lee identifying NIST, RM 8013, the archived report and its expiration. Report the Table 2 gold mass fraction with its unit and uncertainty; explain that NIST calls it an information value and says such values cannot establish metrological traceability. Cite a relevant O*NET chemical-technician task. Name two current inputs required before interpreting a new laboratory result, and state that the report’s reference values expired and why the gold information value cannot validate that result."
+    },
+    "taskB": {
+      "title": "Track B · Nanoscale data",
+      "instruction": "Write a nanoscale-measurement note to Lee identifying the same report and expiration. From Table 1, report the TEM and 173-degree backscatter DLS mean diameters with their uncertainties and sample forms; calculate the difference between the two reported central values. Cite a relevant O*NET nano-technician task. Name two current inputs needed before comparing new measurements, distinguish Lee's paper approval from the writer's correction, and explain why the historic values do not calibrate an instrument or establish current sample quality."
+    },
+    "rubricTitle": "Check",
+    "rubricHeading": "Review",
+    "rubricPassRule": "Meet common and chosen-track checks.",
+    "rubricItems": [
+      "Common: Cite NIST RM 8013 and expiration, the relevant O*NET task and two missing current inputs.",
+      "Track A: Give 51.86 ± 0.64 micrograms per gram, information-value and traceability limits, and address Lee.",
+      "Track B: Give TEM and DLS values, uncertainties and sample forms, the 0.6 nm difference, approval/correction and calibration limits.",
+      "Common: Escalate missing or conflicting records to Lee; no real laboratory action is approved."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: The reference values in NIST's archived Report of Investigation for RM 8013 expired October 25, 2018. Table 2 reports a gold mass fraction of 51.86 ± 0.64 micrograms per gram as an information value. NIST states information values cannot establish metrological traceability. O*NET lists compiling and interpreting chemical test results as a chemical-technician task. Before interpreting a new result, check the current sample identity and the current method and calibration records. The gold information value cannot validate a new result. Escalate missing or conflicting records to Lee; no laboratory action is approved.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "To Morgan Lee: The reference values in NIST's archived RM 8013 report expired October 25, 2018. Table 1 gives TEM 56.0 ± 0.5 nm for dry material deposited on a substrate and 173-degree backscatter DLS 56.6 ± 1.4 nm for a liquid suspension. The central values differ by 0.6 nm; this alone does not prove a significant method difference. O*NET lists producing images or measurements as a nanotechnology technician task. A new comparison needs current sample identity and current instrument and reference-material records. Lee approves this paper note; the assigned writer corrects it. Historic values cannot calibrate an instrument or establish current sample quality; escalate missing or conflicting records to Lee. No real laboratory action is approved."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Chemical Technicians",
+        "href": "/en/career/jobs/chemical-technicians"
+      },
+      {
+        "label": "Nanotechnology Technicians",
+        "href": "/en/career/jobs/nanotechnology-engineering-technologists-and-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher national median?",
+      "answer": "May 2025 OEWS reports $60,390 for chemical technicians. O*NET displays $66,120 for the broader Industrial Engineering Technologists and Technicians group alongside its nanotechnology profile. That wider figure includes other jobs and is not a nano-only median, so the two numbers cannot establish an exact pay gap for these careers."
+    },
+    {
+      "id": "2",
+      "question": "Do the published wage ranges overlap?",
+      "answer": "Yes. The chemical-technician 75th percentile is $75,900, above the broader industrial-technician median of $66,120. The broader group is not a pure nanotechnology sample; neither percentile predicts an individual's offer or promotion."
+    },
+    {
+      "id": "3",
+      "question": "Are overtime and benefits included?",
+      "answer": "OEWS measures gross straight-time employee wages and excludes overtime, shift differentials, self-employment, nonproduction bonuses and employer costs for supplementary benefits. Certain production bonuses and commissions are included. Compare the actual offer's shifts, overtime, training and benefits separately."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare offers and advancement?",
+      "answer": "Compare same-area roles at similar experience and responsibility. Convert an hourly base using scheduled paid hours or compare written salaries, then list actual shift premiums, overtime, bonuses, benefits and equipment separately. Ask how grades reflect supervised testing, instrument responsibility, process checks and review; ask whether a new hire can progress beyond repetitive sample logging to supervised analysis or characterization. Confirm pay ranges and bonus criteria in writing; a national upper percentile is not a promised raise."
+    },
+    {
+      "id": "5",
+      "question": "What education should I budget for?",
+      "answer": "BLS describes an associate's degree or two years of postsecondary education and on-the-job training as typical for chemical technicians. Nano job requirements depend on the actual research, production or instrument assignment. Compare the posting, paid training, tuition and borrowing costs rather than assuming a universal degree for either role."
+    },
+    {
+      "id": "6",
+      "question": "Do both jobs require a laboratory license?",
+      "answer": "The cited federal, California and Washington provisions address particular employer workplace safety duties and definitions, not a universal personal license for every worker with either title. Scope varies by activity. Ask the employer and responsible state agency which rules and qualifications apply to the actual job."
+    },
+    {
+      "id": "7",
+      "question": "Can AI do this work in 2026?",
+      "answer": "Thermo Fisher describes AI-assisted segmentation in its Amira image-analysis software. An automated boundary or count may still be wrong, depend on image quality or refer to the wrong sample. A qualified reviewer must check the image, method and records under workplace procedures; generated output cannot establish traceability, validate a sample or authorize equipment use."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET chemical technicians",
+          "href": "https://www.onetonline.org/link/details/19-4031.00"
+        },
+        {
+          "label": "Chemical technician wages",
+          "href": "https://www.onetonline.org/link/localwages/19-4031.00"
+        },
+        {
+          "label": "O*NET nanotechnology technicians",
+          "href": "https://www.onetonline.org/link/details/17-3026.01"
+        },
+        {
+          "label": "Broader industrial technician wages",
+          "href": "https://www.onetonline.org/link/localwages/17-3026.01"
+        },
+        {
+          "label": "BLS wage technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS chemical technicians",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/chemical-technicians.htm"
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Measurement and workplace sources",
+      "links": [
+        {
+          "label": "NIST RM 8013 archived report",
+          "href": "https://tsapps.nist.gov/srmext/certificates/archives/8013.pdf"
+        },
+        {
+          "label": "NIST RM 8013 discontinued",
+          "href": "https://shop.nist.gov/ccrz__ProductDetails?sku=8013"
+        },
+        {
+          "label": "NIST gold materials article",
+          "href": "https://www.nist.gov/news-events/news/2008/01/nist-reference-materials-are-gold-standard-bio-nanotech-research"
+        },
+        {
+          "label": "OSHA chemical hygiene plan",
+          "href": "https://www.osha.gov/sites/default/files/publications/OSHAFACTSHEET-LABORATORY-SAFETY-CHEMICAL-HYGIENE-PLAN.pdf"
+        },
+        {
+          "label": "OSHA laboratory standard",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1450"
+        },
+        {
+          "label": "OSHA lab standard scope",
+          "href": "https://www.osha.gov/etools/hospitals/laboratory/osha-laboratory-standard"
+        },
+        {
+          "label": "California laboratory rule",
+          "href": "https://www.dir.ca.gov/title8/5191.html"
+        },
+        {
+          "label": "Washington laboratory definitions",
+          "href": "https://app.leg.wa.gov/wac/default.aspx?cite=296-828-099"
+        },
+        {
+          "label": "NIOSH nanoparticle measurement bulletin",
+          "href": "https://www.cdc.gov/niosh/bulletin/2024/nano-20-measurement.html"
+        },
+        {
+          "label": "Thermo Fisher Amira features",
+          "href": "https://www.thermofisher.com/us/en/home/electron-microscopy/products/software-em-3d-vis/amira-software/features.html"
+        }
+      ]
+    }
+  ]
+}

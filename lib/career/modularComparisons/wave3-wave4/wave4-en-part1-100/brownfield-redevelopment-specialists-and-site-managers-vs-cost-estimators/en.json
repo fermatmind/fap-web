@@ -1,0 +1,577 @@
+{
+  "pairId": "brownfield-redevelopment-specialists-and-site-managers-vs-cost-estimators",
+  "locale": "en",
+  "title": "Brownfield Redevelopment Specialists vs. Cost Estimators: Define the Site Scope or Price the Work?",
+  "shortTitle": "Brownfield Redevelopment Specialists vs. Cost Estimators",
+  "description": "Compare brownfield coordination and cost estimating, wages, training and authority.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A city plans to reuse an old warehouse. The north-area investigation report has arrived, but assessment of the south area is incomplete. A brownfield specialist records the known site conditions and the investigation still needed. A cost estimator prices the defined work, documents quantities and assumptions, and leaves unknown south-area work unpriced. An estimate can inform a budget decision before every detail is known, but it cannot turn missing investigation into a cleanup approval.\n\nBrownfield redevelopment specialists and site managers coordinate assessment, cleanup and reuse of potentially contaminated properties. Cost estimators calculate the time, materials, labor and other resources needed for a product, project or service. A site manager may also develop cost assumptions; an estimator may visit a site and request technical records. The practical distinction is which decision you want to own: the changing site scope and its handoffs, or the quantities, prices and exclusions behind an estimate.\n\nFermatMind's six-axis interest ranking is Holland CER for the brownfield occupation and Holland CEI for cost estimators. Both patterns emphasize organizing work and information. Interest is an invitation to try a task, not a site access permit, a professional license or an authority to approve a budget.\n",
+    "roleA": {
+      "badgeTitle": "Brownfield redevelopment specialist",
+      "riasecLabel": "Holland CER",
+      "aliases": "Brownfield site manager, redevelopment coordinator",
+      "keywords": "Site history, cleanup, reuse"
+    },
+    "roleB": {
+      "badgeTitle": "Cost estimator",
+      "riasecLabel": "Holland CEI",
+      "aliases": "Construction estimator, manufacturing estimator",
+      "keywords": "Quantities, costs, assumptions"
+    },
+    "interviewBoundaryTitle": "Who defines and prices the work?",
+    "interviewBoundaryQuestions": [
+      "Who verifies the site investigation and scope?",
+      "Who reviews quantities, prices and exclusions?"
+    ],
+    "riasecBoundaryNote": "Interests do not grant site access, professional certification or budget authority."
+  },
+  "topology": {
+    "title": "From site scope to an estimate",
+    "summary": "Site coordination and cost estimating address different parts of a project.",
+    "ariaLabel": "Brownfield site and cost estimate workflows",
+    "leftZoneTitle": "Site coordination",
+    "leftSteps": [
+      {
+        "title": "Collect",
+        "detail": "Assemble site history and investigation records."
+      },
+      {
+        "title": "Identify",
+        "detail": "Record missing assessment and scope decisions."
+      },
+      {
+        "title": "Hand off",
+        "detail": "Send updates to qualified reviewers."
+      }
+    ],
+    "centerZoneTitle": "Shared controls",
+    "upperBridge": {
+      "title": "Evidence",
+      "line1": "Separate defined scope from unknown work.",
+      "line2": "Record each assumption and source."
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "The director approves the paper note.",
+      "line2": "Assigned staff correct it; site approvals remain separate."
+    },
+    "rightZoneTitle": "Cost estimate",
+    "rightSteps": [
+      {
+        "title": "Measure",
+        "detail": "Identify quantities in the defined scope."
+      },
+      {
+        "title": "Price",
+        "detail": "Document rates, quotes and exclusions."
+      },
+      {
+        "title": "Revise",
+        "detail": "Update when authorized scope changes."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "A scope gap affects both roles differently. The site specialist can identify an outstanding investigation and the person responsible for it. The estimator can price the known portion and show what has not been measured or quoted. Ask an employer who validates technical assumptions, who owns the estimate version and which changes require a new review. A low number without an exclusion can be more misleading than an estimate that clearly leaves a portion open.",
+    "roleAColumn": "Brownfield specialist",
+    "roleBColumn": "Cost estimator",
+    "expandButtonLabel": "Show entry and training, working cost and credentials",
+    "collapseButtonLabel": "Hide entry and training, working cost and credentials",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main output",
+        "roleA": "Site history, investigation status, cleanup coordination and reuse handoff.",
+        "roleB": "A cost estimate with quantities, prices, assumptions, exclusions and a basis for revision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Evidence",
+        "roleA": "Prior uses, environmental reports, access, agency correspondence and cleanup plans.",
+        "roleB": "Drawings or specifications, takeoffs, labor rates, supplier prices, schedules and scope.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Site maps, environmental reports, project schedules and agency document systems.",
+        "roleB": "Spreadsheets, estimating software, drawings, quantity takeoffs and bid records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "People",
+        "roleA": "Owners, regulators, consultants, contractors and community members.",
+        "roleB": "Project managers, engineers, suppliers, contractors and sometimes manufacturing teams.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Authority",
+        "roleA": "A coordinator tracks information and qualified review; a title does not approve a remedy.",
+        "roleB": "An estimator documents cost and uncertainty; a price does not authorize site work or spending.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Entry and training",
+        "roleA": "Ask about supervised site coordination, environmental records and paid safety training.",
+        "roleB": "Ask about construction or manufacturing quantities, pricing, software and supervised estimate review.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Working cost",
+        "roleA": "Desk coordination may alternate with site visits, walking and weather; project scope can change.",
+        "roleB": "Office takeoffs and spreadsheets can involve long sitting and bid deadlines; some jobs also visit sites.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Credentials",
+        "roleA": "Specific regulated cleanup documents can require a qualified professional and state approval.",
+        "roleB": "Estimating credentials may be valued by employers; check the actual assignment and professional scope.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An unfinished south-area assessment",
+    "summary": "In an invented warehouse reuse project, an environmental professional supplies the north-area report and notes that the south-area assessment is incomplete. A fencing quote covers the north area only. The site coordinator lists the missing south-area investigation and sends a scope update to the project director. The estimator records the north-area quote and identifies the south area as unpriced; the example does not provide a quantity or price for that area.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "Project director Morgan Lee approves the paper comparison and assigns a site coordinator to document the available records and an estimator to prepare the pricing note. Lee may close the invented note only when it identifies the north quote's scope, labels the south assessment and price as missing, and records who will review an updated scope and estimate. If the report or quote conflicts, the note remains open for correction and escalation. No sampling, cleanup, bid submission, purchase or construction is authorized.",
+    "triggerCaveat": "This is an invented paper exercise, not a project authorization.",
+    "rows": [
+      {
+        "stage": "Site handoff",
+        "roleLabel": "Brownfield specialist",
+        "tone": "roleA",
+        "verifiedFacts": "The invented north report is available; the south assessment is incomplete.",
+        "openGaps": "The south scope and technical findings remain unknown.",
+        "actionAndApproval": "Director Morgan Lee approves the paper comparison and assigns the coordinator."
+      },
+      {
+        "stage": "Cost note",
+        "roleLabel": "Cost estimator",
+        "tone": "roleB",
+        "verifiedFacts": "The invented quote covers north-area fencing only.",
+        "openGaps": "The south area has no supplied quantity or price.",
+        "actionAndApproval": "Lee approves the note; the assigned estimator documents the exclusion."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Complete or escalate the simulation",
+    "recoveryAcceptanceCriteria": "Project director Morgan Lee approves the paper comparison and assigns a site coordinator to document the available records and an estimator to prepare the pricing note. Lee may close the invented note only when it identifies the north quote's scope, labels the south assessment and price as missing, and records who will review an updated scope and estimate. If the report or quote conflicts, the note remains open for correction and escalation. No sampling, cleanup, bid submission, purchase or construction is authorized.",
+    "defenseLayerNote": "A real estimate depends on defined work, quantities, local prices, schedule and contract terms. A new site report may change the scope and require a revised estimate; it does not automatically establish what remediation is necessary. Qualified professionals and the relevant agency determine the technical and regulatory path. The EPA example below is a historical assessment budget, not this warehouse project, a current bid or evidence that a site is safe to enter."
+  },
+  "payAndCerts": {
+    "title": "Pay, qualifications and project authority",
+    "summary": "The brownfield wage figures use a broader OEWS manager category.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "O*NET links brownfield redevelopment specialists to the broader OEWS category Managers, All Other. Its May 2025 annual 10th, 25th, median, 75th and 90th percentiles are $74,300, $102,880, $141,900, $186,300 and $238,270. For cost estimators, the corresponding national figures are $48,530, $61,150, $78,740, $101,850 and $130,820. The brownfield figures cover a broad manager category rather than this specialty alone. The distributions overlap and do not compare two local jobs with equal responsibility or predict a trainee's pay.\n\nOEWS reports straight-time gross employee wages; it excludes self-employed workers, overtime, shift differentials and employer benefit costs. BLS includes commissions and certain production bonuses but excludes nonproduction bonuses. Ask a site employer about paid field training, travel reimbursement, project ownership and overtime. Ask an estimating employer about office and site time, bid-cycle hours, pay grade and whether any performance bonus is conditional. Compare actual written terms rather than treating a national percentile as guaranteed income.\n\nFor a five-year estimate, sum paid months multiplied by assumed gross monthly earnings for each period and subtract net tuition, required fees and borrowing costs. This pretax earnings-minus-training-cost calculation is not take-home pay. Compare taxes, benefits, commuting and paid training separately. A paid estimating assistant and a student completing an environmental program can begin earning at different times. Use a real offer, course costs and a plausible start date; a broad manager median is not an entry salary.",
+    "certs": [
+      {
+        "name": "New York Brownfield Cleanup Program",
+        "officialScope": "New York's Department of Environmental Conservation explains that Brownfield Cleanup Program investigation and cleanup follow approved work plans and completed work reports require DEC approval for a certificate of completion. It identifies a qualified environmental professional or a New York registered professional engineer for certification of specified documents. Those requirements concern particular work and documents; they do not mean every site coordinator or estimator must hold an engineering license.",
+        "workplaceBoundary": "Certification concerns specified work and documents, not all coordinators.",
+        "verificationTips": "Ask DEC and the employer who prepares and certifies each document.",
+        "officialLinks": [
+          {
+            "label": "New York DEC Brownfield Cleanup Program",
+            "href": "https://dec.ny.gov/environmental-protection/site-cleanup/brownfield-and-state-superfund-programs/brownfield"
+          }
+        ]
+      },
+      {
+        "name": "Florida engineering control certification",
+        "officialScope": "Florida DEP describes a specific situation in which engineering controls are needed for a site to close: after construction, a professional engineer certification statement is submitted for DEP approval. The separate engineering control maintenance plan does not itself require that statement. This is a Florida document requirement for that process, not a general license for all estimating work. Ask the state agency and employer who prepares, supervises and signs the actual technical deliverable.",
+        "workplaceBoundary": "The constructed-control statement differs from the maintenance plan.",
+        "verificationTips": "Ask the employer and state program which professional services the role performs.",
+        "officialLinks": [
+          {
+            "label": "Florida DEP contaminated site documents",
+            "href": "https://floridadep.gov/waste/district-business-support/content/documents-and-reports-contaminated-sites"
+          }
+        ]
+      },
+      {
+        "name": "Cost estimator education",
+        "officialScope": "BLS describes a bachelor's degree as typical entry education for cost estimators, while some construction employers may hire people with relevant construction experience. An estimating certification can demonstrate knowledge, but an employer's preference and the credential's requirements should be checked directly. Neither an estimating certificate nor an estimate replaces a qualified professional's investigation, design or approval. A brownfield coordinator can contribute project records without representing an unsigned cost worksheet as an engineering certification.",
+        "workplaceBoundary": "An estimate does not certify a cleanup design or authorize work.",
+        "verificationTips": "Check the employer’s actual training and credential expectations.",
+        "officialLinks": [
+          {
+            "label": "BLS cost estimator career entry",
+            "href": "https://www.bls.gov/ooh/business-and-financial/cost-estimators.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare real responsibilities",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Who defines the investigation and estimating scope?"
+      },
+      {
+        "label": "Review",
+        "question": "Who approves technical work and the estimate?"
+      },
+      {
+        "label": "Training",
+        "question": "What paid field, software or estimating training is available?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two paper portfolios",
+    "summary": "Use public materials and invented decisions. Do not enter a site, solicit confidential bids, choose a remedy or submit a real estimate as an official approval.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Brownfield site coordination",
+        "badge": "Site",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's brownfield redevelopment task list. Map site history, investigation, review and reuse handoffs; cite two tasks and identify an invented reviewer."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read EPA's Brownfields FAQ on assessment, cleanup and state oversight. Draw a one-page distinction between federal funding and state oversight; label the real-project eligibility questions that remain."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read New York DEC's Brownfield Cleanup Program reporting section and Florida DEP's contaminated-site guidance on engineering-control certification and the separate maintenance plan. List one question for each state about who reviews or certifies a specific document."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read EPA's FY2013 assessment budget example, PDF page 46. Draft an invented handoff that cites the contractual task amounts and identifies two missing site records; label the example historical and do not assume a cleanup is approved."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Cost estimating",
+        "badge": "Estimate",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's cost estimator tasks. Map scope, quantity, price and review steps; cite two tasks and identify the reviewer for an invented estimate."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the BLS Occupational Outlook Handbook's cost estimator duties and work environment. Make a comparison of construction and manufacturing estimating inputs and write two questions about local prices and production quantities."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read New York DEC's Brownfield Cleanup Program reporting section and Florida DEP's engineering-control certification and maintenance-plan guidance. List two questions about the technical documents an estimator would need before pricing work; do not claim an estimate certifies a design."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read EPA's FY2013 assessment budget example, PDF page 46. Reconcile Personnel, Travel and Contractual totals to the total budget; record two missing inputs and state that old sample amounts are not a current bid."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions",
+    "summary": "Brownfield work can center on public inventories and grants, consulting for property owners, or coordination of a particular site's assessment and reuse. A municipality may track several properties and public meetings; a consulting team may assemble technical reports and agency submissions; a site manager may coordinate access and contractor handoffs. Ask whether a position requires site visits, who handles field safety and which records a trainee may review. Delays in access, investigation or public review can change the schedule before a cost is known.\n\nCost estimating is also broader than one construction bid. A construction estimator can measure quantities from drawings, request subcontractor quotes and assemble a bid with exclusions. A manufacturing estimator can estimate labor, materials and production time for a product or service. BLS notes estimators work in offices and may visit construction sites or factory floors; deadlines can intensify when bids are due. Ask which software and quantity standards are used, who reviews supplier assumptions and how incomplete design changes are represented.\n\nCompare what success means. The brownfield coordinator may be judged on accurate site status, timely handoffs and a defensible path through review; the estimator may be judged on the clarity and reliability of the estimate and its assumptions. Both depend on communication when a scope changes. If moving from site coordination to estimating, practice quantity takeoffs and pricing documentation. If moving from estimating to brownfields, learn to read public site histories and distinguish technical findings from approval. Neither direction grants authority outside the new role.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Site records",
+        "summary": "Track site history and investigation gaps.",
+        "interviewQuestions": [
+          "Who validates the report?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Quantity takeoff",
+        "summary": "Document quantities and measurement sources.",
+        "interviewQuestions": [
+          "Who reviews a takeoff?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Project handoff",
+        "summary": "Record reviewers and scope changes.",
+        "interviewQuestions": [
+          "Who owns the site schedule?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Estimate assumptions",
+        "summary": "Document rates, exclusions and uncertainty.",
+        "interviewQuestions": [
+          "How are quotes verified?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Site coordination",
+        "summary": "Ask about travel and paid safety training.",
+        "interviewQuestions": [
+          "How much field time is expected?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Bid deadlines",
+        "summary": "Ask about bid cycles and paid hours.",
+        "interviewQuestions": [
+          "What happens when scope changes?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Professional scope",
+        "summary": "Check which work requires a credential.",
+        "interviewQuestions": [
+          "Who signs technical documents?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Estimate review",
+        "summary": "Check authority and price assumptions.",
+        "interviewQuestions": [
+          "Who approves the estimate?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews and approves this work?"
+    ],
+    "crossTrackNote": "A cost estimate does not authorize cleanup or construction.",
+    "offlinePrintHint": "Bring these questions to an employer conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read a historical assessment budget",
+    "summary": "Choose one track and spend five minutes on this invented exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "EPA FY2013 Assessment Budget Example, page 46",
+        "href": "https://19january2021snapshot.epa.gov/sites/static/files/2016-03/documents/fy13_arc_outreach_webinar.pdf#page=46",
+        "note": "Read the assessment budget rows and task columns on PDF and printed page 46."
+      }
+    ],
+    "factSummary": "In invented training, director Morgan Lee approves the note and assigned staff correct it. The historical example does not authorize a real bid, work or spending.",
+    "taskA": {
+      "title": "Track A · Prepare a site note",
+      "instruction": "Report the Contractual row values for community outreach, assessments and quality assurance, and add them. Name Morgan Lee as recipient. Identify two site-specific inputs needed to define a real assessment scope and explain why the historical table cannot establish cleanup readiness or approve site work."
+    },
+    "taskB": {
+      "title": "Track B · Prepare an estimating note",
+      "instruction": "Report the Personnel, Travel and Contractual row totals; add them and compare with the table's total budget. Identify two inputs needed before estimating a real project. Separate the director who approves the note from the assigned person who corrects it. Explain why the historical sample cannot establish a current bid or authorize spending."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite EPA FY2013, PDF and printed page 46, named rows and task columns, and dollars.",
+      "Common: Identify two relevant missing inputs and avoid claims about a real project.",
+      "Track A: Add three contractual task values and name Morgan Lee as recipient.",
+      "Track A: Explain why the historical table cannot establish readiness or approve work.",
+      "Track B: Add the three row totals, compare with the printed budget and distinguish approval from correction; state bid and spending limits."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "EPA's FY2013 Brownfields Guideline webinar, PDF and printed page 46, shows Contractual costs of $25,000 for community outreach, $130,000 for assessments and $10,000 for quality assurance, totaling $165,000. I would send the note to project director Morgan Lee. A real assessment scope needs the site's prior use and current investigation results. This historical example cannot establish cleanup readiness or approve work on a particular property.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "EPA's FY2013 Brownfields Guideline webinar, PDF and printed page 46, lists the Total column for Personnel as $30,000, Travel as $5,000 and Contractual as $165,000. Their sum is $200,000, matching the Total budget. A real estimate needs a defined scope and current local prices. Morgan Lee approves the note and assigned staff correct it. The historical sample cannot establish a current bid or authorize spending."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Brownfield Redevelopment Specialists",
+        "href": "/en/career/jobs/brownfield-redevelopment-specialists-and-site-managers"
+      },
+      {
+        "label": "Cost Estimators",
+        "href": "/en/career/jobs/cost-estimators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher national median?",
+      "answer": "The May 2025 median is $141,900 for Managers, All Other, the broad OEWS category linked by O*NET to brownfield specialists, and $78,740 for cost estimators. The first is not a specialty-only figure; neither predicts an individual offer."
+    },
+    {
+      "id": "2",
+      "question": "Do the wage distributions overlap?",
+      "answer": "Yes. The cost estimator 90th percentile is $130,820, above the broad manager category's 10th percentile of $74,300. These groups cover different experience and responsibility levels and should not be treated as matched local jobs."
+    },
+    {
+      "id": "3",
+      "question": "Are overtime and bonuses included?",
+      "answer": "OEWS includes certain incentive payments such as production bonuses in straight-time wages, but excludes overtime, shift differentials, nonproduction bonuses and employer benefit costs. Ask what the actual employer pays for bid deadlines, travel and any conditional bonus."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare offers and advancement?",
+      "answer": "Compare same-area jobs at similar experience and responsibility. Multiply an hourly rate by scheduled paid hours or compare written salaries, and list overtime, travel reimbursement, benefits and any bonus separately. Ask whether estimate complexity, verified quantities, project coordination, qualified supervision or responsibility for review affects job grade, raises or any bonus. Ask whether a trainee can review assumptions and resolve supervised scope changes rather than only copy fields. Routine documentation matters; a title does not guarantee advancement."
+    },
+    {
+      "id": "5",
+      "question": "How do training costs affect five-year cash flow?",
+      "answer": "Add paid months times assumed gross monthly pay, then subtract net tuition, required fees and borrowing costs. Compare taxes and benefits separately. Confirm paid training, course costs and the offer's start date before comparing pathways."
+    },
+    {
+      "id": "6",
+      "question": "Does every estimator need an engineering license?",
+      "answer": "No universal requirement follows from this title. New York and Florida describe professional certification for specific cleanup documents and engineering controls. The employer and relevant agency can explain the duties and qualified signatory for a particular project."
+    },
+    {
+      "id": "7",
+      "question": "Can AI do this work in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public document; this example does not establish that any employer uses the product. A summary may invent quantities or omit a scope exclusion. Verify the original source, unit, price date and responsible reviewer; generated text cannot approve cleanup, certify an engineering control, submit a bid or authorize spending."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET brownfield specialists",
+          "href": "https://www.onetonline.org/link/details/11-9199.11"
+        },
+        {
+          "label": "Broad manager wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.11"
+        },
+        {
+          "label": "O*NET cost estimators",
+          "href": "https://www.onetonline.org/link/details/13-1051.00"
+        },
+        {
+          "label": "Cost estimator wages",
+          "href": "https://www.onetonline.org/link/localwages/13-1051.00"
+        },
+        {
+          "label": "BLS cost estimators handbook",
+          "href": "https://www.bls.gov/ooh/business-and-financial/cost-estimators.htm"
+        },
+        {
+          "label": "BLS wage technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Public budget and state professional scope",
+      "links": [
+        {
+          "label": "EPA FY2013 Assessment Budget Example, page 46",
+          "href": "https://19january2021snapshot.epa.gov/sites/static/files/2016-03/documents/fy13_arc_outreach_webinar.pdf#page=46"
+        },
+        {
+          "label": "EPA Brownfields FAQ",
+          "href": "https://www.epa.gov/brownfields/frequently-asked-questions"
+        },
+        {
+          "label": "New York DEC Brownfield Cleanup Program",
+          "href": "https://dec.ny.gov/environmental-protection/site-cleanup/brownfield-and-state-superfund-programs/brownfield"
+        },
+        {
+          "label": "Florida DEP contaminated site documents",
+          "href": "https://floridadep.gov/waste/district-business-support/content/documents-and-reports-contaminated-sites"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

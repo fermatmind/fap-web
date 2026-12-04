@@ -1,0 +1,610 @@
+{
+  "pairId": "dietitians-and-nutritionists-vs-farm-and-home-management-educators",
+  "locale": "en",
+  "title": "Dietitians vs. Extension Educators: Individual Nutrition or Community Learning?",
+  "shortTitle": "Dietitians vs. Extension Educators",
+  "description": "Compare US dietetics and farm and home management education, pay, preparation and outreach.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At a community workshop, someone asks how to compare food prices while another participant asks for a personal nutrition plan. A farm and home management educator can teach a group to compare unit prices and check whether the lesson makes sense. A dietitian or nutritionist may assess an individual's food-related needs within the relevant role and credentials. Both can teach nutrition concepts, but a group lesson and an individual assessment answer different questions.\n\nChoose dietetics if you want to study nutrition science and apply it in clinical care, foodservice or community programs. Consider farm and home management education if you want to turn research into lessons, demonstrations and outreach on family or agricultural topics. The occupations overlap in education; the important distinction is what a particular position is authorized and equipped to deliver.\n",
+    "roleA": {
+      "badgeTitle": "Dietitian or nutritionist",
+      "riasecLabel": "Holland SIE",
+      "aliases": "Dietitian, nutritionist",
+      "keywords": "Nutrition assessment, foodservice, food access"
+    },
+    "roleB": {
+      "badgeTitle": "Farm and home management educator",
+      "riasecLabel": "Holland SIR",
+      "aliases": "Extension educator, family resource educator",
+      "keywords": "Outreach, agriculture, budgeting, demonstrations"
+    },
+    "interviewBoundaryTitle": "What is the question?",
+    "interviewBoundaryQuestions": [
+      "Who reviews an individual nutrition request?",
+      "Who designs and evaluates the community lesson?"
+    ],
+    "riasecBoundaryNote": "Three-letter labels order six occupational scores; O*NET publishes short codes SI and SIR. Interests do not confer credentials."
+  },
+  "topology": {
+    "title": "One budget question, two outputs",
+    "summary": "A historical USU price example supports a simulated comparison.",
+    "ariaLabel": "Individual nutrition and extension education",
+    "leftZoneTitle": "Nutrition",
+    "leftSteps": [
+      {
+        "title": "Ask",
+        "detail": "Request goals and food access."
+      },
+      {
+        "title": "Review",
+        "detail": "Seek an authorized nutrition professional’s review."
+      },
+      {
+        "title": "Limit",
+        "detail": "Do not prescribe a diet from price alone."
+      }
+    ],
+    "centerZoneTitle": "Unit price",
+    "upperBridge": {
+      "title": "USU example",
+      "line1": "9.4 versus 10.5 cents/ounce; difference 1.1 cents.",
+      "line2": "At equal hypothetical 20 ounces, difference 22 cents."
+    },
+    "lowerBridge": {
+      "title": "Unknown",
+      "line1": "Actual sizes, availability and individual needs are not supplied.",
+      "line2": "Price alone is not personal nutrition advice."
+    },
+    "rightZoneTitle": "Extension",
+    "rightSteps": [
+      {
+        "title": "Teach",
+        "detail": "Draft a unit-price comparison question."
+      },
+      {
+        "title": "Check",
+        "detail": "Ask an authorized lead how to assess learning."
+      },
+      {
+        "title": "Refer",
+        "detail": "With consent, follow the program referral process."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare nutrition and outreach",
+    "summary": "Both can teach; individual services and community programs have distinct responsibilities.",
+    "roleAColumn": "Dietitian or nutritionist",
+    "roleBColumn": "Farm or home educator",
+    "expandButtonLabel": "Show 3 more rows: real work cost, entry and boundary",
+    "collapseButtonLabel": "Hide 3 rows: real work cost, entry and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Primary output",
+        "roleA": "Nutrition assessment, foodservice planning or community education.",
+        "roleB": "Research-based farm or home-management lessons and outreach.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "What are the person’s goals, food access and relevant history?",
+        "roleB": "Who is the audience and which local question will the lesson address?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools and work",
+        "roleA": "Intake record, foodservice plan and approved health-record system.",
+        "roleB": "Lesson outline, demonstration materials, local data and participant feedback.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Quality check",
+        "roleA": "Review information and document within credentials and setting.",
+        "roleB": "Check source relevance, learner understanding and program feedback.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Employers and cycle",
+        "roleA": "Hospitals, clinics, foodservice and community programs; appointments and follow-up.",
+        "roleB": "Land-grant Extension and outreach organizations; planning, demonstrations and evaluation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Real work cost",
+        "roleA": "Documentation, education costs and care-team coordination.",
+        "roleB": "Travel, material preparation, varied audiences and evening events as assigned.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Entry and transfer",
+        "roleA": "BLS typical bachelor’s and internship; current CDR exam route generally needs graduate study and accredited practice.",
+        "roleB": "BLS typical master’s; employer specifies subject, teaching and outreach requirements.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "Individualized care depends on qualification, state rules and facts.",
+        "roleB": "A group lesson or Extension title does not automatically authorize individual nutrition practice.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A price comparison and a personal request",
+    "summary": "USU’s historical unit-price example supports a simulated learning question.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "The generic and name-brand examples cost 9.4 and 10.5 cents per ounce; equal hypothetical 20-ounce amounts differ by 22 cents at those rates.",
+    "triggerCaveat": "Actual package size, availability and individual needs are unknown. No real advice or purchase is authorized.",
+    "rows": [
+      {
+        "stage": "Nutrition",
+        "roleLabel": "Dietitian or nutritionist",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated participant supplies a weekly food budget.",
+        "openGaps": "Goals, food access and relevant history are not supplied.",
+        "actionAndApproval": "Ask intake questions and request review by an authorized nutrition professional."
+      },
+      {
+        "stage": "Outreach",
+        "roleLabel": "Farm or home educator",
+        "tone": "roleB",
+        "verifiedFacts": "USU’s historical example gives two unit prices.",
+        "openGaps": "The 20-ounce amount is hypothetical and real availability is unknown.",
+        "actionAndApproval": "Draft a learner question, ask a program lead how to check it, and use consent-based referral procedures."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Price is not a personal diet",
+    "recoveryAcceptanceCriteria": "Both notes retain source prices, conditional 20-ounce math and unknowns; the individual request and group lesson follow separate appropriate paths.",
+    "defenseLayerNote": "Sam approves this paper exercise; each writer corrects their note."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and state scope",
+    "summary": "Compare employee wage rates with paid work, training and travel costs.",
+    "salaryHeading": "May 2025 national employee wages",
+    "salaryBody": "The educator 90th percentile exceeds the dietitian 25th percentile even though the dietitian median is higher; these are different employee groups rather than a predicted individual career change. May 2025 national OEWS wage-and-salary estimates for dietitians and nutritionists at the 10th, 25th, 50th, 75th and 90th percentiles were $49,090, $63,080, $76,400, $89,340 and $103,720. Farm and home management educators were at $37,650, $46,990, $60,220, $73,130 and $85,060. Their medians differ by $16,180. Annualized hourly estimates use 2,080 hours; actual earnings depend on paid time. OEWS excludes self-employment, overtime pay, shift differentials and employer benefits, though some commissions and production bonuses are included.\n\nEducation and travel affect cash flow. A dietetics route may involve graduate tuition, supervised practice and examinations, with program-specific payment arrangements. An Extension position may require subject expertise, graduate preparation or local travel; ask whether travel between sites, evening instruction and material preparation are paid. Compare benefits, appointment length, reimbursement and any unpaid preparation as well as headline salary. An employee wage estimate does not describe a self-employed consultant's revenue after expenses.\n\nFor a simulated five-year example, one person earns $35,000 a year while working and studying: $175,000 over five years before tax. Another pays $10,000 net tuition, earns $20,000 in year one and $42,500 in each of the following four years: $190,000 wages less $10,000 tuition equals $180,000, or $5,000 more under those assumptions. Assume no debt, interest, benefits or overtime and no further wage increase after year two. This illustrates timing, not typical outcomes. Compare same-area similar-level written offers using guaranteed hourly base times paid hours and weeks or stated salary; list travel reimbursement, conditional bonuses, benefits, tuition and credential fees separately.",
+    "certs": [
+      {
+        "name": "CDR Registered Dietitian Nutritionist pathway",
+        "officialScope": "Current examination eligibility includes graduate degree, ACEND-accredited coursework and supervised practice, followed by examination.",
+        "workplaceBoundary": "The occupation is broader than the national credential; state requirements are separate.",
+        "verificationTips": "Check accredited programs, practice, examination and state rules.",
+        "officialLinks": [
+          {
+            "label": "CDR examination eligibility",
+            "href": "https://www.cdrnet.org/RDNeligibility"
+          }
+        ]
+      },
+      {
+        "name": "Extension education preparation",
+        "officialScope": "BLS classifies a master’s degree as typical entry for farm and home management educators; actual employer requirements vary.",
+        "workplaceBoundary": "An Extension title alone does not establish individual clinical nutrition authority.",
+        "verificationTips": "Check the employer’s subject, degree, travel and program-evaluation requirements.",
+        "officialLinks": [
+          {
+            "label": "BLS occupation characteristics",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+          },
+          {
+            "label": "NIFA Extension overview",
+            "href": "https://www.nifa.usda.gov/about-nifa/how-we-work/extension/cooperative-extension-system"
+          }
+        ]
+      },
+      {
+        "name": "Texas and New York nutrition rules",
+        "officialScope": "Texas describes a dietitian license; New York protects specified certified titles and notes certification is not required for all nutrition counseling.",
+        "workplaceBoundary": "These state examples do not settle every service or grant dietetics authority to every educator.",
+        "verificationTips": "Check actual title, service, credentials and location.",
+        "officialLinks": [
+          {
+            "label": "Texas dietitian application",
+            "href": "https://www.tdlr.texas.gov/diet/dietapply.htm"
+          },
+          {
+            "label": "New York consumer information",
+            "href": "https://www.op.nysed.gov/professions/dietetics-nutrition/consumer-information"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask before applying",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Nutrition",
+        "question": "Which credential and supervised practice does this position require?"
+      },
+      {
+        "label": "Outreach",
+        "question": "Which farm, family or nutrition topics does this role teach?"
+      },
+      {
+        "label": "Pay",
+        "question": "Are preparation, evening teaching and travel between sites paid?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore nutrition and outreach outputs",
+    "summary": "Use public sources and simulated paper work only.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Dietitian or nutritionist",
+        "badge": "Nutrition",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read USDA NIFA's EFNEP overview. Produce a simulated community nutrition education handout with a named intended audience, one source-backed program topic and one question for a qualified program reviewer. Accept when the audience and topic are grounded in the source and the handout contains no real participant data or personalized diet. Public source: https://www.nifa.usda.gov/grants/programs/capacity-grants/expanded-food-nutrition-education-program-efnep/about-efnep"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read FDA's Nutrition Facts label guide. Make a general handout explaining serving size and why it is not a personal recommendation. Accept when the handout cites FDA's sample and includes no individual diet. Public source: https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read O*NET's dietitian assessment tasks. Draft a blank intake worksheet with questions about goals and food access and a field for review by an authorized professional. Accept when it distinguishes questions from known facts and contains no personal information or treatment. Public source: https://www.onetonline.org/link/details/29-1031.00"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read USDA Food Buying Guide Method 1 Example G on cooked oatmeal. Produce a paper calculation converting 70 one-cup servings to 140 half-cup servings and dividing by 23.40 half-cup servings per pound of dry instant rolled oats, giving 5.98 pounds rounded to 6 as in the source. Accept when all units and steps are visible; this is an educational source example and does not approve a real menu. Public source: https://foodbuyingguide.fns.usda.gov/Home/About"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Farm and home management educator",
+        "badge": "Outreach",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read NIFA's Division of Agricultural Systems overview. Draft a simulated farm outreach briefing with an intended audience, one source-backed agricultural education topic and two questions to identify what that audience wants to learn. Accept when the subject and audience match the source and no specific farm advice is given. Public source: https://www.nifa.usda.gov/offices/division-agricultural-systems"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read USDA NIFA's EFNEP overview. Create a simulated family outreach session outline with the intended audience, one source-backed education topic and a question about access to the session. Accept when it distinguishes the audience, topic and delivery question, and collects no real responses or private data. Public source: https://www.nifa.usda.gov/grants/programs/capacity-grants/expanded-food-nutrition-education-program-efnep/about-efnep"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read USDA NIFA's Agriculture Risk Management Education Partnerships page. Create a simulated farm-outreach lesson outline with an audience, one risk-management topic and one question to check understanding. Accept when the audience and education purpose are source-supported, the example is labelled simulated and it does not offer individualized financial advice. Public source: https://www.nifa.usda.gov/grants/programs/agriculture-risk-management-education-program-arme"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read NIFA's Family and Consumer Sciences division page on program planning and evaluation. Draft a simulated workshop feedback plan with one learning objective, one participant question and a way to summarize answers. Accept when the plan identifies its audience, labels its scenario simulated and does not collect real responses. Public source: https://www.nifa.usda.gov/offices/division-family-consumer-sciences"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare professional responsibilities",
+    "summary": "A dietitian or nutritionist may work in a hospital, clinic, community program or foodservice organization. Clinical work can involve assessing individual needs, documenting a plan, coordinating with other professionals and following up. A management role may involve food purchasing, menus and staff. A community role may focus on public education and program design. The balance of consultations, group sessions and administrative work varies by employer and professional scope.\n\nFarm and home management educators teach and advise people on agriculture, agricultural processes or home management. O*NET describes demonstrations and programs on topics such as agricultural production, pest management, food safety, family budgeting, nutrition and child development. Cooperative Extension is one important setting: USDA NIFA describes a partnership among federal, land-grant university and local Extension organizations to share research-based knowledge. Not every educator teaches nutrition, and not every outreach job is the same position within Extension.\n\nA nutrition professional may use a dietary history, foodservice plan, approved health-record system and follow-up note. An Extension educator may use a lesson outline, demonstration materials, locally relevant data and a participant-feedback tool. In an agricultural assignment, that might mean a field demonstration or a producer's question; in a family-resource assignment, it might mean a budgeting workshop. The educator needs to understand the audience and source evidence as well as how to explain the material.\n\nReal costs differ. Clinical nutrition work can bring documentation, supervised practice and time-sensitive care coordination. Outreach can bring travel among locations, evening or weekend programs, preparation of materials and reporting on what the program achieved. An educator may need to adapt a lesson for people with different language, access or experience; a dietitian may need to distinguish general group education from a request requiring individual professional assessment. Ask what duties and resources the actual job provides.\n\nBLS classifies a bachelor's degree and internship or residency as typical entry for the broad dietitian and nutritionist occupation; the farm and home management educator classification lists a master's degree as typical entry. The current CDR registered dietitian examination pathway generally requires a graduate degree, ACEND-accredited coursework and supervised practice before the examination. These are not interchangeable definitions: the broad occupational classification, a national credential and a particular employer's hiring criteria each answer a different question.\n\nThe six occupational interest scores rank Social, Investigative and Enterprising first for dietitians, shown as Holland SIE. For farm and home management educators they rank Social, Investigative and Realistic, shown as Holland SIR. O*NET separately publishes short codes SI and SIR. These are broad interest clues, not credentials or guarantees of skill, pay or enjoyment in a particular job.\n\nUtah State University Extension's Store Brand and Unit Pricing resource, page 2, gives an Alfredo sauce example at 9.4 cents per ounce for a generic item and 10.5 cents per ounce for a name brand. The difference is 1.1 cents per ounce. If both could be bought in exactly 20-ounce quantities at those rates, the difference would be 22 cents. The 20-ounce quantity is a hypothetical teaching example, not an assertion about the original package sizes or current shelf prices.\n\nAn educator can use that comparison to teach a general method: compare the same unit and then consider other information that matters to the household. The lower unit price by itself does not establish that a product meets a person's needs or is available in the quantity they can afford. A practical lesson might ask learners to explain their arithmetic, identify information missing from a comparison and consider questions to investigate rather than naming a universal best food.\n\nIf a participant asks for an individual nutrition plan, a professional needs more than the person's budget. Goals, food access, preferences and relevant history are not supplied in the example. With consent and under the program's procedures, the educator can route the request to an appropriately qualified professional. The paper exercise does not authorize contacting a real participant or sharing personal information.\n\nCDR lists a graduate degree, ACEND-accredited coursework and supervised practice among current eligibility requirements for the registered dietitian examination. Eligibility is followed by an examination; a broad occupational label does not establish that every worker holds the RDN credential. Ask about accredited programs, costs and supervised practice before choosing a course.\n\nTexas's Department of Licensing and Regulation describes the dietitian license application. New York's Office of the Professions restricts specified certified dietitian and nutritionist titles while stating that certification is not required for all nutrition counseling. The examples reflect different state frameworks; neither settles the scope of every service. A community educator should check the actual role, credentials, state law and employer's referral procedures before offering individual services.\n\nFor a farm or home management education role, ask the land-grant university, Extension office or other employer about the subject area, degree, teaching experience, travel and program-evaluation expectations in the vacancy. An educator may specialize in agriculture, family resources, nutrition education or another field. A title alone does not imply a clinical dietetics credential, and a dietetics credential does not automatically establish the requirements for an Extension appointment.\n\nAsk a nutrition employer how much work involves individual consultations, foodservice or public education, and which credentials and supervised experience the position requires. Ask how the team handles referrals and what information may be shared. For an Extension or outreach vacancy, ask whether the job focuses on agriculture, family resources, youth, nutrition or a combination, and how it adapts evidence to local audiences.\n\nAsk about compensation and work structure. Which hours are guaranteed? Is preparation, program evaluation or travel between sites paid? Who provides a vehicle, materials and a place to teach? A national median offers context but cannot establish the value of a specific offer or account for its schedule. For a grant-funded appointment, ask about the contract term and duties without assuming the source of funds determines a person's compensation.\n\nFinally, compare the kind of outcome you want to own. A nutrition service may track an individual's assessment and follow-up within the professional's authority. An educator may evaluate whether a group understands a budgeting or agricultural lesson and improve the next program. A paper portfolio can show clear questions and source use; it does not replace a credential, supervised practice or employer authorization.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who handles an individual nutrition request and who evaluates a group lesson?"
+    ],
+    "crossTrackNote": "A group lesson is not an individual nutrition assessment.",
+    "offlinePrintHint": "Bring questions to an employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Nutrition intake",
+        "summary": "Ask about goals and food access.",
+        "interviewQuestions": [
+          "Who reviews the assessment?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Outreach lesson",
+        "summary": "Translate a source into a learner question.",
+        "interviewQuestions": [
+          "How is understanding checked?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Care coordination",
+        "summary": "Document within credentials and setting.",
+        "interviewQuestions": [
+          "Who receives a referral?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Program evaluation",
+        "summary": "Collect and interpret feedback under program rules.",
+        "interviewQuestions": [
+          "What resources are supplied?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Education",
+        "summary": "Compare tuition and supervised practice.",
+        "interviewQuestions": [
+          "Is practice paid?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Travel",
+        "summary": "Ask about locations, events and preparation.",
+        "interviewQuestions": [
+          "Which time is paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "State rules",
+        "summary": "Check the proposed title and service.",
+        "interviewQuestions": [
+          "Which credential is required?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Subject focus",
+        "summary": "Ask whether the job emphasizes agriculture or family topics.",
+        "interviewQuestions": [
+          "Who supports training?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a budget and nutrition handoff",
+    "summary": "Choose a track and write to Sam.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "USU Store Brand and Unit Pricing",
+        "href": "https://extension.usu.edu/fscreate/files/store_brand_unit_pricing.pdf#page=2",
+        "note": "PDF page 2: original 9.4 and 10.5 cents/ounce example; 20 ounces is hypothetical."
+      },
+      {
+        "label": "Dietitian tasks",
+        "href": "https://www.onetonline.org/link/details/29-1031.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Farm and home educator tasks",
+        "href": "https://www.onetonline.org/link/details/25-9021.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated community educator wants to compare those prices for an equal hypothetical 20 ounces. At the stated rates the difference is 22 cents, assuming both products can be purchased in that exact quantity. Actual package sizes and availability are unknown. A participant requests a personal nutrition plan and gives only a weekly food budget; goals, food access, preferences, allergies and health history are not supplied.\n\nTraining lead Sam approves the paper exercise; each writer corrects their own note. No actual purchase, class instruction, participant contact, disclosure, clinical advice or individual diet is authorized.",
+    "taskA": {
+      "title": "Track A · Nutrition inquiry",
+      "instruction": "Ask about the person's goals and food access and request an authorized nutrition professional's review before any individualized assessment. Do not prescribe a diet from price or budget."
+    },
+    "taskB": {
+      "title": "Track B · Outreach lesson",
+      "instruction": "Draft a learner question on unit prices and the conditional 20-ounce calculation. Ask an authorized program lead how to check learning. With consent and facility procedure, route the nutrition request to an appropriately qualified professional; do not teach or prescribe."
+    },
+    "rubricTitle": "Review the paper note",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common and selected-track checks.",
+    "rubricItems": [
+      "Common: Address Sam, cite USU and the selected O*NET task, state 9.4 and 10.5 cents/oz and 1.1-cent difference, and calculate 22 cents for equal hypothetical 20 ounces at those prices.",
+      "Common: Name two unknown facts, explain price alone does not establish an individual recommendation, identify Sam as paper approver and the writer as corrector; no real activity is authorized.",
+      "Track A: Ask goals and food access and request authorized nutrition professional review, without prescribing a diet.",
+      "Track B: Provide a learner question comparing unit prices and conditional calculation, ask an authorized lead how to check learning, and use consent and facility procedure for qualified referral."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Sam, USU's example gives 9.4 and 10.5 cents per ounce, a 1.1-cent difference. If each is available in the same hypothetical 20-ounce amount at those rates, the difference is 22 cents. Package availability and the person's goals are unknown; price alone cannot determine a suitable diet. O*NET describes dietitians assessing nutrition needs. What are the person's goals, and what foods can they access? Please request an authorized nutrition professional's review before individual assessment. You approve the paper exercise and I correct my note; no contact or diet is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Sam, USU's generic and name-brand examples are 9.4 and 10.5 cents per ounce, a difference of 1.1 cents. At equal hypothetical 20-ounce quantities and those stated rates, the difference is 22 cents; actual package size and the person's food access are unknown. Price alone is not an individual nutrition recommendation. O*NET describes educators teaching home-management skills. Learner question: Which unit price is lower, and how do you calculate the conditional difference for 20 ounces? Please ask an authorized program lead how to check learning. With consent and under facility procedure, the individual nutrition request can go to an appropriately qualified professional. You approve this paper exercise and I correct my note; no real class or disclosure is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Dietitians",
+        "href": "/en/career/jobs/dietitians-and-nutritionists"
+      },
+      {
+        "label": "Extension Educators",
+        "href": "/en/career/jobs/farm-and-home-management-educators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "May 2025 OEWS employee medians were $76,400 for dietitians and nutritionists and $60,220 for farm and home management educators, a difference of $16,180. The distributions overlap and do not predict an individual offer."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting wages?",
+      "answer": "No. The percentiles describe national employee wage rates across experience levels. Ask about entry pay, guaranteed hours and paid training."
+    },
+    {
+      "id": "3",
+      "question": "Are self-employment and overtime included?",
+      "answer": "OEWS excludes self-employed earnings, overtime pay, shift differentials and employer benefits, although some production bonuses and commissions are included. Business revenue is not take-home pay."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare pay and progression?",
+      "answer": "Compare written same-area offers by guaranteed hourly base times paid hours and weeks or stated salary; separate conditional bonuses, benefits, tuition and credential fees. In clinical nutrition ask how employer grades, credentials and supervised assessment responsibilities affect the offered rate, rather than accepting a role limited to repetitive documentation without a development path. For a land-grant outreach appointment ask how the employer grades subject expertise and program design or evaluation, whether travel and evening events are paid and reimbursed, and whether the work offers more than repeated delivery of a fixed script. Employer terms vary, and added duties do not guarantee higher pay."
+    },
+    {
+      "id": "5",
+      "question": "Can an Extension educator give a personal nutrition plan?",
+      "answer": "The answer depends on the person’s qualifications, state law, service and employer rules. A general group lesson and an individualized assessment have different requirements; use consent and the program’s referral process."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace either occupation in 2026?",
+      "answer": "O*NET lists nutrition analysis and office software for dietitians and office and presentation tools for educators. If an employer permits, a professional might use software to organize authorized material and an AI assistant to draft a simulated lesson summary; a person must verify sources, protect private data and decide on care or instruction. This is a possible workflow, not proof of universal adoption."
+    },
+    {
+      "id": "7",
+      "question": "Is a national RDN credential the same as state certification?",
+      "answer": "No. CDR administers national eligibility and examination; Texas and New York separately regulate specified titles or services. Check the actual work, location and credentials."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "sources",
+      "title": "Occupational, outreach and state sources",
+      "links": [
+        {
+          "label": "Dietitian tasks",
+          "href": "https://www.onetonline.org/link/details/29-1031.00"
+        },
+        {
+          "label": "Farm and home educator tasks",
+          "href": "https://www.onetonline.org/link/details/25-9021.00"
+        },
+        {
+          "label": "USU unit-pricing example",
+          "href": "https://extension.usu.edu/fscreate/files/store_brand_unit_pricing.pdf#page=2"
+        },
+        {
+          "label": "FDA label guide",
+          "href": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"
+        },
+        {
+          "label": "CDR eligibility",
+          "href": "https://www.cdrnet.org/RDNeligibility"
+        },
+        {
+          "label": "Texas dietitian application",
+          "href": "https://www.tdlr.texas.gov/diet/dietapply.htm"
+        },
+        {
+          "label": "New York consumer information",
+          "href": "https://www.op.nysed.gov/professions/dietetics-nutrition/consumer-information"
+        },
+        {
+          "label": "BLS occupational characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "NIFA Extension overview",
+          "href": "https://www.nifa.usda.gov/about-nifa/how-we-work/extension/cooperative-extension-system"
+        },
+        {
+          "label": "NIFA family and consumer sciences",
+          "href": "https://www.nifa.usda.gov/offices/division-family-consumer-sciences"
+        },
+        {
+          "label": "NIFA agricultural risk education",
+          "href": "https://www.nifa.usda.gov/grants/programs/agriculture-risk-management-education-program-arme"
+        },
+        {
+          "label": "USDA Food Buying Guide example G",
+          "href": "https://foodbuyingguide.fns.usda.gov/Home/About"
+        },
+        {
+          "label": "Dietitian wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1031.00"
+        },
+        {
+          "label": "Educator wages",
+          "href": "https://www.onetonline.org/link/localwages/25-9021.00"
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS dietitians",
+          "href": "https://www.bls.gov/ooh/healthcare/dietitians-and-nutritionists.htm"
+        },
+        {
+          "label": "NIFA EFNEP",
+          "href": "https://www.nifa.usda.gov/grants/programs/capacity-grants/expanded-food-nutrition-education-program-efnep/about-efnep"
+        },
+        {
+          "label": "NIFA agricultural systems",
+          "href": "https://www.nifa.usda.gov/offices/division-agricultural-systems"
+        }
+      ]
+    }
+  ]
+}

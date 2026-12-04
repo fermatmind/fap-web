@@ -1,0 +1,629 @@
+{
+  "pairId": "chemists-vs-materials-scientists",
+  "locale": "zh-TW",
+  "title": "化學家 vs 材料科學研究員：顏色有差、厚度也不一樣，你要查成分還是查片材？",
+  "description": "用同一張合成印刷片材報告比較臺灣化學家與材料科學研究員的測項、交付、任用與薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "透明彩色薄片出現差異，化學家會先問顏色訊號代表什麼、選用方法能不能支持成分結論。材料科學研究員會看厚度分布及應用條件，決定這組樣片是否達到本次比較要回答的事。你若喜歡把讀值和化學主張一層層查清，先看化學；若想把屬性資訊交給材料選型、可靠度或產品團隊，先看材料。兩邊都可能使用儀器，最有用的面談題是你到底會對哪一種結論負責。",
+    "roleA": {
+      "badgeTitle": "化學家",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "化學相關研究員、化學分析專員",
+      "keywords": "吸光度、校正資訊、方法版本"
+    },
+    "roleB": {
+      "badgeTitle": "材料科學研究員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "材料研發研究員、材料研究人員",
+      "keywords": "材料表徵、試片厚度、規格"
+    },
+    "interviewBoundaryTitle": "面談拿一張報告看核心工作",
+    "interviewBoundaryQuestions": [
+      "可否參與方法驗證、說明能支持的化學主張，還是擷取他人結果？",
+      "材料職能否提出表徵需求、規格及下一輪試片條件？產品放行誰簽？"
+    ],
+    "riasecBoundaryNote": "費馬職業檔案何倫向量前三碼為 IRC、IRC，獨立簡碼為 IRC、IRC。兩者前三碼相同。紙面練習用化學訊號和物性分歧，判斷你更想反覆追查哪一側；興趣結果不能推定任用與能力。"
+  },
+  "topology": {
+    "title": "同一片材要分兩種證據",
+    "summary": "兩邊保留版本、材料和讀值，化學端釐清訊號的解釋，材料端查物性是否符合已定的比較條件。",
+    "ariaLabel": "化學分析和材料表徵的交接",
+    "leftZoneTitle": "化學家",
+    "leftSteps": [
+      {
+        "title": "先把問題寫清楚",
+        "detail": "向需求端問要的是報讀值、辨識成分，還是量化含量。不同主張需要不同證據。工研院公開紙面資料列接觸角及其他測項，各有用途。"
+      },
+      {
+        "title": "查方法能支撐多少",
+        "detail": "從分析紀錄核代號、讀值、適用範圍及虛擬題面的校正欄。如果僅有吸光度數字，先做單純摘要，沒有必要的校正資訊不換算成含量。"
+      },
+      {
+        "title": "確認審閱及提供條件",
+        "detail": "把原值、平均及待補證明交技術主管，確認後才給有權人提供。若採認證報告，方法、認可機構與簽署人都要查。"
+      }
+    ],
+    "centerZoneTitle": "同批合成測項",
+    "upperBridge": {
+      "title": "保留原始資料",
+      "line1": "化學及材料各留方法、測項、單位與版本。",
+      "line2": "平均和極差解答不同問題，量測條件待核須標出。"
+    },
+    "lowerBridge": {
+      "title": "用卡片給往下接的人",
+      "line1": "提供已知、未知和可用條件。缺證不替客戶填上規格或含量。",
+      "line2": "分析主管與材料主管各核內容和可提供範圍；授權承辦交。"
+    },
+    "rightZoneTitle": "材料科學研究員",
+    "rightSteps": [
+      {
+        "title": "先把應用拆成可測的條件",
+        "detail": "問片材要應付印刷、貼合、外觀或尺寸的哪一項要求。把厚度、表面粗糙度和材料結構分欄，為各自找可以重看的量測。"
+      },
+      {
+        "title": "保留每個測點及規格",
+        "detail": "平均之外看位置、分布、批次與極差，即使同片也可能得到不同厚度。先查規格怎麼定及欄位用何單位，再決定可把哪些值放到比較表。"
+      },
+      {
+        "title": "把表徵和產品決策接起來",
+        "detail": "交付是否達到本題設定的差距上限及資料限制。若只拿到單片或單批，提追加欄或需求。要動正式規格及產品放行，仍須權責人核可。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "想追成分，還是追材料怎麼用",
+    "summary": "兩邊可出現在同一個研發團隊。詢問職缺能否設計及驗證核心交付，避免只按職名想像。",
+    "roleAColumn": "化學家",
+    "roleBColumn": "材料科學研究員",
+    "expandButtonLabel": "展開 3 項",
+    "collapseButtonLabel": "收合進階對照",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "主要成果",
+        "roleA": "方法可支持的測項、來源、分析與限制；如需定量，有相應校正與檢核證據。",
+        "roleB": "表徵及材料比較報告，能指出厚度、粗糙度或其他屬性如何支持選材與下一次驗證。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "工作問題",
+        "roleA": "看到顏色差異，先問訊號可否解讀、適用材料及能不能量化成分。",
+        "roleB": "看到厚度差異，先問能否滿足片材規格，樣本或量測位置有無代表性。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "一線工具",
+        "roleA": "原始結果檔、化學分析資料系統、樣品清冊、方法版本與品管審閱表。對報告能否宣稱認可另做核對。",
+        "roleB": "材料資料庫、試片和測點表、厚度結果檔、顯微影像與規格管理。工具分工需核設備和測項。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "工作代價",
+        "roleA": "方法驗證與報告複核需要等資料、重做及回覆，受到儀器或截止時程影響。不能為交件省去來源查證。",
+        "roleB": "跨批比較、狀態差異與需求改變會增加重做。必須和產品、品保或客戶談條件，時間可能比出一張圖長。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "工作場域",
+        "roleA": "企業分析、研究機構與第三方測試；聘書要問主要是方法研發、產品支援或例行分析。",
+        "roleB": "研究機構、材料企業研發或品質協作；先看聚焦材料表徵、材料開發還是配合量產。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "誰能簽",
+        "roleA": "分析者寫可支持的結論，認可報告按實驗室範圍與授權核簽。",
+        "roleB": "研究員交比較證據，材料主管依內部程序核；產品或採購具獨立權責。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "怎麼轉職",
+        "roleA": "可沿用量測與品質工作，轉材料需熟悉試片變化、位置、應用規格和證據串接。",
+        "roleB": "轉化學需補方法適用性、定性定量差異、化學分析文件和原始資料複核。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "交件何時過",
+        "roleA": "第三人能重算，知道什麼證據尚未取得，報告用途及可提供對象已核。",
+        "roleB": "每筆可追測點、樣本及單位；沒有多批時清楚限於單組，不先做全面合格結論。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同一次片材比對收到兩張不完整報告",
+    "summary": "一張表只有三筆吸光度，另一張有三點厚度與紙面上限。先區分已知及待補，再交同一天的兩份註記。",
+    "triggerLabel": "初次交接：",
+    "triggerBody": "材料主管想知道厚度變動是否可收；分析主管則要知道顏色訊號能說到哪個層次。",
+    "triggerCaveat": "無真實樣片、儀器操作或允收規格。紙面條件只作練習，沒有校正資料不能以吸光度替換含量。",
+    "rows": [
+      {
+        "stage": "先保留訊號",
+        "roleLabel": "化學家",
+        "tone": "roleA",
+        "verifiedFacts": "三筆吸光度及資料截止可摘錄。",
+        "openGaps": "沒有校正換算、外部規格或背景資料。",
+        "actionAndApproval": "分析主管核摘要與範圍，授權承辦將待查證據送另一組。"
+      },
+      {
+        "stage": "獨立核片材",
+        "roleLabel": "材料科學研究員",
+        "tone": "roleB",
+        "verifiedFacts": "厚度和紙面差距上限都有原值。",
+        "openGaps": "測點位置、材料供應批次與實際規格尚未核可。",
+        "actionAndApproval": "材料主管核比較卡和範圍；承辦可提下一次要查的資料。"
+      },
+      {
+        "stage": "決定接下來的時點",
+        "roleLabel": "化學家",
+        "tone": "roleA",
+        "verifiedFacts": "兩份都能核回同一版與其限定用途。",
+        "openGaps": "未有新的量測或產品簽核。",
+        "actionAndApproval": "待來源補齊後依各自責任更新，不互相覆寫。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "如何讓下一輪能重查",
+    "recoveryAcceptanceCriteria": "化學卡附原讀值、摘要與校正缺口；材料卡附測點數、極差、僅適用紙面上限及無法外推的原因。",
+    "defenseLayerNote": "分析主管和材料主管各核卡及提供範圍。授權承辦才送資料，對外報告或產品放行另核。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資與任用條件",
+    "summary": "大職群在表 3 和表 15 的數字只能當研究場域背景。選職時更應核方法、材料責任及實際給付。",
+    "salaryHeading": "先核統計口徑，再核聘書",
+    "salaryBody": "勞動部 114 年職類別薪資調查月薪取 114 年 7 月底在職、年薪取 113 年全年均在職，均限全時受僱；不含政府機關、小學以上公私立學校、兼職及自營。表 3「數理工程及地球科學研究人員」903 人、月均經常性 76,607 元、年均所得 111.6 萬元；表 15 專業、科學及技術服務業總計和研究發展服務業分欄同群均 888 人、76,900 元、111.9 萬元，分欄不是另一個職名。表 5 製造業總計同群未公布。人數是 7 月底，沒有兩套同口徑細職數字，不能相減。\n\n化學分析職可問底薪、資格採計、設備與驗證責任、班別、主管核可範圍和績效。材料職可問研發階段、量測能力、跨組產品責任、專案獎與可預期的加班。台灣就業通的分析招募與中研院研助都是個別任用例。工作名稱相似，研究助理與負責材料決策的聘期、職級及升遷條件仍不同。\n\n用同城市與職階的書面聘用條件列保證薪資、月數、非現金給付及預期支援。估合理機台等待、重驗、跨部門會議及定期報告的工時。獎勵只寫可以證明的條件；面談要確認職缺可否完成方法改善或材料比較，何時能接責任。",
+    "certs": [
+      {
+        "name": "化學分析任用、方法及簽署",
+        "officialScope": "職缺可將化學領域、學歷、驗證技能或相關證明列為評核條件。TAF 測試認證適用實驗室認可的範圍。",
+        "workplaceBoundary": "個人出具報告看組織授權及認可測項，參加培訓不自動擁有簽署權。",
+        "verificationTips": "用一份熟悉的非機密報告說明學習和簽審範圍，問入職培訓。",
+        "officialLinks": [
+          {
+            "label": "台灣就業通化學分析專員公告",
+            "href": "https://job.taiwanjobs.gov.tw/internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=43146",
+            "note": "2026-07-31 雇主單例，分析方法開發調整、實務訓練及依學經歷核薪。"
+          },
+          {
+            "label": "TAF ISO/IEC 17025 測試實驗室",
+            "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/",
+            "note": "機構、認可資料及認證標誌使用邊界；不授個人執照。"
+          },
+          {
+            "label": "TAF 化學測試實驗室簽署說明",
+            "href": "https://www.taftw.org.tw/report/2021/41/chemical/",
+            "note": "報告簽署人能力範圍及實驗室內授權。"
+          }
+        ]
+      },
+      {
+        "name": "材料研究聘用與產品責任",
+        "officialScope": "用人可看材料背景、表徵能力或相關環境的實務經歷；政府或研究機構的職級按公告。",
+        "workplaceBoundary": "證明能讀材料數據不能代替產品放行權或整機構認證。",
+        "verificationTips": "拿紙面樣本問可否提出材料比較和下一輪資料，誰最終決定。",
+        "officialLinks": [
+          {
+            "label": "中研院應科中心量測研究職公告",
+            "href": "https://www.sinica.edu.tw/tw/recruitment_content/53/10914",
+            "note": "碩士研究助理工作、材料或化學背景及機構敘薪例。不是材料科學研究員行情。"
+          },
+          {
+            "label": "工研院量測技術發展中心薄膜量測（AOIEA）",
+            "href": "https://aoiea.itri.org.tw/Home/TechDetail/2608",
+            "note": "技術簡介列出膜厚、粗糙度等測項。離線題只借欄位，讀值與上限均為合成資料。"
+          },
+          {
+            "label": "工研院檢測分析服務",
+            "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=1345453617164476654&MmmID=1345441420265645310&SiteID=1",
+            "note": "材料表面成分與特性量測是不同服務；只看公開服務欄。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談核薪和工時",
+    "interviewChecklistQuestions": [
+      {
+        "label": "定級",
+        "question": "可認列的材料或化學實務、報告責任與訓練，何時影響職級與薪資？"
+      },
+      {
+        "label": "面談查成果",
+        "question": "能負責方法或材料比較，還是按格式轉錄、只排儀器時段？"
+      },
+      {
+        "label": "實際工時",
+        "question": "固定底薪與績效如何分，重驗、儀器等待與跨點是否計時？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週桌面作品",
+    "title": "四週做出兩份可複核報告",
+    "summary": "所有數字為紙面合成，不做操作。連結失效時仍可用每週提供的欄位和輸入。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "化學家",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "看工研院印刷材料頁的接觸角與粒徑分欄。用兩個代號 X、Y 及「訊號」「條件」「用途」三欄，寫需查的測項。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "參考 TAF 測試說明。內部草稿版一缺校正，版二缺經核准的提供範圍。交一張版本表，分列待核證據、可交內部審閱的草稿，以及對象與可提供範圍尚未核定的欄位。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "看 TAF 化學報告簽署說明，畫撰寫、技術複核、授權提供三欄，試用三個假角色逐格交接。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "參考 TAF 測試方法適用範圍 PDF 第二頁。片材 X 的三筆合成吸光度為零點一、零點二、零點三，均無單位，缺校正。只報原值與平均，註明不能換算含量。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "材料科學研究員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀 AOIEA 的工研院薄膜技術簡介。離線以膜厚、粗糙度兩欄製卡：片材 X 的合成膜厚為二十、二十一、二十二微米，粗糙度未提供。寫一個量測目的，保留三筆原值，未知欄留待查。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "看工研院檢測分析服務的成分、物性區分。假想 Y 的厚度也是二十、二十一、二十二微米，另外有一筆未核成分訊號，畫兩個欄位避免誤用。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "參考 TAF 名錄說明的方法與範圍，給場地甲、場地乙和一個待核方法代號，列只能證明的測項，留三個核查問題。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "照 TAF 文件架構說明分清規範與參考資料，對自編 X、Y 加規格未知及待查責任欄；一頁摘要可查原值、場地、樣本和核可。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "眼前這張表，想把哪一欄問到底？",
+    "summary": "先用五分鐘完成一張卡片，再確認職缺有沒有你想建立的工作和可查的培訓。",
+    "skillsHeading": "我想練的能力",
+    "skillsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "喜歡核訊號和方法",
+        "summary": "能把平均與可換算成含量的條件分開。",
+        "interviewQuestions": [
+          "是否允許參與方法驗證及紀錄？"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleB",
+        "label": "喜歡看材料差異",
+        "summary": "願意核測點、規格與使用情境，再設下一輪驗收。",
+        "interviewQuestions": [
+          "規格由材料、產品或客戶哪邊制定？"
+        ]
+      },
+      {
+        "id": "option-3",
+        "label": "願追資料出處",
+        "summary": "你會比較原值與版本，留每份結果的可用界線。",
+        "interviewQuestions": [
+          "資料從哪個系統傳過去？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我想核的條件",
+    "conditionsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "報告簽署與審閱",
+        "summary": "查認證、方法及可負責的報告位置。",
+        "interviewQuestions": [
+          "職缺可寫結論或只輸入數值？"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleB",
+        "label": "材料比較的權限",
+        "summary": "看是不是只照規格量測或可提需求。",
+        "interviewQuestions": [
+          "能力路徑是否包括跨組材料驗收？"
+        ]
+      },
+      {
+        "id": "option-3",
+        "label": "工作負荷",
+        "summary": "確認自動化工具不會替代報告核實及現實工時。",
+        "interviewQuestions": [
+          "重驗工作怎麼安排及計薪？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "可否參與方法驗證、說明能支持的化學主張，還是擷取他人結果？",
+      "材料職能否提出表徵需求、規格及下一輪試片條件？產品放行誰簽？"
+    ],
+    "crossTrackNote": "實驗室認可及產品決定有不同責任。帶著創作的資料去面談，現場問題用工作樣本說清。",
+    "offlinePrintHint": "把工作內容、審閱關卡、時程寫成一頁，保存去識別資料。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘：顏色訊號和片材厚度",
+    "summary": "任選一軌。AOIEA 的工研院技術頁列膜厚與粗糙度；TAF 說明測試範圍。下列合成片材的吸光度、厚度及上限是自編輸入，可離線手算。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "工研院量測技術發展中心薄膜量測（AOIEA）",
+        "href": "https://aoiea.itri.org.tw/Home/TechDetail/2608",
+        "note": "技術簡介列出膜厚、粗糙度等測項。離線題只借欄位，讀值與上限均為合成資料。"
+      },
+      {
+        "label": "TAF ISO/IEC 17025 測試實驗室",
+        "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/",
+        "note": "機構、認可資料及認證標誌使用邊界；不授個人執照。"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummary": "八月二日同批合成片材表。三筆吸光度零點一二、零點一四、零點一三，無單位，不附校正與換算。另三點厚度二十、二十五、三十微米，題設允許極差至多三微米。測點位置、批次代表性及正式規格未知。\n\n分析主管核分析卡及可提供範圍；材料主管核材料卡及其範圍。各由授權承辦交，這次不發正式報告或放行。",
+    "taskA": {
+      "title": "A 軌交訊號卡",
+      "instruction": "計平均，留三個原值、單位情況及缺校正的限制。標出交付人。"
+    },
+    "taskB": {
+      "title": "B 軌交均勻性卡",
+      "instruction": "寫厚度原值、平均及極差與紙面上限，判斷是否符合這個紙面條件。"
+    },
+    "rubricTitle": "核對交付",
+    "rubricHeading": "共用與各軌檢核",
+    "rubricPassRule": "選一軌作答，通過共用及所選軌的所有評分條件。",
+    "rubricItems": [
+      "共用：保留八月二日、原值，寫測點、批次代表性、正式規格未知，授權承辦交。",
+      "A軌：平均零點一三、無單位；無校正不能換算含量，分析主管核卡及範圍。",
+      "B軌：平均二十五、極差十微米，超三微米；只限本題，材料主管核卡及範圍。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "八月二日合成原表留零點一二、零點一四、零點一三。平均零點一三，無單位，缺校正不可換算含量。測點位置、批次代表性及正式規格未知，暫無正式報告。分析主管核分析卡及可提供範圍，交給授權承辦提供。原表留存以便日後核對。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "八月二日原值二十、二十五、三十微米，平均二十五、極差十微米，超過紙面上限三微米。測點位置、批次代表性及正式規格未核，只說本題不達門檻，不能發布產品結論。材料主管核卡及其提供範圍，再由授權承辦交。保留三筆原值供複核。"
+  },
+  "tools": {
+    "title": "做完試做後的下一步",
+    "summary": "從讀值和片材做一次面談核對。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "整理興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "accent",
+        "title": "何倫職業興趣測驗 60 題",
+        "description": "回想你想釐清成分報告，還是以物性支援選材。",
+        "purposeHint": "把興趣記成一件想練的事。",
+        "ctaLabel": "開始職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核對工作方式",
+        "meta": "費馬職業測驗 94 題",
+        "tone": "roleB",
+        "title": "費馬職業測驗 94 題",
+        "description": "把品質複核、專案時程及跨組溝通拿來對照工作方式。目前作答頁與完整興趣報告範例使用簡體中文。",
+        "purposeHint": "用真實交付核對工作條件。",
+        "ctaLabel": "查看職業測驗入口",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "繼續比較",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "雙職業對比",
+        "description": "可再比較材料工程、分析或品質相關工作，先核職權。",
+        "purposeHint": "用同一條件看另一職缺。",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下求職行動",
+        "meta": "職涯探索工作表",
+        "tone": "neutral",
+        "title": "職涯探索工作表",
+        "description": "記住場域、任用、方法與報告責任的要問條件。",
+        "purposeHint": "記下要找的證據和窗口。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "化學家職業檔案",
+        "href": "/zh-TW/career/jobs/chemists"
+      },
+      {
+        "label": "材料科學研究員職業檔案",
+        "href": "/zh-TW/career/jobs/materials-scientists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay-level",
+      "question": "化學家與材料科學研究員有可比薪資嗎？",
+      "answer": "兩個職名沒有同口徑的獨立數字。比較聘書時拆固定薪、保證期間、班次津貼、績效或專案獎。"
+    },
+    {
+      "id": "pay-grade",
+      "question": "定級和調薪應查什麼？",
+      "answer": "化學問方法驗證和報告決定權，材料問表徵、規格討論、產品合作與獨立研究。向人事核相關年資採計及核薪規則。"
+    },
+    {
+      "id": "pay-scope",
+      "question": "如何辨認只倒資料或接收儀器結果的缺？",
+      "answer": "請主管用空白案例指認誰訂測項、誰可以追來源和改善方法，誰為材料決定預研。附問新人何時能接一段核心責任。"
+    },
+    {
+      "id": "pay-compare",
+      "question": "同城同職階的 Offer 怎麼比？",
+      "answer": "用同一年保證月數與底薪計基準，再估出勤、加班、等儀器與報告，變動獎勵及未承諾的資源另寫。"
+    },
+    {
+      "id": "job",
+      "question": "一份證照可讓我簽化學與材料兩種報告嗎？",
+      "answer": "先查實驗室的認可範圍與內部權限。材料和化學職都可能有報告，但方法、場地與簽署人認可各自確認。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 可協助分析與材料研究哪些步驟？",
+      "answer": "核可工具可對合成表整理單位、分組或待補清單。化學家查方法及校正，材料研究員核測點、規格與樣本代表性，再由權責人核正式報告。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "化學與材料工作原證",
+      "links": [
+        {
+          "label": "勞動部職訓網化學相關研究員",
+          "href": "https://course.taiwanjobs.gov.tw/learningMap/jobCategoryDetail?id=d7766713-a82a-47c4-9a5c-41f8eb86afad",
+          "note": "化學現象、分析與改良，屬工作分類；現場程序不採用。"
+        },
+        {
+          "label": "台灣就業通化學分析專員公告",
+          "href": "https://job.taiwanjobs.gov.tw/internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=43146",
+          "note": "2026-07-31 雇主單例，分析方法開發調整、實務訓練及依學經歷核薪。"
+        },
+        {
+          "label": "勞動部職業分類化學家",
+          "href": "https://statdb.mol.gov.tw/html/svy12/%E7%AC%AC2%E6%AC%A1%E4%BF%AE%E8%A8%82.pdf#page=18",
+          "note": "PDF 18 舊版職業定義，只理解研究與分析，不能取作本年度薪資映射。"
+        },
+        {
+          "label": "中研院應科中心量測研究職公告",
+          "href": "https://www.sinica.edu.tw/tw/recruitment_content/53/10914",
+          "note": "碩士研究助理工作、材料或化學背景及機構敘薪例。不是材料科學研究員行情。"
+        },
+        {
+          "label": "工研院量測技術發展中心薄膜量測（AOIEA）",
+          "href": "https://aoiea.itri.org.tw/Home/TechDetail/2608",
+          "note": "技術簡介列出膜厚、粗糙度等測項。離線題只借欄位，讀值與上限均為合成資料。"
+        },
+        {
+          "label": "工研院檢測分析服務",
+          "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=1345453617164476654&MmmID=1345441420265645310&SiteID=1",
+          "note": "材料表面成分與特性量測是不同服務；只看公開服務欄。"
+        },
+        {
+          "label": "工研院數位印刷材料檢測",
+          "href": "https://ink.itri.org.tw/service-detail/RD-Innovation-Analysis/",
+          "note": "接觸角、粒徑等各分不同意義，紙面作業只參考欄位。"
+        },
+        {
+          "label": "TAF 化學測試實驗室簽署說明",
+          "href": "https://www.taftw.org.tw/report/2021/41/chemical/",
+          "note": "報告簽署人能力範圍及實驗室內授權。"
+        },
+        {
+          "label": "TAF 校正／測試實驗室座談",
+          "href": "https://www.taftw.org.tw/report/2026/59/2025-OJT/",
+          "note": "方法適用性、合約及認證標誌問答；座談用途。"
+        },
+        {
+          "label": "中山大學化學系專任教師公告",
+          "href": "https://enews.nsysu.edu.tw/p/404-1046-378773.php?Lang=zh-tw",
+          "note": "2027 起聘示例，教學理念、教學計畫、研究計畫、儀器需求和經歷；相鄰徵聘段資料分開。"
+        },
+        {
+          "label": "臺大普通化學開放式課程",
+          "href": "https://ocw.aca.ntu.edu.tw/courses/103S115",
+          "note": "內容與授課對象；只用公開的計量概念，不取操作。"
+        }
+      ]
+    },
+    {
+      "id": "salary",
+      "title": "薪資背景與範圍",
+      "links": [
+        {
+          "label": "勞動部 114 年調查統計方法",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/",
+          "note": "樣本與月年在職期間。"
+        },
+        {
+          "label": "勞動部 114 年調查摘要",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/114summary.pdf#page=6",
+          "note": "PDF 6 小學以上公私校、政府機關、兼職與自營不在調查。"
+        },
+        {
+          "label": "勞動部 PSDN 表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30",
+          "note": "PDF 30–35；研究廣組 PDF30 ODS XML 11：903／76,607／111.6。PDF31 表演 ODS XML 81：1,729／36,739／47.8；PDF32 醫學及病理檢驗 ODS XML 115：10,270／51,378／77.1。"
+        },
+        {
+          "label": "勞動部 PSDN 表 5",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=40",
+          "note": "製造業合表原 ODS XML 12 數理工程及地球科學研究人員總計未公布，無可用細職行情。"
+        },
+        {
+          "label": "勞動部 PSDN 表 15",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=136",
+          "note": "PDF136 專業科學及技術服務業總計、PDF142 研究發展服務業分欄；同職群 ODS 實體 12 均 888／76,900／111.9，非兩筆獨立薪酬。"
+        }
+      ]
+    },
+    {
+      "id": "try",
+      "title": "桌面資料及方法範圍",
+      "links": [
+        {
+          "label": "TAF ISO/IEC 17025 測試實驗室",
+          "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/",
+          "note": "機構、認可資料及認證標誌使用邊界；不授個人執照。"
+        },
+        {
+          "label": "TAF 認證文件架構及用途",
+          "href": "https://www.taftw.org.tw/report/2024/52/TAFAR10/",
+          "note": "區分規範與指引，測試校正 ISO/IEC 17025 和醫學 ISO 15189。"
+        },
+        {
+          "label": "TAF 測試方法適用範圍文件",
+          "href": "https://www.taftw.org.tw/export/sites/taf/files/document/01.pdf#page=2",
+          "note": "PDF 2 認證範圍及方法適用性，僅借查核與保留佐證。"
+        },
+        {
+          "label": "TAF 查詢認可名錄說明",
+          "href": "https://www.taftw.org.tw/report/2014/14/scheme/",
+          "note": "查方法與能否出具帶認證標誌的報告；本頁不引用歷史家數。"
+        }
+      ]
+    }
+  ]
+}

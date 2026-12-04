@@ -1,0 +1,640 @@
+{
+  "pairId": "nanotechnology-engineering-technologists-and-technicians-vs-photonics-technicians",
+  "locale": "en",
+  "title": "Nanotechnology vs. Photonics Technicians: Work and Pay",
+  "shortTitle": "Nanotechnology vs. Photonics Technicians",
+  "description": "Compare nanotechnology and photonics technician work, U.S. wages, training and lab conditions. Try a five-minute paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A wafer has left a process step, and a colleague needs to know what was done to it before measuring it. One technician reconstructs the sample and process history; another prepares an optical measurement that someone else can reproduce. Nanotechnology work can center on production, nanoscale materials and characterization. Photonics work can center on optical assemblies, instruments and measurement. Both require careful records, and either job can include additional duties: the employer’s procedure and the team’s authorization determine the actual assignment.",
+    "roleA": {
+      "badgeTitle": "Nanotechnology engineering technologist or technician",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Nanofabrication specialist, process engineering technician, research technician",
+      "keywords": "Sample identity, process traveler, thin films, microscopy"
+    },
+    "roleB": {
+      "badgeTitle": "Photonics technician",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Photonics technician, optical technician",
+      "keywords": "Optical assembly, reference check, measurement record"
+    },
+    "interviewBoundaryTitle": "What would I hand to the next person?",
+    "interviewBoundaryQuestions": [
+      "Which specimen, process and tool records would I complete, and who reviews deviations?",
+      "Which optical assemblies or measurement records would I own, and who approves a change to the procedure?"
+    ],
+    "riasecBoundaryNote": "The Holland labels rank FermatMind’s six interest-vector dimensions: nano RIC and photonics RCI. Their separate interest shorthand is also RIC and RCI, respectively. Interest points to activities worth exploring; it is not evidence of competence, eligibility or a job offer."
+  },
+  "topology": {
+    "title": "Follow the sample and the measurement",
+    "summary": "A single specimen can move across roles, but a process record and a measurement record answer different questions. This is an illustrative handoff, not an employer’s procedure.",
+    "ariaLabel": "Two technician workflows",
+    "leftZoneTitle": "Nanotechnology",
+    "leftSteps": [
+      {
+        "title": "Identify",
+        "detail": "Match the sample and traveler."
+      },
+      {
+        "title": "Process",
+        "detail": "Follow the authorized sequence."
+      },
+      {
+        "title": "Document",
+        "detail": "Record the history and open deviations."
+      }
+    ],
+    "centerZoneTitle": "Shared object",
+    "upperBridge": {
+      "title": "Sample",
+      "line1": "Identity and history",
+      "line2": "Transfer conditions"
+    },
+    "lowerBridge": {
+      "title": "Review",
+      "line1": "Reference and reading",
+      "line2": "Assigned next action"
+    },
+    "rightZoneTitle": "Photonics",
+    "rightSteps": [
+      {
+        "title": "Prepare",
+        "detail": "Check the setup and procedure."
+      },
+      {
+        "title": "Measure",
+        "detail": "Record the reference and readings."
+      },
+      {
+        "title": "Report",
+        "detail": "Flag exceptions and send the record."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the actual work",
+    "summary": "Read across by work product, setting and practical cost. Examples show possible assignments, not how frequently a task occurs.",
+    "roleAColumn": "Nanotechnology engineering technologist or technician",
+    "roleBColumn": "Photonics technician",
+    "expandButtonLabel": "Show 3 more rows: tools, entry and authority",
+    "collapseButtonLabel": "Hide 3 extra dimensions",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "Deliverable",
+        "roleA": "A sample traveler connects a wafer or other specimen to its process steps, tool, conditions and handoff. Missing identity or a deviation can make the next record hard to interpret.",
+        "roleB": "An optical test record connects an instrument setup, reference check, measurement and units to a sample. The next person should be able to locate the procedure and repeat the comparison.",
+        "defaultVisible": true
+      },
+      {
+        "id": "process",
+        "dimension": "Fabrication and process control",
+        "roleA": "A nanofabrication assignment can involve deposition, material handling or microscopy under approved procedures. The work may require cleanroom discipline, equipment training and careful entry of process results.",
+        "roleB": "A photonics technician can assemble or test an optical device. A task may involve a detector, fiber, lens or optical bench; responsibilities depend on the actual job and training.",
+        "defaultVisible": true
+      },
+      {
+        "id": "metrology",
+        "dimension": "Measurements and characterization",
+        "roleA": "The nano track connects a measurement to sample preparation and process history. A measurement is valuable only when its units, specimen and measurement conditions are traceable.",
+        "roleB": "The photonics track may configure and document an optical instrument. For example, NIST describes a reflectometer used to measure thin-film thickness and optical constants; its settings must match the actual approved procedure.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and project cycles",
+        "roleA": "Semiconductor facilities and research labs are possible settings. A process or research project can change with a product, funding decision or tool installation; one example does not prove a hiring frequency.",
+        "roleB": "Optical equipment, manufacturing and research settings are possible. Ask how work changes between instrument build, testing, maintenance and customer or research projects; no sector promises a fixed schedule.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Working environment and difficult parts",
+        "roleA": "Cleanroom clothing, restricted materials, standing, precise repetitive handling and recorded steps may be part of a role. Ask about shift rotation, exposure controls, breaks and training before accepting an offer.",
+        "roleB": "An optical bench can require fine positioning, repeated tests, careful documentation and eye protection. A manufacturing or service role may also involve shifts or travel; request the actual schedule and physical demands.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "A scanning electron microscope, silicon wafer, process traveler and deposition equipment are examples of objects to understand, not permission to operate them. Tool-specific training and approved procedures matter.",
+        "roleB": "A lens, detector, optical fiber and reflectometer are examples. The F40-UV specification lists 10, 33 and 100 micrometer spots; those specifications do not establish suitability for every film or reference material.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and changing tracks",
+        "roleA": "Compare nanofabrication programs, laboratory prerequisites, paid work experience and the employer’s requirements. A program can teach an entry foundation without conferring permission to independently run every tool.",
+        "roleB": "Compare optics programs and hands-on testing instruction with the posted job requirements. An associate program may provide a route, while a specific employer may request other education or experience.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Review and sign-off",
+        "roleA": "O*NET describes work under nanoengineering supervision. A technician records and flags an unexpected result; the person authorized by the actual procedure determines disposition and any change to processing.",
+        "roleB": "A technician records a failed reference or setup issue and escalates it under the lab procedure. A job title alone does not authorize changing instrument limits, approving calibration or releasing a result.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A reference check cannot be reconciled",
+    "summary": "This paper simulation assigns the review roles below. It is not a real laboratory procedure and does not establish a reference material’s suitability for an instrument.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "The sample traveler says R07; the bench note says R70. The assigned lab lead receives the exception. Neither the material identity nor a measurement result can yet be confirmed.",
+    "triggerCaveat": "The mismatch is invented for practice. Never operate a tool or handle a real sample from these instructions. The facility’s actual procedure controls the response.",
+    "rows": [
+      {
+        "stage": "Protect identity",
+        "roleLabel": "Nanotechnology engineering technologist or technician",
+        "tone": "roleA",
+        "verifiedFacts": "The two records contain different identifiers.",
+        "openGaps": "The correct sample identity and whether any record was transcribed incorrectly.",
+        "actionAndApproval": "Preserve both records, label the handoff unresolved and notify the designated lead. Do not change the original record to make the identifiers agree."
+      },
+      {
+        "stage": "Preserve measurement context",
+        "roleLabel": "Photonics technician",
+        "tone": "roleB",
+        "verifiedFacts": "The bench note identifies R70 while the traveler says R07.",
+        "openGaps": "The correct specimen and whether a valid reference check exists for this setup.",
+        "actionAndApproval": "Record the mismatch and instrument status without attributing a cause. Do not release the result or substitute an unapproved reference."
+      },
+      {
+        "stage": "Decide next steps",
+        "roleLabel": "Assigned lab lead",
+        "tone": "roleA",
+        "verifiedFacts": "Both records and the raw information remain available.",
+        "openGaps": "Identity resolution, a procedure-compliant reference and an authorized operator.",
+        "actionAndApproval": "In this simulation the lab lead reviews the records and authorizes the next step; the designated trained operator carries it out under the facility procedure."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close the hold only after review",
+    "recoveryAcceptanceCriteria": "The lead confirms the correct identity, the authorized operator completes the approved reference check within the laboratory’s stated limits, and the record shows the decision and recipient. If any condition remains unknown, keep the simulated hold open.",
+    "defenseLayerNote": "These permissions are assigned solely for the exercise; a real organization defines its own roles and limits."
+  },
+  "payAndCerts": {
+    "title": "Pay, education and safety credentials",
+    "summary": "Compare parent-group wage context, the offer’s pay structure and the actual duties before paying for training.",
+    "salaryHeading": "What the wage data can and cannot tell you",
+    "salaryBody": "The wage distributions overlap: the 75th percentile of the industrial technician parent group ($80,280) exceeds the median of the all-other technician parent group ($78,350). May 2025 national OEWS annual 10th/25th/50th/75th/90th percentiles are $47,300/$55,760/$66,120/$80,280/$99,150 for SOC 17-3026, Industrial Engineering Technologists and Technicians, the parent group used for the nano profile. For SOC 17-3029, Engineering Technologists and Technicians, Except Drafters, All Other, the residual parent group used for the photonics profile, they are $47,030/$60,390/$78,350/$99,310/$118,330. Both are national, same-period annual employee distributions, but neither is specific to these specialty jobs. Their medians cannot establish a nano-versus-photonics pay difference. OEWS measures gross straight-time wages of covered employees; overtime premiums and benefits are excluded.\n\nA technician offer may consist of an hourly or salaried base, with shift differential, on-call pay or a bonus only when the employer provides it. Compare guaranteed pay separately from potential overtime and verify paid training and time spent in cleanroom preparation. A lab or fab can value tool qualification, a broader assignment or quality responsibility in its own job levels; whether those affect grade or raises is an employer-specific question, not a proven wage formula.\n\nFor offers in the same city and at a comparable level, calculate base pay using paid hours and weeks, then list guaranteed premiums, health and retirement contributions, paid leave, commuting and any required education costs. Compare tuition net of grants, borrowing, living costs and when paid work starts for an associate program versus a longer degree. By year five, calculate actual earnings less education costs and remaining debt using your own assumptions; no percentile predicts that cumulative result. Separate optional overtime and uncertain bonuses so that the comparison remains useful if neither occurs.",
+    "certs": [
+      {
+        "name": "Employer tool qualification and laboratory training",
+        "officialScope": "O*NET describes occupation tasks and preparation, not a nationwide individual license to perform every nano or photonics technician task. A school award, an employer qualification and legal permission are different things.",
+        "workplaceBoundary": "The employer controls access to its equipment and assigns duties under its own training and safety program. An academic certificate does not by itself approve an independent tool run.",
+        "verificationTips": "Ask which steps require observed qualification, who signs off, and whether training time is paid.",
+        "officialLinks": [
+          {
+            "label": "O*NET nano occupation",
+            "href": "https://www.onetonline.org/link/summary/17-3026.01",
+            "note": ""
+          },
+          {
+            "label": "O*NET photonics occupation",
+            "href": "https://www.onetonline.org/link/summary/17-3029.08",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Laser safety and California eye protection",
+        "officialScope": "California requires suitable laser safety eyewear for employees whose assignment exposes them to laser beams, with protection for the relevant wavelength and optical density adequate for the energy involved.",
+        "workplaceBoundary": "This is a workplace protection rule, not a general license for a technician. The actual laser, exposure and facility safety program determine the controls.",
+        "verificationTips": "Review the employer’s training and eyewear selection process and check the current state text.",
+        "officialLinks": [
+          {
+            "label": "California eye and face protection",
+            "href": "https://www.dir.ca.gov/title8/3382.html",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Texas laser registration and laser safety officer",
+        "officialScope": "Texas establishes registration requirements for Class 3B and Class 4 uses and services and requires a designated laser safety officer on an application. Industrial or research use and laser services have different application timing.",
+        "workplaceBoundary": "The registration framework concerns the regulated use or service and registrant responsibilities; it is not proof that every technician must hold an individual license.",
+        "verificationTips": "Check the actual laser class, use, registrant and current state rule before assuming a requirement.",
+        "officialLinks": [
+          {
+            "label": "Texas laser rule",
+            "href": "https://www.dshs.texas.gov/sites/default/files/radiation/pdffiles/Rules/289.301%20Radiation%20Requirements%20for%20Lasers%20and%20IPL%20Devices.pdf",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions before accepting",
+    "interviewChecklistQuestions": [
+      "Which tool qualifications and safety training are paid?",
+      "How are base pay, shift differentials and overtime documented?",
+      "Who reviews a failed reference check or a sample identity mismatch?"
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day work sample",
+    "summary": "Choose a track and use the linked public sources. These are paper-only learning artifacts: no real specimen handling, laser operation, tool access or claim of professional qualification. Each week produces a different piece that can be checked against its source.",
+    "tracks": [
+      {
+        "id": "nano",
+        "title": "Nanotechnology preparation",
+        "badge": "Nano track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the nano task list at https://www.onetonline.org/link/summary/17-3026.01. Map four tasks to four potential work products on one page. Circle which need an employer procedure, and identify a supervisor in a clearly simulated team. Check each task against the actual occupation page."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read NIST’s NanoFab equipment inventory at https://www.nist.gov/cnst/equipment. Build a one-page routing map with three named tools: one under Lithography, one under Thin Film Deposition and Processing, and one under Advanced Imaging and Analysis. Copy each tool’s published category beside it and leave actual settings and sample compatibility unknown. Check that all three names and categories match the source; this is an inventory map, not an operating recipe."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the NIST planar-reference project at https://www.nist.gov/programs-projects/nanometer-scale-planar-reference-materials. Create a one-page explanation distinguishing a measured physical property from a process step. List two properties named on the page and one reason comparable reference material matters; cite the source."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read NIST’s scanning-electron microscopy project at https://www.nist.gov/programs-projects/scanning-electron-microscopy. Make a paper measurement-quality brief for a simulated nanostructure: name width, rounding and slope as three possible geometry parameters, identify one uncertainty challenge from the source, and leave the actual geometry, image settings and result blank. Check all three parameters and the uncertainty issue against the NIST text. Do not make measurements or operate a microscope."
+          }
+        ]
+      },
+      {
+        "id": "photonics",
+        "title": "Photonics preparation",
+        "badge": "Photonics track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read https://www.onetonline.org/link/summary/17-3029.08. Pair four listed photonics tasks with a possible handoff or record. Mark which tasks need an employer’s procedure and training; distinguish a task description from authorization to work independently."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the University of Central Florida OP-TEC 2018 National Skill Standards at https://photonics.creol.ucf.edu/wp-content/uploads/sites/4/2019/06/The_National_Skill_Standards_for_Photonics_Systems_Technicans_2018.pdf, PDF page 9, printed page 2. Create a one-page optical component inventory with two passive optical components, two support or positioning items, and two optical characteristics listed there. Check all six against that page; do not handle optics or claim to have measured them."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California laser eyewear language at https://www.dir.ca.gov/title8/3382.html and the Texas laser rule at https://www.dshs.texas.gov/sites/default/files/radiation/pdffiles/Rules/289.301%20Radiation%20Requirements%20for%20Lasers%20and%20IPL%20Devices.pdf. Build a two-column table distinguishing eyewear requirements from the registration framework. Name the jurisdiction and mark that neither gives permission to operate equipment."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the University of Central Florida OP-TEC standards at https://photonics.creol.ucf.edu/wp-content/uploads/sites/4/2019/06/The_National_Skill_Standards_for_Photonics_Systems_Technicans_2018.pdf, PDF page 10, printed page 3. Create a paper-only laser output record template with separate fields for one temporal, one spatial and one spectral characteristic named in work function 3. Add fields for source, units, reviewer and unknown results. Check each characteristic against that page and leave every measurement blank; no laser operation or safety clearance is implied."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "These are independent prompts, not a combined score or proof of competence. Select a skill to develop and a condition to investigate.",
+    "skillsHeading": "Skills to develop",
+    "skillsOptions": [
+      {
+        "id": "sample",
+        "track": "roleA",
+        "label": "Trace a sample",
+        "summary": "Connect an identifier with a process record.",
+        "interviewQuestions": [
+          "How is a sample mismatch resolved?"
+        ]
+      },
+      {
+        "id": "units",
+        "track": "roleA",
+        "label": "Use units carefully",
+        "summary": "Distinguish a nominal calculation from an actual measurement.",
+        "interviewQuestions": [
+          "How are process records reviewed?"
+        ]
+      },
+      {
+        "id": "setup",
+        "track": "roleB",
+        "label": "Describe an optical setup",
+        "summary": "Record a procedure, reference and instrument setting.",
+        "interviewQuestions": [
+          "Which setup tasks require direct supervision?"
+        ]
+      },
+      {
+        "id": "report",
+        "track": "roleB",
+        "label": "Report a failed check",
+        "summary": "Preserve the observation without inventing a cause.",
+        "interviewQuestions": [
+          "Who reviews and releases a measurement?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "clean",
+        "track": "roleA",
+        "label": "Cleanroom and physical demands",
+        "summary": "Ask about gowning, standing, material handling and breaks.",
+        "interviewQuestions": [
+          "What does a shift actually involve?"
+        ]
+      },
+      {
+        "id": "shifts",
+        "track": "roleA",
+        "label": "Shift pattern",
+        "summary": "Compare rotations, overtime and training hours.",
+        "interviewQuestions": [
+          "How far ahead is the schedule posted?"
+        ]
+      },
+      {
+        "id": "precision",
+        "track": "roleB",
+        "label": "Precision and repetition",
+        "summary": "Ask about close bench work and repeat testing.",
+        "interviewQuestions": [
+          "How are breaks and tool access scheduled?"
+        ]
+      },
+      {
+        "id": "travel",
+        "track": "roleB",
+        "label": "Travel and safety",
+        "summary": "Check whether service travel or laser training is part of the job.",
+        "interviewQuestions": [
+          "Which travel and training hours are paid?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who approves changes to a procedure?",
+      "How are new employees qualified on each instrument?"
+    ],
+    "crossTrackNote": "Skills and conditions are separate choices; neither checklist determines your career fit.",
+    "offlinePrintHint": "Write down the questions you want to take to a program or employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute paper record",
+    "summary": "Choose one track. Read the public NIST certificate and instrument specification or use the field card below. This is a paper simulation: do not handle a specimen, operate a laser or use a tool. The two sources describe different purposes; the exercise does not claim the reference is suitable for the optical instrument.",
+    "publicLinksHeading": "Public sources: ",
+    "publicLinks": [
+      {
+        "label": "NIST SRM 2135c certificate",
+        "href": "https://tsapps.nist.gov/srmext/certificates/2135c.pdf",
+        "note": "Page 1: layer count, nominal thickness and intended depth-profile use."
+      },
+      {
+        "label": "NIST F40-UV specifications",
+        "href": "https://www.nist.gov/laboratories/tools-instruments/nanofab-tool-filmetrics-f40-uv-reflectometer",
+        "note": "Specifications: optical outputs and measurement spot sizes."
+      }
+    ],
+    "factSummaryHeading": "Paper field card: ",
+    "factSummary": "NIST SRM 2135c page 1 describes nine alternating metal layers on polished silicon: five Cr layers, nominally 57 nm each, and four Ni layers, nominally 56 nm each. It is intended primarily for sputtered depth-scale and erosion-rate calibration. Certified thickness values in the certificate use mass per area; the nanometer figures here are nominal.\n\nThe separate NIST F40-UV page lists measurement spots of 10, 33 and 100 µm. Its listed measurements include film thickness and optical constants. It does not establish this SRM as a suitable optical reference. In this exercise only, a traveler says R07 and a bench note says R70. The lead receives a mismatch; no cause or approved release has been supplied.",
+    "taskA": {
+      "title": "Track A: specimen record",
+      "instruction": "Identify the mismatch and retain the hold. State the two metals and layer counts, calculate the nominal total in nm, and identify the record’s source and limit."
+    },
+    "taskB": {
+      "title": "Track B: optical record",
+      "instruction": "Identify the mismatch and retain the hold. List the three published spot sizes, state what is unknown about reference suitability, and identify the source and its limit."
+    },
+    "rubricTitle": "Check your response",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Count both shared checks and both checks for your selected track.",
+    "rubricItems": [
+      "Both: Identify R07 versus R70 and keep the handoff on hold for the lead.",
+      "Both: Name the source and distinguish its stated information from an unverified conclusion.",
+      "Track A: Identify five Cr and four Ni layers.",
+      "Track A: Calculate 509 nm as a nominal sum, not a certified thickness.",
+      "Track B: List 10, 33 and 100 µm as the three spot sizes.",
+      "Track B: State that optical reference suitability for SRM 2135c is unverified."
+    ],
+    "sampleAnswerALabel": "Sample specimen record: ",
+    "sampleAnswerA": "The traveler says R07 and the bench note says R70, so I would preserve both and hold the handoff for the lead. NIST’s SRM 2135c certificate describes five Cr layers at a nominal 57 nm each and four Ni layers at a nominal 56 nm each. The arithmetic is 285 + 224 = 509 nm. This is a sum of nominal layer thicknesses, not a certified thickness in nanometers or a measured result for this specimen. The correct identity is still unknown.",
+    "sampleAnswerBLabel": "Sample optical record: ",
+    "sampleAnswerB": "The traveler says R07 and the bench note says R70. I would keep the result on hold and give both records to the lead without choosing a cause. The separate NIST F40-UV specification lists measurement spots of 10, 33 and 100 µm. It describes an instrument, not a certificate approving this SRM as its optical reference. The suitability of SRM 2135c for this optical check remains unverified, so I would not claim that the reference has passed or release a result."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Pick the tool that answers your current question; you do not need to take both tests.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore the six interest dimensions and activities you may want to try.",
+        "purposeHint": "Use when you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on working style and conditions.",
+        "purposeHint": "Use when work conditions are your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put two career profiles side by side.",
+        "purposeHint": "Use when you have another occupation on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Record your next actions",
+        "description": "Organize interview and education questions in one place.",
+        "purposeHint": "Use after choosing what to investigate.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Nanotechnology engineering technologist or technician",
+        "href": "/en/career/jobs/nanotechnology-engineering-technologists-and-technicians"
+      },
+      {
+        "label": "Photonics technician",
+        "href": "/en/career/jobs/photonics-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare pay beyond a headline wage?",
+      "answer": "Start with guaranteed base pay and add shift differentials, overtime or bonuses only when the written offer provides them. Employers can grade tool qualifications, technical depth and quality responsibilities differently; check their actual promotion criteria rather than assuming a skill guarantees higher pay. Avoid a role advertised as technical development if it only copies logs and offers no route to supervised tool work or a meaningful process or measurement record. For the same location and level, compare paid hours and weeks, written premiums, leave, health and retirement benefits, commuting and training expenses. Keep optional overtime separate. The national OEWS parent groups provide context, not a specialty wage premium."
+    },
+    {
+      "id": "degree",
+      "question": "Do I need a degree to start?",
+      "answer": "The employer and assignment decide the actual entry requirements. Nanofabrication and optics associate programs provide examples of relevant preparation, while some jobs request a different degree or experience. Compare prerequisites, access to supervised laboratory learning, total cost after grants and the date you can begin paid work. Borrowed funds must be repaid; a certificate of completion is not a tool authorization."
+    },
+    {
+      "id": "transfer",
+      "question": "Can I move between nano and photonics?",
+      "answer": "Yes, relevant recording and measurement habits can transfer, but equipment qualification does not automatically transfer. Bring a sample traveler or measurement record with confidential details removed. Then show how you would learn the other track’s specimen history or optical setup under supervision. Check whether the target role requires cleanroom access, specific tools or safety training."
+    },
+    {
+      "id": "license",
+      "question": "Is there a national technician license for both jobs?",
+      "answer": "The occupation descriptions do not establish a single nationwide technician license for these titles. A workplace may require documented qualifications and safety training. California specifies laser eyewear based on wavelength and exposure; Texas regulates certain Class 3B and 4 laser use and services through its registration framework. These state examples describe different obligations and do not turn a school credential into an operating authorization."
+    },
+    {
+      "id": "work",
+      "question": "Will I work in a cleanroom or on an optical bench?",
+      "answer": "Either is possible depending on the employer and assignment. Nano work can connect processing and sample characterization; photonics work can connect optical assembly and test. Ask for the actual location, work schedule, physical demands, protective equipment and the amount of supervised time on each tool. One job advertisement cannot establish the distribution of work across the occupation."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A spreadsheet can organize identifiers, units and checks against a defined rule, and software can help format a draft record. A person must verify the original readings, whether the instrument and reference are suitable, and whether the procedure permits the action. A generated explanation cannot approve a deviation or release a result. Do not place proprietary measurements or personal information into an unapproved system."
+    },
+    {
+      "id": "sample",
+      "question": "Does the NIST reference in the exercise work with the reflectometer?",
+      "answer": "The two public sources do not establish that. NIST identifies SRM 2135c primarily as a sputtered depth-profile reference; its separate F40-UV page describes an optical measurement instrument. A lab must establish reference suitability and use its approved procedure before drawing a conclusion about a real measurement."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and pay",
+      "links": [
+        {
+          "label": "O*NET nanotechnology profile",
+          "href": "https://www.onetonline.org/link/summary/17-3026.01",
+          "note": "2026 occupation tasks and preparation."
+        },
+        {
+          "label": "O*NET photonics profile",
+          "href": "https://www.onetonline.org/link/summary/17-3029.08",
+          "note": "Occupation tasks and preparation."
+        },
+        {
+          "label": "Nano parent-group wages",
+          "href": "https://www.onetonline.org/link/localwages/17-3026.01",
+          "note": "May 2025 national OEWS percentiles, industrial engineering technician group."
+        },
+        {
+          "label": "Photonics parent-group wages",
+          "href": "https://www.onetonline.org/link/localwages/17-3029.08",
+          "note": "May 2025 national OEWS percentiles, all-other engineering technician group."
+        },
+        {
+          "label": "BLS percentile interpretation",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": ""
+        },
+        {
+          "label": "BLS OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "Materials, instruments and preparation",
+      "links": [
+        {
+          "label": "NIST SRM 2135c certificate",
+          "href": "https://tsapps.nist.gov/srmext/certificates/2135c.pdf",
+          "note": "Page 1, layer structure, nominal thickness and intended use."
+        },
+        {
+          "label": "NIST F40-UV",
+          "href": "https://www.nist.gov/laboratories/tools-instruments/nanofab-tool-filmetrics-f40-uv-reflectometer",
+          "note": "Instrument capabilities and spot sizes."
+        },
+        {
+          "label": "NIST planar reference project",
+          "href": "https://www.nist.gov/programs-projects/nanometer-scale-planar-reference-materials",
+          "note": "Reference material purpose and limitations."
+        },
+        {
+          "label": "Lehigh Carbon nanofabrication program",
+          "href": "https://www.lccc.edu/academics/programs/nanofabrication-technology-a-a-s-nmt/",
+          "note": ""
+        },
+        {
+          "label": "Monroe optical systems program",
+          "href": "https://www.monroecc.edu/academics/programs/optical-systems-technology/index.html",
+          "note": ""
+        },
+        {
+          "label": "Federal Student Aid guide",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": ""
+        },
+        {
+          "label": "NIST NanoFab equipment",
+          "href": "https://www.nist.gov/cnst/equipment",
+          "note": "Facility tools include SEM and nanofabrication equipment."
+        },
+        {
+          "label": "NIST scanning-electron microscopy",
+          "href": "https://www.nist.gov/programs-projects/scanning-electron-microscopy",
+          "note": "Nanoscale dimensional measurement context."
+        },
+        {
+          "label": "NIST thin-film ellipsometry",
+          "href": "https://www.nist.gov/publications/thin-film-ellipsometry-metrology",
+          "note": "Single-wavelength and spectroscopic ellipsometry."
+        },
+        {
+          "label": "UCF OP-TEC photonics systems technician standards",
+          "href": "https://photonics.creol.ucf.edu/wp-content/uploads/sites/4/2019/06/The_National_Skill_Standards_for_Photonics_Systems_Technicans_2018.pdf",
+          "note": "2018; PDF pages 9–10, printed pages 2–3: component inventories and laser output characteristics."
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "title": "State safety examples",
+      "links": [
+        {
+          "label": "California laser eye protection",
+          "href": "https://www.dir.ca.gov/title8/3382.html",
+          "note": "Title 8, section 3382(e)."
+        },
+        {
+          "label": "Texas laser rule",
+          "href": "https://www.dshs.texas.gov/sites/default/files/radiation/pdffiles/Rules/289.301%20Radiation%20Requirements%20for%20Lasers%20and%20IPL%20Devices.pdf",
+          "note": "25 TAC 289.301, effective December 17, 2024."
+        },
+        {
+          "label": "OSHA laser hazard recognition",
+          "href": "https://www.osha.gov/laser-hazards/hazards",
+          "note": "Laser classes and workplace hazard recognition."
+        }
+      ]
+    }
+  ]
+}

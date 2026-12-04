@@ -1,0 +1,665 @@
+{
+  "pairId": "compliance-managers-vs-document-management-specialists",
+  "locale": "en",
+  "title": "Compliance Managers vs. Document Management Specialists: Test the Rule or Trace the Record?",
+  "shortTitle": "Compliance Managers vs. Document Management Specialists",
+  "description": "Compare U.S. compliance management and document management through control testing, records workflows, pay and practical portfolio exercises.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "An auditor asks which policy staff acknowledged last quarter. Your company can show a list of names and two files labeled “final.” A compliance manager tests whether the acknowledgement met the actual control. A document management specialist builds the version and metadata trail that lets the reviewer verify it. The same problem can show up in a financial services review, a health entity's policy program, or a records migration. Pick the role based on the work you want to own: deciding what evidence a control needs and leading the follow-through, or making the right document reliably available with its provenance intact.",
+    "roleA": {
+      "badgeTitle": "Compliance Managers",
+      "riasecLabel": "Holland CES",
+      "aliases": "Compliance Manager",
+      "keywords": "Control testing, corrective action, issue assessment"
+    },
+    "roleB": {
+      "badgeTitle": "Document Management Specialists",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Document Management Specialist",
+      "keywords": "Version history, metadata, records management, disposition review"
+    },
+    "interviewBoundaryTitle": "Two questions about what you would own",
+    "interviewBoundaryQuestions": [
+      "What kinds of control findings would I own through retest, and who decides what counts as closed?",
+      "Will I design metadata or approval workflows, or maintain records inside a system someone else owns?"
+    ],
+    "riasecBoundaryNote": "Holland codes summarize interests in work activities. Skills, licensing and assignment readiness require their own evidence."
+  },
+  "topology": {
+    "title": "From policy obligation to retrievable evidence",
+    "summary": "A finding is only as useful as the record that supports it",
+    "ariaLabel": "Comparison workflow between Compliance Managers and Document Management Specialists",
+    "leftZoneTitle": "Compliance Managers",
+    "leftSteps": [
+      {
+        "title": "Read the obligation",
+        "detail": "Identify the policy, audience and effective date. Translate it into a control question a reviewer can test. A training completion export has limited meaning when the policy revision is unclear."
+      },
+      {
+        "title": "Test what the evidence supports",
+        "detail": "Choose the population and period, record exclusions, and distinguish a missing link from evidence that a required step was skipped. Ask the owner to supply what is missing."
+      },
+      {
+        "title": "Track remediation to retest",
+        "detail": "Record the owner, due date and acceptance condition. A valid second test should make it possible to see whether the control actually performs as intended after a change."
+      }
+    ],
+    "centerZoneTitle": "Handoff",
+    "upperBridge": {
+      "title": "Evidence request",
+      "line1": "The compliance question specifies policy, period and audience.",
+      "line2": "The record lookup must return the version and its approval status."
+    },
+    "lowerBridge": {
+      "title": "Evidence register",
+      "line1": "Link the finding to the authoritative copy and known gaps.",
+      "line2": "The record specialist preserves the trail for retest."
+    },
+    "rightZoneTitle": "Document Management Specialists",
+    "rightSteps": [
+      {
+        "title": "Find the authoritative record",
+        "detail": "Identify the approved revision, effective date and publishing evidence. Preserve historical copies and flag where a draft label, missing metadata or unclear owner prevents an exact match."
+      },
+      {
+        "title": "Make the version retrievable",
+        "detail": "Maintain the metadata, access and approval history so a reviewer can locate the same evidence later. During migration, check that source and destination preserve the required relationships."
+      },
+      {
+        "title": "Apply approved lifecycle rules",
+        "detail": "Use the retention schedule and hold status to route the record for its next authorized action. A version publisher and the person who approves disposition can be different roles."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work, workplace and entry path",
+    "summary": "The first four rows cover work products, tools, employers and the cost of the working week. Expand three more rows for education, authority and what to verify before accepting an offer.",
+    "roleAColumn": "Compliance Managers",
+    "roleBColumn": "Document Management Specialists",
+    "expandButtonLabel": "Show 3 more rows: education, authority and offer questions",
+    "collapseButtonLabel": "Hide 3 rows",
+    "rows": [
+      {
+        "id": "deliverables",
+        "dimension": "Core deliverable",
+        "roleA": "A documented control finding states the requirement, test population and what the reviewer can establish. It can lead to an owned corrective action and a retest. A generic list of exceptions without a recommendation leaves the job half done.",
+        "roleB": "A retrievable evidence register, controlled document library or migration crosswalk tells users which record is authoritative and where to find it. A useful handoff preserves effective date, owner, revision status and access or lifecycle constraints.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "First-line tools and materials",
+        "roleA": "Policy text, an evidence register, an issue tracker and sample workpapers let the reviewer put a test result next to the requirement. A governed platform can help route issues. Which parts of the test are judgment calls depends on the control.",
+        "roleB": "Version history, metadata fields, publishing workflows and retention labels support the record lifecycle. A team might use SharePoint and Microsoft Purview or another records platform. The employer sets its access model, named reviewers and release controls.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and project cycles",
+        "roleA": "A consumer finance team can work from a compliance management system with service provider oversight and corrective action. A healthcare compliance team can work under a different oversight and reporting context. Compare the program's actual operating rules before switching sectors.",
+        "roleB": "Records and information teams exist in public agencies, enterprises and regulated project environments. A migration job can be concentrated around inventory mapping and validation. An operations role may center on controlled releases and access requests throughout the year.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and reasons to pass",
+        "roleA": "Evidence can come in late, and a finding can trigger a difficult meeting with the team who owns the process. The emotional cost is standing by a test result while leaving room for the owner to correct the record. Ask how disagreements are resolved before deadlines.",
+        "roleB": "A desk-heavy job can involve cleaning metadata across a large library or repeating migration checks across many file types. If version cleanup sounds easy until you see hundreds of near-duplicates, ask how the team staffs exceptions and who decides what can be retired.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and switching",
+        "roleA": "Experience in audit support, regulated operations or internal controls can build the relevant judgment. Pair domain knowledge with evidence-based writing. A role in financial compliance and one managing healthcare policy have separate institutional requirements.",
+        "roleB": "Start with document control, records, library or information systems work and learn governance alongside the software. Someone coming from compliance can bring control logic, then learn metadata design, access boundaries and migration acceptance testing.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Approval and release",
+        "roleA": "The manager assesses whether the available evidence satisfies the defined control and proposes action. The designated business, legal or reporting authority makes approvals according to the organization. Record the handoff and avoid implying the reviewer decided everything.",
+        "roleB": "A specialist can configure an approved workflow or keep a document index current. The person authorized to publish and the person authorized to decide retention exceptions may be elsewhere. Keep a legal hold distinct from routine disposition review.",
+        "defaultVisible": false
+      },
+      {
+        "id": "interview",
+        "dimension": "What to check before accepting",
+        "roleA": "Ask for a de-identified example of a finding that went through retest. Identify the part you would write, the person who owns remediation and the scope of access you'd need to verify the corrected evidence.",
+        "roleB": "Ask if you will own version and metadata design or mainly enter records into an existing catalog. Find out who owns the workflow, who can override it and whether you will be able to verify a migration yourself.",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "A role can combine records work and responsibility for part of a compliance program. A ",
+      "linkLabel": "California state records analyst duty statement",
+      "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=34104593&name=DutyStatement-HQPCAnalystI-II-RMC%282026-11%29.pdf#page=5",
+      "suffix": " combines schedule administration with records-policy compliance. Use the duties and approval route to judge the blend."
+    }
+  },
+  "incident": {
+    "title": "A July attestation list names two versions",
+    "summary": "Packet D-32 uses the July policy review to show the difference between maintaining an authoritative revision record and testing a control.",
+    "triggerLabel": "What starts the handoff: ",
+    "triggerBody": "D-32 requires four acknowledgements for the version in force in July. Revision 3 was approved with a July 1 effective date. Hold H-7 applies to revisions 2 and 3 and their related records.",
+    "triggerCaveat": "The documents and roles belong to this example company. Its internal hold, approval and escalation rules are supplied for the exercise.",
+    "rows": [
+      {
+        "stage": "Locate an approved revision",
+        "roleLabel": "Document Management Specialists",
+        "tone": "roleB",
+        "verifiedFacts": "The register shows approved revision 3 effective July 1 and superseded revision 2. Two acknowledgements cite revision 3, one cites revision 2 and one omits the version.",
+        "openGaps": "The unversioned acknowledgement remains unknown until its original record is verified.",
+        "actionAndApproval": "The policy owner confirms the operative version. The document specialist updates the evidence index and preserves superseded or uncertain items."
+      },
+      {
+        "stage": "Write an evidence-based finding",
+        "roleLabel": "Compliance Managers",
+        "tone": "roleA",
+        "verifiedFacts": "The compliance manager can test whether the acknowledgments tie to the effective revision under the company's stated rule.",
+        "openGaps": "One acknowledgement cites the superseded revision and another has no version. Only two of the required four are confirmed against revision 3.",
+        "actionAndApproval": "The compliance manager records the four statuses, requests verified evidence for the two gaps and proposes a corrective action."
+      },
+      {
+        "stage": "Keep the archive and retest separate",
+        "roleLabel": "Document Management Specialists",
+        "tone": "roleB",
+        "verifiedFacts": "The version register identifies the operative version. H-7 still covers both revisions and related records.",
+        "openGaps": "Record disposition remains governed by the hold, regardless of whether the control test later passes.",
+        "actionAndApproval": "The control owner approves issue closure after documented retest. Legal clears H-7. The records authority handles disposition after that release."
+      }
+    ],
+    "recoveryAcceptanceTitle": "How the team knows the handoff is complete",
+    "recoveryAcceptanceCriteria": "Close the compliance item only when the effective revision can be traced to its approval and matched to the relevant acknowledgements in a documented retest. Separately accept the record index when approved and superseded items remain retrievable and hold status is recorded.",
+    "defenseLayerNote": "An open hold and a closed corrective action can coexist. The compliance manager and the record specialist keep different clocks and different approval records."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and authorization",
+    "summary": "Use the published figures to set context. Look at the training path and actual authority before comparing two offers in compliance and document control.",
+    "salaryHeading": "May 2025 wages and the route to a first paycheck",
+    "salaryBody": "The national residual management median is $141,900, while the residual computing row reaches $157,500 at the 75th percentile. Both broad groups span jobs far beyond these two specialties. May 2025 U.S. OEWS annual wages in USD, at the 10th, 25th, 50th, 75th and 90th percentiles in that order. Residual management group: $74,300, $102,880, $141,900, $186,300, $238,270. Residual computing group: $55,940, $79,370, $116,580, $157,500, $188,470. California medians $174,560 for Residual management group and $134,440 for Residual computing group. New York medians $167,200 for Residual management group and $116,990 for Residual computing group. Compliance management uses residual management (11-9199), and document management uses residual computing (15-1299). The two national rows are same-period, same-unit group benchmarks, with corresponding comparisons within each named state. A subtraction can describe parent rows only. The data cannot isolate the advantage of either job title. OEWS covers wage and salary employees and reports gross straight-time pay, excluding the self-employed, overtime, shift differentials and employer benefit costs.\n\nCompliance management compensation can combine base salary with a defined incentive under an employer's plan. In a document management employee role, compare salaried stewardship of a program with hourly or fixed-term project pay for a migration. Start with actual booked hours and agreed deliverables, then check which pay changes are tied to grade or specialty responsibilities. Both pathways can include a degree and a period of paid work at a support or analyst level. Compare grants, tuition, debt and paid work through year five against an employer-funded path where a genuine paid training option exists. A paid apprenticeship is a job with its own progression, so verify the specific program before assuming one is available.\n\nFor local offers at the same experience level, annualize guaranteed hours and base, then add only contractual or realistic variable amounts in separate lines. Model a fixed project end date, unpaid time between contracts, benefits and reimbursable tool or training expenses. Keep independent project fees separate from employee wages. Ask when evaluation or promotion happens after a migration, a clean retest or a change in assigned responsibility.",
+    "certs": [
+      {
+        "name": "Compliance program and delegated authority",
+        "officialScope": "Professional entry depends on the jurisdiction, industry and specific function. CFPB's examination framework addresses supervised consumer-finance entities. HHS OIG's general compliance program guidance is voluntary guidance for healthcare organizations.",
+        "workplaceBoundary": "A manager can test a control and make a recommendation. Actual approval and external reporting follow the role's delegated authority and sector duties.",
+        "verificationTips": "Confirm whether the vacancy has a sector-specific credential, filing authority or independent review requirement before paying for training.",
+        "officialLinks": [
+          {
+            "label": "CFPB | Compliance management review",
+            "href": "https://www.consumerfinance.gov/compliance/supervision-examinations/compliance-management-review-examination-procedures/",
+            "note": "Modules 1–5, self-identification and corrective action in supervised consumer finance entities."
+          },
+          {
+            "label": "HHS OIG | General Compliance Program Guidance",
+            "href": "https://www.oig.hhs.gov/compliance/general-compliance-program-guidance/",
+            "note": "November 2023. Healthcare guidance, especially risk, auditing and corrective action; use as a sector-specific example."
+          }
+        ]
+      },
+      {
+        "name": "California state records workflow",
+        "officialScope": "California's handbook describes scheduling with the state agency's designated records coordinator and review through the California records program. It distinguishes the state schedule template from local workflows.",
+        "workplaceBoundary": "A designation or internal assignment sets who submits and who reviews at that employer. The system operator's access does not determine the policy or legal owner.",
+        "verificationTips": "Confirm state versus local employer, record-series scope and assigned role before applying the schedule.",
+        "officialLinks": [
+          {
+            "label": "California State Archives | Records Retention Schedule",
+            "href": "https://www.sos.ca.gov/archives/records-management-and-appraisal/records-management-handbook/chapter-6",
+            "note": "Chapter 6, including the state retention template, Records Management Coordinator and review roles."
+          }
+        ]
+      },
+      {
+        "name": "New York local records workflow",
+        "officialScope": "Eligible New York local governments adopt the LGS-1 schedule by resolution before using it. The State Archives identifies exceptions and other approval paths.",
+        "workplaceBoundary": "The adoption and an employee's delegated duty govern the job's place in disposition. Federal NARA scheduling rules apply to federal records and belong to a separate pathway.",
+        "verificationTips": "Confirm what entity employs you, what schedule is in force and who can approve an action while an exception or hold is open.",
+        "officialLinks": [
+          {
+            "label": "New York State Archives | Local government retention",
+            "href": "https://www.archives.nysed.gov/records/local-government-record-schedule/lgs-1-title-page",
+            "note": "LGS-1 adoption, eligible local entities and exceptions."
+          },
+          {
+            "label": "NARA | Scheduling Records",
+            "href": "https://www.archives.gov/records-mgmt/scheduling/sch-records",
+            "note": "Federal schedules and review of records disposition authority."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Items to put next to the offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay and scope",
+        "question": "What level covers ownership of a controlled library or acceptance of a control retest?"
+      },
+      {
+        "label": "Project end",
+        "question": "When a migration or compliance review ends, does paid work continue under the same employee appointment?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions separately",
+    "summary": "Pick activities you want to try and work conditions you need to verify. A condition can make a role unsuitable even when you enjoy the work itself.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Define a control test",
+        "summary": "Name the policy revision, eligible population, period and evidence needed before choosing a sample.",
+        "interviewQuestions": [
+          "What kinds of control findings would I own through retest, and who decides what counts as closed?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Design an evidence index",
+        "summary": "Make revision, effective date, owner, release and authority easy for a second reader to verify.",
+        "interviewQuestions": [
+          "What kinds of control findings would I own through retest, and who decides what counts as closed?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleA",
+        "label": "Write a retest condition",
+        "summary": "Ask what evidence will show that the change works, who supplies it and who accepts closure.",
+        "interviewQuestions": [
+          "Will I design metadata or approval workflows, or maintain records inside a system someone else owns?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Defending a finding",
+        "summary": "Consider how you handle a discussion where the record is incomplete and an owner disputes your conclusion.",
+        "interviewQuestions": [
+          "Which record would I be accountable for after a missed policy acknowledgment?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Sustained record cleanup",
+        "summary": "Try a small metadata exercise. Decide if the repeated attention to near-duplicates and gaps is work you want to do.",
+        "interviewQuestions": [
+          "Who can accept a retest or approve a release in this department?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleB",
+        "label": "Operations or project pace",
+        "summary": "Identify whether the role runs a library every week or moves toward a migration deadline, with different ownership once the project ends.",
+        "interviewQuestions": [
+          "Which record would I be accountable for after a missed policy acknowledgment?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which record would I be accountable for after a missed policy acknowledgment?",
+      "Who can accept a retest or approve a release in this department?"
+    ],
+    "crossTrackNote": "Keep one next action for a skill and a separate question for a work condition. Either can change which offer you want.",
+    "offlinePrintHint": "Write down the actual schedule, responsible person and next check when you print this comparison."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a policy attestation packet",
+    "summary": "Choose one track for five minutes. Use the simulated company packet below. The National Archives references show how public records lifecycle requirements distinguish records, metadata and disposition. The exercise needs only the printed facts.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference material: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Offline packet: ",
+    "factSummary": "Packet D-32, July review, lists four required acknowledgements of policy revision 3. Two records explicitly cite revision 3. One cites superseded revision 2. One gives no revision. The version register shows revision 3 with an approved effective date of July 1 and revision 2 as superseded.\n\nHold H-7 is open for both versions and their related records. The document specialist updates the evidence index. The policy owner confirms the operative version. The compliance manager proposes a corrective action and the control owner approves closure after retest. A records authority handles disposition after legal releases the hold.",
+    "publicLinks": [
+      {
+        "label": "NARA | Universal Electronic Records Management Requirements",
+        "href": "https://www.archives.gov/records-mgmt/policy/universalermrequirements",
+        "note": "Version 3, June 2023. Federal lifecycle requirements for capture, maintenance, disposal, transfer, metadata and reporting."
+      },
+      {
+        "label": "NARA | Scheduling Records",
+        "href": "https://www.archives.gov/records-mgmt/scheduling/sch-records",
+        "note": "Federal schedules and review of records disposition authority."
+      }
+    ],
+    "taskA": {
+      "title": "Track A | Write the control finding",
+      "instruction": "Count the records that prove acknowledgement of revision 3. Describe the gaps, state the hold and draft a retest with a named closure authority."
+    },
+    "taskB": {
+      "title": "Track B | Redraft the evidence index",
+      "instruction": "Make revision 3 and its effective date traceable, preserve the older revision and unresolved record and name who controls disposition."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Choose one track. Pass when your note covers both common items and both items for your chosen track.",
+    "rubricItems": [
+      "Common: Record D-32 July, 2 of 4 acknowledgements for revision 3 and the unknown revision.",
+      "Common: Keep both versions and related records under open H-7.",
+      "Track A: Distinguish the revision 2 record from the one with no revision.",
+      "Track A: Require revision-specific retest and control owner approval.",
+      "Track B: Index the approved July 1 revision and mark revision 2 superseded.",
+      "Track B: Identify the policy owner, index editor and disposition authority."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "D-32 July verifies 2 of 4 required acknowledgements for revision 3. One names revision 2, and one has an unknown revision. Open H-7 preserves both versions and related records. I would write an evidence gap for the unresolved record and a separate superseded-version exception. The compliance manager proposes corrective action and requests a retest with revision-specific evidence for all four. The control owner can approve closure after reviewing that retest.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "D-32 July has 2 of 4 confirmed revision 3 acknowledgements and one acknowledgement with an unknown revision. I would index the approved revision 3 effective July 1, retain revision 2 marked superseded and record the unlinked acknowledgement. The policy owner confirms which version was operative, and the document specialist updates the index. Open H-7 preserves both revisions and related records. The records authority can consider disposition only after legal releases the hold."
+  },
+  "tools": {
+    "title": "Keep exploring the work you would actually do",
+    "summary": "Use the tool for your next decision. You can also go straight to either profile and compare which job gives you responsibility for a control retest and a version register.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See six work-interest dimensions and use them to choose activities to explore.",
+        "purposeHint": "Use this while you are still deciding whether the activities in compliance and document control interest you.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on the activities, work style and conditions that matter in your next job.",
+        "purposeHint": "Use this when the choice turns on control review deadlines or the pace of records operations.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put another pair side by side",
+        "description": "Look up two occupations and compare their work and outlook.",
+        "purposeHint": "Use this when one of the roles in your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for a conversation",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Save questions for an interview or a job shadow",
+        "description": "Collect what you learned from the paper exercise and the open questions about your target role.",
+        "purposeHint": "Use this once you can name the employer and the duties you want to verify.",
+        "ctaLabel": "Open the career worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Compliance Managers",
+        "href": "/en/career/jobs/compliance-managers"
+      },
+      {
+        "label": "Document Management Specialists",
+        "href": "/en/career/jobs/document-management-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "scope",
+      "question": "Which role decides whether an exception is a compliance finding?",
+      "answer": "A compliance manager tests the requirement and records how the evidence relates to it. A document specialist assembles and verifies the record trail behind that work, including whether a specific approved version can be identified. The control owner or other delegated authority then handles the organization's approval decision. This matters when two files look alike and only one carries reliable evidence of release."
+    },
+    {
+      "id": "entry",
+      "question": "How does document management differ from general administration?",
+      "answer": "Document management is the better match if you want to design how records are classified, retrieved and handled over time. General administration can include filing without ownership of the underlying workflow. Look for explicit duties around metadata, audits, release routes, retention or migration validation. The job title alone cannot tell you who decides what counts as the authoritative copy."
+    },
+    {
+      "id": "pay",
+      "question": "What do pay bands reward in the two roles?",
+      "answer": "Start by separating guaranteed salary, incentive terms and fixed-term employee pay. Then read the level criteria: responsibility for a formal retest, managing a regulated program, owning a system migration or approving a workflow may matter if the employer includes it in the grade. Ask for an example of core work a new hire gets, beyond chasing overdue acknowledgments or uploading documents. Compare the same local level using paid hours, compensation guarantees, benefits, review date and project end date."
+    },
+    {
+      "id": "automation",
+      "question": "Can 2026 tools perform a compliance or records decision?",
+      "answer": "Copilot in Excel can suggest summaries or formulas. Purview can apply configured retention labels and route some items for disposition review. The first is assistive analysis and the second is managed rules automation. A compliance reviewer still checks the policy version, evidence and denominator. A records owner follows the schedule and hold authority before releasing or disposing of a record. Verify the product configuration and human approval steps in the employer's actual deployment."
+    },
+    {
+      "id": "transition",
+      "question": "Can I move from compliance into records work?",
+      "answer": "An evidence register or policy-control review can demonstrate that you pay attention to chain of evidence. To move into records work, build a reliable metadata and classification example and learn who authorizes release and disposition. The reverse move involves translating records into a testable requirement and following a finding through retest. Choose a first role where you get feedback on the core deliverable you need next."
+    },
+    {
+      "id": "conditions",
+      "question": "Who can remove a record after its retention date?",
+      "answer": "Start with the entity's records schedule, any hold or exception, and the role delegated to authorize disposition. In federal records work, NARA scheduling is the starting point. In a state or local entity, use the governing authority for that entity. A date in a system is one input to the decision. The responsible reviewer needs the record series, authorization and status of any constraints before relying on it."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "role-work",
+      "title": "Occupational tasks",
+      "links": [
+        {
+          "label": "O*NET | Compliance Managers",
+          "href": "https://www.onetonline.org/link/summary/11-9199.02",
+          "note": "Tasks and work activities for the fixed occupation; wage coverage is listed separately."
+        },
+        {
+          "label": "O*NET | Document Management Specialists",
+          "href": "https://www.onetonline.org/link/summary/15-1299.03",
+          "note": "Tasks and scope for the fixed occupation; job title alone does not establish legal authorization."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 wage tables and coverage",
+      "links": [
+        {
+          "label": "Residual management group | U.S. OEWS wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.02",
+          "note": "May 2025, national annual table and five percentiles."
+        },
+        {
+          "label": "Residual management group | California OEWS wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.02?st=CA",
+          "note": "May 2025 annual wages; California row."
+        },
+        {
+          "label": "Residual management group | New York OEWS wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.02?st=NY",
+          "note": "May 2025 annual wages; New York row."
+        },
+        {
+          "label": "Residual computing group | U.S. OEWS wages",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.03",
+          "note": "May 2025, national annual table and five percentiles."
+        },
+        {
+          "label": "Residual computing group | California OEWS wages",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.03?st=CA",
+          "note": "May 2025 annual wages; California row."
+        },
+        {
+          "label": "Residual computing group | New York OEWS wages",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.03?st=NY",
+          "note": "May 2025 annual wages; New York row."
+        },
+        {
+          "label": "BLS | May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Employee scope, gross straight-time wages, exclusions, annualization and estimation period."
+        },
+        {
+          "label": "BLS | May 2025 OEWS table index",
+          "href": "https://www.bls.gov/oes/tables.htm",
+          "note": "May 2025 national and state statistical tables."
+        },
+        {
+          "label": "BLS | May 2025 OEWS release",
+          "href": "https://www.bls.gov/news.release/archives/ocwage_05152026.pdf",
+          "note": "National detailed occupation rows and median hourly pay, including psychiatrists."
+        }
+      ]
+    },
+    {
+      "id": "originals",
+      "title": "Training, work documents and tool references",
+      "links": [
+        {
+          "label": "CFPB | Compliance management review",
+          "href": "https://www.consumerfinance.gov/compliance/supervision-examinations/compliance-management-review-examination-procedures/",
+          "note": "Modules 1–5, self-identification and corrective action in supervised consumer finance entities."
+        },
+        {
+          "label": "HHS OIG | General Compliance Program Guidance",
+          "href": "https://www.oig.hhs.gov/compliance/general-compliance-program-guidance/",
+          "note": "November 2023. Healthcare guidance, especially risk, auditing and corrective action; use as a sector-specific example."
+        },
+        {
+          "label": "NARA | Universal Electronic Records Management Requirements",
+          "href": "https://www.archives.gov/records-mgmt/policy/universalermrequirements",
+          "note": "Version 3, June 2023. Federal lifecycle requirements for capture, maintenance, disposal, transfer, metadata and reporting."
+        },
+        {
+          "label": "NARA | Scheduling Records",
+          "href": "https://www.archives.gov/records-mgmt/scheduling/sch-records",
+          "note": "Federal schedules and review of records disposition authority."
+        },
+        {
+          "label": "California State Archives | Records Retention Schedule",
+          "href": "https://www.sos.ca.gov/archives/records-management-and-appraisal/records-management-handbook/chapter-6",
+          "note": "Chapter 6, including the state retention template, Records Management Coordinator and review roles."
+        },
+        {
+          "label": "New York State Archives | Local government retention",
+          "href": "https://www.archives.nysed.gov/records/local-government-record-schedule/lgs-1-title-page",
+          "note": "LGS-1 adoption, eligible local entities and exceptions."
+        },
+        {
+          "label": "Microsoft Purview | Retention policies and labels",
+          "href": "https://learn.microsoft.com/en-us/purview/retention",
+          "note": "Configured retention options and disposition review. Tool configuration sets available actions."
+        },
+        {
+          "label": "Microsoft Purview | Disposition review",
+          "href": "https://learn.microsoft.com/en-us/purview/disposition?view=o365-worldwide",
+          "note": "Reviewer actions and record of disposition decisions."
+        },
+        {
+          "label": "Microsoft Support | Excel Copilot data insights",
+          "href": "https://support.microsoft.com/en-gb/excel/copilot/data-insights-with-copilot-in-excel?nochrome=true",
+          "note": "Generating formulas and surfacing summaries, with source inspection."
+        },
+        {
+          "label": "Federal Student Aid | Compare aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Out-of-pocket cost, grants and financing for an individualized education ledger."
+        },
+        {
+          "label": "California Department of Corrections and Rehabilitation | Records analyst duties",
+          "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=34104593&name=DutyStatement-HQPCAnalystI-II-RMC%282026-11%29.pdf#page=5",
+          "note": "November 2026 sample duty statement, PDF page 5. Records management policy, compliance and agency coordinator role. Example only."
+        },
+        {
+          "label": "U.S. Department of Labor | Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program",
+          "note": "Defines paid employment and structured wage progression for a registered program. No claim that these occupations have a local program."
+        }
+      ]
+    },
+    {
+      "id": "portfolio-sources",
+      "title": "Portfolio materials",
+      "requiresPlugin": "thirtyDay",
+      "links": [
+        {
+          "label": "GAO | Green Book",
+          "href": "https://www.gao.gov/greenbook",
+          "note": "2025 standards, effective fiscal year 2026. Federal internal control framework used as an example."
+        },
+        {
+          "label": "DOJ | Evaluation of Corporate Compliance Programs",
+          "href": "https://www.justice.gov/media/1160391/dl?inline=",
+          "note": "September 2024, Criminal Division prosecutor guidance. Policies and procedures and practical effectiveness."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Four weeks on paper",
+    "title": "A 30-day portfolio you can review without a workplace login",
+    "summary": "Choose one track. Build a new artifact each week using the linked agency or vendor reference. Use only made-up records and mark the intended authority at every handoff.",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "Compliance Managers",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 | Requirement-to-evidence map",
+            "deliverable": "Use the CFPB compliance management review modules. Select a simulated consumer-finance policy and write three distinct control tests. Each names a reliable record, population and success condition."
+          },
+          {
+            "weekLabel": "Week 2 | Corrective action memo",
+            "deliverable": "Use the HHS OIG guidance section on responding and corrective action as an example from healthcare. Draft an issue, owner, proposed correction and evidence needed for closure. Label the example as sector-specific."
+          },
+          {
+            "weekLabel": "Week 3 | Control design review",
+            "deliverable": "Use the GAO Green Book to build a design-versus-operation workpaper for a simulated approval. Another reader should be able to distinguish the intended steps from the evidence they actually occurred."
+          },
+          {
+            "weekLabel": "Week 4 | Retest packet",
+            "deliverable": "Use the DOJ corporate compliance evaluation section on testing improvements. Write a closed-loop retest with criteria and an unresolved exception. The reviewer must be able to identify who decides closure."
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "Document Management Specialists",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 | Lifecycle map",
+            "deliverable": "Use NARA's public ERM requirements. Map capture, maintenance, disposal, transfer, metadata and reporting for a made-up controlled policy library. Include an owner for every stage."
+          },
+          {
+            "weekLabel": "Week 2 | Schedule crosswalk",
+            "deliverable": "Complete one practice crosswalk row using California Chapter 6, STD 73 Schedule Form field guidance. Use a simulated state agency’s quarterly review file. For this example, fiscal-year close starts a two-year retention period. Record the series title, owner, trigger, period and exact template field reference. Mark the two years as invented, and show which schedule authority would need to verify a real period."
+          },
+          {
+            "weekLabel": "Week 3 | Adoption and exceptions brief",
+            "deliverable": "Use the New York State Archives LGS-1 guidance. Write a one-page eligibility and adoption note for an example local entity. Mark one out-of-scope record and send it to the correct authority."
+          },
+          {
+            "weekLabel": "Week 4 | Disposition review storyboard",
+            "deliverable": "Use Microsoft Purview's public disposition review documentation. Sketch the reviewer, item, choice and evidence record for a small sample. Put one item on hold and show the authorized path without touching a system."
+          }
+        ]
+      }
+    ]
+  }
+}

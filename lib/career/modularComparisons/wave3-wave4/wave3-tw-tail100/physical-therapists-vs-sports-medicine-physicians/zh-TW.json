@@ -1,0 +1,589 @@
+{
+  "pairId": "physical-therapists-vs-sports-medicine-physicians",
+  "locale": "zh-TW",
+  "title": "物理治療師 vs 運動醫學醫師：上場前兩份意見，誰負責功能紀錄、誰出醫療意見",
+  "description": "臺灣物理治療師與從事運動醫學的醫師如何分工？看物治學歷、醫師證、專科分科、薪資和運動場域交接。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "一個隊伍問選手的文件齊了沒，手上卻只有不同日期的功能紀錄和門診回條。物理治療師可依業務範圍評估身體功能、做物理治療與專業紀錄。具醫師資格、從事運動醫學的醫師負責醫療判斷，依工作場域簽醫療文件或提供醫療意見。行政人員拿到其中一份，先辨哪個欄位有權讀、哪個狀態仍要專業回覆。臺灣的運動醫學工作可見於不同專科或跨科團隊，查執照與現行專科分科，要和醫院專長、學會訓練、團隊聘任分開。",
+    "roleA": {
+      "badgeTitle": "物理治療師",
+      "aliases": "物理治療師、復健科物理治療師",
+      "keywords": "運動功能、執業登記、治療紀錄",
+      "riasecLabel": "何倫 SIR"
+    },
+    "roleB": {
+      "badgeTitle": "運動醫學醫師",
+      "aliases": "運動醫學門診醫師、運動醫學中心醫師",
+      "keywords": "醫師證、骨科或復健科、醫療意見",
+      "riasecLabel": "何倫 ISR"
+    },
+    "interviewBoundaryTitle": "面談先拿工作成品問",
+    "interviewBoundaryQuestions": [
+      "功能紀錄由誰收、誰核可給隊伍，以及多久回？",
+      "團隊聘醫師看哪個專科、哪類運動照護經驗？"
+    ],
+    "riasecBoundaryNote": "何倫碼用來探索興趣。適任、能力、資格或薪資須回工作與法規核對。"
+  },
+  "topology": {
+    "title": "功能紀錄先有日期，醫療意見另有簽署",
+    "summary": "同一件隊伍申請需回功能紀錄、醫療端意見及行政程序。不同版本和可分享欄位分開留存，收件不預先代表核可。",
+    "ariaLabel": "兩職業工作順序與交接",
+    "leftZoneTitle": "物理治療師",
+    "leftSteps": [
+      {
+        "title": "登記功能紀錄",
+        "detail": "確認專業紀錄的來源、日期、服務條件和可使用權限，留下版次或檔案索引。"
+      },
+      {
+        "title": "寫業務內專業摘要",
+        "detail": "把紀錄能回答的範圍記下，必要時標需要查更早或更晚的資料。交接以有權閱覽的方式處理。"
+      },
+      {
+        "title": "回覆有權窗口",
+        "detail": "專業原件留在合法系統，只給適用的覆核摘要。未核可的狀態保持待查。"
+      }
+    ],
+    "centerZoneTitle": "交接與核可",
+    "upperBridge": {
+      "title": "物治端紀錄",
+      "line1": "服務日期、來源、用途",
+      "line2": "專業摘要經覆核"
+    },
+    "lowerBridge": {
+      "title": "醫療端紀錄",
+      "line1": "醫師簽署、可用範圍",
+      "line2": "行政回覆另核"
+    },
+    "rightZoneTitle": "運動醫學醫師",
+    "rightSteps": [
+      {
+        "title": "查醫療文件與來源",
+        "detail": "門診或運動照護的文書各有簽署人和時點。醫師核本次工作的證據，行政只核文件到件。"
+      },
+      {
+        "title": "由醫師出具意見",
+        "detail": "依醫師業務和機構程序完成醫療文件。行政不能用未簽檔或舊回條代表醫療意見。"
+      },
+      {
+        "title": "銜接隊伍程序",
+        "detail": "醫療端在授權內回覆，隊伍另依賽事或雇主規則安排。不把紙面存在的紀錄寫成出場資格。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "每天的交付、權限與成本",
+    "summary": "物理治療師和醫師有協作工作，交件仍依名稱、日期、用途與權限拆清。面談也要看實際訓練和班表。",
+    "roleAColumn": "物理治療師",
+    "roleBColumn": "運動醫學醫師",
+    "expandButtonLabel": "展開2項對照",
+    "collapseButtonLabel": "收合補充對照",
+    "rows": [
+      {
+        "dimension": "主要交付",
+        "roleA": "物理治療功能評估、依業務範圍的服務和專業紀錄。轉介或隨隊時也要留下哪些資料具授權可用。",
+        "roleB": "醫療評估、醫師簽署的意見、證明或轉介紀錄。醫師確定文件能表達的醫療責任，不把日期和批次交給行政代判。",
+        "id": "row-1",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "一線工具與材料",
+        "roleA": "專業評估紀錄、物理治療病歷欄、醫師診斷或照會、場館與設備清冊。工具可因領域不同，問是否有專業維護及文書時間。",
+        "roleB": "診間病歷系統、門診申請及簽章流程、醫師檢閱資料、隊務授權交接表。科別和服務場域會影響資料採用。",
+        "id": "row-2",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "典型場所與節奏",
+        "roleA": "醫院復健科、物理治療所、依法可執業的機構或隊伍合作。客人改約、比賽前後安排或多點支援會影響日程。",
+        "roleB": "醫院運動醫學中心可能配合骨科、復健科與其他分科；也可能有隊伍門診或特約支援。問職缺是駐點、轉介或院外支援。",
+        "id": "row-3",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "簽署與執業責任",
+        "roleA": "疾病治療目的依醫師診斷、照會或醫囑，非以疾病治療為目的適用法定例外。物理治療師對執業紀錄承擔責任。",
+        "roleB": "在合法執業範圍內完成醫師診治、病歷及相關醫療文件。團隊行政及賽事另按實際規則，不能用頭銜推定有任何最終行政決策權。",
+        "id": "row-4",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "工作環境與勸退代價",
+        "roleA": "跨場域出勤不一定固定；同時要安排專業接待、書寫、整理空間。問晚間及週末是否有文書與交通時段。",
+        "roleB": "看診、急件與隊伍行程可能同週發生。文件需回病歷與制度，長時間門診、出差或值班在不同單位差別很大。",
+        "id": "row-5",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "學歷與轉職",
+        "roleA": "國內法定應考門檻為符合資格的專科以上學校相關科系組，實習期滿及格且領畢業證書，再進國考、領證與登記；國外教育採認另查。學位以上經驗可能是雇主選擇，需要自己查法定應考與實習。",
+        "roleB": "從國內合格大學或獨立學院醫學教育、實習、醫師分階段考試、領證及執業登記進入；專科路線另看一般醫學訓練、專科訓練與甄審，運動醫學聘任再查，物治資格不能換算。",
+        "id": "row-6",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "聘用條件怎麼看",
+        "roleA": "按醫院、治療所或計畫聘任分固定與跨點費。要核病歷文書、訓練和臨時到場是否列工時。",
+        "roleB": "依門診、院內班及特約的合約條件比較，問值班、隨隊移動、假日及意思表示文件是否納入職務。",
+        "id": "row-7",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "隊伍交件夾的醫療意見還沒簽",
+    "summary": "同一份賽前行政交接收到物治摘要和門診回條。這些材料的業務用途不同，要看文件與隊務表各自的權限。",
+    "triggerLabel": "情境起點：",
+    "triggerBody": "功能摘要有一版及日期，門診回條有另一版及日期，醫療意見還沒有簽署。隊伍要看是否到件，未獲完整專業原文使用權。",
+    "triggerCaveat": "這是文件查核，沒有真實選手資料、訓練方法、臨床判斷或返場決策。",
+    "rows": [
+      {
+        "stage": "功能文件覆核",
+        "roleLabel": "物治端",
+        "tone": "roleA",
+        "verifiedFacts": "已有一版功能摘要及來源日期，行政可查其到件。",
+        "openGaps": "原紀錄與摘要版本、授權及釋出未核。",
+        "actionAndApproval": "由物治負責人核當次摘要，物治承辦查授權與原檔。"
+      },
+      {
+        "stage": "查醫療簽署",
+        "roleLabel": "醫師端",
+        "tone": "roleB",
+        "verifiedFacts": "門診回條可核到件，尚無具名醫療意見。",
+        "openGaps": "待執業醫師查、尚未做醫療端簽署。",
+        "actionAndApproval": "醫師本人核簽；個案窗口查收件與回覆點。"
+      },
+      {
+        "stage": "回隊務狀態",
+        "roleLabel": "隊務行政",
+        "tone": "neutral",
+        "verifiedFacts": "需要的是文件狀態及追件窗口。",
+        "openGaps": "文件可用與出場安排都不由行政表作結。",
+        "actionAndApproval": "經各端承接後再更新原欄，保留查核時點。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "何時可以交下一站",
+    "recoveryAcceptanceCriteria": "兩份文件已到件。物治查原件版本及授權，由組長核摘要；醫師意見單獨列待簽，醫師核簽後才更新簽署狀態。隊務只更新日期、到件狀態和追件窗口。",
+    "defenseLayerNote": "病歷或紀錄留原本系統。只有符合目的的到件狀態、日期和窗口可以互通；不要把隊伍試算表當成醫師簽署記錄。"
+  },
+  "payAndCerts": {
+    "title": "薪資與資格：先查立約方式",
+    "summary": "物治有直接統計列；運動醫學無獨立醫師列。先理解醫師類別及受僱範圍，從雇主的書面條件往下問。",
+    "salaryHeading": "能對照的數字與待遇",
+    "salaryBody": "勞動部正式表 3 的物理治療師列是 46,928 元、66.1 萬元，醫師列是 180,007 元、249.7 萬元；表 18 醫療保健業子欄分別是 46,846 元、66.0 萬元，以及 180,010 元、249.7 萬元。月為 114 年 7 月全時受僱平均經常性薪資新臺幣元；年為 113 年全年均在職者平均所得新臺幣萬元，排除加班費等。運動醫學醫師沒有獨立列，醫師數包含不同科別；隊伍按次、特約及自營無法直接用這兩套數算差。\n\n物理治療師可比固定薪、績效、晚班、支援或跨點費；醫師則看固定、診次、值班、專科職級和外勤。若外出觀賽或隨隊，把移動、等待、出勤與應急聯絡拆開，問是否放進受薪時數。院內與體育單位的雇主不同時，另核簽約和保險條件。\n\n比較同地區、相近年資的實際聘任，先算保證年額，再計固定時數與各類條件給付。試看普通週和有比賽的週差在哪裡，以及休息、取消、影像或報告的安排。可依家中責任、通勤與訓練需求，自己列不能接受的班種。",
+    "certs": [
+      {
+        "name": "物理治療師證與執業登記",
+        "officialScope": "國內法定應考途徑包括專科以上學校合格物理治療相關科系組畢業及實習期滿及格，再按規定考試、領證和登記。",
+        "workplaceBoundary": "醫院、治療所、支援或認可處所各有適用規範；校隊或運動機構合作也要核實例。",
+        "verificationTips": "用考選部應考和附表核學歷實習，再問受聘場所與專業簽署。"
+      },
+      {
+        "name": "醫師證、法定專科及學會訓練",
+        "officialScope": "醫師證、執業登記及專科各有法源，現行專科分科未單列運動醫學。專業學會另有運動醫學課程與甄審。",
+        "workplaceBoundary": "衛福部臺北醫院樣本可見骨科、復健科等共同參與。雇主條件可能含相關專科、隊伍支援或合作契約。",
+        "verificationTips": "查醫師法與分科，再問單位採認哪些專科、學會訓練及院內授權。"
+      }
+    ],
+    "interviewChecklistTitle": "把聘任條件問到可比較",
+    "interviewChecklistQuestions": [
+      {
+        "label": "1",
+        "question": "隨隊、駐點、門診和臨時通知各如何算工時？"
+      },
+      {
+        "label": "2",
+        "question": "文件核查、等待回覆和假日支援有無另計？"
+      },
+      {
+        "label": "3",
+        "question": "雇主要的是獨立專業交付、行政排程或兩種都有？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把能力與工作條件分別記下",
+    "summary": "本頁試的是行政文件及專業的責任判讀。喜歡哪一份資料工作，可再用來問同地區兩類雇主。",
+    "skillsHeading": "哪些技能想練",
+    "skillsOptions": [
+      {
+        "track": "roleA",
+        "label": "回查紀錄原件",
+        "summary": "分開觀察日期、專業摘要與授權。",
+        "id": "check-1",
+        "interviewQuestions": [
+          "請問曆次資料要保存在哪個系統？"
+        ]
+      },
+      {
+        "track": "roleA",
+        "label": "寫可用範圍",
+        "summary": "把現有資料可回答的問題和限制分欄。",
+        "id": "check-2",
+        "interviewQuestions": [
+          "專業摘要要由誰覆核及向外轉？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "核已簽與待簽",
+        "summary": "讀得懂日期、內容類型、簽署及交接狀態。",
+        "id": "check-3",
+        "interviewQuestions": [
+          "哪一種文件必須醫師本人核？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "分執業和團隊責任",
+        "summary": "看章程、授權、通知和隊務安排。",
+        "id": "check-4",
+        "interviewQuestions": [
+          "本次醫療意見由何專科負責？"
+        ]
+      }
+    ],
+    "conditionsHeading": "哪些條件願意接受",
+    "conditionsOptions": [
+      {
+        "track": "common",
+        "label": "確認班表常有多改",
+        "summary": "查出賽、假日和臨時通知的安排。",
+        "id": "check-5",
+        "interviewQuestions": [
+          "週末通常有哪些類別時段，是否能拒絕增班？"
+        ]
+      },
+      {
+        "track": "roleA",
+        "label": "現場和紀錄耗時",
+        "summary": "專業接待加事後紀錄，現場支援可能有移動時間。",
+        "id": "check-6",
+        "interviewQuestions": [
+          "可安排文書與獨立受理的時間嗎？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "訓練期和輪值",
+        "summary": "資格養成長，跨科資料和在勤安排增加成本。",
+        "id": "check-7",
+        "interviewQuestions": [
+          "輪值、值班及進修的時間怎麼排？"
+        ]
+      },
+      {
+        "track": "common",
+        "label": "願意承接敏感文件",
+        "summary": "工作有保密、留紀錄及多窗口往返要求。",
+        "id": "check-8",
+        "interviewQuestions": [
+          "誰管理取得權限、帳號及交接？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "功能紀錄由誰收、誰核可給隊伍，以及多久回？",
+      "團隊聘醫師看哪個專科、哪類運動照護經驗？"
+    ],
+    "crossTrackNote": "想在隊伍旁工作的人還可以看運動防護、隊務或其他執業專業。資格仍應使用各職官方要求。",
+    "offlinePrintHint": "抄下最想查的工作成品及條件，留著面談核對。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：兩張隊伍文件有沒有到齊",
+    "summary": "只處理紙面來源、權責和下一次覆核。在任一軌寫給隊務看的資料時，只列題設允許分享的欄位。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公開文件：",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "全國法規資料庫｜物理治療師法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020044",
+        "note": "第 1、7、9、11–15 條，執業、業務及紀錄。"
+      },
+      {
+        "label": "全國法規資料庫｜醫師法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020001",
+        "note": "第 1、4、7-1、8、11–13 條，應考、專科、登記、診治與病歷。"
+      },
+      {
+        "label": "全國法規資料庫｜專科醫師分科及甄審辦法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020028",
+        "note": "民國 115 年 4 月 28 日修正，第 2 條一般醫學訓練、第 8 條法定分科、第 12 條甄審資格。"
+      },
+      {
+        "label": "臺北市立聯合醫院｜醫療文書公開流程",
+        "href": "https://laws.gov.taipei/law/SOPSearch/DownloadFile?sop_no=P11010018.pdf#page=3",
+        "note": "PDF 第 3 頁區分診察醫師開立及行政用印窗口，限該院這份文件；僅讀公共流程。"
+      },
+      {
+        "label": "萬里衛生所｜復健照會與使用登記流程",
+        "href": "https://wanli.health.ntpc.gov.tw/archive/health_ntpc/31/file/20_%E5%BE%A9%E5%81%A5%E6%9C%8D%E5%8B%99%E4%BD%9C%E6%A5%AD%E6%B5%81%E7%A8%8B-%E6%96%B0%E5%8C%97%E5%B8%82%E7%89%88.pdf#page=1",
+        "note": "PDF 第 1 頁路徑分列醫師照會開立與復健使用登記，不用實際就醫資料。"
+      }
+    ],
+    "factSummaryHeading": "題面與離線可用資料：",
+    "factSummary": "公開文書：聯合醫院診斷證明流程第 3 頁可分醫師開立及行政用印窗口；萬里衛生所復健流程第 1 頁分醫師照會與復健使用登記。下方依這種欄位分法填合成日期與狀態，不填病人資料。\n\n六月十二日十一時，功能摘要第一版來自六月十日，門診回條第二版來自六月十一日，兩份均已到件，醫師意見另待簽。物治組長核摘要，治療師查原檔和授權；醫師核簽，個案窗口查醫療到件。隊務只收日期、到件狀態和追件窗口。",
+    "taskA": {
+      "title": "A 軌｜留功能資料待查卡",
+      "instruction": "寫兩份文件日期版次、到件和未簽，列查證與核可、下次查核時間及可傳欄位。"
+    },
+    "taskB": {
+      "title": "B 軌｜留醫療端待簽卡",
+      "instruction": "寫兩份日期版次、到件和待簽，列誰核誰查何時追，回隊伍的欄位要與授權一致。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，共用兩項加上所選軌兩項都完成才算通過。",
+    "rubricItems": [
+      "共用：六月十二日十一時，功能摘要十日一版，回條十一日二版。",
+      "共用：兩份到件，醫師意見未簽。隊務只收日期、到件和追件窗口。",
+      "A軌：治療師查原檔及授權，物治組長核摘要。",
+      "A軌：留下一次查核時間，原件不轉隊務。",
+      "B軌：醫師核簽，個案窗口查醫療到件。",
+      "B軌：留下一次查核時間，待簽維持未完成。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "六月十二日十一時，六月十日一版功能摘要與六月十一日二版門診回條都已收，醫師意見未簽。治療師十三時查原檔和授權，物治組長核摘要。隊務只收日期、到件狀態及追件窗口，原件與專業內容留權責方。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "六月十二日十一時，十日一版功能摘要與十一日二版回條已到，醫師意見未簽。個案窗口十四時查合用的醫療到件紀錄，由醫師核簽；未簽持續待補。隊務只收日期、到件狀態及追件窗口，不交病歷內容。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 天作品",
+    "title": "四週做一份運動照護分工與身分證據冊",
+    "summary": "透過法規、場域官網及模擬行政材料做作品。公開資訊做定位，所有練習不處理真實個案。",
+    "tracks": [
+      {
+        "id": "portfolio-1",
+        "title": "物理治療師",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "從物理治療師法和考選部做入行查核表，教育、實習、領證和登記各有原文件。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "做一張物治與其他支援人員可閱資料圖，只用合成類型，由同學找出兩個會洩露資訊的交接點。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "依輔大附院公開運動醫學中心介紹交職務與窗口圖。每格附對應職務原文位置；夜間班表與接手人原頁未給，另記未知。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交一份兩個場域的職業資料冊，寫清執業、責任、班別和進修證明；另一人照原證回查。"
+          }
+        ]
+      },
+      {
+        "id": "portfolio-2",
+        "title": "運動醫學醫師",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "對照醫師法及分科列表做資格階梯，讓讀者找出醫師證、法定專科與學會訓練三個來源。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用院方運動醫學中心公開介紹列團隊職務，再對照醫師法證照要求。交一份原頁職務、法定條件、聘任條件未知三欄對照。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "依臺北市立聯合醫院文書流程第 3 頁，交醫師開立和行政用印的來源欄與紙面流向。新增權限只用自設案例另標，不填姓名，請同伴核誰有權開立。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交一張團隊工作訪談筆記與一份紙面治理成品，由他人查三個來源及語句責任。"
+          }
+        ]
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "物理治療師與從事運動醫學的醫師都可以做醫療決定嗎？",
+      "answer": "各在自身法定職權內工作。物治提供功能與服務紀錄，醫師負責診療及醫療意見。隊伍秩序或賽事是否允許上場，仍看實際規則與負責人。",
+      "id": "faq-1"
+    },
+    {
+      "question": "兩類工作薪資怎麼談？",
+      "answer": "先拆固定薪、門診或場次、值班及外勤。問單位有無把獨立專業交接、進修資格、醫師專科或帶班記入職級。如果職缺只追排程、無法承接主要專業資料，問是否符合職涯想練的工作。比同城近年資保證年額、交通、排班與文書，固浮照聘約。",
+      "id": "faq-2"
+    },
+    {
+      "question": "運動醫學醫師是臺灣單列法定專科嗎？",
+      "answer": "現行法定分科未單列運動醫學。醫院的專長名稱、學會的訓練及甄審、雇主聘任與法定專科須逐個查，不能只讀到一張證書就當衛福部分科。",
+      "id": "faq-3"
+    },
+    {
+      "question": "物理治療師想當醫師，要補哪一段？",
+      "answer": "物治的功能觀察與跨團隊經驗可以累積。要當醫師，仍依醫師法和考選部走合格醫學教育、實習及考試、領證與登記。專業訓練路線是另一個要核的決定。",
+      "id": "faq-4"
+    },
+    {
+      "question": "已有一份門診回條，可以拿給隊伍做決定嗎？",
+      "answer": "先讀表單實際欄位和授權。它可能記收件或到診，但名稱本身不能證明狀態；專業意見仍要由有權者核簽。隊伍若另有正式出場程序，依組織規定分開處理。",
+      "id": "faq-5"
+    },
+    {
+      "question": "2026 年紀錄系統、表單或 AI 功能能用在哪？",
+      "answer": "可整理待查、檢查欄位缺漏及草擬合成資料摘要。人仍應核真實原件、專業簽署及資料權限，臨床和隊務決定均不交由工具代做。",
+      "id": "faq-6"
+    }
+  ],
+  "tools": {
+    "title": "挑一個接得上的工具",
+    "summary": "若已選運動場域，先用工作表記兩個週末出勤和一個專業資格問題。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "興趣｜60 題",
+        "meta": "興趣｜60 題",
+        "tone": "neutral",
+        "title": "何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "purposeHint": "對工作活動還沒方向",
+        "description": "先看願意投入或想再試的活動。",
+        "ctaLabel": "查看工作興趣"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式｜94 題",
+        "meta": "工作方式｜94 題",
+        "tone": "accent",
+        "title": "職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "purposeHint": "想核班表或工作方式",
+        "description": "拿工作方式與已知的職缺條件對照。",
+        "ctaLabel": "對照工作方式"
+      },
+      {
+        "id": "compare",
+        "badge": "任選兩職業",
+        "meta": "任選兩職業",
+        "tone": "roleA",
+        "title": "職業對照工具",
+        "href": "/zh-TW/career/compare",
+        "purposeHint": "選擇出現第三個職業",
+        "description": "換一組做並排，再核兩份工作成果。",
+        "ctaLabel": "另選兩職業"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談與作品筆記",
+        "meta": "面談與作品筆記",
+        "tone": "roleB",
+        "title": "職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet",
+        "purposeHint": "要準備面談、見習或作品",
+        "description": "著手記下技能、工時條件及想問的事。",
+        "ctaLabel": "填職業探索工作表"
+      }
+    ],
+    "profileLinksLabel": "臺灣繁中職業檔案",
+    "profileLinks": [
+      {
+        "label": "物理治療師職業檔案",
+        "href": "/zh-TW/career/jobs/physical-therapists"
+      },
+      {
+        "label": "運動醫學醫師職業檔案",
+        "href": "/zh-TW/career/jobs/sports-medicine-physicians"
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "statistics",
+      "title": "本頁採用的受僱原始統計",
+      "links": [
+        {
+          "label": "勞動部｜114 年職類別薪資調查報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "調查附錄與正式詳細表目錄。"
+        },
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "工業及服務業全時受僱，查正式詳細職類與單位。"
+        },
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式表 18",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435018.ods",
+          "note": "醫療保健業子欄裡的物理治療師和醫師。"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "臺灣法規與實務原件",
+      "links": [
+        {
+          "label": "全國法規資料庫｜物理治療師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020044",
+          "note": "第 1、7、9、11–15 條，執業、業務及紀錄。"
+        },
+        {
+          "label": "全國法規資料庫｜醫師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020001",
+          "note": "第 1、4、7-1、8、11–13 條，應考、專科、登記、診治與病歷。"
+        },
+        {
+          "label": "全國法規資料庫｜專科醫師分科及甄審辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020028",
+          "note": "民國 115 年 4 月 28 日修正，第 2 條一般醫學訓練、第 8 條法定分科、第 12 條甄審資格。"
+        },
+        {
+          "label": "衛福部臺北醫院｜運動醫學中心",
+          "href": "https://www.tph.mohw.gov.tw/?aid=60&pid=215",
+          "note": "看同院運動醫學的骨科、復健科及神經外科團隊。"
+        },
+        {
+          "label": "輔大附院｜運動醫學中心",
+          "href": "https://orth.fjuh.fju.edu.tw/%E9%81%8B%E5%8B%95%E9%86%AB%E5%AD%B8%E4%B8%AD%E5%BF%83/",
+          "note": "查看醫院運動醫學場域中的物理治療與其他團隊職務。"
+        },
+        {
+          "label": "台灣運動醫學醫學會｜醫師甄審",
+          "href": "https://www.tasm.org.tw/member/screening.asp",
+          "note": "學會辦理的訓練與資格；學會名稱與法定專科分科分開。"
+        },
+        {
+          "label": "運動部｜國家運動訓練中心總體評鑑",
+          "href": "https://ws.sports.gov.tw/Download.ashx?n=5ZyL5a626YGL5YuV6KiT57e05Lit5b%2BDMTA5LTExM%2BW5tOW6pue4vemrlOiplemRkeWgseWRii5wZGY%3D&u=L0ZTMDEvRmlsZVBhdGgvMS9yZWxmaWxlLzAvNjI3NC85ODc4MTYxZi0yMzQzLTQ1YzgtOTFiNi05NWZiZTcyMWNiM2EucGRm#page=50",
+          "note": "PDF 第 50 頁醫師聘任與各角色工作安排。"
+        },
+        {
+          "label": "考試院｜醫事人員考試規則",
+          "href": "https://law.exam.gov.tw/LawContent.aspx?id=FL016888&media=print",
+          "note": "第 6 條、附表一物理治療師列、附表五查物治相關學歷、畢業證書、實習認定及外國學歷。"
+        },
+        {
+          "label": "考試院｜醫師分階段考試規則",
+          "href": "https://law.exam.gov.tw/LawContent.aspx?id=FL037937",
+          "note": "第 6 條與附表一查醫師第一階段及第二階段資格，與一般醫事人員規則分開。"
+        },
+        {
+          "label": "臺北市立聯合醫院｜醫療文書公開流程",
+          "href": "https://laws.gov.taipei/law/SOPSearch/DownloadFile?sop_no=P11010018.pdf#page=3",
+          "note": "PDF 第 3 頁區分診察醫師開立及行政用印窗口，限該院這份文件；僅讀公共流程。"
+        },
+        {
+          "label": "萬里衛生所｜復健照會與使用登記流程",
+          "href": "https://wanli.health.ntpc.gov.tw/archive/health_ntpc/31/file/20_%E5%BE%A9%E5%81%A5%E6%9C%8D%E5%8B%99%E4%BD%9C%E6%A5%AD%E6%B5%81%E7%A8%8B-%E6%96%B0%E5%8C%97%E5%B8%82%E7%89%88.pdf#page=1",
+          "note": "PDF 第 1 頁路徑分列醫師照會開立與復健使用登記，不用實際就醫資料。"
+        }
+      ]
+    }
+  ]
+}

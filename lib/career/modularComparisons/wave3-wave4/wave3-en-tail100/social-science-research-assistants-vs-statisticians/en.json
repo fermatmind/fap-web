@@ -1,0 +1,598 @@
+{
+  "pairId": "social-science-research-assistants-vs-statisticians",
+  "locale": "en",
+  "title": "Social Science Research Assistants vs. Statisticians: Who decides what goes in the denominator?",
+  "description": "Compare research assistant and statistician deliverables, U.S. wages, degree routes, and a five-minute choice about duplicates and unverified records.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A service center’s report is due Friday. Two centers use the same local case numbers, one row is repeated, and one case is still unverified. The social science research assistant delivers a reconciled extract and a log that shows what happened to every row. The statistician defines the estimand, the quantity the report is trying to measure, and decides what changes when the unresolved case is included. Choose assistant work if you want to trace how evidence got into the file. Choose statistician work if you want to justify which evidence the estimate uses and defend what uncertainty remains.",
+    "roleA": {
+      "badgeTitle": "Social Science Research Assistants",
+      "riasecLabel": "Holland ICS",
+      "aliases": [
+        "Social Research Assistant"
+      ],
+      "keywords": [
+        "source reconciliation",
+        "composite key",
+        "exception log"
+      ]
+    },
+    "roleB": {
+      "badgeTitle": "Statisticians",
+      "riasecLabel": "Holland ICR",
+      "aliases": [
+        "Statistical Analyst",
+        "Mathematical Statistician"
+      ],
+      "keywords": [
+        "estimand",
+        "sensitivity bounds",
+        "statistical design"
+      ]
+    },
+    "interviewBoundaryTitle": "Ask who owns the work",
+    "interviewBoundaryQuestions": [
+      "Who owns the approved key and when can a junior analyst modify it?",
+      "Which assumptions would I have to explain directly to a reviewer?",
+      "Can you show the handoff between an extract owner and the person who signs a release?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests in work activities. Use them to choose activities to explore. Qualifications and work performance depend on other evidence."
+  },
+  "topology": {
+    "title": "Follow a record into a published estimate",
+    "summary": "An extract tells the statistician what has been verified and why. An estimate tells its reader what cases, assumptions and decisions it represents.",
+    "ariaLabel": "Follow a record into a published estimate",
+    "leftZoneTitle": "Social Science Research Assistants",
+    "leftSteps": [
+      {
+        "title": "Read the source manifest",
+        "detail": "Identify the local case identifier, site field, duplicate policy and review status. Write down which document supplies each instruction."
+      },
+      {
+        "title": "Reconcile individual records",
+        "detail": "Use the approved composite key, log exact repeats and send conflicts to the data owner. Keep the distinction between an unverified case and a verified no."
+      },
+      {
+        "title": "Deliver a reproducible extract",
+        "detail": "Share input and output totals, the versioned query or formula and the exception log. Ask a second reader to match one key to its source."
+      }
+    ],
+    "centerZoneTitle": "A verified extract and a separately named target",
+    "upperBridge": {
+      "title": "Information the estimator needs",
+      "line1": "Which cases exist, which are verified and where the record differs from the first extract.",
+      "line2": "Supply the extract version and enough detail to reproduce the counts."
+    },
+    "lowerBridge": {
+      "title": "Decision that returns to the data team",
+      "line1": "The analyst names any additional verification that would change the interpretation.",
+      "line2": "The data owner approves and records changes to the extract."
+    },
+    "rightZoneTitle": "Statisticians",
+    "rightSteps": [
+      {
+        "title": "Define the estimand",
+        "detail": "Specify whether the target covers verified records, all eligible cases, or a broader population. Those questions can have different denominators and data requirements."
+      },
+      {
+        "title": "Check the missing information",
+        "detail": "Calculate the range of outcomes consistent with what is known. If the sample design supports inference, assess sampling variation separately and say which method applies."
+      },
+      {
+        "title": "Write a decision memo",
+        "detail": "Describe the numerator, denominator, uncertainty and display choice. Have a methods lead review the result before any wider use."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "Both jobs can spend hours in the same table. The verification artifact and the claim-making artifact carry different responsibility.",
+    "roleAColumn": "Social Science Research Assistants",
+    "roleBColumn": "Statisticians",
+    "expandButtonLabel": "Show Where time goes and What counts as a strong example",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Main deliverable",
+        "roleA": "A checked extract with the join keys, disposition of duplicate rows, a reproducible record count and exceptions that the data owner still needs to resolve.",
+        "roleB": "A statistical plan or estimate with a precise target, denominator, appropriate uncertainty calculation and a decision memo describing authorized use.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Ownership of change",
+        "roleA": "Apply a released version of the matching policy and report ambiguous cases. The data owner authorizes any exception or change affecting earlier exports.",
+        "roleB": "Recommend inclusion criteria and sensitivity analyses. Reviewers must be able to see how the choice would change the estimate and decide if the claim is ready.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Tools at work",
+        "roleA": "SQL or an approved spreadsheet query can identify repeated keys, while a versioned source manifest explains where each field came from. Retain the text of the rule that resolves a duplicate.",
+        "roleB": "R, Python or another statistical environment can run analysis. The deliverable includes assumptions, diagnostics and identifiable output versions so a reviewer can rerun the result.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Cost of getting it right",
+        "roleA": "The work can be desk-based at a research services firm, with each open key visible to a data steward. One ambiguous record can interrupt the whole batch. You may have to leave it open, document the delay and return several times when evidence arrives.",
+        "roleB": "A statistician may work in an office with scientists or program specialists who need a decision from the analysis. Two defensible methods can produce different estimates. You may have to defend an interval, present both or withhold a number colleagues want to use for a decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Training and entry",
+        "roleA": "BLS Employment Projections lists a bachelor’s degree as typical. If you come from reporting support, bring a versioned synthetic extract with a repeated key, a mismatch and documented review.",
+        "roleB": "BLS describes a master’s degree as typical for statisticians while some positions accept a bachelor’s. If you come from data operations, bring a short methods memo that compares two stated denominators and explains what uncertainty each leaves.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Where time goes",
+        "roleA": "In educational or professional research settings, ask about short funding cycles, repeated imports, field windows and who covers verification questions during a deadline surge. Some assignments end before the study is published.",
+        "roleB": "In government statistics or scientific R&D, ask how much work involves specifying the method, checking assumptions and answering stakeholder questions. A title with little methods review may limit what you learn.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "What counts as a strong example",
+        "roleA": "Share proof that a new reader can regenerate the extract and reproduce one exceptional decision without consulting you.",
+        "roleB": "Show one consequence of a change to the target population. Include the conditions a reader would need to audit your work and describe the use you declined.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The export shows five rows but there are four cases",
+    "summary": "A draft reports that two of five cases had a yes result. The raw export includes either distinct cases, an exact repeat or an unverified outcome depending on how you count.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "Thursday at 3 p.m. Elise Morgan, the data steward, sends the job’s written matching rule. A site and its local ID form one key. An exact repeat retains one case. Friday at 10 a.m. Elise can verify the extract. Friday at noon Omar Ruiz, the methods lead, decides what may appear.",
+    "triggerCaveat": "All figures are generated for this exercise. The case log is complete for the stated sites. The unknown is the outcome attached to one known key and the size of any wider population is outside the input.",
+    "rows": [
+      {
+        "stage": "Count distinct cases",
+        "roleLabel": "Research assistant",
+        "tone": "roleA",
+        "verifiedFacts": "A north record has an exact repeat. The local ID 07 also appears in both North and South and refers to two distinct keys.",
+        "openGaps": "The outcome on S09 has no confirming evidence. Its key can be kept even while the outcome remains open.",
+        "actionAndApproval": "Carry four distinct cases into the checked extract and ask Elise to reconcile row dispositions by Friday at 10 a.m."
+      },
+      {
+        "stage": "Separate two target quantities",
+        "roleLabel": "Statistician",
+        "tone": "roleB",
+        "verifiedFacts": "Two of three verified outcomes are yes. Counting all four eligible cases yields a range because one outcome could go either way.",
+        "openGaps": "The unresolved case might differ systematically from verified cases. There is no probability sample in the packet from which to calculate population uncertainty.",
+        "actionAndApproval": "Send a verified-case estimate and an all-case sensitivity range to Omar for the Friday noon decision. Identify each denominator in the chart title or note."
+      },
+      {
+        "stage": "Decide what readers may see",
+        "roleLabel": "Methods lead",
+        "tone": "roleB",
+        "verifiedFacts": "The extract review and the calculation review can each be recorded with an owner and version.",
+        "openGaps": "The report cannot state a single observed yes rate for all four eligible cases.",
+        "actionAndApproval": "Omar clears only wording that acknowledges the open outcome, or holds the report. If verification later arrives, reopen the calculation and record the revision."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the report is ready",
+    "recoveryAcceptanceCriteria": "A fresh reader can match the five inputs to four distinct keys, verify the two denominators and find approval for the chosen wording.",
+    "defenseLayerNote": "Changes to data verification and changes to statistical inference deserve separate records. A correct formula can still answer the wrong question."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "For a first offer, compare paid work weeks and decision duties alongside the national employee wage bands.",
+    "salaryHeading": "What the U.S. wage figures measure",
+    "salaryBody": "The statistician 10th percentile of $64,000 falls between the research assistant median of $61,990 and the assistant 75th percentile of $77,760. May 2025 U.S. BLS OEWS annual p10, p25, p50, p75 and p90 were $38,090, $48,620, $61,990, $77,760, and $102,070 for Social Science Research Assistants (19-4061), and $64,000, $82,220, $105,650, $141,490, and $174,050 for Statisticians (15-2041). Both are exact published occupations with same-period U.S. annual straight-time gross wages for covered employees. Overtime premiums and employer benefits are excluded. The U.S. medians are $43,660 apart.\n\nAn assistant can be hourly, salaried or funded for a fixed period. A statistician may be salaried within a research, government or commercial pay band. On both offers, identify paid hours, appointment months, benefits dates, any shift differential and whether statistical review time is included in the schedule. For an hourly job, use guaranteed hours and weeks for an offer estimate. Compare travel, equipment costs and extra work separately. Ask whether a pay increase depends on moving into new duties or staying in the same assignment for a specified period.\n\nCompare five years starting today on one calendar. Mark in each year what you would earn by staying in data work, what graduate study would cost, any stipend you have in writing and the earliest plausible new job date. If study would reduce paid hours or change health coverage, show the impact next to tuition. Model a case where the statistician opening takes another hiring cycle and compare roles in the same labor market and at matching responsibility. Ask if an employer will fund statistics courses or give you supervised responsibility for estimates while you keep earning.",
+    "certs": [
+      {
+        "name": "Education and transition",
+        "officialScope": "BLS identifies a bachelor’s degree as typical for social science research assistants and graduate study as typical for statisticians. An individual statistician posting may accept bachelor’s work and specify particular courses or experience.",
+        "workplaceBoundary": "The listed requirements are occupational context. Permission to alter a denominator, upload an extract or release a model still rests with the employer’s designated owner.",
+        "verificationTips": "Ask what counts as equivalent quantitative experience and whether the first year includes methodology review or only recurring reports.",
+        "officialLinks": [
+          {
+            "label": "BLS Employment Projections",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+          },
+          {
+            "label": "BLS mathematicians and statisticians",
+            "href": "https://www.bls.gov/ooh/math/mathematicians-and-statisticians.htm"
+          }
+        ]
+      },
+      {
+        "name": "Two public survey workplaces",
+        "officialScope": "California’s UCLA CHIS publishes design and methods documentation. The New York City Health Department publishes analytic guidance and CHS public-use files. The analysis guide explains why a reader needs year-specific design information.",
+        "workplaceBoundary": "These are real examples of documented evidence and review obligations. A particular project can use its own matching policy and its own release authority.",
+        "verificationTips": "Find a methods or analytic note on each site. Ask how a new employee can identify the official version when earlier instructions differ.",
+        "officialLinks": [
+          {
+            "label": "California CHIS technical documentation",
+            "href": "https://healthpolicy.ucla.edu/our-work/california-health-interview-survey-chis/chis-design-and-methods"
+          },
+          {
+            "label": "New York City CHS analytic guidance",
+            "href": "https://www.nyc.gov/site/doh/data/data-sets/community-health-survey-analytic.page"
+          },
+          {
+            "label": "New York City CHS files",
+            "href": "https://www.nyc.gov/site/doh/data/data-sets/community-health-survey-public-use-data.page"
+          }
+        ]
+      },
+      {
+        "name": "Professional responsibility",
+        "officialScope": "The American Statistical Association’s guidelines address communicating assumptions and limitations and respecting the data’s ownership and confidentiality.",
+        "workplaceBoundary": "Organizational data permissions and final release authority still come from the team’s applicable rules. Professional ethics explain the judgment a statistician should bring to that review.",
+        "verificationTips": "Ask who may approve a new use of an extract and who can author the data limitations statement.",
+        "officialLinks": [
+          {
+            "label": "ASA ethical guidelines",
+            "href": "https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to check before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Role",
+        "question": "When a record is unresolved, who decides whether an approved extract needs correction?"
+      },
+      {
+        "label": "Methods",
+        "question": "What types of decisions does a new statistician own before a senior reviewer signs the result?"
+      },
+      {
+        "label": "Pay",
+        "question": "Which hours and review duties are paid, and how do advancement and funding changes affect that guarantee?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolio",
+    "title": "Four weeks from input trace to statistical review",
+    "summary": "Each week has a separate artifact and a check. Public references are methods examples only. Use generated values for the rest.",
+    "tracks": [
+      {
+        "id": "plan-1",
+        "title": "Trace records",
+        "badge": "Assistant track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a union sheet from site files A with keys 01, 02, 03 and B with 01, 03, 04. Mark local-only collisions and show the six unique site-key pairs. A second person must be able to find both collision values."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a rule table from this approved mapping: R means verified ready, H means on hold, and blank means no status. Apply it to A01 R, A02 blank, B01 H, B03 R. Output counts by status and reconcile them to four."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the California methods page and New York’s public-use index. Find one documentation artifact in each and produce a version lookup sheet with the source name, year or release if listed, and how you would record it."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a handoff for version V2, where ten distinct cases start as eight verified and two held. One held case becomes verified on Friday and the other stays held. Verify 9 plus 1 equals 10 and keep the earlier counts with the time of change."
+          }
+        ]
+      },
+      {
+        "id": "plan-2",
+        "title": "Specify estimates",
+        "badge": "Statistician track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Label the unit and denominator in two short charts. Site A has 3 yes / 5 valid and Site B has 5 yes / 10 valid. Report site-level proportions and an overall person-level 8/15, and explain why averaging sites answers another question."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a sensitivity note. Six of eight verified cases are positive with two additional known cases incomplete. The all-case outcome can range from 6/10 to 8/10. Identify why that range has no assigned coverage probability."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the public NYC analysis and CHIS methods pages. Record one stated analysis or design consideration from each and say how using the wrong year or design note could mislead. Give document locations a peer can find."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a release decision for a brief that has 6 positive, 2 negative, and 2 unknown cases. A colleague claims a verified-case 75% is an all-case rate. Replace the sentence, name both denominators, and have a peer recreate the revised arithmetic."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Choose the kind of decision to practice",
+    "summary": "Find out how much ownership and feedback the actual role offers. Take one data question and one time or approval question to the recruiter.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Use stable keys",
+        "summary": "Check how identifiers behave across releases and sites.",
+        "interviewQuestions": [
+          "Which key can I assume is stable in the first few weeks?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Choose a target",
+        "summary": "Say exactly which group the percentage describes.",
+        "interviewQuestions": [
+          "What is an example of a measure your team had to redefine?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "State uncertainty",
+        "summary": "Practice a sentence separating what is unknown from what varies across samples.",
+        "interviewQuestions": [
+          "What limits are commonly missing from a draft?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Deadlines",
+        "summary": "Check whether review time and exception recovery are part of the schedule.",
+        "interviewQuestions": [
+          "How many recurring reports overlap near the end of a month?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Supervision",
+        "summary": "Find out who can teach you when a study design changes.",
+        "interviewQuestions": [
+          "Who would review my first three handoffs?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Funding and learning",
+        "summary": "Determine whether the job can expand from routine checks to higher-responsibility work.",
+        "interviewQuestions": [
+          "What changed in the last person’s assignments before promotion?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who owns the approved key and when can a junior analyst modify it?",
+      "Which assumptions would I have to explain directly to a reviewer?",
+      "Can you show the handoff between an extract owner and the person who signs a release?"
+    ],
+    "crossTrackNote": "A table can show your interest in careful work. An estimate you can defend under two reasonable definitions shows a distinct kind of readiness.",
+    "offlinePrintHint": "Print the job description or copy the main duties. Mark next to each what you would ship and who could accept it."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute trial: Audit the extract or qualify the estimate",
+    "summary": "Write a compact handoff on paper. Use the five generated rows. Keep case status separate from the activity outcome and name the person whose review you need.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Eligible rows are North 07 yes, South 07 no, North 08 yes, North 08 yes again as an exact export repeat, and South 09 outcome unverified. One site plus local ID equals one case. An exact repeated row keeps one case. Verified outcomes in this packet are yes and no. The data team confirms S09 exists and its outcome remains open."
+      },
+      {
+        "text": "Elise Morgan reconciles the revised extract Friday at 10 a.m. Omar Ruiz decides on the memo Friday at noon. Give each person a separate task. The packet provides no uncertainty model or information about people outside these four eligible cases."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "California CHIS methods",
+        "href": "https://healthpolicy.ucla.edu/our-work/california-health-interview-survey-chis/chis-design-and-methods"
+      },
+      {
+        "label": "New York City CHS analytic guidance",
+        "href": "https://www.nyc.gov/site/doh/data/data-sets/community-health-survey-analytic.page"
+      }
+    ],
+    "taskA": {
+      "title": "Audit the five rows",
+      "instruction": "Name the four keys, the removed repeat and the unresolved outcome. Calculate the yes share among verified outcomes and say where the data correction stops. Include both dates and owners."
+    },
+    "taskB": {
+      "title": "Write a methods note",
+      "instruction": "Name the verified denominator and fraction. Give the lowest and highest all-case share under the given unknown, and describe which assumption produces each endpoint. Say why this range does not supply sampling uncertainty and how the decision gets approved."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass by meeting the two Common checks and the two checks for your selected track. The other track’s checks do not count toward your score.",
+    "rubricItems": [
+      "Common: Keep North 07 separate from South 07 and give the verified share as 2/3.",
+      "Common: State the unresolved outcome and give Friday’s 10 a.m. and noon owners.",
+      "Track A: List the retained composite keys and identify the exact repeat.",
+      "Track A: Record the correction without changing S09 to yes or no.",
+      "Track B: Give 2/4 and 3/4 with different outcomes for S09 at the endpoints.",
+      "Track B: Identify the range as sensitivity to one outcome and keep it separate from a confidence interval."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Keep N07, S07, N08 and S09. Remove one exact repeat of N08 while preserving the original five-row export and logging both versions. Among the three verified outcomes, two are yes (66.7%). S09 is an eligible case awaiting evidence. Elise Morgan reconciles the extract Friday at 10 a.m. Omar Ruiz clears or holds reporting on Friday at noon. The assistant leaves the open outcome unchanged. The two site 07 records represent different cases.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Four cases are eligible and three have verified outcomes. The verified share is 2/3 (66.7%). If S09 is no, the all-case share is 2/4 (50%). If S09 is yes, it is 3/4 (75%). Keep North 07 and South 07 as separate cases. The endpoints show sensitivity to one unverified outcome. The packet does not support a confidence interval or any inference beyond the four cases. Elise Morgan checks the extract Friday at 10 a.m. Omar Ruiz can clear this limited wording at noon or wait for verification."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Take the versioned extract or methods memo to your next interview. Ask the hiring team which part of that artifact it expects you to own and who signs off.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Social Science Research Assistants",
+        "href": "/en/career/jobs/social-science-research-assistants"
+      },
+      {
+        "label": "Statisticians",
+        "href": "/en/career/jobs/statisticians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How do earnings differ for research assistants and statisticians?",
+      "answer": "The median is higher for statisticians. Guaranteed hours, appointment duration and pay band shape each offer. May 2025 figures describe straight-time gross employee pay, excluding shift and overtime premiums and employer-paid benefits. Assistant advancement can come from owning reconciliations or documentation. Statistician advancement may depend on defending designs and analyses. A warning sign on either side is being assigned endless report refreshes without learning new methods or getting review. Compare local guaranteed hours, coverage, tuition and take-home cash at the same level of responsibility."
+    },
+    {
+      "id": "degree",
+      "question": "Can I move from research assistance into statistician work?",
+      "answer": "A reproducible data handoff can be a starting point. Seek supervised work specifying an analysis and presenting its limits. Compare actual education and course requirements, and find out which hiring managers accept demonstrable methods experience. Preserve access to paid work if the training plan requires several years."
+    },
+    {
+      "id": "scope",
+      "question": "Is data cleaning still part of a statistician’s job?",
+      "answer": "Sometimes, especially in smaller teams. Ask who owns source corrections, what part of the job is analysis design and how much time is reserved for review. Different employers put those responsibilities together or assign them to different people."
+    },
+    {
+      "id": "uncertainty",
+      "question": "When is it worth reporting a range?",
+      "answer": "A range can show how plausible alternatives change a result. Label what produces each endpoint. For example, a bound for unresolved records answers a different question from an interval that reflects sampling variability. Find out whether the available design supports the latter before offering it."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI help with in 2026?",
+      "answer": "A tool can propose documentation headings, review checks for synthetic examples, or draft commented examples if policy permits it. An authorized person still supplies the approved matching rule, decides what quantity to estimate, checks the numbers and clears any release. Use only material approved for the tool, and reproduce any proposed calculation independently."
+    },
+    {
+      "id": "holland",
+      "question": "Do the Holland codes make these roles similar?",
+      "answer": "The codes highlight Investigative and Conventional interests in both. The assistant role’s ICS can prompt you to try a structured support handoff. The statistician’s ICR can prompt you to try methods and a concrete worked analysis. Use the codes to choose exercises and compare your working conditions."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Job tasks and typical education",
+      "links": [
+        {
+          "label": "Social Science Research Assistants tasks",
+          "href": "https://www.onetonline.org/link/summary/19-4061.00#Tasks"
+        },
+        {
+          "label": "Statisticians tasks",
+          "href": "https://www.onetonline.org/link/summary/15-2041.00#Tasks"
+        },
+        {
+          "label": "BLS typical education",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "BLS statistician work and entry",
+          "href": "https://www.bls.gov/ooh/math/mathematicians-and-statisticians.htm"
+        },
+        {
+          "label": "O*NET research assistants work context and industries",
+          "href": "https://www.onetonline.org/link/summary/19-4061.00#WorkContext"
+        },
+        {
+          "label": "BLS Mathematicians and Statisticians work environment",
+          "href": "https://www.bls.gov/ooh/math/mathematicians-and-statisticians.htm#tab-3"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 national employee earnings",
+      "links": [
+        {
+          "label": "BLS tables",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "label": "BLS methodology",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "Social Science Research Assistants percentiles",
+          "href": "https://www.onetonline.org/link/localwages/19-4061.00"
+        },
+        {
+          "label": "Statisticians percentiles",
+          "href": "https://www.onetonline.org/link/localwages/15-2041.00"
+        }
+      ]
+    },
+    {
+      "id": "examples",
+      "title": "Methods and workplace examples",
+      "links": [
+        {
+          "label": "California CHIS methods",
+          "href": "https://healthpolicy.ucla.edu/our-work/california-health-interview-survey-chis/chis-design-and-methods"
+        },
+        {
+          "label": "New York City CHS public-use index",
+          "href": "https://www.nyc.gov/site/doh/data/data-sets/community-health-survey-public-use-data.page"
+        },
+        {
+          "label": "New York City CHS analytic guidance",
+          "href": "https://www.nyc.gov/site/doh/data/data-sets/community-health-survey-analytic.page"
+        },
+        {
+          "label": "ASA ethics",
+          "href": "https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice"
+        }
+      ]
+    }
+  ]
+}

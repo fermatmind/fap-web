@@ -1,0 +1,595 @@
+{
+  "pairId": "cargo-and-freight-agents-vs-stockers-and-order-fillers",
+  "locale": "en",
+  "title": "Cargo and Freight Agents vs. Stockers and Order Fillers: Coordinate the Shipment or Fill the Order?",
+  "shortTitle": "Cargo and Freight Agents vs. Stockers and Order Fillers",
+  "description": "Compare freight agents and stockers by shipment coordination, physical work, pay and training.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A store needs eight cartons of replacement filters, but the inventory screen shows only six. Someone must find out what can be shipped and communicate the gap; someone must also locate, count and prepare the items that actually exist. A cargo and freight agent might coordinate shipment information with a customer or carrier. A stocker or order filler might verify a location, replenish a shelf or assemble an order. A screen count alone is neither a physical count nor a confirmed shipment.\n\nCargo and freight agents work with the movement of goods and the records, customers and carriers involved. Stockers and order fillers move, organize, replenish or select products and check quantities. Some workplaces combine duties, but a desk coordinating transportation is not automatically the person picking items. Ask an employer where the job spends its time, who resolves shortages and whether workers handle equipment or communicate with carriers.\n\nFermatMind's occupational interest vectors rank the activities as Holland CER for the first role and Holland CRE for the second. The separately published O*NET interest codes are CE and CRE; a shorter published code is not missing data to be filled in.\n",
+    "roleA": {
+      "badgeTitle": "Cargo and freight agent",
+      "riasecLabel": "Holland CER",
+      "aliases": "Cargo coordinator, freight agent",
+      "keywords": "Shipment, customer, carrier"
+    },
+    "roleB": {
+      "badgeTitle": "Stocker or order filler",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Order filler, stock clerk",
+      "keywords": "Inventory, location, picking"
+    },
+    "interviewBoundaryTitle": "Where does the work happen?",
+    "interviewBoundaryQuestions": [
+      "Who resolves a shortage or confirms a carrier?",
+      "What paid training precedes handling equipment?"
+    ],
+    "riasecBoundaryNote": "These three-letter labels summarize the top three dimensions of FermatMind’s occupational vectors; the separately published O*NET codes may contain fewer letters. Interests do not establish competence, credentials or permission."
+  },
+  "topology": {
+    "title": "One shortage, two handoffs",
+    "summary": "The freight agent and order filler keep the reported shortage visible while asking for different verification.",
+    "ariaLabel": "Freight and stock handoff",
+    "leftZoneTitle": "Freight agent",
+    "leftSteps": [
+      {
+        "title": "Identify",
+        "detail": "Record the customer, order and shipment description."
+      },
+      {
+        "title": "Check",
+        "detail": "Ask about a partial shipment and carrier acceptance."
+      },
+      {
+        "title": "Report",
+        "detail": "Keep the proposed booking and customer decision open."
+      }
+    ],
+    "centerZoneTitle": "Shared order",
+    "upperBridge": {
+      "title": "Quantity",
+      "line1": "Eight cartons requested; six reported available.",
+      "line2": "A paper count is not physical verification."
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "Lee approves the paper note.",
+      "line2": "No real handling or shipment is authorized."
+    },
+    "rightZoneTitle": "Order filler",
+    "rightSteps": [
+      {
+        "title": "Identify",
+        "detail": "Record the item, requested quantity and location."
+      },
+      {
+        "title": "Check",
+        "detail": "Ask for verified stock and location details."
+      },
+      {
+        "title": "Report",
+        "detail": "Escalate the mismatch without picking goods."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "The useful difference is the object of attention. A freight agent follows an arrangement and its evidence across organizations. An order filler works with the actual item, quantity and location in a workplace. Each role needs accurate records, and neither should turn a missing confirmation into a completed task. Ask where a discrepancy is recorded, who can correct it and what happens when a promised quantity is unavailable.",
+    "roleAColumn": "Cargo and freight agent",
+    "roleBColumn": "Stocker or order filler",
+    "expandButtonLabel": "Show physical cost, entry and authority",
+    "collapseButtonLabel": "Hide physical cost, entry and authority",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main deliverable",
+        "roleA": "A shipment arrangement, document or update with unresolved details clearly marked.",
+        "roleB": "Goods put in a location, selected for an order or recorded against a physical count.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "What is moving, for whom, and what carrier or customer information is confirmed?",
+        "roleB": "Which item and location are specified, and what quantity can actually be found?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Shipment records, tracking or transportation software, phone and email.",
+        "roleB": "Handheld scanners, inventory or order screens, carts and workplace-approved equipment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "People",
+        "roleA": "Shippers, customers, carriers and internal shipping teams.",
+        "roleB": "Warehouse or retail coworkers, leads, receivers and the next person handling the order.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Common interruption",
+        "roleA": "A missed appointment or incomplete shipping record requires follow-up.",
+        "roleB": "A missing item, location mismatch or replenishment request changes the sequence of work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Physical cost",
+        "roleA": "Work may involve extended screen or telephone time; duties vary by workplace.",
+        "roleB": "Standing, walking, reaching, lifting and repetitive picking can be part of the assignment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Entry",
+        "roleA": "Ask what the employer teaches about documentation, routing and customer communication.",
+        "roleB": "Ask what paid instruction covers locations, scanning, safe handling and equipment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Authority",
+        "roleA": "A business broker's authority is different from an individual employee's job.",
+        "roleB": "A stocker title alone does not authorize forklift operation or a shipment release.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A shortage at the handoff",
+    "summary": "In an invented order P-42, Cedar requests eight cartons of replacement filters. A paper count reports six available, a difference of two. At five pounds per carton, those six represent 30 pounds on paper. The count is a report, not proof that six cartons are physically present or safe to handle. A proposed carrier is not a confirmed carrier.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "An agent's note can identify Cedar, the item, the reported quantity and the customer's outstanding decision. A stocker's note can identify the order, expected and reported counts and the exact location still to be checked. In a paper exercise, coordinator Morgan Lee approves the clarity of notes and assigned staff correct their own notes. Lee's paper role does not establish who can approve an actual booking, release an order or alter a customer commitment.",
+    "triggerCaveat": "The paper record does not authorize a pick, booking or release.",
+    "rows": [
+      {
+        "stage": "Freight handoff",
+        "roleLabel": "Freight agent",
+        "tone": "roleA",
+        "verifiedFacts": "P-42 requests eight cartons; six are reported available.",
+        "openGaps": "Customer agreement and a confirmed carrier are missing.",
+        "actionAndApproval": "The agent sends the open shipment question to Lee."
+      },
+      {
+        "stage": "Inventory handoff",
+        "roleLabel": "Order filler",
+        "tone": "roleB",
+        "verifiedFacts": "The paper count reports six cartons and a two-carton shortfall.",
+        "openGaps": "Current location and a verified physical count are unknown.",
+        "actionAndApproval": "The order filler asks Lee for verification without picking."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Complete or escalate the paper handoff",
+    "recoveryAcceptanceCriteria": "Both notes retain P-42, distinguish the reported count from physical stock, and identify the unresolved two-carton shortage.",
+    "defenseLayerNote": "Lee approves the paper note; employees correct their own. No real handling or shipment is authorized."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and authority",
+    "summary": "Compare employee wages with the schedule and actual role.",
+    "salaryHeading": "US national employee wages",
+    "salaryBody": "The May 2025 OEWS national annual 10th, 25th, median, 75th and 90th percentile wages are $38,340, $45,710, $52,260, $63,390 and $79,810 for cargo and freight agents. For stockers and order fillers, the same five points are $30,110, $34,450, $37,330, $44,650 and $49,260. The national medians differ by $14,930, but the stocker 90th percentile exceeds the freight 25th percentile. These are different employee populations and do not predict an individual offer.\n\nThe survey reports gross straight-time wages of employees, excluding self-employed earnings, overtime, shift differentials and nonproduction bonuses. Certain production bonuses and commissions are included. A warehouse schedule might be part-time or include nights; a freight desk might have different shifts or customer coverage. Ask about guaranteed paid hours, overtime, premium rates, benefits and the physical demands of the actual opening before converting an hourly offer into an annual number.\n\nFor illustration, a paid freight trainee earns $40,000 annually for five years, or $200,000 gross. An order filler earns $35,000 in year one and $38,000 in each of the next four years, or $187,000 gross; a $2,000 course paid from savings leaves a simplified $185,000 difference between gross wages and cash tuition, not after-tax income; calculate taxes separately. This assumes no loan, interest, overtime, further wage growth after the first-year change, or benefits. Real hours, costs and opportunities vary; use actual offers and training prices for your decision.",
+    "certs": [
+      {
+        "name": "Workplace training",
+        "officialScope": "New workers may learn an employer's inventory locations, software and quality controls on the job. A stocker or order filler should ask how lifting and repetitive work are handled, who resolves a quantity mismatch and what paid training precedes equipment use. OSHA describes item-picking risks that include repetitive hand, wrist and shoulder movements. Those examples are useful questions for an employer; they do not certify a specific workplace as safe or establish an individual's safe lifting capacity.\n\nA freight agent may need to learn shipment documentation, customer updates and the particular carrier processes used by an employer. Ask whether the position focuses on air freight, domestic trucking, another mode or multiple modes. Find out who confirms a pickup, updates a customer and approves a corrected document. A career title does not automatically make a new employee an independent broker or allow them to make a binding arrangement on a company's behalf.",
+        "workplaceBoundary": "Each employer assigns tasks and supervision.",
+        "verificationTips": "Ask about paid instruction and the assigned workplace.",
+        "officialLinks": [
+          {
+            "label": "O*NET stockers",
+            "href": "https://www.onetonline.org/link/details/53-7065.00"
+          },
+          {
+            "label": "O*NET cargo agents",
+            "href": "https://www.onetonline.org/link/details/43-5011.00"
+          }
+        ]
+      },
+      {
+        "name": "Business authority",
+        "officialScope": "Washington's Utilities and Transportation Commission describes a permit process for a regulated freight-broker business that arranges transportation using two or more common carriers. California's Bureau of Household Goods and Services regulates specified intrastate household-goods movers, according to Caltrans. These state examples concern different types of business, not a universal personal license for every warehouse or freight employee. A future business owner should check the actual activity, territory and authority with the responsible agencies before assuming a permit applies.",
+        "workplaceBoundary": "These examples concern defined businesses, not every employee.",
+        "verificationTips": "Check the actual activity and territory.",
+        "officialLinks": [
+          {
+            "label": "Washington freight brokers",
+            "href": "https://www.utc.wa.gov/regulated-industries/transportation/regulated-transportation-industries/freight-brokers"
+          },
+          {
+            "label": "California household-goods carriers",
+            "href": "https://dot.ca.gov/programs/traffic-operations/legal-truck-access/exemption-household"
+          }
+        ]
+      },
+      {
+        "name": "Powered industrial truck training",
+        "officialScope": "For powered industrial trucks, OSHA states that operators need appropriate training and certification. A position labeled stocker does not itself provide either. Ask whether the job actually requires forklift use, who provides the training, whether it is paid, and what duties are assigned before qualification. A paper portfolio or online reading does not authorize operating a forklift, accessing a warehouse or handling merchandise.",
+        "workplaceBoundary": "A stocker job title does not confer operator qualification.",
+        "verificationTips": "Ask which equipment is required and who trains and evaluates operators.",
+        "officialLinks": [
+          {
+            "label": "OSHA warehousing hazards",
+            "href": "https://www.osha.gov/warehousing/hazards-solutions"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the work and offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Work",
+        "question": "Which items, modes and physical duties are involved?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who verifies a count or confirms shipment?"
+      },
+      {
+        "label": "Training",
+        "question": "What training, hours and equipment are paid?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two paper portfolios",
+    "summary": "Choose a track and use the named public materials and invented records. Keep sources and questions with the portfolio. These activities do not authorize entering a workplace, handling a shipment, inspecting equipment or operating a vehicle.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Cargo and freight agent",
+        "badge": "Freight",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET cargo-agent Tasks. Draw an invented request-to-shipment workflow with order ID, customer, carrier and follow-up; mark which responses remain unknown. Check that a proposed pickup is not labeled confirmed and do not contact anyone."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Washington UTC describes a freight broker as a business that arranges goods transportation using two or more common carriers and lists a broker permit process. This business category is not automatically an employee's individual license. Use this source note and O*NET cargo tasks. Prepare an invented shipment record with item, destination, proposed carrier and acceptance status plus a question about the regulated business. Check that an employee handoff is not presented as a business permit."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the California household-goods carrier example and O*NET cargo tasks. Write an invented customer update about a shipment with a missing carrier response; include a source, item, recipient, open status and next reviewer. Check that the note does not promise a pickup or decide a company’s permit."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the O*NET cargo task and wage tables. Prepare a two-shipment exception log and an offer comparison with two hypothetical pay-and-hours scenarios; each log row needs an owner, evidence and next action. Mark training costs as assumptions and do not contact a customer."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Stocker and order filler",
+        "badge": "Stock",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET stocker Tasks. Make an invented location card for three products, with item ID, location and count; flag one mismatch for a named reviewer. Check that no unverified number is presented as a physical count."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read OSHA Warehousing Hazards and Solutions, Materials Handling. Draw an invented aisle handoff naming a blocked aisle, the next reviewer and two unanswered facts. Check that the card asks for authorized site review and does not declare a real rack safe."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the OSHA powered industrial trucks section. Draft an invented order-filler task boundary card listing an unassigned pick, a trained-operator question and an escalation role. Check that reading is not called training or certification and no vehicle operation is authorized."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use O*NET stocker tasks and wage table to compare two hypothetical offers with different rates and weekly paid hours. Show the arithmetic and list unknown overtime and benefits, then write a separate mock shortage handoff with item, requested count, reported count and next reviewer."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare skills and conditions",
+    "summary": "A freight agent may follow several shipments at once, check documents and wait on responses from carriers or customers. Work can be interrupted by a changed schedule, a missing identifier or a mismatch between an instruction and a carrier's response. The quality of the handoff matters: the next person needs to know what was confirmed, what is only proposed and who will follow up. Ask whether the team uses a shared queue or individual accounts and how it handles after-hours updates.\n\nA stocker or order filler may move through aisles, use a scanner, replenish locations or assemble orders. Depending on the operation, the job can involve lifting, reaching and repetition as well as careful quantity checks. An accurate screen entry matters, but so does reporting a mismatch rather than adjusting a record to make it look complete. Ask whether pace is measured per item, how breaks and rotation work, and how employees report a damaged rack or a blocked aisle.\n\nSwitching between the roles can be useful when someone wants to keep logistics experience but change the balance between physical activity and coordination. A warehouse worker may bring familiarity with item locations, discrepancies and shipping handoffs to a freight office; the new position may require learning documentation and customer communication. A freight agent moving into order fulfillment may bring careful record habits and then need site-specific training in handling and location systems. Neither transition automatically grants equipment qualifications or a higher wage.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Shipment records",
+        "summary": "Identify confirmed carrier information.",
+        "interviewQuestions": [
+          "Who confirms a booking?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Quantity check",
+        "summary": "Record an item and its location.",
+        "interviewQuestions": [
+          "Who verifies a mismatch?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Customer communication",
+        "summary": "Keep a proposed change visible.",
+        "interviewQuestions": [
+          "Who contacts the customer?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Order handoff",
+        "summary": "Separate reported stock from a verified count.",
+        "interviewQuestions": [
+          "How is a shortage escalated?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Desk work",
+        "summary": "Ask about calls and screen time.",
+        "interviewQuestions": [
+          "How are after-hours updates handled?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Physical demands",
+        "summary": "Ask about walking, reaching and handling.",
+        "interviewQuestions": [
+          "How are breaks and rotation handled?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Business scope",
+        "summary": "Check transportation modes.",
+        "interviewQuestions": [
+          "What does the employer coordinate?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Equipment training",
+        "summary": "Ask what paid instruction is provided.",
+        "interviewQuestions": [
+          "Who certifies operators?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who verifies a quantity mismatch?"
+    ],
+    "crossTrackNote": "A paper note authorizes no picking or shipping.",
+    "offlinePrintHint": "Bring the questions to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a shortage handoff",
+    "summary": "Choose one track and spend five minutes. Read the public bill of lading, OSHA item-picking guidance and the relevant O*NET task. This paper exercise authorizes no handling or shipment.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "2025 CFR uniform straight bill of lading",
+        "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol8/xhtml/CFR-2025-title49-vol8-part1035-appA.html",
+        "note": "Appendix A covers specified rail or water carriers; use its fields as a paper example."
+      },
+      {
+        "label": "OSHA warehousing hazards",
+        "href": "https://www.osha.gov/warehousing/hazards-solutions",
+        "note": "Read the ergonomics item-picking row."
+      },
+      {
+        "label": "Cargo-agent tasks",
+        "href": "https://www.onetonline.org/link/details/43-5011.00",
+        "note": "Choose a relevant task."
+      },
+      {
+        "label": "Stocker tasks",
+        "href": "https://www.onetonline.org/link/details/53-7065.00",
+        "note": "Choose a relevant task."
+      }
+    ],
+    "factSummary": "An invented order P-42 requests eight cartons of filters for Cedar; six are reported available at 5 lb each. A carrier is proposed, not confirmed. Actual stock, location, customer consent and vehicle status are unknown. Morgan Lee approves paper notes; employees correct their own. No actual picking or shipment is authorized.",
+    "taskA": {
+      "title": "Track A · Freight note",
+      "instruction": "Address Lee with the order, consignee, item, reported quantity and weight. Calculate the shortfall; cite a cargo task and name two customer or carrier inputs. Do not assume P-42 is the shipper’s number or claim shipment is confirmed."
+    },
+    "taskB": {
+      "title": "Track B · Stock note",
+      "instruction": "Address Lee with the order, requested and reported counts, shortfall and weight. Cite an order-filler task and an OSHA item-picking risk or solution. Name two location or stock inputs and explain why the paper count does not establish a safe actual workplace."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Identify P-42, eight requested, six reported, two short and 30 lb; cite the relevant O*NET task and name two missing inputs.",
+      "Common: Leave physical stock and shipment unconfirmed; escalate conflicts to Lee without real action.",
+      "Track A: Name Lee, consignee and description; identify the booking limit and do not infer the shipper’s number.",
+      "Track B: Name Lee and an OSHA item-picking risk or solution, separate approval from correction and state the workplace limit."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: Order P-42 lists Cedar as the recipient and replacement filters as the item. The record reports six cartons available, compared with eight requested, leaving two short; at five pounds each the six cartons total 30 lb on paper. The shipper's number on the reference form is unknown, and P-42 is an order number, so do not substitute it without confirmation. O*NET lists preparing shipping documents among cargo-agent tasks. Ask whether the customer agrees to a partial shipment and whether the proposed carrier accepts the arrangement. A proposed carrier and paper count do not confirm shipment; leave conflicting information open for Lee.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "To Morgan Lee: For P-42, eight cartons of filters were requested and six are reported available, a shortfall of two; the reported six weigh 30 lb in total. O*NET includes checking and recording stock among order-filler tasks. OSHA's item-picking row identifies repetitive hand, wrist and shoulder movements as a risk. Ask for the current storage location and a verified count before a real pick. A paper count and general guidance do not establish a safe actual worksite. Lee approves this paper note; assigned employees correct their own notes. Escalate conflicts without handling real goods. The proposed carrier and shipment remain unconfirmed."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Cargo and Freight Agents",
+        "href": "/en/career/jobs/cargo-and-freight-agents"
+      },
+      {
+        "label": "Stockers and Order Fillers",
+        "href": "/en/career/jobs/stockers-and-order-fillers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which job has the higher national median?",
+      "answer": "May 2025 OEWS reports $52,260 for cargo and freight agents and $37,330 for stockers and order fillers, a difference of $14,930. These are broad national employee categories, not a prediction of pay for a specific person or location."
+    },
+    {
+      "id": "2",
+      "question": "Can the pay ranges overlap?",
+      "answer": "Yes. The stocker 90th percentile is $49,260, above the freight-agent 25th percentile of $45,710. A percentile describes a distribution, not the earnings trajectory of an individual worker or the rate at a particular employer."
+    },
+    {
+      "id": "3",
+      "question": "Do the figures include overtime and shift premiums?",
+      "answer": "OEWS reports gross straight-time wages for employees and excludes overtime, shift differentials and nonproduction bonuses. Certain production bonuses and commissions are included. Ask how the actual job pays overtime, evenings, weekends and benefits."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare actual offers and advancement?",
+      "answer": "Multiply the base hourly rate by realistic scheduled paid hours, then list overtime, premiums, benefits and commuting separately. Ask when a stocker can train for inventory control or a freight employee can take on more complicated shipments, and whether that responsibility changes pay. Do not treat the national upper percentile as a guaranteed promotion. Request a written breakdown of base pay, hours, overtime eligibility, shift premiums, benefits and any production bonus or commission the particular job offers. Ask whether a new freight employee can prepare and follow a shipment handoff under supervision, and whether a new order filler can identify and escalate a real stock discrepancy rather than only repeat a screen entry. Check training and progression criteria in the actual offer."
+    },
+    {
+      "id": "5",
+      "question": "Do I need a degree?",
+      "answer": "Ask the employer about its specific entry requirements and paid training. Some positions emphasize job instruction and prior experience rather than a degree, while a particular posting may have additional requirements. Compare real program costs and paid time rather than assuming college is needed for either title."
+    },
+    {
+      "id": "6",
+      "question": "Does a state broker permit qualify me for a warehouse job?",
+      "answer": "The cited Washington and California pages describe particular regulated businesses, not universal personal licenses for the two employee roles. Equipment operation is a separate issue: OSHA requires training and certification for powered industrial truck operators. Confirm the duties and training for the actual opening."
+    },
+    {
+      "id": "7",
+      "question": "What can AI do in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public document; this example does not establish that any employer uses the product. A summary may confuse a screen quantity with verified stock, invent a carrier confirmation or overlook a damaged location. People need current evidence, workplace procedures and authorized decisions; generated text does not physically count goods or release a shipment."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "Cargo-agent tasks",
+          "href": "https://www.onetonline.org/link/details/43-5011.00"
+        },
+        {
+          "label": "Cargo-agent wages",
+          "href": "https://www.onetonline.org/link/localwages/43-5011.00"
+        },
+        {
+          "label": "Stocker tasks",
+          "href": "https://www.onetonline.org/link/details/53-7065.00"
+        },
+        {
+          "label": "Stocker wages",
+          "href": "https://www.onetonline.org/link/localwages/53-7065.00"
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Form, safety and regulators",
+      "links": [
+        {
+          "label": "Uniform straight bill of lading",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol8/xhtml/CFR-2025-title49-vol8-part1035-appA.html"
+        },
+        {
+          "label": "OSHA warehousing",
+          "href": "https://www.osha.gov/warehousing/hazards-solutions"
+        },
+        {
+          "label": "Washington freight brokers",
+          "href": "https://www.utc.wa.gov/regulated-industries/transportation/regulated-transportation-industries/freight-brokers"
+        },
+        {
+          "label": "California household-goods carriers",
+          "href": "https://dot.ca.gov/programs/traffic-operations/legal-truck-access/exemption-household"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

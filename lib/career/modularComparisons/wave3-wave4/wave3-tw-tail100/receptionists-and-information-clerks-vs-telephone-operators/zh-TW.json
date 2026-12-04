@@ -1,0 +1,551 @@
+{
+  "pairId": "receptionists-and-information-clerks-vs-telephone-operators",
+  "locale": "zh-TW",
+  "title": "接待與服務臺事務人員 vs 總機與話務接線員：來訪與來電遇同名窗口，誰查位置、誰負責轉接",
+  "description": "比較臺灣接待與服務臺事務人員及總機與話務接線員。從接待、轉接、錄音、訓練及薪資看差別。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "訪客在服務臺問「場地服務」，同時總機也接到找同名部門的電話。接待人員要確認來訪地點、受理窗口和現場安排，留下訪客走到哪。總機與話務接線員要辨來電目的、查分機和可用狀態，記轉接成功、未接或待回。兩種工作可以同一班兼任，但現場指引、電話轉接、專業答覆和正式派工有不同的完成條件。應徵時想清楚自己喜歡面對面解決動線，還是透過短問句將來電送到對的人。",
+    "roleA": {
+      "badgeTitle": "接待與服務臺事務人員",
+      "aliases": "櫃檯接待、服務臺、櫃檯行政",
+      "keywords": "來訪、收件、接待簿及引導",
+      "riasecLabel": "何倫 CES"
+    },
+    "roleB": {
+      "badgeTitle": "總機與話務接線員",
+      "aliases": "總機、話務接線、分機服務",
+      "keywords": "語音、轉接、分流與交班",
+      "riasecLabel": "何倫 CSE"
+    },
+    "interviewBoundaryTitle": "把實際交件問清楚",
+    "interviewBoundaryQuestions": [
+      "接待、總機和其他客服都安排在同一個班嗎？",
+      "同名單位要確認何事，再由誰交接？"
+    ],
+    "riasecBoundaryNote": "何倫碼用於探索工作興趣。聘任、授權、資格與待遇需另逐項查。"
+  },
+  "topology": {
+    "title": "服務臺的人走去哪，電話要交給哪一位",
+    "summary": "到訪、來電、轉介與專業確認各有欄位。先查同名問題是哪類，再辨當班服務型態。",
+    "ariaLabel": "兩種工作如何交接",
+    "leftZoneTitle": "接待與服務臺事務人員",
+    "leftSteps": [
+      {
+        "title": "核訪客需求與位置",
+        "detail": "問來訪目的和所在位置，查接待簿與當班窗口，按最少資料即可辨識的方式作業。"
+      },
+      {
+        "title": "分可以指引和須再問",
+        "detail": "標哪個窗口能處理及是否可進入，路線要明確。需要專業回答時回權責方。"
+      },
+      {
+        "title": "寫現場交接狀態",
+        "detail": "收到、引導、等候、由何窗口接等分記。沒有實際承接先不填已結案。"
+      }
+    ],
+    "centerZoneTitle": "交接與核可",
+    "upperBridge": {
+      "title": "現場接待",
+      "line1": "所在地、收件與等候",
+      "line2": "確認去處才能指引"
+    },
+    "lowerBridge": {
+      "title": "話務轉接",
+      "line1": "分機、可用狀態及未接",
+      "line2": "轉介不當結案"
+    },
+    "rightZoneTitle": "總機與話務接線員",
+    "rightSteps": [
+      {
+        "title": "核來電與分機",
+        "detail": "辨識問題類別，查分機、時間、服務能力與替代聯絡方式。先問能否接，不把同名者拉進通話。"
+      },
+      {
+        "title": "轉接或登記未接",
+        "detail": "依流程嘗試轉接；無人接或不宜轉時，按權限留原因、回覆與追蹤。答覆超出權限要交專業。"
+      },
+      {
+        "title": "交下一班或業務單位",
+        "detail": "留待辦、期待的回覆點和能共享的資料。轉接成功、陳情受理與派工各有狀態。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "比交件、工具與工時",
+    "summary": "工作可能兼任。用走到哪、轉給誰、怎麼交班三件事來比較。",
+    "roleAColumn": "接待與服務臺事務人員",
+    "roleBColumn": "總機與話務接線員",
+    "expandButtonLabel": "展開3項對照",
+    "collapseButtonLabel": "收合補充對照",
+    "rows": [
+      {
+        "dimension": "主要交件",
+        "roleA": "來訪、登記、排隊、櫃臺受理或轉介，以及到場的下一個明確方向。可能同時處理包裹與一般行政。",
+        "roleB": "來電目的、分機、轉接、缺席、回覆時點及交接資料。電話接通或受理後，需按規則記後續，不代業務部門完結。",
+        "id": "row-1",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "第一線工具",
+        "roleA": "門禁或訪客簿、現場樓層圖、服務臺班表、預約、工單、收領及交班記錄。",
+        "roleB": "電話總機及分機簿、話務派送、錄音告知、轉介單、班表、通話或服務紀錄。使用程度依屬地及雇主。",
+        "id": "row-2",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "雇主及節奏",
+        "roleA": "商辦、門市、大廳、醫療與公共服務窗口。到訪集中、排隊、交班和臨時活動可能改工作安排。",
+        "roleB": "組織總機、醫院、公共熱線、服務台或話務委外。一職可能只轉接，也可能同時分類、答一般問題及受理派工。",
+        "id": "row-3",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "權責和交接",
+        "roleA": "確認到訪、收件與引導；不越過門禁、隱私及接收方權限。室內指引與是否正式受理各有證據。",
+        "roleB": "分機轉接與專業答覆不同；熱線受理依組織流程。錄音、可查個資、陳情與派工依該雇主授權。",
+        "id": "row-4",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "工作環境與勸退代價",
+        "roleA": "直面迷路、等候或不滿的訪客，可能需站立、移動、一次回多個問題。問中途離櫃誰接手。",
+        "roleB": "需在繁忙時精確聽問題、辨口音或同名部門並低延遲轉接。長時間戴耳機和尖峰隊列可能耗注意力。",
+        "id": "row-5",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "學歷與轉職分水嶺",
+        "roleA": "一般接待沒有通用執照，依雇主看學歷、語言、文書及館務。受管制資料或專業內容另由適格者。",
+        "roleB": "一般接線無普遍執照；依班別、用語、系統及產業規則用人。從純轉接轉客服或督導須補書面答覆、分類與服務品質。",
+        "id": "row-6",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "待遇與班表",
+        "roleA": "拆固定、夜班、假日、制服、跨櫃臺或兼行政。核實際排班、休息和出入口開放時間。",
+        "roleB": "拆固定、班別、輪值、尖峰調度及品質給付。問接線量、夜間、加客服或派工是否另核工時。",
+        "id": "row-7",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "班末如何接手",
+        "roleA": "交班至少留一件未收、一件等候與一件已引導，讓接班人能說出各自下一站。還要說明玻璃門、電梯或辦公時間改變時，誰維護可公開的路線說明。",
+        "roleB": "從轉接紀錄找暫停、通話中和可接班的分機，標何時重試及有權人。若來電需要跨單位追，核留的是回覆點、接收方或正式工單，避免再問一次而要對方重述。",
+        "id": "row-8",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同名窗口有兩個，一個暫停服務",
+    "summary": "合成的社區服務中心兩個櫃位名稱相近。一個可以現場引導，一個分機正暫停，尚無正式受理。",
+    "triggerLabel": "情境起點：",
+    "triggerBody": "櫃檯可指示場地北側引導點。話務可向場地值班窗口追可用分機，現在沒有接通或受理確認。",
+    "triggerCaveat": "不外撥、不留真實電話和個資，不操作錄音或機構系統。",
+    "rows": [
+      {
+        "stage": "查樓層去向",
+        "roleLabel": "接待端",
+        "tone": "roleA",
+        "verifiedFacts": "北側引導點可走。",
+        "openGaps": "窗口是否正式承接。",
+        "actionAndApproval": "接待員查當班表，接待組長核引導文。"
+      },
+      {
+        "stage": "保留電話狀態",
+        "roleLabel": "話務端",
+        "tone": "roleB",
+        "verifiedFacts": "場地分機暫停，尚未接通。",
+        "openGaps": "何時可轉接或誰回覆。",
+        "actionAndApproval": "總機承辦查值班窗口，話務組長核替代回覆。"
+      },
+      {
+        "stage": "回交班",
+        "roleLabel": "接班同仁",
+        "tone": "neutral",
+        "verifiedFacts": "一人在現場、一件從電話進。",
+        "openGaps": "尚無正式受理或派工。",
+        "actionAndApproval": "各自留必要狀態和時點，勿合成一件已完工。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "如何確認交接完成",
+    "recoveryAcceptanceCriteria": "服務臺查現場指引及可接窗口；話務留「未轉接」並約回覆。分流確認後按各自主管核定，現場去向不能代電話受理。",
+    "defenseLayerNote": "到訪引導、轉接確認、正式受理及派工，各依各自結果。電話及訪客身分另存，不轉貼。"
+  },
+  "payAndCerts": {
+    "title": "薪資與資格：看實際工作和聘任",
+    "summary": "國內原表合併兩類，不拿另一客服列估純總機。以雇主班表、責任面和待遇核實。",
+    "salaryHeading": "臺灣受僱原表能回答到哪裡",
+    "salaryBody": "勞動部正式表 3「接待員及服務台事務人員（含總機）」為 35,852 元、48.4 萬元；表 18 醫療保健業子欄同列 33,318 元、46.9 萬元。114 年 7 月全時受僱平均經常性薪資以新臺幣元計，113 年全年均在職平均薪資所得以萬元計，不含加班費等。職類已合併兩職，不能各當一套數相減；電話及網路客服是另一列，不能直接套在純接線。\n\n服務臺可核固定月薪、站班、夜間、制服、跨櫃及兼辦資料，話務則核輪班、件量、假日、支援和額外客服責任。若一人同時站櫃又接總機，問忙線或來訪尖峰由誰支援、工時是否連算。\n\n同地區同級比保證年額、休息規則、值班、品管與交通。分清資料系統操作、接線話術、站立和轉單工時，再核實際出勤與出班表。按書面比較急件、錄音覆核及週末，別用一週的最低時數估全年。",
+    "certs": [
+      {
+        "name": "接待與服務臺學歷及權限",
+        "officialScope": "一般單位依雇主設定學歷與文字或語言能力，接待、文書和門禁的權限由組織定。",
+        "workplaceBoundary": "醫療、公共服務或商辦有不同可提供的資訊與接人條件。職稱無全國共同執照。",
+        "verificationTips": "請看值班交接與例外清單，核可處理另外委託的物件或訪客資料。"
+      },
+      {
+        "name": "總機與話務工作界線",
+        "officialScope": "一般總機依用人要求及系統訓練；公共服務可能作分類、轉接及受理，實際分工有規則。",
+        "workplaceBoundary": "錄音和資訊使用看該服務告知及內規。接通與主管機關正式受理不相同。",
+        "verificationTips": "核是否要客服解答、陳情、派工或純轉接，另問語言及班別訓練。"
+      }
+    ],
+    "interviewChecklistTitle": "拿聘書問清責任和給付",
+    "interviewChecklistQuestions": [
+      {
+        "label": "1",
+        "question": "有固定夜班、耳機與站立工時嗎？"
+      },
+      {
+        "label": "2",
+        "question": "訪客或通話資料可交哪些欄？"
+      },
+      {
+        "label": "3",
+        "question": "有人離席時由誰接手來電和到訪？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "分開評估工作技能和條件",
+    "summary": "先試做指路或轉接，選自己願意反覆處理的工作，再核環境和尖峰。",
+    "skillsHeading": "可以練的技能",
+    "skillsOptions": [
+      {
+        "track": "roleA",
+        "label": "畫出現場下一站",
+        "summary": "以樓層圖、班表和到訪目的查能去哪。",
+        "id": "check-1",
+        "interviewQuestions": [
+          "能不能自己決定進門或只引導？"
+        ]
+      },
+      {
+        "track": "roleA",
+        "label": "把已到登記寫清",
+        "summary": "分已來、已核、已受理與轉去哪裡。",
+        "id": "check-2",
+        "interviewQuestions": [
+          "哪類來訪未受理需要留說明？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "辨認同名窗口",
+        "summary": "先分來電目的與可接路線，找不到時不猜。",
+        "id": "check-3",
+        "interviewQuestions": [
+          "忙線或無人接怎麼留狀態？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "用代號和狀態交接",
+        "summary": "工作必要時保留回覆時間、不寫多餘私密資訊。",
+        "id": "check-4",
+        "interviewQuestions": [
+          "誰能追轉接、錄音或案件結果？"
+        ]
+      }
+    ],
+    "conditionsHeading": "願意承擔的條件",
+    "conditionsOptions": [
+      {
+        "track": "roleA",
+        "label": "接受站櫃檯尖峰",
+        "summary": "來訪者可能不同時抵，需邊說邊查。",
+        "id": "check-5",
+        "interviewQuestions": [
+          "尖峰有並行接待或能離櫃？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "接受耳機與排隊",
+        "summary": "輪班中常需在短時間決定轉接，保留休息。",
+        "id": "check-6",
+        "interviewQuestions": [
+          "每段通話量和接通時間怎麼計？"
+        ]
+      },
+      {
+        "track": "common",
+        "label": "適應多入口同時到",
+        "summary": "同一班或多人分責，工作場域有差別。",
+        "id": "check-7",
+        "interviewQuestions": [
+          "接電話時櫃檯由誰支援？"
+        ]
+      },
+      {
+        "track": "common",
+        "label": "按規則處理資訊",
+        "summary": "職責可能包含登記、轉告及錄音，但需先查授權。",
+        "id": "check-8",
+        "interviewQuestions": [
+          "哪欄能跨班共享？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "接待、總機和其他客服都安排在同一個班嗎？",
+      "同名單位要確認何事，再由誰交接？"
+    ],
+    "crossTrackNote": "已做服務臺可轉電話及資料分流，反向仍要適應面對面與現場規則。",
+    "offlinePrintHint": "寫一份最想練的成品和一個要請雇主證明的條件。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：同名窗口可以指引或轉接嗎",
+    "summary": "任選一軌，用紙上代號列目前狀態。不用打電話、走訪或記錄任何真人。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公開文件：",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "臺北市政府｜1999 話務服務範圍",
+        "href": "https://www.gov.taipei/News_Content.aspx?n=EEC70A4186D4C828&s=55B67D9F0BA0BB8E",
+        "note": "諮詢、轉接、陳情、派工的服務分類。"
+      },
+      {
+        "label": "臺北市政府｜1999 市民智慧客服資料告知",
+        "href": "https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&s=8F00069C328C305B",
+        "note": "特定服務的個資告知、錄音類別及使用。"
+      }
+    ],
+    "factSummaryHeading": "題面與離線資料：",
+    "factSummary": "公開資料摘要：臺北市 1999 服務分一般諮詢、轉接、陳情與派工。錄音及資料告知另有原頁。離線抄到訪、電話、分機、狀態、權限與查核時間。\n\n六月九日十時，北側引導點可走，另一個同名場地分機暫停。尚無正式受理或派工。接待員查班表、接待組長核引導；總機承辦查值班窗口、話務組長核替代回覆。只跨班共享狀態與回覆點。",
+    "taskA": {
+      "title": "A 軌｜交服務臺引導單",
+      "instruction": "記時間、現場和電話狀態，寫可共享欄、查證及核可、下一次查核與引導條件。"
+    },
+    "taskB": {
+      "title": "B 軌｜交總機未接備忘",
+      "instruction": "記時間、可走的引導點、暫停分機、尚未受理。列查核、核可、下次回覆及能共享什麼。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，共用兩項加上所選軌兩項都完成才算通過。",
+    "rubricItems": [
+      "共用：六月九日十時，北側引導點可走，同名分機暫停。",
+      "共用：無正式受理或派工，只共享狀態及回覆點。",
+      "A軌：接待員查班表，接待組長核引導。",
+      "A軌：留下次查核，照已核路線引導，保留未承接。",
+      "B軌：總機承辦查值班窗口，話務組長核替代回覆。",
+      "B軌：留下次查核，暫停不寫已轉接。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "六月九日十時，北側引導點可走，同名場地分機暫停，仍未受理或派工。接待員十時半查班表，接待組長核引導內容後才回北側路線。只共享狀態與回覆點，不把人走到引導點寫成已經受理。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "六月九日十時，北側引導點可走，同名分機暫停，無受理或派工。總機承辦十一時查值班窗口，再由話務組長核替代回覆。未查以前寫尚未轉接，只共享狀態與回覆點。改由他人接時記實際時間。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 天作品",
+    "title": "四週做接待指引或總機分流作品",
+    "summary": "使用公開資料與假資料，避免真人、錄音與電話操作；可由他人重放。",
+    "tracks": [
+      {
+        "id": "portfolio-1",
+        "title": "接待與服務臺事務人員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀故宮南院教學指南第 9 頁二樓圖及館內設施，交團體服務台、寄物處與備用路徑的指引圖。離線用服務台、寄物處、無障礙坡道三個站點自畫合成平面。請同伴從原件查站點或問臨時動線。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "寫兩種訪客來由和最少登記欄，驗收是否能引導又僅留必要狀態。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "做一張假日接待班表及備援交接，另一人能查誰接每個離櫃時段。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交接待指引、值班及久候紀錄。對照故宮南院二樓頁的服務台、寄物處與無障礙坡道，請同伴分辨實際設施和演練中的已接、尚未接及待核路線。"
+          }
+        ]
+      },
+      {
+        "id": "portfolio-2",
+        "title": "總機與話務接線員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀臺北市 1999 公開服務分類，做不同提問和可能分流的小辭典，逐格回來源。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用自造分機簿和班表做三筆轉接或未接單，另一人能接續其中一通。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "從公開告知整理語音資料有哪些核對欄，另用自造資料做哪些可跨班的權限表。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交分類、轉接紀錄、回覆與人工接班清單，請同學辨認接通、轉接成功與未受理。"
+          }
+        ]
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "前臺接待會兼總機嗎？",
+      "answer": "有雇主把訪客接待和總機放在一個職務。看同班如何處理到訪、電話與行政，尖峰時有無支援。",
+      "id": "faq-1"
+    },
+    {
+      "question": "兩類職缺怎麼比薪資？",
+      "answer": "拆固定、輪班、品質津貼與假日。查定級是否納獨立轉介、辦理到訪及協助帶班。只按鍵或代填不能接成品時先問育成。同城同級算保證年額、工時、交通及輪班，固浮依書面。",
+      "id": "faq-2"
+    },
+    {
+      "question": "接一次電話就算受理了嗎？",
+      "answer": "要看機構定義及接收端確認。接通、轉接、收件與派工是不同欄，接線員依有權作業寫入。",
+      "id": "faq-3"
+    },
+    {
+      "question": "總機需要證照嗎？",
+      "answer": "一般話務沒有通用執照，雇主另核系統、語言和資料條件。醫療或專業事務由具備職務或專業資格的窗口處理。",
+      "id": "faq-4"
+    },
+    {
+      "question": "做了接待能轉話務嗎？",
+      "answer": "可帶接觸對象、澄清問題與交班能力，再練分機查詢、語音問題分類、未接回覆及不留冗餘資料。",
+      "id": "faq-5"
+    },
+    {
+      "question": "2026 年總機、語音轉文字及 AI 可做什麼？",
+      "answer": "工具可提示分機、整理轉接紀錄或生成待辦。是否錄音、資料存取與公開使用依該服務和權限；人核同名、急件及正式派工。",
+      "id": "faq-6"
+    }
+  ],
+  "tools": {
+    "title": "用一個工具接下一步",
+    "summary": "如果正在應徵同時做兩種工作的職缺，把尖峰問題和可接受的班別記在工作表。再確認現場語言、數位系統和發生未接時的替手，讓到訪者或來電者都有下一步。若要轉督導，準備一份無個資的品質回顧及班表案例。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "興趣｜60 題",
+        "meta": "興趣｜60 題",
+        "tone": "neutral",
+        "title": "何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "purposeHint": "想找到有興趣的活動",
+        "description": "先找想投時間的工作活動，縮窄方向。",
+        "ctaLabel": "查看工作興趣"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式｜94 題",
+        "meta": "工作方式｜94 題",
+        "tone": "accent",
+        "title": "職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "purposeHint": "在意環境與工時",
+        "description": "將工作方式和實際職缺條件並排。",
+        "ctaLabel": "對照工作方式"
+      },
+      {
+        "id": "compare",
+        "badge": "任選兩職業",
+        "meta": "任選兩職業",
+        "tone": "roleA",
+        "title": "職業對照工具",
+        "href": "/zh-TW/career/compare",
+        "purposeHint": "搜尋時看見另一種職務",
+        "description": "另選兩個職業查各自的工作產出。",
+        "ctaLabel": "另選兩職業"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談及作品",
+        "meta": "面談及作品",
+        "tone": "roleB",
+        "title": "職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet",
+        "purposeHint": "要帶問題去找雇主",
+        "description": "留下面談要問的技能、職缺和查證動作。",
+        "ctaLabel": "填職業探索工作表"
+      }
+    ],
+    "profileLinksLabel": "臺灣繁中職業檔案",
+    "profileLinks": [
+      {
+        "label": "接待與服務臺事務人員職業檔案",
+        "href": "/zh-TW/career/jobs/receptionists-and-information-clerks"
+      },
+      {
+        "label": "總機與話務接線員職業檔案",
+        "href": "/zh-TW/career/jobs/telephone-operators"
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "statistics",
+      "title": "勞動部職類薪資原件",
+      "links": [
+        {
+          "label": "勞動部｜114 年職類別薪資調查報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "調查方法、詳細表及正式附註。"
+        },
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "全時受僱職業細類月薪與全年所得。"
+        },
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式表 18",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435018.ods",
+          "note": "醫療保健業子欄。"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "制度、實務及練習原件",
+      "links": [
+        {
+          "label": "臺北市政府｜1999 話務服務範圍",
+          "href": "https://www.gov.taipei/News_Content.aspx?n=EEC70A4186D4C828&s=55B67D9F0BA0BB8E",
+          "note": "諮詢、轉接、陳情、派工的服務分類。"
+        },
+        {
+          "label": "臺北市政府｜1999 市民智慧客服資料告知",
+          "href": "https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&s=8F00069C328C305B",
+          "note": "特定服務的個資告知、錄音類別及使用。"
+        },
+        {
+          "label": "台灣就業通｜櫃檯行政總機職缺",
+          "href": "https://job.taiwanjobs.gov.tw/internet/index/JobDetail.aspx?EMPLOYER_ID=15652&HIRE_ID=14673759&R2=11",
+          "note": "單一雇主把訪客接待與總機合在同一職務。"
+        },
+        {
+          "label": "故宮南院｜博物館二樓樓層圖",
+          "href": "https://south.npm.gov.tw/Floor.aspx?floor=2",
+          "note": "館內服務設施平面圖及服務台、寄物處、無障礙坡道的具名欄。"
+        },
+        {
+          "label": "故宮南院｜教學資源指南樓層圖",
+          "href": "https://south.npm.gov.tw/Uploads/files/%E5%AE%8C%E6%95%B4%E7%89%88_%E5%9C%8B%E7%AB%8B%E6%95%85%E5%AE%AE%E5%8D%9A%E7%89%A9%E9%99%A2%E5%8D%97%E9%83%A8%E9%99%A2%E5%8D%80%E6%95%99%E5%AD%B8%E8%B3%87%E6%BA%90%E6%8C%87%E5%8D%97.pdf#page=9",
+          "note": "PDF 第 9 頁二樓平面圖，可與博物館二樓館內設施頁交叉回查。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,633 @@
+{
+  "pairId": "medical-and-clinical-laboratory-technologists-vs-medical-scientists-except-epidemiologists",
+  "locale": "zh-TW",
+  "title": "醫事檢驗師 vs 生醫研究人員：你想把一份醫事紀錄核對清楚，還是把一個研究問題回答清楚？",
+  "shortTitle": "醫事檢驗師 vs 生醫研究人員",
+  "description": "比較臺灣醫事檢驗師與生醫研究人員的臨床報告、資料版次、資格、薪資與生涯，另有只用假資料的五分鐘試做。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "同一筆記錄出現兩個日期，醫事檢驗師要知道哪個版本可供照護團隊使用；生醫研究人員要知道改用新版會不會改變統計結果。前者的責任落在可追查的醫事檢驗紀錄，後者落在研究計畫、分析資料及證據解釋。願意守住日常品質並即時交班，先看醫院或醫事檢驗所。喜歡從問題、資料定義一路追到研究限制，先看生醫研究助理、研究員或生技研發。",
+    "roleA": {
+      "badgeTitle": "醫事檢驗師",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "醫事檢驗師、醫檢師、檢驗醫學部、病理檢驗部",
+      "keywords": "醫事檢驗師證書、執業登記、LIS、ISO 15189"
+    },
+    "roleB": {
+      "badgeTitle": "生醫研究人員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "生醫研究助理、研究員、生技研發、計畫助理",
+      "keywords": "人體研究法、IRB、研究計畫、資料版次"
+    },
+    "interviewBoundaryTitle": "拿一筆日常例外問清楚",
+    "interviewBoundaryQuestions": [
+      "報告異動時，我要交什麼紀錄、由誰複核？",
+      "資料版次改動，誰決定可納入研究？我需要提交什麼證據？"
+    ],
+    "riasecBoundaryNote": "何倫碼依本站興趣向量前三項排列，適合拿來探索工作活動。資格、受聘與可獨立承擔的工作另按規定及實際分工確認。"
+  },
+  "topology": {
+    "title": "一份醫事紀錄與一份研究資料如何各自更新",
+    "summary": "醫事端把來源、版次和複核狀態核清楚；研究端只能用獲准取得的資料，把可納入的版本及影響交計畫主持人。接到新版通知也要確認用途與接收權限。",
+    "ariaLabel": "醫事檢驗師與生醫研究人員的分工",
+    "leftZoneTitle": "醫事檢驗師",
+    "leftSteps": [
+      {
+        "title": "確認原始紀錄",
+        "detail": "找識別欄、來源及已核版次"
+      },
+      {
+        "title": "留品質例外",
+        "detail": "記差異、時間和待查狀態"
+      },
+      {
+        "title": "依權限處理",
+        "detail": "送有權複核者和接班窗口"
+      }
+    ],
+    "centerZoneTitle": "交接",
+    "upperBridge": {
+      "title": "送經授權的狀態資訊",
+      "line1": "版次與可用範圍",
+      "line2": "不將研究稿當醫事報告"
+    },
+    "lowerBridge": {
+      "title": "研究回報疑點",
+      "line1": "受影響欄位",
+      "line2": "可用範圍待核"
+    },
+    "rightZoneTitle": "生醫研究人員",
+    "rightSteps": [
+      {
+        "title": "查研究資料用途",
+        "detail": "只在獲准範圍核資料版本"
+      },
+      {
+        "title": "辨分析受影響處",
+        "detail": "比時點、定義及原始數量"
+      },
+      {
+        "title": "交決定與重跑紀錄",
+        "detail": "主持人核定範圍後才更新"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "工作會交出什麼？從八項差異看",
+    "summary": "同一醫院裡也可同時有醫事和研究職。先看成果給哪個人使用、可以多快修正，以及一筆異常能否追溯到來源，再讀職缺的學歷和履歷條件。",
+    "roleAColumn": "醫事檢驗師",
+    "roleBColumn": "生醫研究人員",
+    "expandButtonLabel": "展開三列",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "id": "row-0",
+        "dimension": "每天交付",
+        "roleA": "給檢驗單位交可回頭查的醫事紀錄、品質例外、報告狀態與交接。寫清原始來源及何時複核，後續才知道是資料改了，還是有新版尚未確認。",
+        "roleB": "給研究團隊交研究問題、資料字典、分析或技術備忘。留樣本定義、使用哪版資料與結果的限制；遇到不一致也要記哪些主張不能說。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-1",
+        "dimension": "醫院與研究部門",
+        "roleA": "醫學中心檢驗區按專責及班別安排工作，需核標本資料與結果來源，異常先走品質流程。臨床端如何採用結果由照護團隊依其權責判斷。",
+        "roleB": "醫院研究部門可做轉譯或學術計畫。與臨床合作時先確認目的、可用欄位和版本，再把成組結果交研究主持人及合作團隊核對。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "獨立檢驗與生技研發",
+        "roleA": "醫事檢驗所依法設置及由合資格人員辦理；受聘內容可能兼紀錄、品質稽核和對交接窗口的說明。查實際工作與證據留存。",
+        "roleB": "生技研發可負責資料品質、量測工具評估或公開證據整理。產出服務新的研究問題，成果可能是里程碑報告、資料包、技術說明或論文。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "典型雇主與週期",
+        "roleA": "醫院、醫事檢驗所和其他可依法執業的機構會依服務量、班別及業務安排人力。公開職缺可見不同契約和年資條件，不足以外推固定輪班頻率。",
+        "roleB": "研究機構、大學、醫院計畫或產業可按計畫聘任。開案、資料品質核對、分析及完稿可能跨數月，受聘保障及續聘時間須核對。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "誰核定",
+        "roleA": "醫事檢驗師須依法具資格及執業登記；已登記也不代表可自行超越機構報告分工。個案的檢查與醫療判斷分別由職務負責人處理。",
+        "roleB": "需確認人體研究的適用與倫理審查。研究主持人與審查會各有責任；研究助理可整理材料及提出疑義，資料用途或研究變更按規則處理。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "一線工具與材料",
+        "roleA": "LIS 檢驗資訊系統、受控版次記錄、交班單及 ISO 15189 品質程序。從紙面留來源和權責可看基本功；實際檢驗和放行在有資格的場域。",
+        "roleB": "研究計畫、IRB 文件、資料字典、分析紀錄或 R 表格。資料存在哪裡、取用誰同意、輸出可否分享，要按核准用途及機構政策。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-6",
+        "dimension": "學歷與轉向",
+        "roleA": "從醫事檢驗師的國考應考資格和政府證書查進路，再看執業登記及醫院對帶訓、輪值與工作區的要求。研究學位與醫事證書各證明不同能力。",
+        "roleB": "研究助理、博士後和獨立研究人員可能要求不同學位與成果。轉職可用研究閱讀、資料稽核或版本管理作品，別把特定學位視為所有職缺門檻。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "半夜交班、長時間專注、工作量尖峰與例外回報可能同時發生。若需要規律作息，先看實際班表及代理制度，確認值勤和責任是否配套。",
+        "roleB": "資料錯誤或結果不如預期時可能重做很久，回饋週期和計畫續聘也不確定。若只想執行固定流程，面試查有多少資料判讀與自主研析。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同一筆去識別追蹤紀錄有兩個日期，誰先改？",
+    "summary": "情境模擬：品質窗口在交接前看到兩版附件。研究端先把差異留成版本問題，醫事端另外遵循受控紀錄更正。",
+    "triggerLabel": "同一識別碼有兩版日期：",
+    "triggerBody": "模擬資料只保留碼號、版次、紀錄日期。一份來自已確認的醫事端摘要；另一份是待複核匯出稿。兩者不能直接互相覆蓋。",
+    "triggerCaveat": "題目不含個資、檢體、結果判讀或診療資訊。真實醫事及研究資料須由受權人員在指定範圍處理。",
+    "rows": [
+      {
+        "stage": "查醫事記錄狀態",
+        "roleLabel": "醫事檢驗師",
+        "tone": "roleA",
+        "verifiedFacts": "可看兩版匯出來源、日期及確認狀態。",
+        "openGaps": "新版差異尚未找到受控原始佐證。",
+        "actionAndApproval": "醫事檢驗師留差異，送機構授權覆核者。採用版等正式確認更新。"
+      },
+      {
+        "stage": "查研究資料用途",
+        "roleLabel": "生醫研究人員",
+        "tone": "roleB",
+        "verifiedFacts": "研究用資料清冊可找到原先的受控版本。",
+        "openGaps": "無法從副本判定新版可直接使用，也不知道摘要有多少列受影響。",
+        "actionAndApproval": "研究人員標記範圍和擬查欄位，交主持人及資料管理人處理。"
+      },
+      {
+        "stage": "驗收各自輸出",
+        "roleLabel": "醫事覆核者與研究主持人",
+        "tone": "roleA",
+        "verifiedFacts": "同一識別碼已標不同版次，各自有可查窗口。",
+        "openGaps": "原件和可用資料仍待權責人回覆。",
+        "actionAndApproval": "醫事權責人確認可用紀錄，研究主持人確認資料用途及重跑指示；承辦留兩條獨立紀錄。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "何時能交給接班的人？",
+    "recoveryAcceptanceCriteria": "醫事端留版次、權責者及核對結果。研究端留使用許可、最終資料版和變動對輸出的影響。兩邊都能回原始紀錄查變動，未知先留待確認。",
+    "defenseLayerNote": "將有權更正醫事紀錄、獲准取用研究資料、能核定分析這三件事寫成獨立欄位。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資背景及法定資格",
+    "summary": "檢驗和研究各有不同統計名稱。報告發布列只可觀察群體，還要查薪酬、班表與受聘條件。",
+    "salaryHeading": "用詳細表查相關職類，再比書面保障",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3「醫學及病理檢驗人員」列 114 年 7 月平均經常性薪資新臺幣 51,378 元、113 年全年在職者平均薪資所得 77.1 萬元；表 18 醫療保健業欄相同金額，但人數 10,263 和全體 10,270 不同。「生命科學及生物科技專業人員（含生態環境）」表 3 為 62,095 元、85.5 萬，表 15 專業科學及技術服務業為 66,213 元、91.8 萬。各表同期同市場的特定全時受僱者，兩列是相關發布職類，不可相減成此兩個精確職稱的差額；公開調查也排除小學以上公私立學校等。\n\n醫檢師受聘先分本薪、固定津貼、夜班輪班、加班及醫院考核。臺大醫院曾有以小時計薪的專案職，這一類應另核書面保證工時，不用全時統計直接套。研究職看基本月薪、計畫聘期、研究或專案獎金，確認計畫展延時是否付薪。企業研發也可能按職務或成果決定績效，按人事條件核實。\n\n用同城同資歷且責任接近的聘用條件計保證年額，固定給付各自乘保證月數；再列夜班或值勤、獎金發放與計畫到期後空窗。要比較長期學習，另記什麼時候可負責例外覆核或一段研究資料。",
+    "certs": [
+      {
+        "name": "醫事檢驗師證書與執業登記",
+        "officialScope": "依法通過醫事檢驗師考試並領有證書，實際執業依執業所在地主管機關登記及執業執照辦理。",
+        "workplaceBoundary": "依法製作檢驗結果紀錄、出具報告並簽名或蓋章；機構執業、臨床分工和報告處理仍各有權限。ISO 15189 是實驗室認證，不是個人執業證。",
+        "verificationTips": "先查考選部應考與衛福主管機關登記，再核雇主工作區及帶訓。",
+        "officialLinks": [
+          {
+            "label": "醫事檢驗師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020090"
+          },
+          {
+            "label": "專技高考醫事人員考試規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=R0040044"
+          },
+          {
+            "label": "醫療機構設置標準",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020025"
+          },
+          {
+            "label": "TAF 醫學實驗室 ISO 15189 認證",
+            "href": "https://www.taftw.org.tw/applyCert/field/iso15189MedLab/"
+          }
+        ]
+      },
+      {
+        "name": "人體研究倫理及聘任",
+        "officialScope": "適用人體研究法的計畫查審查與研究對象同意，主管機關公告的例外另核。中研院公開徵聘依學歷、計畫及任務列條件。",
+        "workplaceBoundary": "受聘為研究人員不等於可用任意病歷或資料，也不授權醫事執業。",
+        "verificationTips": "核學位、主持人、IRB 及實際資料使用流程。",
+        "officialLinks": [
+          {
+            "label": "人體研究法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020176"
+          },
+          {
+            "label": "中研院生物醫學科學研究所用人樣本",
+            "href": "https://www.sinica.edu.tw/tw/recruitment_content/53/12010"
+          },
+          {
+            "label": "衛福部資料科學中心申請資格與文件",
+            "href": "https://dep.mohw.gov.tw/DOS/cp-5146-59303-113.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "比較聘書前核四件事",
+    "interviewChecklistQuestions": [
+      {
+        "label": "班表",
+        "question": "是完班交接還是有夜間值勤，誰承接未結事項？"
+      },
+      {
+        "label": "臨床授權",
+        "question": "新人可做哪些品質紀錄，何時連到報告覆核？"
+      },
+      {
+        "label": "研究聘任",
+        "question": "契約和經費到什麼時候，有無研究材料取用的訓練？"
+      },
+      {
+        "label": "定級",
+        "question": "可否逐步主責資料或品質，不只執行文書？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "想做品質核對，還是想追研究問題？",
+    "summary": "技能與條件分開勾，不將勾選合成能力分數。",
+    "skillsHeading": "技能｜你想做好哪種交付？",
+    "skillsOptions": [
+      {
+        "id": "skills-0",
+        "track": "roleA",
+        "label": "辨版本狀態",
+        "summary": "找原版和更正版來源，能回原本的狀態及覆核。",
+        "interviewQuestions": [
+          "請介紹一個去識別例外怎麼交班。"
+        ]
+      },
+      {
+        "id": "skills-1",
+        "track": "roleA",
+        "label": "清楚寫品質例外",
+        "summary": "把差異和影響欄位，連到有權接手的人。",
+        "interviewQuestions": [
+          "預計多久能做獨立初核？"
+        ]
+      },
+      {
+        "id": "skills-2",
+        "track": "roleB",
+        "label": "寫資料字典",
+        "summary": "以一行講明欄位、來源及哪些值要空著。",
+        "interviewQuestions": [
+          "助理何時可設計資料欄位？"
+        ]
+      },
+      {
+        "id": "skills-3",
+        "track": "roleB",
+        "label": "為結論留反例",
+        "summary": "找到可能改變結論的證據，列出未知。",
+        "interviewQuestions": [
+          "研究遇到版本差異如何暫停解讀？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜哪些安排做得久？",
+    "conditionsOptions": [
+      {
+        "id": "terms-0",
+        "track": "roleA",
+        "label": "接受輪班及時效",
+        "summary": "有例外須即時傳訊並交下一班。",
+        "interviewQuestions": [
+          "有幾種班別和補休方式？"
+        ]
+      },
+      {
+        "id": "terms-1",
+        "track": "roleA",
+        "label": "接受反覆對檔",
+        "summary": "同一紀錄多版要重核。",
+        "interviewQuestions": [
+          "班內做品質稽核占哪些時間？"
+        ]
+      },
+      {
+        "id": "terms-2",
+        "track": "roleB",
+        "label": "面對計畫空窗",
+        "summary": "續聘與經費有不同時程。",
+        "interviewQuestions": [
+          "幾月會確定是否可續？"
+        ]
+      },
+      {
+        "id": "terms-3",
+        "track": "roleB",
+        "label": "可在研究限制下重做",
+        "summary": "結果未定可能多次改分析稿。",
+        "interviewQuestions": [
+          "團隊怎麼定每階段目標？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "報告異動時，我要交什麼紀錄、由誰複核？",
+      "資料版次改動，誰決定可納入研究？我需要提交什麼證據？"
+    ],
+    "crossTrackNote": "想從醫事轉研究，先做一頁公開材料的版本比較，再用另一頁說明服務記錄和研究用資料的不同用途。",
+    "offlinePrintHint": "列印後在技能與條件各圈一項。去面試前，寫下希望誰用哪份紀錄回答。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜哪一版可以接班？",
+    "summary": "選醫事文件或研究資料一軌，寫四行。公開原件提供品質及倫理分工；以下碼號、日期、版次及人物是情境模擬。只在紙面查資料，不接觸檢體或真實病歷。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開原件：",
+    "publicLinks": [
+      {
+        "label": "TAF 醫學實驗室 ISO 15189 認證",
+        "href": "https://www.taftw.org.tw/applyCert/field/iso15189MedLab/"
+      },
+      {
+        "label": "人體研究法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020176"
+      }
+    ],
+    "factSummaryHeading": "可離線重做的題面：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：代碼甲七，檔案一版記八月十二日，二版記八月十三日。一版已有覆核，是現用基準。二版僅有匯出紀錄，沒有原始變更證據。"
+      },
+      {
+        "text": "醫事卡：你整理差異便條，由醫事品質主管確認原始業務紀錄。尚無核定更正；供接班的醫事欄仍以一版為準。"
+      },
+      {
+        "text": "研究卡：核准清冊只列一版。假設摘要有二十四列，其中三列依甲七的日期彙整；二版用途及範圍待主持人與資料管理人確認。"
+      }
+    ],
+    "rubricTitle": "展開核對條件及雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌。兩個共用點加上所選軌兩點，四點都能在便條找到才完成。",
+    "rubricItems": [
+      "共用：寫甲七、一版八月十二、二版八月十三。",
+      "共用：一版已核，二版無原始變更證據。",
+      "A軌：保留一版，二版標待複核。",
+      "A軌：送醫事品質主管查原始業務紀錄，不更正。",
+      "B軌：二十四列中三列受影響，清冊仍一版。",
+      "B軌：主持人與資料管理人確認用途，暫不重跑。"
+    ],
+    "taskA": {
+      "title": "A軌｜寫品質便條",
+      "instruction": "列代碼日期、版次狀態、還缺哪一種證據及誰接手。說明目前基準。"
+    },
+    "sampleAnswerALabel": "A軌樣答：",
+    "sampleAnswerA": "甲七的一版是八月十二，已有覆核；二版是八月十三，只有匯出，目前無原始變更證據。接班欄保留一版，將二版差異標待複核，請醫事品質主管查原始業務紀錄。兩份版本先留可查狀態，沒有核定更正前，原醫事欄維持現狀。",
+    "taskB": {
+      "title": "B軌｜寫資料使用便條",
+      "instruction": "列共同資訊，再寫哪些列受影響、可使用版次、誰核用途及可否重跑。"
+    },
+    "sampleAnswerBLabel": "B軌樣答：",
+    "sampleAnswerB": "甲七一版八月十二日已覆核，二版記八月十三日，欠原始變更證據。清冊許可仍是一版，摘要二十四列中有三列依甲七日期彙整。先標這三列待核，交主持人與資料管理人確認二版用途及範圍；先保留舊輸出與目前摘要版次，暫不重跑。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週紙面作品｜品質交班或研究資料治理",
+    "summary": "用可公開引用的制度和假的去識別紀錄。每週註明資料版本與角色，只做文書練習。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "醫事檢驗師",
+        "badge": "醫事檢驗師",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "用醫檢師法做一頁證書、登記與機構授權表，三欄各寫可回查的位置。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "用 TAF 認證說明做一張品質文件索引，標認證對象、有效範圍與待覆核欄。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "讀衛福部醫療機構規範和公開徵才，做一份受控文件交班樣稿，三筆異常各有日期與接手人。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "做模擬變更備忘。合併公開制度及自訂版本資料，解釋何種狀態才可送正式覆核。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "生醫研究人員",
+        "badge": "生醫研究人員",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "讀一份生醫公開徵聘，整理研究助理、主持人、資料管理三個角色各交什麼。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "用人體研究法寫一頁審查與同意判讀卡，明記何時詢問主持人、何時交適用審查。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "讀衛福部資料申請頁，做假設使用清單，列研究機構、文件及用途限制。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "用一頁公開彙整及假版次表寫可重跑備忘，留原版、欄位和須重新檢查的範圍。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "把比較變成一個下一步",
+    "summary": "依目前階段選一個工具，將工作偏好或面試問題寫清楚。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫職業興趣測試 60 題",
+        "tone": "accent",
+        "title": "先整理想多做的活動",
+        "description": "先辨喜歡長期研究、整理資料還是穩定的品質責任。",
+        "purposeHint": "還在探索時使用",
+        "ctaLabel": "開始興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對工作方式與條件",
+        "description": "查輪班、研究空窗、責任與工作節奏等條件。",
+        "purposeHint": "有方向但還想理解日常時使用",
+        "ctaLabel": "開始職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "兩個候選",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換一組職業來比",
+        "description": "改比醫檢師與醫院研究助理，或生技研發和品質管理。",
+        "purposeHint": "已有另一組選擇時使用",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試提醒",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "記下想核的證據",
+        "description": "記下要看的品質例外或資料字典。",
+        "purposeHint": "準備面試或轉職時使用",
+        "ctaLabel": "打開探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "醫事檢驗師職業檔案",
+        "href": "/zh-TW/career/jobs/medical-and-clinical-laboratory-technologists"
+      },
+      {
+        "label": "生醫研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/medical-scientists-except-epidemiologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "醫院研究助理和醫事檢驗師的工作會重疊嗎？",
+      "answer": "可一起做品質相關的研究，但一份醫事報告與一份研究摘要有不同用途。問這份職缺要接正式醫事流程、計畫資料，或兩者的協作。"
+    },
+    {
+      "id": "qualification",
+      "question": "生醫碩士可以直接做醫事檢驗師嗎？",
+      "answer": "要先查法定應考資格。考試及領醫事檢驗師證書後，仍須辦理執業登記及依機構授權工作。學位可證明訓練，不能取代證書。"
+    },
+    {
+      "id": "authority",
+      "question": "研究助理可以自行修正醫事欄位嗎？",
+      "answer": "先保留兩版及來源，把疑點交有權修訂的醫事端；研究工作可標記差異及擬分析影響。確認使用範圍及研究計畫後，再更新獲准的副本。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "醫檢師和研究人員怎麼比薪酬？",
+      "answer": "先分本薪、固定津貼、班別與加班，再列研究聘期、獎金及契約空窗，固浮按書面。定級看能否核品質例外、獨立完成資料模組，或證照是否列加給。只登錄、轉貼或照清單複製的職務，查能否進核心。最後同城同層級換成年保障額、實際工時和達標獎金，夜班與聘期另比。"
+    },
+    {
+      "id": "workday",
+      "question": "研究職是不是都比醫事檢驗師少輪班？",
+      "answer": "看計畫與醫院的真實安排。研究可能長時間等資料、趕報告或配合團隊時間；醫事端可分日班與輪值。核實班表與每種工作的代理人。"
+    },
+    {
+      "id": "transition",
+      "question": "醫事品質能力能轉研究嗎？",
+      "answer": "可轉用版控、原始佐證、例外和責任追查。另要補研究問題、資料可用範圍及分析限制。作品用公開資料與紙面紀錄，把兩種成果分開。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年報表工具或 AI 能完成品質覆核嗎？",
+      "answer": "Power Query 可整理重複的轉換、標欄位差異，R 可留可重跑分析。只有有權的人能採用醫事版次、核可研究資料與解釋。輸出要回原資料及規則驗證，敏感資料不得送入未授權工具。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "臺灣正式薪資資料",
+      "links": [
+        {
+          "label": "勞動部詳細表 3｜正式報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部詳細表 3｜正式報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=32"
+        },
+        {
+          "label": "勞動部詳細表 15｜正式報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=136"
+        },
+        {
+          "label": "勞動部詳細表 18｜正式報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=165"
+        }
+      ]
+    },
+    {
+      "id": "clinical",
+      "title": "醫事執業與品質認證",
+      "links": [
+        {
+          "label": "醫事檢驗師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020090"
+        },
+        {
+          "label": "專技高考醫事人員考試規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=R0040044"
+        },
+        {
+          "label": "醫療機構設置標準",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020025"
+        },
+        {
+          "label": "TAF 醫學實驗室 ISO 15189 認證",
+          "href": "https://www.taftw.org.tw/applyCert/field/iso15189MedLab/"
+        },
+        {
+          "label": "臺大醫院檢驗醫學部專案醫檢師聘用樣本",
+          "href": "https://www.ntuh.gov.tw/ckfinder_file/ntuh/files/20251031%E6%AA%A2%E9%A9%97%E9%86%AB%E5%AD%B8%E9%83%A8_%E5%B0%88%E6%A1%88%E9%86%AB%E4%BA%8B%E8%BC%94%E5%8A%A9%E5%93%A1%28%E9%86%AB%E4%BA%8B%E6%AA%A2%E9%A9%97%E5%B8%AB%29%281%29.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "title": "人體研究與研究聘任",
+      "links": [
+        {
+          "label": "人體研究法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020176"
+        },
+        {
+          "label": "衛福部資料科學中心申請資格與文件",
+          "href": "https://dep.mohw.gov.tw/DOS/cp-5146-59303-113.html"
+        },
+        {
+          "label": "中研院生物醫學科學研究所用人樣本",
+          "href": "https://www.sinica.edu.tw/tw/recruitment_content/53/12010"
+        },
+        {
+          "label": "中研院生物醫學科學研究所工作機會",
+          "href": "https://www.ibms.sinica.edu.tw/ch/job/jobs.html"
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "title": "資料工具原廠文件",
+      "links": [
+        {
+          "label": "Microsoft Power Query 原廠文件",
+          "href": "https://learn.microsoft.com/zh-tw/power-query/power-query-what-is-power-query"
+        },
+        {
+          "label": "R 原廠手冊",
+          "href": "https://cran.r-project.org/doc/manuals/r-release/R-intro.html"
+        }
+      ]
+    }
+  ]
+}

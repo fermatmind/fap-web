@@ -1,0 +1,551 @@
+{
+  "pairId": "craft-artists-vs-fabric-and-apparel-patternmakers",
+  "locale": "zh-TW",
+  "title": "工藝創作者 vs 服裝打版師：披肩背面紀錄沒收到，L 碼版件也待補",
+  "shortTitle": "工藝創作者 vs 服裝打版師",
+  "description": "比較工藝創作與服裝打版的日常交付、樣件改版、受雇與接案薪資。用披肩資料卡找展示與試穿的缺件。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "第四版披肩卡的 S2 正面色票已核，截至內審尚未收到背面紀錄；P3 只見 M 碼三張版片標，L 碼資料未收到。工藝創作者交材料說明與可展示樣件。服裝打版師交尺碼版件、版次和試穿待確認事項。",
+    "roleA": {
+      "badgeTitle": "工藝創作者",
+      "riasecLabel": "何倫 ARE",
+      "aliases": "手工藝、纖維工藝",
+      "keywords": "樣料、材質卡、展示範圍"
+    },
+    "roleB": {
+      "badgeTitle": "服裝打版師",
+      "riasecLabel": "何倫 RAC",
+      "aliases": "紙樣師、服飾打版",
+      "keywords": "版片索引、尺寸版次、試穿"
+    },
+    "interviewBoundaryTitle": "你要守作品要呈現的範圍，還是版件要齊的範圍",
+    "interviewBoundaryQuestions": [
+      "可否主責材質差異與展示用途？",
+      "我會接到試穿記錄及修版決定，還是只輸入紙樣資料？"
+    ],
+    "riasecBoundaryNote": "工藝創作者何倫前三藝術、實作、企業，獨立簡碼 AR。打版師前三實作、藝術、事務，簡碼 RAC。比例不替任何人決定是否需要特定訓練。"
+  },
+  "topology": {
+    "title": "披肩同一件，工作底稿各留足下一手所需",
+    "summary": "作品一邊要記樣料、可用圖像與差異，另一邊要為同款多尺寸保留版號和待改。接手者應能指出手上的同款資料屬哪次批准。",
+    "ariaLabel": "左為工藝樣料及展示，右為服裝版件與試穿，中間是同款資料卡。",
+    "leftZoneTitle": "工藝留材質及展示範圍",
+    "leftSteps": [
+      {
+        "title": "標樣料",
+        "detail": "用代號記材質來源、顏色、作品尺寸及當次可看到的面。"
+      },
+      {
+        "title": "保留手作變化",
+        "detail": "把能接受的自然差異、尚未確認的背面及會影響呈現的缺件分別寫清。"
+      },
+      {
+        "title": "交內部展示稿",
+        "detail": "工藝責任人確認文圖及樣料版本。對外用圖權利、展品可交付與作品視覺各自另核。"
+      }
+    ],
+    "centerZoneTitle": "披肩資料卡一處改動，兩邊各標用途",
+    "upperBridge": {
+      "title": "工藝端",
+      "line1": "材質及樣件",
+      "line2": "已核面和待補面分欄"
+    },
+    "lowerBridge": {
+      "title": "打版端",
+      "line1": "版件及尺寸",
+      "line2": "缺尺碼保留明確待交"
+    },
+    "rightZoneTitle": "打版留尺碼及版件",
+    "rightSteps": [
+      {
+        "title": "先核款號與尺碼",
+        "detail": "為紙樣和資料表標款號、尺寸碼、版號與對應的樣衣，讓別人能追到下一輪版本。"
+      },
+      {
+        "title": "接試穿紀錄",
+        "detail": "收設計確認的修改需求與試穿意見，指出哪個尺碼缺件、需再審或有改版。"
+      },
+      {
+        "title": "交給對口試看",
+        "detail": "打版責任人覆核版本與清單，量產、試穿和呈樣需另按各方決定。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "做展示用的樣料卡，或可交接的版片清單",
+    "summary": "先看前五列的工作物、原件、工具、核可與對口。展開 2 列看入行與實際工作代價。",
+    "roleAColumn": "工藝創作者",
+    "roleBColumn": "服裝打版師",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合入行與工作代價",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "日常交付物",
+        "roleA": "作品集用作品照、材料卡和尺寸紀錄交代展示與日後是否可重作，同款小批應說明哪些差是作品特徵。",
+        "roleB": "交款式、紙樣版片及尺寸清單與改版紀錄。設計與樣衣人員知道任何待改指的是哪個版次。",
+        "defaultVisible": true
+      },
+      {
+        "id": "proof",
+        "dimension": "什麼算有證據",
+        "roleA": "需要樣料本身或已由責任人辨識的照片、材料來源、尺寸及可展示用途。色票核過仍可有尚未核的面。",
+        "roleB": "紙樣版片索引要能對回款號、尺碼、試穿和修版資料。拿到一個尺寸即使件數無誤，也不能補推其他尺碼。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "工作工具",
+        "roleA": "材質卡、作品圖、樣料編號與作品清單，用相簿或試算表讓場所及合作方查辨識欄。",
+        "roleB": "紙樣表或服裝電腦打版系統管理版片、款號及尺碼；用試穿紀錄和版本對照單查決定已傳到哪一步。",
+        "defaultVisible": true
+      },
+      {
+        "id": "limits",
+        "dimension": "誰准用及簽署",
+        "roleA": "創作端可提作品外觀及材質註記。委託方後續展示或攝影使用視契約授權及交件條件，先問批准人。",
+        "roleB": "打版端可提紙樣與樣衣待改，試穿適合與否要有回饋給設計、技術或品牌責任人。工廠排程及放行另有責任。",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "通常交給誰",
+        "roleA": "與委託者、展務、材料提供者及作品攝影合作。若材料來源待證，應問持有原料紀錄的人。",
+        "roleB": "與設計、樣衣、商品及生產窗口合作，遇尺碼缺件先找業務指定的打版負責人，別讓下游以稿件猜尺寸。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行與作品",
+        "roleA": "可從工藝型錄的材質、作品說明與尺寸欄整理作品提案。作品評估、品牌聘用和實際接案各有門檻。",
+        "roleB": "勞動部公開職訓核定曾有流行服裝打版班，報名條件及技能檢定為各方案自訂。用含款碼、版次及待改的作品表談雇主需求。",
+        "defaultVisible": false
+      },
+      {
+        "id": "pressure",
+        "dimension": "工時與工作代價",
+        "roleA": "小量案仍需打樣、溝通及展示交接，試作報廢或作品展後退回容易增加工時。問改稿、包裝和運送由誰擔負。",
+        "roleB": "多尺碼及樣衣回饋常帶來反覆修訂，旺季急件可能和別款撞期。面談先問退件、尺寸漏標和週末支援的責任及時數。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "第四版披肩資料卡，兩處缺件留待核",
+    "summary": "用一份披肩資料卡交展務與打版，兩位主管各核自己要交的頁。",
+    "triggerLabel": "第四版樣件對照：",
+    "triggerBody": "S2 正面色票已核，截至內審尚未收到背面紀錄；P3 的 M 碼有三張版片標，L 碼尚未收到，試穿未知。",
+    "triggerCaveat": "工藝主責核 A，展務文管依核可登錄；版房主管核 B，打版助理依核可登錄。這次只交內部，對外展示、試穿與量產未准。",
+    "rows": [
+      {
+        "stage": "核 S2 的正面",
+        "roleLabel": "工藝創作者",
+        "tone": "roleA",
+        "verifiedFacts": "S2 可註記正面色票已核。",
+        "openGaps": "截至內審尚未收到背面紀錄，請樣料持有人補。",
+        "actionAndApproval": "工藝主責核內稿，展務文管依核可登錄。"
+      },
+      {
+        "stage": "清點 P3 的版片資料",
+        "roleLabel": "服裝打版師",
+        "tone": "roleB",
+        "verifiedFacts": "P3 的 M 碼有三張版片標。",
+        "openGaps": "L 碼待版件交付人補；試穿無資料。",
+        "actionAndApproval": "版房主管核內件，打版助理依核可登錄。"
+      },
+      {
+        "stage": "確認本次用途",
+        "roleLabel": "服裝打版師",
+        "tone": "roleB",
+        "verifiedFacts": "第四版是內部資料。",
+        "openGaps": "外展、試穿及量產仍待正式核可。",
+        "actionAndApproval": "下一版要交前查原件與批准人。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "讓接手人辨別色票、版片及批准狀態",
+    "recoveryAcceptanceCriteria": "檔上應可指向 S2 或 P3、可引用的部分、缺件人和誰核哪個用途。原狀留存直到另有記錄。",
+    "defenseLayerNote": "正面註記、版次及試穿不能互做證明。"
+  },
+  "payAndCerts": {
+    "title": "分受雇薪資、工藝接案與打版加給",
+    "summary": "工藝工作室可能以件成交，品牌或工廠打版則常依聘用條件與版型責任計薪。兩軌的保障、請假及材料成本分開核。",
+    "salaryHeading": "服飾打樣與手工藝均為公開職類",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本以 114 年 7 月底在職的全時受僱員工計算 7 月平均經常性薪資。表 3 各種材質手工藝人員平均新臺幣 32,243 元，服飾打樣人員平均 37,445 元。表 5 成衣及服飾品製造業服飾打樣平均 35,312 元，同業別的手工藝列樣本數少而未公布。這是寬職類的平均，不能相減當作同縣市工藝創作者與專職打版師的薪差。調查排除金門、連江、公共行政業、國防部所屬軍事機關工廠、免辦工商登記的團體福利社或消費合作社、學校實習場所、救濟機關習藝所與監獄人犯作業場所等，也不含部分工時、無酬家屬、自營作業者及未支薪雇主。\n\n工藝受雇問固定月薪、材料津貼及作品成交獎金；按件接案另問訂金、版權、運送、試作失敗和改稿次數。打版問固定薪、技能津貼、同款多尺寸責任、急件、季節獎金及加班。試穿支援的時數要問是誰安排。\n\n合訂本另外公布 113 年全年均在職的全時受僱員工平均全年薪資所得，是薪資扣繳憑單上的給付總額與法定不計入薪資課稅的退撫提撥金額之和；兩項統計的期間與在職條件不同。同縣市、職級及聘僱方式比書面固定薪和保證津貼，把達標收入和主管同意的額外給付另列。接案同條件估一季能接案時間、改版無酬和材料成本，與正式全時薪不可直接互換。",
+    "certs": [
+      {
+        "name": "工藝作品接案、授權與展示",
+        "officialScope": "工藝中心型錄的公開材質、尺寸及說明可作作品資料框架。委託創作相關著作權與後續使用依《著作權法》及約定辨認。",
+        "workplaceBoundary": "商業攝影、作品圖像、銷售和重製可能由不同一方決定。協助展務整理說明不會直接取得這些授權。",
+        "verificationTips": "把可公開面與材料來源另寫清楚，面談確認能否放入個人作品集。",
+        "officialLinks": [
+          {
+            "label": "臺灣工藝型錄纖維作品",
+            "href": "https://twc.ntcri.gov.tw/WorksInfo.aspx?n=47&workssn=1771",
+            "note": "看公開作品說明中的材質及尺寸。"
+          },
+          {
+            "label": "著作權法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017",
+            "note": "第 11、12、37 條，受聘或出資聘人及授權。"
+          }
+        ]
+      },
+      {
+        "name": "女裝技術士是具名技能檢定",
+        "officialScope": "技能檢定中心公告女裝職類甲、乙、丙級應檢參考資料。應檢資格仍看當期簡章，檢定與雇主聘用各自適用。",
+        "workplaceBoundary": "一般打版職的學經歷、產業軟體與版責由職缺訂；企業可另有樣衣覆核與量產放行。",
+        "verificationTips": "如果寫證照佳，問雇主想證明版型量能、試穿修正或某類服裝責任。",
+        "officialLinks": [
+          {
+            "label": "技能檢定中心女裝職類",
+            "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&s=88342B9088AF5492&sms=DD855C7DF840A224",
+            "note": "公開甲、乙、丙級術科測試應檢參考資料；試做只借文件分級和版本概念。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "怎麼知道雇主真正要你交什麼",
+    "interviewChecklistQuestions": [
+      {
+        "label": "接案",
+        "question": "材料耗損和第二輪改稿怎麼算？"
+      },
+      {
+        "label": "版本",
+        "question": "誰可核樣衣及版次，交到哪個部門後算完成？"
+      },
+      {
+        "label": "工時",
+        "question": "旺季通常多出哪些臨時出勤？"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜第四版披肩卡要交誰",
+    "summary": "選一邊，寫對方能從紙上看懂的樣料或版件紀錄。紙面只有題內資料。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "看看公開格式：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "臺灣工藝型錄纖維作品",
+        "href": "https://twc.ntcri.gov.tw/WorksInfo.aspx?n=47&workssn=1771",
+        "note": "看公開作品說明中的材質及尺寸。"
+      },
+      {
+        "label": "技能檢定中心女裝職類",
+        "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&s=88342B9088AF5492&sms=DD855C7DF840A224",
+        "note": "公開甲、乙、丙級術科測試應檢參考資料；試做只借文件分級和版本概念。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "同一張第四版披肩卡。A 樣料 S2 正面色票已核，截至內審尚未收到背面紀錄，樣料持有人可補。B 版 P3 的 M 碼有三張版片標，L 碼資料未收到，版件交付人可補；試穿狀態未知。工藝主責核 A 內稿，展務文管依核可登錄；版房主管核 B 內件，打版助理依核可登錄。對外展示、試穿與量產均未准。",
+    "taskA": {
+      "title": "A 軌｜寫色票和展示註記",
+      "instruction": "留下一句能用到哪個面、背面找誰，以及內部簽核欄。"
+    },
+    "taskB": {
+      "title": "B 軌｜填紙樣缺件",
+      "instruction": "寫 P3 可確認的尺碼及張數，附缺件人及試穿狀態。"
+    },
+    "rubricTitle": "共用加本軌四格",
+    "rubricHeading": "打開樣答之前先核",
+    "rubricPassRule": "可只做一軌，兩條共用與該軌兩條均要滿足。",
+    "rubricItems": [
+      "共用：第四版僅內審，對外展示、試穿與量產未准。",
+      "共用：各軌具名主管先核，指定人依核可登錄。",
+      "A軌：S2 正面色票已核，可作內稿正面註記。",
+      "A軌：截至內審尚未收到背面紀錄，向樣料持有人補。",
+      "B軌：P3 的 M 碼已列三張版片標。",
+      "B軌：L 碼缺，由版件交付人補，試穿仍未知。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "第四版披肩卡保留 S2 正面色票已核，只進內部展示稿正面的註記。截至內審尚未收到背面紀錄，我留待補並找樣料持有人，待回件再請工藝主責看。這輪由工藝主責核內稿，展務文管依核可登錄。我會讓下手看見第四版只供內部，對外展示、試穿及量產均未准。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "我先擬第四版披肩卡的 P3 內稿，列 M 碼三張版片標。L 碼資料未收到，請版件交付人補，試穿欄寫未知，並把 M 碼版片清單和 L 碼待件分欄。版房主管核內部版件資料後，再由打版助理依核可登錄。這輪不動對外展示、試穿或量產的狀態，三項仍未獲准。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週用同一披肩完成自己的交接作品",
+    "summary": "公開型錄和技能公告可閱；所有欄位、樣料與紙樣版號取題內或自己設定，不用收集實物。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "工藝創作者",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "看臺灣工藝型錄纖維作品的材質與尺寸欄。離線把 S2 抄成樣料、正面已核、背面待件和履責人四欄。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "取型錄作品說明作版面參考，附合成作品的表面、材質、圖像與未核範圍，不照抄作品圖文。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀《著作權法》受聘或委託創作及授權的相關條文。用題內無對外核可的事實列內稿和公開兩用途，另留圖像使用同意。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交自己的正面說明和背面待補卡。請同學只憑材料、版本和圖像狀態，指出目前看得到哪面及缺哪張紀錄。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "服裝打版師",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "看技能檢定中心女裝職類的多級參考資料；離線直接用 P3 的 M 碼三張版片標及 L 碼待補做索引。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "看勞動部職訓公告的流行服裝打版班名，分開訓練資訊與你自己設定的尺碼文件。把日期、版本、缺件人加到題內索引。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "以檢定公告上各級資料分版為例，紙上另開新版，列 L 碼和試穿未知，設一欄版房主管確認。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交一張版片標與待回版清單，請同學找出 M 可查、L 無資料與試穿未知；不寫製造方法。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "面談帶展示資料或版件變更底稿",
+    "summary": "試做同一件披肩時，你可能只喜歡解一側的缺件。問雇主每天實際退回哪些資料。",
+    "skillsHeading": "目前能交",
+    "skillsOptions": [
+      {
+        "id": "spec",
+        "track": "roleA",
+        "label": "說明作品材質和可用範圍",
+        "summary": "在一頁附材質、尺寸、圖像和使用限制。",
+        "interviewQuestions": [
+          "作品照能否放在個人作品集？"
+        ]
+      },
+      {
+        "id": "record",
+        "track": "roleA",
+        "label": "交待件卡",
+        "summary": "寫出哪面、哪版還待拿紀錄。",
+        "interviewQuestions": [
+          "樣料差異由誰核？"
+        ]
+      },
+      {
+        "id": "trim",
+        "track": "roleB",
+        "label": "清點紙樣代號",
+        "summary": "同款異碼可定位版號和缺件。",
+        "interviewQuestions": [
+          "部門會給我查用試穿回饋嗎？"
+        ]
+      },
+      {
+        "id": "rev",
+        "track": "roleB",
+        "label": "整理一輪改版",
+        "summary": "用清單回對交片及聯絡版件交付人。",
+        "interviewQuestions": [
+          "能提出修版且看到後續紀錄嗎？"
+        ]
+      }
+    ],
+    "conditionsHeading": "先核你的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "cost",
+        "track": "roleA",
+        "label": "重作與送件的成本能議",
+        "summary": "弄清材料、改稿和運送歸誰。",
+        "interviewQuestions": [
+          "初稿之後額外試作怎麼算給付？"
+        ]
+      },
+      {
+        "id": "rush",
+        "track": "roleB",
+        "label": "急件有覆核人",
+        "summary": "同週多款時問優先序與許可。",
+        "interviewQuestions": [
+          "樣件退回至我之後誰決定先處理哪一件？"
+        ]
+      },
+      {
+        "id": "rate",
+        "track": "roleB",
+        "label": "試穿支援可計時",
+        "summary": "對工時、差旅與旺季排班先問清楚。",
+        "interviewQuestions": [
+          "打版人兼試穿支援的加班如何登記？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請對方用近期款號回放：我能查哪一版試穿或樣料，哪一步能請人補？"
+    ],
+    "crossTrackNote": "想呈現材料差異，先做作品卡；重視尺碼與交付版本，先練紙樣索引。",
+    "offlinePrintHint": "在紙上畫已核、未收到、試穿待查，面談用同一張說交件界線。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "探索對動手和創作的興趣",
+        "description": "找喜歡材料表現或留識別版號的工作。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核目前工作偏好",
+        "description": "比較獨立接案與配合修改的節奏。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "比較相鄰服飾工作",
+        "description": "用原件及最常交互的角色找差異。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "把作品提問帶去面談",
+        "description": "記一處版次、一處待件及談報酬方式。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "工藝創作者職業檔案",
+        "href": "/zh-TW/career/jobs/craft-artists"
+      },
+      {
+        "label": "服裝打版師職業檔案",
+        "href": "/zh-TW/career/jobs/fabric-and-apparel-patternmakers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pick",
+      "question": "工藝創作者也會打版，怎麼區分這兩個職務？",
+      "answer": "職缺可兼做，但工藝端多為材質表現與交件，打版則對同款不同尺碼的版件、試穿及版次負責。看公司拿你的成品做何種下一步。"
+    },
+    {
+      "id": "pay",
+      "question": "薪資、成件收入和成衣工廠給付怎麼看？",
+      "answer": "問本薪範圍、固定津貼、材料費、急件加班或分潤。定級及調薪問相關年資、可否主責試作與獨立修版、需負哪段驗收。請面試官以一張退件卡說明可否核原件、提解法與見批准，辨認只整理表單或代轉訊息。以同縣市、同職級及同聘別比保底和實際工時。"
+    },
+    {
+      "id": "license",
+      "question": "服裝打版職是否必須有女裝技術士？",
+      "answer": "公告的女裝是具名檢定，雇主職缺可能偏運動服、成衣或訂製，要求各異。拿到技能檢定後也要問試穿、尺碼或量產交接的權限。"
+    },
+    {
+      "id": "portfolio",
+      "question": "作品可以直接用客戶的樣衣照片嗎？",
+      "answer": "先核著作及契約授權、可公開樣品的範圍與品牌限制。面談可用匿名自建款號保留你確實做過的文件型態。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能替你完成服裝打版或工藝驗收嗎？",
+      "answer": "可協助草擬材料表格、找版號差或摘要已允許使用的回饋；材料實樣、試穿及產品放行由權責人查過再定。不要把原廠紙樣或未公開照片送進外部服務。"
+    },
+    {
+      "id": "scope",
+      "question": "L 碼版件還沒收到，面談可先證明什麼？",
+      "answer": "可以用兩個尺碼紙面索引，示範如何列對應版號、哪些資料齊、哪些待交，並說明誰可核。"
+    },
+    {
+      "id": "proof",
+      "question": "三張版片標能證明樣衣已準備嗎？",
+      "answer": "清點證明版本資料目前有哪些，對照試穿、樣衣確認及往下交付還需要原件或核可。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "a",
+      "title": "A 軌職務與試做原證",
+      "links": [
+        {
+          "label": "臺灣工藝型錄纖維作品",
+          "href": "https://twc.ntcri.gov.tw/WorksInfo.aspx?n=47&workssn=1771",
+          "note": "看公開作品說明中的材質及尺寸。"
+        },
+        {
+          "label": "著作權法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017",
+          "note": "受聘、委託著作及授權。"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "title": "B 軌職務與試做原證",
+      "links": [
+        {
+          "label": "技能檢定中心女裝職類",
+          "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&s=88342B9088AF5492&sms=DD855C7DF840A224",
+          "note": "公開甲、乙、丙級術科測試應檢參考資料；試做只借文件分級和版本概念。"
+        },
+        {
+          "label": "台灣就業通職訓核定資料",
+          "href": "https://job.taiwanjobs.gov.tw/upload/114/a9573995-af62-4ce6-86d2-b961009f833f.pdf#page=47",
+          "note": "115 年上半年雲嘉南分署核定打版課程，訓練不是聘用規則。"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "職類與行業薪資",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查合訂本",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "表 3 PDF 35，表 5 PDF 47。"
+        }
+      ]
+    }
+  ]
+}

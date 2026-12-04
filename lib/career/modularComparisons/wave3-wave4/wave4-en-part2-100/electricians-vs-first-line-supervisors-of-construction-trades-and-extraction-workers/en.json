@@ -1,0 +1,582 @@
+{
+  "pairId": "electricians-vs-first-line-supervisors-of-construction-trades-and-extraction-workers",
+  "locale": "en",
+  "title": "Electrician vs. Construction and Extraction Supervisor: Build the System or Coordinate the Crew?",
+  "description": "Compare electrical work with first-line construction and extraction supervision by daily output, training, pay and authority.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A conduit route on a drawing clashes with space reserved for another crew. An electrician identifies the technical question; a construction supervisor coordinates the people and sequence affected by the unresolved issue. Electricians install, maintain and repair electrical wiring, equipment and fixtures within their assigned scope. First-line supervisors direct and coordinate construction or extraction workers; this broad group includes many trades, not only electrical forepersons. A supervisor title does not itself provide an electrical credential or authority to approve a design.",
+    "roleA": {
+      "badgeTitle": "Electrician",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Inside wireman, maintenance electrician",
+      "keywords": "Conduit, circuit schedule, drawing revision, apprenticeship"
+    },
+    "roleB": {
+      "badgeTitle": "Construction and Extraction Supervisor",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Construction foreman, field supervisor",
+      "keywords": "Crew plan, sequencing, material lead time, work order"
+    },
+    "interviewBoundaryTitle": "Ask what the job actually owns",
+    "interviewBoundaryQuestions": [
+      "Which systems and stages would I work on, and who reviews technical questions?",
+      "Which crews and decisions would I coordinate, and who approves design changes?"
+    ],
+    "riasecBoundaryNote": "Holland labels show the three highest scores in FermatMind’s six-axis occupation vectors. The separate O*NET interest codes are RC and ECR. Interests are a starting point for exploration, not proof of competence or eligibility."
+  },
+  "topology": {
+    "title": "One corridor, two responsibilities",
+    "summary": "In this fictional project, an unresolved drawing question crosses from electrical work into crew coordination. A project-designated decision maker owns the decision.",
+    "ariaLabel": "Electrician and supervisor handoffs for a corridor drawing conflict",
+    "leftZoneTitle": "Electrician track",
+    "leftSteps": [
+      {
+        "title": "Read the assignment",
+        "detail": "Identify the proposed conduit, the current drawing revision and the specific information missing from the documents."
+      },
+      {
+        "title": "Prepare a technical question",
+        "detail": "Send the electrical lead the drawing reference and the unresolved clearance question. A question does not select a new route."
+      },
+      {
+        "title": "Receive the disposition",
+        "detail": "The assigned electrical lead communicates the decision and approved revision to an authorized executor; the paper exercise itself authorizes no work."
+      }
+    ],
+    "centerZoneTitle": "Shared corridor record",
+    "upperBridge": {
+      "title": "Technical handoff",
+      "line1": "Drawing E-22 and missing clearance",
+      "line2": "Electrical lead sends the issue for project decision"
+    },
+    "lowerBridge": {
+      "title": "Coordination handoff",
+      "line1": "Electrical and mechanical crews share the corridor",
+      "line2": "Supervisor records the schedule impact and open decision"
+    },
+    "rightZoneTitle": "Supervisor track",
+    "rightSteps": [
+      {
+        "title": "Identify affected crews",
+        "detail": "Record the electrical and mechanical activities competing for the same space and the incomplete information."
+      },
+      {
+        "title": "Coordinate the question",
+        "detail": "Tell the project decision maker and affected leads what information and sequencing decisions are outstanding. Do not approve the design by job title."
+      },
+      {
+        "title": "Record the release condition",
+        "detail": "The designated decision maker confirms that the approved criteria are met and the discrepancy resolved before any authorized resumption."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the titles",
+    "summary": "The first four rows show the work object, output, tools and employers. Expand the remaining four for conditions, entry, authority and transition.",
+    "roleAColumn": "Electrician",
+    "roleBColumn": "Construction and extraction supervisor",
+    "expandButtonLabel": "Show 4 more rows: conditions, entry, authority and transition",
+    "collapseButtonLabel": "Hide 4 rows: conditions, entry, authority and transition",
+    "rows": [
+      {
+        "id": "object",
+        "dimension": "Core object",
+        "roleA": "Electrical wiring, conduit, fixtures or equipment on an assigned installation or maintenance job. A circuit schedule and drawing revision help locate the question; the actual assignment defines the system.",
+        "roleB": "The supervisor coordinates workers in construction or extraction. A crew plan connects people, work sequence and resources; the particular job may involve electrical work, another construction trade or extraction.",
+        "defaultVisible": true
+      },
+      {
+        "id": "output",
+        "dimension": "Deliverable",
+        "roleA": "A completed assigned installation or maintenance task and the associated work record, subject to the employer’s review and the worker’s qualification. An unresolved drawing question is a handoff, not a completed installation.",
+        "roleB": "A coordinated assignment, progress report or updated plan can make dependencies visible to the project team. A schedule update is not a substitute for a technical approval or an electrical inspection.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Depending on the assignment, drawings, wiring diagrams, conduit, circuit schedules and electrical test instruments are used by qualified workers under their employer’s procedures. A paper diagram alone does not establish safe conditions.",
+        "roleB": "Crew rosters, work orders, drawings, material requests and scheduling tools organize people and information. A supervisor can request technical review without personally possessing every trade’s credential.",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "Employer and cycle",
+        "roleA": "Electrical contractors, building maintenance employers and industrial facilities can offer different combinations of installation, maintenance and repair. Ask whether the opening depends on a particular project, service contract or facility.",
+        "roleB": "Construction firms and extraction employers need coordination across assigned workers and activities. Project completion, material availability and seasonal conditions can change assignments; ask how the employer handles gaps between projects.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Work environment and trade-offs",
+        "roleA": "Jobsite travel, ladders, confined spaces, weather and physically demanding positions may matter, depending on the assignment. Detailed work and changing conditions require attention; ask about travel, protective equipment and paid time.",
+        "roleB": "Coordinating several crews can mean interruptions, competing deadlines and difficult conversations when a dependency blocks work. The role can still involve outdoor jobsite conditions and physical access; ask about hours, travel and who supports escalation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and learning",
+        "roleA": "An apprenticeship can combine paid on-the-job learning with instruction. State rules and the actual training agreement determine the route; classroom fees, tools, supervision and pay progression should be checked rather than assumed.",
+        "roleB": "Trade experience and demonstrated coordination can support an application, but this wide occupational group has no single entry route. Ask what experience, crew size and documentation the employer expects and whether training for a first supervisory assignment is available.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Review and authority",
+        "roleA": "The electrician reports a technical discrepancy through the assigned lead and follows the project’s approved process. Holding a credential does not automatically grant design approval or authority over another contractor’s staff.",
+        "roleB": "A supervisor can coordinate within assigned authority and escalate an unresolved technical issue. Neither the title nor responsibility for a schedule alone confers electrical qualification, design authority or control over every contractor.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Moving between paths",
+        "roleA": "Experience reading plans and explaining a technical issue can support a move toward coordination. The change also adds staffing, sequencing and communication responsibilities that are not established by electrical skill alone.",
+        "roleB": "A supervisor moving into electrical work must meet the relevant state and employer requirements for that work. General supervisory experience does not replace an electrical license, required training or task-specific authorization.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A proposed conduit route meets a crew plan",
+    "summary": "This fictional project illustrates information flow, not a real jobsite assessment.",
+    "triggerLabel": "The open question: ",
+    "triggerBody": "Drawing E-22 places proposed conduit above a corridor ceiling. A mechanical crew plan uses the same space. The documents supplied do not establish coordinated clearance or an approved revision. The electrician sends the reference and technical question to the electrical lead; the supervisor records the affected electrical and mechanical crews and schedule dependency.",
+    "triggerCaveat": "The project lead is the designated decision maker in this simulation. The project has separately assigned a qualified, authorized executor for any physical work. The reader is not that executor.",
+    "rows": [
+      {
+        "stage": "Identify",
+        "roleLabel": "Electrician",
+        "tone": "roleA",
+        "verifiedFacts": "The two fictional documents refer to the same corridor space.",
+        "openGaps": "Clearance and an approved revision are missing.",
+        "actionAndApproval": "The electrical lead receives E-22 and the specific question; no route is selected by this note."
+      },
+      {
+        "stage": "Coordinate",
+        "roleLabel": "Construction supervisor",
+        "tone": "roleB",
+        "verifiedFacts": "The electrical and mechanical crews are affected by the unresolved issue.",
+        "openGaps": "The work sequence and technical disposition remain open.",
+        "actionAndApproval": "The supervisor forwards the dependency and technical question to the project lead and affected leads without approving a design."
+      },
+      {
+        "stage": "Decide and verify",
+        "roleLabel": "Project decision maker",
+        "tone": "roleB",
+        "verifiedFacts": "The project lead has the decision in this fictional assignment.",
+        "openGaps": "The decision, authorized execution and verification are not yet recorded.",
+        "actionAndApproval": "The project lead records the approved disposition and preapproved acceptance criteria; the separately qualified and authorized executor carries out any assigned work under the actual project process."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Conditions for a recorded resumption",
+    "recoveryAcceptanceCriteria": "Resumption occurs only after the designated project decision maker has approved the disposition, the assigned authorized executor has completed the assigned work, verification against preapproved criteria passes, and the discrepancy and any resulting anomalies are resolved and recorded. A missing element keeps the item open.",
+    "defenseLayerNote": "This simulated workflow does not establish an actual site’s condition, compliance or permission to perform work."
+  },
+  "payAndCerts": {
+    "title": "Pay, credentials and the cost of entry",
+    "summary": "Compare employee wage distributions and actual offers separately; the supervisor group contains many construction and extraction occupations.",
+    "salaryHeading": "May 2025 OEWS annual employee wages",
+    "salaryBody": "The distributions overlap: the electrician 75th percentile exceeds the supervisor 25th percentile. For electricians, the 10th, 25th, median, 75th and 90th annual percentiles are $42,640, $49,430, $63,190, $83,940 and $108,510. For first-line construction and extraction supervisors they are $53,280, $63,400, $79,920, $101,460 and $128,260. The $16,730 median difference compares two national occupational groups, not matched people or a guaranteed promotion raise. May 2025 OEWS estimates cover wage and salary employees and exclude overtime premiums and benefits. California medians are $76,160 and $97,680; Texas medians are $58,570 and $74,520, respectively. These pairs use the same year, state and annual units, but are separate group distributions; subtracting medians describes a gap, not a causal premium.\n\nAn electrical apprenticeship can bring paid work while learning; a training program may also have tuition, books, transportation and tool costs. A supervisor may enter after years of trade work, with an hourly rate or salary and possibly overtime or other contractual payments. Specific pay, benefits, eligibility, paid training and any variable amount depend on the written offer and agreement. Neither a supervisor title nor an apprenticeship guarantees a particular wage or continuous employment.\n\nFor comparable local offers at the same level, convert guaranteed cash and paid hours to the same 12-month period, then list overtime, bonuses, travel, benefits and required tools separately rather than treating uncertain amounts as guaranteed. To compare the first five years, build a month-by-month cash timeline using actual or guaranteed pay, including zero-pay periods; subtract tuition net of aid, required fees, tools, commuting and borrowing interest once. Compare the resulting totals alongside debt and the actual training or experience each route offers, without inventing future raises or treating unpaid months as a second deduction.",
+    "certs": [
+      {
+        "name": "California general electrician certification",
+        "officialScope": "California DIR describes general electrician certification for covered electricians working for a C-10 contractor. Its route includes 8,000 hours of qualifying experience and an examination; registered apprentices in approved programs are addressed separately.",
+        "workplaceBoundary": "Certification of an individual differs from the electrical contractor classification. A construction supervisor title does not itself confer electrician certification.",
+        "verificationTips": "Check the individual category, documented experience and examination requirements with DIR before relying on a credential.",
+        "officialLinks": [
+          {
+            "label": "California DIR general electrician",
+            "href": "https://www.dir.ca.gov/dlse/ecu/1a.html"
+          },
+          {
+            "label": "California DIR electrical certification scope",
+            "href": "https://www.dir.ca.gov/dlse/ecu/elecat.html"
+          }
+        ]
+      },
+      {
+        "name": "Texas journeyman electrician license",
+        "officialScope": "Texas TDLR allows the journeyman examination after 7,000 documented on-the-job hours under a Texas-licensed master electrician; full licensure requires 8,000 hours and the other stated requirements.",
+        "workplaceBoundary": "This is an individual electrical credential, not a blanket credential for all construction or extraction supervisors.",
+        "verificationTips": "Read the current TDLR application and verify documented hours, exam eligibility and license status.",
+        "officialLinks": [
+          {
+            "label": "Texas TDLR journeyman electrician",
+            "href": "https://www.tdlr.texas.gov/ELECTRICIANS/apply/individuals/journeyman-electrician.htm"
+          }
+        ]
+      },
+      {
+        "name": "Employer assignment and project authority",
+        "officialScope": "The project and employer assign responsibilities; an occupational title is not by itself an individual electrical license or authorization to approve design changes.",
+        "workplaceBoundary": "Separate legal credentials from an employer’s hiring preference and the specific project’s decision rights.",
+        "verificationTips": "Ask who approves a design disposition and who is qualified and authorized to execute it.",
+        "officialLinks": [
+          {
+            "label": "OSHA construction coordination guidance",
+            "href": "https://www.osha.gov/sites/default/files/publications/OSHA3886.pdf#page=36"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions about the actual opening",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Electrician",
+        "question": "Which license category, paid training and systems does this assignment require?"
+      },
+      {
+        "label": "Supervisor",
+        "question": "Which crews, decisions and escalation routes are assigned to the position?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Check each column independently. A preference or paper exercise does not establish a qualification.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "drawing",
+        "track": "roleA",
+        "label": "Read a drawing reference",
+        "summary": "Identify an assigned object and missing information in a fictional drawing record.",
+        "interviewQuestions": [
+          "How are drawing discrepancies escalated?"
+        ]
+      },
+      {
+        "id": "crew",
+        "track": "roleB",
+        "label": "Map a crew dependency",
+        "summary": "Record which crews and sequence are affected by an unresolved decision.",
+        "interviewQuestions": [
+          "Who owns the sequence and design decision?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleA",
+        "label": "Write a specific handoff",
+        "summary": "Separate known facts from unknowns and identify the designated recipient.",
+        "interviewQuestions": [
+          "What information makes a handoff useful?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "physical",
+        "track": "roleA",
+        "label": "Physical setting",
+        "summary": "Ask about travel, working positions, weather, equipment and paid preparation.",
+        "interviewQuestions": [
+          "What does a representative assignment involve?"
+        ]
+      },
+      {
+        "id": "coordination",
+        "track": "roleB",
+        "label": "People and deadlines",
+        "summary": "Ask about crew size, competing schedules and escalation support.",
+        "interviewQuestions": [
+          "Who resolves conflicts between contractors?"
+        ]
+      },
+      {
+        "id": "training",
+        "track": "roleA",
+        "label": "Training and cash flow",
+        "summary": "Ask about paid instruction, required tools, fees and wage progression.",
+        "interviewQuestions": [
+          "Which costs and hours are covered?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who decides, who executes and how is an open issue tracked?"
+    ],
+    "crossTrackNote": "Record skills and working conditions separately; neither checklist assigns a career or a license.",
+    "offlinePrintHint": "Bring one fictional handoff and a question about the actual role to an interview."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Choose the next question you want to investigate.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore practical and organizational interests.",
+        "purposeHint": "Use this if your direction is still open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work style and conditions.",
+        "purposeHint": "Use this when work conditions are your question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare two careers",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another occupation",
+        "description": "Compare another occupation with one of these roles.",
+        "purposeHint": "Use this when another occupation is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare questions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Record your employer questions",
+        "description": "Record the questions you want to ask an employer.",
+        "purposeHint": "Use this to turn your findings into an interview action.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Electricians",
+        "href": "/en/career/jobs/electricians"
+      },
+      {
+        "label": "First-Line Supervisors of Construction Trades and Extraction Workers",
+        "href": "/en/career/jobs/first-line-supervisors-of-construction-trades-and-extraction-workers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare compensation and advancement?",
+      "answer": "Compare guaranteed base pay and hours first, then separate overtime, bonuses, travel payments and benefits in the written terms. For an apprenticeship, add paid training and subtract net tuition, fees and tools; for a supervisory offer, identify whether salary covers the expected hours. Ask whether technical depth, qualifications, crew responsibility or project coordination enter the employer’s grade and bonus decisions. Avoid an entry position confined indefinitely to copying documents or carrying messages: ask when you will reach core electrical work or real crew planning with feedback. Normalize same-city, similar-level offers to one period and list uncertain payments separately."
+    },
+    {
+      "id": "scope",
+      "question": "Is a construction supervisor automatically an electrician?",
+      "answer": "No. This occupational group includes supervisors across construction trades and extraction. An electrical supervisor may have trade experience, but the broad title does not establish an electrical license or permission to perform electrical work."
+    },
+    {
+      "id": "entry",
+      "question": "Do I need a four-year degree?",
+      "answer": "Not necessarily. An electrician may enter through paid apprenticeship and required instruction; supervisory openings can require trade and coordination experience. Actual requirements, tuition, wages and eligibility vary by program and employer."
+    },
+    {
+      "id": "license",
+      "question": "Does one state credential work everywhere?",
+      "answer": "Do not assume it does. California and Texas publish different electrical credential routes. Check the exact work, state, individual category and current authority before applying or accepting an assignment."
+    },
+    {
+      "id": "move",
+      "question": "Can an electrician move into supervision?",
+      "answer": "Yes, a person can pursue such an opening, but trade experience does not automatically grant a position or project decision rights. Compare the employer’s requirements for crew coordination, scheduling and reporting with the responsibilities you want."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "With employer permission, a document tool can organize a draft list of drawing questions or schedule dependencies. A person must verify the source revision, missing information and assigned recipients. Generated text does not determine a safe condition, approve a design or authorize physical work."
+    },
+    {
+      "id": "try",
+      "question": "How can I compare the work without entering a jobsite?",
+      "answer": "Use the paper exercise to write either a technical handoff or a crew coordination note from the same fictional record. It gives a small taste of the information each role handles, not electrical training or a safety assessment."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build a paper electrical or coordination portfolio",
+    "summary": "Choose either track. Use linked public occupational and OSHA sources and fictional records only. Do not enter a site, operate equipment or perform electrical work. The portfolio is not a qualification.",
+    "tracks": [
+      {
+        "id": "electrical",
+        "title": "Electrician track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET electrician task list. Produce a one-page map of three distinct assigned outputs and two questions about a target employer’s systems; cite the source and distinguish maintenance from installation."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read California DIR’s general electrician page and Texas TDLR’s journeyman page. Create a two-column credential comparison naming the authority, category, eligibility information and one unresolved personal eligibility question in each state."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a fictional work-order index for a building with three separate drawing questions. Each entry must identify the object, drawing revision, missing information and recipient; do not propose a physical repair."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build a five-year cash-flow worksheet using hypothetical monthly paid and unpaid periods, tuition net of aid, tools and borrowing costs. Show the formula, total and two assumptions; label every amount fictional."
+          }
+        ]
+      },
+      {
+        "id": "supervisor",
+        "title": "Supervisor track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET supervisor task list. Map three coordination outputs and identify two trades or extraction contexts in which duties could differ; cite the source without assuming every supervisor is an electrician."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read OSHA 3886 PDF pages 36–37. Make a one-page summary of two recommended employer communication practices and distinguish a recommendation from a finding about an actual project."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a fictional crew plan for three activities with two dependencies, one material lead-time uncertainty and a named decision owner. Mark unresolved items rather than approving a technical design."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a one-page progress report from the fictional plan: list completed and open records, identify one escalation and define an observable closeout condition. Include a two-question interview checklist about authority and support."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupational tasks",
+      "links": [
+        {
+          "label": "O*NET electricians",
+          "href": "https://www.onetonline.org/link/summary/47-2111.00"
+        },
+        {
+          "label": "O*NET construction and extraction supervisors",
+          "href": "https://www.onetonline.org/link/summary/47-1011.00"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 OEWS wages",
+      "links": [
+        {
+          "label": "Electrician national and state wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2111.00"
+        },
+        {
+          "label": "Supervisor national and state wages",
+          "href": "https://www.onetonline.org/link/localwages/47-1011.00"
+        },
+        {
+          "label": "OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        },
+        {
+          "label": "California electrician wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2111.00?st=CA"
+        },
+        {
+          "label": "California supervisor wages",
+          "href": "https://www.onetonline.org/link/localwages/47-1011.00?st=CA"
+        },
+        {
+          "label": "Texas electrician wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2111.00?st=TX"
+        },
+        {
+          "label": "Texas supervisor wages",
+          "href": "https://www.onetonline.org/link/localwages/47-1011.00?st=TX"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "State electrical credentials",
+      "links": [
+        {
+          "label": "California DIR general electrician",
+          "href": "https://www.dir.ca.gov/dlse/ecu/1a.html"
+        },
+        {
+          "label": "Texas TDLR journeyman electrician",
+          "href": "https://www.tdlr.texas.gov/ELECTRICIANS/apply/individuals/journeyman-electrician.htm"
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Construction coordination guidance",
+      "links": [
+        {
+          "label": "OSHA 3886, PDF pages 36–37",
+          "href": "https://www.osha.gov/sites/default/files/publications/OSHA3886.pdf#page=36"
+        }
+      ]
+    }
+  ],
+  "desktopExercise": {
+    "sectionTitle": "A drawing question reaches the crew plan",
+    "summary": "Choose one paper-only track. This fictional project does not authorize construction or electrical work.",
+    "publicLinksHeading": "Public material: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "OSHA recommended practices for construction, PDF pages 36–37",
+        "href": "https://www.osha.gov/sites/default/files/publications/OSHA3886.pdf#page=36",
+        "note": "Read the guidance on communication and coordination at multiemployer sites; it is recommended practice, not a specific jobsite finding."
+      }
+    ],
+    "factSummaryHeading": "Fictional record card: ",
+    "factSummarySegments": [
+      {
+        "text": "On a fictional building project, electrical drawing E-22 shows a proposed conduit route above a corridor ceiling. A mechanical crew plan also uses that space. The documents do not show a coordinated clearance, a decision on the route, or an approved revised drawing. Neither plan establishes actual physical conditions or electrical safety."
+      },
+      {
+        "text": "OSHA’s construction guidance recommends that employers exchange information about worksite hazards and coordinate planning and scheduling on multiemployer worksites. In this exercise, the electrical lead receives technical drawing questions and the construction supervisor receives crew and schedule questions. A project lead owns the design decision; no change or field work is approved in the record."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Electrician handoff",
+      "instruction": "Identify the drawing discrepancy and one missing technical input. Send the drawing reference and question to the electrical lead without choosing a route or declaring the area safe."
+    },
+    "taskB": {
+      "title": "Track B: Supervisor handoff",
+      "instruction": "Identify the affected crews and a scheduling or coordination gap. Explain how you would record the unresolved question for the construction supervisor and project lead, without approving a design change."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Pass both common checks and the two checks for the chosen track.",
+    "rubricItems": [
+      "Common: Identify the record as fictional and do not claim the actual site or equipment is safe.",
+      "Common: Keep the unresolved change open and send the question to the designated lead without authorizing work.",
+      "Track A: Identify the shared corridor drawing conflict and a missing clearance or approved revision.",
+      "Track A: Route the specific technical question to the electrical lead without selecting a physical installation.",
+      "Track B: Identify the electrical and mechanical crews and a coordination or schedule gap.",
+      "Track B: Route the unresolved question to the construction supervisor and project lead without approving a design change."
+    ],
+    "sampleAnswerALabel": "Electrician note: ",
+    "sampleAnswerA": "Fictional drawing E-22 places the proposed electrical conduit in the same corridor space identified by the mechanical crew plan. The record lacks coordinated clearance and an approved revision. I would send E-22 and that specific question to the electrical lead rather than selecting a new route. This paper record does not establish actual site or equipment condition. The change remains open, and no design approval or physical work is authorized.",
+    "sampleAnswerBLabel": "Supervisor note: ",
+    "sampleAnswerB": "The fictional plan places electrical and mechanical work in the same corridor area, but no coordinated clearance or approved revision is recorded. I would identify both crews, note that the schedule depends on the unresolved design question, and send the record to the construction supervisor and project lead. The change stays open until the designated decision maker responds. This paper record cannot establish a safe site or authorize a design change or work."
+  }
+}

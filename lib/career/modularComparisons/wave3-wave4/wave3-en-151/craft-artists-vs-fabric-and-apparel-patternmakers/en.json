@@ -1,0 +1,641 @@
+{
+  "pairId": "craft-artists-vs-fabric-and-apparel-patternmakers",
+  "locale": "en",
+  "title": "Craft Artist vs. Fabric and Apparel Patternmaker: Make One Vest or Make the Size Range Work?",
+  "shortTitle": "Craft Artist vs. Fabric and Apparel Patternmaker",
+  "description": "Compare handmade references and production patterns, from a vest that fits one person to the reviewed pieces a sample room can repeat.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "The art market sample looks right on its maker. A small apparel company wants the same vest in several sizes and needs someone else to cut the next sample. The craft artist establishes a material, finish and visible detail that a buyer or client can accept. The fabric and apparel patternmaker builds the pieces, construction marks and size rules a sample room can reuse. If you would spend another hour perfecting the feel of the original, explore craft. If you would spend it finding why the shoulder changed shape between sizes, try patternmaking.",
+    "roleA": {
+      "badgeTitle": "Craft Artist",
+      "riasecLabel": "Holland ARE",
+      "aliases": "Craftsperson or studio maker can describe the handmade object route. Identify the medium in the job description.",
+      "keywords": "Material sample, finish reference, studio production and commissions."
+    },
+    "roleB": {
+      "badgeTitle": "Fabric and Apparel Patternmaker",
+      "riasecLabel": "Holland RAC",
+      "aliases": "Apparel patternmaker and production patternmaker are useful search terms. Check whether the work includes size grading or alterations.",
+      "keywords": "Base size, pattern revisions, fit comments and repeatability."
+    },
+    "interviewBoundaryTitle": "Ask where your work goes",
+    "interviewBoundaryQuestions": [
+      "What would count as an approved finish, and who authorizes a change to it?",
+      "Which pieces can a junior revise after a fitting, and who clears the packet for the next sample or cutter?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests suggested by the role profile. Demonstrated skills, working conditions and credentials need separate evidence."
+  },
+  "topology": {
+    "title": "How a handmade sample becomes a repeatable garment",
+    "summary": "One accepted vest can establish a visible motif and handling of a material. It cannot represent every body in a size chart. In small-run apparel, a separate size rule and fit decision are what allow another worker to make a consistent next sample. In made-to-order work, the handoff may stop at one approved body or project.",
+    "ariaLabel": "Three work steps each for Craft Artist and Fabric and Apparel Patternmaker with their shared handoff",
+    "leftZoneTitle": "Craft Artist",
+    "leftSteps": [
+      {
+        "title": "Choose the material and effect",
+        "detail": "Compare swatches and record the texture and appearance the client can review."
+      },
+      {
+        "title": "Make the visible reference",
+        "detail": "Make the visual reference and record placement and acceptable variation."
+      },
+      {
+        "title": "Hand off the approved attributes",
+        "detail": "Send the accepted finish and identify which attributes may still change."
+      }
+    ],
+    "centerZoneTitle": "Finish and fit",
+    "upperBridge": {
+      "title": "From the maker",
+      "line1": "Swatch and approved finish",
+      "line2": "Motif placement and variation boundaries"
+    },
+    "lowerBridge": {
+      "title": "From the sample room",
+      "line1": "Fit or construction departure",
+      "line2": "Result requiring a new approval"
+    },
+    "rightZoneTitle": "Apparel Patternmaker",
+    "rightSteps": [
+      {
+        "title": "Interpret the base size",
+        "detail": "Use approved measurements and separate body measurements from garment ease."
+      },
+      {
+        "title": "Create the pieces",
+        "detail": "Mark grainlines, notches and seam allowances. Record the grade rules."
+      },
+      {
+        "title": "Release a checked issue",
+        "detail": "Check matching edges and send the approved pieces by size and revision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the sample table and the pattern desk",
+    "summary": "The two workers may both use paper, fabric and marks. Their deliverables let different people act. An appearance reference tells the next worker what to preserve. A pattern set explains how separate pieces should fit together and under which approved size assumptions.",
+    "roleAColumn": "Craft Artist",
+    "roleBColumn": "Fabric and Apparel Patternmaker",
+    "expandButtonLabel": "Show 2 more: Approval and execution and Learning curve and progression",
+    "collapseButtonLabel": "Show fewer dimensions",
+    "rows": [
+      {
+        "id": "comparison-1",
+        "dimension": "Core deliverable",
+        "roleA": "One finished piece, material-and-finish reference or edition sample. The deliverable shows what the customer accepts and which variation is intentional. A record of swatches and client decisions helps reproduce the look or explain the next iteration.",
+        "roleB": "Versioned garment pieces with identification, size, orientation, matching marks and explicit changes from fitting. A finished paper pattern earns its value when another person can use the same release and understand why a piece changed. Keep the base size tied to the size grading rules.",
+        "defaultVisible": true
+      },
+      {
+        "id": "comparison-2",
+        "dimension": "Employers and project cycles",
+        "roleA": "A commission studio, museum shop supplier, artisan collective or independent maker can earn from editions, seasonal retail or custom work. There are paid studio jobs and businesses built from direct sales. A rush order can displace time for experimentation.",
+        "roleB": "An apparel maker, brand sample room or contractor can work from development through a vendor handoff. A uniform or costume alteration shop may emphasize repeatability or individual fits differently from a brand preparing a multi-size release. Ask which cycle the opening serves.",
+        "defaultVisible": true
+      },
+      {
+        "id": "comparison-3",
+        "dimension": "Tools and working materials",
+        "roleA": "Use swatches, finish records, templates, a ruler or calipers appropriate to the material, and standardized photography for documenting a sample. A camera can help compare two references, but color and texture still depend on lighting and the physical sample.",
+        "roleB": "Pattern paper, ruler and measurements are visible inputs for manual checks. CLO supports assigning a Size Group to pattern pieces and setting grade values. Matching edges, notch positions and sizes still need to be checked against the brief and reviewed fit. Record the seam allowance before someone reuses the piece at a new revision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "comparison-4",
+        "dimension": "Working conditions and trade-offs",
+        "roleA": "Samples can require repeated handwork and sitting or standing for long periods. Independent work also takes sales, packing and customer communication time. If you want regular paydays and minimal client follow-up, price that difference into the path before investing.",
+        "roleB": "Fit corrections can require precise, repetitive revisions under a sample deadline. Production can send back questions when a piece label or notch is unclear. Ask whether the position includes participation in fittings, extended periods at a screen or table, and vendor follow-up.",
+        "defaultVisible": true
+      },
+      {
+        "id": "comparison-5",
+        "dimension": "Preparation and switch point",
+        "roleA": "BLS identifies no formal educational credential as typical for craft artists in its occupation table, alongside long-term on-the-job training. A small portfolio can show a material test and the reason a finish changed. A studio discipline is developed through repeatable evidence, whatever the education route.",
+        "roleB": "Prior garment construction and flat-pattern work help when moving from craft. Demonstrate a base pattern, fit revision and size-rule check before investing in a software certificate. A reader must be able to follow the paper or digital pieces without watching you explain them.",
+        "defaultVisible": true
+      },
+      {
+        "id": "comparison-6",
+        "dimension": "Approval and execution",
+        "roleA": "The maker records and protects the agreed attributes. A commissioned piece may change only after client approval of the new scope. A design is ready for handoff when the downstream recipient can tell which details are fixed and which may vary.",
+        "roleB": "The patternmaker prepares the draft and documents revisions. The team assigns fit or product approval and the person who releases work to the sample room. An editable CAD file can still be a draft. Make the version and authorized stage obvious to the cutter.",
+        "defaultVisible": false
+      },
+      {
+        "id": "comparison-7",
+        "dimension": "Learning curve and progression",
+        "roleA": "Progress from making attractive individual objects to documenting an edition, estimating labor and delivering a stable result. If the role is exclusively finishing another maker’s pieces, check whether it creates a path toward material decisions or client-facing review.",
+        "roleB": "Progress from marking pieces to analyzing why a fit problem travels across seams or sizes. If a job is data entry for patterns, ask when you can attend fittings and take ownership of a correction through approval and release.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The prototype fits one person. Two sizes are due.",
+    "summary": "A simulated U.S. apparel studio has an approved vest reference for one size. The retail team wants two sample sizes for a review. A missing measurement prevents a complete release, even though the trim looks right.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "The client accepted a marked swatch, but the second size has no approved waist specification. An older digital file shows a second piece set with an untracked measurement.",
+    "triggerCaveat": "The studio is doing a paper review before authorizing any sample work. The specific responsibilities are assignments in this example.",
+    "rows": [
+      {
+        "stage": "Preserve the reference",
+        "roleLabel": "Craft Artist",
+        "tone": "roleA",
+        "verifiedFacts": "The accepted swatch identifies the chosen color and motif placement.",
+        "openGaps": "The swatch does not express waist, grade rules or fit.",
+        "actionAndApproval": "The artist records C2 and directs changes in appearance to the client. The fit lead clears fit, and the sample lead authorizes the assigned cutter to use the approved size and version."
+      },
+      {
+        "stage": "Qualify the size data",
+        "roleLabel": "Fabric and Apparel Patternmaker",
+        "tone": "roleB",
+        "verifiedFacts": "The first size has approved measurements and a matching reviewed pattern.",
+        "openGaps": "The second lacks a waist decision. An older piece set cannot reveal who accepted its assumptions.",
+        "actionAndApproval": "The patternmaker prepares a first-size release recommendation and requests the missing decision from the fit lead. The sample lead authorizes the cutter only for an approved release."
+      },
+      {
+        "stage": "Prepare the next paper issue",
+        "roleLabel": "Fabric and Apparel Patternmaker",
+        "tone": "roleB",
+        "verifiedFacts": "The trim reference and released first-size pieces can be paired by version.",
+        "openGaps": "The second size needs an approved measurement, revised pieces and an edge and label check.",
+        "actionAndApproval": "Once the fit lead accepts the size, the patternmaker issues the reviewed revision under the sample lead’s release. The cutter receives only that version."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What clears the hold",
+    "recoveryAcceptanceCriteria": "At release, the sample lead can point to the fit approval, versioned pieces and named trim reference for each included size. For excluded sizes the packet gives a specific missing measurement and owner. The old file is retained for traceability and identified as superseded for this run.",
+    "defenseLayerNote": "Have someone who did not attend the fitting read the packet. If they cannot tell which size or version to use, the handoff has not earned its job."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry routes and who can approve",
+    "summary": "Read the employee wage tables separately from the cost of getting into either role. Use the U.S. and state sources below to verify the work you would actually be hired to do.",
+    "salaryHeading": "May 2025 wages and how to compare offers",
+    "salaryBody": "California and New York tell different wage stories. Craft Artists sit above Fabric and Apparel Patternmakers at the California median, while Patternmakers sit above Craft Artists at the New York median. The national May 2025 p10, p25, p50, p75 and p90 in USD/year are $25,960 / $35,020 / $46,080 / $58,240 / $71,990 for Craft Artists and $33,790 / $42,620 / $62,750 / $93,930 / $123,540 for Fabric and Apparel Patternmakers. The craft 90th exceeds the patternmaker median. California medians are $100,540 and $89,010 in the same order, and New York medians are $49,020 and $101,230. These are exact published SOCs within their period, geography and unit. You can subtract a same-market pair of employee medians, but the result describes those distributions. The survey covers employee straight-time gross wages excluding overtime premiums and benefits, not self-employed take-home.\n\nA studio employee may have hourly pay or salary defined for production and adjustments. A patternmaker may be salaried or hourly, or bill freelance clients by development scope, size count or revision round. For an independent maker, a sale or commission funds materials, rejects, booth or platform fees, packing and work that never gets billed. Sorting revenue from earnings makes it possible to compare business track risk with payroll stability. Employer leveling can distinguish creating a fit solution from entering edits. Written terms determine what different assignments pay.\n\nCompare starting dates and outlays over five years. A paid sample-room role can offer earlier income if you can learn under review. A certificate or associate program can provide time to build a portfolio, with net tuition, supplies, software, loan costs and fewer paid hours. A craft route may use small sales to fund the next batch, with cash locked in materials and inventory. For comparable same-city employee offers, line up guaranteed hours, pay after training, extra paid time, leave, tools and travel. For contract work, model only paid orders that fit the capacity you can actually sustain.",
+    "certs": [
+      {
+        "name": "Portfolio and production authorization",
+        "officialScope": "The BLS occupation table and O*NET task descriptions describe preparation and work. Checking a CLO Size Group is a software skill, not a personal grant of release authority.",
+        "workplaceBoundary": "A studio can accept a finish reference while leaving pattern fit, construction and size approval with the product team. A client can specify an artwork use without accepting an independent garment run.",
+        "verificationTips": "Ask whether employment requires patternmaking education, a live test, fitting experience or a portfolio, and which draft the junior can release.",
+        "officialLinks": [
+          {
+            "label": "BLS occupational projections and characteristics",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+            "note": "Detailed SOCs and typical education and training for entry."
+          },
+          {
+            "label": "CLO Apply Grading",
+            "href": "https://support.clo3d.com/hc/en-us/articles/360000742948-Apply-Grading",
+            "note": "existing or new Size Group assigned to a pattern."
+          }
+        ]
+      },
+      {
+        "name": "Textile labels and seller registration",
+        "officialScope": "Federal guidance separates textile/wool disclosures for covered goods from the Care Labeling Rule for covered apparel. California CDTFA identifies a seller’s permit as potentially required for craft show sales. New York specifies a Certificate of Authority for applicable show vendors.",
+        "workplaceBoundary": "Those obligations attach to products or the selling business. A patternmaker records technical facts and open items. The responsible manufacturer, importer or seller handles the relevant label or registration.",
+        "verificationTips": "Identify who owns the product and selling channel, and route unresolved fiber, origin and care information to the team responsible for label approval.",
+        "officialLinks": [
+          {
+            "label": "FTC Textile and Wool Acts guide",
+            "href": "https://www.ftc.gov/business-guidance/resources/threading-your-way-through-labeling-requirements-under-textile-wool-acts",
+            "note": "product coverage, fiber content, origin and dealer/manufacturer identity."
+          },
+          {
+            "label": "FTC Care Labeling Rule",
+            "href": "https://www.ftc.gov/legal-library/browse/rules/care-labeling-textile-wearing-apparel-certain-piece-goods",
+            "note": "rule summary, manufacturers/importers and care instructions for covered goods."
+          },
+          {
+            "label": "California CDTFA seller registration",
+            "href": "https://cdtfa.ca.gov/formspubs/pub51/getting-started-and-filing-your-return.htm",
+            "note": "temporary sales including craft fairs can trigger seller's permit."
+          },
+          {
+            "label": "New York Department of Taxation and Finance sales tax registration",
+            "href": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/how_to_register_for_nys_sales_tax.htm",
+            "note": "taxable sales at shows, regular Certificate of Authority, separate from credential for worker."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Two questions before accepting an offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Entry assignment",
+        "question": "What artifact will I prepare during my first sample cycle?"
+      },
+      {
+        "label": "Review and progression",
+        "question": "Who checks it, and which broader responsibility comes after it?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks",
+    "title": "Four weeks from swatch to paper pattern",
+    "summary": "Use the public Copyright Office, FTC and CLO documents below as reference. Keep the work in a sketchbook or document, without cutting material or releasing any product.",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "Craft Artist",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Write a one-page finish reference for an imagined vest. Show two drawn swatches under consistent conditions and give the selected version, motif location and approval question."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the Copyright Office useful-articles page to mark an aesthetic element and a functional feature on a paper drawing. Write two separate records, one for intended appearance and one for intended construction."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the FTC textile guide to prepare a paper materials record with three fields. Enter a sample fiber declaration, origin field and responsible business, and mark an invented missing claim as pending evidence."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a versioned studio handoff and ask a reader to identify the accepted finish and one unresolved question in under a minute. Revise the packet if they cannot."
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "Fabric and Apparel Patternmaker",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read CLO’s Grading overview and draw a base-size piece inventory with a complete revision block. Give every piece a name and use the same names in the cover list."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "From CLO’s public instructions, mark a proposed position change on a paper piece for one additional size. Record the original size, change reference and expected point movement."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a mock fit-feedback sheet and map one comment to affected pieces. Identify a matching mark a reviewer would check after you revise the draft."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Produce a release audit for the two sample sizes. Have a peer check size, grainline, notches and clearance owner against the inventory. Mark any failing size as held."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "What to demonstrate before changing roles",
+    "summary": "Keep two independent lists. First choose an artifact that shows a skill gap. Then identify any schedule, workstation or client constraint that changes your decision.",
+    "skillsHeading": "Skills to demonstrate",
+    "skillsOptions": [
+      {
+        "id": "swatch",
+        "label": "Document a finish",
+        "summary": "Photograph two sample surfaces in a comparable setup and write the observable difference the client can use.",
+        "interviewQuestions": [
+          "Which finish decisions will I be allowed to propose?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "pattern",
+        "label": "Name an entire piece",
+        "summary": "Show a revision and a useful marking such as the grainline or match point.",
+        "interviewQuestions": [
+          "Can I observe how this team checks a first-size pattern?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "fit",
+        "label": "Translate one comment",
+        "summary": "Separate a visible aesthetic instruction from a fit or measurement instruction and give each an owner.",
+        "interviewQuestions": [
+          "Who confirms whether a fit correction changes the look?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can accept",
+    "conditionsOptions": [
+      {
+        "id": "client",
+        "label": "Client revision and sales time",
+        "summary": "Decide how much production time you can reserve when customer messages and shipping interrupt it.",
+        "interviewQuestions": [
+          "How is rework billed or scheduled on an accepted commission?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "fit-pace",
+        "label": "Fit and production windows",
+        "summary": "Decide whether tight rounds of proofing and deadline corrections are a good working rhythm for you.",
+        "interviewQuestions": [
+          "When does a change have to clear before the next sample run?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "posture",
+        "label": "Sustained precision work",
+        "summary": "Check review rotations, workstation options and the visual attention involved in an ordinary shift.",
+        "interviewQuestions": [
+          "Which tasks can I rotate between when the same correction repeats?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What artifact will I prepare during my first sample cycle?",
+      "Who checks it, and which broader responsibility comes after it?"
+    ],
+    "crossTrackNote": "You can enjoy craft and fit work at the same time. Use the artifact and workload to decide which is central in the opening.",
+    "offlinePrintHint": "On paper, keep the two lists separate and write which one could change your decision first."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes: clear one vest sample on paper",
+    "summary": "Pick either track and use the full paper brief. Use a pencil or plain text. The CLO reference shows how defined sizes attach to a set of patterns. The Copyright Office reference explains why appearance and utilitarian function are separate questions. The task needs neither software nor garment construction.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Paper brief: ",
+    "publicLinks": [
+      {
+        "label": "CLO Apply Grading",
+        "href": "https://support.clo3d.com/hc/en-us/articles/360000742948-Apply-Grading",
+        "note": "existing or new Size Group assigned to a pattern."
+      },
+      {
+        "label": "U.S. Copyright Office Useful Articles",
+        "href": "https://www.copyright.gov/register/va-useful.html",
+        "note": "The distinction between separately identifiable artistic expression and the function of an object."
+      }
+    ],
+    "taskA": {
+      "title": "Track A • Hand off a finish reference",
+      "instruction": "Write a finish handoff with the reference, the approved-size count and what the accepted swatch cannot establish. Name the appearance reviewer and the person who authorizes downstream work once fit and version are cleared."
+    },
+    "taskB": {
+      "title": "Track B • Write a pattern release note",
+      "instruction": "Name the pattern pieces or markings from the current record, the approved-size count and the missing measurement that holds M. Specify who clears fit and who authorizes the cutter, and identify what may proceed."
+    },
+    "rubricTitle": "Check your selected track",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose either track. Meet both common checks and both checks for your track.",
+    "rubricItems": [
+      "Common: Identify V3 and one approved S size out of two intended sizes.",
+      "Common: Keep M on hold and distinguish the approving decision from the cutter who executes it.",
+      "Track A: Name Swatch C2 and the limited approval for color and motif placement.",
+      "Track A: Keep new appearance changes with the client and downstream execution under the sample lead.",
+      "Track B: State M lacks approved waist and verify S pieces have the required markings.",
+      "Track B: Assign fit approval to the fit lead and say which size the sample lead can authorize for the cutter."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "For V3, hand off Swatch C2 as the accepted color and motif-placement reference. The client approves changes to those attributes. It does not establish measurements or fit. The packet supports one approved size, S, out of two intended sizes, while M stays on hold for its missing approved waist. After fit approval, the sample lead authorizes the cutter to use the named V3 S pieces. V2 cannot be used.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "V3 supports one approved size out of two intended sizes. S has a reviewed front and back with grainlines, notches and seam allowances. M is held because its waist is absent from the approved fit sheet. Have the fit lead approve the M measurement and the reviewed pieces before that size can be reconsidered. The sample lead can authorize the cutter to use V3 for S. Superseded V2 remains out of release.",
+    "factSummary": "The simulated studio is working from packet V3 for two intended sample sizes, S and M. A client accepted Swatch C2 for color and motif placement. S has an approved waist and reviewed front and back pattern pieces with grainlines, notches and seam allowances. M has draft front and back pieces, but its waist is absent from the approved fit sheet. V2 was superseded. Count approved sizes as the numerator and both intended sample sizes as the denominator.\n\nThe client signs off on changes to the appearance reference. The fit lead approves measurements and reviewed pattern pieces. After fit approval the sample lead authorizes the sample cutter to use the named revision and size. No cutter is authorized to use V2."
+  },
+  "tools": {
+    "title": "Pick the next step that fits your decision",
+    "summary": "Choose one tool for the question you still have. Read the job profiles for a closer look at each role’s tasks and entry routes.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Use the interest profile when several kinds of work appeal to you and you need a starting vocabulary.",
+        "purposeHint": "Pick an activity to investigate from your interest pattern.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Use this when the role sounds appealing but the working conditions may decide whether you can sustain it.",
+        "purposeHint": "Identify a work condition worth testing in a real job description.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Choose another pair if you found a related title that owns a different part of the handoff.",
+        "purposeHint": "Put two job profiles side by side.",
+        "ctaLabel": "Choose a pair",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Interview worksheet",
+        "tone": "accent",
+        "title": "Career interest worksheet",
+        "description": "Capture your target role, the evidence that changed your mind, and one concrete follow-up for a recruiter or mentor.",
+        "purposeHint": "Record a question you can use.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each career profile",
+    "profileLinks": [
+      {
+        "label": "Craft Artist",
+        "href": "/en/career/jobs/craft-artists"
+      },
+      {
+        "label": "Fabric and Apparel Patternmaker",
+        "href": "/en/career/jobs/fabric-and-apparel-patternmakers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How do a studio wage and a patternmaking contract compare?",
+      "answer": "A wage compensates defined working hours or salaried duties. A freelance pattern fee can be quoted by style and size range with separate terms for fittings, changes and extra issues. Check whether owning a fit correction through release is recognized in leveling, or whether a studio role’s pay changes when it adds client or edition responsibility. Avoid jobs limited to renaming files or repeat finishing if you need to learn the core decision. For comparable same-city work, put paid hours, benefits, revision exposure, equipment, transportation and owner overhead in separate columns."
+    },
+    {
+      "id": "ai",
+      "question": "What can automation and AI help with in 2026?",
+      "answer": "CLO can apply size groups and specified grade rules across pattern pieces. That is structured automation. Illustrator Generative Recolor can propose color variations on a supplied vector reference, useful when a studio is exploring a palette. The wearer, approved specifications and sample review determine fit. A human compares changes across adjoining pieces and verifies the actual textile and finish against the accepted reference. A digital rendering cannot certify a label claim or decide whether a pattern is cleared for cutting."
+    },
+    {
+      "id": "entry",
+      "question": "Do I need a fashion degree to become a patternmaker?",
+      "answer": "Start from the expected proof. A sample room may want a corrected base pattern and readable pieces. Education can provide instruction and access to fitting review, while some workers build experience in garment construction or alterations. A software portfolio that only shows attractive 3D images leaves construction, fit and version review unproven. Compare target postings and choose the lowest-cost route that provides hands-on feedback and a record of corrected work."
+    },
+    {
+      "id": "rights",
+      "question": "Can someone take a handmade garment pattern into production?",
+      "answer": "Check the work agreement and material supplied before a team reuses it. The U.S. Copyright Office explains that separately identifiable artistic expression can have different treatment from the utilitarian aspects of clothing. The artist’s reference, the production pattern, commercial permission and the approved fit are separate questions. An internal sign-off can clear a design choice without resolving who may reproduce an element outside the project."
+    },
+    {
+      "id": "handoff",
+      "question": "What should a patternmaker get from a maker?",
+      "answer": "Ask for the exact reference version, which material and visual attributes are fixed, and the limits of accepted variation. Then obtain the size and fit specification from the party that owns it. A completed reference sample may tell you where an accent belongs at one scale. It leaves the movement and proportions for a size range to be measured, decided and tracked through the reviewed pattern."
+    },
+    {
+      "id": "shop",
+      "question": "Can one person do both jobs in a small studio?",
+      "answer": "Yes, a maker who drafts and grades garments can perform both sets of tasks. Keep their work products distinguishable. Once another person cuts pieces or a different size enters the order, the reviewed pattern needs to carry details that the finish sample alone cannot communicate. If the opening combines both, inspect how the schedule budgets selling, prototyping, fitting and repeat production so those tasks do not all compete for the same uncounted hours."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "U.S. occupation tasks and entry routes",
+      "links": [
+        {
+          "label": "Craft Artist O*NET task profile",
+          "href": "https://www.onetonline.org/link/summary/27-1012.00"
+        },
+        {
+          "label": "Fabric and Apparel Patternmaker O*NET task profile",
+          "href": "https://www.onetonline.org/link/summary/51-6092.00"
+        },
+        {
+          "label": "BLS craft and fine artists",
+          "href": "https://www.bls.gov/OOH/arts-and-design/craft-and-fine-artists.htm",
+          "note": "distinguish exact craft data from broad article title, employee versus independent."
+        },
+        {
+          "label": "BLS occupational projections and characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Detailed SOCs and typical education and training for entry."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 U.S. and state employee wages",
+      "links": [
+        {
+          "label": "Craft Artist national annual percentiles",
+          "href": "https://www.onetonline.org/link/localwages/27-1012.00",
+          "note": "United States annual wages table, p10 through p90, BLS May 2025."
+        },
+        {
+          "label": "Fabric and Apparel Patternmaker national annual percentiles",
+          "href": "https://www.onetonline.org/link/localwages/51-6092.00",
+          "note": "United States annual wages table, p10 through p90, BLS May 2025."
+        },
+        {
+          "label": "Craft Artist California wages",
+          "href": "https://www.onetonline.org/link/localwages/27-1012.00?st=CA",
+          "note": "Annual wages table, state row, May 2025 OEWS."
+        },
+        {
+          "label": "Craft Artist New York wages",
+          "href": "https://www.onetonline.org/link/localwages/27-1012.00?st=NY",
+          "note": "Annual wages table, state row, May 2025 OEWS."
+        },
+        {
+          "label": "Fabric and Apparel Patternmaker California wages",
+          "href": "https://www.onetonline.org/link/localwages/51-6092.00?st=CA",
+          "note": "Annual wages table, state row, May 2025 OEWS."
+        },
+        {
+          "label": "Fabric and Apparel Patternmaker New York wages",
+          "href": "https://www.onetonline.org/link/localwages/51-6092.00?st=NY",
+          "note": "Annual wages table, state row, May 2025 OEWS."
+        },
+        {
+          "label": "BLS May 2025 technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "OEWS wage definition, survey coverage and reporting method."
+        },
+        {
+          "label": "BLS statewide May 2025 tables",
+          "href": "https://www.bls.gov/oes/2025/may/oessrcst.htm",
+          "note": "geographic tables and downloads."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "How to compare net price, grants and loans."
+        }
+      ]
+    },
+    {
+      "id": "practice-authority",
+      "title": "U.S. guidance and named state examples",
+      "links": [
+        {
+          "label": "FTC Textile and Wool Acts guide",
+          "href": "https://www.ftc.gov/business-guidance/resources/threading-your-way-through-labeling-requirements-under-textile-wool-acts",
+          "note": "product coverage, fiber content, origin and dealer/manufacturer identity."
+        },
+        {
+          "label": "FTC Care Labeling Rule",
+          "href": "https://www.ftc.gov/legal-library/browse/rules/care-labeling-textile-wearing-apparel-certain-piece-goods",
+          "note": "rule summary, manufacturers/importers and care instructions for covered goods."
+        },
+        {
+          "label": "California CDTFA seller registration",
+          "href": "https://cdtfa.ca.gov/formspubs/pub51/getting-started-and-filing-your-return.htm",
+          "note": "temporary sales including craft fairs can trigger seller's permit."
+        },
+        {
+          "label": "New York Department of Taxation and Finance sales tax registration",
+          "href": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/how_to_register_for_nys_sales_tax.htm",
+          "note": "taxable sales at shows, regular Certificate of Authority, separate from credential for worker."
+        },
+        {
+          "label": "U.S. Copyright Office Useful Articles",
+          "href": "https://www.copyright.gov/register/va-useful.html",
+          "note": "The distinction between separately identifiable artistic expression and the function of an object."
+        },
+        {
+          "label": "California Arts Council fellowship",
+          "href": "https://arts.ca.gov/grant_program/individual-artists-fellowship/",
+          "note": "Regional application routes and applicant residency. Check the regional program for timing."
+        },
+        {
+          "label": "NYSCA individual artist resources",
+          "href": "https://arts.ny.gov/resources/individual-artist-resources",
+          "note": "Artist entrepreneurship resources, including planning, finance and marketing."
+        }
+      ]
+    },
+    {
+      "id": "practice-material",
+      "title": "Practice materials and documented tools",
+      "links": [
+        {
+          "label": "CLO Apply Grading",
+          "href": "https://support.clo3d.com/hc/en-us/articles/360000742948-Apply-Grading",
+          "note": "existing or new Size Group assigned to a pattern."
+        },
+        {
+          "label": "CLO Set Grading",
+          "href": "https://support.clo3d.com/hc/en-us/articles/115015798567-Set-Grading",
+          "note": "per-point or segment offsets relative to selected size."
+        },
+        {
+          "label": "Adobe Illustrator Generative Recolor",
+          "href": "https://helpx.adobe.com/illustrator/desktop/use-generative-ai/recolor-artwork-with-generative-recolor.html",
+          "note": "October 27 2025, colored vector variation and designer selection."
+        }
+      ]
+    }
+  ]
+}

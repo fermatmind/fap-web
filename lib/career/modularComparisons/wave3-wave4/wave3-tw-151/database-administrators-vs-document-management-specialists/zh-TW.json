@@ -1,0 +1,592 @@
+{
+  "pairId": "database-administrators-vs-document-management-specialists",
+  "locale": "zh-TW",
+  "title": "資料庫管理師 vs 企業文件與知識管理專員：舊版讀得回，核准版還缺什麼",
+  "description": "用一張受控文件恢復交接單比較資料庫管理師與企業文件與知識管理專員，分清快照、版次、發行與臺灣薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "受控文件恢復交接單 K6 只附舊版讀回紀錄；新版主件備查卡在，但獨立附表沒見到。資料庫管理師要證明哪個快照讀出哪一版、何時可以請維運主管驗收。企業文件與知識管理專員要追有效版、主件與附表，請文件所有人決定是否能發受控副本。想確保資料服務有證據可恢復，先看資料庫管理；更在意同事拿到的是哪一份有效文件，先看文控。",
+    "roleA": {
+      "badgeTitle": "資料庫管理師",
+      "riasecLabel": "何倫 CIE",
+      "aliases": "資料庫管理師、DBA、資料庫維運工程師。工作依平台及雇主管理範圍。",
+      "keywords": "備份清冊、快照、讀回、維護交班"
+    },
+    "roleB": {
+      "badgeTitle": "企業文件與知識管理專員",
+      "riasecLabel": "何倫 CIE",
+      "aliases": "企業文件與知識管理專員、文管、文控、文件管理。職缺可偏品質文件、知識庫或技術檔案。",
+      "keywords": "版次、主件、附件、受控副本"
+    },
+    "interviewBoundaryTitle": "問這一版到底由誰核",
+    "interviewBoundaryQuestions": [
+      "讀回驗收會對照快照、原件版本與回條，誰簽可用？",
+      "誰核准發行，附件沒到時怎麼讓使用人知道手上沒有完整的核准版？"
+    ],
+    "riasecBoundaryNote": "何倫可幫你分辨喜不喜歡維持秩序、找差異和解釋證據。兩職可以合作，面試仍要看實際場地、時間與責任。"
+  },
+  "topology": {
+    "title": "同一張交接單，兩種可用",
+    "summary": "備份和讀回各查原件。文件已核准仍要找齊附件，發行權限又另有確認者。",
+    "ariaLabel": "左側讀回證據，右側文件版次",
+    "leftZoneTitle": "資料庫管理師交運作證明",
+    "leftSteps": [
+      {
+        "title": "認清快照編號",
+        "detail": "先在同一交接單註資料時間與備份清冊編號。備份表只說有哪個候選物件。"
+      },
+      {
+        "title": "對讀回與內容版本",
+        "detail": "找既有讀回原件的快照編號、內容版本與核對時間。沒有讀回就照樣標缺。"
+      },
+      {
+        "title": "交維運主管",
+        "detail": "提出可以對得上的版本及待驗清單，獲授權的人再處理；不替文件所有人決定發行。"
+      }
+    ],
+    "centerZoneTitle": "受控文件恢復交接單 K6",
+    "upperBridge": {
+      "title": "維運交文件線索",
+      "line1": "回報可重查的原快照和版本。",
+      "line2": "資料讀得到只是文控確認的其中一個輸入。"
+    },
+    "lowerBridge": {
+      "title": "文控回可發版本",
+      "line1": "發行紀錄保留擬用版本與覆核責任。",
+      "line2": "用戶仍須知道附件是否完整、哪一版可用。"
+    },
+    "rightZoneTitle": "文管交有效件與發行依據",
+    "rightSteps": [
+      {
+        "title": "定原核准件",
+        "detail": "從核准紀錄查是哪個版本有效。以清冊分主件、附件種類、應有與實見。"
+      },
+      {
+        "title": "追缺件並留原狀",
+        "detail": "獨立附表沒見到，先寫待查。舊版保留不同用途，不能因可讀就拿來取代。"
+      },
+      {
+        "title": "送文件所有人確認",
+        "detail": "提出補取來源及發行範圍，是否發受控副本由授權責任核准。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "資料庫工作及文控工作的日常手感",
+    "summary": "五列先看責任與工具。另三列比較培訓、正式交接和後續方向。",
+    "roleAColumn": "資料庫管理師",
+    "roleBColumn": "企業文件與知識管理專員",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "交付物",
+        "roleA": "備份與可恢復性證據、讀回記錄、維運交班及待驗事項。交班人可回查快照與變更。",
+        "roleB": "版次索引、主附件點收、發行與回收紀錄。讓接手者查到現行有效件和受控副本的用途。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "雇主場域",
+        "roleA": "企業資訊、託管廠商、系統整合及大型內部平台。服務更換、備份週期與接手時要查維護。",
+        "roleB": "企業品保、工程行政、製造或知識管理團隊。有稽核、換版、跨部門交接時要對發布範圍。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一線工具",
+        "roleA": "資料庫管理工具、備份清冊、快照、讀回驗收與維護工單。在職依正式工具與權限。",
+        "roleB": "文件管理系統、版本樹、發行清單、受控副本與閱覽紀錄。紙本與獨立附檔分欄。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "長時間坐班對資料，另有維護時段、突發交班及細節追查。問值班時數、有無代班。",
+        "roleB": "大量細項要核紙本與數位版。遇多部門催發布、格式不一或稽核時，要重複對照與催補。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "誰核准",
+        "roleA": "備份及還原能力由維運主管等權責驗收，是否變更正式環境走授權。",
+        "roleB": "文件是否正式使用由文件所有人依內控核，承辦的點收紀錄只證實際見到的內容。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "入門能力",
+        "roleA": "有資訊、資料庫或維運背景，先練看備份與讀回物件、查來源、用清楚文字寫未知。",
+        "roleB": "有行政、品質或工程文件經驗，先練文件編號、版次與附件清點，準備一頁可查的發行摘要。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "遇缺件要交什麼",
+        "roleA": "不能把清冊當驗收。先交現行可讀證據、待驗編號、範圍及負責人。",
+        "roleB": "不能把舊版補進新版。要能說已核的是哪版、缺一件先找誰及如何回覆使用者。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "下一條職涯",
+        "roleA": "可往資料可靠性、大型平台維運或服務管理。先了解是否主導驗收或只做告警轉送。",
+        "roleB": "可往文件治理、稽核或知識管理改善。問可否設分類及發行規則，還是長期只掃描。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "K6 新版發行卡少一份附表",
+    "summary": "兩人都收到十一時的受控文件恢復交接單，各看自己的附件和共同封面。要把讀得到和准發行分開。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "主件核准版 V4，應有主件與一份獨立附表。主件備查卡可見，附表未見。另有快照 P3 讀回 V3，P4 只見清冊。",
+    "triggerCaveat": "P4 無讀回紀錄，V4 附表仍待查。無修改原件、補寫證據或發布授權。",
+    "rows": [
+      {
+        "stage": "驗讀來源",
+        "roleLabel": "資料庫管理師",
+        "tone": "roleA",
+        "verifiedFacts": "維運附件可證 P3 對 V3；P4 只有清冊列。",
+        "openGaps": "P4 讀回及其可證內容版本未知。",
+        "actionAndApproval": "保留清冊原狀，分列 V3 已證及 P4 待驗，只交維運主管核對。"
+      },
+      {
+        "stage": "核文件及附件",
+        "roleLabel": "企業文件與知識管理專員",
+        "tone": "roleB",
+        "verifiedFacts": "V4 已核，主件備查卡有；獨立附表應一份。",
+        "openGaps": "附表未見，是否可發行及補取窗口待查。",
+        "actionAndApproval": "留缺件和版次，請文件所有人核補件與發行。"
+      },
+      {
+        "stage": "主管分別核",
+        "roleLabel": "維運主管及文件所有人",
+        "tone": "roleB",
+        "verifiedFacts": "兩份附件可回查同一個十一時截點。",
+        "openGaps": "沒見同版可讀證據和完整附件。",
+        "actionAndApproval": "兩線各視下一份核准文件，不改原狀態。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "能交班的摘要必須可追",
+    "recoveryAcceptanceCriteria": "只寫認得的物件、來源與結論權責。未見附表不推不存在，舊版可讀也不能代替新版。",
+    "defenseLayerNote": "機關表可借主件與獨立附件欄位；題目是民營受控文件，內控、發行與保存規則回實際雇主。"
+  },
+  "payAndCerts": {
+    "title": "先看維運與發行責任，再折算薪資",
+    "summary": "兩種工作也許都用檔案，但資通統計的寬類尺度不能替文控決定待遇。",
+    "salaryHeading": "臺灣全時受僱的全體及資訊服務業欄",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3 工業及服務業全體，資訊及通訊專業人員 114 年 7 月平均經常性薪資新臺幣 75,442 元，113 年全年平均薪資所得 121.3 萬元。表 12 資訊服務業同組、同期間和單位為 104,790 元、150.2 萬元。月欄限 114 年 7 月底在職，年欄限 113 年全年均在職，皆為全時受僱；政府機關、小學以上公私立學校、兼職及自營排除。機關、學校與外包檔案要另核。資通寬組含資料庫專業、未拆資料庫管理師，文控無可用同名單列；不能從寬組算同城薪差。\n\n資料庫管理職缺要問日班、假日維護或值守的固定津貼與條件給付。文控要查是否兼稽核、換版及發行窗口，固定本薪、保證月數、職務津貼與年度績效分列。新職級是否認列獨立驗收或版本責任，要看雇主各怎麼評。\n\n先用同城、同職等、同雇用型態、同工時的年保證收入比，再把夜間回應、倉庫或廠區通勤、稽核支援及加班估進去。若有輪值補休或達成才給的獎金，單獨列條件、時點和成本，不能當每月保底。",
+    "certs": [
+      {
+        "name": "資料庫平台與維運權責",
+        "officialScope": "原廠備份與還原章提供平台概念，臺大歷史雇主樣本列效能、維護、備份及還原。",
+        "workplaceBoundary": "原廠訓練或雇主採認能力並不授予公司資料權限。受託人、覆核者與可批准變更者依雇主規則。",
+        "verificationTips": "問目標平台與訓練、文件及維護時段，拿讀回交班紙卡說明自己能追到哪個證據。",
+        "officialLinks": [
+          {
+            "label": "PostgreSQL 19 備份與還原章",
+            "href": "https://www.postgresql.org/docs/19/backup.html"
+          },
+          {
+            "label": "臺大職涯資料庫管理師樣本",
+            "href": "https://career.ntu.edu.tw/board/download/sn/1042#page=9"
+          },
+          {
+            "label": "資安署115年稽核成果",
+            "href": "https://moda.gov.tw/ACS/press/news/press/21692"
+          }
+        ]
+      },
+      {
+        "name": "文控、點收及發行場域",
+        "officialScope": "檔案局公開格式供機關點收；民營工作由雇主規範、品質制度與委託分工。",
+        "workplaceBoundary": "能管理索引、受控副本或版本紀錄是工作能力。特定專案要的資格與文件所有人核可權須分開。",
+        "verificationTips": "問證明是否是招聘偏好、合約要求或內訓，查更新版、缺件和發行應由誰處置。",
+        "officialLinks": [
+          {
+            "label": "檔案局機關檔案點收實例",
+            "href": "https://www.archives.gov.tw/tw/arctw/337-8468.html"
+          },
+          {
+            "label": "檔案局機關檔案點收要點",
+            "href": "https://www.archives.gov.tw/tw/arctw/156-1784.html"
+          },
+          {
+            "label": "中山大學校刊企業文管徵才",
+            "href": "https://www.cm.nsysu.edu.tw/p/404-1024-338523.php?Lang=zh-tw"
+          },
+          {
+            "label": "富邦人壽資訊作業管制實習",
+            "href": "https://cd.nccu.edu.tw/news/view/1627"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "去面試問最難查的三個點",
+    "interviewChecklistQuestions": [
+      {
+        "label": "資料完整",
+        "question": "哪份原件能重證新版已讀回？服務驗收由誰簽？"
+      },
+      {
+        "label": "發行閉環",
+        "question": "發行時是否必查主附件？補取不到須找誰？"
+      },
+      {
+        "label": "專業學習",
+        "question": "新人有機會做讀回覆核或參與版次與索引管理嗎？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "桌面作品",
+    "title": "四週做讀回摘要或新版發行簿",
+    "summary": "讀資安署公開稽核第一項與檔案局點收表1，再用 K6 與新增合成卡。只讀資料並畫表。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "交可追讀回摘要",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "用 K6 畫快照、讀回、內容版與覆核人，說清十一時既有資料。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "把資安署稽核第一項另做公開證據對照。離線可用「定期資料備份、還原測試、離線或隔離備份」三項，分「制度欄／所需完成紀錄」，不把例行安排寫成結果。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "新增 K6b 紙卡「十二時 P4 新有讀回紀錄，記 V4 主件，未載獨立附表」。列前後證據及待問，不改發行狀態。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交審核摘要和兩版紀錄，請同伴指出可讀證據與附件未確知的分線。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "交版本索引",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "先用 K6 寫 V4 主件備查卡、附表應一實未見及所有人未核發。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "從檔案局點收第2節表1另做材料索引。離線用文號、主件媒體、獨立附件媒體與數量、承辦分欄。拿合成原件「表甲兩頁、單列一張照片」填一筆，提公司是否採用。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀獲准的 K6b 文控附件。V4 主件備查卡仍在，獨立附表未見，發行欄未簽；填附件狀態和待核發行兩欄，交文件所有人。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交公開索引、K6 版次及發行待核清單，請同伴按作件和來源核。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把不想承擔的責任也寫進履歷準備",
+    "summary": "各自選技能和環境，最後想像你能不能接受一個月反覆做同樣的查核。",
+    "skillsHeading": "我想練的技能",
+    "skillsOptions": [
+      {
+        "id": "backup",
+        "track": "roleA",
+        "label": "辨識清冊與讀回",
+        "summary": "保持兩欄，讓時間和物件能追。",
+        "interviewQuestions": [
+          "公司已把讀回及備份分欄嗎？"
+        ]
+      },
+      {
+        "id": "sign",
+        "track": "roleA",
+        "label": "把未知交給覆核",
+        "summary": "說明欠哪頁原件、哪位主管核。",
+        "interviewQuestions": [
+          "資料庫維運是否有正式核可標準？"
+        ]
+      },
+      {
+        "id": "version",
+        "track": "roleB",
+        "label": "追版次與附件",
+        "summary": "分主件和獨立附表，核舊版是否仍准用。",
+        "interviewQuestions": [
+          "文控新人可見生效與歷史資料嗎？"
+        ]
+      },
+      {
+        "id": "publish",
+        "track": "roleB",
+        "label": "解釋哪些可發行",
+        "summary": "保留有效件、接收者及限制。",
+        "interviewQuestions": [
+          "誰可發受控副本，怎麼核變動？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我會核的環境",
+    "conditionsOptions": [
+      {
+        "id": "window",
+        "track": "roleA",
+        "label": "是否可接受維護時段",
+        "summary": "維護或輪值有額外時間，問支援頻度及交班。",
+        "interviewQuestions": [
+          "週末有人代理或需要到場嗎？"
+        ]
+      },
+      {
+        "id": "systems",
+        "track": "roleA",
+        "label": "能持續讀資料和摘要",
+        "summary": "忙時也要按版本追原件而不是用口頭判斷。",
+        "interviewQuestions": [
+          "新人是否有覆核人可問？"
+        ]
+      },
+      {
+        "id": "paper",
+        "track": "roleB",
+        "label": "能接受一批批核文件",
+        "summary": "紙本和電子附件要耐性找，問稽核前加班。",
+        "interviewQuestions": [
+          "附件怎麼保存、取件或對盤？"
+        ]
+      },
+      {
+        "id": "chase",
+        "track": "roleB",
+        "label": "願意催件和跟進",
+        "summary": "未收到時可能要反覆說明發行不能提前。",
+        "interviewQuestions": [
+          "文件擁有者及代理怎樣認定？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "什麼情形代表資料可用，什麼文件代表可以發行？",
+      "員工實際有這兩種責任的代理與流程嗎？"
+    ],
+    "crossTrackNote": "遇兼職務先問最終誰核、工時及兩份交付是否各納職等。",
+    "offlinePrintHint": "印 K6 各軌一頁當面試例，記一條已知和一條未核。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜可以讀回哪一版，哪一份能發",
+    "summary": "任選一軌。共用 K6 十一時的受控文件恢復交接單，取自己的附件與共同封面。只寫受權草稿，留待驗與不能發布的原因。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "PostgreSQL 19 備份與還原章",
+        "href": "https://www.postgresql.org/docs/19/backup.html"
+      },
+      {
+        "label": "檔案局機關檔案點收實例",
+        "href": "https://www.archives.gov.tw/tw/arctw/337-8468.html"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "原廠章分備份及還原，檔案局表1分主件和獨立附件。離線畫物件、版次、已見、待補及核可。\n\n維運附件：P3 有讀回 V3 的紀錄；P4 只在備份清冊，沒有讀回紀錄。文控附件：V4 已核，有主件備查卡，獨立附表應一份未見。\n\n兩軌各閱自己的附件，維運主管核讀回，文件所有人核發布。不補寫證據、不改版次狀態。",
+    "taskA": {
+      "title": "寫讀回驗收摘要",
+      "instruction": "列 P3、P4 各自能證的版本或缺口，交維運主管。"
+    },
+    "taskB": {
+      "title": "寫有效件發行摘要",
+      "instruction": "列 V4 的主件與獨立附表，保留發行待核，交文件所有人。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：寫 K6、十一時，標自己的附件。",
+      "共用：只做紙面，兩線原狀態不改。",
+      "A軌：P3 讀回 V3，P4 只清冊未見讀回。",
+      "A軌：新版證據待驗，交維運主管。",
+      "B軌：V4 已核、主件備查卡有，獨立附表應一未見。",
+      "B軌：找所有人核補件及發行，不先發受控副本。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "K6 十一時只看維運附件。P3 可追到讀回 V3 的紀錄；P4 只列在備份清冊。P4 是否讀回、可證內容版本及讀回結果仍待查。我保留原清冊狀態和兩筆來源編號，整理已證版本與待驗項，只交維運主管核新版證據。這張紙面草稿不執行讀回，也不發出文件。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "K6 十一時只看文控附件。核准版 V4 的主件備查卡可見，獨立附表應一份，目前沒有看到，仍留待查。我把版次、主件、附表欄與發行待核交文件所有人，請確認授權補取窗口及是否能發受控副本。只提交摘要，不代補附件，原狀態不變。"
+  },
+  "tools": {
+    "title": "從兩種交班選下一步",
+    "summary": "想想哪份草稿更想從頭到尾做完，選一個入口。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "先看活動興趣",
+        "description": "偏好讀資料、分類或追查，何倫可幫探索。",
+        "purposeHint": "適合還沒選專業方向。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對工作方式",
+        "description": "用值班、細節核對和跨組追文件當作選擇題。",
+        "purposeHint": "目前作答頁與完整興趣報告範例使用簡體中文。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "再比相近工作",
+        "description": "想做品質或典藏，但不想值班，可另找兩職。",
+        "purposeHint": "帶著一個時間問題去對照。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "記下自己的案例",
+        "description": "把讀回或發行摘成一份匿名手稿，留下兩個面試問題。",
+        "purposeHint": "記得先確認公司是否許可使用原材料。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "資料庫管理師職業檔案",
+        "href": "/zh-TW/career/jobs/database-administrators"
+      },
+      {
+        "label": "企業文件與知識管理專員職業檔案",
+        "href": "/zh-TW/career/jobs/document-management-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "版本核准了，代表一找到副本就能發嗎？",
+      "answer": "先對準核准版本、完整附件及發行範圍。能讀一份只證某來源的可用狀態，是否准發回文件所有人與內控要求。"
+    },
+    {
+      "id": "faq-2",
+      "question": "備份和文件索引可以給同一人管嗎？",
+      "answer": "有混合職務時，維運與文管的核准欄仍各自保留。先問兩線交付影響、值班及取得授權的條件。"
+    },
+    {
+      "id": "faq-3",
+      "question": "2026 年工具能幫兩邊做什麼？",
+      "answer": "可以索引檔名、整理讀回時間摘要、標示缺欄或產草稿。真實版本、附件出處與發行許可依原件及權責覆核，機密資料須獲准才交工具。"
+    },
+    {
+      "id": "faq-4",
+      "question": "談薪應注意哪四件？",
+      "answer": "列固定本薪、保底月數、固定津貼及達標給付；問讀回覆核、發行權與文件治理是否納入定級調薪。核清是否只盯告警或只掃描，能否做真實覆核和交件。以同城、同職等、同雇用型態、同工時比較，再算值守、交通和稽核支援。"
+    },
+    {
+      "id": "faq-5",
+      "question": "做過行政文件，能轉資料庫維運嗎？",
+      "answer": "可先練識別編號、版本、時間和驗收證據，再查目標所需平台與訓練。若仍最想保持可用文件及索引，文控可能有更直接的職涯入口。"
+    },
+    {
+      "id": "faq-6",
+      "question": "機關表上的保存欄，每家公司都要一樣嗎？",
+      "answer": "機關與企業各有適用規則。公開表可用來練欄位及點收；工作須核公司內控與有效文件，不能代替專業簽核。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "全體資通職類與資訊服務業",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部完整報告表 3 資訊及通訊專業人員",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=31"
+        },
+        {
+          "label": "勞動部完整報告表 12 出版影音及資通訊業子業別",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=122"
+        }
+      ]
+    },
+    {
+      "id": "maintenance",
+      "title": "資料庫維運原件",
+      "links": [
+        {
+          "label": "臺大職涯資料庫管理師樣本",
+          "href": "https://career.ntu.edu.tw/board/download/sn/1042#page=9"
+        },
+        {
+          "label": "PostgreSQL 19 備份與還原章",
+          "href": "https://www.postgresql.org/docs/19/backup.html"
+        },
+        {
+          "label": "資安署115年稽核成果",
+          "href": "https://moda.gov.tw/ACS/press/news/press/21692"
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "文控雇主與檔案點收原件",
+      "links": [
+        {
+          "label": "中山大學校刊企業文管徵才",
+          "href": "https://www.cm.nsysu.edu.tw/p/404-1024-338523.php?Lang=zh-tw"
+        },
+        {
+          "label": "富邦人壽資訊作業管制實習",
+          "href": "https://cd.nccu.edu.tw/news/view/1627"
+        },
+        {
+          "label": "檔案局機關檔案點收要點",
+          "href": "https://www.archives.gov.tw/tw/arctw/156-1784.html"
+        },
+        {
+          "label": "檔案局機關檔案點收實例",
+          "href": "https://www.archives.gov.tw/tw/arctw/337-8468.html"
+        },
+        {
+          "label": "檔案法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030134"
+        }
+      ]
+    }
+  ]
+}

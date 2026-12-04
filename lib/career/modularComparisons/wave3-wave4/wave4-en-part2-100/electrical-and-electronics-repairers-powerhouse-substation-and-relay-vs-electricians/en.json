@@ -1,0 +1,571 @@
+{
+  "pairId": "electrical-and-electronics-repairers-powerhouse-substation-and-relay-vs-electricians",
+  "locale": "en",
+  "title": "Powerhouse and Substation Repairers vs. Electricians: Which Electrical Work Fits You?",
+  "description": "Compare relay and substation repair with electrician work by equipment, training, pay and work conditions.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A utility needs a protection relay record reviewed; a building needs a circuit identified for a new installation. Both involve electrical systems, but the work object and the people who approve the next step differ. Powerhouse, substation and relay repairers maintain assigned generation and delivery equipment and its protection or controls. Electricians install, maintain and repair assigned wiring, equipment and fixtures in settings that may include buildings or industrial facilities. Job titles overlap, so compare the equipment, training and actual scope rather than assuming two advertisements describe the same work.",
+    "roleA": {
+      "badgeTitle": "Powerhouse, substation and relay repairer",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Relay technician, substation technician",
+      "keywords": "Protective relay, substation, settings, work order"
+    },
+    "roleB": {
+      "badgeTitle": "Electrician",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Inside wireman, maintenance electrician",
+      "keywords": "Circuit, conduit, electrical drawing, apprenticeship"
+    },
+    "interviewBoundaryTitle": "Ask about the actual assignment",
+    "interviewBoundaryQuestions": [
+      "Which protection and control equipment would I learn, who reviews settings and how is a record closed?",
+      "Which wiring and equipment will I install or maintain, and how are apprenticeship hours and supervision recorded?"
+    ],
+    "riasecBoundaryNote": "These labels rank the top three values in FermatMind’s six-axis occupation vectors. O*NET also publishes shorter interest codes. Interests identify activities to explore, not electrical competence, legal qualification or a hiring outcome."
+  },
+  "topology": {
+    "title": "One feeder, two coordinated records",
+    "summary": "In this fictional facility, a utility feeder supplies a building pump circuit. A protection-record gap and a circuit-identification gap must be resolved together before the operations lead decides the next step.",
+    "ariaLabel": "A relay repairer and an electrician hand feeder and pump-circuit records to an operations lead",
+    "leftZoneTitle": "Utility protection",
+    "leftSteps": [
+      {
+        "title": "Identify the asset",
+        "detail": "Connect the relay identifier to the correct substation, work order and controlled drawing. An identification mismatch remains open."
+      },
+      {
+        "title": "Review the protection record",
+        "detail": "Record the available setting and functional information, its version and what is missing. A public manual does not establish the actual device condition."
+      },
+      {
+        "title": "Hand off to the utility lead",
+        "detail": "The relay repairer sends the feeder identifier, protection record and unresolved result to the utility lead and operations lead. The missing result is not a successful test."
+      }
+    ],
+    "centerZoneTitle": "Shared feeder and pump load",
+    "upperBridge": {
+      "title": "Protection handoff",
+      "line1": "Feeder identity and documented relay result",
+      "line2": "Repairer sends the reviewed record to the operations lead"
+    },
+    "lowerBridge": {
+      "title": "Circuit handoff",
+      "line1": "Pump circuit, disconnect identity and marking record",
+      "line2": "Electrician sends the reviewed record to the operations lead"
+    },
+    "rightZoneTitle": "Building electrical work",
+    "rightSteps": [
+      {
+        "title": "Identify the circuit",
+        "detail": "Match the request to the building drawing and intended load. An informal description alone does not identify the actual disconnect."
+      },
+      {
+        "title": "Review the documentation",
+        "detail": "Note the purpose marking question and missing information. The applicable requirements and installation need assessment in context."
+      },
+      {
+        "title": "Hand off to the site lead",
+        "detail": "The electrician sends the matched pump-circuit drawing and identification question to the site and operations leads. The two records refer to the same fictional feeder, but neither establishes its physical condition."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the equipment and the working day",
+    "summary": "Both roles need electrical knowledge; assigned systems, records and entry routes differ.",
+    "roleAColumn": "Powerhouse and relay repairer",
+    "roleBColumn": "Electrician",
+    "expandButtonLabel": "Show 4 more rows: conditions, entry, authority and transfer",
+    "collapseButtonLabel": "Hide 4 rows: conditions, entry, authority and transfer",
+    "rows": [
+      {
+        "id": "object",
+        "dimension": "Work object",
+        "roleA": "Repairers work with assigned generating-station and substation electrical equipment and in-service relays. A relay technician may work with protection, monitoring or control equipment; the specific employer determines which assets and duties are included. A substation electrician title can refer to this work, so read the task list carefully.",
+        "roleB": "Electricians work on electrical wiring, equipment and fixtures. An inside wireman may follow a building plan for conduit and circuits, while a maintenance electrician may work on facility equipment. These are examples of different assignments, not interchangeable job descriptions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "output",
+        "dimension": "Deliverable",
+        "roleA": "A work record connects the asset and controlled document to the assigned maintenance, observed results and unresolved issues. A settings discrepancy needs the appropriate reviewer; recording a result is not the same as approving a setting or returning equipment to service.",
+        "roleB": "An installation or maintenance record connects an assigned circuit, drawing revision, work performed and outstanding issues. The employer and applicable inspection process determine acceptance. A neat circuit schedule alone does not prove a physical installation is compliant.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Controlled one-line diagrams, relay manuals, setting records and test instruments are part of the technical environment. Instrument selection and any tests belong to trained, authorized personnel using employer procedures. A document version is as important as the device name when a lead reviews a record.",
+        "roleB": "Electrical drawings, conductor and conduit information, installation instructions and measuring tools support assigned work. Electricians may read plans, install raceway and wiring, and troubleshoot equipment. Tools and test methods depend on the task, training and safety procedures; a paper exercise is not instruction to use them.",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "Employer and setting",
+        "roleA": "Electric utilities, generating facilities and other power-system employers can assign work around equipment availability and operating requirements. A public city relay technician posting includes protection equipment and documentation. It describes one employer’s assignment, not every job in the occupation.",
+        "roleB": "Electrical contractors and facility employers can assign new construction, renovation or maintenance. Work may move between job sites or stay at one facility. Ask whether the advertised role concentrates on construction, service or industrial maintenance and how its assignments are supervised.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Conditions and trade-offs",
+        "roleA": "Working around operating power equipment makes precise records and following the site’s safety process central. Outdoor substations, unusual schedules or callouts may be part of a particular job; confirm the schedule, physical requirements and training before choosing an offer. Detailed record review may appeal less if you prefer visibly varied installation work.",
+        "roleB": "Construction or facility work can involve standing, climbing, confined work areas and coordination with other trades. Project deadlines and changes to drawings can interrupt a planned sequence. Ask about travel between sites, weather exposure, required personal tools and paid time; these conditions vary by employer and assignment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Training and entry",
+        "roleA": "An employer may value electronics preparation, utility experience or both. One city relay technician posting accepts a relevant two-year technical degree, or a high school diploma or GED with two years of related experience, alongside other stated requirements. Verify the current vacancy and training for its equipment.",
+        "roleB": "An apprenticeship combines supervised work and instruction under its program rules. State classifications and eligibility vary. California’s general electrician certification route for covered C-10 contractor work identifies 8,000 hours and an examination; Washington has its own certificate and trainee routes. These examples do not establish one national license.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Review and responsibility",
+        "roleA": "An assigned technician documents observations for the utility’s reviewer. Changes to protective settings, switching and return to service require the organization’s own decisions and authorized personnel. A training document or simulated record does not delegate those decisions.",
+        "roleB": "A worker follows the assigned scope and routes drawing, circuit or marking discrepancies to the site lead. Permits, inspections, certification and responsibility depend on jurisdiction and work. Neither a paper question nor a job title establishes approval to energize equipment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Transfer and gaps",
+        "roleA": "Electrical theory, careful diagrams and work-order discipline can help a move toward building electrical work. The destination may still require documented apprenticeship hours, classification or an examination; verify how prior experience is evaluated before paying for a program.",
+        "roleB": "Drawing literacy, installation practice and troubleshooting can support a move toward utility work. Relay settings, utility procedures, protection systems and asset-specific qualifications remain new learning. Ask the employer which experience is credited and how a trainee receives supervised access.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A shared feeder and a pump circuit",
+    "summary": "A fictional pump circuit is supplied by a feeder whose protection record needs review.",
+    "triggerLabel": "The handoff: ",
+    "triggerBody": "A fictional facility has feeder F-12 supplying pump circuit C-3. Relay record R-12 names F-12’s protective relay but provides no functional result. C-3 identifies the pump on a drawing but does not identify the actual disconnect or show its marking. The repairer and electrician hand their separate records to the operations lead for a coordinated decision; neither record establishes condition, compliance or permission to work.",
+    "triggerCaveat": "This is a paper scenario. No inspection, testing, isolation, switching or physical work is requested.",
+    "rows": [
+      {
+        "stage": "Review the relay record",
+        "roleLabel": "Relay repairer",
+        "tone": "roleA",
+        "verifiedFacts": "The fictional R-12 identifies the protective relay for feeder F-12, which supplies the pump circuit.",
+        "openGaps": "The functional result and actual condition of the relay are not supplied.",
+        "actionAndApproval": "The repairer sends the feeder identifier, drawing revision and missing-result question to the utility lead and operations lead; no successful result is assumed."
+      },
+      {
+        "stage": "Review the circuit record",
+        "roleLabel": "Electrician",
+        "tone": "roleB",
+        "verifiedFacts": "The fictional C-3 drawing identifies the pump as a load supplied by F-12.",
+        "openGaps": "The actual disconnect identity and its purpose marking have not been documented.",
+        "actionAndApproval": "The electrician sends the drawing, feeder reference and disconnect identification gap to the site and operations leads; no compliance finding is inferred."
+      },
+      {
+        "stage": "Coordinate a decision",
+        "roleLabel": "Operations lead",
+        "tone": "roleB",
+        "verifiedFacts": "Both records refer to F-12 in this simulated handoff; each discipline has identified an unresolved item.",
+        "openGaps": "The protection result, disconnect identification and marking review, approval and assigned executor are not yet documented.",
+        "actionAndApproval": "In this scenario the operations lead is the designated decision maker; after utility and site leads document their reviews, that lead assigns any actual work to a qualified, authorized operator under the organization’s procedures. The reader does not perform or direct the work."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What completes the handoff?",
+    "recoveryAcceptanceCriteria": "The repairer’s F-12 protection record and the electrician’s C-3 identification and marking record must refer to the same feeder and drawing revision. Qualified utility and site reviewers must confirm their respective results are acceptable against the organization’s previously approved criteria and record how any exceptions were resolved. Only after the records and reviews are complete may the designated operations lead record a return decision and assign a qualified, authorized operator. Missing or unacceptable evidence keeps the decision open. Actual safe return follows the employer’s procedures and cannot be inferred from this example.",
+    "defenseLayerNote": "The shared feeder, pump, decision roles and acceptance criteria are fictional. Documentation is not evidence of present equipment condition or permission for the reader to act."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and credentials",
+    "summary": "National occupation estimates help orient a comparison; a specific written offer determines your actual terms.",
+    "salaryHeading": "May 2025 national annual employee wages",
+    "salaryBody": "The OEWS data shown by O*NET covers two distinct, exact occupational groups in the same national market and period. The 10th, 25th, median, 75th and 90th annual percentiles were $65,730, $81,860, $103,020, $118,870 and $129,920 for powerhouse, substation and relay repairers, and $42,640, $49,430, $63,190, $83,940 and $108,510 for electricians. The medians differ by $39,830, a descriptive difference between groups, not a prediction of an individual offer. The repairer 10th percentile exceeds the electrician median, while the electrician 90th percentile exceeds the repairer median: the distributions overlap and differ in employer mix and experience; annual employee estimates exclude self-employment and overtime premiums.\n\nPay can depend on a written hourly rate or classification, paid training, shift arrangements and the actual hours offered. A closed 2026 College Station relay technician posting listed $33.32–$53.61 per hour and a $33.32–$47.67 hiring range. A California public-work inside wireman apprentice determination lists basic hourly rates of $42.99 and $47.77 for its first two periods, with benefits and training amounts separate. These are different places, levels and settings, not matched offers or general market rates. Confirm whether a prospective employer uses a step schedule, how hours and progression are documented, and whether travel, callout or overtime terms apply.\n\nFor two comparable local offers, calculate guaranteed gross cash over the same 12 months from the written rate and paid hours, identifying unpaid gaps rather than assuming a full year. Compare benefit value, overtime, shift premiums and uncertain work separately. For a longer training decision, lay out 60 months of known or guaranteed pay, use zero for unpaid months, and subtract documented tuition after aid, required tools, fees, commuting and borrowing costs. Do not count unpaid time twice or assume a raise, continued employment or a credential that has not yet been earned.",
+    "certs": [
+      {
+        "name": "California general electrician certification",
+        "officialScope": "California DIR describes general electrician certification for covered electricians working for C-10 contractors, including an 8,000-hour route and examination. Registered apprentices in approved programs have a separate status.",
+        "workplaceBoundary": "This construction-contractor scope does not establish that all utility relay repairers need the same certification or that an application grants independent practice.",
+        "verificationTips": "Confirm classification, qualifying experience, current application requirements and exam with DIR.",
+        "officialLinks": [
+          {
+            "label": "California electrician certification",
+            "href": "https://www.dir.ca.gov/dlse/ecu/1a.html"
+          }
+        ]
+      },
+      {
+        "name": "Washington electrician certificate",
+        "officialScope": "Washington L&I describes certificates, trainee requirements and examinations for work in its electrical construction trade.",
+        "workplaceBoundary": "A trainee certificate and a journey-level certificate are different statuses; utility duties are not automatically within the same construction classification.",
+        "verificationTips": "Check the specific work classification, experience and supervision requirements with L&I and the employer.",
+        "officialLinks": [
+          {
+            "label": "Washington electrician licensing",
+            "href": "https://lni.wa.gov/licensing-permits/electrical/electrical-licensing-exams-education/electrician"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for an actual offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Which protection assets or building circuits are assigned, and who reviews changes?"
+      },
+      {
+        "label": "Training",
+        "question": "Which hours count toward the applicable program or state classification, and who pays for instruction?"
+      },
+      {
+        "label": "Compensation",
+        "question": "What hours are guaranteed, and how are callouts, travel, tools and benefits treated?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Use these questions to investigate the role, not to score your suitability or demonstrate electrical qualification.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "records",
+        "track": "roleA",
+        "label": "Read a protection record",
+        "summary": "Identify an asset, document revision, stated result and missing information without changing a setting.",
+        "interviewQuestions": [
+          "How are relay records and settings reviewed?"
+        ]
+      },
+      {
+        "id": "drawing",
+        "track": "roleB",
+        "label": "Read an electrical drawing",
+        "summary": "Find a fictional circuit and note where its identification remains uncertain. Do not treat a plan as proof of the installed condition.",
+        "interviewQuestions": [
+          "How do apprentices learn to interpret drawings and document changes?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleA",
+        "label": "Write a clear handoff",
+        "summary": "Distinguish a documented fact from an assumption and route the open item to the correct lead.",
+        "interviewQuestions": [
+          "Who decides whether the work record is complete?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "schedule",
+        "track": "roleA",
+        "label": "Operating schedules",
+        "summary": "Ask about shifts, callouts, outdoor work, travel and paid time around an operating facility.",
+        "interviewQuestions": [
+          "How often is a worker scheduled outside normal hours, and how is callout time paid?"
+        ]
+      },
+      {
+        "id": "site",
+        "track": "roleB",
+        "label": "Construction or facility work",
+        "summary": "Ask about job-site travel, lifting, work at height, weather and the actual mix of installation and maintenance.",
+        "interviewQuestions": [
+          "What does a typical assignment involve at this location?"
+        ]
+      },
+      {
+        "id": "training",
+        "track": "roleB",
+        "label": "Training and tools",
+        "summary": "Compare supervision, paid instruction, documented hours and tools supplied or purchased by a new worker.",
+        "interviewQuestions": [
+          "Which training costs and tools are covered by the employer?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which equipment is assigned, who supervises a new worker and how is work accepted?"
+    ],
+    "crossTrackNote": "Interest in electrical work can fit either role. Compare real equipment, training, conditions and responsibility before selecting a path.",
+    "offlinePrintHint": "Bring a fictional record and two questions about the employer’s actual work to an informational conversation."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Select the tool that matches the question you are investigating; there is no required sequence.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore interests in practical and analytical work.",
+        "purposeHint": "Use this when you are still choosing a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work style and conditions.",
+        "purposeHint": "Use this when the schedule and work setting are part of your decision.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare careers",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another occupation",
+        "description": "Put another pair of occupations side by side.",
+        "purposeHint": "Use this when another electrical role is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare questions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Record your next actions",
+        "description": "Keep questions about training, hours and assigned equipment together.",
+        "purposeHint": "Use this to prepare for a conversation with an employer.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read both occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",
+        "href": "/en/career/jobs/electrical-and-electronics-repairers-powerhouse-substation-and-relay"
+      },
+      {
+        "label": "Electricians",
+        "href": "/en/career/jobs/electricians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How do pay structures and progression differ?",
+      "answer": "Start with the written base rate and expected paid hours. A utility classification may have a stated hourly range or steps; an apprenticeship may use period-based wages, while another electrician offer uses its own plan. Ask whether shifts, travel, callouts, overtime and benefits are separate and which hours are guaranteed. For progression, check whether the employer’s grade considers relay equipment, responsibility for reviewed work, completion of apprenticeship or a state credential; none guarantees a raise. Avoid an entry job that keeps you indefinitely on paperwork without access to supervised core work. Compare same-area, similar-level offers over the same 12 months, then list tools, training, benefits and uncertain hours separately."
+    },
+    {
+      "id": "license",
+      "question": "Is a utility relay technician automatically a licensed electrician?",
+      "answer": "No. A title alone does not settle the legal classification. California’s certification example concerns covered C-10 contractor work, while Washington’s certificate rules concern electrical construction. A utility may have its own qualification and authorization process for its assigned assets. Identify the jurisdiction, employer and actual task before deciding which application or training route applies."
+    },
+    {
+      "id": "entry",
+      "question": "Do I need a degree to enter either field?",
+      "answer": "Not universally. A relay employer may accept technical education or a specified combination of education and experience, while another sets different requirements. Electrician apprenticeships offer a supervised route, but admission, instruction, hours and state classification vary. Compare the exact written entry requirements and whether training time is paid rather than assuming one credential is sufficient everywhere."
+    },
+    {
+      "id": "work",
+      "question": "Which path has more physical work?",
+      "answer": "Both can be physical; the assignment decides the actual demands. A substation role can involve outdoor equipment and operating schedules. An electrician may travel among sites, work in tight spaces or coordinate with other trades. Ask about lifting, climbing, weather, protective equipment, shifts and accommodations for the specific opening. A job title cannot reliably describe the weekly mix."
+    },
+    {
+      "id": "switch",
+      "question": "Can an electrician move into relay work?",
+      "answer": "Electrical drawings, troubleshooting and disciplined records are useful starting points. The new employer still determines qualification on protective relays, settings, utility procedures and specific equipment. Ask which prior hours or education are credited, whether an entry position provides supervised access and how long its documented progression normally takes; do not assume a license grants switching authority."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "An employer-approved document tool can help organize a work-order summary or locate a term in a supplied manual. A person must check the asset identifier, document revision, source and any omitted uncertainty. A generated summary cannot determine that equipment is safe, approve a relay setting, establish code compliance or authorize switching. Follow the employer’s data-handling rules before entering any work record."
+    },
+    {
+      "id": "try",
+      "question": "How can I explore without touching electrical equipment?",
+      "answer": "Use a public occupation task list and the paper-only exercise to produce a fictional record. Compare whether you prefer tracing a protection question or clarifying a building circuit. Keep known facts and missing information separate and send the question to its designated lead. A portfolio shows how you reason on paper; it is not training, a license or proof you can work safely on energized equipment."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build a paper electrical-work portfolio",
+    "summary": "Choose one track. The linked public sources support reading and documentation only. Use fictional records; do not inspect, test, connect, isolate, switch or operate equipment.",
+    "tracks": [
+      {
+        "id": "relay",
+        "title": "Relay and substation track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the public O*NET relay repairer task list. Produce a one-page map with three named work objects, two documented tasks and two questions about which assets an employer assigns. Cite the source and distinguish a job task from your own qualification. Do not perform any electrical work."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read Reclamation FIST 4-1B section 26.1 for the general protection purpose. Produce a source card that distinguishes a relay from its protection circuit, identifies the document and page, and lists two questions a qualified reviewer would need to answer about a real asset. Do not carry out any test procedure."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Using the public College Station relay technician posting, create a table with four assigned responsibility categories, the stated education or experience alternatives, and two questions on supervision or authorization. Label it as a closed 2026 example; do not treat the posting as a current offer or claim its requirements apply to every employer."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a fictional asset-record review checklist with five fields: asset identifier, drawing revision, reported issue, documented result and reviewer. Add a separate open-item log with three unanswered questions and a lead for each. Cite your sources and mark every fictional detail. This portfolio is a documentation exercise, not a work order or permission to test."
+          }
+        ]
+      },
+      {
+        "id": "electrician",
+        "title": "Electrician track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET’s electrician task list. Create a one-page comparison of three installation or maintenance tasks and the kinds of drawings or records each would require. Mark which details depend on the employer, and do not install, test or operate any equipment."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read OSHA 1910.303(f)(1)–(3). Write a scope card identifying the two groups of disconnects or circuits, the purpose-marking issue and the exception where location and arrangement make the purpose evident. Provide one fictional missing-information question without declaring compliance."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California DIR’s general electrician certification information and Washington L&I’s electrician page. Prepare a two-column map of the stated state, classification, experience or trainee route and official verification link. Mark any unresolved eligibility questions; do not imply that one state’s credential automatically applies in the other."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a fictional building-circuit documentation package with a circuit schedule containing three invented loads, a revision field, an open-question log and a site-lead handoff. Cite the public sources used and label the schedule as fictional. Check that no entry asserts actual wiring, safe condition, code compliance or authority to energize."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupation tasks and employer example",
+      "links": [
+        {
+          "label": "O*NET relay repairers",
+          "href": "https://www.onetonline.org/link/summary/49-2095.00"
+        },
+        {
+          "label": "O*NET electricians",
+          "href": "https://www.onetonline.org/link/summary/47-2111.00"
+        },
+        {
+          "label": "College Station relay technician, closed 2026 posting",
+          "href": "https://www.governmentjobs.com/careers/cstx/jobs/newprint/4913541"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 national wages and California example",
+      "links": [
+        {
+          "label": "Relay repairers national wage table",
+          "href": "https://www.onetonline.org/link/localwages/49-2095.00"
+        },
+        {
+          "label": "Electricians national wage table",
+          "href": "https://www.onetonline.org/link/localwages/47-2111.00"
+        },
+        {
+          "label": "California inside wireman apprentice public-work wage determination",
+          "href": "https://www.dir.ca.gov/OPRL/PWAppWage/wage/26243220.html?VarWageId=26243220"
+        },
+        {
+          "label": "OEWS wage methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "State certification examples",
+      "links": [
+        {
+          "label": "California electrician certification",
+          "href": "https://www.dir.ca.gov/dlse/ecu/1a.html"
+        },
+        {
+          "label": "Washington electrician certification",
+          "href": "https://lni.wa.gov/licensing-permits/electrical/electrical-licensing-exams-education/electrician"
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Public reference materials",
+      "links": [
+        {
+          "label": "Reclamation FIST 4-1B section 26.1, PDF page 99",
+          "href": "https://www.usbr.gov/power/data/fist/FIST_4-1B_%2801-2026%29.pdf#page=99"
+        },
+        {
+          "label": "OSHA 1910.303(f)",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.303"
+        }
+      ]
+    }
+  ],
+  "desktopExercise": {
+    "sectionTitle": "A relay document and a circuit identification question",
+    "summary": "Choose one track. This is paper analysis only; do not touch, test, isolate, switch or operate equipment.",
+    "publicLinksHeading": "Public materials: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "U.S. Bureau of Reclamation FIST 4-1B, section 26.1, PDF page 99",
+        "href": "https://www.usbr.gov/power/data/fist/FIST_4-1B_%2801-2026%29.pdf#page=99",
+        "note": "Read the general description of relays and protection circuits, not the physical test procedures."
+      },
+      {
+        "label": "OSHA 1910.303(f), purpose markings",
+        "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.303",
+        "note": "Read the motor disconnect and circuit purpose-marking provisions, including their scope."
+      }
+    ],
+    "factSummaryHeading": "Offline record card: ",
+    "factSummarySegments": [
+      {
+        "text": "Reclamation’s section 26.1 says protective relays protect power-generation and delivery equipment during abnormal conditions. Sections 26.1.2 and 26.1.3 distinguish relay functional output from the protection circuit. Fictional utility note R-12 names a protective relay but gives no functional result."
+      },
+      {
+        "text": "OSHA 1910.303(f) addresses purpose markings for specified motor disconnects and circuits. A fictional building order C-3 says “pump circuit” but the supplied document does not identify the actual disconnect or show its marking. The employer assigns a utility lead for R-12 and a site lead for C-3. The records do not establish equipment condition, code compliance or authorization for physical work."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Prepare a relay-record handoff",
+      "instruction": "Use Reclamation’s general description to explain the relay’s purpose and distinguish the relay output question from the protection circuit. Identify R-12’s missing result and route it to the utility lead."
+    },
+    "taskB": {
+      "title": "Track B: Prepare a circuit-record handoff",
+      "instruction": "Use OSHA 1910.303(f) to identify the purpose-marking question for C-3. Explain what is missing about the actual disconnect and route the question to the site lead without a compliance finding."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common items and both items for that track.",
+    "rubricItems": [
+      "Common: Keep R-12 and C-3 separate and do not claim either asset is safe or approved.",
+      "Common: Send the open question to the assigned lead; do not authorize physical work or switching.",
+      "Track A: Describe the relay’s protective purpose and distinguish its output from the protection circuit using Reclamation.",
+      "Track A: Identify R-12’s missing functional result without inventing one.",
+      "Track B: Refer to OSHA’s purpose-marking provisions without declaring the fictional installation compliant or noncompliant.",
+      "Track B: Identify the missing disconnect identity or marking in C-3."
+    ],
+    "sampleAnswerALabel": "Relay repair sample: ",
+    "sampleAnswerA": "Reclamation describes protective relays as protecting power-generation and delivery equipment during abnormal conditions. It distinguishes the relay’s output from the protection circuit it operates into. R-12’s fictional note names a relay but supplies no functional result; send that gap to the utility lead. C-3 is a separate building order. Neither record establishes safe condition or approval. This paper handoff does not authorize testing, switching or other physical work.",
+    "sampleAnswerBLabel": "Electrician sample: ",
+    "sampleAnswerB": "OSHA 1910.303(f) addresses purpose markings for specified circuits and motor disconnects. C-3 says “pump circuit,” but the supplied document does not identify the actual disconnect or show its marking. Send the gap to the site lead without declaring the installation compliant or noncompliant. R-12 is a separate relay note. Neither record establishes safe condition or approval. This paper handoff does not authorize testing, isolation, switching or other physical work."
+  }
+}

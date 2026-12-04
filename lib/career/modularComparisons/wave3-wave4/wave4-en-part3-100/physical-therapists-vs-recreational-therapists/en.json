@@ -1,0 +1,606 @@
+{
+  "pairId": "physical-therapists-vs-recreational-therapists",
+  "locale": "en",
+  "title": "Physical Therapist vs. Recreational Therapist: Movement Goals or Meaningful Participation?",
+  "description": "Compare physical therapy and recreational therapy work, pay, education and licensing with a practical path to explore both.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A rehabilitation team hears that a person wants to move around more easily and return to a favorite community activity. Two clinicians may contribute to that goal in different ways. A physical therapist assesses movement and function, agrees on rehabilitation goals and reassesses progress. A recreational therapist uses a purposeful, individualized recreation-based treatment plan to support participation and other therapeutic objectives. Neither role is simply a person who runs a fitness class or keeps patients entertained; both require documentation and communication with a care team.\n\nChoose between the careers by examining the professional work you would do repeatedly. Physical therapy emphasizes movement assessment, rehabilitation planning and ongoing physical function, typically after a Doctor of Physical Therapy degree and state licensure. Recreational therapy connects an individual's interests and capabilities with therapeutic participation; entry commonly involves a bachelor's degree, supervised field experience and, depending on the state or employer, a credential or license. Settings, referrals and individual care plans vary. The same patient goal does not mean the roles are interchangeable, and a paper career exercise cannot establish the right clinical intervention.",
+    "roleA": {
+      "badgeTitle": "Physical Therapists",
+      "riasecLabel": "Holland SIR",
+      "aliases": "Physical therapist, PT, DPT",
+      "keywords": "Mobility, function, treatment goals, reassessment"
+    },
+    "roleB": {
+      "badgeTitle": "Recreational Therapists",
+      "riasecLabel": "Holland SIR",
+      "aliases": "Recreational therapist, therapeutic recreation specialist, CTRS",
+      "keywords": "Participation, leisure, care planning, progress notes"
+    },
+    "interviewBoundaryTitle": "Ask what happens in an actual workday",
+    "interviewBoundaryQuestions": [
+      "How much time does a physical therapist spend on evaluation, follow-up, charting and consultation?",
+      "How does a recreational therapist decide which individual goals and interests to address, and how are results documented?"
+    ],
+    "riasecBoundaryNote": "Holland badges show the top three FermatMind interest dimensions, not professional qualifications. The source O*NET summary displays a two-letter SI code for recreational therapists; the three-letter badge reflects the underlying vector ranking."
+  },
+  "topology": {
+    "title": "One participation goal, two professional lenses",
+    "summary": "An individual may work with different professionals under a care plan. Their separate assessments and responsibilities remain visible.",
+    "ariaLabel": "Physical therapy and recreational therapy each have three steps around an individual’s participation goal.",
+    "leftZoneTitle": "Physical therapy",
+    "leftSteps": [
+      {
+        "title": "Understand movement",
+        "detail": "A PT assesses relevant functional limitations, history and goals within the professional scope and setting."
+      },
+      {
+        "title": "Plan rehabilitation",
+        "detail": "The PT documents a plan and communicates with the individual and other professionals involved in care."
+      },
+      {
+        "title": "Reassess function",
+        "detail": "The PT evaluates progress over time and records the reasoning behind changes to the plan."
+      }
+    ],
+    "centerZoneTitle": "Individual goal",
+    "upperBridge": {
+      "title": "Shared purpose",
+      "line1": "What matters to the person",
+      "line2": "A plan with measurable goals"
+    },
+    "lowerBridge": {
+      "title": "Different emphases",
+      "line1": "Movement and function",
+      "line2": "Therapeutic participation"
+    },
+    "rightZoneTitle": "Recreational therapy",
+    "rightSteps": [
+      {
+        "title": "Assess interests and needs",
+        "detail": "A recreational therapist considers the person’s interests, capabilities and treatment objectives in an individualized assessment."
+      },
+      {
+        "title": "Develop a participation plan",
+        "detail": "The therapist selects and organizes appropriate recreation-based services consistent with the larger care plan."
+      },
+      {
+        "title": "Observe and document",
+        "detail": "The therapist records participation and progress and communicates with the treatment team."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work, materials and preparation",
+    "summary": "The distinction appears in assessment and documentation, not simply in the type of activity on a schedule.",
+    "roleAColumn": "Physical therapist",
+    "roleBColumn": "Recreational therapist",
+    "expandButtonLabel": "Show 3 more rows: authority, education and changing direction",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "What is delivered",
+        "roleA": "An initial evaluation and documented rehabilitation plan linked to functional goals, followed by reassessment. A PT must explain the plan and its progress in language the person and care team can use. Across an episode of care, documenting a change matters as much as writing the first goal. The precise measures depend on the person, setting and professional judgment.",
+        "roleB": "An individualized recreation-based treatment plan, observed participation and progress documentation. The therapist considers the person’s interests and treatment goals, selects appropriate services and reports to the treatment team. A group activity is not automatically therapeutic recreation: the professional connection between assessment, objective and documented response matters.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Real work materials",
+        "roleA": "An electronic health record and documented functional outcome measure can connect an initial assessment with a later reassessment. A goniometer is one example of a tool used to measure joint angle or range of motion in clinical work. A reader should not measure a person or attempt a clinical assessment as a career test.",
+        "roleB": "A recreational therapist may use an interest inventory, a written treatment plan, activity resources and progress notes. O*NET describes obtaining information about needs and interests, developing the plan, and recording participation and response. Which materials are appropriate depends on the treatment plan and setting; the paper exercise below uses no activity with a patient.",
+        "defaultVisible": true
+      },
+      {
+        "id": "contact",
+        "dimension": "How contact is organized",
+        "roleA": "A PT may see an individual repeatedly and discuss how function is changing. The clinician coordinates with other providers and documents reassessment. A hospital, home health service and outpatient practice can allocate visit time and travel differently, so ask for a representative schedule rather than assuming every job has the same appointment length.",
+        "roleB": "Recreational therapy can involve individual or group work, preparation and adaptation of the treatment plan, and communication with the care team. A facility may schedule groups, individual sessions and documentation differently. Ask who supplies materials, what time is available for preparation and how progress is recorded across sessions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Practical work trade-offs",
+        "roleA": "Patient-facing hours can coexist with significant charting, scheduling pressure and physical demands. Some positions require moving between rooms or locations and close communication when a person is tired or frustrated. Ask about protected documentation time, support staff, travel and the expectations for a new clinician.",
+        "roleB": "Planning meaningful participation takes preparation beyond the time visible in a session. The therapist may balance multiple goals, group sizes, available space and documentation deadlines. Some facilities operate on weekends or holidays. Ask about planning time, staffing and the resources available for accessibility and individual preferences.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Scope and accountability",
+        "roleA": "A physical therapist uses clinical judgment in an independently regulated profession. State law and the workplace determine the scope, referral conditions and credentialing. A chart note from another professional is useful context, not permission for an unlicensed person to evaluate or treat a patient.",
+        "roleB": "Recreational therapy is professional treatment, not a synonym for generic recreation or volunteer activity. The clinician follows the jurisdiction’s rules and the patient’s care plan. North Carolina and Utah regulate recreational therapy; a national certification, employer title and state license are separate matters.",
+        "defaultVisible": false
+      },
+      {
+        "id": "education",
+        "dimension": "Training and opportunity cost",
+        "roleA": "A typical new PT completes a DPT program and must meet state examination and licensure requirements. Prerequisites, admissions, tuition, clinical placements and the time before paid practice can vary. Ask about the full cost of placements and living expenses, not only a school’s per-term tuition.",
+        "roleB": "BLS describes a bachelor’s degree as typical entry and says programs usually include an internship. Employers may prefer or require certification; state licensing differs. A degree, clinical internship, national credential and state license are distinct milestones. Ask a program which state requirements its curriculum is designed to meet.",
+        "defaultVisible": false
+      },
+      {
+        "id": "movement",
+        "dimension": "Changing direction",
+        "roleA": "A PT who wants to pursue recreational therapy should ask the program, credentialing organization and state authority which education and supervised experience are needed. Transferable patient communication is valuable, but a PT license does not automatically grant a recreational therapy credential or state license.",
+        "roleB": "A recreational therapist interested in physical therapy can bring experience with assessment, documentation and teamwork. To practice as a PT, however, the person must meet the PT education, examination and license requirements. Ask a DPT program whether your prior courses satisfy prerequisites before assuming that credits transfer.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A participation goal enters a team meeting",
+    "summary": "This simulated administrative scenario has no patient details or treatment instructions. It shows how the two professions might document different questions.",
+    "triggerLabel": "The open handoff: ",
+    "triggerBody": "A simulated intake note states a goal of returning to a community activity and mentions a mobility concern. The PT and RT assessment sections are blank; no clinical decision has been recorded.",
+    "triggerCaveat": "The simulated team coordinator checks documentation only. The named PT and RT retain their own professional decisions; no real patient or treatment instruction is involved.",
+    "rows": [
+      {
+        "stage": "Function",
+        "roleLabel": "Physical therapist",
+        "tone": "roleA",
+        "verifiedFacts": "The note records the stated goal, but the PT assessment section is blank.",
+        "openGaps": "There is no PT assessment, functional finding or approved PT plan in the simulated record.",
+        "actionAndApproval": "The coordinator routes the blank PT section to the designated licensed PT. The PT is responsible for any PT assessment and professional sign-off; the coordinator cannot approve a clinical plan."
+      },
+      {
+        "stage": "Participation",
+        "roleLabel": "Recreational therapist",
+        "tone": "roleB",
+        "verifiedFacts": "The same simulated goal is recorded, but the RT assessment section is blank.",
+        "openGaps": "The record does not document the individual’s interests, an RT assessment or a treatment objective.",
+        "actionAndApproval": "The coordinator routes the blank RT section to the designated qualified RT. That professional owns any RT assessment and sign-off under the workplace process; the coordinator makes no therapeutic decision."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A useful team handoff",
+    "recoveryAcceptanceCriteria": "The coordinator accepts the administrative handoff when the shared goal is recorded, each blank section is explicitly marked pending, and the named PT and RT recipients are identified. Each professional separately signs or returns their own section under the workplace process. The coordinator does not manufacture findings or grant clinical approval.",
+    "defenseLayerNote": "A person’s preference, a professional assessment and an approved individualized plan are different pieces of information."
+  },
+  "payAndCerts": {
+    "title": "Pay, education cash flow and state credentials",
+    "summary": "Start with comparable national wage distributions, then examine the conditions and cost of each path in your intended location.",
+    "salaryHeading": "Read the percentiles together",
+    "salaryBody": "The recreational therapist 90th percentile is higher than the physical therapist 25th percentile, even though the PT median is substantially higher. In May 2025 national OEWS estimates, annual physical therapist wages at the 10th, 25th, median, 75th and 90th percentiles were $77,140, $86,160, $102,760, $121,160 and $135,140. For recreational therapists the corresponding values were $40,990, $50,240, $61,960, $79,930 and $100,420. The median difference is $40,800. These are wage and salary employee estimates at one point in time, not starting offers or a forecast for an individual. OEWS excludes self-employed workers and reports straight-time wages rather than overtime premiums or employer benefit costs.\n\nCompare offers for the same city, career level and year on a common hours basis. Multiply a guaranteed hourly base rate by guaranteed weekly paid hours and 52; if the offer is annual salary, divide it by its guaranteed annual paid hours to find an equivalent base hourly rate. Adjust the annual scenario for unpaid weeks and employee benefit contributions. List variable bonuses, shift differentials, travel and overtime separately unless guaranteed. Ask how the employer sets grades and reviews pay with changing duties or qualifications, and whether a new hire gets supported access to core professional work.\n\nBuild a five-year cash-flow scenario from the same date for each path. For each year, add paid income and loan disbursements, then subtract tuition and fees net of grants, placement, living and travel costs, and actual loan payments. Add annual net cash flows through year five, and show the remaining loan balance separately; borrowed cash is not earned income and the remaining debt is a future obligation. Use each program’s actual timing for paid work and ask whether placements or internships pay. State assumptions for taxes, interest and benefits. Keep uncertain bonuses and optional work separate. This is a planning scenario, not a promised return.",
+    "certs": [
+      {
+        "name": "Different professional pathways",
+        "officialScope": "Physical therapist entry normally requires a DPT and state licensure. BLS describes a bachelor’s degree as typical for recreational therapists and notes that employer certification preferences and state rules differ.",
+        "workplaceBoundary": "A degree, national credential and state license answer different questions. The right to perform a regulated service is not established by a job title or interest score.",
+        "verificationTips": "Ask the program, state board and employer about the exact applicant route, recognized coursework, supervised fieldwork and the current renewal rules."
+      },
+      {
+        "name": "North Carolina examples",
+        "officialScope": "North Carolina provides an initial PT licensing process and describes an alternate NPTE eligibility pathway for students in CAPTE-accredited programs. Its recreational therapy statute sets qualifications that include an appropriate examination or current CTRS certification along with education or experience under board rules.",
+        "workplaceBoundary": "Exam eligibility is not a PT license. A CTRS credential is not by itself evidence that the North Carolina recreational therapy board has issued a license.",
+        "verificationTips": "Read the relevant board instructions for the applicant, including official documentation and any exceptions. The paper exercise does not submit an application.",
+        "officialLinks": [
+          {
+            "label": "North Carolina PT exam instructions",
+            "href": "https://www2.ncptboard.org/app/Licensing/NPTEInstructions.php",
+            "note": "Alternate approval pathway and state process."
+          },
+          {
+            "label": "North Carolina recreational therapy statute",
+            "href": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90C/GS_90C-27.html",
+            "note": "Licensure requirements."
+          },
+          {
+            "label": "North Carolina recreational therapy board",
+            "href": "https://www.ncbrtl.org/rtpages/license_requirements.html",
+            "note": "Applicant documents."
+          }
+        ]
+      },
+      {
+        "name": "Utah examples",
+        "officialScope": "Utah’s physical therapy statute lists accredited professional education and a licensing examination among PT requirements. Utah law requires a recreational therapy license subject to exceptions and provides alternative qualifications for the therapeutic recreation specialist level.",
+        "workplaceBoundary": "Utah identifies multiple recreational therapy license levels. Do not substitute the technician requirements for the specialist pathway or assume another state’s credential automatically grants Utah licensure.",
+        "verificationTips": "Check the current Utah Division of Professional Licensing application and rules, including the route and any amendments that affect you.",
+        "officialLinks": [
+          {
+            "label": "Utah physical therapy licensure",
+            "href": "https://le.utah.gov/xcode/Title58/Chapter24b/C58-24b-S302_2025050720250507.pdf",
+            "note": "Section 58-24b-302."
+          },
+          {
+            "label": "Utah recreational therapy licensing",
+            "href": "https://le.utah.gov/xcode/Title58/Chapter40/C58-40-P3_1800010118000101.pdf",
+            "note": "Title 58, chapter 40, part 3."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for a program or employer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Cost",
+        "question": "Which placement, internship, travel and examination costs are outside published tuition?"
+      },
+      {
+        "label": "Support",
+        "question": "Who supervises a new clinician and what time is allocated for documentation and preparation?"
+      },
+      {
+        "label": "Credentials",
+        "question": "Which state license and employer credentials are required before this specific role can begin?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test the work conditions as well as your interests",
+    "summary": "Both careers involve service and careful records. Consider the tasks, education and working conditions you are willing to sustain.",
+    "skillsHeading": "Activities to explore",
+    "skillsOptions": [
+      {
+        "id": "function",
+        "label": "Follow functional progress",
+        "summary": "PT work can involve tracking a functional goal over time and explaining changes. Explore how professionals describe reassessment and documentation in public occupation information. Reading a role description is career research, not a substitute for clinical observation or training.",
+        "interviewQuestions": [
+          "How are progress and follow-up recorded, and when does the team discuss a change in plan?"
+        ]
+      },
+      {
+        "id": "participation",
+        "label": "Connect goals with interests",
+        "summary": "Recreational therapists consider an individual’s interests and treatment goals rather than choosing a generic pastime. Think about the preparation and listening involved in adapting a plan while working within the care team. Use simulated records rather than real patient information.",
+        "interviewQuestions": [
+          "How much time is reserved to assess interests, prepare materials and document participation?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Separate facts from unknowns",
+        "summary": "Both professions need a clear handoff. Practice writing a simulated administrative note that states what is documented, what remains missing and who can answer a question. Avoid making up a clinical outcome or implying permission to practice.",
+        "interviewQuestions": [
+          "How do clinicians identify an incomplete record and hand it off between shifts?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Practical factors",
+    "conditionsOptions": [
+      {
+        "id": "fieldwork",
+        "label": "Placement and internship",
+        "summary": "A degree may include supervised clinical experience or an internship away from campus. Confirm the expected hours, supervision, schedule and whether placements are paid. Also ask about housing, transportation and the effect on any outside work.",
+        "interviewQuestions": [
+          "Who arranges placements and what costs should a student budget for?"
+        ]
+      },
+      {
+        "id": "setting",
+        "label": "Facility and schedule",
+        "summary": "Hospitals, community programs and long-term care settings may offer different group sizes, schedules and support. A weekend or travel requirement may matter as much as the job title. Obtain the expected schedule for the specific site.",
+        "interviewQuestions": [
+          "What are the normal hours, weekend commitments and travel requirements?"
+        ]
+      },
+      {
+        "id": "resources",
+        "label": "Time and equipment",
+        "summary": "A plan may depend on access to rooms, records, staff or materials. Workload and availability affect how much time a clinician has for preparation and communication. Ask how the team handles shortages without assuming one setting is representative of all employers.",
+        "interviewQuestions": [
+          "How are materials, documentation time and coverage provided?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does a normal day look like for a new clinician in this role at this facility?"
+    ],
+    "crossTrackNote": "Empathy, source checking and communication can support either direction. Different degrees, scopes and credentials still require independent verification.",
+    "offlinePrintHint": "Write down one question about the work and one about the education route before contacting a program."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Compare a self-report and an interest profile",
+    "summary": "Choose one track and examine public documentation examples. The desk card is simulated. Do not assess a person, select a treatment, run an activity or operate equipment.",
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "UCLA PROMIS workshop, page 3",
+        "href": "https://labs.dgsom.ucla.edu/file/618224/csp_workshop_hays_december_11_2024.pdf#page=3",
+        "note": "Physical-function item and response categories in a self-report example."
+      },
+      {
+        "label": "WITF recreational therapy checklist, page 3",
+        "href": "https://mindmatters.witf.org/wp-content/uploads/2022/08/MM8-Recreational-Therapy-Discussion-Questions.pdf#page=3",
+        "note": "Pennsylvania Department of Aging-funded public discussion checklist, not a clinical assessment."
+      }
+    ],
+    "factSummaryHeading": "Training desk card: ",
+    "factSummary": "A simulated desk card concerns attending a book club. A PT excerpt says a person selected “with much difficulty” for the PROMIS stair item at baseline and “with some difficulty” at follow-up. No observed performance test, full questionnaire or goal target is provided. An RT discussion-checklist excerpt marks a wish to engage in the community; the question about exploring new leisure interests is blank. Book-club interest is noted separately. These records are simulated; a coordinator routes questions to the professional.",
+    "taskA": {
+      "title": "Track A: Read the self-report",
+      "instruction": "Find the stair item and response categories in the UCLA example. Compare the two simulated responses, note what is missing, and write a brief PT handoff via the coordinator. Do not test movement or interpret clinical outcomes."
+    },
+    "taskB": {
+      "title": "Track B: Read the public discussion checklist",
+      "instruction": "Find the community and leisure-interest questions in the WITF checklist. Separate knowns from blanks and write a brief RT handoff via the coordinator. Do not conduct an activity or determine eligibility for treatment."
+    },
+    "rubricTitle": "Check the shared items and your track",
+    "rubricPassRule": "Choose one track. Meet both common checks and both checks for that track before reading the examples.",
+    "rubricItems": [
+      "Common: Name the matching public document and distinguish its fields from the simulated desk card.",
+      "Common: Route missing information to the named professional through the coordinator; do not make a clinical decision.",
+      "Track A: Identify the recorded change from “much difficulty” to “some difficulty” as two self-reported response categories.",
+      "Track A: Distinguish self-report from observed performance and note that no full questionnaire, goal target or clinical outcome is established.",
+      "Track B: Identify the marked interest in community engagement and separately recorded book-club interest.",
+      "Track B: Treat the blank new-leisure-interest question as unknown, not a negative answer or a treatment recommendation."
+    ],
+    "sampleAnswerALabel": "PT record handoff: ",
+    "sampleAnswerA": "The UCLA workshop presents a self-report item about the ability to use stairs with several response categories. The simulated record says the baseline answer was “with much difficulty” and the follow-up answer was “with some difficulty.” These are reported answers, not an observed performance test. The full questionnaire and a goal target are missing, so I cannot establish a clinical outcome. Please ask the coordinator to route the missing context to the PT. I have not assessed anyone.",
+    "sampleAnswerBLabel": "Recreational therapy handoff: ",
+    "sampleAnswerB": "The WITF public checklist asks about community engagement and interest in exploring leisure. The invented excerpt marks a wish to engage in the community, while the new-leisure-interest item is blank; it separately notes interest in a book club. A blank is not a negative response and the checklist does not establish a need for treatment. Please route the missing information to the RT through the coordinator. I have not assessed anyone or chosen an activity."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build an evidence-based pathway comparison",
+    "summary": "Choose one track. Work with public sources and invented administrative information. Do not deliver treatment, guide a person through activities, use clinical equipment or access patient information.",
+    "tracks": [
+      {
+        "id": "pt",
+        "title": "Trace a physical therapy pathway",
+        "badge": "Physical therapy",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the public O*NET physical therapist task list. Summarize three distinct responsibilities and indicate which tasks require a qualified clinician. Identify what an occupation summary cannot tell you about a particular workplace."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the NC PT Board NPTE instructions to draw a paper timeline for a simulated CAPTE student: school confirmation, FSBPT eligibility and an Authorization to Test. Label state licensure as a separate decision and record unanswered steps."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read University of Washington DPT program and living expenses at https://rehab.washington.edu/education/degrees/doctor-of-physical-therapy/. Record the academic year, tuition basis and listed clinical-experience costs. Make an estimate with your own assumptions separated from published amounts."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare five questions for an employer or program on caseload, protected documentation time, mentorship, placement expenses and scheduling. Ask another reader to trace two statements in your timeline and budget to the public source."
+          }
+        ]
+      },
+      {
+        "id": "recreation",
+        "title": "Trace a recreational therapy pathway",
+        "badge": "Recreational therapy",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET recreational therapist task list. Map the sequence from gathering interests and needs to an individualized treatment plan and progress reporting. Identify a distinction between therapeutic services and an ordinary recreational activity."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the NC recreational therapy board requirements. Make a paper checklist distinguishing the official transcript, evidence of the internship course, examination or credential, and state approval. A simulated applicant’s incomplete checklist is not a decision on eligibility."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read George Mason University’s therapeutic recreation degree page at https://cehd.gmu.edu/recreation-management/bs-therapeutic-recreation-concentration. Record its published tuition basis, the year and any costs omitted from the rate. Create an illustrative budget, explicitly identifying assumptions and missing figures."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Draft five questions about internship supervision, activity preparation time, staffing, documentation and credential costs. Ask another reader to trace the internship and tuition claims to the public board and university pages without signing in."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Explore your interests and record questions before investing in a training path.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Physical Therapists",
+        "href": "/en/career/jobs/physical-therapists"
+      },
+      {
+        "label": "Recreational Therapists",
+        "href": "/en/career/jobs/recreational-therapists"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work conditions and preferences.",
+        "purposeHint": "Use when schedule and work structure matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore a different career comparison.",
+        "purposeHint": "Use when another occupation interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Save questions for an employer.",
+        "purposeHint": "Use before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "How is physical therapy different from recreational therapy?",
+      "answer": "A physical therapist assesses movement and functional limitations and plans rehabilitation within PT scope. A recreational therapist assesses needs and interests, develops recreation-based treatment goals and documents participation. Both coordinate with the care team, but their training and professional responsibilities differ."
+    },
+    {
+      "id": "median",
+      "question": "Which career has the higher national median wage?",
+      "answer": "The May 2025 OEWS national median was $102,760 for physical therapists and $61,960 for recreational therapists, a difference of $40,800. These figures describe covered wage and salary employees and are not individualized offers, self-employment income or a guarantee of future earnings."
+    },
+    {
+      "id": "overlap",
+      "question": "Can a recreational therapist earn more than a physical therapist?",
+      "answer": "The national distributions overlap. In 2025 the recreational therapist 90th percentile was $100,420, above the physical therapist 25th percentile of $86,160. The estimates do not identify why any individual earns a particular amount or prove that a specific offer falls at a given percentile."
+    },
+    {
+      "id": "offer",
+      "question": "What should I ask about an offer and future pay?",
+      "answer": "For the same city, level and year, multiply a guaranteed hourly base by guaranteed weekly paid hours and 52, adjusting for unpaid weeks; convert a salary to an hourly equivalent using guaranteed annual paid hours. Compare benefits and employee contributions separately from conditional bonuses and overtime. Ask how the employer grades the position and reviews pay as responsibilities or qualifications change, and whether a new hire will progress into supported core assessment and documentation rather than indefinite repetitive support."
+    },
+    {
+      "id": "cost",
+      "question": "How should I compare the costs of the two pathways?",
+      "answer": "Starting on the same date, add five years of paid income and loan disbursements, then subtract net tuition and fees, living and placement expenses, and actual loan payments. Show the loan balance remaining at year five separately: borrowed funds are not earnings. Use the expected paid-work start, identify unpaid fieldwork, and state tax and interest assumptions. Compare scenarios rather than guaranteed returns."
+    },
+    {
+      "id": "license",
+      "question": "Does national CTRS certification replace a state license?",
+      "answer": "No. Certification and state licensure are separate. North Carolina and Utah have state recreational therapy rules with specific routes and exceptions. Check the relevant board’s current criteria, application and issuance status rather than assuming certification alone authorizes practice."
+    },
+    {
+      "id": "switch",
+      "question": "Can a recreational therapist become a physical therapist?",
+      "answer": "A person can apply to a PT education program, but a recreational therapy degree or credential does not automatically become a PT license. Verify prerequisites, accepted credits, DPT program requirements and the state’s examination and licensing route for your circumstances."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI assist with in 2026?",
+      "answer": "An approved tool may help organize an administrative question or a draft summary for professional review, subject to employer privacy rules. It does not assess a patient, choose a therapeutic activity, decide a PT intervention or replace the clinician’s judgment. Do not enter patient information into an unapproved system."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupation descriptions and national pay",
+      "links": [
+        {
+          "label": "O*NET physical therapist tasks",
+          "href": "https://www.onetonline.org/link/details/29-1123.00",
+          "note": "Responsibilities and occupational context."
+        },
+        {
+          "label": "O*NET recreational therapist tasks",
+          "href": "https://www.onetonline.org/link/details/29-1125.00",
+          "note": "Assessment, planning and reporting."
+        },
+        {
+          "label": "Physical therapist wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1123.00",
+          "note": "BLS 2025 national percentiles."
+        },
+        {
+          "label": "Recreational therapist wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1125.00",
+          "note": "BLS 2025 national percentiles."
+        },
+        {
+          "label": "BLS recreational therapist handbook",
+          "href": "https://www.bls.gov/ooh/healthcare/recreational-therapists.htm",
+          "note": "Typical education, certification and state differences."
+        },
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey coverage and wage definition."
+        },
+        {
+          "label": "VA physical therapy directive, printed page 7",
+          "href": "https://www.rehab.va.gov/PROSTHETICS/PT/docs/VHA_DIRECTIVE_1170_05_Physical_Therapy.pdf#page=10",
+          "note": "PT assessment responsibilities."
+        },
+        {
+          "label": "VA evidence synthesis, table 4",
+          "href": "https://www.ncbi.nlm.nih.gov/books/NBK545736/table/ch4.tab2/",
+          "note": "Joint-angle measurement and goniometer."
+        },
+        {
+          "label": "UCLA PROMIS workshop, page 3",
+          "href": "https://labs.dgsom.ucla.edu/file/618224/csp_workshop_hays_december_11_2024.pdf#page=3",
+          "note": "Stair item and response categories; self-report example."
+        },
+        {
+          "label": "WITF recreational therapy checklist, page 3",
+          "href": "https://mindmatters.witf.org/wp-content/uploads/2022/08/MM8-Recreational-Therapy-Discussion-Questions.pdf#page=3",
+          "note": "Public discussion checklist funded by Pennsylvania Department of Aging; not a clinical assessment."
+        }
+      ]
+    },
+    {
+      "id": "state",
+      "title": "North Carolina and Utah licensing",
+      "links": [
+        {
+          "label": "NC PT exam instructions",
+          "href": "https://www2.ncptboard.org/app/Licensing/NPTEInstructions.php",
+          "note": "School confirmation and exam eligibility."
+        },
+        {
+          "label": "NC recreational therapy board",
+          "href": "https://www.ncbrtl.org/rtpages/license_requirements.html",
+          "note": "License application documents."
+        },
+        {
+          "label": "NC recreational therapy statute",
+          "href": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90C/GS_90C-27.html",
+          "note": "Requirements and alternatives."
+        },
+        {
+          "label": "Utah PT licensure law",
+          "href": "https://le.utah.gov/xcode/Title58/Chapter24b/C58-24b-S302_2025050720250507.pdf",
+          "note": "Education and examination."
+        },
+        {
+          "label": "Utah recreational therapy law",
+          "href": "https://le.utah.gov/xcode/Title58/Chapter40/C58-40-P3_1800010118000101.pdf",
+          "note": "Licensure, exemptions and specialist routes."
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Public program cost inputs",
+      "links": [
+        {
+          "label": "University of Washington DPT costs",
+          "href": "https://rehab.washington.edu/education/degrees/doctor-of-physical-therapy/",
+          "note": "Program and living expense estimates."
+        },
+        {
+          "label": "George Mason therapeutic recreation degree",
+          "href": "https://cehd.gmu.edu/recreation-management/bs-therapeutic-recreation-concentration",
+          "note": "Degree description and tuition rate."
+        }
+      ]
+    }
+  ]
+}

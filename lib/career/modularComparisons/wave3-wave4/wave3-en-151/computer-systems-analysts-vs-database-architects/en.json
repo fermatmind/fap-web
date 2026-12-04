@@ -1,0 +1,713 @@
+{
+  "pairId": "computer-systems-analysts-vs-database-architects",
+  "locale": "en",
+  "title": "Computer Systems Analysts vs. Database Architects: Design the Return Process or Its Data Model?",
+  "shortTitle": "Computer Systems Analysts vs. Database Architects",
+  "description": "Compare user workflows and acceptance testing with database design, constraints and migrations, plus May 2025 pay and an offline trial.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A cashier needs to return two items from a three-item purchase. The screen needs a clear decision, and the database needs to remember exactly which line the return belongs to. Computer systems analysts decide what behavior to propose with staff and make it testable. Database architects decide how orders and returns fit together in a model that later systems can use. Look toward systems analysis if you want to reconcile staff goals with system behavior. Explore database architecture if you want to settle shared definitions, keys, access patterns and migration risks across products.",
+    "roleA": {
+      "badgeTitle": "Computer Systems Analysts",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Business Systems Analyst, Applications Analyst, IT Systems Analyst",
+      "keywords": "user acceptance testing · application workflow · Azure DevOps"
+    },
+    "roleB": {
+      "badgeTitle": "Database Architects",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Database Architect, Data Architect, Database Consultant",
+      "keywords": "entity-relationship diagram · primary key · foreign key · schema migration"
+    },
+    "interviewBoundaryTitle": "Ask where the design decision lands",
+    "interviewBoundaryQuestions": [
+      "Which approval or rejection rule does the analyst get to propose, and who signs the expected workflow?",
+      "Which model and migration decisions does this architect own, and who accepts the move into service?"
+    ],
+    "riasecBoundaryNote": "Holland ICR and CIE describe interest patterns. A job that relies on structured thinking can still feel different depending on how much time goes to staff negotiation, design review, and long-term ownership. Use the codes to choose a design or requirements task to try. Their order cannot establish skill in either job."
+  },
+  "topology": {
+    "title": "Connect the user rule to the underlying model",
+    "summary": "The analyst turns the returns policy into cases staff can understand. The architect turns the relationships into a data design that can survive duplicate events, historical records and new channels.",
+    "ariaLabel": "Three steps for each job and two handoffs between them.",
+    "leftZoneTitle": "Computer Systems Analysts",
+    "leftSteps": [
+      {
+        "title": "Observe the return",
+        "detail": "Learn how a cashier, supervisor and customer see the change."
+      },
+      {
+        "title": "Write acceptance cases",
+        "detail": "Cover quantity limits, confirmation and an exception."
+      },
+      {
+        "title": "Agree on the outcome",
+        "detail": "Present expected behavior to the product owner."
+      }
+    ],
+    "centerZoneTitle": "Returns feature design",
+    "upperBridge": {
+      "title": "Business input",
+      "line1": "Policy and acceptance cases",
+      "line2": "Source systems and their owners"
+    },
+    "lowerBridge": {
+      "title": "Design response",
+      "line1": "Data model and exceptions",
+      "line2": "Impact on migration and tests"
+    },
+    "rightZoneTitle": "Database Architects",
+    "rightSteps": [
+      {
+        "title": "Model the entities",
+        "detail": "Trace return rows to original order lines."
+      },
+      {
+        "title": "Review integrity rules",
+        "detail": "Decide which checks belong at each layer."
+      },
+      {
+        "title": "Validate the migration",
+        "detail": "Compare linked and unresolved historical rows."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the application and model jobs",
+    "summary": "Work varies by employer. An architecture job can be hands-on with databases or focused on standards across teams. An analyst can work on a single feature or on how several independent systems exchange information.",
+    "roleAColumn": "Computer Systems Analysts",
+    "roleBColumn": "Database Architects",
+    "expandButtonLabel": "Show Approval, Learning depth, Where the role can lead",
+    "collapseButtonLabel": "Hide Approval, Learning depth, Where the role can lead",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "Deliverable",
+        "roleA": "A process map, integration requirement and acceptance pack with expected results a cashier or reviewer can observe. Write down what to show when a customer asks for a partial return and the system cannot trace the original line.",
+        "roleB": "An entity-relationship diagram, model standards, schema migration plan and an architecture decision record. The handoff says which data may move, what must reconcile and which open exceptions require a decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Markets and teams",
+        "roleA": "Application delivery for commerce, public services or enterprise system implementation. A system replacement raises policy, training and migration questions. Updates to existing services may focus on a small group of workflows with conflicting expectations.",
+        "roleB": "Database and enterprise architecture teams need designs that serve more than one application. Design work can cover transactional records, analytics needs and distributed data. Migration projects intensify questions of performance, reversibility and historical data.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Tools and materials",
+        "roleA": "Azure DevOps requirements, test links and workflow diagrams. An analyst may refer to stored fields, but the handoff still tells staff what the application should do and exactly how quality assurance can test it.",
+        "roleB": "PostgreSQL design references, primary and foreign keys, data modeling diagrams and architecture decision records. A review may compare indexing choices or show why two apparently similar business identifiers must stay distinct.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Work environment and trade-offs",
+        "roleA": "Be ready to return to a user or policy owner when two departments give incompatible instructions. A successful interview may require patient listening and writing, even if the product looks simple. User training can also shape rollout hours.",
+        "roleB": "Expect to defend model choices when application teams have different access patterns. Deployed schemas constrain future releases, so a missed relationship or migration gap can be expensive to undo. Read whether the role also takes urgent operational calls.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Entry bridge",
+        "roleA": "Application support, domain operations or test work can lead into requirements if you document decisions, edge cases and why a workaround no longer meets a user need.",
+        "roleB": "Database development, warehousing and administration can lead into architecture when you can compare design options across workloads. A schema alone leaves out the alternatives and migration risks you considered.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "Approval",
+        "roleA": "The analyst documents the choice and asks the designated product owner to accept the process and UAT. Deployment and legal approvals may have separate accountable owners.",
+        "roleB": "The architect proposes the schema and presents its evidence to a designated review owner. A deployment owner approves the scheduled change. Implementation follows the approved plan and assigned authority.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Learning depth",
+        "roleA": "A technical analyst can grow by understanding interface contracts, test scope and the difference between a requirement and a proposed design. A subject-matter role can provide a useful starting point.",
+        "roleB": "Architect candidates need to reason about query patterns, keys, storage and model evolution. Document what your chosen design makes easy, what it makes expensive and how you would measure that difference.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "Where the role can lead",
+        "roleA": "Move toward product operations, solution design or technical delivery. Show who could reproduce the outcome before and after a policy change.",
+        "roleB": "Move toward data platform architecture or enterprise design. Show evidence of a migration other teams could safely adopt and a design decision that survived review.",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "One documented overlap is the ",
+      "linkLabel": "California Office of Legislative Counsel Database Architect position",
+      "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=476459",
+      "suffix": ", which combined database design, lead development and administration. Ask how the corresponding work is divided in the opening you are considering."
+    }
+  },
+  "incident": {
+    "title": "Design a partial return without losing its history",
+    "summary": "A simulated U.S. retailer needs to handle partial returns in stores and online. The service owner wants the same result in both. Older records include a return without a known parent line, so the release needs a genuine migration decision.",
+    "triggerLabel": "Issue on the table: ",
+    "triggerBody": "A valid order line supports more than one return over time. A separate historical line cannot be linked to its original purchase from the available data.",
+    "triggerCaveat": "This demonstration defines who signs the choices. Production modeling, transaction design and change authority follow the employer’s documented responsibilities.",
+    "rows": [
+      {
+        "stage": "Set the workflow expectation",
+        "roleLabel": "Computer Systems Analysts",
+        "tone": "roleA",
+        "verifiedFacts": "The product team intends to accept a return only when its quantity fits the original line after earlier returns. Staff need a clear message when the condition is uncertain.",
+        "openGaps": "The product owner still needs to approve a workflow for historical rows that cannot be traced. The analyst cannot infer a customer’s return eligibility from those rows.",
+        "actionAndApproval": "The analyst prepares staff-facing cases for an accepted return, a quantity over the limit and an unresolved historical record. The product owner signs the workflow."
+      },
+      {
+        "stage": "Validate the relationship",
+        "roleLabel": "Database Architects",
+        "tone": "roleB",
+        "verifiedFacts": "A primary key identifies the original order line. A foreign key can require a populated order-line reference to match an existing line. It does not by itself enforce the sum of quantities returned over time.",
+        "openGaps": "The source-data steward must identify or formally classify the unmatched record. A design reviewer must agree how to enforce the cumulative quantity condition.",
+        "actionAndApproval": "The architect presents integrity and reconciliation evidence. The architecture lead reviews the model. The deployment owner approves migration and an authorized migration engineer carries it out."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the migration acceptable",
+    "recoveryAcceptanceCriteria": "Validate that each accepted new return links to a real order line and that the business limit works across successive returns. Reconcile the migration counts and account for unresolved historical rows in the exception report. Accept staff behavior separately. Preserve the ability to identify the earlier model and the status of every unresolved row.",
+    "defenseLayerNote": "An existing foreign key relationship can prove the original line is present. You still need a separately tested rule for aggregate quantity and a policy for missing history."
+  },
+  "payAndCerts": {
+    "title": "Pay, design scope and hiring",
+    "summary": "Across the U.S., employers set job qualifications for these occupational titles. A nationwide occupational license is not the entry route for these roles. Relevant degrees, supervised experience and vendor or professional credentials can support an application. Authority to accept business behavior, approve a controlled change or execute it comes from the organization’s documented assignment. Public-service class eligibility has its own process. An architecture job may expect design choices that affect several teams. Read education, experience and approval requirements separately when comparing public and private hiring.",
+    "salaryHeading": "May 2025 U.S. wage percentiles and two state examples",
+    "salaryBody": "The systems analyst 90th percentile of $167,710 exceeds the database architect median of $139,500, even though the latter occupation has the higher median. The overlap matters for career changers comparing a senior analyst post with a first architecture assignment. For May 2025, the five annual USD points (10th, 25th, 50th, 75th and 90th) were $67,340, $82,860, $105,850, $134,110, $167,710 for computer systems analysts (15-1211) and $86,240, $109,370, $139,500, $169,290, $204,000 for database architects (15-1243). These are detailed occupation groups in the same national survey, period and annual unit. Their median difference of $33,650 describes two employee distributions. It does not price a move at the same employer. OEWS measures straight-time gross wages of covered employees. It leaves out self-employment, overtime premiums, shift differentials and employer benefit costs. It includes some forms of incentive pay under its wage definition. Percentiles describe a distribution, with no assignment to junior or senior levels.\n\nIn the same May 2025 state tables, California annual medians were $127,720 and $170,160 and New York medians were $109,610 and $141,350, in the same occupation order. Statewide wage estimates and publicly posted hiring ranges have different populations. Also watch for a title combining development and operations rather than pure design. The California State Water Resources Control Board advertised a Sacramento Database Architect role in the IT Specialist II class at $8,625 to $11,557 per month. The role included enterprise data architecture and work across on-premises and cloud platforms. Entry followed the posted base classification or alternate range policy. The listed range did not reflect the monthly pay reduction under California’s 2025 Personal Leave Program, which exchanges reduced pay for leave credits. The New York State Insurance Fund advertised an Albany Business Systems Analyst 1/trainee opening at $56,183 to $88,970 annually. Its NY HELPS route verifies qualifying experience and permits degree substitutions for some of it. The bulletin lists the bottom of the range for new state hires. The public pay examples have different levels and appointment rules. Design roles can bundle a base with company performance or project-related incentives. A consulting role can attach targets to billable work and travel. Database standards and migration decisions can also be assigned within a union or civil-service salary schedule, where grade and step matter more than an advertised upper number.\n\nCompare a computing degree with a paid role in data development or integration that gives you gradual design responsibility. The latter may bring wages in earlier, while several years in support or development can precede the first architecture title. Use the actual promotion path and amount of study time in the budget. Calculate net education cost from tuition, required fees and materials minus grants and scholarships. Track loans and their interest separately, alongside hours that you can earn through study. By year five, total actual cash received, tuition paid and debt service using your own dates. A paid bridge can bring wages in earlier; a slower route can still be worth it when it leads to a better-matched role. Normalize written offers to the same full-time equivalent, then list overtime and standby terms, variable pay, insurance and commuting separately.",
+    "certs": [
+      {
+        "name": "IIBA Entry Certificate in Business Analysis",
+        "officialScope": "IIBA’s ECBA covers foundational business analysis. The issuer lists no specific prerequisites to sit for the exam, with agreement to its professional and certification terms required.",
+        "workplaceBoundary": "An optional application signal. A hiring team may prefer evidence that a user need changed an actual test and that you kept the decision trail.",
+        "verificationTips": "Compare the current exam scope with the level in the posting and measure the value against a short artifact review.",
+        "officialLinks": [
+          {
+            "label": "IIBA: ECBA examination and eligibility",
+            "href": "https://www.iiba.org/business-analysis-certifications/certification-faq/",
+            "note": "IIBA lists no specific eligibility prerequisites to sit for the exam and requires attesting to its terms."
+          }
+        ]
+      },
+      {
+        "name": "Microsoft Azure Database Administrator Associate (DP-300)",
+        "officialScope": "The issuer evaluates administration and operation of relational databases in the Microsoft stack.",
+        "workplaceBoundary": "Can support a role that also needs platform fluency. A lead database design decision, review or safe migration calls for its own evidence.",
+        "verificationTips": "Compare exam skills against the position. When design dominates, bring a documented model choice and its migration evidence.",
+        "officialLinks": [
+          {
+            "label": "Microsoft Azure Database Administrator Associate",
+            "href": "https://learn.microsoft.com/en-us/credentials/certifications/azure-database-administrator-associate/",
+            "note": "DP-300 administration and operational scope."
+          }
+        ]
+      },
+      {
+        "name": "Public employer class and design authority",
+        "officialScope": "New York’s sample uses business analysis duties and appointment criteria. California’s example sits in a specific IT class with a published qualification and range system. California IT Specialist II recognizes qualifying prior class service or a general IT experience route that includes a lead or expert year. Education substitution applies to general experience under the published rules.",
+        "workplaceBoundary": "An employer may combine architecture, database operations and development. Check each approval assignment separately from the job title.",
+        "verificationTips": "Find out whether translatable work experience meets the grade and whether architecture review is separate from deployment approval.",
+        "officialLinks": [
+          {
+            "label": "New York State Insurance Fund: Business Systems Analyst 1/Trainee 1/2",
+            "href": "https://yi.statejobs.ny.gov/employees/vacancyDetailsPrint.cfm?id=229581",
+            "note": "2026 Albany posting. See duties, NY HELPS qualifications, salary and starting step."
+          },
+          {
+            "label": "CalCareers: Information Technology Specialist II",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=5591",
+            "note": "See Minimum Qualifications and the route’s eligibility conditions."
+          },
+          {
+            "label": "California State Water Resources Control Board: Database Architect",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=530880",
+            "note": "IT Specialist II in Sacramento, closed November 6, 2026. See data architecture and monthly pay."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions that distinguish two designs",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Actual model ownership",
+        "question": "Would I propose shared model standards or mainly adapt a vendor database to a specific workflow?"
+      },
+      {
+        "label": "Migration responsibility",
+        "question": "When a record cannot be linked to a parent, who decides whether it waits, moves or needs repair?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build four documents for an equipment lending service",
+    "summary": "Use an invented county equipment program. Each deliverable is static. Attach the reference and several invented examples to make each decision reviewable without an account or real application.",
+    "tracks": [
+      {
+        "id": "systems-analysis",
+        "title": "Computer Systems Analysts",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the Digital.gov journey mapping guide to show a borrower, clerk and maintenance team. End with a broken item case. Have a reader identify each handoff and which actor can mark an item ready."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the U.S. Web Design System form guidance to sketch an offline request to extend a loan. Include a visible error and list what the service records on success. Test with a reader who has not seen the journey."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the Azure DevOps traceability guide to make a trace table with six requirements and tests. Change one approved condition and show why two test results must be revisited while four remain current."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the Digital Services Playbook to draft a launch memo including service ownership, an unresolved exception and a plan for notifying existing borrowers. Have a reader identify which case still blocks launch."
+          }
+        ]
+      },
+      {
+        "id": "database-architects",
+        "title": "Database Architects",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use PostgreSQL constraints to diagram an existing inventory item, loan and inspection. Mark identifiers and draw one optional relationship. Hand in six completed paper rows that demonstrate valid and invalid links."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the PostgreSQL indexes overview and draft a query workload card for stock lookup and report generation. Compare two indexing approaches, including the write and storage costs they may impose. Show which workload assumption could change the choice."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the PostgreSQL partitioning chapter to make a paper proposal for separating a long event history by time. Mark which reports would cross boundaries, list two drawbacks and explain who needs evidence before proceeding."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use Microsoft’s architecture decision record guidance to document two plausible schema choices, the chosen option and its review date. Attach a four-scenario migration test plan and a written condition that would reverse the decision."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Decide which design reviews you want to own",
+    "summary": "Review skills and working conditions separately. Someone can be ready to diagram a model and still prefer frequent contact with users, or enjoy workshops while preferring a narrow review mandate.",
+    "skillsHeading": "Skills you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Write a useful acceptance case",
+        "summary": "Name the actor, returned item and expected decision. Show how to recognize when the system is using the wrong line.",
+        "interviewQuestions": [
+          "Who can teach me the user workflow before I write the cases?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "skill-2",
+        "label": "Model a relationship",
+        "summary": "Explain what identifies an order line and why a return must reference that identifier.",
+        "interviewQuestions": [
+          "What design artifact would I review in the first month?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "skill-3",
+        "label": "Make a migration reviewable",
+        "summary": "Write down expected record counts, exception handling and which tests should still pass after the model changes.",
+        "interviewQuestions": [
+          "Who supplies a verified baseline before the data moves?"
+        ],
+        "track": "roleB"
+      }
+    ],
+    "conditionsHeading": "Working conditions you must be able to take",
+    "conditionsOptions": [
+      {
+        "id": "setting-1",
+        "label": "Spend time in workshops",
+        "summary": "You may need staff, managers and developers to agree on the same exception.",
+        "interviewQuestions": [
+          "Who settles a disagreement about the returns policy?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "setting-2",
+        "label": "Accept lasting design choices",
+        "summary": "A model decision can constrain later teams and require several reviews.",
+        "interviewQuestions": [
+          "Which groups must approve a shared model decision, and when?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "setting-3",
+        "label": "Check implementation duties",
+        "summary": "Architecture may involve deployment review or after-hours response when combined with operations.",
+        "interviewQuestions": [
+          "Would I execute the migration, review it or take an operations rotation?"
+        ],
+        "track": "roleB"
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which team owns the process?",
+      "Who defines acceptable data reconciliation?"
+    ],
+    "crossTrackNote": "The same project can require both results. Choose where you want your work to be decisive.",
+    "offlinePrintHint": "Save your model review or test note so you can ask an interviewer which part they would revise first."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute exercise: review a partial return",
+    "summary": "Pick one track and use five minutes to write either acceptance or model evidence. The sample records and authority assignments are synthetic. Use the case summary as your only data.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source documents: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "PostgreSQL 19: constraints",
+        "href": "https://www.postgresql.org/docs/19/ddl-constraints.html",
+        "note": "See primary and foreign key definitions."
+      },
+      {
+        "label": "Microsoft Learn: Azure DevOps requirements traceability",
+        "href": "https://learn.microsoft.com/en-us/azure/devops/pipelines/test/requirements-traceability?view=azure-devops",
+        "note": "See requirements and test traceability."
+      }
+    ],
+    "factSummaryHeading": "Offline case inputs: ",
+    "factSummary": "Returns v3, review at 14:00 Eastern. Order line L1 contains three units. One unit was previously returned. Request R2 seeks two more units against L1. A separate historical row H9 refers to missing line L9, one of three rows in the migration sample. Hold H9 out of approved migration until review. A request within the purchased quantity after prior returns is accepted.\n\nThe data steward resolves H9. The product owner signs workflow acceptance, the architecture lead reviews the model, and the deployment owner approves any migration. The assigned migration engineer executes it.",
+    "factSummarySegments": [
+      {
+        "text": "Returns v3, review at 14:00 Eastern. Order line L1 contains three units. One unit was previously returned. Request R2 seeks two more units against L1. A separate historical row H9 refers to missing line L9, one of three rows in the migration sample. Hold H9 out of approved migration until review. A request within the purchased quantity after prior returns is accepted."
+      },
+      {
+        "text": "\n\nThe data steward resolves H9. The product owner signs workflow acceptance, the architecture lead reviews the model, and the deployment owner approves any migration. The assigned migration engineer executes it."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Write the acceptance case",
+      "instruction": "Calculate what the cashier should see for R2. Name the open record and decision owners. Give one observable quantity and confirmation condition."
+    },
+    "taskB": {
+      "title": "Track B · Review the model and migration",
+      "instruction": "Calculate the limit and identify which relationship fails. Explain what a foreign key verifies and how an aggregate total needs separate evidence."
+    },
+    "rubricTitle": "Self-check your work",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track. Pass all four checks for that track, two common and two for your chosen track.",
+    "rubricItems": [
+      "Common: State returns v3 at 14:00 Eastern and one unresolved migration row of three.",
+      "Common: Route H9 to the data steward, name all three decision owners and the assigned migration engineer.",
+      "Track A: Accept two more units on L1 and show zero remaining.",
+      "Track A: Write an observable user-facing confirmation.",
+      "Track B: Identify the missing L9 relationship and keep H9 out.",
+      "Track B: State that the foreign key verifies existence, while the cumulative limit requires separate validation."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "At 14:00 Eastern in returns v3, L1 has three units and one prior return. Accept R2 for two units. The cashier should see that two units were accepted and zero remain. Hold H9, one of three migration rows, for the data steward to resolve. The product owner signs the workflow result, the architecture lead reviews the model and the deployment owner approves any migration. The assigned migration engineer executes the approved change.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "At 14:00 Eastern in returns v3, H9 is one of three migration rows and points to missing line L9. Exclude it from the approved set and send it to the data steward. A foreign key requires a populated parent reference to match an existing line. Separately validate that L1 has one previous plus two new units within its three-unit limit. The product owner signs workflow acceptance, the architecture lead reviews the model, and the deployment owner approves migration. The assigned migration engineer executes it."
+  },
+  "tools": {
+    "title": "Test the next design decision",
+    "summary": "Pick the next step that would change your shortlist. Use the five-minute artifact to make the discussion specific.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore interest in analysis, routine structure and working with stakeholders.",
+        "purposeHint": "Use this when you are still choosing which kinds of activities to explore.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Think about sustained design work, interviews and review cycles.",
+        "purposeHint": "Use this when the real choice comes down to the way you work.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two career profiles",
+        "description": "Compare data architecture with database administration if the job also owns operations.",
+        "purposeHint": "Use this when an adjacent title belongs on your shortlist.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Keep your next step",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Make an interview plan",
+        "description": "Record the actual architecture ownership and exception questions you want to ask.",
+        "purposeHint": "Use this when you have a concrete claim or condition to verify.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read both career profiles",
+    "profileLinks": [
+      {
+        "label": "Computer Systems Analysts",
+        "href": "/en/career/jobs/computer-systems-analysts"
+      },
+      {
+        "label": "Database Architects",
+        "href": "/en/career/jobs/database-architects"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "level",
+      "question": "Is a database architect simply a senior systems analyst?",
+      "answer": "No. The titles can sit at different levels and have different primary deliverables. Systems analysts help agree on observable service behavior. Database architects may choose how entities and constraints fit together across products and explain how a historical dataset moves into the new structure. Compare scope and grade separately."
+    },
+    {
+      "id": "coding",
+      "question": "Do these roles code?",
+      "answer": "Both can read queries or review production-oriented artifacts. Systems analysis can involve configuring or checking a service. Database architecture can include working through SQL models and query behavior. The main distinction is the outcome you own and the basis for accepting the decision. Check what the employer expects you to actually implement."
+    },
+    {
+      "id": "choice",
+      "question": "When does a business rule turn into a database rule?",
+      "answer": "A vetted requirement may inform a constraint when the database can represent and enforce it. A foreign key can require an existing order line, but a rule about aggregate returned quantities and when to allow an override needs additional design and testing. Ask who signs the policy and who signs the design."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare pay for architecture and systems analysis?",
+      "answer": "Compare employment grade before title. Separate base, performance incentive, travel and any cutover or callback obligations. For advancement, see whether design approval, cross-system scope or a verified migration affects pay grade. Avoid jobs billed as architecture that only redraw vendor diagrams and analyst posts that never own acceptance evidence. Compare same-city, same-level offers on paid hours, realistic bonus timing, benefits and commuting."
+    },
+    {
+      "id": "automation",
+      "question": "What can modeling and test software automate in 2026?",
+      "answer": "PostgreSQL can enforce declared primary and foreign keys. Azure DevOps can show links from requirements to tests. The architect still chooses the identifiers, data relationships and migration conditions, and the analyst still verifies the user outcome with the product owner. Linking and constraint checks help a named reviewer make a decision from the right scope."
+    },
+    {
+      "id": "transition",
+      "question": "How do I move from application analysis into database architecture?",
+      "answer": "Start with an integration that requires a shared data definition. Keep your process knowledge, then document alternative keys, what can fail during migration and how to reconcile a small test dataset. An architecture team will need to see you can reason about performance and downstream consequences as well as user requirements."
+    },
+    {
+      "id": "hybrid",
+      "question": "Can a database architect also be the DBA?",
+      "answer": "Yes. The California Legislative Counsel example explicitly combines design, a lead database development role and administration. A combined role is a different workload from a specialist role. Clarify what operational duty, model review and change authorization actually come with that vacancy."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "tasks",
+      "title": "Occupation duties and preparation",
+      "links": [
+        {
+          "label": "Computer Systems Analysts O*NET tasks",
+          "href": "https://www.onetonline.org/link/summary/15-1211.00#Tasks",
+          "note": "Tasks, related titles, work context and preparation."
+        },
+        {
+          "label": "Database Architects O*NET tasks",
+          "href": "https://www.onetonline.org/link/summary/15-1243.00#Tasks",
+          "note": "Tasks, related titles, work context and preparation."
+        },
+        {
+          "label": "BLS Occupational Outlook Handbook: computer systems analysts",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/computer-systems-analysts.htm",
+          "note": "Work, industries and typical education. Use OEWS separately for May 2025 wages."
+        },
+        {
+          "label": "BLS: database administrators and architects",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/database-administrators.htm",
+          "note": "Work performed and typical preparation."
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 wage distributions",
+      "links": [
+        {
+          "label": "BLS: May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "See wage definitions and survey scope for straight-time gross pay and excluded forms of compensation."
+        },
+        {
+          "label": "BLS: how to read wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentiles describe a wage distribution and should not be reinterpreted as career levels."
+        },
+        {
+          "label": "Computer Systems Analysts national percentiles",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00",
+          "note": "BLS May 2025, U.S. annual wages, detailed SOC 15-1211."
+        },
+        {
+          "label": "database architects national percentiles",
+          "href": "https://www.onetonline.org/link/localwages/15-1243.00",
+          "note": "BLS May 2025, U.S. annual wages, detailed database architects wage group."
+        },
+        {
+          "label": "Computer Systems Analysts in California",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00?st=CA",
+          "note": "May 2025 annual state wages, detailed SOC."
+        },
+        {
+          "label": "database architects in California",
+          "href": "https://www.onetonline.org/link/localwages/15-1243.00?st=CA",
+          "note": "May 2025 annual state wages, detailed database architects wage group."
+        },
+        {
+          "label": "Computer Systems Analysts in New York",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00?st=NY",
+          "note": "May 2025 annual state wages, detailed SOC."
+        },
+        {
+          "label": "database architects in New York",
+          "href": "https://www.onetonline.org/link/localwages/15-1243.00?st=NY",
+          "note": "May 2025 annual state wages, detailed database architects wage group."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Hiring samples, credentials and costs",
+      "links": [
+        {
+          "label": "New York State Insurance Fund: Business Systems Analyst 1/Trainee 1/2",
+          "href": "https://yi.statejobs.ny.gov/employees/vacancyDetailsPrint.cfm?id=229581",
+          "note": "2026 Albany posting. See duties, NY HELPS qualifications, salary and starting step."
+        },
+        {
+          "label": "CalCareers: Information Technology Specialist II",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=5591",
+          "note": "See Minimum Qualifications and the route’s eligibility conditions."
+        },
+        {
+          "label": "California State Water Resources Control Board: Database Architect",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=530880",
+          "note": "IT Specialist II in Sacramento, closed November 6, 2026. See data architecture and monthly pay."
+        },
+        {
+          "label": "IIBA: ECBA examination and eligibility",
+          "href": "https://www.iiba.org/business-analysis-certifications/certification-faq/",
+          "note": "IIBA lists no specific eligibility prerequisites to sit for the exam and requires attesting to its terms."
+        },
+        {
+          "label": "Microsoft Azure Database Administrator Associate",
+          "href": "https://learn.microsoft.com/en-us/credentials/certifications/azure-database-administrator-associate/",
+          "note": "DP-300 administration and operational scope."
+        },
+        {
+          "label": "Federal Student Aid: evaluate financial aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Distinguish grants and scholarships from loans and work-study in the education budget."
+        },
+        {
+          "label": "U.S. Department of Labor: overtime pay",
+          "href": "https://www.dol.gov/agencies/whd/overtime",
+          "note": "FLSA threshold and regular-rate rule for covered nonexempt employees."
+        },
+        {
+          "label": "California Office of Legislative Counsel: Database Architect",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=476459",
+          "note": "Illustrates overlap with lead database development and administration duties at one employer."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Public work references",
+      "links": [
+        {
+          "label": "Microsoft Learn: Azure DevOps requirements traceability",
+          "href": "https://learn.microsoft.com/en-us/azure/devops/pipelines/test/requirements-traceability?view=azure-devops",
+          "note": "Requirements can link to test cases, bugs and code changes."
+        },
+        {
+          "label": "PostgreSQL 19: constraints",
+          "href": "https://www.postgresql.org/docs/19/ddl-constraints.html",
+          "note": "Primary keys, foreign keys and limits of row-level checks."
+        },
+        {
+          "label": "PostgreSQL 19: indexes",
+          "href": "https://www.postgresql.org/docs/19/indexes.html",
+          "note": "Index costs and benefits for retrieval."
+        },
+        {
+          "label": "Microsoft Learn: architecture decision records",
+          "href": "https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record",
+          "note": "Record context, considered alternatives, choices and trade-offs."
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Sources for the 30-day portfolio",
+      "links": [
+        {
+          "label": "Digital.gov: map users’ and systems’ journeys",
+          "href": "https://digital.gov/guides/research-collaboration/user-needs/journeys",
+          "note": "Use the journey mapping assignments to capture user actions and service handoffs."
+        },
+        {
+          "label": "U.S. Web Design System: form guidance",
+          "href": "https://designsystem.digital.gov/components/form/",
+          "note": "Use the usability and accessibility guidance to design paper success and error cases."
+        },
+        {
+          "label": "U.S. Digital Services Playbook: thirteen plays",
+          "href": "https://playbook.usds.gov/",
+          "note": "Use the user needs, whole experience and accountable ownership checklists."
+        },
+        {
+          "label": "PostgreSQL 19: constraints",
+          "href": "https://www.postgresql.org/docs/19/ddl-constraints.html",
+          "note": "Primary keys, foreign keys and limits of row-level checks."
+        },
+        {
+          "label": "PostgreSQL 19: indexes",
+          "href": "https://www.postgresql.org/docs/19/indexes.html",
+          "note": "Index costs and benefits for retrieval."
+        },
+        {
+          "label": "PostgreSQL 19: table partitioning",
+          "href": "https://www.postgresql.org/docs/19/ddl-partitioning.html",
+          "note": "Partition design examples and trade-offs."
+        },
+        {
+          "label": "Microsoft Learn: architecture decision records",
+          "href": "https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record",
+          "note": "Record context, considered alternatives, choices and trade-offs."
+        }
+      ],
+      "requiresPlugin": "thirtyDay"
+    }
+  ]
+}

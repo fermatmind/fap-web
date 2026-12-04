@@ -1,0 +1,587 @@
+{
+  "pairId": "computer-systems-analysts-vs-penetration-testers",
+  "locale": "en",
+  "title": "Computer Systems Analysts vs. Penetration Testers: What Can You Sign Off on From the Report?",
+  "shortTitle": "Computer Systems Analysts vs. Penetration Testers",
+  "description": "Compare systems analysis and penetration testing through business acceptance, report evidence, written authorization, U.S. pay coverage, and entry paths.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "The security report says the issue is closed, but your team's order review is still unsigned. Is the project ready? A systems analyst checks the decision against the business requirement and its acceptance record. A penetration tester is responsible for the evidence and conclusions in an authorized assessment report. Pick analysis if you want to decide what a service must let people do. Explore assessment reporting if you want to explain exactly what a documented review establishes and where its conclusions stop.",
+    "roleA": {
+      "badgeTitle": "Computer Systems Analysts",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Business Systems Analyst, Applications Analyst",
+      "keywords": "Business acceptance register, process impact, requirements traceability"
+    },
+    "roleB": {
+      "badgeTitle": "Penetration Testers",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Penetration Tester",
+      "keywords": "Report evidence, written authorization record, version history, remediation owner"
+    },
+    "interviewBoundaryTitle": "Two questions to ask before applying",
+    "interviewBoundaryQuestions": [
+      "Which business decisions would I write into the acceptance register, and which owner signs it?",
+      "Would I reconcile evidence references in a versioned report, and who formally accepts its scope and conclusions?"
+    ],
+    "riasecBoundaryNote": "The Holland badges rank FermatMind's three highest interest dimensions for each role. Use them to choose activities to explore. Qualifications, work conditions and a hiring decision require separate evidence."
+  },
+  "topology": {
+    "title": "How the work crosses team boundaries",
+    "summary": "A business reviewer needs a defensible statement about the effect on a workflow. An assessment sponsor needs a report whose approval record, evidence references and conclusions refer to the same version. The work meets at the remediation backlog. Each role brings its own closure evidence to that handoff.",
+    "ariaLabel": "Computer Systems Analysts and Penetration Testers exchange records for A received assessment report.",
+    "leftZoneTitle": "Systems analysis",
+    "leftSteps": [
+      {
+        "title": "Identify the workflow",
+        "detail": "Find the requirement connected to the report statement."
+      },
+      {
+        "title": "Review acceptance evidence",
+        "detail": "Check the revision and place any unresolved user outcome in the register."
+      },
+      {
+        "title": "Obtain business sign-off",
+        "detail": "Ask the process owner to sign the acceptance record."
+      }
+    ],
+    "centerZoneTitle": "A received assessment report",
+    "upperBridge": {
+      "title": "Business to report review",
+      "line1": "Requirement and claimed impact",
+      "line2": "Acceptance register"
+    },
+    "lowerBridge": {
+      "title": "Report review to business",
+      "line1": "Versioned evidence index",
+      "line2": "Unresolved conclusions"
+    },
+    "rightZoneTitle": "Penetration Testers",
+    "rightSteps": [
+      {
+        "title": "Read the authorization record",
+        "detail": "Confirm which report version the sponsor approved."
+      },
+      {
+        "title": "Check report evidence",
+        "detail": "Trace conclusions to dated records in the approved packet."
+      },
+      {
+        "title": "Return a scoped report",
+        "detail": "Route unsupported closure to the report reviewer."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare a day of work and the decisions it leaves behind",
+    "summary": "Start with deliverables, working settings and the practical cost of doing the work. Expand to check tools, entry and approval boundaries.",
+    "roleAColumn": "Computer Systems Analysts",
+    "roleBColumn": "Penetration Testers",
+    "expandButtonLabel": "Show Tools and evidence, Entry and switching, and Approval boundaries (3 more)",
+    "collapseButtonLabel": "Hide Tools and evidence, Entry and switching, and Approval boundaries",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Main deliverable",
+        "roleA": "A requirements or acceptance register describes how a workflow is supposed to behave and which observations show it did. Business owners use it to decide which changes to accept, which complications to handle manually and which issues need another review.",
+        "roleB": "A versioned assessment report summarizes findings, evidence and mitigation recommendations under documented authorization. The useful report states what its references support and leaves unsupported closure visible. The report reviewer can send an incomplete evidence index back without restating the underlying technical work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Internal assurance",
+        "roleA": "When an organization commissions a review, the analyst helps identify which business requirements could be affected and who understands the actual process. A finding may need to be split between a product queue and a policy queue if they have different decision owners.",
+        "roleB": "An internal assurance assignment can include report quality checks and follow-up against a remediation owner. Keep the authorization record linked to the corresponding report. If a later draft changes the claim, approval for the previous draft stays with its own record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Client consulting",
+        "roleA": "On a service implementation, an analyst can document which customer workflow belongs to the agreed statement of work and flag consequences of delaying acceptance. A report’s delivery date may inform the project plan without becoming the actual business acceptance date.",
+        "roleB": "A consulting report is a client deliverable with evidence expectations and a review timetable. The sponsor and consultant identify where report changes go. A summary written for leadership should still let the reviewer distinguish an observation, a recommendation and a signed closure decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Employers and project cycles",
+        "roleA": "An enterprise IT team can need analysis through procurement, implementation and support. A consulting analyst may move from one process to another once the contract deliverables are accepted. Ask who carries exceptions after the project team has rolled off.",
+        "roleB": "An assessment role might be staffed by an internal program or by a provider delivering reports to clients. Report writing, clarification and closure follow-up are different assignments. The job description and contract determine which one you will carry after document acceptance.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Work conditions",
+        "roleA": "Expect to defend the meaning of a requirement when reviewers disagree about which department owns it. Compare the length of review cycles and how frequently you will have to restate acceptance criteria for a new stakeholder.",
+        "roleB": "A report must be precise even when a sponsor is pressing to close a milestone. Ask how quickly reviewers respond and how scope disputes are assigned. If editing evidence language and tracking disputed conclusions sounds draining, look at the amount of report ownership in the opening.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Tools and evidence",
+        "roleA": "Use requirements traceability in Azure DevOps or a controlled acceptance register to connect business requirements with observations and follow-up. Keep the review date and owner visible when evidence comes from a separate team.",
+        "roleB": "Use a version-controlled document register, the authorization record and a report evidence index. The point of the index is to let an authorized reviewer tell a dated, supported statement from a conclusion that still needs review.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Entry and switching",
+        "roleA": "Start with a requirements example from an operational process you understand. Demonstrate how a reviewer could pick a requirement and locate relevant proof. A business analyst title can cover operations or product work, so confirm whether the role owns system behavior.",
+        "roleB": "If moving from QA or governance, bring disciplined writing, factual observations and clear limits on what a document supports. Build familiarity with sponsoring, reviewing and accepting formal reports. A credential is separate from the written authorization and employer-defined scope of each assignment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "Approval boundaries",
+        "roleA": "An analyst can record that an acceptance condition is supported and ask the process owner to approve it. Where the report mentions a process outside the accepted business requirements, route that discrepancy rather than silently adding it to the acceptance scope.",
+        "roleB": "A report author signs or submits the report as their policy allows. A designated sponsor or reviewer approves report acceptance. The remediation owner supplies documentary follow-up under a separate decision, and the reviewer checks any new closure evidence.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The report revision and the closure letter differ",
+    "summary": "This simulated project receives an assessment report alongside an earlier closure letter. The program owner wants to give the business team a release decision before the scheduled status meeting.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "The register indexes a revised report and two evidence references. A closure letter in the same folder cites the prior report. The business owner has a separate acceptance checklist.",
+    "triggerCaveat": "The assessment findings already exist. The example concerns only version authorization, evidence and document disposition. The assigned remediation owner updates follow-up records under a separate disposition.",
+    "rows": [
+      {
+        "stage": "Read the acceptance register",
+        "roleLabel": "Systems analyst",
+        "tone": "roleA",
+        "verifiedFacts": "The business acceptance record identifies the service condition the report is meant to inform.",
+        "openGaps": "The process owner has not signed the observation for the new revision.",
+        "actionAndApproval": "The analyst records the missing acceptance observation and routes it to the process owner."
+      },
+      {
+        "stage": "Read the evidence index",
+        "roleLabel": "Report author",
+        "tone": "roleB",
+        "verifiedFacts": "The current report and the closure letter carry different revision identifiers.",
+        "openGaps": "The report reviewer still needs authority and closure evidence tied to the current record.",
+        "actionAndApproval": "The author submits a documentary clarification. The sponsor validates the authorization record and the reviewer accepts or returns the report for correction."
+      },
+      {
+        "stage": "Record the dispositions",
+        "roleLabel": "Program coordinator",
+        "tone": "roleA",
+        "verifiedFacts": "The business and report decisions can be stored against their own references and dates.",
+        "openGaps": "An unsupported closure claim remains open even if the report itself can be received.",
+        "actionAndApproval": "The coordinator stores the signed dispositions. The assigned remediation owner updates the separately approved follow-up record."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Evidence required to close the handoff",
+    "recoveryAcceptanceCriteria": "Close the review when the accepted report, written authorization and named evidence references align. Close a business acceptance condition only when the business owner has its own dated evidence. If a letter covers an earlier report, attach it there and preserve the outstanding question with an owner and date.",
+    "defenseLayerNote": "NIST SP 800-115's public abstract describes the general assessment lifecycle, including planning, analysis and mitigation. The approval roles in this example are assigned for the scenario. They illustrate how to read reports and distinguish decisions."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay, entry conditions, and credentials",
+    "summary": "Compare the official categories first. Read the written offer and appointment rules against what the role actually lets you decide.",
+    "salaryHeading": "May 2025 employee wages and the cost of entry",
+    "salaryBody": "The pooled computer group’s 90th-percentile threshold exceeds the analyst threshold, yet the pooled group’s 10th percentile is lower. Neither tail identifies what a penetration tester earns. The national May 2025 BLS OEWS figures at the 10th, 25th, 50th, 75th and 90th percentiles, in annual U.S. dollars, are $67,340 / $82,860 / $105,850 / $134,110 / $167,710 for the detailed Computer Systems Analysts series (15-1211), and $55,940 / $79,370 / $116,580 / $157,500 / $188,470 for the residual Computer Occupations, All Other series (15-1299). California medians in the same order are $127,720 and $134,440. For New York they are $109,610 and $116,990. The estimates use the same period, currency and annual unit within each geography. You can compare the published groups descriptively. Individual pay for the specialty cannot be isolated by subtracting their medians. Use a matched local offer to look for a specialty pay difference. OEWS reports straight-time gross pay for covered wage-and-salary employees. Overtime pay, shift differentials and employer-paid benefits are excluded. Self-employed earnings are outside the survey.\n\nA systems analyst offer may bundle requirements ownership, client coordination and operational follow-up into one salary band. A consultancy can budget specialist work by project and still pay its employees a separate fixed salary, bonus or eligible additional pay. Billing a project at a higher rate does not put that rate in an employee's paycheck. If the post combines report production and client review, price the expected calendar and responsibilities for both. In the U.S. the federal computer-employee overtime exemption depends on both compensation and primary duties. The job title alone cannot determine it. Keep guaranteed pay and uncertain incentive or coverage pay separate.\n\nMap the timeline to your first paid role. A degree route can mean several lower-income years followed by a full-time analyst salary. A paid move from QA, IT or governance may preserve income but take longer to reach responsibility for reports and client reviews. At year five compare actual accumulated pay after tuition costs and the role level you expect to have reached, with uncertainty around both. When comparing same-city and same-level employee offers, put base pay, guaranteed paid weeks, realistic weekly hours, any eligible premiums and the bonus rule in separate lines. Then compare guaranteed cash and an expected case separately. Calculate net education price after grants and scholarships, track meals or commuting as costs and treat borrowing as financing. Record retirement, insurance and the cost of time on call separately from cash.",
+    "certs": [
+      {
+        "name": "Employer eligibility and delegated approval",
+        "officialScope": "California’s IT Associate exam bulletin offers an education route with 60 semester units including 15 related units. New York’s Information Technology Specialist 2 standard lists qualifying degree routes or four years of experience in specified IT activities. These examples show public hiring gates for broad IT classes. They do not establish a special appointment route to penetration testing.",
+        "workplaceBoundary": "These public appointments illustrate state employer screening. An agency or company still defines assignment and approval privileges in the specific vacancy and project.",
+        "verificationTips": "Read both the classification and the vacancy. Identify qualifications, selection or appointment conditions, the assigned duties and who can sign the project's final decision.",
+        "officialLinks": [
+          {
+            "label": "California Department of Technology hiring guide",
+            "href": "https://www.cdt.ca.gov/wp-content/uploads/2023/02/CDT-Career-Opportunities-Guide.pdf#page=5",
+            "note": "State IT classification descriptions and hiring stages. Information Security Engineering, Business Technology Management and System Engineering are assignment domains."
+          },
+          {
+            "label": "California IT Associate exam bulletin",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=1749",
+            "note": "Education route for the associate classification, including 60 semester units with 15 relevant units, among other routes."
+          },
+          {
+            "label": "New York IT Specialist 1 and 2 class standard",
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=0815200FMinimum",
+            "note": "Minimum Qualifications and illustrative duties. IT Specialist 2 open competitive paths include qualifying degrees or four years of qualifying experience."
+          }
+        ]
+      },
+      {
+        "name": "IIBA ECBA",
+        "officialScope": "Issuer scope and enrollment details for the foundational business analysis credential.",
+        "workplaceBoundary": "Business analysis vocabulary and foundational concepts are useful during a first move from operations to requirements work. The credential does not run a requirements review or approve a release.",
+        "verificationTips": "Ask for a redacted requirements-to-acceptance example and who actually assigns analysts to lead it. Confirm exam scope directly with IIBA.",
+        "officialLinks": [
+          {
+            "label": "IIBA Entry Certificate in Business Analysis",
+            "href": "https://www.iiba.org/business-analysis-certifications/ecba/",
+            "note": "Issuer scope and enrollment details for the foundational business analysis credential."
+          }
+        ]
+      },
+      {
+        "name": "ISC2 Certified in Cybersecurity",
+        "officialScope": "Issuer describes foundational cybersecurity concepts and an entry-level credential.",
+        "workplaceBoundary": "A foundations credential can support a conversation about controls and evidence. A manager or designated authority assigns the scope of paid work separately.",
+        "verificationTips": "Check whether the vacancy lists it as required, preferred or reimbursable and which documents require a second reviewer.",
+        "officialLinks": [
+          {
+            "label": "ISC2 Certified in Cybersecurity",
+            "href": "https://www.isc2.org/certifications/cc",
+            "note": "Issuer describes foundational cybersecurity concepts and an entry-level credential."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Offer terms to capture on the same page",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Hours",
+        "question": "What weekly hours are guaranteed, and how are work outside the schedule and coverage compensated?"
+      },
+      {
+        "label": "Scope",
+        "question": "Which business decisions would I write into the acceptance register, and which owner signs it?"
+      },
+      {
+        "label": "Review",
+        "question": "Would I reconcile evidence references in a versioned report, and who formally accepts its scope and conclusions?"
+      },
+      {
+        "label": "Training",
+        "question": "What coursework or certifications are reimbursed, and are repayment terms written in the offer?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "What you want to learn and what you can live with",
+    "summary": "Pick skill practice and work conditions independently. Bring one concrete question from each list to an interview.",
+    "skillsHeading": "Skills worth trying",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Explain a requirement and its evidence",
+        "summary": "Trace one report sentence to a particular business condition.",
+        "interviewQuestions": [
+          "Which workflow would I get to own?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Reconcile report versions",
+        "summary": "Write a dated note when an evidence reference and report do not align.",
+        "interviewQuestions": [
+          "Will I revise a report and get independent feedback?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Separate receipt from closure",
+        "summary": "Record the different owners and leave unsupported items visible.",
+        "interviewQuestions": [
+          "Who reviews closure language before it reaches the sponsor?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to pin down",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Manage disagreements across teams",
+        "summary": "Make a written decision a prerequisite for closure.",
+        "interviewQuestions": [
+          "Who helps obtain a decision when stakeholders disagree?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Handle document review cycles",
+        "summary": "Consider the dates and authoring workload in a real contract.",
+        "interviewQuestions": [
+          "Can a milestone stay open for missing evidence?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleB",
+        "label": "Communicate evidence limits",
+        "summary": "Compare independent review time and pressure to close a report.",
+        "interviewQuestions": [
+          "Who answers report questions after delivery?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which business decisions would I write into the acceptance register, and which owner signs it?"
+    ],
+    "crossTrackNote": "Find a responsibility you would like to earn, then check whether the schedule and approval culture give you room to do it.",
+    "offlinePrintHint": "Save the posting and record your questions alongside the duties you checked."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Reconcile a report and its approval letter",
+    "summary": "Pick one track and take five minutes. Read the public source excerpt or its summary, then work only from the saved paper packet. Write a short note that another reviewer can check against the listed records.",
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "NIST SP 800-115 abstract",
+        "href": "https://csrc.nist.gov/pubs/sp/800/115/final",
+        "note": "September 2008 publication landing page, abstract only. General planning, findings analysis and mitigation context."
+      }
+    ],
+    "factSummaryHeading": "Offline records: ",
+    "factSummary": "The September 2008 NIST SP 800-115 public abstract places analysis of findings and mitigation planning in the broad assessment lifecycle. Use the abstract only. The following records are a simulated document packet.\n\nThe packet covers REPORT V4, with three required evidence entries ordered by ID. R1: process notes, dated evidence E1, confirmed. R2: written authorization for V4, dated REF2, confirmed. R3: closure statement, no dated evidence for V4, unknown. A letter dated earlier refers to REPORT V3. The process owner signs the acceptance register. The security reviewer approves the report disposition. The records coordinator files both signed decisions. The assigned remediation owner supplies documentary follow-up under separate authorization. A report being received does not change an unknown status.",
+    "taskA": {
+      "title": "Track A. Write the systems analyst's note",
+      "instruction": "Write an acceptance-register note identifying the business condition supported by E1, the open condition and its business decision owner."
+    },
+    "taskB": {
+      "title": "Track B. Write the specialist's note",
+      "instruction": "Write a report disposition note naming the authorization and missing evidence references. Route the unresolved closure for a dated record that covers the correct report."
+    },
+    "rubricTitle": "Review your note",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Pick one track. A complete response meets both common checks and both checks for your track.",
+    "rubricItems": [
+      "Common: Name the relevant version and compute confirmed entries over required entries.",
+      "Common: Leave closure open and distinguish disposition approval, filing and the owner responsible for follow-up.",
+      "Track A: Use E1 for process notes only and keep the business acceptance record unsigned until the process owner decides.",
+      "Track A: Preserve the unresolved closure entry and the separate earlier version.",
+      "Track B: Cite REF2 as version authorization and state what the older letter actually covers.",
+      "Track B: Request dated closure evidence and route it to the security reviewer for a new disposition."
+    ],
+    "collapseAnswersInitially": true,
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "REPORT V4 has two confirmed entries out of three. E1 supports the process notes only. Closure is open and its letter belongs with REPORT V3. The process owner approves the acceptance register once there is dated supporting evidence for the outstanding condition. The security reviewer decides the report disposition and the records coordinator files both decisions after signature. The assigned remediation owner supplies separately approved documentary follow-up.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "REPORT V4 has two confirmed entries out of three. REF2 authorizes V4, and the earlier letter refers to V3. I would leave R3 open and request dated closure evidence for V4 for the security reviewer. The process owner approves business acceptance separately. The records coordinator files signed decisions and the assigned remediation owner supplies separately approved documentary follow-up. The report review does not convert the earlier letter into current closure evidence."
+  },
+  "tools": {
+    "title": "Pick your next career decision",
+    "summary": "Choose the resource that answers the question you have now.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Compare six RIASEC interest areas and a three-letter code.",
+        "purposeHint": "Start here if you are unsure which activities you would enjoy repeating.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when schedule or collaboration conditions will decide between offers.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two careers side by side",
+        "description": "Explore an adjacent role if the duties in an opening point somewhere else.",
+        "purposeHint": "Use when you have a second job title on your shortlist.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare an interview",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Record one interview action",
+        "description": "Save a question on deliverables, approval authority or an offer term to bring to a conversation.",
+        "purposeHint": "Use once you have a posting or job shadow lined up.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Computer Systems Analysts",
+        "href": "/en/career/jobs/computer-systems-analysts"
+      },
+      {
+        "label": "Penetration Testers",
+        "href": "/en/career/jobs/penetration-testers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "question-1",
+      "question": "How does this compare with software QA?",
+      "answer": "Pick systems analysis if you want to define observed business success for the QA team; pick assessment report work if you prefer evaluating the scope and evidence of a signed report. QA can create valuable test records, but each organization has its own acceptance and authorization chain."
+    },
+    {
+      "id": "question-2",
+      "question": "How should I compare two written offers?",
+      "answer": "Compare a consulting assignment with its employee offer, and compare a corporate analyst with another employee at the same local grade. Include base pay, guaranteed hours, reimbursed travel, variable pay and any overtime due. Reporting deadlines can make the number of paid and unpaid hours decisive. Look at the company’s grade definition for report ownership, client review and scope responsibility. A job that only assembles attachments offers different growth from one that lets you write supported conclusions. For analysis, distinguish recording other people’s decisions from owning traceable acceptance criteria. Separate benefits and expected costs, hold the metro and hours constant, and run a guaranteed-cash case before adding bonuses."
+    },
+    {
+      "id": "question-3",
+      "question": "Can I use an assessment report as business acceptance?",
+      "answer": "Use it as evidence only where its conclusion matches the business requirement and the revision. Mark the observation and approval as separate entries. Put the workflow decision in the acceptance register and the report decision in the report file so neither owner inherits a decision they did not make."
+    },
+    {
+      "id": "question-4",
+      "question": "What can document tools automate in 2026?",
+      "answer": "Azure DevOps traceability can surface linked requirements and work items for the analyst. Jira can track a report-review task through recorded statuses. The reviewer checks whether a document actually supports a statement, confirms its version authorization and decides whether an open issue may close. The scope here is administrative evidence handling."
+    },
+    {
+      "id": "question-5",
+      "question": "Can a foundational cybersecurity credential authorize the work?",
+      "answer": "Treat it as a learning signal. The issuer assesses its published curriculum, while a sponsor determines which report and related duties are authorized. A job applicant can show clarity by preparing a sample evidence index using invented entries and describing what should be returned to a reviewer."
+    },
+    {
+      "id": "question-6",
+      "question": "What should I ask before joining a small consulting team?",
+      "answer": "Ask who owns report corrections after the initial handoff. If you spend your first year formatting someone else's conclusions, find out when you can take responsibility for writing a bounded report statement and getting a reviewer’s feedback. A defined revision process can matter as much as a polished report template."
+    },
+    {
+      "id": "question-7",
+      "question": "What distinguishes business and report closure when both have a deadline?",
+      "answer": "Keep separate dates and owners for the two decisions. Business closure requires evidence about the specific requirement the process owner accepts. Report closure requires the evidence the report reviewer accepts for its own revision. A delivery milestone can be marked received while both decisions remain open. Preserve when a conclusion was copied from a prior report so a later reader can see why it needed confirmation."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupation and documentation references",
+      "links": [
+        {
+          "label": "BLS Computer Systems Analysts handbook",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/computer-systems-analysts.htm",
+          "note": "Work settings, education and analyst project duties."
+        },
+        {
+          "label": "O*NET Computer Systems Analysts",
+          "href": "https://www.onetonline.org/link/summary/15-1211.00",
+          "note": "2026 tasks and example titles, including Business Systems Analyst and Applications Analyst."
+        },
+        {
+          "label": "Microsoft Azure DevOps requirements traceability",
+          "href": "https://learn.microsoft.com/en-us/azure/Devops/pipelines/test/requirements-traceability?view=azure-devops",
+          "note": "Requirements links to tests, defects and results. A linked item and the actual result are separate records."
+        },
+        {
+          "label": "Atlassian Jira workflows and statuses",
+          "href": "https://support.atlassian.com/jira-software-cloud/docs/workflows-and-statuses-for-boards-in-business-projects/",
+          "note": "Statuses and transitions, including organizational review states."
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "Industry standards and tools",
+      "links": [
+        {
+          "label": "NIST SP 800-115 abstract",
+          "href": "https://csrc.nist.gov/pubs/sp/800/115/final",
+          "note": "September 2008 publication landing page, abstract only. General planning, findings analysis and mitigation context."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 statistics and offer comparisons",
+      "links": [
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey coverage, time frame, definitions and annualization. Employee wages exclude overtime pay, shift differentials and employer benefit costs."
+        },
+        {
+          "label": "Federal computer employee overtime regulation",
+          "href": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-541/subpart-E/section-541.400",
+          "note": "29 CFR 541.400, actual duties and compensation conditions."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Compute net price after grants and scholarships and track loans separately."
+        },
+        {
+          "label": "Computer Systems Analysts national wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00",
+          "note": "May 2025 OEWS, annual wage table, United States. Inspect the occupation label above the table."
+        },
+        {
+          "label": "Computer Systems Analysts California wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00?st=CA",
+          "note": "May 2025 OEWS estimate. Annual wages table, California statewide row. Broader occupation label applies where displayed."
+        },
+        {
+          "label": "Computer Systems Analysts New York wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00?st=NY",
+          "note": "May 2025 OEWS estimate. Annual wages table, New York statewide row. Broader occupation label applies where displayed."
+        },
+        {
+          "label": "Penetration Testers national wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.04",
+          "note": "May 2025 OEWS, annual wage table, United States. Inspect the occupation label above the table."
+        },
+        {
+          "label": "Penetration Testers California wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.04?st=CA",
+          "note": "May 2025 OEWS estimate. Annual wages table, California statewide row. Broader occupation label applies where displayed."
+        },
+        {
+          "label": "Penetration Testers New York wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.04?st=NY",
+          "note": "May 2025 OEWS estimate. Annual wages table, New York statewide row. Broader occupation label applies where displayed."
+        }
+      ]
+    },
+    {
+      "id": "eligibility",
+      "title": "State appointment and credential sources",
+      "links": [
+        {
+          "label": "California Department of Technology hiring guide",
+          "href": "https://www.cdt.ca.gov/wp-content/uploads/2023/02/CDT-Career-Opportunities-Guide.pdf#page=5",
+          "note": "State IT classification descriptions and hiring stages. Information Security Engineering, Business Technology Management and System Engineering are assignment domains."
+        },
+        {
+          "label": "California IT Associate exam bulletin",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=1749",
+          "note": "Education route for the associate classification, including 60 semester units with 15 relevant units, among other routes."
+        },
+        {
+          "label": "New York IT Specialist 1 and 2 class standard",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=0815200FMinimum",
+          "note": "Minimum Qualifications and illustrative duties. IT Specialist 2 open competitive paths include qualifying degrees or four years of qualifying experience."
+        },
+        {
+          "label": "IIBA Entry Certificate in Business Analysis",
+          "href": "https://www.iiba.org/business-analysis-certifications/ecba/",
+          "note": "Issuer scope and enrollment details for the foundational business analysis credential."
+        },
+        {
+          "label": "ISC2 Certified in Cybersecurity",
+          "href": "https://www.isc2.org/certifications/cc",
+          "note": "Issuer describes foundational cybersecurity concepts and an entry-level credential."
+        }
+      ]
+    }
+  ]
+}

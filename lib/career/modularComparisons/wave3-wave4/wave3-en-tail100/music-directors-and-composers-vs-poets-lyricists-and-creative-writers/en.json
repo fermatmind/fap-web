@@ -1,0 +1,608 @@
+{
+  "hero": {
+    "directAnswer": "At a rehearsal for a commissioned song, the lyric runs past a singer's breath. The composer can change the music so the current words fit. The lyricist can change the line to fit the melody. Outside song work, the comparison still separates responsibility for performance or score from responsibility for written language. The director may be responsible for getting a version ready for rehearsal. Choose the music path if you want to own a score or rehearsal decision. Choose the writing path if you want to own what the text says and how it feels when spoken or sung.",
+    "roleA": {
+      "badgeTitle": "Music Director or Composer",
+      "riasecLabel": "Holland AES",
+      "aliases": "Music Director, Composer, Arranger",
+      "keywords": "Score, phrasing, rehearsal cues"
+    },
+    "roleB": {
+      "badgeTitle": "Poet, Lyricist, or Creative Writer",
+      "riasecLabel": "Holland AIE",
+      "aliases": "Lyricist, Poet, Creative Writer",
+      "keywords": "Prosody, lyric sheet, language revision"
+    },
+    "interviewBoundaryTitle": "Ask how much of the project you would own",
+    "interviewBoundaryQuestions": [
+      "Would I be hired to compose, lead rehearsals, adapt an existing score or combine those duties?",
+      "Who can request changes to the text and who approves the version used in rehearsal or publication?"
+    ],
+    "riasecBoundaryNote": "The Holland codes summarize interests. Ask for the portfolio and collaborator experience expected for the assignment."
+  },
+  "topology": {
+    "title": "Two ways to make a line fit",
+    "summary": "A four-bar phrase can be revised from the music side or from the language side. Collaborators need an agreed version before performers use it.",
+    "ariaLabel": "Musical setting and lyric revision",
+    "leftZoneTitle": "Score and rehearsal",
+    "leftSteps": [
+      {
+        "title": "Identify the musical commitments",
+        "detail": "Read the lead sheet and mark the beat that carries the accent, the protected cutoff and where the singer needs a breath."
+      },
+      {
+        "title": "Draft an executable alternative",
+        "detail": "Adjust one part of the rhythm under the given constraints or mark where a change would need permission. Keep the words and read their natural stress."
+      },
+      {
+        "title": "Bring a clean score to review",
+        "detail": "Send a labeled score revision, original constraint and rehearsal cue. Keep the earlier score available until the rehearsal version is agreed."
+      }
+    ],
+    "centerZoneTitle": "One shared song draft",
+    "upperBridge": {
+      "title": "Score option",
+      "line1": "Bar and beat references with a rehearsal cue",
+      "line2": "Review with lyricist and production lead"
+    },
+    "lowerBridge": {
+      "title": "Text option",
+      "line1": "Original and revised words with a short note",
+      "line2": "Review with composer and production lead"
+    },
+    "rightZoneTitle": "Language revision",
+    "rightSteps": [
+      {
+        "title": "Find what the line must preserve",
+        "detail": "Name the image, voice or fact that carries the scene. Identify where ordinary speech puts the main stresses."
+      },
+      {
+        "title": "Fit the words to the slots",
+        "detail": "Count spoken syllables and compare them with the score's allowed onsets and strong beats. Keep the breath point clear."
+      },
+      {
+        "title": "Share the meaning of the change",
+        "detail": "Give the music lead a versioned lyric sheet and explain which emphasis changed. Let the production lead confirm what can enter rehearsal."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare manuscript and score responsibilities",
+    "summary": "Use the song case to compare work that often overlaps.",
+    "roleAColumn": "Music Director or Composer",
+    "roleBColumn": "Poet, Lyricist, or Creative Writer",
+    "expandButtonLabel": "Show 3 more rows",
+    "collapseButtonLabel": "Hide 3 rows",
+    "rows": [
+      {
+        "id": "work-product",
+        "dimension": "Work product",
+        "roleA": "A composer produces a score, sketch or playable cue. A music director may prepare the interpretation, rehearsal plan or arranged performing materials. One job can combine duties, so check which artifact the agreement names.",
+        "roleB": "A lyricist drafts and revises singable words, often with a composer. A poet or creative writer may deliver a poem, manuscript, script or commissioned text. Songwriting represents one area of the writing occupation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "frontline-tools",
+        "dimension": "Frontline tools",
+        "roleA": "A lead sheet, rehearsal schedule, mark-up and reference demo can anchor revisions. Notation software such as MuseScore can place lyrics under notes. A score's version number helps performers find the correct changes.",
+        "roleB": "A lyric sheet, editor's tracked changes, stress markings and a text-to-score alignment chart preserve alternatives and intent. Text-only work may rely on editorial markup and a manuscript submission instead.",
+        "defaultVisible": true
+      },
+      {
+        "id": "real-friction",
+        "dimension": "Real friction",
+        "roleA": "A score can sound good in isolation but cost rehearsal time if cues are hard to follow. Last-minute changes create extra work for players and a director whose calendar already contains booked calls. Evenings and irregular jobs are possible.",
+        "roleB": "Revisions can reopen a line you considered finished. Waiting for feedback, pitching for work and chasing payment can occupy hours outside paid writing. Commission work may limit which revisions you can decline or show publicly.",
+        "defaultVisible": true
+      },
+      {
+        "id": "which-changes-need-agreement",
+        "dimension": "Which changes need agreement",
+        "roleA": "The composer can propose musical changes. A director can lead rehearsal within assigned authority. Check whether a producer, rights holder or other collaborator must agree before changes are adopted or distributed.",
+        "roleB": "The writer controls the wording they propose. The project agreement can define approval, credit and revision responsibilities. Keep a collaborator's supplied words and the permission to publish distinct from what you drafted.",
+        "defaultVisible": true
+      },
+      {
+        "id": "proof-of-a-useful-handoff",
+        "dimension": "Proof of a useful handoff",
+        "roleA": "Performers can find the entry, stress, cutoff and breathing mark in the same score version. The director can explain what changed and whether the score is approved for distribution.",
+        "roleB": "The music team can read the new line with its onset count and stress. The text preserves the source image and specifies which alternatives are available. An editor can locate the agreed version.",
+        "defaultVisible": true
+      },
+      {
+        "id": "getting-started",
+        "dimension": "Getting started",
+        "roleA": "Demonstrate score reading, a clear rehearsal brief, or a small original composition that someone else can perform. A conducting job may want prior ensemble work and education that a short composition commission does not require.",
+        "roleB": "Build samples that show voice and revision decisions for the kind of job you want. For lyric work, show a short line fitted to a musical phrase. For poetry or prose, choose examples suited to the outlet.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-settings",
+        "dimension": "Work settings",
+        "roleA": "Concert, school, theater, recording and media work have distinct dates and audiences. Ask whether the person is regularly leading people or mainly delivering music files under deadlines.",
+        "roleB": "Book, stage, media and independent writing have different revision and payment rhythms. Ask whether the work is a fixed assignment, recurring employment or a project you develop before getting paid.",
+        "defaultVisible": false
+      },
+      {
+        "id": "advancement",
+        "dimension": "Advancement",
+        "roleA": "Ask which credits, repertoire and rehearsal leadership experience unlock larger projects.",
+        "roleB": "Build work that travels across editors and collaborators. Ask how rights, repeat clients and well-defined commissions affect the projects you can choose next.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A ninth syllable reaches a line with eight onsets",
+    "summary": "A synthetic stage commission has a rehearsal hold. A line needs a small revision that keeps its strongest word on the written accent.",
+    "triggerLabel": "Rehearsal constraint: ",
+    "triggerBody": "The production lead wants two clearly labeled options. One retains every word and subdivides a permitted beat. The other retains the score and revises one word-level choice.",
+    "triggerCaveat": "The two options use the same scene image and retain the written breathing space. The production lead confirms the approved rehearsal packet after both collaborators have seen it.",
+    "rows": [
+      {
+        "stage": "Revise the music",
+        "roleLabel": "Music Director or Composer",
+        "tone": "roleA",
+        "verifiedFacts": "The lead sheet permits one split in the last bar. The existing line has nine syllables and carries the required image.",
+        "openGaps": "Check where the natural stress lands and where the final consonant can release. Keep approval status open until the review.",
+        "actionAndApproval": "Prepare the alternate rhythmic underlay and point to the one changed onset. Hand the proposed cue to the lyricist and production lead."
+      },
+      {
+        "stage": "Revise the words",
+        "roleLabel": "Poet, Lyricist, or Creative Writer",
+        "tone": "roleB",
+        "verifiedFacts": "The current text can lose a syllable while keeping the scene. The strong onset in bar 3 is already intended for the stressed first syllable of footbridge.",
+        "openGaps": "Removing a possessive changes specificity. It may alter who the image suggests is speaking, so the collaborator needs to see it.",
+        "actionAndApproval": "Show both versions in the lyric note. Ask the music lead to check the underlay and the production lead to approve the rehearsal text."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Agree on the rehearsal version before distributing it",
+    "recoveryAcceptanceCriteria": "A performer can read which version to rehearse, where its stressed syllable lands and where the breath is. The collaborator can tell what changed and who decided. Preserve authorship fields and change history separately from the performance cue.",
+    "defenseLayerNote": "The musical and text alternatives are proposals until the production lead confirms the rehearsal packet."
+  },
+  "payAndCerts": {
+    "title": "Employee wages and the cash terms of a commission",
+    "summary": "National wage rows describe employees across broad types of music and writing work. A commission needs its own cash estimate.",
+    "salaryHeading": "May 2025 U.S. annual wage percentiles",
+    "salaryBody": "The broader Writers and Authors group had a $3,200 higher national median in May 2025, while the 90th percentile for Music Directors and Composers was $25,890 higher than the writing group's. BLS OEWS national annual P10, P25, P50, P75 and P90 for Music Directors and Composers (27-2041) were $39,880, $53,110, $73,710, $104,090 and $165,760. Writers and Authors (27-3043) were $44,310, $58,230, $76,910, $101,950 and $139,870. O*NET maps Poets, Lyricists and Creative Writers (27-3043.05) to that broader wage series. It does not publish a separate national percentile band for those specialists. The measured medians differ by $3,200, with the wider writing group higher. Pay ranges overlap and the measured groups differ, so the result cannot estimate an advantage from choosing lyrics. OEWS covers straight-time gross employee wages, excluding self-employed revenue, overtime premiums and employer benefits.\n\nCompare written offers for salary or minimum guarantee, rehearsal or revision days covered, delivery fee, payment date and reimbursed costs. A music assignment may separately list preparation, performances or a demo. A writing deal may tie some pay to delivery and acceptance. Royalties can be uncertain. List them apart from guaranteed cash, and budget for time between jobs, fees for subcontractors and a revision that extends the calendar.\n\nUse five years to compare the effect of tuition or coaching, repeated project work, instruments or software, and periods of no guaranteed employment. Match market, type of production and seniority. Ask which work establishes the next rate, such as leading a larger ensemble or owning a longer text commission. If a contract does not give you a useful credit or a permitted sample, consider what that means for getting the next engagement. Compare guaranteed cash and expected hours first, then check benefits and what transfers with the work.",
+    "certs": [
+      {
+        "name": "Copyright and collaboration agreements",
+        "officialScope": "The U.S. Copyright Office distinguishes musical compositions, which may include lyrics, from their sound recordings. A project collaboration agreement can address approvals, credits and ownership. Guild materials show what collaborators may want to address.",
+        "workplaceBoundary": "Copyright registration and credit are separate from hiring, rehearsal approval and licensing a performance. A collaboration agreement may set obligations specific to the parties and work.",
+        "verificationTips": "Ask who can approve revisions, who may share a demo and where ownership or credit decisions are documented.",
+        "officialLinks": [
+          {
+            "label": "U.S. Copyright Office musical compositions and recordings",
+            "href": "https://www.copyright.gov/register/pa-sr.html"
+          },
+          {
+            "label": "Copyright Office Circular 50 musical compositions",
+            "href": "https://www.copyright.gov/circs/circ50.pdf"
+          },
+          {
+            "label": "U.S. Copyright Office musician information",
+            "href": "https://www.copyright.gov/engage/musicians/"
+          },
+          {
+            "label": "Dramatists Guild collaboration agreements",
+            "href": "https://www.dramatistsguild.com/article-archive/contracts-101-collaborations"
+          },
+          {
+            "label": "Dramatists Guild dramatist rights guide",
+            "href": "https://www.dramatistsguild.com/rights"
+          }
+        ]
+      },
+      {
+        "name": "Freelance contract protections",
+        "officialScope": "New York State offers written-contract protections for freelance work within the law's scope. California's Labor Commissioner explains employee and independent contractor classification. The City of Los Angeles publishes a separate freelance worker protections ordinance for covered work within its scope.",
+        "workplaceBoundary": "A freelance contract protection is different from a professional license. Employee and independent contractor arrangements depend on rules specific to the facts and sometimes the assignment.",
+        "verificationTips": "Check the current regulator and contract terms in the actual location before assuming the same protection applies to both offers.",
+        "officialLinks": [
+          {
+            "label": "New York State freelance contract protections",
+            "href": "https://dol.ny.gov/freelance-isnt-free-act"
+          },
+          {
+            "label": "NYC DCWP freelance worker rights",
+            "href": "https://www.nyc.gov/site/dca/workers/workersrights/freelancer-workers.page"
+          },
+          {
+            "label": "California Labor Commissioner employee and contractor information",
+            "href": "https://www.dir.ca.gov/dlse/faq_independentcontractor.htm"
+          },
+          {
+            "label": "City of Los Angeles freelance ordinance rules",
+            "href": "https://wagesla.lacity.gov/sites/g/files/wph1941/files/2026-04/FWPO%20Rules%20and%20Procedures%20ADA.pdf"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about project terms and creative control",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Revision terms",
+        "question": "Which revisions are included in the fee and which need a change order?"
+      },
+      {
+        "label": "Rehearsal decision",
+        "question": "Who is responsible for distributing the agreed score and lyric sheet?"
+      },
+      {
+        "label": "Use and credit",
+        "question": "What can collaborators include in a portfolio, and when is that confirmed?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test the kind of revision you want to do",
+    "summary": "Choose an original line or a public-domain text with verified rights. Prepare a simple work sample and ask a collaborator how it reads.",
+    "skillsHeading": "Skills to demonstrate",
+    "skillsOptions": [
+      {
+        "id": "mark-an-executable-score-change",
+        "track": "roleA",
+        "label": "Mark an executable score change",
+        "summary": "Use one bar and a clearly named change. Mark the cue and breath so a performer can continue.",
+        "interviewQuestions": [
+          "What do you need to see in a revision before the next rehearsal?"
+        ]
+      },
+      {
+        "id": "preserve-stress-and-meaning",
+        "track": "roleB",
+        "label": "Preserve stress and meaning",
+        "summary": "Keep the word that carries the image and show two alternatives with different language implications.",
+        "interviewQuestions": [
+          "Which changes can the writer make before the composer reviews the line?"
+        ]
+      },
+      {
+        "id": "version-the-draft",
+        "track": "roleB",
+        "label": "Version the draft",
+        "summary": "Give each draft a name, version number and clear status.",
+        "interviewQuestions": [
+          "How do you track the text that performers are allowed to use?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "calls-and-preparation",
+        "track": "roleA",
+        "label": "Calls and preparation",
+        "summary": "Ask how many arrangement and rehearsal hours are covered by the agreement.",
+        "interviewQuestions": [
+          "What is a normal rehearsal call and which preparation falls outside it?"
+        ]
+      },
+      {
+        "id": "revision-cycles",
+        "track": "roleB",
+        "label": "Revision cycles",
+        "summary": "Find out who provides notes, what rounds are included and when they are due.",
+        "interviewQuestions": [
+          "Who decides when delivery counts as accepted?"
+        ]
+      },
+      {
+        "id": "availability",
+        "track": "roleA",
+        "label": "Availability",
+        "summary": "Read the calendar for performances, session breaks and existing commitments.",
+        "interviewQuestions": [
+          "How much flexibility does the team need for changes after rehearsal begins?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which project artifact best demonstrates that I can make a revision under deadline?"
+    ],
+    "crossTrackNote": "Keep projected royalties, permission to share and guaranteed pay on separate lines.",
+    "offlinePrintHint": "Bring one original page and two practical questions about the next review."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a line and four bars",
+    "summary": "Choose one track. Read for one minute, write for three and check for one. This synthetic commissioning packet uses an original line. MuseScore and Berklee explain lyric underlay and prosody.",
+    "publicLinks": [
+      {
+        "label": "MuseScore Studio Handbook: Lyrics",
+        "href": "https://handbook.musescore.org/text/lyrics"
+      },
+      {
+        "label": "Berklee Online songwriting handbook",
+        "href": "https://assets.online.berklee.edu/handbooks/berklee-online-songwriting-handbook.pdf"
+      }
+    ],
+    "factSummary": "Packet S34 sets four bars with two singing onsets each. Slots 1–2 are bar 1, 3–4 bar 2, 5–6 bar 3 and 7–8 bar 4. Slot 5 is the accented downbeat of bar 3. Slot 8 carries the last word and the breath follows it. The draft is “At dawn the old footbridge holds our names.” The image must retain dawn, the footbridge and names held there. The stress card marks FOOT as the stressed syllable in footbridge, which counts as two syllables. Read “our” as one syllable.\n\nTrack A can split slot 7 into two onsets within its duration and make no other musical change. Track B can revise the words while all eight onsets stay fixed. Both tracks keep FOOT on slot 5 and the last word on slot 8. The composer and lyricist review each proposed change. The production lead chooses the rehearsal version. There is no current approval to share updates with performers.",
+    "taskA": {
+      "title": "Map an alternate rhythm",
+      "instruction": "Keep all nine syllables and map them onto the four bars. Label the split, accent and breath. Send a versioned proposal and name the person who approves the rehearsal packet."
+    },
+    "taskB": {
+      "title": "Fit the unchanged rhythm",
+      "instruction": "Revise the line to fit eight one-syllable slots, keeping the image, stress and breath. Explain a specific consequence of the change and who needs to approve it."
+    },
+    "rubricTitle": "Check the underlay and review status",
+    "rubricPassRule": "Use both Common items and both items for your track.",
+    "rubricItems": [
+      "Common: Keep FOOT on slot 5 and the breath after slot 8.",
+      "Common: Identify S34 and name the production lead.",
+      "Track A: Keep all nine given syllables using only the slot 7 split.",
+      "Track A: Mark the split subdivisions and the unchanged final word.",
+      "Track B: Count eight syllables on the eight unchanged slots.",
+      "Track B: Say which language nuance was changed."
+    ],
+    "sampleAnswerA": "S34 score proposal A2. Bar 1 is At, dawn. Bar 2 is the, old. Bar 3 is FOOT, bridge. Bar 4 is holds and our in the two parts of slot 7, then names on slot 8. The last breath stays after slot 8 and the accented onset stays at slot 5. Send the bar map to the composer and lyricist for review. The production lead approves the rehearsal packet before performers receive this version.",
+    "sampleAnswerB": "S34 text proposal B2 reads “At dawn the old footbridge holds names.” Map it as At, dawn, the, old, FOOT, bridge, holds, names. All eight onsets remain and the breath follows names. Dropping our removes the specific claim that the names belong to the speaker's group while retaining dawn, the footbridge and the names it holds. Ask the composer and lyricist to check the underlay and the production lead to decide whether this can enter rehearsal.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "thirtyDayPlugin": {
+    "badge": "Portfolio practice",
+    "title": "Build a pair of playable or readable revisions",
+    "summary": "Use your own words or music with a clear rights basis. Decide separately which artifact you want to show.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Four bars in rehearsal",
+        "badge": "Music",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Using the Berklee songwriting handbook's arrangement discussion on printed page 38, sketch an original verse and chorus as a one-page structure map. Label the entry and exit of each section, one change of intensity and how a performer would find the next cue."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use MuseScore's Lyrics Overview as a notation reference. Build an entrance cue sheet from this paper layout: reader speaks through bar 4, ensemble enters bar 5, solo voice returns bar 9. Give a peer three cue labels and verify each assigned performer and bar."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the Berklee scoring careers page to distinguish production context. Make a two-column brief for the same original musical theme in a spoken scene and a no-dialogue scene. Explain what each allocation leaves audible and how approval would be recorded."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble an offline rehearsal packet with one original section map, new cue sheet and version decision. A peer must find the current score, confirm who can approve a change and identify the original material without needing audio software."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Words fitted to music",
+        "badge": "Writing",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the Berklee handbook prosody section, printed page 76. Write a two-line original refrain and mark each line's strongest spoken word. A peer reads aloud and identifies the same intended image, with any different stress recorded as feedback."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a complete original eight-line verse from a brief about someone returning to an empty railway station. Mark one image in the opening, one change in emotion and one unanswered question in the close. The receiving reader must locate all three without a score."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use Berklee's lyricist career profile to frame an editor handoff. Give a peer two standalone original openings for the same speaker, and collect a blinded preference based on clarity of voice and specificity. Keep the version ID and peer's reason for each."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the Dramatists Guild collaboration agreements overview. Turn in an original lyric sheet and a one-page edit transcript. Identify what collaborators would need to agree about approval, credits and use before sharing anything publicly."
+          }
+        ]
+      }
+    ]
+  },
+  "pairId": "music-directors-and-composers-vs-poets-lyricists-and-creative-writers",
+  "locale": "en",
+  "title": "Music Director or Composer vs. Poet, Lyricist, or Creative Writer: Change the Rhythm or Change the Line?",
+  "description": "Compare score revision and lyric writing in one rehearsal, with U.S. wage context, project terms and a five-minute paper exercise.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "tools": {
+    "title": "Choose the tool for your next decision",
+    "summary": "Pick the action that fits where you are in the search.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore artistic interests alongside directing and language work.",
+        "purposeHint": "Use when evaluating which side draws you in."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Compare deadlines, feedback and control over the result.",
+        "purposeHint": "Use alongside project agreements."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Read another pair in music or writing.",
+        "purposeHint": "Use when considering related work."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Save questions about credits, review and payment.",
+        "purposeHint": "Use before interviewing a collaborator or client."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Music Director or Composer",
+        "href": "/en/career/jobs/music-directors-and-composers"
+      },
+      {
+        "label": "Poet, Lyricist, or Creative Writer",
+        "href": "/en/career/jobs/poets-lyricists-and-creative-writers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "can-one-person-be-both-a-composer-and-a-lyricist",
+      "question": "Can one person be both a composer and a lyricist?",
+      "answer": "Yes. The same collaborator can write both melody and words and sometimes lead rehearsal. The deliverables still have distinct checks. A performing team needs a score or clear musical reference, and a writer needs the words to fit the intended meaning, stress and rhythm. Project agreements identify which duties and approvals go with the engagement."
+    },
+    {
+      "id": "how-do-i-compare-a-music-job-with-a-writing-commission",
+      "question": "How do I compare a music job with a writing commission?",
+      "answer": "Start with base pay or the guaranteed fee, then separate extra calls, performance payments, rights income and reimbursements. Check which responsibilities or credits can support the next rate. If work never advances past uncredited preparation, ask how you would build a sample. Compare annual cash, expected hours, benefits and gaps across similar markets, project scope and levels."
+    },
+    {
+      "id": "does-the-national-writers-wage-give-a-typical-lyricist-fee",
+      "question": "Does the national writers wage give a typical lyricist fee?",
+      "answer": "The published Writers and Authors row is broader than the O*NET specialty. It describes employees and does not measure a lyricist's project fees, royalties or self-employed earnings. Read the fee, included work, approval terms and payment milestones in the actual agreement before budgeting."
+    },
+    {
+      "id": "do-lyricists-and-composers-share-the-same-copyright",
+      "question": "Do lyricists and composers share the same copyright?",
+      "answer": "Copyright in the musical composition and copyright in a recording involve distinct works. A composition may include both music and lyrics. Ownership, shares and permissions depend on the actual authorship, contracts and law. Verify the separate rights when a deal asks you to deliver a score and recording."
+    },
+    {
+      "id": "what-can-ai-help-with-in-2026",
+      "question": "What can AI help with in 2026?",
+      "answer": "A drafting tool can suggest a rhythmic variant or point out a difference between two versions. The collaborators still check accent, voice, intent and what the project agreement permits them to use. The production lead controls the approved rehearsal version. The Copyright Office addresses copyrightability of human-authored material and the role of generated material in its AI reports."
+    },
+    {
+      "id": "can-writing-or-composing-samples-make-up-for-limited-credits",
+      "question": "Can writing or composing samples make up for limited credits?",
+      "answer": "A small, readable sample can show how you handle a constraint and respond to notes. Some employers need prior ensemble, editorial or production experience. Ask who evaluates the sample, what format they expect and what beginning assignments let you build the next credit."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-source-wage-tables",
+      "title": "Occupations and source wage tables",
+      "links": [
+        {
+          "label": "O*NET Music Directors and Composers",
+          "href": "https://www.onetonline.org/link/summary/27-2041.00"
+        },
+        {
+          "label": "O*NET Poets, Lyricists and Creative Writers",
+          "href": "https://www.onetonline.org/link/summary/27-3043.05"
+        },
+        {
+          "label": "O*NET lyricist and creative writer wage mapping",
+          "href": "https://www.onetonline.org/link/localwages/27-3043.05"
+        },
+        {
+          "label": "May 2025 OEWS Music Directors and Composers",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=270000&measure=01&occupation=272041&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Writers and Authors",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=270000&measure=01&occupation=273043&year=2025"
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    },
+    {
+      "id": "music-and-writing-work-products",
+      "title": "Music and writing work products",
+      "links": [
+        {
+          "label": "MuseScore Studio Handbook: Lyrics",
+          "href": "https://handbook.musescore.org/text/lyrics"
+        },
+        {
+          "label": "Berklee Online songwriting handbook",
+          "href": "https://assets.online.berklee.edu/handbooks/berklee-online-songwriting-handbook.pdf"
+        },
+        {
+          "label": "Berklee lyricist career profile",
+          "href": "https://www.berklee.edu/careers/roles/lyricist"
+        },
+        {
+          "label": "Berklee careers in film and media scoring",
+          "href": "https://college.berklee.edu/film-scoring/careers"
+        },
+        {
+          "label": "Dramatists Guild dramatist rights guide",
+          "href": "https://www.dramatistsguild.com/rights"
+        },
+        {
+          "label": "Dramatists Guild collaboration agreements",
+          "href": "https://www.dramatistsguild.com/article-archive/contracts-101-collaborations"
+        }
+      ]
+    },
+    {
+      "id": "copyright-and-contract-scope",
+      "title": "Copyright and contract scope",
+      "links": [
+        {
+          "label": "U.S. Copyright Office musical compositions and recordings",
+          "href": "https://www.copyright.gov/register/pa-sr.html"
+        },
+        {
+          "label": "U.S. Copyright Office musician information",
+          "href": "https://www.copyright.gov/engage/musicians/"
+        },
+        {
+          "label": "Copyright Office Circular 50 musical compositions",
+          "href": "https://www.copyright.gov/circs/circ50.pdf"
+        },
+        {
+          "label": "U.S. Copyright Office copyright and AI reports",
+          "href": "https://www.copyright.gov/ai/"
+        },
+        {
+          "label": "New York State freelance contract protections",
+          "href": "https://dol.ny.gov/freelance-isnt-free-act"
+        },
+        {
+          "label": "NYC DCWP freelance worker rights",
+          "href": "https://www.nyc.gov/site/dca/workers/workersrights/freelancer-workers.page"
+        },
+        {
+          "label": "California Labor Commissioner employee and contractor information",
+          "href": "https://www.dir.ca.gov/dlse/faq_independentcontractor.htm"
+        },
+        {
+          "label": "City of Los Angeles freelance ordinance rules",
+          "href": "https://wagesla.lacity.gov/sites/g/files/wph1941/files/2026-04/FWPO%20Rules%20and%20Procedures%20ADA.pdf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,624 @@
+{
+  "pairId": "audio-and-video-technicians-vs-music-directors-and-composers",
+  "locale": "zh-TW",
+  "title": "視聽設備技術員 vs 音樂總監與作曲家：想讓畫面準時切換，還是決定音樂怎麼往下走？",
+  "description": "同一場演出有改譜、換畫面和技術備援。比較臺灣視聽技術、音樂總監與作曲工作，查聘用、授權、薪資和桌面作品。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "彩排時，樂段縮短八拍，後方投影卻還在等舊秒數。你想把新版檔案和切換提示接回演出，還是決定樂句怎麼改、給樂手一份能演奏的譜？臺灣的視聽設備技術員可做訊號、播放、轉播與場館支援；音樂總監和作曲家一側則有節目與排練決策、創作委託和譜件交付。職缺若同時寫技術和音樂，先看實際聘你管哪種成果。",
+    "roleA": {
+      "badgeTitle": "視聽設備技術員",
+      "riasecLabel": "何倫 RCA",
+      "aliases": "劇場視聽技術、音響視訊執行、活動視訊技術",
+      "keywords": "Cue 表、SDI、素材規格、備援輸出"
+    },
+    "roleB": {
+      "badgeTitle": "音樂總監與作曲家",
+      "riasecLabel": "何倫 AES",
+      "aliases": "樂團音樂總監、指揮、委託作曲",
+      "keywords": "總譜、分譜、配器、排練和策畫"
+    },
+    "interviewBoundaryTitle": "問第一個需要交給下一位同事的東西",
+    "interviewBoundaryQuestions": [
+      "我要交播放提示、訊號表還是轉播畫面？哪一位舞臺監督或技術負責人確認？",
+      "我要負責譜面、配器、排練或節目？誰有權決定重新配器和演出版本？"
+    ],
+    "riasecBoundaryNote": "何倫前三碼可幫你整理技術、藝術和協作興趣；職務仍取決於實作、創作或排練能力，以及合約責任。"
+  },
+  "topology": {
+    "title": "一次改段，兩條線怎麼接？",
+    "summary": "音樂線確認演奏材料及段落，技術線把新版時間、切換方式和備援接進排練。現場哪一秒按下去仍看演出分工。",
+    "ariaLabel": "新版總譜到視聽提示的舞臺流程",
+    "leftZoneTitle": "視聽設備技術員",
+    "leftSteps": [
+      {
+        "title": "核對場地和訊號",
+        "detail": "看場地技術資料、訊號來源與輸出，確認投影、螢幕、錄製或直播端各收到什麼。"
+      },
+      {
+        "title": "做 Cue 表和備援",
+        "detail": "把 QLab 檔案、切換來源、場合和手動回退納入提示表，留每次更新的版次。"
+      },
+      {
+        "title": "彩排驗出交付",
+        "detail": "依舞臺監督指令排練，記畫面、聲音、播放順序和備援狀態，讓下一班可接手。"
+      }
+    ],
+    "centerZoneTitle": "共同對象：同一場演出",
+    "upperBridge": {
+      "title": "共同確認",
+      "line1": "彩排需要實際口令與段落參照。",
+      "line2": "輪到誰按或帶拍依現場分工。"
+    },
+    "lowerBridge": {
+      "title": "改版交接",
+      "line1": "總譜、分譜、Cue 表保留舊版及批准人。",
+      "line2": "未獲核准的版本先隔離。"
+    },
+    "rightZoneTitle": "音樂總監與作曲家",
+    "rightSteps": [
+      {
+        "title": "確定節目與樂段",
+        "detail": "音樂總監依機構權責管節目或演練；作曲家按委託與演出編制寫作品，兩職可能由不同人擔任。"
+      },
+      {
+        "title": "做譜和排練",
+        "detail": "總譜保留配器、節拍、速度及段落標記，分譜讓團員知道何處修訂，排練依指揮和演出條件調整。"
+      },
+      {
+        "title": "交版本與音樂提示",
+        "detail": "用小節或結束拍標改動，核統一版次後交演奏與舞臺。可否錄音、播放或上線另核權利。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "舞臺上的八個選職差異",
+    "summary": "音樂總監與作曲家同屬音樂創作與領導方向，聘書裡仍應分開看指揮、策畫、配器和個別委託。",
+    "roleAColumn": "視聽設備技術員",
+    "roleBColumn": "音樂總監與作曲家",
+    "expandButtonLabel": "展開 3 項",
+    "collapseButtonLabel": "收合進階對照",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "第一份會被驗收的成果",
+        "roleA": "交視聽訊號流程、素材格式、輸出測試及現場備援。重點是訊號怎麼到觀眾與可能的轉播端，現場變更也要能回到已核過的版本。",
+        "roleB": "總監可交節目選擇、排練與演奏決策；作曲家交原創作品、總譜、分譜或委託約定的素材。修訂要讓演出組知道從哪一拍或小節開始。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具與材料",
+        "roleA": "可接觸 SDI 影像、媒體播放機、投影機、切換台、舞臺通話與 QLab Cue。輸出前會比檔案版本、畫面比例、聲音路由與來源。",
+        "roleB": "總譜、分譜、配器表、排練註記與打譜工具是日常材料。處理委託時另管交期、修改次數、演奏編制與權利範圍。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "典型雇主與合作方式",
+        "roleA": "劇院及場館有視聽設備管理與駐點技術，活動、錄製及轉播團隊也需要播放與訊號流程。工作名稱可能只列音響視訊，需查分工。",
+        "roleB": "國家交響樂團的遴選樣本涉及音樂總監的演練、指揮與節目規劃。場館、製作團隊與音樂節也可徵選作品或委託作曲。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "裝台、彩排、演出和拆台是不同工時。部分場館對夜間、超時及休息有安排；搬器材、進出管制與臨時改檔也占時間。",
+        "roleB": "委託創作或排練得在固定演出日前修訂，單次案期可能跨幾週；排練要配合團員與場地。若偏好一次交稿結束，先核試奏與改譜次數。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "學習及轉行分水嶺",
+        "roleA": "用紙面圖和在核可場地的帶訓學訊號、文件及舞臺溝通，遇到要負責館務的職缺還需看維護與安全訓練要求。",
+        "roleB": "作曲用可排練的總譜、分譜與自己的作品；總監或指揮更須呈現排練及節目判斷。相關學位可支撐訓練，聘用仍看實際任務。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "誰審對外或現場更動",
+        "roleA": "舞臺監督發提示，技術角色按場地與團隊規則執行，負責人確認輸出與備援。設備場地及安全操作需要相應授權。",
+        "roleB": "不同委託的曲目與版本依合約由製作、音樂總監、指揮或作曲家確認。曲譜、公開演出、錄音與直播各依適用權利另查。",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "專案周期與發展",
+        "roleA": "場館可能是專任或駐點，巡演或活動可按案。可由播放、轉播或設備維護往技術協調，看雇主有無實際排練與交班機會。",
+        "roleB": "譜件與樂團工作的時程不同。作曲可累積作品與改版說明，總監則累積節目策畫、演練或團隊帶領，續聘和委託分開核。",
+        "defaultVisible": false
+      },
+      {
+        "id": "boundary",
+        "dimension": "容易誤會的混合工作",
+        "roleA": "懂音樂能抓段落，視聽技術還交完整設備訊號、檔案和輸出紀錄。會按提示不等於負責樂曲內容。",
+        "roleB": "作曲家能交聲音素材，音樂總監可提出聽覺需求；應查技術端由誰實現、誰操作，以及音樂方確認的範圍。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "排練決定縮短一段，舞臺提示得跟上",
+    "summary": "音樂節情境模擬，同時練習從音樂修訂交給技術，及由技術回報輸出的閉環。",
+    "triggerLabel": "情境：",
+    "triggerBody": "作曲家與指揮討論縮短樂段後，技術席仍拿著舊表。投影按未修正的秒數切換，演奏卻已進下一段。",
+    "triggerCaveat": "以下設定音樂負責人依合約核准演奏版本，舞臺監督核准舞臺提示，受權技術員執行。實際場地另按拍點、演出責任及授權。",
+    "rows": [
+      {
+        "stage": "修音樂版",
+        "roleLabel": "音樂總監與作曲家",
+        "tone": "roleB",
+        "verifiedFacts": "樂段確定需要討論縮短，原版音樂和 Cue 仍留存。",
+        "openGaps": "哪八拍可裁、分譜有沒有跟著改、下一段誰帶入。",
+        "actionAndApproval": "作曲家或指揮按分工標小節及拍數，音樂負責人核新版總譜與分譜。"
+      },
+      {
+        "stage": "改提示與來源",
+        "roleLabel": "視聽設備技術員",
+        "tone": "roleA",
+        "verifiedFacts": "有新版拍數與進段標記，舊提示對應先前版本。",
+        "openGaps": "演奏是否按紙面速度，現場由誰喊，故障要切哪條路。",
+        "actionAndApproval": "受權技術員修改 Cue 表與素材索引，舞臺監督確認口令後安排彩排，技術負責人核備援。"
+      },
+      {
+        "stage": "交班或上場",
+        "roleLabel": "視聽設備技術員",
+        "tone": "roleA",
+        "verifiedFacts": "新版已在紙面對齊，仍需核實舞臺呈現。",
+        "openGaps": "哪些場地或場合需要另做技術或權利核對。",
+        "actionAndApproval": "舞臺監督看排練及交付確認後，受權執行者切到核可版，留同版 Cue、媒體及譜件索引。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "哪時可以替換舊版",
+    "recoveryAcceptanceCriteria": "新譜、新提示和測試媒體使用同一版次，確認誰喊提示、誰輸出，彩排看到轉場和保留備援才可用。",
+    "defenseLayerNote": "尚未核准時以原版相互對照。若演出速度改變，由舞臺分工處理實際提示，不把紙面時間作固定承諾。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資、入行與授權",
+    "summary": "先辨把工作納入月薪、按演出計，或按作品委託，再拿書面條件比可預期收入。",
+    "salaryHeading": "視聽有寬職群資料，作曲和總監未單列",
+    "salaryBody": "勞動部 114 年職類別薪資調查完整表 3，「廣播及視聽技術員（含放映員）」經常性月薪平均新臺幣 40,690 元，全年平均薪資所得 50.9 萬元。表 12 的影片及電視節目業、聲音錄製及音樂發行業合併欄同群是 37,809 元及 46.3 萬元；表 19 藝術、娛樂及休閒服務業同群總計為 42,748 元、54.4 萬元。月薪取 114 年 7 月底在職，年薪取 113 年全年均在職，限全時受僱，不含政府機關、小學以上公私立學校、兼職及自營。統計期與單位一致，仍屬寬職群行業切片，沒有總監或作曲的精確值，不能相減；自由接案與公校樂團另查。\n\n場館受僱可拆本薪、固定津貼、輪班和差旅。按場技術案依合約核裝台、彩排、拆台和超時；音樂總監可由合約定演出或駐團給付，作曲按委託標交稿、改版、製譜和授權。演出費、創作費及授權金各自有成本與發放條件。\n\n對齊同城、同層級的聘用，以保證月數、場次和實際動用時間換成年金額，再將浮動或授權一次性收款另列。把交通、等排練、譜件修改、器材租借、休假與可能取消的場次列清楚。接案價先扣成本才估能自行保有的金額。",
+    "certs": [
+      {
+        "name": "視聽電子乙級技術士",
+        "officialScope": "技能檢定中心視聽電子乙級術科有專屬職類與版本。不同日期報檢應依正式公告。",
+        "workplaceBoundary": "作為在特定分工具相關技能的佐證。劇場視訊或音控是否要求持證由雇主及工作性質核對。",
+        "verificationTips": "先確認實際需要的是場館操作、設備維護、訊號整理還是臨時租用場地的資格。",
+        "officialLinks": [
+          {
+            "label": "技能檢定中心視聽電子乙級術科公告",
+            "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&s=9331365C668BA840&sms=DD855C7DF840A224"
+          },
+          {
+            "label": "臺灣戲曲中心駐點劇場技術徵才",
+            "href": "https://www.tatt.org.tw/hiring/2063"
+          }
+        ]
+      },
+      {
+        "name": "樂團聘任及作曲甄選",
+        "officialScope": "NSO 歷史遴選樣本由董事會聘任、契約定駐團；衛武營甄選有明列的作曲條件與總譜等材料。",
+        "workplaceBoundary": "總監既有工作與委託作品是兩條入行線。各樂團、徵選及場館可有不同學歷、資歷、編制和交件要求。",
+        "verificationTips": "用官方案章分開核聘用或甄選目的，確認你被要求交的音樂成果及排練責任。",
+        "officialLinks": [
+          {
+            "label": "國家交響樂團音樂總監遴選原啟事",
+            "href": "https://par.npac-ntch.org/tw/article/doc/FKZPX8QD12"
+          },
+          {
+            "label": "衛武營作曲工作坊與甄選",
+            "href": "https://www.npac-weiwuying.org/news/692020af510d0b0008c0cbb5?lang=zh"
+          }
+        ]
+      },
+      {
+        "name": "公開演出、錄音與作品授權",
+        "officialScope": "《著作權法》對受聘著作及公開演出、授權範圍等有規定；由權利人、集體管理團體或契約按具體用法確認。",
+        "workplaceBoundary": "能操作播放或寫曲不等於已取得演出、錄音、上架等全部權利。主辦應確認授權，技術員依許可使用指定素材。",
+        "verificationTips": "從委託日期、署名和要用的媒體開始查契約，做作品集用自作或明確授權的材料。",
+        "officialLinks": [
+          {
+            "label": "《著作權法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017"
+          },
+          {
+            "label": "智慧財產局：音樂作品公開演出",
+            "href": "https://www.tipo.gov.tw/tw/copyright/694-17714.html"
+          },
+          {
+            "label": "智慧財產局著作授權管道",
+            "href": "https://www.tipo.gov.tw/tw/copyright/716.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把彩排、改版和場次都放進報酬",
+    "interviewChecklistQuestions": [
+      {
+        "label": "技術工時",
+        "question": "裝台、彩排、拆台、深夜超時及額外器材的時間和費用如何列？"
+      },
+      {
+        "label": "譜件工時",
+        "question": "作曲需求和修改次數何時定案？排練、改譜與材料製作是否有另給費用？"
+      },
+      {
+        "label": "可預期給付",
+        "question": "場次或樂段臨時取消，哪些費用確定能領？下一職級怎麼看技術主責或音樂決定？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週桌面作品",
+    "title": "四週各做一套舞臺或音樂交付",
+    "summary": "用兩廳院技術文件、場館規則及衛武營作曲規格，自編示例、空白 Cue 與樂段，作品不需設備、不用報名。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "視聽設備技術員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀國家戲劇院公開技術圖，畫一張自己假想的來源、舞臺及觀眾畫面路徑，附圖例與場館特定的條件。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀 QLab 影像文件的檔案與輸出欄，做四筆 Cue 空表。寫可核的檔名、目的及找不到檔案時要找誰。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀兩廳院外租須知的時段與休息，做一張表演時序草案。留裝拆台、彩排、延時的責任與一個要確認的空白。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交同一場假想演出的 Cue、紙面備援和交班報告，讓同學從版次、能否執行及技術責任找到三個驗收點。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "音樂總監與作曲家",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀衛武營作曲甄選的編制與譜件條件，寫一份自己的創作簡報，限定長度、可用人數和待確認的演奏版。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "自己寫兩小段旋律或節奏，用總譜和對應分譜呈現。找同學數拍子、指出一個會聽錯或看漏的標記。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀 NSO 歷史遴選中音樂總監的演練及選曲責任，做一張自己假想的排練表，寫誰核修改及哪些素材暫不用。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交新版譜件和交換給舞臺的段落提示，列用途、允許使用內容與版次。讓同學在紙上驗可否切到同一段。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "先問想做什麼，再看演出日怎麼過",
+    "summary": "可從兩欄各選一個當面談問題，別以愛音樂推定喜歡搬機具，也別以會操作設備推定想安排曲目。",
+    "skillsHeading": "想進一步練的技能",
+    "skillsOptions": [
+      {
+        "id": "signal",
+        "track": "roleA",
+        "label": "依檔案做提示與備援",
+        "summary": "把每個畫面、Cue、檔名、目的地與手動備援分開列，檢查一個人交班時能否看懂。",
+        "interviewQuestions": [
+          "素材替換誰確認？現場出錯有哪個已核過的回退？"
+        ]
+      },
+      {
+        "id": "score",
+        "track": "roleB",
+        "label": "讓改譜真正能排練",
+        "summary": "試用自己寫的拍數與分譜，標哪裡改、新版交誰、排練如何測。",
+        "interviewQuestions": [
+          "被要求負責創作、配器、音樂總監或指揮中的哪一項？"
+        ]
+      },
+      {
+        "id": "race",
+        "label": "用一句口令對齊兩方",
+        "summary": "把音樂拍點和技術切換的暫定時間分開，練習問清誰喊、誰確認。",
+        "interviewQuestions": [
+          "舞臺提示以秒、拍或現場口令哪種做最後依據？"
+        ]
+      }
+    ],
+    "conditionsHeading": "可接受的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "call",
+        "track": "roleA",
+        "label": "接受不連續的演出工時",
+        "summary": "搬器材、裝台及等重整臨時檔案占用時段，再查是否有休息和已排定備援。",
+        "interviewQuestions": [
+          "若演出延長，是否有替班、補休或超時給付？"
+        ]
+      },
+      {
+        "id": "rev",
+        "track": "roleB",
+        "label": "接受排練與修改的時間",
+        "summary": "擔任作曲、指揮或總監，時間可能被要求配合團員試奏、修訂與演出。",
+        "interviewQuestions": [
+          "場次取消、加排、改譜或授權有無書面安排？"
+        ]
+      },
+      {
+        "id": "cash",
+        "label": "把案期間隔納入考慮",
+        "summary": "月薪、每場和按作品的空窗與成本不同，照自己的租金和通勤試算。",
+        "interviewQuestions": [
+          "是否可提前知道下一檔期或續聘條件？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "我要交播放提示、訊號表還是轉播畫面？哪一位舞臺監督或技術負責人確認？",
+      "我要負責譜面、配器、排練或節目？誰有權決定重新配器和演出版本？"
+    ],
+    "crossTrackNote": "如果職缺把技術、作曲或排練都列上去，拿真實演出分工問第一個變動誰主責。",
+    "offlinePrintHint": "帶自編 Cue 表或樂段註記，公開版本留權利和來源欄。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘：縮八拍後，畫面何時準備切？",
+    "summary": "任選一軌，寫一張給舞臺或音樂同事的手算便條。不操作設備、不播放音樂，時間只在紙面。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "兩廳院國家戲劇院音響技術資料",
+        "href": "https://tech.npac-ntch.org/190410_NT_%E9%9F%B3%E9%9F%BF%E6%8A%80%E8%A1%93%E8%B3%87%E6%96%99.pdf#page=6",
+        "note": "第 6 頁配置圖是場館交接材料。"
+      },
+      {
+        "label": "衛武營作曲工作坊與甄選",
+        "href": "https://www.npac-weiwuying.org/news/692020af510d0b0008c0cbb5?lang=zh",
+        "note": "看甄選的譜件和演出編制。"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummary": "情境模擬。從演出起算二十秒開始一段固定速度的樂曲，每分鐘一百二十拍。舊段落三十二拍，下一節第一拍要換畫面；音樂方建議刪去最後八拍，其他拍不變。\n\n只計這一段的紙面速度。舞臺監督確認實際提示及 Cue 表，音樂負責人核准譜件。受權技術員按口令執行；譜務照核可版更新。現場速度與停頓未知。\n\n原始文件分別給場館圖與甄選條件，題目秒數、拍數及角色均為自編。",
+    "taskA": {
+      "title": "A 軌寫 Cue 卡",
+      "instruction": "算舊與新切換時刻和縮短時間，寫新 Cue 暫定值、實際何時行動及對舊版的處理。"
+    },
+    "taskB": {
+      "title": "B 軌寫樂譜變更卡",
+      "instruction": "算新拍數、段落秒數及下一節預計時刻，寫總譜分譜要交誰，及怎麼通知舞臺。"
+    },
+    "rubricTitle": "核對交付",
+    "rubricHeading": "共用與各軌檢核",
+    "rubricPassRule": "選一軌作答，通過共用及所選軌的所有評分條件。",
+    "rubricItems": [
+      "共用：寫時間、拍子或單位，保留原稿與未知速度。",
+      "共用：音樂負責人核譜，舞臺監督核提示，受權者各自執行。",
+      "A軌：須列舊新時刻、四秒差異及實際口令依據。",
+      "B軌：須列新拍數和預計時刻，總譜分譜同版交接。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "每分鐘一百二十拍，每拍半秒。舊段三十二拍耗十六秒，從第二十秒起在第三十六秒換；新版二十四拍耗十二秒，暫定第三十二秒，提前四秒。保留並停用舊 Cue。現場速度與停頓未知，音樂負責人核譜、舞臺監督核提示後，受權技術員等舞監實際口令才切換。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "三十二減八得二十四拍，半秒一拍，段落十二秒，下一節預估在演出第三十二秒。原譜另存，新版標切掉的小節及下一段第一拍。音樂負責人核准，譜務換總譜與分譜同版後交舞臺監督核提示；真實速度未定，請受權人依彩排與口令。"
+  },
+  "tools": {
+    "title": "從兩種作品找出自己想投的方向",
+    "summary": "按你現在要釐清的問題，用一個工具就可以。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "整理興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "accent",
+        "title": "整理表演、設備與創作興趣",
+        "description": "用六向度看你更想反覆做素材、排練或創作的哪一段。",
+        "purposeHint": "還在選方向或課程。",
+        "ctaLabel": "開始職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核對工作方式",
+        "meta": "費馬職業測驗 94 題",
+        "tone": "roleB",
+        "title": "核對排班、責任和表演檔期",
+        "description": "查看 94 題入口的工作方式及條件題型。目前作答頁與完整興趣報告範例使用簡體中文。",
+        "purposeHint": "喜歡舞臺活動，想核作息。",
+        "ctaLabel": "查看職業測驗入口",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "繼續比較",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換成另一組視聽或音樂職缺",
+        "description": "例如與音響技術人員相比，再讀現場混音與整體訊號的差別。",
+        "purposeHint": "還有兩組選擇。",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下求職行動",
+        "meta": "職涯探索工作表",
+        "tone": "neutral",
+        "title": "記下面試要看的交付",
+        "description": "用工作表寫下你想主責的成果、設備或譜件權限，帶一個問題到面談。",
+        "purposeHint": "正準備投遞。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "視聽設備技術員職業檔案",
+        "href": "/zh-TW/career/jobs/audio-and-video-technicians"
+      },
+      {
+        "label": "音樂總監與作曲家職業檔案",
+        "href": "/zh-TW/career/jobs/music-directors-and-composers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "which",
+      "question": "喜歡音樂也會剪片，該走視聽還是作曲？",
+      "answer": "想對外場訊號、媒體和切換負責，先試場館視聽交件。想決定作品如何發聲，先做自己的譜或配器，再查排練和委託。兩邊用的技術會重疊，面談時可用一份紙面交付說明做過哪一部分。"
+    },
+    {
+      "id": "pay",
+      "question": "劇場技術月薪、按場與委託作曲怎麼比？",
+      "answer": "列本薪、固定津貼、場次給付、彩排和授權收入，以書面核固浮。查雇主是否按可獨立交 Cue、主責訊號、帶排練或交完整譜件定級。若只做器材點交或譜務抄寫，問可否接觸核心技術或樂段決策。用同城同級的條件比保證年額、可計薪工時、等排練與修改、休假、交通、器材與取消費。"
+    },
+    {
+      "id": "composer",
+      "question": "音樂總監和作曲家是同一個職位嗎？",
+      "answer": "有的專案由同一人兼任，工作仍要分。音樂總監可負責節目與演練，作曲家按委託交作品。指揮和製作人也可能有各自權責。先讀案章寫了哪個成果，再看曲目決策和排練由誰核。"
+    },
+    {
+      "id": "license",
+      "question": "玩過 QLab 就能在劇場接正式工作嗎？",
+      "answer": "可把提示流程當求職材料，另查場館設備、舞臺通話、協作人員與操作條件。技能檢定是能力佐證的一種；正式上場仍依場地規範和授權安排。"
+    },
+    {
+      "id": "rights",
+      "question": "演出可不可以直接錄成作品集？",
+      "answer": "先查主辦與權利人的約定，分清表演、曲目、錄音與視訊的可用方式。想展示工作能力，可改用自己創作、已獲許可或紙面版的流程和譜件。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年工具或 AI 能替視聽與作曲做什麼？",
+      "answer": "QLab 可以將指定檔案和影像輸出綁進 Cue；打譜軟體可依記譜內容排版，AI 可草擬段落或文字。技術員仍需確認現場輸出與備援，音樂工作者須驗配器、可演奏性與版本，舞臺提示與作品授權由具權責者決定。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "stage",
+      "title": "臺灣場館、視聽及安全時段",
+      "links": [
+        {
+          "label": "兩廳院國家戲劇院音響技術資料",
+          "href": "https://tech.npac-ntch.org/190410_NT_%E9%9F%B3%E9%9F%BF%E6%8A%80%E8%A1%93%E8%B3%87%E6%96%99.pdf#page=6"
+        },
+        {
+          "label": "國家兩廳院場地設備外租使用須知",
+          "href": "https://vfms.npac-ntch.org/files/official/941f2e9342df29bc7cf27056da6c50280b3d6939.pdf#page=80"
+        },
+        {
+          "label": "兩廳院演奏廳音響技術資料",
+          "href": "https://tech.npac-ntch.org/190410_RH_Sound_technical_information.pdf#page=1"
+        },
+        {
+          "label": "臺灣戲曲中心駐點劇場技術徵才",
+          "href": "https://www.tatt.org.tw/hiring/2063"
+        },
+        {
+          "label": "國藝會刊載戲曲中心劇場管理徵才",
+          "href": "https://www.ncafroc.org.tw/recruitment_detail.html?sid=10028"
+        },
+        {
+          "label": "技能檢定中心視聽電子乙級術科公告",
+          "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&s=9331365C668BA840&sms=DD855C7DF840A224"
+        },
+        {
+          "label": "QLab 5 影像 Cue 文件",
+          "href": "https://qlab.app/docs/v5/video/video-cues/"
+        },
+        {
+          "label": "QLab 5 聲音 Cue 文件",
+          "href": "https://qlab.app/docs/v5/audio/audio-cues/"
+        },
+        {
+          "label": "台灣山葉混音器入門",
+          "href": "https://tw.yamaha.com/zh/audio/portable-pa/explore/pa-beginners-guide/equipments/mixer.html"
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "title": "臺灣樂團聘用、作曲與授權",
+      "links": [
+        {
+          "label": "國家交響樂團組織介紹",
+          "href": "https://www.npac-nso.org/about"
+        },
+        {
+          "label": "國家交響樂團音樂總監遴選原啟事",
+          "href": "https://par.npac-ntch.org/tw/article/doc/FKZPX8QD12"
+        },
+        {
+          "label": "衛武營作曲工作坊與甄選",
+          "href": "https://www.npac-weiwuying.org/news/692020af510d0b0008c0cbb5?lang=zh"
+        },
+        {
+          "label": "國藝會作曲專題",
+          "href": "https://archive.ncafroc.org.tw/composer"
+        },
+        {
+          "label": "國藝會 2026 音樂類補助申請基準",
+          "href": "https://www.ncafroc.org.tw/files/fundingCategory/20251106/15d5c9c0aab84ae382faf91b5974a4e1/%E9%9F%B3%E6%A8%82%E9%A1%9E%E7%94%B3%E8%AB%8B%E5%9F%BA%E6%BA%96.pdf#page=11"
+        },
+        {
+          "label": "《著作權法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017"
+        },
+        {
+          "label": "智慧財產局：音樂作品公開演出",
+          "href": "https://www.tipo.gov.tw/tw/copyright/694-17714.html"
+        },
+        {
+          "label": "智慧財產局著作授權管道",
+          "href": "https://www.tipo.gov.tw/tw/copyright/716.html"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "勞動部全時受僱調查",
+      "links": [
+        {
+          "label": "勞動部官方調查方法",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部 PSDN 114 調查摘要",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/114summary.pdf#page=6"
+        },
+        {
+          "label": "勞動部 PSDN 114 完整表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=33"
+        },
+        {
+          "label": "勞動部 PSDN 114 出版影音表 12",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=121"
+        },
+        {
+          "label": "勞動部 PSDN 114 藝術娛樂表 19",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=168"
+        }
+      ]
+    }
+  ]
+}

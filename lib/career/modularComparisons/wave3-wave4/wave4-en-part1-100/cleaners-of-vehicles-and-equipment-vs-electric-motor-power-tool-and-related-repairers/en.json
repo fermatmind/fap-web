@@ -1,0 +1,582 @@
+{
+  "pairId": "cleaners-of-vehicles-and-equipment-vs-electric-motor-power-tool-and-related-repairers",
+  "locale": "en",
+  "title": "Vehicle Cleaners vs. Electric Motor Repairers: Clean Equipment or Diagnose a Motor?",
+  "shortTitle": "Vehicle Cleaners vs. Electric Motor Repairers",
+  "description": "Compare vehicle cleaning and electric motor or power-tool repair, training, wages and safe work handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A vehicle is waiting for an exterior clean, but a note reports damage to a polisher's cord jacket. At a separate repair bench, a technician is asked to explain an estimated motor current. The cleaner needs a clear handoff and an approved way to finish the assignment; the repairer works with technical information about a motor or tool. A reported defect is not a completed repair, and a calculation is not an actual measurement.\n\nCleaners of vehicles and equipment wash or clean vehicles, machinery and other items. Electric motor, power tool and related repairers diagnose, maintain or repair equipment within their assigned work. A cleaner may use a powered tool and a repairer may clean components, but those overlaps do not make the roles interchangeable. Compare the work you want to do, the training needed and who can authorize a task.\n\nFermatMind ranks both occupational interest vectors as Holland RCI. O*NET separately publishes RC for both occupations. These patterns describe interests, not electrical qualifications or permission to operate equipment.\n",
+    "roleA": {
+      "badgeTitle": "Vehicle and equipment cleaner",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Vehicle cleaner, fleet washer, detailer",
+      "keywords": "Vehicle, surface, wash, handoff"
+    },
+    "roleB": {
+      "badgeTitle": "Electric motor and power-tool repairer",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Motor repairer, power-tool technician, electric motor mechanic",
+      "keywords": "Motor, power tool, diagnosis, repair"
+    },
+    "interviewBoundaryTitle": "What does the job own?",
+    "interviewBoundaryQuestions": [
+      "Who trains staff and handles damaged tools?",
+      "What technical work may a trainee perform under supervision?"
+    ],
+    "riasecBoundaryNote": "FermatMind vector rankings and O*NET interest codes describe interests, not repair authorization."
+  },
+  "topology": {
+    "title": "One polisher, two role handoffs",
+    "summary": "A simulated fleet-cleaning operation reports a damaged polisher before returning it to service.",
+    "ariaLabel": "Polisher issue handoff",
+    "leftZoneTitle": "Vehicle cleaner",
+    "leftSteps": [
+      {
+        "title": "Report",
+        "detail": "Identify the polisher and report visible jacket damage."
+      },
+      {
+        "title": "Pause",
+        "detail": "Ask the lead for site instructions without handling it."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Send the device report to the repair team through the lead."
+      }
+    ],
+    "centerZoneTitle": "Shared polisher",
+    "upperBridge": {
+      "title": "One object",
+      "line1": "The cleaner’s report and repairer’s intake concern P-4.",
+      "line2": "The reported damage is not a verified diagnosis."
+    },
+    "lowerBridge": {
+      "title": "Return",
+      "line1": "The responsible repair and site leads follow actual procedures.",
+      "line2": "A paper note does not authorize work or prove safety."
+    },
+    "rightZoneTitle": "Motor and tool repairer",
+    "rightSteps": [
+      {
+        "title": "Receive",
+        "detail": "Read the device report and identify missing records."
+      },
+      {
+        "title": "Plan",
+        "detail": "Ask for the model, service history and authorization."
+      },
+      {
+        "title": "Return",
+        "detail": "Document findings for the responsible lead under the site process."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Both roles depend on observation and a handoff that another person can follow. A cleaner can identify the item and report a concern without deciding that a tool is safe. A repairer can distinguish a customer's description from a measured finding and record what information is still needed. The practical difference is how much of the job involves preparing a surface versus diagnosing and restoring equipment under a technical procedure.",
+    "roleAColumn": "Vehicle and equipment cleaner",
+    "roleBColumn": "Electric motor and power-tool repairer",
+    "expandButtonLabel": "Show 3 more rows: working conditions, entry and authority",
+    "collapseButtonLabel": "Hide 3 rows: working conditions, entry and authority",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main result",
+        "roleA": "A vehicle or item cleaned under the employer's instructions.",
+        "roleB": "A documented diagnosis, maintenance or repair assignment for a motor or tool.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "Which surfaces are assigned, what finish is requested and which tools are approved?",
+        "roleB": "What device and symptom are reported, and what specifications and records are available?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Cloths, brushes, hoses, vacuums or powered cleaning tools, depending on the job.",
+        "roleB": "Hand tools, test instruments, technical documents and parts appropriate to the assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Check",
+        "roleA": "Review the requested surfaces and report an unfinished item or concern.",
+        "roleB": "Compare observations and test information with the relevant specifications and process.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Customers, fleet employees, other cleaners and a lead.",
+        "roleB": "Equipment owners, maintenance staff, parts suppliers and a repair supervisor.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Repetitive movements, bending, wet conditions and time pressure can shape a shift.",
+        "roleB": "Detailed troubleshooting, unusual parts and an incomplete work history can delay an assignment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Learning",
+        "roleA": "Ask about paid instruction in products, surfaces, equipment and reporting.",
+        "roleB": "Ask about electrical and mechanical training, supervision and the devices actually serviced.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Authority",
+        "roleA": "A cleaning assignment does not authorize opening or repairing an electrical device.",
+        "roleB": "A repair title does not by itself establish isolation, testing authorization or safe operation.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A reported defect on one polisher",
+    "summary": "In a simulated fleet wash operation, a cleaner reports apparent outer-jacket damage on cord-connected polisher P-4 before a vehicle-cleaning assignment. The cleaner sends the report through the lead to a tool-repair team. A reported defect is not a diagnosis, and the tool has not been shown safe.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "The repairer receives the same device identifier and the cleaner’s report. The actual condition, device model, service history and applicable workplace instructions are unknown. The lead assigns any real assessment to appropriately authorized staff; the example is a paper handoff only.",
+    "triggerCaveat": "No actual washing, touching, plugging in, testing, repair or operation is authorized.",
+    "rows": [
+      {
+        "stage": "Report",
+        "roleLabel": "Vehicle cleaner",
+        "tone": "roleA",
+        "verifiedFacts": "A note reports apparent jacket damage on P-4.",
+        "openGaps": "Device condition and site reporting instructions are unknown.",
+        "actionAndApproval": "Report P-4 to the lead without handling the tool; pass the paper report to the repair team through the lead."
+      },
+      {
+        "stage": "Intake",
+        "roleLabel": "Motor and tool repairer",
+        "tone": "roleB",
+        "verifiedFacts": "The repair team receives the report concerning P-4.",
+        "openGaps": "Model, service history, findings and testing authorization are unknown.",
+        "actionAndApproval": "Record the reported condition and missing information for the responsible repair lead."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Conditions before return to service",
+    "recoveryAcceptanceCriteria": "The repair and site leads determine the relevant procedure, assign appropriately authorized work and verify necessary repairs and tests when required. The responsible operation determines whether P-4 can return to service; the paper handoff alone does not prove the tool safe or the vehicle clean.",
+    "defenseLayerNote": "29 CFR 1910.334(a)(2) addresses specified portable cord-and-plug equipment and conditional removal when defects might expose an employee to injury; it includes exceptions. The simulated report does not establish site compliance."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and state examples",
+    "summary": "Compare employee wages with the actual work and credential scope.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual wages at the 10th, 25th, median, 75th and 90th percentiles are $27,380, $30,420, $35,830, $41,040 and $47,610 for vehicle and equipment cleaners. For electric motor, power tool and related repairers, they are $37,100, $45,190, $56,210, $69,090 and $85,200. The repairer median is $20,380 higher; the cleaner 90th percentile exceeds the repairer 25th percentile. These are separate national employee distributions, not offers for a particular applicant.\n\nOEWS includes tips and certain commissions and production bonuses in straight-time employee wages. It excludes self-employed earnings, overtime, shift differentials and nonproduction bonuses. Ask a cleaning employer about guaranteed hours, tips and paid training; ask a repair shop about tool costs, overtime, on-call expectations and benefits. A national annual wage estimate does not guarantee full-time hours or a starting rate.\n\nCompare five years of cash flow by adding expected gross pay for actual paid months and subtracting net tuition, required fees and borrowing costs. List transportation, equipment, taxes and insurance separately. A paid shop trainee role and a course completed before hiring have different timing. Test a scenario with a delayed first job or fewer paid hours, and ask whether an employer covers required instruction. Do not treat a national upper percentile as an automatic promotion. For illustration, five paid years at $34,000 less $1,000 training fees gives $169,000 gross wages less fees; one unpaid year followed by four at $48,000 less $8,000 fees gives $184,000 on the same limited basis. These invented cases exclude taxes, benefits, living expenses, borrowing and wage changes; they do not predict an offer.",
+    "certs": [
+      {
+        "name": "California electrical contracting",
+        "officialScope": "California's Contractors State License Board describes its C-10 electrical contractor classification for specified electrical contracting work. This state example concerns the scope of contracting and is not a universal personal license for every motor-shop employee. A person planning to offer electrical work should check the exact work, business role and current requirements with the board before accepting a contract.",
+        "workplaceBoundary": "C-10 covers specified contracting, not every repair-shop employee.",
+        "verificationTips": "Describe the business and work to the state board.",
+        "officialLinks": [
+          {
+            "label": "California C-10 classification",
+            "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C-10"
+          }
+        ]
+      },
+      {
+        "name": "Washington electrician specialties",
+        "officialScope": "Washington law describes electrician certificate specialties including appliance repair, along with other defined electrical work and trainee supervision provisions. The correct credential depends on the actual work, role and legal scope; it cannot be determined from “motor repairer” alone. Ask Washington's Department of Labor and Industries and the employer about a particular assignment. The California and Washington examples do not establish that a vehicle cleaner must hold an electrical credential.",
+        "workplaceBoundary": "The actual work and role determine the relevant specialty and supervision.",
+        "verificationTips": "Ask Washington L&I about the particular assignment.",
+        "officialLinks": [
+          {
+            "label": "Washington electrician certificates",
+            "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=19.28.161"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the role",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Training",
+        "question": "What paid instruction and supervision are provided?"
+      },
+      {
+        "label": "Tools",
+        "question": "Which devices and instruments does a trainee use?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who handles a damaged tool or authorizes a repair?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper portfolio",
+    "summary": "Choose a track and keep the public sources with your notes. Use simulated tickets only. These activities do not authorize handling an electrical device, testing, washing or repair.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Vehicle cleaning",
+        "badge": "Wash",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET vehicle-cleaner Tasks. Build a paper task map grouping three listed duties by preparation, cleaning and review; cite each task, list one training question and mark site-specific order as unknown. Completion check: three sourced duties and a question, without touching a vehicle."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read 29 CFR 1910.334(a)(2). Summarize the rule's specified portable-equipment inspection scope, the stated exception and conditional removal-from-service provision. Write two questions for a lead about a simulated report; do not handle equipment. Completion check: cite the paragraph, state its inspection exception and conditional removal scope, and list both questions."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California's car-washing registration page and its C-10 electrical contractor classification. Make a source-cited card separating business registration from a defined electrical contractor classification. Ask the regulators about any actual business or contract. Completion check: cite both state pages, distinguish business registration from contractor classification and include two agency questions."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read EPA’s vehicle washing fact sheet. Draw a paper wash-water pathway showing a vehicle, wash area and possible drain, with the actual drain destination marked unknown. Completion check: identify two potential contaminants from the source and two facility questions; do not claim the diagram proves compliance or perform washing."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Motor repair",
+        "badge": "Motor",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET electric-motor and power-tool repair Tasks. Create a paper task map separating three listed duties into information gathering, repair work and verification; identify what requires employer authorization. Completion check: cite three duties and one training question, without diagnosing or handling a device."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the DOE PSAT manual PDF page 11. Reproduce the 460 V to 230 V model calculation and label 60.0 A as an estimate for the manual's specific example. List actual nameplate and measurement information that would be needed for a real motor. Completion check: show both voltages, the original 30.0 A, 60.0 A model result and two real-device unknowns."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read Washington RCW 19.28.161 and California's C-10 classification. Identify the difference between an individual certificate specialty and a contractor classification; ask the appropriate authority about an actual work scope instead of inferring a universal requirement. Completion check: cite both official sources and list one role-specific question for each authority."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read OSHA 29 CFR 1910.334(a)(2). Make a paper decision diagram distinguishing the pre-use visual inspection, its stated exception, and removal from service when a defect or damage may expose an employee to injury. Completion check: cite both paragraphs, show the exception and conditional threshold, and state that no testing, energizing or repair is authorized."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the working shift",
+    "summary": "A cleaner may receive a queue of vehicles, gather approved materials, work through a defined sequence and check the surfaces before handing a vehicle back. A damaged surface, missing product information or questionable tool can interrupt that sequence. Depending on the workplace, the job may involve customer contact, bending, repetitive movement and indoor or outdoor conditions. Ask how many vehicles a shift handles, who checks quality, what protective equipment is supplied and how a concern is reported.\n\nA repairer may receive a symptom report, identify the device, consult a manual and decide what information is needed for an authorized diagnosis. A missing nameplate, unavailable part or inconsistent report can make the job take longer than expected. A shop may divide work among intake, troubleshooting, repair and quality checks. Ask which tasks a new hire performs, how supervision works and how the shop documents a device's status before returning it to a customer.\n\nSomeone moving from vehicle cleaning into repair can bring attention to equipment condition, recordkeeping and communication, then seek paid technical instruction and supervised experience. A repairer moving into a wash or detailing role can bring careful tool habits but still needs the site's product, water and customer-property procedures. Neither move automatically provides a credential or guarantees a pay increase. Compare real postings and talk with the employer about the training and schedule attached to the opening.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Surface work",
+        "summary": "Document requested surfaces.",
+        "interviewQuestions": [
+          "Who checks the finish?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Technical data",
+        "summary": "Read equipment specifications.",
+        "interviewQuestions": [
+          "Who reviews a diagnosis?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Tool concern",
+        "summary": "Report a damaged cord without handling it.",
+        "interviewQuestions": [
+          "What is the reporting procedure?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Work order",
+        "summary": "Distinguish a model from a measurement.",
+        "interviewQuestions": [
+          "Who authorizes testing?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Wet work",
+        "summary": "Ask about weather and repetition.",
+        "interviewQuestions": [
+          "What equipment is provided?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Bench work",
+        "summary": "Ask about devices and schedules.",
+        "interviewQuestions": [
+          "What technical supervision is provided?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask about products and vehicle movement.",
+        "interviewQuestions": [
+          "Is instruction paid?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Credentials",
+        "summary": "Ask about electrical scope.",
+        "interviewQuestions": [
+          "Who determines required credentials?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who provides equipment instructions and approves work?"
+    ],
+    "crossTrackNote": "Paper calculations do not authorize equipment work.",
+    "offlinePrintHint": "Bring these questions to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try two paper handoffs",
+    "summary": "Read the federal portable-equipment rule, DOE motor example and your O*NET tasks; choose a paper track.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "29 CFR 1910.334",
+        "href": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/section-1910.334",
+        "note": "Paragraph (a)(2)."
+      },
+      {
+        "label": "DOE PSAT manual, PDF page 11",
+        "href": "https://www.energy.gov/sites/default/files/2014/04/f15/psat_user_manual.pdf#page=11",
+        "note": "Estimate Full Load Amps."
+      },
+      {
+        "label": "Vehicle cleaner tasks",
+        "href": "https://www.onetonline.org/link/details/53-7061.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Motor repairer tasks",
+        "href": "https://www.onetonline.org/link/details/49-2092.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "Two unrelated simulated tickets arrive. Wash ticket W-9 requests a vehicle exterior clean; a note reports that cord-connected polisher P-4's outer jacket appears damaged. Its electrical condition and site instructions are unknown. Bench ticket M-7 asks for a paper explanation of the DOE example; no real motor, measured current, wiring diagram or test authorization is supplied. Lead Morgan Lee approves paper notes; each writer corrects their own. No actual washing, touching, plugging in, testing, repairing or operating equipment is authorized.",
+    "taskA": {
+      "title": "Track A · Wash note",
+      "instruction": "Write Lee a cleaning handoff identifying W-9, P-4 and the reported jacket damage. Cite a relevant O*NET cleaning task and 29 CFR 1910.334(a)(2)'s conditional removal-from-service provision without asserting site compliance or authority to move the tool. Give two missing site or device inputs and explain why the note does not establish the polisher safe or the vehicle clean."
+    },
+    "taskB": {
+      "title": "Track B · Motor note",
+      "instruction": "Write Lee a repairer handoff identifying M-7. Calculate DOE's `(460 ÷ 230) × 30.0 A`, give its result and context, and cite an O*NET repair task. Give two missing real-motor inputs, separate Lee's paper approval from writer correction, and explain why the estimate is neither measured nor a specific nameplate value and does not authorize repair."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common checks and your chosen track checks.",
+    "rubricItems": [
+      "Common: Address Lee, cite the relevant primary source and O*NET task, provide two missing inputs and escalate gaps.",
+      "Common: Lee approves the paper note and the writer corrects it. No actual washing, touching, plugging in, testing, repairing or operating equipment is authorized.",
+      "Track A: Identify W-9, P-4 and reported damage; state the conditional federal rule, safety and completion limits.",
+      "Track B: Give DOE’s starting 460 V/30.0 A and estimated 60.0 A at 230 V; state measurement, nameplate and repair limits."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: W-9 requests exterior cleaning; P-4 has reported jacket damage. Under 29 CFR 1910.334(a)(2), a defect that might expose an employee to injury requires removal until necessary repair and tests make it safe. O*NET includes cleaning vehicle surfaces. We need the reporting procedure and actual device condition; this note proves neither tool safety nor a finished wash. Escalate gaps. Lee approves the paper note; its writer corrects it. No actual washing, touching, plugging in, testing, repairing or operating equipment is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "To Morgan Lee: M-7 asks for DOE’s stated average four-pole, premium-efficiency 25 hp model: (460 ÷ 230) × 30.0 A = 60.0 A estimated at 230 V. O*NET includes reading work orders or service guides. We need the actual nameplate and authorized test information; the estimate is neither a measurement nor a specific nameplate value. Escalate gaps. Lee approves the paper note; its writer corrects it. No actual washing, touching, plugging in, testing, repairing or operating equipment is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Vehicle Cleaners",
+        "href": "/en/career/jobs/cleaners-of-vehicles-and-equipment"
+      },
+      {
+        "label": "Electric Motor Repairers",
+        "href": "/en/career/jobs/electric-motor-power-tool-and-related-repairers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher national median?",
+      "answer": "May 2025 OEWS reports $56,210 for electric motor and power-tool repairers and $35,830 for vehicle and equipment cleaners, a difference of $20,380. These national employee estimates do not predict a specific offer."
+    },
+    {
+      "id": "2",
+      "question": "Can their wages overlap?",
+      "answer": "Yes. The cleaner 90th percentile of $47,610 is above the repairer 25th percentile of $45,190. These are separate distributions, not a guarantee about an individual's starting rate or progression."
+    },
+    {
+      "id": "3",
+      "question": "Does OEWS include overtime or tips?",
+      "answer": "Tips and certain commissions and production bonuses are included in the survey's wage concept. Overtime, shift differentials, self-employed earnings and nonproduction bonuses are excluded. Ask the employer about actual hours, bonuses, benefits and tool costs."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare advancement?",
+      "answer": "Compare same-city, same-level offers by guaranteed base rate and paid hours, training, benefits, travel, tips or bonuses and overtime rules. Multiply hourly base by guaranteed weekly hours and paid weeks; do not treat variable compensation as guaranteed. Ask how cleaning quality, supervised motor diagnosis and added responsibility affect grading and raises. Request sample assignments and ask whether repetitive washing or paperwork can progress to quality checks, supervised repair or a lead role. The employer’s written terms and training path matter more than a national percentile."
+    },
+    {
+      "id": "5",
+      "question": "Do I need an electrical license for every repair job?",
+      "answer": "The title alone does not answer that. California's C-10 contractor classification and Washington's electrical certificate specialties cover defined roles and work. Check the actual device, assignment and business role with the relevant authority and employer."
+    },
+    {
+      "id": "6",
+      "question": "Can a vehicle cleaner become a repairer?",
+      "answer": "A cleaner can explore a trainee or education route, but cleaning experience does not automatically confer electrical knowledge, authorization or certification. Compare real openings and ask about paid supervision and required technical skills."
+    },
+    {
+      "id": "7",
+      "question": "Does the DOE example prove a motor draws 60 A?",
+      "answer": "No. It is an estimated full-load current for a specified model example at 230 V. An actual motor's nameplate, wiring, conditions and authorized measurements require separate consideration; the paper calculation is not a test."
+    },
+    {
+      "id": "8",
+      "question": "What can AI change in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public procedure; this does not establish that an employer uses the product. Verify the original instructions, site conditions and any missing information with the responsible person. A generated summary does not authorize physical work or establish that equipment, chemicals or a site are safe."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Official occupational, technical and state sources",
+      "links": [
+        {
+          "label": "Vehicle cleaner tasks",
+          "href": "https://www.onetonline.org/link/details/53-7061.00"
+        },
+        {
+          "label": "Motor repairer tasks",
+          "href": "https://www.onetonline.org/link/details/49-2092.00"
+        },
+        {
+          "label": "Cleaner wages",
+          "href": "https://www.onetonline.org/link/localwages/53-7061.00"
+        },
+        {
+          "label": "Motor repairer wages",
+          "href": "https://www.onetonline.org/link/localwages/49-2092.00"
+        },
+        {
+          "label": "BLS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "Federal portable equipment rule",
+          "href": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/section-1910.334"
+        },
+        {
+          "label": "DOE PSAT manual",
+          "href": "https://www.energy.gov/sites/default/files/2014/04/f15/psat_user_manual.pdf#page=11"
+        },
+        {
+          "label": "California C-10",
+          "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C-10"
+        },
+        {
+          "label": "Washington electrician certificates",
+          "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=19.28.161"
+        },
+        {
+          "label": "California car wash registration",
+          "href": "https://www.dir.ca.gov/dlse/Car_Wash_Polishing.htm"
+        },
+        {
+          "label": "EPA vehicle maintenance and washing",
+          "href": "https://www.epa.gov/system/files/documents/2023-01/bmp-vehicle-maintenance-and-washing.pdf"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

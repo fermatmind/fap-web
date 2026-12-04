@@ -1,0 +1,601 @@
+{
+  "pairId": "information-security-analysts-vs-penetration-testers",
+  "locale": "en",
+  "title": "Information Security Analysts vs. Penetration Testers: Own the Case or Report the Assessment?",
+  "description": "Compare defensive case ownership with assessment reporting, including authorization, evidence retention, U.S. pay and two paper exercises.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A security operations center (SOC) sees several alerts about one service. The analyst uses the SIEM to group the records, checks which details the original logs support and sends a case recommendation to the incident lead. In a separate, authorized assessment, the penetration tester documents the evidence behind a security finding, the scope that limits it and whether a documented corrective change addresses it. One role supports defense over time. The other answers a defined assurance question for an internal team or a client.\n\nBoth can work for an internal security team or an outside provider. When you compare openings, look at who makes the case decision, who owns technical findings and who approves release of the assessment. You can practice those handoffs with paper records.",
+    "roleA": {
+      "badgeTitle": "Information Security Analysts",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Information security analyst, security analyst",
+      "keywords": "Security operations center, SIEM, case register, asset inventory, triage and escalation"
+    },
+    "roleB": {
+      "badgeTitle": "Penetration Testers",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Penetration tester, security assessment role where the job specifies those duties",
+      "keywords": "Approval record, scope boundaries, assessment report, review limitations and executive summary"
+    },
+    "interviewBoundaryTitle": "Trace the actual decision to its owner",
+    "interviewBoundaryQuestions": [
+      "Security analyst: Whose signature closes a case, who covers the register after hours, and how do unresolved cases transfer between teams?",
+      "Penetration tester: Who signs the authorization and the final report, and who decides where evidence is retained and who can see it?"
+    ],
+    "riasecBoundaryNote": "Holland letters describe your interests. They do not establish system access, role permissions, professional competence or hiring eligibility."
+  },
+  "topology": {
+    "title": "Two different kinds of accountability",
+    "summary": "Both roles turn partial information into a record the next person can use. An operational case remains open across assignments. A defined assessment has a sponsor and a specific reporting obligation.",
+    "ariaLabel": "Two three-step record ownership loops for defensive security casework and authorized assessment documentation",
+    "leftZoneTitle": "Defensive case ownership",
+    "leftSteps": [
+      {
+        "title": "Establish what is known",
+        "detail": "Read the existing case register and check the affected service against the asset inventory. Record where each statement came from and mark missing ownership information."
+      },
+      {
+        "title": "Route the case",
+        "detail": "Write the next decision, owner and review time. Use the organization’s policy to identify who can classify, disclose or close the case."
+      },
+      {
+        "title": "Keep the record current",
+        "detail": "Update the case when its owner confirms an action. Preserve authorized evidence and retain a clear handoff for the next shift or team."
+      }
+    ],
+    "centerZoneTitle": "Shared evidence, separate authority",
+    "upperBridge": {
+      "title": "A report can inform a case",
+      "line1": "Send approved findings and limits to the named recipient.",
+      "line2": "The receiving team decides whether its own case criteria are met."
+    },
+    "lowerBridge": {
+      "title": "Case records can inform authorized review",
+      "line1": "Confirm permission, allowed recipients and retention before sharing.",
+      "line2": "An asset listing alone does not grant approval."
+    },
+    "rightZoneTitle": "Assessment reporting",
+    "rightSteps": [
+      {
+        "title": "Check the approval record",
+        "detail": "Identify the sponsor, asset owner, assigned purpose, data-handling terms and report recipient. Keep missing signatures or unresolved ownership visible."
+      },
+      {
+        "title": "Separate evidence from conclusions",
+        "detail": "Organize the supplied assessment evidence and show what the report can support. Name the parts of the assignment for which the record supports no conclusion."
+      },
+      {
+        "title": "Hand over the approved report",
+        "detail": "Write a concise executive summary and route it for release review. Record who receives the report and who keeps the underlying evidence under policy."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the deliverables you can ask to see",
+    "summary": "Five opening rows cover the work, materials, authority and schedule. Three more explain entry, communication and shared roles.",
+    "roleAColumn": "Information Security Analysts",
+    "roleBColumn": "Penetration Testers",
+    "expandButtonLabel": "Show 3 more: Entry evidence, Communication and Overlap",
+    "collapseButtonLabel": "Hide Entry evidence, Communication and Overlap",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "A record the defensive team can return to. It names the service, known facts, outstanding decisions, the responsible person and where to pick up the work. In a governance assignment, a risk register or control review may be the main deliverable instead of a shift case.",
+        "roleB": "A scoped assessment report connects the risk finding to its evidence, explains effect and limitations, and identifies what the owner should validate after remediation. The technical finding and the approval to release it are separate. An executive summary gives the sponsor the decision it needs without exposing sensitive source material.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and settings",
+        "roleA": "Look for a security operations center (SOC), a risk or information-security team, or a managed service employer. The BLS lists settings such as finance, information and computer systems design. A state-agency opening can emphasize documentation and incident reporting. Read the description for its actual work.",
+        "roleB": "Investigate specialist consultancies, assessment groups and internal assurance roles. An external engagement has contractual recipients and dates. An internal team can deliver to a central sponsor or service owner. Ask whether a different team handles report quality assurance and delivery.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "A security information and event management system (SIEM) brings related alerts together for review. The analyst checks original event records, adds system ownership from the asset inventory and records the disposition in the case system. An approved retention schedule tells the team how to handle the evidence.",
+        "roleB": "The signed scope, evidence register, finding tracker and remediation verification record serve different purposes. Keep the source reference with each technical conclusion and label limits on what the assignment could verify. A versioned report makes it possible to see which statements were accepted and which still depend on the asset owner.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Approval and accountability",
+        "roleA": "The assigned incident lead has closure or escalation authority according to policy. An analyst may document, recommend or refer an item within a delegated role. The service owner and records custodian can have separate responsibilities for operational decisions and evidence retention.",
+        "roleB": "The sponsor and authorized asset owner govern the assignment. The tester records what was approved and what went into the report. When permission, evidence retention or who may receive the report is unresolved, keep that question with the named approving owner.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and deal-breakers",
+        "roleA": "BLS notes that some analysts work beyond normal hours or have emergency on-call duties. Your role might also spend considerable time resolving gaps in repeated handoffs. If interrupted focus or overnight responsibilities would be difficult, get the real schedule, shift coverage and time to write case notes.",
+        "roleB": "An engagement can have a hard draft date, review rounds and waiting time when different client teams own the required records. A report can come back for correction after delivery preparation. Ask what happens when a project is delayed, who handles follow-up, and whether travel or simultaneous deadlines are in the offer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry evidence",
+        "roleA": "Show a defensively scoped case handoff that separates an observation, an assumption and an escalation owner. Familiarity with record handling, IT operations or governance can be useful. Match training and education to the duties in the posting.",
+        "roleB": "Show that you can write a concise assessment summary and distinguish a documented fact from a limit. Use invented or expressly publishable material for a portfolio. Ask which authorization, report review or professional credential responsibilities the employer expects from a junior hire.",
+        "defaultVisible": false
+      },
+      {
+        "id": "communication",
+        "dimension": "Communication",
+        "roleA": "Make the record readable to the next shift, service desk or incident lead. Executive and regulated reporting can involve different templates and approval. A clear case record helps an authorized reader find the underlying evidence without sending it to everyone.",
+        "roleB": "Make a report useful to both a service owner and a sponsor. Separate the summary from restricted evidence and record which version was released. When an issue remains unresolved, attach an owner and report limitation instead of writing around the gap.",
+        "defaultVisible": false
+      },
+      {
+        "id": "overlap",
+        "dimension": "Overlap",
+        "roleA": "An analyst may read an assessment report and turn an approved recommendation into an owned defensive item. The case should retain its own evidence and decision state. Receiving the report does not make its scope or recipients transferable to other work.",
+        "roleB": "A tester may meet the operations team to clarify an assessment report and who can interpret its limitations. The tester can support an agreed handoff. An ongoing monitoring duty is a separate assignment with separate authority and coverage.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A new service has an open case and an incomplete approval packet",
+    "summary": "In this illustrative organization, an internal service has a data-handling case for the defensive team and a separate request for an assessment report. The case register names a service owner. The assessment approval packet lists a sponsor but leaves one signature and the retention owner blank.",
+    "triggerLabel": "Reason for review: ",
+    "triggerBody": "The security lead receives two documents that refer to the same service. The retained case record says an asset owner has been assigned, and the draft assessment package has a label naming the service. A sponsor asks whether the existing case record is enough to authorize a separate assessment and its report.",
+    "triggerCaveat": "The exercise concerns paperwork and decision rights. The specific organizations and records are invented. An actual employer’s incident plan, retention policy and delegated authorities govern the work.",
+    "rows": [
+      {
+        "stage": "Protect the defensive case record",
+        "roleLabel": "Information security analyst",
+        "tone": "roleA",
+        "verifiedFacts": "The case is still open and the recorded service owner is available through the approved directory. The existing note has a place to identify the records custodian.",
+        "openGaps": "The assigned custodian and retention category still require confirmation. Another document naming the same service does not close the case.",
+        "actionAndApproval": "The analyst writes the record gap and asks the incident lead to assign the decision. The authorized custodian confirms handling and retention. The incident lead records internal escalation or closure."
+      },
+      {
+        "stage": "Flag the incomplete approval packet",
+        "roleLabel": "Penetration tester",
+        "tone": "roleB",
+        "verifiedFacts": "The sponsor and service are listed. The approval packet has no asset-owner signature and names no records custodian.",
+        "openGaps": "Permission and retention for the assessment record remain open. The report recipient list also needs verification against the approved assignment.",
+        "actionAndApproval": "The tester records the missing items and hands the packet back to the sponsor. The authorized asset owner provides scope approval when appropriate. The report owner clears its release separately when the documented requirements are met."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When both records are ready for the next team",
+    "recoveryAcceptanceCriteria": "The case register has a confirmed owner, the due decision and the retention handling recorded by the right authority. The assessment document has the distinct permissions, custodian and recipients verified by its own owners. Acknowledging receipt of either file is recorded independently from accepting a decision or closing a task.",
+    "defenseLayerNote": "Reference only the approved records internally and use appropriate access restrictions. Write enough for the authorized reader to verify the status. Keep distribution of sensitive evidence separate from writing a summary."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry credentials and what the job actually authorizes",
+    "summary": "Occupation data, an employment contract and a professional credential describe three different parts of the decision.",
+    "salaryHeading": "One exact wage row and one broad comparison group",
+    "salaryBody": "The analyst distribution sits above a broader computer-occupations row at all five reported points, and the rows still overlap. For BLS May 2025 national annual employee wages, the 10th, 25th, 50th, 75th and 90th percentiles are $75,090, $97,810, $129,180, $163,500 and $199,850 for Information Security Analysts (15-1212). O*NET’s Penetration Testers wage page displays $55,940, $79,370, $116,580, $157,500 and $188,470 for Computer Occupations, All Other (15-1299). Both series share a period, geography and annual U.S. dollar unit. The second includes other roles and cannot establish tester pay or a title-to-title median gap. OEWS covers employee wages and excludes self-employed earnings, benefits, overtime and on-call pay.\n\nAn analyst’s offer can combine salary with separately compensated coverage, a bonus or an adjustment tied to a schedule. The BLS work schedule description confirms that emergency on-call exists in the field. For an employee on an assessment team, salary and project-related incentives may be separate. For contract assignments, a fixed fee or rate may cover a defined reporting package, review rounds and travel or documentation. Clarify utilization expectations and payment if the client postpones a project. The fee the client pays a firm differs from the compensation owed to the person doing the work.\n\nFor two local offers at comparable responsibility, list guaranteed pay, payable assignment time, expenses, eligible incentives, benefits, overtime terms if relevant and call. Model what happens if several weeks of planned work become reviews or waiting time. If you are choosing a degree, a less expensive program or a job with paid training, place all three on the same five-year timeline. Use tuition after grants, exam and renewal costs, commuting, loan balance and the point at which paid work could realistically begin. Compare actual income you can retain under the written terms with the cost of becoming eligible for the job.",
+    "certs": [
+      {
+        "name": "ISC2 Certified in Cybersecurity",
+        "officialScope": "ISC2 describes CC as an entry credential that does not require prior work experience. Review the official route to see which knowledge the credential tests.",
+        "workplaceBoundary": "An entry credential can satisfy a hiring filter or provide a structured way to learn terminology. Job access and permissions still come from the employer and assigned role.",
+        "verificationTips": "Check whether the listing values this credential and whether its training can be paired with supervised defensive reporting or governance experience.",
+        "officialLinks": [
+          {
+            "label": "ISC2 Certified in Cybersecurity",
+            "href": "https://www.isc2.org/certifications/cc"
+          }
+        ]
+      },
+      {
+        "name": "ISC2 CISSP",
+        "officialScope": "ISC2 publishes an experience requirement across two or more exam domains and identifies rules for qualifying substitutions. A candidate may pursue the designated associate route if the experience requirement has yet to be met.",
+        "workplaceBoundary": "It is evidence of professional preparation when an employer uses it. The credential does not supply project authorization, system ownership or permission to disclose a report.",
+        "verificationTips": "Compare the certifier’s current experience criteria with the position’s required and preferred qualifications before paying for preparation.",
+        "officialLinks": [
+          {
+            "label": "ISC2 CISSP experience requirements",
+            "href": "https://www.isc2.org/certifications/cissp/cissp-experience-requirements"
+          }
+        ]
+      },
+      {
+        "name": "Written workplace authorization",
+        "officialScope": "NIST CSF recognizes roles and authorities as governance outcomes. Organizations and regulated entities document who owns decisions and what reporting rules apply. California CDT and Texas DIR illustrate different state-agency governance arrangements.",
+        "workplaceBoundary": "A manager can request a report, while a different named owner has the authority to approve its evidence handling and disclosure. Confirm how these decisions are delegated. Treat a written approval as specific to its work and recipients.",
+        "verificationTips": "Ask for the approval owner, scope boundary, permitted recipients and evidence custodian as separate entries in a redacted example.",
+        "officialLinks": [
+          {
+            "label": "NIST Cybersecurity Framework 2.0",
+            "href": "https://csrc.nist.gov/pubs/cswp/29/the-nist-cybersecurity-framework-csf-20/final"
+          },
+          {
+            "label": "California CDT security policy",
+            "href": "https://www.cdt.ca.gov/security/policy/"
+          },
+          {
+            "label": "Texas DIR information security roles",
+            "href": "https://dir.texas.gov/texas-administrative-code-202"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Describe a real week before pricing it",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Coverage",
+        "question": "Which evening handoffs or weekend coverage are paid separately, and what qualifies for that payment?"
+      },
+      {
+        "label": "Project review",
+        "question": "How are client review rounds, waiting time and changes to the statement of work counted?"
+      },
+      {
+        "label": "Professional development",
+        "question": "Who pays for relevant renewal and training, and is the learning time treated as paid work?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate what you can demonstrate from what you can sustain",
+    "summary": "Choose a skills item and a working-conditions item. The checkboxes have separate meanings and do not decide who can approve security work.",
+    "skillsHeading": "Skills you can show with invented records",
+    "skillsOptions": [
+      {
+        "id": "case",
+        "track": "roleA",
+        "label": "Write a case handoff another person can use",
+        "summary": "Put facts, questions and the next authorized owner in distinct parts of the note. Remove unnecessary sensitive detail from the summary.",
+        "interviewQuestions": [
+          "What would make an analyst’s first shift handoff hard for the next shift to use?"
+        ]
+      },
+      {
+        "id": "scope",
+        "track": "roleB",
+        "label": "Tie an assessment summary to its approval",
+        "summary": "Show which evidence is covered, which fact is unresolved and what cannot be concluded. Keep the audience and version clear.",
+        "interviewQuestions": [
+          "Who checks permissions and limitations when an account manager asks for a wider report summary?"
+        ]
+      },
+      {
+        "id": "retention",
+        "label": "Follow the record to its custodian",
+        "summary": "Explain who is allowed to retain each document, where a policy decision is recorded and how the relevant owner confirms it.",
+        "interviewQuestions": [
+          "Who confirms that old report copies and supporting documents follow the retention rule?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "shift",
+        "track": "roleA",
+        "label": "Unplanned work and coverage",
+        "summary": "Ask whether after-hours coverage is scheduled, voluntary or assigned by the employer. Include the disruption it could cause outside work.",
+        "interviewQuestions": [
+          "How are unresolved records assigned at shift change, and what happens if coverage is short?"
+        ]
+      },
+      {
+        "id": "client",
+        "track": "roleB",
+        "label": "Client and reviewer deadlines",
+        "summary": "Consider whether you want a job with multiple project schedules, documentation approvals and recurring reporting deadlines.",
+        "interviewQuestions": [
+          "When a client record is late, does the team change the scope, the date or the staffing plan? Who makes that call?"
+        ]
+      },
+      {
+        "id": "depth",
+        "label": "Time to learn alongside document production",
+        "summary": "A junior role can teach you evidence handling when a qualified reviewer discusses decisions with you. Ask how much work is formatting, routing or copying existing summaries.",
+        "interviewQuestions": [
+          "What deliverable would I own a year from now, and what feedback would get me there?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can I see a redacted example of an approved handoff and how the ticket or report records its owner?"
+    ],
+    "crossTrackNote": "You can enjoy making a decision record while preferring a different coverage pattern or project schedule. Use both results to guide what you ask.",
+    "offlinePrintHint": "Save a copy of the questions with the exact role title and employer so you can compare answers later."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a case record or approval packet",
+    "summary": "Choose one of two paper-only tracks. Write the next document entry from the facts below. The records are invented, complete for the exercise and need no system access. You are deciding who should review a record, what remains open and whether a status can be marked complete.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "factSummaryHeading": "Paper inputs: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "NIST Cybersecurity Framework 2.0",
+        "href": "https://csrc.nist.gov/pubs/cswp/29/the-nist-cybersecurity-framework-csf-20/final",
+        "note": "Use the public Govern outcomes for context on responsibility and authority. The roles and approval rules in this exercise are invented."
+      }
+    ],
+    "factSummary": "Case K-4 is open. The approved asset inventory shows the Payroll Services owner. The incident lead will review an updated case note Wednesday at 11:00. The records custodian has yet to confirm the evidence retention category. The analyst may write the case note. The incident lead assigns the closure decision and the custodian confirms the retention category.\n\nAssessment packet P-2 names the same service and its sponsor. The asset-owner signature and retained-evidence custodian fields are blank. The sponsor can request corrections, the asset owner can sign, and the records lead assigns custody. The report owner controls release, and the fixture has no release approval.",
+    "taskA": {
+      "title": "Track A — Write the next defensive case entry",
+      "instruction": "Spend one minute reading, three minutes drafting the case update and one minute checking it. Record the known owner, missing retention item and the time and person for the next review."
+    },
+    "taskB": {
+      "title": "Track B — Return the incomplete approval record",
+      "instruction": "Spend one minute reading, three minutes writing a short return note, and one minute checking it. Identify what is present, what remains unapproved and who can supply each missing decision."
+    },
+    "rubricTitle": "Check your written record",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track and meet both common checks and both checks for your selected track.",
+    "rubricItems": [
+      "Common: List verified information and pending information separately.",
+      "Common: Leave action and approval with the assigned authority.",
+      "Track A: Name the service owner record and Wednesday 11:00 review.",
+      "Track A: Leave retention pending with the custodian and state that the incident lead assigns the closure decision.",
+      "Track B: Name the missing asset-owner signature and the records lead’s role in assigning custody.",
+      "Track B: Return to the sponsor and keep release pending with the report owner."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Case K-4 remains open. The approved asset inventory identifies the Payroll Services owner. The evidence retention category remains pending with the records custodian. I am adding that status to the case note for the incident lead’s Wednesday 11:00 review. The incident lead assigns the closure decision. The separately listed assessment packet does not change this case status, and any retention entry should cite the custodian’s confirmation when it arrives.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Packet P-2 names the service and sponsor, while the asset-owner signature and evidence custodian are missing. Return the packet to the sponsor to request the missing decisions. The asset owner can provide the signature and the records lead assigns custody. Keep release pending with the report owner. The separate case entry only confirms the service owner’s identity, so leave both approval and the report’s distribution status explicitly open."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks",
+    "title": "Make a small portfolio of defensive security records",
+    "summary": "Choose one track. Work with invented records and public standards. Keep each artifact focused on case governance, authority, evidence handling or written reporting. These portfolios let you demonstrate judgment about paperwork without unique system identifiers or operational tasks.",
+    "tracks": [
+      {
+        "id": "casework",
+        "title": "Defensive case records",
+        "badge": "Analyst",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create a one-page asset inventory for three invented services using NIST’s Asset Management outcome category. For each service, record a business purpose, service owner and evidence owner. A reader should be able to tell which owner needs to answer a documentation question."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a case register with three synthetic records at different decision states. For each, identify one confirmed fact, one open issue and one named owner. Have a reader pick up an entry without asking you who should handle it next."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a handoff and retention memo using the NIST incident response publication’s record security and retention recommendations. Label audiences, custody and unresolved questions. Include an example where a summary can be shared with a named reader while supporting material stays restricted."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Rewrite one of your synthetic cases for two audiences. Produce the internal owner’s note and an executive status paragraph. Both versions must carry the same incident status, pending decision and next owner, without exposing restricted case detail."
+          }
+        ]
+      },
+      {
+        "id": "governance",
+        "title": "Assessment documentation",
+        "badge": "Assessment reporting",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create an approval sheet for a synthetic document review only. Reference the NIST Govern outcome on authorities and include a sponsor, owner, report recipient and expiry. Annotate two required sign-offs with the person authorized to grant each."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a document inventory from four synthetic evidence records. Include origin, date, custody and an unresolved permissions field for one record. Check that a reviewer can distinguish missing authorization from missing evidence."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft an executive summary based on your supplied records. Include one supported administrative observation, one scope limitation and one recommendation for the governance owner. Have a reader find the supporting record for each claim."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a report release checklist with approvals, allowed audiences, version and retention handling. Give it to a reader with one synthetic approval still missing. They should identify who can resolve it and why the report remains pending."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Pick a next step you can use",
+    "summary": "An open career choice, a schedule question and a decision about a particular offer call for different actions.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "If several kinds of work still appeal, use the six dimensions to name the tasks you want to explore, such as investigating a record or organizing a decision.",
+        "purposeHint": "Find an activity worth testing.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "If both security paths fit your interests, use the work-style questions to identify conditions such as interruptions, client interaction and shared schedule coverage.",
+        "purposeHint": "Choose one condition to verify in a real role.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Career Compare",
+        "description": "If your search has moved to a different security or technology role, compare that job with the one whose written responsibilities you prefer.",
+        "purposeHint": "Place a new career pair side by side.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record a decision",
+        "meta": "Career exploration worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "After an interview, capture a real example of who approves a report or case and the coverage or training question you will follow up.",
+        "purposeHint": "Write down a decision and one next action.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the two occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Information Security Analysts",
+        "href": "/en/career/jobs/information-security-analysts"
+      },
+      {
+        "label": "Penetration Testers",
+        "href": "/en/career/jobs/penetration-testers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "work",
+      "question": "What is the simplest way to tell the two jobs apart?",
+      "answer": "Ask what the job is accountable for after someone else receives its work. Analysts can continue to own a defensive register across days and shifts and make sure an unresolved item stays with a named person. Testers deliver a report connected to a defined authorization and a specific sponsor. The report can inform later defensive decisions, but those decisions have their own owners."
+    },
+    {
+      "id": "scope",
+      "question": "Does having an account or seeing a service in an inventory give someone assessment permission?",
+      "answer": "Permission comes from the authorized organization and responsible owners. An account may allow ordinary work and an inventory may record service ownership. Assessment authorization also defines what is covered and how information may be handled and shared. An incomplete approval record is a documentation gap to raise with the assigned owner."
+    },
+    {
+      "id": "small-team",
+      "question": "Can one security job combine analyst and assessment duties?",
+      "answer": "Yes, an employer can combine duties in one job. The NICE framework distinguishes a work role from a job or an occupation. Ask which years of experience and tasks the posting expects, what the schedule looks like, and how authority is kept separate when the same person moves between responsibilities. A combined title tells you far less than an example of what an employee delivered and who reviewed it."
+    },
+    {
+      "id": "compensation",
+      "question": "How should I compare two security offers in the same city?",
+      "answer": "Put guaranteed pay beside schedule premiums, signed bonus terms and any fee or expense rules. Identify what enters the employer’s leveling or pay decisions: case ownership, escalation coordination, report sign-off responsibility or management of a defined client engagement. Check whether juniors will maintain meaningful case or report ownership or spend all their time copying summaries and formatting slides. For two comparable local jobs, compare guaranteed hours, coverage burden, overtime terms, retirement and health benefits, training and renewal costs, travel, utilization targets and when payments arrive. Write down which items are guaranteed and what triggers the rest."
+    },
+    {
+      "id": "ai",
+      "question": "Can AI write incident or assessment documentation in 2026?",
+      "answer": "A workplace-authorized tool can summarize an existing case or draft a report from approved inputs. Microsoft documents incident report drafting and human review within Defender. A reviewer still needs to check asset ownership, time and evidence against the source records. A report’s scope, retention, authorization and release are decisions for the responsible people. If a summary says an approval exists, check the authoritative approval record before relying on it."
+    },
+    {
+      "id": "entry",
+      "question": "What can I put in a first security portfolio?",
+      "answer": "Show a redacted or fully invented defensive case handoff, an approval record for a document review or a report excerpt whose claims can be traced to the material you were given. Explain where permission and retention decisions are recorded and who can close each issue. A reader should be able to see the work you personally produced and the decision you intentionally left open."
+    },
+    {
+      "id": "switch",
+      "question": "Do I need an advanced certification before exploring either job?",
+      "answer": "Use the job’s actual requirements to decide. Some analyst openings ask for a bachelor’s degree, related experience or professional certification. An entry credential can provide terminology and structure, while an advanced credential can depend on qualifying experience. A short portfolio exercise and an informational interview can help establish whether the work interests you before you commit to training costs."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations, scope and employee wage rows",
+      "links": [
+        {
+          "label": "O*NET Information Security Analysts",
+          "href": "https://www.onetonline.org/link/details/15-1212.00"
+        },
+        {
+          "label": "O*NET Penetration Testers occupational overview",
+          "href": "https://www.onetonline.org/link/summary/15-1299.04"
+        },
+        {
+          "label": "BLS Information Security Analysts work and training",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm"
+        },
+        {
+          "label": "BLS May 2025 occupations index",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm"
+        },
+        {
+          "label": "Information Security Analysts national wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/15-1212.00"
+        },
+        {
+          "label": "Residual group wage percentiles displayed for Penetration Testers",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.04"
+        },
+        {
+          "label": "BLS OEWS wage coverage",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        },
+        {
+          "label": "NIST NICE work roles, jobs and occupations",
+          "href": "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center/resources/occupations-jobs-and-work"
+        }
+      ]
+    },
+    {
+      "id": "governance",
+      "title": "Governance and defensive documentation",
+      "links": [
+        {
+          "label": "NIST Cybersecurity Framework 2.0",
+          "href": "https://csrc.nist.gov/pubs/cswp/29/the-nist-cybersecurity-framework-csf-20/final"
+        },
+        {
+          "label": "NIST incident response recommendations",
+          "href": "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+        },
+        {
+          "label": "California CDT incident reporting responsibilities",
+          "href": "https://www.cdt.ca.gov/security/policy/"
+        },
+        {
+          "label": "California information security policy manual index",
+          "href": "https://www.cdt.ca.gov/policy/simm/simm-5300/"
+        },
+        {
+          "label": "Texas DIR security role responsibilities",
+          "href": "https://dir.texas.gov/texas-administrative-code-202"
+        },
+        {
+          "label": "Texas DIR security controls catalog",
+          "href": "https://dir.texas.gov/resource-library-item/security-controls-standards-catalog"
+        },
+        {
+          "label": "Texas DIR incident reporting overview",
+          "href": "https://dir.texas.gov/information-security/cybersecurity-incident-management-and-reporting"
+        }
+      ]
+    },
+    {
+      "id": "training-and-tools",
+      "title": "Credentials, training costs and reporting tools",
+      "links": [
+        {
+          "label": "ISC2 Certified in Cybersecurity",
+          "href": "https://www.isc2.org/certifications/cc"
+        },
+        {
+          "label": "ISC2 CISSP experience requirements",
+          "href": "https://www.isc2.org/certifications/cissp/cissp-experience-requirements"
+        },
+        {
+          "label": "Federal Student Aid cost and aid comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        },
+        {
+          "label": "Microsoft Defender incident report drafting and review",
+          "href": "https://learn.microsoft.com/microsoft-365/security/defender/security-copilot-m365d-create-incident-report"
+        },
+        {
+          "label": "Microsoft Defender responsible AI guidance",
+          "href": "https://learn.microsoft.com/en-us/defender-xdr/responsible-ai-copilot-defender"
+        }
+      ]
+    }
+  ]
+}

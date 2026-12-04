@@ -1,0 +1,533 @@
+{
+  "pairId": "electrical-engineers-vs-power-distributors-and-dispatchers",
+  "locale": "zh-TW",
+  "title": "電機工程師 vs 電力排程人員：歷史供電報表換完單位，哪個欄位仍待核",
+  "description": "從歷史供電統計校對單看電機工程師與電力排程人員的欄位版本、指標口徑、臺灣薪資及輪值。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "歷史供電統計校對單 T25 的匯出表用舊版單位；另一張紙卡沒有註明是預估還是實績。電機工程師要交供電報表欄名、量綱和版次的證據。電力排程人員在值班或計畫交班查統計日、資料狀態與指標口徑，請負責人覆核。若你想維護技術規格和資料對照，先看電機；若想在時限內讓值班的人讀對一筆彙總紀錄，先看電力排程。",
+    "roleA": {
+      "badgeTitle": "電機工程師",
+      "riasecLabel": "何倫 RIC",
+      "aliases": "電機工程師、電氣設計、報表或驗證工程",
+      "keywords": "欄位版本、單位、規格、驗收"
+    },
+    "roleB": {
+      "badgeTitle": "電力排程人員",
+      "riasecLabel": "何倫 RCE",
+      "aliases": "電力排程人員、電力調度及排程相關職務",
+      "keywords": "尖峰負載、備轉、統計日、值班、發布權"
+    },
+    "interviewBoundaryTitle": "面談問能決定到哪一步",
+    "interviewBoundaryQuestions": [
+      "誰維護報表定義，版本差的匯出由誰覆核或退補？",
+      "職務偏規劃、案後彙整或輪值，正式發布與交班簽核由誰負責？"
+    ],
+    "riasecBoundaryNote": "何倫可讓你比較平時的實作與規則偏好，實際是否輪值則以雇主職缺和主管說明為準。"
+  },
+  "topology": {
+    "title": "同一張校對單先定位錯在規格或口徑",
+    "summary": "工程交欄位規格的變動，排程窗口交歷史統計資料的可讀狀態。這兩份原件由各自主管覆核。",
+    "ariaLabel": "電機核單位與版次，值班核日期與類型",
+    "leftZoneTitle": "把歷史匯出接回規格",
+    "leftSteps": [
+      {
+        "title": "查核准欄位版本",
+        "detail": "先看紙面的 G7 欄位表和 G6 舊匯出，列單位、資料層級及對應狀態。"
+      },
+      {
+        "title": "保留原值與換算",
+        "detail": "數學可換算，但要分清同一資料的來源、期間和狀態。換算結果只能標在對照列。"
+      },
+      {
+        "title": "提交工程資料主管",
+        "detail": "留異版、缺時段及新版匯出的疑問。由具授權的人核更新與發布。"
+      }
+    ],
+    "centerZoneTitle": "歷史供電統計校對單 T25",
+    "upperBridge": {
+      "title": "讓值班看懂規格狀態",
+      "line1": "可在共用封面回報資料待驗。",
+      "line2": "報表實際內容受分權。"
+    },
+    "lowerBridge": {
+      "title": "讓工程知道彙整覆核狀態",
+      "line1": "列統計日和資料狀態。",
+      "line2": "不同時點不合併成一筆。"
+    },
+    "rightZoneTitle": "讓歷史彙總給下一班讀得懂",
+    "rightSteps": [
+      {
+        "title": "先辨統計範圍",
+        "detail": "看歷史發布的同一日期與彙整量。年度備用容量和每日備轉指標使用不同資料。"
+      },
+      {
+        "title": "用定義回算題面",
+        "detail": "用相同時段與單位的合成資料寫下分子與分母。要調用原數時，拿來源表找欄位。"
+      },
+      {
+        "title": "提交值班資料主管",
+        "detail": "在草稿留預估或實績、解讀條件與待查資料。正式發布或現場值班責任依授權。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "問的是工作分工，不是設備怎麼操作",
+    "summary": "公司組織可能將工程、規劃、輪值或報表集中同組；問日常要交的紙面或資料成品。",
+    "roleAColumn": "電機工程師",
+    "roleBColumn": "電力排程人員",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "主要交付",
+        "roleA": "報表規格及版本證據、單位字典、驗收台帳與差異清單。",
+        "roleB": "期間、彙整口徑、待核資料和歷史交班備忘。正式決策依內部授權。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "讀表先看",
+        "roleA": "確定匯出和核准欄位是否同版本，時段、來源與單位能否重查。",
+        "roleB": "區分年度和日期、預估和實績，以及合成材料能證明的範圍。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "使用工具",
+        "roleA": "版本追蹤、文件管理及報表字典，可追規格從起草到核准供誰使用。",
+        "roleB": "公開彙總統計、管理範本和試算表，核日期、欄位和完成覆核的標記。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "核定角色",
+        "roleA": "工程資料主管或設計覆核人核規格，資料發布仍看另行授權。",
+        "roleB": "值班資料主管核交班摘要，輪值、對外發布與實際運轉工作分配由雇主按內規。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "日常代價",
+        "roleA": "同一張報表有多個版次，業務窗口未必能等你拿到完整來源。",
+        "roleB": "可能依場域輪班，交班時資訊不全也要保留未知、寫出接手人及下一次核對。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "入行時問",
+        "roleA": "更重規格追蹤、電機專業與工程文件，資料流轉涉及特定權限。",
+        "roleB": "看職缺是否需要電力背景、內部訓練、值班與授權，月曆排程或資料整理工作另分。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "可展示文件",
+        "roleA": "報表兩版欄位的小樣，展示如何查單位、缺值和引用，不需要業主資料。",
+        "roleB": "使用歷史公開欄位和假值寫彙總備忘，當面說出同日、欄位狀態與核定責任。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "班表與責任",
+        "roleA": "問例行核對能否在通常工時完成，異常需不需要夜間待命，由誰接。",
+        "roleB": "問輪值核定、代班、休息及交班備份，是否有固定津貼以及條件給付。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "歷史查核時發現舊單位與新狀態空白",
+    "summary": "只看歷史彙總紙卡，不涉及實際電網與設施。T25 分工程附件和排程附件，保留原表。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "共同封面九時四十分校對，資料狀態待核。",
+    "triggerCaveat": "全部數值皆為合成，可作紙面換算。不能讀另一軌附件，也不涉及現在供需或實際排程安排。",
+    "rows": [
+      {
+        "stage": "規格先核",
+        "roleLabel": "電機工程師",
+        "tone": "roleA",
+        "verifiedFacts": "G7 寫 MW；G6 匯出表頭 kW，有 20,000 kW。",
+        "openGaps": "G7 匯出與 G6 這筆的時段未給。",
+        "actionAndApproval": "交工程資料主管核新版及來源。"
+      },
+      {
+        "stage": "口徑先核",
+        "roleLabel": "電力排程人員",
+        "tone": "roleB",
+        "verifiedFacts": "歷史 D1 淨尖峰能力 120 MW、尖峰負載 100 MW；D2 未提供數值。",
+        "openGaps": "D2 不知是預估或實績。",
+        "actionAndApproval": "交值班資料主管覆核彙總，保持待核。"
+      },
+      {
+        "stage": "結束校對",
+        "roleLabel": "兩位主管",
+        "tone": "roleB",
+        "verifiedFacts": "共同封面保留原校對時點。",
+        "openGaps": "發布者、核定完成時點未給。",
+        "actionAndApproval": "依授權分別查原表，不改原件或正式發布。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "讀者回查前應能找到",
+    "recoveryAcceptanceCriteria": "舊版與新版欄位都可回到原證。比率可回到合成分子與分母。維持資料原狀與發布權限。",
+    "defenseLayerNote": "只將換算和查核過程放進紙面作品，不代入尚未核定的資料。"
+  },
+  "payAndCerts": {
+    "title": "電力供應業的電機寬組與排程缺口",
+    "summary": "這一組要分電力供應業、一般工程與運轉排程。把統計口徑和實際聘用條件分開讀。",
+    "salaryHeading": "全體與電力供應業子欄",
+    "salaryBody": "勞動部 114 年職類別薪資調查。表 3 工業及服務業全體的電機、電子工程師有 143,816 人，114 年 7 月平均經常性薪資 75,649 元，113 年全年平均薪資所得 140.6 萬元，均為新臺幣。表 6 電力供應業子欄同職類有 4,396 人，同期間與單位的兩項平均為 64,172 元和 111.6 萬元。人數與月均是 114 年 7 月底在職的全時受僱員工，年均是 113 年全年均在職的全時受僱員工。全年薪資所得含本薪、符合口徑的績效、年終獎金及津貼，排除加班費與免稅額度內的伙食津貼。政府機關、小學以上各級公私校、兼職及自營不在調查內。公務機關、學校與承攬雇用各看資格、定級和薪酬條件。運輸事務所列調度與電力排程職不是同一職類。沒有單一電力排程及單獨電機數字，無法推算同城精確薪差。\n\n電機若有外勤覆核或報表支援，問時間、實際場地和認列條件。排程如需輪值，問培訓期間、交班和代班是否有固定津貼，夜間或節日才領的給付清楚列出。也可問不同值班負責階段的升等機制，別用平均報酬直接猜。\n\n同城、同雇用、同職等、同工時，先用固定月薪 × 保證月數＋全年固定津貼算保底年額，再除以全年約定工時比較。夜班交通、跨班代班及待命另列。將條件獎金、輪值與其他額外報酬分別看，確認試用、訓練期與合約類型。若職缺寫帶薪訓練，問從何時適用正式職等，訓練未通過能轉任哪些職務，晚班交通或代班如何列入總工作時間。公營事業、長期承攬和一般民營公司所列給付可能採不同分類，應請雇主提供相同期間的固定及條件待遇。若職務僅做登打或轉寄資訊，問能否承擔資料覆核或工程規格。",
+    "certs": [
+      {
+        "name": "電機工程職缺與特定法定角色",
+        "officialScope": "一般電機工程師依職缺任用。《電業法》及《用電場所及專任電氣技術人員管理規則》規定，裝有電力設備的受電場所，特高壓應置高級電氣技術人員，高壓應置中級。裝有電力設備、低壓受電且契約容量達 50 瓩的工廠、礦場或供公眾使用建築物置初級。依法也可委託合格用電設備檢驗維護業，並向地方主管機關辦理登記。",
+        "workplaceBoundary": "高級可憑電機技師資格或規則所列甲級技術士，中級可憑甲種電匠、所列乙級技術士或高級資格，初級可憑乙種電匠、所列丙級技術士或上級資格。依《電業法》及《電業設備及用戶用電設備工程設計及監造範圍認定標準》，主管機關所定範圍的設計及監造由依法登記執業的電機技師或相關專業技師辦理。所定範圍外由電機技師或電器承裝業辦理。工程若僅供該政府機關或公營事業機構自用，可由該機關或機構內依法領有電機技師或相關專業技師證書的人員辦理設計及監造。考試資格、執業及內部驗收各有要求。",
+        "verificationTips": "面談核需負責正式文件、設計資料或校對，別只讀職稱。用一頁歷史合成報表說明差異。",
+        "officialLinks": [
+          {
+            "label": "電業法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030011"
+          },
+          {
+            "label": "用電場所及專任電氣技術人員管理規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130071"
+          },
+          {
+            "label": "電業設備及用戶用電設備工程設計及監造範圍認定標準",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130020"
+          },
+          {
+            "label": "考選部技師考試規則修正附件",
+            "href": "https://wwwc.moex.gov.tw/main/controls/wHandEditorExtend_File.ashx?Fun=Menu&file_id=1664&item_id=235&menu_id=235#page=11"
+          }
+        ]
+      },
+      {
+        "name": "排程任用、報表與正式職權",
+        "officialScope": "台電公開分工資料把調度和長期規劃分給不同單位；日備轉及歷年備用資料的發布口徑有別。一般排程職是否輪值及要求的知識依雇主職缺。",
+        "workplaceBoundary": "資料閱讀、交班訓練與操作授權不同。應徵閱讀公開歷史指標，真正值班和對外發布另經訓練與任用。",
+        "verificationTips": "問內部訓練、交班核定、實習期間待遇及哪些部分能先以歷史資料理解。",
+        "officialLinks": [
+          {
+            "label": "台電近三年每日尖峰備轉容量率",
+            "href": "https://data.gov.tw/dataset/24945"
+          },
+          {
+            "label": "台電歷年尖峰負載及備用容量率",
+            "href": "https://data.gov.tw/dataset/8307"
+          },
+          {
+            "label": "台電公開供電分工",
+            "href": "https://service.taipower.com.tw/nbmi/downloads/file_info/20260120161627.pdf#page=9"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面試用歷史資料問三件事",
+    "interviewChecklistQuestions": [
+      {
+        "label": "交班權責",
+        "question": "收到數值但無期間，下一班應交給誰核？"
+      },
+      {
+        "label": "資料欄位",
+        "question": "誰核輸出的欄位改版，工程有沒有覆核責任？"
+      },
+      {
+        "label": "待遇與排班",
+        "question": "職務是否輪值，固定津貼與有條件給付如何分列？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "選你希望每天追的證據",
+    "summary": "從文件和班表各挑一條，確認對方能說清楚。",
+    "skillsHeading": "想累積的技能",
+    "skillsOptions": [
+      {
+        "id": "version",
+        "track": "roleA",
+        "label": "會做報表規格追溯",
+        "summary": "把規格、舊匯出、原值和單位列成來源索引，保留日期與核定人。",
+        "interviewQuestions": [
+          "字典由誰管理，改版時能查舊欄及生效日嗎？"
+        ]
+      },
+      {
+        "id": "quantity",
+        "track": "roleA",
+        "label": "能正確保留量綱",
+        "summary": "會以不同欄記原值及換算，不把同單位視同同時段。",
+        "interviewQuestions": [
+          "同一資料跨年或跨制度時，誰核是否可比？"
+        ]
+      },
+      {
+        "id": "shift",
+        "track": "roleB",
+        "label": "會整理可重查的交班",
+        "summary": "兩班人都看得出統計日、數字、資料狀態與何人覆核。",
+        "interviewQuestions": [
+          "接手人能讀到歷史資料的哪些部分？"
+        ]
+      },
+      {
+        "id": "indicator",
+        "track": "roleB",
+        "label": "分清指標和決策",
+        "summary": "可說明是日尖峰備轉或年備用，和是否可正式發布是各自權責。",
+        "interviewQuestions": [
+          "上手時用哪些公開欄目做培訓？"
+        ]
+      }
+    ],
+    "conditionsHeading": "能長期接受的條件",
+    "conditionsOptions": [
+      {
+        "id": "record",
+        "track": "roleA",
+        "label": "願意查歷史錯欄與責任",
+        "summary": "工程資料變動要仔細比，且保留考核需要的可重查證明。",
+        "interviewQuestions": [
+          "若同事拿錯原表，會要求返工還是能按規定補件？"
+        ]
+      },
+      {
+        "id": "meeting",
+        "track": "roleA",
+        "label": "可跟業務和驗收主管協調",
+        "summary": "同一紙卡不同版本容易誤解，會議要說清哪份何時可用。",
+        "interviewQuestions": [
+          "責任在哪個時間點轉移？"
+        ]
+      },
+      {
+        "id": "life",
+        "track": "roleB",
+        "label": "能接受雇主的實際班表",
+        "summary": "有些工作是表定辦公，有些涉及值班。先問是否需要臨時補位。",
+        "interviewQuestions": [
+          "班別、代班和補休能否提早查？"
+        ]
+      },
+      {
+        "id": "care",
+        "track": "roleB",
+        "label": "比即刻回報更重證據",
+        "summary": "用帶有缺口的摘要告知主管，讓下一個人不用猜。",
+        "interviewQuestions": [
+          "未取得的資料有何待核標示及再次覆核時間？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "可否看一個省去真實位置及即時數字的交班樣式？",
+      "需要新人核口徑或設計欄位，還是只整理曾發布資料？"
+    ],
+    "crossTrackNote": "若同一職缺兼任工程與排班，先釐清法定角色、內部覆核以及輪值安排。",
+    "offlinePrintHint": "拿 T25 的假資料一頁與簡短面試問題，不使用任何現場數據或未公開公告。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜兩次紙上算式能替哪一欄註記",
+    "summary": "任選一軌。用歷史供電統計校對單 T25 的共同封面及本軌附件，九時四十分校對。只用以下合成歷史值，不作任何調度或發布。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "台電近三年每日尖峰備轉容量率",
+        "href": "https://data.gov.tw/dataset/24945"
+      },
+      {
+        "label": "台電歷年尖峰負載及備用容量率",
+        "href": "https://data.gov.tw/dataset/8307"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "台電資料原頁區分每日備轉與年度備用，題內只用每日的定義：備轉容量為同日淨尖峰能力減尖峰負載；容量率是備轉容量除以尖峰負載再乘百分之百。一 MW 為一千 kW。\n\nA 附件 G7 欄位規格已核，以 MW 表示；G6 匯出表頭 kW，原值 20,000 kW。沒有 G7 匯出，也未給這列的時段。\n\nB 附件同一歷史日 D1 題給淨尖峰能力 120 MW、尖峰負載 100 MW。D2 未給數值，且不知是預估或實績。各軌只查自己的草稿，由指定主管核。",
+    "taskA": {
+      "title": "交舊匯出對照",
+      "instruction": "算舊值以 MW 怎樣寫，保留缺新版、時段及核准，交工程資料主管。"
+    },
+    "taskB": {
+      "title": "交每日彙總草稿",
+      "instruction": "算 D1 的備轉和比例，明示 D2 未給的資料，交值班資料主管。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：寫 T25、九時四十分及專屬附件。",
+      "共用：保留原檔與待核，無正式公告。",
+      "A軌：寫 G6 原值及換成 20 MW，G7 已核 MW。",
+      "A軌：G7 匯出和舊值時段未給，交工程資料主管。",
+      "B軌：D1 差 20 MW，20 除 100 等於 20%。",
+      "B軌：D2 無數值且預估或實績未知，交值班資料主管。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "T25 九時四十分校對，只讀工程附件。G7 核准單位為 MW，G6 匯出原列為 20,000 kW，紙上可換為 20 MW。沒有 G7 的匯出，也未提供舊列時段，不能把這筆當成新表實績。保留原值、版次與缺欄，交工程資料主管核，原檔與待核狀態不變，不正式發布，待查原列的日期與覆核來源。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "T25 九時四十分只讀排程附件。D1 的淨尖峰能力 120 MW 減尖峰負載 100 MW 得 20 MW，用 20 除以 100 再轉百分比是 20%。另留 D2 無數值及預估或實績未知，不和 D1 合併。我把來源和紙面算式交值班資料主管覆核，原資料與待核狀態保留，沒有正式發布。待補項交下一班讀。"
+  },
+  "tools": {
+    "title": "從兩張歷史校對稿找職涯方向",
+    "summary": "先選你願意每天覆核的一種文件，帶著班表問題讀下一份職缺。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "看自己的工作活動",
+        "description": "用何倫區分較喜歡設計、實作或依表判讀。",
+        "purposeHint": "興趣可當初步篩選，問雇主具體工作。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "比較工作節奏",
+        "description": "把輪值、文件追蹤、期限、現場支援列成面談問題。",
+        "purposeHint": "目前作答頁與完整興趣報告範例使用簡體中文。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "再看相近一對工作",
+        "description": "可探索偏設備工程、資料驗收或電力工作。",
+        "purposeHint": "留相同的工時和授權條件。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "保存你整理的紙卡",
+        "description": "把原單位、日期、狀態和主管覆核問題寫進工作表。",
+        "purposeHint": "使用合成記錄練一次交班。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "電機工程師職業檔案",
+        "href": "/zh-TW/career/jobs/electrical-engineers"
+      },
+      {
+        "label": "電力排程人員職業檔案",
+        "href": "/zh-TW/career/jobs/power-distributors-and-dispatchers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "什麼時候可以把歷史匯出當核准版？",
+      "answer": "查版次、資料口徑與實際覆核狀態。單位換算只幫助閱讀，欠新版或未給時點的列仍待核。"
+    },
+    {
+      "id": "faq-2",
+      "question": "日備轉和年備用容量率有什麼差？",
+      "answer": "台電每日公開統計採同日系統瞬時尖峰負載為分母，年度備用容量另有資料集。使用時寫清期間和原頁欄位。本文只比較歷史與合成紙卡。"
+    },
+    {
+      "id": "faq-3",
+      "question": "2026 年 AI 可以直接發交班結果嗎？",
+      "answer": "可協助列欄位變更、校對單位、整理歷史草稿。人要核來源、期間、數字與資料狀態。由有授權的人處理正式交班與發布。"
+    },
+    {
+      "id": "faq-4",
+      "question": "電機和電力排程怎麼談薪？",
+      "answer": "先問保底月薪、發幾個月、固定津貼和條件給付。查職等、定級和試用後調薪。再看工作是否主要只手抄表格、登打欄位或轉寄訊息。依同城、同雇用、同職等及同工時比較。"
+    },
+    {
+      "id": "faq-5",
+      "question": "看這個職缺就一定要輪班嗎？",
+      "answer": "看雇主的職務及班表。規劃、資料覆核和經授權值班可能有不同人負責，面談可要求雇主說明訓練、代理及支援。"
+    },
+    {
+      "id": "faq-6",
+      "question": "年度與每日彙總可以放同一張投影片嗎？",
+      "answer": "可以各標成獨立資料列，寫明年度或日期、原頁欄位與單位，先確認看到的是歷史實績或預估。台電年度公開原頁還註明自民國一百一十一年起以夜間備用容量率呈現，跨年比較須保留這條定義。不要把年度條件套到每日資料，或拿結果推測現場是否需要調度。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "薪資原表",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部完整調查表 3 全體",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部表 6 電力供應業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=85"
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "電機任用與相關規定",
+      "links": [
+        {
+          "label": "電業法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030011"
+        },
+        {
+          "label": "用電場所及專任電氣技術人員管理規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130071"
+        },
+        {
+          "label": "考選部技師考試規則修正附件",
+          "href": "https://wwwc.moex.gov.tw/main/controls/wHandEditorExtend_File.ashx?Fun=Menu&file_id=1664&item_id=235&menu_id=235#page=11"
+        },
+        {
+          "label": "電業設備及用戶用電設備工程設計及監造範圍認定標準",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130020"
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "title": "臺灣公開歷史統計與台電分工",
+      "links": [
+        {
+          "label": "台電近三年每日尖峰備轉容量率",
+          "href": "https://data.gov.tw/dataset/24945"
+        },
+        {
+          "label": "台電歷年尖峰負載及備用容量率",
+          "href": "https://data.gov.tw/dataset/8307"
+        },
+        {
+          "label": "台電公開供電分工",
+          "href": "https://service.taipower.com.tw/nbmi/downloads/file_info/20260120161627.pdf#page=9"
+        }
+      ]
+    }
+  ]
+}

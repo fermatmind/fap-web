@@ -1,0 +1,531 @@
+{
+  "pairId": "customs-brokers-vs-transportation-storage-and-distribution-managers",
+  "locale": "en",
+  "title": "Customs Broker vs. Transportation, Storage, and Distribution Manager: Is the Shipment Ready to Move?",
+  "shortTitle": "Customs Broker vs. Transportation, Storage, and Distribution Manager",
+  "description": "Compare U.S. customs brokerage and distribution management through shipment status, dock planning, authority, national wages, and a five-minute paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A shipment is due at your warehouse this afternoon, but the carrier cannot confirm it is available. One worker checks the customs record and explains what the agency status establishes. Another decides how to use the dock and crew while the shipment is still uncertain. Choose customs brokerage if you want to examine import evidence and own a precise status handoff under the federal framework. Choose transportation, storage, and distribution management if you want to coordinate people, vehicles, inventory and facilities when the plan changes in real time.",
+    "roleA": {
+      "badgeTitle": "Customs Broker",
+      "riasecLabel": "Holland CER",
+      "aliases": "Customs Broker or Licensed Customs Broker when licensure is verified",
+      "keywords": "ACE, customs release, shipment status, responsible supervision"
+    },
+    "roleB": {
+      "badgeTitle": "Transportation, Storage, and Distribution Manager",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Distribution Center Manager or Warehouse Manager for a site-focused role",
+      "keywords": "Terminal availability, appointment window, WMS, TMS, dock capacity"
+    },
+    "interviewBoundaryTitle": "Find out which of the two decisions the job owns",
+    "interviewBoundaryQuestions": [
+      "Who checks the underlying agency status and who signs off on a brokerage exception before it goes back to a client?",
+      "If a shipment clears one check but misses the appointment window, who can reallocate dock capacity and approve a new operational plan?"
+    ],
+    "riasecBoundaryNote": "Holland CER and ECR describe interests in work activities. They do not measure qualifications, import accuracy, resource planning skill, licensing eligibility or authority to decide on a shipment."
+  },
+  "topology": {
+    "title": "Read the shipment status through three separate gates",
+    "summary": "A customs record describes the agency side. Terminal or carrier availability and a warehouse appointment are separate operational facts. A distribution team can protect capacity while waiting. A handoff should preserve the timestamp and identify which source can confirm the remaining condition.",
+    "ariaLabel": "Three brokerage status steps linked to three distribution planning steps by a shipment reference and a new status",
+    "leftZoneTitle": "Customs status and evidence",
+    "centerZoneTitle": "One identified shipment",
+    "rightZoneTitle": "Dock, people and space",
+    "upperBridge": {
+      "title": "Send the verified status",
+      "line1": "Brokerage identifies the matched shipment and timestamped agency state.",
+      "line2": "Distribution records that state alongside the physical and scheduling checks."
+    },
+    "lowerBridge": {
+      "title": "Ask for the next status check",
+      "line1": "Distribution identifies when a missed slot changes the plan.",
+      "line2": "Brokerage reports new evidence and its source when available."
+    },
+    "leftSteps": [
+      {
+        "title": "Match the reference",
+        "detail": "Confirm which shipment and record the status describes before repeating a message from a dashboard or client."
+      },
+      {
+        "title": "Identify the source and boundary",
+        "detail": "Separate the agency status from commercial availability. Have the responsible reviewer confirm unclear or conflicting evidence under the brokerage's assigned process."
+      },
+      {
+        "title": "Record and hand off the verified state",
+        "detail": "Give the shipment reference, status, time and unresolved item. Update the record when newer source evidence warrants a change."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Read the operational commitments",
+        "detail": "Check current terminal availability and appointment window, along with equipment, dock capacity and staffing."
+      },
+      {
+        "title": "Prepare a plan for each state",
+        "detail": "Reserve capacity if the evidence supports it. Keep an alternative ready if the move remains unconfirmed or the arrival cannot be handled."
+      },
+      {
+        "title": "Confirm the next operational decision",
+        "detail": "Put the approved change into the plan and tell the worker who executes it. Record any check that remains pending and who will revisit it."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare trade evidence with an operation that has to keep moving",
+    "summary": "Brokerage can sit within a logistics firm or operate as a separate service. Distribution management can emphasize a vehicle network, a warehouse or a combined supply operation. Pick the job whose decisions you want to make on a difficult day, when source records change and somebody still needs a practical plan.",
+    "roleAColumn": "Customs broker",
+    "roleBColumn": "Transportation, storage, and distribution manager",
+    "expandButtonLabel": "Show 3 more rows: entry routes, quality measures, advancement",
+    "collapseButtonLabel": "Hide 3 rows: entry routes, quality measures, advancement",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core deliverable",
+        "roleA": "Produce an auditable customs-status or evidence handoff. Match the status to the shipment, explain what came from the agency, and show the open item and responsible reviewer. A client can use this to plan even if the reviewer has no reliable estimate for the next official decision.",
+        "roleB": "Produce a receiving, storage or dispatch plan that the shift can execute. Specify which crew, door, equipment and space will be available and which constraints still need confirmation. If the import cannot be received as planned, explain what you can safely reassign and how the next shift will know.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "Use authorized ACE information, shipment references, records of client authority and the brokerage's review notes. Status observations should have a source and a time. If two systems show different updates, a good record makes clear which message was seen and which authoritative detail remains to be reconciled.",
+        "roleB": "Use a warehouse management system (WMS) for receiving and inventory, a transportation management system (TMS) for movement planning, and an appointment board or labor schedule for the warehouse. An availability flag should be read alongside terminal and carrier confirmation, rather than inferred from an arrival estimate.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Approval and decision ownership",
+        "roleA": "CBP issues or changes the official customs status. A broker may review available evidence and work within licensing, permit, client authority and supervision requirements. Licensure or a verified government message cannot establish whether the warehouse has labor or a valid appointment for that shipment.",
+        "roleB": "Distribution leaders control the operation within assigned authority. They may schedule people, rebalance docks or arrange alternatives under site procedures. Clear customs status goes into their plan as evidence, but neither a dispatch screen nor a staffing decision overrides a customs status or creates terminal availability.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and work cycles",
+        "roleA": "Brokerage can support different transport modes, client types or commodities. The work might focus on entry evidence, account exceptions or supervisory review. Mode and account scope can affect the timing of updates. Ask how the brokerage hands off work after hours and who reviews status conflicts.",
+        "roleB": "Warehouse managers coordinate inbound, outbound, storage and inventory. Transportation managers may oversee vehicles, dispatch or network operations. California's Warehouse Manager I examination bulletin illustrates one public warehouse role, and New York's stores and mail operations classification shows another way public employers split oversight.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and reasons to walk away",
+        "roleA": "The strain can come from exact records and questions that cannot be closed on the caller's deadline. Check time zones, coverage and how the company supports employees who handle conflicting evidence. Desk work can involve long blocks at a screen followed by several urgent updates.",
+        "roleB": "The strain can come from floor presence, limited staffing, overnight coverage and immediate disruptions. BLS describes hours that may include nights, weekends, holidays or on-call periods. Ask for the real shift rotation, who owns escalation when you are off and how the site covers absences.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry routes",
+        "roleA": "An entry or brokerage support position can develop document skills within assigned supervision. The federal broker examination, license and permit address different levels of responsibility. Ask what sort of review and feedback you can get while learning and which milestones the employer pays for.",
+        "roleB": "BLS describes related experience as central to entering this management occupation. Dispatch, inventory or warehouse supervision can build relevant skills before managing a site or budget. A state class may set its own experience conditions. Compare actual authority, site size and coaching instead of treating every manager title as equivalent.",
+        "defaultVisible": false
+      },
+      {
+        "id": "quality",
+        "dimension": "Quality measures",
+        "roleA": "A useful status record can be replayed from the cited source, timestamp and shipment reference. Watch for a quality process that feeds discrepancies back to the person who logged them. Processing volume alone leaves open whether the work produces accurate and durable handoffs.",
+        "roleB": "A good plan can show why a dock slot went unused, which work moved into the gap and whether a new appointment still fits authorized hours and capacity. Look for a balance between speed, safe conditions, inventory accuracy and service reliability when reviewing a performance scorecard.",
+        "defaultVisible": false
+      },
+      {
+        "id": "advancement",
+        "dimension": "Advancement",
+        "roleA": "Career moves can add complex client accounts, technical exception review or licensed oversight. Confirm how the employer distinguishes experience, individual license status and supervision of a permitted activity. A switch to a new job title may otherwise leave the actual evidence work unchanged.",
+        "roleB": "Career moves can expand from one shift or warehouse to several departments, sites or transport modes. The scope may add budget, safety, staffing and customer commitments. A promotion with frequent on-call coverage changes both pay and working conditions, so read what the new role controls.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A late shipment loses its dock window even after a customs update",
+    "summary": "In a mock inbound operation, an agency update appears before a booked receiving slot. The terminal does not confirm physical availability before the scheduling cutoff. The brokerage team reports what has changed. The site team makes a separate capacity decision with that knowledge.",
+    "triggerLabel": "At the scheduling cutoff: ",
+    "triggerBody": "The broker sees a current released status for the matching shipment. The carrier has no confirmed availability, and the warehouse must give up an unused appointment before the next shift arrives.",
+    "triggerCaveat": "The statuses and authority here are simulated. Employers, carriers, terminals and government systems have their own processes and constraints.",
+    "rows": [
+      {
+        "stage": "Record the verified agency state",
+        "roleLabel": "Brokerage",
+        "tone": "roleA",
+        "verifiedFacts": "The authorized source shows released for this shipment at a stated time. The matching reference distinguishes it from an update about a different load.",
+        "openGaps": "Terminal availability, appointment status and travel time are not established by the customs record.",
+        "actionAndApproval": "Have the designated licensed reviewer check the evidence under the mock workflow, then issue the approved status handoff with its source and timestamp. Leave the unconfirmed physical status with the designated operational contact."
+      },
+      {
+        "stage": "Protect warehouse capacity",
+        "roleLabel": "Distribution operations",
+        "tone": "roleB",
+        "verifiedFacts": "A warehouse appointment exists and there is an approaching cutoff. The terminal has not confirmed availability for the load.",
+        "openGaps": "A feasible revised appointment needs updated terminal availability and a current receiving plan. Labor and space can change between shifts.",
+        "actionAndApproval": "Send the alternative capacity plan to the duty manager. After approval the designated dispatcher removes the shipment from the active arrival plan, reassigns the receiving door to the local job and records the approved changes. Rebook once current status, availability, slot and staging capacity are confirmed."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Confirm each condition against its own source",
+    "recoveryAcceptanceCriteria": "The broker handoff shows the current shipment match and government status. The terminal or carrier confirms availability. The site owner can point to a valid appointment and sufficient receiving capacity. If any of those are unknown, maintain the alternate plan and keep the pending check visible to the next shift.",
+    "defenseLayerNote": "Mark a government status, carrier confirmation and warehouse authorization in separate fields. A reader should be able to trace why the shipment was moved to a later plan without reading a guessed arrival time as approval."
+  },
+  "payAndCerts": {
+    "title": "Compare pay by role scope and the cost of entry",
+    "summary": "An employee brokerage role, an individually licensed job and a distribution management job sit on different responsibility ladders. Compare the actual work with the broad category data before setting an expected salary.",
+    "salaryHeading": "Reported wages and the economics of each path",
+    "salaryBody": "The U.S. Compliance Officers 75th percentile of $109,010 is above the Transportation, Storage, and Distribution Managers median of $107,230, while the manager 75th percentile of $146,770 is above even the proxy 90th percentile of $133,720. May 2025 BLS OEWS national annual 10th, 25th, 50th, 75th and 90th percentiles were $48,220, $61,280, $80,730, $109,010 and $133,720 for Compliance Officers (13-1041). For Transportation, Storage, and Distribution Managers (11-3071) they were $65,120, $82,440, $107,230, $146,770 and $194,900. California medians were $96,980 and $123,780. New York medians were $90,080 and $127,180. The O*NET Customs Brokers wage page displays the broader Compliance Officers series. The manager series is a detailed category. Same period and annual units support describing the overlap. They cannot establish a broker-specific earnings gap. OEWS covers straight-time gross wages of covered employees and excludes overtime premiums and employer benefit costs. Business-owner income and the value of occasional shift premiums require a separate estimate.\n\nEmployee brokerage pay may be hourly or salaried. Confirm how employer-paid training, case coverage and any incentive are treated. A distribution manager offer may use base salary plus a performance plan, or a separate arrangement for schedule or on-call coverage. Compare the written terms and the actual grading criteria. The brokerage may distinguish license status, client portfolio or permit supervision. The operation may distinguish the number of shifts, facilities or people and the budget or service decisions controlled. None of these dimensions establishes a pay premium without the employer's structure.\n\nCompare two roles in the same city and at the same responsibility level. Write down paid hours, on-call periods, travel, benefits and any role-specific costs. For brokerage, place exam and application costs and paid support experience on a realistic calendar. For distribution, compare earning as a dispatcher or supervisor with any optional program's net tuition, borrowing and time away from work. Keep eligibility and graduation dates distinct from expected appointment dates. At year five, sum guaranteed cash net of the entry expenses and build a separate scenario for higher responsibility. Compare stated promotion criteria and the additional hours before using any possible future salary to justify the cost of training.",
+    "certs": [
+      {
+        "name": "Federal license and national permit",
+        "officialScope": "CBP and Part 111 distinguish individual or organizational licensure from the national permit and the responsible supervision and control of work under it.",
+        "workplaceBoundary": "Assigned brokerage support, individually licensed work and oversight under a permit can be different jobs. Authorization to work for a client does not arise from a shipment record alone.",
+        "verificationTips": "Verify which licensed entity holds the permit, what the company assigns this employee and who oversees the activity.",
+        "officialLinks": [
+          {
+            "label": "CBP national permit requirements",
+            "href": "https://www.help.cbp.gov/s/article/Article-1063?language=en_US"
+          }
+        ]
+      },
+      {
+        "name": "Public warehouse appointment standards",
+        "officialScope": "California's Warehouse Manager I bulletin describes relevant storage and supervisory experience. New York's Stores and Mail Operations Supervisor standard describes a particular classification's duties.",
+        "workplaceBoundary": "Both are examples of public hiring or classification, with requirements tied to the position. Public appointment and assigned operating authority do not supply a customs license or release decision.",
+        "verificationTips": "Read current hiring requirements for the particular employer and identify the authority of the person managing schedules and safety decisions.",
+        "officialLinks": [
+          {
+            "label": "California CalCareers Warehouse Manager I bulletin",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=2922"
+          },
+          {
+            "label": "New York Civil Service Stores and Mail Operations Supervisor",
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=2581500F"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Find the actual operating limits of each role",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Brokerage review",
+        "question": "Who confirms a shipment status before the brokerage communicates it, and what records can this position review independently?"
+      },
+      {
+        "label": "Network versus site scope",
+        "question": "When a truck misses its window, what can this manager change, and what requires someone else's approval?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the work you can do from the disruption you want to handle",
+    "summary": "Use a sample to prove the skills. Ask about working hours, staffing and escalation coverage to test the job conditions.",
+    "skillsHeading": "Skills to demonstrate",
+    "conditionsHeading": "Conditions to verify",
+    "crossTrackNote": "Being good at reading a shipment record says little about how you feel about managing an understaffed evening shift. Compare both dimensions.",
+    "offlinePrintHint": "Copy one question from each group along with a sample from the paper exercise.",
+    "skillsOptions": [
+      {
+        "id": "evidence",
+        "track": "roleA",
+        "label": "Write a time-stamped status statement",
+        "summary": "Include the shipment reference, original source and the condition you cannot infer.",
+        "interviewQuestions": [
+          "Which source is decisive when a tracker and an agency record differ?"
+        ]
+      },
+      {
+        "id": "capacity",
+        "track": "roleB",
+        "label": "Build a feasible alternative plan",
+        "summary": "Use capacity, availability and assignment limits to keep the receiving plan usable.",
+        "interviewQuestions": [
+          "What is the decision process when two teams need the same dock?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Carry a missing condition to the next shift",
+        "summary": "Choose the responsible owner, give an update time and state what evidence will settle the issue.",
+        "interviewQuestions": [
+          "What information must be in the shift log before an issue can be handed off?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "workload",
+        "track": "roleA",
+        "label": "Handle document work under timing pressure",
+        "summary": "Check review time, coverage hours and what happens when an official response is pending.",
+        "interviewQuestions": [
+          "Who responds to a new client status question when the assigned reviewer is unavailable?"
+        ]
+      },
+      {
+        "id": "floor",
+        "track": "roleB",
+        "label": "Be present during disruptions",
+        "summary": "Consider floor time, overnight coverage and real responsibility for staffing and safe operation.",
+        "interviewQuestions": [
+          "How many shifts and sites will I cover, and who backs up the duty manager?"
+        ]
+      },
+      {
+        "id": "entry",
+        "label": "Review the paid learning route",
+        "summary": "Compare how experience, onboarding, examination costs and promotion criteria fit your timeline.",
+        "interviewQuestions": [
+          "Which assignments build readiness for more responsibility here?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can I see a redacted example of a status or shift handoff the team considers complete?",
+      "What decision is a person in this level expected to own after the first ninety days?"
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes to distinguish a release from a receiving plan",
+    "summary": "Pick one track and write a handoff on paper. The mock status card contains every fact you need. No live shipment, filing, portal, carrier contact or movement is involved.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public work references: ",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "CBP Automated Commercial Environment overview, including cargo release",
+        "href": "https://www.help.cbp.gov/s/article/Article-1825"
+      },
+      {
+        "label": "California Warehouse Manager I, examination and duties",
+        "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=2922"
+      }
+    ],
+    "factSummaryHeading": "Offline shipment card: ",
+    "factSummary": "At 12:40 the mock agency record shows Released for shipment R8. At the 13:00 planning cutoff, terminal availability for R8 is still unconfirmed. Its warehouse window is 14:00–14:30. R8 has 12 pallets, and the door's available staging capacity is 10 pallets. No second staging area is confirmed.\n\nUnder the simulation, the brokerage analyst prepares the status note and the designated licensed reviewer approves it before it is sent. The terminal owns its availability information. The duty manager can approve removing R8 from the active schedule and reserving the door for local work. The designated dispatcher executes the approved scheduling change. A new booking requires current customs status, confirmed terminal availability, a valid slot and sufficient staging capacity.",
+    "factSummarySegments": [
+      {
+        "text": "At 12:40 the mock agency record shows Released for shipment R8. At the 13:00 planning cutoff, terminal availability for R8 is still unconfirmed. Its warehouse window is 14:00–14:30. R8 has 12 pallets, and the door's available staging capacity is 10 pallets. No second staging area is confirmed.\n\nUnder the simulation, the brokerage analyst prepares the status note and the designated licensed reviewer approves it before it is sent. The terminal owns its availability information. The duty manager can approve removing R8 from the active schedule and reserving the door for local work. The designated dispatcher executes the approved scheduling change. A new booking requires current customs status, confirmed terminal availability, a valid slot and sufficient staging capacity."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Write the customs-status handoff",
+      "instruction": "State the matched agency status and time. Separate it from physical and scheduling readiness. Identify who prepares and approves the status note."
+    },
+    "taskB": {
+      "title": "Track B · Write a planning recommendation",
+      "instruction": "Calculate the capacity gap and give a plan for the original slot. Name the approver and executor, and list what would make a later booking feasible."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Complete both common checks and both checks for your track.",
+    "rubricItems": [
+      "Common: Keep the 12:40 agency release for R8 distinct from unconfirmed terminal availability at 13:00.",
+      "Common: Treat the 14:00–14:30 window as a scheduling record, not proof a move is ready.",
+      "Track A: Identify the brokerage analyst as preparer and the licensed reviewer as approver before sending.",
+      "Track A: Give a status handoff with source and timestamp, leaving terminal confirmation with the terminal.",
+      "Track B: Calculate the two-pallet capacity gap and give the duty manager a proposed alternative for the door.",
+      "Track B: Assign schedule execution to the dispatcher after approval and preserve all four later booking conditions."
+    ],
+    "sampleAnswerALabel": "Brokerage sample: ",
+    "sampleAnswerA": "The simulated agency record for R8 shows Released at 12:40. At the 13:00 cutoff, terminal availability is still unconfirmed and must come from the terminal. The 14:00–14:30 warehouse window shows a scheduled slot only. It does not establish readiness. I prepare this note with the matched shipment, source and time and send it to the designated licensed reviewer for approval. The status handoff goes out only after that review. The operational booking remains a separate decision.",
+    "sampleAnswerBLabel": "Distribution sample: ",
+    "sampleAnswerB": "R8 shows agency release at 12:40, but terminal availability is unconfirmed at 13:00. Its 14:00–14:30 slot does not establish readiness. We have space for 10 of 12 pallets, a two-pallet shortfall. I recommend reserving the door for local work and keeping R8 off the active plan. After the duty manager approves, the designated dispatcher removes R8 from the active plan, assigns the door to local work and records both changes. Rebook only with current customs status, confirmed terminal availability, a valid slot and sufficient staging capacity."
+  },
+  "tools": {
+    "title": "Explore the next decision rather than the next title",
+    "summary": "Pick the activity, working condition, alternative occupation or interview action you still need to examine.",
+    "profileLinksLabel": "Read more about the two occupations",
+    "profileLinks": [
+      {
+        "label": "Customs Brokers",
+        "href": "/en/career/jobs/customs-brokers"
+      },
+      {
+        "label": "Transportation, Storage, and Distribution Managers",
+        "href": "/en/career/jobs/transportation-storage-and-distribution-managers"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore broader interests in trade, evidence and operating work.",
+        "purposeHint": "Useful if you are still unsure about the job family.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Review your preferences for work pace, responsibilities and working conditions.",
+        "purposeHint": "Useful when the question is how you want to work every day.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Career Comparison",
+        "description": "Put two adjacent roles side by side, including the level below management if needed.",
+        "purposeHint": "Useful after a possible alternative appears.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare",
+        "meta": "Action notes",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Write down the authority, shift and training questions you want to ask.",
+        "purposeHint": "Useful when an interview or job observation is next.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay-structure",
+      "question": "How do I budget for an office-based brokerage job versus an on-call manager role?",
+      "answer": "Separate the brokerage base from any paid study, case coverage or performance amount. For the manager, separate the base from the performance plan and look for explicit arrangements for evenings or on-call time. Compare guaranteed cash under the written terms first. An annual salary alone leaves the effect of coverage on your time unresolved."
+    },
+    {
+      "id": "pay-grade",
+      "question": "What are good signals of a higher grade in each field?",
+      "answer": "In brokerage, identify whether complex exception review, client scope or responsible supervision changes the grade. In distribution, check whether additional departments, sites, staff or spending authority belong in a documented higher band. Extra urgency and messages after hours can increase the burden without changing the scope used to set pay."
+    },
+    {
+      "id": "pay-work",
+      "question": "What experience should I avoid overvaluing when comparing roles?",
+      "answer": "A brokerage job that only copies status from one system to another can offer fewer chances to learn evidence review. A distribution title that only updates a board can offer less planning practice than a role with actual capacity and staffing decisions. Ask for a real example of the deliverable and what the employee could change."
+    },
+    {
+      "id": "pay-normalize",
+      "question": "How do I compare two offers with different coverage expectations?",
+      "answer": "Match metro area and responsibility level, then enter scheduled time, on-call time, equity or bonus assumptions, travel, benefits and required expenses in separate fields. Compare a week with disruptions with an ordinary week. Compare a conservative first year with a five-year scenario in which either path advances only if stated criteria are met."
+    },
+    {
+      "id": "release",
+      "question": "Why can a shipment still miss a dock appointment after customs release?",
+      "answer": "The government status describes a customs decision. Terminal or carrier availability and warehouse booking are separate conditions. A site can lose the slot or the staging space before the freight is physically available. The operations manager assesses the next plan from those records, while the brokerage preserves the official status and its timestamp."
+    },
+    {
+      "id": "path",
+      "question": "Can I move from warehouse operations into customs brokerage?",
+      "answer": "You can bring experience with shipment references, carrier handoffs and records. Brokerage support still requires learning evidence review and working within the employer's supervision. Individual licensure and any required permit follow the federal process. A first job on the brokerage side and a position qualifying permitted operations are different career steps."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can automation and AI help with in 2026?",
+      "answer": "A system can group status messages, estimate arrivals or flag an appointment collision. An approved language tool can prepare a draft handoff. The broker checks the underlying government record, and the distribution manager verifies availability, staffing, space and permission to change the plan. A forecast has a different source and meaning from an official status or accepted booking."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupational duties and state warehouse examples",
+      "links": [
+        {
+          "label": "O*NET Customs Brokers: tasks and work context",
+          "href": "https://www.onetonline.org/link/summary/13-1041.08"
+        },
+        {
+          "label": "O*NET Transportation, Storage, and Distribution Managers: tasks and tools",
+          "href": "https://www.onetonline.org/link/summary/11-3071.00"
+        },
+        {
+          "label": "BLS distribution managers: duties, work schedules and entry route",
+          "href": "https://www.bls.gov/ooh/management/transportation-storage-and-distribution-managers.htm"
+        },
+        {
+          "label": "California Warehouse Manager I examination bulletin",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=2922"
+        },
+        {
+          "label": "New York Stores and Mail Operations Supervisor classification",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=2581500F"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "CBP status, brokerage and authorization",
+      "links": [
+        {
+          "label": "CBP Customs Broker Guidance v2.0, definition of customs business",
+          "href": "https://www.cbp.gov/sites/default/files/2025-08/Version%202.0%20-%20Customs%20Broker%20Guidance.pdf#page=15"
+        },
+        {
+          "label": "CBP Customs Broker Guidance, national permit and supervision",
+          "href": "https://www.cbp.gov/sites/default/files/2025-08/Version%202.0%20-%20Customs%20Broker%20Guidance.pdf#page=33"
+        },
+        {
+          "label": "19 CFR Part 111: federal customs broker rules",
+          "href": "https://www.ecfr.gov/current/title-19/chapter-I/part-111"
+        },
+        {
+          "label": "CBP national permit requirements",
+          "href": "https://www.help.cbp.gov/s/article/Article-1063?language=en_US"
+        },
+        {
+          "label": "CBP Automated Commercial Environment overview",
+          "href": "https://www.help.cbp.gov/s/article/Article-1825"
+        },
+        {
+          "label": "CBP example of customs examination status",
+          "href": "https://www.help.cbp.gov/s/article/Article-1268?language=en_US"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 wage tables, occupations and methodology",
+      "links": [
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS explanation of wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm"
+        },
+        {
+          "label": "National Compliance Officers proxy",
+          "href": "https://www.onetonline.org/link/localwages/13-1041.08"
+        },
+        {
+          "label": "National distribution management wages",
+          "href": "https://www.onetonline.org/link/localwages/11-3071.00"
+        },
+        {
+          "label": "California Compliance Officers proxy",
+          "href": "https://www.onetonline.org/link/localwages/13-1041.08?st=CA"
+        },
+        {
+          "label": "California distribution management wages",
+          "href": "https://www.onetonline.org/link/localwages/11-3071.00?st=CA"
+        },
+        {
+          "label": "New York Compliance Officers proxy",
+          "href": "https://www.onetonline.org/link/localwages/13-1041.08?st=NY"
+        },
+        {
+          "label": "New York distribution management wages",
+          "href": "https://www.onetonline.org/link/localwages/11-3071.00?st=NY"
+        }
+      ]
+    }
+  ]
+}

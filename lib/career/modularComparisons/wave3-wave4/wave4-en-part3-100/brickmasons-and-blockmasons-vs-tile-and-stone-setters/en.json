@@ -1,0 +1,618 @@
+{
+  "pairId": "brickmasons-and-blockmasons-vs-tile-and-stone-setters",
+  "locale": "en",
+  "title": "Brickmasons and Blockmasons vs. Tile and Stone Setters: Build the Wall or Finish Its Surface?",
+  "shortTitle": "Masonry vs. Tile and Stone Setting",
+  "description": "Compare masonry and tile and stone setting through their work, tools, physical demands, entry routes, pay and a shared paper handoff.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A renovation needs a new wall and a finished floor beside it. One crew lays masonry units in courses; another plans and sets the tile finish against the space and surfaces it receives. Explore masonry if you want to build and check wall assemblies with brick, block and mortar. Explore tile and stone setting if you want to work out the placement, cuts, joints and appearance of a finished surface. Both reward measurement and patience, but they produce different work and bring different physical demands.",
+    "roleA": {
+      "badgeTitle": "Brickmasons and Blockmasons",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Brickmason; blockmason",
+      "keywords": "Brick and block, mortar, courses, corners, line and level"
+    },
+    "roleB": {
+      "badgeTitle": "Tile and Stone Setters",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Tile setter; stone setter",
+      "keywords": "Tile and stone, substrate, layout, cuts, grout and joints"
+    },
+    "interviewBoundaryTitle": "Ask what a beginner will actually learn",
+    "interviewBoundaryQuestions": [
+      "Will a masonry trainee learn wall layout, corners and course checks, or mainly move material for another crew?",
+      "Will a tile trainee help measure, plan cuts and check joints, or mainly prepare and carry materials?"
+    ],
+    "riasecBoundaryNote": "The Holland labels show the three highest values in FermatMind's occupational interest vectors. The separate two-letter interest code is RC for each occupation. Interests do not establish competence, physical capacity or hiring outcomes."
+  },
+  "topology": {
+    "title": "From the wall assembly to the finished surface",
+    "summary": "The trades can meet on one project, but a wall assembly and a tile or stone finish are distinct deliverables. Actual scope and authority depend on the employer and project.",
+    "ariaLabel": "Masonry and tile-setting work, with a shared measurement and approval interface",
+    "leftZoneTitle": "Masonry",
+    "leftSteps": [
+      {
+        "title": "Read the assigned wall information",
+        "detail": "Identify the wall line, corners and openings in the drawings and the reference points provided for the assigned work. A worker should raise unclear information through the crew's actual process."
+      },
+      {
+        "title": "Lay and check courses",
+        "detail": "Work with brick or block and mortar. A mason's line, level and plumb references help the crew check alignment as the assembly takes shape."
+      },
+      {
+        "title": "Record the interface",
+        "detail": "Communicate relevant wall and opening observations to the next trade through the project's established handoff. Recording a condition is not approving a design change."
+      }
+    ],
+    "centerZoneTitle": "Shared interface",
+    "upperBridge": {
+      "title": "Dimensions and condition",
+      "line1": "The finish plan depends on the actual space and surface it will receive.",
+      "line2": "A discrepancy should remain visible in the record until the authorized project process resolves it."
+    },
+    "lowerBridge": {
+      "title": "Review and handoff",
+      "line1": "Each trade can contribute observations within its work.",
+      "line2": "The project determines who may approve a change and issue an instruction."
+    },
+    "rightZoneTitle": "Tile and stone setting",
+    "rightSteps": [
+      {
+        "title": "Review the finish and surface",
+        "detail": "Identify the specified material, surface, edges and openings. Examine the information available about dimensions and raise missing or conflicting inputs."
+      },
+      {
+        "title": "Plan the layout",
+        "detail": "Consider the placement of pieces, cuts and joints against the specified pattern and the actual space. A nominal product name is not automatically its manufactured dimension."
+      },
+      {
+        "title": "Set and finish",
+        "detail": "Carry out assigned work with the specified materials and methods, checking placement and joints. Project acceptance and design changes belong to the people authorized for them."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences that affect the choice",
+    "summary": "The first four rows compare output, tools, conditions and entry. Expand four more for responsibility, employers, scheduling and a reason to reconsider.",
+    "roleAColumn": "Brickmasons and Blockmasons",
+    "roleBColumn": "Tile and Stone Setters",
+    "expandButtonLabel": "Show 4 more rows: responsibility, employers, schedule and trade-offs",
+    "collapseButtonLabel": "Hide 4 rows: responsibility, employers, schedule and trade-offs",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "A brick, block or structural-tile assembly laid in courses, with corners, joints and alignment checked against the assigned work.",
+        "roleB": "A tile or stone surface laid out and finished around edges and openings, with piece placement, cuts and joints addressed for the specified finish.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Brick or block, mortar, a mason's trowel, line and level are concrete parts of the work. Ask which layout and checking tools a trainee actually handles.",
+        "roleB": "Tile or stone, adhesive or mortar, a notched trowel, cutting tools and grout relate to the finish. Ask which materials and methods the employer uses and teaches.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and physical cost",
+        "roleA": "Construction-site work can involve moving heavy units, standing, lifting and repeated bending. Weather exposure and the effort of handling material may matter as much as satisfaction in seeing a wall rise. Cutting brick or block can expose workers to respirable silica; ask about assigned tasks and the employer’s exposure program.",
+        "roleB": "Floor and wall finishes can involve kneeling, bending, lifting pieces and sustained attention to edges and joints. Working in confined areas or correcting a visible layout can be demanding even when the finished surface looks simple. Cutting stone or tile can expose workers to silica-containing dust; ask about the actual material and exposure program.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and training",
+        "roleA": "BLS lists high school or equivalent and apprenticeship as the typical entry education and training for brickmasons and blockmasons. Individual programs and employers set their own admission conditions.",
+        "roleB": "BLS lists no formal educational credential and long-term on-the-job training as the typical entry route for tile and stone setters. That classification is not a promise of a vacancy or independent work on day one.",
+        "defaultVisible": true
+      },
+      {
+        "id": "responsibility",
+        "dimension": "Who can approve a change?",
+        "roleA": "A mason can check assigned work and report an unexpected dimension. The worker's observation does not itself authorize a change to drawings, acceptance criteria or another trade's work.",
+        "roleB": "A setter can flag a layout, material or substrate question and propose a paper option. The contract and project identify who may approve the proposal and who communicates the resulting instruction.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and project scope",
+        "roleA": "Masonry contractors are one relevant employer type. A public college renovation bid record includes a masonry package; it establishes an example of a project scope, not how often employers hire.",
+        "roleB": "Tile and floor-covering contractors are relevant employers. The same public record has a package combining tile, carpet and resilient flooring; it does not identify a tile-only bid or prove which firm performed the work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "schedule",
+        "dimension": "Work cycle and paid time",
+        "roleA": "Ask how the crew moves between wall assignments and projects, and how material availability, site readiness and weather affect paid hours. A national annual wage cannot tell you the schedule of an individual job.",
+        "roleB": "Ask how room access, surface readiness, delivery of the chosen material and travel between sites affect a setter's day and paid hours. A visually small room may still involve careful edge and opening work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "friction",
+        "dimension": "A reason to reconsider",
+        "roleA": "If heavy material handling, outdoor site conditions or repeatedly checking courses would wear you down, do not choose masonry solely because a national median looks attractive.",
+        "roleB": "If prolonged floor-level work, fine adjustments to pieces and joints, or reworking visible edges sounds frustrating, the appeal of the finished surface may not outweigh the daily job.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One paper record, two trade judgments",
+    "summary": "A simulated team reviews a historical college renovation bid record and a separate made-up wall-and-floor interface. The team, dimensions, reviewer and decisions below are simulation inputs, not facts about the actual project.",
+    "triggerLabel": "Public record: ",
+    "triggerBody": "The same college bid tabulation records 04A masonry bids and a separate 09C package combining tile, carpet and resilient flooring.",
+    "triggerCaveat": "The tabulation records bids received. It does not establish an award, completed work, a tile-only price, an individual wage or authority for the simulated review.",
+    "rows": [
+      {
+        "stage": "A: prepare the masonry record",
+        "roleLabel": "Masonry representative",
+        "tone": "roleA",
+        "verifiedFacts": "In the public record, 04A lists GEM Masonry at $11,013 and R&R Masonry at $17,500.",
+        "openGaps": "The bid table does not establish which bidder won, what wall was built or the dimensions of the simulated interface.",
+        "actionAndApproval": "For the paper scenario only, the representative records a wall six nominal modular courses high and a 2 m by 3 m adjoining floor. Using three courses per eight nominal inches, the note states 16 nominal inches for six courses. It labels those dimensions as simulated and sends the note to the tile representative."
+      },
+      {
+        "stage": "B: respond to the same interface",
+        "roleLabel": "Tile and stone representative",
+        "tone": "roleB",
+        "verifiedFacts": "The public 09C row lists Capital Flooring at $40,065 and National Flooring at $42,000 for a package combining tile, carpet and resilient flooring.",
+        "openGaps": "The bid table supplies neither a tile-only price nor the floor dimensions, joint widths or tile layout in the simulated note.",
+        "actionAndApproval": "The representative receives A's wall-and-floor record, keeps the 16-inch nominal wall height and 2 m by 3 m floor identified as simulation inputs, and adds an area-only calculation using the cited product's stated 30 cm by 30 cm size: 6 divided by 0.09 is about 66.7, or at least 67 whole pieces by area before cuts and waste. The note identifies joints, edges and actual product selection as unresolved and sends the combined record for review."
+      },
+      {
+        "stage": "Review, return and issue",
+        "roleLabel": "Simulated reviewer and records coordinator",
+        "tone": "neutral",
+        "verifiedFacts": "The two bid rows come from the same historical tabulation but cover different packages. The dimensions and the proposed review process are separate paper assumptions.",
+        "openGaps": "The source does not identify these simulated people or establish who had approval or issue authority on the actual project.",
+        "actionAndApproval": "The simulated reviewer first returns a version that called 09C a tile-only price. The tile representative corrects it to mixed flooring and preserves the unresolved layout inputs. The simulated reviewer then approves the corrected paper record; only afterward does the simulated records coordinator issue it. No actual design change, purchase or construction is authorized."
+      }
+    ],
+    "recoveryAcceptanceTitle": "The corrected paper handoff is ready",
+    "recoveryAcceptanceCriteria": "The issued simulation preserves the same wall and floor inputs from A to B, labels all dimensions as simulated, separates the bid facts from the calculation, names 09C as mixed flooring, and records the return, correction, simulated approval and subsequent issue. Actual project authority remains unknown.",
+    "defenseLayerNote": "A recorded observation, a proposed layout, a review decision and issuing a record are different actions. This simulation assigns roles for learning; it does not assert that those roles existed on the historical project."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and contractor licensing",
+    "summary": "National employee wage distributions help frame a comparison. The specific offer, paid hours, costs and state rules determine what a choice means for you.",
+    "salaryHeading": "Read the distribution before comparing offers",
+    "salaryBody": "For 2025, O*NET displays U.S. national OEWS annual wage estimates for two distinct occupations. At the 10th, 25th, 50th, 75th and 90th percentiles, brickmasons and blockmasons earned $44,820, $51,110, $62,120, $79,350 and $100,010. Tile and stone setters earned $37,140, $45,200, $55,690, $70,220 and $86,110. The masonry median is $6,430 higher, but the distributions overlap: the setter 75th percentile exceeds the masonry median. Percentiles describe a distribution of employee wages, not starting salaries, experience levels or promises to an individual. OEWS excludes overtime premiums and employer-paid benefits.\n\nAn hourly employee offer, a registered apprentice's program rate and a contractor's project bid are different amounts. A bid is business revenue before costs, not a worker's take-home pay; the mixed-flooring bid in the example cannot be assigned to tile alone. Compare hourly rates alongside paid hours, benefits, overtime terms, travel, tools and any training fees. Registered apprenticeship combines paid work and instruction, but a specific opportunity's admission rules, pay progression and hours must come from that program's written terms.\n\nFor a five-year comparison, create one row for each year and each offer: expected hourly wage multiplied by realistic paid hours, then subtract the year's required training fees, tools and travel costs. Add the five annual results and show your assumptions; consider taxes and benefits separately. If paid hours or progression are unknown, show a range or leave that row open instead of treating the national median as your forecast. Compare opportunities in the same labor market and at a similar experience level. A higher rate with fewer paid hours can produce less cash, and a higher bid does not prove a better employee offer.",
+    "certs": [
+      {
+        "name": "California C-29 Masonry Contractor",
+        "officialScope": "California's Contractors State License Board lists C-29 as a masonry contractor classification.",
+        "workplaceBoundary": "A contractor classification is not proof that every employee laying brick or block must personally hold a C-29 license. The proposed business, work and governing rules matter.",
+        "verificationTips": "Check the current classification, the proposed scope and the contractor's license with CSLB before offering or accepting contracted work.",
+        "officialLinks": [
+          {
+            "label": "California contractor classifications",
+            "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Default.aspx"
+          }
+        ]
+      },
+      {
+        "name": "California C-54 Ceramic and Mosaic Tile Contractor",
+        "officialScope": "California CSLB lists C-54 as a ceramic and mosaic tile contractor classification.",
+        "workplaceBoundary": "The classification concerns contracting work and does not by itself establish a personal license requirement or exemption for every employee or every stone installation.",
+        "verificationTips": "Read the current classification description and verify the business license for the particular proposed work; ask CSLB when the activity or applicable classification is unclear.",
+        "officialLinks": [
+          {
+            "label": "California contractor classifications",
+            "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Default.aspx"
+          }
+        ]
+      },
+      {
+        "name": "Oregon Construction Contractors Board license",
+        "officialScope": "Oregon CCB publishes a contractor licensing process and requirements for the license sought.",
+        "workplaceBoundary": "The contractor's business obligations are a different question from an employee's job title. This example does not establish a blanket individual-license rule or exemption for either occupation.",
+        "verificationTips": "Before contracting in Oregon, check the current CCB requirements for the entity and proposed work, including the applicable business, bonding and insurance requirements.",
+        "officialLinks": [
+          {
+            "label": "Oregon CCB licensing",
+            "href": "https://www.oregon.gov/ccb/pages/ccb%20license.aspx"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check the offer and training route",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid time",
+        "question": "What hours are paid, and what happens when a site, surface or room is not ready?"
+      },
+      {
+        "label": "Training terms",
+        "question": "What instruction, fees, pay steps and expected paid hours are in this particular program's written terms?"
+      },
+      {
+        "label": "Core skills",
+        "question": "When will a beginner be taught layout and quality checks, and who reviews that work?"
+      },
+      {
+        "label": "Contracting responsibility",
+        "question": "If the opportunity involves subcontracting, who holds the applicable license and insurance and who is responsible for the contract?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the work against your own preferences",
+    "summary": "Select the statements that matter to you. These prompts help you investigate the occupations; they are not scores, diagnoses or eligibility tests.",
+    "skillsHeading": "Skills to investigate",
+    "skillsOptions": [
+      {
+        "id": "wall-layout",
+        "track": "roleA",
+        "label": "Wall layout and alignment",
+        "summary": "You want to learn how a wall line, corners and course checks turn drawings and materials into an assembly.",
+        "interviewQuestions": [
+          "How does a new hire learn to check a wall line and corners?",
+          "Who reviews the trainee's measurements and corrections?"
+        ]
+      },
+      {
+        "id": "finish-layout",
+        "track": "roleB",
+        "label": "Finish layout and joints",
+        "summary": "You want to understand how a chosen product, room dimensions, openings and joints affect the visible finish.",
+        "interviewQuestions": [
+          "Who plans cuts and joint placement for a typical assignment?",
+          "When does a trainee learn to read product information and check a layout?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Clear handoffs",
+        "summary": "You are willing to record a discrepancy and distinguish an observation from a decision that needs project authority.",
+        "interviewQuestions": [
+          "How are site conditions that differ from the drawing recorded?",
+          "Who reviews a proposed change and communicates the authorized instruction?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "physical",
+        "label": "Physical demands",
+        "summary": "Consider lifting, carrying, repeated bending and floor-level work against your own needs and the employer's actual assignments.",
+        "interviewQuestions": [
+          "What materials and loads does a new employee handle?",
+          "What equipment, training and assistance are provided?"
+        ]
+      },
+      {
+        "id": "travel",
+        "label": "Travel and access",
+        "summary": "Find out where work starts and whether travel between sites affects paid time or personal cost.",
+        "interviewQuestions": [
+          "Where does the paid day start and end?",
+          "How are travel, parking and changes of site handled?"
+        ]
+      },
+      {
+        "id": "income",
+        "label": "Schedule and income",
+        "summary": "A quoted hourly rate is only one part of income. The number of paid hours, project readiness and required expenses also matter.",
+        "interviewQuestions": [
+          "What happens to scheduled hours when work is delayed?",
+          "How much notice does the crew receive about changes?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What will a new employee produce or check during the first month?",
+      "Who reviews the work and explains corrections?"
+    ],
+    "crossTrackNote": "Measurement and communicating an issue are useful in both tracks, but they do not replace training in the materials, methods and supervision of the new trade.",
+    "offlinePrintHint": "Save or print your selected questions for an employer or training-program conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: pass a wall-and-floor record",
+    "summary": "Choose one paper-only track from the public bid facts and separate simulated wall-and-floor record.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Free public originals: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Offline record: ",
+    "factSummary": "The February 17, 2022 tabulation lists 04A base bids GEM $11,013 and R&R $17,500; 09C lists Capital $40,065 and National $42,000 for tile, carpet and resilient flooring together. These are bids, not awards, completed costs, wages or tile-only prices. Separately, BIA Table 1 gives three nominal brick courses as eight inches; Daltile Porcealto lists a 30 × 30 cm tile. A simulated wall has six courses and its adjoining floor is 2 × 3 m. Those dimensions are not bid facts.",
+    "publicLinks": [
+      {
+        "label": "College renovation bid tabulation",
+        "href": "https://www.tsc.fl.edu/media/divisions/board-of-trustees-documents/2022/march/District-Board-of-Trustees-Packet-Document.pdf",
+        "note": "PDF pages 90 and 97 contain the two package rows."
+      },
+      {
+        "label": "Brick Industry Association dimension table",
+        "href": "https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf#page=4",
+        "note": "Table 1 supplies the modular course reference."
+      },
+      {
+        "label": "Daltile Porcealto product sheet",
+        "href": "https://digitalassets.daltile.com/content/dam/Daltile/website/resources/products/sales-sheets/porcealto/DAL_Porcealto_SS.pdf#page=5",
+        "note": "PDF page 5 supplies the stated dimensions for the named product."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: masonry",
+      "instruction": "Calculate the 04A bid difference and six-course nominal height. Pass the simulated wall and floor to B and name a missing wall input."
+    },
+    "taskB": {
+      "title": "Track B: tile and stone",
+      "instruction": "Receive the wall-and-floor record, calculate the mixed 09C bid difference and the product-specific area-only whole-piece count before waste; identify a missing layout input."
+    },
+    "rubricTitle": "Check the paper record",
+    "rubricHeading": "Two common checks and two track checks",
+    "rubricPassRule": "Choose one track and meet both common checks plus both checks for that track.",
+    "rubricItems": [
+      "Common: Identify the historical tabulation and separate its bids from the simulated wall and floor.",
+      "Common: Identify 09C as tile, carpet and resilient flooring; bids are not awards, completed costs, wages or tile-only prices.",
+      "Track A: R&R minus GEM is $6,487; six nominal courses are 16 inches, and pass the simulated wall and floor to B.",
+      "Track A: Name a missing wall input and request review rather than approving construction.",
+      "Track B: National minus Capital is $1,935; receive the same simulated wall and floor record.",
+      "Track B: 6 ÷ 0.09 is about 66.7, or 67 whole pieces by area only before cuts and waste; identify a missing layout input."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "The February 17, 2022 college tabulation records R&R’s $17,500 and GEM’s $11,013: a $6,487 masonry bid difference. The 09C bid separately combines tile, carpet and resilient flooring; it is not an award, cost, wage or tile-only price. Separately, simulated six courses span 16 nominal inches; I pass that and the 2 × 3 m floor to B. Wall length needs review.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "The February 17, 2022 college tabulation records National’s $42,000 and Capital’s $40,065: a $1,935 difference in mixed tile, carpet and resilient bids, not an award, cost, wage or tile-only price. Receiving the separate simulated 16-inch wall and 2 × 3 m floor, 6 ÷ 0.09 ≈ 66.7 or 67 whole pieces by area before cuts and waste. Joint width needs review; this is not an order."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Choose the tool that matches your current question. You do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "Interest",
+        "tone": "roleA",
+        "title": "Explore work interests",
+        "description": "Use the Holland interest test if you are still deciding which kinds of work activities you want to investigate.",
+        "purposeHint": "Start here when the direction itself is unclear.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Reflect",
+        "meta": "Work style",
+        "tone": "roleB",
+        "title": "Consider work style",
+        "description": "Use the career planning and work style test to reflect on the working conditions and approaches you want to examine.",
+        "purposeHint": "Choose this if working conditions are your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Another pair",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put two other occupations side by side when neither of these tracks answers your question.",
+        "purposeHint": "Use it after identifying another realistic option.",
+        "ctaLabel": "Choose careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "Next actions",
+        "tone": "accent",
+        "title": "Record your questions",
+        "description": "Collect the questions and actions you want to bring to an employer or training provider.",
+        "purposeHint": "Use it when you are ready to follow up.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Brickmasons and Blockmasons",
+        "href": "/en/career/jobs/brickmasons-and-blockmasons"
+      },
+      {
+        "label": "Tile and Stone Setters",
+        "href": "/en/career/jobs/tile-and-stone-setters"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the practical difference between these jobs?",
+      "answer": "Masons build and check brick or block assemblies; tile and stone setters lay out and finish surfaces with tile or stone. A wall's courses, corners and mortar are different work from placing finish pieces, planning cuts and checking joints. Both may work on a construction project, but the employer decides a beginner's actual scope and supervision."
+    },
+    {
+      "id": "entry",
+      "question": "Can I enter either trade without a college degree?",
+      "answer": "A college degree is not listed as the typical entry education for either occupation in the BLS classification. BLS lists high school or equivalent and apprenticeship for brickmasons and blockmasons, and no formal educational credential and long-term on-the-job training for tile and stone setters. A specific employer or program can have different admission requirements, fees and training terms."
+    },
+    {
+      "id": "pay",
+      "question": "Which path pays more, and what should I compare?",
+      "answer": "The 2025 national median employee wage was $62,120 for brickmasons and blockmasons and $55,690 for tile and stone setters, but the distributions overlap and neither figure predicts your offer. Compare paid hours, benefits, travel, tools, fees and the written route to greater responsibility as well as the rate. An apprentice's rate and a contractor's bid are not the same as an employee's annual wage. Estimate each of the next five years using the specific offer's hourly pay and plausible paid hours, subtract required costs, then add the results; leave unknown assumptions open. Compare base pay, overtime terms, benefits or allowances separately from the contractor’s revenue before expenses. Ask whether the employer grades masonry layout, tile placement or quality-check responsibility when reviewing raises. A role that indefinitely limits a beginner to carrying material may not teach the core deliverable; ask when supervised layout and checking become available. Compare the two written offers in the same labor market and at a similar experience level before estimating annual or five-year cash."
+    },
+    {
+      "id": "license",
+      "question": "Do I personally need a contractor license?",
+      "answer": "That depends on whether you are working as an employee or offering contracting work and on the applicable jurisdiction and scope. California lists C-29 for masonry contractors and C-54 for ceramic and mosaic tile contractors; Oregon has its own contractor licensing process. These examples do not establish a universal personal-license requirement or exemption. Check the relevant authority and the business's role before contracting."
+    },
+    {
+      "id": "physical",
+      "question": "Which occupation is less physically demanding?",
+      "answer": "The supplied sources do not support a universal ranking. Masonry can involve handling heavy units and working on construction sites; tile and stone setting can involve lifting material, bending and prolonged floor-level work. Ask about actual loads, assistance, site conditions and schedules, then compare those tasks with your own needs."
+    },
+    {
+      "id": "ai",
+      "question": "Can AI replace either job in 2026?",
+      "answer": "A spreadsheet assistant can help analyze structured data, but that is different from building a wall or fitting a finish to an actual surface. Microsoft describes a tool that answers questions about suitable workbook data; a person must still check the source figures, package scope and meaning of the output. The tool does not inspect workmanship, approve a project change or establish an award, and the cited source does not measure adoption or predict a replacement percentage."
+    },
+    {
+      "id": "switch",
+      "question": "Can I move from one trade to the other?",
+      "answer": "Measurement, drawing awareness and clear communication provide useful starting habits, but the materials and methods do not transfer automatically. A mason exploring tile work should ask about substrate review, product dimensions, joint layout and cuts. A setter exploring masonry should ask about supervised wall layout, mortar, courses and alignment. Confirm the transition's pay, supervision and training before accepting."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupational tasks and U.S. wages",
+      "links": [
+        {
+          "label": "O*NET: Brickmasons and Blockmasons",
+          "href": "https://www.onetonline.org/link/summary/47-2021.00",
+          "note": "Occupational tasks and scope for 47-2021.00."
+        },
+        {
+          "label": "O*NET: Tile and Stone Setters",
+          "href": "https://www.onetonline.org/link/summary/47-2044.00",
+          "note": "Occupational tasks and scope for 47-2044.00."
+        },
+        {
+          "label": "O*NET: Masonry national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2021.00",
+          "note": "BLS 2025 national annual employee wage percentiles."
+        },
+        {
+          "label": "O*NET: Tile and stone setter national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2044.00",
+          "note": "BLS 2025 national annual employee wage percentiles."
+        },
+        {
+          "label": "BLS occupational projections and characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Typical entry education and training for the two occupational rows."
+        }
+      ]
+    },
+    {
+      "id": "licensing",
+      "title": "Contractor licensing examples",
+      "links": [
+        {
+          "label": "California CSLB classifications",
+          "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Default.aspx",
+          "note": "C-29 and C-54 classification names; verify current rules for the specific work."
+        },
+        {
+          "label": "Oregon CCB licensing",
+          "href": "https://www.oregon.gov/ccb/pages/ccb%20license.aspx",
+          "note": "Contractor licensing process; not a blanket determination for individual employees."
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Public project, dimensions and software",
+      "links": [
+        {
+          "label": "College board packet: renovation bid tabulation",
+          "href": "https://www.tsc.fl.edu/media/divisions/board-of-trustees-documents/2022/march/District-Board-of-Trustees-Packet-Document.pdf",
+          "note": "PDF pages 90 and 97; historical bids, not awards or completed costs."
+        },
+        {
+          "label": "Brick Industry Association: dimensions and estimating",
+          "href": "https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf#page=4",
+          "note": "Table 1 includes nominal modular brick dimensions and vertical coursing."
+        },
+        {
+          "label": "Daltile Porcealto product sheet",
+          "href": "https://digitalassets.daltile.com/content/dam/Daltile/website/resources/products/sales-sheets/porcealto/DAL_Porcealto_SS.pdf#page=5",
+          "note": "PDF page 5 lists dimensions for the named product, not every tile."
+        },
+        {
+          "label": "Microsoft: direct answers to data analysis questions in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/get-direct-answers-to-your-data-analysis-questions",
+          "note": "Describes workbook analysis; does not establish occupational adoption or replacement."
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "title": "Paid training",
+      "links": [
+        {
+          "label": "U.S. Department of Labor: registered apprenticeship",
+          "href": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program",
+          "note": "The program model combines paid work and instruction; individual terms vary."
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "title": "Safety information",
+      "links": [
+        {
+          "label": "OSHA silica in construction",
+          "href": "https://www.osha.gov/silica-crystalline/construction",
+          "note": "General construction exposure information, not a finding about a particular site."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Make a paper portfolio for one trade",
+    "summary": "Choose one track and make four different paper artifacts from free public originals. This option is useful because both occupations have accessible task and product records that can support role-specific work without physical practice. These samples do not qualify or license anyone, and none is an installation plan or instruction.",
+    "tracks": [
+      {
+        "id": "masonry",
+        "title": "Track A: masonry",
+        "badge": "Wall assembly",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the free O*NET occupation profile at https://www.onetonline.org/link/summary/47-2021.00. Create a one-page masonry role map connecting three tasks to their materials or checking tools. Acceptance: identify brick or block, mortar and one alignment check; distinguish the source's task description from an instruction to perform the work."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the free Brick Industry Association Technical Note 10, Table 1 at https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf#page=4. Create a dimension-comparison card for a modular brick example. Acceptance: show the source's nominal 4 by 2⅔ by 8 inch dimensions beside its specified 3⅝ by 2¼ by 7⅝ inch example, label the two concepts and identify the cited table. Do not present the card as a site measurement."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California's free classification description at https://web.cslb.ca.gov/resources/guidesandpublications/descriptionofclassifications.pdf and Oregon's CCB page at https://www.oregon.gov/ccb/pages/ccb%20license.aspx. Create a two-state contractor-versus-employee question sheet. Acceptance: identify C-29, distinguish a contracting business from an employee job title and name the authority to contact for each state; do not claim a universal employee rule."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the free O*NET profile at https://www.onetonline.org/link/summary/47-2021.00 and BIA table at https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf#page=4 to create a one-page wall-information request for a new, unspecified project. Acceptance: list two missing drawing or opening inputs, one alignment question and the intended recipient for review; separate source dimensions from assumptions and do not recreate the five-minute bid exercise."
+          }
+        ]
+      },
+      {
+        "id": "tile-stone",
+        "title": "Track B: tile and stone setting",
+        "badge": "Surface finish",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the free O*NET profile at https://www.onetonline.org/link/summary/47-2044.00. Create a one-page role map connecting three tile or stone tasks to materials, tools or checks. Acceptance: include a layout consideration and a finish or joint consideration; describe occupational work without presenting the page as an installation guide."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read Daltile Porcealto at https://digitalassets.daltile.com/content/dam/Daltile/website/resources/products/sales-sheets/porcealto/DAL_Porcealto_SS.pdf#page=5. Create an 8 × 8 nominal product card, different from the 12 × 12 exercise item. Check: the listed actual dimensions are 7-13/16 × 7-13/16 inches, stated as 19.80 × 19.80 cm; do not generalize to other products."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the free California classification description at https://web.cslb.ca.gov/resources/guidesandpublications/descriptionofclassifications.pdf and Oregon CCB page at https://www.oregon.gov/ccb/pages/ccb%20license.aspx. Create an employer-versus-contractor question sheet. Acceptance: identify California C-54, identify each state's relevant authority and distinguish contractor classification from an employee's job title without asserting a universal rule."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Using the free O*NET profile at https://www.onetonline.org/link/summary/47-2044.00 and Daltile sheet at https://digitalassets.daltile.com/content/dam/Daltile/website/resources/products/sales-sheets/porcealto/DAL_Porcealto_SS.pdf#page=5, create a finish-layout information request for an unspecified room. Acceptance: name the selected product, ask for room shape, openings and joint information, identify who should review the response and state that the document is neither an order nor an installation plan. Do not repeat the five-minute exercise's dimensions or arithmetic."
+          }
+        ]
+      }
+    ]
+  }
+}

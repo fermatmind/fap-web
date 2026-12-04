@@ -1,0 +1,605 @@
+{
+  "pairId": "chemical-engineers-vs-chemical-technicians",
+  "locale": "zh-TW",
+  "title": "化學工程師 vs 化學實驗室技術員：來料規格改版時，你要決定能否導入，還是把檢驗證據交齊？",
+  "description": "用臺灣廠內紙墊來料案例，對照化學工程師與化學實驗室技術員的改版、品質紀錄、法定簽證與薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "收到新版本的紙墊規格，原產線仍使用舊指示。化學工程師需交變更風險、待確認的需求和可試用條件；化學實驗室技術員留下批號、方法版、原始讀值及異常。想把變更牽動的製程、設備及品保條件整合起來，先看化學工程師。喜歡把方法、紀錄與結果一一對上，讓隔天的人不用重猜，先看化學實驗室技術員。品質放行與文件生效由各廠授權流程決定。",
+    "roleA": {
+      "badgeTitle": "化學工程師",
+      "riasecLabel": "何倫 RIC",
+      "aliases": "製程工程師、化工工程師、製程開發工程師。職務也可能含設備改善或品質協作，需讀分工。",
+      "keywords": "製程變更、試量產、工作指示、良率"
+    },
+    "roleB": {
+      "badgeTitle": "化學實驗室技術員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "化學實驗室技術員、化學檢驗技術員、品管檢驗員。化工技術員是薪資表的寬類名稱。",
+      "keywords": "批號、方法版、校正紀錄、偏差單"
+    },
+    "interviewBoundaryTitle": "拿一件變更案問兩個職缺",
+    "interviewBoundaryQuestions": [
+      "工程端要留下什麼條件才可提出驗證或試量產？跨班、設備、採購和品保各由誰核？",
+      "檢驗端有權調取哪些原始紀錄、開偏差單及提複核？只有輸入結果，還是能跟到品保回覆？"
+    ],
+    "riasecBoundaryNote": "何倫的 RIC 和 IRC 在實作、研究、事務型活動上接近。試看看自己更願意反覆規劃變更，還是維持證據可追溯。資格及聘用仍回職缺。"
+  },
+  "topology": {
+    "title": "同批來料各走一條查證線",
+    "summary": "來料規格、檢驗方法與產線指示可能各有版本。把批號、版本與授權分開看，工程端能判斷變更，檢驗端能證明哪一筆量過。",
+    "ariaLabel": "同一批紙墊來料流向製程變更與檢驗證據，最後由授權人核准。",
+    "leftZoneTitle": "工程軌｜釐清變更及影響",
+    "leftSteps": [
+      {
+        "title": "確定文件狀態",
+        "detail": "比對舊產線指示、收到的規格版及何時生效。把「收到」與「核可」記成兩欄。"
+      },
+      {
+        "title": "界定待驗條件",
+        "detail": "釐清品質、設備、作業人員及現有物料的影響。用證據排出可驗與仍缺的條件。"
+      },
+      {
+        "title": "交變更送審",
+        "detail": "列待驗收條件、製程主管的核可狀態與品保交接時點。保留現行核准版本。"
+      }
+    ],
+    "centerZoneTitle": "同一批次與兩份文件",
+    "upperBridge": {
+      "title": "先定哪份文件有效",
+      "line1": "製程保存現行指示。",
+      "line2": "檢驗紀錄寫實際採用的方法和規格。"
+    },
+    "lowerBridge": {
+      "title": "最後回到責任窗口",
+      "line1": "製程主管核變更。",
+      "line2": "品質主管核結果與放行。"
+    },
+    "rightZoneTitle": "檢驗軌｜把證據交到下一班",
+    "rightSteps": [
+      {
+        "title": "登錄受理資訊",
+        "detail": "核批號、來源、規格版和方法版，記錄帶回的原始數據。"
+      },
+      {
+        "title": "複核證據完整性",
+        "detail": "逐筆核單位和儀器校正狀態。異常或空白欄放進待查備註，原列不刪。"
+      },
+      {
+        "title": "交偏差與檢驗證據",
+        "detail": "寫明哪筆超出現行紙面門檻、缺何種證明及誰複核，放行交品質權責人。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "除了能不能進廠，還要看交付與輪班",
+    "summary": "兩個職名都可能出現在製造業。辨認是不是製程主責、實驗室檢驗或兼任班務，會比只看科系和頭銜容易。",
+    "roleAColumn": "化學工程師",
+    "roleBColumn": "化學實驗室技術員",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "交付成果",
+        "roleA": "變更評估、試量產需求、偏差追蹤及轉入正式生產的條件。正式更新要有誰受影響及誰核可的紀錄。",
+        "roleB": "原始讀值、批號與來源、有效規格、方法版、校正或查驗紀錄及偏差單。讓品質審查能追到原資料。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "場域日常",
+        "roleA": "工廠製程、產品導入或工程改善。需要與設備、現場、品保及採購協調，視案子走現場確認或會議。",
+        "roleB": "工廠品管實驗室、第三方測試及研究支援。依排班收件、整理結果、交班，也可能協助方法變更與稽核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一線工具",
+        "roleA": "製程趨勢圖、批次紀錄、品質規格、變更申請單、試量產驗收清單。用試算表整理停線、重工及不合格追查。",
+        "roleB": "樣品登錄、電子秤或物性量測工具、儀器紀錄、LIMS 與版次表。校正是否適用要核設備與量測範圍。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "真實工作代價",
+        "roleA": "若產線變更卡在跨班或供應規格，計畫要應付不同的交件、試用時段與品質核可。問會議和現場支援如何排進工時。",
+        "roleB": "要耐心保留每筆原資料，量測或身分對不上時不能跳過。若受聘須輪值，問夜間人力、同事複核及登錄時間能否排進班。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "錯誤與權責",
+        "roleA": "在核准條件前更新指示，可能造成後班按不同版本工作。工程師交風險、待驗和變更文件，依廠內權責啟用。",
+        "roleB": "漏記批號、修訂或校正，後面無法用同條件查結果。技術員應留偏差，品保依權責判讀接受或暫緩。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "入行準備",
+        "roleA": "可從化工、化學或相關製程背景查職缺，作品用安全資料說明變更假設及驗收。另有法定技師路徑。",
+        "roleB": "化學、化工或檢驗訓練能當起點。雇主依場域、儀器與班務設條件，技能級別和報檢另看正式簡章。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "交接時間",
+        "roleA": "逐步跨設計、試量產及正式變更，生效日期若未核定，舊指示仍要明列。面談問工程會議和趨勢複核頻率。",
+        "roleB": "以受理、測試記錄及班別為節奏，遇需重查或紙本與系統不一致時，要明白誰保留及回覆。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "可延伸的責任",
+        "roleA": "由執行改善走到能說明適用範圍和受影響單位。取得更高職級要查雇主如何認列實際核可責任。",
+        "roleB": "從依規收件與量測發展至方法驗證、異常調查或可追溯品質管理。查能否接手一份完整的複核任務。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "一份新規格來了，舊方法的值能否直接用？",
+    "summary": "紙墊批次 K10 的來料資料和現行指示不同步。一張讀值表也有數值超出現行範圍，量具校正證明未附。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "供應端送 V2 等候研議，產線 V1 仍生效。M1 的兩筆讀值及單位可辨，沒有附相關量具校正證明。",
+    "triggerCaveat": "以現有文件只可描述差異與缺件。不能拿新規格回頭改原讀值，也不能因來源未明就推斷批次真正不合格。",
+    "rows": [
+      {
+        "stage": "變更初審",
+        "roleLabel": "化學工程師",
+        "tone": "roleA",
+        "verifiedFacts": "收到 V2，現行 V1 尚未由製程主管核准替換。",
+        "openGaps": "生效時間及後續驗收仍不清楚。",
+        "actionAndApproval": "把供應文件列未核、要求新舊差異清單與具名簽核。現行指示暫不改，交品保已知差異。"
+      },
+      {
+        "stage": "檢驗交班",
+        "roleLabel": "化學實驗室技術員",
+        "tone": "roleB",
+        "verifiedFacts": "原讀值與方法 M1 可追，按 V1 有一值超界。",
+        "openGaps": "量具證明不在資料包，未能確認偏差成因。",
+        "actionAndApproval": "保留原始讀值、版本與單位，起偏差紀錄，請品質主管核校正、檢驗紀錄及放行。"
+      },
+      {
+        "stage": "核可回覆",
+        "roleLabel": "製程與品質權責人",
+        "tone": "roleB",
+        "verifiedFacts": "各有原始文件或既有受理紀錄，交班分得出有效版本。",
+        "openGaps": "變更與品質結果要分別核定或補件。",
+        "actionAndApproval": "製程主管確認 V2 是否可生效；品質主管查證後核檢驗與放行，指明誰回覆下一班。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎樣才算可以續辦",
+    "recoveryAcceptanceCriteria": "生效版查得到核准日期；原批號、M1、兩筆數字及校正空欄都有留底，兩軌各知道要找誰回補。做過確認的人能從交班資料重演比較。",
+    "defenseLayerNote": "用紙面卡練習對文件及列證據。所有材料與值由本文合成，不擷取廠內紀錄，不做製程操作。"
+  },
+  "payAndCerts": {
+    "title": "薪資與資格｜先分廠內工程、檢驗和法定簽證",
+    "summary": "化工技術員是調查大類。用同城同雇用比薪資時，還要核工作內容、輪值和驗收責任。",
+    "salaryHeading": "化學工程師與化工技術員市場背景",
+    "salaryBody": "勞動部 114 年調查表 3 的工業及服務業全體中，化學工程師 114 年 7 月經常性薪資新臺幣 67,901 元，113 年全年薪資所得 119.2 萬元；化工技術員分別為 48,305 元、78.4 萬元。表 5 製造業總計同順為 69,725 元、129.2 萬元及 48,983 元、80.2 萬元。月欄是 114 年 7 月底在職，年欄是 113 年全年均在職，皆為全時受僱。政府機關、小學以上各級公私立學校、自營及兼職等排除；公立研究單位如為政府機關、大專校院的實驗室聘任及接案須另核。化工技術員涵蓋其他分工，不能直接當這個固定職名的個別薪資。\n\n本薪、固定津貼、輪班津貼與績效應分開。化學工程師問停線支援、工程例會、外勤或設備試用是否列入班務。實驗室技術員問夜班、前置文件、複核、備品和急件如何算工時，也核有無保證月份。只能等年度成果確認的數字先留未知。\n\n比較兩份同城同雇用形式的聘書，記結算日期及一般班與加班各幾小時。用一年可確定的給付除估計總工時，再獨立對照績效、升等條件及班務對下班生活的影響。若承擔變更、偏差或覆核，問調薪有沒有認列且由誰提報。",
+    "certs": [
+      {
+        "name": "化學工程技師與廠內任用",
+        "officialScope": "化學工程是專技高考技師類科。技師法對證書及依法執業另有要求，適用的簽證由符合該權責者辦理。",
+        "workplaceBoundary": "廠內製程與改善職依工作說明及公司分工；法律或案件另要求簽證時才核受託範圍、類科及執業文件。",
+        "verificationTips": "先問要做製程、改善、品保或法定專業簽署。若有受託簽證，核業務、證書和執業證明。",
+        "officialLinks": [
+          {
+            "label": "技師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022"
+          },
+          {
+            "label": "專技高考技師考試規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=R0040049"
+          }
+        ]
+      },
+      {
+        "name": "實驗室技術能力與檢定",
+        "officialScope": "勞動部 115 年全國技能檢定公告第 2 梯次有 12300 化工乙、丙級。下一梯應讀當期簡章、級別及報檢資格。",
+        "workplaceBoundary": "實驗室認證證明機構在特定範圍有能力；個人的證書、雇主授權及結果核可另外確認。",
+        "verificationTips": "看雇主是否要求檢定、認可培訓及證明，何時能承擔原始紀錄、設備查驗和偏差交班。",
+        "officialLinks": [
+          {
+            "label": "勞動部 115 年全國技能檢定公告",
+            "href": "https://ws.wda.gov.tw/Download.ashx?n=5YWs5ZGKMTE15bm05bqm5YWo5ZyL5qqi5a6a5LmL5qKv5qyh44CB6IG36aGe57Sa5Yil44CB5aCx5ZCN5Y%2BK5ris6Kmm562J55u46Zec5LqL6aCFKDExNDA4MjnlhazlkYopLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvOTc2Ny8xODMzNjMvMDExYTc0YTQtMmQwYi00ZGU4LThkMDEtODhhMzFhODE2YjY4LnBkZg%3D%3D#page=5"
+          },
+          {
+            "label": "勞動部技能檢定中心",
+            "href": "https://www.wdasec.gov.tw/"
+          },
+          {
+            "label": "TAF ISO/IEC 17025 測試實驗室",
+            "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "寫進聘書的三項問題",
+    "interviewChecklistQuestions": [
+      {
+        "label": "保底與輪值",
+        "question": "保證本薪、固定津貼、加班與備勤如何分列？"
+      },
+      {
+        "label": "核可責任",
+        "question": "新手參加變更審查或檢驗複核嗎？評估方式影響哪一級？"
+      },
+      {
+        "label": "成長條件",
+        "question": "是否能看一張去識別的批號、有效版和偏差單，找出我該負責的段落？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "桌面作品",
+    "title": "四週作品｜做變更摘要或檢驗證據包",
+    "summary": "每週用本文紙墊卡或指定的公開欄位。用紙筆或試算表即可；公開材料只用來核欄位及權責。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "變更核對短件",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "抄離線題卡的 K10、V1、V2 與權責，照工研院測試驗證服務的規格欄做變更清單。每版至少有來源、現行狀態和待核人。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用原卡的 V1 與待核 V2，列導入、成品品質與工作指示三種影響。交一頁摘要，把既有證據與要補文件分欄。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "想像合成補件只把 V2 蓋收到章。把第 2 週摘要重做，舊版維持有效，能用一句話說明收到章能證與不能證什麼。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "用第 3 週紀錄寫製程報告便條：K10、變更版、待驗條件、核可人與下次回報。請旁人從便條找出何時仍不能更新。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "批號、讀值與偏差卡",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀 TAF 測試實驗室認證頁的測試領域及試驗類別、產品歸屬、代碼；無網路可看離線題卡第一段。再從第二段取 K10、兩筆原值、M1 和校正缺欄，交一張試驗欄與批次紀錄分明的表。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用題卡 V1 的區間比兩筆值，並在副本註上日期「練習日」，原卡仍留。交比對結果、原值及未知校正。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "假設補到一張「其他儀器」校正單。把它當合成附件，查是否能補本案的證明；交附件的可用範圍及待查原因。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "用前三週的原件和副本寫交班單，列哪筆超界、缺件及品質主管核可。另一人依資料可重算，能說出誰不是放行人。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "用自己的工作偏好核兩個職缺",
+    "summary": "先選想承擔的成果，再挑可以接受的工作日。相同的產品，工作的結束條件仍可完全不同。",
+    "skillsHeading": "技能｜哪個工作樣本想帶去面試",
+    "skillsOptions": [
+      {
+        "id": "version",
+        "track": "roleA",
+        "label": "核規格變更",
+        "summary": "用舊指示和新供應文件做差異，讓人查資料、責任與生效時間。",
+        "interviewQuestions": [
+          "變更評估是否需跑設備和品質驗收？"
+        ]
+      },
+      {
+        "id": "risk",
+        "track": "roleA",
+        "label": "寫可驗收的導入條件",
+        "summary": "把良率或品保要求具體列成後面能查的欄。",
+        "interviewQuestions": [
+          "試量產準備有哪些要和其他部門一起做？"
+        ]
+      },
+      {
+        "id": "reads",
+        "track": "roleB",
+        "label": "保留可追的原始紀錄",
+        "summary": "整理批號、規格版、方法版、單位和量具查驗。",
+        "interviewQuestions": [
+          "誰能調閱原始資料，結果在簽核前怎麼留？"
+        ]
+      },
+      {
+        "id": "devi",
+        "track": "roleB",
+        "label": "追一張偏差單",
+        "summary": "一個讀值超界與一個校正欄空白各有該問的人。",
+        "interviewQuestions": [
+          "有機會跟品保追到複核結果嗎？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜哪種代價可以接受",
+    "conditionsOptions": [
+      {
+        "id": "multi",
+        "track": "roleA",
+        "label": "能處理多方改版",
+        "summary": "前後班、設備、採購和品保可能有不同期待。需要留時間協調。",
+        "interviewQuestions": [
+          "變更卡住要自行找各方，還是有值班主管協調？"
+        ]
+      },
+      {
+        "id": "plant",
+        "track": "roleA",
+        "label": "能兼顧現場與證據",
+        "summary": "出現緊急交付時也需核現場狀況和書面核准。",
+        "interviewQuestions": [
+          "夜間支援及停線有明確時段與補休嗎？"
+        ]
+      },
+      {
+        "id": "repeat",
+        "track": "roleB",
+        "label": "能重複核小差異",
+        "summary": "看起來一樣的標籤或方法也必須逐筆看版次。",
+        "interviewQuestions": [
+          "收件尖峰有沒有保留複核時間？"
+        ]
+      },
+      {
+        "id": "lab",
+        "track": "roleB",
+        "label": "能接受實驗室安排",
+        "summary": "看儀器、工作單、跨班與急件的時間如何搭配。",
+        "interviewQuestions": [
+          "尖峰或變更時有第二人能協助讀原紀錄嗎？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "試用期可不可以看到一次完整變更或品質複核？",
+      "臨場與行政工時會怎麼排？"
+    ],
+    "crossTrackNote": "有的職缺同時碰製程、檢驗及品管。看報告誰主責、誰核准，以及每班真正花時間的工作。",
+    "offlinePrintHint": "印題卡，圈出你想承擔的兩個欄位。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜寫一張規格變更單或一張偏差便條",
+    "summary": "任選一軌。用本頁合成紙墊卡，寫三句可交給下一位同仁的話。材料欄位借工研院公開測試服務和 TAF 認證說明。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "工研院測試驗證服務",
+        "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=14&MmmID=1036233405457223112&SiteID=1"
+      },
+      {
+        "label": "TAF ISO/IEC 17025 測試實驗室",
+        "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "公開測試服務列測試與規格。TAF 認證頁按化學、機械、光學等領域開列，查試驗類別、產品歸屬和代碼。下列批次與讀值全是合成。\n\n來料 K10。供應端送 V2 尚未核定，產線使用 V1。方法 M1 原始兩個讀值為 10.1 和 10.4 毫米；V1 紙面區間為 10.0 至 10.3 毫米。沒有量具校正證明。\n\n製程主管核規格變更，品質主管核查驗及放行。原版與原讀值留存，原因及 V2 生效時間未知。",
+    "taskA": {
+      "title": "工程軌｜交變更便條",
+      "instruction": "列目前版與待核版、批號和未知。寫暫緩變更的理由及哪個主管能核。"
+    },
+    "taskB": {
+      "title": "檢驗軌｜交偏差便條",
+      "instruction": "寫狀態、方法和原值，按 V1 指出落在範圍內和超界者。說校正及由誰複核。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：K10、現行 V1 與待核 V2，未知不補猜。",
+      "共用：留原件，未獲適當核可不改狀態。",
+      "A軌：指出 V2 未核生效，仍按 V1 追文件。",
+      "A軌：製程主管核變更，品質另有放行權。",
+      "B軌：M1 的 10.1 在 V1 內，10.4 超界且原值留存。",
+      "B軌：校正證明缺，品質主管核查驗與放行。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "K10 收到的 V2 尚未生效，產線仍用 V1。兩版文件和原讀值都保留，先不改工作指示。補查何時生效、誰提案及本批偏差原因，請製程主管核變更。品質主管仍核是否放行；下次交班把待核版本和缺件一起列出。若未確認則維持原有狀態。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "K10 的 V2 尚待核，依 V1 區間檢視方法 M1。原值十點一毫米在範圍內，十點四毫米超界；兩值與原件都應留存。量具校正證明缺，不能補猜原因，先起偏差並請品質主管核查驗與放行。交下一班時保留待核狀態，不更新批次放行，等品質窗口書面答覆。"
+  },
+  "tools": {
+    "title": "知道想做哪份工作，再查自己合不合適",
+    "summary": "四個入口各能回答一個問題。從活動、班務到面試，不必在同一關就定職稱。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "對照現場與研究興趣",
+        "description": "看六類活動，回來比較改版、核值和交班。",
+        "purposeHint": "想用活動找方向。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "整理偏好的班務",
+        "description": "把工作方式和環境偏好拿來比現場及固定檢驗。",
+        "purposeHint": "已在看兩個職缺。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "再比一組實際工作",
+        "description": "可把設備、品保或材料研究與目標職併排讀。",
+        "purposeHint": "想核同一產業不同分工。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "留下一個可追問題",
+        "description": "記你想做的紙面作品及一道薪酬或核可問題。",
+        "purposeHint": "要去面談。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "化學工程師職業檔案",
+        "href": "/zh-TW/career/jobs/chemical-engineers"
+      },
+      {
+        "label": "化學實驗室技術員職業檔案",
+        "href": "/zh-TW/career/jobs/chemical-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "發現規格改版，工程師和技術員如何分工？",
+      "answer": "工程先確認新文件由誰核和何時生效，交一張變更差異。技術員保留原測值及方法版，報告哪一筆可比、哪一筆已列偏差。製程和品保按受授權責任分別核可。"
+    },
+    {
+      "id": "faq-2",
+      "question": "化工科畢業一定得先考技師嗎？",
+      "answer": "看實際工作。公司工程改善可聘用符合內部要求者；涉及法律及案件要求的簽證，核職務是否屬化學工程技師的執業範圍及其他規定。相關檢定及雇主授權各有用途。"
+    },
+    {
+      "id": "faq-3",
+      "question": "技術員可不可以轉製程工程？",
+      "answer": "可用批次偏差追查、方法版和結果紀錄作準備，再補製程理解、設備適配、風險及跨組交接。投遞前讀雇主接受的學歷與產線經驗。"
+    },
+    {
+      "id": "faq-4",
+      "question": "兩份同城的聘書要問哪些薪酬細節？",
+      "answer": "先列保底本薪、固定津貼、保證月數，浮動獎金另列。再問誰定職級及調薪、變更或偏差複核如何採認。請看去識別交付範例，查工作只錄值或傳表，還是能核條件、追異常和交複核。最後限同城、同雇用類型，按正常、加班、待命、交通等有效工時折算。"
+    },
+    {
+      "id": "faq-5",
+      "question": "實驗室有 TAF 認證，是否每種報告都同範圍？",
+      "answer": "先查實驗室認證的範圍及效期，再查報告實際使用的方法及欄位，範圍外的服務應另行區分。認證屬機構能力；會哪些儀器、誰簽署則回人員訓練和內規。"
+    },
+    {
+      "id": "faq-6",
+      "question": "2026 年 AI 可以先寫偏差報告嗎？",
+      "answer": "在雇主允許的已去識別或合成資料上，可整理格式、單位和差異清單。工程師仍查版本、生效和風險；技術員回核批號、讀值與校正證明。寫進正式文件及放行前須人員複核，不能用 AI 補猜缺值。"
+    },
+    {
+      "id": "faq-7",
+      "question": "試做為什麼只保留紙面？",
+      "answer": "這一頁要練的是原資料、版本和授權。真實現場需要依場域、規格、方法和訓練工作，手上的合成紙卡已足夠比較兩種交接。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "臺灣調查全體與製造業",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查定義",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部完整報告表 3 工程",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部完整報告表 3 技術與檢驗",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=32"
+        },
+        {
+          "label": "勞動部完整報告表 5 工程",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=40"
+        },
+        {
+          "label": "勞動部完整報告表 5 技術",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=42"
+        }
+      ]
+    },
+    {
+      "id": "hire",
+      "title": "技師、技能檢定和職缺工作內容",
+      "links": [
+        {
+          "label": "技師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022"
+        },
+        {
+          "label": "專技高考技師考試規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=R0040049"
+        },
+        {
+          "label": "勞動部 115 年全國技能檢定公告",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=5YWs5ZGKMTE15bm05bqm5YWo5ZyL5qqi5a6a5LmL5qKv5qyh44CB6IG36aGe57Sa5Yil44CB5aCx5ZCN5Y%2BK5ris6Kmm562J55u46Zec5LqL6aCFKDExNDA4MjnlhazlkYopLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvOTc2Ny8xODMzNjMvMDExYTc0YTQtMmQwYi00ZGU4LThkMDEtODhhMzFhODE2YjY4LnBkZg%3D%3D#page=5"
+        },
+        {
+          "label": "勞動部技能檢定中心",
+          "href": "https://www.wdasec.gov.tw/"
+        },
+        {
+          "label": "台灣就業通雇主檢驗職務樣本",
+          "href": "https://job.taiwanjobs.gov.tw/internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=2452469"
+        },
+        {
+          "label": "台灣就業通雇主研發職務樣本",
+          "href": "https://job.taiwanjobs.gov.tw/internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=70375"
+        },
+        {
+          "label": "台灣就業通檢法開發技術員職務",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/company_desc2.aspx?BRANCH_ID=&EMPLOYER_ID=50797"
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "title": "測試驗證與認證範圍",
+      "links": [
+        {
+          "label": "工研院測試驗證服務",
+          "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=14&MmmID=1036233405457223112&SiteID=1"
+        },
+        {
+          "label": "TAF ISO/IEC 17025 測試實驗室",
+          "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/"
+        },
+        {
+          "label": "全國認證基金會認證與中小企業",
+          "href": "https://www.taftw.org.tw/report/2025/57/WAD/"
+        }
+      ]
+    }
+  ]
+}

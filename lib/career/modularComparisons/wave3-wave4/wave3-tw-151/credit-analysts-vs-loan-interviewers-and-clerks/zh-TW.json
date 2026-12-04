@@ -1,0 +1,616 @@
+{
+  "pairId": "credit-analysts-vs-loan-interviewers-and-clerks",
+  "locale": "zh-TW",
+  "title": "授信分析師 vs 貸款受理與文件經辦：收入佐證少一個月，誰清點誰寫審查",
+  "description": "同一份貸款收件清冊，區分授信分析師與貸款受理與文件經辦的補件、證據、權限與薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "申請資料列表要三個月收入證明，收件夾裡卻只找到一月和三月。貸款受理與文件經辦要記二月沒收到、確認補件及轉交；授信分析師要看已到的材料支持哪些描述，並把不能判斷的地方交覆核。喜歡跟申請人講清下一步與整理進度，先看受理；喜歡查證明是否足夠、向主管寫有理由的意見，先看授信。兩份工作都不靠職名直接取得核貸權。",
+    "roleA": {
+      "badgeTitle": "授信分析師",
+      "riasecLabel": "何倫 CEI",
+      "aliases": "授信分析師、徵審、授信審查等相關職稱；職缺可偏企業或個人。",
+      "keywords": "授信、徵信、證明、審查意見"
+    },
+    "roleB": {
+      "badgeTitle": "貸款受理與文件經辦",
+      "riasecLabel": "何倫 CES",
+      "aliases": "貸款受理與文件經辦、貸款作業、放款作業相關職稱。各雇主可拆成不同團隊。",
+      "keywords": "收件、補件、文件版本、查詢授權"
+    },
+    "interviewBoundaryTitle": "面試請看一筆缺件怎麼交",
+    "interviewBoundaryQuestions": [
+      "分析師是從哪一步接件，覆審與核貸是否分開？",
+      "收件人員應說資料未齊，還是可代發補件通知，權限如何核？"
+    ],
+    "riasecBoundaryNote": "何倫描述對研究、常規與溝通活動的偏好。看是否願意追文件或讀證明，再用職缺的作業方式檢驗。"
+  },
+  "topology": {
+    "title": "清冊的缺欄與審查的缺證，不靠猜填",
+    "summary": "當二月附件未見，兩份工作同時可做交件，但看到空格的理由不同。一個要追文件，另一個要標結論只從哪些資料來。",
+    "ariaLabel": "左邊寫證據範圍，右邊寫收件版本",
+    "leftZoneTitle": "授信端界定證據範圍",
+    "leftSteps": [
+      {
+        "title": "辨期間與證明目的",
+        "detail": "先查一月和三月分別是哪段期間、有哪個檔案來源。二月沒有文件，整季佐證不全。"
+      },
+      {
+        "title": "把仍不能判斷列出",
+        "detail": "先寫來源與月份限制，再看是否有合法授權可查。缺欄不當作同意，不能用其餘資料替二月補。"
+      },
+      {
+        "title": "交授信主管覆核",
+        "detail": "用證據清冊寫待補、授權待確認及下一步，等覆核而不提前承諾。"
+      }
+    ],
+    "centerZoneTitle": "貸款收件清冊 F3",
+    "upperBridge": {
+      "title": "收件整理給分析",
+      "line1": "標受理的具體月份、版本、補件去向。",
+      "line2": "一起說明查詢授權未完成。"
+    },
+    "lowerBridge": {
+      "title": "分析回報真正缺口",
+      "line1": "說明缺少範圍，有新證明時要覆核原稿。",
+      "line2": "受理人按權限追文件，分析主管接判斷。"
+    },
+    "rightZoneTitle": "文件端先清點、再追件",
+    "rightSteps": [
+      {
+        "title": "建立收件版本",
+        "detail": "分出收到二份與預期三份，做日期、來源及待補清單。物件沒到先不要建成功號。"
+      },
+      {
+        "title": "分開授權和文件",
+        "detail": "有兩個附件也沒有代表客戶同意查詢。未勾欄交所屬主管查正式程序。"
+      },
+      {
+        "title": "回報流程與時點",
+        "detail": "送待補版本，提醒如何留回條；接手人未核前不標已完成，更不給客戶額度答案。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "受理、審查、核准三段分開看",
+    "summary": "前五列先看成果與經常遇到的工作型態。另三列進一步比較學習、交接和轉職。",
+    "roleAColumn": "授信分析師",
+    "roleBColumn": "貸款受理與文件經辦",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "主交付",
+        "roleA": "審查意見及支持材料，指出能與不能支持的範圍，交覆核。",
+        "roleB": "申請收件紀錄、文件版本、補件清單及辦理狀態，給審查或第二線。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "常見雇主場域",
+        "roleA": "銀行企業金融、消費授信或授信審查。新案、展期及覆審的資料要求各異。",
+        "roleB": "銀行分行、放款作業中心或受託後台。收件、簽約前檔案及撥款作業可能由不同單位負責。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一線工具",
+        "roleA": "授信報告、財務與收入資料、查詢授權欄、審查追蹤表。資料庫及查詢權由雇主管控。",
+        "roleB": "文件清冊、受理介面、版本與補件紀錄。問是否需接電話、櫃台或只做後台。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "坐班看細節與來源，需解釋自己保留的疑問。壓力在時限和判斷可受追問。",
+        "roleB": "反覆收件、掃描或問缺件，容易遇到申請人急著催進度。需分辨能答與要轉的一句話。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "核決分層",
+        "roleA": "可交建議、補證或分析，由具機構書面授權的人核決，授信人員不能只看職名取得。",
+        "roleB": "收件主管依組織確認收件與交件流程。核貸是否通過，不以資料已收齊、作業完成來判。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "學習怎麼驗證",
+        "roleA": "從會計、風險、業務或營運轉入，先練原件差異與結論書寫，再核職缺的分析與訓練。",
+        "roleB": "從行政、櫃台或客服轉入，可用清單及版本解釋補件流程，問個資和授權的訓練。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "跨部門交接",
+        "roleA": "把補來的原始件及修改後意見聯動，說明哪項只是更齊及哪項仍須覆核。",
+        "roleB": "寫清哪個時點收到什麼、誰確認被授權、是否仍待補，讓下一棒直接看懂。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "延伸分工",
+        "roleA": "可深化徵審、覆審、企業財務或風險。分析權與簽核責任需要隨職級另核。",
+        "roleB": "可走受理品質、放款交接或行政主管。若希望轉審查，查有無做證據解讀，而非只打字。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "F3 二月缺附件，誰能讓流程往下走",
+    "summary": "同一份匿名貸款收件清冊。一至三月預期三份收入佐證，兩軌按能閱覽的紙卡寫責任，不操作真實查詢。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "收到一月和三月附件，二月未收到。信用查詢同意欄未勾。",
+    "triggerCaveat": "未有核貸、額度或資料查詢授權。收件主管核補件與轉交，授信主管覆核審查意見。",
+    "rows": [
+      {
+        "stage": "先把證據說清",
+        "roleLabel": "授信分析師",
+        "tone": "roleA",
+        "verifiedFacts": "收到兩個月佐證，二月不在附檔中。",
+        "openGaps": "整段證據不完整，信用查詢未獲勾選，不判信用或實際可貸。",
+        "actionAndApproval": "列月分、資料來源和補證，交授信主管覆核。"
+      },
+      {
+        "stage": "補件流程狀態",
+        "roleLabel": "貸款受理與文件經辦",
+        "tone": "roleB",
+        "verifiedFacts": "收一月、三月兩份，清冊要求三份。",
+        "openGaps": "二月仍待補，查詢同意及補件回條未確認。",
+        "actionAndApproval": "交收件主管核後續承辦，先不標齊件或已核貸。"
+      },
+      {
+        "stage": "核准與接手",
+        "roleLabel": "收件及授信主管",
+        "tone": "roleB",
+        "verifiedFacts": "有可重算的份數、月份和授權欄。",
+        "openGaps": "不同工作各有下一步，沒有可用核准。",
+        "actionAndApproval": "收件主管安排補件；授信主管按授權核分析。紙面維持待補及待查。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "可以重驗的清單要有什麼",
+    "recoveryAcceptanceCriteria": "第三人要能從月份算出兩實收和一缺，看到哪欄同意還沒完成，知道受理進度與結論由不同角色確認。",
+    "defenseLayerNote": "題面只證明哪個月沒附件，不代表那月無收入，或同意欄未勾就是現實案件必定拒絕。"
+  },
+  "payAndCerts": {
+    "title": "同在銀行，職類統計只能提供背景",
+    "summary": "兩職的待遇要回受理品質和分析責任的聘用安排。薪資參考從相符行業及寬組開始。",
+    "salaryHeading": "勞動部全體風險控管與銀行業欄",
+    "salaryBody": "勞動部 114 年調查表 3 工業及服務業全體，風險控管人員 114 年 7 月平均經常性薪資新臺幣 75,500 元、113 年全年平均薪資所得 138.1 萬元，信用及貸款人員 61,554 元、116.9 萬元。表 13 銀行業同期間、同單位，風險控管 83,199 元、138.5 萬元，信用及貸款 64,608 元、115.7 萬元。月欄指 114 年 7 月底在職，年欄指 113 年全年均在職，兩者都是全時受僱。排除政府機關、小學以上公私立學校、兼職和自營。銀行短期、派駐及受託情形要先核是否入樣本。風險控管、信用及貸款人員都是參考寬組，未單列這兩個固定職業，也無從算同城精確職缺差額。\n\n受理工作要查固定月薪、分行或輪班固定津貼，是否須追個人受理件數。分析工作要確認底薪、保證月數、覆核或績效如何計算，出差訪視及代跑文件會不會另給。條件給付與固定津貼分欄，問試用及輪調起算日期。\n\n比較同城、同職等、同雇用型態和同工時的年度保證金額。把受理尖峰、到外點交件、覆審加班與通勤都估進時間。若有分行或外包工作，問雇主、管理及轉正，記錄獎金給付條件而不假設人人拿得到。",
+    "certs": [
+      {
+        "name": "授信評估與核決",
+        "officialScope": "金管會問答有一題談還款來源，另一題的分層授權限不動產鑑估內部作業。授信核決另按銀行書面授權。第一銀行招募所列企金與審查經驗限該雇主。",
+        "workplaceBoundary": "依機構書面授權才能按範圍核可，初階授信能力測驗可依聘用採認；測驗及訓練不授予資料取得或核貸權。",
+        "verificationTips": "查徵信、授信分析與覆審分工。帶合成附件練講來源、缺口和交接，不帶真案。",
+        "officialLinks": [
+          {
+            "label": "金管會銀行不動產貸款風險問答",
+            "href": "https://law.banking.gov.tw/Chi/GetLawFile.ashx?FileID=0000316302#page=8"
+          },
+          {
+            "label": "央行研究會訊授信原則",
+            "href": "https://www.cbc.gov.tw/tw/cp-432-84980-4A34D-1.html"
+          },
+          {
+            "label": "國泰世華銀行消費借款申請書",
+            "href": "https://www.cathaybk.com.tw/cathaybk/-/media/348ff0248c264b9e931ef349afe2977f.pdf?sc_lang=en#page=1"
+          },
+          {
+            "label": "第一銀行徵授信經驗行員招募",
+            "href": "https://www.firstbank.com.tw/sites/2026recruit/"
+          },
+          {
+            "label": "台灣金融研訓院初階授信人員專業能力測驗",
+            "href": "https://www.tabf.org.tw/LicenseExamList.aspx?ExamCode=011&ShowFull=0"
+          }
+        ]
+      },
+      {
+        "name": "貸款文件經辦與資料權限",
+        "officialScope": "申請表上的個資告知、信用查詢欄及附件屬不同資料用途。《個人資料保護法》有相應規範。",
+        "workplaceBoundary": "是否接觸實際查詢、客戶通知、撥款或只做收件，需看機構授權。文件經辦不以職稱自動核貸。",
+        "verificationTips": "問面試單位的收件、補件、客戶回覆及主管授權，並核教育、職級及部門條件。",
+        "officialLinks": [
+          {
+            "label": "國泰世華銀行消費借款申請書",
+            "href": "https://www.cathaybk.com.tw/cathaybk/-/media/348ff0248c264b9e931ef349afe2977f.pdf?sc_lang=en#page=1"
+          },
+          {
+            "label": "國泰世華銀行消費借款申請書第二頁",
+            "href": "https://www.cathaybk.com.tw/cathaybk/-/media/348ff0248c264b9e931ef349afe2977f.pdf?sc_lang=en#page=2"
+          },
+          {
+            "label": "個人資料保護法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=I0050021"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "問分工時可以拿一個缺月案",
+    "interviewChecklistQuestions": [
+      {
+        "label": "核上游交件",
+        "question": "如果兩份附件齊了但同意欄未勾，受理主管如何接？"
+      },
+      {
+        "label": "核分析資源",
+        "question": "審查人能看到哪些原件，缺二月時由誰發出補件？"
+      },
+      {
+        "label": "定級與替代",
+        "question": "懂得覆核與解釋缺口是否計入等級，或新人只批次歸檔？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "桌面作品",
+    "title": "用清冊做一個可覆核的紙面作品",
+    "summary": "比較國泰世華、臺灣中小企業銀行兩份公開空表，再讀本頁 F3 與離線補件。只讀欄名，不填個資或送件。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "做審查意見草稿",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀公開消費借款申請書實體第 1 頁的還款來源及信用查詢同意欄。以 F3 寫月份與缺口。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "做一張來源對照。離線用國泰世華第 1 頁「還款來源、信用查詢同意」及臺灣企銀第 1 頁「年收支」、第 3 頁「個資蒐集處理利用同意文字、收入證明附件勾選」。把還款陳述、附件與授權分三欄，不把任一欄替代佐證。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "加 F3b 合成紙卡「二月附件已到，附件版本二，同意欄仍未勾」。依前兩週欄位對照記新增附件的版次，檢查同意仍未勾、無查詢授權，亦不可補填收入判斷。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交兩版審查意見草稿，請同伴重查時間、範圍、授信主管與查詢限制。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "做收件版次清冊",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀紙面申請書第 1 頁的同意欄，另畫 F3 的預期月份、實收及補件欄。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "做收件欄位對照。離線可用國泰世華第 1 頁「還款來源、信用查詢同意」及臺灣企銀第 1 頁「年收支」、第 3 頁「個資蒐集處理利用同意文字、收入證明附件勾選」。用規格寫應收、實收與同意三欄，留兩表無法互填的欄。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "用 F3b「二月版本二到件、同意欄仍空白」產出新清單，保留舊版、查詢欄原值與受理主管的覆核欄。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交補件及轉交追蹤表，由同伴按原卡驗是否一看就能分出收件、查詢與核貸狀態。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "選會讓你想追下去的差異",
+    "summary": "技能和實際環境分欄選。先看兩種成品能否想像自己整週在做。",
+    "skillsHeading": "想試的技能",
+    "skillsOptions": [
+      {
+        "id": "coverage",
+        "track": "roleA",
+        "label": "讀期間證據",
+        "summary": "從三個月中找缺的時段，寫能支持和不能支持的範圍。",
+        "interviewQuestions": [
+          "主管需要什麼文件支持評估？"
+        ]
+      },
+      {
+        "id": "evidence",
+        "track": "roleA",
+        "label": "講清為何留未知",
+        "summary": "把未見原件和原件證明某事做清楚分別。",
+        "interviewQuestions": [
+          "有沒有要說明不同意見及覆核回饋？"
+        ]
+      },
+      {
+        "id": "receipt",
+        "track": "roleB",
+        "label": "讓收件可重算",
+        "summary": "抄出有哪些附件、版本、還待補什麼。",
+        "interviewQuestions": [
+          "收件到補件有沒有清單及回條？"
+        ]
+      },
+      {
+        "id": "notice",
+        "track": "roleB",
+        "label": "問補件與權限",
+        "summary": "讓下一棒知道同意仍空白，找具權責人安排。",
+        "interviewQuestions": [
+          "新手能做通知，還是只標返工？"
+        ]
+      }
+    ],
+    "conditionsHeading": "能接受的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "detail",
+        "track": "roleA",
+        "label": "久坐讀資料與判斷",
+        "summary": "問文件深度與忙季，是否要跨單位解釋覆審。",
+        "interviewQuestions": [
+          "工作時間有多少在查原件與寫意見？"
+        ]
+      },
+      {
+        "id": "approval",
+        "track": "roleA",
+        "label": "評估受覆核",
+        "summary": "同份稿件可能多次被追問，問是否有資深同事回饋。",
+        "interviewQuestions": [
+          "決定或撰稿哪個算個人績效？"
+        ]
+      },
+      {
+        "id": "calls",
+        "track": "roleB",
+        "label": "電話與窗口維持專業",
+        "summary": "需要多次說明待補與不能承諾，問話務密度及班表。",
+        "interviewQuestions": [
+          "客戶催查時誰承接以及如何記錄？"
+        ]
+      },
+      {
+        "id": "record",
+        "track": "roleB",
+        "label": "持續耐心對文件",
+        "summary": "能接受高量重複同一個檢核，但想追到每個版本。",
+        "interviewQuestions": [
+          "是否有輪到案件接續與清單改善？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "新人會接哪些書面原證、能做什麼，是否有分層權限表可供學習？",
+      "對幾個案件要寫審查，對幾個只需做補件與版本？"
+    ],
+    "crossTrackNote": "若一份工作兼兩邊，先問資料可讀範圍、審查簽認與職等，避免做完也說不清交件。",
+    "offlinePrintHint": "把自己想接的交件寫成一條作品目標和一條工作條件。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜找出二月缺件，寫一份有限的交接",
+    "summary": "任選一軌。共用 F3 紙面清冊。只讀匿名月份和同意欄，維持原件與授權狀態。選一軌寫草稿，別登入或接觸真實資料。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "國泰世華銀行消費借款申請書",
+        "href": "https://www.cathaybk.com.tw/cathaybk/-/media/348ff0248c264b9e931ef349afe2977f.pdf?sc_lang=en#page=1"
+      },
+      {
+        "label": "金管會銀行不動產貸款風險問答",
+        "href": "https://law.banking.gov.tw/Chi/GetLawFile.ashx?FileID=0000316302#page=8"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "公開申請書第一頁分還款來源和查詢同意，金管會不動產貸款問答的還款題舉還款來源為評估事項。離線可自行畫月份、已收、待補、同意和主管。\n\nF3 預期一至三月三份收入佐證；僅收到一月與三月。二月未收到，查詢同意欄未勾。\n\n收件主管核補件與轉交，授信主管覆核意見。無資料查詢或核貸授權，沒有額度及回條。",
+    "taskA": {
+      "title": "寫證據涵蓋範圍",
+      "instruction": "註哪個月有附件、哪月未知，以及同意欄狀態。交授信主管，保持無結論。"
+    },
+    "taskB": {
+      "title": "寫補件與轉交清單",
+      "instruction": "列預期、實收與缺件分別多少、哪月；標同意與下一位審核，保留狀態。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：寫 F3 並只用匿名紙卡，查詢欄未勾。",
+      "共用：原件及核貸狀態不改。",
+      "A軌：一、三月收到，二月無證，不能推無收入或整季。",
+      "A軌：授信主管覆核，別寫額度或核貸結果。",
+      "B軌：預期三份、實收兩份、二月差一份待補。",
+      "B軌：查詢不代勾，送收件主管核補件和轉交。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "F3 僅看匿名清冊。一月、三月有收入佐證，二月沒附件，不能推出二月無收入或整季已有證明。信用查詢同意未勾，先留原欄不查詢。把證據涵蓋及待補月份交授信主管覆核，請確認需哪份補證；不改原件、核貸狀態，不寫任何額度或結果。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "F3 清冊預期一到三月共三份，實收一月與三月共兩份，少二月一份，標待補。查詢同意欄未勾，照原值保留，不代填也不辦查詢。這份補件和轉交草稿交收件主管確認承辦及回條，原附件和受理狀態保留，不標齊件，未有核貸或額度。"
+  },
+  "tools": {
+    "title": "從缺件卡選下份練習",
+    "summary": "若你記得最有趣的是清點、查證或解釋，從一個行動開始。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "看偏好的工作活動",
+        "description": "先用何倫想自己對分析、整理或人際協作的偏好。",
+        "purposeHint": "適合考慮不同領域的第一步。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核工作方式",
+        "description": "拿高量收件、長文件、客戶追件等條件對照。",
+        "purposeHint": "目前作答頁與完整興趣報告範例使用簡體中文。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換一對金融分工",
+        "description": "想偏服務但不想處理貸款，回職業對比找另一對。",
+        "purposeHint": "用想做的成品決定下一對。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "把學習結果寫下來",
+        "description": "把兩軌的收件和核決問題寫成面試詢問。",
+        "purposeHint": "記下工作環境與權限先決條件。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "授信分析師職業檔案",
+        "href": "/zh-TW/career/jobs/credit-analysts"
+      },
+      {
+        "label": "貸款受理與文件經辦職業檔案",
+        "href": "/zh-TW/career/jobs/loan-interviewers-and-clerks"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "把附件收齊就可以對客戶說會核貸嗎？",
+      "answer": "收齊只代表文件到件。審查和核貸仍按內部授權；未有正式決定先說目前收件及下一步，避免把流程回覆當結果。"
+    },
+    {
+      "id": "faq-2",
+      "question": "能從未收到二月推那月沒有收入嗎？",
+      "answer": "不能。題卡只描述收到的附件。真正缺件、檔案走失、尚未上傳或無收入是不同情形，按正式補件資料回證。"
+    },
+    {
+      "id": "faq-3",
+      "question": "2026 年工具能協助兩種工作什麼？",
+      "answer": "可從已准用的文件擷取月份、核欄位是否空、整理前後版本，生成式工具可產報告草稿。是否為適用證據、可否查詢、如何覆審與正式核准仍由權責人。"
+    },
+    {
+      "id": "faq-4",
+      "question": "兩份銀行聘用談薪如何比較？",
+      "answer": "拆固定月薪、保底月數、固定津貼與條件給付，把定級與調薪掛鉤的授信報告、收件正確率及交接責任問清。問每天是否只搬檔打字，能不能做證據追蹤或補件溝通。最後同比同城、同職等、同雇用型態與工時，再補加班和交通。"
+    },
+    {
+      "id": "faq-5",
+      "question": "從櫃台或行政轉授信分析，可以先練什麼？",
+      "answer": "先做一份能追到原件的證據差異稿，能說哪些是未到、哪些已核。想轉職再核職缺是否需會計、財務或公司授信訓練及工作經驗。"
+    },
+    {
+      "id": "faq-6",
+      "question": "誰來處理真實客戶的信用查詢？",
+      "answer": "依機構權責與適用法規走，不從空白同意欄推可查。若工作真要接查詢，事前核何人操作、文件用途、告知及主管。紙面作品不需填任何私人資料。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "全體與銀行業的職類原表",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部完整報告表 3 風險控管職類",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=31"
+        },
+        {
+          "label": "勞動部完整報告表 3 信用及貸款人員職類",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=32"
+        },
+        {
+          "label": "勞動部完整報告表 13 銀行業風險控管欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=124"
+        }
+      ]
+    },
+    {
+      "id": "law",
+      "title": "授信分層、來源與資料權限",
+      "links": [
+        {
+          "label": "金管會銀行不動產貸款風險問答",
+          "href": "https://law.banking.gov.tw/Chi/GetLawFile.ashx?FileID=0000316302#page=8"
+        },
+        {
+          "label": "央行研究會訊授信原則",
+          "href": "https://www.cbc.gov.tw/tw/cp-432-84980-4A34D-1.html"
+        },
+        {
+          "label": "銀行公會會員授信準則發布頁",
+          "href": "https://www.ba.org.tw/memberStandard/details?id=110"
+        },
+        {
+          "label": "台灣金融研訓院初階授信人員專業能力測驗",
+          "href": "https://www.tabf.org.tw/LicenseExamList.aspx?ExamCode=011&ShowFull=0"
+        },
+        {
+          "label": "個人資料保護法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=I0050021"
+        }
+      ]
+    },
+    {
+      "id": "form",
+      "title": "銀行申請書及公開收件例",
+      "links": [
+        {
+          "label": "國泰世華銀行消費借款申請書",
+          "href": "https://www.cathaybk.com.tw/cathaybk/-/media/348ff0248c264b9e931ef349afe2977f.pdf?sc_lang=en#page=1"
+        },
+        {
+          "label": "國泰世華銀行消費借款申請書第二頁",
+          "href": "https://www.cathaybk.com.tw/cathaybk/-/media/348ff0248c264b9e931ef349afe2977f.pdf?sc_lang=en#page=2"
+        },
+        {
+          "label": "臺灣中小企業銀行個人貸款申請書",
+          "href": "https://www.tbb.com.tw/zh-tw/-/media/tbb/files/zh-tw/about/information/download/forms/loan/personal-loan-application.pdf?hash=0806975ED225D77994D519FEA7F5AB49&sc_lang=zh-tw#page=1"
+        },
+        {
+          "label": "臺灣企銀個人貸款申請書同意與附件",
+          "href": "https://www.tbb.com.tw/zh-tw/-/media/tbb/files/zh-tw/about/information/download/forms/loan/personal-loan-application.pdf?hash=0806975ED225D77994D519FEA7F5AB49&sc_lang=zh-tw#page=3"
+        },
+        {
+          "label": "金融消費評議中心如何申請",
+          "href": "https://www.foi.org.tw/Article.aspx?Arti=44&Lang="
+        },
+        {
+          "label": "永豐銀行作業中心招募資料",
+          "href": "https://www.ncyu.edu.tw/fin/ServerFile/Get/fdf2877a-f375-4c91-b597-0c495b7d2895?nodeId=6219&sId=245207#page=4"
+        },
+        {
+          "label": "台新銀行貸款餘額證明申請書",
+          "href": "https://www.taishinbank.com.tw/TSB/export/sites/TSB/files/10803.pdf#page=1"
+        }
+      ]
+    }
+  ]
+}

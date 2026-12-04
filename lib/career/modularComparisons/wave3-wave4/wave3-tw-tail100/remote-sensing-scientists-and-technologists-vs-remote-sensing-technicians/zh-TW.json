@@ -1,0 +1,610 @@
+{
+  "pairId": "remote-sensing-scientists-and-technologists-vs-remote-sensing-technicians",
+  "locale": "zh-TW",
+  "title": "遙測研究與分析人員 vs 航遙測圖資技術人員：影像有空缺，誰補圖，誰能下研究結論？",
+  "shortTitle": "遙測研究與分析人員 vs 航遙測圖資技術人員",
+  "description": "從臺灣正射影像與衛星圖幅出發，比較遙測研究、航遙測圖資技術、應徵門檻與薪資代理列，用一份紙上試做分清工作。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "六格地圖還有一格被雲遮、一格來自不同季節，主管問能不能用來說明今年的土地變化。航遙測圖資技術人員要交一份知道哪裡補圖、哪版可用的清冊；遙測研究與分析人員要交一份寫明分母、比較條件及限制的備忘。喜歡把檔案整理到下一手能用，先看航遙測技術。想追問影像差異能支持什麼解釋，先看分析職。兩類職缺都會碰圖，面談應看資料製作和方法判斷各由誰負責。",
+    "roleA": {
+      "badgeTitle": "遙測研究與分析人員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "職缺搜尋可從：衛星遙測研究助理、遙測分析、地理資料科學",
+      "keywords": "變遷判釋、比較範圍、分類、限制"
+    },
+    "roleB": {
+      "badgeTitle": "航遙測圖資技術人員",
+      "riasecLabel": "何倫 CRI",
+      "aliases": "職缺搜尋可從：航攝圖資、影像資料管理、航遙測技術助理",
+      "keywords": "圖幅、影像品質、來源、批次"
+    },
+    "interviewBoundaryTitle": "面談用一張圖問資料與結論誰核",
+    "interviewBoundaryQuestions": [
+      "研究題目與分類條件由誰定，這份職缺要寫圖表、報告或可重算程式？",
+      "圖幅遇缺件誰追，哪一個事證准更新資料庫及對外供應？"
+    ],
+    "riasecBoundaryNote": "何倫碼依本站職業興趣向量排列前三。可用來挑有興趣的活動，學經歷、能力及工作授權另核。"
+  },
+  "topology": {
+    "title": "從可查圖幅到可查結論",
+    "summary": "技術端提交來源、圖幅、解析度、資料期及缺口；研究端再核比較時段與可用範圍。補到檔案可以更新清冊，是否採進研究仍由研究端審，發布另有權責。",
+    "ariaLabel": "遙測研究與分析人員與航遙測圖資技術人員的交接",
+    "leftZoneTitle": "遙測研究與分析人員",
+    "leftSteps": [
+      {
+        "title": "定比較問題",
+        "detail": "說要看哪一區與哪一段時間"
+      },
+      {
+        "title": "分資料狀態",
+        "detail": "同季、遮蔽及異期分列"
+      },
+      {
+        "title": "核研究說法",
+        "detail": "只寫覆蓋到的範圍，送主持人審"
+      }
+    ],
+    "centerZoneTitle": "交接證據",
+    "upperBridge": {
+      "title": "先交圖幅來源",
+      "line1": "原始圖與可用版分開",
+      "line2": "比較需要知道期間與覆蓋"
+    },
+    "lowerBridge": {
+      "title": "回研究的可用範圍",
+      "line1": "指出待補圖幅",
+      "line2": "方法與更版各自覆核"
+    },
+    "rightZoneTitle": "航遙測圖資技術人員",
+    "rightSteps": [
+      {
+        "title": "記影像來源",
+        "detail": "列圖號、影像期、坐標及版本"
+      },
+      {
+        "title": "整理缺件",
+        "detail": "遮蔽與異期各留原件與待補"
+      },
+      {
+        "title": "候選交付",
+        "detail": "品質主管核批次，再按授權更新"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "比較八種工作差異",
+    "summary": "同樣使用地理資訊軟體，前一種職缺先問能判什麼，後一種先問何種圖資能交。臺灣機關和合作單位也會同時安排兩種工作。",
+    "roleAColumn": "遙測研究與分析人員",
+    "roleBColumn": "航遙測圖資技術人員",
+    "expandButtonLabel": "展開其餘 3 項",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "主要交件",
+        "roleA": "規劃比較的區域、日期與地物分類，交研究問題、方法備忘、有效樣本及不確定性。圖表要能由另一人照相同分母和來源重做。",
+        "roleB": "交圖幅索引、來源、圖層版本、影像品質及缺件紀錄。先讓接手者知道檔案是哪天、在哪個坐標系、能做什麼。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "土地變化怎麼看",
+        "roleA": "比較季節或解析度不一致時，先說何種差異可能來自資料條件。有疑似變更仍要佐證。只在部分影像可用時，不把缺區算成沒有變化。",
+        "roleB": "從圖幅、日期及資料來源檢查兩份影像是否可以一起供應。出現遮蔽、拼接與交界問題時，先分已查與待補，不替研究端下結論。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "學歷與用人",
+        "roleA": "中研院環境變遷研究中心衛星遙測及大氣資料科學助理公開徵才列大學及碩士，工作含影像資料分析、繪圖或統計歸因，甄選看程式與研究經歷。",
+        "roleB": "航遙測分署圖資供應科曾徵聘用助理，要求大學以上；地理資訊、測量、遙測或資訊背景為佳，圖資管理或系統維護經驗另列為佳。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "工具與第一份作品",
+        "roleA": "QGIS 查看網格層及資訊，另用程式或試算表留使用資料、描述統計與範圍。從第三人能否重算、能否解釋排除的圖格驗成果。",
+        "roleB": "QGIS 網格屬性、索引圖、供應平臺與整理清冊。作品要有檔名、用途和格網出入，讓原始資料取得與衍生處理都能追。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "權責",
+        "roleA": "研究者可以標疑似變更、建議補證並送主持人，不能憑圖像目測直接當正式調查結果。交研究報告前要查適用方法及發布。",
+        "roleB": "可安排檔案對照、修正命名與候選重出。供應、授權或可公開範圍以資料窗口核定，候選圖幅和已發布圖幅分開。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "臺灣原件怎麼用",
+        "roleA": "國土測繪中心的國土利用調查以地面解析度 25 公分彩色正射影像為主要判釋資料，外島搭配高解析衛星影像。公開調查方法可以當研究設計參照，跨季比較另查可比條件。",
+        "roleB": "國土測繪中心有免費查詢展示，航遙測分署 WMS 與 API 自 2026 年 7 月 15 日起改走線上填資料及發函審核，圖資介接頁列政府機關為申請對象。不因看得到就認為原始影像能任意取用、重製或再提供。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "可以轉哪一線",
+        "roleA": "有空間分析經驗可轉圖資品質、資料治理或產品應用；需補團隊交接、管理器與可供檔案清冊，改用別人接得起來的格式。",
+        "roleB": "想往研究可拿資料缺口的作品，新增採用排除原則、分類規則與結果限制，展示不能從漂亮畫面推出什麼。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "日常代價",
+        "roleA": "研究結果可能會被追問沒有證據的區域，報告有多輪重寫；計畫聘用也要核續約及發表責任。若只想固定產圖，先確認不是每天重定問題。",
+        "roleB": "整理舊例、核權利與支援其他人耗工。有時要查半天只對一處圖幅，喜歡創作新研究的人可先問資料維護和判釋的比重。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "六格資料兩格不能直接比較",
+    "summary": "情境模擬。資料已送到整理端，研究端需要一張當季摘要。",
+    "triggerLabel": "原 v1 仍保留，候選 v2 有兩格要查：",
+    "triggerBody": "十二月二日十時，候選 v2 六格；甲乙丙丁同季清楚，戊被雲遮，己為不同季節。原始與候選留存，尚未核發或公開。",
+    "triggerCaveat": "地點、資料期和圖格由編輯自編。公開方法只用來理解圖種和品質欄。",
+    "rows": [
+      {
+        "stage": "列可用條件",
+        "roleLabel": "航遙測圖資技術人員",
+        "verifiedFacts": "六格候選收到，四格同季清楚。",
+        "openGaps": "戊沒有清楚影像，己仍缺同季影像。",
+        "actionAndApproval": "分兩種原因送圖資主管核補件，保留來源。",
+        "tone": "roleB"
+      },
+      {
+        "stage": "限定研究解讀",
+        "roleLabel": "遙測研究與分析人員",
+        "verifiedFacts": "可比四格，分母是應到六格。",
+        "openGaps": "不能從四格說明另外兩格及全部。",
+        "actionAndApproval": "記有效範圍與算式，送研究主持人。",
+        "tone": "roleA"
+      },
+      {
+        "stage": "決定候選版",
+        "roleLabel": "資料窗口",
+        "verifiedFacts": "兩版與缺口可追。",
+        "openGaps": "更新與報告均未核定。",
+        "actionAndApproval": "補圖後核版及權利；研究另按其條件更新結論。",
+        "tone": "roleA"
+      }
+    ],
+    "recoveryAcceptanceTitle": "何時擴到六格？",
+    "recoveryAcceptanceCriteria": "先取得約定期間且能判讀的圖幅和來源。圖層更新由資料主管核准；已更版可通知研究端重算，是否全區可比及對外採用另行核。",
+    "defenseLayerNote": "收到、可比、資料更版和公開報告是不同狀態；每一步要能找到相應證據。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資與資格怎麼看？",
+    "summary": "遙測職名涵蓋研究與資料服務，官方表只有相關廣組。用人公告還須看個別職等與聘期。",
+    "salaryHeading": "研究發展服務與科學技術職類各有邊界",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3，數理工程及地球科學研究人員的 114 年 7 月平均經常性薪資為新臺幣 76,607 元，113 年全年均在職者平均薪資所得為 111.6 萬元；表 15 研究發展服務業子欄為 76,900 元、111.9 萬元。表 3 物理、化學及地球科學技術員是 38,908 元、60.6 萬元；表 5 製造業總欄同值，其中電子零組件製造業與化學材料及肥料製造業均未揭露。後列是鄰近技術組，無法精確估圖資技術薪資。月、年期間各自分開，也不能拿臺灣受僱廣組相減換算轉職報酬。\n\n研究職先拆薪點或月薪、保證月數、計畫聘期、年終及是否有固定續聘條件，研究差旅及資料預算另列。圖資技術受僱問交圖給付、駐點和清查加班，有按圖幅計價也核作廢或補件怎麼算。承攬案收款需扣資料、工時與外包，和員工底薪分列。\n\n同城同級比較書面保證年額及可預期工時，別把續聘或回件績效預算成保證。研究薪級可問負責驗證或研究設計是否計入；圖資技術可問是否從更名上傳成為品質和授權主責。若長期只跑既定流程而不能讀原圖與確認問題，先按支援路徑評估。",
+    "certs": [
+      {
+        "name": "航遙測圖資公開展示及介接",
+        "officialScope": "國土測繪中心提供免費查詢展示。航遙測分署該項介接限中央及地方政府機關，民眾走圖資供應平臺，介接所供資料不得自行重製或轉供。",
+        "workplaceBoundary": "公開展示、取得資料檔、原件複製和再供應是不同用途，查單一圖種及供應規定。",
+        "verificationTips": "查免費展示、介接申請、取得日期與使用限制，面談問權利審查窗口。",
+        "officialLinks": [
+          {
+            "label": "國土測繪中心｜公開查詢展示",
+            "href": "https://www.nlsc.gov.tw/cp.aspx?n=16732"
+          },
+          {
+            "label": "航遙測分署｜介接申請調整公告",
+            "href": "https://www.asrs.gov.tw/m/news/0078788"
+          }
+        ]
+      },
+      {
+        "name": "研究助理與圖資供應聘用條件",
+        "officialScope": "中研院衛星遙測研究助理和航遙測分署圖資供應科聘用助理，各有學經歷、甄選及工作欄。",
+        "workplaceBoundary": "研究聘任和資料供應權限依雇主及資料制度。課程或圖資證明不直接授予研究核發權。",
+        "verificationTips": "以當期公告看學歷、工具背景是必要還是加分，並問真正交付。",
+        "officialLinks": [
+          {
+            "label": "中研院｜衛星遙測與大氣資料科學助理",
+            "href": "https://www.1111.com.tw/job/132485253/?mid=searchlist"
+          },
+          {
+            "label": "航遙測分署｜圖資供應科聘用助理",
+            "href": "https://www.asrs.gov.tw/job/0079532"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談核對書面條件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "研究責任",
+        "question": "從製圖、資料選用到報告核發，何時可負責哪段？"
+      },
+      {
+        "label": "影像來源",
+        "question": "會讀到原始資料嗎，定期處理哪些文件或圖幅？"
+      },
+      {
+        "label": "時間與費用",
+        "question": "計畫聘期和待遇怎麼起算，支援資料服務有無值勤？"
+      },
+      {
+        "label": "學習條件",
+        "question": "哪個工作能讓新人看到問題原圖，誰帶查一次例外？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "想做的技能、能接受的工作條件分開",
+    "summary": "各圈一種想練的交件及一種願意承擔的安排，拿真正的雇主條件比。",
+    "skillsHeading": "技能｜想完成哪種交件",
+    "conditionsHeading": "條件｜想保留怎樣的工作安排",
+    "skillsOptions": [
+      {
+        "id": "check-1",
+        "track": "roleA",
+        "label": "能限縮結論",
+        "summary": "依日期與有效範圍寫有尺度的說法。",
+        "interviewQuestions": [
+          "主管會核研究假設或只收圖？"
+        ]
+      },
+      {
+        "id": "check-2",
+        "track": "roleA",
+        "label": "願意重做比較",
+        "summary": "以另一套分母或條件重算並能說出差異。",
+        "interviewQuestions": [
+          "設計比較後誰複核？"
+        ]
+      },
+      {
+        "id": "check-3",
+        "track": "roleB",
+        "label": "維護圖幅資料帳",
+        "summary": "保存時期、圖層、版次和取得依據。",
+        "interviewQuestions": [
+          "哪張清冊會被實際使用？"
+        ]
+      },
+      {
+        "id": "check-4",
+        "track": "roleB",
+        "label": "能說清圖資缺口",
+        "summary": "將遮蔽、來源不明及已補件分開。",
+        "interviewQuestions": [
+          "誰能核可替換來源？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "check-1",
+        "track": "roleA",
+        "label": "接受研究時間不固定",
+        "summary": "補資料後可能推翻前一個判斷。",
+        "interviewQuestions": [
+          "聘期、成果與續約誰評？"
+        ]
+      },
+      {
+        "id": "check-2",
+        "track": "roleB",
+        "label": "接受例行檔務",
+        "summary": "有些日子要查供應權利、文件及重出版本。",
+        "interviewQuestions": [
+          "一週有多少是支援而非圖像判讀？"
+        ]
+      },
+      {
+        "id": "check-3",
+        "track": "roleB",
+        "label": "願意等其他人簽",
+        "summary": "守資料更版及發布責任，追完不一定可改。",
+        "interviewQuestions": [
+          "何時由維護人更新？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "研究題目與分類條件由誰定，這份職缺要寫圖表、報告或可重算程式？",
+      "圖幅遇缺件誰追，哪一個事證准更新資料庫及對外供應？"
+    ],
+    "crossTrackNote": "若喜歡方法也喜歡圖資，可看影像應用或地理空間分析的混合職，請用人單位舉近一件交付物。",
+    "offlinePrintHint": "技能和條件各選一項，帶同城實際職缺核對。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜六格影像，四格能比較",
+    "summary": "五分鐘任選一軌交便條。國土測繪中心調查方法和圖台手冊有影像來源及圖層用語；以下圖格及核定為紙面情境，自編而無須看影像。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可直接對照的公開材料：",
+    "publicLinks": [
+      {
+        "label": "國土測繪中心｜國土利用調查方法",
+        "href": "https://www.nlsc.gov.tw/cp.aspx?n=13710"
+      },
+      {
+        "label": "國土管理署圖台手冊｜圖層管理",
+        "href": "https://nsp.nlma.gov.tw/ngis/HELP.pdf#page=6"
+      },
+      {
+        "label": "QGIS 官方手冊｜網格圖層屬性",
+        "href": "https://docs.qgis.org/latest/en/docs/user_manual/working_with_raster/raster_properties.html"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：十二月二日十時，原 v1 與候選 v2 原件留存。v2 六格中，甲乙丙丁同季且清楚，戊雲遮，己不同季。候選未核發或公開。"
+      },
+      {
+        "text": "研究卡：用六格為分母，甲乙丙丁四格為可比，算覆蓋。不推另外兩格或全區，交研究主持人。"
+      },
+      {
+        "text": "圖資卡：戊要找同季清楚影像，己要同季來源；先維持 v1，交圖資主管核補件，確認後由維護人更新清冊。"
+      }
+    ],
+    "taskA": {
+      "title": "A軌｜比較範圍備忘",
+      "instruction": "記時間、兩版、三種狀態與原件和公開狀態。列分子分母、比例、限制及研究覆核人。"
+    },
+    "taskB": {
+      "title": "B軌｜圖幅交接",
+      "instruction": "記時間、兩版、三種狀態、保留原件及公開狀態。列有效版、兩件各補什麼及核准與更新人。"
+    },
+    "rubricTitle": "展開評分及雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌交便條；共用兩點和該軌兩點都寫到，即完成。",
+    "rubricItems": [
+      "共用：十二月二日十時，v2 六格，甲乙丙丁可比、戊雲遮、己異期。",
+      "共用：原 v1、候選 v2 原件留存，候選未核發或公開。",
+      "A軌：四除以六約 66.7%，只限同季可比四格。",
+      "A軌：不推戊己或全區，送研究主持人。",
+      "B軌：維持 v1；戊補同季清楚圖，己補同季來源。",
+      "B軌：圖資主管核補件，再由維護人更新。"
+    ],
+    "sampleAnswerALabel": "A軌樣答：",
+    "sampleAnswerA": "十二月二日十時，保留 v1、候選 v2 原件，v2 未核發或公開。六格中，甲乙丙丁同季清楚，戊雲遮、己異期。可比四格除六格，約 66.7%。只描述當季可比四格，戊己和全區待證，交研究主持人。",
+    "sampleAnswerBLabel": "B軌樣答：",
+    "sampleAnswerB": "十二月二日十時，留原 v1 與 v2 原件；候選未核發或公開。六格甲乙丙丁同季清楚，戊雲遮、己異期。維持 v1，戊補同季清楚影像，己補同季來源；送圖資主管核補，確認後由維護人更新。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週做可比較的影像研究或圖幅卷",
+    "summary": "用公開說明或紙面圖格。四週各交一件，保留讀回指標和一項尚未解決的資料。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "遙測研究與分析人員",
+        "badge": "遙測研究與分析人員",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交比較條件表。用國土測繪中心調查方法，離線寫來源、影像期、地面解析度、重疊區和坐標，另留缺欄。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交分類字典。讀同一官方調查方法對現況的說明，自編兩種描述及一種無法判定狀態，寫每個輸入及例外。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交覆蓋試算。自編四筆與兩種排除理由，留原始數、分子及分母；QGIS 手冊可辨網格欄，沒軟體可紙筆核。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交一頁研究備忘。請一人用日期與圖幅重算，看出能說及不宜外推哪裡，再依回覆修一版。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "航遙測圖資技術人員",
+        "badge": "航遙測圖資技術人員",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交影像目錄。讀國土管理署圖台手冊的底圖類別，離線列來源、圖層、日期、版次及用途，做三筆索引。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交缺件記錄。按 QGIS 網格層來源、像元大小和坐標，設一筆尺寸不同、一筆來源不明，交替代資料條件。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交供應對照單。用國土測繪中心免費查詢及航遙測介接說明，把瀏覽、介接、取得原圖及能否再傳各列一欄。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交圖幅更版包。請同伴照清冊找一筆可供用版本與一筆待補，留改版人、回查位置和已核證據。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "把工作差異變成下一步",
+    "summary": "選一個入口，把資料與研究工作放到自己的條件。",
+    "cards": [
+      {
+        "id": "compare",
+        "badge": "另選職業",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換成眼前想投的兩個方向",
+        "description": "把想投的圖資維護、衛星遙測或地理資料分析放同一邊看。",
+        "purposeHint": "已看中兩份工作。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談備忘",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留下要查的職務證據",
+        "description": "記下一份想讀的清冊、報告和兩個想問的核准者。",
+        "purposeHint": "已有方向，想記下核對。",
+        "ctaLabel": "打開探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      },
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "挑想實際試的工作活動",
+        "description": "從整理資料、研究假設和地圖判讀中挑想多試的活動。",
+        "purposeHint": "想整理偏好的工作活動。",
+        "ctaLabel": "開始何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對想保留的工作方式",
+        "description": "核你希望保留的研究時間、文件例行維護及跨組節奏。",
+        "purposeHint": "想核對工作環境。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      }
+    ],
+    "profileLinksLabel": "分開讀職業檔案",
+    "profileLinks": [
+      {
+        "label": "遙測研究與分析人員職業檔案",
+        "href": "/zh-TW/career/jobs/remote-sensing-scientists-and-technologists"
+      },
+      {
+        "label": "航遙測圖資技術人員職業檔案",
+        "href": "/zh-TW/career/jobs/remote-sensing-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "先選做影像還是研究？",
+      "answer": "想維護可交付圖幅、來源和缺口先看圖資；想用可比資料回答時間和範圍，再看研究。面談拿文件核日常責任。"
+    },
+    {
+      "id": "entry",
+      "question": "會 QGIS 就能做研究嗎？",
+      "answer": "QGIS 是共用工具。研究還要說分母、樣本及限制，中研院這份助理徵才列大學及碩士，程式與分析經驗優先；處理端更關心版本、品質和權利。"
+    },
+    {
+      "id": "authority",
+      "question": "服務雲免費就能下載及分送圖檔嗎？",
+      "answer": "國土測繪中心提供免費查詢展示。航遙測分署該項介接限中央及地方政府機關，民眾走圖資供應平臺，介接所供資料不得自行重製或轉供。查詢、申請原圖與轉供的用途各自核，作品可以只用公開索引和紙面資料。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "同城比較圖資與研究待遇要多查什麼？",
+      "answer": "書面拆保證薪和差旅、案量或年終；核研究設計、品質或授權主責會否改職級。只改檔名與上傳的職缺按支援經驗估。同城同級用履約月數、保證年額及真實工時比較，浮動另列。"
+    },
+    {
+      "id": "workday",
+      "question": "圖資技術人員也判讀影像嗎？",
+      "answer": "職缺可以要求初判，如檢查品質、圖幅或地物。若要形成跨期結論，先查分析方法、責任和研究主管的核准。"
+    },
+    {
+      "id": "transition",
+      "question": "圖資轉研究準備哪一件作品？",
+      "answer": "附兩期資料及排除規則，給分子、分母及不能推出的說法。面試用自編或有權使用的公開資料。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年圖資工具可以直接寫土地變化結論嗎？",
+      "answer": "QGIS 可看圖層資訊並輔助套疊，試算表可重算面積或覆蓋。比較條件、標註錯誤、資料用途及最後研究解讀需要人核。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "勞動部職類別薪資調查",
+      "links": [
+        {
+          "label": "114 年職類別調查發布",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "表 3｜研究職廣組",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "表 3｜科學技術員廣組",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=31"
+        },
+        {
+          "label": "表 5｜製造總欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=42"
+        },
+        {
+          "label": "表 5｜化學材料及肥料製造業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=58"
+        },
+        {
+          "label": "表 5｜電子零組件製造業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=67"
+        },
+        {
+          "label": "表 15｜研究發展服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=142"
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "title": "臺灣職務樣本",
+      "links": [
+        {
+          "label": "中研院｜衛星遙測與大氣資料科學助理",
+          "href": "https://www.1111.com.tw/job/132485253/?mid=searchlist"
+        },
+        {
+          "label": "航遙測分署｜圖資供應科聘用助理",
+          "href": "https://www.asrs.gov.tw/job/0079532"
+        }
+      ]
+    },
+    {
+      "id": "map",
+      "title": "調查方法、圖層與圖資取得",
+      "links": [
+        {
+          "label": "國土測繪中心｜國土利用調查方法",
+          "href": "https://www.nlsc.gov.tw/cp.aspx?n=13710"
+        },
+        {
+          "label": "國土管理署圖台手冊｜圖層管理",
+          "href": "https://nsp.nlma.gov.tw/ngis/HELP.pdf#page=6"
+        },
+        {
+          "label": "國土測繪中心｜公開查詢展示",
+          "href": "https://www.nlsc.gov.tw/cp.aspx?n=16732"
+        },
+        {
+          "label": "航遙測分署｜介接申請調整公告",
+          "href": "https://www.asrs.gov.tw/m/news/0078788"
+        },
+        {
+          "label": "航遙測分署｜介接範圍及申請對象",
+          "href": "https://www.asrs.gov.tw/0000295"
+        },
+        {
+          "label": "QGIS 官方手冊｜網格圖層屬性",
+          "href": "https://docs.qgis.org/latest/en/docs/user_manual/working_with_raster/raster_properties.html"
+        }
+      ]
+    }
+  ]
+}

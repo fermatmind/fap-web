@@ -1,0 +1,548 @@
+{
+  "pairId": "podiatrists-vs-sports-medicine-physicians",
+  "locale": "en",
+  "title": "Podiatrist vs. Sports Medicine Physician: Foot and Ankle Focus or Broader Sports Care?",
+  "description": "Compare podiatry and sports medicine by clinical focus, U.S. training, pay data, licensure and career tradeoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A runner arrives for an appointment with a foot concern and questions about a future activity goal. A podiatrist’s work centers on foot and ankle conditions within the relevant state license and clinical privileges. A sports medicine physician may address activity-related health concerns across body regions and coordinate follow-up with other clinicians. The same person may see both, but their education, licenses and clinical roles are not interchangeable.\n\nTo choose a career, look past the shared interest in sports. Consider whether you want the DPM education and podiatric residency pathway, with a concentration in a defined anatomical area, or an MD/DO physician pathway followed by a specialty and possible sports medicine fellowship. One family medicine route offers an additional sports medicine certification; it is separate from a state license and is not the only route. Work settings, operating privileges, referral patterns, training length and debt will affect the decision. This page’s exercise uses imaginary education records only. It does not ask for patient information or teach diagnosis, treatment, clinical triage or return-to-activity decisions.",
+    "roleA": {
+      "badgeTitle": "Podiatrists",
+      "riasecLabel": "Holland IRS",
+      "aliases": "Doctor of podiatric medicine, DPM",
+      "keywords": "Foot and ankle, podiatric medicine, DPM, residency"
+    },
+    "roleB": {
+      "badgeTitle": "Sports Medicine Physicians",
+      "riasecLabel": "Holland ISR",
+      "aliases": "Sports medicine physician, sports medicine doctor",
+      "keywords": "Sports medicine, MD or DO, fellowship, activity-related care"
+    },
+    "interviewBoundaryTitle": "Ask what the job actually includes",
+    "interviewBoundaryQuestions": [
+      "What share of this DPM practice involves routine foot care, procedures and sports-related referrals, and what privileges are required?",
+      "What share of this physician position involves outpatient sports care, team coverage and the clinician’s primary specialty?"
+    ],
+    "riasecBoundaryNote": "Holland labels describe the top three dimensions in the FermatMind interest vectors. They are interests, not evidence of clinical aptitude, certification or permission to practice."
+  },
+  "topology": {
+    "title": "A clinical question can involve separate professionals",
+    "summary": "This illustrative pathway describes responsibility, not how to assess or treat a patient.",
+    "ariaLabel": "Three podiatry and three sports medicine responsibilities connect through authorized clinical communication.",
+    "leftZoneTitle": "Podiatrist",
+    "leftSteps": [
+      {
+        "title": "Area of practice",
+        "detail": "A licensed DPM evaluates foot and ankle conditions within state scope and facility privileges."
+      },
+      {
+        "title": "Clinical work",
+        "detail": "Depending on the setting and credentials, the practice can include office visits, procedures, referral and follow-up."
+      },
+      {
+        "title": "Communication",
+        "detail": "The responsible clinician communicates an assessment to another authorized professional when appropriate, following the organization’s process."
+      }
+    ],
+    "centerZoneTitle": "Shared care",
+    "upperBridge": {
+      "title": "Possible overlap",
+      "line1": "Foot or ankle concern",
+      "line2": "Activity-related question"
+    },
+    "lowerBridge": {
+      "title": "Decision authority",
+      "line1": "DPM scope and privileges",
+      "line2": "Physician scope and privileges"
+    },
+    "rightZoneTitle": "Sports medicine physician",
+    "rightSteps": [
+      {
+        "title": "Area of practice",
+        "detail": "A licensed physician may focus on exercise-related conditions and the patient’s wider activity context."
+      },
+      {
+        "title": "Clinical work",
+        "detail": "Work can include outpatient assessment, coordinating rehabilitation and team coverage, depending on specialty and position."
+      },
+      {
+        "title": "Communication",
+        "detail": "The physician coordinates follow-up with the patient and other authorized clinicians under the organization’s procedures."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare care, training and work conditions",
+    "summary": "The fields can collaborate while retaining distinct professional routes.",
+    "roleAColumn": "Podiatrist",
+    "roleBColumn": "Sports medicine physician",
+    "expandButtonLabel": "Show 3 more rows: education, authority and transition",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "focus",
+        "dimension": "Clinical focus",
+        "roleA": "A podiatrist is trained in foot and ankle problems. In California, the legal definition includes specified related structures; in New York, the law and privileges determine scope. Some DPMs also care for active people, but a particular practice’s patient mix and procedure privileges vary.",
+        "roleB": "A sports medicine physician addresses sports- and exercise-related concerns in a broader clinical context. The physician’s primary specialty and fellowship background affect the work. Sports medicine may include nonoperative care and team collaboration; do not assume every position is surgical or limited to athletes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "delivery",
+        "dimension": "Typical work product",
+        "roleA": "The DPM may document a focused assessment, a care plan and follow-up within the licensed scope. A real plan depends on clinical findings, consent, state rules and the institution. An observer cannot infer a diagnosis or treatment from this career page.",
+        "roleB": "The physician may document an assessment and plan, discuss activity goals and coordinate follow-up with other professionals. The patient’s clinical team decides what information is relevant and when to act. A paper career comparison cannot replace a real assessment or give clearance.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Information and tools",
+        "roleA": "A DPM may use an electronic health record, imaging reports and clinical instruments as appropriate for their training and privileges. The exact equipment differs by clinic. Documentation must reflect the clinician’s own assessment and institutional policies; a career exercise is not instruction in using those tools.",
+        "roleB": "A sports medicine physician may use health records, imaging reports and rehabilitation communications, depending on the position. Team or event coverage can require coordination beyond office visits. Ask how administrative support, documentation time and protected clinical time are arranged.",
+        "defaultVisible": true
+      },
+      {
+        "id": "schedule",
+        "dimension": "The day and its cost",
+        "roleA": "Podiatrists commonly work in offices or hospitals; some take emergency call or work more than 40 hours. A procedure-heavy practice may involve different on-call and scheduling demands from an office-focused one. Ask about the actual patient schedule, administrative time and call commitments.",
+        "roleB": "A sports medicine position can combine clinic visits, a primary specialty and coverage for teams or events. Evening and weekend coverage can affect family time, and job descriptions should clarify whether it is paid. Ask how often travel, event coverage and follow-up occur instead of assuming a professional-team role.",
+        "defaultVisible": true
+      },
+      {
+        "id": "education",
+        "dimension": "Education and training",
+        "roleA": "BLS describes a DPM degree followed by a three-year residency for the usual path, plus state licensure. Admission, residency match, education costs and state requirements need separate research. The degree alone is not a state license or proof of a specific hospital privilege.",
+        "roleB": "The physician route generally involves medical education and residency. As one example, the ABFM sports medicine added qualification requires maintained family medicine certification and at least 12 months in an accredited sports medicine fellowship, among other requirements. Different specialty boards and individual programs have distinct rules.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "License and credential",
+        "roleA": "California’s Podiatric Medical Board issues DPM licenses, including a resident license in its framework. New York separately licenses podiatry and sets its scope and experience requirements. A license, board certification and hospital privileges answer different questions. Verify each with the responsible body.",
+        "roleB": "California’s Medical Board issues physician and surgeon licenses; New York’s Office of the Professions separately describes physician licensure. A sports medicine certificate is an additional board credential, not a substitute for the applicable physician license, residency requirements or institutional privileges.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Switching paths",
+        "roleA": "A DPM can develop a practice serving active patients within the professional license and institutional privileges. Becoming an MD or DO physician is a different education and licensing route; podiatric training does not automatically convert into a physician license. Ask programs and boards about requirements.",
+        "roleB": "A physician may build foot-and-ankle knowledge within medical scope and collaborate with podiatry. Becoming a DPM requires the applicable podiatric education, training and state licensing route; a physician fellowship does not automatically confer DPM status. Verify requirements before assuming prior training transfers.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A referral requires a clear handoff",
+    "summary": "This simulated clinic scenario contains no patient record or diagnostic conclusion.",
+    "triggerLabel": "Open question: ",
+    "triggerBody": "A clinic is preparing an administrative referral packet. The requesting service has identified a foot-and-ankle question, but the available mock note does not contain the receiving clinician’s assessment or a follow-up decision.",
+    "triggerCaveat": "The example describes communication boundaries only; real care, urgency and follow-up belong to the patient’s licensed team.",
+    "rows": [
+      {
+        "stage": "Focused consultation",
+        "roleLabel": "Podiatrist",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated referral describes a request for a foot-and-ankle consultation; an assessment has not yet been documented in the packet.",
+        "openGaps": "The note does not establish a diagnosis, any procedure, a treatment plan or the timing of care.",
+        "actionAndApproval": "The authorized clinic routes the referral under its own process. The receiving licensed professional determines the clinical response within scope; a career reader neither triages nor makes a recommendation."
+      },
+      {
+        "stage": "Activity follow-up",
+        "roleLabel": "Sports medicine physician",
+        "tone": "roleB",
+        "verifiedFacts": "The requesting service has identified a question about a future activity goal; the packet contains no documented follow-up decision.",
+        "openGaps": "An activity goal is not evidence that the person is ready to return to any activity or that a referral has been completed.",
+        "actionAndApproval": "The clinical team decides follow-up and communicates with the patient and authorized colleagues. The administrative reader does not make a return-to-activity determination."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A complete communication boundary",
+    "recoveryAcceptanceCriteria": "A simulated administrative note distinguishes the request from the missing assessment and routes the open item to the clinic’s designated recipient. It avoids clinical conclusions and contains no identifying patient information. Actual clinical decisions remain with the responsible team.",
+    "defenseLayerNote": "A referral request, an assessment and a follow-up decision are separate events."
+  },
+  "payAndCerts": {
+    "title": "Read wages and credentials with the right scope",
+    "summary": "The sports medicine occupation does not have its own OEWS distribution in these data.",
+    "salaryHeading": "One occupation and one broad proxy",
+    "salaryBody": "The 90th percentile for podiatrists exceeds the median of the broader Physicians, All Other category; that does not establish a sports medicine salary comparison. May 2025 national OEWS annual estimates for podiatrists were $66,010, $103,730, $160,300, $225,910 and $309,670 at the 10th, 25th, median, 75th and 90th percentiles. For Physicians, All Other, the corresponding figures were $69,170, $102,930, $265,930, $378,770 and $452,360. O*NET uses that broad group for sports medicine physicians, so none of those five values is a sports-medicine-only estimate. OEWS covers wage and salary employees and excludes self-employed practitioners; its wage measure excludes overtime premiums and employer benefit costs. These cross-sectional distributions are not individual career ladders or guaranteed offers.\n\nSetting and contract terms matter. BLS reports a 2025 podiatrist median of $207,240 in physicians’ offices and $132,900 in offices of other health practitioners; these are different industry groups, not a controlled comparison of equivalent jobs. A sports medicine physician offer may include a base salary and separate call, event coverage or productivity terms, but the actual agreement determines each amount. For either occupation, examine guaranteed pay, patient-load expectations, call, clinical documentation time, malpractice coverage and benefits separately. Ask how the specific scope, experience and credentials are assessed for the starting grade and subsequent compensation review; these criteria depend on the employer. An ownership or self-employment arrangement is outside OEWS employee estimates and needs its own expense and income assumptions.\n\nFor offers in the same location and at a similar stage, divide a guaranteed annual base by guaranteed paid hours, or multiply guaranteed hourly base by paid hours and weeks; keep conditional incentives and coverage payments apart. Ask whether a DPM job provides supervised access to intended foot-and-ankle care rather than only repetitive low-complexity duties, and whether a physician job includes the promised sports clinic and mentorship rather than only unrelated coverage. For a shared five-year cash-flow scenario, add paid earnings and loan disbursements, subtract education costs net of grants, living costs and actual loan payments, and show remaining debt separately. Treat paid residency and fellowship years differently from school, state hours and tax assumptions, and never count borrowed funds as earnings.",
+    "certs": [
+      {
+        "name": "National training and board example",
+        "officialScope": "BLS describes DPM education and a three-year podiatric residency for the usual podiatry pathway. ABFM describes an added sports medicine qualification for eligible family physicians who maintain certification and complete required fellowship training.",
+        "workplaceBoundary": "The ABFM pathway is one example, not the only sports medicine pathway. Board certification does not replace a state license, institutional privileges or the employer’s credentialing process.",
+        "verificationTips": "Ask the school, program, specialty board and state regulator about the specific route and current requirements.",
+        "officialLinks": [
+          {
+            "label": "BLS podiatrists",
+            "href": "https://www.bls.gov/ooh/healthcare/podiatrists.htm",
+            "note": "Education, residency and pay context."
+          },
+          {
+            "label": "ABFM sports medicine",
+            "href": "https://www.theabfm.org/added-qualifications/sports-medicine/",
+            "note": "One added-qualification route."
+          }
+        ]
+      },
+      {
+        "name": "California",
+        "officialScope": "The Podiatric Medical Board of California describes resident and permanent DPM licensure; the Medical Board of California describes the physician and surgeon license.",
+        "workplaceBoundary": "These are separate licenses and scopes. Neither a fellowship title nor an education credential by itself establishes a current license or facility privilege.",
+        "verificationTips": "Check the current board requirements and the particular setting, supervised status and activity.",
+        "officialLinks": [
+          {
+            "label": "California DPM licensing",
+            "href": "https://www.pmbc.ca.gov/forms_pubs/app_summary.pdf",
+            "note": "Resident and permanent DPM license framework."
+          },
+          {
+            "label": "California physician and surgeon license",
+            "href": "https://www.mbc.ca.gov/Licensing/Physicians-and-Surgeons/Apply/Physicians-and-Surgeons-License/default.aspx",
+            "note": "Physician license."
+          }
+        ]
+      },
+      {
+        "name": "New York",
+        "officialScope": "The New York State Education Department separately publishes podiatry and physician licensing requirements. Its podiatry page describes education, examination and supervised postgraduate experience.",
+        "workplaceBoundary": "New York professional titles and permitted practice are governed by the relevant license and rules. A California license or specialty credential does not automatically grant a New York license.",
+        "verificationTips": "Consult the relevant NYSED profession page and employer about the intended practice, registration and privileges.",
+        "officialLinks": [
+          {
+            "label": "New York podiatry requirements",
+            "href": "https://www.op.nysed.gov/professions/podiatry/license-requirements",
+            "note": "Podiatry license context."
+          },
+          {
+            "label": "New York physician requirements",
+            "href": "https://www.op.nysed.gov/professions/physicians/license-requirements",
+            "note": "Medicine license context."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for training programs and employers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Clinical scope",
+        "question": "What patient care, procedures and privileges are expected in this position?"
+      },
+      {
+        "label": "Training and cost",
+        "question": "What are the total education costs, paid residency or fellowship years and support for licensing?"
+      },
+      {
+        "label": "Schedule",
+        "question": "What is guaranteed base pay, and how are call, event coverage and documentation time handled?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Examine the work and the investment",
+    "summary": "Consider both the clinical focus and the years of education, supervision and financial obligations.",
+    "skillsHeading": "Interests to explore",
+    "skillsOptions": [
+      {
+        "id": "anatomy",
+        "label": "Foot and ankle focus",
+        "summary": "A DPM career can appeal to someone interested in a concentrated area of care, including office-based treatment and, depending on qualifications, procedures. Ask practicing clinicians how their actual days are divided. An interest score cannot predict clinical performance or tell you which occupation is right for you.",
+        "interviewQuestions": [
+          "How much of this practice involves procedures, routine visits and collaboration with other specialties?"
+        ]
+      },
+      {
+        "id": "activity",
+        "label": "Activity and broader health",
+        "summary": "Sports medicine can attract physicians interested in the relationship between exercise, health and recovery. The actual mix of patient visits, teaching, event coverage and primary specialty work varies. Read program descriptions and ask how fellows or staff spend their working week.",
+        "interviewQuestions": [
+          "How does this program divide sports clinic time, primary specialty duties and event coverage?"
+        ]
+      },
+      {
+        "id": "team",
+        "label": "Shared clinical communication",
+        "summary": "Both paths can involve explaining findings and coordinating with other licensed professionals. A handoff must respect the patient’s privacy and the responsibilities of each team member. A simulated administrative exercise can test clarity, not medical judgment or clinical readiness.",
+        "interviewQuestions": [
+          "How are referrals and follow-up communications handled in this setting?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "years",
+        "label": "Years before independent practice",
+        "summary": "Both routes require professional education and postgraduate training. A family-medicine-based sports medicine route also has its own fellowship and certification requirements. Calculate the timeline using a specific school, residency and state; requirements and eligibility cannot be inferred from an occupation title.",
+        "interviewQuestions": [
+          "What are the degree, supervised training and licensing milestones for this exact route?"
+        ]
+      },
+      {
+        "id": "debt",
+        "label": "Tuition, living costs and paid training",
+        "summary": "Tuition is only one part of attendance cost. The start date and amount of residency pay, loan interest, grants and living costs can materially change cash flow. Compare school estimates with actual program stipends; report remaining debt separately instead of treating loan proceeds as income.",
+        "interviewQuestions": [
+          "Which fees and living expenses are included, and what is the current trainee stipend?"
+        ]
+      },
+      {
+        "id": "hours",
+        "label": "Call and coverage",
+        "summary": "A job with a similar base salary may have a different amount of call, event coverage or documentation time. Ask what is scheduled, what is compensated separately and whether the expected clinical mix is written in the agreement. An occupation median cannot resolve an individual schedule.",
+        "interviewQuestions": [
+          "How often are evenings, weekends and call expected, and which are separately paid?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What responsibilities and privileges would I have at this particular career stage?"
+    ],
+    "crossTrackNote": "A shared interest in sports and patient communication does not make DPM education, physician licensure, board certification or privileges interchangeable.",
+    "offlinePrintHint": "Before contacting a program, list one timeline question and one question about the full cost of attendance."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Trace two simulated training-record gaps",
+    "summary": "Choose one track and consult the public forms. Use only the invented notes below; do not enter personal information, complete an application, diagnose, triage or advise a patient.",
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "California P4 residency certificate",
+        "href": "https://www.pmbc.ca.gov/forms_pubs/p4.pdf",
+        "note": "Page 1: program and training dates; page 2: program director certification."
+      },
+      {
+        "label": "New York Medicine Form 2",
+        "href": "https://www.op.nysed.gov/sites/op/files/2024-02/med2.pdf",
+        "note": "Page 1 item 8: institution, degree and award date; page 2: registrar certification."
+      }
+    ],
+    "factSummaryHeading": "Simulated desk packet: ",
+    "factSummary": "Card A: Eastbank Program is named on a mock podiatric residency note with a July 1, 2023 start; the end-date field is blank. A separate unsigned schedule says June 2026 but names no program. Card B: A mock physician education card names Harbor Medical School and an MD, but its award date is blank. A separate flyer lists a May 20 ceremony without naming the person. In this imagined office, a coordinator routes residency questions to the program office and education questions to the registrar. Names and records are invented; no patient or actual applicant is involved.",
+    "taskA": {
+      "title": "Track A: Residency information",
+      "instruction": "Locate the program and training-date fields in California P4. Identify the gap, explain the limits of the separate schedule and draft a note via the coordinator to the program office. Do not decide completion or licensure."
+    },
+    "taskB": {
+      "title": "Track B: Degree information",
+      "instruction": "Find the institution, degree and award-date fields in New York Medicine Form 2. Identify the gap, assess what the ceremony flyer does and does not establish, and route a note via the coordinator to the registrar. Do not decide graduation or licensure."
+    },
+    "rubricTitle": "Check the shared items and selected track",
+    "rubricPassRule": "Choose one track and meet both common checks and both checks for that track.",
+    "rubricItems": [
+      "Common: Distinguish the official form from the invented packet; make no clinical, eligibility or licensing decision.",
+      "Common: Route the open question through the coordinator to the specified recipient, without inventing a missing fact.",
+      "Track A: Identify Eastbank Program, its reported July 1, 2023 start and the blank end date.",
+      "Track A: Explain that an unsigned schedule without a program name does not establish Eastbank’s training end date.",
+      "Track B: Identify Harbor Medical School, the MD and the missing degree award date.",
+      "Track B: Explain that a generic May 20 ceremony flyer does not establish this person’s degree award date."
+    ],
+    "sampleAnswerALabel": "Residency note: ",
+    "sampleAnswerA": "California P4 separates the residency program from its start and end dates. The simulated note names Eastbank Program and reports a July 1, 2023 start, but leaves its end date blank. The unsigned schedule says June 2026 and names no program, so I cannot connect it to Eastbank or state that the training ended then. Please route the missing-date question through the coordinator to the program office. This note does not certify residency completion, clinical competence, licensure or permission to practice.",
+    "sampleAnswerBLabel": "Education note: ",
+    "sampleAnswerB": "New York Medicine Form 2 asks for the institution, degree and date awarded. The simulated card names Harbor Medical School and an MD but leaves the award date blank. A separate May 20 ceremony flyer does not name the person or establish when that degree was awarded. Please send the missing-date question through the coordinator to the registrar. This paper handoff is not a submitted state form and does not establish graduation, license eligibility or permission to treat anyone."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use these resources to compare preferences and prepare source-based questions.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Podiatrists",
+        "href": "/en/career/jobs/podiatrists"
+      },
+      {
+        "label": "Sports Medicine Physicians",
+        "href": "/en/career/jobs/sports-medicine-physicians"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work conditions and preferences.",
+        "purposeHint": "Use when schedule and work structure matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore a different career comparison.",
+        "purposeHint": "Use when another occupation interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Save questions for an employer.",
+        "purposeHint": "Use before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the difference between a podiatrist and a sports medicine physician?",
+      "answer": "A podiatrist follows a DPM pathway and practices within the state’s podiatry scope, commonly focused on foot and ankle care. A sports medicine physician follows a physician pathway and may address activity-related health concerns across body regions. Training, licensure and facility privileges differ even when the patient population overlaps."
+    },
+    {
+      "id": "median",
+      "question": "Which occupation has a higher median wage?",
+      "answer": "The 2025 national OEWS podiatrist median was $160,300. Sports medicine physicians do not have a separate OEWS wage distribution in the cited data; O*NET presents $265,930 for the broader Physicians, All Other group. It is not a sports-medicine-specific median, so these figures cannot establish a specialty-to-specialty ranking."
+    },
+    {
+      "id": "overlap",
+      "question": "Can a podiatrist earn more than a sports medicine physician?",
+      "answer": "An individual offer can differ substantially by setting and experience, but the national proxy does not identify sports medicine physicians separately. Podiatrist wages at the 90th percentile were $309,670 in 2025, above the broader physician group median of $265,930. That overlap does not predict an individual or establish a sports-medicine percentile."
+    },
+    {
+      "id": "offer",
+      "question": "How should I compare job offers?",
+      "answer": "Divide guaranteed annual base by guaranteed paid hours to estimate an hourly equivalent, or multiply hourly base by paid hours and weeks to compare annual base. Separate call, event coverage, productivity incentives and benefits. Ask a DPM employer about access to the intended foot-and-ankle clinical mix and a physician employer about actual sports clinic and mentorship, rather than accepting a role dominated by unrelated or repetitive duties without a progression plan. Ask how the DPM role’s procedure privileges and responsibility, or the physician role’s primary specialty, fellowship and coverage obligations, enter the employer’s grade, raise review or incentive criteria; request the criteria in writing rather than assume any credential guarantees higher pay."
+    },
+    {
+      "id": "cost",
+      "question": "How do I compare education and training costs?",
+      "answer": "Start both timelines on the same date. For each year add paid income and loan proceeds, subtract school costs net of grants, living expenses and actual loan payments, and show remaining debt separately. Distinguish tuition years from paid residency or fellowship and state assumptions about taxes, interest and time in training. Loan proceeds are not earnings."
+    },
+    {
+      "id": "license",
+      "question": "Is sports medicine board certification the same as a state medical license?",
+      "answer": "No. ABFM’s sports medicine added qualification is one board pathway with its own eligibility criteria. State medical licensure and any facility privileges are separate. Ask the relevant medical board, specialty board and employer about the intended work."
+    },
+    {
+      "id": "overlapcare",
+      "question": "Can a podiatrist work with active patients?",
+      "answer": "A podiatrist may care for active patients with foot or ankle concerns within the relevant state scope, qualifications and facility privileges. A patient’s care and return-to-activity decisions belong to their licensed clinical team; an occupation comparison is not medical advice."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI assist with in 2026?",
+      "answer": "An approved tool may help organize public school information or summarize an entirely simulated administrative packet. It cannot diagnose, recommend treatment, triage, grant licensure, assess clinical competence or clear someone for activity. Do not enter patient information or private applicant records into an unapproved tool."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupational evidence and pay",
+      "links": [
+        {
+          "label": "O*NET podiatrists",
+          "href": "https://www.onetonline.org/link/summary/29-1081.00",
+          "note": "Occupation and work context."
+        },
+        {
+          "label": "O*NET sports medicine physicians",
+          "href": "https://www.onetonline.org/link/details/29-1229.06",
+          "note": "The wage data use a broader group."
+        },
+        {
+          "label": "Podiatrist wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1081.00",
+          "note": "2025 national employee percentiles."
+        },
+        {
+          "label": "Physicians, All Other wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1229.00?st=MA",
+          "note": "2025 broader proxy; not sports medicine alone."
+        },
+        {
+          "label": "BLS podiatrist outlook",
+          "href": "https://www.bls.gov/ooh/healthcare/podiatrists.htm",
+          "note": "Training and industry medians."
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Wage coverage and concepts."
+        },
+        {
+          "label": "AAMC education debt fact card",
+          "href": "https://store.aamc.org/downloadable/download/sample/sample_id/652/",
+          "note": "2025 survey scope; debt and education costs."
+        }
+      ]
+    },
+    {
+      "id": "licenses",
+      "title": "Training and jurisdiction examples",
+      "links": [
+        {
+          "label": "California DPM licensing",
+          "href": "https://www.pmbc.ca.gov/forms_pubs/app_summary.pdf",
+          "note": "DPM resident and permanent licensure."
+        },
+        {
+          "label": "California physician licensing",
+          "href": "https://www.mbc.ca.gov/Licensing/Physicians-and-Surgeons/Apply/Physicians-and-Surgeons-License/default.aspx",
+          "note": "Physician and surgeon license."
+        },
+        {
+          "label": "New York podiatry license",
+          "href": "https://www.op.nysed.gov/professions/podiatry/license-requirements",
+          "note": "Podiatry education and experience."
+        },
+        {
+          "label": "New York physician license",
+          "href": "https://www.op.nysed.gov/professions/physicians/license-requirements",
+          "note": "Medicine education and licensure."
+        },
+        {
+          "label": "ABFM sports medicine",
+          "href": "https://www.theabfm.org/added-qualifications/sports-medicine/",
+          "note": "One family medicine added qualification."
+        },
+        {
+          "label": "ACGME sports medicine FAQ",
+          "href": "https://www.acgme.org/globalassets/pdfs/faq/116_sportsmedicine_faqs.pdf",
+          "note": "Accredited fellowship context."
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "title": "Public paper exercise references",
+      "links": [
+        {
+          "label": "California PMBC P4",
+          "href": "https://www.pmbc.ca.gov/forms_pubs/p4.pdf",
+          "note": "Page 1 training fields and page 2 program certification."
+        },
+        {
+          "label": "New York Medicine Form 2",
+          "href": "https://www.op.nysed.gov/sites/op/files/2024-02/med2.pdf",
+          "note": "Page 1 item 8 and page 2 registrar certification."
+        }
+      ]
+    }
+  ]
+}

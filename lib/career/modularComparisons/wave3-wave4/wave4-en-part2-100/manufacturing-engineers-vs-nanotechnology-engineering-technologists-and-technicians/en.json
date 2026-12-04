@@ -1,0 +1,688 @@
+{
+  "pairId": "manufacturing-engineers-vs-nanotechnology-engineering-technologists-and-technicians",
+  "locale": "en",
+  "title": "Manufacturing Engineers vs. Nanotechnology Technologists and Technicians: Process Design or Sample Work?",
+  "shortTitle": "Manufacturing Engineers vs. Nanotechnology Technologists and Technicians",
+  "description": "Compare U.S. manufacturing engineering and nanotechnology technical work, training, pay proxies and a paper quality-record exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A production lot looks different from the one before it. One person maps the process and proposes what the team should investigate; another checks which sample was tested, what the instrument recorded and whether the record can be traced. Manufacturing engineers design, integrate and improve production processes. Nanotechnology engineering technologists and technicians implement production and test work under engineering supervision, including work with nanoscale materials and instruments. Both can investigate quality; the distinction is the deliverable and the authority assigned to it. Semiconductor, advanced materials and production settings can combine responsibilities, so read the actual posting before deciding.",
+    "roleA": {
+      "badgeTitle": "Manufacturing Engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Manufacturing engineer, process engineer",
+      "keywords": "Process flow, work instructions, quality inspection, production improvement"
+    },
+    "roleB": {
+      "badgeTitle": "Nanotechnology Engineering Technologist or Technician",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Nanotechnology engineering technologist, nanotechnology technician",
+      "keywords": "Sample identification, instrument records, microscopy, calibration"
+    },
+    "interviewBoundaryTitle": "What will I hand over?",
+    "interviewBoundaryQuestions": [
+      "Will I own a process-change proposal and verification plan, or collect and document sample measurements for someone else to interpret?",
+      "When a measurement or sample record is incomplete, who can request another test, authorize a change and release the lot?"
+    ],
+    "riasecBoundaryNote": "Both badges rank the interestRelease vector R, I and C; the independent short code is also RIC for both. Interest describes activities to explore, not competence, qualification or permission to operate equipment."
+  },
+  "topology": {
+    "title": "A sample links a production process to a measurement",
+    "summary": "In this simulated coating production scenario a sample record and a production record travel between the process team and the laboratory. A report and an approval are different actions. The assigned quality manager retains the release decision; real organizations use their own procedures.",
+    "ariaLabel": "Production and sample records connect two teams.",
+    "leftZoneTitle": "Manufacturing engineering",
+    "leftSteps": [
+      {
+        "title": "Map process",
+        "detail": "Record lot and process inputs."
+      },
+      {
+        "title": "Compare evidence",
+        "detail": "Separate suspected causes from measured facts."
+      },
+      {
+        "title": "Propose and verify",
+        "detail": "Send a bounded plan for approval."
+      }
+    ],
+    "centerZoneTitle": "Shared lot",
+    "upperBridge": {
+      "title": "Process to lab",
+      "line1": "Sample and request",
+      "line2": "Lot and time"
+    },
+    "lowerBridge": {
+      "title": "Lab to process",
+      "line1": "Result and trace",
+      "line2": "Open record gaps"
+    },
+    "rightZoneTitle": "Technical measurement",
+    "rightSteps": [
+      {
+        "title": "Identify sample",
+        "detail": "Check sample ID and request."
+      },
+      {
+        "title": "Document measurement",
+        "detail": "Record instrument status and result."
+      },
+      {
+        "title": "Hand over",
+        "detail": "Flag incomplete records to reviewer."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the job titles",
+    "summary": "These rows contrast deliverables across production, laboratory and semiconductor-related work. Each workplace assigns its own scope, reviewers and schedule.",
+    "roleAColumn": "Manufacturing Engineer",
+    "roleBColumn": "Nanotechnology Engineering Technologist or Technician",
+    "expandButtonLabel": "Show 3 more dimensions",
+    "collapseButtonLabel": "Hide extra 3 dimensions",
+    "rows": [
+      {
+        "id": "row-0",
+        "dimension": "Process improvement",
+        "roleA": "Map operations, material movement, yields and bottlenecks; produce a proposed process flow and a plan to check a change. The engineer coordinates with production and quality, while the responsible site authority decides whether and when changes may be implemented. Record pilot conditions and the comparison.",
+        "roleB": "Carry out the assigned production or testing steps under engineering supervision and document observations. On a nanoscale manufacturing assignment, connect a sample to its lot, preparation and measurement record. An observation does not authorize a recipe change.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-1",
+        "dimension": "Samples and measurements",
+        "roleA": "Ask which measurements answer the production question and whether samples are comparable. A useful improvement memo states the data set, suspected sources of variation and the limitations of the comparison. Process capability or a control chart is only as useful as the inputs and measurement system behind it.",
+        "roleB": "Prepare or handle samples only under the employer’s training and safety rules; record specimen identity, instrument settings and results as the procedure requires. Microscopy can make a tiny feature visible, but an image needs scale, sample identity and instrument context before another person can interpret it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Production and semiconductor settings",
+        "roleA": "In a production line, investigate a work sequence, yield or fixture; in semiconductor-related production, check how a proposed process step interacts with measurement and equipment constraints. Not every manufacturing engineer works in a cleanroom.",
+        "roleB": "A technical assignment may involve commercial-scale equipment, laboratory testing or imaging. Confirm whether the opening actually includes nanoscale production, process support or characterization. A semiconductor operator, a nanotechnology technician and an engineer can have overlapping equipment exposure without being the same occupation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Deliverable and review",
+        "roleA": "A process map, revised work instruction, change proposal or validation plan gives colleagues a way to reproduce the reasoning. Include the baseline, inputs, proposed comparison and unresolved risks. Do not represent a draft recommendation as an approved instruction or a production release.",
+        "roleB": "A usable test record connects sample identity, procedure, equipment status and result. Flag a missing field instead of guessing, preserve the original record and route it to the designated reviewer. A technician may produce an important record without personally holding final disposition authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Environment and tradeoffs",
+        "roleA": "This work can combine desk analysis with factory-floor observation, coordination and deadline pressure. A line change can affect operators, quality and maintenance, so the frustrating part may be aligning several reviewers rather than completing the calculation. Ask about shift support, travel and who handles after-hours problems.",
+        "roleB": "An assignment can involve controlled spaces, standing, repetitive handling, protective equipment or shift coverage; the actual mix depends on the site and product. Repeated documentation and instrument checks demand patience. Ask what proportion of a shift is spent at instruments, at a production station and writing records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Tools and materials",
+        "roleA": "Process flow diagrams, spreadsheets, work instructions, quality data and statistical process control can help the engineer define and monitor a process. A drawing communicates a proposal, not its approval.",
+        "roleB": "Microscopy, instrument logs, sample containers and calibration records support observation and traceability. NIST describes SEM performance evaluation in a manufacturing context; a particular opening may use other instruments. Confirm training, the exact equipment and who can modify settings.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-6",
+        "dimension": "Education and switching",
+        "roleA": "A bachelor’s engineering program is one preparation route; check actual employer requirements and accreditation when a future PE pathway matters. A technician bringing hands-on quality records can add mathematics, process design and engineering coursework. Ask whether the position includes substantive analysis rather than only copying data.",
+        "roleB": "A technical program, associate degree, relevant coursework or employer training may support entry depending on the opening. An engineer moving toward technical measurement needs instrument-specific training, documented procedures and supervised experience; a degree alone does not authorize operation of a particular tool.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Authority and cycle",
+        "roleA": "Follow a proposed process from baseline to verification and release, and check who owns each approval. Product launches, routine production, investigation and process transfer create different kinds of assignments. Ask how the team handles a line change when quality data and production targets disagree.",
+        "roleB": "Follow a sample from identification through collection, custody, analysis and review. Missing identity or transfer evidence can prevent a reliable conclusion; it should be escalated. Ask whether the job provides time to resolve traceability gaps and how incomplete records are handed to the next shift.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When a lot comparison and sample record disagree",
+    "summary": "This is a simulated coating-line handoff. A small inspection sample suggests a shift, while the related sample receipt record is incomplete. Neither fact proves a process failure or a measurement error.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "A manufacturing engineer sees a lower average in one four-item sample. The technical worker finds the sample number and collection time but no receiving time. The site’s assigned quality manager owns the final disposition in this example.",
+    "triggerCaveat": "The lot data and roles are invented for a desktop exercise. They are not a production instruction, legal sampling plan or authorization to touch equipment.",
+    "rows": [
+      {
+        "stage": "Record the observation",
+        "roleLabel": "Technical worker",
+        "tone": "roleB",
+        "verifiedFacts": "Sample identity, collection time and a missing receiving entry.",
+        "openGaps": "The actual transfer record and its consistency with the request.",
+        "actionAndApproval": "Keep the original entry, report the gap and ask the record owner for the real evidence; do not create a signature or receipt time."
+      },
+      {
+        "stage": "Compare the process",
+        "roleLabel": "Manufacturing engineer",
+        "tone": "roleA",
+        "verifiedFacts": "Lot identifiers and the recorded inspection values.",
+        "openGaps": "Whether the lots and measurement conditions are comparable and whether the sample supports the intended decision.",
+        "actionAndApproval": "Calculate the comparison and suggest a bounded investigation; the quality manager decides whether the next action is authorized."
+      },
+      {
+        "stage": "Close the handoff",
+        "roleLabel": "Quality manager",
+        "tone": "neutral",
+        "verifiedFacts": "The documented observations and any verified custody evidence.",
+        "openGaps": "Unresolved sampling, measurement or process concerns.",
+        "actionAndApproval": "Review the complete record under site procedure and assign a decision. Only the person authorized by that procedure can release or reject the lot."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What a reviewable handoff contains",
+    "recoveryAcceptanceCriteria": "The packet identifies both lots and their sample counts, the arithmetic and units, the real custody evidence or an explicit unresolved gap, and the designated decision owner. A signed disposition and any authorized change are separate records; the paper comparison alone does not restart or release production.",
+    "defenseLayerNote": "For an actual facility, use its written quality system, equipment procedures and training requirements. A public sample form can teach traceability, but it does not confer an operating permit or replace the relevant product standard."
+  },
+  "payAndCerts": {
+    "title": "Pay, credentials and the cost of getting started",
+    "summary": "Use broad wage distributions to orient your search, then compare real offers and the educational cash flow that leads to them. National professional-engineering licensure has common building blocks but state law determines the obligation.",
+    "salaryHeading": "2025 wage proxies and offer terms",
+    "salaryBody": "The high end of the technician proxy overlaps the lower part of the engineer proxy: the U.S. 90th percentile for the former, $99,150, exceeds the latter’s 25th percentile, $83,600. These are not two precise specialty wage series. O*NET maps manufacturing engineers to Industrial Engineers, SOC 17-2112, and nanotechnology technologists and technicians to Industrial Engineering Technologists and Technicians, SOC 17-3026. May 2025 U.S. annual 10th/25th/50th/75th/90th percentiles are $74,370 / $83,600 / $102,440 / $129,250 / $159,860 for the first proxy and $47,300 / $55,760 / $66,120 / $80,280 / $99,150 for the second. California figures are $77,900 / $98,380 / $124,600 / $154,190 / $172,870 and $50,590 / $62,290 / $79,070 / $96,460 / $105,410. Texas figures are $67,490 / $86,410 / $104,560 / $133,490 / $168,670 and $45,650 / $49,010 / $62,020 / $80,070 / $103,340. Both series use the same period and gross annual units for OEWS-covered employees; they are different broader occupations. Subtracting their medians does not produce the pay difference between the two specific jobs. OEWS excludes overtime premiums and benefits.\n\nAn engineering offer may combine fixed salary with a target bonus or other terms. A technical position may quote an hourly rate, shift differential, overtime or a salary. Specific pay components and eligibility belong in the written offer; overtime eligibility depends on duties and law, not job title alone. A production company may also pay different amounts for shifts, equipment coverage or supervisory responsibility, but do not assume a premium exists. Ask whether participation in process design, instrument responsibility, a PE credential or quality review changes the employer’s grade or bonus criteria.\n\nCompare two actual offers in the same metro and at a similar level of responsibility. Convert the hourly base using expected paid hours, then list overtime, guaranteed and discretionary bonuses, employer benefits, training costs and travel separately. Model a second version without overtime or bonus. Check whether a new hire will work on a real process proposal or test record under supervision, rather than spending all available development time on repetitive copying. Include unpaid commute and variable shifts.",
+    "certs": [
+      {
+        "name": "Engineering degree, FE and PE",
+        "officialScope": "NCEES describes education, experience and examinations as a common route to professional licensure; state boards determine the accepted paths and legal scope. ABET accreditation is program-specific and is not a license.",
+        "workplaceBoundary": "A PE can be needed for regulated engineering services and final responsibility, depending on jurisdiction and work. California exempts specified industrial work connected with a corporation’s products, systems or services, with civil engineering excepted and a nuclear powerplant limitation. Texas limits its industrial exemption to specified activities and personnel and does not allow offering engineering services to the public under that exemption.",
+        "verificationTips": "Check the exact state, project, employer relationship and whether a responsible PE must supervise or seal the output.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure",
+            "href": "https://ncees.org/licensure/",
+            "note": "Education, experience and exams; state rules govern."
+          },
+          {
+            "label": "ABET accredited program search",
+            "href": "https://www.abet.org/accreditation/find-programs/",
+            "note": "Check program-specific accreditation."
+          },
+          {
+            "label": "California Professional Engineers Act, 2026",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf",
+            "note": "Sections 6747–6748 and other limits."
+          },
+          {
+            "label": "Texas Engineering Practice Act",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf",
+            "note": "Sections 1001.051 and 1001.057."
+          }
+        ]
+      },
+      {
+        "name": "Technical education and instrument training",
+        "officialScope": "There is no single national nanotechnology technician license established by these sources. An employer can ask for a technical credential or documented training for a specific process or instrument.",
+        "workplaceBoundary": "A course certificate or associate degree is evidence of learning; it is not a state PE license, a facility’s authorization or a blanket permission to use hazardous equipment.",
+        "verificationTips": "Ask who records training, evaluates competence and authorizes the specific tool or controlled space.",
+        "officialLinks": [
+          {
+            "label": "O*NET Nanotechnology Engineering Technologists and Technicians",
+            "href": "https://www.onetonline.org/link/summary/17-3026.01",
+            "note": "Tasks and occupational identity."
+          },
+          {
+            "label": "NCEES licensure",
+            "href": "https://ncees.org/licensure/",
+            "note": "Education, experience and exams; state rules govern."
+          }
+        ]
+      },
+      {
+        "name": "Quality and measurement credentials",
+        "officialScope": "A quality credential may be an employer preference or professional development signal; its exam and maintenance conditions are set by its issuer. Do not confuse it with a license to approve engineering.",
+        "workplaceBoundary": "The site’s quality system assigns who may review a test, approve a change or release product. A certificate does not automatically transfer those responsibilities.",
+        "verificationTips": "Ask whether the employer pays for relevant training and what supervised responsibility it provides before and after qualification.",
+        "officialLinks": [
+          {
+            "label": "FDA Q7A API manufacturing guidance",
+            "href": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q7a-good-manufacturing-practice-guidance-active-pharmaceutical-ingredients",
+            "note": "Batch records and controlled documents for API context only."
+          },
+          {
+            "label": "O*NET Nanotechnology Engineering Technologists and Technicians",
+            "href": "https://www.onetonline.org/link/summary/17-3026.01",
+            "note": "Tasks and occupational identity."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "What to put in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Cash and benefits",
+        "question": "What are guaranteed base pay, shift terms, bonus conditions and employer-paid benefits?"
+      },
+      {
+        "label": "Grade and raises",
+        "question": "Which verified process, instrument or review responsibilities change the grade?"
+      },
+      {
+        "label": "Real first assignment",
+        "question": "What process analysis or complete measurement record will I prepare and who checks it?"
+      },
+      {
+        "label": "Hours and expense",
+        "question": "How many paid hours, shift changes, travel and training costs belong in the annual comparison?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day work sample",
+    "summary": "Choose the track you want to explore. Four distinct artifacts build toward a reviewable portfolio using public records and invented data. No machines, actual samples or restricted information are needed.",
+    "tracks": [
+      {
+        "id": "manufacturing",
+        "title": "Process improvement track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Draw a one-page process flow for a synthetic coating line with at least five operations. Mark each input, output and one unknown. Use the O*NET task profile as context and label all invented equipment and numbers."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a baseline table for two synthetic lots with sample counts, measured units and a total and average for each. Show every formula and a note explaining why a small comparison cannot prove cause or compliance."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a one-page change proposal: problem, baseline, possible explanation, proposed comparison, assigned approver and an explicit stop condition. The proposal stays unapproved and involves no operation of equipment."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Package the map, table and proposal with a document index. An independent reader should trace every figure to an input, find the open questions and identify the person authorized to approve any actual change in under two minutes."
+          }
+        ]
+      },
+      {
+        "id": "nanotechnology",
+        "title": "Sample and measurement track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "From NIST’s gold nanoparticle microscopy description, make a one-page map of TEM projected equivalent diameter, SEM morphology and AFM height. Label method, measured attribute, units and source; state that one projection does not establish a full three-dimensional shape."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create an invented three-particle data sheet with sample IDs, SEM lengths and widths in nm and AFM heights in nm. Calculate length minus height for each. Include a separate field for the assumed matching of records and label every value synthetic."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a microscopy discrepancy memo comparing a synthetic 50 by 40 nm SEM record with a 20 nm AFM height for the same assumed particle. State the 30 nm difference, request confirmation of the sample link and record that method bias and uncertain edges prevent a compliance or volume conclusion."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Package the method map, calculations and discrepancy memo with a custody template adapted from the public EPA form. A reviewer must trace each of three calculations, identify each method’s dimension, locate missing receipt information and distinguish a record from an authorized disposition."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Use the skills column to decide what to practice and the conditions column to decide what work arrangement you can sustain. These are not one combined score.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "analysis",
+        "track": "roleA",
+        "label": "Explain a process baseline",
+        "summary": "Translate a set of lot observations into a calculation that another reviewer can reproduce.",
+        "interviewQuestions": [
+          "What data and improvement proposal does a new hire own, and who checks it?"
+        ]
+      },
+      {
+        "id": "comparison",
+        "track": "roleA",
+        "label": "Design a comparison",
+        "summary": "Identify which inputs and measurements must be held consistent before interpreting a difference.",
+        "interviewQuestions": [
+          "How are process changes evaluated before implementation?"
+        ]
+      },
+      {
+        "id": "trace",
+        "track": "roleB",
+        "label": "Preserve sample traceability",
+        "summary": "Link a sample identifier to its time, request and transfer record without inventing missing data.",
+        "interviewQuestions": [
+          "What does a complete sample record look like here?"
+        ]
+      },
+      {
+        "id": "measurement",
+        "track": "roleB",
+        "label": "Document a measurement",
+        "summary": "Record the method, instrument status, units and open questions for another person.",
+        "interviewQuestions": [
+          "Which instruments and procedures will a new hire learn under supervision?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to assess",
+    "conditionsOptions": [
+      {
+        "id": "coordination",
+        "track": "roleA",
+        "label": "Review and production deadlines",
+        "summary": "Check how requests from production and quality are prioritized when a change affects both.",
+        "interviewQuestions": [
+          "Who resolves conflicting production and quality priorities?"
+        ]
+      },
+      {
+        "id": "floor",
+        "track": "roleA",
+        "label": "Factory-floor and desk mix",
+        "summary": "Compare observation on a production floor with analysis, meetings and time spent writing process documents.",
+        "interviewQuestions": [
+          "How much of a typical assignment is floor observation versus desk work?"
+        ]
+      },
+      {
+        "id": "controlled",
+        "track": "roleB",
+        "label": "Controlled spaces and physical demands",
+        "summary": "Ask about protective clothing, standing time, handling tasks and access to clean or controlled spaces.",
+        "interviewQuestions": [
+          "Which tasks fill a full shift and what protective procedures apply?"
+        ]
+      },
+      {
+        "id": "shift",
+        "track": "roleB",
+        "label": "Schedules and documentation",
+        "summary": "Check shift rotation, overnight coverage, record completion time and how unresolved samples are handed over.",
+        "interviewQuestions": [
+          "Show me a recent shift pattern and explain how incomplete records are transferred."
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring a job description and ask who reviews one actual deliverable."
+    ],
+    "crossTrackNote": "Experience in quality records can inform process design, while process knowledge can help make sample records more useful. Each new task still requires the site’s training and authorization.",
+    "offlinePrintHint": "Save the questions and compare them across openings."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a quality-record handoff in five minutes",
+    "summary": "Choose either track. NIST’s report covers packaged-goods net content; EPA’s covers environmental samples. Neither is a nano-product standard. All data are simulated; use paper only.",
+    "publicLinksHeading": "Public source forms: ",
+    "publicLinks": [
+      {
+        "label": "NIST Standard Package Report, PDF page 5",
+        "href": "https://www.nist.gov/system/files/documents/2025/12/23/2026_NIST_HB133_AppendixC-20251211.pdf#page=5",
+        "note": "Packaged commodities form; adapted as a simulation, not a nano standard."
+      },
+      {
+        "label": "EPA Sample Submission and Chain-of-Custody Form",
+        "href": "https://www.epa.gov/system/files/documents/2026-03/chain-of-custody-form.pdf#page=1",
+        "note": "Environmental sample record; adapted as a simulation."
+      },
+      {
+        "label": "NIST nanoparticle shape and measurement",
+        "href": "https://www.nist.gov/news-events/news/2016/12/how-tell-when-nanoparticle-out-shape",
+        "note": "SEM measures length and width in a top-down image; AFM measures height. Their estimates have method-specific limits."
+      }
+    ],
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Paper inputs: ",
+    "factSummary": "A synthetic coating-packaging line has lots L1 and L2 of 100 units. Four units per lot were inspected. In 0.1 g units, L1 errors are 0, +1, -1, 0; L2 errors are -2, -1, 0, -1. S2 was sampled May 2 at 10:00 in one container; receipt time is blank. For the same simulated gold particle from S2, an SEM image record lists length 50 nm and width 40 nm; a separate AFM record lists height 20 nm. The link is assumed, not a real measurement. Four observations do not establish compliance. NIST records lot, sample size and errors; EPA records sample ID, time, containers and custody. In this scenario an engineering lead can propose investigation; the quality manager alone can authorize disposition or process changes. Technicians report gaps without inventing a receipt.",
+    "taskA": {
+      "title": "Track A: Process comparison",
+      "instruction": "Calculate both lots’ total and average errors using the NIST structure; write a process-comparison note and one follow-up question. State who may decide disposition and what remains unknown. Do not release a lot."
+    },
+    "taskB": {
+      "title": "Track B: Sample traceability",
+      "instruction": "Calculate L2’s total and average. Record S2 and the missing receipt. Identify which dimension each simulated microscopy record supplies, calculate the length-minus-height difference, and state one limitation. Name the decision owner."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Count both shared checks and both checks for your track.",
+    "rubricItems": [
+      "Both: Identify the quality manager as decision maker and avoid release.",
+      "Both: Calculate L2 as -4 units total and -1 unit average, or -0.4 g and -0.1 g.",
+      "Track A: Calculate L1 as 0 and 0 and compare the lots.",
+      "Track A: Propose a specific follow-up without asserting cause.",
+      "Track B: Record S2 date, time and container count; flag the missing receipt and request custody evidence.",
+      "Track B: Identify SEM length/width and AFM height, calculate 30 nm length minus height, and do not claim volume or compliance."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "L1’s errors total 0, averaging 0; L2 totals -4 units (-0.4 g) and averages -1 unit (-0.1 g). These small samples point to a difference worth investigating, not a proven line fault or compliant sample plan. I would compare the two lots’ setup and inspection records, then ask whether the same scale and settings were used. The quality manager decides disposition and any approved change; until then I would not release either lot on this exercise alone.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "S2 was sampled May 2 at 10:00 in one container; its receipt time is missing, so I request the custody record rather than invent a transfer. L2 totals -4 units (-0.4 g), averaging -1 unit (-0.1 g). The SEM record gives 50 nm length and 40 nm width, while AFM gives 20 nm height: length minus height is 30 nm. These inputs do not establish particle volume or compliance. The designated quality manager decides disposition; I cannot release the lot."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use the one tool that answers your current question; you do not have to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Explore the activities you may enjoy across six interest dimensions.",
+        "purposeHint": "Use this when you are still choosing a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work styles and conditions.",
+        "purposeHint": "Use this when the work environment is the decision.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare a pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two other careers",
+        "description": "Put another pair of profiles side by side.",
+        "purposeHint": "Use this to investigate an adjacent role.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Record interview actions",
+        "description": "Keep your questions about assignments, pay and supervision together.",
+        "purposeHint": "Use this when you are ready to contact a program or employer.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Manufacturing Engineer",
+        "href": "/en/career/jobs/manufacturing-engineers"
+      },
+      {
+        "label": "Nanotechnology Engineering Technologist or Technician",
+        "href": "/en/career/jobs/nanotechnology-engineering-technologists-and-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare compensation and future growth?",
+      "answer": "Compare the entire written package at the same location and level. Base salary or hourly rate, shift differentials, eligible overtime, bonuses and employer benefits are separate elements; amounts and eligibility vary by offer. For each role, see whether the employer recognizes process ownership, instrument expertise, reviewed quality work or a credential in its grade and raise system. Avoid a job that promises development but offers only indefinite transcription or routine handling with no path to an actual process proposal or test record. Calculate base pay at realistic paid hours, then add any guaranteed items and separately model discretionary bonuses and overtime. List commute, training expenses and health and retirement contributions so the same annual comparison includes costs as well as cash."
+    },
+    {
+      "id": "cashflow",
+      "question": "Which preparation route leaves more cash after five years?",
+      "answer": "It depends on school cost, employment start and financing. Here is a transparent illustration starting immediately after high school. In California, assume four years of engineering study at $15,000 net tuition and fees each year, no work income, then $95,000 gross in year five: -$60,000 + $95,000 = $35,000. For a two-year technical program at $6,000 per year, then three years at $60,000 gross: -$12,000 + $180,000 = $168,000. In Texas, use $10,000 for each of four engineering years then $85,000 pay: -$40,000 + $85,000 = $45,000. For two technical years at $4,000 then three years at $55,000: -$8,000 + $165,000 = $157,000. These are synthetic assumptions, not wage forecasts or lifetime comparisons. Both omit living costs, tax, benefits, inflation and raises, and assume no loan. Grants are already deducted; if borrowing, calculate interest, fees, payments and remaining debt separately. Actual programs and start dates can change the result."
+    },
+    {
+      "id": "license",
+      "question": "Does either job require a PE license?",
+      "answer": "The work and state determine that answer. NCEES describes education, experience and exams as a common path; state boards decide eligibility and when engineering work requires licensure. California exempts specified industrial corporation work connected with its products, systems or services, subject to exceptions including civil work and a nuclear powerplant limitation. Texas exempts specified entity work and personnel under direct control, but the exemption is limited and does not cover offering engineering services to the public. A technical job does not automatically require a PE, and a title alone cannot establish that an engineering assignment is exempt. Verify the intended service, employer arrangement and final approval or seal with the relevant state board."
+    },
+    {
+      "id": "education",
+      "question": "Do I need a four-year degree for either path?",
+      "answer": "A manufacturing engineering position may require an engineering bachelor’s degree, while a technical opening may accept a technical program, associate degree or other training. The actual employer sets hiring requirements. Compare a program’s course content, net price after grants, internship access and evidence of placement without treating a loan as free aid. If professional engineering licensure is a goal, check the exact program’s accreditation and the state board’s accepted pathway before enrolling. If your immediate goal is measurement work, ask which instruments and supervised tasks the program includes and how a graduate demonstrates an accurate record."
+    },
+    {
+      "id": "transfer",
+      "question": "Can I move between the two tracks?",
+      "answer": "Yes, with additional preparation appropriate to the destination. A technician can bring sample traceability, equipment observations and quality experience to process engineering; engineering coursework, mathematical analysis and responsibility for a complete improvement proposal can fill gaps. An engineer moving toward hands-on characterization can learn the instrument, documentation method and safety controls under authorized supervision. A credential or past title does not give permission to run a new tool or make a quality disposition. Ask the hiring team for a first assignment and the actual training sign-off required."
+    },
+    {
+      "id": "ai",
+      "question": "What can software and AI assist with in 2026?",
+      "answer": "A spreadsheet can calculate a sample average and a digital form can organize lot and custody fields. Automated measurement software can support instrument analysis where the instrument and approved procedure provide that capability. A proposed automated summary still needs a person to verify sample identity, input values, units and missing records against the source. The assigned reviewer interprets the evidence and the authorized quality manager makes the disposition; a generated explanation does not prove a cause or authorize a process change. No replacement percentage or job-loss prediction follows from these tool examples."
+    },
+    {
+      "id": "interest",
+      "question": "Both badges say Holland RIC. Does that mean the jobs fit me equally?",
+      "answer": "No. The shared RIC ranking suggests activities worth trying; it does not measure your qualifications, preference strength for each task, schedule needs or a job’s safety authorization. Try writing a process comparison and a traceability note, then notice which kind of uncertainty you prefer to resolve. Separately compare time on the production floor, at an instrument, in meetings and on records. Ask a program or employer for an example assignment and who reviews it."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-pay",
+      "title": "Occupation definitions and 2025 wage proxies",
+      "links": [
+        {
+          "label": "O*NET Manufacturing Engineers",
+          "href": "https://www.onetonline.org/link/summary/17-2112.03",
+          "note": "Tasks and occupational identity."
+        },
+        {
+          "label": "O*NET Nanotechnology Engineering Technologists and Technicians",
+          "href": "https://www.onetonline.org/link/summary/17-3026.01",
+          "note": "Tasks and occupational identity."
+        },
+        {
+          "label": "Industrial Engineers 2025 wages, California",
+          "href": "https://www.onetonline.org/link/localwages/17-2112.03?st=CA",
+          "note": "State and national broader proxy distribution."
+        },
+        {
+          "label": "Industrial Engineers 2025 wages, Texas",
+          "href": "https://www.onetonline.org/link/localwages/17-2112.03?st=TX",
+          "note": "State and national broader proxy distribution."
+        },
+        {
+          "label": "Industrial Engineering Technologists and Technicians 2025 wages, California",
+          "href": "https://www.onetonline.org/link/localwages/17-3026.01?st=CA",
+          "note": "State and national broader proxy distribution."
+        },
+        {
+          "label": "Industrial Engineering Technologists and Technicians 2025 wages, Texas",
+          "href": "https://www.onetonline.org/link/localwages/17-3026.01?st=TX",
+          "note": "State and national broader proxy distribution; confirm page year."
+        },
+        {
+          "label": "BLS OEWS 2025 methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Employee coverage and straight-time wages."
+        },
+        {
+          "label": "BLS percentile wages",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "How to interpret distributions."
+        }
+      ]
+    },
+    {
+      "id": "qualification",
+      "title": "Education, compensation and state licensing",
+      "links": [
+        {
+          "label": "NCEES licensure",
+          "href": "https://ncees.org/licensure/",
+          "note": "Education, experience and exams; state rules govern."
+        },
+        {
+          "label": "ABET accredited program search",
+          "href": "https://www.abet.org/accreditation/find-programs/",
+          "note": "Check program-specific accreditation."
+        },
+        {
+          "label": "California Professional Engineers Act, 2026",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf",
+          "note": "Sections 6747–6748 and other limits."
+        },
+        {
+          "label": "Texas Engineering Practice Act",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf",
+          "note": "Sections 1001.051 and 1001.057."
+        },
+        {
+          "label": "Federal Student Aid: evaluate aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net cost and borrowed versus grant aid."
+        },
+        {
+          "label": "U.S. Department of Labor overtime FAQ",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay",
+          "note": "Coverage and overtime depend on duties and classification."
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Public records and industry examples",
+      "links": [
+        {
+          "label": "NIST Standard Package Report, PDF page 5",
+          "href": "https://www.nist.gov/system/files/documents/2025/12/23/2026_NIST_HB133_AppendixC-20251211.pdf#page=5",
+          "note": "Packaged commodities form; adapted as a simulation, not a nano standard."
+        },
+        {
+          "label": "EPA Sample Submission and Chain-of-Custody Form",
+          "href": "https://www.epa.gov/system/files/documents/2026-03/chain-of-custody-form.pdf#page=1",
+          "note": "Environmental sample record; adapted as a simulation."
+        },
+        {
+          "label": "FDA Q7A API manufacturing guidance",
+          "href": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q7a-good-manufacturing-practice-guidance-active-pharmaceutical-ingredients",
+          "note": "Batch records and controlled documents for API context only."
+        },
+        {
+          "label": "NIST SEM performance evaluation",
+          "href": "https://www.nist.gov/publications/sem-performance-evaluation-using-sharpness-criterion",
+          "note": "SEM performance context, not a job-frequency measure."
+        },
+        {
+          "label": "Caltrans acceptance of manufactured materials",
+          "href": "https://dot.ca.gov/programs/construction/construction-manual/section-6-2-acceptance-of-manufactured-or-fabricated-materials-and-products",
+          "note": "Lot identity and inspection example in construction materials."
+        },
+        {
+          "label": "NIST Microscopy Methods",
+          "href": "https://www.nist.gov/programs-projects/microscopy-methods",
+          "note": "Gold particle projected equivalent diameter, SEM/AFM morphology, and limits of 2D projection."
+        },
+        {
+          "label": "NIST nanoparticle shape and measurement",
+          "href": "https://www.nist.gov/news-events/news/2016/12/how-tell-when-nanoparticle-out-shape",
+          "note": "2016: SEM length/width, AFM height, method-dependent bias and edge limitation."
+        }
+      ]
+    }
+  ]
+}

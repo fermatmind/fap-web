@@ -1,0 +1,599 @@
+{
+  "pairId": "career-technical-education-teachers-middle-school-vs-education-teachers-postsecondary",
+  "locale": "zh-TW",
+  "title": "國中技藝教育教師 vs 大專校院教育領域教師：帶國三做職群試探，還是帶大學生設計和評量課程",
+  "shortTitle": "國中技藝教育教師 vs 大專校院教育領域教師",
+  "description": "比較臺灣國中技藝教育與大專教育教師的教案、聘用審定、薪資口徑、課堂工作與紙面試做。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "同一份課堂案例，國中想讓學生試探一個職群，大學教育課要學生解釋為何這個教法能看見學習。前者準備活動、場地與導護交接；後者設教材、作業和評量，也可能負責研究或指導。兩條路先分開查聘任和資格，再看希望把時間主要花在現場教學還是課程與研究。",
+    "roleA": {
+      "badgeTitle": "國中技藝教育教師",
+      "riasecLabel": "何倫 SCA",
+      "aliases": "國中技藝教師、職群教學教師、合作式技藝教育業界師資方向",
+      "keywords": "職群試探、教案、合作與導護"
+    },
+    "roleB": {
+      "badgeTitle": "大專校院教育領域教師",
+      "riasecLabel": "何倫 SIC",
+      "aliases": "大學教育學系教師、師資培育教師、教育學領域講師",
+      "keywords": "課程大綱、學習評量、研究及服務"
+    },
+    "interviewBoundaryTitle": "面談先把課程和職位問清楚",
+    "interviewBoundaryQuestions": [
+      "是編制內國中教師、合作業界師資，還是隨班輔導工作？",
+      "大專職位是兼任講師、專任助理教授，還是負責學程的其他教師？"
+    ],
+    "riasecBoundaryNote": "何倫前三中，國中技藝為社會、事務、藝術，大專教育為社會、研究、事務。可用來探索工作興趣；取得資格、聘任與課堂適用另外核。"
+  },
+  "topology": {
+    "title": "一邊把職群做成可以試的活動，一邊把教學目的變成可評的成果",
+    "summary": "兩種老師都規劃學習，驗收的東西不同。把教學活動和評量分開留紀錄，也記清哪一步還要學校審閱。",
+    "ariaLabel": "左側國中職群試探教案，右側大專課程與評量，中間交接文件。",
+    "leftZoneTitle": "讓一節課可試、可回顧",
+    "leftSteps": [
+      {
+        "title": "定學生這次要體驗的工作",
+        "detail": "把職群工作縮成可觀察、小步驟的活動。標明哪一個行為能看出理解，不需已有工作經驗。"
+      },
+      {
+        "title": "核合作與導護",
+        "detail": "課發會、開辦程序和實際師資依學校紀錄，校外導護與安全另列待確認人。"
+      },
+      {
+        "title": "留課後的證據",
+        "detail": "把作品、完成條件與學生回饋按已核安排整理，備用方案保留誰已知悉。"
+      }
+    ],
+    "centerZoneTitle": "都把目標、活動、判斷和下一手說清楚",
+    "upperBridge": {
+      "title": "國中提供教案案例",
+      "line1": "職群活動成果、備用方式與安全限制",
+      "line2": "把可作為評量材料的部分標出"
+    },
+    "lowerBridge": {
+      "title": "大專回給教材設計",
+      "line1": "目標與作業是否一致",
+      "line2": "需要補新規準時列入下一版"
+    },
+    "rightZoneTitle": "讓學習目標能接回實際評量",
+    "rightSteps": [
+      {
+        "title": "寫可辨認的目標",
+        "detail": "若目標是比較教法，要給出至少兩種作法，讓學生有材料可比較。"
+      },
+      {
+        "title": "對上學習證據",
+        "detail": "將評量放在可直接看出成果的作業上。只收出席不能評是否能解釋教法利弊。"
+      },
+      {
+        "title": "處理學期審閱",
+        "detail": "課程調整有版次、課務通知和課程審閱。教師資格的教評與審定另按學校及中央程序。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列對照教學場域、工時和教師資格",
+    "summary": "先看五列交付、對象、工具、工作代價及安排。展開其餘 2 列看進用條件及可帶的成果。",
+    "roleAColumn": "國中技藝教育教師",
+    "roleBColumn": "大專校院教育領域教師",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合進用與成果",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "這班要交什麼",
+        "roleA": "交國三職群試探教案、備用活動、教學安全與導護安排、可以看出進展的課堂紀錄。合作式上課也要確認校外場地、分工與承辦窗口。",
+        "roleB": "交教育領域課程大綱、教材、作業與評量規準。專任職可能還有研究、教育議題分析、實習或論文指導，以及系所行政和服務。",
+        "defaultVisible": true
+      },
+      {
+        "id": "working",
+        "dimension": "學生與共事對象",
+        "roleA": "面對國三學生，和輔導處、導師、課發會、合作單位實務專家以及隨班輔導教師協調。依核可課程協助學生試探職群與反思。",
+        "roleB": "在大專校院教育相關系所或學程任教，面對不同年級的學生及師資生，常與系所、課程小組、研究團隊、實習學校或其他教師合作。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tool",
+        "dimension": "一線工具與教材欄位",
+        "roleA": "用課程計畫書、分站教案、器材清冊、班級時間表和回饋卡。保留目標、教師分工、學生活動、可能停課情況及收尾說明。",
+        "roleB": "用教學大綱、數位學習平台、文獻庫及評量規準表。題目、作業形式、學習目標與採分需能逐一對上，不以學分或出席取代能力證據。",
+        "defaultVisible": true
+      },
+      {
+        "id": "pressure",
+        "dimension": "工作環境和勸退代價",
+        "roleA": "授課之外，有備料、合作單位、交通與場地兩頭對接。器材、人力未到位時，即使學生已到，也可能要改做備用活動。面談問陪同和備課工時。",
+        "roleB": "學期中備課、評量回覆、研究和系務可能同週擠在一起，兼任還可能跨校移動。問課務、服務及研究如何配置，哪些事項會影響續聘或升等。",
+        "defaultVisible": true
+      },
+      {
+        "id": "responsibility",
+        "dimension": "能決定到哪一步",
+        "roleA": "教學者依核可計畫帶職群活動及回饋。課程依學校課發會及適用申辦機制實施，校外另需依規定分派導護，活動人員不能自行代替學校核准。",
+        "roleB": "教師可依已核課程設計活動與評量，開課及調整仍照校系課務流程。教評會審查教師聘任及資格是另一條鏈，課程工作與教職審定要分開查。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "學歷、師資路徑與作品",
+        "roleA": "正式國中教師走中等教師資格和聘任。《國民中學技藝教育實施辦法》也允許具職群所需專長的教師或行業實務專家；有合格教師證且具相關證照或實務經驗者優先。",
+        "roleB": "國立高雄師範大學課程與教學專任助理教授以上例，初篩教育相關博士，須交三科教學綱要。專科以上講師另有任用、學經歷與審定要求，各校職缺要逐次比。",
+        "defaultVisible": false
+      },
+      {
+        "id": "future",
+        "dimension": "累積成果與下一步",
+        "roleA": "可帶一份職群試探教案、評量與合作流程，清楚描述對國中孩子要降低的門檻。能兼顧試探、安全和顧到原班學習，再爭取更多課程設計責任。",
+        "roleB": "可累積課綱、課程作品、研究及指導紀錄等。若希望持續任教，先問聘期、升等、研究支持以及受聘系所對專長和授課科目的安排。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "兩張教案中一份欠導護，兩項大專評量中一份只點名",
+    "summary": "情境模擬。兩位授課者要把一份可以預審的版本交課務。所有代號、課堂時點及作品均為自訂。",
+    "triggerLabel": "週一收教案第四版：",
+    "triggerBody": "P1 校內可用紙卡及分類圖，P2 校外活動欠隨班導護確認。大專 Q1 比較兩種教材的作業已對應目標，Q2 要提出修改理由卻只記出席。",
+    "triggerCaveat": "題內課程召集人核文件，課務承辦登錄。沒有正式課程啟用核准，亦無實際學生資料。",
+    "rows": [
+      {
+        "stage": "國中教案的兩種安排",
+        "roleLabel": "國中技藝教育教師",
+        "tone": "roleA",
+        "verifiedFacts": "P1 可列教案待審。",
+        "openGaps": "P2 尚缺隨班導護人員確認，無法列已備妥。",
+        "actionAndApproval": "由國中輔導處找合作單位窗口與隨班人員，確認後再報。"
+      },
+      {
+        "stage": "大專作業的對齊",
+        "roleLabel": "大專教育課",
+        "tone": "roleB",
+        "verifiedFacts": "Q1 的素材和產出可看學生如何比較。",
+        "openGaps": "Q2 目前只有出席，沒有成果能看修改理由。",
+        "actionAndApproval": "授課教師提出兩句理由或等效可審的作業，再回課務審閱。"
+      },
+      {
+        "stage": "交課務核文件",
+        "roleLabel": "收件核對",
+        "tone": "roleB",
+        "verifiedFacts": "第四版記目前可審與要補的事項。",
+        "openGaps": "兩門課的正式開始未批准。",
+        "actionAndApproval": "召集人核文件後課務承辦登錄，另保留對應的正式程序。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "教案和大綱都能說出缺哪一件事",
+    "recoveryAcceptanceCriteria": "可審的課堂證據有來源，校外交接與評量缺口能找到人，第四版並列登錄與正式開始的不同狀態。",
+    "defenseLayerNote": "教案可審並不表示可以通知學生開始。一旦活動場地或人員改變，重新確認導護和適用課務程序。"
+  },
+  "payAndCerts": {
+    "title": "先比聘別與職級，再用待遇條例核薪",
+    "summary": "正式教師和合作業界師資可能採不同計薪。國中及大專在職務、資格與出版研究要求也不同，以聘書和適用規定查。",
+    "salaryHeading": "勞動部職類別薪調沒有這兩種學校職名",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本表 3 與表 17 都查過。調查範圍排除國小及以上的公私立學校，另外排除金門、連江、公共行政業與非全時、無酬家屬、自營作業者等。表 17 教育業涵蓋學前教育、教育輔助及其他教育業；補教業教師列不是國中技藝或大專教育領域教師。調查的 114 年 7 月底在職全時受僱員工，和 113 年全年均在職的全時受僱員工也是兩種口徑。本表無法核兩職單一薪資或差額。\n\n編制內合格專任教師依《教師待遇條例》核本薪或年功薪、加給與獎金。中小學按學經歷、年資與起敘條件，大專再看聘任級別。國中合作業界師資與大專兼任都須按實際聘約或規定確認鐘點、授課期、停課與補課計算。研究資助及任務津貼要看用途和條件再列。\n\n同城同聘別、同職級，先以聘書及薪級表列保障月數或節數，把加給、兼課、編制、課前準備、評量和行政工時納入，再看考核或續聘。不要拿兼任鐘點或補教數字直接和專任月薪相比。查不到同口徑的有效聘書，就保留兩職報酬差額未知。",
+    "certs": [
+      {
+        "name": "正式國中教師與職群師資",
+        "officialScope": "正式國中教師依中等學校教師資格及聘任制度進用。依《國民中學技藝教育實施辦法》，國中及合作單位由具任教職群專長的教師或該行業實務專家擔任教學，優先進用持合格教師證且具相關證照或實務經驗者。",
+        "workplaceBoundary": "校外上課時，由國中指派導師或隨班輔導教師，配合合作單位的教師或實務專家照顧學生安全。職群授課及隨班導護有各自的分工，正式國中教師另依聘任制度進用。",
+        "verificationTips": "看公告是正式缺額、另聘兼代、實務專家或隨班人員，再對資格及課務。",
+        "officialLinks": [
+          {
+            "label": "國民中學技藝教育實施辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070005",
+            "note": "第6、10、12條。"
+          },
+          {
+            "label": "教師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0020040",
+            "note": "第6、9、10條。"
+          }
+        ]
+      },
+      {
+        "name": "講師與助理教授的任用及審定",
+        "officialScope": "《教育人員任用條例》分列講師與助理教授的任用資格。講師的途徑包括取得碩士或同等學歷並有優良成績；助理教授另依該級條件。《教師法》和《專科以上學校教師資格審定辦法》規範大專教師審定。",
+        "workplaceBoundary": "須看職缺級別、學校遴聘、教評及是否具送審條件。國中合格教師證不替代大專教師的資格審定。",
+        "verificationTips": "找教評及資格送審文件，再問聘任與資格審定的辦理時點。",
+        "officialLinks": [
+          {
+            "label": "教育人員任用條例",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0150017",
+            "note": "第14、16、16之1、26條。"
+          },
+          {
+            "label": "專科以上學校教師資格審定辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0030024",
+            "note": "第2、6、8條。"
+          }
+        ]
+      },
+      {
+        "name": "專任與兼任如何計給",
+        "officialScope": "《教師待遇條例》適用公立及已立案私立學校編制內、依法取得教師資格的專任教師，規範本薪或年功薪、加給及獎金，也依中小學或專科以上的職務條件敘定薪級。",
+        "workplaceBoundary": "合作業界師資與兼任鐘點要另外依實際聘用規定，備課、交通和評量要先算工時。",
+        "verificationTips": "依職缺問所聘等級、公私立聘別與年資提敘，請對方給當年度書面依據。",
+        "officialLinks": [
+          {
+            "label": "教師待遇條例",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0150046",
+            "note": "第2、5、7–9條。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談問本薪、工作量、課務分工",
+    "interviewChecklistQuestions": [
+      {
+        "label": "聘用",
+        "question": "每月、節或小時怎麼計？職級和年資認列按哪張表？"
+      },
+      {
+        "label": "工作量",
+        "question": "備課、導護、評量、研究及行政分別占多少工時？"
+      },
+      {
+        "label": "課程",
+        "question": "能自己設教案及評量嗎？合作現場有狀況誰核改課？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週完成一節職群試探或一份大專評量備忘",
+    "summary": "用公開規定和課綱的欄位，所有作答用自訂學生、課程和時間，不交任何真實個人資料。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "國中技藝教育教師",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀國中技藝教育實施辦法的師資與開辦計畫規定，填課程職群、時段、教學者、材料及課發會狀態。用紙卡分類做一節自訂職群試探。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀臺北市合作式注意事項的陳報計畫段，把主題、節數、設備、師資和場地整理成一頁草案。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀國中技藝教育實施辦法的校外導護規定，再用題內紙卡及校外兩方案做可審、待核和通知人的表。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "用臺北市合作式注意事項的學期成績考查規定，借技能、知識及職業態度概念，設兩個可看見的成果，再寫備用活動與回饋。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "大專校院教育領域教師",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀臺南大學課程發展與設計的公開課綱，照課程目標、週次、作業及評量四欄設一週自訂課程。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀臺南大學學習評量公開課綱的評量與教學目標聯結，替比較兩種教材寫兩欄規準與可見作業。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "回看臺南大學課程發展與設計的學習單與評量規定，在紙上將缺證的出席改成可核的修改理由與對應成績欄。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "用高師大教育學系的徵聘公告所列教學綱要欄，排一頁試教摘要，讓同學從課堂目標找回作品及規準。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "選課堂交付，再核你願意承擔的學期工作",
+    "summary": "分開寫自己能展示什麼、想要的任教環境。拿一份紙面教案或課綱即可討論。",
+    "skillsHeading": "用作品看四種能力",
+    "skillsOptions": [
+      {
+        "id": "task",
+        "track": "roleA",
+        "label": "將職群縮成可試的活動",
+        "summary": "寫觀察重點和課後學生可交什麼。",
+        "interviewQuestions": [
+          "目前安排的職群及教材誰決定？"
+        ]
+      },
+      {
+        "id": "staff",
+        "track": "roleA",
+        "label": "把導護與合作分工說明",
+        "summary": "準備可審活動、備用場地及有待確認的角色。",
+        "interviewQuestions": [
+          "校外活動延期由誰通知？"
+        ]
+      },
+      {
+        "id": "assessment",
+        "track": "roleB",
+        "label": "能讓作業和學習目標一致",
+        "summary": "目標寫比較，就能提供材料與可評作品。",
+        "interviewQuestions": [
+          "評量與開課怎麼審？"
+        ]
+      },
+      {
+        "id": "course",
+        "track": "roleB",
+        "label": "能說明課綱修改理由",
+        "summary": "保留前後版本、適用年度及所重做的評量欄。",
+        "interviewQuestions": [
+          "誰負責系務、研究或實習？"
+        ]
+      }
+    ],
+    "conditionsHeading": "工作時段及責任",
+    "conditionsOptions": [
+      {
+        "id": "outreach",
+        "track": "roleA",
+        "label": "可接受合作、備料和交通",
+        "summary": "有些課需要跟另一校或業界反覆確認。",
+        "interviewQuestions": [
+          "陪同、課前準備怎麼納入工時？"
+        ]
+      },
+      {
+        "id": "grading",
+        "track": "roleB",
+        "label": "可接受作業和批閱高峰",
+        "summary": "學期末可能同時出現評量、研究和系務。",
+        "interviewQuestions": [
+          "助教分工與改作業要求如何定？"
+        ]
+      },
+      {
+        "id": "research",
+        "track": "roleB",
+        "label": "願意管理教研與聘期",
+        "summary": "課堂之外還有寫作、課程審閱和受聘條件。",
+        "interviewQuestions": [
+          "續聘、升等與教研支持各怎麼看？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請用公開範例說明一件教案或課綱從草案到實施的程序。"
+    ],
+    "crossTrackNote": "師培、試教與學校合作會跨場域。確認自己什麼時候做教案、實施與評量，何時改由課務或人事。",
+    "offlinePrintHint": "留一張學習目標和可觀察作品，另寫一條聘別或工時問題。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：職群教案與大專評量各退回哪一件",
+    "summary": "任選一軌，按離線卡寫第四版交接。先作答，再展開樣答核誰需處理及能走哪一步。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開的課程材料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "臺南大學課程發展與設計課綱",
+        "href": "https://ecourse.nutn.edu.tw/public/tea_preview_detail.aspx?cour_no=112052&syear=115&term=1",
+        "note": "借目標、活動與評量欄。以下資料足以紙上作答。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "第四版。國中 P1 校內紙卡分類，場地和教師已確認，可交教案審閱。P2 校外活動缺隨班導護確認，輔導處找合作窗口及隨班人員。大專 Q1 目標比較兩份教材，作業確有兩份和比較欄；Q2 目標說出修改理由，作業只點名，授課教師可補交兩句理由的小作業。紙上召集人核交件，課務承辦依核准登錄。兩門課均未獲准正式啟用。",
+    "taskA": {
+      "title": "A 軌｜交職群教案準備單",
+      "instruction": "寫 P1 可送審理由、P2 欠誰和由誰追回，另註誰先核交件及正式啟用狀態。"
+    },
+    "taskB": {
+      "title": "B 軌｜交目標和評量對照單",
+      "instruction": "寫 Q1 能驗證什麼、Q2 欠哪種作品和誰可修，另列交接先後及正式啟用狀態。"
+    },
+    "rubricTitle": "四格都能由下一位重新核對",
+    "rubricHeading": "共用兩條及自己的兩條",
+    "rubricPassRule": "共用兩項加本軌兩項；依紙面角色寫明。",
+    "rubricItems": [
+      "共用：第四版，兩門課都未獲正式啟用。",
+      "共用：召集人核交件，課務承辦登錄。",
+      "A軌：P1 場地和教師確認，紙卡可送審。",
+      "A軌：P2 缺隨班導護，由輔導處找合作窗口及隨班人員。",
+      "B軌：Q1 有兩份教材與比較欄，能見到比較。",
+      "B軌：Q2 出席不足，由授課教師增兩句理由作業。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "第四版教案交接有兩案。P1 的校內場地及教師都已確認，紙卡分類活動可送教案審閱。P2 是校外活動，隨班導護尚未確認，請輔導處找合作窗口及隨班人員確認後回報。召集人先核本次交件，課務承辦按核可結果登錄。兩門課均未獲正式啟用核准。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "第四版評量對照列兩項。Q1 的目標是比較教材，作業有兩份教材及比較欄，可看學生是否做出比較。Q2 要說出修改理由，現有出席紀錄不足，由授課教師增訂寫兩句修改理由的小作業。召集人核交件，課務承辦依核可登錄；兩門課尚未獲正式啟用核准。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "找想做的教學活動",
+        "description": "對比帶班活動、設計規準及研究的興趣。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核教學與合作偏好",
+        "description": "比備料、給回饋、追課務、教研的節奏。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "看另一組教育職務",
+        "description": "再看課程設計、教學或輔導領域。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "寫下想帶的試教素材",
+        "description": "一份作品，加一題問聘用和備課工時。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "國中技藝教育教師職業檔案",
+        "href": "/zh-TW/career/jobs/career-technical-education-teachers-middle-school"
+      },
+      {
+        "label": "大專校院教育領域教師職業檔案",
+        "href": "/zh-TW/career/jobs/education-teachers-postsecondary"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "國中技藝教育和大專教育教師的工作差在哪裡？",
+      "answer": "國中技藝面向國三的職群試探及安全、合作、導護。大專教育領域會安排課程、研究、作業評量或實習指導，具體看聘任職位及系所。兩職各問最主要交付。"
+    },
+    {
+      "id": "pay",
+      "question": "如何比教師薪資、定級及真正的工作量？",
+      "answer": "先確認編制專任、兼任、合作師資及保障月或節數，拆本薪、津貼、獎金。定級核學經歷、可採計年資、大專所聘級別及另外的服務責任。面談請學校舉近期課務例，確認能否設課及回饋，或只是照表執行和臨時代課。同城同聘別及同職級算保底所得、通勤備課、導護、批閱和行政工時。"
+    },
+    {
+      "id": "license",
+      "question": "已有中等教師證，就符合大專講師資格嗎？",
+      "answer": "大專講師及助理教授的資格和審定有各自要求，須核學歷、學經歷及審查。中等教師證可視大專招募公告列為加分；不能代替大專資格。"
+    },
+    {
+      "id": "industry",
+      "question": "有業界經驗，可以教國中技藝教育嗎？",
+      "answer": "可以依課程安排由具任教職群專長的教師或該行業實務專家授課，優先進用持合格教師證且具相關證照或實務經驗者。若在校外上課，由國中指派導師或隨班輔導教師配合合作單位的教師或專家注意導護。正式國中教師的進用另走中等學校教師資格及聘任制度。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 在兩種教學職務能幫什麼？",
+      "answer": "可協助用已公開或匿名內容草擬講義、提示評量缺欄或整理教案版次。實際學生安全、課務安排、是否合乎評量目標和最後採分須由教學及有權者核。"
+    },
+    {
+      "id": "evidence",
+      "question": "點名出席可以證明學生懂得設計課程嗎？",
+      "answer": "可記出席，但若目標是比較或說明理由，需要有可讀的作品或回答，將評量欄和目標接回去。用本頁紙面題試區分兩件事。"
+    },
+    {
+      "id": "practice",
+      "question": "可以先練教案，不接觸學生資料嗎？",
+      "answer": "可以。國中軌用紙卡及自訂教案呈現活動和安全分工；大專軌用公開課綱欄，把一個目標對到一份作品及規準。不要用真實學生資料做練習。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "teaching",
+      "title": "臺灣職群規範及技藝教育實務",
+      "links": [
+        {
+          "label": "國中技藝教育實施辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070005",
+          "note": "第6、10、12與16條。"
+        },
+        {
+          "label": "技術及職業教育法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0040028",
+          "note": "第10條等。"
+        },
+        {
+          "label": "臺北市合作式技藝教育注意事項 PDF",
+          "href": "https://www.saihs.edu.tw/uploads/1741136204965CjzL1ifv.pdf#page=1",
+          "note": "場域、師資、評量及申辦。"
+        },
+        {
+          "label": "花蓮縣115國中技藝教育課程申辦",
+          "href": "https://news.hlc.edu.tw/modules/news/index.php?id=126557&page=department",
+          "note": "抽離式地方公告。"
+        }
+      ]
+    },
+    {
+      "id": "college",
+      "title": "大專徵聘與教學大綱",
+      "links": [
+        {
+          "label": "高師大教育學系專任教師徵才",
+          "href": "https://news.nknu.edu.tw/nknu_news/lastNews.aspx?catid=JOB&place=nknu&unid=D27B8067AF9E659812BC5676160E1AA4D732494A",
+          "note": "博士、課程與教學、大綱。"
+        },
+        {
+          "label": "臺南大學課程與設計綱要",
+          "href": "https://ecourse.nutn.edu.tw/public/tea_preview_detail.aspx?cour_no=112052&syear=115&term=1",
+          "note": "目標及作業、評量。"
+        },
+        {
+          "label": "臺南大學學習評量綱要",
+          "href": "https://ecourse.nutn.edu.tw/public/tea_preview_detail.aspx?cour_no=112193&syear=110&term=2",
+          "note": "評量和目標聯結。"
+        },
+        {
+          "label": "專科以上教師資格審定辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0030024",
+          "note": "第2、6、8條。"
+        },
+        {
+          "label": "教師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0020040",
+          "note": "中等與大專資格和聘用。"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "待遇、調查與任用",
+      "links": [
+        {
+          "label": "勞動部114年合訂本",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "調查範圍、表3及17。"
+        },
+        {
+          "label": "教師待遇條例",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0150046",
+          "note": "薪級、適用與加給。"
+        },
+        {
+          "label": "教育人員任用條例",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0150017",
+          "note": "講師和助理教授分級。"
+        }
+      ]
+    }
+  ]
+}

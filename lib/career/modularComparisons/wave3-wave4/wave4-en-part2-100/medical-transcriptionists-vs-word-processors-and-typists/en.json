@@ -1,0 +1,596 @@
+{
+  "pairId": "medical-transcriptionists-vs-word-processors-and-typists",
+  "locale": "en",
+  "title": "Medical Transcriptionists vs. Word Processors and Typists: Which Document Work Fits?",
+  "shortTitle": "Medical Transcriptionists vs. Word Processors and Typists",
+  "description": "Compare clinical dictation and office document production, U.S. wages, training and hands-on work samples.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A clinician dictates a note, but one time sounds unclear: a medical transcriptionist prepares a draft and sends a precise question back. Across the office, a word processor turns an approved training notice into a consistent, correctly versioned document. Both work with language on screen; one must reconcile clinical dictation with the source and route uncertainty, while the other controls document presentation, copy and delivery. Choose by the kind of uncertainty you want to resolve, not by typing speed alone. A hospital, clinic or document service may use overlapping titles, so the work sample and assigned authority matter more than the job heading.",
+    "roleA": {
+      "badgeTitle": "Medical transcriptionist",
+      "riasecLabel": "Holland CSI",
+      "aliases": "Medical transcriptionist; healthcare documentation specialist",
+      "keywords": "Dictation, terminology, EHR, review and signature"
+    },
+    "roleB": {
+      "badgeTitle": "Word processor and typist",
+      "riasecLabel": "Holland CRA",
+      "aliases": "Word processor; typist",
+      "keywords": "Word processing, formatting, proofing, version control"
+    },
+    "interviewBoundaryTitle": "Find the actual handoff",
+    "interviewBoundaryQuestions": [
+      "When dictation and the draft disagree, who answers a query and who authenticates the clinical record?",
+      "Which version is approved for an office notice, who can release it, and what other duties share the queue?"
+    ],
+    "riasecBoundaryNote": "The labels rank the three highest dimensions in FermatMind’s interest vectors. The separate stored codes are CSI for medical transcriptionists and C for word processors and typists. Interest describes activities you may want to explore; it does not establish skill, qualification or hiring suitability."
+  },
+  "topology": {
+    "title": "Two paths from source to reviewed document",
+    "summary": "A clinical note and an office notice may exist in the same organization, but their source owners and approval decisions are different. Follow the document rather than assuming the person who types it may release it.",
+    "ariaLabel": "Clinical dictation and office copy each move through three document steps.",
+    "leftZoneTitle": "Clinical documentation",
+    "leftSteps": [
+      {
+        "title": "Receive dictation",
+        "detail": "Identify the source, encounter reference and assigned queue in the authorized system."
+      },
+      {
+        "title": "Edit and query",
+        "detail": "Compare speech recognition text with the recording, retain uncertainty and route a specific question."
+      },
+      {
+        "title": "Return draft",
+        "detail": "The responsible practitioner reviews and authenticates the entry under the organization’s process."
+      }
+    ],
+    "centerZoneTitle": "Document control",
+    "upperBridge": {
+      "title": "Incoming material",
+      "line1": "Dictation or marked copy",
+      "line2": "Identity and version"
+    },
+    "lowerBridge": {
+      "title": "Review handoff",
+      "line1": "Question or formatted draft",
+      "line2": "Assigned reviewer"
+    },
+    "rightZoneTitle": "Office production",
+    "rightSteps": [
+      {
+        "title": "Identify source",
+        "detail": "Find the current approved copy, audience, due date and required template."
+      },
+      {
+        "title": "Prepare file",
+        "detail": "Apply styles and proofread names, dates, tables and attachments against the source."
+      },
+      {
+        "title": "Route and archive",
+        "detail": "Send for designated approval and retain the correct version and location."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the actual work",
+    "summary": "These eight dimensions separate the document, the work setting, the review authority and the practical tradeoffs.",
+    "roleAColumn": "Medical transcriptionist",
+    "roleBColumn": "Word processor and typist",
+    "expandButtonLabel": "Show 3 more dimensions",
+    "collapseButtonLabel": "Hide extra dimensions",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "Output and input",
+        "roleA": "Medical transcriptionists convert recorded healthcare practitioners’ dictation into reports. They edit speech-recognition drafts, check terminology and return documents for review. Reports can cover office visits, imaging or discharge summaries; the source and authorization come from the employer’s workflow.",
+        "roleB": "Word processors and typists prepare letters, forms, reports or other material from rough drafts, corrected copy or recordings. Their output is a readable, correctly formatted file with a traceable source. An office role can also include clerical duties, so request examples before assuming a transcription-only job.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Employers and settings",
+        "roleA": "Hospitals, physician offices and companies providing transcription services are possible settings. A document service may receive work from several clients with different templates and turnaround agreements. Working remotely does not remove privacy controls or necessarily mean choosing your own schedule.",
+        "roleB": "Potential settings include administrative offices, schools, local government and services that prepare documents for clients. One role may concentrate on letters while another combines document preparation with reception or records duties. Ask for a recent anonymized work queue rather than assuming every office uses the same mix.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Review and responsibility",
+        "roleA": "The transcriptionist makes a reviewable draft and flags a missing word, disagreement or possible inconsistency. A practitioner who owns the entry resolves clinical content and authenticates it under the relevant process. Editing the record is not a license to diagnose, prescribe or independently approve care.",
+        "roleB": "The typist checks against authorized copy and asks the document owner about conflicts. A manager, author or other designated reviewer approves release according to the organization’s process. Formatting an instruction does not transfer the author’s policy or legal authority to the typist.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Tools and material",
+        "roleA": "A headset, foot pedal or playback controls can support listening; an EHR or transcription platform holds the authorized work. Medical terminology references help check language, while Microsoft Word or other word processing software supports editing. An uncertain sound remains a query rather than an invented medical term.",
+        "roleB": "Word processing software, style templates, track changes, tables and document management systems help produce consistent files. The task can require matching a marked-up draft, checking headers and page breaks, and keeping the right attachment with the right revision. A template saves work only if its current approved version is used.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Work environment and cost",
+        "roleA": "Extended screen and listening work demands sustained concentration. Poor audio, unfamiliar abbreviations and a queue deadline can make a small discrepancy consequential. Ask about turnaround targets, error feedback, break arrangements and whether the employer supplies a secure workstation for remote work.",
+        "roleB": "Extended computer work and repeated proofreading can be tiring; a rushed revision can change a time or attachment. Some positions involve interruptions, urgent formatting and coordination with several authors. Check workload, ergonomic setup and whether you can finish a document before a new request displaces it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "Training and switching",
+        "roleA": "BLS identifies a postsecondary nondegree award as typical entry education. Training covers medical terminology, anatomy, grammar and documentation; compare net costs and opportunities to practice with synthetic material. A school completion certificate and AHDI professional credentials are distinct. Prior office editing is useful but does not by itself provide clinical terminology knowledge.",
+        "roleB": "BLS lists a high school diploma or equivalent and short-term on-the-job training for this occupation. Demonstrate document structure, proofreading, version control and a clear handoff with non-sensitive materials. A transcriptionist can carry proofreading discipline across, but should also practice complex styles, tables and administrative revision tracking.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Privacy and security",
+        "roleA": "HIPAA applies according to the organization’s role and the information involved. HHS identifies an independent transcription vendor for a physician as a possible business associate; workforce members of a covered entity are not that entity’s business associates. Employer policy determines authorized systems and access. Never put real records into an unapproved personal tool.",
+        "roleB": "A word processor working on a public office notice may not handle protected health information at all. If the assignment and entity involve protected information, organizational controls and applicable law still matter. Separate the job title from the entity’s legal status, the specific records handled and access permission.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "Progression and market",
+        "roleA": "AHDI’s RHDS exam is a level-one professional credential. CHDS is a level-two credential with an RHDS prerequisite and experience conditions; neither grants clinical signing authority. Ask whether a role gives feedback on queries and more complex report types instead of assuming that a credential automatically changes pay.",
+        "roleB": "A stronger portfolio can show accurate multi-page formatting, revision decisions and delivery records. Some roles add administrative responsibilities or document control, but a different job title or promotion is not automatic. Look for a supervisor who will review work and show which tasks can grow beyond repetitive copying.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When two versions disagree",
+    "summary": "This simulated hospital uses one clinical dictation and one staff notice. The roles and authorizations below are assigned for the exercise; a real employer’s policies determine actual handoffs.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "A dictated visit time sounds like 9:15 while a draft says 9:50. Separately, the notice owner supplied version 3 with a training time of 2:00 p.m.; version 2 says 1:00 p.m.",
+    "triggerCaveat": "There is no real patient record, no clinical conclusion and no assumed approval in this example. The two documents have different owners.",
+    "rows": [
+      {
+        "stage": "Clinical discrepancy",
+        "roleLabel": "Medical transcriptionist",
+        "tone": "roleA",
+        "verifiedFacts": "The draft and dictated source disagree on the time.",
+        "openGaps": "The correct time and any required correction are unconfirmed.",
+        "actionAndApproval": "Keep a draft, identify both readings, and ask the responsible practitioner to resolve and authenticate the entry."
+      },
+      {
+        "stage": "Office notice",
+        "roleLabel": "Word processor and typist",
+        "tone": "roleB",
+        "verifiedFacts": "The document owner supplied version 3, which states 2:00 p.m.",
+        "openGaps": "The designated release step remains to be completed.",
+        "actionAndApproval": "Prepare version 3, remove the obsolete 1:00 p.m. reference, and route to the designated notice approver."
+      },
+      {
+        "stage": "Close the queue",
+        "roleLabel": "Document owners",
+        "tone": "roleA",
+        "verifiedFacts": "The clinical query and the notice version are recorded separately.",
+        "openGaps": "Clinical clarification and notice approval have not yet been received.",
+        "actionAndApproval": "The responsible clinician resolves the record and the assigned office approver decides the notice; each decision is recorded in its own workflow."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A handoff that can be checked",
+    "recoveryAcceptanceCriteria": "For the clinical record, preserve the query and route the draft until the responsible practitioner resolves it and authenticates the entry. For the notice, record the source version, 2:00 p.m. time, reviewer and release status. Neither document is represented as approved before that decision.",
+    "defenseLayerNote": "Federal hospital conditions require medical record entries to be authenticated by the person responsible for providing or evaluating the service, consistent with hospital policies. This rule addresses hospitals within its scope, not every office document."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and credentials",
+    "summary": "The same occupation can be paid differently by market, employer and arrangement. These employee wage distributions are reference points rather than starting offers.",
+    "salaryHeading": "Read the wages before comparing offers",
+    "salaryBody": "The national medical transcription 75th percentile, $48,000, is above the word processing 25th percentile, $40,800: the distributions overlap despite different medians. May 2025 OEWS annual wages for medical transcriptionists, SOC 31-9094, were $28,250 / $34,150 / $40,410 / $48,000 / $55,950 at the 10th / 25th / 50th / 75th / 90th percentiles. For word processors and typists, SOC 43-9022, they were $36,810 / $40,800 / $49,280 / $57,670 / $65,150. In California, the five annual thresholds are $35,990 / $38,650 / $45,050 / $53,040 / $62,620 for medical transcription and $40,760 / $48,710 / $56,380 / $57,670 / $65,720 for word processing. In Texas they are $22,540 / $29,330 / $42,900 / $46,160 / $49,410 and $25,400 / $37,000 / $47,720 / $52,920 / $62,370, respectively. These are exact occupation rows in the same year and national market, so the published thresholds can be compared; they do not compare matched individuals or guarantee a career outcome. OEWS covers wage and salary employees, excludes self-employed earnings, overtime premiums and employer-paid benefits, and annualizes covered wages.\n\nAn offer may use an hourly rate, salary or a production-based arrangement; verify how paid hours, quality review, corrections and any incentive are calculated. Independent contracting revenue is not employee wage: software, equipment, insurance and unpaid time are business costs. A higher percentile is not a seniority grade. An employer may classify work by report complexity, document ownership or supervisory responsibility, but only its written pay policy establishes a particular premium.\n\nFor a five-year illustration, suppose the medical route costs $4,000 net in year one and pays $20,000 during training, followed by four years at $40,000: $20,000 + 4 × $40,000 − $4,000 = $176,000. Suppose the office route costs $500 and pays $38,000 in each of five years: 5 × $38,000 − $500 = $189,500, or $13,500 more in this illustration. These are chosen assumptions, not actual tuition or predicted wages. Both omit tax, living expenses, benefits and borrowing interest; substitute real grants, tuition, paid hours and loan costs. Compare offers in the same area and level, and list guaranteed cash separately from bonuses and benefits.",
+    "certs": [
+      {
+        "name": "RHDS and CHDS",
+        "officialScope": "AHDI describes RHDS as a level-one credential; its CHDS eligibility requires RHDS and at least two years of acute-care transcription or multispecialty equivalent experience.",
+        "workplaceBoundary": "AHDI certification is a professional designation, not a clinical license or authorization to sign a patient record. A school completion certificate is different.",
+        "verificationTips": "Use the current AHDI eligibility page; check the employer’s requested credential and renewal requirements.",
+        "officialLinks": [
+          {
+            "label": "AHDI eligibility",
+            "href": "https://ahdionline.org/eligibility/"
+          }
+        ]
+      },
+      {
+        "name": "State and employer requirements",
+        "officialScope": "The available federal and professional sources do not establish a universal occupational license for either role. California and Texas occupational licensing status for these exact titles remains unverified.",
+        "workplaceBoundary": "Privacy obligations, hospital rules, employment conditions and occupational licensing are separate questions; do not turn a training requirement into a license.",
+        "verificationTips": "Check the state licensing authority and the actual position description before paying for a credential.",
+        "officialLinks": [
+          {
+            "label": "Texas medical records privacy",
+            "href": "https://statutes.capitol.texas.gov/GetStatute.aspx?Code=HS&Value=181.001"
+          }
+        ]
+      },
+      {
+        "name": "Office software proficiency",
+        "officialScope": "A software credential can demonstrate a tested skill; the sources here do not establish it as a government license for word processors.",
+        "workplaceBoundary": "An employer may require its own software test, document sample or training. A vendor certificate does not confer authority to release someone else’s content.",
+        "verificationTips": "Compare exam cost with a portfolio and the software actually used in the target role."
+      }
+    ],
+    "interviewChecklistTitle": "Compare the terms in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay",
+        "question": "Are paid hours, corrections and any production incentives included in the stated rate?"
+      },
+      {
+        "label": "Level",
+        "question": "Which document types, quality responsibilities or supervisory duties affect the grade?"
+      },
+      {
+        "label": "Practice",
+        "question": "How will I receive feedback on the first substantive draft rather than only doing repetitive copying?"
+      },
+      {
+        "label": "Conditions",
+        "question": "What equipment, insurance, training and unpaid time must I fund?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day work sample",
+    "summary": "Choose one track. Use public blank forms and invented material only. The work is practice, not a patient record or a job guarantee. Each week produces a separate artifact that another person can check.",
+    "tracks": [
+      {
+        "id": "medical",
+        "title": "Clinical documentation track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Using the MedlinePlus Understanding Medical Words tutorial listed in Sources, build a ten-item word-part glossary. Record a plain-language meaning and source for each item; leave treatment decisions out."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a synthetic dictation draft with three invented factual statements and one deliberately unclear time. Record the exact uncertainty without selecting a clinical answer."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a query log with source reference, ambiguity, responsible reviewer and status. Have a reader locate the unanswered item without guessing."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Package the draft, query log and version history. Check that no patient identifier, diagnosis, prescription or fabricated signature appears."
+          }
+        ]
+      },
+      {
+        "id": "office",
+        "title": "Office document track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Inspect the free GSA SF 180, revision 06/2026, listed in Sources, and create a one-page index of its section names and field locations. Section I helps locate the service member’s records; Section III contains requester, return-address and signature fields. Do not fill or submit the form."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make an invented two-page office notice using heading styles and a table. Check page order and readability at normal print size."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a version register showing two obsolete drafts and one designated current draft. Record who owns the approval rather than assuming it has happened."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble the notice, a proofreading checklist and a transmittal. A reader should identify the latest version, its owner and outstanding approval in two minutes."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from work conditions",
+    "summary": "Use the first list to select a skill to practice, and the second to assess the conditions you can accept. These lists do not combine into a score or decide your career.",
+    "skillsHeading": "Skills to develop",
+    "skillsOptions": [
+      {
+        "id": "listen",
+        "track": "roleA",
+        "label": "Hear and query uncertainty",
+        "summary": "Compare a recording with its draft and write a concise query without inventing the answer.",
+        "interviewQuestions": [
+          "How is a difficult audio passage escalated and reviewed?"
+        ]
+      },
+      {
+        "id": "terms",
+        "track": "roleA",
+        "label": "Build a terminology habit",
+        "summary": "Use a reference to check a term and identify when the speaker must clarify it.",
+        "interviewQuestions": [
+          "What terminology and report types will a new hire practice?"
+        ]
+      },
+      {
+        "id": "format",
+        "track": "roleB",
+        "label": "Format for readers",
+        "summary": "Use heading styles, tables and page breaks so the source remains readable.",
+        "interviewQuestions": [
+          "Can I see the type of sample used to assess document production?"
+        ]
+      },
+      {
+        "id": "versions",
+        "track": "roleB",
+        "label": "Track revisions",
+        "summary": "Identify the approved source and make a clear record of the version sent for review.",
+        "interviewQuestions": [
+          "Who confirms that a revision is ready for distribution?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "privacy",
+        "label": "Secure workspace",
+        "summary": "Understand access, supplied devices, quiet space and restrictions on copying files.",
+        "interviewQuestions": [
+          "Which equipment and secure systems does the employer provide?"
+        ]
+      },
+      {
+        "id": "focus",
+        "label": "Concentration and breaks",
+        "summary": "Compare sustained listening or proofreading with interruption patterns and ergonomic needs.",
+        "interviewQuestions": [
+          "How are queues, breaks and urgent corrections managed?"
+        ]
+      },
+      {
+        "id": "hours",
+        "label": "Hours and pay arrangement",
+        "summary": "A remote job may still have fixed hours, deadlines and performance targets.",
+        "interviewQuestions": [
+          "What hours are paid and how are corrections counted?"
+        ]
+      },
+      {
+        "id": "feedback",
+        "label": "Feedback and advancement",
+        "summary": "Review whether new staff can learn from corrections and take on more substantive assignments.",
+        "interviewQuestions": [
+          "Who reviews new work and what does progression actually require?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What source documents and software will I handle?",
+      "Who approves or authenticates the document?"
+    ],
+    "crossTrackNote": "A transferable proofreading skill does not remove the need for medical terminology or the office’s document-control process.",
+    "offlinePrintHint": "Print the lists and mark the skills you want to practice separately from the conditions you need to discuss."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try one records-request queue in five minutes",
+    "summary": "Choose one track. Read the free blank SF 180, revision 06/2026, PDF page 2 (printed form page 1). It is a military-records request, not a clinical note. Use the invented facts below on separate paper. Do not enter real information, sign, upload or submit a form.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "GSA SF 180 blank form, revision 06/2026",
+        "href": "https://www.gsa.gov/system/files/2026-07/SF180-26a.pdf",
+        "note": "Use PDF page 2, printed form page 1. Section II item 1 and Section III item 4 are different field groups."
+      }
+    ],
+    "factSummaryHeading": "Practice inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Invented records-request dictation says Cedar Clinic, last treated in 2018; its draft says 2019. The request originator has not confirmed the year. A separate office routing note: owner-supplied version 3 has 18 Oak Street, Apt 4, Austin, TX 78701; version 2 has Apt 9. The office owner has not approved the transmittal."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Review a dictated request",
+      "instruction": "Find the inpatient/hospitalization request line in Section II item 1. Identify its two requested pieces of information and what its parenthetical note says about them. Then preserve both year readings in a draft handoff and ask the request originator to clarify; do not complete a form or select a year."
+    },
+    "taskB": {
+      "title": "Track B: Prepare a routing note",
+      "instruction": "Find the destination block in Section III item 4. Identify the three communication field labels below the address. Use the owner-supplied version 3 address in a separate routing draft, give it a clear filename and identify the pending office review; do not fill, sign or submit the form."
+    },
+    "rubricTitle": "Check each track",
+    "rubricHeading": "Use the shared and selected-track checks",
+    "rubricPassRule": "Choose one track. Meet both shared checks and both checks for your selected track; each track has four checks.",
+    "rubricItems": [
+      "Both: Identify the correct source section and item for the selected task.",
+      "Both: State the assigned human decision remains pending; do not complete or submit a request.",
+      "Track A: Identify both requested information fields and the parenthetical note about them.",
+      "Track A: Preserve Cedar Clinic and both years, 2018 and 2019, and ask the request originator to clarify.",
+      "Track B: Identify the three communication field labels and use version 3 with Apt 4 rather than Apt 9.",
+      "Track B: Provide a versioned draft filename and route the transmittal to the office owner without signing."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Draft handoff — SF 180 Section II, item 1: the blank inpatient/hospitalization request line asks for the facility and the year last treated, and its note says those fields are required. The invented dictation names Cedar Clinic and says 2018; the draft says 2019. I have retained both readings and have not chosen a year. Query to the request originator: “Which year is correct?” The originator’s clarification remains pending. This is a practice note, not a completed request or clinical record; nothing is signed or submitted.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Draft routing note — SF 180 Section III, item 4: below the address the form labels daytime phone, fax number and email address. The owner-supplied version 3 gives 18 Oak Street, Apt 4, Austin, TX 78701. Version 2 says Apt 9 and is not the designated current source. Save this separate note as request-routing-v3-draft and route it to the office owner for review; that decision remains pending. I have not entered information on the form, signed it or submitted a request."
+  },
+  "tools": {
+    "title": "Choose the next useful tool",
+    "summary": "Pick the action that answers your current question. You do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "interest",
+        "badge": "Explore",
+        "meta": "Interest",
+        "tone": "roleA",
+        "title": "Holland career interest test",
+        "description": "Explore which activities you want to investigate.",
+        "purposeHint": "Use it if you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "workstyle",
+        "badge": "Compare",
+        "meta": "Work style",
+        "tone": "roleB",
+        "title": "Career planning and work style test",
+        "description": "Consider preferences and conditions that shape your choices.",
+        "purposeHint": "Use it if working conditions are your open question.",
+        "ctaLabel": "Explore work style",
+        "href": "/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two careers",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose two occupations and examine their differences.",
+        "purposeHint": "Use it if a different pair remains on your shortlist.",
+        "ctaLabel": "Compare careers",
+        "href": "/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "Next action",
+        "tone": "accent",
+        "title": "Career interest worksheet",
+        "description": "Record your questions, evidence and next action.",
+        "purposeHint": "Use it to prepare for a conversation or interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Medical transcriptionists",
+        "href": "/career/jobs/medical-transcriptionists"
+      },
+      {
+        "label": "Word processors and typists",
+        "href": "/career/jobs/word-processors-and-typists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "Which pays more?",
+      "answer": "The 2025 national median was $49,280 for word processors and typists and $40,410 for medical transcriptionists, but the distributions overlap and neither figure predicts an individual offer. Separate guaranteed hourly or salary pay from production incentives, bonuses and benefits. Check whether handling complex reports, reviewing others’ work or supervising changes the employer’s pay grade; those are questions about its actual policy, not proven universal causes of a higher ceiling. Avoid roles that provide no path beyond repetitive copying if you want to develop judgment. Compare paid hours, travel, equipment, benefits and net training costs in the same market and at a similar level."
+    },
+    {
+      "id": "faq-2",
+      "question": "Do I need a license or certificate?",
+      "answer": "AHDI describes RHDS and CHDS as professional credentials with different eligibility, not clinical licenses. BLS identifies postsecondary nondegree education as typical for medical transcription and a high school diploma or equivalent for word processing. The precise licensing position for these occupational titles in California and Texas has not been established here. Verify state and employer conditions directly; privacy training, a school certificate and the power to authenticate a clinical entry are different things."
+    },
+    {
+      "id": "faq-3",
+      "question": "Can I work remotely?",
+      "answer": "Some transcription work can be done from home, according to BLS, but an individual offer determines the schedule, equipment and secure access. A quiet workspace and uninterrupted listening may matter as much as typing speed. For either occupation, ask whether training, corrections and communications occur on paid time, which equipment is supplied, and whether the organization permits the intended workspace and network."
+    },
+    {
+      "id": "faq-4",
+      "question": "Does every typist have HIPAA obligations?",
+      "answer": "No. HHS explains that HIPAA applies to covered entities and business associates, with certain provisions directly applicable to business associates; a job title alone does not establish that status. A worker in a covered entity’s workforce is not that entity’s business associate. A vendor providing transcription for a physician can be one. Texas has its own covered-entity definition and employee training provision. Follow the actual organization’s rules and confirm the legal scope of the assignment."
+    },
+    {
+      "id": "faq-5",
+      "question": "Will AI or speech recognition do the work in 2026?",
+      "answer": "Speech recognition can produce a draft, and word-processing tools can apply templates or flag some spelling issues. A draft can still mishear a time or miss context, so the worker checks it against the source and routes ambiguity to an authorized person. The clinician or other designated owner retains the review or authentication decision. This describes a workflow boundary; it does not quantify replacement or predict any individual job loss."
+    },
+    {
+      "id": "faq-6",
+      "question": "Can I move from office typing into medical transcription?",
+      "answer": "Yes, transferable proofreading and version habits provide a starting point, but medical terminology, anatomy, listening and clinical documentation practice require additional preparation. Compare a course’s net price, sample exercises, feedback and employer recognition. Practice with synthetic text and ask how unclear dictation reaches a reviewer. Do not represent a portfolio as real patient work or as proof of a clinical license."
+    },
+    {
+      "id": "faq-7",
+      "question": "What should I compare in an offer?",
+      "answer": "Start with the actual source material, software and review authority, then translate pay into guaranteed paid hours plus separately stated incentives and benefits. Ask whether corrections are paid, how quality is assessed and whether employees receive feedback. For a contractor arrangement, subtract equipment, insurance and unpaid administrative time from gross receipts. A higher nominal rate may not mean a better comparable offer after those costs."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupational work and pay",
+      "links": [
+        {
+          "label": "O*NET medical transcriptionists",
+          "href": "https://www.onetonline.org/link/summary/31-9094.00"
+        },
+        {
+          "label": "O*NET word processors and typists",
+          "href": "https://www.onetonline.org/link/summary/43-9022.00"
+        },
+        {
+          "label": "Medical transcription wages, California",
+          "href": "https://www.onetonline.org/link/localwages/31-9094.00?st=CA"
+        },
+        {
+          "label": "Medical transcription wages, Texas",
+          "href": "https://www.onetonline.org/link/localwages/31-9094.00?st=TX"
+        },
+        {
+          "label": "Word processing wages, California",
+          "href": "https://www.onetonline.org/link/localwages/43-9022.00?st=CA"
+        },
+        {
+          "label": "Word processing wages, Texas",
+          "href": "https://www.onetonline.org/link/localwages/43-9022.00?st=TX"
+        },
+        {
+          "label": "BLS medical transcription handbook",
+          "href": "https://www.bls.gov/ooh/healthcare/medical-transcriptionists.htm"
+        },
+        {
+          "label": "BLS employment projections",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "MedlinePlus medical words tutorial",
+          "href": "https://medlineplus.gov/medwords/"
+        },
+        {
+          "label": "GSA blank SF 180, revision 06/2026",
+          "href": "https://www.gsa.gov/system/files/2026-07/SF180-26a.pdf",
+          "note": "PDF page 2, printed form page 1, Sections II and III."
+        }
+      ]
+    },
+    {
+      "id": "responsibility",
+      "title": "Credentials and privacy",
+      "links": [
+        {
+          "label": "AHDI exam eligibility",
+          "href": "https://ahdionline.org/eligibility/"
+        },
+        {
+          "label": "HHS covered entities and business associates",
+          "href": "https://www.hhs.gov/hipaa/for-professionals/covered-entities/index.html"
+        },
+        {
+          "label": "HHS business associates",
+          "href": "https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/business-associates/index.html"
+        },
+        {
+          "label": "Texas medical records privacy",
+          "href": "https://statutes.capitol.texas.gov/GetStatute.aspx?Code=HS&Value=181.001"
+        },
+        {
+          "label": "Federal hospital medical record rules",
+          "href": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-482/subpart-C/section-482.24"
+        }
+      ]
+    }
+  ]
+}

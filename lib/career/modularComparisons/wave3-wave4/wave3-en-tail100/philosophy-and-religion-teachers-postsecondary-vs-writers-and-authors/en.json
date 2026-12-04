@@ -1,0 +1,596 @@
+{
+  "hero": {
+    "directAnswer": "A campus story claims that no service operates on weekends, but its only source is a weekday-hours notice for one library desk. A philosophy or religion teacher uses the gap to help a student test a premise. A writer revises the sentence for publication and tells the editor which claim the source supports. Choose teaching if you want to develop someone's reasoning and assess their progress. Choose writing if you want to own what the final text communicates to a particular audience.",
+    "roleA": {
+      "badgeTitle": "Postsecondary Philosophy or Religion Teacher",
+      "riasecLabel": "Holland SIA",
+      "aliases": "Philosophy Instructor, Religious Studies Faculty",
+      "keywords": "Teaching, rubric, arguments"
+    },
+    "roleB": {
+      "badgeTitle": "Writer or Author",
+      "riasecLabel": "Holland AEC",
+      "aliases": "Author, Staff Writer, Freelance Writer",
+      "keywords": "Manuscript, sources, revision"
+    },
+    "interviewBoundaryTitle": "Find the first audience and approval owner",
+    "interviewBoundaryQuestions": [
+      "Does this appointment emphasize teaching, research, service or several of these?",
+      "Who reviews copy and checks sources, and what counts as an accepted delivery?"
+    ],
+    "riasecBoundaryNote": "The Holland code describes interests. Degree fit, evidence of work and organizational expectations need separate checks."
+  },
+  "topology": {
+    "title": "One ethics story and two revision decisions",
+    "summary": "A draft makes a general claim from a single source. The teacher makes the reasoning visible. The writer brings the prose back within the documented facts.",
+    "ariaLabel": "Argument feedback and editorial revision",
+    "leftZoneTitle": "Teaching",
+    "leftSteps": [
+      {
+        "title": "Locate the student's claim",
+        "detail": "Identify the conclusion, premise and scope. Check the assignment's promise about feedback and which criterion the issue affects."
+      },
+      {
+        "title": "Ask a testable question",
+        "detail": "Point to the gap between one observation and a general conclusion. Ask for evidence that could support the claim or a narrower version."
+      },
+      {
+        "title": "Return a feedback note",
+        "detail": "Give the course coordinator the rubric category, example and supporting reading. Keep formative feedback separate from any formal grade or course decision."
+      }
+    ],
+    "centerZoneTitle": "Shared campus scenario",
+    "upperBridge": {
+      "title": "Teaching artifact",
+      "line1": "Argument annotation and revision question",
+      "line2": "Course coordinator"
+    },
+    "lowerBridge": {
+      "title": "Writing artifact",
+      "line1": "Revised copy and sourcing note",
+      "line2": "Assigning editor"
+    },
+    "rightZoneTitle": "Writing and revision",
+    "rightSteps": [
+      {
+        "title": "Read the audience and brief",
+        "detail": "Confirm what the story must explain and which fact can be traced to the source. Identify time or fact constraints that affect the revision."
+      },
+      {
+        "title": "Revise for comprehension",
+        "detail": "Localize the sentence to what was observed. Make attribution clear and tell the editor which implication was removed."
+      },
+      {
+        "title": "Submit a reviewable draft",
+        "detail": "Give the revised text and approval status to the assigning editor. Production release follows the publication's own process."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare whose progress the work has to show",
+    "summary": "A course and a manuscript can both have structured review. They are accountable to different readers and deadlines.",
+    "roleAColumn": "Postsecondary Philosophy or Religion Teacher",
+    "roleBColumn": "Writer or Author",
+    "expandButtonLabel": "Show 3 more rows: Preparation, Settings and Progression",
+    "collapseButtonLabel": "Hide 3 rows",
+    "rows": [
+      {
+        "id": "primary-output",
+        "dimension": "Primary output",
+        "roleA": "A lesson, seminar, assignment, rubric or assessed feedback that helps students read and evaluate ideas. Many postsecondary positions also involve research or service.",
+        "roleB": "An evidence-aware draft, manuscript, article or other text for a defined readership. It can come with a proposal, source notes, revision history or other deliverables.",
+        "defaultVisible": true
+      },
+      {
+        "id": "frontline-tools",
+        "dimension": "Frontline tools",
+        "roleA": "A syllabus, readings, course platform and rubric support teaching and assessment. An argument map can show how premises and objections support or limit a conclusion.",
+        "roleB": "A brief, outline, source log, word processor and tracked changes let a writer produce copy an editor can review. House style and publication workflow matter on a live assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction-and-time-cost",
+        "dimension": "Friction and time cost",
+        "roleA": "Grading and course prep can remain after scheduled teaching ends. Adjunct work may have appointment gaps and repeated preparation. Full-time roles may have research and committee expectations.",
+        "roleB": "Feedback can arrive after a draft is finished and require several rewrites. Freelance work can include pitching, source follow-up and uncertain acceptance. Employee roles have different calendars.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority-to-decide",
+        "dimension": "Authority to decide",
+        "roleA": "The teacher applies course criteria within assigned authority. The department or program sets degree, policy or curriculum rules. Course feedback and a formal grade can have different review processes.",
+        "roleB": "The writer develops and revises the text. An editor, client or publisher may approve a version or require changes. Publication and reuse depend on the actual agreement and authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "evidence-of-success",
+        "dimension": "Evidence of success",
+        "roleA": "Students and course reviewers can locate the criterion, read why the claim needs work and understand a practicable next revision. Assessment should match the stated task.",
+        "roleB": "The editor can trace the supported statement to its source and explain why the cut makes the piece clearer or more accurate. A draft becomes publishable after the designated review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "preparation",
+        "dimension": "Preparation",
+        "roleA": "Prepare for subject-matter credentials and teaching evidence in the institution you target. Research appointments often ask for advanced disciplinary work. A community college may have a different minimum.",
+        "roleB": "Show samples suited to the audience and job. A salaried role may request a degree or prior editing experience, while a commission may depend more directly on a comparable byline or proposal.",
+        "defaultVisible": false
+      },
+      {
+        "id": "settings",
+        "dimension": "Settings",
+        "roleA": "A two-year college, regional college and research university can assign different proportions of class time, scholarship, advising and service. Read the appointment rather than the title alone.",
+        "roleB": "A publisher, nonprofit, agency or freelance assignment can put different weight on voice, reporting and turnaround. Ask who directs revision after the first delivery.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Progression",
+        "roleA": "Evidence can include classroom observation, course quality, research or program service. Check what moves you from a temporary appointment to more responsibility.",
+        "roleB": "Stronger assignments can follow demonstrated subject knowledge, accountability for sources and revision under deadline. Check which published work and permissions you can carry to the next role.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The evidence supports one notice and the draft claims a campus pattern",
+    "summary": "A synthetic campus vignette describes a printed schedule without weekend hours. Two kinds of review would respond to the same gap.",
+    "triggerLabel": "Review request: ",
+    "triggerBody": "The course reader marks an unsupported inference. The writer needs a clear replacement that the assigning editor can source and review.",
+    "triggerCaveat": "One verified observation can support a limited sentence. It does not establish a rule, a motive or what happens at other locations.",
+    "rows": [
+      {
+        "stage": "Return formative feedback",
+        "roleLabel": "Postsecondary Philosophy or Religion Teacher",
+        "tone": "roleA",
+        "verifiedFacts": "The supported description and the larger claim appear in the same sentence. The supplied rubric asks about the fit between evidence and scope.",
+        "openGaps": "There is no evidence about actual weekend availability or other sites. The student can narrow the claim or identify evidence they would need.",
+        "actionAndApproval": "Send the course coordinator a rubric note with one revision question. Keep any formal grade outside the exercise."
+      },
+      {
+        "stage": "Return revised copy",
+        "roleLabel": "Writer or Author",
+        "tone": "roleB",
+        "verifiedFacts": "The writer can verify what appears on the stated version of the one notice. The brief permits a sourced description and does not require a policy conclusion.",
+        "openGaps": "The real schedule, reasons for the notice's wording and conditions elsewhere remain open. The story will need additional reporting to address them.",
+        "actionAndApproval": "Send the revised line, source and open reporting issue to the assigning editor. The editor decides whether copy moves forward."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Approve the respective draft only within the evidence",
+    "recoveryAcceptanceCriteria": "The teacher's reader can distinguish the observation from the overreach and see the revision prompt. The editor can read the proposed sentence, trace it to the printed source and see what still needs a reporting decision.",
+    "defenseLayerNote": "A teaching question can invite exploration. Published prose needs a defensible factual boundary at the point of approval."
+  },
+  "payAndCerts": {
+    "title": "Compare a teaching appointment with paid writing",
+    "summary": "Published wage distributions describe employees. Include academic calendars, commissions and any gaps when comparing particular offers.",
+    "salaryHeading": "May 2025 U.S. annual employee wage percentiles",
+    "salaryBody": "In May 2025, postsecondary philosophy and religion teachers had a $3,350 higher national median, while Writers and Authors edged ahead by $290 at the 90th percentile. BLS OEWS national annual P10, P25, P50, P75 and P90 for Philosophy and Religion Teachers, Postsecondary (25-1126) were $49,140, $62,600, $80,260, $104,770 and $139,580. Writers and Authors (27-3043) were $44,310, $58,230, $76,910, $101,950 and $139,870. The median difference was $3,350 across the two published employee categories with a common date, geography and annual units. These bands are not separate adjunct course rates, academic ranks, book royalties or freelance author income. OEWS measures straight-time employee wages and excludes employer benefits and overtime premiums. The annual percentile is context for an offer, not a promise of a year's work.\n\nAn academic appointment may state work across a defined year or term. Check what course preparation, office hours, committee assignments and summer work it pays for. A writer's salary or project fee can have a guarantee, revisions tied to acceptance, expenses or conditional royalties. If you freelance, account for time spent pitching, gaps and collections. Keep an expected advance or royalty separate from guaranteed cash unless its written terms meet that definition.\n\nUse a five-year calendar to show tuition after aid, funding, visits or moves, a paid or unpaid training interval and the number of appointments or commissions you actually expect. Compare matched market, level and type of employer. Ask what evidence gets someone to the next grade or accepted fee, and whether the first role produces that evidence. A role with limited teaching opportunities or unusable credits can delay the next interview. Keep benefits and actual hours visible alongside guaranteed pay.",
+    "certs": [
+      {
+        "name": "Public college appointment qualifications",
+        "officialScope": "California Community Colleges list discipline-specific minimums for philosophy and religious studies in their system. Dallas College in Texas publishes a Philosophy and Religion credentialing row for applicable teaching assignments.",
+        "workplaceBoundary": "These are hiring or instructional qualifications for the named institutions and assignments. Research universities, other colleges and departments may apply different requirements.",
+        "verificationTips": "Compare the exact discipline, appointment type and course with the official hiring material. Ask about equivalency and whether the role includes research.",
+        "officialLinks": [
+          {
+            "label": "California Community Colleges minimum qualifications, twentieth edition",
+            "href": "https://www.cccco.edu/wp-content/uploads/2026/11/20th-edition-minimum-qualifications-final-a11y.pdf"
+          },
+          {
+            "label": "California Community Colleges minimum qualifications office",
+            "href": "https://www.cccco.edu/about-us/chancellors-office/divisions/educational-services-and-support/what-we-do/educational-programs-and-professional-development/minimum-qualifications/"
+          },
+          {
+            "label": "Dallas College Texas credentialing standards by discipline",
+            "href": "https://www.dallascollege.edu/hr/credentials/"
+          }
+        ]
+      },
+      {
+        "name": "Copyright and assignment terms",
+        "officialScope": "The Copyright Office outlines the conditions for a work made for hire. A written publishing agreement can define rights, fees and what approval means. New York's freelance law and California's worker-classification guidance address distinct parts of covered work.",
+        "workplaceBoundary": "Credit, copyright and employee classification answer different questions. Covered freelance provisions depend on the work and jurisdiction. The same project may need separate rights and payment decisions.",
+        "verificationTips": "Read the actual assignment, transfer or license terms, revisions and use of samples. Look up the specific work arrangement's governing requirements.",
+        "officialLinks": [
+          {
+            "label": "U.S. Copyright Office Circular 30 works made for hire",
+            "href": "https://www.copyright.gov/circs/circ30.pdf"
+          },
+          {
+            "label": "U.S. Copyright Office 17 USC chapter one",
+            "href": "https://www.copyright.gov/title17/92chap1.html"
+          },
+          {
+            "label": "U.S. Copyright Office writers guide",
+            "href": "https://www.copyright.gov/engage/writers/"
+          },
+          {
+            "label": "New York State freelance worker protections",
+            "href": "https://dol.ny.gov/freelance-isnt-free-act"
+          },
+          {
+            "label": "New York City freelance worker rights",
+            "href": "https://www.nyc.gov/site/dca/workers/workersrights/freelancer-workers.page"
+          },
+          {
+            "label": "California Labor Commissioner worker classification",
+            "href": "https://www.dir.ca.gov/dlse/faq_independentcontractor.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about assignment and review",
+    "interviewChecklistQuestions": [
+      {
+        "label": "First output",
+        "question": "What work will be evaluated and who gives the first notes?"
+      },
+      {
+        "label": "Calendar",
+        "question": "Which months, revisions and additional responsibilities are paid?"
+      },
+      {
+        "label": "Qualifying evidence",
+        "question": "Which credential or prior work establishes readiness for a bigger course or assignment?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Prepare evidence for the job you want",
+    "summary": "Use a course example or a short original text. The best sample gives a reviewer a clear decision to make.",
+    "skillsHeading": "What to bring",
+    "skillsOptions": [
+      {
+        "id": "mark-an-inference",
+        "track": "roleA",
+        "label": "Mark an inference",
+        "summary": "Use an original student-style paragraph to identify a premise, conclusion and missing bridge.",
+        "interviewQuestions": [
+          "How do instructors calibrate feedback for a shared assignment?"
+        ]
+      },
+      {
+        "id": "show-a-sourced-change",
+        "track": "roleB",
+        "label": "Show a sourced change",
+        "summary": "Keep an original and revised sentence with the source and editorial reason beside them.",
+        "interviewQuestions": [
+          "What does a complete handoff to the editor include here?"
+        ]
+      },
+      {
+        "id": "write-a-question",
+        "track": "roleA",
+        "label": "Write a question",
+        "summary": "Give one revision question whose answer would strengthen a claim.",
+        "interviewQuestions": [
+          "Which learning outcomes carry the most weight in this course?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "teaching-calendar",
+        "track": "roleA",
+        "label": "Teaching calendar",
+        "summary": "Count meetings, prep, grading, student availability and research against contract dates.",
+        "interviewQuestions": [
+          "Which work is usually done outside scheduled class time?"
+        ]
+      },
+      {
+        "id": "revision-load",
+        "track": "roleB",
+        "label": "Revision load",
+        "summary": "Ask who asks for a change, how many rounds are covered and what triggers extra fees.",
+        "interviewQuestions": [
+          "How long does the approval period usually take?"
+        ]
+      },
+      {
+        "id": "ownership-of-samples",
+        "track": "roleB",
+        "label": "Ownership of samples",
+        "summary": "Check whether a past or upcoming assignment can appear in your private portfolio.",
+        "interviewQuestions": [
+          "What approval would I need to show work from this project?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does the next reviewer need to see before accepting the result?"
+    ],
+    "crossTrackNote": "A useful sample can be short if the reasoning or revision is visible.",
+    "offlinePrintHint": "Bring one annotated paragraph or a short manuscript with a source note."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with one notice and an overbroad sentence",
+    "summary": "Choose one track. Read for one minute, write for three and check for one. The story and sources in the packet are synthetic. The guides support feedback and revision.",
+    "publicLinks": [
+      {
+        "label": "James Pryor guidelines on writing a philosophy paper",
+        "href": "https://www.jimpryor.net/teaching/guidelines/writing.html"
+      },
+      {
+        "label": "Harvard Library drafting and revision guide",
+        "href": "https://guides.library.harvard.edu/gsd/write/draft-revise-edit"
+      }
+    ],
+    "factSummary": "Packet C48 contains a photographed paper notice N2 marked Library Annex, September 7. N2 lists Monday through Friday desk hours and gives no weekend hours. The story draft says that no campus service offers weekend access. The writer can verify the notice text but has no evidence about actual weekend availability or any other campus service.\n\nRubric R1 evaluates whether the evidence supports the scope of the conclusion. The ethics assignment requests formative comments, with no grades in this packet. The editorial brief asks for one fact-based sentence and a source note. You have a five-minute timed exercise. In the case, both handoffs are due by 16:20. The instructor sends feedback to the course coordinator, who handles any classroom distribution. The writer sends copy to the assigning editor, who alone can approve publication. No material is cleared for distribution yet.",
+    "taskA": {
+      "title": "Write the formative note",
+      "instruction": "Apply R1, describe the observation and overreach, and give one question for revision. Keep missing evidence and approval visible in a note to the course coordinator."
+    },
+    "taskB": {
+      "title": "Submit the revised line",
+      "instruction": "Write a sentence supported by N2 and a source note that explains what was removed. Identify what remains unknown and who decides publication."
+    },
+    "rubricTitle": "Check source and authority before sending",
+    "rubricPassRule": "Use both Common items and both selected track items.",
+    "rubricItems": [
+      "Common: Give C48, N2 and the 16:20 deadline.",
+      "Common: Name what remains unknown and the assigned approval or distribution owner.",
+      "Track A: Apply R1, separating the observation from the general conclusion.",
+      "Track A: Give one practical revision question and keep the work formative.",
+      "Track B: Supply a limited replacement sentence and explain the change.",
+      "Track B: Cite the notice date and leave publication pending with the editor."
+    ],
+    "sampleAnswerA": "C48 feedback for the course coordinator by 16:20. Under R1, N2 supports that the September 7 Library Annex notice lists weekday hours only. It does not establish actual weekend service in the Annex or at any other campus service. What source could establish weekend access at all the locations your sentence covers, or how would you limit your claim to the notice? This is a formative comment with no grade. The course coordinator controls classroom distribution.",
+    "sampleAnswerB": "C48 copy for the assigning editor by 16:20. The Library Annex's September 7 notice lists weekday desk hours and gives no weekend hours. Source N2, one paper notice. I removed the statement about all campus services because the notice covers one location and provides no observation of actual availability. Weekend access for this desk or elsewhere remains unknown. The assigning editor alone can approve publication. The revised sentence is submitted for review, with clearance still pending.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "thirtyDayPlugin": {
+    "badge": "Portfolio practice",
+    "title": "Build a feedback or editorial portfolio",
+    "summary": "Write original examples and use publicly available teaching and writing guides. Preserve the source and the change a reviewer can inspect.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Feedback that teaches",
+        "badge": "Postsecondary teaching",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read a public philosophy writing guide and draft an argument prompt with a scoped claim and one clear evidence criterion."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write an original response with a deliberate inference gap. Annotate a premise, conclusion and how the evidence could be narrowed or extended."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Invite a peer to read your feedback without a spoken explanation. Ask what they would change and whether the note reflects the criterion."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Complete a rubric and feedback sample with a draft, suggested next step and the distinction between formative feedback and assessment."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Editing a sourced draft",
+        "badge": "Writing",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the Harvard revision guide to reverse outline a short original piece. Create a source ledger and identify every fact needed for the brief."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a new draft after identifying a claim whose scope exceeds its source. Keep both drafts and a short explanation."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Ask a peer to check the source, emphasis and audience. Record their feedback and the changes you accepted."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Give a reviewer a finished page and a source and change note. Include who could approve a real publication and which permissions remain open."
+          }
+        ]
+      }
+    ]
+  },
+  "pairId": "philosophy-and-religion-teachers-postsecondary-vs-writers-and-authors",
+  "locale": "en",
+  "title": "Postsecondary Philosophy or Religion Teacher vs. Writer or Author: Would You Teach the Argument or Revise the Story?",
+  "description": "Compare college teaching and writing with U.S. wages, public faculty qualifications and a five-minute paper exercise.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "tools": {
+    "title": "Choose the tool for your next decision",
+    "summary": "Pick the action that fits where you are in the search.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore interests in teaching, argument and writing.",
+        "purposeHint": "Use when comparing early work samples."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Compare teaching calendars, editorial deadlines and review.",
+        "purposeHint": "Use after reading actual job terms."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Inspect an adjacent college or publishing role.",
+        "purposeHint": "Use to widen your shortlist."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Save sample, credential and pay questions.",
+        "purposeHint": "Use before contacting a program or editor."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Postsecondary Philosophy or Religion Teacher",
+        "href": "/en/career/jobs/philosophy-and-religion-teachers-postsecondary"
+      },
+      {
+        "label": "Writer or Author",
+        "href": "/en/career/jobs/writers-and-authors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "can-i-teach-if-i-already-write-for-publication",
+      "question": "Can I teach if I already write for publication?",
+      "answer": "Writing can demonstrate subject knowledge and communication. A postsecondary appointment still has its own disciplinary qualifications and expectations for teaching. Check the institution, exact discipline and role before assuming published work satisfies a stated degree or equivalency requirement."
+    },
+    {
+      "id": "how-should-i-compare-pay-for-teaching-and-writing",
+      "question": "How should I compare pay for teaching and writing?",
+      "answer": "Separate the guaranteed term, salary or project fee from sections, royalties, bonuses and expenses. Ask what promotes a teacher to responsibility for a syllabus or a writer to owning a commissioned draft. To screen out an assignment limited to grading or superficial rewrites, ask for the first semester's responsibilities or a sample brief you would actually own. For same-city, similar-level offers, divide guaranteed cash by total working hours, including unpaid prep. Then compare benefits and the months with no paid work."
+    },
+    {
+      "id": "does-a-community-college-minimum-apply-everywhere",
+      "question": "Does a community college minimum apply everywhere?",
+      "answer": "The California system and Dallas College publish named qualifications for particular disciplines and assignments. They are useful for their hiring settings. Other institutions can require a different degree, evidence of teaching or a research agenda. Read the posting and department's instructions."
+    },
+    {
+      "id": "does-a-writing-fee-settle-copyright-ownership",
+      "question": "Does a writing fee settle copyright ownership?",
+      "answer": "Payment is only one contract term. Copyright law defines when a work is made for hire, and assignments or licenses can address other uses. Check the actual agreement for editing, approval, payment and reuse. Ask who can authorize you to put the result in a portfolio."
+    },
+    {
+      "id": "what-can-ai-help-with-in-2026",
+      "question": "What can AI help with in 2026?",
+      "answer": "A drafting tool can identify repeated sentences, suggest alternate wording or help format feedback. The instructor remains responsible for applying the rubric and protecting student work. The writer verifies facts, meaning and rights. The editor decides which draft is accepted. Follow institutional and publication rules before sharing restricted material with a tool."
+    },
+    {
+      "id": "how-can-i-test-either-job-without-a-class-or-publication",
+      "question": "How can I test either job without a class or publication?",
+      "answer": "Write a formative note on an original mock argument or revise a small article from clearly sourced facts. Ask a peer whether they can reproduce your interpretation. Pay attention to which task you want to repeat after receiving detailed feedback."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-compensation",
+      "title": "Occupations and compensation",
+      "links": [
+        {
+          "label": "O*NET Philosophy and Religion Teachers, Postsecondary",
+          "href": "https://www.onetonline.org/link/summary/25-1126.00"
+        },
+        {
+          "label": "O*NET Writers and Authors",
+          "href": "https://www.onetonline.org/link/summary/27-3043.00"
+        },
+        {
+          "label": "May 2025 OEWS Philosophy and Religion Teachers, Postsecondary",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=250000&measure=01&occupation=251126&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Writers and Authors",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=270000&measure=01&occupation=273043&year=2025"
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    },
+    {
+      "id": "teaching-and-writing-materials",
+      "title": "Teaching and writing materials",
+      "links": [
+        {
+          "label": "California Community Colleges minimum qualifications, twentieth edition",
+          "href": "https://www.cccco.edu/wp-content/uploads/2026/11/20th-edition-minimum-qualifications-final-a11y.pdf"
+        },
+        {
+          "label": "California Community Colleges minimum qualifications office",
+          "href": "https://www.cccco.edu/about-us/chancellors-office/divisions/educational-services-and-support/what-we-do/educational-programs-and-professional-development/minimum-qualifications/"
+        },
+        {
+          "label": "Dallas College Texas credentialing standards by discipline",
+          "href": "https://www.dallascollege.edu/hr/credentials/"
+        },
+        {
+          "label": "Dallas College faculty and HR resources",
+          "href": "https://www.dallascollege.edu/hr/"
+        },
+        {
+          "label": "James Pryor guidelines on writing a philosophy paper",
+          "href": "https://www.jimpryor.net/teaching/guidelines/writing.html"
+        },
+        {
+          "label": "Harvard Library drafting and revision guide",
+          "href": "https://guides.library.harvard.edu/gsd/write/draft-revise-edit"
+        }
+      ]
+    },
+    {
+      "id": "rights-and-work-terms",
+      "title": "Rights and work terms",
+      "links": [
+        {
+          "label": "U.S. Copyright Office Circular 30 works made for hire",
+          "href": "https://www.copyright.gov/circs/circ30.pdf"
+        },
+        {
+          "label": "U.S. Copyright Office 17 USC chapter one",
+          "href": "https://www.copyright.gov/title17/92chap1.html"
+        },
+        {
+          "label": "U.S. Copyright Office writers guide",
+          "href": "https://www.copyright.gov/engage/writers/"
+        },
+        {
+          "label": "New York State freelance worker protections",
+          "href": "https://dol.ny.gov/freelance-isnt-free-act"
+        },
+        {
+          "label": "New York City freelance worker rights",
+          "href": "https://www.nyc.gov/site/dca/workers/workersrights/freelancer-workers.page"
+        },
+        {
+          "label": "California Labor Commissioner worker classification",
+          "href": "https://www.dir.ca.gov/dlse/faq_independentcontractor.htm"
+        }
+      ]
+    }
+  ]
+}

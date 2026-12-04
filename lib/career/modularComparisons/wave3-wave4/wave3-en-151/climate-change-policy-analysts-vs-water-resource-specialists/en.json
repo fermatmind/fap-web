@@ -1,0 +1,617 @@
+{
+  "pairId": "climate-change-policy-analysts-vs-water-resource-specialists",
+  "locale": "en",
+  "title": "Climate Change Policy Analysts vs. Water Resource Specialists: Weigh Drought Rules or Check Supply?",
+  "description": "Compare climate policy options with water supply planning, shortage response and withdrawal permitting. Try a five-minute case before choosing a career path.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A town expects a dry summer. Before anyone announces restrictions, somebody has to check whether the town can meet projected demand. A water resource specialist tests the supply evidence and its conditions. A climate change policy analyst compares response choices and whom they affect. Choose based on whether you want to own the technical account of the shortage or the analysis that helps an authorized body decide how to respond.",
+    "roleA": {
+      "badgeTitle": "Climate Change Policy Analysts",
+      "riasecLabel": "Holland IEC",
+      "aliases": "Climate policy analyst when the brief focuses on public options",
+      "keywords": "Policy brief, scenarios, equity, adoption"
+    },
+    "roleB": {
+      "badgeTitle": "Water Resource Specialists",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Water resources planner is an O*NET reported job title",
+      "keywords": "Water supply, quality, GIS, shortage planning"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the actual assignment",
+    "interviewBoundaryQuestions": [
+      "Would I own the comparison of restriction options, including who bears the cost and who can adopt them?",
+      "Would I maintain the supply and demand workbook, or mainly organize updates from the people who own it?"
+    ],
+    "riasecBoundaryNote": "The Holland labels summarize three interests from each occupation profile. They are prompts for exploration. Assess skill, working conditions and job requirements separately."
+  },
+  "topology": {
+    "title": "From a water balance to an authorized response",
+    "summary": "A utility needs a supply and demand assessment for a service area. A watershed or permitting team may focus on quality, withdrawals or how an authorized response will be implemented. A government policy team compares choices across groups as conditions change. All three can sit at one meeting with different responsibilities and different evidence.",
+    "ariaLabel": "Climate Change Policy Analysts and Water Resource Specialists, separate workflows connected by handoffs",
+    "leftZoneTitle": "Climate Change Policy Analysts",
+    "rightZoneTitle": "Water Resource Specialists",
+    "centerZoneTitle": "One drought planning question",
+    "leftSteps": [
+      {
+        "title": "Define the decision",
+        "detail": "Identify which body can act, which people are covered and which planning horizon matters."
+      },
+      {
+        "title": "Compare policy responses",
+        "detail": "Use the same shortage assumptions to assess policy costs, access and administration."
+      },
+      {
+        "title": "Submit options for review",
+        "detail": "Record what needs legal or board review and what the weaker supply case would change."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Assemble the water balance",
+        "detail": "Define the service area, period, dependable sources and projected uses in matching units."
+      },
+      {
+        "title": "Stress-test availability",
+        "detail": "Recheck backup supply, constraints, assumptions and plausible shortage conditions."
+      },
+      {
+        "title": "Send the operating inputs",
+        "detail": "Give decision makers a reconciled assessment and unresolved permits or supply rights. Leave changes to the authorized entity."
+      }
+    ],
+    "upperBridge": {
+      "title": "Technical inputs to policy",
+      "line1": "Shortage range and assumptions",
+      "line2": "Policy can compare choices on the same supply basis."
+    },
+    "lowerBridge": {
+      "title": "Policy inputs to planning",
+      "line1": "A proposed action and other constraints",
+      "line2": "Technical staff test whether it changes demand or usable supply."
+    }
+  },
+  "matrix": {
+    "title": "Compare the work before you compare the job titles",
+    "summary": "Both occupations can recommend actions. The decision depends on which uncertainty you want to investigate. A shortage can look different when the water balance covers the wrong boundary, when a backup is unavailable, or when a response leaves some users with no easy way to comply.",
+    "roleAColumn": "Climate Change Policy Analysts",
+    "roleBColumn": "Water Resource Specialists",
+    "expandButtonLabel": "Show 2 more rows: Who is allowed to act, Work to seek after the first year",
+    "collapseButtonLabel": "Hide 2 rows",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Work product",
+        "roleA": "Prepare a policy brief with alternatives, likely effects, implementation needs and a decision owner. Separate a response to current conditions from a longer-term adaptation proposal. A reader should find the assumptions that change your recommendation, the people affected and the legal or budget decision required to advance the option.",
+        "roleB": "Prepare a supply and demand assessment, a monitoring summary or water withdrawal permit inputs. Show where water comes from, how much is dependable and how large projected use is. A planner can help develop a water shortage contingency plan, and a specialist can analyze watershed, stormwater or quality data under an assigned brief.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Where the work lands",
+        "roleA": "Government agencies, policy research teams and consultants can work on climate adaptation plans, draft rules and evaluations. A project can cycle through evidence review, stakeholder comments and a decision. Compare an ongoing public role with consulting work where delivery of the memo can end your involvement before implementation.",
+        "roleB": "Utilities, water agencies and consultancies can assign planning, watershed assessment and permitting projects. A supplier may update plans and prepare seasonal assessments. Work also includes stormwater studies, conservation and compliance. Ask whether the position follows data through the year or steps in only for a specific permit, field investigation or planning update.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Tools and materials on the job",
+        "roleA": "Use a policy brief, scenario spreadsheet, draft regulation, public comment record and maps of the affected population. A map for analyzing who is covered can use a different boundary from the technical system map. Keep publication date, source owner and stage of adoption visible on any document you cite.",
+        "roleB": "Use GIS to assemble geographic water data, plus meter, demand and source records, source availability notes and modeling tools. Normalize gallons per day before comparing supply to demand. A withdrawal capacity number, an actual reported withdrawal and demand in a forecast describe different objects. Flag the units and the owner of each figure.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Work setting and deal breakers",
+        "roleA": "A policy role can require extended desk research and short turnarounds around public meetings and revisions. You may have to explain the impact on different users without assuming every area has the same options. Look for support when a short brief is being asked to stand in for a complex set of data.",
+        "roleB": "The water route can combine modeling and planning at a desk with site or field coordination. Some roles include monitoring or hands-on checks under specific procedures. Others rely on operators or contractors for field records. A site assignment or a seasonal deadline may change the schedule. Confirm field travel, access and who owns any out-of-hours response.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Degree paths and usable evidence",
+        "roleA": "Education in public policy, climate science or environmental economics can help connect data with an adoption process. A named public class can specify accepted degree fields and professional experience. An option comparison that clearly states the population, decision maker and approval status shows a skill a general climate essay cannot demonstrate.",
+        "roleB": "Water planning can draw on hydrology, environmental science, GIS and statistics. A forecast notebook with reproducible units and assumptions can help demonstrate technical preparation. For any position that includes engineering design, operation, or regulatory sign-off, verify the separate requirements in the job and governing jurisdiction before treating a planning credential as equivalent.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Who is allowed to act",
+        "roleA": "An analyst can recommend criteria, study trade-offs and prepare material for a board or agency. A policy brief should identify which body can adopt the response and where rights or existing rules constrain it. Presenting a brief at a public meeting does not authorize an employee to issue restrictions.",
+        "roleB": "The specialist may prepare facts and recommend a response. A covered supplier adopts or reviews its planning documents through its authorized process, and regulator approval or a separate qualified operator may be required for particular activity. In New York, capacity and exceptions matter in the water withdrawal permit review. State rules settle that question.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Work to seek after the first year",
+        "roleA": "Develop from a source memo into an assigned comparison of effects or feasibility. Ask to join a review where a proposal must change because a technical assumption failed. Owning the record of which choice changed is better growth evidence than adding context to an existing slide without seeing how anyone used it.",
+        "roleB": "Build from data quality checks to owning a small scenario or documenting a constraint in a supplier plan. Write a reproducible balance and explain what a backup requires before it can enter base supply. If a role consists mainly of filing meter reports, ask when someone at your level can help test a planning assumption.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The backup source exists on a map, but its use is unconfirmed",
+    "summary": "In this tabletop drought simulation an early demand forecast exceeds dependable supply. A backup source appears on an old map and somebody puts it in the base-case balance.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "The source record states installed capacity but lacks a current availability decision for the requested period. The communications team wants to announce a shortage response before the balance is reconciled.",
+    "triggerCaveat": "The exercise assumes a supplier manager and a separate policy board with delegated responsibilities. It is a dry run and does not use any active facility, permit or operating plan.",
+    "rows": [
+      {
+        "stage": "Separate response choices",
+        "roleLabel": "Climate Change Policy Analysts",
+        "tone": "roleA",
+        "verifiedFacts": "The analyst can compare water-saving measures with different timing and user effects using the verified base balance.",
+        "openGaps": "The analyst lacks evidence of approval to use the backup and the expected take-up of any conservation measure.",
+        "actionAndApproval": "Prepare a policy brief for the authorized board with separate outcomes for an available or unavailable backup. The board decides which policy advances."
+      },
+      {
+        "stage": "Reconcile technical availability",
+        "roleLabel": "Water Resource Specialists",
+        "tone": "roleB",
+        "verifiedFacts": "The specialist can see the historical capacity figure and the current dependable supply. Neither establishes new lawful withdrawals on its own.",
+        "openGaps": "Confirm whether the source is available in the relevant period, which entities control it and what approval is needed.",
+        "actionAndApproval": "The specialist updates the source ledger. The supplier manager confirms the internal scenario, and only authorized staff act under existing permits and operating procedures."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the handoff ready",
+    "recoveryAcceptanceCriteria": "Recompute supply and demand for the same period and service area with documented units. Verify the backup separately and show both scenarios if approval is unresolved. The board can choose a response based on a traceable record, and authorized operating staff carry out any approved action.",
+    "defenseLayerNote": "California supplier planning and New York water withdrawal permitting answer different questions. A plan’s assumption about how to close a shortage is distinct from an agency’s authorization to use a source."
+  },
+  "payAndCerts": {
+    "title": "What two broader wage groups can tell you",
+    "summary": "The wage view for water resources includes managers from other natural sciences work. Compare actual postings for planning and policy within the same region and at the same responsibility level.",
+    "salaryHeading": "May 2025 U.S. wages and what a written offer buys",
+    "salaryBody": "The natural sciences managers median sits above the environmental scientists group’s 90th percentile, while its 10th percentile is below the environmental scientists median. May 2025 national BLS OEWS, 10th / 25th / 50th / 75th / 90th percentiles. Environmental Scientists and Specialists, Including Health: $52,520 / $64,490 / $82,220 / $107,970 / $140,010 per year and $25.25 / $31.01 / $39.53 / $51.91 / $67.31 per hour. Natural Sciences Managers: $79,710 / $119,430 / $167,220 / $221,540 / $316,850 per year and $38.32 / $57.42 / $80.39 / $106.51 / $152.33 per hour. The policy occupation is grouped under Environmental Scientists and Specialists, Including Health. The water occupation is reported with Natural Sciences Managers. These are different broader occupations in matched May 2025 national units. Their numerical separation does not estimate a job-title gap or imply a new water planning hire receives management pay. OEWS measures straight-time gross wages of covered employees and excludes self-employment, overtime premiums and employer benefit costs. California median rates: Environmental Scientists and Specialists, Including Health $51.21/hour ($106,510/year in the published annual column), Natural Sciences Managers $101.07/hour ($210,230/year in the published annual column). New York median rates: Environmental Scientists and Specialists, Including Health $39.50/hour ($82,160/year in the published annual column), Natural Sciences Managers $64.75/hour ($134,680/year in the published annual column). These are state samples in the same release. Use the stated pay unit and local hiring terms when comparing a job.\n\nA public employer can pay by classification and grade, and a supplier or a consulting employer can state an annual base or a contracted project term. A paid seasonal assignment or a field role can have mileage, call obligations or reimbursement rules. Private project bonuses and benefits depend on the written terms. When a quote involves subcontracting or a separate field expense, compare the amount paid to the worker rather than the total vendor invoice. Covered employee wages and self-employed business receipts come from different accounting situations.\n\nUse two offers at the same city and responsibility level. List guaranteed pay, paid months, time for field travel, on-call arrangements, health and retirement benefits, training costs and funded contract duration on separate lines. If comparing a graduate hydrology or policy degree with a paid trainee pathway, count net tuition, fees, interest and foregone earnings versus verified paid weeks and progression. Only enter a Registered Apprenticeship after confirming the program and written pay schedule. At year five compare cumulative cash after costs alongside the responsibilities you have actually earned.",
+    "certs": [
+      {
+        "name": "Planning work and appointment qualifications",
+        "officialScope": "O*NET includes technical, program and policy tasks in both occupational summaries. New York’s climate classification lists degree and professional experience rules. Job appointment has its own scope.",
+        "workplaceBoundary": "An employer can hire someone to prepare analysis without delegating authority to submit or approve a permit, approve a restriction or oversee field activity. Some duties can require additional employer or professional qualifications.",
+        "verificationTips": "Check the named job and the separate activity rule. For scientific field duties or design work, ask which authorized person supervises and reviews the work.",
+        "officialLinks": [
+          {
+            "label": "O*NET water resource specialist tasks",
+            "href": "https://www.onetonline.org/link/summary/11-9121.02#Tasks"
+          },
+          {
+            "label": "New York Climate Policy Analyst classification",
+            "href": "https://www.cs.ny.gov/pco/pco-title-details/title-info.cfm?jobcode=1632011&type=Select"
+          }
+        ]
+      },
+      {
+        "name": "California covered urban supplier planning",
+        "officialScope": "California Water Code §10632 requires covered urban suppliers to adopt a shortage contingency plan with annual assessment procedures, six standard shortage levels and defined response categories. Section 10632.1 covers the annual shortage report.",
+        "workplaceBoundary": "Staff may prepare the assessment. The supplier adopts the plan and is responsible for the official shortage report to the Department of Water Resources. A policy analyst may evaluate demand effects or recommend options.",
+        "verificationTips": "Ask whether the role assembles inputs, serves as an authorized representative or only provides a review to the supplier.",
+        "officialLinks": [
+          {
+            "label": "California Water Code §10632, official compilation",
+            "href": "https://water.waterboards.ca.gov/laws_regulations/docs/drinking-water-code.pdf#page=152",
+            "note": "January 2026 edition, PDF pp. 152–153 (printed 147–148). Annual assessment procedures, six shortage levels and four action types."
+          },
+          {
+            "label": "California Water Code §10632.1, annual shortage report",
+            "href": "https://water.waterboards.ca.gov/laws_regulations/docs/drinking-water-code.pdf#page=154",
+            "note": "January 2026 edition, PDF p. 154. Covered urban suppliers report the annual assessment and shortage response."
+          }
+        ]
+      },
+      {
+        "name": "New York water withdrawal permit",
+        "officialScope": "DEC’s general threshold is withdrawal-system capacity of 100,000 gallons per day, with exceptions. DEC and public water supply programs at the Department of Health have separate responsibilities.",
+        "workplaceBoundary": "An analyst or specialist can gather source and permit facts. An employer may authorize the applicant representative, and the relevant agency decides approval. Below-threshold actual withdrawal alone does not resolve permit coverage.",
+        "verificationTips": "Check installed system capacity, source characteristics, existing permits and any exception. Ask who signs the application and who can direct operating changes.",
+        "officialLinks": [
+          {
+            "label": "NYSDEC permit guide",
+            "href": "https://dec.ny.gov/environmental-protection/water/water-quantity/water-withdrawal-permits-reporting/permits"
+          },
+          {
+            "label": "New York withdrawal regulation pp. 11–12",
+            "href": "https://dec.ny.gov/sites/default/files/2026-06/6nycrrpart601_courtesycopy.pdf#page=11"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the terms in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Base and time",
+        "question": "What does the grade buy in hours, field travel and on-call coverage?"
+      },
+      {
+        "label": "Skill credit",
+        "question": "Which paid duties include scenario ownership, field data interpretation or policy option review?"
+      },
+      {
+        "label": "Credential and liability",
+        "question": "Who is assigned to submit an official action, and which qualifications are required for that duty?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks",
+    "title": "Build an options file or a water planning portfolio",
+    "summary": "Use the linked official PDFs and guidance. These paper projects stay separate from any operating utility, actual permit or public notice. Reproduce the planning fields and put invented quantities in the example.",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "Climate Change Policy Analysts",
+        "badge": "Paper portfolio",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the Executive Summary of New York’s Scoping Plan and write an adoption map for a locally proposed adaptation idea. Label proposal, authorized decision and implementation. State what further evidence you would need from a water supplier."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the EPA CRWU public fact sheet to make an options brief for a different community challenge. Lay out two choices, two affected groups and one uncertain cost. The reader should be able to identify a choice that changes if one cost assumption is reversed."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use California Water Code §10632(a)(4) to classify four made-up responses. The four types are additional supply, demand reduction, changes to operations and new mandatory restrictions on particular uses. Give one prerequisite and identify one affected group for each. Keep the exercise separate from any adopted shortage stage."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the New York withdrawal permit overview to make a review memo for an imagined source proposal. Keep nominal capacity, planned use and legal status on separate lines. Identify an unknown approval or exception and address the memo to a reviewer with authority."
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "Water Resource Specialists",
+        "badge": "Paper portfolio",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use §10632(a)(2), linked in Sources, to build a paper supply and demand workbook for one period with invented inputs. Label service area, demand, available supply and any conditional sources separately."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the EPA CRWU paper guidance and draw an asset and dependency map for an imaginary utility. Give each asset its supporting source and two disruptions that affect availability. Mark one issue that the reader would escalate to an operator."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the New York permit overview and Part 601 to prepare a training-only screening sheet for a made-up system. Compute capacity from the listed sources and show fields for reported withdrawal and any exception separately. Stop at an open permit question when facts are missing."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the annual-assessment requirements in §10632(a)(2) and the §10632.1 annual report provision. Draft a paper handoff for two expected supply cases. Show each shortfall and its denominator. Label assumptions and write a checklist for the reviewer and authorized decision maker."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and working conditions separately",
+    "summary": "Try separating a dependable source from a conditional one, then see whether you want to spend more time verifying the ledger or debating how a response should work.",
+    "skillsHeading": "Skills you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "skills-0",
+        "track": "roleA",
+        "label": "Compare feasible response choices",
+        "summary": "State a fairness, administration or timing trade-off that could change the preferred option.",
+        "interviewQuestions": [
+          "What’s an example where a junior analyst changed an assumption in a public brief?"
+        ]
+      },
+      {
+        "id": "skills-1",
+        "track": "roleA",
+        "label": "Write a clear decision boundary",
+        "summary": "Label the authority and identify which facts remain open.",
+        "interviewQuestions": [
+          "Who reviews the analysis before it goes to a board or agency?"
+        ]
+      },
+      {
+        "id": "skills-2",
+        "track": "roleB",
+        "label": "Trace units and service area",
+        "summary": "Show how sources and demands add up and which inputs use a different time basis.",
+        "interviewQuestions": [
+          "Would I update the demand workbook or simply receive the result?"
+        ]
+      },
+      {
+        "id": "skills-3",
+        "track": "roleB",
+        "label": "Document a source constraint",
+        "summary": "Separate nominal capacity, dependable supply and regulatory authority.",
+        "interviewQuestions": [
+          "What would I have to verify before counting an additional source?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions you can accept",
+    "conditionsOptions": [
+      {
+        "id": "conditions-0",
+        "track": "roleA",
+        "label": "A public or contested process",
+        "summary": "Consider whether you want to defend assumptions after comments arrive and before a decision is made.",
+        "interviewQuestions": [
+          "What type of stakeholder engagement is part of this position?"
+        ]
+      },
+      {
+        "id": "conditions-1",
+        "track": "roleB",
+        "label": "Field access and response time",
+        "summary": "Some technical roles have site travel or coordination around seasonal readiness.",
+        "interviewQuestions": [
+          "Which field or after-hours responsibilities would be assigned to me?"
+        ]
+      },
+      {
+        "id": "conditions-2",
+        "track": "roleB",
+        "label": "Responsibility for incomplete data",
+        "summary": "A number may remain uncertain when a deadline arrives.",
+        "interviewQuestions": [
+          "How does the team document gaps and who has authority to resolve them?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Would I own the comparison of restriction options, including who bears the cost and who can adopt them?",
+      "Would I maintain the supply and demand workbook, or mainly organize updates from the people who own it?"
+    ],
+    "crossTrackNote": "An interest in climate adaptation can fit either route. Ask yourself if you want to spend the tougher hour tracing a missing source input or explaining who can bear a proposed restriction.",
+    "offlinePrintHint": "Copy one skill item and one work condition into your interview notes along with the artifact you plan to discuss."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Paper drought briefing: keep a backup conditional",
+    "summary": "Pick a track and take five minutes. Use the paper inputs to write a handoff, then check it against the rubric. The original documents show the real work behind the exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "factSummaryHeading": "Paper case inputs: ",
+    "factSummary": "In this original planning case, next month’s demand is 900,000 gallons per day. Dependable supply is 780,000 gallons per day. A backup could add 70,000 gallons per day. Its authorization and available volume are unconfirmed. The supplier’s permitting lead checks approval status. Its source planner confirms what volume is available. The specialist drafts the balance, the supplier manager validates it, and the policy board decides whether a response advances. Authorized operators apply an approved plan. California Water Code §10632 separates the annual supply-demand assessment, shortage levels and response actions. This case uses only the figures supplied here.",
+    "publicLinks": [
+      {
+        "label": "California Water Code §10632, official compilation pp. 152–153",
+        "href": "https://water.waterboards.ca.gov/laws_regulations/docs/drinking-water-code.pdf#page=152"
+      },
+      {
+        "label": "NYSDEC water withdrawal permit overview",
+        "href": "https://dec.ny.gov/environmental-protection/water/water-quantity/water-withdrawal-permits-reporting/permits"
+      }
+    ],
+    "taskA": {
+      "title": "Write the policy brief",
+      "instruction": "Calculate the gap and its percent of demand before and after the conditional backup. Offer two responses, name the authorized policy body and identify an effect that still needs evidence. Leave the backup conditional."
+    },
+    "taskB": {
+      "title": "Write the technical handoff",
+      "instruction": "Show the two supply totals and both gap calculations. Mark the baseline and hypothetical cases, name the unresolved input, and give the manager a condition for validating an updated balance before any implementation."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Pass when you meet both common checks and the two checks for your chosen track. Treat an unknown as an open item with an owner.",
+    "rubricItems": [
+      "Common: Show gaps of 120,000 and 50,000 gallons per day, about 13.3% and 5.6% of demand.",
+      "Common: Keep the backup conditional. Route approval status to the permitting lead and available volume to the source planner.",
+      "Track A: Name two distinct response options and one affected-user question.",
+      "Track A: Name the policy board as the body deciding whether to advance a response.",
+      "Track B: Show both supply totals and require the status to be verified before using the backup in base supply.",
+      "Track B: Name supplier manager for scenario validation and authorized operations staff for approved implementation."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "At 900,000 gallons per day of demand, the baseline gap is 120,000 gallons per day, or 13.3%. It would drop to 50,000 gallons per day, or 5.6%, with an approved and available backup. Compare voluntary conservation with a targeted outdoor-use restriction and ask how it would affect households’ essential plants. The permitting lead checks approval and the source planner confirms available volume. The policy board decides whether to advance a response.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Use 900,000 gallons per day of demand for both cases. Dependable supply of 780,000 gallons per day leaves 120,000 gallons per day, or 13.3%, unmet. A conditional 70,000 gallons per day would put supply at 850,000 gallons per day, leaving 50,000 gallons per day, or 5.6%, unmet. The permitting lead checks approval and the source planner confirms available volume. Keep the backup outside the baseline pending both records. The supplier manager validates the balance. Authorized operators implement an approved plan."
+  },
+  "tools": {
+    "title": "Choose one way to continue",
+    "summary": "After trying a paper shortage, pick the route for the part of your career decision you still need to test. You can read either full profile separately.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Undecided",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Compare the activities you want to explore across six RIASEC dimensions.",
+        "purposeHint": "Useful when both kinds of work still sound appealing.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work preferences",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, working style and conditions that shape your decision.",
+        "purposeHint": "Useful when the work appeals to you but the setting or schedule is in doubt.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Another shortlist",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two other careers",
+        "description": "Put two career profiles side by side when an adjacent position belongs on the shortlist.",
+        "purposeHint": "Useful when the job title in an actual posting describes different work.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview preparation",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Turn your observations into interview questions",
+        "description": "Write down the specific artifact, work condition and open question you want to check with an employer.",
+        "purposeHint": "Useful once you have a named team or project to investigate.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full career profiles",
+    "profileLinks": [
+      {
+        "label": "Climate Change Policy Analysts",
+        "href": "/en/career/jobs/climate-change-policy-analysts"
+      },
+      {
+        "label": "Water Resource Specialists",
+        "href": "/en/career/jobs/water-resource-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "fit",
+      "question": "Does water resource work include policy?",
+      "answer": "Yes, a water specialist may recommend a conservation or watershed policy in the course of a technical assignment. The distinction here is the center of responsibility. If the employer wants a verified forecast, system constraint or permitting input, it needs the water route. If it wants an options brief showing who is affected and what body must act, it needs policy work. Some postings give both obligations to one person."
+    },
+    {
+      "id": "pay-structure",
+      "question": "How should I read a water planning or climate analyst offer?",
+      "answer": "A public posting can price an appointment at a class and step. A private offer may state a base and possible bonus, while an independent project can pay milestones against defined deliverables. Put field travel, overtime terms and possible on-call compensation beside the stated base. Look at who bears travel or software costs and how a temporary project ends. A possible renewal belongs in a separate scenario."
+    },
+    {
+      "id": "pay-level",
+      "question": "What kind of responsibility supports a discussion about moving up?",
+      "answer": "Ask how the employer values ownership of a forecast, an independent methods choice or an options review with decision makers. A specialist may develop a model baseline and defend its assumptions. An analyst may compare measures and present the recommendation under supervision. Check the level criteria for the organization and find an example of work done at the next grade."
+    },
+    {
+      "id": "pay-scope",
+      "question": "How do I identify a first job that offers real planning experience?",
+      "answer": "Look for a metric or question you can follow from incoming data to a reviewed decision. The water hire could trace the reasons a forecast changed. The policy hire could check who remains outside an option’s coverage. A role that only exports maps or books meetings may be useful temporarily. Ask to see how staff training connects that work to a technical or policy product."
+    },
+    {
+      "id": "pay-offer",
+      "question": "Should a planner accept a lower salary to get hands-on work?",
+      "answer": "Compare actual duties and cost first. Match city, experience level and full-year hours. List travel time, expense reimbursement, supervision, benefits and timing of scheduled pay steps. Put a dollar amount on degree payments or commuting and a defined milestone on the training you would gain. A documented ramp into the forecast or approval workflow gives you a better comparison than a general promise of exposure."
+    },
+    {
+      "id": "automation",
+      "question": "Can AI produce a drought plan in 2026?",
+      "answer": "Excel’s Copilot can suggest a formula or summarize a planning table. A water specialist still verifies units, service area, usable supply and permit limits with source owners. A policy analyst still checks who may act and how a response affects users. A generated sheet can replicate an incorrect assumption quickly. The supplier and authorized decision makers own the final action."
+    },
+    {
+      "id": "permit",
+      "question": "Can the water specialist approve added withdrawals?",
+      "answer": "The authority follows the activity and the governing rules. The specialist can prepare the assessment and help check permit status. The authorized applicant acts for the supplier and the regulator decides within its jurisdiction. New York’s general withdrawal threshold looks at capacity and recognizes exceptions. A California shortage planning exercise instead checks how the supplier would assess and respond to a shortage. An analysis alone does not authorize either activity."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work-and-authority",
+      "title": "Occupational duties, tools and approvals",
+      "links": [
+        {
+          "label": "O*NET climate change policy analyst tasks",
+          "href": "https://www.onetonline.org/link/summary/19-2041.01#Tasks"
+        },
+        {
+          "label": "O*NET water resource specialist tasks",
+          "href": "https://www.onetonline.org/link/summary/11-9121.02#Tasks"
+        },
+        {
+          "label": "California Water Code §10632, official compilation",
+          "href": "https://water.waterboards.ca.gov/laws_regulations/docs/drinking-water-code.pdf#page=152",
+          "note": "January 2026 edition, PDF pp. 152–153 (printed 147–148). Annual assessment procedures, six shortage levels and four action types."
+        },
+        {
+          "label": "California Water Code §10632.1, annual shortage report",
+          "href": "https://water.waterboards.ca.gov/laws_regulations/docs/drinking-water-code.pdf#page=154",
+          "note": "January 2026 edition, PDF p. 154. Covered urban suppliers report the annual assessment and shortage response."
+        },
+        {
+          "label": "New York withdrawal permit guidance",
+          "href": "https://dec.ny.gov/environmental-protection/water/water-quantity/water-withdrawal-permits-reporting/permits",
+          "note": "Threshold, exceptions and public water supply."
+        },
+        {
+          "label": "NYSDEC water withdrawal regulation",
+          "href": "https://dec.ny.gov/sites/default/files/2026-06/6nycrrpart601_courtesycopy.pdf#page=11",
+          "note": "6 NYCRR Part 601, PDF pp. 11–12."
+        },
+        {
+          "label": "EPA Creating Resilient Water Utilities fact sheet",
+          "href": "https://www.epa.gov/system/files/documents/2024-08/r9-rtoc-presentation-crwu-factsheet-qr-codes.pdf#page=2",
+          "note": "Public guidance on planning resources, pp. 1–2."
+        },
+        {
+          "label": "New York final Scoping Plan",
+          "href": "https://climate.ny.gov/-/media/project/climate/files/nys-climate-action-council-final-scoping-plan-2022.pdf#page=13"
+        },
+        {
+          "label": "New York climate analyst classification",
+          "href": "https://www.cs.ny.gov/pco/pco-title-details/title-info.cfm?jobcode=1632011&type=Select"
+        },
+        {
+          "label": "Microsoft Copilot in Excel formula suggestions",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel"
+        }
+      ]
+    },
+    {
+      "id": "oews-wages",
+      "title": "Wages and education financing",
+      "links": [
+        {
+          "label": "Environmental Scientists and Specialists, Including Health national wage series",
+          "href": "https://www.onetonline.org/link/localwages/19-2041.01",
+          "note": "May 2025 OEWS, national annual and hourly five percentiles."
+        },
+        {
+          "label": "Environmental Scientists and Specialists, Including Health in California",
+          "href": "https://www.onetonline.org/link/localwages/19-2041.01?st=CA",
+          "note": "May 2025 OEWS California occupational median."
+        },
+        {
+          "label": "Environmental Scientists and Specialists, Including Health in New York",
+          "href": "https://www.onetonline.org/link/localwages/19-2041.01?st=NY",
+          "note": "May 2025 OEWS New York occupational median."
+        },
+        {
+          "label": "Natural Sciences Managers national wage series",
+          "href": "https://www.onetonline.org/link/localwages/11-9121.02",
+          "note": "May 2025 OEWS, national annual and hourly five percentiles."
+        },
+        {
+          "label": "Natural Sciences Managers in California",
+          "href": "https://www.onetonline.org/link/localwages/11-9121.02?st=CA",
+          "note": "May 2025 OEWS California occupational median."
+        },
+        {
+          "label": "Natural Sciences Managers in New York",
+          "href": "https://www.onetonline.org/link/localwages/11-9121.02?st=NY",
+          "note": "May 2025 OEWS New York occupational median."
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Wage definition and survey coverage."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net price, cost and borrowing."
+        },
+        {
+          "label": "U.S. Department of Labor Apprenticeship 101",
+          "href": "https://www.apprenticeship.gov/sites/default/files/Apprenticeship101-20260501.pdf",
+          "note": "Registered Apprenticeship program framework."
+        }
+      ]
+    }
+  ]
+}

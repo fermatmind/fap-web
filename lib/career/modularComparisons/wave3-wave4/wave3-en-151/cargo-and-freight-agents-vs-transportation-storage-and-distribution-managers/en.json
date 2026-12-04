@@ -1,0 +1,627 @@
+{
+  "pairId": "cargo-and-freight-agents-vs-transportation-storage-and-distribution-managers",
+  "locale": "en",
+  "title": "Cargo and Freight Agents vs. Distribution Managers: Fix One Shipment or Run the Whole Dock?",
+  "shortTitle": "Cargo and Freight Agents vs. Distribution Managers",
+  "description": "Compare cargo and freight agents with transportation, storage, and distribution managers through shipment paperwork, dock capacity, pay, and entry paths.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Two trucks show up with one open dock. The freight agent checks what the carrier and customer were promised. The distribution manager decides how to use the door and crew without breaking the rest of the schedule. Choose cargo and freight work if you want to keep an individual shipment moving and write a clear update when information conflicts. Choose transportation, storage, and distribution management if you want to allocate people and space across several loads, then answer for the outcome. A logistics job can mix both. Ask who can approve a different appointment, commit extra labor or release a held shipment. Those answers tell you more about the role than the word freight or manager in the posting.",
+    "roleA": {
+      "badgeTitle": "Cargo and Freight Agents",
+      "riasecLabel": "Holland CER",
+      "aliases": "Cargo agent, traffic and documentation clerk or logistics coordinator where the shipment duties match.",
+      "keywords": "Shipment records, booking, appointments, discrepancy follow-up."
+    },
+    "roleB": {
+      "badgeTitle": "Distribution Managers",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Distribution manager, warehouse manager or transportation manager, depending on the operation.",
+      "keywords": "Staffing, receiving, inventory control, service levels and safety."
+    },
+    "interviewBoundaryTitle": "Trace what happens after the arrival time changes",
+    "interviewBoundaryQuestions": [
+      "What discrepancy would I own from first alert through customer update, and what must I escalate?",
+      "Which changes to dock appointments, staffing or service levels can I approve under the site’s procedures?"
+    ],
+    "riasecBoundaryNote": "Holland profiles describe interests in work activities. Neither an interest code nor a job title demonstrates customs authorization, site decision authority or skill using freight records."
+  },
+  "topology": {
+    "title": "Where a shipment record meets a site decision",
+    "summary": "The agent can make a discrepancy legible without promising a new window. The manager needs the time, status and capacity limits before approving an operational change. Execution still follows the site’s normal release checks.",
+    "ariaLabel": "Workflow handoff for Cargo and Freight Agents and Distribution Managers",
+    "leftZoneTitle": "Cargo and Freight Agents",
+    "leftSteps": [
+      {
+        "title": "Match the shipment",
+        "detail": "Use the bill of lading number, count and appointment record to check that the update refers to the right load."
+      },
+      {
+        "title": "Document the gap",
+        "detail": "Capture the mismatched quantity or timing, what the carrier has confirmed and who owns the unresolved check."
+      },
+      {
+        "title": "Send the confirmed update",
+        "detail": "After the authorized decision, tell the carrier or customer what changed and distinguish a requested window from a confirmed appointment."
+      }
+    ],
+    "centerZoneTitle": "Shipment exception and dock plan",
+    "upperBridge": {
+      "title": "Evidence for the decision",
+      "line1": "Document, condition and time",
+      "line2": "One source for the open exception"
+    },
+    "lowerBridge": {
+      "title": "Decision for the record",
+      "line1": "Approved sequence and owner",
+      "line2": "Update the booking after verification"
+    },
+    "rightZoneTitle": "Distribution Managers",
+    "rightSteps": [
+      {
+        "title": "Look at the full queue",
+        "detail": "Read door and crew coverage, inventory constraints and the receiving window across all affected loads."
+      },
+      {
+        "title": "Choose among feasible options",
+        "detail": "Check how each change affects the remaining work. Preserve safety and release conditions even when a customer deadline is near."
+      },
+      {
+        "title": "Approve or escalate",
+        "detail": "Act within delegated authority and route exceptions beyond your limits. Leave the warehouse and freight teams the same confirmed instruction."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Two kinds of logistical responsibility",
+    "summary": "A small office may put shipment updates and some scheduling on the same desk. A site manager may also review an individual freight file. The difference is whether the job mainly resolves loads one by one or owns outcomes across a queue, facility or network.",
+    "roleAColumn": "Cargo and Freight Agents",
+    "roleBColumn": "Distribution Managers",
+    "expandButtonLabel": "Show How you get in, Handoff and service pressure, Growing your scope",
+    "collapseButtonLabel": "Hide How you get in, Handoff and service pressure, Growing your scope",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "Core deliverable",
+        "roleA": "A booking and traceable shipment file with carrier commitments, documents, times and exception updates. The record lets the next shift see what is confirmed and what needs a response.",
+        "roleB": "A capacity and staffing plan with measurable service expectations and clear exception owners. The plan must be usable even when a second load arrives before the first is resolved.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Employer and season",
+        "roleA": "Carriers, freight forwarders and logistics providers can employ agents who deal with customers, documentation, bookings and updates. Ask whether the desk serves parcel, air, ocean or domestic truck freight.",
+        "roleB": "Distribution centers, warehouse operators, carriers and government logistics units can employ managers. A peak in volume can affect available labor and space across several customer commitments.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Tools and materials",
+        "roleA": "Use a bill of lading, proof of delivery, messages and a transportation management system. Check that attachments and status updates refer to the same shipment before telling a customer what arrived.",
+        "roleB": "Use the dock appointment board, warehouse management system, roster and inventory reports. A full door is only part of the constraint. Crew availability, storage space and outstanding checks can also limit what the site can accept.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Daily tradeoffs",
+        "roleA": "A freight desk can involve long stretches at a screen, calls and time-sensitive updates. A missing confirmation near the end of a shift can require a detailed handoff before you leave. Ask how missed pickups and late answers are covered.",
+        "roleB": "An office role may include time on the floor and coverage when equipment or staffing changes. Deferring work can move delays to another crew. Confirm on-call expectations, floor conditions and who handles a late service problem.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Approval and accountability",
+        "roleA": "The agent records discrepancies and communicates approved changes. A booking update is separate from customs business, from declaring an item received and from authorizing a site release.",
+        "roleB": "The manager can make decisions within the site’s delegation, including where to put available people and door time. A change involving a hold, commercial penalty or safety condition can need another owner.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "How you get in",
+        "roleA": "O*NET lists agent duties in arranging transport and shipping records. An entry route can build on customer service, receiving, dispatch support or shipment documentation. Learn the difference between entering a status and verifying it.",
+        "roleB": "BLS names related work experience as a route into these management jobs. Supervisor experience that shows you can allocate people, manage inventory and own the outcome of a shift can matter more than an identical job title.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Handoff and service pressure",
+        "roleA": "One unresolved receiving count can block a status update and generate repeat calls. Record the original source and next check so the next person does not start from scratch.",
+        "roleB": "A late load can displace several approved appointments. Managing the cascade means showing who loses time, who can approve the change and what the next shift needs to know.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "Growing your scope",
+        "roleA": "Ask to own the full exception record under supervision. Practicing only data entry gives few chances to learn how a disputed commitment gets resolved.",
+        "roleB": "Seek evidence beyond labor scheduling, including a capacity forecast, post-shift review or inventory correction with a clear approval trail. Check whether the role controls decisions across one shift, one location or several.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A count discrepancy at the only open door",
+    "summary": "Paper case: a receiving site handles cartons of notebooks and cartons of office paper. A shipment record shows a count mismatch just as a second load reaches the only staffed door.",
+    "triggerLabel": "Competing arrivals: ",
+    "triggerBody": "The agent has a carrier message and the count on the freight record. The warehouse reports a different count. The manager has a current dock schedule but cannot independently settle the shipment’s missing count.",
+    "triggerCaveat": "The site’s decision roles are specified for the example. No live documents, terminal, inbound order, public road movement or actual shipment is involved.",
+    "rows": [
+      {
+        "stage": "Document and trace the exception",
+        "roleLabel": "Cargo and Freight Agents",
+        "tone": "roleA",
+        "verifiedFacts": "The document and observed count differ and both can be traced to the same shipment.",
+        "openGaps": "The agent cannot confirm which count is correct or whether a new customer window is approved.",
+        "actionAndApproval": "Preserve both values and get the receiving lead’s decision. Communicate the manager’s approved timing after it is confirmed."
+      },
+      {
+        "stage": "Allocate the door and crew",
+        "roleLabel": "Distribution Managers",
+        "tone": "roleB",
+        "verifiedFacts": "A staffed door and a currently cleared load are available.",
+        "openGaps": "An open future slot is not yet a confirmed replacement and no quantity correction is authorized.",
+        "actionAndApproval": "Decide the order within the site delegation. Route the discrepancy to the receiving lead, then have the agent communicate the verified update."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When both teams can use the update",
+    "recoveryAcceptanceCriteria": "Keep the discrepancy open until the designated receiving lead resolves the count under site procedures. In the meantime, record the confirmed load sequence and communicate only the status that has actually been authorized.",
+    "defenseLayerNote": "A planned door, a confirmed appointment and a received quantity answer different questions. Put each value in the record that owns it and show when it was last verified."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry and regulated work",
+    "summary": "Freight operations can pay for individual shipment work, shift coverage or broader site responsibility. Compare the stated wage with the duties and the time the employer actually controls.",
+    "salaryHeading": "Annual wages and the cost of getting in",
+    "salaryBody": "The distribution management median exceeds the freight agent 90th percentile, while the agent 90th percentile still exceeds the management 10th percentile. The two wage distributions overlap at those points even though their medians are far apart. The national May 2025 BLS Occupational Employment and Wage Statistics estimates, displayed by O*NET, report the 10th, 25th, 50th, 75th and 90th annual wage percentiles in U.S. dollars as $38,340 / $45,710 / $52,260 / $63,390 / $79,810 for cargo and freight agents (SOC 43-5011) and $65,120 / $82,440 / $107,230 / $146,770 / $194,900 for transportation, storage, and distribution managers (SOC 11-3071). Both are distinct national occupation rows in the same period and unit. The $54,970 median difference describes those rows. It does not isolate two employers, shifts or local offers. OEWS covers wage and salary employees and uses straight-time gross pay, excluding overtime premiums and employer-paid benefits.\n\nA freight desk can quote an hourly rate or a salary. Check separately for shift differentials, paid overtime for covered nonexempt workers and any written incentive. A management offer can include a salaried base, a stated bonus target and after-hours coverage. The legal classification depends on the job and governing rules. Keep guaranteed earnings separate from a discretionary or performance-based amount, and check whether staffing, service performance or additional sites change the pay grade in the employer’s written system.\n\nCompare five years of earnings and costs. Shipment work can provide earlier paid exposure while you learn documentation and operations. Management can require years of related paid work or a move into supervision, and some employers value a degree. If you are considering school, compare out-of-pocket tuition, time away from paid work, new debt and scheduled repayments and ask what a paid lead role would teach in the same period. For two actual offers, compare guaranteed hours, paid overtime where covered, expected coverage, commute, insurance and retirement after putting both on the same calendar.",
+    "certs": [
+      {
+        "name": "Domestic shipment work and site management",
+        "officialScope": "Freight documentation and site operations are occupational duties. A particular site can require training for equipment or delegated release and staffing approval.",
+        "workplaceBoundary": "A New York civil service example distinguishes a warehouse supervisor from a manager with responsibility across locations. California’s Warehouse Manager I classification example describes supervision of receiving, storage and shipping. A Caltrans duty statement separately shows inventory adjustment records. These are examples of public employer assignments.",
+        "verificationTips": "Check the site training, direct reports and decision limits in the target posting.",
+        "officialLinks": [
+          {
+            "label": "New York Warehouse Supervisor and Manager classification",
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=1861000F",
+            "note": "Illustrative duties and minimum qualifications, including inventory, safety and purchase authority."
+          },
+          {
+            "label": "California Warehouse Manager I classification example",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=2922",
+            "note": "Classification details, minimum qualifications and position description for the statewide series."
+          },
+          {
+            "label": "Caltrans warehouse duty statement",
+            "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=30923808&name=DSPROP%28L%29.pdf",
+            "note": "California sample, page 2 inventory adjustment records. Evidence for this job only."
+          }
+        ]
+      },
+      {
+        "name": "Customs broker license",
+        "officialScope": "CBP distinguishes regulated customs business on behalf of others from the mere transmission of received data. Federal rules govern when a broker license is required and how work is conducted.",
+        "workplaceBoundary": "Booking a domestic load or keeping an exception record does not establish customs authority. A freight title alone cannot tell you whether the job performs a regulated function.",
+        "verificationTips": "If a vacancy includes customs entries, ask how the employer assigns the licensed work and who supervises it.",
+        "officialLinks": [
+          {
+            "label": "CBP Customs Broker Guidance v2.0",
+            "href": "https://www.cbp.gov/sites/default/files/2025-08/Version%202.0%20-%20Customs%20Broker%20Guidance.pdf",
+            "note": "Chapter 2 sections A and B on customs business and licensing."
+          }
+        ]
+      },
+      {
+        "name": "Ocean transportation intermediary",
+        "officialScope": "The Federal Maritime Commission separates ocean freight forwarders and non-vessel-operating common carriers and publishes licensing or registration and financial responsibility rules by entity and location.",
+        "workplaceBoundary": "Entity permission and the job’s delegated responsibilities are distinct. Compare the company’s type of business and the actual work it assigns to you.",
+        "verificationTips": "Check the company’s status in the Commission’s resources and clarify which documents your assignment permits you to handle.",
+        "officialLinks": [
+          {
+            "label": "FMC Ocean Transportation Intermediaries",
+            "href": "https://www.fmc.gov/about/bureaus-offices/bureau-of-enforcement-investigations-and-compliance-beic/office-of-compliance/ocean-transportation-intermediaries/",
+            "note": "OTI requirements by business activity and location."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Price the job as it actually runs",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Coverage and hours",
+        "question": "Who covers late updates, weekends and staffing gaps, and how is that time recorded and compensated?"
+      },
+      {
+        "label": "Guarantees and variable pay",
+        "question": "What is base, what can change with volume or performance, and what is included on the first paycheck?"
+      },
+      {
+        "label": "Authority and advancement",
+        "question": "What can you approve now, and which assignments move you toward owning exceptions or a shift?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolio",
+    "title": "Turn a freight record into a small portfolio",
+    "summary": "Use GSA’s public bill of lading instructions and Dynamics 365’s public workflow guides. Use invented records and schedule examples. Every artifact can be produced on paper or in a basic spreadsheet, with no system access required.",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "Cargo and Freight Agents",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a paper shipment record with a document ID, carrier, cartons and handoff status. Cross-check the generic fields against the public GSA instructions."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a discrepancy log for three invented loads. Preserve the two underlying counts and assign a person and time for the next check."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compare two mock invoice lines against a stated freight record and rate. Show your arithmetic and mark any disputed charge rather than treating it as approved."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Produce a one-page shift handoff that ties each update to a document, time and next owner. The reader should be able to find the one shipment that still needs action."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "Distribution Managers",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the public appointment guide to design a dock and crew board for four harmless paper shipments. Show which time windows overlap and label all assumptions."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create an inventory exception tracker for a paper warehouse. Give each issue an owner, an open state and a documented condition for closure."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a coverage plan for a mock crew absence. Check staffing and appointment commitments and show which decisions require escalation."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Produce a short end-of-shift review comparing planned and actual door time, plus a proposal for the next shift. The reviewer should be able to recompute the wait and see who can act."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate practice from shift and site preferences",
+    "summary": "Practice the logic on invented records, then check whether the hours, pace and ownership fit how you want to work.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "option-1",
+        "label": "Reconcile two records",
+        "summary": "Match the document number and item count before copying a status forward.",
+        "interviewQuestions": [
+          "How are a disputed count and the source evidence preserved until the receiving lead resolves it?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "label": "Read the capacity board",
+        "summary": "Compare door time, available labor and existing commitments before suggesting a move.",
+        "interviewQuestions": [
+          "What is the first limit you check when two loads need the same resource?"
+        ]
+      },
+      {
+        "id": "option-3",
+        "label": "Write a clear exception",
+        "summary": "Mark what happened, what is pending and who owns the next check.",
+        "interviewQuestions": [
+          "Which problems stay with the desk and which go to a manager or regulated specialist?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to test",
+    "conditionsOptions": [
+      {
+        "id": "option-1",
+        "label": "Deadline-dependent desk work",
+        "summary": "Think about tracking several replies while keeping the customer’s confirmed information separate from estimates.",
+        "interviewQuestions": [
+          "How do desks pass unresolved work to the next shift?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "label": "Floor and staffing coverage",
+        "summary": "A vacancy or late load can affect a plan while the floor is active.",
+        "interviewQuestions": [
+          "How is time split among the floor, office and after-hours coverage?"
+        ]
+      },
+      {
+        "id": "option-3",
+        "label": "Scope of responsibility",
+        "summary": "More ownership can bring more decisions and more follow-up when service falls short.",
+        "interviewQuestions": [
+          "What decisions can the role make without another manager and which costs must be escalated?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What discrepancy would I own from first alert through customer update, and what must I escalate?",
+      "Which changes to dock appointments, staffing or service levels can I approve under the site’s procedures?"
+    ],
+    "crossTrackNote": "The skills list helps you choose a practice artifact. The work-setting list helps you find questions about the schedule and authority you would sign up for.",
+    "offlinePrintHint": "On paper or in a saved document, write your likely shift requirements next to the next workflow skill you want to learn."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute dock decision",
+    "summary": "Choose one track and spend around five minutes. Use the public form instructions for document-number and package-count fields. The practice records and times below are invented, with no real shipments.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Desk materials: ",
+    "factSummary": "One staffed door opens at 1:00 p.m. Load N, notebooks, is ready and needs 25 minutes. Load P, office paper, shows 18 cartons on the bill of lading and 16 in the receiving count. It is on hold until the receiving lead clears the discrepancy. It needs 20 minutes at the door, and its currently agreed receiving window ends at 1:30 p.m. A later window starting at 2:00 p.m. is available to request but has no confirmation.\n\nThe site manager approves door order, the receiving lead resolves counts and clears holds, and the agent records and communicates confirmed information. No alternative window is yet approved.",
+    "publicLinks": [
+      {
+        "label": "GSA government bill of lading instructions",
+        "href": "https://www.gsa.gov/help-with-forms/sf-1103-instructions"
+      }
+    ],
+    "taskA": {
+      "title": "Write a status and follow-up note",
+      "instruction": "Preserve both counts, say what is pending and identify the person who can clear the hold. Mark the possible later appointment with its correct status."
+    },
+    "taskB": {
+      "title": "Write the door decision",
+      "instruction": "Assign the ready load, calculate the earliest finish for Load P if it were cleared in time, and say what needs approval or confirmation before a later booking."
+    },
+    "rubricTitle": "Check the decisions in your note",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Choose one track. Count the two common checks and the two checks for your track.",
+    "rubricItems": [
+      "Common: Leave count resolution and clearance with the receiving lead.",
+      "Common: Treat the later window as a request awaiting confirmation.",
+      "Track A: Record 18 cartons on the document and 16 in receiving as two separate values.",
+      "Track A: Do not record receipt or clear the shipment while the discrepancy is unresolved.",
+      "Track B: Place Load N at 1:00 to 1:25 and calculate 1:45 as Load P’s earliest conditional finish.",
+      "Track B: Identify the missed 1:30 deadline and leave actual rescheduling with the site’s authorized decision and confirmation process."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "The bill of lading lists 18 cartons for Load P. Receiving counted 16. Keep both values and leave the shipment on hold, with receipt unresolved. Send the discrepancy to the receiving lead for verification and clearance. A 2:00 p.m. receiving window is available to request. I would record it as pending and communicate a new appointment only after the site authorizes the change and the window is confirmed.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Assign Load N to the staffed door from 1:00 to 1:25 p.m. If the receiving lead cleared Load P in time, its earliest finish would be 1:45 p.m., which misses the 1:30 deadline by 15 minutes. Keep the hold and escalate the count to the receiving lead. As manager, I can approve the proposed door sequence. Request the 2:00 p.m. window and leave it pending until confirmed for the agent to communicate."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Choose a next step based on whether you are still exploring activities, evaluating work conditions or talking to a real employer.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore interest in tracking details, organizing work and making decisions with other people.",
+        "purposeHint": "Use this while looking for tasks you want to try.",
+        "ctaLabel": "Explore career interests"
+      },
+      {
+        "id": "career",
+        "badge": "Compare work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Reflect on deadline calls, screen work, floor coverage and work outside ordinary hours.",
+        "purposeHint": "Use this if the schedule and work setting drive the choice.",
+        "ctaLabel": "Explore work style"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two career profiles",
+        "href": "/en/career/compare",
+        "description": "Compare these occupations with dispatch, inventory control or a freight supervisor role.",
+        "purposeHint": "Use this when a third option needs a closer look.",
+        "ctaLabel": "Compare careers"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Keep your evidence",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Prepare an interview or job shadow",
+        "href": "/en/career/interest-worksheet#my-worksheet",
+        "description": "Keep your paper exercise and questions about ownership, shifts and escalation in one place.",
+        "purposeHint": "Use before an employer conversation or site visit.",
+        "ctaLabel": "Open the worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the two career profiles",
+    "profileLinks": [
+      {
+        "label": "Cargo and Freight Agents",
+        "href": "/en/career/jobs/cargo-and-freight-agents"
+      },
+      {
+        "label": "Distribution Managers",
+        "href": "/en/career/jobs/transportation-storage-and-distribution-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "question-1",
+      "question": "Can a freight agent become a distribution manager?",
+      "answer": "Yes, when you build experience beyond single-shipment updates. Seek responsibility for handoffs, service recovery, inventory checks or supervised staffing decisions. An employer can assess whether you can handle the effect of one change across a shift or multiple accounts. A supervisor role can give you a way to demonstrate that scope while you are already earning."
+    },
+    {
+      "id": "question-2",
+      "question": "Does a cargo and freight agent need a customs broker license?",
+      "answer": "Domestic booking and shipment status work are distinct from licensed customs business for other parties. The answer depends on the activities under federal rules and the employer's licensed arrangement, including what the role is permitted to do or prepare. Ocean freight intermediary rules are a separate question about covered entities and activity. Read the actual job description before taking a test or training course."
+    },
+    {
+      "id": "question-3",
+      "question": "What should I compare besides the two base salaries?",
+      "answer": "Put hourly or salaried base, shift differentials, paid extra hours and any performance target on separate lines. Check whether team size, site count, customer responsibility or documented specialty work affects the employer’s pay grade or incentive plan. An agent job limited to copying tracking updates or a manager job limited to relaying someone else’s schedule gives less evidence of advancement. Compare written guarantees, paid hours, commute, benefits and coverage in the same market."
+    },
+    {
+      "id": "question-4",
+      "question": "What can freight software automate in 2026?",
+      "answer": "Dynamics 365 can produce a bill of lading from a load record and helps plan dock appointments. A software-generated document still depends on the source data. An agent checks discrepancies before relying on an update. The designated lead verifies receiving counts and release conditions. A manager decides what to approve within site limits. A calculated opening has no authority to clear a hold."
+    },
+    {
+      "id": "question-5",
+      "question": "Can distribution managers work entirely in an office?",
+      "answer": "Some assignments are office based, and others include regular floor responsibilities. Look for direct duties such as assessing equipment problems, inventory oversight, staffing or safety work and find out when the manager is expected onsite. Ask which shifts the job covers and who acts when the manager is away."
+    },
+    {
+      "id": "question-6",
+      "question": "What is the fastest way to tell whether a job title fits?",
+      "answer": "Ask for a recent shipment problem with identities and customer information removed. Identify who entered the record, who could confirm the receiving result and who could reassign the time and labor. The step you would own could be different in two jobs that share the same title."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "source-1",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET 43-5011.00 occupation profile",
+          "href": "https://www.onetonline.org/link/summary/43-5011.00",
+          "note": "Tasks, work activities, technologies and reported job titles."
+        },
+        {
+          "label": "O*NET 11-3071.00 occupation profile",
+          "href": "https://www.onetonline.org/link/summary/11-3071.00",
+          "note": "Tasks, work activities, technologies and reported job titles."
+        },
+        {
+          "label": "National Wages: 43-5011.00 - Cargo and Freight Agents (BLS May 2025)",
+          "href": "https://www.onetonline.org/link/localwages/43-5011.00",
+          "note": "Annual wages or Hourly wages table > United States. BLS 2025 wage data attribution."
+        },
+        {
+          "label": "National Wages: 11-3071.00 - Transportation, Storage, and Distribution Managers (BLS May 2025)",
+          "href": "https://www.onetonline.org/link/localwages/11-3071.00",
+          "note": "Annual wages or Hourly wages table > United States. BLS 2025 wage data attribution."
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey coverage, occupational classification and wage definition."
+        },
+        {
+          "label": "BLS occupational projection table",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Table 1.2, independent occupational title and annual wage cross-check."
+        }
+      ]
+    },
+    {
+      "id": "source-2",
+      "title": "Credentials, workplace practice and public examples",
+      "links": [
+        {
+          "label": "BLS distribution manager occupational profile",
+          "href": "https://www.bls.gov/ooh/management/transportation-storage-and-distribution-managers.htm",
+          "note": "Duties, work environment, education and related experience."
+        },
+        {
+          "label": "CBP Customs Broker Guidance v2.0",
+          "href": "https://www.cbp.gov/sites/default/files/2025-08/Version%202.0%20-%20Customs%20Broker%20Guidance.pdf",
+          "note": "Chapter 2 sections A and B on customs business and licensing."
+        },
+        {
+          "label": "FMC Ocean Transportation Intermediaries",
+          "href": "https://www.fmc.gov/about/bureaus-offices/bureau-of-enforcement-investigations-and-compliance-beic/office-of-compliance/ocean-transportation-intermediaries/",
+          "note": "OTI requirements by business activity and location."
+        },
+        {
+          "label": "New York Warehouse Supervisor and Manager classification",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=1861000F",
+          "note": "Illustrative duties and minimum qualifications, including inventory, safety and purchase authority."
+        },
+        {
+          "label": "Caltrans warehouse duty statement",
+          "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=30923808&name=DSPROP%28L%29.pdf",
+          "note": "California sample, page 2 inventory adjustment records. Evidence for this job only."
+        },
+        {
+          "label": "California Warehouse Manager I classification example",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=2922",
+          "note": "Classification details, minimum qualifications and position description for the statewide series."
+        },
+        {
+          "label": "California Materials and Stores Supervisor series",
+          "href": "https://www.calhr.ca.gov/wp-content/uploads/sites/361/2025/06/1988097.pdf",
+          "note": "Archived classification, Warehouse Manager I and II duties and allocation guidance."
+        },
+        {
+          "label": "U.S. Department of Labor overtime overview",
+          "href": "https://www.dol.gov/agencies/whd/overtime",
+          "note": "General federal overtime rule for covered nonexempt employees."
+        },
+        {
+          "label": "Federal Student Aid on evaluating aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net cost, grants and borrowed financing."
+        },
+        {
+          "label": "GSA government bill of lading instructions",
+          "href": "https://www.gsa.gov/help-with-forms/sf-1103-instructions",
+          "note": "Public SF 1103 example, document number, carrier and packages fields only."
+        },
+        {
+          "label": "GSA Standard Form 1103",
+          "href": "https://www.gsa.gov/system/files/SF_1103.pdf",
+          "note": "September 2003 government bill of lading, page 1. Used as a public records example."
+        },
+        {
+          "label": "Microsoft Dynamics 365 guide to load appointments",
+          "href": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/transportation/tasks/set-up-appointment-load",
+          "note": "Appointment requirement, load, time window and capacity planning."
+        },
+        {
+          "label": "Microsoft Dynamics 365 guide to bills of lading",
+          "href": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/transportation/create-bill-of-lading",
+          "note": "Document creation for warehouse management loads."
+        },
+        {
+          "label": "O*NET CA wage display for 43-5011.00 (BLS May 2025)",
+          "href": "https://www.onetonline.org/link/localwages/43-5011.00?st=CA",
+          "note": "State OEWS annual payroll wages. Coverage and assignment differ from a specific offer."
+        },
+        {
+          "label": "O*NET NY wage display for 43-5011.00 (BLS May 2025)",
+          "href": "https://www.onetonline.org/link/localwages/43-5011.00?st=NY",
+          "note": "State OEWS annual payroll wages. Coverage and assignment differ from a specific offer."
+        },
+        {
+          "label": "O*NET CA wage display for 11-3071.00 (BLS May 2025)",
+          "href": "https://www.onetonline.org/link/localwages/11-3071.00?st=CA",
+          "note": "State OEWS annual payroll wages. Coverage and assignment differ from a specific offer."
+        },
+        {
+          "label": "O*NET NY wage display for 11-3071.00 (BLS May 2025)",
+          "href": "https://www.onetonline.org/link/localwages/11-3071.00?st=NY",
+          "note": "State OEWS annual payroll wages. Coverage and assignment differ from a specific offer."
+        }
+      ]
+    }
+  ]
+}

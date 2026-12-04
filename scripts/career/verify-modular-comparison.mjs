@@ -48,7 +48,7 @@ function assertUnique(items, label) {
 
 function assertLinks(spec, label) {
   const external = [
-    spec.matrix.hybridRoleNote,
+    typeof spec.matrix.hybridRoleNote === "string" ? null : spec.matrix.hybridRoleNote,
     ...spec.payAndCerts.certs.flatMap(({ officialLinks }) => officialLinks ?? []),
     ...spec.desktopExercise.publicLinks,
     ...spec.sourceGroups.flatMap(({ links }) => links),
@@ -87,10 +87,13 @@ function fingerprints(spec, key) {
 }
 
 function assertNoLeaks(content, spec, flags, label) {
+  const core = JSON.stringify(pruneModularComparisonSpec(spec, flags));
   for (const key of pluginKeys) {
     if (flags[key]) continue;
     for (const marker of fingerprints(spec, key)) {
-      assert(!content.includes(marker), `${label}: disabled ${key} leaked ${marker}`);
+      if (!core.includes(marker)) {
+        assert(!content.includes(marker), `${label}: disabled ${key} leaked ${marker}`);
+      }
     }
   }
 }

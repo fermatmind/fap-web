@@ -1,0 +1,624 @@
+{
+  "pairId": "audio-and-video-technicians-vs-music-directors-and-composers",
+  "locale": "en",
+  "title": "Audio and Video Technicians vs. Music Directors and Composers: Who Gets the Concert Ready to Record?",
+  "shortTitle": "Audio and Video Technicians vs. Music Directors and Composers",
+  "description": "Compare the U.S. careers behind a concert recording, from AV routing and show calls to conducting, composing, education, rights and pay.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Imagine the singers coming in one beat apart during a concert rehearsal. Now imagine the singing sounds great in the room and never reaches the video recorder. One person has to fix a musical entrance, and another has to verify that the performance actually reaches the recording. The AV technician builds and checks that path from stage to audience, remote viewers and recording destinations. A music director develops and leads the performance, while a composer delivers the music or a revision that performers or editors can use. Putting all three on the same stage helps explain the teamwork. Your choice depends on whether you'd rather make the transmission reliable, lead people to a better performance or create music to meet a brief.",
+    "roleA": {
+      "badgeTitle": "AV technician",
+      "riasecLabel": "Holland RCA",
+      "aliases": "AV technician, audiovisual technician, media technician",
+      "keywords": "Dante Controller, cue sheet, confidence monitor, signal flow"
+    },
+    "roleB": {
+      "badgeTitle": "Music director or composer",
+      "riasecLabel": "Holland AES",
+      "aliases": "Music director, conductor, choral director, composer",
+      "keywords": "Conductor score, digital audio workstation, rehearsal, stems"
+    },
+    "interviewBoundaryTitle": "Find the deliverable you would own",
+    "interviewBoundaryQuestions": [
+      "Who does the room, stream and recorder check, and whose call is it if one destination fails?",
+      "For the music role, does the contract ask me to direct rehearsals, deliver original music, prepare parts or cover several of those jobs?"
+    ],
+    "riasecBoundaryNote": "Holland letters describe activity interests. A love of music can support any of the jobs here. It doesn't establish whether you can route signal under time pressure, lead a rehearsal or deliver revisions to a client."
+  },
+  "topology": {
+    "title": "The run of show follows two clocks",
+    "summary": "Technical cues determine when a channel, picture or capture is ready. Musical cues tell people when and how to play. The production has to synchronize both, especially when a changed rehearsal count-in moves the first event the crew expects to record.",
+    "ariaLabel": "Technical and musical delivery loops at one concert recording",
+    "leftZoneTitle": "AV production",
+    "centerZoneTitle": "Accepted cue and tested destinations",
+    "rightZoneTitle": "Music preparation",
+    "leftSteps": [
+      {
+        "title": "Read the destinations",
+        "detail": "Mark which signals are needed in the room, on the stream and in the recording. Build a list with an owner for each check."
+      },
+      {
+        "title": "Check the rehearsal path",
+        "detail": "Use the cue sheet and a confidence monitor to verify what each receiving point gets. A clean stage sound can coexist with a missing record feed."
+      },
+      {
+        "title": "Hand over the recording",
+        "detail": "Document the take, missing material and destination check. Send the approved package to the producer or requested editor."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Define the music task",
+        "detail": "A conductor score gives the director a musical reference. A commission begins with the cue length, intended use, revision rounds and deliverables a client expects."
+      },
+      {
+        "title": "Prepare performers or files",
+        "detail": "Set down rehearsal priorities or revise the written score and parts. A media composer may use a digital audio workstation to make a mock-up and export stems under the production brief."
+      },
+      {
+        "title": "Check the musical outcome",
+        "detail": "Confirm an entrance or balance against the musical intent, or deliver music for producer acceptance. Update the recording crew when timing or instrumentation changes."
+      }
+    ],
+    "upperBridge": {
+      "title": "Technician to director",
+      "line1": "Share destination checks, take numbers and any recording constraints.",
+      "line2": "Give the director the earliest time a new take can be captured."
+    },
+    "lowerBridge": {
+      "title": "Director to technician",
+      "line1": "Share the accepted count-in, entrance and cue identifier.",
+      "line2": "If a composer revision changes timing or players, update the cue sheet before the take."
+    }
+  },
+  "matrix": {
+    "title": "From setup work to final music",
+    "summary": "The technical and musical paths offer different responsibilities even when a single person covers several of them. Read the contract to decide which skill the employer will hire for and which artifacts you'll be able to carry forward.",
+    "roleAColumn": "AV technician",
+    "roleBColumn": "Music director or composer",
+    "expandButtonLabel": "Show 3 more rows: training and first portfolio, mobility and overlapping titles, low-growth first assignment",
+    "collapseButtonLabel": "Hide 3 comparison rows",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "Core deliverables",
+        "roleA": "A verified signal path, cue-by-cue AV coverage and media files identified by take and destination. Check that people who never entered the room can use what you hand them.",
+        "roleB": "A director may deliver a prepared ensemble and an approved performance under the production plan. A composer may deliver a score, cue or audio parts against a brief. Treat these as two assignments even if one job combines them.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Employer and contract cycle",
+        "roleA": "Campuses and civic institutions can staff rooms and studios over a calendar year. Event crews may get defined calls tied to load-in and the production schedule. Touring and institutional jobs make different demands on availability.",
+        "roleB": "An educational role can follow academic terms and performance dates. An orchestra or ensemble can contract by a season or concert. A commissioned cue can follow production milestones and a limited number of revisions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Tools and materials",
+        "roleA": "Use Dante Controller to review channels and routes where the venue uses Dante. A cue sheet, source inventory, confidence monitor and playback review expose where the room, stream and capture diverge.",
+        "roleB": "A director uses a conductor score, marked parts and rehearsal notes to coach timing and balance. A composer may use notation software, a digital audio workstation and stems to give a producer editable music with clear version labels.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Working conditions and costs",
+        "roleA": "Physical setup, frequent resets and evening strikes can extend the day beyond the performance. If the venue brings in separate installers or stagehands, the lifting and duty pattern may be different. Ask who covers tear-down.",
+        "roleB": "A rehearsal may be scheduled around performers’ availability, including an evening call when the contract provides for it. Composition can involve long isolated revisions plus difficult feedback. Check whether preparation time is paid or priced into the fee.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Decision and approval",
+        "roleA": "The technician reports verified delivery and gaps. The show or production lead owns the release decision where assigned, and rights review still belongs to its designated owner.",
+        "roleB": "The director can accept a performance within a delegated role. The person who commissioned a work may accept the files. Ownership, permission to record and clearance to publish can involve different rights and people.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "Training and first portfolio",
+        "roleA": "A job may accept production experience or a technical education route. Show what you checked end to end, including documentation that would let a colleague recover a feed or find a recording.",
+        "roleB": "Directing can call for conducting and rehearsal evidence. Composition samples should tell a reviewer what brief you answered and what you delivered. A faculty post may request graduate training and teaching alongside performing experience.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Mobility and overlapping titles",
+        "roleA": "Media jobs can move from room support into larger venue production or recorded programming. A position with a production title might add camera and editing responsibilities. Ask which deliverable drives evaluation.",
+        "roleB": "A director can move among ensembles, education and staged productions. A composer can move among commissions, games or media while learning a new brief and rights structure. A blended post may give each task a different budget.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "Low-growth first assignment",
+        "roleA": "Only hauling and resetting equipment offers a different route from owning a microphone and recorder check. Try to see how an entry-level worker's verification is reviewed.",
+        "roleB": "Only scheduling rehearsals, organizing files or reformatting sheet music can keep you away from the core work. Look for supervised rehearsal decisions or feedback on submitted music instead.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A new count-in before the filmed take",
+    "summary": "A campus ensemble is making a filmed performance for an archive. The director changes how the singers will enter, and the crew has a video preview but no confirmation at the record channel. In this simulated production, two different approvals have to reach the producer before the next take counts.",
+    "triggerLabel": "The deadline: ",
+    "triggerBody": "The videographer is ready to roll. The music director has approved an extra count-in before the first entrance. The recorder’s cue sheet still shows the previous version and the record destination awaits a check.",
+    "triggerCaveat": "The rehearsal and go decisions below are assigned for this production. Real productions should use the rundown, role delegations and rights clearances in their own agreement.",
+    "recoveryAcceptanceTitle": "Get the updated cue and destination receipt into one log",
+    "recoveryAcceptanceCriteria": "Attach the director's approved count-in to the current take ID. Have the authorized technician check the designated record and remote destinations, then show the producer a labeled check result before accepting the next take as final. Record the approved performance and media file separately so a changed file doesn't erase the artistic decision.",
+    "defenseLayerNote": "Performance acceptance, technical acceptance and permission to distribute a recording are separate items. Good sound at rehearsal answers only part of the handoff.",
+    "rows": [
+      {
+        "stage": "Rehearsal decision",
+        "roleLabel": "Music director",
+        "tone": "roleB",
+        "verifiedFacts": "The director has accepted the new count-in and ensemble entrance. The current cue sheet still carries the old count-in.",
+        "openGaps": "The accepted timing does not show whether the recorder received the full entrance. A music performer or director may hear a very different signal from the playback editor.",
+        "actionAndApproval": "Send the approved cue to the run-of-show owner for a cue sheet update. Verify that the sheet matches the take ID before the authorized technician checks the record destination. The producer decides whether a pickup is needed if playback is missing the first entrance."
+      },
+      {
+        "stage": "Destination verification",
+        "roleLabel": "AV technician",
+        "tone": "roleA",
+        "verifiedFacts": "The confidence monitor proves the preview it is attached to. The crew must verify the actual recorder and stream as separate destinations.",
+        "openGaps": "A preview gives no independent proof that the designated recorder captured the take. File naming still needs to reflect the new cue.",
+        "actionAndApproval": "An authorized technician documents the check against the revised cue. The producer gives the go decision and accepts the package under the stated production plan."
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "Price the event call, the rehearsal and the revision",
+    "summary": "Before signing, find out what the headline fee buys. A campus staff job, an event call and a score commission use different compensation arrangements even if they take place in the same hall.",
+    "salaryHeading": "National compensation and time to first paid work",
+    "salaryBody": "The music occupations' combined median exceeds AV's, but AV's 75th percentile sits above that combined median. These two detailed wage rows are comparable as employee distributions. The combined row supplies no separate national wage for composition versus music direction. In particular, it does not describe a self-employed composer's gross invoices or royalties. May 2025 U.S. Bureau of Labor Statistics OEWS figures, in annual U.S. dollars at the 10th, 25th, 50th, 75th and 90th percentiles, are $37,990, $46,390, $58,100, $77,560, $100,650 for audio and video technicians (SOC 27-4011) and $39,880, $53,110, $73,710, $104,090, $165,760 for music directors and composers, a combined occupation (SOC 27-2041). California medians are $64,620 and $93,090 in that order. New York medians are $67,600 and $82,930. These statewide figures are same-period samples across covered employers. OEWS measures straight-time gross wages of covered wage and salary employees. It excludes overtime premiums, employer benefit costs and self-employment.\n\nTechnical staff may be paid salary or by the call, with possible minimum hours, setup time and covered overtime. A music director may be paid through a salary, seasonal appointment, rehearsal rate or concert agreement. A composer may quote for a deliverable and revisions, with rights and any contingent revenue billed or negotiated separately. The contract should state which work is included and how an added rehearsal or new edit affects pay. An hourly employee and an independent freelancer need separate cost models before comparing totals.\n\nIf the AV route offers paid technical shifts while you study, put those wages next to net tuition, commuting and equipment. If the music route requires a degree and private instruction, list grants, loans and lessons separately, then estimate paid conducting or composing time. At year five, compare accumulated cash after school, loan interest and equipment, alongside the rehearsals or independent jobs you could realistically have completed. For same-city, same-level offers, compare total annual paid time, guaranteed work and cancellation terms before putting fringe benefits and rights revenue on separate lines.",
+    "certs": [
+      {
+        "name": "Public AV and music hiring examples",
+        "officialScope": "Washington Media Technician Senior describes audio and video support. A California State University faculty example asks for graduate music preparation and conducting experience.",
+        "workplaceBoundary": "Those examples describe particular public employers, and the faculty post combines directing with teaching. Neither requirement can be extended to every commercial event or music commission.",
+        "verificationTips": "Look for the faculty or civil-service minimums and the actual duty list. Keep the desired skills and work samples separate from formal eligibility.",
+        "officialLinks": [
+          {
+            "label": "Washington OFM Media Technician Senior",
+            "href": "https://ofm.wa.gov/hr-policies/compensation-job-classes/job-classes-salaries/listing/specifications/1330/",
+            "note": "Classification definition and typical duties."
+          },
+          {
+            "label": "CSU Chico Director of Bands faculty posting",
+            "href": "https://csucareers.calstate.edu/en-us/job/562777/assistant-professor-position-director-of-bands-department-of-music-theatre-and-dance",
+            "note": "Minimum qualifications and combined conducting and teaching duties."
+          }
+        ]
+      },
+      {
+        "name": "Copyright and delivery",
+        "officialScope": "The U.S. Copyright Office distinguishes the musical composition and sound recording as separate works.",
+        "workplaceBoundary": "The music director's approval or the AV staff's delivery does not itself grant distribution rights. Contracts and the actual source determine clearance and ownership.",
+        "verificationTips": "Identify who handles the composition, recording and any additional rights questions before a public distribution decision.",
+        "officialLinks": [
+          {
+            "label": "U.S. Copyright Office musical compositions and sound recordings",
+            "href": "https://www.copyright.gov/register/pa-sr.html",
+            "note": "Separate works and registration distinction."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "The questions worth writing into the deal",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid call start and end",
+        "question": "Does the quote include setup, rehearsal, meal breaks, strike and any late pickup?"
+      },
+      {
+        "label": "Music revision threshold",
+        "question": "How many revised parts, cues or rehearsals does the fee cover and when is an additional quote issued?"
+      },
+      {
+        "label": "Release and ownership",
+        "question": "Which deliverables must be editable, who accepts them, and which rights or usage are included in writing?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Choose by the work you can repeat",
+    "summary": "Test one skill on paper and one job condition in an actual vacancy. Don't use a good rehearsal or a favorite piece to answer either question by itself.",
+    "skillsHeading": "Capabilities to demonstrate",
+    "conditionsHeading": "Conditions to ask about",
+    "crossTrackNote": "A strong musical portfolio and willingness to work an unpredictable schedule are separate traits. The same applies to a confident technician who needs fixed hours.",
+    "offlinePrintHint": "Save the answer to each interview question beside the vacancy or commission brief.",
+    "skillsOptions": [
+      {
+        "id": "skills-1",
+        "track": "roleA",
+        "label": "Create a destination checklist",
+        "summary": "Count every destination named in a brief. Write a distinct test for hearing and seeing the right source at each destination.",
+        "interviewQuestions": [
+          "Who verifies checks before the crew is told to roll?"
+        ]
+      },
+      {
+        "id": "skills-2",
+        "track": "roleA",
+        "label": "Communicate a missed cue",
+        "summary": "Use a versioned cue ID to explain the discrepancy and say what the crew needs to verify again.",
+        "interviewQuestions": [
+          "How does the site handle a change for staff who cannot hear the conductor?"
+        ]
+      },
+      {
+        "id": "skills-3",
+        "track": "roleB",
+        "label": "Make a rehearsal change usable",
+        "summary": "Mark which entrance changed and explain the decision to both performers and crew.",
+        "interviewQuestions": [
+          "Will I lead any of the rehearsals at this grade?"
+        ]
+      },
+      {
+        "id": "skills-4",
+        "track": "roleB",
+        "label": "Hand over a score or cue",
+        "summary": "Inventory the files, note the selected version and state what the client can inspect without special tools.",
+        "interviewQuestions": [
+          "Does the commissioning producer send a written deliverable checklist?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "conditions-1",
+        "track": "roleA",
+        "label": "Setup and shutdown windows",
+        "summary": "The offer may pay for the show without naming how much time setup and strike require. Those hours can change the real value of the call.",
+        "interviewQuestions": [
+          "Which crew owns load-in and how much setup time was scheduled on the last event?"
+        ]
+      },
+      {
+        "id": "conditions-2",
+        "track": "roleB",
+        "label": "Rehearsal scheduling",
+        "summary": "Test whether the offer gives you control of rehearsal timing or expects evening availability around other performers' schedules.",
+        "interviewQuestions": [
+          "Who can move a rehearsal and how far ahead is the schedule confirmed?"
+        ]
+      },
+      {
+        "id": "conditions-3",
+        "track": "roleB",
+        "label": "Exposure to revisions",
+        "summary": "A director can get conflicting notes. A composer can be asked to recut a cue. Decide how much uncertainty and feedback you want in the engagement.",
+        "interviewQuestions": [
+          "What review schedule and revision limit were used on the last project?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who accepts the work and how will that decision be documented?"
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes to catch an ensemble entrance",
+    "summary": "Pick one track and work on paper. The archived printed score and routing documentation are real. The time marks, cue and responsibilities are simulation material. There is no music to play or equipment to configure.",
+    "publicLinksHeading": "Public originals: ",
+    "publicLinks": [
+      {
+        "label": "Audinate Dante Controller capability guide",
+        "href": "https://dev.audinate.com/GA/dante-controller/userguide/webhelp/content/about_dante_controller.htm",
+        "note": "Routing, monitoring and presets."
+      }
+    ],
+    "showPublicLinkNotes": false,
+    "collapseAnswersInitially": true,
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "The Library of Congress identifies the selected score as Sousa’s The Stars and Stripes Forever: Song, 1898. Use that catalog information from this card. The rehearsal count-in comes from the director’s cue, so there is no need to open the score. A campus producer has already cleared its internal rehearsal use for the simulation only. Cue C7 is scheduled for 19:10 local time, with the director's new count-in before the first entrance. The old cue sheet still has the short count-in. The room and camera preview are confirmed. The record bus has no logged playback check. The director accepts the musical cue. The AV lead accepts technical evidence from the assigned technician. The producer decides whether the take is ready for the archive.",
+    "taskA": {
+      "title": "Prepare the recording call",
+      "instruction": "Write a short AV handoff. Name C7 and the time, say what is confirmed and what remains unchecked, and explain which technical evidence the producer needs."
+    },
+    "taskB": {
+      "title": "Prepare the music call",
+      "instruction": "Write a short rehearsal handoff. Name C7 and the time, state which count-in belongs to the selected score and cue version, and say how musical and technical acceptance reach the producer."
+    },
+    "rubricTitle": "Four checks for each track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Choose one track and meet both common checks plus the checks for your selected track.",
+    "rubricItems": [
+      "Common: Use C7 and 19:10 local time and leave archive acceptance with the producer.",
+      "Common: Retain the absent recorder playback check and avoid claiming the distribution rights are settled.",
+      "Track A: Distinguish verified room and preview from recorder playback.",
+      "Track A: Send the recorder check evidence through the AV lead.",
+      "Track B: Specify the director's new count-in and have the cue sheet updated.",
+      "Track B: Name the selected edition and assign musical cue acceptance to the director."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "For C7 at 19:10 local time, the room and camera preview are confirmed and the recorder still needs a logged playback check. The assigned technician checks the capture against the revised cue and submits evidence to the AV lead. Take those results and the director's cue decision to the producer, who owns archive acceptance. The simulation provides rehearsal use only, so do not treat a successful capture as permission for distribution.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "At C7, 19:10 local time, use the 1898 song edition listed by the Library of Congress and update the cue sheet to the director's new count-in. The director accepts that musical cue for the performance. The producer still needs the AV lead's accepted record playback evidence before deciding about the archive take. The recording check is unlogged, and the rehearsal clearance in the card leaves distribution rights open."
+  },
+  "tools": {
+    "title": "Decide what to do before the next rehearsal",
+    "summary": "Use the profile links to compare the work more broadly. If a specific question remains, choose a tool for that question.",
+    "cards": [
+      {
+        "id": "holland-60",
+        "badge": "Interest",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland 60",
+        "description": "Explore where practical setup, creative work and sustained coordination fit within your interests.",
+        "purposeHint": "Use it first if you know the event world appeals to you and haven't chosen a role.",
+        "ctaLabel": "Take the interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-94",
+        "badge": "Work style",
+        "meta": "Career exploration",
+        "tone": "accent",
+        "title": "Career Test 94",
+        "description": "Consider job conditions independently from the type of production you've seen.",
+        "purposeHint": "Use the result to ask about late calls, rehearsal authority or feedback.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "roleA",
+        "title": "Compare two careers",
+        "description": "Compare a third production, media or arts career to the role you're leaning toward.",
+        "purposeHint": "Set up a pair with a title you see in two recent vacancy descriptions.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan next steps",
+        "meta": "Career exploration",
+        "tone": "roleB",
+        "title": "Career interest worksheet",
+        "description": "Write down a rehearsal or AV portfolio step and a question about the contract.",
+        "purposeHint": "Use it to record which deliverable and pay terms you need to see on paper.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Review the AV and music career profiles",
+    "profileLinks": [
+      {
+        "label": "Audio and Video Technicians career profile",
+        "href": "/en/career/jobs/audio-and-video-technicians"
+      },
+      {
+        "label": "Music Directors and Composers career profile",
+        "href": "/en/career/jobs/music-directors-and-composers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "Does a music director have to write the music?",
+      "answer": "No. A director can lead an ensemble performing someone else's work. A composer can deliver written or recorded musical material without directing the players. A small project can assign both tasks to the same person, but the deliverables require different evidence. A director can point to rehearsal decisions, while a composer can show what a cue or score does against a brief."
+    },
+    {
+      "id": "faq-2",
+      "question": "Does a higher project fee make the music or AV route more lucrative?",
+      "answer": "Only after you know the paid work it covers. Separate AV call minimums, extra hours and any guarantee from music rehearsal, preparation and revision fees. For progression, check whether the employer grades an AV lead on independent show responsibilities and a music hire on rehearsal leadership or approved commissions. Be wary of entry work that supplies no route from cable handling to verified cues, or file prep to music decisions. Put both deals in the same city and level, convert them to effective paid time, and pull travel, cancellation and rights out as separate values."
+    },
+    {
+      "id": "faq-3",
+      "question": "Can I work in both areas on the same production?",
+      "answer": "Yes, if the producer defines both and the schedule gives you time to do them safely. Ask how the work is reviewed when a technical fault arises at the same moment as a musical change. Separate responsibility for the music decision, the capture check and authorizing a release."
+    },
+    {
+      "id": "faq-4",
+      "question": "What can tools automate in 2026?",
+      "answer": "Routing software can save and recall defined configurations. Music tools can play back notated material, track versions and export stems. A cue still needs communication, performance judgment and a receipt at its real destinations. Preset recall or a clean mock-up leaves the acceptance decision and recording permissions with the people responsible for them."
+    },
+    {
+      "id": "faq-5",
+      "question": "Do I need a formal degree to get started?",
+      "answer": "Start from the exact employer. A faculty search may demand graduate music training and a conducting record. Event and media work can weigh demonstrated equipment and production experience. A first composition commission can turn on an example that answers the brief and an agreement covering revisions. Use the requirements in your target vacancies before financing school."
+    },
+    {
+      "id": "faq-6",
+      "question": "What evidence should I bring to an interview?",
+      "answer": "Bring one artifact with a visible decision rather than a stack of polished outputs. For AV, show a route map and destination checks you owned. For directing, show how a marked rehearsal plan changed a performance. For composition, show an approved cue or score excerpt you are permitted to share, along with the brief and any revisions."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work-sources",
+      "title": "Work, qualifications and practice materials",
+      "links": [
+        {
+          "label": "Audinate Dante Controller capability guide",
+          "href": "https://dev.audinate.com/GA/dante-controller/userguide/webhelp/content/about_dante_controller.htm",
+          "note": "Routing, monitoring and presets."
+        },
+        {
+          "label": "Library of Congress 1898 Sousa song edition",
+          "href": "https://tile.loc.gov/storage-services/public/music/musihas-100010482/musihas-100010482.pdf#page=1",
+          "note": "Library of Congress six-page scan, LCCN 2016560088, 1898 song edition. The desk card includes the catalog identity for readers who cannot open the scan."
+        },
+        {
+          "label": "U.S. Copyright Office musical compositions and sound recordings",
+          "href": "https://www.copyright.gov/register/pa-sr.html",
+          "note": "Separate works and registration distinction."
+        },
+        {
+          "label": "Washington OFM Media Technician Senior",
+          "href": "https://ofm.wa.gov/hr-policies/compensation-job-classes/job-classes-salaries/listing/specifications/1330/",
+          "note": "Classification definition and typical duties."
+        },
+        {
+          "label": "CSU Chico Director of Bands faculty posting",
+          "href": "https://csucareers.calstate.edu/en-us/job/562777/assistant-professor-position-director-of-bands-department-of-music-theatre-and-dance",
+          "note": "Minimum qualifications and combined conducting and teaching duties."
+        },
+        {
+          "label": "BLS Broadcast, Sound and Video Technicians Handbook",
+          "href": "https://www.bls.gov/ooh/media-and-communication/broadcast-and-sound-engineering-technicians.htm",
+          "note": "Technical duties and education."
+        },
+        {
+          "label": "BLS Music Directors and Composers Handbook",
+          "href": "https://www.bls.gov/ooh/entertainment-and-sports/music-directors-and-composers.htm",
+          "note": "Conducting, composing, education and work schedules."
+        },
+        {
+          "label": "OSHA occupational noise exposure standard",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.95",
+          "note": "Employer occupational exposure responsibilities."
+        },
+        {
+          "label": "Library of Congress John Philip Sousa collection",
+          "href": "https://findingaids.loc.gov/repositories/15/resources/1015",
+          "note": "Archival scores, parts and box-level discovery."
+        },
+        {
+          "label": "U.S. Copyright Office resources for musicians",
+          "href": "https://www.copyright.gov/engage/musicians/",
+          "note": "Practical federal copyright overview."
+        }
+      ]
+    },
+    {
+      "id": "wage-sources",
+      "title": "Occupation and compensation data",
+      "links": [
+        {
+          "label": "U.S. Department of Labor O*NET: Audio and Video Technicians",
+          "href": "https://www.onetonline.org/link/summary/27-4011.00",
+          "note": "Reported job duties, titles and work context."
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Audio and Video Technicians, national",
+          "href": "https://www.onetonline.org/link/localwages/27-4011.00",
+          "note": "United States row, annual wage percentiles. See salary section for scope."
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Audio and Video Technicians, CA",
+          "href": "https://www.onetonline.org/link/localwages/27-4011.00?st=CA",
+          "note": "Annual wages or Hourly wages table > California; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Audio and Video Technicians, NY",
+          "href": "https://www.onetonline.org/link/localwages/27-4011.00?st=NY",
+          "note": "Annual wages or Hourly wages table > New York; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "U.S. Department of Labor O*NET: Music Directors and Composers",
+          "href": "https://www.onetonline.org/link/summary/27-2041.00",
+          "note": "Reported job duties, titles and work context."
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Music Directors and Composers, national",
+          "href": "https://www.onetonline.org/link/localwages/27-2041.00",
+          "note": "United States row, annual wage percentiles. See salary section for scope."
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Music Directors and Composers, CA",
+          "href": "https://www.onetonline.org/link/localwages/27-2041.00?st=CA",
+          "note": "Annual wages or Hourly wages table > California; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Music Directors and Composers, NY",
+          "href": "https://www.onetonline.org/link/localwages/27-2041.00?st=NY",
+          "note": "Annual wages or Hourly wages table > New York; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Wage components, worker coverage and annual calculation."
+        },
+        {
+          "label": "BLS guide to wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Published percentile definitions."
+        },
+        {
+          "label": "Federal Student Aid: evaluating financial aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net cost and grant versus loan comparisons."
+        },
+        {
+          "label": "Federal overtime statute, 29 U.S.C. 207",
+          "href": "https://uscode.house.gov/us/usc/119-120/t29/s207/",
+          "note": "Federal regular-rate and overtime framework for covered workers."
+        },
+        {
+          "label": "BLS May 2025 wage release archive",
+          "href": "https://www.bls.gov/news.release/archives/ocwage_05152026.pdf",
+          "note": "National survey release and selected detailed occupation rows."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Four small artifacts for your first portfolio",
+    "summary": "Build from openly readable AV documentation and the Library of Congress catalog or public score pages. Use your own markings and notes, and keep private performances and recordings outside the portfolio.",
+    "tracks": [
+      {
+        "id": "weeks_a",
+        "title": "AV production artifacts",
+        "badge": "AV technician",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the routing concepts in Dante Controller documentation to mark source, transport and destination on a printed map for a public lecture. A reviewer should find a separate acceptance check for room, remote audience and archive."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draft a two-page show rundown from a public institutional concert program. Mark the checks, ownership and time dependencies. Have a second reader flag any transition whose destination has no check."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Produce a receipt template for handover of video and recorder files, including timestamps and asset versions. Demonstrate it on a publicly available short recording with distinguishable segments."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Audit a public event media plan for archive usability. Submit a file-naming and evidence plan that lets another editor locate a precise segment and trace its rights status without needing your original notes."
+          }
+        ]
+      },
+      {
+        "id": "weeks_b",
+        "title": "Music preparation artifacts",
+        "badge": "Music director or composer",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Choose a publicly readable score and create a rehearsal plan with marked entrances and two contrasting priorities. List the score edition and use landmarks a reviewer can find on the page."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Using a Library of Congress program or collection item, plan a short concert set and justify the order in one page. Include the instrumentation the program would require and identify unresolved substitutions."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use an openly accessible timed clip as a private cue-spotting exercise. Write a brief for a proposed cue with entry, exit, mood and deliverables. Allow one specific revision request and make its impact visible."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a conductor or composition delivery packet with a program note, revision memo and identified score and parts. Have a reader find the latest packet, describe what needs approval and tell you what is missing."
+          }
+        ]
+      }
+    ]
+  }
+}

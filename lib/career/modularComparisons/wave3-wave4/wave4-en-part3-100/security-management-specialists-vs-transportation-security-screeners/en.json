@@ -1,0 +1,596 @@
+{
+  "pairId": "security-management-specialists-vs-transportation-security-screeners",
+  "locale": "en",
+  "title": "Security Management Specialists vs. Transportation Security Screeners: Assessment or Passenger-Facing Work?",
+  "description": "Compare security program assessments with transportation screening, including daily work, pay evidence, entry requirements, and a paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A traveler asks for help communicating a disability-related need at an airport. One role works directly with the traveler and the screening team; the other may step back to assess whether the organization's security program or public information needs improvement. Transportation security screeners perform assigned screening work and communicate with the public. Security management specialists assess physical security, review programs or systems, and prepare recommendations or carry out other duties within their assigned authority. Choose the first if a structured, public-facing shift appeals to you; explore the second if you prefer investigating a broader problem and following recommendations through review.",
+    "roleA": {
+      "badgeTitle": "Security Management Specialist",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Reported titles include Physical Security Specialist, Security Advisor, and Security Consultant.",
+      "keywords": "Physical security assessment, security audit, access control, CCTV, recommendations"
+    },
+    "roleB": {
+      "badgeTitle": "Transportation Security Screener",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Reported titles include Transportation Security Officer and Security Screener.",
+      "keywords": "Transportation Security Officer, screening checkpoint, passenger communication, team handoff"
+    },
+    "interviewBoundaryTitle": "Two questions that expose the difference",
+    "interviewBoundaryQuestions": [
+      "For the specialist role, which assessments or recommendations would I prepare, and who reviews, approves, and implements them?",
+      "For the screener role, what does the initial selection and training process involve, and how are shifts and team handoffs organized?"
+    ],
+    "riasecBoundaryNote": "Holland labels describe interests, not skills, eligibility, security clearance, or the likelihood of being hired. The screener's separate interest code is CR; C-R-E here shows the first three dimensions in the site's interest vector."
+  },
+  "topology": {
+    "title": "Two routes through the same security setting",
+    "summary": "Both occupations can contribute to public safety, but they answer different questions and produce different work. The steps below describe work patterns, not a universal organizational chart.",
+    "ariaLabel": "Security management assessment and transportation screening shown as two three-step routes with separate handoffs",
+    "leftZoneTitle": "Specialist: assess and improve",
+    "leftSteps": [
+      {
+        "title": "Define the issue",
+        "detail": "Identify the authorized scope of a physical security assessment and gather information relevant to the organization, its facilities, and the question under review. A workplace may limit what a specialist can inspect or share."
+      },
+      {
+        "title": "Review evidence",
+        "detail": "Compare documented conditions with the standards or procedures the organization has authorized for that review. Record what is known, what remains uncertain, and which finding requires further review."
+      },
+      {
+        "title": "Recommend and follow up",
+        "detail": "Prepare a finding or recommendation, identify its intended recipient, and track the outcome within the job's remit. Submitting an assessment does not automatically make the specialist its approver."
+      }
+    ],
+    "centerZoneTitle": "A shared setting, distinct authority",
+    "upperBridge": {
+      "title": "Information can move upward",
+      "line1": "A frontline worker can report an administrative or passenger-support issue to the designated lead.",
+      "line2": "An authorized reviewer can consider relevant records when assessing a broader process."
+    },
+    "lowerBridge": {
+      "title": "Approval remains separate",
+      "line1": "A designated manager decides whether to approve a proposed administrative change in the example.",
+      "line2": "The assigned owner checks that the approved change was actually completed."
+    },
+    "rightZoneTitle": "Screener: work with the team",
+    "rightSteps": [
+      {
+        "title": "Prepare for the shift",
+        "detail": "Report to the assigned team, maintain required training, and work within the employer's role and procedures. A job announcement and the employer's training define actual requirements."
+      },
+      {
+        "title": "Perform assigned work",
+        "detail": "Carry out screening duties with the authorized equipment and team. The work involves attention, communication, and direct contact with travelers as well as following employer instructions."
+      },
+      {
+        "title": "Communicate and refer",
+        "detail": "Give a clear account of a question or concern to the appropriate lead. Follow the organization's instructions rather than making a promise or decision outside the role's authority."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What changes when you change roles?",
+    "summary": "The first five rows show the work and its practical demands. Expand the remaining three for entry, advancement, and the question to take to an interview.",
+    "roleAColumn": "Security management specialist",
+    "roleBColumn": "Transportation security screener",
+    "expandButtonLabel": "Show 3 more rows: entry, progression and questions",
+    "collapseButtonLabel": "Hide 3 rows: entry, progression and questions",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Main work and output",
+        "roleA": "An assessment, audit finding, security-system recommendation, or documented follow-up can be the output. O*NET also identifies reviewing designs and procedures. What an individual actually signs or approves depends on the job.",
+        "roleB": "The work is assigned screening of passengers, baggage, or cargo, supported by communication with travelers and colleagues. The output is completed assigned work and an appropriate handoff when a question needs another person's attention.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Setting and employer",
+        "roleA": "A specialist can work on an organization's facilities, staff safety, or security processes, including as an adviser. Ask whether the opening serves one organization, multiple clients, or particular facilities, and who owns the final decision.",
+        "roleB": "A transportation screener works in a transportation security setting. A federal Transportation Security Officer position is one route; its vacancy and TSA hiring process define the specific position, rather than every job sharing the same title.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "A security audit may involve authorized assessment records, procedures, drawings, and review of systems such as access control or CCTV. The relevant skill is connecting a documented observation to an appropriately bounded recommendation.",
+        "roleB": "Screeners work with authorized screening equipment and team communication tools. Public-facing materials can include a TSA disability notification card and information about TSA Cares or a Passenger Support Specialist. Training on actual equipment belongs to the employer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Judgment and approval",
+        "roleA": "The specialist may assess, document, design, recommend, or follow up. A position can give additional authority, but an O*NET task list does not establish who approves a particular change at a particular employer.",
+        "roleB": "The screener works within assigned procedures and refers issues through the team's actual chain of responsibility. The ability to recognize and communicate an issue is different from authority to change an organization's program.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and trade-offs",
+        "roleA": "A review can involve document work, meetings, inspections, or coordination across stakeholders. The friction may be incomplete evidence, conflicting requests, or waiting for a decision. Ask about site travel, on-call expectations, and how much of the job is assessment versus administration.",
+        "roleB": "The work combines direct public contact with physical activity and attention to an assigned task. An airport position may require shifts outside a standard weekday schedule. Ask about standing, shift bidding, weekends, holidays, and the time allowed for training and breaks.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and training",
+        "roleA": "Related experience, education, and technical background depend on the vacancy. A clear assessment sample can show reasoning, but it does not replace an employer's experience requirement or a license required for a separate regulated activity.",
+        "roleB": "For TSA security roles, the agency lists examples such as U.S. citizenship, age 18 or older, education or equivalent credentials, and a background investigation. The actual announcement controls the selection requirements and accepted qualifications.",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "Progression and transfer",
+        "roleA": "A specialist can seek broader assessments, deeper technical knowledge, project coordination, or management responsibilities where the employer offers them. Greater responsibility should be established by the position, not inferred from a title.",
+        "roleB": "A screener can document experience in communication, consistency, and team coordination when applying for another role. Moving into program assessment requires evidence of the additional research, analysis, and documentation that the target job asks for.",
+        "defaultVisible": false
+      },
+      {
+        "id": "questions",
+        "dimension": "What to ask before accepting",
+        "roleA": "Ask for a sanitized example of a deliverable: what evidence goes into it, who reviews it, and whether a new hire can follow a recommendation through to a documented outcome.",
+        "roleB": "Ask how the employer schedules initial training, assigns shifts, supports new staff, and handles a passenger request that the employee cannot resolve alone. Ask about the location and minimum guaranteed hours.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One simulated passenger-information sheet",
+    "summary": "A specialist finding and a screener’s communication converge on one public-information correction.",
+    "triggerLabel": "Situation: ",
+    "triggerBody": "In a simulated airport training exercise, a specialist reviews a public passenger-information sheet and finds that it mentions TSA Cares but omits the Passenger Support Specialist. The specialist shares the finding with a screener, who is asked to check whether the proposed wording clearly identifies the public assistance resource. The document, staff and permissions are invented.",
+    "triggerCaveat": "The public TSA card identifies the resource; it does not establish this invented omission, airport process or any approval. No screening procedures, traveler information or actual contact are involved.",
+    "rows": [
+      {
+        "stage": "Assessment finding",
+        "roleLabel": "Security management specialist",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated sheet names TSA Cares but does not name the Passenger Support Specialist.",
+        "openGaps": "The omission is invented; no effect on a real traveler is established.",
+        "actionAndApproval": "The simulated specialist documents the omitted public resource and sends the proposed text and its source to the screener for a plain-language review. The simulated program manager decides whether to approve the wording."
+      },
+      {
+        "stage": "Frontline communication review",
+        "roleLabel": "Transportation security screener",
+        "tone": "roleB",
+        "verifiedFacts": "The same simulated sheet and proposed wording are received by the screener.",
+        "openGaps": "The wording is not approved or published.",
+        "actionAndApproval": "The simulated screener comments on clarity and returns the same sheet to the manager. If approved, a designated simulated editor can update it; the paper review does not alter actual screening."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What counts as completion?",
+    "recoveryAcceptanceCriteria": "The simulated editor records the manager’s approval, updates the same sheet and compares it with the approved wording. The handoff closes only when both resource names are present in the simulated sheet; it neither confirms assistance for a real traveler nor changes a screening procedure.",
+    "defenseLayerNote": "The TSA card is a public source; the sheet, findings, review and authorization are simulated."
+  },
+  "payAndCerts": {
+    "title": "Pay, hiring requirements, and licenses",
+    "summary": "A national wage table is a starting point for understanding a labor market. It is not an offer, and the specialist's available table covers a broader occupational group.",
+    "salaryHeading": "Read the wage distributions before comparing offers",
+    "salaryBody": "In May 2025 U.S. OEWS data, transportation security screeners had annual wages at the 10th, 25th, 50th, 75th, and 90th percentiles of $44,700, $57,050, $66,770, $72,820, and $78,350. For security management specialists, O*NET points to the broader Business Operations Specialists, All Other group, whose corresponding figures were $47,880, $62,640, $83,050, $114,010, and $150,010. The screener group's 90th percentile exceeds the broad group's 25th percentile, but the broad group is not a specialist-only distribution. Do not subtract its median from the screener median and call the result a pay gap between these two occupations. OEWS reports straight-time gross wages for covered employees, excluding overtime premiums, shift differentials, and employer benefit costs.\n\nA specialist offer may be stated as a salary or an hourly rate, with any bonus or other compensation determined by the employer. A screener offer may include a stated base rate and compensation tied to the actual schedule or job conditions; the written offer determines what is guaranteed. For either role, examine how responsibility, experience, training, and any relevant credential enter the employer's grade or pay decision. A professional designation or broader responsibility does not establish an individual earnings ceiling.\n\nPut competing offers on the same annual footing: guaranteed paid hours multiplied by the stated base rate, separately listed premiums that the schedule actually supports, employee benefit costs, commute, training expenses, and unpaid time. If one route requires a degree or additional training, compare net tuition after confirmed aid and borrowing with paid time on the other route. Estimate your own five-year cash flow using actual offers and costs; national percentile data cannot supply a personal result.",
+    "certs": [
+      {
+        "name": "TSA Transportation Security Officer hiring",
+        "officialScope": "TSA's federal hiring guidance lists example security-position requirements including U.S. citizenship, minimum age, education or an equivalent certificate, background investigation, and testing. Requirements vary by position.",
+        "workplaceBoundary": "A state private-security business license is not a substitute for federal selection and employer training. The vacancy announcement defines the requirements for the particular TSO position.",
+        "verificationTips": "Read the complete announcement, including eligibility, evaluations, location, schedule, pay, and training conditions.",
+        "officialLinks": [
+          {
+            "label": "TSA federal hiring process",
+            "href": "https://jobs.tsa.gov/federal-hiring-process",
+            "note": "Hiring examples and instructions; the individual position announcement remains decisive."
+          }
+        ]
+      },
+      {
+        "name": "California Private Patrol Operator and Qualified Manager",
+        "officialScope": "California BSIS regulates the Private Patrol Operator business license and the separate Qualified Manager qualification for the regulated private patrol business.",
+        "workplaceBoundary": "This is a regulated business and management arrangement, not a blanket individual license for every person whose job title includes security management. A company and its qualified manager have distinct roles.",
+        "verificationTips": "If the target work involves a private patrol business, read the current BSIS application and verify the company and manager requirements for that arrangement.",
+        "officialLinks": [
+          {
+            "label": "California BSIS application information",
+            "href": "https://www.bsis.ca.gov/forms_pubs/ppo_app.pdf",
+            "note": "Application packet for the private patrol operator and qualified manager."
+          }
+        ]
+      },
+      {
+        "name": "New York guard registration and agency licensing",
+        "officialScope": "New York describes a business licensing framework for specified security employers and a separate security guard registration system, with stated exemptions.",
+        "workplaceBoundary": "The Department of State lists an exemption for a guard otherwise regulated by the federal government for registration and training while performing those duties. Do not assume that this exception covers every private contractor or every security job.",
+        "verificationTips": "Check the actual employer, activity, registration status, and exemption with the New York Department of State before relying on an individual situation.",
+        "officialLinks": [
+          {
+            "label": "New York security guard FAQ",
+            "href": "https://dos.ny.gov/frequently-asked-questions-security-guard",
+            "note": "Registration questions and listed exemptions."
+          },
+          {
+            "label": "New York security guard employer checklist",
+            "href": "https://dos.ny.gov/security-guard-employer-checklist",
+            "note": "Examples of business licensing responsibilities."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Make the offer comparable",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Guaranteed income",
+        "question": "What are the base rate, guaranteed hours, and first review date? Are schedule-related payments guaranteed or contingent on actually working those hours?"
+      },
+      {
+        "label": "Responsibility",
+        "question": "Which decisions and deliverables determine this position's grade, and what must a new employee demonstrate before taking on a broader assignment?"
+      },
+      {
+        "label": "Learning value",
+        "question": "Will I be able to see an assessment through review and follow-up, or receive supported training and feedback in the frontline role?"
+      },
+      {
+        "label": "Actual costs",
+        "question": "Which training, travel, uniform, credential, benefit, and commuting costs would I pay, and which are covered under the written offer?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two safe, paper-only work samples",
+    "summary": "Choose a track and use public occupation descriptions and the TSA notification card. All examples should be invented, contain no personal information, and avoid operational security details. These samples show how you organize and communicate information; they do not certify screening or professional readiness.",
+    "tracks": [
+      {
+        "id": "specialist",
+        "title": "Track A: assessment and follow-up",
+        "badge": "Program review",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create a one-page role map from the public O*NET specialist profile. Name three distinct tasks, one possible deliverable for each, and the person whose approval you would need to identify in a real assignment. Check that the map separates a recommendation from approval."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a simulated training-record audit: staff A completed a required course on March 2, staff B has no completion date, and staff C completed it on March 4. Produce a three-row register of recorded evidence, missing information and owner to ask. Completion: flag B as undocumented rather than untrained, and do not use real staff data."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a simulated responsibility matrix for a simulated policy revision: manager approves, editor updates the text, and records clerk verifies the version. Completion: assign each role its distinct action, mark the proposal pending until approved, and include no physical-security detail."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare an invented assessment follow-up: an approved policy revision is dated April 1, but the supplied document index still lists March 1. Completion: show both dates, flag the controlling version unknown and request a records review without claiming the revision was implemented."
+          }
+        ]
+      },
+      {
+        "id": "screener",
+        "title": "Track B: public communication and handoff",
+        "badge": "Passenger support",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the public TSA notification card and create a one-page resource map. Identify TSA Cares, the Passenger Support Specialist, and the purpose of a notification card in your own words. Mark any point you cannot establish from the card as unknown."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Prepare a plain-language comparison of two simulated public signs: A says “Ask for assistance here”; B says “Inquire at the designated service point.” Completion: rewrite B using short familiar words, preserve its direction to request help, and mark the rewrite as a proposal needing review. No traveler interaction is required."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a simulated shift-time calculation: a shift runs 8:00 a.m. to 4:30 p.m. and includes a 30-minute unpaid meal. Completion: show 8.5 elapsed hours and 8 paid hours under this invented assumption; do not infer a real employer schedule, staffing plan or labor-law entitlement."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a public-resource fact card from page 2 of the TSA notification card at https://www.tsa.gov/sites/default/files/disability_notification_card_508.pdf#page=2. Completion: name TSA Cares and the Passenger Support Specialist, record the card’s 72-hour advance-call wording and its supervisory-officer alternative, and identify the card as a source rather than a guarantee of present availability."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Use these lists independently. A skill can be learned; an unacceptable schedule or environment can still make a role a poor fit. Neither list calculates a career score.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "evidence",
+        "label": "Evidence and documentation",
+        "summary": "Can you distinguish a documented observation from an assumption and explain what would verify a recommendation?",
+        "interviewQuestions": [
+          "Could you describe a sanitized example of a finding and how it is reviewed?"
+        ]
+      },
+      {
+        "id": "public-communication",
+        "label": "Calm public communication",
+        "summary": "Can you acknowledge a request, state what you know, and refer a question without making promises outside your authority?",
+        "interviewQuestions": [
+          "How are new employees supported when a passenger needs assistance?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Clear team handoffs",
+        "summary": "Can you identify the next owner and communicate what is still unconfirmed rather than leaving a vague note?",
+        "interviewQuestions": [
+          "What information does the receiving team need for an effective handoff?"
+        ]
+      },
+      {
+        "id": "review",
+        "label": "Review and follow-through",
+        "summary": "Can you track a proposed change through review and check whether the approved version was completed?",
+        "interviewQuestions": [
+          "Who approves recommendations, and how does the person who raised an issue learn the outcome?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check separately",
+    "conditionsOptions": [
+      {
+        "id": "schedule",
+        "label": "Shift timing",
+        "summary": "Consider early, late, weekend, or holiday shifts where the opening requires them. A suitable skill set does not make an unworkable schedule manageable.",
+        "interviewQuestions": [
+          "How are shifts assigned, and how much advance notice does a new employee receive?"
+        ]
+      },
+      {
+        "id": "physical",
+        "label": "Physical and public-facing work",
+        "summary": "Ask about standing, movement, public contact, and support during a shift. Assess your own needs against the actual job description and available accommodation process.",
+        "interviewQuestions": [
+          "What are the position's physical requirements and how are breaks scheduled?"
+        ]
+      },
+      {
+        "id": "coordination",
+        "label": "Coordination and review",
+        "summary": "A specialist may need to work through several reviewers before a recommendation is accepted. Decide whether you enjoy the follow-up as well as identifying the problem.",
+        "interviewQuestions": [
+          "How much of this position is field assessment, writing, coordination, and follow-up?"
+        ]
+      },
+      {
+        "id": "entry-cost",
+        "label": "Training time and cost",
+        "summary": "Compare actual eligibility, education, experience, training pay, and personal costs. An attractive eventual salary does not pay today's tuition or living expenses.",
+        "interviewQuestions": [
+          "Is initial training paid, where does it take place, and which expenses are reimbursed?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would a successful new employee produce or demonstrate in the first three months?",
+      "Who reviews the work, and what support is available when a question is outside the employee's authority?"
+    ],
+    "crossTrackNote": "A positive answer in the skills list does not cancel an unsuitable working condition. Review both lists separately and use the differences to choose a practical next step.",
+    "offlinePrintHint": "Record your answers and questions locally or print them before an interview; avoid including private passenger or employer information."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute paper exercise",
+    "summary": "Choose either track. Use the public notification card for the names of passenger-support resources and the complete simulated facts below for your answer. No airport visit, account, screening equipment, or operational procedure is needed.",
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "TSA disability notification card",
+        "href": "https://www.tsa.gov/sites/default/files/disability_notification_card_508.pdf#page=2",
+        "note": "PDF page 2 names TSA Cares and the Passenger Support Specialist; the example people, sheets and permissions are simulated."
+      }
+    ],
+    "factSummaryHeading": "Exercise facts: ",
+    "factSummary": "A traveler says: “I have a disability-related need and would like assistance.” No diagnosis has been given, and a Passenger Support Specialist has not yet been confirmed. In this exercise, the shift lead coordinates assistance requests. An authorized review also checks three public information sheets: sheet 1 mentions TSA Cares and the specialist; sheet 2 mentions TSA Cares but omits the specialist; sheet 3 mentions both. The program manager approves changes to the sheets, and an authorized editor makes approved changes.",
+    "taskA": {
+      "title": "Track A: write a review finding",
+      "instruction": "Count the sheets that omit the specialist. Recommend a limited administrative correction, name the approver and editor, and state how to verify completion. Do not claim the traveler's request caused the omission or that a change is already approved."
+    },
+    "taskB": {
+      "title": "Track B: communicate the request",
+      "instruction": "Write one respectful sentence to the traveler and a short handoff to the shift lead. Identify the request and what is unconfirmed. Do not request a diagnosis or promise an assistance arrangement that has not been confirmed."
+    },
+    "rubricTitle": "Check both common items and your track",
+    "rubricPassRule": "Meet both common checks and both checks for the selected track.",
+    "rubricItems": [
+      "Both: identify the assistance request without inventing a diagnosis.",
+      "Both: distinguish the confirmed request from the unconfirmed availability of a specialist.",
+      "Track A: identify that one of the three sheets omits the specialist and recommend a correction.",
+      "Track A: name the manager's approval, the editor's action, and a check against approved wording.",
+      "Track B: respond respectfully without promising a specialist is already available.",
+      "Track B: hand the request and the unconfirmed status to the designated shift lead."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "One of the three sheets omits the Passenger Support Specialist. I would recommend adding that public assistance option to sheet 2. The traveler requested assistance, but a specialist has not yet been confirmed, and no diagnosis is needed in this review. The program manager should review the proposal. If approved, the authorized editor can update the sheet. I would compare the revised wording with the approved version before recording the administrative correction as complete.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "To the traveler: “Thank you for telling me. I can let our shift lead know that you would like assistance.” To the lead: “A traveler has requested help communicating a disability-related need; a Passenger Support Specialist has not yet been confirmed.” I would not ask for a diagnosis or say that the specialist is already available. In this exercise, the lead coordinates the request and communicates the next step under the workplace process."
+  },
+  "tools": {
+    "title": "Choose one useful next step",
+    "summary": "Start with the question you have now. You do not need to take two assessments in sequence.",
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Security Management Specialists",
+        "href": "/en/career/jobs/security-management-specialists"
+      },
+      {
+        "label": "Transportation Security Screeners",
+        "href": "/en/career/jobs/transportation-security-screeners"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work conditions and preferences.",
+        "purposeHint": "Use when schedule and work structure matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore a different career comparison.",
+        "purposeHint": "Use when another occupation interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Save questions for an employer.",
+        "purposeHint": "Use before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "entry",
+      "question": "Can I enter transportation screening without experience as a security specialist?",
+      "answer": "Possibly: assess the particular screening vacancy rather than assuming specialist experience is required. TSA publishes example security hiring requirements and says that individual position requirements vary. Read the full announcement for the accepted education or experience, eligibility, evaluations, and training. A person's ability to communicate and follow procedures can be relevant, but it does not replace the stated selection requirements."
+    },
+    {
+      "id": "transition",
+      "question": "Can a transportation screener move into security management?",
+      "answer": "Yes, a move is possible when the person meets the target position's requirements. A screener can describe experience in public communication, teamwork, and following documented procedures, then demonstrate the assessment, analytical writing, or technical knowledge requested by a specialist opening. A paper portfolio can help explain your reasoning; it is not a professional license, an actual security assessment, or a guarantee of a job."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare pay and advancement?",
+      "answer": "Compare guaranteed base compensation and the real schedule first, then value benefits and any contingent premiums separately. A specialist offer may be salaried or hourly; a screening offer can also depend on scheduled hours and shift-related compensation. Ask how the employer evaluates job grade, assessment responsibility, relevant experience, and training when setting pay. Avoid a role that promises development but offers no access to meaningful review or supported training. For two offers in the same city, calculate annual guaranteed hours, base pay, employee benefit costs, commute, and training expenses on the same basis. The specialist's published OEWS proxy is a broad occupational group, so it cannot establish the pay gap between these two specific jobs."
+    },
+    {
+      "id": "license",
+      "question": "Do both jobs require a state security license?",
+      "answer": "No single state license can be assumed for both. A federal TSA position follows the requirements in its federal announcement and hiring process. California has a Private Patrol Operator business and Qualified Manager framework for covered private patrol activity; New York separately addresses security businesses and guard registration, including listed exemptions. Determine the employer, the actual activity, and the relevant jurisdiction before deciding which requirement applies."
+    },
+    {
+      "id": "automation",
+      "question": "What can software or AI help with in these jobs in 2026?",
+      "answer": "Microsoft describes Copilot in Excel features for summarizing workbook data and identifying trends and formulas. An employer-approved tool could assist with permitted, non-sensitive information; a person must verify source records and outputs. It cannot approve a security decision or replace employer training. Do not upload private traveler or restricted workplace data to an unapproved tool."
+    },
+    {
+      "id": "median-proxy",
+      "question": "Can I compare the national median wages directly?",
+      "answer": "The May 2025 screener median is $66,770. The $83,050 figure covers the broader Business Operations Specialists, All Other group, not security management specialists alone. It cannot establish a two-occupation wage gap or predict an individual offer."
+    },
+    {
+      "id": "wage-overlap",
+      "question": "Do the wage distributions overlap?",
+      "answer": "The screener 90th percentile, $78,350, exceeds the broad group’s 25th percentile, $62,640. The groups are different populations and the specialist proxy is broad, so overlapping figures do not rank actual individuals or jobs."
+    },
+    {
+      "id": "five-year",
+      "question": "How can training affect five-year cash flow?",
+      "answer": "Illustration only: four study years costing $10,000 net each followed by a $102,000 work year yield $62,000 before taxes and living costs. Five $40,000 paid-work years less $2,000 fees yield $198,000. The $136,000 difference depends entirely on invented assumptions; separately track borrowing, payments and remaining debt."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupation descriptions",
+      "links": [
+        {
+          "label": "O*NET: Security Management Specialists",
+          "href": "https://www.onetonline.org/link/details/13-1199.07",
+          "note": "Occupation 13-1199.07; 2026 profile and task descriptions."
+        },
+        {
+          "label": "O*NET: Transportation Security Screeners",
+          "href": "https://www.onetonline.org/link/summary/33-9093.00",
+          "note": "Occupation 33-9093.00; 2026 occupation profile."
+        },
+        {
+          "label": "Microsoft Copilot in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel",
+          "note": "Vendor workflow description; check employer approval and verify outputs."
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "U.S. wage evidence",
+      "links": [
+        {
+          "label": "O*NET: Transportation Security Screeners wages",
+          "href": "https://www.onetonline.org/link/localwages/33-9093.00",
+          "note": "National May 2025 OEWS wage percentiles for 33-9093."
+        },
+        {
+          "label": "O*NET: Security Management Specialists wage proxy",
+          "href": "https://www.onetonline.org/link/localwages/13-1199.07?st=RI",
+          "note": "National figures shown on this page are for the broader 13-1199 group, not the specialist alone."
+        },
+        {
+          "label": "BLS: May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Coverage and straight-time wage inclusions and exclusions."
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "title": "Hiring, licensing, and public assistance",
+      "links": [
+        {
+          "label": "TSA federal hiring process",
+          "href": "https://jobs.tsa.gov/federal-hiring-process",
+          "note": "Examples of requirements; check the specific vacancy."
+        },
+        {
+          "label": "California BSIS private patrol application",
+          "href": "https://www.bsis.ca.gov/forms_pubs/ppo_app.pdf",
+          "note": "Private patrol operator and qualified manager information."
+        },
+        {
+          "label": "New York security guard FAQ",
+          "href": "https://dos.ny.gov/frequently-asked-questions-security-guard",
+          "note": "Registration, employment, and listed exemptions."
+        },
+        {
+          "label": "New York security guard employer checklist",
+          "href": "https://dos.ny.gov/security-guard-employer-checklist",
+          "note": "Examples of employer and agency licensing requirements."
+        },
+        {
+          "label": "TSA disability notification card",
+          "href": "https://www.tsa.gov/sites/default/files/disability_notification_card_508.pdf#page=2",
+          "note": "PDF page 2 names public assistance resources; paper exercises use simulated facts."
+        }
+      ]
+    }
+  ]
+}

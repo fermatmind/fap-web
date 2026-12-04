@@ -1,0 +1,584 @@
+{
+  "pairId": "blockchain-engineers-vs-information-security-engineers",
+  "locale": "zh-TW",
+  "title": "區塊鏈工程師 vs 資安工程師：新版看起來做完了，誰能說證據夠了",
+  "shortTitle": "區塊鏈工程師 vs 資安工程師",
+  "description": "比較臺灣區塊鏈與資安工程的交付。從版本對照、風險驗收和核決分工，判斷自己想負責哪一步。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "產品說新版已備妥，但參考帳還是舊版；資安追蹤表也有一列欠複核。想把鏈上事件和產品狀態接回同一版，可選區塊鏈工程。想長期管理影響範圍、改善證據和關閉條件，可看資安工程。面談先問哪一種證據由你交，哪一個角色決定發布。",
+    "roleA": {
+      "badgeTitle": "區塊鏈工程師",
+      "riasecLabel": "何倫 CIR",
+      "aliases": "區塊鏈開發工程師、區塊鏈系統工程師",
+      "keywords": "狀態對照、異動記錄、發布交接"
+    },
+    "roleB": {
+      "badgeTitle": "資安工程師",
+      "riasecLabel": "何倫 CIR",
+      "aliases": "資訊安全工程師、防禦與維運工程師",
+      "keywords": "保護範圍、改善證據、審查"
+    },
+    "interviewBoundaryTitle": "確認工作平均一週交哪些文件",
+    "interviewBoundaryQuestions": [
+      "工程師是否需接帳務差異和發布窗口？",
+      "值勤之外，資安職能參與驗收標準設定嗎？"
+    ],
+    "riasecBoundaryNote": "兩職何倫前三是事務、研究、實作，適合拿來選想試的工作內容。正式職務的授權、技能和資格依雇主確認。"
+  },
+  "topology": {
+    "title": "先把變更接回版本，再核風險是否能收掉",
+    "summary": "產品版本與資安驗收各有一份紀錄。兩者都要明列範圍、日期及下一手，方便在同一張發布單核實仍待決的事項。",
+    "ariaLabel": "左版本及狀態對照，右風險與驗收，中間交換證據。",
+    "leftZoneTitle": "把狀態和發布版本接好",
+    "leftSteps": [
+      {
+        "title": "認清使用的版本",
+        "detail": "參考帳、產品資料和鏈上事件摘要各附所屬時間、來源及產品版次。"
+      },
+      {
+        "title": "逐筆看差異",
+        "detail": "同版才作對照，未更新的資料列回原產製者，說明哪項待覆核。"
+      },
+      {
+        "title": "整理發布條件",
+        "detail": "將可以交件和仍欠資料的列分開，排核決人和原文件維護人。"
+      }
+    ],
+    "centerZoneTitle": "交同版證據及待決事項",
+    "upperBridge": {
+      "title": "工程交資安",
+      "line1": "變更單和適用範圍",
+      "line2": "哪列可能延後發布"
+    },
+    "lowerBridge": {
+      "title": "資安回工程",
+      "line1": "改善證據及缺件",
+      "line2": "給可查紀錄與回覆人"
+    },
+    "rightZoneTitle": "讓改善與複核有跡可循",
+    "rightSteps": [
+      {
+        "title": "查影響範圍",
+        "detail": "照已核的服務和版本看證據；不在範圍的事項留缺口和通知人。"
+      },
+      {
+        "title": "查驗收紀錄",
+        "detail": "核看的是哪一個版本、有否署名，與工單的改善狀態能否對上。"
+      },
+      {
+        "title": "交未完成一覽",
+        "detail": "寫完成、待補、例外建議。風險責任人與發布核決人各自依規則處理。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列比較產品交件和防禦責任",
+    "summary": "預設五列看交付、合作、工具、代價及權責，展開其餘 2 列看學歷及工作後續。",
+    "roleAColumn": "區塊鏈工程師",
+    "roleBColumn": "資安工程師",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合學歷與工作後續",
+    "rows": [
+      {
+        "id": "acceptance",
+        "dimension": "要負責的交付",
+        "roleA": "交產品版本、鏈上事件摘要與內部參考帳的對照、變更單和未決清單。先讓接班人知道版本如何影響狀態，哪一筆需要帳務角色認定。",
+        "roleB": "交資安保護範圍、風險單、改善追蹤和核准後的驗收紀錄。若只有舊版證據，要說清楚原先驗收涵蓋什麼，以及新版尚欠什麼。",
+        "defaultVisible": true
+      },
+      {
+        "id": "intake",
+        "dimension": "實際會和誰協作",
+        "roleA": "區塊鏈應用可能和產品、財會、維運、資訊系統與外部合作方共用一套狀態字典。工程師解釋輸入與結果，不替帳務人員核對法律或幣款責任。",
+        "roleB": "資安工程師可和服務、維運、採購及機構資安窗口共同追蹤改善。當服務負責人和資安意見不同，列兩種影響，交核決者判斷何時運行。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tool",
+        "dimension": "常用工具與欄位",
+        "roleA": "Git 版本歷程、事件摘要索引和表格三件可互相連結。為每條異動保留版本、批次或狀態識別，把預定交付和已確認責任拆在兩欄。",
+        "roleB": "使用組織核准的工單系統、資產清冊及查核證據台帳。驗收單標版號、紀錄日期、資料可見權限與相關窗口；無權存取的資料不放進紙面作業。",
+        "defaultVisible": true
+      },
+      {
+        "id": "day",
+        "dimension": "時間代價與勸退點",
+        "roleA": "產品與外部系統同時改版時，差異可能重回一整串舊單。版本窗口會擠壓其他開發時間。先問遇到帳務或合作方未回覆，哪位主管能延後發布或安排代理。",
+        "roleB": "要追未回覆的證據、協調修補後驗收與補正紀錄。事件值勤和維護時段可能打斷深度工作。問輪值是否雙人、核決窗口下班後是否有代理。",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "實際能簽什麼",
+        "roleA": "工程師確認變更內容、已知影響與證據範圍，交產品或變更核決者決定發不發布。涉及客戶權益、帳務或合規，留正式權責人覆核。",
+        "roleB": "資安工程師可據證據寫已查、缺證、或需依規範走例外。若屬組織正式通報、接受有待改善的風險或改發布，須由有權者依程序處理。",
+        "defaultVisible": true
+      },
+      {
+        "id": "qual",
+        "dimension": "學歷初篩與作品",
+        "roleA": "臺灣集中保管結算所招募資深區塊鏈開發的公告要求碩士以上及兩年相關開發經驗。先看職級，作品拿狀態對照和一份可追的變更單。",
+        "roleB": "中華電信某資訊安全與智慧監控公告分學士及碩士類組，列學歷科系、證照替代條件和經歷。可展示一頁查核待辦，把證據、權限與核決拆開。",
+        "defaultVisible": false
+      },
+      {
+        "id": "role",
+        "dimension": "交件後如何持續",
+        "roleA": "發布完成還需維護狀態和異動供應鏈，過往變更也可能需要補檔。面談問能否與產品、業務一起改定義，以及接手後有哪些追蹤責任。",
+        "roleB": "改善列要有關閉條件和剩餘風險，後續回頭看版本、驗收及通報紀錄。想做防禦方案或治理，要核工作是在設計、維運還是在追外部交付。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "發布會議前看見舊版參考帳和缺署名的資安查核",
+    "summary": "情境模擬。變更二版、發布目標第三版。先對產品狀態，再核資安驗收。所有資料皆為虛擬代碼，不碰外部服務。",
+    "triggerLabel": "發布文件放上桌：",
+    "triggerBody": "A1 兩份資料為第三版，A2 只有第二版參考帳。B1 有第三版已複核紀錄；B2 有第三版改善通知，但複核人未簽。",
+    "triggerCaveat": "題內只審文件。發布負責人核，變更承辦記錄。沒有正式發布授權。",
+    "rows": [
+      {
+        "stage": "區塊鏈產品對照",
+        "roleLabel": "區塊鏈工程師",
+        "tone": "roleA",
+        "verifiedFacts": "A1 有可追的同版事件及參考帳。",
+        "openGaps": "A2 需要第三版參考帳，仍未知實際差異。",
+        "actionAndApproval": "回給帳務對口補當期對照再提。"
+      },
+      {
+        "stage": "資安驗收證據",
+        "roleLabel": "資安工程師",
+        "tone": "roleB",
+        "verifiedFacts": "B1 有同版且已複核的證據。",
+        "openGaps": "B2 只有改善通知，不能判已驗收。",
+        "actionAndApproval": "請資安複核人確認並附在原工單，不把待辦關閉。"
+      },
+      {
+        "stage": "發布會議前核定",
+        "roleLabel": "資安工程師",
+        "tone": "roleB",
+        "verifiedFacts": "可以交出兩張清單並指出缺口。",
+        "openGaps": "發布決策未作。",
+        "actionAndApproval": "發布負責人核定交件，承辦記錄待追人、日期及後續安排。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "下一手知道能交清單以及還不能做什麼",
+    "recoveryAcceptanceCriteria": "可從紀錄指回 A1、A2、B1、B2 各自版本和條件。兩份清單有待補負責人、有權核決者、以及未獲發布授權。",
+    "defenseLayerNote": "工單改善通知、資安驗收、產品發布分開記時間。同名而不同版的文件不混用。"
+  },
+  "payAndCerts": {
+    "title": "待遇看僱用型態，資格查實際業務和條件",
+    "summary": "技術服務、產品公司和金融業的聘書不一定包含相同薪酬。先核職缺承擔的是產品發布還是防禦責任。",
+    "salaryHeading": "臺灣官方薪調兩個寬群位置",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本表 3，資訊及通訊專業人員（含系統分析、程式設計、資料庫及網路專業人員），114 年 7 月底在職全時受僱員工的 7 月平均經常性薪資為新臺幣 75,442 元；表 12 出版影音及資通訊業總計同列 80,088 元。均未分列區塊鏈與資安工程師，行業總計也涵蓋其他職務。調查排除金門、連江、公共行政業，另排除自營作業者、無酬家屬工作者及未領薪雇主等。\n\n區塊鏈產品職可有固定月薪、年終、分紅或約定的股權；先看現金保障與權利條件。資安工程可有固定月薪、值班或職務津貼、績效獎金。委外專案另看簽約主體、驗收及付款節點，請以書面核認有哪些條件需做到。\n\n同城同級用保障月數、固定津貼和有效工時核每份聘書，再看值勤、延後發布、跨時區和浮動獎酬的成本。官方 113 年全年薪資所得採全年均在職的全時受僱員工，與 114 年 7 月底在職樣本不同，別用七月平均數乘十二當全年所得。",
+    "certs": [
+      {
+        "name": "區塊鏈開發招募的學位與經歷",
+        "officialScope": "集保結算所一次資深招募列碩士以上及兩年區塊鏈開發相關經驗，Java 或 Go 證照屬面試加分。",
+        "workplaceBoundary": "面談拿職級相符的工程作品。特定受監理虛擬資產業者的登記義務依其事業而定。",
+        "verificationTips": "查是產品工程、技術審查還是金融機構職務，列真正承擔的責任。",
+        "officialLinks": [
+          {
+            "label": "集保開發職甄選簡章附件",
+            "href": "https://examweb.sfi.org.tw/workshop/DOC/TDCC20241228/%E8%B3%87%E6%B7%B1%E5%8D%80%E5%A1%8A%E9%8F%88%E9%96%8B%E7%99%BC%E4%BA%BA%E5%93%A1.pdf#page=1",
+            "note": "必備與加分條件。"
+          }
+        ]
+      },
+      {
+        "name": "資通安全法律的機構適用範圍",
+        "officialScope": "《資通安全管理法》及分級辦法應以納管機關和機構、資通系統及責任等級各別適用。",
+        "workplaceBoundary": "工程師可以備妥紀錄及技術意見，正式通報、核准與維護責任按適用規定及組織流程。",
+        "verificationTips": "核組織是否納管、職務範圍和證照屬機構要求還是公司自訂。",
+        "officialLinks": [
+          {
+            "label": "資通安全管理法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030297",
+            "note": "法定對象及義務。"
+          },
+          {
+            "label": "資通安全責任等級分級辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030304",
+            "note": "現行規定。"
+          }
+        ]
+      },
+      {
+        "name": "虛擬資產服務業的洗錢防制登記",
+        "officialScope": "金管會有提供虛擬資產服務的事業或人員洗錢防制登記辦法。",
+        "workplaceBoundary": "先依雇主業務辨認適用性。技術職能及產品發布授權不由一張個人證書推定。",
+        "verificationTips": "問雇主是否為適用事業、內部核准由哪個角色處理。",
+        "officialLinks": [
+          {
+            "label": "金管會洗錢防制登記辦法",
+            "href": "https://law.fsc.gov.tw/LawContent.aspx?id=GL004000",
+            "note": "事業和人員提供該服務的登記。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "三個問題帶去比聘書",
+    "interviewChecklistQuestions": [
+      {
+        "label": "收入",
+        "question": "保障年額、浮動獎金及股權的生效條件各是什麼？"
+      },
+      {
+        "label": "工時",
+        "question": "值班、臨時改期和持續維護如何列工時？"
+      },
+      {
+        "label": "權限",
+        "question": "誰簽發布、誰驗收、誰承擔未決風險？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週做出發布對照或防禦驗收包",
+    "summary": "只借臺灣官方文件的角色及欄名，用自訂資料紙上完成，不需帳號或外部紀錄。憑證僅借角色概念，與本題帳務流程無關。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "區塊鏈工程師",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀數位憑證皮夾合作頁中的發行與驗證角色，畫匿名兩方及內部帳務對口，列三方文件及交接。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "同頁讀憑證及發行相關欄，替三筆自訂產品狀態標來源、期間和版次。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀中華電信簡章第16頁的需求、測試與維護三類工作，做紙上變更單及兩種缺件，註明誰回覆。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "讀金管會登記辦法的適用對象欄，在作品附角色責任頁，請同學找出哪些是工程交接、哪些交權責人。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "資安工程師",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀資安署事件通報應變公開頁的工作時序與窗口，畫一張紙上通知人及代理人表。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀 113 年公務機關稽核報告技術面改善與複核段，做兩張匿名改善紀錄，一張已核、一張欠證。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀責任等級分級辦法適用範圍，僅借範圍核對的概念。替自訂清單寫適用和排除、未決權責，不以紙面套法定級別。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "以同一稽核報告的改善追蹤概念做交件摘要，附版本、缺件、已確認與核決欄。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "各帶一項可示範的能力及一個條件",
+    "summary": "分開確認喜歡什麼工作、能證明什麼能力，以及接受怎麼值班與交件。把答案轉成面談問題。",
+    "skillsHeading": "紙上能展示的四種能力",
+    "skillsOptions": [
+      {
+        "id": "version",
+        "track": "roleA",
+        "label": "能對出帳與事件的版本",
+        "summary": "找到不同步的列，留下來源和待補理由。",
+        "interviewQuestions": [
+          "誰能取得最新參考帳？"
+        ]
+      },
+      {
+        "id": "release",
+        "track": "roleA",
+        "label": "能留清楚的發布待辦",
+        "summary": "一份變更單記可否交件、核決及回覆人。",
+        "interviewQuestions": [
+          "誰能因資料未齊延後發布？"
+        ]
+      },
+      {
+        "id": "control",
+        "track": "roleB",
+        "label": "能查防禦驗收紀錄",
+        "summary": "核對版本、日期、複核角色和證據。",
+        "interviewQuestions": [
+          "驗收表會留在哪裡供查？"
+        ]
+      },
+      {
+        "id": "review",
+        "track": "roleB",
+        "label": "能追資安風險案",
+        "summary": "知道何時改派、何時有權關閉。",
+        "interviewQuestions": [
+          "有分級例外時要送哪個角色？"
+        ]
+      }
+    ],
+    "conditionsHeading": "實際工作時段與成本",
+    "conditionsOptions": [
+      {
+        "id": "cross",
+        "track": "roleA",
+        "label": "能等合作方回覆",
+        "summary": "產品進度不一定和對方紀錄同步。",
+        "interviewQuestions": [
+          "有專人追帳務與合作方嗎？"
+        ]
+      },
+      {
+        "id": "shift",
+        "track": "roleB",
+        "label": "能接受分段值勤",
+        "summary": "下班接訊息會影響長段工作與休息。",
+        "interviewQuestions": [
+          "值勤津貼及代理怎麼算？"
+        ]
+      },
+      {
+        "id": "proof",
+        "track": "roleB",
+        "label": "願意花時間追證據",
+        "summary": "複核不是改狀態，需要查來源及允許範圍。",
+        "interviewQuestions": [
+          "證據過期誰主動更新？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請以可公開的文件例子說明最近一次交件有什麼缺口。"
+    ],
+    "crossTrackNote": "角色若兼產品、資安及值勤，先核工時、實際權限及成果考核分類，再算報酬。",
+    "offlinePrintHint": "留一張你做過的交接及兩題關於權責的詢問。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：發布會議前四筆證據誰去補",
+    "summary": "任選一軌，依紙面卡寫已知、缺件及交接。先作答，最後才展開對照。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開的防禦查核依據：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "資安署公務機關資安稽核概況",
+        "href": "https://www-api.moda.gov.tw/File/Get/acs/zh-tw/faLdnutwiqX37q0#page=19",
+        "note": "只借補正追蹤和複核欄，無外部系統操作。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "第二版發布交件清單，本次看產品第三版。A1 的鏈上事件摘要和內部參考帳都有第三版，兩筆狀態一致。A2 事件摘要有第三版，參考帳只有第二版。B1 有第三版、資安人員署名的複核紀錄。B2 有第三版改善通知，但缺署名複核。資料品質規則是 A 的兩份摘要同版才列可對照，B 有同版已署名複核才列已驗收。帳務對口補 A2，資安複核人補 B2。發布負責人先核定交件，變更承辦依核可登錄。正式發布授權尚未給。",
+    "taskA": {
+      "title": "A 軌｜交產品狀態與版次對照",
+      "instruction": "寫可對照及待補的代號、證據與接手人，再明記哪一版清單及核准次序。"
+    },
+    "taskB": {
+      "title": "B 軌｜交資安驗收的缺件表",
+      "instruction": "寫已驗收及待補的代號及原因，指明需要找誰，也寫這份表能讓人走到哪一步。"
+    },
+    "rubricTitle": "每軌四項，交件和正式發布分開",
+    "rubricHeading": "共用兩項和所選軌兩項",
+    "rubricPassRule": "符合四項即可。每項有明確證據或待補責任。",
+    "rubricItems": [
+      "共用：第二版交件清單，正式發布授權尚未給。",
+      "共用：發布負責人核定交件，變更承辦依核可登錄。",
+      "A軌：A1 可對照，兩份狀態文件均是第三版且一致。",
+      "A軌：A2 無第三版參考帳，找帳務對口補。",
+      "B軌：B1 有第三版的已署名複核，列已驗收。",
+      "B軌：B2 只有改善通知，資安複核人需補第三版署名複核。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "第二版交件清單以產品第三版為準。兩筆中，A1 的鏈上事件摘要與內部參考帳皆為第三版，狀態一致，列一筆可對照。A2 只有第二版參考帳，請帳務對口補第三版，同版前的狀態差異仍未知。發布負責人核交件後，由變更承辦登錄。正式發布授權尚未給。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "第二版交件清單的兩筆資安資料，B1 已有第三版及資安人員署名的複核紀錄，列一筆已驗收。B2 只有第三版改善通知，列待驗收，交資安複核人補同版署名。發布負責人先核這份交件，變更承辦再登錄已驗收與缺證。正式發布授權尚未給。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "找喜歡的科技工作",
+        "description": "比較狀態整理、版本追查和風險跨組協調。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核工作方式",
+        "description": "想像發版窗口、專注開發和輪值交班的不同。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "換一組你考慮的職務",
+        "description": "找軟體工程、資安治理或技術產業的工作。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留一頁面談工作表",
+        "description": "寫你可以提供哪份文件，以及想問的核決界線。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "區塊鏈工程師職業檔案",
+        "href": "/zh-TW/career/jobs/blockchain-engineers"
+      },
+      {
+        "label": "資安工程師職業檔案",
+        "href": "/zh-TW/career/jobs/information-security-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "區塊鏈工程和資安工程的最大差異是什麼？",
+      "answer": "在產品團隊，區塊鏈工程關心變更版本、事件狀態、資料解釋與發布。資安工程關心保護範圍、改善追蹤、證據和驗收。兩者都要交案，但留的責任和證據不同。"
+    },
+    {
+      "id": "pay",
+      "question": "想比薪資及升等，應先看哪幾個值？",
+      "answer": "把基本月薪、保證月數、值勤或職務加給及非固定分紅拆開。定級問是否主責發版、合作方交接、資安驗收或輪值。請主管帶你走一次近期發布或驗收：問能否查原始紀錄、提出條件及跟到核決，辨認只轉派工單或抄狀態的職缺。股權績效另看實現條件。同城同級用書面總額、工時與浮動風險算。"
+    },
+    {
+      "id": "degree",
+      "question": "兩職的學位和證照是固定門檻嗎？",
+      "answer": "資深開發簡章可要求碩士與經驗，資安職也有學士類組或相關認證條件。查該次職級及公告。納管機構的配置義務與個人的履歷條件各屬不同問題。"
+    },
+    {
+      "id": "release",
+      "question": "交了改善通知就能核結或發布嗎？",
+      "answer": "改善通知、已複核紀錄與正式核決要分開。缺版次或複核證據需留在清單交有權者確認。產品發版另由組織授權角色決定。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能自動比對哪些資料？",
+      "answer": "可在已允許的材料上協助草擬變更摘要、查欄位未填和整理核對差異。證據是否可用、是否涉及缺權限、風險接受及發布核決仍由有權的人確定。"
+    },
+    {
+      "id": "training",
+      "question": "先試哪一個紙上作品可判斷方向？",
+      "answer": "先用兩版自訂狀態表模擬一則發布交班，或用一頁改善證據追蹤寫未決、補證與風險窗口。只需公開文件和筆，請同學核能否從清單知道下一手。"
+    },
+    {
+      "id": "legal",
+      "question": "做區塊鏈工程一定屬於虛擬資產服務嗎？",
+      "answer": "先看雇主提供的服務以及自己實際的職責。區塊鏈也可用在企業資料和分散式識別應用，金管會登記辦法針對提供適用虛擬資產服務的事業或人員。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "jobs",
+      "title": "臺灣技術職務聘任",
+      "links": [
+        {
+          "label": "集保資深區塊鏈招募資格",
+          "href": "https://examweb.sfi.org.tw/workshop/DOC/TDCC20241228/%E8%B3%87%E6%B7%B1%E5%8D%80%E5%A1%8A%E9%8F%88%E9%96%8B%E7%99%BC%E4%BA%BA%E5%93%A1.pdf#page=1",
+          "note": "學位、年資與加分條件。"
+        },
+        {
+          "label": "中華電信資訊安全與智慧監控甄試",
+          "href": "https://www.cht.com.tw/zh-TW/home/cht/-/media/Web/PDF/Recruit-and-Training/Recruit/2025/114_6.pdf#page=16",
+          "note": "PDF 第16頁。"
+        }
+      ]
+    },
+    {
+      "id": "governance",
+      "title": "臺灣公開治理與交件",
+      "links": [
+        {
+          "label": "數位憑證皮夾合作專區",
+          "href": "https://wallet.gov.tw/zh-tw/Cooperate.html",
+          "note": "技術角色概覽。"
+        },
+        {
+          "label": "資安署事件通報應變",
+          "href": "https://moda.gov.tw/ACS/operations/notification-and-response/656",
+          "note": "通報與應變。"
+        },
+        {
+          "label": "資安署113年度稽核概況",
+          "href": "https://www-api.moda.gov.tw/File/Get/acs/zh-tw/faLdnutwiqX37q0#page=19",
+          "note": "缺證與改善複核。"
+        },
+        {
+          "label": "資安事件通報應變及演練辦法",
+          "href": "https://moda.gov.tw/ACS/laws/regulations/9043",
+          "note": "現行規範。"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "薪酬及適用法規",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查合訂本",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "表3及表12。"
+        },
+        {
+          "label": "資通安全管理法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030297",
+          "note": "法定對象。"
+        },
+        {
+          "label": "資通安全責任等級分級辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030304",
+          "note": "適用範圍。"
+        },
+        {
+          "label": "虛擬資產服務洗錢防制登記",
+          "href": "https://law.fsc.gov.tw/LawContent.aspx?id=GL004000",
+          "note": "按實際服務適用。"
+        }
+      ]
+    }
+  ]
+}

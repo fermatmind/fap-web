@@ -1,0 +1,598 @@
+{
+  "pairId": "derrick-operators-oil-and-gas-vs-roustabouts-oil-and-gas",
+  "locale": "en",
+  "title": "Derrick Operators vs. Roustabouts: Monitor Circulation or Support the Crew?",
+  "shortTitle": "Derrick Operators vs. Roustabouts",
+  "description": "Compare oil and gas derrick operator and roustabout duties, preparation, pay and handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Before a drilling shift, a crew has three paper reports: a guard's location is unknown, a walkway is reportedly obstructed, and two loose bolts have been reported near equipment P-2. A derrick operator's handoff may connect the equipment report to assigned drilling-fluid and circulation responsibilities. A roustabout's handoff may organize the reported access and support issues for the crew. Neither job title lets a paper exercise declare the rig safe or authorize a restart. The question is which type of work you want to learn under an employer's actual procedures.\n\nChoose derrick operations if you want to develop experience with drilling equipment, fluid circulation, measurements and shift handoffs. Consider roustabout work if you prefer varied assigned tasks supporting equipment, materials and a field crew. Both can involve demanding schedules, physical work and exposure to hazards. Titles and duties differ between drilling contractors and field-service employers, so ask what the particular crew does instead of treating one title as a universal job description.\n",
+    "roleA": {
+      "badgeTitle": "Oil and gas derrick operator",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Derrick operator, derrick hand",
+      "keywords": "Circulation, mud pump, equipment, report"
+    },
+    "roleB": {
+      "badgeTitle": "Oil and gas roustabout",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Roustabout, oilfield support worker",
+      "keywords": "Equipment, materials, crew, handoff"
+    },
+    "interviewBoundaryTitle": "Who can approve work?",
+    "interviewBoundaryQuestions": [
+      "Who checks circulation reports and equipment status?",
+      "Who assigns support work and receives a concern?"
+    ],
+    "riasecBoundaryNote": "Three-letter labels order six occupational interest scores; O*NET separately publishes short codes RC for both. Interest is not authorization or a safety qualification."
+  },
+  "topology": {
+    "title": "One report, two handoffs",
+    "summary": "Three simulated reports use OSHA categories but do not establish site conditions.",
+    "ariaLabel": "Circulation and support paths",
+    "leftZoneTitle": "Derrick",
+    "leftSteps": [
+      {
+        "title": "Record",
+        "detail": "Preserve equipment report and ID."
+      },
+      {
+        "title": "Flag",
+        "detail": "Pump and guard status are unknown."
+      },
+      {
+        "title": "Ask",
+        "detail": "Ask the supervisor who will inspect."
+      }
+    ],
+    "centerZoneTitle": "Simulated reports",
+    "upperBridge": {
+      "title": "Three reports",
+      "line1": "Guard G-1 location unknown; walkway partly obstructed.",
+      "line2": "Two loose bolts reported near P-2."
+    },
+    "lowerBridge": {
+      "title": "Boundary",
+      "line1": "Reports are not verified site conditions.",
+      "line2": "No entry, operation or restart is authorized."
+    },
+    "rightZoneTitle": "Roustabout",
+    "rightSteps": [
+      {
+        "title": "Record",
+        "detail": "Preserve walkway and equipment reports."
+      },
+      {
+        "title": "Route",
+        "detail": "Ask whom to notify."
+      },
+      {
+        "title": "Hold",
+        "detail": "Do not move items or declare access safe."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the crew roles",
+    "summary": "Work may overlap on a site; actual duties and authority are employer-specific.",
+    "roleAColumn": "Derrick operator",
+    "roleBColumn": "Roustabout",
+    "expandButtonLabel": "Show 3 more rows: real work cost, entry and boundary",
+    "collapseButtonLabel": "Hide 3 rows: real work cost, entry and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Primary work",
+        "roleA": "Monitor assigned drilling-fluid circulation and equipment; document status.",
+        "roleB": "Support assigned equipment, material and crew tasks.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "What is the assigned system and what remains unknown?",
+        "roleB": "What is the assigned support task and whom should a concern reach?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools and output",
+        "roleA": "Mud pump information, measurements and circulation handoff as assigned.",
+        "roleB": "Hand and power wrenches, tongs, pipes and equipment parts for assigned support tasks.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Quality check",
+        "roleA": "Trace a report to the correct system, time and responsible crew.",
+        "roleB": "Keep item, location and unresolved report clear for the receiving crew.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Employers and cycle",
+        "roleA": "Drilling contractors; drilling and shift handoff cycles.",
+        "roleB": "Drilling contractors or oilfield service crews; assigned tasks and handoffs.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Real work cost",
+        "roleA": "Demanding shifts and attention to equipment, often in hazardous conditions.",
+        "roleB": "Physical handling, changing tasks and demanding outdoor or remote shifts.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Entry and transfer",
+        "roleA": "BLS typical classification: no formal credential, related experience under five years, short-term on-job training.",
+        "roleB": "BLS typical classification: no formal credential or related experience, moderate-term on-job training; learn employer procedures.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "No paper note authorizes operating equipment or a restart.",
+        "roleB": "No paper note authorizes moving equipment or declaring access safe.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A reported guard, walkway and bolts",
+    "summary": "OSHA lists rig-up inspection categories; the three reports below are invented.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "G-1 location is unknown; a walkway is reportedly partly obstructed; two loose bolts are reported near P-2.",
+    "triggerCaveat": "No actual inspection, operation or restart is authorized.",
+    "rows": [
+      {
+        "stage": "Equipment",
+        "roleLabel": "Derrick operator",
+        "tone": "roleA",
+        "verifiedFacts": "The paper case has reports about G-1 and P-2.",
+        "openGaps": "Guard condition, pump state and authorized inspector are unknown.",
+        "actionAndApproval": "Ask an authorized supervisor who will inspect; a paper note cannot approve use or restart."
+      },
+      {
+        "stage": "Support",
+        "roleLabel": "Roustabout",
+        "tone": "roleB",
+        "verifiedFacts": "The case also reports a partly obstructed walkway.",
+        "openGaps": "The actual condition and authorized response are unknown.",
+        "actionAndApproval": "Ask the supervisor how to report or address the concern; do not move anything or declare access safe."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Reports are not clearance",
+    "recoveryAcceptanceCriteria": "Both handoffs preserve relevant reports, distinguish unknowns from inspection and request an authorized supervisor’s direction. Real site decisions follow employer procedures; this exercise authorizes none.",
+    "defenseLayerNote": "Morgan approves the paper exercise and each writer corrects their own note."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and site authority",
+    "summary": "Compare wage rates, actual paid training and assignment-specific requirements.",
+    "salaryHeading": "May 2025 national employee wages",
+    "salaryBody": "May 2025 national OEWS employee wage estimates for derrick operators at the 10th, 25th, 50th, 75th and 90th percentiles were $43,380, $49,880, $58,620, $71,610 and $81,800. For roustabouts the corresponding figures were $36,420, $38,850, $46,960, $58,120 and $64,530. The national medians differ by $11,660, but the roustabout 90th percentile exceeds the derrick operator 25th percentile. Those are different employee populations, not a prediction that an individual will receive a raise by changing jobs. Annualized hourly rates assume 2,080 hours; actual earnings depend on paid hours. OEWS excludes self-employed earnings, overtime pay, shift differentials and employer benefits, while some production bonuses and commissions are included.\n\nPay during training can matter as much as tuition. A field employer may pay a new roustabout during supervised onboarding, and a worker seeking a derrick assignment may need qualifying experience and employer-specific instruction. Other workers may pay for relevant courses or travel before employment. Do not assume a training card guarantees a job, a particular rotation or access to equipment. Ask who pays for training time, transportation, lodging, required protective equipment and any course or assessment. A remote rotation can make the comparison different from a local forty-hour office job.\n\nFor an invented five-year cash-flow example, one person earns $38,000 each year while receiving paid training and working: five years total $190,000 before tax. A second pays $5,000 for a first-year course, earns $25,000 in that year and $42,500 in each of the next four years: $195,000 wages less $5,000 tuition also equals $190,000. Assume no debt, interest, wage growth, benefits or overtime. The arithmetic illustrates timing, not typical outcomes. Compare similar-level written offers in the same area by guaranteed hourly base times paid hours and weeks, or by stated salary; list overtime, rotation, travel, lodging, benefits and course costs separately.",
+    "certs": [
+      {
+        "name": "OSHA Outreach 10- and 30-hour courses",
+        "officialScope": "OSHA describes general hazard-awareness courses and completion cards.",
+        "workplaceBoundary": "The courses are not certifications and do not themselves satisfy training required by specific OSHA standards.",
+        "verificationTips": "Ask the employer which course and additional task-specific training apply.",
+        "officialLinks": [
+          {
+            "label": "OSHA Outreach Training",
+            "href": "https://www.osha.gov/training/outreach"
+          }
+        ]
+      },
+      {
+        "name": "IADC WellSharp",
+        "officialScope": "IADC describes an accreditation program for well-control training with role-specific courses and assessments.",
+        "workplaceBoundary": "Not established as a universal personal license for both job titles or authorization to operate a rig.",
+        "verificationTips": "Check duties, employer acceptance, course level, cost and renewal before enrolling.",
+        "officialLinks": [
+          {
+            "label": "IADC WellSharp",
+            "href": "https://iadc.org/accreditation/wellsharp/"
+          }
+        ]
+      },
+      {
+        "name": "Texas and North Dakota operator rules",
+        "officialScope": "Texas requires an organization report for covered operations; North Dakota describes operator drilling permits.",
+        "workplaceBoundary": "These organization or well obligations do not establish identical personal licenses for both occupations.",
+        "verificationTips": "Verify actual employer, location, site and assigned task.",
+        "officialLinks": [
+          {
+            "label": "Texas Railroad Commission",
+            "href": "https://www.rrc.texas.gov/oil-and-gas/requirements-and-responsibilities/summary-of-requirements/"
+          },
+          {
+            "label": "North Dakota Well Permitting",
+            "href": "https://www.dmr.nd.gov/dmr/oilgas/wellpermitting"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask before joining",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Training",
+        "question": "Which hours and instruction are paid?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who receives an equipment concern and determines next steps?"
+      },
+      {
+        "label": "Rotation",
+        "question": "Which travel and lodging costs does the employer cover?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore crew handoffs on paper",
+    "summary": "Public sources and simulated reports only; no site entry or equipment use.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Derrick operator",
+        "badge": "Circulation",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET derrick-operator tasks. Create a three-row map from a listed task to an equipment-related output and one supervisor question. Accept it when each task is sourced and the question is marked as yours, not an authorized operating instruction. Public source: https://www.onetonline.org/link/details/47-5011.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read OSHA's drilling-ahead description of drilling fluid. Make a labelled paper diagram connecting the mud pump, circulating fluid and a question about who reviews a reading. Accept when the diagram cites the source and supplies no operating settings or corrective procedure. Public source: https://www.osha.gov/etools/oil-and-gas/drilling/drilling-ahead"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read OSHA's drilling-ahead description of mud testing. Create a simulated two-shift paper log with fields for sample time, reported density, reported viscosity and an unknown measurement. Accept when each row distinguishes a reported value from a verified reading and asks an authorized crew member about the gap; do not calculate operating limits or test fluid. Public source: https://www.osha.gov/etools/oil-and-gas/drilling/drilling-ahead"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read O*NET's derrick-operator tasks on pump monitoring and derrick inspection. Create a paper shift worksheet with separate inspection, vibration and fluid-property fields, plus one question for an authorized reviewer. Accept when every field is tied to a listed task, its status is blank or simulated, and no operating limit or field action is supplied. Public source: https://www.onetonline.org/link/details/47-5011.00"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Roustabout",
+        "badge": "Support",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET roustabout tasks. Create a separate three-row map of materials, equipment support and crew handoff, with one employer question for each. Accept when each row identifies a listed task and does not grant field authority. Public source: https://www.onetonline.org/link/details/47-5071.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read OSHA's transportation overview. Draw a paper flow map showing its four stated equipment-transport operations: loading, securing, transport and unloading. Add one employer question about who coordinates the support handoff. Accept when all four stages match the source and the question is labelled yours; do not move equipment or visit a site. Public source: https://www.osha.gov/etools/oil-and-gas/transportation"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read O*NET's roustabout task list. Create an illustrated paper inventory linking hand or power wrenches and tongs to the listed pipe-work task, and a crane to the separate listed load-guidance task. Accept when both task rows match the source and each has a question about employer-specific training; do not use equipment or write operating instructions. Public source: https://www.onetonline.org/link/details/47-5071.00"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read OSHA's oil and gas safety-and-health program discussion. Make a paper planning matrix for an invented support task, with three columns for task, possible changing condition and question for the responsible crew. Accept when it references the source's planning and changing-conditions concepts, labels all scenarios invented and leaves control decisions to the actual employer. Do not approach equipment or enter a site. Public source: https://www.osha.gov/etools/oil-and-gas/general-safety/safety-and-health"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare crew responsibilities",
+    "summary": "Derrick operators work with a drilling crew and may monitor and maintain mud circulation equipment, prepare reports and check equipment. O*NET describes listening for pump vibration, checking drilling fluid viscosity and weight, and inspecting or arranging inspection of derrick equipment; the specific rig and employer determine procedures and responsibilities. These tasks combine close attention to changing measurements with coordination across the crew, sometimes during long shifts and in adverse weather. Drilling fluid is part of the circulation system used during drilling; OSHA explains that its functions include carrying cuttings and helping counterbalance formation pressure. A reading or handoff matters because the next worker needs to understand what has been observed and what still requires attention. Actual measurements, limits and responses depend on the well program and the responsible crew, not a generic article.\n\nO*NET describes roustabouts using hand or power wrenches and tongs on pipes, casing, tubing and pump rods; its tasks also include bolting pump and engine parts and guiding crane loads. Actual assignments and training vary, and a worker should use only equipment for which the employer has provided appropriate instruction and authorization. These tasks can mean repeated handling, awkward positions, weather and coordination near other crew members. Roustabouts support oil and gas operations by assembling or repairing equipment, handling materials and carrying out other assigned tasks. Depending on the employer, the work may involve a drilling site, field equipment or a service operation. A clear support handoff identifies an item, its location, the request and the person responsible for deciding what comes next. It does not convert an unfamiliar worker into an equipment specialist or permit that worker to bypass the site's work controls.\n\nThe two roles can meet at the same equipment without having the same authority. The operator who monitors an assigned system needs accurate status information; the support worker needs to know the scope, materials and reporting route for an assigned task. The driller or other designated supervisor coordinates according to the site's actual rules. Ask which person accepts the handoff, how an unresolved concern is reported and what a worker should do when an instruction is unclear. Do not infer an individual person's authority from a job title alone.\n\nA derrick assignment may offer a more concentrated path into circulation and rig-equipment knowledge, but it can require previous related experience and sustained attention during demanding shifts. A roustabout assignment can expose a newcomer to a wider range of crew support tasks, but the mix varies and physical demands can be significant. Neither route guarantees promotion. Ask an employer what supervised experience counts toward a new assignment and how it evaluates readiness.\n\nBLS describes typical entry to these occupations without a formal educational credential, though some employers require or prefer a high school diploma or equivalent. Its occupational table distinguishes related experience and training: derrick operators typically need less than five years of related work experience and short-term on-the-job training, while roustabouts typically need no related experience and moderate-term training. These are national occupational classifications, not a legal minimum, guaranteed duration or promise that any specific employer will hire or train you.\n\nBoth occupational score vectors put Realistic, Conventional and Investigative first, shown here as Holland RCI. O*NET separately publishes the short code RC for each occupation. The label describes a broad pattern of interests; it cannot determine whether someone is qualified, comfortable at height or ready for a hazardous assignment. Consider whether you enjoy detailed equipment monitoring, varied support work and coordinated handoffs, then compare those preferences with a real employer's duties and training.\n\nOSHA's rigging-up guidance describes an inspection by the driller and/or a rig superintendent, toolpusher or manager. It names possible checks including guards, pins and bolts, line placement and walkways. That source is useful for thinking about what a report should distinguish; it does not establish the condition of an imagined rig. The person who receives a report should not confuse a missing fact with evidence that a guard is present or a route is clear.\n\nA good paper handoff retains the reported item and location, separates observation from a secondhand report, and states what remains unknown. It identifies the person or team that needs to receive the information without inventing their authority. In a real operation the crew follows site procedures and the decisions of authorized personnel. A report does not itself repair a component, clear a walkway or approve equipment use.\n\nThis distinction also applies when a shift ends. An unfinished question may be just as important as a completed task. Ask how incoming crew members learn about open reports, who verifies conditions, and how corrections are recorded. If a company cannot explain the route for raising a concern, keep asking rather than assuming that fast work and safe work are interchangeable.\n\nAsk what a normal rotation looks like, where the work is performed and how much travel or time away from home is expected. Ask whether travel days are paid, whether lodging and meals are provided, and how the employer handles weather or schedule changes. A high hourly figure can be difficult to compare with another offer without guaranteed hours and the costs of being available for a rotation.\n\nAsk how the crew manages hazards and handoffs. Who can report a concern? How is an unresolved item communicated to the next shift? What training occurs before a new person performs a task, and who verifies readiness? OSHA guidance is a starting point for questions, while an actual site's program and the employer's responsibilities determine the work process.\n\nFinally ask about progression without assuming that it is automatic. A roustabout who wants a derrick assignment can ask what related experience, supervised learning and assessment the employer recognizes. A derrick operator considering another site can ask which systems differ and how competence is evaluated there. A paper portfolio can show careful communication; it is not a credential, a work sample on actual equipment or permission to enter a drilling site.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who receives a report and authorizes the next step?"
+    ],
+    "crossTrackNote": "Paper work does not authorize a rig task.",
+    "offlinePrintHint": "Bring questions to an employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Equipment record",
+        "summary": "Identify the system and unresolved status.",
+        "interviewQuestions": [
+          "Who checks the reading?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Support handoff",
+        "summary": "Identify the reported item and intended recipient.",
+        "interviewQuestions": [
+          "Who assigns the task?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Circulation context",
+        "summary": "Keep an equipment question attached to the right system.",
+        "interviewQuestions": [
+          "Who verifies a report?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Crew coordination",
+        "summary": "Keep requests and unknowns visible.",
+        "interviewQuestions": [
+          "How is a concern routed?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Shift handover",
+        "summary": "Ask how monitoring crosses shifts.",
+        "interviewQuestions": [
+          "What stays open?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Physical demands",
+        "summary": "Ask about handling and changing tasks.",
+        "interviewQuestions": [
+          "What supervision is provided?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask about related experience and paid instruction.",
+        "interviewQuestions": [
+          "What is assessed?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Rotation",
+        "summary": "Ask about travel, lodging and schedules.",
+        "interviewQuestions": [
+          "Which time is paid?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a paper rig-up handoff",
+    "summary": "Choose a track and write to Morgan.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "OSHA rig-up inspection",
+        "href": "https://www.osha.gov/etools/oil-and-gas/drilling/rigging-up",
+        "note": "Inspection categories and responsible roles; not a real-site clearance."
+      },
+      {
+        "label": "Derrick operator tasks",
+        "href": "https://www.onetonline.org/link/details/47-5011.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Roustabout tasks",
+        "href": "https://www.onetonline.org/link/details/47-5071.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "Three simulated reports say guard G-1's location is unknown; a walkway is reportedly partly obstructed; and two loose bolts are reported near equipment P-2. These are reports, not inspected conditions. Pump operating state, guard condition, bolt type and site authorization are unknown. Training lead Morgan approves this exercise; each writer corrects their own note. No site entry, equipment operation, repair, moving objects or restart is authorized.",
+    "taskA": {
+      "title": "Track A · Equipment handoff",
+      "instruction": "Organize G-1 and P-2 in a paper equipment handoff and ask the authorized supervisor who will inspect them. Do not infer pump status, operate equipment or approve a restart."
+    },
+    "taskB": {
+      "title": "Track B · Support handoff",
+      "instruction": "Organize the walkway and equipment reports in a support handoff and ask the authorized supervisor how the crew should report or address the reported obstruction. Do not move anything, repair equipment or declare a route safe."
+    },
+    "rubricTitle": "Review your handoff",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common and selected-track checks.",
+    "rubricItems": [
+      "Common: Address Morgan, cite OSHA and the chosen O*NET task, count three reports and state two unknowns; reports are not inspection and no safety or restart declaration is allowed.",
+      "Common: Morgan approves the paper exercise and the writer corrects the note; no site entry, equipment use, repair, moving objects or restart is authorized.",
+      "Track A: Preserve G-1 and P-2, ask the authorized supervisor who will inspect, and do not infer pump status or operate equipment.",
+      "Track B: Preserve the walkway and equipment reports, ask the authorized supervisor how to report or address the obstruction, and do not move objects or declare access safe."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Morgan, OSHA lists guards and loose bolts among rig-up inspection categories; O*NET describes derrick operators checking drilling equipment. Our three simulated reports include G-1's unknown location, a partly obstructed walkway and two loose bolts near P-2. The guard's condition and pump operating state are unknown; none of these reports is an inspection. Please route this question to the authorized supervisor: who will inspect G-1 and P-2? You approve this paper exercise and I correct my note. I cannot declare the rig safe, operate equipment or approve a restart. No site entry, equipment use, repair or moving objects is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Morgan, OSHA names walkways and equipment guards in its rig-up checks; O*NET describes roustabouts supporting equipment and supplying the crew. There are three simulated reports: G-1's location is unknown, a walkway is reportedly partly obstructed, and two loose bolts are reported near P-2. Guard condition and bolt type are unknown; the reports are not inspections. Please ask the authorized supervisor: how should the crew report or address the obstruction, and who should receive the equipment report? You approve this paper exercise and I correct my note. I will not move objects, repair equipment, declare the route safe or approve a restart. No site entry, equipment use, repair or moving objects is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Derrick Operators",
+        "href": "/en/career/jobs/derrick-operators-oil-and-gas"
+      },
+      {
+        "label": "Roustabouts",
+        "href": "/en/career/jobs/roustabouts-oil-and-gas"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "May 2025 OEWS medians were $58,620 for derrick operators and $46,960 for roustabouts, a difference of $11,660. The distributions overlap; a national median does not predict an individual offer."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting wages?",
+      "answer": "No. Percentiles describe national employee wage rates, not guaranteed starting pay. Ask about paid training, guaranteed hours and the actual entry rate."
+    },
+    {
+      "id": "3",
+      "question": "Do OEWS figures include overtime and benefits?",
+      "answer": "OEWS excludes overtime pay, shift differentials, employer benefits and self-employed earnings, although some commissions and production bonuses are included. Compare variable compensation separately."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare pay and progression?",
+      "answer": "Compare same-area similar-level offers by guaranteed base times paid hours and weeks or written salary; separate overtime, conditional bonuses, rotation, benefits, travel and training costs. Ask how grade and experience affect pay and whether roustabout work offers supervised equipment exposure rather than only repetitive cleanup, or derrick work provides supported monitoring and progression rather than a vague job description. More responsibility does not guarantee higher pay."
+    },
+    {
+      "id": "5",
+      "question": "Does a paper inspection report clear a rig?",
+      "answer": "No. The simulated reports are not site inspections. Authorized personnel follow their employer’s actual procedures; a paper exercise authorizes no equipment operation, repair or restart."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace either role in 2026?",
+      "answer": "O*NET lists Excel spreadsheet software among derrick-operator technologies and describes mud reports. Where an employer permits it, a worker can organize reported readings in a spreadsheet; an AI assistant might draft a summary of approved simulated or authorized data. A responsible person must compare it with source readings and employer procedures. AI cannot inspect missing site conditions or authorize equipment operation; this is a possible workflow, not evidence of adoption at every rig."
+    },
+    {
+      "id": "7",
+      "question": "Are Texas and North Dakota operator permits personal licenses?",
+      "answer": "The cited Texas organization report and North Dakota drilling permit address covered organizations or operations, not a universal personal license for these occupations. Check the actual site, employer and assignment."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "sources",
+      "title": "Occupational, safety and state sources",
+      "links": [
+        {
+          "label": "Derrick tasks",
+          "href": "https://www.onetonline.org/link/details/47-5011.00"
+        },
+        {
+          "label": "Roustabout tasks",
+          "href": "https://www.onetonline.org/link/details/47-5071.00"
+        },
+        {
+          "label": "OSHA rig-up inspection",
+          "href": "https://www.osha.gov/etools/oil-and-gas/drilling/rigging-up"
+        },
+        {
+          "label": "OSHA drilling fluid",
+          "href": "https://www.osha.gov/etools/oil-and-gas/drilling/drilling-ahead"
+        },
+        {
+          "label": "OSHA transport overview",
+          "href": "https://www.osha.gov/etools/oil-and-gas/transportation"
+        },
+        {
+          "label": "OSHA site preparation",
+          "href": "https://www.osha.gov/etools/oil-and-gas/site-preparation/"
+        },
+        {
+          "label": "OSHA safety and health planning",
+          "href": "https://www.osha.gov/etools/oil-and-gas/general-safety/safety-and-health"
+        },
+        {
+          "label": "OSHA worker reports",
+          "href": "https://www.osha.gov/workers/file-complaint"
+        },
+        {
+          "label": "OSHA Outreach",
+          "href": "https://www.osha.gov/training/outreach"
+        },
+        {
+          "label": "IADC WellSharp",
+          "href": "https://iadc.org/accreditation/wellsharp/"
+        },
+        {
+          "label": "BLS oil and gas workers",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/oil-and-gas-workers.htm"
+        },
+        {
+          "label": "Texas organization report",
+          "href": "https://www.rrc.texas.gov/oil-and-gas/requirements-and-responsibilities/summary-of-requirements/"
+        },
+        {
+          "label": "North Dakota well permits",
+          "href": "https://www.dmr.nd.gov/dmr/oilgas/wellpermitting"
+        },
+        {
+          "label": "Derrick wages",
+          "href": "https://www.onetonline.org/link/localwages/47-5011.00"
+        },
+        {
+          "label": "Roustabout wages",
+          "href": "https://www.onetonline.org/link/localwages/47-5071.00"
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    }
+  ]
+}

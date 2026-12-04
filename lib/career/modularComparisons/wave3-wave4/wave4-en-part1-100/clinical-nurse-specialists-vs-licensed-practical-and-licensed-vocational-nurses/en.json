@@ -1,0 +1,611 @@
+{
+  "pairId": "clinical-nurse-specialists-vs-licensed-practical-and-licensed-vocational-nurses",
+  "locale": "en",
+  "title": "Clinical Nurse Specialists vs. LPNs and LVNs: Improve Specialty Practice or Provide Practical Nursing Care?",
+  "shortTitle": "Clinical Nurse Specialists vs. LPNs and LVNs",
+  "description": "Compare specialty nursing and practical nursing work, state paths, employee pay and a paper handoff.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A unit notices that a transfer note is missing the time a concern was reported. An LPN or LVN may need to report the missing information through the designated team. A clinical nurse specialist may examine whether a documentation problem appears repeatedly and propose a practice review. The immediate handoff and the broader system question both matter, but neither title alone authorizes a change to a patient record or a new form.\n\nClinical nurse specialists are registered nurses with advanced preparation in a specialty. Their work can include expert clinical practice, consultation, education and improving nursing systems. Licensed practical nurses, called licensed vocational nurses in California and Texas, provide nursing care within their license, training and the direction required by state law and the workplace. Actual responsibilities depend on the state, setting and employer.\n\nO*NET-based Holland SIC describes Social, Investigative and Conventional activities for clinical nurse specialists; Holland SCR describes Social, Conventional and Realistic activities for LPNs and LVNs. These codes describe work interests, not clinical competence, hiring eligibility or a personal diagnosis.\n\nIn FermatMind’s six-axis values for the LPN/LVN occupation, Conventional and Realistic are tied; the displayed Holland SCR ordering does not imply that C scores above R.\n",
+    "roleA": {
+      "badgeTitle": "Clinical nurse specialist",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Clinical nurse specialist, CNS",
+      "keywords": "Specialty nursing, education, systems"
+    },
+    "roleB": {
+      "badgeTitle": "LPN or LVN",
+      "riasecLabel": "Holland SCR",
+      "aliases": "Licensed practical nurse, licensed vocational nurse",
+      "keywords": "Practical nursing, observation, handoff"
+    },
+    "interviewBoundaryTitle": "What work is assigned?",
+    "interviewBoundaryQuestions": [
+      "Who directs and reviews the actual nursing work?",
+      "Who can approve a practice or form change?"
+    ],
+    "riasecBoundaryNote": "Interest codes describe activity preferences, not competence or licensure."
+  },
+  "topology": {
+    "title": "One handoff, two questions",
+    "summary": "An individual documentation question can also prompt a separate systems review.",
+    "ariaLabel": "Nursing documentation handoff",
+    "leftZoneTitle": "Specialty review",
+    "leftSteps": [
+      {
+        "title": "Recognize",
+        "detail": "Describe the limited pattern."
+      },
+      {
+        "title": "Investigate",
+        "detail": "List workflow questions."
+      },
+      {
+        "title": "Propose",
+        "detail": "Ask the committee to review."
+      }
+    ],
+    "centerZoneTitle": "Shared boundary",
+    "upperBridge": {
+      "title": "Source",
+      "line1": "Use simulated records.",
+      "line2": "Keep unknowns visible."
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "A paper note is not a clinical order.",
+      "line2": "A proposal is not implementation."
+    },
+    "rightZoneTitle": "Practical nursing",
+    "rightSteps": [
+      {
+        "title": "Notice",
+        "detail": "Identify one blank field."
+      },
+      {
+        "title": "Report",
+        "detail": "Use the designated team."
+      },
+      {
+        "title": "Verify",
+        "detail": "Request a reliable source."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "Both roles use observation and communication, and a CNS may also provide direct patient care. Do not treat the distinction as a claim that one nurse never works at the bedside or that an LPN merely performs a checklist. Ask a prospective employer which responsibilities are assigned, how clinical direction works and how quality concerns reach the people who can decide on a change.",
+    "roleAColumn": "Clinical nurse specialist",
+    "roleBColumn": "LPN or LVN",
+    "expandButtonLabel": "Show 3 more rows: work cost, work setting and boundary",
+    "collapseButtonLabel": "Hide 3 rows: work cost, work setting and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Central work",
+        "roleA": "Specialty nursing practice, consultation, education and systems improvement.",
+        "roleB": "Practical nursing care, observation, documentation and reporting.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Typical output",
+        "roleA": "A specialty consultation, staff education plan or practice review.",
+        "roleB": "An assigned care record, observation or handoff to the designated team.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Training",
+        "roleA": "RN preparation followed by advanced CNS education and state requirements.",
+        "roleB": "Practical or vocational nursing education, examination and state licensure.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Clinical guidance, education materials, quality data and electronic records.",
+        "roleB": "Care plans, observation equipment, records and handoff tools.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Patients, nurses, interdisciplinary teams and organizational leaders.",
+        "roleB": "Patients, families and the authorized clinical team.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Complex consultation, evidence review and change coordination.",
+        "roleB": "Shift work, competing care tasks and timely reporting.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Work setting",
+        "roleA": "Hospitals, clinics and other specialty or organizational settings.",
+        "roleB": "Nursing facilities, clinics, hospitals, homes and other care settings.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "Specialty practice depends on credentials, state rules and organizational authority.",
+        "roleB": "Assigned work and direction depend on state law, training and employer policy.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A documentation pattern",
+    "summary": "Imagine a paper review of three simulated transfer notes. Two have a blank field for the time a concern was reported, and one has a time. The count is two out of these three notes; it does not establish a unit-wide rate, explain why a field is blank or show harm. No patient identity, symptoms, urgency or actual medical record is supplied.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "An LPN/LVN-oriented paper note can flag one blank field and request clarification through the designated team. It should not invent a time, change a chart or assume that a blank field proves the concern was not reported. A CNS-oriented note can suggest that a committee examine the form and its workflow, while identifying the facts needed before drawing conclusions. Approval of either paper draft is not authority to implement a new form.",
+    "triggerCaveat": "No clinical records or patient information are supplied.",
+    "rows": [
+      {
+        "stage": "Pattern",
+        "roleLabel": "Clinical nurse specialist",
+        "tone": "roleA",
+        "verifiedFacts": "Two of three simulated notes have blank time fields.",
+        "openGaps": "The recording requirement and workflow are unknown.",
+        "actionAndApproval": "Propose a committee review without implementing a change."
+      },
+      {
+        "stage": "Single handoff",
+        "roleLabel": "LPN or LVN",
+        "tone": "roleB",
+        "verifiedFacts": "One simulated note has a blank time field.",
+        "openGaps": "The report and reliable original time are unknown.",
+        "actionAndApproval": "Ask the designated team to clarify without changing a record."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review the paper notes",
+    "recoveryAcceptanceCriteria": "Keep the count limited to the three simulated notes; list unknowns, use the appropriate team and separate approval from implementation. No real care or record change is authorized.",
+    "defenseLayerNote": "The Agency for Healthcare Research and Quality describes SBAR—Situation, Background, Assessment and Recommendation or Request—as a structured communication tool. AHRQ notes that it can be adapted to another issue a team needs to address, not only a patient condition. In this exercise, the assessment is a statement about missing information in a simulated form, not a clinical assessment or diagnosis. A real care team follows its own policies, state scope rules and clinical procedures."
+  },
+  "payAndCerts": {
+    "title": "Pay and state pathways",
+    "summary": "Compare the broader RN wage group, LPN/LVN wages and actual state qualifications.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $68,940, $80,330, $97,550, $112,350 and $137,470 for registered nurses as a broad group. O*NET uses that RN group for clinical nurse specialists; it is not a CNS-only wage distribution. For LPNs and LVNs, the corresponding points were $49,740, $59,000, $64,400, $76,030 and $83,440. The broad RN median exceeds the LPN/LVN median by $33,150, while the LPN/LVN 90th percentile exceeds the broad RN 25th percentile. These figures cannot predict a specific nurse's pay.\n\nOEWS covers wage and salary employees and excludes self-employed earnings. Its wage concept excludes overtime pay, shift differentials and employer-provided benefits, which can matter in a nursing offer. Compare base pay, benefits, retirement, paid education, expected shift pattern, overtime policy and time reserved for documentation or quality work. A specialty title does not guarantee a particular premium or schedule.\n\nFor a realistic cash-flow comparison, list practical nursing education costs and possible earnings after licensure, then model the additional RN and advanced education required for a CNS path. Include tuition after grants, borrowing costs, examinations, living costs and any reduction in work hours during study. Ask whether an employer pays for education or clinical placements and what obligations accompany that support. A delayed graduation or certification scenario can be more useful than multiplying a national median by years. To compare the first five years, total each route’s projected guaranteed earnings during paid months, subtract tuition after grants, borrowing and examination costs, and account for unpaid or reduced-work study periods. The result depends on actual admission, licensing, offers and schedules; do not treat the national medians as guaranteed pay.",
+    "certs": [
+      {
+        "name": "California",
+        "officialScope": "In California, the Board of Registered Nursing describes CNS certification pathways for registered nurses with advanced education, including a qualifying master's program under its stated requirements. California's Board of Vocational Nursing and Psychiatric Technicians describes separate vocational nurse licensure routes and examination requirements. An applicant should read the current board materials for the route they actually use rather than assume one pathway covers every applicant.",
+        "workplaceBoundary": "CNS and LVN are separate credentials with different routes.",
+        "verificationTips": "Check current board materials for your actual pathway.",
+        "officialLinks": [
+          {
+            "label": "California CNS application",
+            "href": "https://www.rn.ca.gov/pdfs/applicants/cns-instruct.pdf"
+          },
+          {
+            "label": "California LVN requirements",
+            "href": "https://bvnpt.ca.gov/applicants/summary_vn.html"
+          }
+        ]
+      },
+      {
+        "name": "New York",
+        "officialScope": "New York requires a CNS to hold a current New York RN license and registration and meet the state's CNS certification and registration requirements. The New York State Education Department lists several qualifying education or experience routes; they are alternatives with specific conditions, not one universal set of hours. New York's LPN requirements include acceptable nursing education, an accepted licensing examination and application, alongside other state requirements. The agencies' terms and processes differ by role and state.",
+        "workplaceBoundary": "A credential does not by itself define an employer assignment.",
+        "verificationTips": "Confirm your specific pathway with NYSED.",
+        "officialLinks": [
+          {
+            "label": "New York CNS requirements",
+            "href": "https://www.op.nysed.gov/professions/clinical-nurse-specialists/certification-requirements"
+          },
+          {
+            "label": "New York LPN requirements",
+            "href": "https://www.op.nysed.gov/professions/licensed-practical-nurses/license-requirements"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask before enrolling",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Training",
+        "question": "How does the program meet the state pathway?"
+      },
+      {
+        "label": "Work",
+        "question": "Who directs nursing work and reviews changes?"
+      },
+      {
+        "label": "Cost",
+        "question": "What are total costs and paid study options?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore two nursing paths",
+    "summary": "Week 1 maps occupation tasks; week 2 builds a paper communication artifact; week 3 produces a California route map; week 4 compares the New York pathway. Use simulated information and cite each public source. No patient care or real records.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Clinical nurse specialist",
+        "badge": "Specialty",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET CNS tasks (https://www.onetonline.org/link/details/29-1141.04). List two specialty practice and systems tasks. Cite the source and keep the work paper-only; do not use real patient data."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the IHI SBAR tool. Create a paper review rubric with one observable check for each of Situation, Background, Assessment and Recommendation, plus an escalation question. Test it against a made-up nonpatient example without writing a real handoff or using patient data. Cite IHI and show all four checks."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California CNS application (https://www.rn.ca.gov/pdfs/applicants/cns-instruct.pdf). Create a one-page pathway map naming the RN prerequisite, the application and one eligibility question; cite the board page. Cite the source and keep the work paper-only; do not use real patient data."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read New York CNS requirements (https://www.op.nysed.gov/professions/clinical-nurse-specialists/certification-requirements). Produce a two-column California/New York CNS pathway comparison with one difference and one unresolved eligibility question; cite both boards. Cite the source and keep the work paper-only; do not use real patient data. NYSED source note: New York requires CNS certification and registration, a current New York RN license, qualifying CNS education or an accepted alternative, and an application. Use this note if the linked page is unavailable; check personal eligibility with NYSED. Comparison note: NYSED lists Adult Health, Oncology, Pediatrics and Psychiatry/Mental Health as its CNS certification specialties; California’s application asks for the clinical field of the qualifying master’s program. Compare these stated application details without assuming either board will accept a particular applicant."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "LPN or LVN",
+        "badge": "Practical",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET LPN/LVN tasks (https://www.onetonline.org/link/details/29-2061.00). List two observation and reporting tasks. Cite the source and keep the work paper-only; do not use real patient data."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the IHI SBAR tool. Create a one-page training card defining the four SBAR sections and giving one question that helps a staff member identify missing information in each. Cite IHI, distinguish unknowns from reported facts and do not use real patient data or perform care."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California LVN requirements (https://bvnpt.ca.gov/applicants/summary_vn.html). Create a one-page LVN route map naming education, examination and one eligibility question; cite the board page. Cite the source and keep the work paper-only; do not use real patient data."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read New York LPN requirements (https://www.op.nysed.gov/professions/licensed-practical-nurses/license-requirements). Produce a two-column California/New York practical nursing route comparison with one difference and one unresolved eligibility question; cite both boards. Cite the source and keep the work paper-only; do not use real patient data. NYSED source note: New York requires LPN licensure and registration to practice as or use the LPN title, with education and examination requirements. Use this note if the linked page is unavailable; confirm personal eligibility with NYSED. Comparison note: California BVNPT Method 3 describes an equivalency route based on documented paid inpatient bedside experience and a pharmacology course, with possible education credit and mobility limits. NYSED describes acceptable nursing education programs and requires applicants to establish their own eligibility. Compare these stated route descriptions; do not assume New York accepts the California equivalency route or that any applicant qualifies."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Explore the working week",
+    "summary": "A CNS may review complex specialty care, consult with nurses and other professionals, teach staff, examine a recurring practice issue or evaluate evidence for a proposed change. The balance differs by specialty and organization. Ask how much time is protected for education and systems work, who can approve changes and whether the role includes direct patient care, call coverage or travel.\n\nAn LPN or LVN may provide assigned nursing care, observe and report changes, maintain records and communicate with patients and the clinical team. Work may be organized around shifts and several competing tasks. Ask who provides direction, how concerns are escalated, how the facility supports orientation and whether documentation time is included in the shift. The exact duties depend on the state and care setting.\n\nBoth roles can involve physical demands, emotionally difficult situations and the responsibility to communicate accurately. Ask about staffing, breaks, equipment, mentoring and support after an adverse event. A strong organization makes it possible to speak up about uncertainty and provides a clear route for a question that exceeds a worker's role. A job title should not be used as a substitute for a safe process.\n\nIf you are considering practical nursing first, ask how graduates meet the board's eligibility requirements, what clinical placements cost and how the school supports examination preparation. If you may later pursue RN education, ask the prospective RN program how it evaluates prior coursework; do not assume that all credits transfer. Compare schedules and the income you might need while in school.\n\nFor a CNS pathway, ask which specialty population the program prepares you to serve and how its curriculum aligns with the intended state's certification rules. Confirm clinical placement support and whether additional national certification is required for the particular route or employer. New York lists alternative pathways with different conditions; California has its own certification application. A program's marketing language cannot determine your personal eligibility.\n\nAt an interview, ask for a recent example of a quality concern and how it moved from a staff observation to review. Who can recommend a change, who approves it and who evaluates whether it worked? For practical nursing roles, ask how to report an incomplete handoff and who can clarify an assignment. The answers reveal whether the organization supports the work it expects.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Specialty practice",
+        "summary": "Investigate consultation and evidence review.",
+        "interviewQuestions": [
+          "Who reviews specialty recommendations?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Handoff",
+        "summary": "Practice clear observation and reporting.",
+        "interviewQuestions": [
+          "How are concerns escalated?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Education",
+        "summary": "Explore how staff education is planned.",
+        "interviewQuestions": [
+          "Is education time protected?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Documentation",
+        "summary": "Keep observations separate from assumptions.",
+        "interviewQuestions": [
+          "Who resolves missing information?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Specialty hours",
+        "summary": "Ask about consultation and direct care.",
+        "interviewQuestions": [
+          "How is the week divided?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Shifts",
+        "summary": "Ask about scheduling and breaks.",
+        "interviewQuestions": [
+          "How are shifts assigned?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Change process",
+        "summary": "Ask who approves proposals.",
+        "interviewQuestions": [
+          "Who evaluates outcomes?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Direction",
+        "summary": "Ask how assignments are directed.",
+        "interviewQuestions": [
+          "Who provides clinical direction?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews and authorizes the actual work?"
+    ],
+    "crossTrackNote": "A paper exercise does not establish clinical skill or authority.",
+    "offlinePrintHint": "Bring your questions to a school or employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a handoff and a pattern review",
+    "summary": "Choose one track: five minutes.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "AHRQ SBAR",
+        "href": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html",
+        "note": "Communication framework."
+      },
+      {
+        "label": "CNS tasks",
+        "href": "https://www.onetonline.org/link/details/29-1141.04",
+        "note": "Track A."
+      },
+      {
+        "label": "LPN/LVN tasks",
+        "href": "https://www.onetonline.org/link/details/29-2061.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated unit reviews three made-up transfer notes. Two have a blank time field for when a concern was reported; one has a time. No patient identity, symptoms, urgency, actual clinical records or outcome are supplied. The simulation does not establish whether an omission caused harm or breached policy. Lead Morgan Lee approves paper drafts and each writer corrects their own. A designated unit committee can review a proposed form change. No real patient contact, treatment, chart amendment, disclosure or implementation is authorized.",
+    "taskA": {
+      "title": "Track A · Specialty review",
+      "instruction": "Write Lee a CNS-oriented SBAR-style note about a possible documentation-pattern review. State the count and denominator without inferring a larger population rate, cite an O*NET task, name two missing facts to investigate and propose one question for the committee. Distinguish Lee's paper approval from committee review and your own correction. Do not diagnose or declare harm."
+    },
+    "taskB": {
+      "title": "Track B · Practical handoff",
+      "instruction": "Write Lee an LPN/LVN-oriented SBAR-style note about a single simulated blank time field. Cite a relevant O*NET task and identify two details to verify through the designated team before any record change. Request clarification or review without inventing the missing time, editing a record or assuming authority to approve a form. Distinguish Lee's draft approval from the writer's correction."
+    },
+    "rubricTitle": "Check",
+    "rubricHeading": "Review",
+    "rubricPassRule": "Meet common and chosen-track checks.",
+    "rubricItems": [
+      "Common: Use all SBAR sections, cite the role task and two unknowns, and keep the exercise paper-only.",
+      "Track A: Give two of three, the limited sample, committee question, and approval and correction boundaries.",
+      "Track B: Request verification without inventing a time or modifying a record; distinguish approval and correction."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Morgan, Situation: a paper review found missing time fields. Background: two of three simulated transfer notes have blanks and one has a time. Assessment: the set is too small and incomplete to establish a unit-wide rate or harm. A CNS task includes evaluating nursing practice and systems. I would verify whether the time field was required for each example and how the recording process works. Recommendation: could the designated committee review whether the form and instructions need clarification? Your approval covers my paper draft; the committee reviews the proposal, and I correct my own note. No change is implemented.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Morgan, Situation: one simulated transfer note has a blank time field. Background: the scenario provides no actual record or reason for the blank. Assessment: the time and whether the concern was reported remain unknown. An LPN task includes documenting and reporting observations. Request: please have the designated team verify whether a report occurred and whether a reliable original source establishes the time before any authorized record action. Your approval covers this draft; I will correct my own note. I have not entered a time, altered a record or approved a form change."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Clinical Nurse Specialists",
+        "href": "/en/career/jobs/clinical-nurse-specialists"
+      },
+      {
+        "label": "LPNs and LVNs",
+        "href": "/en/career/jobs/licensed-practical-and-licensed-vocational-nurses"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "How is nursing compensation structured?",
+      "answer": "Compare base hourly pay or salary, scheduled hours, differentials, overtime rules, insurance, retirement, leave and paid education. May 2025 OEWS excludes overtime and shift differentials, and its RN figure is a broader group rather than a CNS-only wage. Ask each employer for the written breakdown. For two same-city offers at the same role level, multiply base hourly pay by guaranteed annual hours and list differentials, overtime and benefits separately. Ask how the employer assigns grades and supports advancement, and whether supervised learning is available instead of assuming repetitive duties will lead to growth. Compare tuition, borrowing and unpaid study against the timing of paid work."
+    },
+    {
+      "id": "2",
+      "question": "How can I check a grade and future raises?",
+      "answer": "Ask how the employer credits the actual license, specialty, experience and assigned responsibilities when setting the grade. Request the pay range, evaluation schedule, promotion criteria and any collective agreement. A CNS credential does not guarantee a particular grade or raise."
+    },
+    {
+      "id": "3",
+      "question": "How do I compare two offers in the same city?",
+      "answer": "Compare the same role level and scheduled annual hours: multiply base hourly pay by guaranteed hours, then add only documented differentials and bonuses you reasonably expect. List health premiums, retirement, commute and unpaid time separately. Do not treat overtime or a sign-on payment as guaranteed recurring base pay."
+    },
+    {
+      "id": "4",
+      "question": "What should I check before accepting a low-growth role or paying for training?",
+      "answer": "Ask whether the work includes supervised learning, progression, paid education and enough time to use the skills the posting promises. A role dominated by repetitive tasks can still be valuable, but request evidence of a training plan and advancement criteria rather than assuming a title will lead to promotion. Model tuition, grants, debt and delayed qualification. Compare cumulative guaranteed pay and net training and borrowing costs over five years, including the timing of licensure and any unpaid study. These are assumptions, not predicted earnings."
+    },
+    {
+      "id": "5",
+      "question": "Can an LPN or LVN become a CNS?",
+      "answer": "A practical nurse can pursue the necessary RN preparation and then a qualifying advanced CNS pathway. State boards, schools and employers determine specific requirements and credit recognition."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these jobs in 2026?",
+      "answer": "AI assistance does not establish that either role will be replaced in 2026. Copilot in Word can summarize an electronic document and answer questions about it when subscription and organization settings allow. A worker could use it on an approved public document; this does not establish employer adoption. Check the source and context with a qualified person, follow confidentiality rules and keep professional decisions with authorized people. A generated summary does not establish a patient’s condition or authorize clinical care."
+    },
+    {
+      "id": "7",
+      "question": "Which role fits me?",
+      "answer": "Compare the training investment and the mix of direct practical care, specialty consultation, education and systems work in actual postings. Talk with nurses in the setting you are considering and verify current rules with the state board.\n\nSources: O*NET tasks and wage tables, BLS practical nursing guidance, AHRQ SBAR, California BRN and BVNPT, New York State Education Department nursing pages."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "CNS tasks",
+          "href": "https://www.onetonline.org/link/details/29-1141.04"
+        },
+        {
+          "label": "RN group wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1141.04"
+        },
+        {
+          "label": "LPN tasks",
+          "href": "https://www.onetonline.org/link/details/29-2061.00"
+        },
+        {
+          "label": "LPN wages",
+          "href": "https://www.onetonline.org/link/localwages/29-2061.00"
+        },
+        {
+          "label": "BLS practical nursing",
+          "href": "https://www.bls.gov/ooh/healthcare/licensed-practical-and-licensed-vocational-nurses.htm"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Communication and state requirements",
+      "links": [
+        {
+          "label": "AHRQ SBAR",
+          "href": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html"
+        },
+        {
+          "label": "California CNS application",
+          "href": "https://www.rn.ca.gov/pdfs/applicants/cns-instruct.pdf"
+        },
+        {
+          "label": "California LVN requirements",
+          "href": "https://bvnpt.ca.gov/applicants/summary_vn.html"
+        },
+        {
+          "label": "New York CNS requirements",
+          "href": "https://www.op.nysed.gov/professions/clinical-nurse-specialists/certification-requirements"
+        },
+        {
+          "label": "New York LPN requirements",
+          "href": "https://www.op.nysed.gov/professions/licensed-practical-nurses/license-requirements"
+        },
+        {
+          "label": "IHI SBAR worksheet",
+          "href": "https://www.ihi.org/sites/default/files/2023-10/SBARTechniqueforCommunication.pdf"
+        },
+        {
+          "label": "CDC nursing communication slides",
+          "href": "https://www.cdc.gov/infection-control/media/pdfs/webinar-empowering-nurses-early-sepsis-recognition-slide-508.pdf"
+        },
+        {
+          "label": "New York practical nursing law",
+          "href": "https://www.op.nysed.gov/professions/licensed-practical-nurses/laws-rules-regulations/article-139"
+        },
+        {
+          "label": "California CNS certification regulation",
+          "href": "https://www.rn.ca.gov/pdfs/regulations/npr-b-24.pdf"
+        },
+        {
+          "label": "BLS registered nurses",
+          "href": "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    },
+    {
+      "id": "california-lvn-method3",
+      "title": "California LVN equivalency route",
+      "links": [
+        {
+          "label": "California BVNPT Method 3",
+          "href": "https://bvnpt.ca.gov/applicants/method_3.html"
+        }
+      ]
+    }
+  ]
+}

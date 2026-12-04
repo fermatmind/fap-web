@@ -1,0 +1,635 @@
+{
+  "pairId": "occupational-therapists-vs-speech-language-pathologists",
+  "locale": "en",
+  "title": "Occupational Therapists vs. Speech-Language Pathologists: Is the Message Hard to Reach or Hard to Express?",
+  "description": "Compare U.S. occupational therapists and speech-language pathologists through a shared communication task, pay, licensing and two five-minute records.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A student wants to order lunch from a picture menu. The student touches a symbol after the menu is moved and a partner supplies a verbal prompt. The occupational therapist asks how the student reached and used the display. The speech-language pathologist asks how the student chose and communicated the message. The single selection does not tell either clinician what changed when both the position and the prompt changed.\n\nOccupational therapy begins with participation in an activity and may address physical access to materials. Speech-language pathology evaluates communication and can lead assessment and intervention for augmentative and alternative communication (AAC). That can involve speech, language, symbols, devices and communication partners. A school, clinic or home team can combine the two disciplines without combining their records into one unsupported conclusion.\n\nPick the task that holds your attention. Would you want to observe how a person gets into position and operates the menu during a busy routine? Or would you want to analyze what the person conveyed, to whom and under what support? Those questions lead to different training and responsibilities.",
+    "roleA": {
+      "badgeTitle": "Occupational Therapists",
+      "riasecLabel": "Holland SIR",
+      "aliases": "Occupational therapist (OT), rehabilitation or school occupational therapist where assigned",
+      "keywords": "Occupational profile, positioning, activity analysis, access observation"
+    },
+    "roleB": {
+      "badgeTitle": "Speech-Language Pathologists",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Speech-language pathologist (SLP), speech therapist in relevant postings",
+      "keywords": "Language assessment, AAC, communication partner, message sample"
+    },
+    "interviewBoundaryTitle": "Ask what you would own",
+    "interviewBoundaryQuestions": [
+      "Which part of an AAC assessment would I own, and who documents and reviews the other part?",
+      "How does your team preserve setup and prompting when it compares observations from a clinic, classroom or home?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe work interests. Training, authorization and performance require separate evidence."
+  },
+  "topology": {
+    "title": "Two investigations around one selection",
+    "summary": "A device can register an input even when the intended message is uncertain. Both records matter when a team interprets a trial.",
+    "ariaLabel": "Occupational therapy access and speech-language pathology communication with two evidence bridges.",
+    "leftZoneTitle": "Occupational Therapists",
+    "leftSteps": [
+      {
+        "title": "Define the routine",
+        "detail": "Identify the activity, participation goal and environment."
+      },
+      {
+        "title": "Record what the person could access",
+        "detail": "Note the start position, display and available information about assistance."
+      },
+      {
+        "title": "Send the access evidence",
+        "detail": "Preserve what was observed and what other factors changed."
+      }
+    ],
+    "centerZoneTitle": "Shared communication trial",
+    "upperBridge": {
+      "title": "Access to communication",
+      "line1": "Display, placement and reach",
+      "line2": "The SLP can see the conditions behind a message."
+    },
+    "lowerBridge": {
+      "title": "Message to participation",
+      "line1": "Selection, intent evidence and prompting",
+      "line2": "The OT can see which activity comparison is meaningful."
+    },
+    "rightZoneTitle": "Speech-Language Pathologists",
+    "rightSteps": [
+      {
+        "title": "Identify communication needs",
+        "detail": "Document what the person wants to communicate and with whom."
+      },
+      {
+        "title": "Interpret the message evidence",
+        "detail": "Separate symbol activation, produced message and support from the partner."
+      },
+      {
+        "title": "Document the next review",
+        "detail": "Record which comparison is supportable and what evidence is needed next."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Daily work beyond the shared case",
+    "summary": "Speech and occupational therapy can take place in the same corridor. Ask what each opening spends its hours doing.",
+    "roleAColumn": "Occupational Therapists",
+    "roleBColumn": "Speech-Language Pathologists",
+    "expandButtonLabel": "Show Training and authorization, Changing focus",
+    "collapseButtonLabel": "Hide Training and authorization, Changing focus",
+    "rows": [
+      {
+        "id": "deliverables",
+        "dimension": "Main records",
+        "roleA": "Develop an occupational profile, evaluation and plan or participation recommendation. Describe what the person wants to do, where the task happens and which contextual factors shape performance. In an AAC team, add use and access observations within the OT assignment.",
+        "roleB": "Create communication evaluation and treatment records or school-related-service inputs. An AAC report can document feature matching, vocabulary, communication intent, access methods and trial evidence. Speech, language, voice or swallowing work may occupy different jobs.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Use activity analysis, an occupational profile and an EHR or school record. Refer to the actual seating or material setup, mounting or reachable work surface when these are part of the observation. Keep what the observer saw separate from what a colleague reported.",
+        "roleB": "Use language samples, assessment measures and AAC materials suited to the assignment. A communication board or speech-generating device may have different selection methods, including direct selection. An AAC record should identify the communication partner and which prompts occurred.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Work settings",
+        "roleA": "Hospital or outpatient rehabilitation can connect participation to self-care and home routines. School OTs focus on educational participation where assigned. Home-based work can make actual furniture, routines and access constraints visible.",
+        "roleB": "Schools may assign communication services, student evaluations and team meetings. Hospitals and outpatient settings can involve different patient populations and communication or swallowing duties. Confirm the expected caseload and which competencies the employer verifies.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Review and team decisions",
+        "roleA": "The OT owns conclusions about the occupational therapy evaluation and accepts responsibility for that record. The occupational therapist can contribute to AAC access. Related-service or equipment decisions can require participation from other people and processes.",
+        "roleB": "The SLP interprets communication findings and determines their clinical significance within the assigned scope. AAC decisions may involve the person and family, other professionals and the school or payer process. The SLP’s report can clarify the distinct contribution of the communication trial.",
+        "defaultVisible": true
+      },
+      {
+        "id": "hard",
+        "dimension": "Demands and friction",
+        "roleA": "Clinic, school or home work can involve repositioning materials, supporting activity and travel. Careful observation takes time when staff and clients are on tight schedules. A full day can include treatment and charting as well as team coordination.",
+        "roleB": "Listening and interpreting small differences across a session can be tiring. School caseloads can include meetings and documentation. Hospital work may impose time-sensitive evaluations. Ask about report time, family communication, coverage and what happens when appointments run over.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Training and authorization",
+        "roleA": "A U.S. OT route generally involves accredited graduate education, clinical fieldwork and exam eligibility, then state licensure. Review specific placements if classroom, home care or neurorehabilitation drives your choice.",
+        "roleB": "U.S. SLP entry generally involves graduate education and supervised clinical preparation. The ASHA CCC-SLP pathway and state licensure can use related evidence but are distinct. School credential requirements need a separate check for the actual assignment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "Changing focus",
+        "roleA": "An OT can develop accessibility and assistive technology expertise within practice. Switching into speech-language pathology requires its own professional training and authorization. When comparing teams, find out whether access work is a regular assignment or an occasional consultation.",
+        "roleB": "Communication experience can deepen collaboration with the person evaluating physical access. Switching to OT requires a separate route. Within SLP, an AAC caseload and a medically oriented role can be quite different. Compare the first rotation and available mentorship.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One lunch choice, two changed conditions",
+    "summary": "In a mock school service review, a picture menu reaches a student in two different ways. The access record and message record were written as if the trials were interchangeable.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "The first entry uses a vertical board and an unprompted opportunity. A second uses a tilted board and names a verbal category cue. A note says successful selection but omits which condition applies. Both teams need to preserve the original records before drawing a conclusion.",
+    "triggerCaveat": "In the case, OT reviews access and the SLP reviews communication evidence. Any formal school service change uses the school team’s procedure. The scenario has no real student or live device.",
+    "rows": [
+      {
+        "stage": "Protect the access record",
+        "roleLabel": "Occupational therapist",
+        "tone": "roleA",
+        "verifiedFacts": "Two sources show two board positions. One includes a change in adult support.",
+        "openGaps": "Which positions and cues would allow a fair comparison of reach or operation of the board.",
+        "actionAndApproval": "Write a dated observation that identifies board position and prompt status. Send it to the SLP without assigning an explanation to the selection."
+      },
+      {
+        "stage": "Protect the communication record",
+        "roleLabel": "Speech-language pathologist",
+        "tone": "roleB",
+        "verifiedFacts": "The later note records a cue and a selection. The early note has a different board position.",
+        "openGaps": "Whether the selection represents an intended message and whether outcomes compare when cue and setup differ.",
+        "actionAndApproval": "Check the original trial records. Distinguish selection, evidence of intent and the communication partner’s cue. Label the inference still open and send it to the team."
+      },
+      {
+        "stage": "Close the evidence discrepancy",
+        "roleLabel": "OT, SLP and school team",
+        "tone": "roleA",
+        "verifiedFacts": "The team has current dated records with role and conditions identified.",
+        "openGaps": "An improvement claim stays open without comparable observations. Any program decision needs its own team process.",
+        "actionAndApproval": "OT and SLP retain the competing conditions in their own records and agree which evidence each will gather next within assignment. The school team records any program decision separately."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What you can close in the folder",
+    "recoveryAcceptanceCriteria": "The corrected summary links each observation to its originating note and records positioning, trial conditions, prompt and verified message status. Both clinicians can agree on what they observed while keeping causes and next program decisions open.",
+    "defenseLayerNote": "The Minnesota STAR trial form separates access method, partner, prompts and message produced. ASHA’s AAC practice portal supports team collaboration and assessment of multiple factors. These sources support the documentation boundary, not a conclusion about a particular client."
+  },
+  "payAndCerts": {
+    "title": "Employee earnings, graduate training and credentials",
+    "summary": "Compare the occupation rows and the time from training to independent work.",
+    "salaryHeading": "May 2025 national pay",
+    "salaryBody": "The national medians are $2,460 apart, and both wage distributions overlap. At the 10th, 25th, 50th, 75th and 90th percentile, May 2025 BLS OEWS annual amounts were $71,690, $82,510, $100,330, $116,670 and $131,950 for Occupational Therapists (29-1122). They were $62,900, $77,730, $97,870, $114,570 and $134,160 for Speech-Language Pathologists (29-1127). These exact occupational rows share one national period and U.S. dollar unit. The SLP 90th percentile is higher despite a lower SLP median. The subtraction measures the national medians only. OEWS excludes self-employed earnings, benefits and overtime premiums.\n\nA district may use a schedule for employment, while clinics, hospitals and agencies may set salary, hourly or visit terms. Weekend coverage, documentation time, travel and caseload incentives carry different terms. An SLP fellowship position has its own dates and arrangements. A higher clinical rate can be offset by cancellations or unpaid travel, and a school salary can be paid across a calendar longer than the service year.\n\nUse a five-year timeline from application to paid practice. Include net tuition, prerequisites, exam fees, fieldwork or practicum costs and payments on borrowing. Enter confirmed fellowship pay and other supervised earnings using the actual start dates and hours. Normalize two written offers by city, schedule, coverage terms, paid notes and meetings, benefits and contract months. Put costs for required travel and licensing on their own lines.",
+    "certs": [
+      {
+        "name": "OT training and NBCOT",
+        "officialScope": "NBCOT distinguishes education from OTR certification exam eligibility. A qualifying U.S. program is ACOTE accredited.",
+        "workplaceBoundary": "States license OT practice separately. A school or clinic can verify additional competencies for a specific assignment.",
+        "verificationTips": "Confirm the program, fieldwork availability and state licensure timeline before pricing the route.",
+        "officialLinks": [
+          {
+            "label": "NBCOT eligibility",
+            "href": "https://www.nbcot.org/get-certified/eligibility"
+          },
+          {
+            "label": "New York occupational therapist licensing",
+            "href": "https://www.op.nysed.gov/professions/occupational-therapists/license-requirements"
+          }
+        ]
+      },
+      {
+        "name": "Speech-language pathology certification",
+        "officialScope": "ASHA sets CCC-SLP certification standards. The pathway includes qualifying education, supervised clinical work and a Clinical Fellowship.",
+        "workplaceBoundary": "The certificate and state authorization are distinct. Check which standards apply at your application date and how a school or clinical employer screens for its own job.",
+        "verificationTips": "Identify the date and supervision conditions for your first paid work.",
+        "officialLinks": [
+          {
+            "label": "Apply for ASHA certification",
+            "href": "https://www.asha.org/certification/slpcertification/"
+          },
+          {
+            "label": "ASHA certification standards changes",
+            "href": "https://www.asha.org/certification/certification-standards-changes/"
+          }
+        ]
+      },
+      {
+        "name": "California and New York SLP routes",
+        "officialScope": "California publishes a Required Professional Experience temporary license route for in-state supervised experience. New York publishes a limited-license route for supervised experience and specific conditions.",
+        "workplaceBoundary": "A professional license, a limited practice authorization and a school-specific credential are separate questions. Neither state’s example supplies a rule for the whole country.",
+        "verificationTips": "Ask which credential governs the specific setting and which role can supervise the work.",
+        "officialLinks": [
+          {
+            "label": "California Speech-Language Pathologist licensing",
+            "href": "https://speechandhearing.ca.gov/applicants/slp/index.html"
+          },
+          {
+            "label": "New York SLP license requirements",
+            "href": "https://www.op.nysed.gov/professions/speech-language-pathology/license-requirements"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check the offer terms",
+    "interviewChecklistQuestions": [
+      {
+        "label": "First paid date",
+        "question": "Which practicum, fellowship or license step changes what work I can do for pay?"
+      },
+      {
+        "label": "Clinical mix",
+        "question": "What patient or student assignments count toward grade, experience or supervision?"
+      },
+      {
+        "label": "Schedule",
+        "question": "How are travel time, follow-up meetings and canceled visits handled?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check one skill and one working condition",
+    "summary": "Use the paper selection records to identify the work that interests you. Check the demands of a real role separately.",
+    "skillsHeading": "Skills I want to practice",
+    "skillsOptions": [
+      {
+        "id": "context",
+        "track": "roleA",
+        "label": "Write an observation about access",
+        "summary": "Record position, material and assistance before describing how a person used the board.",
+        "interviewQuestions": [
+          "What access evidence does this employer expect from a new OT on an AAC team?"
+        ]
+      },
+      {
+        "id": "routine",
+        "track": "roleA",
+        "label": "Make a context comparison",
+        "summary": "Choose a routine and describe the setting detail a colleague would need to recreate the observation on paper.",
+        "interviewQuestions": [
+          "How often does the role observe participation outside a treatment room?"
+        ]
+      },
+      {
+        "id": "message",
+        "track": "roleB",
+        "label": "Separate input from message",
+        "summary": "Label a selection, resulting message and evidence of intent in a mock record. Flag what the record cannot establish.",
+        "interviewQuestions": [
+          "How does someone in this opening learn to review AAC trial evidence?"
+        ]
+      },
+      {
+        "id": "support",
+        "track": "roleB",
+        "label": "Document a partner’s contribution",
+        "summary": "Describe the exact prompt, then write a second note with no prompt. Keep those conditions visible in a short summary.",
+        "interviewQuestions": [
+          "Who reviews notes with a new clinician after a communication partner changes the setup?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions I can work with",
+    "conditionsOptions": [
+      {
+        "id": "movement",
+        "track": "roleA",
+        "label": "Work across activity setups",
+        "summary": "Check your tolerance for changing environments, physical demands and movement between sites during the week.",
+        "interviewQuestions": [
+          "How does the team plan travel and book tasks that require a different room or setup?"
+        ]
+      },
+      {
+        "id": "priority",
+        "track": "roleA",
+        "label": "Make time for coordination",
+        "summary": "Balancing records across departments can be more time-consuming than the visit. Verify the number of regular meetings.",
+        "interviewQuestions": [
+          "What part of the week is protected for consultation and evaluation writing?"
+        ]
+      },
+      {
+        "id": "variety",
+        "track": "roleB",
+        "label": "Choose a caseload you want",
+        "summary": "Check whether the actual role prioritizes AAC, speech, language or another service area and what supervision is available.",
+        "interviewQuestions": [
+          "What were the most recent assignments given to a new clinician?"
+        ]
+      },
+      {
+        "id": "pace",
+        "track": "roleB",
+        "label": "Balance communication and reporting",
+        "summary": "Compare a string of sessions with a day that involves meetings and longer evaluations. Check interruptions and time to review.",
+        "interviewQuestions": [
+          "Which administrative duties enter the caseload calculation?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring one example question about the role’s first assignment, its reviewer and a paid time boundary."
+    ],
+    "crossTrackNote": "The skills and the conditions answer different career questions. Keep each list separate.",
+    "offlinePrintHint": "Print your questions and compare two actual openings side by side."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a picture-menu record",
+    "summary": "Pick one track. Read the form fields and mock paper entries. Write a handoff about evidence. You need no equipment or actual student information.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Minnesota STAR AAC Form 3, page 2",
+        "href": "https://mn.gov/admin-stat/star/AACform3.pdf#page=2",
+        "note": "The table distinguishes partner, activity, selection, message and prompting. The cover page separately records access method."
+      },
+      {
+        "label": "AOTA Occupational Profile",
+        "href": "https://www.aota.org/-/media/corporate/files/practice/manage/documentation/aota-occupational-profile-template.pdf",
+        "note": "Use the form’s activity and context fields as a model for an access note."
+      },
+      {
+        "label": "AOTA template fields and examples",
+        "href": "https://blog.aota.org/optimizing-client-care-with-the-aota-occupational-profile-template",
+        "note": "AOTA lists the template's priorities, activity and context fields."
+      }
+    ],
+    "factSummaryHeading": "Paper inputs: ",
+    "factSummary": "Case L-6 involves choosing lunch using a two-symbol board.\n\nOn Feb. 3 the OT recorded a vertical board, two touches in four opportunities and no partner prompt. Intent was not confirmed. On Feb. 10 the SLP recorded a tilted board, three touches in four opportunities and a spoken category cue in each opportunity. Message intent was not confirmed then either. \n\nThe OT owns access review and the SLP owns communication review. The school team considers service changes. Keep the current arrangement active in this exercise.",
+    "taskA": {
+      "title": "Track A — Prepare an access handoff",
+      "instruction": "Read for one minute, write for three and check for one. Record both setups, counts and cue conditions. Give the SLP a precise comparison question and flag the decision that remains open."
+    },
+    "taskB": {
+      "title": "Track B — Prepare a communication note",
+      "instruction": "Read for one minute, write for three and check for one. Record counts and support, then explain why selection counts are not confirmed messages. Assign access review and service decisions."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track and meet both common checks and both checks for your track.",
+    "rubricItems": [
+      "Common: Preserve both dates, touch counts and prompt conditions.",
+      "Common: Keep the current arrangement and route any program decision to the school team.",
+      "Track A: Name the two positions and identify the simultaneous cue change as a comparison gap.",
+      "Track A: Keep the OT’s access review separate from the SLP’s message interpretation.",
+      "Track B: Do not label the touches as confirmed messages. Intent is unknown.",
+      "Track B: Keep the original assisted trial and send access questions to the OT."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Feb. 3 shows two of four touches with a vertical board and no prompt. Feb. 10 shows three of four with a tilted board and a spoken category cue each time. As the OT I own access review. Ask the SLP to preserve and interpret the message evidence. Intent remains unverified. A fair setup comparison would need the same cue condition. Keep the current arrangement active and refer any service change to the school team.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Keep both records. Feb. 3 has two of four touches on a vertical board without a prompt. Feb. 10 has three of four on a tilted board with a spoken category cue each time. Neither trial verifies the intended message. I would preserve the supported trial as recorded and leave the access comparison with the OT. I own communication interpretation. The school team handles service changes, and the current arrangement stays active."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Four weeks of access and communication records",
+    "summary": "Use the public forms and mock inputs only. Submit a completed artifact each week with dates, context and any unresolved item.",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "Occupational therapist track",
+        "badge": "Participation and access",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use AOTA’s occupational profile form to write a completed mock description of a classroom or workplace routine. Include a priority, a barrier and two observable conditions."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the access-method and trial details on Minnesota Form 3. Create a record comparing two mock setups while keeping partner prompting the same. Mark each observation source."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use ASHA’s AAC collaboration section to write a referral and feedback exchange. Attach an explicit question for the SLP and two access observations to preserve."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the IDEA related-service definition and AOTA context fields to prepare a paper participation summary. Identify one school activity and an unresolved question for the team."
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "Speech-language pathologist track",
+        "badge": "Message evidence",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use Minnesota Form 3’s trial table to complete two mock communication records. Include date, partner, message status and cue for each."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the ASHA AAC feature-matching section to compare two paper communication displays. Record vocabulary, possible access method and a question the team would verify."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use Minnesota’s toolkit natural-environment form to draft two handoffs across communication partners. Show which features can be compared and which condition changes."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use ASHA’s AAC assessment guidance and CMS documentation categories to compile a mock review packet. Index original records and preserve one unverified inference."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the next tool to compare the tasks you enjoy, a role you are considering or an employer’s work conditions.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Review six RIASEC work interests and the three-letter code.",
+        "purposeHint": "Use this when deciding which work activities to sample.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use this when deciding what work arrangement you would accept.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two job profiles side by side",
+        "description": "Compare two U.S. career profiles by duties and work preferences.",
+        "purposeHint": "Use this when a different role enters your shortlist.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your next action",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Prepare for a structured interview",
+        "description": "Record the job conditions and questions you want to verify.",
+        "purposeHint": "Use this when you have a placement, school or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read both career profiles",
+    "profileLinks": [
+      {
+        "label": "Occupational Therapists",
+        "href": "/en/career/jobs/occupational-therapists"
+      },
+      {
+        "label": "Speech-Language Pathologists",
+        "href": "/en/career/jobs/speech-language-pathologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What separates OT and speech-language pathology?",
+      "answer": "OT evaluates and supports participation in meaningful activities. SLP evaluates and treats communication and swallowing within its scope. Communication access can involve both professionals. Compare whether the job asks you to own an activity, access and function record or a speech, language and communication record."
+    },
+    {
+      "id": "aac",
+      "question": "Can both work on AAC?",
+      "answer": "Yes, they can collaborate. The SLP has a central role in AAC assessment and intervention. An OT may contribute information on access and participation. The person and their communication partners supply important context. The best clue to your daily work is which part of a real assessment the employer assigns you."
+    },
+    {
+      "id": "selection",
+      "question": "Does a selection show what someone meant?",
+      "answer": "A recorded activation and an intended message are different observations. Look for how the choice was produced, what support occurred and what evidence confirms intent. A clinician can use this context to decide which comparison is warranted under the assignment."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare OT and SLP offers?",
+      "answer": "Start by separating salary, visit pay, coverage premiums and allowances. Read the grade description for responsibility such as complex evaluation, program consultation or caseload ownership. Ask for a sample first-month assignment list to spot jobs confined to copied notes or coverage without substantive evaluation. Compare same-city guaranteed hours, documentation and meeting time, benefits, travel and the first paid date including fellowship."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "Approved software can tabulate known trial counts or summarize an authorized document. Word’s Copilot documents that summary feature. OT checks that setup and access are accurate. SLP verifies prompting, selection and evidence of intent in the original records. Neither clinician can infer intent from the text alone. Use the employer’s data controls and review."
+    },
+    {
+      "id": "training",
+      "question": "Which program should I consider if I want school or clinic work?",
+      "answer": "Start with the role you want to practice, then confirm relevant placements and credentials. In OT compare the settings and fieldwork often listed by programs. In SLP compare clinical placements, the route for supervised post-degree experience and any school requirements. Ask for the dates when you become eligible for each paid setting."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "jobs",
+      "title": "U.S. occupation tasks and national wages",
+      "links": [
+        {
+          "label": "BLS occupational therapists",
+          "href": "https://www.bls.gov/ooh/healthcare/occupational-therapists.htm"
+        },
+        {
+          "label": "BLS speech-language pathologists",
+          "href": "https://www.bls.gov/ooh/healthcare/speech-language-pathologists.htm"
+        },
+        {
+          "label": "O*NET OT",
+          "href": "https://www.onetonline.org/link/summary/29-1122.00#Tasks"
+        },
+        {
+          "label": "O*NET SLP",
+          "href": "https://www.onetonline.org/link/summary/29-1127.00#Tasks"
+        },
+        {
+          "label": "BLS May 2025 national index",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm"
+        },
+        {
+          "label": "OEWS wage definitions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "Credentials and educational services",
+      "links": [
+        {
+          "label": "California SLP licensing",
+          "href": "https://speechandhearing.ca.gov/applicants/slp/index.html"
+        },
+        {
+          "label": "New York SLP licensing",
+          "href": "https://www.op.nysed.gov/professions/speech-language-pathology/license-requirements"
+        },
+        {
+          "label": "New York OT licensing",
+          "href": "https://www.op.nysed.gov/professions/occupational-therapists/license-requirements"
+        },
+        {
+          "label": "California occupational therapy regulations",
+          "href": "https://bot.ca.gov/board_activity/laws_regs/cc_regulations.shtml"
+        },
+        {
+          "label": "NBCOT exam eligibility",
+          "href": "https://www.nbcot.org/get-certified/eligibility"
+        },
+        {
+          "label": "ASHA certification",
+          "href": "https://www.asha.org/certification/slpcertification/"
+        },
+        {
+          "label": "ASHA certification timing",
+          "href": "https://www.asha.org/certification/certification-standards-changes/"
+        },
+        {
+          "label": "IDEA related services",
+          "href": "https://sites.ed.gov/idea/regs/b/a/300.34"
+        }
+      ]
+    },
+    {
+      "id": "forms",
+      "title": "Communication and participation records",
+      "links": [
+        {
+          "label": "ASHA AAC Practice Portal",
+          "href": "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/"
+        },
+        {
+          "label": "Minnesota AAC Toolkit",
+          "href": "https://mn.gov/admin/star/resources/aac-consideration-toolkit/"
+        },
+        {
+          "label": "Minnesota STAR Form 3",
+          "href": "https://mn.gov/admin-stat/star/AACform3.pdf#page=2"
+        },
+        {
+          "label": "AOTA occupational profile form",
+          "href": "https://www.aota.org/-/media/corporate/files/practice/manage/documentation/aota-occupational-profile-template.pdf"
+        },
+        {
+          "label": "Medicare therapy documentation",
+          "href": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/bp102c15.PDF#page=187"
+        },
+        {
+          "label": "Federal Student Aid offer evaluation",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        },
+        {
+          "label": "Microsoft Word summary feature",
+          "href": "https://support.microsoft.com/en-us/word/copilot/create-a-summary-of-your-document-with-copilot-in-word"
+        }
+      ]
+    }
+  ]
+}

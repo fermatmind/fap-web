@@ -1,0 +1,615 @@
+{
+  "pairId": "captains-mates-and-pilots-of-water-vessels-vs-riggers",
+  "locale": "en",
+  "title": "Vessel Captains vs. Riggers: Direct the Vessel or Prepare the Load?",
+  "shortTitle": "Vessel Captains vs. Riggers",
+  "description": "Compare vessel officer and rigger work, pay, training and cargo handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A vessel is waiting at a dock while a construction team discusses moving a cargo item. The vessel officer needs an accurate vessel and cargo handoff; the rigger needs the assigned load, equipment and site information. A note can identify what is missing and who should review it. It does not establish that a load is rigged correctly, that the vessel is ready or that anyone may begin a lift.\n\nCaptains, mates and pilots of water vessels direct or supervise vessel operations. Riggers prepare and work with equipment used to move loads, under the procedures and qualifications relevant to the job. One vessel project may involve both occupations, but steering or supervising a vessel is different from rigging a load. Job titles do not settle who controls a particular operation: ask about the vessel, worksite, assigned tasks and decision makers.\n\nO*NET lists Holland RCE for the water-vessel occupation and RC for riggers. FermatMind's rigger occupational profile records RCI, a three-axis ranking that differs from O*NET's current two-letter display. These are occupational interest descriptions, not individual scores, evidence of competence or permission to operate equipment.\n",
+    "roleA": {
+      "badgeTitle": "Vessel captain or mate",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Ferry captain, mate, harbor pilot",
+      "keywords": "Vessel, cargo, watch, crew"
+    },
+    "roleB": {
+      "badgeTitle": "Rigger",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Rigging specialist, rigger apprentice",
+      "keywords": "Load, rigging, equipment, handoff"
+    },
+    "interviewBoundaryTitle": "What is the assigned operation?",
+    "interviewBoundaryQuestions": [
+      "Which vessel, load and worksite does the role cover?",
+      "Who evaluates qualifications and authorizes each operation?"
+    ],
+    "riasecBoundaryNote": "O*NET currently displays RC for riggers; the FermatMind profile records RCI. Interests do not establish competence or authorization."
+  },
+  "topology": {
+    "title": "One cargo request, two responsibilities",
+    "summary": "Two roles document a shared cargo request while preserving their distinct authority.",
+    "ariaLabel": "Vessel and rigging handoff",
+    "leftZoneTitle": "Vessel role",
+    "leftSteps": [
+      {
+        "title": "Identify",
+        "detail": "Record the vessel and cargo reference."
+      },
+      {
+        "title": "Review",
+        "detail": "Identify the missing vessel and cargo records."
+      },
+      {
+        "title": "Communicate",
+        "detail": "Send the handoff question to the rigger."
+      }
+    ],
+    "centerZoneTitle": "Shared handoff",
+    "upperBridge": {
+      "title": "Identity",
+      "line1": "Keep the vessel and cargo item distinct.",
+      "line2": "Mark missing load and site information."
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "A coordinator approves only the paper note.",
+      "line2": "Actual lifting and vessel movement need separate decisions."
+    },
+    "rightZoneTitle": "Rigging role",
+    "rightSteps": [
+      {
+        "title": "Identify",
+        "detail": "Record the assigned cargo item."
+      },
+      {
+        "title": "Review",
+        "detail": "Identify missing weight and site information."
+      },
+      {
+        "title": "Communicate",
+        "detail": "Return open questions to the vessel role and coordinator."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Both workers communicate around valuable equipment and changing conditions, but they use different evidence. A vessel officer can keep a cargo and vessel record coherent. A rigger can ask whether the load and equipment information needed for an assigned lift has been verified. Neither should infer that the other person's title means the whole operation is authorized. Ask who accepts the handoff, who checks missing information and who has authority over the actual lift and vessel.",
+    "roleAColumn": "Vessel captain or mate",
+    "roleBColumn": "Rigger",
+    "expandButtonLabel": "Show entry and training, working cost and credentials",
+    "collapseButtonLabel": "Hide entry and training, working cost and credentials",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main output",
+        "roleA": "A vessel movement, watch or cargo-related handoff within the assigned role.",
+        "roleB": "Rigging work and load-related communication within the assigned equipment and qualifications.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Evidence",
+        "roleA": "Vessel identity, cargo record, crew status, waterway and operational plan.",
+        "roleB": "Load identity and weight, lift plan, equipment information, work area and assigned authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Charts, radio, vessel records, navigation instruments and cargo documentation.",
+        "roleB": "Cables, pulleys and winches for moving or supporting loads; gear and inspection records appropriate to the job.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "People",
+        "roleA": "Master, mate, crew, shoreside coordinators and, where assigned, a harbor pilot.",
+        "roleB": "Lift supervisor, crane operator, signal person, vessel crew and other site workers.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Decision boundary",
+        "roleA": "A ship's master, mate and state harbor pilot can hold different responsibilities.",
+        "roleB": "A qualified rigger's demonstrated ability is task-specific; a certificate or title alone is not universal authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Entry and training",
+        "roleA": "Coast Guard-approved training and sea service vary by role; some employers prefer maritime-academy degrees.",
+        "roleB": "Ask about paid supervised training, the exact equipment and how the employer evaluates the assigned work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Working cost",
+        "roleA": "Watches, vessel conditions, weather and time away from home depend on the assignment.",
+        "roleB": "Variable sites, physical work, weather, communication and attention around moving loads can be demanding.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Credentials",
+        "roleA": "Federal endorsements and state harbor-pilot licenses have distinct scopes.",
+        "roleB": "Construction and general-industry qualification rules depend on the work; qualification is not automatically a state license.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One cargo request, two responsibilities",
+    "summary": "An invented coordinator receives one request for cargo item C-4 associated with vessel V-12 and a shore construction project. Vessel mate Ana records the vessel and item identifiers and sends rigger Ben a request for the current cargo information needed for a handoff. Ben returns a paper list identifying missing load weight and site information to Ana and coordinator Morgan Lee. The exercise supplies no actual load, rigging, vessel condition, worker position or operational approval.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "Lee may close the simulated paper handoff after Ana's request and Ben's response name the same vessel and item, missing facts are marked and a next reviewer is identified. Ana and Ben correct their own notes; Lee approves the paper record only. An unresolved weight or conflicting identifier remains open for escalation. A completed note does not authorize a lift, rigging, cargo transfer, vessel movement or equipment release.",
+    "triggerCaveat": "This invented paper handoff does not authorize rigging, lifting or vessel movement.",
+    "rows": [
+      {
+        "stage": "Vessel record",
+        "roleLabel": "Vessel mate",
+        "tone": "roleA",
+        "verifiedFacts": "The invented request names vessel V-12 and cargo item C-4.",
+        "openGaps": "The current vessel and cargo records are not supplied.",
+        "actionAndApproval": "Ana sends the shared cargo request to Ben."
+      },
+      {
+        "stage": "Load information",
+        "roleLabel": "Rigger",
+        "tone": "roleB",
+        "verifiedFacts": "Ben receives the same vessel and item references.",
+        "openGaps": "Current load weight and site information are not supplied.",
+        "actionAndApproval": "Ben returns the missing-input list to Ana and Lee."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Complete or escalate the paper handoff",
+    "recoveryAcceptanceCriteria": "Lee may close the simulated paper handoff after Ana's request and Ben's response name the same vessel and item, missing facts are marked and a next reviewer is identified. Ana and Ben correct their own notes; Lee approves the paper record only. An unresolved weight or conflicting identifier remains open for escalation. A completed note does not authorize a lift, rigging, cargo transfer, vessel movement or equipment release.",
+    "defenseLayerNote": "The OSHA examples below concern cranes and derricks in construction. They are useful for reading the scope of a numbered rule, but they do not establish which requirements apply to every shipboard cargo operation. A real project needs its own current work plan, equipment and load information, applicable rules, qualified personnel and decisions by the responsible parties. The invented case makes none of those determinations."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and jurisdiction",
+    "summary": "Compare national employee wages and the actual job scope.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS annual 10th, 25th, median, 75th and 90th percentiles for captains, mates and pilots of water vessels are $47,420, $63,880, $92,460, $127,180 and $170,640. Riggers have corresponding national figures of $40,680, $48,210, $62,640, $80,180 and $97,850. The rigger 90th percentile is above the vessel category's median, even though its median is lower. These employee distributions cover different settings and experience levels; they are not a promise about an individual's first job or the effect of changing careers.\n\nOEWS measures gross straight-time wages of wage and salary workers, excluding self-employed workers, overtime and shift differentials. Certain production bonuses and commissions are included; nonproduction bonuses are excluded. Benefits are not included in the quoted wage. A vessel offer may describe pay by rotation, day or year. A rigging offer may state an hourly rate and separate overtime, travel or jobsite terms. Request written paid-time and expense details before converting either offer into an annual comparison.\n\nFor a five-year estimate, add assumed gross monthly earnings for each paid period and subtract net tuition, required fees and borrowing costs. List medical checks, required equipment and travel separately; compare taxes and benefits instead of treating the result as take-home pay. A paid rigging trainee, a deck entrant and a maritime-academy student can start earning at different times. Use actual school costs, wages and paid instruction, and test what happens if training or hiring takes longer.",
+    "certs": [
+      {
+        "name": "Merchant mariner credentials",
+        "officialScope": "The US Department of Transportation Maritime Administration describes Coast Guard merchant mariner credentials and licensed and unlicensed endorsements. The endorsement, medical requirements and sea service depend on the work and route. BLS notes that some water-transportation employers prefer a maritime-academy bachelor's degree. An academy and a paid deck-entry path can have different costs and timing; ask the Coast Guard, school and employer which requirements apply to the actual vessel role.",
+        "workplaceBoundary": "An endorsement depends on the actual role and vessel.",
+        "verificationTips": "Ask the Coast Guard and employer about the assignment.",
+        "officialLinks": [
+          {
+            "label": "MARAD: Military to Mariner",
+            "href": "https://www.maritime.dot.gov/outreach/military-mariner"
+          },
+          {
+            "label": "BLS water transportation",
+            "href": "https://www.bls.gov/ooh/transportation-and-material-moving/water-transportation-occupations.htm"
+          }
+        ]
+      },
+      {
+        "name": "OSHA construction rigging",
+        "officialScope": "For cranes and derricks in construction, OSHA 1926.1404(r)(1) requires the employer to ensure a qualified rigger performs rigging used for assembly or disassembly. OSHA 1926.1425(c)(3) requires a qualified rigger to rig materials in the specified fall-zone circumstances. The surrounding provisions contain additional conditions. These examples do not decide the rules for all maritime loading or prove that a particular worker is qualified. Ask the employer which standard and task apply, who evaluates competency and what supervision and training are paid.",
+        "workplaceBoundary": "Construction rules do not automatically establish every shipboard requirement.",
+        "verificationTips": "Check the actual work, standard and employer evaluation.",
+        "officialLinks": [
+          {
+            "label": "OSHA 1926.1404",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1404"
+          },
+          {
+            "label": "OSHA 1926.1425",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1425"
+          }
+        ]
+      },
+      {
+        "name": "California and Washington examples",
+        "officialScope": "California's Division of Occupational Safety and Health general-industry rule section 4999 addresses load rigging by a qualified person or a trainee under direct visual supervision. Washington Labor & Industries describes different construction requirements for crane riggers and other material handling; its crane-rigger example requires a documented written and practical examination. These are two named state examples with specific scopes, not a claim that every rigger needs the same state license. Verify the actual work, equipment and jurisdiction with the employer and responsible agency.",
+        "workplaceBoundary": "A qualification requirement is not automatically a state license.",
+        "verificationTips": "Check work scope and jurisdiction with the responsible agency.",
+        "officialLinks": [
+          {
+            "label": "California DIR section 4999",
+            "href": "https://www.dir.ca.gov/title8/4999.html"
+          },
+          {
+            "label": "Cal/OSHA 2022 construction guide",
+            "href": "https://www.dir.ca.gov/dosh/dosh_publications/constguideonline.pdf#page=19"
+          },
+          {
+            "label": "Washington L&I rigging safety",
+            "href": "https://lni.wa.gov/forms-publications/F417-253-000.pdf"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the assigned work",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Which vessel, load, equipment and worksite does the role cover?"
+      },
+      {
+        "label": "Review",
+        "question": "Who verifies missing information and authorizes each operation?"
+      },
+      {
+        "label": "Training",
+        "question": "What paid instruction and evaluation are provided?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two paper portfolios",
+    "summary": "Work with public sources and invented records. Do not handle rigging, enter a worksite, operate a vessel or crane, choose a lifting method or claim that a paper portfolio qualifies anyone. Record source names, section numbers and unknowns so a reviewer can distinguish a sourced fact from a question.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Vessel officer",
+        "badge": "Vessel",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's vessel-officer Tasks. Prepare a source-cited map showing one cargo-related task, one navigation task and a handoff to an invented shore coordinator. Mark the vessel, cargo and actual authority unknown."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read NOAA Office of Coast Survey’s “How accurate are nautical charts?” Make a source-cited card identifying two reasons chart data quality can vary and two questions about the date and accuracy of an actual chart. Mark the invented vessel and current conditions unknown; do not choose a route or speed."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read DOT Maritime Administration's Military to Mariner page. Build a source-cited checklist for an invented applicant naming the Coast Guard's credentialing role and the licensed and unlicensed categories described; mark personal eligibility, vessel and route unknown."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read BLS water transportation career information. Write two questions comparing paid deck experience with an academy path, including degree preference, program cost and paid months. Identify any source fact separately from your own budget assumptions."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Rigger",
+        "badge": "Load",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's Riggers Tasks. Make a source-cited task map identifying three different duties and a question about who supervises each. Do not perform or describe a rigging procedure."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the California Cal/OSHA 2022 Construction Pocket Guide, printed pages 34–35, and Washington Labor & Industries' rigging safety fact sheet. Note the guide is historical and consult current rules for actual work. Prepare a two-state question card distinguishing the described work scopes, training or evaluation and the responsible employer; do not treat either example as a universal individual license."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read OSHA 1926.1404(d) on crew instructions. Draft an invented briefing checklist with fields for assigned tasks, associated hazards and locations to avoid, citing the paragraph. Leave site-specific hazards and responsible personnel blank for the employer; do not use it as an operational plan."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the O*NET Riggers wage table and Tasks to create an employer-interview sheet about equipment, paid supervision, shifts, travel and progression. Quote the correct source year and explain that a national wage percentile is not a starting offer; leave actual employer terms unknown."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions",
+    "summary": "Vessel work can involve a local ferry, tug or a longer rotation aboard another vessel. A mate may hand over watch or cargo information to the master and coordinate with shore personnel. A separate harbor pilot can bring local knowledge under a state pilotage system. Ask about the vessel, route, watch schedule, crew size, training, time away and who pays for travel or credential renewal. Similar job titles can conceal very different responsibilities and living arrangements.\n\nRigging jobs can occur in construction, manufacturing, shipyards or other settings with different equipment and legal frameworks. O*NET lists selecting cables, pulleys and winches for the load and facilities, signaling workers during moves, and testing rigging among rigger tasks. A worker may also inspect assigned gear and coordinate with a lift team under the employer’s procedures; the specific equipment and supervision depend on the assignment. The actual employer decides task assignments and evaluates qualifications within the applicable requirements. Ask about the load types, site travel, shifts, paid practical training and the procedure for reporting missing or conflicting information. Reading a rule or holding a general certificate does not prove competence for every load.\n\nA vessel worker can bring clear communication and situational awareness into a rigging team, then learn the specific equipment and be evaluated for the assigned task. A rigger can bring load documentation and teamwork into a maritime path, then obtain the sea service and endorsement for the vessel role. Neither transfer is automatic. Before paying for a course, ask which credential the employer recognizes, what supervised practice is available and whether training time is paid.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Vessel handoff",
+        "summary": "Identify the vessel, cargo and open questions.",
+        "interviewQuestions": [
+          "Who reviews the vessel record?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Load record",
+        "summary": "Identify missing load and worksite information.",
+        "interviewQuestions": [
+          "Who reviews the lift information?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Cargo communication",
+        "summary": "Keep the item identifier and vessel status distinct.",
+        "interviewQuestions": [
+          "How are cargo conflicts reported?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Task qualification",
+        "summary": "Ask how the employer evaluates the assigned task.",
+        "interviewQuestions": [
+          "Who assesses practical competence?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Rotations",
+        "summary": "Ask about vessel, watches and time away.",
+        "interviewQuestions": [
+          "Who pays credential renewal?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Jobsite schedule",
+        "summary": "Ask about equipment, weather and paid instruction.",
+        "interviewQuestions": [
+          "What time is paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Credential scope",
+        "summary": "Identify the role, route and endorsement.",
+        "interviewQuestions": [
+          "Which endorsement matters?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Work jurisdiction",
+        "summary": "Check equipment, jurisdiction and supervision.",
+        "interviewQuestions": [
+          "Which rule covers this work?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who verifies the record and authorizes each operation?"
+    ],
+    "crossTrackNote": "A paper note does not authorize rigging, a lift or vessel movement.",
+    "offlinePrintHint": "Bring these questions to an employer or school."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Document two scoped construction rules",
+    "summary": "Spend five minutes on one track. Construction rules do not settle shipboard requirements or authorize work.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "O*NET vessel officer tasks",
+        "href": "https://www.onetonline.org/link/details/53-5021.00",
+        "note": "Read the cargo-handling tasks."
+      },
+      {
+        "label": "OSHA 1926.1404(r)",
+        "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1404",
+        "note": "Read the rigging paragraph."
+      },
+      {
+        "label": "OSHA 1926.1425(c)",
+        "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1425",
+        "note": "Read the fall-zone conditions."
+      }
+    ],
+    "factSummary": "An invented training coordinator Morgan Lee requests separate paper notes on one hypothetical shore construction crane request and a vessel-side cargo handoff. The request identifies vessel V-12 and cargo item C-4 but gives no current load weight or vessel loading record. Lee approves the notes; assigned staff correct their own notes. No live vessel, load, equipment, worker position or applicable jurisdiction is supplied; the identifiers are invented. The exercise authorizes no rigging, lifting, equipment operation, vessel movement or release.",
+    "taskA": {
+      "title": "Track A · Vessel note",
+      "instruction": "Prepare a vessel-side handoff to Lee naming invented vessel V-12 and cargo item C-4. Cite one O*NET vessel-officer task concerning cargo loading, and cite OSHA's rule and paragraph for a qualified rigger when rigging is used for crane assembly/disassembly, stating the employer's responsibility. Give two current vessel or shore-operation inputs needed before an actual handoff. Explain why the construction paragraph alone cannot establish which maritime rule applies or authorize a lift."
+    },
+    "taskB": {
+      "title": "Track B · Rigging note",
+      "instruction": "Cite OSHA's rule and paragraph requiring a qualified rigger for the specified fall-zone activity, and identify the stated worker activity and location conditions in paragraph (c). Give two current load or worksite inputs needed before assessing a real operation. Distinguish Lee approving the paper note from assigned staff correcting it, and explain why reading the rule does not establish a worker's qualification or authorize a lift."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite OSHA and the correct numbered paragraph; give two missing current inputs.",
+      "Common: Keep the construction example separate from unverified shipboard rules; escalate conflicts or missing records to Lee.",
+      "Track A: Name V-12, C-4 and Lee; cite an O*NET cargo task, the assembly/disassembly context and employer responsibility.",
+      "Track A: Explain why the provision cannot establish a maritime rule or authorize a lift.",
+      "Track B: Identify the fall-zone activity and location, separate approval from correction and state qualification and lift limits."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: the invented handoff concerns vessel V-12 and cargo item C-4. O*NET's Captains, Mates, and Pilots of Water Vessels Tasks include observing cargo loading or unloading for handling and storage specifications. OSHA 1926.1404(r)(1) requires the employer to ensure a qualified rigger performs rigging used for construction crane assembly or disassembly. Current load weight and the vessel loading record are missing. The construction provision alone cannot determine the maritime rule or authorize a lift. Keep conflicts or missing records open and escalate them to Lee.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "OSHA 1926.1425(c)(3) requires a qualified rigger to rig materials when employees are in the fall zone hooking, unhooking or guiding the load, or making its initial connection to a component or structure. The current load weight and worker positions are missing. Morgan Lee approves the paper note; assigned staff correct their own notes. The construction rule cannot establish shipboard rules, a worker's qualification or lift authorization. Keep conflicts or missing records open and escalate them to Lee."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Vessel Captains",
+        "href": "/en/career/jobs/captains-mates-and-pilots-of-water-vessels"
+      },
+      {
+        "label": "Riggers",
+        "href": "/en/career/jobs/riggers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher national median?",
+      "answer": "May 2025 OEWS reports $92,460 for captains, mates and pilots of water vessels and $62,640 for riggers. These figures cover employees across employers and experience levels, not the starting wage for a particular vessel or site."
+    },
+    {
+      "id": "2",
+      "question": "Do the wage distributions overlap?",
+      "answer": "The rigger 90th percentile is $97,850, above the vessel category's $92,460 median. Those points come from separate occupational distributions; they do not predict an individual's pay or a raise from switching."
+    },
+    {
+      "id": "3",
+      "question": "Are overtime and bonuses included?",
+      "answer": "OEWS measures gross straight-time employee wages and excludes overtime, shift differentials and self-employment. Certain production bonuses and commissions are included; nonproduction bonuses are excluded. Ask the employer about paid time, travel and any shift or incentive terms."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare offers and advancement?",
+      "answer": "Compare positions in the same market at similar experience and paid hours or days. Separate base wages from overtime, travel, accommodation, benefits and required equipment. Ask whether vessel endorsements, load complexity, supervisory duties, documented qualifications or site assignments affect grade, raises or bonuses. Routine records are valuable; ask when a trainee can progress to supervised technical work rather than only passing documents. A certificate or job title does not guarantee a higher grade."
+    },
+    {
+      "id": "5",
+      "question": "How can I estimate training cash flow?",
+      "answer": "Add assumed gross earnings for each paid month over five years and subtract net tuition, required fees and borrowing costs. List medical, equipment and travel separately and compare taxes and benefits. Confirm whether sea service, a rigging apprenticeship or practical instruction is paid, and budget for a longer training period."
+    },
+    {
+      "id": "6",
+      "question": "Does an OSHA construction provision govern every shipboard lift?",
+      "answer": "No. The examples on this page are specific construction crane provisions. The actual operation, location, equipment and applicable maritime or other rules must be determined for the job; a paper exercise cannot make that determination."
+    },
+    {
+      "id": "7",
+      "question": "Can AI do these jobs in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public document; this example does not establish that any employer uses the product. A summary may invent a weight, confuse identifiers or apply a rule in the wrong jurisdiction. Verify actual records and follow employer and agency procedures; generated text cannot evaluate a worker, rig a load or authorize a lift or vessel movement."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET vessel officers",
+          "href": "https://www.onetonline.org/link/details/53-5021.00"
+        },
+        {
+          "label": "Vessel officer wages",
+          "href": "https://www.onetonline.org/link/localwages/53-5021.00"
+        },
+        {
+          "label": "O*NET riggers",
+          "href": "https://www.onetonline.org/link/details/49-9096.00"
+        },
+        {
+          "label": "Rigger wages",
+          "href": "https://www.onetonline.org/link/localwages/49-9096.00"
+        },
+        {
+          "label": "BLS wage technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS water transportation",
+          "href": "https://www.bls.gov/ooh/transportation-and-material-moving/water-transportation-occupations.htm"
+        }
+      ]
+    },
+    {
+      "id": "rigging",
+      "title": "Federal and state sources",
+      "links": [
+        {
+          "label": "NOAA: nautical chart accuracy",
+          "href": "https://nauticalcharts.noaa.gov/updates/how-accurate-are-nautical-charts/"
+        },
+        {
+          "label": "MARAD: Military to Mariner",
+          "href": "https://www.maritime.dot.gov/outreach/military-mariner"
+        },
+        {
+          "label": "OSHA 1926.1404",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1404"
+        },
+        {
+          "label": "OSHA 1926.1425",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1425"
+        },
+        {
+          "label": "California DIR section 4999",
+          "href": "https://www.dir.ca.gov/title8/4999.html"
+        },
+        {
+          "label": "Cal/OSHA 2022 construction guide",
+          "href": "https://www.dir.ca.gov/dosh/dosh_publications/constguideonline.pdf#page=19"
+        },
+        {
+          "label": "Washington L&I rigging safety",
+          "href": "https://lni.wa.gov/forms-publications/F417-253-000.pdf"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

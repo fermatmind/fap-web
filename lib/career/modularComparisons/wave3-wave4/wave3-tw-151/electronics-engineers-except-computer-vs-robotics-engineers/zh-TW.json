@@ -1,0 +1,599 @@
+{
+  "pairId": "electronics-engineers-except-computer-vs-robotics-engineers",
+  "locale": "zh-TW",
+  "title": "電子工程師 vs 機器人工程師：訊號附件和場域評估，哪一份還不能驗收",
+  "description": "以取件整合交件冊比較電子工程師與機器人工程師的介面、場域證據、臺灣薪資與任用。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "取件整合交件冊 R36 有兩個缺口。訊號附件仍標舊版，場域評估則寫了別的地點。電子工程師查感測介面圖能否對回訊號佐證，機器人工程師查整合版適用哪個場域及驗收條件。你若想追硬體和資料怎麼接上，先看電子工程；若想把整套設備的場域條件和各組證據對齊，先看機器人整合。",
+    "roleA": {
+      "badgeTitle": "電子工程師",
+      "riasecLabel": "何倫 RIC",
+      "aliases": "電子工程師、電子硬體工程師、電子電路研發",
+      "keywords": "感測介面、訊號摘要、圖號、設計審閱"
+    },
+    "roleB": {
+      "badgeTitle": "機器人工程師",
+      "riasecLabel": "何倫 RIC",
+      "aliases": "機器人工程師、機器人系統整合、機器人應用工程",
+      "keywords": "整合版次、場域、風險評估、驗收"
+    },
+    "interviewBoundaryTitle": "同一場會議要問兩種決定",
+    "interviewBoundaryQuestions": [
+      "電子端須交原圖、介面規格或訊號驗證摘要，哪一份由本人負責？",
+      "機器人端負責場域適用與交付，還是只接其中一組功能？"
+    ],
+    "riasecBoundaryNote": "何倫可用來識別願意長期動手和研究的活動。公司要求的技能與安全責任還要各自核。"
+  },
+  "topology": {
+    "title": "產品證明與場域證明分兩條路",
+    "summary": "感測介面表可證特定硬體版。場域安全評估還須對回實際適用的場地與整合版本。",
+    "ariaLabel": "左側感測介面，右側場域與驗收",
+    "leftZoneTitle": "電子端先釐清圖號及交件",
+    "leftSteps": [
+      {
+        "title": "對介面圖與訊號包",
+        "detail": "取圖號和核准狀態，另看訊號報告封面的對應欄。報告只要差一版，先找原件和理由。"
+      },
+      {
+        "title": "整理覆核所需資料",
+        "detail": "同一零件名稱可以有不同板版，建立同版證據列及缺件列，讓接手的人可回查。"
+      },
+      {
+        "title": "交設計主管",
+        "detail": "說明屬哪一版，下一步由主管核新版佐證或退補；不靠訊號摘要推論設備可用。"
+      }
+    ],
+    "centerZoneTitle": "取件整合交件冊 R36",
+    "upperBridge": {
+      "title": "電子交參考版與缺件",
+      "line1": "指向同一冊的圖號與待驗。",
+      "line2": "由授權人評估是否補件。"
+    },
+    "lowerBridge": {
+      "title": "整合回場域適用性",
+      "line1": "將整體版本和評估場域分欄。",
+      "line2": "存在舊評估時保留舊件。"
+    },
+    "rightZoneTitle": "機器人端管理場域證據",
+    "rightSteps": [
+      {
+        "title": "確定整合版本及使用場域",
+        "detail": "R36 的封面說明這次送審的整合版及場地。沿著文件核場域、版本和核准欄。"
+      },
+      {
+        "title": "核對兩類驗收材料",
+        "detail": "產品功能可有證據，但場域、使用及安全有額外責任。用清單與評估報告隔開。"
+      },
+      {
+        "title": "交整合主管及雇主窗口",
+        "detail": "留下缺的場域範圍、證據及簽核狀態。由雇主指定安全管理窗口依案辦理。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "從交付和日常節奏看哪一類職缺適合",
+    "summary": "兩職都可能參與整合，企業有不同的硬體、控制、場域和安全分工。",
+    "roleAColumn": "電子工程師",
+    "roleBColumn": "機器人工程師",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "主要成品",
+        "roleA": "介面圖、板件或模組對照、訊號佐證及變更紀錄，供硬體和下游使用。",
+        "roleB": "系統整合驗收清單、場域說明、風險評估材料及限制，供整合主管和顧客覆核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "資料第一眼",
+        "roleA": "看訊號摘要對應哪版圖號，連回適用模組及記錄原件。",
+        "roleB": "先分設備、整合版本、場域與當時核准狀態，一份文件可涵蓋一部分。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "工具",
+        "roleA": "ECAD、版控及報告索引。具名電子硬體職缺列原理圖、製造文件審查與產品驗證。",
+        "roleB": "系統整合清單、風險評估文件、場地版次圖與驗收表。設備工作依授權與訓練。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "互相交給什麼",
+        "roleA": "向韌體、機構及專案回報硬體邊界，確定證據是否完成。",
+        "roleB": "跟機構、電控、安全窗口、維護與客戶確認場地與交付，另管變更。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "代價",
+        "roleA": "需要坐著比圖、反覆問跨組拿附件，交件期限急也不能省覆核。",
+        "roleB": "可有外地驗收和多方往返，現場時段與文件責任要核。若不想協調各單位，職缺範圍請先問清楚。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "前期可練習",
+        "roleA": "做匿名介面圖索引與版次差異表，寫哪一份記錄能證成哪個條件。",
+        "roleB": "用合成場地與整合版號做適用範圍圖，請別人覆核報告上缺一欄造成的影響。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "任用差異",
+        "roleA": "企業電子職與法定電子工程技師須分開，前者看設計及驗證任務。",
+        "roleB": "機器人整合可由機械、電機、控制背景進入，實際跨場支援與法定責任各依職缺及規範。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "工作環境",
+        "roleA": "檯面查原圖、測試文件與供應商，面談確認產線與客戶支援。",
+        "roleB": "不只設計室，可能要到場驗收。工時、付費交通及週末窗口最好分開問。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同一冊內，兩處版本都需要原件",
+    "summary": "R36 受理時電子側要證訊號所屬版，整合側要證場地是否涵蓋。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "十時十分收件，兩份附件暫列待核。",
+    "triggerCaveat": "合成教學例，各軌只拿共同封面與本軌附件，不碰設備、真實場地或正式驗收。",
+    "rows": [
+      {
+        "stage": "介面對照",
+        "roleLabel": "電子工程師",
+        "tone": "roleA",
+        "verifiedFacts": "核准 I4，訊號附件 I3。",
+        "openGaps": "未附 I4 佐證。",
+        "actionAndApproval": "留差異後交電子設計主管。"
+      },
+      {
+        "stage": "整合覆核",
+        "roleLabel": "機器人工程師",
+        "tone": "roleB",
+        "verifiedFacts": "整合版 S2；評估封面也 S2，但寫甲場域。",
+        "openGaps": "本案乙場域評估未附，核准欄空。",
+        "actionAndApproval": "交整合主管核交件，再轉雇主指定安全窗口。"
+      },
+      {
+        "stage": "會議收尾",
+        "roleLabel": "兩位主管",
+        "tone": "roleB",
+        "verifiedFacts": "兩軌各有來源和待查欄。",
+        "openGaps": "尚無補件或核定時間。",
+        "actionAndApproval": "保留各自待核，照原流程審閱。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交件需要能回查的說法",
+    "recoveryAcceptanceCriteria": "介面圖與訊號附件各留版號。場地、整合版與評估核准單列。未補件前主管接續查證。",
+    "defenseLayerNote": "格式一致有助交接，但同樣寫 S2 也不能借甲場域的評估認定乙場域。"
+  },
+  "payAndCerts": {
+    "title": "臺灣電子與機器人職的待遇怎麼比",
+    "summary": "看職缺實際是產品硬體、整合顧問或場域維護，統計常只能辨識相近職群。",
+    "salaryHeading": "全體、電子零組件及專業服務原表",
+    "salaryBody": "勞動部 114 年職類別薪資調查。表 3 工業及服務業全體的電機、電子工程師有 143,816 人，114 年 7 月平均經常性薪資 75,649 元，113 年全年平均薪資所得 140.6 萬元，均為新臺幣。同表機械工程師（含造船、輪機、鑄造）48,684 人、63,098 元及 108.5 萬元。表 5 電子零組件製造業電機、電子 54,509 人、82,498 元及 184.1 萬元；表 15 專業、科學及技術服務業總計電機、電子 14,161 人、84,906 元及 126.4 萬元，機械 3,681 人、69,708 元及 109.8 萬元。人數與月均是 114 年 7 月底在職的全時受僱員工，年均是 113 年全年均在職的全時受僱員工。全年薪資所得含本薪、符合口徑的績效、年終獎金及津貼，排除加班費與免稅額度內的伙食津貼。政府機關、小學以上各級公私校、兼職及自營不在調查內。上述皆寬組，機器人未單列；不能推算同城兩職精確薪差。\n\n電子職先問設計驗證、交期與跨廠支援是否算工時。整合職問外勤及驗收改期由誰配合、研發和現場是否分職等。固定月薪、固定津貼與依出差或交付條件給的獎金分欄，書面納入試用與升等。\n\n同城、同雇用、同職等及同工時，固定月薪 × 保證月數＋全年固定津貼先算保底年額，再除以全年約定工時。外勤與假日等待另列；若職務只抄圖號、轉發故障單，問誰能真正核整合及設計。",
+    "certs": [
+      {
+        "name": "電子工程技師、執業與企業職務",
+        "officialScope": "考選部所列正式科別為電子工程技師。企業電子工程師依雇主的電路設計、硬體驗證或供應鏈任務任用。",
+        "workplaceBoundary": "依法執行電子工程技師業務，須領技師證書、具合規的二年以上專任服務年資、領有效執業執照並加入該科技師公會。依檢覈或全部、部分科目免試及格取得資格者，依原法免該年資門檻。法定圖樣及書表由本人簽署並蓋執業圖記，公司的產品審閱另按內部分工。",
+        "verificationTips": "帶去識別的設計版次與證據表，問雇主由誰核硬體及對外文件。",
+        "officialLinks": [
+          {
+            "label": "技師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=J0030022",
+            "note": "第 8 條為年資及例外、執業執照，第 16 條為本人簽署與執業圖記，第 24 條為加入該科技師公會。"
+          },
+          {
+            "label": "技師考試規則修正附件",
+            "href": "https://wwwc.moex.gov.tw/main/controls/wHandEditorExtend_File.ashx?Fun=Menu&file_id=1664&item_id=235&menu_id=235#page=11"
+          },
+          {
+            "label": "勤眾興業電子硬體工程師",
+            "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=364946&HIRE_ID=14774881&R2=11"
+          }
+        ]
+      },
+      {
+        "name": "機器人整合與安全管理",
+        "officialScope": "適用《工業用機器人危害預防標準》第 21 條協同作業的安全評估時，雇主召集場所負責人、機器人設計、製造或安裝專業人員、職安人員、作業主管及熟悉該作業的工作者，共同評估並留存報告。設計變更時及至少每五年重評，相關資料保存五年。定期重評可由雇主指定熟稔製程者擔任專業人員席。",
+        "workplaceBoundary": "機器人整合職稱與雇主指定安全管理分開。依法做機械工程專業技師業務時，另看機械工程技師的執業、公會及適用責任。 第 24 條的安全作業標準由雇主訂定。聯盟產品或場域標準與企業驗收另看適用範圍。",
+        "verificationTips": "面談核整合、場域、安全窗口及文件權限；紙面作品不充當現場訓練。",
+        "officialLinks": [
+          {
+            "label": "工業用機器人危害預防標準",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060025"
+          },
+          {
+            "label": "職安署協同作業機器人安全評估手冊",
+            "href": "https://www.osha.gov.tw/media/v23n2axm/1080501%E5%8D%94%E5%90%8C%E4%BD%9C%E6%A5%AD%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%AE%89%E5%85%A8%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%91%8A%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A.pdf#page=2"
+          },
+          {
+            "label": "工研院移動機器人與友善環境指引公告",
+            "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=115082015023981066&MmmID=1036276263153520257&SiteID=1"
+          },
+          {
+            "label": "技師考試規則修正附件",
+            "href": "https://wwwc.moex.gov.tw/main/controls/wHandEditorExtend_File.ashx?Fun=Menu&file_id=1664&item_id=235&menu_id=235#page=11"
+          },
+          {
+            "label": "技師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=J0030022",
+            "note": "第 8 條為年資及例外、執業執照，第 16 條為本人簽署與執業圖記，第 24 條為加入該科技師公會。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "用驗收的工作範圍談條件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "範圍",
+        "question": "電子和機器人交件由哪個主管簽核，跨部門異版如何處理？"
+      },
+      {
+        "label": "工時",
+        "question": "這份工作多久到場，交通、臨時驗收及待命如何記？"
+      },
+      {
+        "label": "學習",
+        "question": "能參與原始證據覆核，還是只維護台帳與送件？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "桌面作品",
+    "title": "四週整理整合交件的證據",
+    "summary": "兩軌各用公開分類和可離線重做的合成卡。全程限版本、條件及行政交接。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "完成介面證據冊",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "從 R36 做 I3、I4 與證據來源索引。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀職安署參考手冊實體2頁目錄，另做「定義、報告原則、範例」三欄。離線給 P1 定義頁、P2 範例封面；以文件類型標歸檔，不能把範例當核准。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "用 R36b 的 I4 佐證封面，未附簽認。留 I3 及新封面兩筆，核自己能確定的事。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交介面索引與獨立分類，請同伴識別缺簽、版本和承辦人。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "做場域適用索引",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "從 R36 分 S2、甲場域及本案乙場域，標待核。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀工研院公告導言的產品測試規範與友善環境指引兩類。離線合成「樣機性能資料 M，無場域；乙場域工作說明 E，未給產品測試」，做兩筆來源與缺欄。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "R36b 場域送件草稿寫乙場域，但整合版 S1，保留要核版本。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交場域證據及獨立的產品／場域卡，請同伴從原記錄重演核對。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "哪一種跨組問題值得追到有結論",
+    "summary": "各自選可做的技能與可接受的工作條件。",
+    "skillsHeading": "可展示的技能",
+    "skillsOptions": [
+      {
+        "id": "schematic",
+        "track": "roleA",
+        "label": "能把圖號連回證據",
+        "summary": "看報告摘要時能說明對應哪個設計版，感測介面與其他零件的責任不混。",
+        "interviewQuestions": [
+          "你是否能讀原圖與變更紀錄？"
+        ]
+      },
+      {
+        "id": "summary",
+        "track": "roleA",
+        "label": "會留可核的介面問題",
+        "summary": "說明證據不足、能確認的條件及應請誰補。",
+        "interviewQuestions": [
+          "團隊能否給新版測試摘要？"
+        ]
+      },
+      {
+        "id": "site",
+        "track": "roleB",
+        "label": "會分產品與場域文件",
+        "summary": "知道產品規定、合成場地及雇主安全職責有不同覆核人。",
+        "interviewQuestions": [
+          "場域與版本何時凍結？"
+        ]
+      },
+      {
+        "id": "integration",
+        "track": "roleB",
+        "label": "可以讓跨組理解驗收範圍",
+        "summary": "留文件分工及來源，覆核後交接給有權的人。",
+        "interviewQuestions": [
+          "誰做現場確認，誰核正式文件？"
+        ]
+      }
+    ],
+    "conditionsHeading": "可以接受的負擔",
+    "conditionsOptions": [
+      {
+        "id": "desk",
+        "track": "roleA",
+        "label": "願意長時間比對資料",
+        "summary": "同一份證據可能因換板件重做，能接受細項及與各方確認。",
+        "interviewQuestions": [
+          "日常有幾組來源，誰管主檔？"
+        ]
+      },
+      {
+        "id": "deadline",
+        "track": "roleA",
+        "label": "不急於在截止前把待核改掉",
+        "summary": "有進度壓力時，願意把理由講清楚。",
+        "interviewQuestions": [
+          "交件差異由誰決定退件？"
+        ]
+      },
+      {
+        "id": "travel",
+        "track": "roleB",
+        "label": "願意按職缺到場",
+        "summary": "先核車程、排班、需要到場與可以遠端處理的時間。",
+        "interviewQuestions": [
+          "適用何種差旅與支援制度？"
+        ]
+      },
+      {
+        "id": "oversight",
+        "track": "roleB",
+        "label": "能接受在場域中多重覆核",
+        "summary": "整合工程可能碰不同公司或場地，了解安全和批准責任。",
+        "interviewQuestions": [
+          "報告要依哪些審閱鏈？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "實際設備、產品與場域的文件分別由誰管理？",
+      "試用期能先練哪一種設計或整合證據？"
+    ],
+    "crossTrackNote": "有混合職時，要求講清電子設計、整合覆核及現場安全由哪些人負責，工時一起談。",
+    "offlinePrintHint": "用兩張無真設備的表展示差異，讓面試官沿原件位置查一次。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜一張取件交件冊，兩種待驗證據",
+    "summary": "任選一軌。用 R36 共同封面與本軌獲准附件寫紙面摘記。十時十分收件，兩軌原狀待核，不出正式文件。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "職安署協同作業機器人安全評估手冊",
+        "href": "https://www.osha.gov.tw/media/v23n2axm/1080501%E5%8D%94%E5%90%8C%E4%BD%9C%E6%A5%AD%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%AE%89%E5%85%A8%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%91%8A%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A.pdf#page=2"
+      },
+      {
+        "label": "工研院移動機器人與友善環境指引公告",
+        "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=115082015023981066&MmmID=1036276263153520257&SiteID=1"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "職安署手冊的目錄分報告原則與範例，工研院公告分產品測試及場域指引。離線畫收件、原件、版本、場域、缺件與覆核人。\n\n電子附件是核准圖 I4、訊號摘要 I3，未附 I4 佐證。機器人附件是整合版 S2，評估封面也 S2，但寫甲場域，本案乙場域，沒有乙場域評估，核准欄空。\n\n電子設計主管核電子介面文件的對應，整合主管核整合交件、送雇主指定安全窗口。各軌只閱本軌，不改狀態、不放行。",
+    "taskA": {
+      "title": "做電子圖號摘要",
+      "instruction": "保留核准圖和訊號摘要來源，寫出還缺哪個版本，交設計主管。"
+    },
+    "taskB": {
+      "title": "做場域評估摘要",
+      "instruction": "分列整合版與場域、核准狀態，說清待補的資料及交接。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：寫 R36、十時十分，限共同封面及本軌。",
+      "共用：維持原檔待核、不驗收。",
+      "A軌：I4 核准、I3 訊號摘要、I4 佐證未附。",
+      "A軌：交電子設計主管核待補佐證。",
+      "B軌：整合與封面皆 S2，甲與乙場域不同，乙評估未附、核准空。",
+      "B軌：交整合主管核與轉安全窗口。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "R36 十時十分受理，我只查電子附件。已核准的介面圖是 I4，訊號摘要是 I3，未附 I4 佐證，不能用舊摘要替新版結案。我把兩個表頭和原件位置記入差異表，交電子設計主管核應補的新版資料。保留收件狀態與原件，不宣告驗收；下次可按圖號再查。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "R36 十時十分收件，我只用整合附件。整合與評估封面同標 S2，但評估寫甲場域，本案是乙場域，乙的評估未附且核准欄空白。我保留場域和版本來源，交整合主管核要補的文件，再轉雇主指定安全窗口。原件與待核狀態保留，不依舊評估驗收。"
+  },
+  "tools": {
+    "title": "把你想負責的證據帶去找職缺",
+    "summary": "按技術、場域或組織條件選下一步。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "探索常做的興趣",
+        "description": "用何倫觀察自己對研究、動手和整理規則的偏好。",
+        "purposeHint": "選一組活動和職缺對照。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "看跨組工作方式",
+        "description": "把版本追查、出差和多人覆核納入考慮。",
+        "purposeHint": "目前作答頁與完整興趣報告範例使用簡體中文。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "再比其他工程職",
+        "description": "可比較專做電路、製造或自動化的職務。",
+        "purposeHint": "查實際交付與所需工時。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "記你的驗收問題",
+        "description": "留下不確定處、要找的原件及一個責任問題。",
+        "purposeHint": "依合成卡寫小作品。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "電子工程師職業檔案",
+        "href": "/zh-TW/career/jobs/electronics-engineers-except-computer"
+      },
+      {
+        "label": "機器人工程師職業檔案",
+        "href": "/zh-TW/career/jobs/robotics-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "電子工程師也能交機器人驗收嗎？",
+      "answer": "可負責介面這一部分，但整合場域、設備安全及正式驗收請依雇主授權。問職缺有無兼任和相應訓練。"
+    },
+    {
+      "id": "faq-2",
+      "question": "測試標章能代表這個場地可用嗎？",
+      "answer": "第 21 條適用的協同作業安全評估，由雇主召集場所負責人、設計製造或安裝專業人員、職安人員、作業主管及熟悉工作者，並保存報告。定期重評的專業席得依規指派熟稔製程的人員。第 24 條的雇主安全作業標準與企業驗收、聯盟文件各依自身範圍。"
+    },
+    {
+      "id": "faq-3",
+      "question": "2026 年 AI 可以協助什麼？",
+      "answer": "能從准用的資料標版次、整理報告及找缺欄。人員要核訊號原件、適用場地、安全責任與批准。工具生成的表不能宣告設備可用。"
+    },
+    {
+      "id": "faq-4",
+      "question": "怎樣比較兩個職缺的報酬？",
+      "answer": "問保底本薪、保證月數、固定津貼與條件給付。再問定級調薪怎麼看介面設計及整合本領。確認是否主要只抄圖號與轉送工單。以同城、同雇用、同職等及同工時的書面條件比。"
+    },
+    {
+      "id": "faq-5",
+      "question": "沒有設備怎樣先試？",
+      "answer": "可以讀公開報告分類後做合成介面及場域索引。實際工作所需的場域訓練及授權由雇主負責。"
+    },
+    {
+      "id": "faq-6",
+      "question": "想轉任系統整合，要補哪份作品？",
+      "answer": "先補一張場域、整合版本、評估適用性及審閱分工表，再把你原有的電子圖號與證據串上去。面談問可負責哪個部分。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "薪資原表",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部表3 工業及服務業全體",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部表5 電子零組件製造業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=65"
+        },
+        {
+          "label": "勞動部表15 專業、科學及技術服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=136"
+        }
+      ]
+    },
+    {
+      "id": "role",
+      "title": "電子工程任用原證",
+      "links": [
+        {
+          "label": "勤眾興業電子硬體工程師",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=364946&HIRE_ID=14774881&R2=11"
+        },
+        {
+          "label": "技師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=J0030022",
+          "note": "第 8 條為年資及例外、執業執照，第 16 條為本人簽署與執業圖記，第 24 條為加入該科技師公會。"
+        },
+        {
+          "label": "技師考試規則修正附件",
+          "href": "https://wwwc.moex.gov.tw/main/controls/wHandEditorExtend_File.ashx?Fun=Menu&file_id=1664&item_id=235&menu_id=235#page=11"
+        }
+      ]
+    },
+    {
+      "id": "robot",
+      "title": "機器人場域與產品證據",
+      "links": [
+        {
+          "label": "工業用機器人危害預防標準",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060025"
+        },
+        {
+          "label": "職安署協同作業機器人安全評估手冊",
+          "href": "https://www.osha.gov.tw/media/v23n2axm/1080501%E5%8D%94%E5%90%8C%E4%BD%9C%E6%A5%AD%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%AE%89%E5%85%A8%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%91%8A%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A.pdf#page=2"
+        },
+        {
+          "label": "工研院移動機器人與友善環境指引公告",
+          "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=115082015023981066&MmmID=1036276263153520257&SiteID=1"
+        },
+        {
+          "label": "TAF 測試實驗室認證",
+          "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/"
+        }
+      ]
+    }
+  ]
+}

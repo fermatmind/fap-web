@@ -1,0 +1,597 @@
+{
+  "pairId": "education-teachers-postsecondary-vs-school-psychologists",
+  "locale": "en",
+  "title": "Education Teachers vs. School Psychologists: Teach Educators or Support Students?",
+  "description": "Compare college education teaching and school psychology by daily work, school-team decisions, credentials, preparation and pay.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A college instructor asks future teachers to redesign a lesson so more students can participate. At a school, a psychologist joins a team considering whether an individual student needs additional support. Both professionals use observations, but a course assignment and an individual school evaluation have different purposes, records and decision makers. The education teacher designs courses and assesses what college students learn about teaching. The school psychologist contributes evaluation, consultation and support within the assigned role and school process. Decide whether you want to teach future educators or work within a school’s student-support system.",
+    "roleA": {
+      "badgeTitle": "Education Teacher",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Postsecondary education instructor, teacher educator",
+      "keywords": "Syllabus, lesson plan, classroom observation, course rubric"
+    },
+    "roleB": {
+      "badgeTitle": "School Psychologist",
+      "riasecLabel": "Holland SIC",
+      "aliases": "School-based psychologist",
+      "keywords": "Evaluation report, school team, student records, support plan"
+    },
+    "interviewBoundaryTitle": "Ask who owns each decision",
+    "interviewBoundaryQuestions": [
+      "Who sets the course outcomes, approves material for classroom use and evaluates teacher candidates?",
+      "How are referrals assigned, who decides on support, and what access and supervision rules apply?"
+    ],
+    "riasecBoundaryNote": "These labels rank the highest three scores in FermatMind’s six-axis occupation vectors. O*NET also publishes interest shorthand. Interests suggest activities to explore; they do not establish competence, eligibility or hiring outcomes."
+  },
+  "topology": {
+    "title": "From a school observation to two separate outputs",
+    "summary": "A school and college may discuss a common teaching concern. Individual support and college coursework remain separate processes.",
+    "ariaLabel": "College education and school psychology work separated by an authorized handoff",
+    "leftZoneTitle": "College course",
+    "leftSteps": [
+      {
+        "title": "Define the learning objective",
+        "detail": "Specify what future teachers should be able to design or explain. A course objective identifies the student work the instructor will evaluate."
+      },
+      {
+        "title": "Use approved material",
+        "detail": "Use a fictional or authorized non-identifying classroom summary. Ask candidates to design an instructional adjustment and explain the evidence they would look for."
+      },
+      {
+        "title": "Assess candidate work",
+        "detail": "Evaluate the proposed activity against a course rubric and give feedback. Institutional rules determine who approves changes to the course."
+      }
+    ],
+    "centerZoneTitle": "Authorization boundary",
+    "upperBridge": {
+      "title": "Shared teaching concern",
+      "line1": "A class-level observation or fictional case",
+      "line2": "Permission for any real material used in the course"
+    },
+    "lowerBridge": {
+      "title": "Separate school process",
+      "line1": "A referral may need information from authorized sources",
+      "line2": "School decision makers and access rules control next steps"
+    },
+    "rightZoneTitle": "School support",
+    "rightSteps": [
+      {
+        "title": "Clarify the referral",
+        "detail": "Identify the concern, the question and what the school’s process permits. One classroom count does not establish a cause or diagnosis."
+      },
+      {
+        "title": "Contribute to review",
+        "detail": "Within the assigned role and credential, gather or interpret authorized information and consult with the school team and family as the process provides."
+      },
+      {
+        "title": "Communicate and follow up",
+        "detail": "Present findings and uncertainty to the appropriate team. A recommendation is distinct from the school’s decision and the assigned person’s implementation."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare teaching work with school support",
+    "summary": "Both roles can use observation and consultation, but they serve different people and operate under different appointment and record boundaries.",
+    "roleAColumn": "Education teacher",
+    "roleBColumn": "School psychologist",
+    "expandButtonLabel": "Show 4 more rows: decisions, entry, evidence and transition",
+    "collapseButtonLabel": "Hide 4 rows: decisions, entry, evidence and transition",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Main deliverable",
+        "roleA": "A syllabus, lesson plan, course rubric and feedback help college students learn educational methods. A position may also include research, advising or fieldwork.",
+        "roleB": "An evaluation report, consultation, recommendation or support plan can contribute to a school process. The assignment and credential determine the actual responsibilities.",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "People and setting",
+        "roleA": "The instructor teaches college students, including people preparing for education careers. Academic terms, course schedules and grading deadlines shape the work.",
+        "roleB": "The psychologist works with students and, as assigned, the school team and families. Referrals, meetings, documentation and the school calendar shape the work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "First-line materials",
+        "roleA": "A syllabus, teaching demonstration, observation note and course rubric make instructional choices visible. Use fictional or appropriately authorized materials for assignments.",
+        "roleB": "Referral information, authorized student records, observation notes and evaluation reports support school work. The position does not automatically grant access to every record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Workload and trade-offs",
+        "roleA": "Preparing and teaching courses, reviewing plans and providing feedback can compete with research, advising and institutional service. Graduate education and an academic hiring search have time and financial costs.",
+        "roleB": "Meetings, documentation and emotionally demanding student situations can compete for time. Ask about caseload, supervision and preparation costs rather than inferring them from a job title.",
+        "defaultVisible": true
+      },
+      {
+        "id": "decision",
+        "dimension": "Decisions and handoffs",
+        "roleA": "The instructor assesses course work within institutional rules. A school decides what material can be shared for educational use; a college course does not create access to individual records.",
+        "roleB": "The psychologist contributes within the role and school procedures. The authorized school process determines who decides on support, who communicates it and who implements it.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Preparation and entry",
+        "roleA": "The institution sets degree, subject and experience requirements for the appointment. Some education faculty positions may seek a school teaching credential or experience; this is not universal.",
+        "roleB": "Graduate preparation and the state school-psychology credential or authorization are central questions. Requirements depend on the state, pathway and intended school role.",
+        "defaultVisible": false
+      },
+      {
+        "id": "evaluation",
+        "dimension": "Interpreting evidence",
+        "roleA": "A candidate can be assessed on whether a lesson objective, activity and rubric align. An approved non-identifying example is a teaching input, not an individual evaluation.",
+        "roleB": "An observation is one piece of contextual information. The psychologist must follow the relevant evaluation process rather than turn a single class count into a diagnosis.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Transfer question",
+        "roleA": "Can you turn an educational problem into an observable learning goal and defend the assessment? Compare that work with the actual balance of teaching and scholarship.",
+        "roleB": "Can you communicate an observation, uncertainty and a recommendation without assuming authority to disclose records or decide services? Explore the state pathway before committing to a program.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A partnership discusses classroom participation",
+    "summary": "This fictional handoff separates an approved course example from any individual school support process.",
+    "triggerLabel": "At the partnership: ",
+    "triggerBody": "A teacher reports that 8 of 24 students volunteered during one 20-minute discussion. A college course wants a class-level teaching example while a school team considers what additional information is needed. In this scenario, the school’s designated authority must approve a non-identifying summary for college use; the school team’s designated decision maker handles any individual support decision.",
+    "triggerCaveat": "The figures and assigned authority are editorial. Actual record access, disclosures and school procedures require verification.",
+    "rows": [
+      {
+        "stage": "Prepare a course question",
+        "roleLabel": "Education instructor",
+        "tone": "roleA",
+        "verifiedFacts": "The reported count describes one classroom discussion, not a reason for an individual student’s behavior.",
+        "openGaps": "The school has not yet approved the summary for the college assignment.",
+        "actionAndApproval": "Draft a question using a fictional case while awaiting the school’s designated approval for any real summary. Do not take an individual student record into the course."
+      },
+      {
+        "stage": "Clarify the school question",
+        "roleLabel": "School psychologist",
+        "tone": "roleB",
+        "verifiedFacts": "The class count is available to the school team in this scenario.",
+        "openGaps": "The report does not identify a cause, individual need or information from other settings.",
+        "actionAndApproval": "Explain what is known and unknown to the authorized team. Ask which additional information the school process permits; do not diagnose from one observation or disclose records to the college."
+      },
+      {
+        "stage": "Decide and carry out",
+        "roleLabel": "School decision maker and assigned staff",
+        "tone": "roleB",
+        "verifiedFacts": "A proposed college example and a school support question have different owners.",
+        "openGaps": "Approval for course use and any decision about individual support remain pending.",
+        "actionAndApproval": "The designated school authority decides whether the summary may be shared. The school’s authorized decision maker decides any support step and assigns an executor. Without a required decision or executor, keep that handoff open."
+      }
+    ],
+    "recoveryAcceptanceTitle": "An authorized handoff",
+    "recoveryAcceptanceCriteria": "Any real course summary has the school’s required approval and excludes individual records. A school support decision has its designated decision maker, authorized information and an assigned executor; any missing element remains open.",
+    "defenseLayerNote": "A class count does not establish an individual diagnosis. A course assignment is not permission to receive student education records."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and school credentials",
+    "summary": "National employee data are context; a particular academic appointment and school work year have their own terms.",
+    "salaryHeading": "May 2025 national annual wages",
+    "salaryBody": "The wage distributions overlap: the education-teacher 75th percentile exceeds the school-psychologist median. In annual dollars, the 10th, 25th, median, 75th and 90th percentiles were $39,530, $53,770, $75,350, $97,590 and $126,860 for education teachers, and $63,070, $77,470, $95,990, $120,310 and $142,330 for school psychologists. The national medians differ by $20,640; this descriptive group difference does not predict a person’s gain from changing careers. May 2025 OEWS measures straight-time gross wages for covered wage and salary employees, excluding self-employed workers, overtime premiums and employer benefit costs.\n\nAcademic pay can depend on appointment dates and assigned work. A Fresno 2026–27 temporary faculty pool lists $5,507–$6,677 monthly for master’s-qualified faculty at 15 weighted teaching units, with actual monthly pay adjusted for assigned units and appointments contingent on budget and enrollment. A school employer may use a salary schedule with a defined work year and placement rules. These are not interchangeable amounts: compare guaranteed dates, workload, benefits, additional duties and written placement. OEWS publishes annual-only wages for teaching occupations that generally do not work a standard 2,080-hour year; do not invent an hourly teaching rate.\n\nCompare the first 60 months of each preparation route using tuition after aid, fees, actual wages or stipends, borrowing interest, supervised-placement costs, unpaid gaps and the date paid work can begin. Keep benefits and commuting costs visible, and do not count a stipend twice or assume either offer lasts five years. A school credential and an academic appointment have different entry conditions. This cash-flow exercise is a planning estimate, not a promise of admission, employment or future income.",
+    "certs": [
+      {
+        "name": "Postsecondary appointment",
+        "officialScope": "BLS says education requirements vary by subject and institution; a doctorate is typical at four-year institutions and some community-college appointments may accept a master’s.",
+        "workplaceBoundary": "A K–12 school credential is not a universal college faculty requirement, though some education positions seek teaching experience or licensure.",
+        "verificationTips": "Read the specific institution’s degree, field, teaching and research requirements.",
+        "officialLinks": [
+          {
+            "label": "BLS postsecondary teachers",
+            "href": "https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm"
+          }
+        ]
+      },
+      {
+        "name": "California school psychology",
+        "officialScope": "California’s Commission on Teacher Credentialing describes a Pupil Personnel Services credential with school psychology specialization and multiple pathways. The California-prepared clear route includes a bachelor’s degree, at least 60 semester units in an approved postbaccalaureate program with practicum, and a program recommendation.",
+        "workplaceBoundary": "The school credential authorizes the duties specified by the Commission. It is distinct from authority for independent psychology practice outside that setting.",
+        "verificationTips": "Read the full state pathway and confirm the position and setting before enrolling.",
+        "officialLinks": [
+          {
+            "label": "California PPS school psychology credential",
+            "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-606c/"
+          }
+        ]
+      },
+      {
+        "name": "New York school psychology",
+        "officialScope": "New York State Education Department lists school psychologist as a distinct pupil personnel service certificate title and describes graduate education, supervised experience and certification requirements by title.",
+        "workplaceBoundary": "School certification is separate from the state’s professional psychology license and does not automatically authorize independent practice.",
+        "verificationTips": "Check the exact certificate pathway for the proposed school role and consult the psychology licensing authority for other settings.",
+        "officialLinks": [
+          {
+            "label": "NYSED pupil personnel service",
+            "href": "https://www.nysed.gov/teaching-initiatives/pupil-personnel-service"
+          },
+          {
+            "label": "NYSED psychology license requirements",
+            "href": "https://www.op.nysed.gov/professions/psychology/license-requirements"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about scope and conditions",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Faculty",
+        "question": "What teaching, course design, field supervision and research work is assigned and how is it evaluated?"
+      },
+      {
+        "label": "School",
+        "question": "How are referrals assigned, who makes support decisions, and what supervision and record-access procedures apply?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Try a skill and investigate conditions",
+    "summary": "A teaching preference and an acceptable appointment are separate questions. Choose one activity and one condition to explore.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "objective",
+        "track": "roleA",
+        "label": "Align an objective and activity",
+        "summary": "Turn a broad topic into an observable learning objective, then design a course activity and rubric that can reveal it.",
+        "interviewQuestions": [
+          "How are candidate lesson plans and teaching demonstrations assessed?"
+        ]
+      },
+      {
+        "id": "evidence",
+        "track": "roleB",
+        "label": "Separate observation from inference",
+        "summary": "For a fictional school scenario, write what is known, what is missing and what the school’s process must determine. Do not diagnose or use real student records.",
+        "interviewQuestions": [
+          "How does the team review information and assign the next step?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleB",
+        "label": "Explain decision boundaries",
+        "summary": "Draw a paper handoff between a proposed recommendation, the school’s designated decision maker and an assigned executor. Mark unanswered authorization questions.",
+        "interviewQuestions": [
+          "Who approves and carries out a support decision?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "academic",
+        "track": "roleA",
+        "label": "Course and research load",
+        "summary": "Ask how teaching, grading, field supervision, advising and scholarship fit the appointment and how each is evaluated.",
+        "interviewQuestions": [
+          "How are course preparation and field supervision recognized?"
+        ]
+      },
+      {
+        "id": "school",
+        "track": "roleB",
+        "label": "Caseload and school meetings",
+        "summary": "Ask how referrals, reports, family meetings, consultation and supervision are distributed across the school year.",
+        "interviewQuestions": [
+          "How are referrals and meetings allocated across the team?"
+        ]
+      },
+      {
+        "id": "preparation",
+        "track": "roleB",
+        "label": "Graduate costs and supervised experience",
+        "summary": "Compare tuition after aid, supervised-placement requirements, paid work and the state credential pathway before enrolling.",
+        "interviewQuestions": [
+          "Which credential and supervised experience does the specific role require?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who decides on a proposed change, who executes it and which information may be shared?"
+    ],
+    "crossTrackNote": "An approved non-identifying course example and a school’s individual evaluation are separate uses of information. One professional interest does not grant authority in the other role.",
+    "offlinePrintHint": "Bring a fictional artifact and one question about access, duties or preparation to a professional conversation."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Choose the next question to investigate.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore interests in teaching, inquiry and helping activities.",
+        "purposeHint": "Use it to identify activities to try.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, style and conditions.",
+        "purposeHint": "Use it to compare academic and school work settings.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare two careers",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another occupation",
+        "description": "Compare another teaching or student-support occupation.",
+        "purposeHint": "Use it when another role is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare questions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Record your employer questions",
+        "description": "Record your credential, workload and record-access questions.",
+        "purposeHint": "Use it before discussing a specific position.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Education Teachers, Postsecondary",
+        "href": "/en/career/jobs/education-teachers-postsecondary"
+      },
+      {
+        "label": "School Psychologists",
+        "href": "/en/career/jobs/school-psychologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare the two pay offers?",
+      "answer": "An academic appointment may specify monthly or academic-year pay tied to an assigned teaching load. One Fresno temporary faculty pool lists $5,507–$6,677 per month at 15 weighted teaching units for master’s-qualified full-time faculty; actual pay adjusts to the assignment and appointments depend on budget and enrollment. A school offer may use a salary schedule and defined work year. Ask how education, experience, teaching or school responsibilities affect placement and progression. Check that an entry role develops course design or school-team work rather than only indefinite repetitive support. Compare similar locations and levels over the same period, including guaranteed pay, days, benefits, extra duties and preparation costs."
+    },
+    {
+      "id": "move",
+      "question": "Can an education teacher become a school psychologist?",
+      "answer": "A faculty appointment alone does not establish eligibility. Check the target state’s school psychology preparation, supervised experience and credential pathway. California and New York use distinct state processes; confirm the actual setting and title before enrolling."
+    },
+    {
+      "id": "doctorate",
+      "question": "Does every school psychologist need a doctorate?",
+      "answer": "Not necessarily. California’s school psychology credential route for candidates prepared in the state lists a bachelor’s degree and an approved postbaccalaureate program of at least 60 semester units, including practicum, among its requirements; it does not state a doctorate for that route. Other states and pathways differ. School credentials and professional psychologist licensure for independent practice are separate questions; check the intended state and setting."
+    },
+    {
+      "id": "college",
+      "question": "Can a school psychologist teach at a college?",
+      "answer": "A person can pursue an appointment if they meet the institution’s qualifications. A school credential does not automatically satisfy a faculty posting’s degree, subject or experience requirements. Read the actual course and appointment terms."
+    },
+    {
+      "id": "diagnosis",
+      "question": "Can one classroom observation diagnose a student?",
+      "answer": "A class count describes what was observed in one setting and time. It cannot by itself establish an individual cause or diagnosis. A school team follows its own authorized process for gathering and evaluating additional information."
+    },
+    {
+      "id": "records",
+      "question": "Can a school send student records to a college course?",
+      "answer": "A shared topic does not itself authorize disclosure. FERPA has specific rules and exceptions for education records; the school must determine whether a particular disclosure is permitted. Use a fictional or approved non-identifying case for the practice course, and do not assume a school official’s access automatically extends to an outside instructor."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "Software can help format a blank rubric or organize a fictional note if institutional rules permit it. A person must verify accuracy and exercise the judgment assigned to the role. A draft does not authorize a diagnosis, a school support decision or disclosure of student records. Follow the institution’s tool and privacy rules."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Explore teaching design or school-team communication",
+    "summary": "Choose one track. Use the public IES K–5 behavioral-intervention guide, federal student-privacy material and state credential pages linked below. All cases are fictional and do not establish clinical competence or certification.",
+    "tracks": [
+      {
+        "id": "education",
+        "title": "Education faculty track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the IES guide to teacher-delivered behavioral interventions in grades K–5. Annotate two recommendations and write a one-page note linking each to a specific classroom objective; distinguish the guide’s claim from your own example."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a 20-minute methods lesson using a fictional K–5 classroom example distinct from the five-minute activity. Include one measurable objective, a sequence and an exit ticket. Check that each part produces evidence of the stated objective."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a three-criterion course rubric with two observable levels each. Score two invented candidate lesson plans and explain one feedback action for each; use no real student work."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Draft a fictional field-observation feedback note for a teacher candidate. Identify one observable K–5 behavior-related teaching action, one uncertainty and a question for the candidate. Compare the action with one named IES recommendation and separate observation from inference."
+          }
+        ]
+      },
+      {
+        "id": "school",
+        "title": "School psychology exploration track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read California’s school psychology credential page and New York’s pupil personnel service page. Create a two-column pathway comparison distinguishing an official requirement from a question that needs verification for a particular applicant."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the federal student-privacy FAQ about school officials and legitimate educational interest. Map three fictional requests for records and mark which questions the school must resolve before any access or disclosure; do not make a legal decision or use real records."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use a new fictional school referral to write a one-page communication separating the reported observation, missing context, a process-bound next question and an authorization limit. Do not diagnose or recommend an individual treatment."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Draw a process map with three handoffs among an authorized school team, decision maker and assigned executor. For each handoff identify the proposed information, the needed authority question and an unresolved item. Compare it with the public sources without presenting the map as a district policy."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupation tasks and preparation",
+      "links": [
+        {
+          "label": "O*NET education teachers",
+          "href": "https://www.onetonline.org/link/summary/25-1081.00"
+        },
+        {
+          "label": "O*NET school psychologists",
+          "href": "https://www.onetonline.org/link/summary/19-3034.00"
+        },
+        {
+          "label": "BLS postsecondary teachers",
+          "href": "https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm"
+        },
+        {
+          "label": "BLS psychologists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/psychologists.htm"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 national employee wages",
+      "links": [
+        {
+          "label": "Education teacher wages",
+          "href": "https://www.onetonline.org/link/localwages/25-1081.00"
+        },
+        {
+          "label": "School psychologist wages",
+          "href": "https://www.onetonline.org/link/localwages/19-3034.00"
+        },
+        {
+          "label": "OEWS methods, pages 4–5",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        },
+        {
+          "label": "Fresno faculty pool example",
+          "href": "https://csucareers.calstate.edu/en-us/job/556748/2627-ay-temporary-faculty-pool-lecturer-curriculum-instruction"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "State school credentials and licensure",
+      "links": [
+        {
+          "label": "California school psychology credential",
+          "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-606c/"
+        },
+        {
+          "label": "New York pupil personnel service",
+          "href": "https://www.nysed.gov/teaching-initiatives/pupil-personnel-service"
+        },
+        {
+          "label": "New York psychology license requirements",
+          "href": "https://www.op.nysed.gov/professions/psychology/license-requirements"
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "title": "Student-record access",
+      "links": [
+        {
+          "label": "U.S. Department of Education FERPA school officials FAQ",
+          "href": "https://studentprivacy.ed.gov/faq/under-ferpa-may-educational-agency-or-institution-disclose-education-records-any-its-employees"
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Classroom teaching guide",
+      "links": [
+        {
+          "label": "IES K–5 behavioral interventions",
+          "href": "https://ies.ed.gov/ncee/wwc/PracticeGuide/31"
+        }
+      ]
+    }
+  ],
+  "desktopExercise": {
+    "sectionTitle": "One classroom observation, two different roles",
+    "summary": "Choose one track. This simulated scenario is not an evaluation or a diagnosis.",
+    "publicLinksHeading": "Public materials: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "IES teacher-delivered behavioral interventions, grades K–5",
+        "href": "https://ies.ed.gov/ncee/wwc/PracticeGuide/31",
+        "note": "The public guide describes classroom strategies and their evidence ratings."
+      },
+      {
+        "label": "U.S. Department of Education: school official record access",
+        "href": "https://studentprivacy.ed.gov/faq/under-ferpa-may-educational-agency-or-institution-disclose-education-records-any-its-employees",
+        "note": "Read the answer on school officials and legitimate educational interests."
+      }
+    ],
+    "factSummaryHeading": "Offline classroom card: ",
+    "factSummarySegments": [
+      {
+        "text": "In one 20-minute K–5 discussion, 8 of 24 students volunteered at least once. The teacher wants more participation. Individual names, records, earlier observations and reasons are unknown. This count cannot establish an individual cause."
+      },
+      {
+        "text": "Practice partnership: the college may use a school-approved, non-identifying class summary, not individual records. The school has not authorized sharing individual information. IES recommends reminders of expected behavior. The federal FAQ describes an agency-determined school-official exception requiring a legitimate educational interest."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Prepare a teaching-methods activity",
+      "instruction": "Use the IES recommendation to remind students about expected behaviors. Draft a measurable objective for teacher candidates, a specific K–5 reminder and a two-criterion rubric that evaluates the candidate’s written strategy and explanation of participation counts."
+    },
+    "taskB": {
+      "title": "Track B: Prepare a school-team response",
+      "instruction": "Use the federal school-official FAQ to identify the access question. Write what is known, what is missing and one process-bound next step. Say what cannot be inferred or shared from the class count."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common items and both items for your track.",
+    "rubricItems": [
+      "Common: Retain 8 of 24 students and the 20-minute observation without inferring an individual cause.",
+      "Common: Keep individual records out of the college assignment and state the school’s authorization boundary.",
+      "Track A: Give a measurable candidate objective and a specific reminder of expected behavior drawn from the IES recommendation.",
+      "Track A: Give two observable criteria assessing the candidate’s written strategy and explanation of the count’s use and limits.",
+      "Track B: Separate the observed class count from missing individual or contextual information.",
+      "Track B: Apply the FAQ’s legitimate-educational-interest access question, propose a process-bound next step and reject diagnosis or unauthorized disclosure."
+    ],
+    "sampleAnswerALabel": "Education sample: ",
+    "sampleAnswerA": "Teacher candidates will submit a specific reminder and explain how a participation count could describe a discussion, including its limits. Following IES, remind students to raise a hand and wait to be called on. The rubric awards one point if the written strategy gives a concrete reminder and one if the explanation states how a 20-minute count describes participation but cannot prove the reminder caused it. Eight of 24 volunteered initially; the count does not explain why. Use only an approved, non-identifying summary, not individual records.",
+    "sampleAnswerBLabel": "School psychology sample: ",
+    "sampleAnswerB": "The report says 8 of 24 students volunteered during one 20-minute discussion. It does not establish why, identify who needs support or describe other lessons. The federal FAQ says the school determines whether an internal official has a legitimate educational interest; a title alone is not enough. Ask the school team what information its process permits gathering. Do not diagnose from the count or disclose individual records to a college course without the required authority. The school process identifies the next decision and executor."
+  }
+}

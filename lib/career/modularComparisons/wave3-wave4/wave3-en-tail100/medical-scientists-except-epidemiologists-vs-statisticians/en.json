@@ -1,0 +1,595 @@
+{
+  "pairId": "medical-scientists-except-epidemiologists-vs-statisticians",
+  "locale": "en",
+  "title": "Medical Scientists vs. Statisticians: Would You Define the Outcome or Test the Comparison?",
+  "description": "Compare medical research and statistics through outcome design, missing records, U.S. wages, training and a five-minute calculation exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "More visits are confirmed after one reminder schedule, and several visit statuses remain unknown. The medical scientist asks why attendance matters and what the study intended to measure. The statistician checks whether the counts, group definitions and unknown records support a stable comparison. Choose medical science if you want to design health research and decide what its findings mean in context. Choose statistics if you want to develop or challenge the methods that turn incomplete observations into defensible estimates. In a joint study, both can influence the question early, and each can identify a different reason a result should be narrowed.",
+    "roleA": {
+      "badgeTitle": "Medical Scientists",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Research Scientist, Medical Research Scientist",
+      "keywords": "Primary outcome, cohort definition, study protocol"
+    },
+    "roleB": {
+      "badgeTitle": "Statisticians",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Statistician, Mathematical Statistician",
+      "keywords": "Analysis population, denominator, sensitivity analysis"
+    },
+    "interviewBoundaryTitle": "Ask who owns the work",
+    "interviewBoundaryQuestions": [
+      "Will I define research outcomes, develop proposals or lead interpretation? Which decisions can I bring to review?",
+      "Will I design comparisons and methods, or mainly run standard reports? Can I document and challenge the assumptions behind a table?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe work interests. Use them to choose activities to explore. Qualifications and job performance depend on other evidence."
+  },
+  "topology": {
+    "title": "From a research question to a defensible estimate",
+    "summary": "The primary outcome and the analysis population are agreed before the final report. The teams compare their definitions when a data gap changes what the analysis can support.",
+    "ariaLabel": "From a research question to a defensible estimate",
+    "leftZoneTitle": "Medical Scientists",
+    "leftSteps": [
+      {
+        "title": "State the health question",
+        "detail": "Define the outcome, target population and period. Record whether the study measures use of services, experience or a health change."
+      },
+      {
+        "title": "Check measurement against purpose",
+        "detail": "Confirm that source records capture the intended activity and distinguish outcomes that are related but different."
+      },
+      {
+        "title": "Interpret with context",
+        "detail": "Explain what the results support and which planned decision they inform. A care or policy implication needs its own evidence."
+      }
+    ],
+    "centerZoneTitle": "Agreed outcome and analysis rules",
+    "upperBridge": {
+      "title": "From science to statistics",
+      "line1": "Send the protocol definitions and review history.",
+      "line2": "Explain why a recorded event matters to the research question."
+    },
+    "lowerBridge": {
+      "title": "From statistics to science",
+      "line1": "Return estimates with assumptions and uncertainty.",
+      "line2": "Specify which unknown records could change the interpretation."
+    },
+    "rightZoneTitle": "Statisticians",
+    "rightSteps": [
+      {
+        "title": "Specify the comparison",
+        "detail": "Write the populations, denominators, measures, and how unresolved records will be represented in a statistical analysis plan."
+      },
+      {
+        "title": "Run and verify",
+        "detail": "Check and summarize the selected extract. Use a reproducible script or table that shows where every count came from."
+      },
+      {
+        "title": "Test the conclusion’s stability",
+        "detail": "Compare results under recorded assumptions or sensitivity analyses. Communicate the difference between descriptive uncertainty and a statistical interval."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "Two teams can spend the morning discussing the same study. The scientist’s output centers on health meaning, and the statistician’s centers on what the comparison can reliably quantify. Look for which artifact you would be expected to defend.",
+    "roleAColumn": "Medical Scientists",
+    "roleBColumn": "Statisticians",
+    "expandButtonLabel": "Show Different project types and Changing jobs",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "Study protocol, health outcome definition, study result and interpretation. The work product states who was studied, what was measured and what claim the study supports.",
+        "roleB": "An analysis design, reproducible estimates, model or audit-ready table with appropriate uncertainty. The deliverable shows which groups enter the denominator and how alternative assumptions affect the result.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Tools and source documents",
+        "roleA": "Study protocol, public study registration where appropriate, data dictionary, literature and versioned analysis extract. An NIH data management and sharing plan can govern resources and access for covered awards.",
+        "roleB": "Statistical analysis plan, data dictionary, source-controlled R code or another authorized software workflow, and an assumptions log. A shareable result states the base for every proportion and does not bury missing data in a footnote.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Approval boundary",
+        "roleA": "A medical scientist can propose study aims, methods and interpretation. The research lead approves study changes and a final release under institutional rules. Human-subjects protections may apply.",
+        "roleB": "A statistician specifies methods, recommends changes and produces verified analyses. The review process determines who approves the analysis plan and its revisions. The broader policy or clinical decision has its own owner.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Setting and trade-offs",
+        "roleA": "Universities, hospital research centers, industry and government use medical science. Research can involve long projects, uncertain funding and extended review. A worthy question can end with sparse data or a result that changes the next project.",
+        "roleB": "Government surveys, research groups, and product or manufacturing teams use statistics. Deadline pressure can collide with unfinished data cleaning. Repeated requests for a single number can be hard to handle when the assumptions point to different answers.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Training and first assignment",
+        "roleA": "BLS identifies a doctoral or professional degree as typical. A master’s with experience can qualify for some roles. Entry work may include coordinating study records or drafting evidence summaries before owning a question.",
+        "roleB": "BLS identifies a master’s degree as typical for statisticians. Some roles accept bachelor’s preparation. A first assignment can be reconciling subgroup counts or building a reviewed analysis before taking responsibility for study design.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Different project types",
+        "roleA": "A translational research group, observational health study and industry research team may give one title different duties. Ask what artifact will appear in your first performance review.",
+        "roleB": "A statistician can help design a survey, evaluate an industrial measurement or refine a clinical analysis. The setting changes the outcome, evidence requirements and cost of mistakes.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Changing jobs",
+        "roleA": "Carry experience with research design and critical reading into statistical work. Add mathematical preparation and evidence that someone can reproduce your decisions.",
+        "roleB": "Carry the analysis and verification habits into medical research. Add domain reading, clinical outcome context and the ability to discuss data limitations with study staff. Check the degree and experience requirements for the chosen role.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A reminder study with unresolved visit records",
+    "summary": "A mock comparison reports follow-up attendance. The teams want a summary about appointments, and an early draft starts to describe treatment benefit.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "The study counts observed visits over a defined period. There are confirmed visits, confirmed non-visits and unresolved statuses. There are no clinical outcome measurements in the packet.",
+    "triggerCaveat": "The roles and sign-offs here belong to the simulation. The team uses synthetic records and has no occasion to contact patients or recommend an intervention.",
+    "rows": [
+      {
+        "stage": "Review the claim’s scope",
+        "roleLabel": "Medical scientist",
+        "tone": "roleA",
+        "verifiedFacts": "The research question measures attendance over the period.",
+        "openGaps": "No measurement establishes a health benefit.",
+        "actionAndApproval": "Keep wording to attendance and unresolved records. Ask the study lead to review claims before accepting the summary."
+      },
+      {
+        "stage": "Reproduce the table",
+        "roleLabel": "Statistician",
+        "tone": "roleB",
+        "verifiedFacts": "The approved file lists group sizes and separate attendance states.",
+        "openGaps": "Unresolved statuses could change the comparison.",
+        "actionAndApproval": "Keep the denominator visible and show a bounded range for each group. Submit the assumptions and counts for analysis review."
+      },
+      {
+        "stage": "Verify before reporting",
+        "roleLabel": "Study and analysis leads",
+        "tone": "roleB",
+        "verifiedFacts": "The counts and the language can be checked against records independently.",
+        "openGaps": "New statuses require another check and a new version.",
+        "actionAndApproval": "Review the table and the outcome wording together, and retain the published version and supporting assumptions."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Release a statement readers can reproduce",
+    "recoveryAcceptanceCriteria": "Readers should be able to locate the measure, time period, group sizes, unknown count and treatment of those records. The final study interpretation cannot broaden the meaning beyond the measured outcome.",
+    "defenseLayerNote": "An unresolved status is a documented gap. Assigning it a value without explaining the assumption changes the meaning of the output."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "Both wage rows use exact national occupation series. Training and funding can still shift how much an actual offer puts in your account over time.",
+    "salaryHeading": "What the U.S. wage figures measure",
+    "salaryBody": "May 2025 U.S. wage distributions are close and their upper percentiles cross. Annual p10, p25, p50, p75 and p90 were $64,800, $79,840, $103,410, $139,380 and $177,780 for Medical Scientists, Except Epidemiologists (19-1042), and $64,000, $82,220, $105,650, $141,490 and $174,050 for Statisticians (15-2041). Both are exact BLS OEWS same-period U.S. annual gross straight-time employee wages, excluding benefits and overtime premiums. The $2,240 median difference describes the national rows, not the gain from choosing one field.\n\nDifferent research stages can bring salaries, stipends or a term contract. Statistics employment can use public salary grades or a private salary with a bonus plan. Both sectors can attach raises to levels and performance. Check the written status before equating a stipend with a salary or assuming funding or bonuses will continue.\n\nFor comparable levels in the same city, set out base cash, guaranteed paid months, benefits and any variable pay. Use five calendar years to account for net tuition after aid, loan costs, stipend or trainee pay, time out of employment and the start of regular pay. Model a delay or nonrenewal separately from a guaranteed start.",
+    "certs": [
+      {
+        "name": "Typical graduate preparation",
+        "officialScope": "BLS describes doctoral or professional preparation for medical scientists and a master’s for statisticians. The profiles describe exceptions in some vacancies.",
+        "workplaceBoundary": "A degree or job title does not define authority within a given study. Some positions ask primarily for domain expertise, others for reproducible analytical work.",
+        "verificationTips": "Read whether the position expects independent design or support, and identify the review role that can approve your work.",
+        "officialLinks": [
+          {
+            "label": "BLS medical scientists",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/medical-scientists.htm"
+          },
+          {
+            "label": "BLS mathematicians and statisticians",
+            "href": "https://www.bls.gov/ooh/math/mathematicians-and-statisticians.htm"
+          }
+        ]
+      },
+      {
+        "name": "Research oversight and methods guidance",
+        "officialScope": "HHS covers protections for applicable human-subjects research. FDA’s ICH E9(R1) guidance addresses estimands and sensitivity analysis in its clinical-trial context.",
+        "workplaceBoundary": "An ethics or methods course develops knowledge. Research access, study changes and approval follow separate institutional procedures.",
+        "verificationTips": "Ask which guidance applies to the project and who checks analysis or protocol amendments.",
+        "officialLinks": [
+          {
+            "label": "HHS human-subjects research framework",
+            "href": "https://www.hhs.gov/ohrp/regulations-and-policy/regulations/45-cfr-46/index.html"
+          },
+          {
+            "label": "FDA ICH E9(R1)",
+            "href": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e9r1-statistical-principles-clinical-trials-addendum-estimands-and-sensitivity-analysis-clinical"
+          }
+        ]
+      },
+      {
+        "name": "Professional statistical standards",
+        "officialScope": "The American Statistical Association provides ethical guidance for statistical practice. It supports transparency about assumptions and limitations.",
+        "workplaceBoundary": "Ethical responsibilities accompany statistical work. An association document does not assign project or patient-care authority.",
+        "verificationTips": "Ask for an example of how the organization handles disagreement about methods and reporting.",
+        "officialLinks": [
+          {
+            "label": "ASA ethical guidelines",
+            "href": "https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to check before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Method ownership",
+        "question": "Who decides the analysis approach and who should be able to reproduce the output?"
+      },
+      {
+        "label": "Research support",
+        "question": "Will I own a study outcome or help prepare and verify data for a team that owns it?"
+      },
+      {
+        "label": "Funding and pay",
+        "question": "Which months, benefits and career review date are guaranteed by this offer?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolio",
+    "title": "Four weeks of complementary portfolio work",
+    "summary": "Use synthetic outcomes or published metadata. Keep the interpretation and the analytical steps visible while removing all identifying information.",
+    "tracks": [
+      {
+        "id": "plan-1",
+        "title": "Medical science track",
+        "badge": "Research and meaning",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read a public study record and write a one-page question brief. Mark the intended outcome, population and period with a locatable reference for each."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a mock outcome dictionary that distinguishes attendance, loss of follow-up and patient improvement. Have a second reader apply the definitions to invented entries."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Prepare a data planning paragraph using NIH headings. Explain ownership, release restrictions and how to share a synthetic codebook."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Draft an interpretation paragraph and two limits from a synthetic report. A reviewer should be able to find the table behind every number."
+          }
+        ]
+      },
+      {
+        "id": "plan-2",
+        "title": "Statistics track",
+        "badge": "Reproducible comparison",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create a mock analysis plan with groups, denominator and explicitly separate missing outcomes. Give a reader enough information to build the table independently."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use R proportions or a spreadsheet to reproduce counts for a synthetic table. Include the code or worksheet and show one manual cross-check."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build two alternative assumptions for unknown outcomes and show the consequences as labeled ranges. Confirm that a reader can recompute the extremes by hand."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a plain-language methods note with its version and limitations. Have a second reader trace a summary number to the exact input and assumption."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Find the work you want to own",
+    "summary": "Try these skills separately from evaluating job conditions. A good exercise can help you ask a sharper question about a job.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Define the measured event",
+        "summary": "State which observation counts and how it differs from a related outcome.",
+        "interviewQuestions": [
+          "Who reviews new definitions or ambiguous outcomes?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Explain the denominator",
+        "summary": "Show a calculation from the relevant population and distinguish missing values.",
+        "interviewQuestions": [
+          "What would lead you to change a planned analysis population?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Translate uncertainty",
+        "summary": "Describe which results change under a reasonable alternative assumption.",
+        "interviewQuestions": [
+          "What evidence does a reviewer need to challenge an interpretation?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Project duration",
+        "summary": "Check whether work ends when a grant or study finishes.",
+        "interviewQuestions": [
+          "What is the funded term and how are extensions decided?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Deadline collision",
+        "summary": "Ask how often final reports arrive before the most difficult data questions are settled.",
+        "interviewQuestions": [
+          "What happens if a data issue remains near the release deadline?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Types of decisions",
+        "summary": "Choose between owning a substantive conclusion and evaluating the evidence used to make it.",
+        "interviewQuestions": [
+          "What did the last person at this level actually sign or submit for review?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Will I define research outcomes, develop proposals or lead interpretation? Which decisions can I bring to review?",
+      "Will I design comparisons and methods, or mainly run standard reports? Can I document and challenge the assumptions behind a table?"
+    ],
+    "crossTrackNote": "Work setting and amount of statistical ownership can matter as much as title.",
+    "offlinePrintHint": "Save one map of outcome, denominator and decision owner to discuss with an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with unknown visit statuses",
+    "summary": "Choose either track. Take one minute to read, three to write your note and one to check it. The practice dataset is synthetic. The public sources illustrate outcome definitions and sensitivity thinking, and the card provides everything you need.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "An approved mock project compares attendance over a 30-day window after two reminder schedules. Group A has 20 people, 14 confirmed visits, 4 confirmed non-visits and 2 unknown statuses. Group B has 20 people, 12 confirmed visits, 4 confirmed non-visits and 4 unknowns."
+      },
+      {
+        "text": "The experiment in this card has no health-improvement measure. For a simple sensitivity check, keep each denominator at 20 and consider the endpoints where none or all of each group’s unknowns were visits. The study lead approves interpretation and the analysis reviewer checks calculations."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "ClinicalTrials.gov outcome information",
+        "href": "https://clinicaltrials.gov/study-basics/how-to-read-study-record"
+      },
+      {
+        "label": "FDA estimands and sensitivity analysis guidance",
+        "href": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e9r1-statistical-principles-clinical-trials-addendum-estimands-and-sensitivity-analysis-clinical"
+      }
+    ],
+    "taskA": {
+      "title": "A. Write a research interpretation note",
+      "instruction": "State the measured outcome, period and confirmed visit counts. Explain which conclusion the unknown statuses prevent and who reviews the wording."
+    },
+    "taskB": {
+      "title": "B. Report the denominator and bounds",
+      "instruction": "Calculate each group’s confirmed attendance proportion and range under the exercise rule. Explain what the overlapping ranges mean and name the analysis reviewer."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass by meeting every Common check and every check for your selected track.",
+    "rubricItems": [
+      "Common: Keep the outcome at 30-day attendance and leave health impact unresolved.",
+      "Common: Preserve the unresolved status counts for both groups.",
+      "Track A: Report 14 of 20 and 12 of 20 as confirmed visits.",
+      "Track A: Route any proposed research wording to the study lead.",
+      "Track B: Calculate both endpoint ranges with denominators of 20.",
+      "Track B: Describe overlap without treating the ranges as confidence intervals."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "The measured outcome is a confirmed visit in the 30-day period. Fourteen of 20 in A and 12 of 20 in B are confirmed. A still has two unknowns and B has four, so the verified counts alone do not establish which scheme had higher final attendance. The study did not measure health impact. I would submit this bounded description to the study lead and keep the unresolved statuses visible.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Thirty-day confirmed attendance is 14/20 or 70% in A and 12/20 or 60% in B. With two and four unknowns respectively, the simple endpoint ranges are 70%–80% and 60%–80%. They overlap and represent assumptions, not confidence intervals. The analysis reviewer can reproduce each bound using 20 as the denominator. Health impact was not measured, and the higher confirmed count does not resolve actual attendance."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Choose one way to test the work you want to do. Save a specific question about outcomes or comparison methods before you talk to a project team.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Medical Scientists",
+        "href": "/en/career/jobs/medical-scientists-except-epidemiologists"
+      },
+      {
+        "label": "Statisticians",
+        "href": "/en/career/jobs/statisticians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "split",
+      "question": "Who should decide what counts as an outcome?",
+      "answer": "The research and analysis teams should agree on what they want to measure before counting it. A medical scientist explains the scientific or clinical meaning. A statistician tests whether the definition leads to a useful comparison and makes the analysis reproducible. The project decides who can approve revisions."
+    },
+    {
+      "id": "methods",
+      "question": "Is a statistician a good path into health research?",
+      "answer": "Yes, if the role gives you access to study design or interpretation and a chance to learn the domain. An analysis post can provide strong methods experience without requiring a medical degree. A move into an independent medical science role can require additional scientific training and work evidence."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare offers if the national median pay is close?",
+      "answer": "Separate salary or stipend from project-period, bonus and benefits terms. Ask which levels own study design or method review. To screen out a routine processing role, ask whether your first assignment includes reviewing a denominator or writing an assumptions memo. Compare same-city openings at similar levels on guaranteed paid months, start and renewal dates, expected hours and training costs."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can tools or AI assist with in 2026?",
+      "answer": "Software can produce tables and proportions after the categories and denominator are defined. An approved drafting tool can help organize a methods note. A reviewer still has to confirm the outcome, unknown-value assumptions, scope and conclusions. An attractive table can conceal a mismatch between the planned measure and the displayed denominator."
+    },
+    {
+      "id": "scope",
+      "question": "Is a higher observed visit count a health benefit?",
+      "answer": "It demonstrates a difference in the recorded counts. Evaluate the unknown records and design before drawing a conclusion about attendance, and verify whether health outcomes were measured at all before making a health claim."
+    },
+    {
+      "id": "exposure",
+      "question": "Which work sample helps me enter the right interview?",
+      "answer": "For a research role, use a public study to explain how an outcome answers a health question. For statistics, send a reproducible table with documented assumptions and a sensitivity check. Employers can then ask you about the decision you want to practice."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "U.S. work and wage evidence",
+      "links": [
+        {
+          "label": "O*NET medical science",
+          "href": "https://www.onetonline.org/link/summary/19-1042.00#Tasks"
+        },
+        {
+          "label": "O*NET statistics",
+          "href": "https://www.onetonline.org/link/summary/15-2041.00#Tasks"
+        },
+        {
+          "label": "BLS medical scientists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/medical-scientists.htm"
+        },
+        {
+          "label": "BLS statisticians",
+          "href": "https://www.bls.gov/ooh/math/mathematicians-and-statisticians.htm"
+        },
+        {
+          "label": "BLS May 2025 release",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "label": "BLS wage methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "National medical-scientist percentile row",
+          "href": "https://www.onetonline.org/link/localwages/19-1042.00"
+        },
+        {
+          "label": "National statistician percentiles",
+          "href": "https://www.onetonline.org/link/localwages/15-2041.00"
+        }
+      ]
+    },
+    {
+      "id": "standards",
+      "title": "Research and methods",
+      "links": [
+        {
+          "label": "ClinicalTrials.gov study records",
+          "href": "https://clinicaltrials.gov/study-basics/how-to-read-study-record"
+        },
+        {
+          "label": "FDA statistical principles",
+          "href": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e9r1-statistical-principles-clinical-trials-addendum-estimands-and-sensitivity-analysis-clinical"
+        },
+        {
+          "label": "HHS human research protections",
+          "href": "https://www.hhs.gov/ohrp/regulations-and-policy/regulations/45-cfr-46/index.html"
+        },
+        {
+          "label": "NIH data sharing plan",
+          "href": "https://grants.nih.gov/policy-and-compliance/policy-topics/sharing-policies/dms/writing-dms-plan"
+        },
+        {
+          "label": "NIH data sharing policy",
+          "href": "https://grants.nih.gov/grants/guide/notice-files/not-od-21-013.html"
+        },
+        {
+          "label": "ASA ethics guidance",
+          "href": "https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice"
+        },
+        {
+          "label": "NIST engineering statistics",
+          "href": "https://www.nist.gov/programs-projects/nistsematech-engineering-statistics-handbook"
+        },
+        {
+          "label": "R proportions documentation",
+          "href": "https://search.r-project.org/R/refmans/base/html/proportions.html"
+        }
+      ]
+    },
+    {
+      "id": "state-data",
+      "title": "Documented state data examples",
+      "links": [
+        {
+          "label": "California Health Interview Survey methods",
+          "href": "https://healthpolicy.ucla.edu/our-work/california-health-interview-survey-chis/chis-design-and-methods"
+        },
+        {
+          "label": "New York State Health Data Hub",
+          "href": "https://science.health.ny.gov/state-health-data-hub"
+        }
+      ]
+    }
+  ]
+}

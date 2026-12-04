@@ -1,0 +1,591 @@
+{
+  "pairId": "costume-attendants-vs-set-and-exhibit-designers",
+  "locale": "en",
+  "title": "Costume Attendants vs. Set and Exhibit Designers: Care for the Look or Shape the Space?",
+  "shortTitle": "Costume Attendants vs. Set and Exhibit Designers",
+  "description": "Compare wardrobe work, scenic and exhibit design, pay, training and project conditions.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "The rehearsal packet lists a performer's blue jacket, but a scene transition and the space around it are still being discussed. A costume attendant might check the jacket against the wardrobe record and ask who will assist the performer. A scenic designer might study how an entrance and the surrounding set communicate the scene. An exhibit designer, by contrast, may plan a visitor's encounter with an object in a museum or commercial display. These are different deliverables, even when all three workers think visually.\n\nCostume attendants prepare, maintain and organize garments, support performers and may also design or make pieces. Set and exhibit designers develop visual and tactile spaces for productions or displays; they work with directors, curators, fabricators and other specialists. A small organization may combine tasks. Neither title alone tells you who approves a design, builds a structure or manages wardrobe.\n\nThe six O*NET interest scores put Artistic, Conventional and Realistic first for costume attendants, rendered here as Holland ACR. For set and exhibit designers the three highest scores are Artistic, Enterprising and Realistic, rendered as Holland AER; O*NET's separately published short interest code for that occupation is A. These occupational patterns describe activities, not an individual's score, talent, qualification or job offer.",
+    "roleA": {
+      "badgeTitle": "Costume attendant",
+      "riasecLabel": "Holland ACR",
+      "aliases": "Wardrobe attendant, dresser",
+      "keywords": "Garments, dressing lists, costume checks"
+    },
+    "roleB": {
+      "badgeTitle": "Set and exhibit designer",
+      "riasecLabel": "Holland AER",
+      "aliases": "Scenic designer, exhibit designer",
+      "keywords": "Space, drawing, models, exhibits"
+    },
+    "interviewBoundaryTitle": "What is the work product?",
+    "interviewBoundaryQuestions": [
+      "Who approves a garment or wardrobe change?",
+      "Who reviews the spatial brief and design?"
+    ],
+    "riasecBoundaryNote": "Three-letter labels order six occupational interest scores; O*NET separately publishes the short code A for set and exhibit designers. Interests do not confer qualifications."
+  },
+  "topology": {
+    "title": "Two records, two kinds of design",
+    "summary": "A costume plot tracks scenes; an exhibit label guide addresses visitor reading.",
+    "ariaLabel": "Wardrobe and spatial design",
+    "leftZoneTitle": "Wardrobe",
+    "leftSteps": [
+      {
+        "title": "Identify",
+        "detail": "Read character and scene entries."
+      },
+      {
+        "title": "Check",
+        "detail": "Ask about the garment and condition."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Mark the blank as unknown."
+      }
+    ],
+    "centerZoneTitle": "Shared review",
+    "upperBridge": {
+      "title": "Grid",
+      "line1": "Three of four cells contain entries.",
+      "line2": "A blank does not prove an item is missing."
+    },
+    "lowerBridge": {
+      "title": "Label",
+      "line1": "46, 50 and 57 characters average 51.",
+      "line2": "The paper numbers do not establish access."
+    },
+    "rightZoneTitle": "Spatial design",
+    "rightSteps": [
+      {
+        "title": "Read",
+        "detail": "Distinguish the exhibit brief."
+      },
+      {
+        "title": "Compare",
+        "detail": "Check the average against guidance."
+      },
+      {
+        "title": "Review",
+        "detail": "Ask about text and display context."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the working day",
+    "summary": "The garment and the space can be creative work, with different decisions and handoffs.",
+    "roleAColumn": "Costume attendant",
+    "roleBColumn": "Set or exhibit designer",
+    "expandButtonLabel": "Show 3 more rows: real work cost, preparation and boundary",
+    "collapseButtonLabel": "Hide 3 rows: real work cost, preparation and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main output",
+        "roleA": "A garment record, dressing list, maintained costume or approved making work.",
+        "roleB": "A spatial concept, drawing, model or exhibit layout.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Core question",
+        "roleA": "What does this performer need in this scene?",
+        "roleB": "How should a production or visitor experience the space?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Costume plot, approved design, garment condition and performer needs.",
+        "roleB": "Script or objects, client brief, audience, budget and site information.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Costume plots, garment tags, sewing tools and dressing lists.",
+        "roleB": "Models, drawings, CAD, plans and design documentation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Collaborators",
+        "roleA": "Performers, wardrobe supervisors, designers and dressers.",
+        "roleB": "Directors, curators, fabricators and other designers.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Real work cost",
+        "roleA": "Standing, garment upkeep, close assistance and performance timing.",
+        "roleB": "Revisions, deadlines, client negotiation and project travel.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "Employer-specific supervised garment and wardrobe practice.",
+        "roleB": "BLS describes a typical bachelor’s degree and a portfolio, with variation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A blank plot entry does not prove a costume is missing.",
+        "roleB": "A label average alone does not certify access or authorize installation.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Read two different records",
+    "summary": "Florida Atlantic University's blank COS-PLOT form has a character column and scene columns. It supplies no simulated data. In this exercise, a made-up two-character, two-scene grid contains three entries: River's blue jacket in Scene 1 and red coat in Scene 2, and Sage's green scarf in Scene 1. Sage's Scene 2 cell is blank. Three of four cells contain entries; the blank does not establish whether Sage appears or needs clothing.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "A separate invented exhibit-label draft has three lines of 46, 50 and 57 characters including spaces. Its average is 51 characters: (46 + 50 + 57) divided by 3. Against the Smithsonian guidance's average maximum of 55, that reported average is below the suggested maximum, although the third line alone exceeds it and the suggested 45–50 range is preferable. No text, typeface, placement, lighting, object, audience or real exhibit is supplied. The arithmetic alone establishes neither readability nor accessibility.",
+    "triggerCaveat": "Both records use invented data and no real action is authorized.",
+    "rows": [
+      {
+        "stage": "Wardrobe",
+        "roleLabel": "Costume attendant",
+        "tone": "roleA",
+        "verifiedFacts": "Three of four grid cells contain entries; Sage’s Scene 2 cell is blank.",
+        "openGaps": "Appearance and transition time are unknown.",
+        "actionAndApproval": "Request a paper review; do not assume a missing costume."
+      },
+      {
+        "stage": "Exhibit",
+        "roleLabel": "Set or exhibit designer",
+        "tone": "roleB",
+        "verifiedFacts": "46, 50 and 57 average 51 characters.",
+        "openGaps": "The text, type, audience and setting are unknown.",
+        "actionAndApproval": "Ask a project reviewer for context; do not claim accessibility."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Keep the sources in scope",
+    "recoveryAcceptanceCriteria": "Both notes identify unknowns and stay on paper.",
+    "defenseLayerNote": "The FAU plot and Smithsonian guidance concern different documents."
+  },
+  "payAndCerts": {
+    "title": "Pay, learning and project rules",
+    "summary": "Read national employee distributions alongside training costs and state project scope.",
+    "salaryHeading": "May 2025 employee wages",
+    "salaryBody": "May 2025 national OEWS annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $32,150, $38,610, $50,400, $77,680 and $109,520 for costume attendants. For set and exhibit designers they were $41,750, $52,830, $75,240, $104,030 and $135,410. The medians differ by $24,840, but the distributions overlap: the costume 75th percentile exceeds the designer median. These published annualized rates use a typical 2,080-hour year when converting hourly rates; they are not actual annual earnings, a guarantee of year-round work, a specific contract or a starting-pay ladder.\n\nOEWS measures wages of employees and excludes self-employed earnings, employer benefits and overtime premiums. BLS separately estimates that 66% of set and exhibit designer jobs in 2025 were self-employed; that employment estimate and OEWS employee wage rates use different coverage and do not establish individual earnings. A freelance designer's invoiced amount is not directly comparable with an employee's annual wage. Compare guaranteed paid days or hours, regular pay, equipment, travel, health coverage and gaps; production rates, employer and local market can alter the result. Overtime premiums and irregular assignments should be itemized separately rather than added to the national median.\n\nBLS says set and exhibit designers typically need a bachelor's degree in theater design, exhibit design or a related field; some employers prefer a master's degree. Costume preparation depends on the employer and may include supervised practical work. In a purely invented five-year example, an attendant earns $36,000 each year and pays $3,000 in training costs, for $177,000 gross wages less those costs. A designer spends the first year on training costing $15,000 with no wages, then earns $48,000 in each of four years, for $177,000 on the same limited basis. Taxes, living costs, financing, benefits, breaks and raises are excluded. For real offers, multiply the guaranteed hourly base by paid hours and weeks, or compare written salaries, then list uncertain premiums and education costs separately.",
+    "certs": [
+      {
+        "name": "Costume work preparation",
+        "officialScope": "O*NET lists garment and dressing tasks; training and task mix depend on the employer.",
+        "workplaceBoundary": "A paper plot does not authorize a fitting or alteration.",
+        "verificationTips": "Ask who trains and reviews new staff.",
+        "officialLinks": [
+          {
+            "label": "O*NET costume tasks",
+            "href": "https://www.onetonline.org/link/details/39-3092.00"
+          }
+        ]
+      },
+      {
+        "name": "Set and exhibit design preparation",
+        "officialScope": "BLS describes a typical bachelor’s degree, with some employers preferring a master’s degree.",
+        "workplaceBoundary": "Portfolio requirements and duties vary by vacancy.",
+        "verificationTips": "Compare actual programs and net costs.",
+        "officialLinks": [
+          {
+            "label": "BLS set and exhibit designers",
+            "href": "https://www.bls.gov/ooh/arts-and-design/set-and-exhibit-designers.htm"
+          }
+        ]
+      },
+      {
+        "name": "California and New York production examples",
+        "officialScope": "California describes a permit for covered employers of minors in entertainment. New York describes employer and child-performer requirements for covered work, with specific conditions.",
+        "workplaceBoundary": "These are conditional project obligations, not adult occupation licenses.",
+        "verificationTips": "Verify the employer, performer, project and current rules.",
+        "officialLinks": [
+          {
+            "label": "California entertainment employer permit",
+            "href": "https://www.dir.ca.gov/dlse/Entertainment-Permit-to-Employ-Minors.htm"
+          },
+          {
+            "label": "New York employer responsibilities",
+            "href": "https://dol.ny.gov/employers-child-performers-responsibilities"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the position",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Wardrobe",
+        "question": "Which garments and changes are within this job?"
+      },
+      {
+        "label": "Design",
+        "question": "Who reviews the brief, drawings and installation?"
+      },
+      {
+        "label": "Terms",
+        "question": "Which preparation hours and revisions are paid?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore wardrobe and spatial work",
+    "summary": "Use public documents, invented data and paper only.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Costume attendant",
+        "badge": "Wardrobe",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's costume attendant tasks. Map three tasks to a simulated input, an output and a question for a supervisor. Distinguish costume maintenance, dressing assistance and making rather than assuming every employer uses the same mix. Public source: https://www.onetonline.org/link/details/39-3092.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read FAU COS-PLOT page 1. Create a two-character, three-scene paper grid with five invented entries and one blank. Mark the blank as unknown and explain why it does not establish a missing item. Public source: https://wise.fau.edu/~shorrock/k/cos-plot.pdf"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a one-page garment handoff for the grid: identify three entries, one condition question each and two unanswered transition questions. Read O*NET's task about dressing lists; no performer, sewing or fitting is involved. Public source: https://www.onetonline.org/link/details/39-3092.00"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California's employer permit page and prepare questions about the employer's project responsibility, supervision and paid setup. Do not apply for a permit or present that business obligation as an adult costume license. Public source: https://www.dir.ca.gov/dlse/Entertainment-Permit-to-Employ-Minors.htm"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Set or exhibit designer",
+        "badge": "Design",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's set and exhibit designer tasks. Build a three-row table matching a script or object, a design output and a collaborator. Separate a scenic production from a visitor exhibit and identify the brief needed for each. Public source: https://www.onetonline.org/link/details/27-1027.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the Smithsonian label-design guidance PDF page 21. Write a simulated 3-line text plan with counted characters and a question about reading conditions. This is a draft for discussion, not an accessibility verdict. Public source: https://www.sifacilities.si.edu/sites/default/files/Files/Accessibility/accessible-exhibition-design1.pdf#page=21"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the BLS set and exhibit designer duties. Sketch a paper relationship diagram for an imagined museum object, label and visitor approach. Mark dimensions, audience and installation conditions unknown; consult no real institution and construct nothing. Public source: https://www.bls.gov/ooh/arts-and-design/set-and-exhibit-designers.htm"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read New York DOL's child-performer employer responsibilities. Identify the employer-side question and why this source does not establish an adult designer license. Write a second question about when a production has no child performers. Public source: https://dol.ny.gov/employers-child-performers-responsibilities"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the actual working week",
+    "summary": "A wardrobe department works from the approved costume plan and the actual needs of a production. One attendant may maintain a dressing list, put garments in order, inspect wear and record a repair question. Another may help a cast member dress or coordinate a change. Some roles include fitting, sewing, design or making; it would be misleading to say attendants never create. The scope is set by the job, the team and the production's approval process.\n\nThe tangible output can be a checked garment, a costume plot, a rack organized by appearance or a note that lets the next shift find an unresolved problem. A sketch may start the conversation, but during a performance the worker also needs the correct version, garment condition and information about who uses it. A clothing change may depend on the performer's movements and the crew's access. Timing and safety cannot be inferred from a scene list alone.\n\nAsk a prospective employer how much of the position is preparation, laundry, dressing support, repair or making. Who gives instructions to a new hire? Does paid time include presetting, maintenance and closing the wardrobe? If work includes physical assistance, ask how consent, privacy and performer needs are handled. These questions expose the real day instead of reducing the occupation to an interest in fashion.\n\nA set designer reads a script and works with production colleagues to propose the visual environment in which action happens. Drawings, a model or digital plans can communicate relationships among scenery, performers and production equipment. The designer may revise concepts when the director, builders or budget reveal a constraint. A scenic idea is not a construction authorization, and a particular job's installation duties depend on its contract.\n\nExhibit design uses a different brief. A designer can help a museum or other client connect objects, interpretation and visitor movement in a coherent space. BLS describes evaluating the objects, collaborating with curators and developing drawings and budgets. The work may involve models, display cases, text panels, lighting coordination and revisions with specialists. A museum label and a stage entrance are not interchangeable just because both are visual elements.\n\nA useful portfolio should reveal the reasoning as well as a finished image: identify the client or simulated brief, the audience, the information available, alternatives considered and the review questions. For an exhibit concept, show how text, the object and surrounding display relate. For a stage proposal, explain what in the script motivates the arrangement and which technical questions remain open. Neither a student drawing nor this exercise certifies accessibility, structural safety or permission to install a display.\n\nCostume attendants can spend long periods standing, handle garments repeatedly and work near performers under time pressure. Late changes create extra tracking and communication. An employer may use sewing equipment or other tools; training and safety depend on the actual workplace. A worker who enjoys making one item slowly should also test whether they enjoy keeping many items organized through a run of performances.\n\nA designer may spend substantial time listening, revising plans and explaining tradeoffs. A model can make an idea visible, but the next version must fit the brief, resources and specialist feedback. BLS notes that designers can move between projects and sometimes travel; deadlines and evening or weekend installation work can be part of a position. Ask how revisions are paid, who controls the design budget and whether the contract includes site visits.\n\nBoth roles can have irregular schedules, short contracts and unpaid gaps. An advertised daily rate is only one part of the comparison. Check paid preparation, guaranteed hours, overtime, benefits, travel and who supplies materials. If you value continuity, ask how much work is actually committed rather than projecting an entire year from one project.\n\nA portfolio or title does not establish a universal adult occupational license in the sources used here. A production may have obligations based on the performer, employer, location and work. California's Division of Labor Standards Enforcement describes a permit for an individual or business employing an artist or performer under 18 in entertainment. That employer obligation is separate from the minor's work permit and is not a license held by every costume attendant or set designer.\n\nNew York's Department of Labor describes employer certificates and child-performer permits for covered work, with separate conditions for certain group performances. A project must check its own facts, timing and agency requirements. Do not assume an invented exhibit hires a child or that a wardrobe worker can obtain an employer's permit on the strength of a job title. For an actual engagement, ask which organization is responsible for compliance and what documents apply.\n\nA designer must also consider access and visitor experience, but a general guideline does not replace a project-specific evaluation. Smithsonian's accessible exhibition guidance recommends an average maximum of 55 characters per line for exhibit text and says 45–50 is preferable. It also discusses language, legibility, presentation and other considerations. This is one institution's design guidance, not a claim that a single line length makes an exhibit legally compliant or accessible to everyone.\n\nAsk for a sample week and paid terms for each actual opening. A costume position may emphasize hands-on preparation and repeat performances, but can also include creative making and design. Ask which tasks are supervised, how garments are tracked and how changes are rehearsed. If the job requires close assistance, request the employer's expectations around consent, privacy and training.\n\nFor design roles, look at the entire brief. A set designer may be accountable for visual proposals for a director, while an exhibit designer may coordinate a visitor-facing display with a curator. Ask for examples of drawings or models expected, who reviews accessibility and construction issues, and what happens when the client requests another version. Do not treat an exhibit portfolio as automatic proof of stage-design experience or the reverse.\n\nA thoughtful comparison can start with the two paper tracks and continue through supervised study, a relevant class or a real employer conversation. Keep a record of which tasks made you curious enough to revise them. Interest is a prompt to investigate; it is not evidence that you meet the requirements of a particular job. Compare the training cost and first paid work date with your actual finances before paying for a course.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who reviews the work, and who approves changes?"
+    ],
+    "crossTrackNote": "A paper study does not authorize a real production or installation.",
+    "offlinePrintHint": "Bring role-specific questions to an employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Garment tracking",
+        "summary": "Link costumes to scenes and condition.",
+        "interviewQuestions": [
+          "Who reviews the plot?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Spatial concept",
+        "summary": "Connect an object or scene to a plan.",
+        "interviewQuestions": [
+          "Who provides the brief?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Dressing support",
+        "summary": "Understand privacy and timing needs.",
+        "interviewQuestions": [
+          "Who trains new staff?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Design revision",
+        "summary": "Describe alternatives and unknowns.",
+        "interviewQuestions": [
+          "Who approves revisions?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Physical work",
+        "summary": "Ask about standing and assistance.",
+        "interviewQuestions": [
+          "What are the duties?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Deadlines",
+        "summary": "Ask about revision and installation time.",
+        "interviewQuestions": [
+          "How are revisions paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask about paid preparation.",
+        "interviewQuestions": [
+          "Who supervises?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Contracts",
+        "summary": "Ask about project duration.",
+        "interviewQuestions": [
+          "Which days are guaranteed?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try the two records",
+    "summary": "Choose one track; allow five minutes.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "FAU COS-PLOT",
+        "href": "https://wise.fau.edu/~shorrock/k/cos-plot.pdf",
+        "note": "Page 1; blank character and scene form."
+      },
+      {
+        "label": "Smithsonian exhibit-label guidance",
+        "href": "https://www.sifacilities.si.edu/sites/default/files/Files/Accessibility/accessible-exhibition-design1.pdf#page=21",
+        "note": "Label Design and Text, PDF page 21."
+      },
+      {
+        "label": "Costume attendant tasks",
+        "href": "https://www.onetonline.org/link/details/39-3092.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Set and exhibit designer tasks",
+        "href": "https://www.onetonline.org/link/details/27-1027.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated FAU-style two-character, two-scene grid lists River’s blue jacket in Scene 1 and red coat in Scene 2, Sage’s green scarf in Scene 1, and a blank Sage Scene 2 cell. A separate invented label has 46, 50 and 57 characters per line including spaces. Use Smithsonian Label Design and Text PDF page 21. Lee approves paper drafts; each writer corrects their own. Actual garments, transition times, text, type and site are unknown. No real contact, fitting, purchase or installation is authorized.",
+    "taskA": {
+      "title": "Track A · Wardrobe",
+      "instruction": "Cite FAU, Smithsonian and an O*NET costume task; calculate the label average and compare both guidance figures. Identify River’s two garments by scene and ask one paper check per garment, one Sage question and one transition question. Give two unknowns, explain the blank, and distinguish draft approval from correction. Authorize no real action."
+    },
+    "taskB": {
+      "title": "Track B · Design",
+      "instruction": "Cite FAU, Smithsonian and an O*NET design task; calculate the label average and compare both guidance figures. Ask a reviewer about missing wording or display conditions and ask about Sage’s blank. Give two unknowns; explain why the blank does not prove a missing garment and why arithmetic alone cannot establish accessibility. Distinguish approval from correction; authorize no real action."
+    },
+    "rubricTitle": "Check your paper note",
+    "rubricHeading": "Common and chosen-track checks",
+    "rubricPassRule": "Meet the common checks and all checks for the chosen track.",
+    "rubricItems": [
+      "Common: Cite both sources and your role task; identify three filled cells and one blank, calculate 51, compare the Smithsonian maximum and preferred range, state two unknowns and avoid claiming a missing garment.",
+      "Common: Lee approves the paper draft; you correct it. No real contact, fitting, purchase or installation is authorized.",
+      "Track A: Identify both River garments and scenes; give separate checks and ask about Sage and transition timing.",
+      "Track B: Ask about wording or display conditions and Sage; explain why the calculation cannot establish accessibility."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Lee, FAU’s plot organizes characters and scenes; O*NET lists costume checks. Three of four simulated cells are filled. For River’s Scene 1 blue jacket, can the wardrobe team check which version is recorded? For the Scene 2 red coat, can it check the recorded condition? Does Sage appear in Scene 2, and what is the transition time? The blank does not prove a garment is missing. (46 + 50 + 57) / 3 = 51, below Smithsonian’s 55-character average maximum but above its preferred 45–50 range. Label text and timing are unknown. You approve this paper draft; I correct it. No real action is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Lee, Smithsonian’s label guidance sets an average maximum of 55 characters and prefers 45–50. The invented lines average (46 + 50 + 57) / 3 = 51. O*NET describes exhibit design concepts. Could a reviewer check actual wording and display conditions? The arithmetic cannot establish accessibility. FAU’s grid has three entries and one blank; does Sage appear in Scene 2? The blank does not prove a missing garment. Text and setting are unknown. You approve this paper draft; I correct it. No real action is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Costume Attendants",
+        "href": "/en/career/jobs/costume-attendants"
+      },
+      {
+        "label": "Set and Exhibit Designers",
+        "href": "/en/career/jobs/set-and-exhibit-designers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "May 2025 OEWS employee medians were $50,400 for costume attendants and $75,240 for set and exhibit designers, a $24,840 difference. These are annualized wage rates, generally using 2,080 hours to convert an hourly rate, not a guarantee of year-round employment or actual yearly earnings. The distributions overlap; neither median predicts a particular engagement."
+    },
+    {
+      "id": "2",
+      "question": "Are the lower percentiles starting wages?",
+      "answer": "No. The 10th and 25th percentiles describe employee wage distributions, not guaranteed entry rates. Ask for the actual starting rate, guaranteed hours, preparation pay and training cost."
+    },
+    {
+      "id": "3",
+      "question": "Do these wage figures cover project gaps or freelance income?",
+      "answer": "No. OEWS covers employees and excludes self-employment earnings, employer benefits and overtime premiums. BLS separately estimates 66% of set and exhibit designer jobs were self-employed in 2025; this employment estimate has different coverage from OEWS. List paid project days, gaps, travel, materials and benefits separately."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare pay and progression?",
+      "answer": "Compare same-city similar-level offers using guaranteed hourly base multiplied by paid hours and weeks or written annual salary. List uncertain overtime, project gaps, benefits, degree costs and materials separately; ask how paid supervised work, portfolio development and experience affect future assignments. If an entry job consists mainly of repetitive work, ask how access to core creative or technical work develops."
+    },
+    {
+      "id": "5",
+      "question": "Do these jobs require the same license in every state?",
+      "answer": "The cited sources do not establish a universal adult occupational license. California and New York describe distinct obligations for employers and child performers in covered production circumstances; verify the real project with the relevant agency."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace either role in 2026?",
+      "answer": "In 2026, Adobe documents Generative Recolor in Illustrator: select colored vector artwork, describe a palette, generate variations and preview a choice. A designer could explore a digital exhibit concept this way, but people must review production facts, performer needs, permissions and the actual site. A color variation is not an inspection, an accessibility determination or a prediction that a job will disappear."
+    },
+    {
+      "id": "7",
+      "question": "Can a costume attendant become a designer?",
+      "answer": "Skills such as visual collaboration and production awareness may transfer. Compare the target job’s spatial drawings, models, portfolio and experience requirements; there is no automatic progression or guaranteed offer."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "sources",
+      "title": "Occupational, design and state sources",
+      "links": [
+        {
+          "label": "Costume attendant tasks",
+          "href": "https://www.onetonline.org/link/details/39-3092.00"
+        },
+        {
+          "label": "Set and exhibit designer tasks",
+          "href": "https://www.onetonline.org/link/details/27-1027.00"
+        },
+        {
+          "label": "BLS designers",
+          "href": "https://www.bls.gov/ooh/arts-and-design/set-and-exhibit-designers.htm"
+        },
+        {
+          "label": "Costume wages",
+          "href": "https://www.onetonline.org/link/localwages/39-3092.00"
+        },
+        {
+          "label": "Designer wages",
+          "href": "https://www.onetonline.org/link/localwages/27-1027.00"
+        },
+        {
+          "label": "FAU costume plot",
+          "href": "https://wise.fau.edu/~shorrock/k/cos-plot.pdf"
+        },
+        {
+          "label": "Smithsonian exhibit label guidance",
+          "href": "https://www.sifacilities.si.edu/sites/default/files/Files/Accessibility/accessible-exhibition-design1.pdf#page=21"
+        },
+        {
+          "label": "California employer permit",
+          "href": "https://www.dir.ca.gov/dlse/Entertainment-Permit-to-Employ-Minors.htm"
+        },
+        {
+          "label": "New York employer responsibilities",
+          "href": "https://dol.ny.gov/employers-child-performers-responsibilities"
+        },
+        {
+          "label": "NY regulations summary",
+          "href": "https://dol.ny.gov/summary-child-performer-regulations"
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "NIST AI profile",
+          "href": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+        },
+        {
+          "label": "Adobe Illustrator Generative Recolor workflow",
+          "href": "https://helpx.adobe.com/au/illustrator/desktop/use-generative-ai/recolor-artwork-with-generative-recolor.html"
+        }
+      ]
+    }
+  ]
+}

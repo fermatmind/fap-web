@@ -1,0 +1,626 @@
+{
+  "pairId": "electrical-and-electronics-drafters-vs-electronics-engineers-except-computer",
+  "locale": "en",
+  "title": "Electrical and Electronics Drafters vs. Electronics Engineers: Who Owns the Connector Change?",
+  "shortTitle": "Electrical and Electronics Drafters vs. Electronics Engineers",
+  "description": "Compare drafting for electronic products with electronics engineering, from PCB assembly drawings to interface decisions and product acceptance evidence.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Two prototype units arrive with the same connector label. The assembly drawing shows one part, and the product review packet references another. The electrical and electronics drafter makes the approved change traceable across the PCB assembly drawing, connector detail and bill of materials. The electronics engineer decides whether the proposed part still meets the product’s interface requirements and what evidence the reviewer needs. The engineer may also draw. The clean career distinction is whether you must deliver a consistent package or defend a design decision. This comparison covers the electronics engineering occupation that excludes computer engineers. A product title alone can’t tell you which of those jobs you are applying for.",
+    "roleA": {
+      "badgeTitle": "Electrical and Electronics Drafters",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Electrical Drafter, Printed Circuit Board Designer",
+      "keywords": "PCB assembly drawing, bill of materials, connector detail, revision history"
+    },
+    "roleB": {
+      "badgeTitle": "Electronics Engineers",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Electronics Design Engineer, Product Engineer",
+      "keywords": "Interface control document, KiCad, test matrix and acceptance evidence"
+    },
+    "interviewBoundaryTitle": "Find out where your responsibility would start",
+    "interviewBoundaryQuestions": [
+      "When a connector drawing and bill of materials disagree, who opens the discrepancy and who can authorize a change?",
+      "Show me an example of a product compatibility recommendation from a junior engineer. Who owned the test matrix and accepted the evidence?"
+    ],
+    "riasecBoundaryNote": "These two vectors put practical work first and reverse the next two letters. The drafting path gives you a reason to try document organization and the engineering path gives you a reason to try investigating conflicting evidence. The Holland letters identify the three highest dimensions in FermatMind’s occupational interest vector. Use them to compare what sounds engaging. Judge skill, training, eligibility and employer selection separately."
+  },
+  "topology": {
+    "title": "From a proposed part to a controlled product record",
+    "summary": "A product change can touch design engineering, layout, procurement and a build team before release. One side connects the documents to the correct revision. The other decides which performance and interface claims the team can stand behind.",
+    "ariaLabel": "From a proposed part to a controlled product record",
+    "leftZoneTitle": "Drawing and parts references",
+    "leftSteps": [
+      {
+        "title": "Map the reference chain",
+        "detail": "Check the connector detail, assembly callout and bill of materials against the current configuration baseline. Record the design source and the revision of each downstream record."
+      },
+      {
+        "title": "Prepare approved edits",
+        "detail": "Carry approved part and note changes across dependent files. Flag mismatched design inputs so a corrected-looking drawing does not hide a technical open item."
+      },
+      {
+        "title": "Submit for issue",
+        "detail": "Give the checker the list of affected files, current revisions and review comments. The release team can trace each change to the approved instruction."
+      }
+    ],
+    "centerZoneTitle": "Connector change packet",
+    "upperBridge": {
+      "title": "Drawing handoff",
+      "line1": "Which contacts and files the proposed note names",
+      "line2": "Include a revision and missing record"
+    },
+    "lowerBridge": {
+      "title": "Engineering handoff",
+      "line1": "Which interface claim the engineer evaluated",
+      "line2": "Return evidence status and decision owner"
+    },
+    "rightZoneTitle": "Product design and evidence",
+    "rightSteps": [
+      {
+        "title": "Identify the product claim",
+        "detail": "Find the relevant requirement in the interface control document, then identify what the component change could affect. Clarify any unsupported claim with the project owner."
+      },
+      {
+        "title": "Review evidence coverage",
+        "detail": "Keep the test matrix tied to the right device configuration. Existing evidence carries forward only if the designated engineering reviewer finds it sufficient for the unchanged claim."
+      },
+      {
+        "title": "Return an approved direction",
+        "detail": "Document the decision, uncertainty and what the next review must see. Pass the revised scope to drawing and documentation support."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Does the opening sit with documentation or product design?",
+    "summary": "Both roles speak the language of components and drawings. Compare who first sees the mismatch, who explains it and who still owns the open item after the meeting.",
+    "roleAColumn": "Electrical and Electronics Drafters",
+    "roleBColumn": "Electronics Engineers",
+    "expandButtonLabel": "Show 3 more rows: Employers and cycles, What gets reworked, Transferable experience",
+    "collapseButtonLabel": "Hide the 3 extra rows",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "A revision-controlled PCB assembly drawing and linked bill of materials that a build or procurement team can use. Scope can include detail views, a check set and issue comments. The package should tell the next reader which records were current for that build.",
+        "roleB": "A reviewable electronic product design, interface requirement and record of supporting evidence. A brief can ask you to evaluate a component or a product configuration. The result explains the decision, supporting evidence and what remains open for the named review owner.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "First-line tools",
+        "roleA": "Use the drawing system or AutoCAD DWG Compare for drawing deltas, assembly drawings for physical assembly context and a parts management system for revision history. The bill of materials is an independent record with a source owner and approved release status.",
+        "roleB": "A schematic and layout environment such as KiCad, an interface control document and a test matrix can live beside one another. The Electrical Rules Checker identifies classes of schematic issues. A separate evidence record explains which product claim the reviewed file supports.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Approval and signatures",
+        "roleA": "A drafter may prepare, check or submit files per the team’s rules. Changes to requirements, compatibility or approved parts go through engineering or the company’s change process. Approval of a new connector is a different job from filing the new drawing.",
+        "roleB": "Engineers can prepare or review a configuration-specific recommendation. The named design authority or project reviewer can approve the product release under company rules. If an assignment enters a regulated branch, state licensing and signing duties are evaluated separately.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Work setting and trade-offs",
+        "roleA": "There can be sustained CAD and document time with bursts of build-floor questions when a package is due. A small supplier difference can block an issue across several linked files. Ask whether your team gives authors uninterrupted time to reconcile a package.",
+        "roleB": "Prototype reviews, supplier questions and test evidence can arrive in waves. Competing deadline and performance constraints can force a reviewer to keep a launch item open. Ask whether you own one product family or cover several teams when a build is blocked.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Entry and career changes",
+        "roleA": "The BLS detailed drafting occupation lists an associate degree as typical. A relevant portfolio can show a clean release packet and an explicitly pending engineering item. Compare CAD coursework with configuration and manufacturing documentation exposure.",
+        "roleB": "A bachelor’s degree is the typical entry education. Look for product design, technical analysis and verification assignments in the actual listing. If you are changing careers from drafting, show how you evaluated evidence or an interface constraint under supervision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Employers and cycles",
+        "roleA": "Manufacturing and engineering services can involve different turnover of product revisions. A product team may support one family for several builds, while a service firm may change packages with the client. Ask how the team keeps old builds traceable.",
+        "roleB": "Employers can include communications equipment manufacturers and other product or engineering teams. Their calendar can follow pilot builds, supplier changes or qualification gates. Compare how much ownership remains after launch when a customer reports a compatibility question.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "What gets reworked",
+        "roleA": "Drawing rework can come from a changed supplier item, a stale revision block or a BOM entry that no longer matches the released drawing. To show judgment, explain which source you trusted and why you put the rest into review.",
+        "roleB": "Engineering rework can come from an unsuitable acceptance criterion or a record taken from a different configuration. A reviewer will want to know which requirement lost evidence and whether it is a new decision or an extension of the old one.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "Transferable experience",
+        "roleA": "An auditable drawing package transfers into product configuration management and manufacturing documentation. The portfolio signal is how well someone else can find the exact file a build used and see which changes were pending.",
+        "roleB": "Evidence mapping transfers to design verification, integration and quality roles. Save public or school examples of a reasoned review that identifies the condition, the evidence and the unresolved question. Keep the source history with each example.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A published note and a proposed connector conflict",
+    "summary": "Imagine a team updating a handheld instrument while its previous build remains in use. A discrepancy report should let both sides work on their own records without turning a proposed item into the new production baseline.",
+    "triggerLabel": "The disagreement: ",
+    "triggerBody": "The proposed bill of materials names a different connector revision than the released assembly drawing. The supplier interface description is still in draft. The earlier qualification record references the released build.",
+    "triggerCaveat": "This example is a paperwork handoff in a commercial product team. Its designated reviewer decides the simulated disposition and release follows the example’s document-control process.",
+    "rows": [
+      {
+        "stage": "Describe the discrepancy",
+        "roleLabel": "Electronics drafter",
+        "tone": "roleA",
+        "verifiedFacts": "The bill of materials and drawing identify different connector revisions.",
+        "openGaps": "Which revision is intended and which detail view changes.",
+        "actionAndApproval": "Keep both source IDs in the discrepancy log. Submit the drawing and parts list to the electronics engineer."
+      },
+      {
+        "stage": "Review the claim",
+        "roleLabel": "Electronics engineer",
+        "tone": "roleB",
+        "verifiedFacts": "The previous qualification evidence is identifiable and tied to the released build.",
+        "openGaps": "Whether the new part fits the approved interface and whether old evidence transfers.",
+        "actionAndApproval": "Record the scope for the assigned product design lead to approve. Disposition remains provisional while approval or evidence is pending."
+      },
+      {
+        "stage": "Put the decision into the packet",
+        "roleLabel": "Drafter and release coordinator",
+        "tone": "roleA",
+        "verifiedFacts": "An approved engineering direction can be matched to the exact drawing and parts record.",
+        "openGaps": "Any data-record issue that prevents publishing the identified revision.",
+        "actionAndApproval": "Prepare the changed records for check. The coordinator publishes them after the lead’s decision and document checks are recorded."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the record",
+    "recoveryAcceptanceCriteria": "The engineering reviewer has made the applicability of existing evidence explicit. The approved configuration matches the changed parts and drawing records, and the old build remains identifiable in the change history.",
+    "defenseLayerNote": "Build, drawing and evidence revisions can advance on different schedules. Keep their links explicit so a reviewer can see which record goes with which claim."
+  },
+  "payAndCerts": {
+    "title": "Compare product-team pay and entry gates",
+    "summary": "The factory, supplier and product-development paths can value different deliverables within the same wage occupation. The percentiles give a national reference, and a written assignment tells you what a particular position pays for.",
+    "salaryHeading": "May 2025 annual wage percentiles and offer math",
+    "salaryBody": "Electronics engineering has a higher median, but equipment drawing pay reaches into the lower half of the engineering distribution: the drafter 90th percentile exceeds the electronics engineer 25th percentile by $18,610. May 2025 BLS OEWS shows the annual 10th, 25th, 50th, 75th and 90th percentiles, in that order. Electrical and Electronics Drafters (17-3012): $50,040 / $61,430 / $76,870 / $96,730 / $120,290. Electronics Engineers (17-2072): $81,840 / $101,680 / $130,220 / $167,670 / $206,960. These are separate detailed occupation rows from the same U.S. release, in annual dollars. California medians were $78,310 and $160,520 respectively, versus $77,830 and $119,180 in New York. The same-period, same-market rows can be subtracted as descriptive wage comparisons. A city, starter job or individual requires its own evidence. The survey covers wage and salary employees. Straight-time wages exclude overtime premiums and employer benefits, and the survey excludes self-employment.\n\nDrawing work can be priced as hourly CAD and document-control time or a fixed salary for an issue package. Product engineer offers can combine salary with a cash incentive or equity whose payout and vesting terms vary by employer. A rush prototype premium, paid overtime or production-support rotation can be meaningful if the schedule is in writing. Compare whether independent product review, release ownership or supplier coordination changes the employer’s job grade. Access to a new build and authority to approve it are separate.\n\nPut both entry paths on a five-year timeline. Include net technical college tuition and earlier possible drafting earnings on one side. Include remaining semesters, loans, paid co-op time and the date of the first full-time engineering paycheck on the other. A paid trainee route counts only if an actual employer offers it. When comparing signed offers in the same city, use the same scheduled hours and living costs, and keep vested equity, commuting, loan payments and guaranteed wages in separate rows. Check where each route stands at year five both in cumulative cash and in the pay grade you would realistically be applying for.",
+    "certs": [
+      {
+        "name": "Product role and professional licensure",
+        "officialScope": "State engineering licensure uses education, documented experience and exams. California lists Electrical as a practice-act branch and does not list Electronics as a standalone branch on its professional engineer application.",
+        "workplaceBoundary": "An internal product design review is an employer authorization. Texas describes an exemption that can cover specified activity relating to a company’s own manufactured products, with defined limits.",
+        "verificationTips": "Identify the client, particular branch, governing state and final deliverable. Verify the employer's right to provide any regulated service separately from the person’s ability to sign or seal.",
+        "officialLinks": [
+          {
+            "label": "NCEES engineering licensure",
+            "href": "https://ncees.org/licensure",
+            "note": "Education, experience and examinations; state boards determine the exact route."
+          },
+          {
+            "label": "California professional engineer application",
+            "href": "https://www.bpelsg.ca.gov/applicants/appintrope.shtml",
+            "note": "Professional Engineer Licensure Available in California: practice acts and title acts."
+          },
+          {
+            "label": "Texas Engineering Practice Act and Rules, June 18, 2026",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf",
+            "note": "Occupations Code §1001.057, rule §137.33: limits of private-entity exemption and sealing responsibilities."
+          }
+        ]
+      },
+      {
+        "name": "Education and early career screening",
+        "officialScope": "The BLS describes typical education for each detailed occupation. Employer screening varies separately from licensure. Grants and scholarships reduce net price and loans create future repayment obligations.",
+        "workplaceBoundary": "Review an actual offer or job description for degree and experience screens, and ask which supervised deliverable you could cite as relevant experience. Verify credit transfer and degree requirements separately with the program.",
+        "verificationTips": "Get the written net-price estimate and aid terms, then compare paid internship or co-op calendars with course sequencing and the earliest employer start date.",
+        "officialLinks": [
+          {
+            "label": "BLS Employment Projections, Table 1.2",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+            "note": "Detailed SOC typical entry education and on-the-job training; no site-specific hiring inference."
+          },
+          {
+            "label": "Federal Student Aid financial aid dictionary",
+            "href": "https://studentaid.gov/articles/financial-aid-dictionary/",
+            "note": "Net price, grants, scholarships and loans."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "What to ask during offer review",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Build support",
+        "question": "Do weekend build reviews earn overtime, comp time or a scheduled shift differential under this offer?"
+      },
+      {
+        "label": "Advancement",
+        "question": "What written work evidence distinguishes an entry drafter from a drawing checker or an entry engineer from a product reviewer?"
+      },
+      {
+        "label": "Education",
+        "question": "Does tuition assistance cover tuition up front or reimburse it after a course, and is there a repayment obligation when you leave?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Two ways to show how you think about a product revision",
+    "summary": "Use public references in the source lists. All artifacts concern illustrative product records and evidence citations on paper. Limit the portfolio to readers seeing which document is trustworthy and why.",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "Electronic product documentation",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the O*NET drafting tasks to plan a document inventory for a mock accessory. Give the assembly drawing, component list and release index independent IDs, versions and owners. Pass when the link from the index to each source can be traced without guessing."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use Autodesk’s documented comparison feature as a reference and make a desk-only difference report for two imaginary document tables. Separate additions from deletions and record one change that requires a human to interpret, such as an unexpected part alias."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read NASA’s configuration identification section and sketch a document dependency map on paper. Include three downstream readers, such as quality, purchasing and the build group. Identify the record each receives and one reason it could be stale."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble a four-record release dossier for a revision you invented. Use NASA’s change-control section to add an approval reference and one open item. A reader should find the baseline, proposed change, who owns review and what stays open in two minutes."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "Product engineering evidence",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use O*NET electronics engineering duties and NASA requirements inputs to write an interface requirement brief. Pick a commercial desk accessory and define three acceptance statements at the documentation level. Every statement should name an owner and expected evidence."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the KiCad 10 Electrical Rules Checker documentation. Write a two-column handout that contrasts what a rule checker can detect and what a reviewer needs to judge a product claim. Include two different limits and link each to the source."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the California board branch list and the Texas private-entity rule. Create an authority table for an internal product change and a state-regulated service inquiry. Show person, organization and deliverable separately and list the facts that remain unverified."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use NASA’s change-control description to present two recommendations for a mock product records dispute. Compare the evidence burden and likely reviewers. Ask a peer to locate a supporting record and distinguish a recommendation from the release decision."
+          }
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a connector change record",
+    "summary": "Choose one role and stay on paper. NASA’s handbook explains how a baseline and a proposed change are recorded. The excerpted facts below are an invented product change, and the approval chain applies only to this exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Desk materials: ",
+    "factSummary": "Change PC-9 proposes replacing part C1 with C2. The released PCB assembly drawing D-12 revision A and bill of materials B-12 revision A both identify C1. Draft package B proposes C2; no reviewer has approved it.\n\nRequirement I-6 calls for a dated supplier compatibility statement and a product qualification record for the same candidate revision. The supplier statement is dated May 12 and identifies C2 in candidate package B. The sole qualification record is for C1, so it applies to the released baseline.\n\nPaper roles: the product design lead approves the engineering disposition. The drafter updates the working drawings after an approved instruction. The release coordinator publishes the package after the engineering decision and drawing check are logged.",
+    "publicLinks": [
+      {
+        "label": "NASA Systems Engineering Handbook, Configuration Management",
+        "href": "https://www.nasa.gov/reference/6-5-configuration-management/",
+        "note": "Sections 6.5.1.1 and 6.5.1.2.2–3: inputs, baseline IDs, approvals and change-control roles. Cross-industry concept reference; exercise data and permissions are simulated."
+      }
+    ],
+    "taskA": {
+      "title": "Track A — document the affected package",
+      "instruction": "Prepare a drawing handoff with the proposed part, baseline and the drawing and parts-list IDs. State what can be recorded now and which approval must exist before changing the released package."
+    },
+    "taskB": {
+      "title": "Track B — write an evidence disposition",
+      "instruction": "Write a short review note for the design lead. State how many of the candidate-revision evidence items are available out of the two required items. Identify what kind of evidence is missing and explain the decision path."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your selected track.",
+    "rubricItems": [
+      "Common: Keep C1 as released baseline and C2 as the pending PC-9 proposal.",
+      "Common: Identify the missing C2 qualification record and leave the release pending.",
+      "Track A: Name both D-12 A and B-12 A, and say that draft B proposes C2.",
+      "Track A: Log the discrepancy now and wait for the approved engineering instruction before updating the working drawings.",
+      "Track B: Calculate one out of two required evidence items for C2 and identify the supplier statement as the available item.",
+      "Track B: Name the product design lead as engineering approver and the release coordinator as publisher."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "PC-9 proposes C2 in draft package B. The released assembly drawing D-12 A and bill of materials B-12 A specify C1, so I leave them as the current set. I would log a discrepancy referencing both documents and record that qualification evidence for C2 is absent. The release remains pending. After the product design lead has approved the engineering disposition and I get an approved instruction, I can prepare the working drawings and linked parts list for review.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "PC-9 still proposes C2. C1 remains the released configuration. I-6 has one of two required items for C2: the May 12 supplier compatibility statement naming C2 in package B. The only qualification record is for C1, so I would request the missing C2 record and keep release pending. The product design lead approves the engineering disposition after review. The release coordinator publishes the reviewed package after the engineering decision and drawing check appear in the record."
+  },
+  "checklist": {
+    "title": "Choose evidence of skill and conditions for the role",
+    "summary": "Keep the things you can already do separate from the conditions you need. Combine one sample of work with one practical interview question.",
+    "skillsHeading": "Skills to demonstrate",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Find the affected drawing",
+        "summary": "Link a part record to the assembly sheet and identify the current issue.",
+        "interviewQuestions": [
+          "Who checks the team’s matches between the bill of materials and the assembly drawing?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Read a test matrix",
+        "summary": "Identify which requirement, configuration and reviewer an evidence entry belongs to.",
+        "interviewQuestions": [
+          "What level of coverage may a new engineer recommend on their own?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Explain an unresolved item",
+        "summary": "Write a concise follow-up with source IDs and the reason the issue stays open.",
+        "interviewQuestions": [
+          "What records do I get back after design review?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Build calendar",
+        "summary": "Choose what prototype week deadlines and change requests you can handle.",
+        "interviewQuestions": [
+          "When was the last rush build, and what hours did the drawing team work?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Parallel assignments",
+        "summary": "Decide how much switching you can absorb between evidence reviews and supplier requests.",
+        "interviewQuestions": [
+          "How many reviews did the current team juggle during the last release?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Access to the work",
+        "summary": "Check whether you can see completed packages and learn from the review comments.",
+        "interviewQuestions": [
+          "Can a new hire follow a packet through procurement, build and review?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "When a connector drawing and bill of materials disagree, who opens the discrepancy and who can authorize a change?"
+    ],
+    "crossTrackNote": "A product qualification calendar can be a poor fit even when you enjoy technical reasoning. Consistent drawings can be satisfying even if you want to avoid frequent factory support.",
+    "offlinePrintHint": "Print or copy the selected questions before your conversation."
+  },
+  "tools": {
+    "title": "Compare the next product role",
+    "summary": "If release work and product evidence both appeal to you, compare the next job by how much of either you would own this year.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Map which kinds of work activities hold your attention.",
+        "purposeHint": "Use it while your career direction is still open.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and job conditions.",
+        "purposeHint": "Use it when the work environment or weekly schedule is the sticking point.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the shortlist",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two occupations",
+        "description": "Put another occupation next to one of these roles and compare their public profiles.",
+        "purposeHint": "Use it once you have two plausible alternatives.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next actions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Organize your interview questions",
+        "description": "Capture one example of a role’s work and the questions you still need answered.",
+        "purposeHint": "Use it before your next interview or informational conversation.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read both full job profiles",
+    "profileLinks": [
+      {
+        "label": "Electrical and Electronics Drafters",
+        "href": "/en/career/jobs/electrical-and-electronics-drafters"
+      },
+      {
+        "label": "Electronics Engineers",
+        "href": "/en/career/jobs/electronics-engineers-except-computer"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "title",
+      "question": "Is a PCB designer always an electronics engineer?",
+      "answer": "No. A job titled PCB Designer can emphasize layout and revision control, or it can include technical decisions that belong to a product engineering assignment. Read the deliverable descriptions. Check who defines requirements, who takes a supplier discrepancy to review and who returns an approved direction. For a position centered on electronics hardware, also verify the scope of the product. This page uses the BLS occupation that excludes computer engineers."
+    },
+    {
+      "id": "pay",
+      "question": "What compensation details separate drafting and product engineering offers?",
+      "answer": "Start with how the employer recognizes the build responsibility in pay. 1. Separate drawing support hours and any overtime from engineering salary, bonus, promotion or equity terms. Confirm whether a support rotation earns separate pay. 2. Review the written criteria for a checking grade or product review grade, including which release records qualify. 3. For a junior position, avoid a rotation that is limited to redrawing yesterday’s files or filing evidence someone else reviews. Ask to see how a new hire gets feedback on one complete packet. 4. Compare current-city offers in equivalent work years, with the first vesting date, shift load, commuting days and likely unpaid time accounted for. Keep contingent awards in a separate scenario."
+    },
+    {
+      "id": "automation",
+      "question": "What can an electronics design tool reliably check in 2026?",
+      "answer": "KiCad 10’s Electrical Rules Checker can flag listed schematic inconsistencies and produce findings for review. It checks conditions represented in the design data and symbol rules. A person still verifies the part revision, decides whether the evidence answers the interface requirement and records any rule exception. The designated project reviewer decides on the design disposition or release. A clear report changes what gets checked first."
+    },
+    {
+      "id": "field",
+      "question": "Does this job involve factory time or mostly desk work?",
+      "answer": "It depends on which part of the product cycle the team owns. Drafting may include a desk-heavy week and a build day with many short questions. Electronics engineering may involve office design work, prototype reviews and follow-up on test evidence. Ask which phases the hire supports and what happened when a change arrived between builds. The day after sign-off is as informative as the deadline day."
+    },
+    {
+      "id": "change",
+      "question": "What coursework would help a drafter move toward engineering?",
+      "answer": "Target the gaps in your product’s design work. A drawing specialist already has traceability and change-record skills. Compare accredited degree paths and employer requirements for analysis, electronics and supervised product verification. If you are considering multiple programs, ask for a dated transfer-credit decision so funding and graduation timelines can be compared. Pick one portfolio example that shows reasoning and the evidence necessary for acceptance."
+    },
+    {
+      "id": "sign",
+      "question": "Who owns a design decision inside a manufacturer?",
+      "answer": "The project’s designated approval authority owns the product disposition. A drafter can bring forward an accurate discrepancy and an engineer can recommend technical action. The team’s review and release process tells you who approves a specific change and who updates the released records. State licensing rules are a separate check when the deliverable or client arrangement brings a regulated service into scope."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupation and entry evidence",
+      "links": [
+        {
+          "label": "BLS Occupational Outlook Handbook, Drafters",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/drafters.htm",
+          "note": "What They Do, Work Environment and How to Become One."
+        },
+        {
+          "label": "BLS Occupational Outlook Handbook, Electrical and Electronics Engineers",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm",
+          "note": "Duties, employers, degree and licensing sections; OEWS comparison uses separate detailed wage rows."
+        },
+        {
+          "label": "BLS Employment Projections, Table 1.2",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Detailed SOC typical entry education and on-the-job training; no site-specific hiring inference."
+        },
+        {
+          "label": "2018 Standard Occupational Classification Manual",
+          "href": "https://www.bls.gov/soc/2018/soc_2018_manual.pdf",
+          "note": "Detailed occupation definitions and excluded occupations; use the individual SOC code printed above."
+        },
+        {
+          "label": "Electrical and Electronics Drafters — O*NET 17-3012.00",
+          "href": "https://www.onetonline.org/link/summary/17-3012.00#Tasks",
+          "note": "Tasks, alternate job titles, software and work context for this occupation."
+        },
+        {
+          "label": "Electronics Engineers — O*NET 17-2072.00",
+          "href": "https://www.onetonline.org/link/summary/17-2072.00#Tasks",
+          "note": "Tasks, alternate job titles, software and work context for this occupation."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 OEWS pay sources",
+      "links": [
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Scope of survey; wage and salary employees, straight-time wage definition and exclusions."
+        },
+        {
+          "label": "Electrical and Electronics Drafters — National wage row",
+          "href": "https://www.onetonline.org/link/localwages/17-3012.00",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 17-3012.00 for National."
+        },
+        {
+          "label": "Electrical and Electronics Drafters — California wage row",
+          "href": "https://www.onetonline.org/link/localwages/17-3012.00?st=CA",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 17-3012.00 for California."
+        },
+        {
+          "label": "Electrical and Electronics Drafters — New York wage row",
+          "href": "https://www.onetonline.org/link/localwages/17-3012.00?st=NY",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 17-3012.00 for New York."
+        },
+        {
+          "label": "Electronics Engineers — National wage row",
+          "href": "https://www.onetonline.org/link/localwages/17-2072.00",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 17-2072.00 for National."
+        },
+        {
+          "label": "Electronics Engineers — California wage row",
+          "href": "https://www.onetonline.org/link/localwages/17-2072.00?st=CA",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 17-2072.00 for California."
+        },
+        {
+          "label": "Electronics Engineers — New York wage row",
+          "href": "https://www.onetonline.org/link/localwages/17-2072.00?st=NY",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 17-2072.00 for New York."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice, hiring and education references",
+      "links": [
+        {
+          "label": "NASA Systems Engineering Handbook, Configuration Management",
+          "href": "https://www.nasa.gov/reference/6-5-configuration-management/",
+          "note": "Sections 6.5.1.1 and 6.5.1.2.2–3: inputs, baseline IDs, approvals and change-control roles. Cross-industry concept reference; exercise data and permissions are simulated."
+        },
+        {
+          "label": "AutoCAD LT 2026 COMPARE command",
+          "href": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-LT/files/GUID-4B96F5FD-C9CF-4E2E-996E-E00914F8D99E.htm",
+          "note": "Compare command, highlighting and revision clouds."
+        },
+        {
+          "label": "KiCad 10 Schematic Editor manual",
+          "href": "https://docs.kicad.org/10.0/en/eeschema/eeschema.html",
+          "note": "Electrical Rules Checker and its limits; product verification is a separate decision."
+        },
+        {
+          "label": "California 2026 Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf",
+          "note": "Sections 6730, 6735.3 and 6737.3: electrical practice, document signing and sealing, and limited contractor provisions."
+        },
+        {
+          "label": "California professional engineer application",
+          "href": "https://www.bpelsg.ca.gov/applicants/appintrope.shtml",
+          "note": "Professional Engineer Licensure Available in California: practice acts and title acts."
+        },
+        {
+          "label": "Texas Engineering Practice Act and Rules, June 18, 2026",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf",
+          "note": "Occupations Code §1001.057, rule §137.33: limits of private-entity exemption and sealing responsibilities."
+        },
+        {
+          "label": "NCEES engineering licensure",
+          "href": "https://ncees.org/licensure",
+          "note": "Education, experience and examinations; state boards determine the exact route."
+        },
+        {
+          "label": "Federal Student Aid financial aid dictionary",
+          "href": "https://studentaid.gov/articles/financial-aid-dictionary/",
+          "note": "Net price, grants, scholarships and loans."
+        }
+      ]
+    }
+  ]
+}

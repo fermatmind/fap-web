@@ -1,0 +1,621 @@
+{
+  "pairId": "computer-network-support-specialists-vs-telecommunications-equipment-installers-and-repairers-except-line-installers",
+  "locale": "en",
+  "title": "Network Support Specialists vs. Telecommunications Equipment Installers: Monitor a Network or Service the Equipment?",
+  "shortTitle": "Network Support Specialists vs. Telecommunications Equipment Installers",
+  "description": "Compare US network support and telecommunications equipment service, training, wages, job conditions and authorization.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A facilities team expects eight equipment records in an inventory, but only five appear in the simulated list. One listed device has a role but no model or physical location. A network support specialist can organize a paper reconciliation with the system owner; a telecommunications equipment installer can prepare a work-order handoff asking for the information needed before an authorized visit. Three unlisted records do not mean three devices are offline, and a blank model field does not diagnose a hardware fault.\n\nComputer network support specialists help maintain, troubleshoot and document networks. Telecommunications equipment installers and repairers install, service and test communications equipment in settings such as customer premises and equipment facilities; this comparison excludes line installers. Some tools and knowledge overlap, but a job's actual authority, equipment, setting and training determine the work. A person may work on both types of tasks in one position.\n\nFermatMind ranks its interest vectors as Holland CIR for network support specialists and Holland RCI for telecommunications equipment installers. O*NET separately lists CIR and the shorter RC, respectively. Interest patterns describe activities, not aptitude, a license or a guarantee of job fit. Use them to compare which tasks you want to practice.\n",
+    "roleA": {
+      "badgeTitle": "Computer network support specialist",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Network support specialist, network technician",
+      "keywords": "Network, support, inventory, troubleshooting"
+    },
+    "roleB": {
+      "badgeTitle": "Telecommunications equipment installer",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Telecom equipment technician, service technician",
+      "keywords": "Telecommunications, equipment, installation, repair"
+    },
+    "interviewBoundaryTitle": "Who approves the work?",
+    "interviewBoundaryQuestions": [
+      "Who owns the inventory and authorizes network changes?",
+      "Who approves site access and equipment service?"
+    ],
+    "riasecBoundaryNote": "Interest patterns do not establish skills, licensing or authority."
+  },
+  "topology": {
+    "title": "One incomplete inventory, two handoffs",
+    "summary": "Network and telecom staff prepare paper requests for the same simulated inventory.",
+    "ariaLabel": "Network inventory and equipment handoff",
+    "leftZoneTitle": "Network support",
+    "leftSteps": [
+      {
+        "title": "Count",
+        "detail": "Compare expected and listed records."
+      },
+      {
+        "title": "Reconcile",
+        "detail": "Request a review of the source of record."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Name the owner and unresolved fields."
+      }
+    ],
+    "centerZoneTitle": "Shared inventory",
+    "upperBridge": {
+      "title": "Three unlisted",
+      "line1": "Eight records are expected; five appear.",
+      "line2": "Three unlisted records do not establish an outage."
+    },
+    "lowerBridge": {
+      "title": "Incomplete entry",
+      "line1": "One listed record lacks model and physical location.",
+      "line2": "Actual equipment status and record age are unknown."
+    },
+    "rightZoneTitle": "Equipment service",
+    "rightSteps": [
+      {
+        "title": "Receive",
+        "detail": "Read the incomplete record and work-order scope."
+      },
+      {
+        "title": "Request",
+        "detail": "Ask for model and location before a proposed visit."
+      },
+      {
+        "title": "Review",
+        "detail": "Return the paper request to the designated owner."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "A network support worker may handle hardware, and a telecom technician may troubleshoot network connectivity. Ask whether the position owns configuration, physical installation, customer visits, documentation or a combination, and who approves a change.",
+    "roleAColumn": "Network support",
+    "roleBColumn": "Telecommunications equipment",
+    "expandButtonLabel": "Show 3 more rows: work cost, preparation and boundary",
+    "collapseButtonLabel": "Hide 3 rows: work cost, preparation and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main purpose",
+        "roleA": "Support and document computer network operation and user issues.",
+        "roleB": "Install, service and test telecommunications equipment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Work product",
+        "roleA": "A network support record, diagnostic finding or escalation.",
+        "roleB": "An equipment work order, installation record or service test.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Network diagrams, logs, configurations, asset records and reported symptoms.",
+        "roleB": "Equipment model, location, connections, test results and work order.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "An Ethernet switch uses a MAC address table to associate destination addresses, VLANs and ports; network staff document the relevant observations before an authorized change.",
+        "roleB": "For supported equipment, a cable diagnostic can report an open or short; Cisco notes the link partner must lose link to start its described test, so service approval matters.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Users, administrators, security teams and network providers.",
+        "roleB": "Customers, dispatchers, equipment teams, supervisors and providers.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Organizations with internal IT teams and computer-services firms can need network support; desk-based troubleshooting, on-call interruptions and documentation can extend the workday.",
+        "roleB": "Telecommunications companies and equipment-service contractors may assign installation or repair at customer sites or service centers; travel, access and scheduling can add time.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "Networking fundamentals, security and employer-specific systems.",
+        "roleB": "Electronics, communications equipment, safety and supervised installation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "An inventory gap alone does not prove a device is offline.",
+        "roleB": "A work-order note alone does not authorize a connection or repair.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Eight expected records, five listed",
+    "summary": "A simulated inventory lists five of eight expected records; one entry lacks a model and physical location.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "The network and equipment teams prepare separate paper requests for the same inventory owner. Three unlisted records do not prove devices are offline.",
+    "triggerCaveat": "No network access, scan, customer contact, installation or repair is authorized.",
+    "rows": [
+      {
+        "stage": "Inventory reconciliation",
+        "roleLabel": "Network support specialist",
+        "tone": "roleA",
+        "verifiedFacts": "Five records are listed against eight expected.",
+        "openGaps": "Actual device status and record age are unknown.",
+        "actionAndApproval": "Ask the inventory owner to compare the list with its source."
+      },
+      {
+        "stage": "Work-order preparation",
+        "roleLabel": "Telecommunications equipment installer",
+        "tone": "roleB",
+        "verifiedFacts": "A listed entry lacks model and physical location.",
+        "openGaps": "The actual equipment and site access are unverified.",
+        "actionAndApproval": "Request the missing details before any separately authorized visit."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review the paper handoff",
+    "recoveryAcceptanceCriteria": "The designated owner reviews the records and approves any real work separately. The paper inventory cannot demonstrate a fault or recovery.",
+    "defenseLayerNote": "CISA identifies asset inventory attributes for OT environments; this guidance does not authorize work on this simulated system."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and state scope",
+    "summary": "Compare employee wages, training costs and the actual regulated activity.",
+    "salaryHeading": "National employee wages",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $47,120, $58,240, $76,220, $98,750 and $127,780 for computer network support specialists. For telecommunications equipment installers and repairers, except line installers, the corresponding points were $44,240, $51,830, $63,890, $81,690 and $96,730. The network-support median was $12,330 higher, but the distributions overlap: the telecom 90th percentile exceeded the network 25th percentile. Neither distribution predicts an individual offer.\n\nOEWS describes employee wages and excludes self-employed earnings, overtime pay and employer-provided benefits. A network support job may be hourly or salaried and include scheduled coverage; an equipment role may involve travel, on-call service or overtime. Ask whether drive time, equipment, training and emergency callouts are paid. Independent contracting revenue is not equivalent to employee wages after insurance, tools, vehicle and other business costs. OEWS excludes shift differentials and nonproduction bonuses, while including certain production bonuses and commissions.\n\nCompare same-area offers at similar levels using guaranteed base pay and scheduled annual hours. List benefits, commuting, travel, tools, paid training and any seasonal gaps separately, and treat overtime as a scenario. Include tuition, exam fees, borrowing and the time before paid work. Ask how technical experience, customer responsibility, supervisory duties and on-call expectations affect the employer's grade and raises. For illustration, a paid trainee earns $42,000 for each of five years and pays $3,000 for courses, giving $207,000 in gross wages less fees. A student spends one unpaid year studying, then earns $55,000 for four years and pays $10,000 for courses, giving $210,000 on that limited basis. These invented examples are not offers and omit taxes, benefits, living costs, loans and wage changes.",
+    "certs": [
+      {
+        "name": "Cisco CCNA",
+        "officialScope": "Cisco describes CCNA as an exam-based certification covering network fundamentals, network access, IP connectivity, security fundamentals and automation. It can demonstrate preparation for networking roles, subject to employer requirements and current exam details.",
+        "workplaceBoundary": "This vendor certification does not grant site access or replace any legally required contractor or electrician qualification.",
+        "verificationTips": "Check Cisco’s current exam objectives, costs and renewal rules, and ask the employer which certifications it values.",
+        "officialLinks": [
+          {
+            "label": "Cisco CCNA certification",
+            "href": "https://www.cisco.com/web/go/ccna/"
+          }
+        ]
+      },
+      {
+        "name": "California C-7 contractor scope",
+        "officialScope": "The CSLB C-7 classification covers specified energy-limited communication systems up to 91 volts, excluding low-voltage fire alarm systems. California DLSE describes an electrician-certification exemption for people performing work for a C-7 licensed contractor when the work is within that classification’s scope.",
+        "workplaceBoundary": "This is an activity-based contractor classification, not a universal personal license for the two job titles.",
+        "verificationTips": "Describe the actual system and employer arrangement to the state.",
+        "officialLinks": [
+          {
+            "label": "California CSLB C-7",
+            "href": "https://www.cslb.ca.gov/about_us/library/licensing_classifications/Licensing_Classifications_Detail.aspx?Class=C7"
+          },
+          {
+            "label": "California DLSE electrician certification",
+            "href": "https://dir.ca.gov/dlse/ecu/ecu_faq.htm"
+          }
+        ]
+      },
+      {
+        "name": "Washington telecommunications contractor",
+        "officialScope": "Washington L&I describes a telecommunications contractor license and assigned administrator, and states that individuals doing telecommunications installations need no certification under that program.",
+        "workplaceBoundary": "The contractor program does not establish rules for every job or other electrical work.",
+        "verificationTips": "Ask L&I about the specific service and business.",
+        "officialLinks": [
+          {
+            "label": "Washington L&I telecommunications contractor",
+            "href": "https://lni.wa.gov/licensing-permits/electrical/electrical-licensing-exams-education/telecommunications-contractor"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the job",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Equipment",
+        "question": "Which network systems and equipment does the position cover?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who approves access, service and changes?"
+      },
+      {
+        "label": "Training",
+        "question": "Which education and paid training does the employer require?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper portfolio",
+    "summary": "Use public sources and simulated records without accessing a system or customer.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Network support",
+        "badge": "Network",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET network support Tasks. Map three tasks to their inputs and outputs on a paper card; cite each task and mark what requires workplace authorization."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read CISA OT asset inventory guidance page 8. Draft an inventory schema for a simulated network with role, model, physical location and owner. Check that each field has a source and an unknown option."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read O*NET network support Tasks again. Create a simulated escalation ticket with a reported symptom, two unknowns, an owner and a proposed review. Verify that the report and verified facts are separate."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read NIST SP 800-61r3, PDF page 42, after-action report recommendation. For a simulated confirmed security incident, draft a paper after-action outline with separate sections for incident facts, response, recovery and lessons learned. Identify a report owner and mark each invented fact as unverified; cite NIST and check that no section claims actual recovery. This is a documentation exercise, not incident response."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Telecommunications equipment",
+        "badge": "Equipment",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET telecommunications equipment Tasks. Map three tasks to a simulated work-order input and output; cite each task and label any real access as requiring permission."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read CISA OT asset inventory guidance page 8. Build a simulated equipment intake card with role, model, location and missing-field markers. Check that it does not infer a fault."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the BLS telecommunications technicians work environment section. Draft three interview questions on travel, site conditions and training; identify where each question came from and ask whether travel is paid."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the California CSLB C-7 description and Washington L&I contractor guidance. Create a state-scope comparison card naming the authority, covered work and one question for each agency. Check that contractor rules are not described as universal personal licenses."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare working contexts",
+    "summary": "Network support roles vary in education requirements. BLS describes routes that can include an associate's degree, relevant college courses or other training depending on the position. Networking fundamentals, diagnostic methods, security and clear documentation help a candidate discuss real work. Ask which systems a new employee learns, whether training is paid and who approves configuration changes. A vendor certificate does not by itself authorize access to a customer's network.\n\nBLS projections assign a postsecondary nondegree award to this equipment occupation. Its current handbook says technicians typically need at least a high school diploma, employers may prefer further study, and workers receive on-the-job training. An employer may require additional skills or credentials for a particular service. Ask what equipment and test instruments are used, whether trainees work with a supervisor, and what electrical, ladder or customer-site procedures apply. A title alone does not permit someone to connect or repair equipment.\n\nCalifornia's Contractors State License Board defines C-7 low-voltage contractor work for energy-limited communication systems up to 91 volts and excludes low-voltage fire alarm systems from that class. California's labor agency describes an electrician-certification exception for people working for a licensed C-7 contractor when their work is within that classification's scope. Washington L&I describes telecommunications contractor licensing and an assigned certified administrator; it states individual telecommunications installers do not need certification under that program. These are scoped contractor or program examples, not universal personal licenses for every worker in either occupation.\n\nA candidate should ask whether the job is employee support, independent contracting or licensed contractor work and what specific tasks the employer assigns. Check the current state authority and the actual work scope before purchasing a course or assuming a credential applies. List tuition, tools, travel and time away from paid work. Ask how supervised experience counts toward a more advanced job and who is responsible for safety and authorization.\n\nIn enterprise network support, a specialist may investigate connectivity, maintain a diagram, document a ticket and coordinate with administrators or providers. A useful initial record separates the user's report from test results and identifies the affected system, time and authorized owner. A count of inventory rows cannot establish an outage. Before accessing a real network, the worker needs the employer's permissions, procedures and a defined scope.\n\nIn customer-premises equipment service, a telecom installer may review the work order, identify the equipment model and location, follow manufacturer instructions and document installation or test results. A model number can matter because two devices may use different connectors or procedures. A missing model or address in a paper record is a reason to request clarification, not permission to guess a part, enter a site or connect equipment.\n\nIn operational technology, asset inventories can help an organization understand dependencies between devices and networks. The CISA guide's suggested fields include role, model, location and supported protocols. The guide is specific to OT and does not say that an incomplete mock inventory proves a cyber incident. A network specialist and an equipment technician can contribute different records, but an authorized owner must determine the real scope and approve actual work.\n\nA network support specialist may work in an office, a data center, a service desk or remotely, depending on the employer. The role can involve interruptions, monitoring, incident escalation and scheduled after-hours coverage. Ask how on-call rotation is compensated, who can approve a configuration change and how support records are reviewed. A job that primarily answers tickets can differ from one with supervised network diagnostics and engineering exposure.\n\nTelecommunications equipment work can include travel between customer sites, equipment rooms and other facilities. Some positions involve lifting, ladders, confined spaces or outdoor conditions; the actual assignment and safety rules vary. Ask about vehicle and tool provision, paid travel, emergency coverage and training before physical work. Clarify whether the role services equipment rather than outside telecommunications lines, which are a separate occupational group in the wage data.\n\nBoth paths need careful handoffs. Record the reported issue, the system or model, location, time, source and what is still unknown. Mark an unconfirmed inventory entry as unverified rather than calling it broken or online. A work order should identify the person who can authorize access and the next review step. Never put passwords or unnecessary customer details in a practice portfolio.\n\nFor network support, ask which technologies and environments the team supports, how calls are escalated and whether the worker can make changes or only prepare recommendations. Is there a mentor for network diagnostics? What is the on-call rotation and how is it paid? Ask whether the role develops troubleshooting and documentation skills instead of only forwarding tickets without feedback.\n\nFor telecommunications equipment service, ask which devices, locations and customer settings are covered. Who supplies meters, safety gear and vehicles? Are travel time, training and callouts paid? What tasks require a licensed contractor, an assigned administrator or specific site permission? A title does not answer these questions; the work order, employer and state rules matter.\n\nCompare education costs and cash flow with the actual vacancy. Ask which degree, nondegree program or vendor credential is required and which is merely preferred. Include course fees, exam retakes, tools, transportation and time before paid work. A paid trainee position can differ economically from a course taken before employment. Ask how demonstrated skills, experience and additional responsibility affect advancement and grade.\n\nCisco explains that an Ethernet switch looks up a frame’s destination MAC address in its table and forwards a known address to the associated port in its VLAN. An entry in a table is not evidence that a cable, endpoint or service is healthy. Cisco also describes an equipment cable diagnostic in which an OPEN indicates a cut on a pair and a SHORT indicates the positive and negative conductors of the same pair touching; its procedure requires the link partner to lose link. A telecom technician must identify the device and approved test window before any such work. These are manufacturer examples rather than universal procedures for every device.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who authorizes inventory changes and equipment service?"
+    ],
+    "crossTrackNote": "A paper inventory is not an actual test or work authorization.",
+    "offlinePrintHint": "Bring these questions to an employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Inventory",
+        "summary": "Separate listed records from device status.",
+        "interviewQuestions": [
+          "Who owns the inventory?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Equipment",
+        "summary": "Identify the model and physical location.",
+        "interviewQuestions": [
+          "Who approves a visit?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Escalation",
+        "summary": "Document unknowns for the network owner.",
+        "interviewQuestions": [
+          "Who approves changes?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Work order",
+        "summary": "Request missing details before field work.",
+        "interviewQuestions": [
+          "Who reviews the work order?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Coverage",
+        "summary": "Ask about network incident rotations.",
+        "interviewQuestions": [
+          "Is on-call time paid?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Travel",
+        "summary": "Ask about sites, tools and travel.",
+        "interviewQuestions": [
+          "Is travel time paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Access",
+        "summary": "Ask about permissions and training.",
+        "interviewQuestions": [
+          "Who grants access?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Safety",
+        "summary": "Ask about equipment and safe procedures.",
+        "interviewQuestions": [
+          "What training is paid?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a switch and cable handoff",
+    "summary": "Choose one track and spend about five minutes. Read Cisco’s switching and cable-test guides and the O*NET tasks; use a paper scenario only.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "Cisco LAN switching, Transparent Bridging Algorithm",
+        "href": "https://www.cisco.com/c/en/us/support/docs/lan-switching/ethernet/12006-chapter22.html",
+        "note": "MAC table and frame forwarding."
+      },
+      {
+        "label": "Cisco Test a Cable",
+        "href": "https://docs.crossworkassurance.cisco.com/docs/testing-a-cable-lt",
+        "note": "OPEN, SHORT and testing disruption."
+      },
+      {
+        "label": "Network support tasks",
+        "href": "https://www.onetonline.org/link/details/15-1231.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Telecommunications equipment tasks",
+        "href": "https://www.onetonline.org/link/details/49-2022.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated Ethernet frame arrives at switch port 1 in VLAN 10. A paper MAC table lists its destination at port 3 in VLAN 10; no actual switch or cable is available. A customer reports intermittent service, but current link status, cable condition, device model and authorization are unknown. Lead Morgan Lee approves paper drafts; each writer corrects their own. No login, scan, test, contact, connection, disconnection, repair or change is authorized.",
+    "taskA": {
+      "title": "Track A · Network note",
+      "instruction": "Write Lee a network support paper note. Cite Cisco’s known-destination forwarding rule and an O*NET task. Identify the output port for this specified example, give two unknowns and explain why the table does not prove service is healthy. Propose an owner review without touching a network."
+    },
+    "taskB": {
+      "title": "Track B · Equipment note",
+      "instruction": "Write Lee a telecommunications equipment paper note. Cite Cisco’s Test a Cable and an O*NET task. Explain the meanings of OPEN and SHORT, name two unknowns, and ask the designated owner about device compatibility and an approved service window. Explain why this paper case does not establish either result or authorize a test."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common checks and your chosen track checks.",
+    "rubricItems": [
+      "Common: Address Lee, cite the chosen O*NET task and Cisco source, name two unknowns and remain paper-only.",
+      "Common: Lee approves the draft and its writer corrects it. No login, scan, test, contact, connection, disconnection, repair or change is authorized.",
+      "Track A: Apply the known-destination rule to port 3 in VLAN 10 and distinguish a table entry from service health.",
+      "Track B: Explain OPEN and SHORT, ask about model compatibility and service-window approval, and avoid claiming a result."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Morgan, Cisco describes forwarding a frame for a known destination to its table-associated port. Here that is port 3 in VLAN 10, not incoming port 1. O*NET includes network troubleshooting. Current link status and cable condition are unknown; this paper entry does not establish a healthy service. Ask the owner to review the record. You approve this draft and I correct it. No login, scan, test, contact, connection, disconnection, repair or change is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Morgan, Cisco defines OPEN as a cut on a pair and SHORT as the positive and negative conductors of the same pair touching; its cable procedure requires the link partner to lose link. O*NET includes testing telecommunications equipment. Device model and cable condition are unknown, and neither result is established here. Ask the owner about compatibility and an approved service window. You approve this draft and I correct it. No login, scan, test, contact, connection, disconnection, repair or change is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Network Support Specialists",
+        "href": "/en/career/jobs/computer-network-support-specialists"
+      },
+      {
+        "label": "Telecommunications Equipment Installers",
+        "href": "/en/career/jobs/telecommunications-equipment-installers-and-repairers-except-line-installers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "May 2025 OEWS employee medians were $76,220 for computer network support specialists and $63,890 for telecommunications equipment installers and repairers, except line installers. The $12,330 difference is between national medians; the distributions overlap and local offers vary."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting wages?",
+      "answer": "No. OEWS percentiles include workers across experience levels and employers. Ask for the specific grade, guaranteed hours and paid training in the vacancy."
+    },
+    {
+      "id": "3",
+      "question": "Do the figures include contractor income?",
+      "answer": "OEWS excludes self-employed earnings, overtime and employer-provided benefits. An independent contractor's gross receipts must be reduced by business expenses and unpaid time before comparison with an employee offer."
+    },
+    {
+      "id": "4",
+      "question": "How can I compare progression and education costs?",
+      "answer": "Ask for the written fixed component: guaranteed salary or hourly base, guaranteed hours and paid weeks. Separately ask whether any variable overtime, callout premium, commission or production bonus is offered, how it is calculated, and whether it is guaranteed. BLS OEWS counts certain production bonuses and commissions but excludes overtime and nonproduction bonuses, so its wage percentiles cannot price every package component. Compare equivalent base hours and employer benefits separately, and ask how experience and new responsibilities affect grade. If a job only forwards tickets, ask for a supervised troubleshooting path. Include tuition, lost earnings and travel when comparing offers."
+    },
+    {
+      "id": "5",
+      "question": "Can a telecom technician move into network support?",
+      "answer": "Equipment, connectivity and customer communication experience can transfer. The new role may require additional knowledge of network configuration, security and documentation. Ask how the employer trains and authorizes access to its systems."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these jobs in 2026?",
+      "answer": "AI assistance does not establish that either role will be replaced in 2026. Cisco describes its Business Dashboard AI Assistant as answering questions about supported Cisco devices, summarizing network data and assisting troubleshooting; use requires internet access and an eligible account. This example does not prove employer adoption or permission to access a network. Verify suggestions against authoritative records and leave testing, repair and configuration to authorized people."
+    },
+    {
+      "id": "7",
+      "question": "Which role fits me?",
+      "answer": "Compare monitoring and troubleshooting a network with installing and servicing communication equipment at assigned sites. A job preview and questions about field time, on-call coverage, paid training and decision rights give more useful information than a title alone."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Occupational and state sources",
+      "links": [
+        {
+          "label": "Network support tasks",
+          "href": "https://www.onetonline.org/link/details/15-1231.00"
+        },
+        {
+          "label": "Telecommunications equipment tasks",
+          "href": "https://www.onetonline.org/link/details/49-2022.00"
+        },
+        {
+          "label": "Network wages",
+          "href": "https://www.onetonline.org/link/localwages/15-1231.00"
+        },
+        {
+          "label": "Telecommunications equipment wages",
+          "href": "https://www.onetonline.org/link/localwages/49-2022.00"
+        },
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS education projections",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "BLS telecommunications technicians",
+          "href": "https://www.bls.gov/ooh/installation-maintenance-and-repair/telecommunications-equipment-installers-and-repairers-except-line-installers.htm"
+        },
+        {
+          "label": "CISA OT asset inventory guidance",
+          "href": "https://www.ic3.gov/CSA/2025/250813.pdf"
+        },
+        {
+          "label": "California C-7",
+          "href": "https://www.cslb.ca.gov/about_us/library/licensing_classifications/Licensing_Classifications_Detail.aspx?Class=C7"
+        },
+        {
+          "label": "California electrician certification",
+          "href": "https://dir.ca.gov/dlse/ecu/ecu_faq.htm"
+        },
+        {
+          "label": "Washington telecommunications contractor",
+          "href": "https://lni.wa.gov/licensing-permits/electrical/electrical-licensing-exams-education/telecommunications-contractor"
+        },
+        {
+          "label": "NIST generative AI risk profile, section 2.2",
+          "href": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+        },
+        {
+          "label": "Cisco LAN switching",
+          "href": "https://www.cisco.com/c/en/us/support/docs/lan-switching/ethernet/12006-chapter22.html"
+        },
+        {
+          "label": "Cisco cable test",
+          "href": "https://docs.crossworkassurance.cisco.com/docs/testing-a-cable-lt"
+        },
+        {
+          "label": "CISA asset inventory, FBI IC3 copy",
+          "href": "https://www.ic3.gov/CSA/2025/250813.pdf"
+        },
+        {
+          "label": "NIST SP 800-61r3, recovery and after-action report",
+          "href": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf"
+        }
+      ]
+    },
+    {
+      "id": "network-software",
+      "title": "Network software example",
+      "links": [
+        {
+          "label": "Cisco AI Assistant guide",
+          "href": "https://www.cisco.com/c/en/us/td/docs/cloud-systems-management/network-automation-and-management/cisco-business-dashboard/admin-guide/b_Cisco_Business_Dashboard_Admin/m_ai-assistant.pdf"
+        },
+        {
+          "label": "Cisco CCNA certification",
+          "href": "https://www.cisco.com/web/go/ccna/"
+        },
+        {
+          "label": "BLS telecommunications technicians",
+          "href": "https://www.bls.gov/ooh/installation-maintenance-and-repair/telecommunications-equipment-installers-and-repairers-except-line-installers.htm"
+        }
+      ]
+    }
+  ]
+}

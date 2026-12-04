@@ -1,0 +1,570 @@
+{
+  "pairId": "veterinarians-vs-veterinary-assistants-and-laboratory-animal-caretakers",
+  "locale": "en",
+  "title": "Veterinarian vs. Veterinary Assistant: Clinical Decisions or Supported Animal Care?",
+  "shortTitle": "Veterinarian vs. Veterinary Assistant",
+  "description": "Compare veterinary clinical responsibility, animal-care support, U.S. pay, state scope and education costs using a safe paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "An animal-care record notes a change, but the veterinarian has not received the observation. A veterinary assistant or laboratory animal caretaker can document and relay observations within the assigned role; a veterinarian evaluates clinical information and makes treatment decisions within professional authority. The federal support occupation combines clinic assistants and laboratory animal caretakers, so check which setting and tasks a job actually covers. Beyond records, a veterinarian may examine animals, interpret diagnostic information and discuss a clinical plan. A veterinary assistant may prepare a workspace, support an assigned examination or observe recovery under supervision; a laboratory animal caretaker may maintain housing and record care in a research setting. The actual species, responsibilities and legal supervision depend on the job.",
+    "roleA": {
+      "badgeTitle": "Veterinarian",
+      "riasecLabel": "Holland RIC — R and I tied",
+      "aliases": "Veterinarian; veterinary medical officer",
+      "keywords": "Clinical assessment, veterinary records, communication, licensed decisions"
+    },
+    "roleB": {
+      "badgeTitle": "Veterinary assistant or laboratory animal caretaker",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Veterinary assistant; laboratory animal caretaker",
+      "keywords": "Animal observations, care records, husbandry, supervised support"
+    },
+    "interviewBoundaryTitle": "Find the responsibility behind the title",
+    "interviewBoundaryQuestions": [
+      "Which species, observations, records and clinical decisions belong to this position?",
+      "Who receives an observation, who supervises the work and which tasks require a license or specific authorization?"
+    ],
+    "riasecBoundaryNote": "For veterinarians, the site's Realistic and Investigative scores are tied for first, with Conventional third; RIC is a display order, not a ranking between the tied scores. Interest labels do not establish competence, clinical qualification or career success."
+  },
+  "topology": {
+    "title": "One observation, two different responsibilities",
+    "summary": "A care observation can pass from a caretaker's record to a veterinarian's review. The exact assignment and supervision depend on the workplace and jurisdiction.",
+    "ariaLabel": "Three observation and handoff steps connected to three veterinary review steps",
+    "leftZoneTitle": "Observation and handoff",
+    "leftSteps": [
+      {
+        "title": "Record what was reported",
+        "detail": "Identify the animal, observation, date and source in the assigned record. Distinguish an observation from a clinical conclusion. A support assignment can also include supervised preparation, cleaning and care observations, with duties differing between clinical and research settings."
+      },
+      {
+        "title": "Preserve the gap",
+        "detail": "Make missing dates or unclear communication visible instead of filling them with assumptions."
+      },
+      {
+        "title": "Pass the record",
+        "detail": "Use the workplace's assigned reporting route to give the observation and unresolved questions to the responsible person."
+      }
+    ],
+    "centerZoneTitle": "Shared record",
+    "upperBridge": {
+      "title": "Information passed",
+      "line1": "Observation, date, source and communication status",
+      "line2": "An observation is not a diagnosis"
+    },
+    "lowerBridge": {
+      "title": "Questions returned",
+      "line1": "Clarifications and the responsible reviewer",
+      "line2": "Clinical decisions remain with authorized professionals"
+    },
+    "rightZoneTitle": "Veterinary review",
+    "rightSteps": [
+      {
+        "title": "Review the record",
+        "detail": "A veterinarian considers the reported observation and identifies what information is missing."
+      },
+      {
+        "title": "Evaluate within authority",
+        "detail": "Clinical assessment and decisions require the responsible veterinarian's professional judgment and the relevant state rules. In an actual veterinary job, a veterinarian may examine an animal and use diagnostic information, including imaging or laboratory results, within professional authority. The paper exercise does not ask a reader to perform any of those tasks."
+      },
+      {
+        "title": "Document and communicate",
+        "detail": "The veterinarian documents the assessment and communicates the plan to the appropriate people; assigned support staff work within their permitted scope."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the titles",
+    "summary": "Both roles contribute to animal care, but the support occupation combines clinical and laboratory settings and does not confer a veterinarian's authority.",
+    "roleAColumn": "Veterinarian",
+    "roleBColumn": "Assistant or laboratory animal caretaker",
+    "expandButtonLabel": "Show 4 more rows: entry, work conditions, pay and handoff",
+    "collapseButtonLabel": "Hide 4 rows: entry, work conditions, pay and handoff",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "A clinical assessment and documented decisions, communicated to the people responsible for care. Depending on the position, examinations, laboratory findings and imaging may form part of the professional assessment; the veterinarian determines clinical decisions within the applicable rules.",
+        "roleB": "A care or observation record, prepared environment or handoff within the assigned support role. A clinic assignment may include preparing and cleaning areas or recording observations; a research-facility assignment may include maintaining animal housing and care records. These are job descriptions, not instructions for the exercise.",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "Work setting",
+        "roleA": "Depending on the position, work can involve clinics, shelters, research or other animal settings.",
+        "roleB": "Veterinary assistants can support clinical teams; laboratory animal caretakers can work in research facilities. Check the actual posting.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records",
+        "roleA": "Veterinary medical records and diagnostic information support documented clinical decisions; the tools used depend on the assignment. O*NET describes clinical equipment such as radiographic and ultrasound equipment and laboratory information as examples used in veterinary work. Species, facilities and assignment determine which tools are relevant.",
+        "roleB": "Observation logs and animal-care records support a traceable handoff. A clinic or laboratory may use different equipment and record systems. The Chula Vista assistant posting describes cleaning and disinfection, observations after procedures and support for in-house testing under the employer’s assignment. A research caretaker may instead work with housing and husbandry records; supervision and training remain essential.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Decisions and supervision",
+        "roleA": "Veterinary diagnosis and treatment decisions require professional authority under the relevant jurisdiction's rules.",
+        "roleB": "An assistant's title does not authorize diagnosis. Permitted support tasks and supervision vary by state, setting and the actual assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry route",
+        "roleA": "Compare veterinary degree costs, examination and state licensure requirements, including any pathway that applies to your education.",
+        "roleB": "Compare the posting's education, experience, paid training and supervision requirements. Support experience does not replace a veterinary degree or license.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work conditions and tradeoffs",
+        "roleA": "Clinical responsibility can include difficult decisions and conversations. Professional education also carries costs and can delay full-time earnings.",
+        "roleB": "Animal care may require cleaning, physical work, schedule flexibility and exposure to illness or distress. Ask about the specific workplace and duties. Cleaning, animal distress and variable shifts can be a material daily tradeoff even when the title emphasizes helping a care team. Ask the actual facility about species and supervision.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "Pay and hours",
+        "roleA": "The May 2025 national employee median was $130,100; an individual offer depends on its terms and setting.",
+        "roleB": "The $38,150 national median combines veterinary assistants with laboratory animal caretakers. Check paid hours and benefits before comparing offers.",
+        "defaultVisible": false
+      },
+      {
+        "id": "handoff",
+        "dimension": "When communication is incomplete",
+        "roleA": "Identify the information needed for clinical review and document decisions within professional authority.",
+        "roleB": "Preserve the observation and date, flag what is unknown and route the record to the designated recipient without adding a diagnosis.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation costs and authority",
+    "summary": "National wage estimates, individual offers and state licensure rules answer different questions.",
+    "salaryHeading": "What the national figures show",
+    "salaryBody": "In May 2025, U.S. veterinarians' annual wages at the 10th, 25th, 50th, 75th and 90th percentiles were $73,920, $101,460, $130,100, $166,120 and $215,700. The corresponding figures for the combined veterinary assistants and laboratory animal caretakers occupation were $30,120, $35,660, $38,150, $45,710 and $49,150. The five reported thresholds do not cross; they do not describe every individual offer or the unreported tails of either distribution. Percentiles are not experience levels. OEWS covers full-time and part-time employees, excludes self-employed income, overtime premiums, shift differentials and benefits, and includes some incentive pay.\n\nOne California employer illustrates why pay basis matters. Chula Vista listed a veterinarian position at 0.75 full-time equivalent for $6,686.67–$8,127.66 monthly, with prorated benefits, and listed a veterinary assistant at $23.98–$29.15 hourly, part-time without benefits and limited to 919 hours per fiscal year. These are different jobs with different responsibilities, qualifications and hours; their current recruitment status is not established here. A clinical offer may combine base pay with incentives, while a support offer may specify hourly pay and scheduled hours; check the actual written terms.\n\nCompare offers in the same market and at similar levels using guaranteed paid hours on the same annual basis; keep benefits, overtime and uncertain incentives separate. For example, $30 per hour for 2,080 paid hours is $62,400 before premiums, while 1,800 paid hours is $54,000; these are arithmetic examples, not offers. Compare the routes over the same five-year period: include net tuition and fees after grants, borrowing and interest, paid training hours, forgone earnings and benefits. A veterinary degree may postpone full-time earnings and create debt; a support role may offer earlier paid work, depending on the position. Neither national percentiles nor a single employer sample establishes your actual five-year balance.",
+    "certs": [
+      {
+        "name": "U.S. veterinary licensure",
+        "officialScope": "Veterinary practice generally requires a state license. Education, the NAVLE and state board requirements form part of the pathway, with state-specific routes and exceptions.",
+        "workplaceBoundary": "A veterinary degree, examination result and state license are distinct milestones. An assistant position does not itself authorize veterinary practice.",
+        "verificationTips": "Check the licensing board where you intend to work for accepted education, examination and application requirements.",
+        "officialLinks": [
+          {
+            "label": "New York veterinarian license requirements",
+            "href": "https://www.op.nysed.gov/professions/veterinarian/license-requirements"
+          }
+        ]
+      },
+      {
+        "name": "California veterinarian and assistant scope",
+        "officialScope": "California's supervising veterinarian makes decisions relating to diagnosis, treatment, management and disposition. Assistants may perform permitted auxiliary tasks under the required supervision; specified tasks are restricted, with a separate controlled-substance permit exception.",
+        "workplaceBoundary": "The supervision level and permitted task matter; a job title alone does not establish authority to diagnose or prescribe.",
+        "verificationTips": "Check the current California Veterinary Medical Board rules and the employer's assignment.",
+        "officialLinks": [
+          {
+            "label": "California animal health care task rules",
+            "href": "https://vmb.ca.gov/laws_regs/vmb_act.pdf#page=114"
+          }
+        ]
+      },
+      {
+        "name": "New York veterinary practice and support",
+        "officialScope": "New York defines veterinary practice to include diagnosis, treatment, surgery and prescribing. The law also provides limited exceptions for specified unlicensed supportive services.",
+        "workplaceBoundary": "New York's support-service conditions differ from California's supervision rules. An exception for a particular service does not confer a veterinarian license.",
+        "verificationTips": "Check the current law, the specific activity and the employer's supervision arrangements.",
+        "officialLinks": [
+          {
+            "label": "New York veterinary medicine law",
+            "href": "https://www.op.nysed.gov/professions/veterinary-technician/laws-rules-regulations/article-135"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for comparing offers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay basis",
+        "question": "What are the guaranteed pay, expected paid hours, incentive terms, overtime and benefits?"
+      },
+      {
+        "label": "Actual work",
+        "question": "Which species, records, observations and clinical responsibilities belong to this position?"
+      },
+      {
+        "label": "Training costs",
+        "question": "Is training paid, which fees are reimbursed and what supervision does a new employee receive?"
+      },
+      {
+        "label": "Authority",
+        "question": "Which license, permit and supervision rules apply to the duties in this state and setting?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: one observation, two handoffs",
+    "summary": "Choose one track and use the historical public record below. The roles and handoff assignment are simulated. Work only on paper: do not diagnose, recommend medication, handle an animal or perform any physical care.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public record: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Historical facts: ",
+    "factSummarySegments": [
+      {
+        "text": "A USDA inspection report dated November 2, 2022 describes a wallaby. On October 22, a manager noticed an area of hair loss and redness on its tail. During the November 2 inspection, the veterinarian saw the area and asked when it had appeared."
+      },
+      {
+        "text": "The report says the facility had not communicated the issue directly to the attending veterinarian in a timely and accurate manner. It does not establish the exact time or method of any earlier communication. This is a historical inspection record, not evidence of the animal's current condition."
+      },
+      {
+        "text": "For this simulated desk assignment, call the animal A and imagine a support worker and a veterinarian reviewing the same excerpt. No real worker's identity is needed. The veterinarian retains clinical decision authority; this exercise asks only for a record and a question."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "USDA inspection report, PDF page 76",
+        "href": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=225381#page=76",
+        "note": "The inspection report is historical; the exercise roles and handoff are simulated."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: veterinarian's review note",
+      "instruction": "For the responsible veterinarian, calculate the elapsed calendar days between the first observation and later review, identify the communication gap and ask which record could clarify it. Do not make a clinical conclusion."
+    },
+    "taskB": {
+      "title": "Track B: support handoff",
+      "instruction": "Write a short paper handoff to the designated veterinarian. Separate the October observation from the November inspection, flag the communication gap and ask for clarification without inventing a message or treatment."
+    },
+    "rubricTitle": "Check your selected track",
+    "rubricHeading": "Two common checks and two track checks",
+    "rubricPassRule": "Choose one track and meet both common checks plus both checks for that track.",
+    "rubricItems": [
+      "Common: identify October 22, 2022 as the observation date and November 2, 2022 as the date the veterinarian saw the area.",
+      "Common: identify the reported delay without inventing earlier communication, a diagnosis, medication or animal care.",
+      "Track A: calculate 11 calendar days between October 22 and November 2, without claiming exactly when a message was sent.",
+      "Track A: request the communication record for the responsible veterinarian and leave clinical decisions to that veterinarian.",
+      "Track B: address the designated veterinarian and record hair loss and redness as the reported observation.",
+      "Track B: flag the delayed handoff and ask a specific clarification question without claiming that a message was sent."
+    ],
+    "sampleAnswerALabel": "Veterinarian review sample: ",
+    "sampleAnswerA": "Responsible veterinarian: The historical report dates the observation to October 22, 2022 and the veterinary review to November 2, an interval of 11 calendar days. It describes delayed direct communication but does not establish an exact earlier message time. Please identify any record showing when the observation was relayed. This is a simulated chronology review, not a diagnosis or recommendation; clinical decisions remain with the veterinarian.",
+    "sampleAnswerBLabel": "Support handoff sample: ",
+    "sampleAnswerB": "To the designated veterinarian: In the historical record, a manager noticed hair loss and redness on animal A's tail on October 22, 2022. The veterinarian saw the area on November 2 during the inspection. The report identifies delayed direct communication but does not establish when an earlier message was sent. Is there a record showing when the observation reached the attending veterinarian? This simulated handoff records the gap without diagnosing, recommending medication or directing animal care."
+  },
+  "incident": {
+    "title": "A historical observation and a delayed handoff",
+    "summary": "A 2022 USDA inspection report records an animal observation and a delay in communication with the attending veterinarian. The handoff roles below are simulated for a paper exercise.",
+    "triggerLabel": "Historical record: ",
+    "triggerBody": "On October 22, 2022, a manager noticed hair loss and redness on a wallaby's tail. During an inspection on November 2, the veterinarian saw the area and asked when it had appeared. The report says the facility had not directly communicated the issue to the attending veterinarian in a timely and accurate manner.",
+    "triggerCaveat": "The report does not establish the precise time or method of any earlier communication. It is not evidence of the animal's present condition. The paper exercise does not ask readers to diagnose, recommend treatment or perform animal care.",
+    "rows": [
+      {
+        "stage": "Record",
+        "roleLabel": "Support worker",
+        "tone": "roleB",
+        "verifiedFacts": "The October 22 observation was hair loss and redness on the tail.",
+        "openGaps": "The excerpt does not establish when a direct message reached the attending veterinarian.",
+        "actionAndApproval": "In the simulated handoff, preserve the observation and date, identify the missing communication detail and address the record to the designated veterinarian."
+      },
+      {
+        "stage": "Review",
+        "roleLabel": "Veterinarian",
+        "tone": "roleA",
+        "verifiedFacts": "The veterinarian saw the area during the November 2 inspection and asked when it had appeared.",
+        "openGaps": "The historical excerpt does not supply an exact earlier notification time.",
+        "actionAndApproval": "In the simulated review, identify the unanswered handoff question. Clinical decisions belong to the veterinarian acting within professional authority."
+      },
+      {
+        "stage": "Close the paper handoff",
+        "roleLabel": "Both roles",
+        "tone": "roleB",
+        "verifiedFacts": "The report describes delayed direct communication with the attending veterinarian.",
+        "openGaps": "The excerpt alone does not establish a completed earlier handoff or a current clinical outcome.",
+        "actionAndApproval": "The paper handoff is complete when it preserves both dates, separates observation from inference and identifies the responsible reviewer without directing animal care."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What a complete paper handoff contains",
+    "recoveryAcceptanceCriteria": "The note identifies the October 22 observation, the November 2 veterinary review and the communication gap. It names the intended recipient and does not invent a message, diagnosis, medication or current condition.",
+    "defenseLayerNote": "In an actual workplace, the authorized team and its current procedures determine communication and care. This historical record does not authorize a reader to perform clinical or animal-handling work."
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Use the two lists independently. They are prompts for exploration, not a score or a prediction of suitability.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "record-observations",
+        "track": "roleB",
+        "label": "Record observations precisely",
+        "summary": "Separate a dated observation from an interpretation and identify missing information.",
+        "interviewQuestions": [
+          "What information must an animal-care observation include, and who receives it?"
+        ]
+      },
+      {
+        "id": "clinical-information",
+        "track": "roleA",
+        "label": "Review clinical information",
+        "summary": "Consider how a veterinarian gathers information, documents an assessment and communicates decisions.",
+        "interviewQuestions": [
+          "How does the veterinarian obtain missing history and document the clinical plan?"
+        ]
+      },
+      {
+        "id": "communicate-handoffs",
+        "label": "Communicate a handoff",
+        "summary": "Organize the source, date, known facts and unresolved question for the appropriate recipient.",
+        "interviewQuestions": [
+          "How are observations handed over between shifts or between the care team and veterinarian?"
+        ]
+      },
+      {
+        "id": "understand-boundaries",
+        "label": "Recognize responsibility",
+        "summary": "Identify which decisions require a licensed professional and which support tasks are assigned under supervision.",
+        "interviewQuestions": [
+          "Which duties does this position perform, and who supervises or approves them?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "clinical-responsibility",
+        "track": "roleA",
+        "label": "Clinical responsibility and conversations",
+        "summary": "Ask about decision-making responsibilities, communication with owners or caretakers and support for difficult cases.",
+        "interviewQuestions": [
+          "What clinical decisions and client conversations belong to this veterinarian position?"
+        ]
+      },
+      {
+        "id": "physical-care",
+        "track": "roleB",
+        "label": "Physical care and cleaning",
+        "summary": "Clarify the species, physical demands, cleaning duties and training required by the particular role.",
+        "interviewQuestions": [
+          "What physical tasks, cleaning and species-specific training are part of a shift?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Hours and coverage",
+        "summary": "Compare scheduled and paid hours, weekend or holiday coverage and benefits.",
+        "interviewQuestions": [
+          "What schedule, paid hours and weekend or holiday coverage does this position require?"
+        ]
+      },
+      {
+        "id": "education-cost",
+        "label": "Time and cost before entry",
+        "summary": "Compare the cost and timing of professional education with the actual training terms for a support job.",
+        "interviewQuestions": [
+          "Which education, license, experience or paid training does the employer require?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which species and setting does this role cover?",
+      "Who receives an observation, and who is responsible for clinical decisions?",
+      "What are the guaranteed pay, paid hours, training and benefits?"
+    ],
+    "crossTrackNote": "A support role can provide exposure to animal care, but it does not replace the education, examination and state license required for veterinary practice.",
+    "offlinePrintHint": "Save or print your selected questions and bring them to an informational interview."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Use the tool that fits your current question; you do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Holland 60",
+        "tone": "roleA",
+        "title": "Start with work interests",
+        "description": "Explore the kinds of activities you want to learn more about.",
+        "purposeHint": "Useful when you are still deciding which directions to investigate.",
+        "ctaLabel": "Explore the Holland test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-94",
+        "badge": "Explore work style",
+        "meta": "Career 94",
+        "tone": "roleB",
+        "title": "Consider work style and conditions",
+        "description": "Explore work-style questions alongside the conditions you want to investigate.",
+        "purposeHint": "Useful when the work environment matters to your decision.",
+        "ctaLabel": "Explore the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose two occupations and examine their work and responsibilities.",
+        "purposeHint": "Useful when another pair of roles is on your shortlist.",
+        "ctaLabel": "Open career comparisons",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Interest worksheet",
+        "tone": "accent",
+        "title": "Record your next questions",
+        "description": "Organize observations and questions for your next career conversation.",
+        "purposeHint": "Useful when you are ready to prepare for an interview.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Explore the individual careers",
+    "profileLinks": [
+      {
+        "label": "Veterinarians",
+        "href": "/en/career/jobs/veterinarians"
+      },
+      {
+        "label": "Veterinary assistants and laboratory animal caretakers",
+        "href": "/en/career/jobs/veterinary-assistants-and-laboratory-animal-caretakers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between a veterinarian and an assistant?",
+      "answer": "A veterinarian has professional responsibility for clinical assessment and decisions within the relevant license and rules. A veterinary assistant supports assigned work under the supervision required for the task; the title does not confer authority to diagnose or prescribe."
+    },
+    {
+      "id": "lab-setting",
+      "question": "Does a laboratory animal caretaker work in a veterinary clinic?",
+      "answer": "Not necessarily. The federal occupational category combines veterinary assistants and laboratory animal caretakers, even though an individual job can be in a clinic, research facility or another setting. Check the species, records, assigned tasks and supervision in the actual posting."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare pay and advancement in these two careers?",
+      "answer": "Start with the written pay structure: a veterinarian offer may include a fixed base and an incentive component, while a support position may specify an hourly rate and paid hours; the actual mix is employer-specific. Ask whether clinical responsibility, credentials, experience or additional duties affect the employer's grading, promotion and incentive decisions. Avoid judging a support opening on pay alone if it offers only repetitive tasks with no opportunity to learn the records, handoffs or responsibilities you want to explore. Compare offers in the same market and at similar experience levels by converting guaranteed pay and expected paid hours to the same annual basis, then separately account for benefits, overtime terms, incentives, education costs and unpaid time. National wage percentiles describe employee distributions, not a promised starting salary or a cause of individual pay."
+    },
+    {
+      "id": "licensing",
+      "question": "Does a veterinarian need a license in every state?",
+      "answer": "Veterinary practice generally requires the relevant state license, subject to that jurisdiction's statutory pathways and exceptions. Check the state board for accepted education, examinations and application requirements; an assistant job does not substitute for those requirements."
+    },
+    {
+      "id": "california",
+      "question": "Can a California veterinary assistant decide on a treatment?",
+      "answer": "The supervising veterinarian makes decisions relating to diagnosis, treatment, management and disposition. California permits assistants to perform specified auxiliary tasks under the required supervision, while restricting other activities and providing a separate controlled-substance permit exception."
+    },
+    {
+      "id": "new-york",
+      "question": "Are assistant duties the same in New York and California?",
+      "answer": "Do not assume they are. New York defines veterinary practice in law and provides limited exceptions for specified unlicensed supportive services; California has its own task and supervision rules. Check the specific activity, setting and current state requirements."
+    },
+    {
+      "id": "transition",
+      "question": "Can assistant experience help me explore becoming a veterinarian?",
+      "answer": "Yes, it can help you observe animal care, records and team communication. Ask veterinary schools how they evaluate experience, and plan separately for the required professional education, examination and state license."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can software or AI assist with in these roles in 2026?",
+      "answer": "Microsoft describes Copilot in Excel as a tool that can generate summaries or formulas from workbook data. If a workplace permits it and the data are suitable, a staff member could ask it to organize a non-sensitive record table, then personally verify the dates, values, source and any missing information. Follow the organization’s privacy and data rules before entering information. A generated summary does not diagnose an animal, prescribe treatment or transfer clinical authority from the responsible veterinarian. This possible workflow is not evidence that a particular employer uses the tool."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "national-wages",
+      "title": "National occupational wage distributions",
+      "links": [
+        {
+          "label": "O*NET: Veterinarians, 2025 wage table",
+          "href": "https://www.onetonline.org/link/localwages/29-1131.00?st=CA",
+          "note": "The United States row reports the five national annual wage percentiles."
+        },
+        {
+          "label": "O*NET: Veterinary assistants and laboratory animal caretakers, 2025 wage table",
+          "href": "https://www.onetonline.org/link/localwages/31-9096.00?st=KY",
+          "note": "The United States row covers the combined support occupation."
+        },
+        {
+          "label": "BLS: May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Defines employee coverage, wage components and the estimation period."
+        }
+      ]
+    },
+    {
+      "id": "licensure-and-scope",
+      "title": "Licensure and state scope",
+      "links": [
+        {
+          "label": "California Veterinary Medicine Practice Act, 2026, PDF page 114",
+          "href": "https://vmb.ca.gov/laws_regs/vmb_act.pdf#page=114",
+          "note": "See the rules for supervising veterinarians and permitted assistant tasks; check the current version before relying on a legal requirement."
+        },
+        {
+          "label": "California veterinary license application information",
+          "href": "https://www.vmb.ca.gov/applicants/veterinary_license_app_info.pdf",
+          "note": "Education and examination information, including the Veterinary Law Examination requirement for specified applicants."
+        },
+        {
+          "label": "New York veterinary medicine law",
+          "href": "https://www.op.nysed.gov/professions/veterinary-technician/laws-rules-regulations/article-135",
+          "note": "Defines veterinary practice and sets out specified exceptions."
+        },
+        {
+          "label": "New York veterinarian license requirements",
+          "href": "https://www.op.nysed.gov/professions/veterinarian/license-requirements"
+        }
+      ]
+    },
+    {
+      "id": "employer-examples",
+      "title": "Employer examples",
+      "links": [
+        {
+          "label": "City of Chula Vista: Veterinarian I, 0.75 FTE",
+          "href": "https://www.governmentjobs.com/careers/chulavista/jobs/5548286-0/veterinarian-i-0-75-fte",
+          "note": "Salary and prorated terms for the listed position; current recruitment status is unverified."
+        },
+        {
+          "label": "City of Chula Vista: Veterinary Assistant",
+          "href": "https://www.governmentjobs.com/careers/chulavista/jobs/newprint/5428475",
+          "note": "Hourly, part-time position with a fiscal-year hours limit; current recruitment status is unverified."
+        }
+      ]
+    },
+    {
+      "id": "historical-handoff",
+      "title": "Historical inspection record",
+      "links": [
+        {
+          "label": "USDA inspection report, PDF page 76",
+          "href": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=225381#page=76",
+          "note": "November 2, 2022 report describing an October 22 observation and delayed communication. Exercise roles are simulated."
+        }
+      ]
+    },
+    {
+      "id": "software-reference",
+      "title": "Software workflow reference",
+      "links": [
+        {
+          "label": "Microsoft: Get started with Copilot in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/get-started-with-copilot-in-excel",
+          "note": "Vendor description of workbook summaries and formulas; availability and employer approval vary."
+        }
+      ]
+    }
+  ]
+}

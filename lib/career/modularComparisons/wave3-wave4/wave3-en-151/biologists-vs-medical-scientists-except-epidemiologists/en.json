@@ -1,0 +1,633 @@
+{
+  "pairId": "biologists-vs-medical-scientists-except-epidemiologists",
+  "locale": "en",
+  "title": "Biologist vs. Medical Scientist: Explain a Biological Result or Test Its Health Relevance?",
+  "shortTitle": "Biologist vs. Medical Scientist",
+  "description": "Compare biological evidence and human health research, from endpoints and IRB review to U.S. pay and a five-minute study evidence exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A study shows that a lab measure changed. The next slide claims that people's health improved, but nobody measured that. A biologist can be responsible for figuring out what the first result says about the system studied. A medical scientist can be responsible for determining whether the same line of inquiry has evidence for a human health outcome. This comparison uses the U.S. occupational category Medical Scientists, Except Epidemiologists. The job can involve basic, translational or clinical research. Look at whether you want to defend a biological explanation, a health relevance claim or a role at the point where those two meet.",
+    "roleA": {
+      "badgeTitle": "Biologist",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Research Biologist · Biological Scientist",
+      "keywords": "Comparators, biological measurements, research evidence"
+    },
+    "roleB": {
+      "badgeTitle": "Medical Scientist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Research Scientist · Clinical Research Scientist",
+      "keywords": "Health outcomes, study design, research review"
+    },
+    "interviewBoundaryTitle": "Ask what claim you can own",
+    "interviewBoundaryQuestions": [
+      "Which biological measure would I validate, and who decides whether it supports the proposed mechanism?",
+      "Which outcome and analysis population would I own, and who approves study changes or health claims?"
+    ],
+    "riasecBoundaryNote": "Holland ICR and IRC are the three highest interest dimensions for these two FermatMind profiles. They help identify tasks worth trying. Taking care of study participants, interpreting evidence and practicing medicine have their own training and authority."
+  },
+  "topology": {
+    "title": "Build a chain from a measurement to a health question",
+    "summary": "A biological model can answer a useful question well before anyone knows whether the answer generalizes to people. The two paths meet in a translational review, where the audience wants to know what the measure means, what outcome matters and which evidence is still missing.",
+    "ariaLabel": "Three-step workflows for Biologist and Medical Scientist",
+    "leftZoneTitle": "Biologist",
+    "leftSteps": [
+      {
+        "title": "Describe what was measured",
+        "detail": "Name the organism or model system, measure and observation window. A label such as improved function needs a definition before anyone can compare studies."
+      },
+      {
+        "title": "Check the comparator",
+        "detail": "A change between time points can be interesting. Find out whether a comparison group or alternative explanation was addressed and how much variation was measured."
+      },
+      {
+        "title": "Write a bounded interpretation",
+        "detail": "Separate direct observations from proposed mechanisms. Select a follow-up question another researcher could evaluate from the source record."
+      }
+    ],
+    "centerZoneTitle": "Evidence briefing with two audiences",
+    "upperBridge": {
+      "title": "Interpretation travels",
+      "line1": "Measure, comparator and model",
+      "line2": "Explain what was measured before discussing human health."
+    },
+    "lowerBridge": {
+      "title": "Health question returns",
+      "line1": "Endpoint, population and follow-up",
+      "line2": "Specify the additional evidence that would matter."
+    },
+    "rightZoneTitle": "Medical Scientist",
+    "rightSteps": [
+      {
+        "title": "Specify a health outcome",
+        "detail": "Define the analysis population, endpoint and follow-up period. Distinguish a meaningful health result from a measure proposed as a surrogate endpoint."
+      },
+      {
+        "title": "Check study and access",
+        "detail": "Identify which design can address the question and what protocol, consent or institutional determination would govern new work. For public aggregate data, document its original population and release."
+      },
+      {
+        "title": "Report to the right audience",
+        "detail": "Give the research team a statement with the comparator, uncertainty and generalizability limits. Keep conclusions for patients or clinical care within their own qualified review."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the job behind the research title",
+    "summary": "Basic biology and health research both value accurate interpretation. The job changes when the target of the claims, review obligations or timeline shifts.",
+    "roleAColumn": "Biologist",
+    "roleBColumn": "Medical Scientist",
+    "expandButtonLabel": "Show 3: hiring settings, preparation, research and clinical authority",
+    "collapseButtonLabel": "Hide 3: hiring settings, preparation, research and clinical authority",
+    "rows": [
+      {
+        "id": "compare-0",
+        "dimension": "Deliverable",
+        "roleA": "A report defining a biological measure, the system observed and how the comparison was made. It might explain what a result can support across the measured conditions and which biological explanation is still just a hypothesis.",
+        "roleB": "An evidence brief, study plan or research report stating the human health question and where the proposed endpoint fits. A reader must know who the study covers, which outcomes were observed and why a finding does or does not travel beyond the cohort.",
+        "defaultVisible": true
+      },
+      {
+        "id": "compare-1",
+        "dimension": "Daily tools and materials",
+        "roleA": "Research notes, a documented codebook, reference papers, R or a versioned notebook for descriptive checks, and review copies of figures. The record is useful when it connects each result to a measured variable and the appropriate comparator.",
+        "roleB": "Protocol and outcome definitions, public or authorized data extracts, review records, a statistical package and an analysis plan. A data dictionary needs to preserve which visits or records count and whether a missing value reflects nonresponse or the absence of a measurement.",
+        "defaultVisible": true
+      },
+      {
+        "id": "compare-2",
+        "dimension": "Work friction",
+        "roleA": "A result may need several rounds of measurement or independent review before a mechanism looks supportable. Time can shift from bench or field observations to desk analysis and writing. Ask which work continues when a research cycle slips.",
+        "roleB": "Office and laboratory work may follow data freezes, study milestones and deadline-driven reviews. If a patient-facing component exists, check whether clinic schedules affect the role. Even a wholly analytical role may spend weeks reconciling endpoints and record completeness.",
+        "defaultVisible": true
+      },
+      {
+        "id": "compare-3",
+        "dimension": "What happens after a result",
+        "roleA": "Show the team where measurement, time or comparison evidence changes the interpretation. If the support is limited, write the narrower result so reviewers can cite it accurately without inheriting an unsupported explanation.",
+        "roleB": "Contribute a proposed next question or revised analysis, with the reason for any change before interpretation. A research result can inform the next study while requiring more evidence to support a treatment or individual recommendation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "compare-4",
+        "dimension": "Hiring settings",
+        "roleA": "Universities, independent research groups and public agencies can hire for biological measurements, ecology or research support. A lab funded by a project has different time commitments from a broader science team shared across studies.",
+        "roleB": "Research hospitals, universities, independent institutes and industry research teams may hire to work on related tasks. A grant cycle, contract milestone or protocol decision can influence the order of deliverables. Confirm which group owns data access and review.",
+        "defaultVisible": false
+      },
+      {
+        "id": "compare-5",
+        "dimension": "Preparation",
+        "roleA": "O*NET describes extensive preparation for the Biologists specialty. A paid research assistant role can give a bachelor's graduate a supervised starting point. A scientific position that owns study design may ask for graduate training and a relevant research record.",
+        "roleB": "BLS describes a Ph.D. or medical degree as typical preparation for medical scientists, with some openings accepting a master's degree and experience. The path depends on whether you want an independent research job, supervised study work or clinical duties.",
+        "defaultVisible": false
+      },
+      {
+        "id": "compare-6",
+        "dimension": "Research and clinical authority",
+        "roleA": "Training in a model system can establish competence to design comparisons. An internal data or study permission controls what the employee may access or submit and who may release the group's conclusions.",
+        "roleB": "A principal investigator coordinates study responsibilities subject to institutional and regulatory review. For covered human subjects research, IRB action and a scientist's scientific recommendation are different records. Practicing medicine brings separate state licensing requirements.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A health claim is about to outrun the source",
+    "summary": "In this simulated team meeting, someone combines a biological model summary with an aggregate health table. Both look credible, but they do not measure the same thing in the same study.",
+    "triggerLabel": "The slide under review: ",
+    "triggerBody": "The model summary uses a biological indicator and has no comparator. The public table describes adults in a defined population. It contains no link to the model, no paired follow-up and no direct measurement of change after an intervention.",
+    "triggerCaveat": "The example gives a science lead authority to clear the model memo and a principal investigator authority to clear the research brief. A study coordinator may submit a new study proposal through institutional procedures if asked. Approval for covered research comes through the required review.",
+    "rows": [
+      {
+        "stage": "Label the source",
+        "roleLabel": "Biologist",
+        "tone": "roleA",
+        "verifiedFacts": "The indicator describes the model system under the conditions in the summary.",
+        "openGaps": "No comparator is documented. The cause of the change is unresolved.",
+        "actionAndApproval": "Write a model evidence note. Send it to the science lead for review before a project writer updates the slide."
+      },
+      {
+        "stage": "Bound the health claim",
+        "roleLabel": "Medical scientist",
+        "tone": "roleB",
+        "verifiedFacts": "The aggregate table describes a defined population and outcome independently of the model.",
+        "openGaps": "It does not establish individual links, follow-up or a clinical effect.",
+        "actionAndApproval": "Write the population and endpoint limits for the principal investigator. Propose a research question without claiming the model predicts a health benefit."
+      },
+      {
+        "stage": "Separate release from research",
+        "roleLabel": "Principal investigator and study coordinator",
+        "tone": "roleB",
+        "verifiedFacts": "The source limitations and the revised wording are on record.",
+        "openGaps": "Any new data collection or access still needs its own determination and approvals.",
+        "actionAndApproval": "Approve the narrow brief for the team. If new work is proposed, have the coordinator route it for review and keep execution pending."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Two evidence claims with two boundaries",
+    "recoveryAcceptanceCriteria": "Record the exact model measure, the absence of a comparator, the eligible population and the observed health measure. Before issuing the brief, keep the model inference and population description in separate sentences with their own sources. If the team wants new evidence, add who decides whether the study needs institutional review and who acts after the approvals are in place.",
+    "defenseLayerNote": "Evidence approval, permission to perform research and permission to practice medicine operate at different levels. A team may clear a descriptive brief without granting any new study or clinical authority."
+  },
+  "payAndCerts": {
+    "title": "Salary, graduate funding and clinical credentials",
+    "summary": "Put the timing and duration of an offer beside the national wage data. Research pay, graduate support and medical training have different cash-flow consequences.",
+    "salaryHeading": "What the wage table and written offers cover",
+    "salaryBody": "The medical scientist median is above the broader biology median, but the broader group's 75th percentile is above both medians. May 2025 BLS OEWS national annual wages in U.S. dollars, P10 / P25 / P50 / P75 / P90: Biological Scientists, All Other (19-1029) $60,430 / $76,800 / $98,920 / $127,670 / $168,010. Medical Scientists, Except Epidemiologists (19-1042) $64,800 / $79,840 / $103,410 / $139,380 / $177,780. These are contemporaneous employee wage distributions in the same national market and units. The first row is a residual SOC group and the second is a detailed occupation, so subtracting them cannot estimate the job-title pay gap. OEWS uses straight-time gross pay and excludes overtime premiums, employer benefit costs and the self-employed. California and New York state medians for the residual group are $113,530 and $104,120, respectively. Medical scientist medians are $136,990 in California and $87,760 in New York. The ordering of these group medians switches between the state examples.\n\nIn research, a salary may cover an appointment with a renewed funding decision, or it may be an ongoing industry base with target bonus or equity where offered. An academic appointment can specify paid months, teaching or research duties and the funding source. In a job with clinical duties, check whether compensation for those duties appears separately. A graduate stipend or fellowship has its own terms and may differ from an employee salary in benefit eligibility.\n\nUse a same-market, same-level table for research offers and extend it into a year-five plan for training. Enter tuition and fees net of grants, guaranteed stipend months, paid assistantship or research assistant wages, health costs and borrowing separately. A funded doctoral offer may reduce tuition and provide support, while a paid assistant role can start employee earnings earlier if hired. For medical training include the actual debt schedule and when any paid residency starts. These are timing differences. A later high annual salary will not remove the earlier cash gap from the first five years.",
+    "certs": [
+      {
+        "name": "Human subjects research and IRB review",
+        "officialScope": "The HHS Common Rule sets requirements for covered research involving human subjects. Exemptions, approvals and institutional requirements depend on the activity and source of oversight.",
+        "workplaceBoundary": "Responsible-conduct or institutional research training can be needed for team access or enrollment. Training is different from an institutional determination and doesn't authorize participants to be enrolled or data to be released.",
+        "verificationTips": "Ask how the team distinguishes protocol drafting, submission, institutional determination, document approval and day-to-day study work.",
+        "officialLinks": [
+          {
+            "label": "HHS regulations for protection of human subjects",
+            "href": "https://www.hhs.gov/ohrp/regulations-and-policy/regulations/45-cfr-46/index.html",
+            "note": "See Common Rule and the definitions and IRB provisions in Subpart A."
+          }
+        ]
+      },
+      {
+        "name": "Research degree and medical license",
+        "officialScope": "BLS describes a doctorate or medical degree as typical medical scientist preparation and distinguishes research from medical practice. California and Washington have physician licensing rules when the work includes practicing medicine.",
+        "workplaceBoundary": "A Ph.D. can qualify someone for a research role. An MD is an educational credential. Authority to practice in a state requires the appropriate license and, for some work, employer credentialing as well.",
+        "verificationTips": "Check whether the role includes treating patients or other licensed acts and verify the named role with the state board. Ask which duties remain research-only.",
+        "officialLinks": [
+          {
+            "label": "California Medical Board physician licensing",
+            "href": "https://www.mbc.ca.gov/Licensing/Physicians-and-Surgeons/",
+            "note": "California physician and surgeon licensure."
+          },
+          {
+            "label": "Washington physician license requirement",
+            "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=18.71.021",
+            "note": "State practice rule."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the appointment letters",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Coverage",
+        "question": "Which months and deliverables does the salary or stipend cover?"
+      },
+      {
+        "label": "Promotion",
+        "question": "Which review, study design and mentoring duties mark the next rank?"
+      },
+      {
+        "label": "Research time",
+        "question": "How are grant obligations or patient-care duties accounted for in time and pay?"
+      },
+      {
+        "label": "Credit",
+        "question": "What supports access to an independent research question and documented contribution to publication?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Desk portfolio",
+    "title": "Build a protocol-reading or evidence-review portfolio",
+    "summary": "Work from published methods, public reporting guidance and aggregate figures. Use a document and a spreadsheet or notebook that any reviewer can open.",
+    "tracks": [
+      {
+        "id": "portfolio-0",
+        "title": "Biological evidence",
+        "badge": "Measurement route",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Find two public biology studies or summaries about a harmless plant observation measure. Record the measure, setting, time window, link and comparison evidence separately."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a five-field codebook from the publications. Show where similar field names use different units or meanings, and mark any absent metadata."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Redraw one public descriptive figure with a caption that identifies the population or system, observed contrast and limits. Trace each visible value to its public source."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a brief comparing the two results, with one biological explanation and the evidence needed to distinguish it from an alternative. Ask a reviewer to identify the weakest link."
+          }
+        ]
+      },
+      {
+        "id": "portfolio-1",
+        "title": "Human health evidence",
+        "badge": "Outcome route",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Choose a public CDC PLACES release. Write down the named measure, target population, release period and modeled or direct status from its documentation."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use a published reporting checklist to draft a methods review form. Record endpoints, comparator, follow-up and missingness as separate entries with citation fields."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use two public aggregate tables or entries to build a scope comparison. Mark any mismatch in geography, population or adjustment and explain what a person could safely quote."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a one-page brief with a descriptive sentence, an open health question and the review that further research would need. Have a reader point to each sentence's source or mark it as a proposed question."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Where you want responsibility to sit",
+    "summary": "Audit one skill and one condition separately. An enjoyable question may still come with a study timeline or level of access you cannot work with.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Define what a measure sees",
+        "summary": "In plain language, describe the part of the model your outcome represents and what it leaves outside the frame.",
+        "interviewQuestions": [
+          "What measurement definition would a new researcher inherit?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleA",
+        "label": "Test an explanation",
+        "summary": "Identify a comparison that distinguishes two possible explanations. Name the assumptions that should be in a report even if the result looks clear.",
+        "interviewQuestions": [
+          "How has a missing control affected the team's planned interpretation?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Define a meaningful endpoint",
+        "summary": "Explain who an outcome concerns, how it is observed, and when the proposed analysis can support it.",
+        "interviewQuestions": [
+          "Who determines which outcome enters the study plan?"
+        ]
+      },
+      {
+        "id": "skill-4",
+        "track": "roleB",
+        "label": "Make the review path visible",
+        "summary": "Pair your research question with the permissions and separate clinical or institutional checks it could trigger.",
+        "interviewQuestions": [
+          "Who submits changes, and which role can approve the new work?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "work-1",
+        "track": "roleA",
+        "label": "Repetition and delayed results",
+        "summary": "Consider whether you can stick with a long measurement or document review cycle when it changes the schedule for a paper.",
+        "interviewQuestions": [
+          "What happened when the team last needed to revisit a result before release?"
+        ]
+      },
+      {
+        "id": "work-2",
+        "track": "roleA",
+        "label": "Setting and supervision",
+        "summary": "A title can describe field, bench and desk work. Verify what support and review are available during each phase.",
+        "interviewQuestions": [
+          "Which tasks take up the most time on a representative week?"
+        ]
+      },
+      {
+        "id": "work-3",
+        "track": "roleB",
+        "label": "Study deadlines",
+        "summary": "Read how a role handles data freezes, scheduled participant interactions and revisions. These conditions are especially important if you have an inflexible schedule.",
+        "interviewQuestions": [
+          "Which deadlines can be flexed and which depend on coordination outside this team?"
+        ]
+      },
+      {
+        "id": "work-4",
+        "track": "roleB",
+        "label": "Protected access",
+        "summary": "Work involving patient or research records can require controlled systems and a prescribed access route. It can also limit work location.",
+        "interviewQuestions": [
+          "Which tasks must be done on a controlled system, and who handles access review?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Ask the hiring team to name one measure, one reviewer and one submission you would own in the first year."
+    ],
+    "crossTrackNote": "Research skills and working conditions tell you different things. Mark the experience you want to gain separately from the schedule, access and training costs you can carry.",
+    "offlinePrintHint": "Bring one public evidence memo and one question about the appointment's actual research duties."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Review one model result and one population measure",
+    "summary": "Pick one track for five minutes. Work from the two notes below. The model result and role assignments are simulated. The public source is here to anchor how a real population measure is defined.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Original reference: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "CDC PLACES measure definitions",
+        "href": "https://www.cdc.gov/places/measure-definitions/index.html",
+        "note": "Use the adult health measure descriptions as examples of explicit populations."
+      },
+      {
+        "label": "CDC PLACES methodology",
+        "href": "https://www.cdc.gov/places/methodology/index.html",
+        "note": "PLACES publishes model-based small-area estimates."
+      }
+    ],
+    "factSummaryHeading": "Offline exercise card: ",
+    "factSummary": "Public reference. CDC PLACES describes health measures and publishes model-based small-area estimates.\n\nSimulated review file. A plant model's leaf count rises from 6 to 8 over a week. There is no comparator. A separate adult health table gives a single aggregate baseline for a described county population, with no paired records or follow-up. The files are unrelated and have no linkage. The science lead can approve a biological note for the research assistant to issue. The principal investigator can approve a health evidence brief for the analyst to issue. Permission for further research is absent.",
+    "taskA": {
+      "title": "Track A · write a biological note",
+      "instruction": "Record the change and its interval, give the strongest observation it supports, and name the comparison needed to move beyond description. Identify who clears and issues the note."
+    },
+    "taskB": {
+      "title": "Track B · write a health brief",
+      "instruction": "State what the model and health table cover, the missing study evidence and the strongest health statement you can issue. Name the authority for the brief."
+    },
+    "rubricTitle": "Check your handoff",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Choose one track. Meet both common checks and both checks for your track.",
+    "rubricItems": [
+      "Common: Identify the 6 to 8 model change over a week and its missing comparator.",
+      "Common: Keep the two files unlinked and any new research pending permission.",
+      "Track A: Describe the change as an observation and request a comparison that shares the time window.",
+      "Track A: Distinguish biological note approval and issuance.",
+      "Track B: Describe the aggregate adult baseline and explicitly withhold claims about individual change or effects.",
+      "Track B: Distinguish health brief approval and issuance."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "The plant model's leaf count went from 6 to 8 over one week. That is a recorded change under the observed conditions. With no comparator, I cannot identify a cause. I would ask for a comparison observed over the same week before advancing a biological explanation. The adult baseline is a separate aggregate with no link to this file. Permission for further work is absent. The science lead can review this note and the research assistant issues it after approval.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The table describes an aggregate adult county baseline without paired records or follow-up. It cannot show change in any person or a health effect. The unrelated plant model rose from 6 to 8 leaves over a week without a comparator, so I wouldn't use it to fill the health evidence gap. Further work still needs permission. I would submit this brief to the principal investigator, with issuance by the analyst once it is cleared."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Use the evidence exercise to decide what part of the research process you want to try next.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore how much you enjoy asking research questions, reading evidence or working with others on a result.",
+        "purposeHint": "Find a work activity you want to try.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Check your preference for extended desk analysis, highly structured review or other research settings.",
+        "purposeHint": "Use this when the setting or work style is your open question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Put two job profiles side by side",
+        "description": "Compare a nearby clinical research coordination or biological technician role on your shortlist.",
+        "purposeHint": "Use it when you have another title on your shortlist.",
+        "ctaLabel": "Compare two jobs",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your next step",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Prepare for your next conversation",
+        "description": "Capture the study question, review path and cost timing you want to ask about.",
+        "purposeHint": "Use this when you already know what you want to verify.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Biologist",
+        "href": "/en/career/jobs/biologists"
+      },
+      {
+        "label": "Medical Scientists, Except Epidemiologists",
+        "href": "/en/career/jobs/medical-scientists-except-epidemiologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Does a medical scientist have to work with patients?",
+      "answer": "A research-only position can center on data interpretation, study design or a model. Another position may include participant-facing responsibilities, and practicing medicine brings separate licensure rules. Check what the employer delegates and who is responsible for the clinical decisions. The occupational category here excludes epidemiologists even though the research settings can overlap."
+    },
+    {
+      "id": "read",
+      "question": "How can I spot the difference in a job ad?",
+      "answer": "Look at the outcome and the name of the recipient. An opening that asks you to report on a biological model may be about basic research. One that asks you to define study endpoints or assess the meaning of findings for a patient population is closer to health research. If the same opening includes both, identify where the employer expects you to lead and what credentials each activity requires."
+    },
+    {
+      "id": "pay",
+      "question": "Does having an MD or Ph.D. automatically put me on a higher pay track?",
+      "answer": "No. Read the pay band for the actual position. A research appointment may have guaranteed base pay, possible grant support or variable compensation where the written terms provide it. A physician-scientist offer may distinguish funded research time from clinical duties. Check whether promotions credit independent study design, publication or supervision. Avoid a narrow data-transfer role if it offers no route into substantive review. Match location and rank, then compare guaranteed salary, appointment length and any separate pay, retirement and costs."
+    },
+    {
+      "id": "automation",
+      "question": "Which parts of evidence review can be automated in 2026?",
+      "answer": "A statistical package can recalculate a defined summary and check expected ranges, and a versioned script can flag renamed codebook fields after a release. A text assistant can help organize notes from sources you are permitted to use. People still resolve which definition or endpoint is meaningful, what the data can support and whether a release needs further review. A script or assistant cannot decide that protected data may be shared or that a model result is a clinical result."
+    },
+    {
+      "id": "permission",
+      "question": "Do analysts and study leads need the same research approval?",
+      "answer": "They can have different duties within one approved protocol or institution. Work backward from the operation proposed. Reading public summaries, working in an approved data environment, enrolling people and changing a protocol are different activities. In covered work, follow the institution's process for review and authorization before starting a new one."
+    },
+    {
+      "id": "path",
+      "question": "Can I move from general biology into health research?",
+      "answer": "Yes, through a role where your knowledge of measurement is useful and there's supervision for population, ethics and outcome questions. Pair a report on a biological measure with a separate public health evidence memo. In the other direction, widen your models and learn how observations are generated before applying your existing study design skills."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "jobs",
+      "title": "Occupations, preparation and wage tables",
+      "links": [
+        {
+          "label": "O*NET: Biologist",
+          "href": "https://www.onetonline.org/link/summary/19-1029.04",
+          "note": "Occupation-level tasks, job titles and Job Zone."
+        },
+        {
+          "label": "O*NET: Medical Scientist",
+          "href": "https://www.onetonline.org/link/summary/19-1042.00",
+          "note": "Occupation-level tasks, job titles and Job Zone."
+        },
+        {
+          "label": "O*NET preparation: Biologist",
+          "href": "https://www.onetonline.org/link/summary/19-1029.04#JobZone",
+          "note": "Preparation categories apply to the O*NET specialty."
+        },
+        {
+          "label": "O*NET preparation: Medical Scientist",
+          "href": "https://www.onetonline.org/link/summary/19-1042.00#JobZone",
+          "note": "Experience and training scope."
+        },
+        {
+          "label": "BLS OEWS survey notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "May 2025 wage definition, coverage and exclusions."
+        },
+        {
+          "label": "BLS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Interpreting the distributions and median."
+        },
+        {
+          "label": "National wage table for Biologist",
+          "href": "https://www.onetonline.org/link/localwages/19-1029.04",
+          "note": "May 2025 BLS residual SOC 19-1029."
+        },
+        {
+          "label": "California wage table for Biologist",
+          "href": "https://www.onetonline.org/link/localwages/19-1029.04?st=CA",
+          "note": "Same occupation or parent scope as the national table."
+        },
+        {
+          "label": "New York wage table for Biologist",
+          "href": "https://www.onetonline.org/link/localwages/19-1029.04?st=NY",
+          "note": "Same occupation or parent scope as the national table."
+        },
+        {
+          "label": "National wage table for Medical Scientist",
+          "href": "https://www.onetonline.org/link/localwages/19-1042.00",
+          "note": "May 2025 BLS detailed SOC."
+        },
+        {
+          "label": "California wage table for Medical Scientist",
+          "href": "https://www.onetonline.org/link/localwages/19-1042.00?st=CA",
+          "note": "Same occupation or parent scope as the national table."
+        },
+        {
+          "label": "New York wage table for Medical Scientist",
+          "href": "https://www.onetonline.org/link/localwages/19-1042.00?st=NY",
+          "note": "Same occupation or parent scope as the national table."
+        },
+        {
+          "label": "Federal Student Aid: compare aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Costs, grant aid, earned income and loans belong on separate lines."
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "Work materials, tools and authority",
+      "links": [
+        {
+          "label": "BLS Medical Scientists handbook",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/medical-scientists.htm",
+          "note": "Work setting, typical education and licensure when practicing medicine."
+        },
+        {
+          "label": "HHS 45 CFR 46",
+          "href": "https://www.hhs.gov/ohrp/regulations-and-policy/regulations/45-cfr-46/index.html",
+          "note": "Federal human research protections and scope."
+        },
+        {
+          "label": "California physician and surgeon licensing",
+          "href": "https://www.mbc.ca.gov/Licensing/Physicians-and-Surgeons/",
+          "note": "Physician licensing route."
+        },
+        {
+          "label": "Washington medicine practice statute",
+          "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=18.71.021",
+          "note": "State license requirement."
+        },
+        {
+          "label": "CDC PLACES measure definitions",
+          "href": "https://www.cdc.gov/places/measure-definitions/index.html",
+          "note": "Named data measures."
+        },
+        {
+          "label": "CDC PLACES methodology",
+          "href": "https://www.cdc.gov/places/methodology/index.html",
+          "note": "Small-area model scope."
+        },
+        {
+          "label": "STROBE reporting guidance",
+          "href": "https://www.equator-network.org/reporting-guidelines/strobe/",
+          "note": "Checklist for reporting observational studies."
+        },
+        {
+          "label": "R model documentation",
+          "href": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/lm.html",
+          "note": "Explicit formulas and data inputs for model fitting."
+        }
+      ]
+    }
+  ]
+}

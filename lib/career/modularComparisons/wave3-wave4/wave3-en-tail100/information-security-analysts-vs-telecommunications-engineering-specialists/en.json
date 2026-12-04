@@ -1,0 +1,616 @@
+{
+  "pairId": "information-security-analysts-vs-telecommunications-engineering-specialists",
+  "locale": "en",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "title": "Information Security Analysts vs. Telecommunications Engineering Specialists: Who Owns a Choppy Call?",
+  "description": "Compare security event assessment with voice and data service delivery, including workplace trade-offs, U.S. pay, credentials and a five-minute paper exercise.",
+  "hero": {
+    "directAnswer": "You can hear half of a customer's words, and a security alert shows up at almost the same time. One team checks what happened to an account or control. The other checks whether the communications service met its delivery requirements. An information security analyst builds a record from evidence the incident lead can review. A telecommunications engineering specialist plans or supports communication systems and puts numbers behind service acceptance. If you would rather explain a confusing account event, try the analyst lane. If you would rather prove a call can travel across a branch network at the promised quality, try the telecommunications lane. You can work with the same alarms and tickets while owing the business very different conclusions.",
+    "roleA": {
+      "badgeTitle": "Information Security Analyst",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Cyber Security Analyst, Information Security Analyst",
+      "keywords": "Microsoft Sentinel, Entra audit log, incident assessment"
+    },
+    "roleB": {
+      "badgeTitle": "Telecommunications Engineering Specialist",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Communications Engineer, Telecom Design Engineer",
+      "keywords": "VoIP, WAN, IP SLA, service activation"
+    },
+    "interviewBoundaryTitle": "Look for ownership in the duty statement",
+    "interviewBoundaryQuestions": [
+      "Who can classify a case after I have submitted the identity evidence?",
+      "Which approved measurement tells me a voice circuit is ready for handover?"
+    ],
+    "riasecBoundaryNote": "These are interest patterns. Use practice with evidence, design records, and the target employer's selection requirements to assess preparation."
+  },
+  "topology": {
+    "title": "Separate the alarm from the service check",
+    "summary": "The two teams can put their records on one calendar. Each still needs to apply its own definition of a finding and send it to the person who can make the decision.",
+    "ariaLabel": "Three steps for digital security evidence and three for communications service verification",
+    "leftZoneTitle": "Security assessment",
+    "leftSteps": [
+      {
+        "title": "Identify the actual signal",
+        "detail": "An Entra audit log may show a change to a directory object. Write down the actor as recorded, the affected object and the environment before deciding what the record means."
+      },
+      {
+        "title": "Check corroboration",
+        "detail": "Use the Microsoft Sentinel case and approved change records. Compare reliable timestamps and note any uncertainty about the source or the account's authorization."
+      },
+      {
+        "title": "Record the disposition",
+        "detail": "Hand your documented recommendation to the incident lead. Ask the control owner to return any missing evidence, then append the decision."
+      }
+    ],
+    "centerZoneTitle": "Branch voice service",
+    "upperBridge": {
+      "title": "Security evidence",
+      "line1": "Recorded activity and source ID",
+      "line2": "Decision request for the incident lead"
+    },
+    "lowerBridge": {
+      "title": "Service evidence",
+      "line1": "Comparable performance snapshots",
+      "line2": "Acceptance recommendation for the service owner"
+    },
+    "rightZoneTitle": "Telecom engineering",
+    "rightSteps": [
+      {
+        "title": "Read the service requirement",
+        "detail": "Identify the voice path and the interval, direction, and metric the service agreement uses. A WAN diagram and a service acceptance sheet answer different questions."
+      },
+      {
+        "title": "Check delivery quality",
+        "detail": "Compare a completed IP SLA report or equivalent service measurement with the acceptance thresholds for delay variation and loss. Keep each measurement with its method."
+      },
+      {
+        "title": "Close the engineering handoff",
+        "detail": "Submit your recommendation with the evidence to the change manager and service owner. Read the post-change report to confirm acceptance or document what remains open."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the record, the customer, and the schedule",
+    "summary": "The same support desk may send work to both teams, so compare what arrives in each queue with the record you are expected to produce at the end.",
+    "roleAColumn": "Information Security Analyst",
+    "roleBColumn": "Telecommunications Engineering Specialist",
+    "expandButtonLabel": "Show work environment, entry route, and progression",
+    "collapseButtonLabel": "Hide work environment, entry route, and progression",
+    "rows": [
+      {
+        "id": "main-deliverable",
+        "dimension": "Main deliverable",
+        "roleA": "An evidence-linked security assessment that explains what occurred, what remains uncertain, what was escalated, and whether the next action is review or an authorized control change. An assessment may relate to one account or to a wider change in permissions.",
+        "roleB": "A requirements review, design packet or service acceptance report. For a voice service, record the endpoints at the circuit or service level, the approved measurement window, the results and any item that prevents acceptance.",
+        "defaultVisible": true
+      },
+      {
+        "id": "frontline-tools-and-materials",
+        "dimension": "Frontline tools and materials",
+        "roleA": "A SIEM such as Microsoft Sentinel, identity audit records, a service ticket and an authorized-change record. The team needs the original source reference when a dashboard rounds a timestamp or rolls several events into one summary.",
+        "roleB": "A WAN topology, circuit inventory, IP SLA report, VoIP service requirement and change ticket. An engineer should know which figures are in milliseconds, how packet loss was counted, and whether the sample measured one direction or a round trip.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer-and-project-cycle",
+        "dimension": "Employer and project cycle",
+        "roleA": "Internal security teams and clients served by consultancies face different handoff points. A bank's team may assess access to its own apps. A service provider may need to hand findings to a customer's owner and continue tracking a separate coverage calendar.",
+        "roleB": "Carriers, enterprise voice teams and public communication agencies offer different projects. An enterprise telephony replacement requires service acceptance and migration coordination. Network performance programs can focus on comparing service evidence and documenting recommendations for public communication services.",
+        "defaultVisible": true
+      },
+      {
+        "id": "who-approves",
+        "dimension": "Who approves",
+        "roleA": "The analyst records evidence and advises on classification. The incident lead or designated delegate has authority to close a case. The owner of the digital control authorizes its change, with execution assigned in the operating procedure.",
+        "roleB": "The engineer can recommend that a service be accepted or held and produce engineering records. Change control defines who authorizes a service change. A state licensure rule can separately govern who takes responsible charge or signs professional work in its scope.",
+        "defaultVisible": true
+      },
+      {
+        "id": "pass-criterion",
+        "dimension": "Pass criterion",
+        "roleA": "A reviewer can connect each claim to the correct source and understand the reason for a disposition. A missing approval can remain open as a defined follow-up instead of being treated as confirmed misconduct.",
+        "roleB": "The evidence shows each required metric against the correct threshold over the agreed interval. The service owner can tell what passed, which condition held acceptance, and when the engineer will present comparable data again.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-environment",
+        "dimension": "Work environment",
+        "roleA": "A queue can interrupt investigative work, particularly on a team with on-call coverage. Ask who continues an open case when your shift ends and who handles incompatible alert clocks or missing records.",
+        "roleB": "A service change may use an evening or weekend window if affected users cannot lose connectivity during the day. A field-facing team can require site visits, whereas a network performance team may review service records at a desk. Ask for the actual coverage and travel calendar.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry-route",
+        "dimension": "Entry route",
+        "roleA": "BLS lists a bachelor's degree and related work experience as typical. IT help desk and identity operations can build relevant examples when you get to investigate why a requested access change was authorized and document what verifies it.",
+        "roleB": "Network support, unified communications or a formal networking or engineering program can help you learn how delivery changes are planned and measured. BLS preparation for the broader computer network architect occupation reflects experienced design work. Look for associate, service assurance or voice support postings with a visible route to design review.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Progression",
+        "roleA": "Progress can move from collecting evidence to reviewing an assessment or advising several product teams. Check how the employer assigns cases with incomplete records, higher business consequences or stricter time requirements.",
+        "roleB": "Progress can move from circuit support to service design, performance acceptance or supplier review. Ask whether higher grades own a wider system, a larger customer handoff, the standard for a whole network, or the final engineering judgment.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The branch voice circuit is up and callers still hear gaps",
+    "summary": "Simulated handoff during a voice migration. A joint status call shares evidence, while the service owner and incident lead work from separate acceptance rules.",
+    "triggerLabel": "Starting point: ",
+    "triggerBody": "A site supervisor reports broken audio during a VoIP migration. An identity change alert appears for the voice application. The project sponsor asks whether the migration is ready and whether the account activity belongs in an incident case.",
+    "triggerCaveat": "A circuit can show link connectivity while delivery quality fails. Two records close in time cannot establish that the access event caused the audio problem.",
+    "rows": [
+      {
+        "stage": "Assess the identity record",
+        "roleLabel": "Information Security Analyst",
+        "tone": "roleA",
+        "verifiedFacts": "The identity record shows a completed role assignment. The change calendar lists planned voice work in the same interval.",
+        "openGaps": "The role assignment lacks matched owner approval in the available records. The observation does not identify the cause of poor audio.",
+        "actionAndApproval": "Send the source IDs and the open approval question to the incident lead. Refer authority over any corrective account change to the identity owner and authorized identity administrator."
+      },
+      {
+        "stage": "Assess the service",
+        "roleLabel": "Telecommunications Engineering Specialist",
+        "tone": "roleB",
+        "verifiedFacts": "In the simulated acceptance report, loss exceeded the service threshold during the agreed observation interval while delay variation was within bounds.",
+        "openGaps": "One recorded interval identifies a failed check but does not establish the cause or whether the next comparable interval will pass.",
+        "actionAndApproval": "Keep acceptance on hold and send the report to the service owner. The change manager authorizes any network work and the designated network operator performs it."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Require a clean handoff in both lanes",
+    "recoveryAcceptanceCriteria": "The service owner accepts the circuit only when the next agreed observation shows both loss and delay variation meet the documented thresholds and the voice sponsor confirms ordinary call usability. The incident lead closes or carries forward the audit question based on its own evidence. Document the approved implementation, its operator and the results if either owner calls for a change.",
+    "defenseLayerNote": "Security evidence protects the integrity of access decisions. A service record protects the meaning of a voice-ready decision. Aligning the reporting window makes the handoff easier without making either conclusion a substitute for the other."
+  },
+  "payAndCerts": {
+    "title": "Read the broad wage figures and the actual service obligation",
+    "summary": "These paths can both open with a technical support role and lead to responsibility for large systems. An aggregate wage and a reimbursed overnight trip tell you different things about the offer.",
+    "salaryHeading": "National salary rows and a five-year view",
+    "salaryBody": "The analyst median sits between the 25th and 75th percentiles of the broader network architecture group. For May 2025 U.S. BLS OEWS, annual 10th, 25th, 50th, 75th and 90th percentile wages for Information Security Analysts (15-1212) are $75,090, $97,810, $129,180, $163,500 and $199,850. Computer Network Architects (15-1241), the group that includes the telecom specialist profile 15-1241.01, records $79,900, $104,620, $134,050, $168,200 and $202,680. These are the same U.S. period and annual dollars. The architecture row includes other roles, so subtracting its median from the analyst line would compare groups rather than estimate a telecom title premium. OEWS describes straight-time gross wages for covered employees and excludes overtime premiums and employer benefits.\n\nCompare what an offer pays for ordinary working time with how it treats exceptions. In security operations, such exceptions can include coverage differentials or paid callbacks. In telecommunications engineering, an offer may address approved overnight work, travel reimbursement, bonus eligibility or paid standby. For a service assurance role, the job grade may depend on whether you deliver measurement reports or approve regional acceptance. For an analyst, compare queue intake and scope verification with authority to advise on higher-consequence cases. Bonuses and overtime eligibility depend on the employer and signed terms.\n\nRun two five-year cash forecasts using offers at matching geography and grade. For degree-first study, include fees, housing and other expenses after grant aid, any interest incurred and the time you defer full-time earnings. For a paid network-support or IT entry role, start the earnings clock on the actual hire date and budget for part-time study, exam fees, and any months before the next grade. A planned change in grades should be a separate scenario. Annualize base and guaranteed differentials first, then put commuting, unreimbursed travel, benefits, paid downtime and discretionary awards on their own lines.",
+    "certs": [
+      {
+        "name": "CompTIA Security+",
+        "officialScope": "Foundational security operations, principles, and governance credential from CompTIA.",
+        "workplaceBoundary": "A hiring team may value it when the job starts with understanding standard evidence and controls. An employer still grants access to work systems.",
+        "verificationTips": "Check the exact posting for a preferred or required credential, reimbursement, and proof of role experience.",
+        "officialLinks": [
+          {
+            "label": "CompTIA Security+ credential guide",
+            "href": "https://comptiacdn.azureedge.net/webcontent/docs/default-source/public-documents/security-701-certification-guide_oct-final-%281%29.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Cisco CCNA",
+        "officialScope": "Cisco tests networking fundamentals, access, connectivity, services, security basics and automation.",
+        "workplaceBoundary": "Useful as a networking skills signal in a support or design pipeline. It gives no authority to approve a production service change.",
+        "verificationTips": "Compare the current exam topic list with the technologies and duties mentioned by your target team.",
+        "officialLinks": [
+          {
+            "label": "Cisco CCNA training and exam scope",
+            "href": "https://www.cisco.com/site/us/en/learn/training-certifications/training/courses/ccna.html"
+          }
+        ]
+      },
+      {
+        "name": "Professional Engineer",
+        "officialScope": "States grant the license. NCEES describes a path involving education, experience, and exams.",
+        "workplaceBoundary": "Texas has activity-specific exemptions, including a telephone-company provision. California has specific communications exceptions and retains restrictions on protected titles. Confirm whether the work requires responsible charge, a professional signature, or internal engineering review.",
+        "verificationTips": "Read the current state practice act and have the employer identify the approving engineer or exception for the actual work.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure framework",
+            "href": "https://ncees.org/licensure/"
+          },
+          {
+            "label": "Texas engineering board telecom opinion EAOR 53",
+            "href": "https://pels.texas.gov/nm/EAOR53_final.pdf"
+          },
+          {
+            "label": "2026 California Professional Engineers Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act_unannotated.pdf#page=19"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Read the offer and the service calendar",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Maintenance windows",
+        "question": "Which nighttime changes require attendance, and what compensation terms cover them?"
+      },
+      {
+        "label": "Design responsibility",
+        "question": "Does this grade sign acceptance criteria, provide test evidence, or receive approval through a more senior engineer?"
+      },
+      {
+        "label": "Education reimbursement",
+        "question": "Which classes, exams and hours are paid for before I assume more debt?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate work samples from working conditions",
+    "summary": "A support employee with a strong work sample can still find multi-site work difficult to schedule. A flexible schedule does not make up for a role that offers no access to the work needed for advancement.",
+    "skillsHeading": "Show how you think",
+    "skillsOptions": [
+      {
+        "id": "evidence-trace",
+        "track": "roleA",
+        "label": "Evidence trace",
+        "summary": "Carry each conclusion back to one event or document and preserve the time window.",
+        "interviewQuestions": [
+          "Can a junior analyst check the authoritative source or only copy the alert into a ticket?"
+        ]
+      },
+      {
+        "id": "comparable-measurements",
+        "track": "roleB",
+        "label": "Comparable measurements",
+        "summary": "Explain why two snapshots can or cannot be compared across method, units and observation window.",
+        "interviewQuestions": [
+          "Who verifies the timestamp, path and metric definitions before a report goes to the service owner?"
+        ]
+      },
+      {
+        "id": "acceptance-writing",
+        "track": "roleB",
+        "label": "Acceptance writing",
+        "summary": "Turn a service requirement into a short statement another person can use to decide whether the work is complete.",
+        "interviewQuestions": [
+          "Do new engineers review acceptance language and attend the service handoff?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Choose a schedule you can keep",
+    "conditionsOptions": [
+      {
+        "id": "interruptions",
+        "track": "roleA",
+        "label": "Interruptions",
+        "summary": "Think about whether you can resume evidence review after a queue, handoff, or callback breaks your attention.",
+        "interviewQuestions": [
+          "How many coverage blocks does the team staff at a time?"
+        ]
+      },
+      {
+        "id": "window-work",
+        "track": "roleB",
+        "label": "Window work",
+        "summary": "Protect time outside scheduled changes and account for fatigue after a late migration window.",
+        "interviewQuestions": [
+          "How much notice is possible for a scheduled service change?"
+        ]
+      },
+      {
+        "id": "site-travel",
+        "track": "roleB",
+        "label": "Site travel",
+        "summary": "A visit and a desk-based circuit acceptance require different time and transportation arrangements.",
+        "interviewQuestions": [
+          "What share of first-year assignments requires going to a customer or equipment site?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which piece of the work can I complete under supervision by the end of my first quarter?"
+    ],
+    "crossTrackNote": "Keep separate records for what you can prove and the conditions you need.",
+    "offlinePrintHint": "Bring one question from each list to the interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a voice acceptance sheet",
+    "summary": "Choose one track. Read the incident and service records for a minute, write for three, and use the final minute to check your handoff. The records and acceptance limits are simulated. Paper is enough and the links explain where the document formats come from.",
+    "publicLinks": [
+      {
+        "label": "Microsoft Entra audit log overview",
+        "href": "https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-audit-logs"
+      },
+      {
+        "label": "Cisco IP SLA VoIP loss and jitter measurement background",
+        "href": "https://www.cisco.com/c/en/us/td/docs/routers/asr9000/software/24xx/system-monitoring/configuration/guide/b-system-monitoring-cg-asr9000-24xx/implementing-ip-service-level-agreements.html"
+      }
+    ],
+    "factSummary": "Case V-27, simulated. The branch uses a single local time zone. The two record sets cover the same service launch and their clocks use the same time. The reported call symptom has no confirmed cause.\n\nSecurity packet: E1 at 13:04 records an assignment to Voice Support for account U42. E2 lists the branch migration from 13:00 to 13:30 but no account-level approval. The incident lead classifies the event. The identity owner can approve a change and the identity administrator can execute it.\n\nService packet: S1 covers 13:00–13:30 and records packet loss 1.4% and jitter 18 ms. The signed acceptance sheet for that interval requires loss at or below 1.0% and jitter at or below 20 ms. The service owner accepts delivery, the change manager approves any network action, and the authorized operator executes it.",
+    "taskA": {
+      "title": "Write an evidence disposition request",
+      "instruction": "Record the case ID, E1 and E2, what they establish, what evidence you still need and who takes your recommendation. State whether the documents show why the voices broke up."
+    },
+    "taskB": {
+      "title": "Write a service acceptance note",
+      "instruction": "Record the case ID, compare both measured values with their limits, recommend an acceptance status, and specify the decision and execution owners and the type of follow-up evidence they need."
+    },
+    "rubricTitle": "Score your handoff for the selected lane",
+    "rubricPassRule": "Check both Common items and both items for your chosen track.",
+    "rubricItems": [
+      "Common: Name V-27 and keep incident cause open.",
+      "Common: Give a missing fact or follow-up record with its responsible owner.",
+      "Track A: Cite the time and role from E1 and the scope of E2.",
+      "Track A: Distinguish the incident lead, identity owner and identity administrator.",
+      "Track B: Compare the loss and jitter values, limits, and units.",
+      "Track B: State the acceptance decision and separate service, change and operator responsibilities."
+    ],
+    "sampleAnswerA": "V-27 security note. E1 shows U42 was assigned to Voice Support at 13:04. E2 places the migration in the 13:00 to 13:30 window, but it gives no account-level approval and no audio cause. Ask the identity owner for the approval record and send the two sources to the incident lead for disposition. If a correction is warranted, the identity owner approves the change and the authorized identity administrator executes it. Keep the voice symptom separate.",
+    "sampleAnswerB": "V-27 service note for 13:00 to 13:30. S1 reports 1.4% loss against a maximum of 1.0%, so loss fails. Jitter is 18 ms against a maximum of 20 ms, so it passes. Ask the service owner to hold acceptance and provide the next comparable measurement window. The cause of the audio issue remains open. The change manager approves any network change and the authorized operator executes it. Acceptance needs a report showing both limits met.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "thirtyDayPlugin": {
+    "badge": "Portfolio practice",
+    "title": "Produce an investigation packet or a service acceptance packet",
+    "summary": "Work with synthetic data and public standards. Each weekly output has a different reader and a way to tell whether it is ready.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Digital case preparation",
+        "badge": "Evidence",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Using NIST incident guidance, draft an intake form for records from two owners. Add ID, time source, asset scope, and who can check each row. Test it against six invented events and identify a record the form should leave unverified."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use Microsoft Entra audit log descriptions to make a comparison sheet for two synthetic identities and three directory events. Distinguish actor and object, and show which column proves an event happened and which approval evidence lives in a separate record."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a brief for a manager who can classify an event. Include one fact that changes the recommendation, one that does not, and the decision you want. A reader should know by the second sentence what you need them to do."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Ask a peer to edit your packet with a new approved change record. Keep the original chronology, append the new source, and note when and why the disposition changed. A peer should be able to replay both versions."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Voice service engineering records",
+        "badge": "Acceptance",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the Cisco service performance measurement overview to write a service glossary that distinguishes loss, delay and delay variation. Add the measurement direction and units to each entry. Have someone apply it to three synthetic report rows."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Sketch a hypothetical two-branch voice service at the service and circuit level. Annotate provider responsibilities and put acceptance measurements on the edge they describe. Add a legend so your reviewer can identify where an example observation belongs."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write an acceptance report using three synthetic intervals, including an interval whose missing data prevents comparison. Each row should show which threshold applies, the decision, and what would make the next review usable."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Draw up a handoff packet with a change request, result sheet and signoff columns. Ask another person to act as service owner for a paper review and capture any item they cannot decide with the evidence attached."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use the tool that answers your current question, or read the individual role profile.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest exploration",
+        "meta": "60 questions",
+        "tone": "accent",
+        "title": "Holland Career Interest Test",
+        "description": "Compare interests in system evidence and communications engineering.",
+        "purposeHint": "Use when exploring a direction.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work-style exploration",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Check how support coverage or planned network work fits your week.",
+        "purposeHint": "Use when deciding whether the schedule fits.",
+        "ctaLabel": "Explore work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare careers",
+        "meta": "Two careers",
+        "tone": "roleA",
+        "title": "Career Comparison",
+        "description": "Compare a different role such as network support.",
+        "purposeHint": "Use when you have two more titles in your search.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview preparation",
+        "meta": "Worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Record separate questions about case disposition and circuit acceptance.",
+        "purposeHint": "Use before the interview.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the two occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Information Security Analyst",
+        "href": "/en/career/jobs/information-security-analysts"
+      },
+      {
+        "label": "Telecommunications Engineering Specialist",
+        "href": "/en/career/jobs/telecommunications-engineering-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "is-telecom-engineering-really-different-from-a-security-analyst-job",
+      "question": "Is telecom engineering really different from a security analyst job?",
+      "answer": "For telecom engineering, look for service specifications, design reviews, commissioning or performance evidence. For security analysis, look for a case, assessment record or finding supported by original digital evidence. A network operations center may create tickets for both teams. See which team owes the customer a measured service result and which answers the separate question about the account or control."
+    },
+    {
+      "id": "how-do-i-compare-two-offers-without-confusing-pay-and-reimbursement",
+      "question": "How do I compare two offers without confusing pay and reimbursement?",
+      "answer": "Start with base pay and guaranteed coverage terms for a security team, and base pay and written maintenance or standby terms for a telecom team. Expense reimbursements stay separate. Then compare the next grade's real work: evidence dispositions in security, accountable design or service acceptance in telecom. Avoid a role limited to forwarding alerts or copying a carrier status page if your goal is to develop judgment over those artifacts. Hold city and grade constant. Add contractual differentials, record discretionary awards separately, and compare hours, benefit cost, travel, and unreimbursed expense. The offer states which amounts are fixed."
+    },
+    {
+      "id": "can-network-support-move-me-toward-either-role",
+      "question": "Can network support move me toward either role?",
+      "answer": "A network support role can help with both paths when you get to explain why a ticket was routed and how a service claim was tested. For security analysis, add a short sample that ties a recorded access change to the right record owner. For telecom engineering, add a comparison of two service intervals and explain when an apparently better measurement still fails the acceptance rule. Pick a vacancy that offers access to the work under supervision and a published route to more responsibility."
+    },
+    {
+      "id": "do-telecommunications-engineering-specialists-need-a-pe",
+      "question": "Do telecommunications engineering specialists need a PE?",
+      "answer": "If the vacancy includes work that a state reserves for a licensed engineer, check that state's law and signoff rules. For an internal telecom or provider job, first identify the actual work and whether a specific exception applies. Texas's telephone-company exemption and California's communications provisions are examples with different scope, and title restrictions can still apply. CCNA is a vendor credential for technical knowledge. It cannot settle a question about statutory signing authority or replace an employer's qualification requirements."
+    },
+    {
+      "id": "what-can-ai-or-automation-handle-in-2026",
+      "question": "What can AI or automation handle in 2026?",
+      "answer": "A provisioned Microsoft Sentinel deployment can draft an incident summary from grouped alerts. Automated service reporting can present loss, delay and jitter alongside an agreed interval. Analysts still check the meaning of individual identity records, and the incident lead makes a disposition with that context. Telecom engineers still check whether the sample covers the required voice path and measurement conditions, and the service owner decides whether to accept. An incomplete interval stays incomplete when a tool generates a smooth summary."
+    },
+    {
+      "id": "does-a-telecommunications-role-require-regular-travel-or-night-work",
+      "question": "Does a telecommunications role require regular travel or night work?",
+      "answer": "A public oversight or enterprise analysis role may be organized around desk reviews. A migration or field implementation job may require visits and an approved maintenance window when customers are away. Ask which of the posted duties determine the schedule and who covers urgent issues across regions. An office-first engineering position can still have a release commitment, while a security monitoring role can have predictable shifts or an after-hours queue."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-pay",
+      "title": "Occupations and pay",
+      "links": [
+        {
+          "label": "O*NET Information Security Analysts",
+          "href": "https://www.onetonline.org/link/summary/15-1212.00"
+        },
+        {
+          "label": "O*NET Telecommunications Engineering Specialists",
+          "href": "https://www.onetonline.org/link/details/15-1241.01"
+        },
+        {
+          "label": "O*NET national wages: Telecommunications Engineering Specialists",
+          "href": "https://www.onetonline.org/link/localwages/15-1241.01"
+        },
+        {
+          "label": "BLS Information Security Analysts overview",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm"
+        },
+        {
+          "label": "BLS Computer Network Architects overview",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/computer-network-architects.htm"
+        },
+        {
+          "label": "May 2025 OEWS Information Security Analysts",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=150000&measure=01&occupation=151212&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Computer Network Architects",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=150000&measure=01&occupation=151241&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "service-and-security-records",
+      "title": "Service and security records",
+      "links": [
+        {
+          "label": "Microsoft Entra audit log overview",
+          "href": "https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-audit-logs"
+        },
+        {
+          "label": "Cisco IP SLA VoIP loss and jitter measurement background",
+          "href": "https://www.cisco.com/c/en/us/td/docs/routers/asr9000/software/24xx/system-monitoring/configuration/guide/b-system-monitoring-cg-asr9000-24xx/implementing-ip-service-level-agreements.html"
+        },
+        {
+          "label": "FCC 2024 Communications Marketplace Report, measurement context",
+          "href": "https://docs.fcc.gov/public/attachments/FCC-24-136A1_Rcd.pdf#page=44"
+        },
+        {
+          "label": "NIST SP 800-61 Revision 3",
+          "href": "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+        },
+        {
+          "label": "Microsoft Sentinel incident investigation",
+          "href": "https://learn.microsoft.com/en-us/azure/sentinel/incident-investigation"
+        },
+        {
+          "label": "Sentinel Security Copilot incident summaries",
+          "href": "https://learn.microsoft.com/en-us/azure/sentinel/sentinel-security-copilot-incident-summary"
+        },
+        {
+          "label": "California enterprise voice engineer duty statement",
+          "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=17901967&name=DSTelecomEngineer.pdf"
+        },
+        {
+          "label": "California telecommunications network performance duty statement",
+          "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=28188536&name=SeniorTelecommunicationsEngineer.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "credentials-engineering-scope-and-costs",
+      "title": "Credentials, engineering scope and costs",
+      "links": [
+        {
+          "label": "CompTIA Security+ credential guide",
+          "href": "https://comptiacdn.azureedge.net/webcontent/docs/default-source/public-documents/security-701-certification-guide_oct-final-%281%29.pdf"
+        },
+        {
+          "label": "Cisco CCNA training and exam scope",
+          "href": "https://www.cisco.com/site/us/en/learn/training-certifications/training/courses/ccna.html"
+        },
+        {
+          "label": "NCEES licensure framework",
+          "href": "https://ncees.org/licensure/"
+        },
+        {
+          "label": "Texas engineering board telecom opinion EAOR 53",
+          "href": "https://pels.texas.gov/nm/EAOR53_final.pdf"
+        },
+        {
+          "label": "2026 California Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act_unannotated.pdf#page=19"
+        },
+        {
+          "label": "Texas Engineering Practice Act",
+          "href": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1001.htm"
+        },
+        {
+          "label": "Federal Student Aid net cost",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        },
+        {
+          "label": "U.S. Department of Labor overtime",
+          "href": "https://www.dol.gov/agencies/whd/overtime"
+        }
+      ]
+    }
+  ]
+}

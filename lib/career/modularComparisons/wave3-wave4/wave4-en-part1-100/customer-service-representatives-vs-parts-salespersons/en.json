@@ -1,0 +1,580 @@
+{
+  "pairId": "customer-service-representatives-vs-parts-salespersons",
+  "locale": "en",
+  "title": "Customer Service Representatives vs. Parts Salespersons: Resolve the Case or Find the Right Component?",
+  "shortTitle": "Customer Service Representatives vs. Parts Salespersons",
+  "description": "Compare US customer service and parts sales work, pay, training and decisions.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A customer asks about a replacement component for a 2021 Transit Connect but the engine and specific vehicle remain unverified. A customer service representative might clarify the request, record the missing information and propose a referral to a parts specialist. A parts salesperson might identify the vehicle and component, consult a current parts catalog and check availability before discussing a sale. Neither role can promise that a part fits or is in stock from a historical catalog or a year and model alone.\n\nCustomer service representatives work across industries, handling inquiries, documenting interactions and resolving or referring problems. Parts salespersons gather product information, identify parts, check or order inventory and process sales. Both speak with customers and may use records, phones and a computer. The difference is the core decision: a general service role focuses on the customer's issue and the next authorized owner; a parts role adds product identification, catalog and inventory work. Some customer service positions support a parts business, so compare the actual duties rather than the employer's industry alone.\n\nO*NET associates customer service representatives with Holland CES and parts salespersons with Holland RCE. These occupational interest patterns are prompts for exploring activities, not hiring criteria or proof of competence. A person may enjoy the social side of both positions while preferring either a wider variety of service cases or detailed product matching and stock work.",
+    "roleA": {
+      "badgeTitle": "Customer service representative",
+      "riasecLabel": "Holland CES",
+      "aliases": "Customer service agent, client services representative",
+      "keywords": "Cases, inquiries, handoffs"
+    },
+    "roleB": {
+      "badgeTitle": "Parts salesperson",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Parts counter salesperson, parts specialist",
+      "keywords": "Catalogs, components, stock"
+    },
+    "interviewBoundaryTitle": "Who resolves and who matches parts?",
+    "interviewBoundaryQuestions": [
+      "Who owns the service case?",
+      "Who checks catalog and inventory?"
+    ],
+    "riasecBoundaryNote": "Interest patterns describe occupational activities, not ability or repair authority."
+  },
+  "topology": {
+    "title": "One inquiry, two work paths",
+    "summary": "Service handoff and product identification use distinct checks.",
+    "ariaLabel": "Service and parts paths",
+    "leftZoneTitle": "Service",
+    "leftSteps": [
+      {
+        "title": "Listen",
+        "detail": "Clarify the request."
+      },
+      {
+        "title": "Record",
+        "detail": "Document known and unknown facts."
+      },
+      {
+        "title": "Refer",
+        "detail": "Propose a paper specialist handoff."
+      }
+    ],
+    "centerZoneTitle": "Shared record",
+    "upperBridge": {
+      "title": "Known",
+      "line1": "The simulated inquiry reports a 2021 Ford Transit Connect.",
+      "line2": "Its actual engine and requested component are unknown."
+    },
+    "lowerBridge": {
+      "title": "Unknown",
+      "line1": "VIN, fit and stock are unknown.",
+      "line2": "No real lookup is authorized."
+    },
+    "rightZoneTitle": "Parts",
+    "rightSteps": [
+      {
+        "title": "Identify",
+        "detail": "Identify the vehicle on paper."
+      },
+      {
+        "title": "Catalog",
+        "detail": "Propose an authorized compatibility check."
+      },
+      {
+        "title": "Stock",
+        "detail": "Separate inventory verification."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "Parts businesses can employ both roles; check the individual assignment.",
+    "roleAColumn": "Customer service representative",
+    "roleBColumn": "Parts salesperson",
+    "expandButtonLabel": "Show 3 more rows: Work cost, Preparation, Boundary",
+    "collapseButtonLabel": "Hide 3 rows: Work cost, Preparation, Boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Purpose",
+        "roleA": "Resolve or refer a customer issue.",
+        "roleB": "Identify, locate and sell or order parts.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Output",
+        "roleA": "Service response, case note or referral.",
+        "roleB": "Part inquiry, catalog result, stock check or transaction.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Customer request, current policy and authorized records.",
+        "roleB": "Vehicle or equipment details, component identifier and current catalog.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "CRM such as Salesforce, telephone and knowledge base.",
+        "roleB": "Parts catalog, inventory system, point-of-sale terminal and labels.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Customers, supervisors and service teams.",
+        "roleB": "Customers, parts teams, suppliers and technicians.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Contact queues, difficult calls and response measures.",
+        "roleB": "Stock handling, technical questions and sales expectations.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "Product, systems and escalation training.",
+        "roleB": "Product knowledge, catalog and stock training.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A referral does not promise component compatibility.",
+        "roleB": "Vehicle identification alone does not prove fit or stock.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A parts inquiry and a historical catalog",
+    "summary": "NHTSA's VIN Decoder page explains that a vehicle identification number has 17 characters and encodes vehicle information. Its public decoder helps identify information about a vehicle. It is not a replacement-parts catalog or proof that a component fits, is available or should be installed. A real worker must use the current information and procedures authorized by the employer.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "Ford’s 2021 Transit Connect 2.5L owner’s manual lists oil filter FL-910S and air filter element FA-1910. A simulated inquiry names the model but leaves the actual engine and requested component unknown. VIN, current catalog, stock and price are unverified. The manual is a source for reading practice, not proof of fit or current availability; no lookup, order or repair is authorized.",
+    "triggerCaveat": "Vehicle identity, component fit and inventory are unverified.",
+    "rows": [
+      {
+        "stage": "Service",
+        "roleLabel": "Customer service representative",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated inquiry names a 2021 Transit Connect; engine and component remain unknown.",
+        "openGaps": "Engine and component are not supplied.",
+        "actionAndApproval": "Propose a paper referral without promising fit."
+      },
+      {
+        "stage": "Parts",
+        "roleLabel": "Parts salesperson",
+        "tone": "roleB",
+        "verifiedFacts": "The Ford 2.5L manual lists FL-910S for the oil filter and FA-1910 for the air filter element.",
+        "openGaps": "The actual vehicle, current catalog and stock are unknown.",
+        "actionAndApproval": "Outline identification, catalog and stock checks on paper."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Separate identification and fit",
+    "recoveryAcceptanceCriteria": "Both tracks identify unknowns and authorize no real activity.",
+    "defenseLayerNote": "NHTSA vehicle decoding does not itself establish compatibility or inventory."
+  },
+  "payAndCerts": {
+    "title": "Pay and preparation",
+    "summary": "Compare employee wages and actual offer terms.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $31,750, $36,870, $44,770, $51,780 and $63,590 for customer service representatives. For parts salespersons the corresponding values were $28,240, $33,110, $38,630, $49,850 and $62,890. The national medians differ by $6,140, but the distributions overlap; a percentile is not a guaranteed starting wage or an experience level.\n\nOEWS describes employee wages and excludes self-employed workers, employer benefits and premium pay such as overtime and shift differentials. BLS notes that wages can include sales commissions and bonuses for meeting production targets, so do not add an assumed commission to the occupational median. Compare a written offer's guaranteed base rate and hours, separately documented commission rules, paid training, benefits and actual expenses. For a simulated example, $20 per hour for 30 guaranteed hours over 48 weeks produces $28,800 before taxes. A second offer of $18 per hour for 40 hours over 48 weeks produces $34,560 before taxes, before any unguaranteed commission. These are arithmetic examples, not market rates or predictions.\n\nTraining and early cash flow matter as well. Employers differ in product, catalog and service training. Compare net course costs, equipment, borrowing and the first paid work date. If route A has five years of $30,000 paid work with no tuition or loan, its simulated five-year cash is $150,000 before taxes. If route B has one unpaid training year, $10,000 net tuition funded by $4,000 cash and a $6,000 zero-interest loan, followed by four years at $36,000 with $1,500 principal repaid each year, its simulated five-year cash is $144,000 − $4,000 − $6,000 = $134,000. The borrowed tuition is counted through repayment, not deducted twice. The $16,000 difference depends entirely on the invented assumptions; actual hours, interest and costs differ.",
+    "certs": [
+      {
+        "name": "Customer service preparation",
+        "officialScope": "Product, systems and escalation training vary by employer.",
+        "workplaceBoundary": "A title does not authorize a refund or repair.",
+        "verificationTips": "Ask about paid training and duties.",
+        "officialLinks": [
+          {
+            "label": "O*NET customer service",
+            "href": "https://www.onetonline.org/link/details/43-4051.00"
+          }
+        ]
+      },
+      {
+        "name": "Parts salesperson preparation",
+        "officialScope": "Employers provide differing product, catalog and stock training.",
+        "workplaceBoundary": "A vehicle identifier alone does not establish fit.",
+        "verificationTips": "Ask who checks compatibility and handles uncertain cases.",
+        "officialLinks": [
+          {
+            "label": "O*NET parts salespersons",
+            "href": "https://www.onetonline.org/link/details/41-2022.00"
+          }
+        ]
+      },
+      {
+        "name": "California and New York repair businesses",
+        "officialScope": "California's Bureau of Automotive Repair says an automotive repair dealer license is required to diagnose, service or repair vehicles for compensation, with stated exceptions for particular businesses and activities. Its page also states that a BAR license is not required to work as a general automotive repair mechanic. Determine whether the actual business performs covered work; do not assume every parts retailer is exempt or every parts salesperson needs a repair-dealer license. New York's DMV regulations, Part 82 section 82.3, describe registration for motor vehicle repair shops and list exclusions, including an employee performing repair solely by reason of employment. This is a business-scope example, not a blanket parts-sales license. Check the actual repair, diagnostic or sales activity and current state rules with the agency. No diagnosis, repair or sale is part of the exercise below.",
+        "workplaceBoundary": "Repair-business registration is not a blanket sales occupation license.",
+        "verificationTips": "Check the actual activity and entity with the agency.",
+        "officialLinks": [
+          {
+            "label": "California BAR licensing",
+            "href": "https://www.bar.ca.gov/apply"
+          },
+          {
+            "label": "New York Part 82",
+            "href": "https://dmv.ny.gov/forms/cr82.pdf#page=8"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the role",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Service",
+        "question": "Who resolves an exception?"
+      },
+      {
+        "label": "Parts",
+        "question": "Who checks fit and stock?"
+      },
+      {
+        "label": "Pay",
+        "question": "Which hours and commissions are guaranteed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore service and parts work",
+    "summary": "Build distinct paper artifacts using public sources and invented data.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Customer service representative",
+        "badge": "Service",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET customer service tasks (https://www.onetonline.org/link/details/43-4051.00). Map three tasks to an input, output and authority limit in nine cells using invented cases."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the same public task list to draft a simulated return inquiry case note with five fields: issue, source, action, owner and follow-up. Mark one policy detail unknown; do not promise a refund. Public source: https://www.onetonline.org/link/details/43-4051.00"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read O*NET customer service tasks (https://www.onetonline.org/link/details/43-4051.00). Create a simulated delayed-delivery handoff with five labeled fields: customer concern, verified source, unresolved issue, receiving team and follow-up owner. Add a two-sentence customer update without promising a delivery date; do not contact anyone."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California BAR's license page (https://www.bar.ca.gov/apply). Draft three employer questions about service duties, the responsible repair business and escalation. Identify that the cited requirement concerns covered repair activity, not every service role."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Parts salesperson",
+        "badge": "Parts",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET parts salesperson tasks (https://www.onetonline.org/link/details/41-2022.00). Map three tasks to an input, output and uncertainty in nine cells using a simulated item."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read O*NET parts salesperson tasks (https://www.onetonline.org/link/details/41-2022.00). Draft an invented two-line quote worksheet: two sample units at $6 and one at $9, calculate $21 before tax, note one unknown shipping cost and a supervisor review field. Prices and parts are simulated; no catalog lookup, sale or order is authorized."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use O*NET's parts task page to create an invented three-item stock note: item label, quantity field, one unknown and a question for the stock supervisor for each. Do not enter an actual inventory system or order products. Public source: https://www.onetonline.org/link/details/41-2022.00"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read New York DMV Part 82 section 82.3 (https://dmv.ny.gov/forms/cr82.pdf#page=8). Draw a responsibility map distinguishing a parts sale from a hypothetical registered repair business and an employee; list two questions requiring agency or employer verification. Do not diagnose or register a business."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the working week",
+    "summary": "A representative may receive a question about an order, incorrect charge, return or product policy. They clarify the issue, check information they are authorized to access and explain the next step. An adjustment may be within the worker's authority or may need a supervisor. A good record separates what the customer reported, what the representative verified, what remains unknown and who will follow up. A quick answer that omits an important condition can create a second case.\n\nAt a parts company, a representative might handle an order status or return request without selecting a component. If the customer asks whether a part fits, the representative can record the question and refer it to a trained parts worker under the employer's process. A case-management system or knowledge base helps preserve the handoff; it does not turn an unverified year and make into a compatibility decision. Ask whether the role includes product lookup, sales authority or only general customer support.\n\nO*NET lists CRM software such as Salesforce among service tools. An employer may use a different system. In any system, permission matters: staff should collect and access only information allowed by their role and use current product or service policies. Ask how difficult cases are escalated, whether training is paid and how the team balances speed with accuracy.\n\nParts salespersons can use descriptions, part numbers and catalogs to determine customer needs, locate products, check stock, order parts and process transactions. O*NET also describes explaining product information and examining items. Actual responsibilities depend on the counter, warehouse, wholesale operation or employer. A salesperson may support automotive, appliance or other equipment parts; the vehicle example below is one context, not the entire occupation.\n\nFor an automotive request, identifying a vehicle and matching a specific component are related but separate steps. The National Highway Traffic Safety Administration explains that a VIN is a 17-character identifier encoding information about a vehicle and provides a public decoder. A decoded vehicle description alone does not establish that a particular part fits, is in stock or is suitable for a repair. A trained worker needs the relevant current parts catalog, component details and employer process; some decisions require a technician or other qualified person.\n\nA parts salesperson may communicate price, availability and return conditions after checking the relevant system. If the catalog information or customer description is incomplete, the proper output may be a question or referral rather than a confident sale. The role can involve moving between a counter, shelves and computer, as well as receiving and stocking items. Ask how product training, inventory errors, returns and escalations are handled and what information the worker is allowed to request.\n\nCustomer service work may use phones, chat, a CRM, knowledge articles and case notes. Parts work may use a product catalog, inventory system, point-of-sale terminal, labels and stock shelves. The two workflows can meet: a service agent may pass a documented question to the parts counter and then follow up. The system of record should make it clear which facts were verified and which are waiting for another person.\n\nService work can involve repeated contacts, monitored queues and difficult conversations. Parts work can add sales targets, stock handling, standing and technical product questions. Both require attention when a customer is frustrated or a policy is unclear. Work schedules vary by employer; retail or service jobs may include evenings or weekends. Ask about guaranteed hours, breaks, coaching, safe lifting, sales expectations and who can approve a return or exchange.\n\nA title is not a repair credential. Parts staff may describe products or refer customers under their training, but a compatibility question, safety-critical installation or diagnosis should not be treated as solved by a generic sales script. The actual repair business and qualified staff have their own responsibilities. The exercise here is a paper inquiry and authorizes no vehicle work.\n\nFor customer service, ask which issues workers can resolve and which must be referred. What systems and sources are used? How are returns, quality and response times evaluated, and is training paid? If the company sells parts, ask whether this specific job is expected to check a catalog or provide product advice.\n\nFor parts sales, ask which product lines the job covers, who teaches catalog and inventory systems, and what information is needed before a compatibility discussion. Who handles uncertain fit, returns or a safety-related question? Are stock work and lifting part of the shift? Ask how sales goals, commission and guaranteed hours are documented.\n\nFor either role, ask whether new employees can progress from repetitive tasks to supervised core deliverables. A service worker might prepare a reviewed case handoff; a parts worker might learn to reconcile a supervised catalog and inventory inquiry. Ask who reviews the work, what training is paid and how responsibility changes. None of these opportunities is guaranteed by a job title.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Case handling",
+        "summary": "Clarify an issue and owner.",
+        "interviewQuestions": [
+          "Who resolves an exception?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Part identification",
+        "summary": "Separate identification from fit.",
+        "interviewQuestions": [
+          "Who reviews uncertain matches?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Recordkeeping",
+        "summary": "Document the source and next step.",
+        "interviewQuestions": [
+          "Which system records a case?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Stock",
+        "summary": "Check catalog and inventory separately.",
+        "interviewQuestions": [
+          "Who reconciles stock errors?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Queues",
+        "summary": "Ask about coaching and breaks.",
+        "interviewQuestions": [
+          "How are cases assigned?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Stock handling",
+        "summary": "Ask about lifting and counter work.",
+        "interviewQuestions": [
+          "What are the physical tasks?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask about paid systems training.",
+        "interviewQuestions": [
+          "Who handles escalation?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Sales terms",
+        "summary": "Ask about hours and commission.",
+        "interviewQuestions": [
+          "What pay is guaranteed?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who verifies the information and approves an action?"
+    ],
+    "crossTrackNote": "A paper handoff does not authorize an actual lookup or sale.",
+    "offlinePrintHint": "Bring these questions to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a parts-inquiry handoff",
+    "summary": "Choose one track; allow five minutes.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "Ford 2021 Transit Connect owner’s manual: 2.5L parts",
+        "href": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Content?ProcUid=G1609245&Uid=G1609244&buildtype=web&countryCode=USA&div=f&languageCode=en&moidRef=G1517147&userMarket=USA&vFilteringEnabled=True&variantid=7828",
+        "note": "Motorcraft Parts – 2.5L: compare oil and air filter entries."
+      },
+      {
+        "label": "NHTSA VIN Decoder",
+        "href": "https://www.nhtsa.gov/vin-decoder",
+        "note": "Vehicle identification, not fit or stock."
+      },
+      {
+        "label": "Customer service tasks",
+        "href": "https://www.onetonline.org/link/details/43-4051.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Parts salesperson tasks",
+        "href": "https://www.onetonline.org/link/details/41-2022.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "Ford’s 2021 Transit Connect 2.5L manual lists oil filter FL-910S and air filter element FA-1910. A simulated customer names the model but not the actual engine or requested component. VIN, trim, current catalog, price and stock are unknown. The manual does not prove fit or stock for a particular vehicle. Morgan Lee approves paper drafts; each writer corrects their own. No real VIN, lookup, contact, selection, order, sale, installation or repair is authorized.",
+    "taskA": {
+      "title": "Track A · Customer service",
+      "instruction": "Write Lee a customer-service handoff citing Ford, NHTSA and an O*NET task. Give two respectful sentences, including one clarifying question, and a separate paper referral question for a parts specialist. Identify the manual’s oil-filter number and two unknowns; do not promise fit or collect a real VIN."
+    },
+    "taskB": {
+      "title": "Track B · Parts salesperson",
+      "instruction": "Write Lee a parts handoff citing Ford, NHTSA and an O*NET task. Compare the two filter entries in Ford’s 2.5L table. Ask one vehicle and one component question; outline a current catalog and stock check without performing it. Do not promise fit or authorize a sale."
+    },
+    "rubricTitle": "Check",
+    "rubricHeading": "Review",
+    "rubricPassRule": "Meet common and chosen-track checks.",
+    "rubricItems": [
+      "Common: Address Lee, cite Ford, NHTSA and the role task, identify FL-910S as the 2.5L manual’s oil-filter entry, name two unknowns, and do not claim fit or stock.",
+      "Common: Lee approves paper drafts; each author corrects their own. No real VIN, lookup, contact, selection, order, sale, installation or repair is authorized.",
+      "Track A: Give two respectful sentences with a clarification and a separate paper referral question; promise no fit.",
+      "Track B: Identify oil filter FL-910S and air filter FA-1910 in Ford’s 2.5L table; ask distinct vehicle and component questions and separate identification from current catalog and stock checks."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Lee, Ford’s 2.5L manual lists FL-910S for the oil filter. NHTSA describes a VIN as vehicle-identification information, and O*NET lists responding to customer inquiries. “Thank you for your question. Which component are you seeking?” On paper, what details does a parts specialist need? The actual engine and stock are unknown; the historical table proves neither fit nor availability. You approve my draft and I correct it. No real VIN, lookup, contact, selection, order, sale, installation or repair is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Lee, Ford’s 2.5L manual lists oil filter FL-910S and air filter element FA-1910. NHTSA describes VIN identification; O*NET lists checking parts catalogs. Which engine is in the actual vehicle, and which component is requested? Engine and stock remain unknown. A specialist would identify the vehicle, consult the current authorized catalog for fit and separately check stock; the manual alone does not establish either. You approve my paper draft and I correct it. No real VIN, lookup, contact, selection, order, sale, installation or repair is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Customer Service Representatives",
+        "href": "/en/career/jobs/customer-service-representatives"
+      },
+      {
+        "label": "Parts Salespersons",
+        "href": "/en/career/jobs/parts-salespersons"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "How should I compare the pay structure of these careers?",
+      "answer": "May 2025 employee medians were $44,770 for customer service representatives and $38,630 for parts salespersons, a $6,140 difference that is not an offer. First, separate guaranteed hourly or salary pay from possible commissions, bonuses, benefits and overtime premiums; BLS includes commissions and certain bonuses in OEWS wages but excludes premium pay and employer benefits. Second, ask whether case complexity, catalog expertise or stock responsibility affects a grade or bonus, and request written criteria without assuming a raise. Third, compare same-market, similar-level offers using guaranteed hours, paid training, costs and only documented variable pay. Fourth, ask whether a new service worker can prepare a reviewed complex handoff and a parts worker can practice supervised catalog and stock reconciliation, with paid training and feedback. None guarantees promotion."
+    },
+    {
+      "id": "2",
+      "question": "Is the 10th percentile an entry wage?",
+      "answer": "No. Percentiles describe employee wage distributions, not a starting salary scale. Ask for the initial base rate, paid training and guaranteed hours; do not add an assumed commission to the published median."
+    },
+    {
+      "id": "3",
+      "question": "How do employer and schedule affect pay?",
+      "answer": "Retail, wholesale and service employers can offer different hours, base rates and variable compensation. Compare actual local offers and written commission terms; overtime and shift premiums and employer benefits are outside the OEWS wage measure."
+    },
+    {
+      "id": "4",
+      "question": "How can I compare five-year cash flow?",
+      "answer": "In the simulated example above, five years at $30,000 with no tuition yields $150,000 before taxes; one unpaid year, $4,000 own tuition cash, $6,000 zero-interest loan repayment and four $36,000 wage years leave $134,000. The $16,000 difference depends on invented assumptions. Do not count borrowed tuition twice; add actual interest and vary hours, costs and start dates for your offers."
+    },
+    {
+      "id": "5",
+      "question": "What can AI do in these careers in 2026?",
+      "answer": "Salesforce documents Einstein Service Replies for Email: a representative selects a recommended knowledge article and the tool drafts a reply for human review, editing and sending when enabled by the employer. This is one workflow, not proof of universal use. A person must check the policy and permissions; a generated reply or VIN decoding does not establish component fit or stock."
+    },
+    {
+      "id": "6",
+      "question": "Do parts salespersons need a repair license?",
+      "answer": "The cited California and New York rules concern covered repair-business activities and contain specific exceptions. They do not establish a blanket personal license for every parts salesperson. Verify actual business activities and duties with the relevant authority."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "Customer service tasks",
+          "href": "https://www.onetonline.org/link/details/43-4051.00"
+        },
+        {
+          "label": "Parts salesperson tasks",
+          "href": "https://www.onetonline.org/link/details/41-2022.00"
+        },
+        {
+          "label": "Customer service wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4051.00"
+        },
+        {
+          "label": "Parts salesperson wages",
+          "href": "https://www.onetonline.org/link/localwages/41-2022.00"
+        },
+        {
+          "label": "BLS retail sales workers",
+          "href": "https://www.bls.gov/ooh/sales/retail-sales-workers.htm"
+        },
+        {
+          "label": "Salesforce service replies",
+          "href": "https://help.salesforce.com/s/articleView?id=reply_recs_service_replies_email_intro.htm&language=en_US&type=5"
+        },
+        {
+          "label": "Ford 2021 Transit Connect 2.5L owner manual parts",
+          "href": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Content?ProcUid=G1609245&Uid=G1609244&buildtype=web&countryCode=USA&div=f&languageCode=en&moidRef=G1517147&userMarket=USA&vFilteringEnabled=True&variantid=7828"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Vehicle and state sources",
+      "links": [
+        {
+          "label": "NHTSA VIN Decoder",
+          "href": "https://www.nhtsa.gov/vin-decoder"
+        },
+        {
+          "label": "California BAR licensing",
+          "href": "https://www.bar.ca.gov/apply"
+        },
+        {
+          "label": "New York Part 82",
+          "href": "https://dmv.ny.gov/forms/cr82.pdf#page=8"
+        }
+      ]
+    }
+  ]
+}

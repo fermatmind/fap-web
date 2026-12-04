@@ -1,0 +1,605 @@
+{
+  "pairId": "medical-scientists-except-epidemiologists-vs-microbiologists",
+  "locale": "zh-TW",
+  "title": "生醫研究人員 vs 微生物研究人員：你要回答健康問題，還是釐清微生物資料的來源差異？",
+  "shortTitle": "生醫研究人員 vs 微生物研究人員",
+  "description": "比較臺灣生醫研究人員和微生物研究人員的研究問題、證據、資料來源、聘任、薪資及公開資料紙面試做。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "兩份公開表都叫「水質紀錄」，一份以地點數計，一份以紀錄筆數計。生醫研究人員先問哪份能支持原本的健康問題，微生物研究人員先問地點、時間和來源是否能比較。兩個角色可以在同一團隊，但研究的中心不同。喜歡定義健康結果、評估證據能否轉到特定對象，先看生醫研究。喜歡追資料的採集範圍、環境分類及跨來源差異，先找微生物、食品或環境方向的研究職。",
+    "roleA": {
+      "badgeTitle": "生醫研究人員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "生醫研究助理、轉譯研究、生技研發、計畫研究人員",
+      "keywords": "研究計畫、IRB、健康結局、資料字典"
+    },
+    "roleB": {
+      "badgeTitle": "微生物研究人員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "微生物研究員、環境微生物研究、食品微生物資料、研究助理",
+      "keywords": "環境後設資料、批次、非臨床資料、參考版本"
+    },
+    "interviewBoundaryTitle": "同樣是研究員，先請雇主指出結論的使用者",
+    "interviewBoundaryQuestions": [
+      "這個計畫的健康問題、研究對象及主要成果分別是什麼？",
+      "資料跨地點或期間時，誰定可比性規則？我交表還是主責解釋？"
+    ],
+    "riasecBoundaryNote": "何倫碼依本站興趣向量前三項排列，適合拿來探索工作活動。資格、受聘與可獨立承擔的工作另按規定及實際分工確認。"
+  },
+  "topology": {
+    "title": "先問研究可以回答什麼，再看資料源能配到哪裡",
+    "summary": "生醫端確認研究對象、健康結果及審查範圍。微生物端釐清環境資料的統計單位和時間。兩份交付互相補充，仍各自保留不能外推的理由。",
+    "ariaLabel": "生醫研究人員與微生物研究人員的分工",
+    "leftZoneTitle": "生醫研究人員",
+    "leftSteps": [
+      {
+        "title": "確認健康問題",
+        "detail": "研究對象、結果定義、計畫用途"
+      },
+      {
+        "title": "核證據是否相符",
+        "detail": "列資料缺項與倫理適用性"
+      },
+      {
+        "title": "交限制與研究建議",
+        "detail": "說目前能回答到哪裡"
+      }
+    ],
+    "centerZoneTitle": "交接",
+    "upperBridge": {
+      "title": "共享公開資料索引",
+      "line1": "版本和查詢日期",
+      "line2": "只用可公開的欄位"
+    },
+    "lowerBridge": {
+      "title": "各自記下限制",
+      "line1": "健康結果尚缺",
+      "line2": "環境分母和日期不同"
+    },
+    "rightZoneTitle": "微生物研究人員",
+    "rightSteps": [
+      {
+        "title": "辨兩份資料的單位",
+        "detail": "地點、日期、彙整層級"
+      },
+      {
+        "title": "留可比與不可比的欄",
+        "detail": "註來源、批次和現有版本"
+      },
+      {
+        "title": "交資料釋讀",
+        "detail": "能支持的範圍和補證需求"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "用八個差異判斷想走哪種研究",
+    "summary": "研究題目可能重疊，但研究問題、資料與責任的焦點各異。投遞時分辨是預備資料、主責研究還是管跨部門合作。",
+    "roleAColumn": "生醫研究人員",
+    "roleBColumn": "微生物研究人員",
+    "expandButtonLabel": "展開三列",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "id": "row-0",
+        "dimension": "每天交什麼",
+        "roleA": "定研究問題和可觀察的健康結果，留資料字典、來源說明、研究簡報與限制。研究結果未到能外推時，整理哪些替代解釋要留。",
+        "roleB": "用可查的來源、資料字典、批次標記及統計單位，交一份可說明場域或範圍的摘要。從公開資料要先分是單次紀錄、地點還是期間統計。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-1",
+        "dimension": "轉譯與環境研究",
+        "roleA": "醫院或生醫團隊要把可研究的健康問題和照護中的概念分開。人體資料依許可使用，公開環境結果可作背景，不能光靠它說人的結果。",
+        "roleB": "環境領域要查地點及時間，非臨床資料不直接成為診斷。跨資料庫時即使欄名相同，來源不同也可能造成統計單位不一致。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "生技與食品範圍",
+        "roleA": "產業生醫工作可讀公開文獻、整理驗證證據及跟里程碑。職缺若有醫材或品質合作，查自己的交付是摘要、研究計畫或制度材料。",
+        "roleB": "食品相關研究可讀主管機關公告的品類、範圍及定義，研究報告和主管機關合規判定分開使用。企業品質工作的職缺又可能重文件流程。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "典型雇主與週期",
+        "roleA": "大學、中央研究院、國家衛生研究院、醫院計畫及生技公司各有任用。研究時程牽到經費和資料準備，計畫初、後期的產出不同。",
+        "roleB": "研究機構、環境資料單位、食品與相關生技部門可按工作需求聘用。跨季或跨地點比較可能延長時間，用全案里程碑衡量。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "批准與公開",
+        "roleA": "主持人負責預定題目和資料治理，涉及人體研究時查看是否需倫理審查及研究對象同意。助理可寫材料，但須確定資料輸出權限。",
+        "roleB": "研究人員提出資料來源、適用範圍和納入規則，由團隊按治理及契約確認。涉及合規聲明或對外報告有各自權責。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "一線工具",
+        "roleA": "IRB 及研究計畫、文獻索引、資料字典及 R 產出的分析紀錄。先找研究對象及結果定義，再看用了哪個版本。",
+        "roleB": "環境開放資料欄位、參考資料版本、時間及批次、分類對照及 R。先找同一比較單位，再核來源和篩選記錄。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-6",
+        "dimension": "從哪裡進入",
+        "roleA": "研究助理可從資料或文獻工作進入；博士後和獨立研究職可能另看研究紀錄、學位與計畫責任。先查雇主實際文件與聘期。",
+        "roleB": "公開徵才可見學士或碩士研究助理；專案研究或產業研發的學位、專長和獨立性按工作查。作品交研究來源卡及可比性說明。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "可能要反覆改研究問題並追不同專業的回覆，成果週期拉長；沒有可用資料時仍要交一份有用的限制說明。",
+        "roleB": "可能花很長時間核時間、欄位、來源和分類，重複核查不一定有可發表的新結果。若偏計畫聘用，查續聘與工作地點。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "一張環境表能不能用來回答健康問題？",
+    "summary": "情境模擬：跨研究團隊收到兩份公開統計，表名接近，統計單位及年份不同。兩邊先交可用範圍，而不是急著湊成一個百分比。",
+    "triggerLabel": "重新比對兩份彙整的定義：",
+    "triggerBody": "甲表看地點，乙表看紀錄筆數。兩份都沒有個別健康欄或可連結鍵；也不含任何未公開資料。",
+    "triggerCaveat": "以下全部是公開欄位參照和虛擬數字，用來展示研究分工。沒有環境採集、臨床建議或微生物作業。",
+    "rows": [
+      {
+        "stage": "核健康結果缺什麼",
+        "roleLabel": "生醫研究人員",
+        "tone": "roleA",
+        "verifiedFacts": "甲乙都是環境彙整，沒有健康結局或人員資料。",
+        "openGaps": "缺可回答研究問題的證據來源及使用條件。",
+        "actionAndApproval": "生醫研究端列為背景或要求更適用證據，交主持人核定。"
+      },
+      {
+        "stage": "核資料可合併嗎",
+        "roleLabel": "微生物研究人員",
+        "tone": "roleB",
+        "verifiedFacts": "兩份期間及統計單位可從公開後設資料查。",
+        "openGaps": "沒有共通鍵或重疊明細，未能對齊同一比率。",
+        "actionAndApproval": "微生物端分開寫各表分母和期間，交資料負責人核後續補件。"
+      },
+      {
+        "stage": "兩份摘要各留決定",
+        "roleLabel": "計畫主持人與資料負責人",
+        "tone": "roleA",
+        "verifiedFacts": "兩組已有來源表和待核需求。",
+        "openGaps": "哪些可採作後續研究仍待依條件確認。",
+        "actionAndApproval": "主持人決定健康問題的證據範圍，資料負責人確認比較表的版本與核可狀態。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "可驗收的研究摘要寫了什麼？",
+    "recoveryAcceptanceCriteria": "有研究問題、來源及日期、各自分母、缺健康資料或適用鍵的狀態。若要補資料，記可以詢問的窗口而不是自行取用。日後能重做各自比率。",
+    "defenseLayerNote": "環境比較有自己的單位，健康結論要另外找到對象與結果的證據。"
+  },
+  "payAndCerts": {
+    "title": "同屬研究職，怎麼比報酬和門檻？",
+    "summary": "兩個固定職業在公開薪資表沒有同名獨立列。對照研究型態與任用，別靠廣組猜差額。",
+    "salaryHeading": "一套生命科學廣組只能看一次",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3「生命科學及生物科技專業人員（含生態環境）」114 年 7 月平均經常性薪資新臺幣 62,095 元，113 年全年在職者平均薪資所得 85.5 萬元。表 15 研究發展服務業同組為 67,705 元、93.6 萬，表 18 醫療保健業同組為 55,658 元、73.0 萬。相同幣別、時點與全時受僱口徑，各行業只供廣組背景。兩份工作不能各套一個職稱值，沒有兩套職業數也不能算差額；大專校院等不在調查教育範圍。\n\n學研聘任先看本薪、學位級別、契約月數與續聘；業界研發可有固定職務津貼、專案與績效。生醫職看計畫決策、文獻與資料主責；微生物職看資料跨場域、分類及品質責任。受聘職級、專長是否給獎金按書面。\n\n同城同年資先算固定月給乘保障月數，再列空窗、外出協作、年度獎金及符合條件才會給的款。不同聘用機構的進修支持、資料環境和成果署名另記，不直接折成固定薪。",
+    "certs": [
+      {
+        "name": "人體研究審查與授權",
+        "officialScope": "符合人體研究法定範圍的研究計畫依規定查審查、同意及例外。",
+        "workplaceBoundary": "研究倫理訓練是計畫和機構要求，無相應臨床執業權。",
+        "verificationTips": "確認計畫主持人、受聘內容、資料用途及正式審查窗口。",
+        "officialLinks": [
+          {
+            "label": "人體研究法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020176"
+          },
+          {
+            "label": "衛福部資料科學中心申請資格與文件",
+            "href": "https://dep.mohw.gov.tw/DOS/cp-5146-59303-113.html"
+          }
+        ]
+      },
+      {
+        "name": "微生物研究學歷與食品公開規範",
+        "officialScope": "研究助理的學位及專長依中研院等用人機構職缺；食品衛生標準規範適用品類，並非個人研究證照。",
+        "workplaceBoundary": "讀懂規範支撐文件品質，不能代主管機關判定或跨到醫事執業。",
+        "verificationTips": "查學位、研究材料權限及雇主可認可的公開作品。",
+        "officialLinks": [
+          {
+            "label": "中研院生物多樣性研究中心公開徵才",
+            "href": "https://biodiv.sinica.edu.tw/joinus-20260605103147"
+          },
+          {
+            "label": "食品中微生物衛生標準",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=L0040142"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "比兩份聘用前先核工作深度",
+    "interviewChecklistQuestions": [
+      {
+        "label": "定研究問題",
+        "question": "能參與定義健康結果，還是只幫忙整理引用？"
+      },
+      {
+        "label": "資料來源",
+        "question": "可負責版本、分母、跨地點比較或僅做輸入？"
+      },
+      {
+        "label": "聘期",
+        "question": "契約何時到，成果口頭確認與有薪展延有何條件？"
+      },
+      {
+        "label": "成果",
+        "question": "資料字典、清理記錄及摘要由誰確認，可否用匿名例做作品？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "偏好讀健康證據或辨環境資料？",
+    "summary": "不要把工具熟練和生活條件混在同一格。",
+    "skillsHeading": "技能｜你想做好哪種交付？",
+    "skillsOptions": [
+      {
+        "id": "skills-0",
+        "track": "roleA",
+        "label": "寫出清楚的健康問題",
+        "summary": "分對象、結果及可用證據。",
+        "interviewQuestions": [
+          "新人會讀研究計畫嗎？"
+        ]
+      },
+      {
+        "id": "skills-1",
+        "track": "roleA",
+        "label": "把結果與限制並列",
+        "summary": "發現缺欄知道只能說到哪裡。",
+        "interviewQuestions": [
+          "團隊如何審研究摘要？"
+        ]
+      },
+      {
+        "id": "skills-2",
+        "track": "roleB",
+        "label": "辨資料的統計單位",
+        "summary": "每筆、地點和期間各自記。",
+        "interviewQuestions": [
+          "會接跨來源資料嗎？"
+        ]
+      },
+      {
+        "id": "skills-3",
+        "track": "roleB",
+        "label": "保持來源可追",
+        "summary": "用一頁欄位讓另一人找回原件。",
+        "interviewQuestions": [
+          "誰核版本及可比條件？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜哪些安排做得久？",
+    "conditionsOptions": [
+      {
+        "id": "terms-0",
+        "track": "roleA",
+        "label": "面對不確定的成果",
+        "summary": "研究問題可能多次調整。",
+        "interviewQuestions": [
+          "里程碑由誰決定？"
+        ]
+      },
+      {
+        "id": "terms-1",
+        "track": "roleA",
+        "label": "願意跨團隊協作",
+        "summary": "資料治理和研究審查可能需要等。",
+        "interviewQuestions": [
+          "誰協調研究端與資料端？"
+        ]
+      },
+      {
+        "id": "terms-2",
+        "track": "roleB",
+        "label": "耐得住重看紀錄",
+        "summary": "來源缺一項時可能需要重核整批。",
+        "interviewQuestions": [
+          "資料回查的節奏如何？"
+        ]
+      },
+      {
+        "id": "terms-3",
+        "track": "roleB",
+        "label": "接受計畫聘期",
+        "summary": "跟臺灣院校或企業的制度比。",
+        "interviewQuestions": [
+          "續聘或轉長聘的時間怎麼查？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "這個計畫的健康問題、研究對象及主要成果分別是什麼？",
+      "資料跨地點或期間時，誰定可比性規則？我交表還是主責解釋？"
+    ],
+    "crossTrackNote": "有共同興趣時可用同一份公開資料各做一張問題卡和欄位卡，從自己更想解哪題決定投遞。",
+    "offlinePrintHint": "列印後在技能與條件各圈一項。去面試前，寫下希望誰用哪份紀錄回答。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜地點比例和紀錄比例不能直接合併",
+    "summary": "任選生醫問題或微生物資料一軌，寫四行。公開環境欄位與倫理法規只具參照用途。資料皆自訂，不涉及生物、個案或現場。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開原件：",
+    "publicLinks": [
+      {
+        "label": "環境部河川水質季監測資料欄位",
+        "href": "https://data.moenv.gov.tw/dataset/detail/WQX_P_12"
+      },
+      {
+        "label": "人體研究法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020176"
+      }
+    ],
+    "factSummaryHeading": "可離線重做的題面：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：甲是今年以地點計的十二處，其中六處紀錄完整。乙是去年以紀錄筆數計的二十筆，其中八筆完整。來源間沒有可連結鍵，也沒有個別健康欄。"
+      },
+      {
+        "text": "生醫卡：題目要問個人一個月的健康結果；主持人指定先核能否直接回答，再分別寫缺的結果欄、未知的使用範圍和用途狀態。"
+      },
+      {
+        "text": "微生物資料卡：兩表只做來源比較，甲與乙按各自分母算完整率。若要做合併數字，須補同年同單位的明細，由資料負責人核。"
+      }
+    ],
+    "rubricTitle": "展開核對條件及雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌。兩個共用點加上所選軌兩點，四點都能在便條找到才完成。",
+    "rubricItems": [
+      "共用：甲今年以地點，乙去年以紀錄筆數。",
+      "共用：沒有可連結鍵或個別健康欄。",
+      "A軌：不能直接回答個人一個月的健康結果，指出缺資料。",
+      "A軌：交主持人確認證據及用途，先標背景。",
+      "B軌：甲六比十二五成，乙八比二十為四成。",
+      "B軌：兩率分列，須同年同單位明細與資料負責人核。"
+    ],
+    "taskA": {
+      "title": "A軌｜寫研究問題便條",
+      "instruction": "列兩表期間及單位，寫缺哪些欄、目前用途及下一位責任人。"
+    },
+    "sampleAnswerALabel": "A軌樣答：",
+    "sampleAnswerA": "甲是今年按地點，乙是去年按筆，兩表都無可連結鍵與個別健康欄。目前不能回答個人一個月的健康結果，只能當環境背景。要補能核對個別結果及時間的證據，並詢問使用範圍。交計畫主持人先核，未確認前維持背景用途。",
+    "taskB": {
+      "title": "B軌｜寫可比性便條",
+      "instruction": "列兩表條件及缺口，重算完整率，寫可否合併及誰核補件。"
+    },
+    "sampleAnswerBLabel": "B軌樣答：",
+    "sampleAnswerB": "甲今年六處除以十二處是五成，乙去年八筆除二十筆是四成。甲按地點、乙按筆，無可連結鍵或個別健康欄，不能合併或解釋為變化。完整率分開留，請資料負責人先核是否可補同年、同統計單位的明細。補件前按原口徑分列。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週作品｜健康問題設計與環境資料可用性",
+    "summary": "以下為公開資料、制度和模擬文書。每週有來源、負責人與可核結果；不讀未公開資料。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "生醫研究人員",
+        "badge": "生醫研究人員",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交一頁健康問題卡。以中研院公開徵才和研究範圍辨誰提問、誰保有資料及誰看結果。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交一份人體研究的適用性索引。核研究計畫、審查、同意三個欄，例外寫待主管機關確認。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交公衛資料使用清單。從衛福部資料申請頁選用途、單位與可輸出的欄位注意，再寫不存在的許可。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交一頁假結果釋讀。從公開統計選背景例，另標缺個別對象及健康結果，因此何處不可外推。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "微生物研究人員",
+        "badge": "微生物研究人員",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交環境後設資料卡。讀環境部公開目錄，選兩張表，各寫單位、日期與來源。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交適用食品類別筆記。用食藥署公告看分類及版本，列兩個不同類別並說不能直接互用。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交範圍與版本清單。設定兩份假資料，一份改時間、一份改單位，記錄各自需要補的公開欄位。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交可複核比較摘要。用 R 文件的缺失處理概念或紙上表格，整理簡單假數據的分母與未知，請同學重算。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "把比較變成一個下一步",
+    "summary": "用一項工具把職務偏好變成面試可查的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫職業興趣測試 60 題",
+        "tone": "accent",
+        "title": "先整理想多做的活動",
+        "description": "區別探索健康與探索環境資料的活動偏好。",
+        "purposeHint": "還在探索時使用",
+        "ctaLabel": "開始興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對工作方式與條件",
+        "description": "核可承受的長期研究、跨團隊等待和責任。",
+        "purposeHint": "有方向但還想理解日常時使用",
+        "ctaLabel": "開始職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "兩個候選",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換一組職業來比",
+        "description": "改比食品品質和微生物研究，或轉譯與統計。",
+        "purposeHint": "已有另一組選擇時使用",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試提醒",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "記下想核的證據",
+        "description": "寫一個關於材料來源及報告權責的問題。",
+        "purposeHint": "準備面試或轉職時使用",
+        "ctaLabel": "打開探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "生醫研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/medical-scientists-except-epidemiologists"
+      },
+      {
+        "label": "微生物研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/microbiologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "兩個職業會用不同的工具嗎？",
+      "answer": "R、試算表或文獻工具都可能用。差異在交付：生醫要解釋健康問題，微生物研究著重來源、分類與場域資料可比性。"
+    },
+    {
+      "id": "qualification",
+      "question": "微生物學位可做生醫研究嗎？",
+      "answer": "按計畫的研究領域和能力條件。可用來源管理和資料分析當證據，另補健康研究問題、審查範圍及適用學歷。"
+    },
+    {
+      "id": "authority",
+      "question": "環境資料能直接說明人的健康結果嗎？",
+      "answer": "先看是否有合適對象、期間、結果及可用連結。公開環境彙整能描述環境背景，不能自行用來判斷個別健康。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "兩種研究職要怎麼比薪酬？",
+      "answer": "會分本薪、保證聘期、職務津貼及獎金，固浮依聘書。問定級採研究問題、資料治理、主責比較或列入哪種資格。只有轉錄或清表的職缺要核能否擴到核心。以同城同級折算全年保障、專案空窗、額外工時及績效，分辨僱用型態。"
+    },
+    {
+      "id": "workday",
+      "question": "讀到博士一定有獨立研究職嗎？",
+      "answer": "博士是部分職缺的入口。聘任還看研究成果、契合哪個問題、是否能取得計畫或帶協作。直接查目標職位文件，先分博士後與研究職。"
+    },
+    {
+      "id": "transition",
+      "question": "最安全的試做是什麼？",
+      "answer": "優先拿公開統計和模擬欄位。生醫寫何種健康問題仍無法回答；微生物寫來源、時段、單位與可比性，不接觸任何材料。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年工具或 AI 能幫什麼？",
+      "answer": "R 可按定義彙整、整理缺失及保留可重算結果。生成工具能起草摘錄，來源是否相同、分母能否合併、研究用途及可解釋的範圍由權責人回原件核。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "臺灣正式職類與行業統計",
+      "links": [
+        {
+          "label": "勞動部詳細表 3｜正式報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部詳細表 15｜正式報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=142"
+        },
+        {
+          "label": "勞動部詳細表 18｜正式報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=165"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "title": "生醫與微生物用人及人體研究",
+      "links": [
+        {
+          "label": "人體研究法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020176"
+        },
+        {
+          "label": "中研院生物醫學科學研究所用人樣本",
+          "href": "https://www.sinica.edu.tw/tw/recruitment_content/53/12010"
+        },
+        {
+          "label": "中研院生物多樣性研究中心公開徵才",
+          "href": "https://biodiv.sinica.edu.tw/joinus-20260605103147"
+        },
+        {
+          "label": "衛福部資料科學中心申請資格與文件",
+          "href": "https://dep.mohw.gov.tw/DOS/cp-5146-59303-113.html"
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "title": "臺灣公開食品與環境資料",
+      "links": [
+        {
+          "label": "食品中微生物衛生標準",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=L0040142"
+        },
+        {
+          "label": "環境部河川水質季監測資料欄位",
+          "href": "https://data.moenv.gov.tw/dataset/detail/WQX_P_12"
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "title": "統計原廠說明",
+      "links": [
+        {
+          "label": "R 原廠手冊",
+          "href": "https://cran.r-project.org/doc/manuals/r-release/R-intro.html"
+        },
+        {
+          "label": "Microsoft Power Query 原廠文件",
+          "href": "https://learn.microsoft.com/zh-tw/power-query/power-query-what-is-power-query"
+        }
+      ]
+    }
+  ]
+}

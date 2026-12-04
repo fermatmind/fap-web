@@ -1,0 +1,604 @@
+{
+  "pairId": "information-security-engineers-vs-security-management-specialists",
+  "locale": "en",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "title": "Information Security Engineers vs. Security Management Specialists: Who Owns Contractor Access?",
+  "description": "Compare digital control design with physical security program work, including the records, approval authority, credentials, U.S. pay and a five-minute exercise.",
+  "hero": {
+    "directAnswer": "A contractor finishes their last shift on Friday. On Monday, someone has to show that the contractor's access to an internal application was reviewed and that their visitor credentials were accounted for. An information security engineer designs and verifies the digital control the organization uses for cases like this. A security management specialist evaluates how the workplace issues and reconciles physical credentials, then proposes corrections the site can carry out. The first role builds a repeatable system control. The second makes a site procedure hold up across shifts, buildings, or vendors. Both can lead to responsibility for evidence and budgets, but they create different proof of completion.",
+    "roleA": {
+      "badgeTitle": "Information Security Engineer",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Information Security Engineer, Security Engineer",
+      "keywords": "Configuration baseline, access governance, change control"
+    },
+    "roleB": {
+      "badgeTitle": "Security Management Specialist",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Physical Security Specialist, Security Management Consultant",
+      "keywords": "Visitor register, site risk, corrective actions"
+    },
+    "interviewBoundaryTitle": "Ask who owns the preventive control",
+    "interviewBoundaryQuestions": [
+      "Would I write the digital baseline and submit acceptance evidence, or would I mostly maintain an existing control under someone else's design?",
+      "Would I write the site findings, attend approval discussions, and return to confirm the correction?"
+    ],
+    "riasecBoundaryNote": "The Holland labels report interests. Use supervised work and employer-specific requirements to assess preparation and eligibility."
+  },
+  "topology": {
+    "title": "Two control reviews for the same contractor program",
+    "summary": "Both teams need a reliable definition of what ends access and a named decision owner. The engineer defines how to verify the application control. The specialist checks whether the site can execute a consistent credential procedure.",
+    "ariaLabel": "Three stages of digital control design and three stages of physical security program review",
+    "leftZoneTitle": "Digital control",
+    "leftSteps": [
+      {
+        "title": "Specify the baseline",
+        "detail": "Name the scoped application, business owner, review interval and destination for evidence. NIST security-focused configuration management, or SecCM, supplies a public reference for baseline and change records."
+      },
+      {
+        "title": "Write acceptance evidence",
+        "detail": "Compare the agreed baseline with an inventory and access review results. Flag permission categories for which the owner or review evidence is absent."
+      },
+      {
+        "title": "Review an approved revision",
+        "detail": "Present the scoped difference to the system owner or change control board. The authorized operator applies any approved change and returns evidence for the engineer to evaluate."
+      }
+    ],
+    "centerZoneTitle": "Contractor lifecycle",
+    "upperBridge": {
+      "title": "What the engineer hands over",
+      "line1": "Control objective and affected scope",
+      "line2": "Evidence expected after an authorized change"
+    },
+    "lowerBridge": {
+      "title": "What the specialist hands over",
+      "line1": "Control gap and responsible desk or vendor",
+      "line2": "Observable conditions for accepting a correction"
+    },
+    "rightZoneTitle": "Facility procedure",
+    "rightSteps": [
+      {
+        "title": "Read policy against practice",
+        "detail": "Compare the visitor register, sponsor roster and return record against the required procedure. Ask what happens when a contractor leaves outside a staffed desk's hours."
+      },
+      {
+        "title": "Prepare a corrective action",
+        "detail": "Separate a missed filing step from an outstanding credential. Describe a workable change and the evidence a site manager can use to judge it."
+      },
+      {
+        "title": "Check the procedure held up",
+        "detail": "Review the next agreed reconciliation with the site lead. Keep the issue open when the assigned desk or vendor still cannot produce the evidence needed."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What changes as you take on more responsibility",
+    "summary": "Compare the two outputs, their approval path, and the practical cost of doing the work in a real organization.",
+    "roleAColumn": "Information Security Engineer",
+    "roleBColumn": "Security Management Specialist",
+    "expandButtonLabel": "Show work environment, entry route, and progression",
+    "collapseButtonLabel": "Hide work environment, entry route, and progression",
+    "rows": [
+      {
+        "id": "primary-output",
+        "dimension": "Primary output",
+        "roleA": "A versioned control design, baseline or change packet someone can verify. It covers which assets or identities are in scope, what authority is required, and how the owner will know whether the authorized revision met its objective.",
+        "roleB": "A site security assessment or a corrective-action package. It identifies a program gap, a responsible person, promised evidence, and the point at which a facility leader can accept the correction.",
+        "defaultVisible": true
+      },
+      {
+        "id": "frontline-tools-and-materials",
+        "dimension": "Frontline tools and materials",
+        "roleA": "A configuration baseline, control inventory, ticketing data, owner attestations, and an access review report. Microsoft Entra ID Governance is one example of a platform that supports access reviews for groups and applications.",
+        "roleB": "A visitor register, access credential record, incident procedure, vendor work order, and site inspection worksheet. The register helps establish what staff recorded, while the procedure defines what evidence ought to exist.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers-and-work-cycles",
+        "dimension": "Employers and work cycles",
+        "roleA": "Examples include internal identity, endpoint, and platform teams in large organizations. A California state public health posting included designing and tuning data loss prevention policies. Other duties may focus on control design for a new service or scheduled review of an existing fleet.",
+        "roleB": "Federal facilities show the organized assessment and risk-acceptance model. Private campuses and offices may need similar coordination for sites and subcontractors. Projects can involve a new facility, renewal of a service agreement, or follow-up on findings from previous reviews.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority-and-signoff",
+        "dimension": "Authority and signoff",
+        "roleA": "The engineer may recommend a control or produce the change record, and in some jobs is also the authorized implementer. Compare the posting with the defined local decision chain. Design responsibility by itself does not assign authority to accept additional business risk.",
+        "roleB": "The specialist may verify a process or put forward options for a corrective action. A site owner or approving official decides which option to fund or accept. A vendor can carry out assigned work without becoming the program decision owner.",
+        "defaultVisible": true
+      },
+      {
+        "id": "what-counts-as-done",
+        "dimension": "What counts as done",
+        "roleA": "The stated evidence shows the approved control objective was met, including what remained deliberately out of scope. If an exception still lacks a decision, it stays visible. A written approval alone does not prove that a control changed or works as intended.",
+        "roleB": "The site owner can identify which finding is closed and what observed or recorded result supports closure. A new policy becomes useful when the staff who run the desk or manage the vendor can follow it and show the result.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-environment",
+        "dimension": "Work environment",
+        "roleA": "Expect periods of focused documentation followed by review with identity owners, application teams or operators. A controlled implementation can make after-hours availability relevant. Ask how much of the job involves being on call or attending a change window you do not control.",
+        "roleB": "The work can take you through several occupied buildings and into conversations about staffing, budget and scheduling. Find out who travels and whether overdue actions remain your responsibility when another department must fix them.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry-route",
+        "dimension": "Entry route",
+        "roleA": "Systems support, identity operations, endpoint administration or security analysis can develop relevant evidence. Demonstrate that you can map an approved requirement to a control, document a remaining gap, and hand it over for review.",
+        "roleB": "Facilities, corporate protection or regulated security services can provide site experience. A strong example shows what a procedure required, what a walk-through or record review found, and how the actual responsible team verified a correction.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Progression",
+        "roleA": "Clarify when the engineer is expected to own design across several platforms, evaluate exceptions, or create a reusable standard. Progress is easier to demonstrate when responsibilities and change reviews leave an auditable record.",
+        "roleB": "Compare owning a single site with auditing across sites, setting vendor acceptance criteria, or recommending how a portfolio addresses an unresolved risk. Ask which decisions each grade can sign and which continue to a manager.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The contractor's work ended and two access records are incomplete",
+    "summary": "An invented joint closeout review shows why a technical control and a site process need separate evidence before a shared ticket closes.",
+    "triggerLabel": "Starting point: ",
+    "triggerBody": "A maintenance contractor's assignment ends at the end of the month. The change packet requires the application owner's access review, and reception must reconcile the temporary credentials. The project sponsor asks for a single closeout date.",
+    "triggerCaveat": "Keep the same project reference on both records. Neither an unreviewed application entry nor a visitor register gap establishes that a person used access.",
+    "rows": [
+      {
+        "stage": "Review the control baseline",
+        "roleLabel": "Information Security Engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The baseline requires a decision for each contractor assignment from the application owner. The supplied report includes one blank decision field.",
+        "openGaps": "The blank field leaves approval status open. The owner still has to resolve whether the field was missed or its evidence lives in another record.",
+        "actionAndApproval": "Document the gap and request a recorded decision from the application owner. Submit any baseline change to the system owner. An authorized platform operator can then carry out approved work and return the verification."
+      },
+      {
+        "stage": "Review site reconciliation",
+        "roleLabel": "Security Management Specialist",
+        "tone": "roleB",
+        "verifiedFacts": "The reception procedure expects a retained return entry or a documented exception for each temporary credential. One row has neither.",
+        "openGaps": "The desk lead needs to confirm whether the record is incomplete or custody is still unresolved.",
+        "actionAndApproval": "Ask reception for the source sheet, produce a corrective-action recommendation and submit it to the site manager. Designated facilities staff carry out any approved change and document the next review."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close the two findings on evidence",
+    "recoveryAcceptanceCriteria": "The system owner expects a complete access decision record within the stated scope. The site manager expects a reconciled register or a documented approved exception. If one outcome arrives before the other, record each status with its date and assign the remaining work. Check that the revised procedure or control was verified by the party named in the approval.",
+    "defenseLayerNote": "The two records use different acceptance rules. A completed application review gives no evidence of physical credential custody, and a reconciled badge register gives no evidence of a digital permission review."
+  },
+  "payAndCerts": {
+    "title": "What the two labor categories can tell you",
+    "summary": "Both national wages come from group rows. Use them to understand the market context, then budget from the responsibilities and compensation an employer actually offers.",
+    "salaryHeading": "Two residual categories, two different job offers",
+    "salaryBody": "The upper quartile for the broad business-operations group is close to the median for the broad computer-occupations group. Neither distribution measures the corresponding fixed title by itself. In May 2025 U.S. BLS OEWS annual dollars, Computer Occupations, All Other (15-1299), the residual group that includes Information Security Engineers (15-1299.05), recorded $55,940, $79,370, $116,580, $157,500 and $188,470 at the 10th, 25th, 50th, 75th and 90th percentiles. Business Operations Specialists, All Other (13-1199), the residual group that includes Security Management Specialists (13-1199.07), recorded $47,880, $62,640, $83,050, $114,010 and $150,010. The U.S. period and annual units match. Subtracting the medians would describe residual groups, not a difference between these jobs. OEWS covers straight-time gross wages for surveyed employees and excludes overtime premiums and employer benefits.\n\nAn engineering offer can combine base salary with written provisions for change windows, on-call responsibility and discretionary compensation. A field-facing program offer may specify base and incentive pay, and separately account for mileage or lodging expenses. A public position may fit a grade system even when a private role with a similar name uses a different structure. Compare the approved duties behind the pay: owning a control across services may count differently from supporting a single platform, and accepting site risk differs from preparing a recommendation. Confirm any grade, premium or bonus term in writing.\n\nFor the first five years, compare a degree or credential route with starting in paid systems support, facilities or a related role. Calculate tuition after grants, books and fees, borrowing costs, future study costs and the months each route delays income. A lower-paid feeder job can supply valuable supervised work if it gives you a real control or site record to own. For same-city and same-level jobs, compare guaranteed annual compensation and hours first, then compare health and retirement contributions, likely scheduled travel and the costs you pay yourself. Keep any signing award or retention bonus outside the recurring baseline.",
+    "certs": [
+      {
+        "name": "ISC2 CISSP",
+        "officialScope": "ISC2 specifies experience across at least two domains and a possible one-year waiver under its published rules.",
+        "workplaceBoundary": "It can point to broad security knowledge and experience. Passing the exam without the required experience may lead to Associate of ISC2 status under issuer terms. A certification cannot authorize a specific change on a company's systems.",
+        "verificationTips": "Check recognition for your target job, eligibility and your actual work history against the issuer's rules.",
+        "officialLinks": [
+          {
+            "label": "ISC2 CISSP exam and experience requirements",
+            "href": "https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline"
+          }
+        ]
+      },
+      {
+        "name": "ASIS PSP",
+        "officialScope": "ASIS describes a certification in physical security assessment, design and implementation, with experience and employment criteria.",
+        "workplaceBoundary": "Site supervisors may recognize its relevance to assessment and acceptance. Regulated officer or contractor work has separate state rules.",
+        "verificationTips": "Compare documented work dates and responsibilities against current eligibility before spending on exam preparation.",
+        "officialLinks": [
+          {
+            "label": "ASIS Physical Security Professional",
+            "href": "https://www.asisonline.org/certification/physical-security-professional/"
+          }
+        ]
+      },
+      {
+        "name": "State guard and employer rules",
+        "officialScope": "California describes covered proprietary officer and employer registration. Texas distinguishes notice for covered internal security departments from third-party services that are licensed.",
+        "workplaceBoundary": "Planning and reviewing site safeguards involves a different duty list from performing regulated guard work or selling a licensed service. Verify the actual activity, employer and state.",
+        "verificationTips": "Ask whether a listed credential is a job preference, required individual registration, employer registration, or part of a contract.",
+        "officialLinks": [
+          {
+            "label": "Texas DPS rules for private businesses with internal security",
+            "href": "https://www.dps.texas.gov/section/private-security/private-business-internal-security-registration-requirement"
+          },
+          {
+            "label": "California BSIS proprietary employer registration",
+            "href": "https://bsis.ca.gov/forms_pubs/ppse_fact.shtml"
+          },
+          {
+            "label": "California BSIS proprietary officer registration",
+            "href": "https://www.bsis.ca.gov/forms_pubs/ppso_fact"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Make the offer terms concrete",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Technical ownership",
+        "question": "Which design or review would this grade own, and what separate change approval is required?"
+      },
+      {
+        "label": "Travel and follow-through",
+        "question": "What trips and hours does a new employee cover, and who handles a corrective action that remains open after a visit?"
+      },
+      {
+        "label": "Credential budget",
+        "question": "Do the written terms cover exam costs, travel, study hours or reimbursement repayment requirements?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare your evidence and available time",
+    "summary": "A strong plan needs both preparation and conditions you can work with. Compare one true work example and one practical constraint before drawing a conclusion.",
+    "skillsHeading": "Evidence of preparation",
+    "skillsOptions": [
+      {
+        "id": "trace-control-intent",
+        "track": "roleA",
+        "label": "Trace control intent",
+        "summary": "Explain how a baseline maps to an approved requirement and which report will demonstrate that the control is working.",
+        "interviewQuestions": [
+          "Can juniors see the evidence used after implementation and get feedback on their design?"
+        ]
+      },
+      {
+        "id": "write-an-accountable-finding",
+        "track": "roleB",
+        "label": "Write an accountable finding",
+        "summary": "Describe the issue, cite the procedure, and give a named owner and observable completion criterion.",
+        "interviewQuestions": [
+          "Will I help review acceptance evidence or mostly maintain the findings log?"
+        ]
+      },
+      {
+        "id": "understand-the-handoff",
+        "track": "roleB",
+        "label": "Understand the handoff",
+        "summary": "Follow who assigned a temporary credential, who reconciles it, and who decides whether a procedure can change.",
+        "interviewQuestions": [
+          "How does the program handle incomplete findings when a vendor rotates staff?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions worth checking",
+    "conditionsOptions": [
+      {
+        "id": "change-window",
+        "track": "roleA",
+        "label": "Change window",
+        "summary": "Consider how an evening authorization meeting or deployment window would affect another commitment.",
+        "interviewQuestions": [
+          "Which grades must attend change windows and how much notice do they receive?"
+        ]
+      },
+      {
+        "id": "time-on-site",
+        "track": "roleB",
+        "label": "Time on site",
+        "summary": "Check whether site walks, shift reviews or contractor meetings limit where you can live or work.",
+        "interviewQuestions": [
+          "How many of the sites actually need travel or early access in the first quarter?"
+        ]
+      },
+      {
+        "id": "responsibility-without-control",
+        "track": "roleB",
+        "label": "Responsibility without control",
+        "summary": "Consider whether you can track a correction for weeks when another team owns implementation.",
+        "interviewQuestions": [
+          "Who resolves a correction that crosses several departments and has no single budget?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can I review a sanitized example of the approval record my team uses?"
+    ],
+    "crossTrackNote": "Track skills and conditions on separate lines so a credential cannot obscure an offer term you need to verify.",
+    "offlinePrintHint": "Record one item from each column before the interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes to review a contractor closeout",
+    "summary": "Choose one paper track. Use a minute to read the case, three minutes to draft a short handoff, and the last minute to score your work. The source links describe real approaches to recordkeeping. All dates, records and approval roles below are simulated.",
+    "publicLinks": [
+      {
+        "label": "NIST SP 800-128, security-focused configuration management",
+        "href": "https://csrc.nist.gov/pubs/sp/800/128/upd1/final"
+      },
+      {
+        "label": "ISC Risk Management Process, July 2024",
+        "href": "https://www.cisa.gov/sites/default/files/2025-07/The_Risk_Management_Process_2024_Edition.pdf"
+      }
+    ],
+    "factSummary": "Closeout C-62, simulated. The employer is reviewing four contractor assignments at 16:30 on May 12. Every digital assignment needs a recorded application-owner decision. Every issued temporary credential needs a recorded return or a site-manager-approved exception. Keep the separate denominators even though the totals happen to match.\n\nDigital sheet D1 shows three recorded owner decisions for four assignments and one unresolved decision for record R4. D2 is the approved baseline requiring the review. The application owner decides the entitlement question, the system owner approves any baseline change, and a designated platform operator applies approved work.\n\nFacility sheet F1 shows four temporary credentials issued, three with returns and one record B4 without a return. F2 has no approved exception for B4. Reception can check the custody evidence. The site manager approves a procedure change, and designated facilities staff carry it out.",
+    "taskA": {
+      "title": "Submit an engineering decision request",
+      "instruction": "Name the case, state the evidence by ID, calculate records with decisions over records in scope, and name the open item, decision owner and execution boundary."
+    },
+    "taskB": {
+      "title": "Submit a site finding",
+      "instruction": "Name the case and prove how many issues are resolved over credentials issued. Identify the missing return or exception and who checks it. Give one acceptance condition and name approval and execution roles."
+    },
+    "rubricTitle": "Read your note like an approver",
+    "rubricPassRule": "Check both Common items and both items for the track you chose.",
+    "rubricItems": [
+      "Common: Name C-62 and keep the two denominators separate.",
+      "Common: Identify the exact missing evidence and its verification owner.",
+      "Track A: Cite D1 and D2 and report decisions over assignments.",
+      "Track A: Separate application-owner decision, system-owner approval and operator execution.",
+      "Track B: Cite F1 and F2, report completed records over issued credentials and state an acceptance condition.",
+      "Track B: Name the site manager and designated facilities staff."
+    ],
+    "sampleAnswerA": "C-62 digital review. D1 shows three decisions out of four contractor assignments. D2 says all four need application-owner decisions. R4 remains open, so ask the application owner for the missing entitlement decision and retain it in the review packet. That completion count covers digital decisions only. If the finding requires a baseline revision, the system owner approves the change and the designated platform operator carries it out. Accept the review when the record accounts for all four assignments.",
+    "sampleAnswerB": "C-62 facility review. F1 shows three returned credentials out of four issued. F2 shows no approved exception for B4, so ask reception to confirm its custody record. That count covers facility credentials only. Accept reconciliation when B4 has a documented return or a site-manager-approved exception. Send any procedure recommendation to the site manager for approval. Designated facilities staff perform the approved correction and supply the confirmation to the site manager.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "thirtyDayPlugin": {
+    "badge": "Portfolio practice",
+    "title": "Build a control packet or a site review packet",
+    "summary": "Use synthetic evidence and public guidance. These outputs let an interviewer see how you organize a record before and after a decision.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Digital control design",
+        "badge": "Engineering",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Using NIST SP 800-128, design an inventory card for a hypothetical application that records scope, baseline revision, owner and authorization conditions. Verify that another reader can compare two revisions without asking which is approved."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Using the Microsoft Entra access review overview, draft a one-page requirements note for a synthetic contractor program. Include decision owner, what counts as a recorded decision, and how the exercise handles missing evidence."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write an acceptance plan with two legitimate use cases and one paper exception case. For each, name the source that would document the expected outcome and who reviews it. Use invented records only."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a decision brief for a mock change control board. Include the business impact, unresolved ambiguity and evidence to review after an approved revision. Ask a peer to list any decision you assigned to the wrong role."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Physical security programs",
+        "badge": "Facility governance",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the public ISC guide to prepare a site assessment outline for an invented office. Specify activities, staff roles and points where the manager needs a documented decision."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a one-page reception procedure with a temporary credential handoff and an exception record. Give an invented example of who supplies return confirmation during a shift transition."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build a vendor follow-up sheet with three simulated findings, a due date and evidence for each item's acceptance. Mark a finding where the vendor proves completion but the owner has still to accept it."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a handoff report for the site manager with a dated closeout, an open item and a proposed improvement. Include who owns the next action and how someone else will know it was completed."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use the tool that answers your current question, or read the individual role profile.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest exploration",
+        "meta": "60 questions",
+        "tone": "accent",
+        "title": "Holland Career Interest Test",
+        "description": "Consider whether digital control design or facility coordination holds your interest.",
+        "purposeHint": "Use while you are choosing a direction.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work-style exploration",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Check the appeal of change windows and site reviews against your work preferences.",
+        "purposeHint": "Use to examine conditions.",
+        "ctaLabel": "Explore work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare careers",
+        "meta": "Two careers",
+        "tone": "roleA",
+        "title": "Career Comparison",
+        "description": "Compare another engineering or facilities occupation on your shortlist.",
+        "purposeHint": "Use when two alternatives are in view.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview preparation",
+        "meta": "Worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Write down who would approve your work and how they would judge it.",
+        "purposeHint": "Use to make an interview plan.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the two occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Information Security Engineer",
+        "href": "/en/career/jobs/information-security-engineers"
+      },
+      {
+        "label": "Security Management Specialist",
+        "href": "/en/career/jobs/security-management-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "can-a-security-management-specialist-manage-cybersecurity-engineers",
+      "question": "Can a security management specialist manage cybersecurity engineers?",
+      "answer": "A security management specialist in this comparison works on physical security programs. Some organizations may put both disciplines under one leadership structure. To identify the vacancy, ask whether it delivers a facility assessment, a technical control design, or supervision of staff in both fields. Reporting lines alone do not establish authority to approve either kind of change."
+    },
+    {
+      "id": "how-should-i-compare-compensation-across-the-two-security-teams",
+      "question": "How should I compare compensation across the two security teams?",
+      "answer": "Start with written base and guaranteed coverage terms for engineering, and base and guaranteed site-duty terms for facility work. Keep expense reimbursements and discretionary incentives separate. Look at what drives promotion in the target grade: control scope, maintenance responsibility and design review, or site coverage, vendor work and corrective-action ownership. If the vacancy mainly tracks forms or forwards reviews, confirm when you can write and defend an actual work product. Compare in the same city and grade, then add guaranteed pay, expected hours, benefits, travel obligations and any signed repayment terms."
+    },
+    {
+      "id": "what-background-would-let-me-change-tracks",
+      "question": "What background would let me change tracks?",
+      "answer": "An identity operations employee can bring examples of access governance and approved configuration changes into engineering. A facilities employee can bring examples of site procedure review, records and vendor acceptance into security management. To cross lanes, keep the transferable evidence handling and build a work sample around the new object you will own. Ask when the first role allows supervised review of a real artifact."
+    },
+    {
+      "id": "does-the-job-title-tell-me-which-license-or-credential-i-need",
+      "question": "Does the job title tell me which license or credential I need?",
+      "answer": "For the technical duties described here, begin with the actual hiring and approved platform access rules. A physical security vacancy with guard duties or contract services requires a separate state and activity check. Texas and California distinguish specific employer and worker categories. CISSP and PSP show different kinds of experience and knowledge, and the employer still defines who can approve an individual change."
+    },
+    {
+      "id": "what-can-tools-do-for-these-programs-in-2026",
+      "question": "What can tools do for these programs in 2026?",
+      "answer": "Microsoft Entra ID Governance offers review recommendations in supported settings when enabled. A badge system can export recorded events for a handoff or reconciliation. The system or facility owner still checks whether the record covers the right assignment, whether an exception is justified, and who can approve it. A recommendation based on tool data may help someone find a row to review. It cannot supply undocumented sponsorship or explain why a recorded physical credential is missing."
+    },
+    {
+      "id": "is-engineering-less-people-facing-than-facility-security-management",
+      "question": "Is engineering less people-facing than facility security management?",
+      "answer": "Engineering can involve long periods of document and control review. It also requires negotiating scope and maintenance with platform owners, especially when a control affects several applications. A site specialist may spend less time with technical inventories and more time with reception, facilities, procurement or a vendor. Look at the named owners in an example approval flow and ask which meetings, site visits and ongoing commitments reach the grade you are applying for."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-pay",
+      "title": "Occupations and pay",
+      "links": [
+        {
+          "label": "O*NET Information Security Engineers",
+          "href": "https://www.onetonline.org/link/summary/15-1299.05"
+        },
+        {
+          "label": "O*NET Security Management Specialists",
+          "href": "https://www.onetonline.org/link/summary/13-1199.07"
+        },
+        {
+          "label": "BLS May 2025 Computer Occupations, All Other",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=150000&measure=01&occupation=151299&year=2025"
+        },
+        {
+          "label": "BLS May 2025 Business Operations Specialists, All Other",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=130000&measure=01&occupation=131199&year=2025"
+        },
+        {
+          "label": "BLS May 2025 OEWS survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "Federal Student Aid net cost",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        },
+        {
+          "label": "U.S. Department of Labor overtime",
+          "href": "https://www.dol.gov/agencies/whd/overtime"
+        }
+      ]
+    },
+    {
+      "id": "control-design-and-facility-practices",
+      "title": "Control design and facility practices",
+      "links": [
+        {
+          "label": "NIST SP 800-128, security-focused configuration management",
+          "href": "https://csrc.nist.gov/pubs/sp/800/128/upd1/final"
+        },
+        {
+          "label": "ISC Risk Management Process, July 2024",
+          "href": "https://www.cisa.gov/sites/default/files/2025-07/The_Risk_Management_Process_2024_Edition.pdf"
+        },
+        {
+          "label": "Microsoft Entra ID Governance access reviews",
+          "href": "https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview"
+        },
+        {
+          "label": "Entra review recommendations",
+          "href": "https://learn.microsoft.com/en-us/entra/id-governance/review-recommendations-access-reviews"
+        },
+        {
+          "label": "Axis entry system event records",
+          "href": "https://help.axis.com/en-us/axis-a1001"
+        },
+        {
+          "label": "Interagency Security Committee security specialist ladder",
+          "href": "https://www.cisa.gov/sites/default/files/publications/Security_Career_Progression_Ladder%252C_An_ISC_Guide_09.16.22_Final.pdf"
+        },
+        {
+          "label": "California public health Information Security Engineering posting",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=513729"
+        },
+        {
+          "label": "California state Security Specialist duty statement",
+          "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=24357495&name=currentdutystatement.pdf"
+        }
+      ]
+    },
+    {
+      "id": "credentials-and-state-scope",
+      "title": "Credentials and state scope",
+      "links": [
+        {
+          "label": "ISC2 CISSP exam and experience requirements",
+          "href": "https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline"
+        },
+        {
+          "label": "ASIS Physical Security Professional",
+          "href": "https://www.asisonline.org/certification/physical-security-professional/"
+        },
+        {
+          "label": "Texas DPS rules for private businesses with internal security",
+          "href": "https://www.dps.texas.gov/section/private-security/private-business-internal-security-registration-requirement"
+        },
+        {
+          "label": "California BSIS proprietary employer registration",
+          "href": "https://bsis.ca.gov/forms_pubs/ppse_fact.shtml"
+        },
+        {
+          "label": "California BSIS proprietary officer registration",
+          "href": "https://www.bsis.ca.gov/forms_pubs/ppso_fact"
+        },
+        {
+          "label": "Texas private security chapter",
+          "href": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1702.htm"
+        }
+      ]
+    }
+  ]
+}

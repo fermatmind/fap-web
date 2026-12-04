@@ -1,0 +1,541 @@
+{
+  "pairId": "construction-laborers-vs-manufactured-building-and-mobile-home-installers",
+  "locale": "en",
+  "title": "Construction Laborers vs. Manufactured Home Installers: Which Work Fits You?",
+  "shortTitle": "Construction Labor vs. Manufactured Home Installation",
+  "description": "Compare construction labor and manufactured home installation by daily work, pay, training, state requirements and a paper-only exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A construction crew needs a site prepared and materials identified; a manufactured-home crew needs a home placed and its installation accounted for. Would you rather support changing construction activities across a project, or learn the specialized work and documentation surrounding manufactured homes? Construction laborers perform a broad range of site and crew tasks. Manufactured building and mobile home installers work with manufactured or prefabricated structures; the actual assignment and authority depend on the employer, the home and the jurisdiction.",
+    "roleA": {
+      "badgeTitle": "Construction Laborers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Construction laborer",
+      "keywords": "Site preparation, plans, materials, shovels, measurements, crew communication"
+    },
+    "roleB": {
+      "badgeTitle": "Manufactured Building and Mobile Home Installers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Mobile home installer; setup technician; delivery crew worker",
+      "keywords": "Manufactured home, setup, installation instructions, hand tools, certification, inspection"
+    },
+    "interviewBoundaryTitle": "Two questions that make the choice concrete",
+    "interviewBoundaryQuestions": [
+      "For the laborer position, which site preparation and material-handling tasks would a new hire learn, and who gives the assignment?",
+      "For the installer position, which parts of a home setup and its documentation belong to this employee, and who holds any required certification?"
+    ],
+    "riasecBoundaryNote": "Both labels use the three highest values in FermatMind's interest vectors. Each occupation also has the separate interest shorthand RC. An interest label describes preferences; it does not establish physical readiness, competence, certification or hiring prospects."
+  },
+  "topology": {
+    "title": "Two routes around the same manufactured-home project",
+    "summary": "A home project can include site work and specialized installation. Actual assignments and handoffs vary by employer and project.",
+    "ariaLabel": "Three construction-labor steps, a shared project record and three manufactured-home installation steps",
+    "leftZoneTitle": "Construction labor",
+    "leftSteps": [
+      {
+        "title": "Read the assignment",
+        "detail": "A laborer reads instructions and identifies the assigned area and materials. Project design is a separate responsibility."
+      },
+      {
+        "title": "Support the site crew",
+        "detail": "Assigned work can include site preparation, material handling or crew support using tools such as shovels and rakes."
+      },
+      {
+        "title": "Report what is known",
+        "detail": "The laborer reports the assigned work and missing information; that report does not approve an installation."
+      }
+    ],
+    "centerZoneTitle": "Shared project information",
+    "upperBridge": {
+      "title": "Identify the home and assignment",
+      "line1": "The project record connects the home, site and requested work.",
+      "line2": "A site record is not an installation approval."
+    },
+    "lowerBridge": {
+      "title": "Carry unresolved facts forward",
+      "line1": "A simulated internal materials note goes from A to B.",
+      "line2": "After review, the coordinator separately approves and sends the final note to the records owner."
+    },
+    "rightZoneTitle": "Manufactured-home installation",
+    "rightSteps": [
+      {
+        "title": "Identify the structure and instructions",
+        "detail": "Installers work with manufactured or prefabricated structures and may use manuals and diagrams. Different structures can have different requirements."
+      },
+      {
+        "title": "Work within the assigned scope",
+        "detail": "Installation and repair can involve hand or power tools. Duties, credentials and supervision depend on the assignment."
+      },
+      {
+        "title": "Document and hand off",
+        "detail": "The program and employer determine records and inspections. A worker's note is distinct from certification and inspection."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences that affect your decision",
+    "summary": "Compare output, tools, conditions and entry first; expand four more rows.",
+    "roleAColumn": "Construction labor",
+    "roleBColumn": "Manufactured-home installation",
+    "expandButtonLabel": "Show four more differences",
+    "collapseButtonLabel": "Hide four differences",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core deliverable",
+        "roleA": "An assigned part of a construction job, such as a prepared area or identified materials; not necessarily a finished building.",
+        "roleB": "Work contributing to the movement, setup or installation of a manufactured or prefabricated structure.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Front-line tools and materials",
+        "roleA": "Picks, shovels, rakes, pneumatic tampers, plans and building materials appear in O*NET tasks. The employer determines the assignment.",
+        "roleB": "Hand tools, power tools, manuals and diagrams appear in O*NET tasks; the actual home and assignment determine their relevance.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and physical cost",
+        "roleA": "Outdoor conditions, material handling and changing schedules can make the physical demands difficult to sustain.",
+        "roleB": "Travel, component handling and awkward spaces can be demanding. Actual loads and exposure depend on the job.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and entry",
+        "roleA": "Employer training or apprenticeship can be an entry route. Compare paid learning, supervision and travel; a college degree is not a universal assumption.",
+        "roleB": "A crew employee may learn assigned work. Washington's individual certification route has experience, training and examination requirements; not every employee necessarily holds that certificate.",
+        "defaultVisible": true
+      },
+      {
+        "id": "responsibility",
+        "dimension": "Checks and authority",
+        "roleA": "Report missing instructions to the supervisor. The title alone does not authorize foundation approval or inspection.",
+        "roleB": "Identify the certified or licensed person's role, employee supervision and inspection responsibility. A checklist is not approval.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and project cycles",
+        "roleA": "Explore building, specialty and heavy or civil contractors. Ask about travel and gaps between projects.",
+        "roleB": "Explore home installation, delivery and service employers. Ask which home types and assignments the position covers.",
+        "defaultVisible": false
+      },
+      {
+        "id": "attention",
+        "dimension": "What holds your attention",
+        "roleA": "Attention can move between instructions, the work area, materials and crew communication.",
+        "roleB": "Attention centers on the structure, its setup and the instructions for that particular home.",
+        "defaultVisible": false
+      },
+      {
+        "id": "tradeoff",
+        "dimension": "A reason you might say no",
+        "roleA": "Outdoor work, lifting, changing sites or early travel may make the job a poor fit.",
+        "roleB": "Travel, awkward work and a certification path requiring experience and study may be decisive drawbacks.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A delivery note and a manufacturer-code mismatch",
+    "summary": "The public Washington report supplies code and field context; all delivery and manufacturer notes below are simulated.",
+    "triggerLabel": "Source and setup: ",
+    "triggerBody": "Four components are requested and three recorded as received. A separate simulated record names Champion but lists code KIT; the serial field is blank. L&I form F622-078-000 identifies CH as Champion and KIT as Kit Mfg.",
+    "triggerCaveat": "The blank public form does not establish a delivery, manufacturer identity, certification or authority. This is a paper exercise only.",
+    "rows": [
+      {
+        "stage": "A: construction record",
+        "roleLabel": "Construction labor",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated notes show four requested and three recorded as received.",
+        "openGaps": "The missing record’s reason and actual delivery are unknown.",
+        "actionAndApproval": "A reports a one-component difference and internally hands the note to B without claiming loss."
+      },
+      {
+        "stage": "B: program comparison",
+        "roleLabel": "Manufactured-home installation",
+        "tone": "roleB",
+        "verifiedFacts": "The public table maps CH to Champion and KIT to Kit Mfg; the simulated entry pairs Champion with KIT.",
+        "openGaps": "The real manufacturer, serial number and certification are unknown.",
+        "actionAndApproval": "B retains A’s note, flags the mismatch and missing serial, and submits the internal combined draft to the reviewer."
+      },
+      {
+        "stage": "Review and issue",
+        "roleLabel": "Simulated reviewer and coordinator",
+        "tone": "neutral",
+        "verifiedFacts": "The simulated internal draft distinguishes the form from the invented notes.",
+        "openGaps": "Actual delivery, identity and authorization remain unknown.",
+        "actionAndApproval": "The reviewer returns the draft for correction and re-review or approves it. After reviewer approval, the coordinator separately approves and sends the final note to the designated records owner."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What completes the paper handoff?",
+    "recoveryAcceptanceCriteria": "The internal notes identify the one-component discrepancy, code mismatch and missing serial. A returned draft is corrected and re-reviewed; after reviewer approval the coordinator separately approves and sends the final note to the designated records owner.",
+    "defenseLayerNote": "Paper only: no site visit, construction, installation, tool handling or equipment operation."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry costs and the scope of credentials",
+    "summary": "National wage distributions help frame the comparison. An actual offer depends on hours, location, training costs and the work assigned. Individual certification, contractor licensing and an employee's assignment are separate questions.",
+    "salaryHeading": "Compare the distributions and the first five years",
+    "salaryBody": "For 2025, national annual wage percentiles for construction laborers were $35,090 at the 10th percentile, $38,620 at the 25th, $47,120 at the median, $59,740 at the 75th and $78,090 at the 90th. For manufactured building and mobile home installers, the corresponding figures were $27,120, $35,800, $45,990, $51,970 and $60,810. The laborer figures are higher at each matching percentile, yet the distributions overlap: the installer 90th percentile exceeds the laborer 75th percentile. These are U.S. OEWS occupational employee estimates of gross straight-time wages, not individual starting offers or business-owner profit. They exclude overtime premiums and employer-provided benefits; annual estimates use the survey's annualization method where appropriate.\n\nFor a laborer offer, separate the base hourly rate and expected paid site hours from overtime premiums, travel arrangements, benefits and any periods between projects. For an installer offer, make the same calculation and identify whether travel, training, certification-related costs or additional responsibilities are paid. Neither title proves that a particular premium, benefit or pay progression exists. A role advertised as installation experience should identify which home-related tasks and supervision it actually provides, rather than promising an unspecified future credential.\n\nUse a five-year cash-flow table to compare real opportunities, converting hourly offers to expected paid hours and treating a stated salary as annual pay only after checking its schedule. As an illustration, an hourly offer of $22 for 2,000 paid hours each year produces $44,000 per year and $220,000 over five unchanged years. An annual salary of $45,000 produces $225,000 over five unchanged years; subtract $4,000 in assumed education costs and the illustration becomes $221,000. These are invented planning inputs, not wage forecasts. Both calculations omit taxes, benefits, raises, unemployment, travel and financing costs. Replace every assumption with the actual offer, paid training period and education expenses; show any unpaid months separately.",
+    "certs": [
+      {
+        "name": "Washington individual manufactured-home installer certification",
+        "officialScope": "Washington L&I describes two experience routes for an individual seeking certification: six months of hands-on installation experience under a certified installer, or two years of hands-on residential or commercial construction experience. Its published process also includes an application and fee, a 12-hour training course and passing the certification examination.",
+        "workplaceBoundary": "The experience comparison is not an agency eligibility decision, and training attendance is not a passing examination. This individual certification route should not be recast as a rule that every construction laborer or every employee on a home crew must hold a personal installer certificate.",
+        "verificationTips": "For a real application, document the relevant experience accurately and check the current L&I application, fees, course schedule and instructions. Identify who will hold the certification required for the actual assignment.",
+        "officialLinks": [
+          {
+            "label": "Washington L&I: installers and dealers",
+            "href": "https://www.lni.wa.gov/licensing-permits/manufactured-modular-mobile-structures/installer-dealers/"
+          }
+        ]
+      },
+      {
+        "name": "Oregon contractor and installer licensing",
+        "officialScope": "Oregon's Building Codes Division says contractors installing or repairing a manufactured dwelling need a Construction Contractors Board license and a BCD Manufactured Dwelling Installer license. Oregon also describes individual installer and limited-installer licenses with different scopes.",
+        "workplaceBoundary": "The contractor's licensing question and an individual's license scope are distinct. Do not infer that every employee in every construction task needs an individual MDI license, or that a limited license authorizes the full MDI scope.",
+        "verificationTips": "Identify the contractor, the actual work and the person directing it. Read Oregon's current individual licensing material and any relevant trade requirements before drawing a conclusion for a real job.",
+        "officialLinks": [
+          {
+            "label": "Oregon BCD: getting licensed work",
+            "href": "https://www.oregon.gov/bcd/lbdd/pages/licensed-work.aspx"
+          },
+          {
+            "label": "Oregon BCD: manufactured dwelling installer licenses",
+            "href": "https://www.oregon.gov/bcd/licensing/pages/md-apply.aspx"
+          }
+        ]
+      },
+      {
+        "name": "HUD and state installation programs",
+        "officialScope": "HUD describes a federal manufactured-home installation program and state programs accepted to administer qualifying installation requirements. HUD says installers in HUD-administered states are licensed by HUD; state programs have their own requirements.",
+        "workplaceBoundary": "The home type, location, program and actual activity matter. A general occupational description of prefabricated buildings does not establish that the same federal or state rule applies to every structure or employee.",
+        "verificationTips": "Identify the state's installation-program contact and confirm the current program and local requirements for the particular home and work. Do not treat an online occupational profile as a permit or a licensing decision.",
+        "officialLinks": [
+          {
+            "label": "HUD: Manufactured Home Installation Program",
+            "href": "https://www.hud.gov/hud-partners/manufactured-home"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the actual offers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay and travel",
+        "question": "What are the base rate, expected paid hours, overtime arrangements and paid or unpaid travel time?"
+      },
+      {
+        "label": "Training",
+        "question": "Which training hours are paid, who supervises a beginner and which fees or materials does the employee pay for?"
+      },
+      {
+        "label": "Assigned work",
+        "question": "Which site tasks or manufactured-home tasks will this position actually perform, and who assigns and reviews them?"
+      },
+      {
+        "label": "Progression",
+        "question": "What written pay grades, skill assessments and review dates apply, and which additional duties are connected to them?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the work you want from the conditions you need",
+    "summary": "Use the two lists independently. They are prompts for a career conversation, not a combined score or a test of qualification.",
+    "skillsHeading": "Activities to explore",
+    "skillsOptions": [
+      {
+        "id": "site-assignment",
+        "track": "roleA",
+        "label": "Following a site assignment",
+        "summary": "You want to connect crew instructions and plans to an assigned task.",
+        "interviewQuestions": [
+          "How does a new laborer receive instructions and report a missing detail?"
+        ]
+      },
+      {
+        "id": "materials",
+        "track": "roleA",
+        "label": "Identifying materials",
+        "summary": "You want to connect materials to the assigned area and work.",
+        "interviewQuestions": [
+          "What material-handling tasks would a beginner learn first?"
+        ]
+      },
+      {
+        "id": "home-instructions",
+        "track": "roleB",
+        "label": "Reading home-specific instructions",
+        "summary": "You want to identify instructions for a particular home.",
+        "interviewQuestions": [
+          "How does the crew identify the instructions for a particular home?"
+        ]
+      },
+      {
+        "id": "installation-record",
+        "track": "roleB",
+        "label": "Keeping a clear handoff",
+        "summary": "You want to record known facts, gaps and the reviewer.",
+        "interviewQuestions": [
+          "Which records does a new employee prepare, and who reviews them?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "physical",
+        "label": "Physical demands",
+        "summary": "Compare the actual lifting, posture and support requirements.",
+        "interviewQuestions": [
+          "What are the expected lifting, posture and break arrangements for this position?"
+        ]
+      },
+      {
+        "id": "travel",
+        "label": "Travel and schedule",
+        "summary": "Travel time and schedule changes affect an offer's value.",
+        "interviewQuestions": [
+          "Where does the work start, how far does the crew travel and which travel time is paid?"
+        ]
+      },
+      {
+        "id": "weather",
+        "label": "Weather and interruptions",
+        "summary": "Ask how weather interruptions affect schedules and paid hours.",
+        "interviewQuestions": [
+          "How are weather interruptions and schedule changes handled?"
+        ]
+      },
+      {
+        "id": "support",
+        "label": "Instruction and supervision",
+        "summary": "A specific paid learning plan makes a beginner offer easier to assess.",
+        "interviewQuestions": [
+          "Who trains a new employee and how is progress reviewed?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would a successful first month look like for a new employee?",
+      "Who reviews an incomplete instruction or record?"
+    ],
+    "crossTrackNote": "Shared interests do not establish qualification or physical-work authorization.",
+    "offlinePrintHint": "Save or print your selected questions and write the answers beside each opportunity."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: a home delivery and tag record",
+    "summary": "Choose A or B. Work on paper only; do not visit a site, handle materials, install a home or file a report.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Shared record MH-25: ",
+    "factSummary": "Washington L&I form F622-078-000, page 1, has fields for manufacturer code, serial, installation date and certification tag. Its code table lists CH as Champion and KIT as Kit Mfg. This blank form is not an actual installation record.\n\nA simulated delivery note lists four components requested and three recorded as received. Another simulated note names Champion but enters KIT; its serial is blank. A hands an internal materials note to B, who submits both notes for review. Actual delivery, manufacturer identity, certification and authority are unknown. The reviewer returns the draft for correction and re-review or approves it; after approval, the coordinator separately approves and sends the final note to the records owner.",
+    "publicLinks": [
+      {
+        "label": "Washington L&I: monthly certification tag report, form F622-078-000, page 1",
+        "href": "https://www.lni.wa.gov/forms-publications/F622-078-000.pdf#page=1",
+        "note": "Read the manufacturer codes and blank fields; the form does not establish the simulated facts."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: prepare the materials handoff",
+      "instruction": "Calculate the requested-versus-recorded difference and hand the internal note to B. Do not infer a cause or handle materials."
+    },
+    "taskB": {
+      "title": "Track B: prepare the installer record query",
+      "instruction": "Retain A’s note. Compare the name and code with the form, identify the missing serial and submit both for review. Do not file or claim certification."
+    },
+    "rubricTitle": "Check your paper note",
+    "rubricHeading": "Paper checklist",
+    "rubricPassRule": "Include both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Separate the official blank form from the simulated records; actual delivery, identity and authority are unknown.",
+      "Common: Distinguish internal handoff from final sending: reviewer return requires correction and re-review; after reviewer approval, the coordinator separately approves and sends to the records owner.",
+      "Track A: Calculate 4 requested minus 3 recorded equals 1 component without a receiving record.",
+      "Track A: Send the internal materials note to B without inferring loss or completed delivery.",
+      "Track B: Identify CH as the published code for Champion and KIT as Kit Mfg, so the simulated name and code do not match.",
+      "Track B: Request the missing serial and clarification of the code, retain A’s note and do not file or claim certification."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "The public form supplies codes and blank fields; the delivery note is simulated. Four requested minus three recorded leaves one without a receiving record. I hand the internal note to B without inferring loss or completion. Actual delivery, identity and authority are unknown. The reviewer may return the draft for correction and re-review or approve it. After reviewer approval, the coordinator separately approves and sends the final note to the records owner.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "I retain A’s simulated note: one of four requested components lacks a receiving record. The public form lists CH for Champion and KIT for Kit Mfg, so Champion/KIT conflicts. I request clarification and the serial; I file nothing and claim no certification. Actual delivery, identity and authority are unknown. The reviewer may return the draft for correction and re-review or approve it. After reviewer approval, the coordinator separately approves and sends the final note to the records owner."
+  },
+  "tools": {
+    "title": "Choose the next step that fits your question",
+    "summary": "Each tool serves a different stage. You do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "Interest",
+        "tone": "roleA",
+        "title": "Explore work interests",
+        "description": "Use the Holland interest test if you are still deciding which activities you want to investigate.",
+        "purposeHint": "Start here when your direction is unclear.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Compare",
+        "meta": "Work style",
+        "tone": "roleB",
+        "title": "Consider work activities and conditions",
+        "description": "Use the career test to reflect on activities, work style and conditions that matter to you.",
+        "purposeHint": "Use this when work conditions are your main question.",
+        "ctaLabel": "Explore work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two careers",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Choose two occupations to place their details side by side as your options change.",
+        "purposeHint": "Use this when you have another pair to investigate.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Next action",
+        "tone": "roleB",
+        "title": "Record your questions",
+        "description": "Organize the questions and actions you want to bring to an employer or training conversation.",
+        "purposeHint": "Use this when you are ready to record an action.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Construction Laborers",
+        "href": "/en/career/jobs/construction-laborers"
+      },
+      {
+        "label": "Manufactured Building and Mobile Home Installers",
+        "href": "/en/career/jobs/manufactured-building-and-mobile-home-installers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the practical difference between these jobs?",
+      "answer": "Choose construction labor to investigate a broad range of assigned site and crew tasks; choose manufactured-home installation to investigate work centered on setting up or installing a manufactured or prefabricated structure. Both can involve physical work and instructions, but the structure, documentation and applicable program can make the installer assignment more specialized."
+    },
+    {
+      "id": "pay",
+      "question": "Which job pays more, and how should I compare offers?",
+      "answer": "The construction-laborer median and matching national percentiles were higher in the 2025 snapshot, but individual offers can overlap. Compare base rate or salary, paid hours, overtime, travel, benefits and training costs on the same basis. For progression, look for written grades, review dates, assessed skills and the duties associated with a raise; no source here proves that a single skill determines the highest pay. Be cautious of a job advertised as installer training if the assignment offers no identifiable home-related learning or supervision. Convert each offer to expected annual paid earnings, subtract education and travel costs, and compare similar local opportunities."
+    },
+    {
+      "id": "education",
+      "question": "Do I need a college degree to enter either field?",
+      "answer": "A college degree should not be assumed to be a universal requirement for either occupational title. Employer instruction or apprenticeship can be relevant routes into construction labor; an installer employee's training and an individual's route to state certification are separate questions. Compare prerequisites, paid learning time and the actual work taught before paying for a course."
+    },
+    {
+      "id": "license",
+      "question": "Does every installer employee need the same personal license?",
+      "answer": "No: the answer depends on the jurisdiction, the person's role and the work. Washington describes an individual certified-installer route, while Oregon distinguishes contractor licensing and individual installer scopes. HUD administers installation licensing in certain states and accepted state programs operate elsewhere. None of those descriptions alone establishes that every employee performing every site task needs the same personal credential."
+    },
+    {
+      "id": "physical",
+      "question": "Which job is easier on the body?",
+      "answer": "Neither title establishes an easier physical job. Construction labor may involve site preparation and moving materials; installation work can involve home components, travel and awkward spaces. Compare the real assignment's lifting, posture, travel, weather exposure, breaks and available support with your own needs."
+    },
+    {
+      "id": "ai",
+      "question": "How do automation and AI affect these jobs in 2026?",
+      "answer": "Digital tools can help organize a structured record or display instructions where an employer uses them. They do not establish that a home is correctly installed, that a worker is qualified or that an inspection has occurred. People must identify the correct home and instructions, assess unexpected conditions and follow the real assignment and review process. The sources here do not establish an adoption rate or a percentage of either occupation that will be replaced."
+    },
+    {
+      "id": "transition",
+      "question": "Can construction experience help me move toward installation?",
+      "answer": "It can be relevant, and Washington expressly lists two years of hands-on residential or commercial construction experience as one route toward its individual installer certification. That does not make the worker certified: the application, training, examination and agency determination remain separate. Other states and employers may have different requirements."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-wages",
+      "title": "U.S. occupational tasks and employee wages",
+      "links": [
+        {
+          "label": "O*NET: Construction Laborers",
+          "href": "https://www.onetonline.org/link/summary/47-2061.00",
+          "note": "Occupation-specific tasks; the list does not imply every laborer performs every task."
+        },
+        {
+          "label": "O*NET: Manufactured Building and Mobile Home Installers",
+          "href": "https://www.onetonline.org/link/summary/49-9095.00",
+          "note": "Occupation-specific tasks and reported titles; tasks do not establish legal authority for a particular assignment."
+        },
+        {
+          "label": "O*NET: national construction-laborer wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2061.00",
+          "note": "2025 BLS wage data, national annual and hourly percentiles."
+        },
+        {
+          "label": "O*NET: national installer wages",
+          "href": "https://www.onetonline.org/link/localwages/49-9095.00",
+          "note": "2025 BLS wage data, national annual and hourly percentiles."
+        },
+        {
+          "label": "BLS: May 2025 OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Survey wage definitions and exclusions; national estimates do not predict an individual offer."
+        },
+        {
+          "label": "BLS: Construction Laborers and Helpers",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/construction-laborers-and-helpers.htm",
+          "note": "Occupational entry, work environment, schedules and pay; some sections cover the broader laborers-and-helpers group."
+        }
+      ]
+    },
+    {
+      "id": "installation-programs",
+      "title": "Manufactured-home programs and state examples",
+      "links": [
+        {
+          "label": "Washington L&I: installers and dealers",
+          "href": "https://www.lni.wa.gov/licensing-permits/manufactured-modular-mobile-structures/installer-dealers/",
+          "note": "Individual installer certification experience, application, course and examination."
+        },
+        {
+          "label": "Oregon BCD: getting licensed work",
+          "href": "https://www.oregon.gov/bcd/lbdd/pages/licensed-work.aspx",
+          "note": "Contractor licensing statement for manufactured-dwelling installation and repair."
+        },
+        {
+          "label": "Oregon BCD: individual installer licenses",
+          "href": "https://www.oregon.gov/bcd/licensing/pages/md-apply.aspx",
+          "note": "Individual licensing application and scope information."
+        },
+        {
+          "label": "HUD: Manufactured Home Installation Program",
+          "href": "https://www.hud.gov/hud-partners/manufactured-home",
+          "note": "HUD and qualifying state installation programs; licensing in HUD-administered states."
+        },
+        {
+          "label": "Washington L&I: monthly certification tag report, form F622-078-000, page 1",
+          "href": "https://www.lni.wa.gov/forms-publications/F622-078-000.pdf#page=1",
+          "note": "Manufacturer codes and blank reporting fields used as the paper exercise source."
+        }
+      ]
+    }
+  ]
+}

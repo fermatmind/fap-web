@@ -1,0 +1,679 @@
+{
+  "pairId": "administrative-services-managers-vs-document-management-specialists",
+  "locale": "en",
+  "title": "Administrative Services Managers vs. Document Management Specialists: Who Keeps a File Migration Usable?",
+  "shortTitle": "Administrative Services Managers vs. Document Management Specialists",
+  "description": "Compare office service ownership with document retrieval and retention. See U.S. pay coverage, migration deliverables and a five-minute SharePoint-style exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "It is Monday after a file migration. Purchasing can log in, but its search opens the retired handbook. The administrative services manager has to keep Purchasing working and decide when teams switch. The document management specialist has to find out why the wrong handbook surfaced and show that people with the right access can retrieve the approved version. If you want to own the operating plan across departments, look at administrative services. If you want to design the way information is organized, retrieved and governed, look at document management. A move can finish on time while its records still fail a real search.",
+    "roleA": {
+      "badgeTitle": "Administrative Services Managers",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Administrative manager, administrative services manager",
+      "keywords": "Office services, vendor coverage, cutover schedule"
+    },
+    "roleB": {
+      "badgeTitle": "Document Management Specialists",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Document management specialist, records and information management specialist",
+      "keywords": "Metadata, retrieval tests, version history, retention"
+    },
+    "interviewBoundaryTitle": "Read the acceptance criteria in the job description",
+    "interviewBoundaryQuestions": [
+      "Would I be accountable for which departments can keep working and when they switch, or for proving that the new repository returns the approved records?",
+      "If an access group is wrong, do I investigate and document the requested change, apply it with delegated access, or approve what employees can see?"
+    ],
+    "riasecBoundaryNote": "FermatMind’s Holland badges show the highest three interest dimensions. Enterprising leads for administrative services and Conventional leads for document management. Use the distinction to explore which work you enjoy. The badges give no judgment about systems skills, management readiness or hiring."
+  },
+  "topology": {
+    "title": "Change the workplace and validate the records",
+    "summary": "An office has to agree when edits stop, what teams use during the move, and when work can resume. Repository staff define how designated records surface and which permissions and retention controls apply. Both send evidence to the named decision maker before a cutover.",
+    "ariaLabel": "The service manager sends operating requirements and the document specialist returns tested retrieval and access evidence.",
+    "leftZoneTitle": "Administrative services",
+    "leftSteps": [
+      {
+        "title": "Set coverage",
+        "detail": "Identify affected teams."
+      },
+      {
+        "title": "Plan cutover",
+        "detail": "Publish edit and support windows."
+      },
+      {
+        "title": "Confirm continuity",
+        "detail": "Check the affected teams can work."
+      }
+    ],
+    "centerZoneTitle": "Shared repository",
+    "upperBridge": {
+      "title": "Business to records",
+      "line1": "Active procedures",
+      "line2": "Named data owners"
+    },
+    "lowerBridge": {
+      "title": "Records to business",
+      "line1": "Test results",
+      "line2": "Open access exceptions"
+    },
+    "rightZoneTitle": "Document management",
+    "rightSteps": [
+      {
+        "title": "Map records",
+        "detail": "Capture owner, version and status."
+      },
+      {
+        "title": "Test retrieval",
+        "detail": "Check approved records and permissions."
+      },
+      {
+        "title": "Escalate gaps",
+        "detail": "Route exceptions to their owners."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "The work behind the same repository",
+    "summary": "Compare day-to-day office services, information governance and implementation work. A manager and a specialist may both attend a migration meeting, but each will be evaluated against a different result.",
+    "roleAColumn": "Administrative Services Managers",
+    "roleBColumn": "Document Management Specialists",
+    "expandButtonLabel": "Show 3 more rows: Who can approve what, Entry and transferable evidence, Project work and the next job",
+    "collapseButtonLabel": "Hide 3 dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Primary output",
+        "roleA": "An operating plan names the service, the teams and vendors that deliver it, the coverage window, and who responds if it fails. For a move to a new repository, include agreed edit windows, training coverage and a fallback that people can use during business hours. Check whether the role also manages a budget or direct reports.",
+        "roleB": "A controlled repository needs searchable document classes, approved access and a trail showing the current version. The specialist can produce the metadata map, version inventory and expected search results. Acceptance includes demonstrating that users in the intended groups retrieve the same approved item while restricted material remains protected.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Private office operations",
+        "roleA": "Work may include procurement approvals, contracts for shared vendors, office support and written procedures. A manager can test whether vendor and staff coverage meet service commitments across sites. When a change is announced, the work is to coordinate affected teams and keep them supplied with a known process.",
+        "roleB": "A corporate repository can store policy documents, technical files and operational records with different access and lifecycle needs. A specialist can document which group should see each class, validate metadata at migration and show that searches lead staff to current procedures. Get examples of work that survives after a launch.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Public or regulated environments",
+        "roleA": "A public employer may have procurement and records processes tied to specific authorities. The manager’s job may include directing requests to procurement, arranging continuity during a platform change and tracking disputes about who owns the process. Ask who has a written delegation to accept a service or approve spending.",
+        "roleB": "A records program can require an inventory, a retention schedule and a defensible disposition process. Federal NARA General Records Schedules offer concrete examples for federal agencies. State agencies use their own frameworks. A repository’s deletion settings must reflect approved rules and holds set by the employer’s authorized owners.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Tools you touch",
+        "roleA": "Use a service request queue, vendor contract or purchase order, contact roster and an issue log. A milestone in a spreadsheet only helps if it points to a named department, tested fallback and decision owner. Ask how the team measures repeat requests, downtime or failed service handovers during the first week.",
+        "roleB": "SharePoint version history can track changes when versioning is enabled. Microsoft Purview supports retention labels and disposition workflows in supported setups. Search and permissions each need their own test: a reliable current result for an authorized reader tells you little about what an unintended reader can open.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "The cost of the work",
+        "roleA": "Expect to assess whether you can manage interruption, cross-department disputes and pressure to keep a change moving even when a vendor or department misses a deadline. Ask for a recent example of an after-hours cutover, who covered the phone and how a decision was made to defer the move.",
+        "roleB": "A detail-heavy migration can involve repetitive review of metadata, duplicate files, permission differences and exclusions. A bad batch can force a methodical retest. Ask how much of the job is classifying documents, how much is designing or testing rules, and how an unresolved error reaches a business owner.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Who can approve what",
+        "roleA": "The manager may coordinate or authorize an operating change within delegated limits. Buying a tool, approving a vendor exception and releasing department users into a new workflow can sit with different people. Ask how a written decision names the person responsible when a service-level commitment changes.",
+        "roleB": "The specialist can propose mapping, test access and present exceptions. Find out whether the designated data owner approves access decisions and whether a platform administrator applies the permitted change. Disposition requires the organization’s defined records authority. A successful technical test gives a decision maker evidence to approve a release.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Entry and transferable evidence",
+        "roleA": "BLS describes bachelor’s education and related experience as the typical preparation for the administrative and facilities manager family. Show participation in vendor evaluation, service coverage or process improvement with concrete evidence. An office coordinator can build toward accountable resource decisions by keeping an issue and outcome log.",
+        "roleB": "O*NET puts document management specialists in a role involving considerable preparation. A useful portfolio connects a file plan to business requirements and verifies results on real-looking material with no private data. Previous records, content operations or business analysis experience can be relevant if you can show a search, access or retention decision clearly.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "Project work and the next job",
+        "roleA": "A merger or office move can add a concentrated implementation phase. The service operating model still needs staff coverage once the project ends. Compare permanent operations, temporary change coordination and centralized shared services in the same organization. Ask whether the position will inherit vendor evaluation, incident routing or a support backlog.",
+        "roleB": "A document cleanup may create project employment, while an agency or company information governance program can sustain work in retention, search and audits. Compare who defines metadata, who administers the system and who responds when the records no longer match policy. The boundaries reveal whether the opening grows into architecture, stewardship or repetitive processing.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Both files say Final",
+    "summary": "In this paper simulation, Purchasing moves its handbook with two other teams. The business owner has approved the newer version. An authorized employee still sees the retired version first, and access for one department remains unconfirmed.",
+    "triggerLabel": "The cutover exception: ",
+    "triggerBody": "The migration status says copied, but the acceptance team has only one authorized search result and one unresolved permission group.",
+    "triggerCaveat": "This example assigns business release to the administrative manager, access approval to the records owner, and implementation to an authorized platform administrator.",
+    "rows": [
+      {
+        "stage": "Check service impact",
+        "roleLabel": "Administrative services manager",
+        "tone": "roleA",
+        "verifiedFacts": "Purchasing needs the handbook for daily work and has a known alternate process.",
+        "openGaps": "The candidate launch time and support coverage need confirmation.",
+        "actionAndApproval": "Keep the alternate process available and record the delayed release decision if acceptance evidence is missing."
+      },
+      {
+        "stage": "Diagnose the repository",
+        "roleLabel": "Document specialist",
+        "tone": "roleB",
+        "verifiedFacts": "Both versions exist and an authorized search exposed a retired file ahead of the approved file.",
+        "openGaps": "The mapping or search cause and the Finance access decision remain open.",
+        "actionAndApproval": "Record the search and expected result. Ask the owner for an access decision and route approved configuration work to the platform administrator."
+      },
+      {
+        "stage": "Accept the cutover",
+        "roleLabel": "Manager and records owner",
+        "tone": "roleA",
+        "verifiedFacts": "The new search must point to the approved record and the intended reader group must have verified access.",
+        "openGaps": "Confirmation is outstanding until the issue log shows how the retest was run.",
+        "actionAndApproval": "The records owner confirms the access resolution. The designated manager authorizes staff use after tests and support coverage are ready."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Write down what counts as ready",
+    "recoveryAcceptanceCriteria": "Close the issue with the tested query, reviewer identity, approved version and permissions evidence. Keep the fallback known to users until the delegated manager confirms the new handoff. A migration that can copy files and a migration that can reproduce the right retrieval result pass different tests.",
+    "defenseLayerNote": "Version tracking, access control and retention each have a different approval path. Ask which gate the employer expects you to own."
+  },
+  "payAndCerts": {
+    "title": "What the wage data can tell you",
+    "summary": "One row measures administrative services managers directly. The other covers a wider computer occupation category. Compare the local job scope and structure before putting those pay figures side by side.",
+    "salaryHeading": "National straight-time pay and an offer comparison",
+    "salaryBody": "The May 2025 national BLS OEWS medians for Administrative Services Managers and Computer Occupations, All Other are close, while their 10th and 90th percentile thresholds diverge. In annual USD, p10/p25/p50/p75/p90 were $67,100 / $86,460 / $114,130 / $157,420 / $207,720 for exact occupation 11-3012, with 263,960 estimated covered positions. For residual group 15-1299 with 435,370 positions they were $55,940 / $79,370 / $116,580 / $157,500 / $188,470. That group includes other computer roles and is the reference used for document management specialists. Both measure national straight-time gross wages for covered employees and exclude overtime premiums, benefits and self-employment. Their medians can be compared as published group values. Their difference cannot be interpreted as what document specialists earn over administrative managers.\n\nSeparate manager base pay, any performance bonus and responsibility for coverage from document specialist base pay, any implementation bonus and any separate hours or support pay. On staff, a contract migration assignment and recurring retention work can have different pay and contract terms. If you are choosing between a bachelor’s program and employment while taking classes, price tuition and fees after grants, lost paid hours and loan repayments. A registered apprenticeship is paid training if a specific sponsor and job exist. Verify the listing and wage steps before counting it. A classroom certificate and a paid document control assignment can build different evidence for a move into information governance.\n\nBy year five, compare income earned and debt carried, as well as which projects you can show. Match offers in one market for scope: who manages staff or vendors, who designs rules, who owns release evidence and who takes calls when launch work runs over. Use annual guaranteed pay at comparable hours. Put variable pay, paid leave, training funds and retirement on separate lines. Build a second calculation for contract work that includes downtime and business costs. A customer’s hourly billing rate pays for more than the specialist’s own time.",
+    "certs": [
+      {
+        "name": "Hiring and delegated authority",
+        "officialScope": "The U.S. occupational profiles describe duties and preparation. Hiring specifications and delegated authority set the relevant limits for this work.",
+        "workplaceBoundary": "Public-agency records rules vary. California’s State Archives maintains records management guidance for state agencies. Texas publishes a state records retention schedule with agency record series and disposition requirements.",
+        "verificationTips": "Verify which organization owns the schedule and who can approve a change before treating a policy role as platform authority.",
+        "officialLinks": [
+          {
+            "label": "BLS Administrative Services and Facilities Managers",
+            "href": "https://www.bls.gov/ooh/management/administrative-services-managers.htm",
+            "note": "How to Become One"
+          },
+          {
+            "label": "O*NET Administrative Services Managers",
+            "href": "https://www.onetonline.org/link/summary/11-3012.00#Tasks",
+            "note": "Occupational tasks, reported titles and work context"
+          },
+          {
+            "label": "California Secretary of State records management",
+            "href": "https://www.sos.ca.gov/archives/records-management-and-appraisal",
+            "note": "State agency records and retention"
+          },
+          {
+            "label": "Texas State Library records retention schedules",
+            "href": "https://www.tsl.texas.gov/slrm/rrs",
+            "note": "Texas state agencies retention schedule"
+          }
+        ]
+      },
+      {
+        "name": "Records management credentials",
+        "officialScope": "ICRM describes the Certified Records Manager and Certified Records Analyst routes with its own professional eligibility and examination requirements.",
+        "workplaceBoundary": "A credential can support a records application. Employer and statutory record owners still control schedule, hold and disposition decisions.",
+        "verificationTips": "Check whether the posting specifically values records design, an implementation portfolio or an ICRM credential.",
+        "officialLinks": [
+          {
+            "label": "Institute of Certified Records Managers",
+            "href": "https://www.icrm.org/",
+            "note": "CRM and CRA credentials"
+          },
+          {
+            "label": "O*NET Document Management Specialists",
+            "href": "https://www.onetonline.org/link/summary/15-1299.03#Tasks",
+            "note": "Occupational tasks, reported titles and work context"
+          },
+          {
+            "label": "NARA General Records Schedules",
+            "href": "https://www.archives.gov/records-mgmt/grs",
+            "note": "Federal records schedule index"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Price the work actually assigned",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Base and contingencies",
+        "question": "What cash is guaranteed, and which payments depend on year-end results, successful deployment or support hours?"
+      },
+      {
+        "label": "Responsibility level",
+        "question": "Will I inherit a team, vendor budget or approval chain, or a repository and its test and disposition portfolio?"
+      },
+      {
+        "label": "Work samples",
+        "question": "Can I observe a recent rejection of a readiness report and see the evidence the team needed to change its decision?"
+      },
+      {
+        "label": "Year-five comparison",
+        "question": "How much can I work while studying and how long would I need to stay to keep any employer funding?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check what you can learn and what you can live with",
+    "summary": "Score neither list. Use one to pick a skill and the other to decide whether a particular workplace arrangement is sustainable.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Service ownership",
+        "summary": "Write down the minimum service Purchasing needs while the files move, then assign a responsible team and a turnaround time.",
+        "interviewQuestions": [
+          "How do affected staff report problems after a change and who answers on the first week?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Retrieval testing",
+        "summary": "Build a miniature paired comparison with a current and retired version. Record the expected approved file and client group before running a search.",
+        "interviewQuestions": [
+          "Can I see an anonymized search acceptance test and its defect classification?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Evidence and permission",
+        "summary": "Draw a line from a requester to the person allowed to approve access and the platform administrator who applies it.",
+        "interviewQuestions": [
+          "Which access adjustments can I apply, and when must the information owner sign off?"
+        ]
+      },
+      {
+        "id": "skill-4",
+        "label": "Retention reasoning",
+        "summary": "Compare a file’s convenience to a retention or disposition rule that actually governs it. Write the unknowns before suggesting a change to a schedule.",
+        "interviewQuestions": [
+          "Who owns revision of your retention schedule when business functions change?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Negotiation time",
+        "summary": "Consider the attention it takes to mediate a conflict between departments whose work cannot both pause at the same hour.",
+        "interviewQuestions": [
+          "Who decides when deadlines conflict and how many services would I coordinate at once?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Focused review time",
+        "summary": "Set aside enough time to inspect a batch of document metadata with someone checking your work. Consider how you handle finding the same error repeatedly.",
+        "interviewQuestions": [
+          "How much of the position is mapping and review, and how is throughput balanced with correction quality?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Release hours",
+        "summary": "Identify which launch days would require evening or weekend coverage and whether a separate team supports users afterward.",
+        "interviewQuestions": [
+          "Do cutovers occur within business hours, and how would an after-hours shift be handled?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which system or service would I inherit in the first month?",
+      "Who can approve an exception when the data owner and department lead disagree?"
+    ],
+    "crossTrackNote": "The skills and conditions lists have different uses. Learning to test retrieval can be useful even if you decide against a deadline-heavy migration job.",
+    "offlinePrintHint": "Print the page and circle the deliverable you want to own. Write the working condition you need to check below it."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute practice: release a repository move",
+    "summary": "Choose one track. Use the paper cutover record and produce a short decision note. The published SharePoint version-history guide explains the file version concept and the NARA schedule index shows that a records rule is a separate input.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Case facts: ",
+    "factSummarySegments": [
+      {
+        "text": "Simulated cutover C3. Purchasing can pause edits Tuesday at 15:00. Finance can pause Wednesday at 17:00. Each department can hold its edit pause through release. A shared switch needs both pauses, one verified purchase handbook search and approved Finance reader access. Purchasing handbook v4 is approved, v3 retired. Query purchasing handbook placed v3 first at the test run. Finance reader access for the approved expense policy v2 is awaiting its designated records owner. Current service remains available. The services manager decides release. The specialist proposes the fix and tests again after the authorized administrator applies approved changes."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "SharePoint version history",
+        "href": "https://support.microsoft.com/en-us/sharepoint/data-and-lists/view-the-version-history-of-an-item-or-file-in-a-list-or-library",
+        "note": "Version history"
+      },
+      {
+        "label": "NARA General Records Schedules",
+        "href": "https://www.archives.gov/records-mgmt/grs",
+        "note": "Federal records schedule index"
+      }
+    ],
+    "taskA": {
+      "title": "Track A — Write the cutover decision",
+      "instruction": "State the earliest feasible joint window, what remains unavailable for signoff, who owns access approval, and what staff should use until release."
+    },
+    "taskB": {
+      "title": "Track B — Open the retrieval defect",
+      "instruction": "Write the exact query, observed result, expected approved version and one access test. Identify the approver and authorized executor, then state what you report back to the services manager."
+    },
+    "rubricTitle": "Review your handoff",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track. Meet the two common checks and the two checks for your chosen track.",
+    "rubricItems": [
+      "Common: Identify the failed handbook search and the unapproved Finance access.",
+      "Common: Leave combined release unconfirmed and name the services manager as release authority.",
+      "Track A: Identify Wednesday at 17:00 as the first possible joint window and preserve current service.",
+      "Track A: Assign Finance access approval to the records owner.",
+      "Track B: Reproduce the query and expected v4 result and test permitted Finance access after approval.",
+      "Track B: Route approved changes to the administrator and report retest evidence."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Wednesday at 17:00 is the first possible joint edit pause. I would leave current service available because the search still ranks retired v3 first and Finance access remains unapproved. The designated records owner needs to approve Finance access. We also need a verified search showing that v4 is the approved result. The administrative services manager decides whether to release C3 after both acceptance checks are documented.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The query purchasing handbook returned retired v3 first. Its expected approved result is v4. Finance access remains unapproved. The records owner must approve its reader access, and the authorized administrator applies approved changes. I would repeat the query and verify that a Finance reader with the approved access can retrieve the approved expense policy v2. I would submit both results to the services manager and leave the combined release unconfirmed until their decision."
+  },
+  "tools": {
+    "title": "Look for a next assignment that answers your question",
+    "summary": "Take the remaining issue from this comparison into one practical step. Choose between interests, working conditions, a new pair and writing a verification plan.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "60 questions",
+        "meta": "Interests",
+        "tone": "neutral",
+        "title": "Explore work interests",
+        "description": "Compare your interest in coordinating people and investigating information.",
+        "purposeHint": "Use during early exploration across industries.",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "ctaLabel": "Take the Holland test"
+      },
+      {
+        "id": "career",
+        "badge": "94 questions",
+        "meta": "Work style",
+        "tone": "accent",
+        "title": "Compare working conditions",
+        "description": "Check how you feel about interruptions, precise review and independently owning a queue.",
+        "purposeHint": "Use when both jobs sound attractive on paper.",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "ctaLabel": "Open the career test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two roles",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Compare document management with a records or technology occupation.",
+        "purposeHint": "Use to see if stewardship or system implementation is your interest.",
+        "href": "/en/career/compare",
+        "ctaLabel": "Open the comparison tool"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Action notes",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Save your interview questions",
+        "description": "Capture a question about cutover authority, schedule ownership or platform access.",
+        "purposeHint": "Use before you meet a potential manager.",
+        "href": "/en/career/interest-worksheet",
+        "ctaLabel": "Open the worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Administrative Services Managers",
+        "href": "/en/career/jobs/administrative-services-managers"
+      },
+      {
+        "label": "Document Management Specialists",
+        "href": "/en/career/jobs/document-management-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "Is a document management specialist just an office administrator with SharePoint?",
+      "answer": "It depends on what the employer will hold the person accountable for. If the output is a reliable record collection with metadata, approved permissions and independently reproducible retrieval, the document work is substantive. A service manager may also use SharePoint, but their performance can center on supplier coverage, internal customers or service delivery. Ask what a failed search or a staffing gap would require you to personally resolve. A shared tool does not make the jobs interchangeable."
+    },
+    {
+      "id": "faq-2",
+      "question": "Can I move from office services into document management?",
+      "answer": "Yes, when you can show how you manage information beyond building a folder tree. Add a sample file plan, metadata choices, a record owner, expected search outputs and a test of permissions. Explain what stays unresolved and who can authorize the next change. Public retention guidance gives you evidence to cite for the organization it governs. In an interview, show how the department can keep working while you correct a retrieval or access problem."
+    },
+    {
+      "id": "faq-3",
+      "question": "What is the pay difference after I account for contract terms?",
+      "answer": "A salaried services job can include base pay and variable performance compensation. A document project can use a salary, hourly schedule or individually negotiated contract. Find out whether vendor budgets, system design, authorized release or an information governance credential affects grade or bonuses. Avoid openings that give you only bulk copying or ticket forwarding with no ownership of a service decision or document acceptance test. For matched levels in the same city, compare guaranteed cash at equivalent hours, paid support, contract gaps, benefits, travel and paid learning time. Treat a residual BLS computer occupation figure as context only."
+    },
+    {
+      "id": "faq-4",
+      "question": "Does a records credential let me delete old documents?",
+      "answer": "A professional credential and disposition authority answer different questions. Disposition belongs to a governing schedule and the organization’s actual approvals, including any holds or exceptions. Read the authority and scope printed on a schedule before applying it. For example, federal agency records schedules are published by NARA, and California and Texas publish resources for state agencies within their own systems. Compare who recommends the schedule, who approves action and who has authorized access to execute it."
+    },
+    {
+      "id": "faq-5",
+      "question": "How can I tell a migration project from an ongoing job?",
+      "answer": "Look at the work after the launch. A temporary document role may end when metadata, version and access exceptions are handed over. An ongoing program also investigates recurring search issues, reviews governance changes and owns records procedures. On the services side, an implementation job can hand a new support process to a different manager, while an operations role keeps responding to users and vendors. Ask which recurring service and metrics you would own after the last planned transfer."
+    },
+    {
+      "id": "faq-6",
+      "question": "What can automation or AI do for records work in 2026?",
+      "answer": "SharePoint version history can track revisions when configured, and Microsoft Purview can apply supported retention and disposition workflows. In enabled Microsoft Teams meetings, Copilot can summarize discussions and suggest follow-up actions. A good summary cannot substitute for a check of approved version, permissions or retention authority. The specialist verifies provenance and documents defects for the owner. The services manager decides whether the user support and cutover conditions have been met. Review how the employer tests sensitive access and handles approved records in its actual implementation."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "source-1",
+      "title": "Occupations and preparation",
+      "links": [
+        {
+          "label": "O*NET Administrative Services Managers",
+          "href": "https://www.onetonline.org/link/summary/11-3012.00#Tasks",
+          "note": "Occupational tasks, reported titles and work context"
+        },
+        {
+          "label": "O*NET Document Management Specialists",
+          "href": "https://www.onetonline.org/link/summary/15-1299.03#Tasks",
+          "note": "Occupational tasks, reported titles and work context"
+        },
+        {
+          "label": "BLS Administrative Services and Facilities Managers",
+          "href": "https://www.bls.gov/ooh/management/administrative-services-managers.htm",
+          "note": "How to Become One"
+        }
+      ]
+    },
+    {
+      "id": "source-2",
+      "title": "National earnings and coverage",
+      "links": [
+        {
+          "label": "May 2025 national wages for Administrative Services Managers",
+          "href": "https://www.onetonline.org/link/localwages/11-3012.00",
+          "note": "United States row; annual 10th / 25th / median / 75th / 90th percentile"
+        },
+        {
+          "label": "May 2025 national wages for Document Management Specialists",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.03",
+          "note": "United States row; annual 10th / 25th / median / 75th / 90th percentile"
+        },
+        {
+          "label": "BLS May 2025 national OEWS employment",
+          "href": "https://www.bls.gov/news.release/ocwage.htm",
+          "note": "Table 1, detailed six-digit SOC rows"
+        },
+        {
+          "label": "May 2025 OEWS Survey Methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Concepts, pages 2–4"
+        },
+        {
+          "label": "BLS percentile wages",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentile definitions"
+        }
+      ]
+    },
+    {
+      "id": "source-3",
+      "title": "Records scope and retention",
+      "links": [
+        {
+          "label": "NARA General Records Schedules",
+          "href": "https://www.archives.gov/records-mgmt/grs",
+          "note": "Federal records schedule index"
+        },
+        {
+          "label": "California Secretary of State records management",
+          "href": "https://www.sos.ca.gov/archives/records-management-and-appraisal",
+          "note": "State agency records and retention"
+        },
+        {
+          "label": "Texas State Library records retention schedules",
+          "href": "https://www.tsl.texas.gov/slrm/rrs",
+          "note": "Texas state agencies retention schedule"
+        },
+        {
+          "label": "Institute of Certified Records Managers",
+          "href": "https://www.icrm.org/",
+          "note": "CRM and CRA credentials"
+        }
+      ]
+    },
+    {
+      "id": "source-4",
+      "title": "Portfolio references",
+      "links": [
+        {
+          "label": "NARA GRS 5.1 Common Office Records",
+          "href": "https://www.archives.gov/files/records-mgmt/grs/grs05-1.pdf",
+          "note": "Items 010 and 020"
+        },
+        {
+          "label": "NARA GRS 5.2 Transitory and Intermediary Records",
+          "href": "https://www.archives.gov/files/records-mgmt/grs/grs05-2.pdf",
+          "note": "Items 010 and 020"
+        },
+        {
+          "label": "Texas Comptroller state procurement manual",
+          "href": "https://comptroller.texas.gov/purchasing/publications/procurement-contract.php",
+          "note": "Procurement and Contract Management Guide"
+        }
+      ],
+      "requiresPlugin": "thirtyDay"
+    },
+    {
+      "id": "source-5",
+      "title": "Version, access and release tools",
+      "links": [
+        {
+          "label": "SharePoint version history",
+          "href": "https://support.microsoft.com/en-us/sharepoint/data-and-lists/view-the-version-history-of-an-item-or-file-in-a-list-or-library",
+          "note": "Version history"
+        },
+        {
+          "label": "Microsoft SharePoint permissions",
+          "href": "https://learn.microsoft.com/en-us/sharepoint/modern-experience-sharing-permissions",
+          "note": "Group-based permissions / sharing"
+        },
+        {
+          "label": "Microsoft Purview records management",
+          "href": "https://learn.microsoft.com/en-us/purview/records-management",
+          "note": "Records, file plan and disposition"
+        },
+        {
+          "label": "Copilot in Microsoft Teams meetings",
+          "href": "https://support.microsoft.com/en-us/office/use-copilot-in-microsoft-teams-meetings-0bf9dd3c-96f7-44e2-8bb8-790bedf066b1",
+          "note": "Summarize discussion, action items"
+        }
+      ]
+    },
+    {
+      "id": "source-6",
+      "title": "Pay and training comparisons",
+      "links": [
+        {
+          "label": "DOL overtime",
+          "href": "https://www.dol.gov/agencies/whd/overtime",
+          "note": "Covered nonexempt employees"
+        },
+        {
+          "label": "Federal Student Aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Compare aid offers and net price"
+        },
+        {
+          "label": "U.S. DOL Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/",
+          "note": "Paid jobs and indicated sponsor opportunities"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build four independent work samples",
+    "summary": "Choose the service or repository track. All materials are available as public reference documents in the source list. Build on the general concepts with a fresh paper scenario and use invented data for the files and stakeholders.",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "Office service continuity",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use NARA’s public GRS 5.1 as a source to distinguish two kinds of office records. Make a one-page service map for four invented shared services and label which ones produce records, who can act on them, and what still needs local review."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Take a public procurement guidance checklist from the Texas Comptroller. Write an internal request for an office printing service with two measurable service outcomes and a separate approval step. Another person should be able to identify whose authority is needed."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a change communication for a reference-library move affecting three different departments. Include alternate access, the review cutoff and one channel for help. Test it with a reader who must identify where to go if their critical file fails to open."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a one-page operating review using a miniature log of six service incidents you invented. Show how you calculated a repeat issue count and propose one decision, its owner and a measurable follow-up."
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "Document retrieval and governance",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "From NARA GRS 5.2, identify a federal transitory and an intermediary category. Contrast the record descriptions in a two-row file plan, label their federal scope and explain how you would seek local disposition instructions for a private example."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use Microsoft’s public SharePoint version-history documentation to build an eight-file paper inventory. Record current, earlier and missing states, and trace the expected approved record for two document classes. A reviewer should be able to reproduce your result from the inventory."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use Microsoft’s public SharePoint sharing guidance to draw three reader roles and a document-access matrix. Write four permission checks, with one allowed, one rejected and one unconfirmed case demonstrable from the matrix."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Using public Purview documentation, create a mock disposition review log for four example records. Mark the schedule source, any hold status and the approval you would need. A reviewer can compare each pending decision with the source authority and see which step you cannot take yet."
+          }
+        ]
+      }
+    ]
+  }
+}

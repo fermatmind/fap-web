@@ -1,0 +1,589 @@
+{
+  "pairId": "biologists-vs-microbiologists",
+  "locale": "zh-TW",
+  "title": "生物學研究人員 vs 微生物研究人員：一筆觀測能不能引用，一份品質報告能不能交複核",
+  "shortTitle": "生物學研究人員 vs 微生物研究人員",
+  "description": "臺灣生物學研究重證據，食品微生物研究也會交付可以回查的文件。從觀測引用、批號和簽署看工作差異及薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "公開研究摘要漏寫一筆觀測出處，而品質桌上四份批次文件有舊版報告及未簽署的文件。想判斷觀測涵蓋與引用分寸，可以先試生物學。想在食品相關的微生物研究裡留清楚的批次、版本和待審，看看微生物研究。食品僅是一個場域，面談要查實際研究與品質分工。",
+    "roleA": {
+      "badgeTitle": "生物學研究人員",
+      "riasecLabel": "何倫 ICR",
+      "aliases": "生物研究人員、生物科學研究助理",
+      "keywords": "觀測出處、資料範圍、摘要引用"
+    },
+    "roleB": {
+      "badgeTitle": "微生物研究人員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "微生物學研究人員、微生物研究助理、食品微生物研究方向",
+      "keywords": "研究紀錄、報告索引、品質文件"
+    },
+    "interviewBoundaryTitle": "拿一份假設交件確認真正日常",
+    "interviewBoundaryQuestions": [
+      "生物學要主責資料解釋，還是管理物種名錄與來源？",
+      "微生物研究職和品管簽署分在不同組嗎？研究報告最後由誰看？"
+    ],
+    "riasecBoundaryNote": "生物學的何倫前三是研究、事務、實作；微生物為研究、實作、事務。先辨認喜歡的工作，再另核職務學歷、工作條件和授權。"
+  },
+  "topology": {
+    "title": "兩份查核表，一份管引用，一份管批次和簽章",
+    "summary": "用相同的版本概念核不同東西。生物學核發現的證據和條件，微生物職位在品質文件分工時核對報告和責任人。兩端要先知道這份紙能回答哪個問題。",
+    "ariaLabel": "左是觀測引用，右是食品品質文件，中間是版本、缺件與責任。",
+    "leftZoneTitle": "從摘要回查資料集和觀測",
+    "leftSteps": [
+      {
+        "title": "確認出處",
+        "detail": "將資料集來源、出現紀錄的識別碼及觀測日期拆三欄，留下引用頁讀到的版本。"
+      },
+      {
+        "title": "釐清能引用的範圍",
+        "detail": "看每筆觀測可支持的時間和內容。欠來源就留待核，別加成推論。"
+      },
+      {
+        "title": "整理可以交的稿件",
+        "detail": "附引用索引和勘誤備註，稿件交研究主責核定，後續異動仍可追查。"
+      }
+    ],
+    "centerZoneTitle": "交可用的紙，並標缺口不靠猜",
+    "upperBridge": {
+      "title": "方法能共用",
+      "line1": "紀錄有來源、狀態和異動軌跡",
+      "line2": "觀測與品質檔案各按自己的條件核對"
+    },
+    "lowerBridge": {
+      "title": "核定人分工",
+      "line1": "探問是研究報告還是品管職責",
+      "line2": "資料送出後由哪個角色維護"
+    },
+    "rightZoneTitle": "先查資料包能否進下一手",
+    "rightSteps": [
+      {
+        "title": "逐批對文件",
+        "detail": "從批號查對應報告號和版次，另看附件有沒有缺。"
+      },
+      {
+        "title": "查複核有沒有完成",
+        "detail": "同一批文件可以有新舊兩版；現行版欠簽署或日期，就把不完整原因保留。"
+      },
+      {
+        "title": "異常交到適當角色",
+        "detail": "報告簽署人處理有效版次和複核，品質主管依職掌決定進度。記錄文件狀態，不自行放行。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列看研究與品質交接各要負責什麼",
+    "summary": "初始五列看成果、場域、工具、工作負擔及權責，展開其餘 2 列看學歷與發展。",
+    "roleAColumn": "生物學研究人員",
+    "roleBColumn": "微生物研究人員",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合學歷與發展",
+    "rows": [
+      {
+        "id": "result",
+        "dimension": "交付文件",
+        "roleA": "整理物種與環境觀測，交可對照的紀錄清單、資料來源與研究摘要。結論限制要留在正文，例如填的是一次觀測，尚欠證據推論整季變化。",
+        "roleB": "食品研發人員整理已取得的觀察紀錄，標明各批可比較的條件及限制，將摘要交研究主管。品質文件另行查批號、報告版次與簽署，再交相應權責人員。",
+        "defaultVisible": true
+      },
+      {
+        "id": "place",
+        "dimension": "工作場域及合作",
+        "roleA": "大學、研究機構、研究站及典藏資料團隊可依不同題目安排外勤及長期追蹤。和機構、來源提供者及其他研究人員協調哪些資訊可供引用。",
+        "roleB": "可在學研或食品等產業研究團隊工作。食品場景需和文件管理、品管或品質主管交接，留意研究案交付及公司品質簽核屬不同職掌。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具與表頭",
+        "roleA": "用試算表整理出現紀錄、調查次序及出處，也可用 R 或日誌管理研究版本。需要區分觀測日期、匯入日期及摘要截點，以便查時間範圍。",
+        "roleB": "文件版控、報告編號清單及可查原始紀錄的品質管理工具可用於對照。實際檔案可能用 LIMS 系統或機構指定資料夾，欄位至少確認批號、報告版次、複核及原檔。",
+        "defaultVisible": true
+      },
+      {
+        "id": "pressure",
+        "dimension": "工作的負擔",
+        "roleA": "研究結論需要經得起質疑，雨季或觀測窗口錯過後未必補得回。文稿趕交時，還要把修訂摘要、舊圖或欄位名稱一併追查。",
+        "roleB": "遇批次報表日期重疊或報告版本補件，要能先留下待決狀態，再查誰可複核。研究與品質兩端的交件時間可能彼此牽動，先問調整和代理安排。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "誰能確認哪一步",
+        "roleA": "作者核對引用及資料可支持的說法，負責人依來源授權與所內程序決定釋出。更正之前要保留舊版及理由，讓外部讀者正確引用。",
+        "roleB": "研究人員或文件協作者可初核資料。企業指引分品質主管及報告簽署人等角色，簽署與產品處置還要看雇主制度與 適用法規。",
+        "defaultVisible": true
+      },
+      {
+        "id": "hiring",
+        "dimension": "入行學歷與作品",
+        "roleA": "中研院生多中心魚類族群研究助理的一次公告要求生命科學相關碩士以上，有生態及統計經驗更好。帶能回查來源及限定結論的一頁作品。",
+        "roleB": "生展新營廠醱酵研究員校園徵才簡章列食品科學、生物科技與食品安全等系所人才，品管員另列職務。問自己申請的是研究、檢驗或文件品質；可用紙面報告版次對照展示細心。",
+        "defaultVisible": false
+      },
+      {
+        "id": "development",
+        "dimension": "後續想往哪個方向",
+        "roleA": "可往研究、典藏、開放資料或環境調查支援。面談核你能否從整理資料發展到提研究問題與撰寫方法，確認研究成果的作者分工。",
+        "roleB": "可往研究專案、報告品質及產業協作發展。想做品質主責時，先確認接受何種訓練、如何正式授權以及誰審查，研究與品管的升遷路徑分開看。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同一天有引用缺口與品管文件待補",
+    "summary": "研究團隊整理展示板，食品相關小組要把四份模擬批次文件交複核。所有人只看紙面清單。",
+    "triggerLabel": "文件桌第二版：",
+    "triggerBody": "觀測 K11、K12 出處可查，K13 缺原資料集。F11、F14 有第二版報告及簽署，F12 只有第一版，F13 有第二版但沒簽。",
+    "triggerCaveat": "題內只就文件齊備作初核，沒有真實食物，也沒有產品安全結論。主持人核交件，承辦再登錄。",
+    "rows": [
+      {
+        "stage": "摘要卡的來源先整理",
+        "roleLabel": "生物學研究人員",
+        "tone": "roleA",
+        "verifiedFacts": "K11、K12 有能查對的資料集。",
+        "openGaps": "K13 來源不詳，無法引用其觀測。",
+        "actionAndApproval": "放入待補欄，請資料提供者補出處再審。"
+      },
+      {
+        "stage": "四包批次逐一核對",
+        "roleLabel": "微生物研究人員",
+        "tone": "roleB",
+        "verifiedFacts": "F11、F14 文件齊備，可送複核。",
+        "openGaps": "F12 欠第二版，F13 欠正式簽署。",
+        "actionAndApproval": "分別找文件承辦補版及由報告簽署人確認，缺件先保留。"
+      },
+      {
+        "stage": "交件留不確定事項",
+        "roleLabel": "微生物研究人員",
+        "tone": "roleB",
+        "verifiedFacts": "兩張清單有第二版和分工。",
+        "openGaps": "報告未判定產品安全，待補文件未結案。",
+        "actionAndApproval": "主持人先核本次交件，承辦據此記錄。品質主管管後續。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "報告回查得到，缺什麼不必口頭猜",
+    "recoveryAcceptanceCriteria": "下個人能數出可引用、待找來源、齊備及待補的清單。看清報告簽署、交件核定、登錄與品質決策屬何人。",
+    "defenseLayerNote": "比齊備先定義這次用哪一版。空白欄保留，請有權者補證據，不覆蓋舊紀錄。"
+  },
+  "payAndCerts": {
+    "title": "臺灣的薪資範圍與食品品質權責",
+    "summary": "生物學和微生物研究有機構聘用與企業職務，先把職級與工作內容對齊，食品品質另確認雇主類別和實際分工。",
+    "salaryHeading": "合併職類及製造業皆無單職數字",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本表 3，生命科學及生物科技專業人員（含生態環境）在 114 年 7 月底在職全時受僱員工中，7 月平均經常性薪資為新臺幣 62,095 元。表 5 製造業總計同列 51,632 元，食品及飼品製造業的這一群未發布數字。合併職類沒有把生物學與微生物研究分列，總製造業也不能當食品業行情。調查排除金門、連江及公共行政業，另排除自營作業者、無酬家屬工作者和未領薪雇主等。\n\n學研助理可依月薪、學歷或年資敘薪，再問固定津貼、期末及續聘。企業微生物研究可有基本月薪、職務及輪班津貼、績效或分紅；品管與研究另看實際聘書。如果外部提供報告或研究服務，按約定付款節點與成果範圍另計，避免和受僱月薪直接相加。\n\n同城同級先比本期保障收入、工時成本、差旅或輪班與年終條件，再看有效續聘。113 年全年薪資所得的樣本用全年均在職的全時受僱員工，與 114 年 7 月底的在職口徑不同。用聘書的固定月數算，不將七月月薪乘十二當公布的全年度所得。",
+    "certs": [
+      {
+        "name": "研究學歷與職缺名",
+        "officialScope": "中研院生多中心魚類族群助理例要求生命科學相關碩士以上；食品企業校園徵才例將醱酵研究員和食品品管員分列。",
+        "workplaceBoundary": "學歷及相關系所是徵才樣本的篩選理由，實際研究、檢驗、品質行政與簽署要查分工。",
+        "verificationTips": "面談可帶摘要查核或報告版本表，要求核職缺職稱對應的內容。",
+        "officialLinks": [
+          {
+            "label": "生展校園徵才文件",
+            "href": "https://careerservice.npust.edu.tw/WebFiles/276a34d4-973b-4be9-a95a-6f0b1d151225.pdf#page=3",
+            "note": "研究和品管職缺分列。"
+          }
+        ]
+      },
+      {
+        "name": "食品業者的法定規範",
+        "officialScope": "《食品安全衛生管理法》第 8 條要求食品業者遵守食品良好衛生規範。第 9 條有來源文件與公告類別規模適用追溯要求。",
+        "workplaceBoundary": "法定義務落在適用的業者。研究人員可以交可回查的材料，依機構程序指定人員複核。",
+        "verificationTips": "看產品、業者類別與僱用工作分派，新聞說明不能代替現行適用條文。",
+        "officialLinks": [
+          {
+            "label": "食品安全衛生管理法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001",
+            "note": "第8、9條。"
+          },
+          {
+            "label": "食品良好衛生規範準則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040122",
+            "note": "現行條文及生效標示。"
+          }
+        ]
+      },
+      {
+        "name": "食品檢驗分析技術士與授權",
+        "officialScope": "食品業者設置實驗室的企業指引寫有優先聘具有食品檢驗分析技術士證照等人員，並列品質主管、報告簽署人。",
+        "workplaceBoundary": "適用資格及授權依實際機構和法規。證照可供查核，研究職稱或證照不直接確認該份報告權限。",
+        "verificationTips": "看雇主是否要求乙級或丙級，問誰有報告簽署與更正的正式權限。",
+        "officialLinks": [
+          {
+            "label": "食品所企業指引 PDF",
+            "href": "https://mms.firdi.org.tw/uploads/fl/imp/5281_20240529200303769.pdf#page=3",
+            "note": "紀錄管制及人員章。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把固定給付和簽署條件問清楚",
+    "interviewChecklistQuestions": [
+      {
+        "label": "定級",
+        "question": "學位、研究成果、品質責任各是否影響核薪？"
+      },
+      {
+        "label": "給付",
+        "question": "每月保障、出差或輪班和變動獎金如何列？"
+      },
+      {
+        "label": "分工",
+        "question": "誰必須複核，遇簽署人請假會走哪個代理程序？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週從摘要索引做到可以拿去面談的品質清單",
+    "summary": "資料全部採自訂代碼。讀公開欄位、行政及權責說明即可，避免把真實批號或個資帶進作品。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "生物學研究人員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀 TBN 觀測紀錄說明，為三筆模擬觀測寫出現編號、觀測日和來源，表頭註明紙面資料。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "借 TBN 資料集公開說明寫兩張資料來源卡，一張明確標出缺出處，寫需補什麼才能引用。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀 TaiBIF 欄位標準，將每筆觀測和它對應的事件寫在兩張紙上，指出同一事件可有兩筆觀測。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "看 TBN 欄位說明，把三筆紀錄改成一頁摘要引用索引，請同學核有出處及可引用的筆數。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "微生物研究人員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀食品所企業指引 PDF 第3頁紀錄管制，把自訂批號、報告版次及簽署欄畫成一張空表，明記只核文件。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "借食藥署中小型食品製造業自檢表的批號與異常表欄，填四個自訂代碼，讓兩份有不同的缺件。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "續讀食品所企業指引人員角色，寫一筆待補版與一筆待簽的交接，指定文件承辦、簽署人和品質主管。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "用自檢表第二頁的簽名欄和紀錄提醒回查交件，保留原始行及更正理由，說明紙面複核何時可開始。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "選擇你能耐心做完的審查工作",
+    "summary": "分開勾想做的能力和可接受的工作安排，再把問題帶到兩份職缺面談。",
+    "skillsHeading": "用作品展示來源和權責",
+    "skillsOptions": [
+      {
+        "id": "cite",
+        "track": "roleA",
+        "label": "能指出引用缺在哪一層",
+        "summary": "知道原始紀錄、資料集和摘要欄不同，會保留出處。",
+        "interviewQuestions": [
+          "誰提供出處更正及保留舊版？"
+        ]
+      },
+      {
+        "id": "limit",
+        "track": "roleA",
+        "label": "會標結論的適用時間",
+        "summary": "能說明一次觀測的範圍，指出增加何種證據才能比較。",
+        "interviewQuestions": [
+          "研究摘要有讀者回報時怎麼修？"
+        ]
+      },
+      {
+        "id": "quality",
+        "track": "roleB",
+        "label": "會在一張表核批號與版次",
+        "summary": "能指出缺第二版或缺簽署，分開待處理。",
+        "interviewQuestions": [
+          "文件索引怎麼對應正式報告？"
+        ]
+      },
+      {
+        "id": "who",
+        "track": "roleB",
+        "label": "能讓下一手知道找誰",
+        "summary": "用角色、日期及缺件理由交班。",
+        "interviewQuestions": [
+          "缺件會交研究、品管還是品質主管？"
+        ]
+      }
+    ],
+    "conditionsHeading": "要維持的工作節奏",
+    "conditionsOptions": [
+      {
+        "id": "source",
+        "track": "roleA",
+        "label": "可反覆核對舊摘要",
+        "summary": "可能需要回看舊圖、研究版本和文獻。",
+        "interviewQuestions": [
+          "資料補件和實地工作時間如何排？"
+        ]
+      },
+      {
+        "id": "deadline",
+        "track": "roleB",
+        "label": "可接受集中交付的追件",
+        "summary": "簽署、補版與跨部門協作會拉長文件結案。",
+        "interviewQuestions": [
+          "如果簽署人外出如何代理？"
+        ]
+      },
+      {
+        "id": "split",
+        "track": "roleB",
+        "label": "能長期做研究與品管的交接",
+        "summary": "兩邊受時間及責任制約不同，需協調才知道可交。",
+        "interviewQuestions": [
+          "績效按研究成果還是文件結案計？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請用匿名例子示範一份研究紀錄經誰核到可用？"
+    ],
+    "crossTrackNote": "研究職和品質角色都要求理由可回查。若同一人兼作兩者，問清改研究稿及追簽署的工時和權責。",
+    "offlinePrintHint": "各圈一個自己能交付的文件和想問的時程。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：找出不能引用的觀測和待補的報告",
+    "summary": "任選一軌依離線卡寫清單。保留可採用、待補、誰負責和什麼仍未知，先作答再展開樣答。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開的文件品質表樣：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "食藥署食品安全監測自檢表",
+        "href": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?cid=50455&id=f639083892629166405&type=2#page=2",
+        "note": "原表第 1 頁列監測計畫版次，第 2 頁列批號、檢查與簽名。本題的同批報告第二版與簽署條件取自下方匿名題卡。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "第二版交接清單的公開摘要有 K11、K12、K13 三則觀測。K11 和 K12 可追到原資料集，K13 有紀錄號、沒有原資料集。食品紙面文件要求同一批第二版報告及簽署。F11 與 F14 都有，F12 只有已簽第一版，F13 有第二版但無正式簽署。題內主持人核准本次交件，承辦登錄；原資料提供者補引用出處，文件承辦補版，報告簽署人查簽署。此處的齊備只准交文件複核，沒有任何產品安全結論。",
+    "taskA": {
+      "title": "A 軌｜交公開摘要來源索引",
+      "instruction": "寫可引用和待補的筆數、代碼、原因及找誰，另註版次與核准次序。"
+    },
+    "taskB": {
+      "title": "B 軌｜交食品報告文件清單",
+      "instruction": "各寫齊備和待補文件組，逐一說明待補原因與接手人。寫清可到哪一步及誰核交接。"
+    },
+    "rubricTitle": "四個條件讓接手者查得出理由",
+    "rubricHeading": "共用兩項再加所選軌兩項",
+    "rubricPassRule": "任一軌四項需全對，不能把文書齊備推成產品安全。",
+    "rubricItems": [
+      "共用：標第二版清單及沒有產品安全判定。",
+      "共用：主持人核交件，承辦依核可登錄。",
+      "A軌：K11、K12 兩筆可用，K13 一筆待補。",
+      "A軌：保留 K13 紀錄號，找原資料提供者補資料集。",
+      "B軌：F11、F14 齊備，可送文件複核。",
+      "B軌：F12 由文件承辦補第二版，F13 由報告簽署人確認。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "第二版摘要有二筆可引用，K11、K12，一筆待補為 K13。保留 K13 編號，請原資料提供者補來源資料集。主持人核交件，承辦再登錄。本清單沒有產品安全判定。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "第二版文件表列 F11、F14 齊備，可送文件複核。F12 只有第一版，交文件承辦補第二版；F13 第二版未簽，交報告簽署人確認。主持人先核，承辦再登錄。尚無產品安全判定。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "看看你喜歡哪種資料查核",
+        "description": "在引用、研究摘要與品質文件中選你想多做的部分。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核寫作和跨組工作偏好",
+        "description": "檢查你對研究周期、品質交接和定期回查的想法。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "比較訪查、研究與品管職務",
+        "description": "找最貼近你讀過的同城工作說明，再看另一組職務。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "記下你能展示的版本索引",
+        "description": "用探索表列一份交付和最想知道的簽署責任。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "生物學研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/biologists"
+      },
+      {
+        "label": "微生物研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/microbiologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "生物學和微生物都是研究，日常選擇如何有差異？",
+      "answer": "生物學場景可偏向生物觀測、典藏和研究解釋。微生物研究也可能在學研或企業，食品情境會另做研究文件和品質交接。用實際交付、科技或品管分工及場域，比光看名稱更清楚。"
+    },
+    {
+      "id": "pay",
+      "question": "臺灣兩職怎麼比較薪資與加薪機會？",
+      "answer": "先拆固定月薪、保障月數、津貼及浮動績效，另看研究續聘和企業輪班。定級可依學歷、研究責任、跨組交付或是否接品質複核，不把不同職級一起比。避開未寫加班及代理、以預估獎金充作保障的說法。同城同級拿兩份聘書換保障年額、工時和成本。"
+    },
+    {
+      "id": "entry",
+      "question": "有食品檢驗分析技術士，能直接做微生物研究人員嗎？",
+      "answer": "證照用途看職缺與機構，企業指引將其列作相關技術人員可優先聘用的條件之一。研究職可有相關科系、研究成果或經驗要求；警惕以證照直接推論報告責任或僱用級別。"
+    },
+    {
+      "id": "report",
+      "question": "食品批號與報告對得上，產品就可放行嗎？",
+      "answer": "這只能確認指定文件欄位。品質決策要由機構授權角色依適用流程、完整證據與權限判定。初核者應寫文件齊備或待複核，避免替正式決策下結論。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 會把研究資料或品質文書都自動核完嗎？",
+      "answer": "可先比對版次、批號和缺欄，整理摘要或更正通知草稿。若規則沒定好，工具可能把簽名空格當通過或將同名圖視為同一來源。人工仍核證據、版本、簽署權及有何缺件，再由有權者決定。"
+    },
+    {
+      "id": "old",
+      "question": "收到舊版報告時，能直接把版號改掉嗎？",
+      "answer": "記收到的舊版及時間，依文件管理找正確的現行報告；記明誰更正與需重審項，保留原始紀錄。用有權的簽署或確認文件覆核變更。"
+    },
+    {
+      "id": "paper",
+      "question": "沒有實務資源，想用作品測試合適度有做法嗎？",
+      "answer": "先用四組模擬文件和公開表單欄練判讀，不需要物料。A 軌交帶出處的引用索引，B 軌交批次及版次差異、待複核角色與限制。面談清楚說這是文書情境練習。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "臺灣研究及食品職缺樣本",
+      "links": [
+        {
+          "label": "中研院生物研究助理",
+          "href": "https://biodiv.sinica.edu.tw/zh_joinus-20251117021325",
+          "note": "職務與學歷。"
+        },
+        {
+          "label": "生展校園徵才簡章",
+          "href": "https://careerservice.npust.edu.tw/WebFiles/276a34d4-973b-4be9-a95a-6f0b1d151225.pdf#page=3",
+          "note": "校園徵才按職分列新營廠研究與品管工作。"
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "公開文書材料",
+      "links": [
+        {
+          "label": "TBN 觀測紀錄",
+          "href": "https://www.tbn.org.tw/about/faq/80178775",
+          "note": "來源欄及時間。"
+        },
+        {
+          "label": "TBN 資料集",
+          "href": "https://www.tbn.org.tw/about/faq/80178776",
+          "note": "集合層級出處。"
+        },
+        {
+          "label": "TaiBIF 標準化",
+          "href": "https://portal.taibif.tw/zh-hant/open-standard",
+          "note": "出現紀錄及事件。"
+        },
+        {
+          "label": "TBN 下載欄位",
+          "href": "https://www.tbn.org.tw/about/faq/82958628",
+          "note": "欄位可直接閱讀。"
+        },
+        {
+          "label": "食品所企業指引",
+          "href": "https://mms.firdi.org.tw/uploads/fl/imp/5281_20240529200303769.pdf#page=3",
+          "note": "紀錄管制和人員角色。"
+        },
+        {
+          "label": "食藥署中小型食品業者自檢表",
+          "href": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?cid=50455&id=f639083892629166405&type=2#page=2",
+          "note": "第 1 頁為監測計畫版次，第 2 頁列批號、檢查與簽名。紙面報告的第二版與簽署門檻由題目設定。"
+        }
+      ]
+    },
+    {
+      "id": "pay_law",
+      "title": "職類薪資及法規",
+      "links": [
+        {
+          "label": "勞動部 114 職類別薪調合訂本",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "表3及表5。"
+        },
+        {
+          "label": "食品安全衛生管理法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001",
+          "note": "第8、9條。"
+        },
+        {
+          "label": "食品良好衛生規範準則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040122",
+          "note": "食品業者的文件保存相關規定。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,556 @@
+{
+  "pairId": "craft-artists-vs-jewelers-and-precious-stone-and-metal-workers",
+  "locale": "zh-TW",
+  "title": "工藝創作者 vs 珠寶金工與貴金屬技術人員：胸針圖文可送內審，尺寸過關就能驗收嗎",
+  "shortTitle": "工藝創作者 vs 珠寶金工與貴金屬技術人員",
+  "description": "以同一胸針委託比較工藝創作與珠寶金工的展示資料、尺寸核對、委託驗收、證照及臺灣薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "胸針 H2 的正面圖 M2 已核供內審，仍缺圖像公開同意；紙面標 28 毫米符合委託寬度，卻未見連接檢核紀錄。工藝創作者交展品圖文與使用範圍。珠寶金工與貴金屬技術人員核規格、材料證據及驗收紀錄。",
+    "roleA": {
+      "badgeTitle": "工藝創作者",
+      "riasecLabel": "何倫 ARE",
+      "aliases": "工藝創作、飾品創作",
+      "keywords": "圖文授權、展示方向、作品卡"
+    },
+    "roleB": {
+      "badgeTitle": "珠寶金工與貴金屬技術人員",
+      "riasecLabel": "何倫 RAC",
+      "aliases": "珠寶金工、首飾技術",
+      "keywords": "委託驗收、材料證明、實物檢核"
+    },
+    "interviewBoundaryTitle": "想把一件作品說清楚，還是把委託規格查清楚",
+    "interviewBoundaryQuestions": [
+      "作品的圖與說明可由我提案並保留署名嗎？",
+      "我有權查委託原件和驗收證明，並保留未確認嗎？"
+    ],
+    "riasecBoundaryNote": "何倫前三，工藝為藝術、實作、企業，獨立簡碼 AR。珠寶金工為實作、藝術、事務，簡碼 RAC。喜歡精細作品是共同點，日常要交的證明不同。"
+  },
+  "topology": {
+    "title": "胸針進內審，把展示資料與委託驗收拆開",
+    "summary": "展示同一件作品要標識別、正面及圖文的使用；驗收則把委託文件、標示尺寸與實物檢核各放一欄。任何一邊的同意只管當次核准用途。",
+    "ariaLabel": "左為工藝展示件，右為珠寶金工驗收，中間是同一胸針的代號和版本。",
+    "leftZoneTitle": "展示記正面與用途",
+    "leftSteps": [
+      {
+        "title": "建立作品卡",
+        "detail": "記作品代號、材質說明、圖版與展示朝向。照片、草圖和實物紀錄各附來源。"
+      },
+      {
+        "title": "對照支持的描述",
+        "detail": "為觀眾看到的正面圖與創作者說明核稿。材料宣稱與圖像授權需要證明，不能因有圖就推定。"
+      },
+      {
+        "title": "送展務或委託方確認",
+        "detail": "展示文字可先核內審；公開刊登、販售、實際展示及轉授權看契約和批准。"
+      }
+    ],
+    "centerZoneTitle": "版號可共用，權利和品質須各有原件",
+    "upperBridge": {
+      "title": "展務回件",
+      "line1": "同一圖版能否公開",
+      "line2": "缺書面同意就保留"
+    },
+    "lowerBridge": {
+      "title": "驗收回件",
+      "line1": "紙面數字與實物檢核",
+      "line2": "原件沒到就不填完成"
+    },
+    "rightZoneTitle": "委託驗收記規格和缺證",
+    "rightSteps": [
+      {
+        "title": "讀委託和紙面規格",
+        "detail": "同一委託可有版次、外觀、尺寸與合約允許的差異。先對證明及其保存人，有實物時由權責者依約驗收。"
+      },
+      {
+        "title": "把紙面數字和實物證明分開",
+        "detail": "設計標註可與委託範圍比較；實物檢核、材料證書及交付同意另立欄位。"
+      },
+      {
+        "title": "留驗收證明的待辦",
+        "detail": "找實物驗收負責人拿記錄。向主管送的是內部待查表，買方同意與完工狀態依委託約定。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "工藝與珠寶金工都會碰樣件，核可用途不同",
+    "summary": "先看五列，從交件、證據、工具、權限與對口比較。展開 2 列查看入行與工作代價。",
+    "roleAColumn": "工藝創作者",
+    "roleBColumn": "珠寶金工與貴金屬技術人員",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合入行與工作代價",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "日常交付物",
+        "roleA": "交作品及說明，留下材質、尺寸標、主要觀看方式和圖像使用紀錄。可解釋某種外觀為何是作品一部分。",
+        "roleB": "交符合委託規格的成件查驗資料及交付記錄。紙面底稿能看出尺寸或材質靠哪個原件支持。",
+        "defaultVisible": true
+      },
+      {
+        "id": "proof",
+        "dimension": "什麼算有證據",
+        "roleA": "照片版號、作者敘述、材質出處和可公開文字用途。展示同意若只限內部，另查公開所需授權。",
+        "roleB": "核委託原件、對應版圖、實物檢核紀錄與材料證明。示意尺寸只能預審，不能取代從實物得到的紀錄。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "工作工具",
+        "roleA": "用作品相簿、清點單、材質卡與授權台帳做型錄。版卡能讓展務依已核朝向與可用範圍出資料。",
+        "roleB": "用委託單、尺寸欄、部件與材料資料、工作單和品質抽查台帳；保存個資與有價委託物的交接權限。",
+        "defaultVisible": true
+      },
+      {
+        "id": "limits",
+        "dimension": "誰准用及簽署",
+        "roleA": "受聘、委託及自製作品分看著作與使用。展務可以核稿，但是否有對外授權由合法權利人依約確認。",
+        "roleB": "品質責任人可按委託確認規格或要求補證，交件、維修與保固依契約。技能檢定是能力訊號，不自動授予替客戶收件付款或作外部鑑定的權限。",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "通常交給誰",
+        "roleA": "跟收藏、展務、攝影與委託方確認觀賞、圖文和權利。作品出庫時另依專責人核。",
+        "roleB": "跟接單者、材料紀錄保存人、品質責任人和顧客交接追證。能比較的紙面尺寸由承辦列明，實物檢核留給有權人確認。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行與作品",
+        "roleA": "用三件作品的辨識卡、尺寸標和合法使用的照片說明創作與委託。工作室招生及展覽各有對象。",
+        "roleB": "技能檢定中心公告金銀珠寶飾品加工職類規範。找雇主工作細分，如委託製作、維修交件或品質協助，別把學員證明當完成資格。",
+        "defaultVisible": false
+      },
+      {
+        "id": "pressure",
+        "dimension": "工時與工作代價",
+        "roleA": "作品要重作或調整展示用途時，材料、工時及圖文授權可能重談。問展示前趕件、輸送和撤展誰負責。",
+        "roleB": "來客委託、識別和貴重物保管責任會增加追件、重查與留存，也可能要按商場或店面排班。先問交付及退件的時數歸屬。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "胸針 H2 的圖稿和一筆紙面檢查合格，仍缺兩種原件",
+    "summary": "同一紙面委託的第五版。A 留給展務的作品圖文，B 留給委託主管的尺寸及品質待檢。",
+    "triggerLabel": "第五版胸針交接：",
+    "triggerBody": "H2 的正面圖 M2 與朝向已核供內審，缺圖像公開同意；背側委託寬 27–29 毫米，紙上標 28，未見連接檢核紀錄。",
+    "triggerCaveat": "工藝策展人先核 A，展品登錄員按核可登錄；委託品質主管核 B，委託助理依核可登錄。未准公開展示、佩戴或交付。",
+    "rows": [
+      {
+        "stage": "圖文可進內審",
+        "roleLabel": "工藝創作者",
+        "tone": "roleA",
+        "verifiedFacts": "M2 正面圖及朝向可用於內件。",
+        "openGaps": "圖像公開同意未有，請圖像權利人補書面。",
+        "actionAndApproval": "工藝策展人核內件，展品登錄員按核可登錄。"
+      },
+      {
+        "stage": "尺寸紙面範圍與實物分列",
+        "roleLabel": "珠寶金工與貴金屬技術人員",
+        "tone": "roleB",
+        "verifiedFacts": "標 28 毫米在 27–29 毫米內。",
+        "openGaps": "未見連接檢核紀錄，請實物驗收人補證。",
+        "actionAndApproval": "委託品質主管核內件，委託助理照核可登錄。"
+      },
+      {
+        "stage": "核可用途留在欄頭",
+        "roleLabel": "珠寶金工與貴金屬技術人員",
+        "tone": "roleB",
+        "verifiedFacts": "第五版僅為內部資料。",
+        "openGaps": "公開展示、佩戴及交付尚待另行核可。",
+        "actionAndApproval": "留版號與權責人，待書面或檢核紀錄返回再審。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交一張能區分三種狀態的紙面清單",
+    "recoveryAcceptanceCriteria": "在同一張交接上標圖文內審可用、尺寸紙面符合與實物仍待驗，列負責人與待補。",
+    "defenseLayerNote": "作品圖例和外觀尺寸證據各有限制，填一格不會更動其他狀態。"
+  },
+  "payAndCerts": {
+    "title": "工藝工作室與珠寶製作的所得組成",
+    "summary": "品牌受雇、委託製作、自有作品展售及銷售門市是不同市場。統計職類只在相應分母中有意義。",
+    "salaryHeading": "手工藝與珠寶製作是各自的年報列",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本以 114 年 7 月底在職的全時受僱員工計算 7 月平均經常性薪資。表 3 各種材質手工藝人員平均新臺幣 32,243 元，珠寶及貴金屬製作人員平均 40,510 元。表 5 其他製造業珠寶列與表 3 同為 897 人、平均 40,510 元，不能當作兩個市場行情。同行業手工藝列以「-」表示無數值或數值無統計。這些寬職類平均不能相減當作同縣市兩個職名的薪差，自營與工作室接案也未單列。調查排除金門、連江、公共行政業、國防部所屬軍事機關工廠、免辦工商登記的團體福利社或消費合作社、學校實習場所、救濟機關習藝所與監獄人犯作業場所等，也不含部分工時、無酬家屬、自營作業者及未支薪雇主。\n\n工藝受雇問本薪及固定職務津貼，個人接單再問訂金、材料、圖文授權、設計重作和銷售分成。珠寶技術問固定薪、專業津貼、貴重品保管、加班、門市支援與委託結案獎金，商品售價跟實拿報酬分開。\n\n合訂本另外公布 113 年全年均在職的全時受僱員工平均全年薪資所得，是薪資扣繳憑單上的給付總額與法定不計入薪資課稅的退撫提撥金額之和；兩項統計的期間與在職條件不同。比較同縣市、同職等、同受雇方式的約定年度保底與有效工時，條件獎金、請領核銷、季節排班和重查時間各算。自營要另扣材料、責任保險與銷售平台費。",
+    "certs": [
+      {
+        "name": "作品署名、代理展示與著作使用",
+        "officialScope": "公開工藝型錄有作品名、描述、尺寸和材質等欄。受聘及委託作品的著作、利用和授權依《著作權法》與約定。",
+        "workplaceBoundary": "圖文可作作品內頁及展示卡，將使用同意、用途和作者原件分開。誰拍攝、誰持有樣件和誰可授權可以是三人。",
+        "verificationTips": "問是否可以用作品照片投缺，商品、展件及再製另列用權。",
+        "officialLinks": [
+          {
+            "label": "臺灣工藝型錄《野花－925 銀胸針》",
+            "href": "https://twc.ntcri.gov.tw/WorksInfo.aspx?n=47&workssn=1299",
+            "note": "借成品說明、尺寸與材質欄，練習資料為 H2。"
+          },
+          {
+            "label": "著作權法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017",
+            "note": "第 11、12、37 條，作者及授權。"
+          }
+        ]
+      },
+      {
+        "name": "金銀珠寶飾品加工技能檢定",
+        "officialScope": "技能檢定中心公告《技術士技能檢定金銀珠寶飾品加工職類規範》，114 年 11 月 24 日生效；115 年監評培訓公告列乙、丙級。",
+        "workplaceBoundary": "證照可提示該技能，受雇、受任及委託驗收條件另依職缺和契約。材料成色、品質或價值需要真實證據及適用資格，不憑證照或圖版推定。",
+        "verificationTips": "核雇主要求的級別、委託內容及是否需簽驗收，報考規則依當期簡章。",
+        "officialLinks": [
+          {
+            "label": "技能檢定中心金銀珠寶飾品加工職類公告",
+            "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&s=0D948577D7098A69&sms=DD855C7DF840A224",
+            "note": "採職類名稱與生效日，紙面練習不使用操作內容。"
+          },
+          {
+            "label": "115 年下半年監評人員培訓公告",
+            "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=98500E2B807BE80E&s=0981BF0D6BABFCA3&sms=6F73347034F0E2D8",
+            "note": "列出乙、丙級，非此次招聘或報考簡章。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面試把保管、授權和給付講明",
+    "interviewChecklistQuestions": [
+      {
+        "label": "權責",
+        "question": "誰能查委託、材質與驗收記錄？"
+      },
+      {
+        "label": "證明",
+        "question": "我會負責客人交付或只在內部核表？"
+      },
+      {
+        "label": "時數",
+        "question": "趕件、店面班和客訴重查怎麼計？"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜第五版胸針 H2 待件卡",
+    "summary": "只選一軌，交一段可審的紙面紀錄。從題面找批准人，一句一項用途。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "查看公開資料格式：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "臺灣工藝型錄《野花－925 銀胸針》",
+        "href": "https://twc.ntcri.gov.tw/WorksInfo.aspx?n=47&workssn=1299",
+        "note": "借成品說明、尺寸與材質欄，練習資料為 H2。"
+      },
+      {
+        "label": "技能檢定中心金銀珠寶飾品加工職類公告",
+        "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&s=0D948577D7098A69&sms=DD855C7DF840A224",
+        "note": "採職類名稱與生效日，紙面練習不使用操作內容。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "胸針 H2 的第五版。A 正面圖 M2 與標示朝向已核可供內審，缺圖像公開同意，可請圖像權利人補。B 背側約定寬 27–29 毫米，紙面標 28 毫米，未見連接檢核紀錄，實物驗收人可補。工藝策展人核 A 內件、展品登錄員依核可登錄；委託品質主管核 B 內件、委託助理依核可登錄。公開展示、佩戴及交付未獲准。",
+    "taskA": {
+      "title": "A 軌｜寫作品卡的已核與待補",
+      "instruction": "寫 M2、朝向與圖像同意，點名內審及登錄角色。"
+    },
+    "taskB": {
+      "title": "B 軌｜寫尺寸與實物檢核待件",
+      "instruction": "比對紙面寬度範圍；留實物證明，分清誰核件。"
+    },
+    "rubricTitle": "一軌核四條",
+    "rubricHeading": "先共用及批准，再核本軌",
+    "rubricPassRule": "任選一軌，用共用兩條和本軌兩條。",
+    "rubricItems": [
+      "共用：第五版僅內審，公開展示、佩戴及交付未獲准。",
+      "共用：各軌的核可人與依核可登錄的人均正確。",
+      "A軌：H2 的 M2 正面圖與朝向可放內件。",
+      "A軌：缺公開同意，應找圖像權利人補。",
+      "B軌：紙面 28 毫米在 27–29 毫米內。",
+      "B軌：未見連接檢核紀錄，向實物驗收人補證；實際是否檢核、實物是否合格均保留。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "胸針 H2 第五版的 M2 正面圖及朝向可放內部作品卡，公開圖像同意未收到，找圖像權利人補書面。工藝策展人核內件，展品登錄員照核可登錄。卡上把可看哪張圖與對外用途分兩欄，這輪只做內審；公開展示、佩戴及交付都未獲准。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "胸針 H2 第五版的委託寬度要求二十七到二十九毫米，紙面二十八在範圍內。未見連接檢核紀錄，向實物驗收人補證，保留待查；無法判定是否實際檢核或實物合格。委託品質主管先核內件，委託助理依核可登錄。這版只供內部，公開展示、佩戴與交付都未准。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "用四週交一張展示識別或一張委託待驗卡",
+    "summary": "材料取公開型錄和官方技能公告，題面有離線資料。不做工序、不對誰的實物或照片簽收。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "工藝創作者",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀臺灣工藝型錄《野花－925 銀胸針》的作品名、描述與尺寸。離線用 H2、M2、朝向及公開同意待補四欄做自己的作品卡。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "回看型錄的材質與尺寸欄，為自己的 H2 做索引，保留材料欄未知及正面圖可用範圍，別把型錄作品的材質填給題內件。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀著作權法關於受聘或委託作品的著作及授權，針對 H2 做內部與公開兩用途的簽核欄，公開同意仍缺。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "按型錄的作品識別欄做交接版，請朋友指出展品登錄員可以填的欄及需請權利人補的文件。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "珠寶金工與貴金屬技術人員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀技能檢定中心公告的具名職類與生效日。離線先寫匿名的 H2 委託代號、第五版、27–29 毫米和紙面 28 毫米，註記這是自訂委託欄。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "以公開工藝型錄的作品尺寸及材質欄，排一張對照紙面與待驗證的清單。交件數值只用題卡，自設材料證明待查。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀官方 115 年監評公告的乙、丙級資訊，把技能資料、委託內部核可、實物驗收分欄。紙面只出內件，實物證明仍缺。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "把題卡的委託規格、紙面結論及缺連接檢核留成一張驗收待件。給同學找能算的範圍及無權聲稱的狀態。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "選能交的作品證明，也先確認不願扛的責任",
+    "summary": "帶一張有版號及權責的卡去談，說明你能維持作品權利和交付資料的界線。",
+    "skillsHeading": "能交的能力證據",
+    "skillsOptions": [
+      {
+        "id": "look",
+        "track": "roleA",
+        "label": "說明成品特徵與觀看方向",
+        "summary": "在作品卡註記照片、尺寸、朝向和來源。",
+        "interviewQuestions": [
+          "是否能參與作品圖說與展示核對？"
+        ]
+      },
+      {
+        "id": "rights",
+        "track": "roleA",
+        "label": "能記住圖文許可",
+        "summary": "對照同意的用途及權利方。",
+        "interviewQuestions": [
+          "攝影及展覽使用如何寫進約定？"
+        ]
+      },
+      {
+        "id": "match",
+        "track": "roleB",
+        "label": "能把委託規格對回原件",
+        "summary": "分件列紙面尺寸、材質和實物驗收。",
+        "interviewQuestions": [
+          "我能看到委託原件和減項理由嗎？"
+        ]
+      },
+      {
+        "id": "proof",
+        "track": "roleB",
+        "label": "不把無證據填成完成",
+        "summary": "會整理補件責任人與優先順序。",
+        "interviewQuestions": [
+          "實物證明不足時誰能暫停交件？"
+        ]
+      }
+    ],
+    "conditionsHeading": "先核就業或接案條件",
+    "conditionsOptions": [
+      {
+        "id": "handoff",
+        "track": "roleA",
+        "label": "可談作品寄運與退回",
+        "summary": "問展後退回、重做及誤會的處理。",
+        "interviewQuestions": [
+          "展場臨時調整作品由誰出時間？"
+        ]
+      },
+      {
+        "id": "store",
+        "track": "roleB",
+        "label": "接受必要的店面或工作室排班",
+        "summary": "問委託截單、交件和雙人覆核時段。",
+        "interviewQuestions": [
+          "緊急補證會排誰處理，怎麼計時？"
+        ]
+      },
+      {
+        "id": "liability",
+        "track": "roleB",
+        "label": "能分擔具名品質責任",
+        "summary": "先問保管、補件與外部認證由哪位負責。",
+        "interviewQuestions": [
+          "聘書會寫我能決定的驗收界線嗎？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "用一件最近退回的委託示範，請對方說明你能見到原件、提出留待查以及追到核可。"
+    ],
+    "crossTrackNote": "工藝作品著重辨識與展示，珠寶委託要懂得將紙面註記和實物品質分開。",
+    "offlinePrintHint": "印題卡，圈一格需要圖像同意、一格留實物驗收，面談問真正的批准人。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "探索手作、藝術與品質工作的興趣",
+        "description": "看看你偏向作品敘述或精細驗收。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核實常見工作情境",
+        "description": "比較工作室、委託、展務和門市責任。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "看其他工藝與品質職缺",
+        "description": "把樣件、工時和交接放在一起比較。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "把證據問題留在探索工作表",
+        "description": "寫明你能看哪份驗收或哪些圖文能用。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "工藝創作者職業檔案",
+        "href": "/zh-TW/career/jobs/craft-artists"
+      },
+      {
+        "label": "珠寶金工與貴金屬技術人員職業檔案",
+        "href": "/zh-TW/career/jobs/jewelers-and-precious-stone-and-metal-workers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "工藝創作者與珠寶金工都是設計，怎麼判斷職位？",
+      "answer": "作品創作端常負責外觀及呈現，委託金工可能主責實物的委託規格與品質。用當天負責的成品和誰驗收判斷。"
+    },
+    {
+      "id": "pay",
+      "question": "如何問工藝和珠寶職缺薪酬？",
+      "answer": "問本薪範圍、固定津貼、保證薪、保管責任、接案材料和成交獎金。定級、調薪看年資、獨立委託與能否查驗交付。請主管回放上次退件，查能否看原件、提重審或見到核決，辨認只抄單或轉交的缺。同縣市、同職級和同聘別比保底及有效工時。"
+    },
+    {
+      "id": "lic",
+      "question": "拿金銀珠寶飾品加工技術士就能做外部鑑定嗎？",
+      "answer": "技能檢定證明具名技能，雇主聘用、委託品質責任與特定外部鑑定另查其契約、資料與適用要求。單靠檢定或產品照無法證明一件實物的成色。"
+    },
+    {
+      "id": "rights",
+      "question": "作品照有創作者名字，可以直接上架嗎？",
+      "answer": "先看圖像及作品權利、約定及上架核可。留署名也需要確定當次用途受許可。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 可以驗收珠寶或判斷真偽嗎？",
+      "answer": "可協助核經授權的書面欄位與版次，列案例待補證據。實物、材料、權利及交付由具權責人依原件確認；外部工具不收客戶資料或私有作品。"
+    },
+    {
+      "id": "portfolio",
+      "question": "沒有實物，能做什麼作品？",
+      "answer": "用代號、自訂尺寸與比較條件做一張委託驗收待查卡，或做創作者版的圖文與朝向紀錄。不要用別人型錄尺寸冒充自己件。"
+    },
+    {
+      "id": "width",
+      "question": "圖上尺寸落在公差內，委託就能結案嗎？",
+      "answer": "紙面尺寸可符合委託範圍，實際尺寸、待補檢核和客人同意各有證明。把紙面成績留在相應欄，等有權人核可交付。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "a",
+      "title": "A 軌職務與試做原證",
+      "links": [
+        {
+          "label": "臺灣工藝型錄《野花－925 銀胸針》",
+          "href": "https://twc.ntcri.gov.tw/WorksInfo.aspx?n=47&workssn=1299",
+          "note": "借成品說明、尺寸與材質欄，練習資料為 H2。"
+        },
+        {
+          "label": "著作權法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017",
+          "note": "受聘、出資委託作品及授權。"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "title": "B 軌職務與試做原證",
+      "links": [
+        {
+          "label": "技能檢定中心金銀珠寶飾品加工職類公告",
+          "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&s=0D948577D7098A69&sms=DD855C7DF840A224",
+          "note": "採職類名稱與生效日，紙面練習不使用操作內容。"
+        },
+        {
+          "label": "115 年下半年監評培訓公告",
+          "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=98500E2B807BE80E&s=0981BF0D6BABFCA3&sms=6F73347034F0E2D8",
+          "note": "乙、丙級的公開公告。"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "職類與行業薪資",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查合訂本",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "表 3 PDF 35，表 5 PDF 83 其他製造業。"
+        }
+      ]
+    }
+  ]
+}

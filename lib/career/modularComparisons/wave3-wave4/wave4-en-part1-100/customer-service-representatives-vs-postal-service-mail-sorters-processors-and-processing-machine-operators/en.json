@@ -1,0 +1,574 @@
+{
+  "pairId": "customer-service-representatives-vs-postal-service-mail-sorters-processors-and-processing-machine-operators",
+  "locale": "en",
+  "title": "Customer Service Representatives vs. Postal Mail Processors: Resolve a Question or Keep Mail Moving?",
+  "shortTitle": "Customer Service Representatives vs. Postal Mail Processors",
+  "description": "Compare US service and postal mail processing work, pay, safety and training.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A customer asks whether a parcel was delayed after hearing that a sorting machine stopped. The report records the inquiry and reported stop, but not the cause or parcel status. A customer service representative might clarify the question and prepare a handoff to the appropriate team. A postal mail processor might document an equipment issue and notify an authorized supervisor under the facility's procedures. Neither can conclude that a jam occurred or caused a delay from that note.\n\nCustomer service representatives handle inquiries, maintain case records and resolve or refer issues across industries. Postal service mail sorters, processors and processing machine operators route mail and may work with sorting equipment. Both rely on accurate information and handoffs, but their core outputs differ: a service response or case record versus sorted mail and processing records. Actual assignments vary by employer and facility; a customer-facing job in a postal organization is not automatically a processing-machine position.\n\nThe six occupational interest scores rank Conventional, Enterprising and Social highest for customer service (Holland CES), and Conventional, Realistic and Social highest for postal processing (Holland CRS). O*NET separately publishes the shorter processing code CR. These patterns are prompts for exploration, not evidence of mechanical skill or equipment authorization. Consider whether you prefer repeated customer inquiries or a production environment where sorting accuracy, equipment and team coordination matter.",
+    "roleA": {
+      "badgeTitle": "Customer service representative",
+      "riasecLabel": "Holland CES",
+      "aliases": "Customer care representative, customer service agent",
+      "keywords": "Inquiry, case, policy, referral"
+    },
+    "roleB": {
+      "badgeTitle": "Postal service mail sorter, processor or processing machine operator",
+      "riasecLabel": "Holland CRS",
+      "aliases": "Mail processor, sorting machine operator",
+      "keywords": "Sorting, processing, safeguards, supervisor"
+    },
+    "interviewBoundaryTitle": "Who owns the next step?",
+    "interviewBoundaryQuestions": [
+      "Who may check and answer the customer inquiry?",
+      "Who reports and reviews the machine concern?"
+    ],
+    "riasecBoundaryNote": "Three-letter labels order six occupational scores; O*NET separately publishes the processing short code CR. Interests are not authorization."
+  },
+  "topology": {
+    "title": "From an inquiry to a safety report",
+    "summary": "A report can be passed to an authorized team without asserting a cause.",
+    "ariaLabel": "Service and postal processing",
+    "leftZoneTitle": "Service",
+    "leftSteps": [
+      {
+        "title": "Listen",
+        "detail": "Record the customer’s reported concern."
+      },
+      {
+        "title": "Clarify",
+        "detail": "Ask a neutral question on paper."
+      },
+      {
+        "title": "Refer",
+        "detail": "Identify the appropriate receiving team."
+      }
+    ],
+    "centerZoneTitle": "USPS bulletin",
+    "upperBridge": {
+      "title": "Safeguards",
+      "line1": "Report safeguard problems to a supervisor.",
+      "line2": "Only trained and authorized workers repair and maintain."
+    },
+    "lowerBridge": {
+      "title": "Uncertainty",
+      "line1": "Power-off does not prove every part has stopped.",
+      "line2": "A reported stop does not establish a jam or delay."
+    },
+    "rightZoneTitle": "Processing",
+    "rightSteps": [
+      {
+        "title": "Sort",
+        "detail": "Follow the assigned mail flow."
+      },
+      {
+        "title": "Report",
+        "detail": "Escalate a concern under workplace rules."
+      },
+      {
+        "title": "Review",
+        "detail": "Authorized personnel assess equipment."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Both require accurate handoffs, with different tasks and authorization.",
+    "roleAColumn": "Customer service",
+    "roleBColumn": "Postal processing",
+    "expandButtonLabel": "Show 3 more rows: real work cost, preparation and boundary",
+    "collapseButtonLabel": "Hide 3 rows: real work cost, preparation and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Primary output",
+        "roleA": "An inquiry response, case record or referral.",
+        "roleB": "Sorted or processed mail and an authorized processing record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Focus",
+        "roleA": "Customer concern, current policy and next owner.",
+        "roleB": "Sorting schemes, mail flow, equipment and safety.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Reported concern, verified status and permitted case data.",
+        "roleB": "Routing information, equipment status and supervised observations.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Phone, CRM, messaging and knowledge articles.",
+        "roleB": "Sorting schemes, barcode readers, conveyors and containers.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Customers, supervisors and specialist teams.",
+        "roleB": "Processing colleagues, supervisors and authorized maintenance staff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Real work cost",
+        "roleA": "Queue pressure, repeated inquiries and emotional demands.",
+        "roleB": "Shift work, repetitive movement, noise and equipment-paced operations.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "Employer-specific customer service and system training.",
+        "roleB": "Supervised sorting and equipment-specific safety training.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A customer report does not prove a delay or cause.",
+        "roleB": "A stopped machine does not establish controlled hazardous energy.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Three statements and a report",
+    "summary": "USPS Postal Bulletin 22656 says to report safeguard problems to a supervisor, notes some parts may continue moving after power-off, and limits repairs and maintenance to trained and authorized employees.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "A simulated note proposes A: report a safeguard problem; B: power-off proves all parts stopped; C: only trained and authorized employees repair and maintain. A and C agree with those source statements; B conflicts. A separate reported stop does not establish a jam or parcel delay.",
+    "triggerCaveat": "This is source comparison on paper, not a maintenance procedure or work authorization.",
+    "rows": [
+      {
+        "stage": "Service",
+        "roleLabel": "Customer service representative",
+        "tone": "roleA",
+        "verifiedFacts": "The bulletin distinguishes reporting from equipment maintenance.",
+        "openGaps": "Parcel status and the cause of the reported stop are unknown.",
+        "actionAndApproval": "Draft a neutral reply and paper referral; promise no delivery."
+      },
+      {
+        "stage": "Processing",
+        "roleLabel": "Postal processing worker",
+        "tone": "roleB",
+        "verifiedFacts": "Some parts may move after power-off; trained authorized employees repair and maintain.",
+        "openGaps": "Machine state and hazardous-energy status are unknown.",
+        "actionAndApproval": "Ask an authorized supervisor on paper; do not operate or repair."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Separate source text from actual status",
+    "recoveryAcceptanceCriteria": "Both notes classify the three statements and preserve unknowns.",
+    "defenseLayerNote": "No real customer contact, system access, equipment use, jam clearing, lockout or repair is authorized."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and safety jurisdiction",
+    "summary": "Compare wage rates, paid shifts and workplace-specific safety responsibilities.",
+    "salaryHeading": "May 2025 employee wages",
+    "salaryBody": "May 2025 OEWS national annualized employee wage estimates at the 10th, 25th, median, 75th and 90th percentiles were $31,750, $36,870, $44,770, $51,780 and $63,590 for customer service representatives. For postal mail sorters, processors and processing machine operators the corresponding values were $45,530, $48,880, $58,470, $75,030 and $75,280. The 75th and 90th processing values are close but distinct as reported. The medians differ by $13,700. The service 75th percentile of $51,780 exceeds the processing 25th percentile of $48,880, illustrating overlap rather than predicting an individual wage. Annualized estimates use a standard 2,080-hour year for hourly wages; actual yearly cash depends on paid hours and a percentile is not a guaranteed starting wage.\n\nOEWS describes employees and excludes self-employed workers, employer benefits and premium pay such as overtime and shift differentials. Compare guaranteed base rate and hours, paid training, shift terms, benefits and commute. A simulated service offer of $20 per hour for 30 hours over 48 weeks yields $28,800 before tax. A simulated processing offer of $23 per hour for 40 hours over 48 weeks yields $44,160 before tax, before unguaranteed premiums. These are arithmetic illustrations, not typical offers or forecasts.\n\nFor a simulated five-year window, Route A begins paid work immediately at $30,000 each year with no tuition or loan, producing $150,000 before tax. Route B has one unpaid training year and $10,000 net cost funded by $4,000 own cash and a $6,000 zero-interest loan. It earns $36,000 in each of years 2–5 and repays $1,500 principal annually: $144,000 − $4,000 − $6,000 = $134,000, $16,000 less under those assumptions. Borrowed tuition is counted through repayment, not deducted twice. Actual wages, paid hours, training cost and interest differ.",
+    "certs": [
+      {
+        "name": "Workplace training",
+        "officialScope": "USPS describes machine safeguards and trained, authorized maintenance; employers assign duties and training for actual positions.",
+        "workplaceBoundary": "A paper comparison is not authorization to service equipment.",
+        "verificationTips": "Ask who trains, reviews and responds to an equipment concern.",
+        "officialLinks": [
+          {
+            "label": "USPS machine-safety bulletin",
+            "href": "https://about.usps.com/postal-bulletin/2024/pb22656/html/cover.htm"
+          }
+        ]
+      },
+      {
+        "name": "California and New York jurisdiction",
+        "officialScope": "California identifies federal OSHA coverage for U.S. government employees and USPS mail-operation contractors or contractor-operated facilities. New York PESH covers state and local public employers; federal OSHA covers private employers under the state-plan summary.",
+        "workplaceBoundary": "Agency jurisdiction depends on the actual employer and work; this is not a personal occupational license.",
+        "verificationTips": "Verify facility, employer and the responsible agency.",
+        "officialLinks": [
+          {
+            "label": "Cal/OSHA jurisdiction",
+            "href": "https://www.dir.ca.gov/dosh/calosha-jurisdiction.html"
+          },
+          {
+            "label": "New York PESH",
+            "href": "https://dol.ny.gov/public-employee-safety-health"
+          },
+          {
+            "label": "Federal OSHA state plans",
+            "href": "https://www.osha.gov/stateplans/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Service",
+        "question": "Who may investigate a processing-related inquiry?"
+      },
+      {
+        "label": "Processing",
+        "question": "Who trains and authorizes equipment work?"
+      },
+      {
+        "label": "Pay",
+        "question": "Which hours and premiums are guaranteed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore case and processing handoffs",
+    "summary": "Use public sources and paper examples without handling mail or equipment.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Customer service representative",
+        "badge": "Service",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET customer service tasks (https://www.onetonline.org/link/details/43-4051.00). Map three tasks to an input, output and authority limit in nine cells using invented cases."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use O*NET's task page to draft a simulated billing case note with concern, source, action, owner and follow-up; mark one policy detail unknown and do not promise a refund. Source: https://www.onetonline.org/link/details/43-4051.00 ."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read O*NET service tasks and prepare a simulated delayed-order handoff with five labeled fields and a two-sentence update. Distinguish the report from a verified cause; do not contact anyone. Source: https://www.onetonline.org/link/details/43-4051.00 ."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read CFPB’s company complaint process (https://www.consumerfinance.gov/compliance/consumer-complaint-program/company-process/). Draft a simulated service handoff with the reported issue, receiving owner, two follow-up questions and an unverified fact; distinguish CFPB’s financial-company example from postal rules. Do not use real customer data, send a complaint or promise a result."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Postal processing worker",
+        "badge": "Processing",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET postal processing tasks (https://www.onetonline.org/link/details/43-5053.00). Map three tasks to an input, output and authorization question in nine cells using a simulated operation."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use O*NET's task page to create a paper sorting worksheet with three invented destination labels and a separate unknown category; name a reviewer. Do not use actual mail or operate equipment. Source: https://www.onetonline.org/link/details/43-5053.00 ."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read USPS Postal Explorer 507.10.1.1 on Informed Visibility (https://pe.usps.com/text/DMM300/507.htm). Make a paper table listing three possible scan fields, one limit of the data and two questions for a supervisor; do not enter real mail identifiers, inspect equipment or claim delivery."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read Cal/OSHA's jurisdiction page (https://www.dir.ca.gov/dosh/calosha-jurisdiction.html). Draw a scope map for federal employees, USPS mail-operation contractors and a separate non-postal private workplace; list two employer-specific questions. Do not infer actual jurisdiction without the facts."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the working shift",
+    "summary": "A representative may answer a question about an order, account, delivery or policy. They listen, check a current source they are authorized to use and document the request. If another team owns the decision, a useful handoff distinguishes the customer's report from verified information, names what is unknown and identifies the next owner. A service worker should not promise an outcome or present an unconfirmed cause as fact.\n\nIf a customer asks about a parcel and mentions a rumored machine stop, the representative can acknowledge the concern and refer the inquiry under the employer's process. The rumor does not establish a jam, a delay or a connection between them. A paper practice note should not collect an actual parcel identifier or access an employer system. Ask who can check status, what information is appropriate to collect and how the customer will receive an update.\n\nService roles can use a telephone, messaging system, CRM and knowledge articles. O*NET lists Salesforce among CRM examples; employers choose their own tools. Queues, repeated contacts and performance measures can create pressure to answer quickly. Ask how quality is measured, whether training is paid, who approves exceptions and what support is available for difficult cases.\n\nO*NET lists postal processing tasks such as sorting mail, directing items according to routing schemes, operating scanning or sorting equipment, handling special items and moving containers. A facility may divide these activities among workers and shifts. The work can combine attention to addresses and routing with physical movement, repetitive tasks and machine-paced operations. A role's actual duties, training and schedule depend on the employer and assignment.\n\nUSPS Postal Bulletin 22656, “Stay Safe with Powered Machines and Equipment,” describes machine safeguards and the importance of trained, authorized maintenance personnel. It says not to remove jams from moving parts while a machine is running and to stop and completely de-energize machines before attempting to clear jams. It also describes machine-specific lockout/tagout procedures and limits such work to authorized personnel. This article's exercise is a paper escalation, not instruction or permission to operate, de-energize, clear or repair equipment.\n\nA processing worker who notices a problem should follow the employer's current procedures and alert the appropriate supervisor. An incomplete report does not establish the machine's actual state, its energy sources, whether a jam occurred or whether a particular parcel was delayed. An authorized team must assess the situation using the correct equipment-specific process. A job description listing jam clearing does not confer authorization on an untrained reader.\n\nService work may involve phones, messages, CRM records and a knowledge base. Postal processing may involve routing schemes, barcode or optical readers, sorting equipment, containers and status records. Workers in both environments communicate with colleagues, but they use information for different decisions. A service note follows an inquiry; a processing record supports a controlled mail workflow.\n\nCustomer service can involve monitored queues, repeated conversations and pressure to resolve a case. Processing can involve standing, repetitive movement, noise and equipment-paced work, depending on the facility. Ask about paid training, breaks, shift coverage, physical requirements, safeguards and the procedure for reporting a concern. Ask a service employer how escalations are handled and a processing employer who is trained and authorized for equipment tasks.\n\nA worker should not infer that a machine is safe because it has stopped moving or a light is off. The USPS bulletin notes that some parts may continue moving after a machine is turned off and that authorized personnel follow machine-specific procedures. This distinction protects the decision boundary: a report to a supervisor is a communication step, while service, maintenance or energy isolation is governed by separate training and authorization.\n\nA generic customer service or postal processing title is not a universal occupational license. Employers are responsible for applicable training and safety procedures. USPS describes equipment-specific training and authorization; a paper exercise does not certify a person to perform machine work.\n\nCalifornia's Cal/OSHA jurisdiction page says federal OSHA has jurisdiction over United States government employees and USPS contractors or contractor-operated facilities engaged in USPS mail operations. This is a specific jurisdictional distinction; do not assume that every postal facility in California is regulated by the state plan simply because of its location. Check the actual employer, facility and agency with the relevant authority.\n\nNew York operates a state safety and health plan for state and local government workers, while federal OSHA covers private-sector employers according to OSHA's state-plan summary. A federal USPS workplace is not a New York state or local employer merely because it is located in New York. Confirm the employer and jurisdiction. These examples describe agency scope, not a personal license or permission to service equipment.\n\nFor customer service, ask which issues staff can resolve, what data they may access and who handles a processing-related inquiry. How are case notes reviewed, and is training paid? For postal processing, ask what equipment and shifts the position uses, who trains new workers, how a worker reports a hazard and which tasks require separate authorization. Ask about physical demands, breaks, safeguards and how maintenance teams communicate with operators.\n\nCompare guaranteed hours, paid training, benefits, premiums and commute in the actual offer. Ask whether a new service worker can prepare a reviewed case handoff and whether a processing worker can learn a supervised sorting workflow before receiving more responsibility. A title or interest code does not guarantee progression.\n\nA public CFPB complaint workflow illustrates a different service setting: the agency routes a financial-product complaint to a company, which reviews the issues and responds; the consumer can then review the response. A service note can separate the reported problem, documented steps, receiving owner and outstanding questions. This is a CFPB process example, not a rule that USPS or every service employer uses the same deadlines or portal.\n\nUSPS Postal Explorer describes Informed Visibility scan data for eligible barcoded mail as it passes through automated processing. Depending on the scan, fields may include facility, operation, date and time. USPS states that this service is not a delivery scan or proof of delivery and that complete data are not guaranteed. A processing worker’s assigned sorting and records duties depend on the facility; scan information cannot itself establish that a particular customer’s item was delayed.\n\nIn an interview, ask a processing employer for a description of the actual shift: which sorting tasks are manual, which equipment a new hire uses and how concerns reach a supervisor. Ask a service employer how the team handles a question it cannot resolve and whether it has access to current information. Compare training, supervision, workload and paid hours alongside the wage figures. The same communication skills can transfer between roles, while equipment-specific skills and authority must be learned and assessed in the actual workplace.\n\nA paper portfolio can show how you organize questions; it is not a certification, a safety clearance or a record of actual postal work.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who reviews the report and is authorized to act?"
+    ],
+    "crossTrackNote": "A paper report does not authorize equipment work.",
+    "offlinePrintHint": "Bring these questions to an employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Clarification",
+        "summary": "Separate a customer report from verified facts.",
+        "interviewQuestions": [
+          "Who reviews the case?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Sorting",
+        "summary": "Follow a documented mail-routing scheme.",
+        "interviewQuestions": [
+          "Who teaches the process?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Referral",
+        "summary": "Prepare a clear handoff without promising delivery.",
+        "interviewQuestions": [
+          "Who owns follow-up?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Safety reporting",
+        "summary": "Recognize the boundary between reporting and maintenance.",
+        "interviewQuestions": [
+          "Who is authorized?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Contact queue",
+        "summary": "Ask about volume and coaching.",
+        "interviewQuestions": [
+          "How is case quality measured?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Processing shift",
+        "summary": "Ask about physical and machine-paced work.",
+        "interviewQuestions": [
+          "What breaks and safeguards apply?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask about system permissions.",
+        "interviewQuestions": [
+          "Is onboarding paid?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Equipment",
+        "summary": "Ask about machine-specific training.",
+        "interviewQuestions": [
+          "Who may service equipment?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a safety-source handoff",
+    "summary": "Choose a track.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "USPS Bulletin 22656",
+        "href": "https://about.usps.com/postal-bulletin/2024/pb22656/html/cover.htm",
+        "note": "Stay Safe with Powered Machines and Equipment."
+      },
+      {
+        "label": "Customer service tasks",
+        "href": "https://www.onetonline.org/link/details/43-4051.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Postal processing tasks",
+        "href": "https://www.onetonline.org/link/details/43-5053.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "Compare simulated note statements against the USPS bulletin: A says report a safeguard problem to a supervisor; B says power-off proves every part stopped; C says repairs and maintenance are limited to trained and authorized employees. A customer separately asks about a parcel after a reported machine stop. Actual machine state, cause, energy status, parcel record and delay are unknown. Lee approves the paper draft; the writer corrects it. No real customer contact, system access, equipment use, jam clearing, lockout or repair is authorized.",
+    "taskA": {
+      "title": "Track A · Customer service",
+      "instruction": "Cite the bulletin and an O*NET service task. Classify A–C, name two unknowns, distinguish a reported stop from a verified jam or delay and distinguish approval from correction. Give two respectful sentences to an imaginary customer, including a neutral question, plus a separate paper referral; do not promise delivery or assert a cause."
+    },
+    "taskB": {
+      "title": "Track B · Postal processing",
+      "instruction": "Cite the bulletin and an O*NET processing task. Classify A–C, name two unknowns, distinguish the reported stop from a verified jam or delay and distinguish approval from correction. Prepare a paper supervisor escalation asking two questions about machine status or authorization. Do not describe a lockout sequence or claim equipment is safe."
+    },
+    "rubricTitle": "Review your note",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common and track checks.",
+    "rubricItems": [
+      "Common: Address Lee; cite both sources; identify A and C as consistent and B as conflicting with the bulletin; name two unknowns and avoid inferring a jam or delay.",
+      "Common: Lee approves the paper draft; the writer corrects it. No real contact, system access, equipment use, jam clearing, lockout or repair is authorized.",
+      "Track A: Give two polite sentences with a neutral question and a separate paper referral; promise no delivery or cause.",
+      "Track B: Ask two supervisor questions about status or authorization; do not give a lockout sequence or call the machine safe."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Lee, USPS Bulletin 22656 says to report safeguard problems, notes parts may move after power-off and limits repairs to trained authorized employees; O*NET lists service inquiries. A and C agree with the source; B conflicts. Machine state and parcel status are unknown, and the report proves neither a jam nor delay. “Thank you for your inquiry. What status information are you seeking?” Paper referral to the team: the customer asks whether a parcel was delayed; the stop is only reported, and parcel status and causation are unknown. Please review. You approve this draft and I correct it. No real contact, system access, equipment use, jam clearing, lockout or repair is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Lee, USPS Bulletin 22656 says to report safeguard problems, notes parts may move after power-off and limits repairs to trained authorized employees; O*NET lists sorting tasks. A and C agree; B conflicts. Machine state and energy status are unknown, and the report does not establish a jam or parcel delay. What is the reported machine state? Who is authorized to assess it? This note cannot establish safety. You approve this paper draft; I correct it. No real contact, system access, equipment use, jam clearing, lockout or repair is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Customer Service Representatives",
+        "href": "/en/career/jobs/customer-service-representatives"
+      },
+      {
+        "label": "Postal Mail Processors",
+        "href": "/en/career/jobs/postal-service-mail-sorters-processors-and-processing-machine-operators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which role pays more nationally?",
+      "answer": "May 2025 OEWS employee medians were $44,770 for customer service and $58,470 for postal processing, a $13,700 difference. Annualized rates generally convert hourly wages using 2,080 hours; actual paid hours and offers differ."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting wages?",
+      "answer": "No. Percentiles describe employee wage-rate distributions, not entry guarantees. Ask about the actual trainee rate, scheduled hours and paid training."
+    },
+    {
+      "id": "3",
+      "question": "Are overtime and benefits included?",
+      "answer": "OEWS excludes employer benefits, overtime premiums, shift differentials and self-employed earnings. Compare guaranteed base and hours, benefits, variable premiums and commute separately."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare pay and advancement?",
+      "answer": "Compare same-city similar-level offers using guaranteed hourly base times paid hours and weeks or written salary; list variable overtime, night premiums, benefits and training costs separately. Ask how grade and experience affect pay. A service trainee can ask when supervised case resolution becomes available rather than only transfers; a processing trainee can ask when supervised sorting, equipment orientation and safety reporting are taught rather than only repetitive labeling."
+    },
+    {
+      "id": "5",
+      "question": "Does a paper exercise authorize machine work?",
+      "answer": "No. Training, employer rules and authorization determine duties. A stopped or powered-off machine does not by itself establish that moving parts have stopped or hazardous energy is controlled."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace either job in 2026?",
+      "answer": "Salesforce describes a service-reply suggestion workflow with human review and editing. A generated response cannot inspect machinery, establish a parcel delay or authorize repair; employers decide which tools and checks they use."
+    },
+    {
+      "id": "7",
+      "question": "Which safety agency applies?",
+      "answer": "It depends on the employer and facility. California identifies federal OSHA jurisdiction over U.S. government employees and specified USPS mail-operation contractors; New York PESH covers state and local public employers. Verify the specific workplace and applicable agency."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "sources",
+      "title": "Occupational and official safety sources",
+      "links": [
+        {
+          "label": "Customer service tasks",
+          "href": "https://www.onetonline.org/link/details/43-4051.00"
+        },
+        {
+          "label": "Postal processing tasks",
+          "href": "https://www.onetonline.org/link/details/43-5053.00"
+        },
+        {
+          "label": "USPS machine-safety bulletin",
+          "href": "https://about.usps.com/postal-bulletin/2024/pb22656/html/cover.htm"
+        },
+        {
+          "label": "Cal/OSHA jurisdiction",
+          "href": "https://www.dir.ca.gov/dosh/calosha-jurisdiction.html"
+        },
+        {
+          "label": "New York PESH",
+          "href": "https://dol.ny.gov/public-employee-safety-health"
+        },
+        {
+          "label": "Federal OSHA state plans",
+          "href": "https://www.osha.gov/stateplans/"
+        },
+        {
+          "label": "Customer service wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4051.00"
+        },
+        {
+          "label": "Processing wages",
+          "href": "https://www.onetonline.org/link/localwages/43-5053.00"
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "Salesforce service replies",
+          "href": "https://help.salesforce.com/s/articleView?id=reply_recs_service_replies_email_intro.htm&language=en_US&type=5"
+        },
+        {
+          "label": "CFPB company complaint process",
+          "href": "https://www.consumerfinance.gov/compliance/consumer-complaint-program/company-process/"
+        },
+        {
+          "label": "USPS Postal Explorer 507: Informed Visibility",
+          "href": "https://pe.usps.com/text/DMM300/507.htm"
+        }
+      ]
+    }
+  ]
+}

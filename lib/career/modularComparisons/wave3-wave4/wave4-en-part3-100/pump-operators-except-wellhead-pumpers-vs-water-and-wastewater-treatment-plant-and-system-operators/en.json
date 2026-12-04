@@ -1,0 +1,513 @@
+{
+  "pairId": "pump-operators-except-wellhead-pumpers-vs-water-and-wastewater-treatment-plant-and-system-operators",
+  "locale": "en",
+  "title": "Pump Operator vs. Water Treatment Operator: Transfer Equipment or the Water System?",
+  "description": "Compare pump operators and water or wastewater operators by work setting, pay, certification, schedules and safe paper records.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A simulated small water system has two incomplete paper records: the booster-pump log has no run-time entry, and a well-production log has no amount-of-water entry for the same day. A pump-oriented record and a water-system record may concern one system, but neither can supply the other’s missing value. The records must go to the people designated by the actual utility.\n\nPump operators in the federal category discussed here work with powered pumps and associated equipment that transfer materials; the category excludes wellhead pumpers. Water and wastewater treatment plant and system operators work with processes and systems for drinking water or wastewater. Pumps can be part of water-system work, so a particular job may overlap. Ask what the facility handles, what equipment and duties belong to the role, and which training and state credentials are required. This page does not teach equipment operation or water-treatment procedures.\n\nIn an industrial transfer job, a pump operator’s records may relate to material moving between tanks or vessels through lines and manifolds. In a drinking-water utility, the wider assignment can include water-system records and sample work; in a wastewater facility, it can include discharge-monitoring reports and maintenance logs. These are occupational descriptions, not directions to operate or evaluate a system.",
+    "roleA": {
+      "badgeTitle": "Pump Operators",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Pump operator, pumping-station operator",
+      "keywords": "Material transfer, pumps, station records, shift work"
+    },
+    "roleB": {
+      "badgeTitle": "Water and Wastewater Treatment Operators",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Water treatment operator, wastewater operator",
+      "keywords": "Treatment systems, utility records, certification, coverage"
+    },
+    "interviewBoundaryTitle": "Identify the actual system",
+    "interviewBoundaryQuestions": [
+      "What material, facilities and travel does the pump position cover?",
+      "Is the position drinking water or wastewater, and what operator grade and supervised training does it require?"
+    ],
+    "riasecBoundaryNote": "Holland RCI is the top-three FermatMind occupational interest-vector ranking for each role. O*NET displays the shorter code RC. Interest in machinery does not establish skill, certification or authorization to operate a system."
+  },
+  "topology": {
+    "title": "Equipment transfer and system responsibility",
+    "summary": "A water utility can contain pumps, but its actual responsibilities and authorizations are site-specific.",
+    "ariaLabel": "Three pump work contexts and three water-system contexts connected by documentation.",
+    "leftZoneTitle": "Pump operator",
+    "leftSteps": [
+      {
+        "title": "Setting",
+        "detail": "A pump job can involve a transfer station, industrial site or other operation handling a specified material."
+      },
+      {
+        "title": "Equipment",
+        "detail": "The job centers on assigned powered pumps and related transfer equipment under site procedures."
+      },
+      {
+        "title": "Record",
+        "detail": "A missing pump record is directed to the people responsible for that documentation."
+      }
+    ],
+    "centerZoneTitle": "Possible shared system",
+    "upperBridge": {
+      "title": "Example records",
+      "line1": "Booster-pump log",
+      "line2": "Well-water production log"
+    },
+    "lowerBridge": {
+      "title": "Decision authority",
+      "line1": "Employer and site procedures",
+      "line2": "Licensed or otherwise authorized personnel"
+    },
+    "rightZoneTitle": "Water or wastewater operator",
+    "rightSteps": [
+      {
+        "title": "Setting",
+        "detail": "A water or wastewater utility works with a defined public system or facility."
+      },
+      {
+        "title": "System",
+        "detail": "The assignment can cover treatment processes, plant equipment and associated records."
+      },
+      {
+        "title": "Record",
+        "detail": "A missing production entry goes to the designated records team; a pump log does not establish that entry."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare transfer work and water-system work",
+    "summary": "Both may use pumps; the facility, material and assigned responsibility decide the job.",
+    "roleAColumn": "Pump operator",
+    "roleBColumn": "Water or wastewater operator",
+    "expandButtonLabel": "Show 3 more rows: entry, credentials and transition",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "purpose",
+        "dimension": "What the job centers on",
+        "roleA": "The federal pump-operator occupation covers powered pumps and related systems that transfer gases, liquids, slurries or powders. It excludes wellhead pumpers. A job can be at a fixed station or another industrial site, and the material handled changes the setting and employer requirements. O*NET describes the use of portable or stationary pumps and manifolds to move material between vessels and processes; the substance and employer define which transfer records and equipment belong to the job.",
+        "roleB": "The water and wastewater occupation covers operators working with water or wastewater treatment plants and systems. Drinking-water and wastewater jobs serve different processes and can have different licenses. Ask whether the vacancy concerns a public water system, a wastewater facility or another assignment. A drinking-water assignment concerns water intended for a public system, whereas a wastewater assignment concerns a facility handling used water. O*NET lists sample work, operating records and wastewater discharge-monitoring reports among possible duties; no single worker necessarily performs every task.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Equipment and records",
+        "roleA": "A pump position can involve station equipment, control displays and transfer or operating records. The EPA booster-pump log is one public drinking-water example, not a universal form for industrial pumps. A blank entry is a documentation gap; it does not establish the pump’s condition or a necessary action. Depending on the site, a transfer record may refer to a pipeline, storage vessel, flow information or a shift handoff. The cost of the job includes sustained attention to the assigned transfer and accurate communication across shifts.",
+        "roleB": "A water-system position can involve a plant, related pumps, system records and facility-specific controls. EPA publishes a sample well-water production log for a small public groundwater system. A record of production is not a water-quality determination, and one sample form does not define every wastewater job. O*NET lists control boards, sample testing, filter-bed work and wastewater discharge reports in the broader occupation. A drinking-water utility and a wastewater plant use different processes and reporting obligations; ask which records are actually assigned and who reviews them.",
+        "defaultVisible": true
+      },
+      {
+        "id": "team",
+        "dimension": "Who receives a handoff",
+        "roleA": "Depending on the site, a pump operator may communicate with another shift, a supervisor or other facility staff. Ask how incomplete records are reported, who manages a station and whether a role involves travel between sites. A job title does not establish the person authorized to change equipment or release a transfer.",
+        "roleB": "Treatment work involves a utility team and the people responsible for the specific system. Some duties require an operator credential under state rules. Ask who supervises a trainee, receives a record discrepancy and is responsible for the actual regulatory reporting and operational decisions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Schedule and cost",
+        "roleA": "A pump job may have nights, weekends, travel or on-call duties depending on the employer and operation. Some work is outdoors or away from a central site. Ask for guaranteed hours, travel pay, relief and callout terms, and the actual material and facility before relying on a national median.",
+        "roleB": "Water and wastewater facilities can need continuous or irregular coverage. Employees may work shifts, be on call or respond to the needs of a particular utility. Ask about staffing, night and weekend rotation, paid standby and travel, as well as who covers a shift when a worker is absent.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Learning the work",
+        "roleA": "The pump-operator federal category commonly enters with a high school diploma or equivalent and employer training. Specific material, site or employer rules may add qualifications. Ask when paid instruction starts, what is supervised and how a new worker progresses beyond repetitive support.",
+        "roleB": "BLS describes high school or equivalent and employer training for water and wastewater operators; state licensing commonly applies to covered systems. California distinguishes grades and eligibility, while Texas has wastewater classifications. Ask the utility which grade is relevant and who pays for training and examination fees.",
+        "defaultVisible": false
+      },
+      {
+        "id": "credentials",
+        "dimension": "Credential boundaries",
+        "roleA": "A pump role in a pipeline or industrial transfer setting does not automatically require a drinking-water treatment certificate. If the assignment actually includes a regulated water-system function, different rules may apply. The material, facility and duties—not the word pump alone—determine what to verify.",
+        "roleB": "California Water Boards publish separate examination and certification criteria for drinking-water treatment grades; Texas TCEQ describes wastewater operator licensing. A drinking-water credential is not automatically a wastewater credential, and neither example establishes a universal license for every pump operator.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Moving between tracks",
+        "roleA": "Pump equipment experience and accurate shift communication can be useful when applying to a utility. It does not automatically transfer site authorization or satisfy a water-treatment grade. Request a written training route and ask whether previous experience counts under the regulator’s current rules.",
+        "roleB": "A treatment operator may already work in a facility with pumps, but a new industrial transfer job can involve another material, system and employer. Ask how prior experience is evaluated and what paid instruction and site-specific authorization are required. Never treat a paper exercise as operating qualification.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two missing entries in one simulated water system",
+    "summary": "The records are invented. The exercise does not teach operation, inspection, testing or safety assessment.",
+    "triggerLabel": "Simulated records: ",
+    "triggerBody": "At simulated Cedar Water, booster pump P1 belongs to the same small groundwater system as well W1. A July 12 booster-pump draft has no run-time entry. A separate July 12 well-production draft has no amount-of-water entry. A coordinator routes the pump question to a pump-records lead and the well-production question to a water-records lead.",
+    "triggerCaveat": "EPA’s sample forms are public examples, not Cedar Water records. Neither blank establishes equipment condition, water quality or a need to operate anything.",
+    "rows": [
+      {
+        "stage": "Booster-pump record",
+        "roleLabel": "Pump operator",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated P1 July 12 draft lacks its run-time entry.",
+        "openGaps": "The separate W1 production record cannot supply that run time or establish the pump’s operating condition.",
+        "actionAndApproval": "The coordinator routes the missing entry to the pump-records lead and tells the shift lead it is pending. The actual operating approver and authorized executor are not identified."
+      },
+      {
+        "stage": "Well-production record",
+        "roleLabel": "Water-system operator",
+        "tone": "roleB",
+        "verifiedFacts": "The simulated W1 July 12 draft lacks its amount-of-water entry.",
+        "openGaps": "The P1 pump record cannot supply the well-production amount or establish water quality.",
+        "actionAndApproval": "The coordinator routes the missing entry to the water-records lead and flags it to the shift lead. No reader fills a value, judges a system or authorizes work."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A bounded paper handoff",
+    "recoveryAcceptanceCriteria": "Identify each blank and its record, route it to the named simulated records lead and tell the shift lead both entries remain pending. The exercise does not infer a value, assess water or equipment, or authorize any operation.",
+    "defenseLayerNote": "Pump run time, well-water production and operational authority are different matters."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and licensing scope",
+    "summary": "Start with national employee wages, then compare actual shifts, paid learning and state requirements.",
+    "salaryHeading": "Similar medians, overlapping distributions",
+    "salaryBody": "The water and wastewater operator 25th percentile exceeds the pump-operator 25th percentile even though the pump-operator median is higher. May 2025 national OEWS annual estimates at the 10th, 25th, median, 75th and 90th percentiles were $39,420, $47,560, $61,770, $77,210 and $91,820 for pump operators excluding wellhead pumpers; the corresponding water and wastewater estimates were $39,110, $48,040, $60,020, $74,780 and $91,060. The median difference is $1,750. These are estimates for wage-and-salary employees, not self-employed receipts; OEWS wages exclude overtime premiums and employer benefit costs. They are cross-sectional group distributions, not a guaranteed starting salary or an individual earnings path.\n\nA station job, municipal utility and industrial facility can have different pay grades, guaranteed hours, standby terms and benefits. The federal pump category includes several materials and industries; the water and wastewater figure combines two kinds of systems. Ask whether training starts on payroll, how shifts are assigned, whether travel between sites is paid and who pays for required exams. For water work, ask the employer which drinking-water or wastewater credential applies to the assigned system rather than treating a certificate name as interchangeable across roles.\n\nCompare employee offers over equivalent guaranteed hours and weeks: multiply hourly base by paid hours or divide annual base by guaranteed hours. List conditional overtime, standby, travel, benefits and examination fees separately. Ask how assigned system, credentials and experience determine the grade, raises and incentives, and whether a trainee has paid access to supervised core work instead of indefinite repetitive support. Over five years from a common start date, add earnings and loan proceeds, subtract tuition net of grants, living and travel expenses and actual loan payments, and report remaining debt separately. Compare optional school with paid employer training, stating work weeks, taxes and interest assumptions. Borrowed money is not earnings.",
+    "certs": [
+      {
+        "name": "California drinking-water treatment",
+        "officialScope": "California Water Boards publish grade-specific minimum qualifications for treatment examinations and separate certification criteria. For grade T1 the table lists a high school or equivalent route and a qualifying examination within the specified period, subject to its footnotes and alternative pathways.",
+        "workplaceBoundary": "This is a California drinking-water treatment example; it is not automatically a wastewater or industrial pump credential.",
+        "verificationTips": "Ask the utility which grade and system apply, then confirm current eligibility and alternative routes with the Water Boards.",
+        "officialLinks": [
+          {
+            "label": "California treatment qualifications",
+            "href": "https://www.waterboards.ca.gov/drinking_water/certlic/occupations/documents/opcert/mqsforexamcert.pdf",
+            "note": "Appendix II; examination and certification are separate columns."
+          },
+          {
+            "label": "California operator certification",
+            "href": "https://www.waterboards.ca.gov/drinking_water/certlic/occupations/DWopcert.html",
+            "note": "Program information."
+          }
+        ]
+      },
+      {
+        "name": "Texas wastewater treatment",
+        "officialScope": "TCEQ lists Wastewater Class D requirements including high school diploma or GED, Basic Wastewater Operation training, an application and an examination after approval; no prior experience is listed for that class. TCEQ also describes a provisional Class D route for applicants without a high school diploma or GED, valid for two years with an upgrade required.",
+        "workplaceBoundary": "An approved application, an exam appointment and an issued credential are different stages. This Texas wastewater program does not automatically apply to industrial pumps or California drinking-water work.",
+        "verificationTips": "Check the assigned facility, current training, application, examination and upgrade rules with TCEQ before enrolling or paying fees.",
+        "officialLinks": [
+          {
+            "label": "Texas wastewater operator licensing",
+            "href": "https://www.tceq.texas.gov/licensing/licenses/wwlic",
+            "note": "Wastewater license levels and requirements."
+          }
+        ]
+      },
+      {
+        "name": "The actual pump assignment",
+        "officialScope": "O*NET defines the pump-operator category as work with powered pumps and related systems that transfer materials, excluding wellhead pumpers.",
+        "workplaceBoundary": "This occupational description is not a professional license. A covered public-water duty or another regulated assignment can have additional requirements.",
+        "verificationTips": "Ask which material and site the vacancy covers, then verify relevant requirements with the employer and regulator.",
+        "officialLinks": [
+          {
+            "label": "O*NET pump occupation",
+            "href": "https://www.onetonline.org/link/summary/53-7072.00",
+            "note": "Occupation scope."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for the hiring team",
+    "interviewChecklistQuestions": [
+      {
+        "label": "System",
+        "question": "What material, site and equipment does this position cover?"
+      },
+      {
+        "label": "Training",
+        "question": "Which training, supervised hours and exams are paid?"
+      },
+      {
+        "label": "Schedule",
+        "question": "What are guaranteed hours, shift rotation, travel and standby terms?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Explore the work and its conditions",
+    "summary": "An interest in machinery is not a substitute for training, site procedures or authorization.",
+    "skillsHeading": "Activities to investigate",
+    "skillsOptions": [
+      {
+        "id": "transfer",
+        "label": "Material transfer",
+        "summary": "The pump occupation spans different materials and workplaces. Find out whether the position is a fixed station or includes travel, what the employer handles and which records are associated with the assignment. A broad occupational title cannot identify the work at a particular site. A tank farm and a utility can use different materials, handoff records and shift arrangements even when both contain pumps.",
+        "interviewQuestions": [
+          "What material and stations would this position cover?"
+        ]
+      },
+      {
+        "id": "utility",
+        "label": "Water-system work",
+        "summary": "Water and wastewater utility work can involve treatment processes, records and related equipment. Ask which system the opening serves and how new operators are supervised. A paper comparison of blank records does not show that a person can operate or assess a water system. A utility job can include recording data and preparing a wastewater discharge report; a drinking-water role has its own system and regulatory context.",
+        "interviewQuestions": [
+          "Is this a drinking-water or wastewater system, and what is the trainee’s actual assignment?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Careful documentation",
+        "summary": "Both paths depend on accurate records and communication with a team. An incomplete entry should be distinguished from a known value, but a career exercise cannot establish water quality, equipment status or a safe operating decision. Actual work follows the facility’s procedures.",
+        "interviewQuestions": [
+          "Who receives a missing record or an unresolved documentation question?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "rotation",
+        "label": "Shift and standby",
+        "summary": "A station or utility can need night, weekend or standby coverage. Ask how the employer schedules relief, communicates roster changes and pays for standby or callouts. A salary estimate does not indicate whether two offers require the same hours.",
+        "interviewQuestions": [
+          "How are on-call time, night coverage and shift changes compensated?"
+        ]
+      },
+      {
+        "id": "travel",
+        "label": "Location and travel",
+        "summary": "Some jobs are based at one site; others cover several stations or utility locations. Travel and time away from a central workplace differ by employer. Ask whether a vehicle is provided, when paid time begins and how often a worker travels during a typical shift.",
+        "interviewQuestions": [
+          "How often does this role travel and is travel time paid?"
+        ]
+      },
+      {
+        "id": "learning",
+        "label": "Paid instruction and exams",
+        "summary": "A certificate, a scheduled exam and an issued license are different milestones. Compare paid classroom time, supervised work, fees and the employer’s review process. A water or wastewater grade may not transfer to an unrelated industrial-pump job.",
+        "interviewQuestions": [
+          "Which training and exam fees are paid, and who evaluates progression?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What system and supervised responsibilities are assigned to a new employee?"
+    ],
+    "crossTrackNote": "Documentation and shift communication may transfer, but facility authorization and state credentials do not automatically transfer.",
+    "offlinePrintHint": "Write one question about the actual system and one about paid training."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Compare two public record formats",
+    "summary": "Choose one five-minute paper-only track. Do not operate equipment, test water, calculate a value or assess safety.",
+    "publicLinksHeading": "Public EPA examples: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "EPA daily booster-pump log",
+        "href": "https://www.epa.gov/sites/default/files/2018-03/documents/07_-_july_tasks_and_logs.pdf#page=43",
+        "note": "PDF page 43: Pump No. 1, Date, Run Time and Starts; small groundwater-system example."
+      },
+      {
+        "label": "EPA daily well-water production log",
+        "href": "https://www.epa.gov/sites/default/files/2018-03/documents/07_-_july_tasks_and_logs.pdf#page=8",
+        "note": "PDF page 8: Well 1, Date, Meter Reading and Amount of Water Used; same public EPA booklet."
+      }
+    ],
+    "factSummaryHeading": "Simulated shared packet: ",
+    "factSummary": "At simulated Cedar Water, booster pump P1 and well W1 belong to one small groundwater system. For July 12, the P1 booster-pump draft has no run-time entry, while the separate W1 well-production draft has no amount-of-water entry. A coordinator sends the pump gap to a pump-records lead and the well-production gap to a water-records lead; both are flagged to the shift lead. EPA’s blank forms are examples, not Cedar Water records.",
+    "taskA": {
+      "title": "Track A: Booster-pump record",
+      "instruction": "Find Date and Run Time on EPA page 43. Identify P1 and the missing entry in the simulated July 12 draft; explain why the W1 production record cannot supply it. Route a note without entering or calculating a value."
+    },
+    "taskB": {
+      "title": "Track B: Well-production record",
+      "instruction": "Find Date and Amount of Water Used on EPA page 8. Identify W1 and the missing entry in the simulated July 12 draft; explain why the P1 pump record cannot supply it. Route a note without assessing water or equipment."
+    },
+    "rubricTitle": "Check common and selected-track items",
+    "rubricPassRule": "Choose one track and meet both common checks and both checks for that track.",
+    "rubricItems": [
+      "Common: Distinguish EPA’s public blank examples from simulated Cedar Water; make no operating, water-quality or safety decision.",
+      "Common: Route the missing entry via the coordinator to the specified records lead and flag it to the shift lead without inventing a value.",
+      "Track A: Identify pump P1, July 12 and the missing run-time entry in the booster-pump draft.",
+      "Track A: Explain that the W1 production record cannot provide the missing pump run time.",
+      "Track B: Identify well W1, July 12 and the missing amount-of-water entry in the production draft.",
+      "Track B: Explain that the P1 booster-pump record cannot provide the missing well-production amount."
+    ],
+    "sampleAnswerALabel": "Pump record note: ",
+    "sampleAnswerA": "EPA’s public booster-pump example has Date and Run Time fields; it is not a Cedar Water record. In the simulated July 12 P1 draft, run time is blank. The separate W1 production record does not supply the missing pump run time. Please send the gap through the coordinator to the pump-records lead and flag it to the shift lead. I have not entered a reading, assessed the pump, made a safety decision or authorized any work.",
+    "sampleAnswerBLabel": "Well record note: ",
+    "sampleAnswerB": "EPA’s public well-production example has Date and Amount of Water Used columns; it is not a Cedar Water record. In the simulated July 12 W1 draft, the amount-of-water entry is blank. The separate P1 booster-pump record does not supply that well-production entry. Please send the gap through the coordinator to the water-records lead and flag it to the shift lead. I have not calculated an amount, assessed water quality or equipment, or authorized an operation."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use these resources to compare preferences and prepare source-based questions.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Pump Operators, Except Wellhead Pumpers",
+        "href": "/en/career/jobs/pump-operators-except-wellhead-pumpers"
+      },
+      {
+        "label": "Water and Wastewater Treatment Plant and System Operators",
+        "href": "/en/career/jobs/water-and-wastewater-treatment-plant-and-system-operators"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work conditions and preferences.",
+        "purposeHint": "Use when schedule and work structure matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore a different career comparison.",
+        "purposeHint": "Use when another occupation interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Save questions for an employer.",
+        "purposeHint": "Use before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the difference between a pump operator and a water treatment operator?",
+      "answer": "Pump operators in this federal category work with pumps and related equipment that transfer materials, excluding wellhead pumpers. Water and wastewater operators work with treatment plants and systems. A utility can use pumps, so duties can overlap; the actual assignment and credential matter."
+    },
+    {
+      "id": "median",
+      "question": "Which role has the higher national median?",
+      "answer": "The May 2025 OEWS national employee median was $61,770 for pump operators excluding wellhead pumpers and $60,020 for water and wastewater operators, a $1,750 difference. These national estimates combine locations and experience and are not guaranteed starting pay."
+    },
+    {
+      "id": "overlap",
+      "question": "Do the national pay distributions overlap?",
+      "answer": "Yes. The water and wastewater 25th percentile was $48,040, slightly above the pump-operator 25th percentile of $47,560, even though the pump median was higher. Cross-sectional percentiles compare groups at one time and do not predict two individual careers."
+    },
+    {
+      "id": "offer",
+      "question": "How should I compare offers?",
+      "answer": "Convert guaranteed base pay to the same hours and weeks, then list conditional overtime, standby, travel, benefits and license fees separately. Ask how the assigned system, experience and credential affect pay grade, raises and incentives. Check that paid training leads to supervised core work and feedback rather than indefinite repetitive support."
+    },
+    {
+      "id": "cost",
+      "question": "How should I compare school and employer training?",
+      "answer": "Use the same five-year start date. Add paid earnings and loan proceeds; subtract tuition net of grants, living and travel costs and actual loan payments; and show remaining debt separately. State work weeks, taxes and interest assumptions. A loan is not earnings."
+    },
+    {
+      "id": "license",
+      "question": "Does every pump job need a water operator certificate?",
+      "answer": "No universal rule follows from the word pump. California’s treatment certification applies to defined drinking-water duties; Texas has a separate wastewater program. An industrial transfer job and a covered public utility role can have different requirements. Verify the actual system and duties."
+    },
+    {
+      "id": "records",
+      "question": "Can one record fill the other record’s missing value?",
+      "answer": "Not from the simulated packet. The booster-pump run-time entry and well-water amount are different fields. Route each gap to the designated records team; the example provides no basis to infer a value or assess the system."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI assist with in 2026?",
+      "answer": "In a real utility or transfer workflow, operators enter and review equipment readings, production records or wastewater monitoring reports under site procedures. An approved AI tool might organize an existing record list or flag a missing field for a human to check; a qualified worker must verify the source and make any authorized decisions. AI cannot infer a reading, judge water quality, diagnose a pump, select settings or operate the system. Do not upload confidential utility records to an unapproved service."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET pump operators",
+          "href": "https://www.onetonline.org/link/summary/53-7072.00",
+          "note": "Excludes wellhead pumpers."
+        },
+        {
+          "label": "O*NET water and wastewater operators",
+          "href": "https://www.onetonline.org/link/summary/51-8031.00",
+          "note": "Occupation scope."
+        },
+        {
+          "label": "Pump national wages",
+          "href": "https://www.onetonline.org/link/localwages/53-7072.00",
+          "note": "May 2025 U.S. percentiles."
+        },
+        {
+          "label": "Water and wastewater national wages",
+          "href": "https://www.onetonline.org/link/localwages/51-8031.00",
+          "note": "May 2025 U.S. percentiles."
+        },
+        {
+          "label": "BLS water operator outlook",
+          "href": "https://www.bls.gov/ooh/production/water-and-wastewater-treatment-plant-and-system-operators.htm",
+          "note": "Work setting and training."
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Employee wage definitions."
+        }
+      ]
+    },
+    {
+      "id": "licensing",
+      "title": "State licensing examples",
+      "links": [
+        {
+          "label": "California treatment qualifications",
+          "href": "https://www.waterboards.ca.gov/drinking_water/certlic/occupations/documents/opcert/mqsforexamcert.pdf",
+          "note": "Appendix II, grade-specific criteria."
+        },
+        {
+          "label": "Texas wastewater licensing",
+          "href": "https://www.tceq.texas.gov/licensing/licenses/wwlic",
+          "note": "Wastewater facility and operator requirements."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Public paper exercise source",
+      "links": [
+        {
+          "label": "EPA well production log",
+          "href": "https://www.epa.gov/sites/default/files/2018-03/documents/07_-_july_tasks_and_logs.pdf#page=8",
+          "note": "Physical page 8, Well 1."
+        },
+        {
+          "label": "EPA booster-pump log",
+          "href": "https://www.epa.gov/sites/default/files/2018-03/documents/07_-_july_tasks_and_logs.pdf#page=43",
+          "note": "Physical page 43, Pump No. 1."
+        }
+      ]
+    }
+  ]
+}

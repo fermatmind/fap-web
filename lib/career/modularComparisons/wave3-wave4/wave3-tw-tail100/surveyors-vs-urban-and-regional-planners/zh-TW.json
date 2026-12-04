@@ -1,0 +1,642 @@
+{
+  "pairId": "surveyors-vs-urban-and-regional-planners",
+  "locale": "zh-TW",
+  "title": "測量專業人員 vs 都市與區域規劃人員：量得出位置，就能決定這塊地怎麼用嗎？",
+  "shortTitle": "測量專業人員 vs 都市與區域規劃人員",
+  "description": "用臺灣考試院、技師法、國土測繪與都市計畫原件，分清測量成果、都市規劃、執業簽證與審議。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "新步道要從轉角繞過去，底圖上一個控制點的來源還查不到。測量專業人員先補坐標的證據、檢核及成果責任；都市與區域規劃人員要比兩種路線的影響、計畫圖說與審議程序。想為圖面「在哪裡」負責，先看測量；想解釋「哪一案較合用，何時能採」，先看都市規劃。都有地圖，但要交的文件與權責不同。",
+    "roleA": {
+      "badgeTitle": "測量專業人員",
+      "riasecLabel": "何倫 CRI",
+      "aliases": "查測量工程、工程測量、測量技師或測量員",
+      "keywords": "控制點、坐標、成果圖、原始觀測及簽證"
+    },
+    "roleB": {
+      "badgeTitle": "都市與區域規劃人員",
+      "riasecLabel": "何倫 IEC",
+      "aliases": "查都市計畫、城鄉規劃、都市計畫技師",
+      "keywords": "分區、計畫圖、方案、意見、審議"
+    },
+    "interviewBoundaryTitle": "看一份測繪成果和一份計畫卷",
+    "interviewBoundaryQuestions": [
+      "坐標及原始紀錄怎麼交，哪人能簽證，哪張地籍文件才供正式用途？",
+      "新圖改了分區時，誰研擬、誰審議、由哪個機關核定？"
+    ],
+    "riasecBoundaryNote": "何倫碼只提示可能偏好的活動。自評興趣可用來選試做；學經歷、工作要求及授權仍要另核。"
+  },
+  "topology": {
+    "title": "測量交可追的點，規劃交可比的案",
+    "summary": "控制點紀錄未核完，只能標待補。用暫時的底圖比較方案時保留來源及限制，已核方案仍依原程序，後續由權責人改版。",
+    "ariaLabel": "測量專業人員與都市與區域規劃人員交件對照",
+    "leftZoneTitle": "測量專業人員",
+    "leftSteps": [
+      {
+        "title": "核控制點來源",
+        "detail": "對原始紀錄、坐標及版次"
+      },
+      {
+        "title": "列缺證位置",
+        "detail": "別把公共底圖當界址認定"
+      },
+      {
+        "title": "交覆核或簽證",
+        "detail": "按工作範圍交相應測量技師"
+      }
+    ],
+    "centerZoneTitle": "交接證據",
+    "upperBridge": {
+      "title": "測量成果",
+      "line1": "控制點、坐標及原件",
+      "line2": "依法適用時由測量技師簽證"
+    },
+    "lowerBridge": {
+      "title": "規劃方案圖",
+      "line1": "初步比較、排會及核定",
+      "line2": "不能以技術簽證取代程序"
+    },
+    "rightZoneTitle": "都市與區域規劃人員",
+    "rightSteps": [
+      {
+        "title": "區分地籍與規劃底圖",
+        "detail": "標各圖層用途、來源及版本"
+      },
+      {
+        "title": "比較不同路線",
+        "detail": "先排除倚賴未知點的比較"
+      },
+      {
+        "title": "保持計畫狀態",
+        "detail": "候選未送或未核要寫清楚"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "從控制點、分區到核定的八欄",
+    "summary": "測量員、測量技師、規劃人員和都市計畫技師名稱容易混。面談用成果與實際授權區隔。",
+    "roleAColumn": "測量專業人員",
+    "roleBColumn": "都市與區域規劃人員",
+    "expandButtonLabel": "展開其餘 3 項",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "dimension": "主要交件",
+        "roleA": "交測點原件、控制系統、成果清冊、圖件、檢核及需要時的簽證，留下版次及適用範圍。",
+        "roleB": "交現況評估、土地使用及設施方案、圖說、意見、程序與方案建議，說明決定牽涉的群體和權責。",
+        "id": "row-1",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "先遇到什麼問題",
+        "roleA": "位置、坐標參考系統及原件缺欄先查，精度、錯字或圖層位移都可能重做。地籍權利界址須另循正式程序。",
+        "roleB": "看分區、建設需求及交通或公共設施的位置。可能有多套方案，要找妨礙兩案比較的待證欄。",
+        "id": "row-2",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "學歷與進入",
+        "roleA": "內政部國土測繪中心 114 年測量助理甄試例要求高中職相當、一年測量經驗及證書或課程證明。測量技師的應考與執業是不同一層。",
+        "roleB": "臺中都發局城鄉計畫科約用樣本列指定相關科系大學、經驗不拘。想走都市計畫技師仍依該科附表及執業規則。",
+        "id": "row-3",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "一線工具",
+        "roleA": "使用測量紀錄、控制點說明與坐標完整的成果圖。QGIS 或工程套圖可協助比不同來源，但帶入前要核坐標、精度及用途。",
+        "roleB": "用 QGIS 圖層、計畫圖說、土地使用分區、書面意見及會議記錄；圖例、來源日期與案次同時留。",
+        "id": "row-4",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "法定責任",
+        "roleA": "國土測繪法規定測繪業受委託辦理測繪的成果，由測量技師依簽證規則簽證；法有業者申請許可及適用例外。",
+        "roleB": "都市計畫技師依業務範圍做規劃設計、分析、評估及計畫管理，按適用規則簽證，主要計畫依法依案型層報；一般市鎮主要計畫經都委會審議後，由內政部核定。",
+        "id": "row-5",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "一起工作時",
+        "roleA": "將可驗證位置、坐標系統、測繪方法與缺證告訴規劃方，技術線索仍須能回原件。",
+        "roleB": "收成果圖時標正式、待補或只供展示；要求不同方案能解釋受影響範圍，不以目視套疊決定地界。",
+        "id": "row-6",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "轉職能力",
+        "roleA": "規劃端來測量可帶地圖、圖資紀錄與場域理解，還要補控制測量、品質檢核、實務和證照路徑。",
+        "roleB": "測量轉規劃可帶圖面驗證及外業閱歷，再補設施需求比較、土地使用、意見與政策判斷。",
+        "id": "row-7",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "實際工作代價",
+        "roleA": "外業交通、天候、反覆查原件和圖面修改都會佔時間。若偏好固定室內，問外業和整圖比例。",
+        "roleB": "都計案要等意見、會議及補件，修圖與文件常互相影響。若不喜歡跨機關及方案多輪討論，先查案期。",
+        "id": "row-8",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "點位待補，方案仍可先分兩種",
+    "summary": "情境模擬。人行步道兩條路線共用測繪底稿，規劃要先標哪些只能等。",
+    "triggerLabel": "十二月十日十四時，候選未審議：",
+    "triggerBody": "測繪清冊 M1 有四個控制點，甲乙丙原件與坐標說明齊，丁缺來源憑據。方案 R1 兩案，東案跨丁點的待確認區，西案不跨。圖 v1 現行，v2 草稿未簽核也未提會；保存原件。",
+    "triggerCaveat": "點位、圖版、方案與責任是紙面自編。未提供真實坐標或土地資訊。",
+    "rows": [
+      {
+        "stage": "追點位原件",
+        "roleLabel": "測量專業人員",
+        "verifiedFacts": "三個點可回查原件與坐標。",
+        "openGaps": "丁的來源欠查，不能拿來確認界址。",
+        "actionAndApproval": "交測量技師核來源，確認後由測繪承辦更新。",
+        "tone": "roleA"
+      },
+      {
+        "stage": "比較方案狀態",
+        "roleLabel": "都市與區域規劃人員",
+        "verifiedFacts": "兩案中只有西案可先做初步比較。",
+        "openGaps": "東案待點位，兩案都未提會。",
+        "actionAndApproval": "交規劃承辦整理，正式審議文件到後再由卷宗維護人更新。",
+        "tone": "roleB"
+      },
+      {
+        "stage": "保留原件",
+        "roleLabel": "資料承辦",
+        "verifiedFacts": "v1 還是現行版。",
+        "openGaps": "v2 草稿無簽核及提會資料。",
+        "actionAndApproval": "更版保留舊件與核對時點。",
+        "tone": "roleA"
+      }
+    ],
+    "recoveryAcceptanceTitle": "什麼可以先送？",
+    "recoveryAcceptanceCriteria": "將點位覆核與方案比較分別交承辦。圖面缺證時不得推定法定界址。比較稿標可先看、待查及審議狀態，等各自權責確認才改版。",
+    "defenseLayerNote": "點位可追和方案可採用的算法及責任不同。以圖台找到的位置僅作底圖線索。"
+  },
+  "payAndCerts": {
+    "title": "比較臺灣測量與規劃的固定給付",
+    "summary": "表中有測量與製圖、景觀與規劃等廣組，要回雇主、職位與技師執業形式看收入。",
+    "salaryHeading": "專業工程服務的兩列可查",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3，測量師及製圖師 114 年 7 月平均經常性薪資新臺幣 51,257 元，113 年全年均在職者平均薪資所得 72.5 萬元；表 15 建築、工程服務及技術檢測、分析服務業同列為 48,576 元、69.5 萬元。景觀設計師、都市及交通規劃師，表 3 為 51,464 元、69.8 萬元，表 15 同一子行業為 48,623 元、63.4 萬元。兩列是受僱廣組，涵蓋相鄰工作，無法抽出兩種技師的單一待遇。\n\n測量受僱先核本薪、外業津貼、差旅及加班，獨立接案的案價要扣器材、人力、交通和保留補測成本。規劃顧問核底薪、專案與固定給付，開會或調圖的延長工時也要計。公部門另看實際約用、法定職等和續聘，機關預算不是年薪。\n\n同城同級比較保證月數、工時、跨點和可見獎金。請雇主說技師簽證、方案帶案或成果責任對應到哪個等級；單純描圖或外業幫手按支援工作比。另算案量減少後的固定收入，避免把技師資格直接當作保證加薪。",
+    "certs": [
+      {
+        "name": "測量技師應考及測繪成果簽證",
+        "officialScope": "考試附表列公立、立案私立或國外經採認的專科以上指定測量工程等科系畢業並具證書；相當科系畢業者持證明須在平面測量、測量平差、大地測量、航空測量與遙感、GIS／製圖／測量法規、衛星測量、應用測量七領域各至少一科，合計至少七科二十學分，每科至多三學分；或高等檢定考試相當類科及格。",
+        "workplaceBoundary": "取得技師證書後仍要領執業執照。原則需兩年以上服務年資；檢覈或全部、部分科目免試及格取得資格者，適用年資例外。國土測繪法另管測繪成果。",
+        "verificationTips": "另查院校採認、保留成績證明、核執業範圍及誰簽。",
+        "officialLinks": [
+          {
+            "label": "考試院｜技師考試規則與附表一",
+            "href": "https://law.exam.gov.tw/LawContent.aspx?id=FL016893"
+          },
+          {
+            "label": "考試院｜技師應考資格附表一",
+            "href": "https://law.exam.gov.tw/Download.ashx?FileID=454&id=FL016893&type=LAW"
+          },
+          {
+            "label": "技師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?kw=%E6%8A%80%E5%B8%AB%E6%B3%95&pcode=J0030022"
+          },
+          {
+            "label": "國土測繪法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060090"
+          }
+        ]
+      },
+      {
+        "name": "都市計畫技師應考及規劃程序",
+        "officialScope": "附表列公立、立案私立或國外經採認的專科以上指定都市計畫等科系畢業並具證書；相當科系畢業者持證明須至少七科二十學分，每科至多三學分，含都市計畫、都市計畫法規及都市土地使用計畫；或高等檢定考試相當類科及格。",
+        "workplaceBoundary": "先分考試、技師證書與執業執照。執業及技師簽證有科別與範圍，不能代替法定委員會審議或權責機關核定。",
+        "verificationTips": "問職缺要技師執業、規劃助理或機關任用，將圖證和決議分開。",
+        "officialLinks": [
+          {
+            "label": "考試院｜技師考試規則與附表一",
+            "href": "https://law.exam.gov.tw/LawContent.aspx?id=FL016893"
+          },
+          {
+            "label": "考試院｜技師應考資格附表一",
+            "href": "https://law.exam.gov.tw/Download.ashx?FileID=454&id=FL016893&type=LAW"
+          },
+          {
+            "label": "技師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?kw=%E6%8A%80%E5%B8%AB%E6%B3%95&pcode=J0030022"
+          },
+          {
+            "label": "都市計畫法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070001"
+          },
+          {
+            "label": "臺中市都市發展局｜城鄉計畫科約用",
+            "href": "https://www.ud.taichung.gov.tw/28928/28931/28943/3386837"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿到聘用條件後逐項比",
+    "interviewChecklistQuestions": [
+      {
+        "label": "外業補償",
+        "question": "出勤地點、天候停工和車程怎麼計？"
+      },
+      {
+        "label": "案務工時",
+        "question": "開會、重送與等待是否另計？"
+      },
+      {
+        "label": "固定與浮動",
+        "question": "津貼、績效、保證年額如何拆列？"
+      },
+      {
+        "label": "受託責任",
+        "question": "哪人簽證、複核及補件，職等怎麼變？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "想去查點位，還是比土地方案？",
+    "summary": "同一張底圖先各找一個不能確定的地方，再比較面談分工與實際工作週期。",
+    "skillsHeading": "技能｜想負責的成果",
+    "conditionsHeading": "條件｜想維持的安排",
+    "skillsOptions": [
+      {
+        "id": "item-1",
+        "track": "roleA",
+        "label": "會找控制點原件",
+        "summary": "從點號、來源和坐標看哪筆缺證。",
+        "interviewQuestions": [
+          "使用哪種成果紀錄及退件方式？"
+        ]
+      },
+      {
+        "id": "item-2",
+        "track": "roleA",
+        "label": "懂得保留兩版",
+        "summary": "圖紙與原件都能回查，待核不按已核。",
+        "interviewQuestions": [
+          "哪個點欄位一定由技師核？"
+        ]
+      },
+      {
+        "id": "item-3",
+        "track": "roleB",
+        "label": "能做方案比較",
+        "summary": "讓人知道哪案可先比、哪案因限制暫留。",
+        "interviewQuestions": [
+          "會議與圖件誰核？"
+        ]
+      },
+      {
+        "id": "item-4",
+        "track": "roleB",
+        "label": "能查圖層用途",
+        "summary": "不同公開底圖用途和正式決議各有原件。",
+        "interviewQuestions": [
+          "何時可表示核定？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "item-1",
+        "track": "roleA",
+        "label": "可承受外地及天候",
+        "summary": "實際外業受交通、現場與資料調閱限制。",
+        "interviewQuestions": [
+          "多久需外出、車程怎樣算？"
+        ]
+      },
+      {
+        "id": "item-2",
+        "track": "roleB",
+        "label": "能做長案及晚間會議",
+        "summary": "公開說明與補件有不同時間。",
+        "interviewQuestions": [
+          "晚上和跨單位怎麼配合？"
+        ]
+      },
+      {
+        "id": "item-3",
+        "track": "roleB",
+        "label": "願記方案轉折",
+        "summary": "沒有書面允可不先改核定。",
+        "interviewQuestions": [
+          "退回要補圖還是補資料？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "坐標及原始紀錄怎麼交，哪人能簽證，哪張地籍文件才供正式用途？",
+      "新圖改了分區時，誰研擬、誰審議、由哪個機關核定？"
+    ],
+    "crossTrackNote": "如果兩種都喜歡，也可看地理資訊及都計測量協作職缺，帶一份圖層證據和程序表問分工。",
+    "offlinePrintHint": "紙上各選一項技能和條件，拿實際職缺確認。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜四個控制點，兩條步道候選",
+    "summary": "五分鐘任選一軌。國土規劃圖台手冊的底圖切換與國土測繪中心地籍圖說明可直接看；試題點位與路線均自編。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開工作材料：",
+    "publicLinks": [
+      {
+        "label": "國土管理署｜國土規劃圖台手冊",
+        "href": "https://nsp.nlma.gov.tw/ngis/HELP.pdf#page=6",
+        "note": "對照地圖切換區及圖層來源。"
+      },
+      {
+        "label": "國土測繪中心｜圖資資料說明",
+        "href": "https://www.nlsc.gov.tw/cp.aspx?n=1547"
+      },
+      {
+        "label": "QGIS 手冊｜坐標參考系統",
+        "href": "https://docs.qgis.org/latest/en/docs/user_manual/working_with_projections/working_with_projections.html"
+      }
+    ],
+    "factSummaryHeading": "離線資料：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：十二月十日十四時，M1 四個點，甲乙丙有來源及坐標，丁缺來源。R1 東案跨丁的待確認區，西案不跨。v1 現行，留原件；v2 草稿未簽核、未提會。"
+      },
+      {
+        "text": "A 軌卡：用四個點作分母，算具完整欄位比例。丁追來源，不確認法定界址；由測量技師覆核，測繪承辦更新。"
+      },
+      {
+        "text": "B 軌卡：以東西兩案為分母，算可先比較的比例。西案只做初比，東案待測點；規劃承辦彙整，正式文件到後卷宗維護人更新。"
+      }
+    ],
+    "taskA": {
+      "title": "A軌｜點位查核交件",
+      "instruction": "列時間、M1、R1、兩版和原件。算來源與坐標欄皆齊全的點位比例、不能判定的界線、缺證與核／更新人。"
+    },
+    "taskB": {
+      "title": "B軌｜路線比較交件",
+      "instruction": "列時間、M1、R1、兩版和原件。算可先比的比例，標兩案及現行版、未達權責與誰接手更新。"
+    },
+    "rubricTitle": "展開評分與雙軌樣答",
+    "rubricHeading": "各軌四個核對點",
+    "rubricPassRule": "所選軌道同時符合共用兩點及該軌兩點即可。",
+    "rubricItems": [
+      "共用：十二月十日十四時；四點三齊，丁缺來源；東跨丁，西不跨。",
+      "共用：v1 現行，留原件，v2 未簽核或提會。",
+      "A軌：具證 3÷4＝75%，丁補來源，不能認定法定界址。",
+      "A軌：測量技師核，測繪承辦更新。",
+      "B軌：1÷2＝50%；西只初比、東待丁，維持 v1，未有核定。",
+      "B軌：規劃承辦整理，正式文書到後卷宗維護人更新。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "十二月十日十四時，M1 四點中甲乙丙有來源及坐標，丁缺來源。R1 東案跨丁待核區，西不跨。v1 現行，原件留，v2 未簽核未提會。具證 3÷4＝75%，丁追原來源，不能判定法定界址。交測量技師覆核，由測繪承辦更新。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "十二月十日十四時，M1 四點中甲乙丙具來源坐標，丁缺來源。R1 東跨丁、西不跨。原件留，v1 維持，v2 未簽核未提會。可初比 1÷2＝50%，西案只初比、東待點位，兩案皆未核定。交規劃承辦，正式文書到後由卷宗維護人更新。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週做一份測繪證據卷或計畫比較卷",
+    "summary": "用公開底圖手冊與資格文件，所有點號、用途和路線可在紙上自編。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "測量專業人員",
+        "badge": "測量專業人員",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交底圖與用途卡。看國土測繪中心 GIS 地籍圖說明、圖台手冊 PDF 第 6 頁；離線列圖層、來源、日期、參考用途。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交控制點索引。自編四點，列坐標系、來源與測量查核欄，故意留一格缺欄並標待補。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交應考及執業證明檢查單。讀考選部附表一的測量三路徑，再據技師法寫學歷、課程、檢定、執照和簽證。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交測繪卷與差異裁定。請同伴按點號找到原始記錄，報哪點可用、哪點待查、責任人以及前版。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "都市與區域規劃人員",
+        "badge": "都市與區域規劃人員",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交兩圖層與用途表。圖台手冊可看臺灣通用電子地圖、通用版正射影像，離線以兩套來源模擬可見差異。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交兩種土地使用方案。用本題東、西和未確認控制點，每案留地點、需求、限制及要補的證據。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交一張程序／資格對照。讀都市計畫法與都市計畫技師附表，分資料簽證、審議、核定及各要看的文件。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交規劃比較卷。附原圖索引與待決條件，請同伴指出哪個方案只能初比、何者無核定文書。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "把選擇落到下一步",
+    "summary": "以真實文件和兩份成果對照後，再核感興趣的活動或工作條件。",
+    "cards": [
+      {
+        "id": "compare",
+        "href": "/zh-TW/career/compare",
+        "meta": "換職業",
+        "badge": "比較兩職",
+        "tone": "roleA",
+        "title": "換兩個圖資職缺",
+        "description": "可比測量工程、地政助理和規劃顧問。",
+        "purposeHint": "可比測量工程、地政助理和規劃顧問。",
+        "ctaLabel": "前往職業對比"
+      },
+      {
+        "id": "worksheet",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet",
+        "meta": "留證據",
+        "badge": "探索工作表",
+        "tone": "neutral",
+        "title": "記下資格與可接受時段",
+        "description": "用表單留點位、案次、覆核人及外聘問題。",
+        "purposeHint": "用表單留點位、案次、覆核人及外聘問題。",
+        "ctaLabel": "打開探索工作表"
+      },
+      {
+        "id": "holland",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "meta": "看興趣",
+        "badge": "何倫 60 題",
+        "tone": "accent",
+        "title": "看更喜歡做哪類地圖",
+        "description": "用何倫 60 題整理資料、研究、協調偏好。",
+        "purposeHint": "用何倫 60 題整理資料、研究、協調偏好。",
+        "ctaLabel": "開始何倫 60 題"
+      },
+      {
+        "id": "career94",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "meta": "看條件",
+        "badge": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核外業及會議工作方式",
+        "description": "用職業測試記下地點、值班及跨機關協作。",
+        "purposeHint": "用職業測試記下地點、值班及跨機關協作。",
+        "ctaLabel": "前往職業測試"
+      }
+    ],
+    "profileLinksLabel": "分別查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "測量專業人員",
+        "href": "/zh-TW/career/jobs/surveyors"
+      },
+      {
+        "label": "都市與區域規劃人員",
+        "href": "/zh-TW/career/jobs/urban-and-regional-planners"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "我喜歡用 GIS，怎麼選測量還是規劃？",
+      "answer": "喜歡核坐標、精度及原件，先看測量。喜歡比較土地用途、與各方討論及送審，先看規劃；兩邊都會用 GIS。"
+    },
+    {
+      "id": "entry",
+      "question": "兩種技師考試可以用同一科系嗎？",
+      "answer": "同一科系不能自動互用。指定系所是各科不同清單；依相當科系及學分申請時，兩科均須至少七科二十學分、每科最多採三學分。測量要符合附表七領域各至少一科；都市計畫必含都市計畫、都市計畫法規及都市土地使用計畫。另有高等檢定相當類科及格途徑。這些是應考資格，執業與審議各有其他規定。"
+    },
+    {
+      "id": "authority",
+      "question": "技師簽過的圖就能修改分區或確認地界嗎？",
+      "answer": "技師依適用法律及執業範圍簽證。正式地籍權利界址和都市計畫審議、核定另依各自程序。公開底圖只可按圖資說明使用。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "測量跟規劃怎麼算底薪和浮動？",
+      "answer": "先合固定月額與月數，按書面分外業、加班或案獎。負責簽證、帶方案或整套成果時比對相應職等，只代錄就按支援價。同城同級再核固定年額、通勤、會議和實際工時。"
+    },
+    {
+      "id": "workday",
+      "question": "測量或都市規劃哪個比較常跑外面？",
+      "answer": "看實際職缺。測量可含外業和內業，規劃可有踏查及說明會；請雇主述最近一案的值勤及交通安排。"
+    },
+    {
+      "id": "transition",
+      "question": "測量可轉都計技師嗎？",
+      "answer": "測量的坐標和文件品質可帶走。轉到都市規劃需補方案、土地使用與審議；想報考技師另核該科應考路徑，並依法取得執業資格。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年工具能從公開地圖自動畫正式地界或決方案嗎？",
+      "answer": "QGIS 可轉換坐標參考系統及比較圖層，仍要由人查來源、精度、正式界址、簽證與計畫程序，不能以圖台覆蓋當官方決議。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "職類別薪資調查",
+      "links": [
+        {
+          "label": "勞動部發布及定義",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "表 3｜測量與都市交通等廣組",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "表 15｜工程服務同類別子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=142"
+        }
+      ]
+    },
+    {
+      "id": "route",
+      "title": "臺灣測繪及規劃聘法",
+      "links": [
+        {
+          "label": "工程會｜測量技師業務範圍",
+          "href": "https://www.pcc.gov.tw/content/index?eid=1247&type=C"
+        },
+        {
+          "label": "工程會｜各科技師執業範圍",
+          "href": "https://www.pcc.gov.tw/content/cp.aspx?lang=1&n=A36A5CEFA29376CE"
+        },
+        {
+          "label": "國土測繪中心｜測量助理甄試簡章",
+          "href": "https://ws.moi.gov.tw/001/Upload/407/relfile/9273/5617/4f2578f6-d75d-488b-b95b-8e5722a4efee.pdf#page=2"
+        },
+        {
+          "label": "臺中市都市發展局｜城鄉計畫科約用",
+          "href": "https://www.ud.taichung.gov.tw/28928/28931/28943/3386837"
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "兩科技師、簽證及審議",
+      "links": [
+        {
+          "label": "考試院｜技師考試規則與附表一",
+          "href": "https://law.exam.gov.tw/LawContent.aspx?id=FL016893"
+        },
+        {
+          "label": "考試院｜技師應考資格附表一",
+          "href": "https://law.exam.gov.tw/Download.ashx?FileID=454&id=FL016893&type=LAW",
+          "note": "現行附表一，測量技師第 2 頁；都市計畫技師第 3–4 頁。"
+        },
+        {
+          "label": "技師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?kw=%E6%8A%80%E5%B8%AB%E6%B3%95&pcode=J0030022",
+          "note": "第 3、5、8、13、16 條，技師名稱、證書、執照、限業務及簽證。"
+        },
+        {
+          "label": "國土測繪法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060090",
+          "note": "第 35、41 條，測繪業及成果簽證。"
+        },
+        {
+          "label": "都市計畫法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070001",
+          "note": "第 19、20 條，主要計畫審議與法定核定。"
+        }
+      ]
+    },
+    {
+      "id": "map",
+      "title": "圖台資料與坐標工具",
+      "links": [
+        {
+          "label": "國土管理署｜國土規劃圖台手冊",
+          "href": "https://nsp.nlma.gov.tw/ngis/HELP.pdf#page=6",
+          "note": "對照地圖切換區及圖層來源。"
+        },
+        {
+          "label": "國土測繪中心｜圖資資料說明",
+          "href": "https://www.nlsc.gov.tw/cp.aspx?n=1547"
+        },
+        {
+          "label": "QGIS 手冊｜坐標參考系統",
+          "href": "https://docs.qgis.org/latest/en/docs/user_manual/working_with_projections/working_with_projections.html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,588 @@
+{
+  "pairId": "dredge-operators-vs-operating-engineers-and-other-construction-equipment-operators",
+  "locale": "en",
+  "title": "Dredge Operator vs. Construction Equipment Operator: Waterway or Land-Side Work?",
+  "description": "Compare dredge and construction equipment operators by tools, site conditions, U.S. wages, training, and a five-minute plan-reading exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At a waterfront job, one operator watches the depth of material being removed beneath the water while another prepares a route for trucks and equipment on shore. The dredge operator works with underwater excavation and a dredge plant. The construction equipment operator uses a machine assigned to excavation, grading or moving material on a site. Both need equipment awareness and reliable crew communication, but they work from different information and face different surroundings. Consider which part of the project you would prefer to monitor when the weather changes, equipment is delayed, or the next crew needs a clear handoff.",
+    "roleA": {
+      "badgeTitle": "Dredge Operator",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Dredger, dredge plant operator",
+      "keywords": "Cutterhead, suction boom, pump, depth gauge, pipeline"
+    },
+    "roleB": {
+      "badgeTitle": "Construction Equipment Operator",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Operating engineer, heavy equipment operator",
+      "keywords": "Excavator, dozer, grader, site plan, grade stakes"
+    },
+    "interviewBoundaryTitle": "Before choosing a training path",
+    "interviewBoundaryQuestions": [
+      "On the dredge, who checks position and depth records and who decides whether the excavation has met the project specification?",
+      "On the land-side crew, which equipment would a new operator train on, and who releases the next area for work?"
+    ],
+    "riasecBoundaryNote": "These three-letter labels are the highest three dimensions in FermatMind’s six-axis occupation data. O*NET separately lists a shorter interest code for dredge operators. Interest points to activities worth exploring; it does not establish qualification, skill, or hiring eligibility."
+  },
+  "topology": {
+    "title": "Follow the material from water to shore",
+    "summary": "The two roles can meet on a waterfront project, but neither machine operator automatically accepts the other's work. Plans, measurements and work-area releases travel through the people designated by the project.",
+    "ariaLabel": "Three dredge and three construction equipment steps connected by project handoffs",
+    "leftZoneTitle": "Dredge plant",
+    "leftSteps": [
+      {
+        "title": "Read the assigned area",
+        "detail": "Identify the project location, work limits, reference datum and the status of the depth information provided by the crew."
+      },
+      {
+        "title": "Operate and observe",
+        "detail": "Use the dredge's controls as trained. A suction dredge can combine a cutterhead, boom and pump with a pipeline leading toward shore."
+      },
+      {
+        "title": "Record and hand over",
+        "detail": "Pass the observed position, time and depth information to the designated project contact. A reading is a record for review, not a permit to alter the work."
+      }
+    ],
+    "centerZoneTitle": "Project coordination",
+    "upperBridge": {
+      "title": "Water-side report",
+      "line1": "Location and depth observations",
+      "line2": "Any equipment or survey question still open"
+    },
+    "lowerBridge": {
+      "title": "Shore-side instruction",
+      "line1": "Assigned area and access status",
+      "line2": "Named contact for a change or an unresolved constraint"
+    },
+    "rightZoneTitle": "Land-side equipment",
+    "rightSteps": [
+      {
+        "title": "Check the work zone",
+        "detail": "Identify the machine, assigned limits and communication method. Verify who controls access before moving into an adjoining area."
+      },
+      {
+        "title": "Carry out the task",
+        "detail": "Use an excavator, dozer or grader as trained to complete the assigned excavation or grading. The right machine and attachment depend on the plan."
+      },
+      {
+        "title": "Report the result",
+        "detail": "Tell the next crew which part is complete, what is waiting and where the site lead needs to resolve a question."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work beyond the job titles",
+    "summary": "A single waterfront project may need both crews. These rows distinguish their normal work objects and identify what a job seeker should verify with an employer.",
+    "roleAColumn": "Dredge operator",
+    "roleBColumn": "Construction equipment operator",
+    "expandButtonLabel": "Show 4 more rows",
+    "collapseButtonLabel": "Hide 4 rows",
+    "rows": [
+      {
+        "id": "out",
+        "dimension": "Work output",
+        "roleA": "The excavation crew tracks where material was removed beneath the water and records depth or position information for its assigned work.",
+        "roleB": "The operator completes an assigned cut, fill, grading or material-moving task. The land-side record needs enough location and status information for the next crew to understand it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "machine",
+        "dimension": "Controls and equipment",
+        "roleA": "A suction dredge can use a cutterhead, suction boom, hydraulic pump and pipeline. Other dredge types use different equipment, so ask the employer about its plant.",
+        "roleB": "An excavator, bulldozer or grader has different controls and visibility. A posting for one machine does not by itself promise training on all three.",
+        "defaultVisible": true
+      },
+      {
+        "id": "data",
+        "dimension": "Measurements and tools",
+        "roleA": "Depth gauges, positioning information and a stated vertical datum help the crew understand underwater excavation. A minus elevation must be read against its specific reference, not against an assumed water surface.",
+        "roleB": "Grade stakes, plan elevations and machine guidance can support land-side grading. Ask who sets the grade, which datum applies and how the completed area is checked.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Work environment",
+        "roleA": "A dredge project can involve water access, noise and weather. Ask how crews reach the plant, how shifts are handed over, and what happens when a weather or project window interrupts operations.",
+        "roleB": "The land-side operator works around equipment, ground conditions and nearby crews. BLS describes outdoor work in unpleasant weather and schedules that can include nights. Ask how travel and site delays affect paid hours.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Approval and handoff",
+        "roleA": "The operator's depth record is information for the project team. Whether the work meets a permit or project requirement belongs to the designated acceptance process.",
+        "roleB": "Completing a grading pass does not by itself release the next work zone. Clarify the site supervisor's and project engineer's roles before assuming access.",
+        "defaultVisible": false
+      },
+      {
+        "id": "training",
+        "dimension": "Entry and preparation",
+        "roleA": "Read the exact employer training plan for that dredge. Practice interpreting position and depth records on paper and ask how a new operator learns the plant under supervision.",
+        "roleB": "BLS identifies on-the-job training, apprenticeship and vocational school as routes into construction equipment work. Ask which machine is used in training and how competence is assessed.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employment",
+        "dimension": "Employment pattern",
+        "roleA": "A dredging or marine contractor may work at a channel or waterfront project. Ask about crew changes, travel and intervals between projects rather than assuming a single schedule.",
+        "roleB": "A road, earthwork or construction contractor may move between jobsites. Ask how long the assignment is expected to last, what happens between projects and who pays for travel or lodging.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Changing tracks",
+        "roleA": "Machine inspection, shift communication and attention to limits can transfer to shore work. Training and equipment evaluation remain specific to the assigned machine.",
+        "roleB": "Land-side machine awareness helps when entering a dredging crew, but underwater excavation, depth reference and dredge controls are new work. Ask for a documented training route.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An unfinished reading meets an unfinished access route",
+    "summary": "This simulated waterfront handoff uses two work records and one question about the next work area. It shows how the crews avoid converting incomplete information into permission to proceed.",
+    "triggerLabel": "Shift handoff: ",
+    "triggerBody": "The dredge operator records a depth reading that has not been checked against the project survey. On shore, the construction equipment operator has finished the assigned grading on one section, but the next section has not been released to that crew. The project engineer is the designated reviewer of depth information and the shore superintendent controls the land-side release in this practice scenario.",
+    "triggerCaveat": "This is an editorial simulation. The actual project identifies the people, survey, approval route, permit and work-area rules.",
+    "rows": [
+      {
+        "stage": "Send the observation",
+        "roleLabel": "Dredge operator",
+        "tone": "roleA",
+        "verifiedFacts": "The operator has a location, time, reading and reference datum from the assigned record.",
+        "openGaps": "The project engineer has not compared the observation with the applicable survey and project requirements.",
+        "actionAndApproval": "Record the observed value without changing it. Send it to the engineer and mark it as awaiting review. Do not announce that the excavation is accepted."
+      },
+      {
+        "stage": "Describe the shore work",
+        "roleLabel": "Construction equipment operator",
+        "tone": "roleB",
+        "verifiedFacts": "The assigned section of land-side grading has been completed and can be described by its boundary and time.",
+        "openGaps": "The next section has not been released to this crew and the unresolved depth observation may affect project coordination.",
+        "actionAndApproval": "Tell the superintendent where the completed section ends and ask for the next instruction. Keep the machine within the assigned limits."
+      },
+      {
+        "stage": "Coordinate the handoff",
+        "roleLabel": "Project personnel",
+        "tone": "roleB",
+        "verifiedFacts": "Two separate records are available to the incoming shift: a depth observation and a grading status.",
+        "openGaps": "Survey review and any required project decision are pending. The practice record does not establish permit status.",
+        "actionAndApproval": "The designated engineer reviews the observation. The shore superintendent communicates the site decision. Each crew receives a clear instruction from its own authorized contact."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A handoff that can be checked",
+    "recoveryAcceptanceCriteria": "The incoming team can identify the completed shore area, the unresolved reading, its datum and time, the reviewer and the next contact. The unreleased area remains identified as unavailable until the responsible person changes its status.",
+    "defenseLayerNote": "One crew's completed work is not proof that another crew's area has been accepted. Keep observation, project review and work-area release as separate steps."
+  },
+  "payAndCerts": {
+    "title": "National pay, preparation and project permissions",
+    "summary": "Compare worker wages and cash flow separately from the permits that govern a dredging project or machinery.",
+    "salaryHeading": "May 2025 OEWS wages",
+    "salaryBody": "All figures in this paragraph are U.S. dollars per year. The high end of dredge wages overlaps the lower and middle parts of the construction equipment range. Dredge operators at the 10th, 25th, median, 75th and 90th percentiles earned $41,080, $46,430, $49,640, $62,070 and $74,140. The same points for operating engineers and other construction equipment operators were $42,190, $48,680, $59,850, $77,170 and $101,090. The median difference of $10,210 per year describes two U.S. employee distributions in May 2025, not a predicted raise for changing jobs. OEWS covers wage and salary workers, excludes the self-employed, and uses straight-time gross pay. Overtime premiums, shift differentials, nonproduction bonuses and employer benefit costs are excluded. Production bonuses and commissions can be included.\n\nA quoted rate does not settle the practical comparison. Ask how many hours are guaranteed, which weather delays are paid, whether overtime or shift premiums apply and whether travel or lodging is reimbursed. For dredging, project windows and the permitted area constrain when a crew can work; a land-side construction crew may instead move between site phases. The actual paid hours through either interruption are set by the offer or agreement. Compare the specific written offer, not only the occupation median, and keep uncertain bonus amounts separate from base pay. If work occurs on a covered public contract, ask the employer which wage determination and classification apply to the actual project.\n\nBLS describes several construction equipment entry paths: learning on the job, vocational school and some apprenticeships with paid on-the-job training. Compare the actual paid offer and any self-funded course over the same first 60 months. Add expected take-home pay by year, including paid training, and subtract your tuition, equipment, travel and financing costs. Record assumptions about hours, project gaps and taxes. Do not count training pay twice or assume a promotion in year five. A dredge employer may use a different training arrangement; get its terms in writing before making the same calculation.",
+    "certs": [
+      {
+        "name": "Project authorization for dredging",
+        "officialScope": "Dredging permits and water-quality reviews address the proposed project, its location, material and environmental effects. The permit holder and authorized project personnel carry the formal obligations.",
+        "workplaceBoundary": "A worker's machinery experience is not a substitute for a project's permit, and a public permit application is not itself authorization to start work.",
+        "verificationTips": "Identify the permit holder, the actual permit and the limits communicated to the crew.",
+        "officialLinks": [
+          {
+            "label": "New York DEC Protection of Waters",
+            "href": "https://dec.ny.gov/regulatory/permits-licenses/waterways-coastlines-wetlands/protection-of-waters-program"
+          },
+          {
+            "label": "California Waters and Wetlands Permitting",
+            "href": "https://www.waterboards.ca.gov/water_issues/programs/cwa401/"
+          }
+        ]
+      },
+      {
+        "name": "Machine and location requirements",
+        "officialScope": "Licensing depends on the machine and jurisdiction. Massachusetts lists separate hoisting machinery categories, including excavators in specified categories.",
+        "workplaceBoundary": "A state hoisting category should not be described as a general dredge-operator license or assumed to cover another state's work.",
+        "verificationTips": "Give the licensing authority the precise machine, attachment, location and duties before interpreting its rules.",
+        "officialLinks": [
+          {
+            "label": "Massachusetts hoisting license categories",
+            "href": "https://www.mass.gov/info-details/guide-to-engineering-restrictions"
+          }
+        ]
+      },
+      {
+        "name": "Commercial vehicle operation",
+        "officialScope": "Federal commercial driver license groups depend on the vehicle or combination, weight and specified passenger or hazardous-material uses.",
+        "workplaceBoundary": "Operating a machine on a worksite and driving it on public roads may involve different duties and credential requirements.",
+        "verificationTips": "Ask whether the job includes transporting equipment, which vehicle is assigned and which license or endorsement it requires.",
+        "officialLinks": [
+          {
+            "label": "FMCSA CDL classes",
+            "href": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/drivers"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Bring the task and the machine to the question",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Training",
+        "question": "Which machine and controls will I train on, who supervises me, and what assessment is used before I work independently?"
+      },
+      {
+        "label": "Permission",
+        "question": "Who checks the project permit and survey limits, and how is the approved work area communicated to each crew?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Try the work and check the conditions separately",
+    "summary": "A skill can improve with training. A schedule, project location or travel requirement may still be unacceptable for you even when you enjoy the controls. Choose one item from each list and use it to prepare a question.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "instruction",
+        "track": "roleA",
+        "label": "Read the work limits",
+        "summary": "On paper, find the assigned location, output and datum in a project notice. Write down one ambiguity to resolve before assuming it is an operational instruction.",
+        "interviewQuestions": [
+          "How do new crew members learn the difference between the survey, the plan and the permit?"
+        ]
+      },
+      {
+        "id": "status",
+        "track": "roleB",
+        "label": "Make a usable shift record",
+        "summary": "Describe what was completed, where the work stopped, and what still needs a decision. Ask another reader to repeat the status from your note.",
+        "interviewQuestions": [
+          "What does the incoming operator need in a good shift handoff?"
+        ]
+      },
+      {
+        "id": "signals",
+        "track": "roleB",
+        "label": "Use the crew's communication method",
+        "summary": "Learn the employer's signal and confirmation process before moving any machine. For a paper exercise, label the sender, receiver and instruction rather than inventing a signal.",
+        "interviewQuestions": [
+          "Who can give the operator a movement instruction, and what happens if the signal is unclear?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "weather",
+        "track": "roleA",
+        "label": "Weather, noise and protective equipment",
+        "summary": "Ask which parts of a dredge or shore assignment are outdoors, what protective equipment is required, and what happens to the schedule during a weather delay.",
+        "interviewQuestions": [
+          "What happens to paid hours when the crew cannot work because of weather?"
+        ]
+      },
+      {
+        "id": "access",
+        "track": "roleA",
+        "label": "Water-side access or land-side ground conditions",
+        "summary": "Compare the practical route to the work area, time near water and equipment movement around the crew. Neither job is defined only by the machine seat.",
+        "interviewQuestions": [
+          "How does the crew reach the work area, and who controls access?"
+        ]
+      },
+      {
+        "id": "travel",
+        "track": "roleB",
+        "label": "Travel and project gaps",
+        "summary": "Ask how far crews travel, whether accommodation is provided and how often employees move between projects. Include the costs and unpaid time in your offer comparison.",
+        "interviewQuestions": [
+          "Can you show me how the last project transition affected scheduling and travel?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which machine will a new employee actually use?"
+    ],
+    "crossTrackNote": "You can be interested in both settings. Treat water-side access, travel and land-side crew exposure as separate conditions to verify, not as a score for either occupation.",
+    "offlinePrintHint": "Print the two lists or write down the conditions you want to ask about."
+  },
+  "tools": {
+    "title": "Choose your next career step",
+    "summary": "Use one tool for the question you need to answer next.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore whether practical, technical and structured activities interest you.",
+        "purposeHint": "Use it when you want to compare the activities themselves.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities and conditions before comparing offers.",
+        "purposeHint": "Use it when schedule and setting matter to your decision.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Two careers",
+        "tone": "neutral",
+        "title": "Compare two career profiles",
+        "description": "Put two occupations beside one another to compare the work.",
+        "purposeHint": "Use it when a related marine or construction job is also on your list.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare questions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Keep your job-shadow questions",
+        "description": "Record what you learned from the plan and the questions you want to ask an employer.",
+        "purposeHint": "Use it when you have identified a specific opening.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual careers",
+    "profileLinks": [
+      {
+        "label": "Dredge Operators",
+        "href": "/en/career/jobs/dredge-operators"
+      },
+      {
+        "label": "Operating Engineers and Construction Equipment Operators",
+        "href": "/en/career/jobs/operating-engineers-and-other-construction-equipment-operators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "What should I compare in the pay package?",
+      "answer": "Compare guaranteed base rate and paid hours, and list overtime premiums, shift allowances, travel reimbursements, bonuses and benefits separately. Ask which machine duties and assessments enter the employer’s pay grades and what evidence advances a trainee. For a dredge job, check whether the entry route includes the plant controls and depth records. For construction, check whether it leads to the machine named in the posting. Compare offers in the same area and experience level by multiplying the guaranteed hourly rate by guaranteed paid hours and weeks. Put uncertain overtime, travel costs and benefits on separate lines. A national straight-time estimate cannot tell you whether a specific project pays for weather delays."
+    },
+    {
+      "id": "grade",
+      "question": "What could qualify me for the next pay grade?",
+      "answer": "Ask the employer which machine duties, documented training and assessments enter its grade or progression decisions. A worker who can inspect and operate an assigned machine may have different responsibilities from a trainee supporting the crew. The wage data do not show that any particular credential causes a pay increase."
+    },
+    {
+      "id": "trap",
+      "question": "How do I identify an entry job with useful experience?",
+      "answer": "Ask to see the tasks and training plan. If the dredging role never exposes you to depth information or the plant controls, or the construction role offers no path to the machine you want, clarify what a normal progression looks like. A support role can be useful when it has a concrete learning path and someone assigned to assess you."
+    },
+    {
+      "id": "offers",
+      "question": "How do I compare offers and training costs?",
+      "answer": "Compare offers in the same area at similar experience levels. Multiply the guaranteed hourly rate by guaranteed paid hours and weeks, then list uncertain overtime and bonuses separately. For the first 60 months, compare actual take-home pay with tuition, equipment, travel and financing costs you would pay. Record project gaps and never count paid training wages twice."
+    },
+    {
+      "id": "license",
+      "question": "Does a dredge permit qualify me to operate a machine?",
+      "answer": "No. A project permit addresses the activity and location. The employer still has to determine the machine, training and any individual credential requirements for the assigned duties. California and New York project examples concern water work. Massachusetts has separate hoisting categories for specified equipment; do not assume they apply to every machine or another state."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A spreadsheet can organize recorded depth observations, and a digital checklist can make a missing equipment entry easier to find. A person must still check the source, datum and project instructions. A generated summary does not accept the survey or release a work area. The cited occupational evidence does not establish an AI replacement rate or adoption trend."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "duties",
+      "title": "Occupations and training",
+      "links": [
+        {
+          "label": "O*NET Dredge Operators",
+          "href": "https://www.onetonline.org/link/summary/53-7031.00"
+        },
+        {
+          "label": "O*NET Operating Engineers",
+          "href": "https://www.onetonline.org/link/summary/47-2073.00"
+        },
+        {
+          "label": "BLS Construction Equipment Operators",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/construction-equipment-operators.htm"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 national employee wages",
+      "links": [
+        {
+          "label": "Dredge wages",
+          "href": "https://www.onetonline.org/link/localwages/53-7031.00"
+        },
+        {
+          "label": "Construction equipment operator wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2073.00"
+        },
+        {
+          "label": "OEWS survey methods, page 4",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "permissions",
+      "title": "Project and machine authority",
+      "links": [
+        {
+          "label": "New York DEC Protection of Waters",
+          "href": "https://dec.ny.gov/regulatory/permits-licenses/waterways-coastlines-wetlands/protection-of-waters-program"
+        },
+        {
+          "label": "California Water Boards dredge and fill permitting",
+          "href": "https://www.waterboards.ca.gov/water_issues/programs/cwa401/"
+        },
+        {
+          "label": "Massachusetts hoisting license categories",
+          "href": "https://www.mass.gov/info-details/guide-to-engineering-restrictions"
+        },
+        {
+          "label": "FMCSA commercial driver license groups",
+          "href": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/drivers"
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Practice notice",
+      "links": [
+        {
+          "label": "USACE New England public notice NAE-2022-01537, page 1",
+          "href": "https://www.nae.usace.army.mil/Portals/74/NAE-2022-01537-20240820-Public%20Notice.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Paper portfolio sources",
+      "requiresPlugin": "thirtyDay",
+      "links": [
+        {
+          "label": "USACE Dredging Quality Management specifications",
+          "href": "https://dqm.usace.army.mil/requirements/specifications"
+        },
+        {
+          "label": "OSHA excavation safety factsheet",
+          "href": "https://www.osha.gov/sites/default/files/publications/TRENCH_EXCAVATION_FS.pdf"
+        }
+      ]
+    }
+  ],
+  "desktopExercise": {
+    "sectionTitle": "Read one waterfront plan before the handoff",
+    "summary": "Choose one track. Use the notice and practice readings on paper for five minutes.",
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "USACE New England District public notice NAE-2022-01537, page 1",
+        "href": "https://www.nae.usace.army.mil/Portals/74/NAE-2022-01537-20240820-Public%20Notice.pdf#page=1",
+        "note": "August 20, 2024 application notice. Practice readings and roles below are editorial additions."
+      }
+    ],
+    "factSummaryHeading": "Offline source card: ",
+    "factSummarySegments": [
+      {
+        "text": "The notice describes proposed mechanical dredging in Mount Hope Bay, Somerset, Massachusetts. The proposed target is elevation minus 33 feet mean lower low water (MLLW), plus two feet of allowable overdredge. The deeper edge of that stated proposal is therefore minus 35 feet MLLW. This describes the application, not a finding that work is authorized."
+      },
+      {
+        "text": "Practice readings use the same MLLW datum: point A is minus 32 feet; point B is minus 34 feet; point C is minus 36 feet. These are three independent paper readings, not a site survey. For the exercise the project engineer reviews the readings, the dredge lead sends the record, and the shore superintendent decides whether a land-side work area is released after the engineer’s review. Permit status and actual ground conditions are unknown."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Prepare a dredge reading note",
+      "instruction": "Compare the three readings with the proposed target and deeper limit. Write one handoff line for the engineer that identifies the point needing investigation and the information that remains unknown."
+    },
+    "taskB": {
+      "title": "Track B: Prepare a shore access handoff",
+      "instruction": "Use the same readings to identify the exception. Write what the shore superintendent should wait to receive before treating the practice work area as released, and who sends the readings."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common items and both items for that track.",
+    "rubricItems": [
+      "Common: Identify the target as minus 33 feet MLLW and the proposed deeper limit as minus 35 feet MLLW.",
+      "Common: Identify point C at minus 36 feet as one foot deeper than the proposed limit and leave permit status unknown.",
+      "Track A: Include all three point readings and send the note to the project engineer.",
+      "Track A: Request investigation of C without claiming that the notice is approval.",
+      "Track B: State that the dredge lead sends the readings to the engineer.",
+      "Track B: Keep the land-side area unreleased until the shore superintendent receives the engineer’s review."
+    ],
+    "sampleAnswerALabel": "Dredge sample: ",
+    "sampleAnswerA": "Proposed target is minus 33 feet MLLW and the stated deeper limit is minus 35 feet MLLW. Reading A is minus 32, B is minus 34 and C is minus 36 feet on the same datum. C is one foot deeper than the proposed limit. Dredge lead to project engineer: please investigate C and confirm the source and datum of the reading. Permit status is unknown. This notice is an application, so the reading does not authorize excavation or close the project.",
+    "sampleAnswerBLabel": "Shore sample: ",
+    "sampleAnswerB": "The notice proposes minus 33 feet MLLW with a deeper limit of minus 35 feet MLLW. Point C reads minus 36 feet, one foot deeper than that proposed limit. The dredge lead sends A, B and C to the project engineer for review. Permit status and ground conditions are unknown. The shore superintendent keeps the access area unreleased until receiving the engineer’s review and then applies the site’s own release procedure. The notice itself does not authorize field work."
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Create two paper portfolios",
+    "summary": "Choose one track and use the public records in the sources section. All outputs are paper analyses. Do not operate equipment or enter a work area.",
+    "tracks": [
+      {
+        "id": "dredge",
+        "title": "Dredge track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET dredge task list. Make a one-page table naming the cutterhead, suction boom, hydraulic pump and pipeline. For each, record only the control action described in the task list, and cite that task. Mark any flow connection or machine detail the task list does not state as unknown."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the USACE public notice to make an elevation reference card. Record the document date, datum, proposed target and stated allowable overdredge. Check the arithmetic and label it a proposal, not an operating authorization."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compare the New York DEC and California Water Board permitting pages. Build a two-column checklist of agency, activity and jurisdiction. Offline source notes: NY DEC covers excavation or fill in navigable waters and describes exemptions. California Water Boards address proposed discharges of dredged or fill material into waters of the state. Mark final authorization and project-specific exceptions as questions for the permit holder."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the USACE Dredging Quality Management specification page to make an evidence map with project record, contractor reporting and review contact. Offline excerpt: DQM describes position and operational-status data, and the contractor submits daily state data. Write one unanswered project-specific question in each category."
+          }
+        ]
+      },
+      {
+        "id": "construction",
+        "title": "Construction equipment track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET operating engineer task list. Make an equipment-to-task table for three named machines. Cite the stated work and flag any machine or attachment not identified by the source."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use OSHA excavation safety guidance to make a one-page vocabulary card covering the competent person, excavation protection and the information needed before choosing a system. Quote no unsupported site approval and include the source date."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compare Massachusetts hoisting categories with federal CDL class guidance. Offline excerpt: Massachusetts lists 2A for crawler and rubber-tired excavators and backhoes with approved attachments; the federal CDL class depends on vehicle weight, combination and use. Build separate questions for machine jurisdiction and for road vehicle use. Do not infer a credential from an occupation title."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the BLS construction equipment operator training section to compare an on-the-job, apprenticeship and vocational-school route. For each, list what the source states and what must be obtained from an actual employer or school before estimating 60-month cash flow."
+          }
+        ]
+      }
+    ]
+  }
+}

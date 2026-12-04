@@ -1,0 +1,577 @@
+{
+  "hero": {
+    "directAnswer": "A daily lease summary shows a lower total, but its latest field entry covers only part of a day. The wellhead pumper checks which site and hours the entry actually covers. The petroleum engineer asks whether the records support a comparison before writing a technical conclusion. Choose engineering if you want to own the analysis behind that decision. Choose pumper work if you want a recurring field route where the team's evidence depends on accurate observations, exception records and handoffs.",
+    "roleA": {
+      "badgeTitle": "Petroleum Engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Production Engineer, Reservoir Engineer",
+      "keywords": "Performance review, record comparability, engineering decision"
+    },
+    "roleB": {
+      "badgeTitle": "Wellhead Pumper",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Wellhead Pumper, Lease Pumper",
+      "keywords": "Shift log, observation window, field handoff"
+    },
+    "interviewBoundaryTitle": "Ask about the decision behind the log",
+    "interviewBoundaryQuestions": [
+      "What evidence would I analyze, and which duty would need an independent reviewer?",
+      "Which checks and records are part of the route, and when does a supervisor take over?"
+    ],
+    "riasecBoundaryNote": "The Holland code describes work interests. Verify eligibility and site duties with the employer and the applicable practice rules."
+  },
+  "topology": {
+    "title": "One dashboard number, two review jobs",
+    "summary": "A draft cites a decrease. Before it can enter the official record, a field note and a technical comparison must be aligned.",
+    "ariaLabel": "Reviewing lease records on two tracks",
+    "leftZoneTitle": "Engineering comparison",
+    "leftSteps": [
+      {
+        "title": "Define the comparison",
+        "detail": "Identify the lease, quantity, unit and period. Find the evidence the analysis would need to call two numbers comparable."
+      },
+      {
+        "title": "Read the record behind the summary",
+        "detail": "Distinguish a complete day from an open window. A literal arithmetic difference can still be a poor estimate of a change in daily performance."
+      },
+      {
+        "title": "Report the limits",
+        "detail": "Send the evidence and proposed disposition to the named approver. Request a complete, comparable source through the responsible record owner."
+      }
+    ],
+    "centerZoneTitle": "An exception in lease reporting",
+    "upperBridge": {
+      "title": "Technical disposition",
+      "line1": "Comparable periods, uncertainty and proposed treatment",
+      "line2": "Engineering review lead"
+    },
+    "lowerBridge": {
+      "title": "Field record note",
+      "line1": "Observation times and open end-of-day entry",
+      "line2": "Field supervisor and records steward"
+    },
+    "rightZoneTitle": "Pumper record review",
+    "rightSteps": [
+      {
+        "title": "Trace the entry to the right site",
+        "detail": "Match the lease identifier and the original shift record. Check the timestamp and whether the entry is final."
+      },
+      {
+        "title": "Compare the notes",
+        "detail": "Read the printed start and end of the window. Identify the interval that has no confirmed record and keep that gap visible."
+      },
+      {
+        "title": "Send the shift exception",
+        "detail": "Give the supervisor the reading as recorded and the time limits. The steward controls corrections to the morning report."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare analysis with recurring site ownership",
+    "summary": "One occupation asks whether the aggregate supports a decision. The other helps make the upstream field record usable.",
+    "roleAColumn": "Petroleum Engineer",
+    "roleBColumn": "Wellhead Pumper",
+    "expandButtonLabel": "Show 3 more rows: Entry route, Work setting and Advancement",
+    "collapseButtonLabel": "Hide 3 rows",
+    "rows": [
+      {
+        "id": "primary-deliverable",
+        "dimension": "Primary deliverable",
+        "roleA": "A review of well or field performance, including scope, data limitations and recommendations for an assigned team. This case needs a short disposition on a draft comparison.",
+        "roleB": "An accurate site and production record or a shift handoff that identifies the route visited, time, observed value and exceptions needing another person.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools-and-evidence",
+        "dimension": "Tools and evidence",
+        "roleA": "Production databases, charts, lease identifiers, engineering records and exception tables. A summary chart cannot establish which records were comparable unless the source and window are traceable.",
+        "roleB": "A route sheet, digital or paper shift log, equipment identifiers and readings recorded under the employer's process. An exception note can support reporting without changing what happened.",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction-and-working-cost",
+        "dimension": "Friction and working cost",
+        "roleA": "A report may stop at the first missing interval. Analysis takes time, and the deadline can be set by operations or a financial review. Travel and field coverage vary by job.",
+        "roleB": "A route can include distance, weather, repeated visits and time alone or on call. Ask how backup coverage, time spent traveling and unexpected handoffs affect ordinary shifts.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Authority",
+        "roleA": "The engineer can examine evidence and recommend a disposition. A responsible engineer, technical reviewer or other assigned approver controls specific decisions according to scope.",
+        "roleB": "The pumper carries out assigned duties and provides a factual record. A supervisor receives a shift exception. A reporting owner, engineer or manager may have separate approval authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "readiness-evidence",
+        "dimension": "Readiness evidence",
+        "roleA": "A lead can reproduce a comparison and see which assumptions and missing records matter. A disciplined disposition can be more valuable than a detailed chart that treats all rows as complete.",
+        "roleB": "A later shift can find the lease, the observation time and what remains to be verified. The handoff does not confuse what was observed with a final daily amount.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry-route",
+        "dimension": "Entry route",
+        "roleA": "An engineering bachelor's degree is the typical entry route. Check whether a role expects production analysis, field assignments, modeling, or broader project work.",
+        "roleB": "Check the role's employer training, prior field requirements and supervised experience. Start with how the site teaches reliable records and verifies competency for assigned duties.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-setting",
+        "dimension": "Work setting",
+        "roleA": "Operators, contractors and consultancies can assign engineering staff across the office and field. Ask whether the role covers one asset or many and who owns the authoritative system.",
+        "roleB": "A pumper may make repeated site visits and coordinate handoffs across a lease route. Responsibilities and hours differ by operator, region and staffing plan.",
+        "defaultVisible": false
+      },
+      {
+        "id": "advancement",
+        "dimension": "Advancement",
+        "roleA": "Ask what shows readiness to review a larger portfolio and whether the next step depends on accountable engineering work, qualifications or management experience.",
+        "roleB": "Ask what additional duties are recognized in pay or promotion. A stronger shift record may support a move into crew coordination, supervision or reporting support.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The dashboard compares a partial record with a full day",
+    "summary": "A production summary compares two labeled values. The latest number was transferred before its source day was complete.",
+    "triggerLabel": "Report review: ",
+    "triggerBody": "The operator wants to know whether to keep a decline sentence in a morning note. One person checks the record lineage and another checks the proposed comparison.",
+    "triggerCaveat": "A difference in counts does not supply evidence for missing hours or establish why an observed value changed.",
+    "rows": [
+      {
+        "stage": "Review the draft conclusion",
+        "roleLabel": "Petroleum Engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The prior source has a final full-day total. The current source covers a shorter period and is expressly provisional.",
+        "openGaps": "The final current total and an aligned comparison are unavailable. A cause cannot be inferred from these entries.",
+        "actionAndApproval": "Ask the engineer responsible for review to hold the trend claim. Request a fair comparison through the field supervisor and records steward."
+      },
+      {
+        "stage": "Reconcile the message with the shift record",
+        "roleLabel": "Wellhead Pumper",
+        "tone": "roleB",
+        "verifiedFacts": "The lease and daily unit match, and the field entry is valid for its printed interval.",
+        "openGaps": "A downstream label made a partial amount look final. No value has been verified for the rest of the window.",
+        "actionAndApproval": "Report the time coverage and value to the field supervisor. The records steward owns any correction, with approval of the trend sentence handled separately."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Reviewers can see the period covered and what is pending",
+    "recoveryAcceptanceCriteria": "For each value, retain the lease, unit, window, source and status. Preserve the owner and deadline for the next report, along with a direct note that any cause remains open.",
+    "defenseLayerNote": "The pumper's signed handoff and the engineering disposition can both be complete while the data they rely on remain provisional."
+  },
+  "payAndCerts": {
+    "title": "Compare straight-time wages with the calendar you would work",
+    "summary": "These occupation rows describe employees across the United States. Shifts, paid time and site arrangements matter when comparing real offers.",
+    "salaryHeading": "May 2025 annual wage percentiles",
+    "salaryBody": "The wellhead pumper 75th percentile of $82,200 was $760 higher than the petroleum engineer 10th percentile of $81,440 in May 2025, even though petroleum engineers earned more at the national median. BLS OEWS annual national P10, P25, P50, P75 and P90 for Petroleum Engineers (17-2171) were $81,440, $106,270, $144,910, $197,920 and $253,200. Wellhead Pumpers (53-7073) were $44,100, $52,330, $69,960, $82,200 and $98,170. The published medians differ by $74,950 at the same date, geography and units. The overlap at the tails and the national median difference cannot tell you how an individual payslip changes. Data do not isolate a region, shift, experience level or lease assignment. OEWS captures straight-time gross employee wages and excludes overtime premiums, shift differentials and employer benefits.\n\nAn engineering offer may include base salary and a conditional performance award. A pumper offer may use an hourly rate or salary with specific paid standby, travel or extra calls. Ask what changes when staffing requires more site visits, and check pay for time between visits. An allowance for costs incurred on the route and pay you keep have different cash effects. Use written terms to count regular hours, on-call windows, off-duty time and benefits.\n\nOn a five-year calendar, enter out-of-pocket tuition after aid and borrowing, loan payments due, commuting and certification costs. Keep any time out of paid work visible as a separate opportunity cost. Record the first month of paid field work or engineering training and flag months without pay. Compare total guaranteed cash after the named costs. Verify how the employer recognizes safe and reliable field responsibility for the next rate, or how it values an engineer's ownership of review. Compare matched market, level and type of employer. If a role offers little opportunity to produce the evidence needed for promotion, include the prospect of remaining in its current pay band. Compare guaranteed cash and hours before any variable upside.",
+    "certs": [
+      {
+        "name": "State engineering requirements",
+        "officialScope": "Texas § 1001.057 defines covered exceptions for certain private-business activities, including specified oil-and-gas work. Oklahoma § 475.22 permits specified subordinate work with direct supervision and verification, without final decisions. Section 475.21 sets separate licensing and certificate requirements for covered firms.",
+        "workplaceBoundary": "Engineering credentials and field work authority cover different matters. A shift report can support review without requiring the pumper to sign a regulated engineering product.",
+        "verificationTips": "Verify jurisdiction, the proposed work product, whether the work falls under an exception and who is in responsible charge.",
+        "officialLinks": [
+          {
+            "label": "Texas engineering board licensure information",
+            "href": "https://pels.texas.gov/lic.htm"
+          },
+          {
+            "label": "Texas engineering practice acts and rules",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+          },
+          {
+            "label": "Texas Occupations Code § 1001.057, private business activity",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf#page=13"
+          },
+          {
+            "label": "Oklahoma engineering license requirements",
+            "href": "https://oklahoma.gov/pes/license-requirements/engineers.html"
+          },
+          {
+            "label": "Oklahoma Title 59 engineering practice statutes",
+            "href": "https://oklahoma.gov/pes/resources/regulatory-documents/statutes.html"
+          },
+          {
+            "label": "NCEES professional engineering licensure pathway",
+            "href": "https://ncees.org/licensure/"
+          },
+          {
+            "label": "Oklahoma Title 59 § 475.21, engineering firm authorization",
+            "href": "https://oklahoma.gov/pes/resources/regulatory-documents/statutes/section-475-21.html"
+          },
+          {
+            "label": "Oklahoma Title 59 § 475.22, delegated engineering work",
+            "href": "https://www.oklahoma.gov/pes/resources/regulatory-documents/statutes/section-475-22.html"
+          },
+          {
+            "label": "BLS Petroleum Engineers: entry and professional licensure",
+            "href": "https://www.bls.gov/ooh/architecture-and-engineering/petroleum-engineers.htm"
+          }
+        ]
+      },
+      {
+        "name": "Operator reporting and supervised assignments",
+        "officialScope": "Texas RRC and Oklahoma OCC publish reporting materials and data indexes. O*NET describes operation and observation duties for wellhead pumpers. The company defines training and who can perform assigned duties.",
+        "workplaceBoundary": "A public record does not authorize field activity or grant permission to file. Read the employer's scope, authority and training requirements.",
+        "verificationTips": "Ask which notes you can close, who signs reporting changes and how supervised work is documented.",
+        "officialLinks": [
+          {
+            "label": "Texas Railroad Commission production data FAQ",
+            "href": "https://www.rrc.texas.gov/about-us/faqs/oil-gas-faq/production-data-query-system-faqs"
+          },
+          {
+            "label": "Texas Railroad Commission oil and gas production data",
+            "href": "https://www.rrc.texas.gov/oil-and-gas/research-and-statistics/production-data/"
+          },
+          {
+            "label": "Texas Railroad Commission oil and gas filing checklist",
+            "href": "https://www.rrc.texas.gov/oil-and-gas/oil-and-gas-forms/oil-gas-filing-checklist/"
+          },
+          {
+            "label": "Oklahoma Corporation Commission public oil and gas data",
+            "href": "https://oklahoma.gov/occ/divisions/oil-gas/oil-gas-data.html"
+          },
+          {
+            "label": "O*NET Wellhead Pumpers",
+            "href": "https://www.onetonline.org/link/summary/53-7073.00"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for a posting with multiple sites",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Coverage",
+        "question": "Who is the backup and what time does on-call coverage pay?"
+      },
+      {
+        "label": "Data owner",
+        "question": "Who controls revisions to the published production report?"
+      },
+      {
+        "label": "Review ownership",
+        "question": "What kind of review would I be expected to approve myself at this level?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the day a record is incomplete",
+    "summary": "A good interview answer identifies the standard handoff and the outcome when a day's record remains open.",
+    "skillsHeading": "Proof you can prepare",
+    "skillsOptions": [
+      {
+        "id": "annotate-a-comparison",
+        "track": "roleA",
+        "label": "Annotate a comparison",
+        "summary": "Write a note that distinguishes time bases and documents incomplete evidence without estimating missing activity.",
+        "interviewQuestions": [
+          "Which fields must line up before a trend goes to review?"
+        ]
+      },
+      {
+        "id": "line-up-shift-timestamps",
+        "track": "roleB",
+        "label": "Line up shift timestamps",
+        "summary": "Show the original source and what hours it actually represents.",
+        "interviewQuestions": [
+          "Who receives a variance while a shift is still open?"
+        ]
+      },
+      {
+        "id": "distinguish-observation-from-claim",
+        "track": "roleA",
+        "label": "Distinguish observation from claim",
+        "summary": "Write one factual sentence and one conclusion that requires more evidence.",
+        "interviewQuestions": [
+          "What happens when the stated result is ahead of the evidence?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "route-and-standby",
+        "track": "roleB",
+        "label": "Route and standby",
+        "summary": "Check the actual sites, mileage and call schedule across a full rotation.",
+        "interviewQuestions": [
+          "What gets paid during an unscheduled call?"
+        ]
+      },
+      {
+        "id": "review-cadence",
+        "track": "roleA",
+        "label": "Review cadence",
+        "summary": "Ask when data freeze for a decision and which meetings need your analysis.",
+        "interviewQuestions": [
+          "Do deadlines follow production reporting, budget reviews or shifts?"
+        ]
+      },
+      {
+        "id": "records-support",
+        "track": "roleB",
+        "label": "Records support",
+        "summary": "Compare solo work with the availability of an experienced lead.",
+        "interviewQuestions": [
+          "Who can give real-time feedback on an ambiguous report entry?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does it take for a new worker's written handoff to be usable on the next shift?"
+    ],
+    "crossTrackNote": "Compare the evidence responsibility and the schedule separately before judging fit.",
+    "offlinePrintHint": "Bring a simple time-window table and a question about paid availability."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with an unfinished daily record",
+    "summary": "Use paper only. Read for one minute, write for three and check for one. Public references show record scope and data provenance. The numbers below are synthetic.",
+    "publicLinks": [
+      {
+        "label": "Texas Railroad Commission production data FAQ",
+        "href": "https://www.rrc.texas.gov/about-us/faqs/oil-gas-faq/production-data-query-system-faqs"
+      },
+      {
+        "label": "Oklahoma Corporation Commission public oil and gas data",
+        "href": "https://oklahoma.gov/occ/divisions/oil-gas/oil-gas-data.html"
+      }
+    ],
+    "factSummary": "Lease L47 uses whole-number barrels in its reporting sheet. Released ledger D1 covers all 24 hours of September 10 and shows 96 barrels. Shift note N2 records 64 barrels from 00:00 through 16:00 of September 11 and says provisional. The 16:00 through 24:00 period has no verified entry. The dashboard D3 calls both numbers final daily totals and claims a drop. A validated cause is unavailable.\n\nOn September 12, the administrative handoff starts at 10:05 and must reach its recipient by 10:15. The pumper sends N2 and any exception to the field supervisor. The supervisor sends the source-label issue to the records steward. Only the steward can correct D3. The petroleum engineer sends a proposed technical disposition to the engineering review lead. Only that lead can approve a trend claim. No review approval has been recorded.",
+    "taskA": {
+      "title": "Write the comparison disposition",
+      "instruction": "Cite D1, N2 and D3, calculate the apparent difference and explain why it does not show a daily trend. Name the additional evidence, review chain and deadline."
+    },
+    "taskB": {
+      "title": "Write the shift record handoff",
+      "instruction": "Give D1 and N2 values, time coverage and the missing interval. Identify the incorrect label, field supervisor, records steward and review lead before the cutoff."
+    },
+    "rubricTitle": "Check time bases and ownership",
+    "rubricPassRule": "Use both Common items and both items for your track.",
+    "rubricItems": [
+      "Common: Give L47 and the 10:15 administrative cutoff.",
+      "Common: Keep the later interval and verified cause unknown.",
+      "Track A: Cite D1, N2 and D3 and calculate the apparent difference.",
+      "Track A: Name the field supervisor, stewardship and technical approval roles.",
+      "Track B: Preserve both time windows and D3's labeling issue.",
+      "Track B: Name the supervisor, steward and technical approver."
+    ],
+    "sampleAnswerA": "L47 review due 10:15. D1 records 96 barrels over 24 hours on September 10. N2 records 64 from 00:00 to 16:00 on September 11. D3 shows an apparent 32-barrel drop by treating both as daily finals. The last eight hours and any cause remain unverified. The pumper informs the field supervisor, who refers the label to the records steward for correction. I send the engineering review lead a hold recommendation. Confirm the missing September 11 16:00–24:00 record and verify the resulting full-day total first. Only that lead may approve a trend. No approval is recorded.",
+    "sampleAnswerB": "L47 shift note for the field supervisor by 10:15. D1 has 96 barrels over 24 hours on September 10. N2 has a provisional 64 on September 11 from 00:00 to 16:00. Activity from 16:00 to 24:00 and the cause are unknown. D3 labels the partial entry as final. Ask the field supervisor to refer that label to the records steward for correction. The engineer sends the disposition to the engineering review lead, the only person who can approve a trend claim. None is approved now.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "pairId": "petroleum-engineers-vs-wellhead-pumpers",
+  "locale": "en",
+  "title": "Petroleum Engineer vs. Wellhead Pumper: Is the Production Drop in the Data or the Report?",
+  "description": "Compare petroleum engineering review and wellhead pumper handoffs, with U.S. wages, state scope and a five-minute reporting exercise.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "tools": {
+    "title": "Choose the tool for your next decision",
+    "summary": "Pick the action that fits where you are in the search.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore technical analysis and recurring field work interests.",
+        "purposeHint": "Use before starting a role search."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Compare budgets, route schedules and reliability demands.",
+        "purposeHint": "Use to prepare an employer conversation."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Read adjacent oilfield work profiles side by side.",
+        "purposeHint": "Use when titles in listings overlap."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Save questions on paid calls, records and qualifications.",
+        "purposeHint": "Use at the next interview."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Petroleum Engineer",
+        "href": "/en/career/jobs/petroleum-engineers"
+      },
+      {
+        "label": "Wellhead Pumper",
+        "href": "/en/career/jobs/wellhead-pumpers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "is-a-wellhead-pumper-responsible-for-interpreting-a-well-s-performance",
+      "question": "Is a wellhead pumper responsible for interpreting a well's performance?",
+      "answer": "A pumper's work can provide the dependable source for others to interpret. Technical analysis and decisions follow the authority the employer assigns. Check the job's mix of observation, record entry, equipment duties and escalation when a measurement or report needs review."
+    },
+    {
+      "id": "how-should-i-compare-compensation-if-one-job-has-a-rotation",
+      "question": "How should I compare compensation if one job has a rotation?",
+      "answer": "Start with the written base or salary and guaranteed on-rotation and off-rotation pay. Set standby, callouts, incentives and travel reimbursement apart. Ask which route or reporting decisions qualify for the next grade. To screen out a role confined to copying totals, ask whether a new hire can own an exception note and see the review outcome. Match market and level, then compare guaranteed annual cash divided by scheduled paid hours and list benefits separately."
+    },
+    {
+      "id": "can-a-lower-value-in-a-report-show-a-decline",
+      "question": "Can a lower value in a report show a decline?",
+      "answer": "The source periods, units and completeness must make the comparison meaningful. An arithmetic difference between a partial record and a completed day says little about the complete-day difference. Find out who verifies the status and who can approve the proposed interpretation."
+    },
+    {
+      "id": "when-is-a-pe-relevant-to-the-engineering-job",
+      "question": "When is a PE relevant to the engineering job?",
+      "answer": "A PE matters when the assignment includes regulated engineering decisions, public engineering services or work a state requires to be sealed. BLS lists entry-level petroleum engineering work without a required PE. Verify whether the Texas job fits a defined private-business activity or the Oklahoma job is covered firm practice or supervised subordinate work. For a future PE path, check the state board and the NCEES education, examinations and experience route."
+    },
+    {
+      "id": "what-can-ai-and-reporting-tools-help-with-in-2026",
+      "question": "What can AI and reporting tools help with in 2026?",
+      "answer": "A reporting tool can sort timestamps, flag missing rows and help write a draft explanation. It needs a human reviewer to verify IDs, time coverage and source status. The records steward controls a correction and the responsible engineer verifies what the comparison supports before it is used."
+    },
+    {
+      "id": "can-experience-on-a-route-help-with-an-engineering-career",
+      "question": "Can experience on a route help with an engineering career?",
+      "answer": "Route experience can expose you to the sort of field evidence that later appears in a technical review. It does not resolve the education or practice requirements of a particular engineering job. Compare the employer's entry paths and show your strongest work in the role you seek."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-wage-sources",
+      "title": "Occupations and wage sources",
+      "links": [
+        {
+          "label": "O*NET Petroleum Engineers",
+          "href": "https://www.onetonline.org/link/summary/17-2171.00"
+        },
+        {
+          "label": "O*NET Wellhead Pumpers",
+          "href": "https://www.onetonline.org/link/summary/53-7073.00"
+        },
+        {
+          "label": "May 2025 OEWS Petroleum Engineers",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=170000&measure=01&occupation=172171&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Wellhead Pumpers",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=530000&measure=01&occupation=537073&year=2025"
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        },
+        {
+          "label": "U.S. DOE NETL oil and natural gas workforce hub",
+          "href": "https://www.netl.doe.gov/business/rwfi/oil-gas-wf"
+        }
+      ]
+    },
+    {
+      "id": "production-records-and-lineage",
+      "title": "Production records and lineage",
+      "links": [
+        {
+          "label": "Texas Railroad Commission production data FAQ",
+          "href": "https://www.rrc.texas.gov/about-us/faqs/oil-gas-faq/production-data-query-system-faqs"
+        },
+        {
+          "label": "Texas Railroad Commission oil and gas production data",
+          "href": "https://www.rrc.texas.gov/oil-and-gas/research-and-statistics/production-data/"
+        },
+        {
+          "label": "Texas Railroad Commission oil and gas filing checklist",
+          "href": "https://www.rrc.texas.gov/oil-and-gas/oil-and-gas-forms/oil-gas-filing-checklist/"
+        },
+        {
+          "label": "Oklahoma Corporation Commission Form 1002A",
+          "href": "https://oklahoma.gov/content/dam/ok/en/occ/documents/og/ogforms/forms-update-2020/form-1002a.pdf#page=1"
+        },
+        {
+          "label": "Oklahoma Corporation Commission public oil and gas data",
+          "href": "https://oklahoma.gov/occ/divisions/oil-gas/oil-gas-data.html"
+        },
+        {
+          "label": "Texas Railroad Commission public oil and gas forms",
+          "href": "https://www.rrc.texas.gov/oil-and-gas/oil-and-gas-forms/"
+        }
+      ]
+    },
+    {
+      "id": "texas-and-oklahoma-engineering-regulators",
+      "title": "Texas and Oklahoma engineering regulators",
+      "links": [
+        {
+          "label": "Texas engineering board licensure information",
+          "href": "https://pels.texas.gov/lic.htm"
+        },
+        {
+          "label": "Texas engineering practice acts and rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+        },
+        {
+          "label": "Texas Occupations Code § 1001.057, private business activity",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf#page=13"
+        },
+        {
+          "label": "Oklahoma engineering license requirements",
+          "href": "https://oklahoma.gov/pes/license-requirements/engineers.html"
+        },
+        {
+          "label": "Oklahoma Title 59 engineering practice statutes",
+          "href": "https://oklahoma.gov/pes/resources/regulatory-documents/statutes.html"
+        },
+        {
+          "label": "NCEES professional engineering licensure pathway",
+          "href": "https://ncees.org/licensure/"
+        },
+        {
+          "label": "Oklahoma Title 59 § 475.21, engineering firm authorization",
+          "href": "https://oklahoma.gov/pes/resources/regulatory-documents/statutes/section-475-21.html"
+        },
+        {
+          "label": "Oklahoma Title 59 § 475.22, delegated engineering work",
+          "href": "https://www.oklahoma.gov/pes/resources/regulatory-documents/statutes/section-475-22.html"
+        },
+        {
+          "label": "BLS Petroleum Engineers: entry and professional licensure",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/petroleum-engineers.htm"
+        }
+      ]
+    }
+  ]
+}

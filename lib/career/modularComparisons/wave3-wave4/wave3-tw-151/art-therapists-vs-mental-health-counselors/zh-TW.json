@@ -1,0 +1,570 @@
+{
+  "pairId": "art-therapists-vs-mental-health-counselors",
+  "locale": "zh-TW",
+  "title": "藝術治療師 vs 心理諮商與心理健康支持人員：想帶創作團體，還是做初談與轉介？",
+  "description": "用創作團體後的轉介場景，比較臺灣藝術治療、校園諮商心理師與社區心衛支持工作的媒材、訓練、證照和計薪。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "一位大學生參加完拼貼活動，留下作品，卻問能不能找人單獨聊聊。有人適合接下媒材與歷程的工作，有人想把初談、需求和轉介安排接起來。在臺灣，藝術治療師可在醫療合作或社福團體設計創作流程；心理健康支持職則必須先分清心理師的法定業務、校園輔導及社區資源連結。徵才名稱寫「輔導」時，仔細看要你直接做會談、規劃團體，還是負責轉介追蹤。",
+    "roleA": {
+      "badgeTitle": "藝術治療師",
+      "riasecLabel": "何倫 SAI",
+      "aliases": "藝術治療工作者、藝術治療方案人員",
+      "keywords": "媒材設計、作品授權、歷程觀察"
+    },
+    "roleB": {
+      "badgeTitle": "心理諮商與心理健康支持人員",
+      "riasecLabel": "何倫 SIC",
+      "aliases": "諮商心理師、專業輔導人員或心理輔導員是不同職缺線索",
+      "keywords": "個別諮商、社區心理衛生中心、三級輔導"
+    },
+    "interviewBoundaryTitle": "看工作內容的第一個動詞",
+    "interviewBoundaryQuestions": [
+      "面試藝術治療方案時，有多少時間可在督導下設計媒材、帶領與留下歷程？",
+      "找校園或社區職缺時，誰處理初談、核服務資格與寫正式紀錄？"
+    ],
+    "riasecBoundaryNote": "何倫代碼可整理想多做的活動，例如用媒材創作、理解個人困擾或統整資料；擔任專業角色仍須核訓練、資格和執業條件。"
+  },
+  "topology": {
+    "title": "一個支持需求的兩條服務線",
+    "summary": "支持性團體能讓參與者有多一種表達方式。個別諮商需要另外確認他想談的事、是否同意和適合的服務入口。",
+    "ariaLabel": "媒材團體與初談轉介的工作流程對照",
+    "leftZoneTitle": "藝術治療師",
+    "leftSteps": [
+      {
+        "title": "準備能選的材料",
+        "detail": "先看場地、備料和團體目標，把可替換的材料、退出方式與作品保管安排說清楚。"
+      },
+      {
+        "title": "觀察創作過程",
+        "detail": "留意當事人選擇、停頓或尋求協助的情形，區分他自己的說法與帶領者的觀察。"
+      },
+      {
+        "title": "檢查留存與移轉",
+        "detail": "把作品、照片與文字摘要分開記。經同意的資訊才進入下一個服務環節，請有權人士確認用途。"
+      }
+    ],
+    "centerZoneTitle": "同一名參與者",
+    "upperBridge": {
+      "title": "起點",
+      "line1": "有團體參與意願，並依程序管理資料。",
+      "line2": "個別會談或其他服務需要自己的同意。"
+    },
+    "lowerBridge": {
+      "title": "交接",
+      "line1": "本人需求、已同意範圍和待核事項分開寫。",
+      "line2": "收件人依角色看到必要欄位。"
+    },
+    "rightZoneTitle": "心理諮商與心理健康支持人員",
+    "rightSteps": [
+      {
+        "title": "接到初談需求",
+        "detail": "確認本人有無約談意願及聯繫偏好，分清行政接待與心理師在適合場域進行的專業服務。"
+      },
+      {
+        "title": "釐清範圍和優先序",
+        "detail": "心理師依業務範圍討論想談的議題與下一步；校園臨床及社區網絡各有不同轉介窗口。"
+      },
+      {
+        "title": "留下可追蹤的下一步",
+        "detail": "正式紀錄由有資格且按權限執業的人完成，承辦只留合法可見的時段、行動狀態與聯絡結果。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "文化活動、心理服務、資源連結怎麼分",
+    "summary": "把下面的差異拿去讀招募內容。藝術媒材也能由有額外訓練的心理師使用，行政及心理諮商則要依職務和法定權限分工。",
+    "roleAColumn": "藝術治療師",
+    "roleBColumn": "心理諮商與心理健康支持人員",
+    "expandButtonLabel": "展開 3 項",
+    "collapseButtonLabel": "收合進階對照",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "核心成果",
+        "roleA": "設計能讓人有選擇的創作活動，交的是媒材、歷程序列與觀察說明。即使有人沒有完成作品，只要他能表達想停、改材料或重新加入，也留下可討論的工作紀錄。",
+        "roleB": "心理師可交初談與會談紀錄、和當事人確認的服務目標及轉介安排。支持端則可交資源查詢、聯絡狀態或追蹤紀錄；兩者需要不同層級的紀錄權限。",
+        "defaultVisible": true
+      },
+      {
+        "id": "kit",
+        "dimension": "一線工具和資料",
+        "roleA": "紙、色鉛筆、拼貼與黏土按現場安全和活動目標選擇。紙面的媒材清單之外還要用作品授權、領回記錄和保存位置維護邊界，才找得到該處理的資料。",
+        "roleB": "初談表、改期紀錄、轉介單及服務名錄使需求可以追蹤。有的校園另有三級輔導的工作流程，特殊個案由有權人員安排討論，不把所有內容放進共用行事曆。",
+        "defaultVisible": true
+      },
+      {
+        "id": "sites",
+        "dimension": "在哪裡受聘與協作",
+        "roleA": "醫院兒科病房有床邊藝術治療方案，團體工作也能在基金會或社福機構的實務看到。入行可查聘期、活動是否連場、誰能補上有品質的藝術治療督導。",
+        "roleB": "大學專任心理師可做諮商、預防推廣及轉介；社區心理衛生中心依職務分置心理輔導員與心理師等人員。也可看預約制諮商所，分清受僱與合作派案。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作環境與退場代價",
+        "roleA": "帶團體需要在場前搬運、分類和補料，結束後還要整理空間與處理作品。若工作啟動靠計畫，可用時段和地點可能跟原案走，適合先試算跨點、流動與督導的時間。",
+        "roleB": "除了連續談話和整理紀錄，校園有招募另列夜間值班及危機個案協調。服務現場也可能要與導師、社工及衛生網絡協調，重要的是有人接手高強度服務與非服務時段。",
+        "defaultVisible": true
+      },
+      {
+        "id": "preparation",
+        "dimension": "學歷及轉職差距",
+        "roleA": "教美術時能說明好步驟的能力有用。要交服務歷程則須補媒材適切性、督導與專業倫理，再依學會各分支查研究所學分、實習和工作經驗。",
+        "roleB": "若想做心理諮商，優先核諮商心理師或臨床心理師所需主修、學位、實習、國考及執業。想做社區衛教與資源連結也可查支持人力職缺，依招募的資格與服務邊界選擇。",
+        "defaultVisible": true
+      },
+      {
+        "id": "accountability",
+        "dimension": "誰確認與誰記錄",
+        "roleA": "有資格且受授權的工作者可紀錄自己實際提供的服務；作品拍照、外部送出和教學使用各依書面授權。涉法定心理或醫療業務交由合格人士處理。",
+        "roleB": "心理師依《心理師法》製作業務紀錄、保密、告知權益與取得同意。辦理部分業務須有醫師診斷及照會或醫囑，發現特定疑似情形須轉診。行政只做其核准的服務流程。",
+        "defaultVisible": false
+      },
+      {
+        "id": "career",
+        "dimension": "能累積什麼經驗",
+        "roleA": "做一年後可檢查能否設計不同媒材難度、維護作品保存與寫出有用的歷程，這些經驗有助閱讀兒少、社區成人或醫療支持的另外職缺。",
+        "roleB": "在校園專任可接觸個別與團體、預防輔導或網絡會議；轉看社區時優先核當地服務對象、衛教與外展工作。轉諮商所另核團隊同儕督導與派案條件。",
+        "defaultVisible": false
+      },
+      {
+        "id": "ambiguity",
+        "dimension": "職缺字面有重疊時",
+        "roleA": "招募寫「藝術活動」可只是活動執行或備料。先查核心要求是完成場次和成果照片，還是能由有資格的督導一起討論觀察和後續。",
+        "roleB": "同一張校園公告可能列心理師與社工師等可進用資格。要追問按哪個資格進用、實際要做哪類服務，專業紀錄與法定責任仍循各角色。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "從團體轉到一對一，最小的交接是什麼？",
+    "summary": "臺灣校園情境模擬。聚焦學員同意、資料流向和服務入口，假設參與者成年且所述情況無立即危險。",
+    "triggerLabel": "情境：",
+    "triggerBody": "活動後一位學生想諮商，承辦問帶領者可否寄出當天所有作品照片，讓校園心理師先看資料。",
+    "triggerCaveat": "作品去留、影像對外提供和預約諮商分開。此處工作分配屬模擬，各機構的通報、處理權限及准入以當地規則為準。",
+    "rows": [
+      {
+        "stage": "團體出口",
+        "roleLabel": "藝術治療師",
+        "tone": "roleA",
+        "verifiedFacts": "學生希望有人聯繫，當天完成一份作品。",
+        "openGaps": "作品可否拍照或發送、學生同意轉介資訊的範圍。",
+        "actionAndApproval": "藝術治療工作者詢明同意並留下紀錄，受權督導複核。原作品留原處，照片不隨摘要走。"
+      },
+      {
+        "stage": "確認諮商入口",
+        "roleLabel": "心理諮商與心理健康支持人員",
+        "tone": "roleB",
+        "verifiedFacts": "收到可供轉介的需求摘要及聯絡授權。",
+        "openGaps": "想談的內容、可安排時段及後續評估仍未知。",
+        "actionAndApproval": "承辦按核准方式連絡預約，受權心理師依職務判斷初談安排及適配，接手者回填狀態。"
+      },
+      {
+        "stage": "追蹤未完成資料",
+        "roleLabel": "心理諮商與心理健康支持人員",
+        "tone": "roleB",
+        "verifiedFacts": "有指定聯絡及紀錄方式，部分服務尚未發生。",
+        "openGaps": "若未接通，由誰依同意範圍重聯或結束追蹤。",
+        "actionAndApproval": "主管確認追蹤期限與權限。承辦更正未完成狀態，正式服務紀錄由實際執行的合格人員留下。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交接怎樣算完成",
+    "recoveryAcceptanceCriteria": "有資格並獲授權的督導先核用途、收件角色與同意；承辦只送核准的摘要。心理師接到需求後先確認可安排的服務形式和預約狀態，回填是否接手。",
+    "defenseLayerNote": "若下個班別要續辦，保留狀態與待詢事項，作品仍在原權限下保存。尚未見面的學生不能被算成已完成初談。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資、聘用及資格",
+    "summary": "藝術方案與學校專任的合約風險不同。先比有保證收入，再逐一核對專業範圍及雇主進用資格。",
+    "salaryHeading": "有合併職群基準，單職薪差無法相減",
+    "salaryBody": "勞動部 114 年職類別薪資調查完整報告表 3「社工師、心理專業人員」，全體工業及服務業 114 年 7 月月薪新臺幣 45,737 元、113 年全年薪資所得 64.9 萬元。表 18 醫療保健及社會工作服務業的同群為 45,716 元、64.8 萬元；兩張表的月份及單位對齊，均是合併職群。只有職群參照，沒有兩套單職數字可相減。月薪取 114 年 7 月底在職者，年薪取 113 年全年均在職者，均限全時受僱員工。調查排除政府機關、小學以上的公私立學校及兼職、自營人員。表 17 的教育業涵蓋學前及其他教育服務，不能拿來估大專諮商中心的聘薪。\n\n受僱的校園專業職可按雇主薪點與年資制度敘薪，固定本薪、津貼、調薪及試用條件看書面約定。另有按場次或時數聘藝術方案工作者的計價方式，報酬可能要涵蓋耗材、備課、搬運與收尾。諮商所若採合作派案，約定分配的是可結算節數與個人收入，對外收費另計。\n\n把同城、同資歷的邀約先換成保證年額，以保證月數、固定津貼和有無最低聘用時數作底，再另列活動取消、排班夜間、較少派案等變動。時薪分母包含值班、紀錄、下班後回訊及移動；自行購料和督導支出按約扣回，兩種收入才有可比較的基礎。",
+    "certs": [
+      {
+        "name": "TRAT 藝術治療學會專業認證",
+        "officialScope": "學會有不同認證資格途徑，並審查實習、督導、直服及相關工作資料；換證亦依學會條件。",
+        "workplaceBoundary": "可用來辨認藝術治療訓練與督導準備。臨床心理師、諮商心理師或其他法定專業業務各依相應證書及執業規範。",
+        "verificationTips": "準備報名藝術治療學程前，查課程、實習的場域與督導資格是否能依你選的途徑認列。",
+        "officialLinks": [
+          {
+            "label": "台灣藝術治療學會專業認證會員",
+            "href": "https://www.arttherapy.org.tw/post/post/data/arttherapy/tw/mamber_benefits/"
+          },
+          {
+            "label": "藝術治療學會認證審查細則",
+            "href": "https://www.arttherapy.org.tw/posts/tw/review__rule/"
+          }
+        ]
+      },
+      {
+        "name": "諮商心理師與臨床心理師",
+        "officialScope": "考選部考試及格後須請領相應證書。各類科的主修、實習及碩士以上學位依法核定，執業還要取得所在地執業執照。",
+        "workplaceBoundary": "心理師的執業處所、公會及臨床實務訓練依規定管理。執行須依醫師診斷及照會或醫囑的業務時，仍照該限制處理。",
+        "verificationTips": "核系所能否認列國考資格，確認初任職務的指定機構臨床實務安排與督導。",
+        "officialLinks": [
+          {
+            "label": "《心理師法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020098"
+          },
+          {
+            "label": "《心理師法施行細則》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020101"
+          }
+        ]
+      },
+      {
+        "name": "校園專業輔導與心衛中心用人",
+        "officialScope": "校園招募可按其計畫要求有諮商心理師、臨床心理師或社工師等資格；心衛中心辦法分列心理輔導員和心理師。",
+        "workplaceBoundary": "同址工作的不同專業，紀錄可見與服務授權依實際擔任的角色。兼辦行政和衛教也應與法定心理師業務分清。",
+        "verificationTips": "確認聘用使用何種證書，究竟交媒材團體、校園個別會談還是資源協調。",
+        "officialLinks": [
+          {
+            "label": "《學生輔導法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070058"
+          },
+          {
+            "label": "社區心理衛生中心設置及管理辦法",
+            "href": "https://www.mohw.gov.tw/dl-91983-9c1be2ad-9aec-42c2-8d84-2a3d9aa4c874.html#page=1"
+          },
+          {
+            "label": "成大校園心理師徵才實例",
+            "href": "https://counseling-osa.ncku.edu.tw/p/404-1050-302160.php?Lang=zh-tw"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談前先核這些聘用細節",
+    "interviewChecklistQuestions": [
+      {
+        "label": "起薪與年資",
+        "question": "薪點依學歷、年資還是證書？試用通過後何時能採計過去年資？"
+      },
+      {
+        "label": "派案與取消",
+        "question": "活動取消仍需備料時如何計費？心理師合作是否有保證時段或最少節數？"
+      },
+      {
+        "label": "實際值班",
+        "question": "危機個案或會談記錄由誰追蹤，晚上需要回訊或在場的時間怎麼算？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "先挑你想練的工作，再核你願意接受的條件",
+    "summary": "有些人喜歡現場陪伴，卻無法配合跨點或夜班。也有人喜歡逐案整理，但希望有固定下班時間。兩欄各留一個最需要核對的選擇。",
+    "skillsHeading": "技能清單",
+    "skillsOptions": [
+      {
+        "id": "materials",
+        "track": "roleA",
+        "label": "做可退出的團體流程",
+        "summary": "把同一活動設計成多種媒材、可看可做的情形，並把何時該和督導確認寫清楚。",
+        "interviewQuestions": [
+          "可否從備料進到有督導的觀察與檢討，而非只能收材料？"
+        ]
+      },
+      {
+        "id": "intake",
+        "track": "roleB",
+        "label": "把需求和轉介狀態說清楚",
+        "summary": "面談後記下本人想找的協助、已授權到哪一步、下一位工作者能接到什麼。",
+        "interviewQuestions": [
+          "初談之後哪些資料轉給正式會談者，怎麼保存當事人的同意？"
+        ]
+      },
+      {
+        "id": "trace",
+        "label": "分明白觀察、原話和解讀",
+        "summary": "寫紀錄時可以將當事人的選擇和工作者的想法分兩欄，另外標有誰複核。",
+        "interviewQuestions": [
+          "誰能改紀錄？顯示給跨部門的摘要怎麼產生？"
+        ]
+      }
+    ],
+    "conditionsHeading": "工作條件清單",
+    "conditionsOptions": [
+      {
+        "id": "setup",
+        "track": "roleA",
+        "label": "搬材料、洗工具及保管作品",
+        "summary": "可把備料、場地復原和特殊媒材管理算進工作時間，衡量跨點和收納限制。",
+        "interviewQuestions": [
+          "耗材預算按場次還是月給？需要到別的據點時交通怎麼算？"
+        ]
+      },
+      {
+        "id": "duty",
+        "track": "roleB",
+        "label": "值班與跨專業會議",
+        "summary": "校園聘用可能綁夜間值班、危機處理及會議，服務強度和督導間隔也要核對。",
+        "interviewQuestions": [
+          "碰到多人同時轉介時怎麼分案，有沒有當日能支援的值班同事？"
+        ]
+      },
+      {
+        "id": "review",
+        "label": "督導費用與下班界線",
+        "summary": "問清費用、工時與合約期，才能知道覺得值得的事是否能長期做。",
+        "interviewQuestions": [
+          "帶訓與督導有固定時段嗎？非服務時間的工作聯絡交誰？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "面試藝術治療方案時，有多少時間可在督導下設計媒材、帶領與留下歷程？",
+      "找校園或社區職缺時，誰處理初談、核服務資格與寫正式紀錄？"
+    ],
+    "crossTrackNote": "看到兩欄都想試的情況，先比較任職之後能否接觸你想練的核心成果。以能查證的招募內容、督導與交付方式說明理由。",
+    "offlinePrintHint": "留存面試問題即可，公開可分享的筆記請用空白欄位與自編紙面情境。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘寫出一份轉介紀錄",
+    "summary": "任選一軌，在紙上寫一份可交接的短紀錄。只用這張練習卡，無須開任何個案資料或聯絡服務單位。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "台灣藝術治療學會執業與倫理準則",
+        "href": "https://www.arttherapy.org.tw/posts/tw/ethical_rules",
+        "note": "作品拍照與公開用途。"
+      },
+      {
+        "label": "臺北市衛生局心理諮商服務說明",
+        "href": "https://mental-health.gov.taipei/News_Content.aspx?n=117760319DAB664F&s=0AC4D201A201C989&sms=0D9C3FAA1367281C",
+        "note": "查閱心理諮商紀錄及保密段。"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummary": "公開資料摘要。藝術治療學會準則區分作品、拍照及外部使用。衛生局說明心理諮商依法留存紀錄，服務情形及日期由提供服務者按要求處理。\n\n情境模擬。三位成年學生各填一張創作卡，都同意留作品。沒有一件有拍照分享同意；其中一人想約個別諮商，另書面同意將聯絡方式與求助摘要交校園心理師。其餘兩人未授權轉介，今天沒有人完成初談，無立即危險。\n\n督導具有查閱及決定校內移轉方式的授權，承辦只執行同意的聯絡和摘要傳送。服務是否承接由有資格且受權的心理師確認。",
+    "taskA": {
+      "title": "A 軌整理素材",
+      "instruction": "算出能分享作品照和可交摘要的比例，分別交代能否處理、誰複核，並寫清仍待確認的用途。"
+    },
+    "taskB": {
+      "title": "B 軌整理入口",
+      "instruction": "逐一列出可轉介的人數比例和已完成初談的人數。分出可見資料和待確認服務狀態，留一行誰執行的交接。"
+    },
+    "rubricTitle": "核對交付",
+    "rubricHeading": "共用與各軌檢核",
+    "rubricPassRule": "選一軌作答，通過共用及所選軌的所有評分條件。",
+    "rubricItems": [
+      "共用：按三人或三件作分母，區分已知同意及未知授權。",
+      "共用：受權督導確認移轉，承辦按範圍執行，服務由受權心理師確認。",
+      "A軌：算照片與摘要比例，作品續留，無授權則不傳照片。",
+      "B軌：算轉介比例與完成數，預約意願不得寫成完成服務。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "三件作品均留在團體，拍照分享是零比三。可轉交的求助摘要是一比三，限該學生同意的聯絡方式及摘要。未有照片授權，承辦不能隨手翻拍或移轉，新的用途待書面確認。由受權督導複核原紀錄及收件角色，承辦只送核准欄位，後續由校園心理師確認。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "三人只有一人同意轉介，計一比三，初談完成零人。留同意的聯絡方式、簡短需求及待預約狀態，其餘學生與作品未授權傳送。先由授權督導確認移轉方式，承辦依範圍送資料與聯繫。是否承接及何時初談由校園心理師確認，實際完成後才由服務提供者記錄。"
+  },
+  "tools": {
+    "title": "從喜歡的工作內容走向下一步",
+    "summary": "每次挑一個與現階段相符的方法，帶著一項可核的職缺條件離開。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "整理興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "accent",
+        "title": "整理對媒材與助人的興趣",
+        "description": "用六個興趣向度先了解你較願意投入媒材、訪談或資源整理的哪種工作。",
+        "purposeHint": "還沒有明確的投遞方向。",
+        "ctaLabel": "開始職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核對工作方式",
+        "meta": "費馬職業測驗 94 題",
+        "tone": "roleB",
+        "title": "檢視團隊分工與工作節奏",
+        "description": "可查看 94 題職業測驗的工作方式及環境題型。目前作答頁與完整興趣報告範例使用簡體中文。",
+        "purposeHint": "方向已有，想檢查值班與互動類型。",
+        "ctaLabel": "查看職業測驗入口",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "縮小比較名單",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "比另外兩個相近職缺",
+        "description": "把偏向校園輔導或個案支持的鄰近方向納入，並查每個職業的實際責任。",
+        "purposeHint": "手邊另有兩個想比較的職業。",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下求職行動",
+        "meta": "職涯探索工作表",
+        "tone": "neutral",
+        "title": "記下想問的督導與交接問題",
+        "description": "把能接受的時段、想練的專業工作及面試核查條件放進工作表。",
+        "purposeHint": "準備投遞或比較面談回覆。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "藝術治療工作者職業檔案",
+        "href": "/zh-TW/career/jobs/art-therapists"
+      },
+      {
+        "label": "心理諮商與心理健康支持人員職業檔案",
+        "href": "/zh-TW/career/jobs/mental-health-counselors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "entry",
+      "question": "找「心理健康支持」工作，一定要先考心理師嗎？",
+      "answer": "若目標是以諮商心理師或臨床心理師身分執行法定業務，就要依各自學位及實習、考試、證書與登記要求走。若職缺做社區宣導、櫃檯聯繫或資源連結，依該職務的進用規定核對。社區中心同時有多類人員，應把服務名稱拆開讀。"
+    },
+    {
+      "id": "art",
+      "question": "喜歡手作和團體活動，哪裡能看出藝術治療的差異？",
+      "answer": "看紀錄有沒有說清創作經驗、當事人的選擇與下一步。培訓若只教怎麼完成作品或控場，增加的是活動技巧；若能在督導下練選材、觀察和保密，才會接近藝術治療的工作。可先比較學會認證程序與雇主實際任務。"
+    },
+    {
+      "id": "pay",
+      "question": "學校專任和藝術方案接案，如何估收入與升級空間？",
+      "answer": "先分月薪職的薪點與固定津貼、計件案的每場淨額及保證場次，浮動條件依書面聘用。看雇主是否把證書、專案規劃權、危機協調與督導經驗計入定級或加給；若一年只做通知、備料和排班，查是否能逐步接觸歷程或個案交接。用同城同資歷的邀約對齊保證金額、計薪時數、未收費紀錄、取消或停聘空檔，再加上通勤、休假與自付費用。"
+    },
+    {
+      "id": "scope",
+      "question": "大學諮商心理師每天只做一對一嗎？",
+      "answer": "同一所學校可安排個別或團體、心理衛生推廣、三級輔導和必要的跨專業協作，另有招募樣本列夜間值班。看該校真正要你交哪一類產出、會議與危機服務如何分派，再估可持續的會談量。"
+    },
+    {
+      "id": "records",
+      "question": "有上過團體就能讓學校直接看作品和個案紀錄嗎？",
+      "answer": "可以先協助當事人釐清想轉達什麼，再按各類資料的同意和存取範圍交接。作品存在與服務意願只提供不同線索，行政和下一個服務端各自取得有關且受權的資料。教育用途或照片分享前，另查專業規範與機構流程。"
+    },
+    {
+      "id": "learning",
+      "question": "想轉行做校園或社區支持，先補什麼？",
+      "answer": "若已有設計團體的經驗，先練一份不含個資的流程紀錄，分清活動安排、轉介和後續負責人。想進校園做法定心理師業務，優先確認系所和實習能否報考；若想做心衛推廣，可先查所在地衛生局、學校及基金會的用人類型。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年可把作品或初談交給 AI 整理嗎？",
+      "answer": "先把行政資料、個人作品和正式紀錄分開。Excel 的 COUNTIF 可從核准的非識別表格統計團體場次或未結轉介狀態，文字工具可整理空白範本。上傳作品、聯絡資料或訪談原文涉及用途、保密與機構核准；需求和風險判斷、轉介責任與法定紀錄仍由受權專業人員負責。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "art",
+      "title": "臺灣藝術治療實務與認證",
+      "links": [
+        {
+          "label": "高雄榮總：兒童病房中的藝術治療",
+          "href": "https://wwwfs.vghks.gov.tw/001/VghksUploadFiles/273/relfile/13805/136793/17.%E7%95%AB%E8%A9%B1%E7%99%82%E5%BF%83%E2%80%94%E5%85%92%E7%AB%A5%E7%97%85%E6%88%BF%E4%B8%AD%E7%9A%84%E8%97%9D%E8%A1%93%E6%B2%BB%E7%99%82.pdf#page=1"
+        },
+        {
+          "label": "瑞信基金會創造性藝術治療",
+          "href": "https://www.raising.org.tw/OnePage.aspx?id=21&mid=42"
+        },
+        {
+          "label": "台灣藝術治療學會實務概覽",
+          "href": "https://www.arttherapy.org.tw/posts/tw/what_is_art_therapy/"
+        },
+        {
+          "label": "台灣藝術治療學會執業與倫理準則",
+          "href": "https://www.arttherapy.org.tw/posts/tw/ethical_rules"
+        },
+        {
+          "label": "台灣藝術治療學會專業認證會員",
+          "href": "https://www.arttherapy.org.tw/post/post/data/arttherapy/tw/mamber_benefits/"
+        },
+        {
+          "label": "藝術治療學會認證審查細則",
+          "href": "https://www.arttherapy.org.tw/posts/tw/review__rule/"
+        }
+      ]
+    },
+    {
+      "id": "care",
+      "title": "臺灣心理服務、校園與社區",
+      "links": [
+        {
+          "label": "臺北市衛生局心理諮商服務說明",
+          "href": "https://mental-health.gov.taipei/News_Content.aspx?n=117760319DAB664F&s=0AC4D201A201C989&sms=0D9C3FAA1367281C"
+        },
+        {
+          "label": "社區心理衛生中心設置及管理辦法",
+          "href": "https://www.mohw.gov.tw/dl-91983-9c1be2ad-9aec-42c2-8d84-2a3d9aa4c874.html#page=1"
+        },
+        {
+          "label": "各縣市社區諮商服務一覽表",
+          "href": "https://dep.mohw.gov.tw/domhaoh/cp-4558-69568-107.html"
+        },
+        {
+          "label": "臺北市社區心理諮商問答",
+          "href": "https://mental-health.gov.taipei/cp.aspx?n=F32440B65F0E7D50"
+        },
+        {
+          "label": "《學生輔導法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070058"
+        },
+        {
+          "label": "成大校園心理師徵才實例",
+          "href": "https://counseling-osa.ncku.edu.tw/p/404-1050-302160.php?Lang=zh-tw"
+        },
+        {
+          "label": "中興大學專任諮商心理師招募樣本",
+          "href": "https://www.osa.nchu.edu.tw/osa/hac/sys/modules/tadnews/index.php?ncsn=2&nsn=2003"
+        },
+        {
+          "label": "弘光科大校園輔導人力招募",
+          "href": "https://www.hk.edu.tw/remote/HK_PO37652372/"
+        },
+        {
+          "label": "《心理師法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020098"
+        },
+        {
+          "label": "《心理師法施行細則》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020101"
+        }
+      ]
+    },
+    {
+      "id": "stats",
+      "title": "勞動部調查與工具說明",
+      "links": [
+        {
+          "label": "勞動部調查口徑",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "114 年調查全體工業及服務業表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=31"
+        },
+        {
+          "label": "114 年調查醫療保健及社會工作服務業表 18",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=164"
+        },
+        {
+          "label": "勞動部 114 年調查教育業表 17",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=160"
+        },
+        {
+          "label": "Microsoft Excel COUNTIF",
+          "href": "https://support.microsoft.com/zh-tw/excel/get-started/use-the-countif-function-in-microsoft-excel"
+        }
+      ]
+    }
+  ]
+}

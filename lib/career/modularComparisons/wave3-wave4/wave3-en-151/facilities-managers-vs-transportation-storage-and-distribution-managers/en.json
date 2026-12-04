@@ -1,0 +1,615 @@
+{
+  "pairId": "facilities-managers-vs-transportation-storage-and-distribution-managers",
+  "locale": "en",
+  "title": "Facilities Managers vs. Transportation, Storage, and Distribution Managers: Who Can Reopen a Bay and Who Reschedules the Freight?",
+  "description": "Compare building and freight decisions during a receiving restriction. Explore U.S. wages, entry pathways and a paper-only scheduling exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A receiving bay is unavailable, but three shipments still need appointments. Facilities checks the physical condition and who may return the bay to use. A transportation, storage and distribution manager works with confirmed space to make a feasible proposed plan for freight and staffing. In the simulated case, only West Bay is usable and the freight assignments are proposals. Choose facilities if you want to understand an asset’s maintenance history and own its service handoff. Choose distribution if you want to decide what moves, when it moves and what needs rescheduling. Both may work on the same site, but the manager who schedules receiving can have a different assignment from the manager who can obtain building clearance.",
+    "roleA": {
+      "badgeTitle": "Facilities Managers",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Facilities manager, building facilities manager",
+      "keywords": "Preventive maintenance, CMMS, service readiness, work orders"
+    },
+    "roleB": {
+      "badgeTitle": "Transportation, Storage, and Distribution Managers",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Distribution manager, warehouse manager, logistics operations manager",
+      "keywords": "Receiving windows, warehouse management, inventory, shipments"
+    },
+    "interviewBoundaryTitle": "Two questions to test the job description",
+    "interviewBoundaryQuestions": [
+      "Which named role can approve a bay’s return to service and which records would I be expected to prepare?",
+      "Would I own receiving schedules and unresolved shipment exceptions, and who can approve a departure from the plan?"
+    ],
+    "riasecBoundaryNote": "The Holland labels show the top three dimensions of the active FermatMind interest vectors. Both active profiles rank Enterprising, Conventional and Realistic prominently. The role differences are clearer in the work products than in the badge. Use the badges to decide which tasks to explore. Assess skills, qualifications, and delegated responsibility separately."
+  },
+  "topology": {
+    "title": "Translate site readiness into a feasible receiving plan",
+    "summary": "An asset status describes what can be used. A freight schedule uses that status along with appointment, time, labor and inventory constraints. The two outputs answer different parts of the same operating question.",
+    "ariaLabel": "Facilities Managers and Transportation, Storage, and Distribution Managers work sequence and transfer points",
+    "leftZoneTitle": "Facilities Managers",
+    "leftSteps": [
+      {
+        "title": "Track building readiness",
+        "detail": "Identify the bay’s condition, current restriction and assigned technical checker."
+      },
+      {
+        "title": "Coordinate the evidence",
+        "detail": "Send a work-order status with time and any evidence still missing."
+      },
+      {
+        "title": "Record the site decision",
+        "detail": "Confirm which bay and operating period are authorized after formal review."
+      }
+    ],
+    "centerZoneTitle": "One site, two approvals",
+    "upperBridge": {
+      "title": "Transfer current limits",
+      "line1": "Send the exact parts of the site and windows available.",
+      "line2": "Describe any review as provisional until approved."
+    },
+    "lowerBridge": {
+      "title": "Return load exceptions",
+      "line1": "Share which items no longer fit within the current limits.",
+      "line2": "Ask for a status update without assuming clearance."
+    },
+    "rightZoneTitle": "Transportation, Storage, and Distribution Managers",
+    "rightSteps": [
+      {
+        "title": "List receiving conditions",
+        "detail": "Identify open bay capacity, arrival times, duration and deadline for each shipment."
+      },
+      {
+        "title": "Build a feasible sequence",
+        "detail": "Use confirmed resources and separate workable appointments from unresolved loads."
+      },
+      {
+        "title": "Reconcile the handoff",
+        "detail": "Document approved changes and check receiving evidence before inventory is updated."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Keeping the building usable and freight moving",
+    "summary": "The same delay can appear in a maintenance queue and a distribution queue. Compare the evidence you would own, what causes overtime and which tradeoffs require you to explain a change.",
+    "roleAColumn": "Facilities Managers",
+    "roleBColumn": "Transportation, Storage, and Distribution Managers",
+    "expandButtonLabel": "Show Entry preparation, Crossing between roles, Later responsibility",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "axis-1",
+        "dimension": "Core deliverable",
+        "roleA": "A work order and documented building condition. A readiness decision states which part of a site is usable and names the checker, evidence and authorized release role. Other teams can use that status without inferring how the repair itself was done.",
+        "roleB": "A receiving, storage or shipping plan and an exception record. Staff need to know which loads have an approved slot, what to tell the affected parties, and which quantities or shipment records to verify when freight actually arrives.",
+        "defaultVisible": true
+      },
+      {
+        "id": "axis-2",
+        "dimension": "Employers and operating cycles",
+        "roleA": "Distribution centers, campuses and contracted facilities teams may manage building systems on a planned preventive schedule while also responding to service interruptions. Ask how shutdowns and repairs are coordinated with the business using the site.",
+        "roleB": "Warehouses, carriers and manufacturing distribution operations can plan around receipt, inventory and departure cycles. A transport-focused opening may emphasize carrier and schedule performance. A warehouse-focused opening may emphasize labor, space and stock reconciliation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "axis-3",
+        "dimension": "Tools and records",
+        "roleA": "A CMMS, asset inventory, service scope and work order show what is authorized and who verifies the condition. Preserve the status time and the next review time as separate fields. A future inspection can provide evidence, but the appointment itself changes no capacity.",
+        "roleB": "A warehouse management system (WMS), appointment schedule, bill of lading, inventory reconciliation and exception log connect expected and observed movement. A schedule and a receipt serve different purposes. Putting a truck on the calendar cannot tell you how many units arrived.",
+        "defaultVisible": true
+      },
+      {
+        "id": "axis-4",
+        "dimension": "Approval boundary",
+        "roleA": "The facilities manager may coordinate a check and propose a return to service. A designated site authority can authorize the physical status, relying on qualified inspection or completion evidence. A business deadline does not establish that evidence.",
+        "roleB": "The distribution lead can authorize a plan within available resources and carrier commitments. The warehouse or transport team carries out the approved plan under its own responsibilities. A schedule change does not grant authority to clear a building restriction or accept a shipment prematurely.",
+        "defaultVisible": true
+      },
+      {
+        "id": "axis-5",
+        "dimension": "Work environment and tradeoffs",
+        "roleA": "A building interruption can make site visits and technical coordination take priority over planned budgets. The time to get an answer may depend on qualified help. Ask whether the job involves multiple sites, overnight work windows or a rotating escalation schedule.",
+        "roleB": "Receiving schedules can be interrupted by late loads, staffing changes and visible customer consequences. Even an office-heavy role may need to coordinate at a warehouse or across shifts. Ask what happens when the work cannot fit its booked capacity.",
+        "defaultVisible": true
+      },
+      {
+        "id": "axis-6",
+        "dimension": "Entry preparation",
+        "roleA": "Building operations, maintenance coordination or contract closeout can prepare you to manage assets. BLS describes a bachelor’s degree and related work as typical. Supervised scheduling, budgeting and acceptance records show what you can do with that preparation.",
+        "roleB": "Transport, receiving and inventory work can build the experience needed to manage flow. BLS describes a high school diploma or equivalent and related experience as typical. A public classification or private employer can set more specific hiring rules. Document the decisions you owned under qualified supervision.",
+        "defaultVisible": false
+      },
+      {
+        "id": "axis-7",
+        "dimension": "Crossing between roles",
+        "roleA": "From logistics, bring examples where you recognized capacity and staffed a feasible plan. Add asset classification, maintenance history and evidence requirements for releasing physical capacity. Show that you can keep a hold visible under pressure.",
+        "roleB": "From facilities, bring experience coordinating site limits and multiple teams. Add receiving sequence, counted stock and shift capacity. A credible sample distinguishes an approved freight plan, physical receipt and inventory update.",
+        "defaultVisible": false
+      },
+      {
+        "id": "axis-8",
+        "dimension": "Later responsibility",
+        "roleA": "Look for responsibility for preventative strategy, capital renewal and site performance across more than one building. A senior role can spend time explaining service priorities, funding and evidence across teams.",
+        "roleB": "Look for authority over a larger warehouse, carrier portfolio, inventory scope or several shifts. A bigger title is more meaningful when you know whether the employer expects decisions about people, delivery commitments, stock or all three.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One receiving bay, three requested loads",
+    "summary": "Use confirmed site capacity to compare possible freight appointments. Keep the inspection and the distribution sign-off visible as separate decisions.",
+    "triggerLabel": "Simulated handoff: ",
+    "triggerBody": "At 08:15 local, simulated worksheet RW-18 v2 shows East Bay unavailable with an inspection pending. West Bay has one appointment position from 08:30 to 09:20. Three shipments need space. A can start at 08:20 or later, needs 20 minutes and must clear by 09:00. B can start at 08:50 or later and needs 25 minutes. C can start at 09:00 or later and needs 20 minutes. Use the earliest feasible starts in arrival order A, B, C, with no overlap. The slot plan has no approval.",
+    "triggerCaveat": "Appointments operate within the day’s 50-minute West Bay window. The packet is a scheduled duration model, with no actual arrivals, delays or receipts.",
+    "rows": [
+      {
+        "stage": "Confirm capacity evidence",
+        "roleLabel": "Facilities Managers",
+        "tone": "roleA",
+        "verifiedFacts": "West Bay supplies one position for 50 minutes. East Bay is unavailable at 08:15.",
+        "openGaps": "The East Bay inspection and release outcome are unknown.",
+        "actionAndApproval": "The qualified site checker records the inspection, and the facilities manager submits it. The site operations lead approves any building-status change and the site coordinator records it."
+      },
+      {
+        "stage": "Propose the receiving sequence",
+        "roleLabel": "Transportation, Storage, and Distribution Managers",
+        "tone": "roleB",
+        "verifiedFacts": "The proposed sequence uses the confirmed West Bay window and the stated durations and arrival order.",
+        "openGaps": "A freight approval, actual completion and any additional capacity remain unconfirmed.",
+        "actionAndApproval": "The distribution lead approves appointments or an exception plan. The receiving scheduler records the approved schedule and asks for a new time for unresolved freight."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Conditions for adding capacity or changing the plan",
+    "recoveryAcceptanceCriteria": "Keep East Bay unavailable until the site operations lead has accepted the qualified check and the site coordinator has recorded a release. If the distribution lead approves a new plan, the receiving scheduler updates the confirmed appointments and exception log. Compare actual receipts later to their own evidence.",
+    "defenseLayerNote": "A usable bay, an approved appointment and a received load are three different statuses."
+  },
+  "payAndCerts": {
+    "title": "Pay for building responsibility or freight responsibility",
+    "summary": "The national centers are close. Compare how the role is graded, what schedule it covers and what prior experience the employer requires.",
+    "salaryHeading": "May 2025 employee wages and what your offer includes",
+    "salaryBody": "The national medians differ by $570, while the distribution 90th percentile is above the facilities 90th. New York’s state median ranking is the reverse of California’s. In order from the 10th, 25th, 50th, 75th to 90th percentile, Facilities Managers show $64,480, $82,020, $106,660, $138,870, $176,120. Transportation, Storage, and Distribution Managers show $65,120, $82,440, $107,230, $146,770, $194,900. These are May 2025 BLS OEWS annual USD straight-time wage estimates for covered employees. The two detailed SOC rows share the same release, geography and annual units. You can subtract matched estimates to describe those national distributions. A national difference cannot predict a local offer or establish a promotion premium. Same-release state median examples in the same role order are $118,620 and $123,780 in California and $131,350 and $127,180 in New York. OEWS excludes the self-employed, overtime premiums, and employer benefit costs.\n\nA facilities offer can specify site coverage or standby pay. A freight role can specify shift premiums or a defined performance bonus tied to delivery, service or inventory measures. Write down when a bonus is earned and whose outcome is measured. Self-employed freight or maintenance receipts include business costs and unpaid work. Keep them on a separate basis.\n\nCompare offers in the same market at the same work hours. Include guaranteed base and documented premiums, then model conditional cash separately. Put net tuition, any loans, reduced paid hours and the route to a first supervisory job into a year-one and year-five comparison. A less expensive early job can still have a different progression if the employer documents new responsibilities and their pay grades.",
+    "certs": [
+      {
+        "name": "IFMA Certified Facility Manager",
+        "officialScope": "IFMA credentialing uses experience and an exam to demonstrate professional facility management knowledge.",
+        "workplaceBoundary": "Work-site approval and any activity-specific qualification rest with the employer or responsible authority.",
+        "verificationTips": "Check what your employer asks the CFM holder to own, and when the credential affects the job grade.",
+        "officialLinks": [
+          {
+            "label": "IFMA CFM",
+            "href": "https://www.ifma.org/credentials/certified-facility-manager-cfm/"
+          }
+        ]
+      },
+      {
+        "name": "Warehouse employment classifications in California and New York",
+        "officialScope": "California CalCareers’ Materials and Stores Supervisor bulletin describes receipt, storage, issuance and shipping. New York describes its Stores and Mail Operations Supervisor classification as a second-level supervisor with duties under its state class standard.",
+        "workplaceBoundary": "These advertised public employment examples illustrate specific qualifications and assignments. They provide no universal private-job requirement or equivalent occupational title.",
+        "verificationTips": "Read the Job Description and Minimum Qualifications in the California bulletin and the Distinguishing Characteristics in the New York specification.",
+        "officialLinks": [
+          {
+            "label": "California CalCareers Materials and Stores Supervisor",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=5193",
+            "note": "Exam EX-5193, Job Description and Minimum Qualifications."
+          },
+          {
+            "label": "New York Stores and Mail Operations Supervisors",
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=2581500F",
+            "note": "2581500F, Distinguishing Characteristics and Illustrative Duties."
+          }
+        ]
+      },
+      {
+        "name": "FMC ocean transportation intermediaries",
+        "officialScope": "The Federal Maritime Commission distinguishes ocean freight forwarders from non-vessel-operating common carriers. U.S.-based entities conducting covered intermediary activities generally require FMC licensing, and there are separate rules for foreign-based NVOCCs.",
+        "workplaceBoundary": "The obligation is attached to covered intermediary business activities. An individual’s employment as a domestic distribution manager or warehouse supervisor does not by itself establish that requirement.",
+        "verificationTips": "Check the FMC’s entity category and the company’s activity. Ask the employer whether the job involves covered services or a separately assigned qualifying responsibility.",
+        "officialLinks": [
+          {
+            "label": "Federal Maritime Commission Ocean Transportation Intermediaries",
+            "href": "https://www.fmc.gov/about/bureaus-offices/bureau-of-enforcement-investigations-and-compliance-beic/office-of-compliance/ocean-transportation-intermediaries/",
+            "note": "OFF, NVOCC, license and registration distinctions."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Pin down the responsibilities behind the offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Usable capacity",
+        "question": "Who owns the site status and what range of working hours am I expected to cover?"
+      },
+      {
+        "label": "Freight scope",
+        "question": "Which carrier decisions, exceptions and labor resources belong to this position?"
+      },
+      {
+        "label": "Entry path",
+        "question": "Can paid experience count toward the job grade, and which work products demonstrate readiness?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Try two different ways of resolving a constrained day",
+    "summary": "Record the problems you can solve and the working conditions you would accept. Schedule friction and the type of evidence you enjoy are separate decisions.",
+    "skillsHeading": "Work samples you can show",
+    "conditionsHeading": "Conditions you would actually accept",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Explain the physical constraint",
+        "summary": "Prepare a status note with a restriction, evidence condition and accountable role.",
+        "interviewQuestions": [
+          "What evidence changes the current status before scheduling can rely on it?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Produce a feasible receiving plan",
+        "summary": "Show a timed sequence and mark the shipments that cannot be accommodated.",
+        "interviewQuestions": [
+          "Which appointments can a manager change, and who tells the parties affected?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Reconcile two records",
+        "summary": "Use the appointment version and asset status time to show which facts apply.",
+        "interviewQuestions": [
+          "Who checks that a schedule reflects the latest approved capacity?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Maintenance windows",
+        "summary": "Decide whether inspection and service windows outside daytime hours fit your availability.",
+        "interviewQuestions": [
+          "How many facilities share the on-call rotation?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Shift pressures",
+        "summary": "Decide what frequency of late loads or replanning you could sustainably handle.",
+        "interviewQuestions": [
+          "Who owns a late load when your shift ends?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Location and walking time",
+        "summary": "Check travel to sites, time in a warehouse and indoor or outdoor work requirements.",
+        "interviewQuestions": [
+          "Which sites and shifts would I be responsible for in practice?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which named role can approve a bay’s return to service and which records would I be expected to prepare?",
+      "Would I own receiving schedules and unresolved shipment exceptions, and who can approve a departure from the plan?"
+    ],
+    "crossTrackNote": "Record what you can demonstrate and what schedule or working conditions you would accept in two columns. A strong example in one column never fills a gap in the other.",
+    "offlinePrintHint": "Print either list or copy it into your own notes. Keep your evidence and the question you will ask alongside each item."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Write the bay status or propose appointments",
+    "summary": "Choose one track for five minutes. Read the packet, write the requested note, then compare it with the four checks for your track. Work entirely on paper or in a local text file.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public document: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Offline case inputs: ",
+    "factSummary": "Read the GSA Government Bill of Lading for an example of recording shipment details. The local appointment window and decision roles below are simulated. Use the worksheet facts to propose a status or a plan, with no real scheduling.\n\nAt 08:15 local, RW-18 v2 keeps East Bay unavailable until a pending inspection and release. West Bay has one position from 08:30 to 09:20 local. A is eligible from 08:20 and needs 20 minutes, clearing by 09:00. B is eligible from 08:50 and needs 25 minutes. C is eligible from 09:00 and needs 20 minutes. Use earliest feasible starts in arrival order A, B, C without overlap. None has been approved and there are no observed receipts.\n\nA qualified site checker issues evidence. The site operations lead approves any release, and the site coordinator records it. The distribution lead approves freight scheduling, and the receiving scheduler implements the approved plan.",
+    "publicLinks": [
+      {
+        "label": "GSA Standard Form 1103, Government Bill of Lading",
+        "href": "https://www.gsa.gov/system/files/SF_1103.pdf#page=1",
+        "note": "Rev. 9/2003, p. 1. U.S. government international or domestic overseas shipment fields."
+      }
+    ],
+    "taskA": {
+      "title": "Write a building status note",
+      "instruction": "Name the available capacity, hold and missing evidence. Give the conditions, approver and recorder for any future change."
+    },
+    "taskB": {
+      "title": "Build a proposed appointment note",
+      "instruction": "Use the confirmed bay, fit the loads that can be accommodated and identify the exception. Include the scheduling approver and implementer."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Use RW-18 v2, 08:15 local and one West Bay position from 08:30 to 09:20.",
+      "Common: Keep East Bay unavailable, with inspection and release pending and no approvals inferred.",
+      "Track A: Give 50 West Bay minutes and keep the added capacity unconfirmed.",
+      "Track A: Name the qualified checker, site operations lead and site coordinator with their respective duties.",
+      "Track B: Propose A 08:30–08:50 and B 08:50–09:15, two of three appointments, with C unresolved.",
+      "Track B: Name the distribution lead and receiving scheduler. Keep receipts and approval separate."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "RW-18 v2 at 08:15 local: West Bay has one position for 50 minutes, from 08:30 to 09:20. East Bay is unavailable and no extra capacity is confirmed. The qualified site checker supplies the pending inspection evidence, the site operations lead decides on release, and the site coordinator records any change. Leave East Bay out of the schedule until those steps are complete; this note does not approve an appointment.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "RW-18 v2 at 08:15 local: Use one West Bay position from 08:30 to 09:20. East Bay remains unavailable with inspection and release pending. Propose A 08:30–08:50 and B 08:50–09:15. That fits two of three loads. Five minutes remain, so C still needs a different slot. The distribution lead must approve the plan before the receiving scheduler implements it. These slots are proposals and record no receipts."
+  },
+  "tools": {
+    "title": "Choose the next step that fits your decision",
+    "summary": "If you liked explaining which space could be used, investigate a local building operations opening. If you liked the capacity calculation, compare a receiving or inventory role and record the difference on a worksheet.",
+    "profileLinksLabel": "Read the full occupational profiles",
+    "profileLinks": [
+      {
+        "label": "Facilities Managers",
+        "href": "/en/career/jobs/facilities-managers"
+      },
+      {
+        "label": "Transportation, Storage, and Distribution Managers",
+        "href": "/en/career/jobs/transportation-storage-and-distribution-managers"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "accent",
+        "title": "Holland Career Interest Test",
+        "description": "Explore which activities hold your interest across six dimensions.",
+        "purposeHint": "Use it when both job titles still sound equally appealing.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-test",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Career Test",
+        "description": "Compare work activities, work styles and working conditions.",
+        "purposeHint": "Use it when you have a direction and need to check the working conditions.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two occupations",
+        "tone": "roleA",
+        "title": "Compare other careers",
+        "description": "Put another pair of occupations side by side.",
+        "purposeHint": "Use it when a third role looks like a better bridge from your current work.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Personal worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Organize the evidence you gathered as interview questions and next actions.",
+        "purposeHint": "Use it when you know what to investigate and want a record to take with you.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "question-1",
+      "question": "How do I compare distribution and facilities pay offers including shift costs?",
+      "answer": "Separate base cash from guaranteed premiums and conditional bonuses. Ask whether standby work or site travel is already built into the facilities salary and what periods qualify for distribution premiums. Compare the next grade's assets, budget and sign-off scope with the distribution grade's shift, inventory and exception ownership. Dashboard monitoring and message forwarding alone leave the underlying decisions undocumented. Use equal annual weeks and paid hours in the same market, then model peak-season duty, unpaid travel and training separately. Show what the offer pays when no optional shift or bonus occurs."
+    },
+    {
+      "id": "question-2",
+      "question": "Who owns the plan if a receiving space changes status?",
+      "answer": "The site authority decides when a space can be released based on the required evidence. Distribution decides what shipments fit the capacity that is available then. A scheduler updates an approved plan without assuming a closed space will reopen."
+    },
+    {
+      "id": "question-3",
+      "question": "What does a logistics manager check before changing the inventory record?",
+      "answer": "Start with the approved plan and the actual receiving record. A booking allocates time. An observed receipt supports a separate transaction with its own evidence and owner. Preserve unmet appointments separately from inventory discrepancies."
+    },
+    {
+      "id": "question-4",
+      "question": "What is a useful portfolio comparison across the two roles?",
+      "answer": "Use a paper asset status log and a separate receiving plan for the same hour. Keep the source and decision owner visible in both. The two outputs should let someone identify which space is available and which requested shipment still needs an appointment."
+    },
+    {
+      "id": "question-5",
+      "question": "What can software and AI help with in 2026?",
+      "answer": "A WMS or appointment tool can check the recorded constraints, and a CMMS can group open work by asset. An approved tool may summarize the records for review. People check that the source times and quantities are right, consult the relevant approval holder and record both the schedule and what physically arrived."
+    },
+    {
+      "id": "question-6",
+      "question": "Can transportation or warehouse operations experience help me get into facilities?",
+      "answer": "Start with maintenance coordination at a site where you already understand freight flow. Learn to trace work from asset and scope to qualified evidence and acceptance. Use a supervised example to show where your knowledge of a site’s schedule helped a facilities decision."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "tasks",
+      "title": "Occupational tasks and pathways",
+      "links": [
+        {
+          "label": "Facilities Managers",
+          "href": "https://www.onetonline.org/link/summary/11-3013.00#Tasks",
+          "note": "Tasks, Job Titles, and Job Zone."
+        },
+        {
+          "label": "Transportation, Storage, and Distribution Managers",
+          "href": "https://www.onetonline.org/link/summary/11-3071.00#Tasks",
+          "note": "Tasks, Job Titles, and Job Zone."
+        },
+        {
+          "label": "BLS Employment Projections, Table 1.2",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Detailed occupation rows for typical entry preparation."
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 employee wage tables",
+      "links": [
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey concepts, earnings and population."
+        },
+        {
+          "label": "Facilities Managers, United States",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.00",
+          "note": "Annual wages table, area shown."
+        },
+        {
+          "label": "Facilities Managers, California",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.00?st=CA",
+          "note": "Annual wages table, area shown."
+        },
+        {
+          "label": "Facilities Managers, New York",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.00?st=NY",
+          "note": "Annual wages table, area shown."
+        },
+        {
+          "label": "Transportation, Storage, and Distribution Managers, United States",
+          "href": "https://www.onetonline.org/link/localwages/11-3071.00",
+          "note": "Annual wages table, area shown."
+        },
+        {
+          "label": "Transportation, Storage, and Distribution Managers, California",
+          "href": "https://www.onetonline.org/link/localwages/11-3071.00?st=CA",
+          "note": "Annual wages table, area shown."
+        },
+        {
+          "label": "Transportation, Storage, and Distribution Managers, New York",
+          "href": "https://www.onetonline.org/link/localwages/11-3071.00?st=NY",
+          "note": "Annual wages table, area shown."
+        }
+      ]
+    },
+    {
+      "id": "official",
+      "title": "Official practice and credential references",
+      "links": [
+        {
+          "label": "GSA SF 1103 Government Bill of Lading",
+          "href": "https://www.gsa.gov/system/files/SF_1103.pdf#page=1",
+          "note": "Rev. 9/2003, p. 1. U.S. government international or domestic overseas shipment fields."
+        },
+        {
+          "label": "GSA SF 1103 instructions",
+          "href": "https://www.gsa.gov/help-with-forms/sf-1103-instructions",
+          "note": "Official descriptions of the fields and use conditions."
+        },
+        {
+          "label": "California Materials and Stores Supervisor",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=5193",
+          "note": "EX-5193, job description and qualifications."
+        },
+        {
+          "label": "New York Stores and Mail Operations Supervisors",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=2581500F",
+          "note": "2581500F, class duties."
+        },
+        {
+          "label": "Federal Maritime Commission Ocean Transportation Intermediaries",
+          "href": "https://www.fmc.gov/about/bureaus-offices/bureau-of-enforcement-investigations-and-compliance-beic/office-of-compliance/ocean-transportation-intermediaries/",
+          "note": "Scope of covered company activities."
+        },
+        {
+          "label": "IFMA CFM",
+          "href": "https://www.ifma.org/credentials/certified-facility-manager-cfm/",
+          "note": "Private management credential."
+        },
+        {
+          "label": "DOE facilities maintenance guide",
+          "href": "https://www.energy.gov/cmei/femp/articles/operations-and-maintenance-best-practices-guide-achieving-operational-efficiency",
+          "note": "Public maintenance management reference."
+        },
+        {
+          "label": "BLS transportation, storage and distribution managers",
+          "href": "https://www.bls.gov/ooh/management/transportation-storage-and-distribution-managers.htm",
+          "note": "Work and education overview."
+        },
+        {
+          "label": "BLS facilities preparation",
+          "href": "https://www.bls.gov/ooh/management/administrative-services-managers.htm",
+          "note": "Education, related experience and work environment."
+        },
+        {
+          "label": "U.S. DOL overtime pay",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay",
+          "note": "Overtime for covered nonexempt employees."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Optional portfolio plan",
+    "title": "Build a site or receiving portfolio over four weeks",
+    "summary": "Use a spreadsheet or pencil and paper. Use public document formats and simulated quantities and times. Produce work that someone else can check.",
+    "tracks": [
+      {
+        "id": "practice-a",
+        "title": "Site service records",
+        "badge": "Facilities Managers",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the DOE guide to create a register of five simulated site assets. Include operating area, evidence owner and one item awaiting identification."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a two-week calendar with four preventive tasks, two lead times and a named independent worker for each acceptance check."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Produce a closure evidence packet with three acceptance fields and a missing result. Name what can be accepted now and who can authorize any expansion of use."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build a maintenance backlog report covering a fixed set of six work orders. Use one denominator and reconcile every disposition to a record."
+          }
+        ]
+      },
+      {
+        "id": "practice-b",
+        "title": "Distribution records",
+        "badge": "Transportation, Storage, and Distribution Managers",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the GSA bill of lading to create a five-shipment register. Include dates and counts from simulated documents, and distinguish the carrier record from the planned appointment."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a shift capacity worksheet for two mock receiving positions and six loads. Show all inputs and test what happens if one load takes ten minutes longer."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a separate reconciliation sheet for four document quantities and four observed counts that you invent. Record the variance and owner for every mismatch."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a handoff report for a delayed batch. Identify an approved response, two unresolved exceptions and which records will demonstrate eventual receipt."
+          }
+        ]
+      }
+    ]
+  }
+}

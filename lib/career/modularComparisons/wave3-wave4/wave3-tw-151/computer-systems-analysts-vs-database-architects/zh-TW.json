@@ -1,0 +1,588 @@
+{
+  "pairId": "computer-systems-analysts-vs-database-architects",
+  "locale": "zh-TW",
+  "title": "系統分析師 vs 資料庫架構師：車位續約換新契約，舊資料要怎麼留",
+  "description": "以社區車位續約設計更動比較臺灣系統分析師與資料庫架構師，核對使用情境、資料完整性和薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "住戶收到一張續約通知，想先看現在的契約，再下載上一期紀錄。管理員轉頭問，兩戶合併後共用車位要怎麼算？系統分析師將住戶看到的狀態與例外寫成驗收條件；資料庫架構師思考物件如何區分、同一車位怎麼連到不同時段的合約。願意坐下來重問誰可以續、誰要查歷史，先看系統分析；喜歡從多種查詢與限制找一個耐用的關係模型，先看資料庫架構。",
+    "roleA": {
+      "badgeTitle": "系統分析師",
+      "riasecLabel": "何倫 ICR",
+      "aliases": "系統分析師、SA、應用系統分析師。處理需求、規格、跨部門確認及測試。",
+      "keywords": "需求追蹤、歷程查詢、驗收條件、例外規則"
+    },
+    "roleB": {
+      "badgeTitle": "資料庫架構師",
+      "riasecLabel": "何倫 CIE",
+      "aliases": "資料庫架構師、偏資料架構設計的資料工程師；是否同職依模型與審查責任核。",
+      "keywords": "實體關係圖、主鍵、外鍵、基數、遷移"
+    },
+    "interviewBoundaryTitle": "從一個破例問兩種判斷",
+    "interviewBoundaryQuestions": [
+      "業務規則改變時誰收影響、寫驗收與簽需求？",
+      "設計師能看跨期歷史及效能需求嗎，誰簽替換方案？"
+    ],
+    "riasecBoundaryNote": "何倫不是技術測驗。若你喜歡一再追問規則，也能從兩軌試做查自己更在意外部使用或內部資料關係。"
+  },
+  "topology": {
+    "title": "把同一張續約卡變成可驗規則與可審設計",
+    "summary": "需求規格清楚後，模型還需回答識別、基數和歷史。討論中新增合併戶規則時，兩邊分頭留異動。",
+    "ariaLabel": "左側核組織政策，右側核資料模型",
+    "leftZoneTitle": "系統分析把看得見的規則寫實",
+    "leftSteps": [
+      {
+        "title": "確認兩種使用者",
+        "detail": "住戶主要看自己的有效登記與前一期。管理室可能要在同一畫面查契約、時段和承辦。"
+      },
+      {
+        "title": "建立驗收邊界",
+        "detail": "分別寫目前及歷史查詢條件，保留六月三十日到期與七月一日擬起的標籤，以及草稿顯示方式。"
+      },
+      {
+        "title": "留下政策疑問",
+        "detail": "合併戶的可用名額和追溯規則未定。列選項及各受影響者，讓業務主管有材料拍板。"
+      }
+    ],
+    "centerZoneTitle": "續約設計更動卡",
+    "upperBridge": {
+      "title": "從行為傳到資料",
+      "line1": "說清查哪件、哪些時段以及前件能否查。",
+      "line2": "並列仍待業務核准的例外。"
+    },
+    "lowerBridge": {
+      "title": "從資料回到行為",
+      "line1": "畫出契約與車位關係，指出同時段是否允許多件。",
+      "line2": "若規則未核，給設計草圖和待決點供審。"
+    },
+    "rightZoneTitle": "資料庫架構設計關係和約束",
+    "rightSteps": [
+      {
+        "title": "選識別鍵及歷史粒度",
+        "detail": "合約用明確契約編號識別，車位有自己的標籤。區分一個設施與多筆歷史。"
+      },
+      {
+        "title": "估設計如何被查詢",
+        "detail": "列住戶查目前和查過去兩種讀法。注意草稿能否出現，歷史是否另留異動。"
+      },
+      {
+        "title": "邀請資料和架構覆核",
+        "detail": "就唯一性、參照與生效時段留設計選項。待業務核政策後重新讀一次關係與遷移影響。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "拿到設計會議邀請，坐哪一邊",
+    "summary": "先讀五個日常差別。展開後看學習、設計審查與職務變化。",
+    "roleAColumn": "系統分析師",
+    "roleBColumn": "資料庫架構師",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "主交付",
+        "roleA": "流程圖、角色行為、需求追蹤表、驗收及例外。重點是住戶、管理員或客服可以做哪個動作。",
+        "roleB": "概念和實體資料模型、資料鍵與約束、資料生命週期及遷移覆核，供開發維護。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "雇主與工作變動",
+        "roleA": "系統整合、數位產品、企業服務部門。新增流程、主管要求留歷程或角色變更時需要核對規格。",
+        "roleB": "企業資料、金融或大型系統整合團隊可有資料設計分工。公開電信雇主例另列資料湖架構設計、評估與資料規格；接手舊系統須核可讀的歷史資料。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一線工具",
+        "roleA": "訪談、流程圖、需求追蹤、原型、驗收案例與改版差異。",
+        "roleB": "實體關係圖、主鍵外鍵與基數、資料字典、資料模型設計說明及查詢案例。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "會議打斷專注較難做長段任務，新規則可能到驗收才出現，做過的文件會被要求重寫。",
+        "roleB": "長時間坐班研究結構和相依，設計理由常要面對多隊審查。若不能確認舊資料來源，決策可能延後。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "權責如何簽",
+        "roleA": "提出利害關係人與驗收限制，由業務核功能及合併戶政策，資訊負責人核技術驗收。",
+        "roleB": "提鍵值、模型及遷移取捨，由具名資料與架構負責人依組織規範核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "轉職先練什麼",
+        "roleA": "以跨日期、跨角色例外寫驗收，能說同一規則更動會牽哪些使用者。",
+        "roleB": "練實體獨立性、關係基數、歷史與可選約束。作品要能說明一種被拒的設計。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "評審看什麼",
+        "roleA": "追溯業務疑問來源，確定修改同步到通知、畫面及操作指南。",
+        "roleB": "看設計如何被驗證、舊資料是否可追、系統更動成本與復原風險。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "下一段職涯",
+        "roleA": "可發展為資深分析或導入顧問，跟更多單位確認成本、利害衝突及驗收。",
+        "roleB": "可發展資料架構、模型標準與資料平台；職缺須核是否有設計審查或只是代繪圖。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "M8 續約卡留下兩項未決",
+    "summary": "同一張合成車位續約設計更動卡，讀現有兩筆和一條公司政策疑問。兩邊分別交驗收草稿及資料關係草圖。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "M8 的車位 P06 卡標十時，未載曆日。C11 只記六月三十日到期，起日未給；C12 草案擬於七月一日起，實際生效未知。業務要看目前與歷史。",
+    "triggerCaveat": "合併戶共不共用一個車位尚未核。公司暫沒授權修改設計或啟用新契約，紙面保持草稿。",
+    "rows": [
+      {
+        "stage": "規格待決",
+        "roleLabel": "系統分析師",
+        "tone": "roleA",
+        "verifiedFacts": "目前與歷史的查詢需求已記，C12 不能當目前已生效。",
+        "openGaps": "合併戶共享或契約重疊都待業務主管核。C11 起日、十時的曆日及 C12 實際生效未知。",
+        "actionAndApproval": "列兩種住戶查詢的預期，請業務主管核合併戶政策及資訊可見。"
+      },
+      {
+        "stage": "模型草圖",
+        "roleLabel": "資料庫架構師",
+        "tone": "roleB",
+        "verifiedFacts": "P06 卡上是兩個不同的契約編號，日期分別標到期與擬起。",
+        "openGaps": "還不知共用的關係是否必要，也不能由兩列推出是否准重疊。",
+        "actionAndApproval": "交車位和契約的參照草圖，標明合併戶及重疊限制尚待政策。"
+      },
+      {
+        "stage": "討論簽核",
+        "roleLabel": "業務及架構",
+        "tone": "roleB",
+        "verifiedFacts": "只可核 P06 卡上兩個期日標籤與 C12 草案狀態。",
+        "openGaps": "C11 起日、十時曆日、C12 實際生效及是否准共享或重疊都未核。",
+        "actionAndApproval": "業務主管核共享與重疊政策，架構主管核關係草圖。本題不變更或啟用。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "哪些證據可以清掉待決欄",
+    "recoveryAcceptanceCriteria": "業務寫清何時給誰看生效或歷史，資料主管能由每份合約反查車位及日期。合併戶規則應該有具名確認者。",
+    "defenseLayerNote": "草圖的關係代表可以描述資料，是否允許同時占用仍是職務政策。必填或唯一性無法代替這個判斷。"
+  },
+  "payAndCerts": {
+    "title": "薪資看設計責任，再看市場欄",
+    "summary": "若還不確定哪款職缺適合，先把規格、設計核准、維運支援畫在自己的職責清單。",
+    "salaryHeading": "同調查的全體與銀行資通職類",
+    "salaryBody": "勞動部 114 年調查表 3 工業及服務業全體資訊及通訊專業人員，114 年 7 月平均經常性薪資新臺幣 75,442 元；113 年全年平均薪資所得 121.3 萬元。表 13 銀行業同組 72,092 元及 128.3 萬元，期間與單位一致。月以 114 年 7 月底在職、年為 113 年全年均在職，皆限全時受僱；政府機關、小學以上各級公私立學校、兼職及自營排除。校內、機關資訊職或自行接案須另查。系統分析與資料庫工作合在寬組，兩職名沒有各自數字。銀行欄不可當公司或個職薪資。\n\n分析師看是否兼管理進度及帶驗收，架構師看是否參與設計評審、舊資料移轉或交接維護。報酬可能有固定月薪、不同的績效或按公司規則列的駐點津貼。當職級須背跨團隊決策，把誰能簽、需要照顧哪些紀錄列出，再問職等設計如何認列。\n\n對合約或正職不要只看名目月薪。一份工作若跨週末做系統改版，一份要往返客戶現場，換算相同工時、同城及同雇用型態的年度保證所得。浮動獎金另算，連帶調查試用、下次職等和事前簽核週期。",
+    "certs": [
+      {
+        "name": "系統分析／驗收參與",
+        "officialScope": "採購及雇主材料見業務需求、系統規格和正式驗收分工。",
+        "workplaceBoundary": "簽認依機關、合約及事業授權，和自己能做流程圖或寫案例是兩件事。",
+        "verificationTips": "核目標雇主需何種經驗，帶可重演的草稿問新人能否直接參與驗收。",
+        "officialLinks": [
+          {
+            "label": "工程會資訊服務採購契約範本",
+            "href": "https://www.pcc.gov.tw/content/index?eid=9819&type=C"
+          },
+          {
+            "label": "臺灣就業通系統分析師樣本",
+            "href": "https://job.taiwanjobs.gov.tw/internet/index/JobDetail.aspx?EMPLOYER_ID=1081888&HIRE_ID=14745073&R2=11"
+          },
+          {
+            "label": "臺大職涯系統分析師樣本",
+            "href": "https://career.ntu.edu.tw/board/download/sn/1042#page=15"
+          }
+        ]
+      },
+      {
+        "name": "資料架構與原廠技術證明",
+        "officialScope": "中華電信資深資料工程師歷史職缺列資料湖架構設計、技術評估及資料規格。主鍵、外鍵和約束另核原廠文件，工具證明依聘用。",
+        "workplaceBoundary": "具體職缺若明列原廠資格，先對平台與到期狀態。模型核定及資料責任由組織授權。",
+        "verificationTips": "先看職缺偏關係資料庫、資料平台或治理，準備不同時間契約和待決的實體關係圖。",
+        "officialLinks": [
+          {
+            "label": "中華電信資料架構工作樣本",
+            "href": "https://www.mis.yzu.edu.tw/userdata/upload/du/112Chunghwa%20Telecom.pdf#page=3"
+          },
+          {
+            "label": "PostgreSQL 19 主鍵與外鍵",
+            "href": "https://www.postgresql.org/docs/19/ddl-constraints.html"
+          },
+          {
+            "label": "政府領域資料標準訂定流程",
+            "href": "https://schema.gov.tw/instruction.pdf#page=1"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把責任與評估放一起",
+    "interviewChecklistQuestions": [
+      {
+        "label": "系統分析",
+        "question": "業務規則有衝突，誰可延後交付並確認需求？"
+      },
+      {
+        "label": "架構分工",
+        "question": "下一個設計評審我需要出方案還是維護文件？"
+      },
+      {
+        "label": "技術入門",
+        "question": "薪資級別會因負責資料遷移或跨部門驗收改變，怎麼查證？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "桌面作品",
+    "title": "四週做續約驗收或資料關係說明",
+    "summary": "不需要連線或建資料庫。同一紙卡加一張已明示為合成的例外卡。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "從續約流程做需求備忘",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀領域資料標準流程首實體頁的範圍與資料提供對象，拿 M8 判定住戶、管理員及業務主管的資料需求。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "寫目前頁如何查經確認有效的契約、歷史頁如何查已到期契約；加一條 C12 擬起日不作實際生效日的反例。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "加 M8a 合成例「合併戶 H02 與 H03 想共用 P06；政策仍未決」，列兩個可選的業務規則及哪些人會受影響。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交異動影響、可驗案例和待決清單，同伴逐條確認沒有把 M8a 提議變成政策。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "從鍵值與基數做模型草圖",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀 PostgreSQL 19 §5.5.4、§5.5.5 的主外鍵定義，拿 M8 分畫車位及契約。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "畫 P06、C11、C12 的鍵。C11 標六月三十日到期、起日未知；C12 標七月一日擬起、實際生效未知；十時曆日留白。共享及重疊交業務主管，草圖交架構主管。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "加入 M8a「H02、H03 想共用 P06，仍待核」，畫共用與不共用的兩個處理方向，原草稿保留。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交兩圖、兩個日期查詢和四句取捨，標準由資料與業務權責分頭核；同伴按卡重查可追性。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "試試哪種設計討論更吸引你",
+    "summary": "拿工作實物對照，而不是按自己會的語言決定角色。",
+    "skillsHeading": "想練的技能",
+    "skillsOptions": [
+      {
+        "id": "audience",
+        "track": "roleA",
+        "label": "問清通知要給誰",
+        "summary": "分住戶與管理室，列展示歷史資料的目的。",
+        "interviewQuestions": [
+          "現在職位能問到真正用戶嗎？"
+        ]
+      },
+      {
+        "id": "case",
+        "track": "roleA",
+        "label": "寫變更反例",
+        "summary": "用同一車位及不同期限，讓例外也有可驗條件。",
+        "interviewQuestions": [
+          "怎麼追新需求和已簽版本？"
+        ]
+      },
+      {
+        "id": "key",
+        "track": "roleB",
+        "label": "分開物件",
+        "summary": "畫車位和契約，再說明何時要兩個鍵。",
+        "interviewQuestions": [
+          "設計評審會核鍵值選擇嗎？"
+        ]
+      },
+      {
+        "id": "lineage",
+        "track": "roleB",
+        "label": "保住舊資料",
+        "summary": "演練資料有歷史時，如何從舊版回查現在日期。",
+        "interviewQuestions": [
+          "有誰負責模型演進及資料完整性？"
+        ]
+      }
+    ],
+    "conditionsHeading": "想問的條件",
+    "conditionsOptions": [
+      {
+        "id": "debate",
+        "track": "roleA",
+        "label": "願意處理反覆需求",
+        "summary": "模型做完也可能被改政策。問進出需求的時限。",
+        "interviewQuestions": [
+          "誰有權拒絕無驗收標準的變更？"
+        ]
+      },
+      {
+        "id": "docs",
+        "track": "roleA",
+        "label": "願意寫給不同讀者",
+        "summary": "使用者跟開發看不同文件，安排時間回看。",
+        "interviewQuestions": [
+          "我會單獨承接跨部門文件嗎？"
+        ]
+      },
+      {
+        "id": "rationale",
+        "track": "roleB",
+        "label": "習慣被挑戰設計",
+        "summary": "同事可能從查詢、遷移和使用速度問不同角度。",
+        "interviewQuestions": [
+          "誰能給新手評審和設計回饋？"
+        ]
+      },
+      {
+        "id": "ownership",
+        "track": "roleB",
+        "label": "想知道能不能改動",
+        "summary": "先核能否簽設計與正式環境權限分離。",
+        "interviewQuestions": [
+          "架構、資料主管、維運各核什麼？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "職務說明的架構工作能動到邏輯模型，還是只能交表格？",
+      "是否能觀察一回業務政策和資料模型分頭簽核？"
+    ],
+    "crossTrackNote": "談混合職缺時拿同一問題做雙圖，確定主管能說明業務規則與資料約束的責任分工。",
+    "offlinePrintHint": "另存或列印可拿去解釋的一張圖，把未決標在同一頁。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜續約寫規格，或畫兩個資料物件",
+    "summary": "任選一軌。共用 M8 的設計更動卡。可讀原卡和合成資料，任職權責在題末。只寫草稿，先別展開答案。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "政府領域資料標準訂定流程",
+        "href": "https://schema.gov.tw/instruction.pdf#page=1"
+      },
+      {
+        "label": "PostgreSQL 19 主鍵與外鍵",
+        "href": "https://www.postgresql.org/docs/19/ddl-constraints.html"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "政府指引首實體頁談範圍及資料提供對象；原廠主外鍵段落分識別記錄及參照。離線只需車位、契約、期間和狀態四欄。\n\nM8 車位 P06，卡上十時，曆日未知。C11 只有六月三十日到期日，起日未提供；C12 擬於七月一日起，仍是草案且實際生效未知。業務想分查目前及歷史。\n\n合併戶共享與契約重疊未核，無人獲准啟用或改設計。業務主管核政策，架構主管核草圖。",
+    "taskA": {
+      "title": "做住戶驗收條件",
+      "instruction": "列目前與歷史的前置條件及顯示，另列合併戶待決和核定對象。"
+    },
+    "taskB": {
+      "title": "畫契約識別草圖",
+      "instruction": "畫車位、契約和相依欄，描述兩個時段，標出哪些限制仍不能簽。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：寫 M8、十時及 P06，保留曆日、C11 起日、C12 實際生效未知。",
+      "共用：寫出 C11 六月三十日到期、C12 七月一日擬起且是草案，不改狀態。",
+      "A軌：同一車位分目前及歷史兩個可驗主張，C11 到期日明確。",
+      "A軌：列共享及重疊疑問，交業務主管作政策判定。",
+      "B軌：用主鍵識別 C11、C12，車位參照皆指 P06，保留期間。",
+      "B軌：共享與重疊交業務主管，草圖交架構主管。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "M8 車位 P06，十時的曆日未知。C11 標六月三十日到期，起日未知；C12 標七月一日擬起，實際生效未知。驗收寫目前頁只列經確認有效的契約，歷史頁在確認 C11 已到期後能查到它並顯示到期日。共享與重疊交業務主管核，C12 保留草案，也不改上線狀態。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "M8 十時，曆日未知。車位主鍵 P06，契約主鍵 C11、C12 的車位外鍵都指 P06。C11 僅記六月三十日到期、起日未知；C12 記七月一日擬起，實際生效未知。共享及重疊交業務主管，架構主管核草圖。兩筆契約保留各自日期標籤，草案與原狀態不變，圖上亦保留來源卡號。"
+  },
+  "tools": {
+    "title": "你想繼續做哪種設計",
+    "summary": "先選一個能檢驗下一次決定的入口。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "先問興趣方向",
+        "description": "何倫有助分辨你喜歡資料關係、流程規則或協作活動。",
+        "purposeHint": "做題前不用是工程背景。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對工作方式",
+        "description": "想了解自己更願意參與訪談還是長時間讀資料模型，可先看工作方式。",
+        "purposeHint": "目前作答頁與完整興趣報告範例使用簡體中文。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換一組仍在猶豫的職務",
+        "description": "若對資料設計有興趣但想接維運，再用相近職務對比。",
+        "purposeHint": "保留你最在意的工作場域。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "記下設計疑問",
+        "description": "把共用車位的政策及模型問題各寫一條，當作面試行動。",
+        "purposeHint": "下次看職缺時核誰決策。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "系統分析師職業檔案",
+        "href": "/zh-TW/career/jobs/computer-systems-analysts"
+      },
+      {
+        "label": "資料庫架構師職業檔案",
+        "href": "/zh-TW/career/jobs/database-architects"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "資料庫架構是系統分析的一部分嗎？",
+      "answer": "可以重疊。雇主若把需求到資料結構都交一人，仍可從要交需求和模型各幾份、主管替誰做決定查清。模型審查與使用者驗收是能分講的兩件事。"
+    },
+    {
+      "id": "faq-2",
+      "question": "只會畫實體關係圖能進資料架構嗎？",
+      "answer": "圖是開始，還要能說設定的鍵為何能辨識兩份合約、是否會被新政策改掉，拿資料例核可追溯。較資深職缺再查大規模資料庫經驗及複雜設計審查。"
+    },
+    {
+      "id": "faq-3",
+      "question": "2026 年 AI 能自己畫模型再上線嗎？",
+      "answer": "工具可依提供欄位轉出草圖、找重複欄名或列出基本文件問題。住戶可見資料、共用政策與歷史保存依賴機構判斷，資料負責人覆核正式模型及遷移。畫得出草圖也不授權改環境。"
+    },
+    {
+      "id": "faq-4",
+      "question": "薪資怎麼比才知道職等差在哪？",
+      "answer": "先問保底月薪、固定月數與獎金哪些浮動，再核主管是按規格獨立度、設計影響面、資料遷移或年資定級及調薪。若工作只抄別人需求或把表格重畫，問能否交驗收及參與模型審查。最後用同城市、同職等、同雇用型態及工時，納入駐點、通勤和額外班比較。"
+    },
+    {
+      "id": "faq-5",
+      "question": "面試沒有真實專案可以說什麼？",
+      "answer": "拿一張現成的合成卡示範如何追時間、限定決策者，摘要一個設計選項被棄用的理由。若做過公司案，改借合成輸入呈現方法，分享材料先核權限。"
+    },
+    {
+      "id": "faq-6",
+      "question": "我做過客服系統導入，怎麼確認轉向？",
+      "answer": "若喜歡跟業務定流程、試畫面和解釋例外，可以先找系統分析。若想將合約、車位與住戶的資料關係講明白，先練模型並找有設計評審的職缺。兩條路都需要會追出處。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "臺灣職類全體與銀行業原表",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部完整報告表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=31"
+        },
+        {
+          "label": "勞動部表 13 銀行業欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=124"
+        }
+      ]
+    },
+    {
+      "id": "job",
+      "title": "雇主樣本及權責",
+      "links": [
+        {
+          "label": "臺灣就業通系統分析師樣本",
+          "href": "https://job.taiwanjobs.gov.tw/internet/index/JobDetail.aspx?EMPLOYER_ID=1081888&HIRE_ID=14745073&R2=11"
+        },
+        {
+          "label": "臺大職涯系統分析師樣本",
+          "href": "https://career.ntu.edu.tw/board/download/sn/1042#page=15"
+        },
+        {
+          "label": "中華電信資料架構工作樣本",
+          "href": "https://www.mis.yzu.edu.tw/userdata/upload/du/112Chunghwa%20Telecom.pdf#page=3"
+        },
+        {
+          "label": "工程會資訊服務採購契約範本",
+          "href": "https://www.pcc.gov.tw/content/index?eid=9819&type=C"
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "title": "公開資料界線與資料庫約束",
+      "links": [
+        {
+          "label": "政府領域資料標準訂定流程",
+          "href": "https://schema.gov.tw/instruction.pdf#page=1"
+        },
+        {
+          "label": "政府 AI-Ready 指引資料品質處理",
+          "href": "https://data.gov.tw/about/doc?chapter=65&doc=12"
+        },
+        {
+          "label": "PostgreSQL 19 主鍵與外鍵",
+          "href": "https://www.postgresql.org/docs/19/ddl-constraints.html"
+        },
+        {
+          "label": "教育部大專校院就業職能平台",
+          "href": "https://ucan.moe.edu.tw/search/search_1_4.aspx?f1=ITC&f2=75"
+        }
+      ]
+    }
+  ]
+}

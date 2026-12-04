@@ -1,0 +1,592 @@
+{
+  "pairId": "computer-systems-analysts-vs-database-administrators",
+  "locale": "zh-TW",
+  "title": "系統分析師 vs 資料庫管理師：查不到單號，備份證明能不能算驗收",
+  "description": "從客服查單的驗收紀錄看臺灣系統分析師和資料庫管理師，各查哪項證據、維運如何交接、薪資如何比。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "客服輸入同一筆單號，驗收卡說已處理，畫面卻查不到。維運另有一份備份清冊，P1 只列在清冊，沒有見到它的讀回紀錄。系統分析師把預期的顯示、已看到的畫面和退回條件寫進驗收。資料庫管理師追最新可證明的復原點，將備份存在和已讀回分開寫。想替使用者把結果說清楚，先看系統分析；喜歡查時間、維護條件及還原證據，先看資料庫管理。",
+    "roleA": {
+      "badgeTitle": "系統分析師",
+      "riasecLabel": "何倫 ICR",
+      "aliases": "系統分析師、應用系統分析師、SA，也有偏客製導入而非內部維運的職缺。",
+      "keywords": "驗收條件、查單、服務流程、測試案例"
+    },
+    "roleB": {
+      "badgeTitle": "資料庫管理師",
+      "riasecLabel": "何倫 CIE",
+      "aliases": "資料庫管理師、DBA、資料庫維運工程師。職缺可兼見資料庫設計，依實際工作核。",
+      "keywords": "備份、讀回驗收、工單、復原點"
+    },
+    "interviewBoundaryTitle": "問這一張驗收紀錄如何分工",
+    "interviewBoundaryQuestions": [
+      "誰把客服期待寫成 UAT 案例，誰可改驗收判準？",
+      "備份清冊與讀回紀錄分開維護嗎，維運主管如何覆核？"
+    ],
+    "riasecBoundaryNote": "何倫分數描述你偏好的活動類型。若你喜歡定位問題又想有清楚規範，可從自己偏好先核使用情境或先核維運狀態分流。"
+  },
+  "topology": {
+    "title": "客服畫面與資料庫各自交什麼",
+    "summary": "共同標同一張查單驗收紀錄和時間；功能狀態及備份證據保留兩條線，讓交接人可以各查原件。",
+    "ariaLabel": "左邊核客服情境，右邊核讀回",
+    "leftZoneTitle": "系統分析師負責使用結果",
+    "leftSteps": [
+      {
+        "title": "固定一筆驗收資料",
+        "detail": "確認單號資料來自測試卡，說明預期要顯示處理進度或下一步消息。"
+      },
+      {
+        "title": "記下預期和觀察",
+        "detail": "把原卡預期及畫面文字逐字保存；若看不到結果，寫明返回業務窗口的條件。"
+      },
+      {
+        "title": "送業務重驗",
+        "detail": "把畫面、時間及版本交付，不先定義資料庫故障；由使用單位確認補測範圍。"
+      }
+    ],
+    "centerZoneTitle": "同一張客服查單驗收紀錄",
+    "upperBridge": {
+      "title": "以查單異常交接",
+      "line1": "把可重現的紙面紀錄附上服務動作、時間及單號。",
+      "line2": "只描述已看到的情況，留資料原因未知。"
+    },
+    "lowerBridge": {
+      "title": "以復原證據回覆",
+      "line1": "備份時間和最後讀回時間分開附；進度可讀，是否合格另核。",
+      "line2": "查單仍要由使用者驗收，依據各有不同。"
+    },
+    "rightZoneTitle": "資料庫管理師負責可恢復性",
+    "rightSteps": [
+      {
+        "title": "對齊原件時間",
+        "detail": "從備份清冊找出可識別的版本及標記，再對讀回紀錄同一物件。"
+      },
+      {
+        "title": "說明證據缺口",
+        "detail": "備份存在只說明當時留了一份。最近有讀回的紀錄可能是另一份，需要清楚標識。"
+      },
+      {
+        "title": "送維運主管覆核",
+        "detail": "交復原點、可用或未知欄、要補的驗收證據。實際核准人依服務組織分工。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "選白天的流程協調，或扛運作的時間窗",
+    "summary": "預設先看五列。其餘三列比較工時變數、轉職練法和進階責任。",
+    "roleAColumn": "系統分析師",
+    "roleBColumn": "資料庫管理師",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "主交付",
+        "roleA": "需求流程與 UAT 結果。場景可能是員工查單、前台客服或使用者自助。",
+        "roleB": "資料庫維護紀錄、備份與讀回證據、例行監控及運作狀態，供維運交接。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "雇主與時點",
+        "roleA": "企業資訊部、系統整合商或軟體產品部門。換流程、客戶承接或系統改版常是核對時點。",
+        "roleB": "資訊服務、企業維運、託管服務或受監管組織。接手維運前、例行保養及變更後核資料狀態。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一線工具",
+        "roleA": "需求追蹤、UAT 案例、工單、流程圖、原型與書面決策。",
+        "roleB": "資料庫管理工具、備份清冊、復原點、讀回結果、容量與服務監看。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "大量坐班及會議。不同部門對完成有不同解讀，要反覆提問和追確認。",
+        "roleB": "長時間螢幕與細節工作，維護時段可能超過一般工時；先問夜間通知、輪值與備援人力。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "責任怎麼劃",
+        "roleA": "工作可包含借測試環境重排驗收案例，業務負責人簽功能是否可接受。",
+        "roleB": "維運人員交可復原性和讀回證據，系統變更與服務驗收按授權簽核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "選工時要看",
+        "roleA": "前置訪談是否有出差或客戶駐點，驗收逾期時是否會支援晚班，有沒有補償。",
+        "roleB": "問值班是否只是接通知，或要在時間內正式接手；有無交班與升級窗口。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "入門作品分水嶺",
+        "roleA": "把採訪和想像務必分開；以簡單查單故事做一頁需求追蹤和預期結果。",
+        "roleB": "看得懂備份與讀回的時間窗，整理一頁資料庫維護原件清單及 RPO、RTO 待核欄。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "進階發展",
+        "roleA": "擴到流程規劃與跨團隊需求，能把改動相依、驗收風險與範圍成本講清楚。",
+        "roleB": "去做資料可靠性或大型維運時，業務連續與讀回品質責任會變；問誰批准資源與中斷。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "V7 查單紀錄的兩個驗收狀態",
+    "summary": "同一張合成查單驗收紀錄有使用者側和維運側附件。截止十四時，兩邊保留原狀態交主管。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "K10 原卡預期顯示已處理，頁面顯示查無資料。備份清冊有十三時十分 P1，離線讀回有十二時四十分 P0。",
+    "triggerCaveat": "兩份紀錄只能說明當時所見；約定 RPO 與 RTO 未附。兩軌只獲准讀自己的例證並核對共同封面。",
+    "rows": [
+      {
+        "stage": "功能差異",
+        "roleLabel": "系統分析師",
+        "tone": "roleA",
+        "verifiedFacts": "K10 已處理是原卡預期，畫面卻是查無資料，原字句可追。",
+        "openGaps": "不知是否有其他查單受影響、資料庫是否有關。",
+        "actionAndApproval": "把差異、出現時間及預期送業務主管，排重新驗收。"
+      },
+      {
+        "stage": "備份核對",
+        "roleLabel": "資料庫管理師",
+        "tone": "roleB",
+        "verifiedFacts": "P1 較新且留在清冊，P0 有已讀回紀錄。",
+        "openGaps": "P1 未有讀回證據，約定的可接受遺失範圍與時間未附。",
+        "actionAndApproval": "不要把清冊當驗收。列 P0 與 P1 的差和缺件，交維運主管。"
+      },
+      {
+        "stage": "交主管",
+        "roleLabel": "業務及維運",
+        "tone": "roleB",
+        "verifiedFacts": "功能與復原各有紙面原證。",
+        "openGaps": "兩項批准及對方證據目前皆不足。",
+        "actionAndApproval": "兩邊各票由負責人核，其他人只取得獲准摘要。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "什麼資訊才能支持下次核可",
+    "recoveryAcceptanceCriteria": "查單需要相同編號對預期畫面，維運需能對到同一備份物件的讀回紀錄並有 RPO／RTO 依據。",
+    "defenseLayerNote": "復原點目標是可接受的資料遺失範圍，復原時間目標是可接受的恢復時間。題卡缺了兩個數字，無法判合格。"
+  },
+  "payAndCerts": {
+    "title": "固定薪和維運條件分開談",
+    "summary": "本土樣本可看任務內容。薪資統計用同期間的行業欄，只反映一批受僱人。",
+    "salaryHeading": "全體與軟體諮詢行業的同一職組",
+    "salaryBody": "勞動部 114 年調查表 3 的工業及服務業全體資訊及通訊專業人員，114 年 7 月平均經常性薪資新臺幣 75,442 元、113 年全年平均薪資所得 121.3 萬元。表 12 電腦程式設計、諮詢及相關服務業同組 75,138 元、112.0 萬元，同調查期間及同單位。月欄取 114 年 7 月底在職者，年欄 113 年全年均在職，兩者皆限全時受僱；各級政府機關、小學以上公私立學校、兼職與自營排除。政府資訊室、校內維運及自接案要另找來源。兩職名都沒有各自數字，寬表只供市場參照。\n\n系統分析的計薪可以包含固定薪、駐點津貼、交付獎金及另計的加班。資料庫維運除了固定月薪，要查輪班、回應或實際到場是否分開給付。有沒有人一起輪值，也會影響你付出的時間。問員工手冊和書面聘用條件是否把津貼當保證所得。\n\n若一方要晚間待命，先用同城同雇用方式的保證所得與平日工時對照，再加入實際維護次數、工時折算與回應義務。另一方若有客戶驗收或駐點，加入通勤、出差與補休，另列非保證獎金條件。",
+    "certs": [
+      {
+        "name": "系統分析和政府案驗收",
+        "officialScope": "臺灣系統分析雇主按需求、測試、驗收與合約協調列職務。",
+        "workplaceBoundary": "按政府資訊服務契約範本及採購權責做個別驗收，署名人需依單位授權。",
+        "verificationTips": "履歷可用一張能重放的驗收紀錄呈現溝通與技術承接，先核雇主規定。",
+        "officialLinks": [
+          {
+            "label": "臺灣就業通系統分析師樣本",
+            "href": "https://job.taiwanjobs.gov.tw/internet/index/JobDetail.aspx?EMPLOYER_ID=1081888&HIRE_ID=14745073&R2=11"
+          },
+          {
+            "label": "工程會資訊服務採購契約範本",
+            "href": "https://www.pcc.gov.tw/content/index?eid=9819&type=C"
+          },
+          {
+            "label": "政府採購法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0030057"
+          }
+        ]
+      },
+      {
+        "name": "資料庫維運及原廠技能",
+        "officialScope": "備份及還原支持維運能力區分，原廠技術能力不等同臺灣職業執照。",
+        "workplaceBoundary": "受託維運如遇客戶合約指定能力證明，查條款及適用平台。存取核發仍照雇主。",
+        "verificationTips": "若職缺寫資料庫證照優先，先核平台、對應版本及服務責任，面試以維護證據說明能力。",
+        "officialLinks": [
+          {
+            "label": "臺大職涯資料庫管理師樣本",
+            "href": "https://career.ntu.edu.tw/board/download/sn/1042#page=9"
+          },
+          {
+            "label": "PostgreSQL 19 備份與還原",
+            "href": "https://www.postgresql.org/docs/19/backup.html"
+          },
+          {
+            "label": "資安署 115 年稽核成果",
+            "href": "https://moda.gov.tw/ACS/press/news/press/21692"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "問清楚輪值與驗收",
+    "interviewChecklistQuestions": [
+      {
+        "label": "待遇認列",
+        "question": "職級是看獨立主持驗收、能處理換班交接，還是以年資為主？"
+      },
+      {
+        "label": "備援安排",
+        "question": "一線收件、接手與正式復原批准由誰負責，交班有沒有對應訓練？"
+      },
+      {
+        "label": "工時可比",
+        "question": "維護約在哪時段，能否查實際工時、額外補助或補休規則？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "桌面作品",
+    "title": "一張記錄練驗收與復原證據",
+    "summary": "只用 V7 原始紙卡和本頁新增的對照夾具。流程靠同伴讀紙即可重做。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "交兩版查單驗收",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀工程會資訊服務採購契約範本實體第 32 頁，找驗收與作成驗收紀錄的文字。拿 V7 寫預期／畫面／審核。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "照 V7 抄 K10 預期「已處理」與實際「查無資料」，標示兩者不符，原因未知，留下業務主管的復驗欄。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "把「十五時同一 K10 顯示已處理，只有一筆」作新增合成記錄，比較第一次差異和第二次可驗範圍。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交保留兩個時點的驗收兩頁，請同伴指出哪筆可以復驗，哪一步仍要業務簽認。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "寫備份與讀回證據摘要",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀 PostgreSQL 19 第 25 章開頭，紙面抄 V7 的 P1 清冊和 P0 讀回分欄。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "列 P0 十二時四十分有離線讀回、P1 十三時十分僅在備份清冊且待補讀回證據。把 RPO／RTO 缺口一併交維運主管。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "加紙面紀錄「十五時十分 P1 讀回驗證有結果，備份物件仍為 P1，未給合格目標」，比較兩時點能主張什麼。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交兩版覆核清單和一頁責任說明，請讀者說出哪個時間是備份、哪個是讀回、還差哪份授權。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "先看你願意長期對哪一份紀錄",
+    "summary": "選技能與環境各自列印。不同方向可都選，下一步拿兩項能核實的工作問雇主。",
+    "skillsHeading": "技能選擇",
+    "skillsOptions": [
+      {
+        "id": "story",
+        "track": "roleA",
+        "label": "把客服畫面寫清楚",
+        "summary": "選一筆測試客服單，講清楚需顯示的訊息與例外。",
+        "interviewQuestions": [
+          "新人能訪談第一線客服嗎？"
+        ]
+      },
+      {
+        "id": "scope",
+        "track": "roleA",
+        "label": "願意追確認",
+        "summary": "找到誰收問題、誰作為複測及誰簽最終結果。",
+        "interviewQuestions": [
+          "功能與資料驗收如何拆？"
+        ]
+      },
+      {
+        "id": "snap",
+        "track": "roleB",
+        "label": "核對備份物件",
+        "summary": "從標籤、時間、用途回找到要驗的版本。",
+        "interviewQuestions": [
+          "備份清冊與讀回紀錄如何對上？"
+        ]
+      },
+      {
+        "id": "evidence",
+        "track": "roleB",
+        "label": "抓出尚缺的證據",
+        "summary": "區分有紀錄和達到約定標準，寫交班人一看就會問的問題。",
+        "interviewQuestions": [
+          "RPO 與 RTO 從合約或哪一份服務承諾來？"
+        ]
+      }
+    ],
+    "conditionsHeading": "工作環境",
+    "conditionsOptions": [
+      {
+        "id": "desk",
+        "track": "roleA",
+        "label": "可以久坐讀規格",
+        "summary": "核原始一筆要耐心，願意在會議後反確認責任。",
+        "interviewQuestions": [
+          "整週訪談、測試、文件各分多少時間？"
+        ]
+      },
+      {
+        "id": "field",
+        "track": "roleA",
+        "label": "接受到客戶端",
+        "summary": "若要駐點或陪驗角色，工時和移動要一併算。",
+        "interviewQuestions": [
+          "驗收會跨幾個現場？"
+        ]
+      },
+      {
+        "id": "standby",
+        "track": "roleB",
+        "label": "願意接維護時間",
+        "summary": "問一週班段與緊急交接人，不先假定每天夜班。",
+        "interviewQuestions": [
+          "值班界線及輪班頻率為何？"
+        ]
+      },
+      {
+        "id": "notes",
+        "track": "roleB",
+        "label": "樂於寫維護交班",
+        "summary": "問既有記錄格式、誰能核讀回及覆核。",
+        "interviewQuestions": [
+          "新人可看匿名化的維運範例嗎？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "兩個工作是否接同一個異常票，權限和回報路徑在哪分開？",
+      "工作手冊中哪一頁規定復驗、代班與核可？"
+    ],
+    "crossTrackNote": "有混合職缺時，把兩個牌子的驗收例向主管核對，確認沒有要求支援但未給授權的灰區。",
+    "offlinePrintHint": "在紙上記可接受的週末頻率及想練的一份證據，作下次面試備忘。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜核查單畫面，或核備份時間",
+    "summary": "任選一軌。同一張合成 V7 查單驗收紀錄。各閱自己的附件及共同封面，先交一段驗收草稿。不得把別軌的猜測當證據或變更紙面狀態。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "工程會資訊服務採購契約範本驗收段",
+        "href": "https://www.pcc.gov.tw/downloadFile?fpath=YXJ0aWNsZS8xNzM1MjY2NjQ0NDg1LnBkZg%3D%3D&sname=%E8%B3%87%E8%A8%8A%E6%9C%8D%E5%8B%99%E6%8E%A1%E8%B3%BC%E5%A5%91%E7%B4%84%E7%AF%84%E6%9C%AC%281131226%29.pdf#page=32"
+      },
+      {
+        "label": "PostgreSQL 19 備份與還原",
+        "href": "https://www.postgresql.org/docs/19/backup.html"
+      },
+      {
+        "label": "資安署 115 年稽核成果",
+        "href": "https://moda.gov.tw/ACS/press/news/press/21692"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "採購範本可查驗收範圍，原廠章有備份與還原。離線卡提供單號、預期、畫面、備份及讀回各欄。\n\n十四時客服卡 K10 預期已處理，頁面顯示查無資料。維運附件記十三時十分備份 P1，十二時四十分 P0 有離線讀回紀錄。\n\n未附 RPO／RTO 或原因。業務主管核功能，維運主管核讀回。都未批准更動；不做連線、變更或補值。",
+    "taskA": {
+      "title": "寫功能驗收差異",
+      "instruction": "把卡片預期與觀察逐字註明，說明差異需誰復驗，查單原因保持未知。"
+    },
+    "taskB": {
+      "title": "寫維護交班",
+      "instruction": "寫出新備份和已讀回的物件與時間，標是否達目標可判定，請主管核缺的資料。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：寫 V7 與十四時，標自己使用的來源附件。",
+      "共用：保持待核，不改狀態或推定異常原因。",
+      "A軌：列 K10 已處理與查無資料的差，交業務主管。",
+      "A軌：指出誰復驗、要重查同單號與預期。",
+      "B軌：P1 十三時十分僅在清冊；P0 十二時四十分有讀回紀錄。",
+      "B軌：RPO／RTO 未給，交維運主管，不能判定復原已合格。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "V7 截至十四時，我只看客服驗收附件。測試單 K10 原卡應顯示已處理，但畫面是查無資料，這筆功能結果留待復驗，原因未知。附預期與實際文字，交業務主管安排使用單位用同單號核預期和畫面。沒有主管確認前不改查單紀錄，不寫是資料庫出了問題。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "V7 十四時以維運附件結算。十三時十分的 P1 只有備份清冊，十二時四十分 P0 才有離線讀回紀錄。P1 能不能讀回仍未知，題面未給兩個復原目標，因此不能填合格，也不推查單原因。交維運主管確認 P1 的證據、約定 RPO 與 RTO 及後續覆核，保留原狀態。"
+  },
+  "tools": {
+    "title": "把試做卡轉成職缺選擇",
+    "summary": "先選你下一步真的想判斷的事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "定位工作活動",
+        "description": "何倫可以先看你對調查、整理及協作的興趣。",
+        "purposeHint": "沒有先選職種也能用。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "比一比工作方式",
+        "description": "把跨部門對規格、夜間維護及值班界線放進自己的選擇。",
+        "purposeHint": "目前作答頁與完整興趣報告範例使用簡體中文。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "試另一對",
+        "description": "若你喜歡資料模型但不想接維運值守，找相近職位比較。",
+        "purposeHint": "帶著工時條件對照。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "留書面問題",
+        "description": "記一個畫面驗收或讀回需要主管核的例子，再寫薪資條件。",
+        "purposeHint": "面試時拿來確認分工。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "系統分析師職業檔案",
+        "href": "/zh-TW/career/jobs/computer-systems-analysts"
+      },
+      {
+        "label": "資料庫管理師職業檔案",
+        "href": "/zh-TW/career/jobs/database-administrators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "使用者說找不到單據，先找哪個人？",
+      "answer": "已知該單先找驗收或客服窗口，確認編號、預期結果與出現時點。只有在已獲准核對資料環境的情況下才由維運接手，功能與資料各記原件。"
+    },
+    {
+      "id": "faq-2",
+      "question": "DBA 一定要輪夜班嗎？",
+      "answer": "看服務合約、值班表和恢復承諾，不靠職稱判斷。企業有備援團隊、雲端託管或一般上班時段等不同安排。請舉最近一次輪值，核發生時的同事與補償。"
+    },
+    {
+      "id": "faq-3",
+      "question": "2026 年自動化會讓功能驗收或讀回不用人看嗎？",
+      "answer": "排程可記備份時間，工具可對比兩份驗收文本或整理讀回摘要。人仍須核同一版本、業務風險及復原目標，授權者才簽結果。向工具提供資料也要先核保密與權限。"
+    },
+    {
+      "id": "faq-4",
+      "question": "談薪最容易忽略哪一部分？",
+      "answer": "拆固定月薪、保底月數及固定津貼，再另列非保證獎金。查定級及下次調薪是否承認獨立定位功能差異、能覆核讀回及交班。問新人是不是只分票或盯監看畫面，能否產出驗收。把兩份同城市、同職等、同雇用條件和工時的保證待遇折年，再算通勤和待命。"
+    },
+    {
+      "id": "faq-5",
+      "question": "有寫過 SQL，能試 DBA 工作嗎？",
+      "answer": "可以從資料結構、備份時間、維護證據的紙面讀法開始；雇主如要求真實維護經驗，要核可教練和權限分工。單會查詢不代表曾負責復原接受標準。"
+    },
+    {
+      "id": "faq-6",
+      "question": "兩項責任同一人做時會怎樣？",
+      "answer": "有可能同時參與功能和維運，但交付欄應分開。把功能核准、備份覆核、服務恢復，以及誰可改動寫到同一張表，免得同一份證據被當兩個簽核。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "臺灣全體和電腦程式設計諮詢，勞動部表 3、12",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部完整報告表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=31"
+        },
+        {
+          "label": "勞動部完整報告表 12",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=122"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "本地用人與公開契約",
+      "links": [
+        {
+          "label": "臺灣就業通系統分析師樣本",
+          "href": "https://job.taiwanjobs.gov.tw/internet/index/JobDetail.aspx?EMPLOYER_ID=1081888&HIRE_ID=14745073&R2=11"
+        },
+        {
+          "label": "臺大職涯系統分析師樣本",
+          "href": "https://career.ntu.edu.tw/board/download/sn/1042#page=15"
+        },
+        {
+          "label": "臺大職涯資料庫管理師樣本",
+          "href": "https://career.ntu.edu.tw/board/download/sn/1042#page=9"
+        },
+        {
+          "label": "工程會資訊服務採購契約範本",
+          "href": "https://www.pcc.gov.tw/content/index?eid=9819&type=C"
+        },
+        {
+          "label": "政府採購法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0030057"
+        }
+      ]
+    },
+    {
+      "id": "technical",
+      "title": "讀回證據與維運原件",
+      "links": [
+        {
+          "label": "PostgreSQL 19 備份與還原",
+          "href": "https://www.postgresql.org/docs/19/backup.html"
+        },
+        {
+          "label": "資安署 115 年稽核成果",
+          "href": "https://moda.gov.tw/ACS/press/news/press/21692"
+        },
+        {
+          "label": "證交所營運持續管理條文",
+          "href": "https://twse-regulation.twse.com.tw/TW/law/DOC01.aspx?FLCODE=FL099445&FLNO=7"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,676 @@
+{
+  "pairId": "craft-artists-vs-set-and-exhibit-designers",
+  "locale": "en",
+  "title": "Craft Artist vs. Set and Exhibit Designer: Make the Piece or Plan the Space?",
+  "shortTitle": "Craft Artist vs. Set and Exhibit Designer",
+  "description": "Compare studio production with museum exhibits and stage sets. See the work, education and pay differences, then test both roles on a gallery layout.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "You made a ceramic piece that looks right on the workbench. In the gallery, the same piece needs a stable pedestal and enough room for visitors to pass. The craft artist makes and checks the object. The set and exhibit designer works out where the object, fixture, graphics and people will go, then gives the build team a plan they can use. Pick craft if you want material decisions to leave a visible trace in a batch of finished work. Pick design if you want to turn a brief into a space that staff can build, visitors can navigate or performers can move through. Shared taste can get you into either interview. The portfolio tells an employer which result you can deliver. A record of changing the finish to get consistent pieces shows something different from a plan that moves an object without losing its sightline.",
+    "roleA": {
+      "badgeTitle": "Craft artist",
+      "riasecLabel": "Holland ARE",
+      "aliases": "Studio potter, ceramic artist",
+      "keywords": "Finish swatches, batch sheets and handling notes"
+    },
+    "roleB": {
+      "badgeTitle": "Set and exhibit designer",
+      "riasecLabel": "Holland AER",
+      "aliases": "Exhibit designer, scenic designer",
+      "keywords": "Scale drawings, fixture schedules and revision logs"
+    },
+    "interviewBoundaryTitle": "Ask who accepts the work",
+    "interviewBoundaryQuestions": [
+      "When a set of pieces comes back from inspection, who compares them with the approved sample and who accepts a substitution?",
+      "When a site measurement changes, who issues the next scale drawing and who releases it to the shop?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe activity interests. Hiring and project approval depend on evidence of skill, project requirements and authority assigned by the organization."
+  },
+  "topology": {
+    "title": "From the workbench to the gallery floor",
+    "summary": "One team communicates what the object needs. The other team makes those needs legible in a room or on a stage. In an art fair the maker may do both jobs with a simple plan. In an institution the design record also gives the shop and venue a way to catch changes before they become rework.",
+    "ariaLabel": "Three steps for making a batch and three steps for designing its display, joined by handling and revision handoffs",
+    "leftZoneTitle": "Studio production",
+    "centerZoneTitle": "Object and location",
+    "rightZoneTitle": "Exhibit or set delivery",
+    "upperBridge": {
+      "title": "Artist to designer",
+      "line1": "Finished footprint and display orientation",
+      "line2": "Sample, finish limits and handling note"
+    },
+    "lowerBridge": {
+      "title": "Designer to artist",
+      "line1": "Pedestal footprint and intended viewpoint",
+      "line2": "A revision and a question about object constraints"
+    },
+    "leftSteps": [
+      {
+        "title": "Set the sample",
+        "detail": "Confirm size, surface, color range and delivery count with the person accepting the order. A signed-off sample or reference photo lets later discussion name a specific difference."
+      },
+      {
+        "title": "Make and check",
+        "detail": "Use the same batch sheet to track production and check finished pieces against the agreed criteria. Record exceptions by piece so a buyer can accept or decline a proposed substitution."
+      },
+      {
+        "title": "Prepare the handoff",
+        "detail": "Share the base footprint, intended orientation and contact-sensitive surfaces. Include a packing sequence if unpacking out of order could obscure which face is meant to show."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Read the brief",
+        "detail": "Keep the viewing goal, the plan of the room or stage and the site restrictions on the same page. Find the people who have current measurements and shop capacity."
+      },
+      {
+        "title": "Draw the build",
+        "detail": "Develop the scale drawing and fixture details, then coordinate the shop drawing with the people responsible for making it. Indicate what changed from the last issue."
+      },
+      {
+        "title": "Review and release",
+        "detail": "Present a revision for review against the brief, visitor route or blocking, and fabrication limits. The person named by the project releases the drawing. The assigned shop or installer carries it out."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What you make, measure and hand over",
+    "summary": "These examples compare object production and spatial design in three settings: a commissioned studio batch, a public exhibit and a stage production. A small project can assign both jobs to one person. Check whether the posting gives the same person both deliverables and who reviews each one.",
+    "roleAColumn": "Craft artist",
+    "roleBColumn": "Set and exhibit designer",
+    "expandButtonLabel": "Show 3 more rows: training and entry, approval authority, and project cycles",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "dimension": "Finished work",
+        "roleA": "A finished object or accepted series with a sample record, a quantity count and handling instructions. A gallery purchase and a commissioned batch may accept the same material range or ask for different tolerances.",
+        "roleB": "A plan, elevations and fixture details that carry an idea into fabrication and installation. A model can make a good proposal. A build package still needs dimensions, material decisions and a version someone can act on.",
+        "id": "output",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "Where the work goes",
+        "roleA": "An independent studio may sell through a gallery, take commissions or work with a retailer. A studio employee may produce pieces designed or priced by someone else. Find out whether the offer covers making, selling, packing or all three.",
+        "roleB": "Museum and visitor-center work gives objects an audience. Theatre and production work ties the design to blocking, scene changes and technical rehearsals. A public exhibition plan and a scenic work sample can use the same drawing skills in different ways.",
+        "id": "settings",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "Tools and materials",
+        "roleA": "Clay, wood, fiber, metal or other materials set the sequence. Depending on the medium, work may involve a hand tool, a jig, a measuring gauge or a finish swatch. A batch sheet makes it possible to compare successive pieces without relying on a photograph alone.",
+        "roleB": "A scale rule, tape measure, sketch model, CAD dimension tools and a drawing revision log help translate the brief to the shop. The printed scale or marked dimension must survive a handoff to someone who was absent from the original meeting.",
+        "id": "tools",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "Quality criteria",
+        "roleA": "Check whether the feet sit as specified, where a handle should point, and whether the finish fits the approved range. Review the exact sample or written criteria. Handmade variation can be part of the order and still have limits.",
+        "roleB": "Check the object and pedestal footprints, label angle, visitor route and, for a show, sightlines and movement. Log the constraint that failed and how the revision resolves it. Keep a separate question list for constraints the drawing cannot settle.",
+        "id": "quality",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "Work environment and costs",
+        "roleA": "Time at a bench can mean repetitive motions, material cleanup, standing, handling stock and replacing rejected work before a delivery. An independent maker also spends time on photos, invoices and packing that a customer never sees. Budget both effort and payment timing.",
+        "roleB": "Design work alternates between screen and site. An install date can concentrate revisions, fabrication questions and venue coordination into the same few days. California's state exhibit coordinator bulletin lists irregular hours and travel. Ask the employer which load-ins are part of the actual job.",
+        "id": "costs",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "Training and entry",
+        "roleA": "For a maker's portfolio, show a specification, a sequence in the medium and enough finished pieces to reveal variation. If paid studio assistance is available, compare the time with access to structured technique training, feedback and equipment.",
+        "roleB": "The BLS handbook gives a bachelor's degree as the typical entry education for set and exhibit designers. A portfolio should show measured dimensions, rejected options and a revision. California's state specification gives a qualifying experience route and an education substitution within one route.",
+        "id": "training",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "Approval and authority",
+        "roleA": "The maker can inspect pieces and report which match the sample. The written commission or work agreement identifies who accepts replacements and whether the artist has authority to change materials or shipping arrangements.",
+        "roleB": "A designer can prepare and submit a changed plan. The approving venue or production lead and the authorized shop are separate roles in the gallery example. Building or accessibility decisions may need additional reviewers depending on the venue and change.",
+        "id": "authority",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "Project cycles and employers",
+        "roleA": "A commission can tie revenue to a deposit, completion or delivery. Employee work may assign a predictable schedule even when projects vary. Look for the window when a return, remake or late delivery shifts the maker's calendar.",
+        "roleB": "A museum project can pass through a concept, schematic design and detailed development before fabrication. A stage run has rehearsal and strike milestones of its own. A contract with several venues can put more revision cycles between the first sketch and final check.",
+        "id": "cycles",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The finished pieces fit. The pedestal doesn't.",
+    "summary": "An independent artist delivers a batch for a small touring gallery. The designer had planned for a wider gallery and receives a corrected site dimension after the production sketch goes out. The question for the artist is whether the requested display orientation is safe for the pieces. The question for the designer is which revision leaves the route clear without losing the object from view.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "The gallery measures the narrow end of the first room and notices that the pedestal drawn in the first plan extends into the route. The artist's accepted sample also shows that the handle should point toward the label side. Moving either item changes what needs checking.",
+    "triggerCaveat": "The approval and release roles named here belong to this simulated project. Venue design review still uses its own requirements and measured conditions.",
+    "recoveryAcceptanceTitle": "What clears the display for installation",
+    "recoveryAcceptanceCriteria": "A corrected marked-up plan shows one pedestal position with actual measured clearance and label location. The artist's orientation and contact notes remain attached. The venue lead confirms the constraints and releases the sheet with a revision date, then the authorized installer verifies the as-built location before public opening.",
+    "defenseLayerNote": "Hold the changed location until those checks close. Previous acceptance of a finished piece resolves the studio delivery question. The gallery's site remeasurement and drawing approval resolve the installation question.",
+    "rows": [
+      {
+        "stage": "Sample check",
+        "roleLabel": "Craft artist",
+        "tone": "roleA",
+        "verifiedFacts": "The signed sample lists display orientation. Produced pieces have been matched to that record.",
+        "openGaps": "The team needs the finished base footprint and a note about which surface should stay clear of a mount.",
+        "actionAndApproval": "The artist supplies the note and marks any piece that needs a different fixture. The gallery buyer approves a substitution through the purchase agreement."
+      },
+      {
+        "stage": "Route check",
+        "roleLabel": "Exhibit designer",
+        "tone": "roleB",
+        "verifiedFacts": "A site dimension now differs from the drawing, and the existing pedestal crosses the route shown in the brief.",
+        "openGaps": "A new position has to preserve route width, viewing angle and staff access to the case.",
+        "actionAndApproval": "The designer marks the superseded sheet and prepares a new location. The venue lead verifies access and signs the revision. The assigned shop or installer carries out the approved revision."
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "U.S. pay and entry paths",
+    "summary": "Compare national employee wages for the two job groups first. Then compare how a shop, a freelance project and a museum employment offer actually convert paid time and project costs into income.",
+    "salaryHeading": "May 2025 employee wages and project income",
+    "salaryBody": "The upper quarter of employee craft-artist wages starts at $58,240, above the exhibit-design 25th percentile of $52,830. Exhibit design still has a higher median in the national data. In May 2025 OEWS, annual U.S. percentiles (10th, 25th, 50th, 75th, 90th) were $25,960, $35,020, $46,080, $58,240 and $71,990 for Craft Artists, SOC 27-1012. Set and Exhibit Designers, SOC 27-1027, were $41,750, $52,830, $75,240, $104,030 and $135,410. These are two detailed occupations in the same period, geography and unit. The median difference is $29,160 in that survey. It describes distributions of wage and salary employees, whose straight-time gross pay can include some incentives and excludes overtime premiums, employer benefits and self-employment income. Compare paths over five years: net design-degree tuition, financing and studio time displaced by classes versus whether an alternative studio or paid training route actually offers wages, reliable hours and portfolio access. A paid placement and a scheduled degree can cross over at different points when tuition aid, travel and materials change.\n\nCalifornia's May 2025 annual employee medians were $100,540 and $105,030 in occupation order. Oregon reports $51,060 and $62,770. New York lists $49,020 for craft artists and has no published comparable set and exhibit designer figure in the same table view. Its public class specification instead describes assigned exhibit duties. A studio job can pay hourly or on a salary. Selling your own work adds product revenue, commissions, wholesale terms or project fees, each with production and selling costs attached. For exhibit design, separate employee pay from a freelance design fee. A project fee may carry meetings, site visits and specified revision rounds. Travel, fabrication oversight or late revisions may be inside the scope or separately priced in writing. A larger gross project number can cover more work and hours than a smaller number.\n\nFor two comparable offers, use one city, level and time basis. Put guaranteed cash, expected paid hours, project or retail variable income, travel, materials allowance, tool costs, paid leave and benefit contributions on separate lines. For a contract, identify who pays for materials and revisions before computing a realized fee per hour, and keep any reserve for unpaid intervals separate from monthly guaranteed income. For a state position, check appointment range and progression on the published class specification or posting. Compare the result with the next-best plausible offer or training path.",
+    "interviewChecklistTitle": "Questions that expose the scope",
+    "certs": [
+      {
+        "name": "Portfolio and education",
+        "officialScope": "The BLS handbook describes a bachelor's as typical for set and exhibit design. A craft portfolio and long-term skill development can use a different route.",
+        "workplaceBoundary": "The relevant skill and credential screens are hiring criteria. Institution approval of a design comes from the project assignment.",
+        "verificationTips": "Check the degree wording and substitutions in the employer's current posting, then ask which complete drawing or studio artifact will count as evidence."
+      },
+      {
+        "name": "California exhibit coordinator class",
+        "officialScope": "The experience and education pathways in the state exam bulletin determine civil service exam eligibility.",
+        "workplaceBoundary": "Work can include preparing preliminary and final designs and managing expenditures on assigned projects. The named duties and chain of supervision determine authority.",
+        "verificationTips": "Read Minimum Qualifications and Position Description and confirm the department's assigned sign-off."
+      },
+      {
+        "name": "New York exhibit specialist classes",
+        "officialScope": "The state class specification differentiates a supervising specialist covering technical design, construction and installation from the chief who supervises and coordinates exhibits.",
+        "workplaceBoundary": "The title indicates a defined public position and grade. A maker, freelancer or junior exhibit designer does not inherit those assigned duties by delivering a similar drawing.",
+        "verificationTips": "Read Distinguishing Characteristics and Illustrative Duties in the official state class specification."
+      }
+    ],
+    "interviewChecklistQuestions": [
+      {
+        "label": "Drawing release",
+        "question": "Whose comments are required before a plan can go to the shop?"
+      },
+      {
+        "label": "Sample acceptance",
+        "question": "Is acceptance tied to a prototype, written allowance for finish variation or inspection of each piece?"
+      },
+      {
+        "label": "Project billing",
+        "question": "How are a third revision or return visit handled in the offer?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Two portfolios using public exhibit material",
+    "summary": "Use the Smithsonian phases and U.S. Access Board route guide as reading. The work stays on paper. Mark project constraints as your own simulation and use images you own or can reuse.",
+    "tracks": [
+      {
+        "id": "studio",
+        "title": "Document a craft commission",
+        "badge": "Studio",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Draft a one-page commission brief from a reusable public object image. Include two alternative materials and mark which one was selected against the design intent."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Produce three documented finish proposals on paper and choose a reference swatch with written acceptance criteria for color and surface. Record a reason for rejecting one."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a ten-piece batch log with simulated measurements, a written reject rule and one exception. Reconcile the number made, accepted and held."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Deliver object photographs or your own sketches, packing orientation and a one-page customer acceptance record. Have someone identify intended display orientation without calling you."
+          }
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Make a reviewable exhibit package",
+        "badge": "Exhibit design",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use an open exhibit description to write a visitor goal and list four exhibit elements with what each communicates."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draw a room plan on graph paper. Label entrances and dimension a proposed visitor route. Ask another reader to work out the shortest clear width from the drawing."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Issue a scale drawing and a simple pedestal elevation, then mark one material change and update both sheets."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Add one revision narrative and a separate installer review list covering object access, route and display orientation. Ask a reader to find the current revision and list the items still pending."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Can you show the work and live with the schedule?",
+    "summary": "Select skill gaps and work conditions independently. A gap in drawing confidence calls for a different next step from a schedule you cannot accept.",
+    "skillsHeading": "Skills you can demonstrate",
+    "conditionsHeading": "Conditions you need to accept",
+    "crossTrackNote": "Use skill selections to pick one artifact to practice. Use work-condition selections to decide what you need clarified before accepting a job.",
+    "offlinePrintHint": "Save your own notes before leaving or print this checklist.",
+    "skillsOptions": [
+      {
+        "id": "surface",
+        "track": "roleA",
+        "label": "Surface matching",
+        "summary": "Compare a proposed finish with a documented reference and flag what needs reworking.",
+        "interviewQuestions": [
+          "Which variant goes to the buyer for approval?"
+        ]
+      },
+      {
+        "id": "repeatability",
+        "track": "roleA",
+        "label": "Process repeatability",
+        "summary": "Use a batch record to show when pieces with the same stated finish came out differently.",
+        "interviewQuestions": [
+          "Can I follow a reject from bench to replacement?"
+        ]
+      },
+      {
+        "id": "pack",
+        "track": "roleA",
+        "label": "Packing brief",
+        "summary": "Use a sketch to show orientation and clarify where a mount or support could touch the piece.",
+        "interviewQuestions": [
+          "Who checks the object at handoff?"
+        ]
+      },
+      {
+        "id": "drawing",
+        "track": "roleB",
+        "label": "Drawing revisions",
+        "summary": "Make a reader see which constraint moved and identify the current page.",
+        "interviewQuestions": [
+          "Which drawing or file is authoritative at install?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleB",
+        "label": "Cross-team handoff",
+        "summary": "Write the question a shop needs answered before fabricating a fixture.",
+        "interviewQuestions": [
+          "Who resolves missing site measurements?"
+        ]
+      },
+      {
+        "id": "routing",
+        "track": "roleB",
+        "label": "Visitor routing",
+        "summary": "Mark the distance needed to review the tightest point and record any unresolved obstruction.",
+        "interviewQuestions": [
+          "Who reviews route changes before design release?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "bench",
+        "track": "roleA",
+        "label": "Bench time",
+        "summary": "Agree on time standing, lifting material, cleanup and scheduling shared equipment.",
+        "interviewQuestions": [
+          "What does a ramp-up week look like in the shop?"
+        ]
+      },
+      {
+        "id": "sales",
+        "track": "roleA",
+        "label": "Sales time",
+        "summary": "Identify who prepares inventory, handles returns and packs shipments.",
+        "interviewQuestions": [
+          "How much of a paid week is set aside for nonmaking tasks?"
+        ]
+      },
+      {
+        "id": "delivery",
+        "track": "roleA",
+        "label": "Delivery pressure",
+        "summary": "A return or remake can move work from making new pieces to keeping a deadline.",
+        "interviewQuestions": [
+          "What happens to my schedule when a batch comes back?"
+        ]
+      },
+      {
+        "id": "install",
+        "track": "roleB",
+        "label": "Installation hours",
+        "summary": "A design role can include site visits and irregular access windows.",
+        "interviewQuestions": [
+          "Which install windows in the next project would I physically attend?"
+        ]
+      },
+      {
+        "id": "review",
+        "track": "roleB",
+        "label": "Review loops",
+        "summary": "One layout question can require input from an educator, a fabricator, a venue lead and a designer.",
+        "interviewQuestions": [
+          "Who settles an objection when two reviewers need different things?"
+        ]
+      },
+      {
+        "id": "resources",
+        "track": "roleB",
+        "label": "Shop constraints",
+        "summary": "A shop may have dated reservations for materials, staffing or equipment.",
+        "interviewQuestions": [
+          "When does drawing approval have to be complete to keep the planned dates?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "When a set of pieces comes back from inspection, who compares them with the approved sample and who accepts a substitution?",
+      "When a site measurement changes, who issues the next scale drawing and who releases it to the shop?"
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "A pedestal and a prototype in five minutes",
+    "summary": "Pick Track A or Track B. The public references and desk card support a short handoff. Each track has its own deliverable and uses the same brief.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Case inputs: ",
+    "factSummary": "A touring gallery scenario uses an 80-inch straight distance between walls. The venue brief requires at least 42 inches of uninterrupted clear width alongside the pedestal, and the clear width must fit its entire 30-inch length. With the current pedestal projecting 40 inches, the layout was marked hold. A second pedestal projects 34 inches and is available on paper. The venue lead releases the layout and shop staff act on the released revision. This width is a simulated venue requirement. Use the Access Board guide for background on why clear width and its length both matter.\n\nThe accepted craft sample calls for teal outside, unfinished feet and the handle facing the label. Pieces 1, 2 and 4 match. Piece 3 has glazed feet. The shop brief calls for three matching pieces. The artist verifies the finished pieces. Any change to the accepted sample goes to the gallery buyer before it can be treated as an accepted replacement.",
+    "taskA": {
+      "title": "Batch release note",
+      "instruction": "Calculate the count that matches, record what to hold, and provide the orientation a colleague needs. Include the affected route status and who can clear it."
+    },
+    "taskB": {
+      "title": "Mark the plan",
+      "instruction": "Calculate the remaining width for each pedestal. State the revision and who clears it. Carry the craft exception and its disposition into the handoff."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass by meeting both common checks and the two checks for your selected track.",
+    "rubricItems": [
+      "Common: Identify 42 inches as the venue requirement and keep the existing plan on hold.",
+      "Common: Name the venue lead for layout release and the gallery buyer for a sample change.",
+      "Track A: Record pieces 1, 2 and 4 as matching and keep piece 3 separate.",
+      "Track A: State the handle orientation and pass three matching pieces to the approved process.",
+      "Track B: Calculate 40 and 46 inches clear and identify which meets this brief.",
+      "Track B: Carry forward the hold on piece 3 and tell the shop which revision it can use after release."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Pieces 1, 2 and 4 match the approved teal outside and unfinished feet, so three are ready for the gallery's normal receipt process. Keep piece 3 separate because its feet are glazed. The gallery buyer approves any change to the accepted sample. Label the accepted pieces with the handle facing the label. The existing plan stays on hold against the venue's 42-inch requirement. The venue lead releases the updated layout before the shop acts on it.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The first pedestal leaves 80 minus 40, or 40 inches clear, below the venue’s 42-inch requirement. Hold that plan. The alternate leaves 80 minus 34, or 46 inches clear through the straight segment. Send that revision to the venue lead for review, then give the shop only the released sheet. Keep the note that piece 3 is held for glazed feet and the gallery buyer approves changes to the craft sample.",
+    "factSummarySegments": [
+      {
+        "text": "A touring gallery scenario uses an 80-inch straight distance between walls. The venue brief requires at least 42 inches of uninterrupted clear width alongside the pedestal, and the clear width must fit its entire 30-inch length. With the current pedestal projecting 40 inches, the layout was marked hold. A second pedestal projects 34 inches and is available on paper. The venue lead releases the layout and shop staff act on the released revision. This width is a simulated venue requirement. Use the Access Board guide for background on why clear width and its length both matter.\n\nThe accepted craft sample calls for teal outside, unfinished feet and the handle facing the label. Pieces 1, 2 and 4 match. Piece 3 has glazed feet. The shop brief calls for three matching pieces. The artist verifies the finished pieces. Any change to the accepted sample goes to the gallery buyer before it can be treated as an accepted replacement."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "O*NET Craft Artists tasks",
+        "href": "https://www.onetonline.org/link/summary/27-1012.00#Tasks"
+      },
+      {
+        "label": "U.S. Access Board walking-surface clearances",
+        "href": "https://www.access-board.gov/ada/guides/chapter-4-accessible-routes/"
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose the next step for your decision",
+    "summary": "Pick an interest activity, a work-condition check, a new comparison or a single interview question according to where you are now.",
+    "profileLinksLabel": "Explore the full occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Craft Artists",
+        "href": "/en/career/jobs/craft-artists"
+      },
+      {
+        "label": "Set and Exhibit Designers",
+        "href": "/en/career/jobs/set-and-exhibit-designers"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Compare your favorite kinds of activity across the six Holland interest areas.",
+        "purposeHint": "Use it when choosing what to explore first.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career and Work Style Test",
+        "description": "Reflect on tasks, work habits and conditions that you would accept in a real role.",
+        "purposeHint": "Use it when working conditions are the sticking point.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two occupations",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Put two occupational profiles side by side when a third role enters your shortlist.",
+        "purposeHint": "Use it to make one more comparison.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Worksheet",
+        "meta": "Interview prep",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Record the evidence you still need and turn it into one question for an employer.",
+        "purposeHint": "Use it when you are ready to investigate a specific role.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "portfolio",
+      "question": "Will a craft portfolio qualify me for exhibit design?",
+      "answer": "If it shows your part in producing a space that was built, it can support an exhibit role. Add a scaled plan, one shop revision and a before-and-after constraint. If it only shows finish quality, it shows strong studio work and leaves unanswered whether you can hand a dimensioned plan to another person. A hiring screen can still require a degree or experience defined in a classification."
+    },
+    {
+      "id": "settings",
+      "question": "Is exhibit design mainly museum work?",
+      "answer": "Museums and visitor centers are one route. Scenic design calls for work with scripts, movement, rehearsals and coordination with lighting or sound. Ask which part of the job arrives first: an object list, a gallery brief or a script. A role-specific portfolio can show relevant drawings and decisions from a shared project."
+    },
+    {
+      "id": "cash",
+      "question": "What counts as paid work in a studio or exhibit design job?",
+      "answer": "Price the hours your paycheck actually covers first. Separate guaranteed studio pay from piece-rate or retail earnings. Put a design fee beside actual revision, travel and setup time. Check whether meetings and site visits are paid, who purchases tools and materials, and whether an employer promises hours across projects."
+    },
+    {
+      "id": "level",
+      "question": "What evidence helps me move into a higher-paying grade?",
+      "answer": "Check whether a studio grade rewards ownership of approved samples or batch release and whether a design grade rewards independent drawing packages and shop coordination. Before negotiating, put the evidence for one responsibility you already own next to the scope of the proposed grade."
+    },
+    {
+      "id": "thin",
+      "question": "How can I spot a job that offers little portfolio growth?",
+      "answer": "Ask a design employer to show a junior person's issued drawing. Ask a studio to explain how a maker at your level learns a product from sample through inspection. Expect to describe an actual revision, reject decision or accepted package after several months. A title or software subscription gives little information about access to that work."
+    },
+    {
+      "id": "normalize",
+      "question": "How do I compare written offers for the same city and grade?",
+      "answer": "Put guaranteed pay, scheduled hours, necessary costs, paid time off and benefits on a same-city, same-level worksheet. Keep uncertain commission or project income separate. For freelance offers, try both one revision round and an extra round so the expected hours reflect what the contract asks you to deliver."
+    },
+    {
+      "id": "ai",
+      "question": "Can AI handle color choices or the layout in 2026?",
+      "answer": "Adobe's Illustrator Generative Recolor can produce alternate palettes from prompts. Treat the output as a concept image. The maker still compares the actual finish on that material and under relevant lighting. An exhibit designer still checks site dimensions, layout scale, legibility and agreed access requirements with the venue and build team. Palette alternatives leave those checks open."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Work and training",
+      "links": [
+        {
+          "label": "O*NET Craft Artists",
+          "href": "https://www.onetonline.org/link/summary/27-1012.00",
+          "note": "Tasks and reported titles: material selection, manufacture and finishes."
+        },
+        {
+          "label": "O*NET Set and Exhibit Designers",
+          "href": "https://www.onetonline.org/link/summary/27-1027.00",
+          "note": "Tasks and reported titles: plans, rehearsals and design approval."
+        },
+        {
+          "label": "BLS Craft and Fine Artists",
+          "href": "https://www.bls.gov/ooh/arts-and-design/craft-and-fine-artists.htm",
+          "note": "Work Environment and How to Become One, broader profile than craft artists alone."
+        },
+        {
+          "label": "BLS Set and Exhibit Designers",
+          "href": "https://www.bls.gov/ooh/arts-and-design/set-and-exhibit-designers.htm",
+          "note": "What They Do and How to Become One, typical entry education and employers."
+        }
+      ]
+    },
+    {
+      "id": "exhibit",
+      "title": "Exhibit workflow and accessible routes",
+      "links": [
+        {
+          "label": "Smithsonian Exhibit Development Guide",
+          "href": "https://exhibits.si.edu/wp-content/uploads/2020/03/Guide-to-Exhibit-Development-Updated-with-Accessibility-Page-2-25-20.pdf",
+          "note": "Printed pages 5–9, responsibilities, phases and accessibility reviews."
+        },
+        {
+          "label": "Smithsonian Guidelines for Accessible Exhibition Design",
+          "href": "https://affiliations.si.edu/wp-content/uploads/PDFs/Accessible-Exhibition-Design.pdf",
+          "note": "Section A, institutional design scope."
+        },
+        {
+          "label": "U.S. Access Board Chapter 4 Guide",
+          "href": "https://www.access-board.gov/ada/guides/chapter-4-accessible-routes/",
+          "note": "Clear width, reduced-width segments and route conditions. The exercise uses its own project assumption."
+        },
+        {
+          "label": "Autodesk AutoCAD Web dimension commands",
+          "href": "https://help.autodesk.com/cloudhelp/ENU/AutoCAD-Web-Help/files/List-Commands/AutoCAD_Web_Help_List_Commands_DIMENSION_html.html",
+          "note": "Dimension workflows. A drawing command itself supplies no evidence of site compliance."
+        },
+        {
+          "label": "Adobe Illustrator Generative Recolor",
+          "href": "https://helpx.adobe.com/illustrator/desktop/manage-colors/modify-colors/recolor-artwork.html",
+          "note": "Documented alternate color capability."
+        }
+      ]
+    },
+    {
+      "id": "state",
+      "title": "California and New York appointment examples",
+      "links": [
+        {
+          "label": "California CalCareers Exhibit Designer/Coordinator",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=3853",
+          "note": "Minimum Qualifications, Position Description and Special Personal Characteristics."
+        },
+        {
+          "label": "California Exhibit Designer/Coordinator bulletin PDF",
+          "href": "https://calcareers.ca.gov/JOBSGEN/3MS01.PDF",
+          "note": "Pages 2–3, scope of skill and position."
+        },
+        {
+          "label": "New York Exhibit Specialist classes",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=3832500F",
+          "note": "Distinguishing Characteristics and Illustrative Duties."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "National and state employee wage tables",
+      "links": [
+        {
+          "label": "Craft Artists national wages",
+          "href": "https://www.onetonline.org/link/localwages/27-1012.00",
+          "note": "May 2025 OEWS Annual Wages, United States."
+        },
+        {
+          "label": "Set and Exhibit Designers national wages",
+          "href": "https://www.onetonline.org/link/localwages/27-1027.00",
+          "note": "May 2025 OEWS Annual Wages, United States."
+        },
+        {
+          "label": "Craft Artists California wages",
+          "href": "https://www.onetonline.org/link/localwages/27-1012.00?st=CA",
+          "note": "Annual Wages, California row, BLS 2025 attribution."
+        },
+        {
+          "label": "Set and Exhibit Designers California wages",
+          "href": "https://www.onetonline.org/link/localwages/27-1027.00?st=CA",
+          "note": "Annual Wages, California row, BLS 2025 attribution."
+        },
+        {
+          "label": "Craft Artists New York wages",
+          "href": "https://www.onetonline.org/link/localwages/27-1012.00?st=NY",
+          "note": "Annual Wages, New York row, BLS 2025 attribution."
+        },
+        {
+          "label": "Set and Exhibit Designers New York data availability",
+          "href": "https://www.onetonline.org/link/localwages/27-1027.00?st=NY",
+          "note": "New York query, no usable statewide annual estimate in this view."
+        },
+        {
+          "label": "BLS May 2025 OEWS Technical Notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey coverage and wage definition."
+        },
+        {
+          "label": "Federal Student Aid evaluating financial aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Comparing actual education costs and aid."
+        },
+        {
+          "label": "Craft Artists Oregon wages",
+          "href": "https://www.onetonline.org/link/localwages/27-1012.00?st=OR",
+          "note": "Annual Wages, Oregon row, BLS 2025 attribution."
+        },
+        {
+          "label": "Set and Exhibit Designers Oregon wages",
+          "href": "https://www.onetonline.org/link/localwages/27-1027.00?st=OR",
+          "note": "Annual Wages, Oregon row, BLS 2025 attribution."
+        }
+      ]
+    }
+  ]
+}

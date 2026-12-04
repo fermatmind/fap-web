@@ -1,0 +1,655 @@
+{
+  "pairId": "computer-systems-analysts-vs-web-and-digital-interface-designers",
+  "locale": "en",
+  "title": "Computer Systems Analysts vs. Web and Digital Interface Designers: Can Users Recover From a Form Error?",
+  "shortTitle": "Computer Systems Analysts vs. Web and Digital Interface Designers",
+  "description": "Compare U.S. systems analysts and web and digital interface designers through workflow rules, accessible interface design, work conditions, and May 2025 pay.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "You press Submit and the form gets a red border. Where is the mistake, and did anyone get your application? A systems analyst writes the rule that says when the application can enter the submitted state. A web and digital interface designer shows the user what happened and how to recover. Choose analysis if you want to decide which actions change the service record. Choose interface design if you want to make those actions readable, usable and testable on a screen.",
+    "roleA": {
+      "badgeTitle": "Computer Systems Analysts",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Business Systems Analyst, Applications Analyst",
+      "keywords": "State-transition table, business permissions, user acceptance criteria"
+    },
+    "roleB": {
+      "badgeTitle": "Web and Digital Interface Designers",
+      "riasecLabel": "Holland IAC",
+      "aliases": "Web Design Specialist, Web Designer",
+      "keywords": "Wireframe, keyboard navigation, error identification, interaction state"
+    },
+    "interviewBoundaryTitle": "Two questions to ask before applying",
+    "interviewBoundaryQuestions": [
+      "Who decides when an application is submitted, and would I own the state-transition table?",
+      "Would I own the interaction and recovery prototype, and what will the team use to verify the implemented design?"
+    ],
+    "riasecBoundaryNote": "The Holland badges rank FermatMind's three highest interest dimensions for each role. Use them to choose activities to explore. Qualifications, work conditions and a hiring decision require separate evidence."
+  },
+  "topology": {
+    "title": "How the work crosses team boundaries",
+    "summary": "A service owner decides who can move an application between draft, ready and submitted. The analyst turns that decision into acceptance criteria. The designer turns the states into cues and tested interactions. Both contribute evidence to the owner, and implementation still needs its own review.",
+    "ariaLabel": "Computer Systems Analysts and Web and Digital Interface Designers exchange records for An online application form.",
+    "leftZoneTitle": "Systems analysis",
+    "leftSteps": [
+      {
+        "title": "Define the state",
+        "detail": "Record when a draft can move forward and who can submit it."
+      },
+      {
+        "title": "Write the acceptance criteria",
+        "detail": "State what counts as a rejected or accepted transaction."
+      },
+      {
+        "title": "Review policy with the owner",
+        "detail": "Decide how to handle recoverable mistakes and unsupported cases."
+      }
+    ],
+    "centerZoneTitle": "An online application form",
+    "upperBridge": {
+      "title": "Rules to design",
+      "line1": "State transitions",
+      "line2": "Known exceptions"
+    },
+    "lowerBridge": {
+      "title": "Design back to rules",
+      "line1": "Observed user behavior",
+      "line2": "Unresolved state wording"
+    },
+    "rightZoneTitle": "Web and Digital Interface Designers",
+    "rightSteps": [
+      {
+        "title": "Sketch the interface",
+        "detail": "Show action, current stage and visible result."
+      },
+      {
+        "title": "Test the recovery path",
+        "detail": "Observe whether a user can identify and correct the input error."
+      },
+      {
+        "title": "Hand off interaction states",
+        "detail": "Attach design decisions, accessibility observations and open questions."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare a day of work and the decisions it leaves behind",
+    "summary": "Start with deliverables, working settings and the practical cost of doing the work. Expand to check tools, entry and approval boundaries.",
+    "roleAColumn": "Computer Systems Analysts",
+    "roleBColumn": "Web and Digital Interface Designers",
+    "expandButtonLabel": "Show Tools and evidence, Entry and switching, and Approval boundaries (3 more)",
+    "collapseButtonLabel": "Hide Tools and evidence, Entry and switching, and Approval boundaries",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Main deliverable",
+        "roleA": "A state-transition table and acceptance criteria tell developers and service owners what changes in the application's record. The analyst specifies who has permission to submit, which fields must already be valid and what a failed submission leaves behind.",
+        "roleB": "A wireframe, prototype and observed interaction record describe what users can understand and do at each stage. The designer chooses hierarchy, feedback and recovery affordances, then explains which design needs another observation before the team treats it as ready.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Public service and application forms",
+        "roleA": "Define whether a draft can be reopened by an applicant or only by staff. Include administrative exceptions and turnaround expectations. The rules can represent statute, policy or an internal decision. Specify where each came from rather than inferring it from the labels on an old form.",
+        "roleB": "Design a state model people can recognize in the interface, including application status, next action and error recovery. WCAG 2.2 gives criteria for implemented content. The U.S. Web Design System helps teams reason about accessibility from design through implementation and review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Commercial transactions and product design",
+        "roleA": "In a checkout or service signup, map authorization, submission and the confirmation sent back to each actor. A shopping cart might be ready for payment while a second team still has to approve a requested exception.",
+        "roleB": "In an e-commerce interface, the designer may revise labels, layout and navigation for an action the analyst has already defined. Test whether feedback helps users recover when a required field fails. A component can look ready while focus behavior and recovery remain uncertain.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Employers and project cycles",
+        "roleA": "A consulting analyst can enter during discovery, move through procurement and remain for acceptance. In an internal role the work may follow changes to a product, operations policy or team ownership. Check whether the analyst also carries support after release.",
+        "roleB": "Product design teams, web agencies and enterprise/public web teams can assign interaction work. An agency may pass the design to another implementation team, while a product team can keep the designer involved through release and feedback. Check research access and who reviews design debt.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Work conditions",
+        "roleA": "Time can disappear into stakeholder alignment and policy review, especially when manual workarounds are already in place. If you dislike documenting disagreements, inspect how policy decisions are recorded and whether the work has a single accountable product or service owner.",
+        "roleB": "Design review can involve multiple rounds of layout, copy and interaction changes. Good feedback takes time to schedule, and access to research participants varies by job. Ask how the team protects test time and how it handles work that ships before design questions are settled.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Tools and evidence",
+        "roleA": "Use a state table, Jira transitions or an Azure DevOps traceability view to describe allowed movements and link the corresponding tests. A tool can store a transition or link. The analyst still records the person and authority behind the desired business behavior.",
+        "roleB": "Use a wireframe or prototype, interaction notes, keyboard navigation observations and WCAG or USWDS guidance. A component library makes states easier to compare. The design evidence should explain what a participant encountered, including when a visual cue alone failed to convey an error.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Entry and switching",
+        "roleA": "Use a draft-to-submitted example to show how you handle policy, errors and acceptance in a repeatable record. BLS lists a bachelor's degree as typical for systems analysts. Related experience and an employer's actual screening process still matter when choosing a study route.",
+        "roleB": "BLS describes varying education needs for web developers and digital designers and recognizes prior work or projects as evidence in some hiring arrangements. Build more than a gallery of polished screens. A case should show the original confusion, a recoverable error state and the limits of review.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "Approval boundaries",
+        "roleA": "The service owner approves which states and exceptions are legitimate. An analyst writes a recommendation and a traceable acceptance record. Change policy explicitly if the user action needs to imply a different administrative outcome.",
+        "roleB": "A design lead can accept the prototype or request more observation. Engineering implements the approved design and designated reviewers verify the resulting behavior. Review of the prototype alone gives no release or accessibility approval for the complete service.",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "A California state duty statement illustrates a hybrid assignment. ",
+      "linkLabel": "Caltrans web content and accessibility duty statement",
+      "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=29342420&name=PARF20-6-093ProposedDutyStatement_REVISED_FLAT.pdf",
+      "suffix": " The responsibilities span CMS publishing and accessibility tasks. The duty statement helps establish the mix for that opening."
+    }
+  },
+  "incident": {
+    "title": "A status cue suggests the application is already in review",
+    "summary": "In this simulated application system, an applicant uploads a file and sees a check mark. A staff reviewer cannot find a submitted application. The gap concerns the state change and the language that communicates it.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "The business rules put an application with a valid uploaded file in a draft-ready state. A separate submit action advances it. The layout uses a success cue that some prospective users interpret as completion.",
+    "triggerCaveat": "The application owner decides the business rules. The design lead signs off on the mock-up decision. The implementer changes the interface after the project releases the approved change.",
+    "rows": [
+      {
+        "stage": "Resolve the state rule",
+        "roleLabel": "Systems analyst",
+        "tone": "roleA",
+        "verifiedFacts": "An attached file and a submitted application are two documented states.",
+        "openGaps": "Whether a staff role can submit on the applicant's behalf needs a policy decision.",
+        "actionAndApproval": "The analyst asks the application owner to sign the state table and link an acceptance test for the exceptional path."
+      },
+      {
+        "stage": "Review what the interface communicates",
+        "roleLabel": "Web and digital interface designer",
+        "tone": "roleB",
+        "verifiedFacts": "The mock-up gives the upload a completion-like cue and still offers a separate action.",
+        "openGaps": "Whether revised wording and focus order let a participant identify and complete the next step.",
+        "actionAndApproval": "The designer supplies prototypes and recorded observations to the design lead, with the uncertain case marked for review."
+      },
+      {
+        "stage": "Approve and verify the release",
+        "roleLabel": "Design lead, application owner and assigned implementer",
+        "tone": "roleA",
+        "verifiedFacts": "The team can align the state table with a specific design version.",
+        "openGaps": "Whether the implemented path behaves like the approved rules and design across the full workflow.",
+        "actionAndApproval": "The implementer builds the approved change. Design and business reviewers return dated observations to the owners before release acceptance."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Evidence required to close the handoff",
+    "recoveryAcceptanceCriteria": "The rule and interface acceptance records need a matching revision. Preserve evidence that a valid application can be submitted, a bad input can be located and corrected, and the service distinguishes a saved draft from a completed submission.",
+    "defenseLayerNote": "WCAG and design-system references guide individual decisions. A paper interaction observation can isolate a design issue, while verifying accessibility for implemented content takes a broader review."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay, entry conditions, and credentials",
+    "summary": "Compare the official categories first. Read the written offer and appointment rules against what the role actually lets you decide.",
+    "salaryHeading": "May 2025 employee wages and the cost of entry",
+    "salaryBody": "The two national medians are only $1,850 apart, with analysts higher. The designer threshold is lower at the 10th percentile and higher at the 90th. A similar midpoint can conceal different spreads. The national May 2025 BLS OEWS figures at the 10th, 25th, 50th, 75th and 90th percentiles, in annual U.S. dollars, are $67,340 / $82,860 / $105,850 / $134,110 / $167,710 for the detailed Computer Systems Analysts series (15-1211), and $53,750 / $73,290 / $104,000 / $158,820 / $201,550 for the detailed Web and Digital Interface Designers series (15-1255). California medians in the same order are $127,720 and $136,110. For New York they are $109,610 and $120,990. The national descriptive median difference can be calculated for these two distinct occupations. The state medians also show that the direction can change across markets. This is a comparison of all covered employees in each category, and does not match jobs by level, employer, hours or city. OEWS reports straight-time gross pay for covered wage-and-salary employees. Overtime pay, shift differentials and employer-paid benefits are excluded. Self-employed earnings are outside the survey.\n\nA systems analysis offer can be graded on decisions and integrations across more than one department. A designer's grade may distinguish component production, research participation and responsibility for interactions across a product. Offers can share base salary and a written bonus formula while differing materially on scope, access to researchers, paid hours or reimbursement for training. Estimate employee compensation and contract revenue separately. In the U.S. the federal computer-employee overtime exemption depends on both compensation and primary duties. The job title alone cannot determine it. Keep guaranteed pay and uncertain incentive or coverage pay separate.\n\nA designer may use a portfolio, a shorter program or paid production assignments to start earning, depending on the opening. A four-year route toward systems analysis can delay full-time pay while building systems and domain knowledge. At year five compare tuition net of grants, paid work while studying and likely scope after graduation. A short course can make little financial difference if you also have to wait longer for a paid job. When comparing same-city and same-level employee offers, put base pay, guaranteed paid weeks, realistic weekly hours, any eligible premiums and the bonus rule in separate lines. Then compare guaranteed cash and an expected case separately. Calculate net education price after grants and scholarships, track meals or commuting as costs and treat borrowing as financing. Record retirement, insurance and the cost of time on call separately from cash.",
+    "certs": [
+      {
+        "name": "Employer eligibility and delegated approval",
+        "officialScope": "California’s Caltrans sample combines publishing and accessibility in a state IT Specialist I appointment. The separate California IT Associate bulletin gives a route involving 60 semester units, 15 relevant. New York’s Information Technology Specialist 2 open competitive standard recognizes qualifying degrees or four years of qualifying experience. These are broad appointment examples. Portfolio review or a state eligibility check depends on the vacancy.",
+        "workplaceBoundary": "These public appointments illustrate state employer screening. An agency or company still defines assignment and approval privileges in the specific vacancy and project.",
+        "verificationTips": "Read both the classification and the vacancy. Identify qualifications, selection or appointment conditions, the assigned duties and who can sign the project's final decision.",
+        "officialLinks": [
+          {
+            "label": "California Department of Technology hiring guide",
+            "href": "https://www.cdt.ca.gov/wp-content/uploads/2023/02/CDT-Career-Opportunities-Guide.pdf#page=5",
+            "note": "State IT classification descriptions and hiring stages. Information Security Engineering, Business Technology Management and System Engineering are assignment domains."
+          },
+          {
+            "label": "California IT Associate exam bulletin",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=1749",
+            "note": "Education route for the associate classification, including 60 semester units with 15 relevant units, among other routes."
+          },
+          {
+            "label": "New York IT Specialist 1 and 2 class standard",
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=0815200FMinimum",
+            "note": "Minimum Qualifications and illustrative duties. IT Specialist 2 open competitive paths include qualifying degrees or four years of qualifying experience."
+          }
+        ]
+      },
+      {
+        "name": "IIBA ECBA",
+        "officialScope": "Issuer scope and enrollment details for the foundational business analysis credential.",
+        "workplaceBoundary": "Business analysis vocabulary and foundational concepts are useful during a first move from operations to requirements work. The credential does not run a requirements review or approve a release.",
+        "verificationTips": "Ask for a redacted requirements-to-acceptance example and who actually assigns analysts to lead it. Confirm exam scope directly with IIBA.",
+        "officialLinks": [
+          {
+            "label": "IIBA Entry Certificate in Business Analysis",
+            "href": "https://www.iiba.org/business-analysis-certifications/ecba/",
+            "note": "Issuer scope and enrollment details for the foundational business analysis credential."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Offer terms to capture on the same page",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Hours",
+        "question": "What weekly hours are guaranteed, and how are work outside the schedule and coverage compensated?"
+      },
+      {
+        "label": "Scope",
+        "question": "Who decides when an application is submitted, and would I own the state-transition table?"
+      },
+      {
+        "label": "Review",
+        "question": "Would I own the interaction and recovery prototype, and what will the team use to verify the implemented design?"
+      },
+      {
+        "label": "Training",
+        "question": "What coursework or certifications are reimbursed, and are repayment terms written in the offer?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "What you want to learn and what you can live with",
+    "summary": "Pick skill practice and work conditions independently. Bring one concrete question from each list to an interview.",
+    "skillsHeading": "Skills worth trying",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Define an application transition",
+        "summary": "Connect an allowed role to a business outcome and evidence.",
+        "interviewQuestions": [
+          "Which policy disagreements will I help resolve?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Prototype a visible recovery cue",
+        "summary": "Show how a user reaches a useful next step after an error.",
+        "interviewQuestions": [
+          "Who reviews alternate interactions before they are implemented?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Document an accessibility observation",
+        "summary": "Tie a finding to a specific criterion and observed behavior.",
+        "interviewQuestions": [
+          "Will I see real testing or just receive review results?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to pin down",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Resolve decisions across service owners",
+        "summary": "Compare reviewer access and time spent on disputes.",
+        "interviewQuestions": [
+          "Who has authority to prioritize a conflicting requirement?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Schedule user observation and iterations",
+        "summary": "Check whether the calendar includes another round after edits.",
+        "interviewQuestions": [
+          "How many revisions can the team observe before release?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleB",
+        "label": "Review implemented behavior",
+        "summary": "Compare your involvement after developers start work.",
+        "interviewQuestions": [
+          "Who checks interaction and accessibility outcomes after handoff?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who decides when an application is submitted, and would I own the state-transition table?"
+    ],
+    "crossTrackNote": "Find a responsibility you would like to earn, then check whether the schedule and approval culture give you room to do it.",
+    "offlinePrintHint": "Save the posting and record your questions alongside the duties you checked."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Review a validation message and an application state",
+    "summary": "Pick one track and take five minutes. Read the public source excerpt or its summary, then work only from the saved paper packet. Write a short note that another reviewer can check against the listed records.",
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "W3C WCAG 2.2 Error Identification",
+        "href": "https://www.w3.org/TR/WCAG22/#error-identification",
+        "note": "December 12, 2024 Recommendation. Criterion 3.3.1 addresses automatically detected input errors."
+      }
+    ],
+    "factSummaryHeading": "Offline records: ",
+    "factSummary": "W3C's WCAG 2.2 error identification criterion concerns automatically detected input errors. It calls for identifying the item and describing its error in text. This paper packet addresses just that issue and the related business state.\n\nFORM R2 has four required evidence rows ordered by case. V1: valid entry recorded as submitted, verified. V2: February 30, 2027 remains in draft, verified. V3: red border for invalid date, no explanatory text, documented gap. V4: keyboard recovery result, unknown. The application owner approves business acceptance. The design lead approves the interface disposition. A release coordinator records both. An assigned developer implements the approved change. The keyboard observation has not yet taken place.",
+    "taskA": {
+      "title": "Track A. Write the systems analyst's note",
+      "instruction": "Write the business acceptance entry for V1 and V2. Keep the unknown observation open and route business rule approval."
+    },
+    "taskB": {
+      "title": "Track B. Write the specialist's note",
+      "instruction": "Write an interface design annotation for V3 with concrete visible text. Keep the V4 observation open and designate the reviewer."
+    },
+    "rubricTitle": "Review your note",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Pick one track. A complete response meets both common checks and both checks for your track.",
+    "rubricItems": [
+      "Common: Name the revision and count the verified rows over all required evidence rows.",
+      "Common: Retain the keyboard observation as unknown and name the two approvers and designated implementer.",
+      "Track A: State what valid submission and invalid draft records prove independently.",
+      "Track A: Route business approval to the application owner.",
+      "Track B: Identify the affected date field and provide textual error feedback consistent with the packet.",
+      "Track B: Route the interface disposition to the design lead and request the missing observation."
+    ],
+    "collapseAnswersInitially": true,
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "FORM R2 has two verified rows out of four. V1 documents submission for the valid case. V2 keeps the invalid date in draft. V3 is a documented gap, while the keyboard result remains unknown. The application owner approves the business state decision and the design lead approves the interface disposition. The release coordinator records both decisions, and the assigned developer implements the approved change. Keep a separate follow-up for keyboard recovery evidence.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "FORM R2 has two verified rows out of four. The red border flags the date field visually but leaves the error unexplained. Add visible text such as 'Date: February has no 30th day. Enter a calendar date.' Record the keyboard outcome as unknown pending an observation. The design lead approves the interface disposition, the application owner approves business acceptance, and the coordinator records both. The assigned developer implements the approved change. This covers one observed design issue."
+  },
+  "tools": {
+    "title": "Pick your next career decision",
+    "summary": "Choose the resource that answers the question you have now.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Compare six RIASEC interest areas and a three-letter code.",
+        "purposeHint": "Start here if you are unsure which activities you would enjoy repeating.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when schedule or collaboration conditions will decide between offers.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two careers side by side",
+        "description": "Explore an adjacent role if the duties in an opening point somewhere else.",
+        "purposeHint": "Use when you have a second job title on your shortlist.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare an interview",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Record one interview action",
+        "description": "Save a question on deliverables, approval authority or an offer term to bring to a conversation.",
+        "purposeHint": "Use once you have a posting or job shadow lined up.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Computer Systems Analysts",
+        "href": "/en/career/jobs/computer-systems-analysts"
+      },
+      {
+        "label": "Web and Digital Interface Designers",
+        "href": "/en/career/jobs/web-and-digital-interface-designers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "question-1",
+      "question": "How is a UX or UI opening different from systems analysis?",
+      "answer": "Look for the decision you would own. A business systems analyst specifies who can submit and when a transaction is complete. An interface designer studies what the person sees, understands and does, then communicates interaction and feedback to implementation. Teams can give both assignments to one person."
+    },
+    {
+      "id": "question-2",
+      "question": "How should I compare two written offers?",
+      "answer": "Compare the scope that earns the grade before comparing the two dollar figures. Split guaranteed base, variable bonus, reimbursed equipment and benefit value. Check whether a design role owns research and interaction decisions or is primarily producing screens to somebody else’s specification. Check whether analysis includes writing acceptance criteria and working directly with the process owner or only recording meeting decisions. For same-city offers, use comparable level, paid hours and review responsibilities. Compare the guaranteed year, then estimate a second case with variable pay and subtract net study, travel or equipment costs. A benefits package can change the result even when base salaries are close."
+    },
+    {
+      "id": "question-3",
+      "question": "Does a clickable prototype prove the application works?",
+      "answer": "Treat the prototype as an interaction artifact. It can support a question about what a person understood or selected. Implementation still needs to verify business state, persistence and accessibility in the live workflow before the designated owners accept the result."
+    },
+    {
+      "id": "question-4",
+      "question": "What can design and workflow tools automate in 2026?",
+      "answer": "Jira can govern a work item's allowed moves through configured statuses. A design system can offer a reusable validation pattern. The analyst still resolves ambiguous policy and the designer or accessibility reviewer checks whether the implemented message identifies the error and supports recovery for the user."
+    },
+    {
+      "id": "question-5",
+      "question": "What belongs in a portfolio when I cannot show client screens?",
+      "answer": "Use a public design-system example and invent your own service policy. For design, include a pair of draft screens, an error recovery observation and a decision to revise or retain a cue. For analysis, include the rule source, alternatives and the acceptance record for a transition."
+    },
+    {
+      "id": "question-6",
+      "question": "Is an interface design credential required?",
+      "answer": "General portfolio-based hiring and employer screening differ across settings. Ask which implemented work or research evidence the position will evaluate. A job that serves government users can have specific accessibility obligations. It may still state separate criteria for how the individual qualifies for appointment."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupation and documentation references",
+      "links": [
+        {
+          "label": "BLS Computer Systems Analysts handbook",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/computer-systems-analysts.htm",
+          "note": "Work settings, education and analyst project duties."
+        },
+        {
+          "label": "O*NET Computer Systems Analysts",
+          "href": "https://www.onetonline.org/link/summary/15-1211.00",
+          "note": "2026 tasks and example titles, including Business Systems Analyst and Applications Analyst."
+        },
+        {
+          "label": "Microsoft Azure DevOps requirements traceability",
+          "href": "https://learn.microsoft.com/en-us/azure/Devops/pipelines/test/requirements-traceability?view=azure-devops",
+          "note": "Requirements links to tests, defects and results. A linked item and the actual result are separate records."
+        },
+        {
+          "label": "Atlassian Jira workflows and statuses",
+          "href": "https://support.atlassian.com/jira-software-cloud/docs/workflows-and-statuses-for-boards-in-business-projects/",
+          "note": "Statuses and transitions, including organizational review states."
+        },
+        {
+          "label": "O*NET Web and Digital Interface Designers",
+          "href": "https://www.onetonline.org/link/summary/15-1255.00",
+          "note": "2026 occupational scope, title examples and tasks. The wage profile may map to a broader SOC group."
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "Industry standards and tools",
+      "links": [
+        {
+          "label": "W3C WCAG 2.2 Error Identification",
+          "href": "https://www.w3.org/TR/WCAG22/#error-identification",
+          "note": "December 12, 2024 Recommendation. Criterion 3.3.1 addresses automatically detected input errors."
+        },
+        {
+          "label": "U.S. Web Design System accessibility",
+          "href": "https://designsystem.digital.gov/documentation/accessibility/",
+          "note": "Accessibility is a shared process involving implementation and testing."
+        },
+        {
+          "label": "USWDS validation component guidance",
+          "href": "https://designsystem.digital.gov/components/validation/",
+          "note": "Usage and accessibility guidance for visible validation feedback."
+        },
+        {
+          "label": "BLS Web Developers and Digital Designers handbook",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm",
+          "note": "Combined handbook; digital interface design duties and exact 15-1255 wage line distinguished."
+        },
+        {
+          "label": "Caltrans web content and accessibility duty statement",
+          "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=29342420&name=PARF20-6-093ProposedDutyStatement_REVISED_FLAT.pdf",
+          "note": "September 30, 2025 revision. Page 1 documents shared CMS publishing and accessibility responsibilities for one California state assignment."
+        },
+        {
+          "label": "California Caltrans appointment sample",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=494588",
+          "note": "Job-control sample for a web content and accessibility specialist, state IT Specialist I classification."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 statistics and offer comparisons",
+      "links": [
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey coverage, time frame, definitions and annualization. Employee wages exclude overtime pay, shift differentials and employer benefit costs."
+        },
+        {
+          "label": "Federal computer employee overtime regulation",
+          "href": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-541/subpart-E/section-541.400",
+          "note": "29 CFR 541.400, actual duties and compensation conditions."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Compute net price after grants and scholarships and track loans separately."
+        },
+        {
+          "label": "Computer Systems Analysts national wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00",
+          "note": "May 2025 OEWS, annual wage table, United States. Inspect the occupation label above the table."
+        },
+        {
+          "label": "Computer Systems Analysts California wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00?st=CA",
+          "note": "May 2025 OEWS estimate. Annual wages table, California statewide row. Broader occupation label applies where displayed."
+        },
+        {
+          "label": "Computer Systems Analysts New York wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00?st=NY",
+          "note": "May 2025 OEWS estimate. Annual wages table, New York statewide row. Broader occupation label applies where displayed."
+        },
+        {
+          "label": "Web and Digital Interface Designers national wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1255.00",
+          "note": "May 2025 OEWS, annual wage table, United States. Inspect the occupation label above the table."
+        },
+        {
+          "label": "Web and Digital Interface Designers California wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1255.00?st=CA",
+          "note": "May 2025 OEWS estimate. Annual wages table, California statewide row. Broader occupation label applies where displayed."
+        },
+        {
+          "label": "Web and Digital Interface Designers New York wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1255.00?st=NY",
+          "note": "May 2025 OEWS estimate. Annual wages table, New York statewide row. Broader occupation label applies where displayed."
+        }
+      ]
+    },
+    {
+      "id": "eligibility",
+      "title": "State appointment and credential sources",
+      "links": [
+        {
+          "label": "California Department of Technology hiring guide",
+          "href": "https://www.cdt.ca.gov/wp-content/uploads/2023/02/CDT-Career-Opportunities-Guide.pdf#page=5",
+          "note": "State IT classification descriptions and hiring stages. Information Security Engineering, Business Technology Management and System Engineering are assignment domains."
+        },
+        {
+          "label": "California IT Associate exam bulletin",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=1749",
+          "note": "Education route for the associate classification, including 60 semester units with 15 relevant units, among other routes."
+        },
+        {
+          "label": "New York IT Specialist 1 and 2 class standard",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=0815200FMinimum",
+          "note": "Minimum Qualifications and illustrative duties. IT Specialist 2 open competitive paths include qualifying degrees or four years of qualifying experience."
+        },
+        {
+          "label": "IIBA Entry Certificate in Business Analysis",
+          "href": "https://www.iiba.org/business-analysis-certifications/ecba/",
+          "note": "Issuer scope and enrollment details for the foundational business analysis credential."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a four-week work sample",
+    "summary": "Choose the work you want to try. Each week produces a separate artifact a reviewer can check using public documentation and simulated records for an online application form.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Computer Systems Analysts",
+        "badge": "Workflow evidence",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use public Microsoft traceability guidance to turn four simulated service policies into acceptance rows, each linked to a distinct expected outcome."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a state-transition table for drafts, corrections and submission. Mark who can make each transition and one conflict for the application owner."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a test case set with accepted and rejected states and mock evidence for each. Preserve one unresolved policy decision with its owner."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Deliver a change memo and compare two revisions with an approval table. A reviewer should be able to trace a single state change to the reason it was accepted."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Web and Digital Interface Designers",
+        "badge": "Specialist evidence",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use public USWDS form and validation documentation to annotate two sketches with the point at which an input error appears and how a user can recover."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use WCAG 2.2 to build a small paper review checklist for status and error feedback. Mark which criteria need an implemented interface for observation."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Trace two participant decisions from a simulated walkthrough and prepare an interaction note tying visible cues to each decision. Leave accessibility claims specific to the evidence."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Hand over a revised paper prototype and a screen-by-screen implementation brief including feedback, focus considerations and a separate list of checks for engineering."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,588 @@
+{
+  "pairId": "electrical-and-electronic-equipment-assemblers-vs-semiconductor-processing-technicians",
+  "locale": "en",
+  "title": "Electrical Equipment Assemblers vs. Semiconductor Technicians: Build Modules or Track Wafers?",
+  "description": "Compare electrical and electronic assembly with semiconductor processing by work records, manufacturing settings, training and pay.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "An electronics module needs its component information checked against an assembly drawing. A wafer lot needs its process history checked against a production record. Both jobs depend on careful documentation, but they follow different objects through manufacturing. Electrical and electronic equipment assemblers build or inspect assigned devices and subassemblies. Semiconductor processing technicians work with assigned fabrication steps, equipment monitoring and lot records under facility procedures. A record discrepancy is not an approval: the designated quality process determines what happens next. In an assembly plant, the assigned cycle can include placing and connecting components and inspecting the resulting unit. In semiconductor fabrication, a technician’s assignment may include monitoring processing equipment and handling a wafer lot under the facility’s procedures. The employer and job determine which tasks actually belong to the position.",
+    "roleA": {
+      "badgeTitle": "Electrical and Electronic Equipment Assembler",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Electrical assembler, electronics assembler",
+      "keywords": "Assembly drawing, component, work instruction, inspection record"
+    },
+    "roleB": {
+      "badgeTitle": "Semiconductor Processing Technician",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Wafer processing technician, semiconductor technician",
+      "keywords": "Wafer, cleanroom, process parameters, lot record"
+    },
+    "interviewBoundaryTitle": "Ask about the production record",
+    "interviewBoundaryQuestions": [
+      "Which drawings, components and inspection records would I use at this station?",
+      "What would I document if a lot record were incomplete, and who reviews it?"
+    ],
+    "riasecBoundaryNote": "These labels rank the top three scores in FermatMind’s six-axis occupation vectors. O*NET also uses shorter interest codes. Interests suggest activities to explore; they do not establish manufacturing competence, certification or hiring outcomes."
+  },
+  "topology": {
+    "title": "A module record and a wafer lot record",
+    "summary": "Components and wafers are different production objects. Each record needs the facility’s own review when required information is missing.",
+    "ariaLabel": "Assembly documentation and wafer processing linked by quality review",
+    "leftZoneTitle": "Equipment assembly",
+    "leftSteps": [
+      {
+        "title": "Identify the assembly",
+        "detail": "Read the assigned drawing, work instruction and component information for the unit. The employer determines the job’s actual scope."
+      },
+      {
+        "title": "Record a document gap",
+        "detail": "A missing component field is a question for the designated review, not evidence that a part is acceptable or defective."
+      },
+      {
+        "title": "Send the handoff",
+        "detail": "Identify the unit, relevant drawing and missing information to the quality reviewer. The reviewer and an authorized executor have different responsibilities."
+      }
+    ],
+    "centerZoneTitle": "Quality boundary",
+    "upperBridge": {
+      "title": "Separate records",
+      "line1": "A module and its component documentation",
+      "line2": "A wafer lot and its process history"
+    },
+    "lowerBridge": {
+      "title": "Review and action",
+      "line1": "A designated reviewer decides disposition",
+      "line2": "An authorized person carries out any approved next step"
+    },
+    "rightZoneTitle": "Semiconductor processing",
+    "rightSteps": [
+      {
+        "title": "Identify the lot",
+        "detail": "Use the assigned lot record and facility work instruction. A general process overview does not establish the plant’s actual order or settings."
+      },
+      {
+        "title": "Document the gap",
+        "detail": "A blank verification field identifies missing information. It does not prove a lot passed or failed."
+      },
+      {
+        "title": "Route for disposition",
+        "detail": "Send the lot and record gap to the designated reviewer. Keep it open until the facility’s actual decision and assigned next action are recorded."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare assembly and wafer-processing work",
+    "summary": "Both roles use records and quality review. The object, workplace and assigned process differ.",
+    "roleAColumn": "Equipment assembler",
+    "roleBColumn": "Semiconductor technician",
+    "expandButtonLabel": "Show 4 more rows: evidence, decisions, entry and transfer",
+    "collapseButtonLabel": "Hide 4 rows: evidence, decisions, entry and transfer",
+    "rows": [
+      {
+        "id": "object",
+        "dimension": "Production object",
+        "roleA": "An assigned electrical or electronic device, component or subassembly follows an assembly drawing and work instruction. The actual product depends on the employer. Electronics manufacturers and other producers of electrical equipment can employ assemblers; a station may build or modify a subassembly before it moves to a later check.",
+        "roleB": "A wafer or device lot moves through assigned fabrication steps. The technician’s work and access depend on the facility and position. Semiconductor manufacturing employers may assign technicians to equipment or stages of wafer production, such as monitoring controls or recording the lot’s progress. Do not assume every technician performs every process.",
+        "defaultVisible": true
+      },
+      {
+        "id": "output",
+        "dimension": "Work product",
+        "roleA": "An assembled unit and its associated completion or inspection record can show which component and drawing revision were used. A record gap needs review.",
+        "roleB": "A processed lot and its step or verification records can show what has been documented. An incomplete field is not itself a final disposition.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and documents",
+        "roleA": "Assembly drawings, component lists, work instructions and inspection records organize the work; a specific job may also use soldering or other assembly tools.",
+        "roleB": "Lot travelers, process instructions, equipment displays and parameter records can support assigned work. A fabrication setting may include cleanroom controls and equipment-specific training.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Workplace and trade-offs",
+        "roleA": "Repeated precise assembly or inspection and documentation can feel restrictive if you prefer varied work. Ask about standing, the station, production pace and shift expectations.",
+        "roleB": "Gowning, controlled access, shift schedules and repeated lot checks can be demanding even when chipmaking interests you. Ask about the actual facility, schedule and support.",
+        "defaultVisible": true
+      },
+      {
+        "id": "evidence",
+        "dimension": "Evidence and mismatch",
+        "roleA": "For a relevant drawing, component identity, dimensions or documented interconnect information may matter. The applicable drawing and standard must be confirmed for the product.",
+        "roleB": "Lot identity, the assigned step and a required verification can matter. A general description of lithography and deposition does not establish a particular facility sequence.",
+        "defaultVisible": false
+      },
+      {
+        "id": "decision",
+        "dimension": "Review authority",
+        "roleA": "Record a discrepancy and route it to the designated reviewer. An assembler’s note does not itself approve a component or release a product.",
+        "roleB": "Preserve the lot and missing-field information for the designated reviewer. A technician’s title alone does not establish independent authority to release a lot.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and training",
+        "roleA": "Ask about drawing literacy, component identification, employer training and the documentation used at the station. Requirements differ by product and position. BLS says assemblers and fabricators typically enter with a high school diploma or equivalent, while workers in electrical and electronic products manufacturing typically need postsecondary education. The particular job sets its qualification.",
+        "roleB": "Ask about process and equipment training, shift coverage, cleanroom expectations and the records the position actually uses. A shared interest in electronics is not facility qualification. In O*NET’s education responses for this occupation, 84% said a high school diploma or equivalent was required for a new hire; those responses are not a guarantee that any specific employer accepts that qualification. Foothill also describes a semiconductor apprenticeship option.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "Moving between roles",
+        "roleA": "Traceability and careful reading can transfer, but wafer processes and cleanroom procedures need employer-specific training.",
+        "roleB": "Lot documentation and procedure reading can transfer, but an assembly role still requires learning its drawings, components and inspection criteria.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two production records need review",
+    "summary": "The following fictional case keeps a component-document gap separate from a wafer-lot verification gap.",
+    "triggerLabel": "At the facility: ",
+    "triggerBody": "Assembly packet M7 leaves interconnect size and pitch blank. Wafer lot L12 names lithography and deposition but has a blank required verification field. In this practice case a quality reviewer determines each disposition and an authorized employee carries out an approved next step. The governing assembly standard and actual process order are not supplied.",
+    "triggerCaveat": "The identifiers, records and review roles are editorial. No physical production, inspection or chemical handling is requested.",
+    "rows": [
+      {
+        "stage": "Record the assembly gap",
+        "roleLabel": "Equipment assembler",
+        "tone": "roleA",
+        "verifiedFacts": "The M7 packet leaves interconnect size and pitch blank.",
+        "openGaps": "The card does not establish the missing values or the standard governing M7.",
+        "actionAndApproval": "Send the document gap and unit identity to the designated quality reviewer. Do not infer that a component passed or failed."
+      },
+      {
+        "stage": "Record the lot gap",
+        "roleLabel": "Semiconductor technician",
+        "tone": "roleB",
+        "verifiedFacts": "The L12 record names two processes and has a blank required verification.",
+        "openGaps": "The facility’s actual sequence, parameters and the missing verification result are unknown.",
+        "actionAndApproval": "Send the lot identity and missing verification to the quality reviewer. Do not invent a sequence or mark the lot released."
+      },
+      {
+        "stage": "Review and assign",
+        "roleLabel": "Quality reviewer and authorized employee",
+        "tone": "roleB",
+        "verifiedFacts": "M7 and L12 are separate fictional records with open information gaps.",
+        "openGaps": "Neither disposition nor authorized next action has been recorded.",
+        "actionAndApproval": "In this practice facility the designated reviewer decides each disposition, and an authorized employee carries out any approved next step. If a decision or executor is missing, keep the item open."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A complete record handoff",
+    "recoveryAcceptanceCriteria": "The correct unit or lot, missing information, designated reviewer and disposition are recorded. Any approved next action has an authorized executor; a missing decision or executor remains open.",
+    "defenseLayerNote": "A component-document field is not a wafer process result. A record handoff is not authorization to operate equipment or handle chemicals."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and workplace requirements",
+    "summary": "The assembler wage estimate covers a broader combined occupation. Keep that statistical grouping separate from the two fixed career identities.",
+    "salaryHeading": "May 2025 national annual wages",
+    "salaryBody": "The semiconductor technician 25th percentile, $45,640, is close to the $45,850 median of the broader assembler wage group. Annual 10th, 25th, median, 75th and 90th percentiles were $35,350, $38,380, $45,850, $51,670 and $62,950 for the combined electrical, electronic and electromechanical assemblers group, and $37,690, $45,640, $51,430, $65,010 and $82,540 for semiconductor processing technicians. O*NET maps the named electrical and electronic equipment assembler to that broader OEWS group; the figures do not isolate its own distribution or merge the careers. May 2025 OEWS measures straight-time gross wages for covered wage and salary employees, excluding self-employed workers, overtime premiums, shift differentials and employer benefit costs.\n\nAn actual offer may state an hourly base rate and a shift schedule, with overtime, shift premiums, bonuses or benefits handled separately. For same-area, similar-level offers over the same 12 months, multiply each written base rate by guaranteed paid hours and add only separately guaranteed cash. Put shift premiums and overtime in separate columns with their eligibility conditions; do not treat OEWS straight-time wages as a complete shift paycheck. If hours or a bonus are not guaranteed, mark the amount unknown. Ask which assembly drawing and quality duties or which lot and process responsibilities define the employer’s job level.\n\nTraining can be paid work or require tuition and time away from wages. Foothill College describes a semiconductor processing technician apprenticeship with zero tuition and full-time employment opportunities through its apprenticeship program; entry and individual terms still need verification. For the first 60 months compare actual paid training, tuition after aid, fees, commuting, borrowing interest and unpaid gaps. Do not count wages twice or assume a job or later raise is guaranteed. The calculation supports planning rather than predicting an individual outcome.",
+    "certs": [
+      {
+        "name": "United States: employer and task scope",
+        "officialScope": "OSHA’s hazard communication standard addresses information and training on hazardous chemicals in covered workplaces. BLS and O*NET describe different manufacturing tasks and work settings.",
+        "workplaceBoundary": "A job title alone does not establish a universal professional license or permission to perform a particular task. The employer identifies required training, equipment access and procedures.",
+        "verificationTips": "Ask for the position’s actual training, safety program, shift and authorization requirements before choosing a program.",
+        "officialLinks": [
+          {
+            "label": "OSHA hazard communication",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200"
+          }
+        ]
+      },
+      {
+        "name": "California workplace example",
+        "officialScope": "California’s injury and illness prevention program regulation describes employer responsibilities including communication and training when new workplace hazards are introduced.",
+        "workplaceBoundary": "This is a workplace safety requirement, not an individual assembler or semiconductor technician license.",
+        "verificationTips": "Check the employer’s California program and the hazards and training for the actual position.",
+        "officialLinks": [
+          {
+            "label": "California IIPP regulation",
+            "href": "https://www.dir.ca.gov/title8/3203.html"
+          }
+        ]
+      },
+      {
+        "name": "Oregon workplace example",
+        "officialScope": "Oregon OSHA publishes a hazard-communication training form example covering labels and safety data sheets.",
+        "workplaceBoundary": "A state training example is not proof that every factory has identical duties or that a particular certificate substitutes for employer authorization.",
+        "verificationTips": "Ask the employer about its Oregon hazard communication program, training and the assigned tasks.",
+        "officialLinks": [
+          {
+            "label": "Oregon OSHA training form example",
+            "href": "https://osha.oregon.gov/OSHAPubs/pubform/hazcom-training-form-example-english.pdf"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about records and the workplace",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Assembly",
+        "question": "Which drawings and inspection records will I work with, and who decides a discrepancy?"
+      },
+      {
+        "label": "Semiconductor",
+        "question": "Which lot records and shifts are assigned, and how are cleanroom and safety training provided?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Explore records and conditions on paper",
+    "summary": "Choose one document activity and one workplace condition to investigate. No assembly, equipment use or chemical handling is required.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "drawing",
+        "track": "roleA",
+        "label": "Identify a document gap",
+        "summary": "Use the NASA scoped document list to identify a fictional missing interconnect field. Do not assume the NASA standard applies to another product. Separately, compare an O*NET assembly task involving components with the employer’s required training; the paper task is not assembly experience.",
+        "interviewQuestions": [
+          "Which drawing revisions and component records are used at this station?"
+        ]
+      },
+      {
+        "id": "lot",
+        "track": "roleB",
+        "label": "Describe a lot-record gap",
+        "summary": "Use NIST’s public process overview to distinguish lithography from deposition, then identify an unfilled fictional verification field without inventing a process sequence.",
+        "interviewQuestions": [
+          "Who reviews an incomplete lot record?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleB",
+        "label": "Separate review and execution",
+        "summary": "Write a fictional quality handoff with a known fact, a missing item and a designated reviewer. An authorized person executes any approved action.",
+        "interviewQuestions": [
+          "Who determines a disposition and who carries it out?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "station",
+        "track": "roleA",
+        "label": "Station and production pace",
+        "summary": "Ask about repeated assembly, standing, inspection, documentation and the actual schedule. A product title alone does not describe the workday.",
+        "interviewQuestions": [
+          "How are quality questions handled when the line is busy?"
+        ]
+      },
+      {
+        "id": "cleanroom",
+        "track": "roleB",
+        "label": "Cleanroom and shifts",
+        "summary": "Ask about gowning, controlled access, shifts, breaks and training at the specific facility.",
+        "interviewQuestions": [
+          "Which shifts and cleanroom requirements apply to this role?"
+        ]
+      },
+      {
+        "id": "training",
+        "track": "roleB",
+        "label": "Paid training and costs",
+        "summary": "Compare tuition after aid, paid training hours, fees and the qualification required by the employer.",
+        "interviewQuestions": [
+          "Which training time is paid and what does it prepare me to do?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews an incomplete record, and who is authorized to carry out the next step?"
+    ],
+    "crossTrackNote": "A device assembly record and a wafer-lot record can both need quality review. One career’s documentation does not prove the other lot or unit is approved.",
+    "offlinePrintHint": "Bring a fictional record and one question about shifts or training to an employer conversation."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Choose the question you want to investigate.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore interests in practical work and organized problem solving.",
+        "purposeHint": "Use it to identify activities to learn about.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, style and conditions.",
+        "purposeHint": "Use it when production pace and cleanroom shifts matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare two careers",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another occupation",
+        "description": "Compare another manufacturing or technical occupation.",
+        "purposeHint": "Use it when another role is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare questions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Record your employer questions",
+        "description": "Record questions about records, shifts and training.",
+        "purposeHint": "Use it before discussing a specific job.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Electrical and Electronic Equipment Assemblers",
+        "href": "/en/career/jobs/electrical-and-electronic-equipment-assemblers"
+      },
+      {
+        "label": "Semiconductor Processing Technicians",
+        "href": "/en/career/jobs/semiconductor-processing-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare two manufacturing offers?",
+      "answer": "Start with the written hourly base rate and guaranteed paid hours. A shift premium, overtime premium or bonus may depend on eligibility and is not automatically included in the OEWS straight-time wage; benefits are separate. Ask whether drawing-based inspection or lot-review responsibilities affect the employer’s grade and pay progression, and whether an entry role offers substantive assembly or process work rather than only indefinite handling. Compare same-area, similar-level offers over the same period with guaranteed cash, shift terms, benefits, commuting and training costs separately."
+    },
+    {
+      "id": "same",
+      "question": "Are these the same occupation because both work with electronics?",
+      "answer": "No. The equipment assembler follows components into an assigned device or subassembly; the semiconductor technician works with assigned fabrication steps and lot records. Shared traceability skills do not merge the fixed occupations."
+    },
+    {
+      "id": "mapping",
+      "question": "Does the assembler wage row represent only the named occupation?",
+      "answer": "No. O*NET’s wage page maps electrical and electronic equipment assemblers to a broader electrical, electronic and electromechanical assembler wage group. The group median is context, not a separate wage estimate for the named occupation or a prediction of an individual offer."
+    },
+    {
+      "id": "license",
+      "question": "Do both titles require one national professional license?",
+      "answer": "Do not infer one universal license from either title. The employer sets task-specific training and authorization, and workplace safety rules depend on the actual work and jurisdiction. Check the particular position and relevant authority before paying for a credential."
+    },
+    {
+      "id": "move",
+      "question": "Can someone move between the two roles?",
+      "answer": "Careful documentation and reading work instructions can transfer. A fabrication role still requires learning its facility’s lot, process and safety procedures; an assembly role requires learning its drawings, components and inspection criteria."
+    },
+    {
+      "id": "cleanroom",
+      "question": "Does an interest in cleanrooms mean a technician job will suit me?",
+      "answer": "Not by itself. Ask about the specific facility’s gowning, access, shift and break requirements as well as the work of checking lot records. Compare those conditions with what you can sustain."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A tool can organize a record for review if the employer permits it. A generated summary does not prove identifiers match or that a unit or lot is released. The designated reviewer and authorized employee follow the facility’s actual decision process."
+    },
+    {
+      "id": "entry",
+      "question": "What education should I check before entering?",
+      "answer": "BLS says assemblers and fabricators typically need a high school diploma or equivalent, while work in electrical and electronic products manufacturing typically needs postsecondary education. O*NET reports that 84% of respondents for semiconductor processing technicians identified a high school diploma or equivalent for a new hire; that is a response distribution, not a guarantee for an individual opening. Compare the actual employer’s education, paid training and facility requirements, including any available apprenticeship."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build a paper assembly or wafer-record portfolio",
+    "summary": "Choose one track using the public NASA and NIST documents, O*NET profiles and employer-training sources linked below. Use fictional records only; do not fabricate, operate equipment or handle chemicals.",
+    "tracks": [
+      {
+        "id": "assembly",
+        "title": "Equipment assembly track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET equipment assembler task list. Write a source note distinguishing two component or assembly tasks from two questions that a particular employer must answer. Do not perform the tasks."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use NASA GSFC-STD-6001A section 4.2.2 to make a paper documentation checklist for an imagined area-array part. Cite the five listed fields and state that the NASA standard’s scope must be verified for any real product."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a fictional unit handoff about a drawing revision that is not the five-minute missing-pitch case. Separate the unit, reported difference, missing evidence and designated reviewer; do not invent a disposition."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the OSHA hazard-communication overview and draft three interview questions about an employer’s training and access to safety data sheets. Do not handle a chemical or present the questions as a site safety program."
+          }
+        ]
+      },
+      {
+        "id": "semiconductor",
+        "title": "Semiconductor processing track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read NIST’s fabrication overview on PDF page 18. Make a source note distinguishing two named processes and state that the actual facility sets its own sequence and conditions."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use O*NET’s semiconductor technician task list to create a fictional lot-record template with lot identity, assigned step, recorded result and unresolved verification. Do not operate equipment."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read Foothill College’s public apprenticeship page and make a training comparison card: stated tuition and employment opportunity, the listed academic terms, and two questions about the current duration and an individual’s actual offer and schedule."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Draft a fictional shift handoff for a lot issue distinct from the five-minute blank-verification case. Identify the lot, reported record discrepancy, reviewer and authorized next action; keep any missing disposition open."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupation tasks and preparation",
+      "links": [
+        {
+          "label": "O*NET electrical and electronic equipment assemblers",
+          "href": "https://www.onetonline.org/link/summary/51-2022.00"
+        },
+        {
+          "label": "O*NET semiconductor processing technicians",
+          "href": "https://www.onetonline.org/link/summary/51-9141.00"
+        },
+        {
+          "label": "Foothill semiconductor apprenticeship",
+          "href": "https://www.foothill.edu/apprenticeships/trades/semiconductor-engineering.html"
+        },
+        {
+          "label": "BLS assemblers and fabricators",
+          "href": "https://www.bls.gov/ooh/production/assemblers-and-fabricators.htm"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 national employee wage groups",
+      "links": [
+        {
+          "label": "Broader assembler wage group",
+          "href": "https://www.onetonline.org/link/localwages/51-2022.00"
+        },
+        {
+          "label": "Semiconductor technician wages",
+          "href": "https://www.onetonline.org/link/localwages/51-9141.00"
+        },
+        {
+          "label": "OEWS methods, page 4",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "title": "Workplace safety and training examples",
+      "links": [
+        {
+          "label": "OSHA hazard communication",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200"
+        },
+        {
+          "label": "California injury and illness prevention",
+          "href": "https://www.dir.ca.gov/title8/3203.html"
+        },
+        {
+          "label": "Oregon OSHA hazard communication training example",
+          "href": "https://osha.oregon.gov/OSHAPubs/pubform/hazcom-training-form-example-english.pdf"
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Public assembly and wafer-process references",
+      "links": [
+        {
+          "label": "NASA GSFC-STD-6001A, section 4.2.2",
+          "href": "https://standards.nasa.gov/sites/default/files/standards/GSFC/A/0/gsfc-std-6001a_approved.pdf#page=10"
+        },
+        {
+          "label": "NIST fabrication overview, PDF page 18",
+          "href": "https://www.nist.gov/system/files/documents/2024/06/28/Final%20PEA%20for%20Modernization%20and%20Expansion%20of%20Semiconductor%20Fabs%206-28-2024%20-%20OGC-508C.pdf#page=18"
+        }
+      ]
+    }
+  ],
+  "desktopExercise": {
+    "sectionTitle": "A component document and a wafer lot record",
+    "summary": "Choose one track. This is paper analysis only; do not operate equipment, assemble hardware or handle chemicals.",
+    "publicLinksHeading": "Public materials: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "NASA GSFC-STD-6001A, section 4.2.2, PDF page 10",
+        "href": "https://standards.nasa.gov/sites/default/files/standards/GSFC/A/0/gsfc-std-6001a_approved.pdf#page=10",
+        "note": "Read package and interconnect documentation for the standard’s specified scope."
+      },
+      {
+        "label": "NIST semiconductor environmental assessment, PDF page 18",
+        "href": "https://www.nist.gov/system/files/documents/2024/06/28/Final%20PEA%20for%20Modernization%20and%20Expansion%20of%20Semiconductor%20Fabs%206-28-2024%20-%20OGC-508C.pdf#page=18",
+        "note": "Read the lithography and deposition descriptions; this overview is not a facility procedure."
+      }
+    ],
+    "factSummaryHeading": "Offline production card: ",
+    "factSummarySegments": [
+      {
+        "text": "In a fictional assembly packet, module M7 has package dimensions recorded but its interconnect size and pitch are blank. NASA’s cited area-array standard lists those fields among its documentation requirements for the work it covers. This example does not establish which standard governs M7."
+      },
+      {
+        "text": "A fictional wafer lot L12 record identifies lithography and deposition, but its required verification field is blank. NIST describes lithography as transferring a pattern and deposition as adding thin layers. The actual process order and conditions are not supplied. In this practice facility, a designated quality reviewer decides the disposition and an authorized person carries out any approved next step."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Prepare an assembly-document handoff",
+      "instruction": "Use the NASA document list to identify the missing interconnect fields for M7. State what is unknown about the governing standard and send the document gap to the designated reviewer."
+    },
+    "taskB": {
+      "title": "Track B: Prepare a wafer-record handoff",
+      "instruction": "Use NIST’s descriptions to distinguish lithography from deposition for L12. Identify the blank verification field and send the record gap to the designated reviewer without inventing process order."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common items and both items for that track.",
+    "rubricItems": [
+      "Common: Keep M7 and L12 as separate fictional records; do not declare either product approved.",
+      "Common: Send the gap to the quality reviewer; an authorized person carries out any approved action.",
+      "Track A: Identify missing interconnect size and pitch using the scoped NASA document list.",
+      "Track A: State that the example does not establish which standard applies to M7.",
+      "Track B: Explain NIST’s difference between lithography pattern transfer and deposition of layers.",
+      "Track B: Identify L12’s blank verification field without inventing a process order."
+    ],
+    "sampleAnswerALabel": "Assembly sample: ",
+    "sampleAnswerA": "M7’s fictional packet records package dimensions but leaves interconnect size and pitch blank. NASA’s cited area-array document list includes those fields for the work that standard covers; this card does not establish that the standard governs M7. Send the gap to the designated quality reviewer and keep the record open. Do not claim M7 or wafer lot L12 has been approved. An authorized person carries out any approved next step; this paper exercise does not authorize assembly work.",
+    "sampleAnswerBLabel": "Semiconductor sample: ",
+    "sampleAnswerB": "NIST describes lithography as transferring a pattern and deposition as adding thin layers. L12’s fictional record names both but leaves its required verification blank; it does not establish the facility’s actual process order. Send the missing verification to the designated quality reviewer and keep the record open. Do not declare L12 or module M7 approved. An authorized person carries out any approved next action; this paper exercise does not authorize equipment operation or chemical handling."
+  }
+}

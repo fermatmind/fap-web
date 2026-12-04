@@ -1,0 +1,611 @@
+{
+  "pairId": "supply-chain-managers-vs-transportation-storage-and-distribution-managers",
+  "locale": "zh-TW",
+  "title": "供應鏈經理 vs 運輸倉儲與配送主管：庫存有貨，但卡車已滿，誰要改哪張表？",
+  "shortTitle": "供應鏈經理 vs 運輸倉儲與配送主管",
+  "description": "用臺灣供應鏈與物流徵才、勞動部行業薪資及一手工具手冊，對照補貨、跨點規劃、當班出貨與配送回簽。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "三十箱到期要出，倉庫可揀二十二箱，已確認的車位只能帶二十。供應鏈經理得調整怎麼分配貨、缺口何時補與交期如何重估；運輸倉儲與配送主管要查本班揀貨、載量、派車和交接狀態。你若想回答哪批貨優先、下週要補多少，先看供應鏈。若更想帶當班團隊把實際貨件送出去並追回簽，看站點及物流營運。",
+    "roleA": {
+      "badgeTitle": "供應鏈經理",
+      "riasecLabel": "何倫 ECR",
+      "aliases": "查供應鏈規劃經理、產銷協調或運籌規劃",
+      "keywords": "庫存、補貨、供需、ATP 及分配"
+    },
+    "roleB": {
+      "badgeTitle": "運輸倉儲與配送主管",
+      "riasecLabel": "何倫 ECR",
+      "aliases": "查站點營運主管、物流營運主管、倉儲配送主管",
+      "keywords": "截單、載量、出貨、庫存及配送回簽"
+    },
+    "interviewBoundaryTitle": "請看一張供需表和一張出貨表",
+    "interviewBoundaryQuestions": [
+      "供應商說明天到但未確認，你負責改採購、需求分配，還是只提供建議？",
+      "如果一車仍待放行，誰能調度，何時可以登錄已出貨？"
+    ],
+    "riasecBoundaryNote": "何倫碼只提示可能偏好的活動。自評興趣可用來選試做；學經歷、工作要求及授權仍要另核。"
+  },
+  "topology": {
+    "title": "庫存可用、車可裝與配送回簽各有時間",
+    "summary": "規劃端交缺口、補貨與優先分配，現場交截單、車載及簽回。供應未到、到倉、待裝、已出與已送達分開。",
+    "ariaLabel": "供應鏈經理與運輸倉儲與配送主管交件對照",
+    "leftZoneTitle": "供應鏈經理",
+    "leftSteps": [
+      {
+        "title": "核需求與可用量",
+        "detail": "逐單對時間、庫存及承諾口徑"
+      },
+      {
+        "title": "找短少的區段",
+        "detail": "算缺口、補貨狀態與優先序"
+      },
+      {
+        "title": "送分配方案",
+        "detail": "規劃負責人確認，承辦更新計畫"
+      }
+    ],
+    "centerZoneTitle": "交接證據",
+    "upperBridge": {
+      "title": "供需計畫",
+      "line1": "優先序、未到補貨及交期",
+      "line2": "明天到貨仍等確認"
+    },
+    "lowerBridge": {
+      "title": "現場出貨單",
+      "line1": "本班載量、隊列與交接",
+      "line2": "已排與已出靠證據區分"
+    },
+    "rightZoneTitle": "運輸倉儲與配送主管",
+    "rightSteps": [
+      {
+        "title": "核當班載量",
+        "detail": "查可揀貨、車位及截單"
+      },
+      {
+        "title": "列實際裝載計畫",
+        "detail": "留本班優先及下班待裝"
+      },
+      {
+        "title": "追原單與回簽",
+        "detail": "站點放行後才按證據改狀態"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "從庫存計畫看到站點交接",
+    "summary": "看職缺跨部門、跨區域還是單一站點。中小團隊可能同一人兼任，要問績效及核決方向。",
+    "roleAColumn": "供應鏈經理",
+    "roleBColumn": "運輸倉儲與配送主管",
+    "expandButtonLabel": "展開其餘 3 項",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "dimension": "主要交件",
+        "roleA": "做需求及供應的週或月計畫，交缺口、補貨、庫存調撥或交期改動，讓其他部門能看同一版。",
+        "roleB": "交站點當班計畫、入出庫、物流單號及配送回簽。遇缺人、缺車或貨物都到時，要知道由誰確認及關帳。",
+        "id": "row-1",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "每個數字從哪來",
+        "roleA": "庫存現有量、待到貨及已分配量時間不同，預測要區分客戶訂單及推估。先查是否能按時交付，再提優先順序。",
+        "roleB": "待揀、揀畢、裝載、放行、已出及送達有不同證據。車位不能當簽收，出貨單號也不必然表示已到。",
+        "id": "row-2",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "學歷與經驗",
+        "roleA": "聯強國際的全球智慧供應鏈規劃經理樣本做跨區運籌、流程數位化與庫存配置，列大學以上、五年以上。是否直接帶人及權限仍看用人單位。",
+        "roleB": "台灣敦豪在瑞芳站點營運主管樣本列專科、五年以上，交每日營運與人員績效，須協調客戶及場內作業。",
+        "id": "row-3",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "一線工具",
+        "roleA": "ERP、物料需求規劃、ATP 計算與分析儀表板。核哪些是現貨與到貨排程，承諾前留預留或移除紀錄。",
+        "roleB": "WMS 管庫位、揀貨與出庫；運輸派車及追蹤工具留班次、單號及狀態。收發證據至少讓下一手找到人、時間與件數。",
+        "id": "row-4",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "核決範圍",
+        "roleA": "由公司授權的規劃人核分配、採購、調撥或交期承諾。方案擬好也要回容量與營運限制。",
+        "roleB": "現場主管依分工確認站點排程、作業量與交接。車隊或配送商的合約、受限貨品及承運規則看實際許可與責任。",
+        "id": "row-5",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "跨部門合作",
+        "roleA": "常與採購、生管、財務與業務核對需求與缺口，遇利益衝突要留決策依據。",
+        "roleB": "與倉庫、承運商、承攬人員和客服確認單號、品質與客戶回報。條件改變時追回本班與下班次。",
+        "id": "row-6",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "怎麼轉線",
+        "roleA": "帶供需規劃或跨部門工作經驗轉營運，還需站點人力、截單、實物盤點、承運與稽核。",
+        "roleB": "有出貨、庫存和調度實務可轉規劃，補預測、原物料、財務、供應商協作及跨站分配。",
+        "id": "row-7",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "實際工作代價",
+        "roleA": "臨時需求及短供常要多次重算，跨區協作有會議時差。想避開一整天追預測與交期時先看職缺的工作節奏。",
+        "roleB": "站點遇到截單高峰，現場、人力與異常一同找上來。若不想輪班或忙於現場溝通，請確認值勤頻率及替班安排。",
+        "id": "row-8",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "貨能配二十二箱，這班車只能排二十",
+    "summary": "情境模擬。補貨未到，規劃和現場各留一份可核資料。",
+    "triggerLabel": "十二月八日十五時，出貨尚未放行：",
+    "triggerBody": "三十箱需求分優先十八、一般十二；當下可揀二十二，供應商另九箱明日待收。當班可載二十，v1 現行，v2 待核。貨件尚未發車，也沒送達回簽；保留料表與出貨底單。",
+    "triggerCaveat": "所有客戶、件數、時間和權限均自編；結果只對這一班與這份需求。",
+    "rows": [
+      {
+        "stage": "重排供需",
+        "roleLabel": "供應鏈經理",
+        "verifiedFacts": "三十需求、二十二可揀，缺八；九箱待收。",
+        "openGaps": "到貨尚未確認，車位另有上限。",
+        "actionAndApproval": "提優先十八、一般四，交規劃負責人核後由計畫承辦更新。",
+        "tone": "roleA"
+      },
+      {
+        "stage": "排本班裝載",
+        "roleLabel": "運輸倉儲與配送主管",
+        "verifiedFacts": "本班最多載二十，優先十八和一般兩箱可排。",
+        "openGaps": "剩兩箱可揀留下一班，待放行且未回簽。",
+        "actionAndApproval": "值班主管核放行，出貨承辦按原單更新。",
+        "tone": "roleB"
+      },
+      {
+        "stage": "接版本更新",
+        "roleLabel": "文件承辦",
+        "verifiedFacts": "供需版與出貨原單均在。",
+        "openGaps": "交期和當班尚不能承諾已交貨。",
+        "actionAndApproval": "分別取得核准和實際回簽再更新相應狀態。",
+        "tone": "roleA"
+      }
+    ],
+    "recoveryAcceptanceTitle": "哪些數量可以對客戶說？",
+    "recoveryAcceptanceCriteria": "將到貨與現有量、可調撥及載量各列。依公司授權確認日期及交件，再按時點回覆。截單後按出貨證據登實際數，屆時等配送回簽。",
+    "defenseLayerNote": "倉儲的可揀庫存不必然可全數上車；車已放行與客戶已收各用不同原件。"
+  },
+  "payAndCerts": {
+    "title": "兩個主管職稱的保證給付怎麼核",
+    "summary": "受僱調查可用中階主管廣組比較不同產業。先把供應鏈與倉配雇主放回各自業別。",
+    "salaryHeading": "批發、倉儲與汽車貨運的中階主管廣組",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3 中階主管（經理）114 年 7 月平均經常性薪資新臺幣 98,774 元，113 年全年均在職者平均薪資所得 162.5 萬元。表 9 批發業同列 98,315 元、148.9 萬元；表 10 倉儲業為 95,843 元、140.8 萬元，汽車貨運業 78,728 元、110.4 萬元。這是產業主管廣組，含不同部門，沒有給兩個精確職名的差額，報酬也不能按美國職名換算。\n\n供應鏈職可比較固定月薪、職務加給、公司獎金及完成計畫的條件。站點除了底薪，還要看夜班、例假、服務水準或客訴指標及峰期加班；同樣寫物流主管，若負多點和客戶協議，工時與責任不同。承攬業績、代收費或貨物損失別併成個人薪資。\n\n比同城同級的保證年度額、勤務、旺季與薪資認列，列看得到的浮動檢查。能核供應決定、治理預算或獨立帶班且有責任津貼，再比相應職等；只作系統彙整或支援派工按當前條件估。問獎金評估期及低於指標時會少哪些收入。",
+    "certs": [
+      {
+        "name": "iCAP 倉管主管與供應鏈經驗",
+        "officialScope": "iCAP 倉管主管的職能基準列資材與庫存規劃、倉庫政策、庫存與盤點；供應鏈跨部門主管可另查具名實際招募。",
+        "workplaceBoundary": "職能文件可當訓練地圖。公司對預測、採購、分貨和交期承諾的權限另核。",
+        "verificationTips": "帶一份補貨或跨部門分配作品，再問哪項能獨立主責。",
+        "officialLinks": [
+          {
+            "label": "勞動部 iCAP｜倉管主管 V3",
+            "href": "https://icap.wda.gov.tw/File/datum/105041001v3.pdf#page=7"
+          },
+          {
+            "label": "聯強國際｜全球智慧供應鏈規劃經理",
+            "href": "https://www.104.com.tw/company/aldnfbc?jobsource=analysis_jobsame_b"
+          }
+        ]
+      },
+      {
+        "name": "iCAP 物流營運主管與站點任用",
+        "officialScope": "物流營運主管基準寫運輸策略與營運績效；台灣敦豪站點主管另有專科以上、相關年資等聘用條件。",
+        "workplaceBoundary": "主管抬頭、雇主條件及實際運輸法定許可是不同範圍，不能以職能基準代替。",
+        "verificationTips": "請問是按班、按站、跨站還是含承運商管理，再核值勤。",
+        "officialLinks": [
+          {
+            "label": "勞動部 iCAP｜物流營運主管 V4",
+            "href": "https://icap.wda.gov.tw/File/datum/105044001v4.pdf#page=1"
+          },
+          {
+            "label": "台灣敦豪供應鏈｜瑞芳站點營運主管",
+            "href": "https://www.104.com.tw/jobs/search/?indcat=1010000000&jobcat=2011001009&order=2&page=1&ro=0",
+            "note": "尋找瑞芳 Site Operations Leader 原雇主刊登。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿到聘用條件後逐項比",
+    "interviewChecklistQuestions": [
+      {
+        "label": "薪資拆法",
+        "question": "固定月數、獎金及輪班津貼分開算了嗎？"
+      },
+      {
+        "label": "值勤節奏",
+        "question": "截單、突發缺車與旺季值勤怎麼計？"
+      },
+      {
+        "label": "權限",
+        "question": "缺貨改承諾、現場放行及更新誰核？"
+      },
+      {
+        "label": "帶隊",
+        "question": "各職有多少人、多少站，責任如何量化？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "想替換預測版本，還是追最後一筆配送單？",
+    "summary": "先用一件可數的出貨重算庫存與車位，再選你想承擔的後續。",
+    "skillsHeading": "技能｜想負責的成果",
+    "conditionsHeading": "條件｜想維持的安排",
+    "skillsOptions": [
+      {
+        "id": "item-1",
+        "track": "roleA",
+        "label": "會抓供需差異",
+        "summary": "從需求到可揀都有時間條件。",
+        "interviewQuestions": [
+          "短供要由誰改承諾？"
+        ]
+      },
+      {
+        "id": "item-2",
+        "track": "roleA",
+        "label": "會核替代方案",
+        "summary": "讓業務、採購與站點看到同一方案。",
+        "interviewQuestions": [
+          "預測多久結一次、哪一版有效？"
+        ]
+      },
+      {
+        "id": "item-3",
+        "track": "roleB",
+        "label": "能處理當班分配",
+        "summary": "把載量、順序、剩餘及下一班寫明。",
+        "interviewQuestions": [
+          "車位臨時改時誰核？"
+        ]
+      },
+      {
+        "id": "item-4",
+        "track": "roleB",
+        "label": "會追簽收和異常",
+        "summary": "區分出貨原單、運單及送達。",
+        "interviewQuestions": [
+          "哪些責任到倉，哪些到客戶？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "item-1",
+        "track": "roleA",
+        "label": "能跨時段協調",
+        "summary": "有週會、月底或跨國會議，查實際安排。",
+        "interviewQuestions": [
+          "配合哪些時區？"
+        ]
+      },
+      {
+        "id": "item-2",
+        "track": "roleB",
+        "label": "接受實際值勤",
+        "summary": "站點有截單與交接，查晚班、休息、交通。",
+        "interviewQuestions": [
+          "旺季輪班如何分？"
+        ]
+      },
+      {
+        "id": "item-3",
+        "track": "roleB",
+        "label": "能帶例行檢查",
+        "summary": "團隊要按流程交件，也會臨時少人。",
+        "interviewQuestions": [
+          "管人與做表各在什麼時段？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "供應商說明天到但未確認，你負責改採購、需求分配，還是只提供建議？",
+      "如果一車仍待放行，誰能調度，何時可以登錄已出貨？"
+    ],
+    "crossTrackNote": "也可查物料規劃、庫存管理或承運協調職缺，拿交付物分辨跨節點統籌與現場作業。",
+    "offlinePrintHint": "紙上各選一項技能和條件，拿實際職缺確認。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜三十箱需求、二十二箱貨、二十個車位",
+    "summary": "五分鐘任選一軌。公開庫存文件分實體可用量與預留；行政院公共工程委員會驗收紀錄有日期、單號、數量與簽章欄，可比文件用途。本題件數、優先與權限自編。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開工作材料：",
+    "publicLinks": [
+      {
+        "label": "Microsoft｜倉儲管理中的預留",
+        "href": "https://learn.microsoft.com/zh-tw/dynamics365/supply-chain/warehousing/reservations-in-warehouse-management"
+      },
+      {
+        "label": "工程會｜驗收紀錄表",
+        "href": "https://www.pcc.gov.tw/downloadFile?fpath=VXBsb2FkLzI5Ny9yZWxmaWxlLzAvNTMxOC82YmI2NWZkMy1lZDMzLTQ0MGEtYTcxMC00MTFkN2E5MzNlMTgucGRm&sname=em27.pdf#page=1",
+        "note": "核日期、案號、數量摘要、結果和簽章。"
+      },
+      {
+        "label": "Microsoft｜庫存變更排程與可承諾量",
+        "href": "https://learn.microsoft.com/zh-tw/dynamics365/supply-chain/inventory/inventory-visibility-available-to-promise"
+      }
+    ],
+    "factSummaryHeading": "離線資料：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：十二月八日十五時，需求優先十八、一般十二。當下可揀二十二，另九箱明日待收；車可載二十。v1 與原單留，v2 未核，未發車無回簽。"
+      },
+      {
+        "text": "A 軌卡：從現有量算短缺及占需求的比例，先列優先十八、一般四；九箱依實收再寫。規劃負責人核，計畫承辦更新。"
+      },
+      {
+        "text": "B 軌卡：本班按二十箱排優先十八、一般二；兩箱可揀留下一班。算本班可載占可揀比，值班主管核放行，出貨承辦按原單登錄，沒回簽不記送達。"
+      }
+    ],
+    "taskA": {
+      "title": "A軌｜短供與補貨計畫",
+      "instruction": "寫時點、兩種需求、可揀、待收、載量與原件、版本、配送狀態。算短缺與比率，列分配和核／更新人。"
+    },
+    "taskB": {
+      "title": "B軌｜班次出貨交接",
+      "instruction": "寫時點、兩種需求、可揀、待收、載量與原件、版本、配送狀態。算可載比例與本班排箱、留待誰，再寫核／更新人。"
+    },
+    "rubricTitle": "展開評分與雙軌樣答",
+    "rubricHeading": "各軌四個核對點",
+    "rubricPassRule": "所選軌道同時符合共用兩點及該軌兩點即可。",
+    "rubricItems": [
+      "共用：十二月八日十五時，優先十八、一般十二；可揀二十二、待收九、車載二十。",
+      "共用：v1、原單留；v2 未核，未發車無回簽。",
+      "A軌：缺 30−22＝8，8÷30 約 26.7%，分優先十八、一般四；九箱等實收。",
+      "A軌：規劃負責人核，計畫承辦更新。",
+      "B軌：20÷22 約 90.9%；排優先十八、一般二，另可揀兩箱留下一班。",
+      "B軌：值班主管核放行，出貨承辦按原單更新，仍未送達。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "十二月八日十五時，優先十八、一般十二；可揀二十二、九箱明日待收、車載二十。v1 與原單留，v2 未核，未發車無回簽。短缺 30−22＝8，缺口 8÷30 約 26.7%；提優先十八、一般四，九箱等實收，規劃負責人核，計畫承辦更新。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "十二月八日十五時，需求優先十八、一般十二；可揀二十二、九明日待收、車載二十。v1 及原單留，v2 未核，未發車無回簽。可載 20÷22 約 90.9%，排優先十八、一般二；餘兩箱可揀留下一班。值班主管核放行，出貨承辦按原單更新，沒回簽不記送達。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週交一份補貨或站點交接作品",
+    "summary": "公開手冊可讀，離線建表也能練；所有資料只用自編代號。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "供應鏈經理",
+        "badge": "供應鏈經理",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交可用量欄位表。查 Microsoft 日別現有量與 ATP 說明，離線寫品號、日期、可揀、需求、待到。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交三天補貨試算。用本題二十二現貨、九待收，再自編另兩天的需求與兩段到貨狀態，按天算缺口。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交優先序決策便條。用兩類物流承諾及未確認供應商，列核准、備用分配與何時改承諾。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交供應方案核對。用試算表或紙面附版本、缺口、何時轉入現有量，請同伴查一筆重複計入。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "運輸倉儲與配送主管",
+        "badge": "運輸倉儲與配送主管",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交出貨狀態帳。工程會驗收表的案號、日期、數量及簽章可當欄位範例，離線改成運單、出貨日期、箱數及收貨回簽，增待放行欄。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交車位／箱數表。用當班二十與可揀二十二，另加兩份匿名單，讓人能重算待裝。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交一頁班次差異報告。依 iCAP 物流營運主管的績效欄，自編錯單、待裝、已出及已回簽，列負責與截止時間。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交出貨轉班紀錄。讓同伴對三筆每筆找原件、狀態、放行人及回簽；發現未收到時能留下一手。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "把選擇落到下一步",
+    "summary": "先說你想選供需端、倉配端或混合，再找實際職缺和考核方式。",
+    "cards": [
+      {
+        "id": "compare",
+        "href": "/zh-TW/career/compare",
+        "meta": "換職業",
+        "badge": "比較兩職",
+        "tone": "roleA",
+        "title": "換兩份物流職缺來比",
+        "description": "從產銷規劃、站點或庫存找兩個可見交付物。",
+        "purposeHint": "從產銷規劃、站點或庫存找兩個可見交付物。",
+        "ctaLabel": "前往職業對比"
+      },
+      {
+        "id": "worksheet",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet",
+        "meta": "留證據",
+        "badge": "探索工作表",
+        "tone": "neutral",
+        "title": "記下截單和權限",
+        "description": "把加班、班別、配貨與覆核來源留給面談。",
+        "purposeHint": "把加班、班別、配貨與覆核來源留給面談。",
+        "ctaLabel": "打開探索工作表"
+      },
+      {
+        "id": "holland",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "meta": "看興趣",
+        "badge": "何倫 60 題",
+        "tone": "accent",
+        "title": "看分析或帶班偏好",
+        "description": "何倫 60 題可整理喜歡的規劃、協作與現場活動。",
+        "purposeHint": "何倫 60 題可整理喜歡的規劃、協作與現場活動。",
+        "ctaLabel": "開始何倫 60 題"
+      },
+      {
+        "id": "career94",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "meta": "看條件",
+        "badge": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "看值勤與跨時區條件",
+        "description": "用職業測試核對時間、現場與跨部門工作。",
+        "purposeHint": "用職業測試核對時間、現場與跨部門工作。",
+        "ctaLabel": "前往職業測試"
+      }
+    ],
+    "profileLinksLabel": "分別查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "供應鏈經理",
+        "href": "/zh-TW/career/jobs/supply-chain-managers"
+      },
+      {
+        "label": "運輸倉儲與配送主管",
+        "href": "/zh-TW/career/jobs/transportation-storage-and-distribution-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "我該選供應鏈還是物流營運？",
+      "answer": "想整合預測、採購、供給與區域分配先看供應鏈；偏好站點績效、班組與交接看運輸倉配。"
+    },
+    {
+      "id": "entry",
+      "question": "一般物流工作經驗能直接當主管嗎？",
+      "answer": "先查職位要領全鏈計畫或帶站點。聯強規劃樣本列大學以上、五年以上，敦豪站點樣本列專科、五年以上；再核團隊與系統經驗，工作資格用實際招募。"
+    },
+    {
+      "id": "authority",
+      "question": "站點說今天可以上車，供應鏈能承諾送達嗎？",
+      "answer": "車位只說明可排。先核貨與放行這兩份原件，以及承運約定，實際到件再查配送回簽。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "怎麼比供應鏈和倉配主管年薪？",
+      "answer": "把固定月額、保證月數、輪班津貼與績效分開。查有無跨區供需、承運或班組責任和職等；只管一張表或行政按支援估。同城同級加總保證年額，連旺季工時與夜班一起看。"
+    },
+    {
+      "id": "workday",
+      "question": "供應鏈也是天天進倉庫嗎？",
+      "answer": "有的偏工廠或站點，有的在辦公室做供需。問現場、遠距、出差或跨時段會議，並查考核主要看哪張表。"
+    },
+    {
+      "id": "transition",
+      "question": "站點轉供應鏈，最先練哪張表？",
+      "answer": "用物料、現有量、已分配、待收到時間與需求做一份三日試算；後面再補預測及供應商交期協調。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年工具能自動安排新車和承諾嗎？",
+      "answer": "庫存能見度可依更新排程計算 ATP，倉配工具可追單號與配送狀態。待到貨、實際車位放行、例外分配和收貨證據仍由人核。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "職類別薪資調查",
+      "links": [
+        {
+          "label": "勞動部發布及定義",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "表 3｜中階主管",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "表 9｜批發業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=99"
+        },
+        {
+          "label": "表 10｜汽車貨運業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=105"
+        },
+        {
+          "label": "表 10｜倉儲業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=109"
+        }
+      ]
+    },
+    {
+      "id": "hire",
+      "title": "臺灣具名用人",
+      "links": [
+        {
+          "label": "聯強國際｜全球智慧供應鏈規劃經理",
+          "href": "https://www.104.com.tw/company/aldnfbc?jobsource=analysis_jobsame_b"
+        },
+        {
+          "label": "台灣敦豪供應鏈｜瑞芳站點營運主管",
+          "href": "https://www.104.com.tw/jobs/search/?indcat=1010000000&jobcat=2011001009&order=2&page=1&ro=0",
+          "note": "尋找瑞芳 Site Operations Leader 原雇主刊登。"
+        }
+      ]
+    },
+    {
+      "id": "logistics",
+      "title": "物流職能、出貨及庫存原件",
+      "links": [
+        {
+          "label": "勞動部 iCAP｜倉管主管 V3",
+          "href": "https://icap.wda.gov.tw/File/datum/105041001v3.pdf#page=7"
+        },
+        {
+          "label": "勞動部 iCAP｜物流營運主管 V4",
+          "href": "https://icap.wda.gov.tw/File/datum/105044001v4.pdf#page=1"
+        },
+        {
+          "label": "勞動部 iCAP｜職能基準一覽",
+          "href": "https://icap.wda.gov.tw/ap/get_file.php?c=%E8%81%B7%E8%83%BD%E5%9F%BA%E6%BA%96%E4%B8%80%E8%A6%BD%E8%A1%A8.pdf&e=20261111172732.pdf&t=download#page=17"
+        },
+        {
+          "label": "PChome 商店街｜出貨管理手冊",
+          "href": "https://img.pcstore.com.tw/store_ad/class02/systembook/201607/CH13.pdf#page=2",
+          "note": "看物流商、出貨單號和傳回的配送狀態。"
+        },
+        {
+          "label": "工程會｜驗收紀錄表",
+          "href": "https://www.pcc.gov.tw/downloadFile?fpath=VXBsb2FkLzI5Ny9yZWxmaWxlLzAvNTMxOC82YmI2NWZkMy1lZDMzLTQ0MGEtYTcxMC00MTFkN2E5MzNlMTgucGRm&sname=em27.pdf#page=1",
+          "note": "核日期、案號、數量摘要、結果和簽章。"
+        },
+        {
+          "label": "Microsoft｜倉儲管理中的預留",
+          "href": "https://learn.microsoft.com/zh-tw/dynamics365/supply-chain/warehousing/reservations-in-warehouse-management"
+        },
+        {
+          "label": "Microsoft｜庫存變更排程與可承諾量",
+          "href": "https://learn.microsoft.com/zh-tw/dynamics365/supply-chain/inventory/inventory-visibility-available-to-promise"
+        }
+      ]
+    }
+  ]
+}

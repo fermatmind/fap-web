@@ -1,0 +1,580 @@
+{
+  "pairId": "subway-and-streetcar-operators-vs-traffic-technicians",
+  "locale": "en",
+  "title": "Subway and Streetcar Operators vs. Traffic Technicians: Moving Passengers or Measuring Traffic?",
+  "shortTitle": "Rail Operator vs. Traffic Technician",
+  "description": "Compare passenger rail operations with traffic data collection, including pay, training, work conditions, and a five-minute record-reading exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "At 6:15 a.m. in a simulated U.S. transit morning, an operator is responsible for an assigned passenger trip while a traffic technician prepares a count for a transportation study. The operator works inside a service and communications chain; the technician builds evidence about road movement for a reviewer. Compare the pressure of a live passenger schedule with the patience needed to check and explain data.",
+    "roleA": {
+      "badgeTitle": "Subway and Streetcar Operator",
+      "riasecLabel": "Holland RCS",
+      "aliases": "Subway operator; streetcar operator; light rail operator",
+      "keywords": "Passenger service, rail vehicle, radio communication, trip records"
+    },
+    "roleB": {
+      "badgeTitle": "Traffic Technician",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Traffic technician",
+      "keywords": "Traffic counts, field observations, data quality, engineering support"
+    },
+    "interviewBoundaryTitle": "Two questions that expose the difference",
+    "interviewBoundaryQuestions": [
+      "For the operator: What training and authorization must a new employee complete before working a passenger trip, and how are reports handed to the rail control center?",
+      "For the technician: Who chooses the study method and reviews the count, and what does a new technician actually deliver?"
+    ],
+    "riasecBoundaryNote": "These Holland labels describe site interest patterns, not qualifications, ability, or a prediction of hiring. Use them to generate questions about tasks you want to explore."
+  },
+  "topology": {
+    "title": "From a passenger trip to a traffic study",
+    "summary": "Both roles deal with transportation movement, but their immediate outputs are different. The operator works within a service and communications chain; the technician creates usable observations for a study. A traffic engineer or another designated decision maker determines what to do with the study.",
+    "ariaLabel": "Three steps for a rail operator and three steps for a traffic technician, with separate information handoffs",
+    "leftZoneTitle": "Operator: passenger service",
+    "leftSteps": [
+      {
+        "title": "Prepare for an assigned trip",
+        "detail": "Learn the agency’s vehicle, route, communications, and reporting procedures through its training process. The agency determines when an employee is qualified for specific duties."
+      },
+      {
+        "title": "Operate and communicate",
+        "detail": "Operate the assigned rail vehicle under the employer’s rules and communicate service information through the prescribed channel, which may include a two-way radio and rail control center."
+      },
+      {
+        "title": "Document the event",
+        "detail": "Record relevant trip or incident information according to the agency’s requirements. The record supports a later review; it does not by itself establish a recurring road traffic pattern."
+      }
+    ],
+    "centerZoneTitle": "Shared object: movement and a usable record",
+    "upperBridge": {
+      "title": "Service observation",
+      "line1": "A trip record can describe a particular service event.",
+      "line2": "Its time, location, and reporting context matter."
+    },
+    "lowerBridge": {
+      "title": "Study observation",
+      "line1": "A count describes the traffic and period actually observed.",
+      "line2": "The reviewer decides whether the material answers the study question."
+    },
+    "rightZoneTitle": "Technician: traffic evidence",
+    "rightSteps": [
+      {
+        "title": "Define the observation",
+        "detail": "Work from an assigned study question, location, period, and method. A turning-movement count, for example, distinguishes movements and time intervals rather than treating every vehicle as one undifferentiated total."
+      },
+      {
+        "title": "Collect and check",
+        "detail": "Use the assigned traffic counter or recording method, organize observations, and check the resulting fields for missing periods or inconsistent entries. Field assignments and tools depend on the employer and project."
+      },
+      {
+        "title": "Deliver for review",
+        "detail": "Prepare a count, table, or summary that preserves the measurement period and unresolved gaps. A traffic engineer or other authorized reviewer evaluates the evidence; technician status alone does not confer engineering approval authority."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences that affect the decision",
+    "summary": "The first four rows show the work itself. Expand the remaining four for entry, authority, work conditions, and career questions.",
+    "roleAColumn": "Subway and streetcar operator",
+    "roleBColumn": "Traffic technician",
+    "expandButtonLabel": "Show 4 more: entry, authority, conditions and career growth",
+    "collapseButtonLabel": "Hide entry, authority, conditions and career growth",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "An assigned passenger trip and the service or incident information required by the agency. The work happens in the rhythm of service, with passengers and control staff affected by clear communication.",
+        "roleB": "A usable traffic count, observation record, or study summary. The product must identify what was measured, where and when, so a reviewer can assess whether it answers the question.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and project cycle",
+        "roleA": "A transit agency or rail-service employer assigns vehicles, routes, schedules, training, and communications. Passenger service creates a recurring operating cycle rather than a single finished study.",
+        "roleB": "A city, public works department, or transportation organization may need traffic data for a specific study or continuing program. Assignments move from study design to collection, checking, and delivery.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "Light rail vehicle or other assigned rail vehicle, route and operating information, two-way radio, and an incident report. The particular equipment and procedures belong to the employer.",
+        "roleB": "Traffic counter, turning-movement count sheet, spreadsheet, and study instructions. The Manual on Uniform Traffic Control Devices, or MUTCD, is a reference for traffic control devices; reading it does not authorize a technician to change a device.",
+        "defaultVisible": true
+      },
+      {
+        "id": "decisions",
+        "dimension": "Judgment and handoff",
+        "roleA": "The operator communicates observations and follows agency instructions. A rail control center and the agency’s rules define who may direct or approve operational decisions.",
+        "roleB": "The technician preserves the count and its limitations and forwards it for review. A traffic engineer or other designated official owns the decision assigned to that person.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and entry",
+        "roleA": "A high school diploma or equivalent and employer training are a national starting point in BLS occupational data, not a guarantee of selection. An agency can add driving, medical, testing, and qualification requirements.",
+        "roleB": "National occupational data also identify high school education and on-the-job training as a typical starting point. A particular employer can require a driver license or other education and experience; check the actual posting.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Licensing and approval",
+        "roleA": "A driver license, agency training and authorization for a particular vehicle are separate questions. Minnesota Metro Transit lists conditions for one operator vacancy; verify the hiring agency’s requirements.",
+        "roleB": "A technician’s work and a licensed engineer’s title or authority are separate. California describes traffic engineering as a title act; that statement alone does not define every technician’s permitted work or an engineer’s signing authority.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and reasons to reconsider",
+        "roleA": "A scheduled service job can mean early, late, weekend, or other assigned shifts, sustained attention, and passenger-facing pressure. If a fixed sleep routine or freedom to leave the workstation is essential, examine the actual schedule before committing.",
+        "roleB": "A study can combine desk work with outdoor observation, travel to locations, and work at times selected for the count. If weather, roadside settings, repetitive checking, or a study deadline would be unacceptable, ask how this employer assigns and supports those tasks.",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "Career development",
+        "roleA": "Experience can deepen familiarity with service, communication, and incident reporting. A move to training, supervision, or another assignment depends on a vacancy and the employer’s requirements; it is not automatic.",
+        "roleB": "A technician can build stronger data collection, quality checking, and study documentation skills. An engineering title, professional license, or approval role has separate education, examination, experience, and state requirements where required.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A simulated handoff using a real transportation record",
+    "summary": "The Federal Railroad Administration inventory for crossing 597762E is a real record of a railroad passing under a public road. The exchange below is an editorial simulation for understanding records; it does not describe an actual service disruption, streetcar crossing, or proposed change.",
+    "triggerLabel": "Simulated request: ",
+    "triggerBody": "A transit planning manager asks two staff members to prepare a paper briefing about what the inventory can and cannot establish. The manager is the simulated decision owner for accepting the briefing. An operator prepares the service-record perspective; a technician prepares a data-quality note. Neither is asked to direct a vehicle, change a signal, visit the site, or operate equipment.",
+    "triggerCaveat": "The inventory marks the railroad as passing beneath the road and lists an average of 48 passenger trains per day. Transit is not checked, and the transit-train count and count year fields are blank. Those entries do not establish zero transit service, an at-grade streetcar crossing, or current conditions.",
+    "rows": [
+      {
+        "stage": "1. Operator perspective",
+        "roleLabel": "Rail operator",
+        "tone": "roleA",
+        "verifiedFacts": "The inventory is a railroad crossing record, not a trip log. Its 48 figure is a recorded average daily passenger-train count; the source does not identify it as a streetcar count.",
+        "openGaps": "There is no agency trip record in this exercise and no demonstrated connection between this location and a particular transit trip.",
+        "actionAndApproval": "The simulated operator labels those gaps in a short briefing for the planning manager. No service instruction or operational approval is implied."
+      },
+      {
+        "stage": "2. Technician perspective",
+        "roleLabel": "Traffic technician",
+        "tone": "roleB",
+        "verifiedFacts": "The source identifies a railroad underpass beneath the road and leaves the transit count and its year blank. A blank or unchecked field must retain its original status in the summary.",
+        "openGaps": "The record alone cannot establish present-day conditions or explain a pattern of road delay. The exercise provides no turning-movement counts.",
+        "actionAndApproval": "The simulated technician presents the source, field meanings, and missing information to the planning manager, without proposing field collection or changing traffic controls."
+      },
+      {
+        "stage": "3. Acceptance",
+        "roleLabel": "Planning manager",
+        "tone": "roleB",
+        "verifiedFacts": "The two short notes address different questions: trip evidence versus a transportation inventory and its data limits.",
+        "openGaps": "Any real-world operational or engineering decision would require its own current evidence, authority, and procedures.",
+        "actionAndApproval": "For this paper exercise only, the simulated manager accepts the briefing when the source, railroad-under-road geometry, 48-train denominator, blank fields, and unresolved current conditions are all accurately stated."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What counts as completing the simulation?",
+    "recoveryAcceptanceCriteria": "Completion means the manager can distinguish a documented field from an inference and can see which questions remain unanswered. There is no instruction here to stop, resume, or alter a real transportation service.",
+    "defenseLayerNote": "A strong handoff keeps the original record, the simulated roles, and any future decision separate. The exercise tests communication and evidence handling, not operational readiness."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry costs, and qualification boundaries",
+    "summary": "National wage distributions are useful for context; a written offer and its training terms determine the cash flow you can actually compare.",
+    "salaryHeading": "Read the five wage points before comparing offers",
+    "salaryBody": "In the May 2025 U.S. OEWS estimates, the operator’s 10th-percentile annual wage of $55,180 is below the traffic technician median of $59,090, even though the operator median is higher. The five points, from the 10th through the 90th percentile, are $55,180, $61,980, $86,380, $90,140, and $90,140 for subway and streetcar operators; for traffic technicians they are $39,090, $46,440, $59,090, $75,850, and $85,130. The equal upper operator values are reported values, not a copying error. These are national estimates for two distinct detailed occupations in the same year and unit, covering OEWS employees’ straight-time gross pay; they exclude overtime premiums and benefits and do not cover self-employed workers. The medians can be subtracted descriptively, yielding $27,290, but that difference does not predict the gap between two individual offers or explain its causes.\n\nA rail operator’s offer can combine a base hourly rate with paid training and negotiated or employer-defined shift premiums. A Minnesota Metro Transit posting lists an initial 2026 rate of $29.70 an hour and 13 weeks of paid training; it is one employer example, not a Minnesota-wide rule or a current open-offer guarantee. A Billings, Montana, traffic technician posting lists $25.9517–$34.7469 an hour for that 2025 vacancy and a driver-license hiring condition. The postings differ in year, employer, and job terms and should not be treated as matched offers. On either route, ask whether training time is paid, whether the quoted wage changes after qualification, and whether a premium is guaranteed or depends on assignments.\n\nFor a same-city, comparable-level offer, calculate base hourly rate times guaranteed paid hours, then show expected overtime and shift premiums separately rather than assuming them. Add the employee cost of health coverage, retirement terms, commute, required equipment, and unpaid training; compare paid time off on the same basis. If considering a degree, subtract grants from tuition and fees and include borrowing costs and time without full-time wages. If considering an apprenticeship or other paid training, use its written pay progression and any fees rather than assuming every program is paid or that either occupation requires an apprenticeship. For an illustrative five-year comparison, four study years at $15,000 plus a $42,000 work year total $102,000; subtract $40,000 net tuition to leave $62,000. Five paid-work years at $40,000 less $2,000 in fees leave $198,000, a $136,000 difference under these assumptions. Taxes, living costs and debt payments are additional; neither posting predicts this outcome.",
+    "certs": [
+      {
+        "name": "Texas professional engineer license",
+        "officialScope": "The Texas engineering board describes education, examinations and qualifying experience as central elements of professional engineer licensure, with specific rules and potential waivers.",
+        "workplaceBoundary": "A traffic technician is not automatically a licensed engineer, and this pathway is not a requirement for every technician position.",
+        "verificationTips": "Check the current Texas board rules for the actual engineering title and responsibilities.",
+        "officialLinks": [
+          {
+            "label": "Texas engineering board: licensing FAQ",
+            "href": "https://pels.texas.gov/lic_faq.htm"
+          }
+        ]
+      },
+      {
+        "name": "California traffic engineering title",
+        "officialScope": "California’s engineering board explains that traffic engineering is a title act and addresses the distinction between civil and traffic engineering experience.",
+        "workplaceBoundary": "A technician title does not itself establish an engineering license, a right to use a protected title, or authority to approve a specific design.",
+        "verificationTips": "Consult the California board and employer for the specific title and work.",
+        "officialLinks": [
+          {
+            "label": "California engineering board: FAQ 50",
+            "href": "https://www.bpelsg.ca.gov/applicants/faq"
+          }
+        ]
+      },
+      {
+        "name": "Minnesota employer training and license example",
+        "officialScope": "The Metropolitan Council light rail operator posting describes paid training and driver-credential conditions for that vacancy.",
+        "workplaceBoundary": "This is a named employer’s job requirement, not a rule governing every Minnesota transit operator or every U.S. system.",
+        "verificationTips": "Check the live vacancy and the agency’s current qualification process.",
+        "officialLinks": [
+          {
+            "label": "Metropolitan Council: light rail operator posting",
+            "href": "https://www.governmentjobs.com/careers/metrocouncil/jobs/newprint/5369079"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare an actual offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Training",
+        "question": "Which training hours are paid and which qualifications are required before assignment?"
+      },
+      {
+        "label": "Grade",
+        "question": "Which service or study responsibilities determine the employer’s level and review?"
+      },
+      {
+        "label": "Hours",
+        "question": "How are shifts, paid hours, premiums and benefits calculated?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Use the two lists independently. A skill can be learned; a condition may be something you decide not to accept. Neither list produces a hiring score or a career verdict.",
+    "skillsHeading": "Tasks you want to practice",
+    "skillsOptions": [
+      {
+        "id": "communication",
+        "track": "roleA",
+        "label": "Concise operational communication",
+        "summary": "Practice distinguishing an observed fact from an assumption and giving the recipient a clear time, location, and question. This is a paper communication exercise, not practice directing a train.",
+        "interviewQuestions": [
+          "How does a new operator learn the agency’s radio and reporting procedures?"
+        ]
+      },
+      {
+        "id": "routine",
+        "track": "roleA",
+        "label": "Following a structured service process",
+        "summary": "Consider whether you can sustain attention through repeated procedures while remaining ready to communicate an unusual event.",
+        "interviewQuestions": [
+          "How are trainees evaluated before an independent assignment?"
+        ]
+      },
+      {
+        "id": "counts",
+        "track": "roleB",
+        "label": "Counting and checking data",
+        "summary": "Try organizing a small, clearly labeled table and checking whether each time interval and movement has an entry. Missing observations must remain missing rather than become zeros.",
+        "interviewQuestions": [
+          "What does a completed count look like, and who checks it?"
+        ]
+      },
+      {
+        "id": "summary",
+        "track": "roleB",
+        "label": "Writing a study limitation",
+        "summary": "Practice explaining the measurement, its period, and one conclusion the available data cannot support. This is useful when a reader must decide whether a dataset answers a study question.",
+        "interviewQuestions": [
+          "Does the technician prepare the summary, and how does a traffic engineer review it?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to evaluate separately",
+    "conditionsOptions": [
+      {
+        "id": "shift",
+        "track": "roleA",
+        "label": "Assigned service hours",
+        "summary": "Look at the actual start times, weekends, schedule-selection process, and commute. A wage premium may not compensate for a schedule that you cannot sustain.",
+        "interviewQuestions": [
+          "How are schedules assigned to new operators, and when can they change?"
+        ]
+      },
+      {
+        "id": "passengers",
+        "track": "roleA",
+        "label": "Passenger-facing responsibility",
+        "summary": "Consider the demands of sustained attention and communication with passengers and control staff during service, including how you would handle pressure within a structured support system.",
+        "interviewQuestions": [
+          "What support is available when an operator reports a service or passenger issue?"
+        ]
+      },
+      {
+        "id": "outdoor",
+        "track": "roleB",
+        "label": "Field and desk mix",
+        "summary": "Ask about travel, outdoor observations, weather, and the share of an assignment spent organizing records. A single vacancy cannot establish the balance across the occupation.",
+        "interviewQuestions": [
+          "For this job, what are examples of field assignments and desk deliverables?"
+        ]
+      },
+      {
+        "id": "review",
+        "track": "roleB",
+        "label": "Working under review",
+        "summary": "A technician may contribute important data without owning the final engineering decision. Decide whether that separation is satisfying and whether the role provides feedback on your work.",
+        "interviewQuestions": [
+          "Who reviews the data and explains corrections to a new technician?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which tasks will I perform during the first three months, and which require additional qualification?",
+      "What is paid during training, and how are hours and premiums shown in the written offer?",
+      "What would a good first-year deliverable look like, and who reviews it?"
+    ],
+    "crossTrackNote": "If you like both tracks, compare the task you would repeat and the condition you would have to accept. You do not need to convert the two lists into a single score.",
+    "offlinePrintHint": "Print or copy the questions and add the employer’s written answers next to them."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute record-reading challenge",
+    "summary": "Use the public record or offline facts to prepare one paper handoff. The manager, request and staff roles are simulated. No vehicle movement, signal change, site visit or physical work.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public original: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "FRA crossing inventory 597762E",
+        "href": "https://safetydata.fra.dot.gov/OfficeofSafety/PublicSite/Crossing/Crossing.aspx?phasetype=C&rpttype=I&txtcrossingnum=597762E",
+        "note": "Inventory page 1 identifies the road–rail arrangement and train information; use the offline facts if the original is unavailable."
+      }
+    ],
+    "factSummaryHeading": "Offline record card: ",
+    "factSummary": "The railroad passes under the public road: the inventory marks RR Under. The record lists an average of 48 passenger trains per day. Transit is not checked; the transit-train count and count year are blank.\n\nThe document does not establish that this is an at-grade streetcar crossing, that transit service is zero, or that the count describes present conditions. No trip log, delay measurement, or turning-movement count is supplied.",
+    "taskA": {
+      "title": "Track A: operator’s briefing",
+      "instruction": "Write a short note to the simulated planning manager. Identify what the inventory actually reports, separate it from a trip record, and state one missing item needed to discuss a particular passenger trip. Do not issue an operating instruction."
+    },
+    "taskB": {
+      "title": "Track B: technician’s briefing",
+      "instruction": "Write a short note to the same manager. Identify the road–rail arrangement, preserve the count and blank fields accurately, and name one reason the record cannot answer a road-delay question. Do not recommend changing a traffic device."
+    },
+    "rubricTitle": "Six checks; four apply to each track",
+    "rubricHeading": "Check your chosen handoff",
+    "rubricPassRule": "Check both Common items and the two items for your chosen track.",
+    "rubricItems": [
+      "Common: Identify the real record as a railroad passing under a road, not an at-grade streetcar crossing.",
+      "Common: Report 48 as an average daily passenger-train count and keep current conditions unknown.",
+      "Track A: Explain that the inventory is not a trip log and does not establish a particular trip event.",
+      "Track A: Ask for a relevant trip record and address the simulated planning manager without directing service.",
+      "Track B: State that Transit is unchecked and the transit count and count year are blank, without converting them to zero.",
+      "Track B: Explain that no road-delay or turning-movement data are supplied and avoid a traffic-control instruction."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "To the planning manager: The FRA record describes a railroad under a public road, not an at-grade streetcar crossing. It lists an average of 48 passenger trains per day, but does not establish current conditions or identify a particular streetcar trip. This inventory is not a trip log and cannot show whether a specific passenger service was delayed. Please obtain the relevant agency’s trip record, including its time and location, before discussing that event. This note requests information only; it gives no operating instruction.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "To the planning manager: The inventory records a railroad under a public road and an average of 48 passenger trains per day; it does not establish current conditions. Transit is unchecked, while the transit-train count and its year are blank. I would preserve those statuses rather than report zero transit. The document contains no road-delay measurement or turning-movement count, so it cannot answer whether traffic is delayed or how a movement contributes. This is a data-limit note, not a recommendation to change a traffic control device."
+  },
+  "tools": {
+    "title": "Choose one useful next step",
+    "summary": "These tools answer different questions. Select the one that fits your present decision; there is no need to take both assessments in sequence.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Holland 60",
+        "tone": "neutral",
+        "title": "Start with work interests",
+        "description": "Explore the kinds of activities you may want to learn more about.",
+        "purposeHint": "Useful when you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "Career 94",
+        "tone": "accent",
+        "title": "Consider work-style conditions",
+        "description": "Explore work preferences and conditions alongside the actual requirements of a role.",
+        "purposeHint": "Useful when the working environment is your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Put another pair of occupations side by side to clarify their different outputs and responsibilities.",
+        "purposeHint": "Useful when you already have two alternatives.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Interest worksheet",
+        "tone": "roleB",
+        "title": "Record your next questions",
+        "description": "Turn what you learned into a short list of questions and actions.",
+        "purposeHint": "Useful before an interview or further research.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Subway and streetcar operators",
+        "href": "/en/career/jobs/subway-and-streetcar-operators"
+      },
+      {
+        "label": "Traffic technicians",
+        "href": "/en/career/jobs/traffic-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Which role should I choose if I enjoy transportation?",
+      "answer": "Choose the operator path to explore the responsibility and rhythm of passenger rail service; choose the technician path to explore measuring and documenting traffic for a study. The operator’s immediate product is an assigned service and required reports. The technician’s product is evidence that a reviewer can use, such as a count with its location and time period. If both appeal, compare the actual schedule and first-year tasks before choosing a training route."
+    },
+    {
+      "id": "pay-structure",
+      "question": "How should I compare pay and advancement beyond the national median?",
+      "answer": "Compare the written base rate, paid hours, premiums, benefits, and training terms before comparing headline annual figures. For an operator, a posted shift differential may depend on the assigned schedule; for a technician, a pay range may depend on the employer’s classification. Ask whether additional vehicle qualifications, study responsibilities, technical depth, or a relevant professional credential affect that employer’s grade or pay review, without assuming any one skill guarantees a higher ceiling. Avoid a role that promises development but offers only copying records with no exposure to the service or study deliverable. For two local offers at a similar level, put guaranteed hours, training pay, premiums, benefit costs, commute, education debt, and paid leave on the same annual worksheet."
+    },
+    {
+      "id": "education",
+      "question": "Do I need a four-year degree or an apprenticeship?",
+      "answer": "A four-year degree is not the national typical entry-level education identified by BLS for either occupation, and neither title by itself establishes an apprenticeship requirement. Employer selection and training requirements still matter. Paid agency training can produce earnings while learning; a college program can create tuition and borrowing costs but may support a different longer-term goal. Compare the net cost and written training terms rather than assuming either route automatically produces a better five-year outcome."
+    },
+    {
+      "id": "license",
+      "question": "Does an operator need a commercial license, and does a technician need an engineering license?",
+      "answer": "A transit agency’s driver-credential condition, vehicle qualification and an engineering license are different requirements. One Minnesota Metro Transit vacancy specifies its own driver and training conditions; that does not establish a national rail-operator license. California’s engineering board describes traffic engineering as a title act. For a professional engineering license, NCEES describes a common education, examination and experience path; Texas sets its own requirements and exceptions. Neither board rule means every traffic technician holds a PE. Check the target employer, work and jurisdiction."
+    },
+    {
+      "id": "automation",
+      "question": "What can AI or automation actually help with in 2026?",
+      "answer": "A spreadsheet assistant can help summarize a workbook, identify patterns, or suggest formulas, but its output still needs checking against the underlying data. Microsoft describes those Excel capabilities; that source does not establish adoption rates, labor displacement, or safety performance in either occupation. A technician must still verify what was counted and whether missing fields were interpreted correctly. An operator’s real-time responsibilities and any control-center decisions remain with people acting under their agency’s procedures; a generated summary is not an operational instruction."
+    },
+    {
+      "id": "transfer",
+      "question": "Can experience in one role help me move to the other?",
+      "answer": "Yes, record keeping and clear communication can be useful in either direction, but a transfer does not erase the new role’s entry requirements. An operator exploring traffic work can build data organization and count-interpretation skills. A technician exploring rail service must meet the hiring agency’s selection, training, and vehicle qualification requirements. Use the individual profiles and a current posting to identify the actual gap."
+    },
+    {
+      "id": "working-conditions",
+      "question": "Which job is easier to fit around a stable personal schedule?",
+      "answer": "Neither national title guarantees a particular schedule. Passenger service requires an assigned operating schedule, while a traffic study may need observation at a selected period and can include outdoor work. Ask for an example of a new employee’s schedule, how assignments change, and whether travel or overtime is expected. Then compare those details with your commute, sleep, and caregiving commitments."
+    },
+    {
+      "id": "cash-flow",
+      "question": "How can education and paid training affect five-year cash flow?",
+      "answer": "In the hypothetical example above, four study years at $15,000 plus a $42,000 work year, less $40,000 net tuition, leave $62,000. Five paid-work years at $40,000 less $2,000 fees leave $198,000, a $136,000 difference under those assumptions. Actual wages, training terms, living costs, taxes and debt can change the result."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "U.S. occupational tasks and entry",
+      "links": [
+        {
+          "label": "O*NET: Subway and Streetcar Operators",
+          "href": "https://www.onetonline.org/link/summary/53-4041.00",
+          "note": "Occupational tasks and work context; the fixed FermatMind career remains a separate identity."
+        },
+        {
+          "label": "O*NET: Traffic Technicians",
+          "href": "https://www.onetonline.org/link/summary/53-6041.00",
+          "note": "Occupational tasks and work context; technician duties do not establish engineering approval authority."
+        },
+        {
+          "label": "BLS occupational projections and characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "National typical education and training classifications; employer requirements can differ."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "Wages and training economics",
+      "links": [
+        {
+          "label": "O*NET: subway and streetcar operator wages",
+          "href": "https://www.onetonline.org/link/localwages/53-4041.00",
+          "note": "U.S. May 2025 OEWS wage percentiles as presented by O*NET."
+        },
+        {
+          "label": "O*NET: traffic technician wages",
+          "href": "https://www.onetonline.org/link/localwages/53-6041.00",
+          "note": "U.S. May 2025 OEWS wage percentiles as presented by O*NET."
+        },
+        {
+          "label": "BLS OEWS percentile explanation",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "How occupational wage percentiles should be interpreted."
+        },
+        {
+          "label": "Federal Student Aid: evaluating aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Financial-aid comparison; use actual program costs and borrowing terms."
+        },
+        {
+          "label": "Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/",
+          "note": "General apprenticeship information; this does not establish an apprenticeship requirement for either role."
+        }
+      ]
+    },
+    {
+      "id": "jurisdiction",
+      "title": "Licensing and named employer examples",
+      "links": [
+        {
+          "label": "Texas engineering board: licensing FAQ",
+          "href": "https://pels.texas.gov/lic_faq.htm",
+          "note": "State professional engineer pathway; not a universal technician requirement."
+        },
+        {
+          "label": "California Board for Professional Engineers, Land Surveyors, and Geologists: FAQs",
+          "href": "https://www.bpelsg.ca.gov/applicants/faq",
+          "note": "Traffic engineering title-act explanation; it does not independently establish every technician duty or signing boundary."
+        },
+        {
+          "label": "Minnesota Metropolitan Council employment",
+          "href": "https://www.governmentjobs.com/careers/metrocouncil/jobs/newprint/5369079",
+          "note": "Archived specific light rail operator employer posting; conditions can change."
+        },
+        {
+          "label": "City of Billings",
+          "href": "https://www.governmentjobs.com/careers/billingsmt/jobs/newprint/5010153",
+          "note": "Specific 2025 traffic technician employer vacancy, not a statewide mandate."
+        },
+        {
+          "label": "NCEES: professional licensure path",
+          "href": "https://ncees.org/licensure",
+          "note": "Common education, exam and experience pathway, with state alternatives."
+        }
+      ]
+    },
+    {
+      "id": "exercise-and-tools",
+      "title": "Exercise record and software boundary",
+      "links": [
+        {
+          "label": "FRA crossing inventory 597762E",
+          "href": "https://safetydata.fra.dot.gov/OfficeofSafety/PublicSite/Crossing/Crossing.aspx?phasetype=C&rpttype=I&txtcrossingnum=597762E",
+          "note": "Page 1: railroad under road, passenger train average, and transit fields. It is not evidence of an at-grade streetcar crossing or present conditions."
+        },
+        {
+          "label": "Microsoft: data insights with Copilot in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel",
+          "note": "Vendor documentation on workbook analysis and formula assistance; not evidence of role-specific adoption or job replacement."
+        },
+        {
+          "label": "FRA: crossing inventory instructions, item 19",
+          "href": "https://safetydata.fra.dot.gov/GCIS/Help/ReferenceDocuments/Crossing_Inventory_Guide_01916.pdf#page=18",
+          "note": "PDF page 18 explains RR Under as the railroad beneath the roadway."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,618 @@
+{
+  "pairId": "facilities-managers-vs-receptionists-and-information-clerks",
+  "locale": "en",
+  "title": "Facilities Managers vs. Receptionists and Information Clerks: Who Changes the Service Plan and Who Explains It?",
+  "description": "Compare building handoffs with front-desk communication, including pay, preparation, service changes and a brief paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Someone arrives for a service at a desk that is temporarily unavailable. Facilities can determine when the work area is ready. The information desk can explain the latest authorized service plan to the next person in line. In the example below the replacement desk is only proposed. If you want to verify building conditions and coordinate the people repairing them, explore facilities. If you want to answer a steady stream of practical questions accurately and keep several channels in agreement, explore reception or information work. A small operation can put both activities near the same counter. Look at who is responsible for the maintenance record and who can change the directions a visitor receives.",
+    "roleA": {
+      "badgeTitle": "Facilities Managers",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Facilities manager, building facilities manager",
+      "keywords": "Preventive maintenance, CMMS, service readiness, work orders"
+    },
+    "roleB": {
+      "badgeTitle": "Receptionists and Information Clerks",
+      "riasecLabel": "Holland CES",
+      "aliases": "Receptionist, information clerk, front desk receptionist",
+      "keywords": "Visitor directory, call routing, desk script, exception log"
+    },
+    "interviewBoundaryTitle": "Two questions to test the job description",
+    "interviewBoundaryQuestions": [
+      "What evidence lets the site lead close a service interruption, and which parts of the verification would I own?",
+      "When a visitor has a conflicting instruction, which approved reference should I use and who confirms a change?"
+    ],
+    "riasecBoundaryNote": "The Holland labels show the top three dimensions of the active FermatMind interest vectors. Facilities ranks Enterprising and Conventional highest with Realistic third. Reception and information work ranks Conventional, Enterprising and Social. Use the badges to decide which tasks to explore. Assess skills, qualifications, and delegated responsibility separately."
+  },
+  "topology": {
+    "title": "Connect the service record to the answer people receive",
+    "summary": "Facilities and reception operate on different clocks. The work order records readiness after evidence arrives. A front desk needs a reliable answer while that evidence is still pending.",
+    "ariaLabel": "Facilities Managers and Receptionists and Information Clerks work sequence and transfer points",
+    "leftZoneTitle": "Facilities Managers",
+    "leftSteps": [
+      {
+        "title": "Define the work boundary",
+        "detail": "Name the affected service, scheduled work and the verification owner."
+      },
+      {
+        "title": "Track changes",
+        "detail": "Record what was observed and whether the service restriction remains."
+      },
+      {
+        "title": "Author a verified status",
+        "detail": "Send the confirmed status and future review time for communication."
+      }
+    ],
+    "centerZoneTitle": "One dated service status",
+    "upperBridge": {
+      "title": "Send current status",
+      "line1": "Supply what the desk can accurately tell a caller.",
+      "line2": "Keep proposed arrangements separate."
+    },
+    "lowerBridge": {
+      "title": "Return desk exceptions",
+      "line1": "Describe conflicting guidance or repeated questions with times and categories.",
+      "line2": "Send the conflict to the named owner."
+    },
+    "rightZoneTitle": "Receptionists and Information Clerks",
+    "rightSteps": [
+      {
+        "title": "Check the notice",
+        "detail": "Compare the service directory and desk script with the current approved reference."
+      },
+      {
+        "title": "Answer and document",
+        "detail": "Explain the current status and capture repeat questions without unnecessary personal details."
+      },
+      {
+        "title": "Refresh the script",
+        "detail": "Replace earlier language when an authorized update arrives and brief the next shift."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What your day is built around",
+    "summary": "Compare the artifacts you finish, the interruption pattern and the type of customer contact. A signature on a work order and a clear answer to a visitor are both useful measures of completed work.",
+    "roleAColumn": "Facilities Managers",
+    "roleBColumn": "Receptionists and Information Clerks",
+    "expandButtonLabel": "Show Entry preparation, Bridge between roles, Later responsibility",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "axis-1",
+        "dimension": "Main deliverable",
+        "roleA": "A work order with service status, conditions to resume and proof from the people assigned to verify them. Building-user communication is one downstream use. The file also supports vendor follow-up, preventive work and later investment decisions.",
+        "roleB": "An accurate answer or referral, a service directory that remains usable and a dated exception log for unresolved questions. Reception and information work can include phone coverage, appointment reminders and formal messages under office rules.",
+        "defaultVisible": true
+      },
+      {
+        "id": "axis-2",
+        "dimension": "Employers and schedules",
+        "roleA": "Hospitals, campuses and commercial sites have buildings to keep usable. An employer may run routine work around visits and urgent work around shifts. Ask which type of service occupies the site’s maintenance calendar and what the site delegates to contractors.",
+        "roleB": "A public service office, healthcare practice or business lobby can have a desk, telephone queue or general information role. Ask whether the opening manages appointment questions, service referrals or a mixture of visitor and internal requests.",
+        "defaultVisible": true
+      },
+      {
+        "id": "axis-3",
+        "dimension": "Tools and materials",
+        "roleA": "A CMMS, asset list, work order and service window connect the site condition to the work to be done. A revision log gives the communication team a clear record of status changes. Ask to see the type of evidence that closes a ticket.",
+        "roleB": "A visitor directory, phone queue, desk script and approved accessibility notice help keep answers consistent. A shared revision log can show what changed between shifts. Use approved content and keep only the information needed to resolve the inquiry.",
+        "defaultVisible": true
+      },
+      {
+        "id": "axis-4",
+        "dimension": "Approval boundary",
+        "roleA": "The facilities manager coordinates technical verification. A designated authority approves release in organizations that separate that decision from coordination. Ask how a documented inspection becomes current guidance for the public.",
+        "roleB": "The information desk relays authorized service guidance and can flag gaps. A communications owner or desk supervisor may authorize updates within delegated duties. Passing on a request for a change does not change the facility’s status.",
+        "defaultVisible": true
+      },
+      {
+        "id": "axis-5",
+        "dimension": "Work environment and tradeoffs",
+        "roleA": "Site visits may break up office work. Scheduled maintenance can require evening or weekend attention, and a manager may be expected to explain delays while inspection or repair is unfinished. Ask what the on-call policy actually requires.",
+        "roleB": "Visitors, calls and messages can arrive while you are reconciling two versions of an instruction. The desk can require sustained public attention with short windows for quiet work. Ask who takes difficult conversations and whether backup covers breaks.",
+        "defaultVisible": true
+      },
+      {
+        "id": "axis-6",
+        "dimension": "Entry preparation",
+        "roleA": "Related operations work can give you experience with contractor scope, preventive schedules and acceptance evidence. BLS describes a bachelor’s degree and related experience as typical preparation. A posting may give formal weight to different combinations of education and experience.",
+        "roleB": "BLS lists high school completion or equivalent and short-term on-the-job training as typical for this occupation. Public employment can have specific class or exam requirements. Show an example where you resolved an ambiguous question using a reliable reference.",
+        "defaultVisible": false
+      },
+      {
+        "id": "axis-7",
+        "dimension": "Bridge between roles",
+        "roleA": "Desk experience can reveal how a temporary service change affects people. To move into facilities, learn to tie those reports to assets and site verification, and build supervised experience following work from inspection to documented acceptance.",
+        "roleB": "Facilities experience can supply familiarity with building services. To move into information work, practice translating a narrow work-order update into a short answer a visitor can act on. Keep track of which question requires escalation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "axis-8",
+        "dimension": "Later responsibility",
+        "roleA": "You may move from following a work list to owning an operating plan, contracts and accepted service outcomes. An expanded assignment can add multiple buildings and review obligations.",
+        "roleB": "You may move from answering questions to overseeing a desk team, improving knowledge resources or coordinating support functions. Ask whether the next grade owns the shared directory or other people's schedules.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A temporary directory entry awaiting review",
+    "summary": "The building team and the information desk need the same service facts without assuming a proposed desk is open. The draft belongs to a routine maintenance handoff.",
+    "triggerLabel": "Simulated handoff: ",
+    "triggerBody": "Service sheet SD-12 v3 at 08:45 local records Desk A unavailable and Desk B proposed, with a 10:00 local review. Two of three required desk-readiness records are present: furniture receipt and sign text proof. The site check is missing. No alternate desk notice or reopening has been approved.",
+    "triggerCaveat": "All desk names and times are simulated. There are no names, appointments, directions or personal records in the exercise.",
+    "rows": [
+      {
+        "stage": "Record service readiness",
+        "roleLabel": "Facilities Managers",
+        "tone": "roleA",
+        "verifiedFacts": "Desk A is unavailable at 08:45 local. The file has two of three items for proposed Desk B.",
+        "openGaps": "Site check is missing and the 10:00 review does not establish opening.",
+        "actionAndApproval": "Facilities coordinates the assigned site checker. The site lead can approve readiness after reviewing the check."
+      },
+      {
+        "stage": "Prepare a front-desk response",
+        "roleLabel": "Receptionists and Information Clerks",
+        "tone": "roleB",
+        "verifiedFacts": "The current authorized status keeps Desk A unavailable. Desk B appears as a proposal.",
+        "openGaps": "There is no approved substitute desk to announce and the review result is unknown.",
+        "actionAndApproval": "Reception drafts a service-status response. The desk supervisor authorizes a revision and the duty clerk publishes it once approved."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the public answer can change",
+    "recoveryAcceptanceCriteria": "Wait for the assigned site checker’s evidence and the site lead’s decision. If the desk supervisor approves a revised notice, the duty clerk updates the directory and script under the same version. Until then preserve the confirmed status.",
+    "defenseLayerNote": "The time of a review is a useful update reference. Record it as a review rather than a promise about what will open."
+  },
+  "payAndCerts": {
+    "title": "Employee wages and the route to the first paid role",
+    "summary": "The wages compare different levels of responsibility and preparation. Check what education and paid experience would actually change the set of offers available to you.",
+    "salaryHeading": "May 2025 employee wages and what your offer includes",
+    "salaryBody": "The facilities 10th percentile is higher than the reception and information 90th percentile nationally. The distributions reflect two employee occupational groups, and a new hire's starting point depends on the employer and duties. In order from the 10th, 25th, 50th, 75th to 90th percentile, Facilities Managers show $64,480, $82,020, $106,660, $138,870, $176,120. Receptionists and Information Clerks show $28,760, $33,960, $38,010, $45,130, $49,950. These are May 2025 BLS OEWS annual USD straight-time wage estimates for covered employees. The two detailed SOC rows share the same release, geography and annual units. You can subtract matched estimates to describe those national distributions. A national difference cannot predict a local offer or establish a promotion premium. Same-release state median examples in the same role order are $118,620 and $44,100 in California and $131,350 and $43,080 in New York. OEWS excludes the self-employed, overtime premiums, and employer benefit costs.\n\nReception can be hourly or salaried, with any paid evening, weekend or language differential set by the employer. Facilities salary can come with an on-call or site allowance under the employer’s plan. Salary and overtime status are separate matters. A business owner’s service revenue pays operating expenses before it can be compared with wages.\n\nCompare same-city offers at the same weekly and annual hours. For a desk role check paid breaks, guaranteed hours and fixed shift premiums. For a facilities path include tuition, aid, any reduced working hours and the paid coordinator experience you still need. Put the date and cost of training on a first-year and fifth-year cash sheet.",
+    "certs": [
+      {
+        "name": "IFMA Certified Facility Manager",
+        "officialScope": "IFMA offers a professional credential with experience and exam requirements.",
+        "workplaceBoundary": "Certification can help demonstrate management knowledge. An employer sets responsibilities and assigns anyone who checks a site or changes service status.",
+        "verificationTips": "Verify the current application handbook and how the office uses the CFM in its pay or hiring bands.",
+        "officialLinks": [
+          {
+            "label": "IFMA CFM",
+            "href": "https://www.ifma.org/credentials/certified-facility-manager-cfm/"
+          }
+        ]
+      },
+      {
+        "name": "New York Office Assistant class series",
+        "officialScope": "New York Civil Service describes entry clerical and intermediate support duties in its Office Assistant series. The duties depend on the class and assignment.",
+        "workplaceBoundary": "A class specification defines covered state work. It does not establish a universal grade or credential for a private front-desk job.",
+        "verificationTips": "Read the assignment description and open examination announcement for minimum qualifications and application conditions.",
+        "officialLinks": [
+          {
+            "label": "NY Office Assistant class standard",
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=2581100FMinimum",
+            "note": "2581100F, distinguishing characteristics and illustrative duties."
+          }
+        ]
+      },
+      {
+        "name": "California Office Assistant and Office Technician job families",
+        "officialScope": "California's public Office Assistant (Typing) exam requires at least 40 words per minute. The Office Assistant (General) and Office Technician titles appear in separate state employment classifications.",
+        "workplaceBoundary": "A listed state class can illustrate entry or progression. It does not change the duties of a private employer’s receptionist.",
+        "verificationTips": "Check the actual bulletin and class specification for entry qualifications, assignments and any typing requirements.",
+        "officialLinks": [
+          {
+            "label": "CalHR class specifications",
+            "href": "https://www.calhr.ca.gov/about-calhr/divisions-programs/personnel-management/job-descriptions/"
+          },
+          {
+            "label": "CalHR Pay Letter 23-44: state employment class examples",
+            "href": "https://hrnet.calhr.ca.gov/CalHRNet/Documents/PayLetters/pdf/pl2344.pdf?AspxAutoDetectCookieSupport=1#page=27",
+            "note": "Historical public employment example, printed page 27. Class codes 1441, 1379 and 1138. No wage figure used."
+          },
+          {
+            "label": "California Office Assistant (Typing) exam EX-2009",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=2009"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Pin down the responsibilities behind the offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Service ownership",
+        "question": "Who signs the current status, and who can change it while the front desk is open?"
+      },
+      {
+        "label": "Schedule terms",
+        "question": "Which shifts and hours are guaranteed, and which on-call duties receive documented pay?"
+      },
+      {
+        "label": "Growth",
+        "question": "What work could I own after training that differs from scripted response or ticket routing?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Two lists for different kinds of interruptions",
+    "summary": "Choose evidence you can show and conditions you can live with. Both jobs handle change, but the timing and the conversation can feel very different.",
+    "skillsHeading": "Work samples you can show",
+    "conditionsHeading": "Conditions you would actually accept",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Show a service handoff",
+        "summary": "Draft an asset-specific note with a present fact, missing evidence and its owner.",
+        "interviewQuestions": [
+          "Who reviews the asset record after a delayed repair?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Rewrite a desk answer",
+        "summary": "Make a two-sentence answer from an authorized source and record what cannot be promised.",
+        "interviewQuestions": [
+          "Who checks that the telephone script and directory match?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Log an exception",
+        "summary": "Describe an unresolved inquiry with a timestamp and a responsible workgroup.",
+        "interviewQuestions": [
+          "What category identifies an issue that the next shift has to follow?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Travel and off-hours responsibility",
+        "summary": "Decide whether site travel and planned off-hours service checks fit your schedule.",
+        "interviewQuestions": [
+          "Who shares weekend follow-up?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Queue and coverage",
+        "summary": "Decide whether you can switch between callers and desk work with limited uninterrupted time.",
+        "interviewQuestions": [
+          "What coverage does the desk have during breaks and meetings?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "After a conflicting answer",
+        "summary": "Decide how much correction and escalation you want to own in front of customers.",
+        "interviewQuestions": [
+          "Who can take over when two approved channels disagree?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What evidence lets the site lead close a service interruption, and which parts of the verification would I own?",
+      "When a visitor has a conflicting instruction, which approved reference should I use and who confirms a change?"
+    ],
+    "crossTrackNote": "Record what you can demonstrate and what schedule or working conditions you would accept in two columns. A strong example in one column never fills a gap in the other.",
+    "offlinePrintHint": "Print either list or copy it into your own notes. Keep your evidence and the question you will ask alongside each item."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Draft the service handoff or the desk response",
+    "summary": "Choose one track for five minutes. Read the packet, write the requested note, then compare it with the four checks for your track. Work entirely on paper or in a local text file.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public document: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Offline case inputs: ",
+    "factSummary": "The public activity log provides Date/Time and Notable Activities columns. The practice card adapts the idea of a dated record for a routine service notice. Use only the desk IDs and generic job labels below.\n\nSD-12 v3 at 08:45 local shows Desk A unavailable. Desk B is proposed only. Two of three required readiness records have arrived, furniture receipt and sign text proof. The site check is missing. The planned review is 10:00 local. There is no approved alternate desk notice or reopening.\n\nThe assigned site checker supplies evidence and the site lead may approve readiness. The desk supervisor approves any change to the public notice. The duty clerk would publish the authorized revision.",
+    "publicLinks": [
+      {
+        "label": "FEMA ICS Form 214, Activity Log, v3.1",
+        "href": "https://training.fema.gov/emiweb/is/icsresource/assets/ics%20forms/ics%20form%20214%2C%20activity%20log%20%28v3.1%29.pdf",
+        "note": "Use the dated activity fields as a recordkeeping example for this ordinary service scenario."
+      }
+    ],
+    "taskA": {
+      "title": "Prepare the site status record",
+      "instruction": "Write a time-stamped status line and what has to happen for Desk B to become available. Preserve the distinction between review time and readiness."
+    },
+    "taskB": {
+      "title": "Draft the information desk answer",
+      "instruction": "Keep the public status and future review explicit. Explain how a revised notice gets authorized and published."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Use SD-12 v3, 08:45 local and two received records out of three.",
+      "Common: Keep Desk A unavailable, Desk B proposed and 10:00 local a review time.",
+      "Track A: Identify the missing site check and its assigned checker.",
+      "Track A: Name the site lead as approver and keep readiness pending.",
+      "Track B: Keep the alternative and reopening out of the authorized public answer.",
+      "Track B: Name the desk supervisor and duty clerk as approver and publisher."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "At 08:45 local, SD-12 v3 keeps Desk A unavailable. Desk B is proposed, with two of three readiness records on file, furniture receipt and sign text proof. The site check is still missing. The assigned site checker supplies it and the site lead decides on readiness after reviewing it. Treat 10:00 local as a planned review only. Keep readiness pending until the assigned evidence and the site lead’s decision arrive.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Internal note for SD-12 v3, 08:45 local. Desk A is unavailable. Desk B is proposed and has two of three readiness records. The site check is missing. At 10:00 local the team reviews status. Keep that internal time separate from any opening announcement. Current public holding line: Desk A is unavailable. An alternate desk has not been announced. The desk supervisor approves changes and the duty clerk publishes approved wording."
+  },
+  "tools": {
+    "title": "Choose the next step that fits your decision",
+    "summary": "Use the exercise to identify whether you valued the evidence check or the communication. Compare with another facilities or office support occupation if you want to explore a narrower step.",
+    "profileLinksLabel": "Read the full occupational profiles",
+    "profileLinks": [
+      {
+        "label": "Facilities Managers",
+        "href": "/en/career/jobs/facilities-managers"
+      },
+      {
+        "label": "Receptionists and Information Clerks",
+        "href": "/en/career/jobs/receptionists-and-information-clerks"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "accent",
+        "title": "Holland Career Interest Test",
+        "description": "Explore which activities hold your interest across six dimensions.",
+        "purposeHint": "Use it when both job titles still sound equally appealing.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-test",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Career Test",
+        "description": "Compare work activities, work styles and working conditions.",
+        "purposeHint": "Use it when you have a direction and need to check the working conditions.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two occupations",
+        "tone": "roleA",
+        "title": "Compare other careers",
+        "description": "Put another pair of occupations side by side.",
+        "purposeHint": "Use it when a third role looks like a better bridge from your current work.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Personal worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Organize the evidence you gathered as interview questions and next actions.",
+        "purposeHint": "Use it when you know what to investigate and want a record to take with you.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "question-1",
+      "question": "How do an hourly front-desk offer and a facilities salary compare?",
+      "answer": "Write down base cash, guaranteed hours, and written premiums. For the desk role, check how training, schedule gaps and extra hours are paid. For facilities, confirm what on-call coverage or travel the salary includes. A higher grade may add contractor acceptance or spending authority on one track, and staff supervision or ownership of approved information on the other. Repeating a script or forwarding tickets can leave either role without a documented outcome. Compare both offers over the same year and commute, and calculate a separate scenario for conditional pay, training cost and the time spent in a prerequisite job."
+    },
+    {
+      "id": "question-2",
+      "question": "Who can change the answer at an information desk?",
+      "answer": "Desk staff use the current authorized wording, preserve what they observed and route a change request. Ask who clears a temporary notice and who publishes it. A planned review does not give the desk authority to announce a substitute location."
+    },
+    {
+      "id": "question-3",
+      "question": "What does a facilities lead need before calling a space ready?",
+      "answer": "Look for completed readiness records and the assigned approver. Evidence of delivery or signs can coexist with an unresolved site check. Record the missing evidence and hold any start announcement until the right authority acts."
+    },
+    {
+      "id": "question-4",
+      "question": "Is the schedule difference always office hours versus on-call?",
+      "answer": "Read the exact posting. A visitor desk may need coverage for posted service hours or events. A facilities team may handle a daytime portfolio, planned work outside business hours, or rotation. Ask which shifts are required, what qualifies for relief and who owns handoff."
+    },
+    {
+      "id": "question-5",
+      "question": "What can 2026 software and AI take off my plate?",
+      "answer": "A CMMS can roll up open work orders, and an approved knowledge tool can use an existing directory to draft an answer. People verify that records are current, keep uncertain results out of public notices and make approval decisions. An automated response has no evidence about a site check that nobody has recorded."
+    },
+    {
+      "id": "question-6",
+      "question": "Can front-desk experience lead to facilities?",
+      "answer": "Start by moving from relaying repairs to following a small set of work orders under supervision. Learn the asset ID, the service deadline and what counts as acceptance. You can bring your communication skill directly, then document the extra technical work you need for a coordinator opening."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "tasks",
+      "title": "Occupational tasks and pathways",
+      "links": [
+        {
+          "label": "Facilities Managers",
+          "href": "https://www.onetonline.org/link/summary/11-3013.00#Tasks",
+          "note": "Tasks, Job Titles, and Job Zone."
+        },
+        {
+          "label": "Receptionists and Information Clerks",
+          "href": "https://www.onetonline.org/link/summary/43-4171.00#Tasks",
+          "note": "Tasks, Job Titles, and Job Zone."
+        },
+        {
+          "label": "BLS Employment Projections, Table 1.2",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Detailed occupation rows for typical entry preparation."
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 employee wage tables",
+      "links": [
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey concepts, earnings and population."
+        },
+        {
+          "label": "Facilities Managers, United States",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.00",
+          "note": "Annual wages table, area shown."
+        },
+        {
+          "label": "Facilities Managers, California",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.00?st=CA",
+          "note": "Annual wages table, area shown."
+        },
+        {
+          "label": "Facilities Managers, New York",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.00?st=NY",
+          "note": "Annual wages table, area shown."
+        },
+        {
+          "label": "Receptionists and Information Clerks, United States",
+          "href": "https://www.onetonline.org/link/localwages/43-4171.00",
+          "note": "Annual wages table, area shown."
+        },
+        {
+          "label": "Receptionists and Information Clerks, California",
+          "href": "https://www.onetonline.org/link/localwages/43-4171.00?st=CA",
+          "note": "Annual wages table, area shown."
+        },
+        {
+          "label": "Receptionists and Information Clerks, New York",
+          "href": "https://www.onetonline.org/link/localwages/43-4171.00?st=NY",
+          "note": "Annual wages table, area shown."
+        }
+      ]
+    },
+    {
+      "id": "official",
+      "title": "Official practice and credential references",
+      "links": [
+        {
+          "label": "FEMA ICS Form 214, v3.1",
+          "href": "https://training.fema.gov/emiweb/is/icsresource/assets/ics%20forms/ics%20form%20214%2C%20activity%20log%20%28v3.1%29.pdf",
+          "note": "Blank form and activity-log field instructions."
+        },
+        {
+          "label": "New York Office Assistant class series",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=2581100FMinimum",
+          "note": "2581100F, pp. 1–2."
+        },
+        {
+          "label": "California CalHR class specifications",
+          "href": "https://www.calhr.ca.gov/about-calhr/divisions-programs/personnel-management/job-descriptions/",
+          "note": "Search official office support class titles."
+        },
+        {
+          "label": "CalHR Pay Letter 23-44: state employment class examples",
+          "href": "https://hrnet.calhr.ca.gov/CalHRNet/Documents/PayLetters/pdf/pl2344.pdf?AspxAutoDetectCookieSupport=1#page=27",
+          "note": "Historical public employment example, printed page 27. Class codes 1441, 1379 and 1138. No wage figure used."
+        },
+        {
+          "label": "IFMA CFM",
+          "href": "https://www.ifma.org/credentials/certified-facility-manager-cfm/",
+          "note": "Private certification."
+        },
+        {
+          "label": "DOE operations and maintenance guide",
+          "href": "https://www.energy.gov/cmei/femp/articles/operations-and-maintenance-best-practices-guide-achieving-operational-efficiency",
+          "note": "Federal facilities O&M overview."
+        },
+        {
+          "label": "BLS receptionist handbook",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm",
+          "note": "Tasks and preparation."
+        },
+        {
+          "label": "BLS facilities preparation",
+          "href": "https://www.bls.gov/ooh/management/administrative-services-managers.htm",
+          "note": "Education, related experience and work environment."
+        },
+        {
+          "label": "U.S. DOL overtime pay",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay",
+          "note": "Overtime for covered nonexempt employees."
+        },
+        {
+          "label": "California Office Assistant (Typing) exam EX-2009",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=2009",
+          "note": "See the Special Requirement for 40 words per minute for this classification."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Optional portfolio plan",
+    "title": "A four-week portfolio for site or desk coordination",
+    "summary": "Use generic IDs and paper-only practice. Tie each artifact to a public source and leave real visitor information out.",
+    "tracks": [
+      {
+        "id": "practice-a",
+        "title": "Facilities coordination",
+        "badge": "Facilities Managers",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use DOE operations and maintenance material to design a four-asset index with location labels, work class and evidence owner."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a time-window plan for three service tasks. Mark the earliest verification and one overlapping dependency so a reader can reconstruct the hold."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Develop a work-order closure worksheet for a simulated repair. Include four items, the source of each and a deferred item with owner."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a one-page calendar handoff for the next team. Summarize status for all four assets, including the unresolved one and the next review time."
+          }
+        ]
+      },
+      {
+        "id": "practice-b",
+        "title": "Reception and information",
+        "badge": "Receptionists and Information Clerks",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the NY class description to create a help desk role map. Distinguish four routine questions from two issues that require another role."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use FEMA’s dated activity-log format to record six simulated inquiries using only service categories and generic desk IDs. Mark two for follow-up and assign them."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a two-channel notice from a supplied approved status you invent. Have someone compare both versions against the source for time and service wording."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build a revision history with three notice versions and a next-shift brief. Let another reader identify the authorized current version, one still-draft change and the person who would approve it."
+          }
+        ]
+      }
+    ]
+  }
+}

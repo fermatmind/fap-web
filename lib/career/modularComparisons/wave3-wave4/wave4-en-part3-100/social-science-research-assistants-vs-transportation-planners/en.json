@@ -1,0 +1,580 @@
+{
+  "pairId": "social-science-research-assistants-vs-transportation-planners",
+  "locale": "en",
+  "title": "Social Science Research Assistants vs. Transportation Planners: Survey Evidence or Service Choices?",
+  "description": "Compare survey research and transportation planning by daily work, pay, entry routes and a public transit evidence exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A transportation survey says some respondents use a public bus to commute. Before that figure becomes a planning decision, someone must identify the question, the population and the limits of the response; someone must also compare possible service choices with information the survey does not provide.\n\nA social science research assistant helps make research information usable: preparing data, checking coding, producing tables and documenting the method. A transportation planner frames transportation problems, evaluates information and prepares plans or recommendations. The same person may do some of both in a particular job, but a survey result alone does not approve a route change.",
+    "roleA": {
+      "badgeTitle": "Social Science Research Assistants",
+      "riasecLabel": "Holland ICS",
+      "aliases": "Social science research assistant",
+      "keywords": "Survey data, coding, research tables, methods"
+    },
+    "roleB": {
+      "badgeTitle": "Transportation Planners",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Transportation planner",
+      "keywords": "Transportation studies, public input, alternatives, recommendations"
+    },
+    "interviewBoundaryTitle": "Ask what you will actually deliver",
+    "interviewBoundaryQuestions": [
+      "Will I clean and document the data, analyze responses, or also design the research?",
+      "Will I evaluate alternatives, present recommendations, or make a final decision?"
+    ],
+    "riasecBoundaryNote": "Holland labels describe occupational interest patterns. They do not establish ability, a hiring outcome or authority to approve a plan."
+  },
+  "topology": {
+    "title": "From a survey question to a planning decision",
+    "summary": "Research evidence can inform a proposal without deciding it.",
+    "ariaLabel": "Three research steps and three planning steps connected by an evidence handoff.",
+    "leftZoneTitle": "Research assistant",
+    "leftSteps": [
+      {
+        "title": "Identify",
+        "detail": "Locate the question, source, population and response categories."
+      },
+      {
+        "title": "Prepare",
+        "detail": "Code or check the information and record missing responses."
+      },
+      {
+        "title": "Explain",
+        "detail": "Send a table with its denominator, method and limitations."
+      }
+    ],
+    "centerZoneTitle": "Evidence handoff",
+    "upperBridge": {
+      "title": "Shared object",
+      "line1": "Public transit survey",
+      "line2": "Documented response categories"
+    },
+    "lowerBridge": {
+      "title": "Different questions",
+      "line1": "What did this survey show?",
+      "line2": "What else is needed to choose?"
+    },
+    "rightZoneTitle": "Transportation planner",
+    "rightSteps": [
+      {
+        "title": "Define",
+        "detail": "State the transport problem and geographic scope."
+      },
+      {
+        "title": "Compare",
+        "detail": "Assess possible alternatives against evidence and constraints."
+      },
+      {
+        "title": "Recommend",
+        "detail": "Present a documented recommendation for the appropriate decision process."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before choosing a direction",
+    "summary": "Eight dimensions separate the research record from the transport decision.",
+    "roleAColumn": "Social science research assistant",
+    "roleBColumn": "Transportation planner",
+    "expandButtonLabel": "Show 3 more rows: work conditions, entry and responsibility",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "purpose",
+        "dimension": "Core question",
+        "roleA": "The research question is whether the information has been collected, coded and summarized in a way that another person can interpret. An assistant may check an interview record, prepare data for analysis or produce tables for a report. A careful answer distinguishes what a respondent said from what the study can infer about a wider population. The assignment and research design determine which steps belong to the assistant.",
+        "roleB": "The planning question is what transportation problem needs attention and how alternatives compare. A planner can define priorities, analyze data, participate in public meetings and prepare recommendations. The answer may involve transit, roads, access or a regional transportation issue. A proposed solution still needs an identified decision process and evidence relevant to the place and choice.",
+        "defaultVisible": true
+      },
+      {
+        "id": "deliverable",
+        "dimension": "Deliverable",
+        "roleA": "A useful research handoff might contain a cleaned file, a codebook, a frequency table and a note explaining the source, question and treatment of missing responses. A table without its denominator can be misleading even when the arithmetic is correct. Ask whether the role includes checking the source and explaining limitations or only entering information.",
+        "roleB": "A planning handoff might contain a problem statement, a comparison of alternatives, supporting evidence and a recommendation for review. The planner needs to explain what is known, what is missing and why a proposed comparison is relevant. Preparing a recommendation does not by itself establish authority to fund, approve or implement a service change.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "The working materials can include a questionnaire, survey codebook, spreadsheet, statistical software and cross-tabulation. Software can organize or calculate values, but the assistant must know which question and response categories are being summarized. Ask which software the team uses, how coding decisions are reviewed and whether new staff can work on analysis as well as data entry.",
+        "roleB": "The working materials can include transportation studies, public comments, maps or GIS, service-frequency information and alternative plans. A planner may need to connect several sources that cover different places or periods. Ask which data and mapping tools the employer supplies, how assumptions are recorded and who reviews the resulting analysis.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Work settings and directions",
+        "roleA": "Explore research support in university projects, public research and consulting. The topic can change while the core work of coding, analysis and documentation transfers. A job title alone does not reveal whether the post involves survey design, interviews, analysis or report preparation. Compare the advertised duties and the people who will review your work.",
+        "roleB": "Explore transportation work in public agencies, regional planning and consulting. A role may emphasize transit service, broader transportation policy, public engagement or project analysis. Do not assume every planner works on the same mode or has the same decision rights. Compare the scope of the advertised assignment and the intended audience for its recommendations.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "Working together",
+        "roleA": "For a survey about commuting, the assistant can provide the question wording, categories, response shares and a clear note about the survey’s population. If the data do not identify a proposed corridor or the number of trips, the handoff should say so. The assistant should not turn a share of respondents into a count of riders or an approved service decision.",
+        "roleB": "The planner can receive the survey summary, identify which part is relevant to a transport question and list what is missing. A statewide response chart cannot supply a specific route’s ridership, timetable or operating costs. The planner can compare options on paper while leaving a service decision to the people and process with actual authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and friction",
+        "roleA": "Data cleaning and checking may require sustained attention to inconsistent records, missing values and repeated revisions. An attractive research topic does not remove the need to document ordinary coding choices. Ask whether deadlines are tied to data collection, how errors are escalated and how much of the week involves interviews, data preparation or writing. The proportions depend on the particular job.",
+        "roleB": "Planning can require analytical work as well as discussion of competing public and organizational priorities. A proposed alternative may be revised after further evidence or public feedback. If you prefer a task with one unchanging answer, that revision cycle may be frustrating. Ask about meeting expectations, travel, deadlines and who is responsible for explaining changes to stakeholders.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and progression",
+        "roleA": "The BLS occupation table lists a bachelor’s degree as typical entry education for the research assistant occupation. A useful portfolio can show a reproducible table, a clear codebook and a concise explanation of limitations. Ask whether the opening provides paid training in the research method and opportunities to do reviewed analytical work rather than indefinite transcription alone.",
+        "roleB": "O*NET’s transportation-planner profile includes education responses for bachelor’s and master’s degrees; these are responses about an occupation, not a universal requirement for every job. Compare the stated education and experience requirements for a real vacancy. A planning portfolio can demonstrate how evidence, alternatives and unknowns are organized, but it cannot substitute for an employer’s requirements.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Review, qualification and authority",
+        "roleA": "A research assistant may prepare material for a researcher or project lead, but the job title alone does not establish authority to approve a study, disclose data or publish findings. Ask who checks the dataset, which materials may be shared and who approves the final report. Protecting confidential responses and following the actual project’s rules are separate from making an accurate public-data exercise.",
+        "roleB": "A job title alone does not establish a license requirement. California's state examination bulletin gives qualifications for one public employer. New Jersey law regulates defined professional-planning practice and use of the professional planner title; assess the actual work and statutory exceptions.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A survey handoff for a simulated transit brief",
+    "summary": "One public figure supports a careful summary, not an immediate service decision.",
+    "triggerLabel": "Shared record: ",
+    "triggerBody": "Oregon’s 2025 Transportation Needs and Issues Survey, Figure 2.16, displays commuting-mode responses. Its public bus row shows 3% frequently use, 10% occasionally use, 81% do not use and 6% no response. Adding the first two categories gives 13% in that figure’s respondent measure. The report describes an adult mail and web survey and 1,329 partial and completed returns.",
+    "triggerCaveat": "The planning brief, director and analyst below are simulated. The statewide figure does not establish a particular corridor’s ridership, unmet demand, budget or approval.",
+    "rows": [
+      {
+        "stage": "Prepare the handoff",
+        "roleLabel": "Research assistant",
+        "tone": "roleA",
+        "verifiedFacts": "The public bus row contains the four displayed categories, and the first two add to 13%.",
+        "openGaps": "The chart does not establish the share of trips by bus, the number of future riders or conditions on a specific route.",
+        "actionAndApproval": "In the simulation, the assistant sends a source-linked table and limitations note to the planner. The assistant does not approve the project or change the published figures."
+      },
+      {
+        "stage": "Frame the choice",
+        "roleLabel": "Transportation planner",
+        "tone": "roleB",
+        "verifiedFacts": "The handoff concerns respondents’ stated commuting-mode use in the cited survey figure.",
+        "openGaps": "Route-level boarding counts, schedules, operating cost, vehicle availability and a local decision mandate are not provided.",
+        "actionAndApproval": "In the simulation, the planner uses the assistant’s same source-linked brief to prepare a comparison for a director. The simulated director may approve the wording of a review request; an authorized analyst records the decision. No real service schedule changes."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Acceptance for this paper handoff",
+    "recoveryAcceptanceCriteria": "The authorized simulated analyst attaches the director-approved review request to the same brief and checks its survey source, 13% calculation, separate 81% and 6% categories, and missing route evidence. This closes the paper review only; no real service change is authorized.",
+    "defenseLayerNote": "A response share is not a trip share, a forecast or an instruction to operate service."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry and professional boundaries",
+    "summary": "The planning wage series is a broad occupational proxy.",
+    "salaryHeading": "Read the coverage before comparing the numbers",
+    "salaryBody": "May 2025 national OEWS annual wages for social science research assistants were $38,090, $48,620, $61,990, $77,760 and $102,070 at the 10th, 25th, median, 75th and 90th percentiles. O*NET displays transportation-planner wages using the broader SOC 19-3099 group: $66,120, $80,860, $101,110, $129,960 and $160,300. The assistant’s 90th percentile exceeds the broader group’s median, but the broad group is not a planner-only distribution. These are U.S. employee wage estimates for the same period, not paired offers or levels on a career ladder. OEWS straight-time wages exclude overtime premiums and employer benefit costs.\n\nTwo named employer examples illustrate different arrangements without setting a national rule. The University of Minnesota describes a six-month, part-time undergraduate family-social-science research assistant role at $16.25 per hour and 10 hours per week, supporting interviews and follow-up survey data. A California Department of Transportation examination bulletin lists monthly transportation-planner ranges A $4,645–$5,277, B $4,791–$5,711 and C $5,746–$7,195 for that state classification. These are different opportunities and qualification levels, not paired offers; availability and conditions can change. Compare actual base pay, paid hours and benefits in writing.\n\nCompare offers in the same location and period using written base pay, expected paid hours, benefits, travel or education costs and any guaranteed additional payments. Check whether paid training gives access to reviewed core research or planning work rather than only repetitive support. For a simple illustration, $60,000 divided by 2,080 paid hours is about $28.85 per hour; the same salary divided by 2,340 hours is about $25.64. This illustration is not an offer, excludes benefits and overtime premiums, and does not determine overtime eligibility.",
+    "certs": [
+      {
+        "name": "Education and employer entry requirements",
+        "officialScope": "BLS identifies typical entry education for social science research assistants; O*NET reports education responses for transportation planners.",
+        "workplaceBoundary": "An occupation-level education statistic is not a legal license or a promise that a particular employer will accept an applicant.",
+        "verificationTips": "Read the specific vacancy’s education, experience and substitution terms. Separate required qualifications from preferences.",
+        "officialLinks": [
+          {
+            "label": "BLS occupational projections and characteristics",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+            "note": "Use the social science research assistant occupation row."
+          },
+          {
+            "label": "O*NET transportation planner profile",
+            "href": "https://www.onetonline.org/link/details/19-3099.01",
+            "note": "Education responses describe the occupation, not a universal vacancy rule."
+          }
+        ]
+      },
+      {
+        "name": "California state examination example",
+        "officialScope": "The cited California state bulletin sets education and experience requirements for its transportation planner examination.",
+        "workplaceBoundary": "An employer’s examination and hiring rules do not establish a blanket statewide license for every transportation-planning job.",
+        "verificationTips": "Check the current bulletin and vacancy for the exact classification, acceptable experience and application steps.",
+        "officialLinks": [
+          {
+            "label": "California transportation planner examination bulletin",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=2895",
+            "note": "Transportation Planner classification examination, not Senior; verify current bulletin."
+          }
+        ]
+      },
+      {
+        "name": "New Jersey professional-planning framework",
+        "officialScope": "New Jersey law regulates the defined practice of professional planning and use of the professional planner title.",
+        "workplaceBoundary": "Whether a particular transportation assignment is regulated depends on the work, legal definitions and any exceptions; a job title alone does not decide it.",
+        "verificationTips": "Before making a claim about a specific assignment, read the current law and board guidance on defined practice, title and exceptions.",
+        "officialLinks": [
+          {
+            "label": "New Jersey professional planners law",
+            "href": "https://www.njconsumeraffairs.gov/Statutes/professional-planners-law.pdf#page=3",
+            "note": "New Jersey Professional Planners Law, sections 45:14A-1 and 45:14A-2; check current board guidance and exceptions."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay",
+        "question": "What base pay, paid hours and benefits are written into the offer?"
+      },
+      {
+        "label": "Core work",
+        "question": "Which tables, analyses or planning recommendations will I help prepare and who reviews them?"
+      },
+      {
+        "label": "Authority",
+        "question": "Which qualifications apply to my assigned duties and who approves the final work?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build evidence of the work you want to explore",
+    "summary": "Choose one paper-only track. Use the public Oregon report and O*NET profiles; label every added project detail as simulated. The work demonstrates a process, not professional qualification or an actual transport recommendation.",
+    "tracks": [
+      {
+        "id": "research",
+        "title": "Research assistant portfolio",
+        "badge": "Survey evidence",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the report’s methods page and Figure 2.16 to create a one-page source sheet. Identify the report year, survey population, collection modes, figure title and page numbers. Acceptance: a reader can locate both pages and distinguish the survey description from the chart."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use Oregon Figure 2.16 to make a four-row codebook for the 'alone in vehicle' categories: frequently 78%, occasionally 14%, do not use 4%, no response 4%. Completion: preserve the category labels and cite PDF page 33 without inventing counts."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "From the same figure, calculate the frequently plus occasionally categories for carpooling (12% + 26% = 38%) and walking (9% + 15% = 24%). Completion: show both calculations separately and explain why they cannot be added to count unique people."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a one-page research handoff using the O*NET research-assistant task profile and the completed source sheet. Include the table, its scope, three unanswered questions and a list of items a reviewer should check. Acceptance: every number traces to the public figure and no simulated value is presented as an observation."
+          }
+        ]
+      },
+      {
+        "id": "planning",
+        "title": "Transportation planner portfolio",
+        "badge": "Options and evidence",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET transportation-planner task profile and write a one-page problem-framing template with fields for geography, users, decision owner and evidence. Apply it to a clearly simulated bus-corridor brief. Acceptance: the document separates O*NET task descriptions from the invented brief."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the Oregon report's page 33 discussion of survey question Q12. Create a source note stating that about 47% would or might change commuting behavior if local bus or rail were added or improved. Completion: label it a reported survey response, cite the page and explain why it does not prove a specific corridor's ridership."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "For a simulated bus-stop access brief, compare clearer public stop information with a study of sidewalk access. Use columns for purpose, local evidence needed, constraints and unresolved trade-offs. Completion: avoid claiming either option is funded or supported by unprovided local figures."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a review memo for the Week 3 simulated bus-stop access brief. Include the two option descriptions, the Week 2 survey scope, missing local evidence and a simulated director's review step. Completion: separate public facts from invented assumptions and state that no real project is approved."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the skills you want to use from the conditions you accept",
+    "summary": "Check both columns independently; interest is not proof of readiness or a substitute for a job description.",
+    "skillsHeading": "Work activities",
+    "skillsOptions": [
+      {
+        "id": "survey",
+        "label": "Survey data and coding",
+        "summary": "Try identifying a question, its response categories and the treatment of missing values. Research work rewards attention to a record’s origin as well as the final table. Ask whether the role gives you access to a codebook and how a reviewer checks the result.",
+        "interviewQuestions": [
+          "Who reviews coding decisions and the tables sent to the project team?"
+        ]
+      },
+      {
+        "id": "analysis",
+        "label": "Alternatives and evidence",
+        "summary": "Try describing two possible responses to a transportation problem and listing the information needed to compare them. A planning recommendation requires a defined place and decision, not just an interesting statistic. Ask how the team handles conflicting evidence.",
+        "interviewQuestions": [
+          "Which alternatives and evidence would I be responsible for analyzing?"
+        ]
+      },
+      {
+        "id": "communication",
+        "label": "Clear handoffs",
+        "summary": "Both tracks need a reader to understand where a figure came from and what it cannot establish. A concise note can make an unresolved question visible. Ask who receives your work and whether the position includes presenting, documenting or both.",
+        "interviewQuestions": [
+          "Who receives the work and who decides whether it is ready for use?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions",
+    "conditionsOptions": [
+      {
+        "id": "detail",
+        "label": "Repetition and checking",
+        "summary": "A research deadline can involve repetitive checks, corrections and documentation before a result is ready. Ask about the mix of data preparation and analysis and what support is available for a difficult coding decision.",
+        "interviewQuestions": [
+          "How much of the assignment involves preparation, analysis and reporting?"
+        ]
+      },
+      {
+        "id": "meetings",
+        "label": "Public discussion and revision",
+        "summary": "A planning assignment may include meetings and changes as evidence or stakeholder feedback develops. Ask when meetings occur, what preparation is expected and who has the authority to settle a disagreement.",
+        "interviewQuestions": [
+          "What public or stakeholder meetings are part of this position?"
+        ]
+      },
+      {
+        "id": "training",
+        "label": "Training and progression",
+        "summary": "Compare paid training, review, access to core work and written advancement criteria. A title does not tell you whether the next assignment will develop analytical judgment. Consider education cost and time alongside the offer.",
+        "interviewQuestions": [
+          "What reviewed core work will a new hire take on during the first year?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What is the first deliverable I would prepare, and who would review it?"
+    ],
+    "crossTrackNote": "Survey interpretation can support planning, while planning context can make a research question more useful. Each employer defines the actual work and authority.",
+    "offlinePrintHint": "Write one question about the work product and one about the conditions in which it is produced."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read a public transit figure and prepare a handoff",
+    "summary": "Choose one five-minute paper track. The report is real; the project and roles below are simulated. Do not collect personal responses, contact an agency or alter a service.",
+    "publicLinksHeading": "Public original: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Oregon 2025 Transportation Needs and Issues Survey",
+        "href": "https://www.oregon.gov/odot/Programs/ResearchDocuments/TNIS2025Final.pdf#page=33",
+        "note": "PDF page 33, printed page 22, Figure 2.16; methods are on PDF page 12."
+      }
+    ],
+    "factSummaryHeading": "Offline evidence card: ",
+    "factSummary": "Figure 2.16 describes commuting to work or school. Its public-bus row shows frequently use 3%, occasionally use 10%, do not use 81% and no response 6%. Thus 3 + 10 = 13 percentage points in the figure’s respondent measure. The report describes an adult mail and web survey with 1,329 partial and completed returns. The chart does not supply a specific corridor’s boardings, timetable, cost or projected demand. In the simulated project, a director may review a paper brief and an authorized analyst records that review; nobody has approved a real service change.",
+    "taskA": {
+      "title": "Track A: Research handoff",
+      "instruction": "Write a short note to the simulated planner. Identify the source and commuting context, calculate the combined frequent and occasional categories, preserve the other two categories and explain one conclusion the chart cannot support."
+    },
+    "taskB": {
+      "title": "Track B: Planning handoff",
+      "instruction": "Use the same figure to frame a paper comparison between retaining a timetable and studying an additional early trip. Identify the calculation, two missing local inputs and the simulated reviewer. Do not claim the survey approves or predicts either option."
+    },
+    "rubricTitle": "Check both common items and your chosen track",
+    "rubricPassRule": "Meet both common checks and both checks for the selected track.",
+    "rubricItems": [
+      "Common: Identify the Oregon report and the work-or-school commuting context.",
+      "Common: Calculate 3% + 10% = 13% and do not describe that result as a share of trips or a route forecast.",
+      "Track A: Preserve 81% do not use and 6% no response as separate categories.",
+      "Track A: Address the planner and state a limit of the evidence.",
+      "Track B: Name two missing route-level inputs needed to compare the alternatives.",
+      "Track B: Send the paper comparison to the simulated director and do not claim an approved service change."
+    ],
+    "sampleAnswerALabel": "Research note: ",
+    "sampleAnswerA": "Planner: Oregon’s 2025 Transportation Needs and Issues Survey, Figure 2.16, describes travel to work or school. In the public-bus row, 3% frequently use and 10% occasionally use sum to 13% in the figure’s respondent measure. The other categories are 81% do not use and 6% no response; they should remain separate. This is not a share of bus trips or evidence of demand on our simulated corridor. Please use the source and its limitations when framing the brief.",
+    "sampleAnswerBLabel": "Planning note: ",
+    "sampleAnswerB": "Simulated director: Oregon’s 2025 survey Figure 2.16 concerns commuting to work or school; its frequent and occasional public-bus categories add to 13%, not a trip share or forecast. To compare retaining the timetable with studying an earlier trip, we still need route-level boarding information and operating cost; the actual timetable and vehicle availability also matter. Please review the paper comparison. An authorized analyst may record your simulated review, but no real service change has been approved."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use one tool for the decision you are making now.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Social Science Research Assistants",
+        "href": "/en/career/jobs/social-science-research-assistants"
+      },
+      {
+        "label": "Transportation Planners",
+        "href": "/en/career/jobs/transportation-planners"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work conditions and preferences.",
+        "purposeHint": "Use when the way you work is the question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore another career comparison.",
+        "purposeHint": "Use when another role is on your shortlist.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Organize questions and next actions.",
+        "purposeHint": "Use when preparing for an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "survey",
+      "question": "Does a survey response prove a bus route needs more service?",
+      "answer": "No. A response can inform a question, but a route decision needs relevant local evidence and an authorized process. The Oregon figure describes commuting responses; it does not supply a corridor’s boarding counts, costs or future demand."
+    },
+    {
+      "id": "salary",
+      "question": "Does the planner wage figure mean a planner will earn more?",
+      "answer": "The planner figure is a broad SOC 19-3099 group, not a transportation-planner-only distribution. A University of Minnesota example describes a temporary part-time undergraduate research assistant paid hourly for interview and survey work; a California transportation planner bulletin lists monthly classification ranges. These are distinct examples, not promises. Compare guaranteed pay, hours and benefits, and ask how the employer grades research or planning responsibility and provides reviewed core work. For illustration, $60,000 divided by 2,080 hours is about $28.85, and divided by 2,340 hours is about $25.64, before premiums. These figures are hypothetical."
+    },
+    {
+      "id": "education",
+      "question": "Do both careers require a graduate degree?",
+      "answer": "Not as a universal conclusion from these sources. BLS lists a bachelor’s degree as typical entry education for social science research assistants, and O*NET reports multiple education responses for transportation planners. A particular employer may set its own requirements and acceptable substitutions."
+    },
+    {
+      "id": "license",
+      "question": "Does a transportation-planner title automatically establish a license requirement?",
+      "answer": "The title alone does not settle the requirement. California's cited bulletin is an employer examination example; New Jersey law regulates defined professional-planning practice and use of the professional planner title. Check the actual activity and current exceptions with the relevant board."
+    },
+    {
+      "id": "transfer",
+      "question": "Can a research assistant move into transportation planning?",
+      "answer": "Survey coding, analysis and clear documentation can be relevant to a planning application. To show the transition, add an example that defines a transport problem, compares alternatives and identifies missing local evidence. The target employer’s education, experience and any applicable professional requirements still matter."
+    },
+    {
+      "id": "automation",
+      "question": "What can AI help with in 2026?",
+      "answer": "Microsoft describes Copilot in Excel features that summarize workbook data and identify trends or formulas. An employer-approved tool may help with permitted non-sensitive tables, but a person must check source, question, denominator and result. It cannot approve a plan or transform a respondent share into a ridership forecast. Do not upload confidential responses to an unapproved service."
+    },
+    {
+      "id": "overlap",
+      "question": "Do these wage distributions overlap?",
+      "answer": "The research-assistant 90th percentile was $102,070, slightly above the broad 19-3099 group median of $101,110. The latter group includes other occupations, so this does not identify a transportation-planner-only median or predict individual offers."
+    },
+    {
+      "id": "cashflow",
+      "question": "How can education affect five-year cash flow?",
+      "answer": "Illustration only: four study years costing $10,000 net each followed by $102,000 wages yield $62,000 before taxes and living costs. Five paid years at $40,000 less $2,000 in fees yield $198,000. The $136,000 difference depends on invented assumptions, not a career forecast. Track borrowing, repayment and remaining debt separately."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupation tasks and national wages",
+      "links": [
+        {
+          "label": "O*NET social science research assistants",
+          "href": "https://www.onetonline.org/link/details/19-4061.00",
+          "note": "Occupation tasks and work context."
+        },
+        {
+          "label": "O*NET transportation planners",
+          "href": "https://www.onetonline.org/link/details/19-3099.01",
+          "note": "Occupation tasks and education responses."
+        },
+        {
+          "label": "Research assistant wages",
+          "href": "https://www.onetonline.org/link/localwages/19-4061.00",
+          "note": "May 2025 national wage distribution."
+        },
+        {
+          "label": "Transportation planner wage mapping",
+          "href": "https://www.onetonline.org/link/localwages/19-3099.01",
+          "note": "May 2025 wages are reported for the broader SOC 19-3099 group."
+        },
+        {
+          "label": "OEWS percentile definitions",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Interpretation of occupational wage percentiles."
+        },
+        {
+          "label": "OEWS 2025 methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Survey methodology and wage scope."
+        },
+        {
+          "label": "Microsoft Copilot in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel",
+          "note": "Vendor workbook workflow; verify outputs and employer approval."
+        }
+      ]
+    },
+    {
+      "id": "survey-and-entry",
+      "title": "Public survey and state examples",
+      "links": [
+        {
+          "label": "Oregon 2025 Transportation Needs and Issues Survey",
+          "href": "https://www.oregon.gov/odot/Programs/ResearchDocuments/TNIS2025Final.pdf#page=33",
+          "note": "PDF page 33, printed page 22, Figure 2.16; survey method on PDF page 12."
+        },
+        {
+          "label": "California transportation planner examination bulletin",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=2895",
+          "note": "Transportation Planner state examination and classification ranges."
+        },
+        {
+          "label": "New Jersey professional planners law",
+          "href": "https://www.njconsumeraffairs.gov/Statutes/professional-planners-law.pdf#page=3",
+          "note": "Defined professional-planning practice and title; check current exceptions."
+        }
+      ]
+    },
+    {
+      "id": "employer-examples",
+      "title": "Employer pay examples",
+      "links": [
+        {
+          "label": "University of Minnesota undergraduate research assistant",
+          "href": "https://innovation.umn.edu/technology-teens-families-lab/join-team",
+          "note": "Specific temporary part-time position; terms and availability may change."
+        },
+        {
+          "label": "California transportation planner exam bulletin",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=2895",
+          "note": "State classification salary ranges, not a personal offer."
+        }
+      ]
+    }
+  ]
+}

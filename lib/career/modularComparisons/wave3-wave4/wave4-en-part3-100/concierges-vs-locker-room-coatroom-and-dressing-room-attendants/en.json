@@ -1,0 +1,586 @@
+{
+  "pairId": "concierges-vs-locker-room-coatroom-and-dressing-room-attendants",
+  "locale": "en",
+  "title": "Concierges vs. Attendants: Coordinate a Visit or Care for Belongings?",
+  "shortTitle": "Concierge vs. Attendant",
+  "description": "Compare guest coordination with locker room, coatroom and dressing room work, including pay, working conditions and a practical exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A guest asks where to go, how to get there, and whether a bag can be left behind. A concierge helps the guest navigate the request; a locker room, coatroom, or dressing room attendant works with the assigned facility and its services, which can include handling belongings. Choose the first path if coordinating different guest requests appeals to you; explore the second if you prefer a defined service station where careful handling and a reliable handoff matter.",
+    "roleA": {
+      "badgeTitle": "Concierges",
+      "riasecLabel": "Holland SEC",
+      "aliases": "Concierge; hotel concierge; guest service agent",
+      "keywords": "Guest requests, visitor information, directions, reservations, local services, handoffs"
+    },
+    "roleB": {
+      "badgeTitle": "Locker Room, Coatroom, and Dressing Room Attendants",
+      "riasecLabel": "Holland CRS",
+      "aliases": "Coat check attendant; locker attendant; fitting room attendant; spa attendant",
+      "keywords": "Belongings, claim checks, towels, lost and found, facility policies, service stations"
+    },
+    "interviewBoundaryTitle": "Ask about the actual work before choosing",
+    "interviewBoundaryQuestions": [
+      "For the concierge opening, which requests can I resolve myself, and who approves a reservation or an exception?",
+      "For the attendant opening, does this station handle claim checks, linens, cleaning, lost property, or some combination?"
+    ],
+    "riasecBoundaryNote": "The Holland labels use the top three values in each occupation's FermatMind interest vector. They describe interests to explore, not qualifications, ability, or a prediction of hiring."
+  },
+  "topology": {
+    "title": "One guest, two different service paths",
+    "summary": "Both roles can help a visitor, but the guest's request leads to different products: an information or coordination response on one side and a facility-specific handling or escalation record on the other.",
+    "ariaLabel": "Three concierge steps, shared guest request, and three attendant steps",
+    "leftZoneTitle": "Concierge: coordinate the visit",
+    "leftSteps": [
+      {
+        "title": "Understand the request",
+        "detail": "Identify the destination and what the guest needs. Separate a request for information from a request to make a booking or arrange a service."
+      },
+      {
+        "title": "Check the information",
+        "detail": "Consult the relevant venue's published visitor information and identify missing facts. A listing or a guest's preference does not establish that a service is available."
+      },
+      {
+        "title": "Prepare the response",
+        "detail": "Provide the verified directions or options within the role's authority. Refer a proposed booking or exception for the approval required by the employer."
+      }
+    ],
+    "centerZoneTitle": "Shared request",
+    "upperBridge": {
+      "title": "A guest wants to visit",
+      "line1": "The same guest asks about admission and where to leave a bag.",
+      "line2": "The venue's own visitor policy determines what can be promised about that visit."
+    },
+    "lowerBridge": {
+      "title": "Carry the unresolved part",
+      "line1": "Record the storage request without inventing a facility or collecting a real person's details.",
+      "line2": "In the paper scenario, a reviewer may return or approve the draft; the coordinator sends it only after approval."
+    },
+    "rightZoneTitle": "Attendant: work at the station",
+    "rightSteps": [
+      {
+        "title": "Identify the service",
+        "detail": "Check whether the assigned venue actually offers a coatroom, locker, or other relevant service. A job title alone does not prove it does."
+      },
+      {
+        "title": "Handle or escalate",
+        "detail": "Where an employer offers storage and authorizes the work, follow its procedure for belongings and claim checks. If service is unavailable, do not accept the item or invent an exception."
+      },
+      {
+        "title": "Close the handoff",
+        "detail": "Record the unanswered question for the supervisor and explain the next step to the guest. A missing or disputed item requires the real employer's procedure, not an improvised promise."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences that can change your choice",
+    "summary": "Start with the deliverable, tools, work environment, and entry route. Expand four more differences about employers, handoffs, service scope, and tradeoffs.",
+    "roleAColumn": "Concierge",
+    "roleBColumn": "Locker room, coatroom, and dressing room attendant",
+    "expandButtonLabel": "Show four more differences",
+    "collapseButtonLabel": "Hide four differences",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core deliverable",
+        "roleA": "A useful answer or coordinated guest request: directions, local information, or an arrangement made within the employer's authority. The result depends on whether the requested service and any booking are actually available.",
+        "roleB": "Service at an assigned facility: for example, providing personal items, tending a locker room, or receiving and returning possessions where that service exists. A correct return matters more than merely clearing a queue.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "Visitor information pages, maps, request notes, phones, and reservation information support the work. The exact booking system and level of access depend on the employer.",
+        "roleB": "Depending on the station, the work can involve claim checks, belongings, towels, linen, cleaning supplies, and lost-and-found records. A claim tag is useful only within the venue's real handling procedure.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Environment and real costs",
+        "roleA": "Guest-facing work can require attention to several unrelated questions and calm communication when plans change. Check the advertised schedule and whether you must remain at a desk or move around the property.",
+        "roleB": "A locker room, dressing room, or coatroom can combine direct guest contact with standing, moving items, cleaning, or handling used linen. Ask about lifting, privacy, cleaning duties, and the actual shift before accepting.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and changing careers",
+        "roleA": "O*NET's occupational description includes personal services and guest coordination. Relevant customer-service experience can help a candidate explain the work, but the employer sets its own education and hiring requirements.",
+        "roleB": "A candidate can demonstrate careful service and attention to facility instructions without assuming a particular degree is required everywhere. Ask what training is paid and what a new attendant is allowed to handle independently.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Where the work can lead",
+        "roleA": "O*NET describes work serving patrons in hotels, apartment buildings, and office buildings. A hotel guest-services position and an office-building position may have different contacts, services, and schedules.",
+        "roleB": "The occupation covers locker rooms, dressing rooms, and coatrooms; reported titles also include spa and fitting room attendants. Compare the facility's service model instead of assuming all positions are coat check jobs.",
+        "defaultVisible": false
+      },
+      {
+        "id": "approval",
+        "dimension": "Responsibility and approval",
+        "roleA": "A concierge can provide information or make arrangements as assigned, but an offer of a booking, expense, or exception should match actual authority and availability.",
+        "roleB": "An attendant works within the site's handling rules. A disputed claim, unclaimed item, or unavailable service should go to the person designated by the employer; a claim check alone is not a universal exception policy.",
+        "defaultVisible": false
+      },
+      {
+        "id": "scope",
+        "dimension": "What the same guest may need",
+        "roleA": "A guest's question may require combining admission details, directions, and a separate inquiry about storage. A clear answer says which facts were verified and what remains unknown.",
+        "roleB": "The attendant's practical question is whether the particular station may accept, identify, safeguard, and return an item. If the venue has no storage, the correct first response is not to create a coat check.",
+        "defaultVisible": false
+      },
+      {
+        "id": "friction",
+        "dimension": "Tradeoff to test",
+        "roleA": "You may enjoy variety but dislike interrupting one request to handle another or disappointing a guest when a requested service is unavailable.",
+        "roleB": "You may enjoy a visible station and concrete handoffs but dislike repetitive cleaning, physical movement, or responsibility for another person's belongings. Duties and intensity vary by actual job.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A visitor asks to store a bag before entering",
+    "summary": "The following handoff is a paper simulation using the Smithsonian National Museum of Natural History's published visitor information. It is not a claim that either worker is employed by the museum.",
+    "triggerLabel": "Source and setup: ",
+    "triggerBody": "A guest asks about admission and wants to leave a bag at the museum. The museum says admission is free, tickets are not required, and coat, bag, or locker storage is not offered. The museum also publishes its hours and advises visitors to travel lightly. The guest record contains no name, contact details, or actual booking.",
+    "triggerCaveat": "The scenario adds a simulated reviewer and coordinator to make the paper handoff testable. It does not establish the museum's staffing, internal approval chain, or a live guest interaction.",
+    "rows": [
+      {
+        "stage": "A: visitor information",
+        "roleLabel": "Concierge",
+        "tone": "roleA",
+        "verifiedFacts": "Admission is free, tickets are not required, and the museum does not offer the requested storage.",
+        "openGaps": "No alternative storage provider, space, price, or reservation has been verified.",
+        "actionAndApproval": "Draft a concise response with the source and the unresolved storage request. Submit it to the simulated reviewer; do not claim to have booked an alternative."
+      },
+      {
+        "stage": "B: belongings boundary",
+        "roleLabel": "Attendant",
+        "tone": "roleB",
+        "verifiedFacts": "The museum's visitor page states that coat check and lockers are unavailable.",
+        "openGaps": "There is no verified permission to accept this guest's bag, issue a claim tag, or make an exception.",
+        "actionAndApproval": "Add a station note that no item should be accepted in this simulation and refer the unresolved question to the simulated reviewer. Do not imply a real lost-and-found case."
+      },
+      {
+        "stage": "Review and handoff",
+        "roleLabel": "Coordinator",
+        "tone": "neutral",
+        "verifiedFacts": "Both draft notes use the same public policy and distinguish admission from storage.",
+        "openGaps": "A real alternative and any real worker's authority remain unverified.",
+        "actionAndApproval": "The simulated reviewer returns the record for correction or approves it. Only after approval does the simulated coordinator send the approved response; neither action contacts a real guest."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When is the paper handoff complete?",
+    "recoveryAcceptanceCriteria": "The response states free admission and the absence of storage, leaves unverified alternatives open, contains no personal information, and records simulated reviewer approval before the coordinator sends it.",
+    "defenseLayerNote": "This exercise does not authorize a booking, an exception, acceptance of belongings, or a real message."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry costs, and the scope of credentials",
+    "summary": "Compare employee wage distributions first, then compare the actual offer's paid hours, tips, training costs, and working conditions. A business requirement is not automatically an individual occupational license.",
+    "salaryHeading": "Compare pay on the same basis",
+    "salaryBody": "For 2025, O*NET reports BLS national employee wage estimates at the 10th, 25th, 50th, 75th, and 90th percentiles. Concierges: $31,620, $35,660, $38,950, $47,350, and $57,570 annually; locker room, coatroom, and dressing room attendants: $26,590, $31,200, $36,300, $43,880, and $54,260 annually. The distributions overlap substantially: an individual attendant can earn more than an individual concierge. These are occupational employee estimates, not starting salaries, seniority bands, guaranteed offers, or earnings for every self-employed worker.\n\nOEWS measures straight-time gross wages for employees, includes tips, and excludes overtime premiums, shift differentials and employer supplementary benefits; it does not cover the self-employed. The corresponding hourly percentiles are $15.20, $17.15, $18.73, $22.76, and $27.68 for concierges, and $12.79, $15.00, $17.45, $21.10, and $26.09 for attendants. Annual figures are useful for a common comparison, but an hourly offer with fewer paid hours may produce less annual cash than a full-time equivalent suggests. Ask how tips are recorded and distributed, whether the offer includes an employer tip credit where permitted, and whether benefits or overtime are separate. The wage estimates do not predict your tips or schedule. For a concierge offer ask which guest-research or coordination duties belong to a pay grade; for an attendant offer ask how assigned station responsibilities and any tip arrangements affect pay. Each employer determines its own grade and reviews, so those duties do not guarantee a raise.\n\nFor a five-year education cash-flow comparison, write down each option's tuition, fees, travel, unpaid training time, and expected paid hours year by year. For example, at a hypothetical $18 per hour for 2,000 paid hours, annual gross cash is $36,000 before taxes and expenses; five unchanged years total $180,000 before costs. A $4,000 course paid upfront would leave $176,000 before those other factors if earnings and hours were otherwise identical. This is arithmetic, not a forecast or a recommendation to buy a course. If training changes work hours or an offer, recalculate each year rather than assuming the credential pays for itself.",
+    "certs": [
+      {
+        "name": "Employer training and station authority",
+        "officialScope": "O*NET describes tasks for the two occupational groups; that description is not a personal license and does not grant authority to book services or take possession of a guest's property.",
+        "workplaceBoundary": "A course certificate, an offer of employment, and permission to perform a specific task are different things. A real employer sets the station's procedures and assigns responsibilities.",
+        "verificationTips": "Ask whether training time is paid, how a new employee learns the guest request or claim-check process, and who handles exceptions.",
+        "officialLinks": [
+          {
+            "label": "O*NET: Concierges",
+            "href": "https://www.onetonline.org/link/summary/39-6012.00"
+          },
+          {
+            "label": "O*NET: Locker Room, Coatroom, and Dressing Room Attendants",
+            "href": "https://www.onetonline.org/link/summary/39-3093.00"
+          }
+        ]
+      },
+      {
+        "name": "California tips and wages",
+        "officialScope": "California's Labor Commissioner explains that an employer cannot use an employee's tips as a credit against its minimum-wage obligation. The page addresses wages and gratuities, not a personal concierge or attendant license.",
+        "workplaceBoundary": "This is a California wage rule. It does not establish a universal tip amount, a particular job's tip pool, or the rules in another state.",
+        "verificationTips": "Compare the written base rate, paid hours, and tip-sharing policy separately; check current state and local rules for the actual workplace.",
+        "officialLinks": [
+          {
+            "label": "California Labor Commissioner: Tips and gratuities",
+            "href": "https://www.dir.ca.gov/dlse/FAQ_tipsandgratuities.html"
+          }
+        ]
+      },
+      {
+        "name": "New York hospitality tip credit",
+        "officialScope": "New York's Department of Labor describes conditions under which hospitality employers may combine a cash wage and a tip allowance to meet the minimum wage, with limitations based on the work and employee classification.",
+        "workplaceBoundary": "Eligibility depends on the actual employer, duties, classification, and current rules. The wage provision is not a professional credential or a business permit.",
+        "verificationTips": "Read the current state guidance and the written wage notice; do not assume every concierge or attendant position qualifies for a tip credit.",
+        "officialLinks": [
+          {
+            "label": "New York Department of Labor: Minimum wage for tipped workers",
+            "href": "https://dol.ny.gov/minimum-wage-tipped-workers"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Put two offers on the same page",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Base pay and hours",
+        "question": "What is the cash hourly rate, expected paid schedule, and overtime arrangement?"
+      },
+      {
+        "label": "Tips and deductions",
+        "question": "Are tips pooled, and does the employer intend to take a tip credit where the law permits one?"
+      },
+      {
+        "label": "Training and equipment",
+        "question": "Which training hours are paid, and who provides required uniforms or station materials?"
+      },
+      {
+        "label": "Responsibility",
+        "question": "Who approves a reservation or exception, and who handles a disputed or missing item?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the work and the conditions separately",
+    "summary": "Choose the activities you want to investigate and the conditions you need. Neither list is a score, a hiring test, or a prediction of success.",
+    "skillsHeading": "Activities to explore",
+    "skillsOptions": [
+      {
+        "id": "visitor-information",
+        "track": "roleA",
+        "label": "Researching a guest request",
+        "summary": "You like checking a venue's information and turning it into a clear answer without promising an unverified service.",
+        "interviewQuestions": [
+          "How are visitor information and local recommendations kept current?"
+        ]
+      },
+      {
+        "id": "request-coordination",
+        "track": "roleA",
+        "label": "Coordinating an arrangement",
+        "summary": "You want to connect a request with the right person and track what still needs confirmation.",
+        "interviewQuestions": [
+          "Which arrangements can a new concierge make independently?"
+        ]
+      },
+      {
+        "id": "claim-check",
+        "track": "roleB",
+        "label": "Keeping a reliable handoff",
+        "summary": "You are interested in the practical detail of identifying, storing, and returning an item where the facility offers that service.",
+        "interviewQuestions": [
+          "What is the procedure when a guest cannot produce a claim check?"
+        ]
+      },
+      {
+        "id": "facility-service",
+        "track": "roleB",
+        "label": "Maintaining a service station",
+        "summary": "You are willing to learn the facility's mix of guest assistance, towels, cleaning, and lost-and-found duties.",
+        "interviewQuestions": [
+          "Which duties make up a normal shift at this specific station?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "hours",
+        "label": "Schedule and reliable hours",
+        "summary": "The same hourly rate can produce different cash flow when paid hours or shifts differ.",
+        "interviewQuestions": [
+          "What hours are expected and how far ahead is the schedule published?"
+        ]
+      },
+      {
+        "id": "physical",
+        "label": "Physical work and privacy",
+        "summary": "A locker room or coatroom assignment may involve standing, movement, cleaning, and a setting where guests expect privacy.",
+        "interviewQuestions": [
+          "What lifting, cleaning, and privacy practices are part of this job?"
+        ]
+      },
+      {
+        "id": "authority",
+        "label": "Support during exceptions",
+        "summary": "Both roles need a clear route for requests beyond their authority or a guest complaint that cannot be resolved at the station.",
+        "interviewQuestions": [
+          "Who is available to decide an exception during my shift?"
+        ]
+      },
+      {
+        "id": "compensation",
+        "label": "Tips and paid training",
+        "summary": "Base pay, tips, and training costs are separate parts of an offer and should not be collapsed into one promise.",
+        "interviewQuestions": [
+          "How are tips handled, and is the required training paid?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would a new employee be expected to do independently after the first month?"
+    ],
+    "crossTrackNote": "Both roles use clear communication and attention to service. Interest in these tasks does not establish an employer's hiring requirements or a person's readiness to handle property.",
+    "offlinePrintHint": "Print or save your selected questions and write each employer's answers beside them."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: one visitor, two decisions",
+    "summary": "Choose A or B and write a short note for the same simulated visitor. Use the museum's public page or the facts below. No booking, real guest information, or handling of belongings is involved.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Visitor request V-17: ",
+    "factSummary": "A visitor wants to enter the Smithsonian National Museum of Natural History and asks to leave a bag. The museum says admission is free, tickets are not required, and it currently offers no coat, bag, or locker storage. Its published hours are 10 a.m. to 5:30 p.m. except December 25. No alternative storage has been checked. The simulated record contains no name or contact details.",
+    "publicLinks": [
+      {
+        "label": "Smithsonian National Museum of Natural History: Visit",
+        "href": "https://naturalhistory.si.edu/visit",
+        "note": "Use its admission, hours, and coat check or lockers information. Recheck the page before a real visit."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: concierge information note",
+      "instruction": "Draft a response that answers the admission question and accurately describes the storage limit. Identify the unverified alternative as a separate open question. Submit the note to the simulated reviewer; do not book or promise storage."
+    },
+    "taskB": {
+      "title": "Track B: attendant station note",
+      "instruction": "Use the same request to decide whether the paper scenario permits you to accept the bag or issue a claim tag. Explain the source-based reason, record the unresolved request, and send your note for simulated review. Do not invent a lost item."
+    },
+    "rubricTitle": "Check the handoff",
+    "rubricHeading": "Paper checklist",
+    "rubricPassRule": "Include both common checks and both checks for your chosen track. The reviewer may return or approve the draft; the coordinator sends it only after approval.",
+    "rubricItems": [
+      "Common: State that the museum currently offers no coat, bag, or locker storage.",
+      "Common: Keep the alternative unverified and record reviewer approval before the coordinator sends the response.",
+      "A: Give the correct admission and ticket information.",
+      "A: Separate a useful visitor answer from an unmade reservation.",
+      "B: Do not accept the bag or issue a claim tag in this scenario.",
+      "B: Record the unresolved storage request without inventing permission or a lost-and-found case."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "The museum's visitor page says admission is free and tickets are not required. It also says there is currently no coat, bag, or locker storage, so I cannot promise that the bag can be left there. An alternative has not been checked or booked. I submit this response and the open storage question to the simulated reviewer. If the reviewer approves, the simulated coordinator can send the approved response; if returned, I correct it first. Review status is pending; if approved, record the approval before the simulated coordinator sends the response.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "For request V-17, the museum says it does not provide coat check or lockers, so this paper scenario gives me no basis to accept the bag or issue a claim tag. The guest's storage request remains unresolved; no alternative or exception has been verified, and no item is reported lost. I send this station note for simulated review. The coordinator sends the approved response only after the reviewer approves it. Review status is pending; if approved, record the approval before the simulated coordinator sends the response."
+  },
+  "tools": {
+    "title": "Choose the next step for your question",
+    "summary": "Each tool serves a different stage. You do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "Interest",
+        "tone": "roleA",
+        "title": "Explore work interests",
+        "description": "Use the Holland career interest test when you are still deciding which activities deserve a closer look.",
+        "purposeHint": "Start here if your direction is unclear.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-test",
+        "badge": "Compare",
+        "meta": "Work style",
+        "tone": "roleB",
+        "title": "Consider work style and conditions",
+        "description": "Use the career test to reflect on work activities, work style, and conditions that matter to you.",
+        "purposeHint": "Use it when your question is about the way you want to work.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two careers",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Place two occupations side by side when you have a different pair of candidates.",
+        "purposeHint": "Use it after identifying two roles to investigate.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Action",
+        "tone": "roleB",
+        "title": "Record your next questions",
+        "description": "Use the career interest worksheet to organize what you want to ask and investigate.",
+        "purposeHint": "Use it before a career conversation or interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Concierges",
+        "href": "/en/career/jobs/concierges"
+      },
+      {
+        "label": "Locker Room, Coatroom, and Dressing Room Attendants",
+        "href": "/en/career/jobs/locker-room-coatroom-and-dressing-room-attendants"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the practical difference between these occupations?",
+      "answer": "Choose concierge work to investigate coordinating a range of guest requests; choose attendant work to investigate service at a particular locker room, dressing room, or coatroom. Both can involve guest assistance, and the actual division of duties comes from the employer. A concierge's ability to arrange something and an attendant's authority to accept belongings should never be assumed from the title."
+    },
+    {
+      "id": "pay",
+      "question": "Which job pays more, and what should I compare in an offer?",
+      "answer": "The 2025 national median employee wage is higher for concierges, but the distributions overlap and do not predict an individual offer. Compare four things: the base cash rate and paid hours; how tips, overtime, and benefits are treated; the employer's criteria for assigning or advancing responsibilities; and the cost of training or an unpaid trial. A vague promise of future tips or a paid credential with no clear job relevance can make an offer look better than its actual cash flow. Put both offers on the same hourly and annual-hours basis before deciding. Compare opportunities in the same local market at a similar experience level, and ask whether paid instruction develops the core guest-coordination or belongings-handoff duties rather than only peripheral repetition."
+    },
+    {
+      "id": "tips",
+      "question": "Can an employer count my tips toward minimum wage?",
+      "answer": "It depends on the state, the employer, and the job's classification. California says employers cannot use tips as a credit against the minimum-wage obligation. New York permits a tip allowance in covered hospitality circumstances subject to conditions and limits. Neither rule establishes how much you will receive in tips, and a title alone does not determine whether a New York credit applies."
+    },
+    {
+      "id": "entry",
+      "question": "Do I need a college degree or a special license?",
+      "answer": "Do not assume either a universal degree requirement or a universal personal license from these job titles. An individual employer may specify education, experience, training, or other requirements for its position. A business permit, wage rule, voluntary course, and personal professional license answer different questions; check the actual jurisdiction and duties before paying for a credential."
+    },
+    {
+      "id": "belongings",
+      "question": "Does every attendant job involve a coat check?",
+      "answer": "No. The occupational group also covers locker rooms and dressing rooms, with tasks that can include linen, cleaning, guest assistance, or lost-and-found work. Ask what the specific station provides and how belongings are handled. A venue may have no coat check or lockers at all, as the Smithsonian National Museum of Natural History's visitor page currently states."
+    },
+    {
+      "id": "automation",
+      "question": "How can AI or software affect this work in 2026?",
+      "answer": "Software can help organize a request or present published information, but a generated answer is not proof that a reservation, storage space, or exception exists. A worker still needs to check the source, identify what is missing, communicate with the guest, and follow the employer's authority for a booking or property handoff. This comparison does not claim a replacement rate or that a particular employer uses AI."
+    },
+    {
+      "id": "choose",
+      "question": "How can I choose if both roles sound appealing?",
+      "answer": "Try the paper exercise and compare what you found satisfying: assembling an accurate visitor response or deciding how a station should handle a belongings request. Then use the four-week work samples to prepare for a conversation about real duties, schedules, training, and responsibility. Your interest can guide exploration; it is not evidence that an employer will hire you."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation-and-wages",
+      "title": "U.S. occupational tasks and 2025 employee wages",
+      "links": [
+        {
+          "label": "O*NET: Concierges",
+          "href": "https://www.onetonline.org/link/summary/39-6012.00",
+          "note": "Occupational description and tasks; reported titles do not establish identical duties at every employer."
+        },
+        {
+          "label": "O*NET: Locker Room, Coatroom, and Dressing Room Attendants",
+          "href": "https://www.onetonline.org/link/summary/39-3093.00",
+          "note": "Occupational description and tasks, including claim checks where storage is offered."
+        },
+        {
+          "label": "O*NET: National wages for concierges",
+          "href": "https://www.onetonline.org/link/localwages/39-6012.00?st=US",
+          "note": "BLS 2025 national annual and hourly employee wage percentiles."
+        },
+        {
+          "label": "O*NET: National wages for attendants",
+          "href": "https://www.onetonline.org/link/localwages/39-3093.00?st=US",
+          "note": "BLS 2025 national annual and hourly employee wage percentiles."
+        },
+        {
+          "label": "BLS May 2025 OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4",
+          "note": "Page 4 defines employee coverage and wage inclusions and exclusions."
+        }
+      ]
+    },
+    {
+      "id": "visitor-source",
+      "title": "Public visitor information for the paper scenario",
+      "links": [
+        {
+          "label": "Smithsonian National Museum of Natural History: Visit",
+          "href": "https://naturalhistory.si.edu/visit",
+          "note": "Admission, hours, and the current absence of coat, bag, and locker storage. The employee and approval chain in the exercise are simulated."
+        }
+      ]
+    },
+    {
+      "id": "state-wage-rules",
+      "title": "Examples of state wage rules",
+      "links": [
+        {
+          "label": "California Labor Commissioner: Tips and gratuities",
+          "href": "https://www.dir.ca.gov/dlse/FAQ_tipsandgratuities.html",
+          "note": "California gratuities and minimum-wage credit guidance; not an occupational licensing source."
+        },
+        {
+          "label": "New York Department of Labor: Minimum wage for tipped workers",
+          "href": "https://dol.ny.gov/minimum-wage-tipped-workers",
+          "note": "New York hospitality tip-credit conditions and limitations; applicability depends on the actual work."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day paper portfolio",
+    "title": "Make four different work samples for one career conversation",
+    "summary": "Choose one track and create four paper artifacts using free public sources. Use anonymous simulated requests only. Do not contact anyone, send real messages, book services, visit facilities for the exercise, or handle real belongings.",
+    "tracks": [
+      {
+        "id": "concierge",
+        "title": "Track A: guest coordination",
+        "badge": "Visitor information",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the concierge task of arranging interpreters at https://www.onetonline.org/link/summary/39-6012.00. A simulated guest requests an interpreter for a meeting tomorrow, but the languages, meeting duration and budget are missing. Prepare a paper service brief and hold any arrangement until those details and workplace authority are confirmed. Check that each missing input has a question and that the next step is verification; do not contact or book an interpreter."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read https://www.nps.gov/yose/planyourvisit/dining.htm. A simulated visitor asks for a formal meal and a less formal backup. Prepare a two-option sheet distinguishing The Ahwahnee Dining Room's fine dining from Base Camp Eatery's food court. Cite each description, ask which option the visitor prefers, and flag current hours and availability for verification without reserving."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read https://www.nps.gov/brca/planyourvisit/shuttle.htm. Draft a transport response for a simulated visitor whose Bryce visit date is unknown. Include the published typical 15-minute interval and seasonal operation, explain that this is not a guaranteed arrival, and ask for the date before checking service. Cite the source and make no booking."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read https://www.archives.gov/san-francisco/researcher-info. A simulated visitor wants to view original records tomorrow, has no researcher card and asks whether a card is also needed for microfilm. Draft a preparation note distinguishing the source card and annual orientation requirements for original records from its statement that no card is required for microfilm. Identify application and photo-ID information to verify; leave record availability and appointments unconfirmed. Answer both parts without collecting identification or contacting the facility."
+          }
+        ]
+      },
+      {
+        "id": "attendant",
+        "title": "Track B: facility and belongings service",
+        "badge": "Station work",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the attendant tasks at https://www.onetonline.org/link/summary/39-3093.00. For a simulated station where a visitor asks to leave a coat and no local procedure has been supplied, draft a paper intake and supervisor question. Identify the listed occupation task involving stored possessions and claim checks, but leave permission, storage capacity and the actual claim procedure unknown. Check that no coat is accepted and no tag is issued."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the attendant tasks at https://www.onetonline.org/link/summary/39-3093.00. In a simulated station record, claim tag K8 matches an item record K8, but the stated local rule requires the reviewer to confirm identity before release. Draft a paper handoff noting the matching tags and the still-pending identity check; no actual item is accepted or returned, and no personal information is used."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read Personal Belongings at https://www.archives.gov/san-francisco/researcher-info. A simulated researcher asks how the San Francisco facility's lockers work. Make a station-information notice stating that the source describes self-service lockers under staff surveillance and a quarter returned when the locker is opened. Identify an unanswered question about current availability. Do not claim an attendant takes the bag or apply this facility's policy to the Smithsonian."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read https://www.nps.gov/brca/planyourvisit/shuttle.htm. A simulated visitor asks where to find a restroom near a shuttle stop and whether supplies are available. Prepare a paper referral note identifying the Visitor Center stop and its source-listed restrooms, while marking current access and supplies unknown. Ask the responsible team to verify those conditions before a response; do not claim to have inspected, cleaned or entered the facility."
+          }
+        ]
+      }
+    ]
+  }
+}

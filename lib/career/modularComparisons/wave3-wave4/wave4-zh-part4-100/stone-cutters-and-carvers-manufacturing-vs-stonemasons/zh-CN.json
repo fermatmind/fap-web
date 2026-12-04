@@ -1,0 +1,550 @@
+{
+  "pairId": "stone-cutters-and-carvers-manufacturing-vs-stonemasons",
+  "locale": "zh",
+  "title": "石材切割与雕刻工 vs 石匠：两件石料都合尺寸，哪件能进这段墙？",
+  "shortTitle": "石材切割与雕刻工 vs 石匠",
+  "description": "比较石材加工的出厂件号与石匠的墙段接收，分清尺寸报告、砌体进场材料和项目验收。",
+  "regionLabel": "中国大陆求职参照",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "加工清单列两件外形相近的石件和尺寸，墙段接收清单另列两项材料，其中一项缺回执。两份清单未给一一对应，实际出厂和缺件接收均待核。车间石材切割与雕刻工负责把工件按制造图做成、检验并标清身份，石匠要认这一件是否进入这堵墙的作业和质量记录。选工厂就多问图样、公差与独立量检；选石砌施工就多问墙段位置、材料交验及班组交接。石匠也可能修整石件，岗位分界仍看最后负责的是产品还是砌体。",
+    "roleA": {
+      "badgeTitle": "石材切割与雕刻工（制造类）",
+      "riasecLabel": "霍兰德 RAC",
+      "aliases": "石材加工工、石雕工",
+      "keywords": "排产工单、料件编号、成品尺寸、出厂检验"
+    },
+    "roleB": {
+      "badgeTitle": "石匠",
+      "riasecLabel": "霍兰德 RCA",
+      "aliases": "石工、石砌施工",
+      "keywords": "墙段、轴线位置、进场验收、砂浆报告"
+    },
+    "interviewBoundaryTitle": "面试先问清两件事",
+    "interviewBoundaryQuestions": [
+      "我在成件的哪一段负责工单、量检及退回？批件的异常由谁改签？",
+      "班组做砌体、干挂还是石材修补？墙段记录、隐蔽验收及质量复核各交谁？"
+    ],
+    "riasecBoundaryNote": "制造岗向量前三及简码 RAC；石匠向量前三 RCA、简码 R。两边都以实际型 R 为首，可用交付物和工地节奏验证兴趣，不能从分数推断胜任或审批资格。"
+  },
+  "topology": {
+    "title": "一张工厂报告怎样连到墙段清单",
+    "summary": "制造看现行排产工单的成件身份，石砌看已接收材料能否对应部位。把厂签和现场接收各放到自己的索引。",
+    "ariaLabel": "石材切割与雕刻工（制造类）与石匠的交接图",
+    "leftZoneTitle": "石材切割与雕刻工（制造类）",
+    "rightZoneTitle": "石匠",
+    "centerZoneTitle": "带编号的入口石料",
+    "leftSteps": [
+      {
+        "title": "领当期加工图和编号表",
+        "detail": "实际工作用加工、雕刻及量检设备完成石件。图号、料号与车间流转卡能防相近构件混料；设变后要查旧件在哪一批。"
+      },
+      {
+        "title": "做成件和报告",
+        "detail": "实测及外观对应到图样、编号和检验记录，留退回件与通过件区别。生产人员同时关注交机后的返修反馈，必要时补充记录。"
+      },
+      {
+        "title": "随货交质量回执",
+        "detail": "由工厂质量归口签发厂检文件，生产经办协助从料件编号找到报告。发货实际是否发生另有物流资料，工地未必已收。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "认墙段、砌石类别和材料",
+        "detail": "实际石工负责现场选件、砌筑及按工单修补，并与现场测量、材料和质量人员配合；工作对象可能是基础、墙体或其他石砌构件。"
+      },
+      {
+        "title": "交砌体位置与材料记录",
+        "detail": "按施工图和墙段记录核轴线位置、顶面标高及砂浆报告的材料凭据。实际抽检、验收人和需见证项目看规范与工程分工。"
+      },
+      {
+        "title": "把待核批件留给施工质量",
+        "detail": "材料进场、部位自检、隐蔽检查及正式报验是一条多岗位流程。工人完成砌体与自查记录，施工单位、监理或建设方分别依法履责。"
+      }
+    ],
+    "upperBridge": {
+      "title": "出厂靠一件一号",
+      "line1": "工厂用检验回执追成品",
+      "line2": "墙段用部位与接收清单追现场"
+    },
+    "lowerBridge": {
+      "title": "交接暂停在哪栏",
+      "line1": "厂签缺标识由出厂质量复核",
+      "line2": "砌体材料缺证交项目有权角色"
+    }
+  },
+  "matrix": {
+    "title": "关键工作差异",
+    "summary": "进入加工岗要能在生产批里追到一件石料，进入砌石岗要知道它在哪段构筑物。记录的对象变化，决定你平时和哪个班组协作。",
+    "roleAColumn": "石材切割与雕刻工（制造类）",
+    "roleBColumn": "石匠",
+    "expandButtonLabel": "展开其余3行",
+    "collapseButtonLabel": "收起扩展对照",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "核心交付",
+        "roleA": "符合制造图的成件和检验、料签、出厂记录；可能是建筑板材或定制件。",
+        "roleB": "在施工图指明位置形成石砌构件，配套班组自检和部位记录。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "雇主与生产节拍",
+        "roleA": "石材加工车间和定制厂，问排产、换款、量检批次与返件处理。",
+        "roleB": "建筑班组、专业承包或建筑维修单位，候料、交底与其他工序交接影响工时。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一线工具与材料",
+        "roleA": "石材工使用锯切与研磨抛光设备、检量工具和成品样板。加工图与材料批次帮助确认属于同一制造任务。",
+        "roleB": "石砌体按工程检验位置和尺寸，表7.3.1列水准仪、经纬仪、靠尺等。并查墙段图、砂浆和用料证明。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "签认范围",
+        "roleA": "加工操作工提交原值与完工情况，工厂质检按质量流程认定，发货另核。",
+        "roleB": "石工记录施工和自检，施工质量资料、监理与竣工各有签责层级。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "环境与劝退代价",
+        "roleA": "长时间站立、粉尘噪声、工单切换与返件，问防护培训和有薪检验时数。",
+        "roleB": "户外、搬运和项目迁移，工点进度未齐时可能等，先问谁负担交通与停等。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "岗位训练",
+        "roleA": "用读图、编号、样板和返件反馈核能力，请雇主注明独立量检前的带教和权限。",
+        "roleB": "先核按石工还是另兼砌筑工，真实工种培训、技能评价及高风险兼任准入分别看。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "如何复核绩效",
+        "roleA": "量检报告找得到原值、返件有复验；问合格量、废料和返修怎样计件。",
+        "roleB": "关注墙段达到施工交付及报验资料可追；问材料不足和复验环节是否计工。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "转岗先补",
+        "roleA": "有石料经验还要补施工图和位置记录，跟材料、施工质量的交接链。",
+        "roleB": "懂构件位置不代表能按车间订单量检，先练按图样版次追一件成品。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "尺寸无误，接收台账找不到同批证明",
+    "summary": "入口墙段材料清单上列两项，厂内两份尺寸报告可读，墙段清单只有一项有件号和接收回执。题设没有把厂内编号和项目件号连起来。",
+    "triggerLabel": "触发条件：",
+    "triggerBody": "协调人提议用过检数量直接填进已接收栏目。",
+    "triggerCaveat": "只做纸面编号和材料记录，不进厂和工地，不验真件或签工程。",
+    "rows": [
+      {
+        "stage": "厂内尺寸和出厂身份",
+        "roleLabel": "石材切割与雕刻工（制造类）",
+        "tone": "roleA",
+        "verifiedFacts": "J4、J5 的量检页显示尺寸满足订单。J5 旧牌未能对应本版号。",
+        "openGaps": "J5 当前料签待核，实际出厂无记录。",
+        "actionAndApproval": "工厂质检负责人核查旧号与出厂留档，授权工单员登记异议。"
+      },
+      {
+        "stage": "砌体进场和现场部位",
+        "roleLabel": "石匠",
+        "tone": "roleB",
+        "verifiedFacts": "W7 有同批材料件号及进场回执，W8 只见件号。",
+        "openGaps": "W8 缺接收，有效现场使用及墙段验收仍待证。",
+        "actionAndApproval": "项目材料负责人核验，授权墙段文书员保留原件和待补来源。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "更新状态前核对的证据",
+    "recoveryAcceptanceCriteria": "先让工厂确认实际成品身份，再由项目核现场接收和记录，只有与本批原件对应才能更新。",
+    "defenseLayerNote": "报告、接收及工程验收分栏，不按“尺寸正确”回填不同业务状态。"
+  },
+  "payAndCerts": {
+    "title": "厂内成件与现场墙段是两套计价合同",
+    "summary": "先问按件、按班还是工程量，比较停等和返件从哪里扣，再看是否能独立完成量检或现场交验。",
+    "salaryHeading": "薪资口径与报价构成",
+    "salaryBody": "国统局2025年全国规上企业表7生产制造及有关人员，制造业79,182元/年、建筑业69,081元/年，是同期同单位的行业大类。样本不是同城两工种，不能用相减推岗位差薪。\n\n制造问固定月薪、工序计件、质检、返工和异形补贴；施工问计时或工程量、班组分账、天气停工和出差。看工人由谁聘、签认工作是否影响定级。\n\n把同城同级书面保证年现金除目标年现金，先得固定占比，另一部分按触发计。把食宿、交通、社保和待料时数分开；没有目标就留待核。",
+    "certs": [
+      {
+        "name": "工厂石材分类与成品要求",
+        "officialScope": "职业大典将石材生产工分不同工种，制造类岗位聚焦加工、雕刻。GB/T 18601—2024是天然花岗石建筑板材推荐性产品标准，2025年5月1日实施。",
+        "workplaceBoundary": "产品标准对应材料。不是工人个人取证要求，不给所有石材产品套同一公差。企业培训和质检权限分别看。",
+        "verificationTips": "询问工厂有哪类产品、安全培训、岗位带教和量检授权，找订单与检验资料里的当前适用依据。",
+        "officialLinks": [
+          {
+            "label": "职业分类大典 石材生产工",
+            "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=418",
+            "note": "2022版PDF第418页，6-15-02-03涵盖石材开采、加工等不同工种，本组只看工厂加工和雕刻环节。"
+          },
+          {
+            "label": "GB/T 18601—2024 天然花岗石建筑板材登记",
+            "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=5F17AA7ADC2D3B9F06B527174687E2AB",
+            "note": "现行推荐性国标，2025年5月1日实施。只引标准名称、适用产品和版本登记，无可直达全文时不引公差数。"
+          }
+        ]
+      },
+      {
+        "name": "石工、砌筑工与项目验收",
+        "officialScope": "职业大典石工为6-29-01-02，砌筑工为相邻的6-29-01-01。砌筑工2023职业标准中的五级是技能水平评价，核雇主是否有这类兼岗和评级。",
+        "workplaceBoundary": "石砌体位置可查GB 50203第7.3节；GB 55007自2022年起全文强制，同时废止旧第7.1.10和7.2.1条。材料检验与记录依质量条例及现行规定。",
+        "verificationTips": "报名类培训先核职业编码和当地实际受理；不能用个人等级跳过项目质量和高风险兼岗的要求。",
+        "officialLinks": [
+          {
+            "label": "职业分类大典 石工",
+            "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=535",
+            "note": "2022版PDF第535页印页528，6-29-01-02列天然石料选材、加工、砌筑、维修、养护，与邻栏砌筑工6-29-01-01有区别。"
+          },
+          {
+            "label": "GB 50203—2011 砌体结构工程质量验收规范",
+            "href": "https://jncc.jinan.gov.cn/cms_files/jcms1/web19/site/attach/0/86c3edc22a0045f89f6b929ffc81bb94.pdf?fileName=86c3edc22a0045f89f6b929ffc81bb94.pdf#page=31",
+            "note": "PDF第30至32页石砌体第7章，7.1.1核砌体类型，7.3及表7.3.1定位石砌体尺寸、位置。7.1.10及7.2.1已由GB 55007公告附件废止。"
+          },
+          {
+            "label": "住建部发布 GB 55007—2021 砌体结构通用规范",
+            "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2021/art_17339_761188.html",
+            "note": "自2022年1月1日实施，全条文强制，不一致时按该规范。公告附件第2项列GB 50203的7.1.10、7.2.1等废止条款。"
+          },
+          {
+            "label": "住建部发布 GB 55032—2022 建筑与市政工程施工质量控制通用规范",
+            "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2024/art_17339_767714.html",
+            "note": "公告号2022年第117号，2023年3月1日实施，全条文强制，覆盖冲突条款及公布废止清单。"
+          },
+          {
+            "label": "《建设工程质量管理条例》",
+            "href": "https://xzfg.moj.gov.cn/front/law/detail?LawID=537",
+            "note": "2019年二次修订，第16、28至33、37条分别核验收组织、材料与隐蔽检查、职工教育培训和监理签认。"
+          },
+          {
+            "label": "砌筑工国家职业标准2023年版",
+            "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/zyyjnpj/202304/W020230414729511788159.pdf#page=5",
+            "note": "PDF第5至6页，6-29-01-01职业、五个等级和申报条件。按兼任砌筑工情况讨论，不把评价套成石工本身的执业资格。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "招聘与工作交接",
+    "interviewChecklistQuestions": [
+      {
+        "label": "你的工作划到哪",
+        "question": "我能接触现用料件清单、量检反馈或墙段交验吗，谁带我看完整流程？"
+      },
+      {
+        "label": "怎样计工",
+        "question": "试件、样板、等料、返修或复验的时数和费用归哪边？"
+      },
+      {
+        "label": "怎么留下证据",
+        "question": "怎样联系原工单和现场编号，哪些名义为工人，实际却是库内转运？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "做一次料件到墙段的纸面追溯",
+    "summary": "拿一张没有客户信息的示意材料，辨两岗各要提供哪份文书，先判断愿意与工厂检验还是工地材料链协作。",
+    "skillsHeading": "技能准备",
+    "skillsOptions": [
+      {
+        "id": "skills-1",
+        "track": "roleA",
+        "label": "用工单反查实测",
+        "summary": "同一件料能明确图号、规格、当前实测和日期。",
+        "interviewQuestions": [
+          "新手何时能看到质检退回原因？"
+        ]
+      },
+      {
+        "id": "skills-2",
+        "track": "roleA",
+        "label": "区分编号和尺寸",
+        "summary": "尺寸通过也要用原料签核批号，找有权的人更正。",
+        "interviewQuestions": [
+          "厂内如何分成件质检与放货批准？"
+        ]
+      },
+      {
+        "id": "skills-3",
+        "track": "roleB",
+        "label": "从墙段反查来料",
+        "summary": "做材料到部位索引，找到现场进场和部位复核的两份凭据。",
+        "interviewQuestions": [
+          "材料验收由工人参与到哪边？"
+        ]
+      },
+      {
+        "id": "skills-4",
+        "track": "roleB",
+        "label": "看石砌体自检档",
+        "summary": "可找到图纸、部位和项目具体的检查口径。",
+        "interviewQuestions": [
+          "施工班组有哪些质量记录需要自己交？"
+        ]
+      }
+    ],
+    "conditionsHeading": "工作条件",
+    "conditionsOptions": [
+      {
+        "id": "conditions-1",
+        "track": "roleA",
+        "label": "车间用工",
+        "summary": "排产、换班、工件重量和防护时间都从真实雇主核。",
+        "interviewQuestions": [
+          "排产无工件时是否有带教或有薪等待？"
+        ]
+      },
+      {
+        "id": "conditions-2",
+        "track": "roleB",
+        "label": "外勤与跨工点",
+        "summary": "看墙段进度、交通和下雨停工薪酬。",
+        "interviewQuestions": [
+          "最长常驻时段和项目地点多远？"
+        ]
+      },
+      {
+        "id": "conditions-3",
+        "track": "roleB",
+        "label": "培训和质量责任",
+        "summary": "提示真实可做的范围，另核实际兼岗。",
+        "interviewQuestions": [
+          "补证和培训由哪家付费，见习如何算钱？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "我在成件的哪一段负责工单、量检及退回？批件的异常由谁改签？",
+      "班组做砌体、干挂还是石材修补？墙段记录、隐蔽验收及质量复核各交谁？"
+    ],
+    "crossTrackNote": "车间背景去施工，先核按部位而非按批件控制记录。现场背景去厂内则练识图、量检与样板流转。",
+    "offlinePrintHint": "印一个只列料件编号、版次、工段、来件、批准及实际接收的索引。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "5 分钟查料签或查墙段接收",
+    "summary": "任选一轨，写代号、时点、版次和分母单位。只用模拟文书，保留原件及复核、登记角色。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可对照的公开原件：",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "离线题面：",
+    "factSummarySegments": [
+      {
+        "text": "入口册 R8 截至周一 16:20、V3。J4、J5 厂检尺寸均通过，只有 J4 有 V3 料签；J5 只有 V2。没有实际出厂凭据。"
+      },
+      {
+        "text": "墙段两项 W7、W8。W7 同时有本批件号和接收回执，W8 只见件号。两项实际使用及墙段验收未证。"
+      },
+      {
+        "text": "工厂质检负责人核 A，授权工单员登；项目材料负责人核 B，授权墙段文书员登。保留截点、料签和原收件。"
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "职业分类大典 石材生产工",
+        "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=418",
+        "note": "2022版PDF第418页，6-15-02-03涵盖石材开采、加工等不同工种，本组只看工厂加工和雕刻环节。"
+      },
+      {
+        "label": "GB 50203—2011 砌体结构工程质量验收规范",
+        "href": "https://jncc.jinan.gov.cn/cms_files/jcms1/web19/site/attach/0/86c3edc22a0045f89f6b929ffc81bb94.pdf?fileName=86c3edc22a0045f89f6b929ffc81bb94.pdf#page=31",
+        "note": "PDF第30至32页石砌体第7章，7.1.1核砌体类型，7.3及表7.3.1定位石砌体尺寸、位置。7.1.10及7.2.1已由GB 55007公告附件废止。"
+      }
+    ],
+    "rubricTitle": "每轨检查四项",
+    "rubricHeading": "交卷核对",
+    "rubricPassRule": "任选一轨，完成共用两项与本轨两项即通过。",
+    "rubricItems": [
+      "共用：R8、周一16:20、V3，本轨分母和单位。",
+      "共用：按本轨写复核、登记及保留原件与截点。",
+      "A轨：双齐1/2件，J5 只见 V2。",
+      "A轨：两件实际出厂均未知。",
+      "B轨：双齐1/2项，W8 只有件号。",
+      "B轨：两项实际使用、墙段验收未知。"
+    ],
+    "taskA": {
+      "title": "写工厂身份和放货待证",
+      "instruction": "算尺寸与当前料签双齐比例，写 J5、实际出厂未知及复核归口。"
+    },
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "R8 周一16:20、V3，两件尺寸都满足，但尺寸与当前料签双齐仅 J4，占 1/2 件。J5 只有历史 V2，留原签与原报告。由工厂质检负责人核新旧编号，授权工单员按截点登记待核。两件实际出厂状态均未知，留作后续物流凭据核对。出厂资料补齐时仍要另查可取得的发运凭据，再更新物流栏。",
+    "taskB": {
+      "title": "写现场材料接收便签",
+      "instruction": "算件号和接收双齐比例，写 W8 及实际使用、验收缺证、两角色。"
+    },
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "R8 周一16:20、V3，墙段材料 W7 有本批件号加接收回执，W8 仅件号；双证齐 1/2 项。两项实际用料与墙段验收均无凭据。由项目材料负责人核 W8 原材料流水，授权墙段文书员按截点登记并保留 W7 原回执，批准状态留给后续记录核实。下一班从墙段 W8 追同批回执，不把件号复制成现场接收。 W8保留现有件号和来源，接收回执另待核。"
+  },
+  "tools": {
+    "title": "按下一步行动选工具",
+    "summary": "看看想先按一份设计完成工件，还是愿意做一处石砌构件的材料交接。分别核目标岗位的工况。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "方向未定",
+        "meta": "60 题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "description": "探索对成件加工、公差和施工现场的兴趣。",
+        "purposeHint": "方向不明时先做60题。",
+        "ctaLabel": "看职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "条件核对",
+        "meta": "94 题",
+        "tone": "roleB",
+        "title": "职业测试",
+        "description": "核对车间换单、工地出勤和同组合作。",
+        "purposeHint": "用94题拆工作方式。",
+        "ctaLabel": "核对工作方式",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "继续比岗",
+        "meta": "两岗对照",
+        "tone": "neutral",
+        "title": "双岗对比",
+        "description": "比较车间质检、材料员和其他工种。",
+        "purposeHint": "还在找相邻岗位。",
+        "ctaLabel": "重选对比岗位",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "准备面试",
+        "meta": "探索工作表",
+        "tone": "accent",
+        "title": "职业探索工作表",
+        "description": "记下工单、身份留痕和所需培训。",
+        "purposeHint": "准备实地面试。",
+        "ctaLabel": "记录面试问题",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "继续看两岗档案",
+    "profileLinks": [
+      {
+        "label": "石材切割与雕刻工（制造类）",
+        "href": "/zh/career/jobs/stone-cutters-and-carvers-manufacturing"
+      },
+      {
+        "label": "石匠",
+        "href": "/zh/career/jobs/stonemasons"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "工厂石材标识为何不能直接报验墙段？",
+      "answer": "标识只说明某件石材属哪张工单或批次。现场有独立材料接收、部位核验、施工记录及有权签认。"
+    },
+    {
+      "id": "faq-2",
+      "question": "砌筑工五级是不是石匠开工证？",
+      "answer": "按砌筑工职业标准这是技能评价体系。对应的是不同职业编码；项目要求和实际工种准入须另核。"
+    },
+    {
+      "id": "faq-3",
+      "question": "厂内学读图适合转工程现场吗？",
+      "answer": "可以迁移识图和量检意识，仍要熟悉按轴线、部位、材料和质量责任交接。问先从材料配合还是自主砌体任务进入。"
+    },
+    {
+      "id": "faq-4",
+      "question": "工资低时怎样判断是学徒安排还是长期空转？",
+      "answer": "工厂合同先找固定底薪、合格件计件与返工处理，石砌岗位找固定工日或保证月薪、墙段验收奖励与驻地补助。定级问独立量检、部位图和交料记录如何验收；长期只领料贴签且不参加复核的岗位要问能何时轮岗。按同城同级同工期的税前保证与目标现金、实际有薪工时再比，报销另列。"
+    },
+    {
+      "id": "faq-5",
+      "question": "2026 年工单软件能替签放货或进场吗？",
+      "answer": "可以做相同件号的索引并提示版本遗漏。厂检结论、实物出场和现场签收分值班、质检和项目资料实际留证。"
+    },
+    {
+      "id": "faq-6",
+      "question": "如何把退回的石件写进作品？",
+      "answer": "选择无客户和无现场数据的纸面编号，分别标工厂待复核、发货未知和现场缺回执，读者可按编号找到对应责任人。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "cn-docs",
+      "title": "中国大陆原件与实务样本",
+      "links": [
+        {
+          "label": "职业分类大典 石材生产工",
+          "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=418",
+          "note": "2022版PDF第418页，6-15-02-03涵盖石材开采、加工等不同工种，本组只看工厂加工和雕刻环节。"
+        },
+        {
+          "label": "职业分类大典 石工",
+          "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=535",
+          "note": "2022版PDF第535页印页528，6-29-01-02列天然石料选材、加工、砌筑、维修、养护，与邻栏砌筑工6-29-01-01有区别。"
+        },
+        {
+          "label": "GB/T 18601—2024 天然花岗石建筑板材登记",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=5F17AA7ADC2D3B9F06B527174687E2AB",
+          "note": "现行推荐性国标，2025年5月1日实施。只引标准名称、适用产品和版本登记，无可直达全文时不引公差数。"
+        },
+        {
+          "label": "GB 50203—2011 砌体结构工程质量验收规范",
+          "href": "https://jncc.jinan.gov.cn/cms_files/jcms1/web19/site/attach/0/86c3edc22a0045f89f6b929ffc81bb94.pdf?fileName=86c3edc22a0045f89f6b929ffc81bb94.pdf#page=31",
+          "note": "PDF第30至32页石砌体第7章，7.1.1核砌体类型，7.3及表7.3.1定位石砌体尺寸、位置。7.1.10及7.2.1已由GB 55007公告附件废止。"
+        },
+        {
+          "label": "住建部发布 GB 55007—2021 砌体结构通用规范",
+          "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2021/art_17339_761188.html",
+          "note": "自2022年1月1日实施，全条文强制，不一致时按该规范。公告附件第2项列GB 50203的7.1.10、7.2.1等废止条款。"
+        },
+        {
+          "label": "住建部发布 GB 55032—2022 建筑与市政工程施工质量控制通用规范",
+          "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2024/art_17339_767714.html",
+          "note": "公告号2022年第117号，2023年3月1日实施，全条文强制，覆盖冲突条款及公布废止清单。"
+        },
+        {
+          "label": "《建设工程质量管理条例》",
+          "href": "https://xzfg.moj.gov.cn/front/law/detail?LawID=537",
+          "note": "2019年二次修订，第16、28至33、37条分别核验收组织、材料与隐蔽检查、职工教育培训和监理签认。"
+        },
+        {
+          "label": "砌筑工国家职业标准2023年版",
+          "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/zyyjnpj/202304/W020230414729511788159.pdf#page=5",
+          "note": "PDF第5至6页，6-29-01-01职业、五个等级和申报条件。按兼任砌筑工情况讨论，不把评价套成石工本身的执业资格。"
+        },
+        {
+          "label": "国家统计局2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "2026年5月15日公布。教育表2/5为所有岗位；表7生产制造及有关人员制造业79,182、建筑业69,081元/年；不可直接报具体工种价格。"
+        }
+      ]
+    },
+    {
+      "id": "identity-tasks",
+      "title": "固定职业境外任务参照",
+      "links": [
+        {
+          "label": "美国 O*NET 石材切割与雕刻工",
+          "href": "https://www.onetonline.org/link/summary/51-9195.03",
+          "note": "仅证制造端加工、成品尺寸和表面职责。"
+        },
+        {
+          "label": "美国 O*NET 石匠",
+          "href": "https://www.onetonline.org/link/summary/47-2022.00",
+          "note": "固定职业的石料砌筑、位置和构筑物任务。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,632 @@
+{
+  "pairId": "plumbers-pipefitters-and-steamfitters-vs-stationary-engineers-and-boiler-operators",
+  "locale": "zh",
+  "title": "管道工、配管工与蒸汽管安装工 vs 固定设备工程师与锅炉操作员：交管段检修，还是交锅炉值班",
+  "shortTitle": "管道工、配管工与蒸汽管安装工 vs 固定设备工程师与锅炉操作员",
+  "description": "蒸汽管段检修与锅炉运行是两条责任链。比较管道工和固定设备、锅炉岗位的交接、人员资格、班次收入和纸面文书。",
+  "regionLabel": "中国大陆求职参考",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "一张蒸汽管段检修单已经报完工，运行交班表上却仍有一格待核。接班的人不能只看施工群里说做完了，就把当班状态写成已恢复。管道工、配管工与蒸汽管安装工交管段、接口、施工和适用的检验资料。固定设备工程师与锅炉操作员跟设备与班次，交设备台账、运行记录、异常和接班。受监管锅炉运行是这个固定职业的一类场景，大陆的资格和使用单位法定职责须另核。在同一蒸汽系统内，两岗都要读前序材料，施工交付与运行决定有各自的权限。",
+    "roleA": {
+      "badgeTitle": "管道工、配管工与蒸汽管安装工",
+      "riasecLabel": "霍兰德 RCI",
+      "aliases": "查建筑管道、工业配管和蒸汽管道安装相邻工种，按介质、项目和目录判断。",
+      "keywords": "蒸汽管段、管段编号、安装记录、监督检验"
+    },
+    "roleB": {
+      "badgeTitle": "固定设备工程师与锅炉操作员",
+      "riasecLabel": "霍兰德 RCI",
+      "aliases": "可查固定设备运行、锅炉司炉、公用工程运行。安全总监、安全员和司炉角色分别核。",
+      "keywords": "设备台账、运行记录、值班交接、工业锅炉司炉"
+    },
+    "interviewBoundaryTitle": "面试先核实际分工",
+    "interviewBoundaryQuestions": [
+      "同一管段检修，谁交施工和复核材料，哪些情况下须受有权机构监督检验？",
+      "应聘的设备是哪一类？司炉、运行班、安全员和安全总监各由谁承担，排班如何？"
+    ],
+    "riasecBoundaryNote": "徽章按费马职业兴趣六维取前三。它可提示愿意尝试的任务，能力、资格和聘用须另核。"
+  },
+  "topology": {
+    "title": "施工记录如何成为运行的输入",
+    "summary": "楼宇管道、工业蒸汽和固定设备管理相关但不同。施工团队交可追溯的过程、编号与验收资料，运行人员对所在班次和设备状态负责。项目批准和单位法定责任各有文件。",
+    "ariaLabel": "施工记录如何成为运行的输入",
+    "leftZoneTitle": "管道工、配管工与蒸汽管安装工",
+    "leftSteps": [
+      {
+        "title": "定位具名管段",
+        "detail": "根据图纸和系统边界识别管段、连接点及一项工作依什么许可。"
+      },
+      {
+        "title": "按工单记录工程",
+        "detail": "交完成状态与待核项；施工签认、监理和法定监督检验按适用规则分开。"
+      },
+      {
+        "title": "递交后续复核",
+        "detail": "以合法授权向项目或运行部门提供资料，实际使用按有权主体决定。"
+      }
+    ],
+    "centerZoneTitle": "共同对象｜工业公用设施交接",
+    "upperBridge": {
+      "title": "工程侧交付",
+      "line1": "蒸汽管段、安装记录和检查索引",
+      "line2": "缺项不得自动改成完结"
+    },
+    "lowerBridge": {
+      "title": "运行侧接收",
+      "line1": "设备台账、班次和需复核情况",
+      "line2": "工程完工不直接成为运行许可"
+    },
+    "rightZoneTitle": "固定设备工程师与锅炉操作员",
+    "rightSteps": [
+      {
+        "title": "核设备与值班",
+        "detail": "按运行值班安排核设备类别和当班记录，分清锅炉与其他固定设施。"
+      },
+      {
+        "title": "记录和上报",
+        "detail": "记录当班工况、异常和接手事项，避免用其他班或其他设备记录填缺。"
+      },
+      {
+        "title": "回查正式批准",
+        "detail": "跟单位的运行和安全管理分工走。不代安全总监、安全员、负责人或检验机构行使权限。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "工作、环境与入行条件怎么比",
+    "summary": "同一企业做蒸汽系统时，管道岗偏项目、管段或接点，运行岗偏设备和轮班。关注具体设备类别、现场范围和授权链，岗位名称只提供线索。",
+    "roleAColumn": "管道工、配管工与蒸汽管安装工",
+    "roleBColumn": "固定设备工程师与锅炉操作员",
+    "expandButtonLabel": "展开其余 3 行",
+    "collapseButtonLabel": "收起扩展对照",
+    "rows": [
+      {
+        "id": "row-0",
+        "dimension": "核心交付",
+        "roleA": "交对应管段施工或维护资料、接口和检查，并列出施工完工与检验状态。蒸汽或目录里其他管线的要求按项目明确。",
+        "roleB": "交本班设备状态、值班记录、待核事项与接班人。受监管锅炉的使用、人员和安全管理有专门规则。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-1",
+        "dimension": "一线工具与材料",
+        "roleA": "项目图、蒸汽管段编号、材料证明、安装记录、过程文件和检验索引。哪些应留正式签认看适用施工范围。",
+        "roleB": "设备台账、运行记录、巡检与交接班表、维护检验索引及权限名册。记录可电子化，岗位需能把设备和班次读清。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "环境与劝退代价",
+        "roleA": "工地和机房空间随项目，可能遇高温环境、驻点、跨专业等待和工期临时变动。作业前要问实际条件与防护安排。",
+        "roleB": "生产、楼宇或集中供能设施可能有轮班、夜班、长时间值守和异常沟通，机房环境和备用人手应问清。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "雇主与业务节奏",
+        "roleA": "建筑机电、管线承包、工业安装或检修服务可有相关工作。项目安装、年度检修和常规修缮的排工不同。",
+        "roleB": "工业公用工程、供热和大型建筑设施可有运行分工。固定设备岗位不一定管理目录内锅炉，工业与电站类别各有条件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "签审和批准",
+        "roleA": "施工人员按工作范围记录，适用压力管道的单位许可、监督检验和正式交付有对应角色。班组不把作业记录写成投用许可。",
+        "roleB": "运行人员按本岗位授权记录与上报问题。使用单位主要负责人、安全总监及安全员有法定职责，职能不能直接转给普通值班员。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "初入行要核的资格",
+        "roleA": "先确认图纸、介质类别和管段归属。普通建筑给排水按工程范围学习；目录内工业管道核安装单位GC1、GC2或动力管道GCD等许可及适用监督检验，个人资格按具体工种查。",
+        "roleB": "工业锅炉司炉按G1查。电站机组300MW以下按G2资格认定，300MW及以上由使用单位按电力行业规程培训。运行职责及安全管理人员另按实际设备、岗位与规则核。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-6",
+        "dimension": "时间与报酬压力",
+        "roleA": "报价可能跟工期、工日或驻场。主要项目检修窗口窄，签审及验收的等待会影响实际工时和跨项目安排。",
+        "roleB": "供能岗位按班维护连续性，换班、备用和值班外培训可能增加总时间。要提前核补休、班次与岗位责任。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "相邻转岗",
+        "roleA": "可向施工资料、工程质量协调或项目管理走；转运行需要补班次制度、设备培训和运行资格。",
+        "roleB": "可向运行技术、设备协调或安全管理发展，按实际任命条件。转施工则要补图纸、安装单位和施工权责。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "施工入档，值班移交还缺哪份证据",
+    "summary": "纸面模拟。同一蒸汽系统的资料闭环。工程岗核管段索引和检查附件；运行岗核设备、当班及交接确认。这里的纸表状态不产生任何操作权限。",
+    "triggerLabel": "书面复核会前：",
+    "triggerBody": "三份检修资料有图号不符或缺项；四份值班记录有上一班记录和当班无确认。先分别登记，再交约定的负责角色。",
+    "triggerCaveat": "无设备、实际工况、任何操作参数、试验、复位、焊接或再启用程序。所有编号与角色仅用于文书模拟。",
+    "rows": [
+      {
+        "stage": "核施工资料",
+        "roleLabel": "管道工、配管工与蒸汽管安装工",
+        "tone": "roleA",
+        "verifiedFacts": "管段号、当前版与检查附件都要按同一个对象核。",
+        "openGaps": "实物状态、差异原因与正式验收未知。",
+        "actionAndApproval": "模拟工程资料负责人批文书更正，获授权管段记录员更新。"
+      },
+      {
+        "stage": "核值班记录",
+        "roleLabel": "固定设备工程师与锅炉操作员",
+        "tone": "roleB",
+        "verifiedFacts": "对照同一设备编号与当前班次，确认签认是否齐。",
+        "openGaps": "是否另有当班回执及实际运行状态未知。",
+        "actionAndApproval": "模拟值班负责人批准文书复核，获授权运行记录员更新。批准只涉及本题文书。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交接怎样验收",
+    "recoveryAcceptanceCriteria": "A表能从当前管段回查检查记录，B表能从设备回查本班。缺项保留，获批准才可改纸表。现场恢复、监督检验及投入使用不从这两张表推出。",
+    "defenseLayerNote": "操作、记录、监督与批准各有角色。一个人若身兼多职，仍按单位的制度和法定要求区分行为。"
+  },
+  "payAndCerts": {
+    "title": "薪酬与证照如何核",
+    "summary": "施工和运行各有计薪单位，同城也要对齐项目用工或连续班组。资格类别影响岗位选择，是否计入工资看书面制度。",
+    "salaryHeading": "工资数据、计薪结构与书面 Offer",
+    "salaryBody": "统计局 2025 年表七是全国规模以上企业按行业和岗位大类的背景。建筑业及电力、热力、燃气及水生产和供应业可作行业代理，时间同为2025年、全国入统企业、人民币元每年。没有同城同级精确管道工与锅炉岗位的两套工资，不可相减。\n\n管道项目可以按固定月薪、工日、驻场补助或验收工程量结算；运行岗可有固定、夜班、值守津贴及考核。兼职检修或跨班帮岗的付款条件、资格培训与实际报酬要在书面 Offer 里分开。\n\n先按保证月数或工日折全年固定工资，再把驻场、检修加班、夜班、补休和待命分别算成条件现金和在岗时间。统一同城同级与合同主体，税前、社保、差旅、食宿和培训费用分开。耗用工程款或设备产值不是个人收入。",
+    "certs": [
+      {
+        "name": "压力管道与单位许可",
+        "officialScope": "普通建筑给排水先核该项目的工程规范。目录内工业管道按自2026年1月1日起施行的TSG 31—2025和许可目录核范围。安装单位核GC1、GC2或动力管道GCD等实际许可类别，按适用要求核监督检验。",
+        "workplaceBoundary": "人员资格按实际承担的列明工种单独核对。单位许可、人员资格、适用监督检验及项目质量签认各有主体；普通楼宇给排水按其工程范围管理。",
+        "verificationTips": "看工程介质、范围和实际任务，分开核单位文件、所需人员作业资格及现场授权。",
+        "officialLinks": [
+          {
+            "label": "《中华人民共和国特种设备安全法》",
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_ad5e293574484b48b45047ee0ede6099.html",
+            "note": "第2、14、18、25条核设备范围、有关人员资格、生产许可与监督检验，实际按目录来。"
+          },
+          {
+            "label": "市场监管总局特种设备行政许可事项",
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/tzsbs/art/2023/art_6608605c3b334954ac72e19851c38a35.html",
+            "note": "公告的单位许可、有关作业人员资格表及分类。"
+          },
+          {
+            "label": "《工业管道安全技术规程》TSG 31—2025",
+            "href": "https://www.luoyuan.gov.cn/xjwz/zwgk/zfxxgkzdgz/spypaq/aqbzzcfg/202511/P020251120393140500497.pdf#page=1",
+            "note": "市场监管总局发布，2026年1月1日起施行，县级政府公开PDF。查规程适用范围和工业管道分级。"
+          }
+        ]
+      },
+      {
+        "name": "锅炉司炉资格项目",
+        "officialScope": "许可目录附件2列工业锅炉司炉G1、电站锅炉司炉G2。注1规定300MW以下且不含300MW的电站锅炉按G2资格认定，300MW及以上由使用单位按电力行业规程培训。",
+        "workplaceBoundary": "先核实际锅炉用途、机组容量和承担职责，再问是否适用取证、单位培训或岗位授权。其他工业公用设备按实际设备另核。",
+        "verificationTips": "面试问是工业或电站锅炉、实际设备类别、证书项目及新人培训安排，查看现行规程及修改单。",
+        "officialLinks": [
+          {
+            "label": "市场监管总局特种设备行政许可事项",
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/tzsbs/art/2023/art_6608605c3b334954ac72e19851c38a35.html",
+            "note": "公告的单位许可、有关作业人员资格表及分类。"
+          },
+          {
+            "label": "《锅炉安全技术规程》TSG 11—2020",
+            "href": "https://www.samr.gov.cn/cms_files/filemanager/samr/www/samrnew/tzsbj/zcfg/aqjsgf/202011/P020201102411979468191.pdf#page=49",
+            "note": "市场监管总局原规程自2021-06-01施行。PDF第48–50页第8章核人员、技术档案与使用管理记录，第1号修改单自2025-01-01施行。"
+          },
+          {
+            "label": "《锅炉安全技术规程》第1号修改单发布",
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/tzsbs/art/2024/art_074636c9033f4bffad802134178628a0.html",
+            "note": "市场监管总局2024年公告及附件，第1号修改单自2025-01-01施行，原规程与修改单结合。"
+          }
+        ]
+      },
+      {
+        "name": "使用单位安全职责",
+        "officialScope": "按2026年5月1日起施行的TSG 08—2026，结合设备和单位的安全管理分工。安全总监属高级管理层，安全总监、安全员是否持证按规则第2.5.1.2、第2.5.2.2等规定情形核。",
+        "workplaceBoundary": "锅炉使用单位主体责任与个人运行或资料职责分别查。获授权记录员按书面凭据更正纸表，正式检验、使用决定及法定安全管理各有主体。",
+        "verificationTips": "核任命、责任分工和异常走谁的报告链，再核普通班组的实际执行与记录。",
+        "officialLinks": [
+          {
+            "label": "特种设备使用单位落实使用安全主体责任监督管理规定",
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_df3582cb24ae497ba18d9667ecbb63b7.html",
+            "note": "锅炉使用单位、主要负责人、安全总监、安全员职责，不能转授给一般锅炉操作岗位。"
+          },
+          {
+            "label": "《中华人民共和国特种设备安全法》",
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_ad5e293574484b48b45047ee0ede6099.html",
+            "note": "第2、14、18、25条核设备范围、有关人员资格、生产许可与监督检验，实际按目录来。"
+          },
+          {
+            "label": "市场监管总局《特种设备使用管理规则》TSG 08—2026",
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/tzsbs/art/2026/art_ccfd987974c9490ab5d8c0792593f1d3.html",
+            "note": "2026年5月1日起施行。另见总局实施通知对安全总监和安全管理人员取证情形解释。"
+          },
+          {
+            "label": "市场监管总局关于实施特种设备使用管理规则有关事项的通知",
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/tzsbs/art/2026/art_add0c578d19a40abb58e042b4983d59b.html",
+            "note": "安全总监属高级管理人员，其与安全员在规则第2.5.1.2、2.5.2.2等规定情形需要取证。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "录用前核实",
+    "interviewChecklistQuestions": [
+      {
+        "label": "工资",
+        "question": "驻场、夜班、出差与待命按哪种工时计？"
+      },
+      {
+        "label": "资格",
+        "question": "签约后服务的是哪个设备类别和项目，岗前条件和培训怎样写？"
+      },
+      {
+        "label": "授权",
+        "question": "施工、班组、单位安全管理与检验分别联络谁？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "技能和工作条件分别核实",
+    "summary": "把是否愿意跟项目和是否能接受长期值班分别记录。两栏的答案可以交叉。",
+    "skillsHeading": "已有技能",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "track": "roleA",
+        "label": "能定位工程资料",
+        "summary": "用标签找管段、图版和检查附件。",
+        "interviewQuestions": [
+          "哪些项目我需另查监督检验？"
+        ]
+      },
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "能按角色交付",
+        "summary": "说清结束施工、记录齐和批准的区别。",
+        "interviewQuestions": [
+          "施工表和验收由谁分别确认？"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "会核当前班次",
+        "summary": "辨认设备、时间段与交接不完整。",
+        "interviewQuestions": [
+          "遇到旧班次回执怎么挂起？"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "懂安全职责分界",
+        "summary": "知道值班与安全管理不是同一个角色。",
+        "interviewQuestions": [
+          "岗位是否另有安全任命？"
+        ]
+      }
+    ],
+    "conditionsHeading": "愿意长期承担的条件",
+    "conditionsOptions": [
+      {
+        "id": "condition-0",
+        "track": "roleA",
+        "label": "接受按项目调动",
+        "summary": "区域及检修窗口决定出勤。",
+        "interviewQuestions": [
+          "驻场和项目切换怎么排？"
+        ]
+      },
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "接受施工与复验并行",
+        "summary": "有些时间在等资料、现场和检验。",
+        "interviewQuestions": [
+          "待检工时怎么记？"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "接受轮班与晚间时段",
+        "summary": "关注补休、请假和替班。",
+        "interviewQuestions": [
+          "一年中白夜班条件怎样？"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleB",
+        "label": "愿意持续记状态",
+        "summary": "有异常需要保持注意并报告。",
+        "interviewQuestions": [
+          "值班时有哪位负责人兜底？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "同一管段检修，谁交施工和复核材料，哪些情况下须受有权机构监督检验？",
+      "应聘的设备是哪一类？司炉、运行班、安全员和安全总监各由谁承担，排班如何？"
+    ],
+    "crossTrackNote": "如果喜欢设备资料但不想轮班，可看相关质量或项目文书；若喜欢运行交接但需先入门，核单位能否提供相应培训与岗位授权。",
+    "offlinePrintHint": "留存两栏与面试答复。交作品时只使用合成或可公开材料。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟核管段资料和锅炉交接记录",
+    "summary": "任选一轨，纯桌面文书。不给真实工况、不进现场、不接触设备、不加压、吊装、焊接、测试、调试或作操作决定。所有对象和授权均合成。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开行业原件：",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "离线题面：",
+    "factSummary": "编辑模拟。十七时按第二版资料。A 共三份管段记录。甲当前编号且带检查附件；乙有附件但编号属于另一管段；丙编号对而无附件。原因、实物和正式验收未知。工程资料负责人批准文书更正，获授权管段记录员执行。\n\nB 共四份指定设备的当班回执。甲乙是本班且有完整签认；丙来自上一班；丁标本班但缺签认。缺项原因、实际运行和其他回执未知。值班负责人批准纸面复核，获授权运行记录员更新。两轨都未获本次批准。",
+    "publicLinks": [
+      {
+        "label": "《中华人民共和国特种设备安全法》",
+        "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_ad5e293574484b48b45047ee0ede6099.html",
+        "note": "第2、14、18、25条核设备范围、有关人员资格、生产许可与监督检验，实际按目录来。"
+      },
+      {
+        "label": "特种设备使用单位落实使用安全主体责任监督管理规定",
+        "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_df3582cb24ae497ba18d9667ecbb63b7.html",
+        "note": "锅炉使用单位、主要负责人、安全总监、安全员职责，不能转授给一般锅炉操作岗位。"
+      }
+    ],
+    "taskA": {
+      "title": "A轨｜写管段资料核对单",
+      "instruction": "逐份查编号与附件，算当前资料齐备比例，记录未知与纸面审批。"
+    },
+    "taskB": {
+      "title": "B轨｜写值班记录交接",
+      "instruction": "按本班签认齐备算份额，列出旧班与缺签，说明不能判断实际运行。"
+    },
+    "rubricTitle": "按所选轨道自检",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，核全部共用项和所选轨评分项。",
+    "rubricItems": [
+      "共用：写十七时、第二版、所选轨分母及尚未批准。",
+      "共用：写批准人、获授权记录员及实物未知。",
+      "A轨：甲齐一除三，乙编号不符，丙缺检查附件。",
+      "A轨：原因和正式验收待核，纸面更正没有实际投运权限。",
+      "B轨：甲乙本班签齐二除四，丙上班、丁本班缺签。",
+      "B轨：其他回执和实况未知，仅记录，不判运行。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "十七时按第二版核三份管段，甲编号和附件齐一除三；乙有附件，但记录编号对应另一管段，丙缺附件。差异原因、实物和正式验收未知，且尚未批准。工程资料负责人批纸面更正，授权管段记录员更新，不能据此决定投运。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "十七时第二版核指定设备四份回执，其中三份标本班。甲乙本班且签认齐，二除四；丙上一班，丁本班缺签。其他回执、实况和原因未知，文书未批。值班负责人批纸面复核，获授权运行记录员更新，不作实际运行决定。"
+  },
+  "tools": {
+    "title": "施工还是运行，按自己的工作节奏验证",
+    "summary": "先用兴趣决定想试什么，再核真实设备、资质和时间。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "兴趣",
+        "meta": "60 题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "description": "如果偏好设备、动手和持续追溯依然不明，先了解兴趣。",
+        "purposeHint": "未定方向",
+        "ctaLabel": "了解职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-test",
+        "badge": "工作方式",
+        "meta": "94 题",
+        "tone": "roleB",
+        "title": "职业测试",
+        "description": "在驻场和连续轮班间纠结，可核对接受的工作方式。",
+        "purposeHint": "核工作条件",
+        "ctaLabel": "了解工作方式",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "职业对照",
+        "meta": "自选两岗",
+        "tone": "neutral",
+        "title": "换一对职业比较",
+        "description": "可以把配管、锅炉运行和设备维护里选中的两岗对照。",
+        "purposeHint": "还有相邻工作",
+        "ctaLabel": "打开双岗对比",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "行动记录",
+        "meta": "探索工作表",
+        "tone": "accent",
+        "title": "整理面试与试岗问题",
+        "description": "记录具体设备类别、实际工时与书面授权问题。",
+        "purposeHint": "已有目标",
+        "ctaLabel": "打开探索工作表",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查阅两份职业档案",
+    "profileLinks": [
+      {
+        "label": "管道工、配管工与蒸汽管安装工",
+        "href": "/zh/career/jobs/plumbers-pipefitters-and-steamfitters"
+      },
+      {
+        "label": "固定设备工程师与锅炉操作员",
+        "href": "/zh/career/jobs/stationary-engineers-and-boiler-operators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-0",
+      "question": "锅炉检修完了，运行人员能自己确认投运吗？",
+      "answer": "按设备和单位制度核。施工完成证明一部分工作，检验和正式使用按法定及机构安排。岗位可按权限报告，不能凭纸表或口头信息扩大授权。"
+    },
+    {
+      "id": "faq-1",
+      "question": "工业锅炉司炉和设备工程师是一种证吗？",
+      "answer": "先核职务及设备。工业锅炉司炉对应G1。电站锅炉300MW以下按G2资格认定，300MW及以上由使用单位按电力行业规程培训。若岗位另兼安全管理，核TSG 08—2026和单位任命，设备工程师职称或岗位名按实际聘任核。"
+    },
+    {
+      "id": "faq-2",
+      "question": "书面 Offer 如何比，又怎样看成长机会？",
+      "answer": "分列固定月薪、工程量或计工日、驻场与运行夜班补贴，按同城同级税前年现金与小时折算。核独立完成资料、运行资格和异常追溯是否进定级调薪。若只抄表、搬料或跑单，问是否能跟一次获授权的核心交接。"
+    },
+    {
+      "id": "faq-3",
+      "question": "2026 年运行系统和 AI 能怎样帮忙？",
+      "answer": "设备台账可对型号、班号、记录和缺项，工单可列需要复核的资料。系统提示与文字整理不等于设备核实、复验合格、投运批准或调度指令。现场由有权人员按规定。"
+    },
+    {
+      "id": "faq-4",
+      "question": "从建筑给排水转蒸汽配管，先核什么？",
+      "answer": "从项目是否属于受管制范围、单位许可证及岗位实际作业查起。看图与资料能力可迁移，未获真实训练及授权不做现场操作。"
+    },
+    {
+      "id": "faq-5",
+      "question": "更喜欢规律作息，还适合这两个岗吗？",
+      "answer": "先看排班而非工种名。项目制可有集中施工和临时窗口，运行可有持续轮班。请用人方给完整工作周期的起止、交通与休息安排。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "cn",
+      "title": "中国大陆一手原件",
+      "links": [
+        {
+          "label": "国家统计局2025年城镇单位工资原表",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "2026-05-15发布，全国规模以上企业表7，2025同年岗位大类×行业，人均人民币元／年。"
+        },
+        {
+          "label": "国家职业资格目录公布说明",
+          "href": "https://chinajob.mohrss.gov.cn/h5/c/2021-12-03/333839.shtml",
+          "note": "人社部2021年版目录说明，准入资格与能力评价用途分开。"
+        },
+        {
+          "label": "《建筑给水排水与节水通用规范》GB 55020—2021公告",
+          "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2021/art_17339_762458.html",
+          "note": "2022-04-01施行，现行强制通用规范，按公告区别相关旧标准废止条文。"
+        },
+        {
+          "label": "《中华人民共和国特种设备安全法》",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_ad5e293574484b48b45047ee0ede6099.html",
+          "note": "第2、14、18、25条核设备范围、有关人员资格、生产许可与监督检验，实际按目录来。"
+        },
+        {
+          "label": "市场监管总局特种设备行政许可事项",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/tzsbs/art/2023/art_6608605c3b334954ac72e19851c38a35.html",
+          "note": "公告的单位许可、有关作业人员资格表及分类。"
+        },
+        {
+          "label": "《锅炉安全技术规程》TSG 11—2020",
+          "href": "https://www.samr.gov.cn/cms_files/filemanager/samr/www/samrnew/tzsbj/zcfg/aqjsgf/202011/P020201102411979468191.pdf#page=49",
+          "note": "市场监管总局原规程自2021-06-01施行。PDF第48–50页第8章核人员、技术档案与使用管理记录，第1号修改单自2025-01-01施行。"
+        },
+        {
+          "label": "《锅炉安全技术规程》第1号修改单发布",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/tzsbs/art/2024/art_074636c9033f4bffad802134178628a0.html",
+          "note": "市场监管总局2024年公告及附件，第1号修改单自2025-01-01施行，原规程与修改单结合。"
+        },
+        {
+          "label": "特种设备使用单位落实使用安全主体责任监督管理规定",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_df3582cb24ae497ba18d9667ecbb63b7.html",
+          "note": "锅炉使用单位、主要负责人、安全总监、安全员职责，不能转授给一般锅炉操作岗位。"
+        },
+        {
+          "label": "《工业管道安全技术规程》TSG 31—2025",
+          "href": "https://www.luoyuan.gov.cn/xjwz/zwgk/zfxxgkzdgz/spypaq/aqbzzcfg/202511/P020251120393140500497.pdf#page=1",
+          "note": "市场监管总局发布，2026年1月1日起施行，县级政府公开PDF。查规程适用范围和工业管道分级。"
+        },
+        {
+          "label": "市场监管总局《特种设备使用管理规则》TSG 08—2026",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/tzsbs/art/2026/art_ccfd987974c9490ab5d8c0792593f1d3.html",
+          "note": "2026年5月1日起施行。另见总局实施通知对安全总监和安全管理人员取证情形解释。"
+        },
+        {
+          "label": "市场监管总局关于实施特种设备使用管理规则有关事项的通知",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/tzsbs/art/2026/art_add0c578d19a40abb58e042b4983d59b.html",
+          "note": "安全总监属高级管理人员，其与安全员在规则第2.5.1.2、2.5.2.2等规定情形需要取证。"
+        }
+      ]
+    },
+    {
+      "id": "onet",
+      "title": "美国职业任务参照",
+      "links": [
+        {
+          "label": "管道工、配管工与蒸汽管安装工 · O*NET 47-2152.00",
+          "href": "https://www.onetonline.org/link/summary/47-2152.00#Tasks",
+          "note": "适用于美国职业任务定位，不能据此推断大陆工资或准入。"
+        },
+        {
+          "label": "固定设备工程师与锅炉操作员 · O*NET 51-8021.00",
+          "href": "https://www.onetonline.org/link/summary/51-8021.00#Tasks",
+          "note": "适用于美国职业任务定位，不能据此推断大陆工资或准入。"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 天纸面作品",
+    "title": "四周建立安装与运行的离线文书索引",
+    "summary": "用市场监管总局许可和锅炉使用安全责任公开原件作资料输入，只做合成档案、批次与追溯，零设备、零运行参数和现场操作。",
+    "tracks": [
+      {
+        "id": "track-0",
+        "title": "施工资料轨",
+        "badge": "管段与批准",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "从安全法与许可公告整理工程、单位、作业人和检验机构的一页关系图。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "制作带版次与区段的三份合成管段回执，核一条是否可追原件。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "做纸面差异表，分别写无报告、错号和回执未批准，验证不会混同通过。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "汇总工程资料索引，维持施工、验收与交付状态及权限的分界。"
+          }
+        ]
+      },
+      {
+        "id": "track-1",
+        "title": "运行资料轨",
+        "badge": "交班与法定角色",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "读使用安全主体责任规定，整理主要负责人、安全总监和安全员谁承担何种管理及文书。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "为两个虚拟设备制作班次与编号关系图，只写记录是否存在和是否签认。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "模拟一份周月安全管理文件索引，标出未见、退回和待确认，不写实际风险工况。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "做换班和工程文书的相邻引用，留一项未知并写明有权审批的角色。"
+          }
+        ]
+      }
+    ]
+  }
+}

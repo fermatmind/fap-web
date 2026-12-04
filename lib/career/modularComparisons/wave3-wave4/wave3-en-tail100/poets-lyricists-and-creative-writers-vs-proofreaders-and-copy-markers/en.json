@@ -1,0 +1,618 @@
+{
+  "pairId": "poets-lyricists-and-creative-writers-vs-proofreaders-and-copy-markers",
+  "locale": "en",
+  "title": "Poets, Lyricists, and Creative Writers vs. Proofreaders and Copy Markers: Would You Change the Line or Flag the Proof?",
+  "description": "Compare creative authorship and production proofreading through an original poem, a marked proof, U.S. pay and freelance handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "The typeset page spells a key word wrong and merges two lines of a poem. The writer decides what the line break should do. The proofreader records the spelling error and flags the changed line break so the author and production editor can resolve it.\n\nIf you want to make choices about rhythm, images and the story, read the creative writing role. If you enjoy finding differences between a manuscript, its style sheet and the page readers will see, look at proofreading. A proof can contain a mechanical mistake, an intentional choice or a production change. The work is deciding which category the evidence supports and how to mark it so someone else can act on it.\n\nThe overlap is strongest where people produce text on deadline. A literary magazine, a press, an annual report team or a digital publisher may need both original text and a reliable proof. A job ad that says editor can include several stages. Ask where the role sits between developing the text, copyediting the manuscript and checking the release proof.",
+    "roleA": {
+      "badgeTitle": "Poets, Lyricists, and Creative Writers",
+      "riasecLabel": "Holland AIE",
+      "aliases": "Poet, lyricist, creative writer",
+      "keywords": "Author manuscript, lineation, voice, purposeful revision"
+    },
+    "roleB": {
+      "badgeTitle": "Proofreaders and Copy Markers",
+      "riasecLabel": "Holland CAI",
+      "aliases": "Proofreader, copy marker, production proofreader where assigned",
+      "keywords": "Galley proof, style sheet, proof correction, editorial query"
+    },
+    "interviewBoundaryTitle": "Verify your first real assignment",
+    "interviewBoundaryQuestions": [
+      "May I see the work sample that distinguishes an authorized correction from a meaning change at your publication?",
+      "Who resolves an author query and who releases the proof after changes are checked?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe work interests. Training, permissions and performance require separate evidence."
+  },
+  "topology": {
+    "title": "Manuscript decisions and proof decisions",
+    "summary": "Follow an intended reading from the author’s current version to a corrected proof. Keep questions marked until they reach a decision.",
+    "ariaLabel": "Creative writing and proofreading stages linked by an approved manuscript and a marked proof.",
+    "leftZoneTitle": "Poets, Lyricists, and Creative Writers",
+    "leftSteps": [
+      {
+        "title": "Develop the piece",
+        "detail": "Choose the voice, structure and line breaks that carry meaning."
+      },
+      {
+        "title": "Revise deliberately",
+        "detail": "Document which changes are proposed and which version goes to production."
+      },
+      {
+        "title": "Resolve meaning questions",
+        "detail": "Answer an editorial query with the intended wording or layout when authorized."
+      }
+    ],
+    "centerZoneTitle": "Approved manuscript and proof",
+    "upperBridge": {
+      "title": "Author to proof",
+      "line1": "Version, text and exceptions",
+      "line2": "The proofreader can identify what the page should preserve."
+    },
+    "lowerBridge": {
+      "title": "Proof to author",
+      "line1": "Exact place and open question",
+      "line2": "A production editor can route corrections and queries."
+    },
+    "rightZoneTitle": "Proofreaders and Copy Markers",
+    "rightSteps": [
+      {
+        "title": "Compare the materials",
+        "detail": "Match the proof to the approved copy and relevant style rules."
+      },
+      {
+        "title": "Mark the discrepancy",
+        "detail": "Distinguish an evidenced correction from a question about intent."
+      },
+      {
+        "title": "Recheck before release",
+        "detail": "Confirm authorized changes are present and open questions have an owner."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Different work on the same page",
+    "summary": "Compare actual artifacts and review authority in literary publishing, book production or a business publishing team.",
+    "roleAColumn": "Poets, Lyricists, and Creative Writers",
+    "roleBColumn": "Proofreaders and Copy Markers",
+    "expandButtonLabel": "Show Evidence for entry, Switching tasks",
+    "collapseButtonLabel": "Hide Evidence for entry, Switching tasks",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "What you deliver",
+        "roleA": "An original piece, versioned revisions and an explanation where someone needs to understand a deliberate departure from expected form. A lyric or dramatic voice may call attention to a word that a surface check would change.",
+        "roleB": "A marked proof with correction location, proposed replacement and query where a change exceeds available authority. Clean proofreading records make it possible for production to check the next pass and for the editor to route questions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "materials",
+        "dimension": "Tools and materials",
+        "roleA": "Use a manuscript, draft comparison, revision log and reading copy. Work with lineation, tone and narrative or lyric structure. Track changes can help isolate a requested edit from unrelated rewriting.",
+        "roleB": "Use the current manuscript, galley proof or screen proof, a style sheet and annotated corrections. A document comparison can surface changes that need human review. Use an editorial query when intent or the controlling authority is uncertain.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Work settings",
+        "roleA": "A literary publication may request short original work. A songwriting collaboration may combine text and performance. A commissioned piece can have an audience brief, a delivery date and rights questions. Hours and payment depend on the actual engagement.",
+        "roleB": "A publisher can need proofs checked across book, journal or other editions. Report and digital teams may need consistency in recurring elements and screen copy. Job descriptions may include copyediting or editorial production, so verify stages separately.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Who changes meaning",
+        "roleA": "The writer can propose a different line, voice or layout under the workflow. The publishing agreement or editor governs which version moves to production. Use an exact version reference when responding to a proof question.",
+        "roleB": "The proofreader flags discrepancies and can mark supported corrections within the agreement. A change in fact, structure or intended poetic form needs the assigned editor or author process. The production editor may retain final release authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "hard",
+        "dimension": "Why people leave",
+        "roleA": "Writing jobs may involve unpaid submissions, negotiating revisions, rejection and long periods of work without a guaranteed acceptance. The ability to revise to a deadline under someone else’s priorities can differ from enjoyment of private writing.",
+        "roleB": "Long comparison passes can fatigue the eye and attention. Work is sometimes concentrated near a publication date, and changes can arrive in inconsistent formats. Check whether the schedule protects a second pass and whether the role comes with paid review time.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Evidence for entry",
+        "roleA": "Show original work and how it changes in response to a real constraint. A writing program can provide critique and opportunities, while portfolio quality and submission practices also matter. Compare education costs with time to build paid assignments.",
+        "roleB": "A proof sample should identify version, location, correction and unresolved query. Employer tests and style knowledge can matter. A course can help build repeatable review habits, but it does not transfer authority to make broad changes.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "Switching tasks",
+        "roleA": "A writer can develop proofreading competence by learning to isolate layout and transcription issues and preserve intent. Rewriting instinct can get in the way when the job requires a query instead of an improvement.",
+        "roleB": "A proofreader can move into copyediting, production or writing with relevant samples and opportunities. An accurate proof portfolio shows attention to variation. It takes original samples to show authorship and story or voice development.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A publication proof changes both spelling and lineation",
+    "summary": "A mock literary journal has a current author file and a proof under deadline. One difference is a clear error. Another may affect how the poem is read.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "The accepted author manuscript has two separate lines. The proof joins them and also drops a letter from one word. The production editor needs the proof notes before the afternoon release meeting.",
+    "triggerCaveat": "The journal assigns the author responsibility for intended wording or lineation, the proofreader responsibility for marking evidence and the production editor responsibility for accepting changes and releasing the updated proof.",
+    "rows": [
+      {
+        "stage": "Identify the mechanical error",
+        "roleLabel": "Proofreader",
+        "tone": "roleB",
+        "verifiedFacts": "One word in the proof has an extra or missing letter relative to approved copy.",
+        "openGaps": "Whether other differences are intentional and authorized.",
+        "actionAndApproval": "Mark the exact location and replacement. Keep the marked proof and reference the accepted manuscript version."
+      },
+      {
+        "stage": "Respond to the meaning question",
+        "roleLabel": "Creative writer",
+        "tone": "roleA",
+        "verifiedFacts": "The accepted manuscript shows two lines. The production proof has joined them.",
+        "openGaps": "The author has not yet recorded whether joining is acceptable for this edition.",
+        "actionAndApproval": "Explain what the break does to emphasis. Submit an approved choice or clearly labeled proposed wording through the editor."
+      },
+      {
+        "stage": "Recheck the replacement proof",
+        "roleLabel": "Production editor",
+        "tone": "roleB",
+        "verifiedFacts": "The proofreader submitted a correction and an open query with locations.",
+        "openGaps": "The next proof and its approval are pending.",
+        "actionAndApproval": "The production editor routes the query, accepts the authorized change and checks that the new proof carries the correction and approved line break before release."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Evidence needed to close the proof",
+    "recoveryAcceptanceCriteria": "Keep the marked and clean versions. Record where the error was repaired, how the lineation question was resolved and who verified the released proof. A discussion of intent is separate from the visible correction on the page.",
+    "defenseLayerNote": "The Government Publishing Office’s proof sections illustrate correction positions and treatment of changes that require a query. The journal’s exact approval roles are assigned for this example."
+  },
+  "payAndCerts": {
+    "title": "U.S. wages and editorial contract terms",
+    "summary": "One occupational row directly covers proofreaders. The other is wider than poets, lyricists and creative writers.",
+    "salaryHeading": "May 2025 employee wage estimates",
+    "salaryBody": "The proofreader 90th percentile exceeds the median of the broader writing group. In May 2025, BLS OEWS national annual employee wage estimates at the 10th, 25th, 50th, 75th and 90th percentiles were $44,310, $58,230, $76,910, $101,950 and $139,870 for Writers and Authors (27-3043), which O*NET uses for the more specific creative-writing profile. The exact Proofreaders and Copy Markers row (43-9081) lists $34,510, $41,170, $51,120, $62,390 and $79,290. Both are annual U.S. dollars and cover the same national period. No role-specific wage difference can be calculated for this precise pairing. OEWS reports employee gross straight-time wages and excludes self-employment, benefits and overtime premiums.\n\nA staff role may have salary or hourly pay under an employer’s terms. Creative work can attract an assignment fee, advance, royalty or payment on acceptance depending on the project. Proof work can be priced by hours, pages, words or an agreed project scope. A per-page offer depends on the condition of proof and rounds included. Clarify what happens when the client sends a replacement document after you start.\n\nCreate a five-year plan from the same month. Enter net education cost, portfolio expenses, time spent seeking paid work, any debt and actual payments. For two local offers match paid hours, vacation, turnaround, unpaid consultations and revision rounds. Track fixed project fees separately from royalties or speculative income. Estimate what happens if one delayed payment crosses a billing cycle.",
+    "certs": [
+      {
+        "name": "Editing scope and permissions",
+        "officialScope": "Copyright Office Circular 30 explains limited conditions for work made for hire. The publishing agreement may separately address who can change the text, give permission or approve a release.",
+        "workplaceBoundary": "Submitting a marked proof does not by itself establish authorship or ownership. Read the actual agreement and permissions.",
+        "verificationTips": "Compare the performer credit, author attribution and approval record separately if several contributors are involved.",
+        "officialLinks": [
+          {
+            "label": "Copyright Office works made for hire",
+            "href": "https://www.copyright.gov/circs/circ30.pdf"
+          },
+          {
+            "label": "17 U.S.C. §101 definitions",
+            "href": "https://www.govinfo.gov/content/pkg/USCODE-2024-title17/pdf/USCODE-2024-title17-chap1-sec101.pdf#page=4"
+          }
+        ]
+      },
+      {
+        "name": "California freelance contracting",
+        "officialScope": "California’s chaptered Freelance Worker Protection Act imposes written contract and payment conditions for qualifying work.",
+        "workplaceBoundary": "The rule’s coverage depends on the statutory criteria. An editorial course or title does not confer a license.",
+        "verificationTips": "Check which arrangement and deliverable the engagement actually uses.",
+        "officialLinks": [
+          {
+            "label": "California SB 988",
+            "href": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB988"
+          },
+          {
+            "label": "California Senate enacted bill announcement",
+            "href": "https://sd11.senate.ca.gov/news/governor-newsom-signs-senator-wieners-freelance-worker-bill-law"
+          }
+        ]
+      },
+      {
+        "name": "New York contract example",
+        "officialScope": "The New York State Department of Labor publishes a model freelance agreement. It includes work and payment fields for covered arrangements.",
+        "workplaceBoundary": "Project terms, payment and editorial release are different decisions.",
+        "verificationTips": "Identify the editions, rounds and due dates before accepting ambiguous scope.",
+        "officialLinks": [
+          {
+            "label": "New York Freelance Isn’t Free Act",
+            "href": "https://dol.ny.gov/freelance-isnt-free-act"
+          },
+          {
+            "label": "New York model agreement",
+            "href": "https://dol.ny.gov/system/files/documents/2024/08/freelance-worker-agreement.pdf#page=1"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check the offer terms",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Rounds",
+        "question": "Does the offer include a second proof or revisions after sign-off?"
+      },
+      {
+        "label": "Acceptance",
+        "question": "What action makes the fee due and who signs it?"
+      },
+      {
+        "label": "Owned work",
+        "question": "How much time would I spend creating or marking work instead of transferring changes?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Find a task you want to practice",
+    "summary": "Sample the writing or proof task. Verify the calendar, review expectations and authority separately.",
+    "skillsHeading": "Skills I want to practice",
+    "skillsOptions": [
+      {
+        "id": "line",
+        "track": "roleA",
+        "label": "Give a line break a purpose",
+        "summary": "Set your own words in two forms and identify how one break changes reading or emphasis.",
+        "interviewQuestions": [
+          "How does your team preserve deliberate line breaks across formats?"
+        ]
+      },
+      {
+        "id": "rewrite",
+        "track": "roleA",
+        "label": "Make a traceable revision",
+        "summary": "Write an original version, revise it under one constraint and label what changed.",
+        "interviewQuestions": [
+          "Who gives revision direction after a manuscript has been accepted?"
+        ]
+      },
+      {
+        "id": "match",
+        "track": "roleB",
+        "label": "Compare copy and proof",
+        "summary": "Mark a change using the source version, page and local text so another person can verify it.",
+        "interviewQuestions": [
+          "Will my first assignment include access to the baseline manuscript?"
+        ]
+      },
+      {
+        "id": "query",
+        "track": "roleB",
+        "label": "Write a concise editorial query",
+        "summary": "State what differs and ask the person who knows intent to resolve it. Avoid suggesting an unsupported fact.",
+        "interviewQuestions": [
+          "Who decides which query can be closed and how do you acknowledge it in the proof?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions I can work with",
+    "conditionsOptions": [
+      {
+        "id": "pitch",
+        "track": "roleA",
+        "label": "Plan for submission time",
+        "summary": "Check which pitches or rounds are paid. Save time for original writing when irregular assignments add constraints.",
+        "interviewQuestions": [
+          "What work do you expect before paying a project fee?"
+        ]
+      },
+      {
+        "id": "response",
+        "track": "roleA",
+        "label": "Work through critique",
+        "summary": "Check deadlines for replies and the point where a new brief becomes extra work.",
+        "interviewQuestions": [
+          "Who sends a single set of comments when reviewers disagree?"
+        ]
+      },
+      {
+        "id": "eyes",
+        "track": "roleB",
+        "label": "Sustain close reading",
+        "summary": "Compare review blocks, font or display options and the room available for a second pass.",
+        "interviewQuestions": [
+          "Can proofreaders plan a recheck after receiving a replacement proof?"
+        ]
+      },
+      {
+        "id": "deadline",
+        "track": "roleB",
+        "label": "Handle release pressure",
+        "summary": "Check how often proof work waits for upstream changes and who protects time to resolve the last questions.",
+        "interviewQuestions": [
+          "Who determines the final deadline when the proof is still changing?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Ask for one accepted piece or checked proof and the role that owns it."
+    ],
+    "crossTrackNote": "A faster reader may enjoy authoring and a strong writer may enjoy proofreading. Base the career decision on what you actually want to own.",
+    "offlinePrintHint": "Keep a copy of your questions for two real training or job conversations."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a poem and its proof",
+    "summary": "Choose one track. Both versions below are original for this exercise. Use the public resources for what to check and write a handoff that a production editor can verify.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "GPO proofreading rules and queries",
+        "href": "https://www.govinfo.gov/content/pkg/GPO-STYLEMANUAL-2016/pdf/GPO-STYLEMANUAL-2016-4.pdf#page=13",
+        "note": "The proofing section separates marked corrections and changes that need a query."
+      },
+      {
+        "label": "Poetry Foundation on line breaks",
+        "href": "https://www.poetryfoundation.org/articles/70144/learning-the-poetic-line",
+        "note": "The reading illustrates that a line break can carry meaning. Apply the idea to the original text below."
+      }
+    ],
+    "factSummaryHeading": "Paper inputs: ",
+    "factSummary": "Packet P-9 is due to the production editor by 14:30. Accepted manuscript M2 lines 1 and 2 are “I leave the porch light” and “for the moth with one torn wing.” Page 4 proof P1 sets them as one line and prints “mothh.” M2 is the spelling source. The production editor has requested author confirmation before changing the joined line. That confirmation and the corrected replacement proof are both missing. The author confirms intended lineation. The proofreader marks the typo and query. The production editor accepts corrections and releases the rechecked proof.",
+    "taskA": {
+      "title": "Track A — Write the author’s response",
+      "instruction": "Read for one minute, write for three and check for one. Confirm whether you keep the M2 break and give one reason. Flag the typo and identify the remaining approval and deadline."
+    },
+    "taskB": {
+      "title": "Track B — Mark the proof",
+      "instruction": "Read for one minute, write for three and check for one. Provide the page and spelling correction. Query the lineation and name who confirms and who releases."
+    },
+    "rubricTitle": "Review your note",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track and meet both common checks and both checks for your track.",
+    "rubricItems": [
+      "Common: Send a pending P-9 note to the production editor by 14:30 and identify the missing replacement proof.",
+      "Common: Assign lineation to the author and approved edits and release to the production editor.",
+      "Track A: Confirm your lineation choice with one reason grounded in the original words.",
+      "Track A: Identify the spelling difference and leave proof replacement pending.",
+      "Track B: Mark page 4 P1 mothh to moth against M2.",
+      "Track B: Query the joined lines, with author confirmation pending."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Send P-9 to the production editor by 14:30. As the author, I confirm M2’s break after “light” so the reader pauses before learning who it is for. On page 4 of P1, “mothh” should read “moth,” as in M2. A corrected replacement proof is still missing. The proofreader marks the evidence. The production editor accepts the edits and releases only the rechecked proof. My confirmation resolves the line question for the editor.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Send P-9 pending to the production editor by 14:30. On P1 page 4, change “mothh” to “moth” from accepted M2. Query why M2’s separate lines are joined in P1. Author confirmation remains pending on this track, so I would keep that decision open. The corrected replacement proof is also missing. The production editor accepts the corrections and releases the rechecked proof. Keep my marked copy linked to P1 and M2."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Four weeks of manuscripts and marks",
+    "summary": "Create original text and mock proofs. Every output has a date, version and written reason that another reader can check.",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "Creative writer track",
+        "badge": "Craft choices and revision",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the Poetry Foundation draft exercise to turn an original paragraph about a forgotten glove into two lineated versions. Explain two changes in emphasis."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read O*NET Creative Writers Tasks and write a 150-word original scene with an implied speaker. Submit two versions and annotate one choice that changes the voice."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the U.S. Copyright Office works made for hire scenarios to make a rights question log for two mock commissions. Mark known facts and what remains unsigned in each."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read New York’s model agreement service and payment fields. Create a delivery brief for your earlier scene with two document formats, one revision date and one acceptance condition."
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "Proofreader and copy marker track",
+        "badge": "Proof correction and review",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the GPO 2016 proof section and marked sample. Create a mock page from your own text with three introduced errors and provide three location-specific correction notes."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use Microsoft’s Compare documentation as a record model and write a paper difference log for two original versions. Classify two confirmed changes and one unresolved query."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the GPO rule on queries. Build a mock issue log for a table and caption you write yourself. Identify one correction, one query and the appropriate reviewer for each."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use GPO’s marked page and New York’s model agreement to produce a mock second-pass delivery packet. Show a proof copy, three verified changes, date and proof owner."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Pick a tool for preferred activities, work conditions, a nearby role or an employer conversation.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Review six RIASEC work interests and the three-letter code.",
+        "purposeHint": "Use this to decide which work activities to sample.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and conditions.",
+        "purposeHint": "Use this when deciding what work setting or arrangement fits.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two job profiles side by side",
+        "description": "Compare career duties and work preferences.",
+        "purposeHint": "Use this when another job is on your shortlist.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Prepare for a job or training conversation",
+        "description": "Record the responsibilities and working conditions you want to check.",
+        "purposeHint": "Use this when you have a placement, school or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the career profiles",
+    "profileLinks": [
+      {
+        "label": "Poets, Lyricists, and Creative Writers",
+        "href": "/en/career/jobs/poets-lyricists-and-creative-writers"
+      },
+      {
+        "label": "Proofreaders and Copy Markers",
+        "href": "/en/career/jobs/proofreaders-and-copy-markers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Is proofreading the same as editing a manuscript?",
+      "answer": "Proofreading checks a specific proof against approved material, instructions and style. Copyediting can work earlier on wording, consistency and structure. Jobs can combine stages. Ask for a written scope and example deliverable before assuming what you can change."
+    },
+    {
+      "id": "poem",
+      "question": "Can a proofreader fix a poem that seems grammatically wrong?",
+      "answer": "Mark the issue if the approved copy or house rule clearly establishes an error. If the words or breaks may be a deliberate artistic choice, route a query through the editor. The author’s explanation and the final proof release may belong to different people."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare a writing fee with proofreading pay?",
+      "answer": "Put salary, project rate, add-on rounds and expenses on separate lines. Verify whether contract or grade recognizes original work, complex proofs or responsibility for a final check. Ask for the first assignments and a sample deliverable to spot jobs devoted to file transfer or repasting text with no review ownership. Compare same-city hours, benefits, deadlines, estimated page complexity and payment dates."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "Word can expose differences between versions, and Microsoft documents a summary feature for permitted documents. That can help a reviewer find a changed word. A proofreader still verifies the source and whether a query is appropriate. A writer decides whether a change serves the work, and a production editor approves release."
+    },
+    {
+      "id": "training",
+      "question": "Can the same sample serve both applications?",
+      "answer": "Use the same original text if you can show different evidence. The writing package should show a purposeful change. The proof package should show how you found and classified changes without rewriting the author’s intention. Identify your contribution and leave out unshareable work."
+    },
+    {
+      "id": "contract",
+      "question": "Does correcting copy transfer copyright or change credit?",
+      "answer": "A correction does not settle who owns the underlying work. Check the specific agreement and statutory rules for authorship, permission or assignment. Put scope, approval and credit in records that distinguish the parties’ actual contributions."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Writing and proofreading occupations",
+      "links": [
+        {
+          "label": "O*NET creative writing",
+          "href": "https://www.onetonline.org/link/details/27-3043.05"
+        },
+        {
+          "label": "O*NET proofreaders and copy markers",
+          "href": "https://www.onetonline.org/link/details/43-9081.00"
+        },
+        {
+          "label": "O*NET proofreader national wages",
+          "href": "https://www.onetonline.org/link/localwages/43-9081.00"
+        },
+        {
+          "label": "BLS Writers and Authors",
+          "href": "https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm"
+        },
+        {
+          "label": "BLS May 2025 national index",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm"
+        },
+        {
+          "label": "BLS OEWS definitions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "title": "Proof and revision references",
+      "links": [
+        {
+          "label": "GPO proofreading and queries",
+          "href": "https://www.govinfo.gov/content/pkg/GPO-STYLEMANUAL-2016/pdf/GPO-STYLEMANUAL-2016-4.pdf#page=13"
+        },
+        {
+          "label": "GPO marked proof example",
+          "href": "https://www.govinfo.gov/content/pkg/GPO-STYLEMANUAL-2016/pdf/GPO-STYLEMANUAL-2016.pdf#page=19"
+        },
+        {
+          "label": "Poetry Foundation lineation",
+          "href": "https://www.poetryfoundation.org/articles/70144/learning-the-poetic-line"
+        },
+        {
+          "label": "Microsoft Word document comparison",
+          "href": "https://support.microsoft.com/en-gb/word/compare-document-differences-using-the-legal-blackline-option"
+        },
+        {
+          "label": "Microsoft Word Track Changes",
+          "href": "https://support.microsoft.com/en-us/word/training/track-changes-in-word"
+        },
+        {
+          "label": "Microsoft Word document summaries",
+          "href": "https://support.microsoft.com/en-us/word/copilot/create-a-summary-of-your-document-with-copilot-in-word"
+        }
+      ]
+    },
+    {
+      "id": "rights",
+      "title": "Work scope, rights and freelance contracting",
+      "links": [
+        {
+          "label": "Copyright Office Circular 30",
+          "href": "https://www.copyright.gov/circs/circ30.pdf"
+        },
+        {
+          "label": "17 U.S.C. §101",
+          "href": "https://www.govinfo.gov/content/pkg/USCODE-2024-title17/pdf/USCODE-2024-title17-chap1-sec101.pdf#page=4"
+        },
+        {
+          "label": "California SB 988",
+          "href": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB988"
+        },
+        {
+          "label": "New York Freelance Isn’t Free Act",
+          "href": "https://dol.ny.gov/freelance-isnt-free-act"
+        },
+        {
+          "label": "New York model agreement",
+          "href": "https://dol.ny.gov/system/files/documents/2024/08/freelance-worker-agreement.pdf#page=1"
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    }
+  ]
+}

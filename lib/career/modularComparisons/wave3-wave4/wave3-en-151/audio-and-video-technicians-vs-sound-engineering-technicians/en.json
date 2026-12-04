@@ -1,0 +1,642 @@
+{
+  "pairId": "audio-and-video-technicians-vs-sound-engineering-technicians",
+  "locale": "en",
+  "title": "Audio and Video Technicians vs. Sound Engineering Technicians: Keep the Show Connected or Own the Mix?",
+  "shortTitle": "Audio and Video Technicians vs. Sound Engineering Technicians",
+  "description": "Compare U.S. AV and sound technician careers by signal routing, recording deliverables, work conditions and employee pay.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "People in the auditorium can hear the panel clearly. Online viewers can see the speakers, but the archive editor opens a recording with silent dialogue. That failure gives you a useful way to distinguish these careers. An audio and video technician works across the show, keeping pictures and sound available at the destinations each audience needs. A sound engineering technician focuses on the audio people hear or the material a producer can mix, edit and publish. They may work at the same console. The choice is whether you want to follow the whole show across multiple systems or be accountable for the sound inside a particular product.",
+    "roleA": {
+      "badgeTitle": "AV technician",
+      "riasecLabel": "Holland RCA",
+      "aliases": "AV technician, audiovisual technician, multimedia technician",
+      "keywords": "Program feed, camera preview, return audio, signal flow"
+    },
+    "roleB": {
+      "badgeTitle": "Sound engineering technician",
+      "riasecLabel": "Holland RAC",
+      "aliases": "Sound technician, recording engineer, live sound technician",
+      "keywords": "Soundcheck, isolated track, mix-minus, digital audio workstation"
+    },
+    "interviewBoundaryTitle": "Find the deliverable you would own",
+    "interviewBoundaryQuestions": [
+      "Which destinations am I expected to check independently before a hybrid event can go live?",
+      "Will I deliver isolated tracks, a processed program mix, both, or only a verified input to another crew?"
+    ],
+    "riasecBoundaryNote": "The Holland letters tell you which kinds of work the occupation tends to involve. They can't measure your listening or troubleshooting skills, and they cannot tell you how much venue travel or late-night work you can accept."
+  },
+  "topology": {
+    "title": "One input can lead to several different failures",
+    "summary": "The panel microphone enters a chain with a room output, a remote platform and recording equipment. The audio technician has a second view of the same chain, asking whether the mix works and whether individual recorded tracks remain useful after the event.",
+    "ariaLabel": "Program delivery and sound production around shared microphone signals",
+    "leftZoneTitle": "Venue AV",
+    "centerZoneTitle": "Verified source and destination",
+    "rightZoneTitle": "Sound engineering",
+    "leftSteps": [
+      {
+        "title": "Inventory every destination",
+        "detail": "Read the show's needs for video, local reinforcement, remote participant audio and captured media. Map the program feed and how the audience will see it."
+      },
+      {
+        "title": "Check the whole path",
+        "detail": "Use source-to-destination labels, the production monitor and a receiving point for each feed. Where used, Dante Controller shows the receive subscription status as one piece of evidence."
+      },
+      {
+        "title": "Record delivery status",
+        "detail": "Send a rundown of any limits, fallback feeds and what the show caller needs to know. Verify the archive path separately from the live path."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Define the sound deliverable",
+        "detail": "Agree on which material the producer needs: room mix, broadcast mix, isolated tracks or a mix-minus return that omits a participant's own feed."
+      },
+      {
+        "title": "Work the session",
+        "detail": "Use soundcheck and the assigned console or digital audio workstation to verify input, capture and playback. Keep routing evidence separate from audio quality evidence."
+      },
+      {
+        "title": "Review source and export",
+        "detail": "Deliver the labeled audio files, notes and findings to the audio lead or producer. A meter reading during capture and a playback review answer different questions."
+      }
+    ],
+    "upperBridge": {
+      "title": "Show path to session owner",
+      "line1": "Send destination status, timing marks and the file the crew actually captured.",
+      "line2": "Flag any unverified feed before the audio work is accepted."
+    },
+    "lowerBridge": {
+      "title": "Session owner to venue",
+      "line1": "Send approved source and mix assignments, with any playback limitations.",
+      "line2": "A verified isolated track can support a later edit without proving the live show path worked."
+    }
+  },
+  "matrix": {
+    "title": "Which part of production do you want to own?",
+    "summary": "An AV vacancy can include recording and live mixing. A sound vacancy can include troubleshooting. Focus on two decisions: whose work becomes unacceptable when this job misses something, and which evidence a supervisor would use to review your own performance.",
+    "roleAColumn": "AV technician",
+    "roleBColumn": "Sound engineering technician",
+    "expandButtonLabel": "Show 3 more rows: first-year preparation, hybrid job boundary, a flat starter job",
+    "collapseButtonLabel": "Hide 3 comparison rows",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "Primary outcome",
+        "roleA": "Provide a usable room, stream or capture for the event plan, spanning cameras, displays, playback, remote connections and sound where assigned. When one destination fails, identify which audience or recording the failure affects.",
+        "roleB": "Deliver audible, intelligible and usable sound against the assignment. Live reinforcement, isolated dialogue capture and postproduction mixing require different choices. The job may deliver an approved mix or preserve sources for another editor.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Employer and cycle",
+        "roleA": "Institutions can need recurring lecture or conference support. Corporate and show contracts can have a deadline tied to doors, a remote participant or a cue. Some production roles follow a shoot rather than an event calendar.",
+        "roleB": "Theater, venues, studios and film or podcast teams may hire around rehearsal, sessions or edit milestones. A multi-day location recording and a recurring stage position give a different mix of work and downtime.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Tools and materials",
+        "roleA": "The operator may combine microphones, video switchers, cameras, confidence monitors, comms and Dante Controller. Check a named receive channel and verify the destination instead of inferring it from an upstream signal lamp.",
+        "roleB": "The toolkit can include a console, microphone choices, headphones, a digital audio workstation and isolated track labels. In a networked system, clock status and the reported clock leader can help triage a fault. Reviewing the actual recorded material tests the artifact.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Working conditions and costs",
+        "roleA": "Load-in can require moving equipment, waiting for room access and doing focused fault checks before audiences arrive. Show support can extend through shutdown. Ask if another crew handles installation or the call includes manual setup.",
+        "roleB": "Some calls involve long listening sessions or loud environments. Studio work can mean detailed edits with repeated review, while live mixing adds time pressure and stage communication. Establish who handles exposure assessment and the expected length of calls.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Failure and approval",
+        "roleA": "Demonstrate whether the venue's live and archival paths work. A designated show caller or lead owns the next live cue or recovery plan. The technician supplies evidence and carries out approved assigned work.",
+        "roleB": "Report the status of the mix, isolated tracks and delivery format. A producer or audio lead may accept the archive or ask for a repair. Accepting an audio edit does not authorize resuming a live event.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "First-year preparation",
+        "roleA": "Build evidence across live setup, video and remote participants. Learn how to name and test a path so someone else can operate the room next week. Campus production or supervised event contracts may build paid hours.",
+        "roleB": "Practice listening decisions and organize a small session someone else can open. A portfolio should document source tracks, time alignment and export choices. A school course or assistant posting is useful when it provides supervised work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Hybrid job boundary",
+        "roleA": "New York's public audiovisual production classification includes lighting, audio and video work. A similar job title could add postproduction without changing its primary video or media responsibility.",
+        "roleB": "An audio hire can troubleshoot the same transport and still be judged on sound. If the vacancy also requires operation of cameras and live event coordination, make the shift and supervision boundaries explicit.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "A flat starter job",
+        "roleA": "Endless kit transport and resets will teach equipment handling but may leave you with no completed event you can explain. Seek permission to document a receiving-point check under supervision.",
+        "roleB": "Audio ingest or file renaming can build session discipline, but ask when assistants move to microphone, edit or mix decisions. Access to reviewed playback matters more than a promise about job title.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Room sound passes, archive dialogue disappears",
+    "summary": "A hybrid panel has good sound in the seats and an active remote picture. The production team stops calling the archive complete after its playback check exposes silence. In the simulation, one workflow is trying to keep the live event useful and another is preserving material the editor could still need.",
+    "triggerLabel": "An incomplete recording: ",
+    "triggerBody": "The split coming from the room reaches the house loudspeakers. The archive playback lacks dialogue. An isolated audio track is present in the session but an editor has yet to check it. Venue personnel cannot tell which of these facts the producer already knows.",
+    "triggerCaveat": "The show caller and the audio lead below are assigned for this simulation. Real teams may divide cueing and postproduction approval differently.",
+    "recoveryAcceptanceTitle": "One receipt for live checks and one for recording",
+    "recoveryAcceptanceCriteria": "Update the show's status by destination at the same checkpoint. Keep original files, confirm the audio captured for the affected time range, document synchronization against the camera and have the audio lead review any edit proposal. The producer decides whether to accept the archive. The show caller controls whether a live cue can proceed.",
+    "defenseLayerNote": "A monitor is evidence about its specific destination. A working room does not certify a remote service or the archive, and an accepted mix does not establish video continuity.",
+    "rows": [
+      {
+        "stage": "Check the live paths",
+        "roleLabel": "Venue AV technician",
+        "tone": "roleA",
+        "verifiedFacts": "The room path works and picture reaches remote viewers. The archive playback test discovered that the recorded dialogue was not present where expected.",
+        "openGaps": "The remote audio return remains unverified. The producer needs a status for each path rather than a single green check.",
+        "actionAndApproval": "Give the destination rundown to the show caller and note the missing tests. An assigned operator carries out any approved cue change and verifies the appropriate receiving point."
+      },
+      {
+        "stage": "Assess the session",
+        "roleLabel": "Sound engineering technician",
+        "tone": "roleB",
+        "verifiedFacts": "An isolated track exists with a segment covering the incident window. The silent program playback is a separate fact.",
+        "openGaps": "Existence and synchronization need verifying before anyone offers the isolated track as a repair. The recording may still have a coverage gap.",
+        "actionAndApproval": "Have an assigned editor audition the source and prepare a traceable proposal for audio lead review. Record which material could make the archive acceptable under the producer's brief."
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "Compare the call, the paid hours and your route in",
+    "summary": "A salary, an event call and a recording fee describe different commitments. Put base earnings and hours into the same unit before deciding that a sound specialization is the stronger financial choice.",
+    "salaryHeading": "Employee wages and the first five working years",
+    "salaryBody": "Sound engineering has a higher national median, yet its 10th percentile is slightly below AV's, and the national AV 75th percentile is above the sound median. You can compare these two detailed occupation distributions within the common wage survey. Their gaps cannot tell you which title would pay a particular technician more in the same venue or studio. May 2025 U.S. Bureau of Labor Statistics OEWS figures, in annual U.S. dollars at the 10th, 25th, 50th, 75th and 90th percentiles, are $37,990, $46,390, $58,100, $77,560, $100,650 for audio and video technicians (SOC 27-4011) and $37,570, $49,910, $73,130, $100,280, $137,370 for sound engineering technicians (SOC 27-4014). California medians are $64,620 and $78,150 in that order. New York medians are $67,600 and $87,510. These statewide figures are same-period samples across covered employers. OEWS measures straight-time gross wages of covered wage and salary employees. It excludes overtime premiums, employer benefit costs and self-employment.\n\nInstitutional AV work may specify salary or hourly pay, scheduled standby and any shift premium. An event call may have guaranteed hours and extra pay when covered overtime applies. A sound position can include staff wages, session blocks or deliverable-based project agreements. Distinguish written guarantees from date-dependent calls, contingent payments or revenue on a freelance contract. For someone paid by the job, late changes and unbillable setup affect realized pay without changing the stated rate.\n\nModel net tuition, portable equipment costs, borrowing and paid training for both paths. An affordable technical credential with early part-time calls can build income sooner than a longer recording program. A supported practice studio or paid assistantship can change that timing. In year five, compare accumulated earnings after school, equipment and interest instead of reading a future rate by itself. Use the same city, responsibility level and annual paid hours on competing offers. Itemize load-in, strike, travel, cancellation, benefits and gear after aligning the base.",
+    "certs": [
+      {
+        "name": "New York public audiovisual work",
+        "officialScope": "The state classification for audiovisual production covers studio or field video production and supporting equipment. The DEC hiring example specifies practical video production experience.",
+        "workplaceBoundary": "A public employment screen for this title does not set legal authority over venue audio or make a private AV applicant eligible automatically.",
+        "verificationTips": "Use the exact appointment type, stated experience and actual deliverables in the posting.",
+        "officialLinks": [
+          {
+            "label": "New York audiovisual production classification",
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=2280100F",
+            "note": "Grade and media production duty boundaries."
+          },
+          {
+            "label": "New York DEC audiovisual production position information",
+            "href": "https://dec.ny.gov/about/employment/permanent/minimum-qualifications/audiovisual-production-specialist",
+            "note": "Employer-specific qualifications and practical experience."
+          }
+        ]
+      },
+      {
+        "name": "Washington public media work",
+        "officialScope": "The Media Technician Senior specification includes setting up media sessions and recording with microphones and mixing gear.",
+        "workplaceBoundary": "The state class shows overlapping work, not a national audio credential or proof that the job has final mix authority.",
+        "verificationTips": "Ask whether recording, edits and quality acceptance are separate responsibilities in the advertised position.",
+        "officialLinks": [
+          {
+            "label": "Washington OFM Media Technician Senior",
+            "href": "https://ofm.wa.gov/hr-policies/compensation-job-classes/job-classes-salaries/listing/specifications/1330/",
+            "note": "Media support, recording duties and equipment."
+          }
+        ]
+      },
+      {
+        "name": "Employer noise obligations",
+        "officialScope": "Federal OSHA's occupational noise standard describes employer requirements based on exposure in covered workplaces.",
+        "workplaceBoundary": "This is a workplace responsibility. It doesn't certify an employee's mix skills or authorize studio release.",
+        "verificationTips": "Ask experienced crew how the employer assesses exposure and helps staff work within its procedures.",
+        "officialLinks": [
+          {
+            "label": "OSHA occupational noise standard",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.95",
+            "note": "Federal workplace responsibilities within scope."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "What to check in a live or studio offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Show call scope",
+        "question": "Is prep, soundcheck, room setup and strike paid, and who confirms time when an event runs long?"
+      },
+      {
+        "label": "Studio revisions",
+        "question": "How many review passes are included, and when does the customer approve billable pickup or editing time?"
+      },
+      {
+        "label": "Greater responsibility",
+        "question": "What differentiates this opening from the person who owns playback acceptance or leads a multi-destination show?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Try a tiny production choice before you choose a training route",
+    "summary": "Separate the tasks you can demonstrate today from the conditions you can live with. Someone may enjoy editing a session but find it hard to accept project-based booking.",
+    "skillsHeading": "Skills to show with an artifact",
+    "conditionsHeading": "Conditions to check in writing",
+    "crossTrackNote": "Competence with a patch or mix will not settle whether you want to work long event calls. Keep separate notes for the two decisions.",
+    "offlinePrintHint": "If discussing a public event or a source you have permission to share, attach a cue sheet or edit note to your printout.",
+    "skillsOptions": [
+      {
+        "id": "skills-1",
+        "track": "roleA",
+        "label": "Trace what the audience receives",
+        "summary": "Use separate boxes for room, remote view and recording. Under each, show the receiving-point proof needed for acceptance.",
+        "interviewQuestions": [
+          "Will the operator review the remote feed as a listener or only manage the venue monitor?"
+        ]
+      },
+      {
+        "id": "skills-2",
+        "track": "roleA",
+        "label": "Log a cue-level change",
+        "summary": "Identify who requested it, what path it affected and what could still be unverified after the show.",
+        "interviewQuestions": [
+          "Who can approve rechecking or substituting a feed at this venue?"
+        ]
+      },
+      {
+        "id": "skills-3",
+        "track": "roleB",
+        "label": "Find a usable segment in a session",
+        "summary": "Build a labeled track list and identify what playback evidence shows the source covers a time window.",
+        "interviewQuestions": [
+          "Can assistants audition tracks and get feedback before files leave the studio?"
+        ]
+      },
+      {
+        "id": "skills-4",
+        "track": "roleB",
+        "label": "Describe two mix uses",
+        "summary": "Describe what audio a remote speaker needs returned and what a producer needs in an archive. Make the assignments reviewable.",
+        "interviewQuestions": [
+          "Who specifies the mix-minus return and verifies the record track separately?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "conditions-1",
+        "track": "roleA",
+        "label": "Timing and physical coverage",
+        "summary": "A role tied to access windows, room turnovers and vendor calls asks for a different kind of availability from a postproduction desk.",
+        "interviewQuestions": [
+          "What part of the load-in or strike belongs to the technician?"
+        ]
+      },
+      {
+        "id": "conditions-2",
+        "track": "roleB",
+        "label": "Sustained listening",
+        "summary": "Repeated reviews and noisy environments have a different attention cost than occasional playback checks.",
+        "interviewQuestions": [
+          "How are long sessions scheduled and how does the employer manage exposure?"
+        ]
+      },
+      {
+        "id": "conditions-3",
+        "track": "roleB",
+        "label": "Subjective feedback",
+        "summary": "Mix revisions can involve several people hearing different issues. Find out how conflicting comments become one approved list.",
+        "interviewQuestions": [
+          "Who accepts the mix and how many client passes are budgeted?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What record shows that the last show or session met the agreed delivery check?"
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a silent panel archive",
+    "summary": "Choose one track and use the card below. Audinate's public documentation defines real routing and clock views. The route and playback records here are simulated. No console, media uploads or network changes are part of the exercise.",
+    "publicLinksHeading": "Public originals: ",
+    "publicLinks": [
+      {
+        "label": "Audinate about Dante Controller",
+        "href": "https://dev.audinate.com/GA/dante-controller/userguide/webhelp/content/about_dante_controller.htm",
+        "note": "Route, monitoring and saved configuration capabilities."
+      },
+      {
+        "label": "Audinate clock status monitoring",
+        "href": "https://dev.audinate.com/GA/dante-controller/userguide/webhelp/content/clock_status_monitoring.htm",
+        "note": "Clock status and event log, distinct from audio playback."
+      }
+    ],
+    "showPublicLinkNotes": false,
+    "collapseAnswersInitially": true,
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "Cue P4 is the 20:15 local panel segment. The source inventory contains Panel Mic to House, Panel Mic to Recorder and Panel Mic to Isolated Track. The house test passed. The Recorder receive subscription shows active. The clock monitor has no warning in the captured window. Archive playback for P4 has silent dialogue. The isolated track has a file for P4 but no listening check. The show caller controls live cue decisions. The audio lead reviews track checks and proposed archive fixes. The producer decides whether to accept the archive. An assigned operator may inspect the destinations and saved audio under that plan.",
+    "taskA": {
+      "title": "Write the venue status note",
+      "instruction": "Tell the show caller what the room and route evidence establishes for P4, what remains unverified, and who controls any decision about the next live cue."
+    },
+    "taskB": {
+      "title": "Write the session note",
+      "instruction": "Tell the audio lead how you would evaluate the isolated source for P4 on paper. Include what you would preserve, what evidence supports an edit proposal and who accepts the archive."
+    },
+    "rubricTitle": "Four checks for each track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Choose one track and meet both common checks plus the checks for your selected track.",
+    "rubricItems": [
+      "Common: Identify P4 at 20:15 local time and record the archive silence.",
+      "Common: An active subscription or a clear clock log does not prove recorded dialogue.",
+      "Track A: Keep the house pass distinct from a recorder playback check.",
+      "Track A: Send live cue decisions to the show caller.",
+      "Track B: Verify source playback for the whole affected time range and check sync before proposing a repair.",
+      "Track B: Keep original files and distinguish audio lead review from producer approval."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "At P4, 20:15 local time, the house test passed. The active receive subscription and clear clock log describe the expected route and monitor status. The archive playback still has silent dialogue, so there is no recorder receipt for intelligible dialogue at P4. The assigned operator can verify the actual destination and share that evidence with the audio lead and the live status with the show caller. The show caller controls the next cue.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Preserve the originals and log silent archive dialogue at P4, 20:15 local time. The active route and absence of a clock warning don't certify the file. Check by listening for intelligible dialogue across the whole affected interval of the isolated track, then verify sync against the video before proposing a derived edit. Route the proposal to the audio lead for review and leave archive acceptance with the producer."
+  },
+  "tools": {
+    "title": "Follow the question you still have",
+    "summary": "Choose a tool if you want to test interest, work conditions, a third role or your interview plan. The two profiles cover a wider range of duties than the one panel used here.",
+    "cards": [
+      {
+        "id": "holland-60",
+        "badge": "Interest",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland 60",
+        "description": "Explore interests when media equipment and creative sound decisions both appeal to you.",
+        "purposeHint": "Use it to find related activities before choosing a training focus.",
+        "ctaLabel": "Take the interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-94",
+        "badge": "Work style",
+        "meta": "Career exploration",
+        "tone": "accent",
+        "title": "Career Test 94",
+        "description": "Compare whether you want live uncertainty, solitary edits or a balance of both.",
+        "purposeHint": "Bring one work-conditions question to a job conversation.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "roleA",
+        "title": "Compare two careers",
+        "description": "Test another pair, such as one technician role and a production or media role.",
+        "purposeHint": "Enter the title closest to a job you can investigate in your area.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan next steps",
+        "meta": "Career exploration",
+        "tone": "roleB",
+        "title": "Career interest worksheet",
+        "description": "Plan a playback, signal-path or job-shadow observation you can document.",
+        "purposeHint": "Write down who you want to talk to and which deliverable you want to see.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "See technical career details",
+    "profileLinks": [
+      {
+        "label": "Audio and Video Technicians career profile",
+        "href": "/en/career/jobs/audio-and-video-technicians"
+      },
+      {
+        "label": "Sound Engineering Technicians career profile",
+        "href": "/en/career/jobs/sound-engineering-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "Can an AV technician be responsible for the sound mix?",
+      "answer": "Yes, where the venue or production uses a combined job description. Ask whether the room mix, remote mix or archive edit is actually your deliverable. A vacancy that mentions audio mixing in an otherwise broad assignment can still evaluate you mainly on running video, presentation changes and destination checks."
+    },
+    {
+      "id": "faq-2",
+      "question": "Which offer pays more after setup and downtime?",
+      "answer": "The stronger offer is the one that pays for the obligations you can actually fulfill. Separate base wages, equipment fees, call guarantees, premiums and any variable payments. For advancement, check whether supervising whole-show delivery or making independently approved audio decisions affects classification. Avoid accepting a specialist title for forever doing resets or basic file exports with no reviewed show or mix work. Put both offers on the same city, level and annual workload, then account for unpaid travel, breaks between bookings, cancellations and benefits."
+    },
+    {
+      "id": "faq-3",
+      "question": "How different are live sound and studio recording?",
+      "answer": "The decisive difference is the immediate audience. In live sound, the mix helps people hear the event now. In recording, separate source tracks and a useful session record help someone shape the material later. A show can need both. Ask which playback systems and acceptance tests matter in the advertised job."
+    },
+    {
+      "id": "faq-4",
+      "question": "What can production tools handle in 2026?",
+      "answer": "Network software can show subscription and clock status and recall settings. Audio software can render a prescribed export and help inspect tracks. The crew still needs to hear the right material at the actual destination, judge intelligibility and sync and follow the release chain. An on-screen route status supplies only part of the record."
+    },
+    {
+      "id": "faq-5",
+      "question": "Should I buy a lot of equipment before applying?",
+      "answer": "Start with the requirements you see, and use public sample materials and loaned or supervised equipment when you can. A clear paper routing map and a sound-delivery memo can show you understand the work. An employer's mixer or network platform may differ from your own, so learn how to document decisions across systems."
+    },
+    {
+      "id": "faq-6",
+      "question": "Which path leaves more room to transfer to other media jobs?",
+      "answer": "AV gives you experience coordinating multiple systems and audiences. Sound work can give you deeper listening, session and file-delivery evidence. A transfer depends on which artifacts you have actually owned. Review how a vacancy distributes work among camera, network, sound and edit staff, then request feedback on the skill you want to keep building."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work-sources",
+      "title": "Work, qualifications and practice materials",
+      "links": [
+        {
+          "label": "Audinate about Dante Controller",
+          "href": "https://dev.audinate.com/GA/dante-controller/userguide/webhelp/content/about_dante_controller.htm",
+          "note": "Route, monitoring and saved configuration capabilities."
+        },
+        {
+          "label": "Audinate clock status monitoring",
+          "href": "https://dev.audinate.com/GA/dante-controller/userguide/webhelp/content/clock_status_monitoring.htm",
+          "note": "Clock status and event log, distinct from audio playback."
+        },
+        {
+          "label": "New York audiovisual production classification",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=2280100F",
+          "note": "Grade and media production duty boundaries."
+        },
+        {
+          "label": "New York DEC audiovisual production position information",
+          "href": "https://dec.ny.gov/about/employment/permanent/minimum-qualifications/audiovisual-production-specialist",
+          "note": "Employer-specific qualifications and practical experience."
+        },
+        {
+          "label": "Washington OFM Media Technician Senior",
+          "href": "https://ofm.wa.gov/hr-policies/compensation-job-classes/job-classes-salaries/listing/specifications/1330/",
+          "note": "Media support, recording duties and equipment."
+        },
+        {
+          "label": "OSHA occupational noise standard",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.95",
+          "note": "Federal workplace responsibilities within scope."
+        },
+        {
+          "label": "BLS Broadcast, Sound and Video Technicians Handbook",
+          "href": "https://www.bls.gov/ooh/media-and-communication/broadcast-and-sound-engineering-technicians.htm",
+          "note": "Tasks, duties and preparation."
+        },
+        {
+          "label": "Washington Media Maintenance Technician 2",
+          "href": "https://ofm.wa.gov/sites/default/files/public/shr/CompensationAndJobClasses/1ClassificationLinkedDocuments/592F%20-%20Media%20Maintenance%20Technician%202.pdf#page=1",
+          "note": "Examples of systems maintenance and troubleshooting at a separate public classification."
+        },
+        {
+          "label": "Library of Congress Citizen DJ",
+          "href": "https://citizen-dj.labs.loc.gov/",
+          "note": "Publicly accessible sound samples; check item rights."
+        },
+        {
+          "label": "U.S. Copyright Office musical compositions and recordings",
+          "href": "https://www.copyright.gov/register/pa-sr.html",
+          "note": "Composition and recording rights are separate."
+        }
+      ]
+    },
+    {
+      "id": "wage-sources",
+      "title": "Occupation and compensation data",
+      "links": [
+        {
+          "label": "U.S. Department of Labor O*NET: Audio and Video Technicians",
+          "href": "https://www.onetonline.org/link/summary/27-4011.00",
+          "note": "Reported job duties, titles and work context."
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Audio and Video Technicians, national",
+          "href": "https://www.onetonline.org/link/localwages/27-4011.00",
+          "note": "United States row, annual wage percentiles. See salary section for scope."
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Audio and Video Technicians, CA",
+          "href": "https://www.onetonline.org/link/localwages/27-4011.00?st=CA",
+          "note": "Annual wages or Hourly wages table > California; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Audio and Video Technicians, NY",
+          "href": "https://www.onetonline.org/link/localwages/27-4011.00?st=NY",
+          "note": "Annual wages or Hourly wages table > New York; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "U.S. Department of Labor O*NET: Sound Engineering Technicians",
+          "href": "https://www.onetonline.org/link/summary/27-4014.00",
+          "note": "Reported job duties, titles and work context."
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Sound Engineering Technicians, national",
+          "href": "https://www.onetonline.org/link/localwages/27-4014.00",
+          "note": "United States row, annual wage percentiles. See salary section for scope."
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Sound Engineering Technicians, CA",
+          "href": "https://www.onetonline.org/link/localwages/27-4014.00?st=CA",
+          "note": "Annual wages or Hourly wages table > California; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Sound Engineering Technicians, NY",
+          "href": "https://www.onetonline.org/link/localwages/27-4014.00?st=NY",
+          "note": "Annual wages or Hourly wages table > New York; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Wage components, worker coverage and annual calculation."
+        },
+        {
+          "label": "BLS guide to wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Published percentile definitions."
+        },
+        {
+          "label": "Federal Student Aid: evaluating financial aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net cost and grant versus loan comparisons."
+        },
+        {
+          "label": "Federal overtime statute, 29 U.S.C. 207",
+          "href": "https://uscode.house.gov/us/usc/119-120/t29/s207/",
+          "note": "Federal regular-rate and overtime framework for covered workers."
+        },
+        {
+          "label": "BLS May 2025 wage release archive",
+          "href": "https://www.bls.gov/news.release/archives/ocwage_05152026.pdf",
+          "note": "National survey release and selected detailed occupation rows."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a live systems or audio work sample",
+    "summary": "Use openly readable routing documentation and a rights-cleared archive recording or public sample. Work on paper or offline files and make the results easy to reproduce.",
+    "tracks": [
+      {
+        "id": "weeks_a",
+        "title": "Venue and streaming operations",
+        "badge": "AV technician",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the Dante Controller route guide and publicly visible venue information to draft a conference path that serves the room, remote panelists and an archive. Name the signal and receiving point for each proposed check."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a one-page equipment and connection inventory for covering a public meeting program. Mark quantities and backups, and test whether another reader can find a spare path for an absent source."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Review the Audinate clock monitoring guide and make a one-page triage tree for missing audio. Place listening checks and clock observations on separate branches with explicit evidence for closing each."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Review two minutes of an openly available recorded event and create a producer's incident log as if you were receiving the event package. Record exact cue and playback references and explain what evidence is absent."
+          }
+        ]
+      },
+      {
+        "id": "weeks_b",
+        "title": "Recording and mix delivery",
+        "badge": "Sound engineering technician",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a listening note for a rights-cleared short spoken recording. Give time marks for a balance or intelligibility problem and say which evidence another editor could find."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a paper track layout for dialogue, audience and music using the sources from a public event program. The reviewer must be able to tell which tracks the final mix needs and what stays isolated."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft an export receipt using the requirements of an openly published archive or distribution workflow. Include version, channel layout and listening checkpoints so a second reader can reject an incomplete package."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble two short, clearly labeled derived examples from a rights-cleared source if editing tools are available, or a paper decision log if they aren't. Ask a reviewer to trace why each choice serves a different use."
+          }
+        ]
+      }
+    ]
+  }
+}

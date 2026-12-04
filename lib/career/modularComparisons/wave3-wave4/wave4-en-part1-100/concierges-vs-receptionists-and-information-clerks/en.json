@@ -1,0 +1,598 @@
+{
+  "pairId": "concierges-vs-receptionists-and-information-clerks",
+  "locale": "en",
+  "title": "Concierges vs. Receptionists and Information Clerks: Arrange a Service or Route a Visitor?",
+  "shortTitle": "Concierges vs. Receptionists",
+  "description": "Compare US concierge and receptionist duties, pay, training and visitor handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At 9:40 a.m., a visitor arrives with a dog. Two simulated appointments have the same name: one at 10:00 and another at 2:00. A concierge could prepare information about a public waiting area; a receptionist could organize an identity and host check. Neither the name nor the dog's appearance confirms an appointment, service-animal status or entry clearance. The immediate skill is a respectful handoff that leaves uncertain facts open.\n\nConcierges help guests or residents with services, local information and arrangements. Receptionists and information clerks greet visitors, manage calls and records, and help route people to the right contact. The titles can overlap in a building or hotel. Compare the work an employer assigns and the authority to confirm information, rather than assuming that a title determines every duty.\n\nO*NET lists Holland SEC for concierges and Holland CES for receptionists and information clerks. These occupational interest patterns describe work activities. They do not diagnose personality, measure ability or determine whether someone can succeed. Use them as a starting point for testing which daily tasks you prefer.\n",
+    "roleA": {
+      "badgeTitle": "Concierge",
+      "riasecLabel": "Holland SEC",
+      "aliases": "Hotel concierge, guest services concierge",
+      "keywords": "Guest, information, local arrangements"
+    },
+    "roleB": {
+      "badgeTitle": "Receptionist",
+      "riasecLabel": "Holland CES",
+      "aliases": "Receptionist, information clerk, front desk receptionist",
+      "keywords": "Visitor, appointment, calls, records"
+    },
+    "interviewBoundaryTitle": "Who verifies the next step?",
+    "interviewBoundaryQuestions": [
+      "Who confirms a guest service?",
+      "Who verifies an appointment and host?"
+    ],
+    "riasecBoundaryNote": "Interest patterns describe work activities, not ability or eligibility."
+  },
+  "topology": {
+    "title": "A visitor needs a careful handoff",
+    "summary": "Guest services and reception use distinct records.",
+    "ariaLabel": "Guest service and reception handoff",
+    "leftZoneTitle": "Guest service",
+    "leftSteps": [
+      {
+        "title": "Listen",
+        "detail": "Understand the visitor’s information request."
+      },
+      {
+        "title": "Clarify",
+        "detail": "Check what public information exists."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Mark unverified details."
+      }
+    ],
+    "centerZoneTitle": "Shared facts",
+    "upperBridge": {
+      "title": "Appointments",
+      "line1": "Two records share a name.",
+      "line2": "Identity and host response are unknown."
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "A paper draft is not an inquiry.",
+      "line2": "No entry decision is authorized."
+    },
+    "rightZoneTitle": "Reception",
+    "rightSteps": [
+      {
+        "title": "Compare",
+        "detail": "Calculate the time to each appointment."
+      },
+      {
+        "title": "Propose",
+        "detail": "Draft an identity and host verification sequence."
+      },
+      {
+        "title": "Escalate",
+        "detail": "Use the site’s actual authorized procedure."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "A receptionist can answer service questions, and a concierge can help with a front desk. Ask the employer who checks identities, confirms arrangements and makes access decisions, especially when one person covers both roles.",
+    "roleAColumn": "Concierge",
+    "roleBColumn": "Receptionist",
+    "expandButtonLabel": "Show 3 more rows: Work cost, Preparation, Boundary",
+    "collapseButtonLabel": "Hide 3 rows: Work cost, Preparation, Boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main purpose",
+        "roleA": "Coordinate personal services and information for guests or residents.",
+        "roleB": "Greet, route and support visitors, callers and office staff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Work product",
+        "roleA": "A verified provider detail, itinerary or guest-service handoff.",
+        "roleB": "An appointment record, message, visitor routing or information response.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Guest preferences, provider availability and confirmation.",
+        "roleB": "Appointment details, visitor identification process and host response.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Directories, reservation calendars, messaging and provider contacts.",
+        "roleB": "Phone systems, appointment calendars, visitor logs and office software.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Guests, residents, local providers and building teams.",
+        "roleB": "Visitors, callers, hosts, office staff and service providers.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Hotel or residential lobby work can combine standing at a guest desk, changing requests and weekend shifts; peak arrivals can bring competing expectations.",
+        "roleB": "Clinic, company or public-office reception can combine desk work, repeated calls and visitor interruptions; protecting private details adds attention under time pressure.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "Guest service, local knowledge and employer training.",
+        "roleB": "Office communication, scheduling, records and employer training.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A request for a provider is not a confirmed service. California Civil Rights Department guidance concerns covered public accommodations.",
+        "roleB": "A matching name is not identity verification or host clearance. New York Executive Law §296 addresses covered public accommodations; scope depends on facts.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An early visitor and a dog",
+    "summary": "In a simulated office, appointments at 10:00 a.m. and 2:00 p.m. have the same name. A visitor arrives at 9:40 with a dog. That is 20 minutes before the earlier appointment and four hours 20 minutes before the later one; it does not show which appointment belongs to the visitor. The host's response, the visitor's identity, site rules and whether the dog's trained work is readily apparent are unknown.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "DOJ's service-animal FAQ says that, when a dog's service role is not obvious, employees of a covered entity may ask whether the dog is a service animal required because of a disability and what work or task it has been trained to perform. They may not demand documentation, a demonstration or the nature of the person's disability. A service animal need not wear a vest. When the work is readily apparent, the inquiries generally should not be made. The example does not decide whether the entity is covered, the dog's status or access.",
+    "triggerCaveat": "The simulated facts do not establish identity, animal status or entry clearance.",
+    "rows": [
+      {
+        "stage": "Service handoff",
+        "roleLabel": "Concierge",
+        "tone": "roleA",
+        "verifiedFacts": "A visitor in the mock scenario has arrived with a dog.",
+        "openGaps": "Waiting-area information and host response are unknown.",
+        "actionAndApproval": "Draft a respectful public-information handoff."
+      },
+      {
+        "stage": "Appointment check",
+        "roleLabel": "Receptionist",
+        "tone": "roleB",
+        "verifiedFacts": "9:40 is 20 minutes before 10:00 and 4 hours 20 minutes before 2:00.",
+        "openGaps": "Identity and site rules are unknown.",
+        "actionAndApproval": "Propose identity and host verification without conducting it."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Separate a name, identity and clearance",
+    "recoveryAcceptanceCriteria": "Both notes cite role tasks and DOJ guidance, identify gaps and authorize no real action.",
+    "defenseLayerNote": "A concierge can draft a respectful question about available public waiting information and a paper handoff. A receptionist can draft a sequence to verify identity and the host through the site's actual procedure. Lead Morgan Lee approves paper drafts and each writer corrects their own. No person is contacted or questioned, and no access decision, disclosure, identity check or system change is authorized."
+  },
+  "payAndCerts": {
+    "title": "Pay and preparation",
+    "summary": "Compare employee wages and the actual job responsibilities.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $31,620, $35,660, $38,950, $47,350 and $57,570 for concierges. For receptionists and information clerks the corresponding figures were $28,760, $33,960, $38,010, $45,130 and $49,950. The concierge median was $940 higher, and the two distributions overlap substantially. National percentiles do not predict an individual starting offer.\n\nOEWS employee estimates exclude self-employed earnings, overtime pay and employer-provided benefits, while the wage concept includes tips. A concierge's base pay and possible gratuities can vary by workplace; a receptionist's offer may specify hourly pay and scheduled coverage. Ask about guaranteed hours, paid training, tip policy and benefits. An apparent hourly difference can be outweighed by a shorter schedule, commuting or unpaid required expenses.\n\nCalculate guaranteed local annual base pay using the stated rate and scheduled hours. List benefits, commuting, uniforms, training and other required costs separately; treat tips, overtime and bonuses as variable scenarios. Include the cost and duration of a course, borrowing and time away from paid work. Ask how the employer determines grade, progression and raises before assuming that a national median represents the next offer.",
+    "certs": [
+      {
+        "name": "Concierge preparation",
+        "officialScope": "Concierges may develop local knowledge and guest-service skills through employer training and related hospitality experience. BLS lists a high school diploma or equivalent as typical and moderate-term on-the-job training. Ask which directories and provider relationships are maintained, who confirms a booking and whether new staff have paid time to learn local information.",
+        "workplaceBoundary": "A certificate does not confirm a provider service.",
+        "verificationTips": "Ask which skills and training the employer requires.",
+        "officialLinks": [
+          {
+            "label": "BLS concierges",
+            "href": "https://www.bls.gov/ooh/personal-care-and-service/concierges.htm"
+          }
+        ]
+      },
+      {
+        "name": "Reception preparation",
+        "officialScope": "Receptionists typically need a high school diploma or equivalent and short-term on-the-job training according to BLS. Useful preparation includes clear telephone communication, accurate records and scheduling, but employer requirements vary. Ask about training on the actual calendar, privacy practices and how a receptionist escalates an ambiguous visitor record. A course or a title does not grant authority to bypass site procedures.",
+        "workplaceBoundary": "A title does not grant entry authority.",
+        "verificationTips": "Ask about paid calendar and privacy training.",
+        "officialLinks": [
+          {
+            "label": "BLS receptionists",
+            "href": "https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm"
+          }
+        ]
+      },
+      {
+        "name": "California and New York public accommodations",
+        "officialScope": "California's Civil Rights Department explains that business establishments must provide equal services and reasonable accommodation under state law. New York Human Rights Law section 296 addresses discrimination and reasonable modifications in public accommodations. These examples concern entity obligations, not universal personal licenses for these two job titles. State law and site-specific circumstances require their own review; do not assume every workplace has the same scope or procedure.",
+        "workplaceBoundary": "These sources concern entity obligations, not universal personal licenses.",
+        "verificationTips": "Verify the workplace, entity and current rules.",
+        "officialLinks": [
+          {
+            "label": "California CRD business access",
+            "href": "https://calcivilrights.ca.gov/Unruh/"
+          },
+          {
+            "label": "New York Human Rights Law",
+            "href": "https://www.nysenate.gov/legislation/laws/EXC/296"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the work",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Guest",
+        "question": "Who confirms a requested service?"
+      },
+      {
+        "label": "Reception",
+        "question": "Who verifies an appointment and host?"
+      },
+      {
+        "label": "Pay",
+        "question": "What hours and training are guaranteed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore guest service and reception",
+    "summary": "Map tasks, create a simulated directory or appointment handoff, record federal source boundaries and prepare state-source employer questions.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Concierge",
+        "badge": "Guest service",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET concierge tasks (https://www.onetonline.org/link/details/39-6012.00). Map three concierge tasks to inputs, outputs and one uncertainty for each. Use simulated information and do not contact visitors or hosts."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read O*NET concierge tasks (https://www.onetonline.org/link/details/39-6012.00). Create a simulated local directory with three provider details marked unverified. Use simulated information and do not contact visitors or hosts."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read DOJ service animals FAQ (https://www.ada.gov/resources/service-animals-faqs/). Create a source card naming the conditional inquiries and one prohibited demand. Use simulated information and do not contact visitors or hosts."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California CRD business access (https://calcivilrights.ca.gov/Unruh/). Write three employer questions about public information and escalation. Use simulated information and do not contact visitors or hosts."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Receptionist",
+        "badge": "Visitor routing",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET receptionist tasks (https://www.onetonline.org/link/details/43-4171.00). Map three reception tasks to inputs, outputs and one uncertainty for each. Use simulated information and do not contact visitors or hosts."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read O*NET receptionist tasks (https://www.onetonline.org/link/details/43-4171.00). Create a simulated appointment handoff with identity and host status fields. Use simulated information and do not contact visitors or hosts."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read DOJ service animals FAQ (https://www.ada.gov/resources/service-animals-faqs/). Create a source card distinguishing conditional inquiries from prohibited demands. Use simulated information and do not contact visitors or hosts."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read New York Human Rights Law section 296 (https://www.nysenate.gov/legislation/laws/EXC/296). Write three employer questions about public accommodation and escalation. Use simulated information and do not contact visitors or hosts."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the working week",
+    "summary": "In individual service, a concierge might provide local information or coordinate a guest's request with a provider. Record what the person asked, whether the provider confirmed availability and what remains open. A useful handoff lets the next worker distinguish an estimate from a reservation. Ask what sources are maintained and who owns the follow-up if the original worker's shift ends.\n\nIn visitor reception, the receptionist may greet people, answer calls, maintain an appointment calendar and notify hosts. Two identical names illustrate why the time and name in a record are not, by themselves, an identity check. A paper workflow can identify the facts to verify and the authorized person to consult without copying unnecessary personal information. Real site rules determine whether and how a visitor is admitted.\n\nIn a shared public area, either worker may receive a question about access, directions or services. The correct response depends on the request, entity and current procedures. DOJ's guidance limits questions about service animals in the circumstances it describes; a worker should not infer a dog's status from a vest or demand proof. A supervisor or designated team can help resolve uncertainty, but a draft cannot decide the legal outcome.\n\nConcierge jobs can involve standing, guest arrivals, provider calls and changing requests. Some properties operate evenings, weekends or holidays. Ask about staffing, breaks, the number of requests handled at once and whether tips are pooled or variable. A helpful worker needs enough time and a reliable way to verify service information instead of guessing under pressure.\n\nReceptionists may switch among phone calls, visitors, calendar changes and office messages. Some settings involve confidential records or busy check-in periods. Ask how calls are covered during breaks, how identity checks are taught, which systems are used and who handles a visitor whose host has not responded. The same title can describe a small office desk or a much larger reception operation.\n\nBoth roles need concise notes: record the request, the source or system consulted, confirmed facts, unresolved questions and the next proposed owner. Avoid writing unnecessary disability or health details. A receptionist's unconfirmed appointment record should not be turned into access approval; a concierge's suggestion should not be treated as a provider's confirmed reservation.\n\nFor concierge work, ask whether the position gives directions, contacts service providers, makes reservations or handles building access. Does the employer maintain a current directory? Who verifies accessibility information or resolves a provider cancellation? Ask how the worker learns the area and whether any commission or gratuity arrangements are written down.\n\nFor reception, ask how many calls and visitors share the desk, which appointment or visitor systems are used, and what the policy says about identity, hosts and privacy. Who handles a disagreement between a visitor and a record? What are the procedures for transferring calls or escalating a safety issue? Ask for paid training on real tools rather than assuming that all front desks operate alike.\n\nCompare qualifications and cash flow with the actual vacancy. Both occupations commonly use a high school diploma or equivalent and job training; a course can be useful without being a universal license. List tuition, travel, materials and time away from paid work. Ask how a worker can progress toward supervisory work, scheduling, administration or guest-service management, and which responsibilities are genuinely taught.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Guest request",
+        "summary": "Record the service request.",
+        "interviewQuestions": [
+          "Who verifies the service?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Appointment records",
+        "summary": "Separate a shared name from identity.",
+        "interviewQuestions": [
+          "Who verifies the host?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Provider handoff",
+        "summary": "Distinguish a request from confirmation.",
+        "interviewQuestions": [
+          "How are providers contacted?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Call routing",
+        "summary": "Record the next contact and unanswered question.",
+        "interviewQuestions": [
+          "Who handles an unresolved call?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Guest schedule",
+        "summary": "Ask about arrivals and weekends.",
+        "interviewQuestions": [
+          "What hours are guaranteed?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Desk coverage",
+        "summary": "Ask about simultaneous visitors and calls.",
+        "interviewQuestions": [
+          "Who covers breaks?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask how local details are verified.",
+        "interviewQuestions": [
+          "Is orientation paid?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Privacy",
+        "summary": "Ask about visitor records and permissions.",
+        "interviewQuestions": [
+          "Who can update a record?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who confirms services and who verifies visitor records?"
+    ],
+    "crossTrackNote": "A paper note does not confirm a service or authorize entry.",
+    "offlinePrintHint": "Bring these questions to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try an early visitor handoff",
+    "summary": "Choose one track: five minutes.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "DOJ service-animal FAQ Q7–Q8",
+        "href": "https://www.ada.gov/resources/service-animals-faqs/",
+        "note": "Limited inquiries."
+      },
+      {
+        "label": "Concierge tasks",
+        "href": "https://www.onetonline.org/link/details/39-6012.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Receptionist tasks",
+        "href": "https://www.onetonline.org/link/details/43-4171.00",
+        "note": "Track B."
+      },
+      {
+        "label": "GSA Form 139 visitor register, page 2",
+        "href": "https://www.gsa.gov/system/files/GSA_139.pdf#page=2",
+        "note": "Use blank field names only."
+      }
+    ],
+    "factSummary": "A simulated list has two same-name appointments at 10:00 a.m. and 2:00 p.m. A visitor arrives at 9:40 with a dog. Appointment, service role, host response and entry rules are unknown. Lee approves paper; each writer corrects their own. No actual inquiry, contact, identity check, disclosure, system change or entry decision is authorized. GSA Form 139 page 2 has printed-name and arrival-time fields; it is not this office’s policy.",
+    "taskA": {
+      "title": "Track A · Service note",
+      "instruction": "Write Lee a service note citing an O*NET task, DOJ Q7–Q8 and one GSA register field. Propose a respectful public-information handoff; list two unknowns. Explain why appearance, missing vest or shared name does not establish status or clearance. Promise no entry or prohibited inquiry."
+    },
+    "taskB": {
+      "title": "Track B · Reception note",
+      "instruction": "Write Lee a reception note citing an O*NET task, DOJ Q7–Q8 and one GSA register field. Calculate both time differences; list two unknowns and a paper verification sequence. Bound the two inquiries to cases where service role is not obvious; do not demand proof, demonstration or disability details. Separate approval from correction."
+    },
+    "rubricTitle": "Check",
+    "rubricHeading": "Review",
+    "rubricPassRule": "Meet common and chosen-track checks.",
+    "rubricItems": [
+      "Common: Cite the role task and DOJ, map 9:40 to GSA arrival, leave unknown name/date blank, list two unknowns and authorize no activity.",
+      "Track A: Propose a respectful public-information handoff without promises or prohibited inquiry.",
+      "Track B: Calculate both time differences, bound the two questions, and separate approval from correction."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Lee, O*NET lists giving guests directions. DOJ Q7–Q8 says a service animal need not wear a vest; a shared name or appearance does not establish status or clearance. Host response and public waiting information are unknown. On paper, propose asking the designated team about verified waiting-area information; no contact is performed. In GSA Form 139, map 9:40 to arrival time and leave unknown name and date blank; this is not office policy or identity proof. You approve this paper draft; I correct it. No contact or entry decision is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Lee, O*NET lists greeting visitors and determining whom they wish to see. At 9:40 the visitor is 20 minutes before 10:00 and four hours 20 minutes before 2:00. Identity and host response are unknown; on paper, verify identity under approved procedure, then check the host. On paper, map 9:40 to GSA Form 139 arrival time and leave unknown name and date blank; it is not office policy or identity proof. DOJ Q8 says no vest is required. Q7 allows covered staff, only when the service role is not obvious, to ask whether the dog is a service animal required because of a disability and what work or task it is trained to perform; generally do not ask if obvious. Do not demand proof, a demonstration or disability details. You approve this draft; I correct it. No inquiry or entry decision is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Concierges",
+        "href": "/en/career/jobs/concierges"
+      },
+      {
+        "label": "Receptionists and Information Clerks",
+        "href": "/en/career/jobs/receptionists-and-information-clerks"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "The May 2025 US employee median for concierges was $38,950 versus $38,010 for receptionists and information clerks, a $940 difference; the distributions overlap. A concierge offer may combine base wages and variable tips, while a reception offer may specify hourly pay and scheduled coverage; actual structures vary. Ask how experience and responsibility affect grade and raises. Compare same-city guaranteed base pay at similar levels using scheduled hours, then list benefits, tips, commuting and overtime separately. Ask whether the role teaches supervised service coordination, scheduling or administration instead of only repetitive intake; this helps assess development without promising a raise."
+    },
+    {
+      "id": "2",
+      "question": "Are these entry-level wages?",
+      "answer": "No. OEWS describes employees across employers and experience levels. Ask about the specific starting rate, guaranteed schedule and paid training."
+    },
+    {
+      "id": "3",
+      "question": "Do these wages include tips or overtime?",
+      "answer": "OEWS includes tips in its wage concept but excludes overtime, employer benefits and self-employed earnings. Tip policies differ by workplace; ask how they are distributed and whether they are guaranteed."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare growth and education costs?",
+      "answer": "Compare same-city offers at similar levels using base pay and scheduled hours, then list variable pay and costs separately. Ask how responsibilities affect grade and raises, and whether the role teaches service coordination, scheduling or supervision instead of only repetitive intake. Include course fees and time away from paid work."
+    },
+    {
+      "id": "5",
+      "question": "Can a receptionist become a concierge?",
+      "answer": "Communication, scheduling and visitor assistance can transfer. A concierge may need to learn local providers, service verification and guest preferences. Ask whether training is paid and which tasks the new role actually includes."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these roles in 2026?",
+      "answer": "AI assistance does not establish that either role will be replaced in 2026. Oracle describes OPERA Cloud Assistant as answering hotel workflow questions and supporting room assignment recommendations for its customers. This hotel example does not establish that a particular employer uses it or that a room meets a guest’s needs. Staff must verify current information, protect guest data and retain authority over any reservation, event or response."
+    },
+    {
+      "id": "7",
+      "question": "Which role fits my interests?",
+      "answer": "Compare repeated guest-service requests and provider coordination with appointment records, calls and visitor routing. A workplace preview and a discussion of schedule and decision rights can help you test your preference."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "Concierge tasks",
+          "href": "https://www.onetonline.org/link/details/39-6012.00"
+        },
+        {
+          "label": "Concierge wages",
+          "href": "https://www.onetonline.org/link/localwages/39-6012.00"
+        },
+        {
+          "label": "Receptionist tasks",
+          "href": "https://www.onetonline.org/link/details/43-4171.00"
+        },
+        {
+          "label": "Receptionist wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4171.00"
+        },
+        {
+          "label": "Social interests",
+          "href": "https://www.onetonline.org/explore/interests/Social"
+        },
+        {
+          "label": "Conventional interests",
+          "href": "https://www.onetonline.org/explore/interests/Conventional"
+        },
+        {
+          "label": "BLS receptionist",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Service animals and public accommodation sources",
+      "links": [
+        {
+          "label": "DOJ service animals FAQ",
+          "href": "https://www.ada.gov/resources/service-animals-faqs/"
+        },
+        {
+          "label": "California CRD business access",
+          "href": "https://calcivilrights.ca.gov/Unruh/"
+        },
+        {
+          "label": "NY Human Rights Law",
+          "href": "https://www.nysenate.gov/legislation/laws/EXC/296"
+        },
+        {
+          "label": "GSA Form 139 visitor register, page 2",
+          "href": "https://www.gsa.gov/system/files/GSA_139.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "hotel-software",
+      "title": "Hotel software example",
+      "links": [
+        {
+          "label": "Oracle OPERA Cloud Assistant announcement",
+          "href": "https://www.oracle.com/news/announcement/new-ai-capabilities-in-oracle-opera-cloud-supercharge-hotel-operations-2026-06-16/"
+        }
+      ]
+    }
+  ]
+}

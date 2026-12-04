@@ -1,0 +1,640 @@
+{
+  "pairId": "brickmasons-and-blockmasons-vs-painters-construction-and-maintenance",
+  "locale": "en",
+  "title": "Brickmasons vs. Construction Painters: Work, Pay, and Training",
+  "shortTitle": "Brickmasons vs. Construction Painters",
+  "description": "Compare masonry and construction painting by daily work, U.S. pay, training, licensing, and a paper-based exercise using a real bid table.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A school corridor needs a new block wall and a finished surface. The mason lays the units and checks the courses and joints; the painter prepares the surface and applies the specified finish. Choose masonry if you want to build and align the wall itself. Explore painting if you want to turn an accepted substrate into a protected, consistent finish. Both require hands-on work, but the materials, checks, and handoff records are different.",
+    "roleA": {
+      "badgeTitle": "Brickmasons and blockmasons",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Bricklayer, block mason, masonry installer",
+      "keywords": "Concrete masonry units, mortar, courses, plumb and level"
+    },
+    "roleB": {
+      "badgeTitle": "Construction and maintenance painters",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Commercial painter, maintenance painter, facilities painter",
+      "keywords": "Substrate preparation, masking, primer, coating and finish"
+    },
+    "interviewBoundaryTitle": "What would I hand over?",
+    "interviewBoundaryQuestions": [
+      "Would I lay and check block courses myself, or mainly carry materials and support another mason?",
+      "Would I prepare and inspect the substrate and finish, or only apply coating to surfaces prepared by someone else?"
+    ],
+    "riasecBoundaryNote": "The three-letter labels show the top three dimensions in FermatMind’s interest vectors. The separate O*NET interest shorthand for each occupation is RC. Interest can help you choose activities to explore; it does not establish skill, physical capacity, qualification, or hiring suitability."
+  },
+  "topology": {
+    "title": "How a wall moves between the trades",
+    "summary": "A masonry contractor and a painting contractor can work on the same project. The project’s drawings, specifications, and assigned leads determine the actual scope and acceptance process.",
+    "ariaLabel": "A masonry wall and its finish move through separate checks and handoffs.",
+    "leftZoneTitle": "Masonry",
+    "leftSteps": [
+      {
+        "title": "Read and lay out",
+        "detail": "Identify the wall, dimensions, openings, and reference points."
+      },
+      {
+        "title": "Build the assembly",
+        "detail": "Place units and mortar, checking courses and alignment."
+      },
+      {
+        "title": "Record the handoff",
+        "detail": "Identify completed work and any unresolved wall condition."
+      }
+    ],
+    "centerZoneTitle": "Shared wall",
+    "upperBridge": {
+      "title": "Wall to finish",
+      "line1": "Masonry scope record",
+      "line2": "Surface condition"
+    },
+    "lowerBridge": {
+      "title": "Question to lead",
+      "line1": "Location and observation",
+      "line2": "Requested disposition"
+    },
+    "rightZoneTitle": "Painting",
+    "rightSteps": [
+      {
+        "title": "Review the substrate",
+        "detail": "Compare the surface and specified coating system."
+      },
+      {
+        "title": "Prepare and protect",
+        "detail": "Protect adjacent finishes and prepare within the assigned scope."
+      },
+      {
+        "title": "Finish and record",
+        "detail": "Apply the specified system and document the finish for review."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the finished wall",
+    "summary": "Both trades use plans and coordinate with other crews. The distinction is whether your main deliverable is a masonry assembly or a prepared and coated surface.",
+    "roleAColumn": "Brickmasons and blockmasons",
+    "roleBColumn": "Construction and maintenance painters",
+    "expandButtonLabel": "Show 3 more rows: tools, entry, and authorization",
+    "collapseButtonLabel": "Hide 3 rows: tools, entry, and authorization",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Primary deliverable",
+        "roleA": "Lay brick, structural tile, or concrete block in a wall or other assembly. The work includes the courses, mortar joints, corners, and openings shown in the assigned documents. A finished assembly must connect to the rest of the project, so dimensions and layout matter before the next trade arrives.",
+        "roleB": "Prepare and coat walls or other structural surfaces. A finish can involve cleaning, patching, masking, and applying a specified coating system. The visible result matters, but a good-looking coat does not by itself establish that a hidden substrate problem has been resolved.",
+        "defaultVisible": true
+      },
+      {
+        "id": "decisions",
+        "dimension": "Decisions during the work",
+        "roleA": "Read the layout, locate reference points, and check whether the courses and corners remain aligned. A mismatch between the drawing and the existing work needs a documented question rather than an improvised change to the wall design.",
+        "roleB": "Compare the actual substrate with the work order and coating instructions. Record damage, peeling coating, or an unexpected surface before deciding what preparation belongs to the painter’s assigned scope. A project lead resolves work outside that scope.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and settings",
+        "roleA": "Masonry contractors can build new walls or repair existing masonry on commercial, residential, or other construction projects. Work may move between projects, so ask how travel and gaps between assignments are handled.",
+        "roleB": "Painting contractors and facilities teams can work on new construction, renovations, or maintenance. A facilities position and a contractor moving among sites can have very different schedules and customer interactions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "Handoff and acceptance",
+        "roleA": "The mason’s work can leave a wall for another trade, but the crew lead and project documents determine what is complete and who accepts it. Record the location and unresolved condition when a block or joint needs review.",
+        "roleB": "The painter needs an identified substrate and finish specification, not merely a verbal instruction to cover a mark. A coating question and a masonry defect may require different reviewers. Record the observation without claiming to diagnose the cause.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Physical conditions and trade-offs",
+        "roleA": "Handling block and mortar, repeated bending, and working at height or outdoors can be demanding. Ask about lifting assistance, weather exposure, travel between sites, and the physical work expected of a new hire. Cutting brick and block can release respirable crystalline silica dust; ask about assigned work and the employer’s exposure program.",
+        "roleB": "Surface preparation and coating can involve repetitive reaching, ladders, and work around occupied spaces. Ask about protective equipment, ventilation, setup and cleanup time, and whether the job includes evenings or work away from home. Work that disturbs old paint can create lead dust when lead-based paint is present; ask about the building and the employer’s procedures.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "A mason uses units such as concrete masonry block, mortar, a trowel, and layout tools such as a level and plumb line. These tools support placing and checking courses; the job also requires reading the relevant drawings and specifications.",
+        "roleB": "A painter may use masking materials, scrapers, brushes, rollers, or spray equipment, depending on the assignment. Primer and finish coating are selected and applied under the project’s specification and the product instructions.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and learning",
+        "roleA": "A paid apprenticeship is one route into masonry; an employer may also provide supervised on-the-job learning. Ask who checks your layout and joints, how your hours are recorded, and when you will move beyond carrying materials to supervised masonry work.",
+        "roleB": "Painters can learn through on-the-job training or an apprenticeship. Ask whether training includes preparation, masking, product instructions, and finish inspection, rather than only repetitive application. Compare paid hours and the cost of travel, tools, and training.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authorization",
+        "dimension": "Business and individual boundaries",
+        "roleA": "California identifies C-29 as a masonry contractor classification. That classification concerns the contracting business and its scope; it should not be described as a personal license every employee must hold.",
+        "roleB": "California identifies C-33 as a painting and decorating contractor classification. Oregon’s Construction Contractors Board describes business licensing for construction work. Neither example turns the business license into an automatic individual employee credential.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A damaged block appears before painting",
+    "summary": "In this paper scenario, a painter reviewing a corridor wall notices a damaged block near a corner. The bid table establishes that the real project had separate masonry and painting packages; this scenario and the project roles below are an editorial simulation, not a record of what happened on that project.",
+    "triggerLabel": "What the crew records: ",
+    "triggerBody": "The location is a corridor corner. The visible block is damaged, the available wall record does not explain it, and the paint specification calls for a finish on the wall. The cause, repair scope, and authority to accept the wall remain unknown.",
+    "triggerCaveat": "For this exercise, assign the site lead responsibility for coordinating the question, the masonry lead responsibility for the masonry response, and the painting lead responsibility for the finish record. Those assignments are simulation conditions.",
+    "rows": [
+      {
+        "stage": "Record the observation",
+        "roleLabel": "Painter and painting lead",
+        "tone": "roleB",
+        "verifiedFacts": "The painter can identify the wall location and describe the visible damage.",
+        "openGaps": "The record does not establish the cause or whether a masonry repair is required.",
+        "actionAndApproval": "The painter records the location and routes the question to the painting lead and site lead. The painter does not declare the wall repaired or accept a change to the masonry scope."
+      },
+      {
+        "stage": "Review the masonry question",
+        "roleLabel": "Masonry lead and site lead",
+        "tone": "roleA",
+        "verifiedFacts": "The issue concerns a particular block and an incomplete wall record.",
+        "openGaps": "The project’s responsible reviewer must determine the disposition and any repair or design review.",
+        "actionAndApproval": "The masonry lead documents the proposed response. In this scenario the site lead obtains the project reviewer’s disposition and assigns any authorized work to the appropriate crew."
+      },
+      {
+        "stage": "Close the document handoff",
+        "roleLabel": "Site lead and painting lead",
+        "tone": "roleB",
+        "verifiedFacts": "The record can identify the location, reviewer, and disposition.",
+        "openGaps": "Any separate inspection, drying, preparation, or coating requirement remains governed by the actual project documents.",
+        "actionAndApproval": "The site lead distributes the recorded disposition. The painting lead confirms that the identified substrate and finish instructions are available before closing the paperwork question."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the paper question",
+    "recoveryAcceptanceCriteria": "The record identifies the wall location, the reported condition, the reviewer’s disposition, the authorized crew, and the person who received the response. Any required inspection or coating condition is recorded separately. The actual project’s authorized lead decides whether field work can proceed.",
+    "defenseLayerNote": "The bid table alone cannot establish an installed wall, an awarded subcontract, or an accepted finish. Treat the handoff above as a way to practice separating observations, decisions, and authority."
+  },
+  "payAndCerts": {
+    "title": "How U.S. pay and credentials work",
+    "summary": "National wage distributions help you compare the two employee occupations. They do not tell you what an apprentice or a contractor business will earn on a particular project.",
+    "salaryHeading": "National wages and the terms behind an offer",
+    "salaryBody": "The national median for brickmasons and blockmasons was $62,120, compared with $49,400 for construction and maintenance painters; the painter 90th percentile of $78,810 was above the mason median. The May 2025 BLS OEWS annual 10th, 25th, 50th, 75th, and 90th percentiles were $44,820 / $51,110 / $62,120 / $79,350 / $100,010 for SOC 47-2021 and $37,440 / $44,640 / $49,400 / $61,660 / $78,810 for SOC 47-2141. These are separate, national, same-period occupational estimates, so their medians can be compared; their $12,720 difference is not a prediction for two local offers. OEWS covers wage and salary employees and excludes overtime premiums and employer-paid benefits.\n\nAn employee offer may combine an hourly base rate, paid hours, overtime where owed, and benefits or employer contributions. A registered apprenticeship is paid work with progressive wage increases, but the sponsor sets its schedule and the individual must obtain a place. A contractor’s project bid is business revenue before labor, material, equipment, overhead, and other costs; it is not an individual worker’s wage. In an illustrative five-year calculation, 2,000 paid hours each year at $18, $20, $22, $24, and $26 per hour produces $36,000, $40,000, $44,000, $48,000, and $52,000 in gross base pay: $220,000 total before taxes, overtime, benefits, and costs. The same arithmetic works for either trade; these assumed rates and continuous hours are not a forecast or a program wage schedule.\n\nCompare offers in the same market and at a similar training stage. Multiply each guaranteed base rate by realistic paid hours, then list overtime, benefits, travel, tools, books, tuition or fees, and unpaid gaps separately. For five-year cash flow, subtract the worker’s training and travel costs and show borrowing separately; grants are not loans. Ask whether credited hours, demonstrated layout or substrate skills, or crew responsibility change the employer’s pay step. An offer that provides supervised access to the core trade can be more useful for learning than one limited indefinitely to carrying materials or repetitive coating.",
+    "certs": [
+      {
+        "name": "Registered apprenticeship and employer training",
+        "officialScope": "Registered apprenticeship combines paid work, progressive wages, mentorship, and related instruction. A sponsor defines the program and hiring process.",
+        "workplaceBoundary": "An apprenticeship is a training and employment pathway. A particular employer, collective agreement, project, or jurisdiction can set additional requirements.",
+        "verificationTips": "Request the wage steps, credited hours, classroom costs, supervision, and conditions for completion in writing.",
+        "officialLinks": [
+          {
+            "label": "U.S. Department of Labor: registered apprenticeship",
+            "href": "https://www.apprenticeship.gov/apprenticeship-job-finder"
+          },
+          {
+            "label": "O*NET: brickmasons and blockmasons",
+            "href": "https://www.onetonline.org/link/details/47-2021.00"
+          },
+          {
+            "label": "O*NET: construction and maintenance painters",
+            "href": "https://www.onetonline.org/link/summary/47-2141.00"
+          }
+        ]
+      },
+      {
+        "name": "California C-29 and C-33 contractor classifications",
+        "officialScope": "California’s Contractors State License Board lists C-29 for masonry contractors and C-33 for painting and decorating contractors.",
+        "workplaceBoundary": "These are contractor classifications. Check the business, qualifying individual, project scope, and any exemptions with CSLB; do not assume that each employee must hold the business classification.",
+        "verificationTips": "Look up the company’s license and classification before offering regulated work to customers.",
+        "officialLinks": [
+          {
+            "label": "California CSLB: C-29 masonry contractor",
+            "href": "https://www.cslb.ca.gov/about_us/library/licensing_classifications/Licensing_Classifications_Detail.aspx?Class=C29"
+          },
+          {
+            "label": "California CSLB: C-33 painting and decorating contractor",
+            "href": "https://www.cslb.ca.gov/about_us/library/licensing_classifications/Licensing_Classifications_Detail.aspx?Class=C33"
+          }
+        ]
+      },
+      {
+        "name": "Oregon construction contractor business license",
+        "officialScope": "Oregon’s Construction Contractors Board explains licensing for businesses performing construction work and the steps for the relevant endorsement.",
+        "workplaceBoundary": "A business license, an employee’s training, and project-specific permissions answer different questions. The state’s rules and any exemptions determine whether the business needs a license.",
+        "verificationTips": "Check the business and endorsement with the CCB, and ask the employer which training or site credentials the employee role requires.",
+        "officialLinks": [
+          {
+            "label": "Oregon CCB: construction contractor licensing",
+            "href": "https://www.oregon.gov/ccb/pages/ccb%20license.aspx"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four terms to get in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay components",
+        "question": "What is the guaranteed hourly rate, and which benefits, overtime, travel, or allowances are separate?"
+      },
+      {
+        "label": "Progression",
+        "question": "Which recorded hours, demonstrated skills, or assigned responsibilities change the next wage step?"
+      },
+      {
+        "label": "Substantive work",
+        "question": "When will I practice layout and joints, or substrate preparation and finish inspection, under supervision?"
+      },
+      {
+        "label": "Annual comparison",
+        "question": "How many hours and weeks are expected to be paid, and what will tools, training, travel, and gaps cost me?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day work sample",
+    "summary": "Choose either track. These are free, paper-only exercises based on the linked O*NET occupation pages and the public bid record. They do not teach you to perform field work or replace supervised training. Each week produces a different artifact that another reader can check.",
+    "tracks": [
+      {
+        "id": "masonry",
+        "title": "Masonry track",
+        "badge": "Build and align",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read https://www.onetonline.org/link/summary/47-2021.00 and create a masonry task map with four sourced activities, tools or materials and the outcome each supports. Check: distinguish layout from laying and mark the map as occupational description, not building instructions."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf#page=4 and compare nominal and specified dimensions for the modular brick example. Check: nominal width, height and length are 4, 2⅔ and 8 inches; specified dimensions are 3⅝, 2¼ and 7⅝ inches. This is a paper reference card, not a wall design."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read https://www.osha.gov/silica-crystalline/construction and write a paper hazard-awareness note identifying the source, silica-containing materials and two questions to ask an employer about assigned work. Check: distinguish a risk from an observation of a real site; do not perform field tasks."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Default.aspx and https://www.oregon.gov/ccb/pages/ccb%20license.aspx. Create a two-state contractor-versus-employee question sheet. Check: identify California C-29 and Oregon CCB while leaving individual status and exceptions to the actual facts."
+          }
+        ]
+      },
+      {
+        "id": "painting",
+        "title": "Painting track",
+        "badge": "Prepare and finish",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read https://www.onetonline.org/link/summary/47-2141.00 and create a painter task map with four sourced activities and their work outputs. Check: distinguish substrate preparation from coating and label the page as occupational description, not a field guide."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read https://www.sherwin-williams.com/en-us/color/color-tools/paint-calculator and create a paper comparison of the two stated approximate gallon-coverage endpoints. Check: 400 minus 350 is 50 square feet per gallon; document that surface texture and coverage affect the result, which is not an order."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read https://www.epa.gov/lead/lead-renovation-repair-and-painting-program and create a paper decision-question sheet about older buildings and potential lead-based paint. Check: distinguish a documented potential risk from proof that a particular surface contains lead; do not disturb paint or perform site work."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Default.aspx and https://www.oregon.gov/ccb/pages/ccb%20license.aspx. Create a two-state contractor-versus-employee question sheet. Check: identify California C-33 and Oregon CCB without claiming every employee needs a business license."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and working conditions separately",
+    "summary": "Use the first list to choose a skill to investigate. Use the second to decide which work conditions fit your life. The lists do not produce a combined score.",
+    "skillsHeading": "Skills I want to build",
+    "skillsOptions": [
+      {
+        "id": "layout",
+        "track": "roleA",
+        "label": "Read masonry layout",
+        "summary": "Connect reference points, wall dimensions, and openings to a course plan.",
+        "interviewQuestions": [
+          "Who checks a new mason’s layout, and when do trainees work on corners and courses?"
+        ]
+      },
+      {
+        "id": "joints",
+        "track": "roleA",
+        "label": "Observe joints and alignment",
+        "summary": "Describe what a level, plumb line, and joint record help the crew check.",
+        "interviewQuestions": [
+          "What does a useful masonry handoff record look like on your projects?"
+        ]
+      },
+      {
+        "id": "substrate",
+        "track": "roleB",
+        "label": "Assess a substrate",
+        "summary": "Separate a visible surface observation from a diagnosis or repair decision.",
+        "interviewQuestions": [
+          "How does a new painter learn which preparation belongs to the painting scope?"
+        ]
+      },
+      {
+        "id": "finish",
+        "track": "roleB",
+        "label": "Document a finish",
+        "summary": "Connect the surface, preparation record, product instructions, and finish observation.",
+        "interviewQuestions": [
+          "Who reviews a coating question or an unexpected surface condition?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions I can work with",
+    "conditionsOptions": [
+      {
+        "id": "lifting",
+        "track": "roleA",
+        "label": "Heavy material handling",
+        "summary": "Ask about moving block, assistance, repeated bending, and the physical demands of a full shift.",
+        "interviewQuestions": [
+          "What lifting and material-handling tasks would a new hire perform?"
+        ]
+      },
+      {
+        "id": "weather",
+        "track": "roleA",
+        "label": "Weather and site travel",
+        "summary": "Check how the employer schedules outdoor work and travel between jobs.",
+        "interviewQuestions": [
+          "How are weather interruptions and travel time handled in the written offer?"
+        ]
+      },
+      {
+        "id": "reaching",
+        "track": "roleB",
+        "label": "Reaching and repetitive preparation",
+        "summary": "Ask about ladders, overhead work, preparation, and protective equipment.",
+        "interviewQuestions": [
+          "What does a full preparation shift involve, and what equipment is supplied?"
+        ]
+      },
+      {
+        "id": "occupied",
+        "track": "roleB",
+        "label": "Occupied spaces and scheduling",
+        "summary": "Check whether the role includes moving between rooms, protecting adjacent work, or out-of-hours access.",
+        "interviewQuestions": [
+          "How are occupied areas, setup time, and evening work scheduled and paid?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring a job posting and ask about one deliverable, the person who checks it, and one condition that matters to you."
+    ],
+    "crossTrackNote": "A preference for practical work does not decide whether heavy materials, repetitive reaching, travel, or a particular schedule will suit you.",
+    "offlinePrintHint": "Save or print the questions and compare two real openings side by side."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute wall handoff",
+    "summary": "Choose one track and work on paper. The public bid table records contractor bids received for the same college renovation. The wall conditions and assigned reviewers below are a paper simulation; no field work, equipment, or online operation is needed.",
+    "publicLinksHeading": "Public project and occupation records: ",
+    "publicLinks": [
+      {
+        "label": "College bid tabulation, pages 87, 90, and 98",
+        "href": "https://www.tsc.fl.edu/media/divisions/board-of-trustees-documents/2022/march/District-Board-of-Trustees-Packet-Document.pdf#page=87",
+        "note": "The overview identifies both packages; the two tables record received bids."
+      },
+      {
+        "label": "Brick Industry Association Technical Note 10",
+        "href": "https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf#page=4",
+        "note": "Table 1 identifies modular brick nominal coursing."
+      },
+      {
+        "label": "Sherwin-Williams: paint calculator",
+        "href": "https://www.sherwin-williams.com/en-us/color/color-tools/paint-calculator",
+        "note": "General per-gallon coverage varies with surface and other factors."
+      }
+    ],
+    "factSummaryHeading": "Offline facts and simulated conditions: ",
+    "factSummary": "The February 17, 2022 college renovation tabulation records CL Richards at $19,500 and Berigan at $26,000 for painting and finishing; bids do not prove award, completed cost or wages. Separate simulation: one wall record shows a gross 70 × 10 ft wall; its lower six modular courses have three courses per eight nominal inches. A maker describes roughly 350–400 ft² per gallon. Use 350 for one hypothetical coat. These wall conditions are not project facts.",
+    "taskA": {
+      "title": "Track A: masonry note",
+      "instruction": "Calculate the bid difference. For the simulated wall record, calculate six courses’ nominal height and pass that result plus a missing wall input to the painting lead."
+    },
+    "taskB": {
+      "title": "Track B: painting note",
+      "instruction": "Calculate the bid difference. Receive the same wall record; compute its gross area and theoretical one-coat gallons at 350 ft²/gallon, and ask about a missing surface input."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Count both shared checks and the two checks for your chosen track.",
+    "rubricItems": [
+      "Common: Retain the 2022 date, the two painting-package bidders and $6,500 difference in received bids; do not claim wages, awards or completed costs.",
+      "Common: Use the same simulated wall record and a proposed recipient; actual project authority remains unknown.",
+      "Track A: Calculate six nominal courses as 16 inches and pass the wall record to the painting lead.",
+      "Track A: Identify one missing wall input in the handoff.",
+      "Track B: Receive the record and calculate 70 × 10 = 700 ft² and 700 ÷ 350 = 2 theoretical gallons for one coat, not an order.",
+      "Track B: Ask about one missing surface input and leave approval to the actual project."
+    ],
+    "sampleAnswerALabel": "Sample masonry note: ",
+    "sampleAnswerA": "On February 17, 2022, CL Richards bid $19,500 and Berigan $26,000, a $6,500 difference in painting bids, not wages, awards or completed costs. On the separate simulated wall record, six courses are 16 nominal inches. To the proposed painting lead: the wall length is stated but opening dimensions are unknown; please review the record. Actual project authority is unknown.",
+    "sampleAnswerBLabel": "Sample painting note: ",
+    "sampleAnswerB": "On February 17, 2022, CL Richards bid $19,500 and Berigan $26,000, a $6,500 difference in painting bids, not wages, awards or completed costs. Receiving that separate simulated wall record, I calculate 70 × 10 = 700 ft² gross and 700 ÷ 350 = 2 theoretical gallons for one coat, not an order. To a proposed reviewer: what is the surface texture? Actual authority is unknown.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": true
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Pick the tool that addresses your current question. You do not need to complete both assessments.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore six interest dimensions and a three-letter interest code.",
+        "purposeHint": "Use this when you are still deciding which activities to explore.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style, and working conditions.",
+        "purposeHint": "Use this when your decision depends on how and where you want to work.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of career profiles side by side.",
+        "purposeHint": "Use this when a related trade is also on your shortlist.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your questions",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Prepare for an interview",
+        "description": "Record your questions about training, pay, supervision, and work conditions.",
+        "purposeHint": "Use this when you have an employer or training program to investigate.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Brickmasons and Blockmasons",
+        "href": "/en/career/jobs/brickmasons-and-blockmasons"
+      },
+      {
+        "label": "Painters, Construction and Maintenance",
+        "href": "/en/career/jobs/painters-construction-and-maintenance"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "Which trade pays more, and how should I compare offers?",
+      "answer": "Nationally, the 2025 OEWS median was higher for brickmasons and blockmasons, but both wage distributions overlap. An employee’s offer can include an hourly base, paid hours, overtime where owed, and benefits; a contractor’s bid is business revenue before costs. Compare two offers in the same market and at a similar training stage using guaranteed cash, expected paid weeks, benefits, and training and travel costs. Ask whether the pay step recognizes layout, substrate assessment, completed apprenticeship hours, or crew responsibility. Also check whether a new hire can learn the core trade under supervision instead of remaining indefinitely in material carrying or repetitive application."
+    },
+    {
+      "id": "training",
+      "question": "Can I enter either trade without a four-year degree?",
+      "answer": "Yes. Both trades have pathways involving supervised work, and registered apprenticeship is a paid route where a place is available. A painter can also learn through on-the-job training. Compare the actual start date, paid hours, wage progression, instruction, tools, and travel costs rather than assuming either path is free or immediately available. Ask who records training hours and what work you will perform."
+    },
+    {
+      "id": "license",
+      "question": "Do I need a contractor license to work as an employee?",
+      "answer": "A contractor business license and an employee’s qualifications are separate questions. California lists C-29 for masonry contractors and C-33 for painting and decorating contractors; Oregon’s CCB regulates construction contractor licensing under its own rules. These business classifications do not by themselves mean every employee must hold a contractor license. Check the jurisdiction, business scope, exemptions, and the employer’s actual training requirements."
+    },
+    {
+      "id": "switch",
+      "question": "Can a mason move into painting, or a painter into masonry?",
+      "answer": "Yes, but each move requires learning the receiving trade’s core work. A mason can carry forward drawing and handoff habits while learning substrate preparation, masking, and coating instructions. A painter can bring surface inspection and documentation habits while learning masonry layout, units, mortar, courses, and joints under supervision. Ask the new employer how prior experience is credited."
+    },
+    {
+      "id": "handoff",
+      "question": "Who decides what to do with a damaged wall before painting?",
+      "answer": "The project’s assigned lead and responsible reviewer decide the disposition; a painter’s observation alone does not establish the cause or repair. Record the location and visible condition, identify the applicable wall and finish documents, and route the question to the site lead. The masonry and painting leads can then address their respective scopes under the project’s actual instructions."
+    },
+    {
+      "id": "conditions",
+      "question": "Which job is physically easier?",
+      "answer": "Neither occupation has one universally easier physical profile. Masonry can involve handling heavy materials, bending, and outdoor work; painting can involve repetitive reaching, surface preparation, and ladders. The actual site, equipment, assistance, and schedule matter. Ask an employer to describe a full shift and the protective equipment or lifting assistance provided. Cutting brick and block can expose workers to respirable silica; disturbing older paint can release lead dust if lead-based paint is present. Ask what the employer knows about materials and its protection program."
+    },
+    {
+      "id": "automation-2026",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A spreadsheet can organize bid figures, locations, or a surface checklist, and software can help draft a record from supplied information. A person still has to verify the source, distinguish a contractor bid from wages, inspect or document actual conditions within the assigned role, and route unresolved masonry or coating questions to the authorized lead. A generated note does not approve a repair, select a coating, or replace a site decision."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-wages",
+      "title": "U.S. occupation tasks and wage distributions",
+      "links": [
+        {
+          "label": "O*NET: brickmasons and blockmasons",
+          "href": "https://www.onetonline.org/link/details/47-2021.00",
+          "note": "Occupation definition, tasks, working conditions, and apprenticeship examples."
+        },
+        {
+          "label": "O*NET: painters, construction and maintenance",
+          "href": "https://www.onetonline.org/link/summary/47-2141.00",
+          "note": "Occupation definition and tasks."
+        },
+        {
+          "label": "O*NET national wages: brickmasons and blockmasons",
+          "href": "https://www.onetonline.org/link/localwages/47-2021.00",
+          "note": "BLS 2025 national annual wage percentiles."
+        },
+        {
+          "label": "O*NET national wages: construction and maintenance painters",
+          "href": "https://www.onetonline.org/link/localwages/47-2141.00",
+          "note": "BLS 2025 national annual wage percentiles."
+        },
+        {
+          "label": "BLS OEWS survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Employee coverage and wage concepts."
+        }
+      ]
+    },
+    {
+      "id": "training-and-licensing",
+      "title": "Training and state contractor licensing",
+      "links": [
+        {
+          "label": "U.S. Department of Labor: registered apprenticeship",
+          "href": "https://www.apprenticeship.gov/"
+        },
+        {
+          "label": "California CSLB: C-29 masonry contractor",
+          "href": "https://www.cslb.ca.gov/about_us/library/licensing_classifications/Licensing_Classifications_Detail.aspx?Class=C29"
+        },
+        {
+          "label": "California CSLB: C-33 painting and decorating contractor",
+          "href": "https://www.cslb.ca.gov/about_us/library/licensing_classifications/Licensing_Classifications_Detail.aspx?Class=C33"
+        },
+        {
+          "label": "Oregon CCB: construction contractor licensing",
+          "href": "https://www.oregon.gov/ccb/pages/ccb%20license.aspx"
+        }
+      ]
+    },
+    {
+      "id": "project-record",
+      "title": "Public project record",
+      "links": [
+        {
+          "label": "Tallahassee college board packet: Ghazvini Center bid tabulation",
+          "href": "https://www.tsc.fl.edu/media/divisions/board-of-trustees-documents/2022/march/District-Board-of-Trustees-Packet-Document.pdf#page=87",
+          "note": "PDF page 87 lists the packages; page 90 records masonry bids; page 98 records painting and finishing bids. The tables record bids received and are not a pricing evaluation."
+        }
+      ]
+    },
+    {
+      "id": "paper-portfolio-inputs",
+      "title": "Paper portfolio references",
+      "links": [
+        {
+          "label": "Brick Industry Association technical note",
+          "href": "https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf#page=4",
+          "note": "Table 1: nominal and specified modular brick dimensions."
+        },
+        {
+          "label": "Sherwin-Williams paint calculator",
+          "href": "https://www.sherwin-williams.com/en-us/color/color-tools/paint-calculator",
+          "note": "Approximate coverage per gallon and its limits."
+        },
+        {
+          "label": "EPA lead renovation program",
+          "href": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+          "note": "Potential lead risk and renovation program scope."
+        },
+        {
+          "label": "OSHA construction silica",
+          "href": "https://www.osha.gov/silica-crystalline/construction",
+          "note": "Construction silica exposure and relevant materials."
+        }
+      ]
+    }
+  ]
+}

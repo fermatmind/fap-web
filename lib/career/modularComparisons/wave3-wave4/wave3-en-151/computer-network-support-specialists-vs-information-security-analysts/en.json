@@ -1,0 +1,619 @@
+{
+  "pairId": "computer-network-support-specialists-vs-information-security-analysts",
+  "locale": "en",
+  "title": "Computer Network Support Specialists vs. Information Security Analysts: Who Closes the Outage and Who Owns the Risk?",
+  "description": "Compare network service restoration with security evidence review, using U.S. occupation wages and a paper-only decision exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "The appointment portal opens again, but the security team has a separate note to review. Can the first ticket close while the second stays open? A computer network support specialist prepares the service desk record and verifies the agreed scope of access recovery. An information security analyst evaluates defensive evidence and recommends a disposition to the person who owns the risk. If you are choosing between the two, look at what you want to defend in writing: the restoration claim or the judgment about evidence. Some positions combine the work, and separate approvals can still apply to each decision.",
+    "roleA": {
+      "badgeTitle": "Computer Network Support Specialists",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Network Support Specialist, Network Technician",
+      "keywords": "Network operations, service desk, incident handoff"
+    },
+    "roleB": {
+      "badgeTitle": "Information Security Analysts",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Information Security Analyst, IT Security Analyst",
+      "keywords": "Security monitoring, risk assessment, evidence review"
+    },
+    "interviewBoundaryTitle": "Ask who owns the deliverable",
+    "interviewBoundaryQuestions": [
+      "Support: If access is restored for the tested group, who can accept scoped closure when another incident record is still open?",
+      "Security: Who decides that an evidence review is complete, and who can disposition a risk the analyst cannot resolve?"
+    ],
+    "riasecBoundaryNote": "These Holland codes describe the top three interest dimensions in the career profiles. Use them to choose activities to explore. Qualifications, authorization and hiring depend on other evidence."
+  },
+  "topology": {
+    "title": "Two decisions after a busy morning",
+    "summary": "The support side records whether people can use a service at a given time. The security side decides what can be inferred from its permitted evidence. A good handoff leaves an independent trail for both decisions.",
+    "ariaLabel": "Three steps for Computer Network Support Specialists, two handoff arrows, and three steps for Information Security Analysts",
+    "leftZoneTitle": "Computer Network Support Specialists",
+    "leftSteps": [
+      {
+        "title": "Define the population",
+        "detail": "Document the people, sites or service group included in the availability record."
+      },
+      {
+        "title": "Verify service status",
+        "detail": "Report confirmed availability and mark any users or periods that were outside the observed scope."
+      },
+      {
+        "title": "Preserve the handoff",
+        "detail": "Carry the timestamp and record owner into the next support update or separate review."
+      }
+    ],
+    "centerZoneTitle": "Approved service summary",
+    "upperBridge": {
+      "title": "Availability evidence",
+      "line1": "Tested groups and time",
+      "line2": "Open scope and owner"
+    },
+    "lowerBridge": {
+      "title": "Risk review status",
+      "line1": "Authorized summary only",
+      "line2": "Separate review stays open"
+    },
+    "rightZoneTitle": "Information Security Analysts",
+    "rightSteps": [
+      {
+        "title": "Define the review question",
+        "detail": "Name the concern and the limited data set that the incident owner approved for review."
+      },
+      {
+        "title": "Assess evidence quality",
+        "detail": "Separate observed facts, missing context and a recommendation for the person responsible."
+      },
+      {
+        "title": "Record the decision",
+        "detail": "Track risk acceptance or escalation by the designated owner and record the decision evidence."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the two kinds of service evidence",
+    "summary": "Availability work focuses on who can use a service and what remains out of scope. Security work focuses on what evidence supports a protective response and who should make that decision.",
+    "roleAColumn": "Computer Network Support Specialists",
+    "roleBColumn": "Information Security Analysts",
+    "expandButtonLabel": "Show 2 more: Education and entry, Growth and mobility",
+    "collapseButtonLabel": "Hide 2: Education and entry, Growth and mobility",
+    "rows": [
+      {
+        "id": "work-1",
+        "dimension": "Core deliverable",
+        "roleA": "The support ticket explains what was reachable, which users were affected, and which supported work remains open. A handoff also records which role can confirm restoration and what the desk should tell users. Keep the eligibility to close a specific issue separate from broader claims about the service environment.",
+        "roleB": "A security analyst creates a review note that explains the evidence, which question it can answer and what information is still missing. In a governance role, the artifact may be a risk record or follow-up on a control assessment. A security operations role may instead center on defensive event triage and documented escalation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-2",
+        "dimension": "Employers and work cycles",
+        "roleA": "School systems, government and service providers are among the organizational settings BLS reports for network support. A morning campus queue differs from commercial outage coverage. A support assignment can involve an internal service, a customer facility or vendor coordination, so read which group owns escalation from beginning to end.",
+        "roleB": "Banks, service providers and company security teams have different review objects. A defensive monitoring role can hand off unresolved evidence across shifts. A governance or audit assignment can follow a review calendar with deadlines for risk and remediation. Ask the employer to name the mix and show which decisions belong to each team.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-3",
+        "dimension": "Tools and materials",
+        "roleA": "The service desk, approved availability report and shift handoff table are the practical starting points. Azure Monitor Workbooks can give a team a common picture of observed availability through configured reports. The operator’s note should carry what that report covers and who is still waiting for a distinct confirmation.",
+        "roleB": "Use a risk register, an authorized evidence inventory and a high-level NIST CSF 2.0 mapping. Detect describes discovery and analysis of potential events. Respond describes action on a detected incident. A reporting view can group authorized observations, while an assessment has to explain evidence quality and preserve uncertainty.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-4",
+        "dimension": "Work environment and costs",
+        "roleA": "Support work puts you close to people asking for updates. Onsite, travel and night schedules exist, and a queue can make it difficult to finish a planned task. Ask who staffs the desk during a broad interruption, how the next shift receives open issues and whether the job includes equipment-room visits.",
+        "roleB": "Some BLS information security work includes on-call time. On an evidence review, the hard part can be carrying an unresolved concern forward and helping a decision owner understand incomplete evidence under time pressure. A governance job can involve slow follow-up with other departments. Check whether urgent review coverage is staffed or depends on one person.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-5",
+        "dimension": "Authority and handoff",
+        "roleA": "The support specialist drafts a scoped statement and routes an independent concern with the minimum authorized information. The service owner approves the status decision and assigns follow-through. An availability statement is useful only within its stated period and service group, and should leave other owner decisions visible in the record.",
+        "roleB": "The analyst interprets evidence and recommends escalation, continuation or disposition. An incident lead or designated risk owner makes the decision under policy. The authorized custodian handles evidence under that approval. A jointly reviewed dashboard or a temporary team assignment does not itself create evidence access, sign-off or implementation authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-6",
+        "dimension": "Education and entry",
+        "roleA": "An associate degree is the BLS typical reference for network support. A supervised role can teach scope, ownership and reporting alongside infrastructure concepts. A credential and a concise mock handoff can show readiness for a particular queue. Check whether new staff can work on recovery evidence or mainly route calls to another team.",
+        "roleB": "BLS identifies a bachelor’s degree and related experience as typical for information security analysts. Internal IT, audit or governance work can help demonstrate familiarity with documentation and controls. Choose a path based on the target work, then build a safe evidence brief showing the facts, limits and decision owner for a mock concern.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-7",
+        "dimension": "Growth and mobility",
+        "roleA": "Network support experience can transfer into service ownership, infrastructure work or defensive security analysis. The move to security requires learning what counts as evidence, which roles may see it and how to escalate an unresolved question without amplifying it. Documenting who knew what and when is a strong transferable skill.",
+        "roleB": "In security, additional responsibility might mean evaluating more ambiguous cases, building a control assessment or owning communication on a business risk. The promotion path can remain technical or move toward governance. Look for recurring changes in the quality and scope of a person’s reviewed decisions, rather than comparing badges alone.",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "A broad public IT title can include several specialties. ",
+      "linkLabel": "New York IT Specialist 1 and 2 classification",
+      "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=0815200FMinimum",
+      "suffix": " shows an example. Inspect the assigned function and grade before matching the title to either occupation."
+    }
+  },
+  "incident": {
+    "title": "The appointment portal is reachable while a review stays open",
+    "summary": "In a simulated clinic office, the service owner wants a short status to send to desk staff. A separate security review concerns whether a previously recorded advisory applies to the office’s approved systems. Each team keeps its own record.",
+    "triggerLabel": "Trigger: ",
+    "triggerBody": "A desk team has confirmed the portal opens for a predefined group. An independent advisory entry has incomplete scope information.",
+    "triggerCaveat": "The case is about documentation and delegation. The record includes no private details or technical procedure.",
+    "rows": [
+      {
+        "stage": "Document availability",
+        "roleLabel": "Computer Network Support Specialists",
+        "tone": "roleA",
+        "verifiedFacts": "The agreed group confirmed portal access after the outage.",
+        "openGaps": "Whether access outside that group is affected, and whether the separately routed advisory applies.",
+        "actionAndApproval": "The service owner approves scoped service closure. The assigned support operator records the decision and hands the authorized summary to the receiving role."
+      },
+      {
+        "stage": "Review the advisory",
+        "roleLabel": "Information Security Analysts",
+        "tone": "roleB",
+        "verifiedFacts": "The advisory has an owner and observation time; its relationship to the service remains unconfirmed.",
+        "openGaps": "Whether the owner can establish scope from the permitted records and whether the concern needs escalation.",
+        "actionAndApproval": "The analyst records uncertainty and nominates the evidence owner. The incident lead authorizes disposition and the evidence custodian records it."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Require evidence for each decision",
+    "recoveryAcceptanceCriteria": "A service status update carries the observed time, population and remaining service questions. A security disposition carries the advisory scope, the evidence reviewed, unresolved gaps and the approving owner. One decision may be accepted while the other remains open.",
+    "defenseLayerNote": "The CSF distinguishes protection, detection, response and recovery outcomes. Use those ideas to ask better questions. The workplace must still state who approves and who executes decisions in its own records."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay, job grades and credentials",
+    "summary": "Compare U.S. employee wage distributions and then build a cash and work-schedule comparison for the specific job level you can enter.",
+    "salaryHeading": "How the wages compare",
+    "salaryBody": "Support’s 90th percentile sits below the security analyst median, even though the security analyst distribution’s lower quartile overlaps the upper part of support’s distribution. May 2025 U.S. Bureau of Labor Statistics OEWS annual percentiles (10th, 25th, 50th, 75th, 90th) are $47,120, $58,240, $76,220, $98,750, $127,780 for Computer Network Support Specialists (15-1231) and $75,090, $97,810, $129,180, $163,500, $199,850 for Information Security Analysts (15-1212). All figures are USD per year. OEWS covers employee straight-time gross wages, including certain incentives, and excludes overtime pay, shift premiums, nonproduction bonuses, employer benefits and self-employment. These distinct SOC estimates share market, period and units. Subtracting like percentiles describes the two employee distributions, with no adjustment for level, city or individual offer. Statewide medians for the same rows are $79,190 and $138,570 in California, and $77,540 and $134,660 in New York. Each is a state example; city, grade and schedule can change a real comparison.\n\nNetwork support offers can contain hourly base pay, standby, call-back or other differential rules written by the employer. Security analyst offers can specify a salaried role, annual incentives or consulting pay, and may separately describe incident coverage. Security governance and security operations have different deliverables even when the job titles match. If the employee is covered and nonexempt, federal overtime normally applies after 40 hours worked in a workweek at 1.5 times the regular rate or more. Use any applicable state and written employer terms when comparing specific offers.\n\nMap the first five years before making a decision. In an associate-degree and support route, track whether the education schedule allows paid supervised work and when hours or grade can change. For a bachelor’s and related-experience route, enter net price after grants, financing costs, the first paid role and the realistic point of eligibility for a security position. Compare cumulative disposable cash and remaining debt in year five. For live offers in the same city, line up scheduled hours, written coverage, benefits, bonus terms and the decision scope expected at the proposed grade.",
+    "certs": [
+      {
+        "name": "Cisco CCNA",
+        "officialScope": "Cisco’s certification covers networking fundamentals and related concepts.",
+        "workplaceBoundary": "A hiring signal for networking knowledge. An employer assigns access, supervision and change authority separately.",
+        "verificationTips": "Match the exam topics to the named assignment and ask which next role or pay grade recognizes the credential.",
+        "officialLinks": [
+          {
+            "label": "Cisco CCNA certification",
+            "href": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html",
+            "note": "Credential exam scope and official certification information."
+          }
+        ]
+      },
+      {
+        "name": "ISACA Certified Information Systems Auditor",
+        "officialScope": "ISACA separates sitting for the CISA exam from qualifying experience and certification requirements.",
+        "workplaceBoundary": "CISA is relevant to assurance and audit work where the employer uses it. It does not assign review or risk-acceptance authority.",
+        "verificationTips": "Compare the published experience rules with your history and determine whether the opening emphasizes security monitoring, assurance or governance.",
+        "officialLinks": [
+          {
+            "label": "ISACA CISA certification",
+            "href": "https://www.isaca.org/credentialing/cisa/get-cisa-certified",
+            "note": "Exam and professional experience are separate award requirements."
+          }
+        ]
+      },
+      {
+        "name": "Civil-service classification",
+        "officialScope": "California and New York designate grades and publish minimum qualifications for specific IT classifications.",
+        "workplaceBoundary": "A class or qualifying exam can determine eligibility for those public positions. The assignment and delegated authority come from the hiring organization.",
+        "verificationTips": "Read both minimum qualifications and the posting’s duty statement. The same broad IT title may be attached to different specialties.",
+        "officialLinks": [
+          {
+            "label": "CalCareers Information Technology Specialist I exam bulletin",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=5621",
+            "note": "California classification 1402. Scope and alternative minimum qualifications."
+          },
+          {
+            "label": "New York IT Specialist 1 and 2 classification",
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=0815200FMinimum",
+            "note": "Class scope and open-competitive education or experience alternatives."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Details to verify in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Coverage",
+        "question": "Which periods are regular, and which are rotation, callback or scheduled change time?"
+      },
+      {
+        "label": "Level",
+        "question": "Which deliverable, responsibility or worked example demonstrates the level used in the offer?"
+      },
+      {
+        "label": "Nonbase terms",
+        "question": "How do overtime classification, bonus timing, benefits and training support appear in writing?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Which kind of uncertainty do you want to carry?",
+    "summary": "Skill evidence and working conditions deserve separate checks. Keep the notes you can explain in an interview.",
+    "skillsHeading": "Skills you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "label": "Write a scoped status",
+        "summary": "State what the availability record observed and which groups still lack evidence.",
+        "interviewQuestions": [
+          "What counts as a usable availability status on this team?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "skill-1",
+        "label": "Record an unresolved concern",
+        "summary": "Write a one-page evidence summary that separates observation and interpretation.",
+        "interviewQuestions": [
+          "Who decides if the evidence is complete enough to dispose of a concern?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "skill-2",
+        "label": "Keep two owners visible",
+        "summary": "Show separate owners and time limits on a single handoff.",
+        "interviewQuestions": [
+          "How do the two teams mark an accepted handoff?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can accept",
+    "conditionsOptions": [
+      {
+        "id": "condition-0",
+        "label": "Calls during an interruption",
+        "summary": "A running queue can make it hard to finish planned work.",
+        "interviewQuestions": [
+          "What is the coverage roster when the primary operator is handling another incident?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "condition-1",
+        "label": "Delayed conclusions",
+        "summary": "A review can remain open after everyone wants it closed.",
+        "interviewQuestions": [
+          "How does the team communicate when evidence is incomplete?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "condition-2",
+        "label": "Sensitive coordination",
+        "summary": "Some records have sharing limits and different audiences.",
+        "interviewQuestions": [
+          "Who drafts the authorized summary and who can review it?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Support: If access is restored for the tested group, who can accept scoped closure when another incident record is still open?",
+      "Security: Who decides that an evidence review is complete, and who can disposition a risk the analyst cannot resolve?"
+    ],
+    "crossTrackNote": "If the desk update was your preferred piece, look for service support with defined scope and escalation. If assessing the evidence gap was the appealing part, look for defensive security teams that let new analysts prepare reviewed evidence summaries.",
+    "offlinePrintHint": "Print the work conditions and take one concrete question into an informational interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Keep a service report and an advisory review separate",
+    "summary": "Choose one track and spend five minutes writing a short handoff. The complete simulated record is below. You can use paper or a local text document. The original is for reference.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "NIST Cybersecurity Framework 2.0",
+        "href": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+        "note": "February 2024, Section 2 and Appendix A: functions and outcomes."
+      },
+      {
+        "label": "Microsoft Azure Monitor Workbooks overview",
+        "href": "https://learn.microsoft.com/en-us/azure/azure-monitor/visualize/workbooks-overview",
+        "note": "Workbooks combine permitted data sources into visual reports."
+      }
+    ],
+    "factSummaryHeading": "Case facts: ",
+    "factSummary": "These simulated paper records are timestamped 9:40 a.m. Central on Friday. Seven clinic desks were in the post-recovery service check. Five confirmed portal access between 9:30 and 9:40, and two have no observation. A separate security advisory has one recorded review item whose relevance to the clinic is unverified. The available records do not link the advisory to the interruption.\n\nThe service owner can authorize the incident status and the duty operator records it. The incident lead can authorize the advisory disposition and the designated evidence custodian records it. The analyst has permission to read this summary only. CSF 2.0 treats Detect, Respond and Recover as distinct functions.",
+    "taskA": {
+      "title": "Track A · Desk status",
+      "instruction": "Write the service status for the observation window. Report confirmed coverage and the missing checks. State how the advisory decision stays separate, and say who approves and who records a status change."
+    },
+    "taskB": {
+      "title": "Track B · Review disposition",
+      "instruction": "Write a security review recommendation using only these records. State the service denominator and time, what makes the relationship uncertain, a next evidence question and the roles that approve and record the advisory disposition."
+    },
+    "rubricTitle": "Check your handoff",
+    "rubricPassRule": "Pass all common items and all items for your chosen track. Leave the other track unchecked.",
+    "rubricItems": [
+      "Common: State Friday 9:40 a.m. Central and five of seven confirmed, with two lacking results.",
+      "Common: Keep advisory relevance and a connection to the outage unconfirmed.",
+      "Track A: Provide a bounded availability status and refer the independent advisory without closing it.",
+      "Track A: Assign authorization and recording to the service owner and operator respectively.",
+      "Track B: Keep the review open and ask an evidence question the owner can route.",
+      "Track B: Assign disposition and recording to the incident lead and evidence custodian."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "As of 9:40 a.m. Central Friday, five of seven desks confirmed access in the 9:30–9:40 window. The other two have no result, so state only the observed coverage and retain their follow-up. There is one separate advisory item. Its relevance to the clinic and any relationship to the service interruption remain unknown. Give the authorized summary to the advisory owner. The service owner may authorize this scoped ticket status, and the duty operator records it.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "At 9:40 a.m. Central Friday, five of seven desks confirmed access and two had no observation. The one advisory item remains open because nothing in the summary establishes its relevance or ties it to the interruption. Ask whether the designated evidence owner has an approved scope record for the advisory’s affected service group. Share the question with the incident lead, who can authorize a disposition when warranted. The evidence custodian records the decision under that authorization."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "If you are unsure about incident coverage and evidence-review pace, use the work style test. If you already know the kind of work you want, record an interview question instead.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Name the kinds of work you want to investigate across more than one job family.",
+        "purposeHint": "Start here when the work activities themselves are still unclear.",
+        "ctaLabel": "Explore work interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Explore which work activities, work style and work conditions deserve a closer look.",
+        "purposeHint": "Use this when the two jobs are clear and the day-to-day conditions are your open question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Career comparison tool",
+        "description": "Place another pair side by side after narrowing the kind of work you want.",
+        "purposeHint": "Use it when one role stays on your list and you have a different second choice.",
+        "ctaLabel": "Compare another pair",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next action",
+        "meta": "Worksheet",
+        "tone": "roleB",
+        "title": "Career interest worksheet",
+        "description": "Capture one example of work you enjoyed and one question to ask in an interview.",
+        "purposeHint": "Use it when you want a written action for the next conversation.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Computer Network Support Specialists",
+        "href": "/en/career/jobs/computer-network-support-specialists"
+      },
+      {
+        "label": "Information Security Analysts",
+        "href": "/en/career/jobs/information-security-analysts"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "q1",
+      "question": "How do I compare a network support package with a security analyst offer?",
+      "answer": "Separate base cash from employer-defined standby, callback, bonus and equity. In support, see whether the grade covers complex service ownership versus forwarding every outage. In security, check whether pay progression recognizes evidence analysis, control assessment or incident communication. A role spent copying dashboard figures without reviewing sources gives little opportunity to build those skills. Put comparable city and level offers on one sheet and record guaranteed cash, normal and overnight hours, paid coverage, bonus terms, benefits and costs."
+    },
+    {
+      "id": "q2",
+      "question": "What can security and support dashboards automate in 2026?",
+      "answer": "Azure Monitor Workbooks can combine authorized data in visual reports, which helps a service desk see coverage and a security analyst notice missing evidence fields. A human still needs to verify the report’s window, represented groups and allowed use. Visualization cannot determine whether two events are related, decide if evidence access is authorized or accept business risk. When a chart looks complete, inspect the records behind it before using it to close either issue."
+    },
+    {
+      "id": "q3",
+      "question": "Does network support count as preparation for information security analysis?",
+      "answer": "It can if your work gives you supervised practice documenting facts, reading service context and handing off a careful recommendation. BLS reports network support as a route into related IT roles. A useful example for security hiring shows where the evidence ends and how you route a decision to the right owner. Security governance work may value a different mix of audit and control knowledge from a defensive monitoring assignment. Read the duties behind the security title."
+    },
+    {
+      "id": "q4",
+      "question": "Does a recovered service resolve a security review?",
+      "answer": "Close the service ticket once its own verification and approval are complete. A security review stays with its owner until the evidence supports a disposition. For example, access confirmed for a defined clinic desk group is a service observation. It says nothing about whether an advisory applies. The review needs its own scope and approval trail. You can share a sanitized service timeline if the receiving owner is authorized to see it."
+    },
+    {
+      "id": "q5",
+      "question": "Why do state IT job listings combine these responsibilities?",
+      "answer": "Broad classifications let departments assign people to different IT functions under one series. California’s hiring materials distinguish information security and systems-related domains within a shared structure. New York’s IT Specialist series includes support and security among possible assignments. These examples show that broad titles exist; the specific duty statement and delegation tell you which workload, hours and decisions the hire is expected to handle."
+    },
+    {
+      "id": "q6",
+      "question": "How should I choose between security operations and governance?",
+      "answer": "Choose security operations if you want a queue of defensive observations, documented escalation and ownership across shifts. Choose a governance-oriented job if you prefer writing risk statements, tracking designated owners and reviewing evidence over a longer period. Both lanes benefit from knowing how services operate. Ask for two examples of reviewed work from the target team, then compare how quickly work arrives, how long it stays open and what the analyst is trusted to sign or recommend."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations, standards and workplace examples",
+      "links": [
+        {
+          "label": "O*NET Computer Network Support Specialists tasks",
+          "href": "https://www.onetonline.org/link/summary/15-1231.00#Tasks",
+          "note": "Work tasks, related titles and preparation. The fixed career is identified by the FermatMind slug."
+        },
+        {
+          "label": "O*NET Information Security Analysts tasks",
+          "href": "https://www.onetonline.org/link/summary/15-1212.00#Tasks",
+          "note": "Work tasks, related titles and preparation. The fixed career is identified by the FermatMind slug."
+        },
+        {
+          "label": "BLS Computer Support Specialists",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/computer-support-specialists.htm",
+          "note": "Network support rows, schedule, preparation and certification."
+        },
+        {
+          "label": "Cisco CCNA certification",
+          "href": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html",
+          "note": "Credential exam scope and official certification information."
+        },
+        {
+          "label": "CalCareers Information Technology Specialist I exam bulletin",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=5621",
+          "note": "California classification 1402. Scope and alternative minimum qualifications."
+        },
+        {
+          "label": "California Department of Technology hiring guide",
+          "href": "https://www.cdt.ca.gov/wp-content/uploads/2023/02/CDT-Career-Opportunities-Guide.pdf#page=4",
+          "note": "Pages 4–5 show nine classes and six domains."
+        },
+        {
+          "label": "New York IT Specialist 1 and 2 classification",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=0815200FMinimum",
+          "note": "Class scope and open-competitive education or experience alternatives."
+        },
+        {
+          "label": "BLS Information Security Analysts",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm",
+          "note": "Related experience, employer settings and on-call examples."
+        },
+        {
+          "label": "NIST Cybersecurity Framework 2.0",
+          "href": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+          "note": "February 2024, Section 2 and Appendix A: functions and outcomes."
+        },
+        {
+          "label": "Microsoft Azure Monitor Workbooks overview",
+          "href": "https://learn.microsoft.com/en-us/azure/azure-monitor/visualize/workbooks-overview",
+          "note": "Workbooks combine permitted data sources into visual reports."
+        },
+        {
+          "label": "ISACA CISA certification",
+          "href": "https://www.isaca.org/credentialing/cisa/get-cisa-certified",
+          "note": "Exam and professional experience are separate award requirements."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "Wages, hours and education cost",
+      "links": [
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "See Concepts for surveyed employment, straight-time wages and excluded premiums."
+        },
+        {
+          "label": "Computer Network Support Specialists U.S. wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/15-1231.00",
+          "note": "May 2025 annual wage columns, linked O*NET occupation and underlying OEWS population."
+        },
+        {
+          "label": "Information Security Analysts U.S. wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/15-1212.00",
+          "note": "May 2025 annual wage columns, linked O*NET occupation and underlying OEWS population."
+        },
+        {
+          "label": "Computer Network Support Specialists California wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/15-1231.00?st=CA",
+          "note": "May 2025 OEWS annual wage estimate through O*NET. State example, not a metro offer."
+        },
+        {
+          "label": "Information Security Analysts California wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/15-1212.00?st=CA",
+          "note": "May 2025 OEWS annual wage estimate through O*NET. State example, not a metro offer."
+        },
+        {
+          "label": "Computer Network Support Specialists New York wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/15-1231.00?st=NY",
+          "note": "May 2025 OEWS annual wage estimate through O*NET. State example, not a metro offer."
+        },
+        {
+          "label": "Information Security Analysts New York wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/15-1212.00?st=NY",
+          "note": "May 2025 OEWS annual wage estimate through O*NET. State example, not a metro offer."
+        },
+        {
+          "label": "BLS occupational projections and worker characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Table 1.2 distinguishes occupational education from job-specific screens."
+        },
+        {
+          "label": "U.S. Department of Labor overtime fact sheet",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay",
+          "note": "Federal overtime baseline for covered nonexempt employees."
+        },
+        {
+          "label": "Federal Student Aid offer worksheet",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Use grants and scholarships to calculate net price and track borrowing separately."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Optional portfolio work",
+    "title": "Build a service evidence file or a defensive review portfolio",
+    "summary": "Use the free public O*NET, NIST and work-classification pages. Produce paper records for a practice office and use only aggregate invented counts. Show a reviewer where evidence stops and a decision begins.",
+    "tracks": [
+      {
+        "id": "track-0",
+        "title": "Computer Network Support Specialists",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use O*NET support tasks to write an availability note for four services. Mark two unobserved populations and explain who may receive the summary."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use a public IT class description to map how a scoped status and a separate advisory question go to different owners. Show where both owners acknowledge receipt."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Using BLS schedule descriptions, draft an end-of-shift packet with a timed service update and one unresolved evidence question. Give every follow-up a distinct owner."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a closure brief from two practice service check windows. Label the denominator in each and the independent question the closure does not resolve."
+          }
+        ]
+      },
+      {
+        "id": "track-1",
+        "title": "Information Security Analysts",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use NIST CSF 2.0 to write a one-page outcome map for a practice office. Map three outcomes to a record owner and a checkable piece of evidence."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a defensive review intake form with fields for evidence scope, observation window and unresolved question. Validate it by filling it with two distinct practice examples and marking one missing field in each."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the public NIST reporting and communication outcomes to draft a one-page risk brief with two decision options and explicit knowledge gaps. Identify the business owner who would receive it."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write an evidence disposition memo for a new practice case. Include written authority, a restricted summary for a separate service team and a condition for reopening the record."
+          }
+        ]
+      }
+    ]
+  }
+}

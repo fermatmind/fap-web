@@ -1,0 +1,604 @@
+{
+  "pairId": "climate-change-policy-analysts-vs-water-resource-specialists",
+  "locale": "zh-TW",
+  "title": "氣候變遷政策分析人員 vs 水資源規劃專員：情境推估的連續無雨日增加，能拿來解釋今早水庫嗎",
+  "shortTitle": "氣候變遷政策分析人員 vs 水資源規劃專員",
+  "description": "以臺灣枯水期為例，比較氣候政策與水資源規劃的情境證據、當日快照、工作資格及薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "氣候政策分析把枯水期情境、證據限制和調適選項交給政策機關。水資源規劃從實測、有效蓄水量與用水需求做規劃備忘。情境可提出長期檢討方向，當日水情仍要同時刻、同單位核原件，依正式權責決定後續。",
+    "roleA": {
+      "badgeTitle": "氣候變遷政策分析人員",
+      "riasecLabel": "何倫 IEC",
+      "aliases": "氣候調適分析、政策研析",
+      "keywords": "枯水期、連續不降雨日、研究情境"
+    },
+    "roleB": {
+      "badgeTitle": "水資源規劃專員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "水務規劃、水資源經理、水利規劃",
+      "keywords": "有效蓄水量、水權、水情時間"
+    },
+    "interviewBoundaryTitle": "先分數字是未來推估還是當日紀錄",
+    "interviewBoundaryQuestions": [
+      "氣候推估會交給哪個機關或委託角色，誰核可對外引用？",
+      "我要盤點水情、做規劃研究，還是留水權與水量報查紀錄？"
+    ],
+    "riasecBoundaryNote": "氣候政策分析前三為研究、企業、事務，水資源規劃為研究、實作、事務。分別試做一頁可回查的證據，觀察你想深入哪類原始材料。"
+  },
+  "topology": {
+    "title": "長期枯水風險交給水務規劃時先留時間尺度",
+    "summary": "政策側查未來情境是否足以支撐一個規劃問題。水務側把現有資料和當期需求及水權另查一遍，兩邊都先註明適用範圍。",
+    "ariaLabel": "左邊做枯水期政策情境，右邊做水情快照和資源規劃，中間交用途。",
+    "leftZoneTitle": "氣候政策把情境交成選項",
+    "leftSteps": [
+      {
+        "title": "定義指標",
+        "detail": "先讀連續不降雨日的門檻、季節與基準期。同一指標才可問變動是否需納入調適。"
+      },
+      {
+        "title": "保留不確定性",
+        "detail": "把仍缺較細區域、季節差異與資料版本寫在圖下，說明能否推到區域，勿讓圖例變成預報。"
+      },
+      {
+        "title": "找執行部門確認",
+        "detail": "先出具情境備忘，再問水務可用的措施、成本和已知限制。政策範圍依主管機關正式程序。"
+      }
+    ],
+    "centerZoneTitle": "交接把期間、單位和權責帶齊",
+    "upperBridge": {
+      "title": "政策交水務",
+      "line1": "連續不降雨日情境、證據限制",
+      "line2": "供盤點，尚非調度或用水核可"
+    },
+    "lowerBridge": {
+      "title": "水務回研究",
+      "line1": "目前觀測時間、分母、缺件",
+      "line2": "回填哪一項條件需補資料"
+    },
+    "rightZoneTitle": "水務規劃把觀測交成可讀的水情",
+    "rightSteps": [
+      {
+        "title": "核時點和欄位",
+        "detail": "先對日期、時刻、設施、單位。水位以公尺、有效蓄水量以體積記，蓄水率另有容量分母。"
+      },
+      {
+        "title": "查跨時段限制",
+        "detail": "同天仍可能不同時刻。依公示原件認列，不混整日統計和單時刻紀錄。遇時間未明先查管理端。"
+      },
+      {
+        "title": "以備忘支援規劃",
+        "detail": "把實測和用水需求、容量狀態與水權情形分列。取用、調度與工程依機關、管理單位或合約權責。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "用七列看政策研究與水務規劃職缺",
+    "summary": "先看五列交付、資料、合作、工具、權限，展開另外 2 列查條件與勸退代價。",
+    "roleAColumn": "氣候變遷政策分析人員",
+    "roleBColumn": "水資源規劃專員",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合任用及工作代價",
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "交給誰用",
+        "roleA": "交枯水期氣候情境、風險範圍、調適候選和需再確認的問題，讓業務機關知道可以沿用或需要補件之處。",
+        "roleB": "交可追水情月報、資源規劃、需求假設和備案。工作依單位可能偏水權資料、區域水務計畫或實際需求協調，先問主責。",
+        "defaultVisible": true
+      },
+      {
+        "id": "evidence",
+        "dimension": "證據時間尺度",
+        "roleA": "以推估期間、基準、模型條件與區域解釋變動。模型投影可問長期規劃，單一結果不能直接代表所有情境或今日量測。",
+        "roleB": "以站點或設施識別、紀錄時間與量測欄位查當期，調閱確認有效容量日期與單位。只比可核時點，註明觀測尚可能修正。",
+        "defaultVisible": true
+      },
+      {
+        "id": "teams",
+        "dimension": "協作及對口",
+        "roleA": "跟氣象、水文、地方業務和政策同仁核科學資料、在地需要及受益方。跨機關送審時，把誰提供哪版一併記錄。",
+        "roleB": "跟現場紀錄持有人、規劃、用水單位和管理機關對時點及差異。公家機關依業務處理；民間受託者先確認能否代表業主提送。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "工作工具",
+        "roleA": "可用 TCCIP 公開科學章節、GIS、資料字典、試算表及政策備忘。圖記基準、地理範圍和資料限制，其他人才能查。",
+        "roleB": "用時間序列表、目前有效容量、設施或測站欄、GIS 和用水紀錄清單。公開表三類指標各按自己的量綱與資料版本。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "法定與職務權責",
+        "roleA": "氣候政策分析人員整理證據，調適方案按氣候變遷因應法由相關機關擬訂、徵詢與核定。專案授權要實際查。",
+        "roleB": "水權依法登記及由主管機關審查，義務人依適用條件留用水紀錄。做水情紀錄與水權行政資料可支援，職稱本身不核給或調度。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行與初篩",
+        "roleA": "災防科技中心歷史徵才的調適政策研析要求自然、社會科學相關碩博士，另列水文分析等方向。帶一頁情境限制和原件。",
+        "roleB": "新北市水利局河川規劃職代曾列大學相關系所，或專科加相當工作經驗兩年以上。單一聘用公告的學經歷與法定核決分開。",
+        "defaultVisible": false
+      },
+      {
+        "id": "load",
+        "dimension": "時間和職缺代價",
+        "roleA": "跨年度研究可遇換方法或換地理尺度，公務會議與成果報告時間集中。面談先問研究期、採用流程與受託限制。",
+        "roleB": "需等待量測更正、現地勘查和跨單位補件；有水情急件的職位可能有輪候與假日。問是否真的值班、待命計薪，以及誰排除異常值。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "旱季會議缺一頁，先確認放情境還是水情",
+    "summary": "情境模擬。只能用第四版資料做內部備忘，把可算範圍和發布未核寫在頁上。",
+    "triggerLabel": "第四版枯水備忘卡：",
+    "triggerBody": "A 同區域、觀測定義及同基準下，基準的連續無雨日數 12，未來情境甲 16。乙只列另一地區。B 庫甲當天 07:00 有效蓄水量 36 萬立方公尺、現行有效容量 120 萬立方公尺、水位 62 公尺；庫乙只有 08:00。",
+    "triggerCaveat": "兩軌由審閱主管核書面，紀錄員依准登錄，正式公告、用水及調度均未核。",
+    "rows": [
+      {
+        "stage": "框住情境比較",
+        "roleLabel": "氣候變遷政策分析人員",
+        "tone": "roleA",
+        "verifiedFacts": "同範圍、指標和基準，甲比基準多四天。",
+        "openGaps": "乙是異區，資料不足以推本地當日水位。",
+        "actionAndApproval": "甲送主管審書面；乙另欄留作向研究端核對。"
+      },
+      {
+        "stage": "框住當日快照",
+        "roleLabel": "水資源規劃專員",
+        "tone": "roleB",
+        "verifiedFacts": "甲 07:00，以同期有效容量為分母，蓄水率 30%。",
+        "openGaps": "乙現有 08:00，缺當天 07:00；62 公尺是水位。",
+        "actionAndApproval": "乙向管理端查 07:00，水量和水位分欄。"
+      },
+      {
+        "stage": "寫上交付條件",
+        "roleLabel": "水資源規劃專員",
+        "tone": "roleB",
+        "verifiedFacts": "目前為第四版內部備忘。",
+        "openGaps": "公告、取用及調度未核。",
+        "actionAndApproval": "主管核書面，紀錄員依准登錄。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "同一張紙上看得到可比和不可比",
+    "recoveryAcceptanceCriteria": "保留每筆的時點或基期、單位、推導和所缺證據，其他班才能重算。",
+    "defenseLayerNote": "枯水的長期規劃和當日水情各有所據，調度相關決定走正式權責。"
+  },
+  "payAndCerts": {
+    "title": "臺灣氣候研究與水務規劃怎麼比薪",
+    "summary": "研究、受僱顧問、供水事業與公部門任用各有計薪方式。職類平均可提供相近場域的受僱參考。",
+    "salaryHeading": "表 3 與對應服務業的近似職類",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本表 3，114 年 7 月底在職全時受僱員工，其 7 月平均經常性薪資，生命科學及生物科技專業人員（含生態環境）62,095 元，環境工程師 58,044 元。表 15 專業、科學及技術服務業的前一職類為 66,213 元；表 7 用水供應及污染整治業的環境工程師 49,740 元。皆為新臺幣，後者含污染整治，皆屬寬職類。排除金門、連江、公共行政業、自營作業者、無酬家屬、未領薪雇主與部分工時。另排除國防部各軍事機關的工廠、免工商登記的福利社與學校實習場所等。\n\n受僱政策研究可能採月薪、計畫期聘或機構職等，查是否包含資料維護、會議與外訪。民間水務規劃問本薪、輪值、勘查、交通及用水資料交件。河川規劃職代、公務員或公營事業職缺各依聘用與人事制度，沒有同樣的企業年終、調薪或外勤條件。\n\n同城、同聘用層級和出勤範圍先問保證收入，再把備查、現場、待命和交通算入有效工時。官方 113 年全年薪資所得只算 113 年全年均在職的全時受僱員工，與 114 年 7 月底在職母群不同。月表不直接換算年所得。",
+    "certs": [
+      {
+        "name": "政策調適方案由有權機關承辦",
+        "officialScope": "《氣候變遷因應法》分國家層級調適計畫與地方調適執行方案。",
+        "workplaceBoundary": "分析人員準備證據建議；主管機關按各程序擬訂、徵詢與送核。",
+        "verificationTips": "問職缺做研究、方案研擬或機關委託，實際需簽哪種文件。",
+        "officialLinks": [
+          {
+            "label": "氣候變遷因應法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=O0020098",
+            "note": "第 18–20 條。"
+          }
+        ]
+      },
+      {
+        "name": "水權登記、核給與用水紀錄",
+        "officialScope": "《水利法》規範水權登記與依法免登記情形，水權人負有量水和用水紀錄的責任。",
+        "workplaceBoundary": "規劃人員可整理水量和需求，登記與核給由有權機關辦理，水權人及授權管理角色照准許範圍負責。",
+        "verificationTips": "查水源、用水標的、期限、主管機關與近期資料。遇免登記條件仍核適用限制。",
+        "officialLinks": [
+          {
+            "label": "《水利法》水權登記章",
+            "href": "https://laws.gov.taipei/law/LawSearch/LawExport/FL011480?chapterno=4&type=1#page=1",
+            "note": "第 27–29、38–42 條。"
+          },
+          {
+            "label": "經濟部水權登記申請作業指引",
+            "href": "https://law.moea.gov.tw/LawContent.aspx?id=GL001887",
+            "note": "114 年 11 月 11 日生效，第五章載明受理機關。"
+          }
+        ]
+      },
+      {
+        "name": "研究與水務聘用門檻依實缺",
+        "officialScope": "災防科技中心調適研究樣本列相關碩博士，新北市水利局河川規劃職代有大學與相當專科資歷的入口。",
+        "workplaceBoundary": "聘用公告定學歷和經驗。受託整理規劃資料時，核委託與實際承辦權限。",
+        "verificationTips": "問可主責規劃、須代辦哪些資料及由誰簽核。",
+        "officialLinks": [
+          {
+            "label": "宜蘭大學轉載災防科技中心徵才",
+            "href": "https://civil.niu.edu.tw/p/406-1025-33407,r1023.php?Lang=zh-tw",
+            "note": "相鄰氣候研究。"
+          },
+          {
+            "label": "新北市水利局河川規劃職代公告",
+            "href": "https://www.wrs.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=6dd5e607946a4deb4060abac1b0fb368&id=4448a69be9753ff4",
+            "note": "歷史樣本，工作、學經歷、聘期。"
+          },
+          {
+            "label": "技師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022",
+            "note": "第 3、7、8、13、16 條，證書、執業、簽證及例外。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談拆研究、踏查及行政工作",
+    "interviewChecklistQuestions": [
+      {
+        "label": "比價",
+        "question": "固定薪和外勤、待命、年度加給如何計？"
+      },
+      {
+        "label": "授權",
+        "question": "看得到測站或原圖嗎，由誰確認版本？"
+      },
+      {
+        "label": "責任",
+        "question": "需獨立提方案嗎，誰決定跨機關協商？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週做一張枯水情境備忘或水情核對表",
+    "summary": "用臺灣科學報告和水利署公開說明。現場機密、登入、介接服務及真實水庫資料皆非必需，使用紙面匿名材料。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "氣候變遷政策分析人員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀 TCCIP 水議題「乾旱／水資源」的公開內容，分欄現在、未來雨量、低流量。用題內基準十二及未來十六寫一個示例。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀科學報告摘要第 14 個 PDF 頁的枯水期與不同情境，列假設、季節與現況欄。情境乙單列，先不外推。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀行政院公開說明的五項水資源經理策略，選「備援」寫一個枯水規劃問題。若連結無法直讀，直接用文中五類：管理、開源、節流、調度、備援。沿用離線卡甲乙，寫要水務補哪一欄。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "照氣候變遷因應法區分科學報告及方案擬訂，交枯水情境和可用界線給同學查，己方只有書面建議。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "水資源規劃專員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀水利署在政府資料開放平臺的「水庫每日營運狀況」欄位，先抄紀錄時間、有效容量和識別。配離線卡 07:00 與 08:00 做兩列，無須下載。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用水庫水情比較頁備註或這張離線欄位卡。07:00 是水位、有效蓄水量及蓄水百分比；集水區累積降雨量、進流量和出流量為當日全天。用下方數字算甲三成，乙標缺。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀《水利法》及水權登記申請作業指引。離線可用此例：地面水只流經一縣市，由該地主管機關受理。權利人及義務人或其代理人可提出；先列資料持有人、送件角色和受理機關，不實際申請。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "依水庫每日營運狀況表頭和水利法用水紀錄，交同時點快照、分母證據、誰覆核以及不作調度用途的註記。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "面談把政策研究與水情行政的可見工作說開",
+    "summary": "選你想承接的交件，查工具和工時，特別留意是否能看原證及提替案。",
+    "skillsHeading": "帶去的證明",
+    "skillsOptions": [
+      {
+        "id": "projection",
+        "track": "roleA",
+        "label": "看得懂枯水期間推估",
+        "summary": "有基準、情境與跨區限制。",
+        "interviewQuestions": [
+          "誰會看政策稿，有幾輪評閱？"
+        ]
+      },
+      {
+        "id": "scope",
+        "track": "roleA",
+        "label": "把觀測和推估分開",
+        "summary": "留應確認的水務現況，勿只做圖。",
+        "interviewQuestions": [
+          "我可以和水務端對讀資料嗎？"
+        ]
+      },
+      {
+        "id": "snapshot",
+        "track": "roleB",
+        "label": "能檢查容量和時刻",
+        "summary": "用同時間與同單位，保留缺件。",
+        "interviewQuestions": [
+          "現場和資料的差異由誰確認？"
+        ]
+      },
+      {
+        "id": "authority",
+        "track": "roleB",
+        "label": "把水權和水情拆成兩頁",
+        "summary": "有核給、用水紀錄和權責。",
+        "interviewQuestions": [
+          "誰簽報查，誰留技術依據？"
+        ]
+      }
+    ],
+    "conditionsHeading": "有感的工作代價",
+    "conditionsOptions": [
+      {
+        "id": "period",
+        "track": "roleA",
+        "label": "可接受計畫任期和意見往返",
+        "summary": "跨科室說明一張圖，仍要保有原假設。",
+        "interviewQuestions": [
+          "研究到年底是否續聘？"
+        ]
+      },
+      {
+        "id": "site",
+        "track": "roleB",
+        "label": "可處理臨時資料修訂及外勤",
+        "summary": "先問差旅、現場安全與班表。",
+        "interviewQuestions": [
+          "一年有幾次外勤或臨時待命？"
+        ]
+      },
+      {
+        "id": "record",
+        "track": "roleB",
+        "label": "願意維護看似重複的底稿",
+        "summary": "真正代價是釐清資料誰輸入與改版。",
+        "interviewQuestions": [
+          "我能請持有人修正或只轉達？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "可否舉一次數字不一致的案例，說我能查哪一欄、哪一級決定採用？"
+    ],
+    "crossTrackNote": "兩職共同基礎是能讓下一人追原件。各機構的授權、職等及現場規則需逐一核。",
+    "offlinePrintHint": "留一組可比欄位、一個不應下結論的範圍與下次詢問的對口。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：四天的推估與三成的快照",
+    "summary": "只選一軌交第四版備忘。先遮樣答，用紙面資料完成。算式及單位保留給下一位重算。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "免登入欄位說明：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "水庫每日營運狀況",
+        "href": "https://data.gov.tw/dataset/41568",
+        "note": "借時間和容量欄，不用下載資料。"
+      },
+      {
+        "label": "TCCIP 乾旱與水資源",
+        "href": "https://tccip.ncdr.nat.gov.tw/course.aspx?section_id=20251008111152",
+        "note": "借現況和推估概念，題內資料完備。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "第四版。A 同區域、定義與基準，枯水基準連續無雨 12 天、未來甲 16 天。乙只列另一區域。B 庫甲 07:00 有效蓄水量 36 萬立方公尺、同時點現行有效容量 120 萬立方公尺，水位 62 公尺。庫乙只載同日 08:00，請管理端補 07:00。主管核書面、紀錄員依准登錄；正式公告、用水與調度均未核。",
+    "taskA": {
+      "title": "A 軌｜判讀氣候情境",
+      "instruction": "算甲的差，將乙列位，寫現況界線和交接。"
+    },
+    "taskB": {
+      "title": "B 軌｜交 07:00 水情",
+      "instruction": "算甲蓄水率，註明乙需補什麼，保留其他限制。"
+    },
+    "rubricTitle": "每軌四個可覆核判斷",
+    "rubricHeading": "先判共用，再查所選軌",
+    "rubricPassRule": "共用兩項加所選兩項，五分鐘完成一軌。",
+    "rubricItems": [
+      "共用：第四版內部書面，公告、用水與調度尚未核。",
+      "共用：主管核書面後，紀錄員依准登錄。",
+      "A軌：甲同口徑，16 減 12 得多四天，乙別區分列。",
+      "A軌：未來情境不能當作當天水庫實況。",
+      "B軌：甲 07:00 的 36 ÷ 120 是 30%；62 公尺水位另列。",
+      "B軌：乙 08:00 不並入，請管理端補當日 07:00。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "第四版枯水備忘先列同區域、定義與基準的甲。未來十六天減基準十二天，增加四天；乙只有另一區域，放在不併比欄。這四天是未來情境，不能代替當天水庫實測。我送主管核書面，紀錄員依准登錄。現階段公告、用水與調度都還沒有核准。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "第四版庫甲七時的三十六萬立方公尺除以同時點現行有效容量一百二十萬，得百分之三十；六十二公尺是水位，另欄。庫乙八時不混入，請管理端給同日七時紀錄。先送主管核書面，紀錄員依准登錄，目前正式公告、用水與調度未核。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "比較情境研究與資料核對興趣",
+        "description": "試想你更想做長期推估還是同時點水情。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核期聘與實際工作方式",
+        "description": "比較時段、合作、外勤與資料責任。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "另看環境研究或工程相鄰工作",
+        "description": "依日常交付找下一個比對對象。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "做一次可覆核的備忘草稿",
+        "description": "寫實際需補的一欄和知道的授權上限。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "氣候變遷政策分析人員職業檔案",
+        "href": "/zh-TW/career/jobs/climate-change-policy-analysts"
+      },
+      {
+        "label": "水資源規劃專員職業檔案",
+        "href": "/zh-TW/career/jobs/water-resource-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "看氣候報告能直接推今日水庫蓄水嗎？",
+      "answer": "查日期、設施、時刻和實測供應側才知道當天狀況。氣候報告的枯水情境可支援規劃思考，需要另核期間、地區和適用限制。"
+    },
+    {
+      "id": "pay",
+      "question": "比較薪水時問什麼，才能看出真實工作責任？",
+      "answer": "問薪資範圍、固定本薪與津貼、外勤待命和獎金。定級問研究或水務年資、是否主責可比性判斷、送審和回現場。請雇主說一次現場或政策資料改版，問能否直接查原件、提替案和追核決，辨認只轉通知或排表的職缺。同城、同聘別、同級算保證收入與有效工時。"
+    },
+    {
+      "id": "qualification",
+      "question": "水資源規劃一定要技師證嗎？",
+      "answer": "河川規劃職代可依實際招募列學系或相當年資。若打算承接工程簽證，請先核《技師法》及所屬工程規定的適用資格。水權登記和取水量紀錄也各有義務人。"
+    },
+    {
+      "id": "unit",
+      "question": "水位公尺數怎麼換蓄水率？",
+      "answer": "容量和水位量綱不同。蓄水率需要相同庫別、有時間對應的有效蓄水量與有效容量。若只有水位，先找適用的官方資料或把比率留待確認。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能自動發布水情或判斷調度嗎？",
+      "answer": "可幫忙整理已公開欄位、找時刻和單位不一致。實測品質、適用分母、依法規劃與調度核決仍回管理方，公開也須按正式權責。"
+    },
+    {
+      "id": "work",
+      "question": "政府機關與受託水務規劃日常一樣嗎？",
+      "answer": "都可能要整理圖表及與他方核對；採用計畫和水權流程各有機關及授權，聘期、出勤、實務負責哪一段需看公告與契約。"
+    },
+    {
+      "id": "compare",
+      "question": "兩個不同時點的紀錄可以先排在一張表嗎？",
+      "answer": "可以各標清時刻做缺件示意；比較同一個 07:00 就只列相同時點或標待補。整日統計也要和單時刻紀錄分欄。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "research",
+      "title": "枯水情境與規劃原件",
+      "links": [
+        {
+          "label": "TCCIP 乾旱與水資源",
+          "href": "https://tccip.ncdr.nat.gov.tw/course.aspx?section_id=20251008111152",
+          "note": "科學報告4.1節讀本，區分現況、未來雨量或流量。"
+        },
+        {
+          "label": "科學報告執行摘要",
+          "href": "https://tccip.ncdr.nat.gov.tw/ScientificReport2024/dl_abstract.aspx#page=14",
+          "note": "PDF 實體頁14，枯水處理。"
+        },
+        {
+          "label": "行政院公開水資源經理策略",
+          "href": "https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/4f75c062-f092-476f-bf2f-6581b9db5b3b",
+          "note": "110 年核定臺灣各區水資源經理基本計畫及五項策略。"
+        },
+        {
+          "label": "氣候變遷因應法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=O0020098",
+          "note": "第 18–20 條。"
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "title": "公開水位、水權與任用",
+      "links": [
+        {
+          "label": "水庫每日營運狀況",
+          "href": "https://data.gov.tw/dataset/41568",
+          "note": "政府資料開放平臺，紀錄時間、有效容量、庫別。"
+        },
+        {
+          "label": "水庫水情比較",
+          "href": "https://fhy.wra.gov.tw/disaster/Reservoir/Comparison/",
+          "note": "07:00 水位、有效蓄水量與蓄水百分比；全天集水區累積降雨量、進流量與出流量。"
+        },
+        {
+          "label": "《水利法》水權登記章",
+          "href": "https://laws.gov.taipei/law/LawSearch/LawExport/FL011480?chapterno=4&type=1#page=1",
+          "note": "第 27–29 條登記與申請，第 38–42 條水權狀、用水紀錄與免登記。"
+        },
+        {
+          "label": "經濟部水權登記申請作業指引",
+          "href": "https://law.moea.gov.tw/LawContent.aspx?id=GL001887",
+          "note": "114 年 11 月 11 日生效，第五章載明地面水水源位於單一縣市時的受理機關。"
+        },
+        {
+          "label": "宜蘭大學轉載災防科技中心徵才",
+          "href": "https://civil.niu.edu.tw/p/406-1025-33407,r1023.php?Lang=zh-tw",
+          "note": "歷史研究職。"
+        },
+        {
+          "label": "新北市水利局徵才",
+          "href": "https://www.wrs.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=6dd5e607946a4deb4060abac1b0fb368&id=4448a69be9753ff4",
+          "note": "歷史河川規劃職代。"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "勞動部薪資調查",
+      "links": [
+        {
+          "label": "114 年職類別薪資調查",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "表 3、7、15。"
+        }
+      ]
+    }
+  ]
+}

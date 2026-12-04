@@ -1,0 +1,604 @@
+{
+  "pairId": "craft-artists-vs-set-and-exhibit-designers",
+  "locale": "zh-TW",
+  "title": "工藝創作者 vs 佈景與展場設計師：展面同向寬多六公分，展位還要核什麼",
+  "description": "用工藝市集交接單比較工藝創作者與佈景與展場設計師的作品、空間、授權、工作環境和臺灣薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "一件工藝品送到市集，草圖上的展示面同向比作品寬六公分，作者在卡上寫只能看、不能拿，深度與止擋還待核。工藝創作者要交原作、材質及可接觸方式；佈景與展場設計師要讓這件作品在合適的位置被看懂，交出平面配置、展台及標示。若喜歡做出桌上的東西，先看工藝；若樂於把多件物品、觀眾和場地限制放在一起，先看展場。",
+    "roleA": {
+      "badgeTitle": "工藝創作者",
+      "riasecLabel": "何倫 ARE",
+      "aliases": "工藝創作者、工藝師、工藝工作者；可能專做木、金工、陶或纖維媒材。",
+      "keywords": "材質卡、原型、完工、保養"
+    },
+    "roleB": {
+      "badgeTitle": "佈景與展場設計師",
+      "riasecLabel": "何倫 AER",
+      "aliases": "佈景與展場設計師、展示設計、展場設計；表演佈景與商展亦應看工作範圍。",
+      "keywords": "展台、動線、標示、平面配置"
+    },
+    "interviewBoundaryTitle": "拿一張交接單看分工",
+    "interviewBoundaryQuestions": [
+      "作者能否決定作品尺寸、表面及展示接觸方式，哪一方核更改？",
+      "設計人員負責一張配置圖、現場點交，還是負責委託施作也要一起談？"
+    ],
+    "riasecBoundaryNote": "何倫可幫你從手作、視覺或協調活動找興趣。工作選擇仍要把材料、工時、安全責任與合作方式看一遍。"
+  },
+  "topology": {
+    "title": "作品交件後，空間還要過兩道核對",
+    "summary": "工藝端說清楚拿到手的是什麼，空間端把這些條件放進展位和觀眾路線。合成交接單共有物件和場地兩小欄。",
+    "ariaLabel": "一張作品交接單上各自保留作者與場地方的核可",
+    "leftZoneTitle": "工藝端把創作變成可交付的實物",
+    "leftSteps": [
+      {
+        "title": "留下媒材和原型紀錄",
+        "detail": "寫清楚材質、表面、脆弱部位與實際成品尺寸，迭代時要知道哪一版已交件。"
+      },
+      {
+        "title": "交代接觸與搬運限制",
+        "detail": "標示觀眾能否碰觸、作者是否授權改動，有未提供的資訊就註明要問哪位。"
+      },
+      {
+        "title": "把原作與標示對在一起",
+        "detail": "作品名、作者與材質卡都能認出同一物件；如何改動由作者核。"
+      }
+    ],
+    "centerZoneTitle": "工藝市集交接單 G1",
+    "upperBridge": {
+      "title": "由作品到空間",
+      "line1": "交實量底面、獨立標示及取放限制。",
+      "line2": "展場設計按同一版檢查展示面與動線。"
+    },
+    "lowerBridge": {
+      "title": "由場地回到物件",
+      "line1": "空間若不能滿足，提替代位置或展示方案。",
+      "line2": "改作品須回作者，展位與現場由場地權責核。"
+    },
+    "rightZoneTitle": "展場端把作品放進空間",
+    "rightSteps": [
+      {
+        "title": "讀場地限制",
+        "detail": "核擬用展示面、入口、觀眾範圍與工作人員可接近處，寫實際已知的尺寸。"
+      },
+      {
+        "title": "對照標示和動線",
+        "detail": "把只能觀看、不可拿取和作者資訊交給布置與前台閱讀，紙面標示與現場可辨性分開。"
+      },
+      {
+        "title": "送場地方審配置",
+        "detail": "以平面草圖及桌面點交清單說明深度、止擋、審核和安裝尚待核。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "做作品和做展位，各自遇到哪道難題",
+    "summary": "先看五列成品、工具和現場。展開後可比較收入型態之外的轉行、權責與長期發展。",
+    "roleAColumn": "工藝創作者",
+    "roleBColumn": "佈景與展場設計師",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "核心交付",
+        "roleA": "成品、原型紀錄、材料說明、實測尺寸及保養限制。作品有缺口時要能指出哪些是作法與哪些是材料特性。",
+        "roleB": "平面配置、展台點交、標示和觀眾動線。設計交付包含圖、現場介面、協作與需要場地覆核的要求。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "雇主與案型",
+        "roleA": "工藝工作室、品牌、工坊、教學與自營通路。想做製作或品牌，先問分工及通路。",
+        "roleB": "展示設計公司、場館、活動製作或表演團隊。工作可能走展前、布置及撤展等不同階段。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一線工具",
+        "roleA": "材料樣板、原型、手工具、成品尺寸卡、試作及瑕疵記錄。依媒材問是否共用工具與場地。",
+        "roleB": "平面圖、剖面圖、比例模型、展台規格及標示稿。有些職務另會碰現場點交與廠商協調。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "久坐或站在工作台，量產與手作都可能反覆動作。粉塵、噪音及手部負擔依媒材與場地須逐項問。",
+        "roleB": "辦公室畫圖和到展場對位置可以交替。一場展有幾次進撤、是否需晚間等工班，問實例與補償。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "什麼時候算核可",
+        "roleA": "作者依約認可原作、材質及標示；買主或主辦方依交件合約驗收。涉及新打樣要重新對價與時間。",
+        "roleB": "空間方案由委託或場地權責人核。涉及建築物室內裝修等範圍的設計簽章，由法定專業人員辦理。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "入門作品集",
+        "roleA": "拿一件作品從草圖到物件拍攝，附量尺與材料失敗的紀錄，讓人看見如何收尾與照顧。",
+        "roleB": "拿一個小展位畫比例、標示與觀看路線。講清楚未有資料不能做什麼判斷。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "遇到不同專業怎麼辦",
+        "roleA": "與策展、店家及材料供應者確認不可改處。接多件訂單，保留版本、單件時間與交期。",
+        "roleB": "與策展、作者、展櫃或場地方對接。別用自己假定的尺寸蓋過實物限制；有改動先對原件。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "可以往哪裡走",
+        "roleA": "可深化單一材料、建立產品系列、接教學或進工作室做聯名。每條路製作與接案時間不一樣。",
+        "roleB": "可深化展示系統、舞台或展場整合。想走設計主管，問評圖、施工介面及團隊分責的比重。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "G1 交接單的兩個寬度",
+    "summary": "同一市集合成展示單要交作品卡和展位提案。作品不可拿，畫面上有寬度，深度與止擋沒有。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "作品底面寬十八公分，作者註僅展示、不可用手拿。擬用展示面寬二十四公分。",
+    "triggerCaveat": "展示面可用深度與背面止擋未給，場地未核展位且作者未授權改件。兩軌只出紙面。",
+    "rows": [
+      {
+        "stage": "交原作條件",
+        "roleLabel": "工藝創作者",
+        "tone": "roleA",
+        "verifiedFacts": "作品實寬十八，僅展示且觀眾不可拿取。",
+        "openGaps": "材質細節及作者是否願意改件未給，不代填。",
+        "actionAndApproval": "將尺寸和接觸限制交展場，改件先請作者核。"
+      },
+      {
+        "stage": "交草圖",
+        "roleLabel": "佈景與展場設計師",
+        "tone": "roleB",
+        "verifiedFacts": "同一方向的寬度差六公分。",
+        "openGaps": "可用深度、背面止擋及審核結果未給。",
+        "actionAndApproval": "在草圖標寬差與尚待覆核的現場條件，位置送場地方核。"
+      },
+      {
+        "stage": "交使用方",
+        "roleLabel": "作者與場地權責人",
+        "tone": "roleB",
+        "verifiedFacts": "原作限制及展面寬度可對回同一張單。",
+        "openGaps": "物件能否安全展示還未確認。",
+        "actionAndApproval": "原作改動及展位各由權責核，未核不變狀態。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交件不只要放得下",
+    "recoveryAcceptanceCriteria": "另一人能用同一張作品卡找到尺寸與限制，看出草圖缺哪些證據，並知道問作者或場地方。",
+    "defenseLayerNote": "展示面寬度多出六公分只完成一項初步比對，不能推中心配置、深度、可拿取或固定結果。"
+  },
+  "payAndCerts": {
+    "title": "有材料、布展和撤展的工作怎麼比薪",
+    "summary": "作品及職務工具差很多，先了解兩份待遇含哪些時間與支出。",
+    "salaryHeading": "手工藝受僱職類與近鄰設計市場",
+    "salaryBody": "勞動部 114 年調查表 3 工業及服務業全體，各種材質手工藝人員 114 年 7 月平均經常性薪資新臺幣 32,243 元，113 年全年平均薪資所得 38.3 萬元。表 5 成衣及服飾品製造業同列無公布數字，其他製造業欄亦無可用薪額。表 3 全體的平面及多媒體設計師同期間、同單位為 45,413 元、61.2 萬元，表 19 創作及藝術表演業同組為 39,173 元、52.8 萬元，兩組設計資料僅供鄰近行業與職類參考。月為 114 年 7 月底在職，年為 113 年全年均在職，皆限全時受僱；政府機關、小學以上公私立學校、兼職與自營排除。自營工坊或接展場委託要另核。展場設計缺單列，不能用平面多媒體設計相減推薪差。\n\n工坊正職可能有固定底薪和材料或職務津貼，接件則看交件前後的改稿、失敗樣和材料由誰付。受僱展示工作還得問是否固定給交通、夜間另計，或驗收達成才給。接案和受僱的講法不同，先核合約類型再算應領。\n\n先用同城、同職等、同雇用、同工時比較書面保證年收入。把布撤展、出差、收料、重畫、備料和通勤實際時間列上；材料或交通代墊另列。接案按實收案款扣可歸屬成本與重工，先估一個完整交件週期。",
+    "certs": [
+      {
+        "name": "工藝技能與作品認證",
+        "officialScope": "技能檢定中心有金銀珠寶飾品加工職類規範。綠工藝是作品徵選及認證，可看其適用條件。",
+        "workplaceBoundary": "技術士證書和作品認證各有用途。是否屬特定雇主、材料工種或委託條件，要看目標工作。",
+        "verificationTips": "看雇主是否要特定職類、級別或作品；準備材質、尺寸、瑕疵處理與交付紀錄。",
+        "officialLinks": [
+          {
+            "label": "勞動部工藝技能檢定規範",
+            "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&s=0D948577D7098A69&sms=DD855C7DF840A224"
+          },
+          {
+            "label": "工藝中心臺灣綠工藝徵選",
+            "href": "https://twc.ntcri.gov.tw/News_Content.aspx?n=55&s=997"
+          },
+          {
+            "label": "工藝中心臺灣綠工藝認證結果",
+            "href": "https://twc.ntcri.gov.tw/News_Content.aspx?n=55&s=1115"
+          }
+        ]
+      },
+      {
+        "name": "展場設計和室內裝修簽章",
+        "officialScope": "展覽配置可以交草圖和場地驗收；涉及依法許可的建築物室內裝修要按管理辦法核。",
+        "workplaceBoundary": "誰是空間設計承辦、場地核可人和依法簽章的專業人員，須分開核。",
+        "verificationTips": "用紙上展位解釋與館方、施作團隊及作者協作。求職看公司要圖面、監工還是簽章角色。",
+        "officialLinks": [
+          {
+            "label": "建築物室內裝修管理辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0070148"
+          },
+          {
+            "label": "國立臺灣歷史博物館處務規程",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170162"
+          },
+          {
+            "label": "史前館臺灣史前史廳展示設定文章",
+            "href": "https://file.moc.gov.tw/001/Upload/497/relfile/11975/238138/34447a21-78a3-42d1-9ddb-365b3af301b5.pdf#page=3"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把創作成本談到交件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "材料損耗",
+        "question": "瑕疵、重作與試樣由誰認列，原料及耗材能否報支？"
+      },
+      {
+        "label": "現場時間",
+        "question": "布撤展、等場館開門、現場改版算工時嗎？"
+      },
+      {
+        "label": "成品權限",
+        "question": "新人能做樣品和展位選擇，還是只修加工或搬運？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "桌面作品",
+    "title": "四週交一件作品的雙用途說明",
+    "summary": "用工藝中心公開徵選與作品型錄、史前館展示文章及 G1。每軌先留一份可追的公開參考，再回題卡作方案。紙上畫圖即可。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "做工藝交付冊",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀綠工藝徵選原頁的作品與認證範圍。以 G1 畫一張只含底面寬、材質待核、接觸限制的卡。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "從臺灣工藝型錄的綠工藝主題頁做兩筆來源索引。離線可用「植系列_黃銅擴香小植栽／UNIGAZE 慢火金工創作室」及「餅乾小凳／even」，各列頁名、作品與品牌；未載尺寸及觸摸條件留空，不套到 G1。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "新增 G1b 紙卡「作者確認材質為陶，其他限制未改」，分版記錄，只改已確認值。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交公開來源索引、兩版作品卡及接觸標示，讓同伴辨出型錄參考、G1b 新增材質及仍待核的場地。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "做展位提案",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀史前館文章實體第 3 頁動線及展櫃段，從 G1 在紙上畫展位及只能看的標示。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用史前館實體第 3 頁做動線參考，離線資料為「進展廳後左轉順時鐘；第二層文物廊道設展櫃」。畫入口箭頭及展櫃前解說牌兩個建議位置，注明原文僅證動線和展櫃；再提 G1 標示位置，尺寸及授權待核。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "另加 G1b 的作者材質資訊，保留原作不可拿取及展場未核，另組一張資料待補表。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交史前館動線參考圖、G1 草圖與待核清單。原紙卡二十四減十八只得同向差六，深度、止擋及場地核准仍待查。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "選你願意做完的部分",
+    "summary": "把「想做」與「能接受」各選，再想同樣一件作品要反覆交接會遇到什麼。",
+    "skillsHeading": "想試的技能",
+    "skillsOptions": [
+      {
+        "id": "sample",
+        "track": "roleA",
+        "label": "做一張材質卡",
+        "summary": "標底面、表面和接觸限制，讓人不翻說明書也找得到。",
+        "interviewQuestions": [
+          "誰負責尺寸與材質一致？"
+        ]
+      },
+      {
+        "id": "prototype",
+        "track": "roleA",
+        "label": "記錄原型改動",
+        "summary": "說明收到哪次回饋、為什麼製作方法要改。",
+        "interviewQuestions": [
+          "日常有沒有機會提出材料改法？"
+        ]
+      },
+      {
+        "id": "space",
+        "track": "roleB",
+        "label": "畫觀看路線",
+        "summary": "用一張平面圖解釋訪客如何到作品前、哪裡可停留。",
+        "interviewQuestions": [
+          "這份職缺要對多少場地需求？"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleB",
+        "label": "列展台條件",
+        "summary": "把已知寬度和未知深度分欄，交給有審核權的人。",
+        "interviewQuestions": [
+          "會拿到實配尺寸或只有概念稿？"
+        ]
+      }
+    ],
+    "conditionsHeading": "想核的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "materials",
+        "track": "roleA",
+        "label": "接受長時間做細節",
+        "summary": "一件成品可能重作或等待，問可接受時數。",
+        "interviewQuestions": [
+          "工作有工作台、工具保養和防護嗎？"
+        ]
+      },
+      {
+        "id": "sales",
+        "track": "roleA",
+        "label": "想做接案和解說",
+        "summary": "要問是否同時接訂單、包裝、售後及發售。",
+        "interviewQuestions": [
+          "是否能專做創作或要輪門市？"
+        ]
+      },
+      {
+        "id": "shift",
+        "track": "roleB",
+        "label": "可配合展前到場",
+        "summary": "有進撤展時段，先查交通、班表和現場分工。",
+        "interviewQuestions": [
+          "換場的夜間工時由誰核？"
+        ]
+      },
+      {
+        "id": "review",
+        "track": "roleB",
+        "label": "願意讓草圖受審",
+        "summary": "稿子要能接受作者、場方及觀眾使用回饋。",
+        "interviewQuestions": [
+          "有沒有能確認處置的主管？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "介紹一張可以去識別的作者交接單和現場配置草圖，這組工作負責哪邊？",
+      "現場有不同材質與尺度時，新人可向誰確認？"
+    ],
+    "crossTrackNote": "若職缺同時做作品與布展，問作品原型、修改與點交算誰的工作，分開比較報酬。",
+    "offlinePrintHint": "保留一張自己的材質卡或展位草圖，面試時用它問採納與覆核流程。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜一件展品寬十八，提案怎麼寫",
+    "summary": "任選一軌。共用 G1 工藝市集交接單，分作品卡或展位草圖。只寫獲准資料、限制與待核欄，保留原件與展位狀態。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "工藝中心臺灣綠工藝徵選",
+        "href": "https://twc.ntcri.gov.tw/News_Content.aspx?n=55&s=997"
+      },
+      {
+        "label": "史前館臺灣史前史廳展示設定文章",
+        "href": "https://file.moc.gov.tw/001/Upload/497/relfile/11975/238138/34447a21-78a3-42d1-9ddb-365b3af301b5.pdf#page=3"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "綠工藝頁供閱讀作品範圍，史前館實體第三頁談展櫃與動線。離線可畫作品寬、展面寬、取放、未給條件及核准人五欄。\n\nG1 合成卡，實物底面寬十八公分，作者註僅展示、不可用手拿。擬用展面寬二十四公分。\n\n材質細節、可用深度和背面止擋未給，原作改動未授權，場地未核展位。只交草稿與待核，不能移動實物。",
+    "taskA": {
+      "title": "寫作品點交",
+      "instruction": "註原作尺寸與取放限制，把下一步問題交適合的權責，先留材質細節空白。"
+    },
+    "taskB": {
+      "title": "寫展位查核",
+      "instruction": "算同方向寬差並說限制，保留未證場地條件，寫明核可窗口。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：標 G1，保留原作與展位狀態。",
+      "共用：只用紙卡，指出作者核改件、場地核展位。",
+      "A軌：寫十八公分、僅展示與不可拿。",
+      "A軌：材質若未給保留空白，交場地時保留接觸限制。",
+      "B軌：二十四減十八為六，只對寬，深度及止擋未知。",
+      "B軌：草圖與待核條件交場地核，未核不放置。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "G1 作品卡寫底面寬十八公分，僅展示、不可用手拿，材質細節未提供先留待補。交給場地時保留這些限制，請對方把不能拿取放入展示文字。原作是否能改須由作者確認，展位由場地核。只寫紙面，不改原作或展位狀態，也不替未知尺寸補值。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "G1 展面寬二十四公分，與作品底面十八相比寬差六公分，只能說同方向有這個差。可用深度及背面止擋未提供，不判定能放置。把作者的僅展示、不可用手拿標到草圖。改原作請作者核，展位與缺項交場地核；只交紙面、保留原狀態。"
+  },
+  "tools": {
+    "title": "用草圖延伸自己的選擇",
+    "summary": "看剛才最有興趣或最卡的一步，挑一個入口。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "先辨認手作或空間興趣",
+        "description": "何倫可讓你留意是否偏好材料、視覺和實作活動。",
+        "purposeHint": "適合還不知道自己偏哪端。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對工作方式",
+        "description": "比較獨自試作和跨組溝通、接現場時段的適應。",
+        "purposeHint": "目前作答頁與完整興趣報告範例使用簡體中文。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "看其他創作方向",
+        "description": "喜歡作品但不想接撤展，可再比相近職業。",
+        "purposeHint": "帶一條現場條件一起查。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "記下作品集下一步",
+        "description": "寫一張想補的材質卡或展位試做，列面試問題。",
+        "purposeHint": "保留可用一週做的版本。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "工藝創作者職業檔案",
+        "href": "/zh-TW/career/jobs/craft-artists"
+      },
+      {
+        "label": "佈景與展場設計師職業檔案",
+        "href": "/zh-TW/career/jobs/set-and-exhibit-designers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "做好的工藝作品擺在展台上就算交件嗎？",
+      "answer": "先看兩份交付。作品交尺寸、限制與作者資訊；場地要覆核深度、觀看路線、場館授權等。僅有空間寬度不能看出作品能否安全被展示。"
+    },
+    {
+      "id": "faq-2",
+      "question": "不會做實物可以先找展場設計嗎？",
+      "answer": "可以從平面配置、比例模型、標示或作品理解著手，懂材料會幫你和作者溝通。還要問職缺是否含現場點交、施工介面與移動工作。"
+    },
+    {
+      "id": "faq-3",
+      "question": "2026 年生成工具能自己畫出能用的展位嗎？",
+      "answer": "可輔助草圖版本、文字草稿及圖面標記。實物尺寸、材料反應與場地授權仍須親核，安裝、測試或法定圖說要由有權的人處理。"
+    },
+    {
+      "id": "faq-4",
+      "question": "談薪要怎麼比工坊和展場？",
+      "answer": "先列固定月薪、保底月數、固定津貼及達成才給的獎金。查原型、材質決定、空間規劃或點交是否納定級調薪。避免把整職當成只重複加工、搬貨或改圖，問能否參與核心。最後同城、同職等、同雇用型態、同工時比，再加進撤展與通勤。"
+    },
+    {
+      "id": "faq-5",
+      "question": "工藝個人接案能套工藝職類薪水嗎？",
+      "answer": "勞動部表看全時受僱，接案要另外按件看交件成本、修改和未收款風險。先列材料和勞動時間，再看作品是否被展場或通路抽成。"
+    },
+    {
+      "id": "faq-6",
+      "question": "綠工藝認證等同從業證照嗎？",
+      "answer": "該徵選著重工藝產品與作品。技能檢定則對特定技術士工種，法定施工或簽章又依個案適用條件核對。三個入口回答不同的聘用問題。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "勞動部職類與成衣、創作藝術行業",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部完整報告表 3 各種材質手工藝職類",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=35"
+        },
+        {
+          "label": "勞動部完整報告表 5 成衣及服飾品製造業欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=47"
+        },
+        {
+          "label": "勞動部完整報告表 5 其他製造業欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=83"
+        },
+        {
+          "label": "勞動部完整報告表 3 設計相關職類",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部完整報告表 19 創作及藝術表演業欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=169"
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "工藝與場地條件原證",
+      "links": [
+        {
+          "label": "工藝中心臺灣綠工藝徵選",
+          "href": "https://twc.ntcri.gov.tw/News_Content.aspx?n=55&s=997"
+        },
+        {
+          "label": "工藝中心臺灣綠工藝認證結果",
+          "href": "https://twc.ntcri.gov.tw/News_Content.aspx?n=55&s=1115"
+        },
+        {
+          "label": "工藝中心臺灣工藝型錄作品主題索引",
+          "href": "https://twc.ntcri.gov.tw/Theme.aspx?n=117&s=316"
+        },
+        {
+          "label": "勞動部工藝技能檢定規範",
+          "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&s=0D948577D7098A69&sms=DD855C7DF840A224"
+        },
+        {
+          "label": "建築物室內裝修管理辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0070148"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "博物館展示與動線工作",
+      "links": [
+        {
+          "label": "國立臺灣歷史博物館處務規程",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170162"
+        },
+        {
+          "label": "國立臺灣博物館處務規程",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0010038"
+        },
+        {
+          "label": "史前館臺灣史前史廳展示設定文章",
+          "href": "https://file.moc.gov.tw/001/Upload/497/relfile/11975/238138/34447a21-78a3-42d1-9ddb-365b3af301b5.pdf#page=3"
+        },
+        {
+          "label": "臺史博策展五把尺",
+          "href": "https://nmtheducation.nmth.gov.tw/storage/files/shares/ebook/%E7%AD%96%E5%B1%95%E5%B7%A5%E5%85%B7%E6%9B%B8_3%E7%AD%96%E5%B1%95%E4%BA%94%E6%8A%8A%E5%B0%BA.pdf#page=9"
+        }
+      ]
+    }
+  ]
+}

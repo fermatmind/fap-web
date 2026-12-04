@@ -1,0 +1,512 @@
+{
+  "pairId": "camera-and-photographic-equipment-repairers-vs-watch-and-clock-repairers",
+  "locale": "zh-CN",
+  "title": "摄影摄像设备修理工 vs 钟表维修工：相机三张里坏一张，手表两小时没走快，谁还得复测",
+  "shortTitle": "摄影摄像设备修理工 vs 钟表维修工",
+  "description": "比较摄影摄像设备修理工和钟表维修工如何用送修、估价、故障复现和复测文件界定维修及交回。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "展演前，相机连拍三张，有一张曝光不对。另一张桌上的机械表两小时没见偏差，送修的人却说它隔夜会走快。\n\n摄影摄像设备修理工把镜头、快门、对焦或测光问题化成可复现的成像记录。钟表维修工围绕机芯、走时、动力及相关功能检视，交分时段的检查和保养结果。两者都要核客户授权与最终质检，但验证的对象及时间条件不同。",
+    "roleA": {
+      "badgeTitle": "摄影摄像设备修理工",
+      "riasecLabel": "霍兰德 RCI",
+      "aliases": "大陆近邻照相器材维修工，雇主另按摄影或摄像机型、部件和授权分工",
+      "keywords": "机身型号、快门、测光、对焦、送修单"
+    },
+    "roleB": {
+      "badgeTitle": "钟表维修工",
+      "riasecLabel": "霍兰德 RCI",
+      "aliases": "大陆职业分类列钟表维修工，品牌服务、独立工坊和制造岗位按雇主任务核",
+      "keywords": "机芯、走时、位置、动力、报价和最终检测"
+    },
+    "interviewBoundaryTitle": "服务柜台的岗位说明，还要追到最终检测",
+    "interviewBoundaryQuestions": [
+      "岗位主要做接机、光路检查、机身拆检还是复测？企业让新人接哪些机型，原厂资料和检测设备谁提供？",
+      "接的是石英、机械、计时复杂表还是老钟？能否参与走时观察、估价确认和质检，售后返修怎样回查？"
+    ],
+    "riasecBoundaryNote": "霍兰德前三项可用来探索喜欢的工作活动。岗位适任、技能、资格和授权各由相应材料确认。"
+  },
+  "topology": {
+    "title": "两份送修说明，分别形成可重放的证据",
+    "summary": "前台查产品和顾客描述，维修工要把它变成具体测试条件。相机同一设置下的偏移、手表在相应时间或位置的偏差是不同证据。客户对新增报价的授权也不能当最终检查。",
+    "ariaLabel": "两份送修说明，分别形成可重放的证据",
+    "leftZoneTitle": "成像设备",
+    "leftSteps": [
+      {
+        "title": "接机并留原条件",
+        "detail": "核机身及镜头型号、附件、可提供影像、现场报告和原设置。明确先做检测还是授权维修。"
+      },
+      {
+        "title": "区分影响来源",
+        "detail": "在受控工位查复现，区分机身、配套镜头和成像设置。保留何时、哪一台和哪个条件发生异常。"
+      },
+      {
+        "title": "交功能复验",
+        "detail": "按受理项目交影像、实测或校验记录，经质检后返还。无覆盖条件留待测，不填全部正常。"
+      }
+    ],
+    "centerZoneTitle": "回到接修工单",
+    "upperBridge": {
+      "title": "摄影侧交",
+      "line1": "机型、设置、复现证据",
+      "line2": "功能复验及缺项"
+    },
+    "lowerBridge": {
+      "title": "钟表侧交",
+      "line1": "表型、项目、时段",
+      "line2": "走时结论及保养范围"
+    },
+    "rightZoneTitle": "表与钟",
+    "rightSteps": [
+      {
+        "title": "识别表型和项目",
+        "detail": "可靠记录表号、机芯类型、现象、拟查功能与获批准的服务范围。"
+      },
+      {
+        "title": "核时段与位置",
+        "detail": "把检查的时段、位置及适用测试条件写进去，注意短时没问题与隔夜现象不是一回事。"
+      },
+      {
+        "title": "交检测与报价",
+        "detail": "保养、走时或外观配件可能分项。若需追加维修，走客户确认，验收由店内有权限人员复核。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "工具都细小，决定返修的证据并不一样",
+    "summary": "看品牌维修站、影像器材服务与钟表工作室这些岗位。如果招聘只说明“精密维修”，问工单主要是成像功能、机芯和走时，还是纯柜台登记。服务报价也要区分工序和零件。",
+    "roleAColumn": "摄影摄像设备修理工",
+    "roleBColumn": "钟表维修工",
+    "expandButtonLabel": "展开其余3项对照",
+    "collapseButtonLabel": "收起其余3项对照",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "独立交付",
+        "roleA": "交相机或摄像设备的故障记录、识别机身镜头的配置、复现测试及维修后相同条件的复验。复杂机型可能将光学调整和电子故障分岗位。",
+        "roleB": "交机械表或钟的机芯与故障记录、维修或保养项目，留拆检结论及实现的走时、功能与交回状态。石英表的电路和动力问题另外判断。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "一线工具",
+        "roleA": "用受理单、对焦测试图、校验工装和图像查看软件，配对应品牌机型资料。光学与电子检查需看自己获准的工作台和机型。",
+        "roleB": "放大工具、表用夹具和部件盘便于识别件号；走时仪或适用记录可比较相应时段的运行。防水测试是部分服务内容，不能拿来替代走时核验。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "真实环境与劝退代价",
+        "roleA": "维修要反复识别细节、近距离观察，并和顾客说明机身与镜头的边界。缺原厂件或故障间歇出现，可能压缩时效，需能接受复测与折返。",
+        "roleB": "长时间在工作台识别小件，清洁、防尘和保管影响质量。贵重物品要留交接和外观，疑难机芯等待备件或技术复核，售后需要能说清服务范围。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "雇主与业务阶段",
+        "roleA": "品牌授权维修点、影像设备服务商、出租及专业器材保障都可能聘用。部分门店只接收并转修，不能从“维修受理”推为工作台检修。",
+        "roleB": "品牌售后、表店及独立维修工位可处理不同机芯与价位。生产线装配或品质抽检有相同工具，却不一定接顾客单、验失败条件或返修。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "批准与签审",
+        "roleA": "客户在授权范围内同意维修，站点按服务政策区分检测、估价与质检。技师可以凭机型结果建议更换，超出委托的修理和收费先核授权。",
+        "roleB": "基础服务、机芯全面保养与外观件报价是不同消费选择。拟超原单时向客户确认，机芯和功能复核由维修站相关人员签，一项检测无异常不替代整机交回。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-6",
+        "dimension": "学历及入行",
+        "roleA": "机电、光学和电子能力可入门，新手先把顾客描述变成机型、部件和可核条件。不在普通办公设备维修训练里假设自己已经会光学与对焦复测。",
+        "roleB": "从部件辨认、走时观察、维护记录进入。上海有钟表维修工技能评价样本，雇主还会按表型、细件管理和质量记录训练，评价与品牌授权分开。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "想往哪边做深",
+        "roleA": "转钟表能带过精细追溯和返修复验，需补机芯与时段判断。只做收件时问能否跟完一个已有记录的相机返修，不要用接单量当技能成绩。",
+        "roleB": "转成像维修则补电子、镜头和对焦条件。如果只做换表带和柜台估价，问能否在带教范围内跟机芯检测和交回，便于形成可审实绩。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "两份记录都尚未覆盖送修报告的条件",
+    "summary": "同一展演的相机和机械表用模拟编号。品牌原件说明受理、分类和最终检测，题面只做记录比对，不拆修或启动设备。",
+    "triggerLabel": "纸面交接：",
+    "triggerBody": "演练 C38 同一机身镜头设置三张测试片，有两张合、一张不合。T19 的走时记录只有两小时，偏差零，受理里写隔夜走快。两台都没有最终质检签名。",
+    "triggerCaveat": "本例相机领班和钟表质检各确认复验记录，获授权技师更新工单。若增加维修项目或费用，还要先由送修方确认。",
+    "rows": [
+      {
+        "stage": "查相机复现条件",
+        "roleLabel": "摄影摄像设备修理工",
+        "tone": "roleA",
+        "verifiedFacts": "有固定设置，同组可识别失败一次。",
+        "openGaps": "失败还未解释，维修项目与最终复验状态未知。",
+        "actionAndApproval": "保留三张结果和原设置，由相机领班核复测，授权技师更新。"
+      },
+      {
+        "stage": "查走时证据范围",
+        "roleLabel": "钟表维修工",
+        "tone": "roleB",
+        "verifiedFacts": "短时记录有两小时和零偏差，受理报告另写隔夜。",
+        "openGaps": "隔夜的测试记录仍空。",
+        "actionAndApproval": "保留原描述，报钟表质检核所需时段；授权技师据确认数据留档。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "给展务交回前要有哪份决定",
+    "recoveryAcceptanceCriteria": "同一受理单能追到最终有效复测条件、签认角色和获准维修范围。有一项未覆盖就继续挂待测，不把未授权的追加项目写成已经做。",
+    "defenseLayerNote": "复测与维修报价分别通过各自凭据，短时状态与长时投诉原样保存。"
+  },
+  "payAndCerts": {
+    "title": "分清技师工资与客户维修报价",
+    "summary": "保养及维修价格是顾客面对的报价。技师报酬要单独查合同及门店是否区分基础工位、复杂件和质检。",
+    "salaryHeading": "把两份书面待遇换成同一口径",
+    "salaryBody": "国家统计局2025年表2全国城镇非私营居民服务、修理和其他服务业税前年平均工资70,226元，以元/年计。它是行平均代理，不是相机、钟表两种工资；同一门类没有两套数，不能相减。若聘用主体主营零售、制造或其他服务，先看其行业。\n\n相机维修合同可有固定、品牌或技能级别、工单质效及返修奖罚。钟表岗位也可有固定、保养项目绩效或门店补贴。配件、耗材和售出服务费并非个人工资，明确保修返修和顾客不同意报价的工时怎样结。\n\n用税前保证月薪乘保证发薪月数，加合同另外列出的保证项目。按同城同级查加班、复测耗时和个人工位费用，客户评价、接单或质检绩效另写兑现条件与周期。",
+    "certs": [
+      {
+        "name": "品牌维修认定与产品保修",
+        "officialScope": "相机品牌公开资料会核产品型号、机身编号、维修要求和相应保修材料，授权点按品牌条件认定。",
+        "workplaceBoundary": "品牌授权对应服务网络和适用产品，并非给个人统一维修执照。用户同意范围和门店质检权分别核。",
+        "verificationTips": "问门店是接机转送还是可做指定机型的检测、校验和质检。",
+        "officialLinks": [
+          {
+            "label": "佳能中国 · 摄影设备送修政策",
+            "href": "https://www.canon.com.cn/supports/policy/5364.html",
+            "note": "数码相机、镜头和摄像机段，型号、机身编号、维修要求与参考影像。"
+          },
+          {
+            "label": "佳能中国 · 服务网络",
+            "href": "https://www.canon.com.cn/supports/servicenet/index-1.html",
+            "note": "维修店与维修受理店的范围，品牌授权样本。"
+          },
+          {
+            "label": "索尼中国 · 服务收费分类",
+            "href": "https://service.sony.com.cn/content/casch/serviceinfo/servicepolicy.html",
+            "note": "表内微单照相机、镜头等服务分类，只证品牌流程。"
+          }
+        ]
+      },
+      {
+        "name": "钟表维修技能评价与服务类别",
+        "officialScope": "上海人社网站转载钟表维修工社会化职业技能评价。品牌维修资料分别列基本服务、全面保养与最终检测。",
+        "workplaceBoundary": "地方评价例证说明可评价技能。工位、机芯、耗材与质保按雇主和授权政策核；生产装调经验要看是否能转服务流程。",
+        "verificationTips": "问能否跟一份接修、估价、复测和回退记录，哪位师傅或质检人员签确认。",
+        "officialLinks": [
+          {
+            "label": "上海人社转载 · 钟表维修工评价通知",
+            "href": "https://rsj.sh.gov.cn/tzyjndjpj_17837/20250821/t0035_1435085.html",
+            "note": "2025年上海社会化职业技能评价通知及行业协会附件，仅作历史样本。"
+          },
+          {
+            "label": "泰格豪雅中国 · 公开维修服务表",
+            "href": "https://www.tagheuer.com/assets/downloads/2025/Services_Prices/THSERVICES_CN_public_prices_CHS_2025_07.pdf#page=1",
+            "note": "物理第1页表款和服务分类，第2页基本服务、机芯全面保养及最终检测。"
+          },
+          {
+            "label": "中国职业分类大典 · 照相器材与钟表维修",
+            "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=279",
+            "note": "2022年版物理第279页，4-12-04-06照相器材维修工与4-12-04-03钟表维修工，作为在地任务与称谓参照。"
+          },
+          {
+            "label": "中国职业分类大典 · 钟表及计时仪器制造",
+            "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=525",
+            "note": "物理第525页，6-26-01-02描述制造和装调，服务维修另列。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把工作职责写成两句面试反问",
+    "interviewChecklistQuestions": [
+      {
+        "label": "摄影摄像设备修理工",
+        "question": "岗位主要做接机、光路检查、机身拆检还是复测？企业让新人接哪些机型，原厂资料和检测设备谁提供？"
+      },
+      {
+        "label": "钟表维修工",
+        "question": "接的是石英、机械、计时复杂表还是老钟？能否参与走时观察、估价确认和质检，售后返修怎样回查？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "看你能否把故障变成可查的一段记录",
+    "summary": "把书面顾客描述、当前复测范围和未测部分分栏，再比较愿意久坐观察的对象。工具与授权分别核。",
+    "skillsHeading": "技能准备",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "写可复现条件",
+        "summary": "型号、附件、原设置与影像来源对得上。",
+        "interviewQuestions": [
+          "相机有时曝光不稳，维修站如何保留原现象？"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "记录走时时长",
+        "summary": "写表型、时段和项目，不把两小时结果拿来保证隔夜。",
+        "interviewQuestions": [
+          "钟表最终检测记录由谁审核和保存？"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "记授权的范围",
+        "summary": "可区分保修单、报价单和制成后的检测报告。",
+        "interviewQuestions": [
+          "遇到超报价换件，怎样留客户确认与旧件去向？"
+        ]
+      }
+    ],
+    "conditionsHeading": "工作条件",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "能受细节和久坐",
+        "summary": "查连续观察时间、灯光、放大设备和轮休。",
+        "interviewQuestions": [
+          "同台做精细检测能否和柜台轮岗？"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "能接受返修",
+        "summary": "相同描述可能在不同条件出现，复测需加时间。",
+        "interviewQuestions": [
+          "不复现的当次怎样记，谁与客户沟通？"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "愿意保管贵重件",
+        "summary": "送修附件和旧零件要依编号保留。",
+        "interviewQuestions": [
+          "接件、拆件与返还各有谁签？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "请看两份去标识的维修回执，确认新人能做的工位以及发生售后争议时谁核。"
+    ],
+    "crossTrackNote": "喜欢小件或相机并不直接回答愿不愿意做重复验证、写证据和回访。",
+    "offlinePrintHint": "把物品、使用条件、已查、未查和签认人各画一格。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟写一张送修复测卡",
+    "summary": "五分钟任选一轨。只交一张纸面卡，判断所选物品能否放行。只用公开服务字段及自编记录。",
+    "publicLinksHeading": "可对照的公开原件：",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "可离线重做的题面：",
+    "factSummary": "佳能服务政策列产品型号、机身编号、维修要求和参考影像。泰格豪雅中国服务表列表款、服务类别及最终检测；品牌要求不可跨到其他商品。\n\n演练：C38 同一设置三次拍摄，符合两次、偏离一次；T19两小时走时偏差零，送修报告说隔夜走快。两件均无最终质检。相机领班核复测，钟表质检核走时范围；获授权技师按批准结果更新。没有新增维修授权。",
+    "publicLinks": [
+      {
+        "label": "佳能中国 · 摄影设备送修政策",
+        "href": "https://www.canon.com.cn/supports/policy/5364.html",
+        "note": "数码相机、镜头和摄像机段，型号、机身编号、维修要求与参考影像。"
+      },
+      {
+        "label": "泰格豪雅中国 · 公开维修服务表",
+        "href": "https://www.tagheuer.com/assets/downloads/2025/Services_Prices/THSERVICES_CN_public_prices_CHS_2025_07.pdf#page=1",
+        "note": "物理第1页表款和服务分类，第2页基本服务、机芯全面保养及最终检测。"
+      }
+    ],
+    "taskA": {
+      "title": "A轨交相机复测卡",
+      "instruction": "写两件状态和相机配置范围，判断相机能否交回，标下一步与批准路径。"
+    },
+    "taskB": {
+      "title": "B轨交走时复测卡",
+      "instruction": "写两件状态，判断短时是否覆盖投诉；列报告、时长和走时质检路径。"
+    },
+    "rubricTitle": "按所选轨道自检",
+    "rubricPassRule": "每轨检查四项，两条共用项加上所选轨的两条专属项。",
+    "rubricItems": [
+      "共用：C38同设置，三次两符合一次偏离。",
+      "共用：T19两小时偏差零，隔夜报告未核；两件无最终质检。",
+      "A轨：保留设置及三次证据，相机当前不能放行。",
+      "A轨：相机领班核复测，获授权技师才更新。",
+      "B轨：两小时未覆盖隔夜，保留原报告和两小时时段。",
+      "B轨：钟表质检确认观察范围和结果，获授权技师更新。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "C38同一设置三次，符合两次偏离一次。T19两小时偏差零，隔夜走快没核，两件也无最终质检。相机先不放行，保存原机身镜头设置与三张对应结果，交相机领班确认复测和签认，等获授权技师按批准结果更新工单，暂不增修。下一次复测须能追回每张记录的来源。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "T19两小时偏差零，没覆盖报告里的隔夜走快。C38同设置三次两次合一次偏离；两件无最终质检。钟表先留原报告及两小时时段，待钟表质检确认后续所需范围，等所需数据和质检签认后由获授权技师更新，不先交回也不加维修。",
+    "collapseAnswersInitially": true
+  },
+  "tools": {
+    "title": "选一个眼下需要的入口",
+    "summary": "拿到维修招聘先看做工作台还是做柜台，再看自己愿意验证哪类结果。",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "探索兴趣",
+        "meta": "60题",
+        "tone": "roleB",
+        "title": "霍兰德职业兴趣测试",
+        "description": "看对仪器、观测、动手和客户沟通的活动兴趣。",
+        "purposeHint": "还在找愿意接触的工作活动时使用。",
+        "ctaLabel": "测职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-assessment",
+        "badge": "核工作条件",
+        "meta": "94题",
+        "tone": "accent",
+        "title": "职业测试",
+        "description": "核久坐、返修与保管责任是否符合工作偏好。",
+        "purposeHint": "对实际工作方式仍有疑问时使用。",
+        "ctaLabel": "打开职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare-careers",
+        "badge": "比较职业",
+        "meta": "简中",
+        "tone": "neutral",
+        "title": "把候选岗位并排比较",
+        "description": "将相机售后、钟表维修与其他精密工位并排。",
+        "purposeHint": "已有相邻职业候选时使用。",
+        "ctaLabel": "打开双岗对比",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "exploration-worksheet",
+        "badge": "记录行动",
+        "meta": "简中",
+        "tone": "roleA",
+        "title": "留下一次访谈准备",
+        "description": "记录一项想跟完的维修和一次质检问题。",
+        "purposeHint": "已有岗位说明或纸面练习时使用。",
+        "ctaLabel": "打开探索工作表",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "继续读单岗职业档案",
+    "profileLinks": [
+      {
+        "label": "摄影摄像设备修理工职业档案",
+        "href": "/zh/career/jobs/camera-and-photographic-equipment-repairers"
+      },
+      {
+        "label": "钟表维修工职业档案",
+        "href": "/zh/career/jobs/watch-and-clock-repairers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "摄影摄像设备修理和办公设备维修有什么区别？",
+      "answer": "看最终需恢复什么。摄影设备要核成像及机身镜头联动、曝光、对焦或相关功能。一般办公设备经验能带来排查思路，不能代替专业校验。"
+    },
+    {
+      "id": "faq-2",
+      "question": "修钟表跟制造或装表会用到相同技能吗？",
+      "answer": "小件辨识和装配习惯可以互通。维修需要接住送修现象、不明历史、客户授权与复测；制造更多跟规格及工序验收，要按岗位交件区分。"
+    },
+    {
+      "id": "faq-3",
+      "question": "换了零件都需要客户再批准吗？",
+      "answer": "先读原委托、保修和品牌服务条款。原授权未覆盖的项目、范围或费用，应由有权人员按规则给出报价或解释，请客户确认后办。"
+    },
+    {
+      "id": "faq-4",
+      "question": "想从柜台转检修，作品集放什么？",
+      "answer": "一份匿名受理、故障复现和复测闭环，比只贴拆装照片更容易解释你能交的结果。真实仪器、样机和保修件按企业带教授权。"
+    },
+    {
+      "id": "faq-5",
+      "question": "同城同级怎么比两种维修 Offer？",
+      "answer": "书面列固定、工单奖、返修与质检绩效、班次，折算全年保底。相机看独立机型复测和复杂件是否进档，钟表看机芯、走时和质检如何定级。只转送件或只换表带要分别核有无核心工位。比较同城同级时另列返修工时、耗材和工具费。"
+    },
+    {
+      "id": "faq-6",
+      "question": "2026年AI能代替相机和钟表维修吗？",
+      "answer": "自动工具可整理受理照片、标相同型号和查找记录缺口，影像与走时数据可按工序对照。实际部件、测试环境、客户授权和最终签认需要操作者保证，自动摘要不能顶替检测。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "exercise",
+      "title": "试做原件",
+      "links": [
+        {
+          "label": "佳能中国 · 摄影设备送修政策",
+          "href": "https://www.canon.com.cn/supports/policy/5364.html",
+          "note": "数码相机、镜头和摄像机段，型号、机身编号、维修要求与参考影像。"
+        },
+        {
+          "label": "泰格豪雅中国 · 公开维修服务表",
+          "href": "https://www.tagheuer.com/assets/downloads/2025/Services_Prices/THSERVICES_CN_public_prices_CHS_2025_07.pdf#page=1",
+          "note": "物理第1页表款和服务分类，第2页基本服务、机芯全面保养及最终检测。"
+        }
+      ]
+    },
+    {
+      "id": "work-and-rules",
+      "title": "工作任务、资格及工资口径",
+      "links": [
+        {
+          "label": "佳能中国 · 摄影设备送修政策",
+          "href": "https://www.canon.com.cn/supports/policy/5364.html",
+          "note": "数码相机、镜头和摄像机段，型号、机身编号、维修要求与参考影像。"
+        },
+        {
+          "label": "佳能中国 · 服务网络",
+          "href": "https://www.canon.com.cn/supports/servicenet/index-1.html",
+          "note": "维修店与维修受理店的范围，品牌授权样本。"
+        },
+        {
+          "label": "索尼中国 · 服务收费分类",
+          "href": "https://service.sony.com.cn/content/casch/serviceinfo/servicepolicy.html",
+          "note": "表内微单照相机、镜头等服务分类，只证品牌流程。"
+        },
+        {
+          "label": "泰格豪雅中国 · 公开维修服务表",
+          "href": "https://www.tagheuer.com/assets/downloads/2025/Services_Prices/THSERVICES_CN_public_prices_CHS_2025_07.pdf#page=1",
+          "note": "物理第1页表款和服务分类，第2页基本服务、机芯全面保养及最终检测。"
+        },
+        {
+          "label": "上海人社转载 · 钟表维修工评价通知",
+          "href": "https://rsj.sh.gov.cn/tzyjndjpj_17837/20250821/t0035_1435085.html",
+          "note": "2025年上海社会化职业技能评价通知及行业协会附件，仅作历史样本。"
+        },
+        {
+          "label": "O*NET · 摄影摄像设备修理工",
+          "href": "https://www.onetonline.org/link/summary/49-9061.00#Tasks",
+          "note": "固定职业工作任务参照；大陆聘用与岗位权限另核。"
+        },
+        {
+          "label": "O*NET · 钟表维修工",
+          "href": "https://www.onetonline.org/link/summary/49-9064.00#Tasks",
+          "note": "固定职业工作任务参照；大陆聘用与岗位权限另核。"
+        },
+        {
+          "label": "中国职业分类大典 · 照相器材与钟表维修",
+          "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=279",
+          "note": "2022年版物理第279页，4-12-04-06照相器材维修工与4-12-04-03钟表维修工，作为在地任务与称谓参照。"
+        },
+        {
+          "label": "中国职业分类大典 · 钟表及计时仪器制造",
+          "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=525",
+          "note": "物理第525页，6-26-01-02描述制造和装调，服务维修另列。"
+        },
+        {
+          "label": "国家统计局 · 2025年城镇单位工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表2，全国城镇非私营单位分行业税前年平均工资。"
+        }
+      ]
+    }
+  ]
+}

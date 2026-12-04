@@ -1,0 +1,593 @@
+{
+  "pairId": "lodging-managers-vs-manicurists-and-pedicurists",
+  "locale": "en",
+  "title": "Lodging Managers vs. Manicurists and Pedicurists: A Nail Appointment Before Checkout",
+  "description": "Compare scheduling rooms and people with delivering nail services, including U.S. credentials, variable earnings and a quick service handoff.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A hotel guest has time for one more appointment before leaving. Can the desk move checkout, and can the technician finish the requested service before then? The hotel manager checks the room schedule, staffing and authority to make the promise. The manicurist or pedicurist checks the service requested, appointment time and station readiness, then does the work within their professional scope. If both roles appeal, decide whether you want to coordinate the entire guest stay or build a specialized skill you use with one client at a time.\n\nHotels need managers with very different scopes, from general managers to department leads. Nail technicians may work in a salon, spa or another authorized setting. A resort can have both roles under one roof while keeping the room and salon schedules separate.",
+    "roleA": {
+      "badgeTitle": "Lodging Managers",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Hotel manager, lodging general manager, front-office manager where duties fit",
+      "keywords": "Property management system, room status, housekeeping board, late checkout"
+    },
+    "roleB": {
+      "badgeTitle": "Manicurists and Pedicurists",
+      "riasecLabel": "Holland RCS",
+      "aliases": "Nail technician, manicurist, pedicurist",
+      "keywords": "Nail specialty license, service menu, station readiness, sanitation log"
+    },
+    "interviewBoundaryTitle": "Ask for one actual handoff",
+    "interviewBoundaryQuestions": [
+      "Who can extend checkout, and what must housekeeping know before the desk confirms it?",
+      "Who verifies appointment length, station readiness and which services my license and salon allow?"
+    ],
+    "riasecBoundaryNote": "Holland interests describe task preferences. Look separately at training, state licensing and the work you can perform."
+  },
+  "topology": {
+    "title": "Two schedules describe the same guest’s day",
+    "summary": "One team decides when a room can be released. The other decides when a requested service can be completed.",
+    "ariaLabel": "Three hotel steps and three salon steps linked by a guest deadline",
+    "leftZoneTitle": "Hotel operations",
+    "leftSteps": [
+      {
+        "title": "Read the room queue",
+        "detail": "Check the current room status, next arrival and staffing. Read any late checkout request with the property’s policy."
+      },
+      {
+        "title": "Set a defensible plan",
+        "detail": "Agree with housekeeping and the authorized desk lead on an actual checkout time and turnaround. Keep outstanding approvals visible."
+      },
+      {
+        "title": "Give one consistent answer",
+        "detail": "Update the assigned record and tell the guest what is confirmed. Handoff notes keep the next shift from relying on a promise it cannot verify."
+      }
+    ],
+    "centerZoneTitle": "Guest’s deadline",
+    "upperBridge": {
+      "title": "Hotel to salon",
+      "line1": "Share the guest’s confirmed time constraint.",
+      "line2": "Keep any proposed extension marked as pending."
+    },
+    "lowerBridge": {
+      "title": "Salon to hotel",
+      "line1": "Return the service start and finish the salon can support.",
+      "line2": "The salon does not approve checkout."
+    },
+    "rightZoneTitle": "Nail service",
+    "rightSteps": [
+      {
+        "title": "Confirm the service request",
+        "detail": "Review the requested service, appointment time and any policy issues that affect what you can responsibly accept."
+      },
+      {
+        "title": "Check the station and schedule",
+        "detail": "Confirm a suitable station, required preparations and enough time for the whole appointment. A gap on the booking screen is only one input."
+      },
+      {
+        "title": "Deliver and close the record",
+        "detail": "Perform authorized work with client agreement. Record the service and prepare the station for the next booking."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Where the work differs",
+    "summary": "Five opening rows cover the daily job. Three more show entry, performance and crossover.",
+    "roleAColumn": "Lodging Managers",
+    "roleBColumn": "Manicurists and Pedicurists",
+    "expandButtonLabel": "Show 3 more: Entry path, Performance feedback and Career crossover",
+    "collapseButtonLabel": "Hide Entry path, Performance feedback and Career crossover",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Main deliverable",
+        "roleA": "A reliable room and guest-service plan through the shift. The next person knows which rooms are occupied, which commitments still stand and which issue needs a supervisor. At larger properties, leaders may own a department instead of every guest interaction.",
+        "roleB": "An agreed manicure or pedicure completed within scope and a station ready for the next client. Confirm the service, use the appropriate tools and maintain records required by the workplace. When an appointment changes, preserve an accurate service and timing record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "places",
+        "dimension": "Employers and settings",
+        "roleA": "Motel, hotel, resort and other lodging employers differ in size. A limited-service property can put room and desk decisions close together. A large resort can divide them among front office, housekeeping and revenue teams.",
+        "roleB": "Salons, spas and other authorized settings can put independent operators and employees under differing arrangements. A hotel spa may share a guest relationship but handles service staffing and the treatment schedule separately.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "A property management system (PMS), reservations calendar, housekeeping board, guest notes and staffing plan. Read room status and next arrival alongside policy. Cloudbeds documentation distinguishes late-checkout information from the live availability decision.",
+        "roleB": "Use a service menu, appointment book, station supplies, manicure or pedicure tools and sanitation records as required by the salon. A tool or station that is unavailable changes what can be offered even when time appears on the calendar.",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "Approval and boundaries",
+        "roleA": "An authorized desk lead or manager can approve exceptions within property policy. Housekeeping confirms scheduling facts, and the manager decides if the combined plan is workable before anyone promises an extension.",
+        "roleB": "A licensed professional controls what they can perform. The salon sets appointment and product policies, while applicable state rules set practice requirements. A guest’s urgency does not change service scope or station preparedness.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and deal-breakers",
+        "roleA": "Lodging can require evenings, nights, weekends, holidays and being available when problems cross departments. Compare the actual coverage arrangement and whether a duty manager handles overnight issues. Guests may bring complaints at the busiest moment.",
+        "roleB": "Expect hands-on, close work with clients and repetitive positioning. OSHA identifies ergonomic, chemical and biological hazards in nail salons. Ask about ventilation, breaks, staffing and the time allowed between appointments, especially in a fully booked day.",
+        "defaultVisible": true
+      },
+      {
+        "id": "training",
+        "dimension": "Entry path",
+        "roleA": "BLS describes experience-led, certificate or associate and bachelor’s routes. Look at how a front-desk supervisor learns staffing, room decisions and service recovery before becoming responsible for a property.",
+        "roleB": "Check the jurisdiction’s training and exams and how long a license takes. California and New York show different hour requirements for their school-based pathways. Confirm scope and approval independently of any salon’s hiring promise.",
+        "defaultVisible": false
+      },
+      {
+        "id": "performance",
+        "dimension": "Performance feedback",
+        "roleA": "Review room readiness, stay issues and team follow-through together. Ask what the employer credits as good performance when occupancy rises and staff or rooms are constrained.",
+        "roleB": "Time, service quality, client requests and station readiness can all influence day-to-day work. Ask which service mix the salon assigns and whether time to prepare and close an appointment is covered.",
+        "defaultVisible": false
+      },
+      {
+        "id": "move",
+        "dimension": "Career crossover",
+        "roleA": "Service recovery and scheduling skills can transfer to a spa desk or operations position. A hotel title does not authorize hands-on nail services.",
+        "roleB": "Client communication and a repeat booking schedule transfer to hospitality. Property operations still require experience with staffing, room inventory and cross-department decisions.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An appointment request arrives during a busy departure window",
+    "summary": "At an illustrative hotel, a guest asks for a nail appointment and thirty extra minutes in their room. The hotel’s next arrival already constrains housekeeping. The salon can see openings, but only one fits the guest’s chosen service.",
+    "triggerLabel": "What needs approval: ",
+    "triggerBody": "The lobby team logs a requested extension and checks the room turn. The salon states a feasible appointment with a time limit. Both teams wait for their own confirmations.",
+    "triggerCaveat": "These are invented property and salon rules that demonstrate role ownership. A live guest booking follows the property’s actual policies.",
+    "rows": [
+      {
+        "stage": "Check room readiness",
+        "roleLabel": "Lodging manager",
+        "tone": "roleA",
+        "verifiedFacts": "The room is booked for another arrival, and housekeeping has a planned turnover window.",
+        "openGaps": "The later departure request still needs a decision.",
+        "actionAndApproval": "The duty manager checks housekeeping’s capacity and records the approved checkout before the desk can confirm it."
+      },
+      {
+        "stage": "Check service readiness",
+        "roleLabel": "Manicurist or pedicurist",
+        "tone": "roleB",
+        "verifiedFacts": "One appointment has enough time for the selected service if the station is ready.",
+        "openGaps": "The guest has yet to accept, and the salon has yet to complete its booking.",
+        "actionAndApproval": "The technician confirms service readiness within their own scope. The authorized scheduler records the accepted slot."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What both teams can confirm",
+    "recoveryAcceptanceCriteria": "The guest receives a confirmed checkout time and a separately confirmed service with an end time. Each team records its own status and next owner. If either time changes, recheck the original promise before issuing a new one.",
+    "defenseLayerNote": "The correct handoff is a real constraint the other person can use, such as latest finish time. It is independent of approval of the other service."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay, licenses and entry cash flow",
+    "summary": "The employee wage tables answer one part. Actual pay depends on the property or salon and how the arrangement treats volume, tips and paid time.",
+    "salaryHeading": "Read the employee wages first",
+    "salaryBody": "The lodging manager median sits above the nail employee group’s 90th percentile, but lower lodging wages overlap higher nail wages. BLS May 2025 national annual employee wages at the 10th, 25th, 50th, 75th and 90th percentiles are $40,070, $49,530, $69,250, $94,030 and $128,880 for Lodging Managers (11-9081) and $28,920, $34,010, $35,760, $41,650 and $50,140 for Manicurists and Pedicurists (39-5092). Both are exact national occupational rows in the same period and annual U.S. dollars. The $33,490 median difference compares those rows alone. BLS also reports a $17.19 median hourly wage for nail employees in May 2025. The annual estimates use a standard 2,080-hour year. Actual earnings depend on paid hours, especially for part-time work. OEWS includes reported tips, excludes self-employed people, benefits and overtime premiums, and cannot establish what someone who rents a station takes home.\n\nAn employed lodging manager may receive salary, approved property-performance incentives and different terms for coverage. A nail employee may have hours, commissions or tips under the written arrangement. If you rent a station or are self-employed, receipts are business revenue. Account for station rent, tools, supplies, training, insurance, cancellations and administrative time. A booked service price is different from the technician’s earnings, and a hotel room rate is different from the manager’s income.\n\nPut same-city offers at comparable hours and scope on one sheet: guaranteed cash, hours available, incentives, tips if relevant, expenses, benefits and unpaid time. Then place training paths on the same five-year calendar. A hotel role may build through paid desk work or a funded program. A nail route may include approved schooling, exams and a delay until the license arrives. Use net tuition, supplies, licensing and actual paid dates to compare how much cash you could retain at each stage.",
+    "certs": [
+      {
+        "name": "Lodging management training",
+        "officialScope": "BLS identifies relevant work experience, certificate or associate study and bachelor’s preparation as entry routes.",
+        "workplaceBoundary": "Employer delegation controls room, cash and staffing decisions. A degree alone does not establish which exceptions you can approve.",
+        "verificationTips": "Ask what a new manager can own before the end of the first season.",
+        "officialLinks": [
+          {
+            "label": "BLS Lodging Managers",
+            "href": "https://www.bls.gov/ooh/management/lodging-managers.htm"
+          }
+        ]
+      },
+      {
+        "name": "California and New York individual nail licenses",
+        "officialScope": "California describes 400 hours for a school-based manicurist exam pathway. New York has a 250-hour approved-school pathway plus its written and practical exams, with separate routes in the published requirements.",
+        "workplaceBoundary": "The required practice credential belongs to the worker and state path. Verify any title, scope and workplace requirements separately.",
+        "verificationTips": "Check your exact training and state rather than applying the numbers to every applicant.",
+        "officialLinks": [
+          {
+            "label": "California Board manicure licensing FAQs",
+            "href": "https://www.barbercosmo.ca.gov/forms_pubs/publications/faqs.shtml"
+          },
+          {
+            "label": "New York Nail Specialty license routes",
+            "href": "https://dos.ny.gov/get-nail-specialty-license"
+          }
+        ]
+      },
+      {
+        "name": "Workplace safety and station standards",
+        "officialScope": "NIOSH covers product exposures and work positions in nail salons. OSHA’s nail salon guidance also addresses chemical, ergonomic and biological hazards.",
+        "workplaceBoundary": "Workplace policies and state rules govern how the salon keeps stations ready. A lodging supervisor handles staffing and occupancy, not professional nail service decisions.",
+        "verificationTips": "Ask where staff record readiness and how they raise an unsafe or unavailable condition.",
+        "officialLinks": [
+          {
+            "label": "CDC NIOSH nail technician health and safety",
+            "href": "https://www.cdc.gov/niosh/nail-technicians/about/"
+          },
+          {
+            "label": "OSHA nail salon worker safety overview",
+            "href": "https://www.osha.gov/nail-salons"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Offer questions",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Hotel schedule",
+        "question": "What hours are covered by salary, and how is after-hours manager coverage shared?"
+      },
+      {
+        "label": "Salon earnings",
+        "question": "How does the agreement handle idle time, supplies, tips, commissions and cancellations?"
+      },
+      {
+        "label": "Paid entry",
+        "question": "When do training, permits or licenses allow paid work, and who pays to get them?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and working conditions",
+    "summary": "Use one example from each column. Decisions about training and working hours stay separate.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Working conditions",
+    "skillsOptions": [
+      {
+        "id": "room",
+        "track": "roleA",
+        "label": "Read a room turnaround",
+        "summary": "Translate a room status and next arrival into a desk handoff with one named decision owner.",
+        "interviewQuestions": [
+          "What record does the next shift depend on?"
+        ]
+      },
+      {
+        "id": "service",
+        "track": "roleB",
+        "label": "Review service timing",
+        "summary": "Identify the service, ready station and real finish time from a paper schedule.",
+        "interviewQuestions": [
+          "How does the salon protect preparation time?"
+        ]
+      },
+      {
+        "id": "verify",
+        "label": "Keep confirmation separate",
+        "summary": "Write what was asked, what is confirmed and who can close what remains open.",
+        "interviewQuestions": [
+          "Where are unapproved changes recorded?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "large",
+        "track": "roleA",
+        "label": "Manage demand from multiple teams",
+        "summary": "Check the size of the property, required coverage and escalation support.",
+        "interviewQuestions": [
+          "What happened in a busy checkout period last week?"
+        ]
+      },
+      {
+        "id": "work",
+        "track": "roleB",
+        "label": "Assess a physical workday",
+        "summary": "Consider body positioning, breaks and the quality of the salon’s work environment.",
+        "interviewQuestions": [
+          "How do staff handle a schedule with no slack?"
+        ]
+      },
+      {
+        "id": "part",
+        "label": "Decide what income pattern fits",
+        "summary": "Check written earnings and benefit terms before comparing a staff job and a station rental.",
+        "interviewQuestions": [
+          "Which costs and waiting hours are mine?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can you show me a representative day or redacted record?"
+    ],
+    "crossTrackNote": "Choose a role where you can do the work and sustain its schedule.",
+    "offlinePrintHint": "Save the precise question you will ask in your next call."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes before checkout",
+    "summary": "Choose one track and read the invented records below. They include everything you need to decide. Write only a note about timing or authorization. A reservation update or nail service is outside this paper exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Cloudbeds late-checkout information",
+        "href": "https://myfrontdesk.cloudbeds.com/hc/en-us/articles/218513077-Update-arrival-departure-and-late-check-out-information",
+        "note": "The public guide shows the late-checkout field. The paper record supplies the approved time and room capacity."
+      },
+      {
+        "label": "Zenoti front desk appointment book",
+        "href": "https://answers.zenoti.com/help/v2/front-desk-appointment-book/front-desk-appointment-book-overview.html",
+        "note": "The appointment card shows service, provider, time and status. Use those fields and the paper inputs to write the offer."
+      }
+    ],
+    "factSummaryHeading": "Paper inputs: ",
+    "factSummary": "Room H-3 has noon checkout and a 13:15 next arrival. Housekeeping needs the room by 12:30, and the duty manager approved 12:30 checkout. Only the duty manager can approve a later time. The desk must forward any new request rather than promise what the record does not allow.\n\nThe salon has a ready station and an authorized technician. The same H-3 guest with approved 12:30 checkout requested a 25-minute basic manicure. One appointment starts at 11:55 and another starts at 12:15. The salon has enough capacity for the requested service in both slots. The guest has yet to accept an appointment, and the salon clerk confirms the time when accepted.",
+    "taskA": {
+      "title": "Track A — Inform the desk",
+      "instruction": "Spend one minute reading, three minutes drafting a room handoff and one minute checking it. Include checkout, housekeeping, next arrival and the person who can approve another change."
+    },
+    "taskB": {
+      "title": "Track B — Select one appointment",
+      "instruction": "Spend one minute reading, three minutes calculating both finish times and drafting an offer, and one minute checking it. Identify which slot fits the H-3 guest’s approved 12:30 checkout and how the guest and clerk confirm it."
+    },
+    "rubricTitle": "Review your record",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track and meet both common checks and both checks for your selected track.",
+    "rubricItems": [
+      "Common: Mark approved information and pending items separately.",
+      "Common: Preserve each team’s approval boundary.",
+      "Track A: Record the 12:30 approved release and 13:15 arrival.",
+      "Track A: Route any later checkout request to the duty manager.",
+      "Track B: Compare 12:20 and 12:40 against the same guest’s 12:30 checkout. Pick 11:55 with ten minutes to spare.",
+      "Track B: Keep the appointment open until guest acceptance and clerk confirmation."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "H-3 is approved for checkout at 12:30, when housekeeping needs the room. The next arrival is 13:15. I would update the desk handoff to use the approved time and preserve the turnaround information. If the guest asks for a later checkout, send the request to the duty manager and keep it pending until the manager makes a decision. The salon can separately offer its own service time.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The 11:55 start finishes at 12:20 and the 12:15 start finishes at 12:40. Offer 11:55 for the requested 25-minute basic manicure at the ready station. The H-3 guest’s approved checkout is 12:30. The earlier slot leaves ten minutes, and the later slot runs ten minutes over. Mark the slot as offered until the guest accepts and the salon clerk confirms it. I would keep the existing checkout time and avoid suggesting a change on the salon record."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks",
+    "title": "Build four weeks of hotel and salon coordination artifacts",
+    "summary": "Practice with invented schedules, blank forms and public references, using no real bookings or hands-on services.",
+    "tracks": [
+      {
+        "id": "hotel",
+        "title": "Room and desk operations",
+        "badge": "Lodging",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use Cloudbeds’s public categories to sketch a fictitious arrival, stay and departure board. Make fourteen room entries and show which facts are confirmed by which worker."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draft a housekeeping handoff for a toy schedule with one unavailable room. Name which entries change, who can approve them and the new review time."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a brief comparing two staffing plans during a convention arrival. List their different unresolved coverage needs and identify who must review them."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build a one-page weekly report from your fictitious board. Have someone trace each room commitment to an owner, status and version."
+          }
+        ]
+      },
+      {
+        "id": "salon",
+        "title": "Service appointment readiness",
+        "badge": "Nail service",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create a mock service menu with timing blocks and administrative eligibility. Use state information to explain which service examples require a credential, without demonstrating them."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draw a model appointment calendar with five booking requests, two resources and explicit gaps. Verify time and station constraints for each booking."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a station readiness form informed by OSHA’s categories. Create three administrative scenarios that need attention and state who verifies each one."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a before-and-after appointment handoff when a fictitious client changes a booking. Record revised timing, cancellation status and the approval owner."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose your next career step",
+    "summary": "Use one tool based on what you still need to decide.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Find out whether hands-on services or coordinating teams is the activity you want to try.",
+        "purposeHint": "Name an activity to explore.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Check what you want from a workday, including pace and hours.",
+        "purposeHint": "Identify a work condition to verify.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Career Compare",
+        "description": "Compare one of these roles with a different guest-service or skilled-care occupation.",
+        "purposeHint": "Put a different pair side by side.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record an action",
+        "meta": "Career exploration worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Record a licensing question, salary term or work condition to verify.",
+        "purposeHint": "Record one observation and a follow-up.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the two occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Lodging Managers",
+        "href": "/en/career/jobs/lodging-managers"
+      },
+      {
+        "label": "Manicurists and Pedicurists",
+        "href": "/en/career/jobs/manicurists-and-pedicurists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "scope",
+      "question": "Which role can change checkout or the service time?",
+      "answer": "The authorized hotel team approves checkout. The authorized salon team controls appointments and service readiness. A resort can coordinate them, but each person confirms only what their schedule and authority support."
+    },
+    {
+      "id": "training",
+      "question": "Can I work in a nail salon before licensure?",
+      "answer": "Employment duties and practice authorization depend on state and role. New York publishes a distinct trainee route, while California has its own licensing paths. Before agreeing to perform services, confirm which activity the regulator and workplace allow."
+    },
+    {
+      "id": "paths",
+      "question": "Do I need a hotel management degree?",
+      "answer": "BLS describes experience-led and educational routes. Ask the employer which roles lead to management and how a new hire learns schedules, guest decisions and front-office handoffs."
+    },
+    {
+      "id": "earnings",
+      "question": "How should I compare the two written offers?",
+      "answer": "List base salary, commissions, tips and expenses in separate lines. Verify which responsibilities the employer recognizes for higher grades, including property oversight or advanced services within scope. Look for whether the entry position owns real guest or salon work or mainly repeats a clerical task. Compare equal-hours local offers on guaranteed cash, coverage, supplies, paid time and when each component is payable."
+    },
+    {
+      "id": "tools",
+      "question": "What can AI help with in 2026?",
+      "answer": "An approved message drafting or spreadsheet tool can help prepare a guest update or propose a formula for a schedule. A person still checks live room or station status, verifies the service request and authorizes the promise. A generated message can miss a fast-moving schedule change or assume a time is approved."
+    },
+    {
+      "id": "setting",
+      "question": "Can I combine the two careers at a resort?",
+      "answer": "A resort can offer both, and administrative skills can transfer. Look for a split schedule and see what each assigned role is allowed to do. If you want to deliver nail services, check the credential separately from a lodging or spa desk job."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "jobs",
+      "title": "U.S. occupations and wage definitions",
+      "links": [
+        {
+          "label": "BLS Lodging Managers",
+          "href": "https://www.bls.gov/ooh/management/lodging-managers.htm"
+        },
+        {
+          "label": "BLS Manicurists and Pedicurists",
+          "href": "https://www.bls.gov/ooh/personal-care-and-service/manicurists-and-pedicurists.htm"
+        },
+        {
+          "label": "O*NET lodging",
+          "href": "https://www.onetonline.org/link/summary/11-9081.00#Tasks"
+        },
+        {
+          "label": "O*NET nail specialty",
+          "href": "https://www.onetonline.org/link/summary/39-5092.00#Tasks"
+        },
+        {
+          "label": "BLS May 2025 index",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm"
+        },
+        {
+          "label": "BLS wage coverage",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        }
+      ]
+    },
+    {
+      "id": "licenses",
+      "title": "State licensing and salon work",
+      "links": [
+        {
+          "label": "California Board manicure licensing FAQs",
+          "href": "https://www.barbercosmo.ca.gov/forms_pubs/publications/faqs.shtml"
+        },
+        {
+          "label": "New York Nail Specialty license routes",
+          "href": "https://dos.ny.gov/get-nail-specialty-license"
+        },
+        {
+          "label": "OSHA nail salon worker safety overview",
+          "href": "https://www.osha.gov/nail-salons"
+        },
+        {
+          "label": "CA Board act and regulations",
+          "href": "https://www.barbercosmo.ca.gov/laws_regs/act_regs.pdf"
+        },
+        {
+          "label": "New York trainee program",
+          "href": "https://dos.ny.gov/node/65706"
+        },
+        {
+          "label": "OSHA nail salon standards",
+          "href": "https://www.osha.gov/nail-salons/standards"
+        },
+        {
+          "label": "CDC NIOSH nail technician health and safety",
+          "href": "https://www.cdc.gov/niosh/nail-technicians/about/"
+        }
+      ]
+    },
+    {
+      "id": "workflow",
+      "title": "Timing tools and training costs",
+      "links": [
+        {
+          "label": "Cloudbeds late-checkout information",
+          "href": "https://myfrontdesk.cloudbeds.com/hc/en-us/articles/218513077-Update-arrival-departure-and-late-check-out-information"
+        },
+        {
+          "label": "Zenoti appointment book",
+          "href": "https://answers.zenoti.com/help/v2/front-desk-appointment-book/front-desk-appointment-book-overview.html"
+        },
+        {
+          "label": "Cloudbeds housekeeping",
+          "href": "https://myfrontdesk.cloudbeds.com/hc/en-us/articles/25695101078427-Manage-Housekeeping-in-Cloudbeds-PMS"
+        },
+        {
+          "label": "Microsoft Excel summary and formulas",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel"
+        },
+        {
+          "label": "Federal Student Aid",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,591 @@
+{
+  "pairId": "credit-authorizers-checkers-and-clerks-vs-loan-interviewers-and-clerks",
+  "locale": "en",
+  "title": "Credit Authorizers, Checkers and Clerks vs. Loan Interviewers and Clerks: Verify a Credit Request or Prepare a Loan File?",
+  "shortTitle": "Credit Authorizers vs. Loan Interviewers",
+  "description": "Compare US credit authorization and loan intake responsibilities, pay, training and decision authority.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "An office team reviews a public sample mortgage estimate showing a $180,000 purchase price and a $162,000 loan amount. A credit authorizer or checker might focus on a requested credit record and the assigned approval boundary. A loan interviewer or clerk might organize information needed for a loan file and identify what still needs confirmation. The $18,000 arithmetic difference is not, by itself, proof of a borrower's down payment or an approved loan.\n\nCredit authorizers, checkers and clerks investigate credit information, maintain records and may authorize requests within assigned limits. Loan interviewers and clerks collect information from applicants, prepare loan documents and route files for review. In a mortgage-lender workflow, a loan clerk may collect information for a Loan Estimate while credit staff handle assigned record checks; a card issuer may organize credit requests differently. Their work can overlap, and an employer may combine responsibilities. Ask which person can request records, communicate with an applicant and make a decision under the institution's actual policies.\n\nO*NET lists Holland CES for both occupations. This interest pattern describes associated work activities; it does not measure a person's skill, authorize a financial transaction or guarantee job fit. Compare the daily mix of verification, intake, customer communication and documentation rather than using the shared code to assume the jobs are identical.\n",
+    "roleA": {
+      "badgeTitle": "Credit authorizer, checker or clerk",
+      "riasecLabel": "Holland CES",
+      "aliases": "Credit authorizer, credit checker, credit clerk",
+      "keywords": "Credit records, verification, requests"
+    },
+    "roleB": {
+      "badgeTitle": "Loan interviewer or clerk",
+      "riasecLabel": "Holland CES",
+      "aliases": "Loan interviewer, loan clerk, loan processor",
+      "keywords": "Application intake, documents, handoff"
+    },
+    "interviewBoundaryTitle": "Who may make a decision?",
+    "interviewBoundaryQuestions": [
+      "Who verifies an account or document?",
+      "Who may approve a loan or set terms?"
+    ],
+    "riasecBoundaryNote": "Interest patterns describe activities, not qualifications or authority."
+  },
+  "topology": {
+    "title": "A public sample and an intake gap",
+    "summary": "Credit verification and loan intake use distinct work products.",
+    "ariaLabel": "Credit and loan intake handoff",
+    "leftZoneTitle": "Credit verification",
+    "leftSteps": [
+      {
+        "title": "Read",
+        "detail": "Identify the public sample amounts."
+      },
+      {
+        "title": "Compare",
+        "detail": "Calculate price less loan amount."
+      },
+      {
+        "title": "Flag",
+        "detail": "Do not infer a verified down payment."
+      }
+    ],
+    "centerZoneTitle": "Shared evidence",
+    "upperBridge": {
+      "title": "Sample",
+      "line1": "$180,000 price, $162,000 loan.",
+      "line2": "Difference is $18,000, not verified cash."
+    },
+    "lowerBridge": {
+      "title": "Checklist",
+      "line1": "Five requested, four listed.",
+      "line2": "One separate simulated gap."
+    },
+    "rightZoneTitle": "Loan intake",
+    "rightSteps": [
+      {
+        "title": "Gather",
+        "detail": "Identify requested information."
+      },
+      {
+        "title": "Record",
+        "detail": "Separate listed and unverified items."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Propose review without processing."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "Some credit authorizers communicate with applicants, and some loan clerks verify credit records. The actual employer defines who can make a decision, access information or handle an exception. A paper exercise is a way to practice a handoff, not a substitute for that authority.",
+    "roleAColumn": "Credit operations",
+    "roleBColumn": "Loan intake",
+    "expandButtonLabel": "Show 3 more rows: Work cost, Preparation, Boundary",
+    "collapseButtonLabel": "Hide 3 rows: Work cost, Preparation, Boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main purpose",
+        "roleA": "Check credit information and handle assigned authorization requests.",
+        "roleB": "Gather loan information, prepare records and route a file for review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Work product",
+        "roleA": "A verified credit record, authorization response or escalation.",
+        "roleB": "An intake checklist, application record or loan-file handoff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Account data, credit information, policies and assigned limits.",
+        "roleB": "Applicant information, requested records, loan terms and review status.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "O*NET lists Microsoft Access for credit operations; an employer might use its database filters to find records, subject to access policy.",
+        "roleB": "O*NET lists Microsoft Access and loan-tracking software for loan clerks; actual products and permissions depend on the lender.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Customers, merchants, supervisors and credit operations teams.",
+        "roleB": "Applicants, loan officers, processors, appraisers and reviewers.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "High volumes, sensitive information and time pressure.",
+        "roleB": "Missing documents, applicant follow-up and competing file deadlines.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "Accurate record handling and employer-specific credit procedures.",
+        "roleB": "Interviewing, documentation and employer-specific loan procedures.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A title does not grant unlimited credit approval authority.",
+        "roleB": "Collecting information does not itself authorize a loan or set terms.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A sample mortgage and intake gap",
+    "summary": "The CFPB's Regulation Z Appendix H-24(B) describes a completed sample Loan Estimate for a fixed-rate mortgage. The description gives a $180,000 purchase price and a $162,000 loan amount, a 30-year term and a 3.875% fixed interest rate. It also describes a prepayment penalty, escrow and private mortgage insurance in that sample. The figures illustrate a form; they are not current market terms or a recommended offer.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "Subtracting $162,000 from $180,000 yields $18,000. The difference alone does not establish verified borrower cash, a down payment, closing costs, loan approval or affordability. A separate simulated checklist requests five entries and lists four. That one-entry gap belongs to the invented checklist, not the CFPB sample, and does not show that a real borrower failed to provide a document.",
+    "triggerCaveat": "The CFPB sample and simulated checklist are separate; neither is a real application.",
+    "rows": [
+      {
+        "stage": "Credit record",
+        "roleLabel": "Credit authorizer",
+        "tone": "roleA",
+        "verifiedFacts": "The public sample describes $180,000 price and $162,000 loan, a difference of $18,000.",
+        "openGaps": "Borrower cash and lender policy are unknown.",
+        "actionAndApproval": "Propose a paper verification handoff."
+      },
+      {
+        "stage": "Loan intake",
+        "roleLabel": "Loan interviewer",
+        "tone": "roleB",
+        "verifiedFacts": "A separate simulated checklist requests five entries and lists four.",
+        "openGaps": "Document source, verification and application status are unknown.",
+        "actionAndApproval": "Propose a paper intake handoff."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Separate a sample, record and decision",
+    "recoveryAcceptanceCriteria": "Both notes cite role tasks and CFPB, identify gaps and authorize no real activity.",
+    "defenseLayerNote": "A credit operations note can identify the sample figures and propose a paper review without making a credit decision. A loan intake note can identify the same figures, flag the separate checklist gap and request clarification through an authorized process. Lead Morgan Lee approves paper drafts; each writer corrects their own. There is no real customer, account or lender and no authority for a credit pull, application processing, contact, rate setting or approval."
+  },
+  "payAndCerts": {
+    "title": "Pay and preparation",
+    "summary": "Compare employee wages, education and actual work scope.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $30,260, $40,520, $50,080, $60,860 and $72,700 for credit authorizers, checkers and clerks. For loan interviewers and clerks the corresponding points were $37,330, $45,120, $50,020, $60,600 and $69,770. The first median was only $60 higher, and the distributions overlap substantially. National employee percentiles do not predict an individual starting offer.\n\nOEWS excludes self-employed earnings, overtime pay and employer-provided benefits. Both jobs may be hourly or salaried depending on the employer; schedules, overtime eligibility and incentives vary. Ask what base hours are guaranteed and how bonuses, overtime, benefits and paid training are treated. A small median difference is less useful than a careful comparison of two actual local offers.\n\nCalculate guaranteed annual base pay from the stated rate and scheduled hours. List benefits, commuting, education, examination fees, borrowing and time before paid work separately. Treat overtime and bonuses as scenarios rather than guaranteed amounts. Ask how product knowledge, decision authority, experience and supervisory responsibility affect the position's grade and raises. To compare entry routes over five years, total each route’s assumed guaranteed earnings in paid months and subtract tuition after grants, fees and borrowing costs; record the start date and any unpaid training. The result depends on actual offers and costs, not national medians.",
+    "certs": [
+      {
+        "name": "Credit operations preparation",
+        "officialScope": "O*NET describes credit authorizers, checkers and clerks as workers who examine credit information, records and requests. Employers may provide training on account systems, accuracy, privacy and escalation; requirements vary by vacancy. Ask how an employee learns the institution's decision limits, who reviews exceptions and whether training time is paid. An occupational title or a certificate does not itself authorize every credit decision.",
+        "workplaceBoundary": "A certificate does not confer unlimited approval authority.",
+        "verificationTips": "Ask about training, product limits and escalation.",
+        "officialLinks": [
+          {
+            "label": "O*NET credit operations",
+            "href": "https://www.onetonline.org/link/details/43-4041.00"
+          }
+        ]
+      },
+      {
+        "name": "Loan intake preparation",
+        "officialScope": "Loan interviewers and clerks collect and record information for loan files and may help applicants understand the documentation process within their employer's procedures. Useful preparation includes interviewing, accurate records, basic financial terminology and protecting personal information. Ask whether the position only gathers information or also carries out regulated origination activities. A job posting may use a familiar title for a different set of duties.",
+        "workplaceBoundary": "Intake duties do not themselves confer origination authority.",
+        "verificationTips": "Ask which tasks and training the employer assigns.",
+        "officialLinks": [
+          {
+            "label": "O*NET loan interviewers",
+            "href": "https://www.onetonline.org/link/details/43-4131.00"
+          }
+        ]
+      },
+      {
+        "name": "California and New York mortgage origination",
+        "officialScope": "California's Department of Real Estate explains that its real estate licensees who perform residential mortgage loan origination need the relevant MLO endorsement; its page also identifies a limited exception for certain processors and underwriters who do not represent that they perform origination activities. New York's Department of Financial Services describes licensing for individuals engaged in mortgage loan origination with limited exceptions. These examples apply to specified activities and institutions; they do not make every credit authorizer or loan clerk an originator or require every person in these occupational groups to hold the same license.",
+        "workplaceBoundary": "The DRE endorsement concerns its real estate licensees performing residential mortgage origination; not every clerk is an originator.",
+        "verificationTips": "Confirm current state rules, employer type and registration or exemption.",
+        "officialLinks": [
+          {
+            "label": "California DRE MLO endorsement",
+            "href": "https://www.dre.ca.gov/Licensees/MLOLicense.html"
+          },
+          {
+            "label": "New York DFS supervised entities",
+            "href": "https://www.dfs.ny.gov/who_we_supervise"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the role",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Credit",
+        "question": "What decisions are delegated?"
+      },
+      {
+        "label": "Intake",
+        "question": "Who reviews a loan file?"
+      },
+      {
+        "label": "Pay",
+        "question": "What pay and training are guaranteed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore credit verification and loan intake",
+    "summary": "Map role tasks, build a simulated workflow, interpret a public disclosure and prepare state-scope employer questions.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Credit authorizer, checker or clerk",
+        "badge": "Credit verification",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET credit tasks (https://www.onetonline.org/link/details/43-4041.00). Make a table of three tasks, each with a source, output and uncertainty; include all nine cells. Use simulated or public data; do not contact customers or process a loan."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read CFPB’s explanation of a credit-report-based denial (https://www.consumerfinance.gov/ask-cfpb/my-credit-application-was-denied-because-of-my-credit-report-what-can-i-do-en-1253/). Create a simulated three-step escalation card identifying an adverse-action notice, the reporting company and a reviewer question; do not decide or send a notice, access real credit files or contact a customer."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read CFPB Loan Estimate explainer (https://www.consumerfinance.gov/owning-a-home/loan-estimate/). Create a source card identifying three public sample fields and two questions to direct to an authorized reviewer; no real applicant. Use simulated or public data; do not contact customers or process a loan."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California DRE MLO endorsement (https://www.dre.ca.gov/Licensees/MLOLicense.html). Write three employer questions about assigned tasks, licensing scope and training; cite the source. Use simulated or public data; do not contact customers or process a loan."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Loan interviewer or clerk",
+        "badge": "Loan intake",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET loan interviewer tasks (https://www.onetonline.org/link/details/43-4131.00). Make a table of three tasks, each with an input, output and uncertainty; include all nine cells. Use simulated or public data; do not contact customers or process a loan."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read CFPB’s six-information Loan Estimate explanation (https://www.consumerfinance.gov/ask-cfpb/what-information-do-i-have-to-provide-a-lender-in-order-to-receive-a-loan-estimate-en-1987/). Create a simulated intake timeline that distinguishes six required information items from documents that need not be provided to receive an estimate; include two reviewer questions. Do not collect a Social Security number, contact a customer or process a real loan. If the page does not load, CFPB lists name, income, Social Security number, property address, estimated property value and desired loan amount as the six information items; it says a purchase agreement or income-verification documents need not be supplied to obtain a Loan Estimate. Work only with labels, never real personal data."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read CFPB Loan Estimate explainer (https://www.consumerfinance.gov/owning-a-home/loan-estimate/). Make a field dictionary with three sample terms, one source for each and two verification questions; do not quote an offer. Use simulated or public data; do not contact customers or process a loan."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read New York DFS supervised entities (https://www.dfs.ny.gov/who_we_supervise). Write three employer questions about mortgage duties, registration or exemption and assigned authority; cite the source. Use simulated or public data; do not contact customers or process a loan."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the working week",
+    "summary": "In revolving credit operations, a checker may review a request against account information and the employer's policy, then respond or escalate within assigned limits. The record should distinguish an authorized action from an unresolved question. A credit title does not establish authority to approve an unfamiliar product or override a control. Ask how the institution documents exceptions and how a worker obtains help when the information conflicts.\n\nIn loan intake, an interviewer or clerk may collect information, track documents and prepare a file for a loan officer or another reviewer. A useful checklist records what was requested, what was received and what remains to be verified. A document name missing from a simulated list does not prove a real person failed to submit it. Avoid placing personal account data in practice material, and follow the organization's access and retention procedures for real records.\n\nIn mortgage disclosure work, the CFPB's H-24(B) sample provides a public illustration of a fixed-rate Loan Estimate. Its description identifies a purchase price, loan amount, term, rate and other features for that example. It is not the same as a particular applicant's current offer. A clerk can point to a field for an authorized reviewer; an authorized lender must verify the actual file and provide the required disclosures under its applicable rules.\n\nCredit operations may involve high request volumes, phone or electronic communication and careful treatment of account information. Some roles include shift coverage or time-sensitive authorizations. Ask about workload, quality checks, staffing and how an exception is escalated. A worker should understand what a decision limit means and when to pause rather than guessing under pressure.\n\nLoan interviewers and clerks may spend time with applicants, coordinate documents and track deadlines across a team. The level of customer contact and responsibility varies between lenders and products. Ask how a new employee is trained, who answers questions about loan terms and whether the role handles confidential documents throughout the day. An intake role may be a useful path into broader lending work, but the next step depends on education, employer training and applicable licensing.\n\nBoth occupations need concise records: identify the source, date, requested item, verified status and next owner. Keep a public sample distinct from a simulated checklist and from any real application. A price-minus-loan calculation can be labeled as arithmetic; a missing checklist entry can be labeled as a record gap. Neither statement authorizes a credit pull or a loan decision.\n\nFor credit operations, ask which requests the employee handles, whether approvals are automatic or delegated, and what happens when account information conflicts. Who reviews a decision? What is the typical volume, and how are quality and speed balanced? Ask about paid training on the employer's systems and privacy procedures.\n\nFor loan intake, ask which products are supported, whether the employee gathers information or offers and negotiates terms, and who communicates a decision. How are documents tracked and exceptions escalated? Does the employer provide supervised practice and pay for required training? Clarify whether the position involves mortgage origination under the applicable state rules or remains within a different support function.\n\nCompare actual offers and preparation costs rather than relying on the near-equal national medians. List base pay, hours, benefits, commuting and required courses, then treat bonuses as variable. Ask which credential is required versus preferred, who pays for it and how the employer sets grade and raises. If you want to move toward a loan officer or analytical position, ask for concrete supervised responsibilities and the requirements for that path.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Credit check",
+        "summary": "Separate record and decision.",
+        "interviewQuestions": [
+          "Who reviews an exception?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Loan intake",
+        "summary": "Record requested and verified items.",
+        "interviewQuestions": [
+          "Who reviews the file?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Authorization",
+        "summary": "Identify delegated limits.",
+        "interviewQuestions": [
+          "Who can approve?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Disclosure",
+        "summary": "Label public sample fields.",
+        "interviewQuestions": [
+          "Who explains terms?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Volume",
+        "summary": "Ask about time and quality checks.",
+        "interviewQuestions": [
+          "How are requests assigned?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Deadlines",
+        "summary": "Ask about file and customer workload.",
+        "interviewQuestions": [
+          "Who handles delays?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask about employer procedures.",
+        "interviewQuestions": [
+          "Is training paid?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Privacy",
+        "summary": "Ask about access and records.",
+        "interviewQuestions": [
+          "Who can view the file?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who verifies records and who may decide?"
+    ],
+    "crossTrackNote": "A paper handoff does not authorize a loan action.",
+    "offlinePrintHint": "Bring these questions to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a sample mortgage handoff",
+    "summary": "Choose one track: five minutes.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "CFPB H-24(B) sample description",
+        "href": "https://www.consumerfinance.gov/rules-policy/regulations/1026/h/",
+        "note": "Public sample, not an offer."
+      },
+      {
+        "label": "Credit operations tasks",
+        "href": "https://www.onetonline.org/link/details/43-4041.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Loan interviewer tasks",
+        "href": "https://www.onetonline.org/link/details/43-4131.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "The H-24(B) description states a $180,000 property purchase price and a $162,000 loan amount. A different simulated checklist requests five entries but lists four. Applicant identity, document sources, verification status, lender policy and decision authority are unknown. Lead Morgan Lee approves paper drafts; each writer corrects their own. No real applicant or lender exists. No credit pull, contact, application processing, pricing, approval, denial or system update is authorized.",
+    "taskA": {
+      "title": "Track A · Credit note",
+      "instruction": "Write Lee a credit authorization or verification note citing an O*NET task and CFPB H-24(B). Calculate price minus loan amount, name two unknowns and propose a paper verification handoff. Explain why the difference alone does not establish a down payment, borrower cash or credit decision."
+    },
+    "taskB": {
+      "title": "Track B · Intake note",
+      "instruction": "Write Lee a loan interviewer or clerk note citing an O*NET task and the same CFPB sample. Identify the stated price and loan amount, calculate the mock checklist gap, name two unknowns and propose a paper intake handoff. Explain why the invented gap cannot establish a real missing document or application status. Distinguish Lee's draft approval from your own correction."
+    },
+    "rubricTitle": "Check",
+    "rubricHeading": "Review",
+    "rubricPassRule": "Meet common and chosen-track checks.",
+    "rubricItems": [
+      "Common: Cite the role and CFPB, list two unknowns, separate sample and fiction, and authorize no real activity.",
+      "Track A: Calculate $18,000 without claiming verified down payment or a credit decision.",
+      "Track B: Name both sample amounts, calculate one mock gap and distinguish approval from correction."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Morgan, O*NET lists checking credit information and records among credit authorizer tasks. CFPB Appendix H-24(B) describes a $180,000 purchase price and $162,000 loan amount in a fixed-rate sample. The difference is $18,000; it does not establish verified borrower cash or a down payment. The simulated checklist is separate from the CFPB sample. The actual applicant and lender policy are unknown. I propose a paper handoff to an authorized reviewer to verify the relevant source and terms, with no credit decision. You approve this draft and I correct it. No real contact, credit pull, application processing or approval is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Morgan, O*NET lists interviewing applicants and preparing loan request papers among loan interviewer tasks. CFPB H-24(B) describes a $180,000 purchase price and $162,000 loan amount in its public sample. Separately, the invented checklist requests five entries and lists four, a one-entry gap. Document source and verification status are unknown. I propose a paper intake handoff identifying the gap for an authorized reviewer; it does not prove a real missing document or application status. You approve the draft; I correct it. No contact, processing, rate or decision is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Credit Authorizers, Checkers and Clerks",
+        "href": "/en/career/jobs/credit-authorizers-checkers-and-clerks"
+      },
+      {
+        "label": "Loan Interviewers and Clerks",
+        "href": "/en/career/jobs/loan-interviewers-and-clerks"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "May 2025 employee medians were $50,080 for credit authorizers, checkers and clerks and $50,020 for loan interviewers and clerks, a $60 difference; the distributions overlap. Offers may be hourly or salaried and include variable incentives, while OEWS excludes overtime and employer benefits. Ask how experience, product knowledge and delegated responsibility affect grade and raises. Compare same-city guaranteed base pay and scheduled hours at similar levels, listing benefits, bonuses and education costs separately. Ask whether the position develops supervised intake and review or mainly routine data transfer; learning opportunities do not guarantee promotion."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting wages?",
+      "answer": "No. The national percentiles include employees with different experience and employers. Ask for the actual starting grade, guaranteed hours and paid training."
+    },
+    {
+      "id": "3",
+      "question": "Do the wage figures include all compensation?",
+      "answer": "OEWS excludes employer-provided benefits, overtime and self-employed income. Ask whether an offer's bonus is guaranteed and compare its base pay and scheduled hours before adding variable compensation."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare advancement and training costs?",
+      "answer": "Compare same-city offers at similar levels using guaranteed wages and hours. List benefits, bonuses, commuting, course fees and time before paid work separately. Ask how experience and delegated responsibility affect grade and raises, and whether the role provides supervised intake, review or analysis rather than only routine data transfer. Compare five-year cumulative guaranteed pay after net training and borrowing costs, accounting for unpaid study and paid start dates; the outcome depends on the offers and assumptions."
+    },
+    {
+      "id": "5",
+      "question": "Can a loan clerk become a loan officer?",
+      "answer": "Intake and documentation experience can transfer. A loan officer or mortgage originator may have additional education, employer training, registration or licensing requirements depending on the work and jurisdiction. Ask the employer for a specific development path and verify the applicable rules."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these roles in 2026?",
+      "answer": "In 2026, Microsoft documents filtering records in an Access database by field values or blanks; O*NET lists Access for both occupations. An authorized employee could use a filter to organize a work queue, then compare records with the source and current policy. This is a database feature, not a claim that it uses AI or that every employer uses Access. A filter cannot verify identity, approve a loan or replace the person responsible for the decision."
+    },
+    {
+      "id": "7",
+      "question": "Which role fits me?",
+      "answer": "Compare checking credit requests against documented procedures with gathering and routing loan-file information. Ask about customer contact, pace, supervised training and decision rights in the actual vacancy."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "Credit operations tasks",
+          "href": "https://www.onetonline.org/link/details/43-4041.00"
+        },
+        {
+          "label": "Credit wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4041.00"
+        },
+        {
+          "label": "Loan interviewer tasks",
+          "href": "https://www.onetonline.org/link/details/43-4131.00"
+        },
+        {
+          "label": "Loan wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4131.00"
+        },
+        {
+          "label": "Conventional interests",
+          "href": "https://www.onetonline.org/explore/interests/Conventional"
+        },
+        {
+          "label": "Enterprising interests",
+          "href": "https://www.onetonline.org/explore/interests/Enterprising"
+        },
+        {
+          "label": "Microsoft Access filter documentation",
+          "href": "https://support.microsoft.com/en-us/access/apply-a-filter-to-view-select-records-in-an-access-database"
+        },
+        {
+          "label": "CFPB six items for a Loan Estimate",
+          "href": "https://www.consumerfinance.gov/ask-cfpb/what-information-do-i-have-to-provide-a-lender-in-order-to-receive-a-loan-estimate-en-1987/"
+        },
+        {
+          "label": "CFPB credit report based denials",
+          "href": "https://www.consumerfinance.gov/ask-cfpb/my-credit-application-was-denied-because-of-my-credit-report-what-can-i-do-en-1253/"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Disclosure and state sources",
+      "links": [
+        {
+          "label": "CFPB H-24(B) sample",
+          "href": "https://www.consumerfinance.gov/rules-policy/regulations/1026/h/"
+        },
+        {
+          "label": "CFPB Loan Estimate explainer",
+          "href": "https://www.consumerfinance.gov/owning-a-home/loan-estimate/"
+        },
+        {
+          "label": "California DRE MLO endorsement",
+          "href": "https://www.dre.ca.gov/Licensees/MLOLicense.html"
+        },
+        {
+          "label": "New York DFS supervised entities",
+          "href": "https://www.dfs.ny.gov/who_we_supervise"
+        }
+      ]
+    }
+  ]
+}

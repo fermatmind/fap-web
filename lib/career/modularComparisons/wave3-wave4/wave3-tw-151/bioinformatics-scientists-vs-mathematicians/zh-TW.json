@@ -1,0 +1,604 @@
+{
+  "pairId": "bioinformatics-scientists-vs-mathematicians",
+  "locale": "zh-TW",
+  "title": "生物資訊科學家 vs 數學研究員：遇到卡住的依賴，你想交可重跑版本，還是證明為什麼排不了？",
+  "description": "以植物資料發布的紙面案例，比較臺灣生物資訊科學家與數學研究員的工作產物、研究訓練、薪資口徑與入行選擇。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "假設植物觀測表和欄位說明都應先於公開目錄，改版時卻新增反向依賴。生物資訊科學家關心哪些資料可驗、哪一版能交付及如何重跑；數學研究員關心這些先後約束是否容許排序，和結論能否延伸到其他圖。想交有人能接手的資料版本，先看生物資訊。願意為一句命題反覆核定義、證明與反例，先看數學研究。圖論是數學工作的示例，臺灣亦有分析、幾何、機率與科學計算等研究方向。",
+    "roleA": {
+      "badgeTitle": "生物資訊科學家",
+      "riasecLabel": "何倫 ICR",
+      "aliases": "生物資訊研究人員、生物資料分析人員、計算生物研究人員。另看研究助理的主責。",
+      "keywords": "詮釋資料、不可變版本、依賴圖、重跑紀錄"
+    },
+    "roleB": {
+      "badgeTitle": "數學研究員",
+      "riasecLabel": "何倫 ICA",
+      "aliases": "數學研究員、數學博士後研究員。大學教師可能兼研究與教學，職責仍按任用。",
+      "keywords": "命題、數學論證、有向環、反例"
+    },
+    "interviewBoundaryTitle": "用作品和工作週來比",
+    "interviewBoundaryQuestions": [
+      "以什麼條件收資料版本？詮釋資料、輸出、版本紀錄與錯誤清單各由誰定義和複核？",
+      "用什麼證據評估一年內的研究進度？能否給一個被推翻後重新界定的命題，以及合作與研討安排？"
+    ],
+    "riasecBoundaryNote": "ICR、ICA 可對照研究、資料條理和創新等工作興趣；研究職仍以學位、研究經驗、職缺和成果判斷。"
+  },
+  "topology": {
+    "title": "一張依賴圖，兩種研究交付",
+    "summary": "植物公開資料包的觀測表、欄位說明與公開目錄都要留版本。資料流程以可執行、可追溯為成果；圖論流程把先後當數學關係，研究什麼條件下存在排序。",
+    "ariaLabel": "從同一張植物資料發布依賴圖分流到資料版和數學論證。",
+    "leftZoneTitle": "生物資訊科學家｜接手一份版本",
+    "leftSteps": [
+      {
+        "title": "定輸入與詮釋資料",
+        "detail": "記資料集、匯出表與欄位說明版本，追誰提供及有哪些前置條件。"
+      },
+      {
+        "title": "核可執行的順序",
+        "detail": "用一個小型依賴圖或檢查表重演，記錄哪些依賴使新版卡住。"
+      },
+      {
+        "title": "交新版暫緩與現版資料",
+        "detail": "保留現版與查得的風險，交變更建議，由發布負責人核新的關係。"
+      }
+    ],
+    "centerZoneTitle": "同一份資料發布關係",
+    "upperBridge": {
+      "title": "對齊箭頭",
+      "line1": "先約定箭頭從前置指向後續。",
+      "line2": "保留基線和新增關係。"
+    },
+    "lowerBridge": {
+      "title": "把局部與通則寫清楚",
+      "line1": "資料修訂要走發布負責人。",
+      "line2": "一般命題要讓同儕能查推理。"
+    },
+    "rightZoneTitle": "數學研究員｜接手一個命題",
+    "rightSteps": [
+      {
+        "title": "定頂點、邊與命題",
+        "detail": "明確寫有限頂點，以及先後箭頭代表什麼，列要回答的存在性或唯一性。"
+      },
+      {
+        "title": "用例子推翻猜想",
+        "detail": "看是否有兩個合規順序，或有向環使任何順序不可能。"
+      },
+      {
+        "title": "給能被檢查的論證",
+        "detail": "把前提、推導及反例寫進研究筆記，讓讀者能逐步重現。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "比較資料重現與數學論證的日常",
+    "summary": "這是兩種研究工作樣態。生物資訊的職缺也可開發方法，數學研究職也可寫程式；看成果驗收和每週時間如何支配。",
+    "roleAColumn": "生物資訊科學家",
+    "roleBColumn": "數學研究員",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "核心交付",
+        "roleA": "可重跑的版本化資料、品質紀錄、資料字典與處理步驟。若版本不能交，讓接手人能還原現版和阻塞來源。",
+        "roleB": "可由他人逐步查的命題、證明、反例或新的數學方法，附清楚假設與適用範圍。研究陳述、預印本、報告及研討會都有可能承載成果。",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "工作場域",
+        "roleA": "臺灣學研團隊、核心設施、植物或生態資料專案、產業研發。研究職與資料平台職的支援範圍可能不同。",
+        "roleB": "大學數學系、研究機構、博士後或特定理論方向的研究團隊。大學職可能兼教學及行政，專任研究職另看合作與研討分工。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具",
+        "roleA": "Linux、R、Python、Git、處理紀錄和版本盤點。若用植物資料庫註釋，組裝和註釋要分層記，不由同檔名推同版本。",
+        "roleB": "手寫證明、白板、LaTeX、論文資料庫與研討。圖論可用小圖與列舉查猜想；使用電腦輔助仍需說清楚推理的依據。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "真實環境與勸退代價",
+        "roleA": "資料提供、版本升級和複核會互相卡時程；重跑不只是按鍵，還要找出哪個輸入改變。若介意長期維運及待上游，問職缺實際工時。",
+        "roleB": "遇到證明走不通，可能很久沒有可交的定稿；修正定義後，前段成果也要重讀。若需要每日可驗的外部交付，先體驗研究節奏及聘期壓力。",
+        "defaultVisible": true
+      },
+      {
+        "id": "judgment",
+        "dimension": "驗收權責",
+        "roleA": "分析者先核資料來源、依賴與可重跑性；資料擁有人與發布負責人依規定核是否提供或公開。",
+        "roleB": "研究作者對假設和演繹負責，合作者與同儕審視。發現反例就改猜想及範圍，論文接收由期刊或會議各自判定。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行訓練",
+        "roleA": "生命科學、資訊、統計等背景均可找對應資料職，作品要能指出可驗輸入，研究職再看專長方法及學位。",
+        "roleB": "用離散數學、分析或代數基本課練論證；研究助理和博士後是不同層級，後者看博士訓練、研究陳述及成果。",
+        "defaultVisible": false
+      },
+      {
+        "id": "workloop",
+        "dimension": "時間如何分",
+        "roleA": "資料更新要重跑並查例外；在論文或公開資料更新前，測試、備份及簽核會占一段時間。",
+        "roleB": "讀論文、找方向、推導及和同儕討論穿插；結果成熟後才進寫作、演講與評審修訂。",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "下一步職涯",
+        "roleA": "可走分析流程、研究資料工程、計算生物學方法或跨領域研究協作。",
+        "roleB": "可朝學術研究、教學、方法開發或科學計算。職稱相似的產業工作，仍按分析交付或研究任務辨認。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "新版多了一條反向依賴，誰能決定改哪一條？",
+    "summary": "欄位說明原本應先於公開目錄；改版提案卻要求先有目錄才能出欄位說明。兩邊都暫卡，但該交的證據不同。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "觀測表、欄位說明都原應先於公開目錄。新版把公開目錄列成欄位說明的前置條件，現版已可用，新版尚未有發布簽核。",
+    "triggerCaveat": "只把必要依賴畫成箭頭；條件由實際資料權責與流程確認。數學分析可指出先後矛盾，不能決定哪個欄位依賴該刪。",
+    "rows": [
+      {
+        "stage": "資料交付",
+        "roleLabel": "生物資訊科學家",
+        "tone": "roleA",
+        "verifiedFacts": "基線發布關係有兩個前置，新版多一邊；現版仍可用。",
+        "openGaps": "新增依賴究竟是必要條件或誤記，需找負責人。",
+        "actionAndApproval": "保留現版、暫緩新版目錄，提交依賴清單、阻塞和兩份版本紀錄供複核。"
+      },
+      {
+        "stage": "命題與推理",
+        "roleLabel": "數學研究員",
+        "tone": "roleB",
+        "verifiedFacts": "有限圖有指向同一頂點的兩條邊，又加一條反向邊。",
+        "openGaps": "若換成其他圖，需要分存在性、唯一性及假設。",
+        "actionAndApproval": "把有向環寫成兩項互斥要求，並展示基線允許兩個順序作為唯一性的反例。"
+      },
+      {
+        "stage": "複核與決策",
+        "roleLabel": "發布負責人與研究同儕",
+        "tone": "roleB",
+        "verifiedFacts": "圖論的矛盾可定位，資料改版風險能查到原件。",
+        "openGaps": "須確認新增邊的業務來源，取得新版本核可。",
+        "actionAndApproval": "資料端按確認改依賴和重跑；研究端保留假設、證明和反例，避免把一個案例寫成必然。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "查得出先後、查得回版本",
+    "recoveryAcceptanceCriteria": "交付列每個檔的版本、前置、阻塞和負責人。讀者能回到基線和新版逐邊查；要對外發，先確認有權負責人核定並留存結果。",
+    "defenseLayerNote": "有些工作流程還包含檔期、權限和硬體資源，紙面依賴圖只對已列出的必要前置說話。植物資料例僅用詮釋欄位和合成名稱。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資｜寬職類的背景值與研究聘期",
+    "summary": "統計口徑比兩個職名大。數學研究聘任可能在大學、政府機關或不同計畫，要先確認資料是否對應自己的雇用類型。",
+    "salaryHeading": "生命科學及數理研究兩個職類背景",
+    "salaryBody": "勞動部 114 年正式表 3，工業及服務業「生命科學及生物科技專業人員（含生態環境）」114 年 7 月經常性薪資新臺幣 62,095 元、113 年全年所得 85.5 萬元；「數理工程及地球科學研究人員」76,607 元、111.6 萬元。表 15 專業、科學及技術服務業總計兩類依序為 66,213 元、91.8 萬元及 76,900 元、111.9 萬元。月欄是 114 年 7 月底在職，年欄是 113 年全年均在職，均為全時受僱。排除政府機關、小學以上各級公私立學校、兼職和自營等，大學任用的研究員、政府機關編制與兼任教學所得要另核。不同範圍並入其他職業，不能從兩類差額估固定職名的待遇。\n\n資料研究職可按學歷、職級及分析經驗敘薪。數學博士後可按書面聘期及研究方向招募，另有學術交流或差旅資助例。先查保證給付、研究經費、論文或會議支持，差旅補助不要當固定月薪。大學兼課與研究助理也可能是不同聘用。\n\n同城同級先照保障月數折算薪資，再列續聘空檔、研討和跨據點時間。生物資訊端問維護責任與運算支援；數學端問專任研究時間、教學行政與同儕合作。看能否同等保有研究成果及未來申請材料。",
+    "certs": [
+      {
+        "name": "生物資訊學歷與工作分工",
+        "officialScope": "臺灣植物資料及計算工作可看生物背景與 R、Python、相關研究成果；職缺另定學位及分工。",
+        "workplaceBoundary": "植物公開資料有特定授權及版本，工作派給研究者也需要確認機構資料與發布權限。",
+        "verificationTips": "查是否全職，需不需要維運、分析或方法研發。確認能拿一份去識別工作物說明驗收。",
+        "officialLinks": [
+          {
+            "label": "中研院植物生物資訊徵才",
+            "href": "https://abrc.sinica.edu.tw/ch/view.php?aid=6657&wid=5"
+          },
+          {
+            "label": "臺大基礎生物資訊統計學",
+            "href": "https://course.ntu.edu.tw/courses/114-1/13075"
+          }
+        ]
+      },
+      {
+        "name": "數學研究的任用材料",
+        "officialScope": "研究助理可按學士或碩士徵才，博士後徵選看研究領域、研究陳述、發表清單與推薦。不同研究職級按雇主公告。",
+        "workplaceBoundary": "專任研究與教學或行政可併行。研究陳述是任用材料，論證發表仍通過所在領域與期刊、社群的評閱。",
+        "verificationTips": "看是否要博士、研究領域媒合和發表，問指導、研究時間、續聘及合作支持。",
+        "officialLinks": [
+          {
+            "label": "國家理論科學研究中心博士後徵才",
+            "href": "https://ncts.ntu.edu.tw/news/News/1499"
+          },
+          {
+            "label": "國家理論科學研究中心研究助理",
+            "href": "https://ncts.ntu.edu.tw/news/News/1494",
+            "note": "2026 年公告的 2027 年春季任用樣本"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "書面聘用可以問的三件事",
+    "interviewChecklistQuestions": [
+      {
+        "label": "保障給付",
+        "question": "聘期、職等、本薪、保證月份及續聘時間是什麼？"
+      },
+      {
+        "label": "研究資源",
+        "question": "運算、會議、圖書或訪問支持能用多少，哪些只是報銷？"
+      },
+      {
+        "label": "研究時間",
+        "question": "維護、教學、行政、協作與可自行決定的研究時間怎麼分？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "桌面作品",
+    "title": "用四週做出版本手冊或圖論研究札記",
+    "summary": "兩條路都可用紙筆。所有代號、改版條件和故障都在題面或各週列出，公開材料只用詮釋資料與數學定義。無須部署、存取研究資料或做生物操作。",
+    "tracks": [
+      {
+        "id": "version",
+        "title": "植物資料版本與發布手冊",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "以試做 A、B、C 三檔，對照 TBN 下載欄位的觀測與分類組，交三張檔案卡，列用途、版本、鎖定與核可人欄。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用題面基線 A→C、B→C 與新版 C→B，交前置矩陣及一張阻塞清單，任一檔的受影響版本都找得到。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "以 TAIR PDF 第 1 頁的組裝與註釋為例，替本頁合成的 B 欄位說明新增版本日期，維持合成 A 資料不動。交兩層變更表，能從新版本回查基線。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "模擬發布負責人書面撤回新增 C→B；依前週版本帳手工重跑。交新版的逐邊驗收、現版留存及一句核可條件，能區分可排程和已核發。"
+          }
+        ]
+      },
+      {
+        "id": "proof",
+        "title": "有向圖命題與反例札記",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀 Python graphlib 首段有向邊先後和清大離散數學圖論課程。用題面三點畫基線，交每條不等式及至少兩個有效排序。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀題面新版三邊，交有向環矛盾的兩行論證，再寫一條有向邊即使與本例無關也不能違反的排序規則。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "換一張紙卡：在基線加 A→B；和原來只有兩邊的基線各列符合順序。寫一個關於唯一性的猜想及一個能推翻較強猜想的圖。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "回頭讀前兩種新增邊的筆記，交一頁研究札記，列有限、先後方向、存在性、唯一性與一個反例。找同伴逐邊核例並改一次。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "按成果和耐受度把職缺排進清單",
+    "summary": "挑一個帶得走的成果及願意承擔的條件去問。會同時做資料和數學，不等於兩種日常節奏都適合。",
+    "skillsHeading": "技能｜哪樣成果會想繼續做",
+    "skillsOptions": [
+      {
+        "id": "version",
+        "track": "roleA",
+        "label": "交讓別人能重跑的版本",
+        "summary": "固定輸入、版本、依賴、例外與複核，確定重跑輸出可對照。",
+        "interviewQuestions": [
+          "有哪些版本規則，新手何時能負責一組交付？"
+        ]
+      },
+      {
+        "id": "metadata",
+        "track": "roleA",
+        "label": "查詮釋資料與責任",
+        "summary": "不同檔案的身分、更新與使用者要對起來，並留可查依據。",
+        "interviewQuestions": [
+          "上游改檔或欄位時，誰負責改說明和收報告？"
+        ]
+      },
+      {
+        "id": "proof",
+        "track": "roleB",
+        "label": "用定義寫可查論證",
+        "summary": "把問題縮成有向圖或另一個數學物件，列前提再推結論。",
+        "interviewQuestions": [
+          "研究助理或博士後會在多大範圍獨立定命題？"
+        ]
+      },
+      {
+        "id": "counter",
+        "track": "roleB",
+        "label": "找最小反例",
+        "summary": "能用夠小的合規例子抓到被忽略的情況，並修正命題。",
+        "interviewQuestions": [
+          "能否定期和共同作者或研究同儕對推導？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜比較投入的時間",
+    "conditionsOptions": [
+      {
+        "id": "updates",
+        "track": "roleA",
+        "label": "承擔交付週期內的改版",
+        "summary": "資料好用了仍需回到測試和品質紀錄，可能常遇重跑。",
+        "interviewQuestions": [
+          "套件會過期、資料會改名，要保留舊版本多久？"
+        ]
+      },
+      {
+        "id": "teams",
+        "track": "roleA",
+        "label": "願意在多團隊之間核對",
+        "summary": "研究者、發布、維運和資料提供人各有時程及目的。",
+        "interviewQuestions": [
+          "研究與交付支援各占多少，跨團隊卡住怎麼辦？"
+        ]
+      },
+      {
+        "id": "unknown",
+        "track": "roleB",
+        "label": "接受研究可能暫無答案",
+        "summary": "一段時間從閱讀、反例到反覆改題，比每週出固定結果不同。",
+        "interviewQuestions": [
+          "沒有證明完成時，什麼樣的過程算有效進展？"
+        ]
+      },
+      {
+        "id": "seminar",
+        "track": "roleB",
+        "label": "能接受公開論證被挑問",
+        "summary": "溝通時要把定義和前提說清楚，聽到反例也願修訂。",
+        "interviewQuestions": [
+          "有人與我固定讀論文、討論或寫作嗎？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "這個職缺如何驗收研究貢獻，能解釋一個可公開例子嗎？",
+      "研究時間、共同工作與每週例行負責如何分？"
+    ],
+    "crossTrackNote": "若都喜歡，可以接觸可公開資料的計算方法研究，面談把可重跑成果和理論責任各問一次。",
+    "offlinePrintHint": "把想做的工作樣本畫成三格，標輸入、交付與誰複核。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜交新版阻塞便條或圖論反例",
+    "summary": "任選一軌。讀欄位說明及排序條件，所有資料檔和箭頭由本文合成。畫三個頂點即可，不需電腦。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "TBN 下載欄位",
+        "href": "https://www.tbn.org.tw/about/faq/82958628"
+      },
+      {
+        "label": "Python graphlib 官方文件",
+        "href": "https://docs.python.org/3/library/graphlib.html"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "TBN 公開文件把觀測表和欄位分開說明。拓撲排序要讓每條箭頭的起點先於終點。\n\nA 是觀測表，B 是欄位說明，C 是公開目錄。基線 A→C、B→C，箭頭從前置指向後續。新版增加 C→B。\n\n現版目錄可用，新版未取得發布負責人核可。資料軌要保留現版，數學軌要檢查哪個順序或假設成立。",
+    "taskA": {
+      "title": "資料軌｜留下版本處理便條",
+      "instruction": "給一組合法基線順序，指出新版卡哪兩個檔及原因，說明保留什麼、誰核後才能更新。"
+    },
+    "taskB": {
+      "title": "數學軌｜寫順序及矛盾",
+      "instruction": "列一組基線排序，再列另一組當唯一性反例。寫新版兩條矛盾的先後要求，說明是否還存在合法排序。"
+    },
+    "rubricTitle": "展開核對點與雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，寫齊兩個共用核對點和本軌兩點再看樣答。",
+    "rubricItems": [
+      "共用：基線有一組合法排序，例如 A、B、C。",
+      "共用：新增 C→B 與 B→C 形成有向環。",
+      "A軌：指出新版 B、C 阻塞，保留現版與核驗紀錄。",
+      "A軌：等負責人確認依賴和新版本核可。",
+      "B軌：列基線兩組合法順序，推翻唯一性。",
+      "B軌：同時要 B 先 C 和 C 先 B，故新版無合法排序。"
+    ],
+    "sampleAnswerALabel": "資料軌樣答：",
+    "sampleAnswerA": "基線可以先 A、再 B、再 C。新版 C→B 和原 B→C 形成有向環，欄位說明和目錄都卡住。現版目錄繼續保留，另存兩版依賴表及阻塞紀錄，請發布負責人確認新增依賴是否必要。等確認修訂和完成重跑、逐邊核對及發布核可後，再換到新版本，並將原因寫入交付手冊。",
+    "sampleAnswerBLabel": "數學軌樣答：",
+    "sampleAnswerB": "基線兩條箭頭皆指 C，所以排序 A、B、C 與 B、A、C 都合法，不能說順序唯一。新版多 C→B，配上 B→C 形成有向環。任何排序若要求 B 先於 C，同時又要求 C 先於 B，兩條要求矛盾。因此這個三頂點新版圖沒有合法的線性排序。觀測表的前置關係保持原樣，也無法解除這兩條邊的矛盾。"
+  },
+  "tools": {
+    "title": "把一項好奇心落到職缺行動",
+    "summary": "先選興趣和工作方式，再記想核的研究材料及聘用條件。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "研究興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "理解你愛哪一種研究活動",
+        "description": "比較研究、組織資料、想新方法與日常的工作活動。",
+        "purposeHint": "先看興趣。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "比較喜歡的工作環境",
+        "description": "把工作方式和環境偏好帶回資料協作、長時間推理和研究週期。",
+        "purposeHint": "考慮哪種環境。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "再查職業",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "併排核另外兩職",
+        "description": "挑實際考慮的另一個方向，重對交付和入行條件。",
+        "purposeHint": "已有候選。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "決定下一步",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "留下想找的成果和面試題",
+        "description": "記一個作品規格、一個對應職稱和一個待核分工。",
+        "purposeHint": "準備面試。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "看兩個固定職業檔案",
+    "profileLinks": [
+      {
+        "label": "生物資訊科學家職業檔案",
+        "href": "/zh-TW/career/jobs/bioinformatics-scientists"
+      },
+      {
+        "label": "數學研究員職業檔案",
+        "href": "/zh-TW/career/jobs/mathematicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "choose",
+      "question": "喜歡寫程式和數學，可以用什麼分辨？",
+      "answer": "問每週想交哪種檔。版本、品質例外和可重跑流程靠近資料研究；清晰命題、完整論證和反例靠近數學研究。喜歡算例可同時看科學計算和計算生物工作，面談再核產出。"
+    },
+    {
+      "id": "proof",
+      "question": "程式能跑出排序，等於寫出證明嗎？",
+      "answer": "能跑出的順序是特定圖的存在證據，仍可逐邊核。若要主張所有滿足某個前提的圖都能排，需說明一般推理；若發現一個合規反例，就須修正主張。"
+    },
+    {
+      "id": "postdoc",
+      "question": "要讀博士才能試數學研究嗎？",
+      "answer": "可先查圖論、分析等公開課或讀書會，試寫有前提的短證明。臺灣也有學士或碩士可應徵的研究助理。博士後另查學位、研究陳述、推薦及研究成果等任用要求。"
+    },
+    {
+      "id": "work",
+      "question": "數學研究員平日都在紙上推公式嗎？",
+      "answer": "也要讀文獻、和同儕討論、解釋證明、寫稿及準備報告。在科學計算或計算輔助研究裡，程式和實驗性算例亦是工具；證據仍要連回問題與假設。"
+    },
+    {
+      "id": "pay",
+      "question": "怎麼比較兩份給薪和研究資源都不同的聘書？",
+      "answer": "先拆保證給付、聘期、固定津貼和職級。生物資訊端問版本責任與資料分析成長，數學端問自主研究、合作和學術成果如何被採認。例行跑表或純工作支援，要看是否也可承接核心交付。以同城同級的有效月數與可支配工時核對，交通、教學和差旅報銷分列。"
+    },
+    {
+      "id": "direction",
+      "question": "依賴圖有環，誰可以改發布順序？",
+      "answer": "生物資訊科學家可重現阻塞並提方案，數學論證可指出環使逐邊順序不可能；實際刪改必要關係、重新簽核和公開，仍要找資料和發布負責人。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年，AI 可以幫忙查依賴或寫數學證明嗎？",
+      "answer": "可用允許的合成材料整理依賴清單、建立測試樣例或起草說明。資料端要對原件、版本與重跑結果；數學端要檢查每個推理步驟及假設，也得試找反例。任何工具產出的看似完整證明或發布順序，都須由實際責任人核過。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "臺灣市場標準及適用範圍",
+      "links": [
+        {
+          "label": "勞動部完整報告表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30",
+          "note": "正式 PDF 第 30 頁"
+        },
+        {
+          "label": "勞動部完整報告表 15",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=136",
+          "note": "正式 PDF 第 136 頁"
+        },
+        {
+          "label": "勞動部調查定義",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "title": "臺灣雇主與研究活動",
+      "links": [
+        {
+          "label": "中研院植物生物資訊徵才",
+          "href": "https://abrc.sinica.edu.tw/ch/view.php?aid=6657&wid=5",
+          "note": "歷史任用樣本"
+        },
+        {
+          "label": "臺大基礎生物資訊統計學",
+          "href": "https://course.ntu.edu.tw/courses/114-1/13075"
+        },
+        {
+          "label": "國家理論科學研究中心博士後徵才",
+          "href": "https://ncts.ntu.edu.tw/news/News/1499"
+        },
+        {
+          "label": "國家理論科學研究中心研究助理",
+          "href": "https://ncts.ntu.edu.tw/news/News/1494",
+          "note": "2026 年公告的 2027 年春季任用樣本"
+        },
+        {
+          "label": "國家理論科學研究中心雙人研究",
+          "href": "https://ncts.ntu.edu.tw/apply/ResearchSupport/ResearchInPairs"
+        }
+      ]
+    },
+    {
+      "id": "theory",
+      "title": "資料欄位、版本和圖論入門",
+      "links": [
+        {
+          "label": "TBN 下載欄位",
+          "href": "https://www.tbn.org.tw/about/faq/82958628"
+        },
+        {
+          "label": "TAIR 植物註釋版本說明",
+          "href": "https://www.arabidopsis.org/api/download-files/download?filePath=Genes%2FAraport11_genome_release%2Farchived%2FREADME.202103.md.pdf#page=1",
+          "note": "PDF 第 1 頁"
+        },
+        {
+          "label": "清大開放課程離散數學",
+          "href": "https://ocw.nthu.edu.tw/courses/288"
+        },
+        {
+          "label": "國立交通大學圖論課綱",
+          "href": "https://www.math.nycu.edu.tw/UPLOAD_FILES/CURRICULUM_FILES/24_1.pdf#page=1",
+          "note": "歷史課綱 PDF 第 1 頁"
+        },
+        {
+          "label": "Python graphlib 官方文件",
+          "href": "https://docs.python.org/3/library/graphlib.html"
+        },
+        {
+          "label": "東海大學離散數學名詞",
+          "href": "https://www.math.thu.edu.tw/front/Laboratory_Intr/lessonthumath/discretemath/pages.php?ID=dGh1X21hdGgmZGlzY3JldGVtYXRo"
+        }
+      ]
+    }
+  ]
+}

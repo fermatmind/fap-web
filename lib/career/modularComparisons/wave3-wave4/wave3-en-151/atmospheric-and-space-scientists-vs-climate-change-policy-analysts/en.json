@@ -1,0 +1,673 @@
+{
+  "pairId": "atmospheric-and-space-scientists-vs-climate-change-policy-analysts",
+  "locale": "en",
+  "title": "Atmospheric and Space Scientists vs. Climate Change Policy Analysts: Explain the Heat Risk or Choose a Response?",
+  "shortTitle": "Atmospheric and Space Scientists vs. Climate Change Policy Analysts",
+  "description": "Compare U.S. forecasting, atmospheric research and climate policy work through heat evidence, budgets, qualifications and two desk tasks.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "The city expects a brutally hot weekend. One colleague checks whether the forecast changes when nights stay hot. Another works out which cooling site can stay open after the buses stop running. Atmospheric and space scientists produce and verify evidence about weather and atmospheric processes. Climate change policy analysts use climate evidence, program constraints and public priorities to evaluate what an institution can do. If both jobs cite the same map, ask which one is responsible for the map’s scientific interpretation and which one has to turn it into a workable, budgeted decision.",
+    "roleA": {
+      "badgeTitle": "Atmospheric and Space Scientists",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Meteorologist in operational forecasting; atmospheric scientist in research",
+      "keywords": "Observations, forecast guidance, climate baseline, uncertainty"
+    },
+    "roleB": {
+      "badgeTitle": "Climate Change Policy Analysts",
+      "riasecLabel": "Holland IEC",
+      "aliases": "Climate change policy analyst; climate policy specialist where the job involves policy analysis",
+      "keywords": "Adoption options, adaptation, emissions accounting, implementation"
+    },
+    "interviewBoundaryTitle": "Ask what you would own",
+    "interviewBoundaryQuestions": [
+      "What would I verify before sending a forecast or science result onward, and who owns its release?",
+      "If the decision maker accepts my heat or emissions recommendation, who owns implementation and the measure of success?"
+    ],
+    "riasecBoundaryNote": "Holland codes here reflect the strongest three interest dimensions in FermatMind’s occupational profile. Use them to explore activities. Qualifications, job performance and hiring require separate evidence."
+  },
+  "topology": {
+    "title": "From a weather signal to an implementable option",
+    "summary": "Meteorology puts time and place around the expected conditions. Policy adds an operational route, costs, who benefits and how the organization will check the result.",
+    "ariaLabel": "Atmospheric and Space Scientists and Climate Change Policy Analysts workflows",
+    "leftZoneTitle": "Atmospheric and Space Scientists",
+    "leftSteps": [
+      {
+        "title": "Validate the inputs",
+        "detail": "Compare station data and guidance at the right place, hour and scale."
+      },
+      {
+        "title": "Describe the hazard",
+        "detail": "State the forecast or analysis, uncertainty and coverage."
+      },
+      {
+        "title": "Review the product",
+        "detail": "Route the technical result through the science or forecast lead."
+      }
+    ],
+    "centerZoneTitle": "What crosses the handoff",
+    "upperBridge": {
+      "title": "Evidence into policy",
+      "line1": "Pass the valid dates, geography and unresolved uncertainty.",
+      "line2": "An outlook supports planning and can change."
+    },
+    "lowerBridge": {
+      "title": "A practical question back to science",
+      "line1": "Ask for the distinction that would change an option.",
+      "line2": "Keep author, approver and operator separate."
+    },
+    "rightZoneTitle": "Climate Change Policy Analysts",
+    "rightSteps": [
+      {
+        "title": "Define an objective",
+        "detail": "Name the population, authority and budget the decision covers."
+      },
+      {
+        "title": "Compare feasible options",
+        "detail": "Match cost, access, staffing and likely effects to the stated constraints."
+      },
+      {
+        "title": "Carry it to a decision",
+        "detail": "State the recommendation, owners and what would trigger revision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Two jobs that both use climate data",
+    "summary": "Compare the output, work calendar and decision rights behind the same chart. The roles can work together while reporting to different teams.",
+    "roleAColumn": "Atmospheric and Space Scientists",
+    "roleBColumn": "Climate Change Policy Analysts",
+    "expandButtonLabel": "Show Education and entry, Paths across the boundary and Work with increasing judgment",
+    "collapseButtonLabel": "Show key differences",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "Operational weather work can deliver a forecast, hazard briefing or verification record. Research can deliver a derived dataset or report on an atmospheric process. Either output explains measurement or model choices and how they affect the geographic area and time window the audience needs.",
+        "roleB": "A climate policy analyst can deliver an options memo, program evaluation, proposed rule analysis or emissions reduction strategy. It should identify the objective, evidence, cost, people affected, delivery owner and remaining questions. The scientific result is an input to choosing among feasible alternatives.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Tools and materials",
+        "roleA": "Use ASOS observations, radiosonde profiles, radar or satellite products to inspect atmospheric conditions. Compare guidance such as NOAA’s HRRR with observations. WRF supports numerical research and prediction. Check observation timestamps, data flags, model cycles and whether local effects are represented in the output.",
+        "roleB": "Use a greenhouse gas inventory, sector activity data, a budget workbook and maps that show who a program would reach. A benefit-cost analysis can make tradeoffs visible when the decision framework supports it. Keep the baseline, assumptions, coverage and uncertainty next to the spreadsheet’s proposed outcome.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Where the work sits",
+        "roleA": "Weather services, university labs, public science agencies and commercial forecasting teams can need atmospheric expertise. A desk supporting live forecasts works to a product deadline. Research groups can run longer projects on observations, model validation or climate data, where grants and data releases shape milestones.",
+        "roleB": "Public agencies, nonprofits, consultancies and research organizations can hire climate policy analysts. Adaptation work may coordinate heat response planning with public health and emergency managers. Mitigation work can analyze emissions reporting, program design or grants. Agency calendars and the decision or funding cycle can determine when an analysis matters.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Work conditions and tradeoffs",
+        "roleA": "An operational forecast role can include holiday, overnight or severe-weather shifts. Ask about coverage and access to a second reviewer. A research role can require field deployment, time at a model run or extended troubleshooting when observations disagree. The day can be constrained by a fixed product issue time.",
+        "roleB": "Public comment, committee edits or a change in the budget can restart an options comparison after weeks of work. Ask who responds to stakeholder questions and what a meeting calendar does to analysis time. Program work can involve travel and evening meetings even when the job appears to be primarily office based.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Release and approval",
+        "roleA": "A scientist can establish which station records and forecast products support a statement. Operational outlets can have separate people authorized to release a forecast or warning. An analyst explaining local limits of a public map should preserve the issuing office, valid time and uncertainty.",
+        "roleB": "The analyst can compare alternatives and present a recommendation. Approvals to commit public money, adopt a plan or issue a rule stay with the body named by the institution or law. Operations staff need confirmed sites, hours, named owners and resources before they can deliver the action.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Education and entry",
+        "roleA": "Atmospheric science and meteorology courses support the physical interpretation of the atmosphere. For federal Meteorology Series 1340, OPM specifies credit and subject areas; check them before choosing electives. Some research positions ask for graduate training. A general environmental degree may need additional coursework for a named forecasting role.",
+        "roleB": "A policy or environmental studies program can develop research and writing. Some openings value quantitative evaluation, public budgeting or governance experience. Read the posting and review examples of the team’s recent decisions. A climate science course can help you assess the evidence it cites.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Paths across the boundary",
+        "roleA": "A forecast specialist can bring uncertainty and geographic context to a policy team. Build the other skills by translating an alert into options with cost, legal authority and delivery checks, or by documenting assumptions in an emissions analysis. Policy hires also need to write for people making budget decisions.",
+        "roleB": "A policy analyst can bring experience explaining evidence to a decision maker. Moving toward meteorology means developing the math, physical science, observations and forecast evaluation skills the actual job specifies. Climate advocacy experience alone offers limited evidence of being able to verify model output or do site-specific atmospheric work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "Work with increasing judgment",
+        "roleA": "Look for a junior assignment that includes comparing guidance with observed conditions and receiving feedback on a proposed interpretation. A job that mainly copies graphics may offer exposure to products without a chance to learn why a forecast changes.",
+        "roleB": "A role devoted to compiling meeting summaries can teach the policy context. Look for responsibility over a baseline, a cost assumption or a measurable program outcome so you learn how an option survives review. Ask who owns a revision if new evidence changes the recommendation.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A heat forecast reaches a local planning desk",
+    "summary": "A simulated city considers extending cooling site hours. The weather team can explain the signal. The policy analyst can compare how two sites serve people when public transit and staffing are limited.",
+    "triggerLabel": "Planning trigger: ",
+    "triggerBody": "A published risk category is high for the coming weekend. An open question is whether people in two areas can reach the program at the time they would need it.",
+    "triggerCaveat": "The staffing structure is an example. Refer to the issuing weather office and the actual local plan for any real operational decision.",
+    "rows": [
+      {
+        "stage": "Check the signal",
+        "roleLabel": "Atmospheric and Space Scientists",
+        "tone": "roleA",
+        "verifiedFacts": "The NOAA category and forecast dates are part of the packet. The station and model outputs cover different spatial scales.",
+        "openGaps": "Whether the category is expected at each site and whether local overnight conditions change the interpretation.",
+        "actionAndApproval": "The scientist writes a scoped hazard statement and notes the next scheduled update. The authorized forecast lead reviews a release through the local workflow."
+      },
+      {
+        "stage": "Compare program delivery",
+        "roleLabel": "Climate Change Policy Analysts",
+        "tone": "roleB",
+        "verifiedFacts": "A candidate site already has a daytime schedule. The other option covers a later period but requires more staff and confirmed transport.",
+        "openGaps": "Whether the budget can cover the extra hours and who confirms access and public information.",
+        "actionAndApproval": "The analyst compares the two options and lists unresolved logistics. The designated city official decides under the local plan. Site staff act after approval and confirmation."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What the decision memo needs",
+    "recoveryAcceptanceCriteria": "The technical record preserves the category, valid times and geographic caveat. The policy note records approval authority, the selected option, the cost and who has confirmed staffing, public information and access. If the forecast or delivery assumptions change, reopen the designated review.",
+    "defenseLayerNote": "A heat category signals the seriousness of a forecast at a place and time. Deciding where to spend public resources also requires evidence about access, capacity, the beneficiaries and who can carry out the choice."
+  },
+  "payAndCerts": {
+    "title": "Pay, qualifications and the first five years",
+    "summary": "OEWS gives the atmospheric field its own detailed series. The climate policy title is a specialty inside a larger wage group. Public agency pay schedules and research funding can tell you more about a particular offer.",
+    "salaryHeading": "U.S. wages and offer comparison",
+    "salaryBody": "National May 2025 atmospheric science wages have a higher median than the published environmental science parent group, while the distributions overlap. BLS OEWS annual P10/P25/P50/P75/P90 in USD were $53,060 / $73,350 / $99,070 / $129,960 / $161,890 for Atmospheric and Space Scientists (19-2021), and $52,520 / $64,490 / $82,220 / $107,970 / $140,010 for Environmental Scientists and Specialists, Including Health (19-2041). O*NET maps climate change policy analysts into the second, broader series. The period, unit and market match, but subtracting medians will give a difference between occupation groups, not a climate policy salary gap. These are employee straight-time gross wages. Overtime premiums, employer benefits and self-employment are excluded.\n\nAn operational forecast offer can be a base salary or listed pay grade with separate terms for certain shifts. Research hires may have a fixed term with a particular source of funds. Policy hiring may use civil-service bands, an ongoing salary in a nonprofit or a consultancy agreement with project and billable-hour expectations. Keep qualifying payments separate from base pay until the letter identifies the assignment, conditions and amount.\n\nCompare net tuition and grants for the relevant degree or added courses and add the costs of borrowing, travel and any period without pay. An atmospheric science graduate may be able to enter an eligible paid forecast or technical job earlier than a student pursuing funded research. A policy applicant may gain paid experience in an analyst or program role before considering a graduate policy degree. At year five, compare the actual mix of wages, stipends, reduced tuition and debt service. A paid apprenticeship can illustrate an earlier wage timeline in another field; it is no substitute for a meteorology transcript or the analyst experience a vacancy specifies.",
+    "certs": [
+      {
+        "name": "OPM Meteorology Series 1340",
+        "officialScope": "Federal meteorology positions using Series 1340 follow OPM’s education or combination route. Required coursework includes 24 semester hours in meteorology or atmospheric science with named subfields, as well as supporting courses.",
+        "workplaceBoundary": "This is a qualification filter for a federal personnel series. It does not grant authority to issue a public warning and does not license all forecasting in the United States.",
+        "verificationTips": "Compare transcript courses with the named qualifications and the grade on the announcement. Ask the employer how it handles the release and review of weather products.",
+        "officialLinks": [
+          {
+            "label": "OPM Meteorology Series 1340",
+            "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1300/meteorology-series-1340/",
+            "note": "Education and experience alternatives for positions under the standard."
+          },
+          {
+            "label": "BLS Occupational Outlook Handbook: atmospheric scientists",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/atmospheric-scientists-including-meteorologists.htm",
+            "note": "Duties, work environment, preparation and May 2025 wages."
+          }
+        ]
+      },
+      {
+        "name": "AMS Certified Consulting Meteorologist",
+        "officialScope": "AMS sets an education and professional experience route, with reviews and examinations, for its CCM credential. This is a professional certification.",
+        "workplaceBoundary": "A client or employer can value a specialty credential for consulting assignments while still checking technical fit and specific experience. It does not replace the federal transcript filter.",
+        "verificationTips": "Check the AMS eligibility rules and whether a target role requires or prefers the credential or looks for other evidence of expertise.",
+        "officialLinks": [
+          {
+            "label": "AMS Certified Consulting Meteorologist program",
+            "href": "https://www.ametsoc.org/ams/education-careers/careers/ams-professional-certification-programs/certified-consulting-meteorologist-program-ccm/",
+            "note": "Professional certification, education and experience route."
+          }
+        ]
+      },
+      {
+        "name": "Policy education and program authority",
+        "officialScope": "Employers can specify economics, policy, environmental science or other education with analytic experience. The New York and California heat materials describe public adaptation and coordination practices.",
+        "workplaceBoundary": "An analyst’s degree or organization’s training does not delegate authority to adopt a plan or approve spending. Responsibilities are assigned by the public body or employer.",
+        "verificationTips": "Identify who requests your memo, who approves an option and who will use the implementation measure. Verify the vacancy and the relevant program or organization’s rules.",
+        "officialLinks": [
+          {
+            "label": "New York State Extreme Heat Action Plan",
+            "href": "https://dec.ny.gov/environmental-protection/climate-change/effects-impacts/extreme-heat",
+            "note": "Extreme Heat Action Plan and state adaptation resources."
+          },
+          {
+            "label": "Cal OES 2026 Extreme Temperature Response Plan",
+            "href": "https://www.caloes.ca.gov/wp-content/uploads/Preparedness/Documents/Cal-OES-Extreme-Temp-Response-Plan-2026.pdf",
+            "note": "State response and coordination. Its heat tools serve different audiences and scopes."
+          },
+          {
+            "label": "OMB circulars: 2003 Circular A-4",
+            "href": "https://www.whitehouse.gov/omb/information-resources/guidance/circulars/",
+            "note": "Federal regulatory-analysis reference, reinstated in 2025; not a local approval rule."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Get these answers before you commit",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Shift coverage",
+        "question": "Which forecast or hazard shifts are required, and who checks the result when weather and schedules become difficult?"
+      },
+      {
+        "label": "Evidence ownership",
+        "question": "Will I be able to defend a forecast verification measure, the program baseline or the uptake estimate?"
+      },
+      {
+        "label": "Funding and classification",
+        "question": "What is the appointment term or salary band, and how do licensure, education or new assignment responsibilities affect review, if at all?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare what you can learn and what you can live with",
+    "summary": "Select a task you want to do and a workplace constraint you can verify. A field may appeal to you even if operational shift work or a heavy public meeting calendar would make the specific opening a poor fit.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Check time and location",
+        "summary": "Match a forecast’s valid time to a station observation without mixing clocks or geographic scales.",
+        "interviewQuestions": [
+          "How do you document model and observation disagreement?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Build a defensible comparison",
+        "summary": "Write two options with a common budget, evaluation period and population.",
+        "interviewQuestions": [
+          "What evidence has caused your team to reverse a recommendation?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Define an accounting boundary",
+        "summary": "Identify which sources and activities go into an emissions number and how to label a gap.",
+        "interviewQuestions": [
+          "Who reviews the baseline and assumptions before the number goes into public materials?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Time-critical work",
+        "summary": "Consider the difference between a model research calendar and a busy shift that ends at a publication deadline.",
+        "interviewQuestions": [
+          "What is the normal coverage when a holiday or overnight forecast needs a second set of eyes?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Meetings and revisions",
+        "summary": "Decide how much public discussion, calendar change and coordination you want alongside analysis.",
+        "interviewQuestions": [
+          "Which reviewers can change the analysis scope, and what work carries forward after a committee delay?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleA",
+        "label": "Desktop versus field",
+        "summary": "Look at which observations you access remotely and where field deployment or equipment support enters the role.",
+        "interviewQuestions": [
+          "What training and travel are required for the observing network or field campaign?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [],
+    "crossTrackNote": "Use two separate checks. The policy track can need strong quantitative skills, and a forecasting role can need strong communication. Compare the type of decision each role serves.",
+    "offlinePrintHint": "Bring a question about a specific public map or inventory and a separate question about who reviews it on the job."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute desk exercise: brief a city about heat",
+    "summary": "Choose one track. Write a short internal statement using the supplied card. NOAA’s published category table is real. The local forecast values and operating choices below are a simulation.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "Public reference. NWS HeatRisk categories run from 0 to 4. Category 3 is Major and category 4 is Extreme. A category describes the level of concern for a specific location and time. Treat it as a category, not a count of expected cases.\n\nSimulated local packet. Saturday is category 3 at both sites. Sunday is category 4 in the east and 3 in the west. East Library can open 2–8 p.m. at an estimated $800 if a staff member confirms overtime. West Hall can open noon–6 p.m. at $500 and has confirmed staffing. The weekend budget for one site is $900. An east bus stops hourly through 8 p.m.; the west coverage after 5 p.m. was not supplied. The forecast lead reviews risk statements, and the city incident lead approves a site. The program coordinator confirms staffing and executes the approved schedule.",
+    "publicLinks": [
+      {
+        "label": "NOAA WPC: Understanding HeatRisk",
+        "href": "https://www.wpc.ncep.noaa.gov/heatrisk/understanding.html",
+        "note": "Category table: 0–4 and how to interpret risk. Read category and geographic scope separately."
+      },
+      {
+        "label": "California public health guidance on extreme heat",
+        "href": "https://www.cdph.ca.gov/Programs/EPO/Pages/Extreme%20Heat%20Pages/extreme-heat-guidance-for-LHJs.aspx",
+        "note": "Local coordination and using heat information, including NWS HeatRisk."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Write a short forecast handoff",
+      "instruction": "Compare the sites by day and call out the strongest forecast difference. Tell the decision team what the categories can support and which release owner checks the language."
+    },
+    "taskB": {
+      "title": "Track B · Write an options note",
+      "instruction": "Recommend one conditional option or a clearly justified first choice. Compare cost, access and readiness, then state which fact must be confirmed and who approves and executes."
+    },
+    "rubricTitle": "Check your work",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Pick one track. Pass by meeting both common checks and the two checks for your selected track.",
+    "rubricItems": [
+      "Common: Separate the category from an actual count of people affected.",
+      "Common: Use the packet’s day and location labels. Quote any operating hours you rely on.",
+      "Track A: Report all three distinct day and site conditions with the Sunday contrast.",
+      "Track A: Identify the forecast lead and keep the recommendation within forecast scope.",
+      "Track B: Compare both options with the $900 constraint and a real access or staffing limit.",
+      "Track B: Name the incident lead and the program coordinator."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Both sites have a Major category 3 on Saturday. On Sunday, the east reaches Extreme category 4 while the west remains Major category 3. The difference is a reason for the planning team to review Sunday coverage in the east. It does not give a count of people affected or show who can get to a site. The forecast lead checks the statement against the issue window and geography before it goes to the planning team. Staffing and site approval are separate.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Both options fit the $900 budget. East Library is $800 and can run 2–8 p.m., with a bus through closing, but overtime staffing is unconfirmed. West Hall is $500, noon–6 p.m., and staffed, with no stated bus coverage after 5 p.m. I would request a staffing decision for East Library because Sunday has a higher risk category in the east. The category does not count affected people. The city incident lead approves the site. The program coordinator confirms staffing and executes the approved schedule."
+  },
+  "tools": {
+    "title": "Choose your next career tool",
+    "summary": "Pick the tool that answers the question you still have.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "accent",
+        "title": "Holland Career Interest Test",
+        "description": "Explore activity preferences before ruling out either path.",
+        "purposeHint": "Use this when you still need a vocabulary for the work that attracts you.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleA",
+        "title": "Career Planning and Work Style Test",
+        "description": "Check preferences for everyday work, pace and working conditions.",
+        "purposeHint": "Choose this step when the job environments matter more than the titles.",
+        "ctaLabel": "Explore work conditions",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "roleB",
+        "title": "Career Compare",
+        "description": "Put a different pair of careers side by side when your shortlist changes.",
+        "purposeHint": "Use it when you have a new comparison in mind.",
+        "ctaLabel": "Open Career Compare",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Worksheet",
+        "tone": "neutral",
+        "title": "Career Interest Worksheet",
+        "description": "Record the question you want to resolve and save your interview notes.",
+        "purposeHint": "Use this once you know what evidence you want to collect.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Atmospheric and Space Scientists",
+        "href": "/en/career/jobs/atmospheric-and-space-scientists"
+      },
+      {
+        "label": "Climate Change Policy Analysts",
+        "href": "/en/career/jobs/climate-change-policy-analysts"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "role",
+      "question": "Can a meteorologist make climate policy?",
+      "answer": "A meteorologist can provide policy-relevant evidence, and a job can combine analysis and policy development. The scientific role explains what the data can support. A policy assignment needs alternatives, implementation details and evidence about who would be affected. Approval still depends on the agency or decision-making body. Ask which one of these outputs the position actually owns."
+    },
+    {
+      "id": "degree",
+      "question": "Do both careers require graduate school?",
+      "answer": "No. A meteorology opening can specify a qualifying bachelor’s and particular coursework, especially under a named federal series. Research jobs can ask for graduate training. Some policy roles accept a bachelor’s with relevant work or analytic evidence, while others specify graduate preparation. Compare the named requirements and build a work sample for the type of assignment you want."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare an agency scientist offer with a policy offer?",
+      "answer": "Start with guaranteed grade or salary, appointment term and required schedule. Keep shift payments, possible bonuses, benefits and billable commitments on separate lines. Ask whether lead forecast duty, program ownership or further qualifications affect your next grade review. Favor early work that includes forecast verification, policy baselines or budget tradeoffs over jobs limited to copying plots or compiling meeting records. Compare the same city and level using the same annual hours, leave and travel assumptions."
+    },
+    {
+      "id": "map",
+      "question": "Does a higher forecast heat category tell a city where to open a site?",
+      "answer": "It helps flag where and when to look. A city still needs to compare operating hours, expected use, access, staffing and local program authority. California and New York publish examples of heat planning and coordination. California’s CalHeatScore and the NWS HeatRisk are distinct products. Read each map’s definition and dates before using it alongside staffing and access information. A category is not a site-specific estimate of demand."
+    },
+    {
+      "id": "emissions",
+      "question": "Does a greenhouse gas reporting database give a complete local inventory?",
+      "answer": "No. An inventory needs a defined boundary and sectors, and the EPA reporting program covers specified facilities and source categories under its rules. A facility total and a communitywide estimate can both be useful for distinct questions. Check geography and sector definitions before putting the two on the same chart or proposing a reduction target."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI and automated models help with in 2026?",
+      "answer": "NOAA added AIGFS as AI-based global forecast guidance in December 2025. That guidance can serve as an input for comparing model output with observations. Code assistants can draft parsing steps or turn structured inputs into a briefing outline. The scientist validates observations, model time, spatial scale and uncertainty. A policy analyst separately checks citations, cost arithmetic, coverage and program authority. A plausible summary cannot establish that an output or a rule exists. The designated officials retain release and adoption decisions."
+    },
+    {
+      "id": "switch",
+      "question": "How can I move from climate research into policy?",
+      "answer": "Practice writing a decision memo that starts from an available action. State how the evidence changes the ranking of two options, who would implement the chosen one and what result should be reviewed. Keep scientific caveats tied to actual decision consequences. A technically strong projection or model evaluation is useful material; the policy work shows how to act given competing constraints."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "u.s.-roles-and-wage-evidence",
+      "title": "U.S. roles and wage evidence",
+      "links": [
+        {
+          "label": "O*NET: Atmospheric and Space Scientists",
+          "href": "https://www.onetonline.org/link/summary/19-2021.00",
+          "note": "Tasks, work activities and occupation identity."
+        },
+        {
+          "label": "O*NET: Climate Change Policy Analysts",
+          "href": "https://www.onetonline.org/link/summary/19-2041.01",
+          "note": "Tasks, work activities and occupation identity."
+        },
+        {
+          "label": "O*NET national wages for Atmospheric and Space Scientists",
+          "href": "https://www.onetonline.org/link/localwages/19-2021.00",
+          "note": "BLS May 2025 annual national 10th, 25th, 50th, 75th and 90th percentiles. See wage crosswalk and scope in the pay section."
+        },
+        {
+          "label": "O*NET national wages for Climate Change Policy Analysts",
+          "href": "https://www.onetonline.org/link/localwages/19-2041.01",
+          "note": "BLS May 2025 annual national 10th, 25th, 50th, 75th and 90th percentiles. See wage crosswalk and scope in the pay section."
+        },
+        {
+          "label": "BLS May 2025 national release, Table 1",
+          "href": "https://www.bls.gov/news.release/ocwage.t01.htm",
+          "note": "Use the detailed six-digit SOC rows. The release gives the hourly median, employment and means; the linked O*NET wage view gives all five annual percentiles."
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Concepts: covered employees and straight-time wage inclusions and exclusions."
+        }
+      ]
+    },
+    {
+      "id": "weather-and-forecast-tools",
+      "title": "Weather and forecast tools",
+      "links": [
+        {
+          "label": "BLS Occupational Outlook Handbook: atmospheric scientists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/atmospheric-scientists-including-meteorologists.htm",
+          "note": "Duties, work environment, preparation and May 2025 wages."
+        },
+        {
+          "label": "OPM Meteorology Series 1340",
+          "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1300/meteorology-series-1340/",
+          "note": "Education and experience alternatives for positions under the standard."
+        },
+        {
+          "label": "NOAA WPC: Understanding HeatRisk",
+          "href": "https://www.wpc.ncep.noaa.gov/heatrisk/understanding.html",
+          "note": "Category table: 0–4 and how to interpret risk. Read category and geographic scope separately."
+        },
+        {
+          "label": "NOAA U.S. Climate Normals",
+          "href": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+          "note": "1991–2020 baseline normals, station records and access instructions."
+        },
+        {
+          "label": "NWS Automated Surface Observing Systems",
+          "href": "https://www.weather.gov/asos/",
+          "note": "Automated observing network and station products."
+        },
+        {
+          "label": "NSF NCAR WRF model project",
+          "href": "https://www.mmm.ucar.edu/models/wrf",
+          "note": "Model purpose, numerical weather prediction and research."
+        },
+        {
+          "label": "NOAA High-Resolution Rapid Refresh system",
+          "href": "https://www.emc.ncep.noaa.gov/emc/pages/numerical_forecast_systems/hrrr.php",
+          "note": "Operational short-range model guidance, grid characteristics and run frequency."
+        },
+        {
+          "label": "AMS Certified Consulting Meteorologist program",
+          "href": "https://www.ametsoc.org/ams/education-careers/careers/ams-professional-certification-programs/certified-consulting-meteorologist-program-ccm/",
+          "note": "Professional certification, education and experience route."
+        },
+        {
+          "label": "NOAA AIGFS operational implementation",
+          "href": "https://www.weather.gov/media/notification/pdf_2025/scn25-89_AIGFS_AIGEFS_and_HGEFS.pdf#page=1",
+          "note": "Official Service Change Notice 25-89, implemented December 17, 2025. Global guidance rather than a local activation decision."
+        },
+        {
+          "label": "GitHub Copilot inline suggestions",
+          "href": "https://docs.github.com/en/copilot/responsible-use/inline-suggestions",
+          "note": "Code and unit-test suggestion capabilities and responsibility to review output."
+        }
+      ]
+    },
+    {
+      "id": "policy-and-implementation",
+      "title": "Policy and implementation",
+      "links": [
+        {
+          "label": "New York State Extreme Heat Action Plan",
+          "href": "https://dec.ny.gov/environmental-protection/climate-change/effects-impacts/extreme-heat",
+          "note": "Extreme Heat Action Plan and state adaptation resources."
+        },
+        {
+          "label": "California public health guidance on extreme heat",
+          "href": "https://www.cdph.ca.gov/Programs/EPO/Pages/Extreme%20Heat%20Pages/extreme-heat-guidance-for-LHJs.aspx",
+          "note": "Local coordination and using heat information, including NWS HeatRisk."
+        },
+        {
+          "label": "Cal OES 2026 Extreme Temperature Response Plan",
+          "href": "https://www.caloes.ca.gov/wp-content/uploads/Preparedness/Documents/Cal-OES-Extreme-Temp-Response-Plan-2026.pdf",
+          "note": "State response and coordination. Its heat tools serve different audiences and scopes."
+        },
+        {
+          "label": "California CalHeatScore",
+          "href": "https://oehha.ca.gov/climate-change/calheatscore",
+          "note": "California-specific heat ranking based on heat-related health risks."
+        },
+        {
+          "label": "EPA greenhouse gas reporting program",
+          "href": "https://www.epa.gov/ghgreporting",
+          "note": "Facility reporting scope under the federal program."
+        },
+        {
+          "label": "EPA State Inventory and Projection Tool",
+          "href": "https://www.epa.gov/statelocalenergy/state-inventory-and-projection-tool",
+          "note": "State greenhouse gas estimates, source sectors and projections."
+        },
+        {
+          "label": "EPA Heat Island Cooling Strategies",
+          "href": "https://www.epa.gov/heatislands/frequent-heat-island-questions-and-resources",
+          "note": "Public options and mechanisms for reducing urban heat."
+        },
+        {
+          "label": "OMB circulars: 2003 Circular A-4",
+          "href": "https://www.whitehouse.gov/omb/information-resources/guidance/circulars/",
+          "note": "Federal regulatory-analysis reference, reinstated in 2025; not a local approval rule."
+        }
+      ]
+    },
+    {
+      "id": "training-costs",
+      "title": "Training costs",
+      "links": [
+        {
+          "label": "Federal Student Aid: evaluate offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Separate grant aid from loans and compare net price."
+        },
+        {
+          "label": "U.S. Department of Labor: Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/",
+          "note": "Shows the paid apprenticeship model used as a cash-flow comparison, not a qualifying graduate pathway."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Thirty days with public forecasts and climate plans",
+    "summary": "Build a dated file of official public references and eight possible outputs across the two tracks. Use a different data region or program from the desk case. Do not issue public forecasts or contact clients.",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "Atmospheric and Space Scientists",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use NOAA U.S. Climate Normals to make a station data card. Pick one station and one documented climatological period. Record the station ID, variable, unit, month and why a station value is not a neighborhood map."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the NWS ASOS network materials and choose an available public station observation. Make a data quality note with station, hour, unit, any displayed flags and one geographic condition that limits comparison with a different station."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the NOAA HRRR documentation to write a forecast provenance note for the publicly shown Iowa derecho example. Identify issue and valid times if shown, state grid scale and point to the observed MRMS panel used for comparison."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read NOAA’s HeatRisk category definitions and compare them with one historical public heat description from the region you chose. Publish a one-page hazard brief that keeps weather evidence, climate baseline and uncertainties in separate lines."
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "Climate Change Policy Analysts",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the New York Extreme Heat Action Plan and extract one specific published action. Draw a map of the named partners, the public decision it serves and what evidence would show implementation. Keep a page or heading for every claim."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Compare the access or communication approach in the New York materials and California’s public health heat guidance. Produce a two-option memo with a clearly stated population, different operating constraints and a measure that could test reach."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the EPA State Inventory and Projection Tool documentation to draft a boundary table for an emissions issue unrelated to the cooling site. Identify sector, activity input, unit, geography and one source the chosen method would omit."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Using one EPA heat island strategy and one state plan, write a reviewable program proposal. Name the decision owner and operations owner, a cost category, expected measure, and a separate condition under which you would reassess it."
+          }
+        ]
+      }
+    ]
+  }
+}

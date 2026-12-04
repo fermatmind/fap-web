@@ -1,0 +1,645 @@
+{
+  "pairId": "electronics-engineers-except-computer-vs-photonics-engineers",
+  "locale": "en",
+  "title": "Electronics Engineers vs. Photonics Engineers: Investigate the Readout or the Light Path?",
+  "shortTitle": "Electronics Engineers vs. Photonics Engineers",
+  "description": "Compare electronics and photonics engineering by the part of the signal each owns, U.S. wage data, education and a five-minute evidence review.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "An optical instrument's issued module has a readout below its electrical requirement, and a replacement module is proposed. The electronics engineer checks which board and condition produced the shortfall. The photonics engineer checks whether the optical measurements use a shared reference.\n\nChoose electronics engineering if you want to design and verify the circuit that turns a detector's output into a usable signal. Choose photonics engineering if your main question is how light travels through a device and how to show that its behavior meets a requirement. Optical communications and instrumentation can need both skills on a single product team. Electronics Engineers here covers the U.S. electronics occupation excluding computer hardware engineers.",
+    "roleA": {
+      "badgeTitle": "Electronics Engineers",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Electronics Design Engineer and electronics or hardware test roles are useful search terms. Verify whether the posting owns the circuit and readout.",
+      "keywords": "Readout, PCB, electronic verification, KiCad"
+    },
+    "roleB": {
+      "badgeTitle": "Photonics Engineers",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Optical Engineer, Photonics Engineer and photonics test titles can describe adjacent work. The product and the performance metric determine the scope.",
+      "keywords": "Optical throughput, insertion loss, waveguide, traceability, Lumerical"
+    },
+    "interviewBoundaryTitle": "Find out which part of the signal you would own",
+    "interviewBoundaryQuestions": [
+      "Does the position own the readout schematic and its evidence after the detector changes, or just integrate another team's board?",
+      "Does the optical role own the performance criteria and measurement uncertainty, or analyze a result under conditions set elsewhere?"
+    ],
+    "riasecBoundaryNote": "Holland letters summarize the highest three work-interest dimensions in each FermatMind profile. Consider them a clue to which activities you may enjoy. Education, practice, measured performance and workplace authorization are separate."
+  },
+  "topology": {
+    "title": "One disappointing measurement generates two different investigations",
+    "summary": "The readout result depends on more than the amount of incoming light. Each team has to connect the reported value to a version, conditions and measurement record before the product team combines their findings.",
+    "ariaLabel": "Electronics Engineers and Photonics Engineers work and handoff responsibilities",
+    "leftZoneTitle": "Electronics Engineers",
+    "leftSteps": [
+      {
+        "title": "Define the readout boundary",
+        "detail": "Identify the board, detector interface and verification criteria. Keep the electrical signal metric distinct from the optical metric."
+      },
+      {
+        "title": "Review board evidence",
+        "detail": "Check that the readout comparison covers the same board revision and stated input condition. Flag missing coverage before assigning a cause."
+      },
+      {
+        "title": "Route a board conclusion",
+        "detail": "Send the supported electrical result to the board lead. Identify which optical conditions need confirmation before the integrated conclusion can be reviewed."
+      }
+    ],
+    "centerZoneTitle": "Module and instrument revision pair",
+    "upperBridge": {
+      "title": "Electronics to photonics",
+      "line1": "Board readout record and reference condition",
+      "line2": "Question about light delivered to the detector"
+    },
+    "lowerBridge": {
+      "title": "Photonics to electronics",
+      "line1": "Optical throughput or loss evidence",
+      "line2": "Scope of the result and reference conditions"
+    },
+    "rightZoneTitle": "Photonics Engineers",
+    "rightSteps": [
+      {
+        "title": "Name the optical path",
+        "detail": "Identify the module revision, reported optical metric and conditions associated with the measurement or model."
+      },
+      {
+        "title": "Review optical evidence",
+        "detail": "Connect the throughput or insertion loss result to its reference and uncertainty. Note when conditions prevent a direct comparison."
+      },
+      {
+        "title": "Route an optical conclusion",
+        "detail": "Send the optical disposition and its scope to the optics lead. Preserve any missing evidence that affects what the product team can say."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare circuit performance, light transport and system integration",
+    "summary": "An instrument maker can employ circuit, optical and system test engineers on one program. A communications hardware company can emphasize optoelectronic interfaces or integrated optical devices. A research team can focus on new approaches to measurement. Start with which part of the signal the role is responsible for explaining.",
+    "roleAColumn": "Electronics Engineers",
+    "roleBColumn": "Photonics Engineers",
+    "expandButtonLabel": "Show 2 more rows: Education and proof, Moving across the interface",
+    "collapseButtonLabel": "Hide 2 rows",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "Deliver the schematic and PCB revision or a verification record for the electrical readout. The result ties the observed board behavior and requirement to a version of the circuit and detector interface. It can support a design change or an evidence request before release.",
+        "roleB": "Deliver an optical model, specification or characterization report for the behavior of light. A report can describe insertion loss or throughput for a module or waveguide under stated conditions. It should explain what supports the claim and which results still need comparison under matching conditions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "First-line tools and records",
+        "roleA": "KiCad is one example of a schematic and board design tool. A readout team can also review recorded electrical measurements and a requirement table, using equipment such as oscilloscopes within a qualified lab. The record connects a reported value to its board version and input condition.",
+        "roleB": "Photonics teams may review optical spectrum or optical power meter records and a model from software such as Ansys Lumerical. Traceability links a measurement result to a reference through a documented chain of calibrations. An instrument inventory or a simulation export alone is a different kind of evidence.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work conditions and friction",
+        "roleA": "A hardware role can split time between design reviews, lab time and integration meetings. A late change on the optical side may send a board back into validation. If you dislike working on evidence for someone else's prototype schedule, ask whether the role owns circuit design or is primarily integration support.",
+        "roleB": "Lab and optical design work can have long debugging or validation cycles and dependencies on shared instruments. A good-looking optical curve may need a new review because the reference condition differs. This work can reward careful repetition. It can also be frustrating if you need every investigation to produce a quick conclusion.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and project cycles",
+        "roleA": "Instrumentation, communications and other electronics manufacturers can hire for board design and test. Some teams follow a product release cadence. Others work on multiple designs that use the same readout platform. The scope may sit with a vendor or an internal design group.",
+        "roleB": "Optical communications, integrated photonics, imaging and measurement labs employ specialists in different aspects of light. A small product team may need optical verification and systems integration close together. A research lab may spend more time establishing what its methods can measure and how that result can be used.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Approval boundary",
+        "roleA": "The electronics engineer can submit a board-level conclusion and recommend an electrical change. The design lead and product reviewer approve the relevant stages under company delegation. The electrical result does not settle the optical part of a combined performance statement.",
+        "roleB": "The photonics engineer can interpret optical data, identify missing reference information and submit a device or light-path finding. An optics lead can review that conclusion. The integrated product decision also requires evidence and approval from its own responsible team.",
+        "defaultVisible": true
+      },
+      {
+        "id": "education",
+        "dimension": "Education and proof",
+        "roleA": "BLS identifies a related engineering bachelor's as the entry benchmark. Circuit coursework and a project with reasoned verification provide evidence beyond tool familiarity. A board role adjacent to optics benefits from understanding what the detector provides and what the reported signal means.",
+        "roleB": "Optics, physics and electrical engineering are useful routes for different photonics jobs. An optical test or integration role may accept experience and a bachelor's. A research assignment can need graduate experience. Read the deliverable and methods in the actual requirement rather than inferring education from the specialty name.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "Moving across the interface",
+        "roleA": "An electronics engineer can move into optoelectronics integration or optical test electronics using readout and validation work. To own an optical result, build evidence of understanding light behavior, measurement references and the limitations of model results.",
+        "roleB": "An optical engineer moving toward board design needs a project demonstrating circuit reasoning and design review. Cross-disciplinary experience can also support a system verification role where both teams provide evidence and your job is to reconcile the scopes.",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "A hybrid title still has a defined focus. ",
+      "linkLabel": "Observable Space's electrical engineering in photonics sample",
+      "href": "https://jobs.ashbyhq.com/observable-space/5847a0b0-14eb-4768-bf4f-8f9db8004e7b",
+      "suffix": " assigns evaluation and design work on the electronics side of optical systems. Compare that scope with a posting for optical characterization."
+    }
+  },
+  "incident": {
+    "title": "The issued module falls short while a replacement is proposed",
+    "summary": "A simulated instrument team receives a proposed optical module. The release reviewer has a weak readout on the issued configuration and optical records for both modules. The review decides which piece of evidence actually covers the change.",
+    "triggerLabel": "What the records show: ",
+    "triggerBody": "Readout report R-6 covers board D3 with issued module M1 under C1. Optical summary O-8 lists M1 under F1 and proposed M2 under F2. The record lacks a matched optical comparison and a readout result for M2.",
+    "triggerCaveat": "The roles and document IDs in this case are invented. This is a review of written findings and comparison conditions.",
+    "rows": [
+      {
+        "stage": "Identify readout coverage",
+        "roleLabel": "Electronics Engineers",
+        "tone": "roleA",
+        "verifiedFacts": "The readout report identifies its board revision and a reference condition.",
+        "openGaps": "The report covers only the assigned electrical condition and does not establish optical throughput.",
+        "actionAndApproval": "The electronics engineer routes a board-specific note to the board lead and requests the optical evidence needed for integration."
+      },
+      {
+        "stage": "Identify optical coverage",
+        "roleLabel": "Photonics Engineers",
+        "tone": "roleB",
+        "verifiedFacts": "The module's characterization report names its own reference condition and optical metric.",
+        "openGaps": "The condition or version differs from the one needed by the product review.",
+        "actionAndApproval": "The photonics engineer records the difference and proposes a bounded review result. The optics lead confirms what can be stated."
+      },
+      {
+        "stage": "Bring statements to release review",
+        "roleLabel": "Electronics Engineers",
+        "tone": "roleA",
+        "verifiedFacts": "The two review notes can be linked by the module number and product version.",
+        "openGaps": "The combined explanation stays open while a reference condition or result is unconfirmed.",
+        "actionAndApproval": "The product reviewer makes a release decision. The coordinator issues the authorized record with remaining gaps visible."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the team can issue an integrated finding",
+    "recoveryAcceptanceCriteria": "The board lead accepts a readout finding for the correct board and reference condition. The optics lead accepts an optical result tied to the proposed module and records any condition or traceability gap. The product reviewer decides whether those scopes together support the requested disposition, and the document coordinator issues only the authorized record.",
+    "defenseLayerNote": "A weaker electrical signal is an observation about the readout. The optical path needs a separate evidence statement before the observation can be attributed to optical throughput."
+  },
+  "payAndCerts": {
+    "title": "Pay, education and credential decisions",
+    "summary": "The pay rows put the size of employee wages in context. A board position at a product company and an optical program with fixed-term funding involve different compensation choices.",
+    "salaryHeading": "May 2025 U.S. wage distributions and your cash timeline",
+    "salaryBody": "The national Electronics Engineers, Except Computer 25th percentile is below the 50th percentile of Engineers, All Other, the residual group used for photonics. The exact electronics median is higher than that residual median. Both statements describe wage tables and leave specialty pay unknown. May 2025 OEWS U.S. annual wage estimates in USD at the 10th, 25th, 50th, 75th and 90th percentiles, respectively: Electronics Engineers, Except Computer (SOC 17-2072, exact occupation category) $81,840 / $101,680 / $130,220 / $167,670 / $206,960. Engineers, All Other (SOC 17-2199, residual group used for Photonics Engineers) $66,810 / $90,970 / $122,930 / $158,090 / $189,950. State medians in the same period and units were $160,520 and $130,850 in California, and $119,180 and $117,600 in New York, in the same role or category order. OEWS measures gross straight-time wages for covered employees. It excludes overtime pay, shift differentials and employer-paid supplementary benefits. The two series use the same year and unit, but the specialty inherits a residual group that covers other engineering work as well. Subtracting the medians would compare categories, and cannot establish a specialty pay gap.\n\nA board design employee can receive base salary and a separate bonus or equity plan. A photonics product job may use that same general structure, with terms linked to company performance, product milestones or vesting. The research side can include funded academic appointments with a stipend or a fixed term. The cash terms depend on the role and employer. Confirm whether independent ownership of characterization, circuit verification or system signoff figures in the grade or incentive plan.\n\nPut the offers on a common twelve-month schedule in the same metro and at the same level. Separate base or stipend, expected hours, equity vesting, premiums, benefits and out-of-pocket costs. For training, compare the first five years: tuition and fees after grants or waivers, net living costs, paid co-op or internship income, any confirmed graduate support and the interest on borrowed money. A graduate role may pay an assistantship while delaying the point at which you begin earning an industry salary. Record cumulative take-home cash and remaining debt separately.",
+    "certs": [
+      {
+        "name": "IPC Certified Interconnect Designer (CID / CID+)",
+        "officialScope": "The Global Electronics Association's designer program assesses PCB design knowledge at basic and advanced levels. Its coverage includes design decisions relevant to manufacturing, assembly and test.",
+        "workplaceBoundary": "A PCB employer can value the credential when the job includes layout and manufacturing handoff. Its value is narrower in a materials, MEMS or optical role focused on observation or circuit-independent evidence. The employer assigns product approval separately.",
+        "verificationTips": "Use the official program page to check scope and provider. If you have a limited training budget, ask whether the job owns PCB design, requires a layout handoff, or only receives the released board package.",
+        "officialLinks": [
+          {
+            "label": "IPC Designer Certification Program",
+            "href": "https://www.electronics.org/ipc-designer-certification-program"
+          }
+        ]
+      },
+      {
+        "name": "Professional Engineer (PE)",
+        "officialScope": "The state board issues an engineering practice license. NCEES describes the education, experience and examination pathway. A specialty title alone does not establish an individual's statutory responsibilities.",
+        "workplaceBoundary": "For covered electrical documents under a licensed electrical engineer's responsible charge, California requires the licensee's name and number. Permit or construction plans and specifications and final calculations and reports also carry the licensee's signature, seal or stamp, and date. An internal optical or board qualification follows its delegated product review.",
+        "verificationTips": "Texas can exempt work limited to an employer's own manufactured products, such as in-house design or integration by personnel under its direct supervision and control, subject to the statute's limits. Follow the board's rules for a separate professional engineering service.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure",
+            "href": "https://ncees.org/licensure/"
+          },
+          {
+            "label": "California Professional Engineers Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf"
+          },
+          {
+            "label": "Texas Engineering Practice Act and rules",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Verify the terms before you accept",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Signal ownership",
+        "question": "Which circuit or optical performance finding would I defend at the next level?"
+      },
+      {
+        "label": "Research economics",
+        "question": "Is the funding a guaranteed salary, a fixed-term stipend with tuition support or a project bonus subject to approval?"
+      },
+      {
+        "label": "Verification access",
+        "question": "Can I review the instrument records, model assumptions and approved requirements for the evidence I am expected to own?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper-only portfolio",
+    "title": "Build separate readout and optical evidence portfolios",
+    "summary": "Use the public KiCad and NIST documentation and the public Ansys Optics reference. Record provenance and complete the four deliverables in a text editor or spreadsheet. This is work on documents and review judgments.",
+    "tracks": [
+      {
+        "id": "role-a",
+        "title": "Electronics Engineers",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 · Readout evidence map",
+            "deliverable": "Use the KiCad schematic introduction to make a map from four invented requirements to the types of board evidence that could support them. Label each required revision."
+          },
+          {
+            "weekLabel": "Week 2 · Rule review boundary",
+            "deliverable": "Read the KiCad rule checker description and make a two-column brief on three automated checks and three board performance claims that need separate evidence."
+          },
+          {
+            "weekLabel": "Week 3 · Condition comparison",
+            "deliverable": "Use the NIST waveform project overview to identify why a reference condition matters. Compare two simulated electrical reports and name one conclusion each can support."
+          },
+          {
+            "weekLabel": "Week 4 · Readout disposition",
+            "deliverable": "Create a one-page board recommendation with the verification version, threshold, unknown and responsible reviewer. Ask another reader to trace one claim back to the stated condition."
+          }
+        ]
+      },
+      {
+        "id": "role-b",
+        "title": "Photonics Engineers",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 · Optical measurement glossary",
+            "deliverable": "Read the NIST integrated photonics project overview. Define optical loss, optical throughput and waveguide in your own words and put one product question beside each."
+          },
+          {
+            "weekLabel": "Week 2 · Result comparison",
+            "deliverable": "Prepare a small table of three simulated optical results, with units, provenance and labeled conditions. Identify the rows that can be compared and explain why."
+          },
+          {
+            "weekLabel": "Week 3 · Model assumption register",
+            "deliverable": "Use the Ansys parameter sweep overview to draft a review checklist that labels input, result and scope of inference. Distinguish simulated outputs from observed data in one example."
+          },
+          {
+            "weekLabel": "Week 4 · Optical brief",
+            "deliverable": "Write a one-page optical evidence disposition for an invented instrument team. Include one reason to defer a claim, its required evidence and the person who would review it."
+          }
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute review of a weak optical response",
+    "summary": "Choose one track and spend five minutes writing one short note. Read the two public references for the document conventions, then use the offline facts. All records and numbers below are simulated. This is a desk review with paper or a text editor only.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Offline case record: ",
+    "factSummary": "Mock instrument record J-14 lists module M1 as issued and M2 as proposed. M2 lacks approval. Product lead Tara authorizes disposition and coordinator Cal issues the record after approval.\n\nBoard report R-6 for board D3 with M1 records 86 mV against a minimum of 90 mV under review condition C1. There is no M2 entry. Optical note O-8 lists M1 insertion loss of 1.8 dB under condition F1 and M2 at 2.6 dB under condition F2. The requested optical comparison is under F1 for both modules. Board lead Bo reviews readout evidence. Optics lead April reviews optical evidence.",
+    "publicLinks": [
+      {
+        "label": "NIST integrated photonics research",
+        "href": "https://www.nist.gov/programs-projects/precision-metrology-integrated-photonics",
+        "note": "Find the use of dB to describe optical loss. The exercise records are invented."
+      },
+      {
+        "label": "NIST waveform metrology",
+        "href": "https://www.nist.gov/programs-projects/waveform-metrology-project",
+        "note": "Read the program scope linking electrical waveforms, optical measurement and uncertainty."
+      }
+    ],
+    "taskA": {
+      "title": "Write a readout finding",
+      "instruction": "State the version status. Compare R-6 with the specified threshold for its recorded condition, then name the people who review, approve and issue changes."
+    },
+    "taskB": {
+      "title": "Write an optical finding",
+      "instruction": "State the version status. Decide whether the loss figures support an F1 comparison and route the missing evidence to the right person."
+    },
+    "rubricTitle": "Four checks for either track",
+    "rubricPassRule": "Pass by satisfying both common checks and both checks for the one track you chose.",
+    "rubricItems": [
+      "Common: Keep M1 issued and M2 proposed.",
+      "Common: Mark approval missing and reserve approval for Tara and issuance for Cal.",
+      "Track A: Report the M1 result is 4 mV below the R-6 minimum at C1 and identify missing M2 readout evidence.",
+      "Track A: Route the board-level finding to Bo.",
+      "Track B: Identify the conditions F1 versus F2. Leave the matched F1 comparison open.",
+      "Track B: Send the M2-under-F1 evidence gap to April."
+    ],
+    "sampleAnswerALabel": "Electronics Engineers sample: ",
+    "sampleAnswerA": "J-14 retains M1 as issued and M2 as proposed with no approval. The D3 readout in R-6 is 86 mV, which misses the 90 mV minimum by 4 mV for M1 at C1. There is no readout result for M2 in the file. I would send this board-specific finding to Bo. Tara can approve a later change, and Cal issues the accepted record.",
+    "sampleAnswerBLabel": "Photonics Engineers sample: ",
+    "sampleAnswerB": "M1 is issued and M2 is still proposed without approval. O-8 reports 1.8 dB at F1 for M1 and 2.6 dB at F2 for M2. The requested comparison needs the M2 result under F1; the two values do not establish that comparison. I would send the gap to optics lead April and leave the conclusion pending. Tara authorizes product disposition and Cal issues the approved record."
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Is photonics a branch of electrical engineering?",
+      "answer": "It can be an electrical engineering specialization, and it can also draw on physics and optics. The practical distinction is the deliverable. A board engineer makes the detector signal usable and demonstrates electrical behavior. A photonics engineer may design or explain what happens to the light before it reaches that part of the product. A systems engineer can use both teams' findings. Look at which device and performance measure the role owns before deciding which program or project to pursue."
+    },
+    {
+      "id": "education",
+      "question": "Do photonics jobs all require a Ph.D.?",
+      "answer": "No. Optical test and product integration positions can use a relevant bachelor's and hands-on evidence. Some design and research roles need graduate training or specialist experience. A public photonics test position illustrates how an employer can accept a bachelor's and require related experience while listing graduate degrees as a plus. Choose coursework and projects that let you explain what your evidence demonstrates. Laboratory research and oversight of a commercial product can demand different kinds of depth."
+    },
+    {
+      "id": "pay",
+      "question": "How can I compare an optical offer with a board offer?",
+      "answer": "Start with cash base, any bonus rules and the timing and risk of equity or funded research support. Compare the same location, level and expected hours. Check whether the promotion ladder recognizes ownership of an optical verification conclusion, the scope of a board design or responsibility for integrating both. A job centered on copying plot files or maintaining a parts list can offer less chance to demonstrate that scope. Keep guaranteed compensation, benefits and out-of-pocket costs distinct in the annual comparison."
+    },
+    {
+      "id": "credential",
+      "question": "Does photonics have the same credential requirements as circuit design?",
+      "answer": "CID can help show knowledge of PCB layout and manufacturing handoff. Optical test work calls for evidence that you can interpret loss and traceability. In California, covered electrical permit or construction plans and final engineering calculations and reports carry licensed signing and sealing requirements. Texas can exempt certain in-house work limited to the entity's own manufactured products, subject to statutory limits. Check whether the opening produces internal module qualification evidence or an engineering service requiring a state license."
+    },
+    {
+      "id": "automation",
+      "question": "What can engineering software automate in 2026?",
+      "answer": "KiCad 10 can check specified schematic rules. Ansys Lumerical can automate parameter sweeps for optical simulations. Both can generate useful evidence for review, provided the inputs and scope are clear. People still have to identify the versions, determine whether the optical comparison uses a matching reference and decide whether uncertainty supports a product claim. A calculated curve and a bench result remain different sources of evidence. The software documentation does not establish job displacement or transfer design approval to the tool."
+    },
+    {
+      "id": "fit",
+      "question": "What is a sensible first project to see which work I like?",
+      "answer": "Choose a documentary review with a defined observation, requirement and open question. On the board side, follow a readout requirement into its schematic and verification record. On the optical side, explain which reference and conditions give a loss report meaning. Compare what held your attention: tracing the signal across the board or explaining how the path changes the light. A capstone, short course or co-op can add supervised experience after that first choice."
+    }
+  ],
+  "checklist": {
+    "title": "Check whether your curiosity stays with the circuit or follows the light",
+    "summary": "Select evidence you can produce in one column and checks about work conditions in the other.",
+    "skillsHeading": "Skills you can show",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Trace a readout result",
+        "summary": "Identify the board revision, signal condition and requirement behind a result.",
+        "interviewQuestions": [
+          "Who defines what the board report must demonstrate after a module update?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Read an optical comparison",
+        "summary": "Explain why a stated loss value needs a context and a declared reference.",
+        "interviewQuestions": [
+          "Who owns comparison conditions and uncertainty in the optical report?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Document an unresolved cause",
+        "summary": "Write one sentence for a verified observation and one for the explanation still being tested.",
+        "interviewQuestions": [
+          "How do optics, electronics and systems teams decide which claim can enter a review?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions you can test",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Interruptions around integration",
+        "summary": "Decide how much unscheduled testing or follow-up can fit into a design week.",
+        "interviewQuestions": [
+          "Which part of the role changes when integration is late?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Shared lab time",
+        "summary": "Check whether optical lab access is scheduled and how much of the week is independent reading or writing.",
+        "interviewQuestions": [
+          "What happens if another team needs the same instrument or review slot?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Measurement depth",
+        "summary": "Check whether the role has time to understand uncertainty and variation.",
+        "interviewQuestions": [
+          "Would I be expected to interpret measurements or mainly publish the team's result?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Does the position own the readout schematic and its evidence after the detector changes, or just integrate another team's board?",
+      "Does the optical role own the performance criteria and measurement uncertainty, or analyze a result under conditions set elsewhere?"
+    ],
+    "crossTrackNote": "If both appeal, ask a system test lead which report the integrated team writes and which evidence it receives from specialists. Ownership of integration is its own job choice.",
+    "offlinePrintHint": "Print one question about the metric you would own and one about how the work actually fits into the week."
+  },
+  "tools": {
+    "title": "Pick one next action for an optics or circuit shortlist",
+    "summary": "Start from the job you want to sample, the condition that matters most or the question you want answered in an interview.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Map the activities you want to spend more time doing.",
+        "purposeHint": "Start here when you are still exploring which work to sample.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work style and what you need from your working environment.",
+        "purposeHint": "Use this if the nature of the week, team or work setting is the main decision.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the shortlist",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two occupations",
+        "description": "Choose two occupations and review their public profiles side by side.",
+        "purposeHint": "Open this when you have a new alternative you want to put beside one of these roles.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next actions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career interest worksheet",
+        "description": "Record an interview question and export the evidence you want to see from a target role.",
+        "purposeHint": "Use this just before a conversation with an employer, alumnus or program adviser.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Electronics Engineers, Except Computer",
+        "href": "/en/career/jobs/electronics-engineers-except-computer"
+      },
+      {
+        "label": "Photonics Engineers",
+        "href": "/en/career/jobs/photonics-engineers"
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "U.S. definitions and career paths",
+      "links": [
+        {
+          "label": "BLS Electrical and Electronics Engineers",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm",
+          "note": "What They Do, Work Environment, How to Become One and Pay. May 2025 medians are occupation-specific."
+        },
+        {
+          "label": "Electronics Engineers occupational tasks",
+          "href": "https://www.onetonline.org/link/summary/17-2072.00",
+          "note": "O*NET-SOC 17-2072.00, Tasks and Sample of reported job titles."
+        },
+        {
+          "label": "Photonics Engineers occupational tasks",
+          "href": "https://www.onetonline.org/link/summary/17-2199.07",
+          "note": "O*NET-SOC 17-2199.07, Tasks and Sample of reported job titles."
+        }
+      ]
+    },
+    {
+      "id": "employee-wages",
+      "title": "U.S. and state employee wage estimates",
+      "links": [
+        {
+          "label": "Electronics Engineers national wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2072.00",
+          "note": "May 2025 OEWS, United States, annual wages, P10/P25/P50/P75/P90. Exact SOC 17-2072."
+        },
+        {
+          "label": "Electronics Engineers wage table, California",
+          "href": "https://www.onetonline.org/link/localwages/17-2072.00?st=CA",
+          "note": "May 2025 annual P50, California, $160,520. Exact SOC 17-2072."
+        },
+        {
+          "label": "Electronics Engineers wage table, New York",
+          "href": "https://www.onetonline.org/link/localwages/17-2072.00?st=NY",
+          "note": "May 2025 annual P50, New York, $119,180. Exact SOC 17-2072."
+        },
+        {
+          "label": "Engineers, All Other, U.S. (proxy for Photonics Engineers)",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.07",
+          "note": "May 2025 OEWS, United States, annual wages, P10/P25/P50/P75/P90. Uses SOC 17-2199 Engineers, All Other."
+        },
+        {
+          "label": "Engineers, All Other, California (proxy for Photonics Engineers)",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.07?st=CA",
+          "note": "May 2025 annual P50, California, $130,850. Residual SOC 17-2199."
+        },
+        {
+          "label": "Engineers, All Other, New York (proxy for Photonics Engineers)",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.07?st=NY",
+          "note": "May 2025 annual P50, New York, $117,600. Residual SOC 17-2199."
+        }
+      ]
+    },
+    {
+      "id": "original-documents",
+      "title": "Industry documents, training and methods",
+      "links": [
+        {
+          "label": "NIST precision metrology with integrated photonics",
+          "href": "https://www.nist.gov/programs-projects/precision-metrology-integrated-photonics",
+          "note": "Summary and Description; integrated optics scope, waveguide and loss metrics. No methods reproduced."
+        },
+        {
+          "label": "NIST Waveform Metrology Project",
+          "href": "https://www.nist.gov/programs-projects/waveform-metrology-project",
+          "note": "Program scope linking photodiodes, waveform measurement, uncertainty and traceability."
+        },
+        {
+          "label": "NIST metrological traceability policy",
+          "href": "https://www.nist.gov/calibrations/traceability",
+          "note": "Definition and interpreting responsibility for a measurement result."
+        },
+        {
+          "label": "KiCad 10 Schematic Editor",
+          "href": "https://docs.kicad.org/10.0/en/eeschema/eeschema.html#electrical-rules-checking",
+          "note": "Electrical rules checking limits and schematic provenance."
+        },
+        {
+          "label": "Ansys Lumerical parameter sweep overview",
+          "href": "https://optics.ansys.com/hc/en-us/articles/360034922853-Parameter-sweeps-Optimization-and-Monte-Carlo-analysis-overview",
+          "note": "Tool descriptions and boundaries. This page does not claim performance for a particular device."
+        },
+        {
+          "label": "Ansys 2026 release notes index",
+          "href": "https://optics.ansys.com/hc/en-us/sections/1500001572701-Lumerical-Release-Notes",
+          "note": "2026 release entries; software currency only."
+        },
+        {
+          "label": "Voyant Photonics systems test opening",
+          "href": "https://jobs.ashbyhq.com/voyant-photonics/991074a5-cc26-4883-a47a-d743f4d0ac64/",
+          "note": "New York; responsibilities for optical test reports and BS / graduate education distinction in one posting."
+        },
+        {
+          "label": "Observable Space electrical engineering in photonics opening",
+          "href": "https://jobs.ashbyhq.com/observable-space/5847a0b0-14eb-4768-bf4f-8f9db8004e7b",
+          "note": "Cross-disciplinary job sample; electronics design and integration responsibilities only."
+        },
+        {
+          "label": "Michigan Tech electrical engineering routes",
+          "href": "https://www.mtu.edu/ece/undergraduate/electrical/what-is/index.html",
+          "note": "Electronics, instrumentation and photonics subfields in a U.S. program."
+        },
+        {
+          "label": "My Next Move: Photonics Engineers",
+          "href": "https://www.mynextmove.org/profile/summary/17-2199.07",
+          "note": "What They Do, Knowledge and Skills; DOL career brief."
+        },
+        {
+          "label": "IPC Designer Certification Program",
+          "href": "https://www.electronics.org/ipc-designer-certification-program"
+        },
+        {
+          "label": "NCEES licensure",
+          "href": "https://ncees.org/licensure/"
+        },
+        {
+          "label": "California Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf",
+          "note": "Professional Engineers Act (2026), printed p. 13 / PDF page 13, § 6735.3(a): responsible-charge identification and signing, sealing and dating rules for covered electrical documents."
+        },
+        {
+          "label": "Texas Engineering Practice Act and rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf",
+          "note": "TBPELS Acts and Rules, effective June 18, 2026, printed/PDF page 13, §§ 1001.057–.059: scope of private-entity, utility-employee and scientist exemptions."
+        },
+        {
+          "label": "Federal Student Aid: evaluate aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Cost of attendance, grants, work-study and loan comparisons."
+        },
+        {
+          "label": "May 2025 OEWS tables",
+          "href": "https://www.bls.gov/oes/tables.htm",
+          "note": "May 2025 National and State tables; SOC 17-2072 and 17-2199."
+        },
+        {
+          "label": "May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey coverage and definition of wages, including exclusions."
+        }
+      ]
+    }
+  ]
+}

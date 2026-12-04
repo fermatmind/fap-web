@@ -1,0 +1,585 @@
+{
+  "pairId": "brownfield-redevelopment-specialists-and-site-managers-vs-water-resource-specialists",
+  "locale": "en",
+  "title": "Brownfield Redevelopment Specialists vs. Water Resource Specialists: Coordinate Site Work or Evaluate Water?",
+  "shortTitle": "Brownfield Redevelopment Specialists vs. Water Resource Specialists",
+  "description": "Compare brownfield site coordination and water resource work, wages, training and professional authority.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A former industrial property is being prepared for reuse. A revised site plan shows a proposed drainage connection, but the receiving branch lacks recent flow information. A brownfield specialist records the site work sequence, access restrictions and open dependency. A water resource specialist asks for current water and downstream-system evidence before evaluating the connection. A line on a site plan alone does not show that a receiving system can accept a discharge.\n\nBrownfield redevelopment specialists and site managers coordinate investigation, cleanup and reuse of properties with actual or suspected contamination. Water resource specialists evaluate and manage water-related programs, data and projects, including water quality and watershed concerns. The roles can meet on the same project, but a site schedule and a water assessment are different deliverables. The employer's actual responsibilities and the qualified professionals involved determine who performs each technical task.\n\nFermatMind's six-axis interest rankings are Holland CER for brownfield specialists and Holland IRC for water resource specialists. They describe interests, not ability, professional competence, qualifications or hiring suitability. An interest code does not grant site access, certify water quality or authorize a discharge.\n",
+    "roleA": {
+      "badgeTitle": "Brownfield redevelopment specialist",
+      "riasecLabel": "Holland CER",
+      "aliases": "Brownfield site manager, redevelopment coordinator",
+      "keywords": "Site history, cleanup, reuse"
+    },
+    "roleB": {
+      "badgeTitle": "Water resource specialist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Water resources planner, watershed program specialist",
+      "keywords": "Water quality, monitoring, watershed"
+    },
+    "interviewBoundaryTitle": "Who coordinates and evaluates?",
+    "interviewBoundaryQuestions": [
+      "Who verifies site restrictions and work sequence?",
+      "Who reviews water data and discharge conditions?"
+    ],
+    "riasecBoundaryNote": "Interests describe preferences, not competence, qualifications or hiring suitability; they do not authorize site work or discharge."
+  },
+  "topology": {
+    "title": "From site work to water review",
+    "summary": "Two teams use different evidence to evaluate a proposed connection.",
+    "ariaLabel": "Brownfield site and water resource workflows",
+    "leftZoneTitle": "Site coordination",
+    "leftSteps": [
+      {
+        "title": "Collect",
+        "detail": "Assemble site history and investigation status."
+      },
+      {
+        "title": "Sequence",
+        "detail": "Record restrictions and project dependencies."
+      },
+      {
+        "title": "Hand off",
+        "detail": "Send site information to qualified reviewers."
+      }
+    ],
+    "centerZoneTitle": "Shared controls",
+    "upperBridge": {
+      "title": "Evidence",
+      "line1": "Separate historical plans from current results.",
+      "line2": "Record missing water and site data."
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "A director approves the paper note.",
+      "line2": "Agency and professional decisions remain separate."
+    },
+    "rightZoneTitle": "Water evaluation",
+    "rightSteps": [
+      {
+        "title": "Gather",
+        "detail": "Identify current monitoring and flow records."
+      },
+      {
+        "title": "Assess",
+        "detail": "Review data quality and receiving-system constraints."
+      },
+      {
+        "title": "Report",
+        "detail": "Explain open questions to the project team."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "The site team may need a construction sequence before an access date can be confirmed. The water team may need recent monitoring, a verified connection and the applicable agency conditions before it can evaluate an outlet. Ask who collects and validates samples, who owns the project schedule and who has authority to approve the work. A record showing a proposed route is an input to review, not a substitute for downstream evidence.",
+    "roleAColumn": "Brownfield specialist",
+    "roleBColumn": "Water resource specialist",
+    "expandButtonLabel": "Show entry and training, working cost and credentials",
+    "collapseButtonLabel": "Hide entry and training, working cost and credentials",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main output",
+        "roleA": "Site history, investigation status, cleanup coordination and redevelopment handoffs.",
+        "roleB": "Water-resource analysis, monitoring or program recommendations and documented uncertainties.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Evidence",
+        "roleA": "Prior uses, environmental reports, property access, cleanup plans and agency conditions.",
+        "roleB": "Sampling results, flow records, watershed information, receiving-water conditions and permit constraints.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Site maps, soil sampling reports, groundwater remediation plans and community air monitoring records.",
+        "roleB": "Water-quality datasets, monitoring plans, GIS watershed maps and, where assigned, HEC-RAS modeling.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "People",
+        "roleA": "Owners, environmental consultants, regulators, contractors and communities.",
+        "roleB": "Water agencies, scientists, utilities, regulators, site teams and watershed stakeholders.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Authority",
+        "roleA": "Tracks site information and qualified review; a coordinator's title does not approve cleanup.",
+        "roleB": "Evaluates evidence within assigned expertise; a recommendation does not itself authorize a discharge.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Entry and training",
+        "roleA": "O*NET Job Zone 4: a bachelor’s degree is common; build related site-report and coordination experience.",
+        "roleB": "O*NET Job Zone 4: a bachelor’s degree is common; build water science, data and program experience.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Working cost",
+        "roleA": "Office coordination may alternate with site visits, walking and weather; site findings can change schedules.",
+        "roleB": "Desk analysis and meetings may alternate with field visits and sampling coordination; incomplete data can delay decisions.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Credentials",
+        "roleA": "Specific cleanup documents can require qualified professional certification and agency review.",
+        "roleB": "Professional duties and credentials vary by task and jurisdiction; distinguish analysis from engineering sign-off.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A connection with missing records",
+    "summary": "In an invented warehouse reuse project, the site coordinator supplies the revised surface plan and marks a restricted area. One proposed downstream branch has records available; another lacks recent flow data. The water specialist lists the missing flow and receiving-system information instead of declaring the second branch suitable. The project team records this dependency before setting a date for the related work.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "Director Morgan Lee approves a paper comparison and assigns a site coordinator and water specialist to prepare notes. Lee may close the invented note only when it identifies the restricted site area, distinguishes the branch with records from the branch missing recent flow information, and names the next technical reviewer and the open schedule dependency. A conflicting map or missing water record remains open for correction and escalation. No site access, sampling, treatment, discharge, construction or spending is authorized.",
+    "triggerCaveat": "This is an invented paper exercise, not a project authorization.",
+    "rows": [
+      {
+        "stage": "Site handoff",
+        "roleLabel": "Brownfield specialist",
+        "tone": "roleA",
+        "verifiedFacts": "The invented site plan identifies a restricted area.",
+        "openGaps": "Access and the work schedule depend on review.",
+        "actionAndApproval": "Director Morgan Lee approves the paper comparison and assigns the coordinator."
+      },
+      {
+        "stage": "Water evidence",
+        "roleLabel": "Water resource specialist",
+        "tone": "roleB",
+        "verifiedFacts": "One invented branch has records available; the other lacks recent flow data.",
+        "openGaps": "The second branch and current discharge conditions are not established.",
+        "actionAndApproval": "Lee approves the note; the assigned specialist identifies missing inputs."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Complete or escalate the simulation",
+    "recoveryAcceptanceCriteria": "Director Morgan Lee approves a paper comparison and assigns a site coordinator and water specialist to prepare notes. Lee may close the invented note only when it identifies the restricted site area, distinguishes the branch with records from the branch missing recent flow information, and names the next technical reviewer and the open schedule dependency. A conflicting map or missing water record remains open for correction and escalation. No site access, sampling, treatment, discharge, construction or spending is authorized.",
+    "defenseLayerNote": "A real connection needs current site conditions, water quality and flow information, verified downstream infrastructure and the relevant approval or permit conditions. Qualified professionals and agencies must review the actual project. The historical New York fact sheet in the exercise below describes a planned remedy, not this invented branch or evidence that any present discharge is safe. Separate a plan, a completed report and an agency decision in the handoff."
+  },
+  "payAndCerts": {
+    "title": "Pay, credentials and project authority",
+    "summary": "Both wage series are broader OEWS manager categories.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "O*NET links brownfield specialists to the broader OEWS category Managers, All Other. Its May 2025 annual 10th, 25th, median, 75th and 90th percentiles are $74,300, $102,880, $141,900, $186,300 and $238,270. It links water resource specialists to the broader Natural Sciences Managers category: $79,710, $119,430, $167,220, $221,540 and $316,850. Neither series isolates the named specialty. The distributions overlap and cover managers with varied responsibilities; the medians are not a matched local comparison or an entry wage.\n\nOEWS reports straight-time gross employee wages and excludes self-employed workers, overtime, shift differentials and employer benefit costs. BLS includes certain production bonuses and commissions while excluding nonproduction bonuses. Ask a site employer about paid field safety training, travel and project responsibility. Ask a water employer whether the role is technical, supervisory or program based, how field time is compensated and who reviews monitoring or permit work. A site offer may specify an annual salary or hourly rate, with paid site hours, overtime eligibility and reimbursed travel stated separately; a water program offer may specify an annual salary or hourly rate, with field time, any on-call pay and benefits in its own terms. These are comparison examples, not typical or guaranteed arrangements. Read each offer's schedule, applicable overtime, reimbursement and any conditional bonus separately.\n\nFor a five-year estimate, sum paid months multiplied by assumed gross monthly earnings for each period and subtract net tuition, required fees and borrowing costs. This pretax earnings-minus-training-cost estimate is not take-home pay. Compare taxes, benefits, paid field training and transportation separately. A paid environmental assistant and a student completing a water science program can start earning at different times. Use actual program costs and local offers rather than a broad manager median as a trainee salary.",
+    "certs": [
+      {
+        "name": "New York Brownfield Cleanup Program",
+        "officialScope": "New York DEC explains that Brownfield Cleanup Program investigation and cleanup follow approved work plans, and completed work reports require DEC approval for a certificate of completion. It describes qualified environmental professional or New York registered professional engineer certification for specified documents. These are document-specific responsibilities; a coordinator or water specialist does not automatically hold the authority to certify them.",
+        "workplaceBoundary": "Certification concerns specified work and documents, not every coordinator.",
+        "verificationTips": "Ask DEC and the employer who prepares and certifies the document.",
+        "officialLinks": [
+          {
+            "label": "New York DEC Brownfield Cleanup Program",
+            "href": "https://dec.ny.gov/environmental-protection/site-cleanup/brownfield-and-state-superfund-programs/brownfield"
+          }
+        ]
+      },
+      {
+        "name": "Florida engineering control certification",
+        "officialScope": "Florida DEP describes a specific closure situation where engineering controls are needed: after construction, a professional engineer certification statement is submitted for DEP approval. The separate engineering control maintenance plan does not itself require that statement. This Florida example concerns a particular document and process, not every water resource job. Ask the employer and relevant agency who supervises sampling, prepares technical work and signs the required document.",
+        "workplaceBoundary": "The constructed-control statement differs from the maintenance plan.",
+        "verificationTips": "Ask the employer and state agency about the specific project document.",
+        "officialLinks": [
+          {
+            "label": "Florida DEP contaminated site documents",
+            "href": "https://floridadep.gov/waste/district-business-support/content/documents-and-reports-contaminated-sites"
+          }
+        ]
+      },
+      {
+        "name": "Water and engineering responsibilities",
+        "officialScope": "A water resource specialist may work in watershed programs, water quality monitoring or water supply planning without being the professional engineer responsible for a system design. If the actual role includes professional engineering services, check the state's licensing board and employer about education, experience, examinations and supervision. A monitoring record, a remediation recommendation and a discharge permit have distinct purposes; an interest assessment or an unsupervised paper exercise cannot replace any of them.",
+        "workplaceBoundary": "A water resource title does not automatically grant engineering sign-off.",
+        "verificationTips": "Describe the actual work to the state board and employer.",
+        "officialLinks": [
+          {
+            "label": "O*NET water resource specialists",
+            "href": "https://www.onetonline.org/link/details/11-9121.02"
+          },
+          {
+            "label": "NCEES engineering licensure",
+            "href": "https://ncees.org/licensure"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare actual responsibilities",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Evidence",
+        "question": "Who owns site restrictions and water records?"
+      },
+      {
+        "label": "Review",
+        "question": "Who validates data and signs technical documents?"
+      },
+      {
+        "label": "Training",
+        "question": "What paid field and water analysis training is available?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two paper portfolios",
+    "summary": "Use public materials and invented notes. Do not enter a site, collect samples, operate treatment, submit a permit or present an exercise as an approval.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Brownfield site coordination",
+        "badge": "Site",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's brownfield redevelopment task list. Map site history, investigation, cleanup review and reuse handoffs; cite two tasks and identify an invented reviewer."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read EPA's Brownfields FAQ on assessment, cleanup and state oversight. Draw a handoff distinguishing federal funding support from state or Tribal cleanup decisions."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read New York DEC's Brownfield Cleanup Program reporting section and Florida DEP's engineering-control certification and maintenance-plan steps. Make one question for each state about a specific document and responsible professional."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the 2024 Consumers Park Brewery fact sheet. Create an invented document-control timeline of community monitoring, final report and agency review; cite page numbers and mark current status unverified. Do not repeat the exercise's soil quantities and depths."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Water resources",
+        "badge": "Water",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's water resource specialist tasks. Map water data collection, analysis and program coordination; cite two tasks and identify an invented reviewer."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read EPA's Data Considerations section on evaluating water-quality sources. Make a checklist for collection purpose, date, method and quality controls, with two questions for the data owner. Do not collect samples or claim a site is safe."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read New York DEC's Brownfield Cleanup Program reporting section and Florida DEP's engineering-control certification and maintenance-plan steps. List two questions about technical sign-off and water-related project documents; do not determine an individual's licensure."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read EPA's Brownfields FAQ on state and Tribal cleanup oversight. Draft an invented water-data request with sampling location, date, method, quality review and intended decision; name a recipient and leave any discharge decision open."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions",
+    "summary": "Brownfield positions can be municipal, consulting or owner-side. A public agency may coordinate inventories, grants and community updates across sites. A consultant may assemble site history, sampling reports and cleanup submissions. A site manager may track property access, remediation milestones and contractor handoffs. Ask about site visits, safety training, the responsible technical professional and what happens when new findings change the schedule.\n\nWater resource work also has several settings. A watershed or water quality program may coordinate monitoring and interpret results over time. A water supply or conservation team may compare demand, sources and management options. An environmental consulting team may assemble data for an agency or site project. Ask whether the role owns a monitoring plan, manages a program, analyzes data or supports an engineer, and who validates samples and makes decisions. Monitoring results depend on location, date, method and quality controls; a number without context is not a current water-safety determination.\n\nO*NET places both specialties in Job Zone 4, a preparation category in which a four-year bachelor's degree is common but not universal and related experience matters. A prospective site coordinator can build supervised experience reading investigation reports and tracking project handoffs. A prospective water specialist can build water-science and data-review experience, including GIS maps and, when the assignment warrants it, HEC-RAS modeling under qualified review. A senior manager's responsibility for teams, budgets or program decisions is different from an assistant's contribution; ask the employer for its actual degree, experience and supervision requirements.\n\nThe 2024 Consumers Park Brewery fact sheet illustrates a specific handoff. It described planned soil excavation and post-excavation sampling as well as in-situ groundwater treatment in the site's northern half. A coordinator could track the work plan, assigned qualified teams, health and safety plan and final report schedule; a water specialist could ask for monitoring and groundwater evidence relevant to a future assessment. Neither role should assume that a historical plan proves completion or perform technical work without authorization.\n\nIf you prefer tracking a property's path from investigation to reuse, ask for a public site chronology and its open dependencies. If you prefer studying a water system across locations and seasons, ask for a public monitoring plan and an example of how data quality is reviewed. Compare field and desk time, travel, supervisory responsibility, public meetings and technical review. Moving between these roles can require learning site cleanup procedures or building stronger water science skills; job titles do not make their regulated responsibilities interchangeable.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Site records",
+        "summary": "Track site history and investigation gaps.",
+        "interviewQuestions": [
+          "Who validates the report?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Water data",
+        "summary": "Review location, date and analytical quality.",
+        "interviewQuestions": [
+          "Who validates the sampling results?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Schedule handoff",
+        "summary": "Record reviewers and site dependencies.",
+        "interviewQuestions": [
+          "Who owns the site schedule?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Watershed analysis",
+        "summary": "Document flow and receiving-system uncertainties.",
+        "interviewQuestions": [
+          "Who reviews a downstream connection?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Site coordination",
+        "summary": "Ask about travel and paid safety training.",
+        "interviewQuestions": [
+          "How much field time is expected?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Monitoring and field time",
+        "summary": "Ask about data collection and review schedules.",
+        "interviewQuestions": [
+          "Who supervises sampling?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Professional scope",
+        "summary": "Check which work requires certification.",
+        "interviewQuestions": [
+          "Who signs cleanup documents?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Water authority",
+        "summary": "Check permit and professional boundaries.",
+        "interviewQuestions": [
+          "Who decides whether discharge is authorized?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews and approves this work?"
+    ],
+    "crossTrackNote": "A historical remedy does not prove current water quality or authorize discharge.",
+    "offlinePrintHint": "Bring these questions to an employer conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read a historical site and water handoff",
+    "summary": "Choose one track and spend five minutes on this invented exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "NYSDEC 2024 Consumers Park Brewery fact sheet, pages 1–2",
+        "href": "https://extapps.dec.ny.gov/data/DecDocs/C224381/Fact%20Sheet.BCP.C224381.2024-11-04.Factsheet_RA_Start.pdf",
+        "note": "Read planned cleanup highlights on page 1 and next steps on page 2."
+      }
+    ],
+    "factSummary": "In invented training, director Morgan Lee approves the notes and assigned staff correct them. The historical plan does not establish current site or water conditions or authorize work.",
+    "taskA": {
+      "title": "Track A · Prepare a site handoff",
+      "instruction": "Identify the approximate planned quantity of contaminated soil for excavation, the southern and northern/hot-spot depths, and the next report described after cleanup. Name Lee as recipient. Give two current inputs needed to coordinate a real site schedule; explain why planned activities do not prove cleanup completion or permission to start work today."
+    },
+    "taskB": {
+      "title": "Track B · Prepare a water handoff",
+      "instruction": "Identify the area where groundwater remediation was planned and name two of the three in-situ approaches listed. Name the next report and two current water-specific inputs needed to assess a downstream connection. Distinguish Lee's approval of the note from assigned staff correcting it; explain why the historical description does not establish current water quality or discharge permission."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite NYSDEC, site C224381, November 2024 fact sheet, page numbers and two missing current inputs.",
+      "Common: Preserve current-status and authorization limits.",
+      "Track A: Report planned soil quantity and depths with units, next report and Morgan Lee as recipient.",
+      "Track A: Explain why the plan does not prove completion or permission to start today.",
+      "Track B: Report groundwater location, two approaches and next report; distinguish approval of the note from correction and state water-quality and discharge limits."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "NYSDEC's November 2024 Consumers Park Brewery fact sheet for C224381, page 1, describes planned excavation of approximately 33,000 cubic yards of contaminated soil, to 13 feet in the south and 20 feet in the north and hotspots. Page 2 says applicants will prepare a Final Engineering Report after cleanup. I would send the note to director Morgan Lee. The current approved schedule and contractor availability are missing; the historical plan does not prove completion or permission to start today.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "NYSDEC's November 2024 Consumers Park Brewery fact sheet for C224381, page 1, describes planned groundwater treatment in the northern half, including in-situ chemical reduction and enhanced bioremediation. Page 2 says applicants will prepare a Final Engineering Report after cleanup. A real downstream review needs current water-quality samples and flow or connection records. Morgan Lee approves the note; assigned staff correct it. The historical remedy description does not establish current water quality or discharge permission."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Brownfield Redevelopment Specialists",
+        "href": "/en/career/jobs/brownfield-redevelopment-specialists-and-site-managers"
+      },
+      {
+        "label": "Water Resource Specialists",
+        "href": "/en/career/jobs/water-resource-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher national median?",
+      "answer": "May 2025 medians are $141,900 for Managers, All Other and $167,220 for Natural Sciences Managers. O*NET links the specialties to these broader groups; neither figure is a specialty-only salary or a matched local offer."
+    },
+    {
+      "id": "2",
+      "question": "Do the distributions overlap?",
+      "answer": "Yes. The broad manager 90th percentile is $238,270, above the natural sciences manager 10th percentile of $79,710. Both groups include other jobs and seniority levels, so the overlap cannot predict a particular offer."
+    },
+    {
+      "id": "3",
+      "question": "Are overtime and bonuses included?",
+      "answer": "OEWS measures straight-time gross employee wages, excluding overtime, shift differentials, self-employed workers and employer benefit costs. Certain production bonuses are included; nonproduction bonuses are excluded. Ask about actual paid hours, travel and any conditional bonus in writing."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare offers and advancement?",
+      "answer": "Compare same-area positions at similar experience and responsibility, using hourly base times scheduled paid hours or written annual salary. A site offer may use an hourly rate or annual salary with separately specified site hours and travel reimbursement; a water-program offer may use either base structure with separately specified field or on-call terms. These are examples to verify, not promises. List overtime, field travel, benefits and any bonus separately. Ask whether project size, monitoring responsibility, technical review, supervision or program ownership affects grade, raises or bonus review. Ask whether trainees can investigate supervised site or water-data questions rather than only copy fields. Routine documentation matters; titles do not guarantee advancement."
+    },
+    {
+      "id": "5",
+      "question": "How do training costs affect five-year cash flow?",
+      "answer": "Sum paid months times assumed gross monthly pay, then subtract net tuition, required fees and borrowing costs. Compare taxes and benefits separately. Verify paid internships, field training and program costs before comparing start dates."
+    },
+    {
+      "id": "6",
+      "question": "Does every water resource specialist need a PE license?",
+      "answer": "No universal requirement follows from the title. New York and Florida identify qualified professionals for specified cleanup or engineering-control documents. Ask the state board, agency and employer which duties involve regulated engineering and who signs the actual work."
+    },
+    {
+      "id": "7",
+      "question": "Can AI do this work in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public document; this example does not establish that any employer uses the product. A summary may confuse a planned remedy with a completed one or invent current water quality. Verify source, sample location, date and qualified review; generated text cannot approve cleanup, certify water quality or authorize discharge."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET brownfield specialists",
+          "href": "https://www.onetonline.org/link/details/11-9199.11"
+        },
+        {
+          "label": "Broad manager wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.11"
+        },
+        {
+          "label": "O*NET water resource specialists",
+          "href": "https://www.onetonline.org/link/details/11-9121.02"
+        },
+        {
+          "label": "Broad natural sciences manager wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9121.02"
+        },
+        {
+          "label": "BLS wage technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "title": "Site records and water data",
+      "links": [
+        {
+          "label": "NYSDEC 2024 Consumers Park Brewery fact sheet",
+          "href": "https://extapps.dec.ny.gov/data/DecDocs/C224381/Fact%20Sheet.BCP.C224381.2024-11-04.Factsheet_RA_Start.pdf"
+        },
+        {
+          "label": "EPA Brownfields FAQ",
+          "href": "https://www.epa.gov/brownfields/frequently-asked-questions"
+        },
+        {
+          "label": "EPA water data considerations",
+          "href": "https://www.epa.gov/n-steps-online/data-considerations"
+        },
+        {
+          "label": "New York DEC Brownfield Cleanup Program",
+          "href": "https://dec.ny.gov/environmental-protection/site-cleanup/brownfield-and-state-superfund-programs/brownfield"
+        },
+        {
+          "label": "Florida DEP contaminated site documents",
+          "href": "https://floridadep.gov/waste/district-business-support/content/documents-and-reports-contaminated-sites"
+        },
+        {
+          "label": "NCEES engineering licensure",
+          "href": "https://ncees.org/licensure"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

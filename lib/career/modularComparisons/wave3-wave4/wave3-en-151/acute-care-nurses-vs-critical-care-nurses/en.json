@@ -1,0 +1,634 @@
+{
+  "pairId": "acute-care-nurses-vs-critical-care-nurses",
+  "locale": "en",
+  "title": "Acute Care Nurses vs. Critical Care Nurses: Which Hospital Assignment Fits You?",
+  "shortTitle": "Acute Care Nurses vs. Critical Care Nurses",
+  "description": "Compare U.S. bedside acute care and critical care RN assignments by handoffs, acuity, ICU orientation, CCRN eligibility and how to compare written offers.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A patient leaves the hospital floor for the ICU just as a report is due. One nurse summarizes what has happened across the shift. The other takes the receiving assessment, checks what is outstanding, and integrates it with the ICU assignment. Both do acute work. For a bedside RN comparison, the useful distinction is which patient assignments you carry and how closely the unit has to monitor changes. An acute care opening could put you into medical-surgical, step-down or another inpatient service. For a critical care opening, ask which patients require intensive monitoring and how the employer prepares you for that assignment. An acute care nurse practitioner title belongs to a separate advanced practice route.",
+    "roleA": {
+      "badgeTitle": "Acute Care Nurses",
+      "riasecLabel": "Holland SIR",
+      "aliases": "Acute care nurse, acute care RN",
+      "keywords": "Shift care record, pending items, transfer handoff"
+    },
+    "roleB": {
+      "badgeTitle": "Critical Care Nurses",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Critical care nurse, ICU nurse",
+      "keywords": "Receiving assessment, ICU monitoring record, escalation"
+    },
+    "interviewBoundaryTitle": "Pin down the assignment instead of the label",
+    "interviewBoundaryQuestions": [
+      "Which units would I cover, and what would make the charge nurse reassign a patient to another level of care?",
+      "When I start in the ICU, who signs off my preparation and what support is available when several needs compete?"
+    ],
+    "riasecBoundaryNote": "The badges show the three highest FermatMind Holland dimensions. Social and Investigative interests can draw someone toward both assignments. Patient care skills and unit readiness have to be demonstrated separately."
+  },
+  "topology": {
+    "title": "Who owns the next shift action?",
+    "summary": "One patient changes units while a result is pending. The sending nurse prepares a report tied to the current record. The ICU nurse checks the arrival assessment and accepts the follow-up within the assigned workflow. The handoff stays open until the receiving team acknowledges the item and a responsible person is named.",
+    "ariaLabel": "An acute care nurse transfers a named item to a critical care nurse who acknowledges responsibility.",
+    "leftZoneTitle": "Acute care sending team",
+    "leftSteps": [
+      {
+        "title": "Summarize care",
+        "detail": "Separate complete from pending."
+      },
+      {
+        "title": "Route transfer",
+        "detail": "Use the unit’s handoff process."
+      },
+      {
+        "title": "Record receipt",
+        "detail": "Keep the named acknowledgment."
+      }
+    ],
+    "centerZoneTitle": "Same transfer",
+    "upperBridge": {
+      "title": "Send to ICU",
+      "line1": "Latest assessment",
+      "line2": "Pending result and request"
+    },
+    "lowerBridge": {
+      "title": "Back to sender",
+      "line1": "Arrival confirmed",
+      "line2": "Assigned owner logged"
+    },
+    "rightZoneTitle": "Critical care receiving team",
+    "rightSteps": [
+      {
+        "title": "Reconcile record",
+        "detail": "Check the current order and status."
+      },
+      {
+        "title": "Assess on arrival",
+        "detail": "Document the receiving record."
+      },
+      {
+        "title": "Accept follow-up",
+        "detail": "Confirm responsibility in the log."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight dimensions beyond acute versus critical",
+    "summary": "Compare three real settings for bedside work: a general inpatient floor, an intermediate or step-down unit, and an ICU. Each institution defines its service and assignment rules. Ask for the distinction in workload and monitoring, especially if your employer uses flexible unit names.",
+    "roleAColumn": "Acute Care Nurses",
+    "roleBColumn": "Critical Care Nurses",
+    "expandButtonLabel": "Show 3 more rows: Authority and escalation, Entry and moving units, Staffing, services and a career path",
+    "collapseButtonLabel": "Hide 3 dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Output at shift change",
+        "roleA": "A general inpatient nurse leaves a usable picture of the patients assigned: planned care completed, time-sensitive work still due, changes observed, and tasks someone accepted. With admissions or discharges in progress, there may be several timelines to reconcile. The handoff must let the receiving nurse see what can wait and what needs a response.",
+        "roleB": "The ICU nurse hands over a receiving or ongoing assessment, equipment and monitoring context, ordered care changes, and outstanding issues. Each active concern needs a timestamp and recipient. The report is especially valuable when the patient looks similar at a glance but several supporting records changed during the shift.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Floor and step-down settings",
+        "roleA": "Medical-surgical and perioperative settings can include care transitions, changing patient needs and education at discharge. An intermediate care or step-down opening may come with a different monitoring schedule and patient mix. Ask what the unit considers a routine assignment and what prompts it to request a higher level of care.",
+        "roleB": "Critical care can overlap with step-down and emergency services during transfers. Ask the hiring unit where its ICU responsibilities begin and end, which populations it cares for, and what support exists when a patient’s needs change. A name like high acuity is a starting point for questions about the actual assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Tools and working material",
+        "roleA": "An EHR, electronic medication administration record (eMAR), bedside devices used in the assigned unit and an SBAR template may all appear in a shift. The care summary needs to match the recorded status. When an item is not complete, state its owner and current status instead of leaving a reader to infer them from the screen.",
+        "roleB": "The ICU work surface can combine an EHR, bedside monitor, alarm or device context and flowsheets that record change over time. Orientation should cover the equipment and protocols assigned to your unit. Ask which systems feed structured fields and how the nurse checks the source when a display and clinical record disagree.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Physical and emotional demands",
+        "roleA": "Walking between patients, documenting several care plans, helping with movement and taking calls can compete for the same stretch of a shift. See whether the unit has lift support, reliable break coverage and a charge nurse who can help rebalance work. The burden of fragmented attention is worth considering alongside the number of scheduled hours.",
+        "roleB": "Serious illness and family communication can make sustained vigilance emotionally demanding. Ask how relief is arranged during highly demanding assignments, how alarms and interruptions are handled, and whether the unit has a debriefing process. If you need a steady sleep schedule, get examples of rotations, holidays and last-minute openings.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "How you learn the unit",
+        "roleA": "Ask when the orientation shifts move from observation to handling an assignment with a preceptor. A new RN may need time to sequence assessments, handoffs, documentation and discharge tasks across patients. Good evidence of progress is a completed shift record that another nurse can pick up without filling in missing ownership.",
+        "roleB": "Ask which patient groups and device competencies the ICU validates before independent assignment. A unit with a progressive orientation may build responsibility step by step. Get the signoff sequence in writing, including who can extend orientation and which resources are present on the shift you would actually work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Authority and escalation",
+        "roleA": "The sending nurse documents the work and reports open concerns. The acute care team uses its own orders and transfer process, and the unit sets who can accept or route a pending result. Ask what happens when the receiving bed is assigned but the person responsible for follow-up has not yet acknowledged it.",
+        "roleB": "A receiving nurse takes the clinical assignment within local policy and verifies what actually arrived. The medical team makes treatment or level-of-care decisions within its authority. The receiving charge nurse can coordinate assignment coverage under unit rules. Verify which record shows acceptance and when the sending clinician’s responsibilities end.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Entry and moving units",
+        "roleA": "RN entry may follow an approved associate, bachelor's or diploma program. Check the facility’s degree requirements before you choose. An RN moving from ICU to another inpatient unit may need practice in timing multiple discharges, education and orders. Prior monitoring skills transfer more readily when you also learn the destination’s work pattern.",
+        "roleB": "The first license is still the RN route for the bedside role. ICU preparation comes from employer onboarding or supervised transition, and a nursing residency is worth evaluating on its actual preceptor support. An experienced floor nurse can bring strong assessment and escalation habits while developing proficiency for a new patient population and equipment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "Staffing, services and a career path",
+        "roleA": "A hospital service can grow or change with its patient mix, surgery schedule or organizational decisions. Compare a dedicated inpatient team with a float pool in terms of notice, unit privileges and how prior experience counts. A charge, preceptor or quality improvement role can also change the work you are evaluated on.",
+        "roleB": "Compare a mixed medical-surgical ICU with a specialty unit as distinct workplaces. Their patient groups, orientation needs and assignments may differ. For critical care transport or another specialty service, separately check required experience and employer credentials. Explore clinical development roles only after understanding the bedside experience they ask you to bring.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A report has no confirmed owner",
+    "summary": "In this paper simulation, an acute ward has already sent the patient to an ICU. The transfer note lists one report still pending, with both the request time and team recorded. The receiving assessment is started, and both nurses are available to reconcile the handoff.",
+    "triggerLabel": "Why the chart is still open: ",
+    "triggerBody": "One unit recorded that the report was pending. The receiving note records arrival but has no acceptance for that item.",
+    "triggerCaveat": "The example hospital assigns follow-up to the receiving RN only after acknowledgment. Before acknowledgment, the sending RN flags the gap and the receiving charge nurse assigns coverage if needed.",
+    "rows": [
+      {
+        "stage": "Flag the gap",
+        "roleLabel": "Acute care sending RN",
+        "tone": "roleA",
+        "verifiedFacts": "The source transfer note shows the pending report with its request time.",
+        "openGaps": "A blank recipient field leaves ownership unconfirmed.",
+        "actionAndApproval": "The sending RN requests explicit receipt through the approved channel and records the escalation to the receiving charge nurse if there is no acceptance."
+      },
+      {
+        "stage": "Check at arrival",
+        "roleLabel": "ICU receiving RN",
+        "tone": "roleB",
+        "verifiedFacts": "The patient arrived and the ICU assessment is documented.",
+        "openGaps": "The report status has to be verified against the current source record.",
+        "actionAndApproval": "The receiving RN checks current status, then acknowledges the identified item and records their acceptance within the delegation in this example."
+      },
+      {
+        "stage": "Reconcile responsibilities",
+        "roleLabel": "Receiving charge nurse",
+        "tone": "roleB",
+        "verifiedFacts": "The time, current status and nurse assigned can be recorded together.",
+        "openGaps": "Coverage may still be needed if the assigned receiver is unavailable.",
+        "actionAndApproval": "The example charge nurse names a covering RN if needed. The assigned receiver records the next action and both sides can see that the handoff has been acknowledged."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes a pending-item handoff",
+    "recoveryAcceptanceCriteria": "Close the paperwork only after the receiving record matches the item in the sender’s note, shows who accepted it and when, and leaves its current status visible for the next shift. Acknowledgment transfers ownership of a named item. It does not convert a pending result into a completed one.",
+    "defenseLayerNote": "If the only proof of transfer is that the patient arrived, the next nurse may still have no way to tell who is responsible for the result."
+  },
+  "payAndCerts": {
+    "title": "Compare two RN offers, not two invented national rates",
+    "summary": "Look for written hour guarantees, unit premiums and training terms. Critical care specialization can change your employer’s compensation rules even though national OEWS reports one RN occupation.",
+    "salaryHeading": "One national RN distribution, two job assignments",
+    "salaryBody": "May 2025 national BLS OEWS has one Registered Nurses wage distribution for these bedside specialties. For 29-1141, with 3,379,720 estimated covered positions, the annual USD thresholds at the 10th, 25th, 50th, 75th and 90th percentiles were $68,940 / $80,330 / $97,550 / $112,350 / $137,470. The span between the lower and upper percentiles makes local schedule and classification questions worth asking. There are no separate public OEWS rates here for the acute care and critical care O*NET profiles, so this row gives neither a dollar premium nor a zero gap. It represents straight-time gross wages for covered wage and salary positions. Overtime premiums, self-employed work and employer benefit contributions are outside the measure.\n\nStart with base hourly rates, guaranteed hours and the unit’s written differential rules. Nights, weekends, holidays, call or designated critical care work can be separately priced if the employer provides them. Write down any lower orientation rate, and ask when it ends. Compare approved ADN, diploma and BSN options using net tuition after grants, transport and the clinical placement calendar. An ADN can move licensed earnings forward if the program and hiring market line up, while a BSN may help meet degree filters. Calculate whether paid clinical work or an employer-supported bridge offsets costs. Registered apprenticeship requires a qualifying sponsor and paid job; do not assume an opening or that its hours replace board-approved education.\n\nAt year five from enrollment, earning capacity can differ because of program length, time between graduation and licensure, or a move to ICU with a new orientation. Subtract loan payments and any repayment obligation for leaving a sponsored program. For same-city and same-level offers, put annual guaranteed cash at comparable hours on one line. Add expected premiums using the actual roster on separate lines and value health coverage, retirement and leave separately. For covered nonexempt workers, federal overtime generally applies after 40 hours in a workweek. Compare call and extra shifts without assuming a fixed number, and leave commute, parking and unscheduled time visible.",
+    "certs": [
+      {
+        "name": "Registered Nurse and NCLEX-RN",
+        "officialScope": "Initial U.S. RN practice depends on nursing regulator eligibility, qualifying education and passing the licensure examination on the standard route. California’s Board of Registered Nursing publishes its examination route. Texas’s Board of Nursing explains the RN’s legal scope and responsibility within it.",
+        "workplaceBoundary": "Licensure lets you practice within the authorized nursing scope. The facility still assigns the unit and validates competence for its patient group and equipment.",
+        "verificationTips": "Verify the governing regulator for the state where you would practice and ask your potential unit what preceptor signoff applies.",
+        "officialLinks": [
+          {
+            "label": "NCSBN NCLEX",
+            "href": "https://www.nclex.com/",
+            "note": "RN licensure exam"
+          },
+          {
+            "label": "California BRN exam route",
+            "href": "https://www.rn.ca.gov/applicants/lic-exam.shtml",
+            "note": "Licensure by Examination"
+          },
+          {
+            "label": "Texas Board of Nursing RN scope of practice",
+            "href": "https://www.bon.texas.gov/pdfs/practice_dept_pdfs/position_statements_pdfs/BON%20Position%20Statements%202025.pdf#page=75",
+            "note": "Position Statement 15.28"
+          }
+        ]
+      },
+      {
+        "name": "AACN CCRN",
+        "officialScope": "AACN offers specialty certification based on its licensure and practice-hour criteria for the selected pathway and population. The adult direct care pathway requires an unencumbered U.S. RN or APRN license plus eligible hours. AACN lists two options: 1,750 hours in the previous two years including 875 in the latest year, or 2,000 in the previous five years including 144 in the latest year. See its population and verification rules.",
+        "workplaceBoundary": "A unit title alone does not determine eligibility. Some orientation hours can count when the nurse is functioning as primary nurse of record under AACN’s criteria. A certification and a unit assignment approval serve different purposes.",
+        "verificationTips": "Use AACN’s eligibility FAQ and current application notices. Ask whether the employer tracks qualifying hours and supports the exam.",
+        "officialLinks": [
+          {
+            "label": "AACN adult CCRN direct care eligibility",
+            "href": "https://www.aacn.org/certification/get-certified/ccrn-adult",
+            "note": "Eligibility Requirements"
+          },
+          {
+            "label": "AACN CCRN eligibility FAQ",
+            "href": "https://www.aacn.org/certification/get-certified/ccrn-frequently-asked-questions",
+            "note": "Eligibility and orientation hours"
+          },
+          {
+            "label": "AACN Certification Exam Administration FAQ",
+            "href": "https://www.aacn.org/newsroom/certification-exam-administration-faq-2026",
+            "note": "November 19, 2026 suspension update"
+          }
+        ]
+      },
+      {
+        "name": "Advanced practice role boundary",
+        "officialScope": "Nurse practitioners have graduate preparation and state advanced practice requirements. Advanced practice frameworks are separate from the baseline bedside RN comparison.",
+        "workplaceBoundary": "A credential for a specialist RN assignment cannot by itself authorize advanced practice work. Read the clinician role and population in the posting.",
+        "verificationTips": "Look for whether the hiring unit requires RN, APRN or both, then verify the regulator’s route for that opening.",
+        "officialLinks": [
+          {
+            "label": "BLS Advanced Practice Registered Nurses",
+            "href": "https://www.bls.gov/ooh/healthcare/nurse-anesthetists-nurse-midwives-and-nurse-practitioners.htm",
+            "note": "How to Become One"
+          },
+          {
+            "label": "California BRN exam route",
+            "href": "https://www.rn.ca.gov/applicants/lic-exam.shtml",
+            "note": "Licensure by Examination"
+          },
+          {
+            "label": "Texas Board of Nursing RN scope of practice",
+            "href": "https://www.bon.texas.gov/pdfs/practice_dept_pdfs/position_statements_pdfs/BON%20Position%20Statements%202025.pdf#page=75",
+            "note": "Position Statement 15.28"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four items to take into a hiring conversation",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Base and premiums",
+        "question": "Can you show me how base pay, night and weekend premiums and orientation are calculated for the first three roster cycles?"
+      },
+      {
+        "label": "Assignment level",
+        "question": "Does your written ladder count certified practice, charge assignments or precepting toward a pay grade, and who approves it?"
+      },
+      {
+        "label": "Training",
+        "question": "How many paid precepted shifts are available, and which tasks would I own with review toward the end?"
+      },
+      {
+        "label": "Comparable hours",
+        "question": "What is guaranteed when a shift is canceled, what are the call expectations and which benefits start during orientation?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the skill gap from the schedule gap",
+    "summary": "A nurse can like complex monitoring and still dislike rotating weekends. Compare the activity you want to master with the work pattern you need to keep for the next year.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Transfer reconciliation",
+        "summary": "Walk a sample note from a unit transfer to the receiving shift. Mark which entries were observed, which actions are due, and whose acknowledgment is still missing.",
+        "interviewQuestions": [
+          "Which unresolved transfer items come back to the sending nurse or charge nurse?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Attention across assignments",
+        "summary": "Map two simultaneous admission requests and two already scheduled tasks without making clinical decisions. See whether you can keep the acknowledgment chain visible.",
+        "interviewQuestions": [
+          "Who helps reprioritize when an admission interrupts planned work?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Monitoring evidence",
+        "summary": "Compare readings in a training chart taken before and after a handoff. Practice identifying the timestamp or source that still needs verification.",
+        "interviewQuestions": [
+          "Which parts of the ICU orientation validate how I reconcile device records with clinical observations?"
+        ]
+      },
+      {
+        "id": "skill-4",
+        "label": "Communication under load",
+        "summary": "Rehearse a short SBAR with a peer. Have the peer repeat the pending item, owner and next step.",
+        "interviewQuestions": [
+          "How are urgent messages acknowledged when the bedside nurse cannot leave an assignment?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Float and unit boundaries",
+        "summary": "Decide which patient settings you can reasonably learn and whether a multi-unit float arrangement belongs in your plan.",
+        "interviewQuestions": [
+          "Which units could I float to without being signed off for an independent assignment, and what would my duties be there?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Night and weekend rhythm",
+        "summary": "Compare scheduled starts, rotation period, commute, leave rules and the recovery time available. Ask for a roster example instead of a general estimate.",
+        "interviewQuestions": [
+          "After a run of night shifts, how long is the scheduled break before I return?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Backup on a hard shift",
+        "summary": "Identify who can help during a difficult family discussion, an influx of admissions or a late transfer with unresolved items.",
+        "interviewQuestions": [
+          "Is the preceptor or charge nurse available on the same shifts I would work?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would my first independent assignment look like?",
+      "Can you describe a recent transfer without identifying the patient?"
+    ],
+    "crossTrackNote": "Pick one skill to rehearse under supervision. Treat any nonnegotiable roster or support condition as a separate filter.",
+    "offlinePrintHint": "Write your two decisions on separate lines and use them to compare orientation offers."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute practice: hand off a pending report",
+    "summary": "Choose the sending or receiving RN. Use the paper records below and the AHA handoff framework. Record what is known, what needs a response and who has accepted responsibility. Spend the five minutes on documentation and responsibilities. No care order or real chart is part of the task.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Case facts: ",
+    "factSummarySegments": [
+      {
+        "text": "Paper simulation. Transfer record U8, revised at 14:06, shows report F12 requested at 13:40 and still pending. The ICU receiving note at 14:12 records patient arrival. At 14:15 the same result queue still shows F12 pending and leaves ownership blank. Example unit policy gives the ICU RN ownership once they explicitly acknowledge the item. Before acceptance, the sending RN flags the open handoff and the ICU charge nurse assigns a covering nurse if acknowledgment is unavailable."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "AHA TeamSTEPPS Handoff toolkit",
+        "href": "https://www.aha.org/center/project-firstline/teamstepps-video-toolkit/handoff",
+        "note": "Handoff definition, ownership and acknowledgment sections"
+      },
+      {
+        "label": "O*NET Acute Care Nurses",
+        "href": "https://www.onetonline.org/link/summary/29-1141.01#Tasks",
+        "note": "Occupational tasks, reported titles and work context"
+      },
+      {
+        "label": "O*NET Critical Care Nurses",
+        "href": "https://www.onetonline.org/link/summary/29-1141.03#Tasks",
+        "note": "Occupational tasks, reported titles and work context"
+      }
+    ],
+    "taskA": {
+      "title": "Track A — Route the open item",
+      "instruction": "Write a short transfer follow-up with the request time, current status, recipient and the action you take if there is no acknowledgment."
+    },
+    "taskB": {
+      "title": "Track B — Reconcile the receiving record",
+      "instruction": "Record the arrival and status check, document explicit acceptance of F12, and explain how backup coverage would be assigned if the scheduled receiver is unavailable before acceptance."
+    },
+    "rubricTitle": "Review your handoff",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track. Meet the two common checks and the two checks for your chosen track.",
+    "rubricItems": [
+      "Common: Identify F12, 13:40 and its pending status at 14:15.",
+      "Common: Distinguish patient arrival from result ownership.",
+      "Track A: Request explicit acknowledgment from the ICU RN.",
+      "Track A: Route unacknowledged ownership to the ICU charge nurse.",
+      "Track B: Accept within the example’s workflow and record the result’s status separately.",
+      "Track B: Name the charge nurse’s assignment role if coverage is needed."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "U8 identifies F12, requested at 13:40. I checked that it still showed pending at 14:15. Arrival was recorded at 14:12 but the ownership field is blank. I would use the approved handoff channel to ask the receiving ICU RN to acknowledge F12 explicitly and record the acknowledgment time. If no explicit acknowledgment comes back, including a refusal or no response, I would flag the still-open handoff to the ICU charge nurse for a covering assignment.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The patient arrived at 14:12. F12, requested at 13:40, remained pending at the 14:15 check, and the arrival record alone did not assign it. As the assigned ICU RN I would explicitly acknowledge F12 and record both my ownership and the time in the receiving record. I would leave the result marked pending. If the scheduled receiver is unavailable before acceptance, I would route the open assignment to the ICU charge nurse. Record the covering RN and acknowledgment time only when that nurse explicitly accepts. F12 stays pending until a result is recorded."
+  },
+  "tools": {
+    "title": "Open the tool that answers your next question",
+    "summary": "Use the career profiles for detailed role scope and entry requirements. Choose a separate tool when your question is about interests, working conditions, another pair or a plan for an interview.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "60 questions",
+        "meta": "Interests",
+        "tone": "neutral",
+        "title": "Explore work interests",
+        "description": "Look at what draws you to hands-on care, investigation and service.",
+        "purposeHint": "Use if you are still choosing among fields.",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "ctaLabel": "Take the Holland test"
+      },
+      {
+        "id": "career",
+        "badge": "94 questions",
+        "meta": "Work style",
+        "tone": "accent",
+        "title": "Compare working conditions",
+        "description": "Compare your preferences around sustained vigilance, interruption and work pace.",
+        "purposeHint": "Use if you already want to explore patient care.",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "ctaLabel": "Open the career test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two roles",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Try a comparison with emergency nursing or another hospital service.",
+        "purposeHint": "Use if you want to isolate which unit interests you.",
+        "href": "/en/career/compare",
+        "ctaLabel": "Open the comparison tool"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Action notes",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Save your interview questions",
+        "description": "Write down one orientation condition and the roster detail you need to verify.",
+        "purposeHint": "Use when you can talk to a hospital or training program.",
+        "href": "/en/career/interest-worksheet",
+        "ctaLabel": "Open the worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Acute Care Nurses",
+        "href": "/en/career/jobs/acute-care-nurses"
+      },
+      {
+        "label": "Critical Care Nurses",
+        "href": "/en/career/jobs/critical-care-nurses"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "Is critical care nursing a form of acute care nursing?",
+      "answer": "Critical care nursing can sit within hospital acute care, and the O*NET-SOC profiles identify different emphases. Critical care focuses on seriously ill patients needing intensive care and monitoring. Acute care can also describe a ward assignment with admission, treatment, postoperative care and discharge needs. A step-down unit may have a monitoring model between particular ward and ICU services. For a job decision, check the exact unit, patient population, authority and response expected when a patient’s condition changes."
+    },
+    {
+      "id": "faq-2",
+      "question": "Can I go to the ICU as a new RN?",
+      "answer": "A new RN can explore an ICU opening when an employer offers a supported new-graduate pathway and you meet its conditions. Review how the program shifts you from observing to taking responsibility with a preceptor. Verify which patient assignments are introduced first, when signoffs occur, how extra practice is handled and who helps during your first independent shifts. An acute care unit can build transferable skills, but your next employer decides which parts of orientation you still need."
+    },
+    {
+      "id": "faq-3",
+      "question": "Do I need CCRN to get hired or start an ICU shift?",
+      "answer": "Separate three questions: RN practice authority, the employer’s hiring and assignment requirements, and AACN’s specialty certification eligibility. CCRN criteria are published by AACN, including practice requirements that are tied to the population and pathway. A hospital may set its own expectations for employees. The certification alone does not assign you a patient, and an ICU employee’s calendar hours are not automatically all eligible practice hours. In its November 19, 2026 update, AACN says administration is paused, including CCRN Adult. Verify the current exam notice before planning an application timeline."
+    },
+    {
+      "id": "faq-4",
+      "question": "How do I compare ICU and acute care pay offers?",
+      "answer": "Compare base wages, guaranteed shifts, differentials, overtime, call and any repayment terms first. Ask whether critical care competency, credentialing, charge responsibility or precepting changes the pay step. Reject an orientation where you would spend months getting paperwork done without supervised assignments or documented feedback. For matched positions in one metro, calculate cash under the same scheduled hours and use the written differential rules for the actual roster. Compare pension, leave, insurance, commuting and any unpaid time separately. A national RN percentile supplies context while your schedule supplies the offer arithmetic."
+    },
+    {
+      "id": "faq-5",
+      "question": "Can I move from ICU to a floor or step-down role easily?",
+      "answer": "Your RN education and experience give you a foundation. The destination unit can still require its own preparation. A floor opening may ask you to coordinate timing and discharge education across a broader assignment. A step-down unit may have its own equipment and escalation criteria. Ask a preceptor to outline the biggest differences in documentation and shift organization. If a change appeals mainly because of hours, verify the real roster and float responsibilities before deciding what would make the move workable."
+    },
+    {
+      "id": "faq-6",
+      "question": "What can automation and AI change on a nursing unit in 2026?",
+      "answer": "Electronic records can surface entries or provide structured fields. Products such as Epic’s clinical AI can help draft documentation in supported workflows. A generated summary of a transfer can omit a pending task or include old information from the chart. The sending nurse checks what was actually observed and transmitted. The receiving nurse reconciles current status and assignment. Human clinicians decide what needs escalation or intervention after checking the patient, current orders and unit policy. Keep clinical information in employer-approved systems. Feature availability varies across facilities."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "source-1",
+      "title": "Roles and settings",
+      "links": [
+        {
+          "label": "O*NET Acute Care Nurses",
+          "href": "https://www.onetonline.org/link/summary/29-1141.01#Tasks",
+          "note": "Occupational tasks, reported titles and work context"
+        },
+        {
+          "label": "O*NET Critical Care Nurses",
+          "href": "https://www.onetonline.org/link/summary/29-1141.03#Tasks",
+          "note": "Occupational tasks, reported titles and work context"
+        },
+        {
+          "label": "BLS Registered Nurses",
+          "href": "https://www.bls.gov/ooh/healthcare/registered-nurses.htm",
+          "note": "What They Do / Work Environment / How to Become One"
+        },
+        {
+          "label": "BLS Advanced Practice Registered Nurses",
+          "href": "https://www.bls.gov/ooh/healthcare/nurse-anesthetists-nurse-midwives-and-nurse-practitioners.htm",
+          "note": "How to Become One"
+        }
+      ]
+    },
+    {
+      "id": "source-2",
+      "title": "National RN wage context",
+      "links": [
+        {
+          "label": "May 2025 national wages for Acute Care Nurses",
+          "href": "https://www.onetonline.org/link/localwages/29-1141.01",
+          "note": "United States row; annual 10th / 25th / median / 75th / 90th percentile"
+        },
+        {
+          "label": "May 2025 national wages for Critical Care Nurses",
+          "href": "https://www.onetonline.org/link/localwages/29-1141.03",
+          "note": "United States row; annual 10th / 25th / median / 75th / 90th percentile"
+        },
+        {
+          "label": "BLS May 2025 national OEWS employment",
+          "href": "https://www.bls.gov/news.release/ocwage.htm",
+          "note": "Table 1, detailed six-digit SOC rows"
+        },
+        {
+          "label": "May 2025 OEWS Survey Methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Concepts, pages 2–4"
+        },
+        {
+          "label": "BLS percentile wages",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentile definitions"
+        }
+      ]
+    },
+    {
+      "id": "source-3",
+      "title": "Licensure and critical care preparation",
+      "links": [
+        {
+          "label": "California BRN exam route",
+          "href": "https://www.rn.ca.gov/applicants/lic-exam.shtml",
+          "note": "Licensure by Examination"
+        },
+        {
+          "label": "Texas Board of Nursing RN scope of practice",
+          "href": "https://www.bon.texas.gov/pdfs/practice_dept_pdfs/position_statements_pdfs/BON%20Position%20Statements%202025.pdf#page=75",
+          "note": "Position Statement 15.28"
+        },
+        {
+          "label": "NCSBN NCLEX",
+          "href": "https://www.nclex.com/",
+          "note": "RN licensure exam"
+        },
+        {
+          "label": "AACN adult CCRN direct care eligibility",
+          "href": "https://www.aacn.org/certification/get-certified/ccrn-adult",
+          "note": "Eligibility Requirements"
+        },
+        {
+          "label": "AACN CCRN eligibility FAQ",
+          "href": "https://www.aacn.org/certification/get-certified/ccrn-frequently-asked-questions",
+          "note": "Eligibility and orientation hours"
+        },
+        {
+          "label": "AACN Certification Exam Administration FAQ",
+          "href": "https://www.aacn.org/newsroom/certification-exam-administration-faq-2026",
+          "note": "November 19, 2026 suspension update"
+        }
+      ]
+    },
+    {
+      "id": "source-4",
+      "title": "Handoff, technology and compensation",
+      "links": [
+        {
+          "label": "AHA TeamSTEPPS Handoff toolkit",
+          "href": "https://www.aha.org/center/project-firstline/teamstepps-video-toolkit/handoff",
+          "note": "Handoff definition, ownership and acknowledgment sections"
+        },
+        {
+          "label": "IHI SBAR tool",
+          "href": "https://www.ihi.org/library/tools/sbar-tool-situation-background-assessment-recommendation",
+          "note": "Situation, background, assessment and recommendation; includes worksheet"
+        },
+        {
+          "label": "Epic AI solutions",
+          "href": "https://www.epic.com/software/ai/",
+          "note": "Ambient documentation / AI workflow"
+        },
+        {
+          "label": "HHS HIPAA security",
+          "href": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+          "note": "Protecting electronic protected health information"
+        },
+        {
+          "label": "DOL overtime",
+          "href": "https://www.dol.gov/agencies/whd/overtime",
+          "note": "Covered nonexempt employees"
+        },
+        {
+          "label": "Federal Student Aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Compare aid offers and net price"
+        },
+        {
+          "label": "U.S. DOL Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/",
+          "note": "Paid jobs and indicated sponsor opportunities"
+        }
+      ]
+    }
+  ]
+}

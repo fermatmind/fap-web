@@ -1,0 +1,667 @@
+{
+  "pairId": "licensed-practical-and-licensed-vocational-nurses-vs-surgical-technologists",
+  "locale": "en",
+  "title": "LPN or LVN vs. Surgical Technologist: Care or Operating Room?",
+  "shortTitle": "LPN or LVN vs. Surgical Technologist",
+  "description": "Compare nursing and surgical technology work, U.S. pay, state requirements, and training costs with a safe five-minute paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A patient needs nursing attention on a care unit while an operating room team prepares for a procedure. The LPN or LVN works on assigned nursing care and communicates observations; the surgical technologist prepares instruments and supports the sterile field and the team count. Choose the first if continuing patient contact, careful observation and reporting appeal to you. Choose the second if you prefer equipment, preparation and a tightly coordinated operating-room team. Neither job title by itself grants the other role’s authority.",
+    "roleA": {
+      "badgeTitle": "LPN or LVN",
+      "riasecLabel": "Holland SCR",
+      "aliases": "Licensed practical nurse; licensed vocational nurse",
+      "keywords": "Patient observation, assigned care, documentation, nurse supervision"
+    },
+    "roleB": {
+      "badgeTitle": "Surgical technologist",
+      "riasecLabel": "Holland RCS",
+      "aliases": "Surgical technologist; surgical technician",
+      "keywords": "Sterile field, surgical instruments, counts, operating-room team"
+    },
+    "interviewBoundaryTitle": "What will I actually do?",
+    "interviewBoundaryQuestions": [
+      "Which nursing observations and assigned care will I record, and who receives a change in condition?",
+      "Who verifies instrument readiness and resolves a count concern, and what part would I perform?"
+    ],
+    "riasecBoundaryNote": "These labels follow the top dimensions in FermatMind’s interest vectors. For nursing, Social is 5.50 and Realistic and Conventional tie at 4.58; the stored code is SCR. Surgical technology is RCS. Interests are a way to explore activities, not evidence of competence, licensure or suitability."
+  },
+  "topology": {
+    "title": "One procedure, two separate work streams",
+    "summary": "A scheduled procedure touches the nursing care pathway and the operating-room preparation pathway. The roles need not work together directly. Each workplace assigns its own lead, escalation method and authority; this diagram is a comparison, not a universal staffing plan.",
+    "ariaLabel": "Two work streams around a scheduled procedure",
+    "leftZoneTitle": "Nursing care",
+    "leftSteps": [
+      {
+        "title": "Receive assignment",
+        "detail": "Clarify assigned care, scope and the responsible nursing lead."
+      },
+      {
+        "title": "Observe and report",
+        "detail": "Record permitted observations and report changes through the assigned process."
+      },
+      {
+        "title": "Document and follow up",
+        "detail": "Record the message and any response within workplace policy."
+      }
+    ],
+    "centerZoneTitle": "Scheduled procedure",
+    "upperBridge": {
+      "title": "Nursing team",
+      "line1": "Assigned care",
+      "line2": "Nursing lead"
+    },
+    "lowerBridge": {
+      "title": "Operating-room team",
+      "line1": "Equipment readiness",
+      "line2": "Designated OR lead"
+    },
+    "rightZoneTitle": "Surgical technology",
+    "rightSteps": [
+      {
+        "title": "Prepare supplies",
+        "detail": "Check assigned instruments and supplies with the team."
+      },
+      {
+        "title": "Support the field",
+        "detail": "Maintain the sterile field and pass supplies as directed."
+      },
+      {
+        "title": "Participate in counts",
+        "detail": "Raise a discrepancy through the established team process."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What the jobs ask of you",
+    "summary": "The same hospital may employ both roles, but the deliverables, patient contact and authorization are different. Compare a nursing home or clinic, hospital unit and operating room against the exact opening.",
+    "roleAColumn": "LPN or LVN",
+    "roleBColumn": "Surgical technologist",
+    "expandButtonLabel": "Show 3 more dimensions: tools, entry and authorization",
+    "collapseButtonLabel": "Hide extra dimensions",
+    "rows": [
+      {
+        "id": "care",
+        "dimension": "Nursing facility and ongoing care",
+        "roleA": "In a nursing home or other long-term care setting, an LPN/LVN may perform assigned basic care, observe changes and record or report them to the responsible nurse. The meaningful output is a timely, accurate account of what was observed and what was communicated. Residents and families can have recurring questions, so the job calls for patience as well as accurate documentation.",
+        "roleB": "A surgical technologist’s defining work is preparation and support around procedures rather than the continuing nursing assignment described on the left. The title alone does not mean a person has a nursing license or the authority to take a nursing assignment. If a facility combines responsibilities, obtain the actual job description and verify each credential and authorization.",
+        "defaultVisible": true
+      },
+      {
+        "id": "hospital",
+        "dimension": "Hospital and operating room",
+        "roleA": "On a hospital unit, the assignment depends on state law, training, supervision and the employer’s plan. An LPN/LVN may care for assigned patients and report changes; a registered nurse or other authorized professional handles responsibilities outside the LPN/LVN scope. A job description should identify both the work and the supervisory route.",
+        "roleB": "In an operating room, a surgical technologist prepares instruments and supplies, maintains the sterile field, passes instruments as directed and participates in team counts. The work product is readiness, equipment handling and information the team can use. It is team-based work, with the surgeon and facility establishing the actual division of responsibilities.",
+        "defaultVisible": true
+      },
+      {
+        "id": "outpatient",
+        "dimension": "Clinics and outpatient procedures",
+        "roleA": "A clinic role can combine assigned basic nursing care, patient communication and records. An opening’s patient population, procedures and scope determine which activities are actually assigned. Ask how the clinic handles changes in condition and who covers the nursing lead’s responsibilities when the schedule is busy.",
+        "roleB": "An outpatient surgery setting is another possible employer. Learn the mix of procedures, turnover expectations, equipment and sterilization support, and whether call is part of the job. A facility may separate supply processing from the technologist’s duties. The exact boundary should be in the written role and orientation plan.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Environment and tradeoffs",
+        "roleA": "Nursing involves contact with people who may be distressed or need help with basic activities. Physical demands can include standing, walking and assisting patients. Jobs in facilities operating around the clock may include nights, weekends or holidays. Ask for the actual rotation, staffing support and how breaks are covered.",
+        "roleB": "Operating-room work can mean long periods on your feet, close attention to sterile boundaries and coordinated work under time pressure. Emergency cases and call schedules can disrupt a planned day. Ask how the team schedules call, whether staff rotate services and how training is arranged for unfamiliar equipment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "team",
+        "dimension": "Team and responsibility",
+        "roleA": "The nursing record and escalation route matter because a change in condition needs to reach the person responsible for evaluating it. The practical or vocational nurse works within the state’s scope and the employer’s assignment. The record is not a substitute for direct communication when a concern needs attention.",
+        "roleB": "A technologist contributes to a team’s safe preparation and count process; completing a personal task is not the same as independently resolving a discrepancy. Clarify who receives a concern, how it is documented and who decides what happens next. Do not assume a direct handoff to an LPN/LVN.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records",
+        "roleA": "The nursing role can involve a patient chart, basic measuring equipment and a structured communication format such as SBAR. Software can organize notes, but the user must verify information and report through the assigned channel. The scope of any procedure depends on the person’s state, training and workplace assignment.",
+        "roleB": "The OR role uses instrument sets, sterile supplies and checklists. WHO’s sign-out includes confirmation that counts are complete, not a count of quantities. Actual count records and local policy provide additional details. A checklist does not itself grant a technologist independent authority to close a discrepancy.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and switching",
+        "roleA": "A state-approved practical or vocational nursing program and licensure are the usual entry route; BLS says programs typically take about a year. California lists several methods of qualification, so check the board’s route and program approval before paying. Passing the NCLEX-PN is part of the licensing process, not the same as holding a license.",
+        "roleB": "Postsecondary surgical technology education can lead to a certificate or associate degree. Program length and prerequisites differ. Certification, facility conditions and state law must be checked separately. Experience in one role can inform the other, but it does not automatically replace the other role’s education, supervised training or credential.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Authorization and review",
+        "roleA": "LPN/LVN licensure is a state nursing-board decision. State scope, supervision requirements and facility assignment determine what a licensed person may do. A certification held by a surgical technologist is a different credential, so compare both the authority that issues it and the actual function it permits.",
+        "roleB": "In Texas, specified health facilities must verify one of the pathways in state law, including accredited education plus recognized certification, subject to listed alternatives and exceptions. The chapter excludes licensed RNs and LVNs. California nursing licensure is verifiable through its nursing board; surgical technology requirements require separate state and employer verification.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When a schedule changes and a count is unresolved",
+    "summary": "This simulated example uses a scheduled procedure, not a real patient. The nursing unit and operating room receive separate information. No direct exchange between the two job holders is assumed.",
+    "triggerLabel": "Two separate updates: ",
+    "triggerBody": "The unit schedule lists a changed receiving location that the nursing lead has not confirmed. The OR team has not yet confirmed that an instrument, sponge and needle count is complete. These are distinct issues with different owners.",
+    "triggerCaveat": "A scheduling update does not establish clinical readiness. A count concern is handled by the surgical team and its own policy; neither example worker personally releases the case.",
+    "rows": [
+      {
+        "stage": "Report the location",
+        "roleLabel": "Assigned LPN/LVN and nursing lead",
+        "tone": "roleA",
+        "verifiedFacts": "The unit has an original and a changed location on its schedule.",
+        "openGaps": "The nursing lead has not confirmed which location is current.",
+        "actionAndApproval": "The nurse reports the discrepancy to the designated lead, who determines how the update is checked and communicated."
+      },
+      {
+        "stage": "Report count status",
+        "roleLabel": "Surgical technologist and OR team",
+        "tone": "roleB",
+        "verifiedFacts": "The team has not confirmed completion of the count.",
+        "openGaps": "The reason and final disposition are not given in this example.",
+        "actionAndApproval": "The technologist raises the unresolved status with the designated OR lead. The surgical team follows its procedure; do not infer a personal release authority."
+      },
+      {
+        "stage": "Close the records",
+        "roleLabel": "Each designated lead",
+        "tone": "neutral",
+        "verifiedFacts": "Both concerns have an owner and a record of the original status.",
+        "openGaps": "The approved location and documented team disposition are still pending.",
+        "actionAndApproval": "Each lead checks and communicates the resolution through that team’s process. Document acknowledgment separately; one resolution does not prove the other."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What counts as a completed paper trail?",
+    "recoveryAcceptanceCriteria": "For the schedule, record the confirmed location and who acknowledged it. For the count concern, record the designated team’s documented disposition without inventing a count result. The facility’s authorized staff determine operational and clinical next steps.",
+    "defenseLayerNote": "The WHO checklist asks a nurse to verbally confirm completion of instrument, sponge and needle counts. It does not provide a numerical count table or establish that this simulated status has been resolved."
+  },
+  "payAndCerts": {
+    "title": "Pay, program cost and credentials",
+    "summary": "National distributions describe employees, not starting offers. Match job level, market and paid hours before using them as a comparison.",
+    "salaryHeading": "National wage distributions and real offers",
+    "salaryBody": "The national median is close: $64,400 for LPN/LVNs and $64,650 for surgical technologists. Yet the surgical technology 90th percentile of $96,940 exceeds the nursing 75th percentile of $76,030; distributions overlap rather than identifying an individual’s likely pay. The May 2025 BLS OEWS annual 10th / 25th / 50th / 75th / 90th percentiles are $49,740 / $59,000 / $64,400 / $76,030 / $83,440 for SOC 29-2061 and $45,940 / $54,690 / $64,650 / $79,750 / $96,940 for SOC 29-2055. These are same-period national estimates for covered employees, straight-time gross pay excluding overtime premiums and employer-paid benefits. At the state level, the same 2025 median was $79,750 for California LPN/LVNs and $81,310 for California technologists; in Texas it was $62,240 and $65,220, respectively. State figures are not city-specific offers. The $250 difference between medians is a difference between distribution points, not the earnings change a person would receive by switching.\n\nBoth offers may use an hourly base and can include shift, weekend, call or overtime terms when offered. A health plan, retirement contribution, paid leave and credential reimbursement are separate from guaranteed cash. State and employer rules govern actual terms, eligibility and hours; a quoted hourly rate is not a promise of a full-time schedule. Some employers may recognize a credential, additional duties or specialty experience in their pay grade, but this source does not establish that any one credential causes a higher wage.\n\nFor two openings in the same area and at comparable experience, multiply base hourly rate by realistic paid hours and weeks, and show guaranteed cash separately from possible differential and overtime. Compare premiums paid by the employee for health coverage, retirement contributions, training, transportation, on-call obligations and unpaid coursework. Ask how advancement is documented and whether the first months include supervised core nursing work or OR preparation and team counts, rather than support tasks alone.",
+    "certs": [
+      {
+        "name": "State LPN/LVN license and NCLEX-PN",
+        "officialScope": "State nursing boards determine licensure. An approved educational program and examination are a common route; California lists several qualifying methods, each with its own requirements.",
+        "workplaceBoundary": "An examination pass does not itself authorize practice. The state license, actual scope, supervision and employer assignment are separate checks.",
+        "verificationTips": "Check the approved program and current license directly with the state board before paying tuition or accepting an assignment.",
+        "officialLinks": [
+          {
+            "label": "California BVNPT licensure",
+            "href": "https://bvnpt.ca.gov/applicants/summary_vn.html",
+            "note": "Requirements and multiple methods"
+          },
+          {
+            "label": "California BVNPT education and approved programs",
+            "href": "https://www.bvnpt.ca.gov/education/",
+            "note": ""
+          },
+          {
+            "label": "Texas Nursing Practice Act",
+            "href": "https://www.bon.texas.gov/npa1.asp.html",
+            "note": "Approved education and state examination provisions"
+          }
+        ]
+      },
+      {
+        "name": "Surgical technology education and certification",
+        "officialScope": "The BLS describes postsecondary education and identifies certification as a credential some employers require. Texas law sets several pathways for covered facilities, including an accredited program and a recognized certification, with specified alternatives and exceptions.",
+        "workplaceBoundary": "Certification is distinct from a nursing license. Texas chapter 259 excludes RNs and LVNs, and its facility requirement has more than one pathway; do not generalize those exemptions to all states or jobs.",
+        "verificationTips": "Check the target state, facility and exact certification pathway. California surgical-technology licensing status has not been established here; verify with the state and employer.",
+        "officialLinks": [
+          {
+            "label": "Texas Health and Safety Code chapter 259",
+            "href": "https://tcss.legis.texas.gov/resources/hs/htm/hs.259.htm",
+            "note": "Sections 259.002 and 259.005; facility conditions and exclusions"
+          },
+          {
+            "label": "BLS surgical technologist entry",
+            "href": "https://www.bls.gov/ooh/healthcare/surgical-technologists.htm#tab-4",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare real terms",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Cash",
+        "question": "What paid hours, differentials and call conditions are guaranteed?"
+      },
+      {
+        "label": "Level",
+        "question": "What experience and credentials change the grade here?"
+      },
+      {
+        "label": "Learning",
+        "question": "Who supervises my first core assignments and signs off competency?"
+      },
+      {
+        "label": "Costs",
+        "question": "Which course, exam, renewal and benefit costs will I pay?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two safe paper portfolios",
+    "title": "Build a 30-day exploration portfolio",
+    "summary": "Choose a track. All artifacts are paper exercises about public information or invented nonclinical schedules; they do not qualify you to practice or replace clinical training.",
+    "tracks": [
+      {
+        "id": "nursing",
+        "title": "Nursing information and communication",
+        "badge": "Paper track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "List the four SBAR headings from the public AHRQ worksheet and write one sentence explaining the purpose of each. Check that your index includes all four headings and the source page."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a two-column comparison of California and Texas nursing-board licensing routes. Use the BVNPT education page’s approved-program link for California; record the authority, approved-program evidence, exam and a question about your own eligibility; link each entry to its source."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a nonclinical shift-schedule discrepancy using two invented locations. Produce a four-heading message to a named role, separating observed versions from the request and leaving the answer open."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble the source index, state comparison and message into a two-page portfolio. Ask a reader to locate both state authorities and identify the unconfirmed fact without introducing any patient details."
+          }
+        ]
+      },
+      {
+        "id": "surgical",
+        "title": "Surgical technology and team records",
+        "badge": "Paper track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET task list and create a one-page map of preparation, sterile-field support and team counts. Label a team action separately from any individual responsibility."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the WHO checklist to index its three phases and transcribe the sign-out count-completion prompt in your own words. Mark that the checklist itself contains no count-quantity table."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compare the Texas facility employment pathways with California information still to verify. Create an evidence table with state, source, credential, employer condition and an explicit unknown entry; do not claim the rules transfer between states."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Package the task map, checklist index and state table. Have a reader identify the team responsible for count handling, the source of each claim and the unverified California question in under two minutes."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Keep skills and working conditions separate",
+    "summary": "Select a skill to investigate, then independently decide whether the working conditions fit your life. Neither list is a score or a credential.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "observation",
+        "track": "roleA",
+        "label": "Record an observation",
+        "summary": "Separate a known observation from an interpretation and report it to the right lead.",
+        "interviewQuestions": [
+          "How does this job address record an observation for a new employee?"
+        ]
+      },
+      {
+        "id": "communication",
+        "track": "roleA",
+        "label": "Organize a message",
+        "summary": "Use a structured format to make the request and unresolved information clear.",
+        "interviewQuestions": [
+          "How does this job address organize a message for a new employee?"
+        ]
+      },
+      {
+        "id": "preparation",
+        "track": "roleB",
+        "label": "Track instrument readiness",
+        "summary": "Learn how a team identifies supplies and handles a missing or unresolved item.",
+        "interviewQuestions": [
+          "How does this job address track instrument readiness for a new employee?"
+        ]
+      },
+      {
+        "id": "teamwork",
+        "track": "roleB",
+        "label": "Participate in a team check",
+        "summary": "Explain how an individual report fits the team’s count process.",
+        "interviewQuestions": [
+          "How does this job address participate in a team check for a new employee?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "people",
+        "track": "roleA",
+        "label": "Sustained patient contact",
+        "summary": "Consider emotional demands, physical care and communicating with people under stress.",
+        "interviewQuestions": [
+          "How does this job address sustained patient contact for a new employee?"
+        ]
+      },
+      {
+        "id": "shifts",
+        "track": "roleA",
+        "label": "Shift coverage",
+        "summary": "Review actual nights, weekends, staffing and break coverage for the unit.",
+        "interviewQuestions": [
+          "How does this job address shift coverage for a new employee?"
+        ]
+      },
+      {
+        "id": "standing",
+        "track": "roleB",
+        "label": "Long periods standing",
+        "summary": "Consider the physical demands and attention required during operating-room work.",
+        "interviewQuestions": [
+          "How does this job address long periods standing for a new employee?"
+        ]
+      },
+      {
+        "id": "call",
+        "track": "roleB",
+        "label": "Call and case changes",
+        "summary": "Check the call roster, response expectations, compensation and training for new services.",
+        "interviewQuestions": [
+          "How does this job address call and case changes for a new employee?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Ask which duties a new hire performs, who reviews them and how work is scheduled."
+    ],
+    "crossTrackNote": "The two lists answer different questions: interest in a skill does not cancel an unacceptable work schedule.",
+    "offlinePrintHint": "Save the questions and compare them against two actual openings."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute paper communication exercise",
+    "summary": "Pick one track and use only the desk facts below. These are invented nonclinical details, without patient information. Work on paper; do not use the exercise to guide care or operate a clinical process.",
+    "publicLinksHeading": "Public original forms: ",
+    "publicLinks": [
+      {
+        "label": "AHRQ Denver SBAR worksheet",
+        "href": "https://www.ahrq.gov/sites/default/files/2024-01/daugherty-report.pdf#page=16",
+        "note": "PDF page 16, Table 2: Situation, Background, Assessment, Recommendation."
+      },
+      {
+        "label": "WHO Surgical Safety Checklist",
+        "href": "https://cdn.who.int/media/docs/default-source/patient-safety/9789241598590-eng-checklist.pdf",
+        "note": "One page; sign-out asks the nurse to confirm completion of instrument, sponge and needle counts."
+      }
+    ],
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "The AHRQ Denver worksheet has Situation, Background, Assessment and Recommendation prompts. WHO’s one-page checklist asks the nurse to confirm completion of instrument, sponge and needle counts at sign-out. It does not contain a field for individual item quantities. The two documents serve different purposes.\n\nInvented scheduling case: the printed unit schedule lists Room A, and an unsigned update says Room B. The designated nursing lead has not confirmed the location. Separately, an OR desk note says the team has not confirmed count completion; it has no reason or resolution. The designated OR lead receives the concern. Neither desk note records a patient, a count quantity, a clinical finding or permission to proceed.",
+    "taskA": {
+      "title": "Track A: organize a nursing schedule message",
+      "instruction": "Use all four SBAR headings for the location discrepancy. Separate the two schedule versions from your assessment, ask the nursing lead to confirm the location, and state what you will document after the lead responds."
+    },
+    "taskB": {
+      "title": "Track B: organize an OR status note",
+      "instruction": "Identify the WHO sign-out count-completion item and the unresolved status in the OR note. Address the designated OR lead and state what team disposition remains needed. Do not create quantities or claim the case is released."
+    },
+    "rubricTitle": "Check the selected note",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Meet both shared checks plus both checks for the selected track.",
+    "rubricItems": [
+      "Both: Identify the original source and separate its real field from invented desk facts.",
+      "Both: Name the assigned lead and preserve the unresolved status without claiming authorization.",
+      "Track A: Use Situation, Background, Assessment and Recommendation for the schedule difference.",
+      "Track A: Request confirmation and say what response will be recorded.",
+      "Track B: Identify the WHO count-completion item and the unconfirmed status.",
+      "Track B: Ask the OR lead for the team disposition, without quantities or personal release."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Situation: the scheduled location needs confirmation. Background: the printed schedule says Room A; an unsigned update says Room B. Assessment: the two administrative versions conflict, and the location remains unconfirmed. Recommendation: ask the designated nursing lead to confirm the current location and how the team will be notified. Record the lead’s response and its acknowledgment, keeping the earlier entry visible. The AHRQ SBAR headings structure this invented scheduling message; they do not establish a patient finding or authorize a clinical decision.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "To the designated OR lead: the desk note says the team has not confirmed count completion. The WHO sign-out item asks the nurse to confirm completion of instrument, sponge and needle counts; the checklist is not a quantity table. Please obtain and document the surgical team’s disposition through its established process and communicate the response to the people assigned to receive it. The original note gives neither a reason nor a result, so this paper record remains unresolved and does not claim that anyone has released the case."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Pick the tool for your current question; you do not need to take both tests.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Explore your RIASEC interests.",
+        "purposeHint": "Use when you are unsure which activities appeal to you.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work style",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work style and conditions.",
+        "purposeHint": "Use when the schedule or working environment is your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare careers",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put two occupations side by side.",
+        "purposeHint": "Use when another role is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next steps",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Save your questions",
+        "description": "Record questions and next actions.",
+        "purposeHint": "Use when preparing to speak with a program or employer.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each occupation profile",
+    "profileLinks": [
+      {
+        "label": "LPNs and LVNs",
+        "href": "/en/career/jobs/licensed-practical-and-licensed-vocational-nurses"
+      },
+      {
+        "label": "Surgical technologists",
+        "href": "/en/career/jobs/surgical-technologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare two job offers?",
+      "answer": "Start with guaranteed base pay for comparable jobs in the same market, then show differentials, possible overtime and employer benefits separately. A nursing offer and an OR offer may each use an hourly base, with shift or call payments only if the written terms provide them. Check whether the employer’s grade recognizes a license, certification, specialty assignments or preceptor responsibilities, and how increases are assessed. Make sure the first job offers supervised core care or OR work, rather than only repetitive support tasks. Convert each base rate using expected paid hours and weeks, subtract employee benefit premiums and required work expenses, and compare a second scenario without overtime or optional shifts. The OEWS median is not a starting salary or a guaranteed raise."
+    },
+    {
+      "id": "cost",
+      "question": "Which education path is cheaper over five years?",
+      "answer": "Neither path is automatically cheaper: compare each program’s net tuition and fees after grants, time away from paid work, borrowing and the actual date paid employment starts. Here is an invented illustration, not a prediction. Assume nursing costs $12,000 net, one year without earnings, then four years at $55,000 gross; surgical technology costs $18,000 net, 1.5 years without earnings, then 3.5 years at $58,000 gross. Over five years nursing is 4 × $55,000 − $12,000 = $208,000, and surgical technology is 3.5 × $58,000 − $18,000 = $185,000, a $23,000 difference. Both sums are pretax gross earnings less education costs, not take-home pay. They assume no wage growth, grants already subtracted, continuous full-time work, no loan interest, living costs, benefits or part-time wages. Borrowing changes the timing of cash and adds interest; it is not extra income. If either program is longer, a job starts later or actual net costs differ, recalculate each year rather than treating these assumptions as observed outcomes."
+    },
+    {
+      "id": "license",
+      "question": "Do both roles require the same license?",
+      "answer": "No. Practical or vocational nursing requires state licensure; the state board decides eligibility, examination and scope. Surgical technology has a separate education and certification path, with requirements that vary by jurisdiction and employer. Texas imposes conditions on certain facilities and lists alternative pathways and exceptions. It excludes licensed RNs and LVNs from that chapter. California’s vocational nursing board publishes its licensing methods and approved programs. This comparison does not establish the complete California surgical technology regulatory position; verify that separately before enrolling."
+    },
+    {
+      "id": "switch",
+      "question": "Can I switch between the two?",
+      "answer": "Yes, but experience does not automatically transfer into the other credential. A technologist who wants a nursing license should investigate state-approved nursing education, exam eligibility and supervision. A nurse considering surgical technology should compare program prerequisites, employer training and the state’s requirements. Ask each program whether any previous coursework is credited, and obtain the answer in writing before relying on a shorter timetable. A shared hospital setting does not make the two credentials interchangeable."
+    },
+    {
+      "id": "daily",
+      "question": "Which role has more patient contact?",
+      "answer": "Nursing is organized around assigned patient care and observation, while surgical technology centers on preparing and supporting the surgical team and sterile field. The amount of interaction in either job depends on the setting and assignment. Compare a nursing home, clinic and hospital unit with the exact OR or ambulatory surgery job. Ask a prospective supervisor for a representative shift, the tasks a new hire performs and the people available for supervision; a job title cannot answer all of those questions."
+    },
+    {
+      "id": "count",
+      "question": "Who resolves a surgical count concern?",
+      "answer": "The surgical team follows its facility’s count and escalation process. A technologist participates in counts and reports a concern to the designated team member; this page does not assume the technologist alone can release a case. WHO’s checklist asks the nurse to confirm completion of instrument, sponge and needle counts, while the facility’s records and policy determine the detailed local process. A scheduling question on a nursing unit is a separate issue for its assigned lead. Never infer resolution of one from the other."
+    },
+    {
+      "id": "automation",
+      "question": "What can digital tools or AI do in 2026?",
+      "answer": "Digital records can organize entries and checklists can present required prompts. The assigned person still checks the source information, communicates an unresolved concern and works within the facility’s authorization and state scope. A checklist’s count-completion prompt does not independently verify a count, and a generated message is not a clinical decision. This comparison does not claim a measured replacement rate or predict staffing changes; assess the actual software and review process used by the employer."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupation tasks and education",
+      "links": [
+        {
+          "label": "O*NET practical and vocational nurses",
+          "href": "https://www.onetonline.org/link/details/29-2061.00",
+          "note": "SOC 29-2061.00, tasks and interests"
+        },
+        {
+          "label": "O*NET surgical technologists",
+          "href": "https://www.onetonline.org/link/details/29-2055.00",
+          "note": "SOC 29-2055.00, tasks and interests"
+        },
+        {
+          "label": "BLS practical nursing handbook",
+          "href": "https://www.bls.gov/ooh/healthcare/licensed-practical-and-licensed-vocational-nurses.htm",
+          "note": ""
+        },
+        {
+          "label": "BLS surgical technologist handbook",
+          "href": "https://www.bls.gov/ooh/healthcare/surgical-technologists.htm",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "Wages and definitions",
+      "links": [
+        {
+          "label": "LPN/LVN national wages",
+          "href": "https://www.onetonline.org/link/localwages/29-2061.00",
+          "note": "BLS 2025 OEWS national percentiles"
+        },
+        {
+          "label": "Surgical technologist national wages",
+          "href": "https://www.onetonline.org/link/localwages/29-2055.00",
+          "note": "BLS 2025 OEWS national percentiles"
+        },
+        {
+          "label": "OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Coverage and wage definition"
+        },
+        {
+          "label": "OEWS percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "How to interpret percentiles"
+        },
+        {
+          "label": "California nursing wages",
+          "href": "https://www.onetonline.org/link/localwages/29-2061.00?st=CA",
+          "note": ""
+        },
+        {
+          "label": "California surgical technology wages",
+          "href": "https://www.onetonline.org/link/localwages/29-2055.00?st=CA",
+          "note": ""
+        },
+        {
+          "label": "Texas nursing wages",
+          "href": "https://www.onetonline.org/link/localwages/29-2061.00?st=TX",
+          "note": ""
+        },
+        {
+          "label": "Texas surgical technology wages",
+          "href": "https://www.onetonline.org/link/localwages/29-2055.00?st=TX",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "licensing",
+      "title": "State qualifications",
+      "links": [
+        {
+          "label": "California BVNPT licensure",
+          "href": "https://bvnpt.ca.gov/applicants/summary_vn.html",
+          "note": "Requirements and multiple methods"
+        },
+        {
+          "label": "California BVNPT education and approved programs",
+          "href": "https://www.bvnpt.ca.gov/education/",
+          "note": "Board education page links to approved initial programs, separately from post-licensure providers."
+        },
+        {
+          "label": "Texas Health and Safety Code chapter 259",
+          "href": "https://tcss.legis.texas.gov/resources/hs/htm/hs.259.htm",
+          "note": "Sections 259.002 and 259.005; facility conditions and exclusions"
+        },
+        {
+          "label": "Texas Nursing Practice Act",
+          "href": "https://www.bon.texas.gov/npa1.asp.html",
+          "note": ""
+        },
+        {
+          "label": "NBSTSA CST eligibility",
+          "href": "https://www.nbstsa.org/cst-eligibility",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "forms",
+      "title": "Public paper exercise sources",
+      "links": [
+        {
+          "label": "AHRQ Denver SBAR worksheet",
+          "href": "https://www.ahrq.gov/sites/default/files/2024-01/daugherty-report.pdf#page=16",
+          "note": "PDF page 16, Table 2: Situation, Background, Assessment, Recommendation."
+        },
+        {
+          "label": "WHO Surgical Safety Checklist",
+          "href": "https://cdn.who.int/media/docs/default-source/patient-safety/9789241598590-eng-checklist.pdf",
+          "note": "One page; sign-out asks the nurse to confirm completion of instrument, sponge and needle counts."
+        }
+      ]
+    },
+    {
+      "id": "costs",
+      "title": "Education costs",
+      "links": [
+        {
+          "label": "Federal Student Aid: compare offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

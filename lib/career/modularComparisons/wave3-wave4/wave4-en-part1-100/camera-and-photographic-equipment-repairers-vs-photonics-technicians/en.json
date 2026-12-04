@@ -1,0 +1,582 @@
+{
+  "pairId": "camera-and-photographic-equipment-repairers-vs-photonics-technicians",
+  "locale": "en",
+  "title": "Camera Repairers vs. Photonics Technicians: Trace the Image or Test the Light?",
+  "shortTitle": "Camera Repairers vs. Photonics Technicians",
+  "description": "Compare camera repair and photonics technician work, wages, training and equipment responsibilities.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A photographer brings a camera with pictures that appear too dark. Across town, an optics team has a photodiode data sheet and a measurement waiting for review. The camera repairer starts with the customer's symptom, model and settings before determining what inspection is needed. The photonics technician compares a test plan, instrument setup and measured light response before reporting a result. Both work with light, but an underexposed photograph and a spectral-response value answer different questions.\n\nCamera and photographic equipment repairers service cameras and related equipment. Photonics technicians build, test, maintain or support equipment that manipulates or measures light, including optical and fiber-optic systems. Job postings can use overlapping titles. Ask what item reaches the bench, which measurements the technician is assigned and who approves the next step.\n\nFermatMind's six-axis interest ranking gives both occupations Holland RCI. O*NET uses a shorter RC shorthand for camera repairers. An interest pattern is a way to explore activities, not a test of eyesight, technical competence, employment eligibility or permission to service equipment.\n",
+    "roleA": {
+      "badgeTitle": "Camera repairer",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Camera technician, photographic equipment repairer",
+      "keywords": "Camera settings, service records, diagnosis"
+    },
+    "roleB": {
+      "badgeTitle": "Photonics technician",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Optics technician, photonics laboratory technician",
+      "keywords": "Optical measurements, test records, light"
+    },
+    "interviewBoundaryTitle": "What reaches the bench?",
+    "interviewBoundaryQuestions": [
+      "Which models or optical components does the team handle?",
+      "Who reviews measurements and authorizes the next step?"
+    ],
+    "riasecBoundaryNote": "Interests describe preferences, not competence, qualifications or permission to service equipment."
+  },
+  "topology": {
+    "title": "Two routes through an optical question",
+    "summary": "Two teams document separate questions and send open items for review.",
+    "ariaLabel": "Camera service and photonics workflows",
+    "leftZoneTitle": "Camera service",
+    "leftSteps": [
+      {
+        "title": "Receive",
+        "detail": "Record the device and reported symptom."
+      },
+      {
+        "title": "Investigate",
+        "detail": "Check available settings and service information."
+      },
+      {
+        "title": "Report",
+        "detail": "Send the note and open questions to the lead."
+      }
+    ],
+    "centerZoneTitle": "Shared controls",
+    "upperBridge": {
+      "title": "Identity",
+      "line1": "Keep the camera and component identities separate.",
+      "line2": "Identify missing records before a conclusion."
+    },
+    "lowerBridge": {
+      "title": "Review",
+      "line1": "A lead approves the paper notes.",
+      "line2": "Actual technical work and release are separate."
+    },
+    "rightZoneTitle": "Photonics test",
+    "rightSteps": [
+      {
+        "title": "Identify",
+        "detail": "Record the component and test plan."
+      },
+      {
+        "title": "Document",
+        "detail": "Separate a published specification from a measurement."
+      },
+      {
+        "title": "Escalate",
+        "detail": "Send missing setup conditions for review."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Both paths can involve lenses, sensors and careful records. That overlap does not make a sensor specification proof that a particular camera contains that sensor. A repair shop may need to explain uncertainty to a customer; a photonics team may need to preserve instrument settings so a measurement can be repeated. Ask how each employer handles incomplete information, training time and review.",
+    "roleAColumn": "Camera repairer",
+    "roleBColumn": "Photonics technician",
+    "expandButtonLabel": "Show entry and training, working cost and credentials",
+    "collapseButtonLabel": "Hide entry and training, working cost and credentials",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main output",
+        "roleA": "An evaluated customer device, service record and assigned repair or referral.",
+        "roleB": "A documented optical assembly, measurement or test result for an engineering or production team.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Evidence",
+        "roleA": "Camera model, reported conditions, settings, service history and observations.",
+        "roleB": "Component identity, test plan, measurement conditions, instrument status and recorded results.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Manufacturer service information, precision hand tools, diagnostic equipment and records.",
+        "roleB": "Optical power meters, measurement instruments, fixtures, test plans and data records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "People",
+        "roleA": "Customers, service writers, parts staff and a repair lead.",
+        "roleB": "Engineers, production staff, laboratory colleagues and a test lead.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Quality decision",
+        "roleA": "Separate a setting or usage question from evidence of a component fault.",
+        "roleB": "Compare the actual measurement and its conditions with the specified test and limits.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Entry and training",
+        "roleA": "Ask about model-specific instruction, paid bench training and access to current service information.",
+        "roleB": "Ask about electronics, optics or photonics coursework and supervised training for the actual equipment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Working cost",
+        "roleA": "Fine adjustments, repeated troubleshooting and delicate customer property can require patience.",
+        "roleB": "Alignment, clean work and repeated documentation may occupy substantial bench time; settings and shifts vary.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Credentials",
+        "roleA": "A shop's service agreements and assigned responsibilities matter; do not assume one nationwide individual license.",
+        "roleB": "Device and business registration can be separate from an individual technician's qualification.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two notes for different questions",
+    "summary": "In an invented imaging service organization, a customer reports a dark image and submits one camera service request. Camera repairer Ana records the model, reported exposure mode and customer description, then hands the same request to photonics technician Ben with the unresolved question: what information would a proposed optical measurement need? Ben returns a paper list of component identity, test plan and measurement conditions to Ana and supervisor Morgan Lee. The request does not identify the installed sensor. A separate photodiode data sheet can illustrate how to read a specification, but it is not evidence of a component inside the customer's camera.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "Lee can close the simulated handoff when Ana has passed the same request and its unresolved question to Ben, Ben has returned the requested list of missing test inputs, and Ana has recorded the open question and next reviewer. The request must not identify a component or measurement that has not been verified. Conflicting model numbers or unverified settings stay open. Assigned staff correct their notes; Lee approves the paper handoff. The scenario authorizes no disassembly, electrical work, experiment, laser use or equipment release.",
+    "triggerCaveat": "This is an invented paper exercise, not authorization to work on equipment.",
+    "rows": [
+      {
+        "stage": "Dark image",
+        "roleLabel": "Camera repairer",
+        "tone": "roleA",
+        "verifiedFacts": "One camera service request reports a dark image.",
+        "openGaps": "The model and recorded exposure settings need verification.",
+        "actionAndApproval": "Ana sends the same request and its open measurement question to Ben."
+      },
+      {
+        "stage": "Component specification",
+        "roleLabel": "Photonics technician",
+        "tone": "roleB",
+        "verifiedFacts": "Ben receives Ana’s request for information needed for a proposed measurement.",
+        "openGaps": "The installed component, actual test plan and current measurement are not provided.",
+        "actionAndApproval": "Ben returns a list of missing test inputs to Ana and Morgan Lee."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Complete or escalate the simulation",
+    "recoveryAcceptanceCriteria": "Lee can close the simulated handoff when Ana has passed the same request and its unresolved question to Ben, Ben has returned the requested list of missing test inputs, and Ana has recorded the open question and next reviewer. The request must not identify a component or measurement that has not been verified. Conflicting model numbers or unverified settings stay open. Assigned staff correct their notes; Lee approves the paper handoff. The scenario authorizes no disassembly, electrical work, experiment, laser use or equipment release.",
+    "defenseLayerNote": "The Nikon and Hamamatsu documents in the exercise below are independent public sources, not a matched repair manual and parts list. Nikon describes several possible factors behind dark pictures and indicates that some setting checks depend on exposure mode. Hamamatsu reports component characteristics under specified conditions. A measured bench result needs its own instrument, setup and test record; a nominal data-sheet number cannot establish that result."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and equipment scope",
+    "summary": "Compare national employee wage distributions and the actual assignment.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS annual 10th, 25th, median, 75th and 90th percentiles for camera and photographic equipment repairers are $34,320, $41,630, $52,720, $66,070 and $83,940. O*NET reports photonics technician wages from the broader Engineering Technologists and Technicians, Except Drafters, All Other category: $47,030, $60,390, $78,350, $99,310 and $118,330 at the same five percentiles. The camera 90th percentile exceeds the broad category's 25th percentile, even though its median is lower. The broad category includes more occupations than photonics technicians, so the difference is not a photonics-only premium or a prediction for an individual offer.\n\nOEWS estimates gross straight-time wages of wage and salary workers; they exclude self-employed workers, overtime and shift differentials. Certain production bonuses and commissions are included, while nonproduction bonuses are excluded. Employer-paid benefits are not the quoted wage. A camera service offer might state a base hourly rate, paid training and who supplies tools. A photonics offer might separately specify a shift differential or test-related responsibilities. These are questions for the actual offer, not guarantees that either job pays a particular supplement.\n\nFor a five-year comparison, add assumed gross monthly earnings for each paid period and subtract net tuition, required fees and borrowing costs. Record required personal tools separately and compare taxes and benefits rather than calling the result take-home pay. A paid camera-service trainee and someone attending a photonics associate program may start earning at different times. Enter the actual school's net price, paid hours and employer support; a national percentile is not a first-year salary or an apprenticeship rate.",
+    "certs": [
+      {
+        "name": "Workplace training",
+        "officialScope": "O*NET describes the duties and preparation for each occupation, but an individual vacancy may require different training. Camera service can depend on the product lines, equipment access and level of supervision available at a particular shop. Photonics work can call for electronics, optical measurement, precise recordkeeping or a technical program, depending on the assignment. Ask whether training time is paid, who checks early work and whether the organization supplies the equipment and source documents. A reading exercise does not establish practical competence.",
+        "workplaceBoundary": "Reading alone does not establish practical competence.",
+        "verificationTips": "Ask about paid instruction, supervision and equipment.",
+        "officialLinks": [
+          {
+            "label": "O*NET camera repairers",
+            "href": "https://www.onetonline.org/link/details/49-9061.00"
+          },
+          {
+            "label": "O*NET photonics technicians",
+            "href": "https://www.onetonline.org/link/details/17-3029.08"
+          }
+        ]
+      },
+      {
+        "name": "Texas laser use and services",
+        "officialScope": "Texas DSHS issues registration certificates for businesses using Class 3B and Class 4 lasers and for laser service companies. Its rules also describe exemptions and scope. Alignment, calibration and repair can be laser services; a particular business should check the current rule and its actual activities. This registration concerns regulated devices and services, and the existence of a photonics job title alone does not establish that every technician needs an individual state license.",
+        "workplaceBoundary": "A business or service registration is distinct from an individual job title.",
+        "verificationTips": "Describe the actual equipment and service to DSHS.",
+        "officialLinks": [
+          {
+            "label": "Texas DSHS registration",
+            "href": "https://www.dshs.texas.gov/texas-radiation-control/laser-laser-device-services-registration"
+          }
+        ]
+      },
+      {
+        "name": "Florida laser radiation",
+        "officialScope": "Florida's Department of Health regulates high-power laser devices and provides registration forms for owners and manufacturing facilities. Florida also states that registration does not itself authorize medical, cosmetic or other use on humans. An employer's registered device, a worker's assigned training and any health-practice requirements are separate matters. Neither Texas nor Florida's device guidance establishes a universal camera-repair credential. Ask the agency and prospective employer about the specific device, location and proposed work.",
+        "workplaceBoundary": "Device registration does not itself authorize use on humans.",
+        "verificationTips": "Check the device, location and intended activity.",
+        "officialLinks": [
+          {
+            "label": "Florida DOH laser radiation",
+            "href": "https://www.floridahealth.gov/licensing-regulations/radiation-control/laser-radiation/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the assigned work",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Which camera models or optical components does the role cover?"
+      },
+      {
+        "label": "Review",
+        "question": "Who checks an uncertain diagnosis or measurement?"
+      },
+      {
+        "label": "Training",
+        "question": "What paid instruction and equipment are provided?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two documentation portfolios",
+    "summary": "Use public documents and invented records. The portfolio is an exercise in reading and communication, not permission to open a camera, energize equipment, handle lasers or claim a qualification. Both tracks can be completed without logging in to the listed sources. Record document titles, links and dates so a reviewer can locate the same material.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Camera repair",
+        "badge": "Camera",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's camera repairer tasks and prepare a one-page map of intake, evidence, assigned service and customer handoff. Cite two listed tasks and mark the points where a shop lead would decide the next step."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read Nikon's dark-picture FAQ. Make an invented intake form with camera model, mode, observed symptom and two open questions. Explain why the symptom alone does not prove a component failure; do not change a device or instruct a reader to open one."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read Texas DSHS and Florida DOH laser pages. Create a two-column question sheet that separates device or service registration from a worker's training and asks the employer whether any regulated laser equipment is part of the actual role."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Combine the invented intake with a customer update and a lead-review checklist. Identify the missing current evidence, the recipient and a point at which the case must stay open. Do not use real customer data or claim that the document is a repair."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Photonics technician",
+        "badge": "Optics",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's photonics technician tasks. Draw a test-record flow from component identification to measurement, review and escalation, citing two tasks. Add a field for the instrument and test conditions without performing a measurement."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the Hamamatsu data sheet page 2. Make a table of component identifiers, spectral ranges, peak wavelengths and the stated temperature condition. Mark published typical characteristics separately from any real bench results."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the Texas and Florida laser pages. Write a state-by-state set of questions identifying the device, organization and intended activity; distinguish device registration from individual authorization and do not assume the data-sheet exercise involves a laser."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create an invented measurement handoff containing component identity, test plan, instrument status, a blank result, reviewer and unresolved conditions. Add a short note explaining why a published nominal value cannot substitute for a current measured value."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions",
+    "summary": "A camera service operation may receive customer equipment, document symptoms, estimate work and handle parts delays. A manufacturer-authorized center, independent business and employer maintaining its own equipment can divide intake, diagnostics and repair differently. Ask what proportion of the day is spent explaining estimates, locating parts, completing repetitive checks or doing supervised bench work. Customer equipment can be valuable and time-sensitive; the work order should capture what was received and what remains uncertain.\n\nPhotonics positions can sit in manufacturing, laboratories, fiber-optic work or other technical settings. One role may concentrate on recording test results from a defined setup; another may support assembly or an engineer's experiments. The instruments, cleanliness requirements, schedules and safe operating boundaries depend on the facility. Ask which instrument or product line the job actually uses, how calibration status is recorded and who decides whether a result is acceptable. A vacancy using the word optical does not establish that you will work with lasers.\n\nA camera repairer changing fields can bring careful handling and service documentation, then learn the measurement concepts and procedures required by a specific photonics team. A photonics technician moving toward camera repair can bring test documentation and instrument experience, then learn customer intake, model-specific diagnostics and repair processes. Neither transition is automatic. Request a supervised introduction and ask which skills are assessed before independent work.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Camera intake",
+        "summary": "Record the model, settings and reported symptom.",
+        "interviewQuestions": [
+          "Who reviews an uncertain diagnosis?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Optical data",
+        "summary": "Separate the component specification from a measurement.",
+        "interviewQuestions": [
+          "Who reviews the test conditions?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Customer handoff",
+        "summary": "Explain evidence and unresolved questions.",
+        "interviewQuestions": [
+          "How are estimates and parts delays communicated?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Test record",
+        "summary": "Document component identity and instrument status.",
+        "interviewQuestions": [
+          "How does the team track calibration?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Customer property",
+        "summary": "Ask about models, parts and service records.",
+        "interviewQuestions": [
+          "What training is paid?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Bench work",
+        "summary": "Ask about instruments, cleanliness and shifts.",
+        "interviewQuestions": [
+          "Which equipment will the role use?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Service information",
+        "summary": "Check access to current model-specific instructions.",
+        "interviewQuestions": [
+          "Who provides technical documentation?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Device scope",
+        "summary": "Check equipment registration and supervision.",
+        "interviewQuestions": [
+          "Who checks the specific device requirements?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews an uncertain observation or measurement?"
+    ],
+    "crossTrackNote": "A paper exercise does not authorize technical work or equipment release.",
+    "offlinePrintHint": "Bring these questions to an employer conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read two unrelated manufacturer documents",
+    "summary": "Choose one track and spend five minutes on this paper exercise. Open both public manufacturer documents before you begin. Write a concise note rather than an equipment procedure, identify the document and page behind each numerical claim, and flag missing information for the supervisor. The two references describe separate examples and do not establish a connection between their products.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "Nikon: Pictures appear too dark",
+        "href": "https://onlinemanual.nikonimglib.com/faq/en/shooting_issues/images_underexposed.html",
+        "note": "Check the exposure mode conditions in the FAQ."
+      },
+      {
+        "label": "Hamamatsu photodiode data sheet, PDF page 2",
+        "href": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s6428-01_etc_kspd1013e.pdf#page=2",
+        "note": "Read electrical and optical characteristics and typical-temperature condition."
+      }
+    ],
+    "factSummary": "Invented lab supervisor Morgan Lee asks a camera repairer and photonics technician for separate documentation notes. Lee approves the notes; assigned staff correct them. No camera disassembly, electrical work, optical experiment, laser operation, repair or equipment release is authorized. A dark picture alone does not establish a defective component.",
+    "taskA": {
+      "title": "Track A · Camera note",
+      "instruction": "Identify two camera settings Nikon asks the reader to consider for an underexposed image, and identify the S6428-01 spectral-response range from the datasheet as a separate example. Name Lee as recipient. Give two device-specific records needed before a real diagnosis, and explain why the unrelated sensor sheet cannot identify the installed camera component or prove a fault."
+    },
+    "taskB": {
+      "title": "Track B · Photonics note",
+      "instruction": "From the datasheet, report S6428-01 and S6429-01 peak sensitivity wavelengths and subtract the former from the latter in nanometers, noting the stated typical-temperature condition. Give two current bench inputs needed before assessing an actual measurement. Distinguish Lee's approval of the note from assigned staff correcting it. Explain why nominal peak values do not prove a specific bench measurement or authorize equipment release."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite manufacturers, document names and datasheet page 2; give two missing current inputs.",
+      "Common: Keep the unrelated camera and photodiode examples separate and escalate conflicts.",
+      "Track A: Give two Nikon setting checks, the S6428-01 range and Morgan Lee as recipient.",
+      "Track A: Explain the camera-part and fault limits.",
+      "Track B: Give both component peaks, difference and typical-temperature condition; distinguish approval from correction and state measurement and release limits."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: Nikon's “Pictures appear too dark” FAQ asks the reader to consider shutter speed in S or M mode and aperture in A or M mode. Separately, Hamamatsu's S6428-01/S6429-01/S6430-01/S7505-01 silicon photodiode datasheet, page 2, gives the S6428-01 spectral-response range as 400–540 nm. I need the actual camera model and its recorded exposure mode and settings before a diagnosis. The sheet cannot identify the camera part or prove a fault. Escalate conflicting records to Lee and keep the note open.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Hamamatsu's S6428-01/S6429-01/S6430-01/S7505-01 silicon photodiode datasheet, page 2, lists peak sensitivity at 460 nm for S6428-01 and 540 nm for S6429-01, a difference of 80 nm. Values are typical at Ta = 25°C unless otherwise noted. Nikon's separate “Pictures appear too dark” FAQ addresses camera settings; it does not link this sensor to a camera. I need the actual component identity and the current instrument setup and calibration record. Morgan Lee approves this note; assigned staff correct it. Typical peaks cannot establish a measurement or authorize release. Escalate conflicting records to Lee and keep the note open."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Camera Repairers",
+        "href": "/en/career/jobs/camera-and-photographic-equipment-repairers"
+      },
+      {
+        "label": "Photonics Technicians",
+        "href": "/en/career/jobs/photonics-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher reported national median?",
+      "answer": "May 2025 OEWS reports $52,720 for camera and photographic equipment repairers. The $78,350 figure shown for photonics technicians comes from a broader engineering-technician category, not a separate photonics-only wage estimate. Neither number predicts an individual offer."
+    },
+    {
+      "id": "2",
+      "question": "Do the reported wage distributions overlap?",
+      "answer": "The camera-repair 90th percentile, $83,940, is above the broad engineering-technician category's 25th percentile, $60,390. The categories contain different workers and employers, and the broad category includes occupations beyond photonics. The comparison does not identify the pay of a particular person or career stage."
+    },
+    {
+      "id": "3",
+      "question": "Are overtime, shift pay and bonuses included?",
+      "answer": "OEWS measures gross straight-time employee wages, excluding overtime and shift differentials. It includes certain production bonuses and commissions but excludes nonproduction bonuses. Ask an employer to separate base pay from shift terms, incentives and benefits in a written offer."
+    },
+    {
+      "id": "4",
+      "question": "How can I compare offers and advancement?",
+      "answer": "Compare positions in the same area at similar experience and hours. Convert hourly base pay using scheduled paid hours, or use the written annual salary; list overtime, differentials, benefits and equipment expenses separately. Ask whether complex troubleshooting, test planning, customer communication or lead responsibilities affect grade and bonus review. Routine intake and records are necessary, but ask when a trainee may progress beyond simple handoffs to supervised technical work."
+    },
+    {
+      "id": "5",
+      "question": "How should I account for training costs?",
+      "answer": "Estimate five years of gross earnings by adding paid months times assumed monthly wages, then subtract net tuition, fees, borrowing costs and required personal tools. Compare taxes and benefits separately. Verify whether training hours are paid and who supplies equipment; do not treat a national median as an entry wage."
+    },
+    {
+      "id": "6",
+      "question": "Does a Texas or Florida laser registration license every technician?",
+      "answer": "No. Texas describes registration for specified laser users and service providers, subject to its rules and exemptions. Florida describes high-power device regulation and registration and distinguishes registration from authorization to treat people. Check the actual organization, device and work with the responsible agency and employer."
+    },
+    {
+      "id": "7",
+      "question": "Can AI do these jobs in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public document; this example does not establish that any employer uses the product. A summary may invent a component identity, confuse a typical data-sheet value with an observed result or omit a setting condition. Verify source documents and actual records within the employer's process; generated text cannot perform a measurement, authorize a repair or release equipment."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET camera repairers",
+          "href": "https://www.onetonline.org/link/details/49-9061.00"
+        },
+        {
+          "label": "Camera repairer wages",
+          "href": "https://www.onetonline.org/link/localwages/49-9061.00"
+        },
+        {
+          "label": "O*NET photonics technicians",
+          "href": "https://www.onetonline.org/link/details/17-3029.08"
+        },
+        {
+          "label": "Broad engineering technician wages",
+          "href": "https://www.onetonline.org/link/localwages/17-3029.08"
+        },
+        {
+          "label": "BLS wage technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "equipment",
+      "title": "Manufacturer documents and state agencies",
+      "links": [
+        {
+          "label": "Nikon underexposure FAQ",
+          "href": "https://onlinemanual.nikonimglib.com/faq/en/shooting_issues/images_underexposed.html"
+        },
+        {
+          "label": "Hamamatsu photodiode data sheet",
+          "href": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s6428-01_etc_kspd1013e.pdf#page=2"
+        },
+        {
+          "label": "Texas DSHS registration",
+          "href": "https://www.dshs.texas.gov/texas-radiation-control/laser-laser-device-services-registration"
+        },
+        {
+          "label": "Florida DOH laser radiation",
+          "href": "https://www.floridahealth.gov/licensing-regulations/radiation-control/laser-radiation/"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,570 @@
+{
+  "pairId": "credit-analysts-vs-insurance-sales-agents",
+  "locale": "zh-TW",
+  "title": "授信分析師 vs 保險業務員：同一筆設備需求，銀行和保險各接哪張紙",
+  "description": "用設備需求轉介單對照授信分析師與保險業務員的責任、資格與臺灣全時受僱薪資口徑。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "店家要換設備，一方面問資金，另一方面問搬運時的保障。授信分析師核的是還款來源的說法有沒有佐證，向內部交風險和資料缺口。保險業務員要先辨客戶在問什麼，再確認能否依所屬公司授權及客戶聯絡範圍接續。想花時間比不同證明、寫清楚理由，先看授信；願意重問需求、管好後續聯繫和招攬責任，先看保險。",
+    "roleA": {
+      "badgeTitle": "授信分析師",
+      "riasecLabel": "何倫 CEI",
+      "aliases": "授信分析師、授信審查或信用分析相關職稱。徵信、審查與核決可能分工。",
+      "keywords": "還款來源、用途、證明、分層授權"
+    },
+    "roleB": {
+      "badgeTitle": "保險業務員",
+      "riasecLabel": "何倫 ECS",
+      "aliases": "保險業務員、保險招攬與服務相關職稱。不同通路及保險類型須查登錄。",
+      "keywords": "招攬、登錄、需求、適合度、核保"
+    },
+    "interviewBoundaryTitle": "面試問自己能交到哪一步",
+    "interviewBoundaryQuestions": [
+      "我負責寫授信審查意見、補證，還是也被委任覆核？誰最後核決？",
+      "我會接哪些客戶需求，哪一類可以招攬，適合度與核保由誰核？"
+    ],
+    "riasecBoundaryNote": "何倫可拿來問自己偏好審查、說明及服務互動哪個多。興趣和案件權限、資格測驗與合約計薪各自有條件。"
+  },
+  "topology": {
+    "title": "同一需求可以分權，資料不必共用",
+    "summary": "即使談的是同一台設備，融資端的文件和保險端願意聯絡的內容也應分開。題卡用兩個附件，讓兩邊只交自己的專業紀錄。",
+    "ariaLabel": "左邊核還款佐證，右邊核需求與聯絡",
+    "leftZoneTitle": "授信端交證據與限制",
+    "leftSteps": [
+      {
+        "title": "先辨用途和來源",
+        "detail": "把用途聲明、還款來源說明及佐證分三欄。先知道資料由誰提供，哪一項是陳述。"
+      },
+      {
+        "title": "留不足的條件",
+        "detail": "紙面若沒有還款佐證，寫待補或未知。沒有授權的來源不可拿其他附件代替。"
+      },
+      {
+        "title": "交授信主管",
+        "detail": "把資料缺口及已核事實留在內部審查意見，最後由具授權的權責人核。"
+      }
+    ],
+    "centerZoneTitle": "設備需求轉介單 Q2",
+    "upperBridge": {
+      "title": "認得共同封面",
+      "line1": "兩側都用 Q2，但只掌握各自的授權附件。",
+      "line2": "不把別人的資料抄進交接。"
+    },
+    "lowerBridge": {
+      "title": "回覆接續的條件",
+      "line1": "對外回覆與公司受理先有各自權責，已接洽跟已核可分別留。",
+      "line2": "客戶目的未明時請回正式窗口確認。"
+    },
+    "rightZoneTitle": "保險端交需求及接續邊界",
+    "rightSteps": [
+      {
+        "title": "記原問題",
+        "detail": "照原句保留設備搬運相關問法，未拿到更多內容前先不要代客戶選需求。"
+      },
+      {
+        "title": "把意願與商品區分",
+        "detail": "後續聯絡目的和同意待查，無法從詢問保障推出同意行銷或適合特定商品。"
+      },
+      {
+        "title": "交所屬窗口覆核",
+        "detail": "送原問題及待補聯繫欄，後續依登錄類別、所屬公司授權與核保流程。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "證據能不能被追溯，和客戶願不願再談",
+    "summary": "先看五列日常成品、雇主和工作環境，展開剩餘三列讀轉行與未授權的狀況。",
+    "roleAColumn": "授信分析師",
+    "roleBColumn": "保險業務員",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "主交付",
+        "roleA": "審查意見或授信摘要，寫已確認來源、缺口與需覆核的假設。",
+        "roleB": "經授權的需求訪談、告知與追蹤紀錄；實際商品招攬另依登錄及所屬公司授權。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "雇主與時點",
+        "roleA": "銀行企業金融或放款相關單位。受理新案、續約或覆審時會看到不同資料。",
+        "roleB": "保險公司、代理人或經紀人公司、合法兼營通路。依招攬、續期服務或售後分工。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一線工具",
+        "roleA": "授信報告、財務及證明文件、徵信摘要、文件版本與審核清單。權限由組織分配。",
+        "roleB": "需求紀錄、登錄資料、被授權的客戶管理介面和所屬公司告知材料。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "坐班看長文件與數字。遇到說法、資料和時間互相衝突，要耐心追原件；問是否有企業訪視與月結壓力。",
+        "roleB": "交談、追蹤與文件兼具。可能有約訪移動、拒絕及條件獎金變動；晚間服務與開發方式先查雇主。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "簽認與核決",
+        "roleA": "提供分析及待查，由有權者按機構書面授權核決。提補件沒有代表判定能否核貸。",
+        "roleB": "招攬、送件受理和核保是不同責任。招攬人員可負責需求及告知，核保須由有權人員依制度。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "轉職分水嶺",
+        "roleA": "會計、企業財務或放款服務背景可先練讀證明與不一致處，面試查財務分析與覆核要求。",
+        "roleB": "會服務或業務仍要分測驗、登錄、產品類別及組織訓練，先核自己能否接受持續跟進和報酬波動。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "資料使用界線",
+        "roleA": "只查工作所需且獲准的來源。保險附件、聯繫資料或客戶意願不能當償還證據。",
+        "roleB": "只用允許的服務用途。客戶口頭詢問、問卷跟聯絡許可是三回事，不能挪用貸款附件。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "較深的職務路徑",
+        "roleA": "可發展公司授信、風控或覆審。評估職缺時查獨立寫意見、核等與培訓比例。",
+        "roleB": "可做通路管理、訓練或服務深耕。若兼營不同險種或涉及額外測驗，先看逐項任用要求。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Q2 不完整轉介單怎麼交接",
+    "summary": "同一匿名設備需求，融資附件及保險附件各有目的。兩軌可看共同封面，不能互看附件或用對方資料填自己的欄。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "融資附件有用途聲明、還款來源說明，未附當項佐證。保險附件只有設備搬運保障詢問，後續聯絡目的及同意空白。",
+    "triggerCaveat": "紙卡不含客戶識別或真實申請。沒有核貸、招攬和核保授權，提出的都是給內部窗口的草稿。",
+    "rows": [
+      {
+        "stage": "證據核對",
+        "roleLabel": "授信分析師",
+        "tone": "roleA",
+        "verifiedFacts": "看得到用途聲明與還款來源說明，文件種類明確。",
+        "openGaps": "還款來源佐證未提供，不能由設備需求推履約能力。",
+        "actionAndApproval": "把用途與證據兩欄交授信主管，等所需補件並保留尚未核決。"
+      },
+      {
+        "stage": "需求核對",
+        "roleLabel": "保險業務員",
+        "tone": "roleB",
+        "verifiedFacts": "知道客戶問的是搬運是否涉及保障。",
+        "openGaps": "後續聯絡目的、客戶同意及可承接範圍未核。",
+        "actionAndApproval": "依原問句列用途待確認，交所屬服務或招攬主管確認接續，不替客戶選商品。"
+      },
+      {
+        "stage": "各自留案",
+        "roleLabel": "授信與保險權責人",
+        "tone": "roleB",
+        "verifiedFacts": "有共同單號，可查兩份附件的權限。",
+        "openGaps": "補件、聯繫同意、核貸或核保未經有權者確認。",
+        "actionAndApproval": "各軌只提交必要紀錄給自己權責人，保留未核狀態。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "雙方都能交一份未完成紀錄",
+    "recoveryAcceptanceCriteria": "有原始用途或詢問、資訊來源、缺口及接續權責。沒有佐證與沒有同意都留缺，各自回原承辦，不能相加變成完整案。",
+    "defenseLayerNote": "客戶同時有兩種需求，不證明允許資料交互使用，也不構成跨通路招攬的授權。"
+  },
+  "payAndCerts": {
+    "title": "把全時薪資和招攬給付拆開",
+    "summary": "兩份工作最容易錯比的是將受僱平均當承攬底薪。先看勞動條件與媒介，再想收入穩定性。",
+    "salaryHeading": "表 3 與表 13 的兩種行業界線",
+    "salaryBody": "勞動部 114 年調查表 3 工業及服務業全體，風險控管人員 114 年 7 月平均經常性薪資新臺幣 75,500 元，113 年全年平均薪資所得 138.1 萬元；保險代理人含保險業務員為 64,711 元、101.3 萬元。表 13 同調查、同期間和單位，銀行業風險控管組為 83,199 元、138.5 萬元，人身保險業保險代理人組 65,671 元、101.1 萬元。月欄為 114 年 7 月底在職，年欄為 113 年全年均在職，皆限全時受僱；政府機關、小學以上公私立學校、兼職和自營排除，也不代表承攬保險業務。風險控管不是授信分析單列，兩組不能相減推兩職薪差。\n\n銀行受僱待遇可把固定月薪、保證月數、輪調津貼及績效分開。有保險職缺把首年度、長期服務與達標給付拆成不同欄，寫明計算、發放時點及取消或追回條件。是否保底、是否為固定津貼，以及各成本由誰負擔，以書面條件核。\n\n先把同城、同職等、同雇用型態、工時相近的兩份工作折成年。固定現金列底，再列有條件給付與歷年實際，另外估約訪、交通、教育與收件時間。承攬要另算接案成本與未達條件的月份，和受僱的保證所得放不同欄。",
+    "certs": [
+      {
+        "name": "銀行授信的職級與授權",
+        "officialScope": "央行說明及金管會不動產貸款問答的還款題都提到查還款來源。問答中的另一題只談不動產鑑估內部作業的分層授權。授信核決另按銀行書面授權。",
+        "workplaceBoundary": "能做資料分析與具備核決權不同。初階授信能力測驗依聘用採認，雇主委任及內部覆審另有範圍。",
+        "verificationTips": "問訓練、授信意見是否可署名及誰核決；準備一份無真實資訊的來源與缺口清單。",
+        "officialLinks": [
+          {
+            "label": "金管會銀行不動產貸款風險問答",
+            "href": "https://law.banking.gov.tw/Chi/GetLawFile.ashx?FileID=0000316302#page=8"
+          },
+          {
+            "label": "央行研究會訊授信原則",
+            "href": "https://www.cbc.gov.tw/tw/cp-432-84980-4A34D-1.html"
+          },
+          {
+            "label": "國泰世華銀行消費借款申請書",
+            "href": "https://www.cathaybk.com.tw/cathaybk/-/media/348ff0248c264b9e931ef349afe2977f.pdf?sc_lang=en#page=1"
+          },
+          {
+            "label": "台灣金融研訓院初階授信人員專業能力測驗",
+            "href": "https://www.tabf.org.tw/LicenseExamList.aspx?ExamCode=011&ShowFull=0"
+          }
+        ]
+      },
+      {
+        "name": "招攬的資格測驗、登錄及商品別",
+        "officialScope": "《保險業務員管理規則》規定應成年，並具高中職以上或同等學歷，再符合公會資格測驗合格，或曾依規則登錄且未受指定撤銷處分之一。舊登錄可依法適用學歷例外。",
+        "workplaceBoundary": "具有資格後，由所屬公司向公會辦登錄，領登錄證才可在所屬公司授權內招攬。主管機關指定須特別測驗的險種，須通過並由公司變更登錄後才能招攬。核保依《保險業招攬及核保理賠辦法》另辦。",
+        "verificationTips": "查公會資格、登錄與測驗入口。問受僱或承攬、訓練期、售後與招攬範圍及誰負責核保。",
+        "officialLinks": [
+          {
+            "label": "保險業務員管理規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390016"
+          },
+          {
+            "label": "壽險公會人身保險業務員資格測驗",
+            "href": "https://www.lia-roc.org.tw/list_article?article_content=167"
+          },
+          {
+            "label": "壽險公會登錄與註銷",
+            "href": "https://www.liaroc.org.tw/list_article?article_content=153&menu_title=%E7%99%BB%E9%8C%84%E8%88%87%E8%A8%BB%E9%8A%B7&sm_mark=Yes"
+          },
+          {
+            "label": "保代公會各類保險業務員測驗",
+            "href": "https://www.ciaa.org.tw/ctest.aspx"
+          },
+          {
+            "label": "保險業招攬及核保理賠辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390042"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面試帶三條權責問題",
+    "interviewChecklistQuestions": [
+      {
+        "label": "分析深度",
+        "question": "會核來源真偽與寫審查意見，還是只整理別人已核的申請文件？"
+      },
+      {
+        "label": "保險與續期",
+        "question": "會接已同意客戶，需要自行找名單，還是做已投保後的服務？"
+      },
+      {
+        "label": "誰承諾",
+        "question": "若客戶同問資金及保障，哪一個窗口確認哪一項，如何留下聯繫授權？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把資料取用與關係工作放回求職",
+    "summary": "對照本頁試做，分別勾你想長期練的能力、你能接受的工作條件。",
+    "skillsHeading": "我想練的技能",
+    "skillsOptions": [
+      {
+        "id": "cred",
+        "track": "roleA",
+        "label": "追還款證據",
+        "summary": "能把說法和原證分開，確定哪些資訊要再向承辦核。",
+        "interviewQuestions": [
+          "審查會直接看到來源及跨期證明嗎？"
+        ]
+      },
+      {
+        "id": "memo",
+        "track": "roleA",
+        "label": "寫留有界線的意見",
+        "summary": "知道哪些資料不能作判定，留下同事重核會用到的出處。",
+        "interviewQuestions": [
+          "意見由誰讀，授信核決是否另有覆核？"
+        ]
+      },
+      {
+        "id": "need",
+        "track": "roleB",
+        "label": "問需求不先帶答案",
+        "summary": "把原問句按用途記錄，看目前尚缺的同意和資訊。",
+        "interviewQuestions": [
+          "新進如何學需求與適合度紀錄？"
+        ]
+      },
+      {
+        "id": "consent",
+        "track": "roleB",
+        "label": "核接續條件",
+        "summary": "確認聯繫是否獲准、給什麼窗口，仍未核時維持原狀。",
+        "interviewQuestions": [
+          "公司怎麼記同意與轉介，誰有權補正？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我能接受的環境",
+    "conditionsOptions": [
+      {
+        "id": "time",
+        "track": "roleA",
+        "label": "能坐班讀長資料",
+        "summary": "可能需對不同公司或部門交件，核錯差有時間壓力。",
+        "interviewQuestions": [
+          "個案、覆核與同時進行數怎麼分配？"
+        ]
+      },
+      {
+        "id": "feedback",
+        "track": "roleA",
+        "label": "願意被問每一條來源",
+        "summary": "寫錯了要能回原始紀錄改，喜歡文件的思考可先試。",
+        "interviewQuestions": [
+          "有沒有覆核同伴及記錄依據的時間？"
+        ]
+      },
+      {
+        "id": "meeting",
+        "track": "roleB",
+        "label": "能接受約訪跟進",
+        "summary": "日程會受客戶安排影響，問可接受時段和實際交通。",
+        "interviewQuestions": [
+          "面談、售後與業務目標怎麼排？"
+        ]
+      },
+      {
+        "id": "paytype",
+        "track": "roleB",
+        "label": "願核報酬與資格",
+        "summary": "列出可以接受的保底、合約、訓練期和證書費。",
+        "interviewQuestions": [
+          "上課、交通或未達標需要自付多少？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "若一份工作跨銀行與保險通路，誰核查資料用途及工作授權？",
+      "新人會跟一次完整的審查或服務交接嗎，還是只接開頭的資料？"
+    ],
+    "crossTrackNote": "同一客戶能出現不同任務，不表示該由同一個人接。用你能解釋的那一份草稿挑最想接的職位，並問證明、權限及請款。",
+    "offlinePrintHint": "面試時可用匿名範例，留一欄記看到的「主管核」與「自己承辦」差別。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜把設備需求拆成兩封內部交接",
+    "summary": "任選一軌。同一 Q2 封面有融資、保險兩附件。只看獲准本軌材料，寫內部草稿。維持狀態，不能交換資料、對外聯絡或做交易決定。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "金管會銀行不動產貸款風險問答",
+        "href": "https://law.banking.gov.tw/Chi/GetLawFile.ashx?FileID=0000316302#page=8"
+      },
+      {
+        "label": "保險業務員管理規則",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390016"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "金管會不動產貸款問答第八頁另有還款來源一題，保險規則分登錄及招攬。離線可抄來源、已知、缺證、同意與權責五欄，不填真實資料。\n\n融資附件有用途聲明及還款來源說明，來源的佐證未附。保險附件只有設備搬運保障詢問，後續聯絡目的與同意欄皆空白。\n\n只讀各自附件。授信主管核審查；保險所屬窗口核後續聯繫條件，正式核保另走有權人。",
+    "taskA": {
+      "title": "交還款證據缺口",
+      "instruction": "說明兩份已知聲明與缺件，寫一個請核證據的事項與去向，留不做核貸。"
+    },
+    "taskB": {
+      "title": "交需求與聯絡待查",
+      "instruction": "留原問句，分別記聯絡目的與同意缺口，交所屬窗口，只做草稿。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：標 Q2 及本軌授權附件，不跨用資料。",
+      "共用：保持原狀態，無核准、招攬或真實接觸。",
+      "A軌：區分用途聲明、還款來源說明以及未附的佐證。",
+      "A軌：把證據缺口交授信主管，不做核貸判斷。",
+      "B軌：保留設備搬運保障詢問、目的與同意皆待核。",
+      "B軌：交所屬保險窗口核聯繫與權限，不推介或核保。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "Q2 我只讀融資附件。附件有用途聲明，題卡未列其具體內容；另有還款來源說明，但沒附能核對來源的佐證。我把兩份陳述與缺件分開列，請授信主管確認可補的來源證據和下一步承辦。保險附件不拿來佐證，原狀態不改，也不在草稿寫核貸、額度或對外承諾。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "Q2 僅用保險附件，客戶原問設備搬運是否涉及保障，後續聯絡目的及同意欄都空白，要留待核。我將詢問與未知交所屬保險窗口，請其確認允許的聯絡目的及承辦權限。未核前不另聯絡、不推介或核保，不取用融資附件，也不改寫為已同意。"
+  },
+  "tools": {
+    "title": "接著找自己的分工",
+    "summary": "看剛才哪一份交接比較想繼續練，挑入口確認。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "先看活動偏好",
+        "description": "讀何倫會不會偏向查證、規則或客戶互動。",
+        "purposeHint": "適合選工作方向之前。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核工作習慣",
+        "description": "想想是否接受長文件、客戶約訪及反覆說明。",
+        "purposeHint": "目前作答頁與完整興趣報告範例使用簡體中文。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換下一對金融相關工作",
+        "description": "想要做金融流程但不做招攬，對照別的職務。",
+        "purposeHint": "帶同一份授權問題去比較。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "記下合約和權限",
+        "description": "記固定待遇與誰能核貸或核保，面試時核。",
+        "purposeHint": "可以先問報酬及資料權限。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "授信分析師職業檔案",
+        "href": "/zh-TW/career/jobs/credit-analysts"
+      },
+      {
+        "label": "保險業務員職業檔案",
+        "href": "/zh-TW/career/jobs/insurance-sales-agents"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "該怎麼看同時寫金融顧問、授信或保險的職缺？",
+      "answer": "先查工作是收件、出內部審查意見、正式招攬還是售後。交件、薪資與登錄按實際責任看，不能只看到公司名就以為能跨項執行。問主管一份匿名成品的欄位。"
+    },
+    {
+      "id": "faq-2",
+      "question": "有銀行的工作經驗，可以直接賣保險嗎？",
+      "answer": "正式招攬須按《保險業務員管理規則》核資格、登錄及授權。特別測驗適用的範圍另核。銀行工作能練文件與服務，先查目標雇主與擬主責的通路。"
+    },
+    {
+      "id": "faq-3",
+      "question": "2026 年工具能否自動寫審查與需求紀錄？",
+      "answer": "工具可抓空白欄、找名詞及整理匿名備忘，不提供對外承諾。人要查原證、授權及缺口，授信主管與保險核保人依職責各自決定。正式資料能否上傳工具由機構規定。"
+    },
+    {
+      "id": "faq-4",
+      "question": "銀行和保險談薪要拆哪四件？",
+      "answer": "列固定月薪、保證月數、固定津貼和達成才給的佣金或其他條件給付。問獨立審查、合規需求紀錄、服務續期要不要納職等和調薪，何時評。避開只抄資料或只拿名單打電話的工作，查能交哪種成品。最後同城、同職等、同雇用型態與同工時比較，再加訓練、交通和未給付風險。"
+    },
+    {
+      "id": "faq-5",
+      "question": "資金用途看起來合理，分析紀錄可寫已准嗎？",
+      "answer": "用途是一份資料的內容，還要看適用來源及內部程序。未看到有效證據與核准，保留用途陳述、資料缺口和待覆核即可。紙面不需要、也不能替客戶做決定。"
+    },
+    {
+      "id": "faq-6",
+      "question": "個人是否一定要自己開發客戶？",
+      "answer": "看職缺及合約。也有透過指定通路、服務續期或支援既有客群的職務。核新名單權限、同意、服務任務及業績條件，面試請對方拿一週實例說明。"
+    },
+    {
+      "id": "faq-7",
+      "question": "客戶說想聽保險資訊，可以直接用另一個申請的資料聯絡嗎？",
+      "answer": "用資料要看取得目的、法律與授權，另核當事人的選擇。只記取得的意願，資料不足交所屬窗口。不得把尚未確認的聯絡、貸款附件或個資當正式招攬材料。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "勞動部全體、銀行業與人身保險業",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部完整報告表 3 風險控管職類",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=31"
+        },
+        {
+          "label": "勞動部完整報告表 3 保險代理人職類",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=32"
+        },
+        {
+          "label": "勞動部完整報告表 13 銀行業風險控管欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=124"
+        },
+        {
+          "label": "勞動部完整報告表 13 人身保險業保險招攬寬類",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=128"
+        }
+      ]
+    },
+    {
+      "id": "roles",
+      "title": "銀行分層與保險核保責任",
+      "links": [
+        {
+          "label": "金管會銀行不動產貸款風險問答",
+          "href": "https://law.banking.gov.tw/Chi/GetLawFile.ashx?FileID=0000316302#page=8"
+        },
+        {
+          "label": "央行研究會訊授信原則",
+          "href": "https://www.cbc.gov.tw/tw/cp-432-84980-4A34D-1.html"
+        },
+        {
+          "label": "國泰世華銀行消費借款申請書",
+          "href": "https://www.cathaybk.com.tw/cathaybk/-/media/348ff0248c264b9e931ef349afe2977f.pdf?sc_lang=en#page=1"
+        },
+        {
+          "label": "保險業招攬及核保理賠辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390042"
+        },
+        {
+          "label": "個人資料保護法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=I0050021"
+        },
+        {
+          "label": "第一銀行徵授信經驗行員招募",
+          "href": "https://www.firstbank.com.tw/sites/2026recruit/"
+        }
+      ]
+    },
+    {
+      "id": "license",
+      "title": "招攬資格與登錄原證",
+      "links": [
+        {
+          "label": "保險業務員管理規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390016"
+        },
+        {
+          "label": "壽險公會人身保險業務員資格測驗",
+          "href": "https://www.lia-roc.org.tw/list_article?article_content=167"
+        },
+        {
+          "label": "壽險公會登錄與註銷",
+          "href": "https://www.liaroc.org.tw/list_article?article_content=153&menu_title=%E7%99%BB%E9%8C%84%E8%88%87%E8%A8%BB%E9%8A%B7&sm_mark=Yes"
+        },
+        {
+          "label": "保代公會各類保險業務員測驗",
+          "href": "https://www.ciaa.org.tw/ctest.aspx"
+        },
+        {
+          "label": "壽險公會個人資格測驗入口",
+          "href": "https://www.lia-roc.org.tw/list_article?article_content=147"
+        }
+      ]
+    }
+  ]
+}

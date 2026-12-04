@@ -1,0 +1,582 @@
+{
+  "pairId": "cleaners-of-vehicles-and-equipment-vs-maids-and-housekeeping-cleaners",
+  "locale": "en",
+  "title": "Vehicle Cleaners vs. Housekeeping Cleaners: Clean a Vehicle or Prepare a Room?",
+  "shortTitle": "Vehicle Cleaners vs. Housekeeping Cleaners",
+  "description": "Compare vehicle cleaning and housekeeping work, pay, training and practical handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A municipal truck needs its muddy wheels and exterior cleaned. Across town, a hotel room is waiting for turnover, but the only note says the proposed product has a green label. The first worker needs to know the wash area's process and drainage. The second needs the room instructions and actual product information. A cleaning request describes work to be done; it does not prove a vehicle is finished or a room ready for a guest.\n\nCleaners of vehicles and equipment work on vehicles, machinery and other equipment. Maids and housekeeping cleaners clean rooms, furnishings and related spaces in hotels, homes or other settings. Both can use cloths and cleaning products, stand or move for long periods and follow a sequence. The objects, customer expectations, privacy considerations and site procedures can differ substantially.\n\nFermatMind ranks the occupational interest vectors as Holland RCI for vehicle cleaners and Holland RCS for housekeeping cleaners. O*NET separately publishes RC for each occupation. These patterns describe interests, not training or permission to enter a worksite.\n",
+    "roleA": {
+      "badgeTitle": "Vehicle and equipment cleaner",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Vehicle cleaner, fleet washer, detailer",
+      "keywords": "Vehicle, wash, surfaces, handoff"
+    },
+    "roleB": {
+      "badgeTitle": "Housekeeping cleaner",
+      "riasecLabel": "Holland RCS",
+      "aliases": "Housekeeper, room attendant, housekeeping cleaner",
+      "keywords": "Room, linen, turnover, surfaces"
+    },
+    "interviewBoundaryTitle": "What does the role involve?",
+    "interviewBoundaryQuestions": [
+      "Who provides product information and confirms work instructions?",
+      "How are workload, breaks and requests for help handled?"
+    ],
+    "riasecBoundaryNote": "FermatMind vector rankings and O*NET interest codes describe interests, not qualifications."
+  },
+  "topology": {
+    "title": "One guest shuttle, two work stages",
+    "summary": "In a simulated hotel operation, a guest shuttle needs an exterior clean and its passenger compartment needs turnover.",
+    "ariaLabel": "Guest shuttle cleaning handoff",
+    "leftZoneTitle": "Vehicle cleaner",
+    "leftSteps": [
+      {
+        "title": "Record",
+        "detail": "Identify the shuttle and exterior wash request."
+      },
+      {
+        "title": "Check",
+        "detail": "Ask about washwater and the approved procedure."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Send the vehicle status and open questions to the housekeeper and lead."
+      }
+    ],
+    "centerZoneTitle": "Shared shuttle",
+    "upperBridge": {
+      "title": "Handoff",
+      "line1": "The housekeeper receives the exterior status for the same vehicle.",
+      "line2": "Exterior cleaning does not establish interior readiness."
+    },
+    "lowerBridge": {
+      "title": "Acceptance",
+      "line1": "Responsible leads resolve concerns under site procedures.",
+      "line2": "Only authorized staff decide whether to release the shuttle."
+    },
+    "rightZoneTitle": "Housekeeping cleaner",
+    "rightSteps": [
+      {
+        "title": "Receive",
+        "detail": "Read the vehicle status and interior turnover request."
+      },
+      {
+        "title": "Report",
+        "detail": "Identify an unknown product and ask the lead."
+      },
+      {
+        "title": "Return",
+        "detail": "Send interior status and open questions to the lead."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "The shared skill is making a result dependable for the next person. A customer or fleet team needs to know which vehicle is ready; a front desk or household needs a clear status for a space. In both jobs, a worker may need to report damage, an unclear instruction or an unavailable product. Ask who checks the work, who answers questions and whether employees have enough time and equipment to follow the actual process.",
+    "roleAColumn": "Vehicle and equipment cleaner",
+    "roleBColumn": "Housekeeping cleaner",
+    "expandButtonLabel": "Show 3 more rows: work cost, entry and authority",
+    "collapseButtonLabel": "Hide 3 rows: work cost, entry and authority",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main assignment",
+        "roleA": "A vehicle, machine or specified equipment surfaces.",
+        "roleB": "A room, furnishings, bathroom or other assigned interior space.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Finished handoff",
+        "roleA": "The requested item is checked and handed to the customer or fleet team.",
+        "roleB": "The assigned space is checked and its status reported under the employer's process.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Brushes, cloths, hoses, vacuums or a wash system, depending on the site.",
+        "roleB": "Cloths, carts, vacuums, mops, linens and products supplied for the task.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Coordination",
+        "roleA": "Other cleaners, customers, fleet staff or a wash lead.",
+        "roleB": "Other housekeepers, a supervisor, front desk or occupants, depending on the setting.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Interruption",
+        "roleA": "An unexpected vehicle condition or unknown washwater route changes the plan.",
+        "roleB": "A room is occupied, an item is damaged or the required product is unclear.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Bending, repetition, water and potentially outdoor conditions.",
+        "roleB": "Room-to-room movement, repetition, lifting supplies and time pressure.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Entry",
+        "roleA": "Ask about paid instruction, vehicle movement and approved wash equipment.",
+        "roleB": "Ask about paid instruction, room access, products, privacy and the number of rooms assigned.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A work ticket does not prove a drain is appropriate for washwater.",
+        "roleB": "A green product name does not establish safety or authorize a room for occupancy.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Preparing a guest shuttle",
+    "summary": "A simulated hotel operation is preparing one guest shuttle. A vehicle cleaner receives an exterior wash request, and a housekeeping cleaner is assigned its passenger-area turnover. The wash-bay drain destination and a green-labeled product’s identity are unknown. The scenario illustrates a possible shared assignment; actual duties depend on the employer.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "The cleaner hands the housekeeper a paper exterior-status note for the same shuttle and reports the drainage question to the wash lead. The housekeeper records passenger-area status and asks the housekeeping lead for product instructions. Neither note certifies the other worker’s result.",
+    "triggerCaveat": "No actual washing, product use, room entry, vehicle operation or release is authorized.",
+    "rows": [
+      {
+        "stage": "Exterior status",
+        "roleLabel": "Vehicle cleaner",
+        "tone": "roleA",
+        "verifiedFacts": "An exterior wash is requested for the shuttle.",
+        "openGaps": "The drain destination and approved wash procedure are unknown.",
+        "actionAndApproval": "Pass the exterior-status note to the housekeeper and raise the drain question with the wash lead."
+      },
+      {
+        "stage": "Interior status",
+        "roleLabel": "Housekeeping cleaner",
+        "tone": "roleB",
+        "verifiedFacts": "A green-labeled product is mentioned for a passenger-area turnover.",
+        "openGaps": "Its identity, label and the site procedure are unknown.",
+        "actionAndApproval": "Record interior status and seek the housekeeping lead’s product instructions."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Conditions before shuttle release",
+    "recoveryAcceptanceCriteria": "The responsible leads resolve open issues under the actual workplace procedures and check their own assigned work. The authorized operation determines whether the exterior and passenger area meet its requirements before releasing the shuttle. Paper notes do not prove cleanliness, safety or compliance.",
+    "defenseLayerNote": "EPA’s municipal washing guidance addresses washwater; OSHA/NIOSH distinguishes cleaners and disinfectants and says a green name alone does not establish safety. Neither source certifies this simulated site."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and state examples",
+    "summary": "Compare employee wages and the actual activity covered by each state rule.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual wages at the 10th, 25th, median, 75th and 90th percentiles are $27,380, $30,420, $35,830, $41,040 and $47,610 for vehicle and equipment cleaners. For maids and housekeeping cleaners the same points are $27,640, $30,350, $35,510, $39,590 and $48,570. The national medians differ by $320, while the housekeeping 90th percentile is above the vehicle-cleaner 90th percentile. The distributions overlap and do not predict either person's offer.\n\nOEWS includes tips and certain commissions and production bonuses in its straight-time employee wage concept. It excludes employer benefit costs, self-employment earnings, overtime, shift differentials and nonproduction bonuses. Ask whether an offer guarantees paid hours, how tips are distributed, which travel or preparation time is paid, and what benefits are available. A small difference between national medians can be less important to your budget than the actual schedule or commute.\n\nFor a five-year scenario, multiply the offered base rate by realistic paid hours and subtract net course costs, fees and borrowing costs if they apply to your plan. List transportation, uniforms, taxes and health coverage separately. Compare a paid training shift with unpaid preparation and model a week with fewer scheduled hours. A national annual estimate does not guarantee a full-time schedule, a particular starting rate or advancement. For illustration, five paid years at $32,000 less $1,000 fees yields $159,000 gross wages less fees; four paid years at $35,000 after one unpaid year, less $2,000 fees, yields $138,000 on the same limited basis. These invented scenarios omit taxes, benefits, living expenses and wage changes; they are not after-tax income or actual offers.",
+    "certs": [
+      {
+        "name": "California car-washing business registration",
+        "officialScope": "In California, the Department of Industrial Relations describes registration for covered car-washing and polishing businesses and lists exceptions for specified activities and employers. This is a business-level requirement with defined scope, not an individual license held by every cleaner. Someone planning a business should check its actual services, employees and current state and local requirements with the responsible agencies.",
+        "workplaceBoundary": "Registration concerns covered businesses and exceptions, not a universal individual license.",
+        "verificationTips": "Ask the state about the business’s actual services.",
+        "officialLinks": [
+          {
+            "label": "California car wash registration",
+            "href": "https://www.dir.ca.gov/dlse/instructions.html"
+          }
+        ]
+      },
+      {
+        "name": "Washington isolated employee protections",
+        "officialScope": "Washington's Labor and Industries guidance describes protections for covered isolated employees, including certain hotel and motel housekeepers, and employer obligations involving a panic button and other measures. The definition depends on the actual job and working conditions; it is not a universal individual housekeeping license. A candidate can ask a Washington employer how workers summon help, how incidents are reported and whether the role falls within the current rule. Check the agency's current guidance for the specific situation.",
+        "workplaceBoundary": "Coverage depends on the workplace and isolated working conditions.",
+        "verificationTips": "Ask the employer and agency about the specific role and current rule.",
+        "officialLinks": [
+          {
+            "label": "Washington isolated worker rule",
+            "href": "https://app.leg.wa.gov/wac/default.aspx?cite=296-137&full=true"
+          },
+          {
+            "label": "Washington isolated employee guide",
+            "href": "https://www.lni.wa.gov/forms-publications/F417-287-000.pdf"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the job",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Training",
+        "question": "What product, equipment and reporting training is paid?"
+      },
+      {
+        "label": "Workload",
+        "question": "How are turnover time and breaks scheduled?"
+      },
+      {
+        "label": "Help",
+        "question": "How does a worker report a concern or summon help?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper portfolio",
+    "summary": "Choose one track and keep the public sources with your notes. Use simulated tickets; these activities do not authorize washing, room entry, chemical handling or a decision about a real site.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Vehicle cleaning",
+        "badge": "Vehicle",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's vehicle-cleaner Tasks. Draft a simulated wash ticket that names an item, requested surfaces, quality check and a person to contact about an unexpected condition. Mark the work as requested, not completed."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read EPA's municipal vehicle-washing fact sheet. Draw a paper wash-bay diagram with an unknown drain destination. Write two questions for the lead about site procedure and explain why general guidance cannot prove compliance."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California's car-washing and polishing registration page. Make a card distinguishing covered business registration from individual employee training and list two exceptions that a prospective owner must verify with the state."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the O*NET wage table to compare two simulated wash-job offers with different hourly rates and paid hours. Ask about weather, vehicle movement, breaks and benefits, and show a five-year gross-pay scenario with labeled assumptions."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Housekeeping",
+        "badge": "Room",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's housekeeping Tasks. Make a simulated room-turnover list showing the room identifier, requested tasks, who may report status and an unresolved product question. Do not enter a real room or use a product."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the OSHA/NIOSH cleaning-chemicals information sheet. Write a paper comparison of a cleaner and a disinfectant, explain why a green name does not establish safety, and identify the actual label and site instructions as missing."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read Washington L&I's isolated-employee guidance and current WAC 296-137. Write questions about the definition of a covered isolated worker, emergency communication and the employer's responsibilities. Do not assume every housekeeper meets the same definition."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use O*NET's housekeeping wage table to compare two simulated offers with different hours, travel and benefits. Ask about paid travel between locations, room workload, training and access to help; calculate a second scenario with fewer hours."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the working day",
+    "summary": "A wash operation may organize work around appointments, fleet arrivals or a queue of vehicles. A cleaner may inspect the assigned exterior, wash surfaces with approved tools and report an unexpected mark or missing instruction. Some jobs involve moving vehicles, customer interaction or outdoor work; others are limited to particular equipment. Ask about the pace, breaks, weather, water exposure, protective equipment and who resolves a disagreement about a completed vehicle.\n\nA hotel housekeeper may move a cart between rooms, change linens, clean surfaces and report a room's status. A private-home role can involve a different relationship with the occupant and different travel between locations. Workload, room size and the amount of time per assignment matter, as do privacy and safety when working alone. Ask how many rooms or locations are assigned, whether travel between sites is paid, how supplies are replenished and what happens when a room requires extra work.\n\nThe handoff also carries information about property and privacy. A vehicle cleaner may find personal items in a car; a hotel housekeeper may encounter belongings in an occupied room. Ask the employer how to report found property, secure work records and avoid sharing customer or guest details. A worker should not assume that a convenient photo or message is permitted. Those policies differ by workplace, so request the actual instructions during training.\n\nThe roles can share attention to detail and a habit of reporting what was not completed. Changing from housekeeping to vehicle cleaning requires learning vehicle surfaces, water management and customer-property procedures. Moving from vehicle work into rooms requires learning access, privacy, linen and room-status procedures. Neither direction automatically grants product-specific training or the authority to decide that a space is ready. An employer should explain the actual work before a new hire starts.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Exterior check",
+        "summary": "Identify the requested vehicle surfaces.",
+        "interviewQuestions": [
+          "Who checks the finish?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Room status",
+        "summary": "Track a turnover request.",
+        "interviewQuestions": [
+          "Who marks the room ready?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Washwater",
+        "summary": "Ask where a drain leads.",
+        "interviewQuestions": [
+          "Who provides site instructions?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Product information",
+        "summary": "Identify a product and its label.",
+        "interviewQuestions": [
+          "Who supplies the safety data sheet?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Weather",
+        "summary": "Ask about wet and outdoor work.",
+        "interviewQuestions": [
+          "What equipment is provided?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Turnover",
+        "summary": "Ask about pace and workload.",
+        "interviewQuestions": [
+          "How are breaks scheduled?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask who moves customer vehicles.",
+        "interviewQuestions": [
+          "Is training paid?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Isolated work",
+        "summary": "Ask how a worker summons help.",
+        "interviewQuestions": [
+          "Which protections apply to this role?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who checks the finished work and handles a product concern?"
+    ],
+    "crossTrackNote": "Paper notes do not authorize entry or chemical use.",
+    "offlinePrintHint": "Bring these questions to the hiring team."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try two paper handoffs",
+    "summary": "Spend about five minutes on one track. Read EPA’s washwater section and OSHA/NIOSH’s page 1 product definitions and green-label note, plus your O*NET tasks.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "EPA municipal washing",
+        "href": "https://www.epa.gov/system/files/documents/2021-11/bmp-municipal-vehicle-and-equipment-washing.pdf",
+        "note": "Washwater and storm drains."
+      },
+      {
+        "label": "OSHA/NIOSH cleaning chemicals",
+        "href": "https://www.cdc.gov/niosh/docs/2012-126/pdfs/2012-126.pdf#page=1",
+        "note": "Product purposes and green labels."
+      },
+      {
+        "label": "Vehicle cleaner tasks",
+        "href": "https://www.onetonline.org/link/details/53-7061.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Housekeeping tasks",
+        "href": "https://www.onetonline.org/link/details/37-2012.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "Two unrelated simulated tickets await a note. Municipal truck ticket W-4 requests an exterior wash and reports dirt on the wheels; drain destination and approved wash process are unknown. Hotel room ticket H-8 requests turnover and mentions a green-labeled product, but its identity, label, required surface treatment and site procedure are missing. Lead Morgan Lee approves paper notes; each writer corrects their own. No actual washing, mixing, disinfecting, room entry or product handling is authorized.",
+    "taskA": {
+      "title": "Track A · Wash note",
+      "instruction": "Write Lee a vehicle-cleaner note identifying W-4, the exterior wash and dirty wheels. Cite an EPA washwater concern and an O*NET task, give two missing site inputs and explain why a request proves neither vehicle completion nor drain destination or compliance."
+    },
+    "taskB": {
+      "title": "Track B · Room note",
+      "instruction": "Write Lee a housekeeping note identifying H-8 and the reported green label. Use the OSHA/NIOSH sheet to distinguish the purpose of a cleaner from a disinfectant and explain the green-name limit. Cite an O*NET housekeeping task, give two missing product or site inputs, distinguish Lee's paper approval from writer correction and explain why the sheet cannot select a product or approve occupancy."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common checks and your chosen track checks.",
+    "rubricItems": [
+      "Common: Address Lee, identify the ticket and request, cite the relevant source and O*NET task, provide two missing inputs and escalate gaps.",
+      "Common: Lee approves the paper note and the writer corrects it. No actual washing, mixing, disinfecting, room entry or product handling is authorized.",
+      "Track A: Identify W-4, exterior wash and dirty wheels; state completion, drain and compliance limits.",
+      "Track B: Identify H-8 and green label; explain cleaner and disinfectant purposes, green-name limit and product-selection and occupancy limits."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: W-4 requests an exterior municipal truck wash and reports dirty wheels. EPA says washwater can carry pollutants; O*NET includes cleaning vehicles. We need the drain destination and approved wash procedure. A ticket proves neither completion, drainage nor site compliance. Escalate gaps. Lee approves this paper note; its writer corrects it. No washing, mixing, disinfecting, room entry or product handling is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "To Morgan Lee: H-8 requests room turnover and mentions a green-labeled product. OSHA/NIOSH says cleaners remove dirt, disinfectants destroy or inactivate infectious microorganisms, and a green name alone does not prove safety. O*NET includes cleaning guest rooms. We need product identity and label, plus the room procedure. This sheet cannot select a product or approve occupancy. Escalate gaps. Lee approves this paper note; its writer corrects it. No washing, mixing, disinfecting, room entry or product handling is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Vehicle Cleaners",
+        "href": "/en/career/jobs/cleaners-of-vehicles-and-equipment"
+      },
+      {
+        "label": "Housekeeping Cleaners",
+        "href": "/en/career/jobs/maids-and-housekeeping-cleaners"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher national median?",
+      "answer": "May 2025 OEWS reports $35,830 for vehicle and equipment cleaners and $35,510 for maids and housekeeping cleaners, a difference of $320. These are national employee estimates, not a prediction of an individual's pay."
+    },
+    {
+      "id": "2",
+      "question": "Do the wage distributions overlap?",
+      "answer": "Yes. The housekeeping 90th percentile is $48,570, above the vehicle-cleaner 90th percentile of $47,610; their other points also overlap. Percentiles describe groups and do not promise any worker a particular rate or promotion."
+    },
+    {
+      "id": "3",
+      "question": "Does OEWS include tips or overtime?",
+      "answer": "Tips and certain commissions and production bonuses are included; overtime, shift differentials, self-employed earnings and nonproduction bonuses are excluded. Ask how an actual employer handles tips, travel, premiums and benefits."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare offers and advancement?",
+      "answer": "Compare same-city, same-level offers using guaranteed hourly base, paid hours, tips or bonuses, overtime, benefits and training separately. Multiply an hourly rate by guaranteed weekly hours and paid weeks; do not treat variable tips as guaranteed. Ask how quality checks, room responsibilities and lead duties affect the employer’s grade and raises. If a role mostly repeats a single task, request an example assignment and ask whether training offers quality review, guest handoff or supervised lead work. Written duties and a promotion path matter more than a national percentile."
+    },
+    {
+      "id": "5",
+      "question": "Does either job always require a license?",
+      "answer": "Requirements depend on the work and location. California's example concerns registration for covered car-washing businesses, while Washington's example concerns protections for certain isolated workers. Neither establishes a universal personal license for every worker in these occupations."
+    },
+    {
+      "id": "6",
+      "question": "Which is more physical?",
+      "answer": "Both can involve standing, reaching, lifting and repetitive work, but vehicle size, room workload, equipment and staffing differ. Ask the employer about the actual assignment, breaks and equipment rather than assuming one title is easier for everyone."
+    },
+    {
+      "id": "7",
+      "question": "Does a green label mean a product is safe?",
+      "answer": "OSHA/NIOSH says a green name alone does not ensure safety. The actual product, label, hazard information and employer's procedures matter. A general article cannot choose a product for a specific vehicle or room."
+    },
+    {
+      "id": "8",
+      "question": "What can AI change in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public cleaning procedure; this does not establish that an employer uses the product. Verify the original instructions, room or vehicle status and any missing information with the responsible person. A generated summary does not authorize physical work, product use or a room release, and cannot establish that a site is safe."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Official occupational, safety and state sources",
+      "links": [
+        {
+          "label": "Vehicle cleaner tasks",
+          "href": "https://www.onetonline.org/link/details/53-7061.00"
+        },
+        {
+          "label": "Housekeeping tasks",
+          "href": "https://www.onetonline.org/link/details/37-2012.00"
+        },
+        {
+          "label": "Cleaner wages",
+          "href": "https://www.onetonline.org/link/localwages/53-7061.00"
+        },
+        {
+          "label": "Housekeeping wages",
+          "href": "https://www.onetonline.org/link/localwages/37-2012.00"
+        },
+        {
+          "label": "BLS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "EPA municipal washing",
+          "href": "https://www.epa.gov/system/files/documents/2021-11/bmp-municipal-vehicle-and-equipment-washing.pdf"
+        },
+        {
+          "label": "OSHA/NIOSH cleaning chemicals",
+          "href": "https://www.cdc.gov/niosh/docs/2012-126/pdfs/2012-126.pdf"
+        },
+        {
+          "label": "California car wash registration",
+          "href": "https://www.dir.ca.gov/dlse/instructions.html"
+        },
+        {
+          "label": "Washington isolated worker rule",
+          "href": "https://app.leg.wa.gov/wac/default.aspx?cite=296-137&full=true"
+        },
+        {
+          "label": "Washington worker guide",
+          "href": "https://www.lni.wa.gov/forms-publications/F417-287-000.pdf"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

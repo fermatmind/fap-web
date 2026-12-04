@@ -1,0 +1,651 @@
+{
+  "pairId": "eligibility-interviewers-government-programs-vs-loan-interviewers-and-clerks",
+  "locale": "en",
+  "title": "Eligibility Interviewers vs. Loan Interviewers and Clerks: Which File Would You Rather Build?",
+  "shortTitle": "Eligibility Interviewers vs. Loan Interviewers and Clerks",
+  "description": "Compare public benefits casework with loan intake, pay, entry requirements and a practical paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A person brings a pay stub to two appointments. One interviewer checks what a public assistance program needs to assess the household; another gathers evidence for a lender's loan file. The first may determine benefits within delegated program authority. The second may verify documents and send a file to underwriting, but a clerk's title does not itself grant authority to approve credit. Pick the work by the decision and handoff you want to support, not by the fact that both roles ask about income.",
+    "roleA": {
+      "badgeTitle": "Eligibility Interviewers, Government Programs",
+      "riasecLabel": "Holland CSE",
+      "aliases": "Eligibility worker; benefits eligibility interviewer",
+      "keywords": "SNAP, household evidence, case record, program rules"
+    },
+    "roleB": {
+      "badgeTitle": "Loan Interviewers and Clerks",
+      "riasecLabel": "Holland CES",
+      "aliases": "Loan interviewer; loan clerk",
+      "keywords": "Loan application, disclosures, document verification, underwriting"
+    },
+    "interviewBoundaryTitle": "Ask who decides",
+    "interviewBoundaryQuestions": [
+      "Will I determine benefit eligibility, prepare recommendations, or collect the evidence for someone else?",
+      "Will I gather loan documents only, or also explain terms, and who makes the credit decision?"
+    ],
+    "riasecBoundaryNote": "Holland labels show each role’s top three interest dimensions. The separate O*NET interest codes are CSE and CES respectively. Interests are a way to explore tasks, not proof of ability, qualification or hiring."
+  },
+  "topology": {
+    "title": "One applicant, two separate decisions",
+    "summary": "Imagine the same person applies for SNAP and a mortgage at separate organizations. A pay stub may be relevant to both, but each organization asks its own questions, follows its own rules and must have a lawful basis to use information. This is a fictional comparison, not an instruction to transfer a real file.",
+    "ariaLabel": "Benefits and loan records follow separate routes from intake to authorized decision.",
+    "leftZoneTitle": "Benefits case",
+    "leftSteps": [
+      {
+        "title": "Identify the program",
+        "detail": "Record the application, household and relevant dates without assuming a prior loan review answers the program questions."
+      },
+      {
+        "title": "Interview and verify",
+        "detail": "Identify relevant evidence, missing facts and the rules that govern the particular program."
+      },
+      {
+        "title": "Record and route",
+        "detail": "Document the case; a worker with delegated authority makes or reviews the program decision."
+      }
+    ],
+    "centerZoneTitle": "Income evidence",
+    "upperBridge": {
+      "title": "Separate purpose",
+      "line1": "Program documentation",
+      "line2": "Loan file documentation"
+    },
+    "lowerBridge": {
+      "title": "Separate authority",
+      "line1": "No automatic sharing",
+      "line2": "No borrowed decision"
+    },
+    "rightZoneTitle": "Loan file",
+    "rightSteps": [
+      {
+        "title": "Receive application",
+        "detail": "Identify the loan product and lender requirements, not just the applicant’s stated amount."
+      },
+      {
+        "title": "Check the file",
+        "detail": "Compare dates, fields and attachments; note discrepancies without treating an estimate as approval."
+      },
+      {
+        "title": "Send for review",
+        "detail": "Route the documented file to the lender’s assigned reviewer and record open items."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before the title",
+    "summary": "Both roles gather financial information, but the records support different decisions. Compare deliverables, authority and conditions before comparing titles.",
+    "roleAColumn": "Eligibility Interviewers, Government Programs",
+    "roleBColumn": "Loan Interviewers and Clerks",
+    "expandButtonLabel": "Show 3 more rows: Entry and transition, Employers and business context, Evidence of readiness",
+    "collapseButtonLabel": "Hide the extra 3 dimensions",
+    "rows": [
+      {
+        "id": "row-0",
+        "dimension": "Deliverable",
+        "roleA": "A case record links household facts, verification, program rules and a status or recommendation. Where the position is delegated authority, the worker may determine eligibility or assistance; another agency arrangement may require review.",
+        "roleB": "A lender file contains application information, supporting documents and a record of unresolved questions. The clerk may submit a recommendation for underwriting, while the designated credit authority makes the decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-1",
+        "dimension": "Work object and cycle",
+        "roleA": "The object is a household and a particular public program. Intake, change reporting and recertification can require different information and time periods; a benefit is not a loan to be repaid.",
+        "roleB": "The object is a proposed credit transaction. Consumer, property and loan terms matter, and an application can move through intake, review, disclosures and closing with different people responsible at each stage.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Authority and handoff",
+        "roleA": "A public agency assigns who can interview, make a determination, review an exception and issue a notice. Record what is known and refer a question when the answer requires authority or facts you do not have.",
+        "roleB": "The clerk’s task can stop at collecting and verifying records. A loan officer, underwriter or other authorized lender representative has its own assigned scope. A Loan Estimate does not prove approval.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Frontline tools and material",
+        "roleA": "A case management system, application, pay evidence, household composition and the relevant SNAP or other program rules let the interviewer trace a decision. A date and source matter as much as the number typed into a field.",
+        "roleB": "A loan application, document checklist, Loan Estimate, Closing Disclosure and lender workflow support file review. Compare a document’s issue date and version before treating two figures as contradictory.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Environment and friction",
+        "roleA": "A county or state role can involve desk work, telephone or in-person interviews, deadlines and difficult conversations with people facing urgent needs. Ask how the employer handles language access, escalations and protected case information.",
+        "roleB": "A lender role can involve desk work, client contact, detailed document checks and changing application or closing deadlines. Ask about volume, staffing, customer contact and whether the job includes evenings; a title alone does not establish a schedule.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Entry and transition",
+        "roleA": "BLS identifies high school or equivalent as typical entry education and moderate-term on-the-job training for the occupation. The actual agency may set additional education, screening or experience requirements.",
+        "roleB": "BLS identifies high school or equivalent as typical entry education and short-term on-the-job training. Moving from benefits work transfers interviewing and record discipline; learn credit-file terminology and the lender’s authorization limits.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-6",
+        "dimension": "Employers and business context",
+        "roleA": "State and county public agencies administer programs under distinct federal and state rules. Staffing, case mix and budget conditions vary by jurisdiction. An individual vacancy proves a job exists, not a frequency or stability guarantee.",
+        "roleB": "Banks, credit unions and other lenders organize intake, processing and underwriting in different ways. Applications and closing needs can change with the employer’s products and business conditions; ask which part of the process your offer covers.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Evidence of readiness",
+        "roleA": "A fictional case note can show a program, period, source, missing information and an escalation. Label it practice; never place an actual applicant’s personal record into a portfolio.",
+        "roleB": "A fictional handoff can show a document list, version, discrepancy and assigned reviewer. A well-organized file does not establish creditworthiness, confer origination authority or replace the employer’s training.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The same pay stub does not settle both files",
+    "summary": "In this fictional example, a benefit applicant and loan applicant are the same person. Each organization has a separate application and an incomplete income record.",
+    "triggerLabel": "Pause point: ",
+    "triggerBody": "The benefit file contains one pay period; the lender asks for documentation for a different period. The record does not establish current income or permission to share it.",
+    "triggerCaveat": "A missing document is not proof of ineligibility or credit denial.",
+    "rows": [
+      {
+        "stage": "Benefits interview",
+        "roleLabel": "Eligibility interviewer",
+        "tone": "roleA",
+        "verifiedFacts": "The fictional program file contains one pay record.",
+        "openGaps": "Household composition, other income, the relevant period and verification remain open.",
+        "actionAndApproval": "Record the source and request information under the agency procedure. An agency worker with delegated authority decides the program outcome."
+      },
+      {
+        "stage": "Loan intake",
+        "roleLabel": "Loan clerk",
+        "tone": "roleB",
+        "verifiedFacts": "The lender file needs its own documented period.",
+        "openGaps": "The loan product, other documents and current lender requirements are unknown.",
+        "actionAndApproval": "Record the missing item and use the lender’s authorized request channel. Refer the file to its assigned underwriter or reviewer."
+      },
+      {
+        "stage": "Separate review",
+        "roleLabel": "Assigned decision makers",
+        "tone": "roleB",
+        "verifiedFacts": "Each organization has a separate record and purpose.",
+        "openGaps": "Neither decision can be inferred from the other organization’s work.",
+        "actionAndApproval": "Each authorized decision maker applies its own rules; sharing, if any, requires a valid basis and the organization’s actual procedure."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What completes the handoff?",
+    "recoveryAcceptanceCriteria": "Each file identifies the relevant period, source, outstanding evidence and responsible reviewer. Once the information is obtained or otherwise resolved under the organization’s rules, the authorized person records a decision. A complete handoff is not itself an award or loan approval.",
+    "defenseLayerNote": "The example uses fictional facts. Do not move personal documents between organizations merely because they concern the same individual."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry costs and credentials",
+    "summary": "Two national occupational distributions provide context for a same-city offer. They cannot predict an individual starting wage.",
+    "salaryHeading": "Read the overlap before subtracting medians",
+    "salaryBody": "The 2025 national annual 90th percentile for loan interviewers and clerks, $69,770, exceeds the 10th percentile for eligibility interviewers, $38,900: individual outcomes overlap. O*NET reproduces BLS OEWS figures for the exact SOC groups. At the 10th, 25th, median, 75th and 90th percentiles, eligibility interviewers earn $38,900, $45,910, $54,210, $63,610 and $74,690; loan interviewers and clerks earn $37,330, $45,120, $50,020, $60,600 and $69,770. These are the same year, national market and annual units, so the $4,190 median difference is arithmetically comparable, but it is not a measured return from changing jobs. O*NET’s transcription was read; the BLS wage spreadsheet was not directly accessible. OEWS covers wage and salary employees and measures straight-time gross pay; overtime, shift differentials, nonproduction bonuses and employer benefits are excluded.\n\nAn agency offer may have a published pay grade, step or negotiated schedule; a lender may quote hourly or salary base and, depending on the actual plan, a bonus. Neither structure is guaranteed by the occupation title. Ask whether case complexity, program knowledge, supervisory responsibility, document quality or the assigned loan function enters the employer’s grading and review. Compare paid training, work hours, leave and benefits along with the wage. Distinguish guaranteed pay from contingent compensation and check the written plan before counting either.\n\nFor two offers in the same city and at the same experience level, convert hourly pay using guaranteed annual hours, then add only documented guaranteed amounts and separately compare benefits, commuting, unpaid time and any training repayment. Both occupations have a high-school-or-equivalent typical entry route in BLS data; a degree is not established as universally necessary. If considering college, compare net tuition after grants, fees, borrowing interest and earnings forgone while studying against paid entry training. For a five-year comparison, model each year’s likely earnings and out-of-pocket education costs using explicit assumptions rather than promising one path wins.",
+    "certs": [
+      {
+        "name": "Federal SAFE Act and supervised loan processing",
+        "officialScope": "Federal rules distinguish residential mortgage loan originators and specified supervised clerical employees; independent contractor processors and underwriters can face separate state licensing requirements.",
+        "workplaceBoundary": "A job title or the word clerk is not a blanket exemption. The product, activities, employment relationship and supervision matter.",
+        "verificationTips": "Read CFPB rules and confirm the employer’s actual activities and state requirements.",
+        "officialLinks": [
+          {
+            "label": "CFPB state licensing rule",
+            "href": "https://www.consumerfinance.gov/rules-policy/regulations/1008/103/"
+          },
+          {
+            "label": "CFPB independent contractor examples",
+            "href": "https://www.consumerfinance.gov/rules-policy/regulations/1008/c/"
+          }
+        ]
+      },
+      {
+        "name": "California mortgage loan originator licensing",
+        "officialScope": "California DFPI describes licensing through NMLS for covered residential mortgage originators, and an exclusion for defined purely administrative or clerical tasks.",
+        "workplaceBoundary": "State licensing, federal registration for certain depository employees and other exceptions are separate questions. A loan interview does not automatically confer authority to offer terms.",
+        "verificationTips": "Check actual duties, employer type and regulator before relying on an exclusion.",
+        "officialLinks": [
+          {
+            "label": "California DFPI MLO guidance",
+            "href": "https://dfpi.ca.gov/regulated-industries/mortgage-loan-originators/about-mortgage-loan-originators/"
+          }
+        ]
+      },
+      {
+        "name": "Texas residential mortgage processing",
+        "officialScope": "Texas distinguishes certain employee processors from independent contractors. The state regulator describes when a residential mortgage loan originator license is required.",
+        "workplaceBoundary": "The regulator says an RMLO license is not required for a W-2 processor who works for an appropriate licensed or registered entity, processes only for that entity and does not advertise services. Its FAQ says a processor paid as an independent contractor must be licensed and sponsored; an independent processing company has separate requirements.",
+        "verificationTips": "Check the product, actual duties, employment relationship, entity and current Texas regulator guidance before relying on any exclusion.",
+        "officialLinks": [
+          {
+            "label": "Texas SML mortgage origination FAQ",
+            "href": "https://www.sml.texas.gov/mortgage-origination/faqs/"
+          }
+        ]
+      },
+      {
+        "name": "Agency hiring and program training",
+        "officialScope": "A government agency sets qualifications and training for its eligibility position; the BLS typical entry category is not a license or a promise of appointment.",
+        "workplaceBoundary": "A training certificate can show a skill, but it does not itself delegate an agency’s benefit determination authority.",
+        "verificationTips": "Read the actual announcement, classification and paid training requirements.",
+        "officialLinks": [
+          {
+            "label": "Siskiyou County eligibility worker example",
+            "href": "https://www.governmentjobs.com/careers/siskiyouca/jobs/newprint/5471919"
+          },
+          {
+            "label": "BLS occupations table",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions that change the offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay",
+        "question": "What is the guaranteed base, pay grade or bonus plan, and what paid hours and benefits are included?"
+      },
+      {
+        "label": "Scope",
+        "question": "Which decisions can a new hire make and which go to an agency reviewer or lender underwriter?"
+      },
+      {
+        "label": "Training",
+        "question": "What paid program or loan training is included, and which duties require separate authorization?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day project",
+    "title": "Build a paper portfolio",
+    "summary": "Choose either track and use public documents with fictional facts. Each week produces a different artifact that another reader can check. This practice is not an application, professional authorization or guarantee of employment.",
+    "tracks": [
+      {
+        "id": "benefits",
+        "title": "Benefits intake track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read California SAWS 1 page 1 and make a one-page application map showing filing, interview, requested information and an unknown. Trace four stages to the form or label them fictional."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Using Texas HHSC application guidance, write six open interview questions and a document checklist for a fictional applicant. Label the program, evidence period and three unknowns; collect no personal information."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compare Texas SNAP interview procedures with the separate TSAP renewal exception in two columns. Identify one rule and one exception, with links and distinct case assumptions. Do not decide a real case."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a fictional case handoff with program, source date, two missing items, next action and the designated decision-maker placeholder. Verify each item against the earlier checklist and retain no real applicant records."
+          }
+        ]
+      },
+      {
+        "id": "loan",
+        "title": "Loan file track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Map the loan amount, interest rate and payment periods on the CFPB H-24(B) Loan Estimate and H-25(B) Closing Disclosure. Cite the form and page for each field, and label the document stage."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Compare sample estimated closing costs of $8,054 with closing costs of $9,712.10, and estimated cash to close of $16,054 with $14,147.26. Calculate each difference, cite both pages and label the causes unknown."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California DFPI’s MLO guidance and draw a scope map for administrative intake, offering terms, supervision and depository registration. Include a separate question about independent contractors under the federal rule."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a simulated loan handoff packet with a cover note, three source-linked checks and an open-question log. Include a responsible reviewer placeholder; do not recommend approval or copy real customer records."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Mark the questions worth investigating. These lists are independent: liking an activity does not require accepting a particular schedule, and neither list scores your suitability.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "o0",
+        "track": "roleA",
+        "label": "Interview without assumptions",
+        "summary": "Ask a clear question and distinguish the applicant’s statement from a verified fact.",
+        "interviewQuestions": [
+          "How do new hires practice interviews and get feedback?"
+        ]
+      },
+      {
+        "id": "o1",
+        "track": "roleA",
+        "label": "Trace a program case",
+        "summary": "Connect a case note to the correct program, evidence period and rule.",
+        "interviewQuestions": [
+          "Who reviews a difficult or incomplete case?"
+        ]
+      },
+      {
+        "id": "o2",
+        "track": "roleB",
+        "label": "Compare file versions",
+        "summary": "Identify the date, document type and unresolved difference in a loan packet.",
+        "interviewQuestions": [
+          "Which documents can a new hire verify and update?"
+        ]
+      },
+      {
+        "id": "o3",
+        "track": "roleB",
+        "label": "Write a lender handoff",
+        "summary": "Separate observed document facts from an underwriting decision.",
+        "interviewQuestions": [
+          "Who receives the file and resolves outstanding questions?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "o0",
+        "track": "roleA",
+        "label": "Applicant conversations",
+        "summary": "Consider potentially stressful conversations about benefits, deadlines and missing information.",
+        "interviewQuestions": [
+          "What support is available for difficult calls and language access?"
+        ]
+      },
+      {
+        "id": "o1",
+        "track": "roleA",
+        "label": "Case queues",
+        "summary": "Consider fixed deadlines and a mix of new applications and reviews.",
+        "interviewQuestions": [
+          "How are cases assigned and escalated when information is missing?"
+        ]
+      },
+      {
+        "id": "o2",
+        "track": "roleB",
+        "label": "Document deadlines",
+        "summary": "Consider the care required to track versions around a transaction.",
+        "interviewQuestions": [
+          "How are changing deadlines and file volume managed?"
+        ]
+      },
+      {
+        "id": "o3",
+        "track": "roleB",
+        "label": "Customer contact",
+        "summary": "Consider the balance between desk review, calls and escalation to lending staff.",
+        "interviewQuestions": [
+          "Which customer questions can a clerk answer without discussing loan terms?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does a completed case or loan handoff look like?",
+      "Who trains new hires and who has decision authority?"
+    ],
+    "crossTrackNote": "A job can combine duties, but check the actual authority and job description before assuming a mixed role.",
+    "offlinePrintHint": "Print or copy your selected questions and take them to an informational interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute file review",
+    "summary": "Choose one track. Work entirely on paper from the published historical sample; no applicant information, real submission, approval or online account is needed. Both tracks use the same fictional mortgage form only as a source of numbers, not as a benefits record.",
+    "publicLinksHeading": "Public sample: ",
+    "publicLinks": [
+      {
+        "label": "CFPB fixed-rate Loan Estimate H-24(B)",
+        "href": "https://files.consumerfinance.gov/f/201403_cfpb_loan-estimate_fixed-rate-loan-sample-H24B.pdf",
+        "note": "PDF page 2 is form page 1; historical illustration, not current terms."
+      }
+    ],
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Offline facts: ",
+    "factSummarySegments": [
+      {
+        "text": "Form page 1 shows sale price $180,000, loan amount $162,000, monthly principal and interest $761.78, mortgage insurance $82 during years 1–7 and no insurance amount in years 8–30, and estimated escrow $206 in both periods. It prints estimated monthly totals of $1,050 and $968. Escrow can change; the form warns other property costs may be payable separately."
+      },
+      {
+        "text": "For this paper exercise only, treat $1,050 as a hypothetical monthly housing expense in a separate benefits intake. Do not infer household income, deductions, benefit amount, eligibility or consent to transfer data. A lender's estimate is not loan approval."
+      }
+    ],
+    "taskA": {
+      "title": "A: Benefits intake note",
+      "instruction": "Calculate the $1,050 monthly illustrative housing amount across 12 months. Write a brief intake note naming its source and period, two missing facts needed for a benefits review, and who must decide under the relevant program's rules."
+    },
+    "taskB": {
+      "title": "B: Loan file handoff",
+      "instruction": "Calculate the difference between the two printed monthly totals, and compare the displayed first-period components with the printed total. Record the period and the change to verify; route any discrepancy to the authorized lender reviewer rather than approving the loan."
+    },
+    "rubricTitle": "Check your work",
+    "rubricHeading": "Each track checks four items",
+    "rubricPassRule": "Choose one track; check both common items plus the two items for that track.",
+    "rubricItems": [
+      "Both: Identify the CFPB historical form and the relevant time period.",
+      "Both: State a missing fact and avoid issuing an eligibility or credit decision.",
+      "Track A: Multiply the illustrative $1,050 per month by 12 and label the result annual, not program income.",
+      "Track A: Name two missing program facts and refer the decision to an authorized agency worker.",
+      "Track B: Calculate the $82 difference between printed monthly estimates and identify the insurance change.",
+      "Track B: Add $761.78 + $82 + $206 = $1,049.78 and flag the printed $1,050 as rounded for review."
+    ],
+    "sampleAnswerALabel": "Benefits sample answer: ",
+    "sampleAnswerA": "The historical CFPB form estimates $1,050 a month for years 1–7; twelve equal months would be $12,600. This is only a paper housing-cost illustration, not household income or an approved deduction. Household composition and program-countable income are unknown; documentation and program rules also need checking. I would record the source and period, request authorized verification, and send the case to the designated agency decision-maker. Neither this multiplication nor a loan disclosure establishes benefit eligibility.",
+    "sampleAnswerBLabel": "Loan sample answer: ",
+    "sampleAnswerB": "The historical CFPB estimate prints $1,050 monthly for years 1–7 and $968 for years 8–30: a difference of $82, matching the removed mortgage-insurance line. The displayed first-period components add to $1,049.78, which rounds to $1,050; the undisplayed precise amounts are unknown, and escrow may change. Actual current documents and the reason for any discrepancy remain unknown. I would note the period and source and route the question to an authorized lender reviewer; this check does not approve a loan or determine program benefits."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Pick the tool that fits your current decision; you do not need to complete every assessment.",
+    "cards": [
+      {
+        "id": "interest",
+        "badge": "Interest",
+        "meta": "Not sure where to start?",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore which activities attract you before comparing job titles.",
+        "purposeHint": "Not sure where to start?",
+        "ctaLabel": "Holland career interest test",
+        "href": "/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "workstyle",
+        "badge": "Work style",
+        "meta": "You have a direction but need conditions",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Consider your work preferences and constraints with the career planning test.",
+        "purposeHint": "You have a direction but need conditions",
+        "ctaLabel": "Career planning test",
+        "href": "/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "You have another pair",
+        "tone": "neutral",
+        "title": "Compare careers",
+        "description": "Compare a different pair of occupations using their own duties and entry paths.",
+        "purposeHint": "You have another pair",
+        "ctaLabel": "Compare careers",
+        "href": "/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Action",
+        "meta": "You are preparing a conversation",
+        "tone": "neutral",
+        "title": "Open worksheet",
+        "description": "Record questions and next actions in a career interest worksheet.",
+        "purposeHint": "You are preparing a conversation",
+        "ctaLabel": "Open worksheet",
+        "href": "/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Eligibility Interviewers, Government Programs",
+        "href": "/career/jobs/eligibility-interviewers-government-programs"
+      },
+      {
+        "label": "Loan Interviewers and Clerks",
+        "href": "/career/jobs/loan-interviewers-and-clerks"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-0",
+      "question": "Which role fits someone who likes helping applicants?",
+      "answer": "Both can involve direct contact. In public benefits you help assemble a program case and may make a delegated determination; in loan intake you help complete a lender file. Compare whether you prefer explaining missing program evidence or tracking a credit application and its disclosures. In both, careful listening and a clear record matter, but neither role should promise an outcome before the authorized review."
+    },
+    {
+      "id": "faq-1",
+      "question": "Can I move between the two careers?",
+      "answer": "Yes, interviewing, verifying dates and writing traceable notes transfer. Learn the receiving organization’s rules before applying those skills: a SNAP household rule does not become a credit rule, and an underwriting checklist does not establish program eligibility. Ask for a training plan, examples of finished records and a clear escalation route. A paper portfolio can demonstrate your approach without exposing an applicant’s information."
+    },
+    {
+      "id": "faq-2",
+      "question": "Do I need a degree or a mortgage license?",
+      "answer": "A degree is not the BLS typical entry requirement for either occupation, although a particular employer can set its own requirements. A residential mortgage license depends on the work, employer and law, not merely a title. Federal rules and California DFPI distinguish covered origination from specified supervised clerical work, while independent contractors can face separate requirements. Public benefits hiring and delegated decision authority are agency-specific."
+    },
+    {
+      "id": "faq-3",
+      "question": "How should I compare pay and progression?",
+      "answer": "Compare a government grade or step with a lender’s guaranteed base and any documented incentive; treat conditional bonuses and employer benefits separately. Check whether complex cases, program knowledge, underwriting support or supervision count toward grading and progression. A job limited to copying data without access to case review or file resolution may reveal less of the core work: ask how responsibilities develop. Normalize written offers to the same city, experience, annual hours and training costs before comparing them."
+    },
+    {
+      "id": "faq-4",
+      "question": "Does a Loan Estimate mean the loan is approved?",
+      "answer": "No. The CFPB says a Loan Estimate describes expected terms and does not itself approve or deny the application. Compare the most recent estimate with the Closing Disclosure where those forms apply, and send questions to the lender or closing agent. These forms do not cover every credit product; the lender’s assigned credit reviewer decides the application."
+    },
+    {
+      "id": "faq-5",
+      "question": "What can automation or AI help with in 2026?",
+      "answer": "Case systems can organize fields and lenders use structured disclosures to present terms. Software can help identify missing fields or bring records together, but the worker must check source dates, recognize incorrect output and escalate unresolved questions. The agency or lender retains its assigned decision responsibility. This does not establish that a particular AI system is accurate or that a given share of jobs will be replaced."
+    },
+    {
+      "id": "faq-6",
+      "question": "Can a benefits decision be reused for a loan?",
+      "answer": "No automatic reuse follows from a shared applicant or pay stub. The organizations can require different periods, information and decision rules. Each must have a valid basis and follow its own procedures before obtaining or sharing information. Record what the relevant file actually contains and ask for the missing evidence through the authorized channel."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "tasks",
+      "title": "Occupation and entry",
+      "links": [
+        {
+          "label": "O*NET eligibility tasks",
+          "href": "https://www.onetonline.org/link/details/43-4061.00"
+        },
+        {
+          "label": "O*NET loan tasks",
+          "href": "https://www.onetonline.org/link/details/43-4131.00"
+        },
+        {
+          "label": "BLS occupations table",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "California eligibility worker sample",
+          "href": "https://www.governmentjobs.com/careers/siskiyouca/jobs/newprint/5471919"
+        }
+      ]
+    },
+    {
+      "id": "forms",
+      "title": "Public forms and program rules",
+      "links": [
+        {
+          "label": "CFPB Loan Estimate sample PDF page 2",
+          "href": "https://files.consumerfinance.gov/f/201403_cfpb_loan-estimate_fixed-rate-loan-sample-H24B.pdf#page=2"
+        },
+        {
+          "label": "CFPB Closing Disclosure sample PDF page 2",
+          "href": "https://files.consumerfinance.gov/f/201403_cfpb_closing-disclosure_cover-H25B.pdf#page=2"
+        },
+        {
+          "label": "California SAWS 1",
+          "href": "https://www.cdss.ca.gov/cdssweb/entres/forms/english/saws_1.pdf"
+        },
+        {
+          "label": "Texas benefit documents",
+          "href": "https://www.hhs.texas.gov/services/questions-about-your-benefits/benefits-application-next-steps"
+        },
+        {
+          "label": "Texas SNAP interview procedure",
+          "href": "https://fhb.hhs.texas.gov/handbooks/texas-works-handbook/a-120-office-procedures"
+        },
+        {
+          "label": "Texas TSAP renewal",
+          "href": "https://www.hhs.texas.gov/services/food/snap-food-benefits/texas-simplified-application-project-tsap-snap-food-benefits"
+        },
+        {
+          "label": "CFPB Loan Estimate explanation",
+          "href": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-loan-estimate-en-1995/"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "National pay sources",
+      "links": [
+        {
+          "label": "O*NET eligibility 2025 wage table",
+          "href": "https://www.onetonline.org/link/localwages/43-4061.00"
+        },
+        {
+          "label": "O*NET loan 2025 wage table",
+          "href": "https://www.onetonline.org/link/localwages/43-4131.00"
+        },
+        {
+          "label": "BLS 2025 OEWS methods page 4",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Licensing and decision boundaries",
+      "links": [
+        {
+          "label": "CFPB state licensing regulation",
+          "href": "https://www.consumerfinance.gov/rules-policy/regulations/1008/103/"
+        },
+        {
+          "label": "CFPB contractor examples",
+          "href": "https://www.consumerfinance.gov/rules-policy/regulations/1008/c/"
+        },
+        {
+          "label": "California DFPI MLO guidance",
+          "href": "https://dfpi.ca.gov/regulated-industries/mortgage-loan-originators/about-mortgage-loan-originators/"
+        },
+        {
+          "label": "CFPB reviewing closing documents",
+          "href": "https://www.consumerfinance.gov/owning-a-home/close/review-documents-before-closing/"
+        },
+        {
+          "label": "Texas SML loan processor licensing FAQ",
+          "href": "https://www.sml.texas.gov/mortgage-origination/faqs/"
+        }
+      ]
+    }
+  ]
+}

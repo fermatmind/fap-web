@@ -1,0 +1,632 @@
+{
+  "pairId": "administrative-services-managers-vs-executive-secretaries-and-executive-administrative-assistants",
+  "locale": "zh-TW",
+  "title": "行政服務經理 vs 主管祕書與行政助理：你想管支援資源，還是把主管決定排進行程？",
+  "description": "比較臺灣總務主管與主管祕書、行政助理的工作。從預算、委外服務、會議改期與決議追蹤，拆開職責、薪酬和實際工作條件。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "主管臨時想改會議時間，行事曆看來空著，但場地和設備廠商已按原時段排班。總務主管要弄清替代場地、費用與廠商的承諾；主管祕書要確認關鍵出席者、通知時點和議程會不會一起變。想負責資源和服務結果，先看行政服務經理。擅長把主管的決定接成一份能照著走的行程與待辦，先看祕書或主管行政助理。",
+    "roleA": {
+      "badgeTitle": "行政服務經理",
+      "riasecLabel": "何倫 ECS",
+      "aliases": "總務主管、行政服務部主管、總務經理。看是否帶人、控預算並負責服務交付。",
+      "keywords": "預算差異、資產、採購、履約驗收"
+    },
+    "roleB": {
+      "badgeTitle": "主管祕書與行政助理",
+      "riasecLabel": "何倫 CES",
+      "aliases": "主管秘書、行政助理、主管助理。另見特助，但須讀工作內容是否偏議程、幕僚或管理。",
+      "keywords": "行事曆委派、會議議程、差旅、議事紀錄、決議追蹤"
+    },
+    "interviewBoundaryTitle": "從一次臨時改期問出責任",
+    "interviewBoundaryQuestions": [
+      "行政服務端：總部搬遷或跨點支援要付額外費用時，誰做方案、誰核准、誰驗收？",
+      "主管辦公室端：兩場會議撞期時，哪些會議可自行協調，哪些要請主管決定，誰能收到原附件？"
+    ],
+    "riasecBoundaryNote": "何倫碼整理工作興趣，不能替代帶人能力、日曆授權、保密要求或職缺篩選條件。"
+  },
+  "topology": {
+    "title": "一場改期，需要兩份能執行的交付",
+    "summary": "行政服務端算改場地、設備與廠商窗口的成本，祕書端整理主管和關鍵出席者的可行時段。換成校務會議，還要留出提案截止與議程確認；換成出差，則需把交通、訪客通知和資料閱讀時間一起排。",
+    "ariaLabel": "行政服務評估場地與支出，主管辦公室追蹤出席、核定通知及決議。",
+    "leftZoneTitle": "行政服務｜算清資源與交付",
+    "leftSteps": [
+      {
+        "title": "盤點限制",
+        "detail": "查場地、設備、人員與合約，找哪一項會因改期增加成本。"
+      },
+      {
+        "title": "交替代方案",
+        "detail": "標明可交付時段、金額與影響，讓有權人員做增加支出的決定。"
+      },
+      {
+        "title": "追對外安排",
+        "detail": "依核准條件通知廠商，保留回覆、交付及驗收材料。"
+      }
+    ],
+    "centerZoneTitle": "同一張改期決策單",
+    "upperBridge": {
+      "title": "總務端交條件",
+      "line1": "場地可用、費用變更及廠商回覆。",
+      "line2": "需要核准的選項先標出。"
+    },
+    "lowerBridge": {
+      "title": "主管辦公室交確認",
+      "line1": "時間、會議主責與可讀的議程。",
+      "line2": "有衝突就回到決策窗口。"
+    },
+    "rightZoneTitle": "祕書與助理｜把決策變成可執行行程",
+    "rightSteps": [
+      {
+        "title": "找出不能缺席的人",
+        "detail": "盤點主管與必要出席者、會前材料及邀請對象。"
+      },
+      {
+        "title": "把衝突帶給主持人",
+        "detail": "把可行時段和未被授權的部分說清，紀錄核定版本。"
+      },
+      {
+        "title": "發通知並追決議",
+        "detail": "以受授權身分更正邀請、核回覆及可見範圍，會後另記責任人和期限。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "管一組服務，或讓主管辦公室有節奏",
+    "summary": "別只看都會排會議或做表格。先抓主要交付，再核主管層級與共享資源是否在你的責任範圍。",
+    "roleAColumn": "行政服務經理",
+    "roleBColumn": "主管祕書與行政助理",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "核心交付",
+        "roleA": "年度費用和預算差異、固定資產台帳、委外服務追蹤與履約驗收材料。主管要能說明一筆支出為何變動、哪個據點需補服務。",
+        "roleB": "主管行事曆、會議議程與資料包、會議紀錄和決議追蹤。會前確保人與資料到位，會後把討論、確認的決議和未決事項分開。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "雇主與工作環境",
+        "roleA": "可查看企業總部、工廠或有多個據點的行政服務部。場地與資產多的職務，要從辦公室動到現場，與廠商、使用單位、財務協作。",
+        "roleB": "科技公司主管辦公室、顧問公司、大學行政機關都有公開分工。高階主管支援可能涉及差旅和外賓，校務行政可重資料陳核與議事流程。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具與材料",
+        "roleA": "ERP 裡的採購、費用與固定資產資料，搭配合約清冊、報修工單及驗收紀錄。重點是金額與實物、責任能從不同表查回同一筆。",
+        "roleB": "Outlook 排程小幫手、行事曆委派、Teams、附件索引和決議追蹤表。自由時段只是線索，會議優先次序、受邀人和附件權限仍需核實。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "真實工作與勸退代價",
+        "roleA": "緊急報修、契約到期或搬遷會打斷手上的預算。跨據點和到場驗收也要算路程。若只想固定做文書，先拿一週工作安排看臨時到場與審核比例。",
+        "roleB": "反覆改期和催資料會切碎工作時間。新通知要追是否已讀，敏感附件要確認收件對象。主管行程跨時區時，先問晚間回覆、備援及代理安排。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "核定與執行",
+        "roleA": "行政服務經理能依分工安排資源、提出費用選項和協調廠商。超過金額或責任權限，要送指定人員。核預算、簽約、驗收與付款可以是不同角色。",
+        "roleB": "祕書可以呈核、依委派通知並整理待辦。議程異動或決議由會議主責確認；外部承諾和支出仍需有權人員。議事錄若屬法定董事會，另有正式簽章。",
+        "defaultVisible": true
+      },
+      {
+        "id": "education",
+        "dimension": "學歷與轉職起點",
+        "roleA": "做過行政承辦可以往服務管理累積，先用一件跨部門配置或預算取捨作品說明。主管職缺再看是否要求帶人和資產或採購經驗。",
+        "roleB": "助理可從實際文書和排程進入。主管秘書的公開樣本可要求大學學歷、年資或英文；拿得出會議和跨單位追蹤作品可具體說明能力。",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycles",
+        "dimension": "工作高峰",
+        "roleA": "年度預算、到期續約、盤點或搬遷帶來集中查核；代班或外點故障時須切換何事先處理。",
+        "roleB": "主管差旅、跨國會議和組織例會有各自的準備窗口。議程要等提案資料、確認後改通知，會後等核定才分送可見附件。",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "相鄰去向",
+        "roleA": "如果想把共用服務擴到多據點，可找設施、共享服務或採購營運。入職前確認哪些成果真的由你負責。",
+        "roleB": "如果喜歡把決定變成行動，可看資深祕書、主管辦公室協調或議事支援。看到特助職缺，先比決策資料、行程和執行分工各占哪一段。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "模擬改期｜空日曆、滿場地和一張待核的報價",
+    "summary": "跨據點營運會議原在上午，主管希望移到下午。原場地時段與設備廠商已約好，但新時段要等採購確認差額。祕書另發現一位必要報告人下午尚未回覆。",
+    "triggerLabel": "收到改期需求：",
+    "triggerBody": "先收到主管的改期偏好，尚未形成核定時間。廠商只回可延後但要加價，場地選項暫留，報告人是否能到仍未知。",
+    "triggerCaveat": "情境內的主持人核定會議安排，支出由有權人員核准；行政服務經理及祕書執行已分派範圍。各雇主須以現行授權為準。",
+    "rows": [
+      {
+        "stage": "成本和場地",
+        "roleLabel": "行政服務經理",
+        "tone": "roleA",
+        "verifiedFacts": "原時段和既有廠商已約；新時段有廠商條件和暫留場地。",
+        "openGaps": "費用是否核准，場地是否可正式使用。",
+        "actionAndApproval": "把報價、場地保留期限和原方案整理出來，請支出核准人處理。未核前不代表企業承諾加價。"
+      },
+      {
+        "stage": "出席與議程版本",
+        "roleLabel": "主管祕書與行政助理",
+        "tone": "roleB",
+        "verifiedFacts": "主持人想改期，原邀請已發，必要報告人未覆。",
+        "openGaps": "必要報告人出席、附件版本及是否替換原邀請。",
+        "actionAndApproval": "先收回覆、等主持人確認。由受委派者更新行事曆和議程通知，檢查原邀請處置和附件權限。"
+      },
+      {
+        "stage": "通知送出及回查",
+        "roleLabel": "兩端協調",
+        "tone": "roleB",
+        "verifiedFacts": "批准後可記場地、費用、主持人與會議日期。",
+        "openGaps": "仍要核廠商和必要出席者是否收到對應更新。",
+        "actionAndApproval": "行政端留回覆和交付；祕書端留新舊通知與接收狀態。不能到齊時帶回主持人判斷。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "新行程什麼時候才算接得住？",
+    "recoveryAcceptanceCriteria": "可確認主持人核定、場地與廠商窗口、費用核准和必要人員回覆。原邀請狀態、更新議程和通知對象追得到。改期若不成立，也要留下原時段是否保留和誰收到資訊。",
+    "defenseLayerNote": "行政服務經理核資源，祕書核人和版本。兩邊分別確認，才能避免行事曆顯示新時間、現場仍按舊單準備。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪酬及任用｜舊職稱和新權責要對齊",
+    "summary": "職稱看起來接近時，薪資容易錯比主管、專業祕書和行政支援。先核直接主管、實際管理範圍和會議分工，再核哪些項是固定、哪些隨工作量變動。",
+    "salaryHeading": "全體及製造業各是多少？",
+    "salaryBody": "勞動部 114 年職類別薪資全體表中，「中階主管（經理）」7 月經常性薪資新臺幣 98,774 元，113 年全年薪資所得 162.5 萬元；「專業秘書」是 55,679 元及 85.9 萬元。製造業行業表總計兩組依序為 101,419 元及 182.1 萬元、57,437 元及 88.0 萬元。比較同一欄時市場、期間和單位相同，全年與月薪則是不同時間、在職條件。中階主管含各式經理，專業秘書也不能代表所有行政助理，不能相減為兩職的實際薪差。\n\n行政服務經理的書面條件可拆本薪、職務加給和考核。跨點支援、夜間施工或廠商應變應與工時處理一起確認。祕書和行政助理則看本薪、職等、年終或考核，以及差旅、雙語會務或晚間支援的另列條件。某些費用是差旅報支，要和受僱報酬分開。\n\n同城同級比較，先將保證給付和保證次數換成年額，再另算績效、加班、可能的津貼。把改期臨時留下、跨時區協調與跨點交通放進一個月實際時段，並核試用、補休和代理。短約用實際可領期間計，避免把有前提的工作獎金當成每月固定。",
+    "certs": [
+      {
+        "name": "行政總務職能與公司授權",
+        "officialScope": "勞動部 iCAP 描述行政庶務職能和產出，可用於工作能力對照。",
+        "workplaceBoundary": "帶人、預算、簽約和履約驗收各有公司分工，具採購或資產課程經驗可支持應徵，但授權額度另查。",
+        "verificationTips": "用實際職缺、錄用條件與授權表核你能決定哪一步。",
+        "officialLinks": [
+          {
+            "label": "勞動部行政總務職能基準 v4",
+            "href": "https://icap.wda.gov.tw/File/datum/104066001v4.pdf#page=2"
+          },
+          {
+            "label": "台灣航業總務徵才",
+            "href": "https://www.taiwanline.com.tw/Recruitment"
+          }
+        ]
+      },
+      {
+        "name": "主管祕書任用與日曆委派",
+        "officialScope": "雇主可列經驗、文書、外語或學歷。Outlook 的委派權限需由符合條件的帳戶實際授與。",
+        "workplaceBoundary": "有權代管行事曆可以依授權排程或回覆。主管的決策、機密資料與議案核定另查授權。",
+        "verificationTips": "請面試方用改期例子示範哪件事可自行排、哪份附件要等同意。",
+        "officialLinks": [
+          {
+            "label": "聯電主管秘書徵才",
+            "href": "https://careers.umc.com/jobin.php?mid=565"
+          },
+          {
+            "label": "Microsoft Outlook 行事曆委派",
+            "href": "https://support.microsoft.com/zh-tw/outlook/sharing/share-and-access-a-calendar-with-edit-or-delegate-permissions-in-outlook"
+          }
+        ]
+      },
+      {
+        "name": "公開發行公司董事會議事錄",
+        "officialScope": "正式董事會議事錄須由會議主席及記錄人員簽名或蓋章。",
+        "workplaceBoundary": "僅適用相應的法定議事場景。安排會議或幫忙彙整不等於擔任正式記錄人員。",
+        "verificationTips": "看到董事會支援，核自己是行政窗口、記錄人員還是正式議事分工的其他角色。",
+        "officialLinks": [
+          {
+            "label": "證交所公開發行公司董事會議事辦法第 17 條",
+            "href": "https://twse-regulation.twse.com.tw/TW/law/DOC01_print.aspx?FLCODE=FL038789&FLNO=17"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把期限、職級和代理寫進聘用紀錄",
+    "interviewChecklistQuestions": [
+      {
+        "label": "工作時間",
+        "question": "需要晚間回覆、接機或支援移點，公司怎麼記工時、補休及事故代理？"
+      },
+      {
+        "label": "責任差異",
+        "question": "有管理加給時對應什麼職權？主管辦公室支援哪位、哪一組人？"
+      },
+      {
+        "label": "升遷",
+        "question": "可不可以從例行處理進到預算差異或正式決議追蹤？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 天作品",
+    "title": "做一組服務統籌作品，或做一組主管辦公室作品",
+    "summary": "任選一軌，每週交不同成果。用公開流程和自造姓名、行程、物品與費用，紙面或試算表即可。",
+    "tracks": [
+      {
+        "id": "services",
+        "title": "行政服務與資源軌",
+        "badge": "總務管理",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交服務盤點表。讀勞動部行政總務職能基準的庶務責任，自造辦公室維護、設備與活動各一例，列需求端、執行方、服務時間、證明。讓別人可以按表找當事角色情境。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交跨點物品調撥單。依台灣航業公開的固定資產任務，放五筆自造設備，寫原地、目的地、保管人與未點收。網頁暫缺時以登錄、保管、盤點與異動四欄起草。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交兩案預算差異便條。參考行政服務主管徵才的年度預算、費用差異與成本改善，把兩種自造租用及支援方案分固定、變動費，標一個須經授權的支出。驗收者要能重算兩案小計。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交驗收與補件清冊。借工程會公開驗收材料的服務、證明、待補和複核欄，把一筆未交證明配置給具名角色。檔案打不開時用上列四欄，附決策權與補件期限。"
+          }
+        ]
+      },
+      {
+        "id": "executive",
+        "title": "主管祕書與行政助理軌",
+        "badge": "議事與追蹤",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交主管辦公室服務界線圖。根據聯電主管秘書徵才，把行程、訪客、呈核和追蹤四類工作寫成誰給資料、你交什麼、誰做決定，至少找出兩個正式對外送件前的確認點。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交一週行事曆與委派矩陣。參考 Microsoft 排程及行事曆委派說明，自造兩跨時區約會、三位出席者，列誰能看、誰可編輯、誰可代回覆。僅用表格，圖上能看出兩個衝突和處理依據。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交會前資料包。從臺大行政會議作業或離線欄「提案、送審、附件、議程、出席」開始，把三份自造提案分已准、待核、待補，排出一份只含能送出的議程。檢查附件和通知對象一致。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交會後決議追蹤表。參照臺大校務會議作業的紀錄確認與保存，對照自造會議紀錄三條：一條已核定、兩條待覆。逐條放確認者、責任人、期限和分送範圍，保留一筆待補資訊。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "用自己的作品和時段各勾一欄",
+    "summary": "技能看能交哪種成果，條件看能不能接受日常節奏。兩欄各選一個面試時必核的題目。",
+    "skillsHeading": "技能｜想做什麼交付",
+    "skillsOptions": [
+      {
+        "id": "budget",
+        "track": "roleA",
+        "label": "能解釋一筆預算差額",
+        "summary": "給出原承諾、新成本與受影響服務，把差異提到核准人面前。",
+        "interviewQuestions": [
+          "下一季度哪筆費用最需和各單位協調？"
+        ]
+      },
+      {
+        "id": "resources",
+        "track": "roleA",
+        "label": "能把服務缺口追到結案",
+        "summary": "核工單、廠商回覆與使用單位驗收。",
+        "interviewQuestions": [
+          "廠商晚到或證明不齊如何留下可查的紀錄？"
+        ]
+      },
+      {
+        "id": "calendar",
+        "track": "roleB",
+        "label": "能處理衝突與時間窗",
+        "summary": "先核必要出席者和主持人，再處理共用行事曆與通知。",
+        "interviewQuestions": [
+          "哪些行程依內部授權能自行改，哪些要問主管？"
+        ]
+      },
+      {
+        "id": "record",
+        "track": "roleB",
+        "label": "能把討論整理成決議與待辦",
+        "summary": "分清誰建議、誰裁定、何時交，維護可查的出處。",
+        "interviewQuestions": [
+          "核定過的正式紀錄由誰保管，後續如何提醒？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜我能接受的工作節奏",
+    "conditionsOptions": [
+      {
+        "id": "site",
+        "track": "roleA",
+        "label": "接受跨點協調與臨時報修",
+        "summary": "把外點交通、廠商等待與驗收時間一起看。",
+        "interviewQuestions": [
+          "有跨點值班時誰代理，平均多久需要到一次？"
+        ]
+      },
+      {
+        "id": "spend",
+        "track": "roleA",
+        "label": "願意把超支和短缺說清楚",
+        "summary": "在預算、人力、服務品質擠壓時做可說明的取捨。",
+        "interviewQuestions": [
+          "費用不足時可提出哪幾種替代方案，由誰拍板？"
+        ]
+      },
+      {
+        "id": "interrupt",
+        "track": "roleB",
+        "label": "接受多次改期和資料催補",
+        "summary": "一些工作在當天臨時進來，仍要讓原通知可追。",
+        "interviewQuestions": [
+          "是否有固定窗口統一接受改期，晚間急件由誰看？"
+        ]
+      },
+      {
+        "id": "private",
+        "track": "roleB",
+        "label": "願意管理敏感日曆和資料",
+        "summary": "讀者可見範圍、外賓接待名單與紀錄不一定相同。",
+        "interviewQuestions": [
+          "公司怎麼分主管辦公室、外部來賓和代理人的存取？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "這份工作最需要口頭來回確認的是哪類事情？",
+      "代理時有哪些資料可以看，哪些必須回到原負責人？"
+    ],
+    "crossTrackNote": "若喜歡同時跑流程與支援主管，可比較管理部綜合職和主管辦公室職缺，先核哪一種交付占主要時間。",
+    "offlinePrintHint": "圈兩條帶去面試，分別要一個工作範例和一個時間安排。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜下午場還不能定案",
+    "summary": "任選一軌，用共用紙面卡寫三行。欄位參考臺大公開會議作業與勞動部行政庶務原件。公司、場地、費用及權限都屬情境設定，不需進入日曆、通知他人或修改任何資料。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "臺大｜行政會議業務",
+        "href": "https://webpageprod-ws.ntu.edu.tw/Download.ashx?icon=.pdf&n=Rmxvdy0wMDEucGRm&u=LzAwMS9VcGxvYWQvNDE3L3JlbGZpbGUvMjk3NjEvMzYzNDAvZmxvdy0wMDEucGRm#page=1"
+      },
+      {
+        "label": "勞動部｜行政總務職能基準 v4",
+        "href": "https://icap.wda.gov.tw/File/datum/104066001v4.pdf#page=2"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "官方材料摘要。會前要核通知、時間、議程、提案與附件；行政作業另有廠商、費用及核准紀錄。\n\n情境中的跨點會議，原定上午十點且已通知。主持人詢問下午兩點能否改期，還沒核定。設備廠商下午可來，新增新臺幣三千元待核，場地暫留，必要報告人乙未回覆。現行議程為第一版。\n\n權責：費用由財務主管依內部授權核准，會議時間由主持人核定；獲委派的祕書才可更新邀請。原通知尚未取消。",
+    "taskA": {
+      "title": "總務軌｜寫資源與支出便條",
+      "instruction": "先列目前已通知時段和下午仍待查的條件。再寫哪筆費用給誰核准，場地與廠商承諾如何處理。"
+    },
+    "taskB": {
+      "title": "祕書軌｜寫改期通知待辦",
+      "instruction": "先列目前已通知時段和下午仍待查的條件。再寫誰核定時間、誰負責通知與核定前的做法。"
+    },
+    "rubricTitle": "展開核對點與雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，共用點加本軌核對點，每軌完成四個核對點。",
+    "rubricItems": [
+      "共用：上午十點已通知，下午兩點尚未核定。",
+      "共用：場地暫留，必要報告人乙未覆。",
+      "A軌：三千元差額交財務主管核准。",
+      "A軌：暫留場地，尚未承諾加價，另記廠商回覆。",
+      "B軌：主持人核定時間，獲委派祕書更新通知。",
+      "B軌：核定前保留原通知與第一版，先追乙的回覆。"
+    ],
+    "sampleAnswerALabel": "總務軌樣答：",
+    "sampleAnswerA": "上午十點已通知，下午兩點待主持人核定。新場地暫留、報告人乙未覆，先記住預留狀態。廠商下午可來但多三千元，交財務主管按授權核准，保留廠商原回覆。未核前不承諾加價，也不把暫留場地寫成已確認的改期，另列場地待回覆。",
+    "sampleAnswerBLabel": "祕書軌樣答：",
+    "sampleAnswerB": "原通知上午十點，下午兩點仍待主持人核定，新場地只暫留且報告人乙未覆。先向乙確認，保留原通知與第一版議程，勿將詢問時間當定案。等主持人核定後，由獲委派祕書更新會議通知，並核對發送對象、時間和資料版本，查原邀請有無處置。"
+  },
+  "tools": {
+    "title": "用一個工具做下一步",
+    "summary": "先看你要理清興趣、工作方式、候選比較，還是面試行動。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "探索方向",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "比較你想做哪類活動",
+        "description": "用興趣向度整理你對組織資源、溝通及文書的偏好。",
+        "purposeHint": "尚未定方向。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對能持續的工作條件",
+        "description": "看看自己偏好的活動、工作方式與環境，再回到兩個職缺的班表。",
+        "purposeHint": "有方向，想核工作條件。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一對",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "把即將投遞的職業放一起",
+        "description": "對照任務、門檻及日常，不只看頭銜相像。",
+        "purposeHint": "已有兩個候選。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "留下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "記下要帶去面試的核對",
+        "description": "寫一件自己要展示的成果，以及一個要問的授權問題。",
+        "purposeHint": "想將觀察留下。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "行政服務經理職業檔案",
+        "href": "/zh-TW/career/jobs/administrative-services-managers"
+      },
+      {
+        "label": "主管祕書與行政助理職業檔案",
+        "href": "/zh-TW/career/jobs/executive-secretaries-and-executive-administrative-assistants"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "title",
+      "question": "「總務行政」也幫主管排會議，怎麼辨認責任？",
+      "answer": "看跨週的主要交付。如果要向各據點協調維護、預算與廠商，偏行政服務。如果重點是主管時間、會前資料核對與會後追蹤，偏祕書或行政助理。混合職先查兩件事各需交誰核准、忙不過來是誰排優先次序。"
+    },
+    {
+      "id": "workstyle",
+      "question": "主管祕書和行政助理工作的深度都一樣嗎？",
+      "answer": "行政助理可支援一個辦公室或專案，主管祕書也可能固定支援特定主管及其內外窗口。聯電公開條件寫有會議、呈核、差旅與英文要求，顧問業另有文件制度和課程支援的樣本。比較時問有幾位主管、議程由誰篩、是否要追正式決議。"
+    },
+    {
+      "id": "calendar",
+      "question": "日曆已顯示可用，就能替主管同意改期嗎？",
+      "answer": "排程工具幫你找空格，主責人仍要決定何事優先。先確認必要出席者、行程緩衝和資料寄送範圍。行事曆代理可以在授權下代表回覆；涉及外部承諾、加價或會議優先次序時，照組織設定的決策角色處理。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "比較月薪和獎金時，這兩職怎麼看職級？",
+      "answer": "先比實際責任的職等。總務主管的底薪與津貼可按管理範圍拆，看雇主有否把帶人、決定支出、跨點履約納入定級。祕書的本薪或考核可核是否認列雙語支援、議事程序或跨主管協調；若只排會議或登資料、沒有核對與決議追蹤，就按實際支援工作評估。有差旅先分清哪些是報支。把同城同級條件按保證發放與績效門檻、臨時支援、工時、交通和休假重算，再比全年兩案。"
+    },
+    {
+      "id": "board",
+      "question": "主管祕書也能替董事會簽議事錄嗎？",
+      "answer": "要看正式議事分工。有安排議程與行事曆的授權，仍要另外查你是否擔任法規所稱的記錄人員。公開發行公司董事會正式議事錄須有會議主席及記錄人員的簽名或蓋章。一般營運會議依內部程序辦理。"
+    },
+    {
+      "id": "entry",
+      "question": "從行政助理做起，怎樣往主管走？",
+      "answer": "先拿到一件你能對交付負責的工作：例如追一筆費用差異、統籌兩單位需求或排出替代服務。此後能用資料說明怎樣分工、申請支出、回收驗收證明，才看得出管理跨度。若自己反而更喜歡議事與主管協調，也可以向資深祕書或行政幕僚累積。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年，AI 能幫忙排程或整理會議嗎？",
+      "answer": "在授權和設定允許時，Outlook 可協助整理會議資料，Teams Copilot 可摘要討論。祕書仍要確認出席者和附件、區分討論與核定決議，再依權限分送。總務端就算取得草擬摘要，仍要回合約核費用、交付與核准。可見摘要不能替代核定或發送權，會議敏感資料依組織的分享限制處理。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "薪資口徑及工作時間",
+      "links": [
+        {
+          "label": "勞動部 114 職類別薪資全體表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部同本表 5 製造業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=40"
+        },
+        {
+          "label": "勞動基準法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "雇主任用與職掌",
+      "links": [
+        {
+          "label": "勞動部行政總務職能基準 v4",
+          "href": "https://icap.wda.gov.tw/File/datum/104066001v4.pdf#page=2"
+        },
+        {
+          "label": "聖東營造行政服務部主管",
+          "href": "https://www.104.com.tw/company/aorxyts?jobsource=changejob"
+        },
+        {
+          "label": "台灣航業總務徵才",
+          "href": "https://www.taiwanline.com.tw/Recruitment"
+        },
+        {
+          "label": "聯電主管秘書徵才",
+          "href": "https://careers.umc.com/jobin.php?mid=565"
+        },
+        {
+          "label": "臺灣行銷研究主管秘書徵才",
+          "href": "https://tmrmds.co/job-offer-executive-secretary/"
+        },
+        {
+          "label": "成功大學秘書職掌",
+          "href": "https://pers.ncku.edu.tw/var/file/29/1029/img/3068/reg04-03.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "議事、授權及會議工具",
+      "links": [
+        {
+          "label": "臺大行政會議業務",
+          "href": "https://webpageprod-ws.ntu.edu.tw/Download.ashx?icon=.pdf&n=Rmxvdy0wMDEucGRm&u=LzAwMS9VcGxvYWQvNDE3L3JlbGZpbGUvMjk3NjEvMzYzNDAvZmxvdy0wMDEucGRm#page=1"
+        },
+        {
+          "label": "證交所公開發行公司董事會議事辦法第 17 條",
+          "href": "https://twse-regulation.twse.com.tw/TW/law/DOC01_print.aspx?FLCODE=FL038789&FLNO=17"
+        },
+        {
+          "label": "政府採購法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0030057"
+        },
+        {
+          "label": "Microsoft Outlook 排會議",
+          "href": "https://support.microsoft.com/zh-tw/outlook/officeweb/schedule-an-appointment-or-meeting"
+        },
+        {
+          "label": "Microsoft Outlook 行事曆委派",
+          "href": "https://support.microsoft.com/zh-tw/outlook/sharing/share-and-access-a-calendar-with-edit-or-delegate-permissions-in-outlook"
+        },
+        {
+          "label": "Microsoft Teams Copilot 會議摘要",
+          "href": "https://support.microsoft.com/zh-tw/teams/copilot/catch-up-on-meetings-with-microsoft-365-copilot-in-teams"
+        },
+        {
+          "label": "Microsoft Outlook Copilot 準備會議",
+          "href": "https://support.microsoft.com/zh-tw/outlook/prepare-for-your-meeting-with-copilot"
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "四週作品補充材料",
+      "links": [
+        {
+          "label": "臺大校務會議作業規範",
+          "href": "https://sec.ntu.edu.tw/001/Upload/18/relfile/10268/5629/532b88ed-2c67-4752-8fe6-d5ccbaee5fac.pdf#page=5"
+        },
+        {
+          "label": "工程會驗收作業公開流程",
+          "href": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=SlAxMempl%2BaUti3kv67mraPlvowucGRm&u=LzAwMS9VcGxvYWQvb2xkL2hvbWUvcGNjYXAvdXBsb2FkL2ZpbGVzL291dGVyL0QyMDA4MDAwMDAyL0pQMTHpqZfmlLYt5L%2Bu5q2j5b6MLnBkZg%3D%3D#page=6"
+        }
+      ],
+      "requiresPlugin": "thirtyDay"
+    }
+  ]
+}

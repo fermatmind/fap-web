@@ -1,0 +1,608 @@
+{
+  "hero": {
+    "directAnswer": "A singer reports a quiet phrase disappearing from a rehearsal monitor. The music director checks whether the passage was supposed to stay quiet. The audio technician can check whether that issue shows up in the stage monitor, the main mix or the recorded take, and document the difference. Choose music if you want to develop, interpret and rehearse material. Choose audio if you want to make that performance usable across listening paths and give the production team evidence about its technical quality.",
+    "roleA": {
+      "badgeTitle": "Music Director or Composer",
+      "riasecLabel": "Holland AES",
+      "aliases": "Music Director, Composer, Conductor",
+      "keywords": "Dynamics, score revision, take preference"
+    },
+    "roleB": {
+      "badgeTitle": "Sound Engineering Technician",
+      "riasecLabel": "Holland RAC",
+      "aliases": "Audio Engineer, Recording Engineer, Sound Technician",
+      "keywords": "Signal paths, meters, recording quality"
+    },
+    "interviewBoundaryTitle": "Ask what the producer is hiring you to own",
+    "interviewBoundaryQuestions": [
+      "Would I write the score, direct the performers, choose takes or share those duties?",
+      "Who owns recording, player monitors and technical release decisions on a busy session?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe work interests. Check musicianship or audio experience against the real production assignment."
+  },
+  "topology": {
+    "title": "One performance can leave different records",
+    "summary": "The musicians, the monitor listener and the recording can give different evidence. Tie them to the same take and score range before deciding what to change.",
+    "ariaLabel": "Musical interpretation and audio evidence",
+    "leftZoneTitle": "Music direction or composition",
+    "leftSteps": [
+      {
+        "title": "Identify the written intention",
+        "detail": "Check the score version, bars and dynamic marking. Determine what needs to remain recognizable in rehearsal and recording."
+      },
+      {
+        "title": "Listen against the intention",
+        "detail": "Compare the authorized reference and the performance observation for phrasing, balance and character. Ask audio to identify which path carries a separate complaint."
+      },
+      {
+        "title": "Submit a take preference",
+        "detail": "Document the musical reason to keep or repeat a passage. Give the producer a stated condition if technical review remains open."
+      }
+    ],
+    "centerZoneTitle": "Quiet passage in a recording session",
+    "upperBridge": {
+      "title": "Music evidence",
+      "line1": "Score, bars and dynamic intent",
+      "line2": "Rehearsal instruction and preference"
+    },
+    "lowerBridge": {
+      "title": "Audio evidence",
+      "line1": "Take identifiers and reported signal paths",
+      "line2": "QC note for the chief engineer"
+    },
+    "rightZoneTitle": "Sound engineering",
+    "rightSteps": [
+      {
+        "title": "Read the take record",
+        "detail": "Locate the room observation, recorded track or playback and monitor report. Keep which path was checked visible."
+      },
+      {
+        "title": "Describe the evidence and gaps",
+        "detail": "Preserve bar or time references, relevant metering and what the team heard. A clip indicator and a report of a faint monitor are different observations."
+      },
+      {
+        "title": "Hand off technical follow-up",
+        "detail": "Give the chief engineer a priority and reason. Retain alternate takes, record any held status and leave release to the production lead."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the two kinds of listening work",
+    "summary": "Hear the same passage through a musical reference and the production record. The responsibilities diverge when feedback is mixed.",
+    "roleAColumn": "Music Director or Composer",
+    "roleBColumn": "Sound Engineering Technician",
+    "expandButtonLabel": "Show 3 more rows",
+    "collapseButtonLabel": "Hide 3 rows",
+    "rows": [
+      {
+        "id": "primary-deliverable",
+        "dimension": "Primary deliverable",
+        "roleA": "A composer can provide a score or audio sketch. A director may provide the interpretation, rehearsal notes, cues and take preferences. A particular job can require only one of these.",
+        "roleB": "A sound technician can deliver recorded files, an agreed mix, a channel map or a quality-control log. The assignment may be recording, mixing, editing or live reinforcement.",
+        "defaultVisible": true
+      },
+      {
+        "id": "frontline-tools",
+        "dimension": "Frontline tools",
+        "roleA": "A marked score, rehearsal plan, playback reference and bar-by-bar notes let musicians work from one version. MuseScore is one notation option for dynamics and expressive marks.",
+        "roleB": "A console or digital audio workstation such as Pro Tools, along with a track list, meters and take log, preserves technical evidence. A live show may have separate monitor and audience mixes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-pressure",
+        "dimension": "Work pressure",
+        "roleA": "A late change can affect rehearsal time, part distribution and commitments across an ensemble. Writing alone can take long uninterrupted periods, while direction often follows a booked sequence of calls.",
+        "roleB": "Setup, breakdown and file handoff can extend beyond the performance itself. Live work can include inconvenient shifts and loud environments. Check how monitoring, breaks and safe exposure are handled.",
+        "defaultVisible": true
+      },
+      {
+        "id": "decision-rights",
+        "dimension": "Decision rights",
+        "roleA": "The music lead can propose the artistic interpretation and direct the rehearsal when authorized. The project may assign the final selection and release to the producer.",
+        "roleB": "A technician can flag a recording or monitoring issue and recommend technical follow-up. The chief engineer or production lead decides approval according to the assigned responsibility.",
+        "defaultVisible": true
+      },
+      {
+        "id": "completion-evidence",
+        "dimension": "Completion evidence",
+        "roleA": "The reviewed material names the score version, passage and musical aim. Performers have clear notes and the producer can see a preference and its reason.",
+        "roleB": "Each file or track can be located by a take and version. The QC log states which paths were checked, which issues affect a take and what has approval for delivery.",
+        "defaultVisible": true
+      },
+      {
+        "id": "learning-path",
+        "dimension": "Learning path",
+        "roleA": "Ensemble, composition or rehearsal samples can show communication and musicianship. Some institutions require a degree or prior music leadership. Read the role and repertoire separately.",
+        "roleB": "Audio training, school or production work can demonstrate recording, session organization and technical judgment. The relevant software, venue and equipment differ by job.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-settings",
+        "dimension": "Work settings",
+        "roleA": "Theater, education, ensemble and media projects have different calendars. A director's days may center on people and rehearsals while a composition contract may center on delivery milestones.",
+        "roleB": "Live venues, studios, broadcast, sports and media teams hire for different audio roles. Ask which formats, shifts and handoff requirements the specific job covers.",
+        "defaultVisible": false
+      },
+      {
+        "id": "advancement",
+        "dimension": "Advancement",
+        "roleA": "Look for a path from assisting rehearsals or drafting cues to owning a project or a season. Confirm who controls a credit and who provides creative direction.",
+        "roleB": "Ask how assistants get supervised responsibility for takes, recording, editing or mixes. A bigger title alone tells you little about which parts of the signal path you can approve.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The quiet phrase is present in the recording but faint in a monitor",
+    "summary": "A chamber ensemble is recording a soft passage. The production log contains a musical preference, a report of a listening issue and one later take flagged for clipping.",
+    "triggerLabel": "Session issue: ",
+    "triggerBody": "The musicians are about to repeat the passage louder. The evidence distinguishes the score and acoustic performance from what one player hears in a monitor.",
+    "triggerCaveat": "Compare the recorded take and monitor feedback as different paths. The written reports cannot identify a cause inside the audio system.",
+    "rows": [
+      {
+        "stage": "Keep the intended dynamic in view",
+        "roleLabel": "Music Director or Composer",
+        "tone": "roleA",
+        "verifiedFacts": "The current score marks the passage pianissimo. The room observer and recording review agree the original take preserves the phrase.",
+        "openGaps": "A player's monitor complaint does not establish that the room performance needs a new dynamic. The preferred take still needs release approval.",
+        "actionAndApproval": "Send the producer a preference for the original interpretation and ask the chief engineer to separately review the monitor note."
+      },
+      {
+        "stage": "Separate capture and monitoring",
+        "roleLabel": "Sound Engineering Technician",
+        "tone": "roleB",
+        "verifiedFacts": "The earlier take has a monitor complaint with no capture clip documented. The later take has a documented capture flag.",
+        "openGaps": "The monitor cause remains unknown. Different take IDs and paths prevent attributing the second problem to the first.",
+        "actionAndApproval": "Give the chief engineer the marked take log and request review of the monitor case. Keep the flagged recording out of the approval queue until it is addressed."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Agree on a reference take and keep the unresolved audio item open",
+    "recoveryAcceptanceCriteria": "The producer can see which take the director prefers and why. The chief engineer receives the correct monitor and capture observations with identifiers. The team can rule on technical review without losing the score instruction.",
+    "defenseLayerNote": "Creative preference, technical clearance and release each need an accountable person."
+  },
+  "payAndCerts": {
+    "title": "Close national medians can hide different job calendars",
+    "summary": "Compare the occupations using aligned employee wages, then compare the real guarantee, call windows and unpaid preparation for the jobs you can get.",
+    "salaryHeading": "May 2025 U.S. annual wage percentiles",
+    "salaryBody": "The national wage medians were only $580 apart in May 2025, while the Music Directors and Composers wage at the 90th percentile exceeded the Sound Engineering Technicians 90th percentile by $28,390. BLS OEWS annual national P10, P25, P50, P75 and P90 for Music Directors and Composers (27-2041) were $39,880, $53,110, $73,710, $104,090 and $165,760. Sound Engineering Technicians (27-4014) were $37,570, $49,910, $73,130, $100,280 and $137,370. Both rows are published for the named occupational categories, aligned by date, geography and annual dollars. The medians differ by $580. That closeness does not predict equal take-home pay or similar hours for an individual role. Upper percentiles are farther apart. OEWS reports employee straight-time gross wages and excludes self-employed receipts, employer benefits and overtime premiums.\n\nAn orchestra, school, venue, studio or touring production can offer salary, hourly pay or per-call cash. Record which rehearsals, preparation, setup, strike, travel, edits or repeat sessions each deal includes. A recording agreement may specify fees, minimum calls or extra compensation for covered production types. Ask whether a proposed device fee, travel payment or accommodation is reimbursement or money you keep. Put a commission, rights income or contingent bonus outside the guarantee when estimating the next year.\n\nBuild a five-year cash calendar. Enter guaranteed calls and paid months, subtract uncovered travel and training, and keep commissions and rights income in a separate column. Include quiet periods, training costs and equipment you must provide. Match geography, setting, level and type of production, then compare rate, benefits and expected total time. A move into full musical leadership or independently managing a session may change pay when a client actually assigns that scope. Include education net of aid or the cost of passing up other work during training. Compare how often a role gives you a usable credit or supervised experience before treating it as a path to a better-paid assignment.",
+    "certs": [
+      {
+        "name": "Technical certifications",
+        "officialScope": "Avid offers product certification and the Society of Broadcast Engineers offers a Certified Audio Engineer credential with its own eligibility. These are provider credentials.",
+        "workplaceBoundary": "An employer may value a credential for a particular audio role or use work samples, direct experience and safety onboarding. A certificate does not grant show, recording or distribution approval.",
+        "verificationTips": "Ask which credential is recognized for this equipment or venue and what a candidate must demonstrate in person.",
+        "officialLinks": [
+          {
+            "label": "Society of Broadcast Engineers audio engineer certification",
+            "href": "https://sbe.org/certification/certification-levels/certified-audio-engineer-cea-and-certified-video-engineer-cev/"
+          },
+          {
+            "label": "SBE certification program",
+            "href": "https://sbe.org/certification/sbe-certification-program/"
+          },
+          {
+            "label": "Avid Certified Specialist: Pro Tools",
+            "href": "https://www.avid.com/certifications/pro-tools-specialist"
+          }
+        ]
+      },
+      {
+        "name": "Production agreements and location",
+        "officialScope": "The American Federation of Musicians publishes agreements for covered recording and digital media work. New York's Department of Labor explains written-contract protections for covered freelance work. California's Labor Commissioner addresses whether a worker is an employee or an independent contractor.",
+        "workplaceBoundary": "Check which agreement, worker classification and jurisdiction actually cover the job. A recording agreement for musicians does not automatically cover the audio crew.",
+        "verificationTips": "Get the applicable hiring and work terms in writing. Ask who confirms the agreement and whether credits, postproduction and file release have separate terms.",
+        "officialLinks": [
+          {
+            "label": "American Federation of Musicians recording and digital media agreements",
+            "href": "https://www.afm.org/recording-and-digital-media/"
+          },
+          {
+            "label": "AFM sound recording signatory packet",
+            "href": "https://www.afm.org/wp-content/uploads/2023/11/Sound-Recording-Labor-Agreement-Signatory-Packet-10.23.pdf"
+          },
+          {
+            "label": "New York Department of Labor freelance contracts",
+            "href": "https://dol.ny.gov/freelance-isnt-free-act"
+          },
+          {
+            "label": "California Labor Commissioner employee and contractor information",
+            "href": "https://www.dir.ca.gov/dlse/faq_independentcontractor.htm"
+          },
+          {
+            "label": "U.S. Copyright Office musical works and sound recordings",
+            "href": "https://www.copyright.gov/register/pa-sr.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask what a studio or venue covers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Hours outside the take",
+        "question": "Which prep, travel, rehearsal, setup and strike hours are in the guarantee?"
+      },
+      {
+        "label": "First owner",
+        "question": "Who clears technical problems and who signs off on release?"
+      },
+      {
+        "label": "Advancement",
+        "question": "Which credits or independently reviewed assignments change the next rate?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare one rehearsal and one audio shift",
+    "summary": "Look for the actual version, technical context and review chain. Then ask which difficult work conditions repeat every week.",
+    "skillsHeading": "Work sample evidence",
+    "skillsOptions": [
+      {
+        "id": "write-a-take-preference",
+        "track": "roleA",
+        "label": "Write a take preference",
+        "summary": "Mark the score version and listening reason for keeping a passage as played.",
+        "interviewQuestions": [
+          "What makes a take acceptable before it goes to technical review?"
+        ]
+      },
+      {
+        "id": "audit-a-take-log",
+        "track": "roleB",
+        "label": "Audit a take log",
+        "summary": "Identify which take and which listening or capture path needs a follow-up.",
+        "interviewQuestions": [
+          "How do you document a monitor issue that is absent from the recording?"
+        ]
+      },
+      {
+        "id": "preserve-the-file-sequence",
+        "track": "roleB",
+        "label": "Preserve the file sequence",
+        "summary": "Create a simple take register that retains intentional alternates and working versions.",
+        "interviewQuestions": [
+          "What changes when a session has been cleared but the producer has not released it?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "time-with-the-ensemble",
+        "track": "roleA",
+        "label": "Time with the ensemble",
+        "summary": "Ask how much studio direction is booked and what preparation happens beforehand.",
+        "interviewQuestions": [
+          "Who leads rehearsal when score revisions arrive on the day?"
+        ]
+      },
+      {
+        "id": "setup-and-sustained-sound",
+        "track": "roleB",
+        "label": "Setup and sustained sound",
+        "summary": "Ask what time and safety procedures cover setup, technical checks and loud sections.",
+        "interviewQuestions": [
+          "Who is responsible for workplace noise controls at this venue?"
+        ]
+      },
+      {
+        "id": "feedback-and-deadlines",
+        "track": "roleA",
+        "label": "Feedback and deadlines",
+        "summary": "Find out whether direction stays with one person or moves across production stages.",
+        "interviewQuestions": [
+          "Who decides what to repeat when technical and musical notes conflict?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which work product should I bring to the first call and who reviews it?"
+    ],
+    "crossTrackNote": "Use one actual production calendar when considering a role. A studio shift and a live show usually account for time differently.",
+    "offlinePrintHint": "Bring a sample, a time question and a question about authority."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with two takes and three listening paths",
+    "summary": "Choose one track. Read for one minute, write for three and check for one. All observations are synthetic. MuseScore and Yamaha explain the work materials used here.",
+    "publicLinks": [
+      {
+        "label": "MuseScore Studio Handbook dynamics and hairpins",
+        "href": "https://handbook.musescore.org/notation/expressive-markings/dynamics-and-hairpins"
+      },
+      {
+        "label": "Yamaha aux sends and returns",
+        "href": "https://hub.yamaha.com/proaudio/livesound/aux-sends-and-returns/"
+      }
+    ],
+    "factSummary": "Session S35 uses score revision M3. Bars 16 through 18 are marked pianissimo. On take T07, the room observer called the phrase quiet but clear. The recorded playback report calls it clear, with peak −12 dBFS and no clip flag. The player report says the same passage was faint in monitor send M2. The report gives no cause.\n\nOn T08, the room observer says the musicians played louder. The capture log shows a clip flag on channel V1 at 00:41 in the passage. No monitor result was recorded for T08. The music director can recommend a take or rehearsal cue. The chief engineer verifies technical clearance. The producer approves the reference for distribution. Neither take has distribution approval. Work only with these printed observations.",
+    "taskA": {
+      "title": "Write the musical take preference",
+      "instruction": "Name the score version, bar range, dynamic and preferred take. Explain why the M2 note does not settle the performance instruction. Identify who approves the reference."
+    },
+    "taskB": {
+      "title": "Write the audio quality note",
+      "instruction": "Distinguish the T07 monitor and capture records from the T08 capture flag. Name the issue that remains unexplained and the person who decides technical clearance."
+    },
+    "rubricTitle": "Check the note before handing it to production",
+    "rubricPassRule": "Use both Common items and both items for your track.",
+    "rubricItems": [
+      "Common: Identify S35 and preserve the take IDs.",
+      "Common: Keep the producer's distribution decision open.",
+      "Track A: Retain M3 bars 16–18 and pianissimo.",
+      "Track A: Explain the musical reason for calling T07 the reference candidate.",
+      "Track B: Preserve path, measurement and timecode evidence.",
+      "Track B: Keep M2 cause open and name the chief engineer."
+    ],
+    "sampleAnswerA": "S35 music note. Keep pianissimo in M3 bars 16–18, and use T07 as the musical reference candidate. The room and captured playback both indicate the phrase was clear while it stayed soft. The faint M2 monitor report is a separate question for audio. T08 moved away from the intended dynamic by playing louder and has a technical flag. Ask the chief engineer to review audio evidence and the producer to decide which reference may go out.",
+    "sampleAnswerB": "S35 sound note. T07 recorded playback was clear at a reported peak of −12 dBFS with no clip flag, while the player reported faint M2 monitoring. The reason remains open. T08 has a separate V1 capture clip flag at 00:41 and no monitor reading. Ask the chief engineer to evaluate both items and keep T08 marked for capture review. The recording log does not change M3's dynamic or authorize the producer's release.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "thirtyDayPlugin": {
+    "badge": "Portfolio practice",
+    "title": "Create a reviewable performance or audio packet",
+    "summary": "Use your own music or synthetic session records. The result should make the approved version and outstanding review easy to find.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Music notes",
+        "badge": "Music",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use MuseScore's Dynamics and Hairpins overview. Make an original eight-bar score excerpt with a labeled entrance and two dynamics marks. A peer should point to where each change begins and which part receives the mark."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the Berklee theater music director role page to create a rehearsal availability table for these mock constraints: pianist departs at 18:30, reader arrives 18:15, ensemble becomes free at 18:40. The production lead approves any change. Mark whether there is an all-person overlap and propose one reader-and-pianist block if the times allow, keeping the ensemble separate until approval."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use MuseScore's score basics as a reference. Make a navigation card for a 24-bar synthetic score with rehearsal marks A at 1, B at 9 and C at 17. Verify that a peer can find two named entrances using the cues alone."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Provide an offline score gate sheet for mock full score v3, part book v2 and marked revision v3. A peer must identify what can be sent for internal review and the still-missing approval before distribution."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Audio QC notes",
+        "badge": "Audio",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read Yamaha's Aux Sends overview and Avid's Metering Preferences. Make a labeled diagram on paper showing a main mix, a monitor feed and a recording record. A peer must identify which path each source concerns without touching any equipment."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make an asset manifest for these three paper records: approved rehearsal reference v1, unreviewed production edit v2 and unapproved delivery v3. Give each a stable ID, work purpose and approval state. A peer must identify the only approved review version without guessing from file names."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use Avid Metering Preferences to define two metric labels. For paper reports that list a peak of −6 dBFS and an average of −18 dBFS for different snippets, write a comparison note that names both metrics and refuses a louder judgment without like-for-like data."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a delivery acceptance checklist for a mock audio package with master R2, reference log R1 and missing producer approval. Mark evidence coverage, independent technical reviewer and who approves release. A peer should find the version gap without needing a console."
+          }
+        ]
+      }
+    ]
+  },
+  "pairId": "music-directors-and-composers-vs-sound-engineering-technicians",
+  "locale": "en",
+  "title": "Music Director or Composer vs. Sound Engineering Technician: Why Did the Quiet Passage Disappear?",
+  "description": "Compare music direction and audio capture through one quiet passage, with U.S. wages, production terms and a five-minute paper exercise.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "tools": {
+    "title": "Choose the tool for your next decision",
+    "summary": "Pick the action that fits where you are in the search.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore artistic, hands-on and coordination interests.",
+        "purposeHint": "Use while choosing a first work sample."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Compare irregular shifts, live feedback and sustained concentration.",
+        "purposeHint": "Use before accepting a production schedule."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Check an adjacent music or technical career pairing.",
+        "purposeHint": "Use when building a short list."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Save questions about preparation time, rights and approvals.",
+        "purposeHint": "Use before the producer conversation."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Music Director or Composer",
+        "href": "/en/career/jobs/music-directors-and-composers"
+      },
+      {
+        "label": "Sound Engineering Technician",
+        "href": "/en/career/jobs/sound-engineering-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "should-the-musicians-play-louder-if-someone-cannot-hear-the-passage-in-a-monitor",
+      "question": "Should the musicians play louder if someone cannot hear the passage in a monitor?",
+      "answer": "Identify the written dynamic and where the problem is reported. The case has a soft but clear room performance and recorded playback, while the monitor report is still open. A music director and the audio team can review their own evidence before committing to a rehearsal change."
+    },
+    {
+      "id": "how-should-i-compare-the-almost-equal-published-median-wages",
+      "question": "How should I compare the almost equal published median wages?",
+      "answer": "Start with guaranteed pay or paid calls, then separate overtime where applicable, bonuses, travel or equipment reimbursement and contingent income. Ask how the rate changes when a role adds session control or musical leadership. Weigh a job that offers few supervised responsibilities against one that develops them. Compare pay, benefits and unpaid work over matching markets, production types and levels."
+    },
+    {
+      "id": "is-a-sound-engineer-the-person-who-chooses-which-performance-to-use",
+      "question": "Is a sound engineer the person who chooses which performance to use?",
+      "answer": "A sound technician's technical notes can influence the choice. A music lead can identify which take fits the interpretation, and the producer may have final say on the usable or released version. Confirm what the contract delegates because one small team may combine those functions."
+    },
+    {
+      "id": "do-audio-technicians-have-to-hold-one-specific-certificate",
+      "question": "Do audio technicians have to hold one specific certificate?",
+      "answer": "Avid's Pro Tools Specialist certification covers the software. The Society of Broadcast Engineers offers separate Certified Audio Engineer qualifications. The employer defines what experience or certification it requires for the job. A particular venue or employer may require site training or authorization, which follows its own rules. Ask which certificate and work sample the posting actually values."
+    },
+    {
+      "id": "what-can-software-and-ai-help-with-in-2026",
+      "question": "What can software and AI help with in 2026?",
+      "answer": "Audio software can flag peaks or help organize recorded takes. Drafting tools can help summarize notes or prepare rehearsal alternatives. A music lead still decides which performance suits the score, an audio reviewer checks source paths and what the evidence supports, and the producer decides what is released."
+    },
+    {
+      "id": "which-role-puts-me-at-the-studio-console",
+      "question": "Which role puts me at the studio console?",
+      "answer": "A recording or mix assignment may put a sound technician at the console or workstation, while a music director often listens to performances and works with players. A composer may work outside the session entirely. Ask how much time each duty takes and which person covers the studio when the team is small."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "u-s-occupation-and-pay-data",
+      "title": "U.S. occupation and pay data",
+      "links": [
+        {
+          "label": "O*NET Music Directors and Composers",
+          "href": "https://www.onetonline.org/link/summary/27-2041.00"
+        },
+        {
+          "label": "O*NET Sound Engineering Technicians",
+          "href": "https://www.onetonline.org/link/summary/27-4014.00"
+        },
+        {
+          "label": "May 2025 OEWS Music Directors and Composers",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=270000&measure=01&occupation=272041&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Sound Engineering Technicians",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=270000&measure=01&occupation=274014&year=2025"
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    },
+    {
+      "id": "score-recording-and-audio-career-work",
+      "title": "Score, recording and audio career work",
+      "links": [
+        {
+          "label": "MuseScore Studio Handbook dynamics and hairpins",
+          "href": "https://handbook.musescore.org/notation/expressive-markings/dynamics-and-hairpins"
+        },
+        {
+          "label": "MuseScore Studio Handbook score basics",
+          "href": "https://handbook.musescore.org/basics"
+        },
+        {
+          "label": "Yamaha aux sends and returns",
+          "href": "https://hub.yamaha.com/proaudio/livesound/aux-sends-and-returns/"
+        },
+        {
+          "label": "Yamaha beginner guide to mixers",
+          "href": "https://uk.yamaha.com/en/audio/portable-pa/explore/pa-beginners-guide/equipments/mixer.html"
+        },
+        {
+          "label": "Avid Pro Tools Reference Guide",
+          "href": "https://resources.avid.com/SupportFiles/PT/Pro_Tools_Reference_Guide_2024.3.pdf"
+        },
+        {
+          "label": "Berklee theater music director career",
+          "href": "https://www.berklee.edu/careers/roles/music-director-theater"
+        },
+        {
+          "label": "Berklee live sound mix engineer career",
+          "href": "https://www.berklee.edu/careers/roles/live-sound-engineer"
+        },
+        {
+          "label": "Avid Pro Tools documentation: Metering Preferences",
+          "href": "https://apps.avid.com/ProToolsHelp/version2024.10/enu/Content/Pro%20Tools%20Reference%20Guide/Part2_System_Configuration/Metering_Preferences.htm"
+        }
+      ]
+    },
+    {
+      "id": "certification-work-terms-and-rights",
+      "title": "Certification, work terms and rights",
+      "links": [
+        {
+          "label": "Society of Broadcast Engineers audio engineer certification",
+          "href": "https://sbe.org/certification/certification-levels/certified-audio-engineer-cea-and-certified-video-engineer-cev/"
+        },
+        {
+          "label": "SBE certification program",
+          "href": "https://sbe.org/certification/sbe-certification-program/"
+        },
+        {
+          "label": "American Federation of Musicians recording and digital media agreements",
+          "href": "https://www.afm.org/recording-and-digital-media/"
+        },
+        {
+          "label": "AFM sound recording signatory packet",
+          "href": "https://www.afm.org/wp-content/uploads/2023/11/Sound-Recording-Labor-Agreement-Signatory-Packet-10.23.pdf"
+        },
+        {
+          "label": "New York Department of Labor freelance contracts",
+          "href": "https://dol.ny.gov/freelance-isnt-free-act"
+        },
+        {
+          "label": "California Labor Commissioner employee and contractor information",
+          "href": "https://www.dir.ca.gov/dlse/faq_independentcontractor.htm"
+        },
+        {
+          "label": "U.S. Copyright Office musical works and sound recordings",
+          "href": "https://www.copyright.gov/register/pa-sr.html"
+        },
+        {
+          "label": "Avid Certified Specialist: Pro Tools",
+          "href": "https://www.avid.com/certifications/pro-tools-specialist"
+        }
+      ]
+    }
+  ]
+}

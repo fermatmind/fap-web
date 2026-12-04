@@ -1,0 +1,647 @@
+{
+  "pairId": "biomass-power-plant-managers-vs-wind-energy-operations-managers",
+  "locale": "en",
+  "title": "Biomass Plant Manager vs. Wind Operations Manager: Run a Fuel-Fired Plant or a Wind Site?",
+  "shortTitle": "Biomass Plant Manager vs. Wind Operations Manager",
+  "description": "Compare biomass and wind operations management, including U.S. pay, permits, site conditions and management responsibilities.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A wood-fired plant needs fuel deliveries, a staffed shift and a plan for its boiler and turbine. A wind site needs a view of generation, turbine availability and maintenance across its machines. A biomass power plant manager coordinates work at the fuel-fired facility; a wind energy operations manager coordinates the people, assets and records supporting a wind site's operation. Both manage safety and maintenance, but their equipment and operating questions are different.",
+    "roleA": {
+      "badgeTitle": "Biomass power plant manager",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Biomass plant manager; operations and maintenance manager",
+      "keywords": "Fuel supply, boiler and turbine operations, shifts, maintenance, safety"
+    },
+    "roleB": {
+      "badgeTitle": "Wind energy operations manager",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Wind site manager; wind plant operations manager",
+      "keywords": "Turbine availability, generation, field maintenance, contractors, site records"
+    },
+    "interviewBoundaryTitle": "Find the responsibilities behind the title",
+    "interviewBoundaryQuestions": [
+      "Would I coordinate a fuel-fired plant's shifts and maintenance, or turbine availability and field work across a wind site?",
+      "Which decisions can I make, and which belong to qualified workers, the facility owner, a utility or a permitting authority?"
+    ],
+    "riasecBoundaryNote": "Holland labels describe interests to explore. They do not establish competence, qualifications, hiring prospects or suitability for a particular position."
+  },
+  "topology": {
+    "title": "Two operating sites, two management pictures",
+    "summary": "These tracks can exist in an energy portfolio. The historical biomass and wind records used below concern separate facilities and do not establish a shared team or common equipment.",
+    "ariaLabel": "Three biomass plant management steps and three wind site management steps connected by reporting and review",
+    "leftZoneTitle": "Biomass plant management",
+    "leftSteps": [
+      {
+        "title": "Review fuel and plant records",
+        "detail": "Bring together fuel supply, shift reports, boiler and steam information and open maintenance items. Check the date, units and source before relying on a reading."
+      },
+      {
+        "title": "Coordinate the work",
+        "detail": "Arrange staffing and maintenance coordination within the facility's procedures. Assigned and qualified personnel perform technical work within their own authority."
+      },
+      {
+        "title": "Report open questions",
+        "detail": "Explain operating results, resource needs and unresolved issues to the responsible reviewer. A management summary does not itself authorize a change in equipment state."
+      }
+    ],
+    "centerZoneTitle": "Shared management disciplines",
+    "upperBridge": {
+      "title": "Make the record traceable",
+      "line1": "Identify the facility, asset or unit, reporting period and data source.",
+      "line2": "A historical test value is not a current operating instruction."
+    },
+    "lowerBridge": {
+      "title": "Separate review from approval",
+      "line1": "Both managers coordinate people and prepare information for decisions.",
+      "line2": "Facility permits, personal credentials and employer-assigned authority are separate questions."
+    },
+    "rightZoneTitle": "Wind site operations",
+    "rightSteps": [
+      {
+        "title": "Review generation and availability",
+        "detail": "Organize site production, turbine status and maintenance information. Keep energy produced, capacity factor and availability as distinct measures."
+      },
+      {
+        "title": "Coordinate field support",
+        "detail": "Track staffing, contractors, maintenance schedules and open work. An aggregate site report is not a specific work order or proof that a repair is complete."
+      },
+      {
+        "title": "Return a site handoff",
+        "detail": "Describe what is known, identify missing records and route the issue to the responsible supervisor or owner. A manager's title alone does not establish authority to return equipment to service."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the titles",
+    "summary": "Both roles coordinate operating assets, staff, safety and budgets. The physical systems, data and site conditions change the management problem.",
+    "roleAColumn": "Biomass plant manager",
+    "roleBColumn": "Wind operations manager",
+    "expandButtonLabel": "Show 4 more rows: entry, conditions, authority and handoff",
+    "collapseButtonLabel": "Hide 4 rows: entry, conditions, authority and handoff",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "An operating review and coordinated plan for plant staffing, fuel supply, maintenance and unresolved safety or compliance questions.",
+        "roleB": "A wind-site review and coordinated plan for generation, turbine availability, maintenance, staff or contractors and outstanding site issues.",
+        "defaultVisible": true
+      },
+      {
+        "id": "assets",
+        "dimension": "Assets and operating question",
+        "roleA": "A wood-fired facility can have a fuel yard, boiler, steam system, turbine and emissions controls. The manager must understand which records describe each part of the plant.",
+        "roleB": "A wind facility has multiple turbines and associated site equipment. The manager needs to distinguish site generation from equipment availability and specific maintenance records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records",
+        "roleA": "Shift logs, work orders, fuel records, boiler and steam readings, distributed control system data and continuous emissions monitoring can support review.",
+        "roleB": "SCADA, computerized maintenance management systems, generation reports, work orders, turbine status and contractor records can support site coordination.",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "People and employers",
+        "roleA": "A plant owner or operations contractor can employ managers who coordinate operators, maintenance teams, fuel suppliers and environmental responsibilities.",
+        "roleB": "A wind-farm owner or operator can employ site managers who coordinate technicians, contractors, utility contacts and landowner or community relationships.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and progression",
+        "roleA": "A manager needs evidence of operating, maintenance, safety and staff coordination experience relevant to the plant. The position may cover a specialty or the whole facility.",
+        "roleB": "Wind site management can build on field service, mechanical or electrical work, operations or maintenance leadership. The DOE career map describes both experience and employer-dependent education preferences.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work setting and tradeoff",
+        "roleA": "A staffed generating facility can require site presence, shift coordination and escalation outside ordinary office hours. Fuel supply and scheduled or unexpected maintenance can complicate the operating plan.",
+        "roleB": "A wind site manager may coordinate work across spread-out turbines, weather-sensitive field assignments and contractors. Site travel and urgent maintenance questions can compete with office reporting.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Authority and permits",
+        "roleA": "A manager's title does not itself establish a steam-plant operating credential. A personal license, facility air permit and employer work authorization have different purposes.",
+        "roleB": "A project permit applies to the facility and its conditions. A site manager's job title does not issue the permit or automatically confer authority to return a turbine to service.",
+        "defaultVisible": false
+      },
+      {
+        "id": "handoff",
+        "dimension": "When evidence is incomplete",
+        "roleA": "Identify the plant, shift, unit, measurement and open work item before routing a question to the responsible reviewer.",
+        "roleB": "Identify the site, turbine or asset, reporting period, work-order status and responsible reviewer before treating an aggregate change as a specific equipment problem.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "Compare pay, experience and permit boundaries",
+    "summary": "National wage distributions, individual offers, personal credentials and facility permits answer different questions.",
+    "salaryHeading": "Read the scope before comparing the medians",
+    "salaryBody": "In May 2025, the U.S. annual 10th, 25th, median, 75th and 90th wage percentiles for Industrial Production Managers were $78,000, $98,160, $126,060, $161,880 and $205,520. O*NET uses that broader group as the reference for biomass power plant managers; these are not biomass-only estimates. For Managers, All Other, the corresponding figures were $74,300, $102,880, $141,900, $186,300 and $238,270. O*NET uses that broader group for wind energy operations managers; these are not wind-site-only estimates. The distributions overlap, and neither median determines a particular offer. These employee wage percentiles cover different experience levels and are not starting, middle-management and senior pay grades. OEWS estimates exclude self-employed earnings and do not represent benefits or overtime premiums.\n\nA NAES posting for a senior biomass plant manager in Altavista, Virginia, lists an annual base range of $150,000–$209,000 and eligibility for a performance bonus. NextEra Energy's November 26, 2026 Associate Wind Site Manager posting describes site maintenance and management in Texas. These examples involve different employers, locations and experience requirements; they are not a controlled wage comparison, and hiring status may change. Compare guaranteed pay with conditional bonuses, retirement, health coverage and paid on-call terms.\n\nCompare offers in the same labor market and at similar experience levels on the same annual paid-hour basis, then list benefits, bonus conditions, travel, on-call coverage and training costs. Ask how the employer grades plant or site scope, staff leadership, equipment responsibility and relevant experience, and what evidence is used for promotion or a pay review. If a role mainly transfers numbers between reports, ask whether it includes access to operating context, supervised analysis and responsibility for meaningful follow-up. For a career change, compare net tuition and fees after grants, borrowing costs, paid training and forgone earnings over the same period; neither a national percentile nor a manager title guarantees a particular return.",
+    "certs": [
+      {
+        "name": "Massachusetts steam plant operator or person in charge",
+        "officialScope": "Massachusetts describes a Special Engineer licensing route for a person designated by an owner or user to operate or have charge of a steam plant within that license's scope.",
+        "workplaceBoundary": "A plant manager's title alone does not establish the applicable license class. Equipment, capacity, assigned activities and state requirements must be checked for the actual facility.",
+        "verificationTips": "Ask which steam-plant duties the role includes and verify the appropriate current license with the state program.",
+        "officialLinks": [
+          {
+            "label": "Massachusetts: Special Operator License",
+            "href": "https://www.mass.gov/how-to/apply-for-special-operator-license-special-to-have-charge-or-operate"
+          }
+        ]
+      },
+      {
+        "name": "South Dakota wind facility siting",
+        "officialScope": "The South Dakota Public Utilities Commission states that wind facilities of 100 MW or more require a commission permit before construction. Small wind projects exceeding 5 MW have a separate advance-notice requirement.",
+        "workplaceBoundary": "A facility permit or notice is not a site manager's personal credential. A project outside the commission's siting authority may still face other applicable requirements.",
+        "verificationTips": "Check the facility's capacity, current docket, permit conditions and applicable local requirements.",
+        "officialLinks": [
+          {
+            "label": "South Dakota PUC: Wind Energy",
+            "href": "https://puc.sd.gov/energy/Wind/default.aspx"
+          }
+        ]
+      },
+      {
+        "name": "Facility air permit",
+        "officialScope": "EPA explains that Title V operating permits apply to major air pollution sources and certain other sources. The facility and governing rules determine whether a particular source needs one.",
+        "workplaceBoundary": "A facility air permit is separate from an individual boiler credential or employer authorization. Check the actual facility’s current requirements.",
+        "verificationTips": "Identify the actual facility, its permitting authority and its current permit and amendments.",
+        "officialLinks": [
+          {
+            "label": "EPA: Who has to obtain a Title V permit?",
+            "href": "https://www.epa.gov/title-v-operating-permits/who-has-obtain-title-v-permit"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the actual offers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay",
+        "question": "What are the guaranteed salary, bonus conditions, benefits and paid on-call or travel terms?"
+      },
+      {
+        "label": "Scope",
+        "question": "Which plant systems or wind assets would I manage, and who reviews operating decisions?"
+      },
+      {
+        "label": "Qualifications",
+        "question": "Which personal credentials, operating experience or employer-provided training apply to the actual duties?"
+      },
+      {
+        "label": "Schedule",
+        "question": "How are shift coverage, field travel, contractor coordination and unexpected maintenance handled?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: one national generation record",
+    "summary": "Choose one track and use the same public national table on paper. These management handoffs are simulated; do not visit a site, operate equipment or direct a repair.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public table: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "EIA Electric Power Annual, Table 1.1",
+        "href": "https://www.eia.gov/electricity/annual/table.php?t=epa_01_01",
+        "note": "U.S. utility-scale net generation by energy source, 2025 and 2024; thousand megawatthours."
+      }
+    ],
+    "factSummaryHeading": "What the table reports: ",
+    "factSummarySegments": [
+      {
+        "text": "EIA Table 1.1 reports U.S. utility-scale net generation in thousand megawatthours. For wood and wood-derived fuels, it lists 31,179 for 2025 and 31,564 for 2024. For wind, it lists 461,577 for 2025 and 451,904 for 2024."
+      },
+      {
+        "text": "The national totals combine many facilities. They are not a particular biomass plant’s shift record or a wind farm’s turbine report, and they do not establish why generation changed or who can authorize work."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: biomass plant review",
+      "instruction": "Calculate the wood-and-wood-derived generation change between 2024 and 2025. Identify two site-specific records needed before explaining the result for one biomass plant."
+    },
+    "taskB": {
+      "title": "Track B: wind-site review",
+      "instruction": "Calculate the wind generation change between 2024 and 2025. Identify two site-specific records needed before explaining the result for one wind farm."
+    },
+    "rubricTitle": "Check your selected track",
+    "rubricHeading": "Two common checks and two track checks",
+    "rubricPassRule": "Choose one track and meet both common checks plus both track checks.",
+    "rubricItems": [
+      "Common: identify EIA Table 1.1 as U.S. utility-scale national generation, not one facility.",
+      "Common: preserve both years and the thousand-megawatthour unit; do not infer cause or authorization.",
+      "Track A: calculate wood and wood-derived generation decrease of 385 thousand megawatthours.",
+      "Track A: identify two plant-specific records for the operating review.",
+      "Track B: calculate wind generation increase of 9,673 thousand megawatthours.",
+      "Track B: identify two wind-site records for the operating review."
+    ],
+    "sampleAnswerALabel": "Biomass management example: ",
+    "sampleAnswerA": "EIA Table 1.1 shows U.S. utility-scale wood and wood-derived net generation changing by 31,179 − 31,564 = −385 thousand megawatthours from 2024 to 2025. This national total does not describe one biomass plant. Before explaining a particular facility’s results, I would request its dated generation and fuel-supply records. The table does not establish the cause of the national change or the plant’s current condition. Any actual operating or maintenance decision remains with the responsible plant personnel.",
+    "sampleAnswerBLabel": "Wind operations example: ",
+    "sampleAnswerB": "EIA Table 1.1 shows U.S. utility-scale wind net generation changing by 461,577 − 451,904 = 9,673 thousand megawatthours from 2024 to 2025. This is national output, not a single wind farm’s service result. Before explaining a site’s performance, I would request its dated generation and turbine-availability records. The national table does not identify a faulty turbine, explain the change or authorize a repair. The real site team retains responsibility for any operating decision."
+  },
+  "incident": {
+    "title": "One national energy record, two operating handoffs",
+    "summary": "For this paper-only simulation, a portfolio review lead is the approver and a records analyst is authorized to send the approved note. These simulated roles do not describe actual EIA, plant or wind-farm authority.",
+    "triggerLabel": "Public table: ",
+    "triggerBody": "EIA Table 1.1 reports U.S. utility-scale net generation by source for 2025 and 2024, in thousand megawatthours.",
+    "triggerCaveat": "The table is a national aggregate, not a record of either site’s specific condition, cause or operating authorization.",
+    "rows": [
+      {
+        "stage": "Prepare the biomass note",
+        "roleLabel": "Biomass plant manager",
+        "tone": "roleA",
+        "verifiedFacts": "Wood and wood-derived generation is 31,179 in 2025 and 31,564 in 2024, in thousand megawatthours.",
+        "openGaps": "The national row contains no specific plant generation or fuel-supply record.",
+        "actionAndApproval": "In the simulation, the biomass manager prepares a one-page wood-generation comparison with EIA source, years, units and missing plant evidence, then hands that note to the wind manager. No real facility action is requested."
+      },
+      {
+        "stage": "Prepare the wind note",
+        "roleLabel": "Wind operations manager",
+        "tone": "roleB",
+        "verifiedFacts": "Wind generation is 461,577 in 2025 and 451,904 in 2024, in thousand megawatthours.",
+        "openGaps": "The national row does not identify a turbine, its availability or a repair outcome.",
+        "actionAndApproval": "In the simulation, the wind manager receives the biomass note, verifies its source and units, adds the wind-row comparison and site-record questions, then submits the combined paper note to the portfolio review lead."
+      },
+      {
+        "stage": "Return the shared review",
+        "roleLabel": "Both management tracks",
+        "tone": "roleA",
+        "verifiedFacts": "The two notes use the same published table, years and units, with separate energy-source rows.",
+        "openGaps": "No actual shared project, site approver or execution authority is named in the national statistics.",
+        "actionAndApproval": "In the simulation, the portfolio review lead approves or returns the combined note; only after simulated approval may the records analyst send that paper note. The source does not identify any real approver or authorize plant operation, repair or other physical work."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Paper handoff complete",
+    "recoveryAcceptanceCriteria": "The simulated handoff contains the biomass note received by the wind manager, both EIA row calculations, separate missing local evidence, the review lead’s paper approval and the records analyst’s send-only role. Real site authorities remain unknown.",
+    "defenseLayerNote": "National statistics provide context; they do not establish a specific site condition or authorize physical work."
+  },
+  "checklist": {
+    "title": "Compare the work and working conditions separately",
+    "summary": "Use these prompts to prepare questions for employers. They do not score aptitude or determine hiring eligibility.",
+    "skillsHeading": "Work to explore",
+    "skillsOptions": [
+      {
+        "id": "plant-review",
+        "track": "roleA",
+        "label": "Review plant records",
+        "summary": "You want to connect fuel, boiler, steam and maintenance information without losing the reporting period or units.",
+        "interviewQuestions": [
+          "Which operating records and plant systems would this manager review?"
+        ]
+      },
+      {
+        "id": "plant-coordination",
+        "track": "roleA",
+        "label": "Coordinate shifts and fuel",
+        "summary": "You want to track staffing, fuel supply and open maintenance work at one operating facility.",
+        "interviewQuestions": [
+          "Who owns shift escalation, fuel coordination and the final operating decision?"
+        ]
+      },
+      {
+        "id": "wind-review",
+        "track": "roleB",
+        "label": "Review wind-site performance",
+        "summary": "You want to distinguish generation, turbine availability and the records behind maintenance questions.",
+        "interviewQuestions": [
+          "Which site performance and turbine records would this position review?"
+        ]
+      },
+      {
+        "id": "wind-coordination",
+        "track": "roleB",
+        "label": "Coordinate field work",
+        "summary": "You want to track staff, contractors and open work across a wind site's assets.",
+        "interviewQuestions": [
+          "How are maintenance priorities, contractor schedules and open work orders reviewed?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to consider separately",
+    "conditionsOptions": [
+      {
+        "id": "shift-coverage",
+        "label": "Operating coverage",
+        "summary": "A generating facility's staffing and maintenance needs may require escalation outside ordinary office hours.",
+        "interviewQuestions": [
+          "What shift coverage and on-call responsibilities apply to this position?"
+        ]
+      },
+      {
+        "id": "field-travel",
+        "label": "Site and field travel",
+        "summary": "Wind assets can be distributed across a site, while biomass management may center on a fuel yard and plant.",
+        "interviewQuestions": [
+          "How much site travel is expected, and how is that time compensated?"
+        ]
+      },
+      {
+        "id": "weather-maintenance",
+        "label": "Changing conditions",
+        "summary": "Weather, fuel delivery, equipment status and maintenance scheduling create different constraints for each facility.",
+        "interviewQuestions": [
+          "How does the team revise staffing and maintenance plans when conditions change?"
+        ]
+      },
+      {
+        "id": "qualification",
+        "label": "Qualifications and training",
+        "summary": "A facility permit, an individual credential and employer-specific training are distinct requirements.",
+        "interviewQuestions": [
+          "Which personal credentials or employer-provided training apply to the assigned duties?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would a successful first assignment produce, and who would review it?",
+      "Which decisions can this role make, and which belong to the owner, qualified personnel or another authority?"
+    ],
+    "crossTrackNote": "Management experience can transfer across energy facilities, but a boiler and a wind turbine do not share all the same operating knowledge, records or hazards. Compare the actual training and responsibility in each offer.",
+    "offlinePrintHint": "Save the questions and record each employer's answers beside the job description."
+  },
+  "tools": {
+    "title": "Choose the next tool for your question",
+    "summary": "Choose the entry that fits your decision. You do not need to complete two assessments in sequence.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Holland 60",
+        "tone": "neutral",
+        "title": "Start with work interests",
+        "description": "Explore the activities you may want to learn more about.",
+        "purposeHint": "Useful when you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "Career 94",
+        "tone": "accent",
+        "title": "Consider work-style conditions",
+        "description": "Explore work preferences alongside the actual demands of a role.",
+        "purposeHint": "Useful when the working environment is your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Put two occupations side by side to clarify their outputs and responsibilities.",
+        "purposeHint": "Useful when you already have two alternatives.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Interest worksheet",
+        "tone": "roleB",
+        "title": "Record your next questions",
+        "description": "Turn your research into questions for employers and preparation programs.",
+        "purposeHint": "Useful before an interview or further research.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Biomass power plant managers",
+        "href": "/en/career/jobs/biomass-power-plant-managers"
+      },
+      {
+        "label": "Wind energy operations managers",
+        "href": "/en/career/jobs/wind-energy-operations-managers"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper portfolio for one operating track",
+    "summary": "Choose one track and use the linked public materials to make four checkable deliverables. These exercises do not qualify you to operate equipment, conduct field work, direct a repair or make a facility decision.",
+    "tracks": [
+      {
+        "id": "biomass",
+        "title": "Biomass plant management",
+        "badge": "Fuel-fired plant track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read https://www.onetonline.org/link/summary/11-3051.04 and prepare a one-page map of operating records, safety, staff and maintenance responsibilities. Check that each item describes a management task and does not claim automatic authority for every facility."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read https://nepis.epa.gov/Exe/ZyPDF.cgi/P100CGGF.PDF?Dockey=P100CGGF.PDF#page=22, Tables 2-2 and 2-3. Produce a test-record summary with the date, heat input, steam-flow units and the report's coal-feed data limitation."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read https://www.energy.gov/sites/prod/files/2017/06/f35/menominee-tech-report.pdf and sketch a paper flow of biomass fuel, boiler, turbine and district steam use. Label the source and distinguish historical project information from a current operating claim."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read Maine’s boiler-operator and stationary-steam-engineer law at https://legislature.maine.gov/statutes/32/title32sec15109.html and EPA’s Title V overview at https://www.epa.gov/title-v-operating-permits/who-has-obtain-title-v-permit. Make a two-column comparison of individual licensing and facility air permits. Check: identify the person or source each rule concerns, note exceptions and plant-specific facts, and do not treat one authority as the other."
+          }
+        ]
+      },
+      {
+        "id": "wind",
+        "title": "Wind energy operations",
+        "badge": "Wind-site track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read https://www.energy.gov/cmei/systems/career-map-siteplant-manager and make a one-page map of maintenance, staffing, contractor, generation-reporting and landowner-facing responsibilities. Mark the duties that depend on an employer's assignment."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read https://puc.sd.gov/commission/dockets/electric/2024/EL24-029/Attach14A.pdf#page=2. Recalculate Border Wind Farm's January 2023 gross-minus-turbine-use result and write two reasons the table alone cannot explain a month-to-month change."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read https://www.energy.gov/sites/default/files/2023-08/distributed-wind-market-report-2023-edition_0.pdf#page=38 and prepare a short explanation of capacity factor. Check that your note distinguishes energy production from the availability measure in the Border table."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read https://puc.sd.gov/energy/Wind/default.aspx and https://jobs.nexteraenergy.com/job/Mirando-City-Associate-Wind-Site-Manager-TX-78369/1444555900/. Make a paper handoff that separates a South Dakota project permit threshold from a Texas employer's site-management duties and identifies who would need to review a real decision."
+          }
+        ]
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between these careers?",
+      "answer": "A biomass plant manager coordinates work at a fuel-fired generating facility, including the people, fuel, maintenance and records assigned to the role. A wind operations manager coordinates the people, turbine assets, maintenance and site records supporting a wind facility. Both manage safety and operating work, but their equipment and reporting questions differ."
+    },
+    {
+      "id": "pay",
+      "question": "Which role pays more, and how should I compare offers?",
+      "answer": "The May 2025 national medians were $126,060 for Industrial Production Managers and $141,900 for Managers, All Other, the broader groups used as references for the respective specialties. Neither figure is specialty-only, and the distributions overlap. Compare guaranteed base salary, bonus conditions, benefits, paid hours, on-call expectations and travel separately. Ask how the employer grades plant or site scope, staff leadership, equipment responsibility and relevant experience, and how progression is reviewed. If an assignment mainly transfers report numbers, ask whether it includes operating context, supervised analysis and responsibility for meaningful follow-up. Compare offers in the same labor market at similar levels on the same annual paid-hour basis, including preparation and travel costs."
+    },
+    {
+      "id": "entry",
+      "question": "Can plant management experience help me move into wind operations?",
+      "answer": "Yes, as relevant experience in safety, staff coordination, maintenance planning and operating records, but it does not automatically establish familiarity with turbine systems or a particular wind site's procedures. Compare your experience with the employer's actual requirements and ask how site-specific training and supervision are provided."
+    },
+    {
+      "id": "license",
+      "question": "Does every biomass plant manager need a boiler license?",
+      "answer": "A job title alone does not determine the answer. Massachusetts identifies a licensing route for a person designated to operate or have charge of a steam plant within the relevant scope. The plant, equipment, duties and applicable license class must be checked; a facility's air permit is separate."
+    },
+    {
+      "id": "wind-permit",
+      "question": "Does a wind operations manager personally hold the site's construction permit?",
+      "answer": "The facility permit and the manager's personal qualifications are different matters. South Dakota's PUC describes a construction permit requirement for wind facilities of 100 MW or more, with a separate notice requirement for smaller projects exceeding 5 MW. The actual project docket and applicable local requirements must be checked."
+    },
+    {
+      "id": "conditions",
+      "question": "Which role involves more time on site?",
+      "answer": "The answer depends on the employer and assignment. A biomass manager may coordinate a staffed plant, fuel yard and shifts; a wind manager may spend time across site assets and coordinating field work. Ask about travel, on-call coverage, contractor responsibility and the division between field and office work."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can AI help with in these careers in 2026?",
+      "answer": "A named tool can help query energy data, but it does not make the manager's operating decision. ABB's March 2026 announcement describes an EMS Copilot that lets users ask questions about energy usage, emissions drivers, costs and equipment performance. These vendor descriptions do not prove that a particular biomass plant or wind site uses the tools, or establish a measured benefit for either manager role. A responsible person still needs to check source data, site conditions, permissions and the applicable review process."
+    },
+    {
+      "id": "try",
+      "question": "How can I explore these careers without visiting a site?",
+      "answer": "Use EIA Electric Power Annual Table 1.1 on paper. In the biomass track, calculate the national wood and wood-derived generation change and identify plant records needed for local review. In the wind track, calculate the national wind generation change and identify site records. Neither national total diagnoses a facility or authorizes work."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-pay",
+      "title": "Occupation profiles and national wages",
+      "links": [
+        {
+          "label": "O*NET: Biomass Power Plant Managers",
+          "href": "https://www.onetonline.org/link/summary/11-3051.04",
+          "note": "Occupation tasks, reported titles and role scope."
+        },
+        {
+          "label": "O*NET: Wind Energy Operations Managers",
+          "href": "https://www.onetonline.org/link/summary/11-9199.09",
+          "note": "Occupation tasks and wind-site operations scope."
+        },
+        {
+          "label": "O*NET: Biomass manager wage reference",
+          "href": "https://www.onetonline.org/link/localwages/11-3051.04",
+          "note": "May 2025 BLS national percentiles for Industrial Production Managers, a broader group."
+        },
+        {
+          "label": "O*NET: Wind operations manager wage reference",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.09",
+          "note": "May 2025 BLS national percentiles for Managers, All Other, a broader group."
+        }
+      ]
+    },
+    {
+      "id": "paper-records",
+      "title": "Historical operating records",
+      "links": [
+        {
+          "label": "EIA Electric Power Annual Table 1.1",
+          "href": "https://www.eia.gov/electricity/annual/table.php?t=epa_01_01",
+          "note": "2025 and 2024 U.S. utility-scale national net generation by energy source, in thousand megawatthours."
+        },
+        {
+          "label": "EPA: Biomass co-firing at Rapids Energy",
+          "href": "https://nepis.epa.gov/Exe/ZyPDF.cgi/P100CGGF.PDF?Dockey=P100CGGF.PDF#page=22",
+          "note": "Table 2-2 contains 2007 test values; the report discusses invalid coal-feed-rate data and the derived blend."
+        },
+        {
+          "label": "South Dakota PUC: Border Wind Farm production",
+          "href": "https://puc.sd.gov/commission/dockets/electric/2024/EL24-029/Attach14A.pdf#page=2",
+          "note": "Attachment 14A page 2 reports 2023 monthly production and operating measures."
+        },
+        {
+          "label": "DOE: Menominee biomass utilization study",
+          "href": "https://www.energy.gov/sites/prod/files/2017/06/f35/menominee-tech-report.pdf",
+          "note": "Historical biomass combined heat and power system and district steam context."
+        },
+        {
+          "label": "DOE: Distributed Wind Market Report 2023",
+          "href": "https://www.energy.gov/sites/default/files/2023-08/distributed-wind-market-report-2023-edition_0.pdf#page=38",
+          "note": "Defines capacity factor and discusses a sample of distributed wind performance."
+        }
+      ]
+    },
+    {
+      "id": "permit-boundaries",
+      "title": "State and facility permit boundaries",
+      "links": [
+        {
+          "label": "Massachusetts: Special Operator License",
+          "href": "https://www.mass.gov/how-to/apply-for-special-operator-license-special-to-have-charge-or-operate",
+          "note": "Personal steam-plant operation or charge within the described licensing scope."
+        },
+        {
+          "label": "South Dakota PUC: Wind Energy",
+          "href": "https://puc.sd.gov/energy/Wind/default.aspx",
+          "note": "Wind facility siting and notice thresholds."
+        },
+        {
+          "label": "EPA: Who has to obtain a Title V permit?",
+          "href": "https://www.epa.gov/title-v-operating-permits/who-has-obtain-title-v-permit",
+          "note": "Facility air-permit applicability is distinct from individual credentials."
+        }
+      ]
+    },
+    {
+      "id": "employers-and-careers",
+      "title": "Employer and career examples",
+      "links": [
+        {
+          "label": "NAES: Altavista Biomass Plant Manager",
+          "href": "https://recruiting2.ultipro.com/NAE1000NAES/JobBoard/f858dd65-f751-41a6-add7-7b877e9b6076/OpportunityDetail?opportunityId=ba153d51-88d2-4a9d-a3ce-3c122c68b0c4",
+          "note": "Virginia senior manager annual base range and bonus eligibility; vacancy status can change."
+        },
+        {
+          "label": "NextEra Energy: Associate Wind Site Manager",
+          "href": "https://jobs.nexteraenergy.com/job/Mirando-City-Associate-Wind-Site-Manager-TX-78369/1444555900/",
+          "note": "November 26, 2026 Texas wind-site management example; hiring status may change."
+        },
+        {
+          "label": "DOE: Wind Site or Plant Manager Career Map",
+          "href": "https://www.energy.gov/cmei/systems/career-map-siteplant-manager",
+          "note": "Wind site maintenance, staffing, SCADA and contractor coordination context."
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI product and inspection examples",
+      "links": [
+        {
+          "label": "ABB: Generative AI in Energy Management System",
+          "href": "https://new.abb.com/news/detail/134577/abb-adds-generative-ai-capabilities-to-abb-ability-energy-management-system-to-accelerate-operational-insights",
+          "note": "March 30, 2026 vendor announcement describing natural-language queries of industrial energy data; not evidence of adoption or measured outcomes in either occupation."
+        }
+      ]
+    }
+  ]
+}

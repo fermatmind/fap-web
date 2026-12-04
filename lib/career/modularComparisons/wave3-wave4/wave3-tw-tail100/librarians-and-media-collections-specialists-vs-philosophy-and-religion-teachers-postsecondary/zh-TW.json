@@ -1,0 +1,639 @@
+{
+  "pairId": "librarians-and-media-collections-specialists-vs-philosophy-and-religion-teachers-postsecondary",
+  "locale": "zh-TW",
+  "title": "圖書館館員與館藏管理人員 vs 大專哲學與宗教領域教師：你想讓資料找得到，還是帶學生用資料論證？",
+  "shortTitle": "圖書館館員與館藏管理人員 vs 大專哲學與宗教領域教師",
+  "description": "圖書館編目、電子館藏和大學哲學／宗教研究怎麼選？看臺灣館員與大專教師的工作、專業人員資格、聘任和五分鐘書單試做。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "老師指定一本書，學生搜尋只看到舊版。館員要弄清楚哪一版找得到、能不能借；任課教師要決定換版後，這週還能不能討論同一個論點。想以編目、讀者服務或電子資源讓人取得資料，先看館員。想設計課綱、帶學生讀文本並評論證，先看大專哲學或宗教領域的教學研究職。喜歡讀書只是起點，先看你願不願意長期交出書目與近用證據，或教學及研究成果。",
+    "roleA": {
+      "badgeTitle": "圖書館館員與館藏管理人員",
+      "riasecLabel": "何倫 CSI",
+      "aliases": "職缺關鍵字可用：圖書館館員、編目、電子資源管理、讀者服務",
+      "keywords": "MARC 21、ISBN、電子館藏、館際合作"
+    },
+    "roleB": {
+      "badgeTitle": "大專哲學與宗教領域教師",
+      "riasecLabel": "何倫 SIA",
+      "aliases": "職缺關鍵字可用：哲學系專任教師、宗教學教師、佛教學系助理教授、大學兼任講師",
+      "keywords": "課綱、論證、教評會、助理教授資格"
+    },
+    "interviewBoundaryTitle": "用一份書單確認兩份工作何時算完成",
+    "interviewBoundaryQuestions": [
+      "館員職要負責編目、流通或授權哪一段？讀者找不到書時，紀錄須核驗到哪裡？",
+      "教職主要要設計哪種課、發展哪個研究方向？試教與研究著作各如何採認？"
+    ],
+    "riasecBoundaryNote": "何倫碼依本站興趣向量前三項排列。把它用來挑想試的工作活動，實際錄用、資格和責任還要看職務條件。"
+  },
+  "topology": {
+    "title": "從書單到讀者，再到課堂討論",
+    "summary": "館方先處理可發現的館藏和取得方法。教師再核文本的用途，想好課前讀什麼、討論與作業要評什麼。一本書可被找出來，並不自動等於全班能以同一版次完成評量。",
+    "ariaLabel": "圖書館館員與館藏管理人員與大專哲學與宗教領域教師的工作交接",
+    "leftZoneTitle": "圖書館館員與館藏管理人員",
+    "leftSteps": [
+      {
+        "title": "確定書目身分",
+        "detail": "題名、作者、ISBN 與版次"
+      },
+      {
+        "title": "核是否可近用",
+        "detail": "授權、借閱或館際合作"
+      },
+      {
+        "title": "交館藏證據",
+        "detail": "標位置、狀態與可替代途徑"
+      }
+    ],
+    "centerZoneTitle": "兩邊交接",
+    "upperBridge": {
+      "title": "交換書目與需求",
+      "line1": "指定版次和篇章",
+      "line2": "多少人需要及何時"
+    },
+    "lowerBridge": {
+      "title": "回覆可用範圍",
+      "line1": "替代版次與授權",
+      "line2": "仍待釐清的閱讀安排"
+    },
+    "rightZoneTitle": "大專哲學與宗教領域教師",
+    "rightSteps": [
+      {
+        "title": "設閱讀目標",
+        "detail": "分辨主張、理由及反例"
+      },
+      {
+        "title": "選讀本與段落",
+        "detail": "核版次、頁碼與讀前問題"
+      },
+      {
+        "title": "設討論與評量",
+        "detail": "留下課綱、規準與回饋"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "大學圖書館與大專教職，八個差異",
+    "summary": "公共館、校園館與專門館各有不同服務，哲學與宗教教職也有通識、本系及研究所專長需求。先看實際職缺對成果、主要服務對象和評估的定義。",
+    "roleAColumn": "圖書館館員與館藏管理人員",
+    "roleBColumn": "大專哲學與宗教領域教師",
+    "collapseButtonLabel": "收合細項",
+    "expandButtonLabel": "展開三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "每天交付",
+        "roleA": "校對書目、建立可檢索的題名及主題，或把查詢路徑與借閱限制交給讀者。電子館藏要留授權、連結狀態與服務窗口；錯誤紀錄會讓同一本書被搜尋成兩種。",
+        "roleB": "設課程大綱、必讀、練習、評量及回饋。哲學課可要求拆論證，宗教學課可比較歷史文獻、方法與脈絡。學術職也須按聘用範圍做研究與系務。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "大學及專門館",
+        "roleA": "大專院校館支援課程和研究，可作學科參考、館際合作與資料庫授權。專門館可依機構主題做典藏或可利用性。先問職缺要訓練的是書目服務、電子館藏還是活動。",
+        "roleB": "大學專任職可兼具教學、研究及服務。系所聘人看領域是否對上，可分哲學分科、宗教學方法、區域或文本研究。課綱還需要想通識班和研究所學生可負擔的難度。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "公共服務與兼任課",
+        "roleA": "公共館的服務可包含借閱、資料協尋與推廣。排班可能照開館時段，現場服務與後端編目各有成果。不要把所有館員職理解成在架上找書。",
+        "roleB": "兼任職以課程和學期為主要單位，要查是否含助教、辦公時間和課程設計責任。教師也會碰通識合授或跨系課，不能用一門招生課的負擔代表整個專任職。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "誰決定與複核",
+        "roleA": "館方依館藏政策或契約處理採購、授權、替代版及資料使用。館員可回覆可取得的版本，採購或開放範圍由相應權責人確認。",
+        "roleB": "任課教師按課程與校內規定決定指定閱讀及評量，系所聘任及教師資格審查依規定辦理。教評會的職掌以學校程序為準。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "典型職缺與週期",
+        "roleA": "國圖、縣市公共館、校圖及專門館可有不同編制。新書處理、學期電子資源需求、校園休假及場館開放影響安排；刊出的聘期和單位分工較有辨識力。",
+        "roleB": "大專校院哲學、宗教學或佛教學領域有不同徵聘需求。公開徵聘能看到專長、授課和代表作要求，不能拿一校的條件代表所有教師。備課、招生與學期評分有時會和研究截稿相疊。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "一線工具與材料",
+        "roleA": "用 MARC 21、ISBN、書目系統和權威名稱核版本及檢索。電子資源還要看授權說明與可取用途徑。Koha 編目可處理書目與館藏紀錄，修改前要確認目前哪筆是正確資料。",
+        "roleB": "用課綱、文本、引文管理、課程平台和評量規準。假如兩個譯本用語差異很大，老師要決定比較譯法本身，還是維持課程的核心論證問題。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "入行與轉向",
+        "roleA": "圖資課程、館務經驗與相關任用途徑各有制度。入門作品可用公開書目比較兩版同書與館藏位置，說明讀者如何取得。若目標是專業人力編制，直接回法規核證。",
+        "roleB": "要走哲學或宗教領域專任，先查博士或其他適用資格、代表著作及試教要求。高學歷是學術職個案的入場資訊，能教哪門課與研究是否符合徵聘仍由校方審定。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "讀者櫃檯要在現場接問題，書庫或實體館藏工作可能需要移動、整理資料。長時間編目也會反覆核對幾個欄位；如果怕輪假日，開館班表要先看。",
+        "roleB": "工作時間可包括上課、批讀、學生諮詢與研究，面對學生的問題和同儕評審也需要情緒餘裕。學位訓練、職缺等待和按學期兼任的收入起伏應列到職涯預算。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "指定讀本缺書，怎麼避免整班讀錯篇？",
+    "summary": "情境模擬：大專哲學通識課準備用一本倫理學讀本。指定譯本借出，庫內另有舊譯本，電子版還待確認有無同時使用限制。",
+    "triggerLabel": "書單只寫書名，館藏卻有兩版：",
+    "triggerBody": "較新的教材以章節標題劃分議題，舊版同一題材的頁碼不同。館內目錄提供兩筆書目，館方尚未取得電子授權可供這一班使用的確認。",
+    "triggerCaveat": "實際課程指定、館際合作及電子檔近用依校方程序及授權。題設只用公開書目或虛擬欄位，未提供任何未公開檔案。",
+    "rows": [
+      {
+        "stage": "對齊書目及可用條件",
+        "roleLabel": "圖書館館員與館藏管理人員",
+        "tone": "roleA",
+        "verifiedFacts": "目錄能確認兩筆版次，紙本的借閱狀態有時間戳。",
+        "openGaps": "電子授權人數與全文權限待核；舊版頁碼可能不同。",
+        "actionAndApproval": "館員核 ISBN、取用途徑和公開的版本資訊，交授課端及館內資源窗口。"
+      },
+      {
+        "stage": "確定可達課程目標",
+        "roleLabel": "大專哲學與宗教領域教師",
+        "tone": "roleB",
+        "verifiedFacts": "教師能辨預定的閱讀問題及需摘用的段落。",
+        "openGaps": "舊版術語是否會影響學生理解，以及是否能用同一頁碼，須再核。",
+        "actionAndApproval": "任課教師決定更換篇章或雙版本並列；由獲授權的課程承辦依校內流程更新課綱。"
+      },
+      {
+        "stage": "核教學及館藏的最後狀態",
+        "roleLabel": "館內資源權責人與任課教師",
+        "tone": "roleA",
+        "verifiedFacts": "館方可回傳確認後的連結、紙本數和適用時間；教師可提供已選定的閱讀單。",
+        "openGaps": "沒有認可的授權證據時保留待確認，另找適合的公開文本。",
+        "actionAndApproval": "館方權責人確認可近用方式，課程核准人確認版次與評量，再各自更新對外資訊。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "以一名學生能否重找閱讀材料驗收",
+    "recoveryAcceptanceCriteria": "學生能根據課綱找到指定版本、篇章與可用途徑。需要不同版本時，課綱列對照段落，給同一份討論與評量重點；若是電子資源另附實際可用條件。館方仍保留書目來源與服務紀錄，方便日後重查。",
+    "defenseLayerNote": "館員說清楚取得方式和版本，教師說清楚為何指定這段和如何評量。兩邊交給學生的是同一份可理解的閱讀安排。"
+  },
+  "payAndCerts": {
+    "title": "臺灣待遇與資格：公職、館員聘用與教職按不同制度",
+    "summary": "圖書館的職稱要先辨公務任用、校聘或約聘；大專教職要分專任與兼任。單看教育行業平均值會漏掉真正聘用制度。",
+    "salaryHeading": "官方調查的行業界線決定數字能否使用",
+    "salaryBody": "勞動部 114 年職類別薪資報告表 3 的受僱調查排除公共行政及小學以上各級公私立學校等；表 17 教育業涵蓋學前教育、教育輔助及其他教育，並非大專教職薪資。表 19 藝術、娛樂及休閒服務業也沒有可套用到完整館員群體的單一精確列。涵蓋行業的表使用民國 114 年 7 月平均經常性薪資、113 年全年在職者平均全年薪資所得和新臺幣單位；兩崗沒有同城同級可相減的調查資料。\n\n公立館員若屬公務任用，給付看適用職等俸級及相應加給；校聘或約聘看聘書、固定月給、期數和獎金。適用教師待遇制度的專任教師按相關規定看本薪或年功薪及加給；兼任先查實際核發的鐘點費、授課週數與學期約聘。研究計畫、額外授課、夏季收入及津貼分開辨認是否屬可保證款項。\n\n在同一城市用相近年資和場館或教學層級比。全時先核固定給付和保障月數，再分研究或專案。兼任以實開堂數、費率和確定的授課週數估一學期，再扣通勤、備課、批改和候聘空窗。館員另核夜間週末時段、輪替頻率、約聘續約時點及館務可學範圍。",
+    "certs": [
+      {
+        "name": "圖書館專業人員",
+        "officialScope": "可從多條途徑認定，包括國內外大學圖書資訊或相關系所畢業、圖書館專門學科論著經公開出版、具公務人員圖書史料檔案職系任用資格。另一路徑為依教育人員任用條例進用，且具國內外圖書資訊、人文社會相關科所及學位學程碩士以上畢業資格。另可依合規圖資課程二十學分或三百二十小時、三年以上圖書館專業工作經驗等途徑認定。",
+        "workplaceBoundary": "各類館有不同專業人員比例，部分國中小有明列補充途徑。公立館如何進用與是否列為專業人員分別查適用制度。",
+        "verificationTips": "按館別、職缺及學經歷拿出資格證明，公職再核職系任用。",
+        "officialLinks": [
+          {
+            "label": "圖書館法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=H0010008"
+          },
+          {
+            "label": "圖書館設立及營運標準",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0080093",
+            "note": "第4、5條專業人力及資格。"
+          }
+        ]
+      },
+      {
+        "name": "助理教授等大專教師資格",
+        "officialScope": "助理教授可按具博士或同等學歷、成績優良並有專門著作等途徑，法規也列碩士或同等學歷加相關研究、專門職業或職務四年以上，成績優良且有專門著作的途徑。另有依特定領域適用條件。",
+        "workplaceBoundary": "教師聘任和升等須走資格審查；具資格與受特定學校、學系聘用是兩件事。兼任另查學校和當期規定。",
+        "verificationTips": "分別核法律資格、校系徵聘、專長、代表著作與實際職級。",
+        "officialLinks": [
+          {
+            "label": "教育人員任用條例",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0150017"
+          },
+          {
+            "label": "專科以上學校教師資格審定辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0030024"
+          },
+          {
+            "label": "專科以上學校兼任教師聘任辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0150044"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿具體條件核會不會做進核心",
+    "interviewChecklistQuestions": [
+      {
+        "label": "用人制度",
+        "question": "館職是公職或契約聘用？試用、續聘和專業資格各在哪裡採認？"
+      },
+      {
+        "label": "教學責任",
+        "question": "兼任聘書列多少授課時間？回饋、會議與研究要求有什麼安排？"
+      },
+      {
+        "label": "館藏分工",
+        "question": "新人是否能負責編目、電子資源授權或一次館際協作？"
+      },
+      {
+        "label": "學術評估",
+        "question": "課程與代表作如何審查，第一年可拿到哪些教學或研究支援？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "給搜尋者一條路，或給學生一種思考方法",
+    "summary": "技能著重成果，條件看願意付出的時間與制度差異。可以各挑一份樣本核實。",
+    "skillsHeading": "技能｜你想練哪類交付？",
+    "skillsOptions": [
+      {
+        "id": "item-0",
+        "track": "roleA",
+        "label": "用 ISBN 分辨版本",
+        "summary": "比題名、責任者、版次及館藏狀態。",
+        "interviewQuestions": [
+          "館內如何查重複書目、改錯版？"
+        ]
+      },
+      {
+        "id": "item-1",
+        "track": "roleA",
+        "label": "設計讀者的取得指引",
+        "summary": "依授權、紙本或館際合作給讀者可行步驟。",
+        "interviewQuestions": [
+          "新人能接哪種查尋或電子資源目錄？"
+        ]
+      },
+      {
+        "id": "item-2",
+        "track": "roleB",
+        "label": "拆出論證結構",
+        "summary": "指出主張、理由和可挑戰的假設。",
+        "interviewQuestions": [
+          "試教更重視文獻深度還是帶討論？"
+        ]
+      },
+      {
+        "id": "item-3",
+        "track": "roleB",
+        "label": "把概念變成評分證據",
+        "summary": "尺度可查且能給一段具體回饋。",
+        "interviewQuestions": [
+          "系上是否有助教與評量協作？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜你能長期接受什麼？",
+    "conditionsOptions": [
+      {
+        "id": "item-0",
+        "track": "roleA",
+        "label": "接受展期與輪值服務",
+        "summary": "依館舍時段回應讀者，優先讓服務可持續。",
+        "interviewQuestions": [
+          "櫃檯與編目怎麼排，週末如何換班？"
+        ]
+      },
+      {
+        "id": "item-1",
+        "track": "roleA",
+        "label": "耐得住文字與實體館藏",
+        "summary": "判斷版次和整理館藏都需要時間。",
+        "interviewQuestions": [
+          "新人何時會換工作線，有哪些搬書或巡架安排？"
+        ]
+      },
+      {
+        "id": "item-2",
+        "track": "roleB",
+        "label": "接受長期學術評估",
+        "summary": "研究成果與投遞相隔長，教學、服務仍按學期。",
+        "interviewQuestions": [
+          "新聘評量在哪幾年、看哪些材料？"
+        ]
+      },
+      {
+        "id": "item-3",
+        "track": "roleB",
+        "label": "可負擔批改和備課",
+        "summary": "兼任可能有跨校通勤，每週工時須算到課外。",
+        "interviewQuestions": [
+          "教室、助教與 office hours 誰安排？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "館員職要負責編目、流通或授權哪一段？讀者找不到書時，紀錄須核驗到哪裡？",
+      "教職主要要設計哪種課、發展哪個研究方向？試教與研究著作各如何採認？"
+    ],
+    "crossTrackNote": "若你同時喜歡查找資料和帶人讀書，先練一份有取得指引的公開書單，再做一頁討論活動，拿給同學分別試。",
+    "offlinePrintHint": "各欄挑一項記在工作表。寫下要看的證據和對話對象，再帶去面試。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜找對書，或把它教成一個問題",
+    "summary": "任選館藏或教學一軌，用下面的紙面卡寫四行。國圖機讀格式及臺大開放課程提供欄位參考。書名、版本代號、存取狀態與角色皆為情境模擬。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開資料：",
+    "publicLinks": [
+      {
+        "label": "國家圖書館編目園地｜機讀格式",
+        "href": "https://catweb.ncl.edu.tw/announcement/ncl/marc"
+      },
+      {
+        "label": "臺大開放式課程｜哲學概論",
+        "href": "https://ocw.aca.ntu.edu.tw/courses/101S114"
+      }
+    ],
+    "factSummaryHeading": "可離線重做的題面：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：課綱學習目標是分辨倫理論證的主張與理由。讀本《生活中的倫理》甲版第三章「承諾」在二十至二十五頁，乙版同章在三十一至三十六頁。甲版是課綱目前指定的版本。"
+      },
+      {
+        "text": "館藏卡：今日印刷甲版已借出；甲版電子授權尚未核實。乙版印本架上有兩冊；書目都有題名和版次。由館內資源窗口查授權。"
+      },
+      {
+        "text": "教學卡：擬用乙版，任課教師確認後才由課程承辦更新。自編短段：「承諾前要想清楚能不能做到，因為對方可能依你的承諾安排時間。」學生須能指出短段的一個主張與一項理由。"
+      }
+    ],
+    "taskA": {
+      "title": "A軌｜館藏回覆",
+      "instruction": "寫出原指定書目、替代章及頁碼，同時分紙本和電子狀態。列誰確認授權，哪份資訊目前還不能承諾。"
+    },
+    "taskB": {
+      "title": "B軌｜寫課程更新草案",
+      "instruction": "列原版與擬採版的同章頁碼，根據自編短段寫一個要求學生找出主張與理由的問題。記核准順序、尚未核准時用哪一版及草案狀態。"
+    },
+    "rubricTitle": "展開評分及雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌。共用兩點加所選軌兩點，四點都能從交付找到就完成。",
+    "rubricItems": [
+      "共用：寫甲版是目前指定，第三章二十至二十五頁。",
+      "共用：乙版同章三十一至三十六頁。",
+      "A軌：甲版印本借出，乙版架上兩冊。",
+      "A軌：電子授權待館內資源窗口確認。",
+      "B軌：用自編短段設問，請學生指出一個主張與一項理由。",
+      "B軌：任課教師確認後才由課程承辦更新；目前仍是草案，沿用甲版。"
+    ],
+    "sampleAnswerALabel": "A軌樣答：",
+    "sampleAnswerA": "現行指定《生活中的倫理》甲版第三章「承諾」，二十至二十五頁，印本已借出。可請課程端核乙版同章三十一至三十六頁，架上有兩冊。甲版電子授權尚待資源窗口確認，回覆先標紙本與電子兩種狀態，暫不承諾全班可讀全文。",
+    "sampleAnswerBLabel": "B軌樣答：",
+    "sampleAnswerB": "課綱現用甲版第三章「承諾」，二十至二十五頁；擬採乙版同章三十一至三十六頁。請學生指出短段對「承諾前」提出什麼主張，並說明「對方安排時間」如何支持它。這份仍是草案，先沿用甲版。待任課教師確認乙版，再由課程承辦更新。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週作品｜館藏導讀或大專教學備課",
+    "summary": "只用國圖公開書目格式、職掌、臺大開放課程和學校公開徵聘來做。每週留能回查的材料、版本及在正式工作中由誰覆核。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "圖書館館員與館藏管理人員",
+        "badge": "圖書館館員與館藏管理人員",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交一張書目欄位表。用國圖 MARC 21 說明做題名、出版年、版本和識別欄四欄索引，拿兩筆公開書目逐一標哪些欄可分版本。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "做電子資源近用卡。以國圖全媒體編目規範辨資料類型，將實體館藏和合法公開全文各列一筆；標記可見說明，沒有權限的欄位留待核，不借他人帳號。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交一條讀者查詢路線。依公開圖書館服務職掌設定一個查找問題，給目錄查詢、確認版次及詢問館際合作窗口三個欄位，每步寫可核證據。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交一份清冊複核報告。用 Koha 編目文件的書目與館藏區分，建立兩筆自己設計的錯置案例，說明要改書目資料還是館藏狀態及交接對象。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "大專哲學與宗教領域教師",
+        "badge": "大專哲學與宗教領域教師",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交一頁課綱。讀臺大開放式哲學概論，從問題、閱讀與反省三點挑兩個可觀察學習成果，先定一小段閱讀，再用問題核學生是否做到。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交一份論證導圖。用臺大課程可公開取得的單元選一個問題，標出主張、兩個理由和一個反例，附頁或影片位置；材料暫時打不開就用課程簡介的哲學提問。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交一張評量規準。依 Moodle 評量工具的準則與等級概念，替上一週設二項準則及三個等級，評兩段自寫短答，寫清評分理由。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交一頁求職材料對照。用臺大哲學與法鼓佛教學的徵聘頁，各抽一種教學需求與代表作要求，標哪一個公開作品可證明合適及尚待準備什麼。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "把今天的比較帶到下一步",
+    "summary": "覺得兩邊都和閱讀有關時，先區分你願意做服務或論證。選一個下一步核自己的方向。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫職業興趣測試 60 題",
+        "tone": "accent",
+        "title": "整理想嘗試的工作活動",
+        "description": "整理偏好讀者互動、資訊整理或概念辯證。",
+        "purposeHint": "方向還沒定，先摸興趣。",
+        "ctaLabel": "開始職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對工作中的分工與條件",
+        "description": "核你能接受的服務時段、學術評估與求職時間。",
+        "purposeHint": "有意向，還要核對工作方式。",
+        "ctaLabel": "開始職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "候選職業",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換兩個職業繼續比較",
+        "description": "改比編目與檔案管理，或通識與研究助理。",
+        "purposeHint": "手上已有另一對候選。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試行動",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留下具體面試核對點",
+        "description": "把願做的成果及面試要核實的一條制度記下。",
+        "purposeHint": "想把看完的觀察變成行動。",
+        "ctaLabel": "打開探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "讀兩份職業檔案",
+    "profileLinks": [
+      {
+        "label": "圖書館館員與館藏管理人員職業檔案",
+        "href": "/zh-TW/career/jobs/librarians-and-media-collections-specialists"
+      },
+      {
+        "label": "大專哲學與宗教領域教師職業檔案",
+        "href": "/zh-TW/career/jobs/philosophy-and-religion-teachers-postsecondary"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "哲學讀得多，能直接轉去做圖書館專業人員嗎？",
+      "answer": "先看有無對應任用、圖資課程或館務經驗。公開館藏檢索和版本核對可練成作品；若職缺依法須列作專業人員，要按圖書館設立及營運標準核資格，哲學或宗教研究經驗也要能對實際職缺。"
+    },
+    {
+      "id": "entry",
+      "question": "想當哲學或宗教領域助理教授，一定要博士嗎？",
+      "answer": "有些教職明列博士學位為申請條件，例如臺大哲學專任徵聘。教育人員任用另列博士或同等學歷加著作，以及相應工作年資等途徑；最終依職級、校方條件與資格審查，請按目標聘缺準備。"
+    },
+    {
+      "id": "authority",
+      "question": "館員可以決定學生的書單和作業嗎？",
+      "answer": "依課程與館務分工。館員可協助找到版本、檢索與取得限制，教學用哪段及作業怎麼評由任課教師和適用校規決定。若電子書沒有全班可用的額度，館方提供條件，教師再調整教材。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "館員與大專教師的薪酬怎麼換成能比較的數字？",
+      "answer": "先看身分與保證項。館員可按本俸或本薪、專業加給、固定津貼與獎金拆；專任教師看本薪、學術研究等適用加給，兼任按鐘點和授課週數，固浮以書面為準。專業人力資格、可主責資源或教師職級是否納入定級，要看用人制度。純排架或只代課的工作，比較能否接觸編目、課程設計或研究。取同城相近責任與資歷條件，按年加總保證數，另列表用排班、兼任空窗、批改和跨校通勤。"
+    },
+    {
+      "id": "workday",
+      "question": "圖書館員一定要輪到假日？",
+      "answer": "看館別和實際分工。公共服務員可能配合開館，專案編目或行政職另有安排。帶一張工作週條件清單確認櫃檯、假日、調班與人力，不藉一間館推整體。"
+    },
+    {
+      "id": "transition",
+      "question": "宗教學教師的工作就是教授信仰嗎？",
+      "answer": "先讀系所課程與徵聘內容。宗教學課程可用歷史、社會科學或文本方法分析信仰和實踐，具宗教辦學特色的學校會另列到職期待。想教哪種課，依公開課綱、資料方法與校方任用逐項核對。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年編目或課程工具可替人判斷哪些工作？",
+      "answer": "Koha 可管理機讀書目和館藏，Moodle 可用已設規準記錄評量。機器可整理記錄或草擬問題，人要核版本、使用權、課程目標及評分是否一致。讀者的借閱紀錄、未公開作業和評分依學校或圖書館的授權處理。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "勞動部報告及教師聘用待遇",
+      "links": [
+        {
+          "label": "勞動部調查涵蓋範圍",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部表 3｜工業及服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部表 17｜教育業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=160"
+        },
+        {
+          "label": "勞動部表 19｜藝術、娛樂及休閒服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=168"
+        },
+        {
+          "label": "教師待遇條例",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=H0150046"
+        }
+      ]
+    },
+    {
+      "id": "law",
+      "title": "館員與教師法定資格",
+      "links": [
+        {
+          "label": "圖書館法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=H0010008"
+        },
+        {
+          "label": "圖書館設立及營運標準",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0080093",
+          "note": "第4、5條專業人力及資格。"
+        },
+        {
+          "label": "教育人員任用條例",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0150017"
+        },
+        {
+          "label": "專科以上學校教師資格審定辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0030024"
+        },
+        {
+          "label": "專科以上學校兼任教師聘任辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0150044"
+        }
+      ]
+    },
+    {
+      "id": "examples",
+      "title": "臺灣教學、館務及編目原始材料",
+      "links": [
+        {
+          "label": "國家圖書館編目園地｜機讀格式",
+          "href": "https://catweb.ncl.edu.tw/announcement/ncl/marc"
+        },
+        {
+          "label": "國家圖書館全媒體編目規範",
+          "href": "https://catweb.ncl.edu.tw/sites/default/files/upload/announcement/%E5%9C%8B%E5%AE%B6%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%85%A8%E5%AA%92%E9%AB%94%E7%B7%A8%E7%9B%AE%E8%A6%8F%E7%AF%84.pdf#page=11"
+        },
+        {
+          "label": "國家圖書館業務職掌",
+          "href": "https://www.ncl.edu.tw/functions"
+        },
+        {
+          "label": "臺大哲學系公開專任教師徵聘",
+          "href": "https://philo.ntu.edu.tw/web/announcement/announcement_in.jsp?np_id=NP1790839496449"
+        },
+        {
+          "label": "法鼓文理學院佛教學系公開徵聘",
+          "href": "https://www.dila.edu.tw/innerpage/cCcZI16yHCxh7WJc/B2dzW9FUQ5TZ3pr7"
+        },
+        {
+          "label": "臺大開放式課程｜哲學概論",
+          "href": "https://ocw.aca.ntu.edu.tw/courses/101S114"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "書目與課程平台文件",
+      "links": [
+        {
+          "label": "Koha 編目原廠文件",
+          "href": "https://koha-community.org/manual/latest/en/html/cataloging.html"
+        },
+        {
+          "label": "Moodle 評量規準文件",
+          "href": "https://docs.moodle.org/503/en/Rubrics"
+        }
+      ]
+    }
+  ]
+}

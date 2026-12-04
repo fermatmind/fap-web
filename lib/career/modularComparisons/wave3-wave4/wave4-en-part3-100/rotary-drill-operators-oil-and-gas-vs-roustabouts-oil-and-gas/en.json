@@ -1,0 +1,499 @@
+{
+  "pairId": "rotary-drill-operators-oil-and-gas-vs-roustabouts-oil-and-gas",
+  "locale": "en",
+  "title": "Rotary Drill Operator vs. Roustabout: Drilling Controls or Field Support?",
+  "description": "Compare oil and gas rotary drill operators and roustabouts by work, wages, training and safety boundaries.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "At a drilling project, the rotary drill operator works with the drilling crew and monitors the assigned drilling process; a roustabout supports the crew through varied equipment and general labor tasks. The operator’s decisions concern the drilling operation, while the roustabout’s assigned work helps the crew and equipment stay supported. Roles and authority depend on the employer and assignment.\n\nBoth jobs can involve demanding physical conditions and industry hazards. The historical and simulated paper records later on help compare communication, but cannot establish a real site’s status or authorize field work.",
+    "roleA": {
+      "badgeTitle": "Rotary Drill Operators, Oil and Gas",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Rotary driller, drill operator",
+      "keywords": "Rotary drill, drilling records, crew coordination"
+    },
+    "roleB": {
+      "badgeTitle": "Roustabouts, Oil and Gas",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Roustabout, oil field roustabout",
+      "keywords": "Field support, equipment, hand tools"
+    },
+    "interviewBoundaryTitle": "Ask about the real assignment",
+    "interviewBoundaryQuestions": [
+      "Which drill records and crew responsibilities belong to the operator?",
+      "Which field support duties and training are assigned to a new roustabout?"
+    ],
+    "riasecBoundaryNote": "Holland RCI summarizes the three highest O*NET interest dimensions; it is an exploration aid, not training, authorization or a safety assessment."
+  },
+  "topology": {
+    "title": "Different responsibilities at a shared worksite",
+    "summary": "Paper records help frame questions but cannot authorize work.",
+    "ariaLabel": "Three operator and three roustabout responsibilities around a simulated project packet.",
+    "leftZoneTitle": "Drill operator",
+    "leftSteps": [
+      {
+        "title": "Coordinate",
+        "detail": "Work with a drilling crew and monitor the assigned drilling process under employer authority."
+      },
+      {
+        "title": "Record",
+        "detail": "Maintain assigned drilling records."
+      },
+      {
+        "title": "Escalate",
+        "detail": "Bring an unclear drilling-record entry to the responsible reviewer."
+      }
+    ],
+    "centerZoneTitle": "Project packet",
+    "upperBridge": {
+      "title": "Different historical records",
+      "line1": "Daily drilling depths",
+      "line2": "Equipment and location"
+    },
+    "lowerBridge": {
+      "title": "Paper-only notes",
+      "line1": "Drilling-record review",
+      "line2": "Equipment-record review"
+    },
+    "rightZoneTitle": "Roustabout",
+    "rightSteps": [
+      {
+        "title": "Support",
+        "detail": "Support assigned crew and equipment work under employer training; responsibilities vary by site."
+      },
+      {
+        "title": "Communicate",
+        "detail": "Report an assigned issue through the site’s established channels."
+      },
+      {
+        "title": "Document",
+        "detail": "Identify missing information without claiming work occurred."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare operator and field-support work",
+    "summary": "Both jobs can share a site without sharing an identical assignment.",
+    "roleAColumn": "Rotary drill operator",
+    "roleBColumn": "Roustabout",
+    "expandButtonLabel": "Show 3 more rows: training, permits and transition",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "Primary responsibility",
+        "roleA": "O*NET describes a rotary drill operator setting up or operating drills in oil and gas extraction or exploration, as well as recording drilling information and training a crew. An actual position may have defined control-room, crew and reporting duties. Ask which responsibilities are assigned, who supervises the crew and how workers qualify for a more responsible position. A career description is not permission to operate a drill.",
+        "roleB": "An oil and gas roustabout performs a range of field-support and equipment-related tasks. O*NET includes work with hand tools and equipment as well as assistance to a rig crew, but a job advertisement may cover a different mix. Ask which activities a new hire actually performs, who supervises each assignment and what paid instruction is provided before field work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "records",
+        "dimension": "Evidence and tools",
+        "roleA": "A drill operator may use drill records and other site information to communicate what occurred during a shift. The record can identify a question for an authorized lead but does not replace the operator’s site procedures or verify a permit. Ask how records are reviewed, what information a new operator is expected to maintain and who resolves an unclear entry.",
+        "roleB": "A roustabout’s worksite may involve hand tools, equipment and materials under the employer’s assignment. A historical research-project report includes rental-equipment and location fields, but its entries do not establish present availability or an individual worker’s authority. Ask how equipment requests are documented, who reviews a mismatch and how a new employee is trained. The paper exercise involves no physical activity.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoffs",
+        "dimension": "People and decisions",
+        "roleA": "Operators can work with drill crews and supervisors, and their assigned records may be relevant to the next shift. Historical daily reports can show depth and a reported period; comparing their entries does not independently verify the field work. Ask who checks a record, how incomplete information is handed off and which decisions remain with the authorized supervisor.",
+        "roleB": "Field-support workers may take direction from a crew lead and coordinate with other employees. The handoff matters when an assignment, record or worksite condition is unclear. Ask who can answer a question and how employees can raise a concern. The title does not establish authority to approve a project, diagnose a problem or direct another worker.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work setting and cost",
+        "roleA": "Oil and gas sites can involve remote travel, extended shifts, weather and hazardous equipment. OSHA identifies vehicle, struck-by, fire, fall and hazardous-energy risks in the industry. Exposure and protections depend on the site and assignment. Ask about the shift schedule, paid travel, lodging, training and the employer’s safety program before comparing wages.",
+        "roleB": "Roustabout positions can also be physically demanding and affected by weather, travel and shift patterns. Duties, protective requirements and time away from home vary. Ask for a realistic schedule, paid hours, transportation arrangements and how the employer trains and supports a new worker. A higher nominal hourly rate may be less attractive if expected travel or unpaid availability is not accounted for.",
+        "defaultVisible": true
+      },
+      {
+        "id": "training",
+        "dimension": "Entering and progressing",
+        "roleA": "An operator position can require prior experience and site-specific training. O*NET lists both technical duties and crew training; neither is learned from a short online comparison. Ask what experience an employer recognizes, how paid progression is structured and when a worker’s records or assigned responsibilities are reviewed. Any real field work requires employer-directed training and supervision.",
+        "roleB": "An entry-level roustabout may learn a range of support responsibilities through employer instruction. Ask whether a trainee receives paid time, qualified supervision and clear feedback, and whether progression involves more than repeatedly moving materials. Clarify what is expected during the first shifts and who is responsible for assigning work. A practice note is not a certification or practical training.",
+        "defaultVisible": false
+      },
+      {
+        "id": "permits",
+        "dimension": "Permits and individual roles",
+        "roleA": "Texas RRC Form W-1 instructions address an application and state that drilling must not begin before RRC authorization. Oklahoma OCC lists an application to drill through Form 1000. These are state examples of project or operator requirements, not universal personal licenses for a rotary drill operator. The actual well, state and employer determine which rules must be checked.",
+        "roleB": "A project permit or application is not automatically an individual occupational credential for every roustabout. Both Texas and Oklahoma have agency processes for defined well activities, and an employer may impose additional training requirements. Ask the employer and appropriate agency about the particular work and location; do not infer a personal license from an application form.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Changing tracks",
+        "roleA": "A worker may bring knowledge of shift communication and the worksite from a field-support position into a pathway toward drill operations. The latter can involve additional responsibility, experience and employer training. Ask what paid progression and supervised assessment exist, and who determines readiness for the role. The transition is not automatic simply because both occupations work at oil and gas sites.",
+        "roleB": "An experienced operator may consider field-support work for a different mix of duties or schedule. Compare the actual assignment, paid hours, travel and advancement rather than assuming all field work is interchangeable. Ask how the employer accounts for prior experience and what role-specific instruction is required. Neither occupational title transfers authority to another job or site.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A simulated drilling-project handoff",
+    "summary": "One simulated project links a drilling progress note to a crew-support request.",
+    "triggerLabel": "Paper packet: ",
+    "triggerBody": "In an invented drilling project named Cedar-2, the operator’s simulated shift record lists a reported depth of 6,000 feet and notes that a crew-support request is pending. A separate request for this same Cedar-2 project lists three pickup trucks; its simulated equipment record lists two. The manager asks the operator and roustabout to prepare a paper handoff about the incomplete request.",
+    "triggerCaveat": "Cedar-2, its depth, vehicle records, staff and authority are invented. This incident is separate from the historical South Dakota drilling and Alaska truck reports used in the exercise. No site action or vehicle movement is authorized.",
+    "rows": [
+      {
+        "stage": "Drilling records",
+        "roleLabel": "Rotary drill operator",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated operator record identifies Cedar-2, a reported 6,000-foot depth and a pending crew-support request.",
+        "openGaps": "The record does not establish a vehicle’s availability or current field conditions.",
+        "actionAndApproval": "The simulated operator passes the Cedar-2 identifier and pending request to the simulated roustabout for a paper check of the support record. The project manager alone may approve the wording of a follow-up request."
+      },
+      {
+        "stage": "Equipment records",
+        "roleLabel": "Roustabout",
+        "tone": "roleB",
+        "verifiedFacts": "For the same simulated Cedar-2 project, the request lists three trucks and the equipment record lists two.",
+        "openGaps": "The third truck’s location and availability are unknown; no historical vehicle is assigned to this project.",
+        "actionAndApproval": "The simulated roustabout returns the shared project handoff to the manager with one truck unconfirmed. If the manager approves a written request, an authorized simulated records clerk logs it; no vehicle is moved."
+      }
+    ],
+    "recoveryAcceptanceTitle": "One project, documented paper handoff",
+    "recoveryAcceptanceCriteria": "The records clerk records the manager’s approval and attaches the request to the Cedar-2 packet. Check that the project identifier, reported depth, three requested, two recorded and one unconfirmed are retained. This closes only the paper handoff; the missing truck remains unresolved.",
+    "defenseLayerNote": "The simulated project is distinct from both historical examples; recording a request does not establish equipment availability."
+  },
+  "payAndCerts": {
+    "title": "Wages, work terms and state examples",
+    "summary": "National wage distributions can overlap despite different medians.",
+    "salaryHeading": "Compare the groups before comparing offers",
+    "salaryBody": "The May 2025 90th percentile for roustabouts was $64,530, above the rotary drill operator 25th percentile of $53,810. The occupational distributions overlap even though their medians differ. OEWS annual employee estimates for drill operators were $47,010 at the 10th percentile, $53,810 at the 25th, $67,890 at the median, $81,360 at the 75th and $101,860 at the 90th. Corresponding roustabout estimates were $36,420, $38,850, $46,960, $58,120 and $64,530. These wage-and-salary employee estimates exclude self-employed income, overtime premiums and employer benefit costs; they cannot predict an individual offer.\n\nAn actual job may quote an hourly rate and a shift schedule, with overtime, travel, lodging or other compensation governed by the employer’s terms. Do not assume a per diem or bonus from an occupational percentile. Ask what hours are guaranteed, which travel is paid, what lodging or benefits are provided and how the employer defines overtime. Also ask how experience, supervised responsibility, drill records or field-support skills affect the employer’s job grade and raise review.\n\nPut two offers on the same location, period and paid-hour basis. Separate guaranteed wages from contingent incentives, overtime premiums, travel, lodging and benefits. Ask whether paid training progresses from routine support to reviewed core responsibilities instead of remaining indefinitely at a low-value task. For a five-year education or training comparison, list wages and loan proceeds separately, subtract tuition after grants, living costs, travel and actual loan payments, and show remaining debt. State work weeks, interest and tax assumptions; borrowed money is financing rather than earnings.",
+    "certs": [
+      {
+        "name": "Texas project permit example",
+        "officialScope": "Texas RRC Form W-1 instructions address a permit application to drill, recomplete or re-enter and warn against beginning drilling before RRC authorization.",
+        "workplaceBoundary": "A project application or approval is not itself a personal occupational license for every crew member.",
+        "verificationTips": "Identify the project and activity and ask the operator and Texas RRC about the relevant authorization.",
+        "officialLinks": [
+          {
+            "label": "Texas RRC W-1 instructions",
+            "href": "https://www.rrc.texas.gov/media/ip0mwjw0/form-w-1-instructions.pdf",
+            "note": "Rev. 12/20, PDF page 1."
+          }
+        ]
+      },
+      {
+        "name": "Oklahoma project permit example",
+        "officialScope": "Oklahoma Corporation Commission lists Form 1000 for an application to drill, recomplete or re-enter.",
+        "workplaceBoundary": "A well application is distinct from an individual worker’s qualifications and employer training.",
+        "verificationTips": "Confirm the current form and rules for the specific activity with OCC and the operator.",
+        "officialLinks": [
+          {
+            "label": "Oklahoma OCC forms",
+            "href": "https://oklahoma.gov/occ/divisions/oil-gas/ogcd-forms/ogcd-paper-forms.html",
+            "note": "Current forms listing."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Before accepting an offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Schedule",
+        "question": "Which shifts, travel and lodging arrangements are guaranteed?"
+      },
+      {
+        "label": "Training",
+        "question": "Who provides paid training and assesses role readiness?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who checks project authorization and handles an unresolved report?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the actual work and support",
+    "summary": "A useful offer describes more than a job title or an hourly rate.",
+    "skillsHeading": "Activities to explore",
+    "skillsOptions": [
+      {
+        "id": "records",
+        "label": "Drill records",
+        "summary": "An operator may maintain information about drilling activities and work with a crew. A good question for an employer is how a new operator learns the reporting system and who reviews entries. The simulated paper packet below makes no claim that a well is authorized or that field work occurred. It is an exercise in identifying an information gap, not a drilling lesson.",
+        "interviewQuestions": [
+          "How are operator records reviewed and handed to the next shift?"
+        ]
+      },
+      {
+        "id": "support",
+        "label": "Field support",
+        "summary": "A roustabout can support a crew in a variety of assigned work involving equipment and materials. The mix depends on the employer and site, and hands-on work requires appropriate instruction. Ask what a new worker does during paid training, how assignments are communicated and who provides supervision. Do not treat a job description as instructions for using a tool.",
+        "interviewQuestions": [
+          "What tasks are assigned to a new worker and who supervises them?"
+        ]
+      },
+      {
+        "id": "communication",
+        "label": "Raising a question",
+        "summary": "Both roles can encounter incomplete information. A useful paper note identifies the record, period, unit and recipient without inventing an answer. Historical drilling and equipment records concern different projects; a simulated request cannot prove that a vehicle is available. At a real site, use the employer’s approved reporting channels and site-specific training.",
+        "interviewQuestions": [
+          "Who should receive an unresolved record or authorization question?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to ask about",
+    "conditionsOptions": [
+      {
+        "id": "hours",
+        "label": "Hours and travel",
+        "summary": "A worksite may be distant from home, and shifts may be long or arranged in rotations. Ask for the expected paid hours, travel arrangements, lodging and time off in writing. Check how the employer handles changes in assignment and whether travel is paid. A national annual wage estimate cannot describe an individual worker’s rotation or take-home pay.",
+        "interviewQuestions": [
+          "How are rotations, travel and lodging handled in this position?"
+        ]
+      },
+      {
+        "id": "safety",
+        "label": "Training and safety support",
+        "summary": "OSHA identifies hazards across oil and gas extraction, including moving equipment, vehicles, falls, fire and hazardous energy. A paper career exercise cannot assess a real worksite or provide operational training. Ask how the employer trains new workers, explains site-specific rules and supports workers in reporting uncertainty. The actual supervisor and safety program remain authoritative for the worksite.",
+        "interviewQuestions": [
+          "What paid site-specific training and reporting support are provided?"
+        ]
+      },
+      {
+        "id": "progress",
+        "label": "Progress and review",
+        "summary": "A progression path should identify the skills to be learned, the person who provides feedback and the compensation associated with increased responsibility. Ask whether early assignments can lead to reviewed records, crew support or other core work rather than indefinite repetition. Compare the path and written offer with your own priorities for schedule, income and time away.",
+        "interviewQuestions": [
+          "How does supervised responsibility affect progression and pay?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which responsibilities does the employer actually assign to this position?"
+    ],
+    "crossTrackNote": "Shared industry experience may help a transition, but training and authority are specific to the role and site.",
+    "offlinePrintHint": "Write one question about paid hours and one about who reviews an incomplete record."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Compare a drilling report or equipment handoff",
+    "summary": "Choose one five-minute paper-only track. Do not visit a site, inspect or handle equipment, move vehicles or send a real message.",
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "South Dakota historical well file",
+        "href": "https://sddenr.net/ogfiles/HARDING/4006320626.pdf#page=104",
+        "note": "PDF pp.103–104: consecutive 2007 daily reports; p.101 mentions tool inventory."
+      },
+      {
+        "label": "DOE Hot Ice daily report",
+        "href": "https://netl.doe.gov/sites/default/files/netl-file/A033004_drilling_and_coring_operations.PDF#page=191",
+        "note": "PDF p.191: a 2004 research project lists rental equipment and location."
+      }
+    ],
+    "factSummaryHeading": "Paper record card: ",
+    "factSummary": "South Dakota reports for State F-29H show 8,930 feet on September 21, 2007 and 9,098 feet on September 22; the latter lists 168 feet for the last 24 hours. Separately, the 2004 Alaska report lists two rental pickup trucks at Deadhorse. For a different invented training case, a request lists three pickup trucks and a simulated equipment record lists two. The location and availability of a third are unknown. A simulated manager authorizes an operator and roustabout to prepare paper notes for review.",
+    "taskA": {
+      "title": "Track A: Drilling-record comparison",
+      "instruction": "Compare the historical depths and the reported 24-hour figure. Prepare a simulated note for the project lead and records analyst; identify the well and dates. Do not claim independent field verification."
+    },
+    "taskB": {
+      "title": "Track B: Equipment-record handoff",
+      "instruction": "Use the DOE example to distinguish an equipment entry from a location. Compare the invented request and equipment record. Prepare a simulated note for the field lead and records analyst; do not claim vehicle availability or move anything."
+    },
+    "rubricTitle": "Check both common items and your track",
+    "rubricPassRule": "Meet both common checks and both checks for the selected track.",
+    "rubricItems": [
+      "Common: Distinguish the two historical projects from the invented request and preserve dates and units.",
+      "Common: Address both named recipients; no field work, vehicle movement or real message is authorized.",
+      "Track A: Calculate 9,098 − 8,930 = 168 feet and compare it with the reported 168 feet.",
+      "Track A: Identify State F-29H and the two 2007 dates; do not claim independent verification.",
+      "Track B: Identify the DOE record’s two rental trucks and location as historical; do not call them the simulated vehicles.",
+      "Track B: Compare three requested with two recorded, flag one unconfirmed, and ask the field lead and records analyst to review without assuming availability."
+    ],
+    "sampleAnswerALabel": "Drilling note: ",
+    "sampleAnswerA": "Project lead and records analyst: State F-29H’s September 21 and 22, 2007 reported depths are 8,930 and 9,098 feet: 9,098 − 8,930 = 168 feet, matching the latter 24-hour field. This compares historical records; it does not independently verify field work. The Alaska report and simulated request are separate. This paper note authorizes no field work, vehicle movement or real message.",
+    "sampleAnswerBLabel": "Equipment note: ",
+    "sampleAnswerB": "Field lead and records analyst: the 2004 Alaska example lists two rental pickup trucks at Deadhorse; they are not the simulated vehicles. The invented request lists three and its record lists two, leaving one unconfirmed. Please review the simulated record; the third vehicle’s location and availability are unknown. The South Dakota reports concern a different historical project. I have not moved a vehicle, performed field work or sent a message."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use these resources to compare preferences and prepare source-based questions.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Rotary Drill Operators, Oil and Gas",
+        "href": "/en/career/jobs/rotary-drill-operators-oil-and-gas"
+      },
+      {
+        "label": "Roustabouts, Oil and Gas",
+        "href": "/en/career/jobs/roustabouts-oil-and-gas"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work conditions and preferences.",
+        "purposeHint": "Use when schedule and work structure matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore a different career comparison.",
+        "purposeHint": "Use when another occupation interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Save questions for an employer.",
+        "purposeHint": "Use before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "How do the jobs differ?",
+      "answer": "A rotary drill operator’s occupation includes drilling controls, crew coordination and records. A roustabout performs varied assigned field-support and equipment-related work. The employer determines the actual responsibilities, training and supervision for a particular site."
+    },
+    {
+      "id": "median",
+      "question": "Which occupation has the higher national median wage?",
+      "answer": "The May 2025 OEWS median was $67,890 for rotary drill operators and $46,960 for oil and gas roustabouts, a $20,930 difference between employee occupation groups. It is not a promised raise for an individual."
+    },
+    {
+      "id": "overlap",
+      "question": "Do the national wage distributions overlap?",
+      "answer": "Yes. The roustabout 90th percentile was $64,530, above the drill-operator 25th percentile of $53,810. These are national wage-and-salary employee estimates, not guarantees for particular locations, shifts or job offers."
+    },
+    {
+      "id": "offer",
+      "question": "How should I compare two hourly offers?",
+      "answer": "Compare guaranteed cash using the same expected paid hours and location. List overtime premiums, travel pay, lodging, benefits and contingent incentives separately. Ask how experience and responsibility affect job grade and raise review, and whether paid training leads beyond routine support to reviewed core work. Read the written terms before assuming a per diem. For example, a hypothetical $60,000 base over 2,080 paid hours is about $28.85 per hour; over 2,340 hours it is about $25.64, before premiums. Neither figure sets overtime eligibility."
+    },
+    {
+      "id": "education",
+      "question": "How can I compare schooling and paid training?",
+      "answer": "Use a common five-year start date. List wages and loan proceeds separately, subtract tuition after grants, living and travel costs and actual loan payments, and report remaining debt. State paid weeks, tax and interest assumptions. Borrowing is financing, not earnings."
+    },
+    {
+      "id": "permit",
+      "question": "Is a well permit a personal license for both jobs?",
+      "answer": "No. Texas and Oklahoma examples concern specified project or operator applications. They do not automatically establish an individual occupational license for every worker. Ask the employer and relevant agency about the actual duties, location and requirements."
+    },
+    {
+      "id": "safety",
+      "question": "Can a paper exercise prepare me to operate equipment?",
+      "answer": "No. This exercise compares historical and simulated paper records. Real field work requires employer-directed site-specific training and supervision; the comparison does not authorize equipment or vehicle work."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI assist with in 2026?",
+      "answer": "Microsoft documents Copilot in Excel features that summarize workbook data and describe trends and formulas. With employer approval, it may assist with permitted non-sensitive spreadsheet information; a person must verify original records, units and results. It cannot establish a site condition, approve a permit or direct field work. Do not upload confidential records to an unapproved service."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupations and national pay",
+      "links": [
+        {
+          "label": "O*NET rotary drill operators",
+          "href": "https://www.onetonline.org/link/details/47-5012.00",
+          "note": "Occupation and work context."
+        },
+        {
+          "label": "O*NET roustabouts",
+          "href": "https://www.onetonline.org/link/details/47-5071.00",
+          "note": "Occupation and work context."
+        },
+        {
+          "label": "Rotary drill operator wages",
+          "href": "https://www.onetonline.org/link/localwages/47-5012.00",
+          "note": "May 2025 national employee estimates."
+        },
+        {
+          "label": "Roustabout wages",
+          "href": "https://www.onetonline.org/link/localwages/47-5071.00",
+          "note": "May 2025 national employee estimates."
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Employee wage scope."
+        },
+        {
+          "label": "Microsoft Copilot in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel",
+          "note": "Vendor description of workbook assistance; human verification required."
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "State and safety examples",
+      "links": [
+        {
+          "label": "Texas W-1 instructions",
+          "href": "https://www.rrc.texas.gov/media/ip0mwjw0/form-w-1-instructions.pdf",
+          "note": "PDF page 1."
+        },
+        {
+          "label": "Oklahoma OCC forms",
+          "href": "https://oklahoma.gov/occ/divisions/oil-gas/ogcd-forms/ogcd-paper-forms.html",
+          "note": "Current Form 1000 listing."
+        },
+        {
+          "label": "Oklahoma Form 1000 example",
+          "href": "https://oklahoma.gov/content/dam/ok/en/occ/documents/og/ogforms/forms-update-2020/oandg-21-form-1000.pdf",
+          "note": "Historical form, PDF page 1."
+        },
+        {
+          "label": "OSHA oil and gas hazards",
+          "href": "https://www.osha.gov/oil-and-gas-extraction/hazards",
+          "note": "Industry hazard categories; not a site assessment."
+        },
+        {
+          "label": "South Dakota historical daily reports",
+          "href": "https://sddenr.net/ogfiles/HARDING/4006320626.pdf#page=104",
+          "note": "PDF pp.101, 103–104; historic fields and records."
+        },
+        {
+          "label": "DOE Hot Ice historical report",
+          "href": "https://netl.doe.gov/sites/default/files/netl-file/A033004_drilling_and_coring_operations.PDF#page=191",
+          "note": "PDF p.191; equipment and location fields."
+        }
+      ]
+    }
+  ]
+}

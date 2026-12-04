@@ -1,0 +1,601 @@
+{
+  "pairId": "bioinformatics-scientists-vs-biologists",
+  "locale": "zh-TW",
+  "title": "生物資訊科學家 vs 生物學研究人員：你想讓植物資料能重跑，還是讓觀察能支持結論？",
+  "description": "用同一批植物觀測比較臺灣生物資訊科學家與生物學研究人員的研究交付、入行準備、薪資口徑與五分鐘試做。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "同一批植物觀測送到兩個人手上，生物資訊科學家要交一份可重跑的資料表，說清楚欄位對應、版本和沒接上的紀錄；生物學研究人員要說明哪個樣區真的觀察到什麼、調查條件允許怎樣的解釋。喜歡追為什麼兩個匯出檔列數不同，先看前者。想從樣區、調查努力量和鑑定線索讀出現地意義，先看後者。臺灣生態職只是生物學研究的一個方向。",
+    "roleA": {
+      "badgeTitle": "生物資訊科學家",
+      "riasecLabel": "何倫 ICR",
+      "aliases": "生物資訊研究人員、生物資訊分析人員、計算生物研究人員。徵才也可能按研究助理或研究員職級刊出。",
+      "keywords": "觀測紀錄 ID、物種 UUID、版本控制、Linux"
+    },
+    "roleB": {
+      "badgeTitle": "生物學研究人員",
+      "riasecLabel": "何倫 ICR",
+      "aliases": "生物學研究員、生命科學研究人員。生態方向也可查植物生態、植群或生物多樣性研究職。",
+      "keywords": "樣區、調查努力量、憑證標本、植群"
+    },
+    "interviewBoundaryTitle": "問自己最後要交哪種研究材料",
+    "interviewBoundaryQuestions": [
+      "資料匯入有例外時，誰決定資料表何時可以交下游？新人只接清理，還是能負責版本和重跑驗收？",
+      "調查季前後，誰定樣區及回訪條件？新人能看原始觀測、憑證標本與研究解釋怎麼接起來嗎？"
+    ],
+    "riasecBoundaryNote": "兩職在此同為 ICR。何倫結果可對照喜歡的研究、資料與實作活動；實際入行仍要看專業訓練、聘用分工和成果。"
+  },
+  "topology": {
+    "title": "兩個工作台怎麼接同一批植物觀測",
+    "summary": "觀測表、物種名錄與研究問題會在同一案相遇。資料端保住原始出處和版本，生物端保住當時的調查條件和鑑定依據，兩軌各把仍欠的證據列清楚。",
+    "ariaLabel": "植物觀測在資料與現地研究兩軌核對後交研究主持人。",
+    "leftZoneTitle": "生物資訊科學家｜讓比較表能重跑",
+    "leftSteps": [
+      {
+        "title": "固定觀測和名錄版本",
+        "detail": "保留資料集、原欄位、匯出時間、觀測紀錄 ID 與版本。"
+      },
+      {
+        "title": "核重複與對碼",
+        "detail": "觀測 ID 和物種 UUID 各有用途，把未核准的名稱對碼及空值分開。"
+      },
+      {
+        "title": "交付重跑紀錄",
+        "detail": "交分析表、例外、輸入、程式或可重演步驟，記下誰可解除暫緩。"
+      }
+    ],
+    "centerZoneTitle": "同一批觀測與名錄交付",
+    "upperBridge": {
+      "title": "先說清楚來源",
+      "line1": "以資料集與觀測 ID 找回原件。",
+      "line2": "把版本、觀察背景和待查分開。"
+    },
+    "lowerBridge": {
+      "title": "按權責回填",
+      "line1": "資料作者管理表和重跑。",
+      "line2": "研究團隊核觀測可支持的結論與發布內容。"
+    },
+    "rightZoneTitle": "生物學研究人員｜讓觀測可被理解",
+    "rightSteps": [
+      {
+        "title": "確認研究問題和範圍",
+        "detail": "說明樣區、季節、調查時段及觀測方式。"
+      },
+      {
+        "title": "查鑑定與調查依據",
+        "detail": "由紀錄、照片或可用憑證標本核分類與辨識可信度。"
+      },
+      {
+        "title": "交結果和限制",
+        "detail": "把已觀察、需複查、欠可比條件分開，安排後續調查與審閱。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "比較研究工具、工作環境和入行條件",
+    "summary": "同一個研究中心可同時聘兩類人。看公告首要交付和工作量，再問是否需兼做實驗室或資料支援。",
+    "roleAColumn": "生物資訊科學家",
+    "roleBColumn": "生物學研究人員",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "核心交付",
+        "roleA": "一份可由前後版本重建的資料表，附資料字典、分析環境、版本、重跑指引與例外。下游研究者能確定新增紀錄來自何處。",
+        "roleB": "一份可追到原觀察的研究紀錄及解釋，附樣區、調查努力量、鑑定根據和未完成事項。植物生態之外也有生理或演化等方向。",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "場域與分工",
+        "roleA": "學研分析團隊、研究核心設施、產業研發等。資料擁有人和下游研究者可以不同，應先問有哪些對接團隊。",
+        "roleB": "研究機構、研究室、博物或標本典藏與野外據點。職缺若以現地為主，另問雨天、季節和回訪怎麼安排。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具",
+        "roleA": "Linux、R 或 Python、CSV、Git，另有版本明確的植物資料庫。使用 TAIR10 和 Araport11 時分記組裝與註釋，才能辨識差異在哪層。",
+        "roleB": "樣區圖、觀測紀錄表、物種鑑定資料、照片或憑證標本。用不同來源互相核對名稱、物候和觀測日期，再整理成會議或報告。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "真實環境與勸退代價",
+        "roleA": "對碼和重跑看似單調，卻可能卡住整批分析。會有等待上游交件或運算資源的時段，遇到標籤不一致也得花時間回查。",
+        "roleB": "觀察時段受季節與天候影響，成果要等回訪。若不喜歡反覆查物種和調查限制，問職缺有多少外勤、長時間整理與報告工作。",
+        "defaultVisible": true
+      },
+      {
+        "id": "judgment",
+        "dimension": "最終工作判斷",
+        "roleA": "判斷匯入能否按既定版本重跑，晚來資料如何更新。未經確認的對碼要留例外，不替生態團隊定分類或解釋差異成因。",
+        "roleB": "判斷資料能支持出現、數量或分布的哪種說法。分類或感測資料有疑義，保留可查證據和替代解釋，依團隊分工複核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行準備",
+        "roleA": "生科加程式或資訊加生物背景都可查職缺。先做一份小型公開資料分析，展示輸入、版本、例外和輸出，可比只列工具具體。",
+        "roleB": "生命科學、植物生態或鄰近領域可按問題選學習方向。以研究助理入門時，問是否有調查與鑑定訓練；獨立研究職再核學位和成果。",
+        "defaultVisible": false
+      },
+      {
+        "id": "schedule",
+        "dimension": "工作時間軸",
+        "roleA": "固定發布版、例行資料更新或論文交稿會改變排程。面談問怎麼排運算、複核和變更說明，是否得一人維護。",
+        "roleB": "調查、補訪、鑑定和投稿各有時點。遇資料不全時要留可能再訪的時間，外勤、交通和紀錄整理都要計入工時。",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "可帶走的職涯能力",
+        "roleA": "能接資料字典、分析驗證及研究協作，再往管線、資料維運或計算方法。問工作是否能負責某批交付及事後修訂。",
+        "roleB": "能把研究問題化為可比較觀測，保留判斷及不確定性，再走更獨立的研究設計、長期監測或標本分類工作。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "植物名錄換版，同一筆調查被算了兩次",
+    "summary": "研究例會前，比較表同一天突然多一筆。舊名錄和新名錄還有名稱差異，另一個樣區欠時段。兩邊各攔下一個會造成誤讀的問題。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "P1 同一觀測紀錄 ID 在匯出表出現兩列。P2 的照片與調查時段則未附，同一分類代碼的新舊標籤對照還在等來源確認。",
+    "triggerCaveat": "匯出列可留原檔及例外供追溯。缺時段的紀錄仍在原件，簡單合併不能讓兩樣區變成同等涵蓋。",
+    "rows": [
+      {
+        "stage": "匯出與名錄",
+        "roleLabel": "生物資訊科學家",
+        "tone": "roleA",
+        "verifiedFacts": "同日同一觀測紀錄 ID 有兩列，版本資料可追。",
+        "openGaps": "新舊名錄對碼的映射尚未被確認。",
+        "actionAndApproval": "從唯一觀測表移除重複計入，原件保留。將名稱差異列例外，等來源確認後再核版本。"
+      },
+      {
+        "stage": "樣區與鑑定",
+        "roleLabel": "生物學研究人員",
+        "tone": "roleB",
+        "verifiedFacts": "已知樣區與觀察日期，P1 具照片代碼及時段。",
+        "openGaps": "P2 缺描述用的照片及調查時段，不能當與 P1 同等努力。",
+        "actionAndApproval": "向原資料來源查觀測證據與調查時段。結果先寫可辨識的觀測和限制，研究團隊核定使用。"
+      },
+      {
+        "stage": "研究例會",
+        "roleLabel": "兩職與研究主持人",
+        "tone": "roleB",
+        "verifiedFacts": "能分辨原匯出、唯一表與待查例外。",
+        "openGaps": "名錄更新與樣區可比性仍各有人追。",
+        "actionAndApproval": "主持人核表的發布範圍、能回答的研究問題，記下新版本回覆窗口和日期。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "接手人能從結果表逆查到哪裡",
+    "recoveryAcceptanceCriteria": "任取一列都能逆查 ID、匯出與名錄版本、樣區和能用的觀察證據。例外有來源與確認人，欠資料仍留空，開會版把可比範圍另列。",
+    "defenseLayerNote": "這個示例取公開欄位和合成紀錄，沒有地點細節。真正公開時要核開放授權及敏感資料規則，避免把模糊的位置反推回確切地點。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資｜先看合組，再讀職級與合約",
+    "summary": "兩個職名沒有各自的官方平均。全體及產業表只作市場背景，個別待遇從聘書的職級、經費與非例行工作核對。",
+    "salaryHeading": "生命科學合組的月薪與全年所得",
+    "salaryBody": "勞動部 114 年調查正式表 3，「生命科學及生物科技專業人員（含生態環境）」114 年 7 月經常性薪資是新臺幣 62,095 元，113 年全年薪資所得是 85.5 萬元。表 15 專業、科學及技術服務業同組為 66,213 元及 91.8 萬元。兩表月欄對應 114 年 7 月底在職，年欄對應 113 年全年均在職，且均限全時受僱。排除政府機關、小學以上各級公私立學校、兼職和自營等。學校聘用、政府機關研究職、兼任研究助理或個人接案須另外查；這兩列含其他專業，不拆兩職薪差。\n\n職缺可按學歷、經驗及職級訂薪。先分固定月薪、保證月份、經費能否續聘，以及專案支給有無書面承諾。生物資訊端另問維護與重跑所占時間，生物端另問外勤、交通及調查後整理如何計工時；報銷與報酬分開。\n\n同一地區、相近職級的兩份聘書，先按完整聘期折算保證總額，再比較津貼、遞補與續約。問資料交付署名與論文貢獻如何確認。若兩份工作都寫研究助理，說明自己是否能完整跟一次研究資料發布或跨季調查，較能判斷下一份工作的成長。",
+    "certs": [
+      {
+        "name": "生物資訊職缺與課程",
+        "officialScope": "臺灣研究雇主可依學位、研究經歷和資料分析作品看資格；跨域學程是學習途徑之一。",
+        "workplaceBoundary": "職缺若同時涉及研究方法、資料使用權或實驗室工作，再依雇主和研究程序核能力及授權。",
+        "verificationTips": "查主責是維護、研究分析或研究方法開發，請雇主說明對應職級和需要交的作品。",
+        "officialLinks": [
+          {
+            "label": "中研院植物生物資訊徵才",
+            "href": "https://abrc.sinica.edu.tw/ch/view.php?aid=6657&wid=5"
+          },
+          {
+            "label": "陽明交大生物資訊跨域學程",
+            "href": "https://cross.web.nycu.edu.tw/wp-content/uploads/sites/72/2023/06/%E7%94%9F%E7%89%A9%E8%B3%87%E8%A8%8A%E8%B7%A8%E5%9F%9F%E5%AD%B8%E7%A8%8B%E5%AF%A6%E6%96%BD%E8%A6%81%E9%BB%9E%E8%88%87%E5%BF%85%E4%BF%AE%E7%A7%91%E7%9B%AE%E8%A1%A8%E4%BF%AE%E8%A8%82%E5%B0%8D%E7%85%A7%E8%A1%A8-11205.pdf#page=4"
+          }
+        ]
+      },
+      {
+        "name": "生物研究任用與資料界線",
+        "officialScope": "植物生態研究可從調查、典藏或研究資料切入，依雇主列學位、工作分工及履歷。",
+        "workplaceBoundary": "正式現地研究另核地主或管理方安排、研究程序、調查及資料釋出要求。公開資料與內部限制紀錄按授權區分。",
+        "verificationTips": "確認是外勤、典藏或研究設計，及是否能跟完整調查、鑑定和發表。",
+        "officialLinks": [
+          {
+            "label": "林試所生態與植群研究",
+            "href": "https://www.tfri.gov.tw/cp.aspx?n=7712&t=179"
+          },
+          {
+            "label": "中研院生物多樣性研究中心徵才",
+            "href": "https://biodiv.sinica.edu.tw/zh_Join_Us"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "職缺同一欄位用同口徑問",
+    "interviewChecklistQuestions": [
+      {
+        "label": "薪資職級",
+        "question": "按哪一類學歷、年資或內部職等敘薪？保證給付幾個月？"
+      },
+      {
+        "label": "受僱期間",
+        "question": "經費到期、續聘及試用各怎麼算，外勤或遠端工時如何列？"
+      },
+      {
+        "label": "核心交付",
+        "question": "從第一手資料到交付的哪一步由我負責，誰複核與決定署名？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "桌面作品",
+    "title": "四週完成一份資料稽核或觀察證據備忘",
+    "summary": "先用本頁離線題卡，再從來源區選欄位或版本文件；可直接用紙或 CSV，無須帳號、外出、取新資料或做實驗。每週保留原輸入的版本和選用理由。",
+    "tracks": [
+      {
+        "id": "replay",
+        "title": "植物觀測資料版本包",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "依試做離線題卡抄兩個觀測 ID 及一筆重複，對照 TBN 下載欄位的觀測和分類欄組。交原表與字典各一張，原表的空欄要可辨識。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用題卡的新舊 T09 文字，另讀 TAIR 版本說明第 1 頁的組裝與註釋分層。交一張匯出、名錄、註釋三類版本表，列一項尚不能合併的對碼。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "用前兩週的原列和版本表，手工或用 CSV 工具產唯一觀測表，交原件列數、唯一 ID 數及例外名單，讓別人可憑三行規則重做。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "將原表一筆相同 R21 複製重跑，再試把 R22 照片代碼改成已填。交兩次結果的變更說明，唯一計數和例外標記各有驗收。"
+          }
+        ]
+      },
+      {
+        "id": "evidence",
+        "title": "植物樣區觀察備忘",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀試做「離線題卡」第二段，填 P1、P2 兩張證據卡。P1 記調查二十分鐘且有照片代碼；P2 的調查時段及照片代碼均標缺。兩張各保留觀測 ID，再對照 TBN 物種資訊的編號與分類階層欄。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀 TBN 觀測文件公開示例的數量與採樣方法欄，將離線題卡的照片、調查努力量和名稱分開。交一欄可查、一欄待補，每筆有 ID。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "只用題卡同日兩區資料，交三段研究備忘，先寫觀測，再寫樣區涵蓋限制，最後列可向資料提供人詢問的問題。不能補猜數量。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "以一張合成補件重新讀備忘：給 R22 照片代碼，時段仍空。交新舊差異各一份，讀者查得哪個判斷更新，哪個仍受限制。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把擅長的事與想過的工作日分開選",
+    "summary": "有些研究室同時招資料和現地人員。先選一個能交付的成果，再選一個願意長期面對的工作條件，帶兩個問題去看屬於哪種職缺。",
+    "skillsHeading": "技能｜兩個成果練習",
+    "skillsOptions": [
+      {
+        "id": "check",
+        "track": "roleA",
+        "label": "可重演的資料版本",
+        "summary": "找回一筆資料，標示觀測、分類和檔案版本，另一個人可重跑。",
+        "interviewQuestions": [
+          "新人交表時要寫資料字典和例外嗎？"
+        ]
+      },
+      {
+        "id": "map",
+        "track": "roleA",
+        "label": "管理對碼及例外",
+        "summary": "看到舊新分類標籤不同，能保留待核表與核定的 mapping。",
+        "interviewQuestions": [
+          "有權核名稱對應的是哪一方？"
+        ]
+      },
+      {
+        "id": "survey",
+        "track": "roleB",
+        "label": "評估樣區證據",
+        "summary": "用日期、時段與調查方法說明兩區的資料可比較到哪裡。",
+        "interviewQuestions": [
+          "外勤結束要交哪些紀錄，誰協助核鑑定？"
+        ]
+      },
+      {
+        "id": "scope",
+        "track": "roleB",
+        "label": "寫研究解釋與保留條件",
+        "summary": "從照片或憑證標本追鑑定，把一切待確認資料寫在同一份報告。",
+        "interviewQuestions": [
+          "由誰查研究結論是否超過資料範圍？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜比較平日節奏",
+    "conditionsOptions": [
+      {
+        "id": "maintenance",
+        "track": "roleA",
+        "label": "願意做資料維護",
+        "summary": "同一支程式碼可能為資料或套件版本更新而重跑多次。",
+        "interviewQuestions": [
+          "更新頻率和既有文件維護人是誰？"
+        ]
+      },
+      {
+        "id": "support",
+        "track": "roleA",
+        "label": "能等來源或運算支援",
+        "summary": "更動時間受上游與其他研究人員限制，可能須修訂交付約定。",
+        "interviewQuestions": [
+          "算力或資料卡住有共用支援嗎？"
+        ]
+      },
+      {
+        "id": "outdoors",
+        "track": "roleB",
+        "label": "接受季節與外勤時間",
+        "summary": "可能需要提前排交通、雨天備案與可比時段。",
+        "interviewQuestions": [
+          "外勤工作日、交通和補休怎麼排？"
+        ]
+      },
+      {
+        "id": "review",
+        "track": "roleB",
+        "label": "耐心查觀測及鑑定限制",
+        "summary": "同一筆觀察可因角度、時段或命名出現不確定性。",
+        "interviewQuestions": [
+          "遇有爭議分類或缺紀錄時由誰看原件？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "哪位前輩能拿去識別的工作文件說明完成條件？",
+      "試用期末如何驗收兩項相異的研究成果？"
+    ],
+    "crossTrackNote": "若兩種活動都喜歡，可爭取有公開資料維護的生態研究職或能與觀測團隊共作的資訊職。面談把兩類工時與複核分開問。",
+    "offlinePrintHint": "印一張觀測題卡，圈你保留的欄與想問的資料來源。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜一張資料便條或樣區便條",
+    "summary": "只用下列植物觀察紙卡。你要交一張便條，說明哪些原列能留作證據，以及哪件事需要查證。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "TBN 觀測紀錄文件",
+        "href": "https://www.tbn.org.tw/data/api/openapi/v25/occurrence"
+      },
+      {
+        "label": "TAIR 版本說明 PDF 第 1 頁",
+        "href": "https://www.arabidopsis.org/api/download-files/download?filePath=Genes%2FAraport11_genome_release%2Farchived%2FREADME.202103.md.pdf#page=1"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "TBN 官方欄位有觀測紀錄 ID、物種分類與採樣方法。TAIR 的版本說明分組裝和註釋。以下植物紀錄與代碼為合成。\n\n原列：五月四日，R21 在樣區 P1，T09，附照片代碼，調查二十分鐘。R22 同日樣區 P2，T09，照片代碼及調查時段都空。R21 在匯出表重複一列。\n\n名錄舊版 T09 寫植物甲，新版寫植物乙，還沒核定對碼。資料端交可重跑表給研究團隊；生態端交解釋和待查的觀測給主持人。",
+    "taskA": {
+      "title": "資料軌｜交重跑便條",
+      "instruction": "抄原列數及唯一觀測數。寫可查欄位、新舊名錄如何暫存及誰核對碼，指出 R22 空欄的處理。"
+    },
+    "taskB": {
+      "title": "生態軌｜交樣區便條",
+      "instruction": "抄兩區的調查條件，說照片和時段缺口如何影響比較；寫下一問和待確認的名稱。"
+    },
+    "rubricTitle": "展開核對點與雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "先遮住樣答。共用兩點加本軌兩點，找齊四點再對答案。",
+    "rubricItems": [
+      "共用：留觀察日、兩筆觀測 ID 及其樣區。",
+      "共用：保留 T09 新舊名稱差異，未核定不強行合併。",
+      "A軌：原表三列、唯一觀測兩筆，保留原件。",
+      "A軌：R22 空欄原樣保留，請名錄提供人核對碼。",
+      "B軌：區分 P1 有照片和二十分鐘，P2 兩欄空。",
+      "B軌：不直接比兩區涵蓋，向資料提供人問原時段或照片。"
+    ],
+    "sampleAnswerALabel": "資料軌樣答：",
+    "sampleAnswerA": "五月四日，原匯出三列保留，樣區 P1 的 R21 重複，與 P2 的 R22 合計兩筆唯一觀測。R22 的照片與時段維持空欄。例外表列 T09 舊名植物甲、新名植物乙，請名錄提供人核對版本和對碼，確認前暫緩依名稱合併，再交研究團隊依原始匯出及名錄版本重跑。",
+    "sampleAnswerBLabel": "生態軌樣答：",
+    "sampleAnswerB": "五月四日，P1 的 R21 有照片代碼且觀察二十分鐘；P2 的 R22 缺照片與時段，不能直接說兩區觀察涵蓋一致。保留 T09 舊名植物甲、新名植物乙，未核定先不合併。請提供人補 P2 的原時段和照片代碼，再由研究主持人看哪些解釋能進這次會議的正式研究報告。"
+  },
+  "tools": {
+    "title": "照想做的研究活動往下查",
+    "summary": "先查工作興趣，再把職缺寫的成果、工時和權責帶進決定。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "看看喜歡怎樣的研究活動",
+        "description": "比對六個興趣面向與資料整理、現地研究和工具工作。",
+        "purposeHint": "找方向。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "整理自己偏好的研究工作條件",
+        "description": "把工作方式和環境偏好帶回研究室或野外工作的實際安排。",
+        "purposeHint": "已有方向。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一對",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "再比一個相鄰研究職",
+        "description": "把另一個感興趣的職缺放進來核對交付與入行條件。",
+        "purposeHint": "已有兩個候選。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記動作",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "留下一個要做的職涯查證",
+        "description": "記下想補的技能、要問的責任或要重跑的公開資料。",
+        "purposeHint": "準備行動。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "讀兩個固定職業檔案",
+    "profileLinks": [
+      {
+        "label": "生物資訊科學家職業檔案",
+        "href": "/zh-TW/career/jobs/bioinformatics-scientists"
+      },
+      {
+        "label": "生物學研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/biologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pivot",
+      "question": "同樣是何倫 ICR，怎麼選第一個想投的職缺？",
+      "answer": "先找職缺要求交出的證據。能重跑的資料管線、版本和例外貼近生物資訊端；能回頭重讀的樣區紀錄、鑑定與研究解釋貼近生物學研究端。跨域職缺再按每週工時和複核人判斷。"
+    },
+    {
+      "id": "study",
+      "question": "生科背景能轉生物資訊嗎？",
+      "answer": "可以先把已有的生物知識用來解讀資料字典、分類版本和調查限制，再補程式、統計與版本管理。做一張小表讓同學照規則重演，比說熟悉十種工具更能回答實際能力。"
+    },
+    {
+      "id": "plant",
+      "question": "為什麼新舊植物名錄的名字不同，要先暫緩合併？",
+      "answer": "同一中文名未必對應同一分類身分，有學名或分類範圍變更也可能須查原始發布。用物種 UUID、資料庫名稱和版本向來源查，觀測 ID 則留作追溯原筆。"
+    },
+    {
+      "id": "external",
+      "question": "做植物研究一定要長期在野外嗎？",
+      "answer": "有植群調查、典藏、實驗室與電腦分析等分工，工作日比例隨團隊和主題而變。若看現地職缺，先問季節調度、雨天備案、內勤整理及分類複核，確認這些是不是自己願意做的部分。"
+    },
+    {
+      "id": "salary",
+      "question": "兩個職名都沒有單列薪資，怎麼比兩份聘書？",
+      "answer": "先拆保證月薪與固定給付、聘期和續聘。生物資訊端問重跑維護、設計和分析交付的職等；生物端問持續調查、鑑定及研究解釋如何被認列。只做例行匯入或純抄表的支援職要問能否接核心成果。用同城同級的保證所得與有效工時比較，再加交通、外勤和可確定的津貼。"
+    },
+    {
+      "id": "reuse",
+      "question": "能把公開植物資料放進求職作品嗎？",
+      "answer": "先看資料集授權和引用條件，說明來源、識別、版本與改過的欄位。把真實地點、提供人及聯絡資料從展示範圍排開。合成例應標明，可以靠公開欄位與版本說明驗收。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年，AI 能幫哪一段，哪一段要研究人員查？",
+      "answer": "可以在允許的資料上整理欄位說明、排版研究備忘或起草程式註解。生物資訊科學家仍以公開文件及重跑結果核版本、資料列數與例外；生物學研究人員要回觀察紀錄、調查條件和鑑定依據核內容。兩端都由資料及研究團隊確認公開範圍。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "臺灣薪資調查",
+      "links": [
+        {
+          "label": "勞動部完整報告表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30",
+          "note": "PDF 第 30 頁"
+        },
+        {
+          "label": "勞動部完整報告表 15",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=136",
+          "note": "PDF 第 136 頁"
+        },
+        {
+          "label": "勞動部調查定義",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "臺灣研究現場及課程",
+      "links": [
+        {
+          "label": "中研院植物生物資訊徵才",
+          "href": "https://abrc.sinica.edu.tw/ch/view.php?aid=6657&wid=5",
+          "note": "歷史職缺樣本"
+        },
+        {
+          "label": "林試所生態與植群研究",
+          "href": "https://www.tfri.gov.tw/cp.aspx?n=7712&t=179"
+        },
+        {
+          "label": "中研院生物多樣性研究中心徵才",
+          "href": "https://biodiv.sinica.edu.tw/zh_Join_Us"
+        },
+        {
+          "label": "陽明交大生物資訊跨域學程",
+          "href": "https://cross.web.nycu.edu.tw/wp-content/uploads/sites/72/2023/06/%E7%94%9F%E7%89%A9%E8%B3%87%E8%A8%8A%E8%B7%A8%E5%9F%9F%E5%AD%B8%E7%A8%8B%E5%AF%A6%E6%96%BD%E8%A6%81%E9%BB%9E%E8%88%87%E5%BF%85%E4%BF%AE%E7%A7%91%E7%9B%AE%E8%A1%A8%E4%BF%AE%E8%A8%82%E5%B0%8D%E7%85%A7%E8%A1%A8-11205.pdf#page=4"
+        },
+        {
+          "label": "臺大基礎生物資訊統計學",
+          "href": "https://course.ntu.edu.tw/courses/114-1/13075"
+        }
+      ]
+    },
+    {
+      "id": "plants",
+      "title": "植物觀測和註釋資料",
+      "links": [
+        {
+          "label": "TBN 觀測紀錄文件",
+          "href": "https://www.tbn.org.tw/data/api/openapi/v25/occurrence"
+        },
+        {
+          "label": "TBN 下載欄位",
+          "href": "https://www.tbn.org.tw/about/faq/82958628"
+        },
+        {
+          "label": "TBN 物種資訊",
+          "href": "https://www.tbn.org.tw/about/faq/80178774"
+        },
+        {
+          "label": "TAIR 植物註釋版本說明",
+          "href": "https://www.arabidopsis.org/api/download-files/download?filePath=Genes%2FAraport11_genome_release%2Farchived%2FREADME.202103.md.pdf#page=1",
+          "note": "PDF 第 1 頁"
+        },
+        {
+          "label": "Bioconductor 阿拉伯芥註釋套件",
+          "href": "https://bioconductor.org/packages/release/data/annotation/html/TxDb.Athaliana.Ensembl.TAIR10.html"
+        },
+        {
+          "label": "Git 版本控制原理",
+          "href": "https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control"
+        }
+      ]
+    }
+  ]
+}

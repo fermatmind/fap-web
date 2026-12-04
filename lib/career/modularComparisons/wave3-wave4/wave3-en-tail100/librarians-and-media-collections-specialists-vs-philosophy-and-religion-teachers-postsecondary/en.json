@@ -1,0 +1,603 @@
+{
+  "pairId": "librarians-and-media-collections-specialists-vs-philosophy-and-religion-teachers-postsecondary",
+  "locale": "en",
+  "title": "Librarians and Media Collections Specialists vs. Postsecondary Philosophy and Religion Teachers: Would You Find the Reading or Teach the Argument?",
+  "description": "Compare U.S. librarianship and college philosophy or religion teaching by daily work, entry routes, pay and a reading-list exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A class is about to discuss two authors who disagree. The instructor wants students to read both arguments, but the library record for one reading leads only to an abstract. The librarian determines whether students can obtain the right edition or what alternative access is possible. The philosophy or religion teacher decides what students should do with the texts and how their reasoning will be evaluated. Pick librarianship if you want to help different people find and use information and keep the systems that make it discoverable working. Pick college teaching if you want to build lessons around a subject and give sustained feedback on how students interpret, argue and revise.",
+    "roleA": {
+      "badgeTitle": "Librarians and Media Collections Specialists",
+      "riasecLabel": "Holland CSI",
+      "aliases": "Librarian, Academic Librarian, School Library Media Specialist",
+      "keywords": "Reference interview, MARC 21, discovery and access"
+    },
+    "roleB": {
+      "badgeTitle": "Postsecondary Philosophy and Religion Teachers",
+      "riasecLabel": "Holland SIA",
+      "aliases": "Philosophy Instructor, Religion Professor, Adjunct Faculty",
+      "keywords": "Course syllabus, argument maps, assessment"
+    },
+    "interviewBoundaryTitle": "Ask about the work you would own",
+    "interviewBoundaryQuestions": [
+      "Does this library position own reference, cataloging, instruction or collection work, and how are those duties scheduled?",
+      "Is this appointment structured around sections, advising, department service or research, and which parts are paid or counted in review?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests in work activities. Use them to choose tasks to explore. Qualifications, performance and hiring depend on other evidence."
+  },
+  "topology": {
+    "title": "How a reading becomes usable in a course",
+    "summary": "An instructor supplies the course purpose and the required reading. A librarian can verify editions and access for the intended audience. The instructor retains the course decisions, including the reading list, the assignment and the grading criteria.",
+    "ariaLabel": "How a reading becomes usable in a course",
+    "leftZoneTitle": "Librarians and Media Collections Specialists",
+    "leftSteps": [
+      {
+        "title": "Identify the request",
+        "detail": "Ask which title and edition are needed, who must be able to read it and when. Confirm whether students need the whole work or an excerpt."
+      },
+      {
+        "title": "Find and check",
+        "detail": "Use the discovery catalog, WorldCat or a provider record to locate a copy. Check whether the link resolves to full text, an abstract or a different edition."
+      },
+      {
+        "title": "Document access",
+        "detail": "Return the verified edition, access conditions and alternatives. If a request is still pending, describe its status so the instructor can plan around it."
+      }
+    ],
+    "centerZoneTitle": "Verified reading and course purpose",
+    "upperBridge": {
+      "title": "From course to library",
+      "line1": "Give the text, needed pages and class deadline.",
+      "line2": "Explain whether a substitute needs to represent the same argument."
+    },
+    "lowerBridge": {
+      "title": "From library to course",
+      "line1": "Report the edition and who can get it by the due date.",
+      "line2": "Flag access or license constraints before the course plan is finalized."
+    },
+    "rightZoneTitle": "Postsecondary Philosophy and Religion Teachers",
+    "rightSteps": [
+      {
+        "title": "Set the purpose",
+        "detail": "Write the course syllabus and identify what this particular reading helps students learn. In a philosophy course that could mean distinguishing a premise from a conclusion."
+      },
+      {
+        "title": "Build the activity",
+        "detail": "Give students a prompt grounded in the text they can access. In religious studies, that can include comparing how two sources interpret a practice in different historical settings."
+      },
+      {
+        "title": "Assess and revise",
+        "detail": "Use a rubric to give feedback on reasoning, evidence or contextual interpretation. Change the prompt if student work reveals that it tested access or hidden background knowledge."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "A public-library shift, cataloging assignment and college seminar can all involve explaining information. Compare whom you serve, what you produce and who sets the standard for a finished job.",
+    "roleAColumn": "Librarians and Media Collections Specialists",
+    "roleBColumn": "Postsecondary Philosophy and Religion Teachers",
+    "expandButtonLabel": "Show Specialties to compare and Switching disciplines",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "A reference answer, discoverable bibliographic record, accessible reading or collection decision. A completed reference request identifies the resource and the conditions for access. A cataloging assignment helps future users find the right item even when staff members change.",
+        "roleB": "A course plan, discussion activity, assessment and feedback. An instructor can teach an argument map that identifies a conclusion, its premises and an objection. In religion courses, assessment can center on the interpretation of texts and the evidence for a claim in context.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Tools and source material",
+        "roleA": "A discovery layer, WorldCat records, MARC 21 fields and interlibrary loan requests. A catalog record can identify an edition or electronic location. A librarian still has to check whether a user can access the item in the way the assignment requires.",
+        "roleB": "A syllabus, assigned editions, discussion plans, a learning management system and a rubric. In Canvas SpeedGrader an instructor can review submissions, use rubric criteria and leave feedback. The instructor decides which parts of a response satisfy the assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Authority and review",
+        "roleA": "Library policy and licenses govern access. Staff work with collection, access or rights colleagues when the available route is unclear. Access guidance can support a course decision without taking over the course’s academic standards.",
+        "roleB": "The appointing department sets teaching assignments and policies. The instructor designs or delivers the course within those rules and evaluates student work within assigned authority. A discussion about selecting a reading may involve librarians or other teachers.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Setting and real trade-offs",
+        "roleA": "In a service desk role, requests can interrupt project work. Library programming can include evening or weekend service. Cataloging or collections work can take concentrated time resolving records that look nearly identical. Check which of these work blocks the advertised job actually contains.",
+        "roleB": "Course schedules can leave large work blocks outside the classroom for preparation and grading. Some appointments are defined by a section count or a term. Others include advising, scholarship and service. Those demands differ, even when the course title is identical.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Employers and education",
+        "roleA": "Public library systems, schools and colleges offer different versions of the work. BLS says a master’s degree in library science is typical for librarians. School roles can carry separate credential requirements. A candidate pursuing collections work should be able to explain how they resolved an edition or access mismatch.",
+        "roleB": "Colleges and universities set faculty hiring requirements. BLS identifies a doctorate as typical for this detailed occupation, while specific positions may take a master’s. Look for discipline coverage and teaching evidence in the posting. A doctorate can involve a multi-year funding commitment before an appointment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Specialties to compare",
+        "roleA": "Public reference can involve many subjects and a broad patron base. Academic librarians can support research and information literacy. A technical services role may concentrate on records and discovery. Ask for the division of service, collection review and instruction before comparing titles.",
+        "roleB": "Introductory philosophy may ask students to distinguish a fair restatement from an objection. Religious studies courses can draw on historical, cultural or textual analysis. A job can combine courses from different areas. Verify what the instructor actually teaches and how sections are assigned.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Switching disciplines",
+        "roleA": "Teaching experience may transfer to information literacy or workshop design. Add evidence of reference interviewing, search and access decisions. An excellent lesson by itself cannot show you are prepared to own an electronic resources workflow.",
+        "roleB": "A librarian may bring subject collections and teaching support experience. Add coursework and evidence of disciplinary expertise, course design and grading, then check the appointing department’s credentials. Librarians with faculty status can have other duties and review criteria.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A reading list with a broken evidence chain",
+    "summary": "A college ethics course needs two authors’ positions available before a seminar. This simulated collaboration turns a seemingly small access issue into two separate pieces of work.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "The library discovery record for one work leads to an abstract, and a second entry points to an earlier edition with different pagination. The instructor needs a usable way to teach each author’s actual claim without making access differences part of the grade.",
+    "triggerCaveat": "In this example the librarian can report access and edits to the catalog through the authorized library process. The instructor decides which texts and analysis students must complete.",
+    "rows": [
+      {
+        "stage": "Verify the paths",
+        "roleLabel": "Librarian",
+        "tone": "roleA",
+        "verifiedFacts": "One result is abstract-only, and the earlier edition’s page numbers differ from the syllabus.",
+        "openGaps": "Coverage of the later edition is uncertain. A title match alone cannot establish that the course excerpt is available.",
+        "actionAndApproval": "Record which edition and format each result supplies. Check the authorized borrowing or licensed access route, and return the current status and an available alternative."
+      },
+      {
+        "stage": "Update the assignment",
+        "roleLabel": "Instructor",
+        "tone": "roleB",
+        "verifiedFacts": "Students must be able to examine two authors’ positions. One link cannot supply the assigned reading as posted.",
+        "openGaps": "The substitute has not yet been checked for the same learning purpose.",
+        "actionAndApproval": "Review the available alternatives, assign a comparable text if needed, and update the course syllabus and grading criteria together. Keep the task feasible under the reading permissions."
+      },
+      {
+        "stage": "Verify before posting",
+        "roleLabel": "Librarian and instructor",
+        "tone": "roleB",
+        "verifiedFacts": "The revised list can name exact editions and distinguish a complete text from an abstract.",
+        "openGaps": "A staff login may have access that a student does not have.",
+        "actionAndApproval": "Have someone check access in the intended student context. The instructor approves the final assignment and places the updated links in the course system."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Check access and learning criteria before release",
+    "recoveryAcceptanceCriteria": "A second reader should be able to open both assigned texts by the class deadline and use the same edition references as the assignment. The instructor confirms that the question and rubric reward interpretation and reasoning the texts can support. If the lending library cannot confirm delivery, use the verified alternative or change the deadline through the course process.",
+    "defenseLayerNote": "An electronic location in a record can help students find a resource, but library staff still need to verify what it makes available. Grading should follow the prompt students actually received and the evidence they could reasonably access."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "Compare national employee pay distributions first. Then distinguish a library’s regular appointment from teaching offers that may pay per course or depend on a term assignment.",
+    "salaryHeading": "U.S. employee wages and offer cash flow",
+    "salaryBody": "Nationally, the teacher median is higher and the ranges overlap. May 2025 BLS OEWS annual wage estimates for Librarians and Media Collections Specialists, SOC 25-4022, were $43,660, $56,310, $68,270, $84,480 and $103,990 at the 10th, 25th, 50th, 75th and 90th percentiles. For Philosophy and Religion Teachers, Postsecondary, SOC 25-1126, they were $49,140, $62,600, $80,260, $104,770 and $139,580. Both are exact occupational rows for U.S. employees covered by OEWS in the same period. The straight-time gross pay concept excludes overtime premium and employer benefits. The $11,990 difference describes published medians and cannot price one extra course, predict the pay of a particular appointment or estimate the effect of changing careers.\n\nA library offer can have a graded annual salary or an hourly schedule with particular evening or weekend terms. College teaching can appear as a yearly appointment, a term commitment or pay per section. Read whether the agreement covers office hours, grading, meetings, advising and preparation. If an adjunct assignment can be canceled, a posted section rate by itself gives no guarantee of paid work over the year.\n\nKeep five calendar columns for school net tuition after grants, cash for living costs, loan outlays, graduate funding and work income. For same-city jobs at a similar career stage, total guaranteed salary or assigned sections separately from contingent work. Divide each by paid and expected work time for planning, including preparation and grading under the written assignment. Check months with little or no income and when health coverage starts. Compare the cash left in year one and the total at the end of year five.",
+    "certs": [
+      {
+        "name": "MLIS and program accreditation",
+        "officialScope": "ALA publishes its directory of accredited master’s programs in library and information studies. A library science degree is a preparation pathway for library work.",
+        "workplaceBoundary": "A degree does not convey a particular library’s collection or access authority. Employers can use different requirements and equivalent experience for some assignments.",
+        "verificationTips": "Compare the degree requirement in the particular vacancy against the accreditation directory and the employer’s stated equivalencies.",
+        "officialLinks": [
+          {
+            "label": "ALA accredited programs directory",
+            "href": "https://www.ala.org/educationcareers/accreditedprograms/ALA-accredited-programs-directory"
+          }
+        ]
+      },
+      {
+        "name": "Public and school library credentials",
+        "officialScope": "New York’s public librarian certificate and California’s Teacher Librarian Services Credential illustrate different state-regulated assignments. The California route includes education and teaching-credential requirements.",
+        "workplaceBoundary": "A state pathway for a covered school or public library job does not determine college faculty appointment eligibility. Check what actual job setting and assignment are covered.",
+        "verificationTips": "Read your state agency’s scope and compare the job description, degree, pathway and any exam or renewal terms.",
+        "officialLinks": [
+          {
+            "label": "New York public librarian certification",
+            "href": "https://statistics.labor.ny.gov/olcny/public-librarian.shtm"
+          },
+          {
+            "label": "California Teacher Librarian Services Credential",
+            "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-562/"
+          }
+        ]
+      },
+      {
+        "name": "Postsecondary appointment",
+        "officialScope": "The institution decides how field, degree, teaching experience and scholarship are weighed. BLS gives the national occupational baseline, while an individual posting can specify alternative preparation.",
+        "workplaceBoundary": "A sample syllabus demonstrates teaching design. The appointing department controls who is assigned courses and whether research or service are included.",
+        "verificationTips": "Read the qualifications and contract length together. Check coverage expectations before treating this teaching appointment as a stable load.",
+        "officialLinks": [
+          {
+            "label": "BLS postsecondary teaching entry",
+            "href": "https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm"
+          },
+          {
+            "label": "Old Dominion University appointment example",
+            "href": "https://jobs.odu.edu/postings/26839/print_preview"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check these terms before you accept",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Hours and reviews",
+        "question": "Does the library schedule reserve time for catalog or collection work, and how are service hours and advancement reviewed?"
+      },
+      {
+        "label": "Courses and compensation",
+        "question": "How many sections are guaranteed, what preparation is expected, and when are cancellations confirmed?"
+      },
+      {
+        "label": "Credential and benefits",
+        "question": "Which degree or certification expenses are covered, and how does the appointment affect benefits eligibility?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolio",
+    "title": "Four weeks with public sources",
+    "summary": "Use an open reading and a synthetic request or class. Show the output and let a second person test it. Keep student work and restricted library records out of the portfolio.",
+    "tracks": [
+      {
+        "id": "portfolio-1",
+        "title": "Librarianship",
+        "badge": "Source access portfolio",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Record three actual search paths for a public topic. Save query, citation, edition and access state for each result. Ask another reader to reproduce at least one search and confirm which result is usable."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draft a small bibliographic record with a title, edition, and an electronic location. Compare your choice of fields with MARC 21 documentation, and make it easy to distinguish two similarly named readings."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a reference response to a mock course request. Use interlibrary loan guidance to explain what details are needed and what timing is unconfirmed. Provide one verified open alternative meeting the same scope."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build a reading guide for a new audience with four accessible sources. Ask a reader to identify each source type and open the text from a clean session. Update one route in response to the test."
+          }
+        ]
+      },
+      {
+        "id": "portfolio-2",
+        "title": "Philosophy or religion teaching",
+        "badge": "Course and feedback portfolio",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create an argument map from an open text. Identify one conclusion, its premises and a fair objection, or compare two interpretations and mark the evidence for each if teaching religious studies."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a syllabus excerpt and a lesson sequence with one measurable objective. Connect each part of the lesson to the assigned text and specify what a student does before, during and after the discussion."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a rubric with criteria for source use, reasoning and response to an objection. Test it on two synthetic paragraphs that differ in a way your rubric should detect. Explain the feedback in plain language."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a revised activity after a reader tries the prompt. Document one misunderstanding, the wording change meant to fix it and a check that distinguishes improved reasoning from knowing more background facts."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "What would you like to be responsible for?",
+    "summary": "Review both skills and work arrangements. A good record search can feel satisfying in isolation and still feel too interruptible on a service desk. Teaching a strong class can be rewarding while per-course scheduling is hard to plan around.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Find the actual text",
+        "summary": "Validate that an edition, format and page range match a request. Record anything that would prevent a reader from using it.",
+        "interviewQuestions": [
+          "Which access checks are expected for a reading assigned to many people?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Give precise feedback",
+        "summary": "Mark a short claim and evidence from a public essay. Write a response that tells the writer what improvement to make.",
+        "interviewQuestions": [
+          "What is the department’s expectation for written feedback and turnaround?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Teach discovery or argument",
+        "summary": "Prepare an activity someone can complete with a short resource. Observe whether the person can explain their result afterward.",
+        "interviewQuestions": [
+          "Will I run library instruction, full courses, or both?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Public service coverage",
+        "summary": "Ask how public requests, desk coverage and uninterrupted processing fit in the schedule.",
+        "interviewQuestions": [
+          "How much flexibility is there to move project time when the service desk is busy?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Study and hiring runway",
+        "summary": "Estimate net training time and whether appointment renewal is predictable for your target path.",
+        "interviewQuestions": [
+          "Who decides next term’s assignments and when will I hear?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Research and service",
+        "summary": "Read what work is included in promotion or renewal, beyond patron support or classroom hours.",
+        "interviewQuestions": [
+          "How are advising, committee work, subject development or scholarship recognized?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Does this library position own reference, cataloging, instruction or collection work, and how are those duties scheduled?",
+      "Is this appointment structured around sections, advising, department service or research, and which parts are paid or counted in review?"
+    ],
+    "crossTrackNote": "Use the skills list to choose a sample. Use the conditions list to choose what to investigate about a role or appointment.",
+    "offlinePrintHint": "Bring one actual source, syllabus or work sample to a discussion so you can ask a concrete question about the review process."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a reading list",
+    "summary": "Choose either track. Read the simulated materials in one minute, draft your output in three, then take a minute to verify it. The public material explains record and access formats. Both tracks can be completed offline.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "The Monday seminar asks students to compare whether an evening library reading room should stay open. Text A argues yes because students who work during the day need access. The search result shows only its abstract, no assignable full text. Text B argues no because the institution should fund extra daytime support first. The exact full-text edition for B is confirmed open to the class."
+      },
+      {
+        "text": "Text C is an open essay that supports evening hours because shared space helps students study after work. Its edition and relevant paragraph are verified. For this simulated syllabus, the instructor may choose a substitute and authorize the handout. The librarian can verify discovery and access findings."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "Library of Congress MARC 21 electronic location and access",
+        "href": "https://loc.gov/marc/bibliographic/bd856.html"
+      },
+      {
+        "label": "OCLC WorldCat discovery reference",
+        "href": "https://www.oclc.org/en/worldcat.html"
+      }
+    ],
+    "taskA": {
+      "title": "A. Write an access note",
+      "instruction": "List the access status for A, B and C. Give the instructor a practical choice for Monday and specify what would need verification before assigning A."
+    },
+    "taskB": {
+      "title": "B. Draft an argument prompt",
+      "instruction": "Use only the two verified full texts. State what students should identify and compare, and give one criterion for assessing their responses. Specify who authorizes the assignment."
+    },
+    "rubricTitle": "Check your work",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass when your response satisfies every Common check and every check for your selected track.",
+    "rubricItems": [
+      "Common: Identify A as abstract-only and treat B and C as verified full texts.",
+      "Common: Place the final reading choice with the instructor.",
+      "Track A: Give a practical access route for Monday.",
+      "Track A: State what evidence would make A assignable later.",
+      "Track B: Ask students to identify claims and the reasons behind them.",
+      "Track B: Give a way to judge a comparison grounded in the two texts."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "A currently leads to an abstract and I have no verified full-text route for Monday. B and C are verified full texts in the required editions, and C gives the instructor an available pro-evening alternative to A alongside B. I would send both verified links and let the instructor decide the final reading list. Keep A off the accessible list until we confirm a full-text route for the correct edition that the class can use by the deadline.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "A is abstract-only. I would propose the verified full texts B and C for the instructor to approve. Ask students to state each author’s position on evening opening, underline the reason the author gives, and explain where their priorities conflict. A satisfactory comparison should correctly connect C’s point about access after work and B’s preference for daytime support to their claims, using evidence from both assigned readings."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use one tool to answer your current question, from the subject you want to explore to the setting or appointment terms you need to compare.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Librarians and Media Collections Specialists",
+        "href": "/en/career/jobs/librarians-and-media-collections-specialists"
+      },
+      {
+        "label": "Postsecondary Philosophy and Religion Teachers",
+        "href": "/en/career/jobs/philosophy-and-religion-teachers-postsecondary"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Where does the librarian’s responsibility end and the instructor’s begin?",
+      "answer": "The librarian can locate, distinguish and help provide sources. The instructor owns the teaching decision and the assessment. Library staff can give students an information literacy lesson and instructors can become expert searchers. In an actual job, ask who is accountable for the course outcome and who is responsible for the availability and description of the material."
+    },
+    {
+      "id": "credentials",
+      "question": "Can I use an MLIS to teach philosophy at a college?",
+      "answer": "The department decides eligibility for a given appointment and course. Library preparation can be relevant to teaching research skills. Philosophy or religion appointments can require disciplinary graduate work and evidence of teaching preparation. A school librarian credential or a library degree by itself does not meet a department’s degree and subject requirements."
+    },
+    {
+      "id": "pay",
+      "question": "What pay details are missed if I compare only advertised amounts?",
+      "answer": "Compare the contract units first. A library salary or hourly rate is paid under a set schedule and grade, and a public or college contract can define raises or evening compensation. Teaching can include base appointment pay, additional sections or overload, depending on the written terms. Find out whether senior work means owning a collection or assessment decisions, rather than covering extra desk hours or delivering assigned slides. For offers at similar levels in the same city, record guaranteed paid months, duties outside contact hours, contingent work, unreimbursed expenses and the first date benefits begin."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can tools and AI assist with in 2026?",
+      "answer": "Discovery tools can match catalog fields and return candidate records. A learning platform can organize submissions and store rubric feedback. With institutional approval, a drafting tool can suggest topics or candidate feedback language. Librarians still need to verify the edition, provider and access status, and instructors need to inspect the student work and make the grade decision. A generated citation or comment is useful only after a reviewer can substantiate it."
+    },
+    {
+      "id": "appointments",
+      "question": "How can I spot a job that combines teaching and library work?",
+      "answer": "Look for a description of each duty and how it will be reviewed. Academic libraries can assign information literacy instruction and may grant faculty status under the institution’s rules. A role on a discipline’s teaching roster may instead have curricular, grading and service duties. Ask when each duty appears in the calendar and which decisions are yours."
+    },
+    {
+      "id": "sample",
+      "question": "What is the quickest way to try both?",
+      "answer": "Use a public reading you enjoy. Record its exact edition, access route and what a new reader might struggle to find. Later, write a question where a reader has to explain an author’s reason and defend an objection. Notice which part you want to revise after someone tries the materials."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupations and wage tables",
+      "links": [
+        {
+          "label": "O*NET Librarians",
+          "href": "https://www.onetonline.org/link/summary/25-4022.00#Tasks"
+        },
+        {
+          "label": "O*NET Philosophy and Religion Teachers",
+          "href": "https://www.onetonline.org/link/summary/25-1126.00#Tasks"
+        },
+        {
+          "label": "U.S. librarian OEWS percentiles",
+          "href": "https://www.onetonline.org/link/localwages/25-4022.00"
+        },
+        {
+          "label": "U.S. teacher OEWS percentiles",
+          "href": "https://www.onetonline.org/link/localwages/25-1126.00"
+        },
+        {
+          "label": "BLS library occupation handbook",
+          "href": "https://www.bls.gov/ooh/education-training-and-library/librarians.htm"
+        },
+        {
+          "label": "BLS postsecondary teacher handbook",
+          "href": "https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm"
+        },
+        {
+          "label": "BLS occupational projections and entry",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "BLS OEWS May 2025 methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "library",
+      "title": "Library practice and credentials",
+      "links": [
+        {
+          "label": "Library of Congress MARC 21 index",
+          "href": "https://www.loc.gov/marc/bibliographic/index.html"
+        },
+        {
+          "label": "Library of Congress MARC 856",
+          "href": "https://loc.gov/marc/bibliographic/bd856.html"
+        },
+        {
+          "label": "OCLC WorldCat",
+          "href": "https://www.oclc.org/en/worldcat.html"
+        },
+        {
+          "label": "ALA interlibrary loan guidance",
+          "href": "https://www.ala.org/rusa/interlibrary-loan-code-united-states-explanatory-text"
+        },
+        {
+          "label": "ALA accredited programs",
+          "href": "https://www.ala.org/educationcareers/accreditedprograms/ALA-accredited-programs-directory"
+        },
+        {
+          "label": "California teacher librarian credential",
+          "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-562/"
+        },
+        {
+          "label": "New York public librarian credential",
+          "href": "https://statistics.labor.ny.gov/olcny/public-librarian.shtm"
+        },
+        {
+          "label": "New York State Library certification program",
+          "href": "https://nysl.nysed.gov/libdev/cert"
+        },
+        {
+          "label": "ACRL joint faculty statement",
+          "href": "https://www.ala.org/acrl/standards/jointstatementfaculty"
+        },
+        {
+          "label": "ALA career guidance",
+          "href": "https://www.ala.org/educationcareers/careers/librarycareerssite/whatyouneedlibrarian"
+        }
+      ]
+    },
+    {
+      "id": "teaching",
+      "title": "Postsecondary appointments and instruction",
+      "links": [
+        {
+          "label": "Old Dominion posting example",
+          "href": "https://jobs.odu.edu/postings/26839/print_preview"
+        },
+        {
+          "label": "Canvas SpeedGrader",
+          "href": "https://community.instructure.com/en/instructure/kb/articles/662775-what-is-speedgrader"
+        }
+      ]
+    }
+  ]
+}

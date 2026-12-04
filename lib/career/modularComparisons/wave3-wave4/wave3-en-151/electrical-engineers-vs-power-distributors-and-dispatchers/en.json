@@ -1,0 +1,603 @@
+{
+  "pairId": "electrical-engineers-vs-power-distributors-and-dispatchers",
+  "locale": "en",
+  "title": "Electrical Engineer vs. Power Distributor and Dispatcher: Design Review or Shift Responsibility?",
+  "description": "Compare U.S. electrical design and power dispatch careers by engineering records, shift work, trainee pay, NERC role scope and a five-minute paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "The next crew sees an event time that conflicts with yesterday's engineering record. Would you rather revise what the equipment record means, or make sure the incoming team knows what is confirmed before the shift changes? An electrical engineer can own design assumptions, point definitions and verification for utility equipment. A power distributor and dispatcher maintains awareness and coordinates during an assigned shift, keeping the record clear enough to hand off. Design teams and dispatch teams can both use one set of reports. Their assessments travel to different people and they hold different responsibilities. If you are considering a move between them, compare the schedule, paid training and the decisions you would actually be authorized to make.",
+    "roleA": {
+      "badgeTitle": "Electrical Engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Electrical Design Engineer and project engineering are task searches. Power or utility keywords help narrow the assignment.",
+      "keywords": "Utility engineering, documentation and design verification."
+    },
+    "roleB": {
+      "badgeTitle": "Power Distributor and Dispatcher",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Power Dispatcher and System Operator can appear in sector searches. Check distribution, transmission and the actual position scope before treating them as equivalent.",
+      "keywords": "Control room, event timeline and dispatcher handoff."
+    },
+    "interviewBoundaryTitle": "Two questions that reveal who owns the work",
+    "interviewBoundaryQuestions": [
+      "Which controlled design or equipment definition would I maintain and who decides whether the verification is complete?",
+      "What would my training path be before taking a desk assignment, and which parts of the next shift's handoff would I own under supervision?"
+    ],
+    "riasecBoundaryNote": "The labels use the three strongest Holland dimensions in the career profiles. A preference for hands-on, structured or persuasive work does not establish engineering skill, control-room readiness or certification."
+  },
+  "topology": {
+    "title": "One discrepancy reaches two different desks",
+    "summary": "Utility design work defines what equipment and records mean across changes. Shift work keeps a reliable account of what the next team needs to know now. When a timestamp or label is ambiguous, identify whether it belongs to the technical definition, the recorded event or both.",
+    "ariaLabel": "Three engineering documentation steps and three shift handoff steps linked by an event review.",
+    "leftZoneTitle": "Engineering records",
+    "leftSteps": [
+      {
+        "title": "Find the controlled definition",
+        "detail": "Locate the design document, response definition or change record that explains what the observed label means."
+      },
+      {
+        "title": "Compare revisions",
+        "detail": "Identify which approved version applies to the evidence and which assumptions should be reviewed by the engineering owner."
+      },
+      {
+        "title": "Submit a scoped revision",
+        "detail": "Recommend correction to the record and preserve what operations can rely on while approval is pending."
+      }
+    ],
+    "centerZoneTitle": "Same event reference",
+    "upperBridge": {
+      "title": "Engineer sends",
+      "line1": "Controlled definition and design change status",
+      "line2": "Named reviewer and unresolved interpretation"
+    },
+    "lowerBridge": {
+      "title": "Shift team sends",
+      "line1": "Event timeline and the reported source",
+      "line2": "Confirmed status and assigned follow-up"
+    },
+    "rightZoneTitle": "Dispatch records",
+    "rightSteps": [
+      {
+        "title": "Read the reported record",
+        "detail": "Distinguish what the shift witnessed, what another team reported and what remains to be confirmed."
+      },
+      {
+        "title": "Prepare the handoff",
+        "detail": "Carry origin, time, identity and status into the shift log. Keep unverified records visibly open."
+      },
+      {
+        "title": "Close the handoff record",
+        "detail": "Have the assigned reviewer confirm the wording before the receiving team relies on the update."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "How design work and the control-room job feel",
+    "summary": "The power-dispatch occupation includes responsibility for coordinating electricity distribution or related operations within an assigned role. The examples here focus on the paper trail. Different organizations require different training and positions may have different coverage under reliability standards.",
+    "roleAColumn": "Electrical Engineer",
+    "roleBColumn": "Power Distributor and Dispatcher",
+    "expandButtonLabel": "Show 3 more: Employers and project clocks, Approval and escalation, Transfer question",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "What you deliver",
+        "roleA": "A controlled utility design, equipment requirement or verification note tells colleagues what the design means, which evidence supports it and which changes have been approved. At a vendor or consultancy, the document may have to travel across organizations. Engineering is accountable for a decision beyond the end of one shift.",
+        "roleB": "A shift log, event timeline or dispatcher handoff identifies which statements the next team can rely on and which were reported without confirmation. A covered operations position may carry additional real-time responsibilities. The handoff is valuable when it preserves gaps as clearly as it preserves verified information.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Where the day goes",
+        "roleA": "Work may involve design questions, stakeholder reviews, lifecycle changes or investigation of inconsistent equipment records. At a utility, engineering can serve the same equipment over multiple projects. A vendor engineer may join only during a particular design, verification or field review.",
+        "roleB": "A dispatcher manages attention across incoming records, communications and ongoing observations. Shift continuity means the outgoing worker must leave an accurate picture that survives a verbal conversation. Ask what the desk owns, who receives its records and how a trainee participates in handoffs.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Frontline tools and records",
+        "roleA": "Electrical design tools, one-line drawings, equipment point definitions and a change-control system can connect a revised drawing with its verification record. The useful portfolio artifact is often a reviewable decision. A screenshot of an engineering tool by itself leaves the design assumption and the owner hidden.",
+        "roleB": "An operations console, a timestamped event list and the shift log show related information with different roles. O*NET describes monitoring and recording using instrument or computer data. Compare the paper records by identity and time and ask which calls or entries become part of the controlled handoff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Work setting and trade-offs",
+        "roleA": "BLS describes electrical engineering office work with possible travel to project sites. Utility or service assignments can add site visits and schedule pressure when multiple groups rely on a single design review. A prospective hire should ask about on-call expectations and how travel or overnight work is handled.",
+        "roleB": "BLS describes shift work in its broader power occupations profile, and the exact role can involve sustained attention and collaboration in a control room. Rotating schedules can affect sleep and family life, and the handoff does not stop when one person gets busy. Verify the desk's actual roster.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "U.S. training and entry",
+        "roleA": "A related engineering bachelor's degree is the BLS typical route. Co-ops can give paid exposure before graduation. If regulated work is part of the job, ask about access to supervised experience and confirm state-board requirements. Show a requirement, the drawing version and the reviewed evidence.",
+        "roleB": "BLS describes a high school diploma or equivalent and extensive on-the-job training in the broader handbook group. Exact openings may impose higher educational or experience thresholds. Confirm whether training starts on payroll, how qualified coverage is staffed, and whether the job requires a NERC credential for the assigned position.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Employers and project clocks",
+        "roleA": "Engineering services, utilities and manufacturers can all employ electrical engineers. Utility-focused engineers may work on capital changes, continuing equipment support or vendor design review. Ask how much of the assignment is spent on new engineering and how much is maintaining the accuracy of long-lived documents.",
+        "roleB": "Utilities or other operators of assigned systems can organize dispatch work by shifts and long training programs. Transferable skills include concise coordination, record quality and attention to ambiguous evidence. The exact qualification and seniority clock belongs to the employer and the function; it may differ across desks.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Approval and escalation",
+        "roleA": "Engineering can approve part of a design record through an employer's change process. The PE license concerns regulated engineering scope. Even a licensed engineer needs the employer's separate authorization before assuming any dispatch responsibilities. The training example limits the engineer to evidence review.",
+        "roleB": "PER-003-2 covers certain real-time positions carrying reliability-related responsibilities in specified functions. A credential documents qualification for the covered scope. The employer assigns the actual operating position and authority. Clarify who signs a record, who can supervise a trainee and who holds responsibility in the targeted role.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "Transfer question",
+        "roleA": "For a move toward dispatch, translate technical language into a concise, timestamped record that someone can inherit. Learn what qualification the actual opening asks for. Make sure the shift roster appeals to you even when the technical subject matter is familiar.",
+        "roleB": "For a move toward engineering, retain your understanding of how technical information gets used. Add a design education route, specification and verification skills, and evidence of how you handle a controlled change. Observing a requirement in use differs from being qualified to sign its design.",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "Bonneville Power Administration names both electrical engineering and dispatcher roles in its public transmission job descriptions. ",
+      "linkLabel": "Read the published job descriptions",
+      "href": "https://www.bpa.gov/-/media/Aep/transmission/standards-of-conduct/tfe_position_descriptions.pdf",
+      "suffix": ". BPA lists electrical engineering and dispatch as separate assignments, with distinct oversight."
+    }
+  },
+  "incident": {
+    "title": "Two timestamps go into the turnover folder",
+    "summary": "A training team reviewing an event record notices that one time is labeled received while a second is labeled logged. A separate engineering definition is being revised. Someone needs to preserve the distinction for the next desk and someone needs to verify the definition.",
+    "triggerLabel": "Document discrepancy: ",
+    "triggerBody": "The handoff draft has promoted one timestamp to a confirmed event time. The engineering folder has two definitions, of which only one is approved. The exercise can be resolved as a records question even if the original event time remains unknown.",
+    "triggerCaveat": "This retrospective documentation scenario uses invented records and assigned reviewers. It contains no operating instructions.",
+    "rows": [
+      {
+        "stage": "Restore context to the log",
+        "roleLabel": "Power Distributor and Dispatcher",
+        "tone": "roleB",
+        "verifiedFacts": "Two label types appear in the documentation. They can be preserved as separate observations with their sources.",
+        "openGaps": "The available records do not establish the original event time.",
+        "actionAndApproval": "The assigned dispatcher prepares the revision and submits it to the shift lead, who can approve the handoff wording."
+      },
+      {
+        "stage": "Trace the definition",
+        "roleLabel": "Electrical Engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The technical folder distinguishes an approved point definition from a newer draft.",
+        "openGaps": "It remains to be verified whether another document used the draft wording and who needs the approved definition.",
+        "actionAndApproval": "The engineer documents the discrepancy and raises it in change control. The design authority approves any correction to the technical definition."
+      },
+      {
+        "stage": "Close the paperwork",
+        "roleLabel": "Power Distributor and Dispatcher",
+        "tone": "roleB",
+        "verifiedFacts": "The two source labels and the technical definition have separate owners. An incoming reader can see the distinction.",
+        "openGaps": "The record leaves the event time open and names who owns the follow-up.",
+        "actionAndApproval": "After shift-lead review, the assigned dispatcher files the approved wording. Engineering records follow the separate change authority."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When both records can be used",
+    "recoveryAcceptanceCriteria": "The dispatch handoff preserves both labels and sources and flags the time that remains unknown. The engineering review links the correct revision and scope. Each owner records what changed and where the unresolved issue went. This review closes documentation issues only.",
+    "defenseLayerNote": "A reliable event timeline can contain unknowns. Treating a timestamp as definitive before its meaning is confirmed can undermine the next shift's understanding and the later investigation."
+  },
+  "payAndCerts": {
+    "title": "Pay, trainee economics and job authority",
+    "summary": "Both occupations appear as exact detailed wage rows. The biggest early-career difference can be the time when you first start earning and the conditions attached to that pay.",
+    "salaryHeading": "May 2025 U.S. wages and what an offer adds",
+    "salaryBody": "The national engineering median is higher, while the dispatcher 75th percentile is higher than the engineering median. The overlap matters when comparing paid training and shift work. At the 10th, 25th, 50th, 75th and 90th percentiles, Electrical Engineers earned $76,550, $92,830, $120,630, $152,950 and $184,300. The separate Power Distributors and Dispatchers SOC reported $72,440, $90,200, $106,730, $130,940 and $154,270. These are same-market, same-period annual estimates of gross straight-time wages for OEWS-covered employees. The measure excludes self-employed workers, overtime premiums, shift differentials and employer-paid benefits. Differences between these rows describe occupational distributions; they cannot price a same-level offer or starting salary.\n\nA utility engineer may get salaried base pay and a company incentive under written terms. A dispatcher offer may have a trainee rate, a higher qualified rate, shift differentials, overtime and a separate benefit schedule where these are offered. The NERC requirement for a covered position and the employer's pay progression are different things. The same May 2025 state data show California medians of $144,040 for electrical engineers and $137,570 for power distributors and dispatchers, versus $119,010 and $139,390 in New York. The median ordering reverses from California to New York. Each state row aggregates locations and experience levels, so compare offers for the same labor market and career stage.\n\nBuild two five-year timelines. On the engineering side, price net tuition after grants, borrowing, paid co-op and the first salary. On the dispatch side, enter the first paid month, training rate, documented progression, any unpaid preparation and financing for education the actual employer requires. Use credible weekly hours and compare same-city, same-level packages on cash, retirement, health coverage, commuting and shift obligations. Treat an advertised apprenticeship as a distinct option only if a real offer specifies its wage, duration and training conditions.",
+    "certs": [
+      {
+        "name": "State Professional Engineer license",
+        "officialScope": "U.S. state boards issue engineering licenses and NCEES describes education, exams and experience. Under California's electrical document rule, covered plans or specifications issued for a permit or construction carry the responsible licensee's dated signature and seal.",
+        "workplaceBoundary": "Texas provides an exemption for regular full-time staff of qualifying privately owned public or cooperative utilities or affiliates. Staff must serve that employer exclusively and lack final approval or ultimate responsibility for covered designs on someone else's property or made public. Dispatcher qualifications are a separate staffing check.",
+        "verificationTips": "Check the project state, the deliverable and who holds responsible charge. Ask whether the employer can document supervised engineering experience.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure",
+            "href": "https://ncees.org/licensure/"
+          },
+          {
+            "label": "California PE Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf"
+          },
+          {
+            "label": "Texas engineering law and rules",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+          }
+        ]
+      },
+      {
+        "name": "NERC System Operator Certification",
+        "officialScope": "PER-003-2 applies to covered real-time positions performing reliability-related tasks for Reliability Coordinators, Transmission Operators and Balancing Authorities. Credential scope depends on the role.",
+        "workplaceBoundary": "Some distribution desks fall outside the covered positions. An employer may set its own prerequisites. Where the standard applies, supervised trainees and certified personnel have distinct responsibilities under the standard.",
+        "verificationTips": "Confirm the assigned function, which certification the job requires, the deadline for qualifying and who arranges paid training.",
+        "officialLinks": [
+          {
+            "label": "PER-003-2 operating personnel credentials",
+            "href": "https://www.nerc.com/globalassets/standards/reliability-standards/per/per-003-2.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Employer qualification for an assigned position",
+        "officialScope": "BLS describes lengthy on-the-job training for the broader power occupations group. A job may specify its own evaluations and qualification to work a desk.",
+        "workplaceBoundary": "A trainee's ability to prepare a log under supervision differs from authority to work the position independently. National credential and company designation solve different parts of qualification.",
+        "verificationTips": "Request the written trainee ladder and the minimum entry education, supervision and timing for each stage.",
+        "officialLinks": [
+          {
+            "label": "BLS training and workplace",
+            "href": "https://www.bls.gov/ooh/production/power-plant-operators-distributors-and-dispatchers.htm#tab-4"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Find the actual ladder behind the title",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Training",
+        "question": "Which stages are paid and what occurs if a trainee needs more time to qualify?"
+      },
+      {
+        "label": "Schedules",
+        "question": "Can you show the actual shift or on-call pattern and the rules for schedule changes?"
+      },
+      {
+        "label": "Job identity",
+        "question": "Does the opening maintain a design definition or own a real-time position, and who reviews each record?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skill and shift fit separately",
+    "summary": "A strong electrical background can be useful in a utility control organization. Independently decide whether the shift rotation, communication load and training terms suit the life you want. Design roles can have different burdens around project delivery and travel.",
+    "skillsHeading": "Skills you can show",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Read definition provenance",
+        "summary": "Identify an approved version and explain why a draft remains a lead for review.",
+        "interviewQuestions": [
+          "How does the engineering team document a proposed definition change?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleA",
+        "label": "Explain design coverage",
+        "summary": "Show who needs to see an interface requirement and which evidence applies.",
+        "interviewQuestions": [
+          "Who releases the technical record after a review?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Write a short handoff",
+        "summary": "Preserve what is confirmed, who said it and what remains unknown.",
+        "interviewQuestions": [
+          "What does a good training handoff look like?"
+        ]
+      },
+      {
+        "id": "skill-4",
+        "track": "roleB",
+        "label": "Communicate an unresolved issue",
+        "summary": "Keep a gap visible without overstating a timeline.",
+        "interviewQuestions": [
+          "How does a shift lead review a trainee's records?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can choose",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Site and travel",
+        "summary": "Check what work happens around equipment and how visits are scheduled.",
+        "interviewQuestions": [
+          "How much site time did the opening require last year?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleA",
+        "label": "Capital schedule",
+        "summary": "Find how approvals and supplier delays affect ordinary hours.",
+        "interviewQuestions": [
+          "Does the team have a design review schedule I would join?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleB",
+        "label": "Rotating hours",
+        "summary": "Check how nights, weekends or holidays enter the actual roster.",
+        "interviewQuestions": [
+          "When is the schedule known and how are changes assigned?"
+        ]
+      },
+      {
+        "id": "condition-4",
+        "track": "roleB",
+        "label": "Sustained attention",
+        "summary": "Decide if you want a role where documentation and communications can arrive at once.",
+        "interviewQuestions": [
+          "What parts of desk qualification assess written handoff and communication?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which role writes a record I could recognize from the paper exercise?",
+      "How does training change the responsibility a new hire can take?"
+    ],
+    "crossTrackNote": "Treat the shift pattern as a choice about work conditions, not a score for technical skill.",
+    "offlinePrintHint": "Bring these questions to a recruiter and record the answer for the specific desk or engineering unit."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes to reconstruct a handoff record",
+    "summary": "Choose one track and write a short records note. Use the card to distinguish a received time, a logged time and the still unconfirmed underlying event time. Spend the last minute checking reviewer authority. The example takes place on paper after the fact.",
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "Training reference H8 has an incoming note labeled received at 09:12 and a local entry labeled logged at 09:16. Both are local times in the same paper folder. Neither entry confirms when H8 happened. The approved definition D4 uses received for when a message arrived. Draft D5 proposes different wording and is still unapproved.\n\nAlex is the assigned dispatcher for the paper exercise, Casey is the shift lead, Morgan is the engineer and Sam is the design authority. Alex can file a reviewed handoff. Morgan can prepare a correction for Sam to review. No one has approved a change. The task does not involve an operating decision.",
+    "publicLinks": [
+      {
+        "label": "NERC event report attributes",
+        "href": "https://www.nerc.com/globalassets/programs/event-analysis/ero-event-analysis-process-documents/attributes_of_a_quality_event_analysis_report_20150211.pdf#page=2",
+        "note": "See the criteria for accurate event chronology."
+      },
+      {
+        "label": "O*NET power distributor and dispatcher tasks",
+        "href": "https://www.onetonline.org/link/summary/51-8012.00#Tasks",
+        "note": "See the monitoring, recording and coordination duties."
+      }
+    ],
+    "taskA": {
+      "title": "Write the engineering review note",
+      "instruction": "Identify the approved and draft records. Explain what the two labeled timestamps can support and say who reviews any proposed correction to the definition."
+    },
+    "taskB": {
+      "title": "Write the shift handoff",
+      "instruction": "Put both records in order and calculate the interval between receipt and logging. Leave the underlying time open and identify the reviewer and who may file the approved handoff."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Keep 09:12 received and 09:16 logged attached to H8 without treating either as the event time.",
+      "Common: Leave the underlying event time unconfirmed and keep the task to documentation.",
+      "Track A: Use D4 as approved and D5 as draft.",
+      "Track A: Route any technical correction prepared by Morgan to Sam for decision.",
+      "Track B: Report the 4-minute receipt-to-log interval without calling it an event delay.",
+      "Track B: Identify Casey as handoff reviewer and Alex as the filer after approval."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "For H8, 09:12 is the received time and 09:16 is the logged time. Under approved D4, received describes message arrival. D5 is an unapproved draft and provides no basis for relabeling the current record. Neither timestamp establishes when the event happened. Morgan can prepare a clarification that preserves both sources and their labels. Sam reviews and decides whether to change the definition, while the underlying event time remains unconfirmed in the documentation.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "H8 was recorded as received at 09:12 and logged at 09:16 local time. The receipt-to-log interval is 4 minutes. The underlying event time is still unconfirmed because the entries label two different record actions. I would keep both labels and sources visible, leave the event time open for follow-up and send the handoff to Casey for review. Alex can file the wording after Casey approves it. This updates the paper trail and supplies no operating decision.",
+    "collapseAnswersInitially": true
+  },
+  "tools": {
+    "title": "Investigate one condition at a time",
+    "summary": "The most useful next step depends on whether you are choosing what to explore or checking a specific job offer.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "Holland 60",
+        "tone": "neutral",
+        "title": "Explore the work that interests you",
+        "description": "Use the interest assessment if you are deciding which types of activities to explore first.",
+        "purposeHint": "Compare the work that interests you before choosing between engineering and operations.",
+        "ctaLabel": "Open Holland 60",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "Career 94",
+        "tone": "accent",
+        "title": "Compare the conditions you want",
+        "description": "Use the career assessment to reflect on your preferred work activities, style and conditions.",
+        "purposeHint": "Reflect on night schedules, concentrated attention and project work as separate conditions.",
+        "ctaLabel": "Open Career 94",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next comparison",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two more roles",
+        "description": "Compare either of these roles with an electrical technician or another utility occupation.",
+        "purposeHint": "Use this after you identify a specific adjacent job.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Interest worksheet",
+        "tone": "roleA",
+        "title": "Keep your questions in one place",
+        "description": "Save questions about trainee pay, shift pattern and engineering or log review authority.",
+        "purposeHint": "Use the worksheet when you have an opening or a person to interview.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full job profiles",
+    "profileLinks": [
+      {
+        "label": "Electrical Engineers",
+        "href": "/en/career/jobs/electrical-engineers"
+      },
+      {
+        "label": "Power Distributors and Dispatchers",
+        "href": "/en/career/jobs/power-distributors-and-dispatchers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "routes",
+      "question": "Can I apply for dispatch without an engineering degree?",
+      "answer": "Yes for openings whose stated education and experience requirements you meet. BLS describes substantial on-the-job training in the broader occupation group, and employers may use more specific requirements. Read the trainee route and the exact desk before assuming a bachelor's degree, prior utility work or certification is necessary for every opening."
+    },
+    {
+      "id": "pay",
+      "question": "How can I compare a dispatcher offer with an engineering offer?",
+      "answer": "Write guaranteed base, qualified rate, any shift differential or overtime separately from contingent engineering awards. Check how desk qualification or design responsibility changes the classification and whether the employer pays for training. Screen for positions limited to copying logs or cleaning drawings without a path to review. Compare same-city, same-level schedules, benefits and expected hours as well as pay."
+    },
+    {
+      "id": "automation",
+      "question": "What can 2026 documentation tools do for a shift or design team?",
+      "answer": "A console or archive can timestamp and index a record, and a spreadsheet can sort entries or flag inconsistent labels. An assistant can help draft a retrospective summary from authorized material. Humans verify the source and meaning of the entry, review its scope and retain approval for the work assigned to their role."
+    },
+    {
+      "id": "nerc",
+      "question": "Does every dispatcher need the same NERC credential?",
+      "answer": "No. Verify the exact function and position against the NERC standard. Its covered real-time reliability-related roles have credential requirements tied to the function. Employer training, assignment and qualification still matter even when a credential is required, and a distribution title on its own does not settle the question."
+    },
+    {
+      "id": "overlap",
+      "question": "Can an engineer work on dispatch documentation at a utility?",
+      "answer": "Yes. A utility may assign electrical engineers to maintain technical references used by dispatch teams or help review evidence after an event. Find out if the opening owns the design definition, the shift record or both kinds of documentation with distinct review assignments. Those duties alone do not establish authority over a covered real-time position."
+    },
+    {
+      "id": "condition",
+      "question": "What is the fastest way to decide if a control-room schedule suits me?",
+      "answer": "Ask the employer for a current scheduling example and lay it over your actual week. Mark sleep, caregiving, travel and the time consumed by shift changes. Compare that pattern with the specific engineering role's on-call or site expectations. The decision should be based on the assignment, not the job family alone."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "U.S. tasks, education and work settings",
+      "links": [
+        {
+          "label": "Electrical Engineers tasks",
+          "href": "https://www.onetonline.org/link/summary/17-2071.00#Tasks"
+        },
+        {
+          "label": "Power Distributors and Dispatchers tasks and preparation",
+          "href": "https://www.onetonline.org/link/summary/51-8012.00#Tasks"
+        },
+        {
+          "label": "Electrical Engineers education and work settings",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm"
+        },
+        {
+          "label": "BLS power occupations handbook",
+          "href": "https://www.bls.gov/ooh/production/power-plant-operators-distributors-and-dispatchers.htm",
+          "note": "Training and work environment for broader group; pay shows a separate dispatcher estimate."
+        },
+        {
+          "label": "BPA public transmission job descriptions",
+          "href": "https://www.bpa.gov/-/media/Aep/transmission/standards-of-conduct/tfe_position_descriptions.pdf",
+          "note": "March 27, 2026 publication. See Electrical Engineer and Assistant Dispatcher I and II on p. 1, plus Senior System Dispatcher on p. 4."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 OEWS wage tables",
+      "links": [
+        {
+          "label": "BLS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "See Concepts: gross straight-time employee wages, included and excluded elements."
+        },
+        {
+          "label": "Electrical Engineers U.S. percentiles",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00"
+        },
+        {
+          "label": "Power Distributors and Dispatchers wage mapping and U.S. percentiles",
+          "href": "https://www.onetonline.org/link/localwages/51-8012.00",
+          "note": "Exact detailed occupation."
+        },
+        {
+          "label": "Electrical Engineers in California",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00?st=CA"
+        },
+        {
+          "label": "Power Distributors and Dispatchers in California",
+          "href": "https://www.onetonline.org/link/localwages/51-8012.00?st=CA"
+        },
+        {
+          "label": "Electrical Engineers in New York",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00?st=NY"
+        },
+        {
+          "label": "Power Distributors and Dispatchers in New York",
+          "href": "https://www.onetonline.org/link/localwages/51-8012.00?st=NY"
+        },
+        {
+          "label": "Federal Student Aid net price guidance",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    },
+    {
+      "id": "licensure",
+      "title": "Education and authority",
+      "links": [
+        {
+          "label": "NCEES licensure overview",
+          "href": "https://ncees.org/licensure/"
+        },
+        {
+          "label": "ABET program accreditation",
+          "href": "https://www.abet.org/accreditation/what-is-accreditation/what-programs-does-abet-accredit/"
+        },
+        {
+          "label": "California Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf",
+          "note": "California Professional Engineers Act (2026), §6735.3(a), printed p. 13. Electrical documents and signing scope."
+        },
+        {
+          "label": "Texas engineering practice act and rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf",
+          "note": "TBPELS Acts and Rules, effective June 18, 2026, §1001.058(a), printed p. 13. Conditions and limits of the cited exemption."
+        },
+        {
+          "label": "NERC PER-003-2",
+          "href": "https://www.nerc.com/globalassets/standards/reliability-standards/per/per-003-2.pdf",
+          "note": "Purpose, applicability, requirements and supervised trainees."
+        },
+        {
+          "label": "U.S. DOL Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program",
+          "note": "Program structure only. It does not establish that the target dispatcher offer is a Registered Apprenticeship."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice, tools and evidence",
+      "links": [
+        {
+          "label": "NIST metrological traceability",
+          "href": "https://www.nist.gov/metrology/metrological-traceability"
+        },
+        {
+          "label": "KiCad PCB editor",
+          "href": "https://www.kicad.org/discover/pcb-design/"
+        },
+        {
+          "label": "NERC quality event report attributes",
+          "href": "https://www.nerc.com/globalassets/programs/event-analysis/ero-event-analysis-process-documents/attributes_of_a_quality_event_analysis_report_20150211.pdf#page=2",
+          "note": "January 2015 cover, p. 2. Cited for documentary chronology only."
+        }
+      ]
+    }
+  ]
+}

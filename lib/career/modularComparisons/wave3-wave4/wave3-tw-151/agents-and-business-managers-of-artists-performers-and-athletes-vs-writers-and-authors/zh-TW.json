@@ -1,0 +1,604 @@
+{
+  "pairId": "agents-and-business-managers-of-artists-performers-and-athletes-vs-writers-and-authors",
+  "locale": "zh-TW",
+  "title": "版權經紀人 vs 作家與內容創作者：賣哪種權利，寫到哪個版本",
+  "shortTitle": "版權經紀人 vs 作家與內容創作者",
+  "description": "同一本書，作者在改試讀樣章，經紀人卻在談日語出版。比較臺灣作品授權、內容寫作、稿酬版稅和工作節奏，再用同一份報表練交接。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "出版社說想出你的書，另外又問能不能翻成日語。你想先把樣章的故事寫順，還是先整理哪些權利能談、交到哪個國家？作家與內容創作者研究素材、寫稿並改到可驗收；這頁談藝人與創作者經紀職群中最接近出版的版權工作，任務是把作者的作品和買方對接，將媒介、語言、區域和報酬談成可查的條件。",
+    "roleA": {
+      "badgeTitle": "版權經紀人",
+      "riasecLabel": "何倫 ESC",
+      "aliases": "作家經紀、版權代理、版權經紀；演藝和運動另有不同工作場域",
+      "keywords": "出版提案、翻譯權、授權條件、結算"
+    },
+    "roleB": {
+      "badgeTitle": "作家與內容創作者",
+      "riasecLabel": "何倫 AEC",
+      "aliases": "作家、撰稿人、內容創作者",
+      "keywords": "書稿、採訪、校稿、定稿和委託交付"
+    },
+    "interviewBoundaryTitle": "用下一份會收到的文件問分工",
+    "interviewBoundaryQuestions": [
+      "這份版權職缺從作品介紹開始，還是要負責跨語授權談判及收款對帳？",
+      "寫稿職缺的回饋由誰彙整，幾輪修稿何時確認，不同媒介要交哪一版？"
+    ],
+    "riasecBoundaryNote": "何倫前三是工作活動興趣的參考。經紀需要協商與維繫對口，作家可在創作之外做資料核對和商務；契約能力、文字掌握與出版經驗要看實際成果。"
+  },
+  "topology": {
+    "title": "先讓作品可讀，再讓買方知道能買什麼",
+    "summary": "紙本出版、委託內容和跨媒介改編，是三種不同的成交條件。授權提案可以先送樣章，書稿如何定稿與何時能加開其他權利分開記錄。",
+    "ariaLabel": "左側經紀查剩餘權利、提條件與結算，右側作家取材、修稿及交付，中央交換樣章和應核權限。",
+    "leftZoneTitle": "版權經紀管理可洽談範圍",
+    "leftSteps": [
+      {
+        "title": "清點手上權利",
+        "detail": "版權表列語言、地區、媒介、期限及是否已有專屬約定。暫可讀樣章不代表能再轉給買方。"
+      },
+      {
+        "title": "提案與談判",
+        "detail": "依出版社或製作方需要整理梗概、可公開資料與市場條件。核稿費、版稅、最低保證及需作者同意的條款。"
+      },
+      {
+        "title": "留收款與期滿紀錄",
+        "detail": "用版稅結算單、報表及款項核對支付。作品暫停銷售、契約期滿或要續約時更新版權表。"
+      }
+    ],
+    "centerZoneTitle": "同一作品，樣章和授權各自追版本",
+    "upperBridge": {
+      "title": "經紀交給作者",
+      "line1": "彙整同一輪的用途需求及細節",
+      "line2": "備註誰能同意翻譯、改編或公布"
+    },
+    "lowerBridge": {
+      "title": "作者交給經紀或編輯",
+      "line1": "給核准對外的梗概與試讀樣章",
+      "line2": "完整稿、未核素材與修訂紀錄各留底"
+    },
+    "rightZoneTitle": "作家把素材做成能出版的稿",
+    "rightSteps": [
+      {
+        "title": "確定讀者與題目",
+        "detail": "先畫大綱、採訪及引文清冊，把預計交稿範圍或章節目的寫清楚。"
+      },
+      {
+        "title": "把稿改到可查",
+        "detail": "用追蹤修訂處理編輯回饋。人物、日期、引文及圖表要能查證，內容和格式各核一次。"
+      },
+      {
+        "title": "交稿與確認",
+        "detail": "交已同意版本及素材說明，保留原稿、修改版和校樣差異。下一個語種或媒介另確認用途。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七個差異，明白每天是在寫稿還是談權利",
+    "summary": "先看五列確認交付、工具與工作代價，展開其餘 2 列看入行與回款週期。",
+    "roleAColumn": "版權經紀人",
+    "roleBColumn": "作家與內容創作者",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合入行路徑與回款週期",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "核心交付物",
+        "roleA": "作品權利盤點、給買方的提案、條件比較、作者同意和付款跟進。翻譯、影視改編或有聲書若分開談，買方不能只拿一份授權應付所有媒介。",
+        "roleB": "書稿、樣章、修改紀錄和可供出版的定稿。受託撰文還會有來源、受訪者同意與可查交付，題目改動要寫回範圍及時程。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "主流合作方",
+        "roleA": "版權代理公司、出版集團或原創內容平台可以做跨語授權、引進書、對外授權或改編。出版社的版權窗口可能代表出版社，先看這份工作服務誰。",
+        "roleB": "出版社邀作者寫書、媒體或品牌委託撰文，也可自營創作。學術專書投稿會看書稿與審查，商業書或網路內容的讀者、節奏及審稿方式另定。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具與資料",
+        "roleA": "試算表用於版權表、洽談進度及帳務，另有提案簡報、紙本出版權條件表及各次合約稿。版稅結算單要能追到計價基礎與各期淨銷量。",
+        "roleB": "Word 追蹤修訂、資料庫或採訪筆記、校樣與引文索引。用稿件版號和註解追修改；媒體截稿前要留版面及確認時間。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "真實工作環境與勸退代價",
+        "roleA": "版權會議、書展與跨國電郵可耗去大段協調時間。對方發出興趣不等於成交，要有耐心在回信、審約、收款之間追蹤。差旅和跨時區要看職位。",
+        "roleB": "安靜長寫的時間需要事先守住，改稿期又可能被回饋和查證切成碎片。若收入靠稿件驗收或退貨後銷量，修改和等款期間要能負擔日常開支。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "授權與定稿權",
+        "roleA": "對外接洽、代簽、代收及怎麼分成均由契約決定。遇新語種、格式或區域，先找到有權核准的一方；不能用上一版合約代替新同意。",
+        "roleB": "負責內容和來源品質。作者是否能獨自授權、給編輯修改的程度、或可否把已發表稿放進作品集，應看著作歸屬、委託及授權。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行路徑",
+        "roleA": "從版權助理、出版業務或經紀助理開始。用一張可核版權表、比較兩份虛擬提案並寫待確認事項；外語能力可用來呈現跨語條件的差異。",
+        "roleB": "先做一篇有受眾與證據的完整書稿節錄，再示範如何把一輪回饋落到具體句子。同份作品保留乾淨版與修訂版，較能表達定稿能力。",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "工作與回款週期",
+        "roleA": "從送書訊、確認權利可談、交換報價，到簽約和對帳，銷量及退款可能跨期。只看出席的展場容易漏算大量事後追款。",
+        "roleB": "出版案可能先提案及試閱、再完稿與校對，上架後才有銷量結算。內容委託則要查每篇、每月或每階段驗收給付，條件對現金流差很多。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "紙書已在賣，日語翻譯來信要怎麼交接",
+    "summary": "情境模擬把一本書的銷售報表和新語種邀請放在一起。經紀算已成立的紙書收入，作家確認哪些檔案可交出版社；翻譯用途另等同意。",
+    "triggerLabel": "收到紙本報表：",
+    "triggerBody": "第二版出版約只含繁中紙本出版權。每本定價新臺幣四百元，已售六百四十本並退四十本，版稅按定價的百分之八乘淨銷量。新增日語翻譯尚未授權，出版社另等第二版試讀樣章。",
+    "triggerCaveat": "百分比和銀行入帳狀態為題面資料，不代表出版行情。授權人與交付人依本案例設定。",
+    "rows": [
+      {
+        "stage": "先對出版權與結算",
+        "roleLabel": "版權經紀人",
+        "tone": "roleA",
+        "verifiedFacts": "紙本淨銷六百本，依第二版每本三十二元，該期可列版稅一萬九千二百元。",
+        "openGaps": "日語翻譯仍沒同意，版稅是否已付要回付款紀錄。",
+        "actionAndApproval": "作者有權書面核准新用途，經紀等核准後再回覆。先把紙本結算送核對。"
+      },
+      {
+        "stage": "再準備可交樣章",
+        "roleLabel": "作家與內容創作者",
+        "tone": "roleB",
+        "verifiedFacts": "出版社只等試讀的第二版樣章，與完整可編輯書稿是兩份資料。",
+        "openGaps": "翻譯是否要多一份日文提案或改編摘要尚待授權。",
+        "actionAndApproval": "作者完成第二版樣章定稿後交出版社；全稿仍留在作者工作資料。"
+      },
+      {
+        "stage": "確認哪一條已結案",
+        "roleLabel": "版權經紀人",
+        "tone": "roleA",
+        "verifiedFacts": "紙本報表、版稅及作者確認各有版本，試讀檔可回查送稿時間。",
+        "openGaps": "新增日語利用仍是待決，尚不能登記為已簽。",
+        "actionAndApproval": "保留往來與結算單；若作者同意新授權，再由經紀照核准條件通知。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "紙本合作往下走，翻譯另開確認",
+    "recoveryAcceptanceCriteria": "淨銷、單本版稅和該期金額均可重算，付款證明與核算表各自保存。出版社收到了作者定稿的第二版樣章。翻譯在作者書面核准後才由經紀按語言、範圍及期限登記。",
+    "defenseLayerNote": "稿件的版本、版權表上的授權狀態及結算是否入帳是三套欄位。這樣新邀請來時，已成立的紙本工作可以繼續。"
+  },
+  "payAndCerts": {
+    "title": "月薪、稿費、版稅和佣金分四欄看",
+    "summary": "這兩個角色都可受僱或接案。版稅屬作品使用的計價；經紀佣金則依代理約定從相應款項計算。",
+    "salaryHeading": "官方職類薪資能回答哪一邊",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本表 3，工業及服務業全時受僱「編輯、作家及有關撰稿人員」114 年 7 月平均經常性薪資新臺幣 44,430 元。表 12 出版影音及資通訊業同列總計為 44,307 元；其中出版業子欄 44,496 元。這些是同月、同幣、同經常性薪資定義的合併職類與不同覆蓋範圍，沒有把作家單列。版權經紀亦未獨立發布，不可用兩個彙總數相減當同城薪差，自營人和獨立授權收入也不在全時受僱口徑中。\n\n受僱經紀可有固定月薪與案源績效，委任可另約月費、成交抽成或按期實收結算；代理方收到的全部授權金不等於自己的收入。受僱內容職缺可比較固定月薪、職務津貼與變動獎金。委託寫作可計件、字數或里程碑；書籍可另收預付稿酬、版稅或新增使用的授權金。固定及變動依書面約定，定價或實收做分母同樣可談。\n\n同城同級受僱先算一年保障，分欄列變動收入、通勤與工作工時；接案則把實收減訪談、差旅、圖像使用、校對等自付，再除包含修訂及等待的時數。把預付是否抵扣版稅、退貨怎麼算、每期對帳日與最晚付款日寫在同一張表，可知道到帳前要預留多少時間。",
+    "certs": [
+      {
+        "name": "臺灣出版契約及授權",
+        "officialScope": "民法有出版契約規定，著作權法另處理使用許可。受雇或受託著作的權利先按各類契約及法定規則確認；授權不明處推定未授權。",
+        "workplaceBoundary": "紙書、電子書、翻譯或影視改編經確認可各自約定。經紀能代談或代簽，須對照權利人的明示授權和代理方式。",
+        "verificationTips": "逐格查作品、使用方式、語言、地區、時效、分帳與誰能簽。",
+        "officialLinks": [
+          {
+            "label": "民法出版契約",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001",
+            "note": "出版權授與"
+          },
+          {
+            "label": "著作權法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017",
+            "note": "受僱、委託及授權"
+          }
+        ]
+      },
+      {
+        "name": "投稿與獎助看各案要求",
+        "officialScope": "臺文館徵獎簡章分獎種、對象及投稿方式；臺大出版中心另有書稿與基本資料表。",
+        "workplaceBoundary": "這些條件是活動或出版社收件規則，與一般創作者聘用、版權代理授權各自分開。",
+        "verificationTips": "對照欲投對象的樣章或整本書稿、作品權利說明及本輪時程。",
+        "officialLinks": [
+          {
+            "label": "臺大出版中心投稿須知",
+            "href": "https://press.ntu.edu.tw/tw/about/?act=publication",
+            "note": "書稿、審查及資料表"
+          },
+          {
+            "label": "臺灣文學獎簡章",
+            "href": "https://file.moc.gov.tw/Download.ashx?n=MjAyNuiHuueBo%2BaWh%2BWtuOeNjuW%2BteeNjuewoeeroC5wZGY%3D&u=LzAwMS9VcGxvYWQvNTA0L3JlbGZpbGUvMTMxMjEvMjUzMzI5L2Q1YmYzZDMxLWY1NWQtNGNhOC1iNmFkLThkNTQzMzRkNDI2NS5wZGY%3D",
+            "note": "2026 年材料"
+          }
+        ]
+      },
+      {
+        "name": "運動經紀另查認證制度",
+        "officialScope": "中華職棒球員工會與聯盟合作的職棒經紀認證適用該制度。",
+        "workplaceBoundary": "本頁談同一固定職業身份與寫作對比時的版權窗口，不能用出書授權合約去推定職棒代理資格。",
+        "verificationTips": "有運動經紀業務才核當期經紀認證、委任範圍與球員所屬制度。",
+        "officialLinks": [
+          {
+            "label": "職棒經紀認證資訊",
+            "href": "https://tpbpa.org/%E7%90%83%E5%93%A1%E5%B7%A5%E6%9C%83%E6%A5%AD%E5%8B%99/%E7%B6%93%E7%B4%80%E4%BA%BA%E8%AA%8D%E8%AD%89%E5%88%B6%E5%BA%A6/",
+            "note": "球員經紀場域限定"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "核這三個條件，再估一年收入",
+    "interviewChecklistQuestions": [
+      {
+        "label": "報酬公式",
+        "question": "紙書版稅按定價或實收、印量或淨銷量？稿費按字數還是各次交付？"
+      },
+      {
+        "label": "付款和退貨",
+        "question": "何時提供結算單，是否含退貨、通路退回和授權預付抵充？"
+      },
+      {
+        "label": "附加使用",
+        "question": "音訊、國外翻譯或影片改編由誰另談，收入如何拆？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "免登入內容",
+    "title": "三十天各做四份適合面談的作品",
+    "summary": "讀全國法規資料庫《著作權法》的授權規定、文化部契約指導原則和臺大出版中心投稿須知。作品採自訂書稿、範例作者和紙面報表。",
+    "tracks": [
+      {
+        "id": "operations",
+        "tone": "roleA",
+        "title": "版權經紀人",
+        "badge": "版權經紀",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "依公開授權規定，做紙本、電子書、翻譯與改編四欄權利表。各欄註明範圍、期限、核准人及交件版號。紙本欄另列由誰給銷量報表、誰依約查核與退貨如何列帳。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "參考公開版權代理公司介紹，寫一頁給出版社的作品提案，附讀者、同類作品、兩段簡介及目前可提供的試讀內容。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "自製兩期銷量報表，填售出、退貨、庫存、預付款和交件版號。依約定的退貨認列期算淨銷，記下誰有查核權、可核什麼憑證，再請同學重算一筆版稅和一筆跨期差異。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "以文化部契約指導原則和《著作權法》的授權範圍規定作檢核，完成一頁合約變更表。另列媒介、語種、地區、版本生效日及收款承辦，請同學重查新增的書面條款。"
+          }
+        ]
+      },
+      {
+        "id": "sourcing",
+        "tone": "roleB",
+        "title": "作家與內容創作者",
+        "badge": "作品寫作",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "看臺大出版中心公開書稿資料表的摘要及資料欄，為自訂題目做一頁讀者、大綱與三項資料清單。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "依臺文館公開徵獎簡章的作品類別寫一篇原創樣章，選兩個細節說明材料來源，自己標出下一階段可擴寫的段落。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "以 Word 或紙面註記追一輪修訂；請一人用前後兩版查三處回饋處理，另列沒有採納的一條和原因。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "依臺大出版中心【書稿所需資料】公開規範整理紙面交稿。把自訂樣章、交編輯的版本與引用來源分開，請同學用一次閱讀找到版本、作者姓名與未決事項。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "能力與工作方式不混在一個分數裡",
+    "summary": "左邊挑一份可展示的交付，另一欄想一下是否能接受不同的溝通與修訂週期。",
+    "skillsHeading": "我可以展示的能力",
+    "skillsOptions": [
+      {
+        "id": "rights",
+        "track": "roleA",
+        "label": "能用版權表區分四種用途",
+        "summary": "看作品出書、電子書、翻譯及改編能否各自授權。",
+        "interviewQuestions": [
+          "同個語種有不同區域時，會由誰核範圍？"
+        ]
+      },
+      {
+        "id": "settlement",
+        "track": "roleA",
+        "label": "能從報表對出版稅",
+        "summary": "指明基礎、費率、退貨及實付；留經核對的版本。",
+        "interviewQuestions": [
+          "當期結算會提供多少銷售明細？"
+        ]
+      },
+      {
+        "id": "draft",
+        "track": "roleB",
+        "label": "能把大綱寫成可讀樣章",
+        "summary": "以一段自選文字交代受眾、需求與怎麼收束。",
+        "interviewQuestions": [
+          "這份稿要給哪類讀者、由誰驗收？"
+        ]
+      },
+      {
+        "id": "revise",
+        "track": "roleB",
+        "label": "能將回饋逐條寫回書稿",
+        "summary": "用版本及註解追原文到定稿，不丟失關鍵來源。",
+        "interviewQuestions": [
+          "審稿意見由一人彙整還是多方直接修改？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我想先查的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "trade",
+        "track": "roleA",
+        "label": "能接受追談判與付款的落差",
+        "summary": "報價沒簽字、簽字沒錢及授權快到期各有不同追蹤。",
+        "interviewQuestions": [
+          "書展出差或跨時區回覆如何分工？"
+        ]
+      },
+      {
+        "id": "time",
+        "track": "roleB",
+        "label": "能安排沒有外界提醒的長寫時段",
+        "summary": "寫作及研究需要耐力，稿件交付也需和他人一起把關。",
+        "interviewQuestions": [
+          "這個職缺每週有哪些交稿與修訂時窗？"
+        ]
+      },
+      {
+        "id": "cash",
+        "track": "roleB",
+        "label": "能承受定稿到匯款的時間",
+        "summary": "自主接案看有無預付、結案日及修改限制，受僱則看保障工時。",
+        "interviewQuestions": [
+          "若需求改動或延期，已完成的部分如何付？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請用一份已完成且可公開的合作，說明寫作、定稿與授權各由誰做。"
+    ],
+    "crossTrackNote": "作家自己聯繫出版社也可能做部分權利管理。選全職方向時，看看自己比較願意固定留時間寫作，還是回覆進度、結算和談合作。",
+    "offlinePrintHint": "能力和條件各留下最想核對的一條，面試時帶一份可展示的作品。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：同本書，算紙本也管新用途",
+    "summary": "任選一軌。先讀離線卡，再寫三行可交到下一手的資料，保留沒簽字的項。完成後再開樣答。用紙筆完成即可。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的出版與授權規定：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "全國法規資料庫《著作權法》授權條文",
+        "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=37",
+        "note": "查授權的地域、時間及使用範圍。版稅、銷量報表與交件版本依題內約定。"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummary": "第二版出版約已含繁中紙本出版權。定價新臺幣四百元，報表記六百四十本售出、四十本退貨。該期版稅按每本定價的百分之八乘淨銷量。依約先查銷量報表和退貨，作者有報表查核權。款項是否入帳未查，日語翻譯權尚未授權。出版社請交第二版試讀樣章，完整可編輯書稿保留。\n\n此例作者是權利人。日語利用須由作者書面同意，經紀才可照範圍回信。試讀樣章由作者定稿後交現有出版社。",
+    "taskA": {
+      "title": "A 軌｜寫版稅和翻譯詢問回條",
+      "instruction": "用銷售和退貨算淨銷與單本版稅，再算本期合計。註明是否已入帳仍未知，把日語用途及核准人保留在待辦。"
+    },
+    "taskB": {
+      "title": "B 軌｜寫樣章交件清單",
+      "instruction": "寫何時送哪一版、哪份檔自留。加上作品既有和未同意的使用，把要等作者同意才可對外的內容交給經紀。"
+    },
+    "rubricTitle": "看狀態與責任能否查回原資料",
+    "rubricHeading": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，共用兩項加本軌兩項，四項齊全即可。記下不能由報表證明的事。",
+    "rubricItems": [
+      "共用：寫出第二版、已授權的繁中紙本及未授權的日語翻譯。",
+      "共用：新增日語由作者書面同意，再由經紀按授權範圍回信。",
+      "A軌：六百本淨銷，每本三十二元，本期一萬九千二百元。",
+      "A軌：金額為核算，款項入帳未知，不列作已付款。",
+      "B軌：作者定稿後交第二版試讀，保留完整可編輯稿。",
+      "B軌：未核准前只送現有出版社紙書試讀，不把全稿或日語用途一起交出去。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "依第二版，繁中紙書六百四十本售出減四十本退貨，淨銷六百。定價四百乘百分之八，每本三十二元，本期一萬九千二百元待核入帳。日語翻譯尚未授權。我先留在待辦，再交作者書面決定；由經紀依獲核的條件回信，紙本報表與回函分開保存。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "第二版出版約僅含繁中紙書。由作者定稿後，送一份第二版試讀樣章給現有出版社，完整可編輯書稿留自己保管。交付時標清版本及用途。日語翻譯尚未授權，經紀先留待核；等作者書面同意，再依那份授權回覆，現在不寄完整稿給新對象。"
+  },
+  "tools": {
+    "title": "選一個最接近你現在需求的工具",
+    "summary": "想寫、想談權利或還沒有對象，都能先選一個接得上的行動。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "摸索方向",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "先從工作活動找興趣",
+        "description": "看看長寫、研究、說服與商務協調有哪些讓你願意繼續做。",
+        "purposeHint": "還沒有確定要投什麼。",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核工作條件",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "分清創作環境與協作偏好",
+        "description": "把需長時間獨立寫作、跨團隊回覆與重複修訂的條件寫下來。",
+        "purposeHint": "大方向確定，想核工作方式。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換兩個方向",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "把候選職業再放一起看",
+        "description": "例如你真正在比較寫作與編輯，就換一組重新閱讀。",
+        "purposeHint": "要查另一對差異。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談行動",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留下一條授權或定稿的問題",
+        "description": "寫清想看的版權表或書稿、選職條件和下一個動作。",
+        "purposeHint": "準備去找人核對。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看固定職業檔案",
+    "profileLinks": [
+      {
+        "label": "藝人、表演者與運動員經紀人職業檔案",
+        "href": "/zh-TW/career/jobs/agents-and-business-managers-of-artists-performers-and-athletes"
+      },
+      {
+        "label": "作家與內容創作者職業檔案",
+        "href": "/zh-TW/career/jobs/writers-and-authors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "one",
+      "question": "作家經紀與出版社編輯有什麼不同？",
+      "answer": "經紀先查自己代表作者、出版社或其他權利人，再把作品帶到適合的買方；編輯在公司內把題目、稿件及製作排程接起。作者可以直接與編輯談，也可按需要找代理人。看工作最後交合約與結算，還是交可發行的稿件與版面。"
+    },
+    {
+      "id": "pay",
+      "question": "同城比較版權經紀與寫作工作，聘書怎麼看？",
+      "answer": "先把保障月薪和浮動分帳放在兩欄。經紀的月費、成交佣金與實收條件；創作者的固定本薪、委託稿費、版稅及另售授權，逐筆以書面為準。升等可查能否獨立處理既有權利或主辦一本書從研究到定稿；避開只轉寄稿件或長期重做但沒有驗收界線的職務。再以同城同級對齊保證年額、結算週期、自付成本及是否要跨時區工作。"
+    },
+    {
+      "id": "authority",
+      "question": "紙本出版後，出版社能直接把作品翻譯或做電子書嗎？",
+      "answer": "先辨識授權書是否包含那些用途。紙本、電子書、語種、地區、改編與再授權都可約定；授權未寫明的部分依法推定未授權。作者若已移轉或另授權，也要查實際有權同意的人。宣傳問詢與授權成立要分開記。"
+    },
+    {
+      "id": "portfolio",
+      "question": "想從撰稿轉版權經紀，作品集先準備什麼？",
+      "answer": "先交一份可核驗的作品權利提案，包含讀者、受授權方、能用的媒介及仍要核的條件。你會寫內容的背景可幫思考適合什麼買方，經紀工作還需要議價、確認代理範圍與對帳。可以用自訂稿做模擬，不先接觸真實交易。"
+    },
+    {
+      "id": "royalty",
+      "question": "版稅比率一樣，為什麼報表金額還會不同？",
+      "answer": "先看基礎是定價、實收或扣除費用後的金額，再查印製或淨銷、退貨及每期結算。委託稿費也要另看是否抵扣將來版稅。只比比例少了價格、數量和支付條件，還不能判斷哪份書面約定好。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能代替經紀看條文或幫作家定稿嗎？",
+      "answer": "可輔助草擬與找修訂。Word 可比較兩版文件，具備符合資格訂閱的 Copilot 可草擬或改寫選取內容。經紀仍要逐格核媒介、語言與代理權；作者仍要查來源、引用、語氣和第三方素材同意。含未公開書稿或合約時先核可交給哪種工具，定稿或簽約由有權人確認。"
+    },
+    {
+      "id": "scope",
+      "question": "作家一定要透過版權經紀才能出版嗎？",
+      "answer": "可以先看有沒有合適的出版社收件機制。臺灣有出版社收作者的書稿和必要資料，也有作品經紀平台協助跨媒介交易。只有紙書需求時可從投稿規則開始；已有翻譯、影音或跨區合作時，再評估經紀的專業及合約成本。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "local",
+      "title": "臺灣創作、出版與代理",
+      "links": [
+        {
+          "label": "光磊國際版權經紀公司資料",
+          "href": "https://www.104.com.tw/company/1a2x6blnyw?jobsource=salary_major_job",
+          "note": "公司自列跨語翻譯授權業務。"
+        },
+        {
+          "label": "鏡好聽出版社專區",
+          "href": "https://www.mirrorvoice.com.tw/publisher",
+          "note": "平台自述作家經紀與改編的存在性。"
+        },
+        {
+          "label": "臺大出版中心投稿",
+          "href": "https://press.ntu.edu.tw/tw/about/?act=publication",
+          "note": "完整書稿、資料表與審查。"
+        },
+        {
+          "label": "圓神書系投稿須知",
+          "href": "https://www.booklife.com.tw/about/5",
+          "note": "不同出版對象的進件範例。"
+        },
+        {
+          "label": "臺灣文學獎公開徵獎",
+          "href": "https://file.moc.gov.tw/Download.ashx?n=MjAyNuiHuueBo%2BaWh%2BWtuOeNjuW%2BteeNjuewoeeroC5wZGY%3D&u=LzAwMS9VcGxvYWQvNTA0L3JlbGZpbGUvMTMxMjEvMjUzMzI5L2Q1YmYzZDMxLWY1NWQtNGNhOC1iNmFkLThkNTQzMzRkNDI2NS5wZGY%3D",
+          "note": "2026 年簡章。"
+        }
+      ]
+    },
+    {
+      "id": "contracts",
+      "title": "出版契約和法律",
+      "links": [
+        {
+          "label": "全國法規資料庫《著作權法》授權條文",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=37",
+          "note": "授權的時間、地域、內容及使用方法。銷量報表、查核權、退貨及交件按契約約定。"
+        },
+        {
+          "label": "著作權法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017",
+          "note": "受僱、出資委託與著作授權。"
+        },
+        {
+          "label": "全國法規資料庫《民法》出版契約條文",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=515",
+          "note": "著作交付出版，以及出版方重製及發行的契約。"
+        },
+        {
+          "label": "文化部藝術創作契約指導原則",
+          "href": "https://file.moc.gov.tw/Download.ashx?n=5paH5YyW6Jed6KGT5bel5L2c6ICF5om%2F5pSs5pqo5aeU5Lu75aWR57SE5LmL5oyH5bCO5Y6f5YmHLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDg5L3JlbGZpbGUvMTE0NzUvMTYzMzAzLzI1ZjkyODk1LWEyZWEtNDUyZC05OTAwLTk0MmExMzk5OTUzNi5wZGY%3D#page=16",
+          "note": "藝文委託契約文件。"
+        },
+        {
+          "label": "中華職棒球員工會經紀認證",
+          "href": "https://tpbpa.org/%E7%90%83%E5%93%A1%E5%B7%A5%E6%9C%83%E6%A5%AD%E5%8B%99/%E7%B6%93%E7%B4%80%E4%BA%BA%E8%AA%8D%E8%AD%89%E5%88%B6%E5%BA%A6/",
+          "note": "特定職棒制度。"
+        }
+      ]
+    },
+    {
+      "id": "pay-tools",
+      "title": "薪資及文件工具",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資合訂本",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "表 3 全體、表 12 出版影音及資通訊。"
+        },
+        {
+          "label": "Microsoft Word 比較文件",
+          "href": "https://support.microsoft.com/zh-tw/word/compare-document-differences-using-the-legal-blackline-option",
+          "note": "比兩版查改動。"
+        },
+        {
+          "label": "Microsoft Word 使用 Copilot 草擬",
+          "href": "https://support.microsoft.com/zh-tw/word/copilot/draft-and-add-content-with-copilot-in-word",
+          "note": "草擬與改寫須符合訂閱和設定。"
+        }
+      ]
+    }
+  ]
+}

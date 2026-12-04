@@ -1,0 +1,601 @@
+{
+  "pairId": "chemical-engineers-vs-petroleum-engineers",
+  "locale": "zh-TW",
+  "title": "化學工程師 vs 油氣探採工程師：同一份上游交件，你要核地面接收，還是追井資料的基準？",
+  "description": "用臺灣油氣上游與地面交接紙卡，比較化學工程師與油氣探採工程師的交付證據、場域、技師責任和薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "一份上游交件到了地面端，批號對不上；另一份井資料的兩次標註缺可比基準。化學工程師處理產線與來料接收條件、批次和變更；油氣探採工程師處理井史、地層與深度基準、上游資料經核後的解釋。想把原料、設備與品質交接成可執行流程，先看化學工程。想追地下資料怎麼來、哪些能同基準比較，先看油氣探採。在同一公司工作，兩職所處的上游、煉製及製程部門仍可不同。",
+    "roleA": {
+      "badgeTitle": "化學工程師",
+      "riasecLabel": "何倫 RIC",
+      "aliases": "化工工程師、製程工程師、煉製製程工程師。化工也在其他製造業和研發工作。",
+      "keywords": "批次追溯、製程流程、來料規格、品質交接"
+    },
+    "roleB": {
+      "badgeTitle": "油氣探採工程師",
+      "riasecLabel": "何倫 RIC",
+      "aliases": "油氣工程師、石油工程師、探採工程師。探勘、井務與地層研究仍看實際職缺。",
+      "keywords": "井史、地層、深度基準、探採資料解釋"
+    },
+    "interviewBoundaryTitle": "用上游與地面文件查誰是你的審查人",
+    "interviewBoundaryQuestions": [
+      "地面接收前要查哪些來料資訊，哪些延伸到製程或化學工程驗收？變更由誰核？",
+      "探採資料進模型或交現場前，誰核深度基準和資料版本？需要固定外勤或輪駐嗎？"
+    ],
+    "riasecBoundaryNote": "兩軌何倫皆 RIC。實作與研究興趣相似，仍要對照想碰的現場、資料責任及聘用條件。"
+  },
+  "topology": {
+    "title": "一道交界有兩份要能追溯的交付",
+    "summary": "地面端最先需要正確來料身分與生效規格；上游端先確定井資料所依的深度及版本。上游的數字也可能影響會議，但兩側都要先確認自身資料。",
+    "ariaLabel": "地面來料收件及上游井資料各交權責人複核。",
+    "leftZoneTitle": "地面工程｜接收與規格",
+    "leftSteps": [
+      {
+        "title": "接到文件",
+        "detail": "核到件、批號、供應來源、規格有效版及交運摘要。"
+      },
+      {
+        "title": "確認接收限制",
+        "detail": "資料相互不符就列例外；問誰補證明、誰核版本。地面流程備註不能代替源文件。"
+      },
+      {
+        "title": "將接收決定交回",
+        "detail": "把已確認、未確認、需補件及下一位責任人寫清楚。依權責才改現行接收。"
+      }
+    ],
+    "centerZoneTitle": "上游資料與地面收件的交界",
+    "upperBridge": {
+      "title": "保留原標示",
+      "line1": "原批號與原證明不覆蓋。",
+      "line2": "原井資料版本和基準都保留。"
+    },
+    "lowerBridge": {
+      "title": "釐清適用狀態",
+      "line1": "地面品質端核接收。",
+      "line2": "探採端核換算與解釋。"
+    },
+    "rightZoneTitle": "探採工程｜井資料與基準",
+    "rightSteps": [
+      {
+        "title": "盤點井資料",
+        "detail": "分井史、資料版本、標註、深度基準及解釋者。確認數字來源和計量單位。"
+      },
+      {
+        "title": "建立可比較條件",
+        "detail": "不同基準未換算之前，先留原標。找原資料人查基準、換算依據和詮釋版本。"
+      },
+      {
+        "title": "交勘查解釋限制",
+        "detail": "把可比較及暫停使用的項列出，由探採權責主管核用於何種研究或提案。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "同屬能源業也有不同的專業現場",
+    "summary": "台灣中油的公開業務把探採與煉製研究分列。職涯會從產業開始，但決定每天做什麼的是部門及工作成果。",
+    "roleAColumn": "化學工程師",
+    "roleBColumn": "油氣探採工程師",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "交付成果",
+        "roleA": "地面製程設計、來料要求、變更記錄與安全及品質規格等依職缺取捨。重點是下游是否能使用同一版文件。",
+        "roleB": "探勘或開發資料與其解釋，上游能用的井史、深度和來源基準。依雇主可能承擔地質協作、油藏評估或井務整合。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "主要場域",
+        "roleA": "地面製造與工廠，也可能在流程開發、工程公司或研發單位。煉製只是化學工程的其中一個方向。",
+        "roleB": "上游研究所、探勘計畫、開發團隊及井場協作。特定職能到現場或出差的安排，以聘書及雇主為準。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一線工具",
+        "roleA": "製程流程圖、變更與請驗表、原料及產品品質規格、資料趨勢圖。有些工作另核設備資料及跨班生效版本。",
+        "roleB": "井史與測井資料、不同基準的深度表、地質剖面及版本化模型。探採也要核訪談、地質與現場資料的來源。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "真實工作代價",
+        "roleA": "製程可能因上游、庫存或品保證明未到而等候。若受聘需輪值或支援停工期間，先問責任、交通與補休。",
+        "roleB": "與場區、外勤或海外協作時，輪駐、差旅與查證的時段可能不同；長期資料缺少時，要能容忍未能迅速完成解釋。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "誰能核決",
+        "roleA": "地面工程師提供差異、變更風險及接收要求，品質、設備、安全或主管按制度各核其事。",
+        "roleB": "探採工程師能提出資料限制、技術建議與研究證據；上游重大決定另外要有探採及相關法定／場區權責。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "入行途徑",
+        "roleA": "化工、化學及相關工學可看製程、改善或專案工程；受託法定業務才查對應技師類科。",
+        "roleB": "地科、資源工程及相關工學可按角色查地層、油藏、井務或環境研究。受託簽證核採礦工程、應用地質等實際適用類科。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "一週節奏",
+        "roleA": "品質會議、變更文件、走查及受理異常都可能占時。想做開發需看是否有資源查來料與製程。",
+        "roleB": "可能跨底層研究、模型、資料回填與現場團隊。問調查期和彙整期如何交接，誰覆核深度基準。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "下一職涯",
+        "roleA": "把穩定接收、工廠改善或設計當成累積方向。工廠工程、材料導入及品質各有不同升等責任。",
+        "roleB": "地質解釋、資源評估、井資料協作和上游計畫是不同工種方向。現有資料經驗可否轉地熱或碳封存按雇主需求。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "上游文件與地面收件同時卡住，先向哪一邊問？",
+    "summary": "J6 地面收到的批號和證明不一樣；上游兩版深度採不同基準。各自有明確的資料所有者，先留原文件。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "地面批號 Q2，證明寫 Q3，接收規格 V2 尚未核可，現行有效規格未提供。上游 U1 用基準甲，U2 用基準乙，深度標 120、123 單位，沒有換算依據。",
+    "triggerCaveat": "這是合成版本比對。兩組標註不等於真深度相差三單位，批號不一致也不能假定是哪張表寫錯。",
+    "rows": [
+      {
+        "stage": "地面資料",
+        "roleLabel": "化學工程師",
+        "tone": "roleA",
+        "verifiedFacts": "J6 的 Q2 與 Q3 各有原件；接收規格 V2 待核，合成附件未提供現行有效規格。",
+        "openGaps": "原到件證明、現行有效規格及 V2 接收依據待確認。",
+        "actionAndApproval": "先維持待查，向供應窗口查批號，再由地面品質主管核現行有效規格與 V2 後續，核可後才續辦。"
+      },
+      {
+        "stage": "上游資料",
+        "roleLabel": "油氣探採工程師",
+        "tone": "roleB",
+        "verifiedFacts": "U1、U2 兩數字和兩基準都已記錄。",
+        "openGaps": "換算證明與詮釋版本未核。",
+        "actionAndApproval": "保留兩張原圖。向探採資料人查基準關係，主管待可追溯後再核採用範圍。"
+      },
+      {
+        "stage": "恢復資料交付",
+        "roleLabel": "兩端負責人",
+        "tone": "roleB",
+        "verifiedFacts": "地面與上游各有待查清單及原件。",
+        "openGaps": "兩端的回覆日期與正式接受狀態可能不同。",
+        "actionAndApproval": "各主管只核自己能確認的範圍；異常摘要標版本、來源、核可與下一次回覆日期。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "下一位接手人能找回同一個原錯誤",
+    "recoveryAcceptanceCriteria": "原標註不刪，任何改版或換算要有憑據，兩側核可的範圍都可追。沒有證明的欄維持待查。",
+    "defenseLayerNote": "紙面案例只比較身分和資料基準，不提供井場作業、原油煉製、配方、設備操作或外部資料取用。"
+  },
+  "payAndCerts": {
+    "title": "薪資與條件｜製造業和油氣礦業要分開查",
+    "summary": "工業全體、市場行業與企業書面聘用，各答不同問題。職稱不等於細職類對應。",
+    "salaryHeading": "化工與地質、採礦、鑽探、冶金合組背景",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3，工業及服務業全體化學工程師的 114 年 7 月經常性薪資新臺幣 67,901 元，113 年全年薪資所得 119.2 萬元；同表地質、採礦、鑽探、冶金工程師合組為 76,082 元與 128.3 萬元。表 5 製造業化學工程師是 69,725 元與 129.2 萬元。表 4 石油及天然氣礦業的地質、採礦、鑽探、冶金合組是 72,121 元與 125.9 萬元，化學工程師同產業欄沒有公布值。月欄取 114 年 7 月底在職，年欄為 113 年全年均在職，且限全時受僱。政府機關、小學以上各級公私立學校、自營與兼職排除；政府地質機關、學校或個人顧問要另核。合組不能當成油氣探採工程師單列行情。\n\n化工端可能有加班、停工期間輪值、製程專案和職等調整；探採端可能有輪駐、遠距場區及海外案。固定給付、交通或住宿報支、場區津貼和不保證的績效要分開問。公營公司的徵才或受僱條件仍須看雇主書面。\n\n同城同雇用類型時，再比有效工作時間。若工作要往返兩地，算實際交通、等候和輪駐，確認班休能否安排。任何外地補助或計畫末獎勵都要核給付條件，別把出差報支和月薪相加當成保底。",
+    "certs": [
+      {
+        "name": "化學工程類科與製程工作",
+        "officialScope": "化學工程技師為專技高考類科。法定專業執業看證書、執業文件與業務範圍。",
+        "workplaceBoundary": "化工公司職缺可依職務聘用。地面品保或廠內核可按公司制度；另有法律要求簽證時才查適用技師。",
+        "verificationTips": "請雇主說明實際工程責任、簽署案及要核的技師類科。",
+        "officialLinks": [
+          {
+            "label": "技師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022"
+          },
+          {
+            "label": "專技高考技師考試規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=R0040049"
+          },
+          {
+            "label": "石油管理法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0020019"
+          }
+        ]
+      },
+      {
+        "name": "探採工作與採礦、地質執業",
+        "officialScope": "採礦工程與應用地質是技師類科。在適用受託簽證時，依類科、法令與案件確認。",
+        "workplaceBoundary": "上游探採、礦場及地面煉製屬不同場域。探採工程職名不能代替簽證或現場人員的法定資格。",
+        "verificationTips": "先問有無井場、地層研究、模型或業主責任，正式簽署查適用業務及場區規則。",
+        "officialLinks": [
+          {
+            "label": "專技高考技師考試規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=R0040049"
+          },
+          {
+            "label": "礦場安全法施行細則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0020018"
+          },
+          {
+            "label": "台灣中油探採研究所",
+            "href": "https://www.cpc.com.tw/cp.aspx?n=3580"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "在初談把這三項列成書面",
+    "interviewChecklistQuestions": [
+      {
+        "label": "工作地",
+        "question": "實際到場、輪駐或外差在哪、交通和住宿怎麼列？"
+      },
+      {
+        "label": "工作責任",
+        "question": "要核上游資料或地面變更，從何職等開始？"
+      },
+      {
+        "label": "固定與變動",
+        "question": "保證支付、值班津貼、年資和變動獎金條件怎麼寫？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "桌面作品",
+    "title": "四週只做紙面交接與證據核對",
+    "summary": "用離線題卡 J6 和公開角色頁練文件。沒有現場、設備、真實井址或生產資料。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "地面收件備忘",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "取題卡 J6 的 Q2、Q3、V2，借工研院測試驗證頁的規格與認證欄做來料清單。交待查批號、證明版本及品質負責人。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "以紙卡原欄做批號對照，寫何時能續辦、還缺什麼文件。將兩筆來源誤作同一批即不通過。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "合成回覆「供應窗口已收到更正要求，尚未回件」。記在副本，清楚保留兩份原值，待查狀態不變。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "用前三週 J6 原卡及補件進度寫交班摘要。V2 仍待核，現行有效規格未提供，留給地面品質主管查證；記批號差異、核可人與下次回覆，核可後才續辦。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "探採資料基準備忘",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀台灣中油探採研究所的研究組別及 2024 年業務簡介的探採與煉製分工，從題卡抄 U1、U2、基準和兩數字；畫來源欄與主管複核欄。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "以題卡兩基準對照，交兩張原標和一張對比表，寫明未有換算、目前不可用原值做深度差。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "加一份純紙面回覆「基準乙已由原資料人確認標籤，換算仍未核」。更新版本及待查條件，並留回覆來源。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "做給主管的回讀檢查。把上游來源、兩基準、哪個結果仍不可比及何時回報放進備忘，可全部從原題重演。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "想像你最常打開的第一份文件",
+    "summary": "工作名稱只是一個索引。先看來料表還是井史，再問每週時間和可接受壓力。",
+    "skillsHeading": "技能｜用文件核自己喜歡的工作",
+    "skillsOptions": [
+      {
+        "id": "receive",
+        "track": "roleA",
+        "label": "看來料規格",
+        "summary": "識別原批號、新資料及哪個版本可用，交品質團隊查。",
+        "interviewQuestions": [
+          "日常需自己核供應證明及變更嗎？"
+        ]
+      },
+      {
+        "id": "design",
+        "track": "roleA",
+        "label": "追到地面製程",
+        "summary": "記地面工程需求和發行版本，不把合意條件當核可。",
+        "interviewQuestions": [
+          "工程職有機會跟到接收、品質或導入結果嗎？"
+        ]
+      },
+      {
+        "id": "well",
+        "track": "roleB",
+        "label": "核井資料版本",
+        "summary": "基準、詮釋、來源人和時間都能回查。",
+        "interviewQuestions": [
+          "資料工程與地質專家如何分工？"
+        ]
+      },
+      {
+        "id": "finding",
+        "track": "roleB",
+        "label": "寫證據限制",
+        "summary": "資料欠換算或單位時，會解釋哪些比較先停。",
+        "interviewQuestions": [
+          "能看到一份去識別的模型證據和替代解釋嗎？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜哪種節奏可承擔",
+    "conditionsOptions": [
+      {
+        "id": "plant",
+        "track": "roleA",
+        "label": "要能配合地面現場",
+        "summary": "下游對收件、供應、品質和文件時程的期待不同。",
+        "interviewQuestions": [
+          "輪值、現場和紙面工時如何分？"
+        ]
+      },
+      {
+        "id": "waiting",
+        "track": "roleA",
+        "label": "接受跨組查證",
+        "summary": "批次證明由外部提供，等候時仍要保留當前狀態。",
+        "interviewQuestions": [
+          "是否有窗口追原資料與補件期限？"
+        ]
+      },
+      {
+        "id": "travel",
+        "track": "roleB",
+        "label": "能配合場區與差旅",
+        "summary": "研究、地質和現場的時間與季節可能差異大。",
+        "interviewQuestions": [
+          "職缺所在城市、輪駐與返家條件怎麼算？"
+        ]
+      },
+      {
+        "id": "unknown",
+        "track": "roleB",
+        "label": "願意在未知時守基準",
+        "summary": "解釋可因同一張舊圖的基準是否找得到而改變。",
+        "interviewQuestions": [
+          "原圖、井史與模型結果有誰定版本？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "有沒有可公開的文件，指出新進人員在交接哪一段負責？",
+      "一年內固定場所、臨時支援和培訓大約如何安排？"
+    ],
+    "crossTrackNote": "想在能源業發展，可另讀地面製造、井資料或能源研究的工作。兩種公司部門可能共用專案，交付仍各自負責。",
+    "offlinePrintHint": "把一張地面表和一張上游表按責任人疊放比較。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜寫接收待查單或基準差異單",
+    "summary": "任選一軌。只用合成 J6 文件，不用真油氣或現場設備。可選查地面來料或查上游資料。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "2024 中油業務簡介研究發展",
+        "href": "https://ws.cpc.com.tw/cpcannual/2024/files/basic-html/page30.html"
+      },
+      {
+        "label": "工研院測試驗證服務",
+        "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=14&MmmID=1036233405457223112&SiteID=1"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "中油公開簡介分探採和煉製；工研院測試服務列規格欄。這裡只比對合成紙卡。\n\nJ6 地面來料標籤 Q2，證明表寫 Q3，V2 接收規格待核，現行有效規格未提供。上游 U1 用基準甲，值 120；U2 用基準乙，值 123，單位相同，換算依據空。\n\n地面品質主管核接收及 V2；探採主管核資料是否可比較。保留各原件，兩側差異原因都未知。",
+    "taskA": {
+      "title": "地面軌｜交接收待查",
+      "instruction": "說哪兩個批號不一致、現況和所需補件。寫暫時決策及地面核可人。"
+    },
+    "taskB": {
+      "title": "探採軌｜交基準差異",
+      "instruction": "列兩版本、原值和基準，是否可用原值相減？寫要找的證據和核可人。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：標 J6 並保留各原文件。",
+      "共用：不補猜原因，核可前不改狀態。",
+      "A軌：標 Q2 與 Q3、V2 尚待核，請原供應窗口查批號。",
+      "A軌：接收暫緩由地面品質主管核。",
+      "B軌：留 U1 甲 120、U2 乙 123，基準不同不可直接相減。",
+      "B軌：請原資料確認換算，再送探採主管核。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "J6 原標籤寫 Q2，證明表寫 Q3，兩份都保留。V2 尚未由品質主管核可，待原供應窗口查到件與證明。原因未明，先不改批號也不做接收決定。現行有效規格未提供，列待查與回覆窗口，由地面品質主管核可後再續辦，並將狀態和下次查證時間交給下一班。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "J6 的 U1 用基準甲、原值一百二十；U2 用基準乙、原值一百二十三，原圖都保留。缺換算證明，不能以原值相減判定深度差，也不猜原因。向原資料人查兩基準定義、換算及詮釋版本，交探採主管核，確認前維持待查並寫明下次追詢和目前用了哪些來源。"
+  },
+  "tools": {
+    "title": "用活動偏好挑出一份工作先查",
+    "summary": "依實際想投入的組別用一個入口，拿結果回職缺。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "看能源工作中的研究興趣",
+        "description": "比對上游調查、地面製程與實作偏好。",
+        "purposeHint": "正在選方向。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "看輪駐和工作方式",
+        "description": "記自己想要的工作場所、交流及時間安排。",
+        "purposeHint": "在比生活代價。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "核探採周邊職務",
+        "description": "再比地質、製程或現場工程。",
+        "purposeHint": "已有明確候選。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "留下兩個招聘問題",
+        "description": "寫下想查的班務、交付和主管權責。",
+        "purposeHint": "準備對談。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "化學工程師職業檔案",
+        "href": "/zh-TW/career/jobs/chemical-engineers"
+      },
+      {
+        "label": "油氣探採工程師職業檔案",
+        "href": "/zh-TW/career/jobs/petroleum-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "石油工程師就是在煉製廠的化學工程師嗎？",
+      "answer": "油氣探採偏上游地質、油藏、開發或井資料；煉製屬地面原油和相關製程。公司可同有兩類部門，查雇主如何分派，勿用產業名直接指向職務。"
+    },
+    {
+      "id": "faq-2",
+      "question": "不同深度基準的兩個值可以相減嗎？",
+      "answer": "得先核量測、標註與基準的關係，確認適用的換算才能比。保留兩邊原件，不從紙面兩值直接推實際深度差或現場決策。"
+    },
+    {
+      "id": "faq-3",
+      "question": "要具哪個技師資格？",
+      "answer": "先核是否有法定受託簽證，再按工作依據查化學工程、採礦工程或應用地質等適用類科與執業。一般職務另看場域及雇主要求。"
+    },
+    {
+      "id": "faq-4",
+      "question": "同城同僱用的兩個聘書怎麼問薪酬？",
+      "answer": "先拆保底薪資、保證月數、津貼和浮動獎金。查品質交接、上游資料解釋、值班及輪駐如何定級、何時認列調薪。請雇主給去識別工作物，分辨只抄批號或轉交圖檔，或能交驗收和基準查證。最後以同城同類雇用的正常、夜班、待命和交通等有效工時折算。"
+    },
+    {
+      "id": "faq-5",
+      "question": "油氣礦業薪資列能拿來大致比探採嗎？",
+      "answer": "可以作產業背景，但發表的組同含地質、採礦、鑽探及冶金，沒有單獨油氣探採職名。化學工程師同欄未公布，不能把未知當成零或補一個薪差。"
+    },
+    {
+      "id": "faq-6",
+      "question": "2026 年 AI 可以幫忙摘井資料或交班嗎？",
+      "answer": "獲准時可在合成或經授權資料擬欄位、摘要、對照與錯字檢查。工程端回讀批號、接收規格和核可，上游端核原圖、基準與換算。原資料權限、引擎推測與正式責任各自確認。"
+    },
+    {
+      "id": "faq-7",
+      "question": "這個試做可當井場或煉製經歷嗎？",
+      "answer": "它只展示怎麼讀文件、記缺口與交接權責。井場、煉製、場區安全及核准工作仍看實地訓練、授權和聘用。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "全體、礦業及製造業原表",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查定義",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部完整報告表 3 工程",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部完整報告表 4 礦業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=37"
+        },
+        {
+          "label": "勞動部完整報告表 5 工程",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=40"
+        }
+      ]
+    },
+    {
+      "id": "cpc",
+      "title": "臺灣上游、煉製與地面文件",
+      "links": [
+        {
+          "label": "台灣中油探採研究所",
+          "href": "https://www.cpc.com.tw/cp.aspx?n=3580"
+        },
+        {
+          "label": "2024 中油業務簡介研究發展",
+          "href": "https://ws.cpc.com.tw/cpcannual/2024/files/basic-html/page30.html"
+        },
+        {
+          "label": "2025 中油業務簡介探採",
+          "href": "https://ws.cpc.com.tw/cpcannual/2025/files/basic-html/page13.html"
+        },
+        {
+          "label": "政府資料開放平臺探採研究所委託服務",
+          "href": "https://data.gov.tw/dataset/41532"
+        },
+        {
+          "label": "工研院測試驗證服務",
+          "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=14&MmmID=1036233405457223112&SiteID=1"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "技師資格與場域規範",
+      "links": [
+        {
+          "label": "技師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022"
+        },
+        {
+          "label": "專技高考技師考試規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=R0040049"
+        },
+        {
+          "label": "礦場安全法施行細則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0020018"
+        },
+        {
+          "label": "石油管理法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0020019"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,627 @@
+{
+  "pairId": "commercial-pilots-vs-remote-sensing-technicians",
+  "locale": "en",
+  "title": "Commercial Pilots vs. Remote Sensing Technicians: Fly the Mission or Verify the Imagery?",
+  "shortTitle": "Commercial Pilots vs. Remote Sensing Technicians",
+  "description": "Compare US commercial aviation and remote sensing data work, qualifications, pay and handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "An aerial survey crew returns from a flight, and the delivery inventory shows six of eight expected image identifiers. The commercial pilot can document the flight's status. A remote sensing technician can compare the inventory with the project list and flag the missing identifiers. Neither the inventory alone nor a paper note proves that the images were never captured, that they are unusable or that another flight can begin.\n\nCommercial pilots operate aircraft under the privileges and limitations of their certificates and the rules for the assignment. Remote sensing technicians work with data collected by sensors, including imagery, and may prepare, verify or organize those data. A project can use crewed aircraft, satellites or other platforms; not every remote sensing technician is a pilot, and not every commercial pilot performs remote sensing work.\n\nThe commercial pilot profile lists Holland CRE; O*NET lists Holland CRI for remote sensing technicians. These describe occupational interests, not flying ability or a professional credential.\n",
+    "roleA": {
+      "badgeTitle": "Commercial pilot",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Commercial pilot, charter pilot, aerial survey pilot",
+      "keywords": "Aircraft, flight, weather, authority"
+    },
+    "roleB": {
+      "badgeTitle": "Remote sensing technician",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Remote sensing technician, geospatial technician",
+      "keywords": "Imagery, metadata, coverage, quality"
+    },
+    "interviewBoundaryTitle": "Who owns each decision?",
+    "interviewBoundaryQuestions": [
+      "Who has aircraft operating authority?",
+      "Who reviews data quality and missing files?"
+    ],
+    "riasecBoundaryNote": "Interest codes describe activities, not flight skill or a professional credential."
+  },
+  "topology": {
+    "title": "One mission, two handoffs",
+    "summary": "The aircraft operation and imagery review have distinct evidence and authority.",
+    "ariaLabel": "Flight and data handoff",
+    "leftZoneTitle": "Flight",
+    "leftSteps": [
+      {
+        "title": "Prepare",
+        "detail": "Review assignment and operating conditions."
+      },
+      {
+        "title": "Operate",
+        "detail": "Follow aircraft and operating rules."
+      },
+      {
+        "title": "Report",
+        "detail": "Record flight status."
+      }
+    ],
+    "centerZoneTitle": "Shared boundary",
+    "upperBridge": {
+      "title": "Evidence",
+      "line1": "An absent identifier is not proof of failed capture.",
+      "line2": "Keep source and acquisition dates."
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "The pilot in command controls aircraft operation.",
+      "line2": "A data note cannot authorize a flight."
+    },
+    "rightZoneTitle": "Imagery",
+    "rightSteps": [
+      {
+        "title": "Inventory",
+        "detail": "Compare expected and received identifiers."
+      },
+      {
+        "title": "Verify",
+        "detail": "Check metadata against its source."
+      },
+      {
+        "title": "Escalate",
+        "detail": "Request a project review of missing data."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "The two jobs may meet at a handoff, but their judgments are not interchangeable. A technician can tell the project team which identifiers are absent from an inventory; a flight operator must arrange any future mission, and the pilot in command is directly responsible for and has final authority over the aircraft's operation under 14 CFR 91.3(a). A commercial pilot certificate is different from a remote pilot certificate for small unmanned aircraft under Part 107.",
+    "roleAColumn": "Commercial pilot",
+    "roleBColumn": "Remote sensing technician",
+    "expandButtonLabel": "Show 3 more rows",
+    "collapseButtonLabel": "Hide 3 rows",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main output",
+        "roleA": "Aircraft operation and a flight status record.",
+        "roleB": "Prepared data, imagery records or a quality note.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "What is the assignment and what conditions affect safe operation?",
+        "roleB": "What data were expected, received and verified?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Aircraft condition, weather, operating information and flight records.",
+        "roleB": "Imagery, metadata, coverage, source identifiers and quality requirements.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Cockpit instruments, preflight briefing, weight-and-balance records and navigation systems.",
+        "roleB": "Landsat OLI spectral-band metadata, imagery processing, geospatial software and quality records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Charter operators, flight schools, air ambulance services and crews; assignments vary.",
+        "roleB": "Geospatial project teams, scientific data users, analysts and project managers.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Cockpit and flight assignments can involve travel, irregular schedules, weather delays and maintaining qualifications; the operation determines the actual roster.",
+        "roleB": "An office or laboratory data-processing role can involve long quality checks and incomplete metadata; some assignments also include field collection or travel.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "FAA pilot certificate, ratings and training for the operation.",
+        "roleB": "Remote sensing, geospatial data and employer-specific technical training.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "The pilot in command has final authority over aircraft operation.",
+        "roleB": "A missing file is not proof of a failed flight or authority to order one.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An inventory gap and a historical scene",
+    "summary": "A simulated delivery list expects eight unique image identifiers and contains six. Two identifiers are absent from that list. The difference is a count of inventory entries, not a measure of flight performance, the number of images captured or their quality. An acquisition log, processing record and other storage locations are not supplied. A technician should preserve the list and ask the project team to investigate rather than call the absent entries failed captures.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "The mock list includes one real historical USGS EarthExplorer record: entity DI00000001136600, Grove City, Illinois, southwest quadrant. The source lists acquisition on March 26, 1999 and production on April 4, 2001. In the exercise, the mock item has the correct identifier and acquisition date but leaves production date blank. Comparing the item with the public record reveals the missing field. The historical scene is an example for a data check; it is not evidence that the simulated flight produced that image or that current ground conditions match it.",
+    "triggerCaveat": "The historical USGS record is not evidence of the simulated flight.",
+    "rows": [
+      {
+        "stage": "Flight status",
+        "roleLabel": "Commercial pilot",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated flight has ended.",
+        "openGaps": "Current weather, aircraft status and a new assignment are unknown.",
+        "actionAndApproval": "Record the status; a paper note does not authorize flight."
+      },
+      {
+        "stage": "Data audit",
+        "roleLabel": "Remote sensing technician",
+        "tone": "roleB",
+        "verifiedFacts": "Six of eight identifiers appear in the simulated inventory; a historical source record has a missing mock field.",
+        "openGaps": "Acquisition log, other storage and image quality are unknown.",
+        "actionAndApproval": "Verify the USGS metadata and request a paper project review."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Keep the handoffs separate",
+    "recoveryAcceptanceCriteria": "Two identifiers are absent from the mock inventory, without a conclusion about capture or quality. The USGS item is historical, and the pilot in command has final authority over aircraft operation. No real flight or publication is approved.",
+    "defenseLayerNote": "A flight handoff can report the simulated mission has ended and identify the operating information that would be needed before a new assignment. It cannot direct a future flight or substitute for the operator's procedures. Weather, aircraft status, required permissions and the actual assignment must be addressed by the responsible people. If a project needs more data, the team can investigate existing files and discuss options with the operator rather than assume an immediate return to the air."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualification boundaries",
+    "summary": "Compare employee wages and the credentials for the actual operation.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $58,850, $84,540, $123,220, $190,440 and $266,620 for commercial pilots. O*NET uses the broader group Life, Physical, and Social Science Technicians, All Other for remote sensing technicians; the corresponding points for that group were $39,000, $48,030, $62,280, $79,780 and $102,690. These are different employee groups, and the technician numbers are not a specialty-only distribution; the difference between their medians is not a reliable pay gap between the two specific jobs. The broad technician 90th percentile is above the pilot 25th percentile even though the pilot median is higher.\n\nOEWS excludes self-employed earnings and overtime pay. Pilot pay can vary with aircraft, operation, location, experience, schedule and employer; data technician roles can differ in industry, tools and responsibilities. Ask about base pay, guaranteed hours, travel expenses, benefits, time away from home, overtime rules and paid training. Contract revenue requires a separate calculation after expenses and is not an employee wage.\n\nCompare same-city offers at the same level using guaranteed rate and scheduled annual hours, then list documented benefits, travel, training costs and paid standby separately. Treat variable flight hours, overtime and bonuses as scenarios rather than guaranteed pay. Add certification fees, borrowing, unpaid study time and a delayed-training scenario. Ask how aircraft rating, experience or data responsibilities affect the employer's grade and advancement; a national median is not a starting offer.",
+    "certs": [
+      {
+        "name": "FAA pilot qualifications",
+        "officialScope": "Commercial pilot work requires the FAA certificate, category and class ratings and other qualifications relevant to the operation. Federal rules and the operator's approved procedures determine what a person may do. Before paying for training, ask a flight school about the specific aircraft, prerequisites, total estimated cost and what remains necessary after earning a certificate. A certificate does not itself guarantee a job or authorize every commercial operation. FAA Part 107 is a separate framework for small unmanned aircraft operations. The FAA says a person seeking a remote pilot certificate must meet eligibility and knowledge requirements and maintain knowledge recency through specified recurrent training. A Part 61 pilot has a distinct route subject to the FAA's conditions. Do not assume a crewed-aircraft commercial certificate automatically substitutes for the remote pilot certificate or that every technician uses a drone.",
+        "workplaceBoundary": "Crewed-aircraft pilot and Part 107 remote pilot qualifications are distinct.",
+        "verificationTips": "Check ratings, recency and operating rules for the assignment.",
+        "officialLinks": [
+          {
+            "label": "FAA remote pilot",
+            "href": "https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot"
+          },
+          {
+            "label": "Commercial pilot privileges",
+            "href": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-F/section-61.133"
+          }
+        ]
+      },
+      {
+        "name": "California and Washington surveying",
+        "officialScope": "California's Professional Land Surveyors' Act addresses licensed land surveying and includes provisions on photogrammetry and specific boundary-map responsibilities. Washington law defines professional land surveying and responsible charge, and separately sets registration requirements. These are examples of regulated surveying work, not a rule that every pilot or remote sensing technician must be a licensed land surveyor. Verify the actual deliverable, role, supervision and state requirements before offering regulated services or certifying a map.",
+        "workplaceBoundary": "Not every imagery job is regulated land surveying.",
+        "verificationTips": "Check the actual deliverable and state authority.",
+        "officialLinks": [
+          {
+            "label": "California land surveyors act",
+            "href": "https://www.bpelsg.ca.gov/laws/pls_act.pdf"
+          },
+          {
+            "label": "Washington professional land surveying definition",
+            "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=18.43.020"
+          },
+          {
+            "label": "Washington land surveyor registration",
+            "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=18.43.040"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Training",
+        "question": "Which certificates and ratings does the operation require?"
+      },
+      {
+        "label": "Data",
+        "question": "Who checks imagery and resolves missing files?"
+      },
+      {
+        "label": "Pay",
+        "question": "Are training, travel and standby hours paid?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build flight and imagery research portfolios",
+    "summary": "Week 1 maps occupation tasks; week 2 produces a distinct technical artifact; week 3 examines operational or data quality; week 4 compares qualification boundaries. Use public sources and simulated information; do not fly, visit a site or publish data.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Commercial pilot",
+        "badge": "Flight",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read BLS Airline and Commercial Pilots (https://www.bls.gov/ooh/transportation-and-material-moving/airline-and-commercial-pilots.htm). Produce a one-page comparison of charter and aerial application, naming a work setting and one working-condition cost for each. Cite the source."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the FAA Pilot’s Guide to a Preflight Briefing (https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/1036892). Make a paper briefing outline with three information categories and two questions to resolve. It is not an actual flight plan or authorization."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the FAA Pilot’s Handbook index and its weight-and-balance and weather-service chapter descriptions (https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak). Create a concept map linking loading, aircraft limits and weather information; cite the handbook and identify missing aircraft-specific inputs. Do not calculate an operational loading."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read FAA remote pilot guidance (https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot) and 14 CFR 61.133 (https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-F/section-61.133). Produce a two-column credential comparison naming the issuing authority, one relevant rule and two eligibility questions. No operation is approved."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Remote sensing technician",
+        "badge": "Imagery",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET Remote Sensing Technician tasks (https://www.onetonline.org/link/details/19-4099.03). Produce a workflow diagram with acquisition, processing, quality and delivery tasks, each tied to a source task or marked as a question."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read USGS Landsat 8 and 9 calibration report Table 3 (https://pubs.usgs.gov/publication/ofr20241026/full). Make a two-row table identifying the red and near-infrared OLI bands, their center wavelengths and units. Label the source values as calibration-report examples, not measurements from your own image."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the same USGS calibration report’s discussion of on-orbit calibration to prepare a one-page quality note distinguishing band identity, wavelength and radiance. State two questions that would need project-specific evidence before interpreting an image; do not claim to process or validate data."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California’s surveyors act (https://www.bpelsg.ca.gov/laws/pls_act.pdf) and Washington RCW 18.43.020 (https://app.leg.wa.gov/rcw/default.aspx?cite=18.43.020). Produce a two-state matrix naming the regulated surveying question, the source and one unresolved question for a supervisor; do not determine a boundary or issue a certified map."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Ask about the actual work",
+    "summary": "A commercial pilot may review the assignment, check the aircraft and operating conditions, coordinate with the crew and document the flight. A flight may be delayed or canceled when the conditions or authorization are not right. The actual schedule depends on the operator and mission. Ask whether training, travel and time between assignments are paid, how crew members report concerns and who makes operational decisions.\n\nA remote sensing technician may check imagery coverage, organize files, review metadata, help process sensor data and communicate missing information to analysts or project managers. Data work can continue after the aircraft has landed. A scene's acquisition date and production date are different fields; neither alone proves present-day accuracy or fitness for a particular map. Ask who reviews a quality flag, which processing steps are automated and what happens when a source is incomplete.\n\nBoth roles require careful records and coordination. The pilot's decision space centers on aircraft operations and the applicable operating rules. The technician's centers on the assigned data and quality workflow. A person may gain skills in both areas, but employers and regulators determine the qualifications for each task.\n\nA delivery gap can also be a version-control problem rather than an acquisition problem. Ask whether the expected list and the received inventory use the same identifiers and version, whether a file was renamed, and whether another team holds a copy. A responsible note records which list was checked and when, then identifies the next question. It should not silently fill an absent field or call an image accurate because a filename exists. These habits are useful in both a small project and a larger data production team.\n\nA flight program should be able to explain the certificate and ratings it prepares you for, the aircraft used, estimated training hours, examination fees and how weather or instructor availability can affect the schedule. Ask what is included in a quote and what is billed separately. For a job, ask about duty periods, overnight travel, equipment, recurrent training and the process for declining an unsafe or unauthorized operation.\n\nFor a geospatial program, ask whether you will work with public imagery and metadata, how software access is provided and how instructors assess a quality note. An employer can explain whether the role is acquisition support, image processing, mapping, equipment maintenance or a combination. Ask how data are stored and who resolves a gap when identifiers and files disagree.\n\nIf your interest is in land boundaries or signed maps, ask the state licensing board and the employer how the proposed work is classified. Photogrammetric or imagery experience can be useful without automatically conferring authority to practice or attest to regulated surveying work. The actual project, state law and supervision arrangement determine the relevant boundary.\n\nCommercial aviation contains distinct work streams. BLS describes nonscheduled charter, aerial tours and aerial application; pilots can also work in flight instruction or air ambulance settings. A charter flight may involve passenger coordination and schedule changes, while aerial application can involve low-level obstacles and chemical exposure. BLS identifies variable schedules, concentration and fatigue as real costs. An individual job's aircraft, operating rules, duty hours and training determine its actual demands.\n\nFlight preparation uses a preflight briefing, aircraft performance information, weight and balance, weather services and cockpit instruments. The FAA Pilot's Handbook has separate chapters for weight and balance and aviation weather services; its preflight briefing guidance addresses planning and risk identification. These are examples of professional inputs, not a checklist granting permission to fly. Ask who pays for recurrent training and how the operator handles a delayed or unsuitable assignment.\n\nRemote sensing has a different data-production cycle: acquisition, metadata and quality review, processing, interpretation and delivery. A satellite Landsat OLI product uses spectral bands as well as calibration information; a crewed aerial image project may use different sensors and specifications. In a USGS calibration report, Table 3 distinguishes the red and near-infrared bands, center wavelengths and typical radiance. A technician must keep these measures and their units distinct rather than infer present ground conditions from a metadata field. Ask which sensors, processing tools and review standards the employer uses, and who decides a deliverable is ready.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Flight planning",
+        "summary": "Review operating information.",
+        "interviewQuestions": [
+          "Who approves the assignment?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Metadata",
+        "summary": "Preserve source identity and dates.",
+        "interviewQuestions": [
+          "Who resolves missing fields?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Crew handoff",
+        "summary": "Report status clearly.",
+        "interviewQuestions": [
+          "How are concerns escalated?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Coverage",
+        "summary": "Compare expected and delivered identifiers.",
+        "interviewQuestions": [
+          "Who reviews a quality flag?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Schedule",
+        "summary": "Ask about travel and delays.",
+        "interviewQuestions": [
+          "Is standby time paid?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Workplace",
+        "summary": "Ask about data and field work.",
+        "interviewQuestions": [
+          "Where is processing done?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask about required ratings.",
+        "interviewQuestions": [
+          "Who pays recurrent training?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Review",
+        "summary": "Ask about software and quality.",
+        "interviewQuestions": [
+          "Who approves a release?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews the decision and authorizes the work?"
+    ],
+    "crossTrackNote": "A paper data note is not a flight authorization or certified survey.",
+    "offlinePrintHint": "Bring questions to a school or employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try an image delivery audit",
+    "summary": "Choose one track: five minutes.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "USGS historical scene",
+        "href": "https://earthexplorer.usgs.gov/metadata/1131/DI00000001136600/",
+        "note": "Historical metadata."
+      },
+      {
+        "label": "14 CFR 91.3",
+        "href": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91/subpart-A/section-91.3",
+        "note": "Pilot in command."
+      },
+      {
+        "label": "Commercial pilot tasks",
+        "href": "https://www.onetonline.org/link/details/53-2012.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Remote sensing technician tasks",
+        "href": "https://www.onetonline.org/link/details/19-4099.03",
+        "note": "Track B."
+      },
+      {
+        "label": "FAA remote pilot",
+        "href": "https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot",
+        "note": "Separate qualification."
+      }
+    ],
+    "factSummary": "A simulated survey flight has ended. A project plan lists eight expected image tiles. The mock delivery inventory contains six unique identifiers from that planned set; two expected identifiers do not appear. One of the six is real historical scene DI00000001136600, transcribed into the mock inventory with acquisition 1999/03/26 and its production date left blank. The remaining items and the delivery scenario are simulated; the scene is not evidence of the simulated flight. There is no acquisition log for that flight or image quality report. The record does not show whether missing tiles were captured, lost, unnecessary, obscured or stored elsewhere. No new flight has been assigned, and current weather, aircraft and operating conditions are unknown. Lead Morgan Lee approves paper drafts; each writer corrects their own. No flight, site access, data publication or communication is authorized.",
+    "taskA": {
+      "title": "Track A · Flight status",
+      "instruction": "Write Lee a pilot handoff: state the flight ended, identify the historical item without attributing it to that flight, cite one O*NET task and 14 CFR 91.3(a), name two missing operational facts, distinguish PIC authority from paper approval and correct your own note. Do not plan or authorize a flight."
+    },
+    "taskB": {
+      "title": "Track B · Data audit",
+      "instruction": "Write Lee a technician quality note: verify the mock item ID and acquisition date against USGS, supply the missing production date, calculate absent identifiers, cite an O*NET task and two unknowns, and request paper review without inferring failure or directing flight. Separate approval from your correction."
+    },
+    "rubricTitle": "Check",
+    "rubricHeading": "Review",
+    "rubricPassRule": "Meet common and chosen-track checks.",
+    "rubricItems": [
+      "Common: Cite the relevant O*NET task, identify two unknowns and authorize no real activity.",
+      "Track A: Identify the historical item, state the flight ended, cite PIC authority and distinguish approval from correction.",
+      "Track B: Verify the source ID and dates, calculate two absent identifiers, preserve uncertainty and request paper review."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Morgan, the simulated flight has ended. The mock inventory contains historical USGS scene DI00000001136600, which is not evidence of that flight. A commercial pilot task includes checking flight and operating information. Before any future assignment, the operator and pilot would need current weather and aircraft status. Under 14 CFR 91.3(a), the pilot in command is directly responsible for and has final authority over aircraft operation. Your approval covers my paper draft; I will correct my own note. This note does not authorize a flight.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Morgan, the USGS record and mock item both identify DI00000001136600 and acquisition on 1999/03/26; the missing production date is 2001/04/04. The historical scene is not evidence of the simulated flight. Eight expected identifiers minus six listed leaves two absent from the inventory. Checking data completeness is a remote sensing technician task. The acquisition log and other storage locations are unknown. I would request project review on paper without assuming why identifiers are absent or directing a flight. You approve the draft and I correct my own note; no communication is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Commercial Pilots",
+        "href": "/en/career/jobs/commercial-pilots"
+      },
+      {
+        "label": "Remote Sensing Technicians",
+        "href": "/en/career/jobs/remote-sensing-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "What makes up a pay offer?",
+      "answer": "Compare base rate, guaranteed hours, travel costs or per diem, benefits and paid recurrent training; OEWS excludes self-employed earnings and overtime. Ask how ratings, experience, data-review duties and supervision affect grade and raises. For comparable local roles, multiply the guaranteed rate by scheduled hours, list benefits and costs separately, and treat variable flight hours or overtime as uncertain. Ask whether the role provides supervised flying or sensor and quality work, and a documented advancement path, before assuming repetitive scheduling or file handling will develop those skills."
+    },
+    {
+      "id": "2",
+      "question": "How do qualifications affect the pay grade?",
+      "answer": "Ask how the employer credits aircraft ratings, experience, data skills and responsibility when setting the grade. Request the pay range, review schedule and promotion criteria. A certificate or title does not guarantee a particular pay level."
+    },
+    {
+      "id": "3",
+      "question": "How can I compare offers in one market?",
+      "answer": "For similar work levels, multiply the guaranteed rate by guaranteed hours and list benefits, travel costs and paid training separately. Treat variable flight hours, bonuses and overtime as scenarios rather than guaranteed base pay."
+    },
+    {
+      "id": "4",
+      "question": "How can I assess training value and growth?",
+      "answer": "Ask whether assignments build documented experience, include supervised feedback and lead to an identifiable next step. Repetitive work can teach useful skills, but seek a written training plan and progression criteria; model fees, borrowing, unpaid time and delays."
+    },
+    {
+      "id": "5",
+      "question": "Can a technician become a commercial pilot?",
+      "answer": "Yes, by completing the necessary flight training and meeting FAA certificate, rating and operating requirements. Imagery experience alone does not confer pilot privileges."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these jobs in 2026?",
+      "answer": "AI assistance does not establish that either role will be replaced in 2026. Copilot in Word can summarize an electronic document and answer questions about it when subscription and organization settings allow. A worker could use it on an approved public manual; this does not establish employer adoption. Verify source data and limitations, follow confidentiality rules and keep operational decisions with authorized people. A generated summary is not a flight clearance or proof of image accuracy."
+    },
+    {
+      "id": "7",
+      "question": "Which path fits me?",
+      "answer": "Compare the responsibility for an aircraft operation with the sustained work of checking and processing data. Speak with employers about schedule, training and the actual mix of field and office work.\n\nSources: O*NET tasks and wages, 14 CFR 91.3, FAA remote pilot guidance, USGS EarthExplorer metadata, California and Washington surveying regulators."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "Pilot tasks",
+          "href": "https://www.onetonline.org/link/details/53-2012.00"
+        },
+        {
+          "label": "Pilot wages",
+          "href": "https://www.onetonline.org/link/localwages/53-2012.00"
+        },
+        {
+          "label": "Technician tasks",
+          "href": "https://www.onetonline.org/link/details/19-4099.03"
+        },
+        {
+          "label": "Broader science technician wages",
+          "href": "https://www.onetonline.org/link/localwages/19-4099.03"
+        },
+        {
+          "label": "O*NET interest CRI",
+          "href": "https://www.onetonline.org/explore/interests/Conventional"
+        },
+        {
+          "label": "BLS airline and commercial pilots",
+          "href": "https://www.bls.gov/ooh/transportation-and-material-moving/airline-and-commercial-pilots.htm"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Flight and imagery sources",
+      "links": [
+        {
+          "label": "FAA remote pilot",
+          "href": "https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot"
+        },
+        {
+          "label": "FAA Part 107 overview",
+          "href": "https://www.faa.gov/newsroom/small-unmanned-aircraft-systems-uas-regulations-part-107"
+        },
+        {
+          "label": "Pilot in command authority",
+          "href": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91/subpart-A/section-91.3"
+        },
+        {
+          "label": "Commercial pilot privileges",
+          "href": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-F/section-61.133"
+        },
+        {
+          "label": "USGS scene metadata",
+          "href": "https://earthexplorer.usgs.gov/metadata/1131/DI00000001136600/"
+        },
+        {
+          "label": "California land surveyors act",
+          "href": "https://www.bpelsg.ca.gov/laws/pls_act.pdf"
+        },
+        {
+          "label": "Washington surveying definition",
+          "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=18.43.020"
+        },
+        {
+          "label": "New York drone careers",
+          "href": "https://dol.ny.gov/system/files/documents/2025/03/the-drone-industry-uav-in-central-new-york.pdf"
+        },
+        {
+          "label": "FAA UAS education review",
+          "href": "https://www.faa.gov/uas/educational_users/collegiate_training_initiative/uas-cti-5-year-review-042025.pdf"
+        },
+        {
+          "label": "FAA pilot handbook",
+          "href": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+        },
+        {
+          "label": "FAA preflight briefing",
+          "href": "https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/1036892"
+        },
+        {
+          "label": "USGS Landsat calibration report",
+          "href": "https://pubs.usgs.gov/publication/ofr20241026/full"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

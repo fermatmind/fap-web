@@ -1,0 +1,600 @@
+{
+  "pairId": "computer-systems-analysts-vs-data-warehousing-specialists",
+  "locale": "zh-TW",
+  "title": "系統分析師 vs 資料倉儲工程師：缺貨報表把空白當成零，誰該先開口",
+  "description": "從門市缺貨規則卡分辨系統分析師與資料倉儲工程師，在臺灣的交付責任、工作條件與薪資口徑。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "店長打開缺貨報表，兩間門市都顯示零，但其中一間的檔案根本沒到。系統分析師要請營運決定兩種狀態各讓店長看到什麼，並留下驗收案例。資料倉儲工程師要沿來源追到欄位和載入批次，交出能重算的對帳。喜歡把店員說法變成可驗的規格，先看系統分析；願意逐筆查空白從哪一層消失，先看資料倉儲。",
+    "roleA": {
+      "badgeTitle": "系統分析師",
+      "riasecLabel": "何倫 ICR",
+      "aliases": "系統分析師、應用系統分析師、SA。看工作包含需求訪談、規格及驗收。",
+      "keywords": "需求規格、門市流程、驗收案例、需求追蹤"
+    },
+    "roleB": {
+      "badgeTitle": "資料倉儲工程師",
+      "riasecLabel": "何倫 CIE",
+      "aliases": "資料倉儲工程師、資料倉儲專員、資料工程師的倉儲方向。廣義資料工程還可能做串流或平台。",
+      "keywords": "ETL、星型模型、資料字典、對帳"
+    },
+    "interviewBoundaryTitle": "面試先看兩種交件",
+    "interviewBoundaryQuestions": [
+      "能分享一條由門市訪談轉成驗收案例的例子，誰簽口徑？",
+      "來源延遲如何保留狀態，報表發行前靠哪張核對表？"
+    ],
+    "riasecBoundaryNote": "兩類興趣都可能偏向研究與常規。喜歡找原因或分類能幫你選試做，職缺仍要看你是否喜歡這種交付、溝通與維持節奏。"
+  },
+  "topology": {
+    "title": "從門市規則到發表前對帳",
+    "summary": "少一份來源，報表仍可能跑完。把業務口徑和資料是否齊全寫成兩欄，缺件當天才有清楚的下一步。",
+    "ariaLabel": "左側簽缺貨定義，右側交可追的資料結果",
+    "leftZoneTitle": "系統分析師定義例外",
+    "leftSteps": [
+      {
+        "title": "問誰需要知道",
+        "detail": "店長是要立即補貨，還是先通知收件人有門市資料未到？同畫面可能要同時呈現數量和到檔狀態。"
+      },
+      {
+        "title": "寫成兩條情境",
+        "detail": "保留相同商品、不同來源狀態的前置條件，分開量化庫存與無法判斷。"
+      },
+      {
+        "title": "回到需求單位",
+        "detail": "營運主管確認文案與處置，測試人員照例重做，將未決規則列到核准清單。"
+      }
+    ],
+    "centerZoneTitle": "同一張缺貨報表規則卡",
+    "upperBridge": {
+      "title": "上游說明",
+      "line1": "需求規格提供欄位定義、生效時間及典型反例。",
+      "line2": "營運確定有真正缺貨的判斷依據才准系統採用。"
+    },
+    "lowerBridge": {
+      "title": "下游證據",
+      "line1": "回傳已到店數、空白筆數與資料截止時間。",
+      "line2": "同一店與品項在兩個時點看來可能不同，需保留切點。"
+    },
+    "rightZoneTitle": "倉儲工程師接資料與來源",
+    "rightSteps": [
+      {
+        "title": "建立來源對照",
+        "detail": "標示每日來源、收件結果、載入批次及資料日期，保留原欄狀態。"
+      },
+      {
+        "title": "說明彙總粒度",
+        "detail": "事實表記哪間店哪個品項哪天；維度表提供可追的門市及商品分類。"
+      },
+      {
+        "title": "附可重算對帳",
+        "detail": "分點列對得上、未到或未知，提出下游告知並交資料負責人判斷發布。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "這兩種資料工作各扛哪一段",
+    "summary": "前五列讀交付、工具和工作摩擦。展開後看轉行能力、決策權及跨部門合作。",
+    "roleAColumn": "系統分析師",
+    "roleBColumn": "資料倉儲工程師",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "成果",
+        "roleA": "有口徑、驗收條件、反例和確認者的需求規格。讓店長與做系統的人同意輸出期待。",
+        "roleB": "交來源對照、ETL 處理說明、資料字典和發布前對帳。讓接手者知道每一列哪來。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "雇主與需求時點",
+        "roleA": "零售總部、系統整合、客製軟體或企業資訊部。換系統、擴店或原流程改版都可帶來規格與驗收工作。",
+        "roleB": "零售、資訊服務及有資料平台的企業團隊。新增資料源或變更報表粒度時需追前後一致。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一線工具",
+        "roleA": "白板或流程圖、需求追蹤表、原型畫面及 UAT 案例。有些職缺另列查詢與資料結構。",
+        "roleB": "SQL、ETL 排程、星型模型、事實表、維度表、欄位血緣與異常清單。先核平台和資料規模。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "坐班與跨部門會議並存。最難的時候可能重問同一規則三次，還要處理彼此不同期待。",
+        "roleB": "盯批次和列數的久坐工作，得耐心查同一錯差。確認早班數據時點、尖峰值守與補班。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "核准時看什麼",
+        "roleA": "交文件和案例，但營運主管定義補貨及顯示規則，發行前還有授權的驗收者。",
+        "roleB": "交證據和異常說明，資料負責人依資料品質與業務約定決定是否發布。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "轉行分水嶺",
+        "roleA": "從零售營運、測試或開發轉入可用一份口徑決策稿說明怎麼處理衝突、如何追溯規格。",
+        "roleB": "用一份離線資料字典和前後筆數對照說明來源遲到、重複及版本。問 SQL 能力和既有服務門檻。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "工作如何交接",
+        "roleA": "範例與新舊口徑要有版本，重新說清何時生效、舊報表是否需要回查。",
+        "roleB": "倉儲變動要通知報表維護者哪些欄位、本期數字或重算期間會受影響。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "可擴展方向",
+        "roleA": "從單一報表到跨門市補貨或進銷存流程，增加與營運、採購及測試協調的責任。",
+        "roleB": "從一條資料管線到資料資產、模型及品質治理。職稱相同也得問是否只有維護報表。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "R6 規則卡的零庫存與未到檔",
+    "summary": "以同一張合成缺貨規則卡交件。三家店、同一品項、同一截止時間，數字和來源狀態分開。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "十六時，甲店 S01 庫存零且傳送成功。乙店 S02 欄位空白、當天檔案未到。丙店 S03 有四件且傳送成功。",
+    "triggerCaveat": "營運主管尚未核准未到資料如何顯示，資料負責人未授權發布。兩軌對草稿作業，卡片上的狀態維持原樣。",
+    "rows": [
+      {
+        "stage": "業務口徑",
+        "roleLabel": "系統分析師",
+        "tone": "roleA",
+        "verifiedFacts": "同一個零也可能原本由畫面代填；原件在甲店顯示零且傳送成功。",
+        "openGaps": "乙店在截止時間無法判斷庫存，畫面應採文字或提示待核。",
+        "actionAndApproval": "把兩種情境拆成案例，請營運主管確認給補貨人員的判讀與後續。"
+      },
+      {
+        "stage": "來源核對",
+        "roleLabel": "資料倉儲工程師",
+        "tone": "roleB",
+        "verifiedFacts": "甲、丙到檔且有值，乙未到；要保留當天實際收件狀態。",
+        "openGaps": "不知乙店延遲時間或實際庫存，何時補算也未定。",
+        "actionAndApproval": "交三店對帳與未知欄。資料負責人核是否可釋出已知範圍及說明。"
+      },
+      {
+        "stage": "發布前確認",
+        "roleLabel": "兩位負責人",
+        "tone": "roleB",
+        "verifiedFacts": "卡片有明確截止，案例和對帳都可重作。",
+        "openGaps": "報表抬頭、生效與遲到回填窗口尚待核。",
+        "actionAndApproval": "將口徑與發布分開核可。指定接手者收到時能重查乙店缺欄及日期。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "試做驗收看哪些證據",
+    "recoveryAcceptanceCriteria": "保留兩家已到與一家未到的列表；業務案例指出零與不明，各有動作；結果由兩個權責窗口分頭確認。",
+    "defenseLayerNote": "別把資料表中的空值自動填零當成已解決，也別由系統只跑完一次推定所有門市已到。"
+  },
+  "payAndCerts": {
+    "title": "薪資與技能訊號怎麼拆",
+    "summary": "兩種責任可能掛不同職名，也可能在一張職缺。先看雇主怎麼列職責，再用統計對市場。",
+    "salaryHeading": "查同一國內調查的全體和行業欄",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3，工業及服務業全體資訊及通訊專業人員 114 年 7 月平均經常性薪資新臺幣 75,442 元、113 年全年平均薪資所得 121.3 萬元。表 12 的資訊服務業同組為 104,790 元、150.2 萬元。月欄為 114 年 7 月底在職，年欄為 113 年全年均在職，皆限全時受僱。排除各級政府機關、小學以上各級公私立學校、兼職與自營。承攬及學校自建系統工作另問。兩張表的統計期間與單位一致，月欄為新臺幣元，年欄為新臺幣萬元；同一寬類沒有兩套職名數，不能相減推出差額。\n\n系統分析職缺可把規格、廠商協調和測試任務包在同一職級，還可能有駐點。倉儲職缺要問是否有來源變更、月結或例外補檔責任。固定月薪、固定津貼、浮動獎金、值守和另給加班應照書面資訊拆；不同公司如何認列工作深度，需向用人主管核。\n\n先把保證月數和固定津貼加總成同年度保證所得，加班、外宿和通勤時間一起估。分列獎金條件、歷年實際分布及發放時點。若只有第一份書面打算，先確定三個月試用後薪資、夜間工作如何算，以及跨門市出差是否計工時。",
+    "certs": [
+      {
+        "name": "系統分析工作與合約委任",
+        "officialScope": "公開雇主按訪談、需求規格及驗收列工作，政府資訊案有契約範本。",
+        "workplaceBoundary": "是否能代表需求單位簽驗收，由合約和雇主授權；職稱並未移轉業務決策。",
+        "verificationTips": "查面試職缺是否需需求追蹤、簽認跟進、甲方協調；用同一規格及測例展示。",
+        "officialLinks": [
+          {
+            "label": "臺灣就業通系統分析師樣本",
+            "href": "https://job.taiwanjobs.gov.tw/internet/index/JobDetail.aspx?EMPLOYER_ID=1081888&HIRE_ID=14745073&R2=11"
+          },
+          {
+            "label": "臺大職涯系統分析師樣本",
+            "href": "https://career.ntu.edu.tw/board/download/sn/1042#page=15"
+          },
+          {
+            "label": "工程會資訊服務採購契約範本",
+            "href": "https://www.pcc.gov.tw/content/index?eid=9819&type=C"
+          }
+        ]
+      },
+      {
+        "name": "資料倉儲與工具能力",
+        "officialScope": "ETL、資料字典及星型模型為可查技能；工具證明只在特定雇主明列時作履歷訊號。",
+        "workplaceBoundary": "資料派送、重算和發布走團隊授權。做過練習不自動取得來源資料的存取。",
+        "verificationTips": "拿三筆資料示範粒度、未到檔及前後對帳，請主管指出平台或受託合約是否有特定資格。",
+        "officialLinks": [
+          {
+            "label": "考選部資訊處理考題",
+            "href": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=107&code=115040&q=1&s=1408&t=Q#page=2"
+          },
+          {
+            "label": "Microsoft Power BI 星型模型指引",
+            "href": "https://learn.microsoft.com/zh-tw/power-bi/guidance/star-schema"
+          },
+          {
+            "label": "政府 AI-Ready 指引資料品質處理",
+            "href": "https://data.gov.tw/about/doc?chapter=65&doc=12"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "用成果問主管如何分級",
+    "interviewChecklistQuestions": [
+      {
+        "label": "口徑簽定",
+        "question": "新人能問營運為何少一份店資料不等於零，還是只接已填規格？"
+      },
+      {
+        "label": "交接時段",
+        "question": "營運何時看報表，誰接未到檔，回補後是否要重新通知？"
+      },
+      {
+        "label": "能力驗證",
+        "question": "是否用沒有私有資料的離線卡核能力，試用期交規格或資料品質證據？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "桌面作品",
+    "title": "三筆原值做兩種作品",
+    "summary": "每週直接接同一張紙卡；對照資料品質指引和星型模型段落。把任何新增規則寫成提案。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "做門市規則備忘",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀政府領域指引首實體頁的盤點與提供對象，用 R6 寫店長、補貨人員及資料負責人的需求差。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "以甲零、乙未知、丙四造三張驗收卡，每張有顯示、跟進及仍待確認的欄。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "加一張離線紙卡「乙店隔日十二時到，原值二」，寫新舊報表是否回填，讓同伴標哪項需營運核。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交有日期及需求來源的規格，附三張原驗收卡及新增紙卡；請讀者找出前後定義是否混用。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "做對帳與發布備忘",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀資料品質表 8 的資料字典及缺漏欄；從 R6 離線抄門市、庫存、到檔及截止時間。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "依甲乙丙整理三筆來源對照，規定庫存未到保持空白，分列預期到檔、實到和可彙總範圍。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "使用前軌新增的乙店隔日十二時且原值二的合成卡，另列兩版資料及異動，不覆蓋首日紀錄。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交資料字典、兩日期的對帳及發布建議，請同伴由原卡檢查哪列曾未到，誰批准回填。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "挑你願意做的工作",
+    "summary": "技能與條件可以分別勾。想像同一個月遇到各四次，哪一種重新核對你還願意做？",
+    "skillsHeading": "想試的技能",
+    "skillsOptions": [
+      {
+        "id": "meaning",
+        "track": "roleA",
+        "label": "把零與不明拆開",
+        "summary": "用店長能懂的文字指定缺貨與未到檔各如何呈現。",
+        "interviewQuestions": [
+          "營運主管對這兩種回報怎麼簽？"
+        ]
+      },
+      {
+        "id": "cases",
+        "track": "roleA",
+        "label": "找可驗的反例",
+        "summary": "用一筆到檔零與一筆未到檔空白，設相同商品的反例。",
+        "interviewQuestions": [
+          "會有人依我的案例走一次嗎？"
+        ]
+      },
+      {
+        "id": "grain",
+        "track": "roleB",
+        "label": "穩定每列粒度",
+        "summary": "寫清一列門市品項每天還是每次檔案傳送，重複時不能任意拋。",
+        "interviewQuestions": [
+          "跨營運線的來源週期一致嗎？"
+        ]
+      },
+      {
+        "id": "count",
+        "track": "roleB",
+        "label": "做得出對帳",
+        "summary": "收到兩筆時明白缺的一筆要保留名單，不讓總數看起來剛好。",
+        "interviewQuestions": [
+          "有哪些正式發布前的必要核對？"
+        ]
+      }
+    ],
+    "conditionsHeading": "想留下的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "meetings",
+        "track": "roleA",
+        "label": "接受重問口徑",
+        "summary": "跨營運、商品與補貨，一個詞可能各自代表不同資料。",
+        "interviewQuestions": [
+          "意見不一致時誰拍板？"
+        ]
+      },
+      {
+        "id": "uat",
+        "track": "roleA",
+        "label": "想看例外驗完",
+        "summary": "從需求到實際畫面走一遍可能來回更版。",
+        "interviewQuestions": [
+          "測試與核可分別是誰？"
+        ]
+      },
+      {
+        "id": "delay",
+        "track": "roleB",
+        "label": "願意追到檔",
+        "summary": "交件時間固定也可能上游晚到，先問值班與隔週補檔節奏。",
+        "interviewQuestions": [
+          "未到檔發生時職務如何分工？"
+        ]
+      },
+      {
+        "id": "owner",
+        "track": "roleB",
+        "label": "資料能追責",
+        "summary": "定期回看資料源變動，願意留異常記錄讓他人查。",
+        "interviewQuestions": [
+          "有誰主責資料字典、哪些資料不可外傳？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "第一季是全職做規格、做倉儲，還是兩邊並任？各自的評量材料是什麼？",
+      "改口徑遇到跨部門衝突時，見得到需求來源與報表使用者嗎？"
+    ],
+    "crossTrackNote": "喜歡規格和追資料的人可找有合理分責的混合職缺，先問核准權與值守是否會落同一人。",
+    "offlinePrintHint": "記下兩條願意練的交付，列印時用同一份紙卡比給同伴看。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜把三家店的零與空白抄對",
+    "summary": "任選一軌。同一批 R6 門市補貨規則卡。兩軌都可讀題卡，只交各軌草稿，保留狀態與未知，先寫完再對回答。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "政府領域資料標準訂定流程",
+        "href": "https://schema.gov.tw/instruction.pdf#page=1"
+      },
+      {
+        "label": "政府 AI-Ready 指引資料品質處理",
+        "href": "https://data.gov.tw/about/doc?chapter=65&doc=12"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "公開指引有資料提供對象、資料字典與缺值欄。離線可照下面門市、品項、來源狀態與庫存值四欄抄寫。\n\n十六時同一品項。甲店 S01 庫存零，傳送成功。乙店 S02 庫存空白，當天檔案未到。丙店 S03 庫存四，傳送成功。\n\n營運主管尚未核准未到檔顯示方式；資料負責人尚未授權發布。乙店實際庫存未知。",
+    "taskA": {
+      "title": "規格草稿",
+      "instruction": "寫兩個可驗的門市反例與顯示建議，交營運主管，標明尚缺的決定。用狀態文字說明誰能解決。"
+    },
+    "taskB": {
+      "title": "對帳草稿",
+      "instruction": "寫三店來源和數值狀態，合計已到與未到的店數。標用途及未知，交資料負責人核發布。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：寫明 R6、十六時與資料截止欄。",
+      "共用：看原卡、保持草稿，不更動原值與發布狀態。",
+      "A軌：寫甲店到檔零與乙店檔案未到、庫存未知兩個可驗案例。",
+      "A軌：請營運主管核顯示口徑，缺件交補貨人員跟進，核准前不依乙店資料補貨。",
+      "B軌：甲零與丙四到檔共兩店、乙缺一店，乙實際庫存未知。",
+      "B軌：保留未到及空白，營運主管核顯示口徑，資料負責人核發布及缺檔說明。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "R6 截至十六時，甲店到檔且庫存零，驗收應能看見實際缺貨；乙店未到檔、庫存未知，建議顯示未收到。兩例交營運主管核顯示口徑，並把乙店的缺件交補貨人員跟進到檔。營運核准前不依乙店資料補貨，不更改原值、畫面或發布狀態。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "我把 R6 截到十六時的來源分開列。甲店零和丙店四都到檔，兩店已收。乙店缺檔，一店未收，庫存實際未知，維持原空白。不把乙店加進可判缺貨數，也不替它補零。附三店的來源與截止時間，請營運主管核未到檔的業務顯示口徑，資料負責人核發布範圍及缺檔說明，發布狀態仍待核。"
+  },
+  "tools": {
+    "title": "把結果拿去選下一個行動",
+    "summary": "拿試做時卡住的地方選一個入口。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "先看喜歡哪種工作",
+        "description": "還不確定先訪談或先追欄位，可用何倫看偏好的活動。",
+        "purposeHint": "適合方向還很散時。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "檢查工作方式",
+        "description": "想問自己是否能接受跨店協調或固定資料截止，從工作方式進去。",
+        "purposeHint": "目前作答頁與完整興趣報告範例使用簡體中文。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "再找一組相近職務",
+        "description": "若喜歡報表但想少碰資料到檔，可找分析類職務比較。",
+        "purposeHint": "帶你最在意的交付去對照。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "留兩條面試行動",
+        "description": "把實際零與空白的案例寫成面試詢問。",
+        "purposeHint": "留下你願意做的責任和不能接受的工時。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "系統分析師職業檔案",
+        "href": "/zh-TW/career/jobs/computer-systems-analysts"
+      },
+      {
+        "label": "資料倉儲工程師職業檔案",
+        "href": "/zh-TW/career/jobs/data-warehousing-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "報表職缺寫系統分析也寫 ETL，可以投嗎？",
+      "answer": "可以，先問一個發布週期自己究竟要交兩份成品，還是只交需求端或資料端。中嘉數位在臺灣就業通刊登的系統分析師，把客服需求與系統文件、資料庫結構設計、測試驗收列在同一職缺。確認部門有沒有各自的核准人與接續代班。"
+    },
+    {
+      "id": "faq-2",
+      "question": "兩邊誰會看到門市實際庫存？",
+      "answer": "以資料權限為準。營運需求可用已獲准的案例說明；倉儲追資料源需接觸授權的欄位並遵循環境規範。問職缺是否用去識別測試資料，以及資料字典和結果明細誰可看。"
+    },
+    {
+      "id": "faq-3",
+      "question": "2026 年工具能把缺值與驗收案例都處理嗎？",
+      "answer": "ELT／ETL 和資料品質規則可幫你列出空欄、重複及晚到。生成式 AI 可以整理訪談筆記的草稿，前提是獲准使用與覆核；實際零與未到檔怎麼影響補貨，仍由營運決定。資料人員確認原件是否齊全，發布交授權人。"
+    },
+    {
+      "id": "faq-4",
+      "question": "談薪先檢查哪些條件？",
+      "answer": "先拆固定月薪、保底月數、職務津貼與非保證獎金。再問能否把口徑決策、跨系統來源維護與資料品質責任列進職級，誰在何時評調。看日常是否只抄規格或另存報表，能否作驗收或對帳。最後以同城、同級、同雇用型態、同工時，加入駐點、值守、加班及通勤成本比較。"
+    },
+    {
+      "id": "faq-5",
+      "question": "學校只是做試算表，該拿什麼當作品？",
+      "answer": "先把三間店手抄成一張紙卡，留下日期、來源和未知，寫兩條需求驗收和一張來源對帳，選自己能解釋的那份。應徵前再看目標單位是否要求寫 SQL、工具驗證或跨單位訪談。"
+    },
+    {
+      "id": "faq-6",
+      "question": "只喜歡讓數字對上，倉儲就適合嗎？",
+      "answer": "試著查一列遲到資料和報表用戶要在什麼時候拿到結果，這兩件要能相互說明。若你喜歡問資料定義也願意在換來源時重作核對，從倉儲職缺看。有些職場要求值班或跨系統協調，要提前確認。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "臺灣職類薪資全體和資訊服務欄",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部完整報告表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=31"
+        },
+        {
+          "label": "勞動部完整報告表 12",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=122"
+        }
+      ]
+    },
+    {
+      "id": "job",
+      "title": "本地雇主及驗收角色",
+      "links": [
+        {
+          "label": "臺灣就業通系統分析師樣本",
+          "href": "https://job.taiwanjobs.gov.tw/internet/index/JobDetail.aspx?EMPLOYER_ID=1081888&HIRE_ID=14745073&R2=11"
+        },
+        {
+          "label": "臺大職涯系統分析師樣本",
+          "href": "https://career.ntu.edu.tw/board/download/sn/1042#page=15"
+        },
+        {
+          "label": "輔仁大學公開零售資訊商徵才",
+          "href": "https://www.im.fju.edu.tw/wp-content/uploads/2018/06/107.pdf#page=1"
+        },
+        {
+          "label": "工程會資訊服務採購契約範本",
+          "href": "https://www.pcc.gov.tw/content/index?eid=9819&type=C"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "title": "欄位品質、倉儲工具與可重做素材",
+      "links": [
+        {
+          "label": "政府領域資料標準訂定流程",
+          "href": "https://schema.gov.tw/instruction.pdf#page=1"
+        },
+        {
+          "label": "政府 AI-Ready 指引資料品質處理",
+          "href": "https://data.gov.tw/about/doc?chapter=65&doc=12"
+        },
+        {
+          "label": "Microsoft Power BI 星型模型指引",
+          "href": "https://learn.microsoft.com/zh-tw/power-bi/guidance/star-schema"
+        },
+        {
+          "label": "dbt 唯一性和空值資料測試",
+          "href": "https://docs.getdbt.com/docs/build/data-tests"
+        },
+        {
+          "label": "考選部資訊處理考題",
+          "href": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=107&code=115040&q=1&s=1408&t=Q#page=2"
+        },
+        {
+          "label": "教育部大專校院就業職能平台",
+          "href": "https://ucan.moe.edu.tw/search/search_1_4.aspx?f1=ITC&f2=75"
+        },
+        {
+          "label": "淡江校園雇主資料倉儲實習例",
+          "href": "https://oosa.tku.edu.tw/job/index.php?qs=zd15mJLuq2DMvuvXjMy9Eti5venNzLvfCszPzd1TDge1BNeMy2L0EuLKpw1hjNrHyJ1bttLj"
+        }
+      ]
+    }
+  ]
+}

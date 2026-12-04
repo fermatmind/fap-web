@@ -1,0 +1,617 @@
+{
+  "pairId": "database-administrators-vs-information-security-analysts",
+  "locale": "en",
+  "title": "Database Administrators vs. Information Security Analysts: Who Explains a Late Report and an Unusual Export?",
+  "shortTitle": "Database Administrators vs. Information Security Analysts",
+  "description": "Compare database administrators and information security analysts in the United States, including daily decisions, wages, entry routes and a short paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A billing manager sees a late dashboard, and the security desk sees an export after hours. Both are looking at the same database service. The database administrator establishes how fresh the report was and what the database can substantiate. The security analyst checks whether the export fits the approved event and whether the evidence justifies incident declaration. That distinction shows up in financial operations, at a technology provider and in a government IT office. Choose administration for work centered on system health and evidence of recovery. Choose analysis if you want to build a clear account of an event from incomplete records and explain what would change your assessment.",
+    "roleA": {
+      "badgeTitle": "Database Administrators",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Database Administrator, Database Analyst",
+      "keywords": "Database recovery, change review, data integrity, capacity and performance"
+    },
+    "roleB": {
+      "badgeTitle": "Information Security Analysts",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Information Security Officer, IT Security Analyst",
+      "keywords": "Event triage, evidence timeline, incident analysis, risk assessment"
+    },
+    "interviewBoundaryTitle": "Two questions that expose the real assignment",
+    "interviewBoundaryQuestions": [
+      "Who verifies billing totals and report freshness after the database team sees a successful job?",
+      "Who can declare an incident when a case chronology shows an unexplained interval?"
+    ],
+    "riasecBoundaryNote": "The badges rank the first three activity interests in FermatMind’s occupational RIASEC vector. The separate occupational short codes are CI and CI, respectively. Holland describes interests in activities. Aptitude, credentials and hiring decisions each need their own evidence."
+  },
+  "topology": {
+    "title": "How the work moves between teams",
+    "summary": "Start with a billing report that arrived late. Follow the evidence each team receives, what it checks and what it can hand over. Someone who likes the inputs to both jobs can use the final sign-off question to identify which responsibility they want.",
+    "ariaLabel": "Three work stages for each occupation and two directions of handoff",
+    "leftZoneTitle": "DBA",
+    "leftSteps": [
+      {
+        "title": "Establish the business cutoff",
+        "detail": "Find the period of transactions the reporting team expected. Identify the SQL Server source and the record that ties the report to a data timestamp."
+      },
+      {
+        "title": "Read existing evidence",
+        "detail": "Use the database activity and reconciliation records to separate a late report from stale source data. State any clock or coverage assumptions plainly."
+      },
+      {
+        "title": "Deliver a service assessment",
+        "detail": "Compare source age with the report freshness limit at the deadline. Give the report owner the result and the totals still flagged for billing. A recovery point objective is a distinct measure of tolerated data loss after a disruption."
+      }
+    ],
+    "centerZoneTitle": "Shared case",
+    "upperBridge": {
+      "title": "Database observations",
+      "line1": "Expected report cutoff, evidence age and reconciliation",
+      "line2": "Case reviewer links evidence to the event"
+    },
+    "lowerBridge": {
+      "title": "Security assessment",
+      "line1": "Known authorization, open facts and escalation recommendation",
+      "line2": "Service owner receives the scope of the concern"
+    },
+    "rightZoneTitle": "Security analyst",
+    "rightSteps": [
+      {
+        "title": "Build the timeline",
+        "detail": "Align the business approval with the Microsoft Sentinel event and supporting context. Keep clock, actor and completion gaps explicit."
+      },
+      {
+        "title": "Apply the incident criterion",
+        "detail": "In the NIST Cybersecurity Framework, adverse event analysis supports classification against established criteria. Record what each observed fact can establish."
+      },
+      {
+        "title": "Hand off the recommendation",
+        "detail": "Give the duty incident lead an evidence-linked case note. Put the conflicting account and unresolved approval next to the proposed status."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would take home",
+    "summary": "Compare the two roles by output, assessment and the work environment you would have to accept. An employer can put related tasks in one job description, so the specific duty matters more than the title alone.",
+    "roleAColumn": "Database Administrators",
+    "roleBColumn": "Information Security Analysts",
+    "expandButtonLabel": "Show 3 more rows: Entry route, Quality checks, and Review authority",
+    "collapseButtonLabel": "Hide entry route, quality checks, and review authority",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core deliverable",
+        "roleA": "A usable database and a recovery or change record that explains what data state was observed, when it became available and which checks still depend on the application owner.",
+        "roleB": "An evidence-backed assessment that tells the incident lead what happened, what remains open and what criterion would justify escalation. Risk-oriented assignments may instead produce a risk entry and a documented control gap.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "A PostgreSQL or SQL Server database, the database activity report, the recovery evidence sheet and the change ticket. SQL Server Management Studio is one example of a console for SQL Server work. A surface-level count and a business reconciliation answer separate questions.",
+        "roleB": "A SIEM such as Microsoft Sentinel, a case timeline, an authorization record and the incident register. The NIST Cybersecurity Framework separates adverse event analysis from incident declaration. A summary is useful when you can link its claims back to source observations.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Work environment and costs",
+        "roleA": "The cost can be an after-hours maintenance window followed by a handoff the next morning. Work may also include quiet periods of checking small discrepancies. Find out whether storage, cloud support and application teams join after hours and how that time is paid or recorded.",
+        "roleB": "An active case can interrupt a planned risk review. BLS notes that some analysts are on call outside normal hours. Ask who takes weekend handoffs, which cases can wait and whether the work includes protected time for reviewing uncertain evidence.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and project cycles",
+        "roleA": "Enterprise IT, public agencies and hosted application providers offer different versions of the work. In a migration the emphasis may be version and compatibility evidence. On a long-lived service it can be health, capacity and continuity. New York State’s database specialist series makes the separation between assisting and leading explicit.",
+        "roleB": "Internal security teams, managed security providers and government IT can each hire for analysis. A monitoring role may be organized around case queues. A risk and assurance role can be organized around controls and review cycles. California’s public security duty samples show assignments inside a broader IT classification.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry route",
+        "roleA": "BLS describes a bachelor’s route for database administrators and architects. A support or junior data operations job can let you earn while collecting supervised evidence in reconciliation and incident handoffs. Compare the actual entry duties and credit requirements before counting on a direct jump into administration.",
+        "roleB": "BLS describes a bachelor’s degree and related work experience as the typical route. A paid IT support, security operations trainee or compliance analyst assignment can build evidence-interview and case-writing skills where supervision exists. A training credential and authority to make workplace decisions are separate.",
+        "defaultVisible": false
+      },
+      {
+        "id": "quality",
+        "dimension": "Quality checks",
+        "roleA": "A report saying a task completed is a weak promotion example. An evidence sheet that separates elapsed time, recoverable data state, integrity and application acceptance makes your contribution visible.",
+        "roleB": "Queue closure counts reveal how many tickets moved. A better work sample distinguishes observed facts, competing explanations and the evidence that would change the classification.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Review authority",
+        "roleA": "The service owner approves the service status. The authorized reporting lead records the outcome and refers the evidence timeline to the security desk.",
+        "roleB": "The duty incident lead decides classification and the authorized case coordinator records it under the case policy.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A late billing report and an after-hours event",
+    "summary": "A utility billing office has an end-of-day report and a prerecorded export observation. The report is stale. An unusual time in a security queue poses a separate question about whether the activity matched the authorization.",
+    "triggerLabel": "What the team sees: ",
+    "triggerBody": "The database owner tells billing when the report source stopped reflecting new records. A case reviewer finds a timestamp outside the approved period, but the event packet is missing the authority needed to close the classification.",
+    "triggerCaveat": "The paper event supplies a local decision criterion. NIST defines outcome categories without declaring an incident on an employer’s behalf.",
+    "rows": [
+      {
+        "stage": "First evidence",
+        "roleLabel": "DBA",
+        "tone": "roleA",
+        "verifiedFacts": "The dashboard source identifier, recorded data timestamp and billing cutoff are verifiable. A report refresh might finish while still reflecting old data.",
+        "openGaps": "The report’s freshness does not settle whether the export was authorized or whether it contained any particular data.",
+        "actionAndApproval": "The service owner approves the service status. The authorized reporting lead records the outcome and refers the evidence timeline to the security desk."
+      },
+      {
+        "stage": "Second evidence",
+        "roleLabel": "Security analyst",
+        "tone": "roleB",
+        "verifiedFacts": "The legitimate report purpose and approved period are documented. The SIEM observation supports a case comparison with that authority.",
+        "openGaps": "Actor attribution and missing exceptions may affect the status. The analyst can name the documents needed without giving the event an unsupported explanation.",
+        "actionAndApproval": "The duty incident lead decides classification and the authorized case coordinator records it under the case policy."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the handoff complete",
+    "recoveryAcceptanceCriteria": "Billing receives a current, reconciled report and the owner’s service status. Separately, the incident register records the time comparison, evidence coverage, open questions and the incident lead’s decision. Either lane can remain open while the other has enough evidence to move forward.",
+    "defenseLayerNote": "A recovery observation concerns service data or time. An event record concerns a specific action and its context. If approved scope changes, preserve the original report as evidence and mark who authorized the next decision in the case record."
+  },
+  "tools": {
+    "title": "Choose your next career step",
+    "summary": "Choose the next action that answers your remaining question. Use the occupation profiles to check the full roles and revisit the matrix with a specific job in mind.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Compare your interests across six activity dimensions and see your three-letter code.",
+        "purposeHint": "Start here if you want a shortlist of activities to try in different jobs.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on activities, work style and conditions such as the schedules and coordination demands discussed above.",
+        "purposeHint": "Use this when you have job options and need to clarify how you want to work.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two more occupations side by side",
+        "description": "Check how the adjacent role changes which work output, training and employer context you would look for.",
+        "purposeHint": "Open this when an additional career belongs on your shortlist.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Record an interview plan",
+        "description": "Put your case notes, open questions and evidence together. Copy, export or print your notes when finished.",
+        "purposeHint": "Use this if you already have a job description or interview to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Database Administrators",
+        "href": "/en/career/jobs/database-administrators"
+      },
+      {
+        "label": "Information Security Analysts",
+        "href": "/en/career/jobs/information-security-analysts"
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "Pay, hiring and credentials",
+    "summary": "Use OEWS to frame the labor market and use the actual job description and offer to price the responsibility, hours and route into the work.",
+    "salaryHeading": "May 2025 employee wages and what an offer includes",
+    "salaryBody": "The analyst median exceeds the DBA median by $24,560 nationally, while the DBA 75th percentile exceeds the analyst median. The distributions overlap substantially even though the two detailed medians differ. At the 10th, 25th, 50th, 75th and 90th percentiles, annual U.S. wages are $60,230 / $79,610 / $104,620 / $135,460 / $163,320 for the detailed Database Administrators row and $75,090 / $97,810 / $129,180 / $163,500 / $199,850 for the detailed Information Security Analysts row. The May 2025 OEWS survey covers wage and salary employees and reports straight-time gross wages. Overtime premiums, shift differentials and employer-paid benefits are outside these figures. California statewide medians in that order are $113,060 and $138,570. New York statewide medians are $105,900 and $134,660. The figures are for the same period and units. Subtract two matching group estimates to describe a group gap, and compare job offers separately. Statewide rows pool employers and local markets.\n\nA DBA offer may combine a base salary with an on-call payment and separate pay for eligible extra hours. An analyst offer may use a salary band, a paid shift premium or an annual incentive tied to job criteria. Look for the distinction between scheduled shift coverage, standby time and actual incident work in the written terms.\n\nA full-time degree can defer a salary and add borrowing costs. Paid IT support or a supervised security operations assignment can start cash flow earlier. Model first paid month, employer tuition help and post-training pay for five years, then test what happens if the eventual role requires more relevant experience than the paid job will provide. For written offers, line up the same city, duty level and paid time. Put guaranteed pay, scheduled premiums, bonuses and benefits on separate lines. Base your budget on the terms you can confirm and keep contingent terms visible.",
+    "certs": [
+      {
+        "name": "Oracle database certification",
+        "officialScope": "Oracle’s issuer paths establish knowledge of specified Oracle technology and distinguish credential levels. Select the active administration credential and required exam version based on the target job.",
+        "workplaceBoundary": "This is a vendor qualification. A database team assigns production work and approval authority through its own role and change policy.",
+        "verificationTips": "Read the job’s database engine and vendor credential language before paying for an exam. Ask whether the employer evaluates a recovery memo or supervised experience alongside the credential.",
+        "officialLinks": [
+          {
+            "label": "Oracle: certification levels and database paths",
+            "href": "https://www.oracle.com/education/certification/",
+            "note": "Oracle vendor-level credential guide. Check the issuer’s current platform and credential scope."
+          }
+        ]
+      },
+      {
+        "name": "ISC2 Certified in Cybersecurity",
+        "officialScope": "The issuer describes CC as an entry-level credential without a work-experience prerequisite.",
+        "workplaceBoundary": "The credential can show knowledge of shared security terms. Getting an assigned duty or a case approval role depends on the employer.",
+        "verificationTips": "Ask which work sample or supervised case experience would count alongside an entry credential.",
+        "officialLinks": [
+          {
+            "label": "ISC2: Certified in Cybersecurity",
+            "href": "https://www.isc2.org/insights/2022/09/entry-level-cc-versus-security-plus",
+            "note": "Issuer’s comparison explains entry-level CC and no experience requirement."
+          }
+        ]
+      },
+      {
+        "name": "ISC2 CISSP",
+        "officialScope": "ISC2 sets qualifying experience in at least two CISSP domains, with the issuer’s rules for documented experience and limited credit. It is a professional security credential with its own prerequisites.",
+        "workplaceBoundary": "Eligibility for certification and a job’s decision authority are separate. A credential can be a hiring signal where the job values the relevant security domains.",
+        "verificationTips": "Read the employer’s required-versus-preferred language and compare your actual qualifying duties with the issuer’s experience rules.",
+        "officialLinks": [
+          {
+            "label": "ISC2: CISSP experience requirements",
+            "href": "https://www.isc2.org/certifications/cissp/cissp-experience-requirements",
+            "note": "Certification experience profile and credit rules."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check the written terms against the work",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Core responsibility",
+        "question": "Who verifies billing totals and report freshness after the database team sees a successful job?"
+      },
+      {
+        "label": "First paid milestone",
+        "question": "When does supervised work begin, and which specific duty or appointment requirement controls advancement to this job?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks of paper work",
+    "title": "Build two kinds of work samples in 30 days",
+    "summary": "Pick a track and use the official references in the source list and your own short, made-up paper inputs. Each week should produce something a colleague can validate. The four artifacts should make a different part of the job observable.",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "Database Administrators",
+        "badge": "DBA",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Business impact note. Read NIST SP 800-34’s impact definitions and sketch two billing cycles. Submit two time tolerances, explain the business inputs and identify the role that owns those expectations."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Source comparison card. Read the BLS database work profile and the New York classification examples. Create a chart of four artifacts that top-level and junior specialists might review differently, backed by a paragraph for each."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Reporting freshness worksheet. Use five dated paper receipts and a printout of a made-up aggregate report. Show the cutoff, mark which receipts the total includes and prove the reported count by hand."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Recovery briefing. Use the NIST CSF recovery outcomes to create a memo with a verification owner, an open gap and separate decisions about data state and service availability. Have a reader find each item in under one minute."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "Information Security Analysts",
+        "badge": "Security analyst",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Event chronology. Use the NIST CSF Detect outcomes and a set of six mock observations. Pin each event to a source identifier and label one clock discrepancy openly."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Incident criteria brief. Use CSF adverse event analysis standards. Compare two paper events against a supplied decision criterion and give one missing fact for each, with a distinct line for an approval record."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Scope memo. Read the incident analysis and reporting categories in CSF. Produce a two-paragraph summary of verified facts and evidence still needed. Ask a reader to locate the support for every factual sentence."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Case handoff card. Use the CSF categories for governance and response. Make a one-page role handoff that names the decision owner, evidence reviewer and case recorder, then score how consistently three reviewers can follow it."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Decide what to practice and what to ask",
+    "summary": "Pick skills you want to practice and working conditions you need to verify. Consider each separately before you narrow the shortlist.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "s0",
+        "label": "Trace a billing cutoff",
+        "summary": "Practice explaining which receipts are included in a report using a cutoff and a sample reconciliation.",
+        "interviewQuestions": [
+          "Who verifies billing totals and report freshness after the database team sees a successful job?"
+        ]
+      },
+      {
+        "id": "s1",
+        "label": "Write an evidence timeline",
+        "summary": "Practice carrying an unresolved event through a handoff with separate observations, supplied policy terms and unknowns.",
+        "interviewQuestions": [
+          "Who can declare an incident when a case chronology shows an unexplained interval?"
+        ]
+      },
+      {
+        "id": "s2",
+        "label": "Explain an escalation criterion",
+        "summary": "Read a defined criterion and show which evidence would satisfy each part. Identify the designated decision owner.",
+        "interviewQuestions": [
+          "What artifact from this assignment can a new hire produce under supervision?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "c0",
+        "label": "Billing deadlines",
+        "summary": "Check when month-end report work overlaps maintenance and whether the service owner can accept work outside business hours.",
+        "interviewQuestions": [
+          "Who owns the next handoff if the issue arrives at shift change?"
+        ]
+      },
+      {
+        "id": "c1",
+        "label": "Queue handoffs",
+        "summary": "Ask who carries an unresolved event across a night or weekend and how priority is re-evaluated.",
+        "interviewQuestions": [
+          "Who decides which team acts when the evidence is disputed?"
+        ]
+      },
+      {
+        "id": "c2",
+        "label": "Work mix",
+        "summary": "Check the time allocation between recurring reports, case analysis and risk reviews. Job title alone provides little detail.",
+        "interviewQuestions": [
+          "Which parts of this work continue at the same pace after the next project closes?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who verifies billing totals and report freshness after the database team sees a successful job?",
+      "Who can declare an incident when a case chronology shows an unexplained interval?"
+    ],
+    "crossTrackNote": "Bring a skill example and one work condition you need to verify to the interview. A person can enjoy the evidence work and prefer an employer with a different schedule or review process.",
+    "offlinePrintHint": "Print or copy the case, your evidence notes and the interview questions you want to carry into a hiring conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read a billing report and event slip",
+    "summary": "Choose one track for five minutes. Read this paper evidence and write a short decision note. The public NIST example supplies categories for comparing event evidence with a declared criterion, while the paper brief supplies the local thresholds and people.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public material: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "NIST CSF 2.0 core",
+        "href": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+        "note": "Appendix A, printed pp. 21–22. Read Adverse Event Analysis and Incident Analysis for the distinction between event evidence and an incident decision."
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "taskA": {
+      "title": "Write a report freshness note",
+      "instruction": "Name S7, compute the freshness age and the overage, and give the service decision boundary and recorder. Include what the event slip leaves unresolved."
+    },
+    "taskB": {
+      "title": "Write a case recommendation",
+      "instruction": "Name A2 and E3, measure how far the event is outside the approved window, and propose a classification with the approver and recorder. Include the separate report freshness finding."
+    },
+    "rubricTitle": "Check four items per track",
+    "rubricPassRule": "Choose one track. Pass both shared checks and the two checks on your selected track.",
+    "rubricItems": [
+      "Common: Calculate data age at the report cutoff and classify the state of the export completion evidence.",
+      "Common: Compute how many minutes the attempt falls after the approved window without treating it as a completed export.",
+      "Track A: Identify S7, the age excess, and the missing report-total check.",
+      "Track A: Name Mar as decision owner and Kay as recorder for the report status.",
+      "Track B: Cite A2 and E3 and keep the incident criterion unconfirmed because completion is unknown.",
+      "Track B: Identify Sol as decision owner and Val as recorder for the case status."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "At 19:00 the captured 18:44 data was 16 minutes old, four minutes beyond signed service brief S7. The report appears in the register. The totals need separate verification. I would have service owner Mar decide the report status and authorized reporting lead Kay record it. The single 18:57 attempt is seven minutes after the approved window, and completion is unverified. The service note carries those observations with no event classification.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The observed 18:57 attempt is seven minutes after approval A2 closes. E3 requires that an export completed outside that window. Completion is unknown, so I would recommend that duty incident lead Sol keep incident status unconfirmed and have coordinator Val record the decision. The report source was 16 minutes old at 19:00. That is a distinct freshness observation to hand to billing. Neither the timestamp nor the report establishes that an export completed.",
+    "factSummary": "At 19:00 local time a billing report is due. Signed service brief S7 allows source freshness up to 12 minutes old at 19:00. The captured data state is 18:44. The report entry is present and its displayed totals are unverified.\n\nSigned event approval A2 covers one export by the billing service account from 18:30 through 18:50. The event slip shows one attempt by that account at 18:57. Completion is unknown. Local criterion E3 requires a completed export outside the approved window before incident declaration. Service owner Mar approves report status and reporting lead Kay records it. Duty incident lead Sol authorizes case status and coordinator Val records it."
+  },
+  "faqs": [
+    {
+      "id": "q1",
+      "question": "How should I compare maintenance and incident coverage compensation?",
+      "answer": "Start with base pay, paid shifts, standby and actual call-out terms. Check whether the next grade covers reviewing service evidence or writing an evidence-linked incident recommendation. To spot a job that ends at queue acknowledgement, ask for a redacted report or case that a new employee would take through review. Compare two same-city, same-level offers on the same annual schedule and show guaranteed cash separately from night premiums, bonus and benefit contributions."
+    },
+    {
+      "id": "q2",
+      "question": "Which parts of either job support promotion?",
+      "answer": "A database job can distinguish the employee who observes a report from one responsible for the evidence behind service acceptance. Security teams can distinguish queue processing from a case assessment that links each claim to a source and explains why a criterion is or is not met. Ask whether the job levels recognize those differences and who reviews them. A job title does not establish a next pay band."
+    },
+    {
+      "id": "q3",
+      "question": "Will a monitoring queue teach skills I can use elsewhere?",
+      "answer": "It can if you can follow a case or report to its source and write the exception someone else will act on. If the work ends at acknowledgement, find out whether staff rotate through reconciliation, case writing or quality review. One example of supervising a repeated handoff can be more useful for career growth than a promise of advanced work sometime after hiring."
+    },
+    {
+      "id": "q4",
+      "question": "How do I price two offers for the same metro area?",
+      "answer": "Bring both roles to the same annual paid hours and calendar. Add separately documented overnight premiums and employer retirement contributions. Compare the weight of an uncapped incident rota, predictable scheduled turns and different limits on remote work. If one offer includes a conditional bonus, keep a guaranteed cash case as well as a case in which you earn it."
+    },
+    {
+      "id": "q5",
+      "question": "Is an export after normal business hours automatically a security incident?",
+      "answer": "Use the organization’s declared criteria and the specific approval period. The NIST Cybersecurity Framework makes those criteria central to classification. A timestamp can justify follow-up without settling who authorized the event, what the evidence covers or whether a policy exception exists. A service restoration never resolves those questions by itself."
+    },
+    {
+      "id": "q6",
+      "question": "How do database and security copilots fit into 2026 work?",
+      "answer": "GitHub Copilot in SQL Server Management Studio can help answer database questions. Microsoft also documents Security Copilot incident summaries in Defender for provisioned customers. A DBA checks the report cutoff and the actual source observations before using a drafted explanation. An analyst traces the proposed chronology to case evidence and presents uncertain items to the designated incident lead for a status decision."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation-and-wages",
+      "title": "Occupations and May 2025 employee wage tables",
+      "links": [
+        {
+          "label": "O*NET: Database Administrators",
+          "href": "https://www.onetonline.org/link/summary/15-1242.00",
+          "note": "Summary, reported titles, tasks, tools and Job Zone for 15-1242.00."
+        },
+        {
+          "label": "United States wage table: Database Administrators",
+          "href": "https://www.onetonline.org/link/localwages/15-1242.00",
+          "note": "May 2025 BLS OEWS annual USD, the detailed Database Administrators row. See the United States row."
+        },
+        {
+          "label": "California wage table: Database Administrators",
+          "href": "https://www.onetonline.org/link/localwages/15-1242.00?st=CA",
+          "note": "May 2025 BLS OEWS annual USD, the detailed Database Administrators row. See the California row."
+        },
+        {
+          "label": "New York wage table: Database Administrators",
+          "href": "https://www.onetonline.org/link/localwages/15-1242.00?st=NY",
+          "note": "May 2025 BLS OEWS annual USD, the detailed Database Administrators row. See the New York row."
+        },
+        {
+          "label": "O*NET: Information Security Analysts",
+          "href": "https://www.onetonline.org/link/summary/15-1212.00",
+          "note": "Summary, reported titles, tasks, tools and Job Zone for 15-1212.00."
+        },
+        {
+          "label": "United States wage table: Information Security Analysts",
+          "href": "https://www.onetonline.org/link/localwages/15-1212.00",
+          "note": "May 2025 BLS OEWS annual USD, the detailed Information Security Analysts row. See the United States row."
+        },
+        {
+          "label": "California wage table: Information Security Analysts",
+          "href": "https://www.onetonline.org/link/localwages/15-1212.00?st=CA",
+          "note": "May 2025 BLS OEWS annual USD, the detailed Information Security Analysts row. See the California row."
+        },
+        {
+          "label": "New York wage table: Information Security Analysts",
+          "href": "https://www.onetonline.org/link/localwages/15-1212.00?st=NY",
+          "note": "May 2025 BLS OEWS annual USD, the detailed Information Security Analysts row. See the New York row."
+        },
+        {
+          "label": "BLS May 2025 OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4",
+          "note": "Page 4, wage definition, straight-time gross pay, coverage and exclusions."
+        },
+        {
+          "label": "BLS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Wage percentile interpretation. A percentile is a point in a wage distribution."
+        }
+      ]
+    },
+    {
+      "id": "work-and-evidence",
+      "title": "Work settings, standards and tool documentation",
+      "links": [
+        {
+          "label": "NIST SP 800-34 Rev. 1: Contingency Planning Guide",
+          "href": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf#page=31",
+          "note": "§3.2.1, printed p. 17, compares RTO and RPO. Federal guidance, with exercise targets supplied separately."
+        },
+        {
+          "label": "NIST CSF 2.0 core",
+          "href": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+          "note": "February 2024, Appendix A, printed pp. 16–23. Governance, safeguards, adverse event analysis and recovery outcomes. Organizational assignments still govern."
+        },
+        {
+          "label": "New York State Civil Service database series",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=0815420F",
+          "note": "Database specialist grade 23 and grade 25. See Classification Criteria and Illustrative Activities and Tasks."
+        },
+        {
+          "label": "California public IT security duty statement",
+          "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=24568375&name=DSCURRENT-PROPOSED24-280-009.010ITSI1402-063.064.pdf#page=2",
+          "note": "Page 2, Information Technology Specialist I supporting security office work. Assignment example only."
+        },
+        {
+          "label": "BLS handbook: Database Administrators and Architects",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/database-administrators.htm",
+          "note": "Combined handbook profile, preparation and work environment. Wage data on this comparison use the separate DBA row."
+        },
+        {
+          "label": "BLS handbook: Information Security Analysts",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm",
+          "note": "Work environment and how to enter the occupation."
+        },
+        {
+          "label": "Microsoft Learn: Security Copilot incident summaries",
+          "href": "https://learn.microsoft.com/en-us/microsoft-365/security/defender/security-copilot-m365d-incident-summary?view=o365-worldwide",
+          "note": "Defender portal incident summaries with provisioned access. Review the summary against the incident evidence."
+        },
+        {
+          "label": "Microsoft Learn: GitHub Copilot in SSMS",
+          "href": "https://learn.microsoft.com/en-us/ssms/copilot/copilot-in-ssms-scenarios",
+          "note": "Scenarios overview. The feature answers database questions and supports review of output."
+        },
+        {
+          "label": "Microsoft 2026 SSMS release notes",
+          "href": "https://learn.microsoft.com/sql/ssms/release-notes-ssms",
+          "note": "2026 version entries document Copilot in SSMS. Feature notes do not establish workplace results."
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "Education and credential authorities",
+      "links": [
+        {
+          "label": "Oracle: certification levels and database paths",
+          "href": "https://www.oracle.com/education/certification/",
+          "note": "Oracle vendor-level credential guide. Check the issuer’s current platform and credential scope."
+        },
+        {
+          "label": "ISC2: Certified in Cybersecurity",
+          "href": "https://www.isc2.org/insights/2022/09/entry-level-cc-versus-security-plus",
+          "note": "Issuer’s comparison explains entry-level CC and no experience requirement."
+        },
+        {
+          "label": "ISC2: CISSP experience requirements",
+          "href": "https://www.isc2.org/certifications/cissp/cissp-experience-requirements",
+          "note": "Certification experience profile and credit rules."
+        },
+        {
+          "label": "Federal Student Aid: 2026–27 Handbook on comparing costs",
+          "href": "https://fsapartners.ed.gov/knowledge-center/fsa-handbook/2026-2027/vol2/ch6-consumer-information-and-school-reporting",
+          "note": "Consumer information and financial aid offers. Net costs and loan terms are separate inputs."
+        },
+        {
+          "label": "U.S. DOL Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/",
+          "note": "Paid employment model. Availability and entry terms vary by actual employer and program."
+        }
+      ]
+    }
+  ]
+}

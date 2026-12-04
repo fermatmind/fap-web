@@ -1,0 +1,561 @@
+{
+  "hero": {
+    "directAnswer": "A field delivery of 16 boxes includes two with unexpected material codes just before an afternoon handoff. The roustabout records what arrived, while the petroleum engineer ties the mismatch to the approved work order and sends a disposition question to the approver. Choose engineering if you want to compare technical requirements with field evidence. Choose roustabout work if you want to carry out assigned field tasks and keep the crew's record tied to what is physically present. Both roles can contribute to the same project. Their next steps depend on the record and who can authorize a change.",
+    "roleA": {
+      "badgeTitle": "Petroleum Engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Petroleum Engineer, Production Engineer",
+      "keywords": "Technical review, work orders, field evidence"
+    },
+    "roleB": {
+      "badgeTitle": "Roustabout",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Oilfield Roustabout, Field Crew Member",
+      "keywords": "Staging records, manifests, crew handoffs"
+    },
+    "interviewBoundaryTitle": "Ask what you would own on a disrupted day",
+    "interviewBoundaryQuestions": [
+      "What kind of change would I investigate and who is responsible for its final disposition?",
+      "What would I handle directly, what would I record and who receives crew exceptions?"
+    ],
+    "riasecBoundaryNote": "A Holland pattern describes interests. The posting and workplace determine qualifications, training and authority."
+  },
+  "topology": {
+    "title": "Follow an exception from receiving to review",
+    "summary": "The delivered count and the approved scope meet at one document. Two people have to resolve different parts of the record before it can be treated as complete.",
+    "ariaLabel": "Oilfield material exception roles",
+    "leftZoneTitle": "Engineering review",
+    "leftSteps": [
+      {
+        "title": "Find the governing record",
+        "detail": "Read the current work order and approved revision. Note the defined material code and the approval register used by the project."
+      },
+      {
+        "title": "Check against the receipt",
+        "detail": "Distinguish what the manifest expected from what the crew reports actually arrived. Leave equivalence open when a code differs."
+      },
+      {
+        "title": "Write a disposition request",
+        "detail": "Explain which lines are clear and which require further review. Name the designated project approver and keep the receipt record intact."
+      }
+    ],
+    "centerZoneTitle": "Materials handoff",
+    "upperBridge": {
+      "title": "Engineering document",
+      "line1": "Approved scope, exception and review question",
+      "line2": "Designated engineering approver"
+    },
+    "lowerBridge": {
+      "title": "Crew record",
+      "line1": "Counts, package marks and open issue",
+      "line2": "Crew lead and receiving desk"
+    },
+    "rightZoneTitle": "Roustabout handoff",
+    "rightSteps": [
+      {
+        "title": "Tie observations to the order",
+        "detail": "Use the work-order identifier, delivery manifest and receiving log. Record the label and quantity exactly."
+      },
+      {
+        "title": "Mark the discrepancy",
+        "detail": "List matching and unmatched entries separately. If labels are unreadable or documentation is absent, report the uncertain status."
+      },
+      {
+        "title": "Tell the crew lead what changed",
+        "detail": "Submit the recorded exception and confirm the recipient before the cutoff. The crew lead relays affected items to project review."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare what you make and who can use it",
+    "summary": "Field information travels through both roles. Their work differs in the questions they own and the conditions under which they answer them.",
+    "roleAColumn": "Petroleum Engineer",
+    "roleBColumn": "Roustabout",
+    "expandButtonLabel": "Show 3 more rows: Entry evidence, Work setting and Progression",
+    "collapseButtonLabel": "Hide 3 rows",
+    "rows": [
+      {
+        "id": "primary-evidence",
+        "dimension": "Primary evidence",
+        "roleA": "A technical note or project recommendation tied to requirements, cost, schedule or performance. The engineer may review changes and state where approval is required.",
+        "roleB": "A record of the condition, count and location of items or the status of an assigned job. The crew can use it for the next shift or an exception review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "frontline-tools",
+        "dimension": "Frontline tools",
+        "roleA": "Work orders, engineering drawings, approved revisions, production history and spreadsheet or document review tools. Quality of source and version matters when a note affects multiple teams.",
+        "roleB": "Receiving log, marked manifest, crew job sheet and package labels. Formats may be paper, tablets or the employer's app. Physical work and evidence recording can happen in the same shift.",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction-and-cost",
+        "dimension": "Friction and cost",
+        "roleA": "Waiting for reliable field records can halt review. A project can be tied to travel, changing budgets and contractor windows. Expect decisions to be revisited when a new version arrives.",
+        "roleB": "Weather, physical work, long shifts and changing crews can be central. Work may include repetitive movement or travel and waiting. Ask how the employer handles coverage and paid time.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority-over-change",
+        "dimension": "Authority over change",
+        "roleA": "The engineer can prepare a review and may approve only the changes their scope and assignment permit. The responsible company role and applicable public requirements still govern signoff.",
+        "roleB": "The roustabout follows assigned work and reports discrepancies. The crew lead directs the work and escalates exceptions according to the project. A receiving entry does not authorize a substitute.",
+        "defaultVisible": true
+      },
+      {
+        "id": "review-test",
+        "dimension": "Review test",
+        "roleA": "A lead should be able to locate the original requirement, see a confirmed match or conflict, and name what evidence would close the review.",
+        "roleB": "The next person should be able to match the work and receipt records without guessing what a crew member saw or what remained unresolved.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry-evidence",
+        "dimension": "Entry evidence",
+        "roleA": "A bachelor's degree in engineering is the typical starting route according to BLS. Check specific discipline, internship and technical responsibilities. Later practice responsibilities depend on the job.",
+        "roleB": "BLS describes on-the-job training for oil and gas workers. Ask about the employer's training, how supervised assignments are recorded and what is needed for the actual location.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-setting",
+        "dimension": "Work setting",
+        "roleA": "An engineer may work from an office, visit job sites or spend sustained periods overseeing a project, depending on role and employer.",
+        "roleB": "Field work is often central. Transportation arrangements, time away, travel and changes in location can matter as much as nominal shift length.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Progression",
+        "roleA": "Build the ability to explain a technical recommendation and supervise a review. Ask who gives responsibility for decisions involving cost, scope or documentation.",
+        "roleB": "Build dependable work records, task experience and crew coordination. Ask which assignments help a new hire move toward a more skilled field position or crew leadership.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A matching quantity hides a mismatch in the manifest",
+    "summary": "The receiving sheet shows a line total equal to the order. A second code appears on two labels and the project team needs a written disposition before its handoff.",
+    "triggerLabel": "Change report: ",
+    "triggerBody": "The crew reports matched and unmatched counts. The engineer checks those counts against the approved revision and whether a change has already been authorized.",
+    "triggerCaveat": "Total cartons and cartons that match the approved line answer different questions. The synthetic case ends with a document decision.",
+    "rows": [
+      {
+        "stage": "Review the approved scope",
+        "roleLabel": "Petroleum Engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The work order specifies one code. The delivery combines the scheduled code and a different one, without an approved revision.",
+        "openGaps": "The different code has no documented equivalence and no current approval. The expected count is not evidence that all entries are usable.",
+        "actionAndApproval": "Send the signed revision and exception count to the engineering approver before the cutoff. Preserve the unresolved condition pending the recorded decision."
+      },
+      {
+        "stage": "Record what the crew sees",
+        "roleLabel": "Roustabout",
+        "tone": "roleB",
+        "verifiedFacts": "The manifest and labels identify two distinct groups. The receiving record can show how each group compares with its planned line.",
+        "openGaps": "The label difference does not say whether a supplier sent the wrong record or a different item. The supervisor needs to follow up.",
+        "actionAndApproval": "Send the receiving discrepancy to the crew lead. Keep questioned entries visible as held and retain the original manifest reference."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A reviewer can reconcile the two counts",
+    "recoveryAcceptanceCriteria": "The updated handoff identifies the order, confirmed count, exception count, open evidence and the person assigned to each next step. No one needs the physical job to change for the records to agree.",
+    "defenseLayerNote": "Document review, crew assignments and whatever happens later in the field have distinct owners."
+  },
+  "payAndCerts": {
+    "title": "Compare annual employee wages and what the roster pays",
+    "summary": "The two occupations have separate national wage rows. Personal earnings depend on schedule, classification, project terms and the experience you can demonstrate.",
+    "salaryHeading": "May 2025 annual wage distributions",
+    "salaryBody": "In the May 2025 national figures, the petroleum engineer 10th percentile of $81,440 exceeded the roustabout 90th percentile of $64,530 by $16,910. That is a comparison of two employee wage distributions. BLS OEWS national annual P10, P25, P50, P75 and P90 for Petroleum Engineers (17-2171) were $81,440, $106,270, $144,910, $197,920 and $253,200. Roustabouts, Oil and Gas (47-5071) were $36,420, $38,850, $46,960, $58,120 and $64,530. The measured median gap was $97,950. The categories share release date, geography and annual units. The schedules, levels and locations of individual workers are different. The employee counts do not establish the pay of a specific field project. OEWS measures straight-time gross employee wages and excludes employer benefits, overtime premiums and shift differentials.\n\nAn engineering offer can state salary and a target bonus. A field offer may specify an hourly base, minimum hours, travel terms or paid callouts. Identify which shifts are actually paid and what overtime rules apply to the job. Separate a per diem that covers a cost from income you can keep. If an offer mentions a rotation, list on-duty, travel and off-duty days before estimating take-home pay. Check what stays guaranteed if a contractor's assignment ends early.\n\nFor each of five years, enter out-of-pocket tuition after aid and borrowing, loan payments due that year, housing and commute costs. Keep unpaid months visible so foregone wages can be considered separately. Mark when paid crew training begins and which months the engineering route leaves without earnings. Compare cumulative guaranteed cash after those costs. Match location, experience and employer type rather than comparing a field start against a senior technical position. Ask which credentials or assignments can take you to the next rate. If a role offers little chance to work on the evidence or tasks that count toward the next job, price the extra time you may need. Include benefits, promised hours and travel reimbursement in the offer comparison.",
+    "certs": [
+      {
+        "name": "State professional engineering authority",
+        "officialScope": "BLS describes entry petroleum engineering jobs as generally open without a PE. The usual licensure route combines education, exams and experience accepted by the state. Texas § 1001.057 covers specified private-business activities, including its own oil-and-gas provision. Oklahoma § 475.21 requires a certificate of authority and licensed responsible charge for covered firm practice.",
+        "workplaceBoundary": "A petroleum engineering title alone cannot tell you whether a particular document or service is covered, exempt or needs a seal. Employer assignment and regulator filing authority are separate.",
+        "verificationTips": "Ask for the specific work product, jurisdiction and person in responsible charge. Verify the applicable law and employer's process before relying on a license path.",
+        "officialLinks": [
+          {
+            "label": "Texas engineering board licensure information",
+            "href": "https://pels.texas.gov/lic.htm"
+          },
+          {
+            "label": "Texas engineering practice acts and rules",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+          },
+          {
+            "label": "Texas Occupations Code § 1001.057, private business activity",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf#page=13"
+          },
+          {
+            "label": "Oklahoma engineering license requirements",
+            "href": "https://oklahoma.gov/pes/license-requirements/engineers.html"
+          },
+          {
+            "label": "Oklahoma Title 59 engineering practice statutes",
+            "href": "https://oklahoma.gov/pes/resources/regulatory-documents/statutes.html"
+          },
+          {
+            "label": "NCEES professional engineering licensure pathway",
+            "href": "https://ncees.org/licensure/"
+          },
+          {
+            "label": "Oklahoma Title 59 § 475.21, engineering firm authorization",
+            "href": "https://oklahoma.gov/pes/resources/regulatory-documents/statutes/section-475-21.html"
+          },
+          {
+            "label": "Oklahoma Title 59 § 475.22, delegated engineering work",
+            "href": "https://www.oklahoma.gov/pes/resources/regulatory-documents/statutes/section-475-22.html"
+          },
+          {
+            "label": "BLS Petroleum Engineers: entry and professional licensure",
+            "href": "https://www.bls.gov/ooh/architecture-and-engineering/petroleum-engineers.htm"
+          }
+        ]
+      },
+      {
+        "name": "Crew training and reporting",
+        "officialScope": "The BLS oil and gas workers profile describes supervised training on the job. Employers and operators set work assignment, training and reporting roles for their sites.",
+        "workplaceBoundary": "Field experience can help a future engineer understand records and constraints. The degree and any legally required qualification still follow the target job's rules.",
+        "verificationTips": "Ask who supervises new crew members, records training and decides when they can take on another assignment.",
+        "officialLinks": [
+          {
+            "label": "O*NET Roustabouts, Oil and Gas",
+            "href": "https://www.onetonline.org/link/summary/47-5071.00"
+          },
+          {
+            "label": "Texas Railroad Commission oil and gas filing checklist",
+            "href": "https://www.rrc.texas.gov/oil-and-gas/oil-and-gas-forms/oil-gas-filing-checklist/"
+          },
+          {
+            "label": "Oklahoma Corporation Commission Form 1002A",
+            "href": "https://oklahoma.gov/content/dam/ok/en/occ/documents/og/ogforms/forms-update-2020/form-1002a.pdf#page=1"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask what the offer and work order provide",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Roster",
+        "question": "Which travel, standby and off-rotation days are paid?"
+      },
+      {
+        "label": "First assignment",
+        "question": "What must be approved before a material discrepancy can be closed?"
+      },
+      {
+        "label": "Development",
+        "question": "Who verifies that time or work counts toward the next responsibility?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Find a useful first assignment",
+    "summary": "Ask for the ordinary shift and the day a source document is missing. Each reveals different pressures.",
+    "skillsHeading": "Work evidence",
+    "skillsOptions": [
+      {
+        "id": "compare-revisions",
+        "track": "roleA",
+        "label": "Compare revisions",
+        "summary": "Make a one-page table that ties each approved line to a dated record and flags pending evidence.",
+        "interviewQuestions": [
+          "Who provides the governing technical requirements on a new assignment?"
+        ]
+      },
+      {
+        "id": "write-a-receiving-exception",
+        "track": "roleB",
+        "label": "Write a receiving exception",
+        "summary": "Record two counts and describe only what the labels establish.",
+        "interviewQuestions": [
+          "Who receives the note before the crew changes its assignment?"
+        ]
+      },
+      {
+        "id": "name-the-approval",
+        "track": "roleA",
+        "label": "Name the approval",
+        "summary": "Identify which reviewer can close a technical question and what they need.",
+        "interviewQuestions": [
+          "Which decisions require a formal review or signature?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions",
+    "conditionsOptions": [
+      {
+        "id": "travel-pattern",
+        "track": "roleA",
+        "label": "Travel pattern",
+        "summary": "Compare office time, visits and periods spent away from home.",
+        "interviewQuestions": [
+          "What did travel actually look like on the last project?"
+        ]
+      },
+      {
+        "id": "crew-roster",
+        "track": "roleB",
+        "label": "Crew roster",
+        "summary": "Ask who covers late work and when waiting or transit appears on pay records.",
+        "interviewQuestions": [
+          "What is the usual change in hours during busy periods?"
+        ]
+      },
+      {
+        "id": "training-access",
+        "track": "roleB",
+        "label": "Training access",
+        "summary": "Ask how supervised duties are introduced and recorded.",
+        "interviewQuestions": [
+          "Who takes a new worker through their first several shifts?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who receives your first completed work sample at this employer?"
+    ],
+    "crossTrackNote": "Use the record task and the job schedule together when narrowing your choices.",
+    "offlinePrintHint": "Bring one evidence question and one pay question."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a work-order discrepancy",
+    "summary": "Pick one track. Read the records for one minute, write for three and check for one. Both references are public filing examples used for documentation, not for field activity.",
+    "publicLinks": [
+      {
+        "label": "Texas Railroad Commission oil and gas filing checklist",
+        "href": "https://www.rrc.texas.gov/oil-and-gas/oil-and-gas-forms/oil-gas-filing-checklist/"
+      },
+      {
+        "label": "Oklahoma Corporation Commission Form 1002A",
+        "href": "https://oklahoma.gov/content/dam/ok/en/occ/documents/og/ogforms/forms-update-2020/form-1002a.pdf#page=1"
+      }
+    ],
+    "factSummary": "Work order F46 revision C requires 16 cartons carrying code M14. Manifest D6 lists 16 cartons on the order. Receiving note R2 records 14 labels M14 and two labels M41. The cartons' actual contents and any approved equivalence are undocumented. The approval register records no substitute authorization. Put all affected entries in the exception report without deciding how the physical work proceeds.\n\nAt 14:50, the desk opens its review. The written handoff must reach its recipient by 15:00. The roustabout writes the count and sends it to the crew lead. The crew lead passes the affected issue to the assigned petroleum engineer. The engineer reviews revision C and sends the unresolved disposition request to the engineering approver. Only that approver can authorize a scope change in this case. No authorization is recorded as of 14:50.",
+    "taskA": {
+      "title": "Write the scope review note",
+      "instruction": "Reconcile the three records, state the matching shortfall and missing evidence, and name the engineering approver and 15:00 handoff requirement."
+    },
+    "taskB": {
+      "title": "Write the receiving exception",
+      "instruction": "Cite the order, manifest and receiving note. Give both observed counts and the shortfall. Name the crew lead as receiver and keep approval with the designated approver."
+    },
+    "rubricTitle": "Check the evidence and the deadline",
+    "rubricPassRule": "Use both Common items and both items for the chosen track.",
+    "rubricItems": [
+      "Common: Give F46, revision C and the 15:00 handoff cutoff.",
+      "Common: Record the unknown contents or equivalence and no current authorization.",
+      "Track A: Cite D6 and R2 and calculate the shortfall.",
+      "Track A: Name the crew lead, engineer and engineering approver in order.",
+      "Track B: Cite D6 and R2 and report both label counts.",
+      "Track B: Send the note to the crew lead and preserve escalation and approval."
+    ],
+    "sampleAnswerA": "F46 revision C requires 16 M14. D6 lists 16 cartons, but R2 shows 14 M14 and two M41. Only 14 match the stated code, so the shortfall is two. Actual contents and equivalence are unverified. No substitution is authorized. The crew lead relays R2 to the petroleum engineer. As reviewer, I send the discrepancy to the named engineering approver by 15:00 for the only authorized scope decision. Keep the original receiving record and the open status.",
+    "sampleAnswerB": "F46 revision C, receiving exception for the crew lead by 15:00. D6 lists 16 cartons. R2 shows 14 M14 and two M41 against 16 required M14, leaving two unmatched. Contents and equivalence are both unknown and no substitute approval exists. Keep the two entries pending in the record. The crew lead sends the issue to the petroleum engineer for review. Only the designated engineering approver can authorize the project scope change.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "pairId": "petroleum-engineers-vs-roustabouts-oil-and-gas",
+  "locale": "en",
+  "title": "Petroleum Engineer vs. Roustabout: Who Clears a Work-Order Mismatch?",
+  "description": "Compare engineering review and oilfield crew work, with U.S. pay, state examples and a five-minute records exercise.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "tools": {
+    "title": "Choose the tool for your next decision",
+    "summary": "Pick the action that fits where you are in the search.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore interests in technical review and hands-on work.",
+        "purposeHint": "Use before narrowing roles."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Compare field schedules and supervision.",
+        "purposeHint": "Use while evaluating employers."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Read another oilfield career pairing.",
+        "purposeHint": "Use to clarify adjacent duties."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Save pay, review and training questions.",
+        "purposeHint": "Use before asking about the first shift."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Petroleum Engineer",
+        "href": "/en/career/jobs/petroleum-engineers"
+      },
+      {
+        "label": "Roustabout",
+        "href": "/en/career/jobs/roustabouts-oil-and-gas"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "what-does-a-roustabout-tell-an-engineer-about-a-delivery",
+      "question": "What does a roustabout tell an engineer about a delivery?",
+      "answer": "The crew can supply a dated and itemized field observation with quantities and a source record. The engineering team uses it to determine what question the approved work order leaves unresolved. Ask which role owns the current document and who closes the issue before assuming the same person does both."
+    },
+    {
+      "id": "how-should-i-compare-pay-when-the-field-job-quotes-an-hourly-rate",
+      "question": "How should I compare pay when the field job quotes an hourly rate?",
+      "answer": "Separate the field hourly guarantee from written overtime rules, shift premium, bonuses and reimbursements. Ask which records or crew assignments raise the rate and who signs that step. To screen out a job that only moves stock, ask to see an example of a receiving exception a first-year hire can own. For same-market, same-level offers, multiply guaranteed paid hours by the base rate, then subtract uncovered travel before comparing cash and benefits."
+    },
+    {
+      "id": "does-a-new-petroleum-engineer-always-need-a-pe",
+      "question": "Does a new petroleum engineer always need a PE?",
+      "answer": "No. BLS describes entry-level petroleum engineering work without a PE requirement. A PE becomes relevant when work carries authority to offer regulated services to the public or sign work that requires a seal. Check what an internal assignment covers under Texas § 1001.057 or whether Oklahoma firm practice and subordinate rules apply. NCEES explains the usual education, FE and PE exams, and experience components. The state board determines the exact route."
+    },
+    {
+      "id": "does-roustabout-experience-count-toward-an-engineering-role",
+      "question": "Does roustabout experience count toward an engineering role?",
+      "answer": "It can provide firsthand understanding of schedules, equipment records and handoffs. Engineering postings can require a degree and particular design or analytical experience. Ask the employer which formal education and review work qualify. Compare an example field record with a technical memo when preparing to shift roles."
+    },
+    {
+      "id": "what-can-software-or-ai-help-with-in-2026",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A tool can compare version fields and flag unmatched codes for human review. It can draft a discrepancy description from approved inputs. The crew verifies the observed labels and timing. The engineer checks scope and missing evidence. The assigned approver decides what the record can authorize."
+    },
+    {
+      "id": "which-job-puts-me-in-the-field-more-often",
+      "question": "Which job puts me in the field more often?",
+      "answer": "Roustabout work is commonly field based. A petroleum engineering job can range from office analysis to frequent field assignments. Read a real roster and ask about travel, physical demands, supervision and redistribution when a job changes."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-wage-coverage",
+      "title": "Occupations and wage coverage",
+      "links": [
+        {
+          "label": "O*NET Petroleum Engineers",
+          "href": "https://www.onetonline.org/link/summary/17-2171.00"
+        },
+        {
+          "label": "O*NET Roustabouts, Oil and Gas",
+          "href": "https://www.onetonline.org/link/summary/47-5071.00"
+        },
+        {
+          "label": "May 2025 OEWS Petroleum Engineers",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=170000&measure=01&occupation=172171&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Roustabouts, Oil and Gas",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=470000&measure=01&occupation=475071&year=2025"
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        },
+        {
+          "label": "U.S. DOE NETL oil and natural gas workforce hub",
+          "href": "https://www.netl.doe.gov/business/rwfi/oil-gas-wf"
+        }
+      ]
+    },
+    {
+      "id": "official-record-examples",
+      "title": "Official record examples",
+      "links": [
+        {
+          "label": "Texas Railroad Commission oil and gas filing checklist",
+          "href": "https://www.rrc.texas.gov/oil-and-gas/oil-and-gas-forms/oil-gas-filing-checklist/"
+        },
+        {
+          "label": "Oklahoma Corporation Commission Form 1002A",
+          "href": "https://oklahoma.gov/content/dam/ok/en/occ/documents/og/ogforms/forms-update-2020/form-1002a.pdf#page=1"
+        },
+        {
+          "label": "Oklahoma Corporation Commission public oil and gas data",
+          "href": "https://oklahoma.gov/occ/divisions/oil-gas/oil-gas-data.html"
+        },
+        {
+          "label": "Texas Railroad Commission public oil and gas forms",
+          "href": "https://www.rrc.texas.gov/oil-and-gas/oil-and-gas-forms/"
+        }
+      ]
+    },
+    {
+      "id": "texas-and-oklahoma-engineering-practice",
+      "title": "Texas and Oklahoma engineering practice",
+      "links": [
+        {
+          "label": "Texas engineering board licensure information",
+          "href": "https://pels.texas.gov/lic.htm"
+        },
+        {
+          "label": "Texas engineering practice acts and rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+        },
+        {
+          "label": "Texas Occupations Code § 1001.057, private business activity",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf#page=13"
+        },
+        {
+          "label": "Oklahoma engineering license requirements",
+          "href": "https://oklahoma.gov/pes/license-requirements/engineers.html"
+        },
+        {
+          "label": "Oklahoma Title 59 engineering practice statutes",
+          "href": "https://oklahoma.gov/pes/resources/regulatory-documents/statutes.html"
+        },
+        {
+          "label": "NCEES professional engineering licensure pathway",
+          "href": "https://ncees.org/licensure/"
+        },
+        {
+          "label": "Oklahoma Title 59 § 475.21, engineering firm authorization",
+          "href": "https://oklahoma.gov/pes/resources/regulatory-documents/statutes/section-475-21.html"
+        },
+        {
+          "label": "Oklahoma Title 59 § 475.22, delegated engineering work",
+          "href": "https://www.oklahoma.gov/pes/resources/regulatory-documents/statutes/section-475-22.html"
+        },
+        {
+          "label": "BLS Petroleum Engineers: entry and professional licensure",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/petroleum-engineers.htm"
+        }
+      ]
+    }
+  ]
+}

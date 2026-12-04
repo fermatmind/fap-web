@@ -1,0 +1,546 @@
+{
+  "pairId": "recycling-coordinators-vs-transportation-storage-and-distribution-managers",
+  "locale": "zh-CN",
+  "title": "回收协调员 vs 运输、仓储与配送经理：一批回收纸箱进站，谁决定往哪走？",
+  "description": "用一批普通回收纸箱拆开分类、重量与仓配资源，比较回收协调和运输仓储配送的交付、待遇和权限。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "一车纸箱到了回收点，有人在问混进来的袋子怎么算、哪些纸箱能进批次；另一个人在看还有几个库位、哪一辆车能按预约来。前者先把物料认清，后者把已确认的物料排进仓和车。\n\n回收协调员交来源、分拣及流向台账；运输、仓储与配送经理交预约入场、库位、运单与配送异常跟进。文中以普通纸箱说明两套交付；生产性废旧金属及受特别管制物另依规则，不纳入练习。",
+    "roleA": {
+      "badgeTitle": "回收协调员",
+      "riasecLabel": "霍兰德 ECR",
+      "aliases": "查再生资源回收项目、分拣站点协调",
+      "keywords": "过磅、分拣、流向台账"
+    },
+    "roleB": {
+      "badgeTitle": "运输、仓储与配送经理",
+      "riasecLabel": "霍兰德 ECR",
+      "aliases": "查运输调度、仓配运营或站场管理",
+      "keywords": "库位、运单、预约入场"
+    },
+    "interviewBoundaryTitle": "各问一条实际交接",
+    "interviewBoundaryQuestions": [
+      "过磅重量和混装差异由谁确认，分拣返工或不收时，去向台账填哪一栏？",
+      "预约入场和库位已安排但货未通过接收，谁能改出车计划，运单如何回写？"
+    ],
+    "riasecBoundaryNote": "霍兰德前三维按兴趣向量排序，可用于探索工作活动。胜任、资格和岗位聘用条件要分别核对。"
+  },
+  "topology": {
+    "title": "先认物料，再约资源",
+    "summary": "再生资源台账向上追来源、向下追去向，仓配计划把可接收批次绑定到库位与预约。分拣确认和车辆能不能来是两条证据，应各自报异。",
+    "ariaLabel": "回收协调员和运输、仓储与配送经理的交接",
+    "leftZoneTitle": "回收和分拣",
+    "leftSteps": [
+      {
+        "title": "记录收到的批次",
+        "detail": "确认来源、类别、过磅和批次号，标待问对象。"
+      },
+      {
+        "title": "区分合格和待核",
+        "detail": "混装或缺出处时备注范围，按站点程序交授权确认。"
+      },
+      {
+        "title": "写流向台账",
+        "detail": "串起类别、重量、下一站和接手记录。"
+      }
+    ],
+    "centerZoneTitle": "一笔批次交接",
+    "upperBridge": {
+      "title": "回收侧交条件",
+      "line1": "哪些确认，哪些待核",
+      "line2": "按批次保留物料来源"
+    },
+    "lowerBridge": {
+      "title": "仓配侧回安排",
+      "line1": "库位和预约按实际容量",
+      "line2": "未发运区别已承运"
+    },
+    "rightZoneTitle": "仓运与配送",
+    "rightSteps": [
+      {
+        "title": "先排预约",
+        "detail": "将已有放行对象匹配可用库位与装卸时间。"
+      },
+      {
+        "title": "查看资源冲突",
+        "detail": "核库位、人员、车辆、预约以及交接责任。"
+      },
+      {
+        "title": "按批准更新",
+        "detail": "运单和库位要对应实际动作，未确认资源不排已承诺。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "同一车货，为什么要有两份计划",
+    "summary": "默认四行看交付、工具、权限与成本。回收方向沿物料和去向查，仓配方向沿容量和责任查。不同企业的仓储及承运可能外包，按合同核边界。",
+    "roleAColumn": "回收协调员",
+    "roleBColumn": "运输、仓储与配送经理",
+    "expandButtonLabel": "展开其余3行",
+    "collapseButtonLabel": "收起其余3行",
+    "rows": [
+      {
+        "id": "main",
+        "dimension": "一班交付",
+        "roleA": "将来源、类别、批次、过磅重量、分拣结果和最终去向串起来。对待分类和缺来源的物料留下可交接差异，避免混进已确认台账。",
+        "roleB": "按批次和仓位生成收货、暂存、出车及配送计划。交下一班预约、运单或可核定的运力信息，以及未安排件的责任人和下一次确认时间。",
+        "defaultVisible": true
+      },
+      {
+        "id": "gear",
+        "dimension": "工具与一线材料",
+        "roleA": "过磅单、分类清单、来源/流向台账、接收凭证。含纸箱混装时要能同时标总量和本次确认量，而不是只让表格对平。",
+        "roleB": "库位图、预约表、运单、交接单，可能用WMS或TMS串交付。追溯时以单号、批次、库位和履约条件相互核对。",
+        "defaultVisible": true
+      },
+      {
+        "id": "review",
+        "dimension": "审批和现场权限",
+        "roleA": "回收协调人员报告接收差异，站点负责人按制度确认接受、分流或待核。生产性废旧金属等有具体经营与登记要求，不能把普通回收案流程通用。",
+        "roleB": "经理可在公司授权范围内协调车辆、预约、装卸或库位，受管经营活动回经营主体和承运角色。若改计划，要通知用车、仓与收货方。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "真实环境与劝退代价",
+        "roleA": "称重、分拣与到站沟通可能在仓场进行。混装需要反复确认和记录，灰尘、气味、等待车辆及户外通行都值得事前看。",
+        "roleB": "配送延迟会带来多方同时催问；仓场管理可能要往返库区和办公点。赶点、等车辆、补单和班次变更成本需核工作安排。",
+        "defaultVisible": true
+      },
+      {
+        "id": "jobs",
+        "dimension": "雇主与周期",
+        "roleA": "再生资源企业、回收点、园区回收项目或社区项目可有不同界面。回收周期会受上游供货和下游接收约定影响。",
+        "roleB": "第三方物流、站场、制造企业仓配或自营门店配送，优先核实际权限在运输、仓储或两头。不同公司订单截止与调度时间不一样。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "训练与求职入口",
+        "roleA": "学认识品类、来源、过磅、流向台账及站点程序。需要进入受管的特殊经营活动时再核真实资质与授权，不能按职位名套一种证。",
+        "roleB": "从仓配执行或调度支持到经理，作品要能解释储位、预约、出车、异常与复盘。物流服务师是评价线索，聘用与运营职责由企业落实。",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "换方向的技能缺口",
+        "roleA": "同批次追溯和异常沟通可迁到仓配，但要补库位规划、预约入场和承运交接。表里有重量不保证车或人有空。",
+        "roleB": "调度资源与接收安排可用于回收项目，但需补分类核验和来源质量字段。排好车也不能把待确认物料提前写成已接收。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "纸箱和封袋一起到场，两边先交哪一条",
+    "summary": "模拟普通回收点下午三点收到一批包装物。纸箱成批，另有一件封袋材质未知；这批纸箱里有两托已验，可先等库位安排。",
+    "triggerLabel": "交接异常：",
+    "triggerBody": "纸箱已确认两托，库房只有一个可用库位，接收预约仍待仓配值班主管确认。封袋没有接收结论。",
+    "triggerCaveat": "时间、托盘和责任为桌面设定。真实分类及仓站操作各依单位制度和适用规则。",
+    "rows": [
+      {
+        "stage": "报告物料去向",
+        "tone": "roleA",
+        "roleLabel": "回收协调员",
+        "verifiedFacts": "两托纸箱已过分类，封袋另列未知，等适格岗位复核。",
+        "openGaps": "封袋成分与是否接收无结论。",
+        "actionAndApproval": "回收协调员更新当前台账，交站点负责人确认封袋如何分流，由获授权同事执行。"
+      },
+      {
+        "stage": "排库位和预约",
+        "tone": "roleB",
+        "roleLabel": "运输、仓储与配送经理",
+        "verifiedFacts": "一空库位，纸箱每托占一位，未确认预约。",
+        "openGaps": "另一个库位未落实，车辆也未承诺。",
+        "actionAndApproval": "将一托列拟安排，另一托保留待排，值班主管确认预约后由授权调度发送。"
+      },
+      {
+        "stage": "保留后续状态",
+        "tone": "roleA",
+        "roleLabel": "回收协调员",
+        "verifiedFacts": "两边记录都能回同一批次和材料。",
+        "openGaps": "资料里的拟安排不能替代实际到场或流向。",
+        "actionAndApproval": "回收侧用实际交接补台账，仓配侧按状态维护库位和运单。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "下一个班能知道哪一托在等",
+    "recoveryAcceptanceCriteria": "记录区分两托纸箱、一件未知封袋、空位和预约状态。接收待核与物流待排分别归人；只有相应负责人确认，获授权人员才能按计划办。",
+    "defenseLayerNote": "物料分类确定只能推进仓配评估。接收、出车与发运各留真实证据。"
+  },
+  "payAndCerts": {
+    "title": "按工作账比较总收入",
+    "summary": "从雇主用工、项目周期与分支门类开始。岗位名带经理时仍要看是否真负责运力与储位，或只负责现场一班。",
+    "salaryHeading": "行业口径与同城同级Offer",
+    "salaryBody": "国家统计局2025年城镇单位年平均工资按行业门类列全国代理，表2/5分不同单位性质，单位元每年。回收企业、商贸或货运仓储可能归不同门类；落同一门类时没有两套职业数。同年、同市场、同单位仍不能用这一汇总相减。\n\n回收方向可拆固定工资、站点责任、项目津贴和有约定的绩效；仓配方向可拆底薪、班次或驻场、预算范围和运营质量绩效。安全、团队负担与可承诺量不宜被单个业务数替代，具体固浮比和绩效以书面 Offer 为准。\n\n固定月薪乘有保证的发薪月数，再加能兑现的班次与驻点补贴，绩效按保底和条件分列。同城同级看候车、盘点、项目空档、出差和超时谁负责；社保公积金基数与外勤支出单列。",
+    "certs": [
+      {
+        "name": "再生资源经营与记录职责",
+        "officialScope": "经营活动有法规边界，生产性废旧金属等依适用的合同、登记和经营要求。",
+        "workplaceBoundary": "普通回收协调工作中的接收、记录及异常分流按单位分工。东莞样本的台账字段仅在地方适用。",
+        "verificationTips": "查主管部门现行规则、企业经营范围、岗位及站点负责人。",
+        "officialLinks": [
+          {
+            "label": "再生资源回收管理办法",
+            "href": "https://www.mofcom.gov.cn/zfxxgk/zc/gz/art/2021/art_d4c433207df542a1974513e09f9f431a.html",
+            "note": "2019年修订，第8–12条生产性废旧金属与登记、污染防治、经营边界；法定特定义务不移植到一般纸箱。"
+          },
+          {
+            "label": "东莞市再生资源回收管理办法（2026年修订）",
+            "href": "https://dgboc.dg.gov.cn/zwgk/zfxxgkml/zcwj/gfxwj/content/post_4609548.html",
+            "note": "第16条规定培训和交易台账记录的种类、数量、来源及去向；第29条自2026-12-01施行。仅适用东莞。"
+          }
+        ]
+      },
+      {
+        "name": "物流服务师技能评价",
+        "officialScope": "国家职业标准目录列物流服务师及对应代码，提供技能培养和等级评价途径。",
+        "workplaceBoundary": "实际经理任职、审批和车队管理权限仍回雇主。培训与经营许可以及驾驶员资格分开。",
+        "verificationTips": "按人社及评价机构核用证，再看招聘的物流经历、预算责任和实际分工。",
+        "officialLinks": [
+          {
+            "label": "江苏人社发布的国家职业标准目录",
+            "href": "https://jshrss.jiangsu.gov.cn/art/2022/5/19/art_85534_10454317.html",
+            "note": "第60项物流服务师4-02-06-03，列2020版；职业技能评价线索。"
+          }
+        ]
+      },
+      {
+        "name": "道路货运与站场经营",
+        "officialScope": "道路货运或货站经营依交通运输部规则以及地方实施。",
+        "workplaceBoundary": "经营主体、车辆及从业者可能有不同责任，实际运输项目核各角色。",
+        "verificationTips": "要接特殊货物或另做驾驶等任务，核适用条款而非通用职位名称。",
+        "officialLinks": [
+          {
+            "label": "道路货物运输及站场管理规定",
+            "href": "https://xxgk.mot.gov.cn/gz/202602/t20260213_4200294.html",
+            "note": "2026年2月第八次修正，适用经营和站场责任，普通货运与特殊货物区分。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面试核对的三件事",
+    "interviewChecklistQuestions": [
+      {
+        "label": "库位和人",
+        "question": "职位负责几个真实出入库接口与承运方；哪些职责在夜间还要接？"
+      },
+      {
+        "label": "报酬与项目",
+        "question": "绩效按接收、完成交付还是回报复核，有哪些发放条件？"
+      },
+      {
+        "label": "边界",
+        "question": "发现混装或超出仓位时，谁决定接收、延后和费用？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "体验怎么交一批材料",
+    "summary": "先练能否把来源、容量和负责人写明，再按工作条件选方向。",
+    "skillsHeading": "技能证据",
+    "skillsOptions": [
+      {
+        "id": "skill1",
+        "track": "roleA",
+        "label": "可回查流向台账",
+        "summary": "对合成批次写明发出方、分类和后续去向，待核数同已入账分列。",
+        "interviewQuestions": [
+          "去向更新时，原记录和责任人如何留痕？"
+        ]
+      },
+      {
+        "id": "skill2",
+        "track": "roleB",
+        "label": "从空位倒推预约",
+        "summary": "画一张有占用和空位的库位卡，列真实容量和拟预约，保留顺序。",
+        "interviewQuestions": [
+          "谁确认车辆、仓位和预约更改，异常如何转下一班？"
+        ]
+      },
+      {
+        "id": "skill3",
+        "label": "用同一号联结两套单",
+        "summary": "把过磅单与运单配对，逐项找孤立记录和漏填日期。",
+        "interviewQuestions": [
+          "有没有一张脱敏材料说明跨岗位怎么认同一货批？"
+        ]
+      }
+    ],
+    "conditionsHeading": "能接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "condition1",
+        "track": "roleA",
+        "label": "能接受分拣点环境",
+        "summary": "站点的气味、灰尘和班车路线可能直接决定去留，先挑一个样点见习核。",
+        "interviewQuestions": [
+          "哪些班次在露天、有何防护及休息？"
+        ]
+      },
+      {
+        "id": "condition2",
+        "track": "roleB",
+        "label": "能接受延误协调",
+        "summary": "计划可能在等待、资源不足和交接中变动，核未回时由谁兜底。",
+        "interviewQuestions": [
+          "改预约晚于下班如何交接，是否计值班？"
+        ]
+      },
+      {
+        "id": "condition3",
+        "label": "出行和工时可接受",
+        "summary": "区别驻场、固定地点、跨站点和夜间支持，算真实通勤和候场。",
+        "interviewQuestions": [
+          "作业改变地点前会提前多少时间告知？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "能否看一个无真实地址的运单或回收流向模板？"
+    ],
+    "crossTrackNote": "同样喜欢协调的人，可分别观察自己更愿意追物料分类，还是追承运计划。",
+    "offlinePrintHint": "写下一个库位问题、一条来源问题和预计安排复核的日期。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟试做：两托纸箱，一个库位",
+    "summary": "任选一轨。用纸笔核记录、算库位、写两句交接。纸箱、托盘和时刻均为模拟，封袋只作为待核字段，不猜成分、不接触实物。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "东莞市再生资源回收管理办法（2026年修订）",
+        "href": "https://dgboc.dg.gov.cn/zwgk/zfxxgkml/zcwj/gfxwj/content/post_4609548.html",
+        "note": "第16条规定培训和交易台账记录的种类、数量、来源及去向；第29条自2026-12-01施行。仅适用东莞。"
+      },
+      {
+        "label": "道路货物运输及站场管理规定",
+        "href": "https://xxgk.mot.gov.cn/gz/202602/t20260213_4200294.html",
+        "note": "了解运输与站场的责任范围，题面另设岗位。"
+      }
+    ],
+    "factSummaryHeading": "题面：",
+    "factSummary": "下午三点，批次纸甲两托普通纸箱已核分类，另有一件封袋，成分和是否接收未知。两托各占一库位，现空一位；当日预约尚未确认，没有车辆承诺，尚未发运。\n\n回收侧将封袋交站点负责人确认分流，获授权同事执行；仓配侧向值班主管报一托拟占现有空位，另一托待排，获授权调度在主管确认预约后才发送。已核类别、拟入库和已发运是三个独立字段。",
+    "taskA": {
+      "title": "A轨 · 写分类与流向便签",
+      "instruction": "写已分类、待核和实际未发运，交正确负责人。将库位数量也保留，便于下一站接。"
+    },
+    "taskB": {
+      "title": "B轨 · 写库位和车的交接",
+      "instruction": "按题面计算能拟占几个库位，写另一个待排和预约批准，保留封袋状态。"
+    },
+    "rubricTitle": "交卷自查",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，满足共用两项和本轨两项即通过。",
+    "rubricItems": [
+      "共用：下午三点，纸甲有两托纸箱、空一库位，未发运。",
+      "共用：封袋成分与接收未知；预约未确认，没有车辆承诺。",
+      "A轨：两托已核分类，封袋单列待核。",
+      "A轨：站点负责人确认分流，再由获授权同事执行。",
+      "B轨：一托拟放现有库位，另一托待排。",
+      "B轨：值班主管确认预约后，授权调度才可发送。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "下午三点纸甲两托纸箱已核分类，现空一库位，尚未发运，预约未确认，也没有车辆承诺。封袋的成分和是否可收均未知，另记待核。请站点负责人确认封袋分流去向，获授权同事再执行。流向台账暂只记已核分类与待查状态，实运后才补。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "下午三点纸甲有两托纸箱，现空一库位，尚未发运。封袋成分与是否接收未知。两托每托占一位，一托拟进空位，另一托待排。预约还未确认，车辆没有承诺。把这一版交值班主管确认预约，再由获授权调度发送，接班保留待排数量。"
+  },
+  "tools": {
+    "title": "取你现在要验证的证据",
+    "summary": "从兴趣、环境、继续比较与面试记录中选一个可当场推进的动作。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "兴趣",
+        "meta": "60题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "ctaLabel": "看兴趣",
+        "description": "想先看偏好辨物料还是安排人车。",
+        "purposeHint": "留一条见习时能核的工作活动。"
+      },
+      {
+        "id": "career",
+        "badge": "工作方式",
+        "meta": "94题",
+        "tone": "accent",
+        "title": "职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test",
+        "ctaLabel": "看工作偏好",
+        "description": "想比较站点户外和仓配赶点的条件。",
+        "purposeHint": "选一项真实工作方式。"
+      },
+      {
+        "id": "compare",
+        "badge": "比较",
+        "meta": "双岗对照",
+        "tone": "roleB",
+        "title": "职业对比工具",
+        "href": "/zh/career/compare",
+        "ctaLabel": "比较两岗",
+        "description": "还在回收、仓储、调度间找更合适的另一对。",
+        "purposeHint": "按实际岗位换一次对照。"
+      },
+      {
+        "id": "worksheet",
+        "badge": "行动",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "职业探索工作表",
+        "href": "/zh/career/interest-worksheet",
+        "ctaLabel": "记录下一步",
+        "description": "面试快到了，记一项手上的台账或预约疑问。",
+        "purposeHint": "面试后填接手人和复核日期。"
+      }
+    ],
+    "profileLinksLabel": "继续查看岗位详情",
+    "profileLinks": [
+      {
+        "label": "回收协调员",
+        "href": "/zh/career/jobs/recycling-coordinators"
+      },
+      {
+        "label": "运输、仓储与配送经理",
+        "href": "/zh/career/jobs/transportation-storage-and-distribution-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "kind",
+      "question": "回收协调等同做分拣吗？",
+      "answer": "有的岗位做前线分拣，有的更多维护台账或站点。先看是否要确认分类、追来源和去向，再核身体负担、现场培训和混装升级。"
+    },
+    {
+      "id": "load",
+      "question": "仓配安排好后就算已发运吗？",
+      "answer": "以执行记录为准。空库位和拟预约仅说明计划可能推进；确认承运、实际出库和交付按组织制度留记录。"
+    },
+    {
+      "id": "special",
+      "question": "普通纸箱和生产性废旧金属能用一套表吗？",
+      "answer": "分类、重量、来源与去向可共用概念，生产性废旧金属适用特定规则与记录义务，不能用练习的通用状态代替法定要求。"
+    },
+    {
+      "id": "pay",
+      "question": "站点绩效和仓配绩效怎样比较？",
+      "answer": "回收问底薪、项目或驻点补贴，仓配看固定、真实班次与服务质量绩效，固浮以书面为准。核定级是否看独立处理去向、库位冲突或异常复盘，避开只抄单不接交付的岗位。以同城同级月薪乘保证月数，加可兑现项，再比工时、出行与停工空档。"
+    },
+    {
+      "id": "ai",
+      "question": "2026年系统会自己完成分类与预约吗？",
+      "answer": "仓储和运输工具可辅助匹配既有库位、生成状态表及识别重复。现场类别、接收资格、实际容量、预约变化和对外承诺需岗位负责人按输入与授权核验。"
+    },
+    {
+      "id": "move",
+      "question": "分拣站协调能转仓配管理吗？",
+      "answer": "可以从批次追踪和异常沟通切入，补库位容量、运单、承运资源及出车异常。先拿小批次调度练习说明你怎样兼顾状态和责任。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "reuse",
+      "title": "回收、分拣与流向",
+      "links": [
+        {
+          "label": "再生资源回收管理办法",
+          "href": "https://www.mofcom.gov.cn/zfxxgk/zc/gz/art/2021/art_d4c433207df542a1974513e09f9f431a.html",
+          "note": "2019年修订，第8–12条生产性废旧金属与登记、污染防治、经营边界；法定特定义务不移植到一般纸箱。"
+        },
+        {
+          "label": "东莞市再生资源回收管理办法（2026年修订）",
+          "href": "https://dgboc.dg.gov.cn/zwgk/zfxxgkml/zcwj/gfxwj/content/post_4609548.html",
+          "note": "第16条规定培训和交易台账记录的种类、数量、来源及去向；第29条自2026-12-01施行。仅适用东莞。"
+        }
+      ]
+    },
+    {
+      "id": "logistics",
+      "title": "仓配与工资",
+      "links": [
+        {
+          "label": "道路货物运输及站场管理规定",
+          "href": "https://xxgk.mot.gov.cn/gz/202602/t20260213_4200294.html",
+          "note": "2026年2月第八次修正，适用经营和站场责任，普通货运与特殊货物区分。"
+        },
+        {
+          "label": "江苏人社发布的国家职业标准目录",
+          "href": "https://jshrss.jiangsu.gov.cn/art/2022/5/19/art_85534_10454317.html",
+          "note": "第60项物流服务师4-02-06-03，列2020版；职业技能评价线索。"
+        },
+        {
+          "label": "国家统计局2025年城镇单位工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "2026-05-15，表2/5为分单位性质的行业门类，表7为规上企业五类大岗位。单位元每年，附注1–2为统计口径。"
+        },
+        {
+          "label": "北京市市场监管局公开道路货物运单",
+          "href": "https://scjgj.beijing.gov.cn/bsfw/bmfw/sfwbbm/scjyl/201911/t20191129_722937.html",
+          "note": "2019年公示合同模板的运单部分，纸面提取字段用，不作为现行统一格式或合规要求。"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "纸面作品",
+    "title": "四周准备回收与仓配的纸面作品",
+    "summary": "只用公开规定和自编清单，每周产出一个能由同伴复核的文件。",
+    "tracks": [
+      {
+        "id": "portfolio-0",
+        "title": "回收台账方向",
+        "badge": "分类和去向",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一周",
+            "deliverable": "从东莞现行办法的交易台账条款提取种类、数量、来源和去向，做一张合成台账；另加批次与确认状态以便追溯。"
+          },
+          {
+            "weekLabel": "第二周",
+            "deliverable": "用自编称重单练同类不同批次，标两项无法归类并指出下一个接手人。"
+          },
+          {
+            "weekLabel": "第三周",
+            "deliverable": "把去向台账和交接单匹配，抽查三条记录，能由末端反查来源。"
+          },
+          {
+            "weekLabel": "第四周",
+            "deliverable": "交一份纸面月报，从分类记录数和完成去向数各算一列并解释差额。"
+          }
+        ]
+      },
+      {
+        "id": "portfolio-1",
+        "title": "仓配计划方向",
+        "badge": "库位与预约",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一周",
+            "deliverable": "给虚拟库区画带占用的库位图，检查每笔批次可找到对应位置。"
+          },
+          {
+            "weekLabel": "第二周",
+            "deliverable": "做预约列表，拿两个冲突时段重排，交另一个人核时间和车辆状态。"
+          },
+          {
+            "weekLabel": "第三周",
+            "deliverable": "读北京市市场监管局公开道路货物运单，取货物、件数、重量和装卸栏做一张模拟复核卡；分拟载、接收与实际发运并标责任人。"
+          },
+          {
+            "weekLabel": "第四周",
+            "deliverable": "交容量、预约和未完成复盘，说明一单晚到时影响哪个班组。"
+          }
+        ]
+      }
+    ]
+  }
+}

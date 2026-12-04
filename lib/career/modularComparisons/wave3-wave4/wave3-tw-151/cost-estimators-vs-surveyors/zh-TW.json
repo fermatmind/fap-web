@@ -1,0 +1,566 @@
+{
+  "pairId": "cost-estimators-vs-surveyors",
+  "locale": "zh-TW",
+  "title": "工程成本估算人員 vs 測量專業人員：變更要先算差額，還是先確定高程基準",
+  "shortTitle": "工程成本估算人員 vs 測量專業人員",
+  "description": "比較臺灣工程估算與測量工作。用一張變更審閱單分清預算差額、高程基準、簽證責任和工程薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "第八版變更審閱單的紙面差額是 7,200 元，運送未含；同張單上的 M1 有 0.20 公尺高程差，M2 卻缺基準。工程成本估算人員交數量、單價與排除項供重算。測量專業人員交測繪紀錄、基準與成果，註明哪些數字能引用。",
+    "roleA": {
+      "badgeTitle": "工程成本估算人員",
+      "riasecLabel": "何倫 CEI",
+      "aliases": "造價估算、工程估價",
+      "keywords": "詳細價目、數量差、單價假設"
+    },
+    "roleB": {
+      "badgeTitle": "測量專業人員",
+      "riasecLabel": "何倫 CRI",
+      "aliases": "工程測量、測繪人員",
+      "keywords": "高程基準、成果、引用資料"
+    },
+    "interviewBoundaryTitle": "先問成品拿去做什麼",
+    "interviewBoundaryQuestions": [
+      "能否參與數量和單價歧見的覆核？",
+      "成果由誰解讀及簽證，內業與現地又怎麼分？"
+    ],
+    "riasecBoundaryNote": "何倫前三，估算為事務、企業、研究，測量為事務、實作、研究。估算的獨立簡碼為 CE，測量為 CRI。利於找你想做的判斷與協作情境。"
+  },
+  "topology": {
+    "title": "一張工程變更單用來接住兩條原證",
+    "summary": "估算從圖說及列入範圍的數量回推成本；測量先核來源、版本和基準，再確認可比較的成果。兩條資料準備完成，也還要依工程內控或法定簽辦走正式流程。",
+    "ariaLabel": "左為工程估算，右為測繪查核，中間留版本、原件及核定責任。",
+    "leftZoneTitle": "估算留價目來源",
+    "leftSteps": [
+      {
+        "title": "對照圖說及範圍",
+        "detail": "工作量應能回查圖說版本、計量單位、排除內容與發包條件，先標記建模或現場仍未明的部分。"
+      },
+      {
+        "title": "分開數量差和價差",
+        "detail": "依明確的新舊基礎整理差額，單價以日期及範圍限定。單價未證實的調整可以列情境估算，留到覆核。"
+      },
+      {
+        "title": "交主管或委託人選方案",
+        "detail": "成本底稿列變更假設及所有者，誰能批准再依合約與職務。正式報價、估驗及結算各自用適用程序。"
+      }
+    ],
+    "centerZoneTitle": "版次與批准在變更單上各有格",
+    "upperBridge": {
+      "title": "成本假設",
+      "line1": "單價與排除內容",
+      "line2": "逐筆保留對應數量及來源"
+    },
+    "lowerBridge": {
+      "title": "測量限制",
+      "line1": "基準和用途",
+      "line2": "先查能否拿去引用"
+    },
+    "rightZoneTitle": "測量留成果來源",
+    "rightSteps": [
+      {
+        "title": "讀成果資料",
+        "detail": "先查技術紀錄的版次、區域、高程基準、來源與是否覆核，註明哪些已經報告。"
+      },
+      {
+        "title": "界定可拿來直接比較的量",
+        "detail": "同一基準才有可直接解讀的高程差。異版或缺基準則以待查保留，不補成同一來源。"
+      },
+      {
+        "title": "交負責人覆核",
+        "detail": "整理來源與比較結果；測繪業受委託辦理的測繪成果，由測量技師依規定簽證。簽證內容涉及引用的資料及成果。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "工程成本估算與測量的七項差異",
+    "summary": "先看五列的交付、原件、工具、核定及對口。展開 2 列查看入行及工時。",
+    "roleAColumn": "工程成本估算人員",
+    "roleBColumn": "測量專業人員",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合入行與工作代價",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "日常交付物",
+        "roleA": "交詳細價目、數量底稿、假設價格與變更差額。追得到哪筆數量來自哪版圖，現有金額未含哪些費用。",
+        "roleB": "交測繪成果及引用紀錄，能說明精度、基準、用途與成果版本。先把未知寫給使用成果的設計或工程人員。",
+        "defaultVisible": true
+      },
+      {
+        "id": "proof",
+        "dimension": "什麼算有證據",
+        "roleA": "用圖說版本、契約範圍、詢價日期與供應商條件追價。面積和單價可以同時變，需講清變更因子。",
+        "roleB": "用原成果、基準欄、資料日期、版本與設計用途驗收。兩份成果套在同一圖面上也要確認原基準。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "工作工具",
+        "roleA": "試算表或估價系統整理數量、分項價格與假設；電子圖面檢視器標對哪張。看公司是否有已核價格庫。",
+        "roleB": "電腦輔助製圖、地理資訊系統及成果版本庫可以對紀錄欄位與版本；取用案件資料需依權限，現地出勤另算。",
+        "defaultVisible": true
+      },
+      {
+        "id": "limits",
+        "dimension": "誰准用及簽署",
+        "roleA": "一般估算及報價依職務、委託和內控。涉及依法辦理的公共工程技師簽證時，由受委託的相應科別技師就與本科有關、受託完成的工作簽證負責。",
+        "roleB": "測繪業受委託辦理的成果，由測量技師依適用規則簽證；協助測量及整理圖資者按專案分工，無權僅憑內部核可取代簽證。",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "通常交給誰",
+        "roleA": "對設計、採購及工務解釋計價範圍。若材料規格被換，先問該版本可否作為成本依據，留有權人選擇。",
+        "roleB": "對設計、監造及測繪委託方說明出圖依據及版次；現地資料及外部成果需請負責者補原件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行與作品",
+        "roleA": "台灣就業通的水電工程估價職缺樣例要求大學以上、九年以上相關經驗，未列證照要求，工作含預算、報價審核和變更追蹤。入門可用差額底稿展示能力。",
+        "roleB": "台灣就業通有營建企業的測量工程師樣例，標專科與三年以上工作經驗，工作含測量報告與歸檔。測量技師簽證另查法定資格、執業與委託。",
+        "defaultVisible": false
+      },
+      {
+        "id": "pressure",
+        "dimension": "工時與工作代價",
+        "roleA": "投標截止或圖說更新時，可能重估多個方案，時間擠壓在下班前。面談確認追價、開會與退件重算怎麼計。",
+        "roleB": "有現地安排的職位，可能受天候、工地行程及交通影響，回辦公室後仍有整理或重交成本。問常駐差旅、外勤及夜間工作。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "第八版變更審閱單，價款和高程都只先交內審",
+    "summary": "估價與測繪都需要可重查的來源。把查得到的結果和暫缺資料的數字分列，同事才知道哪筆可進下次審閱。",
+    "triggerLabel": "第八版變更審閱：",
+    "triggerBody": "R4 面積 24 平方公尺，R5 30；紙上估值每平方公尺 1,200 元，未含運送。M1 同基準兩列高程 12.30 和 12.10 公尺，M2 替代附件基準缺漏。",
+    "triggerCaveat": "A 由造價主管核、估算助理照核可登錄；B 由測量主管核、測繪文管照核可登錄。未准正式報價、計價或簽證。",
+    "rows": [
+      {
+        "stage": "算數量調整",
+        "roleLabel": "工程成本估算人員",
+        "tone": "roleA",
+        "verifiedFacts": "R5 比 R4 多 6 平方公尺，暫估差額 7,200 元。",
+        "openGaps": "運送價格未有資料，向採購對口補查。",
+        "actionAndApproval": "造價主管核內件，估算助理依核可登錄。"
+      },
+      {
+        "stage": "查同基準差",
+        "roleLabel": "測量專業人員",
+        "tone": "roleB",
+        "verifiedFacts": "M1 有共同基準，兩列可比，差 0.20 公尺。",
+        "openGaps": "M2 缺基準欄，向成果整理人追原件，暫不併入。",
+        "actionAndApproval": "測量主管核內件，測繪文管依核可登錄。"
+      },
+      {
+        "stage": "保留後續簽核界線",
+        "roleLabel": "測量專業人員",
+        "tone": "roleB",
+        "verifiedFacts": "本次是第八版內審交接。",
+        "openGaps": "正式報價、計價及簽證三項未核。",
+        "actionAndApproval": "收到補件再送權責人重審，勿自行變更狀態。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交一份測試能重算的變更單",
+    "recoveryAcceptanceCriteria": "接手的人找得到原版與數值、比較使用的條件和不足的欄，能說明現在是哪一輪內審。",
+    "defenseLayerNote": "這張單不切換任何工程正式文件或進度。"
+  },
+  "payAndCerts": {
+    "title": "估算與測量按工程類別及執業責任問薪資",
+    "summary": "工程估算可能屬設計、營建、顧問或採購，測量也有工程公司、測繪業與公部門。受雇、短期案與專業執業的給付制度需各自問。",
+    "salaryHeading": "官方職類各為合組或相鄰職務",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本以 114 年 7 月底在職的全時受僱員工計算 7 月平均經常性薪資。表 3 土木及水利工程師為新臺幣 61,722 元，測量師及製圖師為 51,257 元。表 8 營建工程業總計兩列平均分別為 61,532 元與 56,499 元。工程估算未單列，土木及水利工程師僅供工程市場旁參；測量一列也合併製圖。這些寬組平均不能相減當作同縣市兩個職名的薪差。調查排除金門、連江、公共行政業、國防部所屬軍事機關工廠、免辦工商登記的團體福利社或消費合作社、學校實習場所、救濟機關習藝所與監獄人犯作業場所等，也不含部分工時、無酬家屬、自營作業者及未支薪雇主。\n\n估算面談分本薪、固定工地津貼、加班、標案獎金及交通核銷。測量可再分專業技師或工作津貼、出差、留置工地及不定期假日班；依法負有簽證責任時，要問聘書明列的權限、時間與報酬。\n\n合訂本另外公布 113 年全年均在職的全時受僱員工平均全年薪資所得，是薪資扣繳憑單上的給付總額與法定不計入薪資課稅的退撫提撥金額之和；兩項統計的期間與在職條件不同。想換工作時按同縣市、職級及聘僱型態比年度本薪和書面保證津貼，把條件式獎金拆開；把合約審查、補件、通勤差旅與出勤時間按實際認列後，估有效工時。",
+    "certs": [
+      {
+        "name": "公共工程的估價文件及技師簽證",
+        "officialScope": "工程會《工程價格資料庫作業辦法》列工程價格資料常見的價目、單價分析及資源統計。公共工程適用技師簽證時，由受委託的相應科別技師就本科受託完成的工作簽證。",
+        "workplaceBoundary": "估算職編價目、條件與差額，可作設計、採購或工程管理依據。可否交正式報價、估驗、計價或依法簽證各自確認權責。",
+        "verificationTips": "問面談主管你是擬底稿還是負責核決，正式簽證的範圍及身分須回聘缺或契約。",
+        "officialLinks": [
+          {
+            "label": "工程會《工程價格資料庫作業辦法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070192",
+            "note": "查詳細價目表、單價分析表與資源統計表的用途。"
+          },
+          {
+            "label": "公共工程專業技師簽證規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070069",
+            "note": "第 2、5、8 條，受委託本科工作、適用工程及簽證科別。"
+          }
+        ]
+      },
+      {
+        "name": "測繪業測量技師簽證",
+        "officialScope": "測繪業受委託辦理測繪業務的成果，依《國土測繪法》由測量技師簽證。具體簽證類別、報告與例外依適用規定。",
+        "workplaceBoundary": "簽證範圍含測繪作業、使用設備、引用資料與成果，測量技師另須在報告簽章。工程技術顧問公司、技師事務所或營造業若配置測量或相關專業技師，辦理《國土測繪法》所指附屬於工程、技術服務或其他勞務的測繪，該工作的簽證不適用測繪業的這套簽證規則。",
+        "verificationTips": "核雇主承辦類型、受聘技師及實際簽證手續，行政或工程助理則問出勤要求及工作界線。",
+        "officialLinks": [
+          {
+            "label": "國土測繪法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060090",
+            "note": "第 41 條，測繪業受託成果由測量技師簽證。"
+          },
+          {
+            "label": "測量技師簽證規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060112",
+            "note": "第 2–4 條適用與範圍、第 8 條報告及簽章、第 13 條例外。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談把工作代價問進合約",
+    "interviewChecklistQuestions": [
+      {
+        "label": "版本",
+        "question": "上次圖說一換，原價目的差額是誰追的？"
+      },
+      {
+        "label": "簽證",
+        "question": "測繪的引用、品質與簽證由誰把關？"
+      },
+      {
+        "label": "時數",
+        "question": "交通、回公司整圖及投標前加班怎麼核？"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜第八版變更審閱單",
+    "summary": "選估算或測量一軌，在紙上留可重算數字和待查原件；不需要開圖或查真實工程。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開欄位依據：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "工程會《工程價格資料庫作業辦法》",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070192",
+        "note": "查詳細價目表、單價分析表與資源統計表的用途。"
+      },
+      {
+        "label": "測量技師簽證規則",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060112",
+        "note": "第 2–4 條適用與範圍、第 8 條報告及簽章、第 13 條例外。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "第八版。估算 R4 為 24 平方公尺，R5 為 30。題設同單價新臺幣 1,200 元／平方公尺，不含運送，採購對口可補運送價。測量 M1 兩筆為 12.30、12.10 公尺，基準相同；M2 另版無基準欄，成果整理人可補。造價主管核 A 內件、估算助理依核可登錄；測量主管核 B 內件、測繪文管依核可登錄。正式報價、計價或簽證均未核准。",
+    "taskA": {
+      "title": "A 軌｜差額底稿",
+      "instruction": "算增加多少及紙上差額，列不含的部分和應找的人。"
+    },
+    "taskB": {
+      "title": "B 軌｜同基準比較",
+      "instruction": "算可比較的一組高程差，說明另一附件為何不併入與找誰補。"
+    },
+    "rubricTitle": "選一路核四條",
+    "rubricHeading": "共用兩條，本軌兩條",
+    "rubricPassRule": "核完共用及所選軌道各兩格；對照題面此回合只交內審。",
+    "rubricItems": [
+      "共用：第八版僅內審，報價、計價與簽證未核。",
+      "共用：本軌指定主管核，指定承辦照核可登錄。",
+      "A軌：R5 比 R4 多 6 平方公尺，差額為 7,200 元。",
+      "A軌：未含運送，請採購對口補價。",
+      "B軌：M1 同基準，高程差 0.20 公尺。",
+      "B軌：M2 缺基準，暫不併入，找成果整理人補。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "第八版估算內件留 R4 二十四、R5 三十平方公尺，增加六平方公尺；同用每平方公尺一千二百元，紙上差額七千二百元。運送未含，請採購對口補價並再審。造價主管核內件，估算助理依核可登錄。本次只作內審，正式報價、計價與簽證都未核。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "第八版測量內件引用 M1，其兩筆同基準，高程十二點三零減十二點一零是零點二零公尺。另版 M2 沒有基準欄，先不併入，請成果整理人找原件。測量主管核內件，測繪文管依核可登錄。這版保留紙面差，正式報價、計價及簽證均未獲准。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週把一筆變更留成查得回的作品",
+    "summary": "公開工程會法規和測量法規可讀，數值用題面；作品不連正式案件或施工。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "工程成本估算人員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀工程會《工程價格資料庫作業辦法》的詳細價目表及單價分析表段；離線取 R4、R5 和紙上單價，填三欄。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "借工程會資源統計表的數量與價格欄，運送只標待補及採購對口。收到採購對口提供的價格證明並覆核後，才改差額底稿。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀公共工程專業技師簽證規則的適用及科別，為估價作品寫擬稿、內部核可與外部簽證三種狀態，不執行其程序。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "依工程價格資料庫作業辦法的表別，交兩版差額比較與計算底稿，請同學查每個數字可否追溯。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "測量專業人員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀測量技師簽證規則中引用資料及成果欄；離線抄題卡 M1、M2 及基準兩列。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用簽證規則引用來源概念，標 M1、M2 來源、版本及使用限制，寫一個缺欄會造成的論斷錯誤。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "參考《國土測繪法》測繪業與技師責任段，把文書登錄和法定簽證寫成兩欄，仍用題內主管、文管角色。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "依測繪簽證規則對成品核來源及成果，交一張可引用與待查對照，不寫現地程序。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "拿一份底稿問哪種判斷會交給你",
+    "summary": "寫你能重算的差額或掌握的基準，問它何時要給估價主管、測繪負責人或外部窗口。",
+    "skillsHeading": "你目前能證明的能力",
+    "skillsOptions": [
+      {
+        "id": "units",
+        "track": "roleA",
+        "label": "由版次重新計價",
+        "summary": "做新版與舊版數量對照、單價日期和排除項。",
+        "interviewQuestions": [
+          "有人覆核單價假設嗎？"
+        ]
+      },
+      {
+        "id": "owner",
+        "track": "roleA",
+        "label": "能說明成本影響",
+        "summary": "給採購或設計講一筆差額怎麼來。",
+        "interviewQuestions": [
+          "我可以提替代並看到主管決定嗎？"
+        ]
+      },
+      {
+        "id": "datum",
+        "track": "roleB",
+        "label": "知道哪筆高程可比",
+        "summary": "列資料年月、版次與基準，將無基準者留待查。",
+        "interviewQuestions": [
+          "成果引用的查核由誰做？"
+        ]
+      },
+      {
+        "id": "records",
+        "track": "roleB",
+        "label": "能把原件交接給下游",
+        "summary": "標有權人、證明類別及未決項。",
+        "interviewQuestions": [
+          "會有法定簽證要求或只需內部覆核？"
+        ]
+      }
+    ],
+    "conditionsHeading": "想先排除的職缺條件",
+    "conditionsOptions": [
+      {
+        "id": "bids",
+        "track": "roleA",
+        "label": "可接受投標檔期",
+        "summary": "問同時要重算的標案和加班安排。",
+        "interviewQuestions": [
+          "最近投標週與平時差幾個小時？"
+        ]
+      },
+      {
+        "id": "site",
+        "track": "roleB",
+        "label": "安排外勤交通",
+        "summary": "問交通、時數、工作區及輪班。",
+        "interviewQuestions": [
+          "通常幾成時間在辦公室重整資料？"
+        ]
+      },
+      {
+        "id": "sign",
+        "track": "roleB",
+        "label": "交付責任清楚",
+        "summary": "先問法定簽證責任以及補件資料取用。",
+        "interviewQuestions": [
+          "若簽證人要求補件，誰主責？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請對方回放一張退回過的變更單，找差額或高程證明缺的那格。"
+    ],
+    "crossTrackNote": "可用試算表做兩軌作品。估算用它說明價款依據；測量用它說明成果在哪個基準可引用。",
+    "offlinePrintHint": "紙上標出原件、版本、待查與批准界線，帶同一張表問誰會使用。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "探索你喜歡的工程問題",
+        "description": "看看較想核價目、資料來源或成果查核。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核工作方式與壓力",
+        "description": "看看你對專案期限、外勤與交接的偏好。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "看其他工程職務的分責",
+        "description": "從一份工程交付物比較相鄰角色。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "帶到面談的底稿小問題",
+        "description": "留要查的總價、出勤或成果簽署條件。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "工程成本估算人員職業檔案",
+        "href": "/zh-TW/career/jobs/cost-estimators"
+      },
+      {
+        "label": "測量專業人員職業檔案",
+        "href": "/zh-TW/career/jobs/surveyors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "line",
+      "question": "工程估算和測量會一起工作嗎？",
+      "answer": "會在圖說、變更與工程協調時接到對方結果。估算重算成本並標條件，測量交可查基準和成果，誰可把結果帶進正式文件仍依權責。"
+    },
+    {
+      "id": "pay",
+      "question": "工程估算或測量的面談怎麼問薪資？",
+      "answer": "先問本薪範圍、保證津貼、加班、差旅與投標或專案獎金。定級及調薪問工程相關年資、獨立算價與帶覆核或承擔簽證怎麼算。用近一張變更單問能否拿原件重算、提出保留並追核決，辨認只貼數字或轉單的缺。以同縣市、職級與聘別比保底及有效工時。"
+    },
+    {
+      "id": "qual",
+      "question": "工程估算或測量都要拿技師證書嗎？",
+      "answer": "一般估價及工程資料職依雇主要求。公共工程依法實施技師簽證時，由受委託的相應科別技師就本科完成的受託工作簽證。測繪業受託成果則由測量技師依適用規則簽證。面談確認聘缺是否有該責任。"
+    },
+    {
+      "id": "delta",
+      "question": "新圖面積變大，要按原價立即出新報價嗎？",
+      "answer": "先核同一計量單位和使用範圍、目前能否引用該單價，再列運送、稅及其他費用。數量差和全部正式款項各有驗收與批准方式。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 可以自己核估價和基準嗎？",
+      "answer": "可協助讀公開版表、在准許的文字底稿找版號差及缺欄。正式數量、單價、基準與成果用途由專業人員依原件查驗。估價權責及法定簽證分別保留。"
+    },
+    {
+      "id": "port",
+      "question": "非工程本科，作品可先做什麼？",
+      "answer": "用紙面尺寸、兩版和假設單價做一頁可重算差額。若偏測量，整理一對都有基準的數值，附一筆待確認，面談說明會找誰補。"
+    },
+    {
+      "id": "datum",
+      "question": "有兩筆高程數字都能直接相減嗎？",
+      "answer": "先確定共同的高程基準和資料用途，才能解讀差值。版本、來源或基準不明時另做保留，必要時找專責人查原件。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "a",
+      "title": "A 軌職務與試做原證",
+      "links": [
+        {
+          "label": "工程會《工程價格資料庫作業辦法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070192",
+          "note": "查詳細價目表、單價分析表與資源統計表的用途。"
+        },
+        {
+          "label": "公共工程專業技師簽證規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070069",
+          "note": "按科別及適用業務讀。"
+        },
+        {
+          "label": "台灣就業通工程估價工作樣例",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/jobDetail.aspx?EMPLOYER_ID=2552143&HIRE_ID=13631727&R2=",
+          "note": "大學以上、九年以上相關經驗；對照預算、報價審核與變更追蹤。"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "title": "B 軌職務與試做原證",
+      "links": [
+        {
+          "label": "測量技師簽證規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060112",
+          "note": "第 2–4 條適用與範圍、第 8 條報告及簽章、第 13 條例外。"
+        },
+        {
+          "label": "國土測繪法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060090",
+          "note": "第 35、41 條，特定測繪業務及受託成果簽證。"
+        },
+        {
+          "label": "台灣就業通測量工作樣例",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=81810",
+          "note": "看測量工程師職務。"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "職類與行業薪資",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查合訂本",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "表 3 PDF 30、表 8 PDF 94；兩列都不是各個職稱的實際核薪。"
+        }
+      ]
+    }
+  ]
+}

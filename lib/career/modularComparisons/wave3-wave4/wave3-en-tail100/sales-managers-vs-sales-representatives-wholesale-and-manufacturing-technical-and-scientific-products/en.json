@@ -1,0 +1,582 @@
+{
+  "hero": {
+    "directAnswer": "A sales manager assigns the last Thursday demonstration slot when two customers request it. A technical wholesale sales representative writes the account brief that tells the manager which customer is ready and what product questions remain. The manager decides where to use team time and whose approval a commercial exception needs. The representative confirms requirements, compares them with the manufacturer’s documentation and prepares a demonstration or quote that reflects what the seller can support. Choose the manager path if you want to make repeatable decisions across accounts and coach the people who sell. Choose technical wholesale sales if you want to explain how a product fits a particular job and follow that customer’s decision through.",
+    "roleA": {
+      "badgeTitle": "Sales Manager",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Regional Sales Manager, Sales Director",
+      "keywords": "Territory plan, capacity, approvals"
+    },
+    "roleB": {
+      "badgeTitle": "Technical Wholesale Sales Representative",
+      "riasecLabel": "Holland ECI",
+      "aliases": "Technical Sales Representative, Manufacturing Sales Representative",
+      "keywords": "Requirements sheet, demonstration, quote"
+    },
+    "interviewBoundaryTitle": "Ask to see the decision behind the job title",
+    "interviewBoundaryQuestions": [
+      "Which account or team decision does this role make in a normal week?",
+      "Who approves discounts and who verifies whether the product fits an unusual application?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests. Check the actual accounts, approval rights and product responsibilities before deciding which work suits you."
+  },
+  "topology": {
+    "title": "A demonstration starts with a fit question and a staffing decision",
+    "summary": "The customer needs credible product information. The sales team needs a defensible way to allocate a scarce resource.",
+    "ariaLabel": "Sales management and technical wholesale account handoff",
+    "leftZoneTitle": "Territory planning",
+    "leftSteps": [
+      {
+        "title": "Set the rules for an exception",
+        "detail": "Record when a sales representative should request a demonstration specialist and what counts as a customer ready for the meeting. Make the limits clear before comparing accounts."
+      },
+      {
+        "title": "Assign the slot",
+        "detail": "Compare the criteria across the actual requests. Consider documented readiness, travel or staff constraints and the effect on other customers. Explain how you will handle the second account."
+      },
+      {
+        "title": "Route commercial terms",
+        "detail": "Record the allocation and pass any exception to the person with authority to approve pricing or other terms. The account owner needs to know which decision is already made."
+      }
+    ],
+    "centerZoneTitle": "Evidence used by both teams",
+    "upperBridge": {
+      "title": "An account requirement",
+      "line1": "Keep the customer’s application and unresolved questions together.",
+      "line2": "The manager uses evidence of readiness. The representative uses it to scope the demonstration."
+    },
+    "lowerBridge": {
+      "title": "A scarce resource",
+      "line1": "One specialist can be booked for one customer at a time.",
+      "line2": "A reservation authorizes use of time under team policy. Offer terms can require another approval."
+    },
+    "rightZoneTitle": "Account development",
+    "rightSteps": [
+      {
+        "title": "Identify the customer’s task",
+        "detail": "Ask how the customer will use the product and which properties would make it unsuitable. Write down the evidence already supplied and the item to verify next."
+      },
+      {
+        "title": "Match the specification",
+        "detail": "Use the dated manufacturer reference and record where its scope ends. Ask the product specialist about unresolved fit before making any promise."
+      },
+      {
+        "title": "Hand over a feasible next step",
+        "detail": "Confirm the assigned demonstration window and what the team can show. Leave unapproved terms and unanswered technical questions visible in the account record."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences behind the same customer meeting",
+    "summary": "The first five show what you make and what you own. Expand for employers and travel, pay triggers and training and entry.",
+    "roleAColumn": "Sales Manager",
+    "roleBColumn": "Technical Wholesale Sales Representative",
+    "expandButtonLabel": "Show 3 rows: Employers and travel, Pay triggers, Training and entry",
+    "collapseButtonLabel": "Hide 3 rows: Employers and travel, Pay triggers, Training and entry",
+    "rows": [
+      {
+        "id": "core-artifact",
+        "dimension": "Core artifact",
+        "roleA": "A territory priority decision, team forecast or allocation log states who gets support and why. The rest of the team should be able to use it in other accounts.",
+        "roleB": "An account requirements brief, dated demonstration plan or quotation ties products and known limits to one customer’s task.",
+        "defaultVisible": true
+      },
+      {
+        "id": "daily-tools",
+        "dimension": "Daily tools",
+        "roleA": "CRM opportunity reports, territory dashboards, coaching notes, approval logs and staffing calendars. Check what data the manager can validate directly.",
+        "roleB": "CRM account records, a product catalog, specification sheets and quote software. The representative must be able to find the source behind a claim.",
+        "defaultVisible": true
+      },
+      {
+        "id": "where-approval-sits",
+        "dimension": "Where approval sits",
+        "roleA": "The employer can assign authority over staff and defined commercial terms. A discount beyond that authority goes to the named approver.",
+        "roleB": "A representative can propose terms and request needed expertise. Product-fit questions and nonstandard commercial terms can require separate reviewers.",
+        "defaultVisible": true
+      },
+      {
+        "id": "a-cost-that-can-make-you-leave",
+        "dimension": "A cost that can make you leave",
+        "roleA": "A fair resource decision still disappoints one account. Senior staff may want an explanation while the team expects coaching, forecast updates and help with the next sale.",
+        "roleB": "A customer’s actual need can invalidate weeks of prospecting. Product questions, returns and follow-up can take time even when the deal never earns commission.",
+        "defaultVisible": true
+      },
+      {
+        "id": "how-work-is-checked",
+        "dimension": "How work is checked",
+        "roleA": "Look back at resource choices, sold volume, margin and coaching outcomes. A manager should be able to explain exceptions across rather than within only one account.",
+        "roleB": "Ask whether the demonstration addressed the customer’s requirements and which facts supported the offer. Track which questions still need the vendor’s answer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "travel-and-availability",
+        "dimension": "Employers and travel",
+        "roleA": "BLS lists wholesale and retail trade among large employers. A promotion can shift a rep from account work to coaching and forecast accountability. Ask who owns regional targets, who covers late decisions and how much travel the region requires.",
+        "roleB": "A major setting in the BLS technical wholesale profile is merchant wholesalers of professional and commercial equipment. A large territory may involve several days away. Ask how travel time and expenses are handled and which specialist covers unresolved fit while you are on the road.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay-triggers",
+        "dimension": "Pay triggers",
+        "roleA": "Variable pay may use team targets or other agreed measures, with timing and thresholds set in the plan.",
+        "roleB": "Individual credit can depend on product, account ownership, split credit or order conditions. Ask when commission is earned and when cash arrives.",
+        "defaultVisible": false
+      },
+      {
+        "id": "advancement",
+        "dimension": "Training and entry",
+        "roleA": "BLS describes a bachelor’s degree and prior sales experience as typical for sales managers. Show a coaching and forecast decision from a territory you have handled, with your recommendation separate from pricing approval.",
+        "roleB": "BLS describes a bachelor’s degree as typical for scientific or technical wholesale sales. The field can depend on the products. Show a buyer requirements brief that separates a documented fit from an unresolved technical question.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two customers ask for the same demonstration slot",
+    "summary": "The two requests have different quality of evidence. One manager must allocate the time, and one seller must explain what can be tested.",
+    "triggerLabel": "Capacity conflict: ",
+    "triggerBody": "One customer sends a dated product requirement and a sample. The other asks for the same slot without a required detail. A requested discount is still in review.",
+    "triggerCaveat": "The example addresses sales records and approval. The product is an ordinary label printer and the records do not establish suitability for a regulated use.",
+    "rows": [
+      {
+        "stage": "Compare the requests",
+        "roleLabel": "Technical Wholesale Sales Representative",
+        "tone": "roleB",
+        "verifiedFacts": "One customer’s sample and requirements are recorded with the account. The second customer has a calendar request.",
+        "openGaps": "A missing dimension affects product fit for the second customer, and demonstration results do not exist.",
+        "actionAndApproval": "Tell the manager which requirement is evidenced and ask the second customer for the missing information before setting expectations."
+      },
+      {
+        "stage": "Use the allocation criteria",
+        "roleLabel": "Sales Manager",
+        "tone": "roleA",
+        "verifiedFacts": "The team has one available demonstration specialist and a written readiness rule.",
+        "openGaps": "The second account’s readiness may change if it supplies its missing detail.",
+        "actionAndApproval": "Assign or propose the slot according to the team rule. Record what the second account needs before it can be considered again."
+      },
+      {
+        "stage": "Separate the offer request",
+        "roleLabel": "Technical Wholesale Sales Representative",
+        "tone": "roleB",
+        "verifiedFacts": "The requested commercial exception is attached to the account.",
+        "openGaps": "The discount is awaiting approval. S4 confirms that the specification lists the 50 mm sample width. Fitness for the intended use still needs review.",
+        "actionAndApproval": "Prepare the ordinary status update and leave the exception pending. Keep the product proof question and the offer terms in separate fields."
+      },
+      {
+        "stage": "Retain the decision",
+        "roleLabel": "Sales Manager",
+        "tone": "roleA",
+        "verifiedFacts": "The allocation and readiness evidence can be summarized without guessing at potential sales.",
+        "openGaps": "The commercial approver and customer response still determine later commitments.",
+        "actionAndApproval": "Record who owns the exception and how the team will recognize an updated decision in the CRM."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What the next salesperson should see",
+    "recoveryAcceptanceCriteria": [
+      "The allocation cites the named capacity constraint and the real readiness evidence.",
+      "The account brief distinguishes manufacturer documentation, customer fact and any unknown fit.",
+      "The approval record makes clear which terms remain pending and who can clear them."
+    ],
+    "defenseLayerNote": "A schedule decision solves a resourcing problem. It does not certify a product or guarantee a sale."
+  },
+  "payAndCerts": {
+    "title": "What the annual wage comparison captures",
+    "summary": "Start with the national distribution. Then build an offer comparison that shows when the money arrives and what you must do to earn it.",
+    "salaryHeading": "May 2025 U.S. national annual wages",
+    "salaryBody": "The $104,920 median for Technical and Scientific Wholesale and Manufacturing Sales Representatives is $4,560 above the $100,360 25th percentile for Sales Managers. At P10, P25, median, P75 and P90, May 2025 national BLS OEWS wages for Sales Managers (11-2022) were $73,170, $100,360, $148,270, $207,340 and $290,540. The published Technical and Scientific Wholesale and Manufacturing Sales Representatives group (41-4011) shows $52,600, $75,030, $104,920, $158,160 and $200,440 in the same order. Both are published employee categories. The medians differ by $43,350. OEWS measures gross straight-time wages for covered wage and salary workers, including commissions and production bonuses. OEWS excludes draws, overtime premiums, shift differentials, employer benefits and self-employment earnings.\n\nA manager may oversee geographic coverage or product lines and carry a team target. A representative may have personal or split account credit, a particular product mix and different travel or support costs. Ask how a company assigns accounts, which quota figures are guaranteed and when the territory can change. A percentile includes employees across settings and levels. It provides market context without telling you the base salary or internal grade for a single offer.\n\nUse a three-month cash calendar showing guaranteed pay, a recoverable or nonrecoverable draw if offered, commission earned and commission paid. Add sales credit sharing, payout lag and treatment of cancellations or returns. For a manager offer, ask whether a team payout depends on a quarter-end result, collection or another condition. Identify which travel and demonstration expenses are reimbursed and when. Then compare similar hours, territory, level and benefits, with cash still pending shown separately.",
+    "certs": [
+      {
+        "name": "Sales experience and technical-product preparation",
+        "officialScope": "BLS describes related sales experience and typically a bachelor’s degree for managers. Technical wholesale sales typically calls for a bachelor’s degree; some products call for a related field. BLS also describes employer training for representatives.",
+        "workplaceBoundary": "Team supervision, product qualification and approval of pricing or product fit are separate. An employer can pair a representative with an experienced worker or product specialist during onboarding and assign approvals separately.",
+        "verificationTips": "Ask which education and prior sales work count for this opening, how long paid product training lasts, who accepts the readiness record and who can approve changes to the quote.",
+        "officialLinks": [
+          {
+            "label": "O*NET Sales Managers",
+            "href": "https://www.onetonline.org/link/summary/11-2022.00"
+          },
+          {
+            "label": "O*NET Wholesale and Manufacturing Sales Representatives, Technical and Scientific Products",
+            "href": "https://www.onetonline.org/link/summary/41-4011.00"
+          },
+          {
+            "label": "BLS Sales Managers entry requirements",
+            "href": "https://www.bls.gov/ooh/management/sales-managers.htm#tab-4"
+          },
+          {
+            "label": "BLS Wholesale and Manufacturing Sales Representatives entry requirements",
+            "href": "https://www.bls.gov/ooh/sales/wholesale-and-manufacturing-sales-representatives.htm#tab-4"
+          }
+        ]
+      },
+      {
+        "name": "Employee commission agreements",
+        "officialScope": "For covered California employment contracts for services within the state, Labor Code §2751 requires a written contract setting out how commissions are computed and paid. The employer gives a signed copy and obtains a signed receipt. Under New York Labor Law §191 as summarized by the Department of Labor, covered commission salespersons have a written agreement signed by both parties, including calculation terms.",
+        "workplaceBoundary": "New York’s definition focuses on employees principally selling and excludes employees whose principal activity is supervisory, managerial, executive or administrative. California has a separate definition and exclusions for some temporary incentives and bonuses. Check the actual role and payment arrangement under the relevant rule.",
+        "verificationTips": "Ask for the terms that identify the earning event, payout schedule, any draw and what applies if employment ends. Ask who can resolve a crediting discrepancy.",
+        "officialLinks": [
+          {
+            "label": "California Legislature chaptered AB 2675, Labor Code §2751",
+            "href": "https://www.leginfo.ca.gov/pub/11-12/bill/asm/ab_2651-2700/ab_2675_bill_20120930_chaptered.pdf"
+          },
+          {
+            "label": "New York Department of Labor commission agreement FAQ",
+            "href": "https://dol.ny.gov/system/files/documents/2021/03/microsoft-word-commissions-faq.doc.pdf"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check the offer with the hiring team",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Sales management",
+        "question": "Which resource allocations would I own and which discounts require sign-off?"
+      },
+      {
+        "label": "Technical wholesale sales",
+        "question": "Who verifies the product claims that appear in my quote or demonstration plan?"
+      },
+      {
+        "label": "Variable compensation",
+        "question": "What event earns the payout and how much later does the money arrive?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Try both ways to work with a sales team",
+    "summary": "The same product meeting can involve very different repeated work. Choose a sample you can explain to someone reviewing your judgment.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "allocate-a-scarce-slot",
+        "track": "roleA",
+        "label": "Allocate a scarce slot",
+        "summary": "Write a paragraph showing why one account gets the slot and exactly what evidence could reopen the decision.",
+        "interviewQuestions": [
+          "What readiness criteria does this team use to allocate its specialists?"
+        ]
+      },
+      {
+        "id": "explain-the-decision-to-a-teammate",
+        "track": "roleA",
+        "label": "Explain the decision to a teammate",
+        "summary": "Write the internal handoff that lets a seller update the waiting account without making a firm commitment.",
+        "interviewQuestions": [
+          "Who handles the account when a specialist cannot be scheduled?"
+        ]
+      },
+      {
+        "id": "build-a-requirement-brief",
+        "track": "roleB",
+        "label": "Build a requirement brief",
+        "summary": "Separate a customer statement, manufacturer evidence and a point for a specialist to confirm.",
+        "interviewQuestions": [
+          "How does the team check requirements when an account asks about a use outside its usual list?"
+        ]
+      },
+      {
+        "id": "write-an-offer-status-note",
+        "track": "roleB",
+        "label": "Write an offer-status note",
+        "summary": "Mark a requested discount as pending and explain which parts of the conversation can proceed.",
+        "interviewQuestions": [
+          "Who can release an exception after I have confirmed the standard terms?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "check-the-span-of-responsibility",
+        "track": "roleA",
+        "label": "Check the span of responsibility",
+        "summary": "Ask about the number of direct reports, territories and overlapping accounts. Confirm whether the role owns hiring or acts as a team lead.",
+        "interviewQuestions": [
+          "What is the usual split between coaching, forecast meetings and direct account work?"
+        ]
+      },
+      {
+        "id": "check-time-away-from-home",
+        "track": "roleB",
+        "label": "Check time away from home",
+        "summary": "Find out how often demonstrations require travel and how post-sale support fits an ordinary week.",
+        "interviewQuestions": [
+          "Which travel days and expenses are planned by the team?"
+        ]
+      },
+      {
+        "id": "check-availability-of-expertise",
+        "track": "roleB",
+        "label": "Check availability of expertise",
+        "summary": "Ask how the team gets help for a requirement the representative cannot verify and whether the reviewer serves several territories.",
+        "interviewQuestions": [
+          "How quickly does a representative normally receive a response to a specification question?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      {
+        "label": "Observe a routine decision",
+        "question": "Which report or account brief is actually used in a weekly meeting?"
+      },
+      {
+        "label": "Test crediting assumptions",
+        "question": "Could we walk through a redacted example of how two people split a sale?"
+      }
+    ],
+    "crossTrackNote": "Compare the amount of time spent making team choices with the amount spent translating product information for customers. Look at both the successful sale and the account that stays open.",
+    "offlinePrintHint": "Record the sample, date and responsible role so you can compare openings later."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with one Thursday demo slot",
+    "summary": "Choose one track in this simulated sales handoff. Read for one minute, draft for three and check for one. O*NET describes the two roles. Use the supplied synthetic records.",
+    "publicLinks": [
+      {
+        "label": "O*NET Sales Managers",
+        "href": "https://www.onetonline.org/link/summary/11-2022.00"
+      },
+      {
+        "label": "O*NET Wholesale and Manufacturing Sales Representatives, Technical and Scientific Products",
+        "href": "https://www.onetonline.org/link/summary/41-4011.00"
+      }
+    ],
+    "factSummary": "Team review D76 is due 13:20. One Thursday 10:00 slot is available. Client Fable supplied a printed 50 mm sample, and spec sheet S4 lists that width. Client Nexton has not supplied its label width. The written policy gives the slot to the account with a documented matching width. There is no demonstration result or approved 8% discount for Fable. Manager Tess allocates the slot, representative Ivo handles both account updates, specialist Uma reviews unresolved product fit, and commercial lead Vera decides the discount. The case covers an ordinary desktop label printer and written sales records.",
+    "taskA": {
+      "title": "Write the allocation handoff",
+      "instruction": "Cite the readiness rule, both accounts and the slot. Assign the follow-ups and show which facts still need evidence by the packet deadline. State the actual decision and the limit on what it authorizes."
+    },
+    "taskB": {
+      "title": "Write the account-fit handoff",
+      "instruction": "Cite S4, the sample and the missing width. Preserve the slot and its owner. Give Ivo a basis for an update to both accounts without implying a demonstration result or discounted offer."
+    },
+    "rubricTitle": "Score the decision and its boundaries",
+    "rubricPassRule": "Score four Common items plus the item for your chosen track, five possible points. A usable handoff needs all five.",
+    "rubricItems": [
+      "Common: Cite D76, 13:20 and Thursday 10:00.",
+      "Common: Record Fable’s 50 mm/S4 evidence and Nexton’s missing width.",
+      "Common: Keep the demonstration result and 8% discount unknown or pending.",
+      "Common: Name Tess, Ivo, Uma and Vera with their assigned duties.",
+      "Track A: Record a readiness-based allocation.",
+      "Track B: Deliver a brief that supports both customer updates."
+    ],
+    "sampleAnswerA": "D76 due 13:20. Assign Thursday 10:00 to Fable under the documented matching-width rule. Its 50 mm sample matches S4. Nexton’s width is missing. Demonstration results remain unknown and the 8% request is pending. Tess owns slot allocation, Ivo updates both accounts, Uma reviews unresolved fit and Vera decides the discount. Tell Nexton what width information is needed and describe Fable’s appointment as a demonstration only. The allocation authorizes the slot.",
+    "sampleAnswerB": "D76 fit handoff by 13:20. Fable supplied 50 mm and S4 lists it. Nexton’s width is unknown. The readiness rule directs Thursday 10:00 to Fable and Tess owns the allocation. Ivo updates Fable about the demo slot and asks Nexton for the width. Uma reviews unresolved product fit. Vera decides the pending 8% discount. There is no demonstration result on file. Cite the sample and S4 as width evidence only.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day paper portfolio",
+    "title": "Four weeks to test sales responsibility",
+    "summary": "Use only the printed records and specified source sections. Keep the acceptance question with each artifact.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Sales management desk portfolio",
+        "badge": "Track A",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET Sales Managers, Tasks. Prepare an assignment charter for Gio (coaching), Min (territory reporting) and senior manager Andre (plan review). Accept if every deliverable has a named owner."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a territory variance memo: team A had target 24 and closed 18, team B target 16 and closed 16. Accept if the memo calculates both completion rates and asks one evidence question without inventing a cause."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build a coaching brief from three notes: seller Bea submitted three quotes, two lacked a version, and one was revised next day. Accept if the brief names one fix and a follow-up observable on the next quote."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the New York DOL FAQ section on written agreements. Prepare a commission-review intake list for a team plan with $300 per eligible sale but no earning event or payout date. Accept if both gaps are stated and the plan remains pending review."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Technical account desk portfolio",
+        "badge": "Track B",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET Technical and Scientific Wholesale Sales Representatives, Tasks. Make a two-column glossary separating customer requirements from product documentation. Accept if two task citations support the distinction."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a quote version log for catalogue kit K2 at $60 and K3 at $75, each with four units requested. No freight is supplied. Accept if the log shows both merchandise totals and leaves freight unknown."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a customer response using M3, which lists white and gray mounting panels. Customer asks for blue, warehouse has not confirmed any alternative. Accept if the reply names the evidence and keeps blue open."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a delivery handoff: order C7 shows 12 units, dispatch note D9 shows 10 shipped, and receipt status is unknown. Lee owns order records and Pat owns shipping. Accept if both counts and follow-up owners are recorded."
+          }
+        ]
+      }
+    ]
+  },
+  "pairId": "sales-managers-vs-sales-representatives-wholesale-and-manufacturing-technical-and-scientific-products",
+  "locale": "en",
+  "title": "Sales Manager vs. Technical Wholesale Sales Representative: Who Gets the Last Demo Slot?",
+  "description": "Compare a territory staffing decision with a product-fit handoff, including U.S. pay, commission terms and a five-minute desk exercise.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the question you most want to resolve about the job.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore whether you prefer allocating staff time or helping a customer assess fit.",
+        "purposeHint": "Pick the handoff you would want a practitioner to review."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Check how supervision, travel and repeated questions fit your work style.",
+        "purposeHint": "Bring one ordinary-week condition to the interview."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Compare adjacent product, management and commercial roles.",
+        "purposeHint": "Keep the product and decision scope constant."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Save the evidence, owner and pay trigger for each role.",
+        "purposeHint": "Use the notes to compare two written offers."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Sales Manager",
+        "href": "/en/career/jobs/sales-managers"
+      },
+      {
+        "label": "Technical Wholesale Sales Representative",
+        "href": "/en/career/jobs/sales-representatives-wholesale-and-manufacturing-technical-and-scientific-products"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "how-should-i-compare-the-pay-for-sales-managers-and-technical-wholesale-sales-representatives",
+      "question": "How should I compare the pay for sales managers and technical wholesale sales representatives?",
+      "answer": "Compare guaranteed base, draw conditions and payment dates before adding quota-dependent cash. Ask who decides the weekly specialist allocation and who authors product-fit requirements briefs. Check how that responsibility connects to the offered level or territory. If your role appears limited to forwarding leads, request a redacted requirements brief or shadow one handoff before pricing the scope. Match region, industry and level and compare cash and hours before using the national distributions."
+    },
+    {
+      "id": "who-decides-whether-a-product-fits-the-customer",
+      "question": "Who decides whether a product fits the customer?",
+      "answer": "Look for documented requirements and the right product reviewer. A representative can explain supported uses and open questions. The responsible expert and employer process determine which claims the seller can approve."
+    },
+    {
+      "id": "is-the-technical-representative-role-the-same-as-sales-engineer",
+      "question": "Is the technical representative role the same as sales engineer?",
+      "answer": "The occupation here is technical and scientific wholesale and manufacturing sales. Some people sell with a supporting engineer. Ask who owns technical design and testing when the product requirements are unusual."
+    },
+    {
+      "id": "what-if-two-representatives-contribute-to-a-sale",
+      "question": "What if two representatives contribute to a sale?",
+      "answer": "Read how the company assigns account ownership, credit and payout. Ask the employer to show when the sale is credited, when the commission is earned and when it is paid."
+    },
+    {
+      "id": "what-can-ai-help-with-in-2026",
+      "question": "What can AI help with in 2026?",
+      "answer": "It can draft a meeting note, organize CRM fields and flag where a product claim lacks an attached reference. The account owner checks what the customer actually supplied. The manager remains accountable for staffing and the authorized approver owns commercial terms."
+    },
+    {
+      "id": "how-can-a-representative-show-readiness-for-a-manager-job",
+      "question": "How can a representative show readiness for a manager job?",
+      "answer": "Use a decision with clear allocation criteria and a record of how you explained it to the team. Ask whether the employer also expects staff development, budgeting or experience with several territories."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-may-2025-wages",
+      "title": "Occupations and May 2025 wages",
+      "links": [
+        {
+          "label": "O*NET Sales Managers",
+          "href": "https://www.onetonline.org/link/summary/11-2022.00"
+        },
+        {
+          "label": "O*NET Wholesale and Manufacturing Sales Representatives, Technical and Scientific Products",
+          "href": "https://www.onetonline.org/link/summary/41-4011.00"
+        },
+        {
+          "label": "May 2025 OEWS Sales Managers",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=110000&measure=01&occupation=112022&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Technical and Scientific Wholesale Sales Representatives",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=410000&measure=01&occupation=414011&year=2025"
+        },
+        {
+          "label": "BLS OEWS wage and employee definitions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        },
+        {
+          "label": "BLS Sales Managers entry requirements",
+          "href": "https://www.bls.gov/ooh/management/sales-managers.htm#tab-4"
+        },
+        {
+          "label": "BLS Wholesale and Manufacturing Sales Representatives entry requirements",
+          "href": "https://www.bls.gov/ooh/sales/wholesale-and-manufacturing-sales-representatives.htm#tab-4"
+        }
+      ]
+    },
+    {
+      "id": "california-and-new-york-compensation-authority",
+      "title": "California and New York compensation authority",
+      "links": [
+        {
+          "label": "California Legislature chaptered AB 2675, Labor Code §2751",
+          "href": "https://www.leginfo.ca.gov/pub/11-12/bill/asm/ab_2651-2700/ab_2675_bill_20120930_chaptered.pdf"
+        },
+        {
+          "label": "New York Department of Labor commission agreement FAQ",
+          "href": "https://dol.ny.gov/system/files/documents/2021/03/microsoft-word-commissions-faq.doc.pdf"
+        }
+      ]
+    }
+  ]
+}

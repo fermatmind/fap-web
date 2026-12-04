@@ -1,0 +1,601 @@
+{
+  "pairId": "educational-guidance-and-career-counselors-and-advisors-vs-rehabilitation-counselors",
+  "locale": "en",
+  "title": "Education and Career Counselors vs. Rehabilitation Counselors: Which Support Will You Provide?",
+  "description": "Compare education and career advising with rehabilitation counseling through goals, access, planning, credentials and pay.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "An internship fits a student’s career goal, but it conflicts with a required class. Another has a workable schedule, yet the entrance route has not been confirmed. An education or career counselor can help compare course requirements and application dates. A rehabilitation counselor can work with a person with a disability on goals and supports that may include employment, education or independent living. Both can discuss careers, but the job, setting and individual’s choices determine the work. Neither title alone proves authority to disclose records, diagnose a condition or approve a workplace accommodation.",
+    "roleA": {
+      "badgeTitle": "Education and Career Counselor",
+      "riasecLabel": "Holland SCE",
+      "aliases": "School counselor, academic advisor, career counselor",
+      "keywords": "Course requirements, internship, deadline, career plan"
+    },
+    "roleB": {
+      "badgeTitle": "Rehabilitation Counselor",
+      "riasecLabel": "Holland SEI",
+      "aliases": "Vocational rehabilitation counselor",
+      "keywords": "Rehabilitation plan, accessibility, assistive equipment, case record"
+    },
+    "interviewBoundaryTitle": "Ask about decisions and follow-up",
+    "interviewBoundaryQuestions": [
+      "How much time is available to compare programs and follow up with students, rather than only process appointments?",
+      "Who reviews a service plan, who confirms an access question and how does the person choose what information to share?"
+    ],
+    "riasecBoundaryNote": "These labels rank the top three scores in FermatMind’s six-axis occupation vectors. O*NET also uses shorter interest codes. Interests suggest activities to explore; they do not establish counseling competence, a credential or hiring outcomes."
+  },
+  "topology": {
+    "title": "Follow an internship decision through two roles",
+    "summary": "The person’s goal connects the work. Course eligibility, access details and approval of a service plan remain separate decisions.",
+    "ariaLabel": "Education advising and rehabilitation counseling connected by a person’s internship goal",
+    "leftZoneTitle": "Education and career advising",
+    "leftSteps": [
+      {
+        "title": "Clarify the goal",
+        "detail": "Ask what the student or job seeker wants from the opportunity. Identify the program’s course and credit requirements without assuming the internship is approved."
+      },
+      {
+        "title": "Compare options",
+        "detail": "Use course catalogs, postings and application dates to record schedule conflicts and questions for the program advisor or employer."
+      },
+      {
+        "title": "Plan a follow-up",
+        "detail": "Record the person’s chosen next contacts and a check-in before the deadline. The individual retains the final choice among options."
+      }
+    ],
+    "centerZoneTitle": "Person’s decision",
+    "upperBridge": {
+      "title": "Shared objective",
+      "line1": "A possible internship and desired work",
+      "line2": "Questions about credit, schedule and access"
+    },
+    "lowerBridge": {
+      "title": "Separate authorities",
+      "line1": "A program determines credit eligibility",
+      "line2": "A service plan and site access require their own review"
+    },
+    "rightZoneTitle": "Rehabilitation counseling",
+    "rightSteps": [
+      {
+        "title": "Identify priorities together",
+        "detail": "Ask what the person wants to know about access and supports. Do not infer a diagnosis or need from an unconfirmed entrance detail."
+      },
+      {
+        "title": "Explore support options",
+        "detail": "With the person, identify information to request and who they choose to contact. A specific service is not guaranteed merely because someone is eligible for a program."
+      },
+      {
+        "title": "Review and follow up",
+        "detail": "Under the New York ACCES-VR example, the person chooses how to develop the employment plan and the counselor reviews and approves it. Other programs have their own rules."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the questions each counselor helps address",
+    "summary": "Both roles can discuss career goals. The deliverable, decision maker and preparation depend on the setting and assigned work.",
+    "roleAColumn": "Education and career counselor",
+    "roleBColumn": "Rehabilitation counselor",
+    "expandButtonLabel": "Show 4 more rows: collaboration, entry, decisions and fit",
+    "collapseButtonLabel": "Hide 4 rows: collaboration, entry, decisions and fit",
+    "rows": [
+      {
+        "id": "question",
+        "dimension": "Main question",
+        "roleA": "Which education or career option fits the person’s goals, course requirements and deadlines? The focus differs among a school counselor, college advisor and career-service role.",
+        "roleB": "What supports could help a person with a disability pursue their own employment, education or independent-living goal? The service and setting determine the actual work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "deliverable",
+        "dimension": "Work product",
+        "roleA": "A career plan, course comparison, program application checklist or advising note can organize options and next actions. The individual decides what to pursue.",
+        "roleB": "A rehabilitation plan or coordinated service steps can document the person’s goal, agreed services and follow-up within the counselor’s role and the program’s rules.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Materials and tools",
+        "roleA": "A course catalog, internship posting, calendar, deadline list and approved advising notes help compare choices. Check who owns the final credit decision.",
+        "roleB": "An individualized employment plan, accessible communication options, assistive equipment information and authorized case records can support planning. Do not infer access to a record from a job title.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Workplaces and real costs",
+        "roleA": "School counselors can work in elementary and secondary schools; career counselors and advisors can work in colleges and other career-service settings. A school calendar, repeated deadline checks and competing student needs can leave less time for longer conversations. Ask how appointments and follow-up are distributed.",
+        "roleB": "Rehabilitation counselors work in settings including state vocational rehabilitation agencies and individual and family services. A Washington State vocational rehabilitation posting describes a full-time district-office position working with people with disabilities seeking jobs. Provider coordination and documentation can reduce uninterrupted client time; ask about travel and the particular assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "collaboration",
+        "dimension": "Collaboration",
+        "roleA": "With the person’s permission and under institutional rules, an advisor may coordinate with faculty, admissions or career services about course and application requirements.",
+        "roleB": "A rehabilitation counselor may coordinate with the individual and, as appropriate, providers or employers. A requested contact or disclosure needs the relevant authorization and the person’s informed choice.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry requirements",
+        "roleA": "A state school counseling credential applies to specified school roles; college and career-advising jobs can have different requirements. Verify the particular position.",
+        "roleB": "Education, supervision, certification and licensure depend on the position, services and state. A rehabilitation counselor title alone does not prove a clinical license is required or held.",
+        "defaultVisible": false
+      },
+      {
+        "id": "decision",
+        "dimension": "Decision boundaries",
+        "roleA": "An advisor can explain course or internship options but does not automatically approve academic credit or a workplace accommodation. Identify the program’s decision maker.",
+        "roleB": "A counselor can help explore supports but the title does not itself approve a workplace accommodation or authorize unrestricted clinical practice. Identify the program and employer processes.",
+        "defaultVisible": false
+      },
+      {
+        "id": "change",
+        "dimension": "Transfer and fit",
+        "roleA": "Practice comparing programs and asking neutral questions about a person’s priorities. Ask whether the actual position offers substantive advising as well as administrative tasks.",
+        "roleB": "Practice organizing a fictional plan and a follow-up without making a diagnosis. Compare the role’s supervision, service coordination and required qualifications with your goals.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two internships and an unanswered access question",
+    "summary": "This fictional case separates a program credit decision, an access inquiry and any rehabilitation service plan.",
+    "triggerLabel": "Before Friday: ",
+    "triggerBody": "Site A conflicts with a required Tuesday class. Site B has a Thursday schedule, but entrance access is unconfirmed. Credit for both sites is unknown and applications close Friday. In this practice case the student chooses whether to contact the site or authorize someone else to ask, and the program advisor decides credit eligibility.",
+    "triggerCaveat": "The sites and authority assignments are editorial. Actual credit, employment and service decisions follow the relevant institution and program.",
+    "rows": [
+      {
+        "stage": "Check the program",
+        "roleLabel": "Education and career counselor",
+        "tone": "roleA",
+        "verifiedFacts": "A conflicts with a required class; B has a different schedule. Both applications close Friday.",
+        "openGaps": "Neither site’s credit eligibility has been established.",
+        "actionAndApproval": "Help the student list the credit questions for both sites and the scheduling question for A. In this scenario the program advisor determines credit; the student chooses the next contact."
+      },
+      {
+        "stage": "Check the access question",
+        "roleLabel": "Rehabilitation counselor",
+        "tone": "roleB",
+        "verifiedFacts": "B’s entrance access is unknown. No specific support has been approved.",
+        "openGaps": "The entrance and route to the work area have not been confirmed; the person has not authorized disclosure.",
+        "actionAndApproval": "Ask the person which details they want checked and who they choose to contact. Do not share personal information without required authorization or claim that an accommodation has been approved."
+      },
+      {
+        "stage": "Review and follow up",
+        "roleLabel": "Student, program advisor and assigned counselor",
+        "tone": "roleB",
+        "verifiedFacts": "The student has two options and outstanding questions before the deadline.",
+        "openGaps": "Credit, access and any service plan decision remain open.",
+        "actionAndApproval": "The designated program advisor decides credit in this case; the person decides which option to pursue. If an ACCES-VR plan is used, its counselor reviews and approves the plan. Record an owner and a pre-Friday check-in; missing approvals or responses remain open."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A complete next-step handoff",
+    "recoveryAcceptanceCriteria": "The student has the credit decision or a named unresolved question for each site, a chosen contact for access details and a pre-deadline check-in. Any service plan follows the program’s own review; unconfirmed access or a missing decision is not marked complete.",
+    "defenseLayerNote": "An academic credit decision is not an access determination. Eligibility for a rehabilitation program does not guarantee a particular service."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and credential questions",
+    "summary": "The national category for education and career counselors combines several roles. Check the specific appointment and services when comparing offers.",
+    "salaryHeading": "May 2025 national annual wages",
+    "salaryBody": "The national distributions overlap: the rehabilitation counselor 75th percentile exceeds the education and career counselor 25th percentile. Annual 10th, 25th, median, 75th and 90th percentiles were $45,020, $51,270, $64,330, $82,870 and $104,770 for educational, guidance and career counselors and advisors, and $35,060, $38,770, $46,850, $59,260 and $77,170 for rehabilitation counselors. The first is a combined occupational category, not a separate wage estimate for each school, college or career role. Its median is $17,480 higher, a descriptive group difference that does not predict an individual’s offer. May 2025 OEWS measures straight-time gross wages for covered wage and salary employees; self-employed workers, overtime premiums and employer benefit costs are excluded.\n\nA San Jose Unified 2026–27 substitute school counselor posting lists $225–$350 per day for part-time assignments without promising annual days. A Washington State vocational rehabilitation counselor posting lists $4,300–$6,708 monthly and $51,600–$80,496 annually for a full-time position. These different-location examples illustrate pay structures, not a matched-offer comparison or guaranteed starting pay. To compare real offers over the same 12 months, multiply an actual daily rate by guaranteed paid days and add only separately guaranteed cash; compare that total with the written salary for the stated appointment dates. Put benefits, travel costs and uncertain extra days in separate columns. If paid days or continuation are not guaranteed, mark the total unknown rather than treating a hypothetical schedule as an offer.\n\nOver the first 60 months compare tuition after aid, fees, supervised placement costs, actual paid work, borrowing interest and the time until the target credential or role is available. Account for unpaid gaps and do not count a stipend twice or assume a job lasts five years. Separate the state school credential, the specific rehabilitation job and any clinical license requirements before paying for a program. A cash-flow estimate cannot promise admission, a particular service role or future earnings.",
+    "certs": [
+      {
+        "name": "United States: role and setting",
+        "officialScope": "BLS describes school counseling credentials as state-dependent and notes that rehabilitation counseling licensing requirements vary by state and type of services.",
+        "workplaceBoundary": "A school counselor credential is not the same as a mental-health counseling license. A rehabilitation title alone does not establish a particular clinical license requirement.",
+        "verificationTips": "Match the advertised duties and service setting to the relevant state authority before choosing a program.",
+        "officialLinks": [
+          {
+            "label": "BLS school and career counselors",
+            "href": "https://www.bls.gov/ooh/community-and-social-service/school-and-career-counselors.htm"
+          },
+          {
+            "label": "BLS rehabilitation counselors",
+            "href": "https://www.bls.gov/ooh/community-and-social-service/rehabilitation-counselors.htm"
+          }
+        ]
+      },
+      {
+        "name": "California school counseling",
+        "officialScope": "The California-prepared clear school counseling credential pathway includes a bachelor’s degree, at least 48 semester units in a Commission-approved postbaccalaureate school counseling program including practicum, and program recommendation.",
+        "workplaceBoundary": "This is a school counseling credential pathway; it is not a universal qualification for every college advisor or rehabilitation position.",
+        "verificationTips": "Read the full pathway and confirm the exact job, authorization and preparation program with the Commission.",
+        "officialLinks": [
+          {
+            "label": "California PPS school counseling",
+            "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-606c/"
+          }
+        ]
+      },
+      {
+        "name": "New York certification and licensure",
+        "officialScope": "New York lists school counselor as a distinct pupil personnel service certificate title. Its professional licensing office separately describes mental health counselor licensing requirements.",
+        "workplaceBoundary": "A school certificate and a mental-health counseling license have different scopes. Do not assume every vocational rehabilitation job requires the latter.",
+        "verificationTips": "Identify the actual services and setting, then check the school certificate or professional license authority as appropriate.",
+        "officialLinks": [
+          {
+            "label": "NYSED pupil personnel service",
+            "href": "https://www.nysed.gov/teaching-initiatives/pupil-personnel-service"
+          },
+          {
+            "label": "NYSED mental health counseling license",
+            "href": "https://www.op.nysed.gov/professions/mental-health-counselors/license-requirements"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the job and its authority",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Advising",
+        "question": "Which education and career decisions will I help with, and who confirms credit or program eligibility?"
+      },
+      {
+        "label": "Rehabilitation",
+        "question": "Which services, supervision, credentials and plan approval responsibilities apply in this position?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Try an activity and check the job conditions",
+    "summary": "Use fictional people and public documents. Interest in helping is useful to explore, but the actual role and authorization matter.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "compare",
+        "track": "roleA",
+        "label": "Compare program options",
+        "summary": "Use two public occupation profiles to list a work task and a preparation question for each. Separate what the source says from the person’s preference.",
+        "interviewQuestions": [
+          "How does this office help clients compare options rather than choose for them?"
+        ]
+      },
+      {
+        "id": "plan",
+        "track": "roleB",
+        "label": "Map a plan process",
+        "summary": "Read the New York ACCES-VR plan policy and draw a fictional handoff among the individual, counselor and service provider. Mark which decision remains open.",
+        "interviewQuestions": [
+          "Who reviews the plan and how does the individual exercise choice?"
+        ]
+      },
+      {
+        "id": "contact",
+        "track": "roleB",
+        "label": "Ask an access question",
+        "summary": "Draft questions about an invented work site’s entrance and route without requesting personal medical details or claiming that an accommodation is approved.",
+        "interviewQuestions": [
+          "How are access questions and follow-up assigned in this program?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "appointments",
+        "track": "roleA",
+        "label": "Appointments and deadlines",
+        "summary": "Ask how many appointments, program checks and follow-ups fit in a workweek and what administrative support is available.",
+        "interviewQuestions": [
+          "How much time is scheduled for follow-up after an advising meeting?"
+        ]
+      },
+      {
+        "id": "caseload",
+        "track": "roleB",
+        "label": "Coordination and supervision",
+        "summary": "Ask about caseload, documentation, supervision, provider response times and travel. A plan can remain open when a required decision or response is missing.",
+        "interviewQuestions": [
+          "How are complex cases supervised and how are unresolved provider questions tracked?"
+        ]
+      },
+      {
+        "id": "preparation",
+        "track": "roleA",
+        "label": "Credential costs and schedule",
+        "summary": "Compare program tuition, practicum, supervised work and state requirements for the specific school or rehabilitation role.",
+        "interviewQuestions": [
+          "Which credential or license is required for the duties in this opening?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who decides the next step, who follows up, and what information may be shared?"
+    ],
+    "crossTrackNote": "The person’s career goal can connect both roles. Academic credit, program services and workplace accommodation follow separate processes.",
+    "offlinePrintHint": "Bring a fictional plan or comparison and one role-specific question to a professional conversation."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Choose the question you want to investigate.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore interests in helping, planning and inquiry.",
+        "purposeHint": "Use it to identify activities to try.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, style and conditions.",
+        "purposeHint": "Use it to compare appointments, coordination and follow-up.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare two careers",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another occupation",
+        "description": "Compare another advising or counseling occupation.",
+        "purposeHint": "Use it when another role is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare questions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Record your employer questions",
+        "description": "Record your questions about duties, credentials and supervision.",
+        "purposeHint": "Use it before discussing an opening.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Educational, Guidance, and Career Counselors and Advisors",
+        "href": "/en/career/jobs/educational-guidance-and-career-counselors-and-advisors"
+      },
+      {
+        "label": "Rehabilitation Counselors",
+        "href": "/en/career/jobs/rehabilitation-counselors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare counselor pay offers?",
+      "answer": "Pay can be a daily assignment rate or a salary over a defined period. One San Jose Unified substitute school counselor posting lists $225–$350 per day without promising annual days; a Washington State vocational rehabilitation counselor posting lists $4,300–$6,708 monthly for a full-time position. These are different-location examples, not comparable offers. For real same-location, similar-level offers, multiply the actual daily rate by guaranteed paid days and compare that fixed cash with the written salary over the same 12 months; list benefits, travel and uncertain extra assignments separately. Ask how education, credentials, supervision or duties affect pay grade and progression, and whether an entry role provides substantive advising or service planning rather than only indefinite administrative processing."
+    },
+    {
+      "id": "careers",
+      "question": "Can both roles discuss careers?",
+      "answer": "Yes. An education or career advisor can help compare programs and career options; a rehabilitation counselor can work with a person with a disability on an employment goal and possible supports. The job description and program determine the actual duties."
+    },
+    {
+      "id": "credential",
+      "question": "Do both roles need the same credential?",
+      "answer": "No single credential covers every setting. A state school counseling credential and a mental-health counseling license are different. Rehabilitation counselor requirements also depend on the services and state. Check the actual position, its duties and the relevant issuing authority."
+    },
+    {
+      "id": "accommodation",
+      "question": "Does a rehabilitation counselor approve a workplace accommodation?",
+      "answer": "The title alone does not establish that authority. A counselor can help the person identify access questions or possible supports. The individual and employer use the relevant workplace process; a proposed support is not automatically an approved accommodation."
+    },
+    {
+      "id": "transition",
+      "question": "Can an advisor move into rehabilitation counseling?",
+      "answer": "Interviewing and planning experience may transfer, but it does not itself establish eligibility. Compare the destination job’s required degree, supervised experience, certification and licensing with your qualifications and state rules."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A calendar can organize deadlines and a document tool can format a checklist from non-sensitive material. A person still needs to verify the information, discuss the individual’s preferences and act within the role’s authority. Do not put personal case information into an unapproved tool; a generated plan does not approve services or an accommodation."
+    },
+    {
+      "id": "try",
+      "question": "How can I explore without counseling real clients?",
+      "answer": "Compare public occupation profiles, draft a fictional question list or map the public New York plan process. These exercises practice organizing information without requesting private records, diagnosing someone or claiming to provide counseling."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build an advising or rehabilitation-planning portfolio",
+    "summary": "Choose a track using public BLS occupation profiles, New York ACCES-VR plan policy and the federal ADA employment guide linked below. Use fictional people; these activities are not counseling, eligibility decisions or prescriptions.",
+    "tracks": [
+      {
+        "id": "advising",
+        "title": "Education and career advising track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the BLS school and career counselors profile. Make a two-column source note distinguishing a school counselor task from a career advisor task, then write two questions about how a specific employer divides the work."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Choose two publicly available BLS occupation profiles. Make a one-page comparison of their tasks, typical entry education and the date of each source. Mark anything an actual training program would need to confirm."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the public BLS profiles to draft a fictional advising handout with two career options, one work task and one preparation question for each. Ask a reader whether source facts and the fictional person’s preferences are clearly separated."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a fictional application calendar for two educational options using invented deadlines and stated assumptions. Identify the decision maker for credit, one unresolved question for each option and a follow-up owner; do not represent the invented dates as real openings."
+          }
+        ]
+      },
+      {
+        "id": "rehabilitation",
+        "title": "Rehabilitation counseling track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the New York ACCES-VR plan policy. Draw a process map distinguishing an individual’s plan-development choices, counselor review and approval, and a service provider’s later role. Cite the policy and mark details that vary by program."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the federal ADA employment guide. Create a fictional accessibility question sheet with five observable questions about a work site and a separate column for who can answer each; do not decide an accommodation or ask for medical records."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the BLS rehabilitation counselor profile to make a task and setting comparison: identify two reported duties, one preparation question and one boundary that requires a state-specific answer. Cite the source and avoid treating every duty as universal."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble a fictional coordination note with a person’s stated goal, a chosen contact, the minimum information they authorize for sharing and a follow-up owner. Keep services pending until the correct decision maker approves them; use no real case data."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupation tasks and preparation",
+      "links": [
+        {
+          "label": "O*NET education and career counselors",
+          "href": "https://www.onetonline.org/link/summary/21-1012.00"
+        },
+        {
+          "label": "O*NET rehabilitation counselors",
+          "href": "https://www.onetonline.org/link/summary/21-1015.00"
+        },
+        {
+          "label": "BLS school and career counselors",
+          "href": "https://www.bls.gov/ooh/community-and-social-service/school-and-career-counselors.htm"
+        },
+        {
+          "label": "BLS rehabilitation counselors",
+          "href": "https://www.bls.gov/ooh/community-and-social-service/rehabilitation-counselors.htm"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 national employee wages and employer examples",
+      "links": [
+        {
+          "label": "Education and career counselor wages",
+          "href": "https://www.onetonline.org/link/localwages/21-1012.00"
+        },
+        {
+          "label": "Rehabilitation counselor wages",
+          "href": "https://www.onetonline.org/link/localwages/21-1015.00"
+        },
+        {
+          "label": "OEWS methods, page 4",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        },
+        {
+          "label": "San Jose Unified substitute counselor posting",
+          "href": "https://www.edjoin.org/Home/JobPosting/2284971"
+        },
+        {
+          "label": "Washington State vocational rehabilitation counselor posting",
+          "href": "https://www.governmentjobs.com/careers/washington/jobs/newprint/5434889"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "State credentials and licenses",
+      "links": [
+        {
+          "label": "California school counseling credential",
+          "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-606c/"
+        },
+        {
+          "label": "NYSED pupil personnel service",
+          "href": "https://www.nysed.gov/teaching-initiatives/pupil-personnel-service"
+        },
+        {
+          "label": "NYSED mental health counselor license",
+          "href": "https://www.op.nysed.gov/professions/mental-health-counselors/license-requirements"
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "Individualized employment plan example",
+      "links": [
+        {
+          "label": "NY ACCES-VR plan policy",
+          "href": "https://www.acces.nysed.gov/vr/20600-individualized-plan-employment-policy-and-procedure"
+        }
+      ]
+    },
+    {
+      "id": "ada",
+      "title": "Employment access guide",
+      "requiresPlugin": "thirtyDay",
+      "links": [
+        {
+          "label": "U.S. DOJ ADA guide for job seekers",
+          "href": "https://www.ada.gov/resources/employment-seeking-guide/"
+        }
+      ]
+    }
+  ],
+  "desktopExercise": {
+    "sectionTitle": "One internship decision, two counseling contributions",
+    "summary": "Choose one track. This is a fictional planning exercise, not counseling or an eligibility decision.",
+    "publicLinksHeading": "Public materials: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "New York ACCES-VR individualized employment plan",
+        "href": "https://www.acces.nysed.gov/vr/20600-individualized-plan-employment-policy-and-procedure",
+        "note": "Read the plan components and options for developing the plan."
+      }
+    ],
+    "factSummaryHeading": "Offline internship card: ",
+    "factSummarySegments": [
+      {
+        "text": "A student wants an internship that could count toward a program. Site A offers relevant work but conflicts with a required Tuesday class. Site B offers relevant work on Thursday, but entrance access is unconfirmed. Credit eligibility for both sites is unknown. Both applications close Friday."
+      },
+      {
+        "text": "Practice case: the student is already eligible for the New York vocational rehabilitation program but no specific service has been approved. The student has not authorized either counselor to share personal information with a site. ACCES-VR says the individual may choose how to develop an individualized employment plan; the counselor reviews and approves the plan. The practice case does not establish a disability, diagnosis or service entitlement."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Compare education and career options",
+      "instruction": "Write an action note identifying the schedule conflict, a credit check for each site and a pre-deadline follow-up. Use the public plan policy to distinguish the student’s choice from the rehabilitation counselor’s plan approval."
+    },
+    "taskB": {
+      "title": "Track B: Organize rehabilitation questions",
+      "instruction": "Write an action note naming two access details to verify, who can seek them and a pre-deadline follow-up. Use the public policy to identify the individual’s plan-development choice and who reviews and approves the plan."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common items and both items for your track.",
+    "rubricItems": [
+      "Common: Preserve the Friday deadline and unknown credit and access facts; do not declare a site or service approved.",
+      "Common: Use the policy to distinguish the individual’s choices from the rehabilitation counselor’s plan approval.",
+      "Track A: Flag the Tuesday class conflict and identify a credit check for each site.",
+      "Track A: Name an owner and a check-in before Friday, leaving the final choice with the student.",
+      "Track B: Ask about the entrance and route to the work area without assuming accessibility.",
+      "Track B: Let the student choose the contact and what to share, with a pre-Friday follow-up; do not diagnose."
+    ],
+    "sampleAnswerALabel": "Education and career sample: ",
+    "sampleAnswerA": "Site A conflicts with the required Tuesday class. Ask the program advisor whether the schedule can change and whether A meets the credit requirements; ask the advisor the same credit question for B. Entrance access and credit remain unknown. The student can send the questions and check back Thursday before Friday’s deadline. The student chooses among the options and how to develop the employment plan; the ACCES-VR counselor reviews and approves that plan. Neither site nor a specific service is approved by this note.",
+    "sampleAnswerBLabel": "Rehabilitation sample: ",
+    "sampleAnswerB": "Ask the student what entrance and route-to-work-area details would help them evaluate B. The student can contact the site or choose someone to ask, and decides what personal information, if any, to share. Record the chosen contact and check back Thursday before Friday’s deadline. Credit and access are still unknown, and no service is approved. Under the ACCES-VR policy, the individual chooses how to develop the plan; the counselor reviews and approves it. This information does not diagnose anyone."
+  }
+}

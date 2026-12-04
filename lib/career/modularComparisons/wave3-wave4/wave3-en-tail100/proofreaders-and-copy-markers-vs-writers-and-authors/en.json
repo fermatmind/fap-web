@@ -1,0 +1,579 @@
+{
+  "pairId": "proofreaders-and-copy-markers-vs-writers-and-authors",
+  "locale": "en",
+  "title": "Proofreaders and Copy Markers vs. Writers and Authors: Would You Flag the Error or Rewrite the Claim?",
+  "description": "Compare proofreading and writing through correction authority, original research, U.S. wages and a five-minute source-and-proof exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A caption gives one number and the paragraph gives another. The proofreader compares both against approved copy and records the discrepancy so the right person can resolve it. The writer checks the original evidence and revises the meaning of the passage if needed. Choose proofreading if you like close comparison and catching small errors in material that is almost ready. Choose writing if you want to develop what a piece says, research its sources and defend the changes that make it work. A job opening can combine the skills, so ask whether you own final corrections, new copy or early editorial decisions.",
+    "roleA": {
+      "badgeTitle": "Proofreaders and Copy Markers",
+      "riasecLabel": "Holland CAI",
+      "aliases": "Proofreader, Copy Marker",
+      "keywords": "Page proof, correction marks, house style"
+    },
+    "roleB": {
+      "badgeTitle": "Writers and Authors",
+      "riasecLabel": "Holland AEC",
+      "aliases": "Writer, Author, Content Writer",
+      "keywords": "Brief, source research, manuscript revision"
+    },
+    "interviewBoundaryTitle": "Ask who owns the work",
+    "interviewBoundaryQuestions": [
+      "Would I work on approved proofs or also rewrite and fact-check copy, and who signs off on substantive changes?",
+      "Would I originate research and drafts, or mostly revise material already approved by an editor?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests in work activities. Choose tasks to explore from them. Qualifications and work performance depend on other evidence."
+  },
+  "topology": {
+    "title": "A correction and a revision travel through different records",
+    "summary": "The page proof should match the intended copy. A change to meaning needs evidence and editorial approval before it becomes the new approved copy.",
+    "ariaLabel": "A correction and a revision travel through different records",
+    "leftZoneTitle": "Proofreaders and Copy Markers",
+    "leftSteps": [
+      {
+        "title": "Read the proof and reference",
+        "detail": "Identify the issue, exact location and version. Compare the laid-out material with the approved text and house style."
+      },
+      {
+        "title": "Mark or query",
+        "detail": "Use the assigned proof markup for a supported correction. Record a query if both versions repeat a disputed fact."
+      },
+      {
+        "title": "Recheck the return",
+        "detail": "Compare the updated proof against the approved revision. Check adjacent units, captions and references for missed instances."
+      }
+    ],
+    "centerZoneTitle": "Source, approved text and next proof",
+    "upperBridge": {
+      "title": "From proof to author",
+      "line1": "Send exact wording, location and reference version.",
+      "line2": "Leave unresolved source questions visible."
+    },
+    "lowerBridge": {
+      "title": "From author to proof",
+      "line1": "Return the approved corrected wording with its source.",
+      "line2": "Check each appearance in the next proof."
+    },
+    "rightZoneTitle": "Writers and Authors",
+    "rightSteps": [
+      {
+        "title": "Define the reader’s question",
+        "detail": "Read the brief, select evidence and decide what the text needs to say."
+      },
+      {
+        "title": "Write and verify",
+        "detail": "Make a draft, cite the source and resolve factual questions with the editor."
+      },
+      {
+        "title": "Revise through approval",
+        "detail": "Share the proposed revision and reason. Once it is accepted, identify the new controlling copy so production can recheck it."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "Read for the stage of work. A proofreader may share an editor’s attention to words, but the assignment can start after many decisions about scope, voice and structure are already settled.",
+    "roleAColumn": "Proofreaders and Copy Markers",
+    "roleBColumn": "Writers and Authors",
+    "expandButtonLabel": "Show Assignments to look for and Moving between roles",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "A correction log or marked proof that a production team can reproduce. It points to typographic, formatting or reference inconsistencies and records queries that need approval.",
+        "roleB": "An original draft or revision with a clear purpose, structure and support. It can be a story, article, script or other work. Evidence and factual decisions depend on the assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Tools and source material",
+        "roleA": "Page or screen proofs, PDF comments, approved copy, issue logs and a house style guide. It helps to see whether a correction introduced a new layout or wording issue.",
+        "roleB": "A brief, notes and underlying records, draft versions and editorial feedback. Tracked changes can preserve how a claim or structure changed through review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Authority",
+        "roleA": "Correct within the assigned scope and flag a substantive issue rather than silently resolving it in layout. Copy editing can be a wider assignment involving language and consistency changes before proofreading.",
+        "roleB": "Propose original wording and supported revisions. The editor, publisher or commissioning client can retain approval. Publication rights and authorship follow the arrangement, and should be discussed separately.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Work setting and trade-offs",
+        "roleA": "Production deadlines can compress rechecks and make a repetitive screen review demanding. A small correction in a caption may need to be checked in several versions. Ask about handoffs and late rounds.",
+        "roleB": "Research, drafting and revision can be spread across several deadlines. Feedback may reopen important parts of a near-finished piece. Irregular work or payment timing can matter for contract assignments.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Education and entry",
+        "roleA": "BLS lists bachelor’s-level preparation as typical in its detailed occupation table. Employers can assess accuracy with a short work sample and expect different disciplinary knowledge or production tools.",
+        "roleB": "BLS lists a bachelor’s degree as typical for many salaried writing roles. A relevant portfolio matters. Compare publication, organizational or freelance work before investing in training.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Assignments to look for",
+        "roleA": "Publishing, media and organizations with controlled documents can need proofing. Ask whether you review page proofs, data-heavy captions or multilingual layouts and whether copy-editing tasks are also assigned.",
+        "roleB": "An author may originate nonfiction or fiction, while a writer might cover organizational material, features or other assignments. Ask who supplies source access and who is responsible for the final evidence check.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Moving between roles",
+        "roleA": "Close reading helps a writer identify ambiguity and errors. Add original research, structure and sustained draft development before expecting a proofreading sample to stand for writing.",
+        "roleB": "A writer’s familiarity with sources can support proof review. Develop consistency, repeatable verification and the discipline to query rather than rewrite when the assignment is proofing.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A conflicting caption and about-to-print paragraph",
+    "summary": "This simulated publication uses an original short brief and a two-year table. The production team needs a correction it can trace.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "The proof caption says 16 and the paragraph says 61. Approved copy contains the same conflict. The brief is for the 2024 summary, and the checked source separates 2024 and 2025.",
+    "triggerCaveat": "The project’s approval sequence is part of the exercise. Practice only with the printed facts, without contacting sources or using private notes.",
+    "rows": [
+      {
+        "stage": "Write the discrepancy query",
+        "roleLabel": "Proofreader",
+        "tone": "roleA",
+        "verifiedFacts": "The conflict already exists in approved copy.",
+        "openGaps": "The assigned proofing role has no authority to choose a new factual statement.",
+        "actionAndApproval": "Log both proof locations and the source reference and request an approved revision."
+      },
+      {
+        "stage": "Check the evidence and draft a revision",
+        "roleLabel": "Writer",
+        "tone": "roleB",
+        "verifiedFacts": "The source identifies separate years and units.",
+        "openGaps": "No later figure is authorized for the 2024 brief.",
+        "actionAndApproval": "Propose revised copy with year, value, unit and source. Send it for editorial review."
+      },
+      {
+        "stage": "Approve and confirm",
+        "roleLabel": "Editor and copy desk",
+        "tone": "roleB",
+        "verifiedFacts": "An approved revision can serve as the reference for the next proof.",
+        "openGaps": "A correction requires verification in every affected location.",
+        "actionAndApproval": "Editor approves the copy. The copy desk checks the caption and paragraph and keeps a note about the checked version."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close the query only after both locations agree",
+    "recoveryAcceptanceCriteria": "The controlling copy identifies the correct year, number and unit. The next proof repeats them in both affected locations. The proofreader logs which version was checked and who approved the change.",
+    "defenseLayerNote": "A layout mismatch can be corrected from approved copy. A conflict within approved copy needs a fact query before the proof can be treated as correct."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "The two wage series are exact occupational estimates for employees. Freelance pricing and rights agreements can produce different income.",
+    "salaryHeading": "What the U.S. wage figures measure",
+    "salaryBody": "The writer 25th percentile of $58,230 falls above the proofreader median of $51,120 and below the proofreader 75th percentile of $62,390. May 2025 U.S. BLS OEWS annual p10, p25, p50, p75 and p90 are $34,510, $41,170, $51,120, $62,390 and $79,290 for Proofreaders and Copy Markers (43-9081), and $44,310, $58,230, $76,910, $101,950 and $139,870 for Writers and Authors (27-3043). Both are exact same-period national annual estimates of straight-time gross wages for covered employees. They exclude self-employed earnings, overtime premiums and benefits. The $25,790 median difference describes the distributions without establishing a switch premium.\n\nAn employee position may quote salary or hourly base and separate compensation for any additional work. A freelance agreement may quote per word, project, hour or round. The assignment should identify what time covers queries, sourcing, revisions and later use. Compare payment date and any scope change terms with the rate.\n\nMake a five-year cash comparison for similar-stage work in the same city. Include net training costs after aid, paid internships or other work, borrowing expense and the gap before regular income. Compare guaranteed hours or salary separately from anticipated freelance work, rights income or unreimbursed costs. Check what happens if projected project volume or payments arrive late.",
+    "certs": [
+      {
+        "name": "New York freelance work example",
+        "officialScope": "New York State’s Department of Labor explains written contract rights for covered freelance work under its Freelance Isn’t Free Act.",
+        "workplaceBoundary": "Coverage depends on the actual arrangement. An employee wage series, freelance contract and copyright ownership each describe a different matter.",
+        "verificationTips": "Read the current coverage conditions and ask the commissioning party to state payment and deliverable terms.",
+        "officialLinks": [
+          {
+            "label": "New York DOL freelance information",
+            "href": "https://dol.ny.gov/freelance-isnt-free-act"
+          }
+        ]
+      },
+      {
+        "name": "California freelance work example",
+        "officialScope": "California enacted the Freelance Worker Protection Act through SB 988. The sponsor’s official summary describes protections for covered freelancer agreements.",
+        "workplaceBoundary": "The law is a state and work-arrangement example. It is not an occupational qualification or a blanket statement about rights in every assignment.",
+        "verificationTips": "Check the state, status and contract coverage before using the example to compare offers.",
+        "officialLinks": [
+          {
+            "label": "California Senate explanation of SB 988",
+            "href": "https://sd11.senate.ca.gov/news/governor-newsom-signs-senator-wieners-freelance-worker-bill-law"
+          }
+        ]
+      },
+      {
+        "name": "Authorship, permission and editorial preparation",
+        "officialScope": "U.S. Copyright Office Circular 30 explains the work-made-for-hire framework. Editorial guides such as the GPO Style Manual document style conventions for specific publishing contexts.",
+        "workplaceBoundary": "The contract and relevant law determine the rights arrangement. A style guide and correction authority do not assign copyright.",
+        "verificationTips": "Ask who can approve changes, who owns the final work and what reuse or publication rights are described in the contract.",
+        "officialLinks": [
+          {
+            "label": "U.S. Copyright Office Circular 30",
+            "href": "https://www.copyright.gov/circs/circ30.pdf"
+          },
+          {
+            "label": "U.S. GPO Style Manual",
+            "href": "https://www.govinfo.gov/collection/gpo-style-manual"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to check before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Do work samples need final proof corrections or original draft research?"
+      },
+      {
+        "label": "Revision terms",
+        "question": "How many rounds and changes are included and who authorizes extra work?"
+      },
+      {
+        "label": "Rights and cost",
+        "question": "How are payment dates, attribution and permission to reuse the work documented?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolio",
+    "title": "Four weeks with original prose and public style references",
+    "summary": "Use text you wrote or synthetic notes. Give another person enough material to verify each independent deliverable.",
+    "tracks": [
+      {
+        "id": "plan-1",
+        "title": "Proofreading track",
+        "badge": "Marking and recheck",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Write an original 120-word bulletin with two captions. Create a designated approved copy and a second layout with five marked-up differences. Give a reviewer an answer key linked to the controlling version."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use entries from the GPO or NPS editorial guide to build a style sheet for an invented newsletter. Show three checked conventions and two genuine exceptions to the document’s local style."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use two synthetic tables and draft a mistake register for four figure labels. Classify each discrepancy as correction, query or supported alternative. A reader can reproduce the classification."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a recheck note for three original document versions. Trace which defects were fixed and mark one issue introduced in a later proof without overwriting the earlier records."
+          }
+        ]
+      },
+      {
+        "id": "plan-2",
+        "title": "Writing track",
+        "badge": "Research and revision",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read a public agency page about a service and write a short audience brief. Cite four facts and record one unanswered question next to the wording it affects."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write an original 250-word feature using two public records. Identify the main statement, one supporting example and the source of every number."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft two openings for an original explanation to different audiences. Annotate why the same source supports each version and where the intended readers’ needs differ."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Produce a revised standalone article after a reader’s feedback. Attach a short source-and-revision memo explaining three retained changes and one rejected change."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Try the work behind the job title",
+    "summary": "Practice a skill, then check whether the responsibilities and schedule of a specific opening fit.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Trace an exact correction",
+        "summary": "Locate the error in the proof and identify its controlling reference.",
+        "interviewQuestions": [
+          "How does your team record and recheck changes?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Write a supported claim",
+        "summary": "Use a precise fact, source and qualifier.",
+        "interviewQuestions": [
+          "Who decides whether a proposed factual revision can go live?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Read a brief",
+        "summary": "Clarify whether you are checking an approved file or developing new material.",
+        "interviewQuestions": [
+          "What kind of artifact will I be expected to submit?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Deadline shape",
+        "summary": "Proof rounds and draft deadlines can require different work rhythms.",
+        "interviewQuestions": [
+          "When do reviews arrive and which work is paid?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Contract and reuse",
+        "summary": "Check terms for assignments and publication rights.",
+        "interviewQuestions": [
+          "What happens when work expands beyond the agreed scope?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Growth into analysis",
+        "summary": "A narrow production role may not provide source research or substantive editing.",
+        "interviewQuestions": [
+          "How do people move toward the kind of decisions I want to own?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Would I work on approved proofs or also rewrite and fact-check copy, and who signs off on substantive changes?",
+      "Would I originate research and drafts, or mostly revise material already approved by an editor?"
+    ],
+    "crossTrackNote": "Work samples describe skill and interest. Compare the actual contract and review process separately.",
+    "offlinePrintHint": "Use a synthetic markup or original writing sample when you ask how a team handles review."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a caption and a body line",
+    "summary": "Choose one track. Read one minute, write three, and check one. The entire publication and source table are synthetic and included below.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "The final proof P2 has a caption saying 16 and a paragraph saying 61. Approved copy C3 repeats the conflict. The brief expressly describes the 2024 program. Source table T1 labels 2024 as 16 registered sessions and 2025 as 61 registered sessions. It does not give participant counts or outcomes."
+      },
+      {
+        "text": "The writer can propose a sourced revision. The editor approves the controlling copy by 3 p.m. Thursday. The copy desk then checks both locations in the next proof, due 4 p.m. Thursday. Until the revision is approved, preserve the query and keep the number conflict open."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "GPO style manual overview",
+        "href": "https://www.govinfo.gov/collection/gpo-style-manual"
+      },
+      {
+        "label": "Digital.gov editorial style guides",
+        "href": "https://digital.gov/resources/style-guides-by-government-agencies/"
+      }
+    ],
+    "taskA": {
+      "title": "A. Log the proof discrepancy",
+      "instruction": "Identify both locations, both versions and the source context. Give the editor the proposed correction without treating it as final. State both deadlines and outstanding unknowns."
+    },
+    "taskB": {
+      "title": "B. Draft a source-aware author revision",
+      "instruction": "Give approved-brief wording for both locations, separate the two-year values and name what the source cannot show. State the required editorial and proof review."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass by meeting every Common check and every check for your selected track.",
+    "rubricItems": [
+      "Common: Cite P2, C3, T1, the 2024 scope and the separate 2025 value.",
+      "Common: Give editor approval by 3 and proof recheck by 4 Thursday.",
+      "Track A: Record caption 16 and body 61 and keep the query open.",
+      "Track A: Propose a 2024 correction with the right unit without silently changing approved copy.",
+      "Track B: Supply consistent caption and body wording for 2024.",
+      "Track B: Preserve participant counts and outcomes as unknown."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "P2 and approved C3 have caption 16 and body 61. T1 supports 16 registered sessions for 2024 and 61 for 2025. The 2024 brief needs the 2024 figure, but I would log the conflicting locations and keep the query open pending editor approval by 3 p.m. Thursday. Neither count describes participants or outcomes. The copy desk checks both places against the approved revision by 4 p.m. Thursday.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "In P2 and C3 the caption uses 16 and the paragraph uses 61. T1 gives 16 registered sessions for 2024 and 61 for 2025. For this 2024 brief, propose caption ‘2024: 16 registered sessions’ and body ‘The 2024 program registered 16 sessions.’ Participant counts and outcomes are unknown. I would leave the issue open until editor approval by 3 p.m. Thursday and route the approved revision to the copy desk for recheck by 4 p.m. Thursday."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Save one example of a fact query, a controlling source or an original revision to help decide which kind of work you want to show employers.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Proofreaders and Copy Markers",
+        "href": "/en/career/jobs/proofreaders-and-copy-markers"
+      },
+      {
+        "label": "Writers and Authors",
+        "href": "/en/career/jobs/writers-and-authors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "diff",
+      "question": "Is proofreading the same as copy editing?",
+      "answer": "Proofreading generally checks material near production against an approved reference and presentation standards. Copy editing can reach wording, consistency and style earlier in the process. The vacancy or contract defines the actual scope."
+    },
+    {
+      "id": "query",
+      "question": "Should a proofreader correct a disputed statistic?",
+      "answer": "Open a query when approved copy conflicts with its source. The writer checks the source and proposes a revision. The designated editor approves the factual change in the controlled version. The proofreader records that decision and checks that the next proof carries the approved change."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare freelance and employed offers?",
+      "answer": "Line up base pay or project price, time, revisions, expenses and rights. Check whether higher levels give you more editorial judgment or only volume. Compare similar work in the same city and at a similar stage using guaranteed income and true costs. Freelance revenue and employee wages use different scopes."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "Tracked changes and document tools help surface differences. Approved language tools can suggest possible corrections or draft wording. The writer and editor still verify source, permission and meaning, and the proofreader checks what was approved in the returned proof."
+    },
+    {
+      "id": "rights",
+      "question": "Does an author always own a commissioned piece?",
+      "answer": "Rights depend on the relationship, contract and relevant law. Copyright Office guidance describes work-made-for-hire conditions. Ask for the actual rights and permission language when accepting an assignment."
+    },
+    {
+      "id": "portfolio",
+      "question": "What should I show an employer?",
+      "answer": "A proofing sample can show an issue log and a checked return. A writing sample can show original work, source support and a substantive revision. Use owned, public or properly permitted material."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "career",
+      "title": "U.S. occupations and wages",
+      "links": [
+        {
+          "label": "O*NET proofreading",
+          "href": "https://www.onetonline.org/link/summary/43-9081.00#Tasks"
+        },
+        {
+          "label": "O*NET writing",
+          "href": "https://www.onetonline.org/link/summary/27-3043.00#Tasks"
+        },
+        {
+          "label": "Proofreader wage estimates",
+          "href": "https://www.onetonline.org/link/localwages/43-9081.00"
+        },
+        {
+          "label": "Writer wage estimates",
+          "href": "https://www.onetonline.org/link/localwages/27-3043.00"
+        },
+        {
+          "label": "BLS writers and authors",
+          "href": "https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm"
+        },
+        {
+          "label": "BLS education and projections",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "May 2025 OEWS tables",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "label": "BLS wage methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "state",
+      "title": "Rights and freelance sources",
+      "links": [
+        {
+          "label": "New York DOL freelance coverage",
+          "href": "https://dol.ny.gov/freelance-isnt-free-act"
+        },
+        {
+          "label": "California SB 988 official summary",
+          "href": "https://sd11.senate.ca.gov/news/governor-newsom-signs-senator-wieners-freelance-worker-bill-law"
+        },
+        {
+          "label": "U.S. Copyright Office work made for hire",
+          "href": "https://www.copyright.gov/circs/circ30.pdf"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Editorial and review examples",
+      "links": [
+        {
+          "label": "GPO Style Manual",
+          "href": "https://www.govinfo.gov/collection/gpo-style-manual"
+        },
+        {
+          "label": "NPS Editorial Style Guide",
+          "href": "https://www.nps.gov/subjects/hfc/hfc-editorial-style-guide.htm"
+        },
+        {
+          "label": "Digital.gov agency style guides",
+          "href": "https://digital.gov/resources/style-guides-by-government-agencies/"
+        },
+        {
+          "label": "Microsoft Track Changes",
+          "href": "https://support.microsoft.com/en-us/office/track-changes-in-word-197ba630-0f5f-4a8e-9a77-3712475e806a"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,712 @@
+{
+  "pairId": "computer-systems-analysts-vs-database-administrators",
+  "locale": "en",
+  "title": "Computer Systems Analysts vs. Database Administrators: Fix the Workflow or Prove the Database Can Recover?",
+  "shortTitle": "Computer Systems Analysts vs. Database Administrators",
+  "description": "Compare systems analysts and DBAs through a failed save, user acceptance, database recovery, support rotations, and May 2025 wage percentiles.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A hospital scheduler clicks Save on a shift change and never sees a confirmation. Someone needs to find out which staff and steps are affected, and someone needs to prove what the database kept and can recover. A computer systems analyst documents expected workflow outcomes and user acceptance testing. A database administrator maintains the database service, evaluates capacity and performance, and establishes recovery evidence. If you want to improve what staff can do, start with systems analysis. If service health and a recovery test are more interesting, examine DBA duties and support hours.",
+    "roleA": {
+      "badgeTitle": "Computer Systems Analysts",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Business Systems Analyst, Applications Analyst, IT Systems Analyst",
+      "keywords": "Business Systems Analyst · workflow acceptance · Azure DevOps"
+    },
+    "roleB": {
+      "badgeTitle": "Database Administrators",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Database Administrator (DBA), Database Coordinator, Database Administration Manager",
+      "keywords": "PostgreSQL · point-in-time recovery · maintenance · monitoring"
+    },
+    "interviewBoundaryTitle": "Ask what a failed save would put on your desk",
+    "interviewBoundaryQuestions": [
+      "Would I coordinate user acceptance testing for shift updates, and who accepts the application behavior?",
+      "Would I have to verify backups or recovery, and what does an after-hours rotation expect from the DBA?"
+    ],
+    "riasecBoundaryNote": "Holland ICR and CIE describe occupational interest patterns. Compare them with work you want to try. A badge cannot establish the skill or authorization to administer a database."
+  },
+  "topology": {
+    "title": "Follow one write from user to stored record",
+    "summary": "A retry can create a second shift record when the first save succeeded without a visible confirmation. Require a workflow expectation and separately track what the database can prove about the period.",
+    "ariaLabel": "Three steps for each job and two handoffs between them.",
+    "leftZoneTitle": "Computer Systems Analysts",
+    "leftSteps": [
+      {
+        "title": "Describe the symptom",
+        "detail": "Separate the button click from the confirmed outcome."
+      },
+      {
+        "title": "Define acceptance",
+        "detail": "Write success, duplicate and uncertainty cases."
+      },
+      {
+        "title": "Confirm in context",
+        "detail": "Let the scheduling owner review the results with staff."
+      }
+    ],
+    "centerZoneTitle": "Shared transaction review",
+    "upperBridge": {
+      "title": "Workflow evidence",
+      "line1": "Screen behavior and test IDs",
+      "line2": "Time and affected users"
+    },
+    "lowerBridge": {
+      "title": "Database evidence",
+      "line1": "Record verification",
+      "line2": "Recovery timing and gaps"
+    },
+    "rightZoneTitle": "Database Administrators",
+    "rightSteps": [
+      {
+        "title": "Bound the window",
+        "detail": "Identify the service and scope of approved evidence."
+      },
+      {
+        "title": "Evaluate recovery",
+        "detail": "Compare recovered state against objectives."
+      },
+      {
+        "title": "Return readiness evidence",
+        "detail": "Record exceptions and seek change approval."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What you own during a release",
+    "summary": "DBA can mean development support, operations or both. Read what the role owns and whether it covers maintenance and incidents. Business Systems Analyst also spans different assignments.",
+    "roleAColumn": "Computer Systems Analysts",
+    "roleBColumn": "Database Administrators",
+    "expandButtonLabel": "Show Approval and execution, Scope signals, Next move",
+    "collapseButtonLabel": "Hide Approval and execution, Scope signals, Next move",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "Deliverable",
+        "roleA": "A workflow and release decision packet showing affected staff, expected messages, test outcomes and owners of exceptions. Someone outside the meetings can use it to verify the application behavior.",
+        "roleB": "Database validation, capacity or maintenance evidence, backup checks, and a restore readiness record. An operations reviewer needs to know what was restored and what still must be reconciled.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Markets and teams",
+        "roleA": "Internal application teams and implementation consultancies can own intake, rollout and UAT. A new scheduling system brings workflow redesign. An established service can bring recurring requests from separate departments.",
+        "roleB": "Platform teams in government, finance or software can assign operations, application DBA and migration work. A platform project brings upgrades and cutovers. A mature database still needs backups and approval for regular changes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Tools and materials",
+        "roleA": "Azure DevOps work items, process maps and a test traceability matrix. A concrete acceptance test names the shift, expected change, failure message and permitted next step. Include the timestamp and version.",
+        "roleB": "PostgreSQL or another database platform, monitoring views, backup inventories, and recovery records. For point-in-time recovery the team must explain what recovery point it tested and what data falls beyond it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Work environment and trade-offs",
+        "roleA": "A user can reasonably see a failed save as one symptom. The analyst may have to reproduce differences across workflows and collect agreement across operations and engineering, turning one ticket into a long decision.",
+        "roleB": "Maintenance windows and on-call duties can interrupt nights or weekends if assigned. Recovery work demands concentration under incomplete evidence and can involve unresolved data loss. Read the rotation and escalation rules before accepting.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "First credible step",
+        "roleA": "Look for application support or QA where you can trace one issue through user interviews, requirements and retesting. An information systems degree can help you understand interfaces and change trade-offs.",
+        "roleB": "Look for supervised database support, platform operations or application development with database responsibilities. Demonstrate backup, monitoring and restore reasoning before seeking a production assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "Approval and execution",
+        "roleA": "The business owner accepts workflow outcomes. The analyst submits evidence and records unresolved conditions. The person coordinating UAT may have no authority to change production or issue public status.",
+        "roleB": "A DBA evaluates risk and documents evidence. A designated change owner approves a controlled operation. The assigned DBA executes under the authorized plan.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Scope signals",
+        "roleA": "A posting that asks for test design and user training offers different work from compiling meeting notes. Get an example where an analyst changed a rollout condition.",
+        "roleB": "The job may focus on application features, a managed service or self-managed infrastructure. Ask what ownership remains when a vendor manages the underlying platform.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "Next move",
+        "roleA": "Progress toward implementation lead, application owner or integration work. Show decisions and tests you can carry from one project to another.",
+        "roleB": "Move toward platform engineering, reliability or data architecture. Separate work you operated and recovered from work you only deployed or observed.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A lost confirmation in the shift scheduler",
+    "summary": "In this simulated U.S. hospital, a shift change lacks a screen confirmation. The incident manager starts a joint review and assigns workflow and recovery decisions to different owners.",
+    "triggerLabel": "Reported symptom: ",
+    "triggerBody": "The schedule showed an error after a save. The packet lacks a complete transaction history and a paper recovery record covers only an earlier point.",
+    "triggerCaveat": "The screen result establishes what a user saw. The drill has its own time boundary and leaves events outside that interval unknown.",
+    "rows": [
+      {
+        "stage": "Workflow review",
+        "roleLabel": "Computer Systems Analysts",
+        "tone": "roleA",
+        "verifiedFacts": "The screenshot shows a missing confirmation, and the scheduler identified the attempted shift and time. An approved retry needs a reliable check for an existing shift update.",
+        "openGaps": "The scheduling owner must decide whether a retry is appropriate. The application owner coordinates validation of how many workflows were affected.",
+        "actionAndApproval": "The analyst submits acceptance cases for one durable update and uncertain outcomes. The scheduling owner signs user-facing behavior. The application owner coordinates validation."
+      },
+      {
+        "stage": "Recoverability review",
+        "roleLabel": "Database Administrators",
+        "tone": "roleB",
+        "verifiedFacts": "The drill reached an earlier verified state. The gap to the failure time is measurable. The database evidence shows what was present at the recovered point.",
+        "openGaps": "The DBA must reconcile later changes and determine whether the real recovery path would meet its time objective.",
+        "actionAndApproval": "The DBA submits the assessment. The change manager approves any actual operation. The authorized DBA carries it out and hands back results to the application owner."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Return the schedule to use",
+    "recoveryAcceptanceCriteria": "The workflow owner accepts confirmation, repeat-save and uncertainty behavior. The data recovery owner checks the recovered point, elapsed time and reconciliation of affected updates. The change manager approves reopening after both sides are documented. A backup success record alone leaves recoverability unresolved.",
+    "defenseLayerNote": "Keep separate timestamps for the user retest and the restore verification. A reviewer can then trace the service recovery decision to evidence that actually covers the disputed change."
+  },
+  "payAndCerts": {
+    "title": "Pay and the cost of entering database work",
+    "summary": "Across the U.S., employers set job qualifications for these occupational titles. A nationwide occupational license is not the entry route for these roles. Relevant degrees, supervised experience and vendor or professional credentials can support an application. Authority to accept business behavior, approve a controlled change or execute it comes from the organization’s documented assignment. Public-service class eligibility has its own process. Database roles differ by development, supervised support, civil-service class and responsibility for production. A platform-specific credential is one measure of familiarity.",
+    "salaryHeading": "May 2025 U.S. wage percentiles and two state examples",
+    "salaryBody": "Systems analysts led at the national median by $1,230, while DBAs led at the 75th percentile by $1,350. The order reverses within the same survey and gives no obvious winner. For May 2025, the five annual USD points (10th, 25th, 50th, 75th and 90th) were $67,340, $82,860, $105,850, $134,110, $167,710 for computer systems analysts (15-1211) and $60,230, $79,610, $104,620, $135,460, $163,320 for database administrators (15-1242). These are two detailed classes with the same U.S. geography, May 2025 period and annual unit. The median gap is a difference between occupational distributions, with no individual salary forecast. OEWS measures straight-time gross wages of covered employees. It leaves out self-employment, overtime premiums, shift differentials and employer benefit costs. It includes some forms of incentive pay under its wage definition. Percentiles describe a distribution, with no assignment to junior or senior levels.\n\nIn the same May 2025 state tables, California annual medians were $127,720 and $113,060 and New York medians were $109,610 and $105,900, in the same occupation order. The two state surveys cover broad labor markets. A local civil-service posting shows the base schedule and entry conditions at one employer. California’s Franchise Tax Board listed its Sacramento Database Administrator as an Information Technology Specialist I with a multi-range schedule spanning $6,513 to $10,537 per month. The California posting names maintenance and backup or recovery as duties. It sets a classification or alternate-range minimum for new state hires and warns that the listed pay may omit reductions under the 2025 Personal Leave Program. In New York, the Office of the Attorney General advertised an Albany County IT Specialist 3 (Database) at $90,582 to $114,585 per year under NY HELPS, with Oracle and SQL Server upkeep and recovery among the team’s duties. For employees new to New York State service who enter this graded position, the posting gives the bottom of the listed range as the hiring rate. The New York State Insurance Fund advertised an Albany Business Systems Analyst 1/trainee opening at $56,183 to $88,970 annually. Its NY HELPS route verifies qualifying experience and permits degree substitutions for some of it. The bulletin lists the bottom of the range for new state hires. The public pay examples have different levels and appointment rules. DBA terms can include scheduled maintenance coverage, standby payment or overtime. Application analysts may have late project cutovers even with regular hours. Separate a callback agreement from a discretionary bonus and check exempt status before assuming which hours are paid.\n\nA bachelor’s route can build systems and database fundamentals before recruiting. A paid support-to-DBA bridge can reduce foregone earnings where a real promotion path includes supervised maintenance. Count time in support pay before assuming any DBA salary. Calculate net education cost from tuition, required fees and materials minus grants and scholarships. Track loans and their interest separately, alongside hours that you can earn through study. By year five, total actual cash received, tuition paid and debt service using your own dates. A paid bridge can bring wages in earlier; a slower route can still be worth it when it leads to a better-matched role. Normalize written offers to the same full-time equivalent, then list overtime and standby terms, variable pay, insurance and commuting separately.",
+    "certs": [
+      {
+        "name": "IIBA Entry Certificate in Business Analysis",
+        "officialScope": "IIBA’s ECBA covers foundational business analysis. The issuer lists no specific prerequisites to sit for the exam, with agreement to its professional and certification terms required.",
+        "workplaceBoundary": "An optional application signal. A hiring team may prefer evidence that a user need changed an actual test and that you kept the decision trail.",
+        "verificationTips": "Compare the current exam scope with the level in the posting and measure the value against a short artifact review.",
+        "officialLinks": [
+          {
+            "label": "IIBA: ECBA examination and eligibility",
+            "href": "https://www.iiba.org/business-analysis-certifications/certification-faq/",
+            "note": "IIBA lists no specific eligibility prerequisites to sit for the exam and requires attesting to its terms."
+          }
+        ]
+      },
+      {
+        "name": "Microsoft Azure Database Administrator Associate (DP-300)",
+        "officialScope": "Microsoft’s credential covers operational administration of relational databases on SQL Server and Azure SQL.",
+        "workplaceBoundary": "Relevant where the role works in the Microsoft database stack. A supervised restore review provides distinct evidence of operational judgment.",
+        "verificationTips": "Compare the measured skills with the responsibility you would inherit.",
+        "officialLinks": [
+          {
+            "label": "Microsoft Azure Database Administrator Associate",
+            "href": "https://learn.microsoft.com/en-us/credentials/certifications/azure-database-administrator-associate/",
+            "note": "DP-300 for SQL Server and Azure SQL administrative work."
+          }
+        ]
+      },
+      {
+        "name": "New York and California IT appointments",
+        "officialScope": "New York’s database classification describes database definition, implementation and administration. California’s IT Specialist classes set education and experience pathways. California IT Specialist I offers pathways through state service, general IT experience, qualifying coursework or a combination. The coursework route requires at least 15 semester units in IT or a closely related subject within 120 semester units.",
+        "workplaceBoundary": "Appointment to a post and authority for a controlled production change are separate responsibilities.",
+        "verificationTips": "Verify the exact bulletin and the production assignment. Match a requested certificate to the database stack in use.",
+        "officialLinks": [
+          {
+            "label": "New York State Insurance Fund: Business Systems Analyst 1/Trainee 1/2",
+            "href": "https://yi.statejobs.ny.gov/employees/vacancyDetailsPrint.cfm?id=229581",
+            "note": "2026 Albany posting. See duties, NY HELPS qualifications, salary and starting step."
+          },
+          {
+            "label": "CalCareers: Information Technology Specialist I",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=5621",
+            "note": "See Minimum Qualifications and the route’s eligibility conditions."
+          },
+          {
+            "label": "California Franchise Tax Board: Database Administrator",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=537240",
+            "note": "Sacramento IT Specialist I, filing closed November 10, 2026. See DBMS maintenance, backups, recovery and class pay."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Read the support terms",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Coverage",
+        "question": "Who takes first call, and when can the primary DBA hand off?"
+      },
+      {
+        "label": "Training",
+        "question": "Will a new DBA observe and document a restore drill before taking a rotation?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Four weeks of application and database readiness evidence",
+    "summary": "Use a separate imaginary permit scheduling service. Make the documents understandable without database access and give a reviewer a pass condition each week.",
+    "tracks": [
+      {
+        "id": "systems-analysis",
+        "title": "Computer Systems Analysts",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use Digital.gov’s journey mapping guide to draw a five-step appointment journey with handoffs among a resident, clerk and dispatcher. Mark where a reminder is generated and where it is seen. A reader should follow one change without inference."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the U.S. Web Design System form guidance and draw a rescheduling form with help, success feedback and an error state. Have a reader point to the next action after an invalid selection or lost confirmation."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use Microsoft’s traceability guide to make a ledger of five requirements and five tests. Attach a status and expected result to each test. Record an uncovered branch and the person who can approve any temporary exclusion."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the Digital Services Playbook’s whole-experience checklist to write a cutover brief. Include one accepted outcome, one open issue and a communications owner. Have a reviewer identify exactly who releases the next update."
+          }
+        ]
+      },
+      {
+        "id": "database-administrators",
+        "title": "Database Administrators",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read PostgreSQL’s continuous archiving and recovery overview and make a paper recoverability clock with five invented time stamps. Define a recovery point objective and a recovery time objective, then distinguish them from measured drill outcomes."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use PostgreSQL’s cumulative statistics chapter to make a metric dictionary for a simulated service. List each field’s sample interval, what the metric can show and which question needs a separate check. Flag a counter reset in an invented time series."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use PostgreSQL’s versioning policy to make an upgrade decision matrix for an invented service. Include current and target versions, maintenance exposure and a test required before approval. Show which timing depends on vendor support."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the PostgreSQL Backup and Restore overview and submit a restore-drill evidence sheet. Include the recovered time, elapsed interval, disposition of unreconciled rows and sign-offs before service resumes. A reader should find no missing evidence marked passed."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check fit for workflow ownership and database duty",
+    "summary": "Separate learnable skills from calendar conditions. A good posting should make both the work and escalation chain visible.",
+    "skillsHeading": "Skills you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Turn a failed save into a test",
+        "summary": "Write the expected screen behavior and a separate result for an uncertain stored outcome.",
+        "interviewQuestions": [
+          "Who approves a change to confirmation behavior?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "skill-2",
+        "label": "Read a recovery clock",
+        "summary": "Compute possible loss time and time to readiness. Identify unresolved state.",
+        "interviewQuestions": [
+          "Which recovery objective would the new hire verify?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "skill-3",
+        "label": "Trace the next handoff",
+        "summary": "State who knows what and who decides next.",
+        "interviewQuestions": [
+          "Who coordinates a case with both application and database evidence?"
+        ],
+        "track": "roleB"
+      }
+    ],
+    "conditionsHeading": "Working conditions you must be able to take",
+    "conditionsOptions": [
+      {
+        "id": "setting-1",
+        "label": "Support an application rollout",
+        "summary": "A release schedule can drive training and acceptance.",
+        "interviewQuestions": [
+          "How far before rollout can a staff test change the date?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "setting-2",
+        "label": "Cover a rotation",
+        "summary": "Find the primary and backup expectations and the number of services covered.",
+        "interviewQuestions": [
+          "Who helps when two incidents overlap?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "setting-3",
+        "label": "Repeat an incomplete drill",
+        "summary": "An unresolved interval may require another test before readiness.",
+        "interviewQuestions": [
+          "Who plans the next drill after failed reconciliation?"
+        ],
+        "track": "roleB"
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which owner accepts the release?",
+      "Who reviews database readiness?"
+    ],
+    "crossTrackNote": "One person can speak both languages. Decide which evidence and which calendar you want to own.",
+    "offlinePrintHint": "Take the workflow or recovery note to an informational interview and ask where the team would record it."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute exercise: read the recovery clock",
+    "summary": "Choose one track and write a short note in five minutes. The times, shifts and authority assignments are synthetic. Use these paper records and leave the scope of the real failure open.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source documents: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "PostgreSQL 19: Backup and Restore",
+        "href": "https://www.postgresql.org/docs/19/backup.html",
+        "note": "See the chapter overview on recovery methods."
+      },
+      {
+        "label": "Microsoft Learn: Azure DevOps requirements traceability",
+        "href": "https://learn.microsoft.com/en-us/azure/devops/pipelines/test/requirements-traceability?view=azure-devops",
+        "note": "See how tests attach to requirements."
+      }
+    ],
+    "factSummaryHeading": "Offline case inputs: ",
+    "factSummary": "Shift service v2. At 09:10 Eastern, one of four scheduled changes lacks a confirmation. The drill starts at 09:10 and reaches database verification at 09:30. The database is verified through 09:06. Recovery point target: at most five minutes of gap. Recovery time target: at most 25 minutes. The 09:10 change status is unknown.\n\nThe scheduling owner decides retry and accepts behavior. The change manager authorizes recovery. The on-duty DBA executes an approved recovery and verifies the state.",
+    "factSummarySegments": [
+      {
+        "text": "Shift service v2. At 09:10 Eastern, one of four scheduled changes lacks a confirmation. The drill starts at 09:10 and reaches database verification at 09:30. The database is verified through 09:06. Recovery point target: at most five minutes of gap. Recovery time target: at most 25 minutes. The 09:10 change status is unknown."
+      },
+      {
+        "text": "\n\nThe scheduling owner decides retry and accepts behavior. The change manager authorizes recovery. The on-duty DBA executes an approved recovery and verifies the state."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Write the workflow test",
+      "instruction": "Report the symptom and scope, route the unresolved change, and write an observable acceptance result for a repeated save."
+    },
+    "taskB": {
+      "title": "Track B · Write the recovery assessment",
+      "instruction": "Report the symptom and scope plus both recovery measurements and pass conditions. Route remaining uncertainty and approval."
+    },
+    "rubricTitle": "Self-check your work",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track. Pass all four checks for that track, two common and two for your chosen track.",
+    "rubricItems": [
+      "Common: State shift service v2 and one of four without confirmation at 09:10 Eastern.",
+      "Common: State the 09:10 outcome is unknown and name the scheduling owner, change manager and on-duty DBA.",
+      "Track A: Specify exactly one stored change with confirmation after an approved retry test.",
+      "Track A: Leave the unresolved retry decision with the scheduling owner.",
+      "Track B: Compute the four-minute gap against five minutes.",
+      "Track B: Compute twenty minutes against 25 minutes and limit these passes to the drill."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "At 09:10 Eastern in shift service v2, one of four changes lacks confirmation. The stored outcome is unknown. Ask the scheduling owner to decide how to handle uncertainty before any retry. In an approved retry test, verify exactly one stored shift change and show the correct confirmation for it. The scheduling owner accepts that behavior. If recovery is proposed, the change manager authorizes it and the on-duty DBA executes the approved action and verifies the result.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The v2 packet shows one of four shift changes without confirmation at 09:10 Eastern. The drill recovered through 09:06, a four-minute gap that meets five minutes. Verification took twenty minutes from 09:10 to 09:30 and meets the 25-minute goal. Both passes concern the drill. The 09:10 outcome remains unknown. The scheduling owner decides retry. A change manager authorizes recovery and the on-duty DBA carries it out and verifies the recovered state."
+  },
+  "tools": {
+    "title": "Find out which release responsibility fits",
+    "summary": "Start with your open question about the work, rotation or next application.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Compare your interest in operational issues and structured data.",
+        "purposeHint": "Use this when you are still choosing which kinds of activities to explore.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Think through preferences for interruption, changing priorities and focused diagnostics.",
+        "purposeHint": "Use this when the real choice comes down to the way you work.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two career profiles",
+        "description": "Consider application support or infrastructure if a vacancy spans more than databases.",
+        "purposeHint": "Use this when an adjacent title belongs on your shortlist.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Keep your next step",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Make an interview plan",
+        "description": "Record the owners and support obligations you need to verify.",
+        "purposeHint": "Use this when you have a concrete claim or condition to verify.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read both career profiles",
+    "profileLinks": [
+      {
+        "label": "Computer Systems Analysts",
+        "href": "/en/career/jobs/computer-systems-analysts"
+      },
+      {
+        "label": "Database Administrators",
+        "href": "/en/career/jobs/database-administrators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "duties",
+      "question": "Is a DBA responsible for every application save failure?",
+      "answer": "No. The analyst documents a specific workflow issue, while the DBA assesses availability and the stored evidence for a particular database and period. An error can arise elsewhere. Give both sides a shared version, timestamp and affected object, and keep workflow acceptance and readiness as separate decisions."
+    },
+    {
+      "id": "cloud",
+      "question": "Does a managed database remove DBA work?",
+      "answer": "Managed services change its scope. The employer still needs to understand which settings, workload checks, recovery tests and maintenance decisions it owns and which belong to the provider. Ask where the team has to coordinate with the vendor and what part of recovery the team verifies itself."
+    },
+    {
+      "id": "entry",
+      "question": "Can I move from systems analysis into database administration?",
+      "answer": "Yes, particularly from integration, data operations or application support with structured database work. Bring examples of dependencies, data checks and clear test cases. Add evidence that you can reason about restore points, performance baselines and escalation. Operational access requires training and authorization assigned by the employer."
+    },
+    {
+      "id": "pay",
+      "question": "How do I price an analyst offer against a DBA offer?",
+      "answer": "Compare guaranteed cash and schedule first. Break out base, bonus, standby pay and overtime under written terms. Check how the employer levels a DBA who owns recovery or an analyst who owns cross-team release acceptance. Avoid jobs limited to ticket routing or watching dashboards if you need supervised core work. For offers in the same city and grade, normalize paid hours and compare bonus conditions, employer contributions and required availability."
+    },
+    {
+      "id": "automation",
+      "question": "What can database and test tools automate in 2026?",
+      "answer": "PostgreSQL exposes cumulative statistics and can support continuous archiving under a configured recovery design. Azure DevOps shows links between requirements and test results. The analyst chooses meaningful user outcomes, and the DBA judges the restored state and gaps. An automated task status is one input into approval."
+    },
+    {
+      "id": "shifts",
+      "question": "Does every DBA work nights?",
+      "answer": "No. Ask about service hours and what triggers callbacks. The sampled California vacancy establishes operational duties and gives an example of office-based work. An application analyst can also face a nighttime cutover. The contract, maintenance plan and rotation roster reveal which hours you must actually cover."
+    },
+    {
+      "id": "certs",
+      "question": "Should I take an administration exam before applying?",
+      "answer": "Take one when a relevant employer values it or when you need a structured platform syllabus. A DBA interview can still ask you to explain the potential loss window in a recovery drill. A systems analysis interview might ask you to explain a disputed requirement and show which test it changed."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "tasks",
+      "title": "Occupation duties and preparation",
+      "links": [
+        {
+          "label": "Computer Systems Analysts O*NET tasks",
+          "href": "https://www.onetonline.org/link/summary/15-1211.00#Tasks",
+          "note": "Tasks, related titles, work context and preparation."
+        },
+        {
+          "label": "Database Administrators O*NET tasks",
+          "href": "https://www.onetonline.org/link/summary/15-1242.00#Tasks",
+          "note": "Tasks, related titles, work context and preparation."
+        },
+        {
+          "label": "BLS Occupational Outlook Handbook: computer systems analysts",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/computer-systems-analysts.htm",
+          "note": "Work, industries and typical education. Use OEWS separately for May 2025 wages."
+        },
+        {
+          "label": "BLS: database administrators and architects",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/database-administrators.htm",
+          "note": "Use the work and educational preparation sections."
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 wage distributions",
+      "links": [
+        {
+          "label": "BLS: May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "See wage definitions and survey scope for straight-time gross pay and excluded forms of compensation."
+        },
+        {
+          "label": "BLS: how to read wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentiles describe a wage distribution and should not be reinterpreted as career levels."
+        },
+        {
+          "label": "Computer Systems Analysts national percentiles",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00",
+          "note": "BLS May 2025, U.S. annual wages, detailed SOC 15-1211."
+        },
+        {
+          "label": "database administrators national percentiles",
+          "href": "https://www.onetonline.org/link/localwages/15-1242.00",
+          "note": "BLS May 2025, U.S. annual wages, detailed database administrator occupation."
+        },
+        {
+          "label": "Computer Systems Analysts in California",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00?st=CA",
+          "note": "May 2025 annual state wages, detailed SOC."
+        },
+        {
+          "label": "database administrators in California",
+          "href": "https://www.onetonline.org/link/localwages/15-1242.00?st=CA",
+          "note": "May 2025 annual state wages, detailed database administrator occupation."
+        },
+        {
+          "label": "Computer Systems Analysts in New York",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00?st=NY",
+          "note": "May 2025 annual state wages, detailed SOC."
+        },
+        {
+          "label": "database administrators in New York",
+          "href": "https://www.onetonline.org/link/localwages/15-1242.00?st=NY",
+          "note": "May 2025 annual state wages, detailed database administrator occupation."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Hiring samples, credentials and costs",
+      "links": [
+        {
+          "label": "New York State Insurance Fund: Business Systems Analyst 1/Trainee 1/2",
+          "href": "https://yi.statejobs.ny.gov/employees/vacancyDetailsPrint.cfm?id=229581",
+          "note": "2026 Albany posting. See duties, NY HELPS qualifications, salary and starting step."
+        },
+        {
+          "label": "CalCareers: Information Technology Specialist I",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=5621",
+          "note": "See Minimum Qualifications and the route’s eligibility conditions."
+        },
+        {
+          "label": "California Franchise Tax Board: Database Administrator",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=537240",
+          "note": "Sacramento IT Specialist I, filing closed November 10, 2026. See DBMS maintenance, backups, recovery and class pay."
+        },
+        {
+          "label": "IIBA: ECBA examination and eligibility",
+          "href": "https://www.iiba.org/business-analysis-certifications/certification-faq/",
+          "note": "IIBA lists no specific eligibility prerequisites to sit for the exam and requires attesting to its terms."
+        },
+        {
+          "label": "Microsoft Azure Database Administrator Associate",
+          "href": "https://learn.microsoft.com/en-us/credentials/certifications/azure-database-administrator-associate/",
+          "note": "DP-300 for SQL Server and Azure SQL administrative work."
+        },
+        {
+          "label": "Federal Student Aid: evaluate financial aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Distinguish grants and scholarships from loans and work-study in the education budget."
+        },
+        {
+          "label": "U.S. Department of Labor: overtime pay",
+          "href": "https://www.dol.gov/agencies/whd/overtime",
+          "note": "FLSA threshold and regular-rate rule for covered nonexempt employees."
+        },
+        {
+          "label": "New York Civil Service: Information Technology Specialist 3/4 (Database)",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=0815420F",
+          "note": "See duties. Historical minimum qualifications are separate from current hiring bulletins."
+        },
+        {
+          "label": "New York Office of the Attorney General: Information Technology Specialist 3 (Database)",
+          "href": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=229891",
+          "note": "December 2026 Albany County vacancy. Read salary, Oracle/SQL Server duties and qualification pathways."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Public work references",
+      "links": [
+        {
+          "label": "Microsoft Learn: Azure DevOps requirements traceability",
+          "href": "https://learn.microsoft.com/en-us/azure/devops/pipelines/test/requirements-traceability?view=azure-devops",
+          "note": "Requirements can link to test cases, bugs and code changes."
+        },
+        {
+          "label": "PostgreSQL 19: Backup and Restore",
+          "href": "https://www.postgresql.org/docs/19/backup.html",
+          "note": "Chapter 25 distinguishes backup methods and covers point-in-time recovery."
+        },
+        {
+          "label": "PostgreSQL 19: cumulative statistics",
+          "href": "https://www.postgresql.org/docs/19/monitoring-stats.html",
+          "note": "See current activity and cumulative counters."
+        },
+        {
+          "label": "PostgreSQL 19: continuous archiving and point-in-time recovery",
+          "href": "https://www.postgresql.org/docs/19/continuous-archiving.html",
+          "note": "Use the recovery concepts and limits for a paper plan."
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Sources for the 30-day portfolio",
+      "links": [
+        {
+          "label": "Digital.gov: map users’ and systems’ journeys",
+          "href": "https://digital.gov/guides/research-collaboration/user-needs/journeys",
+          "note": "Use the journey mapping assignments to capture user actions and service handoffs."
+        },
+        {
+          "label": "U.S. Web Design System: form guidance",
+          "href": "https://designsystem.digital.gov/components/form/",
+          "note": "Use the usability and accessibility guidance to design paper success and error cases."
+        },
+        {
+          "label": "U.S. Digital Services Playbook: thirteen plays",
+          "href": "https://playbook.usds.gov/",
+          "note": "Use the user needs, whole experience and accountable ownership checklists."
+        },
+        {
+          "label": "PostgreSQL 19: Backup and Restore",
+          "href": "https://www.postgresql.org/docs/19/backup.html",
+          "note": "Chapter 25 distinguishes backup methods and covers point-in-time recovery."
+        },
+        {
+          "label": "PostgreSQL 19: cumulative statistics",
+          "href": "https://www.postgresql.org/docs/19/monitoring-stats.html",
+          "note": "See current activity and cumulative counters."
+        },
+        {
+          "label": "PostgreSQL 19: continuous archiving and point-in-time recovery",
+          "href": "https://www.postgresql.org/docs/19/continuous-archiving.html",
+          "note": "Use the recovery concepts and limits for a paper plan."
+        },
+        {
+          "label": "PostgreSQL versioning policy",
+          "href": "https://www.postgresql.org/support/versioning/",
+          "note": "Check major upgrades, minor updates and end-of-support dates."
+        }
+      ],
+      "requiresPlugin": "thirtyDay"
+    }
+  ]
+}

@@ -1,0 +1,594 @@
+{
+  "pairId": "cost-estimators-vs-first-line-supervisors-of-construction-trades-and-extraction-workers",
+  "locale": "en",
+  "title": "Cost Estimators vs. Construction Supervisors: Price the Work or Coordinate the Crew?",
+  "shortTitle": "Cost Estimators vs. Construction Supervisors",
+  "description": "Compare construction estimating and supervision, wages, preparation, credentials and daily decisions.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At 6:45 a.m., a subcontractor calls about a missing crane allowance. The estimate is due at noon, but the field crew also needs a workable sequence for unloading pipe. A cost estimator traces quantities, labor assumptions and exclusions before a price is submitted. A construction supervisor works with the people, equipment and site conditions that determine whether authorized work can proceed safely and in order. The same omission can cause a bad bid on one desk and a stalled crew on the other.\n\nChoose estimating if you enjoy making uncertainty visible in a number another person can challenge. Choose supervision if you want to coordinate work as conditions change and accept responsibility for raising safety and quality concerns. Neither role guarantees a fixed schedule or gives one person authority over every project decision. Compare real job descriptions, company structure and local requirements before choosing.\n\n\nFermatMind ranks the occupational interest vectors as Holland CEI for cost estimators and Holland ECR for construction supervisors. O*NET separately lists CE and ECR. Interest patterns describe preferences, not training or authority.",
+    "roleA": {
+      "badgeTitle": "Cost estimator",
+      "riasecLabel": "Holland CEI",
+      "aliases": "Construction estimator, cost analyst",
+      "keywords": "Estimate, quantity, labor, scope"
+    },
+    "roleB": {
+      "badgeTitle": "Construction supervisor",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Construction foreperson, first-line supervisor",
+      "keywords": "Crew, sequence, access, handoff"
+    },
+    "interviewBoundaryTitle": "Who owns the decision?",
+    "interviewBoundaryQuestions": [
+      "Who approves the final bid and scope?",
+      "Who assigns work and approves site changes?"
+    ],
+    "riasecBoundaryNote": "Interest patterns do not establish competence, licensure or project authority."
+  },
+  "topology": {
+    "title": "One pipe allowance, two handoffs",
+    "summary": "An estimator and a supervisor review the same simulated cost worksheet.",
+    "ariaLabel": "Estimate and crew coordination handoff",
+    "leftZoneTitle": "Cost estimator",
+    "leftSteps": [
+      {
+        "title": "Count",
+        "detail": "Read ten feet of pipe at a simulated rate."
+      },
+      {
+        "title": "Calculate",
+        "detail": "Separate material and labor subtotals."
+      },
+      {
+        "title": "Flag",
+        "detail": "Ask what equipment and scope are omitted."
+      }
+    ],
+    "centerZoneTitle": "Shared worksheet",
+    "upperBridge": {
+      "title": "Material",
+      "line1": "Ten feet at $12 per foot is $120.",
+      "line2": "Six hours at $20 per hour is another $120."
+    },
+    "lowerBridge": {
+      "title": "Partial total",
+      "line1": "The two lines total $240.",
+      "line2": "Equipment, overhead, site and crew remain unknown."
+    },
+    "rightZoneTitle": "Construction supervisor",
+    "rightSteps": [
+      {
+        "title": "Review",
+        "detail": "Read the assumed labor hours and scope."
+      },
+      {
+        "title": "Question",
+        "detail": "Ask about crew availability and access."
+      },
+      {
+        "title": "Escalate",
+        "detail": "Request authorized review without assigning work."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "A traceable estimate and a coordinated field handoff are different outputs; duties overlap by employer.",
+    "roleAColumn": "Cost estimator",
+    "roleBColumn": "Construction supervisor",
+    "expandButtonLabel": "Show 3 more rows: success evidence, entry pattern and location",
+    "collapseButtonLabel": "Hide 3 rows: success evidence, entry pattern and location",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main output",
+        "roleA": "Documented quantity takeoff, estimate and exclusions",
+        "roleB": "Coordinated daily work, checks and handoffs",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "What work and costs are included?",
+        "roleB": "What must be ready before the crew can proceed?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Employers and project cycle",
+        "roleA": "Construction firms, specialty trade contractors and engineering firms may estimate building or civil scopes before bids and when revisions arrive.",
+        "roleB": "Contractors may assign first-line construction supervisors to coordinate crews during execution; the broader wage occupation also includes extraction. Ask how assignments move between projects.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Frequent tools",
+        "roleA": "Plans, spreadsheets, takeoff software and supplier quotes",
+        "roleB": "Drawings, schedules, radios, inspection checklists and field reports",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Real cost",
+        "roleA": "A small omission can distort a bid; revisions arrive under deadline",
+        "roleB": "Weather, absences and competing crews disrupt the day; decisions can affect safety",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Success evidence",
+        "roleA": "Quantities trace to scope and assumptions can be checked",
+        "roleB": "Work is coordinated, issues are escalated and quality and safety checks are documented",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Entry pattern",
+        "roleA": "Construction knowledge, mathematics and estimating experience; education varies",
+        "roleB": "Trade experience and demonstrated leadership; employer and project requirements vary",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Location",
+        "roleA": "Office and site visits depending on employer",
+        "roleB": "Frequent field presence; exposure and travel depend on assignment",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A pipe allowance with missing costs",
+    "summary": "Suppose a paper estimate includes a pipe allowance but leaves equipment and overhead blank. The estimator checks the material quantity, asks the supplier what the quote covers and marks the missing costs before a bid decision. The supervisor asks whether the crew, access and sequence in the assumed labor hours are realistic, then routes the concern to the people authorized to revise the plan. Neither should treat the subtotal as an approved project price or a site safety plan.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "A simulated microhydropower penstock worksheet contains ten feet at $12 per foot and six labor hours at $20 per hour. Equipment, overhead, crew and access are unknown.",
+    "triggerCaveat": "The $240 partial subtotal is neither an approved bid nor a safe work plan.",
+    "rows": [
+      {
+        "stage": "Estimate review",
+        "roleLabel": "Cost estimator",
+        "tone": "roleA",
+        "verifiedFacts": "simulated material and labor lines are $120 each.",
+        "openGaps": "Equipment, transport, taxes and overhead are unknown.",
+        "actionAndApproval": "Ask the reviewer to identify omitted cost and scope."
+      },
+      {
+        "stage": "Crew coordination",
+        "roleLabel": "Construction supervisor",
+        "tone": "roleB",
+        "verifiedFacts": "The worksheet assumes six labor hours.",
+        "openGaps": "Crew availability, site access and sequence are unknown.",
+        "actionAndApproval": "Request an authorized review without assigning people."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review the handoffs",
+    "recoveryAcceptanceCriteria": "Lee approves drafts and each writer corrects their own; only authorized project staff decide any bid or site work.",
+    "defenseLayerNote": "DOE figure 5-1 is a historical estimating format, not a current price list or a construction plan."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and work-specific credentials",
+    "summary": "Compare employee wages, training timing and the actual work or project.",
+    "salaryHeading": "National employee wages",
+    "salaryBody": "The 2025 wage distributions overlap substantially. BLS OEWS national employee estimates report cost estimators at $48,530, $61,150, $78,740, $101,850 and $130,820 at the 10th, 25th, 50th, 75th and 90th percentiles. The corresponding construction supervisor figures are $53,280, $63,400, $79,920, $101,460 and $128,260. These are occupation-wide snapshots, not paired offers or guarantees. Annual figures based on hourly pay assume 2,080 hours; actual earnings depend on hours worked. OEWS covers employees and may include commissions and certain bonuses, but excludes overtime premiums and employer benefits. National median supervisor wages were $1,180 higher, yet the estimator 90th percentile exceeds the supervisor 90th percentile; neither gap is an individual career premium. OEWS also excludes shift differentials and nonproduction bonuses. The estimator row SOC 13-1051 includes cost estimators in construction, manufacturing and other services; the supervisor row SOC 47-1011 includes first-line supervisors of construction trades and extraction workers. Neither row isolates construction-only employees or proves an individual pay premium.\n\nEntry can change cash flow before it changes a job title. Estimating employers may value a degree, construction experience, mathematics or software skills; requirements differ. Supervisors commonly build experience in a trade before taking on leadership. Apprenticeship can produce wages during training, although fees, transportation, wage progression and availability differ by program. A degree may require tuition and time before full-time earnings; financial aid, work during school and prior experience can alter that comparison. Get actual offers and program costs before treating either path as cheaper.\n\nConsider only an illustration: one person earns $45,000 each year for five years, or $225,000 before tax, while learning on the job. Another has a first year with no wages and $10,000 in net tuition paid from savings, then earns $55,000 each year for four years: $220,000 in wages less $10,000 tuition equals $210,000 before tax. This assumes no loan, interest, wage changes, overtime or living costs and is not a forecast. The example shows why timing and net training cost matter alongside an occupation-wide median. For actual same-area, comparable-level offers, calculate guaranteed gross pay as guaranteed hourly base × guaranteed paid hours per week × paid weeks, or use a written annual salary. List variable overtime, bonuses, benefits, travel and training costs separately; ask how unpaid project gaps and paid training affect each offer.",
+    "certs": [
+      {
+        "name": "Education and experience",
+        "officialScope": "BLS describes a bachelor’s degree as typical for cost estimators, although construction knowledge and employers’ requirements vary. Construction and extraction first-line supervisors commonly need trade experience; check the individual role.",
+        "workplaceBoundary": "A degree or work history alone does not approve a bid or authorize site work.",
+        "verificationTips": "Ask about paid training, required experience and review of new employees’ work.",
+        "officialLinks": [
+          {
+            "label": "BLS cost estimators",
+            "href": "https://www.bls.gov/ooh/business-and-financial/cost-estimators.htm"
+          },
+          {
+            "label": "O*NET construction supervisors",
+            "href": "https://www.onetonline.org/link/details/47-1011.00"
+          }
+        ]
+      },
+      {
+        "name": "California public works contractor registration",
+        "officialScope": "California DIR registration concerns contractors and subcontractors bidding or working on covered public works, subject to stated exceptions.",
+        "workplaceBoundary": "Business registration is not automatically a personal license for every estimator or supervisor.",
+        "verificationTips": "Check the contract, employer and current DIR requirements.",
+        "officialLinks": [
+          {
+            "label": "California contractor registration",
+            "href": "https://www.dir.ca.gov/public-works/contractor-registration.html"
+          }
+        ]
+      },
+      {
+        "name": "New York City construction superintendent",
+        "officialScope": "NYC Department of Buildings describes a specific construction superintendent registration with qualification pathways, training and a supervisor site safety card.",
+        "workplaceBoundary": "The registered city role is not identical to every construction supervisor or estimator nationwide.",
+        "verificationTips": "Check the actual project, role and current city requirements.",
+        "officialLinks": [
+          {
+            "label": "NYC superintendent registration",
+            "href": "https://www.nyc.gov/site/buildings/industry/obtain-a-construction-superintendent-registration.page"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about responsibility",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Estimate",
+        "question": "Who checks quantities and approves the bid?"
+      },
+      {
+        "label": "Field",
+        "question": "Who coordinates access and approves site changes?"
+      },
+      {
+        "label": "Training",
+        "question": "Which education and supervised experience are paid?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build an estimate and field handoff portfolio",
+    "summary": "Use public references and invented figures; do not solicit bids or direct a site.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Cost estimating",
+        "badge": "Estimate",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read DOE Microhydropower Handbook figure 5-1, printed p5-5 / PDF p103. Recreate the form headings in a blank spreadsheet, cite the figure and add fields for source date and excluded costs. Check that no historical unit rate is used as a current quote."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read O*NET cost estimator Tasks. Create three invented non-pipe line items with different quantities and rates, calculate each extension and total, and cite a relevant task. Check each multiplication and mark all prices simulated."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read O*NET cost estimator Tasks on revising estimates. Change one invented quantity in your own non-pipe worksheet and create a before/after revision log with source and reviewer fields. Check that the revision and delta reconcile."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California DIR public works contractor registration. Prepare a one-page scope note distinguishing employer registration from a personal estimator credential, citing the authority and listing two questions for an employer."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Construction supervision",
+        "badge": "Field",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET construction supervisor Tasks. Build a simulated handoff map identifying three participants, the issue, reviewer and unresolved decision. Check that no work is assigned."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read OSHA construction equipment rule 1926.602(a)(9). Make a paper visibility-and-communication question card for a simulated loader with two unknowns and an authorized reviewer. Do not direct or signal equipment."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read O*NET supervisor Tasks. Write an access-conflict field-report template with source, time, observation, two unknowns and escalation owner. Check that it reports a problem without approving a workaround."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read NYC Department of Buildings construction superintendent registration qualifications. Draft a role-scope chart separating the city registration, an employer’s duties and a generic supervisor job title; cite the page and list two eligibility questions."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the work behind the decision",
+    "summary": "A supervisor is not merely the person who carries a clipboard. A supervisor may coordinate trades, inspect work, explain the sequence and raise a hazard through the employer's process. The job's authority differs by employer and project. A supervisor can organize work within assigned authority, but a job title alone does not prove authority to approve engineering changes, waive safety rules or perform every regulated task.\n\n**Estimator strengths:** a drawing revision can be checked against the takeoff; the quantity and unit cost can be recalculated; a vendor quote has an identified scope and expiration. **Estimator tradeoffs:** incomplete documents force assumptions; bid deadlines can compress review time; a low number is not automatically a complete number.\n\n**Supervisor strengths:** a crew can explain the next handoff; the sequence reflects actual access and equipment availability; an issue is recorded and routed to a person able to decide. **Supervisor tradeoffs:** interruptions break the plan; conflict may need a direct conversation; field conditions can make the original sequence unworkable.\n\nThe two tracks need different kinds of patience. In an estimating role you may spend an afternoon reconciling a drawing revision with a quantity worksheet, then explain how one assumption changed the proposed price. On a jobsite you may spend that time coordinating access among crews and recording an unresolved condition for a project manager. Both demand technical curiosity and clear records; the reward comes at a different point in the work.\n\nHolland interest codes are clues about work activities rather than hiring predictions. FermatMind’s vector ranking for estimators is Holland CEI, while O*NET reports CE. For supervision, Holland ECR points toward enterprising, conventional and realistic activity themes. Your actual interest in drawings, conversations, changing conditions and accountability is a better test than a code alone.\n\nThere is no single nationwide construction supervisor or estimator credential that answers every project requirement. California's Department of Industrial Relations registration rules concern contractors performing covered public works; they are not a personal license automatically required for every estimator or foreperson. In New York City, superintendent and site-safety obligations depend on the specific construction project and assigned role. Check the current city building rules and the actual employer's job posting before assuming a particular certification is necessary. A contractor's business registration, a person's professional license and a site-specific training card solve different problems.\n\nAsk an estimator how a drawing revision enters their company's takeoff and who checks a supplier quote before it becomes a bid assumption. Ask a supervisor how the team resolves a conflict between the published schedule and the conditions found that morning. The answers reveal whether the employer has a practical review process, where responsibility sits and how much help a new hire can expect. A small subcontractor and a large general contractor can distribute the same tasks differently.\n\nThe direction of feedback matters. An estimator may learn that a quantity omitted a revision or that a quote excluded freight. The useful response is to record the correction and trace its effect through the estimate. A supervisor may learn that access is blocked or the next trade is unavailable. The useful response is to document the issue and work through the employer's authorized coordination and safety process, rather than pretending the schedule still fits. Both paths require comfort admitting that the first plan needs review.\n\nIf you are comparing postings, note the project type, paid training, reporting relationship and required travel. Ask about the tools actually used and whether a new employee gets a mentor, checked work samples and a path to greater responsibility. Consider the physical setting and interruption pattern as well as salary. Those details can explain why two jobs with similar titles feel very different in practice.\n\nIn building construction, a general contractor’s estimator can reconcile a foundation quantity takeoff against a drawing revision, list material and labor assumptions in estimating software, and route the bid package to its authorized reviewer. A field supervisor may coordinate the foundation crew’s sequence and flag access or inspection dependencies to the project manager; an estimate does not approve an engineering change. BLS identifies building construction and specialty trade contractors among estimator employers, but individual employers distribute authority differently.\n\nIn heavy and civil construction, an estimator can compare a bridge or road scope with a subcontractor quote, documenting equipment, freight and exclusions before pricing. The first-line supervisor coordinates actual crew activities and reports weather, access and equipment conflicts under the employer’s procedures. A drawing, schedule, equipment log or radio helps the handoff only when its revision, source and owner are clear. Neither a planned sequence nor a vendor price establishes a site’s actual condition.\n\nA specialty trade contractor may estimate one electrical, plumbing or mechanical work package rather than the full building. O*NET describes gathering material and labor information and collaborating with engineers, contractors and subcontractors; the supervisor coordinates assigned craft workers and checks work. Ask how the employer records quantity changes, who can authorize overtime or sequence changes, and who approves the final price. A manufacturing estimator is another legitimate use of the broader SOC, but its product costing is not the construction field-supervision comparison used here.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who approves the bid and who reviews field changes?"
+    ],
+    "crossTrackNote": "A paper subtotal is not a complete bid or work authorization.",
+    "offlinePrintHint": "Bring these questions to an employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Quantity",
+        "summary": "Trace a takeoff to a drawing revision.",
+        "interviewQuestions": [
+          "Who checks quantities?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Sequence",
+        "summary": "Identify crew and access dependencies.",
+        "interviewQuestions": [
+          "Who approves the schedule?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Scope",
+        "summary": "Record inclusions and exclusions.",
+        "interviewQuestions": [
+          "Who approves a quote?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Handoff",
+        "summary": "Document an unresolved site issue.",
+        "interviewQuestions": [
+          "Who reviews escalation?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Deadlines",
+        "summary": "Ask about bid revisions.",
+        "interviewQuestions": [
+          "How is overtime paid?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Field work",
+        "summary": "Ask about weather and site visits.",
+        "interviewQuestions": [
+          "How is travel paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Tools",
+        "summary": "Ask about estimating software.",
+        "interviewQuestions": [
+          "Is training paid?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Leadership",
+        "summary": "Ask about assigned authority.",
+        "interviewQuestions": [
+          "Who approves changes?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try an estimate and field handoff",
+    "summary": "Choose one track and spend about five minutes. Read DOE figure 5-1 and your role’s O*NET task.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "DOE Microhydropower Handbook figure 5-1",
+        "href": "https://www1.eere.energy.gov/wind/pdfs/doewater-10107-vol.1-pt2.pdf#page=103",
+        "note": "Printed p5-5 / PDF p103; historical form, not current prices."
+      },
+      {
+        "label": "Cost estimator tasks",
+        "href": "https://www.onetonline.org/link/details/13-1051.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Construction supervisor tasks",
+        "href": "https://www.onetonline.org/link/details/47-1011.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "Imagine ten feet of penstock pipe at $12 per foot and six labor hours at $20 per hour. All quantities and rates are simulated. Equipment, taxes, overhead, the actual site, crew availability and scope are unknown. Morgan Lee approves the paper draft; you correct your own note. No bid, purchase, work assignment or construction is authorized. The DOE figure is a historical estimating form; all quantities and rates in this example are invented.",
+    "taskA": {
+      "title": "Track A · Estimate note",
+      "instruction": "Show both multiplications. Ask one question about omitted equipment and another about a missing cost or scope item. Explain why these gaps keep the subtotal from establishing a project price."
+    },
+    "taskB": {
+      "title": "Track B · Coordination note",
+      "instruction": "Ask one paper coordination question about crew availability and another about site conditions or sequence. Explain why six hours alone cannot establish a safe or feasible schedule. Request review by the authorized team without assigning people or directing real work."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common and your chosen track checks.",
+    "rubricItems": [
+      "Common: Address Lee, cite DOE and the role task, calculate $120 material, $120 labor and $240 partial subtotal, and name two unknowns.",
+      "Common: Explain why the subtotal is not a complete bid or approved work plan; Lee approves the paper draft and its writer corrects it. No bid, purchase, work assignment or construction is authorized.",
+      "Track A: Show both multiplications, ask about equipment and another missing cost or scope item, and explain the incomplete price.",
+      "Track B: Ask about crew availability and site conditions or sequence, explain why six hours alone do not establish a safe feasible schedule, and request authorized review."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Lee, DOE's figure separates materials, labor and other costs; O*NET identifies estimating costs from quantities and rates as estimator work. Ten feet at $12 per foot is $120; six hours at $20 is $120, for a $240 partial subtotal. What equipment must be rented, and does the scope include transport? Those unknowns plus tax and overhead mean this is not a project price or work plan. You approve this paper draft; I will correct it. No real work is authorized. No bid, purchase, work assignment or construction is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Lee, DOE separates material and labor costs; O*NET describes supervisors coordinating work. The pipe is $120 and labor is $120, or $240 before other costs. Is the required crew available? Can the site be accessed before the proposed sequence starts? Six assumed hours alone do not demonstrate a safe or feasible schedule; equipment and overhead are also unknown. Please have the authorized team review the assumptions. You approve this paper draft and I correct it; this note assigns no work. This partial subtotal is neither a complete bid nor an approved work plan. No bid, purchase, work assignment or construction is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Cost Estimators",
+        "href": "/en/career/jobs/cost-estimators"
+      },
+      {
+        "label": "Construction Supervisors",
+        "href": "/en/career/jobs/first-line-supervisors-of-construction-trades-and-extraction-workers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which career pays more nationally?",
+      "answer": "May 2025 OEWS medians were $78,740 for cost estimators and $79,920 for first-line construction and extraction supervisors. The $1,180 difference describes national employee distributions, which overlap, not individual offers."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting wages?",
+      "answer": "No. OEWS percentiles include employees across levels and sectors. Ask for the actual entry grade, guaranteed hours, training and project conditions."
+    },
+    {
+      "id": "3",
+      "question": "Do the wages include overtime and benefits?",
+      "answer": "OEWS excludes overtime premiums, shift differentials, employer benefits, nonproduction bonuses and self-employed earnings; it includes certain production bonuses and commissions. Compare benefits, travel and unpaid gaps separately."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare compensation and growth?",
+      "answer": "For comparable local grades, ask whether each estimator or supervisor offer is a guaranteed salary or hourly rate. For hourly offers, multiply the guaranteed rate by guaranteed paid hours per week and paid weeks; list overtime, bonuses, benefits, travel and training costs separately. Ask whether project time and breaks between assignments are paid. Ask which experience or credentials enter the employer’s grade and whether a new hire can help with quantity takeoffs or supervised crew handoffs. If work is limited to repetitive entry, ask how checked core deliverables and responsibility qualify someone for advancement; do not assume a wage ceiling. As examples of stated base structures rather than current offers, a 2023 King County Housing Authority cost-estimator class specification lists an hourly and monthly range, while a 2026 Hays County road-construction supervisor bulletin lists hourly, monthly and annual ranges for a crew-management role. The employers and locations differ, so these figures cannot rank same-area offers. Neither example establishes a universal bonus or overtime formula; ask each employer for its actual written terms."
+    },
+    {
+      "id": "5",
+      "question": "Can I become an estimator without a construction degree?",
+      "answer": "Some employers value construction or estimating experience, while others require a degree or particular software. Ask which entry tasks are supervised and how the employer reviews work."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these careers in 2026?",
+      "answer": "In 2026, Autodesk Takeoff documents a non-AI workflow: on a 2D sheet, choose a takeoff type and use tools to count or draw lines and areas for measurement. Procore documents entering daily log items with project permissions. These examples show digital assistance, not proof of AI capability or adoption by every employer. AI-generated notes can still be wrong: people must verify quantities, prices, site records and permissions. A tool output cannot approve a bid, authorize work or predict either occupation’s disappearance."
+    },
+    {
+      "id": "7",
+      "question": "Can I move between the careers?",
+      "answer": "Plan reading, scope and communication can transfer. Ask about supervised estimating practice or authorized crew coordination, and check the training and project-specific rules for the actual position."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Occupational, project and state sources",
+      "links": [
+        {
+          "label": "Cost estimator tasks",
+          "href": "https://www.onetonline.org/link/details/13-1051.00"
+        },
+        {
+          "label": "Construction supervisor tasks",
+          "href": "https://www.onetonline.org/link/details/47-1011.00"
+        },
+        {
+          "label": "Cost estimator wages",
+          "href": "https://www.onetonline.org/link/localwages/13-1051.00"
+        },
+        {
+          "label": "Supervisor wages",
+          "href": "https://www.onetonline.org/link/localwages/47-1011.00"
+        },
+        {
+          "label": "DOE historical estimate figure",
+          "href": "https://www1.eere.energy.gov/wind/pdfs/doewater-10107-vol.1-pt2.pdf#page=103"
+        },
+        {
+          "label": "BLS cost estimators",
+          "href": "https://www.bls.gov/ooh/business-and-financial/cost-estimators.htm"
+        },
+        {
+          "label": "BLS OEWS notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "California public works registration",
+          "href": "https://www.dir.ca.gov/public-works/contractor-registration.html"
+        },
+        {
+          "label": "NYC superintendent registration",
+          "href": "https://www.nyc.gov/site/buildings/industry/obtain-a-construction-superintendent-registration.page"
+        },
+        {
+          "label": "OSHA equipment rule",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.602"
+        },
+        {
+          "label": "NIST generative AI profile",
+          "href": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+        },
+        {
+          "label": "Autodesk: perform takeoff on 2D sheets",
+          "href": "https://help.autodesk.com/cloudhelp/ENU/Takeoff-Takeoff/files/Takeoff_2D_Sheets.html"
+        },
+        {
+          "label": "Procore: create daily log items",
+          "href": "https://support.procore.com/products/online/user-guide/project-level/daily-log/tutorials/create-daily-log-items"
+        },
+        {
+          "label": "King County Housing Authority cost estimator class specification (2023)",
+          "href": "https://www.governmentjobs.com/careers/kingcohousing/classspecs/newprint/1594424"
+        },
+        {
+          "label": "Hays County construction supervisor, roads (2026)",
+          "href": "https://www.governmentjobs.com/careers/hayscountytx/jobs/newprint/5202633"
+        }
+      ]
+    }
+  ]
+}

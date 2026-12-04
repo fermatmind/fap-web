@@ -1,0 +1,581 @@
+{
+  "pairId": "craft-artists-vs-fashion-designers",
+  "locale": "zh-TW",
+  "title": "工藝創作者 vs 服裝設計師：手作色差能保留，兩片配飾也能進系列嗎",
+  "shortTitle": "工藝創作者 vs 服裝設計師",
+  "description": "比較工藝創作與服裝設計怎麼核材質色差、系列搭配和樣品限制。附臺灣薪資口徑與紙面評圖練習。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "第七版服裝提案的 C1 已核保留手作色差，C2 欠同批實物照；X 飾片總重 60 克，Y 的 90 克超過 80 克上限。工藝創作者交樣卡及可確認的差異。服裝設計師依使用情境選搭配，保留紙面過關的 X 等試裝回覆。",
+    "roleA": {
+      "badgeTitle": "工藝創作者",
+      "riasecLabel": "何倫 ARE",
+      "aliases": "手工創作者、工藝設計",
+      "keywords": "系列樣卡、自然色差、場景"
+    },
+    "roleB": {
+      "badgeTitle": "服裝設計師",
+      "riasecLabel": "何倫 ARE",
+      "aliases": "時裝設計、服飾設計",
+      "keywords": "搭配、款式規格、系列提案"
+    },
+    "interviewBoundaryTitle": "想主責一件作品的差異，或一套服裝的取捨",
+    "interviewBoundaryQuestions": [
+      "作品變異是我定義，還是依指定圖成件？",
+      "我是否主責選款與規格，能拿到樣衣回饋嗎？"
+    ],
+    "riasecBoundaryNote": "兩職業的何倫前三都是藝術、實作、企業，工藝簡碼 AR，服裝設計 ARE。相同興趣可以走作品或服裝系列，先看你想每天交付什麼。"
+  },
+  "topology": {
+    "title": "同附件，來源卡和服裝規格各有下一手",
+    "summary": "工藝作品可把少量差異寫成材料表現，服裝提案必須同時顧這批樣品如何搭配及使用。一次評圖把要證明的內容分給相關人。",
+    "ariaLabel": "左為工藝樣卡，右為服裝系列提案，中間是內審情境。",
+    "leftZoneTitle": "樣卡先回答個體差異",
+    "leftSteps": [
+      {
+        "title": "找作品特徵",
+        "detail": "說明材質、用途與色差可以出現在什麼範圍。需要同批效果的地方另待實物確認。"
+      },
+      {
+        "title": "查展示能用的描述",
+        "detail": "一張色卡以版次及來源標清能看哪面，圖像認可與全批一致額外留欄。"
+      },
+      {
+        "title": "送工藝責任人評圖",
+        "detail": "主管可核評圖所需的樣卡。用於對外標示、拍攝和販售須另受適當授權與確認。"
+      }
+    ],
+    "centerZoneTitle": "評圖版先鎖外觀與使用條件",
+    "upperBridge": {
+      "title": "樣卡回查",
+      "line1": "可見色差、樣卡版號",
+      "line2": "保留尚缺的同批確認"
+    },
+    "lowerBridge": {
+      "title": "系列回查",
+      "line1": "搭配選項、部件重量",
+      "line2": "保留尚缺的試裝確認"
+    },
+    "rightZoneTitle": "系列提案核搭配與使用",
+    "rightSteps": [
+      {
+        "title": "定一套用法與限制",
+        "detail": "規格把部件數量、單件重量、總量與體驗需求分欄。樣品資料與紙面推算各自附記。"
+      },
+      {
+        "title": "試算後列取捨",
+        "detail": "先刪超限的組合，留下可評圖的選項。會不會妨礙穿著及呈現要等樣衣回饋和確認。"
+      },
+      {
+        "title": "交技術、商品和品牌對口",
+        "detail": "讓樣衣、採購、展演或商品同事查是哪套款式及規格，分清選案、試裝與上架。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列看工藝成品及服裝設計交付",
+    "summary": "前五列供日常比較，從創作物、證據、常用工具到工作決定。展開 2 列問進入條件和改稿代價。",
+    "roleAColumn": "工藝創作者",
+    "roleBColumn": "服裝設計師",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合入行與工作代價",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "日常交付物",
+        "roleA": "把作品本身與材質、尺寸、差異、圖片及可用情境交給委託或展售方。",
+        "roleB": "交系列概念、款式搭配、材料與規格，給打版、商品或展演人員同一個版本。樣衣評語需能回到決策。",
+        "defaultVisible": true
+      },
+      {
+        "id": "proof",
+        "dimension": "什麼算有證據",
+        "roleA": "實物、樣卡、來源以及可允許描述的差異是原件。樣卡未核時不能把它當成全批成果。",
+        "roleB": "可追版的款式及部件、樣衣回饋和評圖決定。紙面限制只說推算合格，還需正式樣件檢視。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "工作工具",
+        "roleA": "用材質圖錄、樣卡、作品照片紀錄及成本表。需要宣傳時對照片權利、資料來源與文字確認。",
+        "roleB": "用服裝繪圖、款式搭配板、部件與材質規格表、樣衣評圖單及版本台帳。設計稿和打版資料用相同版次索引。",
+        "defaultVisible": true
+      },
+      {
+        "id": "limits",
+        "dimension": "誰准用及簽署",
+        "roleA": "創作者可能主責主題和材料表現，採購、展售及量產責任需向合作方確認。公開認證有指定期間、資格和審查。",
+        "roleB": "設計師可提方向和調款，最終樣衣、商品採用及公開呈現依公司授權。作品展演方案也可能另有主辦策劃。",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "通常交給誰",
+        "roleA": "與材料、展務、攝影、零售或工作室交接。關鍵是同一件或一批作品的預期能否重現。",
+        "roleB": "與打版、樣衣、商品、製造與品牌端交接。要和下游確認可調的地方、裁決截止和公布版本。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行與作品",
+        "roleA": "可用同一系列作品附材料卡和差異辨識。如果要送臺灣綠工藝徵選，需另依當期產品與報名條件判斷。",
+        "roleB": "勞動部《成衣服裝設計人員職能基準》列依品牌定位、市場資訊及商品回饋構思季度服裝系列。應徵可做有主題、場合和搭配限制的作品，學歷與技能仍依職缺。",
+        "defaultVisible": false
+      },
+      {
+        "id": "pressure",
+        "dimension": "工時與工作代價",
+        "roleA": "小批作品的耗時受試作、材料差異及寄送影響，作品買斷或改稿還可能壓縮可用案量。",
+        "roleB": "系列提案要配合排程與樣衣回饋，高峰可能同步改搭配與成本。問二次樣、試裝支援和展演時數是否計入。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "第七版評圖，色卡可看而實物仍待證",
+    "summary": "同套服裝提案載兩張色卡與兩組飾片。這回合交的是選案理由，不移動作品或製作狀態。",
+    "triggerLabel": "第七版評圖紀錄：",
+    "triggerBody": "C1 核可保留手作色差，C2 未收同批實物照；上限總重 80 克，款 X 兩片各 30 克、款 Y 各 45 克；試裝未知。",
+    "triggerCaveat": "A 工藝指導人核、作品編輯登；B 服裝主設計核、設計助理登。只能內部評圖，對外宣稱、製作與上架沒批准。",
+    "rows": [
+      {
+        "stage": "從 C1 留作品特徵",
+        "roleLabel": "工藝創作者",
+        "tone": "roleA",
+        "verifiedFacts": "C1 可作手作色差的內部描述。",
+        "openGaps": "C2 欠同批實物照，請樣卡持有人補。",
+        "actionAndApproval": "工藝指導人核評圖內容，作品編輯照核可登錄。"
+      },
+      {
+        "stage": "以重量挑紙面方案",
+        "roleLabel": "服裝設計師",
+        "tone": "roleB",
+        "verifiedFacts": "X 兩片為 60 克，Y 兩片為 90 克。",
+        "openGaps": "Y 超 80 克上限；X 仍待試裝，請樣衣記錄人補。",
+        "actionAndApproval": "服裝主設計核評圖內容，設計助理照核可登錄。"
+      },
+      {
+        "stage": "留當次評圖範圍",
+        "roleLabel": "服裝設計師",
+        "tone": "roleB",
+        "verifiedFacts": "本次只核第七版內部評圖。",
+        "openGaps": "外部宣稱、製作與上架都未核。",
+        "actionAndApproval": "兩軌以各自主管覆核回件。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "可從一頁回到色卡或規格數字",
+    "recoveryAcceptanceCriteria": "保留作品特徵、同批差異及重量條件的依據和下一步。內部提案仍看得到哪個選項要到樣衣階段再證實。",
+    "defenseLayerNote": "題紙重量可重算，但沒有實際試裝。"
+  },
+  "payAndCerts": {
+    "title": "作品接案與服裝設計正職的差別",
+    "summary": "個人工作室手作、品牌系列設計與製造業設計的收入組成各異，薪資調查先分清合併職類。",
+    "salaryHeading": "工藝與服裝合組各看相應產業",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本以 114 年 7 月底在職的全時受僱員工計算 7 月平均經常性薪資。表 3 各種材質手工藝人員平均新臺幣 32,243 元，產品及服裝設計師（含工業設計）平均 56,669 元。表 5 成衣及服飾品製造業的產品及服裝設計師同樣含工業設計，平均 43,907 元。同行業手工藝列樣本數少而未公布。兩個寬職類的平均不能相減當作同縣市的職名薪差，工藝數字也不含自營接案。調查排除金門、連江、公共行政業、國防部所屬軍事機關工廠、免辦工商登記的團體福利社或消費合作社、學校實習場所、救濟機關習藝所與監獄人犯作業場所等，也不含部分工時、無酬家屬、自營作業者及未支薪雇主。\n\n工藝聘僱可問本薪、材料津貼及銷售獎金；工作室接案可另列材料、共作工時、授權和展售分成。服裝設計問本薪與職務津貼外的樣衣支援、上市或季度獎金、業績及出差報酬。\n\n合訂本另外公布 113 年全年均在職的全時受僱員工平均全年薪資所得，是薪資扣繳憑單上的給付總額與法定不計入薪資課稅的退撫提撥金額之和；兩項統計的期間與在職條件不同。跟同縣市、同職級及同聘僱形式的職缺比，先算書面保證的年度現金，再估樣件改稿、跨部門會議與週末展演的有效工時，分開材料或交通核銷。",
+    "certs": [
+      {
+        "name": "工藝產品認證與委託範圍",
+        "officialScope": "工藝中心的臺灣綠工藝有當期入選規則。產品材質、設計及生產方式需依徵選文件核實。",
+        "workplaceBoundary": "工藝創作者可做單件、系列或受雇設計，並依契約約定成果使用。單一認證活動的規則不能代替所有工藝工作。",
+        "verificationTips": "先查是否是作品報名、展售資格或雇主聘僱條件，再找原件。",
+        "officialLinks": [
+          {
+            "label": "工藝中心臺灣綠工藝徵選",
+            "href": "https://twc.ntcri.gov.tw/News_Content.aspx?n=55&s=997",
+            "note": "看原創、生產與報名條件；是特定年度的產品認證徵選。"
+          },
+          {
+            "label": "工藝中心型錄與作品補件",
+            "href": "https://twc.ntcri.gov.tw/Theme.aspx?n=117&s=338",
+            "note": "公開表件需求中的圖文、材質與尺寸欄。"
+          },
+          {
+            "label": "著作權法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017",
+            "note": "第 11、12、37 條。"
+          }
+        ]
+      },
+      {
+        "name": "成衣服裝設計職能、展演與技能檢定",
+        "officialScope": "勞動部《成衣服裝設計人員職能基準》列品牌定位、市場需求及流行趨勢。官方時裝週提供系列作品例，女裝技術士另有甲、乙、丙級檢定。",
+        "workplaceBoundary": "設計師職缺重視是否能把主題、搭配、材料和樣衣回饋整理成協作規格。展演徵選、技能檢定和受雇各有條件。",
+        "verificationTips": "問品牌是否要負責系列決策、樣衣確認、展演或零售成效，並查當期徵選和檢定版本。",
+        "officialLinks": [
+          {
+            "label": "臺北市文化局時裝系列展演",
+            "href": "https://culture.gov.taipei/News_Content.aspx?n=105DA3B367666462&s=41F47D24CF32C65C&sms=725AD18FE9C7BBF3",
+            "note": "用公開品牌系列的創作主題和搭配說明練作品提案。"
+          },
+          {
+            "label": "成衣服裝設計人員職能基準",
+            "href": "https://icap.wda.gov.tw/File/datum/107013001v3.pdf#page=1",
+            "note": "AVA2173-008v3，PDF 第 1 頁。"
+          },
+          {
+            "label": "技能檢定中心女裝職類",
+            "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&s=88342B9088AF5492&sms=DD855C7DF840A224",
+            "note": "甲、乙、丙級應檢資料。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談確認一季的交付點",
+    "interviewChecklistQuestions": [
+      {
+        "label": "改稿",
+        "question": "同批手作差異要由誰承擔或說明？"
+      },
+      {
+        "label": "版次",
+        "question": "誰能給樣衣與選款的最後決定？"
+      },
+      {
+        "label": "收入",
+        "question": "系列發表、加班與材料如何核費？"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜第七版要留下哪個選項",
+    "summary": "選工藝或服裝設計一軌，寫一段第七版紙面評圖。用下方題卡，不需接觸樣件。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "認得兩種作品框架：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "工藝中心臺灣綠工藝徵選",
+        "href": "https://twc.ntcri.gov.tw/News_Content.aspx?n=55&s=997",
+        "note": "看原創、生產與報名條件；是特定年度的產品認證徵選。"
+      },
+      {
+        "label": "臺北市文化局時裝系列展演",
+        "href": "https://culture.gov.taipei/News_Content.aspx?n=105DA3B367666462&s=41F47D24CF32C65C&sms=725AD18FE9C7BBF3",
+        "note": "用公開品牌系列的創作主題和搭配說明練作品提案。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "同一份第七版服裝提案。A 的 C1 色卡已核保留手作色差，C2 缺同批實物照，樣卡持有人可補。B 的飾片總重上限 80 克；X 兩片各 30 克，Y 兩片各 45 克，實際試裝未知，樣衣記錄人可補。工藝指導人核 A 內件、作品編輯依核可登錄；服裝主設計核 B 內件、設計助理依核可登錄。未准對外宣稱、製作或上架。",
+    "taskA": {
+      "title": "A 軌｜寫色卡取捨",
+      "instruction": "寫能留的色差、欠證及補件人。"
+    },
+    "taskB": {
+      "title": "B 軌｜寫搭配取捨",
+      "instruction": "算兩組，選紙面內合格一組，另留試裝未知。"
+    },
+    "rubricTitle": "核所選分工的四件事",
+    "rubricHeading": "先說此時能做什麼",
+    "rubricPassRule": "任選一軌，兩條共用加本軌兩條都齊。",
+    "rubricItems": [
+      "共用：第七版只核內部評圖，對外宣稱、製作與上架未准。",
+      "共用：循題面本軌批准角色，指定人員依核可登錄。",
+      "A軌：C1 已核保留手作色差，可作此輪樣卡描述。",
+      "A軌：C2 缺同批實物照，向樣卡持有人補。",
+      "B軌：X 共 60 克、Y 共 90 克，只有 X 符合 80 克上限。",
+      "B軌：X 試裝仍未知，請樣衣記錄人補。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "第七版採 C1 來說明手作色差，範圍只到這輪樣卡評圖。C2 缺同批實物照，向樣卡持有人補，留在下一次待件欄。由工藝指導人核內件，作品編輯依核可登錄並保留色卡版次。這份評圖沒有改變對外宣稱、製作或上架的狀態，三項仍未獲准。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "第七版只讓 X 進紙面評圖：兩片各三十克共六十，低於八十克；Y 兩片共九十克，超限。X 試裝未知，找樣衣記錄人補。服裝主設計先核內件，設計助理依核可登錄。我另把兩組的重量與試裝缺件分欄，讓接手的人重核；對外宣稱、製作與上架仍未獲准。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週從一張色卡或搭配圖發展作品",
+    "summary": "借工藝中心徵選、臺北時裝週公開說明，紙面用自訂主題、色卡和數值；不需申請認證或報名。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "工藝創作者",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀工藝中心徵選的認證及報名條件。離線作 C1、C2 和同批色差欄，分已核描述與尚缺實物照。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "看工藝中心型錄活動頁的圖片、介紹、材質與尺寸欄，整理一張匿名材料卡，可用自行設定的材質與尺寸代號。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "回看綠工藝徵選的適用產品限制，為自訂樣卡補一欄「比對未完成」，只交作品說明，不套認證名號。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "把第七版樣卡擴為一頁小系列，用型錄欄重看圖文、尺寸及來源標有無缺件。別人能圈出缺哪張照片。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "服裝設計師",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀臺北市文化局公開時裝系列的創作說明。離線用故事主題、使用場合與 X／Y 重量規格寫一頁評圖初稿。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀臺北時裝週 AW26 說明關於布料重量、垂墜及透光，為 X 增「實物觀察尚未取得」欄，紙上重量先算。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "回看公開系列案例中用剪裁、材質及搭配呈現主題的段落，再讀勞動部《成衣服裝設計人員職能基準》PDF 第一頁的品牌定位、市場資訊及商品回饋。離線可直接用品牌定位、市場需求、顧客回饋三欄，各給自訂條件，交 X／Y 規格、版次、試裝待查及樣衣記錄人。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交作品的提案故事、部件選擇、紙上重量、試裝未知與批准紀錄。請同學核出哪個可進評圖、哪個超上限。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "從材質表現或經常選款看自己想練什麼",
+    "summary": "帶一張樣卡或系列選擇問實際專案如何驗收。除了喜歡的部分，挑一項可接受的額外工作。",
+    "skillsHeading": "能提出什麼證據",
+    "skillsOptions": [
+      {
+        "id": "visual",
+        "track": "roleA",
+        "label": "能解釋作品差異",
+        "summary": "用不同樣卡或圖示說明什麼差異算預期。",
+        "interviewQuestions": [
+          "會有人和我核對材料及手作特徵嗎？"
+        ]
+      },
+      {
+        "id": "market",
+        "track": "roleA",
+        "label": "能說清楚展示用途",
+        "summary": "保留授權、樣件或圖像與文字版次。",
+        "interviewQuestions": [
+          "作品拍攝及經銷的使用條款怎麼處理？"
+        ]
+      },
+      {
+        "id": "style",
+        "track": "roleB",
+        "label": "會取捨款式",
+        "summary": "能寫兩種搭配在同一使用情境的優劣。",
+        "interviewQuestions": [
+          "我能提選案且看到核可的理由嗎？"
+        ]
+      },
+      {
+        "id": "fit",
+        "track": "roleB",
+        "label": "會接樣衣回饋",
+        "summary": "把版號、試裝、待改和設計決定接起來。",
+        "interviewQuestions": [
+          "試裝與樣衣決定通常誰記錄？"
+        ]
+      }
+    ],
+    "conditionsHeading": "想談的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "repeat",
+        "track": "roleA",
+        "label": "想控制小批重作量",
+        "summary": "問耗損、改稿上限及後續追加如何報價。",
+        "interviewQuestions": [
+          "同樣款式若需要重作，材料誰付？"
+        ]
+      },
+      {
+        "id": "show",
+        "track": "roleB",
+        "label": "可以支援系列拍攝或展演",
+        "summary": "平日與上場前排程差很多，可先問時間。",
+        "interviewQuestions": [
+          "展演支援如何記工時及休假？"
+        ]
+      },
+      {
+        "id": "sales",
+        "track": "roleB",
+        "label": "願意回應商品端對成本的限制",
+        "summary": "問設計是否能查成本、規格及賣後回饋。",
+        "interviewQuestions": [
+          "材料替換由誰跟設計確認？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請面談人拿一套以前的提案回放：最後是什麼理由決定暫停或保留？"
+    ],
+    "crossTrackNote": "工藝想講材質表現的差異，服裝設計還要把搭配和使用限制交下游。",
+    "offlinePrintHint": "紙上先列一項可採、一項待補和一項不變的決定。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "探索材質、搭配與創作的興趣",
+        "description": "了解藝術和實作偏好會出現在什麼工作。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核你的日常工作條件",
+        "description": "對照獨立做樣與跨部門調整。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "比較更多服飾上下游工作",
+        "description": "從交付和覆核找相鄰工作。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "準備詢問作品核可",
+        "description": "記一筆「同批未知」或「試裝未知」帶去問。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "工藝創作者職業檔案",
+        "href": "/zh-TW/career/jobs/craft-artists"
+      },
+      {
+        "label": "服裝設計師職業檔案",
+        "href": "/zh-TW/career/jobs/fashion-designers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "divide",
+      "question": "可以同時當工藝創作者和服裝設計師嗎？",
+      "answer": "可以一人兼職。工藝端可做系列配飾或材質重現，設計端還要顧款式、搭配、使用限制與樣衣交接。先看哪個交付是主要驗收。"
+    },
+    {
+      "id": "pay",
+      "question": "怎麼看工藝接案和服裝設計薪酬？",
+      "answer": "問本薪範圍、固定津貼、材料核銷、銷售與季度獎金。定級或調薪看相關年資、系列主責、試裝或商品責任。請主管回放最近一次改款，查能否看樣衣證據、提替代與追核可，辨認只整表或傳圖的支援缺。同縣市、同職等、同聘別比較保底及有效工時。"
+    },
+    {
+      "id": "cert",
+      "question": "綠工藝認證或女裝技能檢定是聘任必備嗎？",
+      "answer": "綠工藝是具時間及參加條件的工藝產品認證，女裝技能檢定是具名技能職類。成衣服裝設計人員職能基準可用來看品牌及季度系列職務。服裝設計師的聘用還需回品牌的作品、學經歷與工作地要求。"
+    },
+    {
+      "id": "fit",
+      "question": "紙面重量過關能當作配件已可出貨嗎？",
+      "answer": "重量只是規格裡一格，正式樣件仍要依案試裝及確認採用。若實物未取得，文案和製作狀態維持待決。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 可以替品牌決定用哪款材料嗎？",
+      "answer": "可幫整理公開靈感、檢視得到授權的方式和做規格表初稿。材料觸感、穿著、來源及授權要由負責人查實物和契約。"
+    },
+    {
+      "id": "show",
+      "question": "服裝展演可用來當作品集的哪一部分？",
+      "answer": "可用公開展演梳理系列怎麼說出主題及搭配。自己交出自訂規格和回饋決定，有公開權利的個人成果再放作品集。"
+    },
+    {
+      "id": "lot",
+      "question": "同批色差該如何說明？",
+      "answer": "先以樣卡寫清希望保留的差異，標已核的範圍。只有一張色卡不能證明整批，保留同批照片或檢視紀錄待查。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "a",
+      "title": "A 軌職務與試做原證",
+      "links": [
+        {
+          "label": "工藝中心臺灣綠工藝徵選",
+          "href": "https://twc.ntcri.gov.tw/News_Content.aspx?n=55&s=997",
+          "note": "看原創、生產與報名條件；是特定年度的產品認證徵選。"
+        },
+        {
+          "label": "臺灣工藝型錄活動與表件欄",
+          "href": "https://twc.ntcri.gov.tw/Theme.aspx?n=117&s=338",
+          "note": "圖片、介紹、材質、尺寸及作品補充資料欄。"
+        },
+        {
+          "label": "著作權法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017",
+          "note": "委託作品與授權。"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "title": "B 軌職務與試做原證",
+      "links": [
+        {
+          "label": "臺北市文化局時裝系列展演",
+          "href": "https://culture.gov.taipei/News_Content.aspx?n=105DA3B367666462&s=41F47D24CF32C65C&sms=725AD18FE9C7BBF3",
+          "note": "用公開品牌系列的創作主題和搭配說明練作品提案。"
+        },
+        {
+          "label": "臺北時裝週 AW26 策展與系列公開說明",
+          "href": "https://www.tpefw.com/zh-TW/news/20",
+          "note": "實物的重量、垂墜、透光描述，供紙本評圖參考。"
+        },
+        {
+          "label": "技能檢定中心女裝職類",
+          "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&s=88342B9088AF5492&sms=DD855C7DF840A224",
+          "note": "甲、乙、丙級參考資料。"
+        },
+        {
+          "label": "成衣服裝設計人員職能基準",
+          "href": "https://icap.wda.gov.tw/File/datum/107013001v3.pdf#page=1",
+          "note": "AVA2173-008v3，PDF 第 1 頁，現行職能及季度系列。"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "職類與行業薪資",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查合訂本",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "表 3 PDF 30、35，表 5 PDF 41、47。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,665 @@
+{
+  "pairId": "energy-engineers-except-wind-and-solar-vs-petroleum-engineers",
+  "locale": "en",
+  "title": "Energy Engineers vs. Petroleum Engineers: Systems, Wells, and Work",
+  "shortTitle": "Energy Engineers vs. Petroleum Engineers",
+  "description": "Compare U.S. energy and petroleum engineering by system analysis, reservoir work, pay, licensing, and hands-on paper exercises.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A factory wants to understand why a pump's electricity bill is high. An oil producer wants to understand what a well's output says about the reservoir. An energy engineer follows the system's energy inputs and operating needs; a petroleum engineer follows the well, production and subsurface evidence. Both can work around the same equipment, but the question and deliverable are different. The energy occupation on this page excludes wind and solar specializations; petroleum engineering includes reservoir, drilling and production work. Choose by the evidence you want to investigate, not by an appealing job title alone.",
+    "roleA": {
+      "badgeTitle": "Energy engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Energy systems engineer; energy efficiency engineer",
+      "keywords": "Pumps, motors, load profiles, baseline, energy modeling"
+    },
+    "roleB": {
+      "badgeTitle": "Petroleum engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Reservoir engineer; production engineer; drilling engineer",
+      "keywords": "Reservoir, well, production history, recovery, drilling"
+    },
+    "interviewBoundaryTitle": "Which evidence would be mine to explain?",
+    "interviewBoundaryQuestions": [
+      "Would I build an energy baseline for a pump system and explain its operating assumptions, or interpret production history and propose a well investigation?",
+      "When an analysis changes a project decision, who checks the inputs, approves the recommendation, and owns any regulated engineering document?"
+    ],
+    "riasecBoundaryNote": "The badges rank the top three FermatMind interest dimensions. Interest in realistic, investigative and conventional activities can help identify work to try; it does not establish ability, training, a license, or job suitability."
+  },
+  "topology": {
+    "title": "From operating question to a reviewed decision",
+    "summary": "A pump at an oil facility can be a shared object without making these two roles interchangeable. The energy side establishes what power and operating conditions are included. The petroleum side establishes what production and well conditions mean. A project lead combines the evidence, and an authorized person decides whether a proposed change may proceed. This is a teaching scenario, not a description of either public exercise source.",
+    "ariaLabel": "Energy and petroleum work converge on an authorized project decision.",
+    "leftZoneTitle": "Energy system",
+    "leftSteps": [
+      {
+        "title": "Define boundary",
+        "detail": "Identify the motor, meter, operating hours and tariff; record what the meter includes."
+      },
+      {
+        "title": "Estimate use",
+        "detail": "Build a load profile and cost comparison with units and assumptions that another person can reproduce."
+      },
+      {
+        "title": "Plan verification",
+        "detail": "Specify which readings and operating conditions could establish a comparable baseline and follow-up."
+      }
+    ],
+    "centerZoneTitle": "Reviewed decision",
+    "upperBridge": {
+      "title": "Share operating conditions",
+      "line1": "Equipment and production records need matching periods.",
+      "line2": "Unmatched boundaries limit conclusions."
+    },
+    "lowerBridge": {
+      "title": "Review and release",
+      "line1": "A designated lead decides on the evidence and authority required.",
+      "line2": "Only authorized personnel perform any approved work."
+    },
+    "rightZoneTitle": "Well and reservoir",
+    "rightSteps": [
+      {
+        "title": "Describe the well",
+        "detail": "Assemble well history, production, downtime and available reservoir information."
+      },
+      {
+        "title": "Test interpretation",
+        "detail": "Distinguish an observed production change from a hypothesis about the cause."
+      },
+      {
+        "title": "Recommend a next step",
+        "detail": "Explain data gaps and propose a technical investigation for responsible review."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the titles",
+    "summary": "Start with the question and deliverable, then compare the tools, environment and training. The final rows expose responsibility and decision trade-offs.",
+    "roleAColumn": "Energy engineer",
+    "roleBColumn": "Petroleum engineer",
+    "expandButtonLabel": "Show 3 more rows",
+    "collapseButtonLabel": "Hide training, accountability, and trade-offs",
+    "rows": [
+      {
+        "id": "0",
+        "dimension": "Core question",
+        "roleA": "Where does energy enter and leave a building or industrial system? A load profile connects the electricity or fuel consumed with operating conditions and the service the equipment provides.",
+        "roleB": "What does the well and reservoir evidence imply about production, recovery or a proposed development? A production history needs context about operating conditions and changes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "1",
+        "dimension": "Deliverable",
+        "roleA": "A calculation, system model or reviewable option can show assumptions, energy use, cost sensitivity and a plan for checking the result. A well-written boundary matters as much as a tidy total.",
+        "roleB": "A reservoir interpretation, drilling or production recommendation links evidence and assumptions to an engineering decision. Uncertainty in well data should remain visible when the recommendation is handed over.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Employers and markets",
+        "roleA": "Facilities owners, manufacturers and engineering or energy service firms can need analysis of buildings, motors, pumps, steam or process loads. Job scope depends on the organization and project.",
+        "roleB": "Oil and gas operators and service firms can use reservoir, drilling and production engineering. Projects are tied to resource development and operating decisions; an employer may reorganize work as project priorities change.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools and materials",
+        "roleA": "Utility bills, interval-meter data, pump curves, motor nameplates, spreadsheets and system models serve different purposes. A tariff can change cost without changing the quantity of electricity used.",
+        "roleB": "Well logs, production and downtime histories, reservoir models, pressure measurements and drilling records support distinct questions. A state total cannot establish a single well’s operating cause.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Working conditions",
+        "roleA": "A role can combine desk analysis with site surveys and coordination with maintenance staff. Access rules, noisy equipment, travel and the need to explain uncertainty to nontechnical decision-makers are real conditions to check.",
+        "roleB": "A role can combine office analysis with travel to drilling or well sites. Site location, rotation, weather, protective procedures and coverage outside ordinary hours vary by assignment and should be checked before accepting.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Training",
+        "roleA": "Energy engineering draws on mechanical, electrical, thermodynamic and data skills. Check the degree requirement, whether a trainee gets access to actual system data, and how calculations are reviewed.",
+        "roleB": "BLS describes a bachelor’s degree in petroleum engineering or a related engineering field as the typical entry education. Reservoir and drilling work add domain knowledge; a related degree does not automatically substitute for it.",
+        "defaultVisible": false
+      },
+      {
+        "id": "6",
+        "dimension": "Accountability",
+        "roleA": "The analyst prepares and checks the calculation within the assigned role. Whether a PE must be responsible for a deliverable depends on its legal scope, state, employer and project. A model output does not approve itself.",
+        "roleB": "The analyst must explain the observation, assumptions and uncertainties to the responsible technical lead. An employer’s internal title does not alone establish authority to seal documents or to direct field operations.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Trade-offs",
+        "roleA": "A proposed efficiency measure can require balancing cost, reliability, maintenance and the service a system must provide. A low electricity figure alone does not establish a successful upgrade.",
+        "roleB": "A production recommendation may be constrained by reservoir uncertainty, operating costs, equipment and safety. More production in an aggregate table alone does not establish better recovery or a profitable well.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A shared facility, two separate questions",
+    "summary": "Imagine a project team reviewing a proposed change to surface lift equipment at an oil facility. This is an illustrative handoff, not a claim that the DOE pump table and EIA Alaska totals describe the same site. The manager asks whether the proposed change could affect electricity use while the production team asks what it means for the well. Neither question can be settled from a nameplate or a state aggregate alone.",
+    "triggerLabel": "Review trigger: ",
+    "triggerBody": "The team has a proposed pump change but the previous electricity meter includes more than the lift equipment, and the well history records a shutdown during the comparison period.",
+    "triggerCaveat": "No operation or change is authorized by this example. The organization determines the actual safety procedure, technical review and decision authority.",
+    "rows": [
+      {
+        "stage": "1. Establish the energy boundary",
+        "roleLabel": "Energy engineer",
+        "tone": "roleA",
+        "verifiedFacts": "A shared meter is not a dedicated pump reading, and tariff information alone cannot establish consumption.",
+        "openGaps": "Submeter coverage, operating hours, load, tariff and before/after periods require evidence.",
+        "actionAndApproval": "Prepare a measurement and assumptions note for the designated technical reviewer; do not claim an actual saving."
+      },
+      {
+        "stage": "2. Explain the production record",
+        "roleLabel": "Petroleum engineer",
+        "tone": "roleB",
+        "verifiedFacts": "A shutdown makes operating time part of the comparison, while production and electricity are different measures.",
+        "openGaps": "The cause, restart time, well conditions and any simultaneous changes are unknown.",
+        "actionAndApproval": "Request well-level production and downtime records, then present alternative explanations to the responsible engineer."
+      },
+      {
+        "stage": "3. Decide whether evidence supports action",
+        "roleLabel": "Project lead",
+        "tone": "roleA",
+        "verifiedFacts": "The two notes address separate parts of the same proposed project; neither resolves the other by itself.",
+        "openGaps": "The acceptance criterion, safety review and required authorizations depend on the actual facility and change.",
+        "actionAndApproval": "The designated decision-maker reviews a complete proposal. Authorized site personnel act only under the organization’s procedures and legal requirements."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What would make a comparison useful?",
+    "recoveryAcceptanceCriteria": "A named reviewer can trace the equipment boundary and dates, the downtime record is explained, operating requirements are stated, and the team has agreed how to check the outcome. A change is released only through the actual project’s approval and safe-work process.",
+    "defenseLayerNote": "A desktop calculation is not a field instruction. Where hazardous energy control applies, trained, authorized personnel follow the employer’s procedures; the reader does not touch equipment for this exercise."
+  },
+  "payAndCerts": {
+    "title": "Pay, education costs and engineering authority",
+    "summary": "The available national wage series differ in occupational scope. Use them to understand context, then compare real offers and the path into each role.",
+    "salaryHeading": "What the wage data can and cannot compare",
+    "salaryBody": "The wage distributions overlap: the broad engineering group’s 75th percentile is above the petroleum group’s median, while petroleum’s 10th percentile is above the broad group’s 10th. O*NET reports May 2025 BLS annual wages at the 10th, 25th, median, 75th and 90th percentiles as $66,810, $90,970, $122,930, $158,090 and $189,950 for Engineers, All Other; petroleum engineers are $81,440, $106,270, $144,910, $197,920 and $253,200. The first series is a residual group, not energy-engineer-specific; the second is the detailed petroleum occupation. They are national, same-period USD annual estimates for covered wage and salary employees, but subtracting them does not yield an energy-versus-petroleum pay premium. OEWS straight-time wages exclude overtime premium and benefits.\n\nCompensation can include base pay and, depending on the offer, a bonus, travel or rotation payment and benefits. A salaried title alone does not settle overtime eligibility; duties, pay and law matter. Petroleum offers may describe field travel or rotation, while energy offers may price design, audit or project work differently. These are structures to examine, not guarantees that either role pays a particular allowance. Review who owns the core calculation or well recommendation, the supervision available, and whether professional responsibility is considered in grade and bonus decisions.\n\nFor the same city and level, compare annual base, target and guaranteed bonus, paid hours, overtime eligibility, rotation and travel reimbursements, insurance, retirement match and relocation costs. Also compare entry costs: both paths can involve a four-year degree, but tuition after grants, living expenses, loan interest and paid internships differ. Estimate cash earned and debt outstanding by year five for each actual program and offer; a high published median is not an entry salary or a promise that the more expensive route repays its cost. Texas 2025 medians are $115,810 for the broad group and $164,860 for petroleum; Louisiana figures are $99,070 and $139,640 respectively. The broad-group limitation applies in both states.",
+    "certs": [
+      {
+        "name": "Professional Engineer license",
+        "officialScope": "States regulate engineering practice and set education, examination and experience requirements. NCEES describes a common education, exam and experience path; state boards decide eligibility and the work requiring licensure.",
+        "workplaceBoundary": "A PE license is not established by an employer title. A PE must take responsibility and seal work where state law requires it; a junior engineer may contribute under appropriate supervision.",
+        "verificationTips": "Check the state board register and the scope and responsibility of the actual assignment.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure",
+            "href": "https://ncees.org/licensure/"
+          },
+          {
+            "label": "Texas engineering law and rules",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+          },
+          {
+            "label": "Louisiana law",
+            "href": "https://legis.la.gov/legis/Law.aspx?d=94400"
+          }
+        ]
+      },
+      {
+        "name": "Fundamentals of Engineering exam",
+        "officialScope": "NCEES describes the FE as a first step toward licensure, intended for recent graduates and students close to completing an accredited engineering degree. State rules govern candidate eligibility.",
+        "workplaceBoundary": "Passing an exam is not a PE license, authority to seal a design, or a substitute for required experience. An employer may value the credential in an entry role.",
+        "verificationTips": "Check the NCEES exam and state board rules before enrolling.",
+        "officialLinks": [
+          {
+            "label": "NCEES FE exam",
+            "href": "https://ncees.org/exams/fe-exam/"
+          }
+        ]
+      },
+      {
+        "name": "Degree and program accreditation",
+        "officialScope": "A degree and its program accreditation can affect an engineering licensing pathway; NCEES describes an accredited engineering bachelor’s as the commonly accepted education route. Alternatives depend on state rules.",
+        "workplaceBoundary": "Accreditation is a program attribute, not a personal license. A petroleum concentration can provide relevant preparation, while a related engineering degree can also support entry into petroleum work.",
+        "verificationTips": "Verify the specific program and graduation period, then ask the state board how that education is treated.",
+        "officialLinks": [
+          {
+            "label": "NCEES education pathway",
+            "href": "https://ncees.org/licensure/"
+          },
+          {
+            "label": "BLS petroleum engineer entry",
+            "href": "https://www.bls.gov/ooh/architecture-and-engineering/petroleum-engineers.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions to carry into a real offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Compensation",
+        "question": "Which payments are guaranteed, how are hours and travel treated, and what benefits are included?"
+      },
+      {
+        "label": "Work sample",
+        "question": "What calculation or production recommendation can a first-year engineer prepare, and who reviews it?"
+      },
+      {
+        "label": "Authority",
+        "question": "Which project documents need a licensed engineer’s responsible charge or seal, and who fills that role?"
+      },
+      {
+        "label": "Conditions",
+        "question": "How are site access, travel, rotation and handoffs arranged for this specific position?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper portfolio in 30 days",
+    "summary": "Choose either track or try both. Use public materials, a calculator, and paper or an existing spreadsheet: no account, site visit, operation or seal is required. These are learning artifacts rather than professional engineering work. Save sources, assumptions and revisions so another reader can trace your reasoning.",
+    "tracks": [
+      {
+        "id": "energy",
+        "title": "Energy systems",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Days 1–7",
+            "deliverable": "map a pump system. Input: DOE's *Improving Pumping System Performance*, introduction and Appendix C. Draw a one-page boundary showing the pump, motor, electrical input, fluid path and the information needed to establish operating conditions. Finish with a five-item input list, including run hours, tariff and the motor's rated information. Mark unknown values rather than inventing them."
+          },
+          {
+            "weekLabel": "Days 8–14",
+            "deliverable": "build a cost sensitivity sheet. Input: DOE Appendix C Table 1. Transcribe the one-year 4, 6 and 8 cents/kWh columns, and calculate the two adjacent dollar differences. Deliver a labeled table with units, original page, assumed motor size, efficiency, continuous operation and full load. Check each value against the original. Explain in a caption why a price scenario is not a measured energy saving."
+          },
+          {
+            "weekLabel": "Days 15–21",
+            "deliverable": "plan a baseline. Input: DOE's system-assessment discussion. Write a one-page hypothetical data request with measurement boundary, period, operating schedule, flow or pressure needs, and meter or billing limitations. Give two factors that could prevent a before/after comparison and the evidence needed to resolve each. Do not measure or alter an operating system."
+          },
+          {
+            "weekLabel": "Days 22–30",
+            "deliverable": "review memo. Combine the diagram, table and request into a two-page memo proposing what should be reviewed before an efficiency decision. List at least two uncertainties, a verification method, and the role of an authorized technical reviewer. A reader should be able to trace every numerical statement to the DOE table."
+          }
+        ]
+      },
+      {
+        "id": "petroleum",
+        "title": "Petroleum engineering",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Days 1–7",
+            "deliverable": "interpret the data dictionary. Input: EIA's December 2025 well-distribution report, methodology and Figure 7. Make a one-page glossary defining oil-well count, annual oil production, production-rate bracket and Z_Total. Quote the source location for each definition or explain when the figure itself supplies the label. Keep oil and gas well columns distinct."
+          },
+          {
+            "weekLabel": "Days 8–14",
+            "deliverable": "reproduce a trend. Input: Figure 7. Transcribe Alaska's 2022–2024 oil-well counts and annual oil production in a two-column table with year and units. Calculate the year-to-year changes for each measure. Compare the transcribed entries to the original and explicitly mark both series as statewide aggregates."
+          },
+          {
+            "weekLabel": "Days 15–21",
+            "deliverable": "frame an investigation. Use the 2023–2024 changes to draft a one-page question list: which wells enter each annual total, what production and downtime histories would help, and which changes to operating conditions require evidence? Separate at least three observations from hypotheses. Do not attribute an aggregate change to any one well."
+          },
+          {
+            "weekLabel": "Days 22–30",
+            "deliverable": "briefing and handoff. Create a two-page briefing with the source and date, a small trend table, at least two limits, and three requested records. Add a handoff to a responsible petroleum engineer stating what the data can establish and what requires well-level evidence and authorized review. Check that no recommendation claims an actual site was changed."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Select what you want to investigate in each column. These are independent prompts, not a score: a person can enjoy an engineering task and still decide that a specific schedule or travel requirement does not work. Use an interview or a supervised project to test the missing information.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "boundary",
+        "label": "Define a system boundary",
+        "summary": "Name what equipment, inputs and outputs belong in an energy comparison, and state which meter captures them. A readable diagram exposes missing data.",
+        "interviewQuestions": [
+          "Can a new engineer review real meter boundaries and receive feedback on an energy calculation?"
+        ]
+      },
+      {
+        "id": "calculations",
+        "label": "Check a calculation",
+        "summary": "Keep units, dates and assumptions next to a calculation. A reproducible cost estimate lets another engineer see how a tariff or operating schedule affects the result.",
+        "interviewQuestions": [
+          "How are assumptions and spreadsheet calculations checked before a recommendation is used?"
+        ]
+      },
+      {
+        "id": "production",
+        "label": "Interpret production history",
+        "summary": "Separate a well observation from an explanation. Compare periods and identify shutdowns, equipment changes and gaps before drawing a conclusion.",
+        "interviewQuestions": [
+          "Which well or reservoir data can a junior engineer analyze, and who reviews the interpretation?"
+        ]
+      },
+      {
+        "id": "communicate",
+        "label": "Communicate uncertainty",
+        "summary": "Write a short note for a technical lead that distinguishes what is known, what is estimated and what additional information could change the decision.",
+        "interviewQuestions": [
+          "Can I see an example of how your team records assumptions and open technical questions?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "travel",
+        "label": "Travel and location",
+        "summary": "A facilities survey or well-site assignment can require travel. Ask for the actual project location, overnight expectations and travel coverage rather than assuming a title determines the schedule.",
+        "interviewQuestions": [
+          "How many recent assignments required overnight travel, and how was that time handled?"
+        ]
+      },
+      {
+        "id": "site",
+        "label": "Site access and safety",
+        "summary": "A plant or field visit has access rules and potentially hazardous equipment. The employer’s orientation, protective equipment and procedures define what a visitor may do.",
+        "interviewQuestions": [
+          "What training and supervision precede a first site visit?"
+        ]
+      },
+      {
+        "id": "hours",
+        "label": "Hours and handoffs",
+        "summary": "A field rotation, shutdown, deadline or remote team can change working hours. Ask how handoffs work when someone is away and how urgent requests are covered.",
+        "interviewQuestions": [
+          "What schedule and on-call commitments are written into this role?"
+        ]
+      },
+      {
+        "id": "development",
+        "label": "Learning and review",
+        "summary": "A junior title is more useful when a person can see inputs, perform parts of the core analysis and receive feedback, rather than only reformatting a finished deliverable.",
+        "interviewQuestions": [
+          "What work would I own in the first six months, and who would review it?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which data can I actually access?",
+      "What is the first deliverable and who reviews it?",
+      "What hours, travel and training are required?"
+    ],
+    "crossTrackNote": "Keep your skills observations and working-condition preferences separate. Neither list certifies competence or overrides the conditions in a written offer.",
+    "offlinePrintHint": "Print or copy the two lists and write one example beside each selected item. Bring the unanswered questions to an interview or mentor conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper comparison: pump cost or oil production?",
+    "summary": "Choose one track and use its separate public source or the offline facts. Write on paper; do not operate equipment or connect these independent datasets.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Exercise material: ",
+    "factSummarySegments": [
+      {
+        "text": "DOE’s historical table assumes a 100-hp pump motor at 90% efficiency, continuously operated at full load. The one-year row shows $29,000 at 4 cents/kWh and $58,000 at 8 cents/kWh. EIA’s Alaska Z_Total rows show 1,857 oil wells and 143 million barrels annual oil production in 2023, versus 1,869 wells and 142 million barrels in 2024. These are statewide aggregates, not a shared facility or individual well records."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "DOE sourcebook, Appendix C, Table 1, PDF page 107",
+        "href": "https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf#page=107"
+      },
+      {
+        "label": "EIA well distribution report, Figure 7, PDF page 14",
+        "href": "https://www.eia.gov/petroleum/wells/pdf/WDR2025_Full%20Report.pdf#page=14"
+      }
+    ],
+    "taskA": {
+      "title": "Track A: energy",
+      "instruction": "Calculate the annual difference between the two DOE prices. Write a cost note naming the assumptions and one missing piece of site evidence before calling it a saving."
+    },
+    "taskB": {
+      "title": "Track B: petroleum",
+      "instruction": "Calculate the changes in oil-well count and annual oil production. Write a production note distinguishing statewide figures from a well-level explanation and naming one record to investigate."
+    },
+    "rubricTitle": "Check each track",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose one track and meet both shared checks plus the two checks for your chosen track.",
+    "rubricItems": [
+      "Both: Identify the source and period or relevant row.",
+      "Both: Separate the observed figures from an unsupported conclusion; name a record needed for further assessment.",
+      "Track A: Calculate $58,000 − $29,000 = $29,000 per year.",
+      "Track A: State the 100-hp motor, 90% efficiency, continuous operation at full load, and tariff assumptions; do not label a tariff difference measured efficiency savings.",
+      "Track B: Calculate +12 oil wells and −1 million barrels of annual oil production.",
+      "Track B: State these are Alaska totals; do not infer an individual well’s performance or cause."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "DOE Table 1's one-year row gives $29,000 at 4 cents per kWh and $58,000 at 8 cents, a $29,000 annual difference for its illustrated 100-hp motor at 90% motor efficiency, continuously operated at full load. This is a price comparison using the table's assumptions, not proof that equipment became more efficient or that a real site saved money. Before evaluating a project I would request its actual meter boundary, run hours and tariff, then compare a consistent operating period with the responsible engineer.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "EIA Figure 7's Alaska total shows 1,857 oil wells and 143 million barrels in 2023, and 1,869 oil wells and 142 million barrels in 2024. The change is 12 more oil wells and one million fewer barrels of annual oil production. These are statewide annual totals; they do not identify the same wells or establish a cause for the change. I would seek well-level production and downtime histories before explaining a particular well's performance to the responsible engineer."
+  },
+  "tools": {
+    "title": "Choose one useful next step",
+    "summary": "Pick the tool that matches your current question. You do not need to complete both assessments to use the comparison or worksheet.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "One next step",
+        "tone": "roleA",
+        "title": "Explore career interests",
+        "description": "If you have not settled on a direction, use the Holland 60 interest assessment to identify activities you want to investigate.",
+        "purposeHint": "Find activities to try",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "One next step",
+        "tone": "roleB",
+        "title": "Review work preferences",
+        "description": "If you want to examine working style and conditions, the career planning assessment offers a separate way to reflect.",
+        "purposeHint": "Check work-style preferences",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "One next step",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "If a third occupation attracts you, select another pair and compare its responsibilities and working conditions.",
+        "purposeHint": "Change the pair",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "One next step",
+        "tone": "accent",
+        "title": "Keep your questions",
+        "description": "If you are ready to act, record the evidence you want and the questions you will take to a mentor or interview.",
+        "purposeHint": "Plan your next conversation",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Energy engineers",
+        "href": "/en/career/jobs/energy-engineers-except-wind-and-solar"
+      },
+      {
+        "label": "Petroleum engineers",
+        "href": "/en/career/jobs/petroleum-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "choose",
+      "question": "Which job should I explore first?",
+      "answer": "Start with energy engineering if you want to investigate electricity or fuel use across equipment and building or industrial systems. Start with petroleum engineering if you want to interpret well and reservoir evidence or evaluate drilling and production. Try one task from each public-source exercise, then compare the kind of uncertainty you enjoyed resolving. A job description can combine responsibilities, so ask for the first deliverable and its review process rather than choosing by title alone."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare compensation and career growth?",
+      "answer": "Compare the written package and responsibility at the same level and location. Base salary, target or guaranteed bonuses, travel or rotation pay, overtime treatment, insurance and retirement contributions can all affect the value of an offer; payment terms vary by employer. Check whether the role gives a new hire access to a core energy calculation or well recommendation, rather than only transcription or formatting. Ask how technical depth, documented responsibility and licensure enter the employer’s grading and bonus review. The 2025 energy proxy includes multiple engineering occupations, so a difference from petroleum’s median does not measure the pay advantage of switching careers."
+    },
+    {
+      "id": "license",
+      "question": "Do both engineers need a PE license?",
+      "answer": "Not every entry-level position requires a PE, but the state, activity, supervision and project determine whether licensed responsible charge or a seal is required. The common U.S. pathway combines education, exams and experience under state rules. Texas has a limited entity and personnel exception covering reasonable modifications to existing buildings, facilities or other real-property fixtures not accessible to the public and owned, leased or otherwise occupied by the entity, or work related only to the entity’s manufactured products, for the entity or personnel under its direct supervision and control; it is not permission to offer unrestricted public engineering. Louisiana’s specified subsurface oil and gas evaluation provision addresses engineers in good standing with licensure and excludes surface design and assessments, among other limits. Check the board and the assignment before assuming an exception applies."
+    },
+    {
+      "id": "ai",
+      "question": "What can software and AI help with in 2026?",
+      "answer": "Spreadsheets and modeling software can organize records, calculate scenarios and display trends; an AI assistant can draft an explanation for human review. A reviewer must check source values, units, boundaries, model assumptions and whether the suggested interpretation follows from the data. Neither a generated summary nor an aggregate trend establishes a well-level cause or authorizes a field change. The responsible engineer and the organization’s approval process retain their roles; no replacement percentage or employment forecast follows from these examples."
+    },
+    {
+      "id": "degree",
+      "question": "Can I enter either field with a related engineering degree?",
+      "answer": "A related engineering degree can be a route into petroleum engineering, according to BLS, but the actual role may require specific reservoir, production or drilling knowledge. For energy work, compare a program’s mechanical, electrical, thermodynamics and data coursework with the target job. Check the program’s accreditation and your state’s licensing rules if a PE path matters. Internships and supervised projects can help you inspect the work before paying for another credential; neither alone grants a license."
+    },
+    {
+      "id": "switch",
+      "question": "Can a petroleum engineer move into energy systems or the reverse?",
+      "answer": "A move is possible when an employer values the transferable engineering and data skills, but the missing technical context matters. A petroleum engineer can practice identifying meter boundaries and evaluating pumps and utility costs; an energy engineer can learn well histories, reservoir concepts and production terminology. Build a traceable public-data work sample and ask for supervised feedback. A transition into regulated work still depends on the state, the task and the responsible engineer, not just the portfolio."
+    },
+    {
+      "id": "data",
+      "question": "Does more production or a lower bill prove better performance?",
+      "answer": "No. A bill can change because the tariff, run hours or equipment boundary changed; production can change with well count, downtime and many other conditions. Compare like periods and record what the meter and production data include. A credible investigation needs evidence at the relevant equipment or well level, plus a clear decision criterion and review. The DOE and EIA exercise sources are independent illustrations, not before-and-after evidence from one site."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "0",
+      "title": "Occupation tasks",
+      "links": [
+        {
+          "label": "Energy O*NET",
+          "href": "https://www.onetonline.org/link/details/17-2199.03",
+          "note": "Occupation identity and tasks; broader wage group."
+        },
+        {
+          "label": "Petroleum O*NET",
+          "href": "https://www.onetonline.org/link/summary/17-2171.00",
+          "note": "Occupation tasks and work context."
+        },
+        {
+          "label": "BLS petroleum handbook",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/petroleum-engineers.htm",
+          "note": "Duties, degree and workplace."
+        }
+      ]
+    },
+    {
+      "id": "1",
+      "title": "Pay",
+      "links": [
+        {
+          "label": "Energy national wage",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.03",
+          "note": "May 2025 BLS figures for Engineers, All Other."
+        },
+        {
+          "label": "Petroleum Louisiana and national wage",
+          "href": "https://www.onetonline.org/link/localwages/17-2171.00?st=LA",
+          "note": "May 2025 BLS wage percentiles."
+        },
+        {
+          "label": "Texas energy broad-group wage",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.03?st=TX",
+          "note": "May 2025 broad-group state median."
+        },
+        {
+          "label": "Texas petroleum wage",
+          "href": "https://www.onetonline.org/link/localwages/17-2171.00?st=TX",
+          "note": "May 2025 state median."
+        },
+        {
+          "label": "Louisiana broad engineering group wage",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.05?st=LA",
+          "note": "Same Engineers, All Other grouping, not a specific specialty."
+        },
+        {
+          "label": "BLS OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Survey coverage, wages and exclusions."
+        },
+        {
+          "label": "BLS percentile definition",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "How to read wage percentiles."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Training and authority",
+      "links": [
+        {
+          "label": "NCEES licensure",
+          "href": "https://ncees.org/licensure/",
+          "note": "Education, examinations and experience; state rules govern."
+        },
+        {
+          "label": "NCEES FE exam",
+          "href": "https://ncees.org/exams/fe-exam/",
+          "note": "FE exam purpose."
+        },
+        {
+          "label": "Texas practice acts and rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf",
+          "note": "Section 1001.057 and limits."
+        },
+        {
+          "label": "Louisiana state law",
+          "href": "https://legis.la.gov/legis/Law.aspx?d=94400",
+          "note": "Section 37:702 resource-evaluation provision."
+        },
+        {
+          "label": "Louisiana public and private work",
+          "href": "https://www.legis.la.gov/legis/Law.aspx?d=94399",
+          "note": "Section 37:701 industrial work and responsible charge."
+        },
+        {
+          "label": "Federal Student Aid",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Comparing education costs and aid."
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Practice",
+      "links": [
+        {
+          "label": "DOE pump sourcebook",
+          "href": "https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf#page=107",
+          "note": "Appendix C, Table 1, pump motor cost example."
+        },
+        {
+          "label": "EIA distribution of wells",
+          "href": "https://www.eia.gov/petroleum/wells/pdf/WDR2025_Full%20Report.pdf#page=14",
+          "note": "December 2025 Figure 7, Alaska totals."
+        },
+        {
+          "label": "OSHA hazardous energy control",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147",
+          "note": "Scope and authorized employee requirements."
+        },
+        {
+          "label": "EIA oil production overview",
+          "href": "https://www.eia.gov/energyexplained/oil-and-petroleum-products/where-our-oil-comes-from.php",
+          "note": "U.S. production context."
+        }
+      ]
+    }
+  ]
+}

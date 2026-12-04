@@ -1,0 +1,617 @@
+{
+  "pairId": "chemical-technicians-vs-materials-scientists",
+  "locale": "zh-TW",
+  "title": "化學實驗室技術員 vs 材料科學研究員：兩張霧度表寫同值，你想追量測紀錄，還是判斷材料差異？",
+  "description": "用同樣霧度與不同方法版的透明片，對照臺灣化學實驗室技術員與材料科學研究員的量測、研究、薪資與準備。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "P4、P5 的霧度表都填百分之五，方法版不同，P5 的量測位置未記，另有一張表面影像。化學實驗室技術員要把原讀值、樣本履歷和方法找齊；材料科學研究員要判斷兩張表可否回答材料的性質差異、線痕有沒有合理對照。想把每次量測和原件對起來，先看化學實驗室技術員。喜歡從物性及表面觀察提出可驗證的解釋，先看材料科學研究員。",
+    "roleA": {
+      "badgeTitle": "化學實驗室技術員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "化學檢驗技術員、品管技術員、實驗室分析技術員。澄清依方法量測、委驗或檢法開發。",
+      "keywords": "儀器編號、校正、原讀值、方法版"
+    },
+    "roleB": {
+      "badgeTitle": "材料科學研究員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "材料研究員、材料開發研究員、材料研發工程師。任用職稱不一定能看出研究和檢測的比例。",
+      "keywords": "表面影像、霧度、物性、對照組"
+    },
+    "interviewBoundaryTitle": "把「負責儀器」問到真正的工作結果",
+    "interviewBoundaryQuestions": [
+      "要求保留哪些欄位？新人遇方法歧異可否提複核，何時能協助驗證方法而非只抄值？",
+      "研究缺對照或條件不同時，誰確認假設和解釋？可不可以決定哪些資料不納入？"
+    ],
+    "riasecBoundaryNote": "本頁兩職都顯示何倫 IRC。好奇同一個物性問題的人，可以從想交原始證據或想交比較結論，下步再查教育與職場條件。"
+  },
+  "topology": {
+    "title": "兩張量測表不能直接當成同一個材料結論",
+    "summary": "技術員保住能重讀的資料鏈，研究員再看讀值、影像與條件能不能放一起。回到兩片最初的原始標籤，比先做平均更有用。",
+    "ariaLabel": "同一份薄片資料先查記錄、再查比較，兩邊分別核可。",
+    "leftZoneTitle": "技術軌｜建立結果履歷",
+    "leftSteps": [
+      {
+        "title": "辨明受理及方法版",
+        "detail": "以樣本標籤、受理時間、方法版、儀器編號與點檢對到同一份原紀錄。"
+      },
+      {
+        "title": "追讀值及證明",
+        "detail": "逐筆保留相同單位和來源，若版次或量測位置未知，交待查而不沿用別片記錄。"
+      },
+      {
+        "title": "交主管複核",
+        "detail": "把可追的原件、方法及缺欄整理成一張索引。結果核可依院外或廠內的實驗室程序。"
+      }
+    ],
+    "centerZoneTitle": "兩片與各自的測試紀錄",
+    "upperBridge": {
+      "title": "把同值和同條件分開",
+      "line1": "霧度是已記的讀值。",
+      "line2": "影像和方法要分清來源。"
+    },
+    "lowerBridge": {
+      "title": "交原始材料給下一位",
+      "line1": "技術端保留樣本、方法與複核。",
+      "line2": "研究端保留結論前提與對照。"
+    },
+    "rightZoneTitle": "研究軌｜定義比較與替代解釋",
+    "rightSteps": [
+      {
+        "title": "先讀資料條件",
+        "detail": "寫兩片是否同批、條件、位置與量測的差別。分清表面線痕與霧度是兩種觀察。"
+      },
+      {
+        "title": "界定可回答範圍",
+        "detail": "若方法版或位置不同，列尚未排除的差異，不把同值當材料等效，也不把影像當已知成因。"
+      },
+      {
+        "title": "交對照問題",
+        "detail": "要求同條件資料或查樣本的過往，列替代解釋及停止下結論的理由供同儕複核。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "實驗室工作可從測試走到研究，兩軌驗收不同",
+    "summary": "相似職缺可能都寫材料或儀器。挑一份可公開成果，看你要交的是有效量測紀錄、方法驗證還是解釋。",
+    "roleAColumn": "化學實驗室技術員",
+    "roleBColumn": "材料科學研究員",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "交付成果",
+        "roleA": "樣本履歷、使用的量測方法版、證明、原讀值及偏差或補件紀錄。讓同事從報告追回片號、時間及儀器。",
+        "roleB": "研究問題、條件可比的資料表、性質差異和限制。寫能支持、仍未知、要補何種對照，讓團隊決定下一步。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "場域分工",
+        "roleA": "工廠檢驗、委託測試或材料研究支援。任用可能是例行品管、輪值或受訓後參與檢法改版。",
+        "roleB": "研發、科技研究單位、大學或企業的材料團隊。不同專長研究聚合物薄片、塊材、加工或界面，實際工作說明優先。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一線工具",
+        "roleA": "樣本登錄、方法及版次表、校正和點檢紀錄、LIMS、光學或物性儀器。要從報告找到原件與設備資料。",
+        "roleB": "材料表徵紀錄、表面影像、膜厚或物性、統計圖，以及對照和研究筆記。按研究問題使用顯微鏡、物性或譜圖等工具。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "真實工作代價",
+        "roleA": "重複工作中仍要確保可追溯，送樣時間和急件可能壓縮檢驗整理。面談問誰負責班末校正、確認及督導。",
+        "roleB": "資料差異可能來自樣本、方法等多個因素，遇欠對照得放下互相衝突的解釋。研究進度不等於量測件數。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "品質和審查",
+        "roleA": "先依接受條件留記錄，若結果或證據不全可提出複核。正式報告由授權人審查，廠內品質放行依另定流程。",
+        "roleB": "研究員對結論的證據負責，不代替實驗室核原件。材料物性的相關不能直接當成線痕、加工或失效的原因。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "入行訓練",
+        "roleA": "化學、化工、材料及其他相關科系可按職缺補品管或量測。相關技能檢定要查代碼及報檢，不可拿類似名稱互換。",
+        "roleB": "材料及相關理工背景可以公開資料、研究專題與論證作品展示能力。特定研究職可能要求研究學位或既有專長。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "工作時間",
+        "roleA": "受理、批次核對、儀器時段和結果複核是不同工作。確認固定班、輪班、急件及資料補件如何計入。",
+        "roleB": "可在出現新的表徵後與其他專業討論；同一研究可能要等第二批或更完整的履歷才能投稿、報告。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "往上走的責任",
+        "roleA": "增加方法驗證、複核支援、品質追溯等責任，就查職缺是否提供培訓及怎麼評職級。",
+        "roleB": "能獨立定研究問題、挑對照、交一份可重讀的研究結論；如果兼任導入或儀器管理，先問時間及成果怎麼分。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同為百分之五，P5 的紀錄和影像能放進結論嗎？",
+    "summary": "P4 的方法版和校正可追，P5 方法不同、位置沒記。另有影像寫 P5 一道線，其出現順序不清。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "合成表先收兩份霧度原值和一張影像。P4 方法 M2，有校正紀錄；P5 是 M1，未記量測位置。",
+    "triggerCaveat": "試片方法和位置條件沒有補全，不能當同法測得相等。保留線痕觀察，成因和出現先後待查。",
+    "rows": [
+      {
+        "stage": "證據交班",
+        "roleLabel": "化學實驗室技術員",
+        "tone": "roleA",
+        "verifiedFacts": "P4、P5 寫同值而方法不同，P4 有校正紀錄。",
+        "openGaps": "P5 量測位置不見，需回原件核 P5 的其他證明。",
+        "actionAndApproval": "原圖表照存，列方法與位置差異，向實驗室主管提複核，未核前別合併原始欄。"
+      },
+      {
+        "stage": "材料比較",
+        "roleLabel": "材料科學研究員",
+        "tone": "roleB",
+        "verifiedFacts": "P5 原影像可見一道線，霧度是另一欄的觀察。",
+        "openGaps": "方法、位置、樣本前史及影像先後不足，無法推成因。",
+        "actionAndApproval": "提出同條件對照或回查來源，寫暫不宣稱等效或成因，由研究負責人核。"
+      },
+      {
+        "stage": "覆核回覆",
+        "roleLabel": "兩軌授權同仁",
+        "tone": "roleB",
+        "verifiedFacts": "待查證據已對到來源，不需抄掉原件。",
+        "openGaps": "完成資料與能解釋的結論需要各自驗收。",
+        "actionAndApproval": "實驗室主管複核量測證據，研究負責人核材料限制。一份補件改變哪些段落要讓人追得回去。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "可以回到何種原證",
+    "recoveryAcceptanceCriteria": "原檔保存，片號、方法及照片都有欄。待核事項需有窗口，未知保持未知，研究端不得把影像、量測相似或校正混作同一結論。",
+    "defenseLayerNote": "這是透明片紙面例。沒有化學品、真實樣品、儀器設定或分析操作。"
+  },
+  "payAndCerts": {
+    "title": "薪資與入行｜工業檢驗背景有數，研究職仍要看聘書",
+    "summary": "一邊可看化工技術員的寬類背景，一邊用材料研究的學位、專長及具體聘用資料。",
+    "salaryHeading": "化工技術員市場背景與材料研究缺口",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3 的工業及服務業全體「化工技術員」，114 年 7 月經常性薪資新臺幣 48,305 元、113 年全年薪資所得 78.4 萬元；表 5 製造業總計同列 48,983 元與 80.2 萬元。月欄指 114 年 7 月底在職，年欄指 113 年全年均在職，兩者皆限全時受僱。政府機關、小學以上各級公私立學校、兼職與自營等排除；政府機關的實驗室約用、大學材料研究職、接案測試另看書面。化工技術員涵蓋較多工作，兩表也未可核出材料科學研究員單列，無法用其與其他技術、工程類別算薪差。\n\n檢測職的固定給付之外，先確定班務、儀器支援和出勤如何計，是否另有夜班或績效。材料研究的約用可能按學位、任用及計畫期。共用儀器需要等候、補件及資料複核，若在非原排時段做要核怎麼計工時。申請的研究經費或差旅報支另列。\n\n同城同雇用形式先算保證給付，再列估計浮動。若檢驗工作要自己複核或協作方法，就查是否認列職級；研究職要看能否定研究問題或只做一次量測。把常班、等儀器、加班、輪班及跨地點的時間都算進有效工時。",
+    "certs": [
+      {
+        "name": "化學實驗室的技能證明",
+        "officialScope": "115 年全國技能檢定公告第 2 梯次列 12300 化工乙、丙。其他年度、級別與資格回技能檢定中心公告。",
+        "workplaceBoundary": "技術士、雇主與機構認證是三種不同要求，需各核工作授權和報告複核。",
+        "verificationTips": "請雇主說明對不同科系、檢定、量測設備或班別的門檻。",
+        "officialLinks": [
+          {
+            "label": "勞動部技能檢定中心",
+            "href": "https://www.wdasec.gov.tw/"
+          },
+          {
+            "label": "勞動部 115 年全國技能檢定公告",
+            "href": "https://ws.wda.gov.tw/Download.ashx?n=5YWs5ZGKMTE15bm05bqm5YWo5ZyL5qqi5a6a5LmL5qKv5qyh44CB6IG36aGe57Sa5Yil44CB5aCx5ZCN5Y%2BK5ris6Kmm562J55u46Zec5LqL6aCFKDExNDA4MjnlhazlkYopLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvOTc2Ny8xODMzNjMvMDExYTc0YTQtMmQwYi00ZGU4LThkMDEtODhhMzFhODE2YjY4LnBkZg%3D%3D#page=5"
+          },
+          {
+            "label": "TAF ISO/IEC 17025 測試實驗室",
+            "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/"
+          }
+        ]
+      },
+      {
+        "name": "材料科學研究的聘用",
+        "officialScope": "材料科學可按機構、學位、表徵及研發經驗。沒有從材料服務頁推論全職類的通用入職條件。",
+        "workplaceBoundary": "研究及學研設備須有訓練及授權。只有受託且依法為冶金工程的場景，才按實際類科及資格核，不能擴到全部材料研究。",
+        "verificationTips": "查雇主需要量測、整理、比較、研究設計或製程協作；各成果如何複核與認列？",
+        "officialLinks": [
+          {
+            "label": "工研院晶圓厚度及薄膜量測技術",
+            "href": "https://aoiea.itri.org.tw/Home/TechDetail/2608"
+          },
+          {
+            "label": "工研院材料影像分析技術",
+            "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=13_content&MmmID=1036233405427625204&SiteID=1&Trt_idx=4490"
+          },
+          {
+            "label": "台灣就業通雇主研發職務樣本",
+            "href": "https://job.taiwanjobs.gov.tw/internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=70375"
+          },
+          {
+            "label": "專技高考技師考試規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=R0040049"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把給薪之外的工作放上桌",
+    "interviewChecklistQuestions": [
+      {
+        "label": "定級",
+        "question": "新手能負責哪次原件追查，這項責任如何定級？"
+      },
+      {
+        "label": "時間",
+        "question": "急件、儀器排班與會議如何計工時？"
+      },
+      {
+        "label": "保證",
+        "question": "固定給付、保證月數和浮動獎金各是什麼？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "桌面作品",
+    "title": "四週完成可追的量測履歷，或一份有效的比較",
+    "summary": "來源只取公開服務名稱及本頁合成片材資料。對照依紙卡完成，不需要接觸實際樣品。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "技術軌的原件與異常包",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "看 TAF 測試認證正文的測試領域、試驗類別、產品歸屬及代碼，離線可看題卡第一段。用第二段 P4、P5 填樣本、讀值、方法、位置及證明，缺欄照留；不替合成薄片指定認證代碼。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "以題卡 P4 附校正、P5 位置空作一次證據核對。交一張保留原值及待補欄的副本，標清哪則不能代填。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "合成回覆「P5 的位置仍未記，但已找到方法 M1 文件」。交補件索引，方法、位置及校正不能合併成一欄。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "用前面各張原件、補件和差異列表做交班索引。另一人能從報告追回兩筆讀值和待查，實驗室主管核。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "研究軌的小型材料證據備忘",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀工研院材料影像技術介紹和題卡的 P5 照片描述，交兩片資料的樣本、方法、位置、照片有無四欄，不填沒給的欄。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "從題卡兩個百分之五與一張影像出發，寫兩個待驗的解釋及各需何證據。影像線痕和霧度同值都留原描述。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "用一張新合成紙片卡「補來 P4 影像，未見線痕；拍攝條件未附」。比較首次與補件，交已知、待查的修訂原因。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "從原表及第 3 週影像紙卡交一份材料備忘，註明能否判等效或成因。讓人能指出結論所依的前提與研究覆核人。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "選出你想被交付哪一張工作單",
+    "summary": "先從自己願意長期追的細節下手，面談同時核對資料、結果與對照的責任。",
+    "skillsHeading": "技能｜你想交什麼",
+    "skillsOptions": [
+      {
+        "id": "lab",
+        "track": "roleA",
+        "label": "保留能查的讀值",
+        "summary": "把報告和樣本、方法、校正對上。",
+        "interviewQuestions": [
+          "方法改版前後誰負責複核？"
+        ]
+      },
+      {
+        "id": "audit",
+        "track": "roleA",
+        "label": "跟進一個到件差異",
+        "summary": "在紀錄有空欄時標來源、時間和複核人。",
+        "interviewQuestions": [
+          "這份職缺有沒有看原件及提偏差的工作？"
+        ]
+      },
+      {
+        "id": "research",
+        "track": "roleB",
+        "label": "把物性與證據接起來",
+        "summary": "描述影像及物性結果，找最值得追的解釋。",
+        "interviewQuestions": [
+          "研究結論由誰核，會留何種原資料？"
+        ]
+      },
+      {
+        "id": "match",
+        "track": "roleB",
+        "label": "設一個可比對照",
+        "summary": "兩批或兩種方式要有清楚可比條件，否則先收縮問題。",
+        "interviewQuestions": [
+          "設備與樣本待補時怎麼選對照？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜每週願意承擔什麼",
+    "conditionsOptions": [
+      {
+        "id": "shift",
+        "track": "roleA",
+        "label": "習慣把每筆資料留完整",
+        "summary": "同一儀器或不同班交接也要追版本。",
+        "interviewQuestions": [
+          "急件與例行驗證是否各有時段？"
+        ]
+      },
+      {
+        "id": "cost",
+        "track": "roleA",
+        "label": "能核儀器與細節",
+        "summary": "試驗完也要承擔重查、修訂及交接。",
+        "interviewQuestions": [
+          "誰安排校正、輪班與急件？"
+        ]
+      },
+      {
+        "id": "long",
+        "track": "roleB",
+        "label": "能等條件補全",
+        "summary": "試片對照少或方法不同時，可能要回到問題重做。",
+        "interviewQuestions": [
+          "怎麼看研究進度及中途結果？"
+        ]
+      },
+      {
+        "id": "limit",
+        "track": "roleB",
+        "label": "願意說證據尚有限",
+        "summary": "要接受同儕挑戰，不能把可能當結論。",
+        "interviewQuestions": [
+          "有時間讀文獻、整理圖表及驗證嗎？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請給一件可分享的工作物，指出哪些是我每週真正負責。",
+      "試用期驗收以件數、追溯、方法或研究設計為主？"
+    ],
+    "crossTrackNote": "看中測試及研究的人可以找有檢法改善或材料表徵的職缺，先問有沒有負責結果和對照的空間。",
+    "offlinePrintHint": "印一張兩片紀錄，分別圈出已知和缺件。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜寫原始證據便條或材料比較便條",
+    "summary": "任選一軌。同值的兩張合成表要交給不同人。只讀紙面值、方法版和影像，沒有實作。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "TAF ISO/IEC 17025 測試實驗室",
+        "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/"
+      },
+      {
+        "label": "工研院材料影像分析技術",
+        "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=13_content&MmmID=1036233405427625204&SiteID=1&Trt_idx=4490"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "TAF 測試認證分化學、機械、光學等領域，識別試驗類別、產品歸屬和代碼。工研院公開影像技術可支援材料分析；本題只用合成紀錄。\n\nP4、P5 都寫霧度百分之五。P4 方法 M2，有校正紀錄；P5 方法 M1，量測位置欄空。P5 的一張表面影像見一道線。\n\n照片的拍攝先後、拍攝條件及試片過往未知。實驗室主管複核記錄，研究負責人核材料比較。兩片原表、標示及影像保存。",
+    "taskA": {
+      "title": "技術軌｜交兩筆測值履歷",
+      "instruction": "列兩片原值與方法，指出缺欄、誰複核及未核前如何保留。"
+    },
+    "taskB": {
+      "title": "材料軌｜交比較限制",
+      "instruction": "說霧度數字與線痕能支持什麼，哪種結論應暫緩，及想要的對照或原件。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：保留 P4、P5 同為百分之五的原表與原影像。",
+      "共用：標拍攝先後與過往未知，照權責交。",
+      "A軌：P4 M2 並有校正，P5 M1 缺位置。",
+      "A軌：向實驗室主管提原紀錄複核，未核不代填。",
+      "B軌：兩方法及條件不可直接比，線痕只是一項觀察。",
+      "B軌：要求同條件對照或補位置與先後，交研究負責人核。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "原表保留 P4、P5 的霧度百分之五和 P5 影像，先拍哪批及操作歷史未知。P4 是 M2 且有校正，P5 用 M1，沒記量測位置，先留空。把批號、來源、原方法和缺欄分開交給實驗室主管複核。若有人補件，記上時間與對應原件再改狀態，缺資料不能拿另一片的欄位代填。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "P4 用 M2、P5 用 M1，霧度都記百分之五，兩張原表照留。P5 量測位置空，原影像有一道線；拍攝先後、條件與試片過往未知。現有證據不能判等效或成因。向原資料人補同方法、同位置對照及影像履歷，讓研究負責人核資料能支持哪種比較，再把原影像附回備忘。"
+  },
+  "tools": {
+    "title": "選一個能幫你識別下一份職缺的入口",
+    "summary": "把做試驗和做研究當兩種工作樣本來看。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "找喜歡的表徵活動",
+        "description": "看興趣活動裡較想做實作或資料研究哪一部分。",
+        "purposeHint": "探索第一份目標。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "比較研究和輪班偏好",
+        "description": "用工作方式結果回到量測、研究及工作班次。",
+        "purposeHint": "已有兩個方向。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "改比檢驗與其他材料職",
+        "description": "在兩個相關職業間核實真實工作。",
+        "purposeHint": "需要併排判斷。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "留下一個面談任務",
+        "description": "記想交的量測履歷或對照，準備問驗收。",
+        "purposeHint": "想制定行動。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "化學實驗室技術員職業檔案",
+        "href": "/zh-TW/career/jobs/chemical-technicians"
+      },
+      {
+        "label": "材料科學研究員職業檔案",
+        "href": "/zh-TW/career/jobs/materials-scientists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "同一個儀器，材料研究與檢驗技術員怎麼分？",
+      "answer": "看誰負責條件與結果。技術端會在方法、原值和來源上留完整證據，研究端還要把背景、對照及解釋以可查方式寫出。職缺可混合，先問各自比例。"
+    },
+    {
+      "id": "faq-2",
+      "question": "技術員一定是做例行操作嗎？",
+      "answer": "有的工作以例行檢驗為主，有的可追異常、參與檢法改進或提出複核。請雇主給公開或去識別的紀錄範例，確認從收到樣本到誰核結果。"
+    },
+    {
+      "id": "faq-3",
+      "question": "材料科學研究員能不能不做測試？",
+      "answer": "材料研究可能由研究人員設計假設和分析，儀器由受訓的量測同仁操作。已可取得的資料、對照和責任仍要寫清楚，免得把影像或作業配置當成推論。"
+    },
+    {
+      "id": "faq-4",
+      "question": "比較兩份聘書時怎麼看定級和有效工時？",
+      "answer": "先抄保底本薪、固定津貼與保證月數，把績效與專案等浮動分開。再問方法驗證、複核、研究主責的定級及調薪機會。用去識別工作物區分只接件抄值、轉圖，還是能交異常與對照。用同城同雇用樣態的保證收入、夜班、等候、加班與通勤折算。"
+    },
+    {
+      "id": "faq-5",
+      "question": "工研院可查材料科學研究員的平均薪資嗎？",
+      "answer": "其服務及研究頁可確認具體材料方向，勞動部正式表沒有可核的固定職名單列。研究職要按學位、聘期、任用部門及工作責任另看實際聘書。"
+    },
+    {
+      "id": "faq-6",
+      "question": "2026 年 AI 能標影像或整理方法版嗎？",
+      "answer": "用允許的資料可先標影像與整理表格。技術員須回原件核校正、位置和方法；研究者須確認比較和替代解釋。AI 標記需要有人核對，不當作新量測，沒給的欄不能靠猜。"
+    },
+    {
+      "id": "faq-7",
+      "question": "練作品能用公司照片或數據嗎？",
+      "answer": "依公司對詮釋資料、影像及外部展示的規定。未取得明確權限就用本頁合成題卡，照樣可以交出可重演的原件清單及研究限制。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "全體與製造業資料",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查定義",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部完整報告表 3 技術與檢驗",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=32"
+        },
+        {
+          "label": "勞動部完整報告表 5 技術",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=42"
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "title": "化工技能及臺灣實務任用",
+      "links": [
+        {
+          "label": "勞動部 115 年全國技能檢定公告",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=5YWs5ZGKMTE15bm05bqm5YWo5ZyL5qqi5a6a5LmL5qKv5qyh44CB6IG36aGe57Sa5Yil44CB5aCx5ZCN5Y%2BK5ris6Kmm562J55u46Zec5LqL6aCFKDExNDA4MjnlhazlkYopLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvOTc2Ny8xODMzNjMvMDExYTc0YTQtMmQwYi00ZGU4LThkMDEtODhhMzFhODE2YjY4LnBkZg%3D%3D#page=5"
+        },
+        {
+          "label": "勞動部技能檢定中心",
+          "href": "https://www.wdasec.gov.tw/"
+        },
+        {
+          "label": "台灣就業通雇主檢驗職務樣本",
+          "href": "https://job.taiwanjobs.gov.tw/internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=2452469"
+        },
+        {
+          "label": "台灣就業通檢法開發技術員職務",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/company_desc2.aspx?BRANCH_ID=&EMPLOYER_ID=50797"
+        },
+        {
+          "label": "台灣就業通雇主研發職務樣本",
+          "href": "https://job.taiwanjobs.gov.tw/internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=70375"
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "title": "測試認證與材料表徵",
+      "links": [
+        {
+          "label": "TAF ISO/IEC 17025 測試實驗室",
+          "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/"
+        },
+        {
+          "label": "工研院測試驗證服務",
+          "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=14&MmmID=1036233405457223112&SiteID=1"
+        },
+        {
+          "label": "工研院晶圓厚度及薄膜量測技術",
+          "href": "https://aoiea.itri.org.tw/Home/TechDetail/2608"
+        },
+        {
+          "label": "工研院材料影像分析技術",
+          "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=13_content&MmmID=1036233405427625204&SiteID=1&Trt_idx=4490"
+        },
+        {
+          "label": "工研院微結構檢測分析",
+          "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=1220237465553625031&MmmID=1220237422605107207&SiteID=1"
+        },
+        {
+          "label": "工研院微結構與材料公開課程",
+          "href": "https://college.itri.org.tw/Info/InfoData/fc4eabc7-9a31-470b-a12b-76a823fe48d0"
+        },
+        {
+          "label": "TAF 標準方法版別及能力座談",
+          "href": "https://www.taftw.org.tw/report/2026/59/2025-OJT/"
+        },
+        {
+          "label": "專技高考技師考試規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=R0040049"
+        }
+      ]
+    }
+  ]
+}

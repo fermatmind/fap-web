@@ -1,0 +1,561 @@
+{
+  "pairId": "public-relations-managers-vs-writers-and-authors",
+  "locale": "zh-TW",
+  "title": "公關經理 vs 作家與內容創作者：活動延期，誰核對外訊息、誰改寫給讀者",
+  "description": "從延期公告、新聞稿和發言授權比較臺灣公關經理及作家與內容創作者，含工作環境、薪資及入行。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "場館通知活動延期，承辦還沒確定新日期，報名者已開始詢問。公關經理先確認誰有權說延期、哪些細節已核，並安排聲明、發言及後續更正。作家與內容創作者把已核事實寫成易懂的公告、長短稿或報導，留下出處及仍待查處。機構公關可以寫第一版，作者也可以提出溝通風險；差別在於公關要協調組織如何對外承擔，作者要對文字、表達、允許引用及查證的段落負責。",
+    "roleA": {
+      "badgeTitle": "公關經理",
+      "aliases": "公關經理、公關主管、企業溝通",
+      "keywords": "公關、新聞稿、發言人、訊息協調",
+      "riasecLabel": "何倫 ECS"
+    },
+    "roleB": {
+      "badgeTitle": "作家與內容創作者",
+      "aliases": "撰稿、內容創作者、作家",
+      "keywords": "成文、引文、改稿、資料查證",
+      "riasecLabel": "何倫 AEC"
+    },
+    "interviewBoundaryTitle": "把實際交件問清楚",
+    "interviewBoundaryQuestions": [
+      "什麼情況下我要代寫，什麼情況需要協調、批稿或出面？",
+      "公關、作者及法務各要看哪一稿？"
+    ],
+    "riasecBoundaryNote": "何倫碼用於探索工作興趣。聘任、授權、資格與待遇需另逐項查。"
+  },
+  "topology": {
+    "title": "先鎖已核事實，再把話寫到不同媒體",
+    "summary": "一份訊息可能給官網、客服、媒體和合作方。先查以何種角度對外講，再留作者版本和核稿。",
+    "ariaLabel": "兩種工作如何交接",
+    "leftZoneTitle": "公關經理",
+    "leftSteps": [
+      {
+        "title": "列事實與對外問題",
+        "detail": "確認主辦、時間、通路、費用或異動有無核可。把需要回覆的受眾問題、責任人和時點分欄。"
+      },
+      {
+        "title": "由對外權責者核可",
+        "detail": "安排主管、法務或發言人依實際權限核稿。無法確認的承諾不加進對外版本。"
+      },
+      {
+        "title": "協調各發布管道更新",
+        "detail": "讓官網、現場、社群和客服的時間及說法同步。改稿保持發布紀錄和回應方式。"
+      }
+    ],
+    "centerZoneTitle": "交接與核可",
+    "upperBridge": {
+      "title": "組織溝通",
+      "line1": "發言、事實與發布管道責任",
+      "line2": "須有權者核發布"
+    },
+    "lowerBridge": {
+      "title": "內容寫作",
+      "line1": "原句、出處及讀法",
+      "line2": "待核敘述留空"
+    },
+    "rightZoneTitle": "作家與內容創作者",
+    "rightSteps": [
+      {
+        "title": "查素材與原意",
+        "detail": "依公開公告、訪談或事實表找來源，用符合讀者的篇幅。文字需回內容本身而非套標題。"
+      },
+      {
+        "title": "寫有依據的稿及備註",
+        "detail": "交原稿、縮寫版或其他媒體文，清楚區分已證和待核。若使用引述，記受訪者允許範圍，與合作方署名分開。"
+      },
+      {
+        "title": "回改與交稿",
+        "detail": "保留因時程、法律或篇幅改動的理由。未獲准的平臺、文案和引文先不出版。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "比交件、工具與工時",
+    "summary": "用活動通知比公關和作者的交件責任，再看版本、發言權、工時與雇主。",
+    "roleAColumn": "公關經理",
+    "roleBColumn": "作家與內容創作者",
+    "expandButtonLabel": "展開3項對照",
+    "collapseButtonLabel": "收合補充對照",
+    "rows": [
+      {
+        "dimension": "主要交件",
+        "roleA": "公關計畫、媒體與關係人對應、發言稿、警示版及正式公告。事件異動時確認有無核定的回應。",
+        "roleB": "報導、稿件、遊程或品牌文章、短文與不同載體版本。以可查文字、來源與修訂回答，視題材保留證據。",
+        "id": "row-1",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "一線工具及材料",
+        "roleA": "訊息表、新聞稿、發言稿、媒體名單、通路排程、進度及關係人待辦。外用文件與內部核可應分。",
+        "roleB": "文字處理、逐字稿、版本比對、引文與原始公告、採訪紀錄、用字規格。因讀者變動調整內容但不虛加結論。",
+        "id": "row-2",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "雇主及週期",
+        "roleA": "企業、公部門、社福、代理商或機構傳播。活動、年度報告、媒體詢問和突然事件有不同工時。",
+        "roleB": "出版、編輯部、品牌委託與各類內容團隊。專案短稿要快回，人文或長篇可能等採訪、編輯和審稿數輪。",
+        "id": "row-3",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "對外權責",
+        "roleA": "公關經理可協調經核內容，但發言、退款、法律說法及組織承諾依授權。收到內部變動不代表可發布。",
+        "roleB": "作者對證據與措辭負責，編輯或委託端另核新版本。寫過稿或提供試讀不自然取得代表機構發布的權限。 ",
+        "id": "row-4",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "工作環境與勸退代價",
+        "roleA": "要先聽多單位意見，再處理即時詢問、等待核准及多通路。某些單位要求晚間或假日值守，要事先查。",
+        "roleB": "研究、寫作和待回覆皆需時間。臨時改期、受訪者不回或編務要求重來時，需保留原句與依據。",
+        "id": "row-5",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "學歷與轉職分水嶺",
+        "roleA": "傳播、行銷或其他專長看雇主；經理職重組織協調、決策紀錄與應對。沒有通用公關執照。",
+        "roleB": "雇主看題材、寫作能力、來源及改稿；作品是關鍵，不同單位可有學歷偏好。轉公關另補授權、時程及協調。",
+        "id": "row-6",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "待遇及責任",
+        "roleA": "月薪、專案、獎酬和夜間待命；從經理頭銜問是否真管理團隊、費用與發言。",
+        "roleB": "按件、月薪、版稅或委託，各拆資料蒐集、修稿、交期限與交付後重寫。",
+        "id": "row-7",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "收到新資料時怎麼交接",
+        "roleA": "主辦或客服追加資訊後，按有權的人重核是否可外發，列一版應換哪些發布管道及是否需要公開更正。",
+        "roleB": "重寫受影響的文字時保留變更理由、出處、適用平台和仍待核的欄位，將兩份能讀的稿交責任編輯查。",
+        "id": "row-8",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "原定場次已延期，新日期尚未確定",
+    "summary": "假想社區講座改期。主辦方有延期確認，但網站和合作方的圖文仍留原日程。",
+    "triggerLabel": "情境起點：",
+    "triggerBody": "活動已確定不按原定時間辦，新日及票券處理都待核。公告草稿二版在手，網站一版仍未替換。",
+    "triggerCaveat": "合成演練，不對真實組織發聲，不操作發布或寄送。",
+    "rows": [
+      {
+        "stage": "核可作訊息",
+        "roleLabel": "公關端",
+        "tone": "roleA",
+        "verifiedFacts": "延期已確認，有二版草稿，網站一版。",
+        "openGaps": "新日期及票券安排仍未核。",
+        "actionAndApproval": "公關承辦查主辦，發言主管核公開稿。"
+      },
+      {
+        "stage": "寫合用版本",
+        "roleLabel": "撰稿端",
+        "tone": "roleB",
+        "verifiedFacts": "只可基於已證延期寫稿。",
+        "openGaps": "新日、票券與網站改版均不能預告已定。",
+        "actionAndApproval": "撰稿人查事實表，責任編輯核文字。"
+      },
+      {
+        "stage": "交下一輪",
+        "roleLabel": "編務與對外發布",
+        "tone": "neutral",
+        "verifiedFacts": "舊頁仍見原安排。",
+        "openGaps": "哪個版本獲准與上架時點。",
+        "actionAndApproval": "由各管道負責人依核可稿更新，保存版本及更正。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "如何確認交接完成",
+    "recoveryAcceptanceCriteria": "核延期事實、查新日與票券條件；先備妥只談已證內容的文案。經有權角色核稿，統一版本再準備交各通路。",
+    "defenseLayerNote": "公開內容同時交事實、訊息來源及回覆日。當新資料進來，保留上一版及更正時點。"
+  },
+  "payAndCerts": {
+    "title": "薪資與資格：看實際工作和聘任",
+    "summary": "公關專業寬類與撰稿寬類能做就業背景。比較經理或接案要拿現實職務和聘書。",
+    "salaryHeading": "臺灣受僱原表能回答到哪裡",
+    "salaryBody": "勞動部正式表 3「公關專業人員」為 55,900 元、82.3 萬元，表 15 企業總管理機構及管理顧問業子欄為 48,972 元、62.4 萬元，皆含未任經理的公關專業人員，並非公關經理專屬。「編輯、作家及有關撰稿人員」表 3 為 44,430 元、58.2 萬元，表 12 出版業子欄 44,496 元、57.8 萬元，未拆自由寫作及不同委託。先是 114 年 7 月全時受僱平均經常性薪資新臺幣元，後為 113 年全年均在職平均薪資所得新臺幣萬元。兩種族群與產業子欄都不同，不能直接算職差。\n\n公關職先核是否固定月薪、危機待命、績效、現場與開會。作者職拆採訪、撰稿、圖文版本、加急、改稿和使用權。相同公司如果一名員工兼寫作、活動與發言，請問主要職級與用人依據，不要把三份責任當同一句交辦。\n\n比較同城同級，列保證年額、外出或晚間、改稿時數、短期空檔及特定項津貼。撰稿接案時可按每個落版的稿件、修訂輪與授權期間估工時，公關則看實際承擔提案、手上經費和主管決策時段。",
+    "certs": [
+      {
+        "name": "公關管理與發言權限",
+        "officialScope": "勞動部職業資訊列媒體關係、議題及危機管理，學歷與實績依企業或機關用人條件。",
+        "workplaceBoundary": "機構內發言代表與公告核決有各自權限；傳播訓練或作品不自動有對外發言資格。",
+        "verificationTips": "請主管示範一個正式新聞稿的事實、發言人及核稿分工。"
+      },
+      {
+        "name": "內容寫作與使用權",
+        "officialScope": "沒有普遍撰稿執照。委託、受僱、姓名表示、引用與改作依著作權法及約定。",
+        "workplaceBoundary": "題材可要求語言、查證、專業或文字簡報，參與稿件仍回當案授權。",
+        "verificationTips": "帶私有原稿先獲許可。一般面談可用較短的公開文章或自寫替代作品。"
+      }
+    ],
+    "interviewChecklistTitle": "拿聘書問清責任和給付",
+    "interviewChecklistQuestions": [
+      {
+        "label": "1",
+        "question": "活動急件及週末回覆如何算工時？"
+      },
+      {
+        "label": "2",
+        "question": "文案或報導可放作品集嗎？"
+      },
+      {
+        "label": "3",
+        "question": "採訪、稿費、跨平台和改期如何寫進合約？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "分開評估工作技能和條件",
+    "summary": "取一份公開通知試調成稿，想想更想查風險與協調，還是更想聚焦寫作。",
+    "skillsHeading": "可以練的技能",
+    "skillsOptions": [
+      {
+        "track": "roleA",
+        "label": "寫能查證的訊息表",
+        "summary": "列延期、地點、票券、時點和下一次訊息。",
+        "id": "check-1",
+        "interviewQuestions": [
+          "發言人、主辦和客服各找誰？"
+        ]
+      },
+      {
+        "track": "roleA",
+        "label": "管理對外發布管道",
+        "summary": "按身分決定哪一版網站、電子郵件及客服可用。",
+        "id": "check-2",
+        "interviewQuestions": [
+          "發布管道不同時如何同步更正？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "用一句話交已核事實",
+        "summary": "分標題、正文、活動行動及不得推測的地方。",
+        "id": "check-3",
+        "interviewQuestions": [
+          "原始公告及合作稿要如何存？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "把改稿映回事實",
+        "summary": "留引文、用詞、已核和消息尚未確定。",
+        "id": "check-4",
+        "interviewQuestions": [
+          "會要求幾稿、哪個版本算交件？"
+        ]
+      }
+    ],
+    "conditionsHeading": "願意承擔的條件",
+    "conditionsOptions": [
+      {
+        "track": "roleA",
+        "label": "接受現場和急件",
+        "summary": "臨時改期或更正有回覆時限。",
+        "id": "check-5",
+        "interviewQuestions": [
+          "下班後由誰看訊息？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "接受反覆修文",
+        "summary": "場合、文長、通路及引用人改動會改稿。",
+        "id": "check-6",
+        "interviewQuestions": [
+          "什麼更動需加算？"
+        ]
+      },
+      {
+        "track": "common",
+        "label": "接受保密及核稿",
+        "summary": "未核內容可能不共享，須配合發言及署名程序。",
+        "id": "check-7",
+        "interviewQuestions": [
+          "面談可看到公開的核稿示例嗎？"
+        ]
+      },
+      {
+        "track": "common",
+        "label": "核案期與改期",
+        "summary": "活動停辦或更改可能改工時，預先留書面約定。",
+        "id": "check-8",
+        "interviewQuestions": [
+          "急件或額外通路由誰核費？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "什麼情況下我要代寫，什麼情況需要協調、批稿或出面？",
+      "公關、作者及法務各要看哪一稿？"
+    ],
+    "crossTrackNote": "工作能力有重疊。想轉職先拿自己有權用的版本示例，寫清曾有哪種責任。",
+    "offlinePrintHint": "寫一份最想練的成品和一個要請雇主證明的條件。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：活動確定延期，新日期仍空白",
+    "summary": "任選一軌寫一張短卡。讀公開延期公告的狀態寫法，題面使用另一個自造活動。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公開文件：",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "林業及自然保育署｜竹博覽會花蓮展區延期公告",
+        "href": "https://www.forest.gov.tw/park/news/0078860",
+        "note": "2026 年正式公告分原定日期、延期及另行通知。"
+      },
+      {
+        "label": "全國法規資料庫｜著作權法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017",
+        "note": "第 5、10-1、11、12、16、17、37 條，文字表達、受聘受僱、署名、禁止不當變更與授權。"
+      }
+    ],
+    "factSummaryHeading": "題面與離線資料：",
+    "factSummary": "公開資料摘要：林業保育署的公開範例分原定日期、延期與另行通知。角色及時點均為合成，可離線抄版本、事實、待核、發布管道和核可欄。\n\n五月十二日十一時，延期已確認，新日與票券處理未知。內部稿二版、網站一版未換。公關承辦查主辦、發言主管核發布；撰稿人查事實表、責編核文。尚未核可外發。",
+    "taskA": {
+      "title": "A 軌｜給發言主管的備忘",
+      "instruction": "寫時間、兩版、已核和未知、誰查誰核及下次時間。寫出可準備的對外範圍與外發條件。"
+    },
+    "taskB": {
+      "title": "B 軌｜交一段標題或短訊",
+      "instruction": "列時間與兩版、延期和待查，寫一句可供核稿的話。記誰查誰核、下次查核及目前使用範圍。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，共用兩項加上所選軌兩項都完成才算通過。",
+    "rubricItems": [
+      "共用：五月十二日十一時，延期已確認，內部二版、網站一版未換。",
+      "共用：新日與票券處理未知，仍未核外發。",
+      "A軌：公關承辦查主辦、發言主管核發布。",
+      "A軌：留下一次查核，先備已證事實，核後才能發布。",
+      "B軌：撰稿人查事實表、責編核文。",
+      "B軌：留下一次查核及一句只供核稿的訊息。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "五月十二日十一時，內部稿二版，網站一版未換。延期已確認，新日及票券處理尚未核，稿不能外發。公關承辦中午查主辦，發言主管核發布。先備延期、暫無新日期的說明，對外需先獲核可與確認取代一版。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "五月十二日十一時，內部二版，網站一版仍在。延期已確認，新日及票券未知，未核外發。撰稿人十三時查事實表，責編核文。送核稿寫「活動延期，新日期待確認。」在核權前僅供內部，不先寫退票方式。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 天作品",
+    "title": "四週做公關溝通冊或文稿版本作品",
+    "summary": "公開公告與自造素材，按再查與授權驗收。沒有實際發布。",
+    "tracks": [
+      {
+        "id": "portfolio-1",
+        "title": "公關經理",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀公共機關延期公告，交一張原日期、現況與待確認欄，能回到實際公開原句。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用同一合成活動做發布管道與回覆責任圖，請同學指出網站、客服及媒體各需要知道什麼。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "擬替換舊稿的發布與更正記錄，明列時點、授權及讀者可能看到兩版的處理。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交一份合成溝通案的責任冊，含事實、聲明版本、回覆與待辦，另一人能查哪一份才可外發。"
+          }
+        ]
+      },
+      {
+        "id": "portfolio-2",
+        "title": "作家與內容創作者",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀公開告知寫三種篇幅的自寫通知，標已證事實與未附細節。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "擬一篇活動前瞻短稿，逐條標明活動來源及引述依據，找人回讀一處未知。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "完成編輯回覆和署名計畫，包含修訂、平台、保密及作品集允許，手上有合法自寫素材。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交短稿、長稿、出處與改稿理由，請讀者分辨因讀者調整的用字與新情報。"
+          }
+        ]
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "公關經理也會寫文章嗎？",
+      "answer": "會。新聞稿、說帖或聲明可能由公關起草，但經理的主要考驗還包括事實查證、關係協調與對外責任。",
+      "id": "faq-1"
+    },
+    {
+      "question": "公關和寫作怎麼談待遇？",
+      "answer": "拆固定、按案、值守、稿費、使用權。問定級是否納入帶人、危機協調、獨立主筆及查證。代轉貼或代改字卻接不到成品要核價值。同城近資歷折算保證年額、工時、改稿和交通，固浮看書面。",
+      "id": "faq-2"
+    },
+    {
+      "question": "撰稿人能替機構答記者嗎？",
+      "answer": "依實際職務與授權。作者可說明稿件來源及寫法；代表機構作承諾或發言需確認被授權。",
+      "id": "faq-3"
+    },
+    {
+      "question": "被委託寫公告後能放作品集嗎？",
+      "answer": "看委託、保密與使用條件。可引用的網站版本與未核內部稿須分開，署名與節錄另核。",
+      "id": "faq-4"
+    },
+    {
+      "question": "想從撰稿轉公關經理，要補哪件作品？",
+      "answer": "做一份公開消息的事實表、發布管道差異和回覆安排，再附誰核、何時更新和待查。作品需顯示會協調與承擔。可附三個時點與三個核准角色，請同學指出哪份文字須等主辦確認，哪份只可先在內部整理。避免把好看的成品當成有發言權的證明。",
+      "id": "faq-5"
+    },
+    {
+      "question": "2026 年內容管理、監測工具及 AI 可幫哪些忙？",
+      "answer": "能比版本、彙整待查、整理公開稿和提醒發布管道更新。新日期、對外承諾、授權及正式發布仍由人核。",
+      "id": "faq-6"
+    }
+  ],
+  "tools": {
+    "title": "用一個工具接下一步",
+    "summary": "想知道自己適合不同工時與溝通位置，用職業工作表記最想問的稿件責任。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "興趣｜60 題",
+        "meta": "興趣｜60 題",
+        "tone": "neutral",
+        "title": "何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "purposeHint": "想找到有興趣的活動",
+        "description": "先找想投時間的工作活動，縮窄方向。",
+        "ctaLabel": "查看工作興趣"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式｜94 題",
+        "meta": "工作方式｜94 題",
+        "tone": "accent",
+        "title": "職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "purposeHint": "在意環境與工時",
+        "description": "將工作方式和實際職缺條件並排。",
+        "ctaLabel": "對照工作方式"
+      },
+      {
+        "id": "compare",
+        "badge": "任選兩職業",
+        "meta": "任選兩職業",
+        "tone": "roleA",
+        "title": "職業對照工具",
+        "href": "/zh-TW/career/compare",
+        "purposeHint": "搜尋時看見另一種職務",
+        "description": "另選兩個職業查各自的工作產出。",
+        "ctaLabel": "另選兩職業"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談及作品",
+        "meta": "面談及作品",
+        "tone": "roleB",
+        "title": "職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet",
+        "purposeHint": "要帶問題去找雇主",
+        "description": "留下面談要問的技能、職缺和查證動作。",
+        "ctaLabel": "填職業探索工作表"
+      }
+    ],
+    "profileLinksLabel": "臺灣繁中職業檔案",
+    "profileLinks": [
+      {
+        "label": "公關經理職業檔案",
+        "href": "/zh-TW/career/jobs/public-relations-managers"
+      },
+      {
+        "label": "作家與內容創作者職業檔案",
+        "href": "/zh-TW/career/jobs/writers-and-authors"
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "statistics",
+      "title": "勞動部職類薪資原件",
+      "links": [
+        {
+          "label": "勞動部｜114 年職類別薪資調查報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "調查方法、詳細表及正式附註。"
+        },
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "全時受僱職業細類月薪與全年所得。"
+        },
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式表 12",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435012.ods",
+          "note": "出版業子欄。"
+        },
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式表 15",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435015.ods",
+          "note": "實際引用的是企業總管理機構及管理顧問業子欄，公關專業人員原表第 57 列第 11–13 欄。"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "制度、實務及練習原件",
+      "links": [
+        {
+          "label": "勞動部 Jobooks｜公關主管／發言人",
+          "href": "https://jobooks.taiwanjobs.gov.tw/News2_Content.aspx?n=4&s=1960",
+          "note": "050202 工作描述及主要工作，列媒體關係、議題與危機管理。"
+        },
+        {
+          "label": "林業及自然保育署｜竹博覽會花蓮展區延期公告",
+          "href": "https://www.forest.gov.tw/park/news/0078860",
+          "note": "2026 年正式公告分原定日期、延期及另行通知。"
+        },
+        {
+          "label": "教育部｜國立科學工藝博物館場地設備使用規定公報",
+          "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg031176/ch05/type2/gov40/num11/Eg.pdf#page=2",
+          "note": "第 2 頁場館改期或取消須經館方同意。僅本館制度。"
+        },
+        {
+          "label": "全國法規資料庫｜著作權法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017",
+          "note": "第 5、10-1、11、12、16、17、37 條，文字表達、受聘受僱、署名、禁止不當變更與授權。"
+        },
+        {
+          "label": "公共電視｜節目製播準則",
+          "href": "https://info-material.pts.org.tw/rule/PO001_5.0_a.pdf#page=27",
+          "note": "第 27 頁查證、更正與資訊來源，僅屬公視編務原件。"
+        },
+        {
+          "label": "勞動力發展署｜115 年 11 月職能基準一覽",
+          "href": "https://icap.wda.gov.tw/ap/get_file.php?c=%E8%81%B7%E8%83%BD%E5%9F%BA%E6%BA%96%E4%B8%80%E8%A6%BD%E8%A1%A8.pdf&e=20261103152807.pdf&t=download#page=10",
+          "note": "第 10 頁序號 402 列公關關係主管 KMC1222-001v3；工作描述另用可直接讀回的 Jobooks。"
+        }
+      ]
+    }
+  ]
+}

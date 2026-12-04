@@ -1,0 +1,606 @@
+{
+  "pairId": "photographers-vs-web-and-digital-interface-designers",
+  "locale": "zh-TW",
+  "title": "攝影師 vs 數位介面設計師：誰交可用照片，誰交能用的畫面？",
+  "shortTitle": "攝影師 vs 數位介面設計師",
+  "description": "從商品攝影到數位介面設計，看臺灣徵才、官方薪資口徑、圖像授權、替代文字及 Figma，試做手機版的素材交接。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "首頁改成手機版時，品牌照片仍要讓人看得出商品，攝影師需交付完整原圖和適用裁切；介面設計師要讓照片、文字、按鈕及狀態在不同螢幕上都能被使用。想控制光線、場景並把畫面拍好，先試攝影；想安排資訊、行動路徑及錯誤狀態，試介面設計。臺灣品牌小組可能把拍攝、修圖和社群放同一份工作，面談看實際比重與審核權。",
+    "roleA": {
+      "badgeTitle": "攝影師",
+      "riasecLabel": "何倫 RAC",
+      "aliases": "職缺搜尋可從：商品攝影、商業攝影、攝影記者、棚拍",
+      "keywords": "原圖、選片、裁切、授權"
+    },
+    "roleB": {
+      "badgeTitle": "數位介面設計師",
+      "riasecLabel": "何倫 IAC",
+      "aliases": "職缺搜尋可從：UI 設計師、UI/UX 設計師、網頁介面設計",
+      "keywords": "原型、元件、替代文字、響應式"
+    },
+    "interviewBoundaryTitle": "先拿實際素材問誰拍、誰設計、誰放行",
+    "interviewBoundaryQuestions": [
+      "需要經手原始檔、選片和授權嗎？拍攝、修圖與廠商交接各占多少？",
+      "這職位會交元件與錯誤狀態，還是依現成頁面做圖片更新？誰跟工程驗證？"
+    ],
+    "riasecBoundaryNote": "何倫碼依本站職業興趣向量前三碼排列。可用來辨認感興趣的工作活動；學歷、聘任與授權另查實際條件。"
+  },
+  "topology": {
+    "title": "一張照片上線前要交接哪兩段",
+    "summary": "攝影交選片、適用版型及權利說明；介面設計把照片放入不同尺寸和狀態，標記替代文字或缺圖呈現，再由網站端落實。素材放行和介面驗收各有責任。",
+    "ariaLabel": "攝影師與數位介面設計師的文件交接",
+    "leftZoneTitle": "攝影師",
+    "leftSteps": [
+      {
+        "title": "整理拍攝需求",
+        "detail": "先核商品、用途及預計版型"
+      },
+      {
+        "title": "選片與轉存",
+        "detail": "保原檔並驗畫面重點未被裁掉"
+      },
+      {
+        "title": "說明素材權利",
+        "detail": "交版次、用途與待查限制"
+      }
+    ],
+    "centerZoneTitle": "工作交接",
+    "upperBridge": {
+      "title": "交圖與來源",
+      "line1": "原檔、可用裁切及媒介",
+      "line2": "授權狀態也要交代"
+    },
+    "lowerBridge": {
+      "title": "回報圖在介面中的缺口",
+      "line1": "哪個尺寸、哪個元件及狀態",
+      "line2": "尚未驗收就不放行"
+    },
+    "rightZoneTitle": "數位介面設計師",
+    "rightSteps": [
+      {
+        "title": "定畫面與元件",
+        "detail": "先給文字、照片和主要操作位置"
+      },
+      {
+        "title": "核多尺寸",
+        "detail": "手機版保留關鍵資訊及替代文字"
+      },
+      {
+        "title": "交工程與網站承辦",
+        "detail": "標記發布範圍、核准與退回方式"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "比較八種工作差異",
+    "summary": "有些品牌缺同時拍攝與做平面，介面設計則可能與使用者研究、前端開發拆開。比作品交付及決策權，能避開只看職名的落差。",
+    "roleAColumn": "攝影師",
+    "roleBColumn": "數位介面設計師",
+    "expandButtonLabel": "展開其餘 3 項",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "主要交件",
+        "roleA": "拍攝前核主體和使用地點，拍完交選片、修整、輸出尺寸、檔名及權利說明。兩種版型若要求不同，保留能重裁的原圖，讓別人改尺寸仍看得到必要資訊。",
+        "roleB": "交畫面流程、元件、手機與桌面版本，包含文字過長、未載入或缺圖時的狀態。標記要工程依哪個規格實作，何時驗收哪個互動。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "合作和邊界",
+        "roleA": "在棚內或場地同企劃、造型、製作和品牌端協作。拍到對方交來的素材也要問用途，無授權的圖像或受限制素材不直接送公開。",
+        "roleB": "跟產品詢問任務、跟內容端核文字、跟工程查可行性。設計稿內顯示某張圖時，仍需核網站用途和素材狀態，不拿版面審閱代替權利覆核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "第一版怎麼被驗收",
+        "roleA": "核主體、清晰度、色彩與商品標籤是否按用途保留。成品可重查原圖，不只傳通訊軟體縮圖。攝影成果是可按約使用的檔案。",
+        "roleB": "核能否完成目標操作，重要文字需在不同尺寸可讀。試縮放、放長標題、關圖及使用鍵盤。帶著狀態表走工程走查，才能找出設計漏掉的情況。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "學歷與經驗",
+        "roleA": "年代網際在台灣就業通曾列攝影師需專科、經驗不拘，職務有外景、棚內與轉播；同一雇主另一招募管道可見高中職以上。投遞前按當期刊載確認學歷。",
+        "roleB": "藍眼科技的 UI/UX 徵才列專科以上、二年以上實戰經驗、Figma，且要有上線作品。拿原型去應徵時，另備兩件實案及個人貢獻；其他雇主逐案看。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "工具驗證",
+        "roleA": "用 Lightroom Classic 依格式、長邊或色彩空間轉存，保留檔案對照。自己熟悉的輸出設定未必可直接給網站，先拿一張在預計設備試讀。",
+        "roleB": "用 Figma 元件及 Auto Layout 檢查段落和按鈕適應長度，再交框線、間距、行為和替代文字欄給工程。設計稿內模擬好，不代表正式程式已驗。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "工作節奏",
+        "roleA": "若接棚內、外景及轉播混排，查集合、移動、搬運、選片及備份要花多少工時。接案作品遇改檔、重拍或撤案，還要把責任與費用寫清楚。",
+        "roleB": "碰到已有網站元件，會花時間核對需求變更、既有程式限制和跨裝置驗收。若你偏好完成一次視覺輸出，先試做同一元件在兩個畫面寬度的查核。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "轉職的作品",
+        "roleA": "可把熟悉的視覺故事變成商品頁原型。另補使用者任務、文字層級和裁切狀態，讓面試官知道會把漂亮圖變成可以完成工作的一頁。",
+        "roleB": "可把擅長的版型作為拍攝需求單，清楚留尺寸、預計裁切及權利。想接拍攝還要練現場品質及交照片原檔至輸出版本的流程。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "容易踩到的期待",
+        "roleA": "作品很吸睛但不能公開、沒重裁空間或拍攝內容與約定不同，都會拉長交件。通案問自備器材、棚租和備援責任。",
+        "roleB": "畫面在預覽精準但手機看不到商品名稱，或只有滑鼠才能操作，交付仍要返工。問有設計系統、使用測試及跨組驗收的時間嗎。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "橫圖切掉商品文字，直圖權利又待查",
+    "summary": "編造案例：上線前發現手機裁切會蓋掉商品資訊。備有一張直圖，畫面可讀但未核網站用途。",
+    "triggerLabel": "桌面已核，手機仍待驗：",
+    "triggerBody": "甲三 v1 橫圖有兩種版型使用權，手機裁切掉「無咖啡因」。乙七 v2 直圖保留文字，但網站用途未核。此時僅桌面已核，手機未發布。",
+    "triggerCaveat": "尺寸和素材為教學情境；版面先可演示，真實發布查權利、網站工作流程及適用指引。",
+    "rows": [
+      {
+        "stage": "查素材可用性",
+        "roleLabel": "攝影師",
+        "tone": "roleA",
+        "verifiedFacts": "甲三的原圖與使用紀錄可回查。",
+        "openGaps": "甲三原裁切漏標籤；乙七的網站權利未知。",
+        "actionAndApproval": "重交甲三手機候選，附原圖和許可；乙七列待查。"
+      },
+      {
+        "stage": "查畫面與文字",
+        "roleLabel": "數位介面設計師",
+        "tone": "roleB",
+        "verifiedFacts": "桌面版已核，手機稿漏掉重要資訊。",
+        "openGaps": "手機替代文字及工程呈現尚未驗收。",
+        "actionAndApproval": "手機用保留標籤的候選版並備文字卡；設計主管驗完整介面。"
+      },
+      {
+        "stage": "確認發布清單",
+        "roleLabel": "網站承辦",
+        "tone": "roleA",
+        "verifiedFacts": "桌面有既有核定，手機尚無。",
+        "openGaps": "新手機稿與乙七使用條件仍要各自核。",
+        "actionAndApproval": "等素材與介面紀錄都齊，再按網站流程更新手機；版本記錄分開。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "哪一天能更新手機版？",
+    "recoveryAcceptanceCriteria": "攝影交一份能回原件、標籤可讀且使用範圍已核的候選。設計驗證手機和替代文字；若要以文字卡暫代，也驗無圖狀態。經相應窗口簽過，網站承辦才改發布清單。",
+    "defenseLayerNote": "候選可讀、素材准用、介面已驗收、網站已發布，各留自己的日期與負責人。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資與資格怎麼看？",
+    "summary": "攝影可能受僱或自營承接；介面設計可能受僱或接專案。職類大組與子行業只是參考。",
+    "salaryHeading": "攝影、平面多媒體及行業子欄分開舉例",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3，攝影師、攝影記者的 114 年 7 月平均經常性薪資新臺幣 40,883 元，113 年全年均在職者平均薪資所得 55.9 萬元。平面及多媒體設計師依序為 45,413 元及 61.2 萬元，職類包含多種工作，不能專指 UI。表 12 的攝影行業例可看影片及電視節目業；聲音錄製及音樂發行業子欄，36,126 元及 46.3 萬元；同表的平面及多媒體設計師在電腦程式設計、諮詢及相關服務業子欄為 50,809 元及 71.4 萬元。兩種雇主條件各異，不能用差額判定換職收入，與美國同職名也不可直接換算。\n\n受僱攝影先拆保證月薪、外拍、節日工時與器材補貼；接案拆拍攝、精修、重拍、交原檔與擴大授權。受僱設計問薪級、獎金及產品輪值；專案設計核哪些頁面、尺寸、元件、修改次數與工程走查。器材、場地或外包代墊另列，避免拿專案收款和月薪直接相比。\n\n同城同年資，把每份聘書可保證的年收入和實際工時放一起。攝影可否自主掌主題和權利談判，設計能否由做圖升到管流程、元件與可用性，回職等規則。若長期只接去背、套尺寸或替圖又沒作品可留，按真實任務估成長，而別將職名當資歷。",
+    "certs": [
+      {
+        "name": "委託攝影與著作使用範圍",
+        "officialScope": "著作權法第 12 條規範出資聘請完成著作，著作人與著作財產權依規定及契約確認；第 37 條處理授權範圍。",
+        "workplaceBoundary": "取得影像檔或以委託費結清，各自不是使用範圍的完整證據；介面可以做稿，但正式發布須依適用約定。",
+        "verificationTips": "核使用媒介、地域、期間、修改、再授權和作品集使用；以合約和有權人的回覆為準。",
+        "officialLinks": [
+          {
+            "label": "著作權法第 12、37 條",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017"
+          }
+        ]
+      },
+      {
+        "name": "網站無障礙規範與驗收",
+        "officialScope": "臺灣網站無障礙依數位發展部適用規範；WCAG 的非文字內容指引說明圖像文字替代原則。",
+        "workplaceBoundary": "指引供介面及前端驗收，沒有因熟悉 Figma 或會寫替代文字而取得法定簽署權。",
+        "verificationTips": "先問適用的標準、檢測流程及誰登錄結果，並驗證正式程式的替代文字可以被讀到。",
+        "officialLinks": [
+          {
+            "label": "數位發展部｜無障礙指南",
+            "href": "https://accessibility.moda.gov.tw/Accessible/Detail/4461?Category=68"
+          },
+          {
+            "label": "W3C｜WCAG 2.2 非文字內容",
+            "href": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "對照書面聘用與工作指派",
+    "interviewChecklistQuestions": [
+      {
+        "label": "攝影範圍",
+        "question": "棚租、器材、交通、保留原檔及換用途如何計價？"
+      },
+      {
+        "label": "介面範圍",
+        "question": "底薪對應哪級設計責任，有設計評閱或工程走查嗎？"
+      },
+      {
+        "label": "時間與版本",
+        "question": "超出原交件次數或急件，書面要怎麼改？"
+      },
+      {
+        "label": "權責",
+        "question": "誰核素材授權，誰核畫面，誰有權更新實際網站？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "想做的技能、能接受的條件分開選",
+    "summary": "想交照片或原型，與能接受的工時分開選，先找出各一個要證實的條件。",
+    "skillsHeading": "技能｜你想交出哪份成果",
+    "skillsOptions": [
+      {
+        "id": "check-1",
+        "track": "roleA",
+        "label": "核照片可用範圍",
+        "summary": "保原圖與使用說明，讓新尺寸有重裁的依據。",
+        "interviewQuestions": [
+          "有正式的權利與版次表嗎？"
+        ]
+      },
+      {
+        "id": "check-2",
+        "track": "roleA",
+        "label": "交付可復查原檔",
+        "summary": "輸出後回看商品細節，還要能沿檔名找回原件。",
+        "interviewQuestions": [
+          "哪個單位保存原圖？"
+        ]
+      },
+      {
+        "id": "check-3",
+        "track": "roleB",
+        "label": "整理元件和狀態",
+        "summary": "不同尺寸、缺圖或錯誤都有對應畫面。",
+        "interviewQuestions": [
+          "會跟真正負責介面程式的人一起看嗎？"
+        ]
+      },
+      {
+        "id": "check-4",
+        "track": "roleB",
+        "label": "查文字替代及流程",
+        "summary": "假設圖片讀不到，仍保留完成工作需要的資訊。",
+        "interviewQuestions": [
+          "上線前誰會用鍵盤或助讀工具驗？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜可以接受的工作安排",
+    "conditionsOptions": [
+      {
+        "id": "check-1",
+        "track": "roleA",
+        "label": "接受檔期和器材限制",
+        "summary": "把外拍交通、前後置時間和重拍先放進估工。",
+        "interviewQuestions": [
+          "是否要自備設備，臨時改約怎麼付？"
+        ]
+      },
+      {
+        "id": "check-2",
+        "track": "roleB",
+        "label": "願意反覆核改版",
+        "summary": "設計師會配合現有元件及內容，常有局部修正。",
+        "interviewQuestions": [
+          "目前一週花多少時間在驗收？"
+        ]
+      },
+      {
+        "id": "check-3",
+        "track": "roleB",
+        "label": "接受責任跨部門",
+        "summary": "會議確認誰核素材、設計稿、程式和發布。",
+        "interviewQuestions": [
+          "開發快過設計時誰安排順序？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "需要經手原始檔、選片和授權嗎？拍攝、修圖與廠商交接各占多少？",
+      "這職位會交元件與錯誤狀態，還是依現成頁面做圖片更新？誰跟工程驗證？"
+    ],
+    "crossTrackNote": "偏好視覺又想看用戶怎麼操作，可以先試電商影像或 UI 視覺設計，從實際責任核職務。",
+    "offlinePrintHint": "把兩欄各圈一個想核的條件，帶去看同城、同職責的職缺。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜同一張圖，手機裁切可以上線嗎？",
+    "summary": "用五分鐘任選一軌，交四行。以下為編造素材清單和版型，沒有真實照片；可參考 Lightroom 轉存及非文字內容指引，手機圖不用真的畫出來。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開資料：",
+    "publicLinks": [
+      {
+        "label": "Adobe｜Lightroom Classic 轉存相片",
+        "href": "https://helpx.adobe.com/tw/lightroom-classic/desktop/export-photos/export-files-disk-or-cd.html"
+      },
+      {
+        "label": "W3C｜WCAG 2.2 非文字內容",
+        "href": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html"
+      },
+      {
+        "label": "Figma｜Auto Layout 使用指南",
+        "href": "https://help.figma.com/hc/en-us/articles/360040451373-Guide-to-auto-layout-in-Figma"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：桌面 1200×600 已核，手機 600×800 未發布。甲三 v1 橫圖准用兩版，但手機裁切掉藍色包裝上的「無咖啡因」。乙七 v2 標籤完整，網站用途未核。"
+      },
+      {
+        "text": "攝影卡：用甲三原圖另做標籤可讀的手機候選 v3，留原圖及授權紀錄，送素材授權窗口確認；乙七 v2 暫留待查。"
+      },
+      {
+        "text": "介面卡：手機優先用經核的 v3，未核先用文字卡。替代文字須含藍色包裝與無咖啡因；畫面送設計主管核，網站承辦才更新。"
+      }
+    ],
+    "taskA": {
+      "title": "A軌｜素材交接",
+      "instruction": "寫桌面、手機與兩張圖的狀態；說要交哪張原圖、候選版次、尺寸、保留資訊與權利紀錄，誰確認及乙七怎麼辦。"
+    },
+    "taskB": {
+      "title": "B軌｜介面交接",
+      "instruction": "寫桌面、手機與兩張圖的狀態；訂手機尺寸及用圖或備案，寫一句替代文字，分別列設計覆核和更新人。"
+    },
+    "rubricTitle": "展開評分與雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌交一份便條。共用兩點和所選軌兩點都找得到，即完成這一軌。",
+    "rubricItems": [
+      "共用：桌面 1200×600 已核，手機 600×800 未發布。",
+      "共用：甲三准用但手機裁切漏無咖啡因；乙七標籤完整且網站權利待核。",
+      "A軌：留甲三 v1 原圖及權利，交手機 v3 並保留標籤。",
+      "A軌：素材授權窗口確認，乙七待查。",
+      "B軌：手機 600×800 放已核 v3 或文字卡，寫藍色包裝與無咖啡因。",
+      "B軌：設計主管核畫面，網站承辦才更新。"
+    ],
+    "sampleAnswerALabel": "A軌樣答：",
+    "sampleAnswerA": "桌面 1200×600 已核，手機 600×800 未發布。甲三 v1 兩版准用但手機裁掉無咖啡因；乙七 v2 標籤完整、網站授權待核。交甲三 v1 原圖、兩版授權與 600×800 保留無咖啡因標籤的候選 v3，請素材授權窗口確認。乙七先留待查。",
+    "sampleAnswerBLabel": "B軌樣答：",
+    "sampleAnswerB": "桌面 1200×600 已核，手機 600×800 未發布。甲三 v1 准用但手機漏掉無咖啡因；乙七 v2 標籤完整、網站用途待核。手機放已核 v3，尚未核用文字卡。替代文字是「藍色包裝，標籤寫無咖啡因。」送設計主管核畫面，才由網站承辦更新。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週交一套照片或各狀態都看得到的介面",
+    "summary": "用自己拍的物品或文字代替影像，與第三方素材隔開。成果要能重查用途、版本及核准者。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "攝影師",
+        "badge": "攝影師",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交一頁照片需求。借 Adobe 轉存文件欄位定格式、尺寸、原檔和用途；看不到網頁可先用桌面橫版與手機直版各列尺寸與主體。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交兩種重裁候選。只拍自有無標誌物件或畫紙面線框，列哪個必要特徵留在畫面，保存原圖與檔名。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交權利欄與選片表。讀著作權法第 12、37 條，離線用著作人、用途、媒介與待核人四欄標三筆，區別可交件與只練習。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交最終圖檔索引，讓同伴隨選一個尺寸找到原件、替代圖與權利記錄。紙面可用樣張編號配接核人，不發布。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "數位介面設計師",
+        "badge": "數位介面設計師",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交雙尺寸線框。用 Figma Auto Layout 文件的容器、間距、文字伸縮概念，無帳號可用方格紙標按鈕、圖、文字與留白。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交有圖、無圖、待載入、長標題四張狀態卡。照 W3C 指引用途寫替代文字或註明裝飾；離線用文字是否仍足以選擇商品核一輪。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交給工程的元件規格。列預期尺寸、裁切、連結和可讀文本；用兩支常用裝置驗自有靜態頁，無裝置用兩張紙做同一任務的比較。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交兩人走查備忘。標準來自公開無障礙規範的非文字內容，記缺圖時能否辨認商品、修訂範圍與誰同意；仍待核樣態分欄。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "把對照轉成下一步",
+    "summary": "從照片選片、介面流程或工作條件選一張卡。",
+    "cards": [
+      {
+        "id": "compare",
+        "badge": "另選職業",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換成眼前想投的兩個方向",
+        "description": "拿看中的商品攝影、行銷美術與 UI/UX 職缺核誰交什麼。",
+        "purposeHint": "有兩個選擇，想對照。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談備忘",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留下要查的工作證據",
+        "description": "把拍攝專案工時、介面狀態數和版權核對欄寫進面談備忘。",
+        "purposeHint": "已有方向，想記下核對事項。",
+        "ctaLabel": "打開探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      },
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "先看哪些活動值得多試",
+        "description": "從何倫六個興趣面向整理偏好，回頭核喜不喜歡規劃拍攝、調整資訊層級與驗收各尺寸。",
+        "purposeHint": "還沒定方向。",
+        "ctaLabel": "開始何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對想保留的工作條件",
+        "description": "核你喜歡棚內、外拍或多部門介面評閱，以及希望有怎樣的工作節拍。",
+        "purposeHint": "有感興趣的工作，想核環境。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      }
+    ],
+    "profileLinksLabel": "分開讀職業檔案",
+    "profileLinks": [
+      {
+        "label": "攝影師職業檔案",
+        "href": "/zh-TW/career/jobs/photographers"
+      },
+      {
+        "label": "數位介面設計師職業檔案",
+        "href": "/zh-TW/career/jobs/web-and-digital-interface-designers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "同時會構圖及 Figma，求職頁先看哪裡？",
+      "answer": "清點前三項真實交付。先看照片原件、尺寸與授權，或畫面元件、流程、文字和多裝置。品牌混合職要問各占比、績效由誰看。"
+    },
+    {
+      "id": "entry",
+      "question": "想做 UI 一定要先會攝影嗎？",
+      "answer": "用圖辨識和版型有幫助，介面仍靠資訊層級、元件、狀態、無障礙與工程交接。攝影可否加分看雇主商品和製作分工。"
+    },
+    {
+      "id": "authority",
+      "question": "修好照片後可以直接貼在網站嗎？",
+      "answer": "先核媒介及範圍的權利，跟產品或設計確認畫面、文字和替代版。測試稿能看與能放到公開網站是兩個核定。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "接案攝影和受僱介面怎麼比？",
+      "answer": "先把書面保證薪資或總價填一欄，獎金、重拍和加頁按觸發條件放另一欄。核能否由執行成主導選片、授權、元件或可用性。只有去背、換圖或套版的職缺依成長機會折算。同城同年資列有效工時與保證所得，另記器材、行政和可取得的回饋。 接案總價還須扣棚租、器材及外包，將約定可收的淨額按拍攝、移動、後製和改稿總工時攤算，再和受僱方案同口徑比。"
+    },
+    {
+      "id": "workday",
+      "question": "會讀數據的攝影師比較像介面設計師嗎？",
+      "answer": "產品照成效可成為選片參考，工作仍可能以完成影像為主。介面要看使用者能否順利找資訊及操作，且處理變動尺寸和頁面狀態。"
+    },
+    {
+      "id": "transition",
+      "question": "攝影轉 UI 要帶什麼作品？",
+      "answer": "選一組已准用照片，交一個小型頁面流程。放手機裁切、缺圖、替代文字和版控，說明照片影響閱讀或操作的方式。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年自動化轉存工具及 Auto Layout 能做多少？",
+      "answer": "Lightroom 能按格式與尺寸轉存；Figma Auto Layout 可調整容器與間距。工具不會自動確認授權、比較各裁切是否留關鍵字或驗證完整的網站無障礙。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "勞動部職類別薪資調查",
+      "links": [
+        {
+          "label": "勞動部｜114 年統計結果",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "表 3｜平面及多媒體設計師",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "表 3｜攝影師、攝影記者",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=33"
+        },
+        {
+          "label": "表 12｜影片電視與聲音發行業攝影子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=121"
+        },
+        {
+          "label": "表 12｜電腦程式設計及相關服務設計師子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=122"
+        }
+      ]
+    },
+    {
+      "id": "hiring",
+      "title": "臺灣雇主範例",
+      "links": [
+        {
+          "label": "台灣就業通｜年代網際 P122 攝影師徵才",
+          "href": "https://job.taiwanjobs.gov.tw/internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=186921&jumpArea=TuJobList"
+        },
+        {
+          "label": "旋弦｜商品視覺與品牌影像徵才",
+          "href": "https://www.1111.com.tw/job/132013615/?agent=south_freshman",
+          "note": "雇主的混合職缺範例。"
+        },
+        {
+          "label": "藍眼科技｜UI/UX 設計徵才",
+          "href": "https://www.1111.com.tw/job/132808741",
+          "note": "雇主具名職缺，可讀專科、二年經驗、Figma 及上線作品。動態職缺，這次按 2026-12-02 查閱。"
+        }
+      ]
+    },
+    {
+      "id": "rights",
+      "title": "素材及網站可用性",
+      "links": [
+        {
+          "label": "著作權法第 12、37 條",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017"
+        },
+        {
+          "label": "數位發展部｜無障礙指南",
+          "href": "https://accessibility.moda.gov.tw/Accessible/Detail/4461?Category=68"
+        },
+        {
+          "label": "W3C｜WCAG 2.2 非文字內容",
+          "href": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "工具原廠文件",
+      "links": [
+        {
+          "label": "Adobe｜Lightroom Classic 轉存相片",
+          "href": "https://helpx.adobe.com/tw/lightroom-classic/desktop/export-photos/export-files-disk-or-cd.html"
+        },
+        {
+          "label": "Figma｜Auto Layout 使用指南",
+          "href": "https://help.figma.com/hc/en-us/articles/360040451373-Guide-to-auto-layout-in-Figma"
+        }
+      ]
+    }
+  ]
+}

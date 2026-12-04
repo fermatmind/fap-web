@@ -1,0 +1,617 @@
+{
+  "pairId": "supply-chain-managers-vs-transportation-storage-and-distribution-managers",
+  "locale": "en",
+  "title": "Supply Chain Managers vs. Transportation, Storage, and Distribution Managers: Can You Promise Stock the Warehouse Can’t Release?",
+  "description": "Compare a supply commitment with a site capacity review. See how two jobs share one U.S. wage series and try a synthetic order exception.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "An order asks for 80 cartons by Friday. The inventory sheet shows enough stock, but the fulfillment team has confirmed space for only part of the order. A supply chain manager works across purchasing, inventory and customer commitments to decide what the business should promise. A transportation, storage or distribution manager checks what their team can accept into the fulfillment plan and documents any capacity exception. The same company and even the same job title can include both. Look for who owns the rolling inventory and service decision and who handles the immediate handoff to a site team. If you enjoy making trade-offs across several teams and dates, investigate supply planning. If you prefer owning an execution record with a defined handoff and a verifiable capacity limit, look for operations management.",
+    "roleA": {
+      "badgeTitle": "Supply Chain Managers",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Supply chain manager, material requirements planning manager, supply chain director",
+      "keywords": "Inventory allocation, supplier commitments, service and order promises"
+    },
+    "roleB": {
+      "badgeTitle": "Transportation, Storage, and Distribution Managers",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Distribution center manager, transportation manager, logistics operations manager",
+      "keywords": "Capacity records, work allocation, shift handoffs, fulfillment exceptions"
+    },
+    "interviewBoundaryTitle": "Find out what you would own",
+    "interviewBoundaryQuestions": [
+      "Who owns inventory priorities and customer promise decisions when multiple accounts ask for the same stock?",
+      "When ordered quantity exceeds recorded capacity, who signs the exception note and who can authorize any capacity change?"
+    ],
+    "riasecBoundaryNote": "The Holland codes describe possible interests. They tell you which activities you may want to explore. Work samples, training and employer requirements establish readiness and eligibility."
+  },
+  "topology": {
+    "title": "One order moves through two decisions",
+    "summary": "Stock can be assigned on paper while fulfillment capacity is still unconfirmed. Keep order promise, capacity acceptance and any approval separate in the record.",
+    "ariaLabel": "Supply Chain Managers and Transportation, Storage, and Distribution Managers handoff diagram",
+    "leftZoneTitle": "Supply Chain Managers",
+    "leftSteps": [
+      {
+        "title": "Read supply and demand",
+        "detail": "Map the order line to available, reserved and expected stock by date. Document what constraints belong to purchasing or inventory control."
+      },
+      {
+        "title": "Make an allocation recommendation",
+        "detail": "Compare customer demand with inventory, service policy and confirmed fulfillment input. Record what needs approval before an external commitment changes."
+      },
+      {
+        "title": "Review the promise",
+        "detail": "Share the proposed quantity and date with commercial and operations leads. Adopt a customer promise only under the appropriate authorization."
+      }
+    ],
+    "centerZoneTitle": "Shared order and capacity record",
+    "upperBridge": {
+      "title": "Supply request",
+      "line1": "Provide the order ID, requested date, unit and inventory assumptions.",
+      "line2": "Name what the operations team needs to confirm."
+    },
+    "lowerBridge": {
+      "title": "Operations reply",
+      "line1": "Return verified capacity and a dated exception where demand exceeds it.",
+      "line2": "Leave unknown approvals visible and request a new review if the record changes."
+    },
+    "rightZoneTitle": "Transportation, Storage, and Distribution Managers",
+    "rightSteps": [
+      {
+        "title": "Read confirmed capacity",
+        "detail": "Compare the requested order against the accepted capacity record. Separate an unused balance from an unapproved increase."
+      },
+      {
+        "title": "Document the conflict",
+        "detail": "Register the difference and what evidence would change it. Mark incomplete or future capacity explicitly."
+      },
+      {
+        "title": "Hand back the authorized result",
+        "detail": "Confirm the handoff condition with the designated reviewer. Send the current status to the commercial owner without making a buyer commitment."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What you would actually have to own",
+    "summary": "Shared systems and job titles can obscure the difference between a medium-term allocation decision and responsibility for the daily delivery record.",
+    "roleAColumn": "Supply Chain Managers",
+    "roleBColumn": "Transportation, Storage, and Distribution Managers",
+    "expandButtonLabel": "Show Error source, Employers and cycles, Change of track",
+    "collapseButtonLabel": "Hide additional work dimensions",
+    "rows": [
+      {
+        "id": "dimension-0",
+        "dimension": "Core work product",
+        "roleA": "A supply plan, order-promise or allocation recommendation and a record of trade-offs across suppliers, customers and business units. The reviewer needs dates, stock categories and why an exception is proposed.",
+        "roleB": "A site or team capacity plan, staffing and service performance record, and a closed or open fulfillment exception. The reviewer needs the accepted scope, period, actual evidence and named follow-up.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-1",
+        "dimension": "Decision boundary",
+        "roleA": "Recommend inventory priorities and what can responsibly be offered. A designated commercial lead may authorize customer terms. Some employers combine both roles, so check the actual delegation.",
+        "roleB": "Own the accepted scope and handoff for a warehouse, distribution or transportation team. Escalate requests outside assigned capacity to the authorized reviewer. Customer commitments can have a different owner.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "First-line tools",
+        "roleA": "ERP, sales and operations planning or S&OP, time-phased inventory, reservations and available-to-promise records. Oracle’s order promising documentation illustrates how requested dates and supply constraints appear in an order record.",
+        "roleB": "A warehouse management system or WMS, transportation management system or TMS, capacity records and an exception register. Microsoft’s warehouse documentation distinguishes order, shipment, load and work records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Environment and cost",
+        "roleA": "A manufacturer, distributor or retailer can require deadline-driven cross-team meetings and disagreements over priorities. Plan changes can undo work others already did and the problem stays with you across several review cycles.",
+        "roleB": "Distribution centers, delivery teams and storage operations can require intervening on short deadlines and receiving handoffs across shifts. Evening or weekend coverage, time on site and staff responsibility vary by employer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Training and entry evidence",
+        "roleA": "O*NET assigns Supply Chain Managers to Job Zone Four, a considerable-preparation group where a bachelor’s degree is common and exceptions exist. Bring a dated supply and allocation memo that shows the effect of two competing orders on committed stock.",
+        "roleB": "BLS’s combined transportation, storage and distribution manager profile reports at least a high-school diploma as typical and related work experience. Show a shift exception summary that ties units to capacity and names what the reviewer could accept.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Error source",
+        "roleA": "An available stock total can include reserved units or a receipt with an unconfirmed date. If that distinction disappears, one customer can receive an unrealistic promise at another’s expense.",
+        "roleB": "A planned total can include capacity that has not been accepted by the responsible team. Without a dated record, two people may assume the same available capacity was assigned to their order.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Employers and cycles",
+        "roleA": "Investigate production, wholesale, retail and multi-site inventory networks. Ask who owns supplier delays and how the business handles a new product rollout or a seasonal commitment.",
+        "roleB": "Investigate in-house distribution, third-party logistics and warehousing roles. Ask whether the job owns one facility, multiple teams or recurring oversight for a third party, and how peak weeks affect coverage.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Change of track",
+        "roleA": "Operations experience gives supply plans better capacity assumptions. To switch, show that you can use inventory, reservations and demand forecasts to write a policy-consistent allocation.",
+        "roleB": "Supply planning experience helps a team understand where shortages come from. To switch, show you can write a capacity and staffing handoff, name the authorized reviewer and track what was actually accepted.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A commitment above the accepted capacity",
+    "summary": "The order file and the fulfillment file disagree. The same product is visible in both and the status depends on what the team can approve by the review cutoff.",
+    "triggerLabel": "Records in hand: ",
+    "triggerBody": "Available inventory and confirmed fulfillment capacity have been recorded separately. A possible capacity increase is mentioned without the signed evidence needed to use it.",
+    "triggerCaveat": "This simulated workplace assigns commercial promise and fulfillment acceptance to different reviewers. The record review does not require handling a shipment, contacting people or accessing a real site.",
+    "rows": [
+      {
+        "stage": "Read the available stock",
+        "roleLabel": "Supply Chain Managers",
+        "tone": "roleA",
+        "verifiedFacts": "The supply manager can identify the order, count available units after reservations and state the difference between stock and accepted capacity.",
+        "openGaps": "Any increase and any revised customer terms are still awaiting evidence or approval.",
+        "actionAndApproval": "The supply manager drafts a commitment recommendation. The commercial lead approves customer terms under the example’s assigned scope."
+      },
+      {
+        "stage": "Read the accepted fulfillment record",
+        "roleLabel": "Transportation, Storage, and Distribution Managers",
+        "tone": "roleB",
+        "verifiedFacts": "The distribution manager can show how much capacity the accepted record covers and calculate the quantity outside it.",
+        "openGaps": "No verified capacity revision exists. The current record cannot support scheduling the balance.",
+        "actionAndApproval": "The manager writes the capacity exception. The operations lead approves an amended record with support, and the manager prepares the documented revision after approval."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Clear the exception in the source record",
+    "recoveryAcceptanceCriteria": "A revision identifies the order, accepted quantity, time window and approval. Update the paper handoff after capacity acceptance, then let the commercial lead review any buyer terms separately. Retain the difference and unresolved items with their owners.",
+    "defenseLayerNote": "Do not measure performance simply by clearing the log. A justified partial commitment may be safer to plan around than a full quantity with unsupported dates."
+  },
+  "payAndCerts": {
+    "title": "One national reference, two offer calculations",
+    "summary": "These occupations share one OEWS wage series. Determine which commercial and site responsibilities an employer is paying for before using the series as a reference.",
+    "salaryHeading": "National pay and your five-year cash flow",
+    "salaryBody": "The only May 2025 U.S. wage series for this pair puts P90 at $194,900, more than twice P25 at $82,440. BLS OEWS national annual P10, P25, P50, P75 and P90 for Transportation, Storage, and Distribution Managers (11-3071) were $65,120, $82,440, $107,230, $146,770 and $194,900. O*NET places the Supply Chain Managers specialty in that same published group. There are no separate occupation-specific estimates for the two profiles and this row gives no role pay gap. The annual U.S. dollars reflect employee gross straight-time wages, excluding overtime premiums, shift differentials and benefits. The survey excludes self-employed people, so it does not describe a contractor’s revenue or take-home pay.\n\nA supply role may offer a set salary and variable pay keyed to service, inventory or broader business results. A site role may offer a salary and contingent pay keyed to service, costs or selected shift obligations. Ask for the actual pay plan and how required after-hours coverage is treated. A stated base can be reliable while an outcome bonus fluctuates. Confirm what triggers promotion, such as owning more supplier and allocation decisions or being trusted to manage a larger site with staff and budget accountability. A national wage row cannot resolve how the employer values those differences.\n\nCompare two offers over five years at the same start date and metro. In a synthetic first year, Offer A guarantees $96,000 and costs $3,000 more for commuting, giving $93,000 before tax and benefits. Offer B guarantees $94,000 and has a $2,000 guaranteed first-year payment with no extra commuting cost on the same baseline, giving $96,000. Compare the $3,000 first-year difference separately from any contingent bonus, shift payment, repayment terms and benefits. For later years remove one-time amounts and include any net tuition, debt, paid training, family travel costs and funded months. Use written terms to decide which items belong in the guaranteed scenario.",
+    "certs": [
+      {
+        "name": "ASCM CSCP and CLTD",
+        "officialScope": "ASCM offers separate professional certifications addressing end-to-end supply chain and logistics, transportation and distribution. The issuing association publishes the scope and assessment criteria.",
+        "workplaceBoundary": "These credentials can support an employer’s education or promotion decision. Delegated purchasing, approval and management authority are set through the job and organization.",
+        "verificationTips": "Check whether the employer recognizes a specific credential, pays for it and authorizes work that applies the material.",
+        "officialLinks": [
+          {
+            "label": "ASCM credential FAQ on CSCP and CLTD",
+            "href": "https://www.ascm.org/learning-development/certifications-credentials/faqs/"
+          },
+          {
+            "label": "ASCM CSCP certification",
+            "href": "https://www.ascm.org/learning-development/certifications-credentials/cscp/"
+          },
+          {
+            "label": "ASCM CLTD certification",
+            "href": "https://www.ascm.org/learning-development/certifications-credentials/cltd/"
+          }
+        ]
+      },
+      {
+        "name": "California carrier authority",
+        "officialScope": "California DMV describes permits for qualifying carriers, including vehicles used to transport property for compensation.",
+        "workplaceBoundary": "In a California employer with a covered carrier operation, find the person responsible for the entity’s permit record. A management job title or industry credential does not itself evidence carrier authority.",
+        "verificationTips": "Read the DMV covered categories and exceptions and verify who owns compliance records at the company.",
+        "officialLinks": [
+          {
+            "label": "California DMV Motor Carrier Permit Program",
+            "href": "https://www.dmv.ca.gov/portal/handbook/vehicle-industry-registration-procedures-manual-2/commercial-vehicles/motor-carrier-permit-program/"
+          }
+        ]
+      },
+      {
+        "name": "Texas intrastate carrier registration",
+        "officialScope": "TxDMV describes its registration scope for covered motor carriers operating commercial vehicles on Texas roads, with listed triggers and exceptions.",
+        "workplaceBoundary": "For a Texas intrastate covered operation, identify the organization responsible for the registration and evidence. Federal rules and individual driver qualifications are separate categories from a manager’s job requirements.",
+        "verificationTips": "Use the TxDMV and FMCSA references to identify relevant roles in the employer’s records and ask which checks you would actually own.",
+        "officialLinks": [
+          {
+            "label": "Texas TxDMV carrier registration",
+            "href": "https://www.txdmv.gov/motor-carriers/txdmv-number"
+          },
+          {
+            "label": "FMCSA Regulations",
+            "href": "https://www.fmcsa.dot.gov/regulations"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Bring concrete questions to the offer call",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Work scope",
+        "question": "Which decisions would I personally approve for stock allocation, capacity or customer terms, and what record establishes that authority?"
+      },
+      {
+        "label": "Offer arithmetic",
+        "question": "What are my guaranteed paid months, review cycle and after-hours obligations, and which payments depend on performance or assignment?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Choose a decision you want to own and a schedule you can sustain",
+    "summary": "Select useful work questions in each group separately. The title can change less about your week than how an employer assigns stock, shifts and ongoing reviews.",
+    "skillsHeading": "Skills you want to practice",
+    "skillsOptions": [
+      {
+        "id": "option-0",
+        "label": "Build a supply exception",
+        "summary": "Show how two orders relate to reserved and available stock. Record the inability to make a promise if one supporting fact is missing.",
+        "interviewQuestions": [
+          "Who owns the stock assumptions that show up in the date offered to a customer?"
+        ]
+      },
+      {
+        "id": "option-1",
+        "label": "Read a capacity record",
+        "summary": "Identify how many units a recorded period can support and what document covers any extra quantity. Keep conditional expansion separate.",
+        "interviewQuestions": [
+          "Which inputs can be treated as accepted in your capacity review?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "label": "Prepare a handoff",
+        "summary": "Write the order, evidence, proposed change and reviewer in one note. Make it readable to the person receiving the next shift or meeting.",
+        "interviewQuestions": [
+          "Could I see an anonymized exception note from a handoff between planning and distribution?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you’re willing to accept",
+    "conditionsOptions": [
+      {
+        "id": "option-0",
+        "label": "Deadline clashes across teams",
+        "summary": "Planning may face repeated negotiation with sales, purchasing and operations. Notice which teams can change priorities and who breaks ties.",
+        "interviewQuestions": [
+          "What usually happens when demand exceeds confirmed supply for several customers?"
+        ]
+      },
+      {
+        "id": "option-1",
+        "label": "Site, weekend or shift coverage",
+        "summary": "Distribution assignments may require frequent on-site or after-hours accountability. Ask for an actual example schedule and relief arrangements.",
+        "interviewQuestions": [
+          "How many after-hours coverage periods did someone in this role have last month?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "label": "Accountability for other teams",
+        "summary": "A manager may have a wide portfolio of decisions but depend on other groups for the inputs or actions. Ask how the organization handles those boundaries.",
+        "interviewQuestions": [
+          "If another department misses a commitment, which outcomes still count against my team?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who owns inventory priorities and customer promise decisions when multiple accounts ask for the same stock?",
+      "When ordered quantity exceeds recorded capacity, who signs the exception note and who can authorize any capacity change?"
+    ],
+    "crossTrackNote": "Someone can enjoy inventory analysis and still prefer a manager’s direct reports and schedule. Ask what mix of responsibilities the real opening provides.",
+    "offlinePrintHint": "Keep a paper copy of the questions you selected and add the answer or artifact you receive."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with an order promise exception",
+    "summary": "Choose one five-minute paper track. Use the public tool docs for record vocabulary. The numbers, order and approval roles are synthetic.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Oracle Fusion SCM 26D Check Availability",
+        "href": "https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/26d/fascp/check-availability.html"
+      },
+      {
+        "label": "Microsoft Dynamics 365 warehouse record definitions",
+        "href": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/warehousing/release-to-warehouse-process"
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Packet M8, 1 p.m. record review. Order O61 asks for 80 cartons on Friday. Inventory: 120 on hand, 30 reserved for other orders. Confirmed Friday capacity: 60 cartons. A suggested extra 20 cartons has no confirmed capacity approval. "
+      },
+      {
+        "text": "Roles: supply chain manager writes the promise recommendation and commercial lead approves a customer promise. Distribution manager writes the exception and operations lead approves any revised capacity. The distribution manager documents an approved revision. Missing approval must stay visible."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Write the order recommendation",
+      "instruction": "Compute unreserved stock. State how many cartons can be supported by both current records and what to say about the balance."
+    },
+    "taskB": {
+      "title": "Track B · Write the capacity exception",
+      "instruction": "Compute the difference against Friday capacity and state what record would allow the exception to close."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Record M8, O61, Friday, the 1 p.m. deadline and missing capacity approval for 20 cartons.",
+      "Common: Name both writers, both approving leads and who records an approved revision.",
+      "Track A: Calculate 120 minus 30 = 90 cartons unreserved. Support at most 60 cartons on Friday under the current records.",
+      "Track A: Flag the 20-carton balance as pending and keep any customer promise with the commercial lead.",
+      "Track B: State 80 requested minus 60 confirmed = 20 cartons unresolved. Do not count the suggestion.",
+      "Track B: Require a supported capacity revision approved by the operations lead before changing the accepted record."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "M8, O61, Friday, 1 p.m. review. Net stock is 120 minus 30, or 90 cartons. Current records support at most 60 cartons for Friday. Hold the 20-carton balance because the extra capacity approval is missing. The supply chain manager writes this recommendation, and the commercial lead approves a customer promise. The distribution manager writes the open exception and documents any revision after approval. The operations lead approves the capacity revision.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "M8, O61, Friday, 1 p.m. review. The order asks for 80 cartons and the accepted limit is 60, leaving 20 cartons unresolved. The proposed increase has no confirmed approval and remains outside the accepted record. The distribution manager writes the exception and documents any revision once the operations lead has approved the supported increase. The supply chain manager writes the separate promise recommendation, and the commercial lead approves customer commitments."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Choose one next step for an interview about inventory priorities, site accountability, schedule acceptance or a different operations role.",
+    "profileLinksLabel": "Read the individual job profiles",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Use this if the two jobs both sound plausible and you want language for the activities you prefer. Focus on the kinds of work you would seek out without an assignment.",
+        "purposeHint": "Start with interests",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-test",
+        "badge": "Check work preferences",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Test",
+        "description": "Use this if the tasks appeal to you but the review cadence, schedule or work setting may change your decision. Identify the conditions you would need to do the work consistently.",
+        "purposeHint": "Check work conditions",
+        "ctaLabel": "Explore work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Career Comparison",
+        "description": "Use this if a different role came up in your search. Put that role next to your current favorite and compare the outputs you would be accountable for.",
+        "purposeHint": "Compare a different pair",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record an action",
+        "meta": "Exploration worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Use this if you already know which employer or job to investigate. Record the posting, one concrete question and the evidence that would help you decide.",
+        "purposeHint": "Record the next conversation",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinks": [
+      {
+        "label": "Supply Chain Managers",
+        "href": "/en/career/jobs/supply-chain-managers"
+      },
+      {
+        "label": "Transportation, Storage, and Distribution Managers",
+        "href": "/en/career/jobs/transportation-storage-and-distribution-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How can I pick the stronger offer when the wage data are shared?",
+      "answer": "Compare guaranteed base, any recurring premiums and variable performance amounts separately. Ask which grade recognizes cross-site inventory commitments or local team and budget responsibility. Request an anonymized job output. A role where you only forward availability data or copy shift reports may offer less development than one accountable for a real decision. Normalize the city, paid hours, travel, benefit dates and one-time payments, and model a slow year without counting discretionary money."
+    },
+    {
+      "id": "role",
+      "question": "Can a supply chain manager also own a distribution team?",
+      "answer": "Yes if that is how the employer assigns it. Ask which deliverable has the direct reports and budget, and which higher-level decisions are shared with commercial, purchasing and finance. A title can cover several links of the chain. Company policy still determines how the role changes a customer commitment or issues an exception."
+    },
+    {
+      "id": "stock",
+      "question": "Is available stock the same as a confirmed customer promise?",
+      "answer": "Check reservations and dated fulfillment evidence. Inventory can show enough stock for an order while the execution record only supports a smaller quantity or a later date. A reliable promise takes both records and a decision by the person authorized to commit terms. Preserve any difference with a next owner and review time."
+    },
+    {
+      "id": "states",
+      "question": "Does a manager need a carrier permit to work in Texas or California?",
+      "answer": "Start with the activity of the employer and the specific assignment. California describes permits for covered carriers, and Texas describes registration for covered intrastate carrier operations. That is an entity or operation question. A general management job and driver qualifications are separate matters. Ask compliance who owns the employer’s current documentation if the role touches a covered operation."
+    },
+    {
+      "id": "entry",
+      "question": "Which job makes more sense after warehouse supervision?",
+      "answer": "Look first at what you want to add. Distribution management may expand staffing, vendor, record or site accountability. Supply chain management may add multi-period inventory and procurement decisions. Show an existing handoff you owned and a sanitized example of the new kind of work, so a hiring manager can see how much of the transition you have already made."
+    },
+    {
+      "id": "automation",
+      "question": "What can software and AI assist with in 2026?",
+      "answer": "Use order promising tools to compare recorded availability and warehouse systems to show linked order and fulfillment records. A language assistant can draft a summary of an approved internal record. A person must still validate input units, confirm a dated capacity decision and use the authorized reviewer for any customer or operational commitment. A digitally calculated quantity has the scope of the records behind it."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "National duties and the shared wage group",
+      "links": [
+        {
+          "label": "O*NET Supply Chain Managers",
+          "href": "https://www.onetonline.org/link/summary/11-3071.04"
+        },
+        {
+          "label": "O*NET Transportation, Storage, and Distribution Managers",
+          "href": "https://www.onetonline.org/link/summary/11-3071.00"
+        },
+        {
+          "label": "O*NET wage mapping to shared Transportation, Storage, and Distribution Managers row",
+          "href": "https://www.onetonline.org/link/localwages/11-3071.04"
+        },
+        {
+          "label": "BLS Transportation, Storage, and Distribution Managers",
+          "href": "https://www.bls.gov/ooh/management/transportation-storage-and-distribution-managers.htm"
+        },
+        {
+          "label": "BLS OEWS FAQ, wage and employee definitions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        },
+        {
+          "label": "BLS May 2025 OEWS Survey Methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "BLS Percentile Wages",
+          "href": "https://www.bls.gov/oes/oes_perc.htm"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Public order and fulfillment document references",
+      "links": [
+        {
+          "label": "Oracle Fusion SCM 26D Check Availability",
+          "href": "https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/26d/fascp/check-availability.html"
+        },
+        {
+          "label": "Microsoft Dynamics 365 warehouse record definitions",
+          "href": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/warehousing/release-to-warehouse-process"
+        }
+      ]
+    },
+    {
+      "id": "states",
+      "title": "State and federal responsibility context",
+      "links": [
+        {
+          "label": "California DMV Motor Carrier Permit Program",
+          "href": "https://www.dmv.ca.gov/portal/handbook/vehicle-industry-registration-procedures-manual-2/commercial-vehicles/motor-carrier-permit-program/"
+        },
+        {
+          "label": "Texas TxDMV carrier registration",
+          "href": "https://www.txdmv.gov/motor-carriers/txdmv-number"
+        },
+        {
+          "label": "FMCSA Regulations",
+          "href": "https://www.fmcsa.dot.gov/regulations"
+        },
+        {
+          "label": "ASCM credential FAQ on CSCP and CLTD",
+          "href": "https://www.ascm.org/learning-development/certifications-credentials/faqs/"
+        },
+        {
+          "label": "ASCM CSCP certification",
+          "href": "https://www.ascm.org/learning-development/certifications-credentials/cscp/"
+        },
+        {
+          "label": "ASCM CLTD certification",
+          "href": "https://www.ascm.org/learning-development/certifications-credentials/cltd/"
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Public portfolio readings",
+      "links": [
+        {
+          "label": "Oracle Fusion SCM 26D Check Availability",
+          "href": "https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/26d/fascp/check-availability.html"
+        },
+        {
+          "label": "Microsoft Dynamics 365 warehouse record definitions",
+          "href": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/warehousing/release-to-warehouse-process"
+        },
+        {
+          "label": "California DMV Motor Carrier Permit Program",
+          "href": "https://www.dmv.ca.gov/portal/handbook/vehicle-industry-registration-procedures-manual-2/commercial-vehicles/motor-carrier-permit-program/"
+        },
+        {
+          "label": "Texas TxDMV carrier registration",
+          "href": "https://www.txdmv.gov/motor-carriers/txdmv-number"
+        },
+        {
+          "label": "O*NET Supply Chain Managers",
+          "href": "https://www.onetonline.org/link/summary/11-3071.04"
+        },
+        {
+          "label": "O*NET Transportation, Storage, and Distribution Managers",
+          "href": "https://www.onetonline.org/link/summary/11-3071.00"
+        },
+        {
+          "label": "ASCM credential FAQ on CSCP and CLTD",
+          "href": "https://www.ascm.org/learning-development/certifications-credentials/faqs/"
+        }
+      ],
+      "requiresPlugin": "thirtyDay"
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build order and fulfillment documents on paper",
+    "summary": "Use public documentation for field definitions and the complete synthetic facts below. The portfolio stays inside record review and approval.",
+    "tracks": [
+      {
+        "id": "portfolio-0",
+        "title": "Supply Chain Managers",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 · Inventory allocation memo",
+            "deliverable": "Use Oracle 26D Check Availability, the requested date discussion. Given stock 100 cartons, 25 reserved, orders A 40 and B 50 cartons due Monday, and policy to cover A first, write allocation. Pass with 75 available, 40 to A, 35 to B and 15 of B explicitly unallocated."
+          },
+          {
+            "weekLabel": "Week 2 · Compare two promise dates",
+            "deliverable": "Use Oracle 26D Check Availability, What You Set and What Promising Does. Given demand for 60 cartons, 40 confirmed Tuesday and 20 more confirmed Wednesday, compare one-date and two-date paper offers. Pass with distinct timing, compatible totals and a spelled-out approval condition."
+          },
+          {
+            "weekLabel": "Week 3 · Review a service measure",
+            "deliverable": "Use O*NET Supply Chain Managers tasks on tracking forecasts or business metrics. In a synthetic period, 12 orders recorded and three miss the promised date. Prepare one measure in orders and one in percent. Pass with 9/12 or 75% on time and exclusion of records outside the period."
+          },
+          {
+            "weekLabel": "Week 4 · Draft a credential-to-role map",
+            "deliverable": "Use ASCM FAQ on CSCP and CLTD. A synthetic product team hires for inventory allocation and supplier coordination, and a distribution team hires for facility supervision. Write two artifact examples per opening and identify what credential topic could support each. Pass with two distinct decisions and no assumed authority."
+          }
+        ]
+      },
+      {
+        "id": "portfolio-1",
+        "title": "Transportation, Storage, and Distribution Managers",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 · Map a record hierarchy",
+            "deliverable": "Use Microsoft warehouse article’s shipment/load/work definitions. Synthetic order D2 has two order lines, shipments S1/S2 and separate work records K1/K2. Draw an audit index tying line 1 to S1/K1 and line 2 to S2/K2. Pass when three record types retain distinct labels and each line links to its own pair."
+          },
+          {
+            "weekLabel": "Week 2 · Write a correction memo",
+            "deliverable": "Use Microsoft’s What is release to warehouse section. In an offline teaching file one order line was listed twice for 10 boxes each, and one authoritative record confirms 10 boxes total. Write the proposed correction and trace both versions. Pass if original and proposed totals, difference and missing reviewer are recorded."
+          },
+          {
+            "weekLabel": "Week 3 · Audit the approval owner",
+            "deliverable": "Use California DMV Motor Carrier Permit Program and Texas TxDMV Number, program scope sections. Write a reference card for two synthetic employers, one California for-hire carrier and one Texas intrastate covered carrier. Pass if it names each state source and separates entity authority from a manager’s credentials."
+          },
+          {
+            "weekLabel": "Week 4 · Compare handoff completeness",
+            "deliverable": "Use O*NET Transportation, Storage, and Distribution Managers tasks and Microsoft’s record definitions. Given paper H1 with ID, date and approver, and H2 with ID and date only, draft a one-page audit and missing-evidence request. Pass by identifying one traceable accepted record and the exact gap in H2."
+          }
+        ]
+      }
+    ]
+  }
+}

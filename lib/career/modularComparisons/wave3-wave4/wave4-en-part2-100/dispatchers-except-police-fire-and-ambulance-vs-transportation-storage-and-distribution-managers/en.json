@@ -1,0 +1,570 @@
+{
+  "pairId": "dispatchers-except-police-fire-and-ambulance-vs-transportation-storage-and-distribution-managers",
+  "locale": "en",
+  "title": "Dispatcher vs. Distribution Manager: Assign the Truck or Set the Priority?",
+  "description": "Compare dispatch and distribution management through freight handoffs, U.S. pay, operating authority, and a five-minute routing exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At a regional freight terminal, a truck drops off the board minutes before two delivery windows close. The dispatcher checks which driver and trailer are available, updates the run, and gets a read-back. The distribution manager decides whether to protect an existing commitment, rebook a dock appointment, or ask another team for capacity. If you like turning live constraints into clear instructions, try dispatch first. If you want to own how the dock, fleet, and staffing plan fit together, explore distribution management. This occupation excludes police, fire and ambulance dispatch. This comparison uses freight and field-service dispatch as examples. Rail, aviation, and public safety desks have different boundaries.",
+    "roleA": {
+      "badgeTitle": "Dispatcher",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Truck dispatcher, service dispatcher",
+      "keywords": "Work order, run schedule, two-way radio, dispatch board"
+    },
+    "roleB": {
+      "badgeTitle": "Transportation, Storage, and Distribution Manager",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Distribution center manager, fleet manager, logistics operations manager",
+      "keywords": "Dock capacity, staffing plan, carrier contracts, service performance"
+    },
+    "interviewBoundaryTitle": "Where does the job's authority end?",
+    "interviewBoundaryQuestions": [
+      "What can the desk assign from available capacity without approval? Walk through a recent changed run from the first call to the handoff.",
+      "Who can authorize an added carrier, approve labor coverage, or accept a missed service window? Check whether the role has a budget or has to request one."
+    ],
+    "riasecBoundaryNote": "The badges rank the three highest scores in FermatMind’s six-axis occupation release. O*NET separately reports the shorter interest codes CR and EC for these two occupations. Interest describes work you might want to explore. It does not establish proficiency, eligibility, or hiring fit."
+  },
+  "topology": {
+    "title": "How a changed shipment moves through the operation",
+    "summary": "Dispatch owns the accuracy of the live run record. Distribution management coordinates the decisions that affect service, staffing, and capacity across the operation. A change to a promised window can cross both desks.",
+    "ariaLabel": "Three dispatcher steps, two shared handoffs, and three manager steps",
+    "leftZoneTitle": "Dispatch desk",
+    "leftSteps": [
+      {
+        "title": "Read the board",
+        "detail": "Identify the open work orders, verify the crew and equipment status, and check the clock against the promised window."
+      },
+      {
+        "title": "Send one instruction",
+        "detail": "Check that the assignment fits the available run. Send the destination, timing, and relevant work-order details through the designated channel."
+      },
+      {
+        "title": "Close the loop",
+        "detail": "Log confirmation and hand unresolved work to the incoming desk in the same system the next dispatcher will use."
+      }
+    ],
+    "centerZoneTitle": "Shared exception record",
+    "upperBridge": {
+      "title": "From dispatch to management",
+      "line1": "Feasible options and earliest arrivals",
+      "line2": "Uncovered commitments and unresolved constraints"
+    },
+    "lowerBridge": {
+      "title": "From management to dispatch",
+      "line1": "Approved priority and revised service terms",
+      "line2": "One agreed disposition for crews and customers"
+    },
+    "rightZoneTitle": "Distribution operations",
+    "rightSteps": [
+      {
+        "title": "Find the bottleneck",
+        "detail": "Separate the truck shortage from dock capacity, staging space, and customer restrictions. Solving only one can leave the shipment stuck."
+      },
+      {
+        "title": "Commit resources",
+        "detail": "Compare the cost of extra capacity with the effect of a missed window. Approve the change within delegated authority or refer it to its owner."
+      },
+      {
+        "title": "Review the result",
+        "detail": "Verify that exception records, shipments and labor coverage match the revised plan, and use the record to improve the next capacity plan."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Seven differences that show up in a real shift",
+    "summary": "Read across each row to compare one decision at a time. In a small site, a single posting can combine some of these activities. Its decision rights are still worth checking separately.",
+    "roleAColumn": "Dispatcher",
+    "roleBColumn": "Distribution manager",
+    "expandButtonLabel": "Show Authority, Preparation and Where the roles vary",
+    "collapseButtonLabel": "Hide Authority, Preparation and Where the roles vary",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "Daily decision",
+        "roleA": "Which available unit can carry this order and reach the right place within the window? Communicate changes precisely enough that the crew can act on them.",
+        "roleB": "What staffing, dock and transportation capacity can meet a group of commitments? Resolve trade-offs between teams and plan what happens when capacity falls short.",
+        "defaultVisible": true
+      },
+      {
+        "id": "record",
+        "dimension": "Work product",
+        "roleA": "A usable run sheet. A second dispatcher can see where the truck should be, what changed, and which order still needs action.",
+        "roleB": "A capacity or service decision with an owner and a follow-up date. A shipping lead can translate it into coverage or dock changes without guessing priorities.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools on the job",
+        "roleA": "Work orders, two-way radio, GPS and routing software. O*NET lists TMW PowerSuite among examples of enterprise software. The screen and the driver's read-back answer different questions.",
+        "roleB": "Routing software such as PC*Miler, warehouse and shipment records, and operating reports. A manager needs to distinguish physical capacity from a free slot displayed in a scheduling system.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Cost of the work",
+        "roleA": "A dispatcher may spend much of a shift seated at a desk. A freight carrier or field-service desk can bring several changes by phone and radio while the live board still shows the older plan. O*NET records daily time pressure for the occupation. Confirm who covers nights or holidays at the employer, who relieves the desk, and how an open exception transfers at shift end.",
+        "roleB": "At a wholesale distribution center or manufacturer, an office decision about staffing can turn into time on the warehouse floor checking what can actually move. BLS describes warehouse or office work, possible site travel and schedules that may include nights, weekends and holidays. Look for an explicit duty rotation and ask what happens when volume spikes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Authority",
+        "roleA": "Assignments within the posted run plan can be delegated to the desk. Changing a commitment or buying extra capacity requires the employer's stated authority.",
+        "roleB": "Responsibility can cover staffing, service performance and vendor decisions. Ask which commitments and expenses this position can actually approve.",
+        "defaultVisible": false
+      },
+      {
+        "id": "path",
+        "dimension": "Preparation",
+        "roleA": "Start with the employer’s training plan. O*NET places the occupation in Job Zone 1–2 and identifies the high school diploma as one reported entry route. Practice work-order intake, time checks and shift handoff in a service coordinator, shipping clerk or scheduling role before taking a live board alone.",
+        "roleB": "Related operations experience matters. BLS lists a high school diploma and related experience as typical entry. Some employers prefer or require a bachelor's degree.",
+        "defaultVisible": false
+      },
+      {
+        "id": "contexts",
+        "dimension": "Where the roles vary",
+        "roleA": "A trucking carrier dispatches crews and equipment against freight commitments. A repair service dispatches technicians against skills, parts and customer windows. Ask the employer which types of exceptions the desk resolves. Rail and aviation dispatch can have distinct requirements.",
+        "roleB": "A transportation and warehousing employer may track vehicle availability and service exceptions. A wholesale distributor or manufacturer may balance inbound receiving, storage, outbound staging and shift coverage. Find out which site, unit, or operation the manager actually controls.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When a canceled truck turns into a dock problem",
+    "summary": "In this practice scenario, two loads need the same substitute truck. The priority changes only after the operation knows what it can still deliver.",
+    "triggerLabel": "Dispatch trigger: ",
+    "triggerBody": "A maintenance coordinator removes one unit from service and gives no release time. The dispatch board still shows two assignments against it. At the dock, both loads are staged. One customer has a hard appointment and the other can review a later slot if given a confirmed time.",
+    "triggerCaveat": "Illustrative freight terminal case. The employer in this scenario delegates vehicle assignment to dispatch, customer rebooking to the duty manager, and equipment release to maintenance.",
+    "rows": [
+      {
+        "stage": "Verify the options",
+        "roleLabel": "Dispatcher",
+        "tone": "roleA",
+        "verifiedFacts": "Both order numbers are open and maintenance has withheld the original truck. One substitute truck shows available.",
+        "openGaps": "The substitute driver has yet to confirm the run, and the later dock window is still just a possibility.",
+        "actionAndApproval": "Ask the driver to confirm status, record the earliest achievable times, and send the options to the duty manager. Keep the unavailable truck out of the assignment."
+      },
+      {
+        "stage": "Resolve the commitment",
+        "roleLabel": "Duty manager",
+        "tone": "roleB",
+        "verifiedFacts": "The dock can hold both orders for the current shift. Only one delivery can leave on the substitute run.",
+        "openGaps": "The next receiving slot and any extra handling or storage charge are unknown.",
+        "actionAndApproval": "Approve the feasible run and ask the customer team to verify a replacement window. Leave the second order open in the exception log until the new commitment is accepted."
+      },
+      {
+        "stage": "Publish the revised assignment",
+        "roleLabel": "Dispatcher",
+        "tone": "roleA",
+        "verifiedFacts": "The manager has confirmed which order goes first. The driver and dock can use the same order identifier.",
+        "openGaps": "No confirmation yet that both the driver and dock lead have received the change.",
+        "actionAndApproval": "Send the amended assignment on the agreed channel and log each acknowledgement. Flag the remaining open order for the relief dispatcher."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closure looks like",
+    "recoveryAcceptanceCriteria": "The released unit, driver, order number, and delivery window match across dispatch and the dock. The unavailable unit remains blocked. The second order retains an owner and a next check until its replacement window is confirmed.",
+    "defenseLayerNote": "Keep the maintenance release independent of the delivery decision. A customer exception or an urgent request cannot turn an unavailable vehicle into a dispatchable one."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay, training and authority",
+    "summary": "The wage distributions describe employed workers. A job offer and the organization's authority are separate facts to check.",
+    "salaryHeading": "May 2025 national wage estimates",
+    "salaryBody": "Dispatch reaches into the lower part of the management range. Its 90th percentile of $78,140 exceeds the manager 10th percentile of $65,120 by $13,020, while the median gap is $56,890. The difference compares two employee distributions. It does not measure the pay increase a worker would receive by changing jobs. In 10th, 25th, median, 75th and 90th percentile order, the U.S. annual estimates are $36,030, $42,750, $50,340, $62,450 and $78,140 for non-emergency dispatchers in SOC 43-5032. For transportation, storage, and distribution managers in SOC 11-3071, they are $65,120, $82,440, $107,230, $146,770 and $194,900. OEWS measures straight-time gross wages for employees. It excludes self-employment, overtime premiums, shift differentials, nonproduction bonuses and employer benefit costs. Production bonuses, tips and commission can be included.\n\nA freight desk offer may pay for a defined block of coverage and quote an hourly rate. Find out whether an extra shift changes guaranteed pay or requires separate approval. A management offer may state an annual salary and a target bonus. Find out how the bonus weighs service results and which inputs the manager controls. A network with several buildings can give a manager different obligations from a single-site operation. The national wage distributions pool employers and do not isolate those differences.\n\nCompare paid entry in dispatch or shipping with any degree route you are considering. Start the five-year clock at the same date for both. Put wages actually earned, employer tuition support, net tuition, fees and loan interest in the years they fall. A paid employer training route may put money in the first-year column, while full-time school can reduce paid hours. A related job may also count toward a manager opening that asks for operations experience. Check the employer's criteria before assigning a promotion or higher salary to year five. Neither degree study nor paid training guarantees that move.",
+    "certs": [
+      {
+        "name": "Carrier dispatch and broker authority",
+        "officialScope": "FMCSA distinguishes dispatch performed for a motor carrier from brokering transportation for compensation. Bona fide agency depends on the relationship and the activities performed.",
+        "workplaceBoundary": "An employee sending a carrier's accepted shipment into its own fleet is doing different work from an independent service that decides which carrier gets a shipment.",
+        "verificationTips": "Check who signs the service agreement, who accepts the freight, and who can allocate it among carriers.",
+        "officialLinks": [
+          {
+            "label": "FMCSA final guidance on brokers and bona fide agents",
+            "href": "https://www.fmcsa.dot.gov/newsroom/fmcsa-issues-final-guidance-clarifying-broker-and-bona-fide-agents-definitions"
+          }
+        ]
+      },
+      {
+        "name": "California household movers",
+        "officialScope": "California's Bureau of Household Goods and Services describes the license for paid intrastate household moves.",
+        "workplaceBoundary": "This is a business-activity example for a moving company. A dispatch job title alone does not set the license requirement.",
+        "verificationTips": "If a mover is the employer, identify the license holder and the service covered.",
+        "officialLinks": [
+          {
+            "label": "California BHGS household mover licensing",
+            "href": "https://www.bhgs.dca.ca.gov/applicants/hhm.html"
+          }
+        ]
+      },
+      {
+        "name": "New York intrastate household moving",
+        "officialScope": "New York State DOT describes household goods operating authority and its tariff and insurance requirements.",
+        "workplaceBoundary": "The carrier's certificate governs its operations. An employee's authority to rebook a move comes from the employer.",
+        "verificationTips": "Check the listed carrier and the scope of its authority before interpreting the posting.",
+        "officialLinks": [
+          {
+            "label": "NYSDOT household goods operating authority",
+            "href": "https://www.dot.ny.gov/divisions/operating/osss/truck/registration-licensing"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Use one concrete example in your interview",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Desk coverage",
+        "question": "If a truck is down and both shipments are already loaded, which changes can I put into the dispatch system myself?"
+      },
+      {
+        "label": "Operating ownership",
+        "question": "Who approves paid extra capacity, and what happens when that person is off shift?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build a dispatch or distribution portfolio from public records",
+    "summary": "Choose one track. The public documents below provide real forms, occupation descriptions and aggregate flows. Use invented order and driver identifiers. These exercises require no employer system, live shipment, or access to a fleet.",
+    "tracks": [
+      {
+        "id": "dispatch",
+        "title": "Dispatch desk",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Using the FMCSA guide's daily log specimen on page 14, map truck, trailer and shipping-document numbers into an intake sheet. If the PDF is unavailable, use these same field names. Practice data: truck T17, trailer R4, shipping document B203. Copy those identifiers into a second dispatch record and add an acknowledgement field. Ask another reader to trace all three fields and report any mismatch."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the O*NET dispatcher task list to create a handoff log for a field-service desk. Make one work order ready, put one on hold pending equipment, and flag one as transferred. Each must have a person to contact, a time, and a next action."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Turn the FMCSA broker and agency guidance into a one-page triage sheet. Write three desk situations and mark which can be handled as internal truck assignments and which need a process owner to check authority. Cite the passages that support each separation."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Compare the California mover license page and New York operating authority instructions. Write a one-page shift reference that says whom to notify and which company identifiers to request when a moving order falls outside the desk's established service. Keep the two jurisdictions separately labeled."
+          }
+        ]
+      },
+      {
+        "id": "manage",
+        "title": "Distribution operations",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "From the BTS Freight Analysis Framework, choose a single base year and one state. Create a table of two modes using the same origin scope and units. Include the data version and explain why annual freight weight cannot fill in tomorrow's truck count."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a short scorecard using the manager's O*NET tasks. Define a service measure, a staffing measure and a dock measure by their numerator, denominator and period. Test each definition against a sample record with missing information."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the California BHGS and NYSDOT authority pages to write a vendor review memo. Give a separate verification checklist for the two jurisdictions, identify who will make the procurement decision, and cite each requirement you include."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Return to the BTS table and write a shift planning proposal that states an assumption about local peak workload and names the dispatch records needed to test it. Have a reader highlight every fact in the proposal that cannot be recovered from the public table."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the skills you can build from the conditions you will accept",
+    "summary": "Mark one skill you want to practice and one condition you want to investigate. Read the two lists separately. Learning how to use a dispatch board does little to settle whether overnight callouts will work in your life.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "ack",
+        "track": "roleA",
+        "label": "Clear run updates",
+        "summary": "Practice giving one destination, one updated time and one follow-up request. Ask another person to repeat the assignment without seeing your notes.",
+        "interviewQuestions": [
+          "Can I see how a changed order is communicated at this site?"
+        ]
+      },
+      {
+        "id": "plan",
+        "track": "roleB",
+        "label": "Choosing among competing plans",
+        "summary": "Write a short recommendation that shows which deadline is at risk, which resource can change, and how to tell whether your choice worked.",
+        "interviewQuestions": [
+          "Which decisions will I be expected to own before the end of the first quarter?"
+        ]
+      },
+      {
+        "id": "record-check",
+        "track": "roleA",
+        "label": "Reconciling two records",
+        "summary": "Compare a work order with the assignment board. Highlight every mismatch in destination, unit, or promised time and mark which person can confirm each field.",
+        "interviewQuestions": [
+          "How do you reconcile a driver update with a customer appointment that has changed in another system?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "coverage",
+        "track": "roleA",
+        "label": "Desk coverage and interruptions",
+        "summary": "Find out how long one person covers the board and how the desk handles a break, a sick call, or a late run.",
+        "interviewQuestions": [
+          "Who takes over open exceptions when my shift ends?"
+        ]
+      },
+      {
+        "id": "responsibility",
+        "track": "roleB",
+        "label": "Service responsibility and staffing",
+        "summary": "Ask what is measured when a site misses its commitment and which resources you may assign. Look for named support during nights and weekends.",
+        "interviewQuestions": [
+          "Who can change staffing when I'm responsible for a service miss?"
+        ]
+      },
+      {
+        "id": "physical-setting",
+        "track": "roleB",
+        "label": "Office work and time on the floor",
+        "summary": "Ask how much of the role is spent walking an active warehouse or visiting other facilities. Confirm any protective equipment, travel and after-hours expectations for this location.",
+        "interviewQuestions": [
+          "Which parts of this operation need an on-site manager on evenings, holidays or weekends?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who approves a change to an agreed delivery window?"
+    ],
+    "crossTrackNote": "Interest in both tracks can be useful. Check the division between the live assignment and the authority for staffing or customer commitments even if one employer combines the work.",
+    "offlinePrintHint": "Take the two questions you marked to a job shadow or an interview."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Start where your decision is stuck.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore your interest in structuring live records and organizing other people's work.",
+        "purposeHint": "Use it when you are deciding which activities to try.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on interruptions, schedules and the kinds of responsibility you want to take on.",
+        "purposeHint": "Use it when both roles interest you but their working conditions matter more.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare two jobs",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put another job beside dispatch or management",
+        "description": "Choose two career profiles to compare before you commit to a training path.",
+        "purposeHint": "Use it when shipping clerk, fleet manager, or another role is also on your list.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare your questions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Take evidence to a job shadow",
+        "description": "Record the work sample you tried and the questions that will help you resolve a choice.",
+        "purposeHint": "Use it when you already have a specific employer or opening in mind.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Explore the individual careers",
+    "profileLinks": [
+      {
+        "label": "Dispatchers",
+        "href": "/en/career/jobs/dispatchers-except-police-fire-and-ambulance"
+      },
+      {
+        "label": "Transportation, Storage, and Distribution Managers",
+        "href": "/en/career/jobs/transportation-storage-and-distribution-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "What goes into pay for dispatch versus distribution management?",
+      "answer": "Separate guaranteed wages from premiums and performance pay. For a dispatch offer, scheduled paid hours change annual income even when the posted rate stays fixed. In management, a target bonus is different from cash you can budget for. Read what is measured, how the payout is calculated, and whether the role can influence it."
+    },
+    {
+      "id": "grade",
+      "question": "Which responsibilities should I compare when I ask about advancement?",
+      "answer": "For dispatch, distinguish taking calls from owning an exception until the next shift or customer handoff. For management, compare who controls staffing, carrier spending and service commitments. Ask which responsibilities enter the employer’s wage grade, review criteria or bonus formula. Make the interviewer name one change that moved someone into the next pay band."
+    },
+    {
+      "id": "trap",
+      "question": "What pay or title trap should I watch for?",
+      "answer": "A rate quoted without guaranteed paid hours is hard to compare with a salary. Watch for a dispatch posting that involves retyping orders with no access to scheduling, or a manager posting with responsibility for service but no authority over staffing. Take one late shipment and ask who spots the problem, who changes an assignment, and what decision the advertised job actually delivers."
+    },
+    {
+      "id": "offers",
+      "question": "How do I compare two actual offers?",
+      "answer": "Compare two offers at a similar level in the same labor market. Multiply a guaranteed hourly rate by guaranteed paid hours per week and paid weeks per year. Use stated annual salary for a salary offer. Add guaranteed premiums separately and keep uncertain bonus or overtime in a separate scenario. Compare benefits, required training costs and how many hours you would actually work."
+    },
+    {
+      "id": "license",
+      "question": "Do I need a license to work in dispatch or distribution management?",
+      "answer": "Start with the activity. A freight dispatcher working for a carrier and an outside service matching shipments across carriers can have different authority requirements. The California and New York mover examples concern businesses that perform household goods moves. A specialized dispatch role can have separate requirements, so identify the mode and duties first."
+    },
+    {
+      "id": "ai",
+      "question": "Where can AI help with dispatch and distribution work in 2026?",
+      "answer": "An assistant can draft a handoff note from a confirmed order record or summarize rows from a transport report. A dispatcher must confirm crew, unit and deadline before releasing a change. A manager should compare any suggested capacity change with the actual calendar, commitments and approval limits. If the source records disagree, escalate instead of treating the generated summary as confirmation."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Work, tools and preparation",
+      "links": [
+        {
+          "label": "O*NET dispatcher profile",
+          "href": "https://www.onetonline.org/link/summary/43-5032.00"
+        },
+        {
+          "label": "O*NET distribution manager profile",
+          "href": "https://www.onetonline.org/link/summary/11-3071.00"
+        },
+        {
+          "label": "BLS Occupational Outlook Handbook for distribution management",
+          "href": "https://www.bls.gov/ooh/management/transportation-storage-and-distribution-managers.htm"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 employee wages",
+      "links": [
+        {
+          "label": "National dispatch wages",
+          "href": "https://www.onetonline.org/link/localwages/43-5032.00"
+        },
+        {
+          "label": "National distribution manager wages",
+          "href": "https://www.onetonline.org/link/localwages/11-3071.00"
+        },
+        {
+          "label": "BLS OEWS survey methods, page 4",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Carrier authority and state examples",
+      "links": [
+        {
+          "label": "FMCSA final guidance on brokers and bona fide agents",
+          "href": "https://www.fmcsa.dot.gov/newsroom/fmcsa-issues-final-guidance-clarifying-broker-and-bona-fide-agents-definitions"
+        },
+        {
+          "label": "California BHGS household mover licensing",
+          "href": "https://www.bhgs.dca.ca.gov/applicants/hhm.html"
+        },
+        {
+          "label": "NYSDOT household goods operating authority",
+          "href": "https://www.dot.ny.gov/divisions/operating/osss/truck/registration-licensing"
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "title": "Dispatch exercise material",
+      "links": [
+        {
+          "label": "FMCSA Safety Audit Guidebook, page 14",
+          "href": "https://ai.fmcsa.dot.gov/NewEntrant/Data/Docs/Safety%20Audit%20Guidebook.pdf#page=14"
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Public freight planning data",
+      "requiresPlugin": "thirtyDay",
+      "links": [
+        {
+          "label": "BTS Freight Analysis Framework 6",
+          "href": "https://www.bts.gov/faf"
+        }
+      ]
+    }
+  ],
+  "desktopExercise": {
+    "sectionTitle": "Five minutes at a freight dispatch desk",
+    "summary": "Choose one track and work on paper for five minutes.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public document: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "FMCSA Safety Audit Guidebook, PDF page 14",
+        "href": "https://ai.fmcsa.dot.gov/NewEntrant/Data/Docs/Safety%20Audit%20Guidebook.pdf#page=14",
+        "note": "FMCSA page 14 daily log fields include duty status, truck and trailer numbers, and shipping documents. Practice orders and times below are editorial inputs."
+      }
+    ],
+    "factSummaryHeading": "Offline run card: ",
+    "factSummarySegments": [
+      {
+        "text": "At 2:00 p.m. local time, Truck 24 is out of service. Maintenance releases Truck 17 at 2:00 with its driver and trailer confirmed. There is no other unit. Each option uses Truck 17 through shift end. Oak Street takes 35 minutes and is due by 2:30. River Road takes 25 minutes and is due by 3:00. Both times include unloading."
+      },
+      {
+        "text": "The dispatch lead authorizes assignments within existing windows. The duty manager approves rebooking. The dock can stage both orders through shift end. Tomorrow’s receiving slot is unconfirmed. Verify it with the receiving desk."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Update the dispatch board",
+      "instruction": "Write one run-board entry with truck, destination and completion time. Identify the order that must stay open and draft one line for the shift handoff. Name who may send the updated assignment and what acknowledgement closes the handoff."
+    },
+    "taskB": {
+      "title": "Track B: Write the exception brief",
+      "instruction": "Calculate both completion times and the margin against each cutoff. Recommend which order to serve today. Record who approves the rebooking, who relays the revised run, and what needs confirming before anyone promises the next window."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common items and both items for that track.",
+    "rubricItems": [
+      "Common: State the earliest Oak Street and River Road completion times and identify the missed cutoff.",
+      "Common: Keep Truck 24 out of service and leave tomorrow’s slot unconfirmed.",
+      "Track A: Send the Truck 17 assignment through dispatch and require the driver’s acknowledgement of destination and time.",
+      "Track A: Leave Oak Street open in the handoff and route rebooking to the duty manager.",
+      "Track B: Give the minutes late or early for each job and recommend the feasible run.",
+      "Track B: Assign rebooking approval to the duty manager and the amended assignment to dispatch. Name the receiving desk as the source of slot confirmation."
+    ],
+    "sampleAnswerALabel": "Dispatch sample: ",
+    "sampleAnswerA": "From the same 2:00 p.m. release, Oak Street would finish at 2:35 p.m., five minutes past its deadline. River Road would finish at 2:25 p.m. Keep Truck 24 out of service. Run board entry: Truck 17 to River Road, complete by 2:25 p.m.; dispatch sends the assignment and records the driver’s read-back of the destination and time. Shift handoff: Oak Street remains open; the duty manager approves any rebooking after tomorrow’s receiving slot is confirmed.",
+    "sampleAnswerBLabel": "Management sample: ",
+    "sampleAnswerB": "At a 2:00 p.m. release, Oak Street would finish at 2:35 p.m., five minutes late, and River Road would finish at 2:25 p.m., thirty-five minutes early. Serve River Road on Truck 17. Keep Truck 24 out of service and retain Oak Street as an open exception. The duty manager approves a replacement appointment, and dispatch relays the revised assignment after approval. Confirm the opening with Oak Street’s receiving desk and confirm that the staged order can be released for that time before making a promise."
+  }
+}

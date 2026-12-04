@@ -1,0 +1,568 @@
+{
+  "pairId": "transportation-engineers-vs-transportation-planners",
+  "locale": "en",
+  "title": "Transportation Engineer vs. Transportation Planner: Design the System or Compare the Alternatives?",
+  "shortTitle": "Transportation Engineer vs. Transportation Planner",
+  "description": "Compare transportation design and planning, U.S. wage context, state authority and education costs before choosing a career direction.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A community is comparing two possible bus stops. A transportation engineer examines the space, vehicle movement and technical information needed to develop a design; a transportation planner compares who might use each stop, how it connects to the network and what remains unknown. Both can contribute to the same project, and a job may combine responsibilities.",
+    "roleA": {
+      "badgeTitle": "Transportation engineering",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Transportation engineer; traffic engineer",
+      "keywords": "Roadway geometry, traffic counts, technical design, engineering review"
+    },
+    "roleB": {
+      "badgeTitle": "Transportation planning",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Transportation planner; transportation planning analyst",
+      "keywords": "Travel demand, alternatives, network connections, public priorities"
+    },
+    "interviewBoundaryTitle": "Look beyond the job title",
+    "interviewBoundaryQuestions": [
+      "Which design, analysis, public engagement and documentation tasks are assigned to this position?",
+      "Who reviews technical work, selects an alternative and holds any required engineering authority?"
+    ],
+    "riasecBoundaryNote": "Holland labels describe interests, not competence, hiring eligibility, licensing or future success."
+  },
+  "topology": {
+    "title": "One transport problem, two ways to contribute",
+    "summary": "A project can move between technical analysis and planning comparisons. The sequence illustrates a possible handoff; organizations allocate work and decisions differently.",
+    "ariaLabel": "Three engineering steps and three planning steps connected by shared project evidence",
+    "leftZoneTitle": "Engineering perspective",
+    "leftSteps": [
+      {
+        "title": "Define technical inputs",
+        "detail": "Identify the project location, available traffic counts, roadway geometry and gaps. A count form records information; it does not establish that a design is safe or feasible."
+      },
+      {
+        "title": "Develop technical material",
+        "detail": "Depending on the assignment, engineering work can include plans, analysis, estimates and technical notes. Dimensions and vehicle turning paths are examples of information a reviewer may need."
+      },
+      {
+        "title": "Return conditions and gaps",
+        "detail": "Document the assumptions and unanswered design questions for the project team. Required engineering review and signature depend on the work, jurisdiction and authorized professional."
+      }
+    ],
+    "centerZoneTitle": "Shared project evidence",
+    "upperBridge": {
+      "title": "Planning question",
+      "line1": "Alternatives, travel needs and constraints",
+      "line2": "A proposed location is not an approved design"
+    },
+    "lowerBridge": {
+      "title": "Technical response",
+      "line1": "Available inputs, assumptions and remaining gaps",
+      "line2": "The project decision belongs to the responsible authority"
+    },
+    "rightZoneTitle": "Planning perspective",
+    "rightSteps": [
+      {
+        "title": "Frame the decision",
+        "detail": "Describe the travel problem, possible alternatives and the people who may be affected. A route map or count alone cannot describe every rider's needs."
+      },
+      {
+        "title": "Compare alternatives",
+        "detail": "Consider network connections, access, available evidence, public input and implementation constraints. Cost and technical details must be checked with the people responsible for them."
+      },
+      {
+        "title": "Communicate a recommendation",
+        "detail": "Summarize tradeoffs and missing evidence for the project decision-maker. A planning recommendation is not automatically the final project approval or a substitute for engineering signoff."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind each title",
+    "summary": "These roles overlap around the same transport system. Read the duties and decision authority in the particular job, rather than assuming a fixed division in every organization.",
+    "roleAColumn": "Transportation engineer",
+    "roleBColumn": "Transportation planner",
+    "expandButtonLabel": "Show 4 more rows: entry, tradeoffs, pay and handoff",
+    "collapseButtonLabel": "Hide 4 rows: entry, tradeoffs, pay and handoff",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "Plans, technical analysis or estimates for a transport facility or system; document assumptions and route engineering work to the authorized reviewer.",
+        "roleB": "A comparison of transport alternatives, travel needs and implementation questions for a project team or decision-maker.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Project setting",
+        "roleA": "Work can sit within a public transport agency, engineering consultancy or project team; the assignment may include transportation planning duties.",
+        "roleB": "Work can support an agency or consulting team comparing projects, corridor needs and the views of affected communities.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and working material",
+        "roleA": "Traffic count worksheets, roadway geometry, plans and technical calculations help structure an engineering review; the employer specifies software and methods. O*NET and the employer examples identify CAD and traffic-analysis tools, including AutoCAD and micro-simulation, as examples tied to particular work; availability differs by employer.",
+        "roleB": "Travel data, network maps, alternatives tables and public comments help compare needs and choices; the employer specifies its data and tools. The cited Caltrans and Connecticut postings describe transportation planning analysis, forecasting or GIS-related work; ask which tools and methods the actual team uses.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Review and decisions",
+        "roleA": "Engineering documents may require preparation under a licensed professional's responsible charge and signature or seal under state law; the title alone does not establish individual authority.",
+        "roleB": "A planner can prepare and communicate a recommendation, while project selection and engineering signoff remain with whoever holds those responsibilities. Some planning activities can themselves be engineering practice.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and entry",
+        "roleA": "Compare degree requirements, supervised experience, examination and license expectations for the job and state; a first position and licensed responsibility need not begin at the same time.",
+        "roleB": "Compare the employer's education and analytical experience requirements with duties involving demand, alternatives and engagement; a planning title does not by itself establish an engineering exemption.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work conditions and tradeoffs",
+        "roleA": "Technical revisions and review cycles can delay a deliverable, and some assignments involve site visits or coordination. Check the actual travel and review expectations if you prefer uninterrupted desk work.",
+        "roleB": "Public meetings, competing priorities and revisions can lengthen a recommendation. Check meeting times and whether the position involves explaining tradeoffs when stakeholders disagree.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "Pay and offer terms",
+        "roleA": "The 2025 Civil Engineers parent group had a $100,840 median annual wage; it is not a transportation-engineer-only estimate or a starting offer.",
+        "roleB": "The 2025 broader social-science residual group parent group had a $101,110 median; it is not a transportation-planner-only estimate. The two broad distributions overlap.",
+        "defaultVisible": false
+      },
+      {
+        "id": "handoff",
+        "dimension": "Shared decision",
+        "roleA": "Send technical assumptions, missing dimensions and review questions to the team without treating a preliminary sketch as approved.",
+        "roleB": "Explain which travel and access needs support comparison, identify missing feedback and keep the choice conditional until the responsible decision-maker acts.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "Pay, education costs and professional authority",
+    "summary": "Use broad national wages as context, then compare the actual work, education cost and authority in each offer.",
+    "salaryHeading": "Read the overlap before the medians",
+    "salaryBody": "The broad distributions overlap considerably: the Civil Engineers 25th percentile of $79,930 is below the broader social-science residual group 75th percentile of $129,960. For May 2025, the Civil Engineers group had 10th, 25th, median, 75th and 90th annual percentiles of $68,240, $79,930, $100,840, $129,680 and $163,220. The other group had $66,120, $80,860, $101,110, $129,960 and $160,300. These OEWS figures cover employees in two broader occupational groups, not the two transportation specialties alone; they exclude self-employed earnings, benefits and overtime premium pay. A percentile is not a job grade or starting salary.\n\nActual offers reflect the particular role and location. A historical California Department of Transportation engineering posting listed monthly ranges of $6,299–$7,510 at range A through $9,429–$11,798 at range D and included planning work. A Connecticut Department of Transportation rail planning posting listed $91,979–$132,381 per year. Both postings are closed; their dates, places, levels and work differ, so they cannot establish a matched pay difference. Compare guaranteed base pay, hours, benefits and any conditional payments in the offer.\n\nEducation and paid experience affect early cash flow in either direction. For a purely simulated five-year comparison, four study years at $15,000 earnings plus one work year at $50,000, less $40,000 net tuition, leave $70,000; five work years at $40,000 less $2,000 training fees leave $198,000, a $128,000 difference before taxes and living costs. Borrowing adds interest and any unpaid balance; grants and paid study alter the result. These assumptions are not a forecast and do not imply that either occupation follows only one route. Compare the actual program's net cost and your offer's paid time.",
+    "certs": [
+      {
+        "name": "National engineering licensure pathway",
+        "officialScope": "NCEES describes a commonly accepted route combining engineering education, progressive qualifying experience, and the FE and PE exams. Jurisdictional boards set their own requirements and may offer other routes.",
+        "workplaceBoundary": "An entry engineering role and authority to offer or seal professional engineering services are different stages. A planning title alone neither grants nor removes engineering authority.",
+        "verificationTips": "Check the board in the intended state or territory for its accepted education, experience, exam sequence and exemptions; ask the employer which duties require licensure.",
+        "officialLinks": [
+          {
+            "label": "NCEES: Engineering licensure",
+            "href": "https://ncees.org/licensure/",
+            "note": "National overview; jurisdiction rules control."
+          }
+        ]
+      },
+      {
+        "name": "California civil engineering documents",
+        "officialScope": "California Business and Professions Code section 6735 addresses civil engineering documents prepared by or under the responsible charge of a licensed civil engineer, including specific signature and seal requirements for final documents and plans or specifications released for construction or permitting.",
+        "workplaceBoundary": "A job title does not establish authority to sign or seal. A planning assignment is not automatically exempt if it includes regulated engineering work.",
+        "verificationTips": "Compare the proposed document and activity with section 6735 and confirm responsibility with the state board and employer.",
+        "officialLinks": [
+          {
+            "label": "California 2026 Professional Engineers Act, section 6735",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf#page=12"
+          }
+        ]
+      },
+      {
+        "name": "Texas transportation planning and engineering",
+        "officialScope": "The Texas engineering board identifies transportation planning involving specified detailed estimates, engineering designs or comparisons and engineering principles as engineering practice. Its advisory describes licensed-engineer design or supervision for public works and addresses non-exempt private work.",
+        "workplaceBoundary": "Not every planning activity is established to require a PE. Conversely, a planner title does not remove engineering requirements for a regulated activity; statutory exemptions and the exact project matter.",
+        "verificationTips": "Check the specific activity, project type, applicable exemptions and responsible engineer with the Texas board and employer.",
+        "officialLinks": [
+          {
+            "label": "Texas board: transportation planning advisory",
+            "href": "https://pels.texas.gov/nm/transportation.htm"
+          },
+          {
+            "label": "Texas Engineering Practice Act, Chapter 1001",
+            "href": "https://tcss.legis.texas.gov/Docs/OC/htm/OC.1001.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for comparing offers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay basis",
+        "question": "What are the guaranteed base pay, expected hours, benefits and conditional payments?"
+      },
+      {
+        "label": "Assigned work",
+        "question": "Which tasks concern design, technical review, alternatives, travel data or public engagement?"
+      },
+      {
+        "label": "Learning costs",
+        "question": "What education, exams or training are required, who pays, and is training time paid?"
+      },
+      {
+        "label": "Responsibility",
+        "question": "Who reviews engineering work and who selects or approves the project alternative?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: one count, two reviews",
+    "summary": "Choose one track. Read the public count and prepare a paper handoff. The assignment and reviewers are simulated; do not visit a site or operate equipment.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public original: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Paper fact card: ",
+    "factSummarySegments": [
+      {
+        "text": "Kirkland’s published count, PDF page 1, covers Lake Washington Boulevard NE and NE 38th Place on November 1, 2022. Its 15-minute interval totals ending 8:15, 8:30, 8:45 and 9:00 a.m. are 489, 546, 565 and 488 vehicles. It labels 8–9 a.m. as the peak hour and 2,088 as the total."
+      },
+      {
+        "text": "The peak-hour table lists 1,176 vehicles from the north and 755 from the south. It does not establish current conditions, rider origins, safety or accessibility. Current lane dimensions and traveler needs are not supplied."
+      },
+      {
+        "text": "A simulated team requests an engineering calculation and a planning comparison. Neither note authorizes work, approval or a design."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "City of Kirkland count, PDF page 1",
+        "href": "https://www.kirklandwa.gov/files/sharedassets/public/v/2/public-works/intersection-turning-movement-counts-2022-23.pdf#page=1",
+        "note": "Published 2022 counts; the assignment and review roles are simulated."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: engineering handoff",
+      "instruction": "Verify the peak-hour total and calculate total divided by four times the highest interval. Request one missing design input from the responsible engineer."
+    },
+    "taskB": {
+      "title": "Track B: planning handoff",
+      "instruction": "Calculate the combined share of the north and south approaches. Ask the simulated planning lead a traveler-needs question the count cannot answer."
+    },
+    "rubricTitle": "Check your selected track",
+    "rubricHeading": "Two common checks and two track checks",
+    "rubricPassRule": "Choose one track and meet both common checks plus both checks for that track.",
+    "rubricItems": [
+      "Common: identify the 2022 location and the 8–9 a.m. peak-hour scope without treating it as current.",
+      "Common: leave design approval, safety and current traveler needs unresolved; direct no physical work.",
+      "Track A: verify 489 + 546 + 565 + 488 = 2,088 and compute 2,088 / (4 × 565), about 0.924.",
+      "Track A: request a missing technical input and route the note to the responsible engineer.",
+      "Track B: calculate 1,176 + 755 = 1,931 and 1,931 / 2,088, about 92.5% of the recorded peak-hour total.",
+      "Track B: identify a traveler-needs question not answered by vehicle counts and send the note to the planning lead."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "Responsible engineer: The 2022 Kirkland table lists 489 + 546 + 565 + 488 = 2,088 vehicles in its 8–9 a.m. peak hour. The highest 15-minute interval is 565, so 2,088 / (4 × 565) is approximately 0.924; the published factor rounds to 0.92. Please provide current lane dimensions for review. This historic count does not establish current traffic, traveler needs, a safe design or approval. This is a simulated paper handoff, not an instruction to work at the site.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "Planning lead: In Kirkland’s 2022 8–9 a.m. table, the north and south approaches total 1,176 + 755 = 1,931 vehicles, about 92.5% of the 2,088 recorded in that peak hour. The table does not show where riders start or end a trip, or what accessible transfers they need. Please identify sources for those needs before comparing alternatives. The count is historical, and this simulated paper note does not choose a project or establish safety or approval."
+  },
+  "incident": {
+    "title": "One historical count reaches a project team",
+    "summary": "A simulated team reviews a published 2022 Kirkland traffic count. The assignment and review roles are simulated; the count is real and historical.",
+    "triggerLabel": "Public count: ",
+    "triggerBody": "The Kirkland table records 489, 546, 565 and 488 vehicles in the four intervals ending between 8:15 and 9:00 a.m. on November 1, 2022. It identifies 2,088 vehicles for the 8–9 a.m. peak hour.",
+    "triggerCaveat": "A historical count is not current project data, a safety finding or an approved design. This paper exercise directs no field work.",
+    "rows": [
+      {
+        "stage": "Check the factor",
+        "roleLabel": "Transportation engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The four intervals sum to 2,088; the maximum interval is 565 and the resulting factor is approximately 0.924.",
+        "openGaps": "Current geometry, dimensions and project-specific criteria are not supplied.",
+        "actionAndApproval": "Prepare the arithmetic and a request for missing inputs for the responsible engineer; no design decision is made."
+      },
+      {
+        "stage": "Frame the planning question",
+        "roleLabel": "Transportation planner",
+        "tone": "roleB",
+        "verifiedFacts": "The north and south approaches account for 1,176 and 755 vehicles respectively during the published peak hour.",
+        "openGaps": "Traveler origins, destinations, accessibility needs and current patterns are not established by this count.",
+        "actionAndApproval": "Calculate their combined share, identify a traveler-needs question and request the planning lead’s review."
+      },
+      {
+        "stage": "Record the remaining questions",
+        "roleLabel": "Shared record",
+        "tone": "roleA",
+        "verifiedFacts": "Both notes use the same historical 2022 count and keep its location and hour.",
+        "openGaps": "Safety, design, project selection and actual approver identity remain unresolved.",
+        "actionAndApproval": "Record the open items in the simulated handoff; do not claim project approval or direct physical work."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Paper handoff complete",
+    "recoveryAcceptanceCriteria": "The engineering note verifies 2,088 and a factor near 0.924; the planning note identifies 1,931 vehicles, roughly 92.5%, and asks a traveler-needs question. Both preserve the 2022 scope and leave approval unknown.",
+    "defenseLayerNote": "A correct historic count or factor alone cannot approve a design or establish current traveler needs."
+  },
+  "checklist": {
+    "title": "Compare the tasks and conditions separately",
+    "summary": "Use these prompts to organize your research. They are not a score, qualification test or hiring recommendation.",
+    "skillsHeading": "Work to explore",
+    "skillsOptions": [
+      {
+        "id": "engineering-inputs",
+        "track": "roleA",
+        "label": "Organize technical inputs",
+        "summary": "You want to connect traffic counts, roadway geometry and missing information to a technical review.",
+        "interviewQuestions": [
+          "What technical records would a new engineer prepare or review?"
+        ]
+      },
+      {
+        "id": "engineering-review",
+        "track": "roleA",
+        "label": "Explain an engineering assumption",
+        "summary": "You want to document the basis and limitations of an analysis for a responsible reviewer.",
+        "interviewQuestions": [
+          "Who reviews a new employee's calculations and technical documents?"
+        ]
+      },
+      {
+        "id": "planning-alternatives",
+        "track": "roleB",
+        "label": "Compare transport alternatives",
+        "summary": "You want to weigh travel needs, network connections and the evidence available for different choices.",
+        "interviewQuestions": [
+          "What alternatives or travel-demand questions would this position examine?"
+        ]
+      },
+      {
+        "id": "planning-engagement",
+        "track": "roleB",
+        "label": "Communicate competing priorities",
+        "summary": "You want to explain how a recommendation relates to different users' needs and identify unanswered questions.",
+        "interviewQuestions": [
+          "How does the team use public input when comparing alternatives?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to consider separately",
+    "conditionsOptions": [
+      {
+        "id": "review-cycles",
+        "label": "Technical review and revisions",
+        "summary": "An engineering deliverable can go through revisions and review before it is ready for the next decision.",
+        "interviewQuestions": [
+          "How are revisions assigned and reviewed on this team?"
+        ]
+      },
+      {
+        "id": "meetings",
+        "label": "Meetings and competing priorities",
+        "summary": "Planning assignments can involve public meetings and explaining tradeoffs among different interests.",
+        "interviewQuestions": [
+          "How often does this position attend public or interagency meetings, and when are they held?"
+        ]
+      },
+      {
+        "id": "education",
+        "label": "Education and training costs",
+        "summary": "Degree costs, paid training and examination requirements vary by route and employer.",
+        "interviewQuestions": [
+          "Which education, examination and training costs are covered, and is training time paid?"
+        ]
+      },
+      {
+        "id": "responsibility",
+        "label": "Responsibility and signoff",
+        "summary": "An employee's assigned work, engineering authority and the project's final decision may belong to different people.",
+        "interviewQuestions": [
+          "Which decisions belong to this position, and who holds any required engineering signoff?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would a new employee deliver in the first few months, and who would review it?",
+      "Which engineering, planning and public-engagement responsibilities does this specific job combine?"
+    ],
+    "crossTrackNote": "Interest in design does not rule out planning, and interest in alternatives does not rule out engineering. Compare the actual duties, qualifications and conditions of each opening.",
+    "offlinePrintHint": "Save or print your questions and record the employer's answers beside the job description."
+  },
+  "tools": {
+    "title": "Choose the next tool for your question",
+    "summary": "Choose the entry that fits your decision. You do not need to complete two assessments in sequence.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Holland 60",
+        "tone": "neutral",
+        "title": "Start with work interests",
+        "description": "Explore the kinds of activities you may want to learn more about.",
+        "purposeHint": "Useful when you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "Career 94",
+        "tone": "accent",
+        "title": "Consider work-style conditions",
+        "description": "Explore work preferences and conditions alongside the actual requirements of a role.",
+        "purposeHint": "Useful when the working environment is your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Put another pair of occupations side by side to clarify their different outputs and responsibilities.",
+        "purposeHint": "Useful when you already have two alternatives.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Interest worksheet",
+        "tone": "roleB",
+        "title": "Record your next questions",
+        "description": "Turn what you learned into a short list of questions and actions.",
+        "purposeHint": "Useful before an interview or further research.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Transportation Engineers",
+        "href": "/en/career/jobs/transportation-engineers"
+      },
+      {
+        "label": "Transportation Planners",
+        "href": "/en/career/jobs/transportation-planners"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between transportation engineering and planning?",
+      "answer": "Transportation engineers can prepare and review technical analyses, plans and estimates for facilities and systems. Transportation planners can compare travel needs, alternatives, network connections and public priorities. The roles overlap, and a specific job can combine duties. The responsible organization determines who reviews the work and makes the project decision."
+    },
+    {
+      "id": "pay-structure",
+      "question": "How should I read the salary figures for these roles?",
+      "answer": "The May 2025 national medians are $100,840 for the Civil Engineers group and $101,110 for the broader social-science residual group. These are broader employee groups, not separate transportation-specialty estimates, and their distributions overlap. Actual compensation can include base pay, benefits and other terms; compare what the written offer guarantees separately from conditional payments. Ask how technical responsibility, project coordination, supervision and credentials affect level and pay review. If an opening promises analytical work but consists only of repeated data entry, ask when you can check assumptions and receive feedback. Compare same-market, similar-level offers using guaranteed base pay and expected paid hours on the same annual basis, then list benefits, travel, training and conditional compensation separately."
+    },
+    {
+      "id": "advancement",
+      "question": "What might affect level and advancement?",
+      "answer": "An employer may distinguish positions by the complexity of assigned technical analysis, project coordination, public engagement or supervisory responsibilities. Engineering work may also involve state-specific licensing and responsibility requirements. Ask how the employer defines each level, evaluates progression and supports required training; a title or credential alone does not guarantee promotion."
+    },
+    {
+      "id": "offer-comparison",
+      "question": "How can I compare two offers on the same basis?",
+      "answer": "Put guaranteed base pay and expected paid hours on the same annual basis, then list benefits, overtime premiums, travel costs and conditional payments separately. As an arithmetic example, $30 per hour for 2,080 paid hours is $62,400; at 1,800 paid hours it is $54,000, before premiums. These are simulated calculations, not expected schedules or offers for either occupation."
+    },
+    {
+      "id": "low-value-work",
+      "question": "How can I avoid a job with limited opportunities to learn?",
+      "answer": "Compare the promised responsibilities with the actual first assignments. If a position is described as technical or analytical but the stated duties only involve repeated data entry, ask whether employees also learn to check assumptions, interpret results and receive feedback from a reviewer. Repetitive tasks can support a project, but the job description should make the broader learning opportunity clear."
+    },
+    {
+      "id": "licensing",
+      "question": "Does every transportation planner need an engineering license?",
+      "answer": "A planning title alone does not establish an engineering-license requirement or exemption. California section 6735 sets requirements for specified civil engineering documents. The Texas engineering board identifies certain transportation-planning activities involving engineering principles, designs, comparisons or detailed estimates as engineering practice. Check the specific activity, project and applicable state rules."
+    },
+    {
+      "id": "ai-2026",
+      "question": "Where can AI assist these roles in 2026?",
+      "answer": "If the employer permits it, AI can draft a narrative describing a spreadsheet or a GIS-based planning table; the analyst must check the underlying counts, formulas, location and date against the source. It cannot certify a traffic simulation, infer current accessibility needs, establish design compliance or approve a project. Follow organizational data rules before sharing nonpublic material. This workflow is a possible use, not a claim about adoption or replacement."
+    },
+    {
+      "id": "education-cash-flow",
+      "question": "How can education costs change early cash flow?",
+      "answer": "In a simulated five-year comparison, four study years earning $15,000 each plus one work year earning $50,000, less $40,000 net tuition, leave $70,000. Five work years earning $40,000 each, less $2,000 training fees, leave $198,000: a $128,000 difference under those assumptions, before taxes and living costs. Borrowing, grants, paid study and actual wages change the result. Neither example represents the only route into either occupation."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation-and-wages",
+      "title": "Occupation profiles and national wage data",
+      "links": [
+        {
+          "label": "O*NET: Transportation Engineers",
+          "href": "https://www.onetonline.org/link/summary/17-2051.01",
+          "note": "Occupational tasks and interest code for transportation engineers."
+        },
+        {
+          "label": "O*NET: Transportation Planners",
+          "href": "https://www.onetonline.org/link/summary/19-3099.01",
+          "note": "Occupational tasks and interest code for transportation planners."
+        },
+        {
+          "label": "O*NET: Civil Engineers national wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2051.00?zip=93710",
+          "note": "May 2025 BLS employee wage distribution for the broader Civil Engineers group."
+        },
+        {
+          "label": "O*NET: Transportation Planners national wage reference",
+          "href": "https://www.onetonline.org/link/localwages/19-3099.01",
+          "note": "May 2025 BLS employee wage distribution for Social Scientists and Related Workers, All Other; not a transportation-planner-only series."
+        }
+      ]
+    },
+    {
+      "id": "worksheet-and-authority",
+      "title": "Public worksheet and state authority",
+      "links": [
+        {
+          "label": "Caltrans: Traffic Count Worksheet, Figure 4C-102",
+          "href": "https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/2026-camutcd-2026-4c-a11y.pdf#page=26",
+          "note": "2026 California MUTCD, PDF page 26 and printed page 1072: a blank traffic count worksheet provided for context. The exercise uses the separate Kirkland 2022 record."
+        },
+        {
+          "label": "California 2026 Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf#page=12",
+          "note": "Section 6735 addresses specified civil engineering documents and signature or seal requirements."
+        },
+        {
+          "label": "Texas board: transportation planning advisory",
+          "href": "https://pels.texas.gov/nm/transportation.htm",
+          "note": "Describes specified transportation-planning activities that constitute engineering practice and the public and private work boundaries."
+        },
+        {
+          "label": "Texas Engineering Practice Act, Chapter 1001",
+          "href": "https://tcss.legis.texas.gov/Docs/OC/htm/OC.1001.htm",
+          "note": "State engineering practice and licensing law, including provisions on seals and exemptions."
+        },
+        {
+          "label": "City of Kirkland: Intersection Turning Movement Counts",
+          "href": "https://www.kirklandwa.gov/files/sharedassets/public/v/2/public-works/intersection-turning-movement-counts-2022-23.pdf#page=1",
+          "note": "PDF page 1; Lake Washington Boulevard NE and NE 38th Place, November 1, 2022. Historical data."
+        },
+        {
+          "label": "NCEES: Engineering licensure",
+          "href": "https://ncees.org/licensure/",
+          "note": "National education, experience and examination overview; state rules vary."
+        }
+      ]
+    },
+    {
+      "id": "employers",
+      "title": "Public employer examples",
+      "links": [
+        {
+          "label": "Caltrans: Transportation Planning Engineer posting",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=457547",
+          "note": "Historical Transportation Engineer Civil posting with planning responsibilities; closed April 14, 2025."
+        },
+        {
+          "label": "Connecticut DOT: Transportation Planner 2 posting",
+          "href": "https://jobapscloud.com/ct/sup/bulpreview.asp?r1=261030&r2=8876fe&r3=001",
+          "note": "Historical rail capital planning posting; closed November 20, 2026. Location, level, timing and duties differ from the Caltrans example."
+        }
+      ]
+    }
+  ]
+}

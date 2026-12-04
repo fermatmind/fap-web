@@ -1,0 +1,625 @@
+{
+  "pairId": "audiologists-vs-occupational-therapists",
+  "locale": "en",
+  "title": "Audiologists vs. Occupational Therapists: Hearing Access or Daily Independence?",
+  "shortTitle": "Audiologists vs. Occupational Therapists",
+  "description": "Compare U.S. audiologists and occupational therapists by the problems they solve, entry training, state credentials, wages, and a short school handoff exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A child misses a spoken cue and still cannot unpack the right materials after seeing the directions. The two observations give the clinicians different leads. An audiologist evaluates hearing or balance and tests whether hearing technology gives the intended access. An occupational therapist observes how the child, the task and the setting interact, then identifies changes that could make the routine more independent. That split also applies to an adult who can hear a kitchen timer yet struggles to finish the cooking task after a stroke. Choose audiology if you want to interpret sensory measurement and verify a device. Consider occupational therapy if you would rather watch an activity, change its demands and see whether the person can do more of it.",
+    "roleA": {
+      "badgeTitle": "Audiologists",
+      "riasecLabel": "Holland ISR",
+      "aliases": "Clinical Audiologist, Educational Audiologist",
+      "keywords": "Audiogram, tympanometry, hearing aid verification, auditory rehabilitation"
+    },
+    "roleB": {
+      "badgeTitle": "Occupational Therapists",
+      "riasecLabel": "Holland SIR",
+      "aliases": "Occupational Therapist, Home Health Occupational Therapist",
+      "keywords": "Occupational profile, activities of daily living, task adaptation, functional progress"
+    },
+    "interviewBoundaryTitle": "Find out who owns the evaluation",
+    "interviewBoundaryQuestions": [
+      "In the hearing clinic, which visits include diagnostic testing and real-ear measurement, and where does the schedule leave room for device counseling and report writing?",
+      "In OT, which part of the evaluation can I take from occupational profile through goal setting, and how do clinicians measure progress when they see the client across settings?"
+    ],
+    "riasecBoundaryNote": "The Holland codes describe interests associated with the occupations. A close score does not establish readiness for a clinical program. Use the work samples to compare the tasks you want to repeat, then check supervision and state authorization separately."
+  },
+  "topology": {
+    "title": "How access becomes participation",
+    "summary": "Hearing findings explain what can be heard under specified conditions. An activity observation shows what the person can do under specified demands. Sharing those conditions makes the reports usable together.",
+    "ariaLabel": "Hearing findings explain what can be heard under specified conditions. An activity observation shows what the person can do under specified demands. Sharing those conditions makes the reports usable together.",
+    "leftZoneTitle": "Audiologists",
+    "rightZoneTitle": "Occupational Therapists",
+    "centerZoneTitle": "Shared setting and task",
+    "leftSteps": [
+      {
+        "title": "Test sensory access",
+        "detail": "Record ear-specific findings and flag tests affected by response reliability."
+      },
+      {
+        "title": "Verify hearing support",
+        "detail": "Document the device, listening condition and fitting check."
+      },
+      {
+        "title": "Review the functional report",
+        "detail": "Revisit access when the person reports a mismatch outside the clinic."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Elicit priorities",
+        "detail": "Build the occupational profile around a task the client or family values."
+      },
+      {
+        "title": "Observe a whole routine",
+        "detail": "Log the steps, materials, prompts and environmental barriers."
+      },
+      {
+        "title": "Recheck performance",
+        "detail": "Measure assistance and task completion after the agreed change."
+      }
+    ],
+    "upperBridge": {
+      "title": "Hearing report to OT",
+      "line1": "Conditions supported by the hearing findings",
+      "line2": "Requirements for interpreting the observation"
+    },
+    "lowerBridge": {
+      "title": "Activity note to audiology",
+      "line1": "Where the cue was missed or routine stalled",
+      "line2": "Observations that can guide a follow-up"
+    }
+  },
+  "matrix": {
+    "title": "What you spend your day doing",
+    "summary": "A clinic, a school and a hospital can all employ these professions with different deliverables. Use the setting and the output together when a posting uses a broad label such as rehabilitation clinician. Five rows give the first-pass decision, and the rest explain training and scope.",
+    "roleAColumn": "Audiologists",
+    "roleBColumn": "Occupational Therapists",
+    "expandButtonLabel": "Show 3 rows: training route, how progress is measured, transferable skills and gaps",
+    "collapseButtonLabel": "Hide 3 rows: training route, how progress is measured, transferable skills and gaps",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Primary deliverable",
+        "roleA": "An audiologic evaluation puts the measurements, interpretation and recommendations in one report. With amplification work, a separate verification record can show whether the fitting meets its intended target. At follow-up, counseling and what the person experiences outside the booth can change the next decision.",
+        "roleB": "An occupational profile names meaningful activities and the barriers the client reports. Performance observation then shows where assistance enters and whether a changed environment, adapted tool or strategy improves the routine. A plan carries those findings into goals and follow-up measures.",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "Employers and services",
+        "roleA": "Outpatient audiology, ENT offices and hospitals offer diagnostic work and hearing technology follow-up. School programs add educational access and communication with families and teachers. Balance positions require relevant preparation and supervision. Read the services list and identify which chart you would be responsible for completing.",
+        "roleB": "Rehab hospitals and skilled nursing facilities emphasize participation in self-care and discharge plans. Schools focus on educational participation. Home health adds the constraints of real rooms, equipment and caregiver support. A hands clinic can offer focused upper-extremity work with a different caseload from either school or inpatient practice.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "First-line tools and materials",
+        "roleA": "An audiometer produces the audiogram. Tympanometry informs the assessment of middle-ear function, while probe-microphone real-ear measurement checks a hearing aid fitting in the ear. The software export must travel with enough test and device context to interpret it later.",
+        "roleB": "Use an occupational profile, task observation, adaptive equipment or a structured performance measure. A client practicing how to manage clothing fasteners with one functional hand needs an agreed task, an observed baseline and consistent criteria for what counts as independent completion.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Work conditions and reasons to opt out",
+        "roleA": "A sound booth and scheduled visits can mean close technical control, repeated listening comparisons and detailed documentation. Device counseling includes handling frustration when access at a busy restaurant falls short of expectations. Check whether the role also has a separate device sales or follow-up target.",
+        "roleB": "Standing, close physical assistance and difficult discharge conversations may be part of rehab. Home visits add travel and unfamiliar spaces, and school work adds meetings and a school calendar. Ask how lifting or transfer support is staffed and whether travel and writing time are built into the day.",
+        "defaultVisible": true
+      },
+      {
+        "id": "responsibility",
+        "dimension": "Judgment and sign-off",
+        "roleA": "Own the hearing interpretation and device recommendation within state authorization and your assignment. In a school case, submit hearing findings with limits and next steps for the evaluation team. Referral for medical evaluation is a distinct next step when the findings call for it.",
+        "roleB": "Own the occupational therapy evaluation and goal reasoning within your practice scope. Distinguish an assistant's delegated treatment activities from the therapist's evaluation and planning. For school eligibility, the qualified professionals and parent use the assembled evaluation together.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Training route",
+        "roleA": "Plan for an Au.D., supervised clinical work and the state's route. Compare graduate placements as seriously as tuition. Programs can differ in how much adult, pediatric, medical and educational exposure you get before you encounter a full caseload.",
+        "roleB": "Compare entry-level master's and doctoral programs, including how fieldwork is scheduled and supported. A role as an OT assistant is a separate training and authorization route. It can build patient-facing experience, with an additional accredited education and credential path to become an OT.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progress",
+        "dimension": "How progress is measured",
+        "roleA": "Check repeat findings and whether a device, under the documented settings, serves the intended listening task. If the person reports a difficult location, capture the conditions and separate a fitting issue from expectations about what the environment allows.",
+        "roleB": "Track a task the person values under a reproducible setup. Assistance level, steps completed and use of adaptive equipment can be more useful than a generic statement that a session went well. Carryover to home or school can require a new observation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "Transferable skills and gaps",
+        "roleA": "Interviewing, family education and interdisciplinary note writing carry over. Audiometry, test interpretation, hearing technology and audiology authorization require their own supervised training and credential review.",
+        "roleB": "Rehab communication and care planning carry over from related roles. Be ready to learn occupational analysis, adaptive methods and how to grade a task from the client's activity goals. A hearing credential does not supply the OT fieldwork or exam.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One classroom routine, two useful reports",
+    "summary": "In this simulated school handoff, a teacher asks why a student has stopped joining a materials routine after the morning bell. The family wants a better explanation than a broad statement about attention. The question sent to the team needs to distinguish access to the directions from carrying out the steps once the student has them.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "The student starts late with spoken directions but starts on time with picture directions. Opening the fastener on the supply pouch still requires help under the picture condition.",
+    "triggerCaveat": "The observations describe one routine. The school hearing screen and classroom note support follow-up. Diagnosis requires a clinical evaluation, and IDEA eligibility requires broader evidence.",
+    "rows": [
+      {
+        "stage": "Document the listening question",
+        "roleLabel": "Audiologists",
+        "tone": "roleA",
+        "verifiedFacts": "Teacher notes identify a difference between the spoken-cue and picture-cue versions of the same routine. The note records no diagnostic test result.",
+        "openGaps": "Hearing status and access in a noisy classroom remain unknown. Check whether directions were presented at the same distance and under comparable classroom noise.",
+        "actionAndApproval": "The assigned audiologist reviews the screen and condition notes, carries out or arranges authorized follow-up and documents the limits of what the hearing evaluation can explain. Send the team an ear-specific report or a clear reason the question remains open."
+      },
+      {
+        "stage": "Document the activity question",
+        "roleLabel": "Occupational Therapists",
+        "tone": "roleB",
+        "verifiedFacts": "Once the picture cue is available, the student begins the task and still needs help at one identifiable step. The teacher can show the actual pouch and materials arrangement.",
+        "openGaps": "The contribution of dexterity, familiarity and the item's demands remains open. Look at the same step and document the help given, rather than treating every late start as a motor issue.",
+        "actionAndApproval": "The assigned occupational therapist observes the task and prepares an occupational performance finding, including the material and assistance conditions. Share the findings with the team. The qualified professionals and family take part in the eligibility determination."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the packet useful",
+    "recoveryAcceptanceCriteria": "Keep the listening and performance findings separate, identify which conditions and supports were present, and include what is pending and who owns that next step. A better record allows the team to see where evidence might support hearing access, task adaptation, or investigation of both.",
+    "defenseLayerNote": "The records protect against blaming hearing for a difficult fastener or treating a picture cue as proof of normal hearing. The same division helps when a device user is discharged home and tries to carry out a multistep activity."
+  },
+  "payAndCerts": {
+    "title": "Pay, school debt and practice rights",
+    "summary": "Start with graduate preparation and state authorization, then look at the economics of a particular job. Setting matters for the day's schedule and how work gets counted. A school contract, a hospital wage and an outpatient role with device work can describe different bundles of work even in the same city.",
+    "salaryHeading": "National wage bands and two state markets",
+    "salaryBody": "The U.S. occupational therapy median is higher, while the audiology 90th percentile is slightly higher than the OT 90th. May 2025 BLS OEWS U.S. annual wages in USD, at the 10th, 25th, 50th, 75th and 90th percentiles: Audiologists (29-1181) $64,610, $79,340, $95,780, $111,300, $133,120. Occupational Therapists (29-1122) $71,690, $82,510, $100,330, $116,670, $131,950. These are two separate detailed occupations. Their national medians can be subtracted as a descriptive difference of $4,550, which does not price a specific hire. OEWS measures covered payroll employees’ gross straight-time wages. It excludes self-employment, overtime premiums and employer benefits. California medians were $114,910 and $124,510 for audiology and OT respectively. New York medians were $100,860 and $96,390, reversing the local order. Compare within a state and pay period. Neither state median gives the starting rate at a particular facility.\n\nAudiology offers can include salary or hourly pay, device incentives and separately defined follow-up obligations. OT offers can include annual salary, hourly shifts or a per-visit amount, depending on facility and contract. Read how evaluation, notes, meetings, cancellations and travel are counted. For both routes, list tuition and fees after grants, rent or relocation for placements, paid or unpaid training blocks, and the first month you can earn at your target scope. A four-year Au.D. trajectory and an entry-level OT master's trajectory can place full earnings in different years. By year five, compare actual paid months, debt owed, interest accrued and coverage of insurance premiums. A doctorate receives no automatic pay premium in this calculation.\n\nFor same-city offers at similar responsibility, write expected paid hours or guaranteed visits, base cash, reliable extras, employer retirement contribution and your insurance cost on separate lines. Convert a school-year contract using its paid work calendar, including any summer compensation actually in the agreement. Convert per-visit work using the realistic visit schedule and budget documentation and travel time. Divide comparable cash by all the time the work takes. Run a cancellation case and a lower bonus case before comparing them with a fixed salary. Keep household debt service on its own line so job value and personal cash flow are visible separately.",
+    "certs": [
+      {
+        "name": "Audiology state license and Au.D.",
+        "officialScope": "An Au.D. is the typical new U.S. entry degree. California's full-license board lists doctoral education or equivalent for its current path, supervised clinical practicum, final-year externship and an exam. New York sets its own education, examination and supervised-experience rules.",
+        "workplaceBoundary": "Determine whether the job is independent clinical care or a specified supervised or school appointment. The study route and an employer's scope checklist can both affect what work you can do on day one.",
+        "verificationTips": "Ask the state board how it evaluates your exact program and supervised experience. Check the employer's statement on device work and who is permitted to perform and verify it.",
+        "officialLinks": [
+          {
+            "label": "California audiology licensing board",
+            "href": "https://speechandhearing.ca.gov/applicants/audiologist/index.html",
+            "note": "Full license qualifications and doctoral externship."
+          },
+          {
+            "label": "New York Audiology license requirements",
+            "href": "https://www.op.nysed.gov/professions/audiology/license-requirements",
+            "note": "Audiology education, examinations and supervised practice."
+          }
+        ]
+      },
+      {
+        "name": "Occupational therapist license and NBCOT OTR",
+        "officialScope": "Master's-level entry is the national BLS education benchmark. California processes professional license applications and NBCOT examination evidence. New York documents its education pathways, six months of supervised experience and the NBCOT OTR examination.",
+        "workplaceBoundary": "The OTR exam and the state authorization answer different questions. Fieldwork in a school or hospital does not by itself confer the state's authority to take an independent caseload.",
+        "verificationTips": "Verify program accreditation, the examination candidate pathway and the state application. Identify the work that the employer delegates to assistants and who owns the written evaluation.",
+        "officialLinks": [
+          {
+            "label": "California Board of Occupational Therapy application",
+            "href": "https://bot.ca.gov/applicants/application.shtml",
+            "note": "License application and NBCOT score report."
+          },
+          {
+            "label": "New York OT license requirements",
+            "href": "https://www.op.nysed.gov/professions/occupational-therapists/license-requirements",
+            "note": "Education pathways, supervised experience and NBCOT OTR exam."
+          },
+          {
+            "label": "NBCOT OTR and COTA certification",
+            "href": "https://www.nbcot.org/get-certified",
+            "note": "Certification and eligibility; state board handles licensing."
+          }
+        ]
+      },
+      {
+        "name": "ASHA CCC-A certification",
+        "officialScope": "The Council for Clinical Certification sets separate requirements for professional certification in audiology.",
+        "workplaceBoundary": "A posting may list CCC-A as required or preferred. Read its certification clause apart from the regulator's license criteria and the site's own practice privileges.",
+        "verificationTips": "Check the documentation the employer accepts before paying to pursue a credential for that position.",
+        "officialLinks": [
+          {
+            "label": "ASHA 2020 CCC-A standards",
+            "href": "https://www.asha.org/certification/2020-audiology-certification-standards/",
+            "note": "Professional certification standards distinct from state licensing."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask for two things in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Supervised training",
+        "question": "Which placements carry tuition, travel or housing costs, and which come with a stipend or employee pay?"
+      },
+      {
+        "label": "Work accounting",
+        "question": "How are clinic follow-ups, cancellations, documentation, IEP meetings or driving time reflected in guaranteed compensation?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare skills and working conditions separately",
+    "summary": "Pick a capability to improve and a work condition you will accept. A strong interest in one discipline can coexist with a poor match to a specific employer.",
+    "skillsHeading": "Skills to verify",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Explain the conditions on a hearing result",
+        "summary": "Practice distinguishing a screening result, a diagnostic finding and a device verification target in a short note. A reader should understand what changes when the environment changes.",
+        "interviewQuestions": [
+          "Who reviews my first reports and points out ambiguous wording?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Break a routine into meaningful steps",
+        "summary": "Observe a familiar activity with explicit permission or use a public teaching example. Describe what help enters at each step and what performance change would matter to the person doing it.",
+        "interviewQuestions": [
+          "Who helps set functional goals when a caregiver and client prioritize different tasks?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Write an observation that another clinician can repeat",
+        "summary": "Name the tools, environment and assistance and define a measure of completion. This skill supports evidence-based adjustments to an OT plan across visits.",
+        "interviewQuestions": [
+          "Which performance measures does the OT team use in this program?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Booth time and patient follow-up",
+        "summary": "Decide how much time you want with instruments, patient education and device troubleshooting. Ask for a sample calendar with new diagnostics and follow-up appointments visible.",
+        "interviewQuestions": [
+          "Is hearing aid follow-up time booked separately?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Physical assistance or travel",
+        "summary": "Look for the conditions that change the pace of an OT day, including transfers, home visits and school buildings. Map each example to the actual employer's staffing and reimbursement practices.",
+        "interviewQuestions": [
+          "What equipment and staffing support are available for transfers and repositioning?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleA",
+        "label": "Responsibility away from the clinic",
+        "summary": "A school or distributed care program can put consultation, meetings and written recommendations on your calendar. Decide how much indirect service you want to provide.",
+        "interviewQuestions": [
+          "How does the employer split face-to-face appointments and coordination in this position?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "In the hearing clinic, which visits include diagnostic testing and real-ear measurement, and where does the schedule leave room for device counseling and report writing?",
+      "In OT, which part of the evaluation can I take from occupational profile through goal setting, and how do clinicians measure progress when they see the client across settings?"
+    ],
+    "crossTrackNote": "Clear patient explanations help both routes. The useful distinction is whether you want the next deliverable to be an interpretation of access or a measured change in task performance.",
+    "offlinePrintHint": "Keep one example of each output and put the posting's supervision and scheduling answers alongside it."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes: write a classroom handoff",
+    "summary": "Pick one track and write a paragraph from the offline inputs. The two professional references show how a hearing screen and an occupational profile separate what was observed from the next decision. This is a document-reading exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Case inputs: ",
+    "factSummary": "Simulated classroom record, version 1. After reinstruction and earphone repositioning, the response at 4000 Hz at 20 dB HL in the left ear is still absent. Responses were recorded at the 1000 and 2000 Hz checks in that ear and all three checks in the right. The exercise rule requires a response at every screened frequency in both ears to pass. A remaining missed response calls for fail/refer. The local follow-up timetable is not provided.\n\nWith picture cues the student reached the pouch in three of three observed starts. They needed one adult assist to open it in each trial. The team has the paired notes but no diagnostic or longitudinal assessment.",
+    "publicLinks": [
+      {
+        "label": "ASHA childhood hearing screening",
+        "href": "https://www.asha.org/practice-portal/professional-issues/childhood-hearing-screening/",
+        "note": "Pure-tone screening procedure and pass/fail-refer result headings; local protocols can differ."
+      },
+      {
+        "label": "AOTA occupational profile template and examples",
+        "href": "https://www.aota.org/practice/practice-essentials/documentation/improve-your-documentation-with-aotas-updated-occupational-profile-template/",
+        "note": "OTPF-4 and client priorities, environment and participation; public profile structure."
+      },
+      {
+        "label": "IDEA Part B determination of eligibility",
+        "href": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-III/part-300/subpart-D/section-300.306",
+        "note": "Qualified professionals and parent determine eligibility and educational needs."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: hearing record",
+      "instruction": "Classify the screen in the stated protocol, keep the diagnostic question open and send a handoff to the clinician responsible for hearing follow-up."
+    },
+    "taskB": {
+      "title": "Track B: activity observation",
+      "instruction": "Report the support and observed assistance, propose one comparison of task setups and keep eligibility outside your individual conclusion."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass the two Common checks and the two checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite the version and identify an unresolved question.",
+      "Common: Assign IDEA eligibility to the qualified group and parent.",
+      "Track A: Give the left-ear frequency, level and fail/refer interpretation.",
+      "Track A: Assign diagnostic follow-up without guessing its timeline.",
+      "Track B: Give both three-trial outcomes and the picture support condition.",
+      "Track B: Name one controlled change and the assistance measure."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Version 1 records no left-ear response at 4000 Hz at 20 dB HL after the immediate repeat. This is fail/refer under the referenced screen rule. Hearing thresholds and the cause of the missed tone remain open. Send the ear-specific record to the assigned audiologist for review and follow-up through the local program. The timetable is missing. IDEA eligibility rests with the qualified professionals and the parent after evaluation.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "In version 1, the student reached the pouch with picture cues in three of three observed starts. They needed one adult assist to open the pouch in each trial. I would keep the picture cue and contents the same and compare assistance when opening the current pouch versus a larger pull tab. We do not have evidence that any change will carry over to another routine. The assigned OT documents performance, and the qualified professionals and parent determine IDEA eligibility."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Test your preferences at the level where you are deciding. Explore an activity, check a condition, or prepare an employer conversation about evaluation ownership and real work limits.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Review six RIASEC interest dimensions and a three-letter interest code.",
+        "purposeHint": "Use it when you are deciding whether to explore clinical measurement, hands-on rehabilitation or a wider set of careers.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare work preferences",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style, and working conditions.",
+        "purposeHint": "Use it to think about technical focus, physical contact, family coaching and how a scheduled day feels.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two job profiles side by side",
+        "description": "Check duties and fit signals for two careers you are considering.",
+        "purposeHint": "Use it to place one career beside an adjacent clinician such as a physical therapist.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next steps",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Keep a record of your questions",
+        "description": "Collect questions and follow-up actions for a conversation or a job shadow.",
+        "purposeHint": "Use it to collect a fieldwork question or compare how two sites count time outside direct care.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Open the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Audiologists",
+        "href": "/en/career/jobs/audiologists"
+      },
+      {
+        "label": "Occupational Therapists",
+        "href": "/en/career/jobs/occupational-therapists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Which job should I choose if I want to help people use assistive technology?",
+      "answer": "Choose audiology to evaluate hearing and verify hearing technology against listening needs. Choose OT to help a person use equipment or a change in setup to complete a task. A hearing aid user who cannot follow a conversation in a loud room and who cannot manage a small control on the device may need both perspectives. Strong candidates can describe one measure of access and one measure of routine independence without mixing them."
+    },
+    {
+      "id": "entry",
+      "question": "Does my current rehabilitation experience shorten the route?",
+      "answer": "It can make you better prepared for patient interviews and clinical documentation, with the professional education itself evaluated separately. An OT assistant looking at OT programs should distinguish assistant qualifications from eligibility for the therapist examination. A rehabilitation worker exploring audiology should compare current prerequisites and the scheduled window for doctoral externship, since a long clinical placement can change housing and income plans."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare audiology and occupational therapy job pay fairly?",
+      "answer": "A clinic with hearing-device incentives can pair base pay with a conditional bonus, while OT can pay base wages or an agreed rate per visit. Find the employer's next grade and whether diagnostic breadth, fitting verification or independence in complex evaluations counts toward it. Avoid jobs that confine you to device paperwork or repetitive treatments without access to the evaluation cycle. Compare like-seniority offers in one city using guaranteed cash, plausible incentives, paid documentation, travel, cancellations and benefits. Use the offer's written terms for the expected share of variable pay."
+    },
+    {
+      "id": "automation",
+      "question": "What can automation handle in 2026?",
+      "answer": "An audiometer can store responses and chart a threshold record, and an OT chart template can structure reports around client goals and observations. Automation cannot recover the conditions behind an unrecorded cue or make a valid inference when a patient's result is unreliable. Audiologists verify test adequacy and own the interpretation, and OTs decide whether observed task changes matter for the client's participation. Staff must review the actual patient record before using an automated summary or imported value."
+    },
+    {
+      "id": "school",
+      "question": "Which clinician decides whether a child gets support in school?",
+      "answer": "In IDEA evaluations, qualified professionals and the parent decide eligibility after evaluating educational needs. The audiologist can identify and report hearing-related access issues. The OT can assess independence in educational activities and what changes in assistance or the environment might help. Ask whether the job includes writing evaluation reports, attending eligibility discussions and delivering services in the classroom."
+    },
+    {
+      "id": "observation",
+      "question": "What should I notice during a job shadow?",
+      "answer": "In audiology, notice how the clinician explains a result and verifies that the fitting record corresponds to what happened. In OT, observe how a goal translates into a task and what the therapist marks as assistance or improvement. Ask the clinician for a teaching example with identifiable details removed and trace one recommendation backward to the supporting finding."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "wages",
+      "title": "U.S. occupational definitions and wages",
+      "links": [
+        {
+          "label": "May 2025 U.S. OEWS: Audiologists",
+          "href": "https://www.onetonline.org/link/localwages/29-1181.00",
+          "note": "Annual wages or Hourly wages table > United States; BLS 2025 wage data attribution; occupation 29-1181."
+        },
+        {
+          "label": "May 2025 California OEWS: Audiologists",
+          "href": "https://www.onetonline.org/link/localwages/29-1181.00?st=CA",
+          "note": "Annual wages or Hourly wages table > California; BLS 2025 wage data attribution; occupation 29-1181."
+        },
+        {
+          "label": "May 2025 New York OEWS: Audiologists",
+          "href": "https://www.onetonline.org/link/localwages/29-1181.00?st=NY",
+          "note": "Annual wages or Hourly wages table > New York; BLS 2025 wage data attribution; occupation 29-1181."
+        },
+        {
+          "label": "May 2025 U.S. OEWS: Occupational Therapists",
+          "href": "https://www.onetonline.org/link/localwages/29-1122.00",
+          "note": "Annual wages or Hourly wages table > United States; BLS 2025 wage data attribution; occupation 29-1122."
+        },
+        {
+          "label": "May 2025 California OEWS: Occupational Therapists",
+          "href": "https://www.onetonline.org/link/localwages/29-1122.00?st=CA",
+          "note": "Annual wages or Hourly wages table > California; BLS 2025 wage data attribution; occupation 29-1122."
+        },
+        {
+          "label": "May 2025 New York OEWS: Occupational Therapists",
+          "href": "https://www.onetonline.org/link/localwages/29-1122.00?st=NY",
+          "note": "Annual wages or Hourly wages table > New York; BLS 2025 wage data attribution; occupation 29-1122."
+        },
+        {
+          "label": "O*NET Audiologists",
+          "href": "https://www.onetonline.org/link/summary/29-1181.00",
+          "note": "Tasks and title examples."
+        },
+        {
+          "label": "O*NET Occupational Therapists",
+          "href": "https://www.onetonline.org/link/summary/29-1122.00",
+          "note": "Tasks and title examples."
+        },
+        {
+          "label": "BLS Audiologists handbook",
+          "href": "https://www.bls.gov/ooh/healthcare/audiologists.htm",
+          "note": "Duties, work settings, graduate education, and licensure."
+        },
+        {
+          "label": "BLS Occupational Therapists handbook",
+          "href": "https://www.bls.gov/ooh/healthcare/occupational-therapists.htm",
+          "note": "Duties by setting and entry training."
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey scope, wage definition, straight-time wages, and exclusions."
+        },
+        {
+          "label": "BLS 2018 Standard Occupational Classification",
+          "href": "https://www.bls.gov/soc/2018/major_groups.htm",
+          "note": "Detail codes 19-1029, 15-2041 and 15-2021 and the healthcare occupation codes."
+        },
+        {
+          "label": "BLS occupational wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentile definitions for reading distributions."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Professional standards and state examples",
+      "links": [
+        {
+          "label": "California audiology licensing board",
+          "href": "https://speechandhearing.ca.gov/applicants/audiologist/index.html",
+          "note": "Full license qualifications and doctoral externship."
+        },
+        {
+          "label": "California Board of Occupational Therapy application",
+          "href": "https://bot.ca.gov/applicants/application.shtml",
+          "note": "License application and NBCOT score report."
+        },
+        {
+          "label": "New York Audiology license requirements",
+          "href": "https://www.op.nysed.gov/professions/audiology/license-requirements",
+          "note": "Audiology education, examinations and supervised practice."
+        },
+        {
+          "label": "New York OT license requirements",
+          "href": "https://www.op.nysed.gov/professions/occupational-therapists/license-requirements",
+          "note": "Education pathways, supervised experience and NBCOT OTR exam."
+        },
+        {
+          "label": "NBCOT OTR and COTA certification",
+          "href": "https://www.nbcot.org/get-certified",
+          "note": "Certification and eligibility; state board handles licensing."
+        },
+        {
+          "label": "ASHA 2020 CCC-A standards",
+          "href": "https://www.asha.org/certification/2020-audiology-certification-standards/",
+          "note": "Professional certification standards distinct from state licensing."
+        },
+        {
+          "label": "IDEA Part B related services",
+          "href": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-III/part-300/subpart-A/section-300.34",
+          "note": "Audiology, OT and SLP duties under the federal related-services rule."
+        },
+        {
+          "label": "IDEA Part B evaluation procedures",
+          "href": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-III/part-300/subpart-D/section-300.304",
+          "note": "Multiple measures, no single criterion and other comprehensive evaluation procedures."
+        },
+        {
+          "label": "IDEA Part B determination of eligibility",
+          "href": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-III/part-300/subpart-D/section-300.306",
+          "note": "Qualified professionals and parent determine eligibility and educational needs."
+        },
+        {
+          "label": "U.S. Department of Labor FLSA FAQ",
+          "href": "https://www.dol.gov/agencies/whd/flsa/faq",
+          "note": "Covered nonexempt overtime and federal rules."
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "Public exercise materials and tool documentation",
+      "links": [
+        {
+          "label": "ASHA childhood hearing screening",
+          "href": "https://www.asha.org/practice-portal/professional-issues/childhood-hearing-screening/",
+          "note": "Pure-tone screening procedure and pass/fail-refer result headings; local protocols can differ."
+        },
+        {
+          "label": "ASHA Audiology Scope of Practice",
+          "href": "https://www.asha.org/policy/sp2018-00353/",
+          "note": "Assessment, counseling, hearing technology and balance scope."
+        },
+        {
+          "label": "AOTA occupational profile template and examples",
+          "href": "https://www.aota.org/practice/practice-essentials/documentation/improve-your-documentation-with-aotas-updated-occupational-profile-template/",
+          "note": "OTPF-4 and client priorities, environment and participation; public profile structure."
+        },
+        {
+          "label": "ASHA hearing aids for adults",
+          "href": "https://www.asha.org/practice-portal/professional-issues/hearing-aids-for-adults/",
+          "note": "Fitting, real-ear verification and separate validation of outcomes."
+        },
+        {
+          "label": "ASHA documentation of audiology services",
+          "href": "https://www.asha.org/practice-portal/professional-issues/documentation-of-audiology-services/",
+          "note": "Clinical record requirements and audiogram interpretation in a broader report."
+        },
+        {
+          "label": "Interacoustics AS608 US documentation",
+          "href": "https://www.interacoustics.com/images/files/manuals/us/D-0127810-C_2024_07_Instructions_for_Use_AS608_US.pdf#page=25",
+          "note": "Specifications for result storage and transfer to the Diagnostic Suite Audiogram module."
+        }
+      ]
+    }
+  ]
+}

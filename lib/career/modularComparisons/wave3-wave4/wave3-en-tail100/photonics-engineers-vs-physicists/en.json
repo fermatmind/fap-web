@@ -1,0 +1,620 @@
+{
+  "hero": {
+    "directAnswer": "An optical readout report falls below a timing limit, but the measurement came from an older revision. The photonics engineer checks whether the result qualifies as evidence for the approved design. The physicist compares the observed timing with a model and records what the missing conditions leave unresolved. Choose photonics engineering if you want to own an optical subsystem and its acceptance evidence. Choose physics if you want to own the question, model or interpretation that the measurements can test.",
+    "roleA": {
+      "badgeTitle": "Photonics Engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Optical Engineer, Photonics Engineer",
+      "keywords": "Optical readout, requirements, verification evidence"
+    },
+    "roleB": {
+      "badgeTitle": "Physicist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Research Physicist, Experimental Physicist",
+      "keywords": "Model, residual, measurement uncertainty"
+    },
+    "interviewBoundaryTitle": "Ask what the lab will ask you to defend",
+    "interviewBoundaryQuestions": [
+      "Which optical subsystem or technical requirement would I own, and who can approve the qualification record?",
+      "Which prediction or observation is mine to explain, and who decides whether the research claim is ready?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests. The research task, technical preparation and assigned authority determine role fit."
+  },
+  "topology": {
+    "title": "Two questions for one timing report",
+    "summary": "A model mismatch and a requirements question can coexist. Each needs its own source, calculation and review path.",
+    "ariaLabel": "Archived readout verification and model review",
+    "leftZoneTitle": "Product verification",
+    "leftSteps": [
+      {
+        "title": "Find the requirement and baseline",
+        "detail": "Read the current requirement ID, the stated limit and the configuration covered by the release request."
+      },
+      {
+        "title": "Bind the evidence to the revision",
+        "detail": "Check whether the report refers to the same configuration. Calculate the recorded margin without assuming that it applies to the current revision."
+      },
+      {
+        "title": "Log the disposition",
+        "detail": "Submit the evidence matrix entry and request the missing link. The approved reviewer owns acceptance of the configuration."
+      }
+    ],
+    "centerZoneTitle": "Optical readout evidence",
+    "upperBridge": {
+      "title": "Engineering artifact",
+      "line1": "Requirements trace and revision coverage",
+      "line2": "Verification lead"
+    },
+    "lowerBridge": {
+      "title": "Physics artifact",
+      "line1": "Residual and scope of inference",
+      "line2": "Research lead"
+    },
+    "rightZoneTitle": "Physical evidence review",
+    "rightSteps": [
+      {
+        "title": "Find the comparable model claim",
+        "detail": "Locate the prediction, unit and condition metadata. Keep the reporting interval separate from any unstated probability interpretation."
+      },
+      {
+        "title": "Calculate the signed residual",
+        "detail": "Subtract the model prediction from the reported result. Use the comparison rule and preserve which condition fields remain empty."
+      },
+      {
+        "title": "State the evidence limit",
+        "detail": "Write what can be said about this row and who needs to verify its context. Leave causal attribution and release to the assigned owners."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare a verification packet with a research memo",
+    "summary": "The same number can appear in two publications with different meanings and approval boundaries.",
+    "roleAColumn": "Photonics Engineer",
+    "roleBColumn": "Physicist",
+    "expandButtonLabel": "Show 3 more rows: Preparation, Work context and Progression",
+    "collapseButtonLabel": "Hide 3 rows",
+    "rows": [
+      {
+        "id": "primary-artifact",
+        "dimension": "Primary artifact",
+        "roleA": "An optical subsystem specification, design record or verification table that traces an engineering requirement to evidence for an identified configuration.",
+        "roleB": "A physical model, research result, code or evidence memo explaining how observations and uncertainty relate to the intended claim.",
+        "defaultVisible": true
+      },
+      {
+        "id": "frontline-tools",
+        "dimension": "Frontline tools",
+        "roleA": "Requirements registers, configuration records, released drawings, optical modeling software and verification matrices. Trace the exact report, requirement and baseline before updating a status.",
+        "roleB": "Analysis notebooks, residual plots, measurement archives and uncertainty statements. A comparison should retain units, model inputs, conditions and provenance.",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction-and-costs",
+        "dimension": "Friction and costs",
+        "roleA": "A test report can look good and still have the wrong configuration. The engineer may wait for a revised artifact or a documented equivalence decision while the integration deadline approaches.",
+        "roleB": "A clean model run can miss what happened in the physical record. Reading metadata, checking uncertainties and revising a claim can occupy much of a research cycle. Access to facilities or scarce data can shift the calendar.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Authority",
+        "roleA": "A photonics engineer prepares or reviews optical work within the assigned design scope. A verification lead can accept evidence. A separate safety authority controls any lab or laser authorization where applicable.",
+        "roleB": "A physicist develops or studies a claim and can defend the reasoning. A research lead or designated peer reviewer decides how that evidence enters the report. Access to an instrument still follows the institution's rules.",
+        "defaultVisible": true
+      },
+      {
+        "id": "completion-evidence",
+        "dimension": "Completion evidence",
+        "roleA": "The matrix names the applicable version, requirement and evidence. A reviewer can distinguish numerical margin from the actual released compliance status.",
+        "roleB": "A reviewer can reproduce a signed residual, identify the model version and see which conclusion is conditional. An unresolved cause stays open even when one row is flagged.",
+        "defaultVisible": true
+      },
+      {
+        "id": "preparation",
+        "dimension": "Preparation",
+        "roleA": "Employer requirements can include a degree in engineering, physics or a related discipline, with additional optical systems experience. Read what the specific system team asks the person to design, verify or document.",
+        "roleB": "Physics research and academic paths typically expect doctoral preparation according to BLS. Industry, research support and related roles can use different degree levels. Ask about the actual work assignment and research independence.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-context",
+        "dimension": "Work context",
+        "roleA": "Photonics jobs can appear in measurement, imaging, communications or manufacturing. Ask how much work involves systems, documentation, test teams or work with customers.",
+        "roleB": "Physics jobs can involve theory, simulation or experiments in university, government or industrial settings. Schedule depends partly on collaboration, funding and access to data or facilities.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Progression",
+        "roleA": "Build the ability to own requirements through design, review and handoff. The next job may ask for systems responsibility, design ownership or documented verification experience.",
+        "roleB": "Build a defensible record of analysis, evidence review and collaboration. Ask what helps people progress from supporting a project to owning a claim, research program or partner relationship.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The result looks within limit, but the configuration and model are still in question",
+    "summary": "A synthetic timing report shows a point below a subsystem limit for an older revision. The same point is higher than a model prediction.",
+    "triggerLabel": "Review issue: ",
+    "triggerBody": "The numerical comparisons matter to different people. The current configuration lacks a matched report, and the research record lacks a condition entry.",
+    "triggerCaveat": "An archived row can support arithmetic. It does not establish how the current system performs or explain the recorded discrepancy.",
+    "rows": [
+      {
+        "stage": "Review the verification row",
+        "roleLabel": "Photonics Engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The nominal point is below the stated limit. The archive and current requirement refer to different revisions.",
+        "openGaps": "Equivalent application to the current baseline is unverified. The number cannot clear the current verification row.",
+        "actionAndApproval": "Ask the configuration steward for a version link or appropriate record. Give the verification lead the arithmetic and keep acceptance pending."
+      },
+      {
+        "stage": "Review the prediction comparison",
+        "roleLabel": "Physicist",
+        "tone": "roleB",
+        "verifiedFacts": "The issued estimate and recorded observation use the same units. Their signed difference can be calculated.",
+        "openGaps": "The context field is blank and the stated interval has no probability interpretation. The one row does not decide a physical cause.",
+        "actionAndApproval": "Send the residual and comparison flag to the research lead. Ask the configuration steward to confirm the missing condition information."
+      }
+    ],
+    "recoveryAcceptanceTitle": "The next reviewer can reproduce both decisions",
+    "recoveryAcceptanceCriteria": "The engineering lead can see the numeric margin, mismatched baseline and missing approval. The research lead can see the residual, interval and uncertainty in interpretation. Both notes identify the same source without merging their conclusions.",
+    "defenseLayerNote": "Do not copy a research flag into a qualification status or an engineering hold into a scientific finding."
+  },
+  "payAndCerts": {
+    "title": "Compare a wider engineering group with physicists",
+    "summary": "The wage categories can frame a discussion, while the project, employer and level determine an actual offer.",
+    "salaryHeading": "May 2025 U.S. annual wage percentiles",
+    "salaryBody": "In May 2025, the national 90th percentile for Engineers, All Other was $189,950, which was $17,700 above the $172,250 physicist median. The engineering figure applies to the broad published group. BLS OEWS national annual P10, P25, P50, P75 and P90 for Engineers, All Other (17-2199) were $66,810, $90,970, $122,930, $158,090 and $189,950. O*NET maps Photonics Engineers (17-2199.07) to this broader wage group. The figures cannot isolate pay for photonics engineers. Physicists (19-2012) were $82,110, $111,720, $172,250, $222,760 and $274,110. The median difference across the published groups was $49,320 for the same period, geography and annual units. The ranges overlap. OEWS describes gross straight-time wages for employees and excludes overtime premiums, shift differentials and benefits. The difference is not a matched photonics-versus-physics offer comparison.\n\nAn optical engineering offer may quote base salary, a bonus formula or equity. A physics appointment can have a described term, funding source, benefits and transition conditions. A doctoral support letter can cover tuition and a stipend for named months. A fixed-term appointment may end before a follow-on award is confirmed. Record which terms are guaranteed, which depend on vesting or continued funding and which reimburse costs. Compare actual annual cash, time and benefit contributions.\n\nOver five years, estimate tuition net of aid, years of funded training, cash gaps and foregone pay. Match metro, employer sector and career stage. Ask whether progression rewards subsystem ownership or an original research result and how experience gets documented. A job that gives little opportunity to own either can delay a move despite a competitive starting rate. Check whether that risk matters for the work you want before treating a national median as the deciding figure.",
+    "certs": [
+      {
+        "name": "California and Texas professional engineering authority",
+        "officialScope": "California § 6747 provides an exemption for specified industrial employers and connected work, while preserving civil-engineering provisions. Texas § 1001.059 exempts qualified scientists doing physical or natural science research and investigation. Texas also separately defines certain private-business activities under § 1001.057.",
+        "workplaceBoundary": "Employer roles, regulated practice and lab access are separate topics. A PE credential by itself does not authorize someone to work with a laser. A research or optical engineering title does not settle the state's licensing question.",
+        "verificationTips": "Identify deliverable, jurisdiction and responsible professional. Ask which group determines research responsibility, engineering signoff and access at the site.",
+        "officialLinks": [
+          {
+            "label": "California Professional Engineers Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act_unannotated.pdf"
+          },
+          {
+            "label": "California engineering board applicant FAQ",
+            "href": "https://www.bpelsg.ca.gov/applicants/faq"
+          },
+          {
+            "label": "Texas engineering practice acts and rules",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+          },
+          {
+            "label": "Texas Occupations Code §1001.057 private business employee exemption",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf#page=13"
+          },
+          {
+            "label": "Texas engineering board licensure",
+            "href": "https://pels.texas.gov/lic.htm"
+          },
+          {
+            "label": "NCEES professional engineering licensure pathway",
+            "href": "https://ncees.org/licensure/"
+          },
+          {
+            "label": "California Professional Engineers Act § 6747, industrial employers",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act_unannotated.pdf#page=19"
+          },
+          {
+            "label": "Texas Board Practice Act § 1001.059, qualified scientists",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf#page=13"
+          }
+        ]
+      },
+      {
+        "name": "Hiring and verification evidence",
+        "officialScope": "BLS and O*NET describe training and work expectations for physics and engineering categories. NASA's verification references describe a formal record type used for eligible projects.",
+        "workplaceBoundary": "The documentation pattern is a study reference rather than a credential. Employers can set separate requirements for laboratory work, design responsibility and hiring.",
+        "verificationTips": "Read the current posting and ask who accepts a requirement, confirms equivalent evidence or decides whether research results are ready.",
+        "officialLinks": [
+          {
+            "label": "O*NET Photonics Engineers",
+            "href": "https://www.onetonline.org/link/summary/17-2199.07"
+          },
+          {
+            "label": "O*NET Physicists",
+            "href": "https://www.onetonline.org/link/summary/19-2012.00"
+          },
+          {
+            "label": "NASA Systems Engineering Handbook main PDF",
+            "href": "https://science.nasa.gov/wp-content/uploads/2023/04/nasa_systems_engineering_handbook_0.pdf#page=100"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the boundaries of your assignment",
+    "interviewChecklistQuestions": [
+      {
+        "label": "First review",
+        "question": "Who reads my first artifact and what determines acceptance?"
+      },
+      {
+        "label": "Appointment terms",
+        "question": "What is guaranteed after the funding term or product milestone?"
+      },
+      {
+        "label": "Authority",
+        "question": "Which role controls access, verification and publication?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Collect a sample the reviewer can replay",
+    "summary": "Use an archived public example or a fully synthetic table. Show the exact point at which the evidence leaves a decision open.",
+    "skillsHeading": "Evidence skills",
+    "skillsOptions": [
+      {
+        "id": "trace-a-requirement",
+        "track": "roleA",
+        "label": "Trace a requirement",
+        "summary": "Mark one limit, the current baseline and the evidence version that should establish status.",
+        "interviewQuestions": [
+          "Which records are required to close a requirement here?"
+        ]
+      },
+      {
+        "id": "interpret-a-residual",
+        "track": "roleB",
+        "label": "Interpret a residual",
+        "summary": "Calculate one signed difference and explain the stated comparison basis.",
+        "interviewQuestions": [
+          "What happens if the nominal fit looks poor but one condition field is missing?"
+        ]
+      },
+      {
+        "id": "name-the-document-owner",
+        "track": "roleA",
+        "label": "Name the document owner",
+        "summary": "Find who controls a revision change and identify the open disposition.",
+        "interviewQuestions": [
+          "Who can approve applying earlier evidence to a new version?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions",
+    "conditionsOptions": [
+      {
+        "id": "integration-calendar",
+        "track": "roleA",
+        "label": "Integration calendar",
+        "summary": "Ask which deadlines follow product milestones and when authority crosses teams.",
+        "interviewQuestions": [
+          "What happens to a delivery date when a needed record is incomplete?"
+        ]
+      },
+      {
+        "id": "funding-and-access",
+        "track": "roleB",
+        "label": "Funding and access",
+        "summary": "Compare the contract term and real schedule for data access.",
+        "interviewQuestions": [
+          "How much of the role depends on facilities or partner datasets?"
+        ]
+      },
+      {
+        "id": "review-structure",
+        "track": "roleB",
+        "label": "Review structure",
+        "summary": "Find who reviews results and how ambiguous findings are reported.",
+        "interviewQuestions": [
+          "Which claims need a separate study review before external use?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which record held up the last decision and who was able to resolve it?"
+    ],
+    "crossTrackNote": "Use one vacancy to locate what you would actually own. A generic title makes the approval chain hard to see.",
+    "offlinePrintHint": "Bring a short traceability entry or residual note."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with an optical readout record",
+    "summary": "Choose one track. Read for one minute, write for three and check for one. The materials are wholly synthetic and require only a printed record and simple arithmetic.",
+    "publicLinks": [
+      {
+        "label": "NASA Systems Engineering Handbook main PDF",
+        "href": "https://science.nasa.gov/wp-content/uploads/2023/04/nasa_systems_engineering_handbook_0.pdf#page=100"
+      },
+      {
+        "label": "NIST Technical Note 1297 measurement uncertainty",
+        "href": "https://www.nist.gov/pml/nist-technical-note-1297"
+      },
+      {
+        "label": "NIST Engineering Statistics Handbook model fit and residuals",
+        "href": "https://itl.nist.gov/div898/handbook/pmd/section4/pmd44.htm"
+      }
+    ],
+    "factSummary": "Packet O50 contains requirement Q3 for revision R3. It limits the reported timing skew to 2.5 ns. Archive row D2 records 2.2 ns for R2 only, with a reported interval of 2.0 to 2.4 ns. There is no approved equivalence link from R2 to R3. Model sheet M1 predicts 1.5 ns for the archived comparison and gives the residual as observed minus predicted. The study flags a prediction outside D2's inclusive interval. The condition ID is blank and the interval has no stated probability coverage.\n\nBoth handoffs are due at 13:40. The configuration steward checks missing revision and condition records. The verification lead alone approves the engineering disposition. The research lead approves a research claim. Nothing has been cleared. No measurement, change or equipment operation is requested.",
+    "taskA": {
+      "title": "Review the requirements evidence",
+      "instruction": "Compute the nominal margin from Q3 and D2. Explain the mismatch and missing records. Send a hold recommendation to the verification lead and keep research review separate."
+    },
+    "taskB": {
+      "title": "Review the model evidence",
+      "instruction": "Compute the signed residual and apply the printed interval rule. State why the row cannot establish a cause. Name the configuration steward and separate both approval pathways."
+    },
+    "rubricTitle": "Check the numbers and roles",
+    "rubricPassRule": "Use both Common items and both items for your track.",
+    "rubricItems": [
+      "Common: Cite O50 and the 13:40 cutoff.",
+      "Common: Name the configuration steward, verification lead and research lead with their separate authority.",
+      "Track A: Cite Q3 and D2, compute the 0.3 ns nominal margin and preserve the R2 versus R3 gap.",
+      "Track A: Keep engineering approval pending and the missing condition visible.",
+      "Track B: Cite M1 and D2, compute the signed residual and apply the interval flag.",
+      "Track B: Keep the condition, coverage and causal finding open."
+    ],
+    "sampleAnswerA": "O50 engineering note due 13:40. Q3 limits R3 to 2.5 ns. D2 shows 2.2 ns on R2, a nominal margin of 0.3 ns. Keep R3 pending because the evidence lacks an approved equivalence link. Ask the configuration steward to verify revision and condition records. The verification lead alone can accept the engineering disposition, with no clearance yet. The research lead owns the separate model claim. The blank condition ID remains unresolved.",
+    "sampleAnswerB": "O50 research note due 13:40. M1 is 1.5 ns and D2 is 2.2 ns, so the residual is +0.7 ns. The prediction lies below the inclusive 2.0–2.4 ns interval and gets flagged. Condition and coverage are unknown. This finding does not identify a cause. Ask the configuration steward to check the condition and revision records. The research lead decides the claim and the verification lead decides the engineering status. Neither is cleared.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "thirtyDayPlugin": {
+    "badge": "Portfolio practice",
+    "title": "Document one verification or inference",
+    "summary": "Work entirely on paper, using public guidance and synthetic measurement records.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Requirements evidence",
+        "badge": "Photonics engineering",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read NASA Systems Engineering Handbook §5.3 (PDF pages 98–100). Classify four evidence sentences in a one-page log: same-revision review, analysis memo, artifact marked draft and missing record. Mark which entries identify a method versus whether evidence was accepted."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a completeness ledger from these synthetic records: released spec A7, unsigned review B4 and withdrawn drawing D2. Enter ID, revision and approval state. A peer must find one usable reference and two records that cannot by themselves support final acceptance."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the NASA §5.3 verify-versus-validate discussion and make an acceptance responsibility chart for a mock design file with a technical requirement and a separate stakeholder need. In the mock charter, the verification owner accepts evidence for the technical requirement and the project sponsor accepts evidence for the stakeholder need. Match each question to the assigned owner."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a handover packet for these mock records: requirement table R1 approved Monday, evidence list E2 drafted Tuesday and no disposition. A peer using only your index must point to the source of each status and which disposition still needs to be recorded."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Residual interpretation",
+        "badge": "Physics",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read NIST TN 1297 §7 on reporting uncertainty. Make a reporting checklist for two simulated results, 7 units with no uncertainty statement and 8 units with an expanded uncertainty of 1 unit but no coverage factor. Name the reporting field that is missing from each."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the NIST Engineering Statistics Handbook residual discussion as a reference. For this paper-only model test, estimates A and B predict the same average, while A has mostly positive residuals early and negative residuals late and B has no stated time order. Make a comparison card stating one pattern you can describe and one comparison you cannot make."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the NIST reporting requirement about describing the evaluated components. Create a record-completeness checklist for three invented conditions: baseline reference present, observation timing missing and units verified. Give each its own status and identify which evidence must arrive before publishing the note."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble a short interpretation memo for an invented example containing two separately stated measurement claims, one without units and one missing an uncertainty description. The study lead approves the wording in this paper model. Have a peer find both omissions, the requested evidence and the approval role without repeating a residual calculation."
+          }
+        ]
+      }
+    ]
+  },
+  "pairId": "photonics-engineers-vs-physicists",
+  "locale": "en",
+  "title": "Photonics Engineer vs. Physicist: Did the Readout Meet the Requirement or Challenge the Model?",
+  "description": "Compare optical verification and physics research across U.S. pay, career preparation and a five-minute archival record review.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "tools": {
+    "title": "Choose the tool for your next decision",
+    "summary": "Pick the action that fits where you are in the search.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore practical and investigative work interests.",
+        "purposeHint": "Use before choosing one role to sample."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Compare review responsibility and lab or desk work.",
+        "purposeHint": "Use with two actual postings."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Check a related engineering or research career.",
+        "purposeHint": "Use if the organization hires across both disciplines."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Save questions about funding, artifacts and role approval.",
+        "purposeHint": "Use before meeting a team lead."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Photonics Engineer",
+        "href": "/en/career/jobs/photonics-engineers"
+      },
+      {
+        "label": "Physicist",
+        "href": "/en/career/jobs/physicists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "can-a-physicist-and-a-photonics-engineer-work-in-the-same-group",
+      "question": "Can a physicist and a photonics engineer work in the same group?",
+      "answer": "Yes. An optics program can need engineering verification and research interpretation. Read who owns the specification and who owns the research claim. A single person can cover both in some teams, with different evidence and approvals still needed for each result."
+    },
+    {
+      "id": "how-should-i-compare-pay-when-the-engineering-row-is-broader",
+      "question": "How should I compare pay when the engineering row is broader?",
+      "answer": "Separate base salary and guaranteed funded months from incentives, vesting and reimbursement. Ask whether grades recognize authority over requirements or an original research finding. To screen for a role confined to copying results, ask which verification matrix or methods note you would own in your first project. For matched metro, level and sector, total guaranteed cash for the same months, then compare benefit costs, expected hours and training debt. Engineers, All Other is context for a broad group."
+    },
+    {
+      "id": "does-photonics-work-require-a-pe-license",
+      "question": "Does photonics work require a PE license?",
+      "answer": "A PE can matter when the job includes regulated design or a deliverable with required engineering signoff. California's § 6747 industrial exemption is limited to connected work and preserves civil-engineering provisions. Texas § 1001.059 applies to qualified scientists doing physical or natural science research. Check the actual assignment and whether it falls under those terms. Where a PE is relevant, NCEES explains FE and PE examinations and the usual education and accepted experience pathway."
+    },
+    {
+      "id": "does-a-residual-outside-the-interval-mean-the-engineering-requirement-failed",
+      "question": "Does a model prediction outside the stated interval show that the engineering requirement failed?",
+      "answer": "No. In O50, the 1.5 ns model prediction falls outside D2's stated [2.0, 2.4] ns interval, and the observed minus predicted residual is +0.7 ns. That flags the model under the exercise rule. D2 is still evidence from R2 with an unverified condition, so it does not determine whether R3 meets the engineering requirement."
+    },
+    {
+      "id": "what-can-software-or-ai-help-with-in-2026",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "Software can link requirement identifiers, calculate residuals and reveal blank fields. A drafting tool can turn a record into a readable first draft. Reviewers verify that the data and version are correct, that the comparison applies and that no pending item is presented as accepted."
+    },
+    {
+      "id": "does-physics-always-mean-a-phd",
+      "question": "Does physics always mean a PhD?",
+      "answer": "BLS describes a doctorate as typical for research or academia. Some adjacent and supporting work uses other degree levels, and employers set the specific requirements. Read the job's level of responsibility and research duties before choosing a training path."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupational-profiles-and-wage-data",
+      "title": "Occupational profiles and wage data",
+      "links": [
+        {
+          "label": "O*NET Photonics Engineers",
+          "href": "https://www.onetonline.org/link/summary/17-2199.07"
+        },
+        {
+          "label": "O*NET Physicists",
+          "href": "https://www.onetonline.org/link/summary/19-2012.00"
+        },
+        {
+          "label": "O*NET photonics engineer wage mapping",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.07"
+        },
+        {
+          "label": "May 2025 OEWS Engineers, All Other",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=170000&measure=01&occupation=172199&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Physicists",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=190000&measure=01&occupation=192012&year=2025"
+        },
+        {
+          "label": "Lawrence Livermore National Laboratory photon science job search",
+          "href": "https://www.llnl.gov/join-our-team/careers/find-your-job/all/Photon%20Science/3743990016985996"
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    },
+    {
+      "id": "traceability-and-research-evidence",
+      "title": "Traceability and research evidence",
+      "links": [
+        {
+          "label": "NASA Systems Engineering Handbook verification matrix appendix",
+          "href": "https://www.nasa.gov/reference/system-engineering-handbook-appendix/"
+        },
+        {
+          "label": "NASA Systems Engineering Handbook main PDF",
+          "href": "https://science.nasa.gov/wp-content/uploads/2023/04/nasa_systems_engineering_handbook_0.pdf#page=100"
+        },
+        {
+          "label": "NIST Technical Note 1297 measurement uncertainty",
+          "href": "https://www.nist.gov/pml/nist-technical-note-1297"
+        },
+        {
+          "label": "NIST Engineering Statistics Handbook model fit and residuals",
+          "href": "https://itl.nist.gov/div898/handbook/pmd/section4/pmd44.htm"
+        },
+        {
+          "label": "NIST Engineering Statistics Handbook data analysis and model validation",
+          "href": "https://www.itl.nist.gov/div898/handbook/mpc/section3/mpc365.htm"
+        }
+      ]
+    },
+    {
+      "id": "california-and-texas-professional-engineering",
+      "title": "California and Texas professional engineering",
+      "links": [
+        {
+          "label": "California Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act_unannotated.pdf"
+        },
+        {
+          "label": "California engineering board applicant FAQ",
+          "href": "https://www.bpelsg.ca.gov/applicants/faq"
+        },
+        {
+          "label": "Texas engineering practice acts and rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+        },
+        {
+          "label": "Texas Occupations Code §1001.057 private business employee exemption",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf#page=13"
+        },
+        {
+          "label": "Texas engineering board licensure",
+          "href": "https://pels.texas.gov/lic.htm"
+        },
+        {
+          "label": "NCEES professional engineering licensure pathway",
+          "href": "https://ncees.org/licensure/"
+        },
+        {
+          "label": "California Professional Engineers Act § 6747, industrial employers",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act_unannotated.pdf#page=19"
+        },
+        {
+          "label": "Texas Board Practice Act § 1001.059, qualified scientists",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf#page=13"
+        }
+      ]
+    }
+  ]
+}

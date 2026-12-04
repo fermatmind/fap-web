@@ -1,0 +1,629 @@
+{
+  "pairId": "plumbers-pipefitters-and-steamfitters-vs-sheet-metal-workers",
+  "locale": "zh",
+  "title": "管道工、配管工与蒸汽管安装工 vs 钣金工：系统接点与金属风管怎样交接",
+  "shortTitle": "管道工、配管工与蒸汽管安装工 vs 钣金工",
+  "description": "管道工交介质系统和接点，钣金工可交薄板件或金属风管。比较图样、作业条件与证照，用宁波工程用表做五分钟文书核对。",
+  "regionLabel": "中国大陆求职参考",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "机电图上，一根水管和一条矩形风管在同一段走廊经过，现场却有人把两个接头都叫管道。打开交接资料，一个表查管段和介质，一个表查薄板、材料规格和风管制作。管道工、配管工与蒸汽管安装工围绕固定管路接点、安装与检查文书工作；钣金工加工、装配或安装薄板件，通风项目中可具体交风管及配件。两岗可以共享一个工程图号，不能共用不对应的验收结论。选岗时看你更愿意跟系统接点，还是喜欢把一张薄板图变成可装配的部件。",
+    "roleA": {
+      "badgeTitle": "管道工、配管工与蒸汽管安装工",
+      "riasecLabel": "霍兰德 RCI",
+      "aliases": "可查建筑给排水、设备配管和工业管道。岗位是否直接承担目录内的作业要按项目细分。",
+      "keywords": "系统图、预留孔、管段编号、压力管道"
+    },
+    "roleB": {
+      "badgeTitle": "钣金工",
+      "riasecLabel": "霍兰德 RCI",
+      "aliases": "可查通风薄板加工、钣金制作或风管安装。车辆钣金等相邻业务的材料与用途另查。",
+      "keywords": "风管、薄板、材料规格、监理签认"
+    },
+    "interviewBoundaryTitle": "面试先核实际分工",
+    "interviewBoundaryQuestions": [
+      "新人主要核系统图、预留孔还是管段验收？被分配的介质和作业权限是什么？",
+      "这份岗位是做薄板件、风管、现场安装还是三项都有？制作和安装记录谁分别确认？"
+    ],
+    "riasecBoundaryNote": "徽章按费马职业兴趣六维取前三。它可提示愿意尝试的任务，能力、资格和聘用须另核。"
+  },
+  "topology": {
+    "title": "把同一张机电图拆成系统和部件",
+    "summary": "房屋机电、工厂配管和钣金生产都能看图，但实际对象和状态来自各自文件。正式风管制作与安装验收是不同材料，宁波公开用表正好能看出区别。",
+    "ariaLabel": "把同一张机电图拆成系统和部件",
+    "leftZoneTitle": "管道工、配管工与蒸汽管安装工",
+    "leftSteps": [
+      {
+        "title": "认系统与介质",
+        "detail": "按图号找到服务对象、管段和接点，写清预留孔或相邻专业标注。"
+      },
+      {
+        "title": "追施工资料",
+        "detail": "把部位、设计版次、检查记录和待核分开，适用压力类另按专业规则。"
+      },
+      {
+        "title": "交系统状态",
+        "detail": "在项目授权边界内报告复核结果，不用部件状态推管网可交付。"
+      }
+    ],
+    "centerZoneTitle": "共同对象｜设备区机电图",
+    "upperBridge": {
+      "title": "管段交接",
+      "line1": "按介质与编号连接有效记录",
+      "line2": "写需其他专业复查的接口"
+    },
+    "lowerBridge": {
+      "title": "风管交接",
+      "line1": "按制作或安装分开放表",
+      "line2": "属性、材料和签认可追溯"
+    },
+    "rightZoneTitle": "钣金工",
+    "rightSteps": [
+      {
+        "title": "读薄板件与图样",
+        "detail": "明确部件形状、材料规格和接口，用版本字段留出变更历史。"
+      },
+      {
+        "title": "核工序与材料",
+        "detail": "按工单形成薄板件或风管制作证据，安装留另一份对应记录。"
+      },
+      {
+        "title": "把待核反馈项目",
+        "detail": "材料替代与风管图冲突交责任角色；施工自查与监理签认分开。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "工作、环境与入行条件怎么比",
+    "summary": "管道与钣金都可能在天花内或机房工作，差异是管线按介质和接点跟踪，风管制作围绕板件材料、形状及接缝，安装另有条件。",
+    "roleAColumn": "管道工、配管工与蒸汽管安装工",
+    "roleBColumn": "钣金工",
+    "expandButtonLabel": "展开其余 3 行",
+    "collapseButtonLabel": "收起扩展对照",
+    "rows": [
+      {
+        "id": "row-0",
+        "dimension": "核心交付",
+        "roleA": "带系统、管段编号、接口及相应安装或施工检查的记录；室内给排水、蒸汽与其他固定系统按业务归档。",
+        "roleB": "经检验的薄板组件、风管或配件及材料、连接和检查表。若也承担安装，另交适用部位和安装记录。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-1",
+        "dimension": "一线工具与材料",
+        "roleA": "系统图、施工图、预留孔与管段清单、材料凭证及验收文件。不同介质和系统应能追图、部位和责任。",
+        "roleB": "薄板和风管深化图、材料规格、部件编号及制作单。施工单位检查记录与监理签认栏负责不同工作。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "工作环境与劝退代价",
+        "roleA": "在工地、楼宇和工业设施，作业面可能狭窄或与其他专业交叉，等待接口、检验与换班占时间。核驻场与安全条件。",
+        "roleB": "工作可以在车间加工组装，也可在现场安装配合。板件边口、搬运、重复尺寸复核可能耗体力，要看工位支持和班次。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "雇主与业务周期",
+        "roleA": "建筑机电、给排水、设备或工业管道安装项目可有相邻工作。新建、检修与常规维修的窗口和付费方式不同。",
+        "roleB": "通风空调工程、风管生产制造或相应钣金岗位可见。车间制作与工程安装的节点不同，需问是供件还是跟现场。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "质量与变更权限",
+        "roleA": "按项目记录管线实际情况，涉及设计变化或正式验收应由有权人员。适用压力类安装许可属于单位，人员资格另核。",
+        "roleB": "制作或安装人员向施工单位提交实物和记录，附项目签认栏的样本说明交接。材料替代与正式验收不能由工件操作者自行批。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "新手入口",
+        "roleA": "先确认图纸、介质类别和管段归属。普通建筑给排水按工程范围学习；目录内工业管道核安装单位GC1、GC2或动力管道GCD等许可及适用监督检验，个人资格按具体工种查。",
+        "roleB": "从薄板图样、材料和尺寸记录入门。实际做房屋市政目录焊接，按目录19.1核建筑焊工，2027年6月1日起实施该项目考核；实际做受规则管辖的特种设备焊接，按TSG Z6002—2026另核。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-6",
+        "dimension": "重复和返工",
+        "roleA": "接口与别的专业打架时，要复查图号、现有点位与谁批准变更，不能只抄一张竣工表。",
+        "roleB": "尺寸、材料或图版改动会增加构件复测与返工。办公绘图、车间制作和工地安装可能由三组完成，工序要能回查。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "相邻路径",
+        "roleA": "想转机电协调、质量或资料，积累能从设计到实际接口的过程证据。到压力类范围须补专门岗位条件。",
+        "roleB": "可向通风制作、深化、安装协调或质控。想转管道需补系统和介质边界，以及相应行业的独立许可要求。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "一个设备区，两个不同对象的缺项",
+    "summary": "纸面模拟。管道交接缺接口和回执，钣金交接缺制作表，安装表已经有编号，但不能直接顶上。分别标出当前能证明什么。",
+    "triggerLabel": "汇总到施工例会：",
+    "triggerBody": "两个台账用同版图。A核三条管段的设计接口与审核附件，B核四条风管制作的材料与表型，不涉及实体测验。",
+    "triggerCaveat": "所有地点、编号、材料代号、范围及授权为模拟。零焊接、加工、吊装、试验或其他现场动作。",
+    "rows": [
+      {
+        "stage": "登记管段状态",
+        "roleLabel": "管道工、配管工与蒸汽管安装工",
+        "tone": "roleA",
+        "verifiedFacts": "把图版、管段、预留接口和附件按号核。接口不对应与缺附件用不同标签。",
+        "openGaps": "两处差异的真实原因及实际设备状态未知。",
+        "actionAndApproval": "项目机电负责人批准纸面更正，获授权管道记录员刷新索引。"
+      },
+      {
+        "stage": "登记风管制作状态",
+        "roleLabel": "钣金工",
+        "tone": "roleB",
+        "verifiedFacts": "制作表记录材料与制作信息，安装表说明另一阶段，不能替代。",
+        "openGaps": "是否另有制作表、材料不符原因和实物未知。",
+        "actionAndApproval": "风管质量负责人批准资料核对，获授权钣金记录员更新纸面；实际监理或建设项目角色另按工程。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交接怎样验收",
+    "recoveryAcceptanceCriteria": "按图版和唯一对象查回记录。纸面批准后才改变文书状态；实际施工、监理签认和工程验收分别走项目条件。",
+    "defenseLayerNote": "把制件和安装两张表放在同一索引下，但不给两套表同一个完成标签。"
+  },
+  "payAndCerts": {
+    "title": "薪酬与证照如何核",
+    "summary": "同属机电项目时，需问两岗是项目用工、车间固定薪资还是分包。按工日、件数和产值不在一个单位。",
+    "salaryHeading": "工资数据、计薪结构与书面 Offer",
+    "salaryBody": "国家统计局 2025 年表七的建筑业和制造业是全国规模以上企业行业代理，另分岗位大类；期间相同、市场是全国入统企业、单位人民币元每年。没有管道与薄板风管钣金的同城同级两套精确工资，同一行业格也不能相减。\n\n管道可以按固定月薪、工日、驻场或工程量结算。钣金制作可按底薪、工时或验收件量；现场安装和车间的转场、班次、试制和返修改变现金与工时。以个人书面 Offer 的固定收入、绩效基数及补贴为准。\n\n对齐城市、等级、合同类型和项目范围，先折年保证工资，再模拟有无驻场夜班、工序量绩效或返修成本，统一税前与实际小时。交通、食宿、劳保和社保单列。项目承包价和团队产量只作条件。",
+    "certs": [
+      {
+        "name": "建筑给排水和压力管道准入",
+        "officialScope": "普通建筑给排水先核该项目的工程规范。目录内工业管道按自2026年1月1日起施行的TSG 31—2025和许可目录核范围。安装单位核GC1、GC2或动力管道GCD等实际许可类别，按适用要求核监督检验。",
+        "workplaceBoundary": "人员资格按实际承担的列明工种单独核对。单位许可、人员资格、适用监督检验及项目质量签认各有主体；普通楼宇给排水按其工程范围管理。",
+        "verificationTips": "按实际系统、介质、项目与职责查市场监管和工程授权。",
+        "officialLinks": [
+          {
+            "label": "《建筑给水排水与节水通用规范》GB 55020—2021公告",
+            "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2021/art_17339_762458.html",
+            "note": "2022-04-01施行，现行强制通用规范，按公告区别相关旧标准废止条文。"
+          },
+          {
+            "label": "《中华人民共和国特种设备安全法》",
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_ad5e293574484b48b45047ee0ede6099.html",
+            "note": "第2、14、18、25条核设备范围、有关人员资格、生产许可与监督检验，实际按目录来。"
+          },
+          {
+            "label": "市场监管总局特种设备行政许可事项",
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/tzsbs/art/2023/art_6608605c3b334954ac72e19851c38a35.html",
+            "note": "公告的单位许可、有关作业人员资格表及分类。"
+          },
+          {
+            "label": "《工业管道安全技术规程》TSG 31—2025",
+            "href": "https://www.luoyuan.gov.cn/xjwz/zwgk/zfxxgkzdgz/spypaq/aqbzzcfg/202511/P020251120393140500497.pdf#page=1",
+            "note": "市场监管总局发布，2026年1月1日起施行，县级政府公开PDF。查规程适用范围和工业管道分级。"
+          },
+          {
+            "label": "GB 55020—2021《建筑给水排水与节水通用规范》",
+            "href": "https://www.mohurd.gov.cn/cms_files/filemanager/1150240553/attach/202411/1eac436dcffe2c1c2c4138441938c7c1.pdf#page=24",
+            "note": "住建部免登录PDF，第24页为第8章工序、材料和隐蔽记录相关条款，第25至26页为验收。仅做文书范围核对。"
+          }
+        ]
+      },
+      {
+        "name": "风管质量用表和特殊工种",
+        "officialScope": "宁波表样将金属风管制作和安装分开。若实际承担房屋市政施工焊接等目录作业，目录19.1建筑焊工项目自2027年6月1日起实施考核；现阶段按项目适用规定核资格；若承担规则覆盖的特种设备焊接，另按2026年8月1日起施行的TSG Z6002—2026核资格。",
+        "workplaceBoundary": "普通钣金先看企业培训、工程要求和工序分工。施工焊接和特种设备焊接各有适用条件，不能仅以钣金岗、施工单位许可或质检表代替相应个人资格。",
+        "verificationTips": "核单位工位能力评价、当期工种目录与项目审批，不拿地方表作为全国权限规定。",
+        "officialLinks": [
+          {
+            "label": "宁波建筑工程资料管理规程用表",
+            "href": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3516/site/attach/0/1154fe3f60ff4bb3b52eea49c7cacc1d.pdf#page=36",
+            "note": "PDF第36页/印页29金属风管制作表，材料规格和品种、连接、施工/监理签认，依据GB 50243—2016。PDF第38页/印页31为安装表。宁波地方用表。"
+          },
+          {
+            "label": "建筑施工特种作业人员管理规定",
+            "href": "https://www.mohurd.gov.cn/gongkai/zhengce/gzk/art/2025/art_f3913c15c84e4bbc8d4fb21af3370fb8.html",
+            "note": "住建部令第60号，2026-06-01施行，具体房屋市政施工项目和特种作业范围。"
+          },
+          {
+            "label": "2026年三部门特种作业目录",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+            "note": "应急〔2026〕45号，2026-06-01施行，按作业监管类别读附件。"
+          },
+          {
+            "label": "房屋市政工程特种作业人员工种目录",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/W020260526532904903760.pdf#page=22",
+            "note": "PDF第22页列19.1建筑焊工；第26页明确建筑焊工操作项目自2027年6月1日起实施考核。"
+          },
+          {
+            "label": "市场监管总局《特种设备焊接操作人员考核细则》TSG Z6002—2026",
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/tzsbs/art/2026/art_4153ad05135445e1b342d6a80814ad72.html",
+            "note": "2026年8月1日起施行，适用于规则覆盖的特种设备焊接操作人员考核。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "录用前核实",
+    "interviewChecklistQuestions": [
+      {
+        "label": "入岗",
+        "question": "我先做配管、薄板或现场协调中的哪一个环节？"
+      },
+      {
+        "label": "定级",
+        "question": "独立制件、可追溯验收和跨专业图核对分别怎样计入定级？"
+      },
+      {
+        "label": "权限",
+        "question": "正式施工、资料改动和项目签字分别归谁？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "技能和工作条件分别核实",
+    "summary": "喜欢按图做东西，还要看自己愿意负责系统里的哪部分。技能和工作环境分开核。",
+    "skillsHeading": "已有技能",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "track": "roleA",
+        "label": "能用编号追系统",
+        "summary": "按图确认介质、接头和预留。",
+        "interviewQuestions": [
+          "图纸有冲突谁会签变更？"
+        ]
+      },
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "能保持版本与回执一致",
+        "summary": "不把旧文书当当前交付状态。",
+        "interviewQuestions": [
+          "工地交接中有哪些已知缺项？"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "能读材料规格",
+        "summary": "分开薄板件、风管与安装部件。",
+        "interviewQuestions": [
+          "风管制作表由谁填和查？"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "能跟两段验收",
+        "summary": "知道制作验收不能替安装验收，反过来也一样。",
+        "interviewQuestions": [
+          "监理签和施工记录如何合并归档？"
+        ]
+      }
+    ],
+    "conditionsHeading": "愿意长期承担的条件",
+    "conditionsOptions": [
+      {
+        "id": "condition-0",
+        "track": "roleA",
+        "label": "接受交叉工序和待检",
+        "summary": "施工常需跟多个专业协调，另看备料及排班。",
+        "interviewQuestions": [
+          "项目工时按什么范围统计？"
+        ]
+      },
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "接受工地与驻场",
+        "summary": "同公司可能在多个项目派工。",
+        "interviewQuestions": [
+          "现场轮换和交通怎样安排？"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "接受车间重复复核",
+        "summary": "尺寸、材料和搬运随构件体量变化。",
+        "interviewQuestions": [
+          "每班是否轮不同制件任务？"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleB",
+        "label": "能承受临时跟现场",
+        "summary": "是否安装可影响夜班、出差和授权。",
+        "interviewQuestions": [
+          "合同写了哪类施工职责？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "新人主要核系统图、预留孔还是管段验收？被分配的介质和作业权限是什么？",
+      "这份岗位是做薄板件、风管、现场安装还是三项都有？制作和安装记录谁分别确认？"
+    ],
+    "crossTrackNote": "如果喜欢风管图但对现场环境犹豫，可先核制作质检或深化；若爱跟系统但希望少跑现场，可看工程数据资料支持。",
+    "offlinePrintHint": "留存两栏与面试答复。交作品时只使用合成或可公开材料。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟核管段与金属风管两张表",
+    "summary": "任选一轨，仅纸面核图、材料与字段。不进现场、不动任何机械、材料或设备，也不焊接、试验或改变记录。角色和编号均模拟。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开行业原件：",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "离线题面：",
+    "factSummary": "编辑模拟。九时按第二版机电图。A 查三条管段，用当前接口编号和检查附件。甲两项齐；乙接口号不符；丙接口号对但附件缺。实物及缺项原因未知。项目机电负责人批更正，获授权管道记录员更新。\n\nB 查四条风管制作记录。甲乙当前版且材料代号符合工单，制作表齐；丙有制作表但材料代号不符；丁只有安装表，无制作表。是否有补件和实物状态未知。风管质量负责人批资料核对，获授权钣金记录员登记。两轨尚未批准。",
+    "publicLinks": [
+      {
+        "label": "《建筑给水排水与节水通用规范》GB 55020—2021公告",
+        "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2021/art_17339_762458.html",
+        "note": "2022-04-01施行，现行强制通用规范，按公告区别相关旧标准废止条文。"
+      },
+      {
+        "label": "宁波建筑工程资料管理规程用表",
+        "href": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3516/site/attach/0/1154fe3f60ff4bb3b52eea49c7cacc1d.pdf#page=36",
+        "note": "PDF第36页/印页29金属风管制作表，材料规格和品种、连接、施工/监理签认，依据GB 50243—2016。PDF第38页/印页31为安装表。宁波地方用表。"
+      }
+    ],
+    "taskA": {
+      "title": "A轨｜写管段复核",
+      "instruction": "算接口与附件同时满足份额，列两处问题、实际未知及角色。"
+    },
+    "taskB": {
+      "title": "B轨｜写制作回执",
+      "instruction": "列当前版材料及制作表齐的份额，分开不符与表型错误，说明何人批准和执行。"
+    },
+    "rubricTitle": "按所选轨道自检",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，核全部共用项和所选轨评分项。",
+    "rubricItems": [
+      "共用：标九时、第二版、所选轨分母和未批准。",
+      "共用：写所选轨的纸面批准和执行，保留实物未知。",
+      "A轨：三管段仅甲齐，一除三。乙接口不符、丙缺附件。",
+      "A轨：原因未知，纸面更正不等于系统已完成。",
+      "B轨：四项甲乙制作材料齐，二除四；丙材料不符。",
+      "B轨：丁只有安装表，不能代制作；是否有补件未知。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "九时按第二版核三管段，仅甲接口与附件齐，占一除三；乙接口号不符，丙缺附件。原因、实物状态未知，文书未批，不能判系统已完成。项目机电负责人批更正，获授权管道记录员按回执更新纸表。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "九时按第二版核四个制作记录，甲乙材料和制作表齐，二除四。丙材料不符，丁只有安装表，须保留缺制作项，补件和实物未知。文书未批。风管质量负责人批准，获授权钣金记录员才登记纸面。"
+  },
+  "tools": {
+    "title": "继续辨认机电图上的工作角色",
+    "summary": "把选到的优先岗位放进真实招聘与公司业务。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "兴趣",
+        "meta": "60 题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "description": "想试工程、制作和资料活动的兴趣，可先观察六维偏好。",
+        "purposeHint": "未定方向",
+        "ctaLabel": "了解职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-test",
+        "badge": "工作方式",
+        "meta": "94 题",
+        "tone": "roleB",
+        "title": "职业测试",
+        "description": "想核车间、工地、回查与等待场景能否接受，先做工作方式选择。",
+        "purposeHint": "核工作条件",
+        "ctaLabel": "了解工作方式",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "职业对照",
+        "meta": "自选两岗",
+        "tone": "neutral",
+        "title": "换一对职业比较",
+        "description": "选中的通风、机电或薄板制造都能配对再比。",
+        "purposeHint": "还有相邻工作",
+        "ctaLabel": "打开双岗对比",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "行动记录",
+        "meta": "探索工作表",
+        "tone": "accent",
+        "title": "整理面试与试岗问题",
+        "description": "记下图版、材料、证件及驻场的实际回答。",
+        "purposeHint": "已有目标",
+        "ctaLabel": "打开探索工作表",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查阅两份职业档案",
+    "profileLinks": [
+      {
+        "label": "管道工、配管工与蒸汽管安装工",
+        "href": "/zh/career/jobs/plumbers-pipefitters-and-steamfitters"
+      },
+      {
+        "label": "钣金工",
+        "href": "/zh/career/jobs/sheet-metal-workers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-0",
+      "question": "风管也是管，钣金工等于管道工吗？",
+      "answer": "看交付对象。钣金以薄板件和风管制作或安装为对象，管道岗围绕管路系统、介质和接口。通风工程的制作表及安装表能说明具体分工。"
+    },
+    {
+      "id": "faq-1",
+      "question": "有风管安装回执，可以省掉制作记录吗？",
+      "answer": "按采用的工程验收要求查。宁波样表将金属风管制作和风管安装分别列，状态、部位及签认角色应核。纸面一张表不能自行代替另一张。"
+    },
+    {
+      "id": "faq-2",
+      "question": "管道和钣金书面 Offer 怎么比？",
+      "answer": "固定月薪乘保证月数，另列可核工程量或件量、驻场和班次津贴。按同城同级税前年现金及所在工地的实际工作、等验和返工小时比，也看各自固定现金占比。问独立读图、制件与材料追溯是否纳入定级调薪；只搬料、抄单时，核是否有核心工序训练。"
+    },
+    {
+      "id": "faq-3",
+      "question": "2026 年 BIM、台账和 AI 可以替谁核？",
+      "answer": "建筑信息模型有助于识别空间冲突，工程台账可找出制作、安装字段缺失。模型和表格不能自己核实体、材料和签署有效性，实际批准仍按项目。"
+    },
+    {
+      "id": "faq-4",
+      "question": "钣金岗位想去做工业管道，会用工具就够了吗？",
+      "answer": "还要分系统、介质、管道资质层级。钣金的读图和材料记录有帮助，正式作业先核项目范围、单位许可、人员资格与培训。"
+    },
+    {
+      "id": "faq-5",
+      "question": "先就业还是先考证？",
+      "answer": "先查用人方实际任务，是普通制作、安装、目录内作业还是纸面支持。能确认具体作业才查主管要求，别用一个证填补未知岗位。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "cn",
+      "title": "中国大陆一手原件",
+      "links": [
+        {
+          "label": "国家统计局2025年城镇单位工资原表",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "2026-05-15发布，全国规模以上企业表7，2025同年岗位大类×行业，人均人民币元／年。"
+        },
+        {
+          "label": "国家职业资格目录公布说明",
+          "href": "https://chinajob.mohrss.gov.cn/h5/c/2021-12-03/333839.shtml",
+          "note": "人社部2021年版目录说明，准入资格与能力评价用途分开。"
+        },
+        {
+          "label": "《建筑给水排水与节水通用规范》GB 55020—2021公告",
+          "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2021/art_17339_762458.html",
+          "note": "2022-04-01施行，现行强制通用规范，按公告区别相关旧标准废止条文。"
+        },
+        {
+          "label": "宁波建筑工程资料管理规程用表",
+          "href": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3516/site/attach/0/1154fe3f60ff4bb3b52eea49c7cacc1d.pdf#page=36",
+          "note": "PDF第36页/印页29金属风管制作表，材料规格和品种、连接、施工/监理签认，依据GB 50243—2016。PDF第38页/印页31为安装表。宁波地方用表。"
+        },
+        {
+          "label": "《中华人民共和国特种设备安全法》",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_ad5e293574484b48b45047ee0ede6099.html",
+          "note": "第2、14、18、25条核设备范围、有关人员资格、生产许可与监督检验，实际按目录来。"
+        },
+        {
+          "label": "市场监管总局特种设备行政许可事项",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/tzsbs/art/2023/art_6608605c3b334954ac72e19851c38a35.html",
+          "note": "公告的单位许可、有关作业人员资格表及分类。"
+        },
+        {
+          "label": "建筑施工特种作业人员管理规定",
+          "href": "https://www.mohurd.gov.cn/gongkai/zhengce/gzk/art/2025/art_f3913c15c84e4bbc8d4fb21af3370fb8.html",
+          "note": "住建部令第60号，2026-06-01施行，具体房屋市政施工项目和特种作业范围。"
+        },
+        {
+          "label": "2026年三部门特种作业目录",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+          "note": "应急〔2026〕45号，2026-06-01施行，按作业监管类别读附件。"
+        },
+        {
+          "label": "《工业管道安全技术规程》TSG 31—2025",
+          "href": "https://www.luoyuan.gov.cn/xjwz/zwgk/zfxxgkzdgz/spypaq/aqbzzcfg/202511/P020251120393140500497.pdf#page=1",
+          "note": "市场监管总局发布，2026年1月1日起施行，县级政府公开PDF。查规程适用范围和工业管道分级。"
+        },
+        {
+          "label": "GB 55020—2021《建筑给水排水与节水通用规范》",
+          "href": "https://www.mohurd.gov.cn/cms_files/filemanager/1150240553/attach/202411/1eac436dcffe2c1c2c4138441938c7c1.pdf#page=24",
+          "note": "住建部免登录PDF，第24页为第8章工序、材料和隐蔽记录相关条款，第25至26页为验收。仅做文书范围核对。"
+        },
+        {
+          "label": "房屋市政工程特种作业人员工种目录",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/W020260526532904903760.pdf#page=22",
+          "note": "PDF第22页列19.1建筑焊工；第26页明确建筑焊工操作项目自2027年6月1日起实施考核。"
+        },
+        {
+          "label": "市场监管总局《特种设备焊接操作人员考核细则》TSG Z6002—2026",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/tzsbs/art/2026/art_4153ad05135445e1b342d6a80814ad72.html",
+          "note": "2026年8月1日起施行，适用于规则覆盖的特种设备焊接操作人员考核。"
+        }
+      ]
+    },
+    {
+      "id": "onet",
+      "title": "美国职业任务参照",
+      "links": [
+        {
+          "label": "管道工、配管工与蒸汽管安装工 · O*NET 47-2152.00",
+          "href": "https://www.onetonline.org/link/summary/47-2152.00#Tasks",
+          "note": "适用于美国职业任务定位，不能据此推断大陆工资或准入。"
+        },
+        {
+          "label": "钣金工 · O*NET 47-2211.00",
+          "href": "https://www.onetonline.org/link/summary/47-2211.00#Tasks",
+          "note": "适用于美国职业任务定位，不能据此推断大陆工资或准入。"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 天纸面作品",
+    "title": "四周做同图不同交付的纯纸面作品",
+    "summary": "用住建部给排水规范PDF第24–26页和宁波风管用表第36、38页，按合成编号、方向、材料和签认做纸面对照。",
+    "tracks": [
+      {
+        "id": "track-0",
+        "title": "管线轨",
+        "badge": "系统与图版",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "写两份合成系统记录，标图版、系统、部位和检查资料。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "制作预留和接口差异表，留一项缺附件和一项错版。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "按住建部PDF第24–26页查工序、隐蔽记录与验收范围，做一页适用性索引。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "提交一套纸面管段回执，别人能凭编号回查项目角色。"
+          }
+        ]
+      },
+      {
+        "id": "track-1",
+        "title": "钣金轨",
+        "badge": "制件与验收",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 周",
+            "deliverable": "对照宁波制作表，写材料、连接、施工和监理不同栏目职责。"
+          },
+          {
+            "weekLabel": "第 2 周",
+            "deliverable": "将公开安装表与制作表并列，给同一模拟风管编号和不同状态。"
+          },
+          {
+            "weekLabel": "第 3 周",
+            "deliverable": "模拟三种不同材料与版本差异，用表复核而不触及实物。"
+          },
+          {
+            "weekLabel": "第 4 周",
+            "deliverable": "交风管跨工序索引，每份制作、安装和待核档有独立位置和批准栏。"
+          }
+        ]
+      }
+    ]
+  }
+}

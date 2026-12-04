@@ -1,0 +1,674 @@
+{
+  "pairId": "blockchain-engineers-vs-database-architects",
+  "locale": "en",
+  "title": "Blockchain Engineers vs. Database Architects: What Belongs in the Shared Record?",
+  "shortTitle": "Blockchain Engineers vs. Database Architects",
+  "description": "Compare blockchain engineering and database architecture in the U.S. Decide what partners must agree on and what the local database must enforce.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A store sends a returned parcel to a warehouse. Both companies need to know who has accepted it. The warehouse also needs to know which shelf it occupies, a detail the store may never need. A blockchain engineer defines which events the companies jointly record and how their agreement is verified. A database architect models parcels, locations, returns and their relationships so internal applications can ask precise questions. Choose the first if you want to design shared behavior under different organizations’ rules. Choose the second if you want to make an organization’s data model usable and safe to change over time. A small integration team can ask one person to do both.",
+    "roleA": {
+      "badgeTitle": "Blockchain Engineers",
+      "riasecLabel": "Holland CIR",
+      "aliases": "DLT software engineer, blockchain consultant",
+      "keywords": "Shared event contracts, participants, endorsement policy, ledger state"
+    },
+    "roleB": {
+      "badgeTitle": "Database Architects",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Database architect, data architect in database design roles",
+      "keywords": "Relational modeling, key design, data dictionaries, migration acceptance"
+    },
+    "interviewBoundaryTitle": "Find out which design you would own",
+    "interviewBoundaryQuestions": [
+      "Would I own the shared definition of a return acceptance or the model and data dictionary that support warehouse reports?",
+      "Who can approve a new participant or event definition, and who can approve an internal schema migration?"
+    ],
+    "riasecBoundaryNote": "FermatMind ranks its six Holland dimensions and displays the three highest for each role. Use the badges as an interest prompt, then give each employer evidence of the design skills and experience the opening requires."
+  },
+  "topology": {
+    "title": "One return produces two designs",
+    "summary": "Shared state answers a question the companies have agreed to ask. Internal state tracks the identifiers, movements and operating detail needed for local work. Use the shared event ID to reconcile the boundary.",
+    "ariaLabel": "The ledger rule design and warehouse data model exchange event identities and queries.",
+    "leftZoneTitle": "Shared record",
+    "leftSteps": [
+      {
+        "title": "Agree on the event",
+        "detail": "Name the participants and fact to share."
+      },
+      {
+        "title": "Describe valid state",
+        "detail": "Tie endorsement to event semantics."
+      },
+      {
+        "title": "Specify the handoff",
+        "detail": "Document identifiers and eligible fields."
+      }
+    ],
+    "centerZoneTitle": "Same return",
+    "upperBridge": {
+      "title": "Shared to local",
+      "line1": "Event and version",
+      "line2": "Confirmed handoff status"
+    },
+    "lowerBridge": {
+      "title": "Local to shared",
+      "line1": "Approved business event",
+      "line2": "Mapping for reference IDs"
+    },
+    "rightZoneTitle": "Warehouse data model",
+    "rightSteps": [
+      {
+        "title": "Identify entities",
+        "detail": "Define parcels, returns and locations."
+      },
+      {
+        "title": "Choose constraints",
+        "detail": "Record keys, relationships and rules."
+      },
+      {
+        "title": "Validate a migration",
+        "detail": "Check sample queries and reconcile counts."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the designs a team can review",
+    "summary": "Look for architectural ownership at the boundary of the job. A data model can underpin a private integration without using a distributed ledger. A ledger project can still need an internal database design.",
+    "roleAColumn": "Blockchain Engineers",
+    "roleBColumn": "Database Architects",
+    "expandButtonLabel": "Show 3 more dimensions: Preparation, State Job Samples and Design Review",
+    "collapseButtonLabel": "Hide 3 additional dimensions",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "Primary work product",
+        "roleA": "Write a shared event contract and acceptance evidence. Define what “received” means, which participant is allowed to record an event under the agreement and which confirmations are needed. For a permissioned Hyperledger Fabric project, the endorsement policy and commit result are separate pieces of that evidence.",
+        "roleB": "Write an entity-relationship diagram and an accompanying data dictionary. Decide where a parcel identifier lives, which fields belong to a return, how a location is represented and which queries the model supports. A migration plan adds the mapping from old codes to new identifiers and the tests that establish continuity.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Employer and workstream",
+        "roleA": "A software vendor or consortium team may integrate several companies with different systems and requirements. Start by checking whether the problem calls for shared verification, who would operate the network, and whether a simpler exchange would meet the parties’ needs. Ask whose sign-off is needed when a partner’s contract changes.",
+        "roleB": "A data modernization unit or internal application team may bring together databases that use incompatible keys and that support conflicting retention needs. Confirm which business process owns each definition, which consumers rely on the current shape, and what new query or workload prompted the architecture work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Tools and working material",
+        "roleA": "Use Fabric’s ledger and world state concepts to separate transaction history from the latest values. Review state definitions, partner agreements, schema revisions and sample event receipts. Record why a field needs to cross the boundary. When data should stay local, specify which public or shared identifier can link the records instead.",
+        "roleB": "Use PostgreSQL or the database selected for the project and a modeling tool or diagrams. Primary keys identify rows. A foreign key ties a referencing row to a valid referenced record. A unique constraint limits duplicates under its defined scope. Use representative queries and a data dictionary to test whether those rules reflect the business.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Daily friction and what can wear you down",
+        "roleA": "You can settle implementation details and still wait for a second organization to agree on terminology or rollout conditions. Revisit requirements when partner priorities differ. If the work sounds appealing, ask who handles long review threads, partner implementation questions and late integration feedback.",
+        "roleB": "A sensible design may lose to a hard migration constraint. Prepare for lengthy discussions with application owners about dependencies and who pays to update them, followed by concentrated review of mappings and queries. Find out if the architect is expected to support migrations during off-hours or hand off to an operating team.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Where the roles meet",
+        "roleA": "The shared ledger can supply a confirmed handoff, and the local store can reference it. Define stable IDs and how revisions are interpreted on each side. For positions titled data or platform engineer, identify whether the work is modeling, writing integrations, approving schemas or maintaining operational systems.",
+        "roleB": "You may be responsible for the reporting model beside a ledger. Keep local business detail separate from the accepted shared event and link them with a stable reference. A join can bring both into a report, but the join is only as useful as the identity agreement behind it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "Preparation",
+        "roleA": "Start with software engineering, data exchange and distributed system fundamentals. A small event contract and a decision memo about participant ownership will demonstrate more of this role than a sketch with no acceptance cases. When an employer expects production experience, check what supervised experience or adjacent release work counts.",
+        "roleB": "BLS describes a computing-related bachelor’s as typical for the database group. For architecture-oriented jobs, show a model tied to actual queries and include a reversible transition or compatibility plan. Practical SQL and experience supporting an existing system can help you understand why a model is costly to change.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "State Job Samples",
+        "roleA": "California’s Government Operations Agency evaluated specific public-sector blockchain uses and their risks. New York DFS guidance addresses whether a virtual-currency business activity is regulated and draws a boundary around purely technical development. Use these samples to separate technology selection and legal review from ordinary software duties.",
+        "roleB": "A California database architect duty statement describes designing SQL data architecture with program and technical stakeholders. New York’s OGS procurement categories identify a database architect separately from a DBA. The civil-service database specialist series can combine logical data modeling and operations under a single title.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "Design Review",
+        "roleA": "The engineer proposes an event and what evidence records agreement. Partner governance or the designated release authority approves shared definitions, after organizational data and compliance review where required. Verify which environments the engineer is assigned to update.",
+        "roleB": "The architect can propose entity definitions, data ownership and transition plans for review. The steward or business owner approves the data meaning and the assigned release owner clears deployment. The team executing an approved migration records what moved and which checks passed.",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "A public job family with overlapping work is the ",
+      "linkLabel": "New York civil-service database classification",
+      "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=0815420F",
+      "suffix": " series, whose listed activities combine logical modeling, database maintenance and performance. Check what an individual appointment assigns."
+    }
+  },
+  "incident": {
+    "title": "The feed says returned. The warehouse still says shelf five.",
+    "summary": "In a simulated reverse logistics project, the partner portal and warehouse system are both looking at the same parcel but answer different questions. A shared event reports an accepted handoff. The warehouse also tracks each local movement after receipt.",
+    "triggerLabel": "A combined report is requested: ",
+    "triggerBody": "Return request R8 is linked to the external parcel reference P3 in the partner record. The ledger feed records an accepted handoff under contract C2. The warehouse store records a move to shelf five against a local parcel key. The link from the internal parcel key to external P3 still needs verification.",
+    "triggerCaveat": "For this example, the partner governance owner approves changes to C2, the internal data steward approves the mapping from the internal parcel key to P3, and the release owner approves deployment. The assigned developer implements approved changes.",
+    "rows": [
+      {
+        "stage": "Review the shared semantics",
+        "roleLabel": "Blockchain engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The feed has an accepted handoff and a contract version for it.",
+        "openGaps": "Whether the report needs any additional shared information and whether all parties have agreed to it.",
+        "actionAndApproval": "Provide the shared ID and approved event definition. Send a proposal to the partner governance owner if the event definition needs to change."
+      },
+      {
+        "stage": "Define the local join",
+        "roleLabel": "Database architect",
+        "tone": "roleB",
+        "verifiedFacts": "The return and local movement describe different entities or events within the business model.",
+        "openGaps": "Whether the local key identifies the same parcel and how to handle legacy records without a verified reference.",
+        "actionAndApproval": "Propose a mapping and rule for records that cannot yet be reconciled. Send the meaning and the consumers affected to the data steward."
+      },
+      {
+        "stage": "Verify the consumer",
+        "roleLabel": "Release owner and application team",
+        "tone": "roleB",
+        "verifiedFacts": "A report can combine both sources once the mapping and output are verified.",
+        "openGaps": "Whether the release will change downstream totals or historical query behavior.",
+        "actionAndApproval": "The release owner approves deployment after the necessary C2 and mapping approvals are recorded. The assigned developer implements the approved change and checks the output with the report owner."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the combined report ready",
+    "recoveryAcceptanceCriteria": "Verify the internal parcel key against external P3 using the approved mapping. Keep R8 as the return reference and verify that the report returns one record at its declared level of detail. Publish the contract revision and mapping version. Keep unresolved records outside verified totals, with an owner and follow-up rule.",
+    "defenseLayerNote": "A database design should state which system owns each fact. An accepted partner event establishes the scope of that agreement. Shelf movements can remain local and still be linked for internal reports."
+  },
+  "payAndCerts": {
+    "title": "Price the design job and confirm the authority",
+    "summary": "Look at paid time, scope and decision rights. Hiring criteria may show who qualifies for the position. Business and technical owners still assign actual access and approval.",
+    "salaryHeading": "U.S. wage benchmarks and entry costs",
+    "salaryBody": "Database Architects has a higher median than the residual computer group. The residual group’s 75th percentile nevertheless exceeds the Database Architects median. In BLS May 2025 national OEWS, annual USD at the 10th, 25th, 50th, 75th and 90th percentiles in order: Computer Occupations, All Other (SOC 15-1299): $55,940, $79,370, $116,580, $157,500, $188,470. Database Architects (SOC 15-1243): $86,240, $109,370, $139,500, $169,290, $204,000. The records are from the same U.S. release and annual unit. Database Architects is a detailed wage row. Computer Occupations, All Other includes Blockchain Engineers alongside other jobs. The two category medians can be compared as context. They cannot produce a blockchain engineer versus database architect pay gap. OEWS covers wage and salary employees and measures straight-time gross pay. Overtime premiums, shift differentials, employer-paid benefits and self-employment are outside that measure.\n\nArchitecture compensation can be specified by salary band or consulting rate and scope. Ledger product jobs can add incentives, equity or contract terms to fixed compensation. Record which cash items are guaranteed on each offer. For training, a degree route can include net tuition, financing and internship months. An application developer who learns data modeling while employed may maintain earnings through a supervised transition. An unpaid career break changes the year-five calculation.\n\nPut same-city design jobs side by side at comparable seniority. Use gross annual guaranteed cash, billable hours if relevant, and the expected hours of coverage during migrations or partner releases. Keep conditional awards and equity vesting separate. Through year five, total earnings during paid months, then deduct net tuition and interest. Record the outstanding debt and when you would first be eligible to own a reviewed schema or partner integration.",
+    "certs": [
+      {
+        "name": "OPM 2210 federal IT appointment",
+        "officialScope": "Under the competency-based standard, federal 2210 appointments use grade-linked general competencies and agency-specific technical requirements.",
+        "workplaceBoundary": "A hiring qualification cannot approve a data model, access right or a release after hire. Those are assigned for the job.",
+        "verificationTips": "Match the vacancy to your design or integration examples and check which agencies accept equivalent work.",
+        "officialLinks": [
+          {
+            "label": "OPM 2210 competency-based qualification standard",
+            "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/competency-based-policy/general-schedule/2200/2210-competency-based-policy/competency-based-qualification-standard/",
+            "note": "Competencies by grade and agency-specific technical requirements."
+          }
+        ]
+      },
+      {
+        "name": "State public IT roles and procurement definitions",
+        "officialScope": "California has state IT classifications. New York publishes civil-service database specializations and separate procurement role definitions for architect and administrator.",
+        "workplaceBoundary": "These are classifications and contract categories. A state client or contracting organization still defines which systems you can access, change or review.",
+        "verificationTips": "Read the position’s duty statement in addition to the title. Identify whether it requires both schema design and database operations.",
+        "officialLinks": [
+          {
+            "label": "California Information Technology Specialist I exam",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=5621",
+            "note": "CalCareers EX-5621, qualification routes and classification links."
+          },
+          {
+            "label": "New York civil-service database classification",
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=0815420F",
+            "note": "Illustrative tasks cover logical modeling, databases and operations."
+          },
+          {
+            "label": "New York OGS hourly IT services job definitions",
+            "href": "https://ogs.ny.gov/node/18451",
+            "note": "Separate Database Architect and Database Administrator procurement role definitions."
+          }
+        ]
+      },
+      {
+        "name": "Virtual currency business licensing boundary",
+        "officialScope": "New York DFS describes when a business activity may be licensable and distinguishes purely technical software development on its own.",
+        "workplaceBoundary": "Designing a database or writing integration code does not settle the organization’s business obligations. For a non-financial shared event system, ask which of the actual obligations the position would interact with.",
+        "verificationTips": "Have the employer’s compliance owner explain business scope before accepting a role with duties beyond software design.",
+        "officialLinks": [
+          {
+            "label": "New York DFS virtual currency licensing FAQ",
+            "href": "https://www.dfs.ny.gov/apps_and_licensing/virtual_currency_businesses#frequently-asked-questions",
+            "note": "Separates regulated business activity from software development by itself."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify what the job pays you to own",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Data ownership",
+        "question": "Does the role own a model and migration review, or receive a design to implement?"
+      },
+      {
+        "label": "Work period",
+        "question": "How does the offer treat weekend migrations or partner rollouts, and how much is guaranteed?"
+      },
+      {
+        "label": "Review",
+        "question": "Who owns the shared agreement and who approves changes to internal data definitions?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check whether each kind of design fits",
+    "summary": "Mark a skill only when you can show a result. On the conditions list, identify what could make a promising role a poor fit after a few months.",
+    "skillsHeading": "Skills you can show",
+    "skillsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "State the shared fact",
+        "summary": "Explain who needs a given fact, why both parties must agree, and what evidence shows acceptance.",
+        "interviewQuestions": [
+          "How does the team settle a disputed event definition before integrating another partner?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleB",
+        "label": "Model a stable identity",
+        "summary": "Draw parcel, return and movement as different entities. Name a reference key and a constraint a sample record should satisfy.",
+        "interviewQuestions": [
+          "What would you ask a new architect to document before changing a key?"
+        ]
+      },
+      {
+        "id": "option-3",
+        "track": "roleB",
+        "label": "Show the effect on a query",
+        "summary": "Compare a before and after report with the same business meaning. Explain duplicates and missing links.",
+        "interviewQuestions": [
+          "Which reports or applications should the architecture team validate before release?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can work with",
+    "conditionsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "Joint review",
+        "summary": "Cross-company negotiation can define the design as much as the implementation.",
+        "interviewQuestions": [
+          "When participants disagree, who has authority to change the agreement?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleB",
+        "label": "Legacy cleanup",
+        "summary": "Data modeling can involve ambiguous old codes and reluctant application owners. Expect time for versioned mappings and adoption work.",
+        "interviewQuestions": [
+          "Who can settle a legacy definition when the initial team has left?"
+        ]
+      },
+      {
+        "id": "option-3",
+        "track": "roleB",
+        "label": "Migration weekends",
+        "summary": "Decide whether you want to remain involved during deployment and recovery or focus on up-front design.",
+        "interviewQuestions": [
+          "How many releases does this team cover outside its usual schedule, and who owns the rotation?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which artifact would I submit for my first formal review?",
+      "Which existing consumers can veto or delay a design change?"
+    ],
+    "crossTrackNote": "The same person can enjoy shared-event and internal-model design. If an opening combines both, check which outcome defines the level and how much time the team assigns to each.",
+    "offlinePrintHint": "Take a drawing and one disputed definition into an interview. Record the team’s answer about ownership beside the diagram."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes to draw the boundary of a return",
+    "summary": "Pick one track. Use the example on paper for five minutes before opening the sample. Fabric’s ledger terms and PostgreSQL’s constraint definitions give the two tracks a common vocabulary.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Official design references: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Parcel records: ",
+    "factSummary": "Case R2, all times UTC: Under contract C2, store S submits return R8 for parcel P3 at 09:00. Warehouse W accepts it at 10:00, and the acceptance has a valid commit. At 11:00 warehouse staff move P3 from shelf 2 to shelf 5. The contract review copy lists submission and acceptance, with no shared shelf field. The mapping of the internal parcel key to external P3 is unverified.\n\nThe partner owner approves changes to contract C2. The data steward clears internal mappings. A release owner authorizes deployment, and the assigned developer implements an approved change.",
+    "publicLinks": [
+      {
+        "label": "Hyperledger Fabric ledger and world state",
+        "href": "https://hyperledger-fabric.readthedocs.io/en/latest/ledger/ledger.html",
+        "note": "Ledger, world state and transaction log definitions."
+      },
+      {
+        "label": "PostgreSQL 19 constraints",
+        "href": "https://www.postgresql.org/docs/19/ddl-constraints.html",
+        "note": "Primary keys, foreign keys and uniqueness."
+      }
+    ],
+    "taskA": {
+      "title": "Track A | Write the handoff rule",
+      "instruction": "List the events and fields that the partners need in this case. Explain which detail stays inside the warehouse and how you would flag the unverified mapping."
+    },
+    "taskB": {
+      "title": "Track B | Sketch an internal model",
+      "instruction": "Name separate rows for the return and movement. Name a stable key, a table relationship and how to treat the unverified external reference."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricHeading": "Score your own handoff",
+    "rubricPassRule": "Choose one track. Pass all common checks and both checks for your track before opening its sample answer.",
+    "rubricItems": [
+      "Common: Cite R2, C2, the 10:00 UTC acceptance and the unverified mapping.",
+      "Common: Distinguish who approves changes and who implements them.",
+      "Track A: Name both contract events and keep the 11:00 UTC shelf move local.",
+      "Track A: Preserve R8 and P3 as references without inventing a verified join.",
+      "Track B: Preserve separate return and movement records with a stable relationship.",
+      "Track B: Show how to retain an unverified reference for review without claiming reconciliation."
+    ],
+    "sampleAnswerALabel": "Shared event sample: ",
+    "sampleAnswerA": "In R2, return R8 for P3 has a submission at 09:00 and valid acceptance at 10:00 UTC under C2. Share those event types, IDs, participants, status and times under the agreement. The 11:00 shelf move stays local. Flag the unverified internal mapping. The partner owner approves contract changes and the steward clears the mapping. The release owner approves deployment. The assigned developer carries out only the approved release implementation. Until then I would leave the cross-system link pending.",
+    "sampleAnswerBLabel": "Model sample: ",
+    "sampleAnswerB": "For R2, retain a Return row keyed by R8 with the C2 acceptance at 10:00 UTC. Preserve Movement as a separate row with its own key and the 11:00 UTC shelf change. Movement references the internal Parcel key. Return can point to that same Parcel after the steward approves the mapping to external P3. Until then keep P3 as an unverified source reference. The partner owner approves C2 changes, the release owner approves deployment, and the assigned developer implements authorized changes."
+  },
+  "tools": {
+    "title": "Choose your next career step",
+    "summary": "Use one step to explore the activities, scope or working conditions behind the title.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Compare your interests across six types of work activity.",
+        "purposeHint": "Start with interests if both problem spaces sound technical but you cannot name the tasks you want.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on the activities, work styles and conditions you want from your next role.",
+        "purposeHint": "Try it if slow review cycles, integration meetings or an extended modeling assignment could change the decision.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two careers side by side",
+        "description": "Compare duties and work settings when another role belongs on your shortlist.",
+        "purposeHint": "Add data engineering or application architecture as a neighboring option.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next steps",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Take a question into an interview",
+        "description": "Collect your work sample and the questions you want a team to answer.",
+        "purposeHint": "Capture a data-steward question and a sample query to use in an interview.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Blockchain Engineers",
+        "href": "/en/career/jobs/blockchain-engineers"
+      },
+      {
+        "label": "Database Architects",
+        "href": "/en/career/jobs/database-architects"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare pay for architecture and ledger design?",
+      "answer": "Look for how the package prices responsibility. An architect can be paid a salary band or a contract rate for a defined design scope. A ledger engineer can have annual base and incentive or equity terms. Ask whether ownership of data architecture standards, safe migrations, partner compatibility or release readiness is part of level and pay review. A modeler who maintains a glossary without design review, or a ledger engineer who just routes implementation tickets, may be building a different portfolio. Compare same-city and same-level guaranteed annual cash, contract hours, release coverage, benefits and incentive conditions."
+    },
+    {
+      "id": "simpler",
+      "question": "When should the team use a normal database?",
+      "answer": "Use relational storage for internal relationships when one organization can own the records and enforce the rules. A distributed ledger becomes a design option when independent parties need a shared verification history and can agree on how it is governed. Verify that requirement before investing in a platform. A signed exchange or audited central system may satisfy the parties. The California working group’s use-case assessment is an example of evaluating such a choice rather than assuming the technology."
+    },
+    {
+      "id": "tools-2026",
+      "question": "What can software and AI support in 2026?",
+      "answer": "A database engine can enforce the key and relationship rules declared in its schema. Fabric can apply the configured validation policy and report transaction results. A drafting tool can suggest a first diagram or wording for a data dictionary. People must still verify the business meaning of a return, the privacy boundary between parties and who approved the change. A plausible generated model needs to be tested with representative cases and reviewed by the people who own the definitions."
+    },
+    {
+      "id": "two-jobs",
+      "question": "Do employers use database architect and DBA interchangeably?",
+      "answer": "Read the job description before drawing a conclusion. New York publishes separate procurement categories for database architecture and database administration. Its civil-service database specialist classification also covers design and operation. Ask whether the first assignment is to design a model for a new consumer, monitor and recover an existing service, or cover both with one team. Then check which activity takes precedence when a release and an operational problem arrive together."
+    },
+    {
+      "id": "entry",
+      "question": "Can I move between these two careers?",
+      "answer": "Yes. An architect moving toward ledger integration can start by describing which organizations need shared evidence and adding tests for partner-specific obligations. A ledger engineer moving toward data architecture can build experience with entity grain, retention and migration of data consumers. Show a new reviewer a concise artifact on each side and ask which decision still lacks enough evidence. The title of your old job tells less than the result you can defend."
+    },
+    {
+      "id": "sharing",
+      "question": "Does the shared record need every warehouse field?",
+      "answer": "Share the information required for the approved business agreement and the people who rely on it. An internal shelf location can stay with the warehouse unless the participants agree that it has a shared purpose and handle access and retention accordingly. Stable identifiers let a local report connect the two sides. Test how your design responds when the mapping is incomplete, then decide how a report will label it."
+    },
+    {
+      "id": "schema",
+      "question": "Why do employers ask for migration experience?",
+      "answer": "A new model has users before anyone changes the data. A reviewer wants to know how existing reports, applications and data quality checks will behave when keys or relationships change. A portfolio migration plan can name consumers, show test records and set out how to detect drift in row counts or links. Experience responding to those results is useful evidence for architecture work, even if your current title is analyst or developer."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "U.S. occupation definitions and wage tables",
+      "links": [
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey scope, straight-time wages and exclusions."
+        },
+        {
+          "label": "BLS wage percentile definitions",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentiles describe the surveyed wage distribution."
+        },
+        {
+          "label": "Federal Standard Occupational Classification",
+          "href": "https://www.bls.gov/soc/2018/major_groups.htm",
+          "note": "SOC detailed occupations and residual groups."
+        },
+        {
+          "label": "Blockchain Engineers duties and preparation",
+          "href": "https://www.onetonline.org/link/summary/15-1299.07",
+          "note": "O*NET-SOC 15-1299.07, Tasks and Job Zone."
+        },
+        {
+          "label": "Computer Occupations, All Other national wages",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.07",
+          "note": "US BLS May 2025 annual percentiles as displayed for O*NET-SOC 15-1299.07. Published wage occupation: Computer Occupations, All Other."
+        },
+        {
+          "label": "Computer Occupations, All Other wages in California",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.07?st=CA",
+          "note": "California table, BLS May 2025. State benchmark for Computer Occupations, All Other."
+        },
+        {
+          "label": "Computer Occupations, All Other wages in New York",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.07?st=NY",
+          "note": "New York table, BLS May 2025. State benchmark for Computer Occupations, All Other."
+        },
+        {
+          "label": "Database Architects duties and preparation",
+          "href": "https://www.onetonline.org/link/summary/15-1243.00",
+          "note": "O*NET-SOC 15-1243.00, Tasks and Job Zone."
+        },
+        {
+          "label": "Database Architects national wages",
+          "href": "https://www.onetonline.org/link/localwages/15-1243.00",
+          "note": "US BLS May 2025 annual percentiles as displayed for O*NET-SOC 15-1243.00. Published wage occupation: Database Architects."
+        },
+        {
+          "label": "Database Architects wages in California",
+          "href": "https://www.onetonline.org/link/localwages/15-1243.00?st=CA",
+          "note": "California table, BLS May 2025. State benchmark for Database Architects."
+        },
+        {
+          "label": "Database Architects wages in New York",
+          "href": "https://www.onetonline.org/link/localwages/15-1243.00?st=NY",
+          "note": "New York table, BLS May 2025. State benchmark for Database Architects."
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Ledger and data modeling references",
+      "links": [
+        {
+          "label": "Hyperledger Fabric ledger and world state",
+          "href": "https://hyperledger-fabric.readthedocs.io/en/latest/ledger/ledger.html",
+          "note": "Ledger, world state and transaction log definitions."
+        },
+        {
+          "label": "Hyperledger Fabric endorsement policies",
+          "href": "https://hyperledger-fabric.readthedocs.io/en/latest/endorsement-policies.html",
+          "note": "Organization endorsements and validation rules."
+        },
+        {
+          "label": "Hyperledger Fabric peers and commit events",
+          "href": "https://hyperledger-fabric.readthedocs.io/en/latest/peers/peers.html",
+          "note": "Peers, ordering, transaction validation and commitment."
+        },
+        {
+          "label": "PostgreSQL 19 constraints",
+          "href": "https://www.postgresql.org/docs/19/ddl-constraints.html",
+          "note": "Primary keys, foreign keys and uniqueness."
+        },
+        {
+          "label": "SQLite CREATE TABLE reference",
+          "href": "https://www.sqlite.org/lang_createtable.html",
+          "note": "Local table constraints and keys."
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Hiring, procurement and technology choice",
+      "links": [
+        {
+          "label": "California database architect duty statement",
+          "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=30220892&name=DSITSI_DatabaseArchitect.pdf",
+          "note": "Database Architect duty area and SQL data architecture work."
+        },
+        {
+          "label": "New York OGS hourly IT services job definitions",
+          "href": "https://ogs.ny.gov/node/18451",
+          "note": "Separate Database Architect and Database Administrator procurement role definitions."
+        },
+        {
+          "label": "New York civil-service database classification",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=0815420F",
+          "note": "Illustrative tasks cover logical modeling, databases and operations."
+        },
+        {
+          "label": "California Information Technology Specialist I exam",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=5621",
+          "note": "CalCareers EX-5621, qualification routes and classification links."
+        },
+        {
+          "label": "OPM 2210 competency-based qualification standard",
+          "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/competency-based-policy/general-schedule/2200/2210-competency-based-policy/competency-based-qualification-standard/",
+          "note": "Competencies by grade and agency-specific technical requirements."
+        },
+        {
+          "label": "California Government Operations blockchain use-case report",
+          "href": "https://www.govops.ca.gov/wp-content/uploads/sites/11/2021/06/BWG-Final-Report-2020-July1.pdf",
+          "note": "2020 final report, executive summary and use-case decision matrix. Historical policy assessment."
+        },
+        {
+          "label": "New York DFS virtual currency licensing FAQ",
+          "href": "https://www.dfs.ny.gov/apps_and_licensing/virtual_currency_businesses#frequently-asked-questions",
+          "note": "Separates regulated business activity from software development by itself."
+        },
+        {
+          "label": "BLS database administrator and architect handbook",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/database-administrators.htm",
+          "note": "U.S. duties, work environment and education."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net cost and aid by type."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Make an event contract or data design in 30 days",
+    "summary": "Use Fabric’s public ledger guide and the PostgreSQL or SQLite documentation. The starter rows are small enough to reproduce offline, with no partner sites, external accounts or production credentials.",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "Shared event design",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the California blockchain working group decision questions to write a short design choice. Two independent vendors need to attest an equipment return, while only one owns shelf locations. Compare a shared feed, a signed handoff and a permissioned ledger. Accept the memo if it explains when a simpler design suffices."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a public-docs-based contract for transfer T9, item M4, sender A, receiver B and accept time 15:00 UTC. Mark fields each participant can supply and what evidence supports acceptance. Include one rejected printout with no receiver evidence, and identify precisely which field or record is missing."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build a state diagram with submitted, accepted and canceled-before-acceptance states for paper fixtures. Add one obsolete-schema row and one unknown reference. In a review, require the reader to distinguish a valid recorded history from the latest accepted business state."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a ready-for-review packet with two partner examples, expected outcomes and unresolved items. Specify which organization owns each public field and why no local storage details are shared. A reader should be able to verify the event IDs and locate the exact approval line in your draft."
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "Database architecture",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create an entity-relationship diagram from parcel 1, parcel 2, return R8 for parcel 1 and two internal movements for parcel 1. Note grain and primary keys for four tables. Accept the diagram when a reviewer can point to the row representing the return without mistaking a movement for a second return."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read PostgreSQL keys and constraints. Write a constraint and sample-row worksheet showing one duplicate return key and one movement that references missing parcel 9. If you use SQLite for a local test, record how it enforces foreign keys in your session. Success means your test catches both conditions."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Design a translation table for two legacy parcel aliases, A-23 and A-24, with only A-23 verified. Sketch before and after report rows. Record why the unresolved alias should be counted separately until a review approves its link."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Deliver a migration checklist with a before and after expected return count of one and movement count of two for the initial fixture. Require a rollback or reconciliation decision if either count drifts. Record the data steward, application owner, or release role you would consult at each stage."
+          }
+        ]
+      }
+    ]
+  }
+}

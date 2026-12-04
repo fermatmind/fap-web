@@ -1,0 +1,617 @@
+{
+  "pairId": "fabric-and-apparel-patternmakers-vs-tailors-dressmakers-and-custom-sewers",
+  "locale": "en",
+  "title": "Fabric and Apparel Patternmakers vs. Tailors: Which Fit Problem Do You Want to Solve?",
+  "shortTitle": "Patternmakers vs. Tailors",
+  "description": "Compare patternmaking and tailoring by fit decisions, daily work, U.S. pay, qualifications and a paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A dress is too roomy at the bust. One person asks how to alter that dress for its wearer; another asks whether a reusable pattern needs a documented revision before the next sample. Both use fit knowledge, but their decisions serve different deliverables. A fabric and apparel patternmaker develops and revises pattern pieces for a design and size range. A tailor, dressmaker or custom sewer fits, makes or alters a garment for a wearer; custom work can include drafting a pattern as well. The distinction is the assignment, not a rule that one occupation never does the other's tasks. In an interview, ask a patternmaking team who reviews sample feedback and releases a pattern version; ask a tailoring shop who discusses the proposed alteration and obtains the customer's agreement.",
+    "roleA": {
+      "badgeTitle": "Fabric and apparel patternmaker",
+      "riasecLabel": "Holland RAC",
+      "aliases": "Apparel patternmaker; patternmaker",
+      "keywords": "Master patterns, grading, sample fitting, garment CAD"
+    },
+    "roleB": {
+      "badgeTitle": "Tailor, dressmaker or custom sewer",
+      "riasecLabel": "Holland RAC",
+      "aliases": "Alterations tailor; dressmaker; custom sewer",
+      "keywords": "Measurements, fitting, alteration, custom garment"
+    },
+    "interviewBoundaryTitle": "Which decision would you own?",
+    "interviewBoundaryQuestions": [
+      "Who reviews a pattern revision after sample fitting and releases the master version?",
+      "Who discusses a proposed alteration with the customer and approves work on the garment?"
+    ],
+    "riasecBoundaryNote": "The FermatMind six-axis vectors put both roles' first three interests at Holland Realistic, Artistic and Conventional (RAC). The separate short codes are RAC and RA respectively. These describe interests to explore, not ability, a hiring requirement or a prediction of job satisfaction.\n"
+  },
+  "topology": {
+    "title": "Two routes from fit to a garment",
+    "summary": "A reusable production pattern and an individual alteration use overlapping fit knowledge but create different records and approval decisions.",
+    "ariaLabel": "Patternmaking and tailoring work cycles meet at a garment fitting and then return to separate approvals.",
+    "leftZoneTitle": "Patternmaking",
+    "leftSteps": [
+      {
+        "title": "Interpret a design",
+        "detail": "Translate specifications into labeled pieces."
+      },
+      {
+        "title": "Fit a sample",
+        "detail": "Record observations against the current pattern version."
+      },
+      {
+        "title": "Revise and review",
+        "detail": "Check related pieces and submit the proposed version."
+      }
+    ],
+    "centerZoneTitle": "A garment fit question",
+    "upperBridge": {
+      "title": "Sample to pattern",
+      "line1": "Fit observations",
+      "line2": "Size and version"
+    },
+    "lowerBridge": {
+      "title": "Customer to tailor",
+      "line1": "Individual request",
+      "line2": "Garment and constraints"
+    },
+    "rightZoneTitle": "Tailoring",
+    "rightSteps": [
+      {
+        "title": "Discuss an order",
+        "detail": "Clarify garment, preference and request."
+      },
+      {
+        "title": "Fit and propose",
+        "detail": "Assess measurements, fabric and seam allowance."
+      },
+      {
+        "title": "Agree and deliver",
+        "detail": "Record approval, work and customer handoff."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before the title",
+    "summary": "Read across for the deliverable, working conditions and decision boundary. The same fit question can lead to a production revision or an individual order. A production patternmaker translates a design specification into labeled pieces, makes a master pattern and adjusts it after sample fittings. The pattern's size, markings, joining points and version have to travel with the pieces. Grading develops a range of sizes, so a change to one dimension has to be checked against related pieces and the intended size range. A garment CAD file can help store and manipulate a pattern, but an accurate file still depends on the measurements and decisions entered into it.\n\nA tailor can instead receive a finished jacket, pin and record a sleeve alteration, and deliver the garment after the agreed change. A dressmaker may start from measurements, discuss fabric and style, and make a garment. Both cases require attention to the individual wearer, the available seam allowance and the fabric. An alteration ticket is useful because a client's wish, the worker's proposal and the work approved are not automatically the same thing. OSHA sewing guidance identifies potential ergonomic risks in fine work, scissor work and sewing stations. An adjustable work surface, suitable tools and the actual pace of work matter when comparing jobs; the guidance itself does not create a new OSHA requirement. Pattern work can include hands-on sample work as well as computer tasks, so neither job title tells you how much of a particular day is spent at a screen.",
+    "roleAColumn": "Fabric and apparel patternmaker",
+    "roleBColumn": "Tailor, dressmaker or custom sewer",
+    "expandButtonLabel": "Show 3 more dimensions",
+    "collapseButtonLabel": "Hide tools, entry and progression",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Deliverable",
+        "roleA": "A reusable master pattern or a proposed revision with size, piece and construction markings.",
+        "roleB": "A made-to-measure garment, repaired item or altered garment and an order record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and cycles",
+        "roleA": "A design or manufacturing team may work to sample and production milestones. Ask whether the post includes samples, grading or only digitizing existing pieces.",
+        "roleB": "A tailoring shop, retail alteration service or custom business may organize orders around fittings and delivery dates. Ask who schedules fittings and handles customer changes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "day",
+        "dimension": "Workday",
+        "roleA": "Review design specifications; draft or adjust pieces; record a sample fitting; check related pieces and version identity.",
+        "roleB": "Discuss an order, measure and fit a garment, mark a proposed change, sew or repair it and prepare it for the customer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "boundary",
+        "dimension": "Responsibility",
+        "roleA": "A worker can propose a revision; release approval belongs to whoever the organization authorizes. A sample observation alone does not authorize replacing a production master.",
+        "roleB": "The agreed individual order governs the alteration. The worker must inspect the garment and discuss limits; a customer's approval does not authorize a production pattern change.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Environment and friction",
+        "roleA": "Pattern tables and screens demand sustained visual attention; samples and deadlines may require repeated corrections. Ask how long the team has for fitting review and version checks.",
+        "roleB": "Sewing, fine scissor work and fitting involve close visual work and repeated hand movements. Client expectations and delivery deadlines can add pressure. Ask about workstation adjustment, paid fitting time and support.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Paper or digital patterns, measuring tape, rulers, garment CAD, sample records and fabric; grainline and seam markings need consistent identification.",
+        "roleB": "Tape measure, pins, chalk, seam ripper, scissors, sewing machine, thread, pressing equipment and an alteration ticket. Tools depend on the actual task.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and switching",
+        "roleA": "BLS identifies high school or equivalent as typical entry education and moderate-term on-the-job training. A portfolio can show piece identification and revision logic; actual employer requirements vary.",
+        "roleB": "BLS identifies no formal educational credential as typical entry and moderate-term on-the-job training. An employer may still require a practical demonstration, client service and machine skills.",
+        "defaultVisible": false
+      },
+      {
+        "id": "approval",
+        "dimension": "Control and progression",
+        "roleA": "Ask whether a new hire can diagnose a fitting issue and propose changes, who checks size grading, and what review is required before a master is released.",
+        "roleB": "Ask whether a new hire participates in customer fitting, can suggest options and gets feedback, or only performs a repeated operation. Responsibility grows according to the job and authorization.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When one fit issue reaches both roles",
+    "summary": "A simulated studio finds the same excess at the bust in three samples from one pattern version. The scenario separates an individual fitting from a proposed reusable pattern revision.",
+    "triggerLabel": "The issue: ",
+    "triggerBody": "Three sample bodices show excess at the bust. A customer also asks about an individual alteration; no fabric, individual fit or release approval has been established.",
+    "triggerCaveat": "This is a paper simulation. The designated approvers are scenario assumptions, not universal occupational authority.",
+    "rows": [
+      {
+        "stage": "Document the fitting",
+        "roleLabel": "Tailor",
+        "tone": "roleB",
+        "verifiedFacts": "The customer requests an alteration and the samples show excess.",
+        "openGaps": "The customer’s preference, fabric and seam allowance need review.",
+        "actionAndApproval": "Explain the proposed individual work and obtain customer agreement and shop authorization before execution."
+      },
+      {
+        "stage": "Review the pattern",
+        "roleLabel": "Patternmaker",
+        "tone": "roleA",
+        "verifiedFacts": "Three samples are associated with the same pattern version.",
+        "openGaps": "Confirm measurements, related pieces and the cause of the excess.",
+        "actionAndApproval": "Record a proposed change and send the related-piece and fitting review to the designated design lead."
+      },
+      {
+        "stage": "Release and handoff",
+        "roleLabel": "Design lead and assigned worker",
+        "tone": "roleA",
+        "verifiedFacts": "A pattern proposal and individual alteration are distinct records.",
+        "openGaps": "A successful new fit and release approval remain pending.",
+        "actionAndApproval": "The design lead decides whether to release the revised master; an authorized worker updates it only after approval."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the loop",
+    "recoveryAcceptanceCriteria": "Identify sample size, pattern version, observations, related pieces and pending decisions. Retain the current master until an authorized release; record a separate customer agreement for any individual garment.",
+    "defenseLayerNote": "A single customer preference does not prove that every garment in a size range needs the same change."
+  },
+  "payAndCerts": {
+    "title": "Pay and entry: compare the whole offer",
+    "summary": "Use national wage distributions for context and calculate the pay, costs and training terms of the specific opportunity.",
+    "salaryHeading": "Five percentiles and two ways to enter",
+    "salaryBody": "The patternmaker median is higher in the national data, but the upper tailor percentile exceeds it. In 2025 U.S. OEWS estimates, annual patternmaker wages at the 10th, 25th, 50th, 75th and 90th percentiles were $33,790, $42,620, $62,750, $93,930 and $123,540. The corresponding tailor, dressmaker and custom sewer figures were $29,920, $35,230, $41,640, $50,200 and $63,670. These are two exact occupational classifications in the same market, year and units, and the medians differ by $21,110. That arithmetic compares distributions of covered wage employees; it does not predict an individual's offer or self-employment income. OEWS wages exclude self-employed people, benefits and overtime premium pay.\n\nAn employee offer may specify hourly or salary pay, scheduled hours, overtime terms and benefits. The individual alteration business has a different calculation: customer charges minus materials, premises, equipment, insurance, unpaid administration and taxes are not equivalent to an employee's gross wage. Payment methods also have legal boundaries. California generally requires covered garment manufacturing employees to receive at least the hourly minimum wage and bars piece-rate wages. The Labor Commissioner describes a limited exception for employees covered by a collective bargaining agreement meeting specified wage, overtime and dispute-resolution conditions; incentive bonuses are separately permitted. These garment rules do not automatically cover every alteration business.\n\nCompare offers in the same city and at a similar level by converting guaranteed paid hours and base pay to a common annual period. Add written benefits and eligible overtime separately; identify unpaid travel, training, fittings, supplies and cancellations. For entry routes, compare tuition after grants, tools, borrowing and living costs with the hours and pay available during training. Project five years only with explicit assumptions about wages, work hours and debt; neither an unpaid course nor an apprenticeship title guarantees a placement or a particular return.",
+    "certs": [
+      {
+        "name": "California garment registration",
+        "officialScope": "California registers covered garment manufacturers and contractors. Its guide distinguishes a tailor sewing or altering for the wearer from work for a company reselling the garment.",
+        "workplaceBoundary": "This is a business registration rule; it does not establish every business or local obligation, nor a personal license for all tailors.",
+        "verificationTips": "Check the actual business activity and current state guidance.",
+        "officialLinks": [
+          {
+            "label": "California garment registration study guide",
+            "href": "https://www.dir.ca.gov/dlse/Garment/DLSE-Garment-Study-Guide-English.pdf",
+            "note": "January 2026, pages 3–4: operations and registration."
+          }
+        ]
+      },
+      {
+        "name": "New York apparel registration",
+        "officialScope": "New York requires apparel manufacturers and contractors to register annually for covered production.",
+        "workplaceBoundary": "This is a certificate for a covered business, not a personal occupational license.",
+        "verificationTips": "Check the registration and actual operation with the state agency.",
+        "officialLinks": [
+          {
+            "label": "New York apparel industry registration",
+            "href": "https://dol.ny.gov/apparel-industry",
+            "note": "Manufacturer and contractor registration."
+          }
+        ]
+      },
+      {
+        "name": "Registered apprenticeship",
+        "officialScope": "O*NET lists alteration tailor and custom tailor among approved apprenticeship occupations.",
+        "workplaceBoundary": "A recognized occupation does not establish an available placement or a universal hiring requirement.",
+        "verificationTips": "Confirm an actual sponsor, paid hours, instruction and progression.",
+        "officialLinks": [
+          {
+            "label": "O*NET tailors, dressmakers and custom sewers",
+            "href": "https://www.onetonline.org/link/summary/51-6052.00",
+            "note": "Occupational tasks and apprenticeship titles."
+          },
+          {
+            "label": "Apprenticeship occupations",
+            "href": "https://www.apprenticeship.gov/apprenticeship-occupations",
+            "note": "Approved occupation search."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four questions for a usable comparison",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay structure",
+        "question": "Which hours, fittings, preparation and overtime are paid, and what benefits are guaranteed?"
+      },
+      {
+        "label": "Progression",
+        "question": "How are grading, pattern revisions or complex fitting duties assessed for pay and advancement?"
+      },
+      {
+        "label": "Substantive work",
+        "question": "Can a new hire develop core pattern or fitting skills instead of only repetitive support?"
+      },
+      {
+        "label": "Compare offers",
+        "question": "For similar local roles, what are guaranteed annual pay, paid hours, benefits and out-of-pocket training costs?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day work sample",
+    "summary": "Choose either track. Use paper or offline text only: no account, customer, actual measurements, cutting, machine use or purchase. These samples demonstrate reasoning, not credentials or verified fit.",
+    "tracks": [
+      {
+        "id": "pattern",
+        "title": "Patternmaking",
+        "badge": "Patternmaking track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET 51-6092 and draw a one-page workflow from design specification to master pattern, sample fitting and documented revision. Name six tasks, cite the task source and mark the simulated approver separately from the source's actual task description."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "On paper sketch a front and back bodice as labeled schematic shapes, not a cutting template. Add grainline, seam, dart and version labels; write a four-item checklist to catch missing related-piece changes. NMSU Guide C-228 page 1 describes preserving grainlines and changing related pieces."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Invent two size labels and create a simple version table listing front and back piece IDs, sample feedback, change request and release status. Show how the same change request can affect multiple pieces; do not claim the table establishes grading increments."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble the workflow, diagram and table; add a one-page handoff containing the design assumptions, two unresolved fabric or fit questions, the authority needed to release a revision and a way to compare a later sample against the prior version. Check another reader can trace every change to a named piece and version."
+          }
+        ]
+      },
+      {
+        "id": "tailor",
+        "title": "Tailoring and custom work",
+        "badge": "Tailoring and custom work track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET 51-6052 and produce a six-task map distinguishing customer discussion, measurement, fitting, alteration, sewing and handoff. Mark which tasks use personal information and replace every example with invented data."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Design a blank alteration ticket with garment ID, customer request, proposed work, price estimate, approval, expected date and unknown seam allowance. Add two simulated cases: a hem adjustment and a zipper repair. A reader should be able to separate requested work from work actually authorized."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read NMSU C-228 pages 1–2 and make a source card explaining body measurement, ease, garment measurement and three reasons a range may vary. Draw a flowchart from observation to a question for the customer; do not take actual measurements or assign a real fit."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Package the task map, two tickets and source card with a one-page reflection identifying two skills to build and three interview questions about paid fitting, client sign-off and handling changes. Check the simulated tickets contain no identifying data and describe a completed paper record, not a finished garment."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Mark the skills you want to develop and the conditions you can sustain separately. Neither list scores your suitability.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "revision",
+        "track": "roleA",
+        "label": "Trace a pattern revision",
+        "summary": "Connect fitting feedback to the affected version and related pieces.",
+        "interviewQuestions": [
+          "Who reviews a first proposed revision?"
+        ]
+      },
+      {
+        "id": "grade",
+        "track": "roleA",
+        "label": "Understand grading",
+        "summary": "Distinguish size measurements from changes to related pattern pieces.",
+        "interviewQuestions": [
+          "How are grading decisions checked?"
+        ]
+      },
+      {
+        "id": "fit",
+        "track": "roleB",
+        "label": "Discuss a fitting",
+        "summary": "Turn a customer request into a recorded proposal and identify unknowns.",
+        "interviewQuestions": [
+          "Who mentors new staff during fittings?"
+        ]
+      },
+      {
+        "id": "construction",
+        "track": "roleB",
+        "label": "Assess construction",
+        "summary": "Consider fabric, garment construction and available seam allowance.",
+        "interviewQuestions": [
+          "Which alteration skills are taught on the job?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "calendar",
+        "track": "roleA",
+        "label": "Sample calendar",
+        "summary": "Consider deadlines, repeated revisions and time to check pieces.",
+        "interviewQuestions": [
+          "How are late sample changes scheduled?"
+        ]
+      },
+      {
+        "id": "screen",
+        "track": "roleA",
+        "label": "Screen and table work",
+        "summary": "Compare computer work, drafting, sample handling and the need for sustained attention.",
+        "interviewQuestions": [
+          "How does the week divide between pattern and sample tasks?"
+        ]
+      },
+      {
+        "id": "clients",
+        "track": "roleB",
+        "label": "Fitting appointments",
+        "summary": "Consider customer communication, changing requests and delivery dates.",
+        "interviewQuestions": [
+          "How are fitting appointments and changes paid?"
+        ]
+      },
+      {
+        "id": "hands",
+        "track": "roleB",
+        "label": "Fine hand work",
+        "summary": "Consider repeated hand movements, visual concentration and workstation setup.",
+        "interviewQuestions": [
+          "What adjustable workstations and tools are provided?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring a posting and ask about the first substantive assignment, paid time and supervision."
+    ],
+    "crossTrackNote": "Fit observation and garment construction transfer; responsibility for master patterns and individual work orders remains separate.",
+    "offlinePrintHint": "Print or save the questions for an interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a pattern revision or alteration note",
+    "summary": "Choose one track for a five-minute paper exercise. The university extension table is real; the garment and approval arrangement are simulated. No actual fitting, cutting or sewing is involved.",
+    "publicLinksHeading": "Public source: ",
+    "publicLinks": [
+      {
+        "label": "NMSU Pattern Alteration, Guide C-228",
+        "href": "https://pubs.nmsu.edu/_c/C228.pdf",
+        "note": "Page 2, Table 1, bust row and footnote; page 1 limits scope to women’s fashions."
+      }
+    ],
+    "factSummaryHeading": "Paper-only source and scenario: ",
+    "factSummary": "NMSU Pattern Alteration, Guide C-228, Table 1, page 2. For a fitted garment in women's fashions, bust measurement is taken at the fullest point and the table gives 3–4 inches of ease. Its footnote says the actual ease varies with pattern instructions, fabric and preferences.\n\nA simulated design has a 36-inch bust measurement. For this exercise only, select 3.5 inches of ease. Its current sample's bust circumference is 41.5 inches, measured on the same line. A proposed target is 39.5 inches. The sample team reports excess in three samples from the same pattern version. No fabric type, seam allowances, customer preference or production approval is supplied. The exercise assumes a design lead approves a reusable pattern release, and a customer approves an individual alteration after the tailor explains it. These are simulation rules, not claims that the guide assigns approval.",
+    "taskA": {
+      "title": "Track A: patternmaker note",
+      "instruction": "Calculate the source-based range and the reduction from the sample to the selected target. Write a proposed change note for the reusable pattern. Name what related pieces must be checked and who must approve a release; do not distribute the reduction among seams as though the table specifies it."
+    },
+    "taskB": {
+      "title": "Track B: tailor note",
+      "instruction": "Calculate the same range and reduction. Draft a customer alteration note identifying what remains unknown and what must be confirmed before work. Distinguish the customer's approval from any authority to change the production pattern."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Use both shared checks and both checks for your selected track.",
+    "rubricItems": [
+      "Both: Calculate 36 + 3 to 4 = 39–40 inches, with 39.5 as the simulated choice.",
+      "Both: Calculate 41.5 − 39.5 = 2 inches total and flag that the table cannot prove individual fit.",
+      "Track A: Identify related pattern pieces and fitting review; do not invent allocation.",
+      "Track A: Mark the design lead's release approval as pending under this scenario.",
+      "Track B: Identify customer preference and seam allowance as unknown before work.",
+      "Track B: Seek customer approval for the individual change; do not revise the master pattern."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "The table gives a 39–40 inch range from 36 plus 3–4 inches; the simulation selects 39.5. I propose reducing the 41.5-inch sample by 2 inches overall to reach the target. This does not establish an individual's fit. I would check front and back bodice pieces and joined seams, if present, and arrange a new fitting; the table assigns no seam distribution. The simulated design lead must approve the revised pattern before release; until then the current version remains in use.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "For the paper scenario, 36 plus 3–4 inches gives 39–40, and the selected target is 39.5; 41.5 minus 39.5 is a 2-inch total difference. This range alone cannot prove fit for a customer. I would record the proposed individual alteration, check the customer's preferences and actual seam allowance, and obtain the customer's agreement before work. I would not change the master production pattern or claim this table specifies how the reduction is distributed."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Choose the tool for the decision you are making now. You do not need to complete both tests.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore six interest dimensions and the activities you want to investigate.",
+        "purposeHint": "Use when you are still choosing a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on how you prefer to work and the conditions that matter.",
+        "purposeHint": "Use when schedule, environment or work style is the question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put two careers side by side on duties and entry.",
+        "purposeHint": "Use when another occupation is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next steps",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Save your interview questions",
+        "description": "Write the work conditions and questions you want to investigate.",
+        "purposeHint": "Use when preparing to speak with an employer.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each career profile",
+    "profileLinks": [
+      {
+        "label": "Fabric and Apparel Patternmakers",
+        "href": "/en/career/jobs/fabric-and-apparel-patternmakers"
+      },
+      {
+        "label": "Tailors, Dressmakers, and Custom Sewers",
+        "href": "/en/career/jobs/tailors-dressmakers-and-custom-sewers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "Which job pays more, and what makes an offer valuable?",
+      "answer": "The national 2025 median is higher for patternmakers, while the distributions overlap. Employee compensation may include base wages and benefits; a custom business must subtract operating expenses from customer revenue. Check whether the employer recognizes pattern ownership, grading review or complex fittings in its grading and pay review, without assuming those duties cause a particular pay premium. Avoid a role that offers only repetitive tracing or stitching if you want to build the core deliverable; ask how supervised access to pattern changes or customer fittings develops. Compare same-city, same-level offers using guaranteed paid hours, benefits, overtime, costs and unpaid time."
+    },
+    {
+      "id": "education",
+      "question": "Do both jobs require a fashion degree?",
+      "answer": "The BLS typical entry classifications do not list a fashion degree for either occupation. Employers can set their own skill and education criteria, and a degree, course or paid training route has different costs. Look at the actual assignments and practical evidence expected before committing to tuition."
+    },
+    {
+      "id": "tailor-to-pattern",
+      "question": "Can a tailor become a patternmaker?",
+      "answer": "Yes, relevant fit and construction knowledge can transfer. A portfolio that demonstrates reusable piece relationships, size identification, sample feedback and controlled revisions can help show the additional production perspective. A single customer's alteration does not by itself demonstrate a verified size range."
+    },
+    {
+      "id": "pattern-to-tailor",
+      "question": "Can a patternmaker work in custom clothing?",
+      "answer": "Yes, but fitting a particular wearer adds customer communication, individual preferences and garment-specific constraints. Check whether the position also expects sewing, repairs, pricing or client appointments. Some custom professionals draft patterns as part of their work."
+    },
+    {
+      "id": "automation",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "Pattern software can store and manipulate digital pieces, and a text tool can help organize a draft note. The user must verify the measurements, piece relationships and markings, inspect fabric and fit, and obtain the organization's required approval before changing a master. A generated suggestion is not an approved release or evidence that a garment fits; no replacement percentage is established here."
+    },
+    {
+      "id": "business",
+      "question": "How do I compare a personal service with a manufacturing business?",
+      "answer": "Identify who the garment is for, what operations the business performs and where it operates. California's guide distinguishes work for a wearer from work for resale; New York's apparel registration addresses manufacturers and contractors. Neither example proves that every U.S. worker needs an individual license or that a particular business is exempt from all requirements."
+    },
+    {
+      "id": "setting",
+      "question": "Which work setting should I try first?",
+      "answer": "Choose a patternmaking assignment if you want to trace a change across pieces and sizes, or an alteration assignment if you want to discuss and solve a specific wearer's problem. The paper exercises and 30-day portfolio below let you compare the reasoning without using a real customer or garment. Then check a real opening's hours, supervision, physical setup and first substantive assignment."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work-pay",
+      "title": "Occupations, earnings and entry",
+      "links": [
+        {
+          "label": "O*NET fabric and apparel patternmakers",
+          "href": "https://www.onetonline.org/link/summary/51-6092.00",
+          "note": "Occupational tasks and work context."
+        },
+        {
+          "label": "O*NET tailors, dressmakers and custom sewers",
+          "href": "https://www.onetonline.org/link/summary/51-6052.00",
+          "note": "Occupational tasks and apprenticeship titles."
+        },
+        {
+          "label": "O*NET patternmaker national wages",
+          "href": "https://www.onetonline.org/link/localwages/51-6092.00",
+          "note": "2025 BLS OEWS five annual percentiles."
+        },
+        {
+          "label": "O*NET tailor national wages",
+          "href": "https://www.onetonline.org/link/localwages/51-6052.00",
+          "note": "2025 BLS OEWS five annual percentiles."
+        },
+        {
+          "label": "BLS occupational projections and characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "2025–2035 Table 1.2, rows 51-6092 and 51-6052."
+        },
+        {
+          "label": "BLS percentile wages",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Definition of percentiles."
+        },
+        {
+          "label": "BLS 2025 OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Survey coverage and wage definition."
+        }
+      ]
+    },
+    {
+      "id": "qualifications",
+      "title": "Registration, pay and workplace",
+      "links": [
+        {
+          "label": "California garment registration study guide",
+          "href": "https://www.dir.ca.gov/dlse/Garment/DLSE-Garment-Study-Guide-English.pdf",
+          "note": "January 2026, pages 3–4: operations and registration."
+        },
+        {
+          "label": "New York apparel industry registration",
+          "href": "https://dol.ny.gov/apparel-industry",
+          "note": "Manufacturer and contractor registration."
+        },
+        {
+          "label": "California garment work",
+          "href": "https://www.dir.ca.gov/dlse/Garment/",
+          "note": "Garment worker pay and business registration."
+        },
+        {
+          "label": "OSHA sewing ergonomics",
+          "href": "https://www.osha.gov/etools/sewing",
+          "note": "Sewing, cutting and fine-work ergonomic guidance."
+        },
+        {
+          "label": "OSHA fine work",
+          "href": "https://www.osha.gov/etools/sewing/fine-work",
+          "note": "Hand and wrist risks and practical controls."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Fitting source",
+      "links": [
+        {
+          "label": "NMSU Pattern Alteration, Guide C-228",
+          "href": "https://pubs.nmsu.edu/_c/C228.pdf",
+          "note": "Page 2, Table 1, bust row and footnote; page 1 limits scope to women’s fashions."
+        }
+      ]
+    }
+  ]
+}

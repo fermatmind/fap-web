@@ -1,0 +1,617 @@
+{
+  "pairId": "fabric-and-apparel-patternmakers-vs-patternmakers-metal-and-plastic",
+  "locale": "en",
+  "title": "Fabric and Apparel Patternmakers vs. Metal and Plastic Patternmakers: Which Pattern Fits Your Work?",
+  "shortTitle": "Apparel vs. Metal and Plastic Patternmakers",
+  "description": "Compare garment patternmaking with foundry patterns: outputs, pay, training, work conditions and two paper exercises.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A theater needs a fabric cover that fits and a stand that holds its shape. One patternmaker develops the cover's pieces and match marks; another works from technical requirements to produce a foundry pattern or template for an industrial component. Both deal with measurements and revisions, but the materials, handoffs and checks differ. Choose apparel if adjusting pieces for fit, fabric and sample sewing attracts you. Explore metal and plastic patternmaking if you want to work with drawings, casting patterns, core boxes and dimensional inspection. Actual jobs can mix tasks, and neither title tells you who can approve a change.",
+    "roleA": {
+      "badgeTitle": "Fabric and Apparel Patternmakers",
+      "riasecLabel": "Holland RAC",
+      "aliases": "Pattern designer; production pattern maker; pattern technician",
+      "keywords": "Garment pieces, notches, grading, sample fit"
+    },
+    "roleB": {
+      "badgeTitle": "Patternmakers, Metal and Plastic",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Metal patternmaker; model maker; fixture builder",
+      "keywords": "Foundry patterns, core boxes, drawings, measurement"
+    },
+    "interviewBoundaryTitle": "Which pattern would you hand over?",
+    "interviewBoundaryQuestions": [
+      "Will I revise a garment pattern after sample feedback, and who approves the next sample?",
+      "Will I make or inspect foundry patterns, and who decides what happens when a measurement differs from the drawing?"
+    ],
+    "riasecBoundaryNote": "Holland labels rank the three highest values in the six-axis FermatMind vectors. The separately stored short codes are RAC and RCA. Interests describe activities to explore, not competence, a credential or guaranteed satisfaction."
+  },
+  "topology": {
+    "title": "Two pattern cycles, one project",
+    "summary": "The imagined stage-prop project joins a fabric cover and a molded stand. Each team needs its own controlled input and review; the project lead coordinates a fit check rather than treating one pattern as approval for the other.",
+    "ariaLabel": "Two distinct pattern workflows meet at a coordinated fit check.",
+    "leftZoneTitle": "Fabric cover",
+    "leftSteps": [
+      {
+        "title": "Read the brief",
+        "detail": "Identify fabric, dimensions, fit intent and pattern revision."
+      },
+      {
+        "title": "Develop pieces",
+        "detail": "Mark grain, seams and notches; prepare a sample handoff."
+      },
+      {
+        "title": "Review and revise",
+        "detail": "Record fitting observations and submit the revision to the assigned reviewer."
+      }
+    ],
+    "centerZoneTitle": "Coordinated fit",
+    "upperBridge": {
+      "title": "Cover to project lead",
+      "line1": "Pattern revision and sample notes",
+      "line2": "Outstanding fit decisions"
+    },
+    "lowerBridge": {
+      "title": "Stand to project lead",
+      "line1": "Drawing revision and measurements",
+      "line2": "Disposition and release status"
+    },
+    "rightZoneTitle": "Foundry pattern",
+    "rightSteps": [
+      {
+        "title": "Read the drawing",
+        "detail": "Identify dimensions, tolerance, materials and current revision."
+      },
+      {
+        "title": "Prepare the pattern",
+        "detail": "Lay out or assemble the pattern and document the work."
+      },
+      {
+        "title": "Check and route",
+        "detail": "Record measurements and send discrepancies for authorized disposition."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the shared title",
+    "summary": "Read across the outputs, decisions and conditions before choosing a training path. Four rows are visible first; expand for tools, entry, authority and progression.",
+    "roleAColumn": "Fabric and Apparel Patternmakers",
+    "roleBColumn": "Patternmakers, Metal and Plastic",
+    "expandButtonLabel": "Show 4 more: Tools, entry, authority and progression",
+    "collapseButtonLabel": "Hide tools, entry, authority and progression",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Main output",
+        "roleA": "A set of pattern pieces or a master layout carries sizes, seam information and matching points into sample sewing or cutting. Changes respond to a garment brief and observed fit; the exact handoff depends on the organization.",
+        "roleB": "A foundry pattern, core box or match plate gives a production team a physical reference for making castings. The worker may lay out, machine, fit and assemble parts as specified in the drawing and job instructions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "Where the work goes",
+        "roleA": "Apparel manufacturers, design teams and sample operations can use patterns for a production run, a new style or a revision. A technical designer and sample sewer may handle related steps under a different job title.",
+        "roleB": "Foundries and manufacturing shops can use patterns for casting work, repair or new tooling. A model maker or fixture builder title can cover a different assignment, so inspect the actual product and deliverable.",
+        "defaultVisible": true
+      },
+      {
+        "id": "decisions",
+        "dimension": "Decision and handoff",
+        "roleA": "A patternmaker compares the pattern with the design, size specification and sample comments. A notch or seam change must be communicated across affected pieces. The person responsible for design or fit signs off according to the team’s process.",
+        "roleB": "A patternmaker reads the current drawing and records how the pattern or feature measures. A discrepancy requires the designated quality or engineering decision; measuring a part is not the same as granting a deviation or releasing it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Work environment and costs",
+        "roleA": "A pattern table or computer can be paired with sample-room discussions and repeated fit revisions. Sitting over detailed work, deadlines and feedback that changes a piece can be frustrating. Check whether the job includes factory visits, overtime or standing.",
+        "roleB": "The work can involve a shop environment, standing, materials and equipment alongside drawing review. Shop schedules and the physical task are employer-specific. Ask about protective equipment, training, shift arrangements and the amount of bench work versus inspection.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Paper or digital patterns, a measuring tape, rulers, seam allowances, grainlines and notches help connect pieces to the sample. Pattern CAD may help revise or grade sizes, but a digital file does not prove the sample fits.",
+        "roleB": "Drawings, measuring instruments, patterns, core boxes and match plates connect a design with casting work. Layout and machining equipment depend on the assignment. A measurement has meaning only alongside the correct feature, units, method and tolerance.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and transition",
+        "roleA": "A portfolio can show pattern construction, grading and the reasoning behind a sample revision. Training may come through a program, a job or both. Compare tuition and paid practice rather than assuming that a fashion degree is required by every employer.",
+        "roleB": "Drawing reading, measurement, materials and supervised shop experience are relevant. A training program or employer pathway can provide instruction; check its actual equipment, supervision and pay. Transferable precision does not replace instruction for a particular process.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Review and responsibility",
+        "roleA": "The maker may prepare a change, but the employer determines who accepts fit, approves the version and authorizes cutting. Record the piece identifier and revision to prevent an old pattern reaching the next team.",
+        "roleB": "A measurement record should identify the feature, reference and instrument. Quality or engineering personnel decide the disposition when assigned that authority. A person making the pattern should not infer permission to change a dimension from a calculation alone.",
+        "defaultVisible": false
+      },
+      {
+        "id": "friction",
+        "dimension": "What makes progression hard",
+        "roleA": "A new worker confined to tracing may have little exposure to fit, material behavior or grading decisions. Ask for a route to supervised pattern revisions and feedback, not only production volume. Design cycles and rework can make a good-looking first draft insufficient.",
+        "roleB": "A worker who only repeats one setup may have limited chances to read the full drawing or learn inspection. Ask how training covers drawing interpretation, pattern assembly and safe operation. A close measurement can still need a formal decision if it exceeds a limit.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A cover and a stand: a simulated handoff",
+    "summary": "A theater project needs a fabric cover and an industrial stand. This is a teaching scenario, not an actual employer procedure or proof that the two roles share an employer.",
+    "triggerLabel": "The issue: ",
+    "triggerBody": "The cover pattern has a mismatch between two notch marks. The stand pattern has a recorded dimension outside its stated limit. Both teams need the current reference before the project lead schedules a combined fit check.",
+    "triggerCaveat": "The measurements and roles in this example are simulated. A real team determines its own authority, method, documentation and release criteria.",
+    "rows": [
+      {
+        "stage": "Resolve the cover",
+        "roleLabel": "Apparel patternmaker",
+        "tone": "roleA",
+        "verifiedFacts": "Two pattern notches do not align in the simulated record.",
+        "openGaps": "The intended seam, current version and sample fitting outcome are not yet confirmed.",
+        "actionAndApproval": "Compare the pieces and specification, document a proposed change and send it to the assigned fit reviewer; the sample sewing team uses the released revision."
+      },
+      {
+        "stage": "Review the stand",
+        "roleLabel": "Metal and plastic patternmaker",
+        "tone": "roleB",
+        "verifiedFacts": "The simulated dimensional record differs from its stated limit.",
+        "openGaps": "Instrument, method, uncertainty and current drawing revision require confirmation.",
+        "actionAndApproval": "Record the measurement and reference; the authorized quality or engineering lead decides whether to remeasure, correct or disposition the discrepancy."
+      },
+      {
+        "stage": "Coordinate fit",
+        "roleLabel": "Project lead",
+        "tone": "roleA",
+        "verifiedFacts": "Both teams have a documented open issue and a reference to the affected version.",
+        "openGaps": "Neither a successful sample fit nor industrial release can be assumed.",
+        "actionAndApproval": "Schedule a combined fit check only after the assigned reviewers record decisions and the teams identify which released revisions will be used."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the loop",
+    "recoveryAcceptanceCriteria": "The cover handoff names matching piece versions and the fit decision; the stand record names the verified drawing, measurement and authorized disposition. The lead can trace both items before a combined check is scheduled.",
+    "defenseLayerNote": "A proposed correction, a measurement and an approval are different records. Neither worker receives the other team’s release authority merely by participating in the project."
+  },
+  "payAndCerts": {
+    "title": "Pay and entry: compare the whole offer",
+    "summary": "National distributions are useful context, while a training route and the actual job determine your cash flow. Business registration and an individual credential are different things.",
+    "salaryHeading": "What the national numbers can and cannot tell you",
+    "salaryBody": "The 2025 BLS OEWS annual wage estimates reproduced by O*NET describe two separate exact occupations in the same national market and year. For fabric and apparel patternmakers the 10th, 25th, median, 75th and 90th percentiles are $33,790, $42,620, $62,750, $93,930 and $123,540. For metal and plastic patternmakers they are $42,460, $49,070, $58,000, $69,960 and $82,590. The apparel median is $4,750 higher, but its lower tenth is below the industrial lower tenth and its upper quartile exceeds the industrial upper tenth. These distributions overlap; they do not predict an individual offer or establish why workers earn different amounts. OEWS covers employees and straight-time gross wages, excluding overtime premiums and benefits.\n\nA written offer may specify hourly or salaried base pay and, where offered, overtime, shift differentials, bonuses or other payments. The mix is employer-specific. Pattern responsibilities, training and review authority can be useful questions for a pay-grade discussion, but the statistics do not prove that any particular skill causes a higher ceiling. Compare access to grading and fitting on one side and drawing interpretation, layout or inspection on the other. A job limited to copying or one repetitive operation can leave less opportunity to demonstrate the core work you want.\n\nCompare offers in the same city and at similar experience and responsibility. Convert the guaranteed base using realistic paid hours and weeks; list overtime and discretionary bonuses separately. Add benefits, commute, tools and training costs, then account for tuition after grants, living expenses, borrowing and wages during study. Both routes can include paid training or a course, depending on the actual opportunity. At year five, compare cumulative earnings less education and borrowing costs using your own schedule rather than assuming either route has a fixed break-even.",
+    "certs": [
+      {
+        "name": "California garment business registration",
+        "officialScope": "California requires covered garment manufacturers and contractors to register; its published guidance defines covered business activities.",
+        "workplaceBoundary": "This is a business registration, not a personal patternmaking license. Its existence does not answer whether another occupation or jurisdiction requires a separate qualification.",
+        "verificationTips": "Check the business activity and current DIR verification system for the actual employer.",
+        "officialLinks": [
+          {
+            "label": "California garment registration",
+            "href": "https://www.dir.ca.gov/dlse/Garment-Manufacturing/faq.html",
+            "note": "Covered garment businesses."
+          }
+        ]
+      },
+      {
+        "name": "New York apparel business registration",
+        "officialScope": "New York requires apparel manufacturers and contractors to register annually for covered garment production.",
+        "workplaceBoundary": "The certificate applies to the covered firm. Do not describe it as a universal individual license for either occupation.",
+        "verificationTips": "Check the state guidance and the actual business registration and work location.",
+        "officialLinks": [
+          {
+            "label": "New York apparel registration",
+            "href": "https://dol.ny.gov/apparel-industry",
+            "note": "Manufacturer and contractor registration."
+          }
+        ]
+      },
+      {
+        "name": "Training and employer credentials",
+        "officialScope": "O*NET describes the occupations and their work activities; an employer can set its own training or competency requirements for a particular job.",
+        "workplaceBoundary": "A course certificate or portfolio is evidence of training or work samples, not automatically a legal license or permission to operate equipment.",
+        "verificationTips": "Confirm program cost, supervised practice, actual job requirements and any state or local rules for the work.",
+        "officialLinks": [
+          {
+            "label": "O*NET fabric and apparel patternmakers",
+            "href": "https://www.onetonline.org/link/summary/51-6092.00",
+            "note": "Occupation definition and tasks."
+          },
+          {
+            "label": "O*NET metal and plastic patternmakers",
+            "href": "https://www.onetonline.org/link/summary/51-4062.00",
+            "note": "Foundry patterns and tasks."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four practical offer questions",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay",
+        "question": "Which hours, overtime, shift payments and bonuses are guaranteed in writing?"
+      },
+      {
+        "label": "Progression",
+        "question": "Which pattern, fit or inspection responsibilities are included in the grade review?"
+      },
+      {
+        "label": "Core work",
+        "question": "When can a new worker practice a supervised revision or inspection rather than only repeat one operation?"
+      },
+      {
+        "label": "Comparable offers",
+        "question": "What are paid weeks, benefits, commute and training costs for each local offer?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day work sample",
+    "summary": "Choose one track. The four distinct artifacts use public sources and paper or an offline document. No machine, account, cutting or foundry work is required. They are learning samples, not credentials or evidence of a real approved part.",
+    "tracks": [
+      {
+        "id": "apparel",
+        "title": "Fabric and apparel",
+        "badge": "Fabric and apparel track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "anatomy and handoff map.: Use O*NET's occupation tasks to draw a one-page flow from pattern information to sample and revision. Label at least three artifacts and two information handoffs; mark which decisions depend on an employer's actual assignment. A reviewer can trace every occupational task back to O*NET."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "sizing comparison.: Use the Pattern Emporium adult centimeter chart. Make a three-row table comparing AU 8 and 10 bust, waist and hip lower and upper endpoints. Show each calculation and note that these are body dimensions, not finished garment measurements. Completion means all six differences can be recalculated and the company-specific scope is clear."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "simulated pattern revision ticket.: Invent a sample-fitting note for a sleeve and sketch an annotated paper pattern piece with a grainline, notch and seam allowance identified as assumptions. Use O*NET's tasks as the source for the role context. Show version, issue, proposed correction, unknown fit evidence and a named role for review. Do not claim the paper sketch has been fitted or approved."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "production handoff packet.: Combine a one-page cutting and sewing handoff checklist with an issue log for the hypothetical sleeve. Include matching notches, piece version, fabric direction, a question about ease and an unresolved approval box. Compare it to the O*NET task list and your week 3 revision. Completion means a reader can identify what to check and what has not been decided without assuming a garment exists."
+          }
+        ]
+      },
+      {
+        "id": "foundry",
+        "title": "Metal and plastic foundry patterns",
+        "badge": "Metal and plastic foundry patterns track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "foundry pattern work map.: Use O*NET's occupation tasks to map the connection among pattern, core box and match plate. Produce a one-page glossary with three role-specific outputs and a separate field for questions about local authority. A reviewer can identify which statements O*NET supports."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "drawing-symbol key.: Use the DOE handbook Figure 6, PDF page 87 and surrounding text. Make a symbol key for three named geometric characteristics; copy the names and identify the handbook and page. Keep the source's training context and avoid treating this 1993 handbook as the governing drawing standard for a real job."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "tolerance stack explanation.: Use DOE Figure 8 and explanation, PDF page 89. Reproduce the arithmetic explaining how three 1.1-inch maximum steps yield 3.3 inches against a 3.1-inch maximum overall dimension. Explain the conflict in two sentences and identify the designer's alternative resolutions from the source. This is a paper reading exercise, not a design release."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "inspection handoff record.: Use DOE Figure 11 and answers, PDF pages 93–94. Create an inspection record with reference, nominal length, limits, an explicitly simulated reading of your choice and calculated deviation. Include fields for measurement method, uncertainty, current drawing revision and authorized disposition. Completion means another reader can recalculate your figures and distinguish an unknown disposition from a released part."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Mark the skills you want to practice and the conditions you can sustain separately. Neither list scores your suitability. Use an interview to clarify the specific job, rather than assuming that a title fixes the workday.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "fit",
+        "track": "roleA",
+        "label": "Read a fit revision",
+        "summary": "Trace a sample comment back to affected pattern pieces and identify what remains unconfirmed.",
+        "interviewQuestions": [
+          "Who gives feedback on a first pattern revision?"
+        ]
+      },
+      {
+        "id": "grade",
+        "track": "roleA",
+        "label": "Compare sizes",
+        "summary": "Record a body-size increment and distinguish it from a garment grading rule.",
+        "interviewQuestions": [
+          "How are grading rules and sample fit checked?"
+        ]
+      },
+      {
+        "id": "drawing",
+        "track": "roleB",
+        "label": "Read a drawing",
+        "summary": "Identify the feature, dimension and tolerance before comparing a measurement.",
+        "interviewQuestions": [
+          "How is a new worker taught the shop drawing conventions?"
+        ]
+      },
+      {
+        "id": "record",
+        "track": "roleB",
+        "label": "Document an inspection",
+        "summary": "Keep the instrument, units, revision and proposed disposition separate.",
+        "interviewQuestions": [
+          "Who reviews the inspection record and decides disposition?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "sample",
+        "track": "roleA",
+        "label": "Sample-room feedback",
+        "summary": "Consider repeated changes, sitting at a pattern table and communication with a sample team.",
+        "interviewQuestions": [
+          "How are revisions scheduled when sample feedback arrives late?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "track": "roleA",
+        "label": "Production calendar",
+        "summary": "A style deadline can affect work and rework. Check the particular schedule and paid hours.",
+        "interviewQuestions": [
+          "How are extra hours and changes in workload handled?"
+        ]
+      },
+      {
+        "id": "shop",
+        "track": "roleB",
+        "label": "Shop setting",
+        "summary": "Consider standing, noise, equipment, protective measures and supervised training for the actual assignment.",
+        "interviewQuestions": [
+          "What equipment and physical tasks are involved in the first months?"
+        ]
+      },
+      {
+        "id": "shift",
+        "track": "roleB",
+        "label": "Shift and inspection timing",
+        "summary": "A shop may schedule production and inspection differently from a design room.",
+        "interviewQuestions": [
+          "Which shift applies and how are its premiums calculated?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring a posting and ask which deliverable, current reference and first supervised assignment it includes."
+    ],
+    "crossTrackNote": "Care with dimensions, revision control and clear handoffs transfer. Fabric behavior, fit, foundry processes and measurement methods need their own practice.",
+    "offlinePrintHint": "Save the questions or print this list before an interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a garment size comparison or drawing check",
+    "summary": "Choose one track for a five-minute paper exercise. The published chart and DOE drawing are real, but all work records are simulated. Use paper only; no login, equipment or fabrication is needed.",
+    "publicLinksHeading": "Public sources: ",
+    "publicLinks": [
+      {
+        "label": "Pattern Emporium adult size chart",
+        "href": "https://patternemporium.com/pages/sizing-chart",
+        "note": "Adult body measurements, centimeters, AU sizes 8 and 10."
+      },
+      {
+        "label": "DOE Figure 11 and answer page",
+        "href": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1016-93_VOL2.pdf#page=93",
+        "note": "PDF pages 93–94; Example 3."
+      }
+    ],
+    "factSummaryHeading": "Paper-only facts: ",
+    "factSummary": "The chart labels body measurements in centimeters. AU 8 has bust 80–84, waist 65–69, hip 90–94; AU 10 has bust 85–89, waist 70–74, hip 95–99. The chart is company-specific, not finished garment dimensions.\n\nThe DOE cylinder drawing has a nominal length of 4.1 inches, tolerance ±0.05 inch, giving 4.05 to 4.15 inches. The separate cylindricity callout cannot be evaluated from length. For this exercise only, the inspection record says 4.16 inches; no actual part was measured.",
+    "taskA": {
+      "title": "Track A: size comparison",
+      "instruction": "Compare corresponding endpoints from AU size 8 to 10. Write the change for bust, waist and hip, a proposed grading note, and two things to confirm before changing the pattern. Explain why a body-size increment alone is not an approved pattern alteration."
+    },
+    "taskB": {
+      "title": "Track B: drawing note",
+      "instruction": "Calculate the simulated deviation from nominal and distance above the upper length limit. Write a note for the quality lead identifying the drawing, measurement, unresolved questions and who can decide disposition. Do not infer cylindricity from length."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Use both shared checks and both checks for your selected track.",
+    "rubricItems": [
+      "Both: Preserve source identity, units and the simulation boundary.",
+      "Both: State an actionable handoff and an unresolved item without inventing approval.",
+      "Track A: Calculate all three corresponding body-size increments correctly.",
+      "Track A: Distinguish body measurements from pattern grading and fit.",
+      "Track B: Calculate nominal deviation and distance above the upper limit correctly.",
+      "Track B: Separate the length comparison from full inspection and authorized disposition."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "The Pattern Emporium chart gives AU 8 and AU 10 body measurements in centimeters. Each corresponding bust, waist and hip endpoint increases by 5 cm. I would note this as a body-size increment for a proposed grading discussion, not automatically distribute 5 cm across pattern pieces. Before altering any pattern, confirm the style's grading rules, intended ease and seam allowances with the technical-design lead. A sample fitting and the assigned reviewer's approval would be needed under the team's process; this table alone cannot establish fit or authorize release.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "DOE Figure 11 gives a 4.1-inch nominal cylinder length with a ±0.05-inch limit: 4.05–4.15 inches. Our simulated 4.16-inch reading is +0.06 inch from nominal and 0.01 inch above the upper limit. I would record the drawing reference, unit, reading and calculation for the quality lead, then ask for the measurement method, equipment, uncertainty and current drawing revision. Length alone cannot establish cylindricity or overall conformity. The person authorized by the employer must decide disposition before release; the exercise itself grants no approval authority.\n"
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Choose the tool for the decision you are making now. You do not need to complete both tests.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore six interest dimensions and the activities you want to investigate.",
+        "purposeHint": "Use when you are still choosing a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on how you prefer to work and the conditions that matter.",
+        "purposeHint": "Use when schedule, environment or work style is the question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put two careers side by side on duties and entry.",
+        "purposeHint": "Use when another occupation is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next steps",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Save your interview questions",
+        "description": "Write the work conditions and questions you want to investigate.",
+        "purposeHint": "Use when preparing to speak with an employer.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each career profile",
+    "profileLinks": [
+      {
+        "label": "Fabric and Apparel Patternmakers",
+        "href": "/en/career/jobs/fabric-and-apparel-patternmakers"
+      },
+      {
+        "label": "Patternmakers, Metal and Plastic",
+        "href": "/en/career/jobs/patternmakers-metal-and-plastic"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "Which patternmaker earns more, and how should I compare offers?",
+      "answer": "The national 2025 apparel median is $62,750 and the metal and plastic median is $58,000, but their distributions overlap and do not rank two local offers. A written offer may contain hourly or salary base, overtime, shift premiums or variable payments; determine what is guaranteed. For grade and raise discussions, ask whether the employer evaluates grading and fit responsibilities or drawing, pattern assembly and inspection duties. These are useful questions, not a proven formula for the earnings ceiling. Avoid a position that keeps you indefinitely on tracing or one repetitive operation without supervised access to the work you want. For same-city, similar-level offers, calculate base pay from realistic paid hours and weeks and list benefits, bonuses, commute, tuition and other costs separately."
+    },
+    {
+      "id": "entry",
+      "question": "Do I need a fashion or engineering degree?",
+      "answer": "Not necessarily: the requirement belongs to the actual employer and training route. A portfolio that explains a garment revision can demonstrate relevant apparel work; a drawing and inspection sample can show attention to industrial dimensions. A course can be valuable if it offers relevant feedback, but compare its net tuition, materials, travel and paid experience with a supervised employer pathway. Familiarity with one material does not establish competence with another, and safe equipment use requires actual instruction and authorization."
+    },
+    {
+      "id": "licensing",
+      "question": "Does a patternmaker need a license?",
+      "answer": "Check the work and jurisdiction rather than treating an employer registration as an individual license. California registers covered garment manufacturing businesses, and New York registers apparel manufacturers and contractors. Those two examples identify obligations on covered businesses; they do not establish a nationwide rule for every individual, workplace or activity. An employer may also require training or demonstrate competence for particular work. Verify the current state and local requirements and the job duties before relying on any certificate."
+    },
+    {
+      "id": "transfer",
+      "question": "Can an apparel patternmaker move into industrial patternmaking?",
+      "answer": "Yes, with training in the new materials, drawings and processes. Both roles depend on careful measurement, readable revisions and communicating a change. An apparel worker would need to learn the target shop’s drawing conventions, tolerance interpretation and foundry pattern workflow; an industrial worker entering apparel needs practice with fit, fabric behavior, grading and sample feedback. A paper sample is a useful conversation starter, not a replacement for supervised production experience."
+    },
+    {
+      "id": "size",
+      "question": "Does a size chart tell me how to grade a pattern?",
+      "answer": "No. A body-size chart shows the measurements associated with a named size system, while grading changes pattern pieces according to a defined rule. The amount and location of a change depend on the garment, ease, seam construction and fit intent. Compare corresponding chart measurements first, then ask for the style’s actual grade rules and sample review. A size number is not a universal dimension across companies."
+    },
+    {
+      "id": "tolerance",
+      "question": "Is any measurement outside a tolerance automatically a final rejection?",
+      "answer": "A reading outside the specified length limit is a reason to document and route the issue, not proof that the entire item has been formally rejected. Verify the current drawing, the feature, instrument, measurement method and uncertainty. The responsible quality or engineering person decides the disposition under the organization’s process. The DOE cylinder exercise also has a separate cylindricity requirement that a single length reading cannot verify."
+    },
+    {
+      "id": "automation",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "Pattern software can help store and revise geometry or apply specified grading rules; digital drawing and inspection records can organize dimensions and revision information. A text tool may draft a note for a person to check. A patternmaker still verifies the input, material, sample or measurement, and the assigned reviewer decides fit or disposition. A generated note does not prove a physical sample was inspected, and an employer’s rules determine what information may enter a tool. No replacement percentage follows from these workflow examples."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work-pay",
+      "title": "Occupation and wages",
+      "links": [
+        {
+          "label": "O*NET fabric and apparel patternmakers",
+          "href": "https://www.onetonline.org/link/summary/51-6092.00",
+          "note": "Occupation definition and tasks."
+        },
+        {
+          "label": "O*NET metal and plastic patternmakers",
+          "href": "https://www.onetonline.org/link/summary/51-4062.00",
+          "note": "Foundry patterns and tasks."
+        },
+        {
+          "label": "2025 national apparel wages",
+          "href": "https://www.onetonline.org/link/localwages/51-6092.00",
+          "note": "OEWS annual percentiles."
+        },
+        {
+          "label": "2025 national metal and plastic wages",
+          "href": "https://www.onetonline.org/link/localwages/51-4062.00",
+          "note": "OEWS annual percentiles."
+        },
+        {
+          "label": "BLS percentile explanation",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentile interpretation."
+        },
+        {
+          "label": "BLS May 2025 survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Straight-time gross wages, exclusions and employee coverage."
+        }
+      ]
+    },
+    {
+      "id": "qualification",
+      "title": "Registration and entry",
+      "links": [
+        {
+          "label": "California garment registration",
+          "href": "https://www.dir.ca.gov/dlse/Garment-Manufacturing/faq.html",
+          "note": "Covered garment businesses."
+        },
+        {
+          "label": "New York apparel registration",
+          "href": "https://dol.ny.gov/apparel-industry",
+          "note": "Manufacturer and contractor registration."
+        },
+        {
+          "label": "California registration index",
+          "href": "https://www.dir.ca.gov/permits-licenses-certifications.html",
+          "note": "Business registration listing."
+        },
+        {
+          "label": "BLS occupation characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "National occupational table."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Public practice materials",
+      "links": [
+        {
+          "label": "Pattern Emporium sizing chart",
+          "href": "https://patternemporium.com/pages/sizing-chart",
+          "note": "Adult body measurements and company-specific size guidance."
+        },
+        {
+          "label": "DOE engineering drawings handbook",
+          "href": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1016-93_VOL2.pdf#page=93",
+          "note": "1993, Figure 11 and answer on the following PDF page."
+        }
+      ]
+    }
+  ]
+}

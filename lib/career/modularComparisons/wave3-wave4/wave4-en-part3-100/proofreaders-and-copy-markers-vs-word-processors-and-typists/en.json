@@ -1,0 +1,578 @@
+{
+  "pairId": "proofreaders-and-copy-markers-vs-word-processors-and-typists",
+  "locale": "en",
+  "title": "Proofreader vs. Word Processor: Check the Proof or Produce the File?",
+  "description": "Compare proofreading and word processing by document ownership, deadlines, pay, qualifications and sample work.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A report is due for an editor’s review this afternoon. Its draft says one salary figure, the source table says another, and two instructions disagree about the review time. A proofreader can mark the mismatch and send a query; a word processor can prepare the editable file and preserve the unresolved issue in the handoff. Neither should invent the editor’s decision.\n\nProofreaders and copy markers compare proofs against source material and mark errors or queries. Word processors and typists produce, format and route documents from drafts, recordings or other material. Both check accuracy, and a single job can combine duties. The useful question is whether you want primary ownership of the proof and correction list or of the production-ready file and its version history. The actual role, employer and deadline determine where those responsibilities meet.\n\nIn book and journal production, a proofreader can compare a proof and the supplied manuscript; a later pass checks whether marks were implemented. In legal document services, a published Latham & Watkins job description includes checking revisions and conversions, house style and redlines in Word and Acrobat. These examples show possible employers and work objects, not duties shared by every vacancy.",
+    "roleA": {
+      "badgeTitle": "Proofreaders and Copy Markers",
+      "riasecLabel": "Holland CAI",
+      "aliases": "Proofreader, copy marker, proofer",
+      "keywords": "Proof comparison, markup, source queries, revisions"
+    },
+    "roleB": {
+      "badgeTitle": "Word Processors and Typists",
+      "riasecLabel": "Holland CRA",
+      "aliases": "Word processor, typist, keyboard specialist",
+      "keywords": "Transcription, styles, file versions, document handoff"
+    },
+    "interviewBoundaryTitle": "Ask what the role owns",
+    "interviewBoundaryQuestions": [
+      "Who approves a substantive correction when a proof and source conflict?",
+      "Who supplies the template and confirms which version is ready to deliver?"
+    ],
+    "riasecBoundaryNote": "Holland CAI and CRA are the top three interest-vector dimensions in the FermatMind career data. O*NET displays shorter codes CA and C, respectively. Interest codes describe work interests, not demonstrated editing or keyboarding skill."
+  },
+  "topology": {
+    "title": "Two ways through a document queue",
+    "summary": "A shared document can pass through both roles; a title alone does not assign final approval.",
+    "ariaLabel": "Three proofreading steps and three word-processing steps connected by source and version handoffs.",
+    "leftZoneTitle": "Proofreader",
+    "leftSteps": [
+      {
+        "title": "Compare",
+        "detail": "Compare the proof with the supplied source and the team’s style rules."
+      },
+      {
+        "title": "Mark",
+        "detail": "Identify clear errors separately from questions that need an editor’s decision."
+      },
+      {
+        "title": "Verify",
+        "detail": "Check a later proof against the resolved change list and report anything still open."
+      }
+    ],
+    "centerZoneTitle": "Shared document",
+    "upperBridge": {
+      "title": "Inputs",
+      "line1": "Source and draft proof",
+      "line2": "Template and production instructions"
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "Editor or content owner decides disputed meaning",
+      "line2": "Production handoff names the version and open items"
+    },
+    "rightZoneTitle": "Word processor",
+    "rightSteps": [
+      {
+        "title": "Prepare",
+        "detail": "Build an editable file from the supplied copy using assigned structure and style."
+      },
+      {
+        "title": "Check",
+        "detail": "Review transcription, formatting, filenames and the instructions received."
+      },
+      {
+        "title": "Route",
+        "detail": "Send the identified version and unresolved questions to the assigned recipient."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the proof, the file and the workday",
+    "summary": "The same document can contain work for both roles, with different handoffs.",
+    "roleAColumn": "Proofreader",
+    "roleBColumn": "Word processor",
+    "expandButtonLabel": "Show 3 more rows: entry, requirements and transition",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Primary deliverable",
+        "roleA": "A marked proof, correction list or second-pass check makes discrepancies visible to an editor or production team. A proofreader can confirm that a known source was copied correctly, but a disputed source or unapproved rewrite belongs with the person authorized to decide it. Ask whether the employer expects proofreading, copyediting or both.",
+        "roleB": "A formatted editable document, correctly named file or prepared correspondence is the central deliverable. Typing and transcription may be combined with template use, document assembly and routing. A producer checks the output but does not automatically own a substantive content decision. Ask whether the position also includes reception, data entry or other office work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools at the desk",
+        "roleA": "A proof may arrive as an annotated PDF, printed page or editable file. Comparison views, comments and an agreed style guide support consistent marking. The format of the source and the channel for queries matter: the reader needs to know which source is authoritative and who can settle a conflict. A law-firm document-services description names redlines, tracked changes and house style as tools for checking revisions and formatting; the firm’s instructions and client confidentiality rules govern actual work.",
+        "roleB": "A word processor may use word-processing software, styles, templates, accessibility features, document-management systems and tracked revisions. The important result is a usable file with a reproducible structure, not a decorative layout that hides a changed meaning. Ask how versions are named and how a recipient identifies the latest approved file. A business office may receive a report with headings, a list and a table; building the supplied structure is different from rewriting the underlying facts. Digital.gov recommends a logical heading hierarchy and clear lists for readable government documents.",
+        "defaultVisible": true
+      },
+      {
+        "id": "accuracy",
+        "dimension": "What accuracy means",
+        "roleA": "Compare spelling, punctuation, figures and placement with the approved material, then separate objective mismatches from questions needing context. A figure in a source is evidence for a correction only when the source, measure and period match. A proofreader should not silently settle two incompatible instructions.",
+        "roleB": "Reproduce supplied text and formatting instructions accurately, apply the designated document structure, and check the delivered file against its input. When the inputs conflict, leave a visible question for the designated owner rather than choosing the more convenient value. Speed is useful only alongside an agreed accuracy standard.",
+        "defaultVisible": true
+      },
+      {
+        "id": "pressure",
+        "dimension": "Deadline and work cost",
+        "roleA": "Late corrections can force another proof and shorten the time available for review. The job may involve long periods of focused reading and frequent interruptions near release. Ask how many passes are budgeted, how urgent changes are prioritized, and whether the person marking the proof can ask for clarification. A book proof, legal document conversion and business report may have different review windows and confidentiality constraints, so ask to see an anonymized example of the team’s normal pass.",
+        "roleB": "A queue can contain many short requests, competing deadlines and documents with different templates. Repetitive keyboard work and screen time are practical costs; a role can also be interrupted by other administrative requests. Ask how the team prioritizes work, handles ergonomics and accounts for time spent on rework.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Evidence at entry",
+        "roleA": "An employer may ask for a proofreading sample, familiarity with a particular style or experience with marked-up proofs. A degree can help for some positions, but an individual vacancy defines the requirement. Prepare a short evidence-based correction list and show which items you would send back as questions.",
+        "roleB": "An employer may assess typing, document production, transcription or software skills. Some state government classifications specify a typing certificate; a private job may use a different assessment. Build a sample using an ordinary template, visible headings, a revision history and a clear handoff, while keeping real client information private.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Hiring requirements",
+        "roleA": "California’s state proofreader examination gives one public-sector example of classification-specific entry requirements; it does not establish a professional license for every U.S. proofreader. Check the actual job announcement and current agency rules, including whether an advertised exam creates eligibility rather than a job offer.",
+        "roleB": "California CalHR describes a typing certificate for specified state clerical classifications. New York State Civil Service says its keyboard performance test is no longer required for appointment as of July 2025; a specific vacancy can describe its own qualifications. These public-employer examples are not universal state licensing rules.",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "Moving between roles",
+        "roleA": "A proofreader can show a record of source checks and thoughtful queries when applying for document production. To demonstrate the other side, add a properly structured editable file and explain version control. Editing authority or client contacts do not automatically transfer between employers.",
+        "roleB": "A word processor can show accurate reproduction and orderly version history when applying to proofread. Add a marked proof comparing a source and a draft, distinguish correction from question, and explain how a later proof would be checked. Typing speed alone does not demonstrate editorial judgment.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A report with a wrong figure and conflicting instructions",
+    "summary": "The table is public; the draft, times and participants below are invented for a paper exercise.",
+    "triggerLabel": "Shared packet: ",
+    "triggerBody": "A simulated draft says the May 2025 U.S. proofreader median is $51,210. The cited O*NET table shows $51,120. One simulated routing note requests editor review at 3 p.m.; another requests 5 p.m. The production coordinator receives the draft and routes content questions to the editor.",
+    "triggerCaveat": "The correction is supported by the named national median source; neither note establishes which review time the editor approved.",
+    "rows": [
+      {
+        "stage": "Proof comparison",
+        "roleLabel": "Proofreader",
+        "tone": "roleA",
+        "verifiedFacts": "The draft’s $51,210 conflicts with the source table’s $51,120 median for the stated occupation and year.",
+        "openGaps": "The two review-time notes disagree, and the packet does not identify an approved time.",
+        "actionAndApproval": "Mark the source-backed figure for correction and ask the coordinator to send the timing query to the editor. The editor’s decision is not supplied."
+      },
+      {
+        "stage": "File preparation",
+        "roleLabel": "Word processor",
+        "tone": "roleB",
+        "verifiedFacts": "The same draft contains a source mismatch and two competing review instructions.",
+        "openGaps": "Formatting the file cannot resolve the approval time, and no editor has approved a final version.",
+        "actionAndApproval": "Prepare a clearly named draft, preserve the outstanding questions in the handoff and send it to the coordinator. Do not present the file as approved or select a review time."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A clean handoff is not approval",
+    "recoveryAcceptanceCriteria": "The simulated coordinator receives a source-backed figure issue, the unresolved 3 p.m./5 p.m. conflict and an identified draft version. The editor remains the decision owner; no reader declares a time or a final approved document.",
+    "defenseLayerNote": "A source-backed correction, a production file and editorial approval are separate deliverables."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and public hiring examples",
+    "summary": "Compare national employee wages with the actual employment arrangement and the requirements of the vacancy.",
+    "salaryHeading": "The medians are close, while the ranges differ",
+    "salaryBody": "The word-processor 10th percentile exceeds the proofreader 10th percentile, while the proofreader 90th percentile exceeds the word-processor 90th percentile. May 2025 OEWS national annual estimates at the 10th, 25th, 50th, 75th and 90th percentiles were $34,510, $41,170, $51,120, $62,390 and $79,290 for proofreaders and copy markers, versus $36,810, $40,800, $49,280, $57,670 and $65,150 for word processors and typists. The median difference is $1,840. These are wage-and-salary employee estimates, not freelance revenue; OEWS wages exclude overtime premiums and employer benefits. Percentiles describe groups at one date, not the route or expected earnings of an individual.\n\nAn employee offer may have a guaranteed hourly or annual base plus benefits or conditional overtime. A freelance proofreader may quote by hour, page or project, but the same nominal rate can produce very different income when sourcing clients, unpaid administration and revisions take time. A document-production job may be a state classification, a private office role or a service provider’s production queue. Ask whether the employer supplies software, pays for corrections and training, guarantees hours, or changes the scope after the quote. Do not apply employee wage percentiles to independent invoices as if they were equivalent take-home earnings.\n\nPut employee offers on comparable paid hours and weeks: multiply the hourly base by guaranteed time or divide annual base by guaranteed paid hours. List overtime, benefits and reimbursed costs separately. For a project quote, estimate all billable and unpaid hours, revision limits, software and business expenses, and payment terms; an effective project rate is not employee compensation. Ask how responsibility for source checks or document production affects pay grades and progression, and avoid a role that promises advancement but leaves the worker indefinitely on unreviewed repetitive support. Over five years from a common start date, add paid income and loan proceeds, subtract tuition net of grants, living and travel costs and actual loan payments, and report remaining debt. Compare an optional degree or certificate with paid entry work using stated weeks, taxes and interest; borrowed funds are not earnings.",
+    "certs": [
+      {
+        "name": "California state typing classifications",
+        "officialScope": "CalHR says applicants to specified state civil-service clerical classifications such as Office Assistant (Typing) and Office Technician (Typing) need a typing certificate meeting its published test requirements.",
+        "workplaceBoundary": "This is a state-employer qualification for specified classifications, not a license for every typist, word processor or proofreader in California.",
+        "verificationTips": "Read the current classification specification and vacancy and check accepted certificates with the hiring department.",
+        "officialLinks": [
+          {
+            "label": "California typing certification",
+            "href": "https://beta.calcareers.ca.gov/CalHRPublic/GeneralInfo/TypingCertification.aspx",
+            "note": "State civil-service requirements."
+          }
+        ]
+      },
+      {
+        "name": "California proofreader examination",
+        "officialScope": "California Department of General Services publishes a proofreader civil-service examination bulletin with classification-specific qualifications and application procedures.",
+        "workplaceBoundary": "An examination and eligibility list are part of this employer’s hiring process; passing is not a professional license or a guaranteed job offer.",
+        "verificationTips": "Check the current bulletin, deadlines and eligibility with the hiring agency before applying.",
+        "officialLinks": [
+          {
+            "label": "California proofreader bulletin",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=4350",
+            "note": "One state position, not all proofreading jobs."
+          }
+        ]
+      },
+      {
+        "name": "New York state keyboarding example",
+        "officialScope": "New York State Civil Service says that as of July 2025 its keyboard performance test is no longer required for appointment. Its page still describes the test and agency administration.",
+        "workplaceBoundary": "This notice concerns the state civil-service process; it is not a claim about all private or local jobs, and individual vacancy notices can list other qualifications.",
+        "verificationTips": "Check the current posting and ask the agency about any position-specific assessment or experience requirement.",
+        "officialLinks": [
+          {
+            "label": "New York performance test information",
+            "href": "https://www.cs.ny.gov/testing/state_ptm_info.cfm",
+            "note": "Current state-agency notice."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions to bring to the hiring team",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Is the primary deliverable a marked proof, an editable file or both?"
+      },
+      {
+        "label": "Approval",
+        "question": "Who resolves a conflict between source material and production instructions?"
+      },
+      {
+        "label": "Compensation",
+        "question": "Are revisions, training and required software paid, and how are hours guaranteed?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test the job around the document",
+    "summary": "Preference for reading and typing is only a starting point; assess workflow, approval and working conditions too.",
+    "skillsHeading": "Activities to explore",
+    "skillsOptions": [
+      {
+        "id": "compare",
+        "label": "Finding source discrepancies",
+        "summary": "A proofreading assignment can reward careful comparison of a proof with an authorized source. The visible mark is only part of the work: the editor must also understand whether the mark is a correction supported by evidence or a question needing a decision.",
+        "interviewQuestions": [
+          "How does the team distinguish a definite source mismatch from an editorial question?"
+        ]
+      },
+      {
+        "id": "production",
+        "label": "Building usable files",
+        "summary": "A word-processing assignment can involve transcription, applying styles and assembling a document that another person can navigate and revise. The employer’s template and file conventions matter. A good sample demonstrates structure and handoff as well as keyboarding accuracy.",
+        "interviewQuestions": [
+          "Which templates, accessibility checks and version conventions does the team use?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Clarifying uncertainty",
+        "summary": "Both paths can uncover a conflict that neither person is authorized to settle. Practice naming the disputed item, the evidence available and the person who can decide it. A handoff that preserves uncertainty can prevent the next worker from mistaking a draft for an approval.",
+        "interviewQuestions": [
+          "Who answers questions when source copy and a production note conflict?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "interruptions",
+        "label": "Deadline and interruptions",
+        "summary": "A publishing deadline may create several short correction cycles; an office queue may change priority as requests arrive. Ask whether workload is planned in passes, whether there is time for a final check and how competing deadlines are escalated.",
+        "interviewQuestions": [
+          "What happens when two urgent requests require the same deadline?"
+        ]
+      },
+      {
+        "id": "screen",
+        "label": "Concentrated screen work",
+        "summary": "Both paths can mean extended reading, typing or screen use. An employer’s equipment, break practices, accessibility tools and the worker’s preferences affect the experience. Ask for a realistic description of the task mix instead of assuming that all remote or office work is interchangeable.",
+        "interviewQuestions": [
+          "What equipment and working arrangements support sustained document work?"
+        ]
+      },
+      {
+        "id": "terms",
+        "label": "Employment or projects",
+        "summary": "A payroll position and independent project work have different guarantees and expenses. Ask what time is paid, who provides software, how many revision rounds are included and when payment is due. An attractive per-page quote can become less attractive when unpaid research or rework expands.",
+        "interviewQuestions": [
+          "How are revisions, waiting time and changes in scope compensated?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does a normal assignment look like from source intake to final approval?"
+    ],
+    "crossTrackNote": "Accuracy and written handoff habits can transfer; a new employer’s style rules, software and approval authority must be learned.",
+    "offlinePrintHint": "Record one question about decision authority and one about paid revision time."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a source-to-document handoff",
+    "summary": "Use the public table and the invented packet below. Choose one track; do not imply that an editor approved a disputed time.",
+    "publicLinksHeading": "Public reference table: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "O*NET national proofreader wages",
+        "href": "https://www.onetonline.org/link/localwages/43-9081.00",
+        "note": "2025 U.S. annual wage table, median column: $51,120."
+      },
+      {
+        "label": "O*NET national word-processor wages",
+        "href": "https://www.onetonline.org/link/localwages/43-9022.00",
+        "note": "2025 U.S. annual wage table, median column: $49,280."
+      }
+    ],
+    "factSummaryHeading": "Simulated assignment: ",
+    "factSummary": "A report draft says: “In May 2025, the U.S. median annual wage for proofreaders and copy markers was $51,210.” Its linked reference is the O*NET proofreader table. Note A says editor review is at 3 p.m.; note B says 5 p.m. No decision between the notes is supplied. The coordinator receives your work and forwards content questions to the editor. For Track B, use the filename report_v2_draft and label the document Draft.",
+    "taskA": {
+      "title": "Track A: Mark the proof",
+      "instruction": "Compare the sentence against the table’s U.S. median and mark the exact supported correction. Write a separate question identifying both proposed review times, then route it through the coordinator to the editor."
+    },
+    "taskB": {
+      "title": "Track B: Prepare the file",
+      "instruction": "Make a short editable draft headed “Draft” with the stated filename and the source-supported wage. Add an open-issues note naming both conflicting review times. Route the draft to the coordinator without declaring the time or final approval."
+    },
+    "rubricTitle": "Score the common checks and selected track",
+    "rubricPassRule": "Choose one track and meet both common checks and both checks for that track.",
+    "rubricItems": [
+      "Common: Use the 2025 U.S. proofreader median $51,120 from the named table rather than the draft’s $51,210.",
+      "Common: Preserve the 3 p.m./5 p.m. conflict as unresolved and route it through the coordinator for the editor.",
+      "Track A: Mark the specific incorrect figure and its source-backed replacement without inventing other corrections.",
+      "Track A: Ask an explicit timing question that names the editor as decision owner.",
+      "Track B: Label the output Draft and identify the filename report_v2_draft.",
+      "Track B: Place the figure and timing query in the draft and handoff without presenting the file as finally approved."
+    ],
+    "sampleAnswerALabel": "Proof mark: ",
+    "sampleAnswerA": "The O*NET U.S. national table lists the 2025 proofreader median at $51,120, so I would mark the draft’s $51,210 for replacement with $51,120 and retain the source link. The two notes request editor review at 3 p.m. and 5 p.m.; neither establishes an approved time. Please route this timing question through the coordinator to the editor: which review time should the team use? I would not mark either time as final until the editor responds.",
+    "sampleAnswerBLabel": "File handoff: ",
+    "sampleAnswerB": "I would prepare report_v2_draft with a visible Draft heading and the source-backed $51,120 median for proofreaders, linked to the 2025 U.S. O*NET table. The open-issues note would state that one instruction says 3 p.m. and the other 5 p.m.; the review time remains unresolved. Please send the draft and timing question through the coordinator to the editor. This filename identifies the working version, not an approved final document or a decision about the deadline."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use these resources to compare preferences and prepare source-based questions.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Proofreaders and Copy Markers",
+        "href": "/en/career/jobs/proofreaders-and-copy-markers"
+      },
+      {
+        "label": "Word Processors and Typists",
+        "href": "/en/career/jobs/word-processors-and-typists"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work conditions and preferences.",
+        "purposeHint": "Use when schedule and work structure matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore a different career comparison.",
+        "purposeHint": "Use when another occupation interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Save questions for an employer.",
+        "purposeHint": "Use before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the difference between a proofreader and a word processor?",
+      "answer": "A proofreader compares a proof with source material and marks corrections or questions. A word processor prepares and routes a usable file from supplied material. Both check accuracy, and a particular position can combine the duties."
+    },
+    {
+      "id": "median",
+      "question": "Which role has the higher national median wage?",
+      "answer": "May 2025 OEWS employee medians were $51,120 for proofreaders and copy markers and $49,280 for word processors and typists, a $1,840 difference. These national estimates combine employers, locations and experience levels and are not guaranteed starting offers."
+    },
+    {
+      "id": "overlap",
+      "question": "Do the pay ranges overlap?",
+      "answer": "Yes. The proofreader 90th percentile was $79,290 while the word-processor 90th percentile was $65,150; the word-processor 10th percentile was $36,810, above the proofreader 10th percentile of $34,510. These are cross-sectional group estimates, not personal earnings paths or freelance rates."
+    },
+    {
+      "id": "offer",
+      "question": "How should I compare employee and freelance offers?",
+      "answer": "Compare employee base pay over equal guaranteed hours; list overtime, benefits, equipment and paid revision time separately. For freelance work, divide the project fee by expected billable and unpaid hours and subtract business costs separately; this effective rate is not employee compensation. Ask how source-checking or production responsibilities affect raises and whether a trainee receives feedback and access to core document work rather than indefinite repetitive support."
+    },
+    {
+      "id": "costs",
+      "question": "Is a degree or certificate worth the cost?",
+      "answer": "Compare a paid entry position with any degree or certificate over the same five-year start date. Add earnings and loan proceeds, subtract tuition net of grants, living costs, travel and actual loan payments, and report remaining debt separately. State assumptions about taxes, interest and work weeks; borrowed money is not earnings."
+    },
+    {
+      "id": "typing",
+      "question": "Does every word processor need a typing certificate?",
+      "answer": "No universal requirement follows from the job title. California specifies a certificate for certain state civil-service clerical classifications. New York State Civil Service says its keyboard performance test is no longer required for appointment as of July 2025. Check the actual employer and current vacancy."
+    },
+    {
+      "id": "proof",
+      "question": "Can a proofreader resolve every factual conflict?",
+      "answer": "A proofreader can identify a mismatch against a specified source and mark a supported correction. When sources or instructions conflict, the person assigned editorial authority must decide; the proofreader should document and route the question rather than invent an answer."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI help with in 2026?",
+      "answer": "An approved tool may suggest spelling changes, summarize a style guide or assist with document formatting. A human must check suggestions against the correct source, protect confidential text and follow editorial approval rules. A fluent suggestion does not establish a fact, a final version or permission to publish."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and national wages",
+      "links": [
+        {
+          "label": "O*NET proofreader occupation",
+          "href": "https://www.onetonline.org/link/summary/43-9081.00",
+          "note": "Tasks and interests."
+        },
+        {
+          "label": "O*NET word-processor occupation",
+          "href": "https://www.onetonline.org/link/summary/43-9022.00",
+          "note": "Tasks and interests."
+        },
+        {
+          "label": "Proofreader national wages",
+          "href": "https://www.onetonline.org/link/localwages/43-9081.00",
+          "note": "May 2025 U.S. employee percentiles."
+        },
+        {
+          "label": "Word-processor national wages",
+          "href": "https://www.onetonline.org/link/localwages/43-9022.00",
+          "note": "May 2025 U.S. employee percentiles."
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Employee coverage and wage definitions."
+        },
+        {
+          "label": "Legal document-services job description",
+          "href": "https://www.lw.com/admin/upload/SiteAttachments/GLODOCS-Proofreader-I.pdf",
+          "note": "Employer example: page 1, redlines, revisions, Word and Acrobat."
+        }
+      ]
+    },
+    {
+      "id": "hiring",
+      "title": "Government hiring examples",
+      "links": [
+        {
+          "label": "California typing certification",
+          "href": "https://beta.calcareers.ca.gov/CalHRPublic/GeneralInfo/TypingCertification.aspx",
+          "note": "Specified state classifications."
+        },
+        {
+          "label": "California proofreader examination",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=4350",
+          "note": "State hiring example."
+        },
+        {
+          "label": "New York keyboard performance test",
+          "href": "https://www.cs.ny.gov/testing/state_ptm_info.cfm",
+          "note": "Current notice and state-agency scope."
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "title": "Public exercise and portfolio inputs",
+      "links": [
+        {
+          "label": "Proofreader wage table",
+          "href": "https://www.onetonline.org/link/localwages/43-9081.00",
+          "note": "Source for exercise and proofreading track."
+        },
+        {
+          "label": "Word-processor wage table",
+          "href": "https://www.onetonline.org/link/localwages/43-9022.00",
+          "note": "Source for production track."
+        },
+        {
+          "label": "Digital.gov document design",
+          "href": "https://digital.gov/guides/plain-language/design",
+          "note": "Public guidance on headings, lists and readable structure."
+        },
+        {
+          "label": "Digital.gov lists",
+          "href": "https://digital.gov/guides/plain-language/design/lists",
+          "note": "Public guidance on list lead-ins and parallel wording."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Document portfolio",
+    "title": "Build a four-week proof or production portfolio",
+    "summary": "Choose one track. Use the linked public document guidance and fully simulated practice material; these assignments are separate from the five-minute wage-table exercise and are not client work.",
+    "tracks": [
+      {
+        "id": "proof",
+        "title": "Proofreading track",
+        "badge": "Proofreader",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create a simulated book proof: the source reads “The bridge opened in 1932.” and the proof reads “The brigde opened in 1932.” Mark the transposed letters and produce a one-line correction log. Completion: preserve the source date and identify the spelling correction; do not invent another historical claim."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a simulated contract excerpt: a source draft names an effective date of March 4, while a later unsigned note says March 14. Prepare a redline query for a simulated editor or legal owner. Completion: quote both dates, state that the controlling version is unknown and leave the date undecided; provide no legal interpretation."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the public Digital.gov list guidance at https://digital.gov/guides/plain-language/design/lists . In a simulated notice, a lead-in says “Please send:” followed by “application,” “signature,” and “call the office.” Mark the third item as nonparallel and write a query proposing that the call become a separate sentence. Completion: preserve the other two items and request editorial approval."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a second proof of the simulated book sentence with “bridge” corrected but the year missing. Prepare a two-column verification log and brief handoff. Completion: mark the spelling change implemented, flag the missing 1932 against the supplied source, and identify the contract-date question as unresolved; label all samples simulated."
+          }
+        ]
+      },
+      {
+        "id": "production",
+        "title": "Word-processing track",
+        "badge": "Word processor",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the public Digital.gov design guidance at https://digital.gov/guides/plain-language/design . Build an editable simulated community notice with title “Library open day,” heading “Schedule,” and text “Doors open at 10 a.m.” Completion: use a clear heading hierarchy, preserve the supplied time and save notice_v1_draft."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Prepare an editable simulated business contact sheet from these invented entries: Room Birch, 12 seats; Room Cedar, 8 seats. Use a heading and a two-row table with columns Room and Seats. Completion: retain both names and numbers, include a descriptive table heading, and save a distinct contact_v1_draft."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a revised version of the Week 1 notice from two simulated instructions: “Change the title to Community open day” and “Leave the opening time as supplied.” Completion: make only that title change, retain 10 a.m., keep the prior file and save notice_v2_draft; describe the two versions in a revision log."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a delivery index for notice_v2_draft and contact_v1_draft. A simulated coordinator’s note asks for the contact sheet by Monday, while a separate unsigned note says Tuesday. Completion: list both files, flag the day as unresolved for the coordinator and do not label either file approved. No real client data is needed."
+          }
+        ]
+      }
+    ]
+  }
+}

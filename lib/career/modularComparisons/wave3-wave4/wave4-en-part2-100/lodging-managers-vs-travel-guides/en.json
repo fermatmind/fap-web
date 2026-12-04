@@ -1,0 +1,635 @@
+{
+  "pairId": "lodging-managers-vs-travel-guides",
+  "locale": "en",
+  "title": "Lodging Managers vs. Travel Guides: Which Hospitality Work Fits?",
+  "shortTitle": "Lodging Managers vs. Travel Guides",
+  "description": "Compare U.S. lodging operations and long-distance travel guidance, qualifications, pay and two practical paper exercises.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A family reaches a hotel after a delayed flight. One professional makes sure the room and front desk are ready; another checks how that delay changes tomorrow’s group departure. Both serve travelers, but the lodging manager coordinates a property while the travel guide organizes and accompanies a journey across destinations. O*NET’s travel guide occupation includes planning itineraries and arranging transportation, accommodation, equipment and participant support. It is broader than giving a talk at a single attraction. A property manager works with room availability, employees and service standards; a guide connects several suppliers and makes the itinerary usable for participants. Neither title alone grants permission to change a contract, promise a refund or sign a report.",
+    "roleA": {
+      "badgeTitle": "Lodging manager",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Hotel manager, front desk manager",
+      "keywords": "Rooms, staff, occupancy, service"
+    },
+    "roleB": {
+      "badgeTitle": "Travel guide",
+      "riasecLabel": "Holland SEC",
+      "aliases": "Travel guide",
+      "keywords": "Itinerary, group, transport, lodging"
+    },
+    "interviewBoundaryTitle": "Ask who can decide",
+    "interviewBoundaryQuestions": [
+      "Who may move a group to different rooms or authorize a refund?",
+      "Who confirms a revised itinerary with the transport provider and communicates it to travelers?"
+    ],
+    "riasecBoundaryNote": "The FermatMind interest vectors rank ECS for lodging managers and SEC for travel guides. Interest codes describe activities to explore, not ability, licensing or a hiring decision. Ask for the actual assignments and their approval boundaries before interpreting a job title."
+  },
+  "topology": {
+    "title": "A room and a journey",
+    "summary": "A hotel room is a time-bound inventory unit: a property must know whether it can be sold, cleaned and assigned. A lodging manager coordinates front desk and housekeeping and responds to service problems within delegated authority. Hotel types range from small properties to large establishments with distinct departments, so the job can involve a hands-on front desk shift or coordination across teams. A travel guide works across a sequence of destinations. A plan may connect transport, accommodation, meals, activities and participants’ needs. An itinerary is only as reliable as the supplier confirmations behind it. If the provider changes a departure, the guide verifies the new arrangement and escalates choices the operator has reserved for itself. Both roles communicate with the same guests, but confirming a hotel service does not itself authorize a change to a whole journey. The next person needs a specific time, place, capacity and decision owner.",
+    "ariaLabel": "Two hospitality work cycles",
+    "leftZoneTitle": "Property",
+    "leftSteps": [
+      {
+        "title": "Check",
+        "detail": "Review room status and service capacity."
+      },
+      {
+        "title": "Coordinate",
+        "detail": "Align the front desk and housekeeping."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Confirm the property service and unresolved issues."
+      }
+    ],
+    "centerZoneTitle": "Guest group",
+    "upperBridge": {
+      "title": "Hotel",
+      "line1": "Room readiness",
+      "line2": "Property contact"
+    },
+    "lowerBridge": {
+      "title": "Travel",
+      "line1": "Group itinerary",
+      "line2": "Operator contact"
+    },
+    "rightZoneTitle": "Journey",
+    "rightSteps": [
+      {
+        "title": "Plan",
+        "detail": "Connect transport, accommodation and itinerary."
+      },
+      {
+        "title": "Verify",
+        "detail": "Check supplier and participant details."
+      },
+      {
+        "title": "Communicate",
+        "detail": "Share the approved plan and escalate changes."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "The work object, employer and authority matter as much as the title.",
+    "roleAColumn": "Lodging manager",
+    "roleBColumn": "Travel guide",
+    "expandButtonLabel": "Show 3 more rows",
+    "collapseButtonLabel": "Hide extra rows",
+    "rows": [
+      {
+        "id": "0",
+        "dimension": "Delivery",
+        "roleA": "Room assignments, staffing handoff and a record of guest service or unresolved property issues.",
+        "roleB": "An itinerary, supplier confirmations, participant information and a clear group handoff across destinations.",
+        "defaultVisible": true
+      },
+      {
+        "id": "1",
+        "dimension": "Employers and routes",
+        "roleA": "Hotels, motels, resorts and other accommodations differ in size, services and management layers.",
+        "roleB": "Travel organizers and tour operators can offer multi-destination itineraries, expeditions or other organized group trips.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Tools and materials",
+        "roleA": "Reservation and property management systems, room-status lists, shift rosters, occupancy, ADR and RevPAR reports.",
+        "roleB": "Itinerary, transport confirmations, accommodation details, participant counts, contact lists and destination information.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Authority",
+        "roleA": "Coordinates the property team and checks delegated spending or refund authority; a job title does not establish who can certify a report.",
+        "roleB": "Coordinates the trip and reports exceptions; the operator and agreement decide who can change contracts, approve costs or certify a submission.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Conditions and tradeoffs",
+        "roleA": "A property operates beyond office hours; evenings, weekends, holidays and on-call duties can affect personal plans. Guest complaints and staffing gaps require sustained attention.",
+        "roleB": "A trip can involve travel away from home, group communication, route changes and uneven schedules. Confirm time away, physical demands, paid travel and support when a supplier fails.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Entry and education",
+        "roleA": "BLS describes routes through lodging experience with a high school diploma, a hospitality degree or an associate degree or certificate. A management title normally requires a record of relevant work.",
+        "roleB": "BLS combines tour and travel guides and lists a high school diploma or equivalent and moderate-term on-the-job training. The group statistic does not guarantee entry into a particular long-distance trip assignment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "6",
+        "dimension": "Rules and qualifications",
+        "roleA": "An employer may select training or credentials; tax obligations apply to covered operators and do not themselves create a universal manager license.",
+        "roleB": "Seller-of-travel registration applies to specified business activities and exceptions; a park authorization, if needed, belongs to the specific operation and is not a universal guide license.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Cycles and transfer",
+        "roleA": "Room demand and group bookings affect staffing and property planning. Moving toward travel work requires itinerary and supplier coordination beyond the hotel boundary.",
+        "roleB": "A tour season and departure calendar can affect paid weeks. A guide moving into lodging can demonstrate guest communication while learning room inventory, shift management and budgets.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When an early departure changes the hotel handoff",
+    "summary": "In this fictional example, a group’s transport provider proposes an earlier pickup. The hotel has not confirmed whether breakfast and checkout can be completed in the new window. The guide records the proposed time as unconfirmed and asks the operator to approve a revised itinerary. The lodging manager checks the front desk and breakfast team’s capacity and communicates what the property can provide. The manager does not approve the operator’s transportation change; the guide does not order hotel staff to change a shift. Each organization applies its own delegation.",
+    "triggerLabel": "The change: ",
+    "triggerBody": "The transport provider proposes an earlier pickup; the property service window is still unknown.",
+    "triggerCaveat": "This is a paper scenario, not a real hotel or operator procedure.",
+    "rows": [
+      {
+        "stage": "Property",
+        "roleLabel": "Lodging manager",
+        "tone": "roleA",
+        "verifiedFacts": "The request for an earlier pickup is received.",
+        "openGaps": "Breakfast capacity and checkout timing.",
+        "actionAndApproval": "Check property staff and communicate available service; property management approves any exception within its policy."
+      },
+      {
+        "stage": "Journey",
+        "roleLabel": "Travel guide",
+        "tone": "roleB",
+        "verifiedFacts": "A changed pickup is proposed, not yet an approved group instruction.",
+        "openGaps": "Supplier confirmation and operator approval.",
+        "actionAndApproval": "Verify transport, request operator approval and prepare an accurate participant message."
+      },
+      {
+        "stage": "Handoff",
+        "roleLabel": "Authorized contacts",
+        "tone": "roleB",
+        "verifiedFacts": "The two teams have exchanged their available information.",
+        "openGaps": "Whether the final service and pickup times fit.",
+        "actionAndApproval": "The operator approves the itinerary; designated staff communicate and carry out the confirmed arrangements."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the handoff?",
+    "recoveryAcceptanceCriteria": "Record the confirmed pickup time and place, breakfast and checkout availability, approving contacts and participant notice. If any component remains unconfirmed, label it open and give the next check time rather than announcing a complete solution.",
+    "defenseLayerNote": "A property confirmation is not an operator itinerary approval; do not infer a refund or signed contract from either conversation."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry costs and qualifications",
+    "summary": "Compare five years of cash with explicit assumptions, not a predicted career outcome. In this synthetic example, lodging route A starts immediately at $40,000 annually for two years and $60,000 for the next three, with $3,000 in net training costs paid up front: 2 × $40,000 + 3 × $60,000 − $3,000 = $257,000. Travel route B starts immediately at $38,000 annually for five years and has $1,000 in net preparation costs: 5 × $38,000 − $1,000 = $189,000. The $68,000 difference follows these invented assumptions, not BLS estimates or guaranteed promotion. If route A instead spends the first year in unpaid education, receives four years at $40,000 and pays $10,000 net tuition, its result is $150,000. No borrowing is assumed. Taxes, benefits, financing, living costs and inflation are excluded; add them separately when comparing real offers. Paid time while training and the date a management role begins can materially change the result.",
+    "salaryHeading": "Read the wage distribution before comparing offers",
+    "salaryBody": "In May 2025, the U.S. OEWS lodging-manager annual wage percentiles at the 10th, 25th, 50th, 75th and 90th positions were $40,070, $49,530, $69,250, $94,030 and $128,880. The corresponding Tour and Travel Guides combined group values were $28,520, $32,910, $38,120, $47,700 and $60,930. The guide-group 90th percentile exceeds the lodging-manager 10th and 25th percentiles, illustrating overlap. Both sets use the same national year and annual unit, but the guide values include tour guides as well as travel guides. They are not wages for travel guides alone, so subtracting the medians does not give a wage difference for these two exact occupations. OEWS covers wage and salary workers and excludes overtime premium pay and benefits. California medians were $76,950 for lodging managers and $46,000 for the combined guide group; Texas medians were $62,000 and $33,080 respectively. These are state-level descriptions of different scopes, not a travel-guide-only wage comparison. Local markets and individual offers can differ.\n\nAn employer can specify salary or hourly base pay, paid weeks, shift or travel allowances, conditional bonuses, commissions and benefits in different combinations. A trip’s travel days, time between departures, accommodation and expense reimbursement matter to take-home economics; property shifts and on-call arrangements matter on the lodging side. Ask which time is paid, which expense is reimbursed and what conditions apply to variable compensation. A listed annual salary does not establish a particular weekly schedule or benefit package.\n\nCompare offers in the same city and level using guaranteed cash, realistic paid weeks, hours, training costs and benefits separately from discretionary payments. For lodging, check whether the role includes room inventory, staff handoff and service decisions, not just repetitive data entry. For travel, check whether a beginner helps prepare an actual itinerary and supplier handoff instead of only reading a script. Ask whether a wider property, budget or itinerary responsibility is recognized in the employer’s grade and bonus rules; do not assume a credential automatically changes pay.",
+    "certs": [
+      {
+        "name": "California seller of travel registration",
+        "officialScope": "California registration is tied to defined transportation-selling or arranging activities and statutory exceptions. The Attorney General describes covered air or sea transportation and certain land or water transportation transactions, and lists exceptions for qualifying entities or agents. The actual business arrangement determines the analysis.",
+        "workplaceBoundary": "This is a business activity requirement, not a blanket license for every travel guide.",
+        "verificationTips": "Check the transaction, seller and exceptions against the Attorney General guidance.",
+        "officialLinks": [
+          {
+            "label": "California DOJ registrants FAQ",
+            "href": "https://oag.ca.gov/travel/reg-faqs",
+            "note": "Covered activities and exceptions"
+          }
+        ]
+      },
+      {
+        "name": "Texas hotel occupancy tax",
+        "officialScope": "Texas identifies owners, operators or managers responsible for collecting state hotel occupancy tax on covered room rentals, subject to the stated conditions. Local taxes may also apply.",
+        "workplaceBoundary": "Tax collection is an operator obligation under the relevant facts, not a universal occupational license.",
+        "verificationTips": "Identify the operator, room, rate and local jurisdiction.",
+        "officialLinks": [
+          {
+            "label": "Texas Comptroller hotel tax",
+            "href": "https://comptroller.texas.gov/taxes/hotel/",
+            "note": "Tax responsibilities and rates"
+          }
+        ]
+      },
+      {
+        "name": "Park commercial use authorization",
+        "officialScope": "National Park Service commercial-use authorizations govern specified commercial visitor services at a park. The posted annual form concerns an authorization holder and an authorized agent. Park-specific instructions and authorization terms matter.",
+        "workplaceBoundary": "An authorization is not a nationwide license for every guide or every activity.",
+        "verificationTips": "Check the park, activity and holder before operating.",
+        "officialLinks": [
+          {
+            "label": "NPS annual report form",
+            "href": "https://www.nps.gov/subjects/cua/upload/NPS-Form-10-660-CUA-Annual-Report-with-Instructions-2023-to-2026-01072026-v2.pdf",
+            "note": "Current posted form and instructions"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Put the offer on one basis",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Cash",
+        "question": "Which hours, travel days and weeks are guaranteed and paid?"
+      },
+      {
+        "label": "Costs",
+        "question": "What training, lodging, travel or equipment costs remain mine?"
+      },
+      {
+        "label": "Core work",
+        "question": "When will I handle a real room-status or itinerary handoff with supervision?"
+      },
+      {
+        "label": "Progression",
+        "question": "Which responsibilities affect the written grade or bonus criteria?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Make a 30-day work sample",
+    "summary": "Choose one track. Each week produces a different fictional artifact using public occupational tasks or historical form fields. Work offline without customer details, reservations or submissions. This is a way to compare tasks, not a credential or promise of employment.",
+    "tracks": [
+      {
+        "id": "property",
+        "title": "Property portfolio",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Room inventory map: Use a fictional ten-room property and the historical DC fields to define available room-nights, sold room-nights and revenue; include a separate data dictionary with units and sources."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Shift handoff: Invent three rooms with ready, cleaning and unavailable statuses. Write a shift handoff showing the count in each state, one unresolved issue and the person responsible for the next check."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Service recovery: Draft a fictional guest complaint, a factual response and a manager escalation note. Separate the action you propose from a refund or expenditure that requires the property’s authorization."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Review packet: Combine the inventory map, handoff and recovery note with a one-page index. Have a reader locate every assumption, unresolved item and approving role within two minutes; revise any ambiguous line."
+          }
+        ]
+      },
+      {
+        "id": "journey",
+        "title": "Journey portfolio",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Itinerary map: Use the O*NET travel-guide tasks to make a fictional two-day itinerary with transport, accommodation, activity and contact columns. Mark every supplier confirmation as invented."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Participant counts: Use the historical NPS trip table as a field reference and create three fictional trips. Calculate clients, guide-visits and total person-visits per trip; mark repeat participants as unknown."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Change handoff: Draft a supplier-delay note, an operator decision request and a participant update. Show the unconfirmed fact and ensure the participant message does not present the proposal as approved."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Review packet: Index the itinerary, counts and change handoff. Ask a reader to find the affected departure, approval owner and unresolved supplier confirmation within two minutes; revise until each is explicit."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from conditions",
+    "summary": "Enjoying contact with guests does not settle whether you want to manage a property or accompany a trip. A property role combines service with staffing, inventory and administrative responsibilities. A guide may need to communicate clearly while coordinating a trip’s moving parts. Both can face difficult conversations; neither role gives an employee unlimited authority to promise a remedy. Use these lists separately and bring concrete examples to an interview. An early shift, nights away or unpaid gap between trips may matter as much as the most appealing part of the job. Ask to see an actual schedule, the paid time and the escalation route.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "0",
+        "label": "Reconcile room status",
+        "summary": "Compare a room list with the shift handoff and flag conflicts.",
+        "interviewQuestions": [
+          "Who resolves conflicting room status?"
+        ]
+      },
+      {
+        "id": "1",
+        "label": "Read an itinerary",
+        "summary": "Trace transport and accommodation to confirmed times.",
+        "interviewQuestions": [
+          "Who validates supplier changes?"
+        ]
+      },
+      {
+        "id": "2",
+        "label": "Explain an exception",
+        "summary": "Separate what is confirmed, proposed and unknown.",
+        "interviewQuestions": [
+          "Who may approve the response?"
+        ]
+      },
+      {
+        "id": "3",
+        "label": "Coordinate a handoff",
+        "summary": "Give the next person a time, task and decision owner.",
+        "interviewQuestions": [
+          "How does the next shift record completion?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to assess",
+    "conditionsOptions": [
+      {
+        "id": "0",
+        "label": "Evenings and holidays",
+        "summary": "Ask how a property schedules coverage and on-call duty.",
+        "interviewQuestions": [
+          "How is on-call time handled?"
+        ]
+      },
+      {
+        "id": "1",
+        "label": "Nights away",
+        "summary": "Check itinerary length and time away from home.",
+        "interviewQuestions": [
+          "How many nights away are planned?"
+        ]
+      },
+      {
+        "id": "2",
+        "label": "Physical and emotional work",
+        "summary": "Request a realistic account of standing, moving and guest problems.",
+        "interviewQuestions": [
+          "What support is available during a disruption?"
+        ]
+      },
+      {
+        "id": "3",
+        "label": "Paid time and stability",
+        "summary": "Compare paid weeks, travel time and seasonal gaps.",
+        "interviewQuestions": [
+          "What time between departures is paid?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which parts of a full shift or trip are paid, and who approves an exception?"
+    ],
+    "crossTrackNote": "Skills and working conditions are separate lists; neither produces a combined score.",
+    "offlinePrintHint": "Save the questions and compare them with two written job descriptions."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes: choose a property or trip record",
+    "summary": "Choose one track and work on paper. These historical fields and synthetic inputs are for practice; do not contact a park, submit a form or enter customer information. This exercise tests the record, not hiring eligibility.",
+    "publicLinksHeading": "Public references: ",
+    "publicLinks": [
+      {
+        "label": "DC historical hotel instructions",
+        "href": "https://otr.cfo.dc.gov/sites/default/files/dc/sites/otr/publication/attachments/TY%202019%20Instructions%20-%20Hotel%20I%26E.pdf",
+        "note": "Page 1, hotel operations B(d–g); not current filing guidance."
+      },
+      {
+        "label": "Indiana Dunes historical trip table",
+        "href": "https://www.nps.gov/indu/getinvolved/cua-annual-report-with-instructions.htm",
+        "note": "2017 Attachment A trip rows; not current filing guidance."
+      },
+      {
+        "label": "Current posted NPS annual form",
+        "href": "https://www.nps.gov/subjects/cua/upload/NPS-Form-10-660-CUA-Annual-Report-with-Instructions-2023-to-2026-01072026-v2.pdf",
+        "note": "Park-specific instructions may differ."
+      }
+    ],
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Complete paper inputs: ",
+    "factSummary": "A fictional property has ten rooms available each night for two nights. Guests buy 15 room-nights and room revenue totals $1,800. The hotel manager may calculate an internal draft; the owner or authorized representative decides whether to certify a real report. A fictional organizer records two separate guided trips: trip 1 has eight clients and two guides; trip 2 has six clients and one guide. Participants may recur; there is no identity data. A guide prepares a draft trip summary and the operator’s authorized representative decides whether to certify a real report. All counts and revenue are synthetic; do not submit the draft.",
+    "taskA": {
+      "title": "Track A: property record",
+      "instruction": "Calculate available room-nights, occupancy, ADR and RevPAR. Write a short handoff that separates the draft from a signed report."
+    },
+    "taskB": {
+      "title": "Track B: trip record",
+      "instruction": "Calculate each trip total and combined client-visits, guide-visits and person-visits. Explain why the total does not identify unique people and hand the draft to the authorized representative."
+    },
+    "rubricTitle": "Check your work",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Pass by meeting both shared checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Both: Show relevant inputs and calculations with units; do not add customer information.",
+      "Both: Identify the authorized representative as the person who can certify and mark the record as a draft.",
+      "Track A: Use 20 available room-nights and 15 sold to calculate 75% occupancy.",
+      "Track A: Divide $1,800 by 15 for $120 ADR, then obtain $90 RevPAR.",
+      "Track B: Report each trip as 10 and 7 person-visits respectively.",
+      "Track B: Report 14 client-visits, three guide-visits and 17 person-visits; do not claim 17 unique people."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "The draft covers ten available rooms over two nights, or 20 available room-nights. Fifteen room-nights sold gives 15 ÷ 20 = 75% occupancy. Gross room revenue of $1,800 divided by 15 sold room-nights produces a $120 average daily rate. Multiplying $120 by 75% gives $90 revenue per available room. These are synthetic figures, not customer data. I would send the calculation to the property owner or authorized representative for review; my internal draft is not a certified report.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "The draft records eight clients plus two guides on trip one, giving ten person-visits, and six clients plus one guide on trip two, giving seven. The combined totals are 14 client-visits, three guide-visits and 17 person-visits. These are visits, not necessarily distinct people: the same person could have joined both trips. I would pass the synthetic summary to the operator's authorized representative for review and certification when required. No names or customer details are needed, and this paper draft is not a submission."
+  },
+  "tools": {
+    "title": "Pick your next step",
+    "summary": "Use the tool that fits your current question; you do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore activities when you have not chosen a direction.",
+        "purposeHint": "Explore activities when you have not chosen a direction.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Compare the work conditions and style that matter to you.",
+        "purposeHint": "Compare the work conditions and style that matter to you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Use this to examine a different pair of jobs.",
+        "purposeHint": "Use this to examine a different pair of jobs.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save actions",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Prepare interview questions",
+        "description": "Record your evidence and next interview actions.",
+        "purposeHint": "Record your evidence and next interview actions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Lodging Managers",
+        "href": "/en/career/jobs/lodging-managers",
+        "note": ""
+      },
+      {
+        "label": "Travel Guides",
+        "href": "/en/career/jobs/travel-guides",
+        "note": ""
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare two offers?",
+      "answer": "Start with guaranteed base cash and paid weeks. A lodging offer may specify salary, shifts and a conditional property bonus; a travel offer may specify pay per day or trip, paid travel, reimbursement and possible variable compensation. Put the same period and realistic paid time on one sheet, then list benefits and out-of-pocket costs separately. Check whether staff supervision, inventory decisions or itinerary coordination affect the written grade. Avoid a role with only repetitive support if you want to develop the core deliverable; ask when a new worker can practice that work under supervision. The combined guide wage statistic is not an exact travel-guide wage."
+    },
+    {
+      "id": "entry",
+      "question": "Can I enter lodging management without a four-year degree?",
+      "answer": "Yes. BLS describes a path through a high school diploma and several years of lodging experience, alongside degree and certificate paths. Compare the net cost, paid work experience and actual date at which a particular employer would consider you for a management role. An entry-level hotel job is not itself a management offer."
+    },
+    {
+      "id": "guide",
+      "question": "Is a travel guide only a local sightseeing guide?",
+      "answer": "No. The O*NET travel-guide occupation includes organizing itineraries and arranging accommodation, transportation and other details for trips or expeditions. A local attraction guide is a different scope within the broader guide labor market; read the actual assignment and how long it keeps you away from home."
+    },
+    {
+      "id": "license",
+      "question": "Do both careers require a nationwide occupational license?",
+      "answer": "No universal license follows from either job title alone. California seller-of-travel registration depends on specified business activities and exceptions. Texas hotel tax rules identify responsible parties under defined rental conditions. A particular park or activity may have its own authorization, and an employer may request training; check the transaction, service and location."
+    },
+    {
+      "id": "ai",
+      "question": "What can digital tools help with in 2026?",
+      "answer": "A reservation system can organize room status and an itinerary document can assemble entered times and contacts. Staff must still verify actual room readiness, supplier confirmation and participant needs. A suggested update is not a contract change or a refund authorization. The assigned person escalates a discrepancy and the organization’s authorized decision maker decides the response."
+    },
+    {
+      "id": "switch",
+      "question": "Can a guide move into hotel management?",
+      "answer": "Guest communication and coordinating service can transfer, but a property role adds room inventory, staffing, property finance and shift handoffs. Build an anonymized example of a resolved issue and learn the employer’s reservation and reporting workflow. A management vacancy may require prior lodging experience."
+    },
+    {
+      "id": "conditions",
+      "question": "Which work schedule should I expect?",
+      "answer": "Both schedules depend on the assignment. BLS describes lodging schedules that can include evenings, weekends, holidays and on-call work. Ask a travel operator about departure dates, nights away, paid travel and gaps between trips. Compare actual paid time and availability expectations, not just a daily rate."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "us-sources",
+      "title": "Official U.S. sources and public forms",
+      "links": [
+        {
+          "label": "O*NET lodging manager",
+          "href": "https://www.onetonline.org/link/summary/11-9081.00",
+          "note": "Tasks and occupation"
+        },
+        {
+          "label": "O*NET travel guide",
+          "href": "https://www.onetonline.org/link/summary/39-7012.00",
+          "note": "Long-distance trip tasks"
+        },
+        {
+          "label": "BLS lodging managers",
+          "href": "https://www.bls.gov/ooh/management/lodging-managers.htm",
+          "note": "Entry, pay and conditions"
+        },
+        {
+          "label": "BLS tour and travel guides",
+          "href": "https://www.bls.gov/ooh/personal-care-and-service/tour-and-travel-guides.htm",
+          "note": "Combined group, not travel-only wages"
+        },
+        {
+          "label": "O*NET lodging wages California",
+          "href": "https://www.onetonline.org/link/localwages/11-9081.00?st=CA",
+          "note": "May 2025 OEWS national and state"
+        },
+        {
+          "label": "O*NET lodging wages Texas",
+          "href": "https://www.onetonline.org/link/localwages/11-9081.00?st=TX",
+          "note": "May 2025 OEWS national and state"
+        },
+        {
+          "label": "O*NET guide wages California",
+          "href": "https://www.onetonline.org/link/localwages/39-7011.00?st=CA",
+          "note": "Combined tour and travel guides"
+        },
+        {
+          "label": "O*NET guide wages Texas",
+          "href": "https://www.onetonline.org/link/localwages/39-7011.00?st=TX",
+          "note": "Combined tour and travel guides"
+        },
+        {
+          "label": "California registration",
+          "href": "https://oag.ca.gov/travel/reg-faqs",
+          "note": "Covered activity and exceptions"
+        },
+        {
+          "label": "Texas hotel tax",
+          "href": "https://comptroller.texas.gov/taxes/hotel/",
+          "note": "Covered operators"
+        },
+        {
+          "label": "DC hotel instructions",
+          "href": "https://otr.cfo.dc.gov/sites/default/files/dc/sites/otr/publication/attachments/TY%202019%20Instructions%20-%20Hotel%20I%26E.pdf",
+          "note": "Historical fields, page 1"
+        },
+        {
+          "label": "Indiana Dunes trip table",
+          "href": "https://www.nps.gov/indu/getinvolved/cua-annual-report-with-instructions.htm",
+          "note": "2017 historical attachment"
+        },
+        {
+          "label": "NPS current posted annual form",
+          "href": "https://www.nps.gov/subjects/cua/upload/NPS-Form-10-660-CUA-Annual-Report-with-Instructions-2023-to-2026-01072026-v2.pdf",
+          "note": "Current posted form, park may modify table"
+        },
+        {
+          "label": "OEWS 2025 methods and release",
+          "href": "https://www.bls.gov/news.release/pdf/ocwage.pdf",
+          "note": "Survey coverage and excluded pay"
+        },
+        {
+          "label": "BLS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Interpretation of percentiles"
+        },
+        {
+          "label": "BLS occupational characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Occupation entry characteristics"
+        },
+        {
+          "label": "O*NET lodging technology",
+          "href": "https://www.onetonline.org/link/tt/11-9081.00/43232603",
+          "note": "Hotel and property management software"
+        },
+        {
+          "label": "NPS commercial authorization",
+          "href": "https://home.nps.gov/aboutus/commercial-use-authorizations.htm",
+          "note": "Park and service-specific permits"
+        },
+        {
+          "label": "Joshua Tree authorization",
+          "href": "https://www.nps.gov/jotr/planyourvisit/commercial-use-authorization-cua.htm",
+          "note": "Park example, operator authorization"
+        }
+      ]
+    }
+  ]
+}

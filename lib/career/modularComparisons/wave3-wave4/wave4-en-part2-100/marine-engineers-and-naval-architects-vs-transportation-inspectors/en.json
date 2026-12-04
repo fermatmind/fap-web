@@ -1,0 +1,592 @@
+{
+  "pairId": "marine-engineers-and-naval-architects-vs-transportation-inspectors",
+  "locale": "en",
+  "title": "Marine Engineer vs. Transportation Inspector: Design the System or Document Its Condition?",
+  "shortTitle": "Marine Engineer vs. Transportation Inspector",
+  "description": "Compare vessel design and transportation inspection through real work, pay, credentials and a paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A ferry needs a revised machinery layout; one professional checks how the proposed system will fit and work, while another records a reported condition against an assigned inspection scope. Marine engineers and naval architects design and evaluate vessels and systems. Transportation inspectors examine equipment or goods and document what they find across marine, rail, aviation and other assignments. Both need evidence, but their deliverables, education and authority differ.",
+    "roleA": {
+      "badgeTitle": "Marine engineering and naval architecture",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Marine engineer; naval architect",
+      "keywords": "Hull, stability, propulsion, calculations"
+    },
+    "roleB": {
+      "badgeTitle": "Transportation inspection",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Transportation inspector; cargo surveyor",
+      "keywords": "Cargo, equipment, records, findings"
+    },
+    "interviewBoundaryTitle": "Ask about the actual assignment",
+    "interviewBoundaryQuestions": [
+      "Which drawing, calculation or system would a new engineer prepare and who reviews it?",
+      "Which cargo or equipment does the inspector examine, and who determines whether a finding can be closed?"
+    ],
+    "riasecBoundaryNote": "Interest codes describe occupational interest patterns; they do not measure competence or determine whether you can enter either occupation."
+  },
+  "topology": {
+    "title": "Follow the work from input to handoff",
+    "summary": "The same evidence can pass between design and inspection, but a handoff is not an approval.",
+    "ariaLabel": "Three-step engineering and inspection work paths",
+    "leftZoneTitle": "Engineering",
+    "leftSteps": [
+      {
+        "title": "Define",
+        "detail": "Collect design conditions, drawings and the current revision. Identify missing assumptions."
+      },
+      {
+        "title": "Analyze",
+        "detail": "Calculate vessel or system behavior and document units, inputs and uncertainties."
+      },
+      {
+        "title": "Submit",
+        "detail": "Prepare a traceable design package for the assigned engineering reviewer and any required authority."
+      }
+    ],
+    "centerZoneTitle": "Shared evidence",
+    "upperBridge": {
+      "title": "Design to inspection",
+      "line1": "Identify the drawing revision",
+      "line2": "Explain what the inspection scope can compare"
+    },
+    "lowerBridge": {
+      "title": "Inspection to design",
+      "line1": "Send an observation and its source",
+      "line2": "Keep unresolved items open"
+    },
+    "rightZoneTitle": "Inspection",
+    "rightSteps": [
+      {
+        "title": "Scope",
+        "detail": "Identify the assigned equipment, documents and applicable inspection procedure."
+      },
+      {
+        "title": "Observe",
+        "detail": "Record evidence and distinguish an observation from an inference."
+      },
+      {
+        "title": "Report",
+        "detail": "Route an open finding to the designated decision maker and document follow-up."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Eight dimensions for choosing between the two paths.",
+    "roleAColumn": "Marine engineer and naval architect",
+    "roleBColumn": "Transportation inspector",
+    "expandButtonLabel": "Show 3 more rows",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "0",
+        "dimension": "Primary output",
+        "roleA": "A naval architect develops hull form, stability calculations and structure; a marine engineer works on systems such as propulsion, piping and machinery. Both may prepare design drawings, calculations, specifications and revision records. The submitted package must show its inputs and any assumptions so a reviewer can trace why a proposed configuration is acceptable.",
+        "roleB": "An inspector records the condition of a particular shipment, vehicle, component or piece of equipment against the assigned inspection scope. The useful output is a traceable observation, supporting evidence, an unresolved issue and an appropriate handoff. A cargo surveyor, railway inspector and aviation inspector do not automatically have interchangeable duties.",
+        "defaultVisible": true
+      },
+      {
+        "id": "1",
+        "dimension": "Employers and pathways",
+        "roleA": "Shipyards, design firms, equipment businesses and public agencies can employ this occupational group. New construction, refit, maintenance engineering and independent review are distinct project settings. A naval architecture team may spend weeks resolving the effect of a hull change, while machinery assignments focus on equipment integration and service access.",
+        "roleB": "Public agencies, carriers, contractors and survey businesses have different mandates. For example, the Federal Railroad Administration publishes its own field reporting process; a private marine cargo surveyor works under an assigned scope. Ask whether the work concerns cargo condition, rail assets or another mode before inferring the workday.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Tools and materials",
+        "roleA": "Expect engineering calculations, drawings, spreadsheets and engineering software appropriate to the assignment. Read a piping diagram alongside equipment specifications and revision notes: a diagram without its revision and design conditions is an incomplete handoff. Access to specialized software helps, but the reasoning and checking process matter more than its brand.",
+        "roleB": "An inspection aid, checklist, photographs permitted by the employer, measuring tools and a clear report can support an assignment. The specific instrument, procedure and authority depend on the asset. A checklist organizes observations; it does not itself prove that every condition was checked or confer legal authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Responsibility and approval",
+        "roleA": "The engineer can prepare an analysis and propose a change within their role. A designated engineer reviews the calculation; a client, classification organization or Coast Guard office may have a separate approval role when the project requires it. An individual title or software result is not an approval.",
+        "roleB": "The inspector documents a condition and routes the finding. A designated supervisor or regulator may decide a formal disposition; an authorized operator or contractor performs any physical correction. The title alone does not give every inspector power to enforce rules, issue certificates or release a vessel.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Environment and tradeoffs",
+        "roleA": "Engineering can involve concentrated desk work, design meetings, shipyard visits and exposure to construction or repair conditions. You may revise a drawing several times as another discipline changes a component. A site visit needs employer safety arrangements; ask about travel, access and how junior engineers receive design review.",
+        "roleB": "The assignment may require travel to terminals, rail facilities, aircraft or other equipment, sometimes around access windows. Work may involve weather, physical access constraints and difficult conversations about an unresolved condition. Ask about schedules, protective arrangements, the amount of report writing and who handles escalation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Entry and transition",
+        "roleA": "The BLS identifies a bachelor’s degree as typical entry education for this engineering group. Courses in mathematics, mechanics and engineering design build the basis for calculations, though individual employers set their selection criteria. A PE is a state license with education, examinations and experience conditions; it is not a universal prerequisite for every engineering job.",
+        "roleB": "BLS lists high school completion or equivalent and moderate-term on-the-job training for the broad inspector group. That aggregate does not override the requirements of a specific federal appointment, technical specialty or employer. Check the assignment’s experience, physical requirements and training sequence before treating it as an entry-level opportunity.",
+        "defaultVisible": false
+      },
+      {
+        "id": "6",
+        "dimension": "Work cycle and feedback",
+        "roleA": "A design begins with requirements and an existing configuration, proceeds through calculation and coordinated revisions, and returns from review with comments. A late equipment substitution can affect space, weight or piping. The satisfying part is tracing those consequences; the frustrating part can be revisiting a result when an input changes.",
+        "roleB": "An inspection begins by identifying scope and records, continues with observation by authorized personnel, and ends with a report and follow-up. Work may be constrained by when equipment is available. A complete record can be useful even when it contains no reported defect; a handoff that hides unknowns is not complete.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Career development",
+        "roleA": "Learn to connect a calculation to a drawing, record the source and units, and explain why the result changes when an input changes. Ask whether the employer lets you join design reviews and learn from experienced engineers, rather than assigning only repetitive drafting indefinitely.",
+        "roleB": "Learn to distinguish an observation from a conclusion, document its location and source, and track what remains open. Ask whether trainees accompany a qualified inspector and later help follow a finding through verification. A position limited to copying records may offer less exposure to the work you are trying to test.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A discrepancy and a controlled handoff",
+    "summary": "This is a synthetic example of how a finding can move through an organization; actual authority comes from the assignment.",
+    "triggerLabel": "Paper scenario: ",
+    "triggerBody": "An inspection note describes a missing guard on machinery. The available drawing has a revision number, but the note does not establish whether it represents the current arrangement.",
+    "triggerCaveat": "No real vessel or inspection is involved. Do not interpret a paper discrepancy as an operating instruction.",
+    "rows": [
+      {
+        "stage": "1",
+        "roleLabel": "Inspector",
+        "tone": "roleB",
+        "verifiedFacts": "The paper note reports a missing guard; the drawing revision is recorded.",
+        "openGaps": "The actual condition and current design are unverified.",
+        "actionAndApproval": "Record the reported observation and submit it through the assigned process; do not announce a legal violation or authorize departure."
+      },
+      {
+        "stage": "2",
+        "roleLabel": "Engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The drawing identifies one configuration.",
+        "openGaps": "The installation record and the assigned requirements are missing.",
+        "actionAndApproval": "Compare records and propose a documented engineering response for the designated reviewer; do not assume authority to close the finding."
+      },
+      {
+        "stage": "3",
+        "roleLabel": "Authorized reviewer",
+        "tone": "roleB",
+        "verifiedFacts": "The open issue and engineering response have been routed.",
+        "openGaps": "An authorized verification has not been recorded.",
+        "actionAndApproval": "The designated authority decides disposition, and only authorized personnel carry out any physical work."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When can the record be closed?",
+    "recoveryAcceptanceCriteria": "For this example, the assigned process must identify the current design, record the disposition and document verification by an authorized person. A decision about actual operations remains with the competent authority.",
+    "defenseLayerNote": "A form is a record and an aid. It is not a substitute for project-specific procedures or delegated authority."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry costs and credentials",
+    "summary": "Use a common statistical basis and compare the actual terms of your offer.",
+    "salaryHeading": "Wages and five-year cash flow",
+    "salaryBody": "A national percentile is not a job offer. May 2025 OEWS employee annual wages show marine engineering and naval architecture at $83,010, $99,250, $112,230, $137,690 and $173,330 at the 10th, 25th, 50th, 75th and 90th percentiles. The same five points for the broad transportation inspector group are $40,330, $58,780, $92,100, $108,890 and $138,670. The inspector 75th percentile exceeds the engineer 10th percentile, so neither median tells you the pay of a particular offer. These are same-year national covered-employee estimates, before taxes; the figures exclude overtime premiums and benefits, and inspector data mix marine, rail, aviation and other assignments. A subtraction compares group statistics, not the premium earned by changing careers. California median wages are $110,700 and $83,000 respectively; Texas medians are $152,780 and $101,440. These state estimates describe different employee populations and do not control for experience, employer or job mix.\n\nOffer structures can include base salary or hourly wages, shift and travel provisions, overtime where due, and employer-paid benefits. Design assignments can attach compensation to grade, project responsibility and qualification; inspection offers can differ by agency or employer, training, travel and shift. None of these mechanisms establishes a universal ranking. Convert the base to annual dollars, separate guaranteed and conditional pay, value benefits consistently, and count expected unpaid commuting or relocation costs. Scrutinize a job limited to redrawing without engineering review or inspection entry without observation and follow-through; ask what work a newcomer can own after supervision. Determine which responsibilities, specialist experience and credentials enter the actual employer's grade and bonus decisions instead of assuming a license causes a particular pay ceiling.\n\nA five-year illustration, not a forecast: Track A pays net tuition and required education costs of $15,000 in each of years 1–4, earns no wages during those years and earns $70,000 in year 5. Total gross earnings less those costs = $70,000 − $60,000 = $10,000. Track B pays $5,000 in training during year 1 and earns $45,000, $48,000, $51,000, $54,000 and $57,000 over five years: $255,000 − $5,000 = $250,000. The $240,000 difference follows the assumed earlier earnings and cost, not OEWS wage trajectories. Both examples omit taxes, living costs, loan interest, investment returns and benefits; neither assumes debt or guarantees employment. Substitute actual net aid, financing, part-time wages and offers before deciding. The comparison ends at year five and says nothing certain about later earnings.",
+    "certs": [
+      {
+        "name": "State professional engineer license",
+        "officialScope": "State boards set education, examinations and qualifying experience. California grants four years of experience credit for an approved engineering degree toward its six-year requirement; additional qualifying work is required. Texas has routes based on degree type, examination and experience.",
+        "workplaceBoundary": "The particular service and state determine whether licensure is required. A job title alone does not establish a universal requirement.",
+        "verificationTips": "Consult the board for the relevant engineering branch, exemptions, exam and current rules."
+      },
+      {
+        "name": "NCEES naval architecture and marine PE exam",
+        "officialScope": "The national exam assesses engineering knowledge; each licensing board determines its own eligibility and licensing conditions.",
+        "workplaceBoundary": "Passing the exam is not itself a state PE license.",
+        "verificationTips": "Check current specifications and the licensing board before planning a sitting."
+      },
+      {
+        "name": "Federal vessel and rail inspection appointment",
+        "officialScope": "USCG vessel inspection and FRA rail inspection are distinct federal programs, with duties assigned under their own procedures.",
+        "workplaceBoundary": "The broad occupational category does not grant a credential, enforcement power or universal access to either program.",
+        "verificationTips": "Check the published position, agency training and delegated scope for the actual vacancy."
+      }
+    ],
+    "interviewChecklistTitle": "Before comparing offers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Engineering",
+        "question": "Which design deliverables can I prepare, who signs or reviews them, and what education costs are reimbursed?"
+      },
+      {
+        "label": "Inspection",
+        "question": "Which assets and locations are included, how are travel and shifts paid, and who decides a finding is closed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build two paper portfolios",
+    "summary": "Use the public O*NET occupational task pages and Cornell’s copy of 49 CFR 213.241 linked under Sources. Section 213.241(a) addresses recordkeeping by covered track owners; paragraph (b) sets record details for the inspections it specifies. Every item below is a paper exercise with invented inputs: no real equipment, locations, carriers, people, observations, operational decisions or submissions.",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "Engineering track",
+        "badge": "Design evidence",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET marine engineer Tasks section. Make a one-page map listing five distinct items named there: hull, superstructure, propulsion machinery, piping and boiler-room equipment. Draw only conceptual relationships; label any connection you cannot support as an assumption. Verify the five labels against the source and add its URL. This is not an engineering drawing."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the same O*NET Tasks section, especially hull design, ship stability, structural and weight analyses, and machinery arrangement. Make a one-page comparison with four rows: hull, stability analysis, weight analysis and propulsion machinery. For each row copy no more than a short label, describe the task in your own words and identify a possible deliverable as your hypothesis. Check all four tasks against the source; do not claim the source defines technical terms or specifies a design method."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "The O*NET task list names weight analysis. For an invented inventory only, enter item weights 12, 8, 5 and 3 metric tonnes in a table, add them to get 28 tonnes, and independently check 28 minus 3 equals 25 tonnes after removing the last item. Label both sums as arithmetic, retain units and list missing position and vessel data. These figures do not calculate displacement, stability, load limits or an acceptable design."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the O*NET task list and your earlier conceptual map to make an editor-created drawing and calculation inventory: four rows with document title, invented revision, input, open question and responsible review role. Trace each row to the public task or explicitly label it an assumption; have a peer reproduce the two week-three sums. Mark engineer preparation, assigned engineering review and any required authority decision separately. Nothing is signed, submitted or approved."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "Inspection track",
+        "badge": "Inspection evidence",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET transportation inspector Tasks section and Cornell’s reproduction of 49 CFR 213.241(a) and (b). Make a two-column sheet listing three O*NET cargo duties and five categories from paragraph (b): record author, track type, inspection date and location, location and nature of deviations, and remedial action taken by the inspector. Identify (a) as a covered track-owner recordkeeping duty and (b) as applying to records for inspections under §§ 213.4, 213.119, 213.233 and 213.235. This is not a universal cargo-inspector form or a grant of authority."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "For a paper example of an inspection within the set named in 49 CFR 213.241(b), use those five headings to create four invented draft track-record rows. Use labels A–D instead of real track, carrier or person identifiers; enter “unknown” for an unprovided author or action. For each row indicate whether date, location, deviation and action are present. Compare the headings to paragraph (b). Label incomplete records as educational drafts, not completed or compliant legal records; the listed requirements do not apply to every transportation inspection."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Choose two invented draft rows. For each, write a handoff with four fields: stated input, missing information, a question for the responsible record owner, and the role that would decide a real disposition. In the scenario, check the reported record categories against 49 CFR 213.241(b), which applies to the specified inspections, without inventing a violation, repair or date or claiming an enforcement power. Check both handoffs preserve unknowns and identify a recipient."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Audit the four draft rows: count how many have all five selected headings populated and how many still have an unknown; the counts must total four. Produce a one-page source-and-limitations note separating 49 CFR 213.241(a), the covered track owner’s duty to keep records for inspections required under the subpart, from paragraph (b), which specifies preparation and record details for the inspections it lists. Explain the invented inputs and separate record preparation from authorized physical action. A second reader should be able to reproduce the tally; a populated draft is not proof of legal compliance."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from work conditions",
+    "summary": "Mark the skills you want to practice and the working conditions you can accept independently. Neither list produces a career verdict.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "s1",
+        "track": "roleA",
+        "label": "Trace a calculation",
+        "summary": "Follow inputs and units from an assumption to an engineering result.",
+        "interviewQuestions": [
+          "How are junior calculations reviewed and corrected?"
+        ]
+      },
+      {
+        "id": "s2",
+        "track": "roleA",
+        "label": "Read a system drawing",
+        "summary": "Identify components and explain what a revision changes.",
+        "interviewQuestions": [
+          "Which drawings does a new hire help prepare?"
+        ]
+      },
+      {
+        "id": "s3",
+        "track": "roleB",
+        "label": "Record evidence",
+        "summary": "Describe an observation without adding an unsupported conclusion.",
+        "interviewQuestions": [
+          "What makes an inspection report complete?"
+        ]
+      },
+      {
+        "id": "s4",
+        "track": "roleB",
+        "label": "Follow an open issue",
+        "summary": "Track a finding to an authorized disposition and retain missing information.",
+        "interviewQuestions": [
+          "Who verifies a correction and closes the record?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "c1",
+        "label": "Desk concentration",
+        "summary": "Consider whether extended analysis and repeated revisions suit you.",
+        "interviewQuestions": [
+          "How is the week divided between design, meetings and visits?"
+        ]
+      },
+      {
+        "id": "c2",
+        "label": "Access and travel",
+        "summary": "Consider whether travel or site access windows fit your life.",
+        "interviewQuestions": [
+          "Which locations and hours are included?"
+        ]
+      },
+      {
+        "id": "c3",
+        "label": "Physical environment",
+        "summary": "Ask about the particular site, weather and access arrangements.",
+        "interviewQuestions": [
+          "What physical requirements and safety preparation apply?"
+        ]
+      },
+      {
+        "id": "c4",
+        "label": "Reporting conversations",
+        "summary": "Consider whether explaining an unresolved condition to another team is comfortable.",
+        "interviewQuestions": [
+          "Who handles disputed findings and escalation?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [],
+    "crossTrackNote": "A skill you want to develop and a condition you prefer to avoid are separate decisions.",
+    "offlinePrintHint": "Write down the conditions that matter before comparing vacancies."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper comparison",
+    "summary": "Choose one track. Use synthetic notes only: no real vessel, inspection, submission, physical work or operating decision. The two source forms address separate vessel contexts.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "The synthetic 13(A)(1) required heeling moment is 1,000 foot-pounds and 13(A)(2) correction is 200 foot-pounds. No test, supporting measurements or independent verification are provided. An unrelated synthetic offshore-supply worksheet records a missing machinery guard as one reported discrepancy; these two forms address different vessel contexts and do not describe one vessel. MSIS code, requirement issued and date completed are blank; no inspection or repair has actually occurred."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "USCG simplified stability job aid, page 2-13",
+        "href": "https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/5ps/Design%20and%20Engineering%20Standards/Naval%20Architecture%20Division/Simplified%20Stability/SST-JOB-AID-EX-CG-4006.pdf?ver=2019-04-29-111425-850",
+        "note": "Fields 13(A)(1), (2) and (3); a paper calculation is not a stability test."
+      },
+      {
+        "label": "USCG legacy offshore supply vessel inspection book, page 37",
+        "href": "https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/CG-CVC/CVC1/ocs/general/jobaid/CG-840_Offshore_Supply_Vessel_Inspection_Book.pdf",
+        "note": "Deficiency worksheet; current OCS job aids replaced legacy CG-840 books."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: engineering note",
+      "instruction": "Draft a short calculation note with the 13(A)(3) heeling moment for test. Identify evidence needed before a complete stability submission; name the engineering reviewer and make no approval claim."
+    },
+    "taskB": {
+      "title": "Track B: inspection note",
+      "instruction": "Draft one deficiency worksheet entry, preserving the missing fields as unknown and the status as open. Identify who may verify completion and who decides disposition under the assigned process."
+    },
+    "rubricTitle": "Each track checks four items",
+    "rubricHeading": "Check your chosen track",
+    "rubricPassRule": "Complete both shared checks and the two checks for your chosen track.",
+    "rubricItems": [
+      "Both: identify a synthetic input and one missing item.",
+      "Both: distinguish the author from an authorized reviewer.",
+      "Track A: calculate the heeling moment for test.",
+      "Track A: avoid claiming the arithmetic proves stability.",
+      "Track B: enter the reported discrepancy and preserve blank fields.",
+      "Track B: leave the item open pending authorized verification."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "The synthetic 13(A)(3) heeling moment for test is 1,000 + 200 = 1,200 foot-pounds. These inputs and this arithmetic do not establish that a vessel passed a stability test. Supporting measurements, the rest of the form and verified notes remain missing. I would send the calculation and assumptions to the assigned engineering reviewer; the relevant authority, when required, decides acceptance. No test, signature or release has occurred.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Record the reported missing machinery guard as one open discrepancy on a paper worksheet. The MSIS code, requirement issued and date completed remain unknown; do not invent them or report a completed repair. The named operator’s authorized personnel would perform any actual repair, and the assigned inspector or responsible authority would verify and decide disposition under its process. This synthetic paper record gives neither me nor every transportation inspector authority to enforce or release a vessel."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Use the tool that matches your current decision; you do not need to complete every assessment.",
+    "cards": [
+      {
+        "id": "interest",
+        "badge": "Interest",
+        "meta": "Next step",
+        "tone": "neutral",
+        "title": "Explore interests",
+        "description": "Start with the Holland 60 assessment if your direction is still open.",
+        "purposeHint": "Start with the Holland 60 assessment if your direction is still open.",
+        "ctaLabel": "Identify interests",
+        "href": "/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "Next step",
+        "tone": "neutral",
+        "title": "Compare working conditions",
+        "description": "Use the career assessment to consider work preferences and conditions.",
+        "purposeHint": "Use the career assessment to consider work preferences and conditions.",
+        "ctaLabel": "Explore work style",
+        "href": "/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Next step",
+        "tone": "neutral",
+        "title": "Change the pair",
+        "description": "Compare a different pair when you have another occupation in mind.",
+        "purposeHint": "Compare a different pair when you have another occupation in mind.",
+        "ctaLabel": "Compare occupations",
+        "href": "/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next action",
+        "meta": "Next step",
+        "tone": "neutral",
+        "title": "Record your questions",
+        "description": "Use the interest worksheet to capture interview questions and next steps.",
+        "purposeHint": "Use the interest worksheet to capture interview questions and next steps.",
+        "ctaLabel": "Open worksheet",
+        "href": "/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Explore each occupation",
+    "profileLinks": [
+      {
+        "label": "Marine engineers and naval architects",
+        "href": "/career/jobs/marine-engineers-and-naval-architects"
+      },
+      {
+        "label": "Transportation inspectors",
+        "href": "/career/jobs/transportation-inspectors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "0",
+      "question": "Which path fits me if I like hands-on work?",
+      "answer": "Start with the object you want to handle. The engineering route rewards sustained analysis of how a hull or system should perform and how changes affect other parts. Inspection asks you to establish what was observed, preserve uncertainty and report it within a defined scope. Both can involve sites and paperwork, so ask for a sample assignment and a description of the working environment rather than relying on the job title."
+    },
+    {
+      "id": "1",
+      "question": "Can I enter inspection first and move into engineering later?",
+      "answer": "Yes, but the move requires a deliberate education and experience plan. Inspection can build familiarity with equipment, records and how discrepancies are communicated. Engineering adds mathematics, design analysis and the ability to defend assumptions. Compare accredited programs, transfer credit and net cost, and ask the target employer which entry qualifications it accepts. Inspection experience is useful context; it does not itself grant a PE license or replace an engineering degree required by a particular role."
+    },
+    {
+      "id": "2",
+      "question": "Do I need a professional engineer license?",
+      "answer": "It depends on your state, services and role. PE licensure is a state-administered professional credential; the NCEES naval architecture and marine exam is one part of a licensing path, not a license. California and Texas have different education and experience rules. Some work or plans may require licensed responsibility or a regulator’s review, while the occupational title alone does not establish a universal PE requirement. A Coast Guard merchant mariner engineer endorsement is a different credential for seagoing duties."
+    },
+    {
+      "id": "3",
+      "question": "How should I compare offers and long-term pay?",
+      "answer": "Compare fixed base, paid hours, shift and travel terms, overtime eligibility and benefits on a consistent annual basis. A project or grade can affect engineering compensation; agency grades, assignments and shifts can affect inspection pay. Check what specialist responsibility, credential or performance actually enters each employer’s grade and bonus policy. Avoid positions restricted to rote copying if they give no route to design review or inspection judgment. The five-year example above is a budgeting scenario, not a predicted pay ladder."
+    },
+    {
+      "id": "4",
+      "question": "Will AI or software do these jobs in 2026?",
+      "answer": "Software can help organize inspection entries, flag missing fields, compare drawing revisions or calculate with entered values. Those outputs still depend on correct inputs and the limits of the assigned method. An engineer must check assumptions and results; an inspector must establish what was actually observed and route unresolved issues. Only the person or organization assigned authority can make the relevant decision. No replacement rate or staffing prediction follows from these examples."
+    },
+    {
+      "id": "5",
+      "question": "Is a marine cargo inspector the same as a federal vessel inspector?",
+      "answer": "No. Transportation inspectors form a broad occupational category, and marine cargo surveyors are one possible assignment. A private surveyor’s contract and employer define the work; a Coast Guard marine inspector works within federal procedures and delegated authority. Do not assume a common job title gives either the same power to issue requirements, enforce regulations or decide a vessel can depart."
+    },
+    {
+      "id": "6",
+      "question": "Can I use the five-minute exercise to certify a vessel?",
+      "answer": "No. The exercise is a paper comparison with synthetic entries and incomplete information. Its one arithmetic step and one open record show how each role organizes evidence. A real stability assessment or physical inspection requires the correct vessel-specific procedure, qualified personnel, complete records and the decisions of designated authorities."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "sources",
+      "title": "Sources and scope",
+      "links": [
+        {
+          "label": "O*NET marine work and wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2121.00?st=CA"
+        },
+        {
+          "label": "O*NET transportation inspector wages",
+          "href": "https://www.onetonline.org/link/localwages/53-6051.00?st=CA"
+        },
+        {
+          "label": "Marine wages in Texas",
+          "href": "https://www.onetonline.org/link/localwages/17-2121.00?st=TX"
+        },
+        {
+          "label": "Inspector wages in Texas",
+          "href": "https://www.onetonline.org/link/localwages/53-6051.00?st=TX"
+        },
+        {
+          "label": "USCG Marine Safety Center machinery",
+          "href": "https://www.dco.uscg.mil/Our-Organization/Assistant-Commandant-for-Prevention-Policy-CG-5P/Commercial-Regulations-standards-CG-5PS/Marine-Safety-Center-MSC/ENG/"
+        },
+        {
+          "label": "USCG Marine Safety Center hull",
+          "href": "https://www.dco.uscg.mil/Our-Organization/Assistant-Commandant-for-Prevention-Policy-CG-5P/Commercial-Regulations-standards-CG-5PS/Marine-Safety-Center-MSC/Hull/"
+        },
+        {
+          "label": "California PE application",
+          "href": "https://www.bpelsg.ca.gov/applicants/appintrope"
+        },
+        {
+          "label": "Texas PE requirements",
+          "href": "https://pels.texas.gov/lic_basic.htm"
+        },
+        {
+          "label": "NCEES naval architecture and marine PE exam",
+          "href": "https://ncees.org/exams/pe-exam/naval-architecture-and-marine/"
+        },
+        {
+          "label": "FRA track inspection reporting",
+          "href": "https://railroads.dot.gov/sites/fra.dot.gov/files/2026-03/Track_Structures_CM_2026_Vol_I_Ch2_Field_Reporting_Procedures_and_Forms.pdf"
+        },
+        {
+          "label": "USCG stability job aid",
+          "href": "https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/5ps/Design%20and%20Engineering%20Standards/Naval%20Architecture%20Division/Simplified%20Stability/SST-JOB-AID-EX-CG-4006.pdf?ver=2019-04-29-111425-850"
+        },
+        {
+          "label": "USCG legacy offshore inspection book",
+          "href": "https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/CG-CVC/CVC1/ocs/general/jobaid/CG-840_Offshore_Supply_Vessel_Inspection_Book.pdf"
+        },
+        {
+          "label": "USCG current offshore inspection aids",
+          "href": "https://www.dco.uscg.mil/OCSNCOE/Regulatory-Guidance/Inspection-Job-Aids/"
+        },
+        {
+          "label": "BLS entry education",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "O*NET marine occupational tasks",
+          "href": "https://www.onetonline.org/link/summary/17-2121.00"
+        },
+        {
+          "label": "O*NET transportation inspector tasks",
+          "href": "https://www.onetonline.org/link/summary/53-6051.00"
+        },
+        {
+          "label": "BLS marine career handbook",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/marine-engineers-and-naval-architects.htm"
+        },
+        {
+          "label": "BLS 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        },
+        {
+          "label": "49 CFR 213.241(a)–(b), track inspection records — Cornell LII reproduction",
+          "href": "https://www.law.cornell.edu/cfr/text/49/213.241",
+          "note": "Paragraph (a) concerns recordkeeping by covered track owners; (b) sets details for records of inspections under §§ 213.4, 213.119, 213.233 and 213.235. Not a universal transport-inspector rule."
+        }
+      ]
+    }
+  ]
+}

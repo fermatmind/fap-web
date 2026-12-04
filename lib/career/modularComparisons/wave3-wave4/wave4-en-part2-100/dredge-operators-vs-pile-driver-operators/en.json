@@ -1,0 +1,592 @@
+{
+  "pairId": "dredge-operators-vs-pile-driver-operators",
+  "locale": "en",
+  "title": "Dredge Operator vs. Pile Driver: Remove Sediment or Install Foundations?",
+  "description": "Compare dredging and pile driving by equipment, crew handoffs, U.S. pay, qualifications and a waterfront plan-reading exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At a waterfront project, one crew removes sediment beneath the water and another installs piles for a new structure. The dredge operator works with excavation equipment and depth information. The pile driver operator positions and operates piling equipment with the foundation crew. Their work can meet at the same shoreline, but an excavation reading and an installed pile record answer different questions. If you want to control how material comes out of a waterway, investigate dredging. If you want to work with the crew installing structural supports, investigate pile driving.",
+    "roleA": {
+      "badgeTitle": "Dredge Operator",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Dredger, dredge plant operator",
+      "keywords": "Cutterhead, suction boom, pump, depth gauge, pipeline"
+    },
+    "roleB": {
+      "badgeTitle": "Pile Driver Operator",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Pile driver, piling rig operator",
+      "keywords": "Pile leads, hammer, hoisting controls, pile record"
+    },
+    "interviewBoundaryTitle": "Questions to bring to a job shadow",
+    "interviewBoundaryQuestions": [
+      "Which depth and positioning information does the dredge operator record, and who reviews the survey?",
+      "Which pile-driving rig will a new operator learn, and who coordinates the exclusion zone and signals?"
+    ],
+    "riasecBoundaryNote": "RCI identifies the three highest interest dimensions in FermatMind’s occupation vectors. O*NET separately lists RC as a shorter code for each occupation. Interest is a prompt for exploration, not a qualification or guarantee of competence."
+  },
+  "topology": {
+    "title": "From excavation to the foundation crew",
+    "summary": "A waterfront project can require sediment removal and structural support. The handoff has to distinguish what was observed, what the engineer reviewed and which area the next crew may use.",
+    "ariaLabel": "Dredge and pile-driving work connected by a project handoff",
+    "leftZoneTitle": "Dredging crew",
+    "leftSteps": [
+      {
+        "title": "Locate the assignment",
+        "detail": "Read the area, project datum and specified excavation information from the documents provided to the crew."
+      },
+      {
+        "title": "Monitor removal",
+        "detail": "Operate the assigned plant as trained. Record the location, depth and equipment status needed for the project handoff."
+      },
+      {
+        "title": "Send the record",
+        "detail": "The designated dredge contact sends observations and unresolved discrepancies for project review. A field observation does not by itself accept the excavation."
+      }
+    ],
+    "centerZoneTitle": "Project review",
+    "upperBridge": {
+      "title": "Dredge information",
+      "line1": "Position, datum and observed depth",
+      "line2": "Any unconfirmed destination or survey discrepancy"
+    },
+    "lowerBridge": {
+      "title": "Pile crew instruction",
+      "line1": "Assigned locations and work-area status",
+      "line2": "Named project contact and release procedure"
+    },
+    "rightZoneTitle": "Pile-driving crew",
+    "rightSteps": [
+      {
+        "title": "Receive the plan",
+        "detail": "Identify the pile location and the rig assigned to the crew. Check how the designated site lead communicates area access."
+      },
+      {
+        "title": "Coordinate installation",
+        "detail": "Work with the piling crew and its communication system. Leads, hammer and hoisting controls are specific to the rig and the work."
+      },
+      {
+        "title": "Record and hand over",
+        "detail": "Report installed segments and unresolved questions. Project personnel determine acceptance under the actual plan and contract."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences in the work",
+    "summary": "The same project may use both trades, yet their tools, records and responsibility differ. Ask the employer to describe the actual equipment and work setting.",
+    "roleAColumn": "Dredge operator",
+    "roleBColumn": "Pile driver operator",
+    "expandButtonLabel": "Show 4 more rows",
+    "collapseButtonLabel": "Hide 4 rows",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Work product",
+        "roleA": "An excavation status record can identify a water-side position, depth reference and equipment question for the project team.",
+        "roleB": "A pile-installation record can identify the pile location, installed segment and any condition requiring the project team's review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "First-line equipment",
+        "roleA": "A suction dredge may use a cutterhead, suction boom, hydraulic pump, depth gauge and pipeline. Other dredge plants have different layouts.",
+        "roleB": "A pile-driving rig can use leads to guide a pile and a hammer to drive it. Hoisting controls and the rig configuration depend on the equipment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "measurement",
+        "dimension": "What the number means",
+        "roleA": "A depth gauge or survey reading relates an underwater elevation to a stated datum. A deeper excavation number is not a pile embedment measurement.",
+        "roleB": "A pile length or embedment measurement concerns the installed structural element. Do not compare it directly with a dredged surface elevation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tradeoff",
+        "dimension": "Daily cost of the work",
+        "roleA": "The work can be on or near water and may depend on weather, project windows and crew access. Ask about boarding, rotation, noise and travel.",
+        "roleB": "The crew works around large suspended components, noise and changing site access. Ask how ground conditions, rig setup and exclusion zones affect a normal shift.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "Authority and handoff",
+        "roleA": "The operator reports excavation observations to the designated lead. The project review and permit conditions define what happens next.",
+        "roleB": "The operator follows the installation plan and crew's signals. A pile log does not alone accept the foundation or release another work area.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Training and entry",
+        "roleA": "Ask which plant a new crew member will learn, who supervises control operation and how an employer checks depth and position information.",
+        "roleB": "Ask for the specific rig, qualification, certification and employer evaluation route. Massachusetts and New York City examples apply to defined equipment and locations.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employer",
+        "dimension": "Employer and project cycle",
+        "roleA": "A dredging contractor may work on navigation maintenance, a port or waterfront project. Ask how often crews travel and what happens between projects.",
+        "roleB": "A foundation contractor may install piles for bridges, piers or retaining structures. Ask about mobilization, shift duration and paid time during a delay.",
+        "defaultVisible": false
+      },
+      {
+        "id": "change",
+        "dimension": "Moving between jobs",
+        "roleA": "Inspection and shift handoff habits can transfer. Pile leads, hammer controls and installation records still require equipment-specific instruction.",
+        "roleB": "Communication around a rig can help in a dredging crew. Underwater depth, datum and the dredge plant remain separate subjects to learn.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two crews, one unfinished handoff",
+    "summary": "This simulated case follows separate excavation and pile records through a waterfront project's designated review process.",
+    "triggerLabel": "Shift change: ",
+    "triggerBody": "A dredging crew reports two completed material loads. Nearby, a pile crew has recorded two installed segments against its assigned plan. The practice project engineer reviews the records; the site superintendent decides whether the next area is released. The disposal destination and the final survey are still unconfirmed.",
+    "triggerCaveat": "The scene is editorial practice. The actual contract, permits and assigned site personnel determine the approval and execution roles.",
+    "rows": [
+      {
+        "stage": "Dredge record",
+        "roleLabel": "Dredge operator",
+        "tone": "roleA",
+        "verifiedFacts": "The shift has documented load identifiers and quantities.",
+        "openGaps": "A proposed disposal location is not a confirmed destination, and a pair of loads cannot establish the total excavation volume.",
+        "actionAndApproval": "Send the record to the designated project engineer. Keep the destination question open until the responsible party confirms it."
+      },
+      {
+        "stage": "Pile record",
+        "roleLabel": "Pile driver operator",
+        "tone": "roleB",
+        "verifiedFacts": "The crew has an installation record for two separate segments.",
+        "openGaps": "The remaining segment and final installed survey have not been accepted.",
+        "actionAndApproval": "Pass the segment lengths and outstanding questions to the pile crew lead and project engineer. Do not mark the foundation complete from the shift tally alone."
+      },
+      {
+        "stage": "Site handoff",
+        "roleLabel": "Site superintendent",
+        "tone": "roleB",
+        "verifiedFacts": "The incoming shift has two different work records and a named review contact.",
+        "openGaps": "Engineer review, any permit conditions and the site's release decision remain separate.",
+        "actionAndApproval": "In this practice plan, the engineer reviews both records against the proposed boundaries and resolves questions that affect the handoff. The superintendent decides whether to release the area after that review. A previously designated authorized crew member carries out the approved handoff. If any review, decision or authorized executor is missing, keep the area unreleased."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Check the record before closing the shift",
+    "recoveryAcceptanceCriteria": "Before release in this simulated plan, the project engineer reviews the two records against their respective proposed boundaries and resolves the questions affecting the handoff. The superintendent makes the release decision, and a predesignated authorized crew member carries it out. If the review, decision or authorized executor is missing, the area remains unreleased. The incoming team must also be able to trace quantities, units and the named contacts.",
+    "defenseLayerNote": "A public application is evidence of a proposal. It does not authorize construction or substitute for the current permit, approved plans and site instructions."
+  },
+  "payAndCerts": {
+    "title": "Pay, qualification and authority",
+    "summary": "A project permit, an individual credential and an employer's machine evaluation answer different questions.",
+    "salaryHeading": "May 2025 national annual wages",
+    "salaryBody": "The two national employee wage distributions overlap even though their medians are different. In U.S. dollars per year, the 10th, 25th, median, 75th and 90th percentile estimates were $41,080, $46,430, $49,640, $62,070 and $74,140 for dredge operators and $48,790, $58,510, $73,300, $106,430 and $124,600 for pile driver operators. The pile-driver median was $23,660 per year above the dredge median. That descriptive difference does not predict an individual's pay after changing jobs. The May 2025 OEWS estimates cover wage and salary employees, exclude the self-employed and measure straight-time gross pay. Overtime premiums, shift differentials, nonproduction bonuses and employer benefit costs are excluded; production bonuses and commissions may be included.\n\nPay over a project depends on the written arrangement for hours and time away as well as the rate. Ask whether travel, lodging, weather delays, rig setup and shift premiums are paid for the specific job. A dredge crew may be scheduled around a waterway project window; a foundation crew may be scheduled around site access and installation phases. These work structures do not prove which role earns more at a particular employer. For covered public construction, ask for the actual classification and wage terms rather than applying a national average to a contract.\n\nCompare a paid training opportunity and a self-funded course over the same first 60 months using their real terms. Add expected take-home pay received in each period, including paid training, and subtract tuition, equipment, travel and financing costs you would pay. List expected gaps, hours and taxes as assumptions, and keep benefits separate. Do not count training pay twice. BLS describes paid on-the-job training in some construction equipment apprenticeships, but the offer must establish the applicable program and your eligibility. A course or an apprenticeship application does not guarantee a later job.",
+    "certs": [
+      {
+        "name": "Federal equipment boundary",
+        "officialScope": "OSHA's construction crane and derrick rules address dedicated pile drivers in §1926.1439, subject to the section's stated exceptions.",
+        "workplaceBoundary": "The exact equipment and use determine which rules apply. A project label or a dredge job title does not establish that a worker is qualified to operate the pile-driving rig.",
+        "verificationTips": "Identify the machine and ask the employer how its operator training, certification and evaluation requirements are met.",
+        "officialLinks": [
+          {
+            "label": "OSHA dedicated pile drivers",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1439"
+          }
+        ]
+      },
+      {
+        "name": "Massachusetts and New York City examples",
+        "officialScope": "Massachusetts lists drill rigs and pile drivers in hoisting restriction 4B. For the Class A hoisting operator path, New York City DOB requires an additional valid NCCCO certification card covering dedicated pile drivers.",
+        "workplaceBoundary": "The NYC example is city-specific. These examples do not establish a general individual dredge-operator license or a rule for every machine in New York State.",
+        "verificationTips": "Check the machine, attachments and work location with the licensing authority and employer.",
+        "officialLinks": [
+          {
+            "label": "Massachusetts hoisting categories",
+            "href": "https://www.mass.gov/info-details/guide-to-engineering-restrictions"
+          },
+          {
+            "label": "NYC Class A hoisting license",
+            "href": "https://www.nyc.gov/site/buildings/industry/obtain-a-class-a-hoisting-machine-operator-license.page"
+          }
+        ]
+      },
+      {
+        "name": "Dredging project permits",
+        "officialScope": "Project permits address a location and an activity. New York DEC and California Water Boards describe different agency processes for work in waters under their jurisdiction.",
+        "workplaceBoundary": "A permit holder's obligations are distinct from an individual operator's training or qualification. Check the actual permit and current conditions.",
+        "verificationTips": "Ask who holds the permit and communicates approved limits to the crew.",
+        "officialLinks": [
+          {
+            "label": "New York DEC Protection of Waters",
+            "href": "https://dec.ny.gov/regulatory/permits-licenses/waterways-coastlines-wetlands/protection-of-waters-program"
+          },
+          {
+            "label": "California Water Boards",
+            "href": "https://www.waterboards.ca.gov/water_issues/programs/cwa401/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Identify the equipment and the decision owner",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Rig training",
+        "question": "Which dredge plant or pile-driving rig would I learn, who supervises training, and how is my competency assessed?"
+      },
+      {
+        "label": "Site authority",
+        "question": "Who reviews the depth and pile records, and who can release the next area under the project's procedures?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test the tasks and ask about the working conditions",
+    "summary": "Mark the skills you want to practice and separately identify the conditions you can accept. Equipment familiarity does not answer questions about travel, access to water or the shift schedule.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "records",
+        "track": "roleA",
+        "label": "Read a depth record",
+        "summary": "Find the datum, location, time and unit. Keep an observation separate from a survey acceptance decision.",
+        "interviewQuestions": [
+          "Who reviews a depth discrepancy and what appears in the shift record?"
+        ]
+      },
+      {
+        "id": "install",
+        "track": "roleB",
+        "label": "Read an installation tally",
+        "summary": "Check that every pile segment has a location, length and unresolved status. Do not convert a tally into final acceptance.",
+        "interviewQuestions": [
+          "How does the crew record completed piles and communicate exceptions?"
+        ]
+      },
+      {
+        "id": "signals",
+        "track": "roleB",
+        "label": "Understand the crew communication path",
+        "summary": "Write down who sends an instruction, who receives it and what happens if the signal is unclear. Practice only on paper until trained.",
+        "interviewQuestions": [
+          "Which signals and stop procedure does this rig use?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "water",
+        "track": "roleA",
+        "label": "Working on or near water",
+        "summary": "Ask about access to the dredge, boarding, weather and how shifts are handed over when crews change.",
+        "interviewQuestions": [
+          "How do crews reach the dredge and what happens when weather prevents access?"
+        ]
+      },
+      {
+        "id": "rig",
+        "track": "roleB",
+        "label": "Noise and rig work zone",
+        "summary": "Ask how the site manages noise, heavy machinery and exclusion areas, and what protective equipment the job requires.",
+        "interviewQuestions": [
+          "What parts of rig setup involve the operator and which parts belong to another crew?"
+        ]
+      },
+      {
+        "id": "travel",
+        "track": "roleA",
+        "label": "Travel, project gaps and shift length",
+        "summary": "Compare the real rotation, travel time and paid hours between projects. Note what you would pay for accommodation and meals.",
+        "interviewQuestions": [
+          "What happened to paid hours during the most recent project delay?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who approves a change to the work area?"
+    ],
+    "crossTrackNote": "The two trades share equipment awareness and crew coordination. They still require different machine training and records, and neither job title automatically establishes project approval.",
+    "offlinePrintHint": "Bring one task question and one working-condition question to an employer or job shadow."
+  },
+  "tools": {
+    "title": "Explore your next step",
+    "summary": "Choose the tool that answers the question you have now.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore interest in hands-on and structured work activities.",
+        "purposeHint": "Use it when you want to describe which tasks appeal to you.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on the activities, working style and conditions you value.",
+        "purposeHint": "Use it when schedule, work setting or responsibility matters.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare two careers",
+        "meta": "Two careers",
+        "tone": "neutral",
+        "title": "Compare another job",
+        "description": "Place another occupation beside a dredge or pile-driving role.",
+        "purposeHint": "Use it when another construction or maritime job is on your list.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save questions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Prepare for an employer conversation",
+        "description": "Record the equipment, license and project questions you want answered.",
+        "purposeHint": "Use it when you have a specific training program or job opening.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupations",
+    "profileLinks": [
+      {
+        "label": "Dredge Operators",
+        "href": "/en/career/jobs/dredge-operators"
+      },
+      {
+        "label": "Pile Driver Operators",
+        "href": "/en/career/jobs/pile-driver-operators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare a dredging offer with a pile-driving offer?",
+      "answer": "Start with the written base rate and expected paid hours. Put overtime, shifts, allowances and bonuses on separate lines. Ask what machine duties, training and assessments the employer uses for pay grades or progression. Check whether an entry role provides a path to dredge controls and depth records or to pile leads and hammer controls, instead of indefinite repetitive support. For two offers, use the same area and experience level, annualize guaranteed pay using the stated paid weeks and hours, and list variable pay, travel costs and benefits separately."
+    },
+    {
+      "id": "work",
+      "question": "How is a dredge record different from a pile record?",
+      "answer": "A dredge record can identify where material was removed and the depth reference. A pile record concerns an installed structural element and its location or length. Neither record alone establishes project acceptance. The project engineer and authorized site personnel follow the actual plans and contract."
+    },
+    {
+      "id": "transition",
+      "question": "Can experience on a dredge qualify me to run a pile driver?",
+      "answer": "Experience with inspection and crew communication can be useful, but it does not by itself establish qualification on another machine. Ask about the specific rig, employer evaluation and the requirements in the location where the work occurs. A dredge plant and a dedicated pile-driving rig have different controls and hazards."
+    },
+    {
+      "id": "license",
+      "question": "Are the same licenses required for these two jobs?",
+      "answer": "No single job title determines every credential. Massachusetts lists a 4B category for drill rigs and pile drivers. New York City’s Class A hoisting operator instructions require an additional valid NCCCO certification card covering dedicated pile drivers. A dredging permit concerns a project. Identify the machine, location and duties before checking the responsible authority."
+    },
+    {
+      "id": "conditions",
+      "question": "What conditions should I compare before accepting an offer?",
+      "answer": "Ask about water-side access, shift changes and travel for the dredge. For pile driving, ask about the rig work zone, setup, noise and crew coordination. For either job, ask whether weather delays and travel days are paid and which protective equipment the employer provides."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A spreadsheet can organize depth observations or pile installation entries, and a digital checklist can highlight missing fields. A person must verify the source, unit and site conditions. A generated summary does not approve excavation, accept a pile or release a work area. The cited sources do not establish a replacement rate or an adoption trend."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build a paper-only waterfront portfolio",
+    "summary": "Choose one track. Use the public records listed below to make four different outputs that another reader can check. The materials do not qualify anyone to operate machinery or authorize work.",
+    "tracks": [
+      {
+        "id": "dredge",
+        "title": "Dredge track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use O*NET's dredge tasks to make a table of four named components and the stated control action for each. Cite the task and mark any unstated connection or flow as unknown."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the USACE notice and make a project card with proposed dredge quantity, area, depth reference and allowable overdredge. Mark all figures as proposed and identify which quantities are approximate."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compare the New York DEC and California Water Board project-permitting pages. Write two separate summaries of the agency, activity and location covered. If the California page is unavailable, start with this excerpt: a proposed discharge of dredged or fill material to state waters can require a state or regional board application. Flag the final permit status as unknown."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the USACE Dredging Quality Management specification page to identify the operational records and reporting for each plant type. Offline note: the page describes position and operational-status data; reporting requirements vary by plant and contract. List a project-specific question that only the designated contact can answer."
+          }
+        ]
+      },
+      {
+        "id": "pile",
+        "title": "Pile-driving track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use O*NET's pile-driver task page to make a table of three equipment or crew actions. Cite the task supporting each and separate positioning, driving and record questions."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the same USACE notice and make a bulkhead proposal card: material, proposed linear length, location within the project and application status. Keep actual installed length unknown."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compare Massachusetts and New York City official licensing instructions. List the 4B equipment category and the NYC Class A route and its additional NCCCO dedicated-pile-driver certification requirement in separate columns. Offline note: Massachusetts lists drill rigs and pile drivers in 4B. Identify the actual machine and jurisdiction as required inputs."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read OSHA §1926.1439 and create a page that identifies its equipment scope and points readers to the relevant construction crane subpart. Mark equipment-specific exceptions as items to check in the full standard rather than giving operating instructions."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations and preparation",
+      "links": [
+        {
+          "label": "O*NET Dredge Operators",
+          "href": "https://www.onetonline.org/link/summary/53-7031.00"
+        },
+        {
+          "label": "O*NET Pile Driver Operators",
+          "href": "https://www.onetonline.org/link/summary/47-2072.00"
+        },
+        {
+          "label": "BLS Construction Equipment Operators",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/construction-equipment-operators.htm"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 wage distributions",
+      "links": [
+        {
+          "label": "Dredge national wages",
+          "href": "https://www.onetonline.org/link/localwages/53-7031.00"
+        },
+        {
+          "label": "Pile driver national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2072.00?st=TX"
+        },
+        {
+          "label": "OEWS methods, page 4",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Machine and project authority",
+      "links": [
+        {
+          "label": "OSHA §1926.1439",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1439"
+        },
+        {
+          "label": "Massachusetts hoisting categories",
+          "href": "https://www.mass.gov/info-details/guide-to-engineering-restrictions"
+        },
+        {
+          "label": "NYC Class A hoisting operator",
+          "href": "https://www.nyc.gov/site/buildings/industry/obtain-a-class-a-hoisting-machine-operator-license.page"
+        },
+        {
+          "label": "New York DEC Protection of Waters",
+          "href": "https://dec.ny.gov/regulatory/permits-licenses/waterways-coastlines-wetlands/protection-of-waters-program"
+        },
+        {
+          "label": "California Water Boards",
+          "href": "https://www.waterboards.ca.gov/water_issues/programs/cwa401/"
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Public proposal used in the exercise",
+      "links": [
+        {
+          "label": "USACE Philadelphia public notice NAP-2025-00182-46, page 2",
+          "href": "https://www.nap.usace.army.mil/Portals/39/docs/regulatory/publicnotices/2025/2025-00182_Final_PN%20with%20Outfall_Signed.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Portfolio material",
+      "requiresPlugin": "thirtyDay",
+      "links": [
+        {
+          "label": "USACE Dredging Quality Management specifications",
+          "href": "https://dqm.usace.army.mil/requirements/specifications"
+        }
+      ]
+    }
+  ],
+  "desktopExercise": {
+    "sectionTitle": "Read a bulkhead and dredging proposal",
+    "summary": "Choose one track and use the practice log on paper for five minutes.",
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "USACE Philadelphia public notice NAP-2025-00182-46, PDF page 2",
+        "href": "https://www.nap.usace.army.mil/Portals/39/docs/regulatory/publicnotices/2025/2025-00182_Final_PN%20with%20Outfall_Signed.pdf#page=2",
+        "note": "The notice describes a proposal. It does not establish approval or provide the practice log."
+      }
+    ],
+    "factSummaryHeading": "Offline source and practice card: ",
+    "factSummarySegments": [
+      {
+        "text": "The September 2025 notice proposes a 460-foot sheet pile bulkhead and dredging approximately 7,000 cubic yards over 56,800 square feet. It proposes deepening a berth to minus 22 feet below mean low water, plus two feet of allowable overdredge. This is a permit proposal, not authorization."
+      },
+      {
+        "text": "Practice log: dredge loads A and B are 240 and 180 cubic yards. The disposal destination remains unconfirmed. Separate pile segments A and B are 60 and 50 linear feet. These figures are editorial inputs, not the final survey or installed length. The dredge lead and pile crew lead send their records to the project engineer. The site superintendent decides whether to release the next work area."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Prepare a dredge handoff",
+      "instruction": "Add the two practice loads and report the total with its unit. Identify the unknown destination, the source status and who reviews the record. Do not infer final excavation volume from two loads."
+    },
+    "taskB": {
+      "title": "Track B: Prepare a pile handoff",
+      "instruction": "Add the two practice segments and compare the total with the proposed 460 linear feet. Report the remaining length, the review and release roles, and why this record does not establish completion."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common items and both items for that track.",
+    "rubricItems": [
+      "Common: Identify the proposed 460-foot bulkhead and the approximately 7,000-cubic-yard dredging amount.",
+      "Common: State that the public notice is a proposal and final survey or installed completion is unknown.",
+      "Track A: Add the loads to 420 cubic yards and flag the disposal destination as unconfirmed.",
+      "Track A: Send the load record from the dredge lead to the project engineer for review.",
+      "Track B: Add the segments to 110 linear feet and identify 350 feet remaining against the proposal.",
+      "Track B: Send the pile record from the crew lead to the engineer, with release decided by the superintendent."
+    ],
+    "sampleAnswerALabel": "Dredge sample: ",
+    "sampleAnswerA": "The notice proposes a 460-foot bulkhead and about 7,000 cubic yards of dredging. The notice is an application and does not establish approval. Practice loads A and B total 420 cubic yards. The disposal destination remains unconfirmed. Dredge lead to project engineer: please review both load entries and identify the destination before the next handoff. Two loads do not establish the project’s final excavation volume or a completed survey. Keep the practice numbers separate from the public proposal.",
+    "sampleAnswerBLabel": "Pile sample: ",
+    "sampleAnswerB": "The notice proposes a 460-foot bulkhead and approximately 7,000 cubic yards of dredging. It does not establish approval. The two practice pile segments total 110 linear feet, leaving 350 feet against the proposed length. Pile crew lead to project engineer: review the segment record and confirm what remains open. The site superintendent decides whether to release the next work area. The record does not establish the installed final length or acceptance; it is a practice tally, not a survey."
+  }
+}

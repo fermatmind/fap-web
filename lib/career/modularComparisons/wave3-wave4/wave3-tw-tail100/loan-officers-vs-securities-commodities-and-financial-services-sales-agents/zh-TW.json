@@ -1,0 +1,628 @@
+{
+  "pairId": "loan-officers-vs-securities-commodities-and-financial-services-sales-agents",
+  "locale": "zh-TW",
+  "title": "放款經辦 vs 證券期貨與金融服務業務員：跟著一筆貸款走，還是把金融商品說清楚？",
+  "shortTitle": "放款經辦 vs 證券期貨與金融服務業務員",
+  "description": "銀行授信、放款作業、證券營業員及期貨業務怎麼選？比較臺灣工作交付、門檻、獎金和適合度，再做五分鐘轉介練習。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "店家拿著證券對帳單來問週轉金，順口問能不能開期貨戶。放款經辦要先查這份文件能證明什麼；證券或期貨業務員要確認自己能受理哪一項、客戶要開的又是哪種帳戶。願意循資料、風險與核決追個案，先看放款作業或授信。喜歡聽出客戶需求、把服務限制用人話說清，再看證券、期貨等金融服務前線。兩者都有業務性職缺，面試看最核心的交付是徵信送審，還是客戶與商品紀錄。",
+    "roleA": {
+      "badgeTitle": "放款經辦",
+      "riasecLabel": "何倫 CES",
+      "aliases": "銀行放款經辦、授信人員、房貸專員、企業授信助理",
+      "keywords": "對帳單、聯徵、還款能力、核決、對保"
+    },
+    "roleB": {
+      "badgeTitle": "證券期貨與金融服務業務員",
+      "riasecLabel": "何倫 ECS",
+      "aliases": "證券營業員、券商業務、高級業務員、期貨業務員",
+      "keywords": "業務登記、開戶及風險說明、適合度"
+    },
+    "interviewBoundaryTitle": "同樣在金融業，誰看你的成果？",
+    "interviewBoundaryQuestions": [
+      "放款：新人會從整理缺件走到寫一部分徵信嗎？由哪一層主管核決？",
+      "證券期貨：我會負責哪類開戶或客戶需求？哪些要轉給其他登記人員？"
+    ],
+    "riasecBoundaryNote": "何倫碼取自本站職業興趣向量前三項。用它整理想嘗試的工作活動，應徵條件、任用資格和工作能力另行確認。"
+  },
+  "topology": {
+    "title": "一次提問，走兩份不同的正式紀錄",
+    "summary": "貸款先有用途、文件和審查，商品服務則認清客戶身分、業別與服務內容。約定只分享獲准的資訊，再由各自窗口回覆，才能讓客戶知道受理進度。",
+    "ariaLabel": "放款經辦和證券期貨與金融服務業務員的工作交接",
+    "leftZoneTitle": "放款經辦",
+    "leftSteps": [
+      {
+        "title": "分貸款用途",
+        "detail": "週轉、房貸或其他申請"
+      },
+      {
+        "title": "核對證明力",
+        "detail": "收入、負債、資金用途及擔保"
+      },
+      {
+        "title": "送審等待核決",
+        "detail": "列缺件與回覆權限，再安排後續"
+      }
+    ],
+    "centerZoneTitle": "兩邊交接",
+    "upperBridge": {
+      "title": "同意後轉介",
+      "line1": "最少必要聯絡資料",
+      "line2": "哪項問題待回覆"
+    },
+    "lowerBridge": {
+      "title": "各自回覆進度",
+      "line1": "貸款尚在何階段",
+      "line2": "證券或期貨有無受理"
+    },
+    "rightZoneTitle": "證券期貨與金融服務業務員",
+    "rightSteps": [
+      {
+        "title": "先問客戶要什麼",
+        "detail": "證券、期貨或其他服務"
+      },
+      {
+        "title": "對業別與登記",
+        "detail": "核有權受理窗口及應做說明"
+      },
+      {
+        "title": "寫下聯絡結果",
+        "detail": "記已說明、仍待確認與接手人"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "一個要走核貸，一個要把商品及服務說清楚",
+    "summary": "房貸、企業授信、證券經紀及期貨服務都可能跟同一客戶有往來。讀頭銜之外，也要看雇主是否把業務開發、審查、交割、開戶和售後分在不同組。",
+    "roleAColumn": "放款經辦",
+    "roleBColumn": "證券期貨與金融服務業務員",
+    "expandButtonLabel": "展開三列",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "id": "row-0",
+        "dimension": "每天交什麼",
+        "roleA": "申請資料、聯徵來源、用途、還款來源與風險整理，最後是一份讓審查人能回頭找到原文件的紀錄。依分工也會追核決條件、對保及貸後檢查。",
+        "roleB": "把客戶在證券、期貨或其他金融服務所問的事項，按受理類型、適合度及授權留存。需跨部門時交清待辦及負責人，避免只有「有聯絡」而看不出已完成哪一步。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-1",
+        "dimension": "個人與企業放款",
+        "roleA": "房貸可查收入、標的鑑價和擔保，企業週轉要釐清資金需求、營運資料及還款理由。不同信用用途會換一份檢查清單，貸後也要能找到原核決條件。",
+        "roleB": "若客戶因週轉詢問變現或帳戶服務，先釐清所問是帳戶作業、金融商品或投資意思。對帳單可供有權人依流程使用，不能替客戶推知現在要做什麼。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "證券與期貨",
+        "roleA": "銀行可能以有價證券或帳戶文件輔助了解資產或擔保。如何採認由銀行的證據及作業規則決定，經辦照核決分工記錄。",
+        "roleB": "證券商的受託買賣及其他工作按角色辦理，期貨另看期貨業務員資格及登記。碰到適用金融適合度要求的商品，還要依該類商品與金融服務規則辦理。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "雇主與忙碌節奏",
+        "roleA": "銀行、信用合作社等機構可依客群分案件，房貸可能跟交易日期，企金有財報或貸後時間。櫃檯受理、人員開發與後端核決各有期限。",
+        "roleB": "證券商、期貨商和其他金融機構的客群與分工不同。可能碰開市前後、開戶高峰、市場波動回覆及業績考核。先核實職缺偏經紀服務、開戶、承銷還是其他業務。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "誰能核決或受理",
+        "roleA": "受理人可整理資料、說明適用文件並依授權送核。貸款金額和條件由銀行具核決權的人決定，案量再高也要區分收件和已核准。",
+        "roleB": "經辦依機構及人員登記辦理，購買某個金融商品前也可能另須核適合度與認識客戶。只持測驗證明不等於已登記或得跨業別執行。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "一線工具",
+        "roleA": "聯徵、財報資料、授信簽呈、對保與貸後清單都要看時間與檔案來源。對帳單如果日期不符，標缺件並保留舊版對照。",
+        "roleB": "開戶及客戶需求資料、適合度表、產品說明、受理紀錄及題材研究。先確定資料可查權限，跨事業轉介只傳獲准且必要部分。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-6",
+        "dimension": "入行與轉職",
+        "roleA": "國泰世華個金授信專業人員的職缺樣本列大學以上、科系不拘，房貸銷售或輔銷經驗一年以上尤佳。若還在入門，可從徵信與文件覆核累積，面試查帶訓和何時能寫授信摘要。學歷條件與年資偏好都是這則職缺的安排。",
+        "roleB": "證券業務員按職務核對法定資格與登記。高級業務員有大學系所以上畢業加證券機構業務員三年以上的途徑，也可走指定高業測驗等途徑。期貨須另核人員規則；先查目標工作及相應登記。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "會遇到申請人催核貸、資料尚缺、流程卡在其他單位等落差。長時間核欄位、寫說明及追時點，比看一眼回覆更消耗注意力。",
+        "roleB": "客戶會在波動時追問、抱怨或想快速往下一步。須能承受通話及績效壓力，並耐心說明無法立即辦理的原因。問清市場時段及下班後聯繫責任。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同一通電話問週轉及期貨，怎麼接？",
+    "summary": "情境模擬：小店的法人往來窗口要問週轉，也想了解期貨戶。把這兩件事留在各自的紀錄，才不會誤把一份文件當兩種授權。",
+    "triggerLabel": "客戶帶來一張日期較舊的對帳單：",
+    "triggerBody": "週轉申請已收件。對帳單不是題設規定的最新一期，承作窗口還未看到可供核對的新版。客戶問期貨開戶但沒有提交正式申請。",
+    "triggerCaveat": "本示例是紙面角色分工。實際資料取用、金融適合度及可受理業務以各自機構規則及客戶授權辦理。",
+    "rows": [
+      {
+        "stage": "整理週轉資料",
+        "roleLabel": "放款經辦",
+        "tone": "roleA",
+        "verifiedFacts": "知道詢問時間、用途與對帳單日期。",
+        "openGaps": "是否接受此文件與能否核決仍待權責人確認。",
+        "actionAndApproval": "放款經辦把資料版本留底，開缺件便條，按權限送審查窗口。"
+      },
+      {
+        "stage": "處理期貨詢問",
+        "roleLabel": "證券期貨與金融服務業務員",
+        "tone": "roleB",
+        "verifiedFacts": "客戶同意只留稱呼和回電方式給期貨聯絡人。",
+        "openGaps": "需求細節、資格與程序待對方正式確認。",
+        "actionAndApproval": "轉給適當登記人員，先說明只完成轉介，客戶須依服務流程辦理。"
+      },
+      {
+        "stage": "各自留正式紀錄",
+        "roleLabel": "銀行核決人及期貨權責窗口",
+        "tone": "roleA",
+        "verifiedFacts": "一份是放款待補，一份是有同意的服務轉介。",
+        "openGaps": "截至交班無核決或開戶完成紀錄。",
+        "actionAndApproval": "銀行核決人處理貸款；期貨服務由有權窗口依正式程序確認，才由各自承辦更新狀態。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "這次交接要留下哪些能回查的資料？",
+    "recoveryAcceptanceCriteria": "貸款線能指出每份文件的來源及版本，以及缺件和核決狀態；服務線能回查客戶同意的範圍、轉給誰及是否正式受理。兩份紀錄均有日期與下一位窗口，客戶問進度時各自可以獨立答覆。",
+    "defenseLayerNote": "把「提供證明」「同意轉介」「正式送審」「正式受理」分欄，就能說明還有哪些步驟沒完成。"
+  },
+  "payAndCerts": {
+    "title": "臺灣金融業薪資與任用門檻",
+    "summary": "先辨報告的發布職類與哪一種工作。證券經紀、期貨業務及銀行理財可能落在較廣發表組，不能用一個平均值承諾起薪。",
+    "salaryHeading": "同一調查可作背景，個人收入要比職責和書面薪酬",
+    "salaryBody": "勞動部 114 年報告表 3「信用及貸款人員」為 114 年 7 月平均經常性月薪新臺幣 61,554 元，113 年全年在職者平均薪資所得 116.9 萬元；表 13 銀行業欄為 64,608 元、115.7 萬元。「證券金融交易員及經紀人（含理財專員、承銷人員）」表 3 與表 13 金融及保險業總欄同為 52,050 人、81,042 元與 153.8 萬元，兩個總欄是同一組。表 13 較貼近的證券期貨及金融輔助業子欄是 25,848 人、87,226 元及 138.7 萬元。應徵券商或期貨商先對相應行業欄，再問具體業務。同欄在職人數是 114 年 7 月底，薪資兩欄同幣別、各按公布期間。銀行與證券期貨兩行仍是廣組，無法相減得到同城同職級的薪資差。\n\n先把銀行受僱的固定月給、固定津貼、年終和浮動績效拆開。放款開發若有績效，確認認列送件、實際撥款或案件品質；授信作業仍要看考核制度。證券或期貨業務若按客戶服務、手續費或團隊考核給獎金，還要看門檻、退件和調整條件。不要把金融機構收取的手續費當成個人分成。\n\n用同城市、相近年資及同責任層級的職缺，將各項固定給付分別乘保障發放次數，浮動部分按沒達標、達標及發放時點列。估實際工時時也把盤前準備、下班說明、交接及貸後回查列在內，並核新人何時能碰有可追溯成果的業務。",
+    "certs": [
+      {
+        "name": "初階授信人員專業能力測驗",
+        "officialScope": "台灣金融研訓院的授信專業能力測驗，考科與條件按當期公告。",
+        "workplaceBoundary": "證明可作求職或訓練用途；銀行核決與資料權限由機構授權。",
+        "verificationTips": "問目標職是否採認，以及什麼時候可寫獨立可複核的徵信紀錄。",
+        "officialLinks": [
+          {
+            "label": "台灣金融研訓院｜初階授信人員專業能力測驗",
+            "href": "https://www.tabf.org.tw/LicenseExamList.aspx?ExamCode=011&ShowFull=0"
+          },
+          {
+            "label": "金管會銀行法",
+            "href": "https://law.fsc.gov.tw/LawContent.aspx?id=FL006378"
+          }
+        ]
+      },
+      {
+        "name": "證券商業務員／高級業務員",
+        "officialScope": "兩級各有法定資格途徑，例如證基會受公會委託的相應測驗合格；高業另有法定學經歷等途徑。",
+        "workplaceBoundary": "證券商按人員所辦業務登記；一般業務員不得執行或兼為高級業務員業務。",
+        "verificationTips": "查現職是否會進哪個業務登記以及可承接哪些工作。",
+        "officialLinks": [
+          {
+            "label": "證券商負責人與業務人員管理規則",
+            "href": "https://law.fsc.gov.tw/LawContent.aspx?id=FL007030"
+          }
+        ]
+      },
+      {
+        "name": "期貨商業務員",
+        "officialScope": "期貨商業務員依管理規則確認法定資格途徑，例如期貨業商業同業公會委託證基會舉辦的業務員測驗合格，再由所屬事業按程序辦理登記。",
+        "workplaceBoundary": "證券業務人員身分不能直接承接所有期貨職務，涉及兼營或兼任須核具體例外及控管。",
+        "verificationTips": "以目標職缺和最新人員規則核資格與有效登記。",
+        "officialLinks": [
+          {
+            "label": "期貨商負責人及業務員管理規則",
+            "href": "https://law.fsc.gov.tw/LawContent.aspx?id=FL007738"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談先問四個會改變選擇的細節",
+    "interviewChecklistQuestions": [
+      {
+        "label": "放款產出",
+        "question": "新人能否看去識別的徵信與核決紀錄，了解退件原因？"
+      },
+      {
+        "label": "商品界線",
+        "question": "到職後要登記哪一個業務？遇到另類商品需求由哪一組接？"
+      },
+      {
+        "label": "認列",
+        "question": "業績什麼時候計入，每季結算時有什麼可能被扣回？"
+      },
+      {
+        "label": "訓練",
+        "question": "單位如何複核客戶說明、適合度或核貸建議，怎麼留下可查回饋？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你想做哪種風險判斷？",
+    "summary": "技能欄看你願意練習的產出；條件欄看你能否配合案量、工時與客戶應對。",
+    "skillsHeading": "技能｜選出你想練的交付",
+    "skillsOptions": [
+      {
+        "id": "skills0",
+        "track": "roleA",
+        "label": "寫授信摘要",
+        "summary": "每個關鍵數字能回原文件，未核條件留白。",
+        "interviewQuestions": [
+          "首季會處理哪種授信案？"
+        ]
+      },
+      {
+        "id": "skills1",
+        "track": "roleA",
+        "label": "寫補件與交接",
+        "summary": "把對帳日期與文件用途拆開。",
+        "interviewQuestions": [
+          "同一筆案如何知道缺件已補？"
+        ]
+      },
+      {
+        "id": "skills2",
+        "track": "roleB",
+        "label": "說清商品範圍",
+        "summary": "把客戶想問的意思與可受理範圍寫清楚。",
+        "interviewQuestions": [
+          "由誰複核商品說明？"
+        ]
+      },
+      {
+        "id": "skills3",
+        "track": "roleB",
+        "label": "把轉介留成可查紀錄",
+        "summary": "只把獲准的聯絡資料交指定窗口。",
+        "interviewQuestions": [
+          "遇到期貨詢問誰可以接？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜標出可以持續接受的安排",
+    "conditionsOptions": [
+      {
+        "id": "conditions0",
+        "track": "roleA",
+        "label": "接受反覆回原件",
+        "summary": "同一筆可能因缺文件多次重看。",
+        "interviewQuestions": [
+          "有急件誰協調時程？"
+        ]
+      },
+      {
+        "id": "conditions1",
+        "track": "roleA",
+        "label": "接受多層核決",
+        "summary": "不以個人回覆承諾實際條件。",
+        "interviewQuestions": [
+          "新人如何知道各層狀態？"
+        ]
+      },
+      {
+        "id": "conditions2",
+        "track": "roleB",
+        "label": "面對波動與客訴",
+        "summary": "遇到客戶急問仍須守說明流程。",
+        "interviewQuestions": [
+          "盤中及盤後電話如何分工？"
+        ]
+      },
+      {
+        "id": "conditions3",
+        "track": "roleB",
+        "label": "能承擔業績浮動",
+        "summary": "商品、客群與考核週期改變收入。",
+        "interviewQuestions": [
+          "前幾個月是否有保障期或訓練標準？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "放款：新人會從整理缺件走到寫一部分徵信嗎？由哪一層主管核決？",
+      "證券期貨：我會負責哪類開戶或客戶需求？哪些要轉給其他登記人員？"
+    ],
+    "crossTrackNote": "想同時走客戶端和分析的話，可再比較企金業務與授信審查，先找哪一份工作能讓你學到獨立而可複核的判斷。",
+    "offlinePrintHint": "列印時圈出兩個最影響選擇的核對點。面試後記下答案、提供答案的角色和要再確認的事項。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜對帳單和期貨開戶分開交接",
+    "summary": "任選放款或期貨服務一軌，按紙面三卡寫四行。原件提供授信與人員業務分工的參照。所有帳戶、日期與授權都是情境模擬，不登入、不詢問或送任何案件。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開原件：",
+    "publicLinks": [
+      {
+        "label": "聯徵中心｜當事人綜合信用報告欄位",
+        "href": "https://member.jcic.org.tw/main_member/docDetail.aspx?docid=270&pid=47&uid=79"
+      },
+      {
+        "label": "期貨商負責人及業務員管理規則",
+        "href": "https://law.fsc.gov.tw/LawContent.aspx?id=FL007738"
+      }
+    ],
+    "factSummaryHeading": "可離線重做的題面：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：十一月四日上午，小店窗口詢問週轉，另問如何開期貨戶，只同意把稱呼和回電方式交期貨窗口。帳戶、證件和持倉都不能隨轉介交出。"
+      },
+      {
+        "text": "放款卡：已收週轉申請；手上只有九月對帳單，題設需要十月版本。十月版本缺件，銀行未核決，送指定授信審查人回覆。"
+      },
+      {
+        "text": "期貨卡：客戶只是詢問開戶，尚未申請。由完成對應業務登記的期貨窗口再確認需求及程序。你是轉介承辦，沒有直接受理權。"
+      }
+    ],
+    "rubricTitle": "展開核對條件及雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌。兩個共用點加所選軌的兩點，四點都能回到便條即完成。",
+    "rubricItems": [
+      "共用：寫十一月四日上午，同一客戶問週轉和期貨開戶。",
+      "共用：只准分享稱呼、回電方式，帳戶、證件和持倉不外送。",
+      "A軌：已收件、只有九月版、缺十月版。",
+      "A軌：待指定授信審查人處理，貸款未核決。",
+      "B軌：期貨開戶只是詢問，沒有正式申請。",
+      "B軌：送具對應登記的期貨窗口，自己留已轉介狀態。"
+    ],
+    "taskA": {
+      "title": "A軌｜寫授信缺件便條",
+      "instruction": "列時間與兩種詢問，再記可分享範圍、文件日期、缺件及審查狀態。註明誰接手和下一次可更新的證據。"
+    },
+    "sampleAnswerALabel": "A軌樣答：",
+    "sampleAnswerA": "十一月四日上午同一客戶問週轉及期貨開戶，只同意轉稱呼和回電方式；帳戶、證件與持倉不外送。週轉已收件，手邊只有九月版對帳單，十月版尚待補。送指定授信審查人，核決欄維持未核決，收到十月版後，再按銀行流程續送。",
+    "taskB": {
+      "title": "B軌｜寫期貨轉介便條",
+      "instruction": "先記共同資訊和權限，寫出客戶問什麼、有沒有申請、應由誰回覆及目前紀錄。保留資料的使用範圍。"
+    },
+    "sampleAnswerBLabel": "B軌樣答：",
+    "sampleAnswerB": "十一月四日上午，小店窗口同時問週轉及期貨開戶。期貨只是詢問，尚未正式申請。依同意只轉稱呼及回電方式，不送帳戶、證件與持倉。交具對應業務登記的期貨窗口回覆，我的便條只寫已轉介，待窗口回報是否受理，尚未開戶。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週可查的授信或金融服務作品",
+    "summary": "只用公開資訊與自己寫的假資料。各週作品標日期、制度來源及責任，正式查詢、簽署、推薦、申貸和開戶欄都不填。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "放款經辦",
+        "badge": "放款經辦",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "用聯徵中心公開欄位做一頁證據對照。寫進三種欄位、各自能證明什麼及仍欠哪類所得資料。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "用銀行法的擔保及無擔保定義做兩份貸款類型卡。勾出每張卡須補的資料，讓同學能找回法規定義。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "用研訓院授信考科與一頁虛擬企業週轉資料寫徵信摘要。寫清資金用途與回款證據各兩欄，保留缺件。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "以自己的案件狀態圖交核決後檢查表。分成兩種未滿足條件，試想把它們放進對保或追蹤欄的理由。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "證券期貨與金融服務業務員",
+        "badge": "證券期貨與金融服務業務員",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "用證券商管理規則做工作分類卡。分出兩種業務員和一個要另外查的跨業例外，按名稱回文。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "用期貨商規則和金融適合度辦法各挑一個流程詞，做可接和須轉介的雙欄圖。只判定角色，無交易指令。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交一頁模擬承銷文件索引。iCAP 承銷 V2 第 2 頁 T1.3 列兩欄：公司內部應備文件、依主管機關規範製作的作業底稿。離線直接用這兩欄，填自編文件名、來源、版本、缺件及覆核人，每欄各填一件。另寫它和期貨開戶便條的用途有何不同，不填客戶資料。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "做虛擬客服回覆紀錄。列需求及來源、適用說明、資料同意和接手人各一格，請同學確認能否分清詢問及已受理。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "給自己一個下一步",
+    "summary": "如果還在分分析和業務，先看日常活動；有面試時，選一項要查的授權或審查工作。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "探索工作興趣",
+        "meta": "何倫職業興趣測試 60 題",
+        "tone": "accent",
+        "title": "初步整理偏好活動",
+        "description": "整理你願意多做文件分析或對人說明的情境。",
+        "purposeHint": "方向還在找時使用",
+        "ctaLabel": "開始興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核對工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "想清楚工作條件",
+        "description": "核自己能否接受市場時段、案量、業績及追核。",
+        "purposeHint": "對職業有興趣、仍想核對工作環境",
+        "ctaLabel": "開始職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "再比一對職業",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "比眼前的兩個候選",
+        "description": "可改比授信與房貸業務、券商業務與研究。",
+        "purposeHint": "已有另一組候選職業",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試與探索",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "記下一個要驗證的問題",
+        "description": "帶著一個缺件或商品轉介問題去核實。",
+        "purposeHint": "想留下具體面試核對點",
+        "ctaLabel": "打開探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "放款經辦職業檔案",
+        "href": "/zh-TW/career/jobs/loan-officers"
+      },
+      {
+        "label": "證券期貨與金融服務業務員職業檔案",
+        "href": "/zh-TW/career/jobs/securities-commodities-and-financial-services-sales-agents"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "主要差異是都要找客戶嗎？",
+      "answer": "可能都接觸客戶，但放款作業、審查與開發的責任各異；券商也可分開戶、商品服務或後台。先看你必須做出讓別人可覆核的文件，再看接觸客戶的時段。"
+    },
+    {
+      "id": "qualification",
+      "question": "考過證券業務員，可以順便做期貨嗎？",
+      "answer": "先問公司能承作哪一條業務線，再核人員資格、登記和分工。期貨另有主管機關的人員規範，兼營或兼任也有各自條件。只有一張測驗合格證明時，再核雇主會如何使用。"
+    },
+    {
+      "id": "authority",
+      "question": "銀行收了對帳單，就等於確認借款條件嗎？",
+      "answer": "受理只代表資料進到流程。查對帳日期、用途、收入及還款能力之後，再按授信權限核決。經辦可以清楚說目前缺什麼，在有正式核定前先不報確定條件。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "兩份薪酬如何比出誰適合自己？",
+      "answer": "先列放款本薪、固定津貼與績效，另列金融服務本薪、業績認列、門檻和扣回，固浮以書面為準。定級時核複雜授信、具資格且登記的客戶工作或專責產品會不會列入。只輸資料或一直打名單的職缺，先按支援或開發工評估，追能否走到核心。拿同城同年資條件，換算保障年額、首年可領獎金、實際工時及發放時點。"
+    },
+    {
+      "id": "workday",
+      "question": "做證券服務每天都在推薦買賣嗎？",
+      "answer": "先分開開戶、交易受理及投資相關說明。按業別、商品及機構規範行事，需求與風險說明也可能佔工作時間。應徵時核職務是否偏前線服務、企業承銷或業務開發。"
+    },
+    {
+      "id": "transition",
+      "question": "從放款轉券商，可保留哪種能力？",
+      "answer": "把文件及權限之間的連結當成可轉移能力。用公開文件做一份適合度資料卡，寫出尚待補證和不能外傳的欄位。兩業都要留書面線索，但什麼資料有權使用得重新學。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年試算表或 AI 可以做授信和金融服務嗎？",
+      "answer": "Power Query 可重跑資料取得、合併及格式整理，協助找欄位異常。客戶風險說明、對帳單採認、核貸與正式受理仍由相應人員覆核授權。即使生成工具能起草摘要，也要回當期原件及機構規則核對，個資在核准環境內處理。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "勞動部正式薪資表",
+      "links": [
+        {
+          "label": "勞動部 114 年正式報告詳細表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=32"
+        },
+        {
+          "label": "勞動部 114 年正式報告詳細表 13",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=124"
+        },
+        {
+          "label": "勞動部表 13｜證券期貨及金融輔助業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=129",
+          "note": "同一職類按雇主行業細分。"
+        }
+      ]
+    },
+    {
+      "id": "credit",
+      "title": "銀行授信、聯徵及專業測驗",
+      "links": [
+        {
+          "label": "金管會銀行法",
+          "href": "https://law.fsc.gov.tw/LawContent.aspx?id=FL006378"
+        },
+        {
+          "label": "聯徵中心｜當事人綜合信用報告欄位",
+          "href": "https://member.jcic.org.tw/main_member/docDetail.aspx?docid=270&pid=47&uid=79"
+        },
+        {
+          "label": "台灣金融研訓院｜初階授信人員專業能力測驗",
+          "href": "https://www.tabf.org.tw/LicenseExamList.aspx?ExamCode=011&ShowFull=0"
+        },
+        {
+          "label": "國泰世華｜個金授信專業人員招募",
+          "href": "https://recruit.cathayholdings.com/iMatch/channel/ps.html",
+          "note": "個金輔銷職缺的學歷與經歷樣本。"
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "證券、期貨與金融消費者規範",
+      "links": [
+        {
+          "label": "證券商負責人與業務人員管理規則",
+          "href": "https://law.fsc.gov.tw/LawContent.aspx?id=FL007030"
+        },
+        {
+          "label": "期貨商負責人及業務員管理規則",
+          "href": "https://law.fsc.gov.tw/LawContent.aspx?id=FL007738"
+        },
+        {
+          "label": "金管會金融商品與服務適合度辦法",
+          "href": "https://law.fsc.gov.tw/LawContent.aspx?id=GL000328&media=print"
+        },
+        {
+          "label": "金融消費者保護法",
+          "href": "https://law.fsc.gov.tw/LawContent.aspx?id=GL000206"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "職能與工具原件",
+      "links": [
+        {
+          "label": "Microsoft Power Query 文件",
+          "href": "https://learn.microsoft.com/zh-tw/power-query/power-query-what-is-power-query"
+        },
+        {
+          "label": "勞動部 iCAP｜證券承銷人員職能基準 V2",
+          "href": "https://icap.wda.gov.tw/File/datum/111010001v2.pdf#page=2",
+          "note": "FSI2412-010v2，2025 年 8 月 20 日，T1.3 及 O1.3.1、O1.3.2。"
+        },
+        {
+          "label": "教育部 UCAN｜證券業承銷職務說明",
+          "href": "https://ucan.moe.edu.tw/search/search_1_4.aspx?f1=FNC&f2=22"
+        }
+      ]
+    }
+  ]
+}

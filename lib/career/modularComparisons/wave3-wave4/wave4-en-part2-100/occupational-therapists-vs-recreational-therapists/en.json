@@ -1,0 +1,668 @@
+{
+  "pairId": "occupational-therapists-vs-recreational-therapists",
+  "locale": "en",
+  "title": "Occupational Therapists vs. Recreational Therapists: Daily Tasks or Leisure?",
+  "shortTitle": "Occupational Therapists vs. Recreational Therapists",
+  "description": "Compare U.S. occupational and recreational therapy careers by work, education, state licensing, wages, and a five-minute paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A person wants to make breakfast again and also return to a favorite gardening group. An occupational therapist examines how the person performs daily activities and how the environment supports them. A recreational therapist uses selected leisure activities to work toward treatment and participation goals. Both may use gardening, but the question, record, and outcome being followed can differ. Choose the work you want to observe and document, not simply the activity that sounds enjoyable.",
+    "roleA": {
+      "badgeTitle": "Occupational therapist",
+      "riasecLabel": "Holland SIR",
+      "aliases": "Occupational therapist, OT",
+      "keywords": "ADL, activity analysis, assistive technology, environmental adaptation"
+    },
+    "roleB": {
+      "badgeTitle": "Recreational therapist",
+      "riasecLabel": "Holland SIR",
+      "aliases": "Recreational therapist, therapeutic recreation specialist",
+      "keywords": "Leisure assessment, adapted activity, participation, CTRS"
+    },
+    "interviewBoundaryTitle": "Ask about the actual work",
+    "interviewBoundaryQuestions": [
+      "What daily activity assessment and progress record would a new occupational therapist own?",
+      "What leisure assessment, adapted activity and participation record would a new recreational therapist own?"
+    ],
+    "riasecBoundaryNote": "Both labels order the six FermatMind interest dimensions as Social, Investigative, Realistic; each separate O*NET interest code is SI. Interest is a starting point for exploration, not proof of clinical competence or eligibility."
+  },
+  "topology": {
+    "title": "Two routes into meaningful participation",
+    "summary": "A rehabilitation team can work with one person on different goals. This diagram assigns roles for a teaching example; the actual plan and permissions come from the employer and governing rules.",
+    "ariaLabel": "Two therapy processes share observations and separate records.",
+    "leftZoneTitle": "Daily activity route",
+    "leftSteps": [
+      {
+        "title": "Identify the activity",
+        "detail": "Agree which daily task the person wants to do."
+      },
+      {
+        "title": "Observe task and environment",
+        "detail": "Record barriers and useful supports."
+      },
+      {
+        "title": "Review performance",
+        "detail": "Document what changed and what remains open."
+      }
+    ],
+    "centerZoneTitle": "Shared person and goals",
+    "upperBridge": {
+      "title": "Share the relevant observation",
+      "line1": "Activity and access",
+      "line2": "With consent and authorization"
+    },
+    "lowerBridge": {
+      "title": "Return participation observations",
+      "line1": "Actual activity record",
+      "line2": "Open question for the team"
+    },
+    "rightZoneTitle": "Leisure participation route",
+    "rightSteps": [
+      {
+        "title": "Learn leisure interests",
+        "detail": "Ask what the person chooses."
+      },
+      {
+        "title": "Plan an adapted activity",
+        "detail": "Follow the authorized care plan."
+      },
+      {
+        "title": "Record participation",
+        "detail": "Describe the response and review the goal."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the activity",
+    "summary": "The first five rows show deliverables and conditions. Open the other three for tools, entry and switching paths.",
+    "roleAColumn": "Occupational therapist",
+    "roleBColumn": "Recreational therapist",
+    "expandButtonLabel": "Show 3 more dimensions",
+    "collapseButtonLabel": "Hide 3 dimensions",
+    "rows": [
+      {
+        "id": "outcome",
+        "dimension": "Core deliverable",
+        "roleA": "An activity analysis and record connect a meaningful task, the person's performance, and environmental supports. A treatment plan may include practice, equipment or adaptations within authorized scope.",
+        "roleB": "A leisure assessment, activity plan and progress record connect the person's interests to recreation-based treatment goals. The therapist documents the activity, response and changes for review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "rehab",
+        "dimension": "Hospital rehabilitation",
+        "roleA": "An OT can work on dressing, eating or other activities of daily living (ADL), considering the steps and context as well as the person's abilities. A discharge handoff communicates what the team needs to verify.",
+        "roleB": "A recreational therapist may adapt a preferred activity and record participation as part of the care plan. The work includes selecting an activity that is meaningful to the person, not simply filling time.",
+        "defaultVisible": true
+      },
+      {
+        "id": "school",
+        "dimension": "School and community",
+        "roleA": "A school or community role can examine participation in tasks at school, home or work. Check whether the opening includes direct sessions, environmental review, team meetings and travel among sites.",
+        "roleB": "A community or institutional role can use leisure interests to plan individual or group experiences. Check whether the employer's role is clinical recreational therapy or recreation programming without the same clinical responsibilities.",
+        "defaultVisible": true
+      },
+      {
+        "id": "responsibility",
+        "dimension": "Records and authorization",
+        "roleA": "The therapist documents observations and work within the state license and employer's rules. Referrals, treatment orders and signatures differ with setting; a job title alone does not settle who approves a plan.",
+        "roleB": "The therapist documents the activity and response within the applicable license, certification and employer rules. Sharing observations is not a grant of authority to alter another discipline's plan.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and friction",
+        "roleA": "Patient-facing work can include standing, moving equipment, assistance with mobility and emotionally difficult conversations. Documentation and travel can compete with session time; ask about staffing, lifting support and caseload.",
+        "roleB": "Leading individual or group activities can require moving materials, adjusting a room, responding to changing participation and documenting afterward. Ask about group size, staffing, evenings, weekends and support for mobility needs.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Use an activity analysis, an ADL observation, an assistive technology inventory and the employer's record system. The CDC STEADI home checklist can structure a conversation about environmental hazards; it does not replace an assessment.",
+        "roleB": "Use a leisure-interest interview, activity materials, adaptation plan and participation notes. A checklist can identify a room access issue, while the therapist still needs the participant's choice and the authorized plan.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and cash flow",
+        "roleA": "BLS identifies a master's degree as the typical entry education and state licensure in every state. Compare graduate tuition net of grants, prerequisite study, fieldwork, borrowing and the date paid professional work can start.",
+        "roleB": "BLS identifies a bachelor's degree as the typical entry education. Certification is required by many employers, and state licensing varies. Compare the program's required internship, tuition and unpaid time with actual available paid work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Switching and career development",
+        "roleA": "An existing recreation background may help with engagement and group communication. It does not substitute for an accredited OT curriculum, required fieldwork, exam or license. Verify credit transfer with the program.",
+        "roleB": "OT knowledge can help with environmental observation and communication. It does not automatically confer CTRS certification or a state recreational therapy license. Verify the specific education and experience path before paying for training.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A shared participation goal, with separate records",
+    "summary": "Teaching simulation: a person wants to join a seated craft group but a route is blocked and supplies are stored high. No real client or treatment decision is involved.",
+    "triggerLabel": "What is known: ",
+    "triggerBody": "The person prefers to participate seated; the room path has furniture in it and the materials are on a high shelf. A designated clinician has not reviewed a plan.",
+    "triggerCaveat": "The roles and approval route below are assigned for this example. Actual employers decide assignment, consent and the clinical review process.",
+    "rows": [
+      {
+        "stage": "Document task access",
+        "roleLabel": "Occupational therapist",
+        "tone": "roleA",
+        "verifiedFacts": "Furniture obstructs the route; supplies are on a high shelf.",
+        "openGaps": "Whether the person can reach the task area and obtain supplies safely is unobserved.",
+        "actionAndApproval": "The OT records the question for the designated clinician. No one changes a clinical plan on the strength of this paper example."
+      },
+      {
+        "stage": "Document leisure participation",
+        "roleLabel": "Recreational therapist",
+        "tone": "roleB",
+        "verifiedFacts": "The person prefers a seated option.",
+        "openGaps": "Interest in this particular activity and actual participation are not established.",
+        "actionAndApproval": "The recreational therapist proposes a choice-based activity record and sends the access observation to the designated clinician."
+      },
+      {
+        "stage": "Review and hand back",
+        "roleLabel": "Designated team clinician",
+        "tone": "neutral",
+        "verifiedFacts": "Both written observations identify the room and relevant uncertainty.",
+        "openGaps": "The person’s preferences, safe setup and any required approvals need confirmation.",
+        "actionAndApproval": "The designated clinician reviews the plan with the person. The employee authorized by the employer implements an approved setup; each therapist records their own observations."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Before a session can be scheduled",
+    "recoveryAcceptanceCriteria": "For this simulation, the handoff is complete when the team has recorded the person’s choice, the reviewed access plan, the assigned implementer and the separate observation each therapist will record. The actual organization sets its own approval and safety requirements.",
+    "defenseLayerNote": "CDC STEADI supplies home safety questions, not an individual diagnosis or authority to prescribe an intervention."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay and professional entry",
+    "summary": "Use national wages as context, then compare the education investment and terms of the specific job.",
+    "salaryHeading": "Five wage points and the cost of getting there",
+    "salaryBody": "The recreational therapist 90th-percentile threshold ($100,420) was $90 above the occupational therapist median ($100,330), although the occupational therapist median exceeded the recreational therapist median by $38,370. In May 2025, national BLS OEWS annual 10th / 25th / median / 75th / 90th percentiles were $71,690 / $82,510 / $100,330 / $116,670 / $131,950 for occupational therapists (SOC 29-1122), and $40,990 / $50,240 / $61,960 / $79,930 / $100,420 for recreational therapists (SOC 29-1125). O*NET reproduces the BLS tables. Both are exact occupational categories in the same market, year and unit, so the summary differences can be calculated; they do not predict any individual offer. OEWS covers wage and salary employees and excludes overtime premiums and benefits.\n\nA position may pay an annual salary or an hourly wage, with different rules for paid hours, benefits, bonuses and schedule premiums. The written offer determines its components. A graduate OT route adds tuition, living costs and fieldwork time after undergraduate education; a recreational therapy bachelor's route has its own tuition, internship and certification costs. Neither estimate assumes a placement is paid. Compare net tuition after grants, borrowing and interest, and realistic earnings during study and placement. By year five the accumulated cash difference depends on program length, start date, actual offers and debt; a national percentile cannot answer it.\n\nFor two offers in the same metro and at similar responsibility, calculate guaranteed cash from base salary or hourly rate times expected paid hours. List possible overtime or bonuses separately, then compare insurance, retirement, paid leave, travel between sites, supervision and credential costs. Check whether the job grade accounts for clinical responsibility, specialty skills or supervision. A role made up only of transporting people or setting up materials may offer less exposure to the assessment and documentation you need to learn; verify the actual assignment.",
+    "certs": [
+      {
+        "name": "OT education, NBCOT and state license",
+        "officialScope": "BLS describes a master’s degree as the typical entry education and states require OT licensure. North Carolina requires an accredited curriculum with fieldwork and passage of the NBCOT exam before its board issues a license.",
+        "workplaceBoundary": "An exam credential and state license are distinct; North Carolina says an issued license is required before practice. California has its own board application and verification process.",
+        "verificationTips": "Check program accreditation, fieldwork, exam eligibility and the specific state board before enrollment.",
+        "officialLinks": [
+          {
+            "label": "BLS occupational therapist handbook",
+            "href": "https://www.bls.gov/ooh/healthcare/occupational-therapists.htm",
+            "note": "Work, entry and pay"
+          },
+          {
+            "label": "North Carolina OT application",
+            "href": "https://www.ncbot.org/otpages/Application_Process.html",
+            "note": "Education, fieldwork, exam and state license"
+          },
+          {
+            "label": "California occupational therapy application",
+            "href": "https://bot.ca.gov/applicants/application.shtml",
+            "note": "Board application and license verification"
+          }
+        ]
+      },
+      {
+        "name": "CTRS and recreational therapy state licensure",
+        "officialScope": "BLS identifies a bachelor’s degree as typical and says many employers require certification. North Carolina law lists minimum education or experience as defined by board rules, plus an appropriate exam or current CTRS certification. Check the board’s rules for the specific application pathway.",
+        "workplaceBoundary": "CTRS is a certification; a state license is a separate legal authorization. Utah also requires a recreational therapy license subject to statutory exceptions.",
+        "verificationTips": "Check the destination state board and employer requirements, including the education and supervised experience pathway.",
+        "officialLinks": [
+          {
+            "label": "BLS recreational therapist handbook",
+            "href": "https://www.bls.gov/ooh/healthcare/recreational-therapists.htm",
+            "note": "Work, entry and pay"
+          },
+          {
+            "label": "North Carolina recreational therapy requirements",
+            "href": "https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_90C/GS_90C-27.pdf",
+            "note": "State licensure requirements"
+          },
+          {
+            "label": "Utah recreational therapy law",
+            "href": "https://le.utah.gov/xcode/Title58/Chapter40/58-40-S301.html",
+            "note": "License with statutory exceptions"
+          }
+        ]
+      },
+      {
+        "name": "Employer-specific requirements",
+        "officialScope": "Job duties, approved treatment programs and hiring qualifications depend on the employer and setting.",
+        "workplaceBoundary": "An employer’s preference for certification or a specific life-support credential is not by itself a national practice law.",
+        "verificationTips": "Request the position description and distinguish required credentials from preferred ones before committing to a course.",
+        "officialLinks": [
+          {
+            "label": "BLS occupational therapist handbook",
+            "href": "https://www.bls.gov/ooh/healthcare/occupational-therapists.htm",
+            "note": "Work, entry and pay"
+          },
+          {
+            "label": "BLS recreational therapist handbook",
+            "href": "https://www.bls.gov/ooh/healthcare/recreational-therapists.htm",
+            "note": "Work, entry and pay"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four offer questions",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Cash",
+        "question": "What paid hours and base rate are guaranteed; which premiums or bonuses are conditional?"
+      },
+      {
+        "label": "Level",
+        "question": "Which clinical, specialty or supervisory responsibilities are considered for the next grade?"
+      },
+      {
+        "label": "Core experience",
+        "question": "Which assessment, plan and progress record will I learn to complete with appropriate supervision?"
+      },
+      {
+        "label": "Costs",
+        "question": "Who pays for license renewal, continuing education, travel and required training?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day work sample",
+    "summary": "Choose one track. Use the public O*NET tasks, BLS handbook and CDC checklist linked below. All examples are made up, paper-only and use no real client information. Each week creates a separate item; none qualifies you to practice.",
+    "tracks": [
+      {
+        "id": "ot",
+        "title": "Occupational therapy track",
+        "badge": "Daily activity",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the O*NET OT task list to create a one-page task map: identify three tasks, their observable output and the source for each. Mark which require professional authority."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Analyze a made-up breakfast task on paper. List five steps, two environmental features and two unanswered questions. Do not assess a real person or recommend treatment."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the CDC checklist to create an access inventory with four distinct room questions, source locations and a column for the team member who would review each observation."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a mock handoff template with goal, observations, unknowns and recipient. Check that each observation is separate from interpretation and that no action is presented as approved."
+          }
+        ]
+      },
+      {
+        "id": "rt",
+        "title": "Recreational therapy track",
+        "badge": "Leisure participation",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use O*NET recreational therapist tasks to map three responsibilities to distinct records. Include one question about how a participant chooses a leisure activity."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a six-question pretend leisure-interest interview covering choice, preferred setting and accessibility. Include a way to decline and do not collect responses from a real person."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a paper activity menu with two seated options and a materials list. Mark the access questions and any clinical approval as unresolved; do not conduct a session."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a mock participation log with fields for offered choice, observed response, duration and follow-up. Enter two clearly simulated examples and leave diagnosis and prescribing out."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Skills and work conditions are separate",
+    "summary": "Select skills you want to develop and independently check the working conditions you can accept. Neither list scores clinical ability.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "analysis",
+        "track": "roleA",
+        "label": "Analyze a daily task",
+        "summary": "Break a chosen task into steps and identify environmental questions.",
+        "interviewQuestions": [
+          "What activity analysis will a new OT learn to document?"
+        ]
+      },
+      {
+        "id": "observation",
+        "track": "roleA",
+        "label": "Write an observation",
+        "summary": "Separate what was observed from interpretation and the next question.",
+        "interviewQuestions": [
+          "How does a supervisor review a new therapist’s notes?"
+        ]
+      },
+      {
+        "id": "leisure",
+        "track": "roleB",
+        "label": "Ask about leisure choice",
+        "summary": "Practice offering meaningful choices and respecting a refusal.",
+        "interviewQuestions": [
+          "How does the team assess leisure interests?"
+        ]
+      },
+      {
+        "id": "group",
+        "track": "roleB",
+        "label": "Plan an adapted activity",
+        "summary": "Connect a proposed activity to a participant’s choice and an observable record.",
+        "interviewQuestions": [
+          "Who reviews an activity plan and its documentation?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to consider",
+    "conditionsOptions": [
+      {
+        "id": "mobility",
+        "track": "roleA",
+        "label": "Physical assistance",
+        "summary": "Clarify lifting support, mobility assistance and time on your feet.",
+        "interviewQuestions": [
+          "What equipment and staff support are available for transfers?"
+        ]
+      },
+      {
+        "id": "caseload",
+        "track": "roleA",
+        "label": "Documentation and travel",
+        "summary": "Look at caseload, charting time and travel between sites.",
+        "interviewQuestions": [
+          "How much paid time is reserved for records and travel?"
+        ]
+      },
+      {
+        "id": "groupwork",
+        "track": "roleB",
+        "label": "Group facilitation",
+        "summary": "Consider activity setup, staffing and the demands of group attention.",
+        "interviewQuestions": [
+          "What are group sizes and staffing on a typical posted schedule?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "track": "roleB",
+        "label": "Hours and setting",
+        "summary": "Compare scheduled evenings or weekends with your needs.",
+        "interviewQuestions": [
+          "What did the most recent published schedule include?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring the position description and ask about a deliverable, reviewer and work condition."
+    ],
+    "crossTrackNote": "Use skills and conditions independently: enjoying a task does not erase a schedule or physical constraint.",
+    "offlinePrintHint": "Save the questions for a job shadow or interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute paper handoff",
+    "summary": "Choose track A or B. Read the source fields and the complete made-up case below, then write a short note. This exercise is not a clinical assessment and does not involve a real person, diagnosis or treatment.",
+    "publicLinksHeading": "Free public source: ",
+    "publicLinks": [
+      {
+        "label": "CDC Check for Safety",
+        "href": "https://www.cdc.gov/steadi/pdf/STEADI-Brochure-CheckForSafety-508.pdf",
+        "note": "2017, PDF page 2, Floors and Kitchen"
+      }
+    ],
+    "factSummaryHeading": "Source fields and case: ",
+    "factSummary": "On PDF page 2, the CDC Floors section asks whether walking through a room requires moving around furniture; its action is to ask someone to move the furniture. The Kitchen section asks whether frequently used things are on high shelves; its action is to keep them on lower shelves around waist height. These are general safety suggestions, not a treatment order. In this made-up case, furniture blocks the route, activity supplies are on a high shelf, and the person prefers to join seated. An authorized team member has not reviewed the setup. The person has not yet joined the activity.",
+    "taskA": {
+      "title": "Track A: daily activity",
+      "instruction": "Write a note connecting the route to reaching the activity area. Include the shelf concern and the source option. Describe an observation you would request, and send the note to the designated team member for review; do not assert approval."
+    },
+    "taskB": {
+      "title": "Track B: leisure participation",
+      "instruction": "Write a note preserving the seated preference and the person’s choice. Name one observable participation measure for a future session. Record the route and shelf issues for the designated team member, without acting on a real person or asserting approval."
+    },
+    "rubricTitle": "Check the note",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Count both shared checks plus both checks for your selected track.",
+    "rubricItems": [
+      "Shared: Identify the blocked route and high shelf as the two case fields.",
+      "Shared: State that the plan is unconfirmed and refer it to the designated team member.",
+      "Track A: Connect route access to a daily task and request observation of task completion.",
+      "Track A: Identify the lower shelf as a CDC option subject to team review, not an order.",
+      "Track B: Preserve seated participation and voluntary choice.",
+      "Track B: Name an observable participation measure and refer the access concern to the team."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "The furniture blocks the route to the activity area, and the supplies are on a high shelf. Please ask the designated team member to review the setup; there is no approved plan yet. For the daily task of getting to and using the activity space, request an observation of whether the person can complete the steps once a plan is authorized. CDC lists placing frequently used items on a lower shelf as a general option. It is not an order for this person.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "The person prefers a seated option and can choose whether to join. The route is blocked by furniture and supplies are on a high shelf; send both access questions to the designated team member because the setup has not been approved. If a future session is authorized, record whether the person chooses to participate and for how long, without assuming participation happened. Follow the person’s choice and the team’s approved plan rather than changing the room or prescribing an activity from this note."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use the tool that matches your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore the six interest dimensions.",
+        "purposeHint": "Use when you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Working style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities and conditions.",
+        "purposeHint": "Use when work style or conditions are the decision.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare careers",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put another two occupations side by side.",
+        "purposeHint": "Use when another role is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Prepare for an interview",
+        "description": "Record observations and questions for an employer.",
+        "purposeHint": "Use when you are preparing a next action.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Occupational therapist",
+        "href": "/en/career/jobs/occupational-therapists"
+      },
+      {
+        "label": "Recreational therapist",
+        "href": "/en/career/jobs/recreational-therapists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "Who earns more and how should I compare offers?",
+      "answer": "The national May 2025 median was $100,330 for occupational therapists and $61,960 for recreational therapists. An offer may contain a guaranteed salary or hourly base, benefits and conditional premiums; calculate guaranteed pay at realistic paid hours first and keep uncertain bonuses separate. Check whether advanced duties, supervision or specialty competence affect the employer’s grade. Avoid a role that leaves you only moving supplies when you need supervised experience in assessment and documentation. Compare same-metro offers with paid leave, insurance, travel, license and education expenses on separate lines."
+    },
+    {
+      "id": "same",
+      "question": "Are the two types of therapy the same?",
+      "answer": "They can use the same activity for different goals. An occupational therapist can analyze how a person performs a daily task and how the environment supports it. A recreational therapist can use a leisure interest in a treatment plan and document participation. The exact assignment and authorization depend on the setting."
+    },
+    {
+      "id": "entry",
+      "question": "Which education route is shorter?",
+      "answer": "BLS lists a master’s degree as the typical OT entry education and a bachelor’s degree as the typical recreational therapist entry education. The time for prerequisites, internships, fieldwork, exams and state processing varies by program and person. Compare net tuition and living costs after grants, debt and the date you can start paid professional work; do not assume fieldwork is paid."
+    },
+    {
+      "id": "license",
+      "question": "Do I need a license or certification?",
+      "answer": "Occupational therapists must be licensed in every state; recreational therapy requirements vary by state. North Carolina requires an OT license before practice and has a separate recreational therapy licensing law. Utah also regulates recreational therapy. A CTRS certification is different from a state license, and each state board determines its own requirements."
+    },
+    {
+      "id": "switch",
+      "question": "Can I move from recreational therapy to occupational therapy?",
+      "answer": "Yes, but a recreational therapy background does not itself meet OT licensure requirements. Ask an accredited program which prerequisites and credits it accepts, then verify fieldwork, exam and licensing requirements with the state board. Group facilitation experience can inform your application without replacing required education."
+    },
+    {
+      "id": "group",
+      "question": "Can an occupational therapist lead groups?",
+      "answer": "Yes, occupational therapy can include group activity when it fits the plan and the clinician’s authorized scope. The defining question is the goal and the record, not whether the session has one participant or several. Ask the employer who owns assessment, planning and review."
+    },
+    {
+      "id": "automation",
+      "question": "What can digital tools do in 2026?",
+      "answer": "Electronic records and templates can organize fields, collect observations and make a handoff easier to read. A tool cannot establish a person’s preference, verify safety in a real setting or authorize treatment merely by generating text. The responsible professional checks the source, the actual observation and the plan under employer and state requirements."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupation duties, wages and entry",
+      "links": [
+        {
+          "label": "O*NET occupational therapist tasks",
+          "href": "https://www.onetonline.org/link/summary/29-1122.00",
+          "note": "Occupation 29-1122.00"
+        },
+        {
+          "label": "O*NET recreational therapist tasks",
+          "href": "https://www.onetonline.org/link/summary/29-1125.00",
+          "note": "Occupation 29-1125.00"
+        },
+        {
+          "label": "O*NET occupational therapist wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1122.00?st=CA",
+          "note": "Full Details, United States row, BLS 2025"
+        },
+        {
+          "label": "O*NET recreational therapist wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1125.00?st=CA",
+          "note": "Full Details, United States row, BLS 2025"
+        },
+        {
+          "label": "BLS occupational therapist handbook",
+          "href": "https://www.bls.gov/ooh/healthcare/occupational-therapists.htm",
+          "note": "Work, entry and pay"
+        },
+        {
+          "label": "BLS recreational therapist handbook",
+          "href": "https://www.bls.gov/ooh/healthcare/recreational-therapists.htm",
+          "note": "Work, entry and pay"
+        },
+        {
+          "label": "BLS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Definition of percentile"
+        }
+      ]
+    },
+    {
+      "id": "state",
+      "title": "State qualification and licensing examples",
+      "links": [
+        {
+          "label": "North Carolina OT application",
+          "href": "https://www.ncbot.org/otpages/Application_Process.html",
+          "note": "Education, fieldwork, exam and state license"
+        },
+        {
+          "label": "North Carolina recreational therapy requirements",
+          "href": "https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_90C/GS_90C-27.pdf",
+          "note": "State licensure requirements"
+        },
+        {
+          "label": "California occupational therapy application",
+          "href": "https://bot.ca.gov/applicants/application.shtml",
+          "note": "Board application and license verification"
+        },
+        {
+          "label": "Utah recreational therapy law",
+          "href": "https://le.utah.gov/xcode/Title58/Chapter40/58-40-S301.html",
+          "note": "License with statutory exceptions"
+        }
+      ]
+    },
+    {
+      "id": "material",
+      "title": "Public exercise material",
+      "links": [
+        {
+          "label": "CDC Check for Safety",
+          "href": "https://www.cdc.gov/steadi/pdf/STEADI-Brochure-CheckForSafety-508.pdf",
+          "note": "2017, PDF page 2, Floors and Kitchen"
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "title": "Credential and education references",
+      "links": [
+        {
+          "label": "NBCOT exam eligibility",
+          "href": "https://www.nbcot.org/get-certified/eligibility",
+          "note": "U.S. and international education pathways"
+        },
+        {
+          "label": "NCTRC certification pathway",
+          "href": "https://nctrc.org/how-to-become-a-ctrs/path-to-professional-certification/",
+          "note": "Education, experience and examination"
+        },
+        {
+          "label": "ACOTE fieldwork FAQ",
+          "href": "https://acoteonline.org/frequently-asked-questions/",
+          "note": "Level II fieldwork and program design"
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers//",
+          "note": "Net price and aid types"
+        },
+        {
+          "label": "U.S. Department of Labor overtime",
+          "href": "https://www.dol.gov/index.php/general/topic/workhours/overtime",
+          "note": "Coverage and overtime rules"
+        },
+        {
+          "label": "CDC STEADI program",
+          "href": "https://www.cdc.gov/steadi/",
+          "note": "Fall prevention materials and target audience"
+        }
+      ]
+    }
+  ]
+}

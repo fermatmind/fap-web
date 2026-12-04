@@ -1,0 +1,633 @@
+{
+  "pairId": "brickmasons-and-blockmasons-vs-reinforcing-iron-and-rebar-workers",
+  "locale": "en",
+  "title": "Brickmasons and Blockmasons vs. Reinforcing Iron and Rebar Workers: Build the Wall or Reinforce the Structure?",
+  "shortTitle": "Masonry vs. Reinforcing Iron",
+  "description": "Compare masonry and reinforcing iron work through their deliverables, tools, physical demands, training routes and U.S. wages.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A new building needs a wall that stands where the drawings show it, and its concrete elements may need steel reinforcement in specified locations. Brickmasons and blockmasons build masonry assemblies; reinforcing iron and rebar workers place reinforcing steel for concrete. Choose between the work of laying and checking courses of units and the work of interpreting reinforcement layouts and preparing steel for inspection.",
+    "roleA": {
+      "badgeTitle": "Brickmasons and Blockmasons",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Brickmason; blockmason",
+      "keywords": "Brick, concrete masonry units, mortar, courses and wall layout"
+    },
+    "roleB": {
+      "badgeTitle": "Reinforcing Iron and Rebar Workers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Reinforcing iron worker; rebar worker",
+      "keywords": "Reinforcing bars, structural drawings, spacing, concrete and placement records"
+    },
+    "interviewBoundaryTitle": "Find out what the job actually includes",
+    "interviewBoundaryQuestions": [
+      "For masonry: will a beginner learn layout and course checks as well as material handling?",
+      "For reinforcement: what drawing-reading and placement checks will a beginner learn, and who reviews a discrepancy?"
+    ],
+    "riasecBoundaryNote": "Holland labels describe occupational interest patterns, not competence, physical capacity, hiring eligibility or a guaranteed fit."
+  },
+  "topology": {
+    "title": "Two deliverables, one project interface",
+    "summary": "The trades can work on the same building without being interchangeable. A project may have separate masonry and concrete or reinforcement scopes, with a designated person resolving conflicts between drawings.",
+    "ariaLabel": "Three masonry steps and three reinforcement steps connected by a shared drawing review",
+    "leftZoneTitle": "Masonry",
+    "leftSteps": [
+      {
+        "title": "Read the wall information",
+        "detail": "Identify the wall line, openings, unit type and drawing revision relevant to the assigned work. Bring uncertainties to the person responsible for the layout."
+      },
+      {
+        "title": "Build the assembly",
+        "detail": "Masons work with brick or block and mortar to produce the specified wall or other masonry assembly. The materials and finished surface are central to the work."
+      },
+      {
+        "title": "Check and communicate",
+        "detail": "Check the assigned work against the information provided, including alignment and openings, and record a discrepancy for review rather than inventing a resolution."
+      }
+    ],
+    "centerZoneTitle": "Shared interface",
+    "upperBridge": {
+      "title": "A common wall record",
+      "line1": "A wall location, opening or adjoining concrete element can affect the information both trades need.",
+      "line2": "A handoff should identify the drawing, revision, location and unresolved question."
+    },
+    "lowerBridge": {
+      "title": "Review before a decision",
+      "line1": "The receiving trade checks whether the note gives enough information for its own review.",
+      "line2": "A designated project authority resolves the question; a paper handoff is not authorization to alter the work."
+    },
+    "rightZoneTitle": "Reinforcing iron and rebar",
+    "rightSteps": [
+      {
+        "title": "Read the reinforcement information",
+        "detail": "Identify the relevant structural drawing and bar designation. Locate the information needed to understand the assigned reinforcement scope."
+      },
+      {
+        "title": "Prepare the reinforcement",
+        "detail": "The trade positions reinforcing steel for concrete work according to the project information and its assigned responsibilities."
+      },
+      {
+        "title": "Check and hand off",
+        "detail": "Communicate a missing dimension or conflicting location through the project’s review process. Inspection and approval responsibilities depend on the actual project."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences that affect your choice",
+    "summary": "The first four rows cover the finished work, tools, conditions and entry. Expand four more for responsibility, employers, work sequence and mobility.",
+    "roleAColumn": "Brickmasons and Blockmasons",
+    "roleBColumn": "Reinforcing Iron and Rebar Workers",
+    "expandButtonLabel": "Show 4 more rows: authority, employers, sequence and mobility",
+    "collapseButtonLabel": "Hide 4 rows: authority, employers, sequence and mobility",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "A masonry assembly made from brick, block or related units, with courses, openings and alignment forming the visible work.",
+        "roleB": "Reinforcing steel positioned for a concrete element, with bar identification and placement tied to structural information.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools-materials",
+        "dimension": "Frontline tools and materials",
+        "roleA": "Brick, concrete masonry units and mortar; layout and checking tools include a level and measuring tape. A trowel is associated with masonry work.",
+        "roleB": "Reinforcing bars, bar designations and structural drawings; measuring and placement information connect the steel to its intended location in concrete.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and real tradeoffs",
+        "roleA": "Construction work can involve lifting units, repeated bending, outdoor exposure and maintaining accuracy while physically tired. The finished wall makes errors in courses or openings consequential. Cutting brick or block can release respirable silica dust; ask about the actual assignment and exposure program.",
+        "roleB": "Construction work can involve heavy material, bending and awkward positions around reinforcement. Project sequence can make a missing answer urgent before concrete work proceeds. Exposed reinforcing steel and moving equipment can create site-specific hazards; ask the employer about training and the work environment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and education",
+        "roleA": "A paid apprenticeship or employer training can combine supervised work with instruction. A college degree is not the only route into the trade.",
+        "roleB": "Apprenticeship and employer training are also routes. Drawing literacy and the ability to learn bar identification matter alongside readiness for physical work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Responsibility and approval",
+        "roleA": "A worker can identify and communicate a wall-layout question; project documents determine who may approve a change.",
+        "roleB": "A worker can identify and communicate a reinforcement question; a worker’s observation alone does not authorize a design change.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and project markets",
+        "roleA": "Masonry contractors and construction employers may work on new buildings, additions or repairs. Ask which project types support the advertised position.",
+        "roleB": "Reinforcing contractors and construction employers may work on building or infrastructure concrete. Ask whether the advertised job follows one project or moves between sites.",
+        "defaultVisible": false
+      },
+      {
+        "id": "sequence",
+        "dimension": "Work sequence",
+        "roleA": "Work proceeds around wall layout, courses, corners and openings; other trades’ work can change when an area is ready.",
+        "roleB": "Work is tied to the concrete element and its reinforcement information; an unresolved drawing question can affect the handoff for review.",
+        "defaultVisible": false
+      },
+      {
+        "id": "mobility",
+        "dimension": "Moving between tracks",
+        "roleA": "Measurement, construction communication and drawing awareness transfer, but reinforcement terminology and placement requirements need separate training.",
+        "roleB": "Construction awareness transfers, but learning masonry units, mortar, courses and wall layout is a separate investment.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One wall record, two questions",
+    "summary": "Use a public college renovation bid tabulation as a real document-reading starting point. The wall record and handoff below are a paper simulation for career exploration, not a record of work performed on that project.",
+    "triggerLabel": "Public record: ",
+    "triggerBody": "The college packet separates a masonry package from a broader steel package. Its masonry table lists base bids of $11,013 and $17,500. The package labels show how a project can organize bids; they do not establish the scope of an individual worker’s assignment.",
+    "triggerCaveat": "These are historical contractor bids received, not an award, worker wages, a rebar-only price, a staffing plan or proof that either trade performed this simulated handoff.",
+    "rows": [
+      {
+        "stage": "Prepare the wall note",
+        "roleLabel": "Masonry",
+        "tone": "roleA",
+        "verifiedFacts": "The public masonry row gives two identifiable base bids. Separately, the exercise supplies a simulated wall record and an unresolved drawing question.",
+        "openGaps": "The bid table does not establish the wall’s actual dimensions, the project’s final design or an approved correction.",
+        "actionAndApproval": "The simulated masonry representative labels the wall record and its assumed dimensions, identifies the missing interface detail and sends the note to the reinforcement representative for review. A simulated project lead receives the unresolved question for a decision."
+      },
+      {
+        "stage": "Receive and review",
+        "roleLabel": "Reinforcing iron",
+        "tone": "roleB",
+        "verifiedFacts": "The same wall record and question are available to the second track. A bar designation can be checked against a public FHWA table.",
+        "openGaps": "The record does not establish a required bar size, spacing, capacity or approved placement for the wall.",
+        "actionAndApproval": "The simulated reinforcement representative acknowledges the masonry note, checks its location and source references, and returns a question about the missing structural information. The simulated lead decides whether the information is sufficient; neither representative approves a field change."
+      },
+      {
+        "stage": "Review and distribute the note",
+        "roleLabel": "Simulated project reviewer",
+        "tone": "neutral",
+        "verifiedFacts": "The shared W1 record contains an unresolved interface question and the references each simulated reader used.",
+        "openGaps": "The actual project reviewer, decision maker and authorized executor are unknown.",
+        "actionAndApproval": "In this simulation, the review lead returns the record or approves a paper disposition; a simulated records coordinator sends it only after approval. No real work or design change is authorized."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A complete paper handoff",
+    "recoveryAcceptanceCriteria": "Both notes identify the same simulated wall, distinguish the public bid record from assumptions, preserve the unresolved question and identify a simulated reviewer. The receiving note acknowledges the first note and states what information is still missing. The simulated lead’s paper disposition and any approval-dependent transmission are recorded; the real authority and executor remain unknown.",
+    "defenseLayerNote": "The exercise tests reading and communication only. It is not a design, installation, inspection or safety instruction."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and contractor licensing",
+    "summary": "Compare the same national wage period and unit, then build a budget around paid time, training expenses and the actual offer. Contractor licensing is a separate question from being hired as an employee.",
+    "salaryHeading": "Read the whole distribution",
+    "salaryBody": "O*NET reports 2025 U.S. annual wage percentiles from the occupational wage survey. For brickmasons and blockmasons, the 10th, 25th, 50th, 75th and 90th percentiles are $44,820, $51,110, $62,120, $79,350 and $100,010. For reinforcing iron and rebar workers, the corresponding figures are $43,310, $47,990, $58,970, $77,320 and $104,540. These describe distributions of workers, not a beginner-to-expert ladder or a prediction for an individual. Annual estimates make hours and continuity especially important: compare the hourly rate, expected paid hours, overtime terms, benefits and unpaid travel or training. Local markets and the mix of employers can differ from the national distribution. The masonry median is $3,150 above the rebar median, yet the rebar 90th percentile exceeds the masonry 90th; the distributions overlap. OEWS covers wage-and-salary employees and its wage concept excludes overtime premium and employer benefits.\n\nA contractor’s project bid is revenue before labor, materials, insurance and other business costs, not a worker’s wages. A registered apprenticeship combines paid work and instruction, but a place, wage progression, paid hours, fees and benefits depend on the particular sponsor and written offer. Another employer’s on-the-job training can have different terms. Ask when a beginner will learn core layout or reinforcement records and who reviews that work.\n\nFor each of five years, multiply the written or explicitly assumed hourly rate by realistic paid hours and subtract tuition, fees, required tools and unreimbursed travel. Add the five annual results, disclose assumptions and show borrowing separately. Compare same-area offers at similar training stages, including paid interruptions, benefits and overtime separately; national percentiles are not apprentice wage steps or a personal forecast.",
+    "certs": [
+      {
+        "name": "California C-29 masonry contractor classification",
+        "officialScope": "California’s Contractors State License Board identifies C-29 as a masonry contractor classification.",
+        "workplaceBoundary": "A contractor classification concerns the business and its authorized scope. It does not mean every employee laying masonry personally holds a C-29 license.",
+        "verificationTips": "If you plan to contract independently, check the current CSLB requirements, scope and license status for the proposed business. For an employee role, ask about employer training and job requirements separately.",
+        "officialLinks": [
+          {
+            "label": "California contractor classifications",
+            "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Default.aspx"
+          }
+        ]
+      },
+      {
+        "name": "California C-50 reinforcing steel contractor classification",
+        "officialScope": "California lists reinforcing steel as a contractor classification distinct from masonry.",
+        "workplaceBoundary": "A classification is not a universal individual worker credential or a promise that a particular project falls within a given license.",
+        "verificationTips": "Check CSLB’s current classification and the facts of the proposed contract. A new employee should also ask who provides supervised instruction and what the employer requires.",
+        "officialLinks": [
+          {
+            "label": "California contractor classifications",
+            "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Default.aspx"
+          }
+        ]
+      },
+      {
+        "name": "Oregon construction contractor licensing",
+        "officialScope": "Oregon’s Construction Contractors Board explains licensing for construction contractors and the steps to obtain a license.",
+        "workplaceBoundary": "Licensing a construction business is different from an employee’s training or hiring requirements. Whether a particular business must be licensed depends on its work and the applicable rules.",
+        "verificationTips": "Before offering work as a contractor, check the CCB’s current licensing information, endorsement and business requirements. Do not assume California’s classification system applies in Oregon.",
+        "officialLinks": [
+          {
+            "label": "Oregon CCB licensing information",
+            "href": "https://www.oregon.gov/ccb/pages/ccb%20license.aspx"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare an offer over five years",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Year one",
+        "question": "What is the starting hourly rate, how many hours are realistically available, and which classroom or travel hours are paid?"
+      },
+      {
+        "label": "Training costs",
+        "question": "Who pays tuition, books, required equipment, transportation and any program fees, and when are those costs due?"
+      },
+      {
+        "label": "Years two and three",
+        "question": "Does the program publish a wage progression, what conditions govern each increase, and what happens if work is interrupted?"
+      },
+      {
+        "label": "Years four and five",
+        "question": "What rate or role becomes available after training, and what evidence is required for progression? Model a low-hours year as well as a steady-hours year."
+      },
+      {
+        "label": "Total compensation",
+        "question": "Compare paid hours, overtime rules, health coverage, retirement contributions and commuting costs in dollars where the offer gives enough information."
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the skills from the conditions",
+    "summary": "Select the questions you want to investigate. These are independent prompts, not a score or a recommendation based on a personality type.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "wall-layout",
+        "track": "roleA",
+        "label": "Wall layout and courses",
+        "summary": "You want to learn how a drawing becomes a wall with consistent courses and correctly located openings.",
+        "interviewQuestions": [
+          "How does a beginner learn to read the wall layout and check the work?"
+        ]
+      },
+      {
+        "id": "masonry-materials",
+        "track": "roleA",
+        "label": "Masonry materials",
+        "summary": "You are interested in the properties and practical uses of brick, block and mortar.",
+        "interviewQuestions": [
+          "Which materials will a new worker encounter, and who teaches their use?"
+        ]
+      },
+      {
+        "id": "structural-reading",
+        "track": "roleB",
+        "label": "Structural drawing reading",
+        "summary": "You want to learn how a bar designation and location relate to the structural information for a concrete element.",
+        "interviewQuestions": [
+          "When does a trainee start reading reinforcement drawings, and how is that learning checked?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleB",
+        "label": "Discrepancy communication",
+        "summary": "You are interested in recording an unclear dimension and explaining what information the next reviewer needs.",
+        "interviewQuestions": [
+          "Who receives a drawing discrepancy, and how does the crew learn the decision?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to explore",
+    "conditionsOptions": [
+      {
+        "id": "physical",
+        "label": "Physical demands",
+        "summary": "Compare lifting, bending, repetitive work and the actual tasks assigned to a beginner.",
+        "interviewQuestions": [
+          "What loads and positions are involved in an ordinary assignment?"
+        ]
+      },
+      {
+        "id": "site",
+        "label": "Site and travel",
+        "summary": "A construction job may involve weather, changing locations or travel. The actual schedule depends on the employer and project.",
+        "interviewQuestions": [
+          "Where are current projects, and is travel between them paid?"
+        ]
+      },
+      {
+        "id": "continuity",
+        "label": "Hours and interruptions",
+        "summary": "A higher hourly rate and a larger annual income are not the same if paid hours differ.",
+        "interviewQuestions": [
+          "What happens to scheduled hours when the site or preceding work is not ready?"
+        ]
+      },
+      {
+        "id": "learning",
+        "label": "Training support",
+        "summary": "Supervision, classroom time and costs affect how sustainable an entry route is for you.",
+        "interviewQuestions": [
+          "What is the first-year training plan and which expenses are mine?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What will a new employee learn and produce in the first month?",
+      "Who checks the work and answers questions about drawings?"
+    ],
+    "crossTrackNote": "Measuring, reading drawings and communicating clearly help in both tracks, but the materials and trade-specific skills are different.",
+    "offlinePrintHint": "Save your selected questions and bring them to an employer or apprenticeship conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: one wall, two trade reviews",
+    "summary": "Choose one paper-only track using the public bid and a simulated wall record.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Shared paper record: ",
+    "factSummary": "The college bid table on PDF page 90 lists masonry base bids of $11,013 and $17,500. For the separate simulation, wall W1 has six assumed nominal modular-brick courses; a reinforcement interface is unresolved. The wall dimensions, assignment and reviewers are exercise assumptions, not facts from the bid. The BIA dimensional guide illustrates a nominal modular brick height of 2 2/3 inches. FHWA Table 3 lists a No. 4 bar with nominal diameter 0.500 inch and nominal area 0.20 square inch.",
+    "publicLinks": [
+      {
+        "label": "College board packet: masonry bid table",
+        "href": "https://www.tsc.fl.edu/media/divisions/board-of-trustees-documents/2022/march/District-Board-of-Trustees-Packet-Document.pdf",
+        "note": "PDF page 90. Read the package heading and base-bid columns."
+      },
+      {
+        "label": "Brick Industry Association: brick dimensions",
+        "href": "https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf#page=4",
+        "note": "Table 1 gives nominal modular dimensions and three-course vertical spacing."
+      },
+      {
+        "label": "FHWA: reinforcing bar properties",
+        "href": "https://www.fhwa.dot.gov/pavement/concrete/pubs/hif16026.pdf",
+        "note": "Table 3, PDF page 33: compare the No. 4 designation, nominal diameter and nominal area."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: masonry note",
+      "instruction": "Find the difference between the two masonry base bids. For W1, calculate six nominal course heights using the supplied assumption. Prepare a short note for the reinforcement representative and the simulated project lead: identify the wall and unresolved interface, and distinguish assumptions from the bid."
+    },
+    "taskB": {
+      "title": "Track B: reinforcement review",
+      "instruction": "Find the same masonry bid difference. Receive the W1 note and use FHWA’s No. 4 row to report its nominal diameter and area. Acknowledge the masonry handoff, identify the missing structural information and ask the simulated project lead for a decision without choosing a bar or approving a change."
+    },
+    "rubricTitle": "Check your answer",
+    "rubricHeading": "Two common checks and two track checks",
+    "rubricPassRule": "Check both Common items and both items for your chosen track.",
+    "rubricItems": [
+      "Common: Calculate $17,500 minus $11,013 as $6,487 and identify it as a difference between masonry base bids.",
+      "Common: Separate the historical public bid from the simulated W1 assumptions and leave project approval to the simulated lead.",
+      "Track A: Calculate six times 2 2/3 inches as 16 inches of nominal course height; do not present it as a field measurement.",
+      "Track A: Identify W1 and the unresolved interface in a note to the reinforcement representative and simulated lead.",
+      "Track B: Identify No. 4 as 0.500 inch nominal diameter and 0.20 square inch nominal area; do not infer that W1 requires it.",
+      "Track B: Acknowledge receipt of the masonry note and request the missing structural information from the simulated lead."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "The masonry base bids of $17,500 and $11,013 differ by $6,487; they are bids, not wages or awards. Separately, simulated W1 has six nominal courses of 2⅔ inches, or 16 inches, not a measurement. To the reinforcement reader and simulated lead: the wall interface is unresolved; which structural reference governs? This note approves no change.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "The masonry base bids differ by $6,487; the historical bid does not establish simulated W1. I received the W1 note; FHWA No. 4 is 0.500 inch in nominal diameter and 0.20 square inch in nominal area. It does not establish W1 requirements. To the simulated lead: which structural reference resolves the interface? Actual authority is unknown."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Pick the tool that answers your current question. You do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "Interests",
+        "tone": "roleA",
+        "title": "Explore work interests",
+        "description": "Use the Holland career interest test when you are still deciding which activities you want to investigate.",
+        "purposeHint": "Start here if your direction is unclear.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Reflect",
+        "meta": "Work style",
+        "tone": "roleB",
+        "title": "Consider your work preferences",
+        "description": "Use the career planning and work style test to reflect on conditions and ways of working that matter to you.",
+        "purposeHint": "Choose this when working conditions are your question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Another pair",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Explore a different pair of occupations when your shortlist has changed.",
+        "purposeHint": "Use this after identifying another possible direction.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Next action",
+        "tone": "roleB",
+        "title": "Record your questions",
+        "description": "Use the career interest worksheet to organize interview questions and the next evidence you want to collect.",
+        "purposeHint": "Choose this when you are ready to follow up.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Brickmasons and Blockmasons",
+        "href": "/en/career/jobs/brickmasons-and-blockmasons"
+      },
+      {
+        "label": "Reinforcing Iron and Rebar Workers",
+        "href": "/en/career/jobs/reinforcing-iron-and-rebar-workers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the practical difference between masonry and rebar work?",
+      "answer": "Masonry focuses on building assemblies from units such as brick and block; reinforcement work focuses on steel used in concrete. Both require attention to drawings and measurements, but their materials, deliverables and trade training differ."
+    },
+    {
+      "id": "degree",
+      "question": "Do I need a college degree to enter either trade?",
+      "answer": "A college degree is not the only route into either occupation. Apprenticeship and employer training can combine paid work and instruction. Compare admission requirements, classroom schedules, costs and the actual availability of work before committing."
+    },
+    {
+      "id": "pay",
+      "question": "Which trade pays more?",
+      "answer": "In the 2025 national data, the masonry median is higher, while the 90th percentile for reinforcing iron is higher; neither comparison predicts your offer. Compare hourly base pay, expected paid hours, overtime rules and benefits on the same basis. Check how a trainee advances, what evidence supports a raise and whether periods without work or unpaid travel reduce annual income. A high quoted rate with few paid hours can be less useful than a lower rate with steadier hours; calculate both offers before choosing. Ask whether the position develops core layout or reinforcement skills and how the employer’s grading recognizes them, rather than relying on an indefinite material-handling assignment."
+    },
+    {
+      "id": "license",
+      "question": "Does an employee need a contractor license?",
+      "answer": "An employee’s hiring and training requirements are different from the licensing requirements for a business offering construction work. California identifies separate masonry and reinforcing steel contractor classifications; Oregon has its own contractor licensing system. Check the state and the proposed business activity rather than treating a contractor classification as an individual employee credential."
+    },
+    {
+      "id": "switch",
+      "question": "Can I move from one trade to the other?",
+      "answer": "Yes, but plan for trade-specific learning rather than assuming that construction experience covers the new role. A mason moving toward reinforcement needs to learn structural and bar information; a reinforcement worker moving toward masonry needs to learn units, mortar, courses and wall layout. Ask a training provider how prior experience is evaluated."
+    },
+    {
+      "id": "conditions",
+      "question": "What could make either job a poor fit?",
+      "answer": "If repeated physical work, weather or changing project locations are difficult for you, investigate the actual conditions before choosing either track. Masonry can mean repeated handling of units and attention to visible courses; reinforcement work can involve heavy materials and awkward positions. Ask about the assigned tasks, schedule and support rather than assuming every employer is identical."
+    },
+    {
+      "id": "automation",
+      "question": "How does AI or software change these jobs in 2026?",
+      "answer": "Digital tools can help organize documents, search written information or draft a question, but a generated answer is not an approved drawing or a verified site condition. In both trades, a person still needs to check the relevant project information, communicate uncertainty and follow the actual review and approval process. This comparison does not estimate how many jobs or tasks AI will replace. Microsoft describes Copilot in Excel answering questions about suitable structured workbook data; check the source before using a summary. This vendor example does not establish adoption on a particular project."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation-and-wages",
+      "title": "Occupational tasks and U.S. wages",
+      "links": [
+        {
+          "label": "O*NET: Brickmasons and Blockmasons",
+          "href": "https://www.onetonline.org/link/summary/47-2021.00",
+          "note": "Occupational tasks and scope."
+        },
+        {
+          "label": "O*NET: Reinforcing Iron and Rebar Workers",
+          "href": "https://www.onetonline.org/link/summary/47-2171.00",
+          "note": "Occupational tasks and scope."
+        },
+        {
+          "label": "O*NET: masonry wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2021.00",
+          "note": "2025 U.S. occupational wage percentiles."
+        },
+        {
+          "label": "O*NET: reinforcing iron wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2171.00",
+          "note": "2025 U.S. occupational wage percentiles."
+        },
+        {
+          "label": "U.S. Department of Labor: apprenticeship",
+          "href": "https://www.apprenticeship.gov/",
+          "note": "Information on registered apprenticeship and finding programs."
+        }
+      ]
+    },
+    {
+      "id": "licensing",
+      "title": "State contractor licensing",
+      "links": [
+        {
+          "label": "California contractor classifications",
+          "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Default.aspx",
+          "note": "C-29 and C-50 are contractor classifications; check current requirements and actual business scope."
+        },
+        {
+          "label": "Oregon CCB: who needs a license",
+          "href": "https://www.oregon.gov/ccb/pages/ccb%20license.aspx",
+          "note": "Oregon construction contractor licensing information."
+        }
+      ]
+    },
+    {
+      "id": "paper-materials",
+      "title": "Public materials for the paper exercise",
+      "links": [
+        {
+          "label": "College board packet",
+          "href": "https://www.tsc.fl.edu/media/divisions/board-of-trustees-documents/2022/march/District-Board-of-Trustees-Packet-Document.pdf",
+          "note": "PDF page 90, masonry base bids; the separate steel package is broader than a rebar-only price."
+        },
+        {
+          "label": "Brick Industry Association: brick dimensions",
+          "href": "https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf#page=4",
+          "note": "Nominal modular brick dimensions."
+        },
+        {
+          "label": "FHWA reinforcing bar properties",
+          "href": "https://www.fhwa.dot.gov/pavement/concrete/pubs/hif16026.pdf",
+          "note": "Table 3, PDF page 33, nominal bar properties."
+        }
+      ]
+    },
+    {
+      "id": "training-and-safety",
+      "title": "Training and safety references",
+      "links": [
+        {
+          "label": "U.S. Department of Labor registered apprenticeship",
+          "href": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program",
+          "note": "Paid-work and instruction model; actual sponsor terms vary."
+        },
+        {
+          "label": "OSHA construction silica",
+          "href": "https://www.osha.gov/silica-crystalline/construction",
+          "note": "Construction material exposure boundaries."
+        },
+        {
+          "label": "OSHA construction overview",
+          "href": "https://www.osha.gov/construction",
+          "note": "General hazard categories, not a site-specific assessment."
+        },
+        {
+          "label": "Microsoft Excel analysis support",
+          "href": "https://support.microsoft.com/en-us/excel/get-direct-answers-to-your-data-analysis-questions",
+          "note": "Vendor description of workbook analysis; not occupational adoption."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper portfolio for each trade",
+    "summary": "Choose one track or compare both. Each week produces a different paper artifact using public material. This is career research, not a substitute for supervised training, a jobsite qualification or a construction plan.",
+    "tracks": [
+      {
+        "id": "masonry",
+        "title": "Track A: masonry",
+        "badge": "Wall work",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET masonry profile at https://www.onetonline.org/link/summary/47-2021.00. Create a one-page map connecting three listed tasks to the materials, finished work and questions a beginner would need to learn. Mark which points come from the profile and which are your own questions."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the Brick Industry Association dimension guide at https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf#page=4 to make a dimension glossary. Explain actual and nominal dimensions in your own words, cite the relevant figure or table and record one question to ask a trainer. Do not turn the glossary into an installation plan."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read https://www.osha.gov/silica-crystalline/construction and produce a paper hazard-awareness note listing source-named silica-containing materials and two questions for a prospective employer. Check: do not treat general risks as a site assessment or give field instructions."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Default.aspx and https://www.oregon.gov/ccb/pages/ccb%20license.aspx. Make an employee-versus-contractor question sheet for both states. Check: C-29 is a contractor classification, not proof every employee needs that license."
+          }
+        ]
+      },
+      {
+        "id": "reinforcement",
+        "title": "Track B: reinforcing iron",
+        "badge": "Concrete reinforcement",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET reinforcing iron profile at https://www.onetonline.org/link/summary/47-2171.00. Create a one-page task map distinguishing information read, physical deliverables and questions a trainee would take to a supervisor. Cite the profile and mark your own inference."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read FHWA Table 3 at https://www.fhwa.dot.gov/pavement/concrete/pubs/hif16026.pdf. Make a reference card comparing the nominal designation, diameter and area for three bar sizes. Include the table and page reference, and state that the card does not select reinforcement for a project."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read https://www.osha.gov/construction and prepare a paper hazard-recognition index naming source-listed heavy equipment and falling hazards, plus two questions about the real assignment. Check: no site work, equipment operation or installation is requested."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Default.aspx and https://www.oregon.gov/ccb/pages/ccb%20license.aspx. Make an employee-versus-contractor question sheet for both states. Check: C-50 is a contractor classification, not proof every employee needs a personal license."
+          }
+        ]
+      }
+    ]
+  }
+}

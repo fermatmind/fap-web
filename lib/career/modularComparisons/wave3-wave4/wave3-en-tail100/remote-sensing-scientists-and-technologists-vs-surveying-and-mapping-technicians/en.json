@@ -1,0 +1,662 @@
+{
+  "pairId": "remote-sensing-scientists-and-technologists-vs-surveying-and-mapping-technicians",
+  "locale": "en",
+  "title": "Remote Sensing Scientists and Technologists vs. Surveying and Mapping Technicians: What Does the Map Say About a Road Crossing?",
+  "description": "Compare interpreting satellite evidence with building a defensible map record. Try each role on a paper packet about a road crossing after high water.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "After high water, a county wants to know if a road crossing was inundated. A satellite view shows dark pixels near the road, while two maps put the crossing at slightly different locations. A remote sensing scientist or technologist evaluates whether the imagery supports a statement about water at that place and time. A surveying or mapping technician documents where the mapped crossing came from, maintains its feature record and prepares corrections for review. Either person might spend the morning working in GIS. Their deliverables answer different questions. The science report may conclude that the imagery cannot resolve the crossing. The mapping packet may conclude that neither source justifies replacing the current location. Choose the science track if testing how much a signal can say is the work that draws you in. Choose the mapping track if you want to build the records that let someone trace a feature from source to drawing or map.",
+    "roleA": {
+      "badgeTitle": "Remote Sensing Scientists and Technologists",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Remote sensing scientist, sensor specialist, geospatial intelligence analyst",
+      "keywords": "Study design, validation, change and hazard interpretation"
+    },
+    "roleB": {
+      "badgeTitle": "Surveying and Mapping Technicians",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Mapping technician, survey technician, surveying technician",
+      "keywords": "Source control, survey support, GIS and cartographic production"
+    },
+    "interviewBoundaryTitle": "Find out what you would own",
+    "interviewBoundaryQuestions": [
+      "Who owns the uncertainty statement when a satellite product suggests water near a road but cannot resolve the road itself?",
+      "Can I see the kind of annotation or source sheet a technician creates when two versions of a crossing location disagree?"
+    ],
+    "riasecBoundaryNote": "The Holland codes describe possible interests. They tell you which activities you may want to explore. Work samples, training and employer requirements establish readiness and eligibility."
+  },
+  "topology": {
+    "title": "Two kinds of support for one map",
+    "summary": "An observation answers what is visible in a scene at a known time. A survey or mapping record answers where a feature description came from and how the team may use it.",
+    "ariaLabel": "Remote Sensing Scientists and Technologists and Surveying and Mapping Technicians handoff diagram",
+    "leftZoneTitle": "Remote Sensing Scientists and Technologists",
+    "leftSteps": [
+      {
+        "title": "Define the observation",
+        "detail": "Write the location of interest, observation time and what you need to distinguish. A county alert, retrospective study and regional trend report may require different evidence."
+      },
+      {
+        "title": "Test reasonable explanations",
+        "detail": "Check whether dark pixels could indicate water, cloud shadow or another cause. Bound the conclusion to pixels the selected product and reference data can support."
+      },
+      {
+        "title": "Deliver an interpretation",
+        "detail": "Record the evidence and limitations, including whether the map’s position uncertainty affects the finding. Route public wording through the science reviewer."
+      }
+    ],
+    "centerZoneTitle": "Shared crossing ID",
+    "upperBridge": {
+      "title": "Request from science",
+      "line1": "Identify the feature, time window and positional uncertainty the study can tolerate.",
+      "line2": "Ask for source version, map scale and any unresolved positional discrepancy."
+    },
+    "lowerBridge": {
+      "title": "Response from mapping",
+      "line1": "Return both source records and mark any conflicting location.",
+      "line2": "State whether the reviewer has accepted a drawing or GIS edit."
+    },
+    "rightZoneTitle": "Surveying and Mapping Technicians",
+    "rightSteps": [
+      {
+        "title": "Trace the mapped feature",
+        "detail": "Identify the source, date and coordinate reference or coverage note for the crossing. Keep an older layer separate from the pending revision."
+      },
+      {
+        "title": "Compare mapped records",
+        "detail": "Check the feature name, representation and supporting documentation. Route any discrepancy into the revision log with the relevant source sheet."
+      },
+      {
+        "title": "Update the cartographic package",
+        "detail": "Give the mapping lead the marked proof, source trail and conditions for accepting an edit. Escalate regulated land survey requirements to the qualified professional."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "How evidence gets into a decision or onto a map",
+    "summary": "The science role is responsible for uncertainty in an observation. The technical role is responsible for the traceability of mapped evidence given the assignment and supervision.",
+    "roleAColumn": "Remote Sensing Scientists and Technologists",
+    "roleBColumn": "Surveying and Mapping Technicians",
+    "expandButtonLabel": "Show Evidence when sources conflict, Employers and deadlines, Mobility across roles",
+    "collapseButtonLabel": "Hide additional work dimensions",
+    "rows": [
+      {
+        "id": "dimension-0",
+        "dimension": "Primary deliverable",
+        "roleA": "A findings memo and figures, with sources, date, tested explanations and limits that matter to the decision. The reviewer should be able to see why a claim about the surrounding area may be stronger than a claim about a particular road.",
+        "roleB": "A map-ready feature record, proof, drawing package or survey-support record with the source and correction history attached. Another technician should be able to open the right version without relying on memory.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-1",
+        "dimension": "Approval and responsible charge",
+        "roleA": "Plan an evidence comparison and recommend how the result is stated. The project reviewer controls release and can narrow or reject a result that exceeds the supporting imagery.",
+        "roleB": "Prepare or correct assigned records and flag whether the request enters regulated survey practice. Internal GIS approval and legal responsibility for a survey are different decisions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Tools and materials",
+        "roleA": "Landsat Collection 2, Level-2 surface reflectance, QA_PIXEL and contextual GIS layers help distinguish a plausible observation from misleading coverage. A validation register records where comparison evidence is weakest.",
+        "roleB": "GIS and CAD, a map scale, US Topo references and reporting documents such as NOAA OPUS can anchor map provenance. Positions from a GNSS reporting record retain their reference frame and source identity in the handoff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Work setting and cost",
+        "roleA": "Research, agency and consulting projects can require extended analysis, proposal or methods writing and review meetings. Funding and the season when observations are useful can bound which questions a project can answer.",
+        "roleB": "Engineering and survey firms and government mapping programs may combine office production with outdoor assignments. Ask about weather exposure, travel and how much time you would spend preparing plats, maps or municipal data rather than updating an internal layer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Preparation and first samples",
+        "roleA": "Practice reasoning about spatial resolution and validation, then write a short interpretation that a project reviewer could challenge. A geospatial or earth science degree can support access to research tasks, depending on the employer.",
+        "roleB": "Practice checking a source record, update a cartographic proof and keep an earlier version available. BLS describes a high-school diploma as the typical entry education for the combined occupation, with employer-specific preferences and on-the-job learning.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Evidence when sources conflict",
+        "roleA": "Name the decision that changes if the road location is wrong. Restrict a finding to a wider area if the pixel evidence cannot be attached confidently to the crossing itself.",
+        "roleB": "Keep the two positions visible, preserve the source metadata and look for a corroborated record. Record the decision and who accepted a change before replacing a feature in an official working layer.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Employers and deadlines",
+        "roleA": "A research team can have grant and publication milestones. A county hazard study can add a briefing deadline before a definitive review is possible. Ask how the lead handles that timing difference.",
+        "roleB": "A consultant may work toward submission dates, while a municipal group may cycle through feature and asset corrections. Ask who handles the backlog and when so you can gauge peak workload and travel.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Mobility across roles",
+        "roleA": "Source-control experience helps a scientist challenge the geographic basis of a result. To show suitability for mapping production, demonstrate that you can carry reference metadata through a correction and proofing cycle.",
+        "roleB": "Mapping experience gives an early warning about location ambiguity. Research responsibility adds methods design, validation and a written explanation of what the current observations can support.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A crossing drawn in two places",
+    "summary": "A county review packet includes a satellite image beside a public basemap. The crossing label also appears in a newer working inventory with different sources and no matching revision note.",
+    "triggerLabel": "What changed in the packet: ",
+    "triggerBody": "The two mapped positions differ. A dark feature is visible nearby but the supporting local QA note and current crossing source are absent. A briefing can still proceed with those limits made explicit.",
+    "triggerCaveat": "The simulated handoff covers a planning packet. Legal survey and official hazard determinations use separate evidence and responsible teams.",
+    "rows": [
+      {
+        "stage": "Bound the observation",
+        "roleLabel": "Remote Sensing Scientists and Technologists",
+        "tone": "roleA",
+        "verifiedFacts": "The image date and product are documented. Darkness is visible in the area near the disputed crossing and can be discussed as an observation.",
+        "openGaps": "Local cloud shadow status and a corroborating observation at the crossing are unresolved.",
+        "actionAndApproval": "The scientist writes a qualified draft and asks for the missing inputs. The science lead approves any revised finding after examining the evidence."
+      },
+      {
+        "stage": "Hold the location edit",
+        "roleLabel": "Surveying and Mapping Technicians",
+        "tone": "roleB",
+        "verifiedFacts": "The previous feature and the incoming record both have traceable IDs. The working inventory contains a different location with no reviewed correction note.",
+        "openGaps": "The date and authority of the current crossing source are unverified. The correct version cannot be inferred from which dot appears nearest the dark pixels.",
+        "actionAndApproval": "The mapping technician records the discrepancy and keeps both sources. The mapping lead can approve a correction after a reliable follow-up identifies the same crossing and supports the revision."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What would close each issue",
+    "recoveryAcceptanceCriteria": "The science reviewer needs a dated, clear observation or corroboration that can support the intended location and wording. The mapping reviewer needs a confirmed reference, evidence linking it to the same crossing and a saved correction record. Resolve one hold without automatically closing the other.",
+    "defenseLayerNote": "If the client changes the requested scope from an internal map to professional land surveying, route the work to the person qualified to take responsible charge in that jurisdiction."
+  },
+  "payAndCerts": {
+    "title": "Pay through the path you actually take",
+    "summary": "One row is the full reporting category for surveying and mapping technicians. The scientific specialty is represented only by a wider occupational row.",
+    "salaryHeading": "National pay and your five-year cash flow",
+    "salaryBody": "The May 2025 U.S. Surveying and Mapping Technicians P90 of $81,630 falls between the Physical Scientists, All Other P10 of $67,000 and P25 of $86,620. U.S. national BLS OEWS annual P10, P25, P50, P75 and P90 were $67,000, $86,620, $122,570, $161,890 and $195,190 for Physical Scientists, All Other (19-2099), the broader group used for the remote sensing science specialty. The exact Surveying and Mapping Technicians category (17-3031) had $37,520, $45,430, $54,240, $66,700 and $81,630. Both rows use U.S. dollars for covered employee gross straight-time wages in the same national release, excluding overtime premiums and benefits. There is no isolated row for the science specialty. A difference between these medians is a difference across reporting categories, with no measured specialty pay gap.\n\nSalary or hourly compensation can price different obligations even in the same market. A research grant may fund a defined term and tie a grade to methods or reporting responsibility. A surveying or mapping employer may quote an hourly rate plus eligible extra hours, travel reimbursement or a different assignment rate. Read the schedule, field and office split, employer-required travel and benefit waiting period alongside the base rate. A professional survey license may matter for advancement when the target work brings regulated responsibility. For a municipal GIS support job, independent data maintenance and documented corrections may be what an employer evaluates at its next grade.\n\nCalculate five years in the same location and starting month. Include net tuition, transit, materials, borrowing costs and hours you cannot earn while studying. A technician job with supervised paid training could start earnings earlier. A degree-based path may delay them and expand which analysis positions you can apply for, depending on the employer. Put guaranteed pay and paid training in the base case. Give extra hours, degree payment and moving costs their own scenarios. In year five check debt remaining, total completed paid months and the size and timing of any proposed pay increase.",
+    "certs": [
+      {
+        "name": "California Professional Land Surveyors’ Act",
+        "officialScope": "California includes specified determinations using mathematics or photogrammetry in its regulated land surveying scope. The act distinguishes direct supervision from responsible charge.",
+        "workplaceBoundary": "In a California survey office, ask who can take responsible charge if a proposed map deliverable falls under the act. Staff can prepare a supporting source package under the required supervision.",
+        "verificationTips": "Find the board’s license lookup and identify the supervisor whose authority covers the deliverable.",
+        "officialLinks": [
+          {
+            "label": "California 2026 Professional Land Surveyors’ Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pls_act.pdf",
+            "note": "Sections 8705, 8726 and 8727 scope and supervision."
+          }
+        ]
+      },
+      {
+        "name": "Texas registration and supervised work",
+        "officialScope": "Texas specifies who can practice professional surveying and sets rules for seals, supervised employees and control of final work.",
+        "workplaceBoundary": "If the job supports preparation of a Texas boundary plat, ask who supervises the assigned work and controls the end product. A map proof alone does not authorize a professional seal.",
+        "verificationTips": "Use the Texas chapter and board records to verify the role of the designated registered professional.",
+        "officialLinks": [
+          {
+            "label": "Texas Occupations Code, Chapter 1071",
+            "href": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1071.htm",
+            "note": "Sections 1071.002, .251 and .351."
+          }
+        ]
+      },
+      {
+        "name": "ASPRS remote sensing certification",
+        "officialScope": "ASPRS evaluates published qualification requirements for its voluntary scientist and technologist certifications, including documented experience.",
+        "workplaceBoundary": "An analysis team can value an industry credential to signal skill. An employer may accept a documented validation project instead for its own hiring criteria.",
+        "verificationTips": "Check the exact category and job requirement before paying for an exam.",
+        "officialLinks": [
+          {
+            "label": "ASPRS Certification Program",
+            "href": "https://www.asprs.org/certification"
+          },
+          {
+            "label": "ASPRS certification manual",
+            "href": "https://www.asprs.org/wp-content/uploads/2025/01/ASPRS_Certification_Manual_2025-01-08.pdf#page=4"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Bring concrete questions to the offer call",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Work and supervision",
+        "question": "Which tasks are production or research support, who controls a regulated deliverable, and how much of a regular week is on each side?"
+      },
+      {
+        "label": "Pay review",
+        "question": "What specifically changes between two grades, and what gives the employer evidence that I already do that work?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate appealing work from tolerable conditions",
+    "summary": "Put a mark next to skills you want to practice and a separate mark next to conditions you can live with. The roles share spatial thinking and can differ substantially in their daily rhythm.",
+    "skillsHeading": "Skills you want to practice",
+    "skillsOptions": [
+      {
+        "id": "option-0",
+        "label": "Test a scientific conclusion",
+        "summary": "Describe one plausible reason a dark area near a crossing appeared in a satellite view and the independent evidence that would help distinguish it.",
+        "interviewQuestions": [
+          "Could you show me a report whose statement changed when a reviewer challenged position or visibility?"
+        ]
+      },
+      {
+        "id": "option-1",
+        "label": "Trace a cartographic feature",
+        "summary": "Link a feature on a public map to layer date, source label and any note about position. Keep the existing location traceable when you mark a proposed change.",
+        "interviewQuestions": [
+          "Who ties a drawing revision back to the originating feature record?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "label": "Carry a discrepancy up the chain",
+        "summary": "Write a brief problem note with what you can verify, what you need and which person has authority to decide the next step.",
+        "interviewQuestions": [
+          "How does the team keep unanswered requests visible when production runs ahead of sign-off?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you’re willing to accept",
+    "conditionsOptions": [
+      {
+        "id": "option-0",
+        "label": "Time outside the office",
+        "summary": "The surveying part of the combined technical occupation can include outdoor work. A cartographic production assignment can be primarily office-based. Your actual job mix determines training, schedule and time away.",
+        "interviewQuestions": [
+          "What proportion of last month was field travel for the staff doing this job?"
+        ]
+      },
+      {
+        "id": "option-1",
+        "label": "Repeated interpretation review",
+        "summary": "Analysis may stay in review while users still ask for a binary answer. Decide how you feel about returning with a smaller conclusion after a long check.",
+        "interviewQuestions": [
+          "Who handles public or client conversations when the evidence remains mixed?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "label": "Deadline conflicts",
+        "summary": "A public briefing can take place before an edit or interpretation is fully reviewed. Ask whether the team issues a clearly qualified packet or changes the delivery schedule.",
+        "interviewQuestions": [
+          "How was the last unresolved map revision represented at its scheduled briefing?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who owns the uncertainty statement when a satellite product suggests water near a road but cannot resolve the road itself?",
+      "Can I see the kind of annotation or source sheet a technician creates when two versions of a crossing location disagree?"
+    ],
+    "crossTrackNote": "If you enjoy making mapped features traceable and testing imagery claims, look for a team that gives early-career staff supervised experience in both. Ask for examples from each side.",
+    "offlinePrintHint": "Keep a paper copy of the questions you selected and add the answer or artifact you receive."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a disputed crossing",
+    "summary": "Choose a five-minute track. Use the two public references for context and the supplied mock record for all local facts. Keep both samples hidden until you finish.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "USGS Collection 2 QA bands",
+        "href": "https://www.usgs.gov/landsat-missions/landsat-collection-2-quality-assessment-bands"
+      },
+      {
+        "label": "USGS US Topo map symbol guide",
+        "href": "https://www.usgs.gov/ngp-standards-and-specifications/us-topo-map-symbol-guide"
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Packet C4. Deadline: 11 a.m. planning briefing. Image: August 16, Level-2 surface reflectance. A dark pixel touches the crossing area, and no local cloud-shadow record or second observation is attached. "
+      },
+      {
+        "text": "Feature LR17. Existing map: Crossing A, source M2. Incoming record: Crossing B, source N5, 24 meters east of A. Both refer to LR17. The independent source for verifying the position and authorizing replacement is missing. "
+      },
+      {
+        "text": "Permissions: The scientist drafts the image note and the science lead approves findings. The mapping technician drafts the exception and the mapping lead approves edits. The current map stays unchanged at the briefing while the edit is unresolved."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Write the observation note",
+      "instruction": "Say what the briefing can state about imagery and what would be needed to decide whether the crossing was inundated."
+    },
+    "taskB": {
+      "title": "Track B · Write the location exception",
+      "instruction": "Record the two locations, the direction and magnitude of the shift, and the condition for accepting a correction."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Record packet C4, the 11 a.m. deadline and the missing local cloud-shadow record, second observation and independent location evidence.",
+      "Common: Identify both preparers and both approvers and retain the current map.",
+      "Track A: Describe image darkness without asserting that water covered the crossing.",
+      "Track A: Require local shadow evidence and an independent observation linking visible water to the crossing before suggesting a finding.",
+      "Track B: Give LR17, both source IDs and the 24-meter eastward discrepancy.",
+      "Track B: Hold the edit until an independent reference identifies LR17 and supports the replacement."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "C4, 11 a.m. planning briefing. The August 16 scene shows a dark pixel at the crossing area. It cannot establish water across the road without local cloud-shadow evidence and a second observation linking visible water to the crossing. Independent location evidence is missing too. Keep the current map. The scientist drafts the image note, the science lead approves any findings, the mapping technician drafts the location exception and the mapping lead alone approves edits. I would keep the briefing wording at observable darkness pending corroboration.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "C4, 11 a.m. planning briefing. LR17 on M2 is A. N5 shows B, 24 meters east of A. Keep the current map until an independent reference identifies LR17 and supports replacing the location. Local cloud-shadow evidence and a second image observation are missing as well. The mapping technician drafts this exception and the mapping lead approves any correction. The scientist drafts the separate image note and the science lead approves findings. I would retain both records in the exception for the next review."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Use one next step to choose between observing a geographic change and improving the records that place it on a map.",
+    "profileLinksLabel": "Read the individual job profiles",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Use this if the two jobs both sound plausible and you want language for the activities you prefer. Focus on the kinds of work you would seek out without an assignment.",
+        "purposeHint": "Start with interests",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-test",
+        "badge": "Check work preferences",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Test",
+        "description": "Use this if the tasks appeal to you but the review cadence, schedule or work setting may change your decision. Identify the conditions you would need to do the work consistently.",
+        "purposeHint": "Check work conditions",
+        "ctaLabel": "Explore work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Career Comparison",
+        "description": "Use this if a different role came up in your search. Put that role next to your current favorite and compare the outputs you would be accountable for.",
+        "purposeHint": "Compare a different pair",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record an action",
+        "meta": "Exploration worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Use this if you already know which employer or job to investigate. Record the posting, one concrete question and the evidence that would help you decide.",
+        "purposeHint": "Record the next conversation",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinks": [
+      {
+        "label": "Remote Sensing Scientists and Technologists",
+        "href": "/en/career/jobs/remote-sensing-scientists-and-technologists"
+      },
+      {
+        "label": "Surveying and Mapping Technicians",
+        "href": "/en/career/jobs/surveying-and-mapping-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "claims",
+      "question": "Can these two careers reach different conclusions about the same new map?",
+      "answer": "Yes. A remote sensing scientist can conclude the image supports a narrow observation over a larger area, while a mapping technician keeps a feature revision unresolved because source identity is uncertain. The documents should make it possible to see which conclusion depends on which evidence. A map packet gains clarity when an observed change, a location edit and a legal survey use separate labels and decision records."
+    },
+    {
+      "id": "pay",
+      "question": "Which pay questions show that a technician opening offers development?",
+      "answer": "Start with the written pay floor and list overtime eligibility, travel terms and project incentives separately. Ask whether the next grade recognizes correction ownership, independent source matching or preparation of regulated work under supervision. Ask for a recent proof with the sources and open checks marked. Compare that to a role where juniors only relabel features after others decide every correction. For same-city offers compare guaranteed hours, time on the road, employer-paid training, benefit dates and the next formal review."
+    },
+    {
+      "id": "scope",
+      "question": "Does map production put me on a licensing track automatically?",
+      "answer": "Confirm the work assignment before counting any experience toward a credential. General map editing and support for regulated survey work have different purposes and roles. In California, check whether your output is under the supervising professional and within the defined practice. In Texas, verify who controls the professional end product and whether work is directly supervised. Seek the relevant state board’s requirements before treating hours as qualifying experience."
+    },
+    {
+      "id": "training",
+      "question": "What would help a technician move toward remote sensing science?",
+      "answer": "Show you can turn the geographic concern into a testable scientific question. A feature source discrepancy might justify excluding a set of pixels or changing the scale of a question. Write down the reference that would test your new claim, what observations you would compare and why you chose those dates. A short, inspectable example explains the additional scientific responsibility when combined with your existing source-control skills."
+    },
+    {
+      "id": "cloud",
+      "question": "When can a map team use satellite imagery as context?",
+      "answer": "Use an image as context if its date, coverage and intended scale are documented and its uncertainty fits the decision. For a staffed exercise following mapped features, one layer can provide geographic familiarity. For a position or boundary with formal consequences, identify the approved sources and professional responsibility separately. A resolution or cloud mismatch should be visible in the packet, especially when a nontechnical reader may otherwise assume the outline is precise."
+    },
+    {
+      "id": "automation",
+      "question": "Where do AI and automation fit in 2026?",
+      "answer": "Use structured tools to classify specified image flags and help index documented coordinate references. NOAA’s OPUS sample shows what positioning metadata looks like and USGS offers an ArcGIS QA toolbox. A summary assistant can draft an inconsistency list from verified fields. A human reviewer still checks which feature each record describes, whether the input frame fits the assignment, what the observation supports and who has delegated or legal authority to accept a change."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations, training and pay",
+      "links": [
+        {
+          "label": "O*NET remote sensing scientists and technologists",
+          "href": "https://www.onetonline.org/link/summary/19-2099.01"
+        },
+        {
+          "label": "O*NET surveying and mapping technicians",
+          "href": "https://www.onetonline.org/link/summary/17-3031.00"
+        },
+        {
+          "label": "BLS Surveying and Mapping Technicians",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/surveying-and-mapping-technicians.htm"
+        },
+        {
+          "label": "O*NET scientific remote sensing wage mapping",
+          "href": "https://www.onetonline.org/link/localwages/19-2099.01"
+        },
+        {
+          "label": "O*NET surveying and mapping technician wages",
+          "href": "https://www.onetonline.org/link/localwages/17-3031.00"
+        },
+        {
+          "label": "BLS May 2025 OEWS Survey Methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "BLS Percentile Wages",
+          "href": "https://www.bls.gov/oes/oes_perc.htm"
+        },
+        {
+          "label": "Federal Student Aid, evaluating offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "title": "USGS imagery originals",
+      "links": [
+        {
+          "label": "USGS LandsatLook 2.0 guide",
+          "href": "https://landsatlook.usgs.gov/assets/documents/LandsatLook_2.0_User_Guide.pdf#page=24",
+          "note": "Figures 25–27, metadata table, metadata viewer and input scenes."
+        },
+        {
+          "label": "USGS Landsat Collection 2",
+          "href": "https://www.usgs.gov/landsat-missions/landsat-collection-2"
+        },
+        {
+          "label": "USGS Collection 2 Level-2 Science Products",
+          "href": "https://www.usgs.gov/landsat-missions/landsat-collection-2-level-2-science-products"
+        },
+        {
+          "label": "USGS Collection 2 QA bands",
+          "href": "https://www.usgs.gov/landsat-missions/landsat-collection-2-quality-assessment-bands",
+          "note": "Use the Landsat 8–9 QA_PIXEL bit table."
+        },
+        {
+          "label": "USGS Collection 2 known issues",
+          "href": "https://www.usgs.gov/landsat-missions/landsat-collection-2-known-issues",
+          "note": "Landsat 8–9 surface reflectance cloud-edge NoData issue."
+        },
+        {
+          "label": "USGS Landsat QA ArcGIS Toolbox",
+          "href": "https://www.usgs.gov/landsat-missions/landsat-quality-assessment-arcgis-toolbox"
+        }
+      ]
+    },
+    {
+      "id": "mapping",
+      "title": "Public cartographic and positioning evidence",
+      "links": [
+        {
+          "label": "NOAA National Geodetic Survey OPUS sample",
+          "href": "https://www.ngs.noaa.gov/OPUS/about.jsp",
+          "note": "Solution Formats → Standard sample."
+        },
+        {
+          "label": "USGS US Topo map symbol guide",
+          "href": "https://www.usgs.gov/ngp-standards-and-specifications/us-topo-map-symbol-guide"
+        },
+        {
+          "label": "USGS Topographic Map Symbols",
+          "href": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf#page=2"
+        },
+        {
+          "label": "USGS US Topo Map Symbol File Sample",
+          "href": "https://www.usgs.gov/media/images/us-topo-map-symbol-file-sample"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "State practice and voluntary credentials",
+      "links": [
+        {
+          "label": "California 2026 Professional Land Surveyors’ Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pls_act.pdf",
+          "note": "Sections 8705, 8726 and 8727 scope and supervision."
+        },
+        {
+          "label": "Texas Occupations Code, Chapter 1071",
+          "href": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1071.htm",
+          "note": "Sections 1071.002, .251 and .351."
+        },
+        {
+          "label": "ASPRS certification manual",
+          "href": "https://www.asprs.org/wp-content/uploads/2025/01/ASPRS_Certification_Manual_2025-01-08.pdf#page=4"
+        },
+        {
+          "label": "ASPRS Certification Program",
+          "href": "https://www.asprs.org/certification"
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Portfolio materials",
+      "links": [
+        {
+          "label": "USGS LandsatLook 2.0 guide",
+          "href": "https://landsatlook.usgs.gov/assets/documents/LandsatLook_2.0_User_Guide.pdf#page=24",
+          "note": "Figures 25–27, metadata table, metadata viewer and input scenes."
+        },
+        {
+          "label": "USGS Collection 2 Level-2 Science Products",
+          "href": "https://www.usgs.gov/landsat-missions/landsat-collection-2-level-2-science-products"
+        },
+        {
+          "label": "USGS Collection 2 QA bands",
+          "href": "https://www.usgs.gov/landsat-missions/landsat-collection-2-quality-assessment-bands",
+          "note": "Use the Landsat 8–9 QA_PIXEL bit table."
+        },
+        {
+          "label": "USGS Collection 2 known issues",
+          "href": "https://www.usgs.gov/landsat-missions/landsat-collection-2-known-issues",
+          "note": "Landsat 8–9 surface reflectance cloud-edge NoData issue."
+        },
+        {
+          "label": "NOAA National Geodetic Survey OPUS sample",
+          "href": "https://www.ngs.noaa.gov/OPUS/about.jsp",
+          "note": "Solution Formats → Standard sample."
+        },
+        {
+          "label": "USGS US Topo map symbol guide",
+          "href": "https://www.usgs.gov/ngp-standards-and-specifications/us-topo-map-symbol-guide"
+        },
+        {
+          "label": "USGS Topographic Map Symbols",
+          "href": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf#page=2"
+        },
+        {
+          "label": "USGS symbol sheet FAQ",
+          "href": "https://www.usgs.gov/faqs/where-can-i-find-a-topographic-map-symbol-sheet"
+        }
+      ],
+      "requiresPlugin": "thirtyDay"
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Four weeks of inspectable geospatial records",
+    "summary": "Build unrelated practice artifacts from public references. Use paper or an offline document. None of the artifacts is a professional survey or a hazard determination.",
+    "tracks": [
+      {
+        "id": "portfolio-0",
+        "title": "Remote Sensing Scientists and Technologists",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 · Compare image windows",
+            "deliverable": "Read LandsatLook guide Figure 25. Use its SR records for 042/035 and 043/035 to make a dates-and-coverage ledger. Pass when both acquisition dates are exact and a sentence explains how the mismatch limits any same-day extent comparison."
+          },
+          {
+            "weekLabel": "Week 2 · Make a scale decision",
+            "deliverable": "Read the USGS Level-2 Science Products page’s product characteristics and file specifications. Create a short comparison of the published SR and ST outputs with their represented measurements. Pass if a reviewer can point from the measure and units to each source row and find one clearly unsuitable interpretation."
+          },
+          {
+            "weekLabel": "Week 3 · Review a visibility assumption",
+            "deliverable": "Read the USGS QA bands’ Landsat 8–9 QA_PIXEL table. On a synthetic three-cell row assign bit 3, bit 4 and neither. Write an inclusion note for each cell. Pass if the note distinguishes high-confidence cloud and shadow and retains a limitation for the third cell."
+          },
+          {
+            "weekLabel": "Week 4 · Write a method correction",
+            "deliverable": "Use the USGS Collection 2 Known Issues section for Landsat 8/9 surface-reflectance NoData along cloud edges. Given a synthetic chart with seven classified cells and one NoData, edit a draft saying all eight were classified. Pass if the revised description identifies the missing cell and the correct denominator for the classified subset."
+          }
+        ]
+      },
+      {
+        "id": "portfolio-1",
+        "title": "Surveying and Mapping Technicians",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 · Annotate a legend",
+            "deliverable": "Use the USGS US Topo Map Symbol Guide, Hydrography and Transportation headings. Make a study index with one symbol from each category and how a reviewer locates its definition. Pass with two traceable names and distinct category entries."
+          },
+          {
+            "weekLabel": "Week 2 · Preserve a coordinate reference",
+            "deliverable": "Use NOAA OPUS About, Solution Formats, Standard sample. Copy the report's two displayed reference-frame headers as labels and record one type of coordinate printed under both. Pass when another reader can trace both labels and the repeated coordinate name without uploading anything."
+          },
+          {
+            "weekLabel": "Week 3 · Proof map labels",
+            "deliverable": "Use the USGS historic Topographic Map Symbols pamphlet page 2. Build a markup that distinguishes a boundary symbol and a monument symbol in that legend. Pass with the printed labels and a note that the pamphlet is a legend reference, with no verification of a particular boundary."
+          },
+          {
+            "weekLabel": "Week 4 · Build a source version convention",
+            "deliverable": "Use the USGS FAQ on finding symbol sheets, with its 2013-present and 1947–2009 ranges. Draft two provenance cards for synthetic maps dated 2016 and 1998. Pass if they name the different legend sources and preserve each map date, label and status independently."
+          }
+        ]
+      }
+    ]
+  }
+}

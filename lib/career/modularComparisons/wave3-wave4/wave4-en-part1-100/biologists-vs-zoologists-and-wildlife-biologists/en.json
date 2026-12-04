@@ -1,0 +1,551 @@
+{
+  "pairId": "biologists-vs-zoologists-and-wildlife-biologists",
+  "locale": "en",
+  "title": "Biologists vs. Zoologists and Wildlife Biologists: Study Design or Animal Monitoring?",
+  "shortTitle": "Biologists vs. Zoologists and Wildlife Biologists",
+  "description": "Compare US biological research and wildlife monitoring by daily work, pay, training and scientific collection permits.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Two wetland teams return with different bird counts. A biologist asks whether the observations can support a comparison at all. A wildlife biologist checks the species and habitat records and considers what the next monitoring visit must document. In an actual project, the same person may do both. The useful career question is which questions, methods and deliverables you want to own.\n\nBiologists study living systems across many settings. Their work can involve designing a study, collecting or analyzing samples and explaining what the evidence supports. Zoologists and wildlife biologists focus on animals and their relationships with habitats. Their work can include field monitoring, data analysis and recommendations for conservation or management. Both can work with datasets and teams; the difference is not “laboratory versus outdoors.”\n\nFermatMind's interest profiles show Holland ICR for biologists and Holland IRC for zoologists and wildlife biologists. These labels indicate activities to investigate. They do not establish research ability, species-identification skill, physical readiness or authorization to collect wildlife.\n",
+    "roleA": {
+      "badgeTitle": "Biologist",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Biological scientist, research biologist",
+      "keywords": "Study design, samples, data analysis"
+    },
+    "roleB": {
+      "badgeTitle": "Zoologist or wildlife biologist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Wildlife biologist, zoologist",
+      "keywords": "Species, habitat monitoring, field records"
+    },
+    "interviewBoundaryTitle": "What would I deliver?",
+    "interviewBoundaryQuestions": [
+      "Would I design the comparison or analyze an existing dataset?",
+      "Who approves the monitoring protocol and field activities?"
+    ],
+    "riasecBoundaryNote": "Interest codes indicate activities to explore, not competence or field authorization."
+  },
+  "topology": {
+    "title": "From question to evidence",
+    "summary": "Two related workflows can contribute to one research project.",
+    "ariaLabel": "Biological research and wildlife monitoring workflows",
+    "leftZoneTitle": "Biological research",
+    "leftSteps": [
+      {
+        "title": "Define",
+        "detail": "Describe a biological question."
+      },
+      {
+        "title": "Measure",
+        "detail": "Use a documented study method."
+      },
+      {
+        "title": "Analyze",
+        "detail": "Explain findings and limitations."
+      }
+    ],
+    "centerZoneTitle": "Shared evidence",
+    "upperBridge": {
+      "title": "Study design",
+      "line1": "State the question.",
+      "line2": "Identify the sampling method."
+    },
+    "lowerBridge": {
+      "title": "Monitoring record",
+      "line1": "Record conditions.",
+      "line2": "Flag missing information."
+    },
+    "rightZoneTitle": "Wildlife monitoring",
+    "rightSteps": [
+      {
+        "title": "Plan",
+        "detail": "Identify species and approved protocol."
+      },
+      {
+        "title": "Observe",
+        "detail": "Record effort and conditions."
+      },
+      {
+        "title": "Report",
+        "detail": "Review data and communicate results."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Compare questions, methods and working conditions.",
+    "roleAColumn": "Biologist",
+    "roleBColumn": "Zoologist or wildlife biologist",
+    "expandButtonLabel": "Show entry and training, working cost and permission",
+    "collapseButtonLabel": "Hide entry and training, working cost and permission",
+    "rows": [
+      {
+        "id": "r1",
+        "dimension": "Starting question",
+        "roleA": "What biological process or relationship can a study test?",
+        "roleB": "What do the data say about an animal population or its habitat?",
+        "defaultVisible": true
+      },
+      {
+        "id": "r2",
+        "dimension": "Output",
+        "roleA": "A documented method, analysis and explanation of its limits.",
+        "roleB": "A monitoring record, analysis and a recommendation or research report tied to animals or habitat.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r3",
+        "dimension": "Evidence",
+        "roleA": "Samples, observations, experimental measurements and datasets depend on the project.",
+        "roleB": "Species identification, point counts, habitat observations and other approved monitoring methods depend on the project.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r4",
+        "dimension": "Tools",
+        "roleA": "Data tables, laboratory instruments or sampling equipment appropriate to a specific study.",
+        "roleB": "Field records, route maps, observation tools and analysis software appropriate to the species and protocol.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r5",
+        "dimension": "Work setting",
+        "roleA": "Laboratory, office or field work varies by research question and employer. O*NET identifies government and professional, scientific and technical services as industries for the broader Biological Scientists, All Other group; that grouping is not a biologist-only employer distribution.",
+        "roleB": "BLS describes office, laboratory and outdoor work; field assignments can involve travel and irregular hours. BLS identifies state and federal government, consulting, social advocacy and arts, entertainment and recreation organizations among employer settings for zoologists and wildlife biologists.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r6",
+        "dimension": "Entry and training",
+        "roleA": "O*NET's job zone describes substantial preparation, but it is not a universal degree requirement for every vacancy.",
+        "roleB": "BLS identifies a bachelor's degree as typical entry preparation and a doctorate as typical for leading independent research.",
+        "defaultVisible": false
+      },
+      {
+        "id": "r7",
+        "dimension": "Working cost",
+        "roleA": "Repeating measurements, checking missing data and documenting uncertainty take time even when a result is inconclusive.",
+        "roleB": "Fieldwork can be constrained by weather, access, species detectability and permit conditions; ask about travel and physical demands.",
+        "defaultVisible": false
+      },
+      {
+        "id": "r8",
+        "dimension": "Permission",
+        "roleA": "Follow the institution's approved study, sampling, safety and data procedures.",
+        "roleB": "Animal collection or handling can need activity-specific state, federal or site authorization; confirm it before fieldwork.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two invented wetland records",
+    "summary": "Consider an invented wetland record. Site A has eight sightings over 60 minutes on a clear day. Site B has three sightings over 30 minutes in rain, and its water level is missing. Dividing the recorded sightings by observation time gives eight sightings per hour for A and six for B. Those figures are arithmetic descriptions of these two records, not estimates of either site's true bird population.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "A biologist reviewing the comparison would identify the unequal observation time, weather and missing water-level field before attributing any difference to habitat. A wildlife biologist preparing follow-up monitoring would also ask which species were counted, how detection and observers were handled, and whether the visits followed the same approved protocol. A repeat visit needs a defined route or point, duration, observer and consistent recording plan. Neither role can reconstruct missing information from the two totals alone.",
+    "triggerCaveat": "These are editorial simulation records, not USGS observations.",
+    "rows": [
+      {
+        "stage": "Study review",
+        "roleLabel": "Biologist",
+        "tone": "roleA",
+        "verifiedFacts": "Site A has eight sightings in 60 minutes on a clear day.",
+        "openGaps": "Observer, species and sampling comparability are unknown.",
+        "actionAndApproval": "Document limitations before proposing a comparison."
+      },
+      {
+        "stage": "Monitoring review",
+        "roleLabel": "Wildlife biologist",
+        "tone": "roleB",
+        "verifiedFacts": "Site B has three sightings in 30 minutes in rain.",
+        "openGaps": "Water level, observer and species are missing.",
+        "actionAndApproval": "Propose fields for follow-up; the project lead approves and an authorized person conducts it."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Accept a follow-up plan",
+    "recoveryAcceptanceCriteria": "The project lead reviews a defined protocol and authorization; an authorized project member records route, effort, observer, species and conditions.",
+    "defenseLayerNote": "The USDA point-count example shows why a record needs a defined point, time, species code and count interval. Read the source method and document what is missing before comparing records. Our two records are a deliberately small editorial simulation; they are not observations from the USDA example. For the simulated handoff, both professionals report their findings to the project lead. The lead decides whether the proposed follow-up fits the approved project, and an authorized team member carries it out under the relevant field protocol. A real employer's review chain, land access and permits must be established for the specific project."
+  },
+  "payAndCerts": {
+    "title": "Pay and activity permits",
+    "summary": "Read occupational wage scope and project permissions separately.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "The published 2025 national wage tables do not provide two equally specific distributions for these occupational profiles. O*NET maps “Biologists” to the broader residual BLS category “Biological Scientists, All Other” (19-1029). Zoologists and wildlife biologists have the distinct category 19-1023. The residual group can include other biological specialties, so its pay distribution is not a salary table solely for the biologist profile. The annual 10th, 25th, median, 75th and 90th percentiles for Biological Scientists, All Other are $60,430, $76,800, $98,920, $127,670 and $168,010. The corresponding values for zoologists and wildlife biologists are $49,100, $61,180, $76,780, $96,100 and $126,440. The wildlife median is close to the residual group's 25th percentile. This comparison describes two published employee distributions with different occupational scope. It cannot isolate an exact pay gap for two particular jobs.\n\nAn employee offer can be quoted as an annual salary or hourly pay. Field assignments may have travel reimbursement or other contract-specific terms, but the OEWS distribution excludes employer benefits, overtime and shift differentials. A grant-funded or fixed-term position should be compared using the actual guaranteed paid months, rather than assuming a full year of work. Check whether travel expenses are reimbursed and whether education or field training time is paid.\n\nOEWS reports straight-time gross employee wages. It excludes self-employment, overtime, shift differentials and employer benefit costs. For a five-year decision, compare annualized paid months and assumed gross compensation with net tuition, fees and borrowing costs on each route. If one offer funds graduate study or pays for field travel, include those terms only when confirmed in writing. Multiply paid months by the assumed monthly gross wage before subtracting dollar costs; do not subtract months from dollars. State when paid work begins and keep taxes and benefits on a consistent basis. A bachelor's-entry job and a funded or self-funded graduate path can have different cash-flow timing, but the national wage tables do not determine any individual's outcome.",
+    "certs": [
+      {
+        "name": "California scientific collecting permit",
+        "officialScope": "A state scientific collecting permit concerns defined activities and species. It is not a license that every person with “biologist” in a job title automatically holds. California's wildlife agency describes scientific collecting permits for covered take or possession and separate boundaries for protected species. In Washington, research or display collection may require a scientific collection permit depending on species, methods, quantities and existing authorizations; the rule excludes certain temporary handling solely for identification. Land access, federal protections and project conditions can add requirements; a job title alone does not resolve them.",
+        "workplaceBoundary": "Protected species and land access can require additional authorization.",
+        "verificationTips": "Check the California Department of Fish and Wildlife.",
+        "officialLinks": [
+          {
+            "label": "California scientific collecting",
+            "href": "https://wildlife.ca.gov/Licensing/Scientific-Collecting"
+          }
+        ]
+      },
+      {
+        "name": "Washington scientific collection permit",
+        "officialScope": "Washington regulates scientific collection of covered wildlife and nests or eggs.",
+        "workplaceBoundary": "The authorization is tied to activities and methods, not a job title.",
+        "verificationTips": "Check Washington Department of Fish and Wildlife requirements.",
+        "officialLinks": [
+          {
+            "label": "Washington scientific collection",
+            "href": "https://wdfw.wa.gov/licenses/environmental/scientific-collection"
+          }
+        ]
+      },
+      {
+        "name": "Project and land authorization",
+        "officialScope": "Site and federal rules may impose separate conditions.",
+        "workplaceBoundary": "A desk analysis does not authorize collection or access.",
+        "verificationTips": "Before taking a field position, ask the project lead who holds each authorization, which staff and methods are listed, whether training is required, and what records must be submitted. A paid desk exercise can analyze public data without handling wildlife. It does not authorize collection, capture, marking or entry onto private or restricted land."
+      }
+    ],
+    "interviewChecklistTitle": "Compare offers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay",
+        "question": "What paid months, benefits and field costs are guaranteed?"
+      },
+      {
+        "label": "Education",
+        "question": "Is graduate study funded and when does paid work begin?"
+      },
+      {
+        "label": "Field scope",
+        "question": "Who holds permits and approves the methods?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two paper portfolios",
+    "summary": "Use the public example form and clearly labeled invented plans; do not collect wildlife.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Biological research",
+        "badge": "Biological research",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET biologist task list and make a one-page map of a research question, a measurement, a method and a limitation; include one source reference."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read USDA Figure 14, point 1 at 05:40. Prepare a two-row table for the HETH and MWSP codes using the 0–3 minute within-50-meter cells. Record each entered count, the combined subtotal and two limits on interpretation. Do not guess species names or turn blank cells into zero."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the USDA Figure 14 point-count form and make a table of four metadata fields, what each records and one question about missing values."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Combine the preceding artifacts into a one-page proposed analysis plan with a research question, two assumptions, two limitations and a statement that the small fixture cannot establish a population trend."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Wildlife monitoring",
+        "badge": "Wildlife monitoring",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET wildlife biologist task list and produce a one-page map of one invented species question, a monitoring record and a possible management handoff."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the USDA Figure 14 point-count form to design a blank record with route or point, observer, date, time, weather and species fields; label each as a proposed field and cite the reference."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compare California and Washington scientific collecting pages in a two-column checklist. Identify the activity each discusses and two project-specific authorization questions; do not apply for a permit."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the blank record and USDA Figure 14 point 1 example to produce a proposed follow-up checklist with five entries, the project lead's approval and an authorized person's execution shown separately. Label it as a simulation, not an approved survey."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions",
+    "summary": "Use these questions to investigate an actual role.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Study design",
+        "summary": "Describe a testable question and comparison.",
+        "interviewQuestions": [
+          "Who approves the study method?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Species monitoring",
+        "summary": "Document species, effort and conditions.",
+        "interviewQuestions": [
+          "Which survey methods does the project use?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Data analysis",
+        "summary": "Check missing values and uncertainty.",
+        "interviewQuestions": [
+          "Who reviews the analysis?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Habitat records",
+        "summary": "Connect observations to a documented monitoring protocol.",
+        "interviewQuestions": [
+          "Who verifies species and habitat records?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Research setting",
+        "summary": "Check laboratory, office and field expectations.",
+        "interviewQuestions": [
+          "Where is the project work performed?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Field travel",
+        "summary": "Check weather, travel and physical demands.",
+        "interviewQuestions": [
+          "How long are field assignments?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Education",
+        "summary": "Compare program cost and paid work timing.",
+        "interviewQuestions": [
+          "Does the role support graduate study?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Authorization",
+        "summary": "Check project and site permissions.",
+        "interviewQuestions": [
+          "Who holds and implements permits?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews the work?"
+    ],
+    "crossTrackNote": "Interest does not grant a field permit or qualification.",
+    "offlinePrintHint": "Write down your interview questions."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read a real point-count form",
+    "summary": "Choose one track and spend five minutes on paper. The source is a published example form; the approval scenario below is invented.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Form facts: ",
+    "publicLinks": [
+      {
+        "label": "USDA Forest Service Handbook of Field Methods, Figure 14",
+        "href": "https://www.fs.usda.gov/psw/publications/documents/psw_gtr144/psw_gtr144.pdf#page=38",
+        "note": "1993, PSW-GTR-144, PDF page 38, printed page 33. Figure 14 is a filled example of a point-count form."
+      }
+    ],
+    "factSummary": "Read Figure 14, point 1 at 05:40, species code MTCH. In the 0–3 minute interval, the entered count is 2 within 50 meters and 2 beyond 50 meters. In the 3–5 minute interval, the entered count beyond 50 meters is 2. Observer name, weather and water level are not provided on this example. For this exercise, suppose a project lead must approve a follow-up and an authorized team member would conduct it. No follow-up is approved. Do not infer a species name from its code.",
+    "taskA": {
+      "title": "Track A · Analyze a recorded interval",
+      "instruction": "Use only the two stated 0–3 minute MTCH entries to calculate their sum. Write what that subtotal represents and two limits on comparisons or conclusions. Do not turn blank cells into zeros or infer population size."
+    },
+    "taskB": {
+      "title": "Track B · Prepare a monitoring handoff",
+      "instruction": "Use the two stated 0–3 minute MTCH entries and the stated 3–5 minute entry to calculate a subtotal of those three cells. Propose at least two fields to confirm before a follow-up and identify the invented approval and execution roles."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Identify point 1, 05:40 and code MTCH.",
+      "Common: Identify the two 0–3 minute counts and distance categories.",
+      "Common: State that observer name and weather are not supplied.",
+      "Track A: Sum the two 0–3 minute cells and describe its scope.",
+      "Track A: Give two limits and do not infer population size.",
+      "Track B: Sum the three stated cells while specifying intervals and distances.",
+      "Track B: Propose two fields and distinguish approval from authorized execution."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "At point 1 at 05:40, code MTCH has two entries for 0–3 minutes: two within 50 meters and two beyond 50 meters, giving four in those two cells. This is a subtotal of the stated cells in the example, not an estimate of population size. The observer name and weather are not supplied. A blank cell cannot automatically be read as zero, and the example does not establish comparable sampling conditions at another point. I would retain the code without guessing its species name.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "For point 1 at 05:40, MTCH has two within and two beyond 50 meters in the 0–3 minute interval, plus two beyond 50 meters in the 3–5 minute interval. Those three stated cells sum to six; this is not a complete population count. The example gives no observer name or weather. Before a follow-up I would request the observer identity and weather, and confirm the approved method. In this simulation the project lead approves and an authorized team member conducts a follow-up; none is approved yet."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Biologists",
+        "href": "/en/career/jobs/biologists"
+      },
+      {
+        "label": "Zoologists and Wildlife Biologists",
+        "href": "/en/career/jobs/zoologists-and-wildlife-biologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "f1",
+      "question": "Which occupation pays more?",
+      "answer": "The national medians describe a residual biological-scientist category and a separate zoologist/wildlife-biologist category. They do not isolate a precise biologist-only comparison. Compare an offer's hours, contract term, location and benefits with another offer at a similar level before estimating your own earnings."
+    },
+    {
+      "id": "f2",
+      "question": "What belongs in a pay comparison?",
+      "answer": "Put base salary or hourly rate, guaranteed months, field travel reimbursement and benefits on one sheet. For advancement, check how the employer grades project responsibility, methods expertise and supervision; those are questions about its pay system, not a proven national formula for an earnings ceiling. Ask whether an entry role includes data-quality review or method development instead of only transferring records. Compare local offers using the same time period and calculate net education costs and borrowing separately."
+    },
+    {
+      "id": "f3",
+      "question": "Do both jobs involve fieldwork?",
+      "answer": "They can. A biologist's project may be based in a laboratory, office or field setting. Wildlife work can combine field surveys, analysis and reporting. Ask about travel length, weather exposure and how much of the assignment is field versus data work."
+    },
+    {
+      "id": "f4",
+      "question": "Does a degree automatically authorize animal collection?",
+      "answer": "No. California and Washington regulate specified collecting activities; species, methods, land access and federal rules can also matter. Check the project authorization and the duties assigned to you before fieldwork."
+    },
+    {
+      "id": "f5",
+      "question": "Can I move from a broad biology role to wildlife research?",
+      "answer": "Relevant study design, statistics and documentation can transfer. The destination project may also require species identification, approved survey methods and training. Examine the actual assignment rather than assuming a title change grants field authority."
+    },
+    {
+      "id": "f6",
+      "question": "What can automation assist in 2026?",
+      "answer": "Acoustic detection can help identify candidate sounds in large recordings, but detections can include false positives. A USGS-listed study evaluated methods to reduce false detections in recordings for three target bird species; it does not establish a universal accuracy rate. A researcher still checks methods, data quality and the evidence for a decision. Automated detections do not replace a project's review or permit conditions."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupational tasks and wages",
+      "links": [
+        {
+          "label": "O*NET Biologists",
+          "href": "https://www.onetonline.org/link/details/19-1029.04"
+        },
+        {
+          "label": "O*NET Wildlife Biologists",
+          "href": "https://www.onetonline.org/link/details/19-1023.00"
+        },
+        {
+          "label": "Biological scientists, all other wages",
+          "href": "https://www.onetonline.org/link/localwages/19-1029.04"
+        },
+        {
+          "label": "Wildlife biologists wages",
+          "href": "https://www.onetonline.org/link/localwages/19-1023.00"
+        },
+        {
+          "label": "BLS OEWS methods",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "title": "Research and monitoring sources",
+      "links": [
+        {
+          "label": "USDA point-count example, Figure 14",
+          "href": "https://www.fs.usda.gov/psw/publications/documents/psw_gtr144/psw_gtr144.pdf#page=38"
+        },
+        {
+          "label": "USGS acoustic false detection study",
+          "href": "https://pubs.usgs.gov/publication/70227891"
+        },
+        {
+          "label": "USDA Figure 14 alternate official PDF",
+          "href": "https://research.fs.usda.gov/treesearch/download/3639.pdf#page=38",
+          "note": "1993 PSW-GTR-144, Figure 14, printed page 33."
+        }
+      ]
+    }
+  ]
+}

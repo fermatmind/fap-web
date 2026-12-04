@@ -1,0 +1,595 @@
+{
+  "pairId": "credit-analysts-vs-credit-authorizers-checkers-and-clerks",
+  "locale": "en",
+  "title": "Credit Analysts vs. Credit Authorizers, Checkers and Clerks: Analyze Repayment Risk or Verify a Credit Record?",
+  "shortTitle": "Credit Analysts vs. Credit Authorizers",
+  "description": "Compare US credit analysis and credit operations, wages, preparation and decision authority.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A simulated credit worksheet lists $5,000 in gross monthly income and $1,400 in monthly debt payments. A credit analyst can calculate the ratio and identify what is missing before drawing a conclusion. A credit authorizer, checker or clerk can compare the requested supporting entries with the checklist and prepare a handoff. The stated numbers yield 28%, but neither a ratio nor a checklist proves that an applicant qualifies for credit.\n\nCredit analysts assess financial information and prepare analyses for lending or credit decisions. Credit authorizers, checkers and clerks verify credit information, maintain records and may carry out authorized transaction checks. Commercial-bank analysts may examine business cash flow and financial ratios, while consumer-card operations can handle credit-record checks and escalations. Some employees have delegated decision authority; others prepare information for another person. A title alone does not establish approval limits, access permissions or the product rules that govern a particular application.\n\nO*NET lists Holland CEI for credit analysts and Holland CES for credit authorizers, checkers and clerks. These patterns describe occupational activities, not a person's financial judgment, qualifications or eligibility. Use them to compare evidence analysis, record accuracy and communication tasks, then examine an actual job description.\n",
+    "roleA": {
+      "badgeTitle": "Credit analyst",
+      "riasecLabel": "Holland CEI",
+      "aliases": "Credit analyst, credit risk analyst",
+      "keywords": "Financial analysis, risk, evidence"
+    },
+    "roleB": {
+      "badgeTitle": "Credit authorizer, checker or clerk",
+      "riasecLabel": "Holland CES",
+      "aliases": "Credit authorizer, credit checker, credit clerk",
+      "keywords": "Credit records, verification, workflow"
+    },
+    "interviewBoundaryTitle": "Who may make the decision?",
+    "interviewBoundaryQuestions": [
+      "Who verifies the income and obligations?",
+      "Who may approve the product or exception?"
+    ],
+    "riasecBoundaryNote": "Interest patterns describe activities, not qualifications or authority."
+  },
+  "topology": {
+    "title": "A worksheet and an incomplete checklist",
+    "summary": "Analysis and credit operations use different work products.",
+    "ariaLabel": "Credit analysis and operations handoff",
+    "leftZoneTitle": "Credit analysis",
+    "leftSteps": [
+      {
+        "title": "Calculate",
+        "detail": "Divide stated debt by stated gross income."
+      },
+      {
+        "title": "Verify",
+        "detail": "Mark completeness and policy unknown."
+      },
+      {
+        "title": "Explain",
+        "detail": "Label the ratio conditional."
+      }
+    ],
+    "centerZoneTitle": "Shared evidence",
+    "upperBridge": {
+      "title": "Ratio",
+      "line1": "$1,400 / $5,000 = 28% for the mock inputs.",
+      "line2": "The values are not verified."
+    },
+    "lowerBridge": {
+      "title": "Checklist",
+      "line1": "Four entries requested; three listed.",
+      "line2": "One simulated gap, not a real missing document."
+    },
+    "rightZoneTitle": "Credit operations",
+    "rightSteps": [
+      {
+        "title": "Compare",
+        "detail": "Check the requested and listed entries."
+      },
+      {
+        "title": "Flag",
+        "detail": "Identify source and verification gaps."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Propose a review without processing."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "An analyst may verify source records, and an authorizer may make decisions within delegated limits. Ask what the position can approve, which policies it uses and when a case must be escalated. An employer's actual workflow can combine duties from both descriptions.",
+    "roleAColumn": "Credit analyst",
+    "roleBColumn": "Credit operations",
+    "expandButtonLabel": "Show 3 more rows: Work cost, Preparation, Boundary",
+    "collapseButtonLabel": "Hide 3 rows: Work cost, Preparation, Boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main purpose",
+        "roleA": "Analyze financial and credit information to inform decisions.",
+        "roleB": "Check, record or process credit information within assigned procedures.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Work product",
+        "roleA": "A documented risk analysis or recommendation.",
+        "roleB": "A verified record, authorization response or checklist handoff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Financial statements, obligations, income, history and policy.",
+        "roleB": "Application entries, supporting records, account information and instructions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "O*NET lists Microsoft Excel and named financial analysis software; an analyst can organize financial-statement and cash-flow inputs, subject to employer review.",
+        "roleB": "O*NET lists Microsoft Access and other database software; filters can organize records but do not verify facts or grant authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Credit officers, relationship managers, borrowers and risk teams.",
+        "roleB": "Applicants, merchants, supervisors and credit operations teams.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Complex records, uncertainty, deadlines and review accountability.",
+        "roleB": "Repetitive checks, interruptions, accuracy pressure and sensitive data.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "Financial analysis, accounting and employer-specific credit methods.",
+        "roleB": "Record handling, customer communication and employer-specific systems.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A ratio alone does not establish a lending decision.",
+        "roleB": "A missing checklist entry does not prove a document is absent.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An incomplete worksheet",
+    "summary": "The Consumer Financial Protection Bureau defines debt-to-income ratio as monthly debt payments divided by gross monthly income. Gross income is generally income before taxes and other deductions. Lenders and products use different limits, so a single ratio is not a universal pass or fail test. A sound analysis also distinguishes the figures a worksheet states from information an authorized lender has verified.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "In a simulated example, $1,400 divided by $5,000 equals 0.28, or 28%, for the stated monthly inputs. Whether all debts are included, whether income is verified, the requested product and the applicable policy are unknown. Another simulated checklist requests identity, income, monthly debt and product type, and lists the first three: product type is unlisted. This is a practice list, not a universal lender requirement. This does not prove a real document is missing, establish affordability or authorize approval, denial or pricing.",
+    "triggerCaveat": "The invented figures do not establish eligibility, affordability or a decision.",
+    "rows": [
+      {
+        "stage": "Analysis",
+        "roleLabel": "Credit analyst",
+        "tone": "roleA",
+        "verifiedFacts": "Stated $1,400 / $5,000 equals 28% for mock inputs.",
+        "openGaps": "Debt completeness and income verification are unknown.",
+        "actionAndApproval": "Propose a paper review of inputs and policy."
+      },
+      {
+        "stage": "Checklist",
+        "roleLabel": "Credit operations",
+        "tone": "roleB",
+        "verifiedFacts": "Identity, income and monthly debt are listed; requested product type is unlisted in the simulated checklist.",
+        "openGaps": "Entry source, product and authority are unknown.",
+        "actionAndApproval": "Propose a paper checklist handoff."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Separate stated inputs, verification and decision",
+    "recoveryAcceptanceCriteria": "Both notes cite role tasks and CFPB, identify gaps and authorize no real credit action.",
+    "defenseLayerNote": "An analyst can draft a request to review completeness and the applicable policy before interpreting the ratio. A credit operations worker can draft a checklist handoff identifying the unlisted entry and its unknown source. Lead Morgan Lee approves paper drafts and each writer corrects their own. No real customer, credit pull, account, lending decision, rate, communication or system change is involved."
+  },
+  "payAndCerts": {
+    "title": "Pay and preparation",
+    "summary": "Compare wages, education and the actual work scope.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $56,250, $65,210, $83,510, $122,460 and $169,230 for credit analysts. For credit authorizers, checkers and clerks the corresponding points were $30,260, $40,520, $50,080, $60,860 and $72,700. The analyst median was $33,430 higher, while the authorizer group's 90th percentile exceeded the analyst 25th percentile. These employee distributions overlap and do not predict a particular offer.\n\nOEWS excludes self-employed earnings, overtime pay and employer-provided benefits. An analyst may receive a salary or other compensation under an employer's policy; an operations role may be hourly or salaried, with different schedules and responsibilities. Ask about guaranteed base pay, hours, benefits, bonuses and paid training. Do not compare a possible bonus or an independent consultant's gross revenue directly with an employee's guaranteed wages.\n\nCompare local offers at similar levels using guaranteed annual base pay and stated hours. List benefits, commuting, examination or course costs, borrowing and time before paid work separately. Treat bonuses and overtime as variable scenarios. Ask how analytical responsibility, delegated authority, experience and supervision affect grade and raises, and whether the employer pays for training or professional development. For a five-year comparison, estimate each route’s cumulative guaranteed earnings during paid months, then subtract tuition, fees and borrowing costs; record unpaid training months and the assumed start date. Different schedules and delayed earnings can change the result even if a later annual salary is higher. The estimates depend on actual offers and costs, not the OEWS median.",
+    "certs": [
+      {
+        "name": "Credit analysis preparation",
+        "officialScope": "O*NET describes credit analysts' work in terms of evaluating financial information, assessing credit risk and preparing reports. Employers may look for education or experience in accounting, finance, economics or related analysis; requirements differ by vacancy. Ask whether the role teaches financial-statement analysis, how decisions are reviewed and whether new analysts can question an incomplete record. A course or professional certificate does not itself grant authority to approve credit. The RMA Foundation describes an optional Credit Essentials Course and Certificate through partner universities. It is a training path, not a state license or proof of credit approval authority.",
+        "workplaceBoundary": "A course does not confer approval authority.",
+        "verificationTips": "Ask about supervised statement analysis.",
+        "officialLinks": [
+          {
+            "label": "O*NET credit analysts",
+            "href": "https://www.onetonline.org/link/details/13-2041.00"
+          },
+          {
+            "label": "RMA Foundation student credit resources",
+            "href": "https://www.rmahq.org/STUDENTRESOURCES/FOUNDATION-LANDING?gmssopc=1"
+          }
+        ]
+      },
+      {
+        "name": "Credit operations preparation",
+        "officialScope": "Credit authorizers, checkers and clerks use accurate record handling, communication and employer-specific procedures. A position may involve verifying information or responding to an authorization request; the decision limit depends on the employer. Ask what systems are used, how identity and privacy are protected, and who reviews an exception. A title containing “authorizer” does not mean the employee can approve every product or amount.",
+        "workplaceBoundary": "Decision limits are delegated by the employer.",
+        "verificationTips": "Ask about the product and exception process.",
+        "officialLinks": [
+          {
+            "label": "O*NET credit operations",
+            "href": "https://www.onetonline.org/link/details/43-4041.00"
+          }
+        ]
+      },
+      {
+        "name": "California finance lender and New York licensed lender",
+        "officialScope": "California's Department of Financial Protection and Innovation explains that people engaged in the business of a finance lender or broker generally need a license under the California Financing Law, subject to its scope and exceptions. New York's Department of Financial Services describes a licensed-lender regime for specified small-dollar lending at rates above the otherwise permitted rate. These examples concern particular lending activities and entities, not a universal personal license for every analyst or credit clerk. Mortgage origination and other activities can have separate rules.",
+        "workplaceBoundary": "These are scoped lender-activity examples, not universal personal licenses.",
+        "verificationTips": "Verify the entity, loan type, amount and rate with the relevant authority.",
+        "officialLinks": [
+          {
+            "label": "California Financing Law",
+            "href": "https://dfpi.ca.gov/regulated-industries/california-financing-law/about-california-financing-law/"
+          },
+          {
+            "label": "New York licensed lenders",
+            "href": "https://www.dfs.ny.gov/apps_and_licensing/licensed_lenders"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the role",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Analysis",
+        "question": "Who reviews a recommendation?"
+      },
+      {
+        "label": "Operations",
+        "question": "What decisions are delegated?"
+      },
+      {
+        "label": "Pay",
+        "question": "What base pay and training are guaranteed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore analysis and credit operations",
+    "summary": "Map tasks, create simulated calculations or records, practice a role-specific handoff and prepare state-scope employer questions.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Credit analyst",
+        "badge": "Analysis",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET credit analyst tasks (https://www.onetonline.org/link/details/13-2041.00). Make a table of three tasks, each with a source, output and uncertainty; include all nine cells. Do not contact customers, pull credit or use real financial data."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read CFPB debt-to-income definition (https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/). Create two simulated calculations with stated gross income, debt, ratio and one unverified input each; make no lending recommendation. Do not contact customers, pull credit or use real financial data."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the FDIC Commercial and Industrial Loans examination module, PDF page 4 (https://www.fdic.gov/risk-management-manual-examination-policies/commercial-and-industrial-lending.pdf#page=4). Draft a paper risk-review outline for a simulated business with cash-flow history, financial ratios and repayment-capacity questions, two unknowns and one reviewer. Do not contact borrowers, pull credit or make a lending recommendation."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California Financing Law (https://dfpi.ca.gov/regulated-industries/california-financing-law/about-california-financing-law/). Write three employer questions on entity scope, training and delegated authority and cite the source. Do not contact customers, pull credit or use real financial data."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Credit authorizer, checker or clerk",
+        "badge": "Credit operations",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET credit operations tasks (https://www.onetonline.org/link/details/43-4041.00). Make a table of three tasks, each with a record, output and uncertainty; include all nine cells. Do not contact customers, pull credit or use real financial data."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read CFPB’s explanation of a credit-report-based denial (https://www.consumerfinance.gov/ask-cfpb/my-credit-application-was-denied-because-of-my-credit-report-what-can-i-do-en-1253/). Build a simulated escalation card identifying notice, reporting company and one reviewer question; do not send a notice, access real records or contact customers."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read Microsoft Access filter guidance (https://support.microsoft.com/en-us/access/apply-a-filter-to-view-select-records-in-an-access-database). On paper design three simulated record fields, one blank-value filter and two source-verification questions; do not create a database with real data, change an account or make a credit decision."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read New York licensed lenders (https://www.dfs.ny.gov/apps_and_licensing/licensed_lenders). Write three employer questions on lender scope, training and assigned authority and cite the source. Do not contact customers, pull credit or use real financial data."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the working week",
+    "summary": "In consumer credit, a worker may review income, debts and account records. The CFPB's debt-to-income calculation divides monthly debt payments by gross monthly income, but the relevant definition, verification and decision rules depend on the product and lender. A provisional calculation must identify its inputs and what remains unverified. Neither a national example nor a simple arithmetic result substitutes for an institution's current policy and review process.\n\nIn commercial credit, an analyst may review financial statements, payment history and other information to prepare a risk assessment. Cash flow, obligations and the reliability of the source documents can matter alongside a ratio. An analyst should distinguish a client's statement from an independently verified record and explain assumptions. A credit clerk may support the workflow by organizing records and identifying incomplete fields without making an unauthorized recommendation.\n\nIn credit operations, an authorizer, checker or clerk may verify an account, route a request, maintain a record or respond within a documented delegation. The next person needs to know which entry was requested, what the system shows and who can resolve a discrepancy. An unlisted item in a simulated checklist is a documentation gap, not proof that a borrower failed to provide information. Protect sensitive information and follow the employer's retention and access rules.\n\nCredit analysts may work with multiple files and deadlines, balancing quantitative review with written explanations and questions to colleagues. Some jobs focus on consumer lending; others serve commercial clients or particular industries. Ask how workloads are assigned, who reviews analyses, what information can be accessed and how a new employee develops judgment. A responsible recommendation names uncertainty and does not hide a missing source.\n\nCredit operations work can involve repeated checks, calls, time-sensitive requests and accurate entry into several systems. A role may be based in a bank, a credit provider or another organization. Ask about shifts, quality reviews, exception escalation and training on privacy and identity verification. A position that involves direct customer contact may feel different from one focused on back-office records, even when both share an occupational title.\n\nA useful handoff identifies the requested item, the source and date of the available record, the gap and the person authorized to review it. Avoid copying personal account numbers or unnecessary details into notes. An analyst's calculated figure should remain labeled as conditional until its inputs are verified. A checklist entry should not be silently converted into a credit decision.\n\nFor a credit analyst position, ask which products or industries the team covers, which financial information is analyzed and how recommendations are reviewed. Does the role include supervised statement analysis, policy interpretation and risk discussion, or mostly routine data transfer? Ask about decision authority, client interaction, mentoring and how performance and grade progression are assessed.\n\nFor a credit authorizer, checker or clerk role, ask which requests the person may process or approve, what documentation is required and when an exception goes to a supervisor. How are conflicting records handled? Which systems and privacy procedures are taught, and is that training paid? Clarify whether the role involves calls, data entry, authorization or a combination.\n\nCompare preparation and cash flow for the actual vacancy. A degree or finance course can help build analytical skills, while an employer may provide paid training for a particular credit system. Record tuition, materials, examination fees, borrowing and time away from work. Ask which credentials are required, which are preferred and whether a role offers exposure to analysis and supervised decisions before assuming a particular title guarantees advancement.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Financial analysis",
+        "summary": "Label stated inputs and assumptions.",
+        "interviewQuestions": [
+          "Who reviews the analysis?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Record verification",
+        "summary": "Compare requested and listed entries.",
+        "interviewQuestions": [
+          "Who resolves discrepancies?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Risk explanation",
+        "summary": "Separate verified facts and unknowns.",
+        "interviewQuestions": [
+          "What policy applies?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Exception handoff",
+        "summary": "Identify the source and next owner.",
+        "interviewQuestions": [
+          "What decisions are delegated?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Deadlines",
+        "summary": "Ask about case review and feedback.",
+        "interviewQuestions": [
+          "How are workloads assigned?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Accuracy",
+        "summary": "Ask about record quality reviews.",
+        "interviewQuestions": [
+          "Who handles exceptions?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask about financial analysis mentoring.",
+        "interviewQuestions": [
+          "Is training paid?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Privacy",
+        "summary": "Ask about access and retention.",
+        "interviewQuestions": [
+          "Who may access records?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who verifies the inputs and who may decide?"
+    ],
+    "crossTrackNote": "A paper note does not authorize a credit decision.",
+    "offlinePrintHint": "Bring these questions to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try an incomplete credit worksheet",
+    "summary": "Choose one track: five minutes.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "CFPB debt-to-income definition",
+        "href": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/",
+        "note": "Monthly debt divided by gross income."
+      },
+      {
+        "label": "Credit analyst tasks",
+        "href": "https://www.onetonline.org/link/details/13-2041.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Credit operations tasks",
+        "href": "https://www.onetonline.org/link/details/43-4041.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A mock worksheet states gross monthly income of $5,000 and monthly debt payments of $1,400. It does not say whether debts are complete, whether income is verified, which product is requested, what lender policy applies or who may decide. A separate simulated checklist requests identity, income, monthly debt and product type; its three listed entries are identity, income and monthly debt. Product type is the unlisted entry. This exercise list is not a universal lender requirement. Lead Morgan Lee approves paper drafts; each writer corrects their own. No actual customer, account, application or lender exists. No contact, credit pull, processing, approval, denial, rate or system change is authorized.",
+    "taskA": {
+      "title": "Track A · Analysis note",
+      "instruction": "Write Lee an analyst note citing an O*NET task and CFPB's definition. Calculate the ratio from the stated values, identify two missing facts and propose a paper analysis review. Explain why the result depends on complete inputs and does not establish eligibility or affordability."
+    },
+    "taskB": {
+      "title": "Track B · Checklist note",
+      "instruction": "Write Lee a credit operations note citing an O*NET task and the same CFPB definition. Calculate the supporting-entry gap, identify two missing facts and propose a paper checklist handoff before any authorized processing. Explain why the gap does not prove a real document is missing or support approval or denial. Separate Lee's draft approval from your own correction."
+    },
+    "rubricTitle": "Check",
+    "rubricHeading": "Review",
+    "rubricPassRule": "Meet common and chosen-track checks.",
+    "rubricItems": [
+      "Common: Cite the role task and CFPB, list two unknowns, distinguish stated from verified inputs and authorize no real activity.",
+      "Track A: Calculate 28% for stated inputs, propose a review and make no lending recommendation.",
+      "Track B: Calculate the checklist gap, propose a paper handoff, reject approval or denial inferences and distinguish approval from correction."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Morgan, O*NET lists analyzing financial data to assess credit risk as a credit analyst task. CFPB defines debt-to-income as monthly debt payments divided by gross monthly income. The stated $1,400 divided by $5,000 is 28% for these simulated inputs. Debt completeness and income verification are unknown, as are the product and policy. I propose a paper review of those inputs and the applicable policy before interpretation. This figure does not establish eligibility or affordability. You approve my draft and I correct it; no customer contact, credit pull or lending decision is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Morgan, O*NET lists checking credit information and maintaining records among credit operations tasks. CFPB defines debt-to-income as monthly debt payments divided by gross monthly income. The mock checklist requests four entries and lists three, a difference of one simulated entry: product type is not listed. This is a practice checklist, not a universal lender requirement. The entry's source and whether income is verified are unknown. I propose a paper handoff to identify the requested item and its source before any separately authorized processing. This does not prove a real document is missing or support approval or denial. You approve the draft; I correct it. No contact, processing, rate or system change is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Credit Analysts",
+        "href": "/en/career/jobs/credit-analysts"
+      },
+      {
+        "label": "Credit Authorizers, Checkers and Clerks",
+        "href": "/en/career/jobs/credit-authorizers-checkers-and-clerks"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "May 2025 employee medians were $83,510 for credit analysts and $50,080 for credit authorizers, checkers and clerks, a $33,430 difference; distributions overlap. Offers may use hourly or salaried base pay and variable bonuses, while independent revenue is outside OEWS. Ask how analytical responsibility, experience and decision limits affect grade and raises. Compare same-city guaranteed base pay and hours at similar levels, listing benefits, bonus scenarios and education costs separately. Ask whether the job develops supervised financial analysis or mainly routine data entry; that affects learning opportunities, not a guaranteed raise."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting salaries?",
+      "answer": "No. National percentiles describe employees across experience and employers. Ask for the actual grade, base pay, hours and paid training."
+    },
+    {
+      "id": "3",
+      "question": "Do the figures include benefits and bonuses?",
+      "answer": "OEWS excludes employer-provided benefits, overtime and self-employed income. Ask which compensation is guaranteed and which bonus or overtime depends on performance or hours; the wage measure and an offer's total package are not identical."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare progression and education costs?",
+      "answer": "Compare same-city offers at a similar level using guaranteed pay and hours. List benefits, bonuses, tuition, borrowing and time before paid work separately. Estimate each route’s five-year cumulative guaranteed pay from its paid start and subtract education and borrowing costs; delayed entry or unpaid training can change the comparison. Ask how responsibility and experience affect grade and raises, and whether supervised financial analysis is available instead of only routine data entry."
+    },
+    {
+      "id": "5",
+      "question": "Can a credit clerk become an analyst?",
+      "answer": "Record accuracy and credit-process experience can transfer. An analyst role may require additional financial-statement analysis, education or experience. Ask for a supervised development path and the specific vacancy's requirements."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these roles in 2026?",
+      "answer": "In 2026, Microsoft documents filtering an Access database by field values or blanks, and O*NET lists Access among credit operations software skills. An authorized employee could use a filter to organize a work queue, then check records against source information and policy. This is a database feature, not a claim that it uses AI or that every employer uses Access. A filter cannot verify an applicant, approve a request or replace the responsible decision-maker."
+    },
+    {
+      "id": "7",
+      "question": "Which role fits me?",
+      "answer": "Compare analyzing financial evidence and explaining uncertainty with maintaining credit records and processing requests under a documented procedure. A job preview and questions about training and approval rights can make the distinction concrete."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "Credit analyst tasks",
+          "href": "https://www.onetonline.org/link/details/13-2041.00"
+        },
+        {
+          "label": "Analyst wages",
+          "href": "https://www.onetonline.org/link/localwages/13-2041.00"
+        },
+        {
+          "label": "Credit operations tasks",
+          "href": "https://www.onetonline.org/link/details/43-4041.00"
+        },
+        {
+          "label": "Operations wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4041.00"
+        },
+        {
+          "label": "Conventional interests",
+          "href": "https://www.onetonline.org/explore/interests/Conventional"
+        },
+        {
+          "label": "Enterprising interests",
+          "href": "https://www.onetonline.org/explore/interests/Enterprising"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Credit and state sources",
+      "links": [
+        {
+          "label": "CFPB debt-to-income",
+          "href": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/"
+        },
+        {
+          "label": "California Financing Law",
+          "href": "https://dfpi.ca.gov/regulated-industries/california-financing-law/about-california-financing-law/"
+        },
+        {
+          "label": "NY licensed lenders",
+          "href": "https://www.dfs.ny.gov/apps_and_licensing/licensed_lenders"
+        },
+        {
+          "label": "FDIC commercial and industrial lending examination module",
+          "href": "https://www.fdic.gov/risk-management-manual-examination-policies/commercial-and-industrial-lending.pdf#page=4"
+        },
+        {
+          "label": "Microsoft Access filter documentation",
+          "href": "https://support.microsoft.com/en-us/access/apply-a-filter-to-view-select-records-in-an-access-database"
+        },
+        {
+          "label": "CFPB credit report based denials",
+          "href": "https://www.consumerfinance.gov/ask-cfpb/my-credit-application-was-denied-because-of-my-credit-report-what-can-i-do-en-1253/"
+        },
+        {
+          "label": "RMA Foundation student credit resources",
+          "href": "https://www.rmahq.org/STUDENTRESOURCES/FOUNDATION-LANDING?gmssopc=1"
+        }
+      ]
+    }
+  ]
+}

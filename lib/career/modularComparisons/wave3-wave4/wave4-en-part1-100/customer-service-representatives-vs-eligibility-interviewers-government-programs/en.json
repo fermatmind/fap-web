@@ -1,0 +1,591 @@
+{
+  "pairId": "customer-service-representatives-vs-eligibility-interviewers-government-programs",
+  "locale": "en",
+  "title": "Customer Service Representatives vs. Eligibility Interviewers: Answer a Service Question or Evaluate a Benefits Case?",
+  "shortTitle": "Customer Service Representatives vs. Eligibility Interviewers",
+  "description": "Compare US customer service and government eligibility work, pay, preparation and decision rights.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A simulated resident asks how to obtain a CalFresh application. A customer service representative can provide verified information and prepare a respectful handoff. A government eligibility interviewer may need to review the application, household circumstances and program rules before making an assigned determination. A request for a form is not proof of eligibility, and a missing entry in a mock checklist is not a benefits decision.\n\nCustomer service representatives respond to questions, explain products or services and handle routine problems across many industries. Eligibility interviewers for government programs collect and evaluate information for public assistance programs, maintain case records and perform duties assigned by the agency. Both talk with people and document details, but an eligibility role can have program-specific verification and decision responsibilities. Actual authority depends on the agency and position.\n\nO*NET lists Holland CES for customer service representatives and Holland CSE for government eligibility interviewers. These occupational interest patterns describe activities, not a person's empathy, competence or eligibility for employment. Compare the work you want to do and the conditions under which you would do it rather than treating the codes as hiring rules.\n",
+    "roleA": {
+      "badgeTitle": "Customer service representative",
+      "riasecLabel": "Holland CES",
+      "aliases": "Customer service agent, client services representative",
+      "keywords": "Inquiries, service, escalation"
+    },
+    "roleB": {
+      "badgeTitle": "Government eligibility interviewer",
+      "riasecLabel": "Holland CSE",
+      "aliases": "Eligibility worker, benefits specialist",
+      "keywords": "Applications, verification, public programs"
+    },
+    "interviewBoundaryTitle": "Who may decide?",
+    "interviewBoundaryQuestions": [
+      "Who provides application information?",
+      "Who evaluates the case and communicates a decision?"
+    ],
+    "riasecBoundaryNote": "Interest patterns describe activities, not ability or employment eligibility."
+  },
+  "topology": {
+    "title": "A request and a case record",
+    "summary": "General service and eligibility work have distinct decision boundaries.",
+    "ariaLabel": "Customer service and eligibility handoff",
+    "leftZoneTitle": "Customer service",
+    "leftSteps": [
+      {
+        "title": "Listen",
+        "detail": "Understand the information request."
+      },
+      {
+        "title": "Check",
+        "detail": "Find the current public source."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Propose a respectful referral."
+      }
+    ],
+    "centerZoneTitle": "Shared facts",
+    "upperBridge": {
+      "title": "Application",
+      "line1": "CDSS describes a right to receive a form on request.",
+      "line2": "A request is not a filing."
+    },
+    "lowerBridge": {
+      "title": "Checklist",
+      "line1": "Six entries requested, four listed.",
+      "line2": "Two simulated gaps, not a real determination."
+    },
+    "rightZoneTitle": "Eligibility",
+    "rightSteps": [
+      {
+        "title": "Inventory",
+        "detail": "Compare requested and listed entries."
+      },
+      {
+        "title": "Verify",
+        "detail": "Identify unknown facts and program rules."
+      },
+      {
+        "title": "Review",
+        "detail": "Keep the decision with assigned authority."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "Some public agencies employ customer service staff who assist applicants, and an eligibility interviewer also answers questions. Ask who provides general information, who reviews evidence and who may make or communicate a decision in the actual program.",
+    "roleAColumn": "Customer service representative",
+    "roleBColumn": "Eligibility interviewer",
+    "expandButtonLabel": "Show 3 more rows: Work cost, Preparation, Boundary",
+    "collapseButtonLabel": "Hide 3 rows: Work cost, Preparation, Boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main purpose",
+        "roleA": "Answer service questions and handle routine customer problems.",
+        "roleB": "Gather and evaluate information for government assistance programs.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Work product",
+        "roleA": "A response, service ticket or handoff.",
+        "roleB": "A case record, verification request or assigned eligibility determination.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Customer request, product information, account details and policy.",
+        "roleB": "Application, household information, verification and program rules.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "O*NET lists Salesforce CRM for customer-service roles; a representative can review a suggested service reply before sending if the employer uses the feature.",
+        "roleB": "O*NET lists Medicaid management information systems (MMIS) among eligibility-interviewer software; assigned systems and access differ by agency and program.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Customers, supervisors, service teams and providers.",
+        "roleB": "Applicants, recipients, agency staff and program partners.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Call volume, difficult conversations and performance targets.",
+        "roleB": "Caseloads, documentation deadlines and sensitive household information.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "Communication, system training and employer-specific policies.",
+        "roleB": "Program rules, interviewing, confidentiality and agency training.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "Information or a referral is not a promise of benefits.",
+        "roleB": "An incomplete mock list alone cannot establish eligibility.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A request and an incomplete mock list",
+    "summary": "California's Department of Social Services says people applying for CalFresh have the right to receive an application when they ask for it. Its rights page describes receiving benefits or notice of ineligibility within 30 days after turning in an application, and expedited benefits within three days for eligible people with little or no money. These are California program statements with conditions; an individual case requires the responsible agency's current rules and facts.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "A simulated resident asks for an application. A separate simulated handoff checklist has six internal tracking fields: request type, public source, question summary, proposed team, response channel and follow-up owner. The first four are listed; response channel and follow-up owner are unlisted, a difference of two. These invented fields are not legal application requirements. Filing date, household circumstances, agency assignment and expedited eligibility are unknown. The arithmetic does not prove that any real document is absent, that an application was filed or that a person qualifies for benefits.",
+    "triggerCaveat": "The simulated list does not establish eligibility or a real-case deadline.",
+    "rows": [
+      {
+        "stage": "Information",
+        "roleLabel": "Customer service representative",
+        "tone": "roleA",
+        "verifiedFacts": "CDSS describes the right to receive an application when requested.",
+        "openGaps": "Filing date and household circumstances are unknown.",
+        "actionAndApproval": "Propose a respectful paper handoff without a benefits promise."
+      },
+      {
+        "stage": "Case review",
+        "roleLabel": "Eligibility interviewer",
+        "tone": "roleB",
+        "verifiedFacts": "Six mock entries requested minus four listed equals two unlisted.",
+        "openGaps": "Response channel and follow-up owner are unlisted; filing date and expedited eligibility are unknown.",
+        "actionAndApproval": "Propose a paper verification sequence."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Separate information, filing and decision",
+    "recoveryAcceptanceCriteria": "Both notes cite the role and CDSS, identify gaps and authorize no real activity.",
+    "defenseLayerNote": "A customer service note can state the right to receive an application and propose a paper handoff to the designated program team without promising a benefit. An eligibility note can propose reviewing the list and program conditions on paper. Lead Morgan Lee approves paper drafts; each writer corrects their own. No real contact, application filing, verification, decision, payment or system change is authorized."
+  },
+  "payAndCerts": {
+    "title": "Pay and preparation",
+    "summary": "Compare employee wages, training and the actual agency role.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $31,750, $36,870, $44,770, $51,780 and $63,590 for customer service representatives. For eligibility interviewers in government programs the corresponding figures were $38,900, $45,910, $54,210, $63,610 and $74,690. The eligibility median was $9,440 higher, while the customer-service 90th percentile nearly matched the eligibility 75th percentile. These national distributions overlap and cannot predict a particular offer.\n\nOEWS covers wage and salary employees and excludes self-employed earnings, overtime pay and employer-provided benefits. Customer service jobs can be hourly or salaried with different schedules and incentives; a public agency may use a grade and step. Ask about guaranteed hours, paid training, shift coverage, retirement, benefits and overtime policy. Do not treat a potential incentive or national median as guaranteed starting pay.\n\nCompare local offers at similar levels using guaranteed annual base pay and scheduled hours. List benefits, commuting, examination or course costs, borrowing and any unpaid training separately; treat overtime and bonuses as scenarios. If one route requires additional preparation, estimate each route's first five years of guaranteed earnings from the paid start date, subtract net tuition and borrowing costs, and show unpaid months. The result depends on actual offers and assumptions. Ask how program knowledge and responsibility affect grade and raises.",
+    "certs": [
+      {
+        "name": "Customer service preparation",
+        "officialScope": "Customer service representatives typically learn their employer's products, systems and policies on the job. BLS notes that some customer service workers providing finance or insurance information may need a state license depending on their duties and state. California requires specified insurance agent or broker licenses for selling residential homeowners insurance; this is an activity-specific example, not a requirement for all customer service or benefits workers. BLS describes a high school diploma or equivalent as typical for entry, with short-term training. Ask whether the role includes paid practice, coaching and a way to escalate questions that go beyond a script. A certificate can demonstrate training but does not itself authorize a refund, benefit or access to a customer's records.",
+        "workplaceBoundary": "Training alone does not authorize a benefits decision.",
+        "verificationTips": "Ask about paid onboarding and verify any state license for the specific financial or insurance duties.",
+        "officialLinks": [
+          {
+            "label": "BLS customer service",
+            "href": "https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm"
+          },
+          {
+            "label": "California insurance agents and brokers",
+            "href": "https://www.insurance.ca.gov/01-consumers/105-type/findagtbrk.cfm"
+          }
+        ]
+      },
+      {
+        "name": "Eligibility program and civil-service preparation",
+        "officialScope": "Eligibility interviewers need to learn the specific program, documentation and confidentiality procedures of their employer. O*NET describes interviewing, recording and evaluating information and computing or authorizing assistance within program processes. Hiring qualifications and civil-service requirements vary by jurisdiction and vacancy. Ask whether the agency trains new employees, what a worker may decide independently and who reviews an exception or appeal. New York civil service publishes a Social Welfare Examiner series test guide describing written policy interpretation and arithmetic for that examination, not every eligibility position.",
+        "workplaceBoundary": "The test is an example of a hiring route, not an occupational license.",
+        "verificationTips": "Verify the current vacancy, jurisdiction and examination notice.",
+        "officialLinks": [
+          {
+            "label": "NY examiner test guide",
+            "href": "https://www.cs.ny.gov/testing/test_guides/Social_Welfare_Examiner_TestGuide.pdf"
+          },
+          {
+            "label": "O*NET eligibility tasks",
+            "href": "https://www.onetonline.org/link/details/43-4061.00"
+          }
+        ]
+      },
+      {
+        "name": "California CalFresh and New York SNAP",
+        "officialScope": "California CDSS publishes CalFresh applicant rights, including receiving an application on request and conditional expedited service. New York State publishes information about SNAP applications and conditional expedited service. These are state program examples relevant to a worker's information and case handling; they are not universal occupational licenses for customer service representatives or eligibility interviewers. Agency rules and the person's assigned authority govern real work.",
+        "workplaceBoundary": "Program rights are not universal occupational licenses.",
+        "verificationTips": "Check current agency rules and assigned authority.",
+        "officialLinks": [
+          {
+            "label": "California CDSS rights",
+            "href": "https://www.cdss.ca.gov/inforesources/calfresh/rights-and-responsibilities"
+          },
+          {
+            "label": "New York SNAP information",
+            "href": "https://www.ny.gov/services/apply-snap"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the role",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Service",
+        "question": "What information can a representative provide?"
+      },
+      {
+        "label": "Eligibility",
+        "question": "Who reviews and decides a case?"
+      },
+      {
+        "label": "Pay",
+        "question": "What grade, hours and training are guaranteed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore service and eligibility work",
+    "summary": "Map tasks, build a simulated service or case workflow, use a public source and prepare hiring questions.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Customer service representative",
+        "badge": "Service",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET customer service tasks (https://www.onetonline.org/link/details/43-4051.00). Map three tasks to inputs, outputs and unknowns in nine labeled cells. Use public or invented data; do not contact applicants or process a case."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read O*NET customer service tasks (https://www.onetonline.org/link/details/43-4051.00). Create a simulated call-routing tree with three requests, two escalation conditions and one review owner. Use public or invented data; do not contact applicants or process a case."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California CDSS rights (https://www.cdss.ca.gov/inforesources/calfresh/rights-and-responsibilities). Write a public-information source card with three rights, one conditional statement and one question for a supervisor. Use public or invented data; do not contact applicants or process a case."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read New York SNAP information (https://www.ny.gov/services/apply-snap). Write three employer questions about source updates, training and referral; cite the state page. Use public or invented data; do not contact applicants or process a case."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Government eligibility interviewer",
+        "badge": "Case review",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET eligibility interviewer tasks (https://www.onetonline.org/link/details/43-4061.00). Map three tasks to inputs, outputs and unknowns in nine labeled cells. Use public or invented data; do not contact applicants or process a case."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read O*NET eligibility interviewer tasks (https://www.onetonline.org/link/details/43-4061.00). Create a simulated case review workflow with four stages, two verification questions and one authorized review owner. Use public or invented data; do not contact applicants or process a case."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read New York SNAP information (https://www.ny.gov/services/apply-snap). Write a source card distinguishing application information, conditional expedited service and a case decision; identify two unknowns. Use public or invented data; do not contact applicants or process a case."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read NY civil-service test guide (https://www.cs.ny.gov/testing/test_guides/Social_Welfare_Examiner_TestGuide.pdf). Write three employer questions about examination scope, paid training and assigned authority; cite the guide. Use public or invented data; do not contact applicants or process a case."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the working week",
+    "summary": "In general customer service, a worker might answer a billing question, explain a service policy or route a complaint. A useful record states what was asked, which source was checked, what is known and who owns the next step. If the question concerns a public program, the worker should provide current authorized information and avoid promising an outcome. The same title can describe a retail desk, a call center or a government contact center with different rules.\n\nIn public-benefits intake, an eligibility interviewer may ask about a household's circumstances, review required information and record the case under agency procedures. The person may have authority to calculate or authorize assistance for a particular program, but not every worker has every decision right. A missing entry on a mock list shows only a gap in that invented list. The responsible agency determines what verification, timing and notices apply to an actual application.\n\nIn service recovery and appeals, both workers may speak with someone who is frustrated by a delay or an unclear message. A customer service representative can listen, identify the question and route it to an authorized team. An eligibility interviewer may review case records or explain the agency's process within assigned authority. A courteous handoff should not erase a person's right to request a form or assume the result of an appeal. Protect personal details and follow the current agency procedure.\n\nCustomer service roles can involve high call or message volumes, interruptions and performance targets. Some are based in offices, retail settings or remote teams; evening or weekend coverage varies. Ask how quality and speed are balanced, who supports difficult cases, what information a worker can access and whether breaks and training are protected. A role that permits supervised problem solving can feel different from one limited to scripted responses.\n\nEligibility work can involve substantial caseloads, detailed records and conversations about sensitive household circumstances. The work may be in person, by phone or through agency systems. Ask about training on program changes, supervisor review, workload, privacy and the process for correcting an error. A public agency's grade, benefits and schedule are part of the offer, but they do not remove the need to ask about day-to-day support.\n\nA useful handoff separates the person's question, the current source, the case or record status if authorized, and the next proposed owner. A public rights page is not a case record. Avoid copying names, financial details or other sensitive facts into a practice portfolio. In the simulated example, two unlisted entries are a list difference; there is no actual household or filing date to evaluate.\n\nFor customer service, ask which products or programs the team supports, what authority a representative has and how difficult requests are escalated. How is performance measured? Is there paid training on systems and current policies? Ask about hours, shifts and whether the role offers feedback and supervised problem solving rather than only routing calls.\n\nFor eligibility work, ask which programs the position covers, how applicants are interviewed, what evidence is reviewed and what decisions the employee may make. Is a civil-service examination required for this vacancy? Who reviews an unusual case, and how are policy changes taught? Ask for a description of the case-management system without requesting real applicant information.\n\nCompare the actual preparation timeline and compensation. Both paths may offer paid employer training, but a public hiring process or examination may take time. Estimate each route's paid start, net course or examination costs, borrowing and five-year guaranteed earnings under stated assumptions. Ask how experience, program responsibility and grade affect raises, and whether benefits and time off differ.\n\nFor a concrete technology comparison, O*NET lists Salesforce CRM among customer-service tools and Medicaid management information systems among eligibility-interviewer tools. Salesforce documents a service-reply workflow in which an agent selects a knowledge article and reviews a generated email draft. CMS describes MMIS as an integrated set of procedures and computer-processing operations for Medicaid. MMIS is a Medicaid example, not the CalFresh system in the trial; neither tool is universal, and access and decisions remain with the authorized organization.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Service information",
+        "summary": "Verify the current source.",
+        "interviewQuestions": [
+          "Who updates it?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Case verification",
+        "summary": "Separate application and evidence.",
+        "interviewQuestions": [
+          "Who reviews the case?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Referral",
+        "summary": "Record the question and next owner.",
+        "interviewQuestions": [
+          "Who handles escalation?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Program rules",
+        "summary": "Identify conditions and unknowns.",
+        "interviewQuestions": [
+          "Who can make a determination?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Contact volume",
+        "summary": "Ask about quality and pace.",
+        "interviewQuestions": [
+          "How are calls assigned?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Caseload",
+        "summary": "Ask about deadlines and review.",
+        "interviewQuestions": [
+          "How is workload managed?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask about coaching.",
+        "interviewQuestions": [
+          "Is onboarding paid?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Privacy",
+        "summary": "Ask about case access.",
+        "interviewQuestions": [
+          "Who can view records?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who provides information and who decides a case?"
+    ],
+    "crossTrackNote": "A paper handoff does not decide eligibility or authorize a payment.",
+    "offlinePrintHint": "Bring these questions to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try an application-information handoff",
+    "summary": "Choose one track: five minutes.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "California CalFresh rights",
+        "href": "https://www.cdss.ca.gov/inforesources/calfresh/rights-and-responsibilities",
+        "note": "Application right and conditional expedited service."
+      },
+      {
+        "label": "Customer service tasks",
+        "href": "https://www.onetonline.org/link/details/43-4051.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Eligibility interviewer tasks",
+        "href": "https://www.onetonline.org/link/details/43-4061.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated resident asks how to obtain a CalFresh application. A simulated internal handoff checklist asks for request type, public source, question summary, proposed team, response channel and follow-up owner. The first four are listed; response channel and follow-up owner are unlisted. These are invented workflow fields, not legal application requirements. Filing date, household circumstances, agency assignment and expedited eligibility are unknown. CDSS describes the right to receive an application when requested and conditional expedited service. Lead Morgan Lee approves paper drafts; each writer corrects their own. No real household or record exists; no contact, filing, verification, benefits decision, payment or system change is authorized.",
+    "taskA": {
+      "title": "Track A · Information note",
+      "instruction": "Write Lee a customer-service note citing an O*NET task and CDSS. State the right to receive an application when requested, identify two unknowns and propose a respectful paper handoff to the designated program team. Do not promise approval or expedited service."
+    },
+    "taskB": {
+      "title": "Track B · Case review note",
+      "instruction": "Write Lee an eligibility-interviewer note citing an O*NET task and CDSS. Calculate the mock entry gap, identify two unknowns and propose a paper verification sequence. Explain that expedited service is conditional and the list does not establish eligibility or a filing date. Distinguish Lee's approval from your correction."
+    },
+    "rubricTitle": "Check",
+    "rubricHeading": "Review",
+    "rubricPassRule": "Meet common and chosen-track checks.",
+    "rubricItems": [
+      "Common: Cite the role and CDSS, list two unknowns and authorize no real activity.",
+      "Track A: State the application-request right and propose a respectful handoff without promising benefits.",
+      "Track B: Identify the unlisted response channel and follow-up owner, explain conditional expedited service, propose paper review and distinguish approval from correction."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Morgan, O*NET lists responding to customer questions among customer service tasks. California CDSS says a person has the right to receive a CalFresh application when they ask for it. The filing date and household circumstances are unknown, so I cannot promise approval or expedited service. I propose a respectful paper handoff to the designated program team asking how to provide the current application information. You approve the draft and I correct it; no real contact, filing or benefits decision is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Morgan, O*NET lists evaluating case information among eligibility interviewer tasks. CDSS describes expedited CalFresh benefits for eligible people under stated conditions. The simulated handoff list requests six fields; four are listed and response channel and follow-up owner are unlisted. The filing date and household circumstances are unknown. On paper I would compare the listed fields, flag those two gaps and their source for an authorized reviewer before any real verification. The list does not establish a filing date or eligibility, and expedited service is conditional. You approve this draft; I correct it. No contact, filing, payment or system change is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Customer Service Representatives",
+        "href": "/en/career/jobs/customer-service-representatives"
+      },
+      {
+        "label": "Eligibility Interviewers",
+        "href": "/en/career/jobs/eligibility-interviewers-government-programs"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "May 2025 employee medians were $44,770 for customer service representatives and $54,210 for government eligibility interviewers, a $9,440 difference; their distributions overlap. Service offers may be hourly or salaried with variable incentives; a public position may use a grade and step, with benefits outside OEWS. Ask how experience, program responsibility and grade affect raises. Compare same-city guaranteed base pay and hours at similar levels, listing benefits, bonuses and preparation costs separately. Ask whether the role develops supervised problem solving or case review rather than only routine call routing; learning does not guarantee promotion."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting salaries?",
+      "answer": "No. National percentiles include employees at different experience levels and organizations. Ask for the actual starting rate, guaranteed hours and paid training."
+    },
+    {
+      "id": "3",
+      "question": "Do these wages include benefits?",
+      "answer": "OEWS excludes employer-provided benefits, overtime and self-employed earnings. Compare an agency retirement plan, insurance, paid time off and any incentives separately from base wages."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare training and advancement?",
+      "answer": "Compare same-city offers at similar levels using guaranteed pay and hours, then list benefits, fees and unpaid preparation. Estimate five-year cumulative pay from each paid start and subtract net education or borrowing costs. Ask how program responsibility, experience and grade affect raises and whether the role develops supervised case review rather than only routine call routing."
+    },
+    {
+      "id": "5",
+      "question": "Can a customer service worker become an eligibility interviewer?",
+      "answer": "Communication, accurate notes and escalation skills can transfer. An agency may require an examination, specific experience or program training for a vacancy. Check the actual posting and ask about a supervised path into case work."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these roles in 2026?",
+      "answer": "In 2026, Salesforce describes Service Replies for Email: an agent selects a recommended knowledge article and reviews a generated reply draft. O*NET lists Salesforce CRM for customer-service roles; a feature’s availability depends on the organization. A person must verify program rules and permissions before using any draft. A suggested reply does not determine CalFresh eligibility, authorize a benefit or predict either occupation’s disappearance."
+    },
+    {
+      "id": "7",
+      "question": "Which role fits me?",
+      "answer": "Compare responding to service questions across an organization's products with applying a defined public-program process to case information. Ask about workload, training, supervision and decision rights in the actual job."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "Customer service tasks",
+          "href": "https://www.onetonline.org/link/details/43-4051.00"
+        },
+        {
+          "label": "Customer service wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4051.00"
+        },
+        {
+          "label": "Eligibility interviewer tasks",
+          "href": "https://www.onetonline.org/link/details/43-4061.00"
+        },
+        {
+          "label": "Eligibility wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4061.00"
+        },
+        {
+          "label": "Conventional interests",
+          "href": "https://www.onetonline.org/explore/interests/Conventional"
+        },
+        {
+          "label": "Social interests",
+          "href": "https://www.onetonline.org/explore/interests/Social"
+        },
+        {
+          "label": "Salesforce service replies for email",
+          "href": "https://help.salesforce.com/s/articleView?id=reply_recs_service_replies_email_intro.htm&language=en_US&type=5"
+        },
+        {
+          "label": "CMS Medicaid Management Information System",
+          "href": "https://www.medicaid.gov/medicaid/data-systems/medicaid-management-information-system"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Public program and training sources",
+      "links": [
+        {
+          "label": "California CDSS rights",
+          "href": "https://www.cdss.ca.gov/inforesources/calfresh/rights-and-responsibilities"
+        },
+        {
+          "label": "New York SNAP information",
+          "href": "https://www.ny.gov/services/apply-snap"
+        },
+        {
+          "label": "NY examiner test guide",
+          "href": "https://www.cs.ny.gov/testing/test_guides/Social_Welfare_Examiner_TestGuide.pdf"
+        }
+      ]
+    }
+  ]
+}

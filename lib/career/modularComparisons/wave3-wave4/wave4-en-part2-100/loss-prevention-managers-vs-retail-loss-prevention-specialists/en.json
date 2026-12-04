@@ -1,0 +1,625 @@
+{
+  "pairId": "loss-prevention-managers-vs-retail-loss-prevention-specialists",
+  "locale": "en",
+  "title": "Loss Prevention Managers vs. Retail Loss Prevention Specialists: Which Work Fits?",
+  "shortTitle": "Loss Prevention Managers vs. Retail Loss Prevention Specialists",
+  "description": "Compare loss-control programs and retail discrepancy investigations, entry routes, pay boundaries and practical work samples.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A store finds fewer bottles than its records show. One worker documents the count and checks the supporting records; another uses the unresolved exception to coordinate a broader review and follow-up. Both may investigate a particular loss, but the manager's scope can include the program, training and coordination behind individual cases. The retail specialist identifies shortages, records evidence and implements or monitors prevention processes. These are overlapping occupational task sets, not a promise that every employer divides work this way. Ask for the actual handoff, access to core work and authority before choosing a title. A discrepancy alone does not establish theft or identify a person responsible.",
+    "roleA": {
+      "badgeTitle": "Loss prevention manager",
+      "riasecLabel": "Holland CEI",
+      "aliases": "Loss prevention manager",
+      "keywords": "Programs, exception reports, training, follow-up"
+    },
+    "roleB": {
+      "badgeTitle": "Retail loss prevention specialist",
+      "riasecLabel": "Holland CER",
+      "aliases": "Asset protection associate, loss prevention specialist",
+      "keywords": "Stock shortages, case records, controls, handoff"
+    },
+    "interviewBoundaryTitle": "Ask who decides",
+    "interviewBoundaryQuestions": [
+      "Who reviews an exception across sites and follows up on corrective work?",
+      "Who approves an inventory adjustment, and who is authorized to post it?"
+    ],
+    "riasecBoundaryNote": "The FermatMind six-axis interest vectors rank CEI for the manager and CER for the specialist. The separate stored interest codes are CE and CER. These describe interests to explore, not ability, a hiring decision or legal authority."
+  },
+  "topology": {
+    "title": "From one discrepancy to a control review",
+    "summary": "Loss prevention connects the movement of merchandise to records, people and processes. A count can disagree with a stock record because a transaction was missed or recorded incorrectly, a count needs repeating, or something else occurred. The difference is a reason to verify, not a finding of theft. A specialist can compare a count and the supporting records, document the unresolved difference and pass it to the designated owner. O*NET also lists investigating losses, training personnel and monitoring processes among specialist tasks. A manager may examine exception reports and cash discrepancies, coordinate investigations, administer loss-control programs and train employees. Neither description says a manager is always remote, that a specialist never leads work, or that either title confers authority to approve adjustments. A store, distribution operation or multi-site team may divide responsibilities differently. The practical decision is whether you prefer following a specific record to a defensible handoff or designing, coordinating and revisiting the controls around many records. Both require accurate writing and restraint when the available facts do not explain the variance.",
+    "ariaLabel": "Loss prevention work cycles",
+    "leftZoneTitle": "Program review",
+    "centerZoneTitle": "Inventory exception",
+    "rightZoneTitle": "Case review",
+    "leftSteps": [
+      {
+        "title": "Review",
+        "detail": "Compare exception reports and open issues."
+      },
+      {
+        "title": "Coordinate",
+        "detail": "Assign follow-up and training within delegated authority."
+      },
+      {
+        "title": "Recheck",
+        "detail": "Record evidence of completion or escalate the open issue."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Identify",
+        "detail": "Record the difference and its source."
+      },
+      {
+        "title": "Verify",
+        "detail": "Check counts and supporting transactions."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Report facts and unresolved questions to the designated owner."
+      }
+    ],
+    "upperBridge": {
+      "title": "Shared record",
+      "line1": "Stock number and quantity",
+      "line2": "Evidence and status"
+    },
+    "lowerBridge": {
+      "title": "Decision",
+      "line1": "Delegated approver",
+      "line2": "Authorized executor"
+    }
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Compare the work object, decisions and daily conditions, not just the job title.",
+    "roleAColumn": "Loss prevention manager",
+    "roleBColumn": "Retail loss prevention specialist",
+    "expandButtonLabel": "Show 3 more rows: education, credentials and progression",
+    "collapseButtonLabel": "Hide education, credentials and progression",
+    "rows": [
+      {
+        "id": "0",
+        "dimension": "Core delivery",
+        "roleA": "A program review, exception summary, training or documented corrective follow-up.",
+        "roleB": "A documented shortage or case, verified records and a clear handoff for the next decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "1",
+        "dimension": "Employers and pathways",
+        "roleA": "Retailers and other organizations with inventory or assets can organize loss-control teams around a site or several locations. Scope depends on the employer.",
+        "roleB": "Retail stores and distribution settings can assign merchandise checks, incident documentation and prevention activities. Read the actual posting for the mix of tasks.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Tools and materials",
+        "roleA": "Exception reports, inventory records, cash discrepancy summaries, spreadsheets and training materials support a program review.",
+        "roleB": "Count sheets, stock numbers, transaction records, incident reports and documented handoffs support a traceable case. Software can organize records but cannot establish their truth by itself.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Authority and handoff",
+        "roleA": "Can coordinate or conduct investigations and train staff; the organization’s delegation determines approval of an adjustment or spending.",
+        "roleB": "Can report and investigate shortages and recommend improvements; the organization assigns approval and execution. Do not infer detention powers from the title.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Work environment and tradeoffs",
+        "roleA": "Some assignments combine site visits, meetings, analysis and staff training. Travel, unresolved cases and coordinating across teams can disrupt a planned day; ask how many locations and what support are assigned.",
+        "roleB": "The work can involve a store floor, records review and direct contact with people. Standing, shift coverage, difficult conversations and safety policies may matter as much as the analytical tasks.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Education and entry",
+        "roleA": "O*NET places the manager in Job Zone Four, a broad preparation category, not a universal degree mandate. Review the employer’s experience and education requirements and the cost of any chosen program.",
+        "roleB": "O*NET places the specialist in Job Zone 1–2. A particular opening can require training or experience; the broad category does not establish that a candidate can start immediately.",
+        "defaultVisible": false
+      },
+      {
+        "id": "6",
+        "dimension": "Credentials and boundaries",
+        "roleA": "A management title is not itself a nationwide security credential. A role involving regulated security activities must be checked under the relevant jurisdiction and assignment.",
+        "roleB": "A state may regulate particular security duties or employer arrangements. Distinguish individual registration, business notice and employer training rather than treating them as interchangeable.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Progression and cycles",
+        "roleA": "Program review may connect inventory controls, training and corrective actions. A specialist seeking this work can build evidence of follow-up and coordination, not assume that a promotion follows.",
+        "roleB": "Stock reviews and case documentation provide evidence for a move toward coordination. Store schedules, inventory periods and coverage vary; ask what work is paid and how unresolved cases pass between shifts.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A count does not match the stock record",
+    "summary": "In this fictional retailer, an inventory record says ten bottles should be on hand and a count finds eight. A specialist records the stock number, count, time and source documents, requests a recount and marks the cause unknown. A manager reviews the open exception and coordinates follow-up with the inventory team. The scenario assigns approval of any stock adjustment to the inventory owner and posting to an authorized inventory clerk after approval. Neither title alone gives either worker that authority. An unchanged record is not proof that the issue has been ignored; retain the original and the reason for the open status while the evidence is checked.",
+    "triggerLabel": "The difference: ",
+    "triggerBody": "Ten units in the record, eight counted; two units remain unexplained.",
+    "triggerCaveat": "This is a synthetic paper scenario, not a prescribed store investigation.",
+    "rows": [
+      {
+        "stage": "Record",
+        "roleLabel": "Specialist",
+        "tone": "roleB",
+        "verifiedFacts": "The record and count differ by two units.",
+        "openGaps": "Recount and supporting transaction checks remain open.",
+        "actionAndApproval": "Document and hand off; do not post an adjustment."
+      },
+      {
+        "stage": "Review",
+        "roleLabel": "Manager",
+        "tone": "roleA",
+        "verifiedFacts": "A documented exception needs follow-up.",
+        "openGaps": "Cause and supporting documentation are unverified.",
+        "actionAndApproval": "Coordinate a review and name a follow-up owner; do not imply approval from the job title."
+      },
+      {
+        "stage": "Decision",
+        "roleLabel": "Inventory owner and clerk",
+        "tone": "roleB",
+        "verifiedFacts": "An adjustment is a possible outcome, not an established result.",
+        "openGaps": "Verification and the owner’s decision.",
+        "actionAndApproval": "The inventory owner decides; only the authorized clerk executes an approved adjustment."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When is the handoff complete?",
+    "recoveryAcceptanceCriteria": "Record the verified count, supporting evidence, owner decision and any authorized posting, or document why the exception remains open and when it will be reviewed again. Preserve the difference between a correction and an allegation.",
+    "defenseLayerNote": "A case report, program review and approved inventory adjustment are separate actions."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry costs and qualifications",
+    "summary": "A five-year cash calculation can expose the cost of waiting for a higher-paid role. In this synthetic example, route A earns $40,000 for two years and $60,000 for three, and costs $3,000 in net preparation: 2 × $40,000 + 3 × $60,000 − $3,000 = $257,000. Route B earns $38,000 for five years with $1,000 preparation cost: 5 × $38,000 − $1,000 = $189,000. The $68,000 difference is an arithmetic result of invented assumptions, not a wage estimate or guaranteed promotion. If route A instead spends the first year in unpaid education, earns $40,000 for four years and pays $10,000 net tuition, it totals $150,000. Neither example assumes borrowing. Compare actual net tuition after aid, paid training time and the date a job starts; financing costs, taxes, benefits, living expenses and inflation are excluded. A higher eventual salary can coexist with lower early cash accumulation, depending on the offers and costs.",
+    "salaryHeading": "Read the scope before comparing wages",
+    "salaryBody": "The 90th percentile of the national protective-service residual group is slightly above the 10th percentile of the national manager residual group. That overlap is between broad occupational groups, not proof of an overlap between these two exact jobs. In May 2025, OEWS annual 10th, 25th, 50th, 75th and 90th percentile wages for Managers, All Other were $74,300, $102,880, $141,900, $186,300 and $238,270. For Protective Service Workers, All Other they were $32,470, $35,420, $42,540, $54,910 and $74,590. These are residual parent groups, not separate estimates for loss prevention managers and retail specialists. They share year, national market and annual units, but subtracting their medians cannot establish the wage difference for the two detailed occupations. OEWS covers wage and salary workers; straight-time wages exclude overtime premium pay and benefits. California figures for those same broad groups were respectively $98,280, $132,000, $174,560, $221,560 and $303,680, versus $34,320, $36,040, $39,330, $48,700 and $72,430. Texas figures were unavailable in the checked sources; no Texas wage estimate is supplied.\n\nAn offer may combine an hourly or salaried base with a conditional bonus, shift pay, benefits or reimbursement. Guaranteed hours, overtime treatment and paid travel affect the cash that actually reaches you. A managerial offer may include a bonus or multi-site duties; a specialist offer may specify shifts, overtime eligibility or travel between sites. These are possible contract components, not guaranteed benefits. A job title alone does not settle exempt status or how a bonus is earned.\n\nPut offers for the same market and level on one annual basis: guaranteed rate times guaranteed paid hours, then add separately documented recurring payments. Show conditional bonuses, travel and training costs, insurance and retirement benefits separately rather than treating them as guaranteed cash. Check the employer’s written grade and whether responsibility for reviews, training or coordination affects its promotion and bonus criteria. If a role offers only repetitive entry with no path to an actual discrepancy record or supervised review, ask how core work becomes available.",
+    "certs": [
+      {
+        "name": "California proprietary private security officer registration",
+        "officialScope": "California BSIS describes a proprietary private security officer as an unarmed, exclusively employed individual with a primary security duty, no contracted service to others and no specified exemption, who also wears a distinctive security uniform and is likely to interact with the public. A person meeting that definition must register.",
+        "workplaceBoundary": "The criteria are conjunctive; neither loss prevention title automatically establishes coverage. Contract guard services and other arrangements may have different rules.",
+        "verificationTips": "Check actual duties, uniform, public contact, employer relationship and exemptions with BSIS.",
+        "officialLinks": [
+          {
+            "label": "California BSIS officer definition",
+            "href": "https://www.bsis.ca.gov/forms_pubs/dyk_ppso.shtml",
+            "note": "Definition and registration"
+          }
+        ]
+      },
+      {
+        "name": "Texas private-business security registry",
+        "officialScope": "Texas DPS describes a notice and registry for a private business security department employing commissioned or personal protection officers, or non-commissioned officers meeting all listed public contact, security uniform or badge, and guard-duty conditions.",
+        "workplaceBoundary": "This is an employer security-department registry, not by itself an individual license. The title alone does not establish coverage.",
+        "verificationTips": "Check the actual position, employing entity, duties and current DPS guidance.",
+        "officialLinks": [
+          {
+            "label": "Texas DPS internal security",
+            "href": "https://www.dps.texas.gov/section/private-security/private-business-internal-security-registration-requirement",
+            "note": "Employer notice and listed conditions"
+          }
+        ]
+      },
+      {
+        "name": "Texas individual security license and training",
+        "officialScope": "DPS lists regulated individual license types and describes training certificate requirements for applicants, including Level II for non-commissioned security officer applicants.",
+        "workplaceBoundary": "Individual licensing and the employer registry are distinct. A training certificate is not itself the license or a universal requirement for either occupation.",
+        "verificationTips": "Determine whether the actual role is regulated and confirm current application requirements with DPS.",
+        "officialLinks": [
+          {
+            "label": "Texas DPS individual license questions",
+            "href": "https://www.dps.texas.gov/section/private-security/faq/individual-license-questions",
+            "note": "Applicant training certificates"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Put the offer on one basis",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Cash",
+        "question": "Which hours, overtime and travel are paid and guaranteed?"
+      },
+      {
+        "label": "Costs",
+        "question": "Which training and transportation costs are mine?"
+      },
+      {
+        "label": "Core work",
+        "question": "When can I document an actual discrepancy or contribute to a reviewed program?"
+      },
+      {
+        "label": "Progression",
+        "question": "Which responsibilities enter the employer’s grade or bonus criteria?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Make a 30-day work sample",
+    "summary": "Use invented products and records throughout. Each week produces a different artifact grounded in public occupational tasks or form fields. At the end compare the work you wanted to continue with the conditions you would accept. Neither track qualifies you for a license or promises employment.",
+    "tracks": [
+      {
+        "id": "program",
+        "title": "Program review portfolio",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Control map: use O*NET's manager tasks and a made-up retailer with two locations. Draw the path from count to discrepancy review, inventory-owner decision and authorized posting; mark three handoffs. Complete when each decision has a named fictional owner and an unresolved difference stays visible."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Exception analysis: create a spreadsheet with eight synthetic discrepancy records across two locations and two periods. Tabulate count, status and unresolved cases by location. Include a data dictionary and a warning that counts do not establish cause or a representative trend. Check that each subtotal reconciles to all eight records."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Training handout: write a one-page training aid for recording facts, documenting an unknown and routing an exception. Include a worked example distinct from the five-minute exercise. Ask a reader to identify the action owner and the missing information from the page; revise any ambiguous instruction."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Follow-up brief: choose two invented open exceptions, propose an owner, next action and due date for each, and design a completion field. Deliver a one-page program review with evidence references and an explicit escalation for a missed follow-up. No fictitious approval or sensitive security layout is needed."
+          }
+        ]
+      },
+      {
+        "id": "case",
+        "title": "Case documentation portfolio",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Field glossary: use Arizona's public count sheet and Provo's historical sales reconciliation to create a ten-field glossary, separating unit cost from selling price. Label both as public school examples and describe how a fictional retail case differs. The glossary passes if another reader can identify the source and unit for each field."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Count record: design a mock count sheet for three product lines with expected and counted units. Calculate differences and extended counted costs; independently recalculate all three rows and label each unresolved difference without attributing blame. Record the inventory owner's approval boundary and the authorized clerk's execution role."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Sales reconciliation: invent a separate three-line product sale, including beginning and ending units, unit selling prices and recorded receipts. Calculate expected revenue and revenue-minus-receipts by line, then write a short handoff requesting verification. Ensure every figure can be recomputed from the mock inputs and do not include names or customer data."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Case packet: combine one count discrepancy and one separate sales variance into two concise records. For each, list source, arithmetic, known facts, unknowns, next recipient and follow-up status. Exchange the packet with a willing reader and check whether they can reproduce the calculations and distinguish observation from a claim about cause."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "A precise count is a useful skill, but enjoying arithmetic does not by itself determine whether a role’s schedule, travel, interpersonal pressure or available support suits you. Keep the lists separate. You can practice writing an exception today and still decide that the actual shift pattern is not workable. Similarly, being willing to travel does not prove readiness to supervise or investigate. Review a job description and ask what a first month looks like, how work is assigned, how records are protected and who handles difficult situations. An employer’s answer can reveal whether a junior worker learns the core work or spends the entire assignment on repetitive support. Neither list is a score or a recommendation for one job.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "0",
+        "label": "Reconcile a count",
+        "summary": "Compare a physical count with the inventory record and identify the unit and source.",
+        "interviewQuestions": [
+          "Who checks discrepancies before a record is changed?"
+        ]
+      },
+      {
+        "id": "1",
+        "label": "Document a case",
+        "summary": "Separate an observation from an unverified explanation.",
+        "interviewQuestions": [
+          "What information must a complete handoff contain?"
+        ]
+      },
+      {
+        "id": "2",
+        "label": "Review exceptions",
+        "summary": "Summarize open records without assuming a cause.",
+        "interviewQuestions": [
+          "Who reviews the open list and assigns a next action?"
+        ]
+      },
+      {
+        "id": "3",
+        "label": "Teach a process",
+        "summary": "Explain a control and how a colleague can check completion.",
+        "interviewQuestions": [
+          "Who trains a new employee and reviews their work?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to assess",
+    "conditionsOptions": [
+      {
+        "id": "0",
+        "label": "Shifts and coverage",
+        "summary": "Check hours, weekends and the treatment of overtime.",
+        "interviewQuestions": [
+          "Which hours are guaranteed and paid?"
+        ]
+      },
+      {
+        "id": "1",
+        "label": "Locations and travel",
+        "summary": "Compare store, distribution and multi-site assignments.",
+        "interviewQuestions": [
+          "How many locations are assigned and is travel paid?"
+        ]
+      },
+      {
+        "id": "2",
+        "label": "Interpersonal pressure",
+        "summary": "Ask how the employer supports workers during difficult interactions.",
+        "interviewQuestions": [
+          "When should an employee disengage and escalate?"
+        ]
+      },
+      {
+        "id": "3",
+        "label": "Learning and advancement",
+        "summary": "Compare training time, feedback and access to the core work.",
+        "interviewQuestions": [
+          "What would a beginner handle in the first three months?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who makes the final decision when a count remains unresolved?"
+    ],
+    "crossTrackNote": "Skills and conditions are independent lists, not a combined score.",
+    "offlinePrintHint": "Save the questions and compare answers from two written job descriptions."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes: choose an inventory or sales review",
+    "summary": "Choose one track and work on paper. The public school forms show field structures; this is a synthetic retail exercise, not a required retail form or a real investigation. No names, live records or security procedures are needed.",
+    "publicLinksHeading": "Public references: ",
+    "publicLinks": [
+      {
+        "label": "Arizona school inventory count sheet",
+        "href": "https://www.azauditor.gov/sites/default/files/2024-06/USFR062824.pdf#page=175",
+        "note": "PDF page 175; public-sector example."
+      },
+      {
+        "label": "Provo school product sales reconciliation",
+        "href": "https://www.schools.utah.gov/financialoperations/resources/bestpracticesandmodelpolicies/ProvoCitySDFundraisingBoosterClubHandbook.pdf#page=30",
+        "note": "2012 handbook, PDF page 30; public-sector example."
+      }
+    ],
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Paper inputs: ",
+    "factSummary": "A retailer’s stock record shows 10 units of item P14, insulated bottle. A physical count finds eight units at a unit cost of $4. A separate sales record for the same item starts with 20 units, ends with eight, and uses a $10 unit selling price. Recorded cash receipts are $110. No returns or other movements are provided; do not invent them. The inventory owner alone may approve a stock adjustment in this exercise; an authorized inventory clerk carries it out after that approval. Neither the manager nor the specialist has adjustment authority by title. Both records remain open until the figures and supporting documents are verified.",
+    "taskA": {
+      "title": "Track A: manager",
+      "instruction": "Calculate the count difference and extended counted cost, then write a program-review handoff naming what must be checked, the approver and authorized executor. Do not infer a cause."
+    },
+    "taskB": {
+      "title": "Track B: specialist",
+      "instruction": "Calculate units sold, expected revenue and revenue less receipts. Write a discrepancy record and handoff naming what must be checked, the approver and authorized executor. Do not infer a cause."
+    },
+    "rubricTitle": "Check your work",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Pass both shared checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Both: Show calculations and units, distinguishing cost from selling price.",
+      "Both: Preserve the unknown cause; name the inventory owner as approver and authorized clerk as executor after approval.",
+      "Track A: Report a two-unit shortage against the stock record and $32 extended counted cost.",
+      "Track A: Request verification and a documented follow-up without posting an adjustment.",
+      "Track B: Report 12 units sold and $120 expected revenue.",
+      "Track B: Report a $10 revenue-minus-receipts variance and request verification without posting an adjustment."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "The record is 10 units and the count is eight, so the shortage is two units. Eight units at $4 cost equals $32 extended counted cost; this is not sales revenue. I would request a recount and check the supporting stock records, then document the result and a follow-up owner. The cause is unknown, and no adjustment has been posted. In this scenario only the inventory owner may approve an adjustment; the authorized inventory clerk carries it out after approval. Keep the exception open until verification and handoff are documented.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Beginning 20 units less ending eight equals 12 units sold on the supplied assumptions. At the $10 selling price, expected revenue is $120; $120 less $110 receipts leaves a $10 variance. This is sales value, not the $4 unit cost. I would record the discrepancy, check the sales and receipt records, and leave its cause unknown. Do not post a stock adjustment. In this exercise the inventory owner approves any adjustment and the authorized inventory clerk carries it out only after approval; the handoff remains open pending verification."
+  },
+  "tools": {
+    "title": "Pick your next step",
+    "summary": "Use the tool that fits your current question; you do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore activities when you have not chosen a direction.",
+        "purposeHint": "Explore activities when you have not chosen a direction.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Compare the work conditions and style that matter to you.",
+        "purposeHint": "Compare the work conditions and style that matter to you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Use this to examine a different pair of jobs.",
+        "purposeHint": "Use this to examine a different pair of jobs.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save actions",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Prepare interview questions",
+        "description": "Record your evidence and next interview actions.",
+        "purposeHint": "Record your evidence and next interview actions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Loss Prevention Managers",
+        "href": "/en/career/jobs/loss-prevention-managers",
+        "note": ""
+      },
+      {
+        "label": "Retail Loss Prevention Specialists",
+        "href": "/en/career/jobs/retail-loss-prevention-specialists",
+        "note": ""
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare offers and advancement?",
+      "answer": "Start with the guaranteed base rate, paid hours and any recurring shift premium. List a conditional bonus, overtime, travel reimbursement and benefits separately; a salary is not the same as a guaranteed schedule. Convert two offers in the same city and level to the same period and subtract unavoidable training and travel costs. Review whether the employer recognizes site responsibility, investigation quality, training or coordination in its written grade and bonus criteria. Avoid a role that confines you to repeated data entry without a route to real discrepancy documentation or supervised program review. Broad OEWS residual groups cannot tell you the exact wage gap between these jobs."
+    },
+    {
+      "id": "overlap",
+      "question": "Can both roles investigate a loss?",
+      "answer": "Yes. O*NET lists investigation work for both occupations. The manager also administers loss-control systems and programs, reviews exception reports and trains staff; the specialist identifies shortages, records incidents and implements or monitors prevention processes. One employer can assign more or less of each task to a specific position. Request an example of the actual deliverable and ask how a case moves to the inventory owner. A title does not establish who can approve an adjustment or who is authorized to execute it."
+    },
+    {
+      "id": "entry",
+      "question": "Can a specialist progress to management?",
+      "answer": "Yes, but the route depends on the employer. A specialist can develop a redacted portfolio showing a documented discrepancy, a careful handoff and a follow-up that identifies unresolved facts. Add experience explaining a control, reviewing several exceptions and coordinating completion. O*NET Job Zones describe broad preparation, not an individual hiring promise. Compare the actual job requirements, education costs, feedback and opportunities for supervised responsibility before paying for a program."
+    },
+    {
+      "id": "license",
+      "question": "Is there one national loss prevention license?",
+      "answer": "A single nationwide license is not established by either job title. State requirements depend on the regulated activity and employment arrangement. California’s proprietary private security officer definition includes several conditions, including both a distinctive security uniform and likely public contact. Texas DPS describes a separate employer security-department registry for defined officer categories and circumstances, and individual licensure for regulated roles. Check duties, uniform, public contact, employer relationship and the current agency guidance before assuming a requirement or an exemption."
+    },
+    {
+      "id": "ai",
+      "question": "What can digital tools help with in 2026?",
+      "answer": "A spreadsheet or inventory system can sort entered count differences, total quantities and flag missing fields. A person must still check whether the underlying count and transaction records are accurate, distinguish an unknown cause from an allegation, and route the record under the employer’s delegation. An automatically calculated variance does not authorize a stock adjustment or establish misconduct. Confirm the actual system’s permissions and audit trail rather than assuming that every product supports the same workflow."
+    },
+    {
+      "id": "environment",
+      "question": "Which role involves more time on the store floor?",
+      "answer": "The job description and assignment decide. A manager may visit locations, review reports or train teams; a specialist may combine floor work, record review and incident documentation. Neither title supports a reliable percentage of the day. Ask about the locations, shift coverage, paid travel, physical demands, support during difficult interactions and the way unfinished cases are handed to the next worker. Compare those conditions separately from your interest in the analysis."
+    },
+    {
+      "id": "evidence",
+      "question": "Does a shortage prove theft?",
+      "answer": "No. A difference is an observation that requires verification. A count can need correction, a transaction can be missing from the records being checked, or another explanation may emerge. Record the stock number, quantities, time and source documents, request the next check and preserve the unknowns. Follow the employer’s policy and applicable law; an example written for career exploration is not an instruction to confront or detain anyone."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "us-sources",
+      "title": "Official U.S. sources and public forms",
+      "links": [
+        {
+          "label": "O*NET manager tasks",
+          "href": "https://www.onetonline.org/link/summary/11-9199.08",
+          "note": "Tasks and preparation"
+        },
+        {
+          "label": "O*NET specialist tasks",
+          "href": "https://www.onetonline.org/link/summary/33-9099.02",
+          "note": "Tasks and preparation"
+        },
+        {
+          "label": "California manager wage group",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.08?st=CA",
+          "note": "2025 broad residual group"
+        },
+        {
+          "label": "California specialist wage group",
+          "href": "https://www.onetonline.org/link/localwages/33-9099.02?st=CA",
+          "note": "2025 broad residual group"
+        },
+        {
+          "label": "BLS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentile definitions"
+        },
+        {
+          "label": "BLS OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Survey scope and wage definitions"
+        },
+        {
+          "label": "California BSIS proprietary officers",
+          "href": "https://www.bsis.ca.gov/forms_pubs/dyk_ppso.shtml",
+          "note": "Definition and registration"
+        },
+        {
+          "label": "Texas DPS internal security",
+          "href": "https://www.dps.texas.gov/section/private-security/private-business-internal-security-registration-requirement",
+          "note": "Employer notice and conditions"
+        },
+        {
+          "label": "Texas DPS licensing FAQ",
+          "href": "https://www.dps.texas.gov/section/private-security/faq/individual-license-questions",
+          "note": "Individual applicant requirements"
+        },
+        {
+          "label": "Arizona inventory count sheet",
+          "href": "https://www.azauditor.gov/sites/default/files/2024-06/USFR062824.pdf#page=175",
+          "note": "School district form, PDF page 175"
+        },
+        {
+          "label": "Provo product sales reconciliation",
+          "href": "https://www.schools.utah.gov/financialoperations/resources/bestpracticesandmodelpolicies/ProvoCitySDFundraisingBoosterClubHandbook.pdf#page=30",
+          "note": "2012 school handbook, PDF page 30"
+        },
+        {
+          "label": "Federal Student Aid net price",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Compare aid and net education costs"
+        },
+        {
+          "label": "Federal overtime",
+          "href": "https://www.dol.gov/index.php/general/topic/workhours/overtime",
+          "note": "Covered nonexempt employees"
+        },
+        {
+          "label": "OSHA workplace violence guidance",
+          "href": "https://www.osha.gov/fom/chapter-3",
+          "note": "Late-night retail workplace safety context"
+        },
+        {
+          "label": "California officer fact sheet",
+          "href": "https://www.bsis.ca.gov/forms_pubs/ppso_fact",
+          "note": "Covered officer training and registration"
+        },
+        {
+          "label": "Texas individual license types",
+          "href": "https://www.dps.texas.gov/section/private-security/types-individual-licenses",
+          "note": "Individual licenses; check current requirements"
+        },
+        {
+          "label": "O*NET manager data updates",
+          "href": "https://www.onetonline.org/link/updates/11-9199.08",
+          "note": "Task and data vintage"
+        },
+        {
+          "label": "O*NET specialist data updates",
+          "href": "https://www.onetonline.org/link/updates/33-9099.02",
+          "note": "Task and data vintage"
+        }
+      ]
+    }
+  ]
+}

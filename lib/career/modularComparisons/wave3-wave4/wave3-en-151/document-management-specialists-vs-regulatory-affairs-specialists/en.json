@@ -1,0 +1,620 @@
+{
+  "pairId": "document-management-specialists-vs-regulatory-affairs-specialists",
+  "locale": "en",
+  "title": "Document Management Specialists vs. Regulatory Affairs Specialists: Fix a Record or Reconcile a Requirement?",
+  "shortTitle": "Document Management Specialists vs. Regulatory Affairs Specialists",
+  "description": "See how U.S. document management and regulatory affairs specialists use the same records to deliver a retrieval fix or a review-ready issue log.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At an American regulatory operations desk, the document index points to an approved item, but its label describes a different document. The document management specialist checks whether the repository can reliably retrieve the approved record. The regulatory affairs specialist checks whether the index describes the right evidence for the reviewer and logs the unresolved wording for a responsible reviewer.",
+    "roleA": {
+      "badgeTitle": "Document Management Specialists",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Records analyst, records and information management specialist, enterprise content management consultant",
+      "keywords": "Stable record ID, audit trail, retention schedule, access"
+    },
+    "roleB": {
+      "badgeTitle": "Regulatory Affairs Specialists",
+      "riasecLabel": "Holland CEI",
+      "aliases": "Regulatory affairs associate, regulatory affairs specialist, regulatory affairs analyst",
+      "keywords": "Document index, source verification, reviewer’s guide, discrepancy log"
+    },
+    "interviewBoundaryTitle": "Two questions to ask about the job",
+    "interviewBoundaryQuestions": [
+      "When a label and a document disagree, would I test user retrieval or document the unresolved difference for a regulatory reviewer?",
+      "Does the role write the first exception analysis, act on a controlled correction or approve the resolution?"
+    ],
+    "riasecBoundaryNote": "FermatMind’s CIE and CEI rank the top three occupational interest dimensions. C points to orderly evidence, I to investigating discrepancies and E to coordinating action with other people. The order describes the relative prominence of those activities. Use the badges to choose tasks to try. Hiring, professional competence and authority require evidence from supervised or actual work."
+  },
+  "topology": {
+    "title": "Trace two kinds of accuracy",
+    "summary": "A document can be accessible by ID and still mislead someone reading an index. A documented repository test supports records accuracy. A separate source-to-label check supports the regulatory team’s review. Each correction has an owner and a way to prove it stuck.",
+    "ariaLabel": "Records and regulatory specialists exchange traceable source evidence and an annotated index discrepancy.",
+    "leftZoneTitle": "Document Management Specialists",
+    "leftSteps": [
+      {
+        "title": "Resolve the ID",
+        "detail": "Identify the official revision and stable reference."
+      },
+      {
+        "title": "Test access",
+        "detail": "Check that the right reader actually reaches it."
+      },
+      {
+        "title": "Record the correction",
+        "detail": "Link the approved change and retain the previous reference."
+      }
+    ],
+    "centerZoneTitle": "One index entry",
+    "upperBridge": {
+      "title": "Records to regulatory",
+      "line1": "Stable reference and revision",
+      "line2": "Tested access path"
+    },
+    "lowerBridge": {
+      "title": "Regulatory to records",
+      "line1": "Exact mismatch",
+      "line2": "Review status"
+    },
+    "rightZoneTitle": "Regulatory Affairs Specialists",
+    "rightSteps": [
+      {
+        "title": "Read the expected label",
+        "detail": "Check the source description and scope."
+      },
+      {
+        "title": "Document the exception",
+        "detail": "Log the observed wording, source and unresolved question."
+      },
+      {
+        "title": "Hand to reviewer",
+        "detail": "Return the approved wording or an explicit open status."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What the two specialist jobs own",
+    "summary": "Read a job posting for the kind of issue the team expects you to resolve directly. A compliance label can attach to several stages of a controlled workflow. The underlying issue record shows where the work actually sits.",
+    "roleAColumn": "Document Management Specialists",
+    "roleBColumn": "Regulatory Affairs Specialists",
+    "expandButtonLabel": "Show 3 more: Tools, Entry, Workload",
+    "collapseButtonLabel": "Hide 3: Tools, Entry, Workload",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Work product",
+        "roleA": "A structured record library, classification taxonomy or retrieval report. A strong deliverable lets another user find the authorized version, see that an intermediate copy is superseded and identify why the history exists. Work can also include migration and imaging or capture quality checks.",
+        "roleB": "An evidence list, regulatory document comparison or internal audit record. A strong issue entry names the relevant reference, describes what the package actually shows and identifies who should decide the proposed correction. The specialist may prepare supporting material under review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Daily change triggers",
+        "roleA": "Departments merge, record types get renamed, access roles change and migrations expose duplicates. When a document ID survives a change, test the pointer separately from keywords so the registry remains usable for both precise search and discovery.",
+        "roleB": "A source document is revised, an application’s scope is clarified or an internal reviewer challenges an assertion. Trace the effect on the document index and open an item that can be reviewed on its own. Updating a document label does not complete any underlying subject-matter review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Quality test",
+        "roleA": "Ask another authorized reader to reproduce a lookup from the catalog. Explain the effective version, legacy reference and access context. A link that loads under an administrator account is weak evidence for a normal review role.",
+        "roleB": "Send the reviewer both the observed label and a locator to the evidence. A useful log separates the facts already verified, the wording change under review and the reason the specialist could not close it independently.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Authority",
+        "roleA": "For public records, a schedule applies to a jurisdiction and identified record series. A title containing ‘control’ does not imply discretion to erase versions or alter a hold. Preserve history and route exceptions under the designated records program.",
+        "roleB": "FDA publishes standards in its own regulatory scope. The employer names its reviewers and signatories. A specialist may propose and verify a correction to a document package. Formal approval or release follows the assignment and authorization for that package.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Tools",
+        "roleA": "Search and metadata filters, version history and permissions reports can help diagnose retrieval. Build a small reproducible test before changing the production catalog. A version-history view shows events that another reader may lack permissions to see.",
+        "roleB": "Track the wording of each document label independently of its destination. FDA still supports eCTD 3.2.2 alongside 4.0. Forward Compatibility became available for designated existing applications and master files on October 16, 2026. The 4.0 guide recommends a distinct reviewer’s guide for original NDAs, BLAs and combination product applications. That example helps distinguish navigational content from the cover letter.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Entry",
+        "roleA": "Explore assistant records, digital asset or enterprise content work. Ask for one assignment that includes classifying an object, defining the expected retrieval outcome and validating the fix with a second user. A degree alone does not supply those artifacts.",
+        "roleB": "Explore supervised documentation, quality or regulatory operations work. Build one artifact that demonstrates how you map a requirement to a source and respond to a review comment. Make clear which decisions a supervisor owns.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Workload",
+        "roleA": "A day can disappear into repeated searches and small permission differences. Cleanup becomes draining when each department has its own words for the same series and few people remember the original decisions.",
+        "roleB": "Review deadlines can arrive while source owners are still resolving details. The job may involve persistent follow-up and visibly tracking issues that you cannot close. Check whether someone backs up urgent review requests and who triages newly discovered issues.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An approved file with the wrong label",
+    "summary": "A review team cannot find the reviewer’s guide from the plain-language index. Search still finds the approved object by ID. The records specialist can document a discoverability defect. The regulatory specialist checks what the object actually is and submits a traceable wording correction for review.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "A synthetic index points to a reviewer’s guide, but calls it a cover letter. The approved cover letter has a different ID. An old draft guide appears in the history.",
+    "triggerCaveat": "Roles and IDs are simulated. The FDA guide establishes the distinction between those documents in its stated scope. The people in this case are preparing an internal navigation aid.",
+    "rows": [
+      {
+        "stage": "Test the catalog",
+        "roleLabel": "Document management specialist",
+        "tone": "roleA",
+        "verifiedFacts": "ID search returns the effective guide. The plain-language index mislabels that item. A history view shows the earlier revision.",
+        "openGaps": "Whether the plain-language label change has been authorized and whether the corrected lookup returns the effective copy for the normal reviewer role.",
+        "actionAndApproval": "Document the proposed label and expected search result. The regulatory reviewer approves wording first. The records owner then approves the catalog change, and the authorized repository editor applies it."
+      },
+      {
+        "stage": "Reconcile the label",
+        "roleLabel": "Regulatory affairs specialist",
+        "tone": "roleB",
+        "verifiedFacts": "D41 r2 is the effective reviewer’s guide. D52 r1 is the separate cover letter. Both search paths find the same D41 content, but the index uses the wrong type label.",
+        "openGaps": "Whether the responsible regulatory reviewer accepts the proposed wording and whether any related internal labels need checking.",
+        "actionAndApproval": "Write an issue entry with the two verified identifiers, the source locator and the proposed wording. Route it to the regulatory reviewer for approval."
+      },
+      {
+        "stage": "Compare the final result",
+        "roleLabel": "Records and regulatory reviewers",
+        "tone": "roleA",
+        "verifiedFacts": "The reviewer can now compare observed index text with the two authoritative item types.",
+        "openGaps": "The item is open until the review and the authorized correction are recorded.",
+        "actionAndApproval": "Save the original and corrected labels, signed review outcome and authorized user retrieval result. Keep the draft history and show how to reproduce the check."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What gets the item out of the queue",
+    "recoveryAcceptanceCriteria": "The label and link both identify the approved reviewer’s guide. The cover letter keeps its own record. The archive of previous versions still shows how the mismatch occurred. An index update becomes evidence of a controlled correction when the reviewer’s acceptance and the editor’s action are traceable.",
+    "defenseLayerNote": "California state and New York local-government retention sources illustrate how older records can remain subject to rules even after an index is corrected. FDA specifications address a different question about a regulatory package’s structure."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay and qualifications",
+    "summary": "Compare the wage benchmarks by underlying occupation, then inspect the systems and regulatory responsibilities you would actually carry.",
+    "salaryHeading": "Wage benchmarks and offer structure",
+    "salaryBody": "The compliance-officer proxy’s 90th percentile, $133,720, exceeds the document-management proxy's median of $116,580, while remaining below its 75th percentile of $157,500. May 2025 annual U.S. OEWS wages at P10/P25/P50/P75/P90 were $55,940, $79,370, $116,580, $157,500 and $188,470 in Computer Occupations, All Other (15-1299) and $48,220, $61,280, $80,730, $109,010 and $133,720 for Compliance Officers (13-1041). Both are wider groups than the titles here. Straight-time gross wages for wage and salary employees exclude overtime premiums and employer benefits, and the self-employed are outside survey coverage. California’s respective medians were $134,440 and $96,980. New York's were $116,990 and $90,080. Subtracting those broader estimates cannot reveal a difference for matching specialist offers.\n\nCompare whether records pay compensates an ongoing systems role, a shorter migration or hourly production work. A regulatory specialist may receive fixed salary and conditional incentive compensation; find out how quality, individual scope and team outcomes feed the employer's grade. The California state archives handbook and New York local-government schedules document jurisdiction-specific records processes. FDA publishes technical standards for its own scope. Neither an industry certificate nor an internal review assignment substitutes for the organization's approval delegation.\n\nCompare the local base at the same hours and level first. Normalize contract duration, likely renewal gaps, late review or migration hours and the cost of training. Over the first five years, an employer-funded course on top of a paid records assignment and a degree-first route can produce very different income and debt. For each path, take out grants before calculating net tuition, keep borrowing separate and count lost income from reduced work hours. If you find a paid apprenticeship or structured trainee offer, verify its actual pay, curriculum and duties. Neither career here is defined by completing that route.",
+    "certs": [
+      {
+        "name": "Records retention and disposition",
+        "officialScope": "Public agencies in California and local governments in New York work under different records frameworks. NARA’s electronic records baseline has federal scope.",
+        "workplaceBoundary": "Check that a schedule has authority over your employer and file series before proposing any action. A systems specialist tracks and tests the approved control.",
+        "verificationTips": "Identify the records owner and retention trigger, and ask what documentation the actual process needs for exceptions.",
+        "officialLinks": [
+          {
+            "label": "California Archives",
+            "href": "https://www.sos.ca.gov/archives/records-management-and-appraisal/records-management-handbook/chapter-6"
+          },
+          {
+            "label": "New York local-government schedules",
+            "href": "https://www.archives.nysed.gov/records/retention-schedules-local-government"
+          }
+        ]
+      },
+      {
+        "name": "RAPS Regulatory Affairs Certification",
+        "officialScope": "RAPS describes industry eligibility for its RAC program and offers separate candidate resources.",
+        "workplaceBoundary": "An employer can value the credential when hiring. Agency review and employer authorization derive from their own roles, so a candidate should verify the actual title's review responsibilities separately.",
+        "verificationTips": "Check the current candidate guide and match your work history to the pathway you can document.",
+        "officialLinks": [
+          {
+            "label": "RAPS credential",
+            "href": "https://www.raps.org/certify-advance/credentials/rac.html?id=10009"
+          },
+          {
+            "label": "FDA standards and scope",
+            "href": "https://www.fda.gov/drugs/electronic-regulatory-submission-and-review/electronic-common-technical-document-ectd"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Verify the terms of the offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Ownership",
+        "question": "Which retrieval or source checks can this role run, and which corrections must be signed by another person?"
+      },
+      {
+        "label": "Entry grade",
+        "question": "Do progression criteria reward a reproducible resolution log, independent authoring, or responsibility for more than one queue?"
+      },
+      {
+        "label": "Paid time",
+        "question": "How are short deadline extensions, optional training and peak-hour coverage accounted for?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Portfolio",
+    "title": "Build a portfolio around traceable corrections",
+    "summary": "Use small public references and simulated errors. Every deliverable should make the initial finding and final acceptance observable without access to live systems.",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "Document management",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use NARA version 3 to label the lifecycle stages for three publicly posted office manuals. Deliver a table of dates, versions and stable IDs. Check that another person can locate each record from the table."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Turn the California Archives schedule chapter into a short classification memo for a simulated agency. Identify its record series, event and owner. Check each field against the public instructions."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draw a paper version-history interface inspired by Microsoft’s public guidance. Simulate how an editor and a reader see four versions. Give a clean expected result for one authorized role and document what you cannot infer without permissions."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use a New York local schedule category to make an exception register for an invented records transfer. Include the source, next action and role willing to accept it. Review the register for a definite next action on each line."
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "Regulatory affairs specialist",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the FDA public technical guide and write a navigation comparison that explains the separate functions of a cover letter and reviewer’s guide. Use invented titles. Check that you cite the exact section and leave the application itself out of the exercise."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Compare two editions or entries on the FDA eCTD standards landing page. Make a scope note with one confirmed fact and one workplace question. Check that your note never assumes what any specific company uses."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the O*NET duties on documentation and internal review to build a paper issue log. Enter three neutral index mistakes with exact locators, a status and an assigned reviewer; confirm that each entry can survive a handoff."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a two-page review packet from public documentation about document structure. Add one owner response and an acceptance rule. Check that a second reader can tell which claim was corrected and which still needs review."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check the job and the working conditions",
+    "summary": "Pick the evidence you want to show and the conditions you need to clarify. Use each set on its own.",
+    "skillsHeading": "Skills to demonstrate",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Trace a locator",
+        "summary": "Practice reciting the reference, status and observed result of a test in one sentence.",
+        "interviewQuestions": [
+          "Which search failure would count as real evidence for the catalog owner?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Write an issue",
+        "summary": "Separate the observed label from a proposed correction and a reviewer decision.",
+        "interviewQuestions": [
+          "Can the specialist close a wording deviation, or only log it and send it to a reviewer?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Preserve versions",
+        "summary": "Know how to describe a prior pointer without suggesting that readers should rely on it.",
+        "interviewQuestions": [
+          "What stays accessible after a corrected document goes effective?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Volume and repetition",
+        "summary": "Decide how much time you want to spend in similar records with small but consequential differences.",
+        "interviewQuestions": [
+          "Is the backlog split among people who can resolve it or people who can only report it?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Review cycles",
+        "summary": "Consider deadline spikes and the pressure of open items run by several owners.",
+        "interviewQuestions": [
+          "What happens when the last reviewer is unavailable just before a handoff?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Access restrictions",
+        "summary": "Distinguish what systems you can observe from what you can edit.",
+        "interviewQuestions": [
+          "Which roles can reproduce a reported result using the same permissions as the audience?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which search failure would count as real evidence for the catalog owner?",
+      "Is the backlog split among people who can resolve it or people who can only report it?"
+    ],
+    "crossTrackNote": "Evaluate evidence of your skills and the working conditions separately.",
+    "offlinePrintHint": "Keep a copy with the job listing and annotate the answers after an interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute index-mismatch exercise",
+    "summary": "Choose either track and work on paper for five minutes. Use the public guide’s navigation distinction and the invented inventory. Your product is a brief correction handoff for the assigned owner.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Paper case: ",
+    "factSummarySegments": [
+      {
+        "text": "The FDA technical guide describes a reviewer’s guide as a separate item from the cover letter for its stated application examples. NARA outlines electronic records lifecycle controls. This exercise uses an invented catalog with exactly three inventory lines: D41 revision 2 is the effective reviewer’s guide, D41 revision 1 is superseded, and D52 revision 1 is the effective cover letter.\n\nAn approved reader can reach D41 revision 2 by ID search. The navigation index links to this same item but says ‘Cover Letter’. D52 still has its own correct label. The records owner approves catalog changes and an authorized editor applies them. The regulatory reviewer approves proposed wording before the catalog owner acts. No approval has yet been recorded."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "FDA eCTD v4.0 guide, PDF page 19",
+        "href": "https://www.fda.gov/media/179700/download"
+      },
+      {
+        "label": "NARA Universal ERM Requirements, version 3",
+        "href": "https://www.archives.gov/records-mgmt/policy/universalermrequirements"
+      }
+    ],
+    "taskA": {
+      "title": "Write a catalog correction",
+      "instruction": "Describe the current defect, the lookup you would repeat and what to preserve. Trace the correction through the records owner and editor."
+    },
+    "taskB": {
+      "title": "Log a regulatory discrepancy",
+      "instruction": "Name the two items and cite the public guide. Give the precise wording change and the status the regulatory reviewer should see."
+    },
+    "rubricTitle": "Check four items per track",
+    "rubricPassRule": "Choose either track. To pass, meet both Common items and both items for the track you chose.",
+    "rubricItems": [
+      "Common: Identify D41 revision 2 and D52 revision 1 with their separate functions.",
+      "Common: Keep the issue open and identify the reviewer’s unrecorded approval.",
+      "Track A: Preserve D41 revision 1 and specify an authorized retrieval test.",
+      "Track A: Route the change through the records owner and editor after wording approval.",
+      "Track B: Cite the guide's distinction and propose exact index wording.",
+      "Track B: Give the regulatory reviewer an issue two people can verify from the same source."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "The index says Cover Letter but points to the effective reviewer’s guide D41 revision 2. The actual cover letter is D52 revision 1 with a separate correct label. Keep D41 revision 1 as superseded history. Wording approval remains open. After the regulatory reviewer approves the wording, the records owner can approve a change and the authorized editor can apply it. Retest the corrected label and ID lookup under the approved reader role. Preserve the prior label and reference in the correction history.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Open wording issue. The index entry labeled Cover Letter points to D41 revision 2, the effective reviewer’s guide. D52 revision 1 remains the effective and separately indexed cover letter. The FDA technical guide, PDF page 19, describes these as separate documents. Propose ‘Reviewer’s Guide’ for D41 and ask the regulatory reviewer to approve it. The inventory and guide let a reviewer reproduce the check. Keep the issue open pending approval, then route the change to the records owner and editor."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Pick the tool that helps with your next decision.",
+    "cards": [
+      {
+        "id": "holland-test",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland career interest test",
+        "description": "Explore which activities hold your attention before picking a job title.",
+        "purposeHint": "Use when the work is interesting but your direction is still open.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-test",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career planning and work style test",
+        "description": "Think through how you want work structured and what conditions matter.",
+        "purposeHint": "Use when you want to check your preferred way of working.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "career-compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "neutral",
+        "title": "Career comparison",
+        "description": "Put the next two jobs alongside each other and check the tasks each would give you.",
+        "purposeHint": "Use when a different pair is on your shortlist.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "interest-worksheet",
+        "badge": "Plan",
+        "meta": "Worksheet",
+        "tone": "accent",
+        "title": "Career interest worksheet",
+        "description": "Record one interview question and what would count as a useful answer.",
+        "purposeHint": "Use when you are ready to take an action and capture what you learn.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the two career profiles",
+    "profileLinks": [
+      {
+        "label": "Document Management Specialists",
+        "href": "/en/career/jobs/document-management-specialists"
+      },
+      {
+        "label": "Regulatory Affairs Specialists",
+        "href": "/en/career/jobs/regulatory-affairs-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay-components",
+      "question": "How should I compare pay for document management and regulatory specialist work?",
+      "answer": "Compare guaranteed hours and conversion-project pay with salaried submission support and any written additional-hours policy. Check which grade owns taxonomy or regulatory source reconciliation. Look for review of discrepant records or issue analyses beyond scanning and checklist transfer. Normalize the same city, level and contracted months before adding bonuses, benefits or an uncertain extension."
+    },
+    {
+      "id": "pay-level",
+      "question": "Can resolving more issues improve my grade?",
+      "answer": "Read the level descriptions for both teams. Raising throughput in a document queue is different from controlling a new taxonomy or validating access across departments. In the regulatory track, keeping an issue register is different from independently authoring a supported conclusion or representing the review team. Ask which responsibility changes the written grade and who reviews evidence for advancement."
+    },
+    {
+      "id": "pay-low-scope",
+      "question": "What offer looks attractive but teaches little about either job?",
+      "answer": "In records, a conversion role that only pushes files through a scanner may offer speed practice while classification, metadata and retention decisions stay elsewhere. In regulatory work, a role limited to collecting signatures can teach process scheduling while evidence comparison stays elsewhere. Ask to see a sanitized assignment the job completes from discovery through corrective review."
+    },
+    {
+      "id": "pay-compare",
+      "question": "How do I compare a migration contract with a permanent regulatory offer?",
+      "answer": "Compare within the same metro, excluding any hoped-for extension. Compute guaranteed pay for the contracted period and model an unpaid gap before the next assignment. Separately value commuting, benefits, holidays, scheduled overtime and the hours you can spend on career development. For the permanent offer, compare its time-off, incentive eligibility and any required training repayment."
+    },
+    {
+      "id": "ai-in-2026",
+      "question": "Where do software and AI fit in 2026?",
+      "answer": "A document library can display history and access-dependent results, and a comparison workflow can flag different text labels. An approved draft assistant can suggest neutral wording from material you are allowed to use. The specialists still trace the effective source, confirm the intended audience and send unresolved interpretation to a human reviewer. Library access grants and release decisions require authorized people."
+    },
+    {
+      "id": "transition",
+      "question": "Can a document control background lead to regulatory affairs?",
+      "answer": "Yes, when the new assignment uses your ability to recover evidence and verify the history. Add a demonstration of mapping one stated requirement to a precise source and responding to review comments. An issue log that records uncertainty and approval is stronger than a collection of immaculate file names. Compare regulatory operations and authoring paths against the work you want to own."
+    },
+    {
+      "id": "authority",
+      "question": "How would I tell this job from regulatory affairs management?",
+      "answer": "Look for who owns prioritization and team capacity across workstreams. A specialist can have independent responsibility for preparing or reviewing a portion of an evidence package, with defined escalation. A manager may coordinate resources and make recommendations across the whole package. The employer should be able to point to the decision and authority this job owns."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "wage-data",
+      "title": "May 2025 U.S. and state wage data",
+      "links": [
+        {
+          "label": "National wages, 15-1299.03",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.03",
+          "note": "Annual wage table, 10th through 90th percentile. Read the reported BLS category in the attribution."
+        },
+        {
+          "label": "National wages, 13-1041.07",
+          "href": "https://www.onetonline.org/link/localwages/13-1041.07",
+          "note": "Annual wage table, 10th through 90th percentile. Read the reported BLS category in the attribution."
+        },
+        {
+          "label": "CA median, 15-1299.03",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.03?st=CA",
+          "note": "State annual wage table, median column."
+        },
+        {
+          "label": "CA median, 13-1041.07",
+          "href": "https://www.onetonline.org/link/localwages/13-1041.07?st=CA",
+          "note": "State annual wage table, median column."
+        },
+        {
+          "label": "NY median, 15-1299.03",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.03?st=NY",
+          "note": "State annual wage table, median column."
+        },
+        {
+          "label": "NY median, 13-1041.07",
+          "href": "https://www.onetonline.org/link/localwages/13-1041.07?st=NY",
+          "note": "State annual wage table, median column."
+        },
+        {
+          "label": "BLS survey technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "May 2025 survey definitions, straight-time wages and excluded workers or compensation."
+        }
+      ]
+    },
+    {
+      "id": "occupation",
+      "title": "Occupations and development",
+      "links": [
+        {
+          "label": "O*NET Document Management Specialists",
+          "href": "https://www.onetonline.org/link/summary/15-1299.03",
+          "note": "Tasks, reported job titles and capture, retrieval and sharing scope."
+        },
+        {
+          "label": "O*NET Regulatory Affairs Specialists",
+          "href": "https://www.onetonline.org/link/summary/13-1041.07",
+          "note": "Submissions, internal audit and documentation duties."
+        },
+        {
+          "label": "RAPS RAC eligibility",
+          "href": "https://www.raps.org/certify-advance/credentials/rac.html?id=10009",
+          "note": "Eligibility and credential scope."
+        },
+        {
+          "label": "RAPS Regulatory Affairs Career Guide",
+          "href": "https://www.raps.org/career-and-resources/regulatory-affairs-career-guide.html",
+          "note": "Practical paths into regulatory work."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net costs and aid components."
+        }
+      ]
+    },
+    {
+      "id": "primary",
+      "title": "Original records and navigation references",
+      "links": [
+        {
+          "label": "NARA Universal ERM Requirements",
+          "href": "https://www.archives.gov/records-mgmt/policy/universalermrequirements",
+          "note": "Federal requirements, version 3 and six lifecycle areas."
+        },
+        {
+          "label": "California Archives Chapter 6",
+          "href": "https://www.sos.ca.gov/archives/records-management-and-appraisal/records-management-handbook/chapter-6",
+          "note": "State agency records schedule preparation."
+        },
+        {
+          "label": "New York state archives",
+          "href": "https://www.archives.nysed.gov/records/retention-schedules-local-government",
+          "note": "Local agency schedules and special disposition."
+        },
+        {
+          "label": "FDA eCTD references",
+          "href": "https://www.fda.gov/drugs/electronic-regulatory-submission-and-review/electronic-common-technical-document-ectd",
+          "note": "Versions and regulated scope."
+        },
+        {
+          "label": "FDA eCTD v4.0 guide",
+          "href": "https://www.fda.gov/media/179700/download",
+          "note": "June 2026 revision, PDF page 19 on reviewer navigation documents."
+        },
+        {
+          "label": "Microsoft SharePoint version history",
+          "href": "https://support.microsoft.com/en-us/office/view-the-version-history-of-an-item-or-file-in-a-list-or-library-53262060-5092-424d-a50b-c798b0ec32b1",
+          "note": "A version-history view for a list or library."
+        }
+      ]
+    },
+    {
+      "id": "fda-version-dates",
+      "title": "FDA document standards and scope",
+      "links": [
+        {
+          "label": "FDA eCTD version support and effective date",
+          "href": "https://www.fda.gov/drugs/electronic-regulatory-submission-and-review/electronic-common-technical-document-ectd",
+          "note": "Important Dates and Current Versions and Updates. Review the scope by application type."
+        },
+        {
+          "label": "FDA eCTD 4.0 conformance guidance",
+          "href": "https://www.fda.gov/media/179700/download#page=19",
+          "note": "PDF p. 19, section 3.1.1 on reviewer’s guides and original NDA, BLA and combination product application scope."
+        }
+      ]
+    }
+  ]
+}

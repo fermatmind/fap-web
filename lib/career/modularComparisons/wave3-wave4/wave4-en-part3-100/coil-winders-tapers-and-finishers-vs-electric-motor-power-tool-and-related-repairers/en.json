@@ -1,0 +1,576 @@
+{
+  "pairId": "coil-winders-tapers-and-finishers-vs-electric-motor-power-tool-and-related-repairers",
+  "locale": "en",
+  "title": "Coil Winders, Tapers, and Finishers vs. Electric Motor and Power Tool Repairers: Make the Winding or Restore the Equipment?",
+  "shortTitle": "Coil Winding vs. Motor Repair",
+  "description": "Compare coil production and electric motor repair through daily work, tools, training, pay and a paper-only motor record.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A motor arrives with an incomplete history. One person’s work centers on producing or finishing the coils that go into electrical equipment; another’s centers on identifying and addressing problems in equipment brought for repair. Explore coil winding if you like material specifications, machine production and consistent component records. Explore motor and power tool repair if you prefer tracing a reported problem through service information, parts and a repair record. Both can involve motors and hand tools, but a production component and a serviceable returned machine are different outputs.",
+    "roleA": {
+      "badgeTitle": "Coil Winders, Tapers, and Finishers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Coil winder; coil taper; coil finisher",
+      "keywords": "Wire, insulation, winding machines, work orders and production records"
+    },
+    "roleB": {
+      "badgeTitle": "Electric Motor and Power Tool Repairers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Electric motor repairer; power tool repairer",
+      "keywords": "Motor service, work orders, schematics, meters and repair records"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the actual work",
+    "interviewBoundaryQuestions": [
+      "For coil winding: will a beginner learn to read specifications and document finished components, or spend most assigned time handling material?",
+      "For motor repair: will a beginner learn to interpret service records and repair findings, and who reviews the work before return?"
+    ],
+    "riasecBoundaryNote": "Holland labels describe interests, not competence, electrical authorization or an employment prediction. RCI is the three highest values in each FermatMind interest vector; the separate interest code for each occupation is RC."
+  },
+  "topology": {
+    "title": "Two outputs around the same motor",
+    "summary": "The occupations can meet around a motor, but their responsibilities are not interchangeable. A specific employer defines work assignments, supervision and acceptance.",
+    "ariaLabel": "Three production steps, a shared record, and three repair-service steps",
+    "leftZoneTitle": "Coil production",
+    "leftSteps": [
+      {
+        "title": "Read the assignment",
+        "detail": "Review the work order and specifications for the component and materials. A name or number on a record is useful only when it identifies the correct item and revision."
+      },
+      {
+        "title": "Produce the component",
+        "detail": "The occupation includes tending wire-coiling machines and working with wire and insulation. Actual methods and authorization depend on the workplace and the assigned component."
+      },
+      {
+        "title": "Document the output",
+        "detail": "Record production information on the specified form and identify missing information for the person who can resolve it. A production note does not itself approve a repair."
+      }
+    ],
+    "centerZoneTitle": "Shared record",
+    "upperBridge": {
+      "title": "Identification",
+      "line1": "The motor and its winding information must be linked to the right record.",
+      "line2": "A blank or conflicting field is a question to resolve, not a value to invent."
+    },
+    "lowerBridge": {
+      "title": "Review and handoff",
+      "line1": "A production note and a service note answer different questions.",
+      "line2": "In the paper example a reviewer decides whether the combined record can be released."
+    },
+    "rightZoneTitle": "Motor and tool repair",
+    "rightSteps": [
+      {
+        "title": "Receive the reported issue",
+        "detail": "Match the equipment information, work order and reported concern. A customer description is a starting point, not a confirmed diagnosis."
+      },
+      {
+        "title": "Document the service question",
+        "detail": "Use relevant service information to identify what is known and what still needs an authorized assessment. The occupation includes inspection, diagnosis and repair in real workplaces."
+      },
+      {
+        "title": "Record and hand over",
+        "detail": "The repair record can include work required, parts used and labor time. Release of actual equipment follows the responsible organization’s own process."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences that affect the choice",
+    "summary": "The first four rows cover output, tools, working conditions and entry. Expand four more for responsibility, employers, pace and the trade-off that may change your decision.",
+    "roleAColumn": "Coil winding and finishing",
+    "roleBColumn": "Motor and tool repair",
+    "expandButtonLabel": "Show four more differences",
+    "collapseButtonLabel": "Hide four differences",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "A coil or wired component produced against an assigned work order, with production information recorded. Materials and specifications identify what the component is meant to be.",
+        "roleB": "A documented assessment and repair of a motor, power tool or related equipment, within the assigned work. The service record identifies the reported problem, work and parts rather than only the component produced.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "A wire-coiling machine, wire, insulation, pliers and wire scrapers appear in the occupational task description. A job may cover only part of that range.",
+        "roleB": "Service guides, schematic drawings, hand tools, ammeters and voltmeters appear in the occupational task description. The actual equipment and authorized tasks depend on the employer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working conditions and trade-offs",
+        "roleA": "Production work can mean repeated attention to similar specifications, materials and machine output. If repetition or documenting small differences feels draining, the precision may be a poor fit.",
+        "roleB": "Repair can involve heavy units, varied reported problems and time spent locating information before a repair is clear. If uncertainty or handling equipment is uncomfortable, the variety may not compensate.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and entry",
+        "roleA": "Investigate whether the employer offers supervised instruction in its machines, quality checks and records. A certificate may help demonstrate study, but the job’s own qualification and training requirements control the offer.",
+        "roleB": "Investigate training in electrical fundamentals, service documentation and supervised repair. A school course is not a substitute for the employer’s authorization or a guarantee that a beginner works independently.",
+        "defaultVisible": true
+      },
+      {
+        "id": "responsibility",
+        "dimension": "Responsibility and acceptance",
+        "roleA": "A production worker records and raises a discrepancy; the designated workplace authority determines acceptance or a specification change. A winding record is not a repair diagnosis.",
+        "roleB": "A repair worker documents observations and assigned work; diagnosis, customer approval and return may involve different people. A reported symptom alone is not proof of the failed part.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Where the work goes",
+        "roleA": "Look at manufacturers of electrical components and equipment, including workplaces producing coils for motors, generators or transformers. Ask which product and production stage the vacancy actually covers.",
+        "roleB": "Look at motor-service and power-tool repair businesses as well as maintenance employers. Ask whether the work is on customer equipment, the employer’s equipment or both.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-cycle",
+        "dimension": "Pace and scheduling",
+        "roleA": "Production follows the assigned orders, materials and equipment available at that workplace. Ask about shifts, changeovers, quality checks and what happens when an order is incomplete.",
+        "roleB": "A service workload depends on incoming equipment, parts and the scope of each repair. Ask about shop versus travel work, turnaround expectations and how delays affect paid hours.",
+        "defaultVisible": false
+      },
+      {
+        "id": "friction",
+        "dimension": "A reason to reconsider",
+        "roleA": "If you want a different problem every hour, repeated production checks may frustrate you. Ask when trainees get to read specifications and learn the finished component rather than only move material.",
+        "roleB": "If you dislike unresolved faults, incomplete histories or explaining an uncertain repair scope, do not choose service work solely for the higher national median. Ask who supports a beginner when a case is unclear.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One motor record, two different handoffs",
+    "summary": "The Department of Energy motor handbook discusses motor history and winding information as useful to repair decisions. The following is a paper simulation using one motor record; it does not describe an actual motor or prove a fault.",
+    "triggerLabel": "Public source: ",
+    "triggerBody": "The handbook’s motor-management material identifies motor history and winding information as relevant records for repair. For this exercise the shared record has a reported service concern but no confirmed fault, winding specification, authorized worker or verified equipment state.",
+    "triggerCaveat": "The handbook is background for the importance of records. It does not identify this simulated motor, its condition, its owner or an actual approval.",
+    "rows": [
+      {
+        "stage": "A: prepare the coil record",
+        "roleLabel": "Coil production",
+        "tone": "roleA",
+        "verifiedFacts": "The public handbook discusses motor history and winding information. The paper record has no supplied winding specification.",
+        "openGaps": "The winding specification, component identity and real production assignment are unknown.",
+        "actionAndApproval": "The simulated coil representative prepares a component-information note listing the missing winding specification and sends it to the simulated repair representative. No production or physical work is authorized."
+      },
+      {
+        "stage": "B: add the service record",
+        "roleLabel": "Motor repair",
+        "tone": "roleB",
+        "verifiedFacts": "The same paper record contains a reported concern but no confirmed diagnosis. The coil note identifies missing component information.",
+        "openGaps": "The actual motor condition, permitted work, authorized personnel and equipment state remain unknown.",
+        "actionAndApproval": "The simulated repair representative attaches the coil note, separates the reported concern from a diagnosis and prepares a service-information request for the simulated reviewer."
+      },
+      {
+        "stage": "Review and issue the paper record",
+        "roleLabel": "Simulated reviewer",
+        "tone": "roleA",
+        "verifiedFacts": "Both notes concern the same simulated motor record and distinguish available information from missing information.",
+        "openGaps": "No real reviewer, physical work, worker authorization or equipment state is established by the handbook.",
+        "actionAndApproval": "The simulated reviewer returns the record if its missing fields or boundaries are obscured, or approves the paper record as a request for information. Only after approval does a simulated coordinator issue it. The approval does not authorize equipment work."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Paper record accepted for issue",
+    "recoveryAcceptanceCriteria": "The record contains both distinct notes, identifies the same motor record, retains the unknown winding specification and unconfirmed concern, and records the simulated reviewer’s approval before the coordinator issues the request.",
+    "defenseLayerNote": "A paper approval is not permission to energize, open, wind, test or repair a real motor."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and business registration",
+    "summary": "Compare national employee wages first, then compare actual offers in the same place and at a similar experience level. Business registration and individual employee training are separate questions.",
+    "salaryHeading": "Read the whole wage distribution",
+    "salaryBody": "For 2025, U.S. national OEWS annual employee wages shown by O*NET at the 10th, 25th, 50th, 75th and 90th percentiles were $37,540, $42,050, $48,220, $58,770 and $63,300 for coil winders, tapers and finishers. For electric motor, power tool and related repairers they were $37,100, $45,190, $56,210, $69,090 and $85,200. The repair median is $7,990 higher, but these are overlapping distributions, not starting salaries or promises to an individual. Percentiles describe positions in the employee wage distribution, not grades or seniority levels.\n\nAn hourly employee offer, an employer’s training rate and a repair shop’s customer invoice are different amounts. An invoice must cover business costs and does not equal a technician’s take-home pay. Compare stated rates with realistic paid hours, overtime terms, benefits, travel, tools and time spent training. OEWS wages are employee estimates and do not include the overtime premium or benefits. Do not assume a piece-rate, commission or employer-paid course unless it appears in the specific offer.\n\nFor a five-year comparison, build one row per year for each route: expected hourly pay multiplied by plausible paid hours, less the individual’s tuition, fees, required tools and travel; then add the five annual estimates. Enter actual written training and wage terms where available and mark unknown amounts instead of presenting the result as a forecast. Compare offers in the same city and at the same experience level, and consider benefits separately. Ask which documented skills change the employer’s grade and whether the training leads to work on the core component or repair record.",
+    "certs": [
+      {
+        "name": "California electronic and appliance repair registration",
+        "officialScope": "California’s Bureau of Household Goods and Services provides information about electronic and appliance repair businesses within its regulated scope.",
+        "workplaceBoundary": "The bureau’s business rules do not by themselves establish that every coil factory, every industrial motor repair or every employee requires an individual registration.",
+        "verificationTips": "Identify the proposed business activity and equipment, then check the bureau’s current guidance and registration requirements for that activity.",
+        "officialLinks": [
+          {
+            "label": "California consumer guide to electronic and appliance repair",
+            "href": "https://bhgs.dca.ca.gov/consumers/ear.shtml"
+          }
+        ]
+      },
+      {
+        "name": "New York City electronics business license",
+        "officialScope": "New York City publishes licensing information for specified electronics businesses and activities.",
+        "workplaceBoundary": "A city business license is not a universal personal credential for a coil winder or every industrial motor repairer. The covered activity and location matter.",
+        "verificationTips": "Check the city’s current definition and the particular business activity before assuming the license applies.",
+        "officialLinks": [
+          {
+            "label": "NYC electronics license",
+            "href": "https://portal.311.nyc.gov/article/?kanumber=KA-02297"
+          }
+        ]
+      },
+      {
+        "name": "Texas manufacturing electrician-license exemption",
+        "officialScope": "Texas Department of Licensing and Regulation says authorized employees of electrical equipment manufacturers performing electrical work are exempt from state electrician licensing under its manufacturing example.",
+        "workplaceBoundary": "This is a state electrician-license exemption for specified employees and activities, not a blanket permission for all motor repair, public electrical work or every workplace.",
+        "verificationTips": "Identify the employer, actual activity and authorization, and check the Texas department’s current exemption details before relying on it.",
+        "officialLinks": [
+          {
+            "label": "Texas electrician license exemptions",
+            "href": "https://www.tdlr.texas.gov/electricians/exemptions.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check the offer and training route",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid time",
+        "question": "Which training hours, travel and interruptions are paid, and what is the expected weekly schedule?"
+      },
+      {
+        "label": "Training costs",
+        "question": "What tuition, tools or fees must I pay, and what instruction and supervision are included?"
+      },
+      {
+        "label": "Core work",
+        "question": "When will I learn to read a component specification or document a repair, and who reviews my work?"
+      },
+      {
+        "label": "Business scope",
+        "question": "If the role involves a repair business, who checks the registration or licensing rules for its actual activity and location?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare skills and conditions separately",
+    "summary": "Select the statements that matter to you. These prompts are not a score, a hiring decision or permission to work on equipment.",
+    "skillsHeading": "Skills to investigate",
+    "skillsOptions": [
+      {
+        "id": "specifications",
+        "track": "roleA",
+        "label": "Component specifications",
+        "summary": "You want to learn how a work order identifies the wire, insulation and component to be produced.",
+        "interviewQuestions": [
+          "How does a trainee learn to read the production specification?",
+          "Who checks a beginner’s record?"
+        ]
+      },
+      {
+        "id": "service-records",
+        "track": "roleB",
+        "label": "Service records",
+        "summary": "You want to connect a reported problem, equipment identity and service information without treating a report as a diagnosis.",
+        "interviewQuestions": [
+          "How are incomplete equipment histories handled?",
+          "Who reviews a new technician’s findings?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Clear handoffs",
+        "summary": "You can distinguish a known fact, a missing field and a decision that belongs to another person.",
+        "interviewQuestions": [
+          "How are missing specifications recorded?",
+          "Who can approve a change or release?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "repetition",
+        "label": "Repetition and variety",
+        "summary": "Compare the appeal of repeated component production with service work whose incoming problems can vary.",
+        "interviewQuestions": [
+          "What does a typical assigned order or service case cover?",
+          "How much of a new hire’s time is spent on the core task?"
+        ]
+      },
+      {
+        "id": "physical",
+        "label": "Equipment and physical demands",
+        "summary": "Ask about the size and weight of the actual units and the support available for handling them.",
+        "interviewQuestions": [
+          "What equipment does a beginner handle?",
+          "What lifting assistance is provided?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Hours and paid learning",
+        "summary": "A wage rate is only useful for planning when paired with paid hours, training costs and schedule expectations.",
+        "interviewQuestions": [
+          "What shifts and paid hours are expected?",
+          "Is training time paid and are tools provided?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does a new employee produce or document in the first month?",
+      "Who reviews the work and explains corrections?"
+    ],
+    "crossTrackNote": "Reading records and identifying missing information help in both tracks, but production and repair require different technical learning and workplace authorization.",
+    "offlinePrintHint": "Save or print your selected questions for an employer or training-provider conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: one motor, two records",
+    "summary": "Choose one paper-only track. Do not handle equipment or tools.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Shared paper record: ",
+    "factSummary": "The DOE motor guide says a past nonstandard repair can matter when a motor has failed repeatedly. Simulated record: motor record M-01; reported concern: performance problem; winding specification: not supplied; prior repair history: not supplied; actual fault: unknown; equipment state: unknown; authorized worker: unknown. Neither proves a defect. The simulated coil representative sends a component-information note to the simulated repair representative. The repair representative sends a service-information request and coil note to the simulated reviewer. The reviewer may return or approve the paper record; only after approval may a simulated coordinator issue it.",
+    "publicLinks": [
+      {
+        "label": "DOE motor handbook",
+        "href": "https://www.energy.gov/sites/default/files/2014/04/f15/amo_motors_handbook_web.pdf#page=57",
+        "note": "PDF page 57 provides motor-history and winding-record context. The M-01 record and the people in the exercise are simulated."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: component-information note",
+      "instruction": "Write the coil representative’s note for M-01. Identify the missing winding specification and prior history, identify the guide’s repeated-failure concern and pass the note to the repair representative. Do not supply a winding value or a production instruction."
+    },
+    "taskB": {
+      "title": "Track B: service-information request",
+      "instruction": "Receive the coil note for M-01 and write the repair representative’s request. Distinguish the reported concern from a diagnosis, carry the missing information and repeated-failure concern forward and send both notes to the reviewer. Do not propose a physical repair."
+    },
+    "rubricTitle": "Check your answer",
+    "rubricHeading": "Paper checklist",
+    "rubricPassRule": "Choose one track. Check both common items and both items for that track: four checks per track.",
+    "rubricItems": [
+      "Common: Identify M-01 as a simulated shared record and distinguish the handbook’s general record-keeping context from facts about this motor.",
+      "Common: Keep the actual fault, equipment state and authorized worker unknown; the simulated reviewer returns or approves the paper record and the coordinator issues it only after approval.",
+      "Track A: Identify the missing winding specification and prior repair history without inventing either.",
+      "Track A: Prepare a component-information note and send it to the repair representative, without prescribing physical work.",
+      "Track B: Treat the performance concern as a report, not a confirmed diagnosis, and carry the coil note’s missing fields forward.",
+      "Track B: Prepare a service-information request and send both notes to the reviewer, without prescribing physical work."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "M-01 is the shared simulated record. The DOE guide warns that past nonstandard repair can matter for repeated failures; it does not establish this motor’s condition. The winding specification and previous repair history are missing, so I would list both as requests rather than guess. I send this component-information note to the repair representative. The actual fault, equipment state and authorized worker remain unknown. The simulated reviewer may return or approve the combined paper record; only an approved record goes to the coordinator for issue.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "M-01 is the same simulated motor record. I attach the coil representative’s note and request its missing winding specification and prior repair history. The performance concern is a report, not a diagnosis; the actual fault, equipment state and authorized worker are unknown. DOE’s repeated-failure example supports asking about history, not a conclusion about this motor. I send both notes to the simulated reviewer, who can return or approve the paper request. The coordinator issues it only after approval."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use the tool that matches your question; you do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "Interest",
+        "tone": "roleA",
+        "title": "Explore work interests",
+        "description": "Use the Holland interest test when you are still choosing which kinds of work to investigate.",
+        "purposeHint": "Start here if the direction is unclear.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Reflect",
+        "meta": "Work style",
+        "tone": "roleB",
+        "title": "Consider work style",
+        "description": "Use the career planning and work style test to consider the work activities and conditions you want to explore.",
+        "purposeHint": "Choose this when work conditions are your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Another pair",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Compare two other occupations if neither of these tracks answers your question.",
+        "purposeHint": "Use it when you have another realistic option.",
+        "ctaLabel": "Choose careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "Next actions",
+        "tone": "accent",
+        "title": "Record your questions",
+        "description": "Collect the questions and actions you want to take to an employer or training provider.",
+        "purposeHint": "Use it when you are ready to follow up.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Coil Winders, Tapers, and Finishers",
+        "href": "/en/career/jobs/coil-winders-tapers-and-finishers"
+      },
+      {
+        "label": "Electric Motor and Power Tool Repairers",
+        "href": "/en/career/jobs/electric-motor-power-tool-and-related-repairers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the practical difference between the jobs?",
+      "answer": "Coil work centers on producing or finishing a component; repair centers on assessing and servicing equipment brought for work. Both can involve motors and records, and occupational tasks can overlap. Read the vacancy to see whether you will learn component specifications, service documentation or a mixture of assigned duties."
+    },
+    {
+      "id": "entry",
+      "question": "Can I enter either field without a college degree?",
+      "answer": "A college degree is not the only possible route, but the particular employer or training program sets its own entry requirements. Compare paid learning, supervision, electrical instruction, tools and fees. A course certificate alone does not establish that a person is authorized to perform a particular task."
+    },
+    {
+      "id": "pay",
+      "question": "How do pay and progression compare?",
+      "answer": "Start with an employee’s hourly pay and realistic paid hours, not a repair business’s customer invoice. Compare benefits, overtime terms and training costs separately. Ask which documented production, service-record or diagnostic responsibilities affect the employer’s grade and raises. Avoid a role that promises advancement but never teaches the core work. For two offers in the same city at similar experience, calculate annual paid hours and personal costs on the same basis before comparing."
+    },
+    {
+      "id": "license",
+      "question": "Does every worker need a repair-business license?",
+      "answer": "No universal personal-license rule follows from the business examples here. California’s bureau addresses certain electronic and appliance repair businesses, and New York City regulates specified electronics business activities. Neither example automatically covers every coil factory or industrial motor job. Check the actual activity, location and business status with the relevant authority. Texas separately describes a state electrician-license exemption for authorized employees of electrical equipment manufacturers performing electrical work; check the actual employer and activity rather than assuming every repair job qualifies."
+    },
+    {
+      "id": "conditions",
+      "question": "Which job is less physically demanding?",
+      "answer": "There is no supported universal ranking here. Motor repair may involve handling heavy units, while coil production may involve repeated attention to materials and machine work. Ask about the specific equipment, lifting assistance, posture, shift and assigned duties before judging the fit for your own circumstances."
+    },
+    {
+      "id": "ai",
+      "question": "Can AI replace these jobs in 2026?",
+      "answer": "A spreadsheet assistant can help organize or analyze structured records, but a generated summary must be checked against the source. A person must still decide whether the right equipment and record have been identified and whether a proposed conclusion is supported; a software output does not authorize work or establish equipment condition. The available material does not establish adoption rates or a percentage of either occupation that AI will replace."
+    },
+    {
+      "id": "switch",
+      "question": "Can a coil winder move into motor repair?",
+      "answer": "Component knowledge and careful records can be useful starting points, but they do not automatically confer repair competence or authorization. Investigate supervised training in service documentation and the employer’s actual repair scope. In the other direction, a repairer should ask how the production specification, materials and quality checks are taught."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupational tasks and U.S. wages",
+      "links": [
+        {
+          "label": "O*NET: Coil Winders, Tapers, and Finishers",
+          "href": "https://www.onetonline.org/link/summary/51-2021.00",
+          "note": "Occupational task descriptions for U.S. occupation 51-2021.00."
+        },
+        {
+          "label": "O*NET: Electric Motor, Power Tool, and Related Repairers",
+          "href": "https://www.onetonline.org/link/summary/49-2092.00",
+          "note": "Occupational task descriptions for U.S. occupation 49-2092.00."
+        },
+        {
+          "label": "O*NET: coil winder national wages",
+          "href": "https://www.onetonline.org/link/localwages/51-2021.00",
+          "note": "2025 national OEWS employee wage percentiles."
+        },
+        {
+          "label": "O*NET: motor repairer national wages",
+          "href": "https://www.onetonline.org/link/localwages/49-2092.00",
+          "note": "2025 national OEWS employee wage percentiles."
+        }
+      ]
+    },
+    {
+      "id": "licensing",
+      "title": "Business licensing examples",
+      "links": [
+        {
+          "label": "California electronic and appliance repair consumer guide",
+          "href": "https://bhgs.dca.ca.gov/consumers/ear.shtml",
+          "note": "Bureau guidance for covered activities; not a universal rule for industrial motors."
+        },
+        {
+          "label": "New York City electronics license",
+          "href": "https://portal.311.nyc.gov/article/?kanumber=KA-02297",
+          "note": "City business licensing information; verify the exact activity and current requirements."
+        },
+        {
+          "label": "Texas electrician license exemptions",
+          "href": "https://www.tdlr.texas.gov/electricians/exemptions.htm",
+          "note": "Manufacturing section: authorized employees of electrical equipment manufacturers; limited state electrician-license exemption."
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Motor record and software references",
+      "links": [
+        {
+          "label": "U.S. Department of Energy motor handbook",
+          "href": "https://www.energy.gov/sites/default/files/2014/04/f15/amo_motors_handbook_web.pdf#page=57",
+          "note": "PDF page 57: motor history and winding information as repair context; not proof of a particular fault."
+        },
+        {
+          "label": "Microsoft: answers to data analysis questions in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/get-direct-answers-to-your-data-analysis-questions",
+          "note": "Structured workbook analysis; does not establish occupational adoption or replacement."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper-only career portfolio",
+    "summary": "Choose one track and create four distinct records from free public sources. All work is on paper: do not energize, disassemble, wind, test or repair equipment. These records do not qualify or authorize anyone for electrical work.",
+    "tracks": [
+      {
+        "id": "coil",
+        "title": "Track A: coil production",
+        "badge": "Component work",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET coil occupation at https://www.onetonline.org/link/summary/51-2021.00. Make a one-page map connecting three listed tasks to their materials or records. Check that you distinguish the occupational description from permission to perform the tasks."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Using the same O*NET profile, prepare a material-and-tool vocabulary card for wire, insulation, a wire-coiling machine and pliers. Check that each term appears in the source and that the card explains what kind of occupational context it belongs to without giving operating instructions."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read Figure 2 and its description in https://patents.google.com/patent/US20190006901A1/en. Create a paper component-relationship card identifying coil 112 and stator tooth 114. Cite the source, identify it as a historical design, and explain one coil-specific specification the source does not provide for a real work order. Do not handle or build equipment."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the abstract of https://patents.google.com/patent/US5209414A/en and the coil tasks at https://www.onetonline.org/link/summary/51-2021.00. Prepare a three-row component evidence review: cite the described wire and spool relationship, cite one source-listed coil task, and mark as unsupported a claim that this patent proves a particular coil passed inspection. Include source locations and explain the unsupported judgment; do not wind or test a coil."
+          }
+        ]
+      },
+      {
+        "id": "repair",
+        "title": "Track B: motor and power tool repair",
+        "badge": "Service work",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET motor repair profile at https://www.onetonline.org/link/summary/49-2092.00. Make a one-page map of three listed service tasks and their associated records or information sources. Check that an occupational task description does not authorize a reader to perform the task."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the same O*NET profile to make a service vocabulary card for work orders, schematic drawings, ammeters and voltmeters. Check that each appears in the source and describe its place in the occupational record without providing measurement instructions."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read Figure 2 and its description in https://patents.google.com/patent/US20190006901A1/en. Create a paper equipment-context diagram identifying motor housing 102, stator assembly 104 and rotor assembly 108. Cite the source and label this a historical design, not a real repair or assembly record. Do not operate or assemble anything."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read PDF page 57 of https://www.energy.gov/sites/default/files/2014/04/f15/amo_motors_handbook_web.pdf#page=57 and the service tasks at https://www.onetonline.org/link/summary/49-2092.00. Make a paper service-information triage matrix for a simulated repair record: winding turns and slot pattern are documented, but wire size and previous repair history are absent. List the two recorded fields and two gaps, cite the DOE repair context, and write a question to the information owner before review. Keep actual values, cause and equipment state unknown; do not diagnose, disassemble, energize or repair anything."
+          }
+        ]
+      }
+    ]
+  }
+}

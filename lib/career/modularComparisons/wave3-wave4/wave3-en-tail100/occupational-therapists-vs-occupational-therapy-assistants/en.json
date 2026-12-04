@@ -1,0 +1,643 @@
+{
+  "pairId": "occupational-therapists-vs-occupational-therapy-assistants",
+  "locale": "en",
+  "title": "Occupational Therapists vs. Occupational Therapy Assistants: Who Reviews the Plan and Who Runs the Session?",
+  "description": "Compare U.S. OT and OTA responsibilities, training and pay through a five-minute handoff involving a kitchen task and two conflicting records.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A client can find the cup and plate when supplies are laid out but loses the sequence at home. The occupational therapist decides what the two settings tell the team about the plan. The occupational therapy assistant runs an assigned activity and records the conditions that help explain the difference.\n\nIf you want the responsibility of turning a client’s priorities, task demands and observations into a plan, look at OT training. If you want to work inside a plan and follow how someone responds over successive visits, look at OTA training. Both jobs can involve direct care, collaboration and precise writing. The practical comparison is how much of a week you spend assessing, treating and reviewing, and which conclusions you can make within the role.\n\nCompare settings before comparing titles. In a rehab unit, the team may need to understand where a morning self-care routine breaks down before discharge. In outpatient care, several visits may provide a clearer record of performance under the same conditions. In a school, occupational therapy addresses the student’s participation in the educational program when the team determines it is needed.",
+    "roleA": {
+      "badgeTitle": "Occupational Therapists",
+      "riasecLabel": "Holland SIR",
+      "aliases": "Occupational therapist (OT), school occupational therapist where assigned",
+      "keywords": "Occupational profile, activity analysis, plan of care, progress review"
+    },
+    "roleB": {
+      "badgeTitle": "Occupational Therapy Assistants",
+      "riasecLabel": "Holland SCR",
+      "aliases": "Occupational therapy assistant (OTA), certified occupational therapy assistant (COTA) where credentialed",
+      "keywords": "Delegated session, treatment note, cue level, supervision handoff"
+    },
+    "interviewBoundaryTitle": "Ask what you would own",
+    "interviewBoundaryQuestions": [
+      "In a new evaluation, which parts do I gather, interpret or sign, and when is that work reviewed?",
+      "Show me how a discrepancy between a planned task and a session actually reaches the OT when visits are booked back to back."
+    ],
+    "riasecBoundaryNote": "Holland codes describe work interests. Training, authorization and performance require separate evidence."
+  },
+  "topology": {
+    "title": "How a plan becomes a session record",
+    "summary": "Follow the same goal through two forms. A goal can look complete in the chart while its supporting observations still come from the wrong setup.",
+    "ariaLabel": "A left-to-right occupational therapy plan handoff with observations returned to the therapist.",
+    "leftZoneTitle": "Occupational Therapists",
+    "leftSteps": [
+      {
+        "title": "Understand the activity",
+        "detail": "Use the occupational profile to record what the client wants to do and where it matters."
+      },
+      {
+        "title": "Set the plan",
+        "detail": "Evaluate performance, select what to measure and document the scope of delegated work."
+      },
+      {
+        "title": "Review the evidence",
+        "detail": "Interpret comparable records and record any decision to retain or revise the plan."
+      }
+    ],
+    "centerZoneTitle": "Shared plan of care",
+    "upperBridge": {
+      "title": "Plan to session",
+      "line1": "Task, setup and cue definition",
+      "line2": "The OTA receives the current version."
+    },
+    "lowerBridge": {
+      "title": "Observation to review",
+      "line1": "Conditions, performance and questions",
+      "line2": "The OT receives evidence to interpret."
+    },
+    "rightZoneTitle": "Occupational Therapy Assistants",
+    "rightSteps": [
+      {
+        "title": "Check the assignment",
+        "detail": "Match the plan version, intended task and observation fields before the session."
+      },
+      {
+        "title": "Carry out delegated work",
+        "detail": "Record the activity and what happened, including setup or prompts."
+      },
+      {
+        "title": "Send the treatment note",
+        "detail": "Keep an unresolved observation open for the supervisor and retain the account of what was done."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What you would actually do",
+    "summary": "Weekly responsibilities vary by setting and delegation. Follow a real record from the first visit through delivery and review.",
+    "roleAColumn": "Occupational Therapists",
+    "roleBColumn": "Occupational Therapy Assistants",
+    "expandButtonLabel": "Show Training routes, Switching paths, Workweek tradeoffs",
+    "collapseButtonLabel": "Hide Training routes, Switching paths, Workweek tradeoffs",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Main work product",
+        "roleA": "Write the evaluation and plan of care. Connect the occupational profile to a baseline, the client’s own priority and a way to see change. At review, explain why the available observations do or do not support the conclusion.",
+        "roleB": "Carry out the assigned intervention and write a treatment note that preserves details the next worker can reproduce. Record the activity, setup, support and response. Where competent and delegated, gather assessment inputs for the therapist.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Use an occupational profile, electronic health record (EHR), task observation and assessment instruments selected for the setting. Keep a client-reported difficulty distinguishable from what was observed during an activity analysis.",
+        "roleB": "Work from the current plan, visit template and relevant activity materials. In mock records, distinguish which step the person completed from which step the team prepared. Approved equipment and supplies depend on the setting and assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "Where the work goes",
+        "roleA": "Hospitals and rehabilitation services may use OT records in discharge coordination for activities of daily living (ADLs). Outpatient clinics can link treatment to instrumental activities of daily living (IADLs), such as meal preparation. School OT connects to participation in school routines.",
+        "roleB": "Hospitals, clinics, skilled nursing settings and schools can use delegated sessions. Check which kinds of visits a new OTA carries, how the supervisor observes work and what happens when a client moves between settings.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Review and sign-off",
+        "roleA": "Interpret evaluation and reassessment findings and take responsibility for the OT plan under relevant rules. A supervising OT needs enough information to decide whether a new observation is comparable and whether treatment matches the current plan.",
+        "roleB": "Write and sign your own service record where required. Contribute delegated observations and carry out tasks within supervision. A session signature identifies who documents the service. It does not transfer independent evaluation responsibility.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "What can make the work hard",
+        "roleA": "Case review and meetings can compete with face-to-face appointments. Hospital rounds, school meetings or home visits can fragment the day. Ask how scheduling accounts for evaluation writing, supervision and coordination that do not fit into a treatment slot.",
+        "roleB": "Several visits can mean repeated equipment setup, activity demonstrations, standing or helping clients move under workplace procedures. Check how the site accommodates physical demands and who protects time to complete notes when clients are booked consecutively.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Training routes",
+        "roleA": "Entry-level OT education generally requires graduate study in occupational therapy, fieldwork and certification exam eligibility. Check tuition, prerequisites and placements before comparing a master’s and entry-level doctorate. Both can be valid routes to exam eligibility.",
+        "roleB": "Choose an accredited OTA route. BLS describes associate-level preparation and fieldwork for entry. NBCOT bases U.S. exam eligibility on graduating from an appropriate ACOTE-accredited OTA program. Compare how placement scheduling affects paid work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "Switching paths",
+        "roleA": "OT preparation can suit people drawn to the design and interpretation of therapy. Choose a job description that actually assigns evaluations, follow-up decisions and access to supervision or mentorship. Some openings split direct treatment and planning very differently.",
+        "roleB": "A credentialed OTA can bring direct care and documentation experience to further study. Becoming an OT still requires completing the OT education and registration or licensing sequence. Transfer credits and entry pathways are school-specific.",
+        "defaultVisible": false
+      },
+      {
+        "id": "workweek",
+        "dimension": "Workweek tradeoffs",
+        "roleA": "An evaluation-heavy job may reward reading a detailed chart, meeting families and writing an explanation that remains useful after discharge. School calendars, productivity rules and home visit travel matter as much as the advertised specialty.",
+        "roleB": "A treatment-heavy job may reward adapting your communication within the assigned plan and giving the OT precise feedback. Long strings of similar sessions can feel repetitive if supervision offers little time to talk through what happened.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When the worksheet and the home routine disagree",
+    "summary": "Consider a mock outpatient handoff after discharge. The problem is the evidence behind the team’s meal-prep goal, so both professionals need the same version before they can compare progress.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "The occupational profile says the client wants to assemble a snack with items in their usual cupboard. One old session worksheet lists a cup and plate already set out. A later note records a pause but omits whether the items started in the cupboard.",
+    "triggerCaveat": "The clinic assigns clinical plan review to the OT in this case. The OTA can write the session record and route gaps. The record review describes who does what and uses no real patient information.",
+    "rows": [
+      {
+        "stage": "Identify the reporting difference",
+        "roleLabel": "Occupational therapy assistant",
+        "tone": "roleB",
+        "verifiedFacts": "The earlier note explicitly uses laid-out supplies. The newer note records a pause and has a timestamp.",
+        "openGaps": "The starting setup on the later visit is unverified. Both notes describe performance under conditions that may differ.",
+        "actionAndApproval": "Preserve each observation, mark the omitted starting setup and send both notes with their dates to the supervising OT. Add any verified correction under the site’s amendment procedure."
+      },
+      {
+        "stage": "Interpret the comparison",
+        "roleLabel": "Occupational therapist",
+        "tone": "roleA",
+        "verifiedFacts": "The plan names a home-context goal. The two records differ in the level of detail about setup.",
+        "openGaps": "The reason for the pause and whether performance changed are open. A label such as independent needs the record that explains what assistance occurred.",
+        "actionAndApproval": "The OT checks whether the original records, their author or further assessment can resolve the gap. Record a plan decision only after interpreting the evidence. Send authorized changes with a clear start date and the measures to record."
+      },
+      {
+        "stage": "Confirm what staff use next",
+        "roleLabel": "OT and OTA",
+        "tone": "roleB",
+        "verifiedFacts": "The supervisor identifies the current version and which observation fields the next assigned visit uses.",
+        "openGaps": "Any new plan decision or separate approval remains open until recorded by its owner.",
+        "actionAndApproval": "The OTA acknowledges the current version and records new observations in those fields. The OT reviews the next comparable observation and records the follow-up decision."
+      }
+    ],
+    "recoveryAcceptanceTitle": "How to recognize a completed handoff",
+    "recoveryAcceptanceCriteria": "The outgoing note identifies the task, record dates and known setup. The receiving OT records whether the discrepancy changes what the team can conclude, and which plan version governs the next assigned visit. If the earlier setup stays unknown, keep it visible and start any new comparison from a prospectively documented baseline.",
+    "defenseLayerNote": "Reporting, plan approval and payment documentation can follow different rules. Medicare outpatient therapy documentation has distinct evaluation, plan, treatment and progress records. Use the state and workplace policy to verify who must review and sign your actual work."
+  },
+  "payAndCerts": {
+    "title": "U.S. earnings, licensure and education cost",
+    "summary": "The published annual series compare two employee occupations. Your work schedule and tuition timeline can change the amount you keep.",
+    "salaryHeading": "Two national May 2025 wage rows",
+    "salaryBody": "The upper end of OTA wages overlaps early OT wages, even though the OT median is $28,030 higher. BLS May 2025 OEWS national annual wages at the 10th, 25th, 50th, 75th and 90th percentiles are $71,690, $82,510, $100,330, $116,670 and $131,950 for OTs (29-1122). They are $51,490, $61,710, $72,300, $79,160 and $89,780 for OTAs (31-2011). Both are exact occupations in the same national period and annual U.S. dollars. The assistant row excludes aides. The difference measures group medians. OEWS covers employees and excludes self-employment, benefits and overtime premiums.\n\nA hospital may offer salaried or hourly employment. An outpatient or home-health opening can have different terms for paid visits, documentation, cancellations and travel. A school role can follow an academic calendar or an agency contract. A higher posted hourly rate can yield less guaranteed cash if the hours fluctuate or the employer pays only certain time. Work through a week with a canceled visit and a coordination meeting, then ask which entries receive pay under the written agreement.\n\nMake a five-year comparison from the same start month. Enter net tuition, prior coursework, fees, fieldwork travel, loan payments and the first month you expect to qualify for paid practice. An associate route can move paid entry earlier. Graduate study can move that income later and change the eventual choice of work. Compare two same-city offers by guarantee, included duties, paid travel, paid documentation, benefits and end dates. Keep education finance assumptions separate from the published wage numbers.",
+    "certs": [
+      {
+        "name": "ACOTE education and NBCOT certification",
+        "officialScope": "NBCOT has distinct OTR and COTA eligibility and examination routes. Its U.S. education route points applicants to the appropriate ACOTE-accredited program.",
+        "workplaceBoundary": "Exam eligibility, current certification and permission to practice in a state are three milestones. A credential may also affect an employer’s hiring criteria.",
+        "verificationTips": "Check program status for your cohort and list the steps between graduation and the first paid position.",
+        "officialLinks": [
+          {
+            "label": "NBCOT exam eligibility",
+            "href": "https://www.nbcot.org/get-certified/eligibility"
+          },
+          {
+            "label": "ACOTE program directory",
+            "href": "https://acoteonline.org/all-schools/"
+          }
+        ]
+      },
+      {
+        "name": "California practice and supervision",
+        "officialScope": "The California board describes assistant participation through delegated assessments and reported observations. The supervising OT interprets and integrates the information and supervises the work.",
+        "workplaceBoundary": "California requires co-signature on the supervised plan of care described in the board’s reassessment and discharge FAQ. Read the separate supervision documentation rule for employer practice.",
+        "verificationTips": "Check who reviews the observation, whose name belongs on each document and where supervision is recorded.",
+        "officialLinks": [
+          {
+            "label": "California Board supervision FAQ",
+            "href": "https://bot.ca.gov/forms_pubs/supervision_faqs.shtml"
+          },
+          {
+            "label": "California occupational therapy regulations",
+            "href": "https://bot.ca.gov/board_activity/laws_regs/cc_regulations.shtml"
+          }
+        ]
+      },
+      {
+        "name": "New York assistant credentials and assignments",
+        "officialScope": "New York Part 76 describes an authorized OTA practice under direction and supervision of an OT or licensed physician and lists contributions through delegated observations and assessments.",
+        "workplaceBoundary": "Supervision level considers the OTA’s experience, client complexity and setting. The employer’s review process must operate within the legal framework.",
+        "verificationTips": "Ask which person covers supervision for the role and how the organization handles that person’s absence.",
+        "officialLinks": [
+          {
+            "label": "New York Part 76",
+            "href": "https://www.op.nysed.gov/title8/regulations-commissioner-education/part-76"
+          },
+          {
+            "label": "New York supervision practice guidelines",
+            "href": "https://www.op.nysed.gov/professions/occupational-therapists/professional-practice/supervision"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check the offer terms",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Guaranteed cash",
+        "question": "What does a normal week pay when it includes cancellations and documentation outside visits?"
+      },
+      {
+        "label": "Schedules",
+        "question": "Which education or fieldwork dates could delay my first paid shift?"
+      },
+      {
+        "label": "Grade",
+        "question": "Which competencies and signed duties enter your leveling or promotion review?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Choose a skill to practice and a condition to verify",
+    "summary": "Compare what you are willing to learn with what you want from a week of work. You can be interested in therapy and still find a particular caseload or shift structure unsustainable.",
+    "skillsHeading": "Skills I want to practice",
+    "skillsOptions": [
+      {
+        "id": "interpret",
+        "track": "roleA",
+        "label": "Explain an evidence gap",
+        "summary": "Use two sample records with different activity setups. Identify which conclusion would require additional evidence and what detail makes the two results difficult to compare.",
+        "interviewQuestions": [
+          "What is the first evaluation or reassessment a new OT writes, and who reviews its reasoning?"
+        ]
+      },
+      {
+        "id": "goals",
+        "track": "roleA",
+        "label": "Link a goal to someone’s daily routine",
+        "summary": "Turn a broad statement about independence into an observable question about a task and its setting.",
+        "interviewQuestions": [
+          "How does the team document priorities raised by clients, caregivers or school staff?"
+        ]
+      },
+      {
+        "id": "observation",
+        "track": "roleB",
+        "label": "Report the help that was provided",
+        "summary": "Write three lines from a paper observation covering the starting setup, cue delivered and observable response. Practice removing explanations you cannot support.",
+        "interviewQuestions": [
+          "Can a candidate see a training example of the type of treatment note your OTAs write?"
+        ]
+      },
+      {
+        "id": "delegation",
+        "track": "roleB",
+        "label": "Close the feedback loop",
+        "summary": "Put a plan version, note date and question about a missing data point together. Keep the part answered by the OT separate from what you observed.",
+        "interviewQuestions": [
+          "When a supervisor is unavailable, how does the next session stay within the current plan?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions I can work with",
+    "conditionsOptions": [
+      {
+        "id": "reviews",
+        "track": "roleA",
+        "label": "Protect time for reassessment and supervision",
+        "summary": "Check how changes in the caseload affect the number of evaluations you can finish and when you can provide feedback.",
+        "interviewQuestions": [
+          "How much of last week’s roster was assigned to evaluation writing and staff review?"
+        ]
+      },
+      {
+        "id": "meetings",
+        "track": "roleA",
+        "label": "Work through cross-team decisions",
+        "summary": "Compare waiting for school or discharge meetings with a clinic that schedules smaller review conversations. Each setting distributes follow-up responsibility differently.",
+        "interviewQuestions": [
+          "Which meetings require the OT and how is that time included in workload?"
+        ]
+      },
+      {
+        "id": "load",
+        "track": "roleB",
+        "label": "Manage a day of assigned visits",
+        "summary": "Check the length of sessions, transitions, physical support expectations and the time available to close the note between visits.",
+        "interviewQuestions": [
+          "What does a full day’s schedule look like, including setup and notes?"
+        ]
+      },
+      {
+        "id": "support",
+        "track": "roleB",
+        "label": "Get usable supervision",
+        "summary": "Frequent work with the same client can produce valuable observations if the team has a way to discuss changes and get decisions back promptly.",
+        "interviewQuestions": [
+          "Who answers a scope question when the assigned OT is off site?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Choose a setting and bring one question about training, one about documentation and one about supervision."
+    ],
+    "crossTrackNote": "The skills help you identify interesting responsibilities. Use the conditions to decide whether a specific employer’s coverage and schedule would work for you.",
+    "offlinePrintHint": "Print your questions and compare two actual openings side by side."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes to review two visit records",
+    "summary": "Choose one track and write a paper note. The public references show the shape of the records. Use the supplied case for every decision and leave treatment changes for the assigned clinician.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "AOTA Occupational Profile template",
+        "href": "https://www.aota.org/-/media/corporate/files/practice/manage/documentation/aota-occupational-profile-template.pdf",
+        "note": "The form captures the client’s priorities and the context that supports or limits an activity."
+      },
+      {
+        "label": "CMS outpatient therapy documentation",
+        "href": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/bp102c15.PDF#page=187",
+        "note": "The treatment note section provides record categories such as date, activity and author. The exercise supplies its own delegation."
+      },
+      {
+        "label": "AOTA template fields and examples",
+        "href": "https://blog.aota.org/optimizing-client-care-with-the-aota-occupational-profile-template",
+        "note": "AOTA lists the template's priorities, activity and context fields."
+      }
+    ],
+    "factSummaryHeading": "Paper inputs: ",
+    "factSummary": "Case H-4 concerns preparing a snack. The occupational profile says the client prioritizes finding a cup and plate in the usual cupboard. Plan v3 asks staff to observe four cupboard-start attempts, with one verbal cue allowed per attempt, and to record cue count. It is the active plan.\n\nThe March 8 treatment note reports two completed sequences in two attempts with supplies laid out. It leaves the verbal-cue field blank. There is no cupboard-start record. \n\nThe OTA authored the note. The supervising OT reviews comparisons and approves plan changes.",
+    "taskA": {
+      "title": "Track A — Write the therapist’s review",
+      "instruction": "Read for one minute, write for three and check for one. Summarize the priority, the plan and the observed result. State what evidence is missing, who owns the plan and what makes the next comparison interpretable."
+    },
+    "taskB": {
+      "title": "Track B — Write the assistant’s addendum request",
+      "instruction": "Read for one minute, write for three and check for one. Preserve the March 8 result, mark the blank field, send the discrepancy to the OT and name who decides whether the current plan changes."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track and meet both common checks and both checks for your track.",
+    "rubricItems": [
+      "Common: Identify v3 as active and distinguish the March 8 setup from the planned setup.",
+      "Common: Name both the missing cupboard record and missing cue count, leaving plan approval with the OT.",
+      "Track A: Tie the missing comparison to the client’s cupboard priority.",
+      "Track A: State what comparable evidence the OT needs to review.",
+      "Track B: Preserve the two-of-two result and date on the original note.",
+      "Track B: Send the question to the OT while leaving the active plan unchanged."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "H-4 prioritizes finding the cup and plate from the usual cupboard. Active v3 asks for four cupboard-start attempts with at most one verbal cue per attempt and recorded cue counts. March 8 shows two of two with supplies laid out. It records neither a cue count nor any cupboard-start attempt. I would review evidence from the documented cupboard setup with the specified counts before comparing progress. The supervising OT decides and records any change to v3.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Keep the March 8 entry with two of two completed sequences and supplies laid out. Active v3 uses a cupboard start, and we have no record of that setup. The cue field is blank, so no cue count can be inferred. As the OTA, I would send the recorded setup and both gaps to the supervising OT. Preserve the original note and leave v3 active. The supervising OT interprets the comparison and approves any plan change."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build four weeks of documentation samples",
+    "summary": "Use public forms and invented records only. Add a short evidence key to every deliverable so someone can verify its date, author, status and source.",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "Occupational therapist track",
+        "badge": "Evaluation and review",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the AOTA template to write a completed profile for a mock library volunteer. Record a meaningful task, context, barrier and a first question you would need to investigate."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the O*NET OT evaluation duties and CMS evaluation categories to draft a one-page comparison of two mock visits. Mark how each setup differs and circle any unsupported inference."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the California and New York supervision documents to make a two-column delegation record for a proposed observation. Label what can be assigned and what the reviewer must interpret."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the CMS evaluation and progress sections to build a plan-to-review index. Connect each mock observation to its version and show what still prevents a conclusion."
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "Occupational therapy assistant track",
+        "badge": "Session evidence and escalation",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the CMS treatment note categories to complete two paper session records. Date and identify the author on both. Use different setups and describe them in fields someone else could compare."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use California’s board FAQ to write a delegated-observation handoff. Mark the reviewer, return date and which part of the observation the assistant recorded."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use New York’s supervision guideline to produce a question log for a mock supervisor who covers two sites. Label two evidence gaps and show which one requires a review before the next assigned task."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the CMS distinction between daily treatment and progress notes to make an evidence packet for an OT. Index three visit dates, a changed activity context and a pending interpretation request."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Pick the tool that answers your next question, whether it is about type of work, a different pairing or one employer’s actual schedule.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Review six RIASEC work interests and the three-letter code.",
+        "purposeHint": "Use this when deciding which work activities to sample.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use this when deciding what work arrangement you would accept.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two job profiles side by side",
+        "description": "Compare two U.S. career profiles by duties and work preferences.",
+        "purposeHint": "Use this when a different role enters your shortlist.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your next action",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Prepare for a structured interview",
+        "description": "Record the job conditions and questions you want to verify.",
+        "purposeHint": "Use this when you have a placement, school or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read both career profiles",
+    "profileLinks": [
+      {
+        "label": "Occupational Therapists",
+        "href": "/en/career/jobs/occupational-therapists"
+      },
+      {
+        "label": "Occupational Therapy Assistants",
+        "href": "/en/career/jobs/occupational-therapy-assistants"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between an OT and an OTA?",
+      "answer": "Ask who evaluates and who carries out delegated treatment. The OT is responsible for interpreting the evaluation and directing the plan. The OTA contributes observations and delivers assigned work under supervision. A therapist can also deliver treatment directly. Compare actual evaluation time, assigned sessions and supervision responsibilities when two postings look almost identical."
+    },
+    {
+      "id": "evaluation",
+      "question": "Can an OTA help with an occupational therapy evaluation?",
+      "answer": "Yes, a qualified OTA can contribute delegated information under the governing supervision rules. For example, both California and New York allow contributions such as gathering data and reporting observations. California’s board distinguishes contributing from evaluating independently. Look at what the supervisor authorizes, what the worker has demonstrated competence to do and what record requires the OT’s interpretation."
+    },
+    {
+      "id": "setting",
+      "question": "Do these jobs feel the same in outpatient care and at school?",
+      "answer": "No. A school role focuses on access and participation in the educational program. An outpatient role might examine a goal the client wants to achieve in a home or work setting. Compare whether you would spend the week moving among classrooms, running clinic visits or coordinating with another department."
+    },
+    {
+      "id": "bridge",
+      "question": "Does OTA experience qualify someone to work as an OT?",
+      "answer": "OTA practice builds directly relevant experience, and OT licensure has its own qualification route. Before committing to a bridge or graduate program, verify accepted transfer credit, fieldwork timing, certification eligibility and how you would work during school. Ask for a term-by-term education and cash timeline rather than an advertised time to finish."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare OT and OTA offers?",
+      "answer": "A higher posted hourly rate can buy less guaranteed time. Put base, visit pay, premiums and reimbursements into separate columns. Ask whether independently owned evaluations or delegated caseload responsibility counts in promotion or pay grading. Request a first-month assignment list to identify a posting concentrated in room setup, transport or copied documentation instead of the core clinical work promised. Normalize both offers by city, hours, cancellations, paid documentation, benefits and travel."
+    },
+    {
+      "id": "ai",
+      "question": "What can documentation software or AI assist with in 2026?",
+      "answer": "Approved software can organize an existing record or summarize a permitted document. Microsoft documents summary generation in Word. On an OT record, the OT must review whether the evidence supports a different plan. The OTA verifies the assigned visit details and assistance actually observed. A fluent summary can erase a cue or turn an unknown into a result. Follow the employer’s data access and review rules."
+    },
+    {
+      "id": "aide",
+      "question": "Is an OTA the same as an occupational therapy aide?",
+      "answer": "The titles lead to different kinds of work. OTA is a trained occupational therapy role with supervised assignments. Aides support service delivery under different training and delegation boundaries. The BLS handbook combines the occupations for its article but reports their wages separately. Read the title, listed credential, direct duties and who supervises them before using pay data."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "U.S. occupations and wages",
+      "links": [
+        {
+          "label": "BLS Occupational Therapists",
+          "href": "https://www.bls.gov/ooh/healthcare/occupational-therapists.htm"
+        },
+        {
+          "label": "BLS Occupational Therapy Assistants and Aides",
+          "href": "https://www.bls.gov/ooh/healthcare/occupational-therapy-assistants-and-aides.htm"
+        },
+        {
+          "label": "O*NET OT tasks and tools",
+          "href": "https://www.onetonline.org/link/summary/29-1122.00#Tasks"
+        },
+        {
+          "label": "O*NET OTA tasks and tools",
+          "href": "https://www.onetonline.org/link/summary/31-2011.00#Tasks"
+        },
+        {
+          "label": "BLS May 2025 national profiles",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm"
+        },
+        {
+          "label": "BLS wage definitions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        },
+        {
+          "label": "BLS percentile explanation",
+          "href": "https://www.bls.gov/oes/oes_perc.htm"
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "title": "Credentials, supervision and training",
+      "links": [
+        {
+          "label": "California Board supervision FAQ",
+          "href": "https://bot.ca.gov/forms_pubs/supervision_faqs.shtml"
+        },
+        {
+          "label": "California occupational therapy regulations",
+          "href": "https://bot.ca.gov/board_activity/laws_regs/cc_regulations.shtml"
+        },
+        {
+          "label": "New York Part 76",
+          "href": "https://www.op.nysed.gov/title8/regulations-commissioner-education/part-76"
+        },
+        {
+          "label": "New York supervision practice guidelines",
+          "href": "https://www.op.nysed.gov/professions/occupational-therapists/professional-practice/supervision"
+        },
+        {
+          "label": "NBCOT exam eligibility",
+          "href": "https://www.nbcot.org/get-certified/eligibility"
+        },
+        {
+          "label": "ACOTE program directory",
+          "href": "https://acoteonline.org/all-schools/"
+        },
+        {
+          "label": "AOTA career routes and scope",
+          "href": "https://www.aota.org/career/become-an-ot-ota/"
+        },
+        {
+          "label": "Federal Student Aid aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Public documentation examples and software",
+      "links": [
+        {
+          "label": "AOTA Occupational Profile template, first page",
+          "href": "https://www.aota.org/-/media/corporate/files/practice/manage/documentation/aota-occupational-profile-template.pdf"
+        },
+        {
+          "label": "AOTA template and use notes",
+          "href": "https://www.aota.org/practice/practice-essentials/documentation/improve-your-documentation-with-aotas-updated-occupational-profile-template/"
+        },
+        {
+          "label": "CMS Medicare Benefit Policy Manual, Chapter 15 §220.3",
+          "href": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/bp102c15.PDF#page=187"
+        },
+        {
+          "label": "IDEA definition of related services",
+          "href": "https://sites.ed.gov/idea/regs/b/a/300.34"
+        },
+        {
+          "label": "Microsoft Copilot in Word summaries",
+          "href": "https://support.microsoft.com/en-us/word/copilot/create-a-summary-of-your-document-with-copilot-in-word"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,604 @@
+{
+  "pairId": "blockchain-engineers-vs-information-security-engineers",
+  "locale": "en",
+  "title": "Blockchain Engineers vs. Information Security Engineers: Own the Shared Record or the Access Rules?",
+  "shortTitle": "Blockchain Engineers vs. Information Security Engineers",
+  "description": "Compare blockchain and information security engineering through ledger design, identity controls, release evidence and how U.S. employers price the work.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Two rental companies should see that a tool came back. Only one should see the customer’s signed receipt. The blockchain engineer defines what the partners can verify on the shared ledger and proves that an update reached the expected state. The information security engineer turns the receipt’s access rule into a control that can be checked and maintained. Both might write code in the same repository. Look for ownership of ledger behavior if you want the first job, or ownership of access and audit evidence across systems if you want the second.",
+    "roleA": {
+      "badgeTitle": "Blockchain Engineers",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Ledger platform engineer or blockchain integration engineer are useful search terms",
+      "keywords": "Shared data, commit events, integration and release evidence"
+    },
+    "roleB": {
+      "badgeTitle": "Information Security Engineers",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Security engineer or IAM engineer are useful search terms for relevant assignments",
+      "keywords": "Access controls, change evidence, risk review and restoration"
+    },
+    "interviewBoundaryTitle": "Which evidence would I own?",
+    "interviewBoundaryQuestions": [
+      "Would I have to reconcile a partner’s receipt status to a committed ledger event or deliver the test evidence for the partner access policy?",
+      "If the same feature needs a change to IAM and chaincode, who approves each change and who gets called if it fails?"
+    ],
+    "riasecBoundaryNote": "FermatMind’s Holland badges rank the three highest interest dimensions in each profile. Use them to identify activities to try. Verify preparation, performance and authorization separately."
+  },
+  "topology": {
+    "title": "One receipt, two engineering handoffs",
+    "summary": "Start with what a business partner actually needs to verify. The ledger team can specify the shared state and receipt reference. The security team can specify which identities may read the separate attachment, how access is recorded, and which unresolved gaps block a release decision.",
+    "ariaLabel": "Work passes between Blockchain Engineers and Information Security Engineers.",
+    "leftZoneTitle": "Blockchain Engineers",
+    "leftSteps": [
+      {
+        "title": "Model shared state",
+        "detail": "Agree fields and ownership."
+      },
+      {
+        "title": "Link commit evidence",
+        "detail": "Confirm the expected business state."
+      },
+      {
+        "title": "Submit the change",
+        "detail": "Describe compatibility and open gaps."
+      }
+    ],
+    "centerZoneTitle": "Partner receipt",
+    "upperBridge": {
+      "title": "Ledger to security",
+      "line1": "Field and storage map",
+      "line2": "Expected reader roles"
+    },
+    "lowerBridge": {
+      "title": "Security to ledger",
+      "line1": "Control acceptance record",
+      "line2": "Open exception or follow-up"
+    },
+    "rightZoneTitle": "Information Security Engineers",
+    "rightSteps": [
+      {
+        "title": "Map access",
+        "detail": "Document expected reader roles."
+      },
+      {
+        "title": "Check the evidence",
+        "detail": "Record allowed and denied cases."
+      },
+      {
+        "title": "Route unresolved risk",
+        "detail": "Send an exception to its owner."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Where the two engineering jobs diverge",
+    "summary": "Compare the component under your care and the evidence another team needs from you. Product and integration work can share a repository with security engineering, even where ownership and approval live in different teams.",
+    "roleAColumn": "Blockchain Engineers",
+    "roleBColumn": "Information Security Engineers",
+    "expandButtonLabel": "Show Day-to-day tools, Entry and mobility (2 more)",
+    "collapseButtonLabel": "Hide 2 extra dimensions",
+    "rows": [
+      {
+        "id": "work-1",
+        "dimension": "Shared ledger product",
+        "roleA": "At an enterprise ledger team, turn a transaction requirement into a chaincode behavior, describe the endorsement policy, and check that the expected commit state appears. A partner can act on the returned status only if the application has tied it to the agreed state.",
+        "roleB": "At a product security team, map who can read, write or administer each resource and set an audit requirement for changes. The change record should show the control actually reviewed and how it relates to the customer data or tenant boundary.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-2",
+        "dimension": "Partner and cloud integration",
+        "roleA": "At a systems integrator, define how partner applications record and consume shared events. Keep an interface contract, record compatibility constraints and show how the system reports an unresolved write when a downstream viewer expects a result.",
+        "roleB": "At a cloud security or identity and access management (IAM) team, align identity policies across service boundaries. Keep an access matrix with business owner, role and permitted operation, then tie changes to a verification record another team can read.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-3",
+        "dimension": "Release and recovery evidence",
+        "roleA": "Show what schema or behavior changed and which versions partners can support. In a release review distinguish submission, successful commit and downstream availability. When a partner sees stale data, record the affected state and ownership before proposing a revision.",
+        "roleB": "Show which controls were verified, what evidence is missing and whether a risk owner needs to decide an exception. A service turning green cannot close an access review by itself. Protect the verification record so the people reviewing it can see the limits.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-4",
+        "dimension": "Signoff and handoff",
+        "roleA": "An engineering lead or designated release owner approves the version going out under the organization’s policy. The developer prepares the evidence. A release coordinator or another authorized operator may perform the rollout, especially where partner approval is separate.",
+        "roleB": "A data owner or designated risk owner can decide who may read a resource or accept a documented exception. The engineer prepares the control and evidence and may implement approved changes under delegated access. Splitting these acts makes each decision auditable.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-5",
+        "dimension": "Work conditions and tradeoffs",
+        "roleA": "A partner integration can leave you at a desk waiting for another team’s schema decision or on a call outside your normal hours. A product role may put a shared contract under intense review. Check who handles unresolved rollout tickets and how shared after-hours work is scheduled.",
+        "roleB": "An access review can require repeated negotiation with teams on a deadline. A security engineer can have quiet design time alongside interruptions for time-sensitive escalations. Check the response rotation and whether somebody else covers routine queues during project design work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-6",
+        "dimension": "Day-to-day tools",
+        "roleA": "Hyperledger Fabric documentation gives an example of endorsement and commit events with distinct meanings. An interface diagram, a code review in GitHub and release evidence tied to the change help explain the same result to engineering and operations.",
+        "roleB": "NIST CSF 2.0 is a vocabulary for outcomes and governance. Pair it with a reviewable IAM matrix, sanitized access records and a case tracker. The framework helps organize scope, while the work artifacts show whether the control evidence answers it.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-7",
+        "dimension": "Entry and mobility",
+        "roleA": "Software development, data model review and disciplined change records transfer to ledger work. If a vacancy mostly covers a conventional API, ask where the distributed-system decisions live. A portfolio can make an honest distinction between reading a public specification and operating a shared system.",
+        "roleB": "Cloud operations, endpoint engineering and software development can supply evidence of designing access with clear owners. An IAM team and an application security team may value different exercises. Ask what control you would first help design and how a senior engineer reviews your work.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A verifiable return with a restricted receipt",
+    "summary": "In this rental example, both partner companies need a shared return status for a tool. A signed customer attachment belongs in a separately controlled store. The two teams review their evidence side by side for the same release.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "The draft interface lists a receipt status and attachment reference in one business record. The product owner asks which fields can be verified by both partners and what will remain verifiable when the attachment is removed under the retention decision.",
+    "triggerCaveat": "This is a desk example with synthetic records. The asset assignment, retention decision and permissions are supplied by the example’s owners.",
+    "rows": [
+      {
+        "stage": "Shared return status",
+        "roleLabel": "Blockchain Engineers",
+        "tone": "roleA",
+        "verifiedFacts": "Both partners need the rental ID and returned status. The schema review records those fields.",
+        "openGaps": "The final version of the shared record still needs a review against the approved design.",
+        "actionAndApproval": "The ledger engineer submits the version and tests. The release owner authorizes deployment, after which the release operator records the change."
+      },
+      {
+        "stage": "Attachment verification",
+        "roleLabel": "Information Security Engineers",
+        "tone": "roleB",
+        "verifiedFacts": "The data owner approves access only for the authorized staff at the originating partner.",
+        "openGaps": "Removal evidence after the approved retention step is still pending.",
+        "actionAndApproval": "The security engineer reviews the access evidence. The authorized custodian acts against the approval and records the result."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What the reviewer needs to see",
+    "recoveryAcceptanceCriteria": "Both partners can verify the return status against the same record. The access record confirms the intended attachment permissions before removal, and the authorized custodian records the approved removal followed by new access results. Open evidence gaps stay visible to the data and release owners.",
+    "defenseLayerNote": "The ledger status and the restricted attachment serve different purposes. A shared receipt reference is useful for reconciliation when the separate control record makes its owner and retention decision clear."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and authority",
+    "summary": "A ledger platform opening and a cloud security opening can reach the same national classification from different employers. Compare what the company guarantees and the responsibilities that come with its level.",
+    "salaryHeading": "Wages and the cost of getting in",
+    "salaryBody": "The published median is in six figures, and the same wage row also contains a 10th percentile below $60,000. Both specialties map to the same May 2025 U.S. BLS Occupational Employment and Wage Statistics (OEWS) group, Computer Occupations, All Other (15-1299). Its 10th, 25th, 50th, 75th and 90th annual percentiles are $55,940, $79,370, $116,580, $157,500, $188,470. The gap between the low and high percentiles describes dispersion across the parent group. There are no two sets of figures to subtract. The same parent-group median is California $134,440 and New York $116,990. OEWS covers wage and salary employment and measures straight-time gross wages. It excludes overtime premiums, shift differentials and employer benefit costs.\n\nAt a software vendor, the ledger offer may pair base salary with a performance bonus and an equity grant. Price the cash separately from a vesting schedule or deferred award. At a security engineering team, compare base, bonus eligibility and any written terms for incident coverage. A role with authority over a cross-company integration has different scope from a title assigned to one connector. A role maintaining security policies for several platforms may be evaluated differently from one implementing a single approved policy. Leveling follows the employer’s rubric and compensation plan.\n\nFor a five-year entry budget, put net tuition after grants and lost earnings on the software or security degree path. Compare those costs with income and employer support on a paid software or IT route. Keep loans in a separate cash-flow line. Compare annual guaranteed cash, signing conditions, benefits and plausible work hours in the same labor market. List equity separately by vesting date and liquidity, and model an on-call allowance only when the offer says how it is paid.",
+    "certs": [
+      {
+        "name": "Company release and access authority",
+        "officialScope": "NIST CSF 2.0’s Govern function gives organizations a structure for communicating responsibilities and risk. GitHub required checks and review rules can constrain a repository change.",
+        "workplaceBoundary": "The assigned product owner authorizes a release, while the appropriate security or data owner can have a separate decision. Repository rights are narrower than organization-wide risk authority.",
+        "verificationTips": "Ask for the written path from code review to release, and from evidence review to exception approval.",
+        "officialLinks": [
+          {
+            "label": "NIST CSF 2.0",
+            "href": "https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20",
+            "note": "February 2024 outcome framework. Govern and Protect support role and evidence discussion."
+          },
+          {
+            "label": "GitHub protected branches",
+            "href": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
+            "note": "Required reviews and status checks. These protect a repository boundary."
+          }
+        ]
+      },
+      {
+        "name": "Training and employer screening",
+        "officialScope": "Public Fabric docs and the NIST outcome framework describe work. The O*NET profiles describe preparation and tasks.",
+        "workplaceBoundary": "These resources can support a work sample. Access to a partner network or an employer’s IAM tools follows its own policy.",
+        "verificationTips": "Look at the job’s degree and experience criteria and find out which controls the first role is allowed to change under review.",
+        "officialLinks": [
+          {
+            "label": "Hyperledger Fabric documentation · Transaction Flow",
+            "href": "https://hyperledger-fabric.readthedocs.io/en/latest/txflow.html",
+            "note": "Endorsement policy and commit event have different purposes."
+          },
+          {
+            "label": "NIST CSF 2.0",
+            "href": "https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20",
+            "note": "February 2024 outcome framework. Govern and Protect support role and evidence discussion."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Read the written terms",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Does the level cover one integration or a shared service with several owners?"
+      },
+      {
+        "label": "Coverage",
+        "question": "Who shares incident duty and how does the written plan compensate it?"
+      },
+      {
+        "label": "Grant",
+        "question": "What vests in the first year, and what has to happen before it can be sold?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build two portfolios without touching a live system",
+    "summary": "Use free public specifications and the supplied concept of a shared business receipt. Produce artifacts somebody else can review on paper, with synthetic data throughout.",
+    "tracks": [
+      {
+        "id": "portfolio-a",
+        "title": "Blockchain Engineers",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the Fabric Transaction Flow example. Sketch the business record and its separate attachment, then mark which service owns each field. Pass when a reviewer can assign every field to one storage decision."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a status glossary from the same guide. Give four labels distinct meanings and add one sentence describing the evidence needed before the caller treats the status as final."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a compatibility note for two synthetic API versions using the Fabric example as the business model. State which fields survive the change and identify a consumer that needs reassessment."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use GitHub’s protected-branch documentation to propose a paper release checklist. Link each of three acceptance checks to a synthetic evidence ID and identify where release approval is recorded."
+          }
+        ]
+      },
+      {
+        "id": "portfolio-b",
+        "title": "Information Security Engineers",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the CSF 2.0 overview and draw an accountability map for three identities. Define the resource owner, control implementer and exception decision-maker in separate rows."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a data-handling inventory for two synthetic resources under the CSF Protect function. Mark access purpose, expected users and a record that would show review of each decision."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use GitHub’s protected-branch documentation to write an evidence index. Record which of three example receipts demonstrates a review or status check, and identify a claim the artifacts cannot support."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build a renewal decision memo using CSF Govern. Set an owner, a due date and a distinct follow-up action for each open condition. A reviewer should be able to tell who can approve closure."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the engineering problem from the job conditions",
+    "summary": "Mark one skill you want to practice and separately check which work conditions you can take on. You can enjoy tracing a shared record and still need a predictable calendar. You can enjoy access design and prefer a role with a separate response team.",
+    "skillsHeading": "Which skills would you like to develop?",
+    "skillsOptions": [
+      {
+        "id": "item-0-1",
+        "track": "roleA",
+        "label": "Trace a ledger state",
+        "summary": "Explain where a partner would look for confirmation and why a submitted change and a verified return belong in different columns.",
+        "interviewQuestions": [
+          "Who would review my first end-to-end trace?"
+        ]
+      },
+      {
+        "id": "item-0-2",
+        "track": "roleB",
+        "label": "Review an access decision",
+        "summary": "Write a clear expected reader, evidence source and owner for two resource types.",
+        "interviewQuestions": [
+          "Would I help design a control or chiefly gather evidence after somebody else changes it?"
+        ]
+      },
+      {
+        "id": "item-0-3",
+        "track": "roleA",
+        "label": "Explain compatibility",
+        "summary": "Write a change note another team can use to decide whether its client needs an update.",
+        "interviewQuestions": [
+          "Can a new engineer participate in a partner design review?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Which conditions can you take on?",
+    "conditionsOptions": [
+      {
+        "id": "item-1-1",
+        "track": "roleA",
+        "label": "Release window",
+        "summary": "Coordinate a change whose availability depends on another company’s team and schedule.",
+        "interviewQuestions": [
+          "Which recurring meetings and after-hours windows are expected?"
+        ]
+      },
+      {
+        "id": "item-1-2",
+        "track": "roleB",
+        "label": "Decision friction",
+        "summary": "Discuss an unmet condition with a delivery manager who still wants to proceed.",
+        "interviewQuestions": [
+          "Who breaks the tie when an exception is overdue?"
+        ]
+      },
+      {
+        "id": "item-1-3",
+        "track": "roleB",
+        "label": "Coverage handoff",
+        "summary": "Plan for interruptions if the role includes incident or access escalation duty.",
+        "interviewQuestions": [
+          "Is coverage a staffed queue, a rotation or a named primary and backup?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Could you walk me through an anonymized evidence handoff from the last release review?"
+    ],
+    "crossTrackNote": "The skill column is for learning goals. The working-conditions column is for questions about the actual team. Keep a separate note for each before you compare openings.",
+    "offlinePrintHint": "Write down one skill you want to practice and one work condition you need to verify before you talk to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes: Decide what the shared receipt proves",
+    "summary": "Choose a track and write a short review note on paper. Read the public references or use the supplied desk packet. Treat the evidence labels as given. No software, transactions or accounts are needed.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Desk packet: ",
+    "factSummary": "Reference idea: a commit indication and an endorsement describe different points in the flow. A stored attachment has its own owner and access rule.\n\nSimulation: At 10:00 a synthetic document shows only endorsement for receipt L7. At 10:04 a supplied commit record confirms L7 is recorded as returned. Partner A and Partner B should see the return. Only authorized Partner A staff should see attachment X. One supplied access result shows A allowed; B is unverified. The product owner approves ledger release. The data owner approves attachment access. The release operator applies a change after approval.",
+    "publicLinks": [
+      {
+        "label": "Hyperledger Fabric transaction flow",
+        "href": "https://hyperledger-fabric.readthedocs.io/en/latest/txflow.html",
+        "note": "The guide distinguishes endorsement from commit and a resulting event."
+      },
+      {
+        "label": "NIST CSF 2.0",
+        "href": "https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20",
+        "note": "Use the framework as a reference for role and responsibility boundaries."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Ledger release note",
+      "instruction": "Write three lines that distinguish the two timestamps, identify the shared fact you can report, and explain what you route separately."
+    },
+    "taskB": {
+      "title": "Track B · Attachment control note",
+      "instruction": "Write three lines with the access evidence, the unresolved user case, and the next approval and execution boundary."
+    },
+    "rubricTitle": "Check the common items and your track",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose one track. Meet both common checks plus the two checks for your chosen track.",
+    "rubricItems": [
+      "Common: Identify the missing Partner B attachment access result.",
+      "Common: Distinguish one named approver from the operator who applies approved changes.",
+      "Track A: Use the 10:04 commit and name the earlier 10:00 evidence correctly.",
+      "Track A: State the recorded return and its expected visibility to both partners. Treat partner reads as unverified and attachment access as a separate decision.",
+      "Track B: Record Partner A allowed and Partner B expected denied without marking B verified.",
+      "Track B: Route the control review to the data owner and leave it open until B’s result is supplied."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "At 10:00 the packet documents endorsement only. The commit record at 10:04 confirms that L7 is recorded as returned, the shared fact Partner A and Partner B should be able to verify. Attachment X belongs in its separate access review. A’s result is present and B’s is still missing. I submit the ledger evidence to the product owner for release approval. The release operator applies any approved change.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The supplied attachment result shows authorized Partner A allowed for X. Partner B should be denied, and the packet leaves that result unverified. I keep the access review open until the result for B is supplied. The data owner decides attachment access, and the release operator applies an approved change. The ledger’s recorded return can be useful to both partners while its separate attachment decision remains open."
+  },
+  "tools": {
+    "title": "Choose one next step after the receipt exercise",
+    "summary": "If the ledger status drew your attention, read the blockchain profile. If you kept thinking about which reader should see the signed file, follow the security engineering profile. Use one of the tools below when you have an interest, conditions, comparison or interview question to work on.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "accent",
+        "title": "Holland career interest test",
+        "description": "Explore the activities that attract you before committing to a job family.",
+        "purposeHint": "Use this if the two jobs sound interesting for different reasons and you want to describe that difference.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Career and work style test",
+        "description": "Consider the work activities, conditions and ways of working you would prefer.",
+        "purposeHint": "Use this if you know the kind of task you enjoy and still need to check the working conditions.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Place a different pair of careers next to each other.",
+        "purposeHint": "Use this if one role remains on your list and the other is no longer a useful comparison.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Notes",
+        "meta": "Interview planning",
+        "tone": "roleB",
+        "title": "Career interest worksheet",
+        "description": "Record and export the evidence and questions you want to bring to a conversation.",
+        "purposeHint": "Use this when you have a next step and want to record what you still need to learn.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupational profiles",
+    "profileLinks": [
+      {
+        "label": "Blockchain Engineers",
+        "href": "/en/career/jobs/blockchain-engineers"
+      },
+      {
+        "label": "Information Security Engineers",
+        "href": "/en/career/jobs/information-security-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "question-1",
+      "question": "Do both engineering jobs design controls?",
+      "answer": "Yes. A ledger engineer can design safeguards around the shared state and the application’s handling of partner records. A security engineer can build and verify the access control for resources used across that application and others. Look for the boundary in the deliverable. One manager might expect a design change and proof it meets the contract, while another wants a control owner, coverage and documented exception routing. The title is a clue to where the work starts."
+    },
+    {
+      "id": "question-2",
+      "question": "Can I get into either field from ordinary application development?",
+      "answer": "Yes, provided you show where your existing experience transfers. For ledger work, use an interface change you can discuss without exposing customer data, and explain what a downstream partner considered proof of success. For security engineering, show how a resource got an owner, how you translated a rule into expected access and what evidence resolved a disagreement. Experience maintaining an API helps both cases, but each role asks you to tell a different story about the same change."
+    },
+    {
+      "id": "question-3",
+      "question": "How do I compare a ledger offer to a security offer?",
+      "answer": "Put fixed salary and promised cash on the first line, then separate production bonuses, vesting and call coverage as written. Ask for the level rubric and identify whether partner interoperability or policy ownership counts in promotion decisions. If the ledger entry role only updates fields or the security entry role only attaches screenshots, find out whether either gives supervised responsibility for a change and its evidence. Compare same-city, same-level offers by first-year cash, hours, on-call conditions, vesting and benefits."
+    },
+    {
+      "id": "question-4",
+      "question": "What can software or AI handle in 2026?",
+      "answer": "GitHub can enforce configured status checks before a protected change is merged. That helps ensure an evidence step exists. A green check cannot settle whether the change exposes the right receipt fields, whether an access result maps to the right user, or whether a residual risk is acceptable. People still review the artifact and record approval under their assigned authority. A generated summary is useful only after it is compared with the underlying record."
+    },
+    {
+      "id": "question-5",
+      "question": "Is a blockchain-related credential enough to handle an employer’s ledger?",
+      "answer": "A credential can get a skill onto the résumé. The employer still needs evidence that you can maintain a shared data contract or a partner integration under its review process. Team permissions and partner operating agreements determine who can take real action. Before paying for a preparation course, read a target position’s responsibilities and compare the course’s artifacts with the design and verification work the employer actually asks candidates to discuss."
+    },
+    {
+      "id": "question-6",
+      "question": "How do I tell whether a security title is really an operations queue?",
+      "answer": "Ask for the last project the opening would have owned. A policy design, implementation record and acceptance review show engineering work. A queue may chiefly route approvals or collect artifacts for other owners. Both can be good experience for different goals. Look for who can propose changes, who pairs with new staff for review and how long the role has to investigate a broken control before moving on."
+    },
+    {
+      "id": "question-7",
+      "question": "Can I move from security engineering into ledger product work?",
+      "answer": "Yes, if you add evidence of software ownership across a data or integration boundary. A clear access matrix shows how you think about permissions. Add a compatibility note and an explanation of how a consumer learns a business state was committed. Those documents show a product team that you can follow the outcome across dependencies as well as assess access to a single resource."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupational duties and preparation",
+      "links": [
+        {
+          "label": "O*NET occupation profile · Blockchain Engineers",
+          "href": "https://www.onetonline.org/link/summary/15-1299.07",
+          "note": "Tasks, preparation, work activities and titles. The O*NET occupation code identifies the profile."
+        },
+        {
+          "label": "O*NET occupation profile · Information Security Engineers",
+          "href": "https://www.onetonline.org/link/summary/15-1299.05",
+          "note": "Tasks, preparation, work activities and titles. The O*NET occupation code identifies the profile."
+        }
+      ]
+    },
+    {
+      "id": "oews",
+      "title": "U.S. national and state wage data",
+      "links": [
+        {
+          "label": "Blockchain Engineers · national OEWS view",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.07",
+          "note": "Computer Occupations, All Other (15-1299). United States annual 10th, 25th, 50th, 75th and 90th percentiles."
+        },
+        {
+          "label": "Information Security Engineers · national OEWS view",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.05",
+          "note": "Computer Occupations, All Other (15-1299). United States annual 10th, 25th, 50th, 75th and 90th percentiles."
+        },
+        {
+          "label": "California · Blockchain Engineers",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.07?st=CA",
+          "note": "Computer Occupations, All Other (15-1299). Annual median in the named state."
+        },
+        {
+          "label": "California · Information Security Engineers",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.05?st=CA",
+          "note": "Computer Occupations, All Other (15-1299). Annual median in the named state."
+        },
+        {
+          "label": "New York · Blockchain Engineers",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.07?st=NY",
+          "note": "Computer Occupations, All Other (15-1299). Annual median in the named state."
+        },
+        {
+          "label": "New York · Information Security Engineers",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.05?st=NY",
+          "note": "Computer Occupations, All Other (15-1299). Annual median in the named state."
+        },
+        {
+          "label": "BLS May 2025 OEWS tables",
+          "href": "https://www.bls.gov/oes/tables.htm",
+          "note": "May 2025 national and state dataset downloads. Use the named SOC categories."
+        },
+        {
+          "label": "BLS technical notes · May 2025",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey coverage, wage components, exclusions and annual wages."
+        },
+        {
+          "label": "BLS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "How to interpret percentiles."
+        },
+        {
+          "label": "Federal Student Aid · comparing offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Compare net education cost and financing separately."
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Public standards, work materials and eligibility",
+      "links": [
+        {
+          "label": "Hyperledger Fabric documentation · Transaction Flow",
+          "href": "https://hyperledger-fabric.readthedocs.io/en/latest/txflow.html",
+          "note": "Endorsement policy and commit event have different purposes."
+        },
+        {
+          "label": "NIST CSF 2.0",
+          "href": "https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20",
+          "note": "February 2024 outcome framework. Govern and Protect support role and evidence discussion."
+        },
+        {
+          "label": "GitHub protected branches",
+          "href": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
+          "note": "Required reviews and status checks. These protect a repository boundary."
+        },
+        {
+          "label": "Hyperledger Fabric ledger concepts",
+          "href": "https://hyperledger-fabric.readthedocs.io/en/latest/ledger/ledger.html",
+          "note": "World state, transaction history and external digital objects."
+        },
+        {
+          "label": "GitHub pull request reviews",
+          "href": "https://docs.github.com/en/pull-requests/reference/pull-request-reviews",
+          "note": "Review decision types and separate repository merge requirements."
+        },
+        {
+          "label": "O*NET blockchain engineer preparation",
+          "href": "https://www.onetonline.org/link/summary/15-1299.07#JobZone",
+          "note": "Job Zone and preparation."
+        }
+      ]
+    }
+  ]
+}

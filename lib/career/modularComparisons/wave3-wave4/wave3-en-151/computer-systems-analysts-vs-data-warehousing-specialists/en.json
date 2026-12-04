@@ -1,0 +1,707 @@
+{
+  "pairId": "computer-systems-analysts-vs-data-warehousing-specialists",
+  "locale": "en",
+  "title": "Computer Systems Analysts vs. Data Warehousing Specialists: Define the Report or Build the Data Behind It?",
+  "shortTitle": "Computer Systems Analysts vs. Data Warehousing Specialists",
+  "description": "Compare systems analysis with data warehousing through report acceptance, ETL and model grain, two state hiring examples, and a five-minute desk exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A store manager sees twelve stockouts on the morning report, while a clerk can point to only nine. The systems analyst finds out which cases staff should count and writes a test that proves the report supports the decision. The data warehousing specialist traces every source row through the load and checks that the same store and item cannot be counted twice. Explore systems analysis for work across operations and product teams, from requirements to user acceptance testing. Explore warehousing for building datasets that can be reconciled and refreshed through source changes. A warehouse job can also include reporting or platform work, so read the deliverables under the title.",
+    "roleA": {
+      "badgeTitle": "Computer Systems Analysts",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Business Systems Analyst, Applications Analyst, IT Systems Analyst",
+      "keywords": "Business rule · integration requirements · user acceptance testing"
+    },
+    "roleB": {
+      "badgeTitle": "Data Warehousing Specialists",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Data Warehouse Analyst, Data Warehouse Solution Architect",
+      "keywords": "ETL · star schema · grain · reconciliation"
+    },
+    "interviewBoundaryTitle": "Ask what you will deliver before a number goes live",
+    "interviewBoundaryQuestions": [
+      "Which reporting decision belongs to the Business Systems Analyst, and who approves exceptions to the stockout definition?",
+      "Which engineer owns source mapping and reconciliation, and who can rerun a load or release revised figures?"
+    ],
+    "riasecBoundaryNote": "Holland ICR and CIE describe interest patterns in the FermatMind occupational profiles. Similar interests can lead to quite different work. Compare whether you prefer settling a rule with people or demonstrating that a dataset follows it. The codes do not establish whether you can deliver a warehouse or run an analyst workshop."
+  },
+  "topology": {
+    "title": "From a reporting request to a reconciled load",
+    "summary": "The work joins at two points. Business acceptance starts with a defined measure and a worked example. Publication needs documented data coverage, rules for late records and reconciliation against an agreed source.",
+    "ariaLabel": "Three steps for each job and two handoffs between them.",
+    "leftZoneTitle": "Computer Systems Analysts",
+    "leftSteps": [
+      {
+        "title": "Name the decision",
+        "detail": "Find out what the store is deciding and when the result is needed."
+      },
+      {
+        "title": "Write acceptance cases",
+        "detail": "Cover reservations, late records and the cutoff."
+      },
+      {
+        "title": "Confirm with the owner",
+        "detail": "Show representative outcomes to the business owner."
+      }
+    ],
+    "centerZoneTitle": "Agreed report definition",
+    "upperBridge": {
+      "title": "Requirements handoff",
+      "line1": "Expected result and cutoff",
+      "line2": "Owner-approved edge cases"
+    },
+    "lowerBridge": {
+      "title": "Data handoff",
+      "line1": "Freshness and exception notes",
+      "line2": "Reconciled counts by grain"
+    },
+    "rightZoneTitle": "Data Warehousing Specialists",
+    "rightSteps": [
+      {
+        "title": "Map sources",
+        "detail": "Define one row and check each source field."
+      },
+      {
+        "title": "Build the data flow",
+        "detail": "Transform, load and document reconciliation."
+      },
+      {
+        "title": "Return release evidence",
+        "detail": "Show completeness and explain excluded records."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare a week of report work",
+    "summary": "Read the top rows for the work you would inherit on day one. Expand for how employers set approval rights, hire career changers and move people across adjacent work.",
+    "roleAColumn": "Computer Systems Analysts",
+    "roleBColumn": "Data Warehousing Specialists",
+    "expandButtonLabel": "Show Sign-off, Preparation, Progression",
+    "collapseButtonLabel": "Hide Sign-off, Preparation, Progression",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "Deliverable",
+        "roleA": "A decision-ready reporting specification with terminology, actors, source dependencies and observable UAT results. The useful artifact lets a new store supervisor predict the screen output for returns, reservations and missing items.",
+        "roleB": "A repeatable ingestion and reporting dataset, with source-to-target mapping, a stated grain, and reconciliation by source and batch. An analyst can tell which measures are safe to sum and when the numbers were refreshed.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Markets and teams",
+        "roleA": "Look for organization-wide application modernization, consulting and operating teams in retail, healthcare or government. During a rollout there is more opportunity to define scope and train users. During steady operation, interface fixes and reliability requirements may become the main backlog.",
+        "roleB": "Look for analytics engineering, BI platform and enterprise data teams. A new source or warehouse migration brings schema design and backfill validation. The work after launch may center on freshness, source changes, slow jobs and explanations of changed reported totals.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Tools and materials",
+        "roleA": "A process map, a field dictionary and work items in a tool such as Azure DevOps. Use a requirements-to-test link to keep two versions of an acceptance case distinguishable. SQL reading can help test results against a known example.",
+        "roleB": "SQL, ETL mappings and load evidence, plus the fact tables and dimensions in a Power BI star schema. Power Query profiling reports can help you find empty fields and unexpected distributions before the dataset is reused.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Week-to-week friction",
+        "roleA": "Workshops can reopen the same decision when buying and store teams disagree. If you want uninterrupted build time, calendar blocks spent agreeing on an edge case can be draining. Ask whether rollout and site training are part of the role.",
+        "roleB": "A late source feed may unsettle an entire reporting run. Debugging a mismatch that affects only two stores can take time even after the chart looks fine. Ask who covers early refresh failures and whether you will work directly with source owners.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Where a transfer starts",
+        "roleA": "Store operations, implementation support and QA provide examples of testable problems. Prepare a simple deliverable that ties an observed user mistake or exception to a revised acceptance test, and explain what a developer used.",
+        "roleB": "Reporting and BI work can bridge into warehousing when you can show grain, keys and a mismatch log. Chart building alone leaves out the controls that protect later consumers from incorrect joins or duplicate loads.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "Sign-off",
+        "roleA": "The business owner accepts the definition and result. The analyst prepares the evidence and escalates an unresolved metric dispute. A product release owner may use engineering readiness evidence too.",
+        "roleB": "The platform or data product owner confirms what can be published. A warehouse specialist prepares data quality and rerun evidence. A person with the right operational assignment makes the production change.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Preparation",
+        "roleA": "A computing or related program can build understanding of interfaces. A job with substantial domain experience may value a requirements package for a real operating process and an example of running tests with its users.",
+        "roleB": "Database design, transformation logic and quality checks matter more than producing a polished chart. Show why your grain fits the measure and where the reporting scope starts and ends.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "Progression",
+        "roleA": "Project work can lead toward product operations, integration design or more technical business analysis. A promotion case is easier to explain when you can point to a business decision that was resolved and then verified.",
+        "roleB": "Pipeline work can lead toward analytics engineering, data platform operations or warehouse architecture. Compare the extent of ownership for ingestion, semantic models and publication, since each can have a different team and grade.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The same stockout report, two kinds of evidence",
+    "summary": "In a simulated U.S. retail rollout, sales, inventory and catalog files arrive on separate schedules. The new report will guide replenishment. Treat the business rule and the loaded data as two pieces of the release decision.",
+    "triggerLabel": "What started the review: ",
+    "triggerBody": "The dashboard showed two stockouts after one stock record appeared twice. A different item arrived after the report cutoff and still needs a policy for the next refresh.",
+    "triggerCaveat": "The sample roles have the approval assignments below. Real reporting teams name their own owners and deployment operators.",
+    "rows": [
+      {
+        "stage": "Agree what staff see",
+        "roleLabel": "Computer Systems Analysts",
+        "tone": "roleA",
+        "verifiedFacts": "The stockout definition uses the eligible store-item rows in the agreed reporting window. The report needs to show exceptions as well as the total.",
+        "openGaps": "Operations has yet to decide how late corrections should appear and who tells stores.",
+        "actionAndApproval": "The analyst submits a metric definition and acceptance examples. The retail operations owner signs the definition and tells the team how to treat late corrections."
+      },
+      {
+        "stage": "Prove the figure",
+        "roleLabel": "Data Warehousing Specialists",
+        "tone": "roleB",
+        "verifiedFacts": "A repeated store-item key can cause two source rows to count for one reportable unit. Source-to-report counts can show where the discrepancy entered.",
+        "openGaps": "The warehouse team still needs confirmation that the late row is a correction and that the remaining stores delivered the expected file.",
+        "actionAndApproval": "The specialist submits reconciliation evidence. The data product owner authorizes publication. The assigned pipeline operator applies approved changes and records the resulting counts."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What lets stores rely on the report",
+    "recoveryAcceptanceCriteria": "Require the named reporting window, the agreed one-row grain, a reconciled denominator and a documented place for exceptions. The business owner verifies representative outcomes. The data product owner checks the reconciliation and refresh note before publication. Keep the old reporting result identifiable until the new one satisfies both sides.",
+    "defenseLayerNote": "A chart can still display a plausible answer after a join duplicates records. Put the measure definition and the reconciliation in separate records so a reviewer can identify which decision needs to be revisited."
+  },
+  "payAndCerts": {
+    "title": "Pay, hiring and financial runway",
+    "summary": "Across the U.S., employers set job qualifications for these occupational titles. A nationwide occupational license is not the entry route for these roles. Relevant degrees, supervised experience and vendor or professional credentials can support an application. Authority to accept business behavior, approve a controlled change or execute it comes from the organization’s documented assignment. Public-service class eligibility has its own process. For warehouse work, a reporting credential and experience owning production data are different signals. Read state titles for assigned duties before using them to estimate a private-sector level.",
+    "salaryHeading": "May 2025 U.S. wage percentiles and two state examples",
+    "salaryBody": "The national systems analyst 90th percentile of $167,710 exceeds the Database Architects parent group’s $139,500 median. The distribution overlap matters even though the parent median is higher. For May 2025, the five annual USD points (10th, 25th, 50th, 75th and 90th) were $67,340, $82,860, $105,850, $134,110, $167,710 for computer systems analysts (15-1211) and $86,240, $109,370, $139,500, $169,290, $204,000 for the Database Architects parent group (15-1243). Both series are annual U.S. employee estimates from the same survey and period. The second covers Database Architects and supplies a proxy for warehousing. Its difference from the systems figure is a gap between statistical groups. Exact warehousing-specialist pay and an exact role gap are unknown. OEWS measures straight-time gross wages of covered employees. It leaves out self-employment, overtime premiums, shift differentials and employer benefit costs. It includes some forms of incentive pay under its wage definition. Percentiles describe a distribution, with no assignment to junior or senior levels.\n\nIn the same May 2025 state tables, California annual medians were $127,720 and $170,160 and New York medians were $109,610 and $141,350, in the same occupation order. The state warehouse-side numbers also use the parent group, so a state median does not isolate warehouse specialists. California’s Department of Health Care Access and Information advertised $8,625 to $11,557 per month for a Sacramento Lead Data Engineer in the IT Specialist II class. The duties included enterprise warehouse, ingestion and validation ownership. The listed minimum state hire step and alternate range rules matter more than the largest advertised figure. The New York State Insurance Fund advertised an Albany Business Systems Analyst 1/trainee opening at $56,183 to $88,970 annually. Its NY HELPS route verifies qualifying experience and permits degree substitutions for some of it. The bulletin lists the bottom of the range for new state hires. The public pay examples have different levels and appointment rules. A business systems offer may bundle base salary with a variable plan tied to organizational goals. A warehousing offer may include platform coverage or scheduled batch support. Use the written offer to separate base, actual incentive terms and any after-hours obligation. Employers can place the reporting build and its support in separate grades or allocate both to one person.\n\nCompare a four-year computing or information-systems program with an employed reporting-to-warehouse route. An internal move can preserve wages while you build documentation and mapping experience, but ask whether your work will touch pipelines and reconciliation. A new graduate should budget for time between finishing school and starting paid work, not use an occupational median as first-year pay. Calculate net education cost from tuition, required fees and materials minus grants and scholarships. Track loans and their interest separately, alongside hours that you can earn through study. By year five, total actual cash received, tuition paid and debt service using your own dates. A paid bridge can bring wages in earlier; a slower route can still be worth it when it leads to a better-matched role. Normalize written offers to the same full-time equivalent, then list overtime and standby terms, variable pay, insurance and commuting separately.",
+    "certs": [
+      {
+        "name": "IIBA Entry Certificate in Business Analysis",
+        "officialScope": "IIBA’s ECBA covers foundational business analysis. The issuer lists no specific prerequisites to sit for the exam, with agreement to its professional and certification terms required.",
+        "workplaceBoundary": "An optional application signal. A hiring team may prefer evidence that a user need changed an actual test and that you kept the decision trail.",
+        "verificationTips": "Compare the current exam scope with the level in the posting and measure the value against a short artifact review.",
+        "officialLinks": [
+          {
+            "label": "IIBA: ECBA examination and eligibility",
+            "href": "https://www.iiba.org/business-analysis-certifications/certification-faq/",
+            "note": "IIBA lists no specific eligibility prerequisites to sit for the exam and requires attesting to its terms."
+          }
+        ]
+      },
+      {
+        "name": "Microsoft Power BI Data Analyst Associate (PL-300)",
+        "officialScope": "Microsoft evaluates work preparing, modeling, visualizing, managing and securing data in Power BI.",
+        "workplaceBoundary": "Relevant where the role owns a Power BI semantic model. The credential does not by itself cover operation of the entire ingestion stack.",
+        "verificationTips": "Look for model ownership in the job description and compare two sample deliverables: a report model and an end-to-end reconciliation note.",
+        "officialLinks": [
+          {
+            "label": "Microsoft Power BI Data Analyst Associate",
+            "href": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+            "note": "PL-300 focuses on Power BI data preparation, modeling, visualization, management and security."
+          }
+        ]
+      },
+      {
+        "name": "Civil-service placement and pipeline authority",
+        "officialScope": "New York lists a Business Systems Analyst trainee route with verified qualifications. California classifies its example warehouse lead under IT Specialist II and checks minimum qualifications. California IT Specialist II lists one year as IT Specialist I or a five-year IT route that includes a lead or expert year. Qualified education can replace general experience under the bulletin.",
+        "workplaceBoundary": "Hiring eligibility and an institution’s written grant of deployment authority are separate. The job examples establish requirements and duties for those posts.",
+        "verificationTips": "Read the specific bulletin and class definition. Ask which named owner controls revised warehouse publication and which assignment covers production support.",
+        "officialLinks": [
+          {
+            "label": "New York State Insurance Fund: Business Systems Analyst 1/Trainee 1/2",
+            "href": "https://yi.statejobs.ny.gov/employees/vacancyDetailsPrint.cfm?id=229581",
+            "note": "2026 Albany posting. See duties, NY HELPS qualifications, salary and starting step."
+          },
+          {
+            "label": "CalCareers: Information Technology Specialist II",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=5591",
+            "note": "See Minimum Qualifications and the route’s eligibility conditions."
+          },
+          {
+            "label": "California HCAI: Lead Data Engineer",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=539040",
+            "note": "Sacramento IT Specialist II, filing closed November 26, 2026. See EDW ingestion, validation, tier ownership and monthly range."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Bring two questions about grade and coverage",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Ownership",
+        "question": "Would I own the signed metric definition, data reconciliation, or both, and does the grade make that explicit?"
+      },
+      {
+        "label": "After-hours coverage",
+        "question": "Which team gets the late-feed failure, and how do standby, callouts and a normal workweek show up in the offer?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build artifacts behind a second report",
+    "summary": "Pick an imaginary library service and keep your project entirely in paper or local documents. Read the four source families in the portfolio references. Each week yields a different artifact a reviewer can inspect.",
+    "tracks": [
+      {
+        "id": "systems-analysis",
+        "title": "Computer Systems Analysts",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use Digital.gov’s journey mapping guidance to map a borrower going from a reminder to a successful renewal. Submit a swimlane with four actions and mark two points where ownership moves between reader and clerk. A reviewer should be able to follow both a success and a blocked renewal."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the U.S. Web Design System form guidance to sketch a renewal notice preferences screen. Attach a short set of requirements for required fields, help text and an error state. Test that a second reader can tell where to correct a deliberately missing field."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use Microsoft’s Azure DevOps traceability article to design a paper table of five rules and five tests for the renewal service. Add a change and mark each affected test by its ID. A reviewer should trace all changed expectations and find the test that is still missing."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the Digital Services Playbook’s whole-experience and owner plays to write a launch brief. Show the decision owner, two unresolved exceptions, a result for one success and one failure case, and the evidence needed for sign-off. Have a reviewer identify exactly who can accept the open items."
+          }
+        ]
+      },
+      {
+        "id": "data-warehousing-specialists",
+        "title": "Data Warehousing Specialists",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use Microsoft’s star schema guide to sketch a library circulation model with a loan fact and patron, branch and date dimensions. Draw cardinalities and give six rows of invented loan data. Have a reviewer explain the row grain and find which field supports a branch grouping."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use Microsoft’s Power Query merge overview to compare a left join with an inner join on invented branch codes. Hand in input sheets, expected outputs and a reconciliation for eight source rows including two unmatched entries. A reader must be able to trace both unmatched rows."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use Microsoft’s data profiling documentation to make a quality report for a new invented contact file. Include invented blanks, repeated labels and one unrecognized category. Record denominators for three checks and an explicit disposition for each failed row."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the Power BI incremental refresh overview and draw a calendar of immutable history, refresh window and a correction that lands outside it. Write a release memo with a separate escalation for that late row. A reviewer must recover the exact intended coverage of every refresh period."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check what you can prove and what the week costs",
+    "summary": "Make two decisions independently. An unfamiliar technique is a learning task. A standing coverage condition can change whether the job fits your life even when you can already do the technical work.",
+    "skillsHeading": "Skills you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Turn a meeting into tests",
+        "summary": "Take one business disagreement and derive a baseline and boundary case. Make the outcome explicit enough for QA to reproduce.",
+        "interviewQuestions": [
+          "Can you show where an unresolved business definition prevented a test from being accepted?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "skill-2",
+        "label": "Prove row grain",
+        "summary": "Describe what a row stands for and use a few duplicate or unmatched records to show how the count changes.",
+        "interviewQuestions": [
+          "What grain does the new hire need to recognize before publishing a model?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "skill-3",
+        "label": "Write a handoff someone can use",
+        "summary": "State the reporting window, expected result and who can accept a known omission.",
+        "interviewQuestions": [
+          "What does the next team need to see before taking a release?"
+        ],
+        "track": "roleA"
+      }
+    ],
+    "conditionsHeading": "Working conditions you must be able to take",
+    "conditionsOptions": [
+      {
+        "id": "setting-1",
+        "label": "Handle repeated definition meetings",
+        "summary": "You may have to settle vocabulary a second time when a new organization joins the report.",
+        "interviewQuestions": [
+          "Who makes the final decision if two user groups want incompatible totals?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "setting-2",
+        "label": "Cover uneven source arrivals",
+        "summary": "Learn the actual rotation and escalation policy behind a dashboard that is expected to be ready before staff arrive.",
+        "interviewQuestions": [
+          "Who owns a late refresh before business hours, and when is backup coverage available?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "setting-3",
+        "label": "Accept project and maintenance work",
+        "summary": "A rollout can be interesting while routine source or configuration requests still dominate a given month.",
+        "interviewQuestions": [
+          "What share of the upcoming quarter is a specific rollout versus maintaining existing reports?"
+        ],
+        "track": "roleB"
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which role owns the next report release?",
+      "Can I walk through one known reporting exception?"
+    ],
+    "crossTrackNote": "The same person can enjoy agreeing on metrics and debugging loads. Pick the team with the work and schedule you can sustain instead of turning the checklist into a personality vote.",
+    "offlinePrintHint": "Keep your test or reconciliation draft with your questions. A small concrete example is easier to discuss than a claim that you are detail-oriented."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute exercise: decide what the stockout number means",
+    "summary": "Choose one track and set a five-minute timer. Write a short business acceptance note or a short reconciliation note using the paper inputs. All rows and authority assignments are synthetic.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source documents: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Microsoft Learn: Power BI star schema",
+        "href": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
+        "note": "See consistent fact-table grain."
+      },
+      {
+        "label": "Microsoft Learn: Azure DevOps requirements traceability",
+        "href": "https://learn.microsoft.com/en-us/azure/devops/pipelines/test/requirements-traceability?view=azure-devops",
+        "note": "See the link between a requirement and its test."
+      }
+    ],
+    "factSummaryHeading": "Offline case inputs: ",
+    "factSummary": "Report v1 covers two stores at 08:00 Central. An eligible row represents one store and one item. Zero available units means a stockout. Raw rows at cutoff: Oak/A=0, Oak/A=0 (exact duplicate), Oak/B=4, Elm/A=2. Elm/B=0 arrived at 08:10 and is outside this run.\n\nThe operations owner approves the rule and its unknown policy for future late corrections. The data product owner approves publication. The assigned pipeline operator makes any approved data change.",
+    "factSummarySegments": [
+      {
+        "text": "Report v1 covers two stores at 08:00 Central. An eligible row represents one store and one item. Zero available units means a stockout. Raw rows at cutoff: Oak/A=0, Oak/A=0 (exact duplicate), Oak/B=4, Elm/A=2. Elm/B=0 arrived at 08:10 and is outside this run."
+      },
+      {
+        "text": "\n\nThe operations owner approves the rule and its unknown policy for future late corrections. The data product owner approves publication. The assigned pipeline operator makes any approved data change."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Write an acceptance note",
+      "instruction": "Give the stockout result and one test that covers either the repeated record or late arrival. Route the open policy question and the publish decision to their owners."
+    },
+    "taskB": {
+      "title": "Track B · Reconcile the report",
+      "instruction": "Give the stockout result and show how the at-cutoff source rows become report rows. Account for the duplicate and the late row separately. Record who approves and who executes."
+    },
+    "rubricTitle": "Self-check your work",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track. Pass all four checks for that track, two common and two for your chosen track.",
+    "rubricItems": [
+      "Common: State v1, 08:00 Central and one stockout out of three unique at-cutoff store-item rows.",
+      "Common: Route future late-correction policy to the operations owner and name the data product owner and assigned pipeline operator.",
+      "Track A: Write a test with an observable result.",
+      "Track A: State the zero-available rule and prevent the late row entering this run.",
+      "Track B: Reconcile four at-cutoff rows to three using the exact duplicate.",
+      "Track B: Keep the 08:10 row outside the four and record it separately."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Report v1 at 08:00 Central has one stockout in three unique store-item rows. Zero available units counts as a stockout. Test: if Elm/B first arrives at 08:10, the 08:00 report still displays one of three and excludes Elm/B. Ask the operations owner to decide how future late corrections should be handled. Send the acceptance note to the data product owner for the publication decision. The assigned pipeline operator implements any approved data change.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "For report v1 at 08:00 Central I counted four source rows. One Oak/A row exactly repeats another, so removing that copy leaves three unique store-item rows and one stockout. Elm/B arrived at 08:10 and stays outside the four. Log it separately and send future correction policy to the operations owner. The data product owner approves publication, and the assigned pipeline operator implements any approved change. Keep the duplicate and the late record visible in the reconciliation."
+  },
+  "tools": {
+    "title": "Explore the next decision",
+    "summary": "Choose the tool that addresses your open question. Reuse your five-minute artifact as evidence when a posting promises both business analysis and data engineering.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Compare your interest in investigating business questions and working with structured data.",
+        "purposeHint": "Use this when you are still choosing which kinds of activities to explore.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on the trade-off between stakeholder meetings and sustained technical troubleshooting.",
+        "purposeHint": "Use this when the real choice comes down to the way you work.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two career profiles",
+        "description": "Add a neighboring role such as database architect if the vacancy owns model design.",
+        "purposeHint": "Use this when an adjacent title belongs on your shortlist.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Keep your next step",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Make an interview plan",
+        "description": "Save the reporting scope and after-hours questions you plan to ask.",
+        "purposeHint": "Use this when you have a concrete claim or condition to verify.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read both career profiles",
+    "profileLinks": [
+      {
+        "label": "Computer Systems Analysts",
+        "href": "/en/career/jobs/computer-systems-analysts"
+      },
+      {
+        "label": "Data Warehousing Specialists",
+        "href": "/en/career/jobs/data-warehousing-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "same",
+      "question": "Do the two jobs both use SQL?",
+      "answer": "Yes, SQL can appear in both jobs. For systems analysis, a query can verify whether an acceptance example matches stored facts. In warehousing, query logic and the way joins affect the reporting grain can become part of the product another team depends on. Compare a job’s deliverable: a requirement with traceable acceptance evidence, or a repeatable mapping with documented reconciliation."
+    },
+    {
+      "id": "metric",
+      "question": "Who decides what a KPI means?",
+      "answer": "A designated business owner decides the operational meaning. A systems analyst can expose disagreements with concrete examples, and a warehouse specialist can show whether the sources can support the proposed definition. When reporting scope changes, revise the definition, the mapping and the acceptance evidence together. That prevents people from silently back-comparing incompatible versions."
+    },
+    {
+      "id": "entry",
+      "question": "Which entry experiences travel between the jobs?",
+      "answer": "Reporting support is a good bridge when you can show how users act on a number and how source rows become that number. A systems analyst candidate might document the decisions and tests. A warehousing candidate can bring the source map, a grain statement and a verified duplicate or late-row treatment. A dashboard screenshot by itself leaves both decisions unexplained."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare two reporting job offers?",
+      "answer": "Compare guaranteed cash first, then price the actual responsibilities. Break out base, target and eligibility for variable pay, and any terms for scheduled data operations support. For grade and raises, read the criteria for owning a cross-team metric or taking responsibility for multiple critical feeds. Skip a role where analyst work ends at meeting minutes or warehouse work ends at passively watching refresh status unless there is a route into core deliverables. Within one city and comparable level, normalize work hours, then list bonus timing, benefits, commute and out-of-hours separately."
+    },
+    {
+      "id": "automation",
+      "question": "What can Power BI and Azure DevOps automate in 2026?",
+      "answer": "Power BI can use configured refresh policies to partition and refresh selected data periods. Azure DevOps can link requirements to test cases and make test status easier to review. The warehouse owner still has to judge whether a changed source or late adjustment is covered, and the business owner still decides whether the measure supports the user decision. An automated refresh and a green test trail can coexist with an unresolved definition."
+    },
+    {
+      "id": "setting",
+      "question": "What should I check when a posting combines warehousing and BI?",
+      "answer": "Find where the boundary with platform administration sits. The California health agency lead data engineer sample includes ingestion, governance and warehouse responsibilities while naming a separate Databricks platform administration function. Ask for the work sequence on a failed data feed: who investigates data quality, who handles underlying compute or access, and whose approval is required before the figures go out."
+    },
+    {
+      "id": "portfolio",
+      "question": "What can I show without using employer data?",
+      "answer": "Use a small invented dataset, state precisely how each row qualifies and publish the arithmetic alongside the paper report. Write an acceptance decision with an identified owner, then add a source-to-report check. This demonstrates where the jobs meet while giving the interviewer a specific artifact from the track you are pursuing."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "tasks",
+      "title": "Occupation duties and preparation",
+      "links": [
+        {
+          "label": "Computer Systems Analysts O*NET tasks",
+          "href": "https://www.onetonline.org/link/summary/15-1211.00#Tasks",
+          "note": "Tasks, related titles, work context and preparation."
+        },
+        {
+          "label": "Data Warehousing Specialists O*NET tasks",
+          "href": "https://www.onetonline.org/link/summary/15-1243.01#Tasks",
+          "note": "Tasks, related titles, work context and preparation."
+        },
+        {
+          "label": "BLS Occupational Outlook Handbook: computer systems analysts",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/computer-systems-analysts.htm",
+          "note": "Work, industries and typical education. Use OEWS separately for May 2025 wages."
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 wage distributions",
+      "links": [
+        {
+          "label": "BLS: May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "See wage definitions and survey scope for straight-time gross pay and excluded forms of compensation."
+        },
+        {
+          "label": "BLS: how to read wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentiles describe a wage distribution and should not be reinterpreted as career levels."
+        },
+        {
+          "label": "Computer Systems Analysts national percentiles",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00",
+          "note": "BLS May 2025, U.S. annual wages, detailed SOC 15-1211."
+        },
+        {
+          "label": "the Database Architects parent group national percentiles",
+          "href": "https://www.onetonline.org/link/localwages/15-1243.00",
+          "note": "BLS May 2025, U.S. annual wages, Database Architects parent-group proxy for data warehousing."
+        },
+        {
+          "label": "Computer Systems Analysts in California",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00?st=CA",
+          "note": "May 2025 annual state wages, detailed SOC."
+        },
+        {
+          "label": "the Database Architects parent group in California",
+          "href": "https://www.onetonline.org/link/localwages/15-1243.00?st=CA",
+          "note": "May 2025 annual state wages, Database Architects parent-group proxy for data warehousing."
+        },
+        {
+          "label": "Computer Systems Analysts in New York",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00?st=NY",
+          "note": "May 2025 annual state wages, detailed SOC."
+        },
+        {
+          "label": "the Database Architects parent group in New York",
+          "href": "https://www.onetonline.org/link/localwages/15-1243.00?st=NY",
+          "note": "May 2025 annual state wages, Database Architects parent-group proxy for data warehousing."
+        },
+        {
+          "label": "O*NET: data warehousing wages and parent mapping",
+          "href": "https://www.onetonline.org/link/localwages/15-1243.01",
+          "note": "The O*NET wage view explicitly identifies the Database Architects parent."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Hiring samples, credentials and costs",
+      "links": [
+        {
+          "label": "New York State Insurance Fund: Business Systems Analyst 1/Trainee 1/2",
+          "href": "https://yi.statejobs.ny.gov/employees/vacancyDetailsPrint.cfm?id=229581",
+          "note": "2026 Albany posting. See duties, NY HELPS qualifications, salary and starting step."
+        },
+        {
+          "label": "CalCareers: Information Technology Specialist II",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=5591",
+          "note": "See Minimum Qualifications and the route’s eligibility conditions."
+        },
+        {
+          "label": "California HCAI: Lead Data Engineer",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=539040",
+          "note": "Sacramento IT Specialist II, filing closed November 26, 2026. See EDW ingestion, validation, tier ownership and monthly range."
+        },
+        {
+          "label": "IIBA: ECBA examination and eligibility",
+          "href": "https://www.iiba.org/business-analysis-certifications/certification-faq/",
+          "note": "IIBA lists no specific eligibility prerequisites to sit for the exam and requires attesting to its terms."
+        },
+        {
+          "label": "Microsoft Power BI Data Analyst Associate",
+          "href": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+          "note": "PL-300 focuses on Power BI data preparation, modeling, visualization, management and security."
+        },
+        {
+          "label": "Federal Student Aid: evaluate financial aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Distinguish grants and scholarships from loans and work-study in the education budget."
+        },
+        {
+          "label": "U.S. Department of Labor: overtime pay",
+          "href": "https://www.dol.gov/agencies/whd/overtime",
+          "note": "FLSA threshold and regular-rate rule for covered nonexempt employees."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Public work references",
+      "links": [
+        {
+          "label": "Microsoft Learn: Azure DevOps requirements traceability",
+          "href": "https://learn.microsoft.com/en-us/azure/devops/pipelines/test/requirements-traceability?view=azure-devops",
+          "note": "Requirements can link to test cases, bugs and code changes."
+        },
+        {
+          "label": "Microsoft Learn: Power BI star schema",
+          "href": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
+          "note": "See fact table grain, dimension relationships and measures."
+        },
+        {
+          "label": "Microsoft Learn: Power Query merge",
+          "href": "https://learn.microsoft.com/en-us/power-query/merge-queries-overview",
+          "note": "Join kinds explain whether unmatched rows survive."
+        },
+        {
+          "label": "Microsoft Learn: Power Query data profiling",
+          "href": "https://learn.microsoft.com/en-us/power-query/data-profiling-tools",
+          "note": "Column quality, distribution and profile support a quality review."
+        },
+        {
+          "label": "Microsoft Learn: Power BI incremental refresh",
+          "href": "https://learn.microsoft.com/en-us/power-bi/connect-data/incremental-refresh-overview",
+          "note": "Use refresh partitions and policy windows as a reference."
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Sources for the 30-day portfolio",
+      "links": [
+        {
+          "label": "Digital.gov: map users’ and systems’ journeys",
+          "href": "https://digital.gov/guides/research-collaboration/user-needs/journeys",
+          "note": "Use the journey mapping assignments to capture user actions and service handoffs."
+        },
+        {
+          "label": "U.S. Web Design System: form guidance",
+          "href": "https://designsystem.digital.gov/components/form/",
+          "note": "Use the usability and accessibility guidance to design paper success and error cases."
+        },
+        {
+          "label": "U.S. Digital Services Playbook: thirteen plays",
+          "href": "https://playbook.usds.gov/",
+          "note": "Use the user needs, whole experience and accountable ownership checklists."
+        },
+        {
+          "label": "Microsoft Learn: Power BI star schema",
+          "href": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
+          "note": "See fact table grain, dimension relationships and measures."
+        },
+        {
+          "label": "Microsoft Learn: Power Query merge",
+          "href": "https://learn.microsoft.com/en-us/power-query/merge-queries-overview",
+          "note": "Join kinds explain whether unmatched rows survive."
+        },
+        {
+          "label": "Microsoft Learn: Power Query data profiling",
+          "href": "https://learn.microsoft.com/en-us/power-query/data-profiling-tools",
+          "note": "Column quality, distribution and profile support a quality review."
+        },
+        {
+          "label": "Microsoft Learn: Power BI incremental refresh",
+          "href": "https://learn.microsoft.com/en-us/power-bi/connect-data/incremental-refresh-overview",
+          "note": "Use refresh partitions and policy windows as a reference."
+        }
+      ],
+      "requiresPlugin": "thirtyDay"
+    }
+  ]
+}

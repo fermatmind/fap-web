@@ -1,0 +1,575 @@
+{
+  "pairId": "receptionists-and-information-clerks-vs-telephone-operators",
+  "locale": "en",
+  "title": "Receptionists and Information Clerks vs. Telephone Operators: Would You Verify the Visit or Verify the Destination?",
+  "description": "Compare U.S. reception and telephone operator work by public access, directory accuracy, wage data and a five-minute paperwork exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A visitor arrives for ‘Facilities Services.’ Two directory entries use that name, and the appointment record has no building. Reception checks the visit and asks the host to confirm where the guest should go. The telephone operator checks which destination can be established from the directory before recording a connection. Choose reception if you want to manage arrivals, schedules and information in an organization. Choose telephone operation if you prefer to resolve a caller’s listing or destination and document the handoff. Some workplaces combine the duties, so compare which task fills the shift and what information you are allowed to share.",
+    "roleA": {
+      "badgeTitle": "Receptionists and Information Clerks",
+      "riasecLabel": "Holland CES",
+      "aliases": "Receptionist, Front Desk Receptionist, Information Clerk",
+      "keywords": "Appointment record, visitor status, host confirmation"
+    },
+    "roleB": {
+      "badgeTitle": "Telephone Operators",
+      "riasecLabel": "Holland CSE",
+      "aliases": "Telephone Operator, Operator Services Representative",
+      "keywords": "Switchboard, directory assistance, routing log"
+    },
+    "interviewBoundaryTitle": "Ask who owns the work",
+    "interviewBoundaryQuestions": [
+      "Would I spend more of my shift on visits, appointments, information or telephone inquiries?",
+      "Does the role own directory verification and connection status, and who resolves an ambiguous listing?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests in work activities. Choose tasks to explore from them. Qualifications and work performance depend on other evidence."
+  },
+  "topology": {
+    "title": "One request can need a host and a directory check",
+    "summary": "A public listing can support a call destination. The host confirms the visit. Keeping both states visible prevents a correct listing from becoming an unsupported appointment promise.",
+    "ariaLabel": "One request can need a host and a directory check",
+    "leftZoneTitle": "Receptionists and Information Clerks",
+    "leftSteps": [
+      {
+        "title": "Read the request",
+        "detail": "Confirm the stated purpose and consult the approved appointment record. Check which details the role may use."
+      },
+      {
+        "title": "Verify visit context",
+        "detail": "Ask the authorized host to confirm the building and reception conditions when the appointment record is incomplete."
+      },
+      {
+        "title": "Record the handoff",
+        "detail": "Note whether the visit is confirmed and what can be communicated. Leave unresolved directions open."
+      }
+    ],
+    "centerZoneTitle": "Public destination and visit status",
+    "upperBridge": {
+      "title": "From reception",
+      "line1": "Send the stated organizational label and approved context.",
+      "line2": "Avoid including unnecessary visitor information."
+    },
+    "lowerBridge": {
+      "title": "From operator services",
+      "line1": "Return the verified public listing or state that a match is unresolved.",
+      "line2": "A confirmed listing does not establish visit permission."
+    },
+    "rightZoneTitle": "Telephone Operators",
+    "rightSteps": [
+      {
+        "title": "Check the directory",
+        "detail": "Identify entries that fit the stated request using approved directory records."
+      },
+      {
+        "title": "Resolve an ambiguity",
+        "detail": "Clarify which destination is intended through the authorized review process. Preserve a record of alternate matches."
+      },
+      {
+        "title": "Document the connection state",
+        "detail": "Record the approved destination or hold the request as unresolved. Pass the status to the responsible person."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "Compare the assignment behind the phone. Reception can include routing calls. A telephone operator can work from a switchboard while owning a different type of request.",
+    "roleAColumn": "Receptionists and Information Clerks",
+    "roleBColumn": "Telephone Operators",
+    "expandButtonLabel": "Show Role overlap and Moving between roles",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "A documented visit, appointment or information response that helps a person reach the right part of the organization. The host or supervisor confirms unresolved access or office conditions.",
+        "roleB": "A verified directory assistance or connection record. The operator finds or confirms a listed destination, handles an unresolved request and documents the status within their authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Tools and records",
+        "roleA": "Appointment calendars, policy and information directories, visitor-status records and a phone system. Check what the workplace actually records and which information may be communicated.",
+        "roleB": "Directory and switchboard tools, queues, call routing records and approved public listings. A private branch exchange (PBX) or organizational voice system can be part of the environment. Verify which functions belong to this role.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Authority",
+        "roleA": "Reception can relay approved facts and organize appointments. An assigned host or supervisor decides exceptions and access. Staff should share only information needed for the authorized task.",
+        "roleB": "The operator verifies directory matches and assigned connection status. A directory supervisor can resolve conflicting entries. The operator does not decide a site visit or override another group’s access rules.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Setting and trade-offs",
+        "roleA": "Healthcare, public offices and business reception desks can involve visitor queues, interruptions and a ringing line. Ask how communication requests are prioritized during understaffed periods.",
+        "roleB": "Operator work can involve sustained listening, repeated lookups and back-to-back requests. The work setting might be an institutional switchboard or telecommunications services. Ask how breaks and complex escalations are handled.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Training and first role",
+        "roleA": "BLS describes high school or equivalent and on-the-job learning for reception. Employers may teach organization-specific scheduling, queue or privacy procedures.",
+        "roleB": "BLS detailed education data list high school or equivalent and short-term on-the-job training for telephone operators. Formal job titles and assigned systems vary by employer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Role overlap",
+        "roleA": "A receptionist may answer calls while coordinating appointments and walk-ins. Ask whether a separate switchboard or information desk exists and how unresolved requests move between them.",
+        "roleB": "Some jobs include several communication functions. The directory or connection duty can overlap with general call handling. California’s operator bulletin and a New York public call-service posting illustrate different work contexts.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Moving between roles",
+        "roleA": "Reception work can build listening and note quality. Telephone operation adds sustained directory and queue work and more precise connection status.",
+        "roleB": "Operator experience can build accurate routing and calm communication. Reception adds appointment records, visitor coordination and physical-site context.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two departments share a public name",
+    "summary": "This simulated office uses a mock appointment record and public-style directory. No actual call, visitor lookup, private record or service use takes place.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "The appointment says Facilities Services but does not give a building. The directory lists East and West entries. Neither has been verified for the visit.",
+    "triggerCaveat": "The review owners and deadline are part of a synthetic practice workflow. The exercise treats service access and a listing as distinct evidence.",
+    "rows": [
+      {
+        "stage": "Hold the visit directions",
+        "roleLabel": "Reception",
+        "tone": "roleA",
+        "verifiedFacts": "The appointment time and department label are visible.",
+        "openGaps": "The site is missing and neither directory entry confirms it.",
+        "actionAndApproval": "Ask the assigned host to verify the intended building. Keep directions pending while recording the appointment as listed."
+      },
+      {
+        "stage": "Hold the directory destination",
+        "roleLabel": "Telephone operator",
+        "tone": "roleB",
+        "verifiedFacts": "Two entries have the same main service label.",
+        "openGaps": "The intended one is unresolved.",
+        "actionAndApproval": "Record the duplicate match for the directory supervisor. Keep the connection unresolved until an authorized match is established."
+      },
+      {
+        "stage": "Confirm separate records",
+        "roleLabel": "Host and directory supervisor",
+        "tone": "roleB",
+        "verifiedFacts": "Both can report a later disposition by a written status update.",
+        "openGaps": "An acknowledged appointment does not settle a directory conflict.",
+        "actionAndApproval": "Have each owner record which item they checked. When the statuses are known, share the approved information through the assigned role."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Verify the building and the destination independently",
+    "recoveryAcceptanceCriteria": "The appointment record can show which host confirmed the building. The directory record can show who verified the listing. Keep the relevant date, decision and unknowns in both handoffs rather than guessing from the shared name.",
+    "defenseLayerNote": "A listed destination can be correct for one department and irrelevant to the visit. Check each record’s purpose before passing information along."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "Both are exact national employment categories. The amount of paid time, benefit coverage and type of shifts can differ by setting.",
+    "salaryHeading": "What the U.S. wage figures measure",
+    "salaryBody": "The telephone operator median of $41,740 falls above the receptionist median of $38,010 and below the receptionist 75th percentile of $45,130. May 2025 U.S. BLS OEWS annual p10, p25, p50, p75 and p90 were $28,760, $33,960, $38,010, $45,130 and $49,950 for Receptionists and Information Clerks (43-4171). Telephone Operators (43-2021) were at $31,510, $36,920, $41,740, $51,510 and $62,950. Both are exact same-period national rows of annual straight-time gross wages for covered employees. Overtime premiums and benefits are excluded. The $3,730 median difference describes those rows, without explaining how a job change would affect pay.\n\nAn offer may quote hourly or salaried base and separate terms for holidays, weekends, overnight coverage or temporary assignment. Confirm paid training, guaranteed hours and which additions depend on the posted schedule. Replacing one kind of shift with another may change income even if base pay does not change.\n\nCompare offers in the same city and at the same work stage on guaranteed hours, regular wage, benefits and travel. Put equipment or training expenses, time out of work and any paid training into a five-year calendar. Compare a regular schedule and a lower-hours schedule so additional pay is not counted before it is earned.",
+    "certs": [
+      {
+        "name": "California public telephone operator example",
+        "officialScope": "California’s public telephone operator examination bulletin documents a switchboard and operator role for a particular administration and period.",
+        "workplaceBoundary": "A historical recruitment example shows the work context. It does not establish a current vacancy, law or wage for every position.",
+        "verificationTips": "Ask the target employer which directory and approval responsibilities it assigns.",
+        "officialLinks": [
+          {
+            "label": "California CalCareers telephone operator bulletin",
+            "href": "https://calcareers.ca.gov/JOBSGEN/6A902.PDF"
+          }
+        ]
+      },
+      {
+        "name": "New York public call and directory examples",
+        "officialScope": "New York City publishes its Green Book government directory and a named public Call Agent role with assigned information service duties.",
+        "workplaceBoundary": "A public call service and a directory show adjacent work contexts. The posting does not make Call Agent the same occupation as Telephone Operator.",
+        "verificationTips": "Confirm whether the target role handles connections, directories, visits or broader customer support.",
+        "officialLinks": [
+          {
+            "label": "NYC Green Book directory",
+            "href": "https://www.nyc.gov/site/dcas/about/green-book.page"
+          },
+          {
+            "label": "NYC Call Agent example",
+            "href": "https://cityjobs.nyc.gov/job/call-agent-bureau-of-customer-support-in-queens-jid-48173"
+          }
+        ]
+      },
+      {
+        "name": "Telephone relay is a separate service",
+        "officialScope": "Federal telecommunications relay rules define relay services and communications assistants in their own context.",
+        "workplaceBoundary": "An office switchboard or directory assignment does not automatically create a telecommunications relay role. Employee training and permissions come from the actual service and setting.",
+        "verificationTips": "Review the employer’s duties and identify whether they are front desk, directory services or a regulated relay function.",
+        "officialLinks": [
+          {
+            "label": "Federal TRS definitions and provisions",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2024-title47-vol3/xhtml/CFR-2024-title47-vol3-part64-subpartF.html"
+          },
+          {
+            "label": "BLS occupational education table",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to check before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Workload",
+        "question": "What share of the regular shift is in-person help, general calls or directory work?"
+      },
+      {
+        "label": "Schedule",
+        "question": "Which hours and training periods are contracted and how are additional shifts handled?"
+      },
+      {
+        "label": "Privacy",
+        "question": "Which details may I document and which may I pass to another team?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolio",
+    "title": "Four weeks with simulated visitor and directory records",
+    "summary": "No actual contact, caller records, dialing or public service use. Use invented offices and the public references for structure, then give a reviewer complete paper inputs.",
+    "tracks": [
+      {
+        "id": "plan-1",
+        "title": "Reception track",
+        "badge": "Visit status and host contact",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read a public agency directory description. Create a synthetic office orientation sheet listing four invented teams, public directions and the person who can confirm any visit."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create an invented five-row appointment calendar with two missing fields. Draft a status inventory showing dates, review owner and which facts remain unknown."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use a short mock service policy to build a handoff template. Include the approved purpose, information to share, date and review stage. Ask a reader to catch one deliberately unnecessary field."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare an administrative walk-in queue recap for six synthetic events. Show waiting, confirmed and incomplete states and give a checkable reason for each open item."
+          }
+        ]
+      },
+      {
+        "id": "plan-2",
+        "title": "Operator track",
+        "badge": "Directory and queue documentation",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a synthetic directory with eight label, region and destination rows and two repeated names. Add an answer key that lets another person check which matches are unique."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draw a paper-only queue snapshot containing four synthetic requests. Label which requests have an approved destination and which still need a reviewer, without using any actual numbers."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Prepare a duplicate-name issue log for three invented directory revisions. Verify that the older and newer source labels and responsible reviewer remain visible."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a one-page approved information guide using an invented directory and a mock supervisor policy. A reader should be able to locate each authorized response and see two boundary cases left unresolved."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Choose the communication tasks you want to own",
+    "summary": "Test a short record exercise and compare working conditions separately.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Identify an ambiguous request",
+        "summary": "Write a clarification that does not ask for unneeded personal details.",
+        "interviewQuestions": [
+          "Who helps when the advertised destination has two matches?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Record a review state",
+        "summary": "Keep appointment, directory and connection states separate.",
+        "interviewQuestions": [
+          "Where does the authorization to complete a handoff appear?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Write a clean handoff",
+        "summary": "Name the source, pending question and next owner.",
+        "interviewQuestions": [
+          "Which details should go into a status rather than a private file?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Work pace",
+        "summary": "Check sustained phone activity, interruptions and break coverage.",
+        "interviewQuestions": [
+          "What is the regular request volume and how are surge periods handled?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Schedule",
+        "summary": "Office and operator shifts can differ in evenings and weekend work.",
+        "interviewQuestions": [
+          "What hours are guaranteed and what is the coverage arrangement?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Responsibility",
+        "summary": "A role can focus on routing, a public desk or a combination.",
+        "interviewQuestions": [
+          "Which tasks can I independently complete after training?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Would I spend more of my shift on visits, appointments, information or telephone inquiries?",
+      "Does the role own directory verification and connection status, and who resolves an ambiguous listing?"
+    ],
+    "crossTrackNote": "Compare the actual work, even if two postings both mention a switchboard.",
+    "offlinePrintHint": "Bring a mock record instead of a real appointment or caller file."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with an unresolved directory and visit entry",
+    "summary": "Choose one track. Read one minute, draft three, verify one. Only simulated public-style labels appear below. No names, numbers, private records or real service use are needed.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Appointment A1 says Monday 10:30 a.m., Facilities Services. The building is unverified. Directory D2 lists two matches, Facilities Services East and Facilities Services West. The appointment does not identify either one. Zero destinations are confirmed by the packet."
+      },
+      {
+        "text": "The assigned host verifies the visit and building. The directory supervisor checks the public listing match. The desk coordinator approves a combined status note by 9:45 a.m. Monday. No routing or directions can be confirmed from the available records."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "NYC public directory overview",
+        "href": "https://www.nyc.gov/site/dcas/about/green-book.page"
+      },
+      {
+        "label": "California operator work setting example",
+        "href": "https://calcareers.ca.gov/JOBSGEN/6A902.PDF"
+      }
+    ],
+    "taskA": {
+      "title": "A. Draft the reception status",
+      "instruction": "Record the 10:30 a.m. appointment as listed, the building gap and who checks it. Preserve directory ambiguity and both review roles before the deadline."
+    },
+    "taskB": {
+      "title": "B. Draft the directory status",
+      "instruction": "Give the two matches and the verified count. Keep the destination pending, name all handoff owners and record the appointment time and building issue."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass by meeting every Common check and every check for your selected track.",
+    "rubricItems": [
+      "Common: State Monday 10:30 a.m., two matches, zero verified and building unknown.",
+      "Common: Name host and directory supervisor verification and coordinator approval by 9:45 a.m. Monday.",
+      "Track A: Route the building and appointment confirmation to the host.",
+      "Track A: Do not give directions on an unverified building.",
+      "Track B: Name both D2 matches and preserve the unconfirmed destination.",
+      "Track B: Route listing verification to the directory supervisor."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "A1 lists Facilities Services at 10:30 a.m. Monday. Ask the host to verify the visit and building before providing directions. D2 has two matches, Facilities Services East and West, and zero are verified. The directory supervisor checks the intended listing. The building and route stay unresolved. I would send both open states to the desk coordinator for approval of the status note by 9:45 a.m. Monday.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "D2 has two matches, Facilities Services East and Facilities Services West, with zero verified destinations. Send the ambiguity to the directory supervisor and leave the connection pending. A1 lists 10:30 a.m. Monday, but the building remains unverified, so the host checks the visit and building. Record both gaps rather than giving directions. The desk coordinator approves the combined status by 9:45 a.m. Monday."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use a next step that helps you compare front-desk and directory responsibilities, rather than choosing from a title alone.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Receptionists and Information Clerks",
+        "href": "/en/career/jobs/receptionists-and-information-clerks"
+      },
+      {
+        "label": "Telephone Operators",
+        "href": "/en/career/jobs/telephone-operators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "overlap",
+      "question": "Is a telephone operator just a receptionist who is on the phone?",
+      "answer": "The jobs can overlap on calls, but reception also handles visits and appointments. Telephone operation centers on finding or connecting a destination and recording its status. Ask which assignment drives the actual workday."
+    },
+    {
+      "id": "relay",
+      "question": "Does a switchboard job qualify me for telecommunications relay work?",
+      "answer": "Relay services use their own federal definitions and provider or employer requirements. An ordinary switchboard role can develop listening and routing skills but does not automatically establish a relay assignment."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare offers with similar hourly rates?",
+      "answer": "Compare guaranteed hours, shift terms, benefits, training and travel. Ask whether progression includes verifying complex requests rather than only higher traffic. Align city and hiring stage, then compare committed cash against expected extra shifts."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "An approved voice system can organize queues and route calls using defined information. A document tool can format an authorized status note. Staff still verify identity where required, protect information and resolve ambiguous destinations under the service’s rules."
+    },
+    {
+      "id": "skills",
+      "question": "What moves between reception and operator work?",
+      "answer": "Clear listening, calm explanations and precise documentation transfer. Reception adds visitor and appointment coordination. Operator work adds sustained directory verification and connection tracking."
+    },
+    {
+      "id": "practice",
+      "question": "Can I practice without using a phone line or personal data?",
+      "answer": "Yes. Use a synthetic directory and appointment card. Put the two possible matches, missing evidence and reviewers in a note and ask someone to find which facts are verified."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "U.S. occupation and wage data",
+      "links": [
+        {
+          "label": "O*NET receptionists",
+          "href": "https://www.onetonline.org/link/summary/43-4171.00#Tasks"
+        },
+        {
+          "label": "O*NET telephone operators",
+          "href": "https://www.onetonline.org/link/summary/43-2021.00#Tasks"
+        },
+        {
+          "label": "Receptionist national wage table",
+          "href": "https://www.onetonline.org/link/localwages/43-4171.00"
+        },
+        {
+          "label": "BLS receptionist guide",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm"
+        },
+        {
+          "label": "BLS occupations and entry",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "May 2025 wage tables",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "label": "BLS wage survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "Telephone operator national wage table",
+          "href": "https://www.onetonline.org/link/localwages/43-2021.00"
+        }
+      ]
+    },
+    {
+      "id": "states",
+      "title": "Named public work examples",
+      "links": [
+        {
+          "label": "California telephone operator exam bulletin",
+          "href": "https://calcareers.ca.gov/JOBSGEN/6A902.PDF"
+        },
+        {
+          "label": "New York City call agent posting",
+          "href": "https://cityjobs.nyc.gov/job/call-agent-bureau-of-customer-support-in-queens-jid-48173"
+        },
+        {
+          "label": "NYC Green Book public directory",
+          "href": "https://www.nyc.gov/site/dcas/about/green-book.page"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Phone systems and role scope",
+      "links": [
+        {
+          "label": "Federal telecommunications relay scope",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2024-title47-vol3/xhtml/CFR-2024-title47-vol3-part64-subpartF.html"
+        },
+        {
+          "label": "Microsoft Teams voice applications overview",
+          "href": "https://learn.microsoft.com/en-us/microsoftteams/aa-cq-plan-overview"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,603 @@
+{
+  "pairId": "electricians-vs-manufactured-building-and-mobile-home-installers",
+  "locale": "en",
+  "title": "Electricians vs. Manufactured Home Installers: Which Work Fits You?",
+  "description": "Compare electrical work and manufactured-home setup through tasks, training, pay and a shared site handoff.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A manufactured home is set on its foundation, but its electrical service still needs a documented handoff. One person follows the assigned wiring and equipment work; another coordinates the home’s positioning, supports and anchoring. Electricians install, maintain or repair assigned electrical systems. Manufactured building and mobile home installers set up units and manage assigned interfaces under the project’s instructions and authority. Their work can meet at one home without either title automatically granting the other role’s credentials. If you like following a circuit from plan to documented result, examine electrical work. If the relationship between a unit, its foundation and the installation sequence interests you, examine setup.",
+    "roleA": {
+      "badgeTitle": "Electrician",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Electrician",
+      "keywords": "Wiring, conduit, panel, work order"
+    },
+    "roleB": {
+      "badgeTitle": "Manufactured Home Installer",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Manufactured building and mobile home installer",
+      "keywords": "Foundation, anchoring, setup instructions, utility interface"
+    },
+    "interviewBoundaryTitle": "Ask where the work stops",
+    "interviewBoundaryQuestions": [
+      "Which wiring and equipment will I work on, who supervises me, and who reviews the completed record?",
+      "Which setup steps and utility interfaces does this crew handle, and which are assigned to another authorized trade?"
+    ],
+    "riasecBoundaryNote": "Both labels rank the top three axes in FermatMind’s occupation vectors; the separate O*NET interest code for each is RC. Interests describe activities to explore, not competence, a license or a hiring decision."
+  },
+  "topology": {
+    "title": "One home, two connected work streams",
+    "summary": "The same home has a setup record and an electrical record. Each stream follows its own instructions and review.",
+    "ariaLabel": "Three steps each for electrical work and manufactured-home setup",
+    "leftZoneTitle": "Electrical work",
+    "leftSteps": [
+      {
+        "title": "Read the assignment",
+        "detail": "Identify the home, service scope, plans and permit conditions. The employer identifies the person authorized for each electrical task."
+      },
+      {
+        "title": "Complete assigned work",
+        "detail": "Qualified workers install or maintain the assigned wiring and equipment under the project’s procedures. A setup note is not proof that electrical work is complete."
+      },
+      {
+        "title": "Transfer the result",
+        "detail": "Give the designated reviewer the work record, required test evidence and unresolved items. The reviewer checks the established acceptance criteria before any release decision."
+      }
+    ],
+    "centerZoneTitle": "Shared home and handoff",
+    "upperBridge": {
+      "title": "Shared identity",
+      "line1": "One home, one installation site",
+      "line2": "Separate electrical and setup records"
+    },
+    "lowerBridge": {
+      "title": "Release decision",
+      "line1": "Review against previously approved criteria",
+      "line2": "Resolve exceptions and record acceptance before a decision"
+    },
+    "rightZoneTitle": "Home installation",
+    "rightSteps": [
+      {
+        "title": "Plan the setup",
+        "detail": "Identify the unit, site, foundation and manufacturer instructions. Confirm who is responsible for permits and each interface."
+      },
+      {
+        "title": "Record the installation",
+        "detail": "The authorized crew performs its assigned positioning, support and anchoring work and records required details. An installation note does not establish electrical acceptance."
+      },
+      {
+        "title": "Hand off open items",
+        "detail": "The installer sends the setup record and unresolved utility questions to the installation lead and the electrical lead. Each verifies its own scope."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the titles",
+    "summary": "Compare the deliverable, tools and conditions before choosing a training path.",
+    "roleAColumn": "Electrician",
+    "roleBColumn": "Manufactured home installer",
+    "expandButtonLabel": "Show 4 more rows: conditions, training, work cycle and transition",
+    "collapseButtonLabel": "Hide 4 rows: conditions, training, work cycle and transition",
+    "rows": [
+      {
+        "id": "object",
+        "dimension": "What you deliver",
+        "roleA": "An assigned wiring, equipment or fixture installation or repair, supported by a work record and required review. An electrician may work on new construction or an existing system; the plans and employer define the job.",
+        "roleB": "A unit positioned and set up to the assigned instructions, with records for foundation, supports, anchoring and open interfaces. The exact work depends on the home and site.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "Who assigns the work",
+        "roleA": "Electrical contractors and facility employers assign different combinations of construction, maintenance and repair. The work order identifies the building or equipment, the people supervising and the inspection pathway.",
+        "roleB": "A manufactured-home installation business or setup contractor can assign site work in coordination with the home supplier, property owner and other trades. Confirm who controls scheduling and who owns each record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Plans, wiring diagrams, conduit, conductors, electrical equipment and job records connect the assignment to a completed system. Test instruments require training and the employer’s safe procedures.",
+        "roleB": "Manufacturer setup instructions, foundation plans, supports, anchors, measuring equipment and installation records connect the delivered unit to its site. The instructions for a particular home govern the details.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "Review and responsibility",
+        "roleA": "Identify the panel or service work and transfer the required results to the electrical reviewer. A recorded task, inspection, acceptance and permission to energize or occupy are distinct decisions.",
+        "roleB": "Identify the unit and setup records, then route an unresolved utility interface to the responsible trade. A signature on one installation record is not blanket approval of all electrical work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Conditions and trade-offs",
+        "roleA": "Construction and maintenance assignments can involve physical work, access to confined or elevated areas and coordination around schedules. Ask how work is supervised, how travel is paid and what protective procedures apply.",
+        "roleB": "Setup can involve outdoor sites, lifting and positioning equipment, changing weather and travel between homes. Ask who provides equipment, how weather delays are paid and what support is available for physically demanding work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "training",
+        "dimension": "Education and entry",
+        "roleA": "A high school credential and an apprenticeship or other recognized training route can build paid experience alongside instruction. State and local rules and the employer determine the route and the work a trainee may perform.",
+        "roleB": "Learn the specific setup instructions, site preparation and documentation under qualified supervision. Compare required state installer credentials with any employer training; a short course alone does not authorize every installation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "Work cycle and friction",
+        "roleA": "New construction and maintenance involve different schedules. An opening may emphasize repeated conduit installation, troubleshooting or service calls; ask what a new worker will actually learn and whether emergency work is assigned.",
+        "roleB": "A home must fit its site and its installation plan. Delays at the foundation, delivery, utility or inspection interface can change the sequence. Ask how the crew handles waiting time and coordination with other trades.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Moving between paths",
+        "roleA": "Drawing literacy, measurement and clear documentation can transfer to setup coordination, but electrician credentials do not automatically confer installer authority.",
+        "roleB": "Site coordination, measuring and reading manufacturer instructions can transfer to electrical training. Electrical licensing, supervision and demonstrated skills still depend on the actual jurisdiction and work.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A single home, an unfinished utility handoff",
+    "summary": "This fictional case shows how the two records meet without transferring authority.",
+    "triggerLabel": "At the site: ",
+    "triggerBody": "Home H-23 has setup notes for site preparation and anchoring. Its electrical test date and supporting record are missing. The project’s installation lead is the designated decision-maker for the simulated handoff; the electrical lead identifies a qualified and authorized person for the electrical work and verification. The missing record does not prove a failed test or a safe condition.",
+    "triggerCaveat": "The people, home and assignments are fictional. Actual work follows the project’s permits, manufacturer instructions, jurisdiction and employer authorization.",
+    "rows": [
+      {
+        "stage": "Identify the setup",
+        "roleLabel": "Installer",
+        "tone": "roleB",
+        "verifiedFacts": "The working checklist records site preparation and anchoring.",
+        "openGaps": "The signed completion certificate and electrical test record are not supplied.",
+        "actionAndApproval": "The installer sends the setup notes and gaps to the installation lead, without signing for another party."
+      },
+      {
+        "stage": "Identify the electrical record",
+        "roleLabel": "Electrician",
+        "tone": "roleA",
+        "verifiedFacts": "The electrical test date and supporting documentation are absent from this fictional packet.",
+        "openGaps": "The test result, the qualifications of any proposed tester and the inspection outcome are unknown.",
+        "actionAndApproval": "The electrical lead assigns an authorized person to verify the actual work and required evidence under the governing procedures."
+      },
+      {
+        "stage": "Decide next steps",
+        "roleLabel": "Installation lead",
+        "tone": "roleB",
+        "verifiedFacts": "The two records concern the same home but cover different responsibilities.",
+        "openGaps": "Acceptance and any outstanding exceptions must be resolved by the relevant roles.",
+        "actionAndApproval": "The installation lead coordinates the decision after the electrical and installation reviewers assess their own scopes against previously approved criteria; authorized personnel carry out any required work."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Conditions for a release decision",
+    "recoveryAcceptanceCriteria": "Before deciding whether work may resume or the home may be occupied, the appropriate roles check the actual work against the previously approved project criteria, accept their scopes or resolve exceptions, and complete the required records and approvals. A document alone cannot establish safety or authorize occupancy.",
+    "defenseLayerNote": "A missing field is an information gap. It is neither a failed test nor a safe-condition finding; the project’s actual authorities determine the release."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry and licensing",
+    "summary": "Start with the national framework, then check the state, task and employer.",
+    "salaryHeading": "May 2025 annual employee wages",
+    "salaryBody": "The wage ranges overlap: the installer 90th percentile is above the electrician 25th percentile, so a median alone cannot price a particular job. For electricians, the 10th, 25th, median, 75th and 90th percentiles were $42,640, $49,430, $63,190, $83,940 and $108,510. For manufactured building and mobile home installers, they were $27,120, $35,800, $45,990, $51,970 and $60,810. These are distinct occupation estimates for the same national market and May 2025 period; the electrician median is $17,200 higher, but the difference between group medians is not an individual offer. OEWS covers wage and salary employees and excludes self-employed people, overtime premiums and benefits.\n\nPay may include an hourly base, overtime under the actual plan, travel or site allowances and employer benefits. A licensed electrician’s assigned responsibilities and an installer’s setup and site coordination are different scopes; whether either changes a grade or bonus is an employer decision. Minnesota’s electrician median was $78,160 and Texas’s installer median was $34,910 in the same survey year. They are different states and occupations, not matched offers; the directly reviewed Minnesota installer page has no 2025 estimate. Do not subtract these examples as a local job premium.\n\nFor competing local offers at a similar level, convert guaranteed wages and paid hours to the same 12-month period. List overtime assumptions, travel, tools, benefits and unpaid delays separately. For the first 60 months, total actual or written guaranteed cash month by month, using zero for unpaid months, then subtract tuition after aid, required fees, tools and borrowing costs. Compare paid apprenticeship time with any training costs and unpaid time in the setup route; do not assume future raises or subtract an unpaid interval twice. A degree, course or paper portfolio is not a substitute for required authorization.",
+    "certs": [
+      {
+        "name": "National installation framework",
+        "officialScope": "HUD administers a manufactured-home installation program in participating states; other states administer their own installation programs. The governing authority depends on the location.",
+        "workplaceBoundary": "A manufactured-home installation credential and an individual electrician credential have different purposes. Neither automatically authorizes the other occupation’s full scope.",
+        "verificationTips": "Identify the home, state, employer and exact work, then check the relevant installation program and electrical authority.",
+        "officialLinks": [
+          {
+            "label": "HUD manufactured-home program",
+            "href": "https://www.hud.gov/hud-partners/manufactured-home"
+          }
+        ]
+      },
+      {
+        "name": "Minnesota installer and electrical credentials",
+        "officialScope": "Minnesota DLI describes a manufactured-home installer license and separately regulates electrical contractors. Its on-site testing form lists specific eligible parties and addresses witnessing and documentation.",
+        "workplaceBoundary": "The form names the licensed electrical contractor of record for the project, a licensed installer of record approved by CCLD as capable of the specified testing, and the manufacturer’s IPIA agent. It does not authorize every installer to do all electrical work.",
+        "verificationTips": "Check the individual’s status, specified task, state approval and witness requirements before assigning the work.",
+        "officialLinks": [
+          {
+            "label": "Minnesota installer licensing",
+            "href": "https://www.dli.mn.gov/business/manufactured-structures/license-manufactured-home-installer"
+          },
+          {
+            "label": "Minnesota electrical contractors",
+            "href": "https://www.dli.mn.gov/business/electrical-contractors"
+          }
+        ]
+      },
+      {
+        "name": "Texas scope and limited exception",
+        "officialScope": "Texas distinguishes manufactured-housing installer licensing from electrician licensing. TDLR describes a limited electrician-license exemption for certain licensed manufacturers or installers in specified HUD-code or modular construction or assembly.",
+        "workplaceBoundary": "The cited exception excludes service entrance conductors and is not a blanket exemption for all electrical work. Other state and local obligations may still apply.",
+        "verificationTips": "Check the exact person, structure, task and service-entrance boundary with the relevant authority.",
+        "officialLinks": [
+          {
+            "label": "Texas electrician exemptions",
+            "href": "https://www.tdlr.texas.gov/electricians/exemptions.htm"
+          },
+          {
+            "label": "Texas manufactured housing licensing FAQ",
+            "href": "https://www.tdhca.texas.gov/frequently-asked-questions-licensing"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions about the actual offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Electrical",
+        "question": "Which tasks can a trainee perform, who supervises the work, and how are instruction and travel paid?"
+      },
+      {
+        "label": "Installation",
+        "question": "Which setup and utility interfaces does the crew handle, and who holds the required credentials?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Use these as independent questions rather than a combined score.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "drawings",
+        "track": "roleA",
+        "label": "Follow an electrical plan",
+        "summary": "Match an assigned system to a drawing and work record without performing electrical work.",
+        "interviewQuestions": [
+          "How do trainees learn to read site plans?"
+        ]
+      },
+      {
+        "id": "setup",
+        "track": "roleB",
+        "label": "Read setup instructions",
+        "summary": "Locate the unit, support and anchoring information in a public installation document.",
+        "interviewQuestions": [
+          "Who checks the manufacturer’s instructions on site?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleB",
+        "label": "Write a handoff",
+        "summary": "Separate completed setup notes from unknown utility evidence.",
+        "interviewQuestions": [
+          "Who receives an unresolved utility question?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "travel",
+        "track": "roleB",
+        "label": "Site travel and weather",
+        "summary": "Ask how sites, weather delays, travel and equipment are handled.",
+        "interviewQuestions": [
+          "Is travel time paid?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "track": "roleA",
+        "label": "Schedule and supervision",
+        "summary": "Ask about shifts, service calls and the supervision available to new workers.",
+        "interviewQuestions": [
+          "Who supervises an apprentice on site?"
+        ]
+      },
+      {
+        "id": "physical",
+        "track": "roleB",
+        "label": "Physical work and support",
+        "summary": "Discuss lifting, access and the equipment the employer supplies.",
+        "interviewQuestions": [
+          "How are physically demanding setup tasks assigned?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews each work record and assigns the next authorized person?"
+    ],
+    "crossTrackNote": "Both tracks use plans and handoffs, but one occupation’s title does not confer the other’s authority.",
+    "offlinePrintHint": "Bring a fictional handoff and two specific questions to an employer."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use the tool that answers your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore interests in practical work and organized tasks.",
+        "purposeHint": "Use it when your direction is still open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Consider work style, schedules and conditions.",
+        "purposeHint": "Use it to examine the conditions you prefer.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare two careers",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another occupation",
+        "description": "Compare another pair of occupations.",
+        "purposeHint": "Use it when another role is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare questions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Record your employer questions",
+        "description": "Record your next employer questions.",
+        "purposeHint": "Use it to prepare an interview or action plan.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each occupation profile",
+    "profileLinks": [
+      {
+        "label": "Electricians",
+        "href": "/en/career/jobs/electricians"
+      },
+      {
+        "label": "Manufactured Building and Mobile Home Installers",
+        "href": "/en/career/jobs/manufactured-building-and-mobile-home-installers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How do the pay packages differ?",
+      "answer": "Compare the written structure before comparing headline rates. An electrician offer may specify an hourly rate and paid apprenticeship steps; a setup offer may specify hourly pay, travel, site allowances or other terms. Check how assigned responsibility, qualification and supervision enter the employer’s grade or bonus decisions. Avoid a position that leaves a newcomer indefinitely copying paperwork or following a crew without learning wiring or setup: ask for supervised access to the core work. For same-city, similar-level offers, convert guaranteed cash and paid hours to the same period, then list overtime, travel, tools, benefits and uncertain work separately. A posted rate is not proof of guaranteed hours."
+    },
+    {
+      "id": "license",
+      "question": "Is there one national license for both jobs?",
+      "answer": "No. Manufactured-home installation is governed through HUD or a state program depending on the state, while electrical credentials have their own state and local requirements. Identify the actual task and jurisdiction before relying on a credential. Business, individual, testing and inspection roles are distinct."
+    },
+    {
+      "id": "overlap",
+      "question": "Can an installer handle an electrical interface?",
+      "answer": "Some defined tasks may fall within a properly authorized person’s scope, but the title alone is not enough. Minnesota’s testing form names specific qualified parties and conditions. Texas describes a limited exception for certain licensed housing manufacturers or installers and excludes service entrance conductors. Verify the specific work and person."
+    },
+    {
+      "id": "training",
+      "question": "Do I need a four-year degree?",
+      "answer": "A four-year degree is not the only way to enter either field. Electrical apprenticeship combines instruction with supervised work; installer training and state requirements vary. Compare tuition after aid, paid training, fees, tools and the time until you can take the assigned work, rather than comparing credentials by title alone."
+    },
+    {
+      "id": "transition",
+      "question": "Can I move from setup to electrical work?",
+      "answer": "Yes, transferable reading, measuring and site coordination can help you explore the transition. They do not replace the jurisdiction’s electrical training, supervision or licensing requirements. Ask a prospective employer which prior experience it recognizes and what the next authorized training step is."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A document tool can organize a setup checklist or summarize a work order when the employer permits it. A person must check the correct home, current instructions and omitted information. Software output does not verify a physical installation, make a test safe, confer a license or approve energization or occupancy."
+    },
+    {
+      "id": "try",
+      "question": "How can I try the work safely?",
+      "answer": "Read the public Minnesota certificate and testing form, then draft a fictional handoff. Keep it on paper: do not connect, test, energize or inspect a home. The exercise tests how you organize an open question, not whether you are qualified to perform the work."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build a paper portfolio in either track",
+    "summary": "Choose one track. Use the free public O*NET and state materials linked below; all deliverables are fictional paper work, not physical installation or electrical activity.",
+    "tracks": [
+      {
+        "id": "electrical",
+        "title": "Electrical documentation track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET electrician tasks. Make a one-page map of three assigned activities, their deliverables and two employer questions. Cite the task source and mark all hands-on activity outside the exercise."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read Minnesota’s electrical contractor information. Draw a one-page distinction between a contractor’s regulated role and an individual worker’s assigned tasks. Include two facts from the page and one question for the regulator; do not claim a license."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the public Minnesota systems-testing form to list its testing parties, the state-approval condition for the installer of record, its witnessing requirement and eligible witness roles, and the actual signature and date fields. Identify three source facts and one qualification unknown; do not perform a test."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Draft a fictional electrical work-order handoff for a different home. Include its identity, assigned scope, two unknowns, reviewer and authorized executor to be determined. Check it against the previous three source notes and leave acceptance open."
+          }
+        ]
+      },
+      {
+        "id": "installation",
+        "title": "Home installation track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET’s installer task list. Produce a one-page map of three setup tasks, two materials or interfaces and one task that requires the employer to define authority. Cite the source and perform no physical work."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the public Minnesota installation certificate. Create a blank-field inventory separating foundation or anchoring items, utility work and installer signature. Identify at least two fields in each relevant group without completing a real certificate."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read Minnesota’s installer licensing and electrical contractor pages. Draw a two-column map of the installer credential and the electrical contractor role. Include one jurisdiction question and one reason these authorities are separate."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a fictional setup sequence for another home using the public certificate as a record guide. Produce a one-page handoff with unit identity, two setup records, two open interfaces and the installation reviewer. Mark physical work and release as outside this exercise."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupation tasks",
+      "links": [
+        {
+          "label": "O*NET electricians 47-2111",
+          "href": "https://www.onetonline.org/link/summary/47-2111.00"
+        },
+        {
+          "label": "O*NET manufactured building and mobile home installers 49-9095",
+          "href": "https://www.onetonline.org/link/summary/49-9095.00"
+        },
+        {
+          "label": "BLS electricians occupational outlook",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 wage sources",
+      "links": [
+        {
+          "label": "Electrician national and state wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2111.00"
+        },
+        {
+          "label": "Installer national and state wages",
+          "href": "https://www.onetonline.org/link/localwages/49-9095.00"
+        },
+        {
+          "label": "OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        },
+        {
+          "label": "Minnesota electrician wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2111.00?st=MN"
+        },
+        {
+          "label": "Texas installer wages",
+          "href": "https://www.onetonline.org/link/localwages/49-9095.00?st=TX"
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "Installation and licensing authorities",
+      "links": [
+        {
+          "label": "HUD manufactured-home program",
+          "href": "https://www.hud.gov/hud-partners/manufactured-home"
+        },
+        {
+          "label": "Minnesota installer licensing",
+          "href": "https://www.dli.mn.gov/business/manufactured-structures/license-manufactured-home-installer"
+        },
+        {
+          "label": "Minnesota electrical contractors",
+          "href": "https://www.dli.mn.gov/business/electrical-contractors"
+        },
+        {
+          "label": "Texas electrician exemptions",
+          "href": "https://www.tdlr.texas.gov/electricians/exemptions.htm"
+        },
+        {
+          "label": "Texas housing licensing",
+          "href": "https://www.tdhca.texas.gov/frequently-asked-questions-licensing"
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Public installation records",
+      "links": [
+        {
+          "label": "Minnesota installation compliance certificate, page 1",
+          "href": "https://www.dli.mn.gov/sites/default/files/pdf/ms_installation_cert.pdf#page=1"
+        },
+        {
+          "label": "Minnesota on-site systems testing form, PDF page 13",
+          "href": "https://www.dli.mn.gov/sites/default/files/pdf/bolas-ms.pdf#page=13"
+        }
+      ]
+    }
+  ],
+  "desktopExercise": {
+    "sectionTitle": "A manufactured home awaits an electrical test record",
+    "summary": "Choose one five-minute paper-only track. This fictional record does not authorize setup, testing, connection or occupancy.",
+    "publicLinksHeading": "Public materials: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Minnesota manufactured home installation compliance certificate, page 1",
+        "href": "https://www.dli.mn.gov/sites/default/files/pdf/ms_installation_cert.pdf#page=1",
+        "note": "Read utility and signature fields."
+      },
+      {
+        "label": "Minnesota on-site systems testing, PDF page 13",
+        "href": "https://www.dli.mn.gov/sites/default/files/pdf/bolas-ms.pdf#page=13",
+        "note": "Read eligible testing and witnessing roles."
+      }
+    ],
+    "factSummaryHeading": "Fictional record card: ",
+    "factSummarySegments": [
+      {
+        "text": "In fictional Minnesota home H-23, the installer’s working checklist notes that site preparation and anchoring were recorded, but the electrical connection test date and test documentation are blank. No signed completion certificate, inspection result or authorization to occupy is supplied. A blank field is missing evidence, not proof of a failed test or unsafe condition. The installation lead receives setup questions; the electrical lead receives electrical questions."
+      },
+      {
+        "text": "Minnesota’s certificate has separate utility-work and installer-signature fields. Its on-site testing form lists the licensed electrical contractor of record for the project, a licensed installer of record approved by the state as capable of the specified testing, or the manufacturer’s IPIA agent among persons who may complete the electrical testing. It also calls for witnessing and documentation. This example does not establish that a named person has any of those qualifications."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Electrical documentation question",
+      "instruction": "Identify the missing electrical test information and one role the Minnesota source lists as able to perform the specified testing. Send the question to the electrical lead; do not perform or approve a test."
+    },
+    "taskB": {
+      "title": "Track B: Installation record question",
+      "instruction": "Distinguish the checklist’s recorded setup items from the blank utility-test record and unsigned completion certificate. Send the missing documentation question to the installation lead without signing for anyone."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Pass both common checks and the two checks for the selected track.",
+    "rubricItems": [
+      "Common: Keep the record fictional and do not infer failed test, safe condition or approval to occupy.",
+      "Common: Send the missing information to the designated lead without doing or authorizing physical work.",
+      "Track A: Identify the missing electrical test date or documentation.",
+      "Track A: Correctly name one source-listed testing role without claiming that an arbitrary installer qualifies.",
+      "Track B: Distinguish recorded site and anchoring notes from the unverified utility test.",
+      "Track B: Identify the unsigned installation completion certificate and route that gap to the installation lead."
+    ],
+    "sampleAnswerALabel": "Electrical note: ",
+    "sampleAnswerA": "The fictional H-23 record lacks an electrical test date and the supporting test documentation. Minnesota’s form lists the licensed electrical contractor of record for the project as one possible testing party; it also lists other parties only under stated conditions. I would send the missing record and qualification question to the electrical lead, not perform a test or assume an arbitrary installer qualifies. A blank field alone does not establish failure, safe condition or permission to occupy.",
+    "sampleAnswerBLabel": "Installation note: ",
+    "sampleAnswerB": "The fictional checklist records site preparation and anchoring, but the electrical test date and supporting documentation are absent, and no signed completion certificate is supplied. I would send those gaps to the installation lead and keep the setup notes separate from verified utility testing. A blank field does not prove that a test failed or that the home is safe. This paper note does not authorize connection, testing, signature or occupancy. The electrical lead receives the utility question. The test outcome and inspection decision remain unknown."
+  }
+}

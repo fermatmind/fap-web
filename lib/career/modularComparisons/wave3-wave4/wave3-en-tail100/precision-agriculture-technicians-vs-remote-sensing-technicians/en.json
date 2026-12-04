@@ -1,0 +1,599 @@
+{
+  "pairId": "precision-agriculture-technicians-vs-remote-sensing-technicians",
+  "locale": "en",
+  "title": "Precision Agriculture Technicians vs. Remote Sensing Technicians: Would You Explain the Field Record or Verify the Image?",
+  "description": "Compare precision agriculture and remote sensing by field records, image quality, broad U.S. wage references and a paper-only map exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A field team has a GPS-tagged yield map and a satellite image. Both show the same farm, but a blank patch leaves one area unexplained. A precision agriculture technician connects field history with georeferenced records and checks whether the guidance or yield-monitor data fit that assignment. A remote sensing technician may acquire or process imagery, then checks what its coverage, timestamp and quality flags support. Choose precision agriculture if you want to work closer to farm equipment, mapped field records and seasonal field decisions. Choose remote sensing if you want to help collect, process and combine imagery for different landscapes. The blank patch needs evidence from the field record and the separate imagery review.",
+    "roleA": {
+      "badgeTitle": "Precision Agriculture Technicians",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Precision Agriculture Technician, Precision Agriculture Specialist",
+      "keywords": "Yield map, field record, map unit"
+    },
+    "roleB": {
+      "badgeTitle": "Remote Sensing Technicians",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Remote Sensing Technician, Image Processing Technician",
+      "keywords": "Landsat Collection 2, QA_PIXEL, image coverage"
+    },
+    "interviewBoundaryTitle": "Ask who owns the work",
+    "interviewBoundaryQuestions": [
+      "Which field histories, maps and records would I be expected to interpret, and who reviews the way I used them?",
+      "Which data sources and quality flags would I document, and where does the final product review sit?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests in work activities. Choose tasks to explore from them. Qualifications and work performance depend on other evidence."
+  },
+  "topology": {
+    "title": "A map layer and a field record need separate checks",
+    "summary": "An image can be usable over one area and unusable over another. A clear area may still lack compatible field records. The handoff states both limits.",
+    "ariaLabel": "A map layer and a field record need separate checks",
+    "leftZoneTitle": "Precision Agriculture Technicians",
+    "leftSteps": [
+      {
+        "title": "Define the field evidence needed",
+        "detail": "Identify which zone, time period and comparable field records the question requires."
+      },
+      {
+        "title": "Check field provenance",
+        "detail": "Read the yield map and associated records. Confirm their dates and distinguish county, field and map-unit descriptions."
+      },
+      {
+        "title": "Document where analysis is supported",
+        "detail": "List the zones and records that could be compared. Mark areas with missing context and send the note to the assigned owner."
+      }
+    ],
+    "centerZoneTitle": "Matched coverage and dated field context",
+    "upperBridge": {
+      "title": "What field analysis needs",
+      "line1": "Receive quality flags, acquisition date and usable area from the image review.",
+      "line2": "Check whether the imagery and field records overlap in place and time."
+    },
+    "lowerBridge": {
+      "title": "What imagery review needs",
+      "line1": "Receive the area and intended use in the synthetic project.",
+      "line2": "A usable image does not explain the meaning of a field difference."
+    },
+    "rightZoneTitle": "Remote Sensing Technicians",
+    "rightSteps": [
+      {
+        "title": "Confirm product identity",
+        "detail": "Read product documentation, acquisition date, spatial coverage and the version associated with the image."
+      },
+      {
+        "title": "Verify where it can be used",
+        "detail": "Use the quality flags and agreed criteria to describe obscured or unsupported coverage. Keep masked and observed records distinct."
+      },
+      {
+        "title": "Record a bounded handoff",
+        "detail": "Summarize verified coverage with an explicit denominator and route the result to the assigned quality reviewer."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "Compare which kind of discrepancy you want to solve. Agriculture work can center on crop and field context. Remote sensing can center on making image products dependable for several kinds of users.",
+    "roleAColumn": "Precision Agriculture Technicians",
+    "roleBColumn": "Remote Sensing Technicians",
+    "expandButtonLabel": "Show Assignments across sectors and Moving between the jobs",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "A georeferenced field map or mapped support record, tied to the field history and equipment data. It can inform a supervisor's decision about where field records differ or where a variable-rate job needs a verified map.",
+        "roleB": "An acquired, processed or integrated imagery and spatial dataset. An analyst needs to know its acquisition date, geographic coverage, input layers and quality limits before using it for another map or interpretation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Tools and data",
+        "roleA": "GPS guidance, yield monitors, field sensors, georeferenced yield maps and GIS. A field assignment can include assigned calibration or sensor documentation. USDA Web Soil Survey supplies public mapped soil-unit information at its stated scale.",
+        "roleB": "Satellite, airborne or ground-based imagery, image-processing and GIS software, acquisition metadata, coordinate references and QA bands. USGS Landsat Collection 2 QA_PIXEL illustrates a quality layer distinct from the source image.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Authority and review",
+        "roleA": "A technician can compile documentation and point out gaps. The authorized supervisor or data owner determines which evidence supports the actual decision. This example stays at the level of public or simulated records.",
+        "roleB": "A technician can prepare image-data documentation and quality summaries. The designated quality owner approves a product or recommends limitations for later use. A quality flag does not establish site conditions or a property boundary.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Work setting and trade-offs",
+        "roleA": "Crop calendars and weather can move a workday. An equipment-facing job may alternate field travel, guidance or sensor checks and seasonal work at a desk. Ask who handles equipment work and which field trips and interruptions are paid.",
+        "roleB": "An acquisition-focused job may need field time or coordination with a flight crew. A processing-focused job may spend much of the day at a workstation aligning and combining imagery. Ask who owns acquisitions, how missed data are recovered and whether late delivery changes the workday.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Education and entry",
+        "roleA": "O*NET profiles this specialty separately. Education and preparation vary by employer. Check which roles value agriculture, GIS or technician experience and whether the work is paid while you learn.",
+        "roleB": "O*NET profiles this specialty separately. Preparation can emphasize GIS, imagery interpretation and data quality. Compare the training requirements for specific jobs rather than inferring them from the broader wage series.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Assignments across sectors",
+        "roleA": "Agricultural services, equipment or data teams and research organizations can use precision records for different decisions. Check whether the role mainly logs information or takes part in deciding its suitability.",
+        "roleB": "Spatial data teams can support agriculture, environmental monitoring or other mapping work. A role focused on product documentation can have different expectations from one supporting image acquisition.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Moving between the jobs",
+        "roleA": "Field data context and geographic records can transfer. Add image product metadata, coverage documentation and an understanding of how dates and data quality constrain use.",
+        "roleB": "Image quality and GIS experience can transfer. Add local agricultural record meaning, season context and the ability to reconcile differences in field history and mapped areas.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One usable zone and one review hold",
+    "summary": "The exercise uses an invented farm map and a verified area table. No live image, equipment, fieldwork or ground observation is necessary. The farm team wants to know which comparison can be presented at its next desk review.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "The north zone has stronger image coverage and a verified pair of historical field records. The south has less usable coverage and an unverified comparison date. One gap is an image issue and the other is a field-record issue.",
+    "triggerCaveat": "All site facts and authority rules below are simulated. The two state references illustrate data scales and publication metadata. No interpretation of a real crop or site is made.",
+    "rows": [
+      {
+        "stage": "Review the image area",
+        "roleLabel": "Remote sensing technician",
+        "tone": "roleB",
+        "verifiedFacts": "The accepted quality table identifies usable and masked area by zone.",
+        "openGaps": "The masked portion contains no usable observation for this exercise.",
+        "actionAndApproval": "Give the two coverage percentages to the imagery reviewer and mark the lower-coverage zone on hold for this desk comparison."
+      },
+      {
+        "stage": "Compare the field records",
+        "roleLabel": "Precision agriculture technician",
+        "tone": "roleA",
+        "verifiedFacts": "North has two dated, comparable historical records. South’s comparison date is unknown.",
+        "openGaps": "The missing south date prevents a matched comparison even besides the imagery gap.",
+        "actionAndApproval": "Document the eligible and held zones for the farm data lead. Do not reinterpret the south gap as a field condition."
+      },
+      {
+        "stage": "Review the scope statement",
+        "roleLabel": "Imagery reviewer and farm data lead",
+        "tone": "roleB",
+        "verifiedFacts": "The package can trace coverage, source date and field records separately.",
+        "openGaps": "A public presentation must keep the unknowns and its limited use visible.",
+        "actionAndApproval": "Imagery reviewer checks area and quality classifications. Farm data lead approves a limited desk comparison with the south hold retained."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Keep image usability and field comparability distinct",
+    "recoveryAcceptanceCriteria": "The reviewed packet shows the image date, area unit, numerator and denominator, field record dates and the authority for the allowed comparison. A masked observation is recorded as unavailable within the product.",
+    "defenseLayerNote": "Published California crop maps have specific dates and geographic coverage. Iowa’s published county estimates summarize at county level. Neither is a substitute for a verified record for an individual field."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "Both data sources are broader occupation references. Compare the exact scope first and do not turn the gap into a specialty pay estimate.",
+    "salaryHeading": "What the U.S. wage figures measure",
+    "salaryBody": "The Agricultural Technicians median of $49,630 is above the 25th percentile of $48,030 and below the $62,280 median in the residual science technician series. May 2025 U.S. BLS OEWS annual p10, p25, p50, p75 and p90 for Agricultural Technicians (19-4012) were $35,980, $40,950, $49,630, $63,630 and $76,480. This broader group supplies the wage reference for Precision Agriculture Technicians. Life, Physical, and Social Science Technicians, All Other (19-4099), the residual group used for Remote Sensing Technicians, was at $39,000, $48,030, $62,280, $79,780 and $102,690. Both are same-period U.S. covered employee gross straight-time wages, excluding overtime premiums and benefits. Neither isolates the specialty and subtracting the medians does not establish a job-specific difference.\n\nA technician offer can be salaried or hourly with separate terms for seasonal hours, travel or project duration. An imagery contract can depend on a delivery period and allocation of paid review time. Ask what pay is guaranteed and which additions depend on assignments or continued funding.\n\nCompare same-city positions at a similar stage by guaranteed paid time, training costs, travel expenses and benefits. Put net tuition, borrowing, paid learning time and foregone earnings into a five-year sequence. Model a shorter season or delayed project separately from the stated regular pay.",
+    "certs": [
+      {
+        "name": "Preparation and workplace review",
+        "officialScope": "O*NET gives specialty-task and job preparation information for both roles. BLS describes a broader agricultural technician context. Employers determine skills and responsibility for a particular assignment.",
+        "workplaceBoundary": "A stated job title or academic program does not establish authority to make an operational decision, certify a boundary or approve a geographic product.",
+        "verificationTips": "Read which evidence you would maintain or review and who confirms approved use.",
+        "officialLinks": [
+          {
+            "label": "O*NET precision agriculture technician",
+            "href": "https://www.onetonline.org/link/summary/19-4012.01#Tasks"
+          },
+          {
+            "label": "O*NET remote sensing technician",
+            "href": "https://www.onetonline.org/link/summary/19-4099.03#Tasks"
+          },
+          {
+            "label": "BLS agricultural technician context",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/agricultural-and-food-science-technicians.htm"
+          }
+        ]
+      },
+      {
+        "name": "California public crop mapping",
+        "officialScope": "The California Department of Water Resources publishes Statewide Crop Mapping data and descriptions through the state open data portal.",
+        "workplaceBoundary": "The map describes a published acreage and classification context. A year, coverage or spatial scale should not be assumed to match an unrelated field record.",
+        "verificationTips": "Use the published description to locate year, spatial scope and data context before comparing a layer with a second source.",
+        "officialLinks": [
+          {
+            "label": "California DWR Statewide Crop Mapping",
+            "href": "https://publish.data.ca.gov/dataset/statewide-crop-mapping"
+          }
+        ]
+      },
+      {
+        "name": "Iowa published production tables",
+        "officialScope": "USDA’s National Agricultural Statistics Service publishes Iowa county estimates. They organize a different evidence scale from a field map.",
+        "workplaceBoundary": "A county total or yield is not a measurement of an individual parcel or evidence of a site condition.",
+        "verificationTips": "Check release year, geography and units before using the table as background for another geographic product.",
+        "officialLinks": [
+          {
+            "label": "USDA Iowa county estimates",
+            "href": "https://www.nass.usda.gov/Statistics_by_State/Iowa/Publications/County_Estimates/"
+          },
+          {
+            "label": "USDA Web Soil Survey introduction",
+            "href": "https://www.nrcs.usda.gov/conservation-basics/soil/getting-started-with-web-soil-survey"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to check before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Present work split",
+        "question": "How much of my work is field record review, image quality documentation or other assigned duties?"
+      },
+      {
+        "label": "Verification",
+        "question": "Which reviewer confirms a data product can be used for the particular question?"
+      },
+      {
+        "label": "Paid terms",
+        "question": "Which project months, hours, travel and training terms are assured?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolio",
+    "title": "Four weeks of desk-only geographic evidence samples",
+    "summary": "Use the public information pages and synthetic tables. No imagery download, physical fieldwork, device action or live geographic decision is required.",
+    "tracks": [
+      {
+        "id": "plan-1",
+        "title": "Precision agriculture track",
+        "badge": "Field evidence and scale",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the Iowa county estimates page and California crop metadata. Make a source-scope card for each with geographic unit, year and intended use, and show one comparison they cannot support."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a synthetic table with existing historical field records for six synthetic zones. Document field ID, recorded date, unit and unknown value handling. Have a reader find the two deliberately incomplete rows."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a small invented map-unit legend using the Web Soil Survey documentation to identify the kinds of labels that belong in metadata. Attach a note distinguishing map unit, field and county scale."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a desk-only usability memo for two invented fields with three record sources each. Give a reader a reproduction checklist for the dates, compatible units and missing information."
+          }
+        ]
+      },
+      {
+        "id": "plan-2",
+        "title": "Remote sensing track",
+        "badge": "Image provenance and coverage",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Open the linked USGS Landsat Level-1 sample XML. Make a four-field metadata inventory using DATE_ACQUIRED, DATE_PRODUCT_GENERATED, COLLECTION_NUMBER and COLLECTION_CATEGORY. Add one limit: the scene CLOUD_COVER field does not establish coverage at a particular field. Include the identifier so a peer can find the same four values without downloading imagery."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create two synthetic area tables with separate usable and masked values. Report exact denominators and verify that another reader can reconstruct per-zone and total areas."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write an update log for two invented product releases. Include date and change to one zone’s coverage, and preserve the original without replacement."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a desk-use summary with three supported statements and one unknown for each area. Ask a reader to point to the original table behind every figure and identify the designated reviewer."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Pick the kind of data problem you want to own",
+    "summary": "Practice checking evidence without assuming the work setting suits you. Compare duties, payment timing and actual review policies independently.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Read a record of scale",
+        "summary": "State whether an input describes a county, map unit or field before you compare it.",
+        "interviewQuestions": [
+          "Which record shows the unit used in this project?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Check coverage",
+        "summary": "Compute the usable share and explain the missing portion without guessing a condition.",
+        "interviewQuestions": [
+          "Who decides whether the available area is sufficient?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Reconcile dates",
+        "summary": "Keep observation, acquisition and publication dates separate.",
+        "interviewQuestions": [
+          "What would make two records too far apart to compare?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Field-to-desk split",
+        "summary": "Check travel and physical settings before assuming a mostly desk or mostly field job.",
+        "interviewQuestions": [
+          "How does the week change across the year?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Deadline and project cycle",
+        "summary": "Seasonal data and delivery schedules can affect regularity.",
+        "interviewQuestions": [
+          "What project or contract duration is guaranteed?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Review responsibility",
+        "summary": "Identify who approves imagery, metadata and applied use.",
+        "interviewQuestions": [
+          "Which record is submitted under my name?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which field histories, maps and records would I be expected to interpret, and who reviews the way I used them?",
+      "Which data sources and quality flags would I document, and where does the final product review sit?"
+    ],
+    "crossTrackNote": "An interest in maps can fit both roles. Decide which evidence definition and audience you want to work with.",
+    "offlinePrintHint": "Save an example of one scale or date discrepancy and a question about who would review it."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a coverage table and two record histories",
+    "summary": "Choose either track. Read for one minute, draft for three and verify for one. Every value is synthetic and printed here. The references are public context and require no download.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Image Q7 was acquired July 2. North is 12 acres with 10 marked usable and 2 masked. South is 8 acres with 3 usable and 5 masked. The mock desk comparison requires at least 75% usable area per zone."
+      },
+      {
+        "text": "North also has matching historical records dated June 12 and June 26. South’s comparison record date is unverified. A mask records an unavailable observation. The imagery reviewer checks dates and areas. The farm data lead approves the supported desk comparison by 4 p.m. July 5. The packet gives no crop or site-condition conclusion."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "USGS Landsat quality assessment band overview",
+        "href": "https://www.usgs.gov/landsat-missions/landsat-collection-2-quality-assessment-bands"
+      },
+      {
+        "label": "USDA Web Soil Survey introduction",
+        "href": "https://www.nrcs.usda.gov/conservation-basics/soil/getting-started-with-web-soil-survey"
+      }
+    ],
+    "taskA": {
+      "title": "A. Draft a field-record usability memo",
+      "instruction": "Name the areas and dates, calculate both usable shares and state the one zone eligible for desk comparison. Include unknowns, owners and deadline."
+    },
+    "taskB": {
+      "title": "B. Draft an imagery coverage note",
+      "instruction": "Show the zone and overall fractions. Keep the south date and crop conditions unknown and include the review and approval boundary."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass by meeting every Common check and every check for your selected track.",
+    "rubricItems": [
+      "Common: Preserve July 2 acquisition, the north June 12 and June 26 records, and south date unknown.",
+      "Common: Give imagery review and farm data lead approval by 4 p.m. July 5.",
+      "Track A: Give both coverage percentages and identify north only for comparison.",
+      "Track A: Keep the masked area and south date unresolved, with no crop inference.",
+      "Track B: Give 10/12, 3/8 and overall 13/20 with acres.",
+      "Track B: Apply the 75% per-zone rule and make no crop inference."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Q7 is dated July 2. North has 10/12 usable acres, about 83.3%, and matching June 12 and June 26 records. South has 3/8 usable, or 37.5%, and an unverified comparison date. The 75% per-zone rule allows only north for this desk comparison. Masked areas and crop conditions remain unknown. The imagery reviewer checks date and area records, and the farm data lead approves any supported comparison by 4 p.m. July 5.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "July 2 Q7 has 10/12 usable north acres (83.3%) and 3/8 south (37.5%), or 13/20 across both (65%). The per-zone gate is 75%, so only north clears it. North’s June 12 and June 26 records match, while south’s date and masked observations remain unresolved. No crop condition is established. I would send the calculation to the imagery reviewer. The farm data lead approves the limited desk comparison by 4 p.m. July 5."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Choose the tool that helps you decide between field context and image evidence, or save a question about how the team approves usable data.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Precision Agriculture Technicians",
+        "href": "/en/career/jobs/precision-agriculture-technicians"
+      },
+      {
+        "label": "Remote Sensing Technicians",
+        "href": "/en/career/jobs/remote-sensing-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "role",
+      "question": "Do remote sensing technicians also do agricultural work?",
+      "answer": "Some positions support agricultural projects. Remote sensing work focuses on imagery and spatial evidence. Precision agriculture work brings that evidence together with field context. Check the role’s end product and who reviews it."
+    },
+    {
+      "id": "coverage",
+      "question": "Does a usable image establish a field condition?",
+      "answer": "It supports observation within the product’s coverage, resolution and date. A field interpretation needs separate evidence and review. A region with missing image information should remain marked unavailable."
+    },
+    {
+      "id": "pay",
+      "question": "How can I compare offers without specialty wage estimates?",
+      "answer": "Start with base salary or hourly wage, guaranteed hours and any travel or seasonal terms. Ask whether the next level lets you review field or image data rather than only moving files. Compare similar-stage jobs in the same city by paid months, benefits, equipment or travel costs and training runway."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "GIS can join map attributes and display defined coverage areas. Tools can help organize image metadata or label missing fields. The technician must verify units, date, coverage and intended use, and the assigned reviewer approves the product’s limitations. A plausible map view cannot restore unavailable observations."
+    },
+    {
+      "id": "scope",
+      "question": "Is a map unit the same as a field boundary?",
+      "answer": "A map unit describes information in its source product and scale. A field boundary or legal determination has a separate source and purpose. Verify the origin and intended use of each record."
+    },
+    {
+      "id": "work",
+      "question": "Can I test interest without using field equipment?",
+      "answer": "Yes. Use public documentation or two invented maps. Write a provenance card, calculate usable area and show exactly which comparison your evidence supports. A reader should be able to check your result from the inputs."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "O*NET roles and broad annual wages",
+      "links": [
+        {
+          "label": "Precision agriculture role",
+          "href": "https://www.onetonline.org/link/summary/19-4012.01#Tasks"
+        },
+        {
+          "label": "Remote sensing role",
+          "href": "https://www.onetonline.org/link/summary/19-4099.03#Tasks"
+        },
+        {
+          "label": "Agricultural Technicians wage mapping",
+          "href": "https://www.onetonline.org/link/localwages/19-4012.01"
+        },
+        {
+          "label": "Residual science technician mapping",
+          "href": "https://www.onetonline.org/link/localwages/19-4099.03"
+        },
+        {
+          "label": "Agricultural and food science technicians guide",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/agricultural-and-food-science-technicians.htm"
+        },
+        {
+          "label": "BLS May 2025 wage tables",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "label": "BLS wage methodology",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "BLS occupations and careers",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        }
+      ]
+    },
+    {
+      "id": "technical",
+      "title": "Public mapping documentation",
+      "links": [
+        {
+          "label": "USGS Landsat Collection 2",
+          "href": "https://www.usgs.gov/landsat-missions/landsat-collection-2"
+        },
+        {
+          "label": "USGS Quality Assessment bands",
+          "href": "https://www.usgs.gov/landsat-missions/landsat-collection-2-quality-assessment-bands"
+        },
+        {
+          "label": "USGS data access overview",
+          "href": "https://www.usgs.gov/landsat-missions/landsat-data-access"
+        },
+        {
+          "label": "USDA Web Soil Survey documentation",
+          "href": "https://www.nrcs.usda.gov/conservation-basics/soil/getting-started-with-web-soil-survey"
+        },
+        {
+          "label": "Esri spatial join documentation",
+          "href": "https://doc.esri.com/en/arcgis-pro/latest/tool-reference/analysis/spatial-join.html"
+        },
+        {
+          "label": "USGS Landsat Collection 2 Level-1 sample metadata XML",
+          "href": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/files/LE07_L1TP_029030_20010719_20191001_02_T1_MTL.xml"
+        },
+        {
+          "label": "USGS Landsat Level-1 metadata sample description",
+          "href": "https://www.usgs.gov/media/files/landsat-collection-2-level-1-metadata-sample-xml"
+        }
+      ]
+    },
+    {
+      "id": "states",
+      "title": "California and Iowa public data",
+      "links": [
+        {
+          "label": "California DWR statewide crop mapping",
+          "href": "https://publish.data.ca.gov/dataset/statewide-crop-mapping"
+        },
+        {
+          "label": "USDA Iowa county estimates",
+          "href": "https://www.nass.usda.gov/Statistics_by_State/Iowa/Publications/County_Estimates/"
+        },
+        {
+          "label": "Nebraska Extension yield maps context",
+          "href": "https://cropwatch.unl.edu/yield-monitoring-and-mapping/"
+        }
+      ]
+    }
+  ]
+}

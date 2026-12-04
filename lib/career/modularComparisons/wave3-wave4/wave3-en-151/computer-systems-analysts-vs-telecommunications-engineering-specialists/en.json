@@ -1,0 +1,682 @@
+{
+  "pairId": "computer-systems-analysts-vs-telecommunications-engineering-specialists",
+  "locale": "en",
+  "title": "Computer Systems Analysts vs. Telecommunications Engineering Specialists: Will the New Branch Stay Connected?",
+  "shortTitle": "Computer Systems Analysts vs. Telecommunications Engineering Specialists",
+  "description": "Compare U.S. systems analysts and telecommunications engineering specialists through branch continuity, network acceptance evidence, and pay.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A customer calls the new branch on Monday, and nobody at the service counter hears the ring. A systems analyst finds which calls need an answer and who takes them when the branch cannot. A telecommunications engineering specialist specifies what the communications service must deliver and which observations would prove it at the agreed boundary. If you would rather negotiate fallback ownership, choose systems analysis. If you want to turn a service claim into defensible technical acceptance, look for telecom engineering.",
+    "roleA": {
+      "badgeTitle": "Computer Systems Analysts",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Business Systems Analyst, Applications Analyst",
+      "keywords": "Call queue, continuity workflow, acceptance matrix, operating hours"
+    },
+    "roleB": {
+      "badgeTitle": "Telecommunications Engineering Specialists",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Telecommunications Engineer, Telecom Engineer",
+      "keywords": "Service demarcation, propagation model, voice service, technical acceptance"
+    },
+    "interviewBoundaryTitle": "Two questions to ask before applying",
+    "interviewBoundaryQuestions": [
+      "Would I map call transfers and exception queues, or define and review the service acceptance matrix?",
+      "Which provider or internal team owns the service at the demarcation, and who can approve a postponed cutover?"
+    ],
+    "riasecBoundaryNote": "The Holland badges rank FermatMind's three highest interest dimensions for each role. Use them to choose activities to explore. Qualifications, work conditions and a hiring decision require separate evidence."
+  },
+  "topology": {
+    "title": "How the work crosses team boundaries",
+    "summary": "A new branch needs a business service: callers must reach the appropriate person, including when the first team is unavailable. An engineering team can compare candidate services and define technical evidence. A branch operations owner and a telecom change owner review separate parts of the same release decision.",
+    "ariaLabel": "Computer Systems Analysts and Telecommunications Engineering Specialists exchange records for Voice service for a new branch.",
+    "leftZoneTitle": "Systems analysis",
+    "leftSteps": [
+      {
+        "title": "Map opening-day calls",
+        "detail": "Identify queues, coverage hours and fallback ownership."
+      },
+      {
+        "title": "Set service outcomes",
+        "detail": "Give each caller path an acceptance condition."
+      },
+      {
+        "title": "Rehearse continuity on paper",
+        "detail": "Route gaps to the branch operations owner."
+      }
+    ],
+    "centerZoneTitle": "Voice service for a new branch",
+    "upperBridge": {
+      "title": "Operations to telecom",
+      "line1": "Priority call queues",
+      "line2": "Fallback and acceptance matrix"
+    },
+    "lowerBridge": {
+      "title": "Telecom to operations",
+      "line1": "Service demarcation",
+      "line2": "Covered cases and unknowns"
+    },
+    "rightZoneTitle": "Telecommunications Engineering Specialists",
+    "rightSteps": [
+      {
+        "title": "Define the service boundary",
+        "detail": "Record provider and customer responsibilities."
+      },
+      {
+        "title": "Compare supported options",
+        "detail": "Separate availability claims from service observations."
+      },
+      {
+        "title": "Deliver technical acceptance",
+        "detail": "Review dated evidence by scenario and location."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare a day of work and the decisions it leaves behind",
+    "summary": "Start with deliverables, working settings and the practical cost of doing the work. Expand to check tools, entry and approval boundaries.",
+    "roleAColumn": "Computer Systems Analysts",
+    "roleBColumn": "Telecommunications Engineering Specialists",
+    "expandButtonLabel": "Show Tools and evidence, Entry and switching, and Approval boundaries (3 more)",
+    "collapseButtonLabel": "Hide Tools and evidence, Entry and switching, and Approval boundaries",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Main deliverable",
+        "roleA": "Write a continuity plan and business acceptance matrix for opening hours, attended queues and callers transferred to a backup. A branch manager needs to recognize customer outcomes in the document and confirm who is available to act when calls go unanswered.",
+        "roleB": "Write a communications specification and acceptance record. Name the service demarcation, platform or carrier dependency, what evidence can support acceptance and who must approve changes. The handoff should let operations distinguish a carrier commitment from the equipment and process the customer owns.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Enterprise voice and contact centers",
+        "roleA": "Describe which calls enter the contact center, what happens after hours, and who owns a transfer between teams. Different call queues can count as different workflow cases even if they depend on the same underlying voice service.",
+        "roleB": "Translate the operating requirements into service criteria and integration constraints. The specialist documents the technical handoff to the provider or operations team and separates observations for a transfer or fallback from the provider's contractual service-level agreement.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Carrier and coverage projects",
+        "roleA": "When a branch depends on broadband, inventory business tasks affected by temporary service and identify what the team can run from a different location. Preserve the priority order used for deciding which functions are safe to open.",
+        "roleB": "Read the FCC National Broadband Map as a source for screening candidate service. Mobile coverage is modeled with stated conditions. Indoor observations, access to the building and the treatment of service limits require separate evidence before technical acceptance.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Employers and project cycles",
+        "roleA": "An employer with multiple branches may have internal analysts following launches and redesigns. A delivery consultancy can send you from requirements into procurement and go-live reviews. Look for ownership after opening, when real exceptions expose shortcomings in the original plan.",
+        "roleB": "Enterprise communications teams, public IT organizations and telecom vendors can assign similar artifacts under different titles. A provider-focused role may revolve around delivery milestones. An in-house design role can include standards, vendor reviews and ongoing capacity decisions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Work conditions",
+        "roleA": "Operations calendars can force decisions before every dependency is documented. A role serving multiple time zones adds meetings and changes to training materials. Check how branches get interim support when the requirements team has moved on.",
+        "roleB": "A planning job can still involve visits and coordination outside ordinary hours when a migration is scheduled. Verify the travel radius, the split between design and field participation, escalation coverage and who is expected to return if a contractor appointment changes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Tools and evidence",
+        "roleA": "A call-flow diagram, requirements-traceability record and queue coverage table give branch staff a way to review their part. Collect a dated confirmation instead of treating a diagram with no named operator as a readiness decision.",
+        "roleB": "Use the FCC coverage documentation, provider service schedule, demarcation drawing and acceptance matrix. A propagation model can screen options. Require a separate observation record under the relevant conditions to support a service-performance statement.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Entry and switching",
+        "roleA": "A support or operations background can supply concrete workflow cases for a first systems analyst portfolio. Include affected parties, seasonal demand, acceptance checks and ownership. Choose electives or work placement based on how much evidence you will be able to take into future applications.",
+        "roleB": "BLS describes related experience for the broader Computer Network Architects group. For this specialty compare openings for telecommunications coursework, network experience or carrier design duties. A Cisco CCNA can support networking fluency. A branch rollout portfolio should show what your engineering reviewer can verify.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "Approval boundaries",
+        "roleA": "The analyst collects business sign-off on the fallback, service hours and queue ownership. Approval can cover a limited opening with separate open work. State what work the operator can do under the approved plan.",
+        "roleB": "The telecom change owner selects the accepted technical scope and assigns an operator to carry out an approved cutover. A carrier can confirm a service commitment separately. Keeping the provider, engineering and business records separate shows who can resolve each remaining problem.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When a branch opening depends on backup voice service",
+    "summary": "This simulated branch has a primary call service and a mobile fallback proposal. The proposal includes a provider-reported coverage figure and a small set of dated service observations.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "The VOICE R8 packet promises a staffed transfer queue. It includes modeled outdoor mobile coverage and dated service observations from three of four indoor desks. Desk 4 has only the outdoor model note.",
+    "triggerCaveat": "The branch manager decides the service opening. The telecom change owner accepts engineering evidence and approves the controlled change. The voice operator uses the approved scope only.",
+    "rows": [
+      {
+        "stage": "Define acceptable opening",
+        "roleLabel": "Systems analyst",
+        "tone": "roleA",
+        "verifiedFacts": "Operations has listed the customer-facing queue and the desk teams that can take transfers.",
+        "openGaps": "Whether a staffed backup team can cover the unverified indoor location.",
+        "actionAndApproval": "The analyst takes coverage-hour and fallback decisions to the branch manager for sign-off."
+      },
+      {
+        "stage": "Separate model and observation",
+        "roleLabel": "Telecommunications specialist",
+        "tone": "roleB",
+        "verifiedFacts": "The model describes outdoor conditions. Dated indoor records show successful transfers at Desks 1 and 3 and a successful callback at Desk 2.",
+        "openGaps": "Desk 4 still needs a dated indoor observation and its conditions.",
+        "actionAndApproval": "The specialist returns the gap to the telecom change owner rather than inheriting a coverage guarantee from the estimate."
+      },
+      {
+        "stage": "Close the opening record",
+        "roleLabel": "Telecom change owner and voice operator",
+        "tone": "roleA",
+        "verifiedFacts": "Owners can cross-check which desks and hours the approved plan covers.",
+        "openGaps": "A location or customer pathway that lacks accepted evidence stays open until reviewed.",
+        "actionAndApproval": "The change owner accepts the technical scope and the branch manager accepts operating scope. The voice operator carries out the approved plan."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Evidence required to close the handoff",
+    "recoveryAcceptanceCriteria": "Retain the evidence date, indoor service boundary, call outcome and assigned fallback owner for each location in scope. If one site remains unknown, record which services can open under the approved plan and which must wait.",
+    "defenseLayerNote": "The FCC map helps choose candidates. A service-level agreement is a contractual record. Technical acceptance uses observations defined and accepted for the scope the business is about to use."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay, entry conditions, and credentials",
+    "summary": "Compare the official categories first. Read the written offer and appointment rules against what the role actually lets you decide.",
+    "salaryHeading": "May 2025 employee wages and the cost of entry",
+    "salaryBody": "The systems analyst median is above the 25th percentile for Computer Network Architects, and its 75th percentile is just above the broader architecture median. That overlap makes the level of an offer important. The national May 2025 BLS OEWS figures at the 10th, 25th, 50th, 75th and 90th percentiles, in annual U.S. dollars, are $67,340 / $82,860 / $105,850 / $134,110 / $167,710 for the detailed Computer Systems Analysts series (15-1211), and $79,900 / $104,620 / $134,050 / $168,200 / $202,680 for the parent Computer Network Architects series (15-1241). California medians in the same order are $127,720 and $158,870. For New York they are $109,610 and $140,390. The estimates use the same period, currency and annual unit within each geography. You can compare the published groups descriptively. Individual pay for the specialty cannot be isolated by subtracting their medians. Use a matched local offer to look for a specialty pay difference. OEWS reports straight-time gross pay for covered wage-and-salary employees. Overtime pay, shift differentials and employer-paid benefits are excluded. Self-employed earnings are outside the survey.\n\nA telecom employee offer can be graded on engineering scope, vendor coordination and responsibility for acceptance across multiple sites. Compare base, on-call or travel terms and the treatment of out-of-hours migration work. A business systems offer might instead price the number of processes or organizations affected by one rollout. Separately price any project bonus and verify which deliverable has to be accepted for it to pay. In the U.S. the federal computer-employee overtime exemption depends on both compensation and primary duties. The job title alone cannot determine it. Keep guaranteed pay and uncertain incentive or coverage pay separate.\n\nRelated work in support or operations can begin paying before a move into network design. A longer educational route has net tuition, books, travel and foregone wages that the advertised telecom parent median cannot repay on a schedule by itself. By year five, compare a paid support ladder through design assignments against graduation, first employment and borrowing costs. When comparing same-city and same-level employee offers, put base pay, guaranteed paid weeks, realistic weekly hours, any eligible premiums and the bonus rule in separate lines. Then compare guaranteed cash and an expected case separately. Calculate net education price after grants and scholarships, track meals or commuting as costs and treat borrowing as financing. Record retirement, insurance and the cost of time on call separately from cash.",
+    "certs": [
+      {
+        "name": "Employer eligibility and delegated approval",
+        "officialScope": "California’s IT classification materials place Network Operations within System Engineering. Its IT Associate exam bulletin offers a 60-semester-unit route including 15 relevant units. New York’s published Information Technology Specialist 3 (Data Communications) standard specifies a year of permanent competitive service in one of the designated titles. Check the current announcement for any separate recruiting paths.",
+        "workplaceBoundary": "These public appointments illustrate state employer screening. An agency or company still defines assignment and approval privileges in the specific vacancy and project.",
+        "verificationTips": "Read both the classification and the vacancy. Identify qualifications, selection or appointment conditions, the assigned duties and who can sign the project's final decision.",
+        "officialLinks": [
+          {
+            "label": "California Department of Technology hiring guide",
+            "href": "https://www.cdt.ca.gov/wp-content/uploads/2023/02/CDT-Career-Opportunities-Guide.pdf#page=5",
+            "note": "State IT classification descriptions and hiring stages. Information Security Engineering, Business Technology Management and System Engineering are assignment domains."
+          },
+          {
+            "label": "California IT Associate exam bulletin",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=1749",
+            "note": "Education route for the associate classification, including 60 semester units with 15 relevant units, among other routes."
+          },
+          {
+            "label": "New York IT Specialist 1 and 2 class standard",
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=0815200FMinimum",
+            "note": "Minimum Qualifications and illustrative duties. IT Specialist 2 open competitive paths include qualifying degrees or four years of qualifying experience."
+          },
+          {
+            "label": "New York Data Communications class standard",
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=0815430F",
+            "note": "Grade 23/25 roles, classification duties, and designated permanent competitive service paths. Revised September 2007."
+          }
+        ]
+      },
+      {
+        "name": "IIBA ECBA",
+        "officialScope": "Issuer scope and enrollment details for the foundational business analysis credential.",
+        "workplaceBoundary": "Business analysis vocabulary and foundational concepts are useful during a first move from operations to requirements work. The credential does not run a requirements review or approve a release.",
+        "verificationTips": "Ask for a redacted requirements-to-acceptance example and who actually assigns analysts to lead it. Confirm exam scope directly with IIBA.",
+        "officialLinks": [
+          {
+            "label": "IIBA Entry Certificate in Business Analysis",
+            "href": "https://www.iiba.org/business-analysis-certifications/ecba/",
+            "note": "Issuer scope and enrollment details for the foundational business analysis credential."
+          }
+        ]
+      },
+      {
+        "name": "Cisco CCNA",
+        "officialScope": "Issuer domain and exam scope. It is a vendor credential.",
+        "workplaceBoundary": "Cisco tests network fundamentals among other domains. Employer and carrier assignments determine who can accept a circuit or approve a change.",
+        "verificationTips": "Confirm the hardware, network and voice scope before paying for a course. Separate badge requirements from access and approval assignments.",
+        "officialLinks": [
+          {
+            "label": "Cisco CCNA",
+            "href": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html",
+            "note": "Issuer domain and exam scope. It is a vendor credential."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Offer terms to capture on the same page",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Hours",
+        "question": "What weekly hours are guaranteed, and how are work outside the schedule and coverage compensated?"
+      },
+      {
+        "label": "Scope",
+        "question": "Would I map call transfers and exception queues, or define and review the service acceptance matrix?"
+      },
+      {
+        "label": "Review",
+        "question": "Which provider or internal team owns the service at the demarcation, and who can approve a postponed cutover?"
+      },
+      {
+        "label": "Training",
+        "question": "What coursework or certifications are reimbursed, and are repayment terms written in the offer?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "What you want to learn and what you can live with",
+    "summary": "Pick skill practice and work conditions independently. Bring one concrete question from each list to an interview.",
+    "skillsHeading": "Skills worth trying",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Map queue fallback",
+        "summary": "Write which business owner responds to an unanswered path.",
+        "interviewQuestions": [
+          "Will I speak with branch staff before specifications are locked?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Read service evidence by environment",
+        "summary": "Separate modeled outcomes, expected observations and commitment terms.",
+        "interviewQuestions": [
+          "Will I own technical acceptance or only coordinate delivery?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Define service boundaries",
+        "summary": "Assign a separate line to the provider and the customer.",
+        "interviewQuestions": [
+          "Who decides whether a proposed service meets the technical boundary?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to pin down",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Coordinate openings across locations",
+        "summary": "Compare support expectations and schedule ownership.",
+        "interviewQuestions": [
+          "What happens if training and the opening window conflict?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Travel and change windows",
+        "summary": "Identify visits, overnight work and coverage terms.",
+        "interviewQuestions": [
+          "How are out-of-hours windows staffed and paid?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleB",
+        "label": "Wait on external dependencies",
+        "summary": "Compare the handoff from provider readiness to customer acceptance.",
+        "interviewQuestions": [
+          "Who owns carrier disputes after the installation milestone?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Would I map call transfers and exception queues, or define and review the service acceptance matrix?"
+    ],
+    "crossTrackNote": "Find a responsibility you would like to earn, then check whether the schedule and approval culture give you room to do it.",
+    "offlinePrintHint": "Save the posting and record your questions alongside the duties you checked."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Can a coverage note stand in for acceptance?",
+    "summary": "Pick one track and take five minutes. Read the public source excerpt or its summary, then work only from the saved paper packet. Write a short note that another reviewer can check against the listed records.",
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "FCC National Broadband Map fact sheet",
+        "href": "https://docs.fcc.gov/public/attachments/DOC-389324A1.pdf#page=1",
+        "note": "Page 1 distinguishes outdoor or in-vehicle coverage from indoor limitations."
+      }
+    ],
+    "factSummaryHeading": "Offline records: ",
+    "factSummary": "The FCC describes mobile availability on the National Broadband Map as modeled outdoor or in-vehicle service. It does not map mobile availability inside buildings. These paper records concern a simulated branch.\n\nVOICE R8 requires four evidence rows for its indoor fallback review, ordered by desk. Desk 1 has a dated record of successful queue transfer. Desk 2 has a dated successful callback. Desk 3 has a dated successful queue transfer. Desk 4 has an outdoor map note only. Its indoor service result is unknown. The branch manager approves the staffing and business continuity decision. The telecom change owner approves technical acceptance. The assigned voice operator carries out an approved change after both decisions. The packet has one shared desk checklist and no further pages.",
+    "taskA": {
+      "title": "Track A. Write the systems analyst's note",
+      "instruction": "Write a continuity note for the opening decision. Name what is supported for the queue, route the uncovered desk to the branch manager, and identify the staffing decision that remains."
+    },
+    "taskB": {
+      "title": "Track B. Write the specialist's note",
+      "instruction": "Write a technical acceptance note. Distinguish the modeled availability note from evidence of successful indoor service, and record what is still needed at Desk 4."
+    },
+    "rubricTitle": "Review your note",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Pick one track. A complete response meets both common checks and both checks for your track.",
+    "rubricItems": [
+      "Common: Name the current revision and count supported indoor observations over all required rows.",
+      "Common: Keep Desk 4 open and name both approvers and the operator who acts afterward.",
+      "Track A: Distinguish the observed transfers from the callback.",
+      "Track A: Send the staffing and fallback decision to the branch manager.",
+      "Track B: Classify the model note by its conditions and avoid counting it as indoor evidence.",
+      "Track B: Request a dated observation at Desk 4 for technical approval."
+    ],
+    "collapseAnswersInitially": true,
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "VOICE R8 has three supported indoor observations out of four required. Desks 1 and 3 have transfers and Desk 2 has a callback. Desk 4 remains unknown. The branch manager must decide who covers the queue and whether a staffed fallback is acceptable for that desk. The telecom change owner approves technical acceptance separately. The assigned voice operator carries out the approved change only after both decisions. Keep Desk 4 visible until there is a disposition.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "VOICE R8 has three supported indoor observations out of four required. Desk 4 has an outdoor, modeled coverage note and its indoor result is unknown. Request a dated observation under the indoor conditions at Desk 4 and route it to the telecom change owner. The branch manager approves continuity separately. The assigned voice operator carries out the approved change once both decisions are on record. Keep the model note and the observed records separate."
+  },
+  "tools": {
+    "title": "Pick your next career decision",
+    "summary": "Choose the resource that answers the question you have now.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Compare six RIASEC interest areas and a three-letter code.",
+        "purposeHint": "Start here if you are unsure which activities you would enjoy repeating.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when schedule or collaboration conditions will decide between offers.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two careers side by side",
+        "description": "Explore an adjacent role if the duties in an opening point somewhere else.",
+        "purposeHint": "Use when you have a second job title on your shortlist.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare an interview",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Record one interview action",
+        "description": "Save a question on deliverables, approval authority or an offer term to bring to a conversation.",
+        "purposeHint": "Use once you have a posting or job shadow lined up.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Computer Systems Analysts",
+        "href": "/en/career/jobs/computer-systems-analysts"
+      },
+      {
+        "label": "Telecommunications Engineering Specialists",
+        "href": "/en/career/jobs/telecommunications-engineering-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "question-1",
+      "question": "Is telecommunications engineering closer to network support or systems analysis?",
+      "answer": "Choose engineering if you want to specify and accept a communications service. Choose support if you want a role centered on restoring service when assignments come in. Systems analysis owns the business use cases and continuity requirements. Some actual jobs combine those duties, so compare who signs the technical and workflow records."
+    },
+    {
+      "id": "question-2",
+      "question": "How should I compare two written offers?",
+      "answer": "Measure the paid scope before valuing the headline number. Separate fixed base, accepted-project bonus, travel reimbursement and pay for coverage or out-of-hours work. Read the grade and check whether it reflects designing a service, approving acceptance or coordinating a vendor. In systems analysis, distinguish taking meeting notes from owning the queue requirements and post-opening review. For telecom, a post that only tracks installation tickets may give limited access to technical evidence. Hold metro and level constant, apply the same paid-week assumptions and put mileage and the value of time at a remote site on their own lines. Price bonus uncertainty independently."
+    },
+    {
+      "id": "question-3",
+      "question": "Can the FCC map tell a branch its backup service works indoors?",
+      "answer": "Use the map to screen candidates before seeking building-specific evidence. Provider-reported fixed availability is tied to locations. Modeled mobile coverage reflects outdoor or in-vehicle assumptions. Record the indoor service requirements, agreed observation method and who accepts the result."
+    },
+    {
+      "id": "question-4",
+      "question": "What can communications software automate in 2026?",
+      "answer": "A coverage viewer can filter the provider submissions by mobile technology or data date. Its display follows the published map definitions. A specialist decides whether the environment matches the branch’s acceptance conditions, and a branch owner must still settle the business implications of a gap."
+    },
+    {
+      "id": "question-5",
+      "question": "Does the title mean I will spend every week in the field?",
+      "answer": "Treat travel as a contract and staffing question. A service-design opening can be review-led with some coordination at delivery, while an implementation opening may assign vendor visits. Ask whether the job owns planning and acceptance records, field scheduling or both."
+    },
+    {
+      "id": "question-6",
+      "question": "How do I test whether I like the work before choosing courses?",
+      "answer": "Write a paper acceptance matrix whose criteria a site owner can review. Put model-based, observed and unresolved fields in separate columns. If you enjoy deciding how to define reliable evidence at a service boundary, that points toward the engineering work. If you prefer resolving what users can do while coverage is unknown, try analysis next."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupation and documentation references",
+      "links": [
+        {
+          "label": "BLS Computer Systems Analysts handbook",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/computer-systems-analysts.htm",
+          "note": "Work settings, education and analyst project duties."
+        },
+        {
+          "label": "O*NET Computer Systems Analysts",
+          "href": "https://www.onetonline.org/link/summary/15-1211.00",
+          "note": "2026 tasks and example titles, including Business Systems Analyst and Applications Analyst."
+        },
+        {
+          "label": "Microsoft Azure DevOps requirements traceability",
+          "href": "https://learn.microsoft.com/en-us/azure/Devops/pipelines/test/requirements-traceability?view=azure-devops",
+          "note": "Requirements links to tests, defects and results. A linked item and the actual result are separate records."
+        },
+        {
+          "label": "Atlassian Jira workflows and statuses",
+          "href": "https://support.atlassian.com/jira-software-cloud/docs/workflows-and-statuses-for-boards-in-business-projects/",
+          "note": "Statuses and transitions, including organizational review states."
+        },
+        {
+          "label": "O*NET Telecommunications Engineering Specialists",
+          "href": "https://www.onetonline.org/link/summary/15-1241.01",
+          "note": "2026 occupational scope, title examples and tasks. The wage profile may map to a broader SOC group."
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "Industry standards and tools",
+      "links": [
+        {
+          "label": "FCC National Broadband Map data guide",
+          "href": "https://help.bdc.fcc.gov/hc/en-us/articles/13532984820379-What-s-on-the-National-Broadband-Map",
+          "note": "About the Data, updated November 16, 2026. Fixed availability and modeled mobile coverage; no building-interior claim."
+        },
+        {
+          "label": "FCC map user guide",
+          "href": "https://help.bdc.fcc.gov/hc/en-us/articles/10467446103579-How-to-Use-the-FCC-s-National-Broadband-Map",
+          "note": "Filtering, mobile coverage views and as-of dates."
+        },
+        {
+          "label": "FCC coverage-map reporting format",
+          "href": "https://help.bdc.fcc.gov/hc/en-us/articles/6047425308187-Formatting-Mobile-Broadband-Availability-Coverage-Maps",
+          "note": "Different outdoor and in-vehicle assumptions and data fields."
+        },
+        {
+          "label": "California IT classification mapping",
+          "href": "https://calcareers.ca.gov/pdf/IT-Classification-Mapping.pdf",
+          "note": "System Engineering and Network Operations classification mapping."
+        },
+        {
+          "label": "BLS Computer Network Architects handbook",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/computer-network-architects.htm",
+          "note": "Parent group only; related work experience and education context."
+        },
+        {
+          "label": "FCC National Broadband Map fact sheet",
+          "href": "https://docs.fcc.gov/public/attachments/DOC-389324A1.pdf#page=1",
+          "note": "Page 1 distinguishes outdoor or in-vehicle coverage from indoor limitations."
+        },
+        {
+          "label": "FCC mobile availability evidence rules",
+          "href": "https://docs.fcc.gov/public/attachments/DA-24-64A1.pdf#page=7",
+          "note": "Page 7 describes the modeled mobile service boundary. Use the boundary description only."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 statistics and offer comparisons",
+      "links": [
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey coverage, time frame, definitions and annualization. Employee wages exclude overtime pay, shift differentials and employer benefit costs."
+        },
+        {
+          "label": "Federal computer employee overtime regulation",
+          "href": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-541/subpart-E/section-541.400",
+          "note": "29 CFR 541.400, actual duties and compensation conditions."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Compute net price after grants and scholarships and track loans separately."
+        },
+        {
+          "label": "Computer Systems Analysts national wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00",
+          "note": "May 2025 OEWS, annual wage table, United States. Inspect the occupation label above the table."
+        },
+        {
+          "label": "Computer Systems Analysts California wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00?st=CA",
+          "note": "May 2025 OEWS estimate. Annual wages table, California statewide row. Broader occupation label applies where displayed."
+        },
+        {
+          "label": "Computer Systems Analysts New York wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00?st=NY",
+          "note": "May 2025 OEWS estimate. Annual wages table, New York statewide row. Broader occupation label applies where displayed."
+        },
+        {
+          "label": "Telecommunications Engineering Specialists national wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1241.01",
+          "note": "May 2025 OEWS, annual wage table, United States. Inspect the occupation label above the table."
+        },
+        {
+          "label": "Telecommunications Engineering Specialists California wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1241.01?st=CA",
+          "note": "May 2025 OEWS estimate. Annual wages table, California statewide row. Broader occupation label applies where displayed."
+        },
+        {
+          "label": "Telecommunications Engineering Specialists New York wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1241.01?st=NY",
+          "note": "May 2025 OEWS estimate. Annual wages table, New York statewide row. Broader occupation label applies where displayed."
+        }
+      ]
+    },
+    {
+      "id": "eligibility",
+      "title": "State appointment and credential sources",
+      "links": [
+        {
+          "label": "California Department of Technology hiring guide",
+          "href": "https://www.cdt.ca.gov/wp-content/uploads/2023/02/CDT-Career-Opportunities-Guide.pdf#page=5",
+          "note": "State IT classification descriptions and hiring stages. Information Security Engineering, Business Technology Management and System Engineering are assignment domains."
+        },
+        {
+          "label": "California IT Associate exam bulletin",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=1749",
+          "note": "Education route for the associate classification, including 60 semester units with 15 relevant units, among other routes."
+        },
+        {
+          "label": "New York IT Specialist 1 and 2 class standard",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=0815200FMinimum",
+          "note": "Minimum Qualifications and illustrative duties. IT Specialist 2 open competitive paths include qualifying degrees or four years of qualifying experience."
+        },
+        {
+          "label": "New York Data Communications class standard",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=0815430F",
+          "note": "Grade 23/25 roles, classification duties, and designated permanent competitive service paths. Revised September 2007."
+        },
+        {
+          "label": "IIBA Entry Certificate in Business Analysis",
+          "href": "https://www.iiba.org/business-analysis-certifications/ecba/",
+          "note": "Issuer scope and enrollment details for the foundational business analysis credential."
+        },
+        {
+          "label": "Cisco CCNA",
+          "href": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html",
+          "note": "Issuer domain and exam scope. It is a vendor credential."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a four-week work sample",
+    "summary": "Choose the work you want to try. Each week produces a separate artifact a reviewer can check using public documentation and simulated records for voice service for a new branch.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Computer Systems Analysts",
+        "badge": "Workflow evidence",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the FCC map fact sheet to write a branch requirement brief. List three business services and identify where map scope leaves each unverified."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Sketch a call queue and a backup owner across two operating periods. Label the default path and one customer path that needs a management decision."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create an acceptance matrix for five branch workflow requirements. Give each row a completion condition, a source and a named reviewer."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a branch opening memo with one limited fallback option. State what the branch manager could approve and which unknowns still need work."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Telecommunications Engineering Specialists",
+        "badge": "Specialist evidence",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the FCC mobile availability evidence rules to make a one-page legend for fixed availability and modeled outdoor or in-vehicle mobile service. Cite the version and describe the indoor limitation."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draft a service demarcation sheet for a simulated branch. Split provider, building and end-user responsibilities without giving a live topology."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Review a synthetic observation log and produce a consistency table keyed by location, time and evidence class. Flag two plausible but unsupported conclusions."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Deliver a paper technical acceptance memo with named service boundary, released scope, one open condition and the record required to close it."
+          }
+        ]
+      }
+    ]
+  }
+}

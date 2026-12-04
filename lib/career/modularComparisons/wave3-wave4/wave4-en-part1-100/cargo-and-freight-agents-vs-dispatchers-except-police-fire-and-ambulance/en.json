@@ -1,0 +1,598 @@
+{
+  "pairId": "cargo-and-freight-agents-vs-dispatchers-except-police-fire-and-ambulance",
+  "locale": "en",
+  "title": "Cargo and Freight Agents vs. Dispatchers: Coordinate the Shipment or the Moving Crew?",
+  "shortTitle": "Cargo and Freight Agents vs. Dispatchers",
+  "description": "Compare freight agents and non-emergency dispatchers by work, pay, training and authority.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At 9:45 a.m., a customer is expecting a pickup at 10. The shipment record has no confirmed carrier, and a note says a rail car may not arrive until 10:45. A cargo and freight agent might check the shipment details and seek an agreed arrangement. A dispatcher might check current equipment and assignment information and communicate with the people responsible for the movement. Neither a proposed arrival nor a tidy note proves that the pickup has been accepted.\n\nCargo and freight agents arrange and track the movement of goods and prepare or review shipping information. Non-emergency dispatchers coordinate assignments, schedules, personnel or equipment. The dispatcher category includes more than freight transportation; a particular employer may coordinate service crews or another kind of operation. Job titles can overlap, so ask what decisions and records the specific position owns.\n\nFermatMind's occupational interest vectors rank the activities as Holland CER for the first role and Holland CRE for the second. The separately published O*NET interest codes are CE and CR; a shorter published code is not missing data to be filled in.\n",
+    "roleA": {
+      "badgeTitle": "Cargo and freight agent",
+      "riasecLabel": "Holland CER",
+      "aliases": "Freight agent, cargo coordinator",
+      "keywords": "Shipment, booking, documentation"
+    },
+    "roleB": {
+      "badgeTitle": "Dispatcher",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Freight dispatcher, service dispatcher",
+      "keywords": "Assignment, schedule, communication"
+    },
+    "interviewBoundaryTitle": "What does this job coordinate?",
+    "interviewBoundaryQuestions": [
+      "Which shipments, people or equipment are covered?",
+      "Who confirms a booking or changes an assignment?"
+    ],
+    "riasecBoundaryNote": "These three-letter labels summarize the top three dimensions of FermatMind’s occupational vectors; the separately published O*NET codes may contain fewer letters. Interests do not establish competence, credentials or permission."
+  },
+  "topology": {
+    "title": "One delay, two handoffs",
+    "summary": "A freight note and a dispatch note preserve the same uncertain pickup while asking different people for confirmation.",
+    "ariaLabel": "Freight and dispatch handoff",
+    "leftZoneTitle": "Freight agent",
+    "leftSteps": [
+      {
+        "title": "Identify",
+        "detail": "Record the shipment, consignee and requested time."
+      },
+      {
+        "title": "Check",
+        "detail": "Ask about customer agreement and carrier acceptance."
+      },
+      {
+        "title": "Report",
+        "detail": "Send the open booking question to the appropriate reviewer."
+      }
+    ],
+    "centerZoneTitle": "Shared facts",
+    "upperBridge": {
+      "title": "Shipment",
+      "line1": "Keep the same order and requested pickup.",
+      "line2": "A possible arrival is not confirmation."
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "Lee approves the paper note.",
+      "line2": "A real booking requires separate authority."
+    },
+    "rightZoneTitle": "Dispatcher",
+    "rightSteps": [
+      {
+        "title": "Identify",
+        "detail": "Record the request and current assignment fields."
+      },
+      {
+        "title": "Check",
+        "detail": "Ask about vehicle availability and current assignment."
+      },
+      {
+        "title": "Report",
+        "detail": "Keep uncertain status visible for the next shift."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Both roles depend on accurate information under time pressure. A freight agent may need to connect a consignee, shipment details and carrier acceptance; the dispatcher may need to identify which vehicle or crew is available and whether an assignment is confirmed. One person can perform both sets of tasks in a small organization, but the hiring title does not prove that the two responsibilities are interchangeable. Ask who can promise a time, update an order and authorize a change.",
+    "roleAColumn": "Cargo and freight agent",
+    "roleBColumn": "Dispatcher",
+    "expandButtonLabel": "Show preparation, cost of the work and credentials",
+    "collapseButtonLabel": "Hide preparation, cost of the work and credentials",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Typical output",
+        "roleA": "Shipment arrangements, documentation and a customer or carrier update.",
+        "roleB": "Assignment or scheduling information and a communication to the people carrying out the work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First check",
+        "roleA": "Who is sending what, where is it going, and what shipment information is missing?",
+        "roleB": "Which resource, worker or vehicle is available, and what assignment is current?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Use a bill of lading to check the consignee, then record carrier acceptance and the delivery appointment in shipment records; follow employer systems and procedures.",
+        "roleB": "Use a dispatch board, work-order records, phone or radio to check a current assignment and ETA; confirm which worker or vehicle can accept it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Handoff",
+        "roleA": "Clarify whether the customer, carrier or another team has accepted a change.",
+        "roleB": "Relay a current assignment to the appropriate person and record unresolved status.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Uncertainty",
+        "roleA": "A quoted or proposed pickup time is not an accepted reservation.",
+        "roleB": "An estimated arrival and an empty vehicle field do not establish a real assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Preparation",
+        "roleA": "O*NET groups this work with jobs usually requiring a high school diploma or GED; shipping-document and customer-service skills can transfer into a logistics desk. Employer training and experience requirements vary.",
+        "roleB": "O*NET likewise describes a high school diploma or GED as usual for the job zone; scheduling and communication skills can transfer to transport or service dispatch. Experience and on-the-job training vary by employer.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Cost of the work",
+        "roleA": "A freight office or shipping desk can mean prolonged screen and phone work, repeated follow-ups and changing customer deadlines; the setting and demands vary by employer. Freight demand can change with the employer’s customers and shipping cycles; experience can be presented to other shipping or logistics desks, without a guaranteed opening.",
+        "roleB": "A dispatch office can bring prolonged screen or radio work, interruptions and competing requests; operations requiring extended coverage may use shifts, including nights or weekends. Demand and coverage follow the service or transport operation; scheduling experience can transfer between dispatch settings, subject to employer-specific training.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Credentials",
+        "roleA": "A Washington UTC freight broker permit concerns a regulated brokerage business; it does not automatically make every employee a licensed broker.",
+        "roleB": "A California intrastate household-goods carrier is a defined regulated business example; a dispatcher job title does not itself authorize operating a carrier.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One delayed pickup, two notes",
+    "summary": "Imagine an invented shipment Q-18 for six cartons of replacement filters. The customer's requested pickup is 10:00, and an unverified note suggests a rail car may arrive at 10:45. The difference is 45 minutes. A freight handoff can give the shipment identity, recipient, quantity and weight, then request the customer's current agreement and the carrier's response. A dispatch note can flag an empty carrier or car field and ask for the present assignment and equipment status.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "Neither note replaces confirmation from the people authorized to make the actual arrangement. An invented coordinator Morgan Lee can approve the clarity of a paper note; the assigned employee corrects their own record. An unresolved or conflicting entry stays open for Lee. This scenario is a learning device, not a current shipment, a transport booking or permission to move a rail car.",
+    "triggerCaveat": "The paper note authorizes no real booking or vehicle movement.",
+    "rows": [
+      {
+        "stage": "Shipment handoff",
+        "roleLabel": "Freight agent",
+        "tone": "roleA",
+        "verifiedFacts": "The invented request names Q-18, six cartons and a requested 10:00 pickup.",
+        "openGaps": "Customer agreement and carrier acceptance are missing.",
+        "actionAndApproval": "The agent asks Lee to review the open booking question."
+      },
+      {
+        "stage": "Assignment handoff",
+        "roleLabel": "Dispatcher",
+        "tone": "roleB",
+        "verifiedFacts": "A note suggests a possible 10:45 rail-car arrival.",
+        "openGaps": "The carrier and car-number fields are empty; availability is unknown.",
+        "actionAndApproval": "The dispatcher asks for assignment information and keeps status open."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Complete or escalate the paper handoff",
+    "recoveryAcceptanceCriteria": "Both notes retain the same shipment and requested time, show the 45-minute difference and distinguish a proposal from an accepted arrangement.",
+    "defenseLayerNote": "Lee approves the paper notes; assigned employees correct their own. No real booking or dispatch is authorized."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and authority",
+    "summary": "Compare employee wage distributions and the actual business activity.",
+    "salaryHeading": "US national employee wages",
+    "salaryBody": "May 2025 OEWS national annual wage percentiles for cargo and freight agents are $38,340 at the 10th percentile, $45,710 at the 25th, $52,260 at the median, $63,390 at the 75th and $79,810 at the 90th. The corresponding figures for non-emergency dispatchers are $36,030, $42,750, $50,340, $62,450 and $78,140. The freight median is $1,920 higher, yet the distributions overlap: the dispatcher 75th percentile exceeds the freight median. A national percentile is not a starting offer or a guarantee of a raise.\n\nOEWS measures gross straight-time wages for employees, not self-employed earnings. It excludes overtime, shift differentials and nonproduction bonuses; certain production bonuses and commissions are included. In transportation support activities, May 2025 OEWS reports median hourly wages of $24.42 for cargo and freight agents and $22.43 for non-emergency dispatchers; these industry-specific medians are not entry-level rates. A base rate may be quoted hourly or annually; convert it using scheduled paid hours before comparing offers in the same area. Where a position offers shift premiums or eligible overtime, calculate those separately from the OEWS straight-time figures. Ask how pay grades and added duties are set rather than assuming that a particular task guarantees a raise. A dispatch position with night coverage and a freight desk with customer deadlines can produce different actual schedules even when the posted annual base numbers look close.\n\nFor illustration, suppose a paid freight trainee earns $40,000 per year for five years, or $200,000 gross. A dispatcher earns $35,000 in year one and $39,000 in each of the next four years: $191,000 gross; if a separately paid course costs $2,000 from savings, the dispatcher’s simplified five-year balance is $189,000 in gross wages less cash tuition. The freight example is therefore $11,000 higher before taxes and other costs; neither figure is take-home income. This assumes no borrowing, overtime, further wage growth after the first-year change, or benefits. Real offers, training costs and start dates differ; compare actual cash flow rather than treating national percentiles as starting pay.",
+    "certs": [
+      {
+        "name": "Employer training",
+        "officialScope": "Ask the hiring employer which records, systems, communication practices and supervised tasks a new employee will learn. O*NET lists a range of transportation and documentation work for cargo and freight agents, while dispatch tasks include transmitting work orders and coordinating personnel or equipment. Actual entry requirements depend on the assignment. An employer may provide paid training, request prior customer-service or scheduling experience, or ask for a diploma; none of these possibilities establishes a universal rule for every opening.",
+        "workplaceBoundary": "A title alone does not grant authority to commit or dispatch.",
+        "verificationTips": "Ask what instruction is paid and who approves changes.",
+        "officialLinks": [
+          {
+            "label": "O*NET cargo and freight agents",
+            "href": "https://www.onetonline.org/link/details/43-5011.00"
+          },
+          {
+            "label": "O*NET dispatchers",
+            "href": "https://www.onetonline.org/link/details/43-5032.00"
+          }
+        ]
+      },
+      {
+        "name": "Washington freight brokers",
+        "officialScope": "A person hired as an employee is not automatically operating an independent freight brokerage. Washington's Utilities and Transportation Commission describes a permit process for a regulated freight-broker business that arranges transportation using two or more common carriers. California's Bureau of Household Goods and Services regulates specified movers of household goods within California, as described by Caltrans. These are different operations and state authorities; neither example is a personal license required of every freight agent or dispatcher.",
+        "workplaceBoundary": "The state example covers a regulated business, not every employee.",
+        "verificationTips": "Check the actual activity with the regulator.",
+        "officialLinks": [
+          {
+            "label": "Washington UTC freight brokers",
+            "href": "https://www.utc.wa.gov/regulated-industries/transportation/regulated-transportation-industries/freight-brokers"
+          }
+        ]
+      },
+      {
+        "name": "Business authority and California example",
+        "officialScope": "If a career plan includes starting a business, ask the responsible federal and state agencies which activities, territory, equipment and customers define that business before estimating fees, insurance or registration. If the plan is an employee job, ask what the employer already holds, what the employee must learn and who can make commitments. Do not infer interstate authority from a state example or treat a general career title as evidence of permission to operate a carrier.",
+        "workplaceBoundary": "A carrier permit is distinct from an employee job.",
+        "verificationTips": "Verify territory and business activity.",
+        "officialLinks": [
+          {
+            "label": "California household-goods carriers",
+            "href": "https://dot.ca.gov/programs/traffic-operations/legal-truck-access/exemption-household"
+          },
+          {
+            "label": "FMCSA registration",
+            "href": "https://www.fmcsa.dot.gov/registration/getting-started-registration"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare your actual offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Which transportation mode or service operation does the position cover?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who confirms a pickup or approves assignment changes?"
+      },
+      {
+        "label": "Schedule",
+        "question": "What paid hours, premiums and training are offered?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two paper portfolios",
+    "summary": "Use public sources and invented information. These are research and writing activities, not authorization to contact customers, book transport, enter a facility or move equipment. Mark each source, its date and the questions that still need an employer's answer.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Cargo and freight agent",
+        "badge": "Freight",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET cargo-agent Tasks. Draw an invented request-to-shipment workflow with customer, carrier and handoff; annotate three facts that require confirmation. Check that each step names its source and a responsible role, without contacting anyone."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the O*NET cargo tasks and an invented shipment of three crates to build a shipment tracking table with reference, destination, carrier status and next follow-up. Include a missing carrier reply and check that no proposed status is labeled confirmed."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Washington UTC describes a freight broker as a business that arranges goods transportation using two or more common carriers and lists a broker permit process. This business category is not automatically an employee's individual license. Use this source note and O*NET cargo tasks. Draft an invented customer handoff about a delayed shipment with order, prior commitment, unconfirmed carrier reply and two questions. Check that the note distinguishes an employee handoff from a regulated brokerage business and makes no real booking."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the O*NET cargo task list and wage table to create an invented end-of-day exception log for two shipments and an offer-comparison card. Record owner, evidence and next action for each open item; compare paid hours, training and wage assumptions without contacting customers."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Dispatcher",
+        "badge": "Dispatch",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET dispatcher Tasks. Build an invented assignment board for three service requests with resource, location and confirmation fields; mark an unassigned request open and identify who can verify the assignment."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read OSHA Warehousing Hazards and Solutions, powered industrial trucks. Draft an invented vehicle-availability handoff with two resources, uncertain location and a question for a trained operator. Check that no board entry authorizes operating equipment or declares the site safe."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use O*NET dispatcher Tasks to make an invented schedule-change log showing the original request, proposed time, person to notify and confirmation status. Check that an estimated time is not presented as an accepted assignment."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the O*NET dispatcher tasks and wage table to write a shift-change note for two open requests and an offer-comparison card. Include one missing resource fact, a named review role and base-hours assumptions; no actual dispatch is authorized."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare skills and conditions",
+    "summary": "A cargo agent may spend part of a shift checking shipment identifiers, contact details, carrier responses and paperwork. The work can involve international or domestic moves, and an employer's customer base determines which documents and time zones matter. Ask how exceptions are escalated, who verifies a correction and whether the agent has a portfolio of accounts or shares a queue. A delayed carrier response can leave a customer waiting even when the agent has recorded every detail correctly.\n\nA dispatcher may receive a request while another task is still open. Radio or phone traffic, a scheduling board and a work-order system can all contain partial updates. The useful skill is not guessing the fastest answer; it is identifying the current assignment, communicating with the right person and keeping an uncertain status visible. Ask whether the role covers freight, field service or another operation, and how the team handles simultaneous requests and shift handoffs.\n\nFor either path, request a realistic job preview and the written schedule. Are breaks protected when a queue is busy? Who covers an absence? Are evening, weekend or rotating shifts expected? What measures quality: confirmed records, customer service, timely communication or a mix? Ask what an experienced employee does when records disagree. These questions reveal more about the actual job than a software brand or a single national salary number.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Shipment details",
+        "summary": "Check the shipment and recipient.",
+        "interviewQuestions": [
+          "Who confirms a carrier?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Assignment status",
+        "summary": "Keep a current assignment visible.",
+        "interviewQuestions": [
+          "Who approves an assignment change?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Customer communication",
+        "summary": "Separate a proposal from acceptance.",
+        "interviewQuestions": [
+          "Who updates the customer?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Shift handoff",
+        "summary": "Communicate unresolved availability.",
+        "interviewQuestions": [
+          "How does the next shift review it?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Customer coverage",
+        "summary": "Ask about queues and response deadlines.",
+        "interviewQuestions": [
+          "How are after-hours updates handled?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Shift schedule",
+        "summary": "Ask about coverage and interruptions.",
+        "interviewQuestions": [
+          "Are premiums and breaks specified?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Business scope",
+        "summary": "Identify the relevant employer and mode.",
+        "interviewQuestions": [
+          "What authority does the company hold?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Training",
+        "summary": "Ask about paid instruction and supervision.",
+        "interviewQuestions": [
+          "What can a trainee assign?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "How does the team resolve conflicting records?"
+    ],
+    "crossTrackNote": "A paper note does not authorize transport.",
+    "offlinePrintHint": "Bring these questions to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a shipment and an assignment handoff",
+    "summary": "Choose one track and spend five minutes. Read the public bill of lading and the relevant O*NET tasks; this paper exercise authorizes no transport.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "2025 CFR uniform straight bill of lading",
+        "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol8/xhtml/CFR-2025-title49-vol8-part1035-appA.html",
+        "note": "Appendix A fields apply to specified rail or water carriers; use the form as a paper example."
+      },
+      {
+        "label": "Cargo and freight tasks",
+        "href": "https://www.onetonline.org/link/details/43-5011.00",
+        "note": "Select the cargo-agent task relevant to your note."
+      },
+      {
+        "label": "Dispatcher tasks",
+        "href": "https://www.onetonline.org/link/details/43-5032.00",
+        "note": "Select the dispatcher task relevant to your note."
+      }
+    ],
+    "factSummary": "An invented Shipper’s No. Q-18 has six cartons of filters weighing 120 lb; Pine ships to Cedar. Carrier and car number are blank. Pickup is requested at 10:00; a rail car may arrive at 10:45. Customer consent, carrier acceptance and assignment are unknown. Morgan Lee approves paper notes; each worker corrects their own. No real booking or dispatch is authorized.",
+    "taskA": {
+      "title": "Track A · Freight note",
+      "instruction": "Address Lee with the shipment fields and 45-minute difference. Cite a cargo-agent task, identify the blank carrier and car number, and name two customer or carrier inputs needed before changing a booking. Explain why pickup is unconfirmed."
+    },
+    "taskB": {
+      "title": "Track B · Dispatch note",
+      "instruction": "Identify Q-18, quantity, weight, blank carrier and car number, both times and their difference. Cite a dispatcher task and ask for two current assignment inputs. Explain why no vehicle can be assigned. Distinguish paper approval from correction."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Identify Shipper’s No. Q-18, the shipment, both times and the 45-minute difference; cite the form and relevant O*NET task.",
+      "Common: Give two role-appropriate missing inputs and leave the pickup unconfirmed.",
+      "Track A: Address Lee, include shipper, consignee, packages and weight, and explain the booking limit.",
+      "Track B: Include quantity, weight and blank assignment fields, distinguish approval from correction and explain the dispatch limit."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Source: 2025 49 CFR Part 1035 Appendix A, Uniform Straight Bill of Lading. To Morgan Lee: the invented record with Shipper’s No. Q-18 names Pine as shipper and Cedar as consignee, with six cartons of replacement filters weighing 120 lb. The requested pickup is 10:00; 10:45 is only a possible arrival, 45 minutes later. The delivering carrier and car-number fields are blank. O*NET lists preparing shipping documents among cargo-agent tasks. Before changing a booking, confirm the customer's acceptance of a new time and whether a carrier agrees to the arrangement. The possible arrival is not an accepted pickup. Leave missing or conflicting information open for Lee; do not change a real booking.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Source: 2025 49 CFR Part 1035 Appendix A, Uniform Straight Bill of Lading. Q-18 reports six cartons totaling 120 lb. Requested pickup is 10:00 and a possible rail-car arrival is 10:45, a 45-minute difference; the delivering carrier and car number are blank. O*NET lists preparing work orders for dispatch among dispatcher tasks. Ask for current car availability and the present worker or equipment assignment. Empty fields and a possible arrival cannot support assigning a vehicle or confirming pickup. Morgan Lee approves this paper note; the assigned dispatcher corrects it. Escalate unresolved information to Lee; do not dispatch a real vehicle."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Cargo and Freight Agents",
+        "href": "/en/career/jobs/cargo-and-freight-agents"
+      },
+      {
+        "label": "Dispatchers",
+        "href": "/en/career/jobs/dispatchers-except-police-fire-and-ambulance"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher national median?",
+      "answer": "May 2025 OEWS reports $52,260 for cargo and freight agents and $50,340 for non-emergency dispatchers, a $1,920 difference. These figures describe broad national employee groups; a particular freight or service-dispatch opening may pay differently."
+    },
+    {
+      "id": "2",
+      "question": "Do the wage ranges overlap?",
+      "answer": "Yes. The dispatcher 75th percentile is $62,450, above the freight-agent median of $52,260. These percentiles compare people across employers and experience levels, not a guaranteed starting wage or a forecast for one person."
+    },
+    {
+      "id": "3",
+      "question": "Are overtime, premiums and bonuses in these figures?",
+      "answer": "OEWS covers straight-time employee wages and excludes overtime, shift differentials and nonproduction bonuses, while including certain production bonuses and commissions. Ask for the written rate and how the employer pays actual overtime, weekends and benefits."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare offers and advancement?",
+      "answer": "Compare same-area offers at a similar entry level: convert an hourly base using scheduled paid hours and separate any eligible overtime, shift premiums, benefits, tuition and commuting. Freight and dispatch employers can structure pay and grades differently, so ask for the written base and the criteria for a higher grade or added responsibility. For example, compare whether a supervised trainee can prepare a shipment handoff or manage an assigned dispatch change, and when performance is reviewed. A national 90th percentile combines employees across employers and experience levels; it is not a promised promotion salary or an offer. Avoid a position limited to copying fields with no supervised access to shipment handoffs or dispatch changes if building that core experience is your goal; ask how trainees gain access. For a concrete sector comparison, OEWS puts the 2025 transportation-support hourly medians at $24.42 for freight agents and $22.43 for dispatchers. Those sector medians are not pay grades or proof of an individual raise; employers set actual pay structures."
+    },
+    {
+      "id": "5",
+      "question": "Is a degree required to begin?",
+      "answer": "Requirements vary by employer and role. Ask whether the posting requires a diploma, a degree or specific experience, whether system training is paid, and how long a new hire works with a supervisor. Calculate tuition and unpaid time from actual programs rather than assuming either path requires college."
+    },
+    {
+      "id": "6",
+      "question": "Do Washington and California issue a personal license for both jobs?",
+      "answer": "The cited Washington source addresses a regulated freight-broker business; the California source addresses specified intrastate household-goods carriers. Those examples do not establish a general personal occupational license for every employee. Check the actual business activity and hiring requirements with the relevant agency and employer."
+    },
+    {
+      "id": "7",
+      "question": "Can AI do this work in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public document; this example does not establish that any employer uses the product. A summary may confuse a proposed time with a confirmed appointment, use an outdated assignment or invent a customer's consent. Verify source records and follow employer rules; generated text cannot book a shipment or authorize vehicle movement."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "Cargo agent tasks",
+          "href": "https://www.onetonline.org/link/details/43-5011.00"
+        },
+        {
+          "label": "Cargo agent wages",
+          "href": "https://www.onetonline.org/link/localwages/43-5011.00"
+        },
+        {
+          "label": "Dispatcher tasks",
+          "href": "https://www.onetonline.org/link/details/43-5032.00"
+        },
+        {
+          "label": "Dispatcher wages",
+          "href": "https://www.onetonline.org/link/localwages/43-5032.00"
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS transportation support industry wages, 2025",
+          "href": "https://www.bls.gov/iag/Tgs/iag488.htm"
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Original form and regulators",
+      "links": [
+        {
+          "label": "Uniform straight bill of lading",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol8/xhtml/CFR-2025-title49-vol8-part1035-appA.html"
+        },
+        {
+          "label": "Washington freight brokers",
+          "href": "https://www.utc.wa.gov/regulated-industries/transportation/regulated-transportation-industries/freight-brokers"
+        },
+        {
+          "label": "California household-goods carriers",
+          "href": "https://dot.ca.gov/programs/traffic-operations/legal-truck-access/exemption-household"
+        },
+        {
+          "label": "FMCSA registration",
+          "href": "https://www.fmcsa.dot.gov/registration/getting-started-registration"
+        },
+        {
+          "label": "OSHA warehousing hazards",
+          "href": "https://www.osha.gov/warehousing/hazards-solutions"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

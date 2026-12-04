@@ -1,0 +1,494 @@
+{
+  "pairId": "rotary-drill-operators-oil-and-gas-vs-wellhead-pumpers",
+  "locale": "en",
+  "title": "Rotary Drill Operator vs. Wellhead Pumper: Drilling Records or Production Work?",
+  "description": "Compare rotary drill operators and wellhead pumpers by oil and gas work, pay, training and reporting.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A 2007 South Dakota drilling report lists a well’s depth as 8,930 feet on one date and 9,098 feet the next; the latter report records 168 feet for the last 24 hours. A separate, invented Texas monthly production row has a five-barrel discrepancy. These are different records, units and purposes. Comparing the written figures is a paper task; it does not verify field work or authorize a correction.\n\nA rotary drill operator works with a drilling crew and a rotary drill; the occupation can include crew coordination and drilling records. A wellhead pumper works with production equipment at assigned wells, including pumps and flow lines, and may record production information. Both roles involve equipment, people and records, but they center on different work cycles. Ask the employer about the actual shift, training and authority rather than assuming a title conveys all duties.",
+    "roleA": {
+      "badgeTitle": "Rotary Drill Operators, Oil and Gas",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Rotary driller, drill operator",
+      "keywords": "Rotary drill, drilling records, crew"
+    },
+    "roleB": {
+      "badgeTitle": "Wellhead Pumpers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Lease operator, well tender, pumper",
+      "keywords": "Wellhead, pumps, flow lines, production reports"
+    },
+    "interviewBoundaryTitle": "Ask which work the employer assigns",
+    "interviewBoundaryQuestions": [
+      "Who reviews drilling records and trains a new operator?",
+      "Which production records and wells are included in the pumper assignment?"
+    ],
+    "riasecBoundaryNote": "Holland RCI summarizes O*NET interest dimensions, not competence, equipment authorization or a hiring guarantee."
+  },
+  "topology": {
+    "title": "Drilling and production are different work cycles",
+    "summary": "Footage and production records cannot be combined as one measure.",
+    "ariaLabel": "Three drilling and three production responsibilities connected by distinct records.",
+    "leftZoneTitle": "Rotary drill operator",
+    "leftSteps": [
+      {
+        "title": "Coordinate",
+        "detail": "Work with the assigned drilling crew under employer direction."
+      },
+      {
+        "title": "Record",
+        "detail": "Maintain assigned drilling information for the correct period."
+      },
+      {
+        "title": "Hand off",
+        "detail": "Send an unresolved record question for review."
+      }
+    ],
+    "centerZoneTitle": "Separate records",
+    "upperBridge": {
+      "title": "Distinct measures",
+      "line1": "Historical drilling depths",
+      "line2": "Simulated production row"
+    },
+    "lowerBridge": {
+      "title": "Different questions",
+      "line1": "Recorded progress",
+      "line2": "Monthly accounting difference"
+    },
+    "rightZoneTitle": "Wellhead pumper",
+    "rightSteps": [
+      {
+        "title": "Work assignment",
+        "detail": "Perform an employer-assigned production role with appropriate training."
+      },
+      {
+        "title": "Document",
+        "detail": "Keep the period, well and source of assigned information clear."
+      },
+      {
+        "title": "Review",
+        "detail": "Route a record discrepancy to the designated reviewer."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare drilling and production responsibilities",
+    "summary": "Both roles use equipment and records, but the work cycle differs.",
+    "roleAColumn": "Rotary drill operator",
+    "roleBColumn": "Wellhead pumper",
+    "expandButtonLabel": "Show 3 more rows: conditions, entry and state rules",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "purpose",
+        "dimension": "Main work",
+        "roleA": "O*NET describes the rotary drill operator occupation in terms of drilling equipment, crews and records. The actual role can include maintaining footage, material and time information as well as training or directing crew members. Ask the employer which duties belong to the advertised position and how readiness is assessed. An online comparison does not authorize equipment work. The work cycle centers on a drilling phase and the crew’s records of footage, materials, tools and time; a contractor or operator may assign the crew.",
+        "roleB": "O*NET describes wellhead pumpers working with pumps and auxiliary production equipment at wells. The actual assignment may involve records, equipment and communication with other staff. Ask which wells and responsibilities are assigned, what a worker is expected to document and who provides instruction. The title does not establish authority to file a regulatory report. The work cycle centers on production from assigned wells and associated pumps, flow lines and production information; an operator or support business may assign the role. A completed drilling record alone does not establish the well’s production status.",
+        "defaultVisible": true
+      },
+      {
+        "id": "objects",
+        "dimension": "Work objects",
+        "roleA": "The drilling side centers on the rotary drill and an assigned crew during an operation. A daily record can describe footage, time, materials and tools for a particular well and period. Ask how the employer separates recorded facts from a decision about the next operation, and which staff member reviews a shift handoff. O*NET places this work in oil and gas extraction and related support activities; a specific drilling contractor or operator assigns its own crew scope.",
+        "roleB": "The production side centers on the wellhead, pumps, flow lines and production schedule for assigned wells. A quantity requires a known well, unit, period and source before a reviewer can understand what it represents. Ask how the employer handles incomplete production information and who has authority to approve or submit a report. A pumper may work for an oil and gas production employer or related support business, with assignments varying by well and employer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and evidence",
+        "roleA": "Drill operators may work at controls and gauges and keep drilling records of footage, tools, materials and time. The historical South Dakota daily report shows depth and feet reported for a period. These are descriptions of job objects, not instructions for operating equipment. Ask which records and controls are assigned to the posted role and who trains the worker.",
+        "roleB": "Wellhead pumpers work with pumps, flow lines and production information. Employer records and the Texas monthly oil/condensate example use quantities and periods distinct from a drilling shift. Ask who reviews a production record and what assigned training covers. A public career page does not teach measurement, equipment use or report submission.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "People and authority",
+        "roleA": "A drilling crew’s handoff can involve a supervisor and the next assigned team. A paper record can make an inconsistency visible, but it cannot approve an operation or prove how a number was measured. Ask what information is carried forward, who checks it and how workers raise questions about an incomplete entry.",
+        "roleB": "A wellhead pumper may coordinate with supervisors and coworkers as part of an assigned production role. A discrepancy in a monthly row belongs with the record owner who can examine source documents. Ask who verifies information and who can correct or submit a report; a pumper title alone does not grant those permissions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work setting and cost",
+        "roleA": "Rig work can involve outdoor conditions, hazardous equipment, physical demands and a crew schedule. Travel, lodging, weather and the time away from home depend on the offer. Ask for the rotation, guaranteed paid hours, travel terms, backup and employer-provided training. A high hourly figure is incomplete without the hours and conditions attached to it.",
+        "roleB": "Production-site work can involve equipment, physical activity, travel between assigned sites and coverage outside standard hours. The exact schedule depends on the employer. Ask about the number and location of assigned wells, paid travel, after-hours contact and how a new worker receives site-specific support. Do not assume that production work is a desk role.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Training and progression",
+        "roleA": "A posted operator position may ask for prior experience and employer-directed, rig-specific development. O*NET includes both technical work and crew training. Ask what is paid, how a worker’s readiness is assessed and whether the progression path includes reviewed core records and responsibilities. A short paper exercise cannot establish competence or substitute for site training.",
+        "roleB": "Employers may teach production-site procedures and records through a supervised pathway. Ask what previous experience is required, which instruction is paid and how work is reviewed. A useful pathway should explain how responsibility grows beyond repetitive support. The organization’s site-specific training and supervision remain necessary for any actual field assignment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "state",
+        "dimension": "Permit and reporting scope",
+        "roleA": "Texas RRC Form W-1 concerns an application to drill, recomplete or re-enter. Oklahoma OCC also lists a Form 1000 application for defined well activity. These are project or operator requirements, not proof of a universal personal drill-operator license. Check the actual activity and state with the employer and responsible agency.",
+        "roleB": "Texas Form PR instructions address monthly production reporting, while Oklahoma lists forms for specified oil and gas activities. Neither document makes every pumper the regulatory signatory or establishes one national individual license. Ask what the employer requires for the actual assignment and which organization or person holds the relevant authority.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A simulated well record handoff",
+    "summary": "One simulated well moves from a drilling-record handoff to a production-record review.",
+    "triggerLabel": "Paper record packet: ",
+    "triggerBody": "In an entirely simulated project, drilling on well Cedar-1 has finished and a project manager requests a paper handoff for the next production-record team. The operator’s closeout sheet lists the well identifier Cedar-1 and a reported final depth of 6,000 feet. A later simulated production row for the same Cedar-1 lists oil/condensate Columns 5, 6, 7 and 9 as 100, 35, 80 and 50 barrels. Its source records are not supplied.",
+    "triggerCaveat": "Cedar-1, its figures, staff and permissions are invented. This incident is separate from the South Dakota and Texas examples in the paper exercise. No operation, correction or filing is authorized.",
+    "rows": [
+      {
+        "stage": "Drilling record",
+        "roleLabel": "Rotary drill operator",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated drilling closeout sheet identifies Cedar-1 and records a final depth of 6,000 feet.",
+        "openGaps": "The sheet does not establish current well condition or authorize production.",
+        "actionAndApproval": "The simulated operator passes the Cedar-1 closeout sheet and identifier to the pumper for a paper production-record review. The simulated manager is the only approver of a written follow-up request."
+      },
+      {
+        "stage": "Production row",
+        "roleLabel": "Wellhead pumper",
+        "tone": "roleB",
+        "verifiedFacts": "The separate simulated production row identifies Cedar-1 and records 100, 35, 80 and 50 barrels in Columns 5, 6, 7 and 9.",
+        "openGaps": "The row’s supporting source records and which entry, if any, is wrong are unknown.",
+        "actionAndApproval": "The simulated pumper matches the common identifier, notes that 100 + 35 − 80 gives 55 rather than the recorded 50 barrels, and returns a source-review request to the manager. If the manager approves its wording, a designated simulated records clerk logs the request; no field work or filing follows."
+      }
+    ],
+    "recoveryAcceptanceTitle": "One well, documented review",
+    "recoveryAcceptanceCriteria": "The records clerk records manager approval and attaches the request to Cedar-1’s simulated packet. Check that the identifier, 6,000-foot closeout value and four separate barrel entries are retained and the five-barrel discrepancy remains open pending source review. This closes the paper handoff only.",
+    "defenseLayerNote": "The closeout and production row use different units and simulated periods; matching an identifier does not independently verify either document."
+  },
+  "payAndCerts": {
+    "title": "Pay and state requirements",
+    "summary": "The national employee wage distributions overlap.",
+    "salaryHeading": "Read the full distribution before judging an offer",
+    "salaryBody": "The May 2025 wellhead-pumper median of $69,960 exceeds the rotary drill operator median of $67,890, while the operator 90th percentile of $101,860 exceeds the pumper 90th percentile of $98,170. National annual OEWS estimates for rotary drill operators were $47,010, $53,810, $67,890, $81,360 and $101,860 at the 10th, 25th, median, 75th and 90th percentiles. The corresponding wellhead-pumper estimates were $44,100, $52,330, $69,960, $82,200 and $98,170. These are wage-and-salary employee estimates, not a career ladder or a predicted individual offer. OEWS excludes self-employed income, overtime premiums and employer benefit costs.\n\nAn offer can state an hourly or salary base with paid hours, travel, lodging or variable payments defined separately. Do not infer a shift premium, per diem or bonus from a national percentile. Ask which hours and payments are guaranteed and whether the employer recognizes experience, supervision, record responsibilities or site-specific qualifications in its grade and raise review. A higher hourly rate is not sufficient to rank offers when paid time, benefits and personal costs differ.\n\nCompare the same location and period, listing base pay, written overtime terms, travel, lodging, benefits and training costs separately. Ask whether paid training advances from routine support to reviewed core records and responsibilities. In a hypothetical five-year degree route, four years at $15,000 wages plus a fifth at $42,000 yield $102,000; subtract four years of $10,000 net tuition to leave $62,000. A paid-training route at $40,000 each year less $2,000 total fees yields $198,000, or $136,000 more under these invented assumptions. Both assume no borrowing, taxes, wage changes or unequal living costs and predict no real offer. If borrowing is used, list proceeds separately from wages, subtract payments and show remaining debt.",
+    "certs": [
+      {
+        "name": "Texas project and reporting examples",
+        "officialScope": "Texas RRC Form W-1 addresses an application to drill, recomplete or re-enter. Form PR instructions address monthly production reporting.",
+        "workplaceBoundary": "An operator’s project authorization or reporting duty is not a universal individual occupational license or proof that a pumper signs a report.",
+        "verificationTips": "Identify the activity, location and responsible organization; check the current agency requirements and employer assignment.",
+        "officialLinks": [
+          {
+            "label": "Texas W-1 instructions",
+            "href": "https://www.rrc.texas.gov/media/ip0mwjw0/form-w-1-instructions.pdf",
+            "note": "Rev. 12/20, PDF page 1."
+          },
+          {
+            "label": "Texas Form PR instructions",
+            "href": "https://www.rrc.texas.gov/media/mxcpw5vn/form-pr-instructions-01-25-2022.pdf",
+            "note": "2022 monthly reporting instructions."
+          }
+        ]
+      },
+      {
+        "name": "Oklahoma operator forms",
+        "officialScope": "Oklahoma OCC lists applications and forms for specified oil and gas activities.",
+        "workplaceBoundary": "The listing does not establish a blanket personal credential for these two occupational titles.",
+        "verificationTips": "Ask OCC and the employer which current rules govern the specific work.",
+        "officialLinks": [
+          {
+            "label": "Oklahoma OCC forms",
+            "href": "https://oklahoma.gov/occ/divisions/oil-gas/ogcd-forms/ogcd-paper-forms.html",
+            "note": "Current agency forms listing."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Hours",
+        "question": "What hours, travel and lodging are guaranteed?"
+      },
+      {
+        "label": "Training",
+        "question": "Who provides paid instruction and reviews readiness?"
+      },
+      {
+        "label": "Records",
+        "question": "Who may verify, correct or submit each record?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check the work and conditions separately",
+    "summary": "An interest in a work cycle does not establish readiness for field work.",
+    "skillsHeading": "Activities to investigate",
+    "skillsOptions": [
+      {
+        "id": "drilling",
+        "label": "Drilling records",
+        "summary": "An operator may keep footage, tool and time information for an identified well and period. Comparing two historical entries can reveal whether their arithmetic agrees, but it cannot independently verify the original work. Ask how the employer reviews records and teaches a new worker to communicate an unanswered question across a shift.",
+        "interviewQuestions": [
+          "Who reviews a drilling record before it is used?"
+        ]
+      },
+      {
+        "id": "production",
+        "label": "Production information",
+        "summary": "Production reporting can use different quantities and periods from a drilling report. A monthly lease record is not automatically a single-well shift record, and a pumper is not automatically its signatory. Ask who owns source information, how a discrepancy is reviewed and what a new worker is expected to document. A paper example does not authorize a correction.",
+        "interviewQuestions": [
+          "Who verifies a production figure and who submits a report?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Communication and uncertainty",
+        "summary": "A useful handoff identifies the source, unit and period and names the person who can review a gap. A documented total is not proof of current conditions. Ask how the team transfers information between shifts and what support a worker receives when a record is incomplete. Do not infer an approval or a physical condition from the exercise.",
+        "interviewQuestions": [
+          "How does the employer handle an unresolved record difference?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "schedule",
+        "label": "Hours and travel",
+        "summary": "Compare rotations, guaranteed paid hours, lodging, travel and time away from home in writing. A national annual figure does not tell you the schedule for a particular well or rig. Ask how assignments change and who covers the work when someone is absent. Include unpaid travel and personal costs in the comparison rather than looking only at the hourly rate.",
+        "interviewQuestions": [
+          "What is the actual rotation and how is travel compensated?"
+        ]
+      },
+      {
+        "id": "support",
+        "label": "Training and support",
+        "summary": "Both occupations can involve hazardous equipment and outdoor work. The employer must provide role- and site-specific instruction; this page contains no operating procedure. Ask who trains new workers, how a worker reports uncertainty and when the employer reviews readiness for greater responsibility. A paper portfolio cannot replace field supervision or a qualification process.",
+        "interviewQuestions": [
+          "What paid training and supervision does a new worker receive?"
+        ]
+      },
+      {
+        "id": "growth",
+        "label": "Progression and pay",
+        "summary": "An entry role can offer useful growth when it includes feedback and access to meaningful responsibilities. Ask whether a worker can learn reviewed drilling records or production information rather than remaining indefinitely at routine support. Compare pay grades, benefits and the written criteria for advancement; a job title or an occupational percentile is not a guaranteed raise.",
+        "interviewQuestions": [
+          "What reviewed core work is part of paid progression?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which decisions and records belong to the actual assignment?"
+    ],
+    "crossTrackNote": "Some record and communication skills may transfer; qualification and authority are specific to the employer and site.",
+    "offlinePrintHint": "Write one question about paid time and one about the person who reviews a discrepancy."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Compare historical drilling and simulated production records",
+    "summary": "Choose one five-minute paper-only track. Do not visit a site, handle equipment, measure, change settings or submit a report.",
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "South Dakota historical well file",
+        "href": "https://sddenr.net/ogfiles/HARDING/4006320626.pdf#page=104",
+        "note": "PDF pages 103–104: consecutive 2007 daily reports for the same well."
+      },
+      {
+        "label": "Texas Form PR instructions",
+        "href": "https://www.rrc.texas.gov/media/mxcpw5vn/form-pr-instructions-01-25-2022.pdf#page=1",
+        "note": "2022, PDF page 1: monthly lease accounting fields; the example below is invented."
+      }
+    ],
+    "factSummaryHeading": "Offline record card: ",
+    "factSummary": "Historical State F-29H reports list 8,930 feet on September 21, 2007 and 9,098 feet on September 22; the latter lists 168 feet for the last 24 hours. Separately, a simulated Texas monthly oil/condensate lease row has Columns 5, 6, 7 and 9 of 100, 35, 80 and 50 barrels. For oil/condensate, the instructions state 5 + 6 − 7 = 9. The invented row’s underlying sources are not supplied. These are different records, units, places and periods. A simulated manager authorizes a paper note for review; no real filing or field work is authorized.",
+    "taskA": {
+      "title": "Track A: Drilling-record comparison",
+      "instruction": "Compare the two historical depths with the reported 24-hour footage. Prepare a simulated note for the drilling-record reviewer and manager, identifying the well and dates. Do not claim to independently verify field work."
+    },
+    "taskB": {
+      "title": "Track B: Production-row comparison",
+      "instruction": "Calculate the Column 9 value implied by the other three entries. Prepare a simulated note for the production-record reviewer and manager, preserving all entries. Do not select a correction or submit a report."
+    },
+    "rubricTitle": "Check both common items and your track",
+    "rubricPassRule": "Meet both common checks and both checks for the selected track.",
+    "rubricItems": [
+      "Common: Identify the chosen record’s subject and period; keep historical feet and simulated oil/condensate barrels separate.",
+      "Common: Address the designated reviewer and manager without claiming approval or field authority.",
+      "Track A: Calculate 9,098 − 8,930 = 168 feet and compare it with the stated 168 feet.",
+      "Track A: State that the match checks recorded arithmetic, not independent verification of field work.",
+      "Track B: Calculate 100 + 35 − 80 = 55 barrels, five more than the recorded 50.",
+      "Track B: Preserve all four entries and request source review without choosing a correction."
+    ],
+    "sampleAnswerALabel": "Drilling note: ",
+    "sampleAnswerA": "Drilling-record reviewer and manager: State F-29H’s September 21, 2007 depth was 8,930 feet and its September 22 depth was 9,098 feet. The difference is 168 feet, matching the latter report’s 24-hour field. This compares historical recorded values; it does not independently verify the field work or current conditions. The simulated Texas monthly oil/condensate row is separate and measured in barrels. No field work is authorized.",
+    "sampleAnswerBLabel": "Production note: ",
+    "sampleAnswerB": "Production-record reviewer and manager: the simulated Texas monthly oil/condensate lease row gives 100 + 35 − 80 = 55 barrels, compared with 50 in Column 9, a five-barrel difference. Underlying sources are missing, so I cannot identify an incorrect entry. Please review the original values. The historical State F-29H depth reports are separate and in feet; this note neither changes nor submits a report."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use these resources to compare preferences and prepare source-based questions.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Rotary Drill Operators, Oil and Gas",
+        "href": "/en/career/jobs/rotary-drill-operators-oil-and-gas"
+      },
+      {
+        "label": "Wellhead Pumpers",
+        "href": "/en/career/jobs/wellhead-pumpers"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work conditions and preferences.",
+        "purposeHint": "Use when schedule and work structure matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore a different career comparison.",
+        "purposeHint": "Use when another occupation interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Save questions for an employer.",
+        "purposeHint": "Use before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Are these jobs the same?",
+      "answer": "No. Rotary drill operators work with drilling crews and drilling records; wellhead pumpers work with production equipment and information at assigned wells. An employer may use broader job titles, so compare the actual duties and reporting line."
+    },
+    {
+      "id": "median",
+      "question": "Which occupation has the higher national median wage?",
+      "answer": "May 2025 OEWS medians were $69,960 for wellhead pumpers and $67,890 for rotary drill operators. These are national employee groups, not two actual offers or a promised raise."
+    },
+    {
+      "id": "overlap",
+      "question": "Do the wage distributions overlap?",
+      "answer": "Yes. The operator 90th percentile was $101,860, above the pumper 90th percentile of $98,170, despite the pumper’s higher median. Percentiles describe distributions, not seniority or a predicted wage for an individual."
+    },
+    {
+      "id": "offer",
+      "question": "How should I compare actual offers?",
+      "answer": "Compare guaranteed base, paid hours and written overtime, travel and benefit terms. Ask how experience, record review or crew responsibility affects grade and raise review, and whether paid training leads beyond routine support to reviewed core work. For a simple illustration, $60,000 divided by 2,080 paid hours is about $28.85 per hour, while the same base over 2,340 hours is about $25.64. The figures are hypothetical, exclude premiums and do not determine overtime eligibility."
+    },
+    {
+      "id": "education",
+      "question": "How do schooling and paid training compare over five years?",
+      "answer": "Under the salary example’s invented assumptions, four study years and one work year yield $102,000 in wages less $40,000 tuition, or $62,000. Five $40,000 training-route years less $2,000 fees yield $198,000, a $136,000 difference. The example assumes no borrowing, taxes, wage changes or unequal living costs and predicts no actual offer. Separate loan proceeds from wages, subtract payments and show remaining debt when financing is used."
+    },
+    {
+      "id": "permit",
+      "question": "Does a well permit license every worker?",
+      "answer": "No. Texas and Oklahoma examples concern defined project or operator activities; a filing obligation does not automatically make every pumper or drill operator a signatory or licensed individual. Ask the employer and relevant state agency about the actual duties and location."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI assist with in 2026?",
+      "answer": "Microsoft’s Copilot in Excel documentation describes summaries, trends and formulas using workbook data. In 2026, an employer-approved tool could assist with a permitted spreadsheet, but a person must verify its inputs, units, periods and results against the authorized records. The tool cannot establish actual field conditions, choose a correction or approve work. Do not upload confidential records to an unapproved service; vendor documentation does not prove availability or employer approval."
+    },
+    {
+      "id": "safety",
+      "question": "Does this paper exercise prepare me for field work?",
+      "answer": "No. It tests only the reading of historical and simulated records. It does not test equipment work, site safety, training or authority; actual work requires the employer’s site-specific instruction and supervision."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and national pay",
+      "links": [
+        {
+          "label": "O*NET drill operators",
+          "href": "https://www.onetonline.org/link/details/47-5012.00",
+          "note": "Occupation profile."
+        },
+        {
+          "label": "O*NET wellhead pumpers",
+          "href": "https://www.onetonline.org/link/details/53-7073.00",
+          "note": "Occupation profile."
+        },
+        {
+          "label": "Drill operator wages",
+          "href": "https://www.onetonline.org/link/localwages/47-5012.00",
+          "note": "May 2025 national wages."
+        },
+        {
+          "label": "Wellhead pumper wages",
+          "href": "https://www.onetonline.org/link/localwages/53-7073.00",
+          "note": "May 2025 national wages."
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Employee wage scope."
+        },
+        {
+          "label": "Microsoft Copilot in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel",
+          "note": "Vendor workflow; verify outputs."
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Public records and state examples",
+      "links": [
+        {
+          "label": "South Dakota historical well file",
+          "href": "https://sddenr.net/ogfiles/HARDING/4006320626.pdf#page=104",
+          "note": "PDF pages 103–104; historical reports."
+        },
+        {
+          "label": "Texas monthly report instructions",
+          "href": "https://www.rrc.texas.gov/media/mxcpw5vn/form-pr-instructions-01-25-2022.pdf#page=1",
+          "note": "PDF page 1; 2022 Form PR instructions."
+        },
+        {
+          "label": "Texas W-1 instructions",
+          "href": "https://www.rrc.texas.gov/media/ip0mwjw0/form-w-1-instructions.pdf",
+          "note": "Project application."
+        },
+        {
+          "label": "Oklahoma OCC forms",
+          "href": "https://oklahoma.gov/occ/divisions/oil-gas/ogcd-forms/ogcd-paper-forms.html",
+          "note": "Current agency listing."
+        }
+      ]
+    }
+  ]
+}

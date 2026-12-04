@@ -1,0 +1,612 @@
+{
+  "pairId": "astronomers-vs-physicists",
+  "locale": "zh-TW",
+  "title": "天文研究人員 vs 物理研究人員：追一顆變暗的星，還是查清感測器為何少了訊號？",
+  "description": "比較臺灣天文觀測、天體物理與實驗物理的交付。從鹿林影像、差分測光到雷射光譜、暗訊號及誤差，查學研聘任、薪資與轉職。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "兩張影像顯示一顆星變暗了。天文組先翻同一視野的參考星和觀測紀錄，實驗物理組更可能先問能不能重現量測、背景和增益有沒有改。你想守著天候和望遠鏡取得天體證據，還是在能控制條件的實驗室追出訊號變化的原因？臺灣的天文研究也有理論和計算組，物理團隊也有重力波資料研究；選職缺時以要驗收的證據和工作場域為準。",
+    "roleA": {
+      "badgeTitle": "天文研究人員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "天文研究員、觀測天文研究助理、時域天文",
+      "keywords": "鹿林天文台、差分測光、FITS、光變曲線"
+    },
+    "roleB": {
+      "badgeTitle": "物理研究人員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "物理研究員、雷射光譜研究助理、實驗物理",
+      "keywords": "控制變因、暗訊號、誤差傳遞、儀器資料"
+    },
+    "interviewBoundaryTitle": "從第一週要碰的材料辨認分工",
+    "interviewBoundaryQuestions": [
+      "手上的關鍵證據是天體曝光、巡天時序還是儀器校正記錄？誰定可用門檻？",
+      "我可以修改控制條件並重測嗎？還是必須等待另一筆獨立觀測？"
+    ],
+    "riasecBoundaryNote": "兩邊的何倫前三碼相同。興趣整理只能提示兩種活動都吸引你，日常的排程、量測、推理及審核要另外試。"
+  },
+  "topology": {
+    "title": "從光訊號變低到合理的解釋",
+    "summary": "天文觀測在難以重來的條件下保存證據；實驗物理可從控制條件安排重複量測。即使都談光子和探測器，交的資料不同。",
+    "ariaLabel": "天文研究的視野校正和物理研究的背景與控制變因",
+    "leftZoneTitle": "天文研究人員",
+    "leftSteps": [
+      {
+        "title": "選觀測方式或找歷史資料",
+        "detail": "先看濾鏡、時間窗、目標及對照資料，再準備觀測條件或申請可比較的檔案。"
+      },
+      {
+        "title": "檢查亮度與品質",
+        "detail": "用差分測光比較目標與參考星，查雲、視相或儀器狀態是否對兩者都有影響。"
+      },
+      {
+        "title": "列可支持的天體結論",
+        "detail": "光變曲線保留波段、時間、錯誤來源與缺測。想確認特定現象，可規劃再取得獨立觀測。"
+      }
+    ],
+    "centerZoneTitle": "共同問題：亮度為何改變",
+    "upperBridge": {
+      "title": "可交換的資料",
+      "line1": "兩邊都保留波段、時間、曝光與原始計數。",
+      "line2": "同欄位的背景校正仍需對照實際設備。"
+    },
+    "lowerBridge": {
+      "title": "先限縮結論",
+      "line1": "有兩筆訊號就可檢查數值，不足以確定機制。",
+      "line2": "列證據上限，約定如何再驗。"
+    },
+    "rightZoneTitle": "物理研究人員",
+    "rightSteps": [
+      {
+        "title": "確認可控的變因",
+        "detail": "列出入射光、曝光、增益、環境及暗訊號作基準，再依研究問題改一項設定或樣本。"
+      },
+      {
+        "title": "重複量測及估計不確定度",
+        "detail": "保留量測順序、原值與背景，按方法對照校正前後。比較差異前先查重複精度或誤差傳遞。"
+      },
+      {
+        "title": "交資料、模型及設置",
+        "detail": "留下可重做的參數、圖和不確定度，讓審查者能回推差異來自樣本、設備或尚未排除的變因。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "先看你願意承擔哪種不確定",
+    "summary": "兩條路都要用模型與資料檢查。用場域、一線工具、授權與可能的等待時間，判斷哪種日常工作更適合你。",
+    "roleAColumn": "天文研究人員",
+    "roleBColumn": "物理研究人員",
+    "expandButtonLabel": "展開 3 項",
+    "collapseButtonLabel": "收合進階對照",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "核心交付",
+        "roleA": "交觀測提案、校正後的影像或光變曲線、可用資料及研究說明。對象是天體與天上事件，結論還要對照波段和觀測時刻。",
+        "roleB": "交可追溯的量測流程、控制變因、原值與不確定度，或可重跑的計算模型。實驗要讓同事依條件重查訊號或現象。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具與材料",
+        "roleA": "鹿林的光學觀測可接望遠鏡、攝影偵測器和可見光影像。用 Astropy 讀 FITS 標頭，再將曝光、同場參考星與測時資料一起核對。",
+        "roleB": "雷射光譜組用光學量測系統，另外有同步輻射平台研究光束線光學元件。實驗筆記管理雷射或偵測器設定、控制樣本、背景及重複測量。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "在地雇主和研究場域",
+        "roleA": "中央大學時域與資訊天文實驗室做變星與瞬變問題，中研院天文所有觀測與理論等研究。不同組的研究設施、資料存取、合作對象各異。",
+        "roleB": "中研院物理所的招募可見光譜實驗、材料或重力波資料。同步輻射設施也有精密光學和專案協作，可比用戶支援與自主研究的時間。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "若職缺含高山現場，夜間的排程、交通、防寒、天候和錯過觀測時窗都要算進去。用公開資料研究仍會耗時查處理、品質與遺漏。",
+        "roleB": "實驗室工作要接受設備排程和很長的調校，結果可能因量測鏈改變而重做。平台設備有哪些需上課、誰能操作及晚間是否支援，都是職缺差異。",
+        "defaultVisible": true
+      },
+      {
+        "id": "education",
+        "dimension": "學歷及轉行分水嶺",
+        "roleA": "有物理、數學或資料能力可申請研究助理或銜接相關學程。研究題目要求能追出哪段資料可用。大學專任教研的樣本要求天文相關博士與研究成果。",
+        "roleB": "實驗室技術協作需證明懂量測和重現；某些研究助理開放相關學歷，博士後及正式研究按研究學歷和成果審查，需逐案核招募條件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "誰能動設備或發結論",
+        "roleA": "觀測使用和資料公開按計畫權限。新手可先具體確認是整理資料、擬觀測計畫，還是有操作授權；何時可以分享由設施及團隊規則決定。",
+        "roleB": "實驗室角色可能只分析，也可能按資格操作，研究負責人管理實驗設計與對外結果。涉及雷射或光束線時，依場地教育、約時及操作授權。",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "案期與職涯轉向",
+        "roleA": "觀測或巡天合作依事件、季節與可得資料。能把校正、資料管線和誤差說清楚，可用在科學資料分析或觀測設備支援。",
+        "roleB": "專案按設備、樣品或物理問題變動，重複量測與排除干擾是跨組有用的能力。找產業職時另查是儀器支援、光學研發還是量測分析。",
+        "defaultVisible": false
+      },
+      {
+        "id": "overlap",
+        "dimension": "同樣研究光與重力怎麼選",
+        "roleA": "如果交付物要連回天體資料、目標樣本及觀測限制，天體物理本身仍可當天文研究方向。",
+        "roleB": "理論或重力波物理可用觀測結果驗模型。若職務重點在物理機制、裝置性能或理論誤差，就看這項終端責任選組。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "準備報告前，兩邊的訊號都掉了兩成",
+    "summary": "以下為同一個跨組研究會的情境模擬。研究者準備兩張亮度圖，要決定能否共用一個變暗的結論。",
+    "triggerLabel": "情境：",
+    "triggerBody": "觀測圖與實驗室圖都顯示原始計數降低。觀測端能找同場參考星，實驗端能查暗訊號與原始實驗設定。",
+    "triggerCaveat": "情境指定主持人核准對外結論，資料與量測成員按授權操作。正式設施的存取及實體操作按原機構規程。",
+    "rows": [
+      {
+        "stage": "追同場亮度",
+        "roleLabel": "天文研究人員",
+        "tone": "roleA",
+        "verifiedFacts": "天文影像的原始目標值降低，兩張都有同場參考。",
+        "openGaps": "參考有無穩定、品質旗標、波段和其他同時資料。",
+        "actionAndApproval": "觀測成員按可用權限查標頭並做差分，畫上品質與時間說明，請主持人確認可用敘述。"
+      },
+      {
+        "stage": "查背景與設定",
+        "roleLabel": "物理研究人員",
+        "tone": "roleB",
+        "verifiedFacts": "有兩筆原訊號和對應的暗訊號，曝光設定寫在記錄內。",
+        "openGaps": "重複精度、增益實際穩定度，以及換樣本前後的背景變化。",
+        "actionAndApproval": "量測員先回交校正表與缺項。下一次測量由受權人依原規程排程及執行。"
+      },
+      {
+        "stage": "確認共同與個別限制",
+        "roleLabel": "物理研究人員",
+        "tone": "roleB",
+        "verifiedFacts": "資料能重算已報數字，還不能說明兩組共用的成因。",
+        "openGaps": "是否需獨立參考或同設定的重複樣本。",
+        "actionAndApproval": "主持人核准只陳述各自觀察，受權編輯保留欄位對照及未核假設供後續追查。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "何時能把圖拿出去",
+    "recoveryAcceptanceCriteria": "圖表要能辨認兩組的校正、單位及所用曝光，並顯示仍待檢查的觀測條件、重複量測與誤差。主持人審過每張圖後，由受權作者切回已核准版本。",
+    "defenseLayerNote": "兩條資料線的原值和作業紀錄分開保存。缺校正的圖先作內部待查，不借另一組的結果補缺。"
+  },
+  "payAndCerts": {
+    "title": "臺灣天文與物理的薪資和准入",
+    "summary": "先看你申請的是學位訓練、助理、博士後、研究技術還是教研職，再把現場成本和給付算進去。",
+    "salaryHeading": "合併職群看基準，聘書看個人收入",
+    "salaryBody": "勞動部 114 年職類別薪資調查完整表 3，全體工業及服務業「數理工程及地球科學研究人員」114 年 7 月經常性月薪為新臺幣 76,607 元，113 年全年平均薪資所得 111.6 萬元。表 15 研究發展服務業同群為 76,900 元及 111.9 萬元。欄位與兩個統計期對齊，都是合併職類的不同覆蓋範圍。因此沒有兩套單職數字可相減。月薪取 114 年 7 月底在職者，年薪取 113 年全年均在職者，均限全時受僱員工。調查不含政府機關、小學以上的公私立學校及兼職、自營人員。表 17 不能代表大學研究聘任，也未分天文與物理兩個職名。\n\n研究助理受僱可按學歷、年資、聘任用途與計畫給付；博士後依聘任和計畫預算，研究與研究技術人員各有職級。夜間設備支援、差旅補助、額外授課或獎金，要按書面分清有無及是否常態列薪。學生獎助又有自己的資格和期間。\n\n先以同城、同職等和相近的聘期算保證的底薪與給付，再記學術空窗、固定授課或設備值勤。天文另估上山與跨站交通、住宿；物理另估實驗等待、換設備及夜間量測工時。儀器可用性影響交付，和個人給付分開列看。",
+    "certs": [
+      {
+        "name": "研究人員、研究技術人員及博士門檻",
+        "officialScope": "中研院列編制研究職與研究技術職分級，研究員體系有博士或相當學歷要求。大學專任教師需依用人條件提出相應研究證明。",
+        "workplaceBoundary": "研究助理可依計畫或實驗室任務應徵；博士後及教研職另由聘任機關審查。學位與職稱不自動帶來設備使用權。",
+        "verificationTips": "核招募中的學位、合作及教學責任，準備讀得懂、重做得到的資料或分析成果。",
+        "officialLinks": [
+          {
+            "label": "中研院研究與行政聘用分類",
+            "href": "https://www.sinica.edu.tw/cp/582"
+          },
+          {
+            "label": "中央大學天文所專任教師徵才",
+            "href": "https://www.astro.ncu.edu.tw/news/job.php?id=289"
+          },
+          {
+            "label": "中研院物理所 2026 招募",
+            "href": "https://www.phys.sinica.edu.tw/news_en.php?eng=T&id=job&years=2026"
+          }
+        ]
+      },
+      {
+        "name": "設施操作與計畫用人條件",
+        "officialScope": "依研究設施、實驗室及計畫核可用儀器、空間和資料。國科會補助研究人力的約用依計畫注意事項，設備接觸依場地規則。",
+        "workplaceBoundary": "若只是分析資料，可以不進實驗室；有操作要求則要在提供必要訓練與有效授權後，按機構流程開始。",
+        "verificationTips": "在面談問哪位可簽操作權限，工作時段如何排；看是否有參與檢查與複核的明確安排。",
+        "officialLinks": [
+          {
+            "label": "國科會補助專題研究計畫研究人力約用注意事項",
+            "href": "https://law.nstc.gov.tw/LawContent.aspx?id=FL028686"
+          },
+          {
+            "label": "國家同步輻射研究中心光學小組分工",
+            "href": "https://www.nsrrc.org.tw/chinese/organizationDetail.aspx?Dept_UID=60"
+          },
+          {
+            "label": "中央大學鹿林天文台",
+            "href": "https://www.astro.ncu.edu.tw/observatory/index.php"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "查儀器工作、聘期及輪值",
+    "interviewChecklistQuestions": [
+      {
+        "label": "夜間時間",
+        "question": "觀測或量測是否有人輪值，等待和故障重排如何調度，哪些時間列薪或補休？"
+      },
+      {
+        "label": "經費期限",
+        "question": "此職支出來自單一計畫或編制，合約何時終了，續聘看哪些成果？"
+      },
+      {
+        "label": "責任定級",
+        "question": "在薪級制度中，維護儀器與獨立分析的職級，何時可因設計或訓練責任而調整？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週桌面作品",
+    "title": "四週對照天文資料和物理量測",
+    "summary": "用臺北市天文館、中央大學、清華大學及 Uedu 優物理的公開材料完成桌面作品。每週有可覆核的輸出，免登入或動用儀器。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "天文研究人員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀天文館 GP And 光變圖，沿圖橫軸選一段時間，照圖抄錄橫軸刻度，標出所讀資料序列及一個點。畫追溯圖，把圖可讀的量與需回原始紀錄才知道的曝光、參考星資料、剔除理由分開。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀中央大學時域天文實驗室與掩星計畫，做觀測需求卡，列對照來源、同步理由與缺測如何交代。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "自做一份具品質標示的空白與數值示例表，作兩種時間序列圖。讓同學看圖找出差分規則及一段不可用的資料。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交一張假想亮度改變的研究圖、一頁原欄說明與覆核回覆，要求同學用表重畫，並保留他指出的觀測限制。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "物理研究人員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀清華普通物理實驗講義第 7 頁表一，用其中的毫米讀值畫量測鏈和原始表。試算平均值並交代重複次數，另列需要補查的控制變因或儀器條件，讓同學可按表回查。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀 Uedu 優物理的〈量測與不確定度〉，自設一組紙面讀值並註明背景與單位。算平均、列出讀值範圍，再說明反覆度量可看出的變異及儀器可能的限制。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "做一份單一變因對照的研究流程紙面表，寫設備設定、停止條件及要比較的量，所有操作放在紙面假設。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "送一張含誤差說明的圖和校正表，附受權角色與重做條件。請同學從原訊號重算任一結果，補齊未能檢查之處。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "看清技術和工作節奏再選",
+    "summary": "喜歡量測卻不能配合夜間工作，可以找分析或理論組。願意上山也要核新人的工作是協助儀器或實際研究。",
+    "skillsHeading": "想試的技能",
+    "skillsOptions": [
+      {
+        "id": "photometry",
+        "track": "roleA",
+        "label": "同場比對",
+        "summary": "把兩次觀測的目標值、同場參考與時間並排，查是否同濾鏡、同欄位，寫候選干擾。",
+        "interviewQuestions": [
+          "團隊有誰可一起做曝光品質與校正的複核？"
+        ]
+      },
+      {
+        "id": "control",
+        "track": "roleB",
+        "label": "控制變因及背景修正",
+        "summary": "試從公開講義做一份紙面量測表，同頁列出改變與固定的變因、原值與暗訊號。",
+        "interviewQuestions": [
+          "什麼條件會重新測量？可否安排獨立的人確認？"
+        ]
+      },
+      {
+        "id": "review",
+        "label": "把結論變成可重跑",
+        "summary": "為每個圖加資料清單、版本、單位及不確定度，試讓別人驗出差值。",
+        "interviewQuestions": [
+          "組內對原始資料和修正值各設哪些檢查？"
+        ]
+      }
+    ],
+    "conditionsHeading": "願意接受的條件",
+    "conditionsOptions": [
+      {
+        "id": "weather",
+        "track": "roleA",
+        "label": "承擔觀測窗、跨站和夜間",
+        "summary": "想一個學期能配合哪些觀測與交通時間，把天候停工和等夜間窗口排進預期。",
+        "interviewQuestions": [
+          "上山、遠端觀測與資料分析如何排班？"
+        ]
+      },
+      {
+        "id": "time",
+        "track": "roleB",
+        "label": "接受儀器等候、調校及安全訓練",
+        "summary": "可能要延續前日調校、等樣品及設備可用時段。訓練與重測機會要一併核。",
+        "interviewQuestions": [
+          "獨立使用前須通過哪些資格，保養和突發異常找誰？"
+        ]
+      },
+      {
+        "id": "funding",
+        "label": "確認案期與學位安排",
+        "summary": "可用合約和下一個求職節點算空窗，衡量能否保留完成報告或論文的時間。",
+        "interviewQuestions": [
+          "續聘日期和成果要求是否落在同一段聘期？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "手上的關鍵證據是天體曝光、巡天時序還是儀器校正記錄？誰定可用門檻？",
+      "我可以修改控制條件並重測嗎？還是必須等待另一筆獨立觀測？"
+    ],
+    "crossTrackNote": "把證據、期限和下一位複核者寫進投遞備忘表，比只選天文或物理更有用。",
+    "offlinePrintHint": "面試使用公開或自編資料示範，保留原始值與處理版本供對方檢查。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘拆開兩種亮度校正",
+    "summary": "任選一軌，寫一張有單位與限制的便條，用現成數值重做即可。全程紙上作答，不操作任何觀測設備。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "臺北市立天文館變星觀測文章",
+        "href": "https://www-ws.gov.taipei/001/Upload/439/relfile/21708/3425215/ec5970c8-c9b4-4951-bfcd-cf89918958de.pdf#page=53",
+        "note": "差分測光的參考星說明。"
+      },
+      {
+        "label": "清華大學普通物理實驗：基本度量與數據分析",
+        "href": "https://w3.phys.nthu.edu.tw/~gplab/file/01Measuring/exp01-20260901C.pdf#page=1",
+        "note": "講義第 1–2 頁列量測紀錄，第 6–7 頁說明不確定度傳遞。"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummary": "公開材料摘要。觀測端用同場參考星對照亮度。量測端需要保存原始讀數、控制條件和誤差；以下暗訊號為題設簡化。\n\n情境模擬。時刻甲與乙，天文目標各為一千二百、九百六十計數；參考星為六百、四百八十。實驗室的原始讀數也為一千二百、九百六十計數，暗訊號各為一百。曝光設定相同，無重測、增益驗證與不確定度。\n\n主持人批准可對外結論，受權資料成員維護輸出。各組保留原欄。",
+    "taskA": {
+      "title": "A 軌核對光變",
+      "instruction": "以目標除同場參考，列兩時刻比值並寫能否從此確認天體變暗，交代一項補查。"
+    },
+    "taskB": {
+      "title": "B 軌核對量測",
+      "instruction": "原值扣同時刻暗訊號，列校正後值及差，寫現在不能確定的原因與要補的檢查。"
+    },
+    "rubricTitle": "核對交付",
+    "rubricHeading": "共用與各軌檢核",
+    "rubricPassRule": "選一軌作答，通過共用及所選軌的所有評分條件。",
+    "rubricItems": [
+      "共用：標時間與單位，留原值，不憑兩筆判原因。",
+      "共用：主持人批准外用，受權資料成員整理或重算。",
+      "A軌：兩個比值、判斷界線及補查原紀錄。",
+      "B軌：兩個校正值、差值與待補重測或誤差。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "甲的一千二百除六百、乙的九百六十除四百八十都等於二，比值沒有單位。這兩筆不足以確定天體真的變暗，先查參考星與天空狀況。兩列原始計數保留，受權資料成員產出比值和未知項，由主持人批准能否對外使用。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "甲扣暗訊號後一千一百計數，乙為八百六十，乙比甲少二百四十計數。增益是否真的穩定、重測結果及不確定度都未知，因此不能確定成因。保留原欄並請受權成員整理，補查設定及重測；主持人核准對外如何寫差值。"
+  },
+  "tools": {
+    "title": "照目前的決定挑工具",
+    "summary": "可以先測工作興趣，再用實際投遞條件或另一組職缺判斷，按需要選一項。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "整理興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "accent",
+        "title": "釐清喜歡的是觀測、量測或理論",
+        "description": "用六向度整理自己想多做哪些研究和實作活動。",
+        "purposeHint": "還在選研究方向。",
+        "ctaLabel": "開始職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核對工作方式",
+        "meta": "費馬職業測驗 94 題",
+        "tone": "roleB",
+        "title": "檢查資料與實驗室的工作偏好",
+        "description": "查看 94 題入口的工作方式和環境。目前作答頁與完整興趣報告範例使用簡體中文。",
+        "purposeHint": "想確認值勤、獨作或團隊偏好。",
+        "ctaLabel": "查看職業測驗入口",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "縮小比較名單",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "對照你還想投的兩組職務",
+        "description": "例如拿物理研究與數學研究相比，檢查實驗或證明是哪一邊的核心。",
+        "purposeHint": "已看到另兩組職缺。",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下求職行動",
+        "meta": "職涯探索工作表",
+        "tone": "neutral",
+        "title": "寫下能查到的研究責任",
+        "description": "記設備權限、夜間工作、聘期與第一份分析成果。",
+        "purposeHint": "想帶一張核對表去面談。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "天文研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/astronomers"
+      },
+      {
+        "label": "物理研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/physicists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "astrophysics",
+      "question": "天體物理到底算天文還是物理？",
+      "answer": "在兩個領域都找得到。若研究要從天體的樣本、波段和觀測限制得到結論，可以看天文組；若職缺更強調物理理論、偵測器或控制實驗，就看物理團隊的分工。計算題可以同時使用兩邊的方法，核對實際要交的資料和結論。"
+    },
+    {
+      "id": "pay",
+      "question": "天文台與物理實驗室的待遇，有哪幾個要對齊？",
+      "answer": "先拆固定本薪、聘用期限、差旅或值勤補助與有條件的獎金，以書面給付為準。看雇主是否把能獨立交觀測品管、驗量測鏈或管理設備列入研究與技術職的定級。若工作整期只批次傳檔或記儀器開關，可查是否有進入校正、誤差查核及分析的安排。用同城同職級的邀約對齊工時、休假、交通、上山或夜間排程與聘期空窗，再算實際現金流。"
+    },
+    {
+      "id": "degree",
+      "question": "一定要先念博士才能做天文或物理研究嗎？",
+      "answer": "專任研究或專任教研可把博士和研究成果列為聘任條件；研究助理和實驗協作者另依計畫。想先試，可找需要資料分析、測光或光學量測的助理，查能否參與設計、得到複核並知道研究為何重做。"
+    },
+    {
+      "id": "work-at-night",
+      "question": "怕夜班，是不是只能離開這兩個方向？",
+      "answer": "可找觀測檔案、理論、模擬或白天量測安排的團隊，校園與院所的實際時段仍要逐個核對。若招募列需現場操作或支援，估算作息、交通和設備停等，並問清下一班是否有人接。"
+    },
+    {
+      "id": "evidence",
+      "question": "裸眼看到星變暗，為什麼得再看參考星或誤差？",
+      "answer": "整張影像的曝光或天空條件變了，目標與參考可能一起變暗；比較同場的值才有起點。實驗室則可能因電子暗訊號、增益或樣品條件改變而有差。兩邊需要保留校正與限制，讓可重做的結果支持有根據的解釋。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年工具能替天文及物理研究完成哪些步驟？",
+      "answer": "Astropy 能讀 FITS 資料和標頭，試算表或程式可依指定方法算比值、扣背景及繪圖，AI 可協助整理草稿。天文研究者要核觀測條件與可用性，物理研究者需確認控制變因、校正與量測誤差。發布或設施設備的權限仍由相應研究與場地人員管理。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "astro",
+      "title": "天文觀測與臺灣研究環境",
+      "links": [
+        {
+          "label": "中央大學鹿林天文台",
+          "href": "https://www.astro.ncu.edu.tw/observatory/index.php"
+        },
+        {
+          "label": "中央大學時域與資訊天文學實驗室",
+          "href": "https://www.astro.ncu.edu.tw/research/time.php"
+        },
+        {
+          "label": "中央大學中美掩星計畫",
+          "href": "https://www.astro.ncu.edu.tw/project/taos.php"
+        },
+        {
+          "label": "臺北市立天文館變星觀測文章",
+          "href": "https://www-ws.gov.taipei/001/Upload/439/relfile/21708/3425215/ec5970c8-c9b4-4951-bfcd-cf89918958de.pdf#page=53"
+        },
+        {
+          "label": "中央大學天文所入學與課程",
+          "href": "https://www.astro.ncu.edu.tw/study_here/"
+        },
+        {
+          "label": "中央大學天文所專任教師徵才",
+          "href": "https://www.astro.ncu.edu.tw/news/job.php?id=289"
+        },
+        {
+          "label": "中央研究院天文所工作機會與計畫",
+          "href": "https://lib.asiaa.sinica.edu.tw/jobopening/index_c.php"
+        },
+        {
+          "label": "中研院 ALMA 臺灣區域中心",
+          "href": "https://alma.asiaa.sinica.edu.tw/twarc_intro.php"
+        }
+      ]
+    },
+    {
+      "id": "physics",
+      "title": "物理、量測與受僱樣本",
+      "links": [
+        {
+          "label": "中研院物理所 2026 招募",
+          "href": "https://www.phys.sinica.edu.tw/news_en.php?eng=T&id=job&years=2026"
+        },
+        {
+          "label": "中央研究院物理研究所",
+          "href": "https://www.phys.sinica.edu.tw/index_cht.php"
+        },
+        {
+          "label": "清華大學普通物理實驗：基本度量與數據分析",
+          "href": "https://w3.phys.nthu.edu.tw/~gplab/file/01Measuring/exp01-20260901C.pdf#page=1"
+        },
+        {
+          "label": "國家同步輻射研究中心光學小組分工",
+          "href": "https://www.nsrrc.org.tw/chinese/organizationDetail.aspx?Dept_UID=60"
+        },
+        {
+          "label": "中研院磁自旋電子實驗室",
+          "href": "https://www.phys.sinica.edu.tw/~magnetic/lsf/"
+        },
+        {
+          "label": "Uedu 優物理：量測與不確定度",
+          "href": "https://ntus.uedu.tw/physics/a/measurement-uncertainty"
+        },
+        {
+          "label": "中華開放教育平台：物理實驗手作坊",
+          "href": "https://www.openedu.tw/course?id=911"
+        },
+        {
+          "label": "中研院研究與行政聘用分類",
+          "href": "https://www.sinica.edu.tw/cp/582"
+        },
+        {
+          "label": "國科會補助專題研究計畫研究人力約用注意事項",
+          "href": "https://law.nstc.gov.tw/LawContent.aspx?id=FL028686"
+        }
+      ]
+    },
+    {
+      "id": "stat",
+      "title": "臺灣薪資及軟體",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資統計方法",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部 PSDN 114 完整表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部 PSDN 114 表 15",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=142"
+        },
+        {
+          "label": "勞動部 PSDN 114 表 17",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=160"
+        },
+        {
+          "label": "Astropy FITS 檔案文件",
+          "href": "https://docs.astropy.org/en/stable/io/fits/index.html"
+        }
+      ]
+    }
+  ]
+}

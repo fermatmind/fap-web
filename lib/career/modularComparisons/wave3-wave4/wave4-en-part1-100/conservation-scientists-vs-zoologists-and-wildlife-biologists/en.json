@@ -1,0 +1,601 @@
+{
+  "pairId": "conservation-scientists-vs-zoologists-and-wildlife-biologists",
+  "locale": "en",
+  "title": "Conservation Scientists vs. Wildlife Biologists: Plan Land Management or Study Animal Evidence?",
+  "shortTitle": "Conservation Scientists vs. Wildlife Biologists",
+  "description": "Compare US conservation planning and wildlife biology, wages, preparation, evidence and field permissions.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A school plans to restore a neglected corner of its grounds. A sketch shows a food plant, a puddle, shrub cover and an unidentified track, but the time and method of observation are missing. A conservation scientist might ask how the site's soil, water, vegetation and users fit a practical land-management plan. A wildlife biologist might ask what the sign actually shows, how observations were made and whether later observations could be compared. Both may care about habitat; neither can infer a population trend from that one incomplete sheet.\n\nConservation science often centers on managing and protecting natural resources: assessing land, discussing objectives with landowners and recommending soil, water or vegetation practices. Wildlife biology concentrates on animals, their life histories, populations and relationships with habitat. The overlap is substantial. Some wildlife biologists recommend management plans, and some conservation scientists work extensively on habitat. Ask what the advertised position measures, who uses its findings and what authority the worker has.\n\nFermatMind ranks the interest vectors of both careers as Holland IRC. O*NET separately lists IRC for conservation scientists and the shorter IR for zoologists and wildlife biologists. Interests are a prompt for exploration, not a test of capability or admission requirement.",
+    "roleA": {
+      "badgeTitle": "Conservation scientist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Conservationist, soil conservationist",
+      "keywords": "Land, soil, resources, planning"
+    },
+    "roleB": {
+      "badgeTitle": "Zoologist and wildlife biologist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Wildlife biologist, zoologist",
+      "keywords": "Animals, habitat, observations, biology"
+    },
+    "interviewBoundaryTitle": "Who uses the evidence?",
+    "interviewBoundaryQuestions": [
+      "Who approves a land-management recommendation?",
+      "Who designs and reviews wildlife observations?"
+    ],
+    "riasecBoundaryNote": "Interest patterns do not establish qualifications or field authority."
+  },
+  "topology": {
+    "title": "One habitat sheet, two questions",
+    "summary": "A shared simulated sheet supports separate planning and wildlife-evidence reviews.",
+    "ariaLabel": "Habitat planning and wildlife evidence handoff",
+    "leftZoneTitle": "Conservation science",
+    "leftSteps": [
+      {
+        "title": "Identify",
+        "detail": "List known food, water and cover features."
+      },
+      {
+        "title": "Ask",
+        "detail": "Clarify location and landowner objectives."
+      },
+      {
+        "title": "Review",
+        "detail": "Request an authorized planning review."
+      }
+    ],
+    "centerZoneTitle": "Shared record",
+    "upperBridge": {
+      "title": "Entries",
+      "line1": "Four of six planned entries are recorded.",
+      "line2": "Two sheet entries are missing, not two species."
+    },
+    "lowerBridge": {
+      "title": "Unknowns",
+      "line1": "Time, observer and sampling method are not recorded.",
+      "line2": "One unverified track does not establish a population trend."
+    },
+    "rightZoneTitle": "Wildlife biology",
+    "rightSteps": [
+      {
+        "title": "Document",
+        "detail": "Treat the track as an unidentified sign."
+      },
+      {
+        "title": "Compare",
+        "detail": "Ask about timing, method and observation effort."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Request a supervisor’s review of the record."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "The roles overlap in habitat work; compare the actual outputs, review and authority in each vacancy.",
+    "roleAColumn": "Conservation scientist",
+    "roleBColumn": "Wildlife biologist",
+    "expandButtonLabel": "Show 3 more rows: work cost, preparation and boundary",
+    "collapseButtonLabel": "Hide 3 rows: work cost, preparation and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Purpose",
+        "roleA": "Assess land and resource needs and develop or evaluate conservation approaches.",
+        "roleB": "Study animals, populations and their relationship with habitat.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Work product",
+        "roleA": "A resource assessment or conservation plan for a land manager.",
+        "roleB": "A wildlife observation, analysis or report explaining evidence and uncertainty.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Landowner objectives, soils, water, vegetation and site constraints.",
+        "roleB": "Species, observation effort, location, season and habitat information.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "GIS layers and soil surveys help locate land conditions; the source and scale limit interpretation.",
+        "roleB": "A field observation log records date, time, observer and method; one unidentified track is not a species count.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Landowners, technical specialists, agencies and conservation districts.",
+        "roleB": "Biologists, land managers, field teams, regulators and communities.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Travel, weather, data analysis and balancing landowner goals.",
+        "roleB": "Field seasons, data cleaning, statistical analysis and variable detection.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "A relevant bachelor’s degree is typical; ask about paid field opportunities.",
+        "roleB": "A relevant bachelor’s degree is typical; some advanced research positions need graduate training.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A map or sketch is not an approved conservation design.",
+        "roleB": "A single incomplete record cannot establish population trend or absence.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An incomplete habitat sheet",
+    "summary": "The U.S. Fish and Wildlife Service schoolyard habitat guide suggests recording date and time, observing quietly for ten minutes, and listing food, water, cover and wildlife signs. It is a public educational starting point for a schoolyard, not a substitute for a species-specific professional protocol. Its guidance also notes that collecting information at different times of year can change what is observed. The simulated sheet below is not evidence that anyone followed the guide's observation period.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "Six entries were planned; four were recorded: a food plant, a puddle, shrub cover and an unidentified track. The date is present, but the time and two entries are blank. The observer, species, season, site permission and sampling method are unknown. Four of six entries are present and two are missing. These are counts of planned sheet entries, not a proportion of species, habitat quality or site coverage.",
+    "triggerCaveat": "The sheet is simulated and gives no authority for an actual visit or collection.",
+    "rows": [
+      {
+        "stage": "Land planning",
+        "roleLabel": "Conservation scientist",
+        "tone": "roleA",
+        "verifiedFacts": "The sheet lists a food plant, a puddle, shrub cover and an unidentified track.",
+        "openGaps": "Site location, owner objectives and access are unknown.",
+        "actionAndApproval": "Prepare questions for the designated planning reviewer."
+      },
+      {
+        "stage": "Wildlife evidence",
+        "roleLabel": "Wildlife biologist",
+        "tone": "roleB",
+        "verifiedFacts": "The track is an unverified sign, not an identified species.",
+        "openGaps": "Time, method, observer and season are not supplied.",
+        "actionAndApproval": "Ask what information a future authorized observation would record."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review the paper notes",
+    "recoveryAcceptanceCriteria": "The reviewer checks both notes for missing facts and clear authority; the sheet does not prove a population trend or absence.",
+    "defenseLayerNote": "FWS schoolyard guidance is educational, not a species-specific professional survey protocol."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and field permissions",
+    "summary": "Compare national employee wages, actual education costs and the specific proposed activity.",
+    "salaryHeading": "National employee wages",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, 50th, 75th and 90th percentiles were $47,550, $57,700, $73,010, $91,560 and $110,410 for conservation scientists. For zoologists and wildlife biologists they were $49,100, $61,180, $76,780, $96,100 and $126,440. The medians differ by $3,770, but the distributions overlap substantially. Percentiles describe wage distributions, not a sequence of career stages or an individual offer.\n\nOEWS measures wages for employees and excludes self-employed workers; employer benefits and overtime premiums are not included in these wage figures. Pay depends on location, employer, grade, experience and actual duties. Compare posted salaries in the same labor market, whether a job is seasonal or year-round, paid travel, health coverage and the number of hours guaranteed. A higher annualized figure on a short contract can produce less total cash over a year than a lower full-year offer. OEWS includes certain production bonuses and commissions but excludes shift differentials and nonproduction bonuses.\n\nA bachelor's degree in a relevant natural-resource, biology or related field is a typical entry route; some research or advanced positions specify graduate training. Compare a program's net tuition after aid, borrowing costs, field-course expenses and whether internships are paid. In a five-year scenario, record when each route begins paid work and subtract actual education costs and debt payments; vary wages and work months as assumptions. Neither an occupational median nor a degree guarantees a particular cumulative balance. For illustration, one student spends four unpaid years in study, pays $15,000 net tuition and earns $50,000 in year five, leaving $35,000 gross wages less tuition. Another spends three unpaid years, pays $20,000 net tuition and earns $45,000 in each of two years, yielding $70,000 on that limited basis. These invented schedules are not typical outcomes or offers and omit taxes, benefits, living costs, borrowing and wage changes.",
+    "certs": [
+      {
+        "name": "Typical education",
+        "officialScope": "BLS describes a bachelor’s degree as typical for entry to conservation science and wildlife biology; some wildlife roles require graduate study. Actual vacancies differ.",
+        "workplaceBoundary": "A degree does not by itself grant site access or wildlife collection authority.",
+        "verificationTips": "Ask about required degrees, paid training and experience.",
+        "officialLinks": [
+          {
+            "label": "BLS conservation scientists",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/conservation-scientists.htm"
+          },
+          {
+            "label": "BLS zoologists and wildlife biologists",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/zoologists-and-wildlife-biologists.htm"
+          }
+        ]
+      },
+      {
+        "name": "California scientific collecting",
+        "officialScope": "California's Department of Fish and Wildlife describes scientific collecting permits for specified take or possession of wildlife for scientific, educational or propagation purposes. Its page states that California-listed threatened, endangered or candidate animals and fully protected species are not authorized by an ordinary scientific collecting permit and require separate arrangements. California State Parks has its own research and collecting process for work on park land. Confirm both site and species requirements before proposing an actual field activity.",
+        "workplaceBoundary": "Regulation depends on species, activity and site, not the broad occupation title.",
+        "verificationTips": "Check current requirements with the agency and site owner.",
+        "officialLinks": [
+          {
+            "label": "California scientific collecting",
+            "href": "https://wildlife.ca.gov/Licensing/Scientific-Collecting"
+          }
+        ]
+      },
+      {
+        "name": "New York scientific collection",
+        "officialScope": "New York's Department of Environmental Conservation describes a scientific collection and banding license for specified research uses involving fish and wildlife and separately addresses listed species. Check the proposed species, action, applicant and location with the agency; the existence of one permit category does not mean every observer needs that permit or that one document covers every project. The practice below is desk-only and asks for no collection or site visit.",
+        "workplaceBoundary": "A collection license does not automatically cover every species or site.",
+        "verificationTips": "Check the proposed species, action and location.",
+        "officialLinks": [
+          {
+            "label": "New York scientific collection",
+            "href": "https://dec.ny.gov/regulatory/permits-licenses/fish-wildlife-plant/special-licenses/scientific-collection"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the work",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Land",
+        "question": "Who reviews and approves a management plan?"
+      },
+      {
+        "label": "Wildlife",
+        "question": "Who designs the observation protocol and reviews analysis?"
+      },
+      {
+        "label": "Field",
+        "question": "Who arranges access and any species-specific permits?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper habitat portfolio",
+    "summary": "Use public educational references and simulated records; neither track is a field survey.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Conservation science",
+        "badge": "Land",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET conservation scientist Tasks. Create a nine-cell table connecting three tasks to inputs, outputs and an authority question. Mark all parcel details invented. Source: https://www.onetonline.org/link/details/19-1031.00 No actual visit, contact, capture or collection."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the FWS schoolyard site-survey notes, printed page 29, or use this source note: outline property/buildings, map physical, human and biological features, and use a legend; the guide asks about slopes, drainage, structures, plants and wildlife signs. Draw a simulated map with a legend, one drainage question and two land-use constraints; mark features invented and the guide educational. Source: https://www.fws.gov/sites/default/files/documents/news-attached-files/HabitatGuideColor.pdf#page=31 No actual visit, contact, capture or collection."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read FWS habitat notes, printed page 31, or use this source note: record date and time, observe quietly for ten minutes, and list food, water, hiding places and wildlife signs. Draft a one-page option memo with a goal, two habitat questions, two unknowns and a reviewer; verify it makes no actual site recommendation. Source: https://www.fws.gov/sites/default/files/documents/news-attached-files/HabitatGuideColor.pdf#page=33 No actual visit, contact, capture or collection."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the California and New York collection pages linked below. Make a two-state chart naming the activity, agency and a question for each; check that land access is separate from collection authority. Source: https://wildlife.ca.gov/Licensing/Scientific-Collecting No actual visit, contact, capture or collection. California source: https://wildlife.ca.gov/Licensing/Scientific-Collecting New York source: https://dec.ny.gov/regulatory/permits-licenses/fish-wildlife-plant/special-licenses/scientific-collection."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Wildlife biology",
+        "badge": "Wildlife",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET wildlife biologist Tasks. Make a nine-cell table connecting three tasks to evidence, outputs and uncertainty; use invented observations only. Source: https://www.onetonline.org/link/details/19-1023.00 No actual visit, contact, capture or collection."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read MacKenzie and colleagues’ 2002 occupancy paper, page 2248, at the university-hosted copy of the original paper: https://webhome.auburn.edu/~tds0009/Articles/MacKenzie%20et%20al%202002.pdf. The paper distinguishes occupancy from detection given presence; repeated visits in an appropriate season help estimate detection, and a nondetection alone does not establish absence. Its example covers two frog and toad species at 32 Maryland wetlands. Draft a paper explanation and a two-column table of factors that might affect observation versus occupancy; label proposed factors as hypotheses. Cite the study, say this is a conceptual summary rather than an occupancy estimate, and claim no real survey or species identification."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the FWS guide on timing and observations or use this source note: record date/time, observe quietly for ten minutes, and record food, water, cover and signs; the guide also advises repeating the same method over years and considering seasonal variation. Create two invented records with different methods or times and write five sentences on why comparison is limited; do not estimate a population or declare absence. Source: https://www.fws.gov/sites/default/files/documents/news-attached-files/HabitatGuideColor.pdf#page=33 No actual visit, contact, capture or collection."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the California and New York collection pages linked below. Create a two-state activity-and-authority card with a question for each state, then draft a portfolio limitation statement; do not contact an agency or apply for a permit. Source: https://dec.ny.gov/regulatory/permits-licenses/fish-wildlife-plant/special-licenses/scientific-collection No actual visit, contact, capture or collection. California source: https://wildlife.ca.gov/Licensing/Scientific-Collecting New York source: https://dec.ny.gov/regulatory/permits-licenses/fish-wildlife-plant/special-licenses/scientific-collection."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the work behind the titles",
+    "summary": "A conservation scientist working with a landowner may start by identifying objectives, mapping fields or drainage, checking soil information and discussing practical constraints. A plan may describe a conservation practice, its location, an implementation sequence and how its results will be checked. In a public program, the specialist may also explain program conditions and coordinate with technical staff. A GIS map, a soil survey or a field notebook is useful only when the site and source are clear; an attractive map is not approval to construct a practice.\n\nA wildlife biologist may develop a question about a species, review previous observations, choose a defensible sampling method and document where, when and how evidence was collected. Analysis can involve population estimates, habitat associations or an assessment of land-use effects. Reports explain uncertainty as well as results. A biologist may also advise a land manager, present to the public or work with regulators. A single unidentified track is a sign to investigate, not an identified animal or a population estimate.\n\nThese descriptions are tendencies, not a division of legal authority. An agency wildlife job may include habitat planning; a conservation job may involve species monitoring. Compare two actual vacancies by their recurring outputs. Does the employer need a plan a landowner can carry out, a survey that can be repeated, a statistical analysis, a public presentation or all four? Who approves the work, and how is field access arranged?\n\nBoth careers can mix outdoor visits with writing, data management and meetings. Conservation scientists may spend time with landowners, review conservation standards and fit choices to budgets or site conditions. A site can look promising on a map but have practical constraints such as access, drainage or landowner priorities. A conservation recommendation needs a feedback loop: who will maintain the practice, and what observation will show whether it is working?\n\nWildlife work can require long periods of careful observation followed by data cleaning and analysis. Species, season, observer, detection method and weather can affect what is recorded. A zero count in a short visit is not automatically proof that a species is absent. Repeatable methods, documented effort and honest uncertainty are often as important as a dramatic sighting. Employers differ in the balance of field travel, laboratory work, statistics, policy and stakeholder meetings.\n\nO*NET lists scientific and analytical tools for both occupations. A GIS can represent mapped information; a spreadsheet or statistical package can organize observations. Their presence on a résumé does not establish that a user can validate data or interpret a model. Ask a prospective team what input data it uses, which version of a protocol applies, and how a supervisor reviews the resulting report.\n\nFor conservation science, ask how much of the week involves landowner conversations, planning, site visits and data analysis. Who checks technical practice standards and approves plans? Does the employer pay for travel, field equipment and continuing education? What does a new hire actually deliver in the first three months?\n\nFor wildlife biology, ask which species, habitats and methods are relevant to the vacancy. Who designs the sampling protocol and reviews the analysis? How are observation effort and uncertainty documented? Is the field season continuous or intermittent, and who arranges site access and species-specific permits?\n\nFor either role, compare benefits, year-round hours, supervision and the opportunity to learn. An interest in nature is a starting point; your tolerance for data cleaning, difficult weather, public meetings and budget constraints may influence the fit just as much as the subject matter.\n\nA conservation scientist's plan may have to reconcile competing goals: protecting soil while maintaining access, conserving water within a budget, or improving habitat on a working landscape. Ask how the team learns the landowner's objectives, what baseline information it needs, and whether the eventual maintenance work is funded. Good planning includes identifying information that is missing before promising a result. It also includes returning to the site or reviewing later records through an authorized process to learn whether the selected practice is performing as intended.\n\nA wildlife biologist's report can face a different uncertainty: observations are affected by detection. If a bird is not seen during a short visit, it may be absent, hidden, outside the area observed or present at another time. Distinguishing those possibilities requires an appropriate study design, not a stronger adjective in the report. A biologist may combine field data with maps, published research and statistical methods, but the suitability of each method depends on the question and available evidence. An automated summary can help organize a draft while still missing a change in sampling effort.\n\nOverlapping work is common. A habitat project might bring both perspectives together: the conservation scientist develops practical options with the land manager, while the wildlife biologist considers whether a proposed monitoring method can answer an animal-related question. An actual employer may combine these responsibilities in one role or distribute them differently. In an interview, ask for a recent example of a decision the team made, the evidence it used, what remained uncertain and who had authority to approve the final action. That conversation will reveal more than assuming that one title always works outdoors and the other always works at a computer.\n\nA professional wildlife survey must account for detection. A USGS-hosted 2002 study explains that nondetection does not establish absence when detection is less than certain; its example analyzed amphibian occupancy at 32 Maryland wetlands. That method and its assumptions cannot be inferred from the educational schoolyard sheet. A wildlife biologist may describe uncertainty and propose an approved study, while a conservation scientist can ask how an independently reviewed result would inform site choices. Neither role should turn an unidentified track into a population estimate.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who designs the work and approves its conclusions?"
+    ],
+    "crossTrackNote": "An educational sheet is not a professional field protocol.",
+    "offlinePrintHint": "Bring these questions to an employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Land objectives",
+        "summary": "Connect a site question to the landowner’s goals.",
+        "interviewQuestions": [
+          "Who approves the plan?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Observation effort",
+        "summary": "Record time and method without inferring absence.",
+        "interviewQuestions": [
+          "Who reviews the protocol?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Maps",
+        "summary": "Identify layer source and scale.",
+        "interviewQuestions": [
+          "How is a map checked?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Evidence",
+        "summary": "Separate an unidentified sign from a species count.",
+        "interviewQuestions": [
+          "Who identifies signs?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Meetings",
+        "summary": "Ask about landowner and agency discussions.",
+        "interviewQuestions": [
+          "Is travel paid?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Field seasons",
+        "summary": "Ask about hours and field travel.",
+        "interviewQuestions": [
+          "Is work year-round?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Planning",
+        "summary": "Ask how recommendations are reviewed.",
+        "interviewQuestions": [
+          "Who signs off?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Methods",
+        "summary": "Ask about training and permitted work.",
+        "interviewQuestions": [
+          "Who arranges permissions?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a habitat-record handoff",
+    "summary": "Choose one track and spend about five minutes using the FWS educational guide and O*NET tasks.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "FWS schoolyard habitat guide",
+        "href": "https://www.fws.gov/sites/default/files/documents/news-attached-files/HabitatGuideColor.pdf#page=33",
+        "note": "FWS p.31: record date/time, observe 10 minutes, and list food, water, cover and wildlife signs. Use this note if the guide is unavailable."
+      },
+      {
+        "label": "Conservation scientist tasks",
+        "href": "https://www.onetonline.org/link/details/19-1031.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Wildlife biologist tasks",
+        "href": "https://www.onetonline.org/link/details/19-1023.00",
+        "note": "Track B."
+      },
+      {
+        "label": "FWS guide printed page 28",
+        "href": "https://www.fws.gov/sites/default/files/documents/news-attached-files/HabitatGuideColor.pdf#page=30",
+        "note": "FWS p.28: repeat the same method over years and consider seasonal timing; observations can vary by season."
+      }
+    ],
+    "factSummary": "A simulated sheet records four of six planned entries: a food plant, a puddle, shrub cover and an unidentified track. The date is present; time and two entries are blank. Observer, species, season, site permission and method are unknown. Lee approves drafts and each writer corrects their own. No field visit, capture, contact, collection or restoration is authorized.",
+    "taskA": {
+      "title": "Track A · Land planning",
+      "instruction": "Conservation scientist. Propose two site-planning questions connected to food, water or cover, name one practical limit that needs checking before a conservation action, and state who approves and corrects the paper draft."
+    },
+    "taskB": {
+      "title": "Track B · Wildlife evidence",
+      "instruction": "Wildlife biologist. Identify the track as an unverified sign rather than a species count. Propose two questions needed for comparable future observation, explain why the sheet does not establish absence, and state who approves and corrects the paper draft."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common and your chosen track checks.",
+    "rubricItems": [
+      "Common: Address Lee; cite FWS and the chosen O*NET task; report four entries and two missing; name two unknowns and explain why no trend is established.",
+      "Common: Lee approves the draft and its writer corrects it; no field visit, capture, contact, collection or restoration is authorized.",
+      "Track A: Ask two habitat planning questions and identify a practical limit.",
+      "Track B: Treat the track as unverified, ask two comparable-observation questions and explain why absence is not established."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Lee, the FWS guide asks for date, time and habitat observations. O*NET describes conservation scientists' work developing conservation plans. Our simulated sheet has four of six planned entries present and two missing; observation time and site permission are unknown. Where is the food plant relative to the shrub cover, and does the puddle persist beyond a rain event? The sheet cannot establish a population trend because it is a single incomplete record with no comparable series. Site access needs confirmation before any conservation action is considered. You approve this paper draft and I correct it; neither of us is authorizing fieldwork. No capture, contact, collection or restoration is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Lee, FWS recommends recording date and time and looking for wildlife signs. O*NET describes wildlife biologists' population and habitat work. Four of six planned entries are present and two are missing; season and method are unknown. The unidentified track is an unverified sign, not a species count. What season and time should be recorded, and what consistent observation method and effort would make future records comparable? One incomplete sheet is neither a time series nor proof of absence, because an animal could be missed or present at another time. You approve this paper draft and I correct it; it authorizes no site visit or collection. No capture, contact or restoration is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Conservation Scientists",
+        "href": "/en/career/jobs/conservation-scientists"
+      },
+      {
+        "label": "Wildlife Biologists",
+        "href": "/en/career/jobs/zoologists-and-wildlife-biologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which career pays more nationally?",
+      "answer": "May 2025 OEWS median employee wages were $73,010 for conservation scientists and $76,780 for zoologists and wildlife biologists, a $3,770 difference. Their distributions overlap and do not predict an individual offer."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting salaries?",
+      "answer": "No. OEWS percentiles include employees at different experience levels. Ask for the position’s actual entry grade, paid months, benefits and training."
+    },
+    {
+      "id": "3",
+      "question": "Do these wages include every benefit or contractor income?",
+      "answer": "OEWS excludes self-employed earnings, overtime premiums and employer benefits. Compare health coverage, paid travel and seasonal gaps separately from employee base wages."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare salary structure and growth?",
+      "answer": "Compare guaranteed salary or hourly base and actual paid hours; list variable overtime, production bonuses and other premiums separately and ask whether they are guaranteed. OEWS includes certain production bonuses and commissions but excludes overtime and nonproduction bonuses. Compare net education costs, paid start dates and work months. Ask how a degree and added research or planning responsibility affect grade, and whether the job develops analysis rather than only data entry."
+    },
+    {
+      "id": "5",
+      "question": "Can a conservation scientist work on wildlife habitat?",
+      "answer": "Yes. Roles overlap: a conservation scientist may incorporate habitat in land planning, while a wildlife biologist may advise on management. Compare actual duties, training and decision authority."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these careers in 2026?",
+      "answer": "A tool’s availability does not establish that either career will disappear in 2026. QGIS documents a Slope tool that takes an elevation raster and produces a slope raster; this is a geospatial operation, not evidence that the tool uses AI. A practitioner must verify the input, coordinate and elevation units and the result, and retain responsibility for field interpretation and management decisions. A generated map is not a field observation or permission to act."
+    },
+    {
+      "id": "7",
+      "question": "How do I choose between these paths?",
+      "answer": "Compare landowner objectives, soil and water planning with animal biology, observation design and analysis. Ask about field seasons, paid travel, graduate requirements and the real decisions each employer assigns."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Occupational and state sources",
+      "links": [
+        {
+          "label": "Conservation scientist tasks",
+          "href": "https://www.onetonline.org/link/details/19-1031.00"
+        },
+        {
+          "label": "Wildlife biologist tasks",
+          "href": "https://www.onetonline.org/link/details/19-1023.00"
+        },
+        {
+          "label": "Conservation wages",
+          "href": "https://www.onetonline.org/link/localwages/19-1031.00"
+        },
+        {
+          "label": "Wildlife wages",
+          "href": "https://www.onetonline.org/link/localwages/19-1023.00"
+        },
+        {
+          "label": "FWS schoolyard habitat guide",
+          "href": "https://www.fws.gov/sites/default/files/documents/news-attached-files/HabitatGuideColor.pdf#page=33"
+        },
+        {
+          "label": "California scientific collecting",
+          "href": "https://wildlife.ca.gov/Licensing/Scientific-Collecting"
+        },
+        {
+          "label": "New York scientific collection",
+          "href": "https://dec.ny.gov/regulatory/permits-licenses/fish-wildlife-plant/special-licenses/scientific-collection"
+        },
+        {
+          "label": "BLS conservation scientists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/conservation-scientists.htm"
+        },
+        {
+          "label": "BLS wildlife biologists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/zoologists-and-wildlife-biologists.htm"
+        },
+        {
+          "label": "BLS OEWS notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "NIST generative AI profile",
+          "href": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+        },
+        {
+          "label": "USGS amphibian occupancy study abstract",
+          "href": "https://pubs.usgs.gov/publication/5224176"
+        },
+        {
+          "label": "MacKenzie et al. 2002 occupancy study, university-hosted paper",
+          "href": "https://webhome.auburn.edu/~tds0009/Articles/MacKenzie%20et%20al%202002.pdf"
+        }
+      ]
+    },
+    {
+      "id": "geospatial-tool",
+      "title": "Geospatial software example",
+      "links": [
+        {
+          "label": "QGIS raster terrain analysis",
+          "href": "https://docs.qgis.org/3.44/en/docs/user_manual/processing_algs/qgis/rasterterrainanalysis.html"
+        }
+      ]
+    }
+  ]
+}

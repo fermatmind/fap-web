@@ -1,0 +1,590 @@
+{
+  "pairId": "precision-agriculture-technicians-vs-soil-and-plant-scientists",
+  "locale": "zh-TW",
+  "title": "智慧農業技術人員 vs 土壤與植物科學研究人員：田區資料補得齊，就能寫研究結論嗎？",
+  "shortTitle": "智慧農業技術人員 vs 土壤與植物科學研究人員",
+  "description": "用臺灣農試所職缺、土壤圖資及勞動部薪資，對照智慧農業的田區資料維護與土壤植物研究，再試一份可離線重做的交接。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "一張田區表有三筆能對到同日來源，第四筆換了編號。智慧農業技術人員要讓接手者查得出是哪一區，研究人員要說清楚三筆資料能回答多大的問題。你喜歡把每天進來的地圖與紀錄維持可用，可以先看智慧農業技術；喜歡追問資料為什麼能支持某個解釋，再看土壤與植物科學研究。農試所曾用 GIS 實務招農業空間資訊人員，數位土壤研究則另招具研究背景的人，工作會交疊，應問最後由誰採用報表或解釋。",
+    "roleA": {
+      "badgeTitle": "智慧農業技術人員",
+      "riasecLabel": "何倫 RIC",
+      "aliases": "職缺搜尋可從：農業空間資訊、智慧農業資料助理、農業 GIS",
+      "keywords": "田區代號、資料字典、時間與版本、缺值"
+    },
+    "roleB": {
+      "badgeTitle": "土壤與植物科學研究人員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "職缺搜尋可從：土壤研究、農業化學、土壤環境科學",
+      "keywords": "研究條件、採用準則、限制、報告"
+    },
+    "interviewBoundaryTitle": "面談請對方用一份公開資料舉例",
+    "interviewBoundaryQuestions": [
+      "新人主要是補原始欄、交空間圖或維護來源版本？哪個改動需覆核？",
+      "規劃和寫限制是研究人員的工作嗎？研究助理能負責哪些段落？"
+    ],
+    "riasecBoundaryNote": "何倫碼是本站依職業興趣向量取前三碼，可用來辨認想試的活動；能力、學歷及授權仍以工作證據判斷。"
+  },
+  "topology": {
+    "title": "田區檔和分析表怎麼交接",
+    "summary": "技術端先交田區代號、資料期及分類來源，留下重複與缺少。研究端再依採用條件重算、說明代表性與待查，不改原始資料；檔案更正與研究結論採用各自留版次。",
+    "ariaLabel": "智慧農業技術人員與土壤與植物科學研究人員的交接",
+    "leftZoneTitle": "智慧農業技術人員",
+    "centerZoneTitle": "文件交接",
+    "rightZoneTitle": "土壤與植物科學研究人員",
+    "leftSteps": [
+      {
+        "title": "確認母表",
+        "detail": "保存原始田區編號及日期"
+      },
+      {
+        "title": "拉出差異",
+        "detail": "工作清單列未配對、重複及來源"
+      },
+      {
+        "title": "交新版候選",
+        "detail": "誰核定代碼，哪天可以填回"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "寫條件",
+        "detail": "先確定這份比較的田區、日期及單位"
+      },
+      {
+        "title": "查採用範圍",
+        "detail": "算有效筆數、保留不採用原因"
+      },
+      {
+        "title": "送研究覆核",
+        "detail": "附限制與進入正式報告的條件"
+      }
+    ],
+    "upperBridge": {
+      "title": "先交覆蓋數",
+      "line1": "田區、日期、來源",
+      "line2": "指出未能配對的列"
+    },
+    "lowerBridge": {
+      "title": "再問缺列是否重要",
+      "line1": "有效範圍與限制",
+      "line2": "需要哪份證據才納入"
+    }
+  },
+  "matrix": {
+    "title": "比較八種工作差異",
+    "summary": "農試所的 GIS 約用人員與數位土壤研究樣本都會讀圖。用誰要維護原始鍵、誰要解釋資訊缺口來辨別。",
+    "roleAColumn": "智慧農業技術人員",
+    "roleBColumn": "土壤與植物科學研究人員",
+    "expandButtonLabel": "展開其餘 3 項",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "成品和讀者",
+        "roleA": "交圖層、田區代號表、資料更新日及異常欄給農場團隊、工程師或分析者。讀者先要的是能找對區與回查舊紀錄。",
+        "roleB": "交研究問題、資料納入／排除條件、圖表及不確定性給主持人或合作單位。讀者要能判斷樣本、尺度及推論有無對上。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "資料錯一筆時",
+        "roleA": "發現改名未附對照，保留新舊兩份表，從可查鍵追缺口。這一列未進報表也要留追蹤對象，不能因週報時程先猜同一區。",
+        "roleB": "先問被排除的列是否改變樣本範圍，包含缺值和地塊是否集中。報告要把目前可用資料、比較條件、未查欄獨立說明。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "學歷與經驗",
+        "roleA": "農試所空間資訊約用樣本列學士以上、ArcGIS 或 QGIS 等農業空間資訊工作經驗，並要求空間分析、地圖數化或航空作物判釋能力。英文文獻也是該公告一項條件。",
+        "roleB": "農試所數位土壤研究約用樣本列碩士以上，指定土壤、農化、遙測等相關背景，其他科系須附兩年以上相關工作證明；另核數位土壤製圖、熟稔兩種以上程式語言與英文文獻能力。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "工作範圍",
+        "roleA": "智慧農業雇主可能把產地巡看、系統資料、設備資訊和文書合併。職缺說建置系統時問配置、資料維護或跨農場排程各占多少。",
+        "roleB": "研究工作可能在試驗機構或顧問單位，含整理文獻、協助計畫、資料解讀及報告。想獨立做研究須問職等、主持權、實際研究資源在哪裡。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "一線工具",
+        "roleA": "用資料字典和 QGIS 按共同欄連接。欄位合併可快速指出空缺；一個代號若對到多筆，應先列例外再做採用判斷。",
+        "roleB": "試算表或統計軟體重算納入筆數與結果，地圖用來說明資料涵蓋區。把版本和範圍寫進報告，不能從畫得漂亮推資料完整。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "誰能確認",
+        "roleA": "技術端可標已查、待查、已替換或保留原件。田區管理者同意代號更正後，再照授權改對照，並保留要重跑的報表。",
+        "roleB": "研究人員能建議維持原假設、修正比較或補證。主持人按規定核研究結論；對外公告另查資料可否公開及審閱程序。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "換職可帶走",
+        "roleA": "做過田區資料治理可做成去識別樣本，附兩版字典、可追查圖層及未知列。想轉研究，再補可重算問題及不能外推的理由。",
+        "roleB": "想進智慧農業產品或場域，拿研究結果改寫成接手人能用的欄位、日期資訊和圖例，再補現場進度與系統交班的常態維護。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "實際代價",
+        "roleA": "每期可能重跑相同欄，碰到資料權限或其他人用不同表，要挨個協調。若不喜歡等待原始證據、重複查代碼，選服務或維運職前多問一份實際週報。",
+        "roleB": "一份報告可能寫到一半才發現研究組不能同口徑比較，要接受重寫或縮小結論。研究職還可能有聘期、成果時程及署名條件，不能只看職稱。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "四筆田區資料少了改名證明",
+    "summary": "情境模擬。技術端還要更新交接，研究端只可在證據覆蓋的三筆內回答。",
+    "triggerLabel": "田區鍵有一筆待核：",
+    "triggerBody": "十一月三十日十五時，田區清冊 v1 四筆，同日來源三筆可對；v2 的丁區換代號，對照文件未到。兩版原件還在，研究結論未核。",
+    "triggerCaveat": "本例是合成的文件對照，沒有個人、真實地號、田間操作或生物材料。",
+    "rows": [
+      {
+        "stage": "建立差異列",
+        "roleLabel": "智慧農業技術人員",
+        "tone": "roleA",
+        "verifiedFacts": "三筆田區可對到來源，丁區新代號只出現在 v2。",
+        "openGaps": "丁區新舊代碼對照尚未確認。",
+        "actionAndApproval": "列待核，請田區資料承辦補書面對照，核准後才更新。"
+      },
+      {
+        "stage": "審可比較範圍",
+        "roleLabel": "土壤與植物科學研究人員",
+        "tone": "roleB",
+        "verifiedFacts": "當日三筆有效，四筆為清冊分母。",
+        "openGaps": "丁區未查，不能據此描述四區或整週。",
+        "actionAndApproval": "只就當日有效三筆備忘，交研究主持人審。"
+      },
+      {
+        "stage": "維護兩份證據",
+        "roleLabel": "文件承辦",
+        "tone": "roleA",
+        "verifiedFacts": "改名狀態與研究採用各自留原件。",
+        "openGaps": "改碼與研究結論均待核。",
+        "actionAndApproval": "資料更新後再通知分析端，是否納入研究另依採用準則。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "何時能把丁區納入？",
+    "recoveryAcceptanceCriteria": "先讓丁區新的代號對回有效的田區與日期，留下覆核紀錄；研究端再按同一比較條件判讀。資料修正獲確認只代表對照可更新，報告結論仍由研究團隊另核。",
+    "defenseLayerNote": "資料連得上、研究肯採用、對外報告核准，是三個狀態。原件及待確認的那筆都能回查才方便接手。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資與資格怎麼看？",
+    "summary": "勞動部的農業技術、生命科學廣組各有外部職務，農試所約用薪點要回當次公告與聘期。",
+    "salaryHeading": "表 3 廣組加上製造或研究服務的子欄",
+    "salaryBody": "勞動部 114 年職類別薪資調查詳細表 3，農業技術及農業推廣人員的 114 年 7 月平均經常性薪資為新臺幣 50,177 元，113 年全年均在職者平均薪資所得 77.8 萬元；表 5 食品及飼品製造業子欄 53,126 元、85.6 萬元。生命科學及生物科技專業人員（含生態環境）在表 3 是 62,095 元、85.5 萬元，表 15 研究發展服務業子欄 67,705 元、93.6 萬元。食品製造、研究服務與實際農場或公立研究聘用不同，廣組沒有兩個精確職名的同城同級差，月與年也非同一期間。\n\n技術職如有駐區、出差、值勤或計畫給付，先分固定及依實際工作支付的欄，交通核銷另列；受僱技術服務和按案計價要分開。研究職看聘期、薪點或月薪、續聘與年終，還要查設備、差旅及計畫費是否用於公務，別當個人報酬。農試所歷史約用公告是個別職等及期間。\n\n同城同程度的書面聘約，先把保證月數、休息與交通時間、固定津貼和保證年額對齊。查技術能否由資料更新升到主責字典與品質，研究能否從整理變成設計、寫作與成果。長期只轉抄或製圖而碰不到原始證據的工作，不能預期形成能說明判斷的作品。",
+    "certs": [
+      {
+        "name": "農試所空間資訊與數位土壤研究徵才樣本",
+        "officialScope": "兩筆歷史聘任分列學士以上的空間資訊需求，及碩士以上的數位土壤研究需求。",
+        "workplaceBoundary": "是雇主學經歷證明及甄選，沒有通用職業執照效果。",
+        "verificationTips": "按實際進用公告查級階、科系、工作年資、語言和見證作品。",
+        "officialLinks": [
+          {
+            "label": "農試所約用人員｜I-4201 空間資訊",
+            "href": "https://www.tari.gov.tw/df_ufiles/b/%E8%BE%B2%E6%A5%AD%E9%83%A8%E8%BE%B2%E6%A5%AD%E8%A9%A6%E9%A9%97%E6%89%80%E7%B4%84%E7%94%A8%E4%BA%BA%E5%93%A1%E9%80%B2%E7%94%A8%E4%B8%80%E8%A6%BD%E8%A1%A8%28114%E5%B9%B4%E7%AC%AC3%E5%AD%A3%29.pdf#page=3"
+          },
+          {
+            "label": "農試所約用人員｜I-5501 土壤研究",
+            "href": "https://www.tari.gov.tw/df_ufiles/b/%E8%BE%B2%E6%A5%AD%E9%83%A8%E8%BE%B2%E6%A5%AD%E8%A9%A6%E9%A9%97%E6%89%80%E7%B4%84%E7%94%A8%E4%BA%BA%E5%93%A1%E9%80%B2%E7%94%A8%E4%B8%80%E8%A6%BD%E8%A1%A8%28114%E5%B9%B4%E7%AC%AC3%E5%AD%A3%29.pdf#page=6"
+          }
+        ]
+      },
+      {
+        "name": "農試所診斷及公開資料使用範圍",
+        "officialScope": "公開申辦頁列申請表及不同用途的檢查；用只讀資訊辨認資料來源和表單欄。",
+        "workplaceBoundary": "申請或讀圖不等於取得專業診斷權或開放個案資料。試做使用自行編號，避免轉寄真實表單個資。",
+        "verificationTips": "查主管單位、服務範圍、表單版次和個人資料告知，對外發布另看權限。",
+        "officialLinks": [
+          {
+            "label": "農試所｜診斷服務及申請表",
+            "href": "https://www.tari.gov.tw/form/index-1.asp?Parser=2%2C5%2C29%2C%2C%2C%2C8532"
+          },
+          {
+            "label": "農試所｜土壤圖資屬性欄與代碼",
+            "href": "https://tssurgo.tari.gov.tw/Tssurgo/Document/%E5%9C%9F%E5%A3%A4%E5%9C%96%E5%B1%AC%E6%80%A7%E8%B3%87%E6%96%99%E6%AC%84%E4%BD%8D%E8%AA%AA%E6%98%8E.pdf#page=1"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "到面談時核對書面條件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "實際客戶",
+        "question": "成品給農場經營者、供應商或研究團隊？誰驗收？"
+      },
+      {
+        "label": "初任工作",
+        "question": "每週交圖資版次，還是能拿研究問題和條件起稿？"
+      },
+      {
+        "label": "計薪和等待",
+        "question": "訪場及交通時間怎麼計，研究缺資料等待期間屬何種聘用？"
+      },
+      {
+        "label": "權限",
+        "question": "誰可以改代碼，誰核採用資料及對外報告？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "想做的事與能接受的條件分開選",
+    "summary": "用一份田區資料查你喜歡哪一段，環境條件另選。",
+    "skillsHeading": "技能｜想交什麼成果",
+    "conditionsHeading": "條件｜可以維持的工作方式",
+    "skillsOptions": [
+      {
+        "id": "check-1",
+        "track": "roleA",
+        "label": "把亂碼整理成可用鍵",
+        "summary": "願意找原件比地區、期間及唯一代號。",
+        "interviewQuestions": [
+          "何時才允許代碼映射更新？"
+        ]
+      },
+      {
+        "id": "check-2",
+        "track": "roleA",
+        "label": "交可重做圖層",
+        "summary": "保存來源註記、資料期及可追查的排除列。",
+        "interviewQuestions": [
+          "公司有圖層字典和驗收範例嗎？"
+        ]
+      },
+      {
+        "id": "check-3",
+        "track": "roleB",
+        "label": "說清比較尺度",
+        "summary": "能用一張表標出樣本何時能彼此比較。",
+        "interviewQuestions": [
+          "研究企畫先登記哪一類排除？"
+        ]
+      },
+      {
+        "id": "check-4",
+        "track": "roleB",
+        "label": "寫出事實與限制",
+        "summary": "報告列能核的範圍、概化風險及後續證據。",
+        "interviewQuestions": [
+          "誰能複核資料及採用決定？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "check-1",
+        "track": "roleA",
+        "label": "願意處理週期更新",
+        "summary": "同一張圖每期都要核新日期與不同格式。",
+        "interviewQuestions": [
+          "工作長期駐點還是跨多地？"
+        ]
+      },
+      {
+        "id": "check-2",
+        "track": "roleB",
+        "label": "接受計畫期與報告",
+        "summary": "時程依研究設計、資料取得與審閱，成果不保證。",
+        "interviewQuestions": [
+          "續聘和研究貢獻如何記錄？"
+        ]
+      },
+      {
+        "id": "check-3",
+        "track": "roleB",
+        "label": "可接受證據不足時停住",
+        "summary": "不因催報告就把缺欄變成有效。",
+        "interviewQuestions": [
+          "能否另留限制或歸檔待查？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "新人主要是補原始欄、交空間圖或維護來源版本？哪個改動需覆核？",
+      "規劃和寫限制是研究人員的工作嗎？研究助理能負責哪些段落？"
+    ],
+    "crossTrackNote": "兩邊都感興趣可看農業空間資訊與研究助理，帶一份去識別版或公開圖資的小例，當場辨認是圖資維護或研究判讀。",
+    "offlinePrintHint": "兩欄各圈一項，帶實際職缺來核對。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜四筆田區清冊，三筆有效",
+    "summary": "用五分鐘任選一軌交四行。農試所土壤圖欄位表有圖幅、調查區、繪圖單位代號及更新日期；以下代號、版次、筆數及時間均是情境模擬，離線可做。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開材料：",
+    "publicLinks": [
+      {
+        "label": "農試所｜土壤圖資屬性欄與代碼",
+        "href": "https://tssurgo.tari.gov.tw/Tssurgo/Document/%E5%9C%9F%E5%A3%A4%E5%9C%96%E5%B1%AC%E6%80%A7%E8%B3%87%E6%96%99%E6%AC%84%E4%BD%8D%E8%AA%AA%E6%98%8E.pdf#page=1"
+      },
+      {
+        "label": "農試所｜診斷服務及申請表",
+        "href": "https://www.tari.gov.tw/form/index-1.asp?Parser=2%2C5%2C29%2C%2C%2C%2C8532"
+      },
+      {
+        "label": "QGIS 官方手冊｜屬性表連接",
+        "href": "https://docs.qgis.org/latest/en/docs/user_manual/working_with_vector/vector_properties.html#joins-properties"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：十一月三十日十五時，清冊 v1 四筆；甲乙丙均查到同日對應來源。v2 的丁區新代號未確認，原件保留，研究摘要未核。"
+      },
+      {
+        "text": "技術卡：有效仍為 v1，丁區待對照，不貼到其他田區。請田區資料承辦給書面新舊代碼，資料主管核准後由維護人更新。"
+      },
+      {
+        "text": "研究卡：只採甲乙丙；四筆是應有紀錄，計覆蓋率。沒有其他日期及丁區來源，只限當日三筆，寫備忘送研究主持人。"
+      }
+    ],
+    "taskA": {
+      "title": "A軌｜田區交接",
+      "instruction": "記時間、兩版、已配及待核數，保留原件，註明摘要狀態。寫有效版、補哪份、找誰與誰核准和更新。"
+    },
+    "taskB": {
+      "title": "B軌｜資料覆蓋備忘",
+      "instruction": "記時間、兩版、已配及待核數、原件及摘要狀態。列採用清單和分母，算比例、說限制、送誰。"
+    },
+    "rubricTitle": "展開評分及雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌交便條。共用兩點和所選軌的兩點都找得到，即完成該軌。",
+    "rubricItems": [
+      "共用：十一月三十日十五時，v1 四筆；甲乙丙同日配對，v2 丁區待核。",
+      "共用：兩版原件留存，研究摘要未核。",
+      "A軌：v1 有效，丁區不配給別區。",
+      "A軌：請田區資料承辦補新舊代號，資料主管核准，由維護人更新。",
+      "B軌：甲乙丙三筆，以四為分母得 75%。",
+      "B軌：僅限當日三筆，不外推丁區或其他日，交研究主持人。"
+    ],
+    "sampleAnswerALabel": "A軌樣答：",
+    "sampleAnswerA": "十一月三十日十五時，v1 是有效版，清冊四筆，甲乙丙三筆同日已配；v2 丁區一筆的新代號待核、不轉貼。兩版原件保留，研究摘要未核。請田區資料承辦補書面新舊代號對照，資料主管核准後由維護人更新。",
+    "sampleAnswerBLabel": "B軌樣答：",
+    "sampleAnswerB": "十一月三十日十五時，v1 四筆，甲乙丙三筆同日配對；v2 丁區一筆待核。原件全留，研究摘要未核。只採甲乙丙，以四筆為分母，3÷4＝75%。本次僅能說當日三筆，丁區及其他日待證，交研究主持人。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週交一本田區資料帳或研究比較表",
+    "summary": "只用公開資料及自行編號的紙面紀錄。每週交一件，找同伴核一次版本和限制。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "智慧農業技術人員",
+        "badge": "智慧農業技術人員",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交一頁資料字典。參考農試所土壤資料供應；離線用官方圖幅、調查區、繪圖單位代號、TWD97、2016-11-04 更新日和來源檔做六欄，寫明哪欄缺。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交公開服務表的簡化欄位表。依 115 年農試所申辦頁的地段及地號、申請類別、簽名要求做紙面欄，改用自編代號，不填實名。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交兩版比對。參考 QGIS 依共有欄連接，用四筆自編紀錄放一筆重複和一筆無對照；輸出例外和修正責任。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交更新頻率與來源維護卡。用自填四個時點，讓同伴沿代號、來源、日期找其中一個缺值。地圖無權利登錄時可交紙面索引。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "土壤與植物科學研究人員",
+        "badge": "土壤與植物科學研究人員",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "寫一個研究問題與採用條件。讀農試所數位土壤研究約用原件 PDF 第 6 頁的空間資料、成果報告任務，以自編區碼、年度與兩個限制填半頁。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交一份紙面資料篩選表。參考土壤圖層年份和尺度，對兩個不同年份的自編資料列哪些能比。尚無欄值時保留缺值及其根據。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交可重算比較。用三組自編筆數練覆蓋和不同定義的影響，每組保存分母和排除原因，紙筆可重算。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交研究備忘及複核紀錄。列比較問題、採用條件、版本、發現和限制；另一人應能從同個分母重建結果並找到哪份來源尚未有。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "把職業差異變成下一步",
+    "summary": "從資料維護到分析、現場協作或求職方向，各選一個動作。",
+    "cards": [
+      {
+        "id": "compare",
+        "badge": "另選職業",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換成眼前想投的兩個方向",
+        "description": "換成實際要投的農業圖資、技術助理或土壤研究職，核第一份交件。",
+        "purposeHint": "已有兩個職缺，想放一起查。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談備忘",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留下要查的工作證據",
+        "description": "帶著欄位、圖層和報告寫下要問的權責及工作時段。",
+        "purposeHint": "已有方向，想記下核對事項。",
+        "ctaLabel": "打開探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      },
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "挑想實際試的工作活動",
+        "description": "核你更想維護資料、解讀研究或查現場證據，挑一項先試。",
+        "purposeHint": "想整理興趣。",
+        "ctaLabel": "開始何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對想保留的工作條件",
+        "description": "整理喜歡固定維護、跨區協作或較長研究週期的工作方式。",
+        "purposeHint": "有興趣，想核工作環境。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      }
+    ],
+    "profileLinksLabel": "分開讀職業檔案",
+    "profileLinks": [
+      {
+        "label": "智慧農業技術人員職業檔案",
+        "href": "/zh-TW/career/jobs/precision-agriculture-technicians"
+      },
+      {
+        "label": "土壤與植物科學研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/soil-and-plant-scientists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "我應該先投智慧農業資料職還是研究職？",
+      "answer": "想把地圖、時間和田區代號交給接手者，先找技術職。想查為何有缺值以及資料能支持什麼結論，再看研究。初階職有可能兩邊都做，面談要明確誰主責。"
+    },
+    {
+      "id": "entry",
+      "question": "會 QGIS 等於能做土壤研究嗎？",
+      "answer": "會處理圖層有助於空間資料職；研究還要會判斷資料期、尺度和採用範圍。農試所約用公告的一筆 GIS 是學士以上，研究樣本另一筆要求碩士以上。依各職缺條件準備。"
+    },
+    {
+      "id": "authority",
+      "question": "土壤圖資可直接當成特定農地的診斷嗎？",
+      "answer": "公開圖資能說明地圖來源、涵蓋及分類。實際個案要按正式服務的合規資料、報告和權責來確認；使用公開圖不代表能替特定地塊判讀。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "同城市一份偏技術，一份偏研究，薪資怎麼比？",
+      "answer": "把保證薪點或底薪和出差、計畫浮動先寫成兩欄。問擴到負責資料品質或分析會不會改敘薪。只有重複貼圖與填欄的職缺按支援看。同城同職級帶著聘期、保證年額、值勤和工時對齊，預算不當獎金。"
+    },
+    {
+      "id": "workday",
+      "question": "智慧農業職都要整天在農場嗎？",
+      "answer": "查跨區、現場協作與辦公製圖各占多少。樣本有圖資和現地調查的混合工作；同職稱也可能偏維護系統或產品交付。"
+    },
+    {
+      "id": "transition",
+      "question": "從技術轉研究最好放什麼作品？",
+      "answer": "把田區資料的來源、配對及例外做成可重算小例，再說明能用哪筆、不能推到哪，附回查對照與比較條件。科系或經歷硬條件仍照實際職缺。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年資料工具能幫忙連資料，但能代給田區結論嗎？",
+      "answer": "QGIS 屬性表連接可依指定欄配對，試算表可計覆蓋。改碼是否真對應、能否比較、報告採用範圍仍由相應資料及研究人員查原件。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "勞動部職類別薪資調查",
+      "links": [
+        {
+          "label": "114 年統計結果",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "表 3｜生命科學專業廣組",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "表 3｜農業技術廣組",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=32"
+        },
+        {
+          "label": "表 5｜食品及飼品製造子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=42"
+        },
+        {
+          "label": "表 15｜研究發展服務業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=142"
+        }
+      ]
+    },
+    {
+      "id": "recruit",
+      "title": "農試所人力證據",
+      "links": [
+        {
+          "label": "農試所約用人員｜I-4201 空間資訊",
+          "href": "https://www.tari.gov.tw/df_ufiles/b/%E8%BE%B2%E6%A5%AD%E9%83%A8%E8%BE%B2%E6%A5%AD%E8%A9%A6%E9%A9%97%E6%89%80%E7%B4%84%E7%94%A8%E4%BA%BA%E5%93%A1%E9%80%B2%E7%94%A8%E4%B8%80%E8%A6%BD%E8%A1%A8%28114%E5%B9%B4%E7%AC%AC3%E5%AD%A3%29.pdf#page=3"
+        },
+        {
+          "label": "農試所約用人員｜I-5501 土壤研究",
+          "href": "https://www.tari.gov.tw/df_ufiles/b/%E8%BE%B2%E6%A5%AD%E9%83%A8%E8%BE%B2%E6%A5%AD%E8%A9%A6%E9%A9%97%E6%89%80%E7%B4%84%E7%94%A8%E4%BA%BA%E5%93%A1%E9%80%B2%E7%94%A8%E4%B8%80%E8%A6%BD%E8%A1%A8%28114%E5%B9%B4%E7%AC%AC3%E5%AD%A3%29.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "title": "公開資料及工具",
+      "links": [
+        {
+          "label": "農試所｜土壤圖資屬性欄與代碼",
+          "href": "https://tssurgo.tari.gov.tw/Tssurgo/Document/%E5%9C%9F%E5%A3%A4%E5%9C%96%E5%B1%AC%E6%80%A7%E8%B3%87%E6%96%99%E6%AC%84%E4%BD%8D%E8%AA%AA%E6%98%8E.pdf#page=1"
+        },
+        {
+          "label": "農試所｜診斷服務及申請表",
+          "href": "https://www.tari.gov.tw/form/index-1.asp?Parser=2%2C5%2C29%2C%2C%2C%2C8532"
+        },
+        {
+          "label": "QGIS 官方手冊｜屬性表連接",
+          "href": "https://docs.qgis.org/latest/en/docs/user_manual/working_with_vector/vector_properties.html#joins-properties"
+        }
+      ]
+    }
+  ]
+}

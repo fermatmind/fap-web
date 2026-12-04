@@ -1,0 +1,576 @@
+{
+  "pairId": "electronics-engineers-except-computer-vs-microsystems-engineers",
+  "locale": "zh-TW",
+  "title": "電子工程師 vs 微機電系統工程師：讀出報告 U8 已收，封裝版能沿用嗎",
+  "shortTitle": "電子工程師 vs 微機電系統工程師",
+  "description": "S34 感測模組驗證索引的讀出報告 U8 能對回板版 D3，但封裝清冊 P4 的樣品批還未確認。比較臺灣兩職的報告證據、責任、薪資及資格，附紙面試做。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "S34 感測模組驗證索引的讀出報告 U8 能對回板版 D3，但封裝清冊 P4 的樣品批還未確認。這頁比較非電腦硬體類電子產品的電路、板卡與驗證。電子工程師交讀出報告及板版對照，跨版採用待證；微機電系統工程師追感測元件、樣品批和封裝版本。想把結果接到整機的驗證責任，先看電子職。若有耐心從小元件、封裝到量測資料查一致性，微機電比較貼近。",
+    "roleA": {
+      "badgeTitle": "電子工程師",
+      "riasecLabel": "何倫 RIC",
+      "aliases": "硬體研發、電子電路工程師",
+      "keywords": "讀出報告、模組驗證、版別"
+    },
+    "roleB": {
+      "badgeTitle": "微機電系統工程師",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "MEMS 工程師、微感測系統工程師",
+      "keywords": "微感測元件、封裝、樣品批"
+    },
+    "interviewBoundaryTitle": "想負責板端讀出，還是把感測元件和封裝說清楚",
+    "interviewBoundaryQuestions": [
+      "要負責讀出報告的適用條件及整機驗證，還是只維護電路附件？",
+      "樣品追溯、封裝圖封存、元件放行各由哪一組持證？"
+    ],
+    "riasecBoundaryNote": "何倫前三，電子工程師為實作、研究、事務，獨立 RIC；微機電系統工程師為研究、實作、事務，獨立 IRC。可用自己的作品判斷較想連結電子讀出到整機，或從元件與封裝條件來解釋批次差異。"
+  },
+  "topology": {
+    "title": "同份感測索引，兩個版本基準",
+    "summary": "讀出端細看板版及報告用途；元件端細看樣品與封裝。兩條判斷都需要看原件，讀出附件到件只證其自身。",
+    "ariaLabel": "電子工程師與微機電系統工程師的工作交接",
+    "leftZoneTitle": "把板版帶回驗證要求",
+    "leftSteps": [
+      {
+        "title": "鎖住報告讀回",
+        "detail": "先看試驗報告寫的是開發樣品、驗證或放行。用板號和報告碼定位一列，避免轉貼未核的實驗值。"
+      },
+      {
+        "title": "追回訊號條件",
+        "detail": "電子端處理讀出資料可用的情境、板版和驗證要求。未見測試需求或環境證明時，留另一位承辦可追回的名字。"
+      },
+      {
+        "title": "交一份模組覆核表",
+        "detail": "把可採用、未證和需核的用途各自列清。工程主管核範圍，正式產品或聯合驗收另由權責人按流程決定。"
+      }
+    ],
+    "centerZoneTitle": "S34 感測模組驗證索引",
+    "upperBridge": {
+      "title": "讀出端交件",
+      "line1": "板版、報告及適用要求",
+      "line2": "待電路驗證主管核"
+    },
+    "lowerBridge": {
+      "title": "元件端交件",
+      "line1": "樣品批、封裝及界面證據",
+      "line2": "待微機電技術主管核"
+    },
+    "rightZoneTitle": "把元件代號帶回樣品批",
+    "rightSteps": [
+      {
+        "title": "先核樣品追溯",
+        "detail": "元件性能與封裝樣品的適用性不同，查版次、樣品批和報告是否指同一批。證據不足只保留收到何物。"
+      },
+      {
+        "title": "對照文件界面",
+        "detail": "將封裝摘要、元件設計與量測報告分開。若一份報告僅限樣品，不用它替代整機系統驗證。"
+      },
+      {
+        "title": "交可覆核的微機電說明",
+        "detail": "請樣品對口補表，標持有人及時間，讓主管分內閱、驗證和外送。原件涉保密與實際服務資格時另按機構規範。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列看板端驗證與微機電的交付",
+    "summary": "五列先看日常、證明、工具、權責與接手人。展開 2 列看入行與工作代價。",
+    "roleAColumn": "電子工程師",
+    "roleBColumn": "微機電系統工程師",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合入行與工作代價",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "日常交付物",
+        "roleA": "交讀出板與模組驗證說明，整理報告引用、板版與適用條件，讓團隊確定下一輪要補什麼。",
+        "roleB": "交感測元件特性及封裝資料對照，持樣品與批次索引。兼整合時把外部模組和微元件的界面列出。",
+        "defaultVisible": true
+      },
+      {
+        "id": "proof",
+        "dimension": "什麼算有證據",
+        "roleA": "以板版、已讀回測試報告、需求版和核可同讀。測試紀錄存在不代表同意跨其他產品或其他版。",
+        "roleB": "以樣品碼、封裝版、追溯欄、適用量測及來源確認。目前只有樣品若無批次掛接便先保留未知。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "工作工具",
+        "roleA": "工作會用電路設計資料、電子設計自動化文件、驗證報告及版本管理。回到報告和實際料表範圍。",
+        "roleB": "微機電或封裝常有元件資料、異質整合文件、樣品台帳及量測分析報告。設備與授權另依場域。",
+        "defaultVisible": true
+      },
+      {
+        "id": "limits",
+        "dimension": "誰准用及簽署",
+        "roleA": "電子主管核讀出與驗證交件。若工作另有依法需技師負責的專案，查委託、科別及本人簽章。",
+        "roleB": "元件與封裝證據由對應主管覆核，正式驗收另看原開發與品質程序。研究服務能否用需看服務條件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "通常交給誰",
+        "roleA": "與系統驗證、硬體、產品工程和微機電接口協作。出件要能給接手者找回相依的面向。",
+        "roleB": "和封裝、材料、量測及元件合作。報告要說給使用端聽得懂的界線，補件常牽涉數位對口。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行與作品",
+        "roleA": "一般電子研發按電路、讀出及驗證職缺看學經歷。可以匿名板版追蹤及需求掛接證明設計判斷。",
+        "roleB": "雇主有微機電、材料、工程或物理取向。要求誰核樣品和封裝、入職是否有實際工具權限，學歷以聘缺為準。",
+        "defaultVisible": false
+      },
+      {
+        "id": "pressure",
+        "dimension": "工時與工作代價",
+        "roleA": "開發週期的設計變更可能增加晚間整理需求、跨組會議或垂直支援。問實際工時與排班備援。",
+        "roleB": "封裝異動或樣品資料遲到會重排驗證交件。要能承受解釋無法立即完成以及跨服務窗口的追證時間。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "可對板版的報告，和還缺批次的封裝",
+    "summary": "讀出端有一筆可查使用範圍，元件端先缺樣品批。接到同一封面要分欄留證。",
+    "triggerLabel": "交接時間：",
+    "triggerBody": "13:40 交 S34。讀出報告 U8 可對 D3 板版，封裝清冊 P4 只有版次，查不到樣品批。",
+    "triggerCaveat": "14:05 依各軌追件。此輪僅可內閱，讀出驗證採用、元件封裝放行及送客戶三項均未准。",
+    "rows": [
+      {
+        "stage": "核讀出報告的用途",
+        "roleLabel": "電子工程師",
+        "tone": "roleA",
+        "verifiedFacts": "U8 可對應 D3。",
+        "openGaps": "未見跨版採用條件，請驗證文件持有人補。",
+        "actionAndApproval": "電子驗證主管核備忘，電子承辦依核可登錄。"
+      },
+      {
+        "stage": "核封裝清冊的樣品連結",
+        "roleLabel": "微機電系統工程師",
+        "tone": "roleB",
+        "verifiedFacts": "P4 版次有登錄。",
+        "openGaps": "所對樣品批未見，向封裝樣品窗口查原紀錄。",
+        "actionAndApproval": "微機電主管核待查表，微機電承辦依核可登錄。"
+      },
+      {
+        "stage": "留給下次覆核",
+        "roleLabel": "交接窗口",
+        "tone": "roleA",
+        "verifiedFacts": "兩份索引只供 S34 本輪內閱。",
+        "openGaps": "讀出驗證採用、元件封裝放行及送客戶未准。",
+        "actionAndApproval": "證明到件後，按原件時間及核可範圍更新。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "一張封面能看到兩條來源",
+    "recoveryAcceptanceCriteria": "讓接手者核對板版、封裝版、可用欄、待件和下一個人。原件沒到時寫未證。",
+    "defenseLayerNote": "僅紙面合成資料，不接觸實驗室、受限製程、裝置資料或保密參數。"
+  },
+  "payAndCerts": {
+    "title": "產品研發與微機電工作按雇主對齊",
+    "summary": "微機電可以由半導體公司、產研團隊或設備商聘用，分製品研發、元件設計與封裝支援。",
+    "salaryHeading": "電子零組件寬組不是微機電單職行情",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本。人數與當月平均經常性薪資取 114 年 7 月底在職全時受僱者；平均全年薪資所得取 113 年全年均在職的全時受僱者，包括薪資扣繳憑單的給付總額及法定不列入薪資課稅的退撫提撥。表 3 電機、電子工程師 143,816 人，月平均新臺幣 75,649 元、年平均 140.6 萬元。表 5 電子零組件製造業子欄的電機、電子工程師 54,509 人，月平均 82,498 元、年平均 184.1 萬元。兩表均沒有微機電系統工程師獨立列，也無法拆出一般電子工程師的精確職缺。不能用設備人員、產線工作或寬組相減推同縣市薪差。調查排除金門、連江、公共行政業、國防部所屬軍事機關工廠、免辦工商登記的團體福利社或消費合作社、學校實習場所、救濟機關習藝所與監獄人犯作業場所等，也不含部分工時、無酬家屬、自營作業者及未支薪雇主。\n\n電子研發問本薪、產品責任津貼及專案獎金，註明是否負責整機驗證。微機電職問元件或封裝責任的定級、計畫與績效、跨服務中心支援及加班。核證書是否影響定級，也看文書與實際責任是否一致。\n\n月平均和年平均的在職條件及統計期間不同。以同縣市、同職級、同聘任型態的書面保底年額除以全年約定工時，再列等待委外報告、跨組追件、晚間會議與量測檔期後的額外時數。先按同工時口徑，再看誰有固定及誰需完成里程碑。",
+    "certs": [
+      {
+        "name": "一般電子研發與電子工程技師",
+        "officialScope": "考選部技師考試列電子工程技師類科。法定執業須有相應技師證書，通常須具二年以上服務年資，領有效執業執照並加入該科技師公會。經檢覈或全部、部分科目免試及格屬年資例外。",
+        "workplaceBoundary": "讀出驗證由電子主管依案型核，若兼正式產品驗收要另問委託及內部責任。開發報告的覆核和電子技師執業是兩種責任。",
+        "verificationTips": "先問聘缺是否另有法定委託，若有再問電子工程科別、適用範圍、執照、公會及本人簽署。",
+        "officialLinks": [
+          {
+            "label": "勞動部電子工程人員職能基準",
+            "href": "https://icap.wda.gov.tw/File/datum/107026001v3.pdf#page=1",
+            "note": "公開索引第 1 頁，電子工程人員 V3，MPM2152-001v3，2024-12-15 更新。PDF 偶逾時，引用職務重點為設計、系統整合、測試及試量產。"
+          },
+          {
+            "label": "考選部技師考試規則修正附表",
+            "href": "https://wwwc.moex.gov.tw/main/controls/wHandEditorExtend_File.ashx?Fun=Menu&file_id=1664&item_id=235&menu_id=235#page=11",
+            "note": "115 年 3 月 30 日修正附件實體第 11 頁，列電子工程技師；其他應考須知依官方公告。"
+          },
+          {
+            "label": "全國法規資料庫《技師法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=J0030022",
+            "note": "依第 5、7、8、13、16、24 條查技師證書、年資、執業方式、科別、簽署及公會。"
+          }
+        ]
+      },
+      {
+        "name": "微機電研發及公開服務適用",
+        "officialScope": "國研院台灣半導體研究中心的智慧感測平台公開列設計驗證、製程開發、晶圓製造與測試分析。工研院另公開微感測器材料、結構及製程特性整合服務。",
+        "workplaceBoundary": "這些服務介紹支持工作分類與產學支援方向。雇用要求依職缺，實際委託服務、機台權限及研究資料依各機構規則。",
+        "verificationTips": "詢問重點為元件、封裝相容、量測或系統整合。可用匿名樣品索引示範材料回查。",
+        "officialLinks": [
+          {
+            "label": "國研院台灣半導體研究中心服務導覽",
+            "href": "https://www.tsri.org.tw/tw/commonPage.jsp?kindId=B0002",
+            "note": "公開服務對照設計驗證、開發、製造與測試分析，實際服務另依資格。"
+          },
+          {
+            "label": "工研院智慧微系統科技中心",
+            "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=13_content&MmmID=1036233405427625204&SiteID=1&Trt_idx=6142",
+            "note": "公開材料、結構及製程整合與微型感測服務介紹。紙面只借分類。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談問哪個版本能算結論",
+    "interviewChecklistQuestions": [
+      {
+        "label": "版別",
+        "question": "產品板版及元件封裝各去哪讀？"
+      },
+      {
+        "label": "責任",
+        "question": "可否提報哪一批試片或報告需要再核？"
+      },
+      {
+        "label": "待遇",
+        "question": "遇委外件延遲，有無需配合晚上會議或到場？"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜S34 感測模組驗證索引",
+    "summary": "任選一軌寫能交給下一人的紙件。此處只辨識版本、證明與責任，不要求任何測試。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "勞動部電子工程人員職能基準",
+        "href": "https://icap.wda.gov.tw/File/datum/107026001v3.pdf#page=1",
+        "note": "公開索引第 1 頁，電子工程人員 V3，MPM2152-001v3，2024-12-15 更新。PDF 偶逾時，引用職務重點為設計、系統整合、測試及試量產。"
+      },
+      {
+        "label": "國研院台灣半導體研究中心服務導覽",
+        "href": "https://www.tsri.org.tw/tw/commonPage.jsp?kindId=B0002",
+        "note": "公開服務對照設計驗證、開發、製造與測試分析，實際服務另依資格。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "共用｜13:40，S34 讀出報告 U8 可對 D3，封裝清冊 P4 有版本。僅可內閱，讀出驗證採用、元件封裝放行、送客戶皆未准。\n\nA 軌｜14:05 電子承辦向驗證文件持有人查跨版採用條件，資料未見。電子驗證主管核備忘，承辦依核可登錄。\n\nB 軌｜14:05 微機電承辦向封裝樣品窗口問 P4 對應的樣品批，尚未見掛接紀錄。微機電主管核待查表，承辦依核可登錄。",
+    "taskA": {
+      "title": "A 軌｜核讀出報告",
+      "instruction": "寫已知的報告與板版、跨版待查和批准角色。"
+    },
+    "taskB": {
+      "title": "B 軌｜核樣品批次",
+      "instruction": "寫目前能看見的封裝版、未證和交件範圍。"
+    },
+    "rubricTitle": "任選一軌核四格",
+    "rubricHeading": "兩份文件都要保留用途",
+    "rubricPassRule": "先核兩個共用條件，再核本軌兩個條件。",
+    "rubricItems": [
+      "共用：S34 只可內閱，讀出驗證採用、元件封裝放行、送客戶均未准。",
+      "共用：14:05 查題設窗口，該軌具名主管核、指定承辦依核可登錄。",
+      "A軌：U8 可對 D3 板版。",
+      "A軌：跨版使用條件未見，電子承辦問驗證文件持有人。",
+      "B軌：P4 只可證版本，對應樣品批未證。",
+      "B軌：微機電承辦向封裝樣品窗口查原件。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "S34 可把讀出報告 U8 對到 D3 板版，目前未見跨版採用條件。十四點零五分請電子承辦找驗證文件持有人，範圍先寫待查。電子驗證主管核備忘，電子承辦依核可登錄。這份索引只可內閱，讀出驗證採用、元件封裝放行和送客戶目前都未准。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "S34 手上有封裝清冊 P4 的版次，還沒看到它對到哪一批樣品。十四點零五分由微機電承辦向封裝樣品窗口查原掛接紀錄，未到就留待補。微機電主管核待查表，微機電承辦依核可登錄。只交內閱，讀出驗證採用、元件封裝放行和送客戶都未准。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週製作一份新感測模組的證據界面",
+    "summary": "公開 iCAP、TSRI 與工研院服務內容只借欄位。離線用匿名板、封裝和報告代號，不取受限製程資訊。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "讀出與驗證索引",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "借 iCAP 的設計、整合、測試分類。離線填讀出 R4、板 E7 可對，有另一份模組回覆待補，保留用途欄。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "借 TSRI 的設計驗證、測試分析。紙面另設板 E8、報告 T0 僅提 E7，把能引用與尚無對照分欄。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "另加公司回覆「只准分享報告目錄」，輸入 R4、T0兩列，標電子主管甲核內件、電子承辦乙登錄。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "做一頁 E7/E8 適用證明，請同學用兩列原件找出哪個驗證報告還無跨版用途。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "元件與封裝對照",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "看工研院材料、結構與製程整合的公開服務類別。離線列元件 X1、封裝 G1，以及樣品批 B8 只對 X1。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "借 TSRI 測試分析及設計驗證兩類，做 G1 封裝檔與 B8 報告的版次及來源表，封裝關聯仍未有。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "新增 G2 只做內閱，樣品窗口乙待補來源、主管甲核索引、承辦丙登。分清資料存在和可採用的兩欄。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交 X1/G1/G2 附件索引。另留「只有版次回覆」的紙卡讓同學確認何者仍需樣品來源。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "用兩種交件測自己想承擔什麼",
+    "summary": "不要只看微型、感測或研發，而要確認實際持有的是讀出板、封裝樣品或系統結論的責任。",
+    "skillsHeading": "可用作品證明的能力",
+    "skillsOptions": [
+      {
+        "id": "readout",
+        "track": "roleA",
+        "label": "能接驗證讀出",
+        "summary": "對齊報告、板版及採用條件。",
+        "interviewQuestions": [
+          "我有權提出重核的範圍嗎？"
+        ]
+      },
+      {
+        "id": "revision",
+        "track": "roleA",
+        "label": "能保留版差證據",
+        "summary": "能簡要寫跨版待證，不掩蓋未核。",
+        "interviewQuestions": [
+          "板版變更需誰確認？"
+        ]
+      },
+      {
+        "id": "package",
+        "track": "roleB",
+        "label": "會找樣品和封裝",
+        "summary": "把名稱、版次、批號及用途分欄。",
+        "interviewQuestions": [
+          "樣品來源誰保管？"
+        ]
+      },
+      {
+        "id": "review",
+        "track": "roleB",
+        "label": "能寫封裝適用界線",
+        "summary": "做材料可追、證據不足及誰核。",
+        "interviewQuestions": [
+          "工程、封裝、系統三方的驗收各是誰？"
+        ]
+      }
+    ],
+    "conditionsHeading": "可接受的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "release",
+        "track": "roleA",
+        "label": "可承擔多輪驗證交付",
+        "summary": "問電子時程和支援多線工時。",
+        "interviewQuestions": [
+          "驗證高峰如何輪替？"
+        ]
+      },
+      {
+        "id": "partner",
+        "track": "roleB",
+        "label": "可等待不同組的證據",
+        "summary": "問封裝及量測單一責任窗口。",
+        "interviewQuestions": [
+          "外部服務延遲如何改任務？"
+        ]
+      },
+      {
+        "id": "range",
+        "track": "roleB",
+        "label": "可處理委託用途限制",
+        "summary": "按公司權限分可見文件與摘要。",
+        "interviewQuestions": [
+          "作品可談到何種去識別程度？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請以近期匿名提案對照受測版本、缺件、公司批准及外部可用範圍。"
+    ],
+    "crossTrackNote": "工作喜好相近時，比較成品、板版與封裝批哪種證據最想追；再問是否能親自做判斷。",
+    "offlinePrintHint": "圈一份版次原件、想索取的樣品資料及實際工作時數。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "先看興趣",
+        "description": "用產品驗證和元件研究對照。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核開發、研究合作偏好",
+        "description": "把多團隊接力及等原件當工作方式。目前作答頁及完整興趣報告範例使用簡體中文。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "再比其他產品職",
+        "description": "找是否偏系統、封裝或量測。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留兩個面談問題",
+        "description": "問範圍、資料可見及工時。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "電子工程師職業檔案",
+        "href": "/zh-TW/career/jobs/electronics-engineers-except-computer"
+      },
+      {
+        "label": "微機電系統工程師職業檔案",
+        "href": "/zh-TW/career/jobs/microsystems-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "role",
+      "question": "電子工程師和微機電系統工程師都做感測嗎？",
+      "answer": "可能都碰感測模組。電子工程師偏讀出電路、板版及整機驗證，微機電工程師偏微感測元件、封裝及樣品追溯。要看聘缺擁有哪些原件和核決。"
+    },
+    {
+      "id": "pay",
+      "question": "微機電比電子工程薪水高嗎？",
+      "answer": "先問待遇區間、固定底薪津貼與條件獎金。查年資、元件責任、封裝整合或產品驗收到哪一級才調薪。拿匿名退件問能否看原報告、提出判斷並追核決，區分只整理和轉單。同城同職等同聘別，用保底年額除全年約定工時。"
+    },
+    {
+      "id": "qual",
+      "question": "做微機電要有電子工程技師資格嗎？",
+      "answer": "一般研究職依雇主要求，公開中心的服務能力不能推成個人執照。依法受委託當電子工程技師，再查相應證書、有效執照及公會。"
+    },
+    {
+      "id": "state",
+      "question": "讀出試驗有文件就能認定封裝適用嗎？",
+      "answer": "先看讀出報告對的板版、樣品代號與封裝關聯，缺批次就先留待查。能核到兩端同一條件才有可比基礎，正式驗收另待授權。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能代替微機電驗證嗎？",
+      "answer": "經許可可整理匿名報告表頭與待問，無權替工程師批閱或量測。讀出、封裝和整機結論都回適當原件；受限設計資料不進外部工具。"
+    },
+    {
+      "id": "scope",
+      "question": "研究中心平台資訊能當成就業門檻嗎？",
+      "answer": "公開服務說明可以分辨研究與整合的方向。是否受僱、能看哪些技術資料、由誰核發公司報告，各看實際聘缺及機構規則。"
+    },
+    {
+      "id": "portfolio",
+      "question": "轉微機電職缺先做什麼作品？",
+      "answer": "用自設元件和封裝兩個版本做一張證據索引。另寫一段沒有批號時如何交接待件，讓面談知道你能判讀可用範圍。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "a",
+      "title": "A 軌職務與試做",
+      "links": [
+        {
+          "label": "勞動部電子工程人員職能基準",
+          "href": "https://icap.wda.gov.tw/File/datum/107026001v3.pdf#page=1",
+          "note": "公開索引第 1 頁，電子工程人員 V3，MPM2152-001v3，2024-12-15 更新。PDF 偶逾時，引用職務重點為設計、系統整合、測試及試量產。"
+        },
+        {
+          "label": "考選部技師考試規則修正附表",
+          "href": "https://wwwc.moex.gov.tw/main/controls/wHandEditorExtend_File.ashx?Fun=Menu&file_id=1664&item_id=235&menu_id=235#page=11",
+          "note": "115 年 3 月 30 日修正附件實體第 11 頁，列電子工程技師；其他應考須知依官方公告。"
+        },
+        {
+          "label": "全國法規資料庫《技師法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=J0030022",
+          "note": "依第 5、7、8、13、16、24 條查技師證書、年資、執業方式、科別、簽署及公會。"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "title": "B 軌職務與試做",
+      "links": [
+        {
+          "label": "國研院台灣半導體研究中心服務導覽",
+          "href": "https://www.tsri.org.tw/tw/commonPage.jsp?kindId=B0002",
+          "note": "公開服務對照設計驗證、開發、製造與測試分析，實際服務另依資格。"
+        },
+        {
+          "label": "工研院智慧微系統科技中心",
+          "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=13_content&MmmID=1036233405427625204&SiteID=1&Trt_idx=6142",
+          "note": "公開材料、結構及製程整合與微型感測服務介紹。紙面只借分類。"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "勞動部職類與行業薪資",
+      "links": [
+        {
+          "label": "勞動部 114 職類別薪資調查｜合訂本實體第 8 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=8",
+          "note": "以下依該頁原職類、行業欄及月年不同母體，案內金額均新臺幣。"
+        },
+        {
+          "label": "勞動部 114 職類別薪資調查｜合訂本實體第 30 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30",
+          "note": "以下依該頁原職類、行業欄及月年不同母體，案內金額均新臺幣。"
+        },
+        {
+          "label": "勞動部 114 職類別薪資調查｜合訂本實體第 65 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=65",
+          "note": "以下依該頁原職類、行業欄及月年不同母體，案內金額均新臺幣。"
+        }
+      ]
+    }
+  ]
+}

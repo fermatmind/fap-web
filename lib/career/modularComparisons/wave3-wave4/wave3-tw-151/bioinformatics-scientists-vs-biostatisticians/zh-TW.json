@@ -1,0 +1,600 @@
+{
+  "pairId": "bioinformatics-scientists-vs-biostatisticians",
+  "locale": "zh-TW",
+  "title": "生物資訊科學家 vs 生物統計師：你想交可靠的資料表，還是說清楚差值能回答什麼？",
+  "description": "比較臺灣生物資訊科學家與生物統計師的資料管線和分析計畫、專長入口、薪資口徑，附公開欄位和合成樣區紙面試做。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "兩個樣區群組的平均葉片數有差，先問是某筆被匯入兩次，還是研究比較確實得到差值。生物資訊科學家把觀測轉成可重跑的分析表，留下鍵值、版本和異常；生物統計師先說明想估什麼、哪些可納入，再交差值、不確定性及解釋。喜歡在資料來源和程式之間追線索，先看前者；在意分母、比較方式和結論站不站得住，先看後者。兩職都可寫 R 或 Python。",
+    "roleA": {
+      "badgeTitle": "生物資訊科學家",
+      "riasecLabel": "何倫 ICR",
+      "aliases": "生物資訊分析師、計算生物研究人員；也可由資料分析及研究助理職缺的具體分工辨認。",
+      "keywords": "版本鎖定、資料管線、合併鍵、樣區－輪次鍵"
+    },
+    "roleB": {
+      "badgeTitle": "生物統計師",
+      "riasecLabel": "何倫 ICS",
+      "aliases": "生物統計研究員、生物統計分析人員、統計研究助理。職級或研究方向各看雇主。",
+      "keywords": "分析計畫、分母、信賴區間、敏感度分析"
+    },
+    "interviewBoundaryTitle": "用「誰決定」辨認職缺",
+    "interviewBoundaryQuestions": [
+      "如果兩次匯出的列數不同，誰有權更動合併規則並重跑？交付要附哪些版本和失敗案例？",
+      "如果某群缺測較多，誰定納入條件、缺值處理與報告解釋？統計人員是否能在收案或蒐集前參與設計？"
+    ],
+    "riasecBoundaryNote": "ICR、ICS 是此處活動例的何倫比較。資料處理、統計合作及研究興趣可交疊；學習門檻與工作責任依實際職缺核實。"
+  },
+  "topology": {
+    "title": "從觀測上傳到統計結果，每一步有不同責任",
+    "summary": "兩職可同在一個研究小組。資料端和分析端應在蒐集前同意觀測單位、欄位與不可用狀態；資料送到統計時保留原列、異常及定版日。",
+    "ariaLabel": "資料管線與統計分析計畫共同接收樣區觀測。",
+    "leftZoneTitle": "生物資訊科學家｜固定分析表和來源",
+    "leftSteps": [
+      {
+        "title": "登錄資料來源",
+        "detail": "分資料集、匯出時間、觀測上傳、欄位字典和輸入版本。"
+      },
+      {
+        "title": "核唯一鍵和品質",
+        "detail": "用樣區－輪次鍵查重複、型別與缺測，把例外與原始資料分開。"
+      },
+      {
+        "title": "凍結分析表",
+        "detail": "給固定版本、重跑步驟、唯一筆數、待確認的列及對照原列的方式。"
+      }
+    ],
+    "centerZoneTitle": "研究問題、觀測單位與交接",
+    "upperBridge": {
+      "title": "先別把空值改成零",
+      "line1": "資料保留未測的原因。",
+      "line2": "統計端寫明缺測便於重算。"
+    },
+    "lowerBridge": {
+      "title": "回到研究問題",
+      "line1": "資料有修訂就重核範圍及版本。",
+      "line2": "統計覆核人檢查分母與結論。"
+    },
+    "rightZoneTitle": "生物統計師｜界定比較和不確定性",
+    "rightSteps": [
+      {
+        "title": "定研究問題和估計量",
+        "detail": "先分期望回答的族群、比較組別、結果指標與分母。"
+      },
+      {
+        "title": "按計畫分析",
+        "detail": "分清描述平均、估計差值、信賴區間，視設計做敏感度分析。"
+      },
+      {
+        "title": "交估計表和限制",
+        "detail": "寫每組納入、缺測及解讀範圍，讓研究者能覆核和再現。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "工具會重疊，工作產物及錯誤代價不同",
+    "summary": "兩職可同用 R、Python 或版本控制。從職缺是否負責維運可再跑的資料，或負責分析計畫及結果，識別主要專長。",
+    "roleAColumn": "生物資訊科學家",
+    "roleBColumn": "生物統計師",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "核心交付",
+        "roleA": "分析用資料表、欄位字典、來源和版本、例外紀錄與重跑步驟。下游可追每一列從哪份原件、什麼規則產生。",
+        "roleB": "分析計畫、估計結果及解釋。把分析對象、分母、結果定義、信賴區間或適當的不確定性量化寫入報告。",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "實際場域",
+        "roleA": "學研團隊、植物或生態資料專案、研發單位與分析核心設施。資料來源改版時，要和資料提供、分析或維運人員協作。",
+        "roleB": "統計研究與諮詢、學研、公共衛生及相關產業。任用有做方法的、做設計諮詢的，也有專注規格化分析與報表的。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具",
+        "roleA": "Linux、Python、R、資料表、版本控制、測試和重跑紀錄。結果改變時比對原表、程式、欄位規格與設定。",
+        "roleB": "R 或 SAS、統計分析計畫、模型診斷、圖表與估計表。也用資料字典及可再現程式，把估計量和程式結果一同交付。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "真實環境與勸退代價",
+        "roleA": "可能花長時段追上游資料與失敗紀錄；修好要重新驗證而非只讓程式執行。若討厭定版和維護，先問新分析與支援各占多久。",
+        "roleB": "在委託問題尚未定義時，先和合作方把「有沒有效」改成可用資料回答的問題。遇到缺測或研究設計受限，要說明結果能解釋到哪裡。若不想長期開方法討論，先問實際諮詢比例。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "工作判斷",
+        "roleA": "看輸入、鍵值、程式與環境是否符合資料規格；異常記錄找原擁有者確認。只因資料表順利產出，無法說推論成立。",
+        "roleB": "看納入規則是否服務原研究問題，模型假設和估計結果能解釋到哪裡；專業統計判斷按團隊流程複核，不能用資料清理成功代替。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "準備能力",
+        "roleA": "從生科、資訊或數理切入，補活用公開生物資料、程式和品質驗證。入行作品可刻意設計一個可重演的資料異常。",
+        "roleB": "學統計推論、研究設計、應用迴歸、程式和領域語言。環境與生醫研究常各有背景訓練，方向以課程及職缺說明為準。",
+        "defaultVisible": false
+      },
+      {
+        "id": "rhythm",
+        "dimension": "跨月節奏",
+        "roleA": "資料批次、版本更新和投稿補件會造成重跑與重新驗收，有時初版後需延續多個週期。",
+        "roleB": "設計、核納入和做估計依序發生；新資料或同儕意見可能促成預先列明的敏感度分析或更正。",
+        "defaultVisible": false
+      },
+      {
+        "id": "mobility",
+        "dimension": "接下一職",
+        "roleA": "可進研究資料工程、分析平台或計算生物方法，持續做資料到方法的交付。",
+        "roleB": "可進生物統計方法、統計諮詢、研究設計或環境統計；注意不同資料類型的研究與授權要求。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "樣區表的平均值變了，先查分母和重複列",
+    "summary": "專案例會有兩張同輪次圖，葉片計數不同。資料端發現重複上傳，統計端發現無值被當零。兩個問題需要各自修正和確認。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "遮蔭樣區 S2 當輪同值重複，開闊樣區 O2 則沒有量測。若直接算匯出列或補零，分子與分母都可能改變。",
+    "triggerCaveat": "兩組只是場地觀察，未經隨機分派。即使清乾淨、結果有差，也不能把差異歸因於遮蔭。示範題另用合成數字。",
+    "rows": [
+      {
+        "stage": "清理與定版",
+        "roleLabel": "生物資訊科學家",
+        "tone": "roleA",
+        "verifiedFacts": "四筆唯一樣區輪次，匯出一筆重複，另有空欄。",
+        "openGaps": "需對照匯出來源及重複原因，空欄原因須可追。",
+        "actionAndApproval": "保留原件與例外列，交唯一鍵、清理規則和複核人，留下可重跑版本。"
+      },
+      {
+        "stage": "分析與解釋",
+        "roleLabel": "生物統計師",
+        "tone": "roleB",
+        "verifiedFacts": "缺測影響開闊組的可分析分母，原設計為觀察。",
+        "openGaps": "缺測是否與葉片數相關未確認。",
+        "actionAndApproval": "把每組有值和總樣區數列出，根據分析計畫做估計，交限定範圍的說明。"
+      },
+      {
+        "stage": "交付修正",
+        "roleLabel": "兩職與研究團隊",
+        "tone": "roleB",
+        "verifiedFacts": "分析表版本和同版結果可對上。",
+        "openGaps": "需要一起查已分送的圖是否引用舊表。",
+        "actionAndApproval": "比對原版與新版，團隊指出變更範圍、簽核與有無必要重發。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "圖表修訂要能對得起分析表",
+    "recoveryAcceptanceCriteria": "改版後每組分母能逆查到唯一觀測，缺測原因可定位。讀者能分辨描述差和可外推結論。若換納入規則，表與分析一起換版。",
+    "defenseLayerNote": "可重跑的程式和預先寫下的統計計畫各是一路查核。只用公開欄位與合成植物資料展示，避免把私有研究材料傳到未授權服務。"
+  },
+  "payAndCerts": {
+    "title": "薪資與入行｜類別平均和聘用條件怎麼讀",
+    "summary": "市場表有兩類可做背景。實際職稱可能依工作內容編到其他類別，也可能根本不在本調查人口。",
+    "salaryHeading": "生命科學與統計類背景值",
+    "salaryBody": "勞動部 114 年調查表 3，工業及服務業「生命科學及生物科技專業人員（含生態環境）」114 年 7 月經常性薪資新臺幣 62,095 元、113 年全年所得 85.5 萬元，同表「統計及精算專業人員」80,937 元、128.9 萬元。表 15 專業、科學及技術服務業總計兩類依序為 66,213 元、91.8 萬元及 62,044 元、73.8 萬元。月欄為 114 年 7 月底在職，年欄為 113 年全年均在職，皆限全時受僱者。政府機關、小學以上各級公私立學校、兼職及自營等排除，因此校聘研究助理、政府編制、兼任顧問要看自身聘用和收費。兩類含其他職業，且後一產業列全時受僱者估計為 75 人，無法拿差額估兩個職稱薪差。\n\n學研職看學歷、職級、年資與聘期，產業職可另有職等、約定獎金和加給。生物資訊要確認資料維護與研究開發時間；生物統計要看設計支援、分析簽核和專案並行量。能否承接核心工作，和能否拿到績效或留任是兩件事。\n\n同城同職級比保證總額、到期日與是否有續聘安排，再把加班、報表複核、跨組會議與工作空檔折入工時。統計結果被改時問誰負責重算，資料版本變動時問維護責任和後續支援有沒有共識。",
+    "certs": [
+      {
+        "name": "生物資訊任用與分析作品",
+        "officialScope": "可用相關學位、程式與分析經歷投遞。雇主可按工作指定生物背景、分析工具與溝通能力。",
+        "workplaceBoundary": "生物資料的實際使用權和研究程序由機構與資料所有方決定。不同工作不因職名自動獲得存取權。",
+        "verificationTips": "確認工作主要交分析、維運或方法，是否提供資料權限與上手支援。",
+        "officialLinks": [
+          {
+            "label": "中研院植物生物資訊徵才",
+            "href": "https://abrc.sinica.edu.tw/ch/view.php?aid=6657&wid=5"
+          }
+        ]
+      },
+      {
+        "name": "生物統計課程與雇主條件",
+        "officialScope": "生物統計、統計或公衛研究方法課可作準備。實際聘用依職等、研究領域、推論能力與成果。",
+        "workplaceBoundary": "參與特定研究仍按各場域授權、審查和治理文件。受聘稱呼本身不構成臨床執業資格。",
+        "verificationTips": "核是否要求統計諮詢、方法發展、學位或分析計畫經驗，再問成果複核與責任。",
+        "officialLinks": [
+          {
+            "label": "陽明交大生物統計與資料科學",
+            "href": "https://iph.nycu.edu.tw/bio_and_datascience/"
+          },
+          {
+            "label": "中研院統計所研究員徵才",
+            "href": "https://www.stat.sinica.edu.tw/cht/index.php?act=announcement_recruit&code=view&dataid=74"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "帶三個問題讀聘書",
+    "interviewChecklistQuestions": [
+      {
+        "label": "保障所得",
+        "question": "保證薪資、固定給付與職等怎麼算，開始至到期有幾個完整月？"
+      },
+      {
+        "label": "日常工時",
+        "question": "例會、臨時重跑、報表複核和研究期限怎麼排？"
+      },
+      {
+        "label": "成長證據",
+        "question": "我能負責哪一版資料或哪一份分析計畫，有哪位前輩覆核？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "桌面作品",
+    "title": "用四週練習一份可重跑清理或分析計畫",
+    "summary": "只用本頁合成紀錄，公開欄位及開放教學作參考。紙筆即可，整個練習不用找外部資料、聯絡受試者或進實驗室。",
+    "tracks": [
+      {
+        "id": "data",
+        "title": "樣區計數資料交付",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "按題卡抄五筆原匯出及組別，對照 TBN 下載欄位的觀測資料，寫資料字典、列鍵及空值定義。交表要找得到 S2 重複。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用第一週原表產唯一樣區輪次表，保留 O2 空值與來源，並附舊列到新列的對照。原表和整理表的筆數各要說得清楚。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "把題卡 O2 複製成新一版，同樣只保留一筆原 O2，計數填 12，版本名稱改 V2。重跑後交列數、唯一鍵和缺測差異，附原 V1。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "把第三週 V2 複製多一列 S1。交重跑檢查和版本回復手冊，另一人能依手冊保留原兩版和驗同一鍵不加權。"
+          }
+        ]
+      },
+      {
+        "id": "analysis",
+        "title": "樣區平均與分析備忘",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀臺大生物統計平均值目錄和 R 算術平均文件；用題卡寫比較問題、結果單位、納入條件與缺測處理。每個規則都須能指出一筆例子。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用離線題卡唯一值手算兩組分母、平均、差值和各組觀察數。交一張計算表，標出分母有限時結論涵蓋到哪裡。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "比較已知 O2 未測的原卡與一張合成補件：O2 改為 12，其他值不動。各交一組完整列分析，寫新舊差異和這不是缺測真值。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "讀前三週輸入與結果，交一頁分析備忘，包含變更、分母、描述限制及不能判定因果的理由。由同伴按紙卡重算一值。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "用兩種工作成果和日常條件自選",
+    "summary": "先把會做的工具拿掉，想像每週要維護哪一份成果。再勾等上游或跨團隊討論等環境，作為面試題。",
+    "skillsHeading": "技能｜我想對哪種輸出負責",
+    "skillsOptions": [
+      {
+        "id": "records",
+        "track": "roleA",
+        "label": "整理並追溯大量紀錄",
+        "summary": "能把一個報告結果回連原匯出、資料版本及清理步驟。",
+        "interviewQuestions": [
+          "每批上傳有什麼品質規格和產出門檻？"
+        ]
+      },
+      {
+        "id": "pipelines",
+        "track": "roleA",
+        "label": "把重跑及異常做成可檢查流程",
+        "summary": "要能交接，不只自己能出一次表。",
+        "interviewQuestions": [
+          "過期套件或改版資料誰維護，誰看歷史結果？"
+        ]
+      },
+      {
+        "id": "estimates",
+        "track": "roleB",
+        "label": "定指標、分母及估計",
+        "summary": "先說是樣本還是研究族群，結果能回答哪個問題。",
+        "interviewQuestions": [
+          "研究設計和分析規格何時定稿，統計角色何時進場？"
+        ]
+      },
+      {
+        "id": "communication",
+        "track": "roleB",
+        "label": "說清估計的可用範圍",
+        "summary": "解釋為什麼差值會隨缺測或分析規則改變。",
+        "interviewQuestions": [
+          "成果先由統計同儕讀，還是直接給合作方？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜我願意認領哪一種日常",
+    "conditionsOptions": [
+      {
+        "id": "delays",
+        "track": "roleA",
+        "label": "接受依上游交件排重跑",
+        "summary": "批次到了才能追異常，等資料也要先準備錯誤重現。",
+        "interviewQuestions": [
+          "多人共用管線如何讓人排程，臨時修復有備援嗎？"
+        ]
+      },
+      {
+        "id": "detail",
+        "track": "roleA",
+        "label": "有耐心維護版本與規格",
+        "summary": "初版被採用後，需要追新來源、例外和舊輸出相容。",
+        "interviewQuestions": [
+          "現有規格怎麼治理，變更怎麼批准？"
+        ]
+      },
+      {
+        "id": "collaboration",
+        "track": "roleB",
+        "label": "願意進行多輪設計討論",
+        "summary": "不同合作方可能對比較問題或證據有不同期待。",
+        "interviewQuestions": [
+          "如何決定研究結論可回答到哪裡，怎麼存議程及覆核？"
+        ]
+      },
+      {
+        "id": "writing",
+        "track": "roleB",
+        "label": "願意寫模型與結果限制",
+        "summary": "報表出口以前檢查假設，也要能在無法推論時說理由。",
+        "interviewQuestions": [
+          "正式報告有沒留時間重算、撰寫並複核？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "用一份去識別的舊成果說明交付完成時，哪個風險由我核？",
+      "哪類經常性工作會用掉每週最多工時？"
+    ],
+    "crossTrackNote": "想同時做資料管線和估計，可找研究助理或方法開發職，問兩類成果在試用期怎麼驗收。",
+    "offlinePrintHint": "圈一個想負責的成果，寫下誰出第一手資料和誰覆核。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜交一張清理便條或一張比較表",
+    "summary": "任選一軌。公開欄位供對照；下列葉片數是紙面合成資料。先選擇要檢查原匯出，或要做有測樣區的描述性比較。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "TBN 觀測紀錄文件",
+        "href": "https://www.tbn.org.tw/data/api/openapi/v25/occurrence"
+      },
+      {
+        "label": "R 算術平均文件",
+        "href": "https://stat.ethz.ch/R-manual/R-devel/library/base/html/mean.html"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "TBN 有觀測識別和數量欄，未測可留空。算術平均是有值合計除以有值筆數。本題每區同一輪次看一株的葉片數。\n\n合成卡，輪次 W1：遮蔭 S1 十片、S2 十四片，S2 同值重複上傳；開闊 O1 八片，O2 因未測無值。原匯出保留全部列。一區一輪只算一次。\n\n兩組是現地觀察，沒有隨機分派。清理表保留缺測原因，統計表列本輪兩組有值分母與比較限制。",
+    "taskA": {
+      "title": "資料軌｜交清理便條",
+      "instruction": "寫唯一鍵、原列數、唯一列數，指出重複如何留痕，及無值的保存方式。"
+    },
+    "taskB": {
+      "title": "統計軌｜交比較表",
+      "instruction": "寫兩組每組有值數、均值及遮蔭減開闊點差；說明涵蓋及歸因限制。"
+    },
+    "rubricTitle": "展開核對點與雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "共用兩點加本軌兩點。數字、處理規則和可解釋範圍各能重查。",
+    "rubricItems": [
+      "共用：同一輪的 S2 重複，只計一筆。",
+      "共用：O2 未測，不能變成零。",
+      "A軌：用樣區加輪次當鍵，原始五列仍可追。",
+      "A軌：唯一四列及空值、重複例外留痕。",
+      "B軌：遮蔭二區均值十二，開闊一區均值八，差四片。",
+      "B軌：只描述已測值，無隨機分派，不能判定遮蔭造成差異。"
+    ],
+    "sampleAnswerALabel": "資料軌樣答：",
+    "sampleAnswerA": "用樣區加輪次作唯一鍵。原表五列照存並註記版本，S2 同輪同值重複，合併進唯一四列時只留一筆，另記原列對照以便重跑。O2 欠量測，仍留鍵、組別和空欄，原因寫未測，不填零也不刪原列。把清理規則、筆數和待回查來源一起交出。",
+    "sampleAnswerBLabel": "統計軌樣答：",
+    "sampleAnswerB": "S2 同輪重複只算一次；O2 未測維持缺值，不填零。遮蔭有兩區，平均十二片；開闊一區，平均八片。遮蔭減開闊為四片。這是本輪三個已測樣區的描述，開闊組少測一區，又沒有隨機分派，無法判定遮蔭造成差異；報告並列分母與缺測原因。"
+  },
+  "tools": {
+    "title": "把測驗與面試查證接上",
+    "summary": "興趣、日常偏好、職務候選和面試問題，可各選一個入口。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "比較你喜歡的研究活動",
+        "description": "讀六個興趣面向，再回來選資料管線或設計推論。",
+        "purposeHint": "先找方向。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "對照工作方式與條件",
+        "description": "把結果帶回每週維護、統計討論、回報等場景。",
+        "purposeHint": "想釐清日常。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "其他職業",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "再核一對研究職",
+        "description": "把感興趣的資料工作和統計職放在同一組看。",
+        "purposeHint": "已有候選。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "保留決定",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "記下想做的一個作品",
+        "description": "把輸入、一條驗收方式和一個職缺問題寫下來。",
+        "purposeHint": "準備去做。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "看固定職業檔案",
+    "profileLinks": [
+      {
+        "label": "生物資訊科學家職業檔案",
+        "href": "/zh-TW/career/jobs/bioinformatics-scientists"
+      },
+      {
+        "label": "生物統計師職業檔案",
+        "href": "/zh-TW/career/jobs/biostatisticians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "coding",
+      "question": "兩職都會寫 R，要怎麼分工？",
+      "answer": "看程式碼要交出什麼。固定版本、欄位校驗、資料管線及發生失敗能從哪裡重跑，比較接近生物資訊的資料流程。比較族群、模型診斷、信賴區間和結果限制偏生物統計。研究小組可以由同一個人兼做，問各自責任。"
+    },
+    {
+      "id": "missing",
+      "question": "為何空欄和零片不能混在一起？",
+      "answer": "零是有觀測而值為零，空欄可能是未觀測或未知。在資料工作，這兩種狀態要分；在統計工作，要寫哪些列可分析、涉及哪個分母，並說明缺測是否可能改變結果的解釋。"
+    },
+    {
+      "id": "entry",
+      "question": "做過生物資訊可以轉做生物統計嗎？",
+      "answer": "可以從已有的資料品質及領域理解出發，再補統計推論、研究設計和解釋。先把一份分析做成另一人能重演的計畫，逐條說明納入與排除產生的限制，再查雇主要求。"
+    },
+    {
+      "id": "interval",
+      "question": "比平均值一定要同時報信賴區間嗎？",
+      "answer": "先看目的與資料量。單純描述小份已測資料，可以列數字與分母並說明涵蓋；若要估研究族群的差值，再按設計和假設選適當區間。紙面試做不足以支撐外推。"
+    },
+    {
+      "id": "pay",
+      "question": "勞動部兩類數字不同，怎麼用兩份聘書比較？",
+      "answer": "先讀本薪、固定給付與職級。資料端問重跑維護和方法開發，統計端問分析計畫與結果核對，這些責任如何換成職級及成長。例行匯出或逐份套固定表的工作，要問是否能進核心工作。再把同城同級的保證總額、聘期、工時與交通拉到相同條件，不拿市場兩類差額代替報價。"
+    },
+    {
+      "id": "ownership",
+      "question": "誰能批准研究結果對外使用？",
+      "answer": "看機構和研究團隊分工。資料端交版本、權限及限制；統計端交分析與不確定性。主持、資料治理及法定權責依實際研究安排核定能否公開。"
+    },
+    {
+      "id": "automation",
+      "question": "2026 年，AI 能幫哪段資料和統計工作？",
+      "answer": "可在機構允許的材料上協助起草欄位用語、整理程式註解或生表格式。生物資訊科學家仍用原匯出及測試核資料形狀、版本、錯誤列；生物統計師核估計問題、分母、假設和結果含義。讓同事以公開題卡重算，檢查工具有沒有偷偷改掉空欄及分母。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "臺灣官方薪資與調查範圍",
+      "links": [
+        {
+          "label": "勞動部完整報告表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30",
+          "note": "正式 PDF 第 30 頁"
+        },
+        {
+          "label": "勞動部完整報告表 15",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=136",
+          "note": "正式 PDF 第 136 頁"
+        },
+        {
+          "label": "勞動部調查定義",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        }
+      ]
+    },
+    {
+      "id": "study",
+      "title": "臺灣職務樣本與統計訓練",
+      "links": [
+        {
+          "label": "中研院植物生物資訊徵才",
+          "href": "https://abrc.sinica.edu.tw/ch/view.php?aid=6657&wid=5",
+          "note": "歷史任用樣本"
+        },
+        {
+          "label": "臺大基礎生物資訊統計學",
+          "href": "https://course.ntu.edu.tw/courses/114-1/13075"
+        },
+        {
+          "label": "陽明交大生物統計與資料科學",
+          "href": "https://iph.nycu.edu.tw/bio_and_datascience/"
+        },
+        {
+          "label": "臺大統計學程教學目標",
+          "href": "https://www.stat.ntu.edu.tw/cp_n_196543.html"
+        },
+        {
+          "label": "中研院統計所研究方向",
+          "href": "https://www.stat.sinica.edu.tw/cht/index.php?code=list&ids=12"
+        },
+        {
+          "label": "中研院統計所研究員徵才",
+          "href": "https://www.stat.sinica.edu.tw/cht/index.php?act=announcement_recruit&code=view&dataid=74"
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "title": "公開欄位及分析公式",
+      "links": [
+        {
+          "label": "TBN 觀測紀錄文件",
+          "href": "https://www.tbn.org.tw/data/api/openapi/v25/occurrence"
+        },
+        {
+          "label": "TBN 下載欄位",
+          "href": "https://www.tbn.org.tw/about/faq/82958628"
+        },
+        {
+          "label": "臺大開放課程生物統計平均值",
+          "href": "https://ocw.aca.ntu.edu.tw/courses/108S101/resources"
+        },
+        {
+          "label": "R 算術平均文件",
+          "href": "https://stat.ethz.ch/R-manual/R-devel/library/base/html/mean.html"
+        },
+        {
+          "label": "R 完整列判讀文件",
+          "href": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/complete.cases.html"
+        },
+        {
+          "label": "Git 版本控制原理",
+          "href": "https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control"
+        }
+      ]
+    }
+  ]
+}

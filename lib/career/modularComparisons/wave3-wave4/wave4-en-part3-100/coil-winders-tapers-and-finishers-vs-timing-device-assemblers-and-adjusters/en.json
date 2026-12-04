@@ -1,0 +1,566 @@
+{
+  "pairId": "coil-winders-tapers-and-finishers-vs-timing-device-assemblers-and-adjusters",
+  "locale": "en",
+  "title": "Coil Winders vs. Timing Device Assemblers: Choose Your Kind of Precision",
+  "shortTitle": "Coil Winding vs. Timing Devices",
+  "description": "Compare coil production with timing-device assembly through tools, training, pay, working conditions and a paper-only exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "One worker turns wire and insulation into a component specified on a production order. Another works with the tiny parts of a clock or timing mechanism, where fit and movement matter. Coil winders make and finish electrical coils; timing device assemblers and adjusters assemble or adjust timepieces and electronic timing devices. Both call for careful hands, but the object on the bench and the evidence of a completed job differ.",
+    "roleA": {
+      "badgeTitle": "Coil Winders, Tapers, and Finishers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Coil winder; armature winder; coil finisher",
+      "keywords": "Wire, insulation, bobbins, winding machines and production records"
+    },
+    "roleB": {
+      "badgeTitle": "Timing Device Assemblers and Adjusters",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Clockmaker; time stamp assembler; watch technician",
+      "keywords": "Timepieces, loupes, tweezers, calipers and narrow tolerances"
+    },
+    "interviewBoundaryTitle": "Ask what actually reaches your bench",
+    "interviewBoundaryQuestions": [
+      "For a coil opening, which component does the team produce, and how does a new hire learn its work order and material requirements?",
+      "For a timing-device opening, is the assignment new assembly, adjustment, repair, or a combination, and which device will the trainee handle?"
+    ],
+    "riasecBoundaryNote": "Holland RCI summarizes three interest dimensions in the FermatMind career data. An interest pattern is a starting point for exploration, not proof of dexterity, competence or hiring suitability."
+  },
+  "topology": {
+    "title": "From component order to timing-device record",
+    "summary": "The paths below show different kinds of work. A coil need not be part of the particular timing device a reader encounters; the shared paper handoff is an illustrative planning scenario, not a claim that these occupations routinely work together.",
+    "ariaLabel": "Three coil-production steps, a shared paper record and three timing-device steps",
+    "leftZoneTitle": "Coil production",
+    "leftSteps": [
+      {
+        "title": "Read the work order",
+        "detail": "Identify the component, wire, insulation and instructions named for the assignment. A similar-looking bobbin or material label is not enough to establish that it matches the order."
+      },
+      {
+        "title": "Produce or finish the coil",
+        "detail": "Depending on the job, the worker tends a coiling machine or uses hand tools to attach, trim or prepare wire and insulation. Actual machine use requires employer training and procedures."
+      },
+      {
+        "title": "Record the output",
+        "detail": "Production information travels with the component. An unclear material identity or incomplete specification is recorded for the appropriate workplace review rather than silently filled in."
+      }
+    ],
+    "centerZoneTitle": "Shared paper record",
+    "upperBridge": {
+      "title": "Match the identifier",
+      "line1": "In the illustration, both notes reference the same component record and timing-device project.",
+      "line2": "Whether a real component belongs in a real device remains an engineering and workplace question."
+    },
+    "lowerBridge": {
+      "title": "Review before sending",
+      "line1": "The notes distinguish a missing component specification from an unknown device fit requirement.",
+      "line2": "The simulated reviewer may return or approve the record; a coordinator sends it only after approval."
+    },
+    "rightZoneTitle": "Timing-device assembly and adjustment",
+    "rightSteps": [
+      {
+        "title": "Read the device assignment",
+        "detail": "Review a work order or drawing and identify the timing mechanism and parts involved. A timepiece, digital clock and other timing device do not imply the same parts or procedure."
+      },
+      {
+        "title": "Work with the mechanism",
+        "detail": "O*NET describes assembly, inspection and adjustment using watchmakers' tools, loupes, tweezers, fixtures and calipers. Specific tasks depend on the employer and product."
+      },
+      {
+        "title": "Document the open question",
+        "detail": "A device record can identify the fit or movement information needed for a decision. The person preparing a note does not acquire authority to approve an undocumented substitution."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences behind the job titles",
+    "summary": "Start with output, tools, conditions and entry. Expand the remaining four rows for accountability, employers, transferable skills and the cost of a poor fit.",
+    "roleAColumn": "Coil winding and finishing",
+    "roleBColumn": "Timing-device assembly and adjustment",
+    "expandButtonLabel": "Show four more differences",
+    "collapseButtonLabel": "Hide four differences",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "What leaves the work area",
+        "roleA": "A wound or finished electrical component, such as a coil for a transformer or motor, accompanied by the production information the job requires. The worker follows the assigned component specification rather than deciding the design alone.",
+        "roleB": "An assembled, adjusted or serviced timing mechanism, depending on the assignment. The result concerns the fit or movement of a particular device; O*NET includes timepieces as well as timing devices with electrical or electronic components.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Wire, insulation, bobbins and cores are the materials to recognize. A job may involve a wire-coiling machine, pliers or a wire scraper. Material identification and the work order matter before the component can be described accurately.",
+        "roleB": "A loupe or microscope helps the worker see small components; tweezers, watchmakers' tools, holding fixtures and calipers appear in O*NET tasks. These are examples of workplace tools, not a shopping list for unsupervised practice.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Environment and physical cost",
+        "roleA": "Production work can include handling materials, repeated motions, machinery and noise. Ask to see the actual work area, the lifting expectations, protective arrangements and shift schedule; a job title alone cannot tell you how much standing is required.",
+        "roleB": "Fine assembly can involve close visual attention and sustained manipulation of small parts. Ask about magnification, workstation setup, breaks, solvents where relevant and the mix of bench work and other duties. An appealing object can still come with uncomfortable concentration demands.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and entry",
+        "roleA": "A high school diploma or equivalent and employer training may be relevant, but hiring requirements vary. Ask whether a new employee learns paid on the job, what is assessed, and when supervision changes.",
+        "roleB": "Seek a role that identifies its device and training route. A school program or prior fine-assembly experience can be useful for an employer, but neither a universal degree nor a universal certificate requirement follows from the occupation name.",
+        "defaultVisible": true
+      },
+      {
+        "id": "responsibility",
+        "dimension": "Decisions and review",
+        "roleA": "The work order defines the assigned component and materials. If a label conflicts with the order, an employee should use the workplace's actual reporting and review channel; this page does not assign substitution approval to the operator.",
+        "roleB": "The assignment and device requirements define what the assembler is asked to produce or assess. A worker's ability to observe a discrepancy is different from authority to change a specification or release a device.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Where the work goes",
+        "roleA": "O*NET identifies manufacturing among the occupation's industries. Coils can serve electrical components and equipment, including transformers, motors and generators. Ask which product line the vacancy supports and whether demand affects shifts.",
+        "roleB": "The occupation covers clocks, timepieces and other timing devices; the actual employer and product may shape whether the job emphasizes new assembly, adjustment or service. A single vacancy cannot establish the national balance among these paths.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "Skills worth carrying",
+        "roleA": "Reading specifications, identifying materials, recording production and noticing discrepancies transfer to other manufacturing settings. Machine-specific procedures and authorization still have to be learned at the new workplace.",
+        "roleB": "Following a detailed work order, observing tiny parts and recording a fit question can transfer to other precision work. A familiar tool name does not establish competence with a different device or its tolerances.",
+        "defaultVisible": false
+      },
+      {
+        "id": "tradeoff",
+        "dimension": "A reason to reconsider",
+        "roleA": "If repeated production steps, machine-paced work or a particular shift would drain you, investigate those conditions before paying for training. Also ask how frequently a trainee gets feedback rather than assuming every opening offers a broad rotation.",
+        "roleB": "If sustained close-up work or handling delicate parts would frustrate you, the attraction of watches may not survive the workday. Ask how errors are reviewed and whether the position includes tasks beyond the precise assembly you expect.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A missing specification on one shared paper record",
+    "summary": "This paper handoff uses the published US4795930A timepiece motor design as its source. The people, work request and approval roles are simulated; the patent is not an actual employer order.",
+    "triggerLabel": "Scenario: ",
+    "triggerBody": "The patent describes a coil on a straight core portion and a rotor whose pinion drives a gear train. A simulated component note must identify the coil relationship, while a simulated device note must identify the rotor and gear relationship. The actual item’s wire specification and fit are unknown.",
+    "triggerCaveat": "The patent is a historical design; no actual device, inspection, compatible part, work order or real approval is established.",
+    "rows": [
+      {
+        "stage": "1. A prepares the component note",
+        "roleLabel": "Coil representative",
+        "tone": "roleA",
+        "verifiedFacts": "The patent abstract describes a coil on the straight portion of a core.",
+        "openGaps": "The hypothetical item’s wire specification and actual identity are unknown.",
+        "actionAndApproval": "A writes a source-located component note and sends it to B without selecting or approving a wire."
+      },
+      {
+        "stage": "2. B adds the device question",
+        "roleLabel": "Timing-device representative",
+        "tone": "roleB",
+        "verifiedFacts": "The patent describes a rotor pinion driving a gear train.",
+        "openGaps": "Actual device fit, specification and real workplace authority are unknown.",
+        "actionAndApproval": "B retains A’s note, adds the source-located rotor and gear relationship, then sends the combined request to the simulated reviewer without claiming fit."
+      },
+      {
+        "stage": "3. Review and send",
+        "roleLabel": "Simulated reviewer and coordinator",
+        "tone": "shared",
+        "verifiedFacts": "The combined notes identify the two source relationships, while actual specifications and fit remain unknown.",
+        "openGaps": "Actual material and fit requirements remain unknown until supplied by an appropriate source. The simulation does not establish anyone's real authority.",
+        "actionAndApproval": "The reviewer may return the packet for correction or approve it as an accurately labeled request for information. Only after that paper approval does the coordinator send the packet to the intended information owner; approval does not accept the component."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What a complete paper handoff contains",
+    "recoveryAcceptanceCriteria": "The two notes accurately distinguish the coil/core and rotor/gear relationships in the patent, leave actual wire and fit unknown, and record simulated reviewer approval before a coordinator sends the request.",
+    "defenseLayerNote": "This exercise is limited to writing. It gives no instruction or permission to energize, assemble, operate, adjust or test equipment."
+  },
+  "payAndCerts": {
+    "title": "Compare employee pay and the actual entry route",
+    "summary": "National employee wage distributions are a reference point, not a prediction for a particular offer. Check local vacancies and the actual training route before treating a national midpoint as a local opportunity.",
+    "salaryHeading": "What the 2025 wage figures say",
+    "salaryBody": "For 2025, U.S. OEWS annual employee wages for coil winders at the 10th, 25th, 50th, 75th and 90th percentiles were $37,540, $42,050, $48,220, $58,770 and $63,300. Timing-device assemblers had $27,880, $29,040, $62,620, $72,740 and $78,270. The timing median is higher, but its 25th percentile is below the coil 10th percentile; the distributions overlap and neither is a promised starting salary. These estimates cover employees rather than the self-employed, and exclude overtime premiums and benefits.\n\nA written offer may include a base rate, shift premium and overtime terms; it does not guarantee every scheduled premium or extra hour. Ask what paid training covers and whether it includes component specifications or timing-device assignments. Pay progression depends on an employer’s documented criteria, not simply a national percentile or a certificate.\n\nCompare offers in the same city at similar experience, using guaranteed paid hours, benefits and out-of-pocket costs. For a five-year view, estimate each year’s earnings and subtract tuition, required tools and commuting costs; mark unknown raises, unpaid gaps and course financing instead of predicting them. Consider whether the route provides paid learning while a degree or training program may require fees before earnings. For an illustrative five-year comparison only, assume coil route A earns $20 per hour for 2,000 paid hours each year and incurs $1,000 in tools; its five-year subtotal is $199,000 before taxes and benefits. Assume timing route B has one unpaid study year costing $6,000, then four years at $23 per hour for 2,000 paid hours; its subtotal is $178,000 before taxes and benefits, $21,000 less under these assumptions. If $3,000 of the tuition is borrowed, that principal is already included in the $6,000 cost; add unknown loan interest separately. These rates, hours and costs are examples, not sourced offers or a forecast; actual training, grade and schedule may differ.",
+    "certs": [
+      {
+        "name": "California: electronic and appliance repair business registration",
+        "officialScope": "California's Bureau of Household Goods and Services regulates specified electronic and appliance repair businesses and describes covered repair services.",
+        "workplaceBoundary": "A regulated repair business is not the same thing as every coil-production plant or every timing-device assembly job. The bureau's business rules do not establish a universal individual license for either occupation.",
+        "verificationTips": "If an offer involves repairing covered consumer equipment in California, identify the business activity and equipment and check the bureau's current requirements. Ask the employer which registration covers the business.",
+        "officialLinks": [
+          {
+            "label": "California BHGS: electronic and appliance repair",
+            "href": "https://bhgs.dca.ca.gov/consumers/ear.shtml"
+          }
+        ]
+      },
+      {
+        "name": "Texas: limited electrical licensing exemptions",
+        "officialScope": "Texas TDLR describes exemptions to the state's electrician licensing requirements, including a limited provision for authorized employees of manufacturers of electrical equipment.",
+        "workplaceBoundary": "That provision is conditional on the employee, manufacturer and work described by the rule. It is not a general exemption for every person in either occupation, and other state or local requirements may still matter.",
+        "verificationTips": "If duties include electrical work in Texas, compare the actual work and employer relationship with the current TDLR exemption text and check local requirements rather than relying on the job title.",
+        "officialLinks": [
+          {
+            "label": "Texas TDLR: electrician exemptions",
+            "href": "https://www.tdlr.texas.gov/electricians/exemptions.htm"
+          }
+        ]
+      },
+      {
+        "name": "Employer training and credentials",
+        "officialScope": "O*NET provides occupation-specific task descriptions and links to training and certification searches. A listing in a search tool does not itself establish a legal requirement or an employer's preference.",
+        "workplaceBoundary": "A voluntary credential, admission to a program and authorization to perform a specific workplace task are different things. A certificate cannot establish the scope of a California business registration or a Texas exemption.",
+        "verificationTips": "Before paying for a course, ask which device or production process it teaches, whether practical training is supervised, its total cost and whether a specific employer recognizes the credential.",
+        "officialLinks": [
+          {
+            "label": "O*NET timing-device occupation and training links",
+            "href": "https://www.onetonline.org/link/summary/51-2061.00"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions to take to an employer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid training",
+        "question": "What training time is paid, who provides instruction, and what can a trainee do only with supervision?"
+      },
+      {
+        "label": "Hours and compensation",
+        "question": "What base rate and scheduled hours are guaranteed, and how are shift premiums and overtime handled?"
+      },
+      {
+        "label": "Actual product",
+        "question": "Which component or timing device will this position handle, and is the work production, new assembly, adjustment, repair or a combination?"
+      },
+      {
+        "label": "Progression",
+        "question": "What documented skills or responsibilities are considered at the next pay review, and what opportunities are available at this location?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Use these prompts to prepare a conversation, not to score yourself or predict a hiring result. It is possible to like the technical work while finding the schedule or environment unsuitable.",
+    "skillsHeading": "Skills to investigate",
+    "skillsOptions": [
+      {
+        "id": "coil-record",
+        "track": "roleA",
+        "label": "Read a component order",
+        "summary": "You want to connect a component identifier to the specified wire, insulation and production record, and to notice when one field is missing.",
+        "interviewQuestions": [
+          "What does a trainee learn to check on a coil work order?"
+        ]
+      },
+      {
+        "id": "device-detail",
+        "track": "roleB",
+        "label": "Follow a fine-assembly assignment",
+        "summary": "You are interested in identifying small timing-device parts and following a documented assembly or adjustment assignment with appropriate supervision.",
+        "interviewQuestions": [
+          "Which timing mechanism does a beginner learn first, and how is feedback given?"
+        ]
+      },
+      {
+        "id": "reporting",
+        "track": "both",
+        "label": "Describe an unresolved discrepancy",
+        "summary": "You can practice separating an observed or documented fact from an assumption and naming the information needed next.",
+        "interviewQuestions": [
+          "How does a new employee report a mismatch without guessing at a correction?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "pace",
+        "label": "Pace and repetition",
+        "summary": "Find out how work is assigned and whether the position involves a production target, repeated operations or several different device tasks.",
+        "interviewQuestions": [
+          "What does one ordinary workday look like for a new hire?"
+        ]
+      },
+      {
+        "id": "workspace",
+        "label": "Physical workspace",
+        "summary": "Compare the actual machine area or precision bench, including noise, posture, close vision, materials handling and available accommodations.",
+        "interviewQuestions": [
+          "Can you describe the workstation, breaks and the physical demands of this position?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Schedule and learning time",
+        "summary": "A suitable pay rate may be less attractive if the shift or unpaid course requirements do not fit your life. Ask about both before accepting.",
+        "interviewQuestions": [
+          "Which shift is available, and are training hours part of the paid schedule?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What is a new employee expected to produce or document during the first month?",
+      "Who reviews a question about an unclear work order?"
+    ],
+    "crossTrackNote": "Both paths reward careful reading and communication, but a coil production record and a timing-device fit question serve different purposes. Transferable habits do not substitute for training on a specific product.",
+    "offlinePrintHint": "Save or print the questions that matter to you and compare the answers across actual openings."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: read a timepiece stepping motor",
+    "summary": "Use the public patent and choose a paper-only track; do not handle or operate equipment.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public task descriptions: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Simulated record TD-14: ",
+    "factSummary": "The abstract of U.S. patent US4795930A describes a timepiece stepping motor with a coil on a straight core portion, a stator, and a rotor whose gear pinion drives a gear train. It does not provide an actual employer order or the winding wire specification for the hypothetical item. In a simulated handoff A sends a component note to B, B adds a timing-device note, the reviewer can return or approve the paper request, and the coordinator sends only after approval.",
+    "publicLinks": [
+      {
+        "label": "U.S. patent US4795930A: timepiece motor",
+        "href": "https://patents.google.com/patent/US4795930A/en",
+        "note": "Abstract and description: coil core, stator, rotor and gear train in a historical timepiece design, not an actual work order."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: write the component note",
+      "instruction": "Identify where the source describes the coil relative to the core, and name the missing wire specification. Send your note to B without choosing a wire."
+    },
+    "taskB": {
+      "title": "Track B: add the device question",
+      "instruction": "Retain A’s coil note and identify the rotor, pinion and gear train relationship described by the source. Submit the combined note for review without claiming fit."
+    },
+    "rubricTitle": "Check the paper answer",
+    "rubricHeading": "Paper checklist",
+    "rubricPassRule": "Check both common items and both items for your track.",
+    "rubricItems": [
+      "Common: Identify the patent as a historical design, not an actual order or approval.",
+      "Common: Keep the wire specification and actual fit unknown; the simulated reviewer returns or approves the request before the coordinator sends it.",
+      "Track A: State that the source places a coil on a straight core portion and the wire specification is unknown.",
+      "Track A: Send a component note to B without choosing wire or approving the coil.",
+      "Track B: Identify the rotor pinion driving a gear train in the source.",
+      "Track B: Retain A’s note and submit the combined request for review without declaring a fit."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "The patent describes a coil on the straight portion of a core in a timepiece stepping motor. It does not supply this hypothetical item’s wire specification, so I leave that field unknown and send the component note to B without choosing or approving wire. This historical patent is not an employer order or actual approval. The reviewer may return or approve the paper request; the coordinator sends it only after approval, and actual fit remains unknown.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "I retain A’s note that the source places a coil on a straight core portion and leaves the hypothetical item’s wire specification unknown. The patent also describes a rotor with a pinion driving a gear train. It is a historical design, not an actual order, measurement or approval, and the component’s actual fit remains unknown. I submit the combined note to the simulated reviewer, who may return or approve it; only then may the coordinator send it."
+  },
+  "tools": {
+    "title": "Choose the next useful step",
+    "summary": "Pick the tool for your current question. You do not need to complete both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "Interest",
+        "tone": "roleA",
+        "title": "Explore work interests",
+        "description": "If you are unsure which kinds of work to investigate, start with the Holland career interest test.",
+        "purposeHint": "Use interests to generate questions, not a verdict.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Reflect",
+        "meta": "Work style",
+        "tone": "roleB",
+        "title": "Consider your work preferences",
+        "description": "Explore work-style and career-planning questions when your concern is how you prefer to work.",
+        "purposeHint": "Use this when work conditions need more thought.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career choices",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Choose two occupations when a different decision is competing for your attention.",
+        "purposeHint": "Compare the actual outputs and conditions.",
+        "ctaLabel": "Choose careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Act",
+        "meta": "Notes",
+        "tone": "roleB",
+        "title": "Record your next questions",
+        "description": "Use the career interest worksheet to organize observations and interview actions.",
+        "purposeHint": "Bring your notes to an employer or training provider.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each occupation profile",
+    "profileLinks": [
+      {
+        "label": "Coil Winders, Tapers, and Finishers",
+        "href": "/en/career/jobs/coil-winders-tapers-and-finishers"
+      },
+      {
+        "label": "Timing Device Assemblers and Adjusters",
+        "href": "/en/career/jobs/timing-device-assemblers-and-adjusters"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between these jobs?",
+      "answer": "Choose coil winding when the central output that interests you is an electrical coil or related component; choose timing-device work when you want to investigate the assembly or adjustment of a timing mechanism. The first can involve wire, insulation and coiling equipment. The second can involve tiny timepiece components, a loupe and precision hand tools. Actual vacancies may combine tasks, so read the product and assignment rather than deciding from a title alone."
+    },
+    {
+      "id": "pay",
+      "question": "Which occupation pays more, and what should I compare?",
+      "answer": "The 2025 national median employee wage shown for timing-device assemblers and adjusters was higher than the coil-winding median, but that does not establish which offer will pay you more. Compare base rate, guaranteed hours, shift premiums, overtime, benefits and training costs on the same basis. Ask which demonstrated skills, responsibilities and review criteria affect the offered grade or a future raise; do not assume a credential automatically changes pay. Avoid an unpaid or expensive training offer that cannot identify its device, supervision or employer recognition. The timing-device estimate covers a small national employee group and is not a local wage guarantee. Compare offers in the same city and at a similar experience level, and ask whether paid training reaches the core coil specification or device assignment rather than only repetitive peripheral work. Ask whether the coil employer grades documented production and quality-record skills, while the timing-device employer grades experience with its specific device and precision checks; employers set their own criteria, and the sources do not establish a universal pay premium. The five-year example above explicitly separates an unpaid training year, tuition and potential borrowing from paid work."
+    },
+    {
+      "id": "education",
+      "question": "Do I need a college degree or a license?",
+      "answer": "A college degree is not established as a universal requirement for either occupation. Check each opening's education, experience and paid training requirements; some roles may value a relevant certificate or fine-assembly experience. California's covered repair-business rules and Texas's conditional electrical-work exemptions concern particular activities and parties. They do not create one nationwide license rule for these two occupations, and local rules may also apply."
+    },
+    {
+      "id": "switch",
+      "question": "Can a coil winder move into timing-device work?",
+      "answer": "Careful work-order reading, material identification and clear records can help a transition, but timing-device assembly has its own parts, tools and fit requirements. Use the occupation profile to identify the tasks you want to learn, then look for supervised training on the actual device. Do not describe experience with a coil-winding machine as proof that you can adjust a watch mechanism."
+    },
+    {
+      "id": "automation",
+      "question": "What can automation or AI change in 2026?",
+      "answer": "A software tool can help organize a work order, search a documented parts list or flag an incomplete field when the employer's system supports those functions. It cannot turn an unknown material specification into an approved one or assume responsibility for a real fit decision. A qualified person must check the source information and follow the workplace's actual review and authorization process. This comparison does not claim a replacement rate or a measured AI effect for either occupation."
+    },
+    {
+      "id": "environment",
+      "question": "Which work environment should I investigate first?",
+      "answer": "Investigate the real workstation before deciding that either job suits you. For coil work, ask about machinery, noise, material handling and shifts. For timing-device work, ask about sustained close vision, hand positioning, magnification and the device mix. Request a description of breaks and accommodations as well as training, because a job's physical demands cannot be inferred completely from an occupational summary."
+    },
+    {
+      "id": "sample",
+      "question": "Can I try either job safely at home?",
+      "answer": "You can compare the occupations through paper records and public task descriptions without operating equipment. The exercise on this page asks you to identify missing information in a simulated packet; the 30-day options create written portfolio pieces from public sources. Neither activity teaches or authorizes electrical work, device assembly, adjustment or testing."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "tasks",
+      "title": "U.S. occupational tasks",
+      "links": [
+        {
+          "label": "O*NET: Coil Winders, Tapers, and Finishers",
+          "href": "https://www.onetonline.org/link/summary/51-2021.00",
+          "note": "SOC 51-2021.00; occupation description and tasks, including work orders, wire, insulation and production records. Page updated 2026."
+        },
+        {
+          "label": "O*NET: Timing Device Assemblers and Adjusters",
+          "href": "https://www.onetonline.org/link/summary/51-2061.00",
+          "note": "SOC 51-2061.00; occupation description and tasks, including timepiece components, loupes, fit and work orders. Page updated 2026."
+        },
+        {
+          "label": "U.S. patent US4795930A: timepiece motor",
+          "href": "https://patents.google.com/patent/US4795930A/en",
+          "note": "Abstract and description identify coil/core and rotor/gear relationships; historical design only."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "2025 national employee wages",
+      "links": [
+        {
+          "label": "O*NET: coil-winding national wage distribution",
+          "href": "https://www.onetonline.org/link/localwages/51-2021.00",
+          "note": "BLS 2025 wage data displayed for the occupation; national annual 10th through 90th percentiles."
+        },
+        {
+          "label": "O*NET: timing-device national wage distribution",
+          "href": "https://www.onetonline.org/link/localwages/51-2061.00",
+          "note": "BLS 2025 wage data displayed for the occupation; national annual 10th through 90th percentiles."
+        },
+        {
+          "label": "BLS: 2025 occupational employment and wages",
+          "href": "https://www.bls.gov/news.release/ocwage.htm",
+          "note": "National OEWS employee employment and wage estimates, including the two listed occupational titles."
+        }
+      ]
+    },
+    {
+      "id": "state-rules",
+      "title": "Examples of state-specific rules",
+      "links": [
+        {
+          "label": "California BHGS: electronic and appliance repair",
+          "href": "https://bhgs.dca.ca.gov/consumers/ear.shtml",
+          "note": "Consumer guidance concerning covered repair businesses; it is not a general license rule for both occupations."
+        },
+        {
+          "label": "Texas TDLR: electrician exemptions",
+          "href": "https://www.tdlr.texas.gov/electricians/exemptions.htm",
+          "note": "Exemptions for specified electrical work and parties; check the conditions and any local rules."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day paper portfolio",
+    "title": "Four weeks to compare the work without handling equipment",
+    "summary": "The two tracks are included because the public O*NET occupation descriptions provide accessible material for distinct, role-specific written outputs. Choose one track or sample both. Every deliverable is paper or digital writing only: do not energize, assemble, operate, adjust or test equipment. These artifacts demonstrate exploration, not practical competence.",
+    "tracks": [
+      {
+        "id": "coil",
+        "title": "Track A: coil production",
+        "badge": "Component records",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read https://www.onetonline.org/link/summary/51-2021.00. Map three listed coil occupation tasks to wire, insulation or production records. Cite the tasks and distinguish the source description from an actual employer assignment. Paper only."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the description and Figure 2 in https://patents.google.com/patent/US20190006901A1/en. Create a component map linking coil 112, stator tooth 114 and motor housing 102. Check every label against the description and call it a separate historical motor design, not the timepiece patent in the five-minute trial. Do not write operating steps."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read page 57 of https://www.energy.gov/sites/default/files/2014/04/f15/amo_motors_handbook_web.pdf#page=57. Make a repair-history evidence card naming winding turns, slot patterns and wire size as information discussed in the guide. Explain that the source concerns repair and does not supply specifications for any particular new production item."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read Work Context at https://www.onetonline.org/link/details/51-2021.00. Make a one-page station-conditions brief using two named survey questions and their displayed response categories. Write two coil-employer questions based on those conditions and state why survey results cannot predict any specific station. Check that both selected questions are actually present in the source."
+          }
+        ]
+      },
+      {
+        "id": "timing",
+        "title": "Track B: timing-device work",
+        "badge": "Precision assignments",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read https://www.onetonline.org/link/summary/51-2061.00 and map three listed timing-device tasks to the associated device, tools or work order. Cite each task and note that the profile does not establish every employer’s assignment. Paper only."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the abstract of https://patents.google.com/patent/US5926660A/en. Draw a paper source map linking the spring, gear train and escapement named in that camera timer. Cite the patent and label it a different historical design from the five-minute timepiece motor; do not handle, build or adjust a mechanism."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the abstract and claim 1 at https://patents.google.com/patent/US4297838A/en. Prepare a three-row evidence review: identify a supported statement about the coil winding core, a supported statement about the reduction gear train, and an unsupported claim that the source proves a particular assembled device passed inspection. Cite the source location for the first two and explain why the third cannot be inferred. Do not measure or assemble anything."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the task list at https://www.onetonline.org/link/details/51-2061.00. Create a quality-question sheet linking three source-listed timing-device tasks to the type of device or part mentioned. For each, write one question about the actual employer’s review or assignment; do not claim that your questions are an employer procedure or perform a physical check."
+          }
+        ]
+      }
+    ]
+  }
+}

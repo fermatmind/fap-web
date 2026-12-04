@@ -1,0 +1,598 @@
+{
+  "pairId": "fabric-and-apparel-patternmakers-vs-patternmakers-metal-and-plastic",
+  "locale": "zh",
+  "title": "织物与服装制版工 vs 金属与塑料模样制作工：同样看毫米，为什么验收办法不同？",
+  "description": "从母版纸样、放码排料到铸造模样、芯盒和型板，比较服装与工业两种制造工作如何读尺寸、修订和交接试制。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "一张衣片改了两毫米，样衣室问两个缝合边还能不能接齐。一个芯盒上的尺寸差两毫米，检验员先找图样上规定的基准和公差。两个都叫改版，出问题时追的东西不同。\n\n织物与服装制版工把设计和尺码要求变成样衣室及裁剪可用的版片。金属与塑料模样制作工按工业图样制作、装配、测检铸造模样、芯盒或型板。招聘若写模具制造，继续看企业产物究竟是铸造工装、其他类型模具，还是批量产品本身。",
+    "interviewBoundaryTitle": "用两件交付物问清岗位",
+    "interviewBoundaryQuestions": [
+      "给一件面料发生变化的款，我首次独立负责的是衣片、放码还是排料？已经发给样衣和裁床的文件要回收哪些？",
+      "能看一张脱敏工装清单吗？入职主要制作铸造模样、芯盒或型板中的哪样，放行基准是谁确认？"
+    ],
+    "riasecBoundaryNote": "霍兰德代码取本站职业发布的兴趣向量前三轴。手作、空间判断与按序记录的兴趣可以重合，试穿反馈、量具使用和对车间条件的耐受要到真实岗位验证。",
+    "roleA": {
+      "badgeTitle": "织物与服装制版工",
+      "riasecLabel": "霍兰德 RAC",
+      "aliases": "人社技能标准称服装制版师，辽宁人社公开赛项使用打版师这一称呼",
+      "keywords": "母版纸样、放码、排料、试穿版次"
+    },
+    "roleB": {
+      "badgeTitle": "金属与塑料模样制作工",
+      "riasecLabel": "霍兰德 RCA",
+      "aliases": "按铸造模样、芯盒、型板与工业模样制作任务找，通称模具工要核产物",
+      "keywords": "铸造模样、芯盒、型板、图样公差、游标卡尺"
+    }
+  },
+  "topology": {
+    "title": "从设计要求走到试制验收",
+    "summary": "服装制版要配平两个缝合边，还要让母版纸样、放码文件和排料图使用同一批准版次。工业模样由图样规定基准、配合和公差，实物移交时能用测量结果回查。",
+    "ariaLabel": "从设计要求走到试制验收双岗分工图",
+    "leftZoneTitle": "织物与服装制版工",
+    "rightZoneTitle": "金属与塑料模样制作工",
+    "centerZoneTitle": "版本、基准与复验",
+    "leftSteps": [
+      {
+        "title": "拆设计与尺寸",
+        "detail": "辨认衣片、定位点和设计量，记录面料假设"
+      },
+      {
+        "title": "试样与改版",
+        "detail": "拿试穿和拼接反馈检查母版纸样并决定哪组尺码需更新"
+      },
+      {
+        "title": "发裁剪资料",
+        "detail": "把已批准母版、放码与排料版本一起交样衣和裁剪"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "读图样与工装对象",
+        "detail": "识别铸造模样、芯盒或型板，标明测量基准"
+      },
+      {
+        "title": "跟踪制作与修配",
+        "detail": "依车间授权制作与修配，保留有效图样版及工装标识"
+      },
+      {
+        "title": "交测量结果",
+        "detail": "让质量人员看到实测值、图样公差和待复验项"
+      }
+    ],
+    "upperBridge": {
+      "title": "试制前统一交卷",
+      "line1": "对象、基准和新旧版用途",
+      "line2": "下游知道哪一份可以执行"
+    },
+    "lowerBridge": {
+      "title": "有偏差时保留关联",
+      "line1": "试穿或测量记录回到对应版本",
+      "line2": "修订获准后再更新交付"
+    }
+  },
+  "matrix": {
+    "title": "图上尺寸很相似，落地验法不一样",
+    "summary": "同样可在电脑上查距离，服装要多看布料、拼接及尺码传播，工业模样要多看实物基准、形面配合和图样公差。首轮试制、修订以及批量前复核会把两边差异放大。",
+    "roleAColumn": "织物与服装制版工",
+    "roleBColumn": "金属与塑料模样制作工",
+    "expandButtonLabel": "展开其余三行",
+    "collapseButtonLabel": "收起补充对照",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "核心交付",
+        "roleA": "把款式图和规格表拆成母版纸样，给出衣片关系、尺码变体与排料。先用一件样衣验证，再把批准尺寸传到整组版片及下游文件。遇到面料变化时要把原因写在试穿记录里。",
+        "roleB": "按图样制造、修配和装配金属或塑料铸造模样、芯盒或型板。交工装和尺寸结果，写明参照的图样版本、基准及需复验的问题。接收方还要能核同一件实物。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "一线工具与材料",
+        "roleA": "工作从规格表、软尺和纸样尺，延伸到服装 CAD 的制版、放码、算料与排料。屏幕长度对了，还需把定位记号、待缝合边、面料幅宽与样衣观察逐项对上。",
+        "roleB": "图样、实物、游标卡尺或按工艺要求的量具、工装记录与数字模型各有用途。Fusion 的测量功能可复核模型距离和角度，实物另用规定量法留下数据。 国内 JB/T 5106—2025 单列铸件模样型芯头的基本尺寸，芯盒交检仍须核对指定图样和对应允差。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "工作环境与劝退代价",
+        "roleA": "对屏幕调线和在样衣现场看形是两种工作。改款若牵涉多个尺码，重复更新档案和试样会增加忙季时间。喜欢绘图但不愿多次复核或跟进裁剪，会较难接受这种节奏。",
+        "roleB": "量测和装配面对实物与设备环境，有站立、噪声或车间作息的可能。应核实际工件重量、搬运支持和设备权限。只喜欢建模而不愿回实物查偏差，要看有没有分开的岗位。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "雇主与阶段",
+        "roleA": "品牌开发部、样衣室或外贸加工厂可把岗位放在起样、批版、放码或排料任一步。看团队能否追同一款从品牌需求到裁床，中间是否可见原因和返版资料。",
+        "roleB": "铸造企业工装部门、模样专业供应商及维修团队可能承担首件试制、批量支持或工装维修。工业模样的验收与铸件生产协作，去向要按产品和设备核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "批准与受控版本",
+        "roleA": "技术负责人或客户按单位流程批准样版。版师报出影响尺码、母版和旧排料，文件管理员或被授权的版师更新发布后，样衣和裁剪按接收范围执行。",
+        "roleB": "制作人留工装编号和测量记录，返修与放行由真实车间授权链确认。设计偏差与模样偏差的处理路线有差异，改实物前先确认谁有权处理。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "学历与转行门槛",
+        "roleA": "能证明识图、衣片关系和按版次更新文件，比只列一个软件名更有说服力。中途转岗可以让同一款的版片、放码和排料有可追查的小例子。",
+        "roleB": "制造方向先补识图、基准、公差和量测。机床、焊接等具体工序各有培训、安全与权限条件。要进入铸造工装岗位，核实主要产物和试岗验证方式。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "偏差单应该写什么",
+        "roleA": "交待是纸样长度、两片对位、试穿还是成衣尺寸，连带列面料批次和衣片版本。缩小待改范围后再看要不要改所有尺码。",
+        "roleB": "先写图样版、基准、走向、允差与实测对象。缺量具状态或测量位置时留待测，不把图样上可量的距离直接抄成实物数。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "何时需要复验",
+        "roleA": "样衣一项反馈若改变公共版，先看相邻衣片、尺码及裁剪文件，再判断原批和新版如何区分。样衣室和裁剪可分别收到不同用途的旧版。",
+        "roleB": "返修或改图后的工装按权责重测，记录新数和旧标识的对应关系。试制验收还可能看与相关部件的配合，按企业工艺记录交质量确认。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "两份改图送到试制，旧版怎样转交？",
+    "summary": "模拟两张任务票。服装客户改了袖口搭接，工装团队补发芯盒图样。两边都让下游先查有效版次，再由授权岗位处理。",
+    "triggerLabel": "改版到达：",
+    "triggerBody": "样衣室手里还有上一版纸样，工业量测表还引用上一版芯盒图样。两处只收到变更通知副本。",
+    "triggerCaveat": "责任按各自模拟工厂指定。任何真实设备、量具和返修均由获授权的人员依现场规程处理。",
+    "rows": [
+      {
+        "stage": "先看影响尺码",
+        "roleLabel": "织物与服装制版工",
+        "tone": "roleA",
+        "verifiedFacts": "新版搭接要求会影响相关衣片与样衣记录。",
+        "openGaps": "其他围度与放码映射是否牵连，原排料还要不要再发。",
+        "actionAndApproval": "样版负责人确认更改范围；版师更新，裁剪资料管理员按授权发出。"
+      },
+      {
+        "stage": "锁量测对象",
+        "roleLabel": "金属与塑料模样制作工",
+        "tone": "roleB",
+        "verifiedFacts": "新图已到，有可识别的芯盒编号与旧量测表。",
+        "openGaps": "哪处基准重订，已测实物是否对应同一件。",
+        "actionAndApproval": "工艺负责人确认图样版本，质量组按授权重核对应实物。"
+      },
+      {
+        "stage": "核对下游取消旧状态",
+        "roleLabel": "金属与塑料模样制作工",
+        "tone": "roleB",
+        "verifiedFacts": "所需记录可追到批准时间和操作者。",
+        "openGaps": "旧试制单是否还被用作生产任务。",
+        "actionAndApproval": "项目负责人确认分批用途，文控员根据授权发放新档并保留回执。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "复验时能对回具体对象",
+    "recoveryAcceptanceCriteria": "样衣和工业两处分别留旧新图样、改变原因、批准时点、工件或衣片编号和复核记录。旧版本可以留作追责，生产端只收到批准的适用版。",
+    "defenseLayerNote": "让接手人对具体对象复述一遍更有效：哪片衣片、哪个芯盒、从什么时候用哪一版，以及这一次验收的是电子图还是实物。"
+  },
+  "payAndCerts": {
+    "title": "制造领域里两份工资怎样比较",
+    "summary": "岗位在品牌、加工厂、工装车间或承揽团队，计算工作量与责任的指标各有不同。",
+    "salaryHeading": "工资数字先落到合同及实际工时",
+    "salaryBody": "国家统计局 2025 年资料的城镇单位按行业聚合，规上企业再按行业门类和岗位大类汇总，单位元／年。服装制版和工业模样若都归制造业，同表同门类只有一套汇总数。两者可以在同年全国参照行业背景，却没有同城、同职级、对应这两个固定岗位的可比市场值。用一个汇总数相减也得不出岗位零差。\n\n服装制版岗可按固定工资、款式开发和生产验收设置绩效，遇反复试样需看返版是否计入。工业模样可按计时、技能档或工装项目验收，合同可能另外列班次、工时与岗位补贴。看目标公司以图样交付、试制合格还是工装修复为结算节点，拆清通过前的等待工时怎么算。\n\n把同城市同级两份书面 Offer 拆成保证月数、变量项目、年度工时与福利。再按实际班次加入样衣修改、车间交班、设备等待、返修与加班。若有计件或工装绩效，分开比较一次交验和返修两个情境，考核扣款和材料自备成本按合同核，和工资之外的报销分开。",
+    "certs": [
+      {
+        "name": "服装制版师技能等级",
+        "officialScope": "人社部 2019 年职业技能标准用于看任务与技能评价。",
+        "workplaceBoundary": "单位可看实际的版片、放码和排料经验，设计或生产版的批准权由流程另定。",
+        "verificationTips": "在官方标准目录核职业编码和年版，问单位接受哪种评价与作品。",
+        "officialLinks": [
+          {
+            "label": "人社部服装制版师国家职业技能标准 2019 年版",
+            "href": "https://chinajob.mohrss.gov.cn/upload/resources/jnbzpdf/4ccc6a76ab911f3f490a0c.pdf#page=1"
+          },
+          {
+            "label": "江苏人社国家职业标准目录",
+            "href": "https://jshrss.jiangsu.gov.cn/art/2022/5/19/art_85534_10454317.html"
+          }
+        ]
+      },
+      {
+        "name": "模具工或相关制造技能评价",
+        "officialScope": "人社公开目录有模具工标准，具体工业模样工种应按实际任务匹配。",
+        "workplaceBoundary": "通称模具工不能证明掌握特定芯盒或型板，实际设备工作与放行须岗位授权。",
+        "verificationTips": "先确认企业的工种与工序，再查当期技能评价及作业培训要求。",
+        "officialLinks": [
+          {
+            "label": "江苏人社国家职业标准目录",
+            "href": "https://jshrss.jiangsu.gov.cn/art/2022/5/19/art_85534_10454317.html"
+          },
+          {
+            "label": "O*NET 金属与塑料模样制作工工作任务",
+            "href": "https://www.onetonline.org/link/details/51-4062.00"
+          }
+        ]
+      },
+      {
+        "name": "图样公差与量测文书",
+        "officialScope": "未注公差国家标准在相应图样或约定下使用，具体范围按标准和图样确认。",
+        "workplaceBoundary": "此类标准是验收依据的一种，岗位技能证明及具体测量授权另查。",
+        "verificationTips": "核图样规定的基准、数值、有效版和质量职责。",
+        "officialLinks": [
+          {
+            "label": "未注公差标准 GB/T 1804—2000",
+            "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=1BF8CFBC644315488F68433EEC2F9D58"
+          },
+          {
+            "label": "Autodesk Fusion 量测工具文档",
+            "href": "https://help.autodesk.com/cloudhelp/ENU/Fusion-Model/files/SLD-MEASURE.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "签约前核对书面条件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "服装版房",
+        "question": "修版、试穿、放码和额外样衣，哪些算同一款考核，哪些另算？"
+      },
+      {
+        "label": "工业模样岗位",
+        "question": "按班组计时、首件合格或整套工装验收的款项分别是什么，谁承担返修？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "桌面改图和实物量测分别试一下",
+    "summary": "先确认自己愿练哪一种尺寸判断，再对比样衣返版和车间环境。",
+    "skillsHeading": "技能证据",
+    "conditionsHeading": "环境与工作安排",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "从衣片找对位",
+        "summary": "看懂哪两条边缝在一起，能把版片和面料假设记录出来。",
+        "interviewQuestions": [
+          "试做先验对位、放码还是排料？"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleA",
+        "label": "修一处追一组文档",
+        "summary": "单处更改后核哪些尺码和刀口需重出。",
+        "interviewQuestions": [
+          "裁床收到新版后怎样核旧文件？"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "按基准记量测",
+        "summary": "在图样定位到待测尺寸，分开模型和实物读数。",
+        "interviewQuestions": [
+          "质量组实际验收用哪份图和量具？"
+        ]
+      },
+      {
+        "id": "skill-4",
+        "track": "roleB",
+        "label": "跟踪工装与版本",
+        "summary": "关联实物编号、图样、公差、偏差以及复验时点。",
+        "interviewQuestions": [
+          "芯盒或型板修复后谁复核？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "接受反复见样",
+        "summary": "留出看样衣、复盘反馈和重新发布的时间。",
+        "interviewQuestions": [
+          "设计后改要求，版房的急单是谁接？"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleA",
+        "label": "从显示器回到样衣",
+        "summary": "愿意查拼接和试穿意见，接受实物反馈影响图上工作。",
+        "interviewQuestions": [
+          "样衣室和版房是否在同一地点？"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleB",
+        "label": "进入现场环境",
+        "summary": "核实际设备、声响、站立及工件搬运情况，对照自己体力和通勤。",
+        "interviewQuestions": [
+          "图样核对和加工各在何处？"
+        ]
+      },
+      {
+        "id": "condition-4",
+        "track": "roleB",
+        "label": "遵守授权的返修",
+        "summary": "接受等复核和签批，设备及工序各按权限。",
+        "interviewQuestions": [
+          "无经验人员哪些工序只允许观察？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "带一行放码和排料的版本关系到面试。",
+      "请说明一次图样改发后实物量测的权责。"
+    ],
+    "crossTrackNote": "如果你愿意读图又要少跑车间，可问品牌版房如何安排样衣协作。若喜欢实物验证，查工装岗交件前是否有机会写测量记录并参与复核。",
+    "offlinePrintHint": "打印后留下两个具体交付名和一个不能接受的班次或现场条件。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟试做 · 查两张改版票",
+    "summary": "任选一轨，五分钟写一张批准前复核条。原件提供格式或工作载体，数字都是纸面模拟，完全不接触设备。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公开原件：",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "桌面题面：",
+    "factSummarySegments": [
+      {
+        "text": "五月六日下午两点，样衣票与芯盒票上的旧版是 V1。批准使用的是 V2，接收记录暂时未知。样衣票按 V2 的两个衣片配边验收四处，已核三处，其中该票的缝合边设计值四十毫米，纸面复测四十一毫米，允许绝对差最多一毫米。版房主管批准放样，版师按授权转交。",
+        "tone": "strong"
+      },
+      {
+        "text": "芯盒票按 V2 需检查五处，已核四处。图样指定基准下目标距离五十毫米，题面测量五十一毫米，该处允差正负零点五毫米。质检主管批准后续状态，量测员按授权记录与复验，当前仍缺一处。",
+        "tone": "strong"
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "富怡服装制版和排料系统",
+        "href": "https://www.richpeace.cn/index.php?c=show&id=311",
+        "note": "看制版、放码及排料的用途，试题数值来自纸面。"
+      },
+      {
+        "label": "Autodesk Fusion 量测工具文档",
+        "href": "https://help.autodesk.com/cloudhelp/ENU/Fusion-Model/files/SLD-MEASURE.htm",
+        "note": "看数字模型测量工作方式，芯盒条是纸面实物结果。"
+      }
+    ],
+    "taskA": {
+      "title": "A轨 · 给样衣室留复核条",
+      "instruction": "计算已核配边比例并比较该缝合边偏差与允许值，保留剩余、接收未知与批准顺序。"
+    },
+    "taskB": {
+      "title": "B轨 · 给工装质检留异常条",
+      "instruction": "算五项已核比例，据基准判断该处记录是否超差，保留剩余、接收未知与后续角色。"
+    },
+    "rubricTitle": "交付自检",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，满足全部共用项加本轨项即可。",
+    "rubricItems": [
+      "共用：写五月六日十四点、V2 批准、V1 旧、接收未知。",
+      "共用：比率要有分子、分母及计数单位，不能代替放行。",
+      "A轨：三处／四处已核，百分之七十五，待核一处；偏差一毫米，在该处允许以内。",
+      "A轨：版房主管批准放样，版师按授权转交。",
+      "B轨：四处／五处已核，百分之八十，待核一处；正偏一毫米，超过上限。",
+      "B轨：质检主管批准后续状态，量测员登记和复验。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "五月六日十四点，批准版 V2，V1 为旧版，接收回执未知。四处配边已核三处，占百分之七十五，有一处待核。该缝合边四十一减四十，正偏一毫米，正好在该处允许的边界。整票仍待核完。版房主管批准放样后，版师按授权向样衣室转交。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "五月六日十四点，批准版 V2，V1 已旧，接收未知。工装纸面检查五处中已核四处，占百分之八十，另有一处仍待复核。该基准下五十一减五十，正偏一毫米，大于正负零点五毫米允许范围。异常留待质检主管确认后续状态，量测员按授权记录及复验。"
+  },
+  "tools": {
+    "title": "用岗位工具跑下一步",
+    "summary": "先记自己想验证的是放码、实物测量、工厂地点还是班次，按这一件事找工具。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "摸索方向",
+        "meta": "60 题",
+        "tone": "neutral",
+        "title": "霍兰德职业兴趣测试",
+        "description": "如果还在对手作、画线和查记录这几类任务的兴趣作选择，可以先看兴趣分布。",
+        "purposeHint": "看看哪些职业活动更愿意长期接触。",
+        "ctaLabel": "查看兴趣测评",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-test",
+        "badge": "核对条件",
+        "meta": "94 题",
+        "tone": "accent",
+        "title": "职业测试",
+        "description": "在两种制造环境间犹豫时，用工作方式和条件看哪种复核节奏更适合长期做。",
+        "purposeHint": "核对工作活动、方式和条件。",
+        "ctaLabel": "查看职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "comparison",
+        "badge": "再比一组",
+        "meta": "双岗对照",
+        "tone": "roleA",
+        "title": "职业对比",
+        "description": "可比较服装制版与样衣岗位，或从工业模样转向模具相关工种继续查产品。",
+        "purposeHint": "另选两岗对照一项真实交付。",
+        "ctaLabel": "打开职业对比",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "安排核实",
+        "meta": "探索工作表",
+        "tone": "roleB",
+        "title": "职业兴趣探索工作表",
+        "description": "把面试要看的图样、量测表和待确认的设备权限列进工作表。",
+        "purposeHint": "把面试核查事项变成下一步行动。",
+        "ctaLabel": "打开探索工作表",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "继续看两岗档案",
+    "profileLinks": [
+      {
+        "label": "织物与服装制版工",
+        "href": "/zh/career/jobs/fabric-and-apparel-patternmakers"
+      },
+      {
+        "label": "金属与塑料模样制作工",
+        "href": "/zh/career/jobs/patternmakers-metal-and-plastic"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "两岗都做版，服装制版经验能直接转工业模样吗？",
+      "answer": "可迁移的是空间判断、版本跟踪与发现不一致的习惯。要做铸造模样或芯盒还得补图样基准、测量记录、配合要求与现场规章。作品可以先给出一份纸面检验计划，入职后再依岗位培训和授权进现场。"
+    },
+    {
+      "id": "faq-2",
+      "question": "金属与塑料模样制作工是不是模具设计师？",
+      "answer": "先看实物是什么。该固定职业的主要任务和铸造模样、芯盒或型板的制作与修配吻合。设计职位可能负责不同制件、受力、型腔或工程图发布。招聘写模具两字时，用实物、图样和签审责任三项辨别。"
+    },
+    {
+      "id": "faq-3",
+      "question": "两边都用量具，为什么同一数字结论可能不同？",
+      "answer": "服装版片尺寸要核对应的拼接边、定位标志、面料和试样。工业先认图样版本、基准、量测点、公差约定，还要知道读到的是模型还是实物。数字需要带对象和条件，换任意一项都要重新确认。"
+    },
+    {
+      "id": "faq-4",
+      "question": "薪酬如何看技能成长和项目奖金？",
+      "answer": "版房把工资、样板验收和改款绩效分开看。车间把计时或计件、岗位档和项目验收分开看。让单位说明独立承担从设计改动到下游发版、或从识图到工装复验的责任是否进定级。只修一条线或只传文件的岗位，先核能否进入完整交接。同城同级可按保障工时、班次、返修与可计奖条件折算，具体看书面合同。"
+    },
+    {
+      "id": "faq-5",
+      "question": "2026 年服装 CAD 和工业三维软件各能做到哪步？",
+      "answer": "服装 CAD 可做放码、排料及文件整理，工业软件可读取数字模型的距离、面积和角度。两边都要人工确认设计假设和批准版。试穿、料性、实际量具读数和工装实物对应性仍要有实物或试验记录。生成图或快速排料结果没有替代签审流程。"
+    },
+    {
+      "id": "faq-6",
+      "question": "只会一个软件，可以进版房或工装部门吗？",
+      "answer": "会软件有助读档和复核，但面试可预备一个含源文件、改动、审批前后和最终使用范围的小案例。服装看样衣及下游裁剪，工业看图样基准与实物量测。若工作还要求设备操作，先查岗位允许的培训和参与层级。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "practice-and-rules",
+      "title": "岗位任务、制度与原件",
+      "links": [
+        {
+          "label": "富怡服装制版和排料系统",
+          "href": "https://www.richpeace.cn/index.php?c=show&id=311",
+          "note": "V10.0 产品文档，核制版、放码、算料、排料功能。"
+        },
+        {
+          "label": "人社部服装制版师国家职业技能标准 2019 年版",
+          "href": "https://chinajob.mohrss.gov.cn/upload/resources/jnbzpdf/4ccc6a76ab911f3f490a0c.pdf#page=1",
+          "note": "封面和职业名称，2019 年版，技能评价对应实际任务。"
+        },
+        {
+          "label": "O*NET 金属与塑料模样制作工工作任务",
+          "href": "https://www.onetonline.org/link/details/51-4062.00",
+          "note": "2026 版职业定义及任务作固定职业参照。"
+        },
+        {
+          "label": "Autodesk Fusion 量测工具文档",
+          "href": "https://help.autodesk.com/cloudhelp/ENU/Fusion-Model/files/SLD-MEASURE.htm",
+          "note": "官方帮助核 Measure 的长度、距离和角度查询。"
+        },
+        {
+          "label": "未注公差标准 GB/T 1804—2000",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=1BF8CFBC644315488F68433EEC2F9D58",
+          "note": "公差国家标准登记，未借其数值作题面允差。"
+        },
+        {
+          "label": "江苏人社国家职业标准目录",
+          "href": "https://jshrss.jiangsu.gov.cn/art/2022/5/19/art_85534_10454317.html",
+          "note": "国家职业标准目录相应条目，核服装制版师与模具工。"
+        },
+        {
+          "label": "辽宁省人社厅服装制版师赛项介绍",
+          "href": "https://rst.ln.gov.cn/rst/gdztzl/lnsdyjzyjnds/sxjs/jgzz/F3E67F34BF824EAFBC695BE7AA26FAA6/index.shtml",
+          "note": "辽宁省技能竞赛用到制版软件、样衣和立裁，限该比赛场景。"
+        },
+        {
+          "label": "铸件模样型芯头基本尺寸 JB/T 5106—2025",
+          "href": "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=39DF311C1A97B00FE06397BE0A0A304D",
+          "note": "全国标准平台所列现行推荐性机械行业标准目录。仅核对象、编号与状态，题设芯盒按模拟图样判。"
+        }
+      ]
+    },
+    {
+      "id": "pay-statistics",
+      "title": "薪酬统计口径",
+      "links": [
+        {
+          "label": "国家统计局 2025 年城镇单位就业工资公报",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表七是行业门类与岗位大类汇总，制造业同一分组没有两个固定职业数字。"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "四周纸面作品",
+    "title": "四周做一套版房样卷或工装验收卷",
+    "summary": "原件在出处免费访问。用纸和只读在线资料完成，不碰设备或商业图样，题设参数均可注明由自己设置。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "织物与服装制版工",
+        "badge": "甲线",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周 · 款式拆片图",
+            "deliverable": "读富怡流程制版部分。选一个自行画出的简款，草拟衣片关系图，验收是每片有名称、丝缕和配边指向。"
+          },
+          {
+            "weekLabel": "第2周 · 尺码档核对",
+            "deliverable": "从富怡放码工作流抽三个尺码做差量表。验收是每一尺码的关联系统可从母版追到版片。"
+          },
+          {
+            "weekLabel": "第3周 · 排料交换卡",
+            "deliverable": "回厂商流程核算料、排料与面料条件，画两份不同布幅方案，验收是注明启用幅宽、留边和未使用部分。"
+          },
+          {
+            "weekLabel": "第4周 · 试制改版包",
+            "deliverable": "对照服装制版标准的职业名称与富怡流程，给两条模拟试穿反馈写定位和改动原因。验收需旧新版本、下游接收岗位及仍需复验的地方。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "金属与塑料模样制作工",
+        "badge": "乙线",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周 · 工装对象查证",
+            "deliverable": "从 O*NET 任务表查铸造模样、芯盒与型板，再到官方平台查 JB/T 5106—2025 的题名与状态。画物件关系，注明国内登记只核型芯头对象，纸面尺寸自行设定。"
+          },
+          {
+            "weekLabel": "第2周 · 量测夹具草图",
+            "deliverable": "读 Fusion Measure 说明，用纸画几何对象和三个距离，验收分开图样距离、实际量测栏和基准。"
+          },
+          {
+            "weekLabel": "第3周 · 公差核验登记",
+            "deliverable": "用国家标准登记页查标题和状态，另设三个不同的题面允差，记录偏差、单位和边界。所有题面数必须注明来源为设定。"
+          },
+          {
+            "weekLabel": "第4周 · 试制交接报告",
+            "deliverable": "回 O*NET 的加工、装配和修配任务为纸面工装做两版记录。验收是实物编号、原图、批准时点、复验项和接收者可一一关联。"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,602 @@
+{
+  "pairId": "data-entry-keyers-vs-word-processors-and-typists",
+  "locale": "en",
+  "title": "Data Entry Keyers vs. Word Processors and Typists: Verify Fields or Shape Documents?",
+  "shortTitle": "Data Entry Keyers vs. Word Processors and Typists",
+  "description": "Compare US data entry and word-processing work, training, pay and review.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A training packet contains three invented household rows. One person's age is unclear; another person's birthplace is blank. A data entry keyer preserves the individual fields and flags the gaps for verification. A word processor or typist might instead prepare a readable cover note explaining what the simulated packet contains and what remains unresolved. The same source can support both activities, but neither worker may invent missing facts or present this exercise as an official record.\n\nChoose data entry when you enjoy checking individual values against source material, retaining exceptions and maintaining consistent records. Consider word processing and typing when you prefer shaping text, applying document conventions and making revisions understandable to a reader. Both need accuracy, keyboard skills and discretion; the difference is whether the primary deliverable is a structured record or a usable document. A real posting can combine duties, so ask the employer to show how work is reviewed.\n",
+    "roleA": {
+      "badgeTitle": "Data entry keyer",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Data entry clerk, data entry operator",
+      "keywords": "Fields, source, verification, exception"
+    },
+    "roleB": {
+      "badgeTitle": "Word processor or typist",
+      "riasecLabel": "Holland CRA",
+      "aliases": "Word processor, typist",
+      "keywords": "Documents, formatting, revision, review"
+    },
+    "interviewBoundaryTitle": "What can be verified?",
+    "interviewBoundaryQuestions": [
+      "Who verifies uncertain source fields?",
+      "Who approves substantive document changes?"
+    ],
+    "riasecBoundaryNote": "Three-letter labels order six occupational scores; O*NET separately publishes short codes CR and C. Word-processing Artistic and Social scores are close; interest is not qualification."
+  },
+  "topology": {
+    "title": "One practice packet, two outputs",
+    "summary": "The historical sample supplies field names; all practice rows are simulated.",
+    "ariaLabel": "Records and documents",
+    "leftZoneTitle": "Data entry",
+    "leftSteps": [
+      {
+        "title": "Capture",
+        "detail": "Preserve each name, relationship, age and birthplace."
+      },
+      {
+        "title": "Flag",
+        "detail": "Mark uncertain and missing values."
+      },
+      {
+        "title": "Verify",
+        "detail": "Ask an authorized source before finalizing."
+      }
+    ],
+    "centerZoneTitle": "Shared source",
+    "upperBridge": {
+      "title": "Simulated rows",
+      "line1": "Three rows; Morgan’s age is uncertain.",
+      "line2": "Taylor’s birthplace is blank."
+    },
+    "lowerBridge": {
+      "title": "Boundary",
+      "line1": "Citizenship is absent for all rows.",
+      "line2": "No official transcript is authorized."
+    },
+    "rightZoneTitle": "Word processing",
+    "rightSteps": [
+      {
+        "title": "Explain",
+        "detail": "Identify the packet as simulated."
+      },
+      {
+        "title": "Organize",
+        "detail": "Give the cover note a clear title."
+      },
+      {
+        "title": "Review",
+        "detail": "Ask an authorized editor to review."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare records and documents",
+    "summary": "Both require accuracy; their deliverables and review differ.",
+    "roleAColumn": "Data entry",
+    "roleBColumn": "Word processing",
+    "expandButtonLabel": "Show 3 more rows: real work cost, entry and boundary",
+    "collapseButtonLabel": "Hide 3 rows: real work cost, entry and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main output",
+        "roleA": "A structured record checked against authorized sources.",
+        "roleB": "A readable document prepared and revised from supplied material.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "Which source values need verification?",
+        "roleB": "Who is the reader and which draft is approved?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Keyboard, data application and exception queue.",
+        "roleB": "Word processor, templates, formatting and revision tools.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Quality check",
+        "roleA": "Match each field to its record; flag conflicts.",
+        "roleB": "Check organization, wording, formatting and source fidelity.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Employers and cycle",
+        "roleA": "O*NET lists professional and technical services and administrative support; records move through verification.",
+        "roleB": "O*NET lists government and education; documents move through draft and review cycles.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Real work cost",
+        "roleA": "Repetitive screen work and pressure to maintain accuracy.",
+        "roleB": "Interruptions, formatting changes and conflicting versions.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Entry and transfer",
+        "roleA": "BLS describes high school or equivalent and short-term on-the-job training as typical; learn source and privacy rules.",
+        "roleB": "BLS describes high school or equivalent and short-term on-the-job training as typical; learn the employer’s templates and editorial process.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "Never infer an unknown or access a record without authority.",
+        "roleB": "Formatting a document does not authorize changes to underlying facts.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One unclear age and one blank birthplace",
+    "summary": "A Census Bureau historical sample shows fields; all three practice rows are invented.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "Morgan’s age may be 27 or 29; Taylor’s birthplace is blank. Citizenship is not supplied.",
+    "triggerCaveat": "This practice does not create, alter or submit an official record.",
+    "rows": [
+      {
+        "stage": "Records",
+        "roleLabel": "Data entry keyer",
+        "tone": "roleA",
+        "verifiedFacts": "Three invented rows include an unclear age and blank birthplace.",
+        "openGaps": "Neither value is verified.",
+        "actionAndApproval": "Preserve unresolved status and ask an authorized source to verify before any real record is finalized."
+      },
+      {
+        "stage": "Document",
+        "roleLabel": "Word processor or typist",
+        "tone": "roleB",
+        "verifiedFacts": "A cover note can describe a simulated packet and two gaps.",
+        "openGaps": "The unknown values cannot be filled from the case.",
+        "actionAndApproval": "Request an authorized editorial review; Sam approves the paper exercise only."
+      }
+    ],
+    "recoveryAcceptanceTitle": "No guessing or official claim",
+    "recoveryAcceptanceCriteria": "The notes state both unknowns and source limits; any real record requires authorized verification and any document follows its organization’s approval process. This exercise authorizes no real activity.",
+    "defenseLayerNote": "Writers correct their own practice notes; no contact, publication or submission is authorized."
+  },
+  "payAndCerts": {
+    "title": "Pay, learning and business scope",
+    "summary": "Compare employee wage rates and actual paid time.",
+    "salaryHeading": "May 2025 national employee wages",
+    "salaryBody": "May 2025 national OEWS employee wage rates for data entry keyers at the 10th, 25th, 50th, 75th and 90th percentiles were $31,200, $35,760, $41,340, $48,410 and $58,790. For word processors and typists the corresponding figures were $36,810, $40,800, $49,280, $57,670 and $65,150. The word-processing median exceeds the data-entry median by $7,940, while the data-entry 75th percentile exceeds the word-processing 25th percentile: there is meaningful overlap. These are national distributions of wage-and-salary employees, not matched openings or promised starting pay. Annualized hourly wages use 2,080 hours; actual earnings depend on paid hours. OEWS excludes self-employed earnings, overtime pay, shift differentials and employer benefits; some commissions and production bonuses are included.\n\nTraining affects the money available while learning. An employer may pay a new worker while teaching its records procedures or document templates; a person may instead pay for a course before finding work. The appropriate program, price, schedule and hiring criteria vary. Ask what portion of practice and onboarding is paid, whether a worker must supply a computer or software, what supervision is available and how advancement decisions are made. A certificate can show coursework without guaranteeing a job or authority to access private records.\n\nFor an invented five-year comparison, one person earns $32,000 annually during paid training and afterward: five years total $160,000 before tax. Another spends $4,000 on a first-year course, earns $20,000 in that year and $36,000 in each of four subsequent years: $164,000 in wages minus $4,000 tuition also equals $160,000. Assume no loan, interest, wage changes, benefits or overtime. These numbers illustrate cash flow, not typical wages or returns. Compare written same-city offers at similar levels using guaranteed hourly base times paid hours and weeks, or stated salary; list benefits, variable hours, course fees and equipment separately.",
+    "certs": [
+      {
+        "name": "Microsoft Office Specialist: Excel Associate",
+        "officialScope": "Microsoft describes a credential for Excel worksheets and workbooks, which can be relevant to spreadsheet-based data tasks.",
+        "workplaceBoundary": "This product credential is not an occupational license or authorization to access data.",
+        "verificationTips": "Ask whether the actual job uses Excel and values the certification before paying.",
+        "officialLinks": [
+          {
+            "label": "Microsoft Excel Associate",
+            "href": "https://learn.microsoft.com/en-us/credentials/certifications/mos-excel-associate-m365-apps/"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft Office Specialist: Word Associate",
+        "officialScope": "Microsoft describes a credential in creating and editing Word documents.",
+        "workplaceBoundary": "It is product-specific, not an occupational license or approval to change factual source content.",
+        "verificationTips": "Compare employer software requirements with exam skills and cost.",
+        "officialLinks": [
+          {
+            "label": "Microsoft Word Associate",
+            "href": "https://learn.microsoft.com/en-us/credentials/certifications/mos-word-associate-m365-apps/"
+          }
+        ]
+      },
+      {
+        "name": "California and New York business structures",
+        "officialScope": "California and New York describe formation of LLCs for people choosing that business structure.",
+        "workplaceBoundary": "Entity formation is not a universal personal license for either occupation.",
+        "verificationTips": "Verify the actual business, location and current rules.",
+        "officialLinks": [
+          {
+            "label": "California entity types",
+            "href": "https://www.sos.ca.gov/business-programs/business-entities/starting-business/types"
+          },
+          {
+            "label": "New York LLC formation",
+            "href": "https://dos.ny.gov/forming-limited-liability-company-new-york"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask before joining",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Records",
+        "question": "Who verifies a missing or contradictory field?"
+      },
+      {
+        "label": "Documents",
+        "question": "Who approves substantive changes and the final version?"
+      },
+      {
+        "label": "Pay",
+        "question": "Which hours and training are guaranteed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore records and document review",
+    "summary": "Use public sources and invented material only.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Data entry keyer",
+        "badge": "Records",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET data-entry task list. Make a three-row map linking three distinct tasks to the input, expected output and a verification question. Accept it when each task comes from the source and the question is clearly your own. Public source: https://www.onetonline.org/link/details/43-9021.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the Census sample transcript on printed page 10 / PDF page 16. Design a blank simulated field dictionary with name, relationship, age and birthplace plus an exception status. Accept when every field can be traced to the sample or is clearly your own training label; leave citizenship unfilled and make no official form. Public source: https://www.census.gov/content/dam/Census/library/publications/2000/dir/pol_00-asi.pdf#page=16"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the 2022 GPO Standard Form 1, page 1, and use its requisition, quantity and paper fields as a field model. Create an invented three-row exception log: one missing quantity, one conflicting quantity and one blank stock field. Accept when every row includes a source-field label, unresolved status and a specific verification question; do not submit or fill in an official form. Public source: https://www.gpo.gov/docs/default-source/forms-standards-pdf-files/formsf1-rev.pdf#page=1"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the U.S. Census Bureau's confidentiality FAQ and O*NET data-entry task list. Build an invented three-entry source-to-field verification log with one match, one mismatch and one missing field, plus a separate access question for the authorized reviewer. Accept when every entry identifies its simulated source, recorded value and status; distinguish the Census rule from another employer's policy and use no private responses. Public source: https://www.census.gov/help/topics/faq.will-my-response-be-confidential.html"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Word processor or typist",
+        "badge": "Documents",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET word-processing task list. Make a separate three-row map linking document preparation, formatting and revision activities to a deliverable and an approval question. Accept it when the rows describe distinct activities and do not assert editorial authority. Public source: https://www.onetonline.org/link/details/43-9022.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the plainlanguage.gov guidance on organizing information. Produce a one-page outline for an invented office note with a purpose, headings and a review request. Accept when the outline reflects a stated reader and purpose and includes no real person's data. Public source: https://digital.gov/guides/plain-language/principles"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the U.S. government's plain-language guidance on headings. Draft three headings for an invented office instruction and write a one-sentence explanation of how each helps a reader find information. Accept when the headings describe three different sections and no policy is invented. Public source: https://digital.gov/guides/plain-language/design"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read Digital.gov's content-design guidance. Produce before-and-after versions of an invented office note: replace two vague headings with descriptive ones and preserve the same simulated facts. Add a revision log with two changes and an authorized editor review request. Accept when both versions and both changes are visible and no factual assertion or policy is added. Public source: https://digital.gov/guides/plain-language/design"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the review process",
+    "summary": "A data entry assignment can involve opening an authorized source, entering information into a designated system and comparing fields to the original. A value that is absent or contradictory belongs in an exception workflow rather than an invented answer. Depending on the employer, the keyer might code, classify, verify or correct data under instructions. The worker's judgment lies in recognizing discrepancies and getting them resolved through an authorized channel, not deciding what a record ought to say.\n\nA word processor or typist can prepare correspondence, reports, tables or other documents from supplied material. Formatting, spelling, page organization, changes and version control affect whether a reader can use the result. Some roles involve transcription or revising a draft from a supervisor's instructions; others include organizing documents or checking completed work. The job does not automatically confer editorial authority to change facts. Ask whose approval is required for substantive edits and which style or accessibility standards apply.\n\nThe tools overlap: a computer, keyboard, word processor, spreadsheet or records system may be present in either role. The quality checks differ. A records reviewer may compare each field and source row, checking that no digit has moved to the wrong person. A document reviewer may check headings, paragraph order, formatting and whether a draft accurately expresses the source. In both cases, speed that conceals an unresolved conflict can create expensive rework.\n\nFor a data entry role, ask what the source looks like, what fields are mandatory, what happens when a value is missing and whether the worker may view sensitive information. Ask how training time and accuracy are measured, whether daily work is repetitive and how corrections are attributed. A productivity target means little without knowing the complexity of the inputs and how often an employee must stop for clarification.\n\nFor a document role, ask which document types recur, how changes are marked, which templates are approved and who decides factual or legal wording. A beautifully formatted page can still be wrong if it uses an outdated draft. Work can be interrupted by urgent requests and inconsistent source files. Ask how the team distinguishes the approved version from a draft and whether accessibility or confidentiality checks are part of the job.\n\nThe six occupational interest scores put Conventional, Realistic and Investigative first for data entry, shown as Holland CRI. For word processors and typists they order Conventional, Realistic and Artistic as Holland CRA. The latter's artistic and social scores are close, so a small difference should not be treated as a firm personality boundary. O*NET separately publishes short codes CR and C for these occupations. Interest labels describe broad activity patterns; they cannot establish that an individual is qualified, accurate or comfortable with a particular workplace.\n\nA table organizes information by record and field. Its quality depends on a defensible relationship between each value and its source. An unresolved age can be retained as an unresolved field with a note about the competing readings. A blank birthplace remains blank or is marked unknown according to the local procedure. The worker should not infer citizenship from a birthplace or relationship.\n\nA cover note organizes an explanation for a reader. It can identify a simulated practice packet, describe the fields present and request review of the two gaps. It should not imply that the packet is an official transcript, assert that the unknown values have been checked, or omit the unresolved information merely to make the prose smoother. A title and logical paragraphing help a reviewer understand what the note does and does not establish.\n\nThe Census Bureau's historical Age Search Information booklet includes a sample of an official census transcript on printed page 10, PDF page 16. It shows columns for name, relationship, age, place of birth and citizenship, and warns that alteration voids the transcript. The following exercise borrows only the idea of fields from that sample. The people and rows are invented; the exercise cannot create or alter a Census record, request an official transcript or authorize contact with anyone.\n\nThe distinction also matters during corrections. A data entry correction should preserve whatever trace the organization requires, including the source of a verified value and who authorized the change. A document correction may need a change mark or new version, followed by a review of headings, cross-references and the final text. Neither workflow is universal: the actual employer's retention, privacy and approval procedures govern a real assignment.\n\nBoth jobs may involve prolonged screen work, repeated hand movements and deadlines. OSHA's computer-workstation guidance discusses arranging work processes and changing tasks to reduce prolonged static work. The right setup depends on the person, task and employer. Ask how workers report discomfort, whether equipment can be adjusted and how workflow permits task variation. A public guide is not an individualized medical diagnosis or a guarantee that a particular adjustment will fit everyone.\n\nPrivacy can shape the working day as much as typing speed. A real employer may restrict which records can be opened, copied, retained or discussed. Ask how access is assigned and how a questionable field is escalated. Do not bring private customer records to a portfolio or paste them into unapproved software. For a paper exercise, invented examples are enough to demonstrate how you distinguish known values from unknown ones.\n\nCalifornia's Secretary of State explains the formation of an LLC for people choosing that business structure. New York's Department of State likewise describes how to form a New York LLC. These examples concern business entities; they do not establish that every employee in either occupation needs an occupational license or that an LLC is the only way to offer services. A prospective independent contractor must check the actual structure, locality, tax obligations and services using current official sources. Entity formation is separate from an employer's software training or confidentiality rules.\n\nAsk a hiring manager to describe a routine assignment from receipt through review. For data entry, which source is authoritative, who investigates a conflict and how is a correction documented? For word processing, which version is current, who approves changes to meaning and how does the team check the final file? A concrete example can reveal whether the role is mostly independent production, collaborative revision or a mix.\n\nAsk how performance is assessed. An employer may track quantity, accuracy, turnaround or a combination. Find out whether difficult or incomplete source documents are counted differently and whether training is included in the target. A small error rate can still matter greatly when a record is used for a consequential decision; a reasonable workflow makes it possible to stop and ask instead of quietly guessing.\n\nFinally compare the conditions of the actual offers: guaranteed hours, wage basis, paid training, tools, commuting or remote-work rules, privacy controls, scheduling and opportunities for different responsibilities. The national wage median can provide context but cannot determine whether an individual job is fair. Read the written terms and verify any uncertainty with the employer before accepting.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who verifies a source or approves a document revision?"
+    ],
+    "crossTrackNote": "The exercise does not create an official record.",
+    "offlinePrintHint": "Bring questions to an employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Field verification",
+        "summary": "Preserve a conflict as unresolved.",
+        "interviewQuestions": [
+          "Who confirms the value?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Document organization",
+        "summary": "Use clear headings and a reviewable draft.",
+        "interviewQuestions": [
+          "Who approves meaning?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Exception tracking",
+        "summary": "Link an issue to the correct source row.",
+        "interviewQuestions": [
+          "How is correction logged?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Revision control",
+        "summary": "Distinguish draft and approved text.",
+        "interviewQuestions": [
+          "Who releases the final version?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Screen work",
+        "summary": "Ask about task variation.",
+        "interviewQuestions": [
+          "How are concerns reported?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Revision pressure",
+        "summary": "Ask about deadlines and competing drafts.",
+        "interviewQuestions": [
+          "How are priorities set?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Privacy",
+        "summary": "Ask about source access and retention.",
+        "interviewQuestions": [
+          "Who may view records?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Review",
+        "summary": "Ask how feedback is incorporated.",
+        "interviewQuestions": [
+          "Who signs off?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a record and a cover note",
+    "summary": "Choose a track and write to Sam.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "Census historical sample",
+        "href": "https://www.census.gov/content/dam/Census/library/publications/2000/dir/pol_00-asi.pdf#page=16",
+        "note": "Printed page 10 / PDF page 16, sample transcript fields and alteration warning."
+      },
+      {
+        "label": "Data entry tasks",
+        "href": "https://www.onetonline.org/link/details/43-9021.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Word processor tasks",
+        "href": "https://www.onetonline.org/link/details/43-9022.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "Avery Chen | head | age 31 | born Ohio; Morgan Reed | sibling | age unclear, possibly 27 or 29 | born Texas; Taylor Diaz | child | age 8 | birthplace blank. Citizenship is absent for all three. The training lead Sam approves this paper exercise; each writer corrects their own note. No official record, contact, publication or submission is authorized.",
+    "taskA": {
+      "title": "Track A · Structured fields",
+      "instruction": "Lay out all three invented names, relationships, ages and birthplaces as structured fields. Mark the uncertain and blank values unresolved; ask who can verify them before finalizing. Do not supply citizenship."
+    },
+    "taskB": {
+      "title": "Track B · Cover note",
+      "instruction": "Draft a short cover note with a title that describes the simulated source and both unresolved values. Request review by an authorized editor; do not fill the gaps or claim official transcript status."
+    },
+    "rubricTitle": "Review your paper note",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common and selected-track checks.",
+    "rubricItems": [
+      "Common: Address Sam; cite the Census sample and chosen O*NET task; count three rows; identify Morgan’s unclear age and Taylor’s missing birthplace without guessing or claiming official status.",
+      "Common: Sam approves the paper exercise and the writer corrects the note; no official record, contact, publication or submission is authorized.",
+      "Track A: Preserve all four fields for each of three rows, flag age and birthplace as unresolved, ask who can verify and invent no citizenship.",
+      "Track B: Provide a titled readable simulated cover note, identify both gaps and request authorized editorial review without filling missing values."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Sam, the Census sample uses name, relationship, age and birthplace columns; O*NET describes checking data for errors. My simulated fields are Avery Chen | head | 31 | Ohio; Morgan Reed | sibling | age unresolved, 27 or 29 | Texas; Taylor Diaz | child | 8 | birthplace unresolved. There are three rows. I cannot guess Morgan's age or Taylor's birthplace, and no citizenship was supplied. Who can verify both values before finalizing? You approve this paper exercise and I correct my note; it is not an official transcript. No contact, publication or submission is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Sam, **Simulated Practice Packet — Review Note**: This invented three-row packet follows field ideas from the Census sample. Morgan's age is unclear between 27 and 29, and Taylor's birthplace is missing; neither can be guessed. O*NET describes preparing and revising documents in the word-processing occupation. Please have an authorized editor review this note before use. You approve the paper exercise and I correct my note. This is not an official transcript and authorizes no official-record action. No contact, publication or submission is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Data Entry Keyers",
+        "href": "/en/career/jobs/data-entry-keyers"
+      },
+      {
+        "label": "Word Processors and Typists",
+        "href": "/en/career/jobs/word-processors-and-typists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "May 2025 OEWS employee medians were $41,340 for data entry and $49,280 for word processors and typists, a $7,940 difference. The distributions overlap and do not predict an individual offer."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting wages?",
+      "answer": "No. These are percentiles of national employee wage rates, not guaranteed starting pay. Ask about paid training, hours and the actual entry rate."
+    },
+    {
+      "id": "3",
+      "question": "Do OEWS wages include overtime and self-employment?",
+      "answer": "OEWS excludes overtime pay, shift differentials, employer benefits and self-employed earnings, though some commissions and production bonuses are included. Compare benefits and variable pay separately."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare pay and advancement?",
+      "answer": "Compare similar-level offers in the same city using guaranteed hourly base times paid hours and weeks or written salary; separate fixed base from any conditional bonus or variable hours and list benefits and training costs separately. Ask how grades and experience affect pay, and whether a data-entry job offers supervised verification rather than only mechanical copying, or a document job includes revision review rather than only repetitive formatting. Do not assume those duties guarantee a higher wage."
+    },
+    {
+      "id": "5",
+      "question": "Can I use the sample to create a Census transcript?",
+      "answer": "No. The historical Census example is an official-record sample; the exercise rows are invented and do not authorize creating, altering, submitting or claiming an official record."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace either role in 2026?",
+      "answer": "Microsoft documents asking Copilot in Word chat to summarize the open document; access depends on the license and organization settings. A typist might use a permitted practice document to inspect a summary, then compare every needed detail with the source. It can omit or invent information, so an authorized person reviews the result and protects private records. A generated summary cannot establish an unknown age or birthplace or authorize changes to an official record."
+    },
+    {
+      "id": "7",
+      "question": "Do both roles require a state occupational license?",
+      "answer": "The California and New York examples concern formation of a chosen business entity, not a universal employee license. Check the actual business, employer and location."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "sources",
+      "title": "Occupational, federal and state sources",
+      "links": [
+        {
+          "label": "Data entry tasks",
+          "href": "https://www.onetonline.org/link/details/43-9021.00"
+        },
+        {
+          "label": "Word processor tasks",
+          "href": "https://www.onetonline.org/link/details/43-9022.00"
+        },
+        {
+          "label": "Census sample transcript",
+          "href": "https://www.census.gov/content/dam/Census/library/publications/2000/dir/pol_00-asi.pdf#page=16"
+        },
+        {
+          "label": "GPO SF-1 requisition",
+          "href": "https://www.gpo.gov/docs/default-source/forms-standards-pdf-files/formsf1-rev.pdf#page=1"
+        },
+        {
+          "label": "Census confidentiality FAQ",
+          "href": "https://www.census.gov/help/topics/faq.will-my-response-be-confidential.html"
+        },
+        {
+          "label": "Digital.gov plain-language principles",
+          "href": "https://digital.gov/guides/plain-language/principles"
+        },
+        {
+          "label": "Digital.gov content design",
+          "href": "https://digital.gov/guides/plain-language/design"
+        },
+        {
+          "label": "OSHA work process",
+          "href": "https://www.osha.gov/etools/computer-workstations/work-process"
+        },
+        {
+          "label": "California business types",
+          "href": "https://www.sos.ca.gov/business-programs/business-entities/starting-business/types"
+        },
+        {
+          "label": "New York LLC formation",
+          "href": "https://dos.ny.gov/forming-limited-liability-company-new-york"
+        },
+        {
+          "label": "BLS typical education and training",
+          "href": "https://www.bls.gov/ooh/about/data-for-occupations-not-covered-in-detail.htm"
+        },
+        {
+          "label": "Microsoft Excel Associate",
+          "href": "https://learn.microsoft.com/en-us/credentials/certifications/mos-excel-associate-m365-apps/"
+        },
+        {
+          "label": "Microsoft Word Associate",
+          "href": "https://learn.microsoft.com/en-us/credentials/certifications/mos-word-associate-m365-apps/"
+        },
+        {
+          "label": "Data entry wages",
+          "href": "https://www.onetonline.org/link/localwages/43-9021.00"
+        },
+        {
+          "label": "Word processor wages",
+          "href": "https://www.onetonline.org/link/localwages/43-9022.00"
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "Microsoft Copilot in Word: document chat",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

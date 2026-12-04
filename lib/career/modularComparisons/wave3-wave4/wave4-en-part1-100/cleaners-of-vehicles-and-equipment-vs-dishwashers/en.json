@@ -1,0 +1,586 @@
+{
+  "pairId": "cleaners-of-vehicles-and-equipment-vs-dishwashers",
+  "locale": "en",
+  "title": "Vehicle Cleaners vs. Dishwashers: Choose a Wash Bay or a Kitchen Station?",
+  "shortTitle": "Vehicle Cleaners vs. Dishwashers",
+  "description": "Compare vehicle cleaning and dishwashing tasks, paid hours, training and workplace handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At a fleet wash bay, water has pooled near a drain and the worker cannot tell where it leads. In a restaurant dish room, a worker reports irritated skin after using an unidentified product. Both jobs involve cleaning, but the objects, pace and people relying on the result differ. In either setting, a clear handoff starts with what was observed and what still needs an answer.\n\nCleaners of vehicles and equipment wash or clean vehicles, machinery and related surfaces using tools such as brushes, cloths, water and cleaning agents. Dishwashers clean dishes, cookware, utensils and sometimes kitchen areas. A vehicle cleaner may work at a car wash, dealership, fleet facility or another operation; a dishwasher may work in a restaurant, institution or other food-service setting. The particular employer determines the equipment, schedule, training and procedures.\n\nFermatMind ranks the occupational interest vectors as Holland RCI for vehicle cleaners and Holland RCS for dishwashers. O*NET separately publishes RC for each occupation. These patterns describe interests, not safety training or authorization to operate equipment.\n",
+    "roleA": {
+      "badgeTitle": "Vehicle and equipment cleaner",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Vehicle cleaner, fleet washer, detailer",
+      "keywords": "Vehicle, wash, surface, handoff"
+    },
+    "roleB": {
+      "badgeTitle": "Dishwasher",
+      "riasecLabel": "Holland RCS",
+      "aliases": "Dishwasher, dish room worker, kitchen steward",
+      "keywords": "Utensils, kitchen, dishes, workflow"
+    },
+    "interviewBoundaryTitle": "What does the job include?",
+    "interviewBoundaryQuestions": [
+      "Who provides product and equipment instruction?",
+      "How are staffing and breaks handled during busy shifts?"
+    ],
+    "riasecBoundaryNote": "FermatMind vector rankings and O*NET interest codes describe interests, not qualifications."
+  },
+  "topology": {
+    "title": "One food-service truck, two work stages",
+    "summary": "In a simulated mobile food-service operation, one truck has an exterior wash request and reusable kitchen utensils to prepare.",
+    "ariaLabel": "Mobile food-service truck handoff",
+    "leftZoneTitle": "Vehicle cleaner",
+    "leftSteps": [
+      {
+        "title": "Receive",
+        "detail": "Identify the truck and exterior wash request."
+      },
+      {
+        "title": "Record",
+        "detail": "Report pooled water and the unknown drain procedure."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Give the dishwasher and lead the truck status and open issue."
+      }
+    ],
+    "centerZoneTitle": "Shared truck",
+    "upperBridge": {
+      "title": "Handoff",
+      "line1": "The dishwasher receives the vehicle-status note for the same truck.",
+      "line2": "An exterior report does not establish utensil cleanliness."
+    },
+    "lowerBridge": {
+      "title": "Acceptance",
+      "line1": "The leads apply site procedures to unresolved issues and check their assigned work.",
+      "line2": "Only the responsible operation can release the truck for service."
+    },
+    "rightZoneTitle": "Dishwasher",
+    "rightSteps": [
+      {
+        "title": "Receive",
+        "detail": "Read the vehicle status and kitchen utensil request."
+      },
+      {
+        "title": "Record",
+        "detail": "Report a product concern without diagnosing its cause."
+      },
+      {
+        "title": "Return",
+        "detail": "Send utensil status and unresolved questions to the lead."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare a shift",
+    "summary": "Both roles reward reliability and attention to the next person in the workflow. A vehicle may need a customer-facing finish; a kitchen needs clean utensils available for service. An employer may combine cleaning with customer interaction, stocking, moving vehicles or kitchen support, but those duties are not identical in every job. Ask how work is assigned, who checks the result and what happens when the normal process cannot be followed.",
+    "roleAColumn": "Vehicle and equipment cleaner",
+    "roleBColumn": "Dishwasher",
+    "expandButtonLabel": "Show 3 more rows: work cost, entry and authority",
+    "collapseButtonLabel": "Hide 3 rows: work cost, entry and authority",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main object",
+        "roleA": "Vehicles, equipment or selected parts and surfaces.",
+        "roleB": "Dishes, utensils, pots, pans and food-service equipment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Finished work",
+        "roleA": "A vehicle or item cleaned according to the employer's process and customer request.",
+        "roleB": "Clean items returned to the next stage of the kitchen workflow.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Brushes, cloths, hoses, vacuums or a wash system, depending on the job.",
+        "roleB": "A sink or dishwasher, racks, brushes and tools supplied by the kitchen.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "People",
+        "roleA": "Customers, detailers, fleet staff and a wash-bay lead.",
+        "roleB": "Cooks, servers, dish-room coworkers and a kitchen lead.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Common interruption",
+        "roleA": "A vehicle arrives with an unexpected condition or a wash area needs attention.",
+        "roleB": "A rush returns many items at once or a piece of equipment needs attention.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Wet surfaces, repetitive motion, bending and potentially outdoor conditions require attention.",
+        "roleB": "Standing, repetitive handling, wet floors, hot items and busy service periods require attention.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Starting point",
+        "roleA": "Ask what paid instruction covers products, equipment and safe vehicle handling.",
+        "roleB": "Ask what paid instruction covers dish flow, chemicals, equipment and safe handling.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Authority",
+        "roleA": "A worker's title does not grant permission to change drainage or operate unfamiliar equipment.",
+        "roleB": "A paper exercise does not authorize handling an unknown chemical or changing a kitchen procedure.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Preparing one mobile food-service truck",
+    "summary": "A simulated mobile meal operation is preparing one food-service truck. A vehicle cleaner has an exterior wash request; a dishwasher is assigned the reusable utensils for that truck’s kitchen. A wash-bay note reports pooled water near a drain, and the kitchen separately reports irritation after an unidentified dishwashing product. The reports do not establish a discharge, diagnosis or causal connection.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "The cleaner gives the dishwasher a paper status note for the same truck and flags the drainage question to the wash lead. The dishwasher reads that note, records the utensil status and reports the product concern to the kitchen lead. The two roles handle different objects and cannot certify each other’s work.",
+    "triggerCaveat": "No actual washing, product handling, cleanup, diagnosis, drain operation or vehicle release is authorized.",
+    "rows": [
+      {
+        "stage": "Exterior handoff",
+        "roleLabel": "Vehicle cleaner",
+        "tone": "roleA",
+        "verifiedFacts": "A wash request exists and water was reported pooling near a drain.",
+        "openGaps": "Drain destination, water contents and the site procedure are unknown.",
+        "actionAndApproval": "Send the dishwasher and wash lead the truck status and keep the drainage issue open."
+      },
+      {
+        "stage": "Kitchen handoff",
+        "roleLabel": "Dishwasher",
+        "tone": "roleB",
+        "verifiedFacts": "The dishwasher receives the same truck’s status and a report of skin irritation after an unknown product.",
+        "openGaps": "Product identity, medical facts and workplace procedure are unknown.",
+        "actionAndApproval": "Record utensil status and route the concern to the kitchen lead without diagnosis."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Conditions before return to service",
+    "recoveryAcceptanceCriteria": "The responsible wash and kitchen leads must resolve reported concerns under their actual site procedures and check their own assigned work. The operation’s authorized lead determines whether the exterior and utensils meet its requirements before releasing the truck; the paper notes alone do not establish cleanliness, safety, compliance or readiness.",
+    "defenseLayerNote": "EPA describes municipal washwater concerns; the CDC/NIOSH training example describes potential irritation from dishwashing products. Neither source determines this simulated workplace’s actual conditions."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and state examples",
+    "summary": "Compare actual paid hours and the specific rules for each activity.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual wages at the 10th, 25th, median, 75th and 90th percentiles are $27,380, $30,420, $35,830, $41,040 and $47,610 for cleaners of vehicles and equipment. For dishwashers, the corresponding amounts are $26,200, $29,690, $34,810, $37,440 and $42,860. The vehicle-cleaner median is $1,020 higher, while the dishwasher 90th percentile exceeds the vehicle-cleaner 75th percentile. These overlapping distributions do not predict a particular offer.\n\nOEWS measures employee wages and excludes self-employed earnings, overtime, shift differentials and nonproduction bonuses, while including tips and certain production bonuses and commissions. An hourly rate and expected paid hours can matter more to a personal budget than a small difference in national medians. Ask whether hours are guaranteed, how tips or bonuses are handled, whether weekends or evenings are expected and what benefits are available. Do not assume a national annual estimate means a particular employer offers full-time work.\n\nFor the first five years, multiply the offered base rate by realistic paid hours, then subtract any net course costs, fees and borrowing costs. List commuting, uniforms, taxes and health coverage separately. Compare a paid training shift with unpaid preparation and model a second scenario with fewer hours or a delayed start. College or an apprenticeship should be included only if it is part of your actual plan; neither national wage table guarantees a course, job or promotion. For illustration, five paid years at $32,000 less $1,000 in fees gives $159,000 gross wages less fees. Four paid years at $35,000 after one unpaid year, less $2,000 in fees, gives $138,000 on that limited basis. These invented figures exclude taxes, benefits, living costs and wage changes; they are not after-tax income or offers.",
+    "certs": [
+      {
+        "name": "California car-washing business registration",
+        "officialScope": "In California, the Department of Industrial Relations describes registration for covered car-washing and polishing businesses and lists exceptions, including certain vehicle dealers, rental agencies and specified automated or self-service operations. This is a business registration example; it is not a universal personal license for each employee. Someone considering opening a business should check its exact activities, current registration conditions and any local wastewater requirements with the responsible authorities.",
+        "workplaceBoundary": "Registration applies to covered businesses and exceptions, not automatically to each employee.",
+        "verificationTips": "Describe the actual business and ask the state about current registration requirements.",
+        "officialLinks": [
+          {
+            "label": "California car wash registration",
+            "href": "https://dir.ca.gov/dlse/Car_Wash_Polishing.htm"
+          }
+        ]
+      },
+      {
+        "name": "Washington food-worker card",
+        "officialScope": "Washington's Department of Health says people working with food equipment or utensils fall within its food-worker guidance. Washington's food-worker-card rules define covered workers, generally require a card within 14 calendar days of starting at a food-service establishment, and describe exceptions and employer training before food handling when a worker lacks a valid card. Check the actual establishment, duties and current rules with the local health department. This example is an individual food-worker requirement in Washington, not the same kind of requirement as California's business registration.",
+        "workplaceBoundary": "Coverage depends on the establishment, duties and rule exceptions.",
+        "verificationTips": "Confirm the actual role, timing and employer training with the local health department.",
+        "officialLinks": [
+          {
+            "label": "Washington food worker definitions",
+            "href": "https://app.leg.wa.gov/wac/default.aspx?cite=246-217-010"
+          },
+          {
+            "label": "Washington card and training rule",
+            "href": "https://app.leg.wa.gov/wac/default.aspx?cite=246-217-015"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the job",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Hours",
+        "question": "How many paid hours and training shifts are guaranteed?"
+      },
+      {
+        "label": "Equipment",
+        "question": "Who teaches product and equipment procedures?"
+      },
+      {
+        "label": "Conditions",
+        "question": "How are staffing, breaks and wet-floor hazards handled?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper portfolio",
+    "summary": "Choose one track and keep source links with your notes. Use simulated workplaces and public information. These activities do not authorize entering a worksite, washing items, handling chemicals or making a medical judgment.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Vehicle cleaning",
+        "badge": "Wash bay",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's vehicle-cleaner Tasks. Write a simulated shift checklist naming the item, requested finish and person who checks it. Mark vehicle movement and equipment operation as employer-specific duties requiring instruction. Completion check: the card names the item, requested finish, reviewer and which tasks need site instruction."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read EPA's municipal vehicle-washing fact sheet. Make a one-page diagram of a simulated wash area with unknown drain destination and two questions for the responsible lead. Explain why a public guidance document cannot establish a site's permit compliance. Completion check: the diagram shows the unknown drain destination, two lead questions and the compliance limit."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read O*NET vehicle-cleaner Tasks. Create a paper quality-handoff card for a simulated vehicle with three requested surfaces, an unexpected mark and a supervisor question. Mark each result requested, complete or unknown; no vehicle is touched."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the OSHA/NIOSH cleaning-chemicals infosheet pages 1–2. Create a paper product-information card distinguishing cleaning, sanitizing and disinfecting, an SDS question and a warning that green labels do not alone prove safety. Cite the source and identify the lead for missing instructions."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Dishwashing",
+        "badge": "Kitchen",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's dishwasher Tasks. Sketch a simulated route for soiled and clean items and identify who receives the clean items. List questions for the kitchen lead about work pace and equipment instruction. Completion check: the sketch distinguishes the two flows, names the recipient and lists an equipment question."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read CDC/NIOSH Talking Safety New York PDF page 156, the dishwashing-products row. Write a paper report about a simulated irritation that distinguishes a reported symptom from a diagnosis. Identify the product and workplace procedure as missing; do not handle a real product. Completion check: the report cites the exact training-table row, records the symptom and two missing inputs, and avoids diagnosis."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read Washington WAC 246-217-010 and 246-217-015. Create a paper training-handoff card for a simulated food-equipment worker, listing the initial training question, card timing and an exception to investigate. Cite the rules and ask the local health department to decide actual coverage."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the OSHA/NIOSH Protecting Workers Who Use Cleaning Chemicals infosheet pages 1–2. Draft a paper kitchen product-information card that distinguishes cleaning, sanitizing and disinfecting, records an SDS question and identifies the supervisor for missing instructions. Completion check: cite the source and state why a green label alone does not establish safety; do not handle a product."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the working day",
+    "summary": "A vehicle cleaner may wash exterior surfaces, clean interiors, inspect a finished vehicle or prepare equipment for the next user. The pace may follow customer arrivals or a fleet schedule. The work can involve standing, bending, reaching, water and repeated movements. Ask how many vehicles are expected per shift, whether breaks are scheduled, what tools are provided and whether employees work in heat, cold or rain. An employer's answer tells you more about the specific opening than an occupational average.\n\nA dishwasher may sort and wash dishes by hand or machine, return clean items to storage and help keep the station orderly. During a meal rush, used items can arrive faster than one person can process them. The work may involve standing, wet floors, hot equipment, repetitive lifting and contact with cleaning products. Ask about shift length, staffing during rushes, protective equipment, who maintains the machine and how workers report a product or equipment problem.\n\nA move between these jobs can carry over habits such as following a process, checking work and communicating when supplies or equipment are missing. It also requires learning a different environment. A vehicle wash's runoff and customer-property questions are not the same as a food-service station's flow of clean and used utensils. Ask a prospective employer to explain its training and responsibilities rather than assuming experience in one setting qualifies you to operate equipment in another.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Surface check",
+        "summary": "Record a vehicle’s requested finish.",
+        "interviewQuestions": [
+          "Who checks the result?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Dish flow",
+        "summary": "Separate soiled and clean items.",
+        "interviewQuestions": [
+          "Who receives clean items?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Washwater",
+        "summary": "Ask where the drain leads.",
+        "interviewQuestions": [
+          "Who provides the site procedure?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Product information",
+        "summary": "Record an unknown product without guessing.",
+        "interviewQuestions": [
+          "Who supplies the instructions?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Weather",
+        "summary": "Ask about wet and outdoor work.",
+        "interviewQuestions": [
+          "What gear is provided?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Service rush",
+        "summary": "Ask about staffing and pace.",
+        "interviewQuestions": [
+          "How are breaks scheduled?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Vehicle movement",
+        "summary": "Ask who may move customer vehicles.",
+        "interviewQuestions": [
+          "What training is paid?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Kitchen equipment",
+        "summary": "Ask who maintains the machine.",
+        "interviewQuestions": [
+          "How are faults reported?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who provides training and handles a report of missing instructions?"
+    ],
+    "crossTrackNote": "A paper handoff does not authorize cleanup or chemical handling.",
+    "offlinePrintHint": "Bring these questions to the hiring team."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a paper handoff",
+    "summary": "Read the EPA washwater fact sheet, CDC/NIOSH training table and your O*NET tasks; choose one paper track.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "EPA municipal washing fact sheet",
+        "href": "https://www.epa.gov/system/files/documents/2021-11/bmp-municipal-vehicle-and-equipment-washing.pdf",
+        "note": "Washwater and storm drains."
+      },
+      {
+        "label": "CDC/NIOSH Talking Safety, PDF page 156",
+        "href": "https://archive.cdc.gov/www_cdc_gov/niosh/talkingsafety/states/ny/entireNY.pdf#page=156",
+        "note": "Dishwashing-product row."
+      },
+      {
+        "label": "Vehicle cleaner tasks",
+        "href": "https://www.onetonline.org/link/details/53-7061.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Dishwasher tasks",
+        "href": "https://www.onetonline.org/link/details/35-9021.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "Two unrelated simulated workplaces report concerns. At a municipal vehicle wash, water is pooling near a drain; its destination, contents and site procedure are unknown. At a restaurant dish station, a worker reports irritated skin after using an unidentified product; product, exposure, medical status and procedure are unknown. Lead Morgan Lee approves paper notes; the assigned writer corrects their own. No washing, chemical handling, cleanup, diagnosis or drain operation is authorized.",
+    "taskA": {
+      "title": "Track A · Wash-bay note",
+      "instruction": "Write Lee a vehicle-cleaner note. Cite an EPA washwater concern and an O*NET task, distinguish pooling from proof of a discharge, and name two site-specific unknowns for the responsible lead. Explain why the fact sheet does not establish this site's compliance or drain destination."
+    },
+    "taskB": {
+      "title": "Track B · Dish-room note",
+      "instruction": "Write Lee a dishwasher note. Cite the CDC/NIOSH dishwashing-product and skin-irritation row and an O*NET task; record the report without diagnosing its cause. Name two missing product or workplace inputs, separate Lee's paper approval from the writer's correction, and explain why a general training example cannot determine safe handling at this station."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common checks and your chosen track checks.",
+    "rubricItems": [
+      "Common: Address Lee, cite the relevant source and O*NET task, give two missing inputs and escalate gaps.",
+      "Common: Lee approves the paper note and the writer corrects it; no washing, chemical handling, cleanup, diagnosis or drain operation is authorized.",
+      "Track A: Distinguish pooling from a verified discharge and state site-compliance and drain limits.",
+      "Track B: Report irritation without diagnosis, cite the dishwashing-product hazard and state the site-specific safety limit."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: Water is reported pooling near a municipal wash drain; discharge and destination are unknown. EPA says washwater can carry pollutants. O*NET lists checking cleaned vehicles. We need the drain destination and site procedure. The fact sheet cannot establish this site’s compliance. Escalate gaps. Lee approves this paper note; its writer corrects it. No washing, chemical handling, cleanup, diagnosis or drain operation is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "To Morgan Lee: A worker reports irritation after an unidentified dishwashing product; cause and medical status are unknown. CDC/NIOSH identifies possible skin irritation or dermatitis; O*NET lists washing dishes. We need product identity and workplace procedure. A general training example cannot establish safe handling here. Escalate gaps. Lee approves this paper note; its writer corrects it. No washing, chemical handling, cleanup, diagnosis or drain operation is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Vehicle Cleaners",
+        "href": "/en/career/jobs/cleaners-of-vehicles-and-equipment"
+      },
+      {
+        "label": "Dishwashers",
+        "href": "/en/career/jobs/dishwashers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which job has the higher national median?",
+      "answer": "May 2025 OEWS reports $35,830 for vehicle and equipment cleaners and $34,810 for dishwashers, a $1,020 difference. These are broad employee estimates; the rate and paid hours in an actual offer may lead to a different personal result."
+    },
+    {
+      "id": "2",
+      "question": "Do the wage ranges overlap?",
+      "answer": "Yes. The dishwasher 90th percentile of $42,860 is above the vehicle-cleaner 75th percentile of $41,040. Percentiles describe separate national distributions, not a guarantee that one person will reach a given rate."
+    },
+    {
+      "id": "3",
+      "question": "Does this pay include overtime, tips or self-employment?",
+      "answer": "OEWS excludes overtime, shift differentials, self-employed earnings and nonproduction bonuses; certain production bonuses and commissions are included. Ask the employer how any tips, bonuses and overtime are actually paid, and do not assume they are guaranteed by a national estimate."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare offers and advancement?",
+      "answer": "For jobs in the same city and at the same level, compare written hourly base rates, guaranteed paid hours, training, tips or bonuses, overtime rules and benefits separately. Multiply the hourly base by guaranteed weekly hours and paid weeks for an annual base comparison; variable tips are not guaranteed. Ask how a cleaning lead or kitchen supervisor is selected and how extra duties affect the rate. If a role mostly repeats one station task, ask whether training includes quality checks, customer handoffs or kitchen preparation, and request a written path to added responsibility. National percentiles do not guarantee promotion."
+    },
+    {
+      "id": "5",
+      "question": "Do I need a degree?",
+      "answer": "A particular employer may set education or experience requirements, but neither title by itself establishes a universal college-degree requirement. Compare actual postings and paid training. Before buying a course, ask the employer whether it is necessary for the job."
+    },
+    {
+      "id": "6",
+      "question": "Do I need a license or card?",
+      "answer": "California's example concerns registration of covered car-washing businesses, with exceptions. Washington's food-worker rules may apply to a person working with food equipment or utensils, depending on the establishment and duties. Verify the relevant state and local requirements for the specific role."
+    },
+    {
+      "id": "7",
+      "question": "Which job is more physical?",
+      "answer": "Both can involve standing, repetition and wet environments, but lifting, pace, temperature and schedules vary by workplace. Ask about actual tasks, equipment, staffing and breaks; the titles alone cannot determine which job will be easier for an individual."
+    },
+    {
+      "id": "8",
+      "question": "What can AI change in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public procedure; this does not establish that an employer uses the product. Verify the original instructions, site conditions and any missing information with the responsible person. A generated summary does not authorize physical work or establish that equipment, chemicals or a site are safe."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Official occupational, safety and state sources",
+      "links": [
+        {
+          "label": "Vehicle cleaner tasks",
+          "href": "https://www.onetonline.org/link/details/53-7061.00"
+        },
+        {
+          "label": "Dishwasher tasks",
+          "href": "https://www.onetonline.org/link/details/35-9021.00"
+        },
+        {
+          "label": "Cleaner wages",
+          "href": "https://www.onetonline.org/link/localwages/53-7061.00"
+        },
+        {
+          "label": "Dishwasher wages",
+          "href": "https://www.onetonline.org/link/localwages/35-9021.00"
+        },
+        {
+          "label": "BLS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "EPA vehicle washing",
+          "href": "https://www.epa.gov/system/files/documents/2021-11/bmp-municipal-vehicle-and-equipment-washing.pdf"
+        },
+        {
+          "label": "CDC/NIOSH Talking Safety page 156",
+          "href": "https://archive.cdc.gov/www_cdc_gov/niosh/talkingsafety/states/ny/entireNY.pdf#page=156"
+        },
+        {
+          "label": "OSHA/NIOSH cleaning chemicals",
+          "href": "https://www.cdc.gov/niosh/docs/2012-126/pdfs/2012-126.pdf"
+        },
+        {
+          "label": "California car wash registration",
+          "href": "https://dir.ca.gov/dlse/Car_Wash_Polishing.htm"
+        },
+        {
+          "label": "Washington definitions",
+          "href": "https://app.leg.wa.gov/wac/default.aspx?cite=246-217-010"
+        },
+        {
+          "label": "Washington food worker rule",
+          "href": "https://app.leg.wa.gov/wac/default.aspx?cite=246-217-015"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

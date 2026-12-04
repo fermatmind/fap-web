@@ -1,0 +1,579 @@
+{
+  "pairId": "clergy-vs-marriage-and-family-therapists",
+  "locale": "en",
+  "title": "Clergy vs. Marriage and Family Therapists: Offer Spiritual Care or Clinical Treatment?",
+  "shortTitle": "Clergy vs. Marriage and Family Therapists",
+  "description": "Compare spiritual leadership and marriage and family therapy, pay, preparation and privacy boundaries.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Two adults ask for support around a family scheduling disagreement. A clergy member might begin by asking what kind of spiritual or community support they want. A marriage and family therapist might clarify the proposed clinical relationship, consent and confidentiality before providing treatment. Both may listen carefully, but a third party's request for details does not by itself give either person permission to share them.\n\nClergy conduct worship and provide spiritual or moral guidance within a religious tradition. Marriage and family therapists assess and treat mental and emotional concerns in the context of relationships and family systems. A person can be both a faith leader and a separately qualified therapist, but one title alone does not establish the other credential. Religious communities differ, and therapists and clients can hold any faith or none.\n\nFermatMind ranks occupational interest vectors as Holland SEA for clergy and Holland SIA for marriage and family therapists. O*NET separately publishes SE and SI, respectively. Interest patterns describe work activities, not religious belief, clinical competence or a license.\n",
+    "roleA": {
+      "badgeTitle": "Clergy member",
+      "riasecLabel": "Holland SEA",
+      "aliases": "Religious leader, minister, faith-community leader",
+      "keywords": "Spiritual care, worship, community, support"
+    },
+    "roleB": {
+      "badgeTitle": "Marriage and family therapist",
+      "riasecLabel": "Holland SIA",
+      "aliases": "Marriage and family therapist, family therapist, MFT",
+      "keywords": "Clinical care, relationships, consent, records"
+    },
+    "interviewBoundaryTitle": "What relationship is being offered?",
+    "interviewBoundaryQuestions": [
+      "Who provides supervision and determines each role’s scope?",
+      "How are confidentiality, consent and referral limits explained?"
+    ],
+    "riasecBoundaryNote": "FermatMind vector rankings and O*NET interest codes describe interests, not professional qualifications."
+  },
+  "topology": {
+    "title": "One request, two support roles",
+    "summary": "In a simulated referral, each adult decides what support and information sharing they want.",
+    "ariaLabel": "Spiritual and clinical support boundaries",
+    "leftZoneTitle": "Clergy",
+    "leftSteps": [
+      {
+        "title": "Listen",
+        "detail": "Ask an open question without assuming belief."
+      },
+      {
+        "title": "Clarify",
+        "detail": "Check the community’s role and privacy policy."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Share only what is authorized under governing rules."
+      }
+    ],
+    "centerZoneTitle": "People and privacy",
+    "upperBridge": {
+      "title": "Shared concern",
+      "line1": "Two adults separately request support.",
+      "line2": "Their client relationship and jurisdiction are unknown."
+    },
+    "lowerBridge": {
+      "title": "Acceptance",
+      "line1": "An MFT clarifies the proposed relationship and consent.",
+      "line2": "A paper handoff does not authorize disclosure or treatment."
+    },
+    "rightZoneTitle": "Therapist",
+    "rightSteps": [
+      {
+        "title": "Receive",
+        "detail": "Identify the request and people involved."
+      },
+      {
+        "title": "Clarify",
+        "detail": "Explain confidentiality and its limits as required."
+      },
+      {
+        "title": "Decide",
+        "detail": "Check relevant law and authorization before disclosure."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "The overlap can be meaningful: either professional may hear about grief, family conflict or a life transition. Their responsibilities are still tied to the actual relationship and setting. A clergy member may offer care grounded in a community's faith; an MFT provides clinical services within training, law and professional standards. Ask an employer or faith organization what work is expected, how supervision and referrals operate, and where the role's authority ends.",
+    "roleAColumn": "Clergy",
+    "roleBColumn": "Marriage and family therapist",
+    "expandButtonLabel": "Show 3 more rows: work cost, preparation and boundary",
+    "collapseButtonLabel": "Hide 3 rows: work cost, preparation and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main purpose",
+        "roleA": "Spiritual leadership, worship and guidance within a faith community.",
+        "roleB": "Relationship-focused clinical assessment and treatment within professional scope.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Common work",
+        "roleA": "Lead services, teach, offer pastoral support and coordinate community activities.",
+        "roleB": "Discuss concerns, develop treatment plans, maintain clinical records and coordinate care where appropriate.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Frame",
+        "roleA": "The community's traditions, appointment and the person's request shape spiritual support.",
+        "roleB": "Professional training, the client relationship, consent and governing rules shape clinical services.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Religious texts, teaching materials, community resources and schedules.",
+        "roleB": "Assessment and treatment resources, clinical records and secure communication systems.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Employers and setting",
+        "roleA": "Religious communities and faith organizations appoint clergy for worship, pastoral visits and community work; schedule and supervision vary.",
+        "roleB": "Therapists work in practitioner offices, individual and family services or outpatient centers; private practice adds business work and some offer telehealth.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Services and community needs may require evenings, weekends and emotional availability.",
+        "roleB": "Clinical documentation, supervision, difficult sessions and privacy responsibilities require time.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "Formation and ordination or appointment depend on the tradition and institution.",
+        "roleB": "Graduate education, supervised experience, examinations and state requirements shape licensure.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A clergy title alone does not establish a clinical license or absolute privilege.",
+        "roleB": "A therapist title does not establish a shared client relationship or permission to disclose information.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When someone asks for family details",
+    "summary": "Two simulated adults separately request support about a scheduling disagreement. A clergy member may offer spiritual support; an MFT may clarify the proposed clinical relationship. A third party asks for details, but neither adult has authorized sharing.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "The third party’s identity, jurisdiction, emergency status and actual client relationship are not supplied. If either person requests a referral, each determines what they wish to share, subject to governing rules and the receiving professional’s procedures.",
+    "triggerCaveat": "No actual consultation, treatment, consent collection or disclosure is authorized.",
+    "rows": [
+      {
+        "stage": "Spiritual support",
+        "roleLabel": "Clergy",
+        "tone": "roleA",
+        "verifiedFacts": "Each adult has separately requested support.",
+        "openGaps": "Their beliefs, service scope, privacy policy and legal context are unknown.",
+        "actionAndApproval": "Ask a noncoercive question and check the organization’s procedures."
+      },
+      {
+        "stage": "Clinical intake",
+        "roleLabel": "Marriage and family therapist",
+        "tone": "roleB",
+        "verifiedFacts": "A third party requests details without supplied authorization.",
+        "openGaps": "Client relationship, applicable law and any exception are unknown.",
+        "actionAndApproval": "Clarify the proposed relationship and check applicable law and authorization."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Check the privacy handoff",
+    "recoveryAcceptanceCriteria": "Any real handoff requires the responsible professional to identify the parties, applicable law and authorization before sharing; the recipients choose whether to seek support. The paper exercise establishes no diagnosis or privilege.",
+    "defenseLayerNote": "AAMFT’s 2026 code addresses third-party relationships and confidentiality with stated conditions and exceptions; it does not substitute for state law."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and licensure",
+    "summary": "Compare employee wages, clinical supervision and the actual authority for each role.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual wages at the 10th, 25th, median, 75th and 90th percentiles are $37,860, $48,260, $60,810, $76,640 and $98,890 for clergy. For marriage and family therapists the same points are $44,650, $50,070, $66,940, $93,840 and $123,730. The therapist median is $6,130 higher, while the clergy 75th percentile exceeds the therapist median. These are broad employee groups and do not predict a specific appointment or clinical offer.\n\nOEWS excludes self-employed earnings, overtime, shift differentials and nonproduction bonuses; it includes tips and certain commissions and production bonuses in employee wages. An independently operated therapy practice has revenue and expenses that the employee wage table does not measure. A clergy offer may include housing or other noncash support. Compare base pay, benefits, supervision, paid time, housing and business costs separately instead of treating all support as salary. OEWS also excludes employer benefit costs; noncash housing must be compared separately from wages.\n\nA five-year cash-flow comparison should include graduate or formation costs after grants, required fees, borrowing costs and expected gross paid earnings during training and supervised work. List housing, insurance, transportation and taxes separately. Ask whether supervised hours are paid, what clinical placements cost and whether a faith community offers support during formation. Run a delayed-licensure or delayed-appointment scenario. A national median is not a starting rate or a guarantee that training will lead to a position. For example, five paid years at $50,000 less $4,000 net tuition gives $246,000 gross wages less tuition. One unpaid year followed by four paid years at $65,000 less $15,000 tuition gives $245,000 on the same limited basis. These invented scenarios omit taxes, housing, benefits, living costs, borrowing and wage changes and do not predict an offer.",
+    "certs": [
+      {
+        "name": "California MFT licensure",
+        "officialScope": "Marriage and family therapy has state-specific licensure requirements and scope. California's Board of Behavioral Sciences describes the LMFT pathway, including education, examinations and supervised experience. Its FAQ states 3,000 hours of supervised professional experience including 104 supervised weeks, with detailed conditions about how experience is earned. A candidate should read the current board materials and check individual eligibility rather than assume every hour in any setting counts.",
+        "workplaceBoundary": "Supervised hours have detailed conditions; ordination alone does not establish clinical licensure.",
+        "verificationTips": "Ask the board which education, supervised experience and exams apply to the applicant.",
+        "officialLinks": [
+          {
+            "label": "California BBS LMFT pathway",
+            "href": "https://www.bbs.ca.gov/applicants/lmft.html"
+          },
+          {
+            "label": "California supervised experience FAQ",
+            "href": "https://bbs.ca.gov/pdf/publications/mft_faq.pdf#page=12"
+          }
+        ]
+      },
+      {
+        "name": "New York MFT licensure",
+        "officialScope": "New York's Office of the Professions describes licensure and restricted titles, subject to legal exemptions. Its experience requirement includes at least 1,500 supervised client-contact hours in acceptable practice, along with education, examination and other requirements. California's total supervised hours and New York's client-contact hours are different measures; comparing the two numbers alone does not establish which path is shorter or easier. Check the current rules and the actual supervision arrangement with each board.",
+        "workplaceBoundary": "New York client-contact hours and California total hours are different measures; exceptions may apply.",
+        "verificationTips": "Verify current education, supervision and examination requirements with the state.",
+        "officialLinks": [
+          {
+            "label": "New York MFT requirements",
+            "href": "https://www.op.nysed.gov/professions/marriage-and-family-therapists/license-requirements"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the work",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Role",
+        "question": "What spiritual or clinical work is authorized?"
+      },
+      {
+        "label": "Supervision",
+        "question": "How are paid hours, supervision and documentation supported?"
+      },
+      {
+        "label": "Privacy",
+        "question": "How are consent, confidentiality limits and referrals handled?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper portfolio",
+    "summary": "Choose a track and use simulated examples and public sources. Keep links and unanswered questions with the work. This portfolio does not authorize therapy, a religious service, collection of consent or disclosure of personal information.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Clergy",
+        "badge": "Spiritual care",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's clergy Tasks. Sketch a simulated week including worship preparation, community support and administration. Write questions for a particular faith community about formation, appointment and supervision without assuming the same path for every tradition."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read AAMFT 2026 standards 1.12 and 2.1–2.2. Write a paper note identifying a third-party request, unknown consent and a question for the faith organization's privacy policy. Explain why an association clinical code does not automatically govern every religious conversation."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California BBS's LMFT applicant page and New York's MFT license requirements. Make a card distinguishing state clinical licensure from religious ordination, and list questions for each authority without deciding whether a real person qualifies."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use O*NET's clergy wage table to compare two simulated appointments, one with hypothetical housing. Separate base wages, noncash support, paid time, benefits and formation costs; label all assumptions in a five-year budget."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Marriage and family therapy",
+        "badge": "Clinical care",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's marriage and family therapist Tasks. Draft a simulated intake checklist about the proposed service, client relationship, supervision and referral questions. Do not collect real personal details or diagnose anyone."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read AAMFT standards 1.12 and 2.1–2.2. Write a paper explanation of conditional third-party relationship clarification, confidentiality limits and the written-authorization baseline with stated legal exceptions. Mark jurisdiction and actual clients as unknown."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the California BBS supervised-experience FAQ and New York Office of the Professions license page. Compare the type of hours each describes, education and supervision questions; do not treat total supervised hours and client-contact hours as identical measures."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use O*NET's MFT wage table to compare two simulated employee offers. Ask about paid supervision, documentation time, benefits, student debt and clinical training costs. A separate private-practice budget must include business expenses and cannot be inferred from the employee median."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare a working week",
+    "summary": "A clergy member may prepare worship, teach, meet community members, coordinate volunteers and attend organizational meetings. The schedule may include evenings, weekends, ceremonies or emergency requests, but the mix differs by community and appointment. Ask about supervision, appointment length, expected availability, housing, time off and the resources available when a person's needs exceed the leader's training.\n\nAn MFT may meet individuals, couples or families, ask about concerns, develop a treatment plan and maintain clinical records. A workplace can also require consultation, supervision, scheduling and coordination with other professionals. A private practice adds business responsibilities and does not turn every hour into a paid clinical session. Ask how the employer handles supervision, documentation time, caseloads, cancellations, benefits and referral arrangements.\n\nBoth roles can involve trust and emotionally difficult situations. Before accepting a position, ask how the organization explains confidentiality limits, obtains appropriate consent and responds when an urgent concern is outside the worker's scope. A legal privilege is not a universal promise attached to a job title. A professional who holds both religious and clinical roles should understand which role is being offered, which rules apply and how any conflict is handled. In one named religious context, the United Methodist Church describes a candidacy process with mentoring, district certification and further conference requirements. This is one denomination’s route rather than a universal formation rule. For clinical settings, BLS identifies practitioner offices, individual and family services and outpatient care centers among MFT employers; ask about documentation, supervision and scheduling at the actual workplace.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Spiritual care",
+        "summary": "Ask an open question without assuming belief.",
+        "interviewQuestions": [
+          "Who supervises the role?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Clinical boundaries",
+        "summary": "Clarify the proposed client relationship.",
+        "interviewQuestions": [
+          "How are confidentiality limits explained?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Community leadership",
+        "summary": "Prepare worship or teaching within a tradition.",
+        "interviewQuestions": [
+          "How is appointment determined?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Records",
+        "summary": "Follow the workplace’s clinical documentation process.",
+        "interviewQuestions": [
+          "Is documentation time paid?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Availability",
+        "summary": "Ask about evenings and community needs.",
+        "interviewQuestions": [
+          "How is time off arranged?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Caseload",
+        "summary": "Ask about difficult sessions and documentation.",
+        "interviewQuestions": [
+          "What supervision is paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Formation",
+        "summary": "Ask the faith community about training.",
+        "interviewQuestions": [
+          "What support is available?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Licensure",
+        "summary": "Ask about state requirements and clinical training.",
+        "interviewQuestions": [
+          "How are supervised hours obtained?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who supervises the role and explains privacy and referral limits?"
+    ],
+    "crossTrackNote": "A paper note does not authorize diagnosis, consent collection or disclosure.",
+    "offlinePrintHint": "Bring these questions to a hiring organization."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a privacy handoff",
+    "summary": "Choose one track. Read AAMFT 2026 standards 1.12 and 2.1–2.2 and your O*NET tasks.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "AAMFT 2026 Code of Ethics",
+        "href": "https://aamft.org/common/Uploaded%20files/Legal%20Ethics/AAMFT%20Code%20of%20Ethics.pdf#page=4",
+        "note": "Standards 1.12 and 2.1–2.2."
+      },
+      {
+        "label": "Clergy tasks",
+        "href": "https://www.onetonline.org/link/details/21-2011.00",
+        "note": "Track A."
+      },
+      {
+        "label": "MFT tasks",
+        "href": "https://www.onetonline.org/link/details/21-1013.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "Two simulated adults, Alex and Sam, separately ask for support about a family scheduling disagreement. A third party requests details; neither adult has authorized sharing, and no emergency, jurisdiction, client relationship or complete facts are supplied. A faith-community worker and an MFT are separately asked for paper intake notes. No belief, diagnosis, abuse, privilege or treatment outcome is established. Lead Morgan Lee approves notes; each writer corrects their own. No actual meeting, counseling, diagnosis, referral, consent collection or disclosure is authorized.",
+    "taskA": {
+      "title": "Track A · Spiritual-support note",
+      "instruction": "Write Lee an intake note with one open, noncoercive question, an O*NET clergy task and two missing scope or privacy inputs for the faith organization. Explain why the third-party request is not permission to share, and why the note establishes neither diagnosis, clinical authority nor absolute privilege."
+    },
+    "taskB": {
+      "title": "Track B · Therapist intake note",
+      "instruction": "Write Lee an MFT-oriented intake note citing an O*NET therapist task and AAMFT standards 1.12 and 2.1–2.2. Give two missing client, authorization or legal inputs, explain the written-authorization baseline and stated legal exceptions without choosing an exception, and distinguish Lee's approval from writer correction. Explain why the note neither diagnoses nor authorizes disclosure."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common checks and your chosen track checks.",
+    "rubricItems": [
+      "Common: Address Lee, cite your O*NET task, give two missing inputs, escalate uncertainty and avoid diagnosis or disclosure.",
+      "Common: Lee approves the paper note and its writer corrects it. No actual meeting, counseling, diagnosis, referral, consent collection or disclosure is authorized.",
+      "Track A: Ask a noncoercive question and state privacy, clinical-authority and privilege limits.",
+      "Track B: Describe AAMFT 1.12 and 2.1–2.2 with their conditions, authorization baseline and exceptions without choosing one."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: What support would Alex and Sam each like, if any? O*NET includes supporting spiritual or personal needs. We need the faith organization’s scope and privacy policy. A third-party request is not permission to share; this note establishes no diagnosis, clinical authority or absolute privilege. Escalate gaps. Lee approves the paper note; its writer corrects it. No actual meeting, counseling, diagnosis, referral, consent collection or disclosure is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "To Morgan Lee: O*NET includes asking clients about feelings and behavior. AAMFT 1.12 concerns services accepted at a third party’s request, not established here; clarify relationships and confidentiality limits as feasible at the outset. At the outset, 2.1 calls for explaining confidentiality limits and possible requested or legally required disclosure to clients and legally interested parties. Under 2.2, written authorization or waiver is the baseline, with disclosures required or permitted by law as exceptions; emergencies may permit oral authorization unless law prohibits it. Outside disclosure in couple, family or group treatment requires written authorization from each person competent to authorize; sharing an individual’s secret with others in the client unit requires that person’s prior written permission. Client relationships, emergency status and jurisdiction are unknown; escalate gaps. Lee approves this paper note; the writer corrects it. No real meeting, counseling, consent collection, referral, diagnosis or disclosure is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Clergy",
+        "href": "/en/career/jobs/clergy"
+      },
+      {
+        "label": "Marriage and Family Therapists",
+        "href": "/en/career/jobs/marriage-and-family-therapists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher national median?",
+      "answer": "May 2025 OEWS reports $66,940 for marriage and family therapists and $60,810 for clergy, a difference of $6,130. These are national employee estimates, not a congregation's offer or a private practice's revenue."
+    },
+    {
+      "id": "2",
+      "question": "Can their wages overlap?",
+      "answer": "Yes. The clergy 75th percentile of $76,640 exceeds the therapist median of $66,940. The points describe separate groups and do not guarantee a particular starting rate or promotion."
+    },
+    {
+      "id": "3",
+      "question": "Does OEWS include private-practice earnings or clergy housing?",
+      "answer": "The survey excludes self-employed earnings and does not turn an individual housing arrangement into a universal cash wage. Ask for base pay, benefits, noncash housing and any business expenses separately when comparing actual arrangements."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare offers and advancement?",
+      "answer": "Compare same-city, same-level offers by guaranteed base pay, paid hours, supervision, benefits, housing and any variable compensation separately. Convert hourly base using guaranteed weekly hours and paid weeks; value noncash housing separately. Ask how a faith community sets appointments and how a clinical employer grades licensure, supervision, caseload and documentation time. If work is mostly repetitive administration, ask whether supervised spiritual support or clinical work is available within the role’s authority, and request a written progression path. A national percentile does not guarantee a raise."
+    },
+    {
+      "id": "5",
+      "question": "Does ordination qualify someone as an MFT?",
+      "answer": "Not automatically. California and New York describe clinical licensure pathways with education, supervised experience and examinations, subject to their legal rules and exceptions. A person who has both credentials must meet each relevant authority's requirements."
+    },
+    {
+      "id": "6",
+      "question": "Can an MFT also be clergy?",
+      "answer": "A person may hold both roles if they meet the relevant faith community's and state's requirements. The work still needs clear role boundaries, appropriate consent and compliance with the rules that apply to the actual service."
+    },
+    {
+      "id": "7",
+      "question": "Is a pastoral or therapy conversation always privileged?",
+      "answer": "No universal guarantee follows from either title. Confidentiality, privilege and required or permitted disclosures depend on the relationship, jurisdiction and applicable rules. The AAMFT code is an association standard, not a substitute for a specific legal determination."
+    },
+    {
+      "id": "8",
+      "question": "What can AI change in 2026?",
+      "answer": "For a 2026 decision, distinguish a documented past capability from current suitability: AWS’s service card, current as of November 28, 2023, describes HealthScribe generating preliminary transcripts and clinical-note summaries with evidence links from recorded patient-clinician conversations. At that date it supported US English general medicine and orthopedics; check current product and specialty support separately. AWS says the draft requires human review and can misinterpret or omit information; this does not establish that a particular MFT practice uses it. Any recording or tool use must follow the organization’s consent, privacy and security requirements. A generated note cannot authorize disclosure, diagnose a person or replace professional judgment."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Occupational, professional and state sources",
+      "links": [
+        {
+          "label": "Clergy tasks",
+          "href": "https://www.onetonline.org/link/details/21-2011.00"
+        },
+        {
+          "label": "MFT tasks",
+          "href": "https://www.onetonline.org/link/details/21-1013.00"
+        },
+        {
+          "label": "Clergy wages",
+          "href": "https://www.onetonline.org/link/localwages/21-2011.00"
+        },
+        {
+          "label": "MFT wages",
+          "href": "https://www.onetonline.org/link/localwages/21-1013.00"
+        },
+        {
+          "label": "BLS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "AAMFT 2026 ethics code",
+          "href": "https://aamft.org/common/Uploaded%20files/Legal%20Ethics/AAMFT%20Code%20of%20Ethics.pdf"
+        },
+        {
+          "label": "California LMFT pathway",
+          "href": "https://www.bbs.ca.gov/applicants/lmft.html"
+        },
+        {
+          "label": "California supervised experience FAQ",
+          "href": "https://bbs.ca.gov/pdf/publications/mft_faq.pdf#page=12"
+        },
+        {
+          "label": "New York MFT requirements",
+          "href": "https://www.op.nysed.gov/professions/marriage-and-family-therapists/license-requirements"
+        },
+        {
+          "label": "BLS MFT work environment",
+          "href": "https://www.bls.gov/ooh/community-and-social-service/marriage-and-family-therapists.htm"
+        },
+        {
+          "label": "United Methodist Church candidacy",
+          "href": "https://www.umc.org/en/content/glossary-candidacy"
+        },
+        {
+          "label": "AWS HealthScribe service documentation",
+          "href": "https://docs.aws.amazon.com/ai/responsible-ai/aws-healthscribe/overview.html"
+        },
+        {
+          "label": "New York supervised experience details",
+          "href": "https://www.op.nysed.gov/professions/marriage-and-family-therapists/appendix-requirements-supervised-experience-marriage-and-family-therapist"
+        }
+      ]
+    }
+  ]
+}

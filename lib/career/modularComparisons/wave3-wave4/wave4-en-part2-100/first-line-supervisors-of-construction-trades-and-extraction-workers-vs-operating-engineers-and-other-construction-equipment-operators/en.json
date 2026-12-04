@@ -1,0 +1,592 @@
+{
+  "pairId": "first-line-supervisors-of-construction-trades-and-extraction-workers-vs-operating-engineers-and-other-construction-equipment-operators",
+  "locale": "en",
+  "title": "Construction Supervisor vs. Equipment Operator: Coordinate the Crew or Run the Machine?",
+  "shortTitle": "Construction Supervisor vs. Equipment Operator",
+  "description": "Compare construction supervision and equipment operation through work, pay, qualifications, a paper earthwork exercise and next steps.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A crew is ready to grade a road, but its work area and the assigned machine both need confirmation. The supervisor coordinates people, sequence and the handoff; the equipment operator works with the assigned machine and reports its condition. Choose supervision if you want to organize several workers and resolve dependencies. Consider operating if you want to learn a machine, read the assignment and communicate what it can and cannot do. Neither job title by itself authorizes a restart. A real employer assigns the competent person, qualified operator and decision-makers for the actual work.",
+    "roleA": {
+      "badgeTitle": "First-line construction and extraction supervisor",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Construction foreman, construction supervisor, site superintendent",
+      "keywords": "Crew sequence, access, grading plans, work coordination, handoff"
+    },
+    "roleB": {
+      "badgeTitle": "Operating engineer and construction equipment operator",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Heavy equipment operator, motor grader operator, operating engineer",
+      "keywords": "Bulldozer, motor grader, excavator, loader, equipment condition"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the work",
+    "interviewBoundaryQuestions": [
+      "Which crews, work areas and schedule decisions would I coordinate, and who approves a change?",
+      "Which machines would I be trained and evaluated on, and how is an unresolved defect reported and cleared?"
+    ],
+    "riasecBoundaryNote": "Holland labels rank the three highest values in FermatMind’s six-axis vectors; the separate interest codes are ECR and RCI. Interests are a starting point for exploration, not evidence of ability, authorization or hiring."
+  },
+  "topology": {
+    "title": "One earthwork assignment, two deliverables",
+    "summary": "This paper scenario separates a proposed crew sequence from a machine handoff. The employer’s real procedures determine who can inspect, approve and operate.",
+    "ariaLabel": "Construction coordination and equipment handoff",
+    "leftZoneTitle": "Supervisor",
+    "leftSteps": [
+      {
+        "title": "Read the assignment",
+        "detail": "Identify the work area, crews and dependencies in the project information."
+      },
+      {
+        "title": "Coordinate the sequence",
+        "detail": "Prepare a proposed schedule and identify conflicting access requests."
+      },
+      {
+        "title": "Route the gap",
+        "detail": "Send unresolved issues to the designated project function and record the response."
+      }
+    ],
+    "centerZoneTitle": "Shared object: earthwork handoff",
+    "upperBridge": {
+      "title": "Common reference",
+      "line1": "Use the same version of the grading summary.",
+      "line2": "Separate printed quantities from site conditions."
+    },
+    "lowerBridge": {
+      "title": "Decision boundary",
+      "line1": "Report an unresolved equipment issue.",
+      "line2": "Only the designated authority decides release."
+    },
+    "rightZoneTitle": "Operator",
+    "rightSteps": [
+      {
+        "title": "Understand the assignment",
+        "detail": "Identify the assigned machine and planned work from authorized instructions."
+      },
+      {
+        "title": "Report conditions",
+        "detail": "Communicate a machine or access issue through the project procedure."
+      },
+      {
+        "title": "Receive the handoff",
+        "detail": "Wait for the required decision and instructions before any actual operation."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before choosing a title",
+    "summary": "Four rows appear first; expand tools, setting, entry and project cycle for a fuller decision.",
+    "roleAColumn": "Construction supervisor",
+    "roleBColumn": "Equipment operator",
+    "expandButtonLabel": "Show 4 more rows: tools, setting, entry and project cycle",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core deliverable",
+        "roleA": "Coordinate construction or extraction workers, their sequence and immediate work dependencies. A useful handoff records the area, crew, unresolved issue, recipient and next decision. The job is about keeping separate activities connected, not merely producing a schedule.",
+        "roleB": "Operate assigned construction equipment to excavate, move or grade material, or perform another equipment task within the assignment. A work handoff can report completed work and equipment condition. The outcome includes both the physical work and accurate communication of limits.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and projects",
+        "roleA": "Construction and extraction employers may organize crews around buildings, utilities, roads or other work. Employer structure determines which foreman coordinates which trade, how subcontractors interact and who owns a schedule change. A superintendent title alone does not define legal authority.",
+        "roleB": "Heavy and civil construction, specialty contractors and local government are among employers of the broader equipment-operator group. Roadwork, building preparation and maintenance can mean different machines and travel patterns. A particular vacancy may cover one machine or several.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "Work and communication",
+        "roleA": "Track access, work sequence, staffing and information from multiple people. A change to one crew’s work area can affect another crew’s handoff. The supervisor gathers the facts and routes conflicting requests under the project’s procedures.",
+        "roleB": "Follow the assigned machine work and coordinate with crew signals. An operator reports malfunctioning equipment and can describe the assigned area and completed work. Neither a quantity in a plan nor a message from a colleague proves a machine is fit for use.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Responsibility and approval",
+        "roleA": "A supervisor title does not automatically make its holder an OSHA competent person. The employer designates competent persons for required inspections; actual restart and work decisions depend on the relevant rules and project procedure. Record who decides rather than infer authority from seniority.",
+        "roleB": "Federal construction rules require the employer to permit only employees qualified by training or experience to operate machinery. A certificate, where required for a covered machine, is distinct from the employer’s evaluation and assignment. Report unresolved defects rather than treating a paper exercise as clearance.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "A supervisor may use grading plans, a schedule, work-area notes, radio communication and a quantity summary to coordinate. The grading summary describes plan quantities; it does not itself say which crew is free, whether material is suitable or whether a machine has been inspected.",
+        "roleB": "Machines in the occupation include bulldozers, motor graders and loaders; operators can also work with excavators, pumps and other equipment. The particular machine manual, controls, signals and assigned task matter. A training record for one machine should not be assumed to cover every configuration.",
+        "defaultVisible": false
+      },
+      {
+        "id": "environment",
+        "dimension": "Setting and tradeoffs",
+        "roleA": "Work can place the supervisor outside among crews and in meetings or paperwork. Interruptions and competing priorities require attention to people as well as quantities. Ask how travel, weather delays, overtime, staffing changes and after-hours calls affect this particular job.",
+        "roleB": "Equipment operators can work in unpleasant weather, dirt and remote locations. Schedules can include nights or seasonal interruptions. Machine operation requires sustained attention and coordination; ask about exposure, travel, maintenance duties, paid waiting time and the employer’s actual schedule.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and transition",
+        "roleA": "BLS identifies related work experience as typical for first-line supervision. Practical trade knowledge helps a person interpret a crew’s needs, but a promotion also brings coordination and communication responsibilities. Ask how the employer develops new foremen and documents their decision scope.",
+        "roleB": "BLS describes high school or equivalent as typical entry for the broader operator group. People may learn on the job, attend vocational school or enter apprenticeship. A registered apprenticeship can combine paid work and instruction; compare the actual program’s entry rules, costs and progression.",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "Project cycle and mobility",
+        "roleA": "A project can move from preparation to active construction and closeout; the supervisor’s handoffs change as crews enter and leave. A vacancy may involve one site or travel between sites. Ask what happens between projects and whether travel time is paid.",
+        "roleB": "The assigned machine and work can change with grading, excavation or maintenance needs. A seasonal pause or change of project can affect paid hours even when the advertised hourly rate stays the same. Ask about guaranteed hours and training on the next machine.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A machine issue meets a work-area conflict",
+    "summary": "In this simulated handoff, a planned grading area is shared with another crew and an equipment condition is unresolved. The project designates an equipment contact and a release decision-maker for the scenario.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "The operator’s note identifies an unresolved machine issue. A supervisor also sees that another crew has requested the same area. Neither fact is resolved by the printed earthwork quantity.",
+    "triggerCaveat": "This example is a paper coordination exercise. The named functions are simulated; an actual employer assigns people and follows the relevant safety rules.",
+    "rows": [
+      {
+        "stage": "Report",
+        "roleLabel": "Equipment operator",
+        "tone": "roleB",
+        "verifiedFacts": "The issue is reported and the assigned area is identified.",
+        "openGaps": "The equipment condition and area access have not been confirmed.",
+        "actionAndApproval": "Send the issue through the equipment reporting procedure; do not assert that a repair or inspection occurred."
+      },
+      {
+        "stage": "Coordinate",
+        "roleLabel": "Construction supervisor",
+        "tone": "roleA",
+        "verifiedFacts": "Two activities have a potential access conflict.",
+        "openGaps": "The equipment contact has not returned a documented resolution.",
+        "actionAndApproval": "Propose a sequence and route the conflict and machine report to the designated project functions."
+      },
+      {
+        "stage": "Decide",
+        "roleLabel": "Designated authority",
+        "tone": "roleA",
+        "verifiedFacts": "The handoff identifies the affected area and machine.",
+        "openGaps": "The actual resolution and permitted work conditions still require verification.",
+        "actionAndApproval": "The designated decision-maker reviews required confirmations; authorized personnel carry out the resulting instructions under the project procedure."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What a complete handoff needs",
+    "recoveryAcceptanceCriteria": "The issue record identifies the equipment and area, the resolution or inspection required by the real procedure, the person who verified it, the decision-maker and the authorized recipient. Until required confirmations and the decision are recorded, the paper scenario does not establish permission to resume.",
+    "defenseLayerNote": "Scheduling a crew, inspecting a condition and authorizing work are separate actions; a title alone does not combine them."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry and equipment authority",
+    "summary": "National occupation distributions describe employees across employers and locations; they are not offers or a personal pay forecast.",
+    "salaryHeading": "Read the distributions, then compare the contract",
+    "salaryBody": "The distributions overlap: the operator 90th percentile exceeds the supervisor median. May 2025 U.S. OEWS annual 10th / 25th / median / 75th / 90th percentiles are $53,280 / $63,400 / $79,920 / $101,460 / $128,260 for first-line construction and extraction supervisors, and $42,190 / $48,680 / $59,850 / $77,170 / $101,090 for operating engineers and other construction equipment operators. These are exact occupational groups, the same year, country and annual unit. Their medians differ by $20,070 arithmetically; that does not establish an individual gain from promotion or a causal pay premium. OEWS covers wage and salary employees and excludes overtime premium pay and benefits.\n\nAn offer may quote hourly straight-time pay or salary, with overtime, shift differentials, travel, per diem and benefits governed by the agreement. An apprenticeship can provide paid work alongside instruction; a vocational course may carry tuition and fees. For a five-year comparison, list expected paid hours, net tuition, borrowing and interest for each year, then separate guaranteed pay from contingent overtime. Actual hours, access to training and contract terms matter more than assuming that one national median is an entry wage.\n\nFor same-city and comparable-level offers, normalize the base rate, guaranteed hours and paid weeks, overtime rules, travel time, benefits, union or other deductions, training costs and possible gaps between projects. Request written terms for per diem and machine premiums before counting them. The national tables cannot establish two individual local offers, and they cannot tell you which employer will provide steady assignments.",
+    "certs": [
+      {
+        "name": "Federal operator qualification and competent person",
+        "officialScope": "OSHA construction rules require employer-designated competent persons for frequent and regular inspections and allow only employees qualified by training or experience to operate equipment.",
+        "workplaceBoundary": "A supervisor title, an equipment certificate and the employer’s project designation are different things.",
+        "verificationTips": "Identify the machine, work, designation and decision procedure for the actual site.",
+        "officialLinks": [
+          {
+            "label": "OSHA construction safety provisions",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.20"
+          }
+        ]
+      },
+      {
+        "name": "California crane and hoisting apparatus",
+        "officialScope": "California requires employer authorization and safe-operation training for crane or hoisting apparatus; trainees may operate under qualified supervision, with a specified mobile and tower crane exception.",
+        "workplaceBoundary": "This provision is for the equipment it covers; it is not a blanket license requirement for every excavator.",
+        "verificationTips": "Check the specific equipment and current rule as well as employer assignment.",
+        "officialLinks": [
+          {
+            "label": "California Title 8 section 5006",
+            "href": "https://www.dir.ca.gov/Title8/5006.html"
+          }
+        ]
+      },
+      {
+        "name": "Washington covered cranes and equipment",
+        "officialScope": "For equipment covered by its construction crane rules, Washington specifies training, evaluation and type-appropriate accredited certification, with listed exceptions and trainee conditions.",
+        "workplaceBoundary": "The covered-equipment rule must not be generalized to all excavation machinery.",
+        "verificationTips": "Check coverage, equipment type, certification and employer evaluation.",
+        "officialLinks": [
+          {
+            "label": "Washington operator qualifications",
+            "href": "https://app.leg.wa.gov/wac/default.aspx?cite=296-155-53300"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four terms to put in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay",
+        "question": "What base pay and guaranteed hours apply, and which premiums are conditional?"
+      },
+      {
+        "label": "Training",
+        "question": "Which equipment and training hours are paid, and who pays fees?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who designates inspectors and decides whether work can resume?"
+      },
+      {
+        "label": "Travel",
+        "question": "What travel, waiting time, per diem and project gaps are paid?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day earthwork portfolio",
+    "summary": "Choose a track and use the linked public originals without signing in. Every artifact is a paper simulation; do not visit a work site, use equipment or represent the work as certification. The Caltrans quantity sheet is an example, not a current instruction. Keep the source URL and version beside every page so another reader can reproduce the result.",
+    "tracks": [
+      {
+        "id": "supervisor",
+        "title": "Coordinate a paper work package",
+        "badge": "Supervisor track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET supervisor tasks at https://www.onetonline.org/link/summary/47-1011.00. Produce a one-page task map with three distinct coordinating activities, a recipient for each and a question about who has decision authority. Cite the task source and distinguish your scenario from its occupational description."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the Caltrans public quantity sheet at https://dot.ca.gov/-/media/dot-media/programs/design/documents/cadd/ppm-examples-quantities-example-65-q6-a11y.pdf. Make a one-page quantities extract containing the three grand totals and units. Recalculate the difference and label the two adjustments that turn the embankment subtotal into the grand total. A second reader should reproduce both arithmetic checks."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read OSHA’s employer responsibilities at https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.20. Draw a simulated handoff map for a shared work area: list the reporting worker, equipment contact and designated decision-maker. Mark two missing facts and show where employer designation or project procedures must be checked. Do not claim that a title supplies the designation."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Revisit the Caltrans quantity sheet at https://dot.ca.gov/-/media/dot-media/programs/design/documents/cadd/ppm-examples-quantities-example-65-q6-a11y.pdf and OSHA employer provisions at https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.20. Assemble a paper coordination package with a two-crew sequence, issue log and revised handoff. Give each item an owner, source, status and next decision. Mark one simulated conflict and show a before/after sequence; leave actual inspection and release fields unverified. Include a short explanation of what the sample cannot establish."
+          }
+        ]
+      },
+      {
+        "id": "operator",
+        "title": "Prepare a paper equipment handoff",
+        "badge": "Operator track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET operator tasks at https://www.onetonline.org/link/summary/47-2073.00. Make a one-page machine-and-task map for three named equipment types. For each, identify a task described in the source and a question about machine-specific training; avoid claiming that reading the list qualifies you to operate."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the Caltrans example at https://dot.ca.gov/-/media/dot-media/programs/design/documents/cadd/ppm-examples-quantities-example-65-q6-a11y.pdf to create a two-column extract of excavation, embankment and imported borrow grand totals. Reproduce the difference in CY and separately explain why an embankment subtotal cannot replace the grand total. Cite the sheet and show every step."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read OSHA’s equipment qualification and noncompliant equipment provisions at https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.20. Write a simulated issue report with equipment identifier, observed issue marked as invented, recipient and unresolved status. Add two questions that require the employer’s real procedure; do not diagnose, repair or release equipment."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Revisit O*NET operator tasks at https://www.onetonline.org/link/summary/47-2073.00 and OSHA employer provisions at https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.20. Package your source map, quantity extract, issue report and a one-page mock shift handoff. Separate printed facts from invented conditions, show one correction made after self-review, and name the project function that would receive the report. The portfolio proves paper reasoning only; it is not an operator evaluation or authorization."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Choose skills to practice and conditions to investigate independently; neither list qualifies you for equipment work.",
+    "skillsHeading": "Skills to develop",
+    "skillsOptions": [
+      {
+        "id": "sequence",
+        "track": "roleA",
+        "label": "Sequence work",
+        "summary": "Show how one crew’s access affects another.",
+        "interviewQuestions": [
+          "How are competing work-area requests resolved?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleA",
+        "label": "Make a handoff",
+        "summary": "Record an issue, owner and next decision.",
+        "interviewQuestions": [
+          "Who can approve a revised sequence?"
+        ]
+      },
+      {
+        "id": "machine",
+        "track": "roleB",
+        "label": "Learn machine specifics",
+        "summary": "Identify controls and training for the assigned machine.",
+        "interviewQuestions": [
+          "How is machine-specific training evaluated?"
+        ]
+      },
+      {
+        "id": "report",
+        "track": "roleB",
+        "label": "Report a condition",
+        "summary": "Separate what is observed from what is unknown.",
+        "interviewQuestions": [
+          "Where do operators report defects?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "interrupt",
+        "track": "roleA",
+        "label": "Crew interruptions",
+        "summary": "Compare coordination demands with the authority provided.",
+        "interviewQuestions": [
+          "How many crews and areas are assigned?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "track": "roleA",
+        "label": "Project schedule",
+        "summary": "Review travel, weather and after-hours work.",
+        "interviewQuestions": [
+          "How are delays and schedule changes handled?"
+        ]
+      },
+      {
+        "id": "weather",
+        "track": "roleB",
+        "label": "Weather and travel",
+        "summary": "Review outdoor exposure, travel and paid time.",
+        "interviewQuestions": [
+          "What happens when weather stops work?"
+        ]
+      },
+      {
+        "id": "equipment",
+        "track": "roleB",
+        "label": "Equipment and shifts",
+        "summary": "Check assigned machines, maintenance and shift patterns.",
+        "interviewQuestions": [
+          "Which machines and shifts are in this offer?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring the written vacancy and a list of equipment to the conversation."
+    ],
+    "crossTrackNote": "Machine knowledge can inform coordination, but each assignment still requires its own qualification and authority.",
+    "offlinePrintHint": "Save the questions beside your two job descriptions."
+  },
+  "desktopExercise": {
+    "sectionTitle": "A quantity sheet, two handoffs",
+    "summary": "Choose one track for five minutes. Use the Caltrans public sample or the complete extract below and write on paper. This is an example, not a current work order; no site visit, login or machine is needed.",
+    "publicLinksHeading": "Public original: ",
+    "publicLinks": [
+      {
+        "label": "Caltrans sample quantity sheet Q-6, one page",
+        "href": "https://dot.ca.gov/-/media/dot-media/programs/design/documents/cadd/ppm-examples-quantities-example-65-q6-a11y.pdf"
+      }
+    ],
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Offline table extract: ",
+    "factSummary": "The Caltrans sample’s grand totals are roadway excavation 2,638,536 cubic yards (CY), embankment 3,785,238 CY and imported borrow 1,146,702 CY. Embankment subtotal is 3,370,749 CY; adjustments are 18,180 and 396,309 CY. The source explains that imported borrow is the difference between embankment and excavation in this example. It does not establish a material source, equipment condition or permission to work.",
+    "taskA": {
+      "title": "Track A: coordinate",
+      "instruction": "Calculate the grand-total difference. Write a coordination note naming one missing work-area or equipment fact and the project function to receive it. Reserve any release decision to the designated authority."
+    },
+    "taskB": {
+      "title": "Track B: hand off",
+      "instruction": "Calculate the same difference. Draft a handoff separating the printed quantity from an unverified machine condition. Identify a recipient and reserve any release decision to the designated authority."
+    },
+    "rubricTitle": "Compare your response",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Meet both common checks and the two checks for your chosen track.",
+    "rubricItems": [
+      "Both: Calculate the difference using grand totals and CY.",
+      "Both: Identify an unknown condition and state that the example does not authorize work.",
+      "Track A: Route the coordination gap to a project function.",
+      "Track A: Distinguish coordination from the designated release decision.",
+      "Track B: Separate the printed quantity from an unverified machine condition.",
+      "Track B: Route the issue and reserve release to the designated authority."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "The sample’s 3,785,238 CY of embankment less 2,638,536 CY of excavation equals 1,146,702 CY, matching its imported-borrow total. This is a planning quantity in the example, not an instruction to begin hauling. Availability of the work area and assigned machine condition are not shown. I would flag both to the project equipment contact and record the coordination gap. The designated project authority would decide whether and when work can resume under the actual procedure; a supervisor title alone is not that authorization.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The printed total is 3,785,238 CY minus 2,638,536 CY, or 1,146,702 CY of imported borrow in this example. I cannot infer a machine’s inspection status or that its work area is clear from this quantity sheet. My paper handoff would identify the unverified equipment condition and route it to the designated equipment contact and supervisor. I would not claim a successful inspection. The project’s designated authority decides any release under its procedure; this sample does not authorize operating a machine."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Pick the tool that matches your current question. You do not need to take both tests to use the comparison or worksheet.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "Start with interests",
+        "tone": "roleA",
+        "title": "Explore Holland interests",
+        "description": "If neither field is settled, use the 60-question interest test to name activities you want to investigate.",
+        "purposeHint": "Identify interests before choosing a pair.",
+        "ctaLabel": "Explore interests",
+        "href": "/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "Compare conditions",
+        "tone": "roleB",
+        "title": "Explore work style",
+        "description": "Use the career planning test if you want to examine work preferences and conditions alongside possible occupations.",
+        "purposeHint": "Examine work style and conditions.",
+        "ctaLabel": "Explore work style",
+        "href": "/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Change the pair",
+        "tone": "neutral",
+        "title": "Compare other careers",
+        "description": "Choose another pair when you want to compare a neighboring trade or construction role.",
+        "purposeHint": "Replace one or both occupations.",
+        "ctaLabel": "Open comparison",
+        "href": "/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "Plan next actions",
+        "tone": "accent",
+        "title": "Use the interest worksheet",
+        "description": "Record your evidence, questions and next step after reading a vacancy or trying a paper handoff.",
+        "purposeHint": "Turn the comparison into an action.",
+        "ctaLabel": "Open worksheet",
+        "href": "/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupations",
+    "profileLinks": [
+      {
+        "label": "Construction supervisor",
+        "href": "/career/jobs/first-line-supervisors-of-construction-trades-and-extraction-workers"
+      },
+      {
+        "label": "Equipment operator",
+        "href": "/career/jobs/operating-engineers-and-other-construction-equipment-operators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Which job works directly with equipment?",
+      "answer": "The operating engineer’s core task is operating assigned construction equipment; some operators also maintain equipment. A supervisor coordinates workers and work, and the exact mix of hands-on duties depends on the employer. Check the actual machine, assignment and qualification process rather than relying on a title."
+    },
+    {
+      "question": "How should I compare compensation and advancement?",
+      "answer": "Separate base wages from overtime premiums, shifts, per diem and benefits; the written agreement controls which amounts are guaranteed. Ask whether responsibility for multiple crews, machine-specific skills, qualifications or mentoring enters the employer’s classification or pay review, without assuming any produces a set premium. Avoid a role limited to copying schedules or repetitive checks if it never gives you supervised access to the actual coordination or machine work you want to learn. Normalize same-city offers by hourly base, guaranteed paid weeks and hours, overtime, travel, benefits, fees and gaps between projects."
+    },
+    {
+      "question": "Can an operator become a supervisor?",
+      "answer": "Yes, equipment experience can help explain a crew’s constraints, but supervision adds coordination, scheduling and communication across people. Ask for a supervised opportunity to prepare a sequence or handoff, and check the experience and decision scope required by the vacancy. An operator credential does not automatically confer supervisory authority."
+    },
+    {
+      "question": "Does a supervisor automatically have OSHA competent-person authority?",
+      "answer": "No. OSHA requires employers to designate competent persons for frequent and regular inspections under its construction program. A supervisor’s title alone does not establish designation, training or authority, and a separate project procedure determines who can decide a release after an issue is resolved."
+    },
+    {
+      "question": "Do operators need the same license in every state?",
+      "answer": "No. Requirements depend on the equipment, state and work. California’s cited rule concerns crane and hoisting apparatus; Washington’s cited rule concerns covered construction cranes and equipment, including training, evaluation and certification conditions. Neither citation creates a blanket rule for every excavator. Check the equipment and assignment with the employer and state agency."
+    },
+    {
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A spreadsheet can add quantities and flag a mismatch; software may format a draft schedule or issue note. A person must verify the source numbers and context, and the employer’s designated people retain the inspection, operating and release decisions. A generated answer cannot establish machine condition, ground suitability or a safe site."
+    },
+    {
+      "question": "Does the paper exercise establish a haul plan?",
+      "answer": "No. It reproduces a calculation in a public sample sheet. Real work needs project-specific material information, equipment, work-area coordination and decisions by authorized people. The numerical example cannot establish site conditions or permission to operate."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupations and training",
+      "links": [
+        {
+          "label": "O*NET construction supervisor",
+          "href": "https://www.onetonline.org/link/summary/47-1011.00"
+        },
+        {
+          "label": "O*NET equipment operator",
+          "href": "https://www.onetonline.org/link/summary/47-2073.00"
+        },
+        {
+          "label": "BLS construction equipment operators",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/construction-equipment-operators.htm"
+        },
+        {
+          "label": "Registered apprenticeship in construction",
+          "href": "https://www.apprenticeship.gov/apprenticeship-industries/construction"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "Wages and methods",
+      "links": [
+        {
+          "label": "O*NET supervisor national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-1011.00"
+        },
+        {
+          "label": "O*NET operator national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2073.00"
+        },
+        {
+          "label": "BLS OEWS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm"
+        },
+        {
+          "label": "BLS May 2025 survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "title": "Federal and state qualifications",
+      "links": [
+        {
+          "label": "OSHA construction safety provisions",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.20"
+        },
+        {
+          "label": "California crane and hoisting qualification",
+          "href": "https://www.dir.ca.gov/Title8/5006.html"
+        },
+        {
+          "label": "Washington covered crane operator qualification",
+          "href": "https://app.leg.wa.gov/wac/default.aspx?cite=296-155-53300"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Public earthwork sample",
+      "links": [
+        {
+          "label": "Caltrans sample earthwork quantity sheet",
+          "href": "https://dot.ca.gov/-/media/dot-media/programs/design/documents/cadd/ppm-examples-quantities-example-65-q6-a11y.pdf",
+          "note": "One page, released September 17, 2018."
+        }
+      ]
+    }
+  ]
+}

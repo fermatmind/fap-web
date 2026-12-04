@@ -1,0 +1,625 @@
+{
+  "pairId": "loan-officers-vs-securities-commodities-and-financial-services-sales-agents",
+  "locale": "en",
+  "title": "Loan Officers vs. Securities, Commodities, and Financial Services Sales Agents: Who Can Answer Which Question?",
+  "description": "Compare preparing a credit file with serving a securities account, including U.S. pay, licensing, registrations and a short handoff exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "One customer brings a brokerage statement to a bank and asks two things: can it support the loan, and can someone update the brokerage account? The loan officer can explain what the lender needs and send a clean credit file for the appropriate decision. The securities representative works within the authority of the brokerage firm and records the customer’s instructions or routes the request to the authorized team. Those two requests may come from the same customer. They turn into different files, approvals and workdays.\n\nThis comparison covers U.S. mortgage and commercial lending as well as client-facing securities and financial sales. The securities occupation also includes commodities and institutional work. Read the specific product, registration and employer before treating a job title as permission to do anything with an account.",
+    "roleA": {
+      "badgeTitle": "Loan Officers",
+      "riasecLabel": "Holland CES",
+      "aliases": "Loan officer, mortgage loan originator where duties fit, commercial loan officer",
+      "keywords": "Underwriting, documentation, Loan Estimate, loan origination system"
+    },
+    "roleB": {
+      "badgeTitle": "Securities, Commodities, and Financial Services Sales Agents",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Registered representative, investment representative, broker where relevant",
+      "keywords": "Client instructions, account records, SEC Regulation Best Interest, SIE, Series 7"
+    },
+    "interviewBoundaryTitle": "Ask about the work you will own",
+    "interviewBoundaryQuestions": [
+      "Who determines which evidence an application can use, and which decisions can the loan officer make without underwriting?",
+      "Which activities can the representative handle in this job, and what changes after registration is approved?"
+    ],
+    "riasecBoundaryNote": "Holland letters describe interest in activities. Eligibility, authority and job performance call for separate evidence."
+  },
+  "topology": {
+    "title": "Two files from one conversation",
+    "summary": "The loan file supports a credit decision. The account record establishes the instruction, responsibility and follow-up.",
+    "ariaLabel": "Three steps per role showing a handoff without shared account authority",
+    "leftZoneTitle": "Loan file",
+    "leftSteps": [
+      {
+        "title": "Clarify purpose",
+        "detail": "Record the loan purpose, required documents and next date. In a covered mortgage workflow, an approved Loan Estimate form distinguishes expected terms and costs from later outcomes."
+      },
+      {
+        "title": "Review the file",
+        "detail": "Use the loan origination system to record what arrived and what remains missing. Flag conflicting documents and separate requests for clarification from underwriting decisions."
+      },
+      {
+        "title": "Close the loop",
+        "detail": "Send a complete file to the right decision maker or act only within delegated authority. Communicate statuses using the lender’s approved workflow."
+      }
+    ],
+    "centerZoneTitle": "Shared customer, separate records",
+    "upperBridge": {
+      "title": "Lender question",
+      "line1": "Ask for institution-approved evidence.",
+      "line2": "Record consent and route only the necessary information."
+    },
+    "lowerBridge": {
+      "title": "Account question",
+      "line1": "Use the brokerage firm’s service channel.",
+      "line2": "Keep the loan status independent."
+    },
+    "rightZoneTitle": "Securities service record",
+    "rightSteps": [
+      {
+        "title": "Establish the instruction",
+        "detail": "Clarify whether the customer is asking for information, a service change or a recommendation. Each involves different responsibilities."
+      },
+      {
+        "title": "Check the assignment",
+        "detail": "Confirm which team has the registration, tools and supervision to handle the request. Preserve the distinction between referral and completion."
+      },
+      {
+        "title": "Record what happened",
+        "detail": "Track receipt, the approved response and the next owner. Keep any required review or customer confirmation visible before closing."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the tasks behind each title",
+    "summary": "Five rows cover work, employers, tools, authority and working conditions. Three more show training, incentives and crossover.",
+    "roleAColumn": "Loan Officers",
+    "roleBColumn": "Securities, Commodities, and Financial Services Sales Agents",
+    "expandButtonLabel": "Show 3 more: Entry and sponsorship, Pipeline and incentives and Career crossover",
+    "collapseButtonLabel": "Hide Entry and sponsorship, Pipeline and incentives and Career crossover",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Main deliverable",
+        "roleA": "A documented credit application with verified and open items separated, a recommendation where assigned, and a record of the terms the customer received. In mortgage work, file timing and disclosure status can affect the rest of the team’s work.",
+        "roleB": "A documented instruction, product communication, account service or transaction record within the assigned product scope. The relevant deliverable may be a confirmed service ticket, client record or supervised principal review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and specialties",
+        "roleA": "Banks, credit unions and finance companies may split residential origination, commercial borrowing and consumer loans among different staff. Commercial roles can involve business relationships and borrower records. Mortgage positions may emphasize volume and starting the file.",
+        "roleB": "Broker-dealers, investment banks and firms serving institutions or commodity customers can assign very different responsibilities. Retail representatives may have an account service and sales remit. Institutional sales and commodities work can draw on different credentials.",
+        "defaultVisible": true
+      },
+      {
+        "id": "materials",
+        "dimension": "Frontline tools and materials",
+        "roleA": "Use a loan origination system, document checklist, verified income or business records and, for covered mortgages, the lender’s disclosure workflow. The file should show which version was reviewed and who can move the application to its next stage.",
+        "roleB": "Use an approved client relationship system, instruction log, product descriptions and firm supervision records. A handoff must allow another authorized employee to see what the client asked and what the firm has confirmed.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Approval boundary",
+        "roleA": "Authority depends on the lender and product. A loan officer can collect and explain evidence, recommend a decision, or act within delegated limits. A file being complete only means it is ready for the next assigned review.",
+        "roleB": "Registration determines part of an associated person’s scope and the firm assigns actual duties. Retail recommendations can carry Regulation Best Interest obligations. The owner for permission and approval may differ from the person recording the instruction.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and deal-breakers",
+        "roleA": "Follow-up for missing documents can collide with sales targets and firm closing dates. Mortgage work can be sensitive to the number of people applying. Ask how the expected pace changes when fewer files fund or several customers need a response at once.",
+        "roleB": "Client availability and market hours can shape the day. Prospecting, supervised communications and deadlines can leave less time for research than a job description implies. Ask how sales expectations change in slow periods and how the firm handles clerical and compliance workload.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and sponsorship",
+        "roleA": "The BLS describes undergraduate education and on-the-job preparation as typical. A covered residential MLO may also need federal registration or state licensure. Ask when you can handle a file, who reviews your work and who pays the credential costs.",
+        "roleB": "A candidate can take the SIE before firm sponsorship. A representative-level exam like Series 7 requires sponsorship. Ask which hours are paid during training and which activities you can handle when registration is still pending.",
+        "defaultVisible": false
+      },
+      {
+        "id": "supply",
+        "dimension": "Pipeline and incentives",
+        "roleA": "Compare a branch that assigns demand with a firm that asks you to develop your own customers. Mortgage compensation can be restricted by federal rules for covered activity. Verify what your employer includes in performance assessment.",
+        "roleB": "Do you inherit accounts, respond to incoming requests or build a book? The answer can affect the day and income risk. Ask which incentives are approved for what work and whether a move to a new client segment changes the formula.",
+        "defaultVisible": false
+      },
+      {
+        "id": "overlap",
+        "dimension": "Career crossover",
+        "roleA": "Customer communication and analyzing records transfer to other financial roles. A loan officer moving to securities still needs to verify training, registration and responsibilities for the target products.",
+        "roleB": "A representative can bring client communication and compliance habits to lending. Credit documentation, underwriting and any mortgage licensing rules require separate preparation.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A statement arrives and an account question comes with it",
+    "summary": "An illustrative lender receives an unsigned scan. Its checklist needs a statement delivered through an approved channel. The customer also asks who can update an address on a brokerage account.",
+    "triggerLabel": "Trigger for a handoff: ",
+    "triggerBody": "The loan desk records receipt but cannot mark the requirement verified. The broker service desk can explain its own authenticated change process.",
+    "triggerCaveat": "The scenario uses invented documents. It preserves separate institution policy, customer consent and approval boundaries.",
+    "rows": [
+      {
+        "stage": "Protect the credit file",
+        "roleLabel": "Loan officer",
+        "tone": "roleA",
+        "verifiedFacts": "A scan arrived and is in the received queue.",
+        "openGaps": "Approved version and underwriting result remain open.",
+        "actionAndApproval": "The loan officer asks for the accepted version. The underwriter owns the decision in this scenario."
+      },
+      {
+        "stage": "Own the account inquiry",
+        "roleLabel": "Securities representative",
+        "tone": "roleB",
+        "verifiedFacts": "The customer has asked for the approved contact-change channel.",
+        "openGaps": "No brokerage update has been confirmed.",
+        "actionAndApproval": "The representative explains the referral. Only the authenticated account service unit can confirm the change."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What completes each record",
+    "recoveryAcceptanceCriteria": "Only close the lender’s request when the required evidence is recorded in the correct file. The brokerage desk records the completed service only after its own approved confirmation. The two statuses can progress at different times.",
+    "defenseLayerNote": "Record receipt, validation and execution separately. An accepted referral confirms who owns the next step."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay, credentials and entry cash flow",
+    "summary": "Read compensation and registration against the actual desk and product.",
+    "salaryHeading": "Current national employee wage estimates",
+    "salaryBody": "The U.S. medians differ by $1,970, while the high-percentile difference is larger. Ordered from the 10th, 25th, 50th, 75th and 90th percentile, May 2025 BLS OEWS annual amounts are $39,430, $52,730, $76,690, $104,080 and $153,180 for Loan Officers (13-2072). For Securities, Commodities, and Financial Services Sales Agents (41-3031), they are $48,040, $56,540, $78,660, $129,950 and $212,880. Both are exact occupational rows for the same national period and annual dollar unit. The group difference describes employee wages across products and locations, with no estimate of the pay difference at two specific employers. OEWS excludes self-employed people, benefits and overtime premiums.\n\nA loan officer may be paid a salary, approved incentives or both. In covered mortgage work compensation can be subject to Regulation Z limits on paying based on transaction terms. A securities employer may offer salary, production-based pay, a commission or a bonus within its compensation and compliance rules. Analyze payments promised to you separately from money the institution receives. Lead assignment, when an incentive becomes payable, and rules for cancellations can matter more in the first year than the published median.\n\nCompare the same city, work hours and level. Price the base, guarantees, incentive definitions, probation, benefits, expenses and payment dates. Set the same five-year start date when comparing a degree with prior-experience or lower-cost training routes. Include net tuition, exam charges, borrowing costs and months until paid work starts. Put any sponsored training pay on its own line. Model months with a small pipeline so the choice does not rely on sales you have yet to earn.",
+    "certs": [
+      {
+        "name": "Residential MLO",
+        "officialScope": "Covered depository and other covered institution employees may need federal registration. Covered non-depository activities can fall under the state licensing framework. NMLS tracks registration and licensing.",
+        "workplaceBoundary": "A registration or license does not give a loan officer underwriting authority. California DFPI and DRE have distinct routes. DRE publishes the MLO endorsement for applicable real estate licensees. New York DFS provides a second state example.",
+        "verificationTips": "Verify institution type, transaction category, NMLS record and state-specific rules.",
+        "officialLinks": [
+          {
+            "label": "CFPB Regulation G federal registration",
+            "href": "https://www.consumerfinance.gov/rules-policy/regulations/1007/103/"
+          },
+          {
+            "label": "CFPB Regulation H state licensing",
+            "href": "https://www.consumerfinance.gov/rules-policy/regulations/1008/103/"
+          },
+          {
+            "label": "California DFPI mortgage originator FAQ",
+            "href": "https://dfpi.ca.gov/regulated-industries/mortgage-loan-originators/mortgage-loan-originators-faqs/"
+          },
+          {
+            "label": "California DRE mortgage loan originator endorsement",
+            "href": "https://www.dre.ca.gov/Licensees/MLOLicense.html"
+          },
+          {
+            "label": "New York DFS mortgage originator oversight",
+            "href": "https://www.dfs.ny.gov/who_we_supervise"
+          }
+        ]
+      },
+      {
+        "name": "FINRA SIE and Series 7",
+        "officialScope": "The SIE can be taken independently. The Series 7 is a representative qualification exam with a sponsorship requirement. Both are required for the general securities representative registration.",
+        "workplaceBoundary": "Passing exams and doing assigned business under active firm registration are separate milestones. This route does not cover every commodity role.",
+        "verificationTips": "Read the job’s registration, sponsorship timeline and required supervisory approvals.",
+        "officialLinks": [
+          {
+            "label": "FINRA SIE exam and registration distinction",
+            "href": "https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam"
+          },
+          {
+            "label": "FINRA Series 7 qualifications",
+            "href": "https://www.finra.org/registration-exams-ce/qualification-exams/series7"
+          }
+        ]
+      },
+      {
+        "name": "Commodity roles and retail recommendations",
+        "officialScope": "NFA distinguishes Associated Person registration by functions where required. The SEC guide covers broker-dealer recommendations involving securities to retail customers.",
+        "workplaceBoundary": "Check which products and activities the employer assigns before choosing an exam. Product approvals and client-facing authority belong to the appropriate firm process.",
+        "verificationTips": "Confirm roles and responsibilities with the employer’s licensing or compliance lead.",
+        "officialLinks": [
+          {
+            "label": "NFA Associated Person registration",
+            "href": "https://www.nfa.futures.org/registration-membership/who-has-to-register/ap.html"
+          },
+          {
+            "label": "SEC Regulation Best Interest compliance guide",
+            "href": "https://www.sec.gov/resources-small-businesses/small-business-compliance-guides/regulation-best-interest"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Offer questions",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Start date",
+        "question": "When would licensing and sponsorship make me eligible for paid client work?"
+      },
+      {
+        "label": "Compensation",
+        "question": "Which written event makes variable pay payable, and what happens if a file is withdrawn?"
+      },
+      {
+        "label": "Work ownership",
+        "question": "Which records or customer relationships can I carry through final review?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "What can you show, and what can you sustain?",
+    "summary": "Choose one skill and one work condition to verify separately.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Working conditions",
+    "skillsOptions": [
+      {
+        "id": "file",
+        "track": "roleA",
+        "label": "Read a file for gaps",
+        "summary": "Mark which document is received, verified or outstanding, with a named next owner.",
+        "interviewQuestions": [
+          "What sample shows a new hire can track an accurate application?"
+        ]
+      },
+      {
+        "id": "account",
+        "track": "roleB",
+        "label": "Separate an instruction and a referral",
+        "summary": "Summarize the customer’s request without implying that a service action already occurred.",
+        "interviewQuestions": [
+          "Who reviews a new representative’s account notes?"
+        ]
+      },
+      {
+        "id": "trace",
+        "label": "Name the real decision maker",
+        "summary": "Use a redacted case to locate who proposed, approved and confirmed a decision.",
+        "interviewQuestions": [
+          "Where can staff see the delegated limits?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "deadline",
+        "track": "roleA",
+        "label": "Manage several file dates",
+        "summary": "Check workload when major deadlines and incomplete materials coincide.",
+        "interviewQuestions": [
+          "Who owns the priority call when underwriting is backed up?"
+        ]
+      },
+      {
+        "id": "demand",
+        "track": "roleB",
+        "label": "Handle client and sales pressure",
+        "summary": "Verify prospecting requirements, schedules and supervision.",
+        "interviewQuestions": [
+          "What does the role do before a new account becomes active?"
+        ]
+      },
+      {
+        "id": "ramp",
+        "label": "Absorb a slow start",
+        "summary": "Check paid training and coverage if the pipeline builds later than planned.",
+        "interviewQuestions": [
+          "How did the latest cohort move into paid customer-facing work?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can I see an anonymized example from intake through review?"
+    ],
+    "crossTrackNote": "Choose a work setting where both the tasks and the conditions make sense for you.",
+    "offlinePrintHint": "Save one answered question and one still open."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes at two financial desks",
+    "summary": "Pick one track. Use this invented record to write an internal note. Every fact needed to decide is on this page. The exercise uses no customer data, accounts, credit decisions or product recommendations.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "CFPB sample Loan Estimate",
+        "href": "https://files.consumerfinance.gov/f/documents/cfpb_buying-a-house_adjustable-rate-loan-estimate.pdf",
+        "note": "Page 1 shows Loan Terms and Estimated Cash to Close. The April statement belongs to a separate intake record."
+      },
+      {
+        "label": "Schwab public address-field walkthrough",
+        "href": "https://www.schwab.com/content/how-to-change-my-contact-information",
+        "note": "The walkthrough shows Profile, Contact Information and address fields after sign-in. The paper case defines its own account-desk approval rule."
+      }
+    ],
+    "factSummaryHeading": "Paper inputs: ",
+    "factSummary": "The CFPB sample puts Loan Terms and Estimated Cash to Close on page 1. That disclosure is separate from supporting-document intake. Loan file C-12 requires an April statement through an approved portal. Its March version is on file. Intake entry E-12 logs receipt of the April statement by email on May 2. Receipt is confirmed. The April requirement stays open because email is outside policy. The officer can request the portal copy. The underwriter makes the credit decision after the file is ready.\n\nSchwab’s walkthrough shows address fields in Contact Information under an authenticated Profile. In brokerage case B-8, the customer’s mailing-address inquiry came through a general channel. The customer has yet to use the authenticated workflow. The representative routes the inquiry. The account desk verifies it, completes the change and records closure.",
+    "taskA": {
+      "title": "Track A — Keep the loan file accurate",
+      "instruction": "Spend one minute reading, three minutes making a three-line file note and one minute checking. Name where the estimate’s terms and cash-to-close fields appear. In the intake note record the version received, its date and channel, the open requirement and the credit decision owner."
+    },
+    "taskB": {
+      "title": "Track B — Route the brokerage question",
+      "instruction": "Spend one minute reading, three minutes drafting a short service record and one minute checking. Identify the request, the approved channel and the person who can close the action."
+    },
+    "rubricTitle": "Review your record",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track and meet both common checks and both checks for your selected track.",
+    "rubricItems": [
+      "Common: Name one confirmed fact and one pending item.",
+      "Common: Keep credit or account approval with the authorized team.",
+      "Track A: Keep the Loan Estimate separate from E-12. Record the April version, May 2 and email as receipt and leave approved intake open.",
+      "Track A: Request the April portal copy, with underwriting left open.",
+      "Track B: Route the address change through the approved authenticated channel.",
+      "Track B: Assign verification and closure to the account desk."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Loan Estimate page 1 shows Loan Terms and Estimated Cash to Close. The April statement requires its own accepted intake record. C-12 has its March copy on file. E-12 logs April received by email May 2. Request April through the approved portal and leave the requirement open until it arrives through that channel. Leave the credit decision with the underwriter after the file is ready.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "B-8 records a general inquiry about changing the brokerage mailing address. I would provide the approved authenticated channel and record that as a referral. The client has yet to complete that workflow. Leave verification and completion pending with the brokerage account desk. The account desk updates the service record after it verifies and completes the change. Nothing in this referral establishes how the lender will treat the separate statement."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks",
+    "title": "Build a four-week paperwork portfolio",
+    "summary": "Use these public examples and invented records. Keep each work product suitable for a portfolio review without accessing a customer, account or transaction.",
+    "tracks": [
+      {
+        "id": "loan",
+        "title": "Loan file operations",
+        "badge": "Loan work",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Build a document register from an invented finance brief. Give every item a date, status, source and owner. A reader should be able to identify a duplicate or missing file."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Annotate a blank CFPB Loan Estimate form and state what three fields describe. Record which fields are estimates and keep a source line for each."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a short handoff for a synthetic file that separates a missing document, its owner and a final decision that remains open. Ask another reader to identify what the loan desk can do."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Run a document reconciliation on a second invented file. Keep the earlier version and a revision log showing whether the change affected completeness or just formatting."
+          }
+        ]
+      },
+      {
+        "id": "account",
+        "title": "Securities service administration",
+        "badge": "Account service",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the FINRA SIE and Series 7 eligibility pages. Make a table of independent exam, sponsorship, registration and assigned duties, with a source for each row."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draft a synthetic account-inquiry register without private information. Give each entry a confirmed instruction, approved recipient and next owner."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a dummy service handoff and a separate compliance question using the SEC’s public guide. State which team has authority to answer and what would be premature to promise."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a report for review using only synthetic entries. Identify three confirmed updates and two pending decisions and ask a reader to trace each to its source."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose your next career step",
+    "summary": "Start with the step that answers the question you still have.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore whether you prefer customer conversations, document review or another administrative task.",
+        "purposeHint": "Name an activity to explore.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Check how deadlines, variable pay and responsible decisions fit the work conditions you want.",
+        "purposeHint": "Identify a work condition to verify.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Career Compare",
+        "description": "If you discover you prefer underwriting or compliance, compare that role with your remaining option.",
+        "purposeHint": "Put a different pair side by side.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record an action",
+        "meta": "Career exploration worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Record the credential, paid start date or workflow authority you verify.",
+        "purposeHint": "Record one observation and a follow-up.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the two occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Loan Officers",
+        "href": "/en/career/jobs/loan-officers"
+      },
+      {
+        "label": "Securities, Commodities, and Financial Services Sales Agents",
+        "href": "/en/career/jobs/securities-commodities-and-financial-services-sales-agents"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "role",
+      "question": "Which role makes the final decision?",
+      "answer": "The assigned lender decides on credit within its delegation structure. On the securities side, the firm assigns registration-dependent responsibilities and controls which account actions, orders or recommendations can be made. An instruction or a status entry can be handled by staff who lack the authority to approve the underlying action."
+    },
+    {
+      "id": "license",
+      "question": "Do all loan officers need a mortgage license?",
+      "answer": "Check the activity and employer. Covered residential mortgage work follows federal registration or state licensing paths as applicable. A commercial lending job can involve different activities and eligibility. Compare California and New York for examples of local licensing, and confirm coverage with the employer before relying on a title."
+    },
+    {
+      "id": "series",
+      "question": "Can I take exams before finding a brokerage job?",
+      "answer": "Yes for the FINRA SIE. Series 7 requires the approved sponsorship described by FINRA. Passing either exam alone leaves other requirements open. Ask how the firm schedules study time, sponsorship and supervised work."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare what the two desks pay?",
+      "answer": "Separate guaranteed pay, variable pay and expenses. Compare how firms grade duties such as ownership of a pipeline, independent review or supervision. Check if the junior job owns real file or client work or mainly rekeys information. For same-city offers at comparable scope, compare lead source, paid hours, bonus trigger, timing, benefits and chargeback terms. Write down which components apply during the first year and after ramp-up."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI help with in 2026?",
+      "answer": "An approved tool such as Excel Copilot can suggest a formula or summarize permitted material. Verify totals, versions and any status it suggests against the original record. Credit decisions, recommendations, consent and account changes remain with the authorized bank or brokerage process. The firm’s approved tools and data policies determine what material can be used."
+    },
+    {
+      "id": "transfer",
+      "question": "What can I carry between the jobs?",
+      "answer": "Customer communications and reliable documentation transfer. Product eligibility and responsibility change. A real example of recording a question, handing it to the right team and following its status is useful evidence when you apply."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work-pay",
+      "title": "Occupations and wage basis",
+      "links": [
+        {
+          "label": "BLS Loan Officers",
+          "href": "https://www.bls.gov/ooh/business-and-financial/loan-officers.htm"
+        },
+        {
+          "label": "BLS Securities, Commodities, and Financial Services Sales Agents",
+          "href": "https://www.bls.gov/ooh/sales/securities-commodities-and-financial-services-sales-agents.htm"
+        },
+        {
+          "label": "O*NET loan tasks",
+          "href": "https://www.onetonline.org/link/summary/13-2072.00#Tasks"
+        },
+        {
+          "label": "O*NET sales agent tasks",
+          "href": "https://www.onetonline.org/link/summary/41-3031.00#Tasks"
+        },
+        {
+          "label": "BLS May 2025 occupational index",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm"
+        },
+        {
+          "label": "BLS wage definitions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        }
+      ]
+    },
+    {
+      "id": "approval",
+      "title": "Registration, scope and pay rules",
+      "links": [
+        {
+          "label": "CFPB Regulation G federal registration",
+          "href": "https://www.consumerfinance.gov/rules-policy/regulations/1007/103/"
+        },
+        {
+          "label": "CFPB Regulation H state licensing",
+          "href": "https://www.consumerfinance.gov/rules-policy/regulations/1008/103/"
+        },
+        {
+          "label": "California DFPI mortgage originator FAQ",
+          "href": "https://dfpi.ca.gov/regulated-industries/mortgage-loan-originators/mortgage-loan-originators-faqs/"
+        },
+        {
+          "label": "California DRE mortgage loan originator endorsement",
+          "href": "https://www.dre.ca.gov/Licensees/MLOLicense.html"
+        },
+        {
+          "label": "New York DFS mortgage originator oversight",
+          "href": "https://www.dfs.ny.gov/who_we_supervise"
+        },
+        {
+          "label": "FINRA Series 7 qualifications",
+          "href": "https://www.finra.org/registration-exams-ce/qualification-exams/series7"
+        },
+        {
+          "label": "FINRA SIE exam and registration distinction",
+          "href": "https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam"
+        },
+        {
+          "label": "SEC Regulation Best Interest compliance guide",
+          "href": "https://www.sec.gov/resources-small-businesses/small-business-compliance-guides/regulation-best-interest"
+        },
+        {
+          "label": "NFA Associated Person registration",
+          "href": "https://www.nfa.futures.org/registration-membership/who-has-to-register/ap.html"
+        },
+        {
+          "label": "CFPB loan originator compensation rule",
+          "href": "https://www.consumerfinance.gov/rules-policy/regulations/1026/36/"
+        }
+      ]
+    },
+    {
+      "id": "reference",
+      "title": "Public forms and approved-software examples",
+      "links": [
+        {
+          "label": "CFPB Loan Estimate explainer",
+          "href": "https://www.consumerfinance.gov/owning-a-home/loan-estimate/"
+        },
+        {
+          "label": "CFPB public forms and samples",
+          "href": "https://www.consumerfinance.gov/compliance/compliance-resources/mortgage-resources/tila-respa-integrated-disclosures/forms-samples/"
+        },
+        {
+          "label": "CFPB sample Loan Estimate, page 1",
+          "href": "https://files.consumerfinance.gov/f/documents/cfpb_buying-a-house_adjustable-rate-loan-estimate.pdf"
+        },
+        {
+          "label": "Schwab public address-field walkthrough",
+          "href": "https://www.schwab.com/content/how-to-change-my-contact-information"
+        },
+        {
+          "label": "Microsoft Copilot in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel"
+        },
+        {
+          "label": "Federal Student Aid aid-offer evaluation",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    }
+  ]
+}

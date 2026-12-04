@@ -1,0 +1,571 @@
+{
+  "pairId": "electronics-engineers-except-computer-vs-materials-scientists",
+  "locale": "zh-TW",
+  "title": "電子工程師 vs 材料科學研究員：接點回報能對版，樣品能代表哪一批",
+  "shortTitle": "電子工程師 vs 材料科學研究員",
+  "description": "C33 接點差異報告中的板卡 K2 和接點紀錄 J7 可對版，M4 只見樣品編號，取樣批次待查。比較臺灣兩職的報告證據、責任、薪資及資格，附紙面試做。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "C33 接點差異報告中的板卡 K2 和接點紀錄 J7 可對版，M4 只見樣品編號，取樣批和代表性待查。這裡的電子工程聚焦非電腦硬體類產品的電路、板卡和驗證。電子工程師查哪個產品版和用途需要補證，材料科學研究員追取樣原件及是否能代表產品。想負責產品判讀可看前者；想從樣品、對照和可重查紀錄求證，後者較常需要保持問題開放。",
+    "roleA": {
+      "badgeTitle": "電子工程師",
+      "riasecLabel": "何倫 RIC",
+      "aliases": "硬體研發、電子電路工程師",
+      "keywords": "板版次、接點證據、驗證報告"
+    },
+    "roleB": {
+      "badgeTitle": "材料科學研究員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "材料研究、失效分析研究員",
+      "keywords": "試片、取樣批、適用性"
+    },
+    "interviewBoundaryTitle": "追到成品驗證，還是釐清材料證據的適用範圍",
+    "interviewBoundaryQuestions": [
+      "你能改寫驗證需求，還是只轉交量測資料？",
+      "樣品的取樣來源及後來可對外的材料報告由誰覆核？"
+    ],
+    "riasecBoundaryNote": "何倫前三，電子工程師為實作、研究、事務，獨立 RIC；材料科學研究員為研究、實作、事務，獨立 IRC。若想把觀察限定在樣品及實驗問題，試材料。若想把影響寫回產品驗證要求，看電子。"
+  },
+  "topology": {
+    "title": "同一張異常報告要做兩份證據索引",
+    "summary": "板卡紀錄回答哪些資料能用於產品判讀，試片紀錄回答樣品是否代表報告所指的一批。先沿兩條線去查原件。",
+    "ariaLabel": "電子工程師與材料科學研究員的工作交接",
+    "leftZoneTitle": "從成品及版本回證據",
+    "leftSteps": [
+      {
+        "title": "先查板版",
+        "detail": "對照板卡版次、接點報告與適用條件。可以追回來源時才放進已知欄，報告心中的假設另留。"
+      },
+      {
+        "title": "找允收和驗證對口",
+        "detail": "產品的允收條件若還沒核，先交待補問題，避免把樣品觀察換寫成出貨結論。"
+      },
+      {
+        "title": "交工程備忘",
+        "detail": "寫哪個人核產品覆核範圍、哪個人依核可登錄，讓品質角色能重查。"
+      }
+    ],
+    "centerZoneTitle": "C33 接點差異交接報告",
+    "upperBridge": {
+      "title": "板卡和接點紀錄",
+      "line1": "留適用版及允收待證",
+      "line2": "寫交工程主管的問題"
+    },
+    "lowerBridge": {
+      "title": "試片與取樣單",
+      "line1": "查取樣批回證據",
+      "line2": "材料結論待批次確認"
+    },
+    "rightZoneTitle": "從試片回取樣鏈",
+    "rightSteps": [
+      {
+        "title": "識別批次與樣品",
+        "detail": "先把試片標示、取樣批及交接證明對起來。若只看見代碼，明寫有哪個原件、缺哪一段。"
+      },
+      {
+        "title": "確認能回答的研究問題",
+        "detail": "材料檢測沒有包含每種成品狀態。拿觀察與研究問題對照，再查校正證明和報告適用界線。"
+      },
+      {
+        "title": "給下一個資料持有人",
+        "detail": "報告尚未能外發時把原始結論留在核可範圍內。補證未來由研究主管決定是否擴大詮釋。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列對照整機與材料研究",
+    "summary": "預設五列是產出、證據、工具、核可、合作方。展開 2 列查看聘用與代價。",
+    "roleAColumn": "電子工程師",
+    "roleBColumn": "材料科學研究員",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合入行與工作代價",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "日常交付物",
+        "roleA": "交板版與產品判讀依據，提出哪些證據足以寫進驗證，哪些只能標疑點。看實際案子是否能提需求與跟結果。",
+        "roleB": "交樣品身份、材料觀察、對照研究報告及適用界限。把能解釋的現象與待驗證的原因分欄。",
+        "defaultVisible": true
+      },
+      {
+        "id": "proof",
+        "dimension": "什麼算有證據",
+        "roleA": "版本、測試條件、原報告頁及允收條件。題內 J7 可對板版，仍不能推最後驗收。",
+        "roleB": "取樣批、樣品序號、量測日期、校正及保存鏈。沒有批次資料先保留未知。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "工作工具",
+        "roleA": "電路設計文件、問題追蹤、資料表、版本與驗證紀錄；工具用於回到原件和結果來源。",
+        "roleB": "樣品簿、量測報告、批次管理及文獻；在機構授權範圍查記錄，原始及摘要需可連回。",
+        "defaultVisible": true
+      },
+      {
+        "id": "limits",
+        "dimension": "誰准用及簽署",
+        "roleA": "工程或品質主管按公司授權核報告，若涉及法定技師業務另依法規辦。產品放行看權責及證據。",
+        "roleB": "研究主管覆核觀察與用途，正式分析報告按機構授權及認可範圍。即使報告完成，成品允收由產品端核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "通常交給誰",
+        "roleA": "與硬體驗證、製造品質和材料研究共同追判讀，讓缺件不用口頭傳到下一班。",
+        "roleB": "與設備與研究同仁、取樣窗口及品保對資料。先確定委託問題跟實際試片能回答的問題一致。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行與作品",
+        "roleA": "面談查電子工程、電路與讀報告的要求，可帶匿名版本比較、缺證及影響說明。依法簽證另按受託。",
+        "roleB": "研究經驗或學歷依原聘缺及計畫。可展示有樣品來源、觀察界限和可重作的通用結果，避免放未核資料。",
+        "defaultVisible": false
+      },
+      {
+        "id": "pressure",
+        "dimension": "工時與工作代價",
+        "roleA": "產品改版遇交期會多輪回歸與客戶追問，有無同事備援或能提變更影響工時。",
+        "roleB": "排樣、報告覆核、補取樣證明會拉長週期，資料不齊時要承受沒有簡單結論的壓力。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "接點證據可追，樣品批次仍待查",
+    "summary": "C33 在同一頁列板卡、接點檔與 M4 樣品編號。這次只交內部，原因、成品放行和對外報告都還未成立。",
+    "triggerLabel": "交接時間：",
+    "triggerBody": "10:25，K2 板版、J7 接點紀錄可對；M4 只見編號，未見與取樣批連結的原件。",
+    "triggerCaveat": "10:45 兩軌各自追證。只填已收、未證、何人核三欄，不新增抽樣、量測或實物工作。",
+    "rows": [
+      {
+        "stage": "交電子適用範圍",
+        "roleLabel": "電子工程師",
+        "tone": "roleA",
+        "verifiedFacts": "K2 和 J7 可對版。",
+        "openGaps": "產品允收基準未見，找品質文件窗口。",
+        "actionAndApproval": "電子主管核備忘，電子承辦依核可登錄。"
+      },
+      {
+        "stage": "交材料取樣疑問",
+        "roleLabel": "材料科學研究員",
+        "tone": "roleB",
+        "verifiedFacts": "M4 有樣品編號。",
+        "openGaps": "取樣批連結未見，找樣品收件窗口。",
+        "actionAndApproval": "材料研究主管核待查表，材料助理依核可登錄。"
+      },
+      {
+        "stage": "交回同一張封面",
+        "roleLabel": "交接窗口",
+        "tone": "roleA",
+        "verifiedFacts": "本輪只供內部。",
+        "openGaps": "原因判定、正式放行、對外報告均未核。",
+        "actionAndApproval": "保留原件實際用途，待負責角色取得書面再更新。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "留得下來源和不足",
+    "recoveryAcceptanceCriteria": "逐件找得到板版、樣品編號、取樣批缺件、核可人與下一窗口。把代表性與其他尚未證明的解釋留作待查。",
+    "defenseLayerNote": "題面不含設備、試片製作或失效重現；只核紙上記錄。"
+  },
+  "payAndCerts": {
+    "title": "研究聘期和產品研發分開看",
+    "summary": "本頁對照產品電子和材料研究。材料工作可能位於研發機構、製造商或大學，雇主性質須查，不把一個行業當共同市場。",
+    "salaryHeading": "同時看電子寬組及研究寬組",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本。人數與當月平均經常性薪資取 114 年 7 月底在職全時受僱者；平均全年薪資所得取 113 年全年均在職的全時受僱者，包括薪資扣繳憑單的給付總額及法定不列入薪資課稅的退撫提撥。表 3 電機、電子工程師 143,816 人，月平均新臺幣 75,649 元、年平均 140.6 萬元；數理工程及地球科學研究人員 903 人，月平均 76,607 元、年平均 111.6 萬元。表 5 電子零組件製造業子欄的電機、電子工程師 54,509 人，月平均 82,498 元、年平均 184.1 萬元，同子欄的數理工程及地球科學研究人員是三短橫，無可引用數值。表 15 專業、科學及技術服務業總計研究合組 888 人，月平均 76,900 元、年平均 111.9 萬元。材料科學研究員未獨立列出，這些寬組平均不可相減為同縣市職名差。調查排除金門、連江、公共行政業、國防部所屬軍事機關工廠、免辦工商登記的團體福利社或消費合作社、學校實習場所、救濟機關習藝所與監獄人犯作業場所等，也不含部分工時、無酬家屬、自營作業者及未支薪雇主。\n\n電子職核本薪、固定責任津貼、績效和改版加班，問是否有驗收與客訴獎金。材料研究可問經常薪給、研究經費的聘期與薪級、發表或研發獎金及是否跨實驗室。固定給付按聘書，資料或試片責任不應只看職名。\n\n月平均和年平均的在職條件及統計期間不同。以同縣市、同職級、同聘任型態的書面保底年額除以全年約定工時，另列補件、設備排程後的延時、部分夜間做報告與跨部門會議；計畫獎金及條件津貼都分欄。",
+    "certs": [
+      {
+        "name": "一般電子研發與電子工程技師",
+        "officialScope": "考選部技師考試列電子工程技師類科。法定執業須有相應技師證書，通常須具二年以上服務年資，領有效執業執照並加入該科技師公會。經檢覈或全部、部分科目免試及格屬年資例外。",
+        "workplaceBoundary": "產品硬體的工作範圍依雇主及委託內容。未有法定技師責任時，仍要照工程覆核或品質授權核報告。",
+        "verificationTips": "先問聘缺是否另有法定委託，若有再問電子工程科別、適用範圍、執照、公會及本人簽署。",
+        "officialLinks": [
+          {
+            "label": "勞動部電子工程人員職能基準",
+            "href": "https://icap.wda.gov.tw/File/datum/107026001v3.pdf#page=1",
+            "note": "公開索引第 1 頁，電子工程人員 V3，MPM2152-001v3，2024-12-15 更新。PDF 偶逾時，引用職務重點為設計、系統整合、測試及試量產。"
+          },
+          {
+            "label": "考選部技師考試規則修正附表",
+            "href": "https://wwwc.moex.gov.tw/main/controls/wHandEditorExtend_File.ashx?Fun=Menu&file_id=1664&item_id=235&menu_id=235#page=11",
+            "note": "115 年 3 月 30 日修正附件實體第 11 頁，列電子工程技師；其他應考須知依官方公告。"
+          },
+          {
+            "label": "全國法規資料庫《技師法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=J0030022",
+            "note": "依第 5、7、8、13、16、24 條查技師證書、年資、執業方式、科別、簽署及公會。"
+          }
+        ]
+      },
+      {
+        "name": "材料檢測與認可範圍",
+        "officialScope": "工研院奈米共同實驗室公開說明有材料檢測、失效診斷並為 TAF 評鑑認可的校正實驗室。",
+        "workplaceBoundary": "認可涉及機構或特定能力範圍；雇用材料研究員另看學經歷。拿到認可報告也要看樣品、方法及確切適用範圍。",
+        "verificationTips": "查看公開服務區與可查的認可項，再問此職能否解讀結果、核樣品來源或正式出具報告。",
+        "officialLinks": [
+          {
+            "label": "工研院奈米共同實驗室｜量測與分析",
+            "href": "https://emda.itri.org.tw/service/service07.aspx",
+            "note": "公開服務用來辨識材料檢測、量測校正、失效診斷各自提出的問題。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談問可以看到哪一層證據",
+    "interviewChecklistQuestions": [
+      {
+        "label": "產品",
+        "question": "請看一項版本差異，由我補依據還是由其他組核？"
+      },
+      {
+        "label": "材料",
+        "question": "樣品來源與校正能查多少原件，誰能限縮說法？"
+      },
+      {
+        "label": "薪資",
+        "question": "計畫或職等、晚上整理報告及跨組支援如何算？"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜C33 接點差異交接報告",
+    "summary": "任選板版或材料一軌，寫一則內部交班。外部原件談服務種類，核心資料在題內。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "勞動部電子工程人員職能基準",
+        "href": "https://icap.wda.gov.tw/File/datum/107026001v3.pdf#page=1",
+        "note": "公開索引第 1 頁，電子工程人員 V3，MPM2152-001v3，2024-12-15 更新。PDF 偶逾時，引用職務重點為設計、系統整合、測試及試量產。"
+      },
+      {
+        "label": "工研院奈米共同實驗室｜量測與分析",
+        "href": "https://emda.itri.org.tw/service/service07.aspx",
+        "note": "公開服務用來辨識材料檢測、量測校正、失效診斷各自提出的問題。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "共用｜10:25，C33 只做內部交接。K2 板版和 J7 接點紀錄可對版，M4 有樣品編號。原因判定、正式放行與對外報告皆未核。\n\nA 軌｜10:45，電子承辦問品質文件窗口，產品允收基準未收到；電子主管核版本備忘，電子承辦依核可登錄。\n\nB 軌｜10:45，材料助理向樣品收件窗口問 M4 的取樣批連結，原件未見。材料研究主管核待查表，材料助理依核可登錄。",
+    "taskA": {
+      "title": "A 軌｜交板版索引",
+      "instruction": "留板版對應、待補書面及下一個窗口。"
+    },
+    "taskB": {
+      "title": "B 軌｜記樣品編號與批次待證",
+      "instruction": "列 M4 可確認資訊、缺批次與交件分工。"
+    },
+    "rubricTitle": "任選一軌核四格",
+    "rubricHeading": "寫出資料可證到哪",
+    "rubricPassRule": "先核兩個共用條件，再核本軌兩個條件。",
+    "rubricItems": [
+      "共用：C33 只內部，原因、正式放行及對外報告皆未核。",
+      "共用：10:45 查指定對口，選軌主管先核，由選軌承辦依核可登錄。",
+      "A軌：K2 板版與 J7 可對版。",
+      "A軌：產品允收基準未見，問品質文件窗口。",
+      "B軌：M4 只可證有編號，取樣批連結未見。",
+      "B軌：材料助理向樣品收件窗口查缺件，未有證前留批次未知。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "C33 的 K2 板版和 J7 接點紀錄可對版。我先寫來源，留產品允收基準未收。十點四十五分由電子承辦問品質文件窗口，電子主管核版本備忘，電子承辦依核可登錄。這份交班只在內部使用，原因判定、正式放行和對外報告都未核，接手人仍須逐件查。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "C33 的 M4 有樣品編號，取樣批的連結原件未見。十點四十五分由材料助理請樣品收件窗口補來源，把批次留未知。材料研究主管核待查表後，材料助理依核可登錄。這張紙只供內部交班，不對樣品範圍做外推；原因、正式放行和對外報告均未核。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週整理兩批匿名證據",
+    "summary": "免費 iCAP 索引及工研院公開服務說明。下方均有匿名離線值，不使用真正試片或實驗。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "板版判讀",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "借 iCAP 設計、整合、測試三類。離線用板 Z1 同接點單 Q7 可對，整合回覆未收，建一頁資料用途表。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "按工研院材料檢測與失效診斷的分類，另加電子件 Z2 只內閱且結果待證，寫樣品報告和產品結論兩個範圍。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "給一則品質回覆「允收表另案」。劃出 Z1、Z2 的已有、用途、缺件及可接手的品質對口。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交兩版產品證據索引，請同學重查何者能對版，何者仍不能放行。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "材料樣品證據",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "借奈米共同實驗室材料檢測、失效診斷、校正分類。離線用試片 N9、N10，只有 N9 有批碼 G4，先做樣品索引。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用公開平台的校正類別另設匿名報告 K6，報告對應日期齊，樣品掛接未明。寫一張證據能證什麼的待查表。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "附第二張收件卡，N10 只有收件時間，主管只核內部摘要。交批次、可引用範圍和待問對口。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "給同學 N9/N10 及 K6 一頁匿名報告，請標已知樣品、批次未知及研究用途。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把證據可追性放進面談",
+    "summary": "比對你要負責產品或材料哪段結果，以及現在能讀唯一原件還是只能看別人的摘要。",
+    "skillsHeading": "可用作品證明的能力",
+    "skillsOptions": [
+      {
+        "id": "board",
+        "track": "roleA",
+        "label": "會核板版與原報告",
+        "summary": "把報告內容與版別置同一列。",
+        "interviewQuestions": [
+          "可以直接查歷史板版和產品允收嗎？"
+        ]
+      },
+      {
+        "id": "quality",
+        "track": "roleA",
+        "label": "能整理驗證缺件",
+        "summary": "把已有資料和待驗證的問題分開。",
+        "interviewQuestions": [
+          "驗證要求誰有批准權？"
+        ]
+      },
+      {
+        "id": "chain",
+        "track": "roleB",
+        "label": "會查試片及批次",
+        "summary": "做樣品來源鏈的可追欄。",
+        "interviewQuestions": [
+          "研究者能核取樣單嗎？"
+        ]
+      },
+      {
+        "id": "query",
+        "track": "roleB",
+        "label": "能寫觀察限制",
+        "summary": "給一項材料證據只能證到的範圍。",
+        "interviewQuestions": [
+          "認可報告和研究草稿各由誰核？"
+        ]
+      }
+    ],
+    "conditionsHeading": "可接受的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "deadline",
+        "track": "roleA",
+        "label": "接受產品截期",
+        "summary": "查工程更改後加班及測證排程。",
+        "interviewQuestions": [
+          "支援幾個產品線？"
+        ]
+      },
+      {
+        "id": "lab",
+        "track": "roleB",
+        "label": "接受研究反覆追證",
+        "summary": "補樣品資料會延後說法。",
+        "interviewQuestions": [
+          "有沒有專人管樣品來源？"
+        ]
+      },
+      {
+        "id": "term",
+        "track": "roleB",
+        "label": "能承擔計畫聘期",
+        "summary": "確認計畫期、續聘及待遇。",
+        "interviewQuestions": [
+          "交付只要求報告或含發表？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請用匿名退件說明你能查什麼、建議重查什麼以及哪些結論由誰核。"
+    ],
+    "crossTrackNote": "先比較是否由你把證據寫成判斷，接著問你能否追到原件和批准。",
+    "offlinePrintHint": "圈出一個原件代號、一個待證欄、自己想承擔的決策。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "先看較偏產品或研究",
+        "description": "用兩種工作任務對照興趣。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "再看研究與交付方式",
+        "description": "把自己對結果、時限和合作的偏好列清楚。目前作答頁及完整興趣報告範例使用簡體中文。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "繼續比產品相鄰職",
+        "description": "用已有及待證區別下一組。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "把問題帶去面談",
+        "description": "寫出哪一份報告可查及批准人。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "電子工程師職業檔案",
+        "href": "/zh-TW/career/jobs/electronics-engineers-except-computer"
+      },
+      {
+        "label": "材料科學研究員職業檔案",
+        "href": "/zh-TW/career/jobs/materials-scientists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "role",
+      "question": "電子工程師與材料科學研究員交付有何差異？",
+      "answer": "電子工程師把報告對回板版、使用條件與驗收依據。材料研究員以樣品、取樣及對照支持可能的材料解釋，明確寫出適用範圍。兩方可用同一封面協作。"
+    },
+    {
+      "id": "pay",
+      "question": "材料研究與電子職的薪資怎麼比？",
+      "answer": "問待遇範圍、本薪、固定津貼及條件獎金。再問年資、產品驗收責任或研究案主責怎麼定級調薪。以一份匿名退件查可看原件、能否建議與看到核決，區分只轉寄或整理表。同縣市同職級同聘型，用保底年額除以全年約定工時。"
+    },
+    {
+      "id": "qual",
+      "question": "材料檢測認可會自動成為研究員的個人執照嗎？",
+      "answer": "機構認可與個人聘用不同。查認可證書適用的範圍與實驗室報告權責。電子若另屬依法技師業務，要核電子工程技師資格、有效執照、公會及簽署人。"
+    },
+    {
+      "id": "report",
+      "question": "同一份接點紀錄能說出材料原因嗎？",
+      "answer": "接點紀錄可供組織問題，而材料結論要對照試片、批次和用途。沒有代表性或品質基準，交接只記已知，保留原因待證。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 可以替代產品或材料判讀嗎？",
+      "answer": "經許可可整理去識別報告的欄名、版次及缺件。電子工程師核產品條件、材料研究員核觀察和適用限制，正式批准由指定主管按原件。"
+    },
+    {
+      "id": "upload",
+      "question": "作品是否要附完整研究報告？",
+      "answer": "可交一份自己建立的匿名樣品鏈、版號、缺件和負責人。雇主資料及未獲授權的研究報告保留於原環境。"
+    },
+    {
+      "id": "accept",
+      "question": "材料數據足以讓成品通過驗收嗎？",
+      "answer": "還需產品的驗收條件和核決。接手時把材料證據適用的批次和能推斷什麼並列，不能以某一片觀察替所有成品。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "a",
+      "title": "A 軌職務與試做",
+      "links": [
+        {
+          "label": "勞動部電子工程人員職能基準",
+          "href": "https://icap.wda.gov.tw/File/datum/107026001v3.pdf#page=1",
+          "note": "公開索引第 1 頁，電子工程人員 V3，MPM2152-001v3，2024-12-15 更新。PDF 偶逾時，引用職務重點為設計、系統整合、測試及試量產。"
+        },
+        {
+          "label": "考選部技師考試規則修正附表",
+          "href": "https://wwwc.moex.gov.tw/main/controls/wHandEditorExtend_File.ashx?Fun=Menu&file_id=1664&item_id=235&menu_id=235#page=11",
+          "note": "115 年 3 月 30 日修正附件實體第 11 頁，列電子工程技師；其他應考須知依官方公告。"
+        },
+        {
+          "label": "全國法規資料庫《技師法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=J0030022",
+          "note": "依第 5、7、8、13、16、24 條查技師證書、年資、執業方式、科別、簽署及公會。"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "title": "B 軌職務與試做",
+      "links": [
+        {
+          "label": "工研院奈米共同實驗室｜量測與分析",
+          "href": "https://emda.itri.org.tw/service/service07.aspx",
+          "note": "公開服務用來辨識材料檢測、量測校正、失效診斷各自提出的問題。"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "勞動部職類與行業薪資",
+      "links": [
+        {
+          "label": "勞動部 114 職類別薪資調查｜合訂本實體第 8 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=8",
+          "note": "以下依該頁原職類、行業欄及月年不同母體，案內金額均新臺幣。"
+        },
+        {
+          "label": "勞動部 114 職類別薪資調查｜合訂本實體第 30 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30",
+          "note": "以下依該頁原職類、行業欄及月年不同母體，案內金額均新臺幣。"
+        },
+        {
+          "label": "勞動部 114 職類別薪資調查｜合訂本實體第 65 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=65",
+          "note": "以下依該頁原職類、行業欄及月年不同母體，案內金額均新臺幣。"
+        },
+        {
+          "label": "勞動部 114 職類別薪資調查｜合訂本實體第 136 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=136",
+          "note": "以下依該頁原職類、行業欄及月年不同母體，案內金額均新臺幣。"
+        }
+      ]
+    }
+  ]
+}

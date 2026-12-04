@@ -1,0 +1,599 @@
+{
+  "pairId": "chemistry-teachers-postsecondary-vs-chemists",
+  "locale": "zh-TW",
+  "title": "大專校院化學教師 vs 化學家：同一張量測表，你想拿來教課還是簽分析？",
+  "description": "比較臺灣大專校院化學教師與化學家的課綱、評量、量測證據、任用與薪資，並做一題離線練習。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "拿到三個飲用水鈣濃度讀值，大專校院化學教師先想學生會把平均、單位或分散搞混在哪裡。化學家先查讀值屬於哪個樣品和方法版本，才決定報告能說什麼。前者會交課綱、評量、回饋和校系要求的教研成果；後者要交一份讓同事可以追溯的分析與限制。喜歡把概念拆給學生，先看教職；喜歡長時間追查資料不一致、守住報告用語，就多看分析與研發。",
+    "roleA": {
+      "badgeTitle": "大專校院化學教師",
+      "riasecLabel": "何倫 ISR",
+      "aliases": "大學化學系教師、應用化學系專任教師",
+      "keywords": "課程綱要、普通化學、評量設計"
+    },
+    "roleB": {
+      "badgeTitle": "化學家",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "化學分析專員、化學研究員",
+      "keywords": "原始紀錄、方法驗證、報告簽核"
+    },
+    "interviewBoundaryTitle": "從一堂課或一份報告問出責任",
+    "interviewBoundaryQuestions": [
+      "甄聘職級要交哪些教學、研究和服務成果？普通化學課誰定評量方式？",
+      "有人要求今天出報告，原始檔與方法版本對不上時，誰可擋、誰能授權簽報告？"
+    ],
+    "riasecBoundaryNote": "費馬職業檔案何倫向量前三碼為 ISR、IRC，獨立簡碼為 IS、IRC。研究型都在前，教職另涉及向人解釋與教學陪伴，分析職著重重複查證。以實際課務、聘任資格與證據能力判斷。"
+  },
+  "topology": {
+    "title": "同一張表交出不同成果",
+    "summary": "教學要規劃學生學習與回饋，分析要證明量測條件及來源。兩側都先確認資料可以作何用途。",
+    "ariaLabel": "課程判斷及化學分析交付",
+    "leftZoneTitle": "大專校院化學教師",
+    "leftSteps": [
+      {
+        "title": "把能力寫進課綱",
+        "detail": "從普通化學或分析化學的教學目標出發，決定要學生讀懂單位、辨認離散、解釋限制或能用圖表示。把目標寫成課內可完成的評量，讓助教也知道要核什麼。"
+      },
+      {
+        "title": "把原始數值改成能解釋的教材",
+        "detail": "可用自編資料示範怎麼算，再安排同學互相解釋同一個結論可能有哪些誤讀。不同學生先備知識有差，示範、練習、回饋所需時間應和課表對上。"
+      },
+      {
+        "title": "對課程與教研負責",
+        "detail": "保存課綱、規準、學生如何改善的去識別摘要，並依職務分配處理研究指導與服務。研究或儀器需求和課內借用規則各留證據。"
+      }
+    ],
+    "centerZoneTitle": "原數、單位與用途",
+    "upperBridge": {
+      "title": "教與用前的查證",
+      "line1": "資料原始數字、日期及單位一致，才進下一步。",
+      "line2": "教師可拿合成材料出題；機構資料另經同意才可用。"
+    },
+    "lowerBridge": {
+      "title": "試算與正式文件分開",
+      "line1": "學習上的答案可練推論尺度；分析草稿用來尋找待核證據。",
+      "line2": "教學及分析各核自己的用途，不互相代簽。"
+    },
+    "rightZoneTitle": "化學家",
+    "rightSteps": [
+      {
+        "title": "先比來源、版次和單位",
+        "detail": "確認樣品代號、收到時間、紀錄欄與正式方法是否一致。每一格讀值留原檔和方法版次；出現未證變更時先標草稿，避免行銷與客戶把初值當正式結果。"
+      },
+      {
+        "title": "看數據能支持到哪",
+        "detail": "將重複讀值、平均和差距分開，再查是否有方法適用範圍及必要品質紀錄。報表中的單位與小數位需可回查，不直接替單一數字加上安全或法規結論。"
+      },
+      {
+        "title": "交由有權人複核",
+        "detail": "分析人員寫例外與已知，必要時由主管判定須補記或延後。涉及認證報告，要核機構認可範圍、方法、報告簽署人及相應權限，再由獲授權承辦交付。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "你每天要交的是什麼",
+    "summary": "同一個化學背景可以跨兩軌，但課程及分析各有需要長期擔責的工作。先選要持續練的那一項。",
+    "roleAColumn": "大專校院化學教師",
+    "roleBColumn": "化學家",
+    "expandButtonLabel": "展開 3 項",
+    "collapseButtonLabel": "收合進階對照",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "工作交付",
+        "roleA": "大學部或研究所的課綱、教學進度、評量與回饋。專任聘書還可含研究、指導與系務，權重核各校。",
+        "roleB": "方法比較、分析紀錄、適用性證據、報告草稿與例外說明。是否簽正式報告依實驗室授權。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "工作環境",
+        "roleA": "課堂、辦公室、系務及研究空間，學期形式影響備課高峰。需向學生和同儕解釋複雜概念。",
+        "roleB": "研究機構、企業研發或第三方測試。和品質、專案、客戶及其他分析人員協作，條件依雇主與方法。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "一線工具",
+        "roleA": "課程大綱、題目、評量規準、教學平台與試算表。改課前核目標、難度及影響。",
+        "roleB": "樣品清冊、分析儀器的結果檔、實驗室資訊管理系統、方法版本表及審閱紀錄。工具仍需校驗來源。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "工作代價",
+        "roleA": "授課之外應計備課、批改、學生會談、研究申請與服務。在同一學期，課程與研究時程可能互相卡住。",
+        "roleB": "追不到原檔會延後交付，重做核對或方法驗證可能占掉原先排程。客戶時限急時仍須說明哪些條件未證。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "遇到沒答案怎麼辦",
+        "roleA": "拆成學生能說出已知及未知的問題，安排回饋再查理解。避免把尚未教過的方法計進成績。",
+        "roleB": "凍結當版資料並記缺口，等權責人或來源補件。只有內部試算時，報告不寫成對外經核版本。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "任用入口",
+        "roleA": "大專教師資格依職級審定，甄聘樣本可要求博士、研究經歷及開課規劃；依公告核對。",
+        "roleB": "分析或研發聘用核學歷和專長。認證是實驗室層級，報告簽署還需符合方法範圍與單位授權。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "跨軌要補",
+        "roleA": "成果解釋及匿名教材可轉做研發溝通，補查證方法、文件權限及客戶規格。",
+        "roleB": "熟悉方法證據能接教學，但還需課程設計、評量、指導與校系資格審定。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "驗收標準",
+        "roleA": "學生能報讀值範圍、單位及限制；教學團隊也能用同一規準回饋。",
+        "roleB": "第三人由原值與版本重算，報告句子不跨適用範圍，審閱與發送權有紀錄。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "原表沒附方法版次的交接",
+    "summary": "同一份合成量測摘要被送到大一教學工作會議及分析組。教師可將它當練習，分析組需先核對試算和正式資料。",
+    "triggerLabel": "注意差一格：",
+    "triggerBody": "收到三個數字及單位，方法版本只有檔名記號，尚未取得帶日期的核准紀錄。",
+    "triggerCaveat": "課內可練平均與極差，但三筆數值不表示符合飲用標準，也不可當正式樣品報告。",
+    "rows": [
+      {
+        "stage": "給課堂試讀",
+        "roleLabel": "大專校院化學教師",
+        "tone": "roleA",
+        "verifiedFacts": "讀值三筆均有相同單位，合計可重算。",
+        "openGaps": "不知道採樣、方法版次或外部允收條件。",
+        "actionAndApproval": "先以合成教材提列教學目標及觀察證據，交課程負責人核可用途。"
+      },
+      {
+        "stage": "釐清文件來源",
+        "roleLabel": "化學家",
+        "tone": "roleB",
+        "verifiedFacts": "內部草稿有原數與日期，無對應作業核准紀錄。",
+        "openGaps": "未知所用方法是否採當版，以及原數是否能進正式報告。",
+        "actionAndApproval": "分析主管核待查卡與範圍，授權人聯絡來源，不發正式報告。"
+      },
+      {
+        "stage": "完成下一次交接",
+        "roleLabel": "大專校院化學教師",
+        "tone": "roleA",
+        "verifiedFacts": "兩份工作文件有不同用途、來源日期與負責人。",
+        "openGaps": "方法版次的提供者與回覆日期尚未確認。",
+        "actionAndApproval": "承辦只傳核可摘要。資料補齊後，教學與分析各按自身條件重新驗收。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交接完成的條件",
+    "recoveryAcceptanceCriteria": "教學版有分數與限制，分析卡有待查版次、原值與不對外發送的理由；保留原件並明確約定下一次複核。",
+    "defenseLayerNote": "課程負責人核教學卡及可提供範圍，分析主管核分析卡及範圍；授權承辦依各自規則交付。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資與任用條件",
+    "summary": "可查的是兩個不同聘用環境；大專的薪級和企業的分析工作級距各依聘書，無全臺同口徑單職差額。",
+    "salaryHeading": "先核統計口徑，再核聘書",
+    "salaryBody": "勞動部 114 年職類別薪資調查月薪取 114 年 7 月底在職、年薪取 113 年全年均在職，限全時受僱；排除政府機關、小學以上公私立學校、兼職和自營。大專教師不在範圍，表 17 的補教不可代替。表 3 的「數理工程及地球科學研究人員」903 人、月均經常性 76,607 元、年均所得 111.6 萬元；表 15 研究發展服務業同群 888 人、76,900 元、111.9 萬元；表 5 製造業總計同群未公布。人數指 7 月底，研究廣組未分化學家，兩職沒有可相減的個別數。\n\n適用《教師待遇條例》看本薪或年功薪、各類加給與獎金；兼任鐘點、學術獎勵、研究補助及研究經費應分列，計畫預算非個人津貼。中山大學化學系可見教師公告中的教研及彈性薪資制度線索；某化學分析專員招募按學經歷、證照核薪。分析職問等級是否含方法開發、維護設備、班別或客戶覆核，固定與浮動以書面約定。\n\n在同一通勤區比較同樣聘期的底薪、保證月數與津貼。教職另估課前備課、批改或指導，分析另估同時負責的方法、等儀器時段及報告修訂。把未保證的業績、彈性給付與資源分開，請人事拿去識別的升等、調薪條件說明該職何時能接核心交付。",
+    "certs": [
+      {
+        "name": "大專化學教師資格與聘任",
+        "officialScope": "專科以上學校依教師職級辦理資格審定。以助理教授申請為例，博士或同等學歷、成績優良及具專門著作是一條法定途徑；另有符合規定的經歷及著作等途徑。",
+        "workplaceBoundary": "公開公告可另要求研究方向、博士後或同等經歷、課綱等，明示專任或兼任。甄聘和資格審定須看校方及適用程序。",
+        "verificationTips": "帶著公告查職級、代表成果、教學安排與各關核准人。",
+        "officialLinks": [
+          {
+            "label": "《專科以上學校教師資格審定辦法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0030024",
+            "note": "資格審定、作品類型與學校送審程序。"
+          },
+          {
+            "label": "《教育人員任用條例》",
+            "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=FL009439",
+            "note": "專科以上教師等級分列，含助理教授資格第 16-1 條；不把單一校系公告件列為全臺法定條件。"
+          },
+          {
+            "label": "中山大學化學系專任教師公告",
+            "href": "https://enews.nsysu.edu.tw/p/404-1046-378773.php?Lang=zh-tw",
+            "note": "2027 起聘示例，教學理念、教學計畫、研究計畫、儀器需求和經歷；相鄰徵聘段資料分開。"
+          },
+          {
+            "label": "陽明交大應化系教師公告",
+            "href": "https://tjn.moe.edu.tw/EduJin/Opening/Detail?num=31386",
+            "note": "2026-11-09，至少兩門課程綱要及可建立獨立研究方向，條件僅限此例。"
+          }
+        ]
+      },
+      {
+        "name": "化學分析任用與認證",
+        "officialScope": "化學分析職缺依雇主要求核領域、學歷、方法與品質工作；TAF 認證範圍授予機構。",
+        "workplaceBoundary": "是否能擔任認證報告簽署人，要核實驗室自己的認可方法及簽署資格。課程結訓不自動等同簽署權。",
+        "verificationTips": "面談讓雇主指認能學的量測工具、可逐漸負責的欄位與授權安排。",
+        "officialLinks": [
+          {
+            "label": "勞動部職訓網化學相關研究員",
+            "href": "https://course.taiwanjobs.gov.tw/learningMap/jobCategoryDetail?id=d7766713-a82a-47c4-9a5c-41f8eb86afad",
+            "note": "化學現象、分析與改良，屬工作分類；現場程序不採用。"
+          },
+          {
+            "label": "台灣就業通化學分析專員公告",
+            "href": "https://job.taiwanjobs.gov.tw/internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=43146",
+            "note": "2026-07-31 雇主單例，分析方法開發調整、實務訓練及依學經歷核薪。"
+          },
+          {
+            "label": "TAF ISO/IEC 17025 測試實驗室",
+            "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/",
+            "note": "機構、認可資料及認證標誌使用邊界；不授個人執照。"
+          },
+          {
+            "label": "TAF 化學測試實驗室簽署說明",
+            "href": "https://www.taftw.org.tw/report/2021/41/chemical/",
+            "note": "報告簽署人能力範圍及實驗室內授權。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談核薪和工時",
+    "interviewChecklistQuestions": [
+      {
+        "label": "教職審定",
+        "question": "這個聘任職級看代表著作或其他專業成果嗎？課授、服務及研究各有哪些給付？"
+      },
+      {
+        "label": "分析定級",
+        "question": "新進做方法改善、資料判讀、產品或客戶回覆的階段和對應調薪為何？"
+      },
+      {
+        "label": "正常與高峰",
+        "question": "各自一學期或一季的工時、課務高峰、期限與支援人力如何寫進聘書？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "挑你想收到的回饋",
+    "summary": "比對重做一份分析或改寫一個評量，哪種回饋你真正願意接受。面談時再核對工作是否涵蓋核心交付。",
+    "skillsHeading": "我想練的能力",
+    "skillsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "想把誤解講明白",
+        "summary": "你願意聽學生怎麼理解均值，再改一道題或回饋。",
+        "interviewQuestions": [
+          "誰核課程評量和教學研究？"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleB",
+        "label": "喜歡由數字往回查",
+        "summary": "你會看原始檔、版本與能否再現同一報告。",
+        "interviewQuestions": [
+          "分析人員如何取得方法變更紀錄？"
+        ]
+      },
+      {
+        "id": "option-3",
+        "label": "在交件前標記未知",
+        "summary": "保留合成試算和正式資料界線，能把不適用的結論說清楚。",
+        "interviewQuestions": [
+          "誰核外部提供的內容？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我想核的條件",
+    "conditionsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "任用及教研分配",
+        "summary": "問專任、兼任、授課科目與學位或經歷要求。",
+        "interviewQuestions": [
+          "指定必開的課、研究與服務工作各多少？"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleB",
+        "label": "方法與簽審權",
+        "summary": "問雇主要求的是報告配置、資料解釋還是方法開發。",
+        "interviewQuestions": [
+          "何時能參與方法核對或簽署訓練？"
+        ]
+      },
+      {
+        "id": "option-3",
+        "label": "有效工時與支持",
+        "summary": "學期或實際工作周期不同，先看正常與高峰。",
+        "interviewQuestions": [
+          "有教學助理或獨立的品質協作者嗎？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "甄聘職級要交哪些教學、研究和服務成果？普通化學課誰定評量方式？",
+      "有人要求今天出報告，原始檔與方法版本對不上時，誰可擋、誰能授權簽報告？"
+    ],
+    "crossTrackNote": "教學與研發都可能需要寫清方法，優先問清教研、課務或方法和軟硬體支援分配。",
+    "offlinePrintHint": "先保存空白版本對照或自編教材，留下確認事項的日期與窗口。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘：一表三數，你的讀者是誰？",
+    "summary": "任選一軌。臺大公開課綱可看課程種類，TAF 原頁說明機構及方法範圍。以下飲用水標籤例全為紙面合成，無須操作或找資料。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "臺大化學系公開課程綱要",
+        "href": "https://www.ch.ntu.edu.tw/undergraduate-syllabus.html",
+        "note": "普通化學、分析化學及實驗課程分列，正式綱要依校方指定課程網。"
+      },
+      {
+        "label": "TAF ISO/IEC 17025 測試實驗室",
+        "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/",
+        "note": "機構、認可資料及認證標誌使用邊界；不授個人執照。"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummary": "五月七日模擬資料，同一紙面標籤的鈣濃度三個讀值為四點八、五點零、五點二毫克每公升。留原值；算術平均是總和除三，極差是最大減最小。實際採樣、方法版次與可對外引用的條件不明。\n\n課程負責人核教學卡與可提供範圍；分析主管核分析卡及其範圍。各由授權承辦交，數字只用於紙面。",
+    "taskA": {
+      "title": "A 軌交教學卡",
+      "instruction": "寫平均與極差，提一個讓同學說出單位與限制的問題。標明已知、未知與交付人。"
+    },
+    "taskB": {
+      "title": "B 軌交分析卡",
+      "instruction": "寫平均與極差，保留方法與採樣缺口及不能外送的原因，說明誰核卡。"
+    },
+    "rubricTitle": "核對交付",
+    "rubricHeading": "共用與各軌檢核",
+    "rubricPassRule": "選一軌作答，通過共用及所選軌的所有評分條件。",
+    "rubricItems": [
+      "共用：保留五月七日、原值與毫克每公升，列採樣、版次及對外條件未知，授權承辦交。",
+      "A軌：平均五點零、極差零點四，留單位或限制的教學提問，課程負責人核卡和範圍。",
+      "B軌：兩個結果正確，不發正式報告，分析主管核卡及範圍，待方法版本或來源確認。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "五月七日留原值四點八、五點零、五點二，平均五點零、極差零點四毫克每公升。問學生「同一單位的平均告訴你什麼，還有什麼不知道？」採樣、方法版次及對外條件未知。課程負責人核教學卡和可提供範圍，授權承辦再交。保留三筆原數供重算。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "五月七日原讀值四點八、五點零、五點二毫克每公升。平均五點零、極差零點四，單位相同。採樣、方法版次及對外條件未知，先找來源與版次證明，不發正式報告。分析主管核卡及可提供範圍，授權承辦交接摘要，原值照留。此卡先注明僅供內部。"
+  },
+  "tools": {
+    "title": "做完試做後的下一步",
+    "summary": "取教學卡或分析卡去問下一個職缺。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "整理興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "accent",
+        "title": "何倫職業興趣測驗 60 題",
+        "description": "回想你偏好解釋一件事，或是用來源查同一份結果。",
+        "purposeHint": "把興趣記成一件想練的事。",
+        "ctaLabel": "開始職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核對工作方式",
+        "meta": "費馬職業測驗 94 題",
+        "tone": "roleB",
+        "title": "費馬職業測驗 94 題",
+        "description": "把課表、報告期限和重做的時間放在一起核工作偏好。目前作答頁與完整興趣報告範例使用簡體中文。",
+        "purposeHint": "用真實交付核對工作條件。",
+        "ctaLabel": "查看職業測驗入口",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "繼續比較",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "雙職業對比",
+        "description": "可追加材料、品管或技術教學比較，先問交件再看職稱。",
+        "purposeHint": "用同一條件看另一職缺。",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下求職行動",
+        "meta": "職涯探索工作表",
+        "tone": "neutral",
+        "title": "職涯探索工作表",
+        "description": "寫下要查的課程負荷、資料權限、年資與調薪方式。",
+        "purposeHint": "記下要找的證據和窗口。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "大專校院化學教師職業檔案",
+        "href": "/zh-TW/career/jobs/chemistry-teachers-postsecondary"
+      },
+      {
+        "label": "化學家職業檔案",
+        "href": "/zh-TW/career/jobs/chemists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay-level",
+      "question": "臺灣大專化學教師和化學家薪資多少？",
+      "answer": "大專不在調查；化學家沒有可比單一數字。教師的本薪或年功薪、加給或彈性給付，以及分析職的底薪、班次和績效，應分聘書核。"
+    },
+    {
+      "id": "pay-grade",
+      "question": "系所與分析雇主各如何定級調薪？",
+      "answer": "教職先確認聘任職級、採計年資、考核和加給條件。分析職確認資料覆核、方法開發或技術簽署是否列為調薪能力，請雇主提供適用職等。"
+    },
+    {
+      "id": "pay-scope",
+      "question": "怎麼辨認只發教材或只轉抄儀器報表的職缺？",
+      "answer": "請對方示範一個去識別的工作案例，說你是否能定一項評量、改進一種方法、追誤差或簽覆核。若只傳資料，確認如何轉入核心工作。"
+    },
+    {
+      "id": "pay-compare",
+      "question": "同城同層級的兩份聘書怎麼比？",
+      "answer": "同期間列保證月薪、月數、津貼、備課與批改、值班及報告時數。沒有保證的計畫獎勵或額外支援，另列條件再估。"
+    },
+    {
+      "id": "job",
+      "question": "只具分析經歷就能任大專教師嗎？",
+      "answer": "先查校系公告和所需職級的法定審定條件；分析經驗可作成果證明，還要看教學及聘用路徑。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 可協助到哪裡？",
+      "answer": "核可工具可用合成讀值整理成課堂題面或版本核對清單。教師審題及評量，化學家核來源和適用範圍，認證報告仍由有權人核簽。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "教研任用與化學分析",
+      "links": [
+        {
+          "label": "中山大學化學系專任教師公告",
+          "href": "https://enews.nsysu.edu.tw/p/404-1046-378773.php?Lang=zh-tw",
+          "note": "2027 起聘示例，教學理念、教學計畫、研究計畫、儀器需求和經歷；相鄰徵聘段資料分開。"
+        },
+        {
+          "label": "陽明交大應化系教師公告",
+          "href": "https://tjn.moe.edu.tw/EduJin/Opening/Detail?num=31386",
+          "note": "2026-11-09，至少兩門課程綱要及可建立獨立研究方向，條件僅限此例。"
+        },
+        {
+          "label": "中興大學化學系教師公告",
+          "href": "https://tjn.moe.edu.tw/EduJin/Opening/Detail?num=30726",
+          "note": "2026-09-15，博士、博士後與授課領域；頁面欄與公告內文名額不一致，本文不引名額。"
+        },
+        {
+          "label": "《專科以上學校教師資格審定辦法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0030024",
+          "note": "資格審定、作品類型與學校送審程序。"
+        },
+        {
+          "label": "《教育人員任用條例》",
+          "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=FL009439",
+          "note": "專科以上教師等級分列，含助理教授資格第 16-1 條；不把單一校系公告件列為全臺法定條件。"
+        },
+        {
+          "label": "勞動部職訓網化學相關研究員",
+          "href": "https://course.taiwanjobs.gov.tw/learningMap/jobCategoryDetail?id=d7766713-a82a-47c4-9a5c-41f8eb86afad",
+          "note": "化學現象、分析與改良，屬工作分類；現場程序不採用。"
+        },
+        {
+          "label": "台灣就業通化學分析專員公告",
+          "href": "https://job.taiwanjobs.gov.tw/internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=43146",
+          "note": "2026-07-31 雇主單例，分析方法開發調整、實務訓練及依學經歷核薪。"
+        },
+        {
+          "label": "勞動部職業分類化學家",
+          "href": "https://statdb.mol.gov.tw/html/svy12/%E7%AC%AC2%E6%AC%A1%E4%BF%AE%E8%A8%82.pdf#page=18",
+          "note": "PDF 18 舊版職業定義，只理解研究與分析，不能取作本年度薪資映射。"
+        },
+        {
+          "label": "TAF 化學測試實驗室簽署說明",
+          "href": "https://www.taftw.org.tw/report/2021/41/chemical/",
+          "note": "報告簽署人能力範圍及實驗室內授權。"
+        },
+        {
+          "label": "TAF 認證文件架構及用途",
+          "href": "https://www.taftw.org.tw/report/2024/52/TAFAR10/",
+          "note": "區分規範與指引，測試校正 ISO/IEC 17025 和醫學 ISO 15189。"
+        }
+      ]
+    },
+    {
+      "id": "salary",
+      "title": "薪資與調查範圍",
+      "links": [
+        {
+          "label": "勞動部 114 年調查統計方法",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/",
+          "note": "樣本與月年在職期間。"
+        },
+        {
+          "label": "勞動部 114 年調查摘要",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/114summary.pdf#page=6",
+          "note": "PDF 6 小學以上公私校、政府機關、兼職與自營不在調查。"
+        },
+        {
+          "label": "勞動部 PSDN 表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30",
+          "note": "PDF 30–35；研究廣組 PDF30 ODS XML 11：903／76,607／111.6。PDF31 表演 ODS XML 81：1,729／36,739／47.8；PDF32 醫學及病理檢驗 ODS XML 115：10,270／51,378／77.1。"
+        },
+        {
+          "label": "勞動部 PSDN 表 5",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=40",
+          "note": "製造業合表原 ODS XML 12 數理工程及地球科學研究人員總計未公布，無可用細職行情。"
+        },
+        {
+          "label": "勞動部 PSDN 表 15",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=136",
+          "note": "PDF136 專業科學及技術服務業總計、PDF142 研究發展服務業分欄；同職群 ODS 實體 12 均 888／76,900／111.9，非兩筆獨立薪酬。"
+        },
+        {
+          "label": "勞動部 PSDN 表 17",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=160",
+          "note": "第 160–163 頁，只含學前及教育輔助與其他教育業。補教與大專、學校課務均不能等同。"
+        },
+        {
+          "label": "《教師待遇條例》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0150046",
+          "note": "第 3、4 條看適用與本薪、年功薪、加給、獎金，兼任及專案另核。"
+        }
+      ]
+    },
+    {
+      "id": "try",
+      "title": "公開課程及分析原件",
+      "links": [
+        {
+          "label": "臺大化學系公開課程綱要",
+          "href": "https://www.ch.ntu.edu.tw/undergraduate-syllabus.html",
+          "note": "普通化學、分析化學及實驗課程分列，正式綱要依校方指定課程網。"
+        },
+        {
+          "label": "臺大普通化學開放式課程",
+          "href": "https://ocw.aca.ntu.edu.tw/courses/103S115",
+          "note": "內容與授課對象；只用公開的計量概念，不取操作。"
+        },
+        {
+          "label": "TAF ISO/IEC 17025 測試實驗室",
+          "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/",
+          "note": "機構、認可資料及認證標誌使用邊界；不授個人執照。"
+        },
+        {
+          "label": "TAF 校正／測試實驗室座談",
+          "href": "https://www.taftw.org.tw/report/2026/59/2025-OJT/",
+          "note": "方法適用性、合約及認證標誌問答；座談用途。"
+        },
+        {
+          "label": "TAF 測試方法適用範圍文件",
+          "href": "https://www.taftw.org.tw/export/sites/taf/files/document/01.pdf#page=2",
+          "note": "PDF 2 認證範圍及方法適用性，僅借查核與保留佐證。"
+        },
+        {
+          "label": "TAF 查詢認可名錄說明",
+          "href": "https://www.taftw.org.tw/report/2014/14/scheme/",
+          "note": "查方法與能否出具帶認證標誌的報告；本頁不引用歷史家數。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,614 @@
+{
+  "pairId": "business-continuity-planners-vs-loss-prevention-managers",
+  "locale": "en",
+  "title": "Business Continuity Planners vs. Loss Prevention Managers: Restart Receiving or Resolve the Stock Discrepancy?",
+  "shortTitle": "Business Continuity Planners vs. Loss Prevention Managers",
+  "description": "An outage delays a shipment. Compare how U.S. continuity planners restore retail operations and how loss prevention managers verify stock and safety records.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A store’s receiving screen comes back just as two trucks pull in. One shipment matches the paperwork and the other has an unverified count one carton below its transfer record. The continuity planner assembles the plan for resuming the service. The loss prevention manager helps establish what the variance records support and which inventory decisions must remain open. Consider continuity if you want to plan how a disrupted operation keeps working. Consider loss prevention if you want to examine inventory evidence and get a fair, documented correction across stores or a distribution network.",
+    "roleA": {
+      "badgeTitle": "Business Continuity Planners",
+      "riasecLabel": "Holland ECI",
+      "aliases": "Business resilience or continuity coordinator as search terms",
+      "keywords": "Essential functions, backup capacity, recovery time and exercises"
+    },
+    "roleB": {
+      "badgeTitle": "Loss Prevention Managers",
+      "riasecLabel": "Holland CEI",
+      "aliases": "Asset protection or loss prevention manager as search terms",
+      "keywords": "Shrink, stock variance, documentation and staff safety"
+    },
+    "interviewBoundaryTitle": "Walk through a receiving exception",
+    "interviewBoundaryQuestions": [
+      "Would I maintain recovery priorities across sites or direct a review of unresolved inventory records?",
+      "Can I see who accepts a partial restart and who can approve an inventory adjustment?"
+    ],
+    "riasecBoundaryNote": "FermatMind’s Holland badges rank the three highest interest dimensions in each profile. Use them to identify activities to try. Verify preparation, performance and authorization separately."
+  },
+  "topology": {
+    "title": "A continuity decision and an inventory decision",
+    "summary": "A store can plan partial receiving where operations policy allows it. Continuity looks at delays and dependencies. Loss prevention reviews the evidence behind a count discrepancy. Store operations needs to see both questions answered separately.",
+    "ariaLabel": "Work passes between Business Continuity Planners and Loss Prevention Managers.",
+    "leftZoneTitle": "Business Continuity Planners",
+    "leftSteps": [
+      {
+        "title": "Rank the work",
+        "detail": "Identify loads and customer impact."
+      },
+      {
+        "title": "Confirm the backup",
+        "detail": "Check staff and record availability."
+      },
+      {
+        "title": "Present recovery evidence",
+        "detail": "Request acceptance for defined work."
+      }
+    ],
+    "centerZoneTitle": "Delayed receiving",
+    "upperBridge": {
+      "title": "Operations to loss prevention",
+      "line1": "Transfer IDs and timing",
+      "line2": "Stock held for review"
+    },
+    "lowerBridge": {
+      "title": "Loss prevention to operations",
+      "line1": "Verified count or open variance",
+      "line2": "Documented posting boundary"
+    },
+    "rightZoneTitle": "Loss Prevention Managers",
+    "rightSteps": [
+      {
+        "title": "Match the documents",
+        "detail": "Connect transfer and count records."
+      },
+      {
+        "title": "Record the variance",
+        "detail": "Keep cause separate from the count."
+      },
+      {
+        "title": "Refer the correction",
+        "detail": "Record the accountable inventory owner."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Retail stores, distribution and regional responsibility",
+    "summary": "A store visit means different things in these careers. A planner observes how a location would keep a critical service running. A loss prevention manager may review inventory evidence, coach staff on documentation and track follow-up across sites.",
+    "roleAColumn": "Business Continuity Planners",
+    "roleBColumn": "Loss Prevention Managers",
+    "expandButtonLabel": "Show Day-to-day tools, Entry and mobility (2 more)",
+    "collapseButtonLabel": "Hide 2 extra dimensions",
+    "rows": [
+      {
+        "id": "work-1",
+        "dimension": "Stores and essential services",
+        "roleA": "Map when point of sale, receiving or inventory lookup is essential to keeping the operation useful. Work with store leadership to classify which activities can wait and what evidence shows that the alternate workflow is ready.",
+        "roleB": "Work with store leadership to review unexplained differences between stock records and observed counts. Give each open item an owner and keep the reason for any correction traceable. Use the evidence to separate an inventory adjustment from a wider pattern needing review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-2",
+        "dimension": "Distribution and partner work",
+        "roleA": "At a retail chain or distributor, use a business process analysis to trace dock staffing, vendor appointments, inventory availability and carrier communications. Ask which other site or manual process has been evaluated as a backup.",
+        "roleB": "At a distribution center or regional retailer, compare cycle count results and transfer records across the handoffs each lot actually took. A difference can arise from timing, paperwork, count error or another cause. A number on its own does not identify its cause.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-3",
+        "dimension": "Training and repeat work",
+        "roleA": "Design a tabletop exercise around a dated business problem and capture what failed to meet the recovery time objective. Put that result in an after-action report with a person responsible for the next check.",
+        "roleB": "Prepare staff to write clear reports, ask for a supervisor and document decisions without speculation. Review repeated documentation gaps and assign a corrective improvement to the business process that produces the missing records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-4",
+        "dimension": "Approval and commitment",
+        "roleA": "The planner proposes a phased return and collects evidence. A named site or operations owner acts on the continuity plan’s authority. An authorized receiving team carries out the approved process.",
+        "roleB": "The loss prevention manager can document the count discrepancy and recommend that it stay open. Adjustment rights and approval belong with the people listed in the inventory policy. Department leadership decides what follow-up is appropriate.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-5",
+        "dimension": "Work conditions and tradeoffs",
+        "roleA": "An exercise or disruption can pull nights or early mornings into a calendar built around planned reviews. Getting several sites to validate a dependency can also mean travel and long gaps between the first report and resolution.",
+        "roleB": "A multi-site role can mix travel, standing in stores and difficult discussions about unresolved records. Ask about visits during peak periods, who shares after-hours calls, and whether duties involve frontline security or only management and documentation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-6",
+        "dimension": "Day-to-day tools",
+        "roleA": "Use a business impact analysis worksheet, an alternate workflow diagram and time-stamped exercise log. Keep recovery success tied to an observed operation, such as staff completing receiving with a usable record.",
+        "roleB": "Use cycle count sheets, inventory transfer documents and an incident register. The loss prevention role needs a usable way to log shrink patterns and corrections without placing names or unsupported conclusions in circulated reports.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-7",
+        "dimension": "Entry and mobility",
+        "roleA": "Retail operations, logistics and exercise coordination can build relevant evidence. Use a portfolio to show one recovery decision and the dependency that made it hard. Ask who reviews plan ownership and what counts as a useful test.",
+        "roleB": "Inventory operations, distribution and internal audit can supply experience with counts and documents. A first role should clarify whether you will coach, review evidence or perform separately regulated guard duties. Each responsibility has a different preparation path.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Decide which shipment is ready after maintenance",
+    "summary": "At a simulated retail warehouse the receiving application comes back after a delayed maintenance window. A replenishment lot has a complete count. The second lot shows a variance between the transfer sheet and the intake document.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "Operations wants to reopen receiving without creating a disputed stock balance. The shift lead asks whether the matching shipment can move and what evidence to retain for the unmatched shipment.",
+    "triggerCaveat": "The warehouse policy and records are synthetic. The example concerns partial workflow acceptance and inventory documentation only.",
+    "rows": [
+      {
+        "stage": "Plan the partial restart",
+        "roleLabel": "Business Continuity Planners",
+        "tone": "roleA",
+        "verifiedFacts": "The inbound queue has a time-critical matched lot, and the policy allows phased receiving under a named approver.",
+        "openGaps": "The second lot’s total cannot be established from the current record.",
+        "actionAndApproval": "The planner documents priority and the observed readiness check. The operations lead authorizes the matched lot for receiving staff."
+      },
+      {
+        "stage": "Document the variance",
+        "roleLabel": "Loss Prevention Managers",
+        "tone": "roleB",
+        "verifiedFacts": "The second lot has a transfer record for 10 cartons and an unverified count of nine. The difference is one carton. The cause and actual inventory remain open for reconciliation.",
+        "openGaps": "Whether the entry or the count explains it remains unknown.",
+        "actionAndApproval": "The loss prevention manager requests documented verification. The designated inventory approver decides any later adjustment after the discrepancy is reconciled."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Give two records to the next shift",
+    "recoveryAcceptanceCriteria": "A receiving record shows the matching lot was processed within the documented target and identifies the employee who entered it under authorization. A separate open item records the unmatched lot, discrepancy, status, evidence and inventory owner. The next shift should know precisely which lot is still waiting for review.",
+    "defenseLayerNote": "Continuity measures when the service can perform defined work. Inventory oversight preserves an accurate record of what went through and what remains unresolved. A partial restart succeeds when both records carry the same lot identifiers and distinct statuses."
+  },
+  "payAndCerts": {
+    "title": "Management pay, early-career routes and guard-duty boundaries",
+    "summary": "A continuity planner may work from a company hub and serve several regions. Loss prevention management may sit in a store, distribution facility or multi-site program. Pricing can reflect the employer and the responsibilities it assigns to the position.",
+    "salaryHeading": "Wages and the cost of getting in",
+    "salaryBody": "The broad operations row’s 90th percentile exceeds the broad management row’s median. Those distributions overlap even though the OEWS median differs materially. May 2025 U.S. BLS Occupational Employment and Wage Statistics (OEWS) annual percentiles, 10th through 90th in 10/25/50/75/90 order, are $47,880, $62,640, $83,050, $114,010, $150,010 for Business Operations Specialists, All Other (13-1199) and $74,300, $102,880, $141,900, $186,300, $238,270 for Managers, All Other (11-9199). The same-period state medians are California $87,570 and $174,560, respectively and New York $83,450 and $167,200, respectively. These are two residual parent groups. Their published values can be compared as benchmarks for those groups only. The data leave the named job-title pay gap unknown. OEWS covers wage and salary employment and measures straight-time gross wages. It excludes overtime premiums, shift differentials and employer benefit costs.\n\nContinuity can be a salaried corporate or public-service role with assignment-specific call coverage. A retail offer can state base, a performance plan or an allowance tied to territory and travel. Learn how the employer measures the management work: sites supported, people supervised, readiness exercises, corrective actions or control improvements. Ask which of those counts for the next level and how targets are measured. A broad management pay row includes work far outside retail loss prevention.\n\nBuild a five-year cash plan for the degree or training route. Subtract net tuition, fees and income forgone, then identify the interest and repayment schedule for any borrowing. Compare it against moving up from paid inventory or logistics work with training support. Compare same-city base cash and paid hours, then price mileage, scheduled trips, call coverage, retirement and other benefits separately. Use the written eligibility rules for incentives, especially when transfer between stores changes the territory used to measure a result.",
+    "certs": [
+      {
+        "name": "Continuity qualification and delegation",
+        "officialScope": "FEMA describes continuity planning for essential functions and reconstitution.",
+        "workplaceBoundary": "Employers decide who can activate a plan or accept a recovered operation. Training can demonstrate competence but does not carry incident authority.",
+        "verificationTips": "Check the job’s actual approval and activation assignment, including alternate coverage.",
+        "officialLinks": [
+          {
+            "label": "FEMA continuity program",
+            "href": "https://www.fema.gov/emergency-managers/national-preparedness/continuity",
+            "note": "Agency continuity program, document library and explanation of essential functions."
+          },
+          {
+            "label": "Ready Business impact analysis worksheet",
+            "href": "https://www.ready.gov/sites/default/files/2020-07/business-impact-analysis-worksheet.pdf#page=1",
+            "note": "Timing and impact fields."
+          }
+        ]
+      },
+      {
+        "name": "Guard registration when duties cross the boundary",
+        "officialScope": "California BSIS describes covered proprietary private security officers and their registration before work. New York DOS describes guard registration training and renewal requirements.",
+        "workplaceBoundary": "Those requirements attach to covered security guard duties. Inventory analysis and personnel management cannot be classified from a manager’s title alone.",
+        "verificationTips": "Ask the employer to identify the job’s duties and confirm any guard registration classification with the regulator before accepting.",
+        "officialLinks": [
+          {
+            "label": "California BSIS proprietary private security officer fact sheet",
+            "href": "https://www.bsis.ca.gov/forms_pubs/ppso_fact",
+            "note": "Definition and registration before performing the covered work."
+          },
+          {
+            "label": "New York Department of State guard training",
+            "href": "https://dos.ny.gov/security-guard-training-requirements",
+            "note": "Training for covered registrations and renewal, with separate categories."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Read the written terms",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Territory",
+        "question": "How many locations and periods of travel are budgeted and how are expenses reimbursed?"
+      },
+      {
+        "label": "Coverage",
+        "question": "What happens to my schedule or pay if a location needs help outside regular hours?"
+      },
+      {
+        "label": "Level",
+        "question": "Does progression depend on staff, site scope or ownership of documented improvements?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build retail readiness and inventory work samples",
+    "summary": "Use the Ready Business and agency references with invented stores and products. Make work samples a hiring team can review from an offline packet without personal data or operational security details.",
+    "tracks": [
+      {
+        "id": "portfolio-a",
+        "title": "Business Continuity Planners",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the Ready Business impact worksheet to compare receiving, customer pickup and point of sale under two durations. Identify which function becomes urgent first and say what consequence changes your ranking."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use FEMA’s process analysis to draw one dependency per category: staff, information, equipment and supplier. Document which could be replaced and the owner who verifies the substitute."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the FEMA reconstitution description to write a tabletop observation sheet for a limited restart. Give each of two steps a time mark and a visible acceptance criterion."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a one-page after-action report from synthetic outcomes. Name two failed assumptions and the operations owner who would review corrected evidence at a later exercise."
+          }
+        ]
+      },
+      {
+        "id": "portfolio-b",
+        "title": "Loss Prevention Managers",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the O*NET inventory review tasks to draft a stock variance register. Write four synthetic rows with a product ID, expected and recorded count, evidence ID and one unresolved cause field."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the OSHA workplace violence overview for its emphasis on employer prevention and training. Draft a non-operational reporting and supervisor follow-up handout with three acceptable examples of neutral wording."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the California BSIS and New York DOS descriptions. Prepare a duty classification memo with two hypothetical descriptions, flag a duty question in each and identify the regulator to ask."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build an inventory adjustment review checklist using the O*NET documentation duties. Give each of three synthetic records a reason, evidence field and decision owner, then identify what cannot be approved yet."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check whether the retail work itself fits",
+    "summary": "Imagine an inventory dispute and a disrupted service in the same week. Choose the evidence work you want to practice. Then decide separately how much travel and how much unplanned coordination you can take on.",
+    "skillsHeading": "Which skills would you like to develop?",
+    "skillsOptions": [
+      {
+        "id": "item-0-1",
+        "track": "roleA",
+        "label": "Map operational dependencies",
+        "summary": "Follow one retail process beyond software and list one staff, supplier and information dependency.",
+        "interviewQuestions": [
+          "Would my plan cover stores, a warehouse or both?"
+        ]
+      },
+      {
+        "id": "item-0-2",
+        "track": "roleB",
+        "label": "Reconcile a count",
+        "summary": "Link a discrepancy to source records before recommending follow-up. Leave the reason open if evidence is missing.",
+        "interviewQuestions": [
+          "Which store records would I review before proposing a correction?"
+        ]
+      },
+      {
+        "id": "item-0-3",
+        "track": "roleA",
+        "label": "Write a phased restart",
+        "summary": "Show which limit keeps an otherwise working service from restarting fully.",
+        "interviewQuestions": [
+          "Who verifies an alternate workflow before it enters the plan?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Which conditions can you take on?",
+    "conditionsOptions": [
+      {
+        "id": "item-1-1",
+        "track": "roleB",
+        "label": "Visit the sites",
+        "summary": "Consider travel, store hours and how many teams you would train or support.",
+        "interviewQuestions": [
+          "How many visits are scheduled in the first month, and how is travel paid?"
+        ]
+      },
+      {
+        "id": "item-1-2",
+        "track": "roleA",
+        "label": "Respond during downtime",
+        "summary": "Determine how often you are assigned coverage and who backs up the planner.",
+        "interviewQuestions": [
+          "Is there a rotation, and what is the response expectation?"
+        ]
+      },
+      {
+        "id": "item-1-3",
+        "track": "roleB",
+        "label": "Carry sensitive conversations",
+        "summary": "Practice describing what documents show without attributing intent or fault.",
+        "interviewQuestions": [
+          "Who reviews the language and receives a sensitive report?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "When a record from a busy store is incomplete, who helps get a reliable answer?"
+    ],
+    "crossTrackNote": "Being good at operational analysis does not settle which work conditions you can carry. Use the two lists to make two different interview requests.",
+    "offlinePrintHint": "Write down one skill you want to practice and one work condition you need to verify before you talk to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes: Clear one shipment and hold one variance",
+    "summary": "Choose one track. Write a short note with the lot IDs and decision owner. Use the public source or the desk summary. All shipment details and approvals here are simulated.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Desk packet: ",
+    "factSummary": "Reference idea: record the impact of a delay separately from the inventory records that need reconciliation.\n\nSimulation: at 11:40, the receiving workflow can process one lot before its noon cutoff. Lot S1 has ten cartons on both the signed transfer and the verified count. Lot S2 has ten on the transfer and nine on an unverified count. No cutoff is assigned to S2. The policy allows phased receiving. The operations lead approves the restart, receiving staff execute it, and the inventory controller approves any later count adjustment after reconciliation.",
+    "publicLinks": [
+      {
+        "label": "Ready Business impact analysis worksheet",
+        "href": "https://www.ready.gov/sites/default/files/2020-07/business-impact-analysis-worksheet.pdf#page=1",
+        "note": "The fields distinguish when a function is interrupted and the effect of delay."
+      },
+      {
+        "label": "O*NET loss prevention managers",
+        "href": "https://www.onetonline.org/link/summary/11-9199.08#Tasks",
+        "note": "The task list includes inventory investigations and keeping documentation."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Receiving priority",
+      "instruction": "Name the ready lot and calculate the time to its deadline. State who can approve and carry out its receiving."
+    },
+    "taskB": {
+      "title": "Track B · Variance note",
+      "instruction": "Write the stored and observed counts and label what is unverified. Identify who owns an eventual adjustment."
+    },
+    "rubricTitle": "Check the common items and your track",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose one track. Meet both common checks plus the two checks for your chosen track.",
+    "rubricItems": [
+      "Common: Keep lot S2 open pending reconciliation.",
+      "Common: Distinguish the operations lead who authorizes restart from the staff who receive the lot.",
+      "Track A: Select S1 using the matching records and calculate a 20-minute window.",
+      "Track A: Note S2 has no cutoff and is outside the proposed restart.",
+      "Track B: Show the discrepancy of one carton and label the nine-carton count unverified.",
+      "Track B: Leave the adjustment to the inventory controller after reconciliation."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "At 11:40, S1 is the matched lot: both records show ten cartons. The noon cutoff is 20 minutes away. I recommend reserving the one available receiving slot for the verified S1 shipment. The operations lead approves the restart and the receiving team carries it out. S2 has no stated cutoff and should remain outside this phase. Its record stays open until the count and transfer are reconciled.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "S2 has ten cartons on its transfer and nine on a count marked unverified, a one-carton discrepancy. I record the discrepancy and keep the lot open until both records are reconciled. The inventory controller can approve an adjustment after that review. For the separate matched lot S1, the operations lead decides the restart and receiving staff carry out any approved work. The variance gives no evidence about its cause."
+  },
+  "tools": {
+    "title": "Narrow the next step in your retail or operations search",
+    "summary": "Use the profiles to explore paths into retail readiness and asset protection. Pick a separate tool if you need to check interests, compare conditions, swap in another role or save a question for a store leader.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "accent",
+        "title": "Holland career interest test",
+        "description": "Explore the activities that attract you before committing to a job family.",
+        "purposeHint": "Use this if the two jobs sound interesting for different reasons and you want to describe that difference.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Career and work style test",
+        "description": "Consider the work activities, conditions and ways of working you would prefer.",
+        "purposeHint": "Use this if you know the kind of task you enjoy and still need to check the working conditions.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Place a different pair of careers next to each other.",
+        "purposeHint": "Use this if one role remains on your list and the other is no longer a useful comparison.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Notes",
+        "meta": "Interview planning",
+        "tone": "roleB",
+        "title": "Career interest worksheet",
+        "description": "Record and export the evidence and questions you want to bring to a conversation.",
+        "purposeHint": "Use this when you have a next step and want to record what you still need to learn.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupational profiles",
+    "profileLinks": [
+      {
+        "label": "Business Continuity Planners",
+        "href": "/en/career/jobs/business-continuity-planners"
+      },
+      {
+        "label": "Loss Prevention Managers",
+        "href": "/en/career/jobs/loss-prevention-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "question-1",
+      "question": "Does a count mismatch mean there was theft?",
+      "answer": "A count mismatch is an inventory observation. Check the transfer time, recorded unit and latest verified count before drawing a conclusion. A timing mismatch or an entry that has not posted can leave a real difference between records with different as-of times. Document what was checked and what action is still pending. Any sensitive investigation or personnel decision follows a separate authority and evidence route."
+    },
+    {
+      "id": "question-2",
+      "question": "Can a store reopen only some operations?",
+      "answer": "Yes, when its plan and approval permit a limited restart and staff can show that part of the service is ready. Record the reason for the scope, which activity can proceed, what staff need to complete it and what stays held. An open inventory variance can coexist with processing an unrelated verified load if the procedure keeps their records separate and the designated person accepts the split."
+    },
+    {
+      "id": "question-3",
+      "question": "How should I compare actual compensation?",
+      "answer": "List fixed cash, performance or coverage pay, and travel terms from the written offer. Ask how a promotion weighs regional exercise ownership, staff management or improvements to inventory controls. A first job centered on spreadsheet updates or forwarding reports may offer little access to the decision. Look for a supervised exercise or variance review. Compare same-market, same-level annual cash, expenses, expected hours, coverage and benefits with bonuses clearly labeled as conditional."
+    },
+    {
+      "id": "question-4",
+      "question": "What can software or AI handle in 2026?",
+      "answer": "Microsoft Excel can total cycle count results and compare dates or time intervals in an exercise log. Dashboards can present stock records, but their conclusion inherits the quality and timing of each input. The reviewer still checks why the records differ. An operations lead decides whether to restart, and an inventory approver decides whether to change stock. A generated summary should keep unresolved items labeled and preserve the evidence references."
+    },
+    {
+      "id": "question-5",
+      "question": "Do loss prevention managers need a guard credential?",
+      "answer": "Start with the assigned duties and the state. California’s BSIS fact sheet addresses the defined proprietary private security officer and requires registration before that work. New York DOS sets training for covered guard registration. A managerial title alone cannot answer whether those rules reach the job. Request the actual duty description and have the employer confirm the classification with the state before you count on any authorization."
+    },
+    {
+      "id": "question-6",
+      "question": "Can I move from inventory work to continuity planning?",
+      "answer": "Yes, if you turn your operations knowledge into evidence about dependencies and recovery. Explain what makes an activity essential, what can substitute for the normal process and how a supervisor would confirm the alternate works. Then practice writing an observation and follow-up owner. Your stock operations experience can help identify where a nominal restart still leaves employees unable to complete the work."
+    },
+    {
+      "id": "question-7",
+      "question": "What should I ask a regional loss prevention employer?",
+      "answer": "Ask whether your week is centered on stores, distribution inventory or program oversight and who decides what to do with a disputed adjustment. Ask which people handle sensitive safety concerns and which reports belong with you. That tells you whether you would be comparing evidence, coaching teams, managing field assignments or spending time obtaining records somebody else reviews."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupational duties and preparation",
+      "links": [
+        {
+          "label": "O*NET occupation profile · Business Continuity Planners",
+          "href": "https://www.onetonline.org/link/summary/13-1199.04",
+          "note": "Tasks, preparation, work activities and titles. The O*NET occupation code identifies the profile."
+        },
+        {
+          "label": "O*NET occupation profile · Loss Prevention Managers",
+          "href": "https://www.onetonline.org/link/summary/11-9199.08",
+          "note": "Tasks, preparation, work activities and titles. The O*NET occupation code identifies the profile."
+        }
+      ]
+    },
+    {
+      "id": "oews",
+      "title": "U.S. national and state wage data",
+      "links": [
+        {
+          "label": "Business Continuity Planners · national OEWS view",
+          "href": "https://www.onetonline.org/link/localwages/13-1199.04",
+          "note": "Business Operations Specialists, All Other (13-1199). United States annual 10th, 25th, 50th, 75th and 90th percentiles."
+        },
+        {
+          "label": "Loss Prevention Managers · national OEWS view",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.08",
+          "note": "Managers, All Other (11-9199). United States annual 10th, 25th, 50th, 75th and 90th percentiles."
+        },
+        {
+          "label": "California · Business Continuity Planners",
+          "href": "https://www.onetonline.org/link/localwages/13-1199.04?st=CA",
+          "note": "Business Operations Specialists, All Other (13-1199). Annual median in the named state."
+        },
+        {
+          "label": "California · Loss Prevention Managers",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.08?st=CA",
+          "note": "Managers, All Other (11-9199). Annual median in the named state."
+        },
+        {
+          "label": "New York · Business Continuity Planners",
+          "href": "https://www.onetonline.org/link/localwages/13-1199.04?st=NY",
+          "note": "Business Operations Specialists, All Other (13-1199). Annual median in the named state."
+        },
+        {
+          "label": "New York · Loss Prevention Managers",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.08?st=NY",
+          "note": "Managers, All Other (11-9199). Annual median in the named state."
+        },
+        {
+          "label": "BLS May 2025 OEWS tables",
+          "href": "https://www.bls.gov/oes/tables.htm",
+          "note": "May 2025 national and state dataset downloads. Use the named SOC categories."
+        },
+        {
+          "label": "BLS technical notes · May 2025",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey coverage, wage components, exclusions and annual wages."
+        },
+        {
+          "label": "BLS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "How to interpret percentiles."
+        },
+        {
+          "label": "Federal Student Aid · comparing offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Compare net education cost and financing separately."
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Public standards, work materials and eligibility",
+      "links": [
+        {
+          "label": "FEMA continuity program",
+          "href": "https://www.fema.gov/emergency-managers/national-preparedness/continuity",
+          "note": "Agency continuity program, document library and explanation of essential functions."
+        },
+        {
+          "label": "Ready Business impact analysis worksheet",
+          "href": "https://www.ready.gov/sites/default/files/2020-07/business-impact-analysis-worksheet.pdf#page=1",
+          "note": "Timing and impact fields."
+        },
+        {
+          "label": "OSHA workplace violence overview",
+          "href": "https://www.osha.gov/workplace-violence/",
+          "note": "Employer prevention and training guidance, including links for late-night retail."
+        },
+        {
+          "label": "California BSIS proprietary private security officer fact sheet",
+          "href": "https://www.bsis.ca.gov/forms_pubs/ppso_fact",
+          "note": "Definition and registration before performing the covered work."
+        },
+        {
+          "label": "New York Department of State guard training",
+          "href": "https://dos.ny.gov/security-guard-training-requirements",
+          "note": "Training for covered registrations and renewal, with separate categories."
+        },
+        {
+          "label": "FEMA announcement of 2024 circular",
+          "href": "https://content.govdelivery.com/accounts/USDHSFEMA/bulletins/3b15f99",
+          "note": "August 2024 update and document provenance."
+        },
+        {
+          "label": "FEMA reconstitution phase",
+          "href": "https://www.ready.gov/sites/default/files/2020-03/continuity_guidance_circular.pdf#page=67",
+          "note": "FEMA circular on Ready.gov. Reconstitution, transition and after-action review."
+        },
+        {
+          "label": "Microsoft Excel elapsed time",
+          "href": "https://support.microsoft.com/en-us/excel/calculate-the-difference-between-two-times-in-excel",
+          "note": "Arithmetic on start and end times. A person decides which event marks service recovery."
+        }
+      ]
+    }
+  ]
+}

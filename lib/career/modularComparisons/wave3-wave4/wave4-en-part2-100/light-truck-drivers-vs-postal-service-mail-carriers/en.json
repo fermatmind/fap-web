@@ -1,0 +1,668 @@
+{
+  "pairId": "light-truck-drivers-vs-postal-service-mail-carriers",
+  "locale": "en",
+  "title": "Light Truck Drivers vs. Postal Service Mail Carriers: Which Delivery Work Fits?",
+  "shortTitle": "Light Truck Drivers vs. Postal Service Mail Carriers",
+  "description": "Compare U.S. delivery responsibilities, pay, entry requirements and working conditions, then try two paper delivery records.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A loading dock expects a carton, while a neighbor is waiting for a signed letter. A light truck driver checks and transfers merchandise on an assigned route; a postal carrier sorts and delivers mail and follows the service rules for any attempted delivery. Pick the comparison around the record you want to own: a load and its shipping exception, or an address sequence and the status of each mailpiece. Both can involve packages, a vehicle and customer contact, but the organization and handoff rules differ.",
+    "roleA": {
+      "badgeTitle": "Light Truck Drivers",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Delivery driver, package delivery driver, route driver",
+      "keywords": "Loads, shipping papers, route and dispatch"
+    },
+    "roleB": {
+      "badgeTitle": "Postal Service Mail Carriers",
+      "riasecLabel": "Holland CRE",
+      "aliases": "City carrier, city carrier assistant, rural carrier",
+      "keywords": "Mail sequence, delivery scan, notice and station handoff"
+    },
+    "interviewBoundaryTitle": "Ask what you would actually hand over",
+    "interviewBoundaryQuestions": [
+      "When a package count disagrees with the shipping paper, who decides the disposition and which record does the driver complete?",
+      "For a signature-required item, how are an attempted delivery, the notice and the station handoff recorded on this route?"
+    ],
+    "riasecBoundaryNote": "These badges show the top three FermatMind interest dimensions. O*NET reports the shorter RC and CR interest codes for the respective occupations. Interests help you explore tasks; they do not establish ability, eligibility or a suitable work schedule."
+  },
+  "topology": {
+    "title": "Two delivery records, one missed recipient",
+    "summary": "A fictional building expects one freight carton and one accountable mailpiece. The receiving arrangements differ, so a shared address does not give the two workers the same authority.",
+    "ariaLabel": "Two routes from preparation through an authorized delivery or documented exception.",
+    "leftZoneTitle": "Freight or package route",
+    "leftSteps": [
+      {
+        "title": "Prepare",
+        "detail": "Compare the assigned goods and shipping record."
+      },
+      {
+        "title": "Attempt handoff",
+        "detail": "Check the authorized receiver and record the actual count."
+      },
+      {
+        "title": "Report exception",
+        "detail": "Tell dispatch and preserve unresolved goods and records."
+      }
+    ],
+    "centerZoneTitle": "Recipient unavailable",
+    "upperBridge": {
+      "title": "Goods and record",
+      "line1": "Carton and shipping paper",
+      "line2": "Authorized handoff or exception"
+    },
+    "lowerBridge": {
+      "title": "Mail and notice",
+      "line1": "Mailpiece and service requirements",
+      "line2": "Attempt, notice and station handoff"
+    },
+    "rightZoneTitle": "Postal route",
+    "rightSteps": [
+      {
+        "title": "Sequence",
+        "detail": "Sort mail for the route and identify service needs."
+      },
+      {
+        "title": "Attempt",
+        "detail": "Follow the specific signature or delivery requirement."
+      },
+      {
+        "title": "Return and record",
+        "detail": "Use the notice and station process for undelivered mail."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before comparing titles",
+    "summary": "The shared activity is delivery. The useful differences are what each person checks, who can authorize a change and what happens when the route cannot be completed as planned.",
+    "roleAColumn": "Light Truck Drivers",
+    "roleBColumn": "Postal Service Mail Carriers",
+    "expandButtonLabel": "Show 3 more dimensions: entry, authority and progress",
+    "collapseButtonLabel": "Hide the 3 additional dimensions",
+    "rows": [
+      {
+        "id": "0",
+        "dimension": "Deliverable",
+        "roleA": "The driver moves an assigned load, checks merchandise against shipping papers and records delivery or an exception. An assigned package route may use a handheld scan; an LTL freight assignment may use a bill of lading. The document is evidence of a particular handoff, not a substitute for checking the actual goods.",
+        "roleB": "The carrier sorts mail in delivery sequence, carries it on a specified route, records required scans and handles items that cannot be delivered. Some services require a receipt or other specific handling. Completion means the mail and its record go to the correct place, not merely that the carrier reached the address.",
+        "defaultVisible": true
+      },
+      {
+        "id": "1",
+        "dimension": "Employers and routes",
+        "roleA": "Look at parcel delivery, local distribution and businesses supplying customers or branches. A route can connect a warehouse to receiving docks or individual stops. Ask whether loading is part of the paid shift and whether a route changes with demand. A job title alone does not identify vehicle, freight or employment status.",
+        "roleB": "USPS and its contractors appear in the O*NET occupation. City and rural titles describe different postings and arrangements; a route may involve walking, driving or both. Read the actual position for schedule, station, driving and employment status. Do not assume every mail carrier is a career USPS employee.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Same delivery problem",
+        "roleA": "A driver finds a missing carton against shipping paperwork. Record the count seen, preserve the document and notify dispatch under the employer procedure. Do not invent a receipt or choose a new recipient without authority. The employer decides how the discrepancy is resolved.",
+        "roleB": "A signature-required mailpiece cannot be handed to the required recipient in the simulated case. Record an attempt and use the notice and station process that matches its service. A notice is not itself proof of delivery; the service rules determine the available redelivery or pickup options.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Work setting and tradeoffs",
+        "roleA": "Expect a vehicle and customer stops; the particular job may add warehouse loading, dock waits, lifting and time in traffic. These demands can make an attractive hourly rate less attractive if waiting, preparation or travel is unpaid. Ask for a realistic description of the full paid shift and physical tasks.",
+        "roleB": "A route can combine indoor sorting and outdoor walking or driving, with weather, steps, bags and address accuracy all relevant. Customer questions and undeliverable items add interruptions. Ask about the actual route, time for sorting, route relief, footwear and what happens when an assignment runs long.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools and records",
+        "roleA": "Shipping papers, a package count, scanner, vehicle inspection record and dispatch contact serve different purposes. A freight bill of lading identifies goods and exceptions for its shipment; it is not a universal form for all van deliveries. Report a vehicle defect rather than treating a paper inspection as a repair.",
+        "roleB": "A route sequence, mail labels, Mobile Delivery Device and PS Form 3849 support different parts of delivery. The device can record delivery information, while a notice communicates an unsuccessful attempt and options. A service requiring a signature has its own conditions; the form does not authorize an invented signature.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Entry and learning",
+        "roleA": "A license suited to the actual vehicle is necessary; employer screening and training vary. BLS identifies high school or equivalent as typical entry education for this occupation. Learn route documentation and safe vehicle procedures with the employer; the occupational category is not itself a driving credential.",
+        "roleB": "BLS lists no formal educational credential as typical for this occupation and short-term on-the-job training. USPS publishes general eligibility and position-specific exams. A candidate may face a driving-record check if the position requires it. An assessment result, an offer and an appointment are separate steps.",
+        "defaultVisible": false
+      },
+      {
+        "id": "6",
+        "dimension": "Authority and exceptions",
+        "roleA": "The shipper, carrier and receiving organization have separate roles. A driver may document an exception and contact dispatch but should not assume authority to release freight at an alternative location. Ask who can approve changes, who receives an exception and how its resolution is recorded.",
+        "roleB": "USPS rules and the service selected govern delivery, return and redelivery. A carrier follows the assigned procedure and escalates an uncertainty to the station. A customer may designate an agent in some circumstances, but restrictions apply. The station and published service rules are not interchangeable with a private dispatch instruction.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Progress and transfer",
+        "roleA": "Experience reconciling loads, reporting discrepancies and maintaining route records can be presented in a redacted work sample. Ask whether the next grade includes dispatch coordination, training or a different vehicle, and what license or safety requirements follow. More responsibility does not guarantee a particular pay increase.",
+        "roleB": "A carrier can present a redacted example of sequence planning, accurate scans and an unresolved delivery handoff. Ask whether a posting is career or noncareer, which schedule and pay table govern it, and how work assignments change. Avoid treating a title or a test score as an automatic promotion.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One building, two different exceptions",
+    "summary": "This is a paper simulation, not an instruction to handle real freight or mail. The fictional carrier policy below is assigned solely for the exercise and does not replace any employer or USPS rule.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "A carton is listed as two pieces on the freight paper but only one is presented. Separately, a mailpiece requires an in-person signature under the simulated service conditions, and nobody authorized is available.",
+    "triggerCaveat": "The driver cannot silently correct a count or assume a substitute receiver. The mail carrier cannot record delivery or sign for the customer simply to close the route.",
+    "rows": [
+      {
+        "stage": "Identify",
+        "roleLabel": "Both workers",
+        "tone": "roleA",
+        "verifiedFacts": "One piece is presented against two listed; the signature-required item has no available authorized signer.",
+        "openGaps": "The reason for the freight discrepancy and the postal item’s next eligible delivery option.",
+        "actionAndApproval": "Each worker records only observed facts. The driver contacts dispatch; the carrier follows the station procedure for the item’s actual service."
+      },
+      {
+        "stage": "Decide",
+        "roleLabel": "Dispatch and station",
+        "tone": "roleA",
+        "verifiedFacts": "The carton and mailpiece have separate records and separate custodians.",
+        "openGaps": "Whether a freight correction or further search is authorized, and which postal option applies.",
+        "actionAndApproval": "In this simulation dispatch authorizes any freight disposition and an assigned station supervisor directs the postal handoff. Neither worker grants themselves a recipient’s signature."
+      },
+      {
+        "stage": "Close",
+        "roleLabel": "Assigned worker",
+        "tone": "roleB",
+        "verifiedFacts": "Both items retain their known status and unresolved questions.",
+        "openGaps": "Documented disposition and proof that the correct custodian received each item.",
+        "actionAndApproval": "The authorized worker updates the relevant record after the decision. An attempted notice remains an attempt until a later eligible delivery or pickup is recorded."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A useful handoff can be checked",
+    "recoveryAcceptanceCriteria": "For freight, preserve the listed and observed piece counts, exception, contact and authorized disposition. For mail, retain the service condition, attempted status, notice and station handoff; close only when a permitted outcome is recorded. No fabricated receiver or signature is needed.",
+    "defenseLayerNote": "PS Form 3849 explains an attempted delivery and the available options; its rules depend on the service. The FedEx Freight bill of lading is a real LTL example rather than a document used on every light-truck route."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry and licensing",
+    "summary": "Compare wages as a distribution, then calculate the terms of an actual offer and the license for its actual vehicle.",
+    "salaryHeading": "What the wage figures do and do not say",
+    "salaryBody": "The national mail-carrier median of $60,550 exceeds the light-truck median of $44,860, but the truck 90th percentile of $80,310 is close to the mail 75th percentile of $81,000. May 2025 BLS OEWS annual P10 / P25 / P50 / P75 / P90 are $30,800 / $37,270 / $44,860 / $52,310 / $80,310 for light truck drivers and $42,390 / $48,940 / $60,550 / $81,000 / $81,040 for mail carriers. The same measures for California are $36,750 / $42,160 / $46,790 / $56,840 / $93,280 and $43,120 / $51,130 / $62,090 / $81,040 / $81,040. For Texas they are $28,120 / $34,800 / $42,500 / $50,170 / $91,280 and $42,390 / $44,160 / $60,550 / $80,500 / $81,040. They are matched occupational categories, year, geography and units, but differences between percentiles do not predict a particular person’s offer. OEWS covers employee straight-time gross wages and excludes overtime premiums and employer-paid benefits.\n\nA truck employee offer may specify an hourly or salary base and separate overtime or bonus terms; a postal offer identifies the position, appointment and pay terms. Benefits, schedule and eligibility vary with the actual job. For covered nonexempt employees, federal law generally requires at least 1.5 times the regular rate after 40 hours in a workweek; verify coverage and any more favorable state or agreement provision. Do not treat gross business revenue for an independent contractor as an employee wage.\n\nCompare same-market offers using guaranteed rate times realistic paid hours, then show overtime, bonuses, insurance, retirement, commuting and equipment costs separately. A five-year illustration is not a forecast: assume truck earnings of $40,000, $42,000, $44,000, $46,000 and $48,000 and $1,000 in initial out-of-pocket training, with no loan, giving $219,000 before tax and living expenses. Assume postal earnings of $42,000, $44,000, $46,000, $48,000 and $50,000 and $200 initial costs, no loan, giving $229,800 on the same basis. Both assume five full paid years, no overtime, benefits or raises beyond those stated. A delayed start, unpaid gap, borrowing, tax or benefit difference changes the result; these figures are invented for arithmetic, not actual pay scales.",
+    "certs": [
+      {
+        "name": "Driver license and actual vehicle",
+        "officialScope": "A driver needs the license class and any endorsements required for the actual vehicle, its weight ratings, configuration, passengers and cargo. FMCSA defines CDL classes; a vehicle below the O*NET occupational weight boundary can still require a CDL for a qualifying passenger or placarded hazardous-material operation.",
+        "workplaceBoundary": "California lists a three-axle vehicle over 6,000 pounds in commercial Class B as well as specified weight categories. Texas has its own CDL classifications and rules. Verify exceptions and the actual combination with the state licensing authority.",
+        "verificationTips": "Obtain the vehicle’s GVWR, axle configuration, trailer ratings, passenger capacity and cargo before deciding which class or endorsement is needed.",
+        "officialLinks": [
+          {
+            "label": "FMCSA CDL classes",
+            "href": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/drivers",
+            "note": "Federal vehicle classes and endorsements."
+          },
+          {
+            "label": "California DMV license classes",
+            "href": "https://qr.dmv.ca.gov/portal/driver-licenses-identification-cards/commercial-driver-licenses-cdl/commercial-driver-license-classes-certifications/",
+            "note": "Vehicle configuration and license class."
+          },
+          {
+            "label": "Texas DPS CDL classifications",
+            "href": "https://www.dps.texas.gov/section/commercial-vehicle-enforcement/cdl-commercial-drivers-license-classifications_b9",
+            "note": "Commercial license classes."
+          }
+        ]
+      },
+      {
+        "name": "Hazardous materials endorsement",
+        "officialScope": "A qualifying hazardous-material shipment may require the relevant CDL endorsement even in a smaller vehicle. Texas requires TSA security threat assessment clearance before issuing its hazardous materials endorsement.",
+        "workplaceBoundary": "This is a legal qualification for a covered assignment, not a universal requirement for light truck or mail work. Employer assignments and state and federal rules must be checked together.",
+        "verificationTips": "Ask whether the role transports placarded materials and confirm the endorsement, training and security requirements with the issuing state.",
+        "officialLinks": [
+          {
+            "label": "FMCSA CDL classes",
+            "href": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/drivers",
+            "note": "Federal vehicle classes and endorsements."
+          },
+          {
+            "label": "Texas hazardous materials endorsement",
+            "href": "https://www.dps.texas.gov/section/driver-license/hazardous-materials-endorsement-hme-commercial-driver-license-cdl",
+            "note": "Security threat assessment."
+          }
+        ]
+      },
+      {
+        "name": "USPS eligibility and assessment",
+        "officialScope": "USPS describes general hiring requirements and notes that a safe driving record applies where the position requires it. A required exam appears on the posting.",
+        "workplaceBoundary": "A driver license, exam and employment appointment are different decisions. The employer evaluates the actual posting and screening; completing a practice exercise does not confer postal authority.",
+        "verificationTips": "Read the position’s exam, driving, schedule and appointment terms before applying, including any conditions for the specific location.",
+        "officialLinks": [
+          {
+            "label": "USPS hiring requirements",
+            "href": "https://about.usps.com/careers/how-to-apply/",
+            "note": "Screening and position-specific driving requirements."
+          },
+          {
+            "label": "USPS exams",
+            "href": "https://about.usps.com/careers/how-to-apply/exams.htm",
+            "note": "Examination requirements are stated on the posting."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four offer questions",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Cash",
+        "question": "Which hours are guaranteed and which payments depend on overtime or a bonus?"
+      },
+      {
+        "label": "Grade",
+        "question": "Which assignment, route, license or responsibility is reflected in the pay grade?"
+      },
+      {
+        "label": "Learning",
+        "question": "Will I practice resolving real delivery exceptions with supervision, or only repetitive support tasks?"
+      },
+      {
+        "label": "Costs",
+        "question": "Which driving, uniform, equipment, commuting and benefit costs are mine?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from conditions",
+    "summary": "Use the two lists independently. A task you enjoy does not erase a schedule or physical condition you cannot accept.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "count",
+        "track": "roleA",
+        "label": "Reconcile a load",
+        "summary": "Compare a shipping-paper count with what is actually presented and state the difference.",
+        "interviewQuestions": [
+          "Who reviews a discrepancy and who may authorize its disposition?"
+        ]
+      },
+      {
+        "id": "dispatch",
+        "track": "roleA",
+        "label": "Write a dispatch handoff",
+        "summary": "Give a concise status, unknown and next requested decision without inventing a delivery.",
+        "interviewQuestions": [
+          "What does a useful exception note contain on this route?"
+        ]
+      },
+      {
+        "id": "sequence",
+        "track": "roleB",
+        "label": "Sequence mail",
+        "summary": "Arrange fictional stops in route order and check that each item has a traceable status.",
+        "interviewQuestions": [
+          "How is sorting time included in the shift?"
+        ]
+      },
+      {
+        "id": "notice",
+        "track": "roleB",
+        "label": "Explain a delivery attempt",
+        "summary": "Distinguish an attempted item from a delivered item and explain only the options supported by its service.",
+        "interviewQuestions": [
+          "How do new carriers learn service-specific exception handling?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "vehicle",
+        "track": "roleA",
+        "label": "Vehicle and traffic",
+        "summary": "Compare the assigned vehicle, traffic exposure and time at customer sites.",
+        "interviewQuestions": [
+          "What vehicle and number of stops were assigned on a recent route?"
+        ]
+      },
+      {
+        "id": "loading",
+        "track": "roleA",
+        "label": "Loading and waiting",
+        "summary": "Check lifting, loading and dock waiting as part of the actual paid workday.",
+        "interviewQuestions": [
+          "Which loading and waiting time is paid?"
+        ]
+      },
+      {
+        "id": "walking",
+        "track": "roleB",
+        "label": "Walking and weather",
+        "summary": "Consider the route’s walking distance, outdoor exposure and carrying requirements.",
+        "interviewQuestions": [
+          "What are the route and weather provisions for this position?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "track": "roleB",
+        "label": "Schedule and route coverage",
+        "summary": "Compare reporting time, relief, weekends and what happens when the route is unfinished.",
+        "interviewQuestions": [
+          "What did the last published schedule look like?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring a posting and verify the actual route, paid hours and exception procedure."
+    ],
+    "crossTrackNote": "Skills and conditions are separate choices; do not add them into a single score.",
+    "offlinePrintHint": "Keep your questions and compare answers from two actual openings."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper-only portfolios",
+    "title": "Build a 30-day work sample",
+    "summary": "Choose either track. All names, locations and shipment identifiers are invented; no real driving, delivery, signature or contact is needed. Each week produces a different artifact with a checkable finish.",
+    "tracks": [
+      {
+        "id": "freight",
+        "title": "Freight and package record track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a one-page field map of the public FedEx Freight bill of lading. Identify the date, package description, pieces and weight fields and explain what each describes. A reviewer can locate all four on page 1; label it an LTL example rather than a universal van form."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create an entirely fictional three-stop load list and a separate reconciliation table. Give each stop an anonymous code, listed piece count and observed count. Introduce one mismatch and mark it unresolved. The totals and the mismatch must be reproducible from the two tables."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a dispatch exception handoff for the mismatch. Include the listed and observed counts, custody, the decision requested and the person assigned to respond in your simulated organization. Do not invent delivery or authorization. A reader can identify the next action without contacting anyone."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble the field map, list and handoff into a two-page index. Add a checklist identifying one known fact, one unresolved question and a release condition. A reviewer should trace the mismatch from list to handoff and see that approval and execution are separate."
+          }
+        ]
+      },
+      {
+        "id": "postal",
+        "title": "Postal route and notice track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a one-page map of the public USPS 3849 explanation: attempted item, reason not left and possible options. Add a separate line for restrictions and note that available options depend on service. A reviewer can find each point in the official FAQ."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a fictional five-stop route sequence using stop codes only, with one item per stop and a status column. Mark one signature-required item as attempted and not delivered. Verify that every item appears once and that the route does not imply an actual address or delivery."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Prepare a station handoff for the undelivered item. Record its simulated service condition, attempted status, notice and the remaining question about available options. A reviewer can distinguish notice from delivery and identify the next responsible role without a customer name or signature."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Package your route, notice map and handoff with a one-page review checklist. Test all five items for a single status and trace the attempted item to the handoff. Flag any unsupported option for verification instead of filling the gap with an assumed service rule."
+          }
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute paper handoff",
+    "summary": "Choose one track using the public references and fictional facts below. Work on paper or in a local note; no driving, contact, signatures, real addresses or form submission. The sources describe different services.",
+    "publicLinksHeading": "Public sources: ",
+    "publicLinks": [
+      {
+        "label": "FedEx Freight blank bill of lading",
+        "href": "https://www.fedexfreight.com/content/dam/web/us/documents/uniform-straight-bol.pdf",
+        "note": "Page 1, an LTL freight form; not universal to light truck routes."
+      },
+      {
+        "label": "USPS PS Form 3849",
+        "href": "https://faq.usps.com/articles/FAQ/PS-Form-3849-Redelivery-Notice",
+        "note": "Undeliverable mail notice and conditional options."
+      }
+    ],
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Exercise facts: ",
+    "factSummary": "For an LTL example, the blank FedEx Freight form has Date, package description, PIECES and WEIGHT IN LBS fields. PS Form 3849 communicates the type of mailpiece, why it was not left and available options. The following information is entirely invented.\n\nShipment F-1 lists two boxes weighing 40 lb total; one box is presented and no weight is verified. Dispatch decides whether an alternate disposition is authorized. Mailpiece M-1 requires an in-person signature under this exercise’s assumed service condition. No authorized signer is available; the carrier records an attempt, leaves a notice and returns the item to the station. The station determines which permitted option applies. No recipient, location or signature is supplied.",
+    "taskA": {
+      "title": "Track A: write a freight exception",
+      "instruction": "In a short note identify F-1, the listed and observed piece counts, and what is known about weight. State the status, who receives the exception and who may authorize a disposition. Refer to a relevant BOL field without completing a real form."
+    },
+    "taskB": {
+      "title": "Track B: write a postal handoff",
+      "instruction": "In a short note identify M-1 and the stated signature condition. Record its attempted status, notice and next custodian. Explain who determines the available option and why a completed delivery or customer signature cannot be assumed."
+    },
+    "rubricTitle": "Check the selected response",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Count both shared checks and both checks for your chosen track; all four must be met.",
+    "rubricItems": [
+      "Both: Identify the correct fictional item and report its known facts without adding a real person or address.",
+      "Both: Preserve the unresolved status and name the responsible next decision maker.",
+      "Track A: Compare two listed boxes with one presented and distinguish the listed 40 lb from unverified weight.",
+      "Track A: Refer to the pieces or weight field and send the exception to dispatch without claiming delivery.",
+      "Track B: State the in-person signature condition, unsuccessful attempt and notice.",
+      "Track B: Return the item to the station, leave the option decision there and do not claim a signature or completed delivery."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "F-1 lists two boxes and 40 lb total, but only one box was presented and its weight was not verified. I would record the discrepancy against the PIECES field and keep the shipment unresolved rather than mark it delivered. I would send the known count and unverified weight to dispatch, preserving the shipping record and the goods under the assigned procedure. Dispatch is the decision maker for any alternate disposition in this simulation; I would not invent an approval or recipient.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "M-1 requires an in-person signature under the stated exercise condition, and no authorized signer is available. I would record an attempted delivery, leave the notice and return the item to the station under the simulated process. The item is not delivered and no customer signature exists. The station determines which option is permitted for the actual service, so I would not promise redelivery, pickup or a substitute recipient without checking. The handoff preserves the item’s status for the next responsible person."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use the one tool that answers your current question; there is no need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore the kinds of activities you want to investigate.",
+        "purposeHint": "Use this when you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities and conditions.",
+        "purposeHint": "Use this when the work setting and conditions are your question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of jobs side by side.",
+        "purposeHint": "Use this when a neighboring occupation is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your questions",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Prepare your next conversation",
+        "description": "Record an exercise result and questions for a specific employer.",
+        "purposeHint": "Use this when you are ready to investigate a posting.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Light Truck Drivers",
+        "href": "/en/career/jobs/light-truck-drivers"
+      },
+      {
+        "label": "Postal Service Mail Carriers",
+        "href": "/en/career/jobs/postal-service-mail-carriers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "Which job pays more, and what should I compare?",
+      "answer": "The national 2025 OEWS median is higher for mail carriers, but an individual offer depends on the position, paid hours and conditions. A truck offer may combine an hourly base with separate overtime or bonus terms; a postal position has its own appointment and pay terms. Check the actual pay grade, route and any agreement before treating a higher grade as a predictable raise. Avoid roles where a new hire only moves items without learning the records and exceptions that define the work. For two offers in the same area, calculate guaranteed cash at the same realistic paid hours, then separately compare overtime, health and retirement benefits, travel, training and equipment costs. Do a second calculation without optional overtime or bonus. A contractor’s gross receipts must first cover business expenses and are not directly comparable to an employee wage."
+    },
+    {
+      "id": "driving",
+      "question": "Do postal carriers always drive?",
+      "answer": "No. O*NET describes established postal routes served on foot or by vehicle. A particular posting may require driving and a safe driving record. Ask for the actual mix of walking, driving and sorting, as well as the vehicle and route relief arrangements. Light-truck driving is central to its occupation, but the vehicle, loading work and route still depend on the specific position."
+    },
+    {
+      "id": "cdl",
+      "question": "Does every light truck driver need a CDL?",
+      "answer": "No. Determine the license from the actual vehicle, trailer, passenger configuration and cargo, not simply the job title. Federal rules include certain smaller passenger and placarded hazardous-material vehicles in Class C. California also identifies a three-axle vehicle over 6,000 pounds in its commercial Class B description; Texas publishes its own classifications. Ask the employer for the vehicle and cargo details and verify the state’s requirements and any endorsements before operating it."
+    },
+    {
+      "id": "entry",
+      "question": "Which route can I enter without a college degree?",
+      "answer": "Both occupations can have entry routes without a college degree. BLS identifies a high school diploma or equivalent as typical for light truck drivers and no formal educational credential as typical for mail carriers. That statistical category does not override a particular employer’s eligibility, license, background or examination requirements. Compare paid start dates and training, not just a posted annual rate. If a course is offered, calculate tuition after any grant, fees, borrowing and unpaid training time rather than assuming a credential guarantees a job."
+    },
+    {
+      "id": "signature",
+      "question": "Can a carrier leave a signature-required item with any neighbor?",
+      "answer": "No. The service and its restrictions determine who can receive an item and what alternatives are available. USPS explains that an authorized agent can be involved in some situations, while Restricted Delivery and other conditions change the choices. A signed redelivery notice alone does not satisfy the requirement for redelivery of accountable mail. Check the actual service and station instructions rather than treating a neighbor or a notice as automatic authorization."
+    },
+    {
+      "id": "transfer",
+      "question": "Can experience transfer between the two jobs?",
+      "answer": "Yes, especially careful recordkeeping, route planning, customer communication and reporting an exception. A freight record and a postal notice do different jobs, so practice the destination occupation’s rules instead of assuming that one employer’s process applies everywhere. Present a fictional or properly redacted example and explain the facts, unresolved question, decision owner and final handoff. Verify the new employer’s training, license and screening requirements independently."
+    },
+    {
+      "id": "automation",
+      "question": "What can digital tools help with in 2026?",
+      "answer": "A scanner or mobile device can capture a label or delivery event, and a route system can display assigned stops. USPS describes use of a Mobile Delivery Device for certain signature-related information. These tools do not turn an attempted delivery into a completed one or decide who is legally authorized to accept an item. A person still checks the actual package, follows the service and employer procedure, documents discrepancies and escalates uncertain cases. No replacement rate or future job trend is implied."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles-pay",
+      "title": "Occupation and wage sources",
+      "links": [
+        {
+          "label": "O*NET light truck drivers",
+          "href": "https://www.onetonline.org/link/summary/53-3033.00",
+          "note": "2026 occupation tasks and reported titles."
+        },
+        {
+          "label": "O*NET mail carriers",
+          "href": "https://www.onetonline.org/link/summary/43-5052.00",
+          "note": "2026 occupation tasks and reported titles, including postal contractors."
+        },
+        {
+          "label": "Truck wages in California and United States",
+          "href": "https://www.onetonline.org/link/localwages/53-3033.00?st=CA",
+          "note": "May 2025 OEWS annual distribution."
+        },
+        {
+          "label": "Truck wages in Texas",
+          "href": "https://www.onetonline.org/link/localwages/53-3033.00?st=TX",
+          "note": "May 2025 OEWS annual distribution."
+        },
+        {
+          "label": "Mail wages in California and United States",
+          "href": "https://www.onetonline.org/link/localwages/43-5052.00?st=CA",
+          "note": "May 2025 OEWS annual distribution."
+        },
+        {
+          "label": "Mail wages in Texas",
+          "href": "https://www.onetonline.org/link/localwages/43-5052.00?st=TX",
+          "note": "May 2025 OEWS annual distribution."
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Pay definition and coverage."
+        },
+        {
+          "label": "BLS education and training by occupation",
+          "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm",
+          "note": "2025 occupational lines and training assignments."
+        }
+      ]
+    },
+    {
+      "id": "license-entry",
+      "title": "Licensing and entry",
+      "links": [
+        {
+          "label": "FMCSA CDL classes",
+          "href": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/drivers",
+          "note": "Federal vehicle classes and endorsements."
+        },
+        {
+          "label": "California DMV license classes",
+          "href": "https://qr.dmv.ca.gov/portal/driver-licenses-identification-cards/commercial-driver-licenses-cdl/commercial-driver-license-classes-certifications/",
+          "note": "Vehicle configuration and license class."
+        },
+        {
+          "label": "Texas DPS CDL classifications",
+          "href": "https://www.dps.texas.gov/section/commercial-vehicle-enforcement/cdl-commercial-drivers-license-classifications_b9",
+          "note": "Commercial license classes."
+        },
+        {
+          "label": "Texas hazardous materials endorsement",
+          "href": "https://www.dps.texas.gov/section/driver-license/hazardous-materials-endorsement-hme-commercial-driver-license-cdl",
+          "note": "Security threat assessment."
+        },
+        {
+          "label": "USPS hiring requirements",
+          "href": "https://about.usps.com/careers/how-to-apply/",
+          "note": "Screening and position-specific driving requirements."
+        },
+        {
+          "label": "USPS exams",
+          "href": "https://about.usps.com/careers/how-to-apply/exams.htm",
+          "note": "Examination requirements are stated on the posting."
+        },
+        {
+          "label": "BLS delivery driver handbook",
+          "href": "https://www.bls.gov/ooh/transportation-and-material-moving/delivery-truck-drivers-and-driver-sales-workers.htm",
+          "note": "Entry and working conditions for the handbook group."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Delivery forms and pay rules",
+      "links": [
+        {
+          "label": "USPS PS Form 3849",
+          "href": "https://faq.usps.com/articles/FAQ/PS-Form-3849-Redelivery-Notice",
+          "note": "Undeliverable mail notice and conditional options."
+        },
+        {
+          "label": "USPS redelivery basics",
+          "href": "https://faq.usps.com/articles/Knowledge/Redelivery-The-Basics",
+          "note": "Delivery section and restrictions."
+        },
+        {
+          "label": "FedEx Freight blank bill of lading",
+          "href": "https://www.fedexfreight.com/content/dam/web/us/documents/uniform-straight-bol.pdf",
+          "note": "Page 1, an LTL freight form; not universal to light truck routes."
+        },
+        {
+          "label": "Federal overtime guidance",
+          "href": "https://www.dol.gov/general/topic/wages/overtimepay",
+          "note": "Covered nonexempt employee overtime rules."
+        }
+      ]
+    }
+  ]
+}

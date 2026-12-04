@@ -1,0 +1,569 @@
+{
+  "pairId": "clergy-vs-educational-guidance-and-career-counselors-and-advisors",
+  "locale": "en",
+  "title": "Clergy vs. School and Career Counselors: Offer Spiritual Care or Plan an Education Path?",
+  "shortTitle": "Clergy vs. School and Career Counselors",
+  "description": "Compare clergy and education or career advising, wages, preparation and student-centered boundaries.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A student has two college offers and a difficult choice. One conversation may explore the student's values and connections with a faith community. Another may compare education costs, aid categories and application steps. A clergy member can offer spiritual or moral guidance within a religious setting; a school or career counselor can support education and career planning within an assigned role. The student makes the decision, and neither helper should invent an award or share private information without the proper basis.\n\nClergy conduct religious worship and perform spiritual functions associated with a faith or denomination. Educational, guidance and career counselors and advisors help people with education and vocational decisions. The advisor occupation includes school counselors, college advisors and career counselors; their workplaces and credentials are not identical. Both roles can involve listening and difficult conversations, but they answer to different purposes, institutions and professional boundaries.\n\nFermatMind ranks the occupational interest vectors as Holland SEA for clergy and Holland SCE for educational and career counselors. O*NET separately publishes SE and SCE, respectively. These patterns describe work interests, not qualifications, religious belief or clinical authority.\n",
+    "roleA": {
+      "badgeTitle": "Clergy member",
+      "riasecLabel": "Holland SEA",
+      "aliases": "Religious leader, minister, faith-community leader",
+      "keywords": "Spiritual care, worship, community, support"
+    },
+    "roleB": {
+      "badgeTitle": "Educational or career counselor",
+      "riasecLabel": "Holland SCE",
+      "aliases": "School counselor, career advisor, academic advisor",
+      "keywords": "Student, education, career, resources"
+    },
+    "interviewBoundaryTitle": "What does the appointment authorize?",
+    "interviewBoundaryQuestions": [
+      "Who determines spiritual or student-support responsibilities?",
+      "What privacy, referral and supervision procedures apply?"
+    ],
+    "riasecBoundaryNote": "FermatMind vector rankings and O*NET interest codes describe interests, not credentials."
+  },
+  "topology": {
+    "title": "One student, two kinds of support",
+    "summary": "A simulated student chooses what to share while considering education options.",
+    "ariaLabel": "Spiritual and education support handoff",
+    "leftZoneTitle": "Clergy",
+    "leftSteps": [
+      {
+        "title": "Listen",
+        "detail": "Ask an open question about the student’s priorities."
+      },
+      {
+        "title": "Respect",
+        "detail": "Avoid assuming faith or choosing a school."
+      },
+      {
+        "title": "Handoff",
+        "detail": "With the student’s permission, pass only an agreed question to the advisor."
+      }
+    ],
+    "centerZoneTitle": "Student choice",
+    "upperBridge": {
+      "title": "Shared question",
+      "line1": "The student requests help considering college offers.",
+      "line2": "The student controls what is shared."
+    },
+    "lowerBridge": {
+      "title": "Acceptance",
+      "line1": "The advisor checks the public table and flags a conflict.",
+      "line2": "No actual award, enrollment or borrowing is approved."
+    },
+    "rightZoneTitle": "Education advisor",
+    "rightSteps": [
+      {
+        "title": "Receive",
+        "detail": "Read the student-approved question."
+      },
+      {
+        "title": "Compare",
+        "detail": "Separate grants, loans and work-study."
+      },
+      {
+        "title": "Escalate",
+        "detail": "Ask the aid office to clarify conflicting figures."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Listening is central in both roles, but the conversation's purpose matters. A clergy member may lead worship and support people through transitions; the content and authority come from the community's own tradition. An education advisor may help a student locate information, consider options and plan a next step. Ask an employer what proportion of the job involves group leadership, individual meetings, administration, referrals and recordkeeping.",
+    "roleAColumn": "Clergy",
+    "roleBColumn": "Educational or career counselor",
+    "expandButtonLabel": "Show 3 more rows: work cost, preparation and boundary",
+    "collapseButtonLabel": "Hide 3 rows: work cost, preparation and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main purpose",
+        "roleA": "Spiritual leadership, worship and guidance within a particular faith community.",
+        "roleB": "Educational, vocational or student-support guidance within an assigned setting.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Typical conversation",
+        "roleA": "A person's spiritual concerns, values, community participation or life event.",
+        "roleB": "A student's educational choices, goals, resources or career-development needs.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Work product",
+        "roleA": "A service, teaching, pastoral visit or community activity shaped by the tradition.",
+        "roleB": "An education plan, resource handoff, group activity or advising record under institutional procedures.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Religious texts and traditions, teaching materials, schedules and community resources.",
+        "roleB": "School or career information, planning tools, records and referrals permitted by the institution.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Congregants, religious leaders, volunteers and community partners.",
+        "roleB": "Students, families, educators, employers or other support staff, depending on the role.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Evening services, community events and emotional demands can extend beyond a fixed office day.",
+        "roleB": "Caseloads, deadlines, documentation and competing student needs can shape the schedule.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "Formation, education and appointment or ordination vary by tradition and institution.",
+        "roleB": "Requirements vary by setting; public-school counseling can require a state credential.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "Religious status does not automatically grant a clinical license or universal legal privilege.",
+        "roleB": "A school credential or advising title does not automatically authorize clinical therapy or a financial decision for a student.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A college-aid example with a conflict",
+    "summary": "A simulated student asks a clergy member and an education advisor for different kinds of help with public CFPB example offers. The clergy member asks about priorities without assuming a faith; the student may choose what question, if any, to share with the advisor.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "The CFPB table lists Large University cost $26,240, Pell $4,440 and scholarship $3,000; Mid-Sized University cost $31,358, Pell $4,440 and scholarship $8,000. The same handout’s narrative gives Pell as $4,400, a discrepancy to clarify.",
+    "triggerCaveat": "The example is simulated, not an actual award or enrollment decision.",
+    "rows": [
+      {
+        "stage": "Values question",
+        "roleLabel": "Clergy",
+        "tone": "roleA",
+        "verifiedFacts": "The student is considering options in a simulated example.",
+        "openGaps": "Faith commitment, actual offer, budget and sharing permission are not supplied.",
+        "actionAndApproval": "Ask an open question; share only what the student authorizes."
+      },
+      {
+        "stage": "Aid comparison",
+        "roleLabel": "Education advisor",
+        "tone": "roleB",
+        "verifiedFacts": "Using table-only Pell and scholarships, the balances are $18,800 and $18,918.",
+        "openGaps": "The $40 Pell conflict, current award and full budget are unresolved.",
+        "actionAndApproval": "Identify the conflict and refer the student’s question to the financial aid office."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Check the handoff",
+    "recoveryAcceptanceCriteria": "The student decides whether and what to share. The advisor confirms the source discrepancy with the responsible office before relying on any award; the student retains the decision. A paper note does not authorize a loan or enrollment.",
+    "defenseLayerNote": "Loans are borrowed funds and work-study is employment income; neither is a grant or a guaranteed upfront payment."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and authority",
+    "summary": "Compare employee wages, noncash support and setting-specific qualifications.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual wages at the 10th, 25th, median, 75th and 90th percentiles are $37,860, $48,260, $60,810, $76,640 and $98,890 for clergy. For educational, guidance and career counselors and advisors the points are $45,020, $51,270, $64,330, $82,870 and $104,770. The advisor median is $3,520 higher, while the clergy 75th percentile exceeds the advisor median. These distributions overlap and describe broad groups, not a specific congregation or school.\n\nOEWS measures wages of employees and excludes self-employed earnings, overtime, shift differentials and nonproduction bonuses; it includes tips and certain commissions and production bonuses. A clergy offer may include housing or other noncash support that needs separate valuation. An education position may cover a school year or a different contract period. Ask for base pay, appointment length, housing, health coverage, retirement, paid leave and any expectation of evenings or weekends in writing. OEWS excludes employer benefit costs; noncash housing must be valued separately from employee wages.\n\nFor the first five years, add expected gross earnings and subtract tuition after grants, required fees and borrowing costs. List housing, transportation, taxes and health coverage separately to avoid treating a housing benefit as cash wages. Compare a paid religious formation or internship arrangement, if offered, with a graduate counseling program and supervised placement. Funding and appointment terms vary; a national median is neither a starting salary nor a guarantee of a position. For example, five paid years at $50,000 less $4,000 net tuition equals $246,000 gross wages less tuition; one unpaid year followed by four paid years at $65,000 less $15,000 tuition equals $245,000 on the same limited basis. These invented amounts exclude taxes, housing, benefits, living costs, borrowing and wage changes; they are not after-tax income or predicted offers.",
+    "certs": [
+      {
+        "name": "California school counseling",
+        "officialScope": "California's Commission on Teacher Credentialing describes a Pupil Personnel Services credential with a school counseling specialization and a specific preparation route. This is an authorization for the described school setting and assignment, not a license required for every college advisor or clergy member. Ask the commission and employing school which pathway and current authorization apply to a particular position.",
+        "workplaceBoundary": "A PPS school counseling credential is not a universal credential for college advisors or clergy.",
+        "verificationTips": "Ask the commission about the actual assignment and current route.",
+        "officialLinks": [
+          {
+            "label": "California PPS school counseling",
+            "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-606c/"
+          }
+        ]
+      },
+      {
+        "name": "New York school counseling",
+        "officialScope": "New York's education department describes Initial and Professional School Counselor certificates. Its individual-evaluation pathway specifies graduate coursework, practicum and internship requirements and identifies testing rules and exceptions. That pathway is one state example, not a universal route for every career advisor. Compare tuition, supervised work, timing and eligibility with the actual program and employer before committing to training.",
+        "workplaceBoundary": "The cited pathway concerns specific school counselor certification, not all career advisors.",
+        "verificationTips": "Ask the state and hiring school which pathway applies.",
+        "officialLinks": [
+          {
+            "label": "NYSED school counselor certification",
+            "href": "https://www.nysed.gov/teaching-initiatives/school-counselor-certificate-and-content-specialty-test-cst-requirements"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the appointment",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Authority",
+        "question": "Who appoints or credentials the role and what work is authorized?"
+      },
+      {
+        "label": "Privacy",
+        "question": "How are confidentiality limits and referrals explained?"
+      },
+      {
+        "label": "Workload",
+        "question": "What preparation, caseload, evening and weekend work is expected?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper portfolio",
+    "summary": "Choose a track and use simulated examples and public sources. Keep source dates and unresolved questions with the work. The portfolio does not authorize a real religious service, counseling session, loan decision or disclosure of personal information.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Clergy",
+        "badge": "Spiritual care",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's clergy Tasks. Draft a simulated schedule showing worship preparation, community support and administrative time. Write questions for a specific faith community about formation, appointment and supervision without assuming its requirements apply to another tradition."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the CFPB Emmett handout. Create a paper note that identifies the two table-only balances, the $40 Pell discrepancy and one noncoercive question about the student's priorities. State what an actual offer and complete budget would still need to establish."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California's school counseling credential description. Write a comparison card distinguishing a state school authorization from a faith community's ordination or appointment. List questions for each authority rather than claiming either credential substitutes for the other."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use O*NET’s clergy wage table as context and compare two simulated annual appointments: A pays $45,000 cash with no housing; B pays $42,000 cash plus housing assumed for comparison at $5,000 per year. Assume five unchanged paid years, exclude taxes and borrowing, and show $225,000 versus $210,000 in cash plus separately valued housing of $25,000. Label all inputs invented and list two benefits or formation questions; the assumed housing value is not a tax valuation or OEWS wage."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Education and career counseling",
+        "badge": "Advising",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's educational and career counselor Tasks. Draft an imaginary student resource handoff that distinguishes information about a school from a decision the student makes. Identify privacy and escalation questions for the employing institution."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Recalculate the CFPB table balances, document the narrative/table conflict and prepare questions for a financial aid office. Keep grants, loans and work-study in separate categories; do not advise a real student to borrow or enroll."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California's PPS school counseling page and New York's school counselor certificate requirements. Make a comparison of named pathways, supervised preparation and questions to ask each agency; do not generalize them to all college advisor jobs. NYSED source note: Its school counselor certificate requirements describe a 600-clock-hour structured, college-supervised internship in a K–12 school setting, with specified direct student service and program-development components. Use this note if the linked page is unavailable; verify the current requirements and your own pathway with NYSED. The example concerns school certification, not all college-advisor jobs."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use O*NET’s advisor wage table as context and compare invented annual appointments: A pays $50,000 for nine paid months; B pays $58,000 for twelve paid months. Assume five unchanged appointments and no extra summer earnings; calculate $250,000 versus $290,000 gross base, identify the different paid months, and list two benefit or supervised-training questions. Label the figures invented and exclude taxes, tuition and living costs."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare daily work",
+    "summary": "A clergy member may prepare a service, teach, visit community members, coordinate volunteers and handle administrative tasks. A congregation may expect availability during evenings, weekends or important life events. The balance between public leadership, private conversations and organizational work varies. Ask about supervision, appointment length, compensation, housing, referral relationships and how the community supports a leader when personal needs exceed their training.\n\nA school counselor may meet students, coordinate with educators, deliver group activities and document work under school policies. A college or career advisor may focus on educational choices, applications, job-search resources or program requirements. The workload and authority vary across these roles. Ask about caseload, meeting time, privacy rules, crisis escalation, supervision and the amount of work expected outside scheduled appointments.\n\nA person changing fields should also compare the authority behind each appointment. A congregation's selection process may ask about formation and the community's own practices, while a school district may verify a state-issued credential and employment qualifications. Ask who provides supervision during preparation and who pays for it. Experience supporting people can transfer, but it does not by itself satisfy either organization's complete requirements.\n\nBoth occupations require careful boundaries. A student or congregant may share sensitive information, but confidentiality and legal privilege are not interchangeable and depend on the actual relationship, law and policy. Explain the relevant limits before promising privacy; follow the employer's procedures and seek qualified help when a concern exceeds the role. A clergy member may also hold a separate professional credential, but one title alone does not establish the other qualification. For one named example, the United Methodist Church describes candidacy as inquiry and mentoring, followed by district certification and conference requirements including education and interviews. This is one denomination’s process, not a universal rule for clergy. Ask the actual faith community about its current pathway and responsibilities.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Spiritual support",
+        "summary": "Ask a noncoercive question about priorities.",
+        "interviewQuestions": [
+          "Who provides formation and supervision?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Education planning",
+        "summary": "Compare public information and identify gaps.",
+        "interviewQuestions": [
+          "Who confirms an aid award?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Community leadership",
+        "summary": "Prepare for worship or community support.",
+        "interviewQuestions": [
+          "What duties depend on the tradition?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Resource referral",
+        "summary": "Separate information from the student’s choice.",
+        "interviewQuestions": [
+          "How are referrals documented?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Availability",
+        "summary": "Ask about evenings and community events.",
+        "interviewQuestions": [
+          "How is time off arranged?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Caseload",
+        "summary": "Ask about student meetings and documentation.",
+        "interviewQuestions": [
+          "How is workload assigned?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Formation",
+        "summary": "Ask the faith community about training.",
+        "interviewQuestions": [
+          "Is supervised formation paid?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Credential",
+        "summary": "Ask whether the role requires state authorization.",
+        "interviewQuestions": [
+          "Who pays for supervised preparation?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who supervises the role and explains privacy and referral limits?"
+    ],
+    "crossTrackNote": "A paper note does not authorize counseling, disclosure or a financial decision.",
+    "offlinePrintHint": "Bring these questions to a hiring organization."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try an aid-comparison note",
+    "summary": "Spend about five minutes on one track. Read the CFPB handout pages 1–2 and your O*NET tasks.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "CFPB Emmett aid handout",
+        "href": "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_emmett-financial-aid-offers_handout.pdf",
+        "note": "Narrative p.1, table p.2."
+      },
+      {
+        "label": "Clergy tasks",
+        "href": "https://www.onetonline.org/link/details/21-2011.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Counselor tasks",
+        "href": "https://www.onetonline.org/link/details/21-1012.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated student asks for a paper note about education options. No actual aid offer, acceptance, current award, complete budget, faith commitment or consent to share private details is supplied. Lead Morgan Lee approves paper notes; each writer corrects their own. No actual counseling, religious rite, aid application, enrollment, borrowing decision or disclosure is authorized.",
+    "taskA": {
+      "title": "Track A · Spiritual-support note",
+      "instruction": "Write Lee a clergy-oriented note asking one open, noncoercive question about the student's own values or community priorities without assuming a faith. Calculate each table-only cost minus the table Pell and scholarship, identify the source conflict, cite CFPB and an O*NET clergy task, and give two missing inputs. Explain why spiritual support neither determines an award nor chooses a school."
+    },
+    "taskB": {
+      "title": "Track B · Education-advisor note",
+      "instruction": "Write Lee an educational-advisor note calculating the same balances and difference, citing CFPB and an O*NET advisor task, and identifying the conflict. Explain why loans and work-study are not grants and why the balances are not final out-of-pocket costs. Give two missing inputs, separate Lee's paper approval from writer correction and state why no enrollment or borrowing decision is authorized."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common checks and your chosen track checks.",
+    "rubricItems": [
+      "Common: Address Lee, calculate $18,800 and $18,918 from the table, cite CFPB and your O*NET task, identify the $4,400/$4,440 conflict, give two missing inputs and escalate.",
+      "Common: Lee approves the paper note and the writer corrects it; no actual counseling, religious rite, application, enrollment, borrowing decision or disclosure is authorized.",
+      "Track A: Ask a noncoercive values question and preserve student choice and award limits.",
+      "Track B: Give the $118 difference, distinguish loans and work-study from grants and state actual-cost and decision limits."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: CFPB’s table gives Large $26,240 − $4,440 − $3,000 = $18,800 and Mid-Sized $31,358 − $4,440 − $8,000 = $18,918. The narrative says $4,400 Pell; ask about the conflict. O*NET includes spiritual support. What priorities or communities matter to you? We need an actual offer and full budget. This cannot establish an award or choose a school; escalate gaps. Lee approves this paper note; its writer corrects it. No actual counseling, rite, application, enrollment, borrowing or disclosure is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "To Morgan Lee: CFPB’s table gives $18,800 and $18,918, a $118 difference after only Pell and scholarships. Its narrative says $4,400 Pell, the table $4,440. O*NET includes education and aid-resource advising. Loans are borrowed; work-study is work income, not a grant. These are not final costs. We need the actual offer and full budget; escalate the conflict. Lee approves this paper note; its writer corrects it. No actual counseling, rite, application, enrollment, borrowing or disclosure is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Clergy",
+        "href": "/en/career/jobs/clergy"
+      },
+      {
+        "label": "School and Career Counselors",
+        "href": "/en/career/jobs/educational-guidance-and-career-counselors-and-advisors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher national median?",
+      "answer": "May 2025 OEWS reports $64,330 for educational, guidance and career counselors and advisors and $60,810 for clergy, a difference of $3,520. These are national employee estimates for broad occupations, not a specific school or congregation's offer."
+    },
+    {
+      "id": "2",
+      "question": "Do their wage distributions overlap?",
+      "answer": "Yes. The clergy 75th percentile of $76,640 exceeds the advisor median of $64,330. A percentile describes a group and is not a promised career stage or raise."
+    },
+    {
+      "id": "3",
+      "question": "Do the wage figures include housing, overtime or self-employment?",
+      "answer": "OEWS measures employee wages, excludes overtime, shift differentials and self-employed earnings, and does not make an individual housing arrangement equivalent to cash salary. Ask for a written breakdown of base pay, noncash housing, benefits and contract period."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare offers and advancement?",
+      "answer": "Compare offers in the same city and at the same experience level by guaranteed base pay, appointment months, housing, benefits, paid training and any variable compensation separately. Convert hourly base using guaranteed weekly hours and paid weeks; value noncash housing separately. Ask how a faith community sets appointments and how an education employer grades credential, caseload and responsibilities. If work is mostly repetitive administration, ask whether the role offers supervised pastoral, group education or student-support tasks and a written progression path. A national percentile does not guarantee a raise."
+    },
+    {
+      "id": "5",
+      "question": "Does clergy ordination qualify me as a school counselor?",
+      "answer": "Not automatically. California and New York describe specific school counseling credentials and preparation pathways. A person who also holds the appropriate education credential may qualify for a particular role; check the assignment with the state agency and employer."
+    },
+    {
+      "id": "6",
+      "question": "Are all educational or career advisors public-school counselors?",
+      "answer": "No. The broad occupational group includes school counselors, academic advisors and career counselors. Credentials and duties depend on the setting and job, so a K–12 rule should not be applied automatically to every college or career-center position."
+    },
+    {
+      "id": "7",
+      "question": "Is every conversation legally privileged?",
+      "answer": "No universal promise follows from either title. Confidentiality, legal privilege and permitted or required disclosures depend on the actual relationship, jurisdiction and institutional rules. Ask the responsible organization how it explains those limits and handles referrals."
+    },
+    {
+      "id": "8",
+      "question": "What can AI change in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public resource; this example does not establish that an organization uses the product. Check the source, context and any proposed resource with a qualified person. Follow the organization’s confidentiality rules; a generated summary does not provide counseling, consent, a referral or a decision on someone’s behalf."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Official occupational, aid and credential sources",
+      "links": [
+        {
+          "label": "Clergy tasks",
+          "href": "https://www.onetonline.org/link/details/21-2011.00"
+        },
+        {
+          "label": "Counselor tasks",
+          "href": "https://www.onetonline.org/link/details/21-1012.00"
+        },
+        {
+          "label": "Clergy wages",
+          "href": "https://www.onetonline.org/link/localwages/21-2011.00"
+        },
+        {
+          "label": "Counselor wages",
+          "href": "https://www.onetonline.org/link/localwages/21-1012.00"
+        },
+        {
+          "label": "BLS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "CFPB aid handout",
+          "href": "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_emmett-financial-aid-offers_handout.pdf"
+        },
+        {
+          "label": "California school counseling",
+          "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-606c/"
+        },
+        {
+          "label": "New York school counselor certification",
+          "href": "https://www.nysed.gov/teaching-initiatives/school-counselor-certificate-and-content-specialty-test-cst-requirements"
+        },
+        {
+          "label": "United Methodist Church candidacy",
+          "href": "https://www.umc.org/en/content/glossary-candidacy"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

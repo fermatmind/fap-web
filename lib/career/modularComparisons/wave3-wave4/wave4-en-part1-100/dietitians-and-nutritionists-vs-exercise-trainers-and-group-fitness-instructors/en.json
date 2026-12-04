@@ -1,0 +1,594 @@
+{
+  "pairId": "dietitians-and-nutritionists-vs-exercise-trainers-and-group-fitness-instructors",
+  "locale": "en",
+  "title": "Dietitians vs. Fitness Instructors: Nutrition Care or Leading Movement?",
+  "shortTitle": "Dietitians vs. Fitness Instructors",
+  "description": "Compare US nutrition and fitness instruction, pay, credentials and referral boundaries.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A community-class participant asks for personalized nutrition advice and says the exercise demonstration is hard to see from the back of the room. A dietitian or nutritionist may assess food-related needs and develop a plan within their credentials and setting. A fitness instructor can organize and demonstrate a class, adjust communication and route a nutrition request with the participant's consent. Both roles help people pursue goals, but their usual deliverables, preparation and authority differ.\n\nChoose dietetics if you want to study nutrition science, assess food-related needs and work through the education and credential requirements of your chosen role. Consider fitness instruction if you enjoy leading movement, explaining techniques and managing the pace and visibility of an individual or group session. The broad occupational labels include several work settings; a clinical dietitian, a community educator, a personal trainer and a group instructor do not all have identical responsibilities.\n",
+    "roleA": {
+      "badgeTitle": "Dietitian or nutritionist",
+      "riasecLabel": "Holland SIE",
+      "aliases": "Dietitian, nutritionist",
+      "keywords": "Nutrition assessment, food access, care plan"
+    },
+    "roleB": {
+      "badgeTitle": "Fitness trainer or group instructor",
+      "riasecLabel": "Holland SRE",
+      "aliases": "Personal trainer, group fitness instructor",
+      "keywords": "Movement, class, demonstration, coaching"
+    },
+    "interviewBoundaryTitle": "Who handles which request?",
+    "interviewBoundaryQuestions": [
+      "Who assesses individual nutrition needs?",
+      "Who leads the activity and coordinates a referral?"
+    ],
+    "riasecBoundaryNote": "Three-letter labels order occupational interest scores; O*NET publishes short codes SI and SR. Interests do not confer credentials or clinical authority."
+  },
+  "topology": {
+    "title": "One class, different responsibilities",
+    "summary": "A simulated activity log and a participant request lead to separate handoffs.",
+    "ariaLabel": "Nutrition and activity paths",
+    "leftZoneTitle": "Nutrition",
+    "leftSteps": [
+      {
+        "title": "Ask",
+        "detail": "Clarify goals and food access."
+      },
+      {
+        "title": "Review",
+        "detail": "Request authorized nutrition review."
+      },
+      {
+        "title": "Plan",
+        "detail": "Do not prescribe from a log alone."
+      }
+    ],
+    "centerZoneTitle": "Shared activity log",
+    "upperBridge": {
+      "title": "Reported time",
+      "line1": "20 + 30 + 15 = 65 total minutes.",
+      "line2": "Only 20 minutes explicitly marked moderate."
+    },
+    "lowerBridge": {
+      "title": "Missing",
+      "line1": "Two session paces and individual history are unknown.",
+      "line2": "No diagnosis or personal target follows."
+    },
+    "rightZoneTitle": "Fitness",
+    "rightSteps": [
+      {
+        "title": "Adjust",
+        "detail": "Propose a more visible demonstration position."
+      },
+      {
+        "title": "Check",
+        "detail": "Ask an authorized instructor how to check visibility."
+      },
+      {
+        "title": "Refer",
+        "detail": "With consent, follow the facility referral process."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare nutrition and movement work",
+    "summary": "Communication overlaps; assessment, instruction and credentials differ.",
+    "roleAColumn": "Dietitian or nutritionist",
+    "roleBColumn": "Fitness instructor",
+    "expandButtonLabel": "Show 3 more rows: real work cost, entry and boundary",
+    "collapseButtonLabel": "Hide 3 rows: real work cost, entry and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Primary output",
+        "roleA": "Nutrition assessment, care plan, foodservice or community program.",
+        "roleB": "Individual or group activity instruction and class plan.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "What are the person’s goals, food access and relevant history?",
+        "roleB": "What are the session goals, participant needs and facility procedures?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools and check",
+        "roleA": "Intake record, approved health-record system and nutrition documentation.",
+        "roleB": "Class plan, demonstration space, cues and facility-selected exercise equipment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Quality review",
+        "roleA": "Review information, document reasoning and coordinate within role.",
+        "roleB": "Observe instruction and communicate adjustments within training and policy.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Employers and cycle",
+        "roleA": "Hospitals, clinics, community and foodservice; intake, planning and follow-up.",
+        "roleB": "Gyms, fitness centers and recreation programs; class preparation, instruction and cleanup.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Real work cost",
+        "roleA": "Documentation, care-team coordination and education costs.",
+        "roleB": "Physical demonstration, split schedules, cancellations and unpaid gaps where applicable.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Entry and transfer",
+        "roleA": "BLS typical bachelor’s; current CDR exam route generally needs graduate degree, accredited coursework and practice.",
+        "roleB": "BLS typical high school or equivalent; employer may ask for fitness credential, CPR/AED and a demonstration.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "Individualized care depends on qualification, state rules and the setting.",
+        "roleB": "An exercise credential alone does not establish authority for an individualized diet.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A class question and two kinds of work",
+    "summary": "The CDC activity log is an educational tracking form; the case is simulated.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "Reported sessions are 20, 30 and 15 minutes. Only the first is explicitly moderate; the participant asks about nutrition and cannot see the demonstration.",
+    "triggerCaveat": "No personal assessment, diagnosis or real participant contact is authorized.",
+    "rows": [
+      {
+        "stage": "Nutrition",
+        "roleLabel": "Dietitian or nutritionist",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated request asks for individual nutrition advice.",
+        "openGaps": "Goals, food access and medical history are not supplied.",
+        "actionAndApproval": "Ask for intake information and authorized professional review; do not prescribe from the log."
+      },
+      {
+        "stage": "Class",
+        "roleLabel": "Fitness instructor",
+        "tone": "roleB",
+        "verifiedFacts": "The simulated participant reports a visibility concern.",
+        "openGaps": "The effect of any adjustment is not known.",
+        "actionAndApproval": "Propose a paper-only visibility adjustment; ask an authorized instructor how to check it and use consent-based referral procedures."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Separate totals and decisions",
+    "recoveryAcceptanceCriteria": "The note records 65 total minutes and only 20 explicitly moderate, keeps missing facts open and separates a class adjustment from nutrition referral. No actual participant contact is authorized.",
+    "defenseLayerNote": "Jordan approves the paper exercise; each writer corrects their note."
+  },
+  "payAndCerts": {
+    "title": "Pay, credentials and state scope",
+    "summary": "Compare employee wage rates, paid preparation and education costs.",
+    "salaryHeading": "May 2025 national employee wages",
+    "salaryBody": "The fitness 90th percentile exceeds the dietitian 25th percentile, even though the dietitian median is higher; these are different employee groups, not an individual career-switch prediction. May 2025 national OEWS employee wage estimates at the 10th, 25th, 50th, 75th and 90th percentiles were $49,090, $63,080, $76,400, $89,340 and $103,720 for dietitians and nutritionists. For exercise trainers and group fitness instructors they were $28,800, $35,280, $47,160, $61,730 and $83,100. The median difference is $29,240, while the fitness 90th percentile exceeds the dietitian 25th percentile. These are different employee groups and do not predict a particular career switch. Annualized hourly wages assume 2,080 hours; actual pay depends on paid time. OEWS excludes self-employed earnings, overtime pay, shift differentials and employer benefits, though some commissions and production bonuses are included.\n\nA dietetics path may require tuition, supervised practice and the opportunity cost of study; programs differ in whether practice is paid. A fitness employer may pay for onboarding or require a credential before a class is assigned, and a session rate may not cover preparation, cancellations or travel. Ask which hours are guaranteed and paid, what education or renewal costs fall on the worker, and how many classes or appointments are realistically scheduled. Employee wage estimates do not represent a self-employed trainer's revenue after rent, insurance, marketing and unpaid time.\n\nFor a simulated five-year comparison, one person earns $35,000 a year while working and learning: five years total $175,000 before tax. Another pays $10,000 net tuition, earns $20,000 in the first year and $42,500 in each of the next four years: $190,000 wages minus $10,000 tuition equals $180,000, or $5,000 more than the first path under these assumptions. Assume no debt, interest, benefits or overtime and no further wage increase after year two. This is arithmetic, not a forecast. Compare same-city, similar-level written offers by guaranteed hourly base times paid hours and weeks or stated salary; separately list class cancellations, conditional bonuses, benefits, tuition, credential fees and business expenses.",
+    "certs": [
+      {
+        "name": "CDR Registered Dietitian Nutritionist pathway",
+        "officialScope": "Current exam eligibility includes a graduate degree, ACEND-accredited coursework and supervised practice; the registration examination is a separate step.",
+        "workplaceBoundary": "A broad occupational label does not prove someone is credentialed, and state requirements are separate.",
+        "verificationTips": "Check the pathway, program accreditation, exam and state rules.",
+        "officialLinks": [
+          {
+            "label": "CDR eligibility",
+            "href": "https://www.cdrnet.org/RDNeligibility"
+          }
+        ]
+      },
+      {
+        "name": "ACE Group Fitness Instructor",
+        "officialScope": "ACE lists eligibility for its exam including age, education and current adult CPR/AED with a skills check.",
+        "workplaceBoundary": "This is one issuer’s credential, not a universal government license for every instructor.",
+        "verificationTips": "Ask the employer which credential it accepts and who pays for renewal.",
+        "officialLinks": [
+          {
+            "label": "ACE group fitness credential",
+            "href": "https://www.acefitness.org/fitness-certifications/group-fitness-certification/default.aspx"
+          }
+        ]
+      },
+      {
+        "name": "Texas and New York nutrition rules",
+        "officialScope": "Texas describes its dietitian license; New York restricts specified certified titles and states certification is not required for all counseling.",
+        "workplaceBoundary": "The two state examples do not settle the legality of every service or confer dietetics authority on an exercise credential.",
+        "verificationTips": "Check title, service, location and individual qualifications.",
+        "officialLinks": [
+          {
+            "label": "Texas dietitian license",
+            "href": "https://www.tdlr.texas.gov/diet/dietapply.htm"
+          },
+          {
+            "label": "New York consumer information",
+            "href": "https://www.op.nysed.gov/professions/dietetics-nutrition/consumer-information"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask before joining",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Nutrition",
+        "question": "Which credential and supervised experience does this position require?"
+      },
+      {
+        "label": "Fitness",
+        "question": "Which credential, CPR/AED and demonstration does this employer accept?"
+      },
+      {
+        "label": "Pay",
+        "question": "Which classes, preparation and training hours are paid?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore nutrition and fitness roles",
+    "summary": "Public sources and simulated paper work; no clinical advice or exercise instruction.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Dietitian or nutritionist",
+        "badge": "Nutrition",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET dietitian tasks. Make a three-row map of nutrition assessment, foodservice planning and education, each with a source-backed output and a question about an employer's scope. Accept when each row represents a different task and no clinical plan is invented. Public source: https://www.onetonline.org/link/details/29-1031.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read O*NET's dietitian task list. Create a blank, simulated nutrition-intake worksheet with fields for a person's stated goals, food access and relevant questions for a qualified reviewer. Accept when it distinguishes questions from known facts, cites the assessment task and contains no personal data, diagnosis or diet prescription. Public source: https://www.onetonline.org/link/details/29-1031.00"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read FDA's explanation of the Nutrition Facts label. Create a source-labelled education handout using the FDA sample label to distinguish serving size, servings per container and nutrient amounts. Accept when the handout states that a serving size is not a recommendation and makes no individual dietary prescription. Public source: https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read FDA's guide to using the Nutrition Facts label with MyPlate. Create a simulated foodservice information card explaining how a reader can locate label information and the MyPlate resource, with one question a qualified professional could discuss. Accept when both resources are identified, the card gives no individual calorie target and no real menu or client data is used. Public source: https://www.fda.gov/food/nutrition-facts-label/using-nutrition-facts-label-and-myplate-make-healthier-choices"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Fitness instructor",
+        "badge": "Movement",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET exercise-trainer tasks. Make a separate three-row map for demonstrating, observing and explaining activity with an employer question for each. Accept when the tasks are source-backed and no individual exercise plan is created. Public source: https://www.onetonline.org/link/details/39-9031.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read O*NET's exercise-trainer task list. Create a paper class outline with separate opening, demonstration and closing communication sections, plus a question about the employer's approved procedure. Accept when the sections reference distinct instructional tasks and include no individualized exercise prescription or real class. Public source: https://www.onetonline.org/link/details/39-9031.00"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read CDC's physical-activity intensity explanation. Create a general educational card with one moderate and one vigorous example named by CDC and a note that relative intensity varies. Accept when each example and the talk-test description trace to the source and the card does not set an individual target or direct anyone to exercise. Public source: https://www.cdc.gov/physical-activity-basics/measuring/"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read ACE's nutrition scope FAQ. Create a simulated referral decision card with three columns: general information, individualized request, and consent/authorized referral question. Accept when it attributes the scope guidance to ACE, asks about state and employer rules, and includes no personal diet advice or disclosure. Public source: https://www.acefitness.org/faqs/"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the work and referral",
+    "summary": "Dietitians and nutritionists can work in hospitals, clinics, community programs, food service and other organizations. A clinical assignment can include assessing nutrition needs, coordinating with a care team, documenting a plan and following up. A foodservice role may focus on menus, operations and quality across a population. A community role may involve education or program design. The balance between individual consultations, records, planning and group work depends on the job.\n\nFitness trainers and group instructors lead or coach physical activity. A personal trainer may work one-to-one on goals and technique; a group instructor plans and communicates a session to participants with different experience and visibility needs. The work can include preparing a class, demonstrating movements, observing participants and modifying instruction within the employer's procedures. Ask how the facility manages screening, emergencies, accessibility and the limits of the instructor's training.\n\nThe tools are different even when communication skills overlap. A dietitian may use an intake record, food-service plan, nutrition assessment and approved health-record system. An instructor may use a class plan, demonstration space, timing cues and exercise equipment selected by the facility. Both should keep a person's information private and recognize when another professional should be involved. A group activity log does not reveal an individual's medical history, food access or nutritional needs.\n\nThere are real tradeoffs. Nutrition care can involve detailed documentation and coordination, and clinical roles may require education and supervised practice before independent work. Group fitness can involve standing, demonstrating, early mornings or evenings, split shifts and unpaid gaps between classes depending on the employer. One-to-one fitness work may add scheduling or client-retention tasks. Ask what time is actually paid, how performance is evaluated and whether the job includes setup, documentation or travel.\n\nBLS classifies a bachelor's degree as typical entry education for the broad dietitian and nutritionist occupation, and a high school diploma or equivalent for fitness trainers and instructors. That broad classification is different from the national Registered Dietitian Nutritionist credential. Current CDR examination eligibility generally requires a graduate degree, ACEND-accredited coursework and supervised practice; eligibility is followed by the examination, and state requirements must be checked separately. Some fitness employers seek a recognized certification, CPR/AED training or a practical demonstration; requirements vary by position.\n\nThe six occupational interest scores rank Social, Investigative and Enterprising first for dietitians, shown as Holland SIE. For fitness instructors they rank Social, Realistic and Enterprising, shown as Holland SRE. O*NET separately publishes short codes SI and SR. These labels suggest activities to explore, not clinical competence, instructional ability or a prediction of who will enjoy a specific employer's work.\n\nThe two professions can meet in the same wellness program, but a referral is not a transfer of unlimited information. Ask the participant for consent, follow the facility's privacy and referral procedures, and send only what the receiving professional needs under those procedures. A fitness instructor can help a person understand how to participate in a class while a qualified nutrition professional considers an individualized food-related request.\n\nThe American Council on Exercise describes general nutrition education and referral within its own professional guidance and distinguishes that from designing individualized diets. That is guidance for ACE-certified professionals, not a statement that every state's nutrition law is identical. New York's education department says its specified certified titles are protected while certification is not required for all nutrition counseling. Texas has a dietitian licensing process. State law, professional credentials, employer policies and the actual service must be considered together.\n\nThe CDC Road to Health Activity Log, page 1, includes a day or date, minutes, activity, pace and a weekly total. Its purpose is tracking reported activity in an educational setting. A log can help a person and their professional discuss patterns, but it does not diagnose a condition, establish dietary needs or automatically identify the intensity of an unmarked session. A reported total and the minutes explicitly recorded at a given pace are separate facts.\n\nThe Commission on Dietetic Registration lists a graduate degree, ACEND-accredited coursework and supervised practice among current RD examination eligibility requirements. A person becomes an RDN through the relevant eligibility and examination process; an occupational title in a broad wage table should not be treated as proof that every worker holds that credential. Check the educational pathway, supervised practice, exam and state requirements for the work you intend to do.\n\nThe American Council on Exercise's group fitness instructor exam lists eligibility conditions including age, education and current CPR/AED credentials with a skills check. This is an example of one credentialing organization's rules, not a universal government license for every fitness instructor. Employers may accept different credentials or add facility-specific requirements. Ask which credential a particular employer accepts and who pays for the exam and renewal before purchasing a course.\n\nTexas's Department of Licensing and Regulation describes its dietitian license application and requirements. New York's Office of the Professions describes certification for specific dietitian and nutritionist titles and states that certification is not required for all nutritional counseling. These state examples do not make every nutrition service legal for every worker or convert an exercise credential into a dietetics credential. Check the actual title, service, location, credentials and employer's policy.\n\nAsk a dietetics employer how many hours are spent on individual visits, documentation, foodservice or community work, and whether supervised practice is required for the vacancy. Ask how clinical questions are referred and which health-record system is used. For a fitness position, ask about the number and duration of paid classes, preparation and cleanup time, cancellation rules, substitute coverage and instructor support during an unexpected event.\n\nCompare the whole offer. A salary or session rate is only one part of the decision: ask about guaranteed work, benefits, credential fees, insurance, equipment, commuting and renewal. If the position is self-employed, estimate client revenue and business expenses separately from employee wages. Ask how a person moves beyond repetitive tasks into supervised assessment, program planning or class leadership, without assuming those responsibilities guarantee higher pay.\n\nFinally, look at how the organization handles a request outside a worker's training or assigned role. A clear consent-based referral process and an identified professional for questions are practical features of the workplace. A paper portfolio can show how you communicate and distinguish unknowns; it does not establish clinical qualification or readiness to instruct a real class.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who owns individualized nutrition questions and how is consent handled?"
+    ],
+    "crossTrackNote": "A paper exercise does not establish clinical or instructional authority.",
+    "offlinePrintHint": "Bring questions to a prospective employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Nutrition intake",
+        "summary": "Ask about goals, food access and relevant history.",
+        "interviewQuestions": [
+          "Who reviews the assessment?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Instruction",
+        "summary": "Plan cues and a visible demonstration.",
+        "interviewQuestions": [
+          "How are participants supported?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Care coordination",
+        "summary": "Document within the relevant role and setting.",
+        "interviewQuestions": [
+          "Who receives a referral?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Group communication",
+        "summary": "Adjust communication within facility policy.",
+        "interviewQuestions": [
+          "How is a concern escalated?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Education",
+        "summary": "Compare tuition and supervised practice.",
+        "interviewQuestions": [
+          "Is practice paid?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Schedule",
+        "summary": "Ask about class times, setup and cancellations.",
+        "interviewQuestions": [
+          "Which hours are paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "State rules",
+        "summary": "Check the title and service.",
+        "interviewQuestions": [
+          "What credential is required?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Credentials",
+        "summary": "Check the employer’s accepted certifications.",
+        "interviewQuestions": [
+          "Who pays renewal?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a class and nutrition handoff",
+    "summary": "Choose a track and write to Jordan.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "CDC Road to Health Activity Log",
+        "href": "https://www.cdc.gov/diabetes/professional-info/pdfs/toolkits/road-to-health-activity-log-p.pdf#page=1",
+        "note": "Page 1: day, minutes, activity, pace and weekly total; educational resource."
+      },
+      {
+        "label": "Dietitian tasks",
+        "href": "https://www.onetonline.org/link/details/29-1031.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Fitness instructor tasks",
+        "href": "https://www.onetonline.org/link/details/39-9031.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated adult reports Monday walking 20 minutes at moderate pace, Wednesday dancing 30 minutes with pace not recorded, and Saturday walking 15 minutes with pace not recorded. They ask for personalized nutrition advice and cannot see the instructor's demonstration from the back. No medical history, food preferences, goals or diagnosis is supplied. \n\nTraining coordinator Jordan approves the paper exercise and each writer corrects their own note. No participant contact, clinical advice, diagnosis, exercise or disclosure is authorized.",
+    "taskA": {
+      "title": "Track A · Nutrition intake",
+      "instruction": "Request two missing nutrition-intake details such as the person's goals and food access before an individualized assessment. Ask an authorized nutrition professional to review the request; do not prescribe a diet from the activity log."
+    },
+    "taskB": {
+      "title": "Track B · Class communication",
+      "instruction": "Propose one paper-only class communication adjustment for visibility and ask an authorized instructor how to check it with the participant. With consent and according to facility procedures, route the individualized nutrition request to an appropriately qualified professional. Do not prescribe exercise or diagnose."
+    },
+    "rubricTitle": "Review the paper handoff",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common and selected-track checks.",
+    "rubricItems": [
+      "Common: Address Jordan; cite CDC and the chosen O*NET task; calculate 65 total minutes and only 20 explicitly moderate; name two missing facts and do not infer a diagnosis or personal target.",
+      "Common: Jordan approves only the paper exercise and the writer corrects the note; no real contact, clinical advice, diagnosis, exercise or disclosure is authorized.",
+      "Track A: Ask two intake questions and request review by an authorized nutrition professional; do not prescribe a diet from the log.",
+      "Track B: Propose a paper visibility adjustment, ask an authorized instructor how to check it, and use consent and facility procedure for referral; do not prescribe exercise or diagnose."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Jordan, the CDC log separates activity minutes and pace; O*NET describes dietitians assessing nutrition needs. The three reports add to 65 minutes, but only 20 are explicitly moderate; the other paces are unknown. The person's food goals and access to food are not supplied. What are their goals and what foods are realistically available to them? Please route the request to an authorized nutrition professional for review before an individualized assessment. You approve this paper exercise and I correct my note; I cannot prescribe from this log or contact the participant. No real contact, clinical advice, exercise or disclosure is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Jordan, the CDC log tracks reported time and pace, and O*NET describes fitness instructors demonstrating activities. The three reports total 65 minutes, with only 20 explicitly moderate; the other paces and the person's goals are unknown. On paper, suggest moving the demonstration to a more visible position. Please ask the authorized instructor how they would check visibility with the participant. With consent and under facility procedure, route the nutrition request to an appropriately qualified professional. You approve this paper exercise and I correct my note; no contact, disclosure, diagnosis or exercise is authorized. No real contact, clinical advice, exercise or disclosure is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Dietitians",
+        "href": "/en/career/jobs/dietitians-and-nutritionists"
+      },
+      {
+        "label": "Fitness Instructors",
+        "href": "/en/career/jobs/exercise-trainers-and-group-fitness-instructors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "May 2025 OEWS employee medians were $76,400 for dietitians and nutritionists and $47,160 for fitness trainers and instructors, a $29,240 difference. Distributions overlap and do not predict an individual offer."
+    },
+    {
+      "id": "2",
+      "question": "Are the percentiles starting salaries?",
+      "answer": "No. They describe national employee wage rates across experience levels. Ask about the actual entry offer, paid preparation and guaranteed hours."
+    },
+    {
+      "id": "3",
+      "question": "Are self-employment and overtime included?",
+      "answer": "OEWS excludes self-employed earnings, overtime pay, shift differentials and employer benefits, though some production bonuses and commissions are included. Business revenue is not take-home income."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare pay and progression?",
+      "answer": "Compare same-city similar-level offers by guaranteed hourly base times paid hours and weeks or written salary. Separate conditional bonuses, class cancellations, benefits, tuition, credential fees and self-employment expenses. Ask how grade and experience affect pay and whether nutrition work includes supervised assessment or fitness work includes supported program planning instead of only repetitive tasks; added duties do not guarantee higher pay."
+    },
+    {
+      "id": "5",
+      "question": "Can an instructor create an individualized nutrition plan?",
+      "answer": "The answer depends on qualifications, state law, the service and employer rules. ACE’s guidance distinguishes general nutrition education from individualized diets and recommends referral to a registered dietitian for specific advice. Use consent and facility procedures."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these roles in 2026?",
+      "answer": "O*NET lists nutrition analysis and office software among dietitian technologies. Where approved, a professional might organize a simulated or authorized note and use an AI draft as a starting point; a qualified person must verify facts and protect information. AI cannot assess unknown clinical facts or grant authority. This is a possible workflow, not evidence of universal adoption."
+    },
+    {
+      "id": "7",
+      "question": "Is an RDN credential the same as a state title?",
+      "answer": "No. CDR administers national registration eligibility and examination; state laws separately govern specified titles or services. Texas and New York use different state frameworks."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "sources",
+      "title": "Occupational, credential and state sources",
+      "links": [
+        {
+          "label": "FDA Nutrition Facts label",
+          "href": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"
+        },
+        {
+          "label": "FDA MyPlate and labels",
+          "href": "https://www.fda.gov/food/nutrition-facts-label/using-nutrition-facts-label-and-myplate-make-healthier-choices"
+        },
+        {
+          "label": "Dietitian tasks",
+          "href": "https://www.onetonline.org/link/details/29-1031.00"
+        },
+        {
+          "label": "Fitness instructor tasks",
+          "href": "https://www.onetonline.org/link/details/39-9031.00"
+        },
+        {
+          "label": "CDC Activity Log",
+          "href": "https://www.cdc.gov/diabetes/professional-info/pdfs/toolkits/road-to-health-activity-log-p.pdf#page=1"
+        },
+        {
+          "label": "CDC activity intensity",
+          "href": "https://www.cdc.gov/physical-activity-basics/measuring/"
+        },
+        {
+          "label": "CDR eligibility",
+          "href": "https://www.cdrnet.org/RDNeligibility"
+        },
+        {
+          "label": "ACE fitness credential",
+          "href": "https://www.acefitness.org/fitness-certifications/group-fitness-certification/default.aspx"
+        },
+        {
+          "label": "ACE scope FAQ",
+          "href": "https://www.acefitness.org/faqs/"
+        },
+        {
+          "label": "Texas dietitian license",
+          "href": "https://www.tdlr.texas.gov/diet/dietapply.htm"
+        },
+        {
+          "label": "New York consumer information",
+          "href": "https://www.op.nysed.gov/professions/dietetics-nutrition/consumer-information"
+        },
+        {
+          "label": "BLS occupational characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "Dietitian wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1031.00"
+        },
+        {
+          "label": "Fitness wages",
+          "href": "https://www.onetonline.org/link/localwages/39-9031.00"
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,606 @@
+{
+  "pairId": "statisticians-vs-survey-researchers",
+  "locale": "zh-TW",
+  "title": "統計師 vs 調查研究員：十份有效問卷，誰核權數，誰追訪問缺件？",
+  "shortTitle": "統計師 vs 調查研究員",
+  "description": "從臺灣抽樣與問卷過錄原件，比較統計師的估計、調查研究員的問卷及田野，附試算和公開薪資口徑。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "同一張調查表有人填了十份有效問卷，另一張表的加權估計卻不是十份平均。統計師要說明分母、權數及估計範圍；調查研究員要弄清誰收到哪版問卷、哪些訪問有效，以及漏答要怎麼處理。喜歡定義問題、盯問卷及訪問紀錄，可以看調查研究；想把設計和資料變成可重算的結論，先試統計。",
+    "roleA": {
+      "badgeTitle": "統計師",
+      "riasecLabel": "何倫 ICR",
+      "aliases": "找統計分析、統計所研究助理或調查方法研究",
+      "keywords": "抽樣、權數、R、分母與估計"
+    },
+    "roleB": {
+      "badgeTitle": "調查研究員",
+      "riasecLabel": "何倫 ICE",
+      "aliases": "找調查研究、問卷調查、調研計畫或問卷助理",
+      "keywords": "市話、手機、題序、拒訪及有效樣本"
+    },
+    "interviewBoundaryTitle": "請對方給一份估計或一次訪問追蹤",
+    "interviewBoundaryQuestions": [
+      "權數帶入何時、誰能更正分母，數字修訂由誰覆核？",
+      "訪問中斷和問卷版本不明由誰確認，什麼時候才算有效？"
+    ],
+    "riasecBoundaryNote": "何倫碼只提示可能偏好的活動。自評興趣可用來選試做；學經歷、工作要求及授權仍要另核。"
+  },
+  "topology": {
+    "title": "問卷有效是統計可算的起點",
+    "summary": "調查端提供有效紀錄及原因，統計端核加權基礎與適用母體。兩份底稿留版，未知問卷不得為湊分母先算進去。",
+    "ariaLabel": "統計師與調查研究員交件對照",
+    "leftZoneTitle": "統計師",
+    "leftSteps": [
+      {
+        "title": "盤點有效列",
+        "detail": "先找定義、抽樣框及缺值"
+      },
+      {
+        "title": "算兩種比例",
+        "detail": "等權與指定權數保留各自分母"
+      },
+      {
+        "title": "送出估計草稿",
+        "detail": "給方法主管核限制及重現步驟"
+      }
+    ],
+    "centerZoneTitle": "交接證據",
+    "upperBridge": {
+      "title": "估計表",
+      "line1": "分子、分母和權數版本",
+      "line2": "調查設計及估計審查"
+    },
+    "lowerBridge": {
+      "title": "訪問紀錄",
+      "line1": "問卷版次、可用及排除",
+      "line2": "留追訪人與更正狀態"
+    },
+    "rightZoneTitle": "調查研究員",
+    "rightSteps": [
+      {
+        "title": "比逐筆訪問狀態",
+        "detail": "拒訪、未接、中斷及版本分開"
+      },
+      {
+        "title": "追不明版本",
+        "detail": "查問卷版與訪問紀錄"
+      },
+      {
+        "title": "留下出表門檻",
+        "detail": "田野督導確認、承辦更正"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "用八個問題辨認兩個職缺",
+    "summary": "研究機構可能同一人兼任設計、訪問督導和分析。問考核落在估計結果、受訪流程還是兩者。",
+    "roleAColumn": "統計師",
+    "roleBColumn": "調查研究員",
+    "expandButtonLabel": "展開其餘 3 項",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "dimension": "交什麼",
+        "roleA": "研究設計、有效分母、權數與估計結果；把分析程式、變數字典、例外和誤差限制連回原資料。",
+        "roleB": "問卷題目、施測規格、試訪修正、兩種抽樣框的訪問狀態、田野備忘及交件版。",
+        "id": "row-1",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "靠哪個分母",
+        "roleA": "依研究定義核可納入的受訪者。公開結果可能另按抽樣設計做加權，不能拿回收份數擅自推母體。",
+        "roleB": "訪問清冊可用派案或已接觸紀錄作不同分母；有效、拒訪、未接通、無法查題本、重複須各留原因。",
+        "id": "row-2",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "一線工具",
+        "roleA": "R 的 weighted.mean 可依指定權數算平均，另備抽樣、權數及缺值規格以選正確的估計方法。",
+        "roleB": "問卷腳本、試訪回報及訪問狀態表。課題字典照公開問卷分拒答和跳答；核題本版次再合表。",
+        "id": "row-3",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "學歷與經驗",
+        "roleA": "中研院統計所一份工業統計研究樣本徵統計、數學相關碩士助理或博士後。分析出表的職缺和主導研究方法的職缺分開看。",
+        "roleB": "中研院調查研究專題中心專任研究人員樣本要求博士或同等條件，進階方法優先；訪問執行、資料協作與研究職各有用人條件。",
+        "id": "row-4",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "資料保密和授權",
+        "roleA": "公務統計個別資料依統計法管理；學術及私人案另核契約、資料使用與研究倫理。會用 R 不等於能拿原始個別資料。",
+        "roleB": "從招募、問卷文字、訪問標記到資料交接都應有權限。受訪者身份或可反推出身份的記錄要按實際適用規則處理。",
+        "id": "row-5",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "出錯怎麼回頭",
+        "roleA": "找分母變動、權數版本、重複或缺值。提供同一固定輸入可重算、可說明改動的差異表。",
+        "roleB": "試訪順序跑錯、早期版漏題或訪員記法不同，先停列為確定有效，重看原訪問記錄，請主要負責人核狀態。",
+        "id": "row-6",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "怎麼互轉",
+        "roleA": "熟悉分析可往調查設計及品質，先補問題措辭、田野排程、接觸狀態及研究倫理責任。",
+        "roleB": "做過訪問品質可轉估計助理，再補變數定義、權數來源、計算、誤差與可重現紀錄。",
+        "id": "row-7",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "實際工作代價",
+        "roleA": "坐班可能長在程式與資料上，覆核來回時仍要解釋假設。若不願追資料生成條件，估計不易接手。",
+        "roleB": "要協調訪員、時段與被訪者，試訪改題後還要重查流程。若不喜歡追版本和重複溝通，先問支援或分析的實際占比。",
+        "id": "row-8",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "加權表已能試算，田野有四列待分流",
+    "summary": "情境模擬。一批交通問卷到了交檔日，方法需要可追的估計，田野要先講清紀錄狀態。",
+    "triggerLabel": "七日上午九時，v3 仍是草稿：",
+    "triggerBody": "市話六列，四份有效其中三份答是，另有拒訪和未接各一。手機八列，六份有效其中三份答是，另有版本不明和訪問中斷各一。指定有效市話每份權重 2、手機每份 1；舊版 v2 留存，新版 v3 尚未核發。",
+    "triggerCaveat": "時點、題目、列數及權數是自編，與公開調查的抽樣或加權參數分開。",
+    "rows": [
+      {
+        "stage": "方法草算",
+        "roleLabel": "統計師",
+        "verifiedFacts": "市話與手機有效列可各自對到答是份數及指定權數。",
+        "openGaps": "抽樣框重疊及代表性未說明。",
+        "actionAndApproval": "交方法主管查分母與計算，暫只內部試算。",
+        "tone": "roleA"
+      },
+      {
+        "stage": "田野核對",
+        "roleLabel": "調查研究員",
+        "verifiedFacts": "十四列有十份有效，另四類各一列。",
+        "openGaps": "手機有一筆版次未確認。",
+        "actionAndApproval": "交田野督導核版本，確認後由訪問承辦更正，暫排除該筆。",
+        "tone": "roleB"
+      },
+      {
+        "stage": "版本更新",
+        "roleLabel": "資料承辦",
+        "verifiedFacts": "v2 與草稿 v3 都在。",
+        "openGaps": "尚無核准發布。",
+        "actionAndApproval": "有權者確認資料及估計口徑才用新稿。",
+        "tone": "roleA"
+      }
+    ],
+    "recoveryAcceptanceTitle": "什麼時候內部草稿可發布？",
+    "recoveryAcceptanceCriteria": "先查問卷和訪問列，再確認修訂有無改估計的分母或權數。由原定主管覆核；提供條件、可重算檔和發布核准後才更新。",
+    "defenseLayerNote": "有效份數、清冊列數及加權分母分列。全份資料能計算，不表示估計可以推全體。"
+  },
+  "payAndCerts": {
+    "title": "看統計方法職和田野工作的薪資口徑",
+    "summary": "統計、精算及調查訪談在勞動部各有廣組，可比產業子欄；方法研究員薪水不等同訪員。",
+    "salaryHeading": "研究發展服務與廣告市場研究各用同列",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3，統計及精算專業人員 114 年 7 月平均經常性薪資為 80,937 元，113 年全年均在職者平均薪資所得為 128.9 萬元；表 15 研究發展服務業同列 62,044 元、73.8 萬元。表 3 統計調查訪談人員 40,206 元、57.6 萬元，表 15 廣告業及市場研究業同列 39,687 元、55.7 萬元，研究發展服務業同列未揭露。訪談列只鄰近調查執行，不能拿來估主導設計或發表的研究員，也無法從含精算的數值抽出統計師平均。\n\n方法職有聘約月薪、職級調整、專案獎勵等條件；問年度保證月數和帶案責任。調查研究依固定聘約、案期或按場給付等安排，各種津貼、夜間或跨點與實際工時比較。同一工作可能按時薪或月薪，訪問支付或受訪者酬謝須與自己的收入分開。\n\n同城同級可比保證年額、案期、陪訓、訪問時段與結果覆核。若實際交付只是清理、不碰設計或沒有結案權，按助理市場看；方法、研究設計、督導有對應書面職等再核。事先算計畫未續約、獎金未達時的保證額。",
+    "certs": [
+      {
+        "name": "統計專業、用人及資料用途",
+        "officialScope": "統計所工業統計研究樣本依相關碩士或博士階段聘用。統計法另管公務統計個別資料用途與保密。",
+        "workplaceBoundary": "學位、程式能力與個別資料使用權是三個條件；學術和民間資料仍要看各自規定。",
+        "verificationTips": "請對方說具體會核哪份數字或做方法設計。",
+        "officialLinks": [
+          {
+            "label": "中研院統計所｜研究助理與博士後",
+            "href": "https://www.sinica.edu.tw/recruitment_content/53/6844"
+          },
+          {
+            "label": "主計總處｜統計法個別資料用途與管理",
+            "href": "https://law.dgbas.gov.tw/LawContent.aspx?Range=19%7C24&id=FL017713"
+          }
+        ]
+      },
+      {
+        "name": "調查設計、訪問與研究員聘任",
+        "officialScope": "專任研究員的公開徵聘例要求博士或同等。公開問卷及過錄章則可看訪問品質和記錄方式。",
+        "workplaceBoundary": "學術研究聘任門檻不套用所有市場或訪問職。參與執行也不直接取得署名或發布權。",
+        "verificationTips": "核研究、田野和公開發布的分工，再查實際職缺。",
+        "officialLinks": [
+          {
+            "label": "中研院調查研究專題中心｜專任研究員招募",
+            "href": "https://www.rchss.sinica.edu.tw/main/posts/13529"
+          },
+          {
+            "label": "臺灣社會變遷基本調查｜問卷及過錄方式",
+            "href": "https://www2.ios.sinica.edu.tw/sc/cht/download-tscs22.pdf#page=33",
+            "note": "漏答、拒答、跳答與不知道各有不同碼。"
+          },
+          {
+            "label": "新北市主計處｜人力資源調查抽樣設計",
+            "href": "https://www.bas.ntpc.gov.tw/uploaddowndoc?file=bascomm%2F202207051511450.pdf&filedisplay=110%E5%B9%B4%E6%96%B0%E5%8C%97%E5%B8%82%E4%BA%BA%E5%8A%9B%E8%B3%87%E6%BA%90%E8%AA%BF%E6%9F%A5%E7%B5%B1%E8%A8%88%E5%88%86%E6%9E%90%28final%29.pdf&flag=doc#page=60"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿到聘用條件後逐項比",
+    "interviewChecklistQuestions": [
+      {
+        "label": "薪額",
+        "question": "固定月給或訪問給付哪一項有保證？"
+      },
+      {
+        "label": "工時",
+        "question": "訪問時段、重訪及出差怎麼算？"
+      },
+      {
+        "label": "覆核",
+        "question": "方法、訪問與發布各是誰核？"
+      },
+      {
+        "label": "升級",
+        "question": "可否負責設計或督導，職等與津貼怎麼變？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "挑一份想每天查的表",
+    "summary": "拿估計底稿與訪問清冊試寫兩欄。偏好很接近時，可以從工作環境先排除。",
+    "skillsHeading": "技能｜想負責的成果",
+    "conditionsHeading": "條件｜想維持的安排",
+    "skillsOptions": [
+      {
+        "id": "item-1",
+        "track": "roleA",
+        "label": "能把加權算式寫回原列",
+        "summary": "分開市話及手機，讓人看到權數乘在誰身上。",
+        "interviewQuestions": [
+          "研究單位如何核重算？"
+        ]
+      },
+      {
+        "id": "item-2",
+        "track": "roleA",
+        "label": "知道何時不能推估",
+        "summary": "說出缺的設計資訊，不只留一個百分比。",
+        "interviewQuestions": [
+          "版本缺資料時由誰決定標未知？"
+        ]
+      },
+      {
+        "id": "item-3",
+        "track": "roleB",
+        "label": "能把拒訪與未知分開",
+        "summary": "同一張表留訪問狀態、題本版本與追查。",
+        "interviewQuestions": [
+          "缺一筆如何退回查？"
+        ]
+      },
+      {
+        "id": "item-4",
+        "track": "roleB",
+        "label": "會整理試訪發現",
+        "summary": "保留題號、版本、回報及修訂後流程。",
+        "interviewQuestions": [
+          "有無做完整題本的機會？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "item-1",
+        "track": "roleA",
+        "label": "接受反覆試算",
+        "summary": "同一份資料有幾種合理處理方式，需把口徑寫清。",
+        "interviewQuestions": [
+          "有無時間回原始說明？"
+        ]
+      },
+      {
+        "id": "item-2",
+        "track": "roleB",
+        "label": "能追回第一手說法",
+        "summary": "訪問後仍有調度與回簽。",
+        "interviewQuestions": [
+          "時段、遠距及通訊由誰負責？"
+        ]
+      },
+      {
+        "id": "item-3",
+        "track": "roleB",
+        "label": "接受問卷要重改",
+        "summary": "題綱先跑小樣，有時要重新訓練。",
+        "interviewQuestions": [
+          "是否能參與試訪決策？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "權數帶入何時、誰能更正分母，數字修訂由誰覆核？",
+      "訪問中斷和問卷版本不明由誰確認，什麼時候才算有效？"
+    ],
+    "crossTrackNote": "對數字有興趣也喜歡訪談，可找有試訪和估計分工的調查方法助理職缺。",
+    "offlinePrintHint": "紙上各選一項技能和條件，拿實際職缺確認。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜同批電話訪問，試算加權或核兩份清冊",
+    "summary": "五分鐘任選一軌。公開問卷過錄章可看缺值類別，新北市報告附錄有分層抽樣範例；本題不借用原參數。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開工作材料：",
+    "publicLinks": [
+      {
+        "label": "臺灣社會變遷基本調查｜問卷及過錄方式",
+        "href": "https://www2.ios.sinica.edu.tw/sc/cht/download-tscs22.pdf#page=33",
+        "note": "漏答、拒答、跳答與不知道各有不同碼。"
+      },
+      {
+        "label": "新北市主計處｜人力資源調查抽樣設計",
+        "href": "https://www.bas.ntpc.gov.tw/uploaddowndoc?file=bascomm%2F202207051511450.pdf&filedisplay=110%E5%B9%B4%E6%96%B0%E5%8C%97%E5%B8%82%E4%BA%BA%E5%8A%9B%E8%B3%87%E6%BA%90%E8%AA%BF%E6%9F%A5%E7%B5%B1%E8%A8%88%E5%88%86%E6%9E%90%28final%29.pdf&flag=doc#page=60"
+      },
+      {
+        "label": "R 官方文件｜weighted.mean",
+        "href": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/weighted.mean.html"
+      }
+    ],
+    "factSummaryHeading": "離線資料：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：七日九時，市話六列中四份有效且三份答是，拒訪、未接各一；手機八列中六份有效且三份答是，版本不明、中斷各一。原件與 v2 留；v3 未核發。"
+      },
+      {
+        "text": "A 軌卡：有效市話各權重 2，手機各 1。也算等權值；只解讀這批資料，交方法主管核。"
+      },
+      {
+        "text": "B 軌卡：以全部清冊列作分母算有效占比，不能當母體回覆率。手機版次不明仍排除，由田野督導確認，訪問承辦再更新。"
+      }
+    ],
+    "taskA": {
+      "title": "A軌｜估計草稿便條",
+      "instruction": "寫時點、雙框筆數及四種非有效原因、原件與版本。算等權和加權兩式、限制及覆核人。"
+    },
+    "taskB": {
+      "title": "B軌｜訪問品質紀錄",
+      "instruction": "寫時點、雙框筆數及四種非有效原因、原件與版本。算有效占比，寫未知版處理及誰核、誰更新。"
+    },
+    "rubricTitle": "展開評分與雙軌樣答",
+    "rubricHeading": "各軌四個核對點",
+    "rubricPassRule": "所選軌道同時符合共用兩點及該軌兩點即可。",
+    "rubricItems": [
+      "共用：七日九時：市話六列、有效四且三是；手機八列、有效六且三是。",
+      "共用：拒訪、未接、版不明及中斷各一；原件、v2 留，v3 未核發。",
+      "A軌：等權 6÷10＝60%；加權 9÷14 約 64.3%。",
+      "A軌：權數基於題面，每份市話 2、手機 1，只限內部試算；方法主管核。",
+      "B軌：10÷14 約 71.4%，只是清冊有效占比。",
+      "B軌：未知版仍排除；田野督導確認，訪問承辦再更新。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "七日九時，市話六列四有效三是，拒訪未接各一；手機八列六有效三是，版不明和中斷各一。留原件及 v2，v3 未核發。等權 6÷10＝60%；依市話每份 2、手機 1，(3×2＋3)÷(4×2＋6)約 64.3%。只報本批試算，交方法主管核。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "七日九時，市話六列四有效三是，另有一拒訪一未接；手機八列六有效三是，另有一版不明一中斷。原件與 v2 留，v3 未核發。有效 10÷14 約 71.4%，只指清冊。版不明仍排除，交田野督導確認，再由訪問承辦更新。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週做出估計檔或調查品質卷",
+    "summary": "公開附錄與問卷章免登入。離線按以下類別自編，保留估計與田野的不同分母。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "統計師",
+        "badge": "統計師",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交抽樣框說明卡。看新北市報告附錄：住戶母體、分層、兩階段、訪問方法；離線分四欄並列可比較條件。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交一張變數字典。用公開過錄方式，紙筆區分有效值、漏答、拒答、跳答與狀態是否已確認。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交兩套重算表。用本題雙框筆數與權重 2、1，附各自分母、日期及只可對本批解讀。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交分析覆核備忘。請同伴用表回算兩值，指出哪筆未知改成有效會動到哪個分母，留下新舊版次。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "調查研究員",
+        "badge": "調查研究員",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交問題及試訪稿。讀臺灣社會變遷基本調查的正式問卷及過錄章，離線做題意、題號、跳題和未知欄。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交田野狀態帳。自編市話與手機各四列，留版次、接通、拒訪、中斷或未知，不記真實人名或電話。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交缺件追蹤便條。用本題版本未知與中斷，各列要查文件、接手人及更新條件，不改成已完成。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交田野交檔卷。請同伴對同一版的問卷、有效數和兩件例外，驗收能找到須再覆核的那列。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "把選擇落到下一步",
+    "summary": "用兩份試算成果找職缺，記自己最想承擔的任務。",
+    "cards": [
+      {
+        "id": "compare",
+        "href": "/zh-TW/career/compare",
+        "meta": "換職業",
+        "badge": "比較兩職",
+        "tone": "roleA",
+        "title": "加入調查方法職",
+        "description": "對比統計、調查品質與研究助理的交件。",
+        "purposeHint": "對比統計、調查品質與研究助理的交件。",
+        "ctaLabel": "選職業比較"
+      },
+      {
+        "id": "worksheet",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet",
+        "meta": "留證據",
+        "badge": "探索工作表",
+        "tone": "neutral",
+        "title": "留下權數與問卷疑問",
+        "description": "記誰核分母、訪員怎麼交紀錄與轉職要補什麼。",
+        "purposeHint": "記誰核分母、訪員怎麼交紀錄與轉職要補什麼。",
+        "ctaLabel": "打開探索工作表"
+      },
+      {
+        "id": "holland",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "meta": "看興趣",
+        "badge": "何倫 60 題",
+        "tone": "accent",
+        "title": "試哪種資料活動",
+        "description": "用何倫職業興趣找偏好的分析、訪談與整理。",
+        "purposeHint": "用何倫職業興趣找偏好的分析、訪談與整理。",
+        "ctaLabel": "開始何倫 60 題"
+      },
+      {
+        "id": "career94",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "meta": "看條件",
+        "badge": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核工作方式與時段",
+        "description": "查續聘、長時間出表或傍晚訪問的偏好。",
+        "purposeHint": "查續聘、長時間出表或傍晚訪問的偏好。",
+        "ctaLabel": "前往職業測試"
+      }
+    ],
+    "profileLinksLabel": "分別查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "統計師",
+        "href": "/zh-TW/career/jobs/statisticians"
+      },
+      {
+        "label": "調查研究員",
+        "href": "/zh-TW/career/jobs/survey-researchers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "會算加權就比較適合統計嗎？",
+      "answer": "想承擔估計方法、分母與重算，可以先做統計。喜歡題目怎麼問、收件如何追及訪問品質，可做調查研究。"
+    },
+    {
+      "id": "entry",
+      "question": "需要統計碩士或博士才能做調查嗎？",
+      "answer": "調查訪問、研究助理及專任研究員分開看。中研院專任研究員樣本要求博士或同等，統計所工業統計助理樣本列相關碩士；各單位的訪問及整理職自有條件。"
+    },
+    {
+      "id": "authority",
+      "question": "公務統計個別紀錄可以提供給顧問嗎？",
+      "answer": "先找適用統計法、機關授權及允許用途。發布通常用彙整資料，個別資料的使用須依法與機關流程判斷，不能自行直接轉交。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "統計方法職與問卷職如何合計年所得？",
+      "answer": "列保證固定月額與聘期，夜間、案獎、稽核或督導另計。能主責估計設計或訪問品質才比相應職等，只抄錄或清理按入門支援估。同城同級核固定年額、工時與續聘，拿可驗證浮動做情境。"
+    },
+    {
+      "id": "workday",
+      "question": "問卷人員也會分析結果嗎？",
+      "answer": "設計、執行及分析會依團隊重疊。問職缺要交問卷、訪問狀態、初步統計或可公開研究，並核最常接手的階段。"
+    },
+    {
+      "id": "transition",
+      "question": "參與訪問想轉統計可怎麼準備？",
+      "answer": "做去識別的分母、權數、缺值與重算檔。說出不同版本的可比性，用標準算式附原件索引。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年工具能直接處理拒訪及權數嗎？",
+      "answer": "R 可按給定權重算加權平均，試算表可分列。不明版、抽樣偏差、權數來源及哪些結果適合發布，要由田野和方法主管確認。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "職類別薪資調查",
+      "links": [
+        {
+          "label": "勞動部發布及定義",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "表 3｜統計及精算",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "表 3｜調查訪談",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=33"
+        },
+        {
+          "label": "表 15｜研究發展服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=142"
+        },
+        {
+          "label": "表 15｜廣告業及市場研究業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=147"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "統計及調查聘任",
+      "links": [
+        {
+          "label": "中研院統計所｜研究助理與博士後",
+          "href": "https://www.sinica.edu.tw/recruitment_content/53/6844"
+        },
+        {
+          "label": "中研院調查研究專題中心｜專任研究員招募",
+          "href": "https://www.rchss.sinica.edu.tw/main/posts/13529"
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "title": "可公開的設計、問卷及工具",
+      "links": [
+        {
+          "label": "臺灣社會變遷基本調查｜問卷及過錄方式",
+          "href": "https://www2.ios.sinica.edu.tw/sc/cht/download-tscs22.pdf#page=33",
+          "note": "漏答、拒答、跳答與不知道各有不同碼。"
+        },
+        {
+          "label": "新北市主計處｜人力資源調查抽樣設計",
+          "href": "https://www.bas.ntpc.gov.tw/uploaddowndoc?file=bascomm%2F202207051511450.pdf&filedisplay=110%E5%B9%B4%E6%96%B0%E5%8C%97%E5%B8%82%E4%BA%BA%E5%8A%9B%E8%B3%87%E6%BA%90%E8%AA%BF%E6%9F%A5%E7%B5%B1%E8%A8%88%E5%88%86%E6%9E%90%28final%29.pdf&flag=doc#page=60"
+        },
+        {
+          "label": "政大選研中心｜政黨偏好趨勢及研究方法",
+          "href": "https://esc.nccu.edu.tw/PageDoc/Detail?fid=7802&id=6964"
+        },
+        {
+          "label": "R 官方文件｜weighted.mean",
+          "href": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/weighted.mean.html"
+        },
+        {
+          "label": "主計總處｜統計法個別資料用途與管理",
+          "href": "https://law.dgbas.gov.tw/LawContent.aspx?Range=19%7C24&id=FL017713",
+          "note": "第 19–24 條，公務統計的資料用途、保密與相應權責。"
+        }
+      ]
+    }
+  ]
+}

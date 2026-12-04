@@ -1,0 +1,631 @@
+{
+  "pairId": "procurement-clerks-vs-sales-representatives-wholesale-and-manufacturing-except-technical-and-scientific-products",
+  "locale": "zh-TW",
+  "title": "採購助理 vs 一般商品批發業務：進貨到哪了，和今天能答應客戶幾箱是兩回事",
+  "shortTitle": "採購助理 vs 一般商品批發業務",
+  "description": "比較臺灣採購助理與一般商品業務的進貨、報價及訂單工作，涵蓋批發商與製造商通路。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "客戶週四要十箱，倉庫確認八箱已入庫，其中有兩箱留給另一筆訂單。採購助理要把到貨與可用的證據留好，批發業務要想怎麼向客戶說明目前能確認的數量和缺口。喜歡追品號、進貨日期和缺件，先看採購助理；喜歡讀客戶需求、處理價格與交期承諾，先看一般商品批發業務。小公司可能同時有兩邊任務，面談要分清哪一段能獨立負責。 一般商品業務也可在食品或日用商品製造商服務，對接時要向量販通路核庫存、活動與訂單。",
+    "roleA": {
+      "badgeTitle": "採購助理",
+      "riasecLabel": "何倫 CER",
+      "aliases": "職缺搜尋可從：採購內勤、採購行政、商品跟單",
+      "keywords": "品號、採購單、進貨、待查"
+    },
+    "roleB": {
+      "badgeTitle": "一般商品批發業務",
+      "riasecLabel": "何倫 ECS",
+      "aliases": "職缺搜尋可從：批發業務、通路開發、一般商品業務、製造商量販通路業務",
+      "keywords": "客戶、報價、訂單、可承諾量"
+    },
+    "interviewBoundaryTitle": "同一公司分清兩邊交易的對象",
+    "interviewBoundaryQuestions": [
+      "誰確認入庫與保留量？新人要追進貨，還是只輸入供應商給的資料？",
+      "客戶說要一批貨，哪種折讓、交期與部分交付我可以回覆，哪些要主管核？"
+    ],
+    "riasecBoundaryNote": "何倫碼是本站依職業興趣向量取前三碼，可用來辨認想試的活動；能力、學歷及授權仍以工作證據判斷。"
+  },
+  "topology": {
+    "title": "進貨證據如何轉成可回覆的貨量",
+    "summary": "採購端對進貨與入庫，另扣已承諾保留；批發業務對客戶需求與交付條件，先寫待確認回覆，銷售承諾及新訂單另核。",
+    "ariaLabel": "採購助理與一般商品批發業務的交接",
+    "leftZoneTitle": "採購助理",
+    "centerZoneTitle": "文件交接",
+    "rightZoneTitle": "一般商品批發業務",
+    "leftSteps": [
+      {
+        "title": "對進貨來源",
+        "detail": "先看入庫與品號、批次、容量"
+      },
+      {
+        "title": "列保留量",
+        "detail": "保留給別案的箱數不再算"
+      },
+      {
+        "title": "交真實待查",
+        "detail": "尚未入庫的來源及時點另記"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "先核客戶想要",
+        "detail": "寫清數量、期限及部分交付"
+      },
+      {
+        "title": "算回覆齊不齊",
+        "detail": "可用量、缺量與待核條件"
+      },
+      {
+        "title": "對核決及追單",
+        "detail": "未核先答狀態，不先寫成新訂單"
+      }
+    ],
+    "upperBridge": {
+      "title": "交當下數量",
+      "line1": "入庫、保留與尚未到貨",
+      "line2": "缺單不作可用庫存"
+    },
+    "lowerBridge": {
+      "title": "交客戶需求及限制",
+      "line1": "份數、期望日及用途",
+      "line2": "由授權人核折讓和承諾"
+    }
+  },
+  "matrix": {
+    "title": "比較八種工作差異",
+    "summary": "一張品號表有供應商、庫存與客戶端資料，工作重心看是補進貨證據或成交與維繫。",
+    "roleAColumn": "採購助理",
+    "roleBColumn": "一般商品批發業務",
+    "expandButtonLabel": "展開其餘 3 項",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "服務的對象",
+        "roleA": "對供應商核品號、交期和數量，對倉儲核哪批進到可出貨欄，讓採購及內部業務知道發生什麼。",
+        "roleB": "對批發客戶、通路商或經銷商核款式、箱數、付款及交付。維繫客戶包含回應異常、催款或協調價格與退換。 在食品製造商另要和供應排程、業務內勤核可供量及促銷檔期。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "主要交付",
+        "roleA": "詢價、採購單、進貨表、入庫對照及缺件清冊。收到運送通知先放待入庫，不憑訊息自動回寫現有量。",
+        "roleB": "報價、訂單確認、分批交付方案及回覆紀錄。寫清哪一件待內部核、有效期限、折讓條件及後續更新何時提供。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "學歷與經歷",
+        "roleA": "採購助理的對應職能基準列依組織規範協助採購及管理資料。開展電子的助理缺列高中職、專科或大學、經驗不拘；日月鑫樣本列高中、無經驗可。待遇與詢價跟單責任看該次公告。",
+        "roleB": "iCAP 批發業務 V4 著重市場、客戶、銷售及帳款。阿波羅／品頤食品的餐飲烘焙業務可受訓，工作含維繫、開發及報價。這個樣本要按通路及商品經驗、車輛條件核，不能從職名推必有年資。 宜蘭食品量販業務代表的單一公告列門市商品維護、庫存管控及促銷洽談。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "第一筆例外",
+        "roleA": "收到一張出貨單要查是否載明同品項、同批次、幾箱及送哪裡。若同品號有不同單位，以書面箱入數和已登錄資訊核。",
+        "roleB": "客戶催貨時先確認需不需要一次到齊。若批准前不能擔保哪天到，給可查狀態與回覆時間，把未確認餘額保留待核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "工具及真實工作",
+        "roleA": "ERP、採購單、入庫表與 Power Query 合併查詢可對品號，不用肉眼逐欄跳表。錯單時保留來源版、調整日及覆核者。",
+        "roleB": "用客戶關係管理系統、產品與價格表、訂單計畫和聯繫紀錄；報價模板能帶欄，客戶同意、折扣及交期要有適用核證。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "權限與績效",
+        "roleA": "可以詢問與傳達物料資訊；能否對供應商確認採購及誰能改入庫，回內部核決。交驗收資料時可查正確性、缺料處理和能否追到原單。",
+        "roleB": "用出貨、收款、毛利或新客戶責任評估的部門各異。提供條件與確認成交分開，佣金也可能要等收款或退貨期。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "可互轉的能力",
+        "roleA": "用進貨及客訴原因說明供應承諾的限制，再補商品定位、溝通與報價權範圍。想做業務，能把資料譯成買家下一步。",
+        "roleB": "業務轉採購可用需求與收款經驗，補供應商評估、採購單及入庫證據。別把客戶期望直接登成採購交期。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "實際工作代價",
+        "roleA": "催單、承辦碎事、改品號與核單耗時間。若只有轉貼訊息、無法看入庫或報價，學到的多可能是行政與單據。",
+        "roleB": "有營業目標及客戶回覆壓力，晚到、折讓或退貨也須追。若只有傳促銷訊息、接電話等固定步驟，先問有沒有客戶主責與完整成交經驗。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "已入庫八箱，有兩箱先留給別案",
+    "summary": "情境模擬：倉庫只有部分可用量，下一批只是供應商通知。兩個職務各負責維護證據和說清可回覆條件。",
+    "triggerLabel": "週四要求十箱，保留量需先扣除：",
+    "triggerBody": "週三十四時，客戶要十箱同品號收納用品，週四要。八箱已有入庫單，其中兩箱已給另一筆訂單保留。下一批四箱只有供應商出貨通知。此案新客戶報價草稿未核、尚未承諾。",
+    "triggerCaveat": "數量、商品和授權是編造情境，沒有市場實價、實庫存或實際交易。",
+    "rows": [
+      {
+        "stage": "寫入庫及保留",
+        "roleLabel": "採購助理",
+        "tone": "roleA",
+        "verifiedFacts": "入庫八、已保留二，因此目前可用六。",
+        "openGaps": "下一批四箱沒有入庫證據。",
+        "actionAndApproval": "交採購主管查供應商及倉儲，維持在途待查。"
+      },
+      {
+        "stage": "寫客戶可回覆範圍",
+        "roleLabel": "一般商品批發業務",
+        "tone": "roleB",
+        "verifiedFacts": "需要十，目前可用六，缺四。",
+        "openGaps": "部分交付與其餘交期未核。",
+        "actionAndApproval": "擬不具承諾的回覆，請業務主管核部分交付與新單。"
+      },
+      {
+        "stage": "後續更新",
+        "roleLabel": "訂單承辦",
+        "tone": "roleA",
+        "verifiedFacts": "原入庫單及保留紀錄可回查。",
+        "openGaps": "下一批到貨和客戶同意仍待證。",
+        "actionAndApproval": "取得相應證據及主管核准，再由授權人更新承諾或新訂單。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "客戶何時可以收到確定交期？",
+    "recoveryAcceptanceCriteria": "已有入庫仍要看保留量與授權。若只確認六箱，先保留缺四並追書面證據；業務核准後才回覆部分交付及另訂缺量，是否成立訂單按客戶及店家流程。",
+    "defenseLayerNote": "已出貨、已入庫、可用量、報價草稿與已對客承諾各記一欄。下一次對帳才找得出哪一段更新。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資與資格怎麼看？",
+    "summary": "採購員和工商業銷售代表在官方表中各有廣組。批發子欄並未另外區分一般商品及技術銷售。",
+    "salaryHeading": "同一批發業子欄也不能直接拿來當換職溢價",
+    "salaryBody": "勞動部 114 年職類別薪資調查詳細表 3 採購員，114 年 7 月平均經常性薪資新臺幣 47,231 元、113 年全年均在職者平均薪資所得 69.5 萬元；表 9 批發業子欄 46,178 元、63.0 萬元。表 3 工商業銷售代表（含業務員）為 51,515 元、77.0 萬元；表 9 批發業子欄 50,219 元、71.4 萬元。在食品及飼品製造業，表 5 同一工商業銷售代表寬類為 46,877 元、65.8 萬元，也未拆一般商品或量販通路。兩職廣組涵蓋不同商品、職等、地區及責任，拆不出助理與一般商品的精確差，月年口徑各自讀。\n\n採購職看固定底薪、加班、值勤、廠商訪查與獎金。通路業務先分書面底薪、營業獎金、車資與差旅，再核達標、退貨、呆帳及離職情況怎麼計。逐項核對書面佣金制度的計算基礎，以及是否另設收款、退貨或達標條件。自帶交通的成本另列。\n\n同城同級核保證年額、固定車貼、交通成本、加班與買家開發時數。業務要看能否主責客戶和商品，不是客戶多就好；採購要看何時由輸入升成處理供應例外。只做接電話或重複貼單又沒有訓練接手的職缺，若想升專員需在評估中扣掉空白歷練。",
+    "certs": [
+      {
+        "name": "採購助理與批發業務人員職能",
+        "officialScope": "採購助理的對應職能基準列依組織規範協助採購及管理資料。批發業務職能另看客戶、需求及聯繫。",
+        "workplaceBoundary": "基準不授與對外報價、信用、折讓或變更庫存的權力。一般商品批發和需技術支援的銷售查實際職務。",
+        "verificationTips": "查職缺對品類、帳款、交通和客戶責任所列何者為硬條件；選一份去識別交付物說明本人工作。",
+        "officialLinks": [
+          {
+            "label": "勞動力發展署｜採購助理 V3",
+            "href": "https://icap.wda.gov.tw/File/datum/106094001v3.pdf#page=1"
+          },
+          {
+            "label": "iCAP｜批發業務人員 V4",
+            "href": "https://icap.wda.gov.tw/File/datum/105008001v4.pdf#page=1"
+          },
+          {
+            "label": "iCAP｜客戶關係與訂單職能",
+            "href": "https://icap.wda.gov.tw/File/datum/105008001v4.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "name": "雇主的採購與銷售核決",
+        "officialScope": "民間採購、入庫、報價及對客承諾各依雇主有效授權或契約。工程會公開的驗收樣式供了解文件欄。",
+        "workplaceBoundary": "政府驗收的主驗和通知規定不套到民間，庫存和合約權限也不從職名直接推出來。",
+        "verificationTips": "依書面表單及主管答覆分清能回需求、能承諾數量、能成立訂單的人，核價及入庫可以由不同人處理。",
+        "officialLinks": [
+          {
+            "label": "iCAP｜客戶關係與訂單職能",
+            "href": "https://icap.wda.gov.tw/File/datum/105008001v4.pdf#page=2"
+          },
+          {
+            "label": "工程會｜公開驗收文件樣式",
+            "href": "https://www.pcc.gov.tw/content/list?eid=5318"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "到面談時核對書面條件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "計薪",
+        "question": "書面哪筆有保證，佣金是出貨、毛利還是收款後結？"
+      },
+      {
+        "label": "品號",
+        "question": "品號、箱入數及訂單回寫由誰核？新人會看哪些欄？"
+      },
+      {
+        "label": "帳款與配送",
+        "question": "取消、退貨、車資與缺貨，員工要負何段？"
+      },
+      {
+        "label": "工作發展",
+        "question": "何時能從跟單或回訊息轉成負責供應、客戶與例外？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "想做的事與能接受的條件分開選",
+    "summary": "對資料的人與對買家的人接受不同壓力。圈技能再圈環境，用具體文件面談。",
+    "skillsHeading": "技能｜想交什麼成果",
+    "conditionsHeading": "條件｜可以維持的工作方式",
+    "skillsOptions": [
+      {
+        "id": "check-1",
+        "track": "roleA",
+        "label": "會查進貨版本",
+        "summary": "能讀入庫、保留及在途證據。",
+        "interviewQuestions": [
+          "哪種來源可更新可用量？"
+        ]
+      },
+      {
+        "id": "check-2",
+        "track": "roleA",
+        "label": "會換箱數與件數",
+        "summary": "找得到品號與各單位的文件定義。",
+        "interviewQuestions": [
+          "包裝改版時誰更新？"
+        ]
+      },
+      {
+        "id": "check-3",
+        "track": "roleB",
+        "label": "能具體回覆客戶",
+        "summary": "說目前可回覆的條件、缺口和下一次時點。",
+        "interviewQuestions": [
+          "部分交貨需要誰同意？"
+        ]
+      },
+      {
+        "id": "check-4",
+        "track": "roleB",
+        "label": "會追帳款與果效",
+        "summary": "知道如何留折讓、交付和退貨紀錄。",
+        "interviewQuestions": [
+          "公司對佣金的正式認列由誰查？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "check-1",
+        "track": "roleA",
+        "label": "能接受反覆跟單",
+        "summary": "碰到多筆待料，逐一比收到和在途。",
+        "interviewQuestions": [
+          "公司有固定供應商或常換？"
+        ]
+      },
+      {
+        "id": "check-2",
+        "track": "roleB",
+        "label": "願意拜訪客戶",
+        "summary": "片區與通路規模不同，查移動時間如何計入工時。",
+        "interviewQuestions": [
+          "自己排路線還是公司給名單？"
+        ]
+      },
+      {
+        "id": "check-3",
+        "track": "roleB",
+        "label": "接受部分收入浮動",
+        "summary": "要理解新客開發、收款、取消如何影響獎金。",
+        "interviewQuestions": [
+          "有沒有底薪與費用的保障？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "誰確認入庫與保留量？新人要追進貨，還是只輸入供應商給的資料？",
+      "客戶說要一批貨，哪種折讓、交期與部分交付我可以回覆，哪些要主管核？"
+    ],
+    "crossTrackNote": "喜歡兩段都做可看小型進出口、批發及經銷公司混合職。先確定是否在追供應商、客戶、庫存，或確實有三邊責任。",
+    "offlinePrintHint": "兩欄各圈一項，帶實際職缺來核對。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜入庫八箱，能回覆客戶十箱嗎？",
+    "summary": "用五分鐘選一軌交四行。讀工程會驗收紀錄的數量摘要與履約日期，並從勞動部 Jobooks 批發業頁辨認買方。商品、時間、訂單與庫存均在離線題面。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開材料：",
+    "publicLinks": [
+      {
+        "label": "工程會｜驗收紀錄 em27 第 1 頁",
+        "href": "https://www.pcc.gov.tw/downloadFile?fpath=VXBsb2FkLzI5Ny9yZWxmaWxlLzAvNTMxOC82YmI2NWZkMy1lZDMzLTQ0MGEtYTcxMC00MTFkN2E5MzNlMTgucGRm&sname=em27.pdf#page=1"
+      },
+      {
+        "label": "台灣就業通 Jobooks｜批發及零售業",
+        "href": "https://jobooks.taiwanjobs.gov.tw/Newcp.aspx?n=96"
+      },
+      {
+        "label": "Microsoft｜Power Query 合併查詢",
+        "href": "https://learn.microsoft.com/zh-tw/power-query/merge-queries-overview"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：週三十四時，客戶週四要十箱。品號相同，八箱已入庫，兩箱已為別單保留；下一批四箱只收到出貨通知。原入庫及保留證據仍在，新客報價草稿未核、未作承諾。"
+      },
+      {
+        "text": "採購卡：以八扣二，下一批四箱先列在途待查。採購主管收差異單；等倉儲給入庫證據，由庫存承辦更新。"
+      },
+      {
+        "text": "業務卡：以客戶需求扣除當下可用量，把可用與缺口寫成暫回覆。暫不定部分交付或到貨日，業務主管核後由訂單承辦按授權更新。"
+      }
+    ],
+    "taskA": {
+      "title": "A軌｜內部進貨便條",
+      "instruction": "列時間、需求、入庫、保留、在途證據、原件與報價狀態；算可用量，寫查核人、需等何證據及由誰更新。"
+    },
+    "taskB": {
+      "title": "B軌｜客戶暫回覆",
+      "instruction": "列共同時間、需求、入庫、保留、在途、原件及報價狀態；算可用與缺量，寫一句給客戶、誰核及更新人。"
+    },
+    "rubricTitle": "展開評分及雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌交便條。共用兩點和所選軌的兩點都找得到，即完成該軌。",
+    "rubricItems": [
+      "共用：週三十四時，週四需要十箱；八已入庫，兩留別單，四箱只有出貨通知。",
+      "共用：留入庫與保留原件；新客報價草稿未核、未承諾。",
+      "A軌：八扣二現有六，四箱在途待查。",
+      "A軌：交採購主管；倉儲提供入庫證據，由庫存承辦更新。",
+      "B軌：可用六、缺四，給客戶一句未承諾的狀態。",
+      "B軌：不先定部分交付或到貨日，業務主管核後由訂單承辦更新。"
+    ],
+    "sampleAnswerALabel": "A軌樣答：",
+    "sampleAnswerA": "週三十四時，客戶週四要十箱。八入庫、兩留別單，下一批四箱僅有出貨通知；留入庫與保留原件，報價草稿未核、未承諾。八減二可用六，四箱列在途。交差異單給採購主管；等倉儲提供入庫證據，再由庫存承辦更新。",
+    "sampleAnswerBLabel": "B軌樣答：",
+    "sampleAnswerB": "週三十四時，週四要十箱。八已入庫、兩保留，四箱只有出貨通知；原件全留、報價未核且未承諾。八減二有六，尚缺四。「目前確認可用六箱，部分交付和是否分批及到貨日都待確認。」業務主管核後由訂單承辦依授權更新。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週做進貨證據表或批發客戶提案",
+    "summary": "以公開職能和自編商品資料，做可追查的交貨及回覆。每週產出獨立，可用紙筆完成。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "採購助理",
+        "badge": "採購助理",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交採購資料字典。讀工程會標價清單第 1 頁，取需求標的、規格、數量及單價，另設品號、箱入數、詢價期限和到貨欄。用兩筆同品號不同包裝的離線資料，讓同伴查清一箱幾入。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交採購單與待到貨表。工程會公開的日期、履約期限與驗收結果作文件範例，以自製欄分清已出、已到和已驗。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "用 Power Query 原廠的合併概念，對兩張自編表；離線手畫品號、單號及日期，保留一筆保留量不足及一筆重複。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交採購主管可看的交接摘要。請同伴沿不同批號重做可用量，說何時能改欄位；待補欄由誰追寫在資料旁。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "一般商品批發業務",
+        "badge": "一般商品批發業務",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交目標客戶說明。讀勞動部 Jobooks 批發業段落，取中盤與零售端兩種身分；自選一種非技術消耗品，對兩個自編買家分別列用途、每次買量與交貨需求。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交一頁客戶提問及回覆。以工程會驗收紀錄的標的、數量、履約期限及完成日當公開欄位例，為自編民間批發單另列請款、付款及爭議。交一筆已確認與一筆仍待查。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交報價與下一步的選項，自己設計一個買家要分批、一個要一次到齊，寫可提供量、承諾權、折讓及需再確認者。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交佣金及收款對讀卡。自編條件把完成出貨、收款、退貨三筆分開，購買方與內部承辦各看哪欄也列清，問同伴能否重查。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "把職業差異變成下一步",
+    "summary": "用實際願意承擔的客戶或供應責任，轉成下一步查證。",
+    "cards": [
+      {
+        "id": "compare",
+        "badge": "另選職業",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換成眼前想投的兩個方向",
+        "description": "把不同批發類商品段、採購助理或內勤業務換進來比較。",
+        "purposeHint": "已有兩個職缺，想放一起查。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談備忘",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留下要查的工作證據",
+        "description": "把進貨證據、可承諾量、佣金、車資及帳款各記一筆。",
+        "purposeHint": "已有方向，想記下核對事項。",
+        "ctaLabel": "打開探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      },
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "挑想實際試的工作活動",
+        "description": "比較自己喜歡文件核對、客戶聯繫或商品開發的工作活動。",
+        "purposeHint": "想整理興趣。",
+        "ctaLabel": "開始何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對想保留的工作條件",
+        "description": "依工時、外出、對客時限和收入結構整理兩個底線。",
+        "purposeHint": "有興趣，想核工作環境。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      }
+    ],
+    "profileLinksLabel": "分開讀職業檔案",
+    "profileLinks": [
+      {
+        "label": "採購助理職業檔案",
+        "href": "/zh-TW/career/jobs/procurement-clerks"
+      },
+      {
+        "label": "一般商品批發業務職業檔案",
+        "href": "/zh-TW/career/jobs/sales-representatives-wholesale-and-manufacturing-except-technical-and-scientific-products"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "同樣叫助理或業務，怎麼分工作重心？",
+      "answer": "看主管會要求哪張表。追到貨、缺件與品號偏採購；問量、報價及交付回覆偏批發。雇主可能有混合分工，確認主要對象。"
+    },
+    {
+      "id": "entry",
+      "question": "懂產品就能做一般批發業務嗎？",
+      "answer": "還要能核客戶需求、可供數、交付及帳款。了解商品有用，缺乏客戶服務或商業條件經驗可先做去識別回覆樣本或內勤職。"
+    },
+    {
+      "id": "authority",
+      "question": "供應商說已出貨，可以向客戶承諾到貨嗎？",
+      "answer": "先查入庫及保留量，到貨與運送通知不同。按書面授權核可承諾日期；業務能答目前狀態，部分交付和新訂單仍有程序。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "採購行政換批發業務，怎麼用書面條件比薪？",
+      "answer": "先列保證薪資，出貨、收款或毛利獎金按實際觸發另算。查能否負責供應例外或客群並納入級距。只傳訊息、打單又無法處理問題的職缺照基礎支援評估。同城同級整合工時、交通與保證所得，再扣自付費、分三種浮動。"
+    },
+    {
+      "id": "workday",
+      "question": "小批發公司為什麼同一人報價又跟催？",
+      "answer": "團隊小會集中追單和客戶答覆，仍可把進貨、可供量、報價、訂單與帳款列清，問哪些能代公司核定。"
+    },
+    {
+      "id": "transition",
+      "question": "採購轉批發業務帶什麼樣本最有用？",
+      "answer": "帶一份既能由進貨和保留重查，又能給買家明確可供與待核條件的紙面例子。能把兩邊的工作語言說成一張看得懂的便條。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年自動化工具能替業務把庫存報給客人嗎？",
+      "answer": "試算表及 Power Query 能把入庫、保留和訂單按鍵對照，客戶工具能套回覆欄。批次是否有效、在途能否計入、交期、折讓或帳款要靠原件與權責人。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "勞動部職類別薪資調查",
+      "links": [
+        {
+          "label": "114 年統計結果",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "表 3｜採購員及工商業銷售代表",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=32"
+        },
+        {
+          "label": "表 9｜批發業兩職類子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=101"
+        },
+        {
+          "label": "勞動部｜詳細表 5 製造業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods",
+          "note": "ODS 實體第 107 列工商業銷售代表，食品及飼品製造業。"
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "title": "採購與批發職能",
+      "links": [
+        {
+          "label": "iCAP｜批發業務人員 V4",
+          "href": "https://icap.wda.gov.tw/File/datum/105008001v4.pdf#page=1"
+        },
+        {
+          "label": "iCAP｜客戶關係與訂單職能",
+          "href": "https://icap.wda.gov.tw/File/datum/105008001v4.pdf#page=2"
+        },
+        {
+          "label": "工程會｜財物採購電子報價清單第 1 頁",
+          "href": "https://www.pcc.gov.tw/DL.aspx?icon=.pdf&n=5YWs6ZaL5Y%2BW5b6X6Zu75a2Q5aCx5YO55Zau5oqV5qiZ5qiZ5YO55riF5Zau56%2BE5pysKOiyoeeJqeaOoeizvCkucGRm&nodeid=2712&sitessn=297&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS8wZjkxZWMyMC1lODVlLTQ5MzctYmNjZi05ZmU3ZmFlNmQyMzQucGRm#page=1",
+          "note": "第 1 頁列需求標的、需求規格、投標規格、數量、單價及本項總價。"
+        },
+        {
+          "label": "工程會｜驗收紀錄 em27 第 1 頁",
+          "href": "https://www.pcc.gov.tw/downloadFile?fpath=VXBsb2FkLzI5Ny9yZWxmaWxlLzAvNTMxOC82YmI2NWZkMy1lZDMzLTQ0MGEtYTcxMC00MTFkN2E5MzNlMTgucGRm&sname=em27.pdf#page=1",
+          "note": "PDF 第 1 頁列標的數量摘要、履約期限、完成日與結果。"
+        },
+        {
+          "label": "台灣就業通 Jobooks｜批發及零售業",
+          "href": "https://jobooks.taiwanjobs.gov.tw/Newcp.aspx?n=96",
+          "note": "批發業描述列中盤商、零售商、工廠等銷售對象。"
+        },
+        {
+          "label": "勞動力發展署｜採購助理 V3",
+          "href": "https://icap.wda.gov.tw/File/datum/106094001v3.pdf#page=1",
+          "note": "第 1 頁 BAS3323-003v3，級別 2，協助採購作業與資料管理。"
+        },
+        {
+          "label": "台灣就業通｜日月鑫採購開發助理",
+          "href": "https://job.taiwanjobs.gov.tw/internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=2510811&jumpArea=TuJobList",
+          "note": "2026 年 10 月 27 日單一雇主，公告高中、無工作經驗可、詢比與訂單追蹤。"
+        }
+      ]
+    },
+    {
+      "id": "hiring",
+      "title": "臺灣雇主樣本",
+      "links": [
+        {
+          "label": "開展電子｜採購助理徵才",
+          "href": "https://www.1111.com.tw/corp/2875100/?agent=ETTCzone_fans"
+        },
+        {
+          "label": "阿波羅／品頤食品｜餐飲烘焙批發業務",
+          "href": "https://www.1111.com.tw/corp/117159586/"
+        },
+        {
+          "label": "宜蘭食品｜量販業務代表雇主樣本",
+          "href": "https://www.1111.com.tw/job/132772569/?mid=searchlist",
+          "note": "2026 年 12 月 1 日，食品製造與加工，門市庫存、活動洽談及商品陳列。"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "表件及工具證據",
+      "links": [
+        {
+          "label": "工程會｜公開驗收文件樣式",
+          "href": "https://www.pcc.gov.tw/content/list?eid=5318"
+        },
+        {
+          "label": "Microsoft｜Power Query 合併查詢",
+          "href": "https://learn.microsoft.com/zh-tw/power-query/merge-queries-overview"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,609 @@
+{
+  "pairId": "embalmers-vs-phlebotomists",
+  "locale": "en",
+  "title": "Embalmers vs. Phlebotomists: Which Kind of Care and Precision Fits You?",
+  "shortTitle": "Embalmers vs. Phlebotomists",
+  "description": "Compare funeral preparation and blood collection, credentials, pay, working conditions and a safe paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "One worker prepares a deceased person for a funeral; another meets a living patient and collects a blood specimen for testing. Both need careful identity checks, but their workplaces, recipients and authority are different. An embalmer prepares remains within funeral-service requirements; a phlebotomist collects and labels blood within clinical rules. Choose between care after death and patient-facing collection by examining the actual work, not simply the shared need for steady hands.",
+    "roleA": {
+      "badgeTitle": "Embalmers",
+      "riasecLabel": "Holland RCS",
+      "aliases": "Embalmer; licensed embalmer; trade embalmer",
+      "keywords": "Mortuary science, authorization, funeral preparation, case record"
+    },
+    "roleB": {
+      "badgeTitle": "Phlebotomists",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Phlebotomist; phlebotomy technician; patient service technician",
+      "keywords": "Venipuncture, patient identification, specimen label, laboratory"
+    },
+    "interviewBoundaryTitle": "Ask about real responsibility",
+    "interviewBoundaryQuestions": [
+      "Who verifies authorization, identifies remains and supervises an apprentice before preparation begins?",
+      "Who verifies the patient and order, reviews a labeling discrepancy and decides whether a specimen is accepted?"
+    ],
+    "riasecBoundaryNote": "The Holland labels use the top three dimensions of FermatMind’s occupational interest vectors. RCS and RCI describe interest patterns, not ability, legal qualification, emotional readiness or a hiring decision."
+  },
+  "topology": {
+    "title": "Two parallel paths, not a shared transfer",
+    "summary": "Picture two independent organizations handling an identity question. One has a funeral case; the other has a clinical collection order. Each follows its own records and authorized reviewers. These are parallel examples, not a routine transfer between an embalmer and phlebotomist.",
+    "ariaLabel": "Separate funeral and clinical processes each begin with identification and end in their own documented handoff.",
+    "leftZoneTitle": "Funeral preparation",
+    "leftSteps": [
+      {
+        "title": "Identify and review",
+        "detail": "Match the funeral case to its records and identify an unresolved authorization before any preparation begins."
+      },
+      {
+        "title": "Prepare within authority",
+        "detail": "A properly authorized embalmer conducts preparation after required permissions and identity checks are satisfied."
+      },
+      {
+        "title": "Document and hand off",
+        "detail": "Record the work and communicate the case status to the funeral team under its procedures."
+      }
+    ],
+    "centerZoneTitle": "Identity and records",
+    "upperBridge": {
+      "title": "Separate subjects",
+      "line1": "Decedent and funeral case",
+      "line2": "Patient and specimen"
+    },
+    "lowerBridge": {
+      "title": "Separate decisions",
+      "line1": "Funeral authorization",
+      "line2": "Laboratory acceptance"
+    },
+    "rightZoneTitle": "Clinical collection",
+    "rightSteps": [
+      {
+        "title": "Review the order",
+        "detail": "Check the patient and requested collection using the organization’s identification procedure."
+      },
+      {
+        "title": "Collect and label",
+        "detail": "A credentialed worker collects blood, labels the specimen and records the required information."
+      },
+      {
+        "title": "Route for testing",
+        "detail": "Send the specimen and record to the receiving laboratory, which applies its own acceptance criteria."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the actual work",
+    "summary": "The work products, subjects and receiving teams differ even when both workers must stop and check an identity.",
+    "roleAColumn": "Embalmers",
+    "roleBColumn": "Phlebotomists",
+    "expandButtonLabel": "Show 3 more rows: Entry and transition, Employers and work setting, Evidence of readiness",
+    "collapseButtonLabel": "Hide the extra 3 dimensions",
+    "rows": [
+      {
+        "id": "row-0",
+        "dimension": "Deliverable",
+        "roleA": "The completed funeral preparation and its case record support the arrangements for a deceased person. The scope can include preservation, restoration, dressing and sanitation, subject to the establishment’s documented permissions and legal requirements.",
+        "roleB": "A correctly identified blood specimen and collection record support a test, transfusion, donation or research process. The worker’s collection is one stage; the receiving laboratory determines acceptance and performs its own work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-1",
+        "dimension": "Person and work cycle",
+        "roleA": "The subject is a deceased person and the associated funeral case. Authorization and identification precede preparation; scheduling can depend on arrangements, transport and the establishment’s staffing. A funeral director’s duties are not automatically identical to an embalmer’s.",
+        "roleB": "The subject is a living patient or donor and an ordered or authorized collection. The worker identifies the person, explains the procedure, collects and labels the specimen, and observes or refers an adverse reaction according to training and local procedure.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Authority and handoff",
+        "roleA": "The person with legal authority makes the disposition decision; the funeral organization verifies documentation. The appropriately licensed embalmer performs work within the relevant state rules. A signed form is not proof that every other legal requirement is satisfied.",
+        "roleB": "A state credential, professional scope, supervision and employer procedures determine who can collect. A collector records and routes a concern; a supervisor and the receiving laboratory have distinct responsibilities for investigation and specimen acceptance.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Frontline tools and materials",
+        "roleA": "An authorization form, identity record, protective equipment, disinfection materials and preparation instruments support the work. The licensed worker applies technical training in an appropriately equipped preparation room; the paper exercise does not teach or authorize the procedure.",
+        "roleB": "An order, patient identifiers, collection supplies, specimen tubes, labels and a laboratory information system support collection. Match identifiers and collection information according to the receiving laboratory’s instructions; do not assume one label convention covers all tests.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Environment and friction",
+        "roleA": "Work with human remains, chemicals and sanitation has physical and emotional demands. Preparation schedules may include on-call or irregular hours depending on the employer. Ask how lifting, exposure control, staffing and respectful communication are handled.",
+        "roleB": "Direct contact can include anxious patients, repeated standing or walking, infection-control precautions and collection deadlines. Some roles involve shifts, weekends or mobile collection. Ask the site how it supports difficult draws, breaks and escalation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Entry and transition",
+        "roleA": "A mortuary science program and supervised experience are part of the stated California and Washington routes, with different state-specific rules and exceptions. Check the net cost, program recognition, paid status of supervised work and exam requirements before enrolling.",
+        "roleB": "Training routes differ by jurisdiction. California’s 2024 final text describes an approved training route for a CPT I applicant with no on-the-job experience; Washington’s rule lists alternatives for a medical assistant-phlebotomist credential. Check current full rules, state credentialing and employer requirements separately.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-6",
+        "dimension": "Employers and work setting",
+        "roleA": "Funeral establishments organize preparation, arrangements, transportation and family contact in different ways. One person may hold more than one credential, but a job title alone does not establish an overlap of legal scopes or guarantee a particular schedule.",
+        "roleB": "Hospitals, laboratories, clinics and blood collection services can divide collection, accessioning and patient service differently. Ask whether a role is fixed-site or mobile, how orders arrive and who handles rejected or problematic specimens.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Evidence of readiness",
+        "roleA": "A fictional authorization review and a source-linked note can demonstrate attention to identity, permission and escalation. They cannot demonstrate practical competence in preparing remains or replace supervised education and state licensure.",
+        "roleB": "A fictional comparison of an order and label can demonstrate recognition of one mismatched identifier pair and a clear handoff. Actual competence in venipuncture, patient care and infection control requires approved training and supervised practice.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A mismatch at two separate desks",
+    "summary": "These fictional cases happen independently. Neither case implies a routine handoff between a funeral establishment and a phlebotomist.",
+    "triggerLabel": "Pause point: ",
+    "triggerBody": "A funeral authorization has both choices checked; in a separate clinical case, one identifier on a label differs from its request. Neither inconsistency can be repaired by guessing.",
+    "triggerCaveat": "The scenario describes a paper escalation, not a universal policy or a procedure for handling real remains or specimens.",
+    "rows": [
+      {
+        "stage": "Funeral record",
+        "roleLabel": "Embalmer or intake lead",
+        "tone": "roleA",
+        "verifiedFacts": "The case identifier matches, but the unsigned authorization records both request and decline.",
+        "openGaps": "The decision of the person with legal disposition rights and the establishment’s verification remain open.",
+        "actionAndApproval": "Hold preparation in this exercise and refer the conflict to the designated funeral intake lead. The authorized person’s verified choice must be documented; a qualified embalmer performs any subsequent preparation."
+      },
+      {
+        "stage": "Clinical record",
+        "roleLabel": "Phlebotomist or collection lead",
+        "tone": "roleB",
+        "verifiedFacts": "One fictional identifier matches while the second differs between the request and label.",
+        "openGaps": "The correct identifier and the circumstances of the discrepancy are unknown.",
+        "actionAndApproval": "Hold the record in this exercise and refer it to the collection supervisor under local procedure. The receiving laboratory makes its own acceptance decision."
+      },
+      {
+        "stage": "Independent review",
+        "roleLabel": "Designated reviewers",
+        "tone": "roleB",
+        "verifiedFacts": "Each case belongs to a different organization and concerns a different subject.",
+        "openGaps": "A paper reader has no authority to sign consent, conduct preparation, collect blood or accept a laboratory specimen.",
+        "actionAndApproval": "Each organization verifies the relevant facts using its own authorized source, documents the resolution and follows its own release criteria."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When can each simulated record move on?",
+    "recoveryAcceptanceCriteria": "For the funeral case, the lead records a verified decision from the person with legal rights and checks the remaining requirements. For the clinical case, the supervisor documents verified identifiers and resolution before routing; the receiving laboratory decides acceptance. The simulated release does not replace the actual organization’s policy.",
+    "defenseLayerNote": "Do not transfer, combine or reuse either fictional record as if the two organizations shared a case."
+  },
+  "payAndCerts": {
+    "title": "Pay, training costs and credentials",
+    "summary": "Compare occupation-wide wage distributions with the actual cost and conditions of each offer.",
+    "salaryHeading": "The distributions overlap",
+    "salaryBody": "The national 2025 phlebotomist 90th percentile, $58,780, equals the embalmer median: both distributions overlap. At the 10th, 25th, 50th, 75th and 90th percentiles, annual wages are $38,310, $48,010, $58,780, $66,130 and $77,570 for embalmers; the corresponding phlebotomist figures are $35,780, $38,190, $45,230, $48,930 and $58,780. These are separate exact occupational groups in the same national market and year. Their $13,550 median difference is arithmetic, not an individual gain from changing careers. O*NET identifies BLS OEWS as its source; the BLS spreadsheet was not directly read. OEWS covers wage-and-salary employees and excludes overtime premiums, shift differentials and benefits.\n\nPay may be quoted as an hourly rate or salary; a written offer may separately specify on-call pay, differentials or bonuses. These elements are not guaranteed by either title. O*NET reports 2025 annual phlebotomist medians of $56,040 in California and $48,880 in Washington. These are examples for one occupation in two state markets, not matched experience or local job offers; they do not establish a state-level gap between these careers. Examine whether the employer recognizes licensure, technical responsibility, supervision and scheduled coverage in its grading or review.\n\nConvert guaranteed hourly rates using guaranteed annual hours and compare the same city, level and period. Separately list health coverage, overtime rules, on-call time, travel, paid leave and contingent compensation. Compare net mortuary program costs, fees, borrowing and earnings forgone with the phlebotomy course and supervised training costs; an apprenticeship or clinical placement may or may not be paid. For a five-year cash-flow estimate, write down each year’s assumed pay and out-of-pocket costs rather than treating an occupational median as an entry offer. A faster route to a first paycheck does not establish higher cumulative earnings.",
+    "certs": [
+      {
+        "name": "California embalmer license",
+        "officialScope": "California’s Cemetery and Funeral Bureau describes education, apprenticeship and examinations for the standard route, with specified exceptions for qualifying prior licensed practice.",
+        "workplaceBoundary": "A school award, apprentice registration and full embalmer license are different. Supervised practice does not grant independent licensure.",
+        "verificationTips": "Check the Bureau’s current instructions and your individual route before paying tuition.",
+        "officialLinks": [
+          {
+            "label": "California embalmer instructions",
+            "href": "https://www.cfb.ca.gov/licensee/embalmer.shtml"
+          }
+        ]
+      },
+      {
+        "name": "California CPT I",
+        "officialScope": "California’s 2024 final regulatory text describes training for CPT I applicants with no on-the-job experience, including approved didactic and practical instruction. This excerpt omits other provisions and should be read with the current full rules.",
+        "workplaceBoundary": "A national examination certificate is not itself California’s state certificate. Employer hiring and specific supervision requirements are separate.",
+        "verificationTips": "Use CDPH’s current requirements and check approval of the training program.",
+        "officialLinks": [
+          {
+            "label": "California 2024 final text, page 11",
+            "href": "https://www.cdph.ca.gov/Programs/OLS/CDPH%20Document%20Library/DPH-20-007_Final_Text_ADA.pdf#page=11"
+          }
+        ]
+      },
+      {
+        "name": "Washington credentials",
+        "officialScope": "Washington’s embalmer rule specifies education alternatives, a supervised internship and examinations. Its medical assistant-phlebotomist rule identifies alternative training or specified national certification routes.",
+        "workplaceBoundary": "An approved national certification is one route listed in the Washington rule; state credentialing and employer requirements remain separate.",
+        "verificationTips": "Check both the state agency and the actual duties of the job.",
+        "officialLinks": [
+          {
+            "label": "Washington embalmer rule",
+            "href": "https://app.leg.wa.gov/WAC/default.aspx?cite=308-48-135"
+          },
+          {
+            "label": "Washington phlebotomist rule",
+            "href": "https://app.leg.wa.gov/wac/default.aspx?cite=246-827-0400"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare two written offers",
+    "interviewChecklistQuestions": [
+      "What are the guaranteed hours, on-call schedule and any separate shift payments?",
+      "Which education, exam and credential expenses are reimbursed, and is supervised training paid?",
+      "Who reviews difficult cases, and which responsibilities affect the employer’s pay grade?"
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day project",
+    "title": "Build two safe paper portfolios",
+    "summary": "Choose one track or explore both with public documents and entirely fictional records. Each week produces a different artifact. No account, real personal information, invasive activity or handling of remains is needed. A portfolio is not a credential or proof of clinical competence.",
+    "tracks": [
+      {
+        "id": "funeral",
+        "title": "Funeral preparation track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the California authorization form, page 1. Draw a one-page field map identifying the establishment, decedent, decision, signer and relationship. Mark at least five fields and distinguish an unsigned form from verified authority. Source: https://cfb.ca.gov/licensee/embalming_auth.pdf (page 1)."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Compare California’s embalmer license instructions (https://www.cfb.ca.gov/licensee/embalmer.shtml) with Washington’s embalmer rule (https://app.leg.wa.gov/WAC/default.aspx?cite=308-48-135). In a two-column entry map, identify one education route, supervised practice and examinations in each source. Mark state differences and qualifications; neither summary covers every exception."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create three fictional authorization scenarios: a clearly recorded choice, a blank choice and conflicting choices. For each, write a hold or referral note, identify the missing evidence and name a hypothetical intake reviewer; never sign for a real person. Use the authorization form at https://cfb.ca.gov/licensee/embalming_auth.pdf, page 1."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble a one-page funeral case handoff template with six labeled fields: fictional case ID, source, documented choice, unresolved question, reviewer and next action. Have a reader trace each field to a public form or clearly marked simulation. Source: https://cfb.ca.gov/licensee/embalming_auth.pdf, page 1; identify any added fields as simulated."
+          }
+        ]
+      },
+      {
+        "id": "clinical",
+        "title": "Clinical collection track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read CDC’s test-request example, page 1. Map the patient name or identifier, birth date, specimen collection date and a test selection in a one-page diagram; the example is for an enteric screen, not a blood-collection protocol. Use fictional entries only and cite the page. Do not enter or transmit patient data. Source: https://reach.cdc.gov/sites/default/files/job-aids-resources/Laboratory_Test_Request_Example_Job_Aid_508.pdf (page 1)."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Compare California’s 2024 final text, page 11 (https://www.cdph.ca.gov/Programs/OLS/CDPH%20Document%20Library/DPH-20-007_Final_Text_ADA.pdf#page=11), with Washington’s current medical assistant-phlebotomist rule (https://app.leg.wa.gov/wac/default.aspx?cite=246-827-0400). Make a two-column table: California’s no-experience CPT I instruction route and one Washington training or listed national-certification route. Label the California excerpt as a partial 2024 amendment effective in 2025, not the complete current rule; check the current full requirements before applying."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "From CDC’s fungal laboratory instructions, construct four fictional request-and-label pairs: two matching pairs and two with different second identifiers. Write the two mismatches exactly and explain that the cited rule is for that submission, not all laboratories. Source: https://www.cdc.gov/fungal/hcp/laboratories/specimen-submission.html (List 2)."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a fictional handoff and exception log. Check two unique identifiers on the submission and label, collection date, and the patient’s state or country of origin against CDC’s fungal submission List 2. Separately label case ID, discrepancy, supervisor, receiving party and decision authority as simulation or local procedure, not CDC List 2 requirements. Record that the receiving laboratory decides acceptance under its own process. Source: https://www.cdc.gov/fungal/hcp/laboratories/specimen-submission.html (List 2)."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Choose questions to investigate. The skills and conditions lists do not score suitability or override state qualification requirements.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "o0",
+        "track": "roleA",
+        "label": "Review an authorization",
+        "summary": "Find the decision, signer and unresolved fields without inventing authority.",
+        "interviewQuestions": [
+          "Who reviews incomplete funeral authorization?"
+        ]
+      },
+      {
+        "id": "o1",
+        "track": "roleA",
+        "label": "Document a case",
+        "summary": "Trace identity and next steps to a source and an authorized reviewer.",
+        "interviewQuestions": [
+          "How do apprentices receive feedback on case documentation?"
+        ]
+      },
+      {
+        "id": "o2",
+        "track": "roleB",
+        "label": "Match an order and label",
+        "summary": "Compare two identifiers and recognize an unresolved mismatch.",
+        "interviewQuestions": [
+          "How does the site investigate an identification concern?"
+        ]
+      },
+      {
+        "id": "o3",
+        "track": "roleB",
+        "label": "Communicate with patients",
+        "summary": "Explain the collection process within training and listen to concerns.",
+        "interviewQuestions": [
+          "How are new collectors supported with anxious patients?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "o0",
+        "track": "roleA",
+        "label": "Work with remains",
+        "summary": "Consider direct contact with a deceased person and the emotional demands of funeral preparation.",
+        "interviewQuestions": [
+          "What support and supervision are provided during training?"
+        ]
+      },
+      {
+        "id": "o1",
+        "track": "roleA",
+        "label": "Preparation coverage",
+        "summary": "Consider physical work, sanitation, chemicals and the possibility of scheduled on-call work.",
+        "interviewQuestions": [
+          "How are lifting, protective equipment and on-call hours managed?"
+        ]
+      },
+      {
+        "id": "o2",
+        "track": "roleB",
+        "label": "Patient-facing collection",
+        "summary": "Consider repeated contact, infection-control procedures and the possibility of adverse reactions.",
+        "interviewQuestions": [
+          "What support is available for difficult collections and patient reactions?"
+        ]
+      },
+      {
+        "id": "o3",
+        "track": "roleB",
+        "label": "Standing and shifts",
+        "summary": "Consider standing or walking, time-sensitive work and the site’s actual shift pattern.",
+        "interviewQuestions": [
+          "How are breaks, weekends and mobile assignments arranged?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who verifies a mismatch and who may perform the work?",
+      "How are new workers trained, supervised and supported?"
+    ],
+    "crossTrackNote": "Record-keeping skills transfer, but funeral and clinical credentials have separate scopes and are not interchangeable.",
+    "offlinePrintHint": "Copy the questions to take to a conversation; do not record real case or patient information."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try two separate identity reviews",
+    "summary": "Choose one track for five minutes. These fictional organizations do not transfer a case between them. Work on paper only: no real names, specimens, remains, signing or submission.",
+    "publicLinksHeading": "Public originals: ",
+    "publicLinks": [
+      {
+        "label": "California authorization form, page 1",
+        "href": "https://cfb.ca.gov/licensee/embalming_auth.pdf",
+        "note": "Shows establishment, decedent, request or decline, signer and relationship."
+      },
+      {
+        "label": "CDC fungal submission instructions, list 2",
+        "href": "https://www.cdc.gov/fungal/hcp/laboratories/specimen-submission.html",
+        "note": "For this specific submission, two unique identifiers on the form and label must match."
+      }
+    ],
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Offline case cards: ",
+    "factSummarySegments": [
+      {
+        "text": "Funeral F-17: decedent D-41 matches the transfer record and unsigned authorization. Both request and decline are checked. A designated funeral intake lead reviews the discrepancy; the person with legal disposition rights makes the decision, and a properly authorized embalmer performs preparation."
+      },
+      {
+        "text": "Clinical request identifiers are P-71 and X-26; label identifiers are P-71 and X-62. Collection date is recorded. A collection supervisor reviews the mismatch; the receiving laboratory decides acceptance. For this exercise, neither reviewer may guess a correction or clear a case without documented verification from an authorized source."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Funeral hold note",
+      "instruction": "Identify the match and conflicting choice, name the reviewer and decision-maker, and describe what must be verified before the case can proceed under the fictional rule."
+    },
+    "taskB": {
+      "title": "Track B: Clinical hold note",
+      "instruction": "Compare both pairs of identifiers, name the mismatch, reviewer and receiving authority, and describe what verification is missing before routing under the fictional rule."
+    },
+    "rubricTitle": "Check your work",
+    "rubricHeading": "Each track checks four items",
+    "rubricPassRule": "Choose one track; check both common items plus the two for that track.",
+    "rubricItems": [
+      "Both: Identify the record and mismatch accurately; hold rather than silently correct it.",
+      "Both: Name the reviewer and a documented release condition without claiming professional authority.",
+      "Track A: Distinguish the person with legal disposition rights from the authorized embalmer.",
+      "Track A: Identify both checked choices and request a verified decision.",
+      "Track B: Compare both identifier pairs and identify X-26 versus X-62.",
+      "Track B: Distinguish supervisor review from the receiving laboratory’s acceptance."
+    ],
+    "sampleAnswerALabel": "Funeral sample answer: ",
+    "sampleAnswerA": "Hold F-17: D-41 matches the transfer record and unsigned authorization, but both request and decline are checked. Send the unresolved choice to the funeral intake lead; do not select one or sign on another person’s behalf. The person with legal disposition rights must provide a verified decision, documented through the establishment’s procedure. Under the simulation, release only after that decision is recorded and other requirements are checked. An appropriately authorized embalmer, not the paper reviewer, performs preparation.",
+    "sampleAnswerBLabel": "Clinical sample answer: ",
+    "sampleAnswerB": "Hold the clinical record: P-71 matches, but request X-26 differs from label X-62. The collection supervisor must investigate using an authorized source; do not guess the intended identifier or replace the label in this exercise. Record the verified identifiers and resolution under the simulated policy before routing. The receiving laboratory decides acceptance under its own rules; neither a completed paper exercise nor a supervisor’s note automatically makes the specimen acceptable."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Pick the tool that fits your current decision; you do not need to complete every assessment.",
+    "cards": [
+      {
+        "id": "interest",
+        "badge": "Interest",
+        "meta": "Not sure where to start?",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore which activities attract you before comparing job titles.",
+        "purposeHint": "Not sure where to start?",
+        "ctaLabel": "Holland career interest test",
+        "href": "/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "workstyle",
+        "badge": "Work style",
+        "meta": "You have a direction but need conditions",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Consider your work preferences and constraints with the career planning test.",
+        "purposeHint": "You have a direction but need conditions",
+        "ctaLabel": "Career planning test",
+        "href": "/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "You have another pair",
+        "tone": "neutral",
+        "title": "Compare careers",
+        "description": "Compare a different pair of occupations using their own duties and entry paths.",
+        "purposeHint": "You have another pair",
+        "ctaLabel": "Compare careers",
+        "href": "/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Action",
+        "meta": "You are preparing a conversation",
+        "tone": "neutral",
+        "title": "Open worksheet",
+        "description": "Record questions and next actions in a career interest worksheet.",
+        "purposeHint": "You are preparing a conversation",
+        "ctaLabel": "Open worksheet",
+        "href": "/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Embalmers",
+        "href": "/career/jobs/embalmers"
+      },
+      {
+        "label": "Phlebotomists",
+        "href": "/career/jobs/phlebotomists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-0",
+      "question": "Which job involves more direct contact with living people?",
+      "answer": "Phlebotomy includes patient or donor contact during identification, explanation and collection. An embalmer works with deceased people, although the position can include contact with funeral staff or families depending on the employer. Ask how each role divides contact, documentation and technical work. Neither an interest label nor a paper exercise predicts your comfort with the emotional demands of the real workplace."
+    },
+    {
+      "id": "faq-1",
+      "question": "Can a phlebotomist become an embalmer?",
+      "answer": "Yes, by meeting the receiving state’s embalmer requirements; a phlebotomy credential does not replace mortuary education, supervised experience or licensure. Identity checks, careful documentation and infection-control habits may transfer, but the tasks, legal responsibilities and equipment differ. Use the state funeral regulator’s published route, then ask a recognized program about admissions, costs, supervised placements and timing."
+    },
+    {
+      "id": "faq-2",
+      "question": "Do both roles need a state credential?",
+      "answer": "The answer depends on the state, actual duties and legal scope. California and Washington both publish embalmer licensing routes and separate phlebotomy credential rules. California CPT I and Washington medical assistant-phlebotomist certification are different credentials; an employer’s preferred national certificate is a separate issue. Check the relevant state agency before enrolling and ask how your previous education or experience is evaluated."
+    },
+    {
+      "id": "faq-3",
+      "question": "How should I compare pay and progression?",
+      "answer": "Compare guaranteed base and hours first, then identify separately documented on-call payments, shift differentials, bonuses and benefits. The funeral employer may assess state licensure, preparation responsibilities or supervision when grading a job; a clinical employer may consider credential, collection duties or leadership. These are questions to verify, not proven causes of a higher ceiling. A position limited to copying records without access to the core workflow may teach less about the actual occupation. Normalize same-city, same-level offers for hours, paid training, fees, commute and benefits."
+    },
+    {
+      "id": "faq-4",
+      "question": "Does embalming authorization make all preparation lawful?",
+      "answer": "No. A recorded choice is a key document, but the establishment must also verify identity, the signer’s authority, the worker’s license and other relevant requirements. California’s published form provides separate request and decline choices and asks the signer to represent a right to control disposition. An unsigned or contradictory form should be referred under the establishment’s procedure; a reader cannot create another person’s permission."
+    },
+    {
+      "id": "faq-5",
+      "question": "What can automation or AI assist with in 2026?",
+      "answer": "A record system can organize fields and flag an apparent mismatch for review. The funeral team must still establish the decision and authority, while clinical staff and the receiving laboratory must verify identity and follow their own acceptance procedures. A system’s flag is not proof that its suggested correction is right. This example describes a possible workflow, not a claim about adoption, accuracy or the percentage of jobs AI will replace."
+    },
+    {
+      "id": "faq-6",
+      "question": "Can a paper portfolio qualify me to collect or prepare?",
+      "answer": "No. A source-linked paper portfolio can show how you document an unresolved question and recognize an authority boundary. It cannot establish technical skill, authorize venipuncture, demonstrate competence with remains or replace state-approved education and supervised practice. Use it to prepare questions for programs and employers, then follow the actual jurisdiction’s requirements."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET embalmers duties",
+          "href": "https://www.onetonline.org/link/details/39-4011.00"
+        },
+        {
+          "label": "O*NET phlebotomist duties",
+          "href": "https://www.onetonline.org/link/details/31-9097.00"
+        },
+        {
+          "label": "O*NET embalmer national wages",
+          "href": "https://www.onetonline.org/link/localwages/39-4011.00"
+        },
+        {
+          "label": "O*NET phlebotomist national wages",
+          "href": "https://www.onetonline.org/link/localwages/31-9097.00"
+        },
+        {
+          "label": "O*NET California phlebotomist wages",
+          "href": "https://www.onetonline.org/link/localwages/31-9097.00?st=CA"
+        },
+        {
+          "label": "O*NET Washington phlebotomist wages",
+          "href": "https://www.onetonline.org/link/localwages/31-9097.00?st=WA"
+        },
+        {
+          "label": "BLS 2025 OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "state",
+      "title": "State credentials",
+      "links": [
+        {
+          "label": "California embalmer licensing instructions",
+          "href": "https://www.cfb.ca.gov/licensee/embalmer.shtml"
+        },
+        {
+          "label": "Washington embalmer licensure rule",
+          "href": "https://app.leg.wa.gov/WAC/default.aspx?cite=308-48-135"
+        },
+        {
+          "label": "California 2024 final text, CPT I, PDF page 11",
+          "href": "https://www.cdph.ca.gov/Programs/OLS/CDPH%20Document%20Library/DPH-20-007_Final_Text_ADA.pdf#page=11"
+        },
+        {
+          "label": "Washington phlebotomist certification and training rule",
+          "href": "https://app.leg.wa.gov/wac/default.aspx?cite=246-827-0400"
+        }
+      ]
+    },
+    {
+      "id": "forms",
+      "title": "Forms and specimen identity",
+      "links": [
+        {
+          "label": "California authorization form page 1",
+          "href": "https://cfb.ca.gov/licensee/embalming_auth.pdf"
+        },
+        {
+          "label": "CDC fungal specimen submission list 2",
+          "href": "https://www.cdc.gov/fungal/hcp/laboratories/specimen-submission.html"
+        },
+        {
+          "label": "CDC laboratory test request page 1",
+          "href": "https://reach.cdc.gov/sites/default/files/job-aids-resources/Laboratory_Test_Request_Example_Job_Aid_508.pdf"
+        },
+        {
+          "label": "CDC specimen training guide pages 17–18",
+          "href": "https://www.cdc.gov/infectious-diseases-labs/pdf/femb-50-34-specimen-submission-form-training-guide.pdf"
+        }
+      ]
+    }
+  ]
+}

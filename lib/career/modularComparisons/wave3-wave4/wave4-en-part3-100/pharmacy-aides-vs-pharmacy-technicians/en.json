@@ -1,0 +1,525 @@
+{
+  "pairId": "pharmacy-aides-vs-pharmacy-technicians",
+  "locale": "en",
+  "title": "Pharmacy Aides vs. Pharmacy Technicians: Support the Counter or Prepare Work for Review?",
+  "description": "Compare pharmacy aide and technician duties, supervision, US pay, state registration and a paper-only workplace exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A customer arrives to ask whether an order is ready while the pharmacist is reviewing another question. The counter record only says the request was received. A pharmacy aide can help keep the customer and administrative request moving within the employer’s rules; a pharmacy technician may also perform assigned technical work under pharmacist supervision where state law permits it. Neither a counter status nor an unreviewed technical task establishes that a prescription is ready. Choose the aide path if organizing customer and stock support appeals to you. Explore technician training if you want the additional regulated technical responsibilities and can meet the state’s requirements. O*NET describes aide tasks such as answering calls, operating a register and maintaining inventory records. Its technician profile also lists counting stock, entering prescription information and labeling or packaging work. Which of those duties an individual can perform depends on the state, registration and pharmacist supervision.",
+    "roleA": {
+      "badgeTitle": "Pharmacy Aides",
+      "riasecLabel": "Holland CER",
+      "aliases": "Pharmacy aide, pharmacy clerk, pharmacy assistant",
+      "keywords": "Counter service, stock, administrative records, handoff"
+    },
+    "roleB": {
+      "badgeTitle": "Pharmacy Technicians",
+      "riasecLabel": "Holland CRS",
+      "aliases": "Pharmacy technician, registered pharmacy technician, pharmacy tech",
+      "keywords": "Technician registration, technical tasks, pharmacist supervision, work queue"
+    },
+    "interviewBoundaryTitle": "Ask what a new hire can actually do",
+    "interviewBoundaryQuestions": [
+      "Which counter, record and stock tasks does an aide handle, and how are medication questions referred?",
+      "Which technical duties can a technician perform in this state, and which checks remain with the pharmacist?"
+    ],
+    "riasecBoundaryNote": "Holland badges reflect the top three FermatMind interest dimensions. They do not establish competence, registration or permission to perform pharmacy work."
+  },
+  "topology": {
+    "title": "One request, different assigned work",
+    "summary": "The customer request, a technical work queue and a pharmacist’s verification are separate states. A handoff should show what has happened and what still needs attention.",
+    "ariaLabel": "Three aide steps and three technician steps connect a request to pharmacist review.",
+    "leftZoneTitle": "Counter and administrative support",
+    "leftSteps": [
+      {
+        "title": "Receive the request",
+        "detail": "Identify the administrative question without making a clinical decision. The employer determines what information an aide may access and communicate."
+      },
+      {
+        "title": "Record the known status",
+        "detail": "Use the assigned queue or record. If it only shows receipt, do not convert that status into a promise of readiness."
+      },
+      {
+        "title": "Route the open question",
+        "detail": "Send an unresolved medication, clinical or verification question to the pharmacist or designated staff member under the employer’s process."
+      }
+    ],
+    "centerZoneTitle": "Shared request",
+    "upperBridge": {
+      "title": "One customer question",
+      "line1": "Request acknowledged",
+      "line2": "Ready status not confirmed"
+    },
+    "lowerBridge": {
+      "title": "Different responsibilities",
+      "line1": "Aide routes administrative issue",
+      "line2": "Pharmacist verifies regulated work"
+    },
+    "rightZoneTitle": "Technician work and review",
+    "rightSteps": [
+      {
+        "title": "Receive assigned work",
+        "detail": "A technician performs only duties permitted by the state and assigned under pharmacist supervision. Registration and certification are distinct from the employer’s assignment."
+      },
+      {
+        "title": "Document and flag a discrepancy",
+        "detail": "Keep the relevant record linked to the assigned task and refer an uncertainty to the pharmacist. This page does not teach prescription preparation or medication decisions. Occupational tasks include entering prescription information and counting or labeling stock. Only the state-permitted work assigned under pharmacist supervision belongs to a real role; no medication task is performed in the exercise."
+      },
+      {
+        "title": "Submit for pharmacist review",
+        "detail": "The pharmacist performs the required professional review. Record a task as awaiting verification until the authorized person has completed it."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare what the next person receives",
+    "summary": "The work is connected by a shared queue, but the technical task, review and authority must remain distinguishable.",
+    "roleAColumn": "Pharmacy aide",
+    "roleBColumn": "Pharmacy technician",
+    "expandButtonLabel": "Show 3 more rows: review and authority, training and entry, and moving between roles",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Primary output",
+        "roleA": "A documented customer request, an administrative record or organized stock support within the assigned scope. The aide’s useful contribution can be identifying the next person who can answer the question, rather than guessing about a medication or pickup. For example, a counter assistant can document a simulated merchandise-stock question and refer a medication question to the pharmacist. O*NET also lists register and inventory work, although state rules and the actual employer determine assignments.",
+        "roleB": "An assigned technical task and its associated record, submitted for the pharmacist’s required review. The state and setting define what that task may include. A technician’s completion record is not the pharmacist’s final verification. The occupational task list includes entering prescription information and counting or labeling stock. These are professional workplace descriptions, not instructions for a reader to perform pharmacy tasks. The pharmacist’s review and state scope remain controlling.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "A counter queue, phone, stock list and administrative record can support assigned service tasks. Ask what information the aide is allowed to view and how an unresolved request is routed without exposing unnecessary personal details. An inventory receipt and register record serve different administrative purposes; ask how the employer reconciles the two and routes missing information.",
+        "roleB": "A pharmacy work queue, inventory and labels or packaging records can support assigned work, subject to local rules. Ask how the technician flags a discrepancy and how the pharmacist reviews it. The tool does not transfer professional judgment to the technician. An assigned technician can be asked to keep a stock record or prepare labels as the state and supervising pharmacist permit. A discrepancy in a training card should be referred rather than corrected through an invented prescription.",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "Environment and trade-offs",
+        "roleA": "A counter can involve standing, switching between callers and customers and keeping an administrative task open through interruptions. Ask how breaks and the queue are covered and who handles a question outside the aide’s scope.",
+        "roleB": "A technician may work in a community pharmacy or hospital. The work can require sustained accuracy, interruptions and shifts when the service is open. Ask how a trainee is supervised, how workload changes across shifts and what happens when a record is unclear.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Different workplaces",
+        "roleA": "A retail pharmacy or other employer may assign customer service, record maintenance and stocking differently. A title alone does not tell you whether a shift is mostly phone work, point-of-sale support or inventory. Request a representative task list.",
+        "roleB": "A community pharmacy and a hospital can organize technical work and supervision differently. Ask which site and shift are attached to the offer, how a trainee is introduced to the workflow and which work remains for the pharmacist.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Review and authority",
+        "roleA": "An aide should not turn a question about use, safety or suitability into personal advice. The pharmacy’s procedure determines how to refer it. An administrative record can show that a question was received without claiming it was answered.",
+        "roleB": "A technician’s permitted technical duties vary by state and take place under pharmacist supervision. A professional or clinical judgment remains with the pharmacist or other authorized professional. Verify the local rule and the job’s actual assignment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "training",
+        "dimension": "Training and entry",
+        "roleA": "BLS identifies high school or equivalent and short-term on-the-job training as typical for pharmacy aides. Ask whether training time is paid, what systems a new hire learns and how the employer checks the handoff before adding responsibilities.",
+        "roleB": "BLS identifies high school or equivalent and moderate-term on-the-job training as typical for technicians. State registration, a qualifying program or a credential can add requirements. Compare the cost, timing and paid hours of the specific route you can use.",
+        "defaultVisible": false
+      },
+      {
+        "id": "movement",
+        "dimension": "Moving between roles",
+        "roleA": "Customer communication and organized records can carry into technician training. Before taking a technical assignment, check the state’s registration requirements and the employer’s supervision plan. A course completion letter does not establish an active registration.",
+        "roleB": "A technician can bring familiarity with the pharmacy workflow to a different setting, but duties and oversight can change. Ask which tasks transfer to the new site and whether the state registration and employer training match the new assignment.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A request has been received but not verified",
+    "summary": "This simulated administrative case contains no patient, drug or prescription information. The pharmacy must preserve the distinction between receipt and an authorized review.",
+    "triggerLabel": "What is still open: ",
+    "triggerBody": "The counter record says a request was received. The work queue says it is awaiting review. No pharmacist verification or ready status is shown.",
+    "triggerCaveat": "The assigned aide, technician and pharmacist are simulated roles. Real access, duties and review procedures depend on state law and the employer.",
+    "rows": [
+      {
+        "stage": "Counter handoff",
+        "roleLabel": "Pharmacy aide",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated administrative record acknowledges a request. It does not contain a confirmed ready status.",
+        "openGaps": "The record does not say the pharmacist has completed a review. A clinical question or a readiness decision cannot be inferred from receipt.",
+        "actionAndApproval": "The assigned aide records the open administrative question and routes it to the designated pharmacy team. The pharmacist retains the professional decision."
+      },
+      {
+        "stage": "Technical queue",
+        "roleLabel": "Pharmacy technician",
+        "tone": "roleB",
+        "verifiedFacts": "The simulated queue shows work awaiting review. No pharmacist verification is recorded.",
+        "openGaps": "The packet does not establish that the task was verified or that the customer can pick it up. The technician cannot create that professional approval by changing a status alone.",
+        "actionAndApproval": "The assigned technician flags the open item for the supervising pharmacist. The pharmacist decides the professional review under the actual rules; no approval has happened in the exercise."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A complete administrative handoff",
+    "recoveryAcceptanceCriteria": "The next staff member can identify the request, the known status and the missing review without viewing unnecessary details. The authorized pharmacist records the applicable professional decision under the pharmacy’s process. This simulation does not instruct anyone to prepare or dispense medication.",
+    "defenseLayerNote": "An acknowledgment, an assigned task and a pharmacist verification are different events. Keep their records distinct when the queue changes hands."
+  },
+  "payAndCerts": {
+    "title": "Employee wages, training and state registration",
+    "summary": "Compare pay on the same national basis first, then use your state’s current rules and each employer’s written offer to evaluate the route.",
+    "salaryHeading": "What the wage points show",
+    "salaryBody": "The pharmacy-aide 90th percentile is above the technician 75th percentile, while the technician median is higher. May 2025 national annual OEWS estimates for SOC 31-9095 are $29,820, $34,980, $37,680, $43,640 and $56,010 at the 10th, 25th, 50th, 75th and 90th percentiles. For SOC 29-2052 the corresponding points are $36,020, $37,850, $45,750, $49,990 and $61,040. The medians differ by $8,070. These are distributions for covered wage and salary employees, not an individual wage progression or a starting offer. They exclude self-employment, overtime premiums and employer benefits.\n\nAn employer may offer hourly base pay, paid training, shift differentials or other compensation under its written plan. A hospital and a community pharmacy can have different schedules and benefits; a title alone does not establish the amount or frequency of a shift premium. Ask whether training hours are paid, which tasks and reviews define each grade, and when an employer reassesses the rate. A technician course, national certification and state registration have different costs and functions. Check which route your state and employer recognize before paying for any program.\n\nCompare a five-year cash-flow scenario using the offers and programs you can actually access. List guaranteed hours, base rate, paid training start date, net tuition and fees after grants, exam or registration costs and any borrowing expense. Deduct benefit contributions and commuting costs; treat overtime or an optional shift premium as a separate scenario unless the offer guarantees it. Compare the same city, period and level. A lower-cost route can still have an unpaid gap before registration, while a paid trainee role may have conditions or a limited duration. The national data cannot establish which path repays its cost for one person.",
+    "certs": [
+      {
+        "name": "Training and national certification",
+        "officialScope": "BLS education and on-the-job training categories describe typical entry, not a universal state authorization. A course award and a national examination credential are distinct.",
+        "workplaceBoundary": "A certificate of course completion does not itself prove an active state registration. A national credential does not replace the state and employer requirements applicable to the assignment.",
+        "verificationTips": "Check the state board’s current pathway, program recognition, exam and renewal terms before enrolling."
+      },
+      {
+        "name": "California pharmacy technician license",
+        "officialScope": "California’s Board of Pharmacy identifies a pharmacy technician license and qualifying requirements under Business and Professions Code section 4202.",
+        "workplaceBoundary": "A license authorizes the role within the applicable rules and supervision. The pharmacist retains professional responsibilities; a clerical aide title is not the same credential.",
+        "verificationTips": "Read the board’s current application and qualifying routes for the actual applicant, and check the employer’s assigned duties.",
+        "officialLinks": [
+          {
+            "label": "California Board of Pharmacy technician license",
+            "href": "https://www.pharmacy.ca.gov/applicants/tch.shtml",
+            "note": "Application and qualifying routes."
+          }
+        ]
+      },
+      {
+        "name": "Texas technician and trainee registration",
+        "officialScope": "Texas provides technician and trainee pathways. The board says a trainee registration can support work during an approved training program, within stated conditions, and work begins only after the registration number is active.",
+        "workplaceBoundary": "An application marked submitted and a course certificate do not themselves show active registration. State registration is distinct from the supervising pharmacist’s assignment.",
+        "verificationTips": "Check the current board guidance and official status for the specific applicant; the paper exercise does not access an account.",
+        "officialLinks": [
+          {
+            "label": "Texas Board technician pathways",
+            "href": "https://www.pharmacy.texas.gov/applicants/tech-and-trainee.asp",
+            "note": "Trainee, initial and upgrade pathways."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions before accepting an offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Which tasks can an aide or trainee perform at this location, and who reviews them?"
+      },
+      {
+        "label": "Training",
+        "question": "What training and registration costs are paid by the employer, and are training hours paid?"
+      },
+      {
+        "label": "Schedule",
+        "question": "Which shifts are guaranteed and how does the team cover the queue during breaks?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions separately",
+    "summary": "A preference for organized work can fit both roles. Use the task and supervision questions to see where the difference matters to you.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "status",
+        "label": "Keep status visible",
+        "summary": "Practice recording whether an administrative request was received, routed or reviewed. Leave a missing approval open rather than adding an assumed outcome.",
+        "interviewQuestions": [
+          "How does the team distinguish a received request from one the pharmacist has reviewed?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Route a question",
+        "summary": "Write the question and name the authorized recipient without including unnecessary personal information.",
+        "interviewQuestions": [
+          "Who receives questions outside an aide or technician’s assigned scope?"
+        ]
+      },
+      {
+        "id": "detail",
+        "label": "Check a requirement",
+        "summary": "Compare an application or training record with the board’s current pathway. Treat unknown registration status as unknown.",
+        "interviewQuestions": [
+          "Who confirms registration before a technician starts at this site?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "interrupt",
+        "label": "Interruptions",
+        "summary": "Customer questions, calls and stock tasks can interrupt an open request. Ask how work is handed over when a shift or break begins.",
+        "interviewQuestions": [
+          "How are unfinished requests tracked through interruptions?"
+        ]
+      },
+      {
+        "id": "hours",
+        "label": "Schedule",
+        "summary": "A community pharmacy or hospital may operate beyond standard weekday hours. Compare the actual site and the guaranteed shift pattern.",
+        "interviewQuestions": [
+          "Which shifts and paid hours are guaranteed in the offer?"
+        ]
+      },
+      {
+        "id": "supervision",
+        "label": "Supervision",
+        "summary": "Technical tasks need a clear supervisor and review process. A trainee should know who to contact when the record is incomplete.",
+        "interviewQuestions": [
+          "Who supervises trainees and what happens if the supervising pharmacist is unavailable?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which work does the pharmacist review before the next step?"
+    ],
+    "crossTrackNote": "Customer service and careful records transfer between the roles. Registration, permitted technical work and professional review still require separate verification.",
+    "offlinePrintHint": "Write one question about the work and one about the schedule before an interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Route a stock and label-record mismatch on paper",
+    "summary": "Choose one track for a five-minute paper exercise. The real O*NET task lists provide the role context; all case identifiers and counts are simulated. No patient, medicine, prescription, label preparation or pharmacy work is involved.",
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "O*NET pharmacy aide task list",
+        "href": "https://www.onetonline.org/link/details/31-9095.00",
+        "note": "Find the inventory-record and telephone-referral tasks."
+      },
+      {
+        "label": "O*NET pharmacy technician task list",
+        "href": "https://www.onetonline.org/link/details/29-2052.00",
+        "note": "Find the stock-count and record-entry tasks. Actual duties are limited by state law and supervision."
+      }
+    ],
+    "factSummaryHeading": "Training desk card: ",
+    "factSummary": "A simulated training packet contains two empty demonstration bins, S-A and S-B. The merchandise inventory receipt says S-A has 12 demonstration cards. A shelf worksheet says S-A has 10. A separate blank technical queue card refers to S-B, while its simulated assignment sheet refers to S-A. The packet contains no patient, drug, dose or real prescription. The assigned staffing assistant may document and route a stock question to the simulated inventory lead, who receives the stock handoff. A registered technician may prepare a discrepancy note for the supervising pharmacist. The pharmacist decides what happens to the simulated queue record. Neither discrepancy has been resolved or approved.",
+    "taskA": {
+      "title": "Track A: Prepare the aide handoff",
+      "instruction": "Use the aide task list to select a relevant administrative task. Compare the S-A counts, identify the unanswered question and route it to the assigned recipient."
+    },
+    "taskB": {
+      "title": "Track B: Prepare the technician note",
+      "instruction": "Use the technician task list to select a relevant stock or record task. Compare the two identifiers and route the unresolved queue discrepancy to the pharmacist."
+    },
+    "rubricTitle": "Check the shared items and one track",
+    "rubricPassRule": "Choose one track. Meet both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Distinguish public role descriptions from the simulated packet and do not perform pharmacy work.",
+      "Common: Keep both discrepancies and the pharmacist decision open.",
+      "Track A: Compare 12 and 10 demonstration cards and route the stock handoff through the staffing assistant to the simulated inventory lead.",
+      "Track A: Identify an inventory-record or referral task in the public aide list.",
+      "Track B: Compare S-A and S-B and route the discrepancy to the pharmacist.",
+      "Track B: Identify a stock-count or record-entry task in the public technician list."
+    ],
+    "sampleAnswerALabel": "Aide handoff: ",
+    "sampleAnswerA": "O*NET lists inventory records and referring calls to the pharmacist among aide tasks. In the simulated packet, the S-A receipt reports 12 demonstration cards while the shelf worksheet reports 10, a difference of two. The packet does not establish which count is correct. The assigned staffing assistant can document and route the stock question to the simulated inventory lead; the S-A/S-B queue mismatch also remains unresolved for the pharmacist. No real inventory, medication or patient record was handled, and no decision has been approved.",
+    "sampleAnswerBLabel": "Technician note: ",
+    "sampleAnswerB": "O*NET lists stock counting and record entry among technician tasks. In the simulated packet, the blank queue card says S-B while the assignment sheet says S-A. Keep the mismatch open and submit a discrepancy note to the supervising pharmacist, who decides the queue record. The S-A receipt and shelf worksheet also disagree at 12 versus 10 demonstration cards, and neither source is confirmed. No real prescription or pharmacy task was performed; no decision has been approved."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Explore the workplace on paper",
+    "summary": "Choose one track and work with public guidance and invented administrative records. Do not use patient information, prepare medication, make a clinical recommendation or access a licensing account.",
+    "tracks": [
+      {
+        "id": "aide",
+        "title": "Build a counter handoff set",
+        "badge": "Aide",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the public O*NET aide task list. Create a source-linked map distinguishing inventory records, register work and calls referred to a pharmacist. Mark tasks whose state-specific authorization is unknown."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create an invented nonmedical merchandise inventory receipt and a separate shelf-count sheet. Use demonstration cards only; a reader must be able to identify one unmatched count without correcting it."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a customer-call routing guide using invented questions about store hours, missing merchandise and a question requiring pharmacist referral. Do not provide a medication answer."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build a shift-handoff checklist for the three public task categories. Ask a reader to locate the source task, identify an unresolved count and identify the pharmacist referral point."
+          }
+        ]
+      },
+      {
+        "id": "technician",
+        "title": "Build a training-pathway comparison",
+        "badge": "Technician",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the public O*NET technician task list and map stock counting, record entry and label-related tasks to their listed descriptions. Mark that state law and pharmacist supervision determine actual duties."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use invented demonstration-card identifiers to create a paper record comparison with one mismatch. Leave the discrepancy open for a simulated pharmacist; do not make or alter a label."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the California and Texas board pages and create a source-linked comparison of technician authorization pathways, distinct from a training course and employer assignment. Do not enter personal data or submit an application."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a supervisor-facing paper review guide linking the occupation task map, simulated mismatch and state pathway comparison. A reader must identify the pharmacist referral and trace each state condition to its board source."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use the resource that addresses your current question.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Pharmacy Aides",
+        "href": "/en/career/jobs/pharmacy-aides"
+      },
+      {
+        "label": "Pharmacy Technicians",
+        "href": "/en/career/jobs/pharmacy-technicians"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work conditions and preferences.",
+        "purposeHint": "Use when schedule and work structure matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore a different career comparison.",
+        "purposeHint": "Use when another occupation interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Save questions for an employer.",
+        "purposeHint": "Use before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the difference between a pharmacy aide and a pharmacy technician?",
+      "answer": "An aide supports assigned customer, administrative or stock work. A technician may perform state-permitted technical duties under pharmacist supervision. The specific assignment and registration requirements depend on the state and employer."
+    },
+    {
+      "id": "switch",
+      "question": "Can a pharmacy aide become a technician?",
+      "answer": "An aide can bring customer-service and record habits to technician training. First check the state board’s current route, the recognized training or certification and when registration must be active. Ask the employer about paid training and supervision."
+    },
+    {
+      "id": "pay",
+      "question": "How can I compare pay across two pharmacy offers?",
+      "answer": "Separate guaranteed base rate and hours from overtime, shift differentials and bonuses. Ask which reviewed duties lead to a new grade and how training pay changes. Avoid assuming that a position offers technician development if the training plan shows only indefinite checkout support and no supervised technical progression. Compare offers at the same city, level and period, including registration costs, benefits and commute."
+    },
+    {
+      "id": "license",
+      "question": "Does a technician certificate replace state registration?",
+      "answer": "A course certificate, national certification and a state license or registration are different. California and Texas provide different pathways. For Texas trainee work, the board requires an issued registration number with ACTIVE status before work begins; check the current board rules and individual application."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "Software can help organize a queue or flag a missing administrative field. A queue entry is not proof of a pharmacist’s verification, and a suggested response is not professional advice. Staff should follow the employer’s review process and route clinical questions to the authorized pharmacist."
+    },
+    {
+      "id": "sample",
+      "question": "What is a safe work sample for an interview?",
+      "answer": "Bring an invented administrative handoff that marks the known status, missing information and authorized recipient. Do not use real patient details or demonstrate prescription preparation. Explain why receipt is different from pharmacist review."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "tasks",
+      "title": "Occupations and national pay",
+      "links": [
+        {
+          "label": "O*NET pharmacy aides",
+          "href": "https://www.onetonline.org/link/details/31-9095.00",
+          "note": "Occupational tasks."
+        },
+        {
+          "label": "O*NET pharmacy technicians",
+          "href": "https://www.onetonline.org/link/details/29-2052.00",
+          "note": "Occupational tasks."
+        },
+        {
+          "label": "Aide wages",
+          "href": "https://www.onetonline.org/link/localwages/31-9095.00",
+          "note": "BLS May 2025 national wages."
+        },
+        {
+          "label": "Technician wages",
+          "href": "https://www.onetonline.org/link/localwages/29-2052.00",
+          "note": "BLS May 2025 national wages."
+        },
+        {
+          "label": "BLS education and training",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Typical entry and training."
+        }
+      ]
+    },
+    {
+      "id": "states",
+      "title": "State boards",
+      "links": [
+        {
+          "label": "California technician license",
+          "href": "https://www.pharmacy.ca.gov/applicants/tch.shtml",
+          "note": "State licensure routes."
+        },
+        {
+          "label": "Texas technician pathways",
+          "href": "https://www.pharmacy.texas.gov/applicants/tech-and-trainee.asp",
+          "note": "Registration pathways and active status."
+        }
+      ]
+    }
+  ]
+}

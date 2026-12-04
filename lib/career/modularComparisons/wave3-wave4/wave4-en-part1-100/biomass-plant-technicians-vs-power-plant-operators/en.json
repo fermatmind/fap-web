@@ -1,0 +1,573 @@
+{
+  "pairId": "biomass-plant-technicians-vs-power-plant-operators",
+  "locale": "en",
+  "title": "Biomass Plant Technicians vs. Power Plant Operators: How Do Plant Duties Overlap?",
+  "shortTitle": "Biomass Plant Technicians vs. Power Plant Operators",
+  "description": "Compare biomass technicians and power plant operators by work, shifts, pay and equipment credentials.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At a wood-fired generating station, a fuel delivery arrives while the control room tracks the unit's output. A biomass plant technician may inspect assigned feed-handling equipment and report the material's condition. A power plant operator monitors the generating equipment and records readings under the plant's procedures. These are two ways to contribute to a working facility, and a particular employer may combine tasks in one job. Ask which equipment, records and decisions the position actually owns.\n\nO*NET lists fuel-feed checks, equipment monitoring and maintenance among biomass technician tasks. Its power plant operator profile describes monitoring and controlling generating equipment, reading instruments and recording operating data. In a biomass facility, these functions can meet at a shift handoff; they do not establish which individual can start equipment or change controls. The plant's training, assignments and approval procedures determine that authority.\n\nFermatMind describes both profiles as Holland RCI. The shared interest code is a reason to investigate practical, organized work, not proof that the positions are identical or that a person can operate a generator safely.\n\n\nThe duties overlap: O*NET also lists operating and controlling biomass boilers and generating equipment for biomass technicians, while power plant operators can monitor fuel and auxiliary equipment. The first profile is specific to biomass facilities; the second describes a broader generating occupation. Neither title by itself assigns a particular person exclusive control of a unit or excludes them from fuel handling. Check the written scope, training and plant authorization for each offer.",
+    "roleA": {
+      "badgeTitle": "Biomass plant technician",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Biomass technician, plant technician",
+      "keywords": "Fuel handling, equipment, handoff"
+    },
+    "roleB": {
+      "badgeTitle": "Power plant operator",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Generating plant operator, power operator",
+      "keywords": "Unit monitoring, control room, operating log"
+    },
+    "interviewBoundaryTitle": "Who owns each task?",
+    "interviewBoundaryQuestions": [
+      "Which fuel-handling checks does this job perform?",
+      "Who monitors the unit and approves an operational response?"
+    ],
+    "riasecBoundaryNote": "Interest codes describe activities to explore, not equipment qualification or authorization."
+  },
+  "topology": {
+    "title": "From fuel delivery to unit status",
+    "summary": "Two related workflows meet at the shift handoff.",
+    "ariaLabel": "Biomass fuel handling and power plant operating workflows",
+    "leftZoneTitle": "Biomass plant systems",
+    "leftSteps": [
+      {
+        "title": "Receive",
+        "detail": "Identify the delivery and record assigned checks."
+      },
+      {
+        "title": "Monitor",
+        "detail": "Check assigned biomass equipment and controls when trained and authorized."
+      },
+      {
+        "title": "Report",
+        "detail": "Record and escalate an unresolved observation."
+      }
+    ],
+    "centerZoneTitle": "Shift handoff",
+    "upperBridge": {
+      "title": "Evidence",
+      "line1": "Keep time and equipment identity.",
+      "line2": "Use the plant reporting procedure."
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "The responsible lead reviews.",
+      "line2": "Assigned trained staff perform authorized work."
+    },
+    "rightZoneTitle": "Generating unit",
+    "rightSteps": [
+      {
+        "title": "Monitor",
+        "detail": "Read assigned unit and auxiliary-equipment instruments."
+      },
+      {
+        "title": "Record",
+        "detail": "Preserve readings, time and units."
+      },
+      {
+        "title": "Communicate",
+        "detail": "Escalate abnormal or unclear status."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Compare equipment, output, training and responsibility.",
+    "roleAColumn": "Biomass plant technician",
+    "roleBColumn": "Power plant operator",
+    "expandButtonLabel": "Show entry and training, working cost and credentials",
+    "collapseButtonLabel": "Hide entry and training, working cost and credentials",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main object",
+        "roleA": "Biomass fuel and plant systems, including assigned boiler or generating equipment.",
+        "roleB": "Generating equipment, unit readings and potentially fuel or auxiliary systems.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "Is the fuel-handling record complete and what does the assigned equipment check show?",
+        "roleB": "What do the instruments and control-room records show, and what needs escalation?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Deliverable",
+        "roleA": "An inspection, maintenance or feedstock record and a clear shift handoff.",
+        "roleB": "An operating log, instrument readings and unit-status handoff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Approved checklists, plant controls, gauges and work-order records, depending on assignment.",
+        "roleB": "Control systems, gauges, meters and logs for the unit and assigned auxiliary equipment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Decision boundary",
+        "roleA": "Inspect, report or perform maintenance only within training and plant authorization.",
+        "roleB": "Operate equipment only under assigned authority and procedures; escalate unresolved alarms.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Entry and training",
+        "roleA": "Employers specify relevant equipment skills and paid or unpaid training arrangements.",
+        "roleB": "BLS describes extensive on-the-job training; entry requirements depend on the position and employer.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Working cost",
+        "roleA": "Fuel handling and maintenance can involve noise, dust, weather or rotating shifts depending on the site.",
+        "roleB": "Continuous generation can require shifts, careful monitoring and rapid communication when conditions change.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Credentials",
+        "roleA": "State boiler rules can apply to specified equipment and responsibilities.",
+        "roleB": "Licensing depends on the unit, duties and state; nuclear reactor operator rules do not automatically apply to biomass equipment.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Follow the record, not a guessed cause",
+    "summary": "Imagine a technician reports a fuel conveyor observation at 10:00 and an operator notices lower indicated unit output at 10:05. These are invented observations, not a report from EIA. Their timing alone does not prove that the conveyor caused the output change. The technician would record the equipment identifier, observation and time and use the plant's reporting procedure. The operator would record the relevant unit reading, time and units, and notify the responsible control-room lead under the site's procedure.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "A responsible lead can decide whether more information is needed and which trained staff should investigate. The lead's decision and the action taken belong in the real facility's record. Neither a public annual statistic nor this invented example authorizes a reader to adjust a conveyor or generator. Other operating conditions and measurement checks may matter, so avoid declaring a fault before the site's investigation.",
+    "triggerCaveat": "The handoff is invented; its sequence does not establish cause.",
+    "rows": [
+      {
+        "stage": "Fuel handoff",
+        "roleLabel": "Biomass plant technician",
+        "tone": "roleA",
+        "verifiedFacts": "The scenario records a conveyor observation at 10:00.",
+        "openGaps": "Cause, condition and investigation findings are not supplied.",
+        "actionAndApproval": "Log the observation and notify the responsible lead."
+      },
+      {
+        "stage": "Unit handoff",
+        "roleLabel": "Power plant operator",
+        "tone": "roleB",
+        "verifiedFacts": "The scenario records a lower indicated output at 10:05.",
+        "openGaps": "No causal relationship or control instruction is established.",
+        "actionAndApproval": "Record unit reading and units; the lead approves any follow-up for authorized staff."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review before action",
+    "recoveryAcceptanceCriteria": "The lead reviews the records and any proposed follow-up; assigned trained staff act only under the plant procedure.",
+    "defenseLayerNote": "The EIA's published 2020 illustrative biomass power case describes a 50 MW wood-chip facility with fuel handling, a steam generator and a turbine. It helps map the physical system, but does not document the invented 10:00 handoff. EIA's national fuel-consumption table, used in the exercise below, is a separate annual aggregation rather than a record for this model facility or any individual shift."
+  },
+  "payAndCerts": {
+    "title": "Wages, training and state credentials",
+    "summary": "One published wage group covers both O*NET profiles.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "The May 2025 national Power Plant Operators annual wage distribution has a 10th percentile of $61,790, a 25th percentile of $79,690, a median of $102,040, a 75th percentile of $119,080 and a 90th percentile of $131,940. The span from the 25th percentile to the median alone is $22,350, showing why one midpoint cannot represent every offer. O*NET uses that same broader occupational group for the biomass technician specialty and the power plant operator profile. It does not publish two distinct distributions for these two profiles. The shared table is not evidence that their actual pay is identical, nor that a biomass-only median equals the group median.\n\nThe OEWS wage measure covers employees' straight-time gross wages. It excludes self-employed workers, overtime, shift differentials and employer benefit costs. Before comparing two positions, ask for the base rate, guaranteed hours, shift premium, overtime rules, benefit contributions and whether required training is paid. Keep salary and hourly offers on a consistent schedule; a higher hourly rate can have a different annual result if paid hours differ.\n\nFor a five-year estimate, sum the paid months in each period multiplied by that period's assumed gross monthly pay, then subtract net tuition, required fees and borrowing costs in dollars. This is a limited pretax income-minus-education-cost estimate. Compare taxes and benefits separately. A paid employer training route, an unpaid preparation course or an apprenticeship may begin earnings at different times; verify actual arrangements rather than assigning a universal path to either title.",
+    "certs": [
+      {
+        "name": "Massachusetts steam plant credentials",
+        "officialScope": "Massachusetts lists distinct fireman and steam engineer license classes for defined duties and equipment. New Jersey's boiler rules classify operating licenses and plant responsibilities. Those states are examples, not a nationwide rule for all biomass or power plant employees. A Massachusetts steam engineer credential concerns plant operation and is distinct from a professional engineering license. Ask the employer for equipment type, capacity and assigned role, then check the relevant state authority before concluding that a credential applies.",
+        "workplaceBoundary": "A steam operating credential is distinct from a professional engineering license.",
+        "verificationTips": "Check the actual equipment and duty with the state and employer.",
+        "officialLinks": [
+          {
+            "label": "Massachusetts fireman and engineer licenses",
+            "href": "https://www.mass.gov/how-to/apply-for-fireman-and-engineer-licenses"
+          }
+        ]
+      },
+      {
+        "name": "New Jersey boiler rules",
+        "officialScope": "New Jersey sets classifications for boiler and related operating licenses; applicability depends on equipment and duties.",
+        "workplaceBoundary": "A title alone does not establish the required class.",
+        "verificationTips": "Read N.J.A.C. 12:90-8.3 and 8.4 and ask the agency about the position.",
+        "officialLinks": [
+          {
+            "label": "New Jersey boiler regulations",
+            "href": "https://www.nj.gov/labor/safetyandhealth/resources-support/laws-regulations/boileract.shtml"
+          }
+        ]
+      },
+      {
+        "name": "Operator training and technology",
+        "officialScope": "BLS describes extensive on-the-job training for power plant operators. Some generating technologies have separate rules: do not transfer nuclear reactor licensing requirements to a biomass role simply because both use the word operator. An employer's equipment-specific authorization and a state license are separate questions; verify both for the actual job.",
+        "workplaceBoundary": "Nuclear reactor rules do not automatically govern biomass equipment.",
+        "verificationTips": "Ask what employer training is paid and which site authorizations are required.",
+        "officialLinks": [
+          {
+            "label": "BLS operator training",
+            "href": "https://www.bls.gov/ooh/production/power-plant-operators-distributors-and-dispatchers.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare written offers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Schedule",
+        "question": "What hours, premiums and overtime terms are guaranteed?"
+      },
+      {
+        "label": "Training",
+        "question": "Which training hours are paid and who supervises them?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who approves and performs work on the assigned equipment?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Make two desk portfolios",
+    "summary": "Use only public materials for these exercises. They are desk-based demonstrations, not a permit to enter a site, sample fuel or operate equipment. Label invented work clearly and ask a qualified instructor to critique your conclusions.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Biomass technician",
+        "badge": "Fuel and equipment",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET biomass technician task list. Make a one-page map separating feedstock monitoring, equipment checks and maintenance. Cite two original tasks and mark which responsibilities require a particular employer's authorization."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the EIA 2020 capital cost report, Case 13, for its illustrative wood-chip plant. Sketch the path from fuel handling through the steam generator to the turbine. Label at least three stages using the source and identify the sketch as an example, not a real site's operating procedure."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read New Jersey boiler regulations, N.J.A.C. 12:90-8.3 and 8.4. Make an employer question sheet identifying equipment and assigned duties to research before deciding on a credential. Cite both sections and leave the actual licensing determination open."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the O*NET task list and the Case 13 sketch to make a blank mock inspection handoff with equipment ID, observation, time, recipient and unresolved question. Check that the form records a finding rather than directing an unapproved change."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Power plant operator",
+        "badge": "Unit operations",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET power plant operator task list. Draw a one-page map of monitoring, operating records and communication. Cite two tasks and circle the actions that would depend on the employer's control-room procedures."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read EIA Case 13 and sketch the steam generator, turbine and electrical output as a system. Write three questions an operator would ask about readings, units and handoff responsibilities; do not invent instrument settings or operating values."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the BLS Occupational Outlook Handbook entry on power plant operators. Make a training timeline showing the distinction between entry preparation, employer training and any technology-specific license. Add two questions about paid hours and supervision for an actual offer."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the O*NET power plant operator tasks on instruments and operating records. Design a blank mock unit-status handoff with fields for equipment identity, time, reading, unit, open question and recipient. Check that each field supports communication, and label the form as a simulation rather than a plant procedure."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions",
+    "summary": "Use these questions to investigate an actual plant job.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Fuel records",
+        "summary": "Track material and handoff details.",
+        "interviewQuestions": [
+          "Who reviews incoming material records?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Unit readings",
+        "summary": "Record a reading with time and units.",
+        "interviewQuestions": [
+          "Who teaches the operating log?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Equipment checks",
+        "summary": "Learn checks on assigned equipment.",
+        "interviewQuestions": [
+          "What inspections are supervised?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Control room",
+        "summary": "Monitor assigned instruments.",
+        "interviewQuestions": [
+          "When can a trainee enter supervised operations?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Plant environment",
+        "summary": "Ask about noise, dust and assigned conditions.",
+        "interviewQuestions": [
+          "Which conditions apply at this site?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Shift schedule",
+        "summary": "Check nights, weekends and handoff time.",
+        "interviewQuestions": [
+          "How are shifts and premiums scheduled?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask about paid instruction and credentials.",
+        "interviewQuestions": [
+          "Who pays for required training?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Plant technology",
+        "summary": "Identify unit type and state rules.",
+        "interviewQuestions": [
+          "Which authorization is required for this unit?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews and authorizes this work?"
+    ],
+    "crossTrackNote": "An interest result does not grant equipment authorization.",
+    "offlinePrintHint": "Bring these questions to an employer conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read a national fuel table",
+    "summary": "Choose one track and spend five minutes; the plant handoff is invented.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "EIA 2024 Electric Power Annual, Table 5.5.D, PDF page 114",
+        "href": "https://www.eia.gov/electricity/annual/archive/2024/pdf/epa.pdf#page=114",
+        "note": "Read the annual rows and column headings. Units are billion Btu of fuel consumption, not electricity output."
+      }
+    ],
+    "factSummary": "This invented training handoff uses national annual sector totals. The figures cannot identify a plant shift, determine a cause or authorize equipment settings. A plant lead reviews a proposed follow-up; an assigned, trained employee performs it only if authorized under site procedures.",
+    "taskA": {
+      "title": "Track A · Prepare a fuel subtotal",
+      "instruction": "Find the 2024 annual row. Copy the Electric Utilities and Independent Power Producers values, name both columns, and add them. State the year, unit and exact scope of the subtotal. Give two reasons why this national subtotal cannot establish what happened at a particular fuel conveyor on one shift. Send your note to the invented plant lead as a request to review, not as an instruction to alter a feed rate."
+    },
+    "taskB": {
+      "title": "Track B · Compare annual totals",
+      "instruction": "Find the 2023 and 2024 annual values in Total (all sectors). Copy both values, calculate the absolute change from 2023 to 2024, and state its direction and unit. Give two missing facts that would be needed before investigating a specific plant's shift. Distinguish the lead who would approve a follow-up from the trained employee who would perform it. Do not treat the difference as measured generation or a diagnosis."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Identify EIA Table 5.5.D, the relevant year or years and billion Btu of fuel consumption.",
+      "Common: State the relevant sector scope and two limits on applying national totals to a specific shift.",
+      "Track A: Add the two specified 2024 sector values and name the invented recipient.",
+      "Track B: Calculate the annual total difference and its direction.",
+      "Track B: Distinguish approval from authorized execution."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "EIA Table 5.5.D reports 2024 Electric Utilities at 35,766 and Independent Power Producers at 104,307 billion Btu of wood and wood-waste consumption for electricity generation. Their subtotal is 140,073 billion Btu. I would send the result and its source to the plant lead as a request for review. These are national annual sector figures rather than a named plant's shift; they contain no conveyor observation or operating log. They cannot authorize a feed-rate adjustment.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "EIA Table 5.5.D reports US national all-sector wood and wood-waste consumption for electricity generation of 289,996 billion Btu in 2023 and 279,132 billion Btu in 2024. The total fell by 10,864 billion Btu. Before investigating a shift I would need that plant's time-stamped equipment observations and unit readings. The plant lead would approve a proposed follow-up; an assigned, trained employee would perform it only if authorized and under site procedure. The national aggregation does not identify a particular plant, and its annual figures do not identify a specific shift. They cannot diagnose a cause or measure generation output."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Biomass Plant Technicians",
+        "href": "/en/career/jobs/biomass-plant-technicians"
+      },
+      {
+        "label": "Power Plant Operators",
+        "href": "/en/career/jobs/power-plant-operators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which career pays more?",
+      "answer": "O*NET maps both profiles to the same broader Power Plant Operators wage distribution. Its 2025 national median is $102,040, but the source does not provide a separate biomass-only distribution or establish an individual pay gap."
+    },
+    {
+      "id": "2",
+      "question": "What is the range behind that median?",
+      "answer": "The national 10th and 90th percentiles are $61,790 and $131,940, while the 25th and 75th are $79,690 and $119,080. These are distribution points for the larger employee group, not promised wages or fixed pay by years of experience."
+    },
+    {
+      "id": "3",
+      "question": "Are overtime and shift premiums included?",
+      "answer": "The OEWS measure excludes overtime, shift differentials and employer benefit costs. Request the written base rate, expected schedule, premium terms and benefit costs before comparing offers."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare advancement and offers?",
+      "answer": "Compare roles in the same local market and at similar levels. Multiply each base hourly rate by scheduled paid hours; list premium hours, overtime assumptions, bonuses and employer benefits separately. Ask which equipment qualifications, trouble-shooting responsibilities and demonstrated skills affect job grades and raises. For a technician, find out whether training includes actual equipment checks and feedback or only copying numbers. For an operator, ask whether the position leads to supervised control-room responsibilities or is limited to transferring records. Routine logs matter, but access to supervised core work affects what you can learn."
+    },
+    {
+      "id": "5",
+      "question": "How do training costs change the choice?",
+      "answer": "Over the same five years, sum each period's paid months times gross monthly pay and subtract tuition, fees and financing costs. Compare tax and benefit effects separately. Verify whether the employer pays for training and when paid work starts; do not treat a hypothetical apprenticeship as a guaranteed offer."
+    },
+    {
+      "id": "6",
+      "question": "Does either title automatically require a state license?",
+      "answer": "No single national answer follows from either title. Massachusetts and New Jersey regulate particular steam or boiler duties and equipment; ask the employer what you would be responsible for and check the relevant state rules. Nuclear-specific authorization must not be assumed to apply to a biomass station."
+    },
+    {
+      "id": "7",
+      "question": "Can AI do the work in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings permit. An employee could use it to review an approved, non-sensitive handoff document, but that example does not establish that any particular station uses it. The output may misread units or invent a causal explanation: verify source values and keep facility information out of unapproved services. A generated response does not replace a plant procedure, lead approval or the trained operator's authority."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET biomass technicians",
+          "href": "https://www.onetonline.org/link/details/51-8013.03"
+        },
+        {
+          "label": "O*NET power plant operators",
+          "href": "https://www.onetonline.org/link/details/51-8013.00"
+        },
+        {
+          "label": "National wage table",
+          "href": "https://www.onetonline.org/link/localwages/51-8013.03"
+        },
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS operator outlook",
+          "href": "https://www.bls.gov/ooh/production/power-plant-operators-distributors-and-dispatchers.htm"
+        }
+      ]
+    },
+    {
+      "id": "plant-and-state",
+      "title": "Plant examples and state rules",
+      "links": [
+        {
+          "label": "EIA final 2024 annual report, table 5.5.D",
+          "href": "https://www.eia.gov/electricity/annual/archive/2024/pdf/epa.pdf#page=114"
+        },
+        {
+          "label": "EIA illustrative biomass case 13",
+          "href": "https://www.eia.gov/analysis/studies/powerplants/capitalcost/pdf/capital_cost_aeo2020.pdf#page=113"
+        },
+        {
+          "label": "Massachusetts fireman and engineer licenses",
+          "href": "https://www.mass.gov/how-to/apply-for-fireman-and-engineer-licenses"
+        },
+        {
+          "label": "New Jersey boiler regulations",
+          "href": "https://www.nj.gov/labor/safetyandhealth/resources-support/laws-regulations/boileract.shtml"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

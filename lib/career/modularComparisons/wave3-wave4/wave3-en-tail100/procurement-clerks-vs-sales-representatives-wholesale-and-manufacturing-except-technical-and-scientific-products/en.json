@@ -1,0 +1,514 @@
+{
+  "hero": {
+    "directAnswer": "A procurement clerk matches a purchase order to the supplier quote it cites. A wholesale sales representative checks whether that quote is still valid before responding to the buyer. When the dates or prices differ, the clerk preserves the buyer’s approved order and routes any proposed change. The sales representative finds the terms the seller can actually offer and gets approval for any exception. Choose procurement if you prefer checking a record and helping a team buy accurately. Choose wholesale sales if you are interested in earning the business, explaining revised terms and staying accountable through customer follow-up.",
+    "roleA": {
+      "badgeTitle": "Procurement Clerk",
+      "riasecLabel": "Holland CER",
+      "aliases": "Procurement Assistant, Purchasing Clerk",
+      "keywords": "Purchase orders, ERP, price discrepancy"
+    },
+    "roleB": {
+      "badgeTitle": "Wholesale Sales Representative",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Wholesale Account Representative, Inside Sales Representative",
+      "keywords": "Customer quotes, CRM, sales terms"
+    },
+    "interviewBoundaryTitle": "Ask who holds the two clocks",
+    "interviewBoundaryQuestions": [
+      "How much time goes to checking vendor documents, compared with talking to customers?",
+      "Who approves an order revision or a quote with extended terms?"
+    ],
+    "riasecBoundaryNote": "The wholesale sales role here covers nontechnical products. Holland codes describe work interests and can help you pick a responsibility to try."
+  },
+  "topology": {
+    "title": "Two teams keep separate records of the same proposed sale",
+    "summary": "The buyer’s system holds what was requested and approved. The seller’s system holds what was quoted and when.",
+    "ariaLabel": "Buyer purchase order and seller quote version",
+    "leftZoneTitle": "Buyer desk",
+    "leftSteps": [
+      {
+        "title": "Check the approved reference",
+        "detail": "Find the enterprise resource planning record, referenced quote and approval date. Match the item code, unit, quantity and freight fields."
+      },
+      {
+        "title": "Describe the conflict",
+        "detail": "Keep the supplier’s revised price beside the approved order. Identify charges that are still missing before calculating an overall difference."
+      },
+      {
+        "title": "Route the proposed revision",
+        "detail": "Send the dated quote and exception to the buyer’s approval owner. Keep the earlier approval readable until a separate decision changes the record."
+      }
+    ],
+    "centerZoneTitle": "Where terms meet",
+    "upperBridge": {
+      "title": "Price and time",
+      "line1": "A quote normally specifies a version or validity period.",
+      "line2": "Calculate the difference on like terms before explaining the change."
+    },
+    "lowerBridge": {
+      "title": "Purchase approval and quote release",
+      "line1": "The buyer and seller may have distinct owners.",
+      "line2": "Record what each party actually approved and which terms remain open."
+    },
+    "rightZoneTitle": "Seller desk",
+    "rightSteps": [
+      {
+        "title": "Recover the live quotation",
+        "detail": "Open the customer relationship management record and match the saved version to the buyer’s reference. Check validity, quantities and any commitments the team entered."
+      },
+      {
+        "title": "Identify required approvals",
+        "detail": "Confirm changes to unit price, freight or delivery with the seller’s authorized owner. A price can be ready for discussion while other terms are still open."
+      },
+      {
+        "title": "Record the customer follow-up",
+        "detail": "Explain which terms are pending and when an approved update is expected. Record the response and keep the quote status separate from any eventual order or shipment."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight ways to compare the buyer’s desk with the seller’s",
+    "summary": "Start with the artifact and review loop. Expand for pace, measures and advancement.",
+    "roleAColumn": "Procurement Clerk",
+    "roleBColumn": "Wholesale Sales Representative",
+    "expandButtonLabel": "Show 3 rows: Pace and interruptions, Measures of success, Advancement",
+    "collapseButtonLabel": "Hide 3 rows: Pace and interruptions, Measures of success, Advancement",
+    "rows": [
+      {
+        "id": "main-handoff",
+        "dimension": "Main handoff",
+        "roleA": "An exception ticket lets the buyer see which approved PO line differs from the quote and what needs review before a change.",
+        "roleB": "A dated quotation or buyer update lists the products, terms, validity and decision still needed. The next seller must know which version reached the customer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools-used-every-day",
+        "dimension": "Tools used every day",
+        "roleA": "ERP purchase-order and receiving views, a supplier inbox and a matching sheet. The original source needs to remain findable.",
+        "roleB": "CRM account and quote history, a pricing catalog and a deal approval queue. Quote records classify what was sent, discussed or approved.",
+        "defaultVisible": true
+      },
+      {
+        "id": "different-permissions",
+        "dimension": "Different permissions",
+        "roleA": "The clerk prepares and reconciles documents under assigned access. The buyer’s delegated owner handles a spending change.",
+        "roleB": "The representative can discuss product and normal sales terms within policy. A sales manager or pricing desk may own deviations or approval to reissue an offer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "a-cost-that-can-wear-on-you",
+        "dimension": "A cost that can wear on you",
+        "roleA": "Recurring small mismatches can consume an afternoon, and some require following up repeatedly with the same people. A late correction can delay receiving or payment.",
+        "roleB": "A customer may need an answer before you have price or availability clear. Forecast and commission pressure can continue after the buyer declines to proceed.",
+        "defaultVisible": true
+      },
+      {
+        "id": "evidence-for-hiring",
+        "dimension": "Evidence for hiring",
+        "roleA": "Use a sample order and two quote versions to show exactly where they differ. Highlight any missing charge and show which approval must be reopened.",
+        "roleB": "Explain a quote change on paper with a product, quantity, price and scope. Show a sales manager how you would leave the customer with a clear next action.",
+        "defaultVisible": true
+      },
+      {
+        "id": "pace-and-interruptions",
+        "dimension": "Pace and interruptions",
+        "roleA": "The buying team and receiving schedule shape how quickly the exception queue fills. Check how many follow-ups a clerk owns at once.",
+        "roleB": "External customer replies, territories, travel and month-end targets can set the calendar. Verify whether the assignment is inside, field or mixed.",
+        "defaultVisible": false
+      },
+      {
+        "id": "measures-of-success",
+        "dimension": "Measures of success",
+        "roleA": "Check whether the team tracks order turnaround, accuracy or how long exceptions stay unresolved. Ask whether you have enough access to correct a source problem.",
+        "roleB": "Ask what the company means by quota, renewal and credited revenue. A booked order, shipment and cash collection are distinct events.",
+        "defaultVisible": false
+      },
+      {
+        "id": "advancement",
+        "dimension": "Advancement",
+        "roleA": "More responsibility can come through ownership of a category queue, repeated exception analysis or training with an authorized buyer.",
+        "roleB": "A larger territory or account may add negotiation, customer retention and a longer sales cycle. Ask what training comes with more autonomy over terms.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A buyer forwards the old quote with an approved PO",
+    "summary": "The unit price has changed on the seller’s side. Both teams need a record that keeps the earlier quote and later discussion visible.",
+    "triggerLabel": "Quote age and price conflict: ",
+    "triggerBody": "The buyer’s copy cites an expired quote. The seller can see proposed new terms, with freight still open. The teams need to record two different approval decisions.",
+    "triggerCaveat": "The contract status depends on the actual terms and evidence. In this example the exercise asks for a paper handoff under its stated company policies.",
+    "rows": [
+      {
+        "stage": "Check the buyer’s copy",
+        "roleLabel": "Procurement Clerk",
+        "tone": "roleA",
+        "verifiedFacts": "The ERP shows the internal approval and the quote reference.",
+        "openGaps": "The seller’s acceptance and total freight on revised terms have not been established.",
+        "actionAndApproval": "File both versions and flag which terms must be compared before routing a change."
+      },
+      {
+        "stage": "Check the seller’s copy",
+        "roleLabel": "Wholesale Sales Representative",
+        "tone": "roleB",
+        "verifiedFacts": "CRM shows the earlier quote and a proposed new price.",
+        "openGaps": "The new quotation and delivery terms still need review.",
+        "actionAndApproval": "Acknowledge that you received the buyer’s document. Ask the pricing owner to review the terms before promising them."
+      },
+      {
+        "stage": "Capture the effect",
+        "roleLabel": "Procurement Clerk",
+        "tone": "roleA",
+        "verifiedFacts": "The quantities match and the quoted merchandise delta can be calculated on those quantities.",
+        "openGaps": "A complete landed-cost comparison needs freight and any other changed charges.",
+        "actionAndApproval": "Label the merchandise subtotal and leave the revised order pending buyer approval."
+      },
+      {
+        "stage": "Respond with an accountable next step",
+        "roleLabel": "Wholesale Sales Representative",
+        "tone": "roleB",
+        "verifiedFacts": "The representative can point to the original validity field and a dated proposed price.",
+        "openGaps": "There is no release approval visible for a revised quote.",
+        "actionAndApproval": "Tell the buyer who is reviewing the price and when to expect an update. Preserve the order acceptance status as a separate question."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Evidence that the conversation can resume tomorrow",
+    "recoveryAcceptanceCriteria": [
+      "The buyer can locate the approved order and both quote versions.",
+      "The seller can identify who has authority to release new terms.",
+      "Both copies distinguish merchandise arithmetic, missing charges and any actual acceptance."
+    ],
+    "defenseLayerNote": "One party’s internal approval cannot resolve the other party’s decision. Keep the records distinct while the parties clarify the terms."
+  },
+  "payAndCerts": {
+    "title": "Read the pay table beside the compensation plan",
+    "summary": "A one-time sales incentive and an ordinary clerk paycheck can arrive at very different points in the month.",
+    "salaryHeading": "May 2025 U.S. national annual wages",
+    "salaryBody": "The $50,470 national P25 for the published Wholesale and Manufacturing Sales Representatives, Except Technical and Scientific Products category is $110 below the $50,580 median for Procurement Clerks. May 2025 U.S. BLS OEWS reports annual P10, P25, P50, P75 and P90 of $38,040, $43,420, $50,580, $60,080 and $68,620 for Procurement Clerks (43-3061). The wholesale sales category (41-4012) reports $39,090, $50,470, $72,080, $99,640 and $137,550 in the same order. The group medians differ by $21,500. OEWS measures straight-time gross employee wages and includes commissions for covered employees. BLS excludes draws, overtime premiums and shift differentials from the wage measure. The series also excludes employer benefits and earnings from self-employment. Read the written offer to identify guaranteed base and any draw amount, recovery terms and payout timing.\n\nCompare employer, region and scope before interpreting the distribution. An inside rep with steady reorder accounts may face a different pipeline from a territory rep opening new accounts. Inside purchasing desks can vary in workload, shift interruption and independence over escalations. Ask whether the sales account book contains recurring revenue, whether credit can be shared and whether travel or home office expenses are reimbursed. Ask the procurement team how much order expediting becomes part of the work you are paid to do.\n\nCreate a three-month calendar of guaranteed take-home timing. Record sales base and draw separately, then ask whether the draw offsets future commissions. Identify when a sale is credited, commission earned and cash actually paid. Ask about returns, chargebacks, ramp targets and payout lag. For the clerk opening, record guaranteed hours, shift differential and who authorizes paid extra time. Compare reimbursement timing, benefits costs and travel costs separately on both offers.",
+    "certs": [
+      {
+        "name": "Commercial permissions and training",
+        "officialScope": "O*NET identifies purchase-order record duties for clerks and pricing, quoting and selling activities for this sales occupation. The two jobs represent different parties in an ordinary transaction.",
+        "workplaceBoundary": "Follow the employer’s delegation, permissions and policies in each system. Ask how special product categories change the duties before assuming the same rules apply to the whole territory.",
+        "verificationTips": "Ask for the quote and PO approval owners. Confirm the authority to promise freight terms, offer discounts or update an approved buyer line.",
+        "officialLinks": [
+          {
+            "label": "O*NET Procurement Clerks",
+            "href": "https://www.onetonline.org/link/summary/43-3061.00"
+          },
+          {
+            "label": "O*NET Wholesale and Manufacturing Sales Representatives, Except Technical and Scientific Products",
+            "href": "https://www.onetonline.org/link/summary/41-4012.00"
+          }
+        ]
+      },
+      {
+        "name": "Public purchasing authority examples",
+        "officialScope": "Washington RCW 39.26.090(5) requires delegated agency purchasing authorization to specify dollar or goods-and-services restrictions based on risk assessment. Texas’s Procurement Oversight and Delegation team handles solicitation review and delegation for service contracts valued above $100,000 within its published scope.",
+        "workplaceBoundary": "Under FAR 13.004 in federal simplified acquisition, a supplier quote does not form a binding contract simply because the government issues an order in response. The order is itself an offer on specified terms. These sources have different jurisdictions and scopes from a private sale.",
+        "verificationTips": "For an actual public-sector account, ask which procurement process applies, how an authorized signatory can be verified and whether the opportunity or product requires separate review.",
+        "officialLinks": [
+          {
+            "label": "Washington Legislature RCW 39.26.090",
+            "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=39.26.090"
+          },
+          {
+            "label": "Texas Comptroller Procurement Oversight and Delegation",
+            "href": "https://comptroller.texas.gov/purchasing/contracts/pod/"
+          },
+          {
+            "label": "GovInfo Federal Acquisition Regulation",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title48-vol1/xhtml/CFR-2025-title48-vol1-chap1.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check scope before you compare the pay",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Clerk role",
+        "question": "Would I own the price exception record or enter results from a buyer?"
+      },
+      {
+        "label": "Sales role",
+        "question": "Which quoted discounts can I release and how does approval affect credited sales?"
+      },
+      {
+        "label": "Cash timing",
+        "question": "How many ordinary pay dates pass between a customer order and a paid commission?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Try both sides of the commercial exchange",
+    "summary": "Look at how you handle incomplete information from other people. Pick the responsibility you want to practice again.",
+    "skillsHeading": "Work to try",
+    "skillsOptions": [
+      {
+        "id": "write-a-buyer-side-exception",
+        "track": "roleA",
+        "label": "Write a buyer-side exception",
+        "summary": "Use a redacted buyer line and a revised quote to separate approved cost, proposed cost and open charges. Add the person who owns any change.",
+        "interviewQuestions": [
+          "What does the reviewer need from me before they can decide on a changed price?"
+        ]
+      },
+      {
+        "id": "write-a-quote-follow-up",
+        "track": "roleB",
+        "label": "Write a quote follow-up",
+        "summary": "Explain an expired quote and what a buyer can rely on today. Preserve the current record and the exact condition you need the next owner to confirm.",
+        "interviewQuestions": [
+          "When can representatives send updated terms before the pricing desk responds?"
+        ]
+      },
+      {
+        "id": "trace-price-and-acceptance",
+        "track": "roleB",
+        "label": "Trace price and acceptance",
+        "summary": "Record quote version, expiry, freight and the actual approval owner separately. Keep a sales estimate apart from an accepted commitment.",
+        "interviewQuestions": [
+          "Which first-month assignment would let me follow a quote from draft to reviewed terms?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "check-queue-depth",
+        "track": "roleA",
+        "label": "Check queue depth",
+        "summary": "Ask about turnaround expectations and how receiving and accounts payable send exceptions back. Find out who covers your queue during training.",
+        "interviewQuestions": [
+          "How many exceptions remain open when the clerk changes shifts?"
+        ]
+      },
+      {
+        "id": "check-quota-and-territory",
+        "track": "roleB",
+        "label": "Check quota and territory",
+        "summary": "Ask who owns accounts, how split credit works and what happens if a return crosses payout periods.",
+        "interviewQuestions": [
+          "What does a new rep’s first territory look like before a full quota starts?"
+        ]
+      },
+      {
+        "id": "check-travel-and-payout-calendar",
+        "track": "roleB",
+        "label": "Check travel and payout dates",
+        "summary": "Compare time on account visits with paperwork and check which expenses and payout dates depend on the sales agreement.",
+        "interviewQuestions": [
+          "When are mileage and travel repaid, and when does a sale first enter the commission calculation?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      {
+        "label": "Request a record",
+        "question": "Could I see an anonymized order discrepancy or a quote update from a typical week?"
+      },
+      {
+        "label": "Find the approval path",
+        "question": "Which question would you escalate before discussing a different price?"
+      }
+    ],
+    "crossTrackNote": "Judge both activities under the same deadline. Compare your tolerance for repeatedly updating a queue with your tolerance for repeatedly following up with people outside your team.",
+    "offlinePrintHint": "Write a date and actual example beside each interview answer so you can compare the companies later."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes after the quote expires",
+    "summary": "Read for one minute, draft for three and check for one on each track. This is a private synthetic case. The public documents describe occupational scope and the separate federal quotation framework.",
+    "publicLinks": [
+      {
+        "label": "O*NET Procurement Clerks",
+        "href": "https://www.onetonline.org/link/summary/43-3061.00"
+      },
+      {
+        "label": "O*NET Wholesale and Manufacturing Sales Representatives, Except Technical and Scientific Products",
+        "href": "https://www.onetonline.org/link/summary/41-4012.00"
+      },
+      {
+        "label": "GovInfo Federal Acquisition Regulation",
+        "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title48-vol1/xhtml/CFR-2025-title48-vol1-chap1.html"
+      }
+    ],
+    "factSummary": "R64 cutoff is 15:10. Approved buyer PO 18 line 3 cites Q1 for 120 units of SKU M4 at $7.50 each. Q1 expired yesterday. The seller’s Q2 draft proposes $8.00 each. Freight on Q2 is unknown. No supplier acceptance of PO 18, approved Q2 or revised purchase approval is on record. Clerk Imani logs and retains the PO. Buyer Ada approves any changed order. Sales rep Luis sends the customer status update. Seller pricing lead Ren approves any new quote. Use only these owners and record states.",
+    "taskA": {
+      "title": "Write a buyer price-exception ticket",
+      "instruction": "Document the old and proposed merchandise subtotals and their difference. Assign the four people and hold the changed order pending relevant evidence. Include the cutoff and explain what request you would route to Ada."
+    },
+    "taskB": {
+      "title": "Write a seller status update",
+      "instruction": "Document the original and proposed merchandise subtotals and the difference, with freight open. Assign all four owners. State what Luis can communicate by the cutoff and what Ren must approve before new terms are available."
+    },
+    "rubricTitle": "Check the arithmetic and both approval sides",
+    "rubricPassRule": "Pass only when each Common item and your handoff criterion are present.",
+    "rubricItems": [
+      "Common: Cite R64, 15:10, PO 18 line 3, SKU M4, Q1 and Q2.",
+      "Common: Use $900, $960 and a $60 merchandise difference for 120 units.",
+      "Common: Keep Q1 expired, Q2 draft, freight, acceptance and approvals open.",
+      "Common: Name Imani, Ada, Luis and Ren with their documented responsibilities.",
+      "Track A: Retain the approved PO and route an actual decision request.",
+      "Track B: Draft a status that preserves both parties’ authority and avoids confirming new terms."
+    ],
+    "sampleAnswerA": "R64 buyer ticket due 15:10. PO 18 line 3 cites expired Q1 for 120 M4 at $7.50, totaling $900. Draft Q2 at $8.00 totals $960, a $60 merchandise increase. Q2 freight, supplier acceptance, Q2 release and revised buyer approval are unknown. Imani logs and keeps the approved PO. Request Ada’s review before any changed order. Luis sends customer status and Ren approves any new quote. Obtain freight and keep the change pending.",
+    "sampleAnswerB": "R64 seller status due 15:10. PO 18 line 3 references expired Q1 for 120 M4 at $7.50 or $900. Draft Q2 at $8.00 would be $960, a $60 merchandise change before freight. Freight, supplier acceptance, Ren's approval of Q2 and revised buyer approval remain open. Luis sends status and Ren approves any new quote. Imani retains and logs PO 18. Ada approves any changed order. Tell the customer that freight and Q2 approval are pending. Update only when approved terms are available.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "pairId": "procurement-clerks-vs-sales-representatives-wholesale-and-manufacturing-except-technical-and-scientific-products",
+  "locale": "en",
+  "title": "Procurement Clerk vs. Wholesale Sales Representative: What Changes When the Quote Expires?",
+  "description": "Compare the buyer’s purchase-order record with the seller’s quotation, including pay, approval boundaries and a five-minute exercise.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "tools": {
+    "title": "Choose the tool for your next decision",
+    "summary": "Pick the action that fits where you are in the search.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore whether buyer records or customer conversations hold your interest.",
+        "purposeHint": "Pick the sample you would want to revise with feedback."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Check how queue pressure, outreach and variable pay fit the week you want.",
+        "purposeHint": "Choose one condition to verify with the hiring team."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Compare related purchasing, customer service or sales jobs.",
+        "purposeHint": "Hold the kind of approval or compensation constant."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Write down the artifact, decision owner and cash date for each opening.",
+        "purposeHint": "Use the notes to ask for a concrete work sample."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Procurement Clerk",
+        "href": "/en/career/jobs/procurement-clerks"
+      },
+      {
+        "label": "Wholesale Sales Representative",
+        "href": "/en/career/jobs/sales-representatives-wholesale-and-manufacturing-except-technical-and-scientific-products"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "how-should-i-compare-procurement-clerk-and-wholesale-sales-compensation",
+      "question": "How should I compare procurement clerk and wholesale sales compensation?",
+      "answer": "Compare guaranteed base and hours first, then put commissions, draws, chargebacks and overtime on the dates they affect cash. Ask whether you would spend an ordinary day closing old-price exceptions or sending revised quote packages, and how the company connects that responsibility to pay. If the role mostly forwards records or updates CRM fields, ask for an anonymized exception or quotation and a brief shadow. Compare geography, account book, sector and level before reading the BLS percentiles as offer context."
+    },
+    {
+      "id": "what-happens-if-a-quote-is-expired-when-a-purchase-order-arrives",
+      "question": "What happens if a quote is expired when a purchase order arrives?",
+      "answer": "The seller can check the version and terms, and the buyer can check its own record and scope of approval. An expired price and a submitted PO require review of what each side actually agreed to. Ask who decides before treating a revised number as accepted."
+    },
+    {
+      "id": "which-tools-will-i-use-when-i-start",
+      "question": "Which tools will I use when I start?",
+      "answer": "Ask the procurement team which order and receiving screens drive its daily queue. Ask the sales manager how the CRM links quote versions to customer activity, approval and later order status. See which fields you would own."
+    },
+    {
+      "id": "does-this-sales-role-include-technical-products",
+      "question": "Does this sales role include technical products?",
+      "answer": "The occupational wage row used here is the published category excluding technical and scientific products. Check the actual product line and training because ads may use short, overlapping sales titles."
+    },
+    {
+      "id": "what-can-ai-help-with-in-2026",
+      "question": "What can AI help with in 2026?",
+      "answer": "It can highlight conflicting prices, collect dates from correspondence and prepare a draft update. A person checks the original quote, confirms the context and resolves the missing freight or other terms. The authorized buyer and pricing owner decide any change."
+    },
+    {
+      "id": "what-is-the-first-useful-career-sample-for-each-role",
+      "question": "What is the first useful career sample for each role?",
+      "answer": "For procurement, prepare an exception record another clerk can inherit. For sales, prepare an update the buyer can act on without mistaking a draft price for a promise. Ask reviewers what they would return for correction."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation-definitions-and-employee-pay",
+      "title": "Occupation definitions and employee pay",
+      "links": [
+        {
+          "label": "O*NET Procurement Clerks",
+          "href": "https://www.onetonline.org/link/summary/43-3061.00"
+        },
+        {
+          "label": "O*NET Wholesale and Manufacturing Sales Representatives, Except Technical and Scientific Products",
+          "href": "https://www.onetonline.org/link/summary/41-4012.00"
+        },
+        {
+          "label": "May 2025 OEWS Procurement Clerks",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=430000&measure=01&occupation=433061&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Wholesale Sales Representatives, Except Technical and Scientific Products",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=410000&measure=01&occupation=414012&year=2025"
+        },
+        {
+          "label": "BLS OEWS wage definitions and exclusions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        }
+      ]
+    },
+    {
+      "id": "procurement-authority",
+      "title": "Procurement authority",
+      "links": [
+        {
+          "label": "Washington Legislature RCW 39.26.090",
+          "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=39.26.090"
+        },
+        {
+          "label": "Texas Comptroller Procurement Oversight and Delegation",
+          "href": "https://comptroller.texas.gov/purchasing/contracts/pod/"
+        },
+        {
+          "label": "GovInfo Federal Acquisition Regulation",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title48-vol1/xhtml/CFR-2025-title48-vol1-chap1.html"
+        }
+      ]
+    }
+  ]
+}

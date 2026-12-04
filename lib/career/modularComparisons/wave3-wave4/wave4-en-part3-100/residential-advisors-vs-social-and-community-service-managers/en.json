@@ -1,0 +1,575 @@
+{
+  "pairId": "residential-advisors-vs-social-and-community-service-managers",
+  "locale": "en",
+  "title": "Residential Advisor vs. Social Service Manager: Resident Support or Program Decisions?",
+  "description": "Compare residential advisors and social and community service managers by daily work, pay, qualifications and responsibility.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "In a simulated residence, someone asks when a common-room repair will be reviewed; the shift log has no date. A separate summary lists 18 requests and follow-up records for 13. A residential advisor’s useful contribution may be a clear handoff about the resident’s question. A social and community service manager may examine what the aggregate records do and do not show. Five missing follow-up records do not establish that five people went without service.\n\nResidential advisors coordinate activities and support people living in dormitories, group homes or similar settings. Social and community service managers plan or coordinate social-service and outreach programs and may oversee staff, budgets and reporting. Neither title alone gives a person authority to approve a repair, provide a regulated service or decide funding. Ask the employer what the position owns and who can approve the next step.",
+    "roleA": {
+      "badgeTitle": "Residential Advisors",
+      "riasecLabel": "Holland SCE",
+      "aliases": "Resident advisor, residential counselor",
+      "keywords": "Residents, activities, shift log, handoffs"
+    },
+    "roleB": {
+      "badgeTitle": "Social and Community Service Managers",
+      "riasecLabel": "Holland ESC",
+      "aliases": "Program director, community services manager",
+      "keywords": "Program budget, staff supervision, outputs, outcomes"
+    },
+    "interviewBoundaryTitle": "Ask about an actual handoff",
+    "interviewBoundaryQuestions": [
+      "How does the next housing shift receive an unresolved resident question?",
+      "Which staffing, budget or program decisions may this manager approve?"
+    ],
+    "riasecBoundaryNote": "Holland SCE and ESC summarize O*NET interest dimensions. They do not measure competence, grant a credential or predict a hiring decision."
+  },
+  "topology": {
+    "title": "One request, two levels of work",
+    "summary": "A resident handoff and a program review answer different questions.",
+    "ariaLabel": "Three advisor steps and three manager steps around simulated residence records.",
+    "leftZoneTitle": "Residential advisor",
+    "leftSteps": [
+      {
+        "title": "Listen",
+        "detail": "Identify the resident’s question without filling a gap."
+      },
+      {
+        "title": "Record",
+        "detail": "Write what is known and what remains unknown."
+      },
+      {
+        "title": "Hand off",
+        "detail": "Route the question to the designated housing lead."
+      }
+    ],
+    "centerZoneTitle": "Residence records",
+    "upperBridge": {
+      "title": "Different records",
+      "line1": "Shift log",
+      "line2": "Aggregate summary"
+    },
+    "lowerBridge": {
+      "title": "Different reviews",
+      "line1": "Repair review date",
+      "line2": "Follow-up documentation"
+    },
+    "rightZoneTitle": "Social service manager",
+    "rightSteps": [
+      {
+        "title": "Define",
+        "detail": "Identify the program question and its available records."
+      },
+      {
+        "title": "Coordinate",
+        "detail": "Work with staff and resources within delegated authority."
+      },
+      {
+        "title": "Review",
+        "detail": "Distinguish an output from an outcome indicator."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the responsibility behind each title",
+    "summary": "Both roles can support residents while working at different levels.",
+    "roleAColumn": "Residential advisor",
+    "roleBColumn": "Social service manager",
+    "expandButtonLabel": "Show 3 more rows: conditions, entry and rules",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "Main work product",
+        "roleA": "A residential advisor can coordinate activities, assist residents and leave usable information for a colleague or the next shift. The duties depend on the residence, people served and employer. A handoff should tell another worker what was requested and what remains unknown. Ask who can act on a resident’s question and how unresolved issues are passed along.",
+        "roleB": "A social and community service manager plans or coordinates a program and may supervise staff, budgets and reporting. A manager can also have direct contact with people served. Ask which decisions the position owns, whether there is authority over staff or resources and what requires approval from a director. The title alone does not establish authority to deliver a regulated service.",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "People and settings",
+        "roleA": "Advisors can work with residents in dormitories, group homes and other residential settings. Population, age, schedule and support needs differ across employers. Ask about the expected contact with residents, activity coordination and availability of experienced colleagues. A close relationship with daily routines can be rewarding, but unresolved needs can carry an emotional cost. For example, UCSB describes a student resident assistant in a campus housing community, while Chesterfield County’s 2026 in-home residential counselor posting describes support for people with developmental disabilities and identifies group-home work elsewhere in its residential program. These are different settings and positions, not equivalent qualifications or a claim about every advisor.",
+        "roleB": "Managers can work in organizations serving a community or a defined group, coordinating employees, partners and leaders. The role may connect individual concerns with staff capacity or program reporting. Ask how much time is spent in direct service versus supervision, meetings and analysis, and who supports the manager when resources and demand conflict. Sacramento County’s human services program manager classification includes a major service program, staff, grants, contracts and budget work; it is an employer classification, not a guarantee of a vacancy. The assigned scope can differ from a small nonprofit program or a campus residence.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and evidence",
+        "roleA": "A shift log, residence procedures, activity information and contact lists can support a factual handoff. A log without a review date does not prove a repair was approved, completed or overdue. Ask what information a worker should record, how privacy is protected and which colleague or housing lead can clarify the next step. UCSB names documentation and referral responsibilities in its campus assistant description. Pennsylvania’s blank incident form separates an incident description from follow-up action; neither source is an actual record for the simulated residence.",
+        "roleB": "A program manager may use plans, a program budget, staff supervision materials and reporting tables. An output describes work produced or recorded; an outcome indicator concerns a result or change the program intends to assess. A request count alone does not show improvement. Ask who defines measures and checks the information before it is reported.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "Authority and review",
+        "roleA": "An advisor can identify a request and route it through the organization’s procedures. The housing lead or another authorized person may retain the decision about a repair. Ask to hear an example of an unresolved issue and how the next worker receives it. A supportive note should not invent a date or make a promise beyond the worker’s authority.",
+        "roleB": "A manager may prepare recommendations and manage delegated work, while a director retains particular budget or staffing approvals. Missing follow-up documentation is a reason to examine the records, not proof a service was missed. Ask who can authorize a review, change a program or approve resources, and what evidence is expected at that handoff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Schedule and work cost",
+        "roleA": "Residence work may involve evening, overnight or weekend coverage and interruptions tied to residents’ needs. The arrangement varies by employer and setting. Ask about paid shifts, on-call expectations, staffing levels, backup and support after a difficult interaction. A job can be a good skills match but still have a schedule that does not fit your circumstances.",
+        "roleB": "Management work can combine staff questions, deadlines, program reports and budget constraints. The role may require explaining uncertainty while balancing competing needs. Ask about paid hours, after-hours contact, supervisory support and the amount of direct service expected. A larger title does not necessarily mean authority to add staff or change a budget.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Preparation and progression",
+        "roleA": "Entry requirements depend on the setting and employer. Experience with communication, activity coordination and accurate handoffs can be relevant, but a particular vacancy may ask for education or training. Ask whether paid instruction includes supervised resident support and reviewed handoffs rather than leaving a new worker indefinitely at repetitive record entry.",
+        "roleB": "A manager vacancy may request education and experience in services, program administration or supervision. Compare the duties with your experience of staff, budgets and evaluation before assuming an automatic promotion. Ask how paid training moves from preparing routine reports to reviewed program decisions and how the employer assesses readiness for additional responsibility.",
+        "defaultVisible": false
+      },
+      {
+        "id": "rules",
+        "dimension": "Qualifications and state examples",
+        "roleA": "California CDSS describes administrator certification for specified community-care facilities; New York DOH collects qualifications for a defined adult-care administrator role. These examples do not create a universal license for every advisor. Identify the facility and assigned duties, then ask the employer and responsible agency whether a particular credential applies.",
+        "roleB": "A social service manager is not automatically a facility administrator or licensed clinician. California and New York examples address defined administrator contexts, not every program-management role. A separate regulated activity may have its own rules. Before paying for a course, confirm which qualification is required, who issues it and whether the employer treats it as required or preferred.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One residence, two different handoffs",
+    "summary": "A missing review date and missing follow-up records do not establish outcomes.",
+    "triggerLabel": "Simulated residence packet: ",
+    "triggerBody": "A resident asks when a common-room repair will be reviewed. The shift log gives no review date. A separate summary lists 18 requests, 13 with follow-up records and 5 without. In the simulation, a housing supervisor authorizes a residential advisor’s paper note and a program director authorizes a program analyst’s paper note. Each simulated supervisor reviews the respective note.",
+    "triggerCaveat": "The public forms and logic-model guide are examples, not actual records of this residence. The simulated authorization does not approve a repair or service.",
+    "rows": [
+      {
+        "stage": "Housing question",
+        "roleLabel": "Residential advisor",
+        "tone": "roleA",
+        "verifiedFacts": "The resident asks when the common-room repair will be reviewed; no date appears in the supplied log.",
+        "openGaps": "The actual review date, repair status and real decision owner are unknown.",
+        "actionAndApproval": "The simulated housing supervisor asks an advisor to prepare a paper handoff for the housing lead and program analyst. No real contact or repair is authorized."
+      },
+      {
+        "stage": "Program records",
+        "roleLabel": "Social service manager",
+        "tone": "roleB",
+        "verifiedFacts": "The simulated summary lists 18 requests and 13 follow-up records, leaving 5 without documented follow-up.",
+        "openGaps": "It does not establish whether follow-up or service occurred, or what outcome resulted.",
+        "actionAndApproval": "The simulated program director asks an analyst to prepare a paper note for the program lead and records clerk. No actual review, service or repair is authorized."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Notes ready for simulated review",
+    "recoveryAcceptanceCriteria": "The housing lead receives the unanswered date question, and the program lead receives the 18/13/5 documentation summary. Both notes preserve the unknowns without claiming service or repair.",
+    "defenseLayerNote": "A missing record is not the same as a missed service or a measured outcome."
+  },
+  "payAndCerts": {
+    "title": "Compensation, education and appointment scope",
+    "summary": "National employee estimates overlap and cannot promise an individual raise.",
+    "salaryHeading": "Different medians do not eliminate overlap",
+    "salaryBody": "The May 2025 residential-advisor 90th percentile of $61,060 exceeds the social and community service manager 10th percentile of $53,150, even though the manager median is higher. The national annual 10th, 25th, median, 75th and 90th percentiles were $29,870, $35,510, $42,240, $49,920 and $61,060 for advisors, and $53,150, $64,290, $80,390, $103,200 and $132,260 for managers. The $38,150 median difference describes two occupation groups, not a promised personal raise. OEWS covers wage-and-salary employees and excludes self-employed income, overtime premiums and employer benefit costs; these distributions do not predict an individual offer.\n\nA student residence position can compensate differently from a full-time community role. San José State’s 2025–26 student resident-advisor description lists room and board and specified hourly pay for some holiday on-call coverage; it is a historical campus example, not a national wage. Chesterfield County’s 2026 in-home residential counselor posting lists $53,309–$71,966 annually for a distinct full-time position. Sacramento County’s human services program manager classification lists $130,708.80–$158,875.92 annually for a major program and includes budget, staff, grants and contracts; it is a classification, not proof of an open vacancy. Location, scope, qualifications and compensation structure differ. Compare guaranteed cash, paid hours, housing terms and benefits; ask how supervised responsibility affects the employer’s grade and review.\n\nCompare same-city offers using expected paid hours, leave, housing terms, benefits and training costs. Ask whether paid training moves beyond repetitive entries to reviewed resident handoffs or program decisions. For an illustrative five-year comparison, suppose a degree route earns $15,000 in each of four study years and $42,000 in year five, while paying $10,000 net tuition per study year: $102,000 wages minus $40,000 tuition leaves $62,000. Suppose a paid-training route earns $40,000 each year for five years and has $2,000 in total fees: $200,000 less $2,000 leaves $198,000, or $136,000 more under these assumptions. Both examples assume no borrowing, equal living costs, no taxes or wage changes and no interest; they are not predictions. If borrowing is used, list loan proceeds separately from wages, subtract actual payments and show remaining debt.",
+    "certs": [
+      {
+        "name": "California facility administrator",
+        "officialScope": "California CDSS describes certification for administrators of defined residential facility types, with separate qualifications for each program.",
+        "workplaceBoundary": "A facility administrator certificate is not a universal credential for every residential advisor or social-service manager.",
+        "verificationTips": "Identify the facility type and appointment and verify current CDSS rules and employer requirements.",
+        "officialLinks": [
+          {
+            "label": "California administrator certification",
+            "href": "https://www.cdss.ca.gov/inforesources/cdss-programs/community-care-licensing/administrator-certification/administrator-certification-initial-procedures",
+            "note": "Defined facility administrator certifications."
+          }
+        ]
+      },
+      {
+        "name": "New York adult-care administrator",
+        "officialScope": "New York DOH publishes a qualifications statement for adult-care facility administrator appointments, including education and employment history.",
+        "workplaceBoundary": "The statement concerns that appointment and does not establish a personal administrator license for every worker in the two occupational groups.",
+        "verificationTips": "Ask the state and facility about the specific setting, duties and current appointment requirements.",
+        "officialLinks": [
+          {
+            "label": "New York DOH-5259",
+            "href": "https://www.health.ny.gov/forms/doh-5259.pdf",
+            "note": "Adult-care administrator qualifications statement."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions before choosing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Schedule",
+        "question": "What shifts, on-call time and benefits are guaranteed?"
+      },
+      {
+        "label": "Work",
+        "question": "Which resident or program decisions does this position own?"
+      },
+      {
+        "label": "Review",
+        "question": "Who can approve a repair, program change or budget decision?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and working conditions separately",
+    "summary": "A reflection checklist is not a score or a hiring prediction.",
+    "skillsHeading": "Work to explore",
+    "skillsOptions": [
+      {
+        "id": "handoff",
+        "label": "Write a factual handoff",
+        "summary": "A useful housing note records a resident’s question, the information available and the person who should receive it. It does not turn a blank date into a promise. Ask how the employer trains a new advisor to write a shift log and how colleagues protect resident information. In the simulated exercise, there is no real person and no actual contact.",
+        "interviewQuestions": [
+          "What makes a handoff usable for the next shift?"
+        ]
+      },
+      {
+        "id": "program",
+        "label": "Interpret program records",
+        "summary": "A manager may need to distinguish activity from a result. A count of requests can describe recorded work, while an outcome indicator concerns a change the program intends to assess. Missing follow-up documentation does not prove a service was missed. Ask who defines the population, period and measures, and who checks the underlying evidence.",
+        "interviewQuestions": [
+          "Who defines and verifies the program’s measures?"
+        ]
+      },
+      {
+        "id": "authority",
+        "label": "Identify the decision owner",
+        "summary": "Both tracks can identify an unresolved issue without holding authority to approve the solution. A housing lead, program director or another designated person may review a recommendation. Ask the employer for a concrete example of a decision, including who prepared the information, who approved the action and how the team learned the result.",
+        "interviewQuestions": [
+          "Who can approve a repair or a change in program resources?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "shifts",
+        "label": "Shift patterns and support",
+        "summary": "A residence may require coverage outside standard weekday hours. Ask which shifts are paid, how schedules change, whether there is on-call time and who helps when a resident’s concern remains unresolved. Check whether housing is offered and what happens to it if employment ends. The written terms matter more than an assumption based on the job title.",
+        "interviewQuestions": [
+          "What coverage and backup are provided for each shift?"
+        ]
+      },
+      {
+        "id": "workload",
+        "label": "Supervision and reporting",
+        "summary": "A manager’s week can include staff supervision, budget questions, reporting and direct service in different proportions. Ask about the expected workload, decision authority and support from leadership. A useful position description should identify the program and the resources available, not merely state that the manager is responsible for all outcomes.",
+        "interviewQuestions": [
+          "How are staff, budget and reporting responsibilities divided?"
+        ]
+      },
+      {
+        "id": "progress",
+        "label": "Education and paid growth",
+        "summary": "Compare the education and experience requested by actual vacancies with your time and finances. An advisor can build evidence of communication and handoffs, while a manager may need experience coordinating people or resources. Ask whether paid training includes review and feedback and how the employer recognizes additional responsibility. A title change is possible, but it is not automatic.",
+        "interviewQuestions": [
+          "What reviewed work supports advancement to the next grade?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does the role decide, and who approves an exception?"
+    ],
+    "crossTrackNote": "Communication and coordination can transfer, while facility and professional requirements depend on the actual role.",
+    "offlinePrintHint": "Write one question about paid hours and one about who reviews an unanswered request."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Prepare a resident handoff or program note",
+    "summary": "Choose one paper-only track and allow about five minutes. No one is contacted and no real service, report or repair is submitted.",
+    "publicLinksHeading": "Public examples: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Pennsylvania incident-report example",
+        "href": "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/licensing/bhsl-licensing/documents/Assited_Living-Reportable_Incident_Form_Effective_October_1_2016.pdf#page=1",
+        "note": "2016 form, PDF page 1: description and follow-up-action fields for a licensed setting."
+      },
+      {
+        "label": "Palm Beach County historical logic model",
+        "href": "https://discover.pbc.gov/communityservices/humanservices/PDF/EHRP%20ESG-CV2%20FY%202020%20NOFO%20Guidance.pdf#page=23",
+        "note": "FY2020 guidance, PDF and printed page 23, Exhibit B: activities, outputs, outcome statement and indicator."
+      }
+    ],
+    "factSummaryHeading": "Simulated residence packet: ",
+    "factSummary": "A resident asks when a common-room repair will be reviewed; the shift log gives no review date. A separate aggregate summary lists 18 requests, 13 with follow-up records and 5 without. It does not establish whether follow-up or service occurred. A simulated housing supervisor authorizes an advisor’s paper note; a program director authorizes an analyst’s paper note. The supervisors review them. The Pennsylvania form and county guide are public examples, not records of this residence.",
+    "taskA": {
+      "title": "Track A: Housing handoff",
+      "instruction": "Use the public incident form as a documentation example. Prepare a simulated note for the housing lead and program analyst: state the resident’s question and unknown date. Do not promise or approve a repair."
+    },
+    "taskB": {
+      "title": "Track B: Program note",
+      "instruction": "Use the county example’s distinction between outputs and outcome indicators. Prepare a simulated note for the program lead and records clerk: calculate the missing follow-up records and request review. Do not infer missed service or an outcome."
+    },
+    "rubricTitle": "Check both common items and your track",
+    "rubricPassRule": "Meet both common checks and both checks for the selected track.",
+    "rubricItems": [
+      "Common: Distinguish public examples from simulated records and include no real personal information.",
+      "Common: Address both named recipients; do not claim a repair, missed service or resident outcome.",
+      "Track A: State the common-room repair question and that no review date is recorded.",
+      "Track A: Ask the housing lead and program analyst to review the handoff without promising a repair.",
+      "Track B: State 18 requests, 13 follow-up records and 5 without follow-up records.",
+      "Track B: Ask the program lead and records clerk to review the documentation without inferring that service did not occur."
+    ],
+    "sampleAnswerALabel": "Housing handoff: ",
+    "sampleAnswerA": "The Pennsylvania form is a public example, not this residence’s record. Housing lead and program analyst: the simulated resident asks when the common-room repair will be reviewed; the shift log has no review date. Please review the question and carry the unknown date into the next handoff. This simulated note contains no real personal information, does not promise or approve a repair, and does not claim a service or outcome.",
+    "sampleAnswerBLabel": "Program note: ",
+    "sampleAnswerB": "The county guide distinguishes outputs from outcome indicators; it is not this residence’s record. Program lead and records clerk: the simulated summary lists 18 requests and 13 follow-up records, leaving 5 without a record. Please review the documentation. The gap does not prove follow-up or service was missed and is not a resident outcome. This simulated note contains no real personal information and does not claim a repair."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use these resources to compare preferences and prepare source-based questions.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Residential Advisors",
+        "href": "/en/career/jobs/residential-advisors"
+      },
+      {
+        "label": "Social and Community Service Managers",
+        "href": "/en/career/jobs/social-and-community-service-managers"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work conditions and preferences.",
+        "purposeHint": "Use when schedule and work structure matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore a different career comparison.",
+        "purposeHint": "Use when another occupation interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Save questions for an employer.",
+        "purposeHint": "Use before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "How do these roles differ?",
+      "answer": "A residential advisor can support people and coordinate activities in a residence. A social and community service manager plans or coordinates a program and may oversee staff, budgets and reporting. The actual employer determines the role and authority."
+    },
+    {
+      "id": "median",
+      "question": "Which occupation has the higher national median wage?",
+      "answer": "The May 2025 OEWS medians were $42,240 for residential advisors and $80,390 for social and community service managers, a $38,150 difference between occupational employee groups. It is not a promised individual raise."
+    },
+    {
+      "id": "overlap",
+      "question": "Do the national wage ranges overlap?",
+      "answer": "Yes. The advisor 90th percentile was $61,060, above the manager 10th percentile of $53,150. These employee wage estimates exclude overtime premiums and the value of employer benefits, and do not predict a specific offer."
+    },
+    {
+      "id": "offer",
+      "question": "How should I compare compensation and progression?",
+      "answer": "Compare guaranteed cash, paid hours and any housing or shift terms. Ask whether staff supervision, budget scope or credentials affect grade and review, and whether paid training leads to reviewed resident handoffs or program decisions rather than only repetitive entries. For an illustrative comparison, the $53,309 Chesterfield posting minimum divided by 2,080 paid hours is about $25.63 per hour; divided by a hypothetical 2,340 hours it is about $22.78. These are arithmetic examples, not its actual schedule or an overtime determination. Compare same-city, similar-level offers, benefits and training costs separately."
+    },
+    {
+      "id": "education",
+      "question": "How can I compare a degree and paid training?",
+      "answer": "Under the salary example’s assumptions, the degree route earns $102,000 over five years and pays $40,000 net tuition, leaving $62,000. The training route earns $200,000 and pays $2,000 fees, leaving $198,000, a $136,000 difference. The illustration assumes no borrowing, taxes, wage changes or unequal living costs; it is not a forecast. If borrowing is used, separate proceeds from wages, subtract actual payments and show remaining debt."
+    },
+    {
+      "id": "credentials",
+      "question": "Does either job always require a facility administrator credential?",
+      "answer": "No universal requirement follows from either title. California and New York examples address defined facility administrator roles. Identify the setting and actual duties, then verify any applicable qualification with the employer and relevant state authority."
+    },
+    {
+      "id": "records",
+      "question": "Does a missing follow-up record mean service was missed?",
+      "answer": "No. It means the supplied record does not document follow-up. It does not establish whether someone acted, a service occurred or a resident’s situation changed. An authorized reviewer needs the underlying information before drawing a conclusion."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI assist with in 2026?",
+      "answer": "Microsoft’s Copilot in Excel documentation describes summaries, trends and formulas from workbook data. In 2026, a worker could use an employer-approved tool with permitted information, but must check sources, privacy, definitions and results. It cannot establish an unknown repair date or authorize service. Do not upload private records to an unapproved tool; the vendor description does not prove availability or employer approval."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and national wages",
+      "links": [
+        {
+          "label": "O*NET residential advisors",
+          "href": "https://www.onetonline.org/link/details/39-9041.00",
+          "note": "Residential duties."
+        },
+        {
+          "label": "O*NET social service managers",
+          "href": "https://www.onetonline.org/link/details/11-9151.00",
+          "note": "Program duties."
+        },
+        {
+          "label": "Advisor wage distribution",
+          "href": "https://www.onetonline.org/link/localwages/39-9041.00",
+          "note": "May 2025 employee percentiles."
+        },
+        {
+          "label": "Manager wage distribution",
+          "href": "https://www.onetonline.org/link/localwages/11-9151.00",
+          "note": "May 2025 employee percentiles."
+        },
+        {
+          "label": "BLS social service managers",
+          "href": "https://www.bls.gov/ooh/management/social-and-community-service-managers.htm",
+          "note": "Training and work environment."
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Wage scope."
+        },
+        {
+          "label": "UCSB resident assistant role",
+          "href": "https://www.housing.ucsb.edu/current-residents/resident-assistant-job-description",
+          "note": "Campus housing example."
+        },
+        {
+          "label": "Chesterfield residential counselor posting",
+          "href": "https://www.governmentjobs.com/careers/chesterfieldco/jobs/newprint/5508906",
+          "note": "2026 in-home vacancy; a distinct full-time role."
+        },
+        {
+          "label": "Sacramento human services program manager",
+          "href": "https://www.governmentjobs.com/careers/sacramento/classspecs/16563",
+          "note": "Employer classification, not proof of a vacancy."
+        },
+        {
+          "label": "San José State resident advisor",
+          "href": "https://www.sjsu.edu/housing/docs/2025-2026-employment-opportunities/2025-2026_Resident_Advisor.pdf",
+          "note": "Historical 2025–26 campus compensation."
+        },
+        {
+          "label": "Microsoft Copilot in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel",
+          "note": "Vendor workflow description; verify AI output."
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "State appointment examples",
+      "links": [
+        {
+          "label": "California certification",
+          "href": "https://www.cdss.ca.gov/inforesources/cdss-programs/community-care-licensing/administrator-certification/administrator-certification-initial-procedures",
+          "note": "Defined facility administrators."
+        },
+        {
+          "label": "New York DOH-5259",
+          "href": "https://www.health.ny.gov/forms/doh-5259.pdf",
+          "note": "Adult-care administrator qualifications."
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "title": "Public practice references",
+      "links": [
+        {
+          "label": "Pennsylvania report example",
+          "href": "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/licensing/bhsl-licensing/documents/Assited_Living-Reportable_Incident_Form_Effective_October_1_2016.pdf#page=1",
+          "note": "2016 incident-report example, PDF p.1."
+        },
+        {
+          "label": "Palm Beach logic model",
+          "href": "https://discover.pbc.gov/communityservices/humanservices/PDF/EHRP%20ESG-CV2%20FY%202020%20NOFO%20Guidance.pdf#page=23",
+          "note": "FY2020 historical guidance, Exhibit B PDF p.23."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build a four-week support or program portfolio",
+    "summary": "Choose one track. Use the linked public examples and only invented case data. Do not contact residents, deliver services, submit reports or claim professional approval.",
+    "tracks": [
+      {
+        "id": "advisor",
+        "title": "Resident-support track",
+        "badge": "Residential advisor",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read UCSB’s public resident-assistant description at https://www.housing.ucsb.edu/current-residents/resident-assistant-job-description. Create an evidence map with two duties from the source and one question about who supervises them. Completion: identify the campus context and do not generalize it to every residence."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the Pennsylvania blank incident form at https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/licensing/bhsl-licensing/documents/Assited_Living-Reportable_Incident_Form_Effective_October_1_2016.pdf#page=1. For a simulated shared-room question with no review date, draft an anonymous description and follow-up field. Completion: keep the date unknown, include no real personal data and label the note a simulation."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a simulated resident-activity information sheet for a 30-minute reading circle in a common room; capacity, approval and attendance are unknown. Completion: identify the proposed activity and an approval question without contacting residents or claiming it occurred."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a paper shift handoff combining the unanswered review question and proposed reading circle. Completion: identify both unresolved items, route them to a simulated housing lead and preserve the previous drafts; do not promise a repair or claim attendance."
+          }
+        ]
+      },
+      {
+        "id": "manager",
+        "title": "Program-management track",
+        "badge": "Social service manager",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read Sacramento County’s public classification at https://www.governmentjobs.com/careers/sacramento/classspecs/16563. Map two program-management duties and one approval question. Completion: identify it as one county classification, not a universal role or proof of a vacancy."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "For a simulated program with 12 available staff hours, draft a paper allocation of 5 hours for resident requests and 6 for activity planning. Completion: show 11 allocated and 1 unallocated hour, name an unknown staffing constraint and seek simulated director review."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the historical county logic-model example at https://discover.pbc.gov/communityservices/humanservices/PDF/EHRP%20ESG-CV2%20FY%202020%20NOFO%20Guidance.pdf#page=23. Build a simulated table with one activity, one output and one outcome indicator for a reading circle. Completion: identify an output as a count and an outcome indicator as a possible result measure; do not claim improvement."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Combine the simulated 12-hour allocation and logic model in a one-page simulated director note. Completion: preserve the unallocated hour, distinguish the proposed indicator from an observed result and label the package unapproved. No real program or resident records are used."
+          }
+        ]
+      }
+    ]
+  }
+}

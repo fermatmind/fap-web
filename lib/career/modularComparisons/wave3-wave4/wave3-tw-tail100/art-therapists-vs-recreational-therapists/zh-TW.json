@@ -1,0 +1,630 @@
+{
+  "pairId": "art-therapists-vs-recreational-therapists",
+  "locale": "zh-TW",
+  "title": "藝術治療工作者 vs 娛樂治療師：誰要核作品用途，誰要核活動紀錄？",
+  "shortTitle": "藝術治療工作者 vs 娛樂治療師",
+  "description": "用臺灣醫院招募、學會規定及長照評鑑區分藝術治療與活動職，附履歷方向及五分鐘匿名文件練習。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "紙上有兩份資料，一份是創作紀錄，等人確認書面同意的用途；另一份是團體活動紀錄，少了出席欄。藝術治療工作者的職涯需看相關專業訓練、督導、機構授權及個別資料責任。臺灣相近的長照或社區活動職要看方案、參與及紀錄，與娛樂治療師這個國外職名的專業身分各自查證。若想帶活動，可先找機構的活動或方案職，確認是否同時受聘提供依法規範的長照服務。",
+    "roleA": {
+      "badgeTitle": "藝術治療工作者",
+      "riasecLabel": "何倫 SAI",
+      "aliases": "查藝術治療相關方案、兼任藝術治療",
+      "keywords": "專業訓練、督導、倫理、使用同意、受聘責任"
+    },
+    "roleB": {
+      "badgeTitle": "娛樂治療師",
+      "riasecLabel": "何倫 SIR",
+      "aliases": "查長照活動、社區方案、團體活動帶領",
+      "keywords": "活動規劃、出席紀錄、服務類別、機構督導"
+    },
+    "interviewBoundaryTitle": "面試分別問作品用途和活動紀錄",
+    "interviewBoundaryQuestions": [
+      "誰覆核同意可供哪種用途，哪些資料有閱覽及留存限制？",
+      "活動屬長照服務還是社區方案，交件包含哪些參與紀錄，誰確認？"
+    ],
+    "riasecBoundaryNote": "何倫碼只提示可能偏好的活動。學經歷、工作條件及職務授權仍須逐一核對。"
+  },
+  "topology": {
+    "title": "一條核同意用途，一條核活動事實",
+    "summary": "作品資料的關鍵是使用範圍，活動資料的關鍵是參與和工作確認。證據只用於原先被允許的目的。",
+    "ariaLabel": "藝術治療工作者與娛樂治療師交件對照",
+    "leftZoneTitle": "藝術治療工作者",
+    "leftSteps": [
+      {
+        "title": "分作品與授權文件",
+        "detail": "作品本身和同意用途分欄"
+      },
+      {
+        "title": "查原文範圍",
+        "detail": "查是否允許機構內用，未定留待查"
+      },
+      {
+        "title": "交計畫承辦",
+        "detail": "確認用途，再由檔案管理人更新"
+      }
+    ],
+    "centerZoneTitle": "交接證據",
+    "upperBridge": {
+      "title": "作品用途管理",
+      "line1": "可讀範圍、時間與授權依據",
+      "line2": "私密資料留在機構措施內"
+    },
+    "lowerBridge": {
+      "title": "活動方案紀錄",
+      "line1": "日期、出席和班次確認",
+      "line2": "活動事實不供療效推論"
+    },
+    "rightZoneTitle": "娛樂治療師",
+    "rightSteps": [
+      {
+        "title": "分活動和參與",
+        "detail": "保留該場活動日期與參與事實"
+      },
+      {
+        "title": "對上書面欄",
+        "detail": "出席紀錄與工作人員確認分開"
+      },
+      {
+        "title": "交活動督導",
+        "detail": "核清楚後再更新紀錄"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "看作品、活動或依法提供的服務",
+    "summary": "學會專業認證、醫院聘用與長照人員資格是不同制度。先核職缺書面工作責任，再比較可交付的紀錄。",
+    "roleAColumn": "藝術治療工作者",
+    "roleBColumn": "娛樂治療師",
+    "expandButtonLabel": "展開其餘 3 項",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "dimension": "主要交付",
+        "roleA": "在督導、機構制度與個別同意之下，整理可使用的工作紀錄、作品用途及版本；機構要求會議或報告時另依實際聘用。",
+        "roleB": "可交場次、活動目標、參與、出席和班次紀錄；可將未參與或需改期留在下一次交接。辦過活動的證據用於方案品質。",
+        "id": "row-1",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "學歷經驗分界",
+        "roleA": "臺大兒醫 2024 年兼任樣本要求國內外藝術治療碩士及兒童藝術治療經驗，安寧或重症病童經驗尤佳。學會的認證另查實習、經驗和督導。",
+        "roleB": "先分社區方案、長照機構活動職及兼任的服務類別。台南 YMCA 社福基金會路竹日照照顧服務員兼帶活動，該缺學歷經驗不拘，列照服員結訓證書或技術證；受聘提供長照服務另依規定認證與登錄。",
+        "id": "row-2",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "基本文件",
+        "roleA": "工作或作品代碼、用途同意、核閱權限、督導紀錄及更版。履歷附自編空白資料，先排除原始個人資料及機構限定檔。",
+        "roleB": "活動表、日期、參與紀錄、工作人員簽認和成果檢核。衛福部住宿式長照機構評鑑 B8 可看有關活動安排、辦理頻率和保存紀錄的要求。",
+        "id": "row-3",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "誰可承擔責任",
+        "roleA": "已入會、主辦藝術活動或已完成相關課程，各自代表不同證據。受聘可作哪些專業工作要由機構及適用法規核對。",
+        "roleB": "規劃團體活動要看實際機構分工；替機構按長照法規服務時，依身分類別和登錄責任，不能把一場活動紀錄當成照顧資格。",
+        "id": "row-4",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "開會追什麼",
+        "roleA": "查督導、可用資料的治理和跨專業的指派。遇用途不清楚先查原同意，連匿名使用也要核相應條件。",
+        "roleB": "查哪些場次有出席，誰已交接，後續場次如何修正。若紀錄有爭議，保留未核版本及會議決定。",
+        "id": "row-5",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "轉職可以帶什麼",
+        "roleA": "教育、視覺創作或社區工作能帶來材料表達及協作，走專業職仍要補對應訓練與實習。藝術治療職場的資訊責任先看雇主。",
+        "roleB": "社區或活動企劃能帶流程、協作及出席統計。打算在長照機構受聘做法定服務時再查負責身分，找雇主核所需證明。",
+        "id": "row-6",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "勸退條件",
+        "roleA": "需要固定收入時，先算兼任、督導、準備、行政和未付的時段；問工作紀錄誰覆核。無法接受嚴格保密及跨專業協調，要先看真實職缺。",
+        "roleB": "可能同時接排程、班次替代、搬移一般活動用品及補紀錄。若希望只帶活動，先問其他照顧責任及週末、交通和備課的給付。",
+        "id": "row-7",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "作品與資料界線",
+        "roleA": "以完全自編的用途矩陣展示如何保留待確認及阻止外用，不拿真實作品、病歷、照片或可辨識資訊求職。",
+        "roleB": "以自編活動出席與待補資料範本展示交接，統計欄可分析紀錄完整率，勿把場次出席當療效。",
+        "id": "row-8",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "作品使用範圍還沒核，活動紀錄有兩欄待補",
+    "summary": "紙面模擬，兩冊分母各自計算，沒有個案或實際作品。",
+    "triggerLabel": "十二月七日十四時，資料交到督導會議：",
+    "triggerBody": "W5 五筆，三筆有書面同意供機構內部匿名整理、一筆同意用途待確認、一筆沒有書面同意。G8 八筆，六筆參與紀錄齊備、一筆缺出席、一筆缺工作人員確認。保留原件及 v1，v2 未核。",
+    "triggerCaveat": "代號、筆數及權責均為這個模擬的工作分派。",
+    "rows": [
+      {
+        "stage": "作品用途",
+        "roleLabel": "藝術治療工作者",
+        "verifiedFacts": "五筆中三筆有內部匿名整理的書面同意。",
+        "openGaps": "一筆用途待釐清、一筆未見書面同意。",
+        "actionAndApproval": "計畫承辦覆核，再交檔案管理人更新。",
+        "tone": "roleA"
+      },
+      {
+        "stage": "活動紀錄",
+        "roleLabel": "娛樂治療師",
+        "verifiedFacts": "八筆中六筆活動參與紀錄齊備。",
+        "openGaps": "一缺出席、一缺工作人員確認。",
+        "actionAndApproval": "交活動督導確認，班次紀錄人更新。",
+        "tone": "roleB"
+      },
+      {
+        "stage": "保留版本",
+        "roleLabel": "文件承辦",
+        "verifiedFacts": "原件與 v1 仍可查。",
+        "openGaps": "v2 未核，不填已准許或已補登。",
+        "actionAndApproval": "記載改版依據，兩套文件各自保管。",
+        "tone": "roleA"
+      }
+    ],
+    "recoveryAcceptanceTitle": "兩份文件何時可以改成已確認？",
+    "recoveryAcceptanceCriteria": "A 有相符用途和書面同意，經計畫承辦覆核。B 補實際出席及簽認，由活動督導覆核。共同留版本、資料依據及時間。",
+    "defenseLayerNote": "內部匿名整理不代表可公開，活動出席也不表示接受任何治療或證明成效。"
+  },
+  "payAndCerts": {
+    "title": "臺灣兩種工作先查聘用型態",
+    "summary": "學會認證、長照人員登錄及市場聘用名稱不等同，各自核待遇與責任。",
+    "salaryHeading": "薪資表沒有兩個精確職稱的可比數字",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3、表 18 醫療保健及社會工作服務業、表 19 藝術、娛樂及休閒服務業都未單列藝術治療工作者或娛樂治療師。表 18 社會工作服務業的社會工作助理人員，114 年 7 月平均經常性薪資新臺幣 37,807 元，113 年全年均在職者平均薪資所得 50.7 萬元，僅用來理解不同職類統計口徑。藝術治療工作者與娛樂治療師待遇都不由這一列、職能治療師列或美國資料換算。臺大兒醫單一歷史時薪也不能和相鄰廣組相減。\n\n藝術相關工作要先分正職、機構兼任時薪或專案服務；若採委託，服務費先拆保證場次與取消條款。臺大兒醫 2024 年公告的每小時 270 元、預計每週約 24 小時，只是該院當期兼任條件。活動職另分月聘、排班、專案及長照服務角色。問備課、交通、書面紀錄和需要的督導時間是否計薪或報支。\n\n同地區同級用保證年額及實際總工時比較，夜間或假日活動津貼另列，將轉場和取消的風險列清楚。若有獨立案件責任、帶督導的工作或活動督導職，拿聘任書核保證案量、職等和實際權責，再決定要談哪格待遇。",
+    "certs": [
+      {
+        "name": "台灣藝術治療學會專業認證會員",
+        "officialScope": "學會依會員類別、入會審查、倫理聲明、實習及督導等資料審核；不同申請路徑按學會規則送件。",
+        "workplaceBoundary": "屬民間專業認證。醫療資格與機構任用須各查適用法規及聘用，不可用證書代替另一職類的法定資格或機構授權。",
+        "verificationTips": "查學會的入會及更新條件，再找雇主的學位、經驗、督導與權責條件。",
+        "officialLinks": [
+          {
+            "label": "台灣藝術治療學會｜專業認證會員審查細則",
+            "href": "https://www.arttherapy.org.tw/posts/tw/review__rule/"
+          },
+          {
+            "label": "台灣藝術治療學會｜會員類別與資格",
+            "href": "https://www.arttherapy.org.tw/post/post/data/arttherapy/tw/mamber_benefits/"
+          },
+          {
+            "label": "台灣藝術治療學會｜表格下載",
+            "href": "https://www.arttherapy.org.tw/datagrid/tw/member_download/",
+            "note": "定位專業會員的入會或換證倫理聲明。"
+          },
+          {
+            "label": "臺大兒醫｜兼任兒童藝術治療歷史徵才",
+            "href": "https://www.ntuh.gov.tw/ckfinder_file/ntuh/files/20240314%E5%85%92%E7%AB%A5%E9%86%AB%E9%99%A2_%E5%85%BC%E4%BB%BB%E5%85%92%E7%AB%A5%E8%97%9D%E8%A1%93%E6%B2%BB%E7%99%82%E5%B8%AB%281%29.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "name": "長照人員認證及服務單位登錄",
+        "officialScope": "長期照顧服務人員訓練認證繼續教育及登錄辦法依類別規定資格及訓練。有法定長照身分者經主管機關認證，由進用單位在提供服務前申請登錄。",
+        "workplaceBoundary": "活動和出席紀錄用於機構服務品質，活動工作描述不表示具有同名娛樂治療執業資格。",
+        "verificationTips": "先問實際服務是哪一類；若屬具認證與登錄的職缺，向所在地主管機關和聘用單位核適用文件。",
+        "officialLinks": [
+          {
+            "label": "長期照顧服務人員訓練認證繼續教育及登錄辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070045"
+          },
+          {
+            "label": "基隆市衛生局｜長照人員認證申請核對表",
+            "href": "https://www.klchb.klcg.gov.tw/wSite/public/Attachment/01205/f1755137211568.pdf#page=2",
+            "note": "可見不同長照身分各有資料欄。實際送件依現行規定。"
+          },
+          {
+            "label": "衛福部｜114 年度住宿式長照機構評鑑基準",
+            "href": "https://www.mohw.gov.tw/dl-92894-a01e10e4-76d6-442a-88e1-1eefcd827d89.html#page=82",
+            "note": "定位個別、團體、社區活動及相應紀錄。"
+          },
+          {
+            "label": "台灣就業通｜YMCA 社福基金會日照求才",
+            "href": "https://job.taiwanjobs.gov.tw/internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=100472",
+            "note": "定位高雄路竹社區長照機構的照顧服務員。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿到聘用條件後逐項比",
+    "interviewChecklistQuestions": [
+      {
+        "label": "計酬",
+        "question": "固定月薪、兼任時薪或活動場次，最低保證多少？"
+      },
+      {
+        "label": "工作時間",
+        "question": "督導、備課、交件、交通、取消和臨時更班分別怎麼算？"
+      },
+      {
+        "label": "職等",
+        "question": "可獨立交紀錄或獲任活動督導，職等和權限是否有書面資訊？"
+      },
+      {
+        "label": "證明",
+        "question": "學會專業材料、機構職缺條件或法定長照文件，哪一類到職前要先完成？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "用自己的工作條件挑一軌",
+    "summary": "先問可否讀取工作紀錄、如何被督導及機構真正聘來做什麼，再看專業訓練和團體工作哪一條合理。",
+    "skillsHeading": "技能｜想負責的成果",
+    "conditionsHeading": "條件｜想維持的安排",
+    "skillsOptions": [
+      {
+        "id": "item-1",
+        "track": "roleA",
+        "label": "重視用途和資料保管",
+        "summary": "可以把匿名、內部使用與公開同意分開。",
+        "interviewQuestions": [
+          "誰核原始同意？"
+        ]
+      },
+      {
+        "id": "item-2",
+        "track": "roleA",
+        "label": "願跟督導整理文件",
+        "summary": "願留日期、受權及修訂紀錄。",
+        "interviewQuestions": [
+          "會議與督導時間如何安排？"
+        ]
+      },
+      {
+        "id": "item-3",
+        "track": "roleB",
+        "label": "樂意保留場次和出席",
+        "summary": "能查漏填而不編造出席。",
+        "interviewQuestions": [
+          "活動督導確認哪份欄位？"
+        ]
+      },
+      {
+        "id": "item-4",
+        "track": "roleB",
+        "label": "願依不同方案協作",
+        "summary": "可留活動目的、參與限制與後續建議。",
+        "interviewQuestions": [
+          "活動改期時由誰處理？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "item-1",
+        "track": "roleA",
+        "label": "可承受兼任或專案",
+        "summary": "先查案量、督導及準備時間是否有給付。",
+        "interviewQuestions": [
+          "有固定時數或臨時更班嗎？"
+        ]
+      },
+      {
+        "id": "item-2",
+        "track": "roleB",
+        "label": "願意核對長照身分",
+        "summary": "活動職和法定服務角色可由不同人承擔。",
+        "interviewQuestions": [
+          "是活動助理還是要登錄的人員？"
+        ]
+      },
+      {
+        "id": "item-3",
+        "track": "roleB",
+        "label": "願配合機構班表",
+        "summary": "先問週末、補班、會議及改期頻率。",
+        "interviewQuestions": [
+          "排班和非帶領時段怎麼算？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "誰覆核同意可供哪種用途，哪些資料有閱覽及留存限制？",
+      "活動屬長照服務還是社區方案，交件包含哪些參與紀錄，誰確認？"
+    ],
+    "crossTrackNote": "希望兼顧創作與團體工作，可先查社區活動、機構方案助理與專業訓練方案，其任務、學經歷與同意文件各核。",
+    "offlinePrintHint": "紙上各選一項技能和條件，拿實際職缺確認。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜五筆作品用途、八筆團體活動紀錄",
+    "summary": "選一軌。學會《執業與倫理準則》及衛福部評鑑 B8 都可匿名讀。離線用以下紙面案，書面同意依自編卡，不用真實姓名、作品或照護資料。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開工作材料：",
+    "publicLinks": [
+      {
+        "label": "台灣藝術治療學會｜執業與倫理準則",
+        "href": "https://www.arttherapy.org.tw/mw/cufiles/files/%E5%9F%B7%E6%A5%AD%E8%88%87%E5%80%AB%E7%90%86%E6%BA%96%E5%89%87.pdf#page=5",
+        "note": "PDF 第五頁第 3.2.2 至 3.2.3 節，資料使用及公開作品須另核書面分項授權。會員倫理聲明用於會籍審查。"
+      },
+      {
+        "label": "衛福部｜114 年度住宿式長照機構評鑑基準",
+        "href": "https://www.mohw.gov.tw/dl-92894-a01e10e4-76d6-442a-88e1-1eefcd827d89.html#page=82",
+        "note": "定位個別、團體、社區活動及相應紀錄。"
+      }
+    ],
+    "factSummaryHeading": "離線資料：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：十二月七日十四時，W5 五筆：三筆有書面同意供機構內部匿名整理、一筆用途待查、一筆缺書面同意。G8 八筆：六筆活動參與紀錄齊、一筆缺出席、一筆缺工作人員確認。保留原件及 v1，v2 未核。"
+      },
+      {
+        "text": "A 軌卡：讀倫理準則的個案作品段，內用條件依本題自編書面同意卡，離線表列作品代號、同意有無、用途、證據及是否可用。算有內部匿名整理同意比，說明未定要查原文、缺件不能先用。交計畫承辦核，檔案管理人更新。"
+      },
+      {
+        "text": "B 軌卡：找評鑑 B8 活動頻率和保存紀錄。離線表列場次、實際出席、工作確認及待補人。算參與紀錄完整比，兩缺口分開，不推效果。交活動督導核，班次紀錄人更新。"
+      }
+    ],
+    "taskA": {
+      "title": "A 軌｜機構內部使用清單",
+      "instruction": "列時點、兩冊代號和各狀態、原件及版本。算 W5 內部匿名整理同意比，列兩缺口、限制和誰核或更版。"
+    },
+    "taskB": {
+      "title": "B 軌｜活動紀錄補登表",
+      "instruction": "列時點、兩冊代號和各狀態、原件及版本。算 G8 完整比，分缺出席與缺簽認、只就活動事實解讀，記核與更新人。"
+    },
+    "rubricTitle": "展開評分與雙軌樣答",
+    "rubricHeading": "各軌四個核對點",
+    "rubricPassRule": "所選軌道同時符合共用兩點及該軌兩點即可。",
+    "rubricItems": [
+      "共用：十二月七日十四時；W5 五筆三內用、一待查用途、一缺同意；G8 八筆六齊、一缺出席、一缺確認。",
+      "共用：留原件及 v1，v2 未核。",
+      "A軌：3÷5＝60%；待查用途或缺同意分開，三筆只能依同意內部匿名整理，不能公開。",
+      "A軌：計畫承辦核，檔案管理人更新。",
+      "B軌：6÷8＝75%；一缺出席、一缺簽認；不寫治療成效。",
+      "B軌：活動督導核，班次紀錄人更新。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "十二月七日十四時，W5 五筆：三書面同意供內部匿名整理、一用途待查、一缺書面同意。G8 八筆六件參與紀錄齊、一缺出席、一缺工作確認。留原件及 v1、v2 未核。3÷5＝60%，三筆照同意只供內用。未定查同意原文，缺件先不使用。計畫承辦核，檔案管理人更新。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "十二月七日十四時，W5 五筆三有書面同意供內部匿名整理、一用途待查、一缺書面同意；G8 八筆、六件參與紀錄齊、一缺出席、一缺工作確認。原件及 v1 留，v2 未核。6÷8＝75%；一筆追出席、一筆追工作簽認，只記活動事實。活動督導核，班次紀錄人更新。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週做資料責任或活動紀錄作品",
+    "summary": "把可匿名查的資格、倫理與活動原件轉成自編文件。任何真實病歷、個資、作品或參與名單都不做素材。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "藝術治療工作者",
+        "badge": "藝術治療工作者",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交聘用與認證卡。看臺大兒醫徵求條件、學會認證細則；離線列相關碩士、兒童工作經驗、機構聘用、督導與學會認證五欄。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交用途矩陣。讀學會《執業與倫理準則》PDF 第五頁第 3.2.2 至 3.2.3 節，另造四筆文件對照同意範圍、是否公開、證據、覆核與版次。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交用途更正備忘。另一組六筆假資料刻意分內部整理、公開同意、用途不明與撤回通知。逐筆附書面依據或缺件原因；由同伴找出應停止列入的檔案。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交小型作品集的資料索引。只放自編資料、用途計數及覆核前後版；讓同行指出在哪一欄可回讀用途及限制。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "娛樂治療師",
+        "badge": "娛樂治療師",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交活動職分類卡。依衛福部評鑑 B8 列個別、團體及社區活動，以及至少每月一次團體或社區活動並留紀錄的機構評核要求。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交某週三場公開活動的合成紀錄清冊。按評鑑 B8 的活動事實與紀錄觀念，另造場次及缺兩份附件的情境，讓同伴查每場的證據、版本、下一手。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交一頁服務身分核對。用長照人員規則把人員類別、認證證明、進用單位及提供服務前登錄分成四欄。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交活動紀錄卷與缺口分析。讓同伴只看交件能重算完整比並指出兩個待補人；紀錄限制說明活動事實和使用範圍。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "把選擇落到下一步",
+    "summary": "完成一張自編文件後，記下願意補的學經歷和可接受的聘用型態，再開合適工具。",
+    "cards": [
+      {
+        "id": "compare",
+        "href": "/zh-TW/career/compare",
+        "meta": "換職業",
+        "badge": "比較兩職",
+        "tone": "roleA",
+        "title": "比較活動與專業服務",
+        "description": "增加社區方案、照顧服務或藝術相關工作比較。",
+        "purposeHint": "增加社區方案、照顧服務或藝術相關工作比較。",
+        "ctaLabel": "前往職業對比"
+      },
+      {
+        "id": "worksheet",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet",
+        "meta": "留證據",
+        "badge": "探索工作表",
+        "tone": "neutral",
+        "title": "留下資格和班表問題",
+        "description": "把督導、資料責任與出席紀錄寫成面試欄。",
+        "purposeHint": "把督導、資料責任與出席紀錄寫成面試欄。",
+        "ctaLabel": "填探索工作表"
+      },
+      {
+        "id": "holland",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "meta": "看興趣",
+        "badge": "何倫 60 題",
+        "tone": "accent",
+        "title": "看看偏愛哪類工作",
+        "description": "用何倫 60 題想想創作、組織活動與查紀錄。",
+        "purposeHint": "用何倫 60 題想想創作、組織活動與查紀錄。",
+        "ctaLabel": "開始何倫 60 題"
+      },
+      {
+        "id": "career94",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "meta": "看條件",
+        "badge": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "盤點兼任和方案工時",
+        "description": "把督導、備課和排班放進長期工作條件。",
+        "purposeHint": "把督導、備課和排班放進長期工作條件。",
+        "ctaLabel": "前往職業測試"
+      }
+    ],
+    "profileLinksLabel": "分別查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "藝術治療工作者",
+        "href": "/zh-TW/career/jobs/art-therapists"
+      },
+      {
+        "label": "娛樂治療師",
+        "href": "/zh-TW/career/jobs/recreational-therapists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "喜歡與人創作可以直接選藝術治療工作嗎？",
+      "answer": "先看願不願意補專業訓練、機構督導及資料責任。偏好規劃團體參與和活動行政，可以先看社區或長照活動職。"
+    },
+    {
+      "id": "entry",
+      "question": "學會藝術治療認證和長照認證怎麼分？",
+      "answer": "台灣藝術治療學會按專業標準審查會員，會員身分不等同法定醫事執業資格。法定長照服務看長期照顧服務人員訓練認證繼續教育及登錄辦法的身分類別，受聘單位依法辦理登錄。"
+    },
+    {
+      "id": "authority",
+      "question": "有出席紀錄或作品就能當療效資料嗎？",
+      "answer": "活動紀錄只能支持參與事實；創作資料先看書面同意用途。公開、匿名整理和文件存查依各該範圍，不替受聘專業者作結論。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "兼任藝術工作和長照活動怎麼比待遇？",
+      "answer": "從聘用書拆固定月給、兼任時薪、保證場次與取消規則。承擔受督導的紀錄責任、活動督導或具備法定服務資格是否列入職等或調薪，須按機構分工核。遇只整理材料或抄出席名單的缺，問能否負責用途清冊或團體活動交件。同城同級折保證年額、督導、備課、交通及實際工時。"
+    },
+    {
+      "id": "workday",
+      "question": "活動職會提供個別治療嗎？",
+      "answer": "先看實際聘用及分工。安排活動、留參與文件和督導，不會取得個別治療的權責；不同機構聘任和服務範圍各查。"
+    },
+    {
+      "id": "transition",
+      "question": "從社區藝術活動出發，可以如何做職涯準備？",
+      "answer": "整理活動寫作及團體協作的自編作品。欲進藝術治療相關職，查看學位、實習與督導；想做長照服務，先核職缺需要哪一類認證及登錄。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年可用工具自動核同意和活動紀錄嗎？",
+      "answer": "COUNTIFS 可依代碼統計缺欄，授權與確認都要回原件核閱。只使用匿名或自編資料練工具，機構資料及使用同意按原規則保護。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "職類別薪資調查",
+      "links": [
+        {
+          "label": "勞動部發布及調查定義",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "表 3｜全行業職類",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "表 18｜社會工作服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=167"
+        },
+        {
+          "label": "表 19｜藝術、娛樂及休閒服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=168"
+        }
+      ]
+    },
+    {
+      "id": "art",
+      "title": "學會倫理與醫院用人",
+      "links": [
+        {
+          "label": "台灣藝術治療學會｜專業認證會員審查細則",
+          "href": "https://www.arttherapy.org.tw/posts/tw/review__rule/"
+        },
+        {
+          "label": "台灣藝術治療學會｜會員類別與資格",
+          "href": "https://www.arttherapy.org.tw/post/post/data/arttherapy/tw/mamber_benefits/"
+        },
+        {
+          "label": "台灣藝術治療學會｜表格下載",
+          "href": "https://www.arttherapy.org.tw/datagrid/tw/member_download/",
+          "note": "入會／換證聲明是申請人承諾遵守專業倫理。作品展示等用途請另外查《執業與倫理準則》。"
+        },
+        {
+          "label": "臺大兒醫｜兼任兒童藝術治療歷史徵才",
+          "href": "https://www.ntuh.gov.tw/ckfinder_file/ntuh/files/20240314%E5%85%92%E7%AB%A5%E9%86%AB%E9%99%A2_%E5%85%BC%E4%BB%BB%E5%85%92%E7%AB%A5%E8%97%9D%E8%A1%93%E6%B2%BB%E7%99%82%E5%B8%AB%281%29.pdf#page=1"
+        },
+        {
+          "label": "台灣藝術治療學會｜執業與倫理準則",
+          "href": "https://www.arttherapy.org.tw/mw/cufiles/files/%E5%9F%B7%E6%A5%AD%E8%88%87%E5%80%AB%E7%90%86%E6%BA%96%E5%89%87.pdf#page=5",
+          "note": "PDF 第五頁第 3.2.2 至 3.2.3 節，資料使用及公開作品須另核書面分項授權。會員倫理聲明用於會籍審查。"
+        }
+      ]
+    },
+    {
+      "id": "care",
+      "title": "長照認證、登錄及機構工作材料",
+      "links": [
+        {
+          "label": "長期照顧服務人員訓練認證繼續教育及登錄辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070045",
+          "note": "第 2 條及附件一資格、第 8–9 條申請及核發認證及第 23 條服務前申請登錄。"
+        },
+        {
+          "label": "基隆市衛生局｜長照人員認證申請核對表",
+          "href": "https://www.klchb.klcg.gov.tw/wSite/public/Attachment/01205/f1755137211568.pdf#page=2",
+          "note": "可見不同長照身分各有資料欄。實際送件依現行規定。"
+        },
+        {
+          "label": "衛福部｜114 年度住宿式長照機構評鑑基準",
+          "href": "https://www.mohw.gov.tw/dl-92894-a01e10e4-76d6-442a-88e1-1eefcd827d89.html#page=82",
+          "note": "PDF 第 82 頁，B8「服務對象團體或社區活動辦理」。"
+        },
+        {
+          "label": "台灣就業通｜YMCA 社福基金會日照求才",
+          "href": "https://job.taiwanjobs.gov.tw/internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=100472",
+          "note": "定位高雄路竹社區長照機構的照顧服務員。"
+        },
+        {
+          "label": "Microsoft｜COUNTIFS 函數",
+          "href": "https://support.microsoft.com/zh-tw/office/countifs-%E5%87%BD%E6%95%B8-dda3dc6e-f74e-4aee-88bc-aa8c2a866842"
+        }
+      ]
+    }
+  ]
+}

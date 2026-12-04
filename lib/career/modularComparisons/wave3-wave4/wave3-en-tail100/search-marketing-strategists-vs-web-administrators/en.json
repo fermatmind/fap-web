@@ -1,0 +1,539 @@
+{
+  "hero": {
+    "directAnswer": "A search marketing strategist writes an impact brief when visitors who searched for a class schedule report that they could not read the landing page. A web administrator maintains the availability incident and release record so the service owner can judge whether recovery has been verified. The strategist compares what people wanted with the portion of the audience observed in a defined time window. The administrator checks which environments were observed, what the record still lacks and who can clear the status. Choose search marketing if you want to investigate discovery and audience outcomes. Choose web administration if you want to maintain service records and coordinate evidence across people who own availability, content and approvals.",
+    "roleA": {
+      "badgeTitle": "Search Marketing Strategist",
+      "riasecLabel": "Holland ECI",
+      "aliases": "SEO Strategist, Search Marketing Analyst",
+      "keywords": "Query intent, landing page, impact brief"
+    },
+    "roleB": {
+      "badgeTitle": "Web Administrator",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Website Administrator, Web Operations Administrator",
+      "keywords": "Availability record, incident ticket, release approval"
+    },
+    "interviewBoundaryTitle": "Ask what would land on your desk first",
+    "interviewBoundaryQuestions": [
+      "Would I own the audience-impact brief or coordinate the service record when a page is unavailable?",
+      "Who verifies recovery, and who can communicate a final status?"
+    ],
+    "riasecBoundaryNote": "Holland interests help you choose an activity to sample. Ask the employer how it divides reporting, verification and approval."
+  },
+  "topology": {
+    "title": "The discovery report and the service record meet at the same page",
+    "summary": "People may still want the information while a particular audience has trouble reaching it. Keep the audience and service observations traceable.",
+    "ariaLabel": "Search impact and availability paper handoff",
+    "leftZoneTitle": "Search impact",
+    "leftSteps": [
+      {
+        "title": "Identify the job the visitor came to do",
+        "detail": "Group the relevant queries by purpose and pair them with the page that should meet that purpose. Keep the phrasing with the evidence window and audience."
+      },
+      {
+        "title": "Compare like observations",
+        "detail": "Read aggregate figures against the reported experience. A small mobile group and every visitor on the page have different denominators. Record which interval and group each figure describes."
+      },
+      {
+        "title": "Write the audience note",
+        "detail": "Identify the affected slice, keep the impact bounded and state the unmet user task. Pass an evidence request to the incident owner before inferring why a search metric moved."
+      }
+    ],
+    "centerZoneTitle": "Information worth sharing",
+    "upperBridge": {
+      "title": "Same page, different records",
+      "line1": "The marketing brief records who sought the schedule.",
+      "line2": "The incident ticket records where people were observed having trouble reading it."
+    },
+    "lowerBridge": {
+      "title": "Two decisions after the report",
+      "line1": "A sample can justify continued review before cause is known.",
+      "line2": "The status owner clears statements about current availability after reviewing the evidence."
+    },
+    "rightZoneTitle": "Availability record",
+    "rightSteps": [
+      {
+        "title": "Recover the incident timeline",
+        "detail": "List the approved release or content reference and the time of each reported observation. Distinguish as-reported behavior from a verified service condition."
+      },
+      {
+        "title": "Identify what has and has not been verified",
+        "detail": "Compare contact-center, desktop and mobile notes as separate observations. Preserve any missing follow-up evidence and avoid marking the case resolved based on one readable copy."
+      },
+      {
+        "title": "Route the release status",
+        "detail": "Give the owner a clear record of the case, still-open checks and approved audience language. Archive the status revision that actually went out."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences on a troubled landing page",
+    "summary": "The first five focus on the output, tools and ownership. Expand for availability demands, employers and team scope and training and entry.",
+    "roleAColumn": "Search Marketing Strategist",
+    "roleBColumn": "Web Administrator",
+    "expandButtonLabel": "Show 3 rows: Availability demands, Employers and team scope, Training and entry",
+    "collapseButtonLabel": "Hide 3 rows: Availability demands, Employers and team scope, Training and entry",
+    "rows": [
+      {
+        "id": "main-handoff",
+        "dimension": "Main handoff",
+        "roleA": "A search audience impact brief shows the query intent, landing page, evidence window and sizes of the observations. It leaves the cause open where evidence is incomplete.",
+        "roleB": "An incident record ties availability reports to the version and time in question. The record names the evidence owner and the person who can clear a public status.",
+        "defaultVisible": true
+      },
+      {
+        "id": "frontline-tools",
+        "dimension": "Frontline tools",
+        "roleA": "Spreadsheets, query and landing-page reporting tools, editorial briefs and issue tracking. The best summaries let a teammate recover the original comparison groups.",
+        "roleB": "Issue trackers, availability dashboards, release records and change approval logs. This comparison focuses on reading the designated records and clear ownership during a handoff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "who-makes-the-decision",
+        "dimension": "Who makes the decision",
+        "roleA": "The strategist may prioritize an analysis or recommend different messaging. The public status and release approval follow the team’s actual process.",
+        "roleB": "The administrator gathers or maintains operational evidence under assigned authority. The service owner may need to approve recovery or a public service notice.",
+        "defaultVisible": true
+      },
+      {
+        "id": "a-cost-that-can-make-you-leave",
+        "dimension": "A cost that can make you leave",
+        "roleA": "You may be asked to explain a score quickly when both demand and service behavior are changing. It takes patience to explain what can be known from the numbers you were given.",
+        "roleB": "When the site is part of a public service, advisory time can conflict with planned work. An ambiguous status can generate repeated contacts and another round of verification.",
+        "defaultVisible": true
+      },
+      {
+        "id": "how-evidence-is-written",
+        "dimension": "How evidence is written",
+        "roleA": "Name who was observed, the task and the interval. Use a plain sentence about what the observations suggest and one about what remains open.",
+        "roleB": "Record availability reports with their context and the person who owns a follow-up. Keep issue and release references distinguishable without requiring the reader to recover a private thread.",
+        "defaultVisible": true
+      },
+      {
+        "id": "availability-demands",
+        "dimension": "Availability demands",
+        "roleA": "Work may cluster around campaign or site changes. Ask whether the role handles urgent statements or contributes analysis only during regular hours.",
+        "roleB": "Ask whether administration includes on-call or off-hours review. Check what the role can decide personally and how a second reviewer can take over.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progress-measures",
+        "dimension": "Employers and team scope",
+        "roleA": "The broader BLS marketing category linked by O*NET lists professional services and finance. For a search role, ask whether the brief serves one organization or several clients and who can follow the decision through to the next review.",
+        "roleB": "The broader computer occupation group linked by O*NET includes professional services and government. A state agency web team and a vendor support team can assign different handoff and approval responsibilities. Ask which service and recorded decision you would own.",
+        "defaultVisible": false
+      },
+      {
+        "id": "hiring-evidence",
+        "dimension": "Training and entry",
+        "roleA": "O*NET puts search marketing strategists in Job Zone Four, a general preparation category that commonly includes a four-year degree. A career changer can show a search-intent brief that links a bounded audience observation to a specific decision.",
+        "roleB": "O*NET also places web administrators in Job Zone Four. Ask the employer which prior work or education it accepts. Show a synthetic service-status handoff with exact times, the status still pending and the person who can approve the record.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The schedule is readable in one place and unavailable in another",
+    "summary": "A customer support representative can read a saved schedule. A mobile observation sample contains failures. The team needs a public statement that goes only as far as the evidence.",
+    "triggerLabel": "Conflicting availability notes: ",
+    "triggerBody": "The support copy and small sample refer to the same intended schedule but answer different questions. The records do not establish why a session could not display it.",
+    "triggerCaveat": "The workflow here is an evidence and approvals review. No live service action or access change is part of the sample.",
+    "rows": [
+      {
+        "stage": "Identify the audience",
+        "roleLabel": "Search Marketing Strategist",
+        "tone": "roleA",
+        "verifiedFacts": "The query notes identify visitors looking for a public course schedule.",
+        "openGaps": "The sample may not represent every device or every person who made that search.",
+        "actionAndApproval": "Report the count, interval and what the affected person was trying to accomplish."
+      },
+      {
+        "stage": "Open the status brief",
+        "roleLabel": "Web Administrator",
+        "tone": "roleB",
+        "verifiedFacts": "An incident ticket and release record identify the reported page version.",
+        "openGaps": "A signed restoration check is absent, along with evidence of cause.",
+        "actionAndApproval": "Keep recovery marked pending. Kai maintains the ticket and requests confirmation. Lin decides whether to clear a public status update."
+      },
+      {
+        "stage": "Keep audience language precise",
+        "roleLabel": "Search Marketing Strategist",
+        "tone": "roleA",
+        "verifiedFacts": "A note can distinguish observed trouble from general service conditions.",
+        "openGaps": "There are no observations supporting a new claim about rank, conversion or demand.",
+        "actionAndApproval": "Offer the case owner a bounded statement and identify the data needed for later comparison."
+      },
+      {
+        "stage": "Close the approval question",
+        "roleLabel": "Web Administrator",
+        "tone": "roleB",
+        "verifiedFacts": "The responsible people can see which statement and release record have been reviewed.",
+        "openGaps": "A subsequent decision or availability check may arrive after the first brief.",
+        "actionAndApproval": "Record the reviewer’s actual disposition before closing the issue or changing the public statement."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What a usable handoff shows",
+    "recoveryAcceptanceCriteria": [
+      "An ordinary teammate can repeat the audience calculation using the same numerator, denominator and time.",
+      "The support copy is recorded as an alternative information source with its own status.",
+      "The ticket preserves the missing evidence and distinguishes who maintains the record from who clears the statement."
+    ],
+    "defenseLayerNote": "A saved schedule helps staff answer questions. Its availability does not verify the landing page."
+  },
+  "payAndCerts": {
+    "title": "Published wage categories and work conditions",
+    "summary": "The two OEWS categories cover more than these specialties. Validate the offer against responsibility and schedule.",
+    "salaryHeading": "May 2025 U.S. national annual wages",
+    "salaryBody": "The $155,480 90th percentile for the broader Market Research Analysts and Marketing Specialists category is $2,020 below the $157,500 75th percentile for the broader Computer Occupations, All Other category. Search Marketing Strategists map to 13-1161, whose May 2025 U.S. annual P10, P25, median, P75 and P90 are $43,390, $58,350, $78,760, $108,310 and $155,480. Web Administrators map to 15-1299, whose corresponding figures are $55,940, $79,370, $116,580, $157,500 and $188,470. The published medians differ by $37,820. Neither distribution isolates the specialty. OEWS measures gross straight-time wages of covered wage and salary workers and excludes overtime premiums, shift differentials, employer benefits and self-employment earnings.\n\nCompare two offers only after you identify the actual reporting and service responsibilities. Ask whether a strategist controls a search program, analyzes tickets for one product, or does agency reporting for several clients. Ask whether the administrator maintains an incident record during regular hours or shares the availability duty on a rotation. Region, employer, sector and experience affect which comparison is relevant. Find out whether support and release review belong to one role or several people.\n\nBuild a first-quarter cash and time sheet using guaranteed pay and pay dates. List bonus conditions, standby allowance and travel separately from base. Note whether on-call hours or callback time are paid and how often the position covers another team’s queue. For a marketing job, ask how incentives depend on client retention or measured results and when they are payable. Compare normal workload, pay, benefits and personally paid training costs in the same period.",
+    "certs": [
+      {
+        "name": "Search and web administration preparation",
+        "officialScope": "O*NET puts both specialties in Job Zone Four, a general preparation category. Its search profile covers query and performance analysis, and its web administrator profile includes documentation and service availability responsibilities.",
+        "workplaceBoundary": "Treat a source-linked search brief or a record of an approved service change as a hiring sample. Assignment to a service or permission to release public status comes from the employer. Government site requirements apply to the covered organization or project.",
+        "verificationTips": "Ask whether prior work can satisfy the posting’s preparation requirements. Request a redacted example of the audience brief or service record the hire would own.",
+        "officialLinks": [
+          {
+            "label": "O*NET Search Marketing Strategists",
+            "href": "https://www.onetonline.org/link/summary/13-1161.01"
+          },
+          {
+            "label": "O*NET Web Administrators",
+            "href": "https://www.onetonline.org/link/summary/15-1299.01"
+          },
+          {
+            "label": "Google Search Essentials",
+            "href": "https://developers.google.com/search/docs/essentials"
+          }
+        ]
+      },
+      {
+        "name": "State public website requirements",
+        "officialScope": "California’s state web standards describe AB 434’s requirement for departments to post accessibility certification for their state entity websites. New York ITS policy NYS-P08-005 §4.3 directs state entity websites, including covered third-party sites, to conform to WCAG 2.2 Level AA or successor guidelines by January 1, 2027.",
+        "workplaceBoundary": "These are public website rules for specified entities and providers, with different obligations. A current incident ticket can show reviewed evidence while a separate accessibility certification follows the authority and documentation the state requires.",
+        "verificationTips": "Ask which owner keeps the certification or accessibility records, how findings are reviewed, and who has delegated authority over the specific public site.",
+        "officialLinks": [
+          {
+            "label": "California state web accessibility and certification",
+            "href": "https://webstandards.ca.gov/web-policies/accessibility/"
+          },
+          {
+            "label": "New York State ITS accessibility policy NYS-P08-005",
+            "href": "https://its.ny.gov/system/files/documents/2026/11/nys-p08-005-accessibility-of-information-communication-technology-1.pdf"
+          },
+          {
+            "label": "W3C Web Content Accessibility Guidelines 2.2",
+            "href": "https://www.w3.org/TR/WCAG22/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions that reveal the actual job",
+    "interviewChecklistQuestions": [
+      {
+        "label": "First assignment",
+        "question": "Which audience report or incident record would I own in the first month?"
+      },
+      {
+        "label": "Coverage",
+        "question": "What time or staffing limits apply if the issue remains open when my shift ends?"
+      },
+      {
+        "label": "Final authority",
+        "question": "Where does the final service statement get approved?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Choose a work sample you’d accept doing under time pressure",
+    "summary": "Compare the questions you would ask before releasing a status or making an audience recommendation.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "define-the-group",
+        "track": "roleA",
+        "label": "Define the group",
+        "summary": "Use a simple search report and name what visitors intended to do, the landing page and the observation window.",
+        "interviewQuestions": [
+          "What audience breakdowns would I be expected to write about?"
+        ]
+      },
+      {
+        "id": "write-an-impact-note",
+        "track": "roleA",
+        "label": "Write an impact note",
+        "summary": "Summarize one observed effect without extending it beyond the sample. Give a named teammate one specific evidence question.",
+        "interviewQuestions": [
+          "What would make the team revise an audience statement after an incident?"
+        ]
+      },
+      {
+        "id": "build-the-incident-timeline",
+        "track": "roleB",
+        "label": "Build the incident timeline",
+        "summary": "Put an observation, status decision and missing confirmation in separate entries.",
+        "interviewQuestions": [
+          "How does a new team member inherit an open incident record?"
+        ]
+      },
+      {
+        "id": "write-an-approval-handoff",
+        "track": "roleB",
+        "label": "Write an approval handoff",
+        "summary": "Give a service owner a concise account of which evidence exists and which decision remains pending.",
+        "interviewQuestions": [
+          "Where does the reader verify the status that went out?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "check-reporting-cadence",
+        "track": "roleA",
+        "label": "Check reporting cadence",
+        "summary": "Find out whether you will spend long blocks comparing trends or handle quick cross-team requests and multiple clients.",
+        "interviewQuestions": [
+          "What is an ordinary uninterrupted research block?"
+        ]
+      },
+      {
+        "id": "check-coverage-ownership",
+        "track": "roleB",
+        "label": "Check coverage ownership",
+        "summary": "Ask about after-hours work, escalation, shift handoff and whether the manager approves public updates.",
+        "interviewQuestions": [
+          "How often does this role hand off availability to another shift?"
+        ]
+      },
+      {
+        "id": "check-change-scope",
+        "track": "roleB",
+        "label": "Check change scope",
+        "summary": "Understand which decisions require support, accessibility or service-owner review before they can be described as complete.",
+        "interviewQuestions": [
+          "Would my first assignment maintain a record or approve an update?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      {
+        "label": "Trace a decision",
+        "question": "Who on each team uses the sample?"
+      },
+      {
+        "label": "Check a difficult week",
+        "question": "How was one day divided among analysis, follow-up and review?"
+      }
+    ],
+    "crossTrackNote": "If you want to clarify the affected audience, investigate strategy. If you want to keep a reliable service record and ownership trail, investigate administration. Ask a practitioner which of their actual responsibilities resemble your paper sample.",
+    "offlinePrintHint": "Keep the observation period, real job title and named approval role beside the interview notes."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with an incomplete availability record",
+    "summary": "Choose one track using the supplied synthetic status records. Read for one minute, write for three and check for one. The original sources explain the roles. Use only the printed observations for the result.",
+    "publicLinks": [
+      {
+        "label": "Google Search Essentials",
+        "href": "https://developers.google.com/search/docs/essentials"
+      },
+      {
+        "label": "O*NET Web Administrators",
+        "href": "https://www.onetonline.org/link/summary/15-1299.01"
+      }
+    ],
+    "factSummary": "Packet F77 is due 10:40. Search note S7 records 30 mobile visits between 10:00 and 10:15 to the public course schedule from queries seeking class times. Availability note M4 records 6 unreadable visits within those same 30. A support agent reads saved copy C2. Release record R3 has no availability sign-off and there is no verified cause. Mira owns the audience brief. Kai maintains the availability ticket and sends the confirmation request. Lin is the service owner who clears any public status. No permanent decline, restoration or publication is approved.",
+    "taskA": {
+      "title": "Write the audience impact brief",
+      "instruction": "Use S7 and M4 to compute the observed share. Identify the task, time and denominator. Cite C2 separately, keep unknowns visible and assign all three responsibilities."
+    },
+    "taskB": {
+      "title": "Write the incident disposition note",
+      "instruction": "Record R3 and the same observed visit share and time. Keep the saved copy distinct from service availability. Document the missing sign-off and cause, then hand the pending decision to its owner."
+    },
+    "rubricTitle": "Check the common facts before the chosen handoff",
+    "rubricPassRule": "Use four Common items plus your track item, five possible points. A usable note contains all five.",
+    "rubricItems": [
+      "Common: Include F77, 10:40, the 10:00 to 10:15 window and class-time intent.",
+      "Common: Cite S7, M4, 6 of 30 or 20%, and the separate C2 observation.",
+      "Common: Cite R3, missing availability sign-off and unknown cause.",
+      "Common: Assign Mira, Kai and Lin their documented roles.",
+      "Track A: Produce an audience note with bounded impact.",
+      "Track B: Produce a ticket disposition that keeps recovery pending."
+    ],
+    "sampleAnswerA": "F77 audience note due 10:40. S7 records 30 mobile course schedule visits for class-time queries from 10:00 to 10:15. M4 shows 6 of 30 unreadable, 20% observed only. Support read saved copy C2 separately. R3 has no availability sign-off and cause is unknown. Mira owns the audience brief. Kai maintains the ticket and requests confirmation. Lin clears any public status. Leave restoration pending and report the measured slice precisely.",
+    "sampleAnswerB": "F77 disposition due 10:40. R3 lacks availability sign-off and cause is unknown, so keep recovery pending. S7 and M4 show 6 of 30 class-time mobile visits unreadable, 20% from 10:00 to 10:15. Support read C2, a separate saved copy. Kai maintains the ticket and sends the confirmation request. Mira owns the audience brief and Lin clears any public status. Keep the observed share and source records attached to the handoff.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "pairId": "search-marketing-strategists-vs-web-administrators",
+  "locale": "en",
+  "title": "Search Marketing Strategist vs. Web Administrator: Who Owns the Landing Page Incident?",
+  "description": "Compare an audience impact brief and an availability ticket, with U.S. employee wages, approval scope and a five-minute records exercise.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the question you most want to resolve about the job.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore whether you want to explain audience behavior or keep an incident record reliable.",
+        "purposeHint": "Pick an artifact for your next conversation."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "See how urgent requests and repeat verification fit the week you want.",
+        "purposeHint": "Ask who covers the role after hours."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Compare adjacent web and marketing roles.",
+        "purposeHint": "Hold the evidence owner or work condition fixed."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Write down the audience, record owner and last confirmed state.",
+        "purposeHint": "Bring a real hiring question based on those three details."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Search Marketing Strategist",
+        "href": "/en/career/jobs/search-marketing-strategists"
+      },
+      {
+        "label": "Web Administrator",
+        "href": "/en/career/jobs/web-administrators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "how-should-i-compare-a-search-marketing-strategist-offer-and-a-web-administrator-offer",
+      "question": "How should I compare a search marketing strategist offer and a web administrator offer?",
+      "answer": "Compare guaranteed cash, ordinary hours, bonus terms and the timing of any paid standby. Ask whether the daily responsibility includes writing an audience impact brief or maintaining the incident approval record, and whether that scope changes the pay band. If you would mostly relay figures or tickets, request an anonymized handoff or a brief observation of an ordinary review. Compare matching geography, sector, level and coverage before reading either broad wage distribution."
+    },
+    {
+      "id": "who-tells-the-public-the-page-is-available-again",
+      "question": "Who tells the public the page is available again?",
+      "answer": "Ask for the service owner and approved communication process. The strategist can provide audience evidence and the administrator can maintain the record. The person assigned final status uses the documented verification."
+    },
+    {
+      "id": "can-both-jobs-work-on-the-same-landing-page",
+      "question": "Can both jobs work on the same landing page?",
+      "answer": "Yes. Define which decisions each person owns. In a small team, one person may collect audience evidence and maintain the ticket, with a separate person reviewing service status or publication."
+    },
+    {
+      "id": "what-would-i-show-in-a-first-portfolio-sample",
+      "question": "What would I show in a first portfolio sample?",
+      "answer": "For search, make a short brief with a clear audience and evidence limit. For administration, write an incident timeline that distinguishes the event, observation and approval. Give both dated references."
+    },
+    {
+      "id": "what-can-ai-help-with-in-2026",
+      "question": "What can AI help with in 2026?",
+      "answer": "A drafting tool can organize reported symptoms or suggest tentative query clusters. An analyst checks the audience, source and interpretation. An administrator and service owner verify current status. Google’s generative AI guide relies on established search foundations, with eligibility separate from guaranteed appearances."
+    },
+    {
+      "id": "does-an-accessibility-certificate-make-an-incident-report-unnecessary",
+      "question": "Does an accessibility certificate make an incident report unnecessary?",
+      "answer": "A certification describes its stated scope. An incident record captures what happened at a specific time and what review is open. Ask which evidence the organization expects for each decision."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "role-definitions-and-wage-coverage",
+      "title": "Role definitions and wage coverage",
+      "links": [
+        {
+          "label": "O*NET Search Marketing Strategists",
+          "href": "https://www.onetonline.org/link/summary/13-1161.01"
+        },
+        {
+          "label": "O*NET Web Administrators",
+          "href": "https://www.onetonline.org/link/summary/15-1299.01"
+        },
+        {
+          "label": "O*NET wage crosswalk for Search Marketing Strategists",
+          "href": "https://www.onetonline.org/link/localwages/13-1161.01"
+        },
+        {
+          "label": "O*NET wage crosswalk for Web Administrators",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.01"
+        },
+        {
+          "label": "May 2025 OEWS Market Research Analysts and Marketing Specialists",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=130000&measure=01&occupation=131161&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Computer Occupations, All Other",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=150000&measure=01&occupation=151299&year=2025"
+        },
+        {
+          "label": "BLS OEWS wage and employee definitions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        }
+      ]
+    },
+    {
+      "id": "search-and-state-website-guidance",
+      "title": "Search and state website guidance",
+      "links": [
+        {
+          "label": "Google Search Essentials",
+          "href": "https://developers.google.com/search/docs/essentials"
+        },
+        {
+          "label": "Google Search Central generative AI features guide",
+          "href": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+        },
+        {
+          "label": "California state web accessibility and certification",
+          "href": "https://webstandards.ca.gov/web-policies/accessibility/"
+        },
+        {
+          "label": "New York State ITS accessibility policy NYS-P08-005",
+          "href": "https://its.ny.gov/system/files/documents/2026/11/nys-p08-005-accessibility-of-information-communication-technology-1.pdf"
+        },
+        {
+          "label": "W3C Web Content Accessibility Guidelines 2.2",
+          "href": "https://www.w3.org/TR/WCAG22/"
+        }
+      ]
+    }
+  ]
+}

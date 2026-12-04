@@ -1,0 +1,568 @@
+{
+  "pairId": "traffic-technicians-vs-transportation-engineers",
+  "locale": "en",
+  "title": "Traffic Technician vs. Transportation Engineer: Check the Counts or Lead the Review?",
+  "shortTitle": "Traffic Technician vs. Transportation Engineer",
+  "description": "Compare traffic records, transportation engineering, U.S. pay, state licensing boundaries and entry costs before choosing a path.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A traffic count arrives with two movements recorded and several blanks. A traffic technician can check and organize the record; a transportation engineer can identify what information is needed to evaluate a transportation question. The same employer may combine duties, and the person authorized to approve work depends on the assignment and jurisdiction. In traffic operations, a technician may document signals or count conditions while an engineer evaluates an operational question. In roadway design, an engineer may prepare plans or geometry analysis and a technician may supply records or drawings; job-specific authority and supervision determine the actual handoff.",
+    "roleA": {
+      "badgeTitle": "Traffic technician",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Traffic technician; traffic engineering technician",
+      "keywords": "Turning counts, field records, spreadsheets, data handoffs"
+    },
+    "roleB": {
+      "badgeTitle": "Transportation engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Transportation engineer; traffic engineer; roadway engineer",
+      "keywords": "Roadway geometry, plans, traffic analysis, engineering review"
+    },
+    "interviewBoundaryTitle": "Find the work behind the title",
+    "interviewBoundaryQuestions": [
+      "Which traffic records, studies, drawings or design decisions belong to this specific position?",
+      "Who reviews the work, and what training, registration or project authority does the employer require?"
+    ],
+    "riasecBoundaryNote": "The labels describe occupational interests, not a person's competence, license eligibility, hiring prospects or future success."
+  },
+  "topology": {
+    "title": "One traffic question, two possible contributions",
+    "summary": "A transportation study may join recorded traffic information with engineering review. The two columns explain possible handoffs, not a mandatory organizational chart.",
+    "ariaLabel": "Three traffic-record steps and three engineering-review steps joined by a shared study record",
+    "leftZoneTitle": "Traffic records",
+    "leftSteps": [
+      {
+        "title": "Identify the count",
+        "detail": "Record the location, period and movements described by the assignment. Traffic records can be organized by approach, direction and time interval."
+      },
+      {
+        "title": "Check the record",
+        "detail": "Organize movement counts and pedestrian fields, check arithmetic and identify missing entries. A blank is not automatically a zero. Other assignments may involve preparing diagrams or recording observed signal conditions under the employer’s direction; those tasks are not instructions for this paper exercise."
+      },
+      {
+        "title": "Prepare the handoff",
+        "detail": "Provide the reported counts, observation period and unresolved gaps to the person responsible for the study. A count record does not by itself approve a design."
+      }
+    ],
+    "centerZoneTitle": "Shared study record",
+    "upperBridge": {
+      "title": "Evidence passed",
+      "line1": "Location, period, movement counts and gaps",
+      "line2": "A missing observation is not a finding of zero"
+    },
+    "lowerBridge": {
+      "title": "Review returned",
+      "line1": "Questions, required inputs and responsible reviewer",
+      "line2": "Project decisions remain with the people authorized to make them"
+    },
+    "rightZoneTitle": "Engineering review",
+    "rightSteps": [
+      {
+        "title": "Frame the question",
+        "detail": "Identify the transportation issue, project scope and decision to be evaluated. A single count should retain its time and location limits."
+      },
+      {
+        "title": "Assess missing inputs",
+        "detail": "Review whether the available counts, pedestrian information, lane counts and roadway geometry answer the question. Different analyses need different evidence and criteria. A roadway design assignment can use plan and geometry information, while an operations assignment can compare traffic-control alternatives. The technical question and available inputs differ."
+      },
+      {
+        "title": "Document the review",
+        "detail": "Prepare plans, analysis or a technical note within the actual assignment and professional authority. Identify unresolved questions rather than treating an incomplete record as approval."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the titles",
+    "summary": "These are different centers of responsibility, but specific employers can assign overlapping tasks. The work description and approval authority matter more than the title alone.",
+    "roleAColumn": "Traffic technician",
+    "roleBColumn": "Transportation engineer",
+    "expandButtonLabel": "Show 4 more rows: entry, conditions, pay and handoff",
+    "collapseButtonLabel": "Hide 4 rows: entry, conditions, pay and handoff",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "A traceable traffic-count record, table or handoff identifying movements, time period and missing information.",
+        "roleB": "Transportation plans, design documents, analysis or technical notes tied to a defined project and review process.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and projects",
+        "roleA": "City transportation or public works teams and other employers may assign traffic counts, records and preliminary analysis.",
+        "roleB": "Public agencies and engineering organizations can assign roadway, traffic operations or other surface-transportation projects.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Traffic-count worksheets, turning-movement records and spreadsheets support documentation and arithmetic checks. Actual field tools depend on the assignment and training. O*NET names traffic-control software and computer-aided drafting such as AutoCAD among examples; an individual opening may use other tools.",
+        "roleB": "Roadway plans, geometry information, traffic records and engineering criteria support a project-specific review. Software or calculations depend on the actual work. O*NET lists CAD and traffic-analysis tools such as Autodesk AutoCAD and traffic simulation software in the occupational profile; a named program is not a promise of use in every job.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Responsibility and approval",
+        "roleA": "A technician can prepare and check assigned information; a record alone does not authorize a change to a road or signal.",
+        "roleB": "An engineer evaluates within their job responsibilities and applicable authority. State rules, the act and the employer determine whether registration, sealing or other approval applies.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and transition",
+        "roleA": "Compare the actual job's education requirement, paid training and supervision. Record checking and communication can provide a foundation for further study.",
+        "roleB": "A bachelor's degree is an important route into civil engineering. Compare the institution's net cost, course sequence and any experience or licensing requirements for the intended role.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and tradeoffs",
+        "roleA": "A position can require traffic surveys, time outdoors and work around traffic, as well as careful data checks and irregular study periods. Check the posted assignment and schedule.",
+        "roleB": "Plans and technical review can involve sustained calculations, revisions and coordination, alongside possible site visits. A degree pathway can also delay full-time earnings and create education costs.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "Pay and offer terms",
+        "roleA": "The May 2025 national technician median was $59,090. Compare actual base pay, paid hours, benefits and training costs.",
+        "roleB": "The $100,840 national median is for all civil engineers, not transportation engineers alone. It cannot determine a particular engineering offer.",
+        "defaultVisible": false
+      },
+      {
+        "id": "handoff",
+        "dimension": "When the record is incomplete",
+        "roleA": "Flag an unrecorded approach or pedestrian count and preserve the interval and source in the handoff. Other assignments can include documenting signal conditions or preparing diagrams for review, subject to training and the employer’s scope.",
+        "roleB": "Identify whether missing counts, lanes or roadway geometry prevent the proposed evaluation; specify the question for the responsible reviewer without assuming a remedy. A roadway project may instead need design plans and geometry; an operations study may ask how traffic-control alternatives perform. These are different deliverables and require project-specific inputs and professional review.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "Pay, entry costs and professional authority",
+    "summary": "National employee wage distributions, the cost of preparing for a role, an employer's requirements and state engineering rules answer different questions.",
+    "salaryHeading": "What the national figures show",
+    "salaryBody": "In May 2025, U.S. traffic technicians had annual wages at the 10th, 25th, 50th, 75th and 90th percentiles of $39,090, $46,440, $59,090, $75,850 and $85,130. The corresponding civil engineers group figures were $68,240, $79,930, $100,840, $129,680 and $163,220. The technician 75th percentile exceeds the civil-engineer group 10th percentile by $7,610: the distributions overlap. Civil engineers include several specialties; these figures are not a separate transportation-engineer distribution. OEWS estimates cover employees, exclude self-employed income, benefits and overtime premiums, and do not identify starting salaries or experience grades.\n\nPublic employer examples show actual pay ranges, not a controlled comparison. Walnut Creek, California lists $113,801.48–$136,814.34 annually for its Traffic Technician classification; a classification listing alone does not establish an open vacancy. A Santee, California posting lists $114,902.71–$139,666.01 for Associate Traffic Engineer and $94,306.13–$114,630.18 for an Assistant Engineer alternative. These roles differ in employer, responsibilities and qualification requirements. The posting's current hiring status needs checking.\n\nCompare a training route and a degree route on the same timeline: net tuition and fees after grants, borrowing and interest, paid training hours, forgone earnings and the value of benefits can change early cash flow. For an illustration only, five years at $40,000 in annual pay less $2,000 in training fees leaves $198,000 before tax and living costs; four study years at $15,000 in annual pay plus a fifth year at $42,000, less $40,000 in net tuition and fees, leaves $62,000 on the same limited basis. The $136,000 difference follows only from these assumptions, omits borrowing interest, taxes and living costs, and does not predict either occupation's actual five-year outcome.",
+    "certs": [
+      {
+        "name": "U.S. engineering licensure pathway",
+        "officialScope": "NCEES describes a commonly accepted pathway involving engineering education, progressive qualifying experience and the FE and PE examinations. It notes that jurisdictional boards set their own rules and may provide other routes.",
+        "workplaceBoundary": "A first engineering job, an engineer-in-training credential and authority to offer or seal professional engineering services are different stages. A traffic technician does not automatically gain PE authority from the job title.",
+        "verificationTips": "Ask the board where you intend to practice about accepted education, experience, exam sequence and exemptions, and ask an employer which duties require a license.",
+        "officialLinks": [
+          {
+            "label": "NCEES: Engineering licensure",
+            "href": "https://ncees.org/licensure/",
+            "note": "National overview; state or territory boards decide the actual requirements."
+          }
+        ]
+      },
+      {
+        "name": "California traffic engineering and civil engineering",
+        "officialScope": "California's engineering board states that traffic engineering is a title act and that an individual does not need a license merely to practice traffic engineering. California also licenses civil engineering and traffic engineering as distinct disciplines.",
+        "workplaceBoundary": "The title rule does not settle every civil-engineering activity, project obligation or employer requirement. The Santee Associate Traffic Engineer posting specifically requires California professional traffic engineer registration.",
+        "verificationTips": "Check the actual job title, duties, project and governing board requirements, including any applicable civil-engineering requirements.",
+        "officialLinks": [
+          {
+            "label": "California engineering board FAQ, question 50",
+            "href": "https://www.bpelsg.ca.gov/applicants/faq"
+          },
+          {
+            "label": "City of Santee Associate Traffic Engineer posting",
+            "href": "https://www.governmentjobs.com/careers/santee/jobs/5481406/associate-traffic-engineer-may-be-filled-as-an-assistant-engineer"
+          }
+        ]
+      },
+      {
+        "name": "Texas professional engineer and public works",
+        "officialScope": "Texas Occupations Code section 1001.401 addresses use of a licensed engineer's seal on specified documents; section 1001.407 addresses engineering plans and supervision for specified public works involving public health, welfare or safety.",
+        "workplaceBoundary": "The seal rule includes exceptions for projects exempt under the Act. A technician's job title alone does not establish personal authority to seal work or a universal license requirement for every support task.",
+        "verificationTips": "Check the specific work, project, relevant exemption and the responsible Texas board's current requirements.",
+        "officialLinks": [
+          {
+            "label": "Texas engineering law and rules, 2026",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf#page=26"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for comparing offers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay basis",
+        "question": "What are the guaranteed base pay, expected paid hours, overtime terms and benefits?"
+      },
+      {
+        "label": "Work scope",
+        "question": "Which count records, traffic studies, plans or engineering reviews does this position own?"
+      },
+      {
+        "label": "Entry costs",
+        "question": "Is training paid, which fees are reimbursed and who supervises a new employee?"
+      },
+      {
+        "label": "Authority",
+        "question": "Which registration, license or project approval applies to the duties in this state?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: one count, two handoffs",
+    "summary": "Choose one track. Use the published historic count for a desk-only handoff; the assignment and reviewers are simulated. Do not visit an intersection or operate equipment.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public worksheet: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Historical record: ",
+    "factSummarySegments": [
+      {
+        "text": "Kirkland’s count, PDF page 1, covers Lake Washington Boulevard NE and NE 38th Place on November 1, 2022. In the interval ending 8:15 a.m., the southbound approach lists left 18, straight 286 and right 4; the northbound approach lists left 8, straight 118 and right 28."
+      },
+      {
+        "text": "The same row lists westbound left 18, straight 0 and right 9; eastbound movement values are 0. Its total is 489 vehicles. The separate T column is not needed for the movement calculation. This old record does not establish current conditions, lane geometry, safety or design approval."
+      },
+      {
+        "text": "A simulated team requests a checked count record and an engineering review note. Current project dimensions and the actual reviewers are not supplied. Completing this paper task authorizes no physical work."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "Kirkland traffic count, PDF page 1",
+        "href": "https://www.kirklandwa.gov/files/sharedassets/public/v/2/public-works/intersection-turning-movement-counts-2022-23.pdf#page=1",
+        "note": "Published 2022 count; only the review assignment is simulated."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: technician record",
+      "instruction": "Calculate the southbound and northbound movement totals from the stated row, then verify the 489 interval total using the other two approaches. Record the date and interval in a handoff."
+    },
+    "taskB": {
+      "title": "Track B: engineer review",
+      "instruction": "Identify two missing categories of information needed for an engineering review and explain why one historic 15-minute row cannot establish a design decision. Address the responsible engineer."
+    },
+    "rubricTitle": "Check your selected track",
+    "rubricHeading": "Two common checks and two track checks",
+    "rubricPassRule": "Choose one track and meet both common checks plus both checks for that track.",
+    "rubricItems": [
+      "Common: identify Kirkland’s 2022 count and the interval ending 8:15 a.m.; do not present it as current.",
+      "Common: leave safety and design approval unknown; direct no physical work.",
+      "Track A: calculate 18 + 286 + 4 = 308 southbound and 8 + 118 + 28 = 154 northbound.",
+      "Track A: add westbound 27 and eastbound 0 to verify the 489-vehicle row total.",
+      "Track B: request current counts and roadway geometry or lane dimensions for the specified engineering question.",
+      "Track B: explain the limits of a historic 15-minute row and refer the note to the responsible engineer."
+    ],
+    "sampleAnswerALabel": "Technician sample: ",
+    "sampleAnswerA": "Count handoff: For Kirkland’s November 1, 2022 row ending 8:15 a.m., southbound movements total 18 + 286 + 4 = 308 and northbound movements total 8 + 118 + 28 = 154. Westbound is 18 + 0 + 9 = 27; eastbound is zero. Together these movement totals are 489, matching the published row. This historical interval is not evidence of current conditions, safety or an approved design. The paper handoff directs no field work.",
+    "sampleAnswerBLabel": "Engineer sample: ",
+    "sampleAnswerB": "Responsible engineer: The 2022 Kirkland row ending 8:15 a.m. records 489 vehicles across its listed approaches. Please identify the engineering question and obtain current counts and lane dimensions or roadway geometry for review. One historical 15-minute row cannot establish present traffic conditions, a safe design or approval. The author’s simulated paper request does not direct anyone to visit the site or operate equipment."
+  },
+  "incident": {
+    "title": "A published count arrives for review",
+    "summary": "A simulated team reviews a historical Kirkland traffic count. The count is real; the assignment and approval roles are simulated.",
+    "triggerLabel": "Public record: ",
+    "triggerBody": "The Kirkland report lists a 489-vehicle interval ending at 8:15 a.m. on November 1, 2022. Southbound left, straight and right movements are 18, 286 and 4; the corresponding northbound movements are 8, 118 and 28.",
+    "triggerCaveat": "The record is historical. It does not establish current conditions, safety or design approval, and this paper task directs no field activity.",
+    "rows": [
+      {
+        "stage": "Check the count",
+        "roleLabel": "Traffic technician",
+        "tone": "roleA",
+        "verifiedFacts": "Southbound movements total 308 and northbound movements total 154. The westbound movements total 27 and the eastbound total is 0.",
+        "openGaps": "The report is from 2022; the current project question and present conditions are not supplied.",
+        "actionAndApproval": "Prepare a traceable paper handoff showing the four movement totals and their 489-vehicle sum; do not approve a design."
+      },
+      {
+        "stage": "Frame the engineering question",
+        "roleLabel": "Transportation engineer",
+        "tone": "roleB",
+        "verifiedFacts": "The row records a single 15-minute interval at a specified location and date.",
+        "openGaps": "Current counts, the intended engineering question and current roadway geometry or lane dimensions are not supplied.",
+        "actionAndApproval": "Request the missing inputs for review by the responsible engineer without reaching a safety or design conclusion."
+      },
+      {
+        "stage": "Return the record",
+        "roleLabel": "Shared handoff",
+        "tone": "roleA",
+        "verifiedFacts": "Both notes refer to the same published interval and distinguish it from the simulated assignment.",
+        "openGaps": "Actual project approval, the authorized reviewer and current conditions remain unknown.",
+        "actionAndApproval": "Identify open questions in the handoff; no one is directed to access a site or modify a signal."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Paper handoff complete",
+    "recoveryAcceptanceCriteria": "The record shows 308 southbound, 154 northbound, 27 westbound and 0 eastbound vehicles for the stated interval, totaling 489; it identifies current-data and geometry gaps and leaves approval unknown.",
+    "defenseLayerNote": "The historical count is evidence for the stated interval, not an authorization or a current safety finding."
+  },
+  "checklist": {
+    "title": "Compare the work and conditions separately",
+    "summary": "Use these prompts to prepare questions. They are not a score, qualification test or hiring recommendation.",
+    "skillsHeading": "Work to explore",
+    "skillsOptions": [
+      {
+        "id": "count-records",
+        "track": "roleA",
+        "label": "Organize traffic records",
+        "summary": "You want to preserve the location, interval and movement behind a traffic count.",
+        "interviewQuestions": [
+          "Which traffic records and worksheets would a new technician prepare?"
+        ]
+      },
+      {
+        "id": "data-checks",
+        "track": "roleA",
+        "label": "Check a data handoff",
+        "summary": "You want to check totals and make missing entries visible to the next reviewer.",
+        "interviewQuestions": [
+          "Who reviews count records, and how are missing entries documented?"
+        ]
+      },
+      {
+        "id": "engineering-inputs",
+        "track": "roleB",
+        "label": "Frame an engineering question",
+        "summary": "You want to connect a transportation question with the information needed to evaluate it.",
+        "interviewQuestions": [
+          "What information and criteria does this engineering team use for its assignments?"
+        ]
+      },
+      {
+        "id": "engineering-review",
+        "track": "roleB",
+        "label": "Document a review",
+        "summary": "You want to explain which inputs support a technical review and which remain unresolved.",
+        "interviewQuestions": [
+          "Who reviews technical notes and approves decisions for this position?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to consider separately",
+    "conditionsOptions": [
+      {
+        "id": "work-location",
+        "label": "Work location",
+        "summary": "A job may combine office work with other assigned settings; the balance depends on the opening.",
+        "interviewQuestions": [
+          "Where would this position work, and how is time divided among assignments?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Schedule",
+        "summary": "Study periods, deadlines and schedules depend on the employer and assignment.",
+        "interviewQuestions": [
+          "What are the expected hours, schedule changes and overtime arrangements?"
+        ]
+      },
+      {
+        "id": "education-cost",
+        "label": "Education and training costs",
+        "summary": "Compare net education costs, paid training and borrowing over the same period.",
+        "interviewQuestions": [
+          "Which training is paid, and which education or credential costs would I bear?"
+        ]
+      },
+      {
+        "id": "review-responsibility",
+        "label": "Review and authority",
+        "summary": "The responsibility to prepare, review or approve work differs by assignment and jurisdiction.",
+        "interviewQuestions": [
+          "Who supervises a new employee, and which duties require a particular credential or approval?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does a successful first assignment look like, and who reviews it?",
+      "Which information does this role prepare, and who makes the final project decision?"
+    ],
+    "crossTrackNote": "Interest in traffic records does not rule out engineering study, and interest in engineering does not rule out data-focused work. Compare actual duties and conditions separately.",
+    "offlinePrintHint": "Save or print your questions and record the employer's answers next to the job description."
+  },
+  "tools": {
+    "title": "Choose the next tool for your question",
+    "summary": "Choose the entry that fits your decision. You do not need to complete two assessments in sequence.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Holland 60",
+        "tone": "neutral",
+        "title": "Start with work interests",
+        "description": "Explore the kinds of activities you may want to learn more about.",
+        "purposeHint": "Useful when you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "Career 94",
+        "tone": "accent",
+        "title": "Consider work-style conditions",
+        "description": "Explore work preferences and conditions alongside the actual requirements of a role.",
+        "purposeHint": "Useful when the working environment is your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Put another pair of occupations side by side to clarify their different outputs and responsibilities.",
+        "purposeHint": "Useful when you already have two alternatives.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Interest worksheet",
+        "tone": "roleB",
+        "title": "Record your next questions",
+        "description": "Turn what you learned into a short list of questions and actions.",
+        "purposeHint": "Useful before an interview or further research.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Traffic Technicians",
+        "href": "/en/career/jobs/traffic-technicians"
+      },
+      {
+        "label": "Transportation Engineers",
+        "href": "/en/career/jobs/transportation-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between these occupations?",
+      "answer": "Traffic technicians can organize and check traffic information, including count records and handoffs. Transportation engineers develop plans or analysis for transportation projects within their assigned responsibilities. Employers may combine tasks, so compare the actual work and the person responsible for review and approval."
+    },
+    {
+      "id": "pay-structure",
+      "question": "Which role pays more, and what belongs in a pay comparison?",
+      "answer": "The May 2025 national median was $59,090 for traffic technicians and $100,840 for the broader civil engineers group. The latter is not a transportation-engineer-only figure, and the distributions overlap: the technician 75th percentile was $75,850, above the civil-engineer group's 10th percentile of $68,240. Compare guaranteed base pay, paid hours, overtime premiums, benefits, travel costs and training expenses separately. National percentiles are employee estimates, not starting offers or job grades. Ask whether study, certification, independent analysis or review responsibility affects the employer’s level and pay review, and request the written promotion criteria. If a role consists only of copying counts without context or feedback, ask whether you can learn the underlying study and participate in checked handoffs before treating the title as evidence of progression. For a fair comparison, bring offers to the same annual paid-hour basis for the same city or labor market and comparable job level; keep benefits, expenses and conditional pay separate."
+    },
+    {
+      "id": "offer-comparison",
+      "question": "How can I compare two offers on the same basis?",
+      "answer": "First put guaranteed base pay and expected paid hours on the same annual basis, then list benefits, overtime premiums, travel costs and conditional payments separately. For illustration, $30 per hour for 2,080 paid hours is $62,400 before premiums; at 1,800 paid hours it is $54,000. These are arithmetic examples, not typical schedules or offers. Compare net tuition, fees, borrowing and paid training time over the same period."
+    },
+    {
+      "id": "advancement",
+      "question": "What might affect level and advancement?",
+      "answer": "An employer may distinguish positions by the complexity of records or studies, the work assigned, experience, qualifications and review responsibility. Ask for the written classification, promotion criteria, training and any required registration. Taking on a task or holding a title does not by itself guarantee a higher grade or raise."
+    },
+    {
+      "id": "low-value-work",
+      "question": "How can I avoid a role with little opportunity to learn?",
+      "answer": "Ask whether the position includes supervised opportunities to check source data, understand the purpose of a count, document missing information or learn how a study is reviewed. A role limited to repeatedly transferring numbers without context or feedback may offer less exposure to those skills. The value of a particular job depends on its duties, supervision and your goals."
+    },
+    {
+      "id": "licensing",
+      "question": "Does every traffic engineering task require a professional engineer license?",
+      "answer": "Requirements depend on the state, activity and project. California's engineering board describes traffic engineering as a title act and states that a person does not need a license merely to practice traffic engineering. Texas has conditions for engineering seals and certain public works, including applicable exemptions. An employer can also specify qualifications for a particular role. Check the current rules and the actual duties."
+    },
+    {
+      "id": "ai",
+      "question": "What is the boundary for AI assistance in 2026?",
+      "answer": "In a paper exercise, a generated draft could be used as a starting point for a count summary, but a person must check every input, calculation and missing-field label. A summary cannot establish a peak hour from one 15-minute record, approve a design or decide a safety outcome. Follow the employer's rules before entering nonpublic information into any tool. This possibility does not establish an adoption rate or job-replacement percentage."
+    },
+    {
+      "id": "transition",
+      "question": "Can a traffic technician move into transportation engineering?",
+      "answer": "A technician can explore an engineering pathway, but experience with counts does not automatically provide an engineering degree, license or authority. Compare the target role's education, experience and state requirements, along with tuition, borrowing, paid work during study and who will review the work."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation-and-wages",
+      "title": "Occupation profiles and national wage data",
+      "links": [
+        {
+          "label": "O*NET: Traffic Technicians",
+          "href": "https://www.onetonline.org/link/summary/53-6041.00",
+          "note": "U.S. occupation profile and RCI interest code."
+        },
+        {
+          "label": "O*NET: Transportation Engineers",
+          "href": "https://www.onetonline.org/link/summary/17-2051.01",
+          "note": "U.S. occupation profile and RIC interest code."
+        },
+        {
+          "label": "O*NET: Traffic Technicians national wages",
+          "href": "https://www.onetonline.org/link/localwages/53-6041.00",
+          "note": "May 2025 BLS national employee wage percentiles for Traffic Technicians."
+        },
+        {
+          "label": "O*NET: Transportation Engineers national wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2051.01",
+          "note": "May 2025 BLS wage data for the broader Civil Engineers group, not the transportation specialty alone."
+        },
+        {
+          "label": "BLS: Civil Engineers occupational outlook",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/civil-engineers.htm",
+          "note": "Civil-engineer work, education, licensing and wage information; the occupation group includes multiple specialties."
+        }
+      ]
+    },
+    {
+      "id": "worksheet-and-state-rules",
+      "title": "Public worksheet and state engineering boundaries",
+      "links": [
+        {
+          "label": "California MUTCD 2026: Traffic Count Worksheet",
+          "href": "https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/2026-camutcd-2026-4c-a11y.pdf#page=26",
+          "note": "Figure 4C-102, PDF page 26 and printed page 1072. The worksheet is blank; exercise counts are simulated."
+        },
+        {
+          "label": "California engineering board: application FAQ",
+          "href": "https://www.bpelsg.ca.gov/applicants/faq",
+          "note": "Question 50 explains the traffic-engineering title act and distinguishes traffic-engineering experience from civil-engineering experience."
+        },
+        {
+          "label": "Texas engineering and land surveying acts and rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf#page=26",
+          "note": "2026 edition; sections 1001.401 and 1001.407 address specified seals and public works. Applicable exemptions and project conditions matter."
+        },
+        {
+          "label": "NCEES: Engineering licensure",
+          "href": "https://ncees.org/licensure/",
+          "note": "National overview of education, experience and examination; jurisdiction rules vary."
+        },
+        {
+          "label": "City of Kirkland: Intersection Turning Movement Counts",
+          "href": "https://www.kirklandwa.gov/files/sharedassets/public/v/2/public-works/intersection-turning-movement-counts-2022-23.pdf#page=1",
+          "note": "PDF page 1: Lake Washington Boulevard NE and NE 38th Place, November 1, 2022; historic count."
+        }
+      ]
+    },
+    {
+      "id": "employers",
+      "title": "Public employer examples",
+      "links": [
+        {
+          "label": "Walnut Creek: Traffic Technician classification",
+          "href": "https://www.governmentjobs.com/careers/walnutcreek/classspecs/726174",
+          "note": "Employer classification and stated annual salary range; the listing does not establish a current vacancy."
+        },
+        {
+          "label": "Santee: Associate Traffic Engineer posting",
+          "href": "https://www.governmentjobs.com/careers/santee/jobs/5481406/associate-traffic-engineer-may-be-filled-as-an-assistant-engineer",
+          "note": "2026 employer posting with an Assistant Engineer alternative; current hiring status is unverified."
+        }
+      ]
+    }
+  ]
+}

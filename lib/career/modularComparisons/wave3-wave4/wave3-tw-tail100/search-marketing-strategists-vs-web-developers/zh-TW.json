@@ -1,0 +1,566 @@
+{
+  "pairId": "search-marketing-strategists-vs-web-developers",
+  "locale": "zh-TW",
+  "title": "搜尋行銷與 SEO 策略人員 vs 網頁開發人員：活動搬網址，誰定舊到新、誰修語系連結",
+  "description": "從改網址和雙語切換的離線樣本，對照搜尋行銷策略和網頁開發的技術責任、入行、職缺及薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "一個館藏活動換了網址，繁中頁照樣顯示活動，英文頁的繁中切換卻指回舊繁中路徑。搜尋行銷與 SEO 策略人員要說明哪些舊入口該對哪個新頁、哪些需求仍得服務，並把搜尋待觀察情況寫清楚。網頁開發人員要找語系連結從哪個模板或資料產生，修到本機測例可通過。兩邊可一起核網址規格。移轉實作、上線核可和 Google 是否索引各有不同證據。",
+    "roleA": {
+      "badgeTitle": "搜尋行銷與 SEO 策略人員",
+      "aliases": "搜尋規劃、SEO 策略、自然搜尋",
+      "keywords": "網址映射、保留入口、內容意圖",
+      "riasecLabel": "何倫 ECI"
+    },
+    "roleB": {
+      "badgeTitle": "網頁開發人員",
+      "aliases": "網頁工程、前端開發、Web 開發",
+      "keywords": "HTML、模板、多語、版本控制",
+      "riasecLabel": "何倫 CIA"
+    },
+    "interviewBoundaryTitle": "面談核對網址規格和合併權責",
+    "interviewBoundaryQuestions": [
+      "交來三個舊路徑時，誰認定新頁匹配，誰驗實作？",
+      "雙語互返的測例放哪？誰能核發布、修正或回到上版？"
+    ],
+    "riasecBoundaryNote": "何倫碼可探索工作興趣。技能、聘任與發文或簽核權仍依工作內容與聘書查證。"
+  },
+  "topology": {
+    "title": "網址映射怎麼變成本機可驗收的差異",
+    "summary": "策略先定各語的資訊對應，開發確認模板如何取資料及使用者切換是否到達正確頁。移轉是否發布另有授權。",
+    "ariaLabel": "搜尋行銷與 SEO 策略人員與網頁開發人員的離線交接圖",
+    "leftZoneTitle": "搜尋行銷與 SEO 策略人員",
+    "leftSteps": [
+      {
+        "title": "辨認用途",
+        "detail": "逐條讀既有入口的內容和讀者目的，與館方核對新頁是否承接同一需求。"
+      },
+      {
+        "title": "寫雙語對照",
+        "detail": "分別列繁中和英文的舊到新，另列兩語互返時應連哪邊。"
+      },
+      {
+        "title": "定驗收",
+        "detail": "寫清網站驗收條件及尚待外部搜尋觀察的事項，建立誰判定例外。"
+      }
+    ],
+    "centerZoneTitle": "離線雙語頁與路徑表",
+    "upperBridge": {
+      "title": "映射先由權責人核",
+      "line1": "舊路徑、新路徑、保留例外",
+      "line2": "以每種語言的對應內容和入口為準"
+    },
+    "lowerBridge": {
+      "title": "開發交本機測例",
+      "line1": "雙向連結、顯示文字及模板差異",
+      "line2": "網站主管核發布，搜尋另留觀察欄"
+    },
+    "rightZoneTitle": "網頁開發人員",
+    "rightSteps": [
+      {
+        "title": "追連結來源",
+        "detail": "讀本機兩份 HTML、對應資料和模板，核實是哪個欄位還用上一版資料。"
+      },
+      {
+        "title": "做修訂",
+        "detail": "按獲准映射更新本機樣本，保留文字及語別，讓同事讀差異。"
+      },
+      {
+        "title": "驗路徑",
+        "detail": "跑離線雙向路徑與舊入口的紙面比對，留測試結果與發布停點。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "同樣看 HTML，工作分水嶺在哪",
+    "summary": "策略決定哪些使用者需求需要保留，開發用可驗的改動兌現規格。薪資和職級都要跟實際工作相對。",
+    "roleAColumn": "搜尋行銷與 SEO 策略人員",
+    "roleBColumn": "網頁開發人員",
+    "expandButtonLabel": "展開3列對照",
+    "collapseButtonLabel": "收合進階對照",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "第一份交件",
+        "roleA": "交網址清冊、內容目的及兩語對照。表中逐個說明讀者該到哪、動了哪些入口、留成例外的證據。另附網站驗收及搜尋觀察。",
+        "roleB": "交版本差異、模板的資料來源和往返測例。另一位開發者可以在本機讀到修改前後，而且知道哪項只驗語系切換、哪項查內容。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "工具的日常",
+        "roleA": "用內容地圖、試算表、離線 HTML 或圖稿。會讀標籤和各語入口，也需要懂搜尋判讀的延遲，不可把當天自然流量當作程式測試。",
+        "roleB": "用版本控制、語意化 HTML、CMS 欄位、共用模板及本機測試。例行有活動卡片實作：檢查開放日、場地和取消狀態從內容欄帶到模板，另用自造資料驗證缺場地時的顯示。館舍移轉時才另驗語系路徑。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "如何定位失敗",
+        "roleA": "看舊頁、新頁和使用者任務是否相配。若內容不可比，先請內容權責確認是否另留舊頁或做新專頁，再寫明解決方案及待核人。",
+        "roleB": "看連結是共用模板、翻譯資料或路徑表帶來，先在本機記一筆能複查的差異。問題跨模板時確認覆蓋範圍，別把每頁都改一次。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "時程與權限",
+        "roleA": "遷移可能要排入活動時程。提案能由策略起草、由網站所有人和內容責任人確認，正式站取證須再看權限。",
+        "roleB": "開發可提交本機樣本與測例，由授權人核合併和正式發布。發布出現非目標頁受影響時，須依既有核准流程決定如何回復。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "入行及作品",
+        "roleA": "行銷、資料或資訊背景可以加速。轉職者最好攜帶映射與內容承接理由，能說明何時要問網站權責，何時只需要判讀離線頁。",
+        "roleB": "資訊工程、資管、自學或職訓都可走，雇主標準不同。從設計或策略轉職，要帶能重開差異、別人可複查測例和說得出基本語意的作品。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "真實苦差",
+        "roleA": "遇到工程及內容人力已排滿，要先排優先。遇到營運想全數換、資源只夠一半，需拿證據解釋分階段做對誰影響較高。",
+        "roleB": "共享模板小改也可能波及其他頁，要查適用邊界和回歸檢查工時。現場工作若有大批短期任務，晚上還可能要留發布支援。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "再往上一層",
+        "roleA": "從一份路徑表擴到整個內容生命週期，能帶多國語系和異動評估。工程估時變更時，照相同原則調整清單。",
+        "roleB": "從單頁走到共用元件和發布品質，能驗不同角色的需求及改動範圍。向主管說維護成本和短期取捨。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "評估成果",
+        "roleA": "上線前看需求如何被承接、決策及驗收是否一致。上線後須有正式搜尋觀察才談檢索或索引。",
+        "roleB": "開發完成看本機範例、差異與測試範圍。正式是否部署、變更是否覆蓋所有模板，要另取同版證據。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "英文館藏活動頁切換繁中時回到舊路徑",
+    "summary": "館方保留繁中與英文新頁。測例顯示繁中切英文已到新址，英文切繁中仍到舊址。",
+    "triggerLabel": "情境起點：",
+    "triggerBody": "九時離線包四版。繁中舊 /tw/old、英文舊 /en/old。新 /tw/exhibit 與 /en/exhibit。內容已確認對應，尚未核發布。",
+    "triggerCaveat": "合成離線 HTML、紙面網址表。不向線上主機送請求，發布和外部索引都以題面狀態為準。",
+    "rows": [
+      {
+        "stage": "確認對應",
+        "roleLabel": "搜尋策略",
+        "tone": "roleA",
+        "verifiedFacts": "館方已核兩語內容互相對應。",
+        "openGaps": "Google 是否跟上變更待查。",
+        "actionAndApproval": "交兩張映射、兩語入口和一個保留舊入口的條件，內容負責人核規格。"
+      },
+      {
+        "stage": "核實作",
+        "roleLabel": "網頁開發",
+        "tone": "roleB",
+        "verifiedFacts": "繁中到英文新址，英文回繁中舊址。",
+        "openGaps": "共用模板與單頁資料之間哪個欄位直接造成仍待查。",
+        "actionAndApproval": "比對本機資料及 HTML，交修訂、兩個往返例與影響範圍。"
+      },
+      {
+        "stage": "發布前保留",
+        "roleLabel": "網站主管",
+        "tone": "neutral",
+        "verifiedFacts": "初次本機對照已知，四版供重做。",
+        "openGaps": "正式上架未核，索引未知。",
+        "actionAndApproval": "主管到點核決，記下次核對本機結果和錯誤條件。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "確認交接完成的條件",
+    "recoveryAcceptanceCriteria": "兩條舊到新映射和雙語切換各自重做。確認繁中到英文以及英文回繁中都到新址，發布和 Google 觀察分別登記。",
+    "defenseLayerNote": "Google 官方遷移文件明確區分網站檢查和搜尋後續。更改既有網址可能需要時間重新檢索，即使規格吻合也無索引保證。"
+  },
+  "payAndCerts": {
+    "title": "找相近的薪資與真正能交的作品",
+    "summary": "搜尋職務及網頁開發的公開表列大於兩個職稱。請按網站規模、工作範圍與職等交叉對照。",
+    "salaryHeading": "臺灣受僱薪資原表怎麼讀",
+    "salaryBody": "勞動部正式原表中，「廣告及行銷專業人員（含企劃）」表 3 為 53,609 元與 81.5 萬元，表 15 的廣告業及市場研究業子欄為 48,580 元與 62.6 萬元。包含廣告與行銷專才，未拆搜尋行銷或 SEO。「資訊及通訊專業人員」表 3 為 75,442 元與 121.3 萬元，表 12 的電腦程式設計、諮詢及相關服務業子欄為 75,138 元與 112.0 萬元。同列也含系統分析、資料庫及網路專長，未獨立編列網頁開發。前一數值是 114 年 7 月全時受僱經常性薪資平均（新臺幣元），後一數值是 113 年全年都在職者的平均薪資所得（新臺幣萬元，不含加班費）。各類受僱者和行業組成不同，無法換算這兩個職稱的實際薪差。\n\n搜尋策略問月薪、成效獎金、客戶或網站數量、績效是否含多語責任。開發問固定薪、年終、值班、發布支援與程式維護。接案則記需求凍結點、測試範圍、必要瀏覽器或裝置和修補時間。\n\n拿同城、近似職級及團隊規模的條件看責任價值。先列固定年薪、達標分、工時、深夜發版頻率和交通。用試用期目標驗接手的是新站、舊站或兩者，以及雇主能否出示可理解的發版流程。",
+    "certs": [
+      {
+        "name": "搜尋行銷策略工作",
+        "officialScope": "一般 SEO 策略沒有通用法定執照。勞發署 SEO 職能和雇主的工作要求可用來對作品、閱讀門檻與能力。",
+        "workplaceBoundary": "掌握網址規劃和成效問法，仍由網站權責人核正式路徑與交付，尤其是跨語系與跨渠道。",
+        "verificationTips": "帶一頁離線遷移案，解釋保留入口與對應選擇，追問誰能判定內容承接。"
+      },
+      {
+        "name": "網頁開發工作",
+        "officialScope": "一般網頁開發無通用法定執照。勞發署前端開發職能涵蓋需求、前端架構和開發。僱用可重資訊背景或技術作品。",
+        "workplaceBoundary": "政府網站委託可能列人員與驗收標準。公開訓練或考證並未授予任何網站發布權。",
+        "verificationTips": "問是否可示範一個校驗範圍有限、原始碼和本機測例都可重開的改動。"
+      }
+    ],
+    "interviewChecklistTitle": "從職缺和聘書核對",
+    "interviewChecklistQuestions": [
+      {
+        "label": "1",
+        "question": "資訊更新日和發版不一致怎麼列？"
+      },
+      {
+        "label": "2",
+        "question": "值班和出勤如何算工時？"
+      },
+      {
+        "label": "3",
+        "question": "試用期間給什麼環境？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "看自己更想定遷移決策，還是交達標的程式",
+    "summary": "用離線網址與兩份語系樣張，各找一處資訊對應、一處程式結果，別用同一欄評兩種工作。",
+    "skillsHeading": "可以練習的技能",
+    "skillsOptions": [
+      {
+        "label": "畫出每語路徑",
+        "summary": "分舊到新映射和兩語切換。",
+        "track": "roleA",
+        "id": "check-1",
+        "interviewQuestions": [
+          "資料缺一個語系版本時誰確認例外？"
+        ]
+      },
+      {
+        "label": "整理保留證據",
+        "summary": "以舊入口實際找得到的資訊為本。",
+        "track": "roleA",
+        "id": "check-2",
+        "interviewQuestions": [
+          "誰可決定某條舊頁暫留？"
+        ]
+      },
+      {
+        "label": "讀模板輸出",
+        "summary": "比本機渲染與資料欄。",
+        "track": "roleB",
+        "id": "check-3",
+        "interviewQuestions": [
+          "共用模板由哪組維護？"
+        ]
+      },
+      {
+        "label": "交往返測例",
+        "summary": "一定要從兩語各走一次。",
+        "track": "roleB",
+        "id": "check-4",
+        "interviewQuestions": [
+          "結果核可前能否推正式？"
+        ]
+      }
+    ],
+    "conditionsHeading": "需要接受的工作條件",
+    "conditionsOptions": [
+      {
+        "label": "接受跨部門等待",
+        "summary": "用同一份已核清冊溝通。",
+        "track": "roleA",
+        "id": "check-5",
+        "interviewQuestions": [
+          "資訊更新日和發版不一致怎麼列？"
+        ]
+      },
+      {
+        "label": "接受發版支援",
+        "summary": "維護工單與錯誤停點可能到夜間。",
+        "track": "roleB",
+        "id": "check-6",
+        "interviewQuestions": [
+          "值班和出勤如何算工時？"
+        ]
+      },
+      {
+        "label": "讀清權限",
+        "summary": "兩種工作都要查誰核規格、誰核正式。",
+        "track": "common",
+        "id": "check-7",
+        "interviewQuestions": [
+          "試用期間給什麼環境？"
+        ]
+      },
+      {
+        "label": "保留職涯作品",
+        "summary": "自造內容和路徑也能展示實際思路。",
+        "track": "common",
+        "id": "check-8",
+        "interviewQuestions": [
+          "去識別後可展示工作成果嗎？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "交來三個舊路徑時，誰認定新頁匹配，誰驗實作？",
+      "雙語互返的測例放哪？誰能核發布、修正或回到上版？"
+    ],
+    "crossTrackNote": "如職缺同時有兩軌工作，逐項問出主要責任、交接對象及有權核定的人。",
+    "offlinePrintHint": "可把勾選結果、實際案例與未回答的面談題存成一張紙。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：移轉後英語頁切錯",
+    "summary": "任選一軌寫短件。以 Google 繁中公開說明或題面為準。網址都只是本機樣張字串。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公開文件：",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "Google 搜尋中心｜變更網址的網站遷移",
+        "href": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=zh-tw",
+        "note": "網址映射及舊到新關聯，發布及索引觀察屬不同階段。"
+      },
+      {
+        "label": "Google 搜尋中心｜網頁本地化版本",
+        "href": "https://developers.google.com/search/docs/specialty/international/localized-versions?hl=zh-tw",
+        "note": "多語版本可標明對應網址，對應關係須可相互讀回。"
+      }
+    ],
+    "factSummaryHeading": "題面與離線資料：",
+    "factSummary": "公開說明將舊到新映射與多語頁面的對應分開。本題只驗使用者看得到的切換連結，搜尋語系標記另查。同一活動的兩種語言應可對照，表示關係不保證 Google 收錄。\n\n九時，離線四版，舊繁中 /tw/old、舊英語 /en/old。新繁中 /tw/exhibit、新英語 /en/exhibit。館方已確認同一活動。繁中樣張指新英語，英語樣張卻指舊繁中。網站主管未核發布，索引無證。內容負責人核映射，開發只交本機修訂。十時再查。",
+    "taskA": {
+      "title": "A 軌｜移轉規格",
+      "instruction": "列時點版本、兩條舊到新與現有往返差異。指定需要留下的例外條件與十時查核，交給誰核規格及誰核發布。"
+    },
+    "taskB": {
+      "title": "B 軌｜本機差異單",
+      "instruction": "列時點版本、現有往返、自身修訂範圍、下一步與核可。寫兩個本機往返驗收和十時查核。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，共用兩項加上所選軌兩項都完成才算通過。",
+    "rubricItems": [
+      "共用：九時四版。繁中到新英語，英語回舊繁中。內容已核對應。",
+      "共用：十時再查，發布未核、索引無證，網站主管核發布。",
+      "A軌：列兩條同語舊至新映射，內容負責人核。",
+      "A軌：用仍提供且新頁未承接的必要內容作保留舊入口的例外。",
+      "B軌：只修英語樣張的繁中連結到新繁中，保持其他欄位。",
+      "B軌：驗兩語互返均到相應新址，留本機狀態。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "九時四版，兩語內容已對應，繁中連新英語、英語回舊繁中。內容端核 /tw/old 到 /tw/exhibit，/en/old 到 /en/exhibit。舊頁若仍服務新頁沒有的必要內容，先留例外。十時查兩條及缺失，網站主管未核發布，索引無證。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "九時四版、同活動已核。繁中去新英語，英語仍回舊繁中。本機只改英語樣張的繁中連結為 /tw/exhibit，保留其他欄。十時驗繁中到 /en/exhibit，英語回 /tw/exhibit。網站主管未核，暫交差異和測例，索引無證。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 天作品",
+    "title": "四週交遷移規格冊或本機開發作品",
+    "summary": "只用離線字串與 HTML，自造網址不對外。每週請另一人按照指定產出查其中一項。",
+    "tracks": [
+      {
+        "id": "portfolio-1",
+        "title": "搜尋行銷與 SEO 策略人員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "用自造館舍頁交內容路徑清冊，讀 Google 移轉說明區分可合併與應保留頁，另一人能看出分類理由。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "規劃合成研習網站的舊頁保留例外。對照 Google 網址遷移原文的舊新網址對應步驟，舊報名停止但舊付款證明仍須能查，另有一則已搬的活動公告。交舊入口作用、保留原因、對應頁及誰核。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "擬兩語內容及入口的發布前驗收，配時程和角色標註，請同學指出一次路徑與語別衝突。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交一份館藏遷移決策報告，列本機已知、風險、責任與索引後續，另一人可以不看對話就接手。"
+          }
+        ]
+      },
+      {
+        "id": "portfolio-2",
+        "title": "網頁開發人員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "用 MDN HTML 入門的段落、清單和連結概念作原件，交兩頁離線活動卡及一張 CMS 欄位到模板的資料流。紙上版也可，標出有場地及未定場地的顯示。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "以自編共用活動卡驗修改。保留三筆有場地、未定場地及已取消資料，對照同一卡片在首頁和活動列表的顯示差異。交給同伴找出哪一處不該顯示硬補的地點。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "交共用活動卡的預期與實測表，至少有場地未定、已取消、可查舊付款證明三種案例。逐筆列接觸到的頁、相依模板及驗收責任；離線結果與正式發布狀態分欄。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交可重開的離線成品與交接備忘，替同學準備版本定位、核可狀態和變更復原條件。"
+          }
+        ]
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "雇主會把 SEO 與前端的學歷當硬條件嗎？",
+      "answer": "依職缺。策略可從內容營運、資料或產品轉入，作品要解釋入口及優先級。開發可從資訊、設計或自學累積，實作測例要可重做。若招募表有學歷、年資或特定語言，直接查用人條件。"
+    },
+    {
+      "id": "faq-2",
+      "question": "同一城市的兩份網站工作聘書要怎麼折算？",
+      "answer": "先把保證月薪乘發放月數，固定給付單列。自然搜尋績效、假日發版、夜間待命與委外加做另算。查策略是否有全站入口決策，工程是否掌握跨語模板驗收；只有催上線或貼模板、無法查結果時按支援職級。再用同城同級的保證年額和含發布、會議、測例的全年時間比較，未寫加班給付就留待核。"
+    },
+    {
+      "id": "faq-3",
+      "question": "升階時哪些新增責任可用來談薪？",
+      "answer": "搜尋端從單頁走到全站語系策略、改版排序及重要決策。開發端從版面走到共用模板、實作品質及技術帶領。向主管確認工作責任哪些真的被升等或另有津貼。"
+    },
+    {
+      "id": "faq-4",
+      "question": "哪種職缺會讓你忙於收拾卻難累積作品？",
+      "answer": "只說確保 Google 收錄或要流量但沒有內容決策權。或要求三天發版、沒有本機查驗條件和回復責任。面談拿一個發版例詢問如何驗證、反映故障與算出勤。"
+    },
+    {
+      "id": "faq-5",
+      "question": "同城兩邊怎樣換算固定年額和工時？",
+      "answer": "先找同城、同層級、相同網站數與應援時段。固定月薪乘保障月數另列獎金，把跨語會議、測試、假日發版與交通算進投入，再查是否有保障的補休或加班給付。"
+    },
+    {
+      "id": "faq-6",
+      "question": "2026 年 AI 產生的路徑表和程式可以直接用嗎？",
+      "answer": "AI 可整理既有頁面、產生模板提案及本機測例，需查映射是否承接原資訊、改動是否波及另一語系與工程實作是否經核。Google 可自行判讀，不保證收錄或生成式搜尋採用。"
+    }
+  ],
+  "tools": {
+    "title": "選下一個職涯探索工具",
+    "summary": "用離線網址與兩份語系樣張，各找一處資訊對應、一處程式結果，別用同一欄評兩種工作。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "興趣｜60 題",
+        "meta": "興趣｜60 題",
+        "tone": "neutral",
+        "title": "何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "purposeHint": "想找到有興趣的活動",
+        "description": "先找想投時間的工作活動，縮窄方向。",
+        "ctaLabel": "查看工作興趣"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式｜94 題",
+        "meta": "工作方式｜94 題",
+        "tone": "accent",
+        "title": "職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "purposeHint": "在意環境與工時",
+        "description": "將工作方式和實際職缺條件並排。",
+        "ctaLabel": "對照工作方式"
+      },
+      {
+        "id": "compare",
+        "badge": "任選兩職業",
+        "meta": "任選兩職業",
+        "tone": "roleA",
+        "title": "職業對照工具",
+        "href": "/zh-TW/career/compare",
+        "purposeHint": "搜尋時看見另一種職務",
+        "description": "另選兩個職業查各自的工作產出。",
+        "ctaLabel": "另選兩職業"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談及作品",
+        "meta": "面談及作品",
+        "tone": "roleB",
+        "title": "職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet",
+        "purposeHint": "要帶問題去找雇主",
+        "description": "留下面談要問的技能、職缺和查證動作。",
+        "ctaLabel": "填職業探索工作表"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業的完整介紹",
+    "profileLinks": [
+      {
+        "label": "搜尋行銷與 SEO 策略人員",
+        "href": "/zh-TW/career/jobs/search-marketing-strategists"
+      },
+      {
+        "label": "網頁開發人員",
+        "href": "/zh-TW/career/jobs/web-developers"
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "臺灣薪資調查正式原件",
+      "links": [
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式全文",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30",
+          "note": "詳細表 3 位於印刷頁 6–11，薪資口徑及行業分欄可回讀同一正式報告。"
+        },
+        {
+          "label": "勞動部｜表 15 廣告業及市場研究業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435015.ods",
+          "note": "廣告及行銷專業人員（含企劃），表 3 原表列 71（74,743 人），表 15 原表列 46／試算表資料列 44（5,389 人）。工時與職業範圍以正式調查說明為準。"
+        },
+        {
+          "label": "勞動部｜表 12 電腦程式設計、諮詢及相關服務業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435012.ods",
+          "note": "資訊及通訊專業人員，表 3 原表列 73（159,804 人），表 12 原表列 31／試算表資料列 29（49,205 人）。工時與職業範圍以正式調查說明為準。"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "工作內容與制度原件",
+      "links": [
+        {
+          "label": "Google 搜尋中心｜變更網址的網站遷移",
+          "href": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=zh-tw",
+          "note": "網址映射及舊到新關聯，發布及索引觀察屬不同階段。"
+        },
+        {
+          "label": "Google 搜尋中心｜網頁本地化版本",
+          "href": "https://developers.google.com/search/docs/specialty/international/localized-versions?hl=zh-tw",
+          "note": "多語版本可標明對應網址，對應關係須可相互讀回。"
+        },
+        {
+          "label": "勞發署工作百科｜網頁設計師",
+          "href": "https://jobooks.taiwanjobs.gov.tw/News2_Content.aspx?Key=&n=351&s=1945",
+          "note": "工作描述包含使用者需求介面雛型、使用性評估與介面優化。"
+        },
+        {
+          "label": "勞發署 iCAP｜網站前端開發人員",
+          "href": "https://icap.wda.gov.tw/File/datum/105033001v4.pdf#page=1",
+          "note": "第一至二頁列需求、架構、開發及測試概念。"
+        },
+        {
+          "label": "勞發署 iCAP｜SEO 網站優化工程人員",
+          "href": "https://icap.wda.gov.tw/ap/resources_datum_list_detail.php?I=IDC3512-001v2",
+          "note": "臺灣職能參照，策略職與執行職的實際範圍依雇主。"
+        },
+        {
+          "label": "數位發展部｜政府網站服務管理",
+          "href": "https://web.moda.gov.tw/digital-affairs/digital-service/guide/380",
+          "note": "政府網站服務管理規範與維運指引。適用範圍見原件。"
+        },
+        {
+          "label": "Google 搜尋中心｜AI 功能",
+          "href": "https://developers.google.com/search/docs/appearance/ai-features?hl=zh-tw",
+          "note": "依一般搜尋基礎，符合條件仍不保證檢索、收錄、呈現或引用。"
+        },
+        {
+          "label": "MDN｜HTML 入門及結構",
+          "href": "https://developer.mozilla.org/zh-TW/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax",
+          "note": "HTML 元素與結構、連結和頁面內容。用於自編模板的欄位實作，不推搜尋結果。"
+        }
+      ]
+    }
+  ]
+}

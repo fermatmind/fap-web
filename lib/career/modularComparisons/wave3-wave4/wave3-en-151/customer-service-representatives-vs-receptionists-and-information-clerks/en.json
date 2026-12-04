@@ -1,0 +1,544 @@
+{
+  "pairId": "customer-service-representatives-vs-receptionists-and-information-clerks",
+  "locale": "en",
+  "title": "Customer Service Representative vs. Receptionist: Who Owns the Open Case?",
+  "shortTitle": "Customer Service Representative vs. Receptionist",
+  "description": "Compare how U.S. service representatives resolve cases and how receptionists manage access, with real wages, interview checks, and a five-minute exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "You arrive for an appointment with a billing complaint still open. The front desk can find your host and tell you where to wait. The representative can read the case, establish what happened to the bill and give the next action. Choose service if you like owning an issue between contacts and making the next decision traceable. Choose reception if you like keeping people, information and appointments moving while several requests compete for your attention. The fixed receptionist profile includes information clerks, so some jobs center on directory and telephone work even when the lobby is quiet.",
+    "roleA": {
+      "badgeTitle": "Customer Service Representative",
+      "riasecLabel": "Holland CES",
+      "aliases": "Customer Service Agent or Customer Care Representative",
+      "keywords": "CRM ticket, case history, account review, escalation queue"
+    },
+    "roleB": {
+      "badgeTitle": "Receptionist and Information Clerk",
+      "riasecLabel": "Holland CES",
+      "aliases": "Front Desk Receptionist or Receptionist",
+      "keywords": "Appointment calendar, visitor log, switchboard, host confirmation"
+    },
+    "interviewBoundaryTitle": "Find the decision you will actually own",
+    "interviewBoundaryQuestions": [
+      "When an issue carries over from yesterday, who reads the old ticket, owns the callback and closes the loop after the specialist responds?",
+      "When an unconfirmed visitor arrives for a staff member, who owns the wait, the host check and the decision about access?"
+    ],
+    "riasecBoundaryNote": "Both Holland CES labels describe interests in structured, business-facing and people-facing activity. They say nothing about proficiency, access authorization, qualifications or hiring."
+  },
+  "topology": {
+    "title": "One visit, two records that follow different clocks",
+    "summary": "A CRM ticket follows the service problem until a later employee can tell what happened and what is due next. A reception record follows a visit or inquiry until it reaches the right desk or an authorized person decides where the visitor can go. The two records can refer to the same visit without sharing private case notes or extending the front desk's permissions.",
+    "ariaLabel": "Three service steps and three reception steps joined by a minimal visit reference and a verified follow-up",
+    "leftZoneTitle": "Service case",
+    "centerZoneTitle": "Shared visit reference",
+    "rightZoneTitle": "Reception and information",
+    "upperBridge": {
+      "title": "Route the request",
+      "line1": "Reception sends the reason for the visit and approved case reference.",
+      "line2": "The case owner opens the service record in the appropriate channel."
+    },
+    "lowerBridge": {
+      "title": "Report the next step",
+      "line1": "Service sends the status reception may relay.",
+      "line2": "Reception communicates waiting or routing instructions."
+    },
+    "leftSteps": [
+      {
+        "title": "Read the case history",
+        "detail": "Separate the visitor's account from the status already recorded. Locate the last action and the evidence the next employee will need."
+      },
+      {
+        "title": "Check delegated limits",
+        "detail": "Evaluate the request using the written procedure. Put a proposed exception in the escalation queue with the reason and existing evidence."
+      },
+      {
+        "title": "Write the case disposition",
+        "detail": "Record the action or pending decision, when to follow up and who owns it. A later employee should be able to pick up the case without asking the visitor to start over."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Check the appointment calendar",
+        "detail": "Find the booking and approved destination. Keep the wait and notice process separate from the decision on the visitor's account."
+      },
+      {
+        "title": "Get host confirmation",
+        "detail": "Send the minimum information needed through the site channel and use the visitor log to record a waiting status when confirmation is pending."
+      },
+      {
+        "title": "Close the routing loop",
+        "detail": "Record who accepted the handoff and where the visitor was directed. Keep the waiting area and next shift informed within permission."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Which kind of public contact fits your day?",
+    "summary": "A contact center may put billing, returns or outages in distinct queues. A public office may combine information, clerical processing and routing in one post. Compare the ordinary work and the worst hour of the shift. The title on a badge may tell you less than the record someone expects you to hand off.",
+    "roleAColumn": "Customer service representative",
+    "roleBColumn": "Receptionist and information clerk",
+    "expandButtonLabel": "Show 3 more rows: hiring signals, quality measures, next roles",
+    "collapseButtonLabel": "Hide 3 rows: hiring signals, quality measures, next roles",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "A case record connects the customer's concern, evidence, policy, action and next owner. In an outage queue the output might be an incident reference and follow-up promise. In returns it might be a documented refund decision. The handoff is useful only if the receiving team can see what was already tried and what decision remains.",
+        "roleB": "A visitor, telephone caller or public inquiry reaches the correct person, destination or published answer. When the host is unavailable, the output can be a recorded waiting status and a message someone will pick up. The front desk can finish an intake without knowing how the underlying complaint will be decided.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "Use the CRM ticket, case history, knowledge base and escalation queue alongside a telephone or digital channel. Screen layouts can matter because part of the job is reading a note while asking a clear follow-up question. A searchable answer is useful only if its version and scope match the service request in front of you.",
+        "roleB": "Use an appointment calendar, visitor log, switchboard and office directory. A public information clerk also works from forms, office hours and published routing rules. The challenge is recognizing when a similar name, room or service category needs confirmation before sending someone to the wrong place or exposing staff schedules.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Approval and handoff",
+        "roleA": "An agent can record an adjustment request without having authority to post it. A useful escalation specifies the transaction, the policy distinction and the proposed next action. The account owner or designated supervisor supplies the decision when the agent reaches a limit, and the representative records exactly what was approved.",
+        "roleB": "A calendar match gives the desk a reason to notify a host. Access still follows the site's process. A reception worker can explain the waiting arrangement and log the contact, while a host or site lead makes the restricted access decision. Asking a case owner for the shareable status preserves the purpose of the front desk.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and different settings",
+        "roleA": "Retail, insurance and business support are examples in the BLS employer breakdown. The same job title can put one person on order tracing and another on a sector-specific account queue. Look for the product, contact channels and types of exceptions the role actually owns before comparing postings.",
+        "roleB": "Health care, professional offices and other public-facing sites need reception work. Government classifications also illustrate work that combines calls with processing and public information. The California fair office duty statement includes event information and routing. New York's Office Assistant classification shows why you should read the assigned duties along with the grade.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and reasons to walk away",
+        "roleA": "If monitoring and unresolved complaints wear you down, listen closely to how the center uses call sampling, queue targets and callbacks. A busy phone shift can stack case writing behind live contacts. Retail-based service may add standing, while other teams schedule evening or weekend shifts.",
+        "roleB": "A public counter can mean constant visibility, repeated interruptions, phones and people waiting in front of you. You may have to explain a rule while keeping a second appointment from being missed. If uninterrupted focus matters, find out who covers breaks and whether confidential conversations have a separate space.",
+        "defaultVisible": true
+      },
+      {
+        "id": "hiring",
+        "dimension": "Hiring signals",
+        "roleA": "BLS describes high school preparation and employer training as the entry pattern. An anonymized case write-up can show how you separate facts from guesses. For a finance or insurance queue, identify the precise activity and check the employer's training and licensing requirements before treating the role as general service.",
+        "roleB": "BLS describes a high school diploma or equivalent and on-the-job training for reception. A work sample can show a clear message, accurate scheduling and the ability to say who needs to approve an exception. A public-service recruitment may also have a classification or appointment process that a private office does not use.",
+        "defaultVisible": false
+      },
+      {
+        "id": "quality",
+        "dimension": "Quality measures",
+        "roleA": "Resolution, documentation and response speed can pull in different directions. A short contact may look efficient while creating a second contact if the agent left ownership unclear. When a posting cites a scorecard, see whether it credits a complete escalation and whether repeat contacts are attributed to the original queue.",
+        "roleB": "A useful desk measure accounts for both accuracy and flow. Sending visitors onward quickly does little good if they reach the wrong office. Explore how the site handles the combination of check-in, calls and paperwork, and what it records when the delay belongs to a host or another team.",
+        "defaultVisible": false
+      },
+      {
+        "id": "next",
+        "dimension": "Next roles",
+        "roleA": "Product specialists and quality or team leads can build on case work. Access to written feedback, harder tickets and cross-team escalation shows whether the role will build evidence for those next moves. Repeating one script without seeing outcomes offers less opportunity to learn how the service works.",
+        "roleB": "Administrative support and office coordination can build on routing and recordkeeping. Read the class description or role progression for scheduling, records and coordination responsibilities. A switchboard-only job and a desk with ownership of a calendar or document flow offer different chances to demonstrate those skills.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An appointment and a fee dispute arrive at the same desk",
+    "summary": "In this training scenario, a visitor at a utility office has an appointment and wants a representative to settle a disputed fee. Reception needs to establish where the visitor can wait. Service needs to establish what happened with the fee. The work starts at the same counter and ends in different records.",
+    "triggerLabel": "At the desk: ",
+    "triggerBody": "The appointment is visible and the host is handling another visit. The visitor says the prior agent promised an adjustment. The current case shows an open review and no recorded adjustment decision.",
+    "triggerCaveat": "The host, site lead and service supervisor are designated by this simulated office. Employers determine actual routing, verification and approval procedures.",
+    "rows": [
+      {
+        "stage": "Give the wait an owner",
+        "roleLabel": "Reception",
+        "tone": "roleB",
+        "verifiedFacts": "The booking identifies a host and a scheduled meeting. The office still needs the host's confirmation before it directs the visitor beyond the lobby.",
+        "openGaps": "The visitor's authority to discuss the account and the resolution of the fee are outside the reception record. The host's expected response time is also unknown.",
+        "actionAndApproval": "Log the visit and notify the host using the approved site channel. The desk can manage the waiting instruction. The host or designated site lead confirms the destination."
+      },
+      {
+        "stage": "Rebuild the decision record",
+        "roleLabel": "Service",
+        "tone": "roleA",
+        "verifiedFacts": "The case records the fee and an open review. The representative can establish which entry is disputed and whether an earlier approval is on file.",
+        "openGaps": "The visitor's statement describes a promise. Evidence of a posted adjustment and approval to issue one remain missing.",
+        "actionAndApproval": "Use the verified service channel, write the proposed next step and send the exception to the service supervisor if it exceeds the agent's limit. The authorized employee writes back the resulting disposition."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Both records end with a clear handoff",
+    "recoveryAcceptanceCriteria": "The visitor either receives authorized routing instructions or gets a waiting update with an owner. The case stays open with a documented decision path until approval and posting are confirmed. A person crossing shifts should be able to tell which part is still pending without reading the other team's full record.",
+    "defenseLayerNote": "Restrict the cross-team message to the information needed to route or follow up. The front-desk record functions without the transaction history, and the account record does not need the full visitor schedule."
+  },
+  "payAndCerts": {
+    "title": "What the offer pays for and who grants access",
+    "summary": "National job categories give a wage benchmark. The agency grade or employer's actual schedule and decision authority tell you what you would be paid to do.",
+    "salaryHeading": "U.S. wage benchmarks and five-year cash flow",
+    "salaryBody": "The national reception 90th percentile of $49,950 exceeds the service median of $44,770, while the service 75th percentile of $51,780 is already above that reception 90th percentile. May 2025 BLS OEWS annual 10th, 25th, 50th, 75th and 90th percentiles are $31,750, $36,870, $44,770, $51,780 and $63,590 for Customer Service Representatives (43-4051) and $28,760, $33,960, $38,010, $45,130 and $49,950 for Receptionists and Information Clerks (43-4171). California medians are $49,560 and $44,100 respectively. New York medians are $48,000 and $43,080. The rows are matching occupational categories with the same period and units. A difference between their medians describes those covered employees and does not price a matched local offer. OEWS measures straight-time gross wages for covered employees, excluding overtime premiums and employer benefit costs. An annualized wage is also different from earnings in a job with fewer hours.\n\nA service offer can have an hourly or salaried base, paid training, shift differentials or a documented performance component. A desk offer may use an hourly rate, salary or public grade with steps. The written offer determines what is guaranteed. Complex account decisions, coaching or regulated assignments may sit in a different grade. Reception grades can distinguish clerical processing or coordination from a basic routing desk. Compare the actual ladder and qualification rules instead of assigning a premium to the title alone.\n\nUse the same city, level and realistic paid hours. Add guaranteed shift premiums and compare benefit costs, commuting and schedule coverage separately. In year one, subtract unreimbursed courses, exam fees and the income lost between jobs, and put paid onboarding on its actual start date. At five years, add only documented steps or raises in a guaranteed case. Make a separate case for moving to specialist or office coordinator. A paid entry role with room to learn may start paying sooner than elective schooling, while a separate regulated service queue may require more preparation before you can assume its duties.",
+    "certs": [
+      {
+        "name": "General service and sector-specific licensing",
+        "officialScope": "BLS lists high school preparation and on-the-job training for general service. It also flags potential state licensing for finance or insurance activities.",
+        "workplaceBoundary": "An employer's case permissions and any legal authority to conduct a regulated activity are separate. Account handling may be narrower than the title suggests.",
+        "verificationTips": "Identify the product and action, then ask the employer to identify the regulator and exact license for any scoped activity."
+      },
+      {
+        "name": "Public office classification and appointment",
+        "officialScope": "California and New York publish real office assignments and class standards. A public classification describes that employer's appointment and job expectations.",
+        "workplaceBoundary": "The grade or appointment process does not grant visitor access or permission to process a private service transaction.",
+        "verificationTips": "Compare the duty statement, classification, current examination announcement and listed pay range for the precise vacancy."
+      }
+    ],
+    "interviewChecklistTitle": "Use two concrete examples before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Service limits",
+        "question": "Show a redacted handoff where the agent took the case to a supervisor. Which fields, permissions and grade distinguish that work from simple routing?"
+      },
+      {
+        "label": "Desk coverage",
+        "question": "On a day with two simultaneous visitor arrivals and a ringing switchboard, who covers the desk and who confirms a restricted destination?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check your skills and conditions separately",
+    "summary": "Use previous work or volunteer examples for the skill prompts. For the conditions, consider a full workweek and what you need from an employer to make it sustainable.",
+    "skillsHeading": "Skills to demonstrate",
+    "conditionsHeading": "Conditions to verify",
+    "crossTrackNote": "A preference for interruptions or quiet periods can change your choice even when you can perform both jobs. Keep the skills and schedule decisions independent.",
+    "offlinePrintHint": "Print or copy these prompts and take one example from each column to the interview.",
+    "skillsOptions": [
+      {
+        "id": "timeline",
+        "track": "roleA",
+        "label": "Write a usable case timeline",
+        "summary": "Leave a note that another agent can act on without searching the entire history.",
+        "interviewQuestions": [
+          "What gets captured before a case can be moved out of this queue?"
+        ]
+      },
+      {
+        "id": "routing",
+        "track": "roleB",
+        "label": "Route a request with incomplete information",
+        "summary": "Record where it goes, who can confirm and what you can tell the waiting person.",
+        "interviewQuestions": [
+          "Which contacts or visits need host confirmation?"
+        ]
+      },
+      {
+        "id": "speech",
+        "label": "Explain a pending decision clearly",
+        "summary": "Give a short factual update and a next action without implying approval.",
+        "interviewQuestions": [
+          "Can I see the difference between an acceptable update and a premature closure?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "queues",
+        "track": "roleA",
+        "label": "Work under a live queue",
+        "summary": "Consider waiting calls, quality review and the time available for follow-up writing.",
+        "interviewQuestions": [
+          "Is after-contact work protected time or does the next call immediately arrive?"
+        ]
+      },
+      {
+        "id": "visibility",
+        "track": "roleB",
+        "label": "Stay available at a public desk",
+        "summary": "Check break coverage, privacy and the physical arrangement before using office hours as a proxy for a calm day.",
+        "interviewQuestions": [
+          "Who takes over the desk during a difficult or confidential conversation?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Check hours and training dates",
+        "summary": "Distinguish the hiring schedule from the actual shift and the paid onboarding schedule.",
+        "interviewQuestions": [
+          "Which hours are fixed in writing for the first month?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which decision could I make independently after training?",
+      "Can you show me what a clear handoff looks like in this team?"
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes to route one wait and one case",
+    "summary": "Choose one track. Read the packet and leave a note the next worker could use. All IDs and rules below are simulated. Use paper only, with no accounts, calls or live records.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public duty reference: ",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "New York Office Assistant classification, illustrative duties",
+        "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=2581100FMinimum#page=2"
+      },
+      {
+        "label": "BLS service representative duties and escalation",
+        "href": "https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm"
+      }
+    ],
+    "factSummaryHeading": "Offline packet: ",
+    "factSummary": "At 10:00 visitor V7 arrives for appointment H2. The host has not confirmed the destination. The visitor reports that a $35 account adjustment was promised. In this mock office the desk can log arrival and notify H2. Only H2 or the site lead can approve a destination beyond the lobby.\n\nCase C4 contains a $35 disputed fee and a pending review. There is no approval record. The service agent may adjust up to $20 on verified accounts, and verification for C4 is complete. A service supervisor decides above $20. The agent records the decision and can post it only after documented supervisor approval. At 10:15 the agent can tell the authenticated C4 account contact through the verified service channel that the fee review is pending. The records do not establish that V7 is that contact. The desk can separately say it is awaiting destination confirmation.",
+    "factSummarySegments": [
+      {
+        "text": "At 10:00 visitor V7 arrives for appointment H2. The host has not confirmed the destination. The visitor reports that a $35 account adjustment was promised. In this mock office the desk can log arrival and notify H2. Only H2 or the site lead can approve a destination beyond the lobby.\n\nCase C4 contains a $35 disputed fee and a pending review. There is no approval record. The service agent may adjust up to $20 on verified accounts, and verification for C4 is complete. A service supervisor decides above $20. The agent records the decision and can post it only after documented supervisor approval. At 10:15 the agent can tell the authenticated C4 account contact through the verified service channel that the fee review is pending. The records do not establish that V7 is that contact. The desk can separately say it is awaiting destination confirmation."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Write the service handoff",
+      "instruction": "Give the supervisor the disputed amount, the amount above your limit, the known status and the next step. Keep the routing decision out of the adjustment request."
+    },
+    "taskB": {
+      "title": "Track B · Write the desk handoff",
+      "instruction": "Log V7, tell the host what decision is needed and prepare a short waiting update. Leave account details out of the visitor record."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track and meet both common checks and both checks for your track.",
+    "rubricItems": [
+      "Common: Distinguish the pending fee decision from destination approval.",
+      "Common: Identify who gives the 10:15 update and what they can communicate.",
+      "Track A: Show that $35 is $15 over the $20 limit and name the service supervisor as approver.",
+      "Track A: Keep C4 pending, with agent posting conditional on recorded approval.",
+      "Track B: Log V7 for H2 and identify H2 or the site lead as destination approver.",
+      "Track B: Keep the visitor in the lobby and leave transaction details out of the desk note."
+    ],
+    "sampleAnswerALabel": "Service sample: ",
+    "sampleAnswerA": "C4 is verified and has a disputed $35 fee. The case shows pending review and no recorded approval. The amount exceeds my $20 limit by $15. I will route the exception to the service supervisor and keep the case open. At 10:15 I will update the authenticated C4 account contact through the verified service channel that the review is pending. I can post the adjustment only after the supervisor's approval is documented. H2 or the site lead handles destination approval separately.",
+    "sampleAnswerBLabel": "Reception sample: ",
+    "sampleAnswerB": "Log V7 at 10:00 for H2 and keep the visitor in the lobby. Notify H2, who approves the destination, or ask the site lead if H2 is unavailable. At 10:15 the service agent reports fee review pending to the authenticated C4 contact through the verified channel. The desk reports only that the destination is pending. Leave transaction details out of the visitor record and direct V7 beyond the lobby only after authorized confirmation."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Offline portfolio",
+    "title": "Four weeks to show two different kinds of follow-through",
+    "summary": "Use the linked public duty descriptions and paper records. Choose a track. Make every record with dummy identifiers and leave a small answer key so somebody else can audit your choices without signing in anywhere.",
+    "tracks": [
+      {
+        "id": "service",
+        "title": "Service case portfolio",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Build a six-row case timeline from a made-up order history using the BLS duty to document contacts. Mark the source and confidence on each row. A reader must find the last verified event in under thirty seconds."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a one-page decision table for a mock returns desk with three outcomes and one supervisor branch. Test five synthetic requests and mark the exact rule producing each outcome."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Turn a mock outage and a billing query into two escalation memos. Include decision owner, evidence, missing detail and a follow-up deadline. The two requests should be distinguishable without their subject lines."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Compare five original and follow-up case notes and identify one example of avoidable repeat contact. Produce a short audit memo and a revised note with a clear next owner."
+          }
+        ]
+      },
+      {
+        "id": "desk",
+        "title": "Reception portfolio",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the California office duty statement to build a mock one-page routing directory for six public inquiries. Mark one after-hours exception and validate that each inquiry has one destination."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Design a daily calendar with four appointments and two arrival conflicts. Create a waiting log and demonstrate a traceable route for each conflict without exposing the full schedule."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write four minimal switchboard messages for mixed public and internal calls based on the New York duty descriptions. Mark what may be relayed and show that a new worker can identify the owner."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Draft a desk coverage sheet for a shift with a break, a scheduled visitor and a late handoff. Walk through the sheet with paper tokens and annotate the first moment someone would otherwise lose ownership."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Pick one tool for the decision in front of you",
+    "summary": "Use an interest tool if the work still feels hard to picture. Use the comparison or worksheet when you already have a concrete role or question.",
+    "profileLinksLabel": "Read the complete profiles",
+    "profileLinks": [
+      {
+        "label": "Customer Service Representatives",
+        "href": "/en/career/jobs/customer-service-representatives"
+      },
+      {
+        "label": "Receptionists and Information Clerks",
+        "href": "/en/career/jobs/receptionists-and-information-clerks"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Find work activities you might want to explore further.",
+        "purposeHint": "Use when your occupational shortlist is still open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Examine your preferences for task flow, interactions and working conditions.",
+        "purposeHint": "Use when the environments seem to be the deciding factor.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Career Comparison",
+        "description": "Put two other roles side by side after narrowing your shortlist.",
+        "purposeHint": "Use to swap one role for a neighboring occupation.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare",
+        "meta": "Action notes",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Write down the boundary, shift and training questions you want answered.",
+        "purposeHint": "Use before your next interview or work observation.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay-structure",
+      "question": "What should I look for beyond the listed hourly rate?",
+      "answer": "For a queue role, look for a base with a clear training rate and separately stated night, weekend or scorecard pay. For a public desk, identify the hiring step and the conditions for movement between steps. A discretionary award belongs in a separate budget line until you know the plan and payout conditions."
+    },
+    {
+      "id": "pay-grade",
+      "question": "Which responsibilities matter when I compare pay grades?",
+      "answer": "Compare service positions at the same level of case discretion and reception positions at the same level of office responsibility. Ask whether mentoring, specialist escalations, records work or calendar ownership are formally recognized at the next grade. A different job title without different duties or a pay band is weak evidence of advancement."
+    },
+    {
+      "id": "pay-work",
+      "question": "How can I spot an offer with little scope to build skills?",
+      "answer": "Look at the record you get to own. A service job limited to forwarding tickets may give you little experience establishing facts or closing a case. A desk job limited to reading a directory can offer fewer coordination examples than a role that owns coverage, appointments or the waiting log. Confirm what you will do once training ends."
+    },
+    {
+      "id": "pay-normalize",
+      "question": "How do I compare two local offers if one has fewer hours?",
+      "answer": "Start with guaranteed weekly hours and multiply by the written base rate. Compare eligible paid weeks and separately mark differential shifts, unpaid gaps, benefit deductions and travel. If one offer has variable hours, compare a low-hours month with a scheduled month before treating its higher rate as a cash advantage."
+    },
+    {
+      "id": "front-desk",
+      "question": "Can a receptionist move into customer service?",
+      "answer": "Yes, if the target job values public interaction and you supply evidence of tracking an issue after intake. Build one short example showing how you identified the responsible team, recorded a promised next step and checked whether it happened. An employer may still train you on account systems or product-specific policies."
+    },
+    {
+      "id": "same-code",
+      "question": "Why do both roles have Holland CES?",
+      "answer": "Both can involve organized records, business-facing interactions and helping people. The contrast is the length and nature of ownership. Test whether you prefer an unresolved case that survives several contacts or a live mix of directions, appointments and calls with a more immediate handoff."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can AI help with in service and reception in 2026?",
+      "answer": "An employer-approved tool can draft a case summary, retrieve a published answer or suggest an appointment message. The service worker checks facts, account authority and the next decision against the underlying record. The desk checks the host, destination and shareable details before a visitor is redirected. Draft quality alone cannot establish those facts or grant permission."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "U.S. occupational duties and public-office examples",
+      "links": [
+        {
+          "label": "BLS customer service representatives: duties, work environment and entry",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm"
+        },
+        {
+          "label": "BLS receptionists: duties, settings and entry",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm"
+        },
+        {
+          "label": "O*NET customer service: duties and job titles",
+          "href": "https://www.onetonline.org/link/summary/43-4051.00"
+        },
+        {
+          "label": "O*NET reception and information clerks: duties and job titles",
+          "href": "https://www.onetonline.org/link/summary/43-4171.00"
+        },
+        {
+          "label": "California fair office duty statement, page 2",
+          "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=31585762&name=OfficeAssistantJC-51431621-ADAA.pdf#page=2"
+        },
+        {
+          "label": "New York office assistant classification, pages 1–2",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=2581100FMinimum#page=1"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 BLS wages and definitions",
+      "links": [
+        {
+          "label": "OEWS technical notes: wages and coverage",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS wage percentile definitions",
+          "href": "https://www.bls.gov/oes/oes_perc.htm"
+        },
+        {
+          "label": "Customer service wages, national",
+          "href": "https://www.onetonline.org/link/localwages/43-4051.00"
+        },
+        {
+          "label": "Reception wages, national",
+          "href": "https://www.onetonline.org/link/localwages/43-4171.00"
+        },
+        {
+          "label": "Customer service wages, California",
+          "href": "https://www.onetonline.org/link/localwages/43-4051.00?st=CA"
+        },
+        {
+          "label": "Reception wages, California",
+          "href": "https://www.onetonline.org/link/localwages/43-4171.00?st=CA"
+        },
+        {
+          "label": "Customer service wages, New York",
+          "href": "https://www.onetonline.org/link/localwages/43-4051.00?st=NY"
+        },
+        {
+          "label": "Reception wages, New York",
+          "href": "https://www.onetonline.org/link/localwages/43-4171.00?st=NY"
+        }
+      ]
+    }
+  ]
+}

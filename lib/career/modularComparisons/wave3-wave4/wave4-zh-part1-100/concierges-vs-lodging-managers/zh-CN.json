@@ -1,0 +1,649 @@
+{
+  "pairId": "concierges-vs-lodging-managers",
+  "locale": "zh-CN",
+  "title": "礼宾员 vs 住宿运营经理：接驳取消时，谁安顿客人，谁调动全班",
+  "description": "区分酒店礼宾的客人安排与住宿经理的跨部门调度、房态和成本责任，附接驳试做、薪资边界和双轨作品。",
+  "regionLabel": "中国大陆职场",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "一辆班车临时取消，门口几组客人都赶着出发。礼宾要把每组的时间和通行需要问清，住宿运营经理要决定车辆和人手去哪儿，让大厅和房务还能继续工作。礼宾的成果是这一位客人拿着确认能走；住宿运营经理的成果是整个班次有可执行的优先次序、授权记录和可交班的异常清单。读酒店值班经理或运营主管职位时，特别核它是前厅当班管理、整个住宿点的经营，还是某个部门的例外处理。职位再宽，也不等于自动得到付款、放房或住客登记权限。",
+    "roleA": {
+      "badgeTitle": "礼宾员",
+      "riasecLabel": "霍兰德 SEC",
+      "aliases": "酒店礼宾、宾客服务、行李服务，岗位可能覆盖迎送和寄存。",
+      "keywords": "班车、交班簿、行李号、时限和对客确认"
+    },
+    "roleB": {
+      "badgeTitle": "住宿运营经理",
+      "riasecLabel": "霍兰德 ECS",
+      "aliases": "住宿运营、店长、值班经理、前厅经理，授权范围分开看。",
+      "keywords": "调度表、PMS 房态、维修锁房、放房规则和复盘"
+    },
+    "interviewBoundaryTitle": "面试时直接问",
+    "interviewBoundaryQuestions": [
+      "礼宾在替代服务中，只收集需求，还是可以联系外包商并按已批准容量发通知？",
+      "运营岗能调客房、工程与前台的哪些资源？住宿登记、付款和维修锁房由谁分别处理？"
+    ],
+    "riasecBoundaryNote": "霍兰德三字代码反映这类职业活动的兴趣排序。选岗还要用作品、现场条件和用人单位的要求核对，代码不能推断胜任、持证或录用。"
+  },
+  "topology": {
+    "title": "从单客服务到整班保障",
+    "summary": "直接看两个交付：一张能交给客人的服务确认，以及一张其他班组都能执行的当班计划。高峰时谁抽人、哪里保留窗口、何时补证，要在计划里写具体。",
+    "ariaLabel": "礼宾员和住宿运营经理的三步交接图",
+    "leftZoneTitle": "礼宾员",
+    "leftSteps": [
+      {
+        "title": "收客人需求",
+        "detail": "记组别、人数、硬时限与无障碍需要；行李数另填，少写个人资料。"
+      },
+      {
+        "title": "核单项服务",
+        "detail": "从调度表读已确认座位和窗口；未核容量的不进入对客确认。"
+      },
+      {
+        "title": "逐组通知",
+        "detail": "写乘车点和报到窗口，记录回应，未安排的人交下一班。"
+      }
+    ],
+    "centerZoneTitle": "交班簿与当班值班表",
+    "upperBridge": {
+      "title": "需求上行",
+      "line1": "组别、硬时限和无障碍需求",
+      "line2": "不随便承诺未批准资源"
+    },
+    "lowerBridge": {
+      "title": "方案回传",
+      "line1": "批准范围、调度员回执",
+      "line2": "礼宾据此逐组通知"
+    },
+    "rightZoneTitle": "住宿运营经理",
+    "rightSteps": [
+      {
+        "title": "盘当班资源",
+        "detail": "把排队人数、可调人员、车辆、客房和工程任务放在一张可回查表。"
+      },
+      {
+        "title": "批准并分派",
+        "detail": "按当班授权选方案，留审批时点；调度员执行车辆安排，其他岗位按各自权限办理。"
+      },
+      {
+        "title": "交接和复盘",
+        "detail": "核执行回执，追未服务对象和下一更新时点；检查保留岗位有没有断档。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "工作内容与入行对照",
+    "summary": "先看两岗位承担多少人和多少班的交付，再展开看经验门槛、周期及成长路径。运营岗要管理房务与前厅之间的条件，不能只看头衔是否带经理。",
+    "roleAColumn": "礼宾员",
+    "roleBColumn": "住宿运营经理",
+    "expandButtonLabel": "展开其余3行",
+    "collapseButtonLabel": "收起入行与岗位去向",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "核心交付物",
+        "roleA": "按宾客的特殊需求完成迎送、行李、出行或代办；单客服务单记录时间、地点、确认与未决项。",
+        "roleB": "维护一班能用的排班和异常表，安排客房、工程、前台和供应商；交下一班时指出风险、决定和负责人。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具与材料",
+        "roleA": "交班簿、班车时刻、供应商回执、行李牌、服务请求记录，对客版只留需要的信息。",
+        "roleB": "PMS 酒店管理系统的状态、排班表、维修单、授权额度、房务和前台相互确认记录。经营岗位另看预算、投诉复盘和供应商履约。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "授权及责任",
+        "roleA": "能按确认范围送达客人，遇到应急运力、商户费用或超约定服务先升级；未放房先安排等候或行李寄存。",
+        "roleB": "依岗位授权决定调人或启备用方案，追执行回执。客房标已洁、解除维修锁房、批准放房、办理入住和支付仍按各自授权链。",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "真实环境与劝退代价",
+        "roleA": "迎送和寄存发生在客人面前，长时间站立、分心听多方回话，错说一次集合点可能导致误车。核是否需要早晚班和行李协助。",
+        "roleB": "当日损失和人手冲突会延续到班后；临时补班、听多部门叫应、依据资料说明决策也会消耗精力。问单人值班能调哪些资源。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "雇主和分工场景",
+        "roleA": "商务酒店、度假村和接待点的礼宾都可涉及到达体验。若岗位偏行李或门岗，日程、运输供应商与外语要求需单查。",
+        "roleB": "连锁酒店单店、度假村、公寓住宿运营有不同合同和权限。一个店长能负责经营预算，并不意味着每个值班经理有同样范围。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "学历与经验门槛",
+        "roleA": "大堂服务可先从标准回执和本地路线练起。语言、服务经验、实习或学历要求以职位描述为准；用案例说明你怎样确认和交班。",
+        "roleB": "管理岗要能解释排班取舍、房务交接、工程故障和投诉如何并行，并给复盘材料。目标职位要几年经验或什么学历得按招聘样本核。",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "时间和业务周期",
+        "roleA": "门口任务跟到店、离店、赶车和团体安排走；酒店业务天跨交班时，未通知的客人须显式留给下一班。",
+        "roleB": "运营按每班和每周同时看，淡旺季涉及编制，维修还要跟踪房间停用与解除。遇大团或设施停用，不能只从总房数判断能接待多少。",
+        "defaultVisible": false
+      },
+      {
+        "id": "mobility",
+        "dimension": "后续路径",
+        "roleA": "从个人服务转领班先练分派和返工复盘，扩到经理要能跨部门解释排班、冲突和权限。",
+        "roleB": "从值班走店级运营可扩房务、成本和供应商协同；若偏好眼前客人而不愿背台账与排班，前厅服务仍是独立方向。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "班车中断时，一份表拆给两个岗位",
+    "summary": "领班和运营不能只听到“找到一辆车”。先算可用普通座位还剩多少、无障碍位够不够，再按题内排序调度。",
+    "triggerLabel": "触发情境：",
+    "triggerBody": "模拟单 B17。17:40读队列，甲2人均普通位，须18:05前走；乙2人，一名需无障碍位，须18:10前走；丙2人均普通位，须18:25前走。备用车18:00东门发，有4个普通位和1个无障碍位；同组不可拆，以出发时限先后排。",
+    "triggerCaveat": "纸面只给组别和需求，不记录姓名或证件。题面没有授权改放房、住宿登记或支付。",
+    "rows": [
+      {
+        "stage": "礼宾清点与通知",
+        "roleLabel": "礼宾员",
+        "tone": "roleA",
+        "verifiedFacts": "三组共六人，其中一名需无障碍位，早限两组都可放进本车。",
+        "openGaps": "丙组两座仍缺一座，同组不能拆。",
+        "actionAndApproval": "值班经理批准后调度员落实车位，礼宾据回执告知甲乙并把丙组缺口交值班经理。"
+      },
+      {
+        "stage": "运营批复与交班",
+        "roleLabel": "住宿运营经理",
+        "tone": "roleB",
+        "verifiedFacts": "备用车普通四座加无障碍一位，仅能覆盖排前两组。",
+        "openGaps": "丙组的完整备选运力未获确认。",
+        "actionAndApproval": "经理批用车，调度员执行，礼宾逐组通知；未分配组、已通知组和下一时点交给下一班。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "如何判断这一班已接住",
+    "recoveryAcceptanceCriteria": "甲和乙两组拿到同一车辆的时间与集合点，并记录通知回复。丙组有负责人和下一更新时间，其状态仍是待安排。经理核调度回执，前台至少留一人且接到跨班记录；三组不能用一个总状态覆盖。另有房务工单时，要单独查清洁、维修与放房授权。",
+    "defenseLayerNote": "店内服务响应、是否可分配客房及是否办完登记是三件事。已清洁的房间可能因设备故障仍不可分配；能分配也要由授权前台办理正式入住。"
+  },
+  "payAndCerts": {
+    "title": "薪酬怎么算，哪些证书值得看",
+    "summary": "两份合同可用同一张年收入表，经营绩效、班次补偿和费用报销各占一列。经理头衔本身不能推算薪资上限。",
+    "salaryHeading": "行业数据、计薪结构和 Offer 折算",
+    "salaryBody": "国家统计局表7给出全国2025年规模以上企业中住宿和餐饮业全部就业人员年平均工资59,785元。同一家住宿企业的礼宾与运营经理同门类没有两套数。这个年度和人民币元单位可以查，但行业全员平均不是两职类各自平均，也不能从管理大类直接推出某一家住宿经理的工资。\n\n礼宾书面计薪可拆固定月薪、班次补偿、限条件的服务指标奖；运营经理可拆固定部分、门店或部门经营绩效和约定值班补偿。奖金可能按月、季或年结算，指标也可同时看经营和服务。先问权限是否和负责指标匹配，门店层面的费用与项目考核不能全算个人收入。\n\n同城、同级或同等责任范围的 Offer 用实际发薪月数、固定税前额、班补、保证奖金和非保证绩效折算。另列追款周期、月休、深夜叫应、住宿及交通成本；能直接报销的差旅单列，不并入工资。",
+    "certs": [
+      {
+        "name": "前厅服务岗位能力",
+        "officialScope": "前厅服务员属于住宿服务职业分类近邻，星级旅游饭店技能竞赛针对特定在岗选手。",
+        "workplaceBoundary": "资格材料可辅助证明服务能力；比赛条件不是所有礼宾的最低要求。",
+        "verificationTips": "核目标岗位训练项目、现场服务演示和单位认可的评价。",
+        "officialLinks": [
+          {
+            "label": "职业分类大典（2022年版）住宿服务类",
+            "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=206",
+            "note": "住宿服务小类、前厅服务员及其职责，国内近邻而非固定职业身份。"
+          },
+          {
+            "label": "文旅部等：2026年星级旅游饭店服务技能竞赛消息",
+            "href": "https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/gzxx/202607/t20260721_966638.html",
+            "note": "前厅接待项目及特定在岗报名条件；仅用于区分比赛与求职门槛。"
+          },
+          {
+            "label": "人社部：职业资格与技能等级认定问答",
+            "href": "https://chinajob.mohrss.gov.cn/c/2021-12-03/333837.shtml",
+            "note": "查技能评价转轨、发证主体与旧证效力。"
+          }
+        ]
+      },
+      {
+        "name": "旅馆经营许可与酒店等级",
+        "officialScope": "现行旅馆业治安规则要求经营旅馆取得相应许可，星级评定另有推荐性国家标准。",
+        "workplaceBoundary": "主体许可与星级属于单位。运营经理应知道单位合规流程，但个人技能、职称和内部授权另核。业主方招聘样本可将 PMP 或酒店职业经理人证列为优先项。",
+        "verificationTips": "区分拟入职位须负责哪项记录与谁办理、签批或开通权限。",
+        "officialLinks": [
+          {
+            "label": "GB/T 14308—2023 标准状态",
+            "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=7CCF40654C89E4ABFE6839B1067216B1",
+            "note": "现行推荐性星级旅游饭店评定标准，2024年3月1日实施。"
+          },
+          {
+            "label": "GB/T 14308—2023 星级旅游饭店标准附录",
+            "href": "https://www.dhms.gov.cn/wtj/Attach/2602/05KS9J7P2K2602261031321DBDD7B1.pdf#page=45",
+            "note": "官方转载正式原件。第9章看运营，附录A看设施服务，附录C看预订、入住与礼宾分工。"
+          },
+          {
+            "label": "旅馆业治安管理办法",
+            "href": "https://xzfg.moj.gov.cn/mobile/law/detail?LawID=694",
+            "note": "2022年3月修订文本第四、六、七条，分别核经营主体许可、住宿登记及寄存交接。"
+          },
+          {
+            "label": "深圳龙岗：酒店管理岗招聘明细",
+            "href": "https://www.lg.gov.cn/attachment/1/1692/1692847/12683142.pdf#page=1",
+            "note": "2026年岗位表酒店管理岗，业主侧看预算、经营与证书偏好，不外推值班经理准入。"
+          }
+        ]
+      },
+      {
+        "name": "住宿登记、房务与款项授权",
+        "officialScope": "接待住宿要查验证件并按规定登记。房态和费用操作另受岗位与账号权限约束。",
+        "workplaceBoundary": "值班名义不能替代登记、变更房态或账务操作授权；需看班次分工。",
+        "verificationTips": "面试时请单位走一遍已清洁但锁房的典型案例。",
+        "officialLinks": [
+          {
+            "label": "旅馆业治安管理办法",
+            "href": "https://xzfg.moj.gov.cn/mobile/law/detail?LawID=694",
+            "note": "2022年3月修订文本第四、六、七条，分别核经营主体许可、住宿登记及寄存交接。"
+          },
+          {
+            "label": "Oracle OPERA Cloud：房务管理（25.2）",
+            "href": "https://docs.oracle.com/en/industries/hospitality/opera-cloud/25.2/ocsuh/c_housekeeping_room_management.htm",
+            "note": "房务任务、房间状态、维修与占用冲突分开处理，厂商示例。"
+          },
+          {
+            "label": "Oracle OPERA Cloud：到店等候队列（25.1）",
+            "href": "https://docs.oracle.com/en/industries/hospitality/opera-cloud/25.1/ocsuh/t_arrivals_in-house_adding_reservation_to_queue.htm",
+            "note": "特定配置和版本下到店队列、空房与房务状态联动；不能代表每家店放房规则。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面试时把账和责任问到同一口径",
+    "interviewChecklistQuestions": [
+      {
+        "label": "礼宾班次成本",
+        "question": "早交班和团体高峰是否有班贴，什么时候出现实际加班？"
+      },
+      {
+        "label": "运营绩效",
+        "question": "店级奖金根据经核的营收、成本、满意度还是多项组合，负责人能调哪些资源？"
+      },
+      {
+        "label": "经理夜间责任",
+        "question": "夜间被叫应时是电话决策还是须到现场，何时计算时长和补休？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 天",
+    "title": "30天：单客服务档案与值班计划",
+    "summary": "四周各做一页。题目数据是匿名纸面输入，不使用值班平台、住客证件、付款信息、真实房间或设备。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "礼宾员",
+        "badge": "离线作品",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "第1周做抵店单。模拟M1有两组各2人，甲10:00到、2件行李，乙10:15到、要求无台阶；东门平层，南门有两级台阶。验收两张接应卡，写时间地点、件数待确认和接手岗。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "第2周做寄存交班卡。模拟M2，15:10收箱A11 A12，15:30领取A11，A12无领取记录；领班16:05确认交下一班。写入收领时间及剩余件数，避免把整单关掉，给接班人复算。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "第3周做服务提醒。模拟M3，17:00大厅接驳停开，17:08调度员发送新18:15东门班车、4座，领班17:10批准转告。写时间线与对客文案，验收批准前仅可核实，不把未回复组记为已通知。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "第4周写高峰交班摘要。模拟M4，A组已回APP回执，B组仅收到短信无回复，C组无车位；交班19:00。汇总三类状态和轮到谁跟，送下一班礼宾，不用真实联系方式。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "住宿运营经理",
+        "badge": "离线作品",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "第1周做值班人力图。模拟Y1，18:00至20:00共三人，前台至少一人、门廊需一人、最后一人可调；18:15维修需陪同，18:20团客到。拟出两张不同时段图，核前台未撤空；冲突时报主管批准。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "第2周做房态判读表。模拟Y2，201空且已清洁、仍维修锁房；202空且已清洁、无锁并有房务主管15:10放房许可；203已占客。写状态三列，只有202可送授权前台核入住条件。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "第3周做供应商例外清单。模拟Y3，门口车辆A可4座无无障碍位，B有2个普通位和1个无障碍位，需求2普通加1无障碍；值班经理16:02批准正好满足的车，调度员16:05回执。交选择说明、审批链和备用缺口。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "第4周做三主题值班复盘。模拟Y4，21:00前台队列6组，21:05维修单开放2项，21:10出行单只关1项、另1项未完成。按岗位分三栏，写下一检查人和时点；所有数字都要标分母或只称记录总数。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "核对招聘说明与自己的工作条件",
+    "summary": "把服务技能和在班条件分着选。你可能擅长调人、算容量，却不适应半夜接跨部门电话，也可能愿意帮助客人但不想担整班指标。",
+    "skillsHeading": "技能清单",
+    "skillsOptions": [
+      {
+        "id": "item-1",
+        "track": "roleA",
+        "label": "能做客人可执行的确认",
+        "summary": "回执写到组别、时刻、地点、是否已核及谁接手。",
+        "interviewQuestions": [
+          "礼宾什么时候有权把备选写成已确认？"
+        ]
+      },
+      {
+        "id": "item-2",
+        "track": "roleB",
+        "label": "能把队列拆成班组动作",
+        "summary": "分别写人、时段、任务、授权人和回交证据。",
+        "interviewQuestions": [
+          "给一个只能调一人的实际冲突，听哪个岗位能动、谁补位。"
+        ]
+      },
+      {
+        "id": "item-3",
+        "label": "能分开房态与授权",
+        "summary": "状态至少拆物理占用、清洁、维修、放房审批。",
+        "interviewQuestions": [
+          "一家店规定已洁后由谁发放房许可，前台怎样核？"
+        ]
+      }
+    ],
+    "conditionsHeading": "工作条件清单",
+    "conditionsOptions": [
+      {
+        "id": "item-1",
+        "track": "roleA",
+        "label": "能接受大堂站立",
+        "summary": "按真实班次核走动、行李任务和员工交通。",
+        "interviewQuestions": [
+          "集中到店时一个人需负责多少点位，由谁替岗？"
+        ]
+      },
+      {
+        "id": "item-2",
+        "track": "roleB",
+        "label": "能接受跨部门叫应",
+        "summary": "按一周标准验证班后联系是否明确、哪些事要到场。",
+        "interviewQuestions": [
+          "从交班到离店之间必须处理哪些例外？"
+        ]
+      },
+      {
+        "id": "item-3",
+        "label": "愿意承担决策复盘",
+        "summary": "某些班会没有完美方案，需留缺口和重新核实时间。",
+        "interviewQuestions": [
+          "一次调班争议怎么复盘，谁能看授权记录？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "礼宾在替代服务中，只收集需求，还是可以联系外包商并按已批准容量发通知？",
+      "运营岗能调客房、工程与前台的哪些资源？住宿登记、付款和维修锁房由谁分别处理？"
+    ],
+    "crossTrackNote": "分别保留已会的技能和可接受的条件。技能可用作品补证，轮班、通勤或驻场边界应单独确认。",
+    "offlinePrintHint": "打印时可以把待问的问题抄在空白处，面试后记录回答人和时间。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟试做：五个车位分给哪两组",
+    "summary": "任选一条轨道，按纸面卡先算容量再写交付。普通座位和无障碍位分别计，不能把状态简写成全部走了。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "factSummaryHeading": "离线题面：",
+    "publicLinks": [
+      {
+        "label": "GB/T 14308—2023 星级旅游饭店标准附录",
+        "href": "https://www.dhms.gov.cn/wtj/Attach/2602/05KS9J7P2K2602261031321DBDD7B1.pdf#page=45"
+      },
+      {
+        "label": "Oracle OPERA Cloud：房务管理（25.2）",
+        "href": "https://docs.oracle.com/en/industries/hospitality/opera-cloud/25.2/ocsuh/c_housekeeping_room_management.htm"
+      }
+    ],
+    "factSummary": "模拟单 B17。17:40读队列，甲2人均普通位，须18:05前走；乙2人，一名需无障碍位，须18:10前走；丙2人均普通位，须18:25前走。备用车18:00东门发，有4个普通位和1个无障碍位；同组不可拆，以出发时限先后排。\n\n17:43值班经理批准用备用车，调度员确认后执行，17:45回执；礼宾只能按回执通知，未安排的组报经理，18:05给下一次更新。前台留至少一人。题内不办理放房、住宿登记或付款。",
+    "taskA": {
+      "title": "A轨 · 对客通知与交班",
+      "instruction": "写组别与座位占用，发已确认的出发、地点和人数提示；写未安排组及通知对象、更新时间和本单权限。"
+    },
+    "taskB": {
+      "title": "B轨 · 核定值班调度",
+      "instruction": "逐组排序，计算普通位和无障碍位余量，写出批准、回执、执行和前台保留人数；给礼宾一条通知条件及待查事项。"
+    },
+    "rubricTitle": "试做怎么验收",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，用共用两项加本轨两项自查。",
+    "rubricItems": [
+      "共用：甲乙可安排，合用3个普通位及1个无障碍位，丙需要2个普通位而只余1个。",
+      "共用：经理17:43批准、调度员执行、礼宾按17:45回执告知；丙报经理且18:05更新。",
+      "A轨：按18:00东门通知甲乙，留两组各2人确认并写丙待安排。",
+      "A轨：写前台留人，与住宿或付费手续无关。",
+      "B轨：三组按时限排序，不能拆丙或把空的一席给两人。",
+      "B轨：前台至少留一人，给礼宾回执与未安排组。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "B17：甲乙按时限上18:00东门车，各2人，共3普通位和1无障碍位；余1普通位，无障碍位余0，丙需2座不可拆。经理17:43批，调度员执行，17:45回执后礼宾通知两组并留确认。丙报经理、18:05更新。前台留至少一人，不放房、不办理住宿登记或付款。通知里仅承诺有座的两组，丙组写待安排，留给下一班跟进。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "B17：按甲、乙、丙顺序，甲乙用3普通位1无障碍位，余1普通位，无障碍位余0，丙2人不可拆。经理17:43批，调度员执行，把17:45回执给礼宾通知18:00东门。丙报经理18:05更新，前台至少留一人。分列已安排和待安排，不放房、不办理住宿登记或付款。调度表注明乙组使用无障碍位，丙组仍需完整的两座，不填总已完成。"
+  },
+  "tools": {
+    "title": "下一步工具",
+    "summary": "按你卡住的环节选一个入口。已经有两个目标岗位时，可直接对照招聘说明。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "兴趣",
+        "meta": "60 题",
+        "title": "霍兰德职业兴趣测试",
+        "description": "从工作活动兴趣出发，看看哪些任务更愿意长期尝试。",
+        "purposeHint": "还没确定职业方向",
+        "ctaLabel": "查看霍兰德测评",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "tone": "neutral"
+      },
+      {
+        "id": "career",
+        "badge": "工作方式",
+        "meta": "94 题",
+        "title": "职业测试",
+        "description": "对照工作活动、方式与条件，把新发现带回招聘说明逐项核对。",
+        "purposeHint": "已对任务有感觉，想再核工作条件",
+        "ctaLabel": "查看职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test",
+        "tone": "accent"
+      },
+      {
+        "id": "compare",
+        "badge": "双岗对照",
+        "meta": "职业工具",
+        "title": "自选两份职业比较",
+        "description": "打开比较工具后手动选择两个职业，检验你是否遗漏了第三种方向。",
+        "purposeHint": "已有两份候选，准备换对比较",
+        "ctaLabel": "打开双岗比较",
+        "href": "/zh/career/compare",
+        "tone": "roleA"
+      },
+      {
+        "id": "worksheet",
+        "badge": "行动记录",
+        "meta": "职业工具",
+        "title": "职业探索工作表",
+        "description": "把证据、未决条件和面试追问写入一张表，完成后可导出自留。",
+        "purposeHint": "准备投递或复盘面试",
+        "ctaLabel": "打开探索工作表",
+        "href": "/zh/career/interest-worksheet",
+        "tone": "roleB"
+      }
+    ],
+    "profileLinksLabel": "查看完整职业档案",
+    "profileLinks": [
+      {
+        "label": "礼宾员",
+        "href": "/zh/career/jobs/concierges"
+      },
+      {
+        "label": "住宿运营经理",
+        "href": "/zh/career/jobs/lodging-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "礼宾和住宿运营经理的薪酬应该怎么比？",
+      "answer": "礼宾可先比固定薪和班次补偿，经理可另外看门店绩效分成及夜间响应。定级时核服务授权、排班责任、部门规模和经营指标究竟影响哪一档。礼宾若只做门口迎送，经理若只能照抄排班又无资源调配，积累到的管理证据有限。同城对两份书面合同，以一个真实月班表合并核固定税前工资、补偿及奖金发放日，再按全年发薪数与工时折算，报销单列。"
+    },
+    {
+      "id": "tools-2026",
+      "question": "2026 年，PMS 能帮值班经理判断房态吗？",
+      "answer": "PMS 可集中显示房务状态、排班任务和维修停用信息，实际可分配条件仍须按本店设置核。以 OPERA Cloud 的 Housekeeping 功能举例，房务管理和维修任务有独立记录，等候队列按空房及清洁或查房状态再处理。现场应确认状态更新时间、谁核工程完工和谁有放房权；办理住宿登记仍按流程。"
+    },
+    {
+      "id": "identity",
+      "question": "礼宾属于住宿运营经理的前置岗位吗？",
+      "answer": "礼宾经验能证明服务与交班，转经理还要掌握岗位计划、房务维修协作和费用例外。职位链由公司安排，有的经理路径也来自前台或客房。问目标单位谁能独立值班，先做一个人手、时间和任务冲突有记录的案例。"
+    },
+    {
+      "id": "boundary",
+      "question": "房态显示已清洁，礼宾能通知客人去房间吗？",
+      "answer": "可以先按前台确认给路线；只有已清洁状态还不够。看是否仍处于维修锁房，酒店是否要求主管查房和解除锁定，再由授权岗确认房间可分配。住客本人登记与付款另行办理，别从某一状态推整件事。"
+    },
+    {
+      "id": "entry",
+      "question": "值班经理能直接批准退款吗？",
+      "answer": "只有明确获得相应金额、渠道和处理类型的授权才可走审批。即使有权，也应把同意、提交和到账分别记录。若职位只是调当班服务，费用应按规定转财务或更高一级审批，并保持对客更新。"
+    },
+    {
+      "id": "development",
+      "question": "旅游饭店有星级，经理就要个人拿星级资格吗？",
+      "answer": "星级评的是饭店及其运营质量，个人岗位看招聘和单位管理流程。单位应符合适用经营条件，人员则在岗位授权内工作。星级服务比赛也有特定报名条件，不能反推所有经理或礼宾的入行要求。"
+    },
+    {
+      "id": "conditions",
+      "question": "礼宾与经理哪个更容易轮晚班？",
+      "answer": "先核同一家店的班次职责。礼宾可能跟随抵离高峰，经理可能保值班叫应、交班或例外审批。确认八小时是排班长度还是实际到店时间，休息日遇替班如何计；从单个店不能推全国频率。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "career-standards",
+      "title": "岗位任务与工作材料",
+      "links": [
+        {
+          "label": "GB/T 14308—2023 标准状态",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=7CCF40654C89E4ABFE6839B1067216B1",
+          "note": "现行推荐性星级旅游饭店评定标准，2024年3月1日实施。"
+        },
+        {
+          "label": "GB/T 14308—2023 星级旅游饭店标准附录",
+          "href": "https://www.dhms.gov.cn/wtj/Attach/2602/05KS9J7P2K2602261031321DBDD7B1.pdf#page=45",
+          "note": "官方转载正式原件。第9章看运营，附录A看设施服务，附录C看预订、入住与礼宾分工。"
+        },
+        {
+          "label": "职业分类大典（2022年版）住宿服务类",
+          "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=206",
+          "note": "住宿服务小类、前厅服务员及其职责，国内近邻而非固定职业身份。"
+        },
+        {
+          "label": "洲际酒店集团礼宾员岗位样本",
+          "href": "https://careers.ihg.com/cn-cn/job-details?jobref=Bellman+%E7%A4%BC%E5%AE%BE%E5%91%98%EF%BC%88%E6%A0%A1%E6%8B%9B%E7%A9%BA%E5%AE%A3%E4%B8%93%E5%9C%BA%EF%BC%89%7CIHG_en_ZA%7C148653",
+          "note": "成都酒店示例的迎送、寄存和行李服务，不外推岗位普及率或招聘状态。"
+        },
+        {
+          "label": "旅馆业治安管理办法",
+          "href": "https://xzfg.moj.gov.cn/mobile/law/detail?LawID=694",
+          "note": "2022年3月修订文本第四、六、七条，分别核经营主体许可、住宿登记及寄存交接。"
+        },
+        {
+          "label": "文旅部等：2026年星级旅游饭店服务技能竞赛消息",
+          "href": "https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/gzxx/202607/t20260721_966638.html",
+          "note": "前厅接待项目及特定在岗报名条件；仅用于区分比赛与求职门槛。"
+        },
+        {
+          "label": "清华大学出版社：礼宾服务教学示例",
+          "href": "https://www.tup.com.cn/upload/books/yz/094457-02.pdf#page=4",
+          "note": "模块三第33页及相邻段，宾客行李、门廊、租车与礼宾领班；教材为岗位任务示例。"
+        },
+        {
+          "label": "成都职业技术学院酒店管理岗位能力表",
+          "href": "https://www.cdp.edu.cn/__local/7/9F/20/260470F3CA830AC51F454100288_3EE5F527_14157F.pdf?e=.pdf#page=4",
+          "note": "表2并列酒店前台接待、礼宾和宾客服务中心文员，培养样本不外推雇主要求。"
+        },
+        {
+          "label": "清华大学出版社：前厅岗位分工",
+          "href": "https://www.tup.tsinghua.edu.cn/upload/books/yz/080476-01.pdf#page=18",
+          "note": "2019年第二版第6页，前厅经理与大堂副理是分层样本，不等同店级经理。"
+        },
+        {
+          "label": "深圳龙岗：酒店管理岗招聘明细",
+          "href": "https://www.lg.gov.cn/attachment/1/1692/1692847/12683142.pdf#page=1",
+          "note": "2026年岗位表酒店管理岗，业主侧看预算、经营与证书偏好，不外推值班经理准入。"
+        },
+        {
+          "label": "广州从化：单店安全整改评估",
+          "href": "https://www.conghua.gov.cn/attachment/7/7998/7998835/10758196.pdf#page=9",
+          "note": "第9页排班与领导带班整改案例，证明店级班后责任存在，不作频率证据。"
+        }
+      ]
+    },
+    {
+      "id": "policy-pay",
+      "title": "薪酬口径、资格和权限",
+      "links": [
+        {
+          "label": "国家统计局：2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "看表7第一数值列及附注，年度全国行业门类代理，单位为人民币元/年；不对应单岗位。"
+        },
+        {
+          "label": "人社部：2021年版国家职业资格目录及分类",
+          "href": "https://osta.mohrss.gov.cn/zyzgpj.html",
+          "note": "查目录及类别，目录外技能等级评价不等于法定准入。"
+        },
+        {
+          "label": "人社部：职业资格与技能等级认定问答",
+          "href": "https://chinajob.mohrss.gov.cn/c/2021-12-03/333837.shtml",
+          "note": "查技能评价转轨、发证主体与旧证效力。"
+        },
+        {
+          "label": "劳动法",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_d9aa750028b14b99a776cb93726a360d.html",
+          "note": "2018年修正文本第四十四条区分不同加班场景，与岗位奖金或报销分开。"
+        },
+        {
+          "label": "个人信息保护法",
+          "href": "https://www.miit.gov.cn/zwgk/zcwj/flfg/art/2022/art_04a0f1fb5df244e39688fd5372623a8d.html",
+          "note": "第五至九条，处理要有明确目的并限于必要范围。"
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "title": "软件功能原始说明",
+      "links": [
+        {
+          "label": "Oracle OPERA Cloud：房务管理（25.2）",
+          "href": "https://docs.oracle.com/en/industries/hospitality/opera-cloud/25.2/ocsuh/c_housekeeping_room_management.htm",
+          "note": "房务任务、房间状态、维修与占用冲突分开处理，厂商示例。"
+        },
+        {
+          "label": "Oracle OPERA Cloud：前台服务请求（26.4）",
+          "href": "https://docs.oracle.com/en/industries/hospitality/opera-cloud/26.4/ocsuh/c_opera_controls_front_desk.htm",
+          "note": "配置启用时可登记请求及后续跟进。采用率和酒店审批制度未核。"
+        },
+        {
+          "label": "Oracle OPERA Cloud：到店等候队列（25.1）",
+          "href": "https://docs.oracle.com/en/industries/hospitality/opera-cloud/25.1/ocsuh/t_arrivals_in-house_adding_reservation_to_queue.htm",
+          "note": "特定配置和版本下到店队列、空房与房务状态联动；不能代表每家店放房规则。"
+        }
+      ]
+    }
+  ]
+}

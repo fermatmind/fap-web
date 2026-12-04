@@ -1,0 +1,591 @@
+{
+  "pairId": "fabric-and-apparel-patternmakers-vs-shoe-and-leather-workers-and-repairers",
+  "locale": "zh-TW",
+  "title": "服裝打版師 vs 製鞋與皮件修整人員：舊提帶有尺寸，能直接當新紙樣嗎",
+  "shortTitle": "服裝打版師 vs 製鞋與皮件修整人員",
+  "description": "S46 提帶更換卡已有舊件收件量測 48 公分。現有尺寸表 D2 列擬議 50 公分，採用仍待書面批准。比較臺灣服裝打版與製鞋皮件修整的交件、資格和待遇。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "S46 提帶更換卡已有舊件收件量測 48 公分。現有尺寸表 D2 列擬議 50 公分，採用仍待書面批准。服裝打版師先追尺寸來源、紙樣與樣品版，製鞋與皮件修整人員則核舊件收件狀態、修整範圍及客人同意。打版作品通常要讓不同人依同一母版重做；修整作品要說明同批看起來相近的舊件，為何需要不同的受託範圍。",
+    "roleA": {
+      "badgeTitle": "服裝打版師",
+      "riasecLabel": "何倫 RAC",
+      "aliases": "服飾版師、成衣打版",
+      "keywords": "母版、尺寸表、樣衣"
+    },
+    "roleB": {
+      "badgeTitle": "製鞋與皮件修整人員",
+      "riasecLabel": "何倫 RCA",
+      "aliases": "鞋類製作、皮件修整",
+      "keywords": "修整收件、材料、驗收"
+    },
+    "interviewBoundaryTitle": "想做可重複的版型，還是處理一件舊品的需求",
+    "interviewBoundaryQuestions": [
+      "版房允許你提出版型差異及跟到樣品回饋嗎？",
+      "鞋品工作偏製造打樣或店面修整，誰核報價和客人同意範圍？"
+    ],
+    "riasecBoundaryNote": "何倫前三，服裝打版師為實作、藝術、事務，獨立 RAC；製鞋與皮件修整人員為實作、事務、藝術，獨立 RCA。兩職都需要把量測寫下來；做版是在描述可重複的規格，修整是在舊品條件下確認客戶要求。"
+  },
+  "topology": {
+    "title": "一件提帶可以有兩種文件用途",
+    "summary": "尺寸表描述下一版的擬議規格，收件單記當時收到什麼。可並列發現不同，仍要追原批准，尤其不能從舊件變形預設新件尺寸。",
+    "ariaLabel": "服裝打版師與製鞋與皮件修整人員的工作交接",
+    "leftZoneTitle": "版型與樣品",
+    "leftSteps": [
+      {
+        "title": "先讀圖稿與尺寸範圍",
+        "detail": "依設計稿、尺寸表及版本判斷需要做樣品版或生產版。尺寸有差額時查量測基準、用途與誰核。"
+      },
+      {
+        "title": "把紙樣放回樣衣",
+        "detail": "室內版房會依工單記錄修訂回饋，例如要校對哪個部位及是否有新材料。作品可畫版號、尺寸來源及迭代記錄。"
+      },
+      {
+        "title": "留版房核可",
+        "detail": "整組版型更新要保留原版及批准。樣品版供試做，生產版若有正式用途另核，不由同一張圖推量產。"
+      }
+    ],
+    "centerZoneTitle": "S46 提帶更換卡",
+    "upperBridge": {
+      "title": "紙樣",
+      "line1": "依尺寸表及樣件",
+      "line2": "待版房批准"
+    },
+    "lowerBridge": {
+      "title": "舊件",
+      "line1": "依收件與客戶委託",
+      "line2": "追加修整另簽"
+    },
+    "rightZoneTitle": "收件與修整",
+    "rightSteps": [
+      {
+        "title": "確認舊件在收件時狀態",
+        "detail": "拍照或文字記鞋品、皮件及要修整的部位。這裡只比紙面現象與受託範圍，不用動手。"
+      },
+      {
+        "title": "分報價、暫訂及已同意",
+        "detail": "材料與規格若有替換或追加，請對口查客戶是否同意具體範圍，估價和正式承接分開。"
+      },
+      {
+        "title": "交修整紀錄與驗收",
+        "detail": "記原件、同意、完成檢查及領回的負責人。多件修整共用表時，逐件識別是哪一筆。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列比打版與皮件修整",
+    "summary": "先看產出、證據、工具、核可與合作人。展開 2 列看入行與工作代價。",
+    "roleAColumn": "服裝打版師",
+    "roleBColumn": "製鞋與皮件修整人員",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合入行與工作代價",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "日常交付物",
+        "roleA": "把設計稿、布料與尺寸要求變成版型，交紙樣、尺寸對照和樣衣修訂紀錄。手工或電腦版比重依版房。",
+        "roleB": "製鞋可做鞋樣、材料及製作分工；店面修整要交收件、舊件狀態、服務估價與交回紀錄。",
+        "defaultVisible": true
+      },
+      {
+        "id": "proof",
+        "dimension": "什麼算有證據",
+        "roleA": "對照尺寸表版、樣衣回饋、母版與發放碼，不清楚誰核先留待查。",
+        "roleB": "對照材料、舊件收件單、原委託、後續追加同意與交件驗收，口述要查指定對口。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "工作工具",
+        "roleA": "版房用打版尺、紙樣、尺寸表或打版軟體。紙面練習只做版本、參考入口及核可。",
+        "roleB": "鞋品與店務有材料樣卡、估價單和收件紀錄。看能否把委託與交回時間對到同一識別碼。",
+        "defaultVisible": true
+      },
+      {
+        "id": "limits",
+        "dimension": "誰准用及簽署",
+        "roleA": "版房主管或設計端核樣品要求，公司按責任釋出版型。樣衣回報和量產批准分開。",
+        "roleB": "雇主或店務核可工作範圍，追加服務回客戶授權，修整師照實登錄已接受內容。",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "通常交給誰",
+        "roleA": "和設計、樣衣、裁製、工廠及品管團隊確認尺寸表與紙樣。",
+        "roleB": "和材料供應、收件、修整及店內驗收對口確認每件是否照承諾。鞋廠則依設計、打樣及製造分線。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行與作品",
+        "roleA": "查雇主偏樣衣、排料、母版或數位工具。自帶一件匿名版型更改說明比展示機台參數容易核。",
+        "roleB": "製鞋和皮革修整各看實際需求與學徒或試作條件。製鞋檢定可作準備，皮件修整聘缺未必要求。",
+        "defaultVisible": false
+      },
+      {
+        "id": "pressure",
+        "dimension": "工時與工作代價",
+        "roleA": "改版節點常配系列試穿及大貨交期，集中處理重複修訂會影響工作節奏。",
+        "roleB": "舊件工作可能零散，估價、預約和轉單皆占時間，收入受是否受僱、按件計酬或自營影響。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "新尺寸表並未代表批准更換",
+    "summary": "同一件舊品有舊量測和擬議尺寸。這回合只記兩種責任要查的證明。",
+    "triggerLabel": "交接時間：",
+    "triggerBody": "09:25，舊件收件量測 48 公分，尺寸表 D2 寫 50 公分；兩者的用途不同。",
+    "triggerCaveat": "09:50兩軌各自查證，只交內部，新規格採用、追加換件及正式交件均未准。",
+    "rows": [
+      {
+        "stage": "把新舊尺寸分欄",
+        "roleLabel": "服裝打版師",
+        "tone": "roleA",
+        "verifiedFacts": "D2 是現有尺寸表，50 公分是擬議值。",
+        "openGaps": "紙樣 V2 未見批准，問尺寸表持有人。",
+        "actionAndApproval": "版房主管核，打版承辦依核可登錄。"
+      },
+      {
+        "stage": "查客戶的追加授權",
+        "roleLabel": "製鞋與皮件修整人員",
+        "tone": "roleB",
+        "verifiedFacts": "收件單 R1 的舊件紀錄為 48 公分。",
+        "openGaps": "追加換件的客戶書面同意未見，問店務收件窗口。",
+        "actionAndApproval": "修整主管核，修整承辦依核可登錄。"
+      },
+      {
+        "stage": "交回內部封面",
+        "roleLabel": "交接窗口",
+        "tone": "roleA",
+        "verifiedFacts": "同一張紙保留已知與待證。",
+        "openGaps": "新規格採用、追加換件及正式交件均未准。",
+        "actionAndApproval": "只依原件與批准範圍更新。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交班可追回與誰核",
+    "recoveryAcceptanceCriteria": "接手者拿得到兩個原件代號、各自用途、下一個持有人和主管。採用前保留原狀，不先填已交件。",
+    "defenseLayerNote": "本題只有收件與尺寸紙卡，不要求切裁、材料處理或機具練習。"
+  },
+  "payAndCerts": {
+    "title": "成衣打版和鞋品維修要分受僱據點",
+    "summary": "款式打版、製鞋工廠和皮件維修店的薪資可能分屬不同產業。受僱和自營須各看計算方法。",
+    "salaryHeading": "原表有服飾打樣、製鞋與皮革寬組",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本。人數及月平均經常性薪資取 114 年 7 月底仍在職的全時受僱員工。月均算七月本薪、按月固定發放的津貼與獎金，排除加班費。平均全年薪資所得取 113 年全年均在職的全時受僱員工，以薪資扣繳憑單給付總額加法定免列薪資課稅的退撫提撥計算，含本薪、績效、年終獎金及口徑內津貼，排除加班費及免稅額度內的伙食津貼。表 3 服飾打樣人員 5,334 人，月平均新臺幣 37,445 元、年平均 48.9 萬元；製鞋及有關工作人員 3,188 人，月平均 38,205 元、年平均 56.4 萬元；鞣（製）革、毛皮及皮革工作人員 1,849 人，月平均 32,174 元、年平均 44.2 萬元。表 5 成衣及服飾品製造業的服飾打樣人員 2,680 人，月平均 35,312 元、年平均 46.2 萬元；皮革、毛皮及其製品製造業的製鞋組 2,999 人，月平均 37,903 元、年平均 56.4 萬元，鞣製及皮革組 1,722 人，月平均 31,965 元、年平均 44.4 萬元。表 20 個人及家庭用品維修子欄「製鞋及有關工作人員」以三短橫呈現，樣本數過少未公布。寬組不是同城兩個職名的薪差。調查排除金門、連江、公共行政業、國防部所屬軍事機關工廠、免辦工商登記的團體福利社或消費合作社、學校實習場所、救濟機關習藝所與監獄人犯作業場所等，也不含部分工時、無酬家屬、自營作業者及未支薪雇主。\n\n受僱打版核本薪、固定版房津貼、趕樣加班、樣衣修訂或量產責任的獎金。製鞋受僱問計時或按件、返工怎麼給，店面修整另拆估價、材料與服務。若自營，收款扣材料、租金和其他費用才可看營業成果，無法與受雇工資混算。\n\n月均與年均的時間及在職條件不同。以同縣市、同職級、同聘任型態的書面保底年額除以全年約定工時，再列實際投入及浮動給付。例如書面保底 48 萬元、約定 2,000 小時，折每小時 240 元。另列超時改版、等待客戶回覆、返工及非固定抽成。",
+    "certs": [
+      {
+        "name": "成衣打版職能及女裝檢定",
+        "officialScope": "服裝打版技術人員職能基準，以圖稿、尺寸及布料形成版型，是準備方向。女裝技術士 04800 有甲乙丙級公開資料。",
+        "workplaceBoundary": "服裝打版聘任要看雇主是否要求特定級別或會數位、手工工具。樣衣圖與生產版批准依版房分工。",
+        "verificationTips": "請雇主具體說會看面試樣本、過往版別還是某級檢定。",
+        "officialLinks": [
+          {
+            "label": "勞動部服裝打版技術人員職能基準 V4",
+            "href": "https://icap.wda.gov.tw/File/datum/106088001v4.pdf#page=1",
+            "note": "實體第 1 頁 MPM2173-001v4，2025-12-15 更新，C1210，由圖稿及尺寸表形成版型。公開索引可核，PDF 若逾時以本文欄位備援。"
+          },
+          {
+            "label": "勞動部 Jobooks｜臺灣職業分類與工作",
+            "href": "https://jobooks.taiwanjobs.gov.tw/News3_Content.aspx?n=70&s=1819&sms=0",
+            "note": "7932 與例 100111；成衣打版依設計圖稿製作樣品版和生產版。"
+          },
+          {
+            "label": "技能檢定中心｜04800 女裝術科應檢參考",
+            "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&s=88342B9088AF5492&sms=DD855C7DF840A224",
+            "note": "女裝 04800，甲、乙、丙級術科應檢參考。112 年 2 月 24 日修訂，113 年 1 月起報檢者適用。"
+          }
+        ]
+      },
+      {
+        "name": "製鞋技術士及修整工作",
+        "officialScope": "行政院公報的 116 年辦理表列 07100 製鞋丙級。Jobooks 的鞋類及皮製品分類則說明打樣、製造與修理的工作。",
+        "workplaceBoundary": "鞋類打樣、製造與皮件修整可屬不同聘用。證書與實際受託工作、客戶同意和店內驗收分開。",
+        "verificationTips": "依雇主查招募級別、材料辨識和出件紀錄。",
+        "officialLinks": [
+          {
+            "label": "行政院公報｜116 年技術士技能檢定製鞋 07100",
+            "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032160/ch08/type3/gov82/num21/images/Eg01.pdf#page=3",
+            "note": "實體第 3 頁列 07100 製鞋丙級，與 07101／07102 另列的職類區分。這是 116 年辦理表，核對職類及等級用。"
+          },
+          {
+            "label": "勞動部 Jobooks｜工作世界",
+            "href": "https://jobooks.taiwanjobs.gov.tw/News3_Content.aspx?n=70&s=1818&sms=0",
+            "note": "分類頁可讀鞋類和皮製品工作；例 100112 列鞋類打樣、選裁、組裝、製作與修理。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談把工作落在一張可核的交件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "交付",
+        "question": "版房允許你提出版型差異及跟到樣品回饋嗎？"
+      },
+      {
+        "label": "權責",
+        "question": "鞋品工作偏製造打樣或店面修整，誰核報價和客人同意範圍？"
+      },
+      {
+        "label": "工時",
+        "question": "看週末收件、等確認、重做和超時改版，哪些計薪？"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜S46 提帶更換卡",
+    "summary": "比較兩種工作先用同一件提帶，不需現物。任選一軌，五分鐘交一小段紙面備忘。先遮樣答；公開原件只拿來對照欄位。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "技能檢定中心｜04800 女裝術科應檢參考",
+        "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&s=88342B9088AF5492&sms=DD855C7DF840A224",
+        "note": "女裝 04800，甲、乙、丙級術科應檢參考。112 年 2 月 24 日修訂，113 年 1 月起報檢者適用。"
+      },
+      {
+        "label": "行政院公報｜116 年技術士技能檢定製鞋 07100",
+        "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032160/ch08/type3/gov82/num21/images/Eg01.pdf#page=3",
+        "note": "實體第 3 頁列 07100 製鞋丙級，與 07101／07102 另列的職類區分。這是 116 年辦理表，核對職類及等級用。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "共用｜09:25，S46 提帶更換卡。舊件收件量測 48 公分，尺寸表 D2 寫 50 公分；兩者的用途不同。本輪只供內部交接，新規格採用、追加換件及正式交件均未准。\n\nA 軌｜09:50由打版承辦向尺寸表持有人查證。D2 是現有尺寸表，50 公分是擬議值。紙樣 V2 未見批准。版房主管核內部交件，由打版承辦依核可登錄。\n\nB 軌｜09:50由修整承辦向店務收件窗口查證。收件單 R1 的舊件紀錄為 48 公分。追加換件的客戶書面同意未見。修整主管核內部交件，由修整承辦依核可登錄。",
+    "taskA": {
+      "title": "A 軌｜查紙樣和尺寸表",
+      "instruction": "寫 D2、V2 的狀態、下個對口與批准人。"
+    },
+    "taskB": {
+      "title": "B 軌｜查收件及追加",
+      "instruction": "寫 R1 及舊長、缺哪份同意、負責誰。"
+    },
+    "rubricTitle": "任選一軌核四格",
+    "rubricHeading": "已看到尺寸並不足以改紙樣或追加服務",
+    "rubricPassRule": "先核兩個共用條件，再核本軌兩個條件。",
+    "rubricItems": [
+      "共用：只供內部交接，新規格採用、追加換件及正式交件均未准。",
+      "共用：09:50按本軌具名角色查證，主管核後由原承辦登錄。",
+      "A軌：D2 是現有尺寸表，50 公分是擬議值。",
+      "A軌：紙樣 V2 未見批准，問尺寸表持有人。",
+      "B軌：收件單 R1 的舊件紀錄為 48 公分。",
+      "B軌：追加換件的客戶書面同意未見，問店務收件窗口。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "先以 48 公分舊件量測對照 D2 的擬議 50 公分，不在紙樣欄代填採用。09:50由打版承辦向尺寸表持有人查證。D2 是現有尺寸表，50 公分是擬議值。紙樣 V2 未見批准。版房主管核內部交件，由打版承辦依核可登錄。保持上一輪正式狀態。S46 提帶更換卡本輪只供內部交接，新規格採用、追加換件及正式交件均未准。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "先寫可以回查 R1 和舊件原值 48 公分，新尺寸仍要等相應書面證明。09:50由修整承辦向店務收件窗口查證。收件單 R1 的舊件紀錄為 48 公分。追加換件的客戶書面同意未見。修整主管核內部交件，由修整承辦依核可登錄。保留尚未取得的書面證明。S46 提帶更換卡本輪只供內部交接，新規格採用、追加換件及正式交件均未准。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週做匿名提帶文書作品",
+    "summary": "借勞動部 Jobooks 工作分類、版師公版職能及檢定中心公開職類。離線全用紙樣代號與合成尺寸。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "成衣打版",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "依打版基準的圖稿、尺寸表、樣品版三類，離線填圖稿 T1、尺寸 42 公分、樣品版 V3，表格分現值及備註。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "另設 V4 尺寸 44 公分，試樣回覆「只內審」。按原稿、來源、是否採用三欄做差異表。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "借公開的樣品版與生產版工作區分。離線寫 T1 的 V4 尚無生產核准，由版房主管甲核、承辦乙待登。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交兩版尺寸與試樣紀錄，讓同學圈出哪份只內閱、誰能正式採用。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "皮件修整",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "借 Jobooks 製鞋和維修分類，離線用舊鞋 A3、皮件 B8，填已收、需估、待客戶批准三欄。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "給 A3 一張匿名已同意估價、給 B8 一張未回追加的紙條，列原服務與新增工單。不要寫成兩件都有同意。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "依公報實體第 3 頁，辨識 07100 製鞋丙級。用 Jobooks 的鞋類打樣、製造和修理分類，離線分鞋廠打樣與店務修整兩列，寫工作角色、可交文件及驗收缺件。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交 A3/B8 兩筆匿名收件、複核及追加核可索引。請另一人圈出尚不得視為已正式交件的一筆。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "帶一份自己的版型或收件文書",
+    "summary": "可展示假資料，只寫你核得到的原件及下一步。",
+    "skillsHeading": "可用作品證明的能力",
+    "skillsOptions": [
+      {
+        "id": "pattern",
+        "track": "roleA",
+        "label": "能追版號",
+        "summary": "清楚記母版、擬修及樣衣意見。",
+        "interviewQuestions": [
+          "試樣意見誰核？"
+        ]
+      },
+      {
+        "id": "sample",
+        "track": "roleA",
+        "label": "願意核尺寸用途",
+        "summary": "說明尺寸表、紙樣和成品的差別。",
+        "interviewQuestions": [
+          "版房能改哪一欄？"
+        ]
+      },
+      {
+        "id": "ticket",
+        "track": "roleB",
+        "label": "可追收件",
+        "summary": "保留舊件紀錄與追加證明。",
+        "interviewQuestions": [
+          "能否看待件及核可？"
+        ]
+      },
+      {
+        "id": "quote",
+        "track": "roleB",
+        "label": "能講清估價",
+        "summary": "分價錢、已同意與交件驗收。",
+        "interviewQuestions": [
+          "誰可承諾交期？"
+        ]
+      }
+    ],
+    "conditionsHeading": "可接受的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "season",
+        "track": "roleA",
+        "label": "接受多輪樣衣",
+        "summary": "問旺季加班和支援。",
+        "interviewQuestions": [
+          "修版又會新增哪些紀錄？"
+        ]
+      },
+      {
+        "id": "front",
+        "track": "roleB",
+        "label": "接受面對零散案件",
+        "summary": "收件、報價及交接皆占工時。",
+        "interviewQuestions": [
+          "重做如何計？"
+        ]
+      },
+      {
+        "id": "fixed",
+        "track": "roleB",
+        "label": "清楚是否受僱",
+        "summary": "問固定、按件、抽成和材料責任。",
+        "interviewQuestions": [
+          "自備材料或工具要誰負擔？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請雇主用一個改版或退件說明你可看哪些原件、責任在哪裡、如何核可。"
+    ],
+    "crossTrackNote": "一邊具備量產版或樣件追查，一邊需要回到某位客戶的委託。",
+    "offlinePrintHint": "圈一個現行尺寸、一個批准缺口與應問待遇。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "先看喜歡哪件工作",
+        "description": "比較打版修改與店務修整的工作興趣。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "再核一週的工作方式",
+        "description": "把量測反覆、交客戶和趕樣放進自己的一週。目前作答頁及完整興趣報告範例使用簡體中文。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "接著比其他職業",
+        "description": "從交付和權責找你想多負責的一環。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留下可以問雇主的事",
+        "description": "列下一個對口與附哪一份尺寸文件。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "服裝打版師職業檔案",
+        "href": "/zh-TW/career/jobs/fabric-and-apparel-patternmakers"
+      },
+      {
+        "label": "製鞋與皮件修整人員職業檔案",
+        "href": "/zh-TW/career/jobs/shoe-and-leather-workers-and-repairers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "role",
+      "question": "舊件能不能直接照描成新版？",
+      "answer": "舊件收件記錄可以比對外觀或尺寸，實際規格還要看用途、材料、擬議版與書面核可。能做原尺寸維修也先查客戶有無同意追加。"
+    },
+    {
+      "id": "qual",
+      "question": "要有女裝或製鞋技術士才能入行嗎？",
+      "answer": "女裝 04800 與製鞋 07100 各有公開檢定。雇主可能採看作品、學經歷、學徒訓練或證書，兩個職務都不能僅由技能檢定存在推成統一法定門檻。"
+    },
+    {
+      "id": "work",
+      "question": "有紙樣可以開始做全部款式嗎？",
+      "answer": "看紙樣原來對的尺寸表、布料或擬用範圍。試樣用紙樣、核准的生產版、另外部位的舊件並非同一工作紀錄。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能直接從舊件補一張可交版型嗎？",
+      "answer": "經允許可整理去識別尺寸表和修訂摘要。實際尺寸、材料特性、放碼、客戶同意及交付，仍由有權角色核原件，不讓工具替人批准。"
+    },
+    {
+      "id": "paper",
+      "question": "兩個作品怎麼做得可複核？",
+      "answer": "服裝可交兩版差異、尺寸來源和核准人，修整可交兩張匿名收件與報價的用途分欄。都保留一個真實可解的待證，不用店務客資。"
+    },
+    {
+      "id": "job",
+      "question": "鞋廠打樣和門市修整一定同一份工嗎？",
+      "answer": "看雇主所屬市場、交接與主要成品。製作偏鞋樣與製造程序，修整多看服務範圍和舊件。若兼任，問用哪些表、工時與計薪如何分。"
+    },
+    {
+      "id": "pay",
+      "question": "打版與鞋品修整要怎麼比待遇？",
+      "answer": "先查本薪區間、固定津貼、按件和修訂獎金。問年資或獨立掌管版型、估價與驗收會如何定級調薪。帶一個匿名退件去看能否查原件、提修正與追核決，辨認只整理表單或轉派。同條件用書面保底年額除全年約定工時。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "a",
+      "title": "A 軌職務與試做",
+      "links": [
+        {
+          "label": "勞動部服裝打版技術人員職能基準 V4",
+          "href": "https://icap.wda.gov.tw/File/datum/106088001v4.pdf#page=1",
+          "note": "實體第 1 頁 MPM2173-001v4，2025-12-15 更新，C1210，由圖稿及尺寸表形成版型。公開索引可核，PDF 若逾時以本文欄位備援。"
+        },
+        {
+          "label": "勞動部 Jobooks｜臺灣職業分類與工作",
+          "href": "https://jobooks.taiwanjobs.gov.tw/News3_Content.aspx?n=70&s=1819&sms=0",
+          "note": "7932 與例 100111；成衣打版依設計圖稿製作樣品版和生產版。"
+        },
+        {
+          "label": "技能檢定中心｜04800 女裝術科應檢參考",
+          "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&s=88342B9088AF5492&sms=DD855C7DF840A224",
+          "note": "女裝 04800，甲、乙、丙級術科應檢參考。112 年 2 月 24 日修訂，113 年 1 月起報檢者適用。"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "title": "B 軌職務與試做",
+      "links": [
+        {
+          "label": "行政院公報｜116 年技術士技能檢定製鞋 07100",
+          "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032160/ch08/type3/gov82/num21/images/Eg01.pdf#page=3",
+          "note": "實體第 3 頁列 07100 製鞋丙級，與 07101／07102 另列的職類區分。這是 116 年辦理表，核對職類及等級用。"
+        },
+        {
+          "label": "勞動部 Jobooks｜工作世界",
+          "href": "https://jobooks.taiwanjobs.gov.tw/News3_Content.aspx?n=70&s=1818&sms=0",
+          "note": "分類頁可讀鞋類和皮製品工作；例 100112 列鞋類打樣、選裁、組裝、製作與修理。"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "勞動部職類與行業薪資",
+      "links": [
+        {
+          "label": "勞動部調查摘要｜薪資定義",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/post",
+          "note": "附錄（二）月薪母群、按月固定給付；年薪母群、計入及排除。合訂本附表註另列加班排除。"
+        },
+        {
+          "label": "勞動部 114 職類別薪資調查｜合訂本實體第 8 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=8",
+          "note": "以下依該頁原職類、行業欄及月年不同母體，案內金額均新臺幣。"
+        },
+        {
+          "label": "勞動部 114 職類別薪資調查｜合訂本實體第 35 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=35",
+          "note": "以下依該頁原職類、行業欄及月年不同母體，案內金額均新臺幣。"
+        },
+        {
+          "label": "勞動部 114 職類別薪資調查｜合訂本實體第 47 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=47",
+          "note": "以下依該頁原職類、行業欄及月年不同母體，案內金額均新臺幣。"
+        },
+        {
+          "label": "勞動部 114 職類別薪資調查｜合訂本實體第 54 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=54",
+          "note": "以下依該頁原職類、行業欄及月年不同母體，案內金額均新臺幣。"
+        },
+        {
+          "label": "勞動部 114 職類別薪資調查｜合訂本實體第 174 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=174",
+          "note": "以下依該頁原職類、行業欄及月年不同母體，案內金額均新臺幣。"
+        }
+      ]
+    }
+  ]
+}

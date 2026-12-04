@@ -1,0 +1,566 @@
+{
+  "pairId": "dispatchers-except-police-fire-and-ambulance-vs-subway-and-streetcar-operators",
+  "locale": "en",
+  "title": "Dispatchers vs. Subway and Streetcar Operators: Coordinate Staff or Operate Transit?",
+  "shortTitle": "Dispatchers vs. Subway and Streetcar Operators",
+  "description": "Compare service dispatch with subway and streetcar operation, pay, training and transit handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A station needs an extra passenger guide after a service message changes. A service dispatcher can look for an available guide and record the proposed assignment. A subway or streetcar operator reports the vehicle's condition through the transit agency's designated channel and follows confirmed operating instructions. A staffing message does not authorize a train movement. If you enjoy coordinating people across a changing queue, investigate service dispatch. If you prefer operating a passenger vehicle within structured agency procedures, explore rail transit operation.\n",
+    "roleA": {
+      "badgeTitle": "Dispatcher excluding police, fire and ambulance",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Service dispatcher, fleet dispatcher",
+      "keywords": "Requests, staff, scheduling, handoffs"
+    },
+    "roleB": {
+      "badgeTitle": "Subway and streetcar operator",
+      "riasecLabel": "Holland RCS",
+      "aliases": "Train operator, light rail operator",
+      "keywords": "Passenger transit, vehicle, signals, reporting"
+    },
+    "interviewBoundaryTitle": "What is confirmed?",
+    "interviewBoundaryQuestions": [
+      "Who verifies the station and guide assignment?",
+      "Who confirms the approved transit notice?"
+    ],
+    "riasecBoundaryNote": "Three-letter labels order six occupational scores; O*NET separately publishes short codes CR and RC. Interests do not qualify a person to operate transit."
+  },
+  "topology": {
+    "title": "A staffing request and an unverified message",
+    "summary": "This is a paper scenario, not an operating instruction.",
+    "ariaLabel": "Staffing and transit vehicle handoffs",
+    "leftZoneTitle": "Service desk",
+    "leftSteps": [
+      {
+        "title": "Record",
+        "detail": "The request arrives at 2 p.m."
+      },
+      {
+        "title": "Check",
+        "detail": "A guide reports availability at 2:15."
+      },
+      {
+        "title": "Ask",
+        "detail": "Request station, start time and approval from an authorized coordinator."
+      }
+    ],
+    "centerZoneTitle": "Unresolved",
+    "upperBridge": {
+      "title": "Timing",
+      "line1": "Reported availability is 15 minutes after the request.",
+      "line2": "The guide is not yet assigned."
+    },
+    "lowerBridge": {
+      "title": "Notice",
+      "line1": "A stop-change message is unverified.",
+      "line2": "A staffing request does not authorize train movement."
+    },
+    "rightZoneTitle": "Vehicle operator",
+    "rightSteps": [
+      {
+        "title": "Record",
+        "detail": "Separate the received message from an approved notice."
+      },
+      {
+        "title": "Ask",
+        "detail": "Seek confirmation through the agency-designated role."
+      },
+      {
+        "title": "Hold",
+        "detail": "No vehicle movement or service change is authorized."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the handoffs",
+    "summary": "Coordinating a guide and operating a passenger vehicle call for different authority.",
+    "roleAColumn": "Service dispatcher",
+    "roleBColumn": "Transit operator",
+    "expandButtonLabel": "Show 3 more rows: real work cost, entry and boundary",
+    "collapseButtonLabel": "Hide 3 rows: real work cost, entry and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Primary output",
+        "roleA": "Resource assignments and service status handoffs.",
+        "roleB": "Passenger vehicle operation and agency status reporting.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "What staff, location and time are confirmed?",
+        "roleB": "What notice, vehicle status and procedures are confirmed?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools and work",
+        "roleA": "Work queue, phone or radio and staffing schedule.",
+        "roleB": "Vehicle controls, signals, radio and agency reporting procedures.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Quality check",
+        "roleA": "Distinguish availability from an acknowledged assignment.",
+        "roleB": "Report unverified information through designated channels.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Employers and cycle",
+        "roleA": "Fleet, service or field operations; request queue and shift handoff.",
+        "roleB": "Transit agencies; vehicle operation, passenger service and shift report.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Real work cost",
+        "roleA": "Competing requests and limited visibility of site conditions.",
+        "roleB": "Attention to surroundings, passengers, shifts and vehicle procedures.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Entry and transfer",
+        "roleA": "Employer-specific scheduling and communication training.",
+        "roleB": "Agency-specific selection, training, assessment and vehicle qualification.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A staffing proposal does not authorize rail movement.",
+        "roleB": "An unverified message is not an approved operating instruction.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A guide is available and a notice is unverified",
+    "summary": "The staffing and transit scenario is invented; the public form illustrates reporting fields.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "A request arrives at 2 p.m. A guide reports being free at 2:15; an operator has an unverified stop-change message.",
+    "triggerCaveat": "Station, start time, approved notice and responsible rail operating role are unknown.",
+    "rows": [
+      {
+        "stage": "Service",
+        "roleLabel": "Service dispatcher",
+        "tone": "roleA",
+        "verifiedFacts": "Reported availability is 15 minutes after the request.",
+        "openGaps": "Station, start time and assignment are unconfirmed.",
+        "actionAndApproval": "Draft a provisional staffing note and ask the authorized coordinator."
+      },
+      {
+        "stage": "Transit",
+        "roleLabel": "Transit operator",
+        "tone": "roleB",
+        "verifiedFacts": "The message received has not been verified.",
+        "openGaps": "Approved notice and operating authority are unknown.",
+        "actionAndApproval": "Prepare a status note for the designated supervisor or control role."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Do not turn a message into approval",
+    "recoveryAcceptanceCriteria": "Both notes preserve the 15-minute interval and unknowns; no guide assignment, train movement or service change is authorized.",
+    "defenseLayerNote": "Jordan approves the paper exercise; each writer corrects the note."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and state oversight",
+    "summary": "Compare employee wages, paid training and agency requirements.",
+    "salaryHeading": "May 2025 national employee wages",
+    "salaryBody": "May 2025 national OEWS estimated annual employee wages for the broad dispatcher category excluding police, fire and ambulance at $36,030 at the 10th percentile, $42,750 at the 25th, $50,340 at the median, $62,450 at the 75th and $78,140 at the 90th. Subway and streetcar operators had $55,180, $61,980, $86,380, $90,140 and $90,140 at those respective points. The broad dispatcher category’s 90th percentile exceeds the transit 10th; the national medians differ by $36,040. These estimates span experience levels and are not individual offers or starting salaries.\n\nOEWS excludes self-employed earnings, overtime pay, shift differentials and employer benefits, while including some commissions and production bonuses. Ask about paid training, scheduled hours, benefits and shift pay separately. A quoted base wage can be useful only when the paid hours and employment terms are understood. Compare local offers at a similar career stage rather than treating a national median as a guaranteed outcome.\n\nA five-year example can make the cash flow visible. One invented route pays $35,000 each year, totaling $175,000 before tax. Another pays $20,000 in year one and $42,500 in each of the next four years, with $10,000 in preparation costs: $180,000 before tax, or $5,000 more. There is no further increase after year two. The numbers are illustrative, not wage or training-cost forecasts. Benefits, financing, unpaid time and whether training is completed can change the result.",
+    "certs": [
+      {
+        "name": "Transit agency qualifications",
+        "officialScope": "Transit employers set job-specific selection, training and qualification steps within the applicable regulatory framework.",
+        "workplaceBoundary": "General service dispatch experience does not grant authority to operate a transit vehicle.",
+        "verificationTips": "Check the current agency posting and ask which training is paid and supervised.",
+        "officialLinks": [
+          {
+            "label": "O*NET transit operator tasks",
+            "href": "https://www.onetonline.org/link/details/53-4041.00"
+          }
+        ]
+      },
+      {
+        "name": "California and New York oversight",
+        "officialScope": "California CPUC describes rail transit agency safety oversight; New York PTSB describes oversight of public transportation systems receiving state transit operating assistance.",
+        "workplaceBoundary": "System oversight is not a universal personal license for operators.",
+        "verificationTips": "Check the specific agency, role and jurisdiction.",
+        "officialLinks": [
+          {
+            "label": "California CPUC",
+            "href": "https://www.cpuc.ca.gov/industries-and-topics/rail-safety/rail-transit-safety"
+          },
+          {
+            "label": "New York PTSB",
+            "href": "https://www.dot.ny.gov/divisions/operating/osss/ptsb"
+          }
+        ]
+      },
+      {
+        "name": "Transit safety event reporting",
+        "officialScope": "FTA describes notification for covered rail transit safety events meeting specified thresholds.",
+        "workplaceBoundary": "A message discrepancy alone does not establish a reportable safety event or replace agency procedures.",
+        "verificationTips": "Ask how the employer teaches notification and documentation.",
+        "officialLinks": [
+          {
+            "label": "FTA notification guide",
+            "href": "https://www.transit.dot.gov/regulations-and-programs/safety/two-hour-safety-event-notification-guide"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Service",
+        "question": "Who approves a staffing change and verifies its location?"
+      },
+      {
+        "label": "Transit",
+        "question": "How are vehicle qualification, supervision and notice verification taught?"
+      },
+      {
+        "label": "Pay",
+        "question": "Which training and shift hours are paid?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore service and transit handoffs",
+    "summary": "Use public sources and invented paper cases only.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Dispatcher excluding police, fire and ambulance",
+        "badge": "Service",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the O*NET service-dispatch task list to design a four-request queue for invented passenger-service support. Include request source, worker availability, proposed time and confirmation. Acceptance: mark two missing details and distinguish each proposal from an approved assignment. Public source: https://www.onetonline.org/link/details/43-5032.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the CPUC minor-event report on PDF page 175 as a public field example. Design a service staffing note with station, request time, proposed worker and receiving coordinator. Acceptance: explain two differences between your note and the public event report and leave unknown fields unfilled. Public source: https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/rail-safety-division/rtsb/cpuc-ssoa-program-standard-procedures-manual---20250409.pdf#page=175"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a shift-handoff table for three invented requests, including one worker whose reported availability is not yet confirmed. Acceptance: separate reported facts, unknowns and the next authorized decision, and identify the intended recipient. Public source: https://www.onetonline.org/link/details/43-5032.00"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the BLS occupation characteristics table and prepare five questions about a service employer's hours, paid training, scheduling authority and support. Acceptance: explain how each answer could change your choice; do not invent employer responses. Public source: https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Subway and streetcar operator",
+        "badge": "Transit",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's subway and streetcar task list and make a six-item duty map with source citations. Distinguish vehicle operation, reporting and passenger information. Acceptance: label your examples as invented and identify questions requiring agency-specific training. Public source: https://www.onetonline.org/link/details/53-4041.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Map agency, location, train/cars, direction, date and time from the CPUC public form to a blank paper worksheet. Acceptance: cite the page and its event scope; do not complete or submit a real report or infer that a routine delay is reportable. Public source: https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/rail-safety-division/rtsb/cpuc-ssoa-program-standard-procedures-manual---20250409.pdf#page=175"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "From O*NET's reporting task, draft a plain-language communication checklist for a hypothetical unverified service message. Acceptance: distinguish what the operator received from an approved notice, name an agency-designated recipient role and avoid issuing any movement instruction. Public source: https://www.onetonline.org/link/details/53-4041.00"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Compare the California CPUC rail oversight page with the Federal Transit Administration’s description of the New York PTSB’s NYCT oversight role. Acceptance: name each agency and its oversight role, cite both pages and explain why system oversight is not an individual license or a substitute for hiring-agency qualifications. Public sources: https://www.cpuc.ca.gov/industries-and-topics/rail-safety/rail-transit-safety and https://www.transit.dot.gov/regulations-and-programs/safety/fta-special-directive-24-7"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare work and training",
+    "summary": "A dispatcher excluding police, fire and ambulance receives service requests, finds available people or equipment, communicates assignments and records changes. Depending on the employer, the desk may coordinate a fleet, repair service or another operation. The desk's scope must be checked in the job posting: the broad O*NET occupation excludes police, fire and ambulance dispatch, and a service-resource dispatcher is not automatically a rail traffic controller.\n\nA subway or streetcar operator operates a rail-guided passenger vehicle and monitors its surroundings. O*NET lists reporting delays, mechanical problems and emergencies to supervisors or dispatchers, and completing shift or incident reports. Exact procedures differ by agency and vehicle. Ask the hiring organization about its training, qualifications, shifts, reporting channels and the specific vehicle before drawing conclusions from a title.\n\nThe work products differ. A resource dispatcher can maintain a list of open requests, assigned workers, promised times and acknowledgements. An operator may communicate vehicle status and document a problem through agency procedures. Both need to state what is known and what has not been confirmed, but the person who assigns a passenger guide is not thereby authorized to direct train movement.\n\nHolland CRE describes the order of the six interest scores for service dispatch in the FermatMind profile; Holland RCS describes the order for subway and streetcar operation. O*NET separately publishes CR and RC. These labels are prompts for exploration, not proof of safety qualification or a reason to skip employer training. Compare the actual tasks and conditions, then ask an employer what a new hire is trained and authorized to do.\n\nConsider a paper scenario: a desk receives a request for a passenger guide at 2:00 p.m. The guide reports being available at 2:15. A vehicle operator has received an unverified message about a stop change. The location, start time, approved notice and responsible rail operating role are not yet confirmed. The fifteen-minute gap is only the time between the request and reported availability. Neither the guide's availability nor a preliminary message approves a service change.\n\nA service dispatcher can prepare a tentative staffing note for an authorized coordinator, flag the missing location and ask when and where the guide should report. A rail operator can prepare a status note for the agency's designated supervisor or control role, indicating that the message is unverified. The actual organization decides how safety and service information are communicated. This exercise directs no one to operate a vehicle, contact passengers or alter service.\n\nThe California Public Utilities Commission minor-event report reproduced in CPUC’s public manual includes fields for agency, location, train or cars, direction, date and time. It is explicitly not for fatalities or defined injuries requiring immediate off-site medical attention. Its field layout can help a reader see why a location and time must be distinguished from an assumption. A staffing request or an unverified message does not, by itself, establish that a reportable event occurred; the exercise does not ask anyone to submit that form.\n\nFor a real safety issue, follow the transit agency's rules and use its designated channels promptly. Federal and state agencies establish oversight and reporting requirements for covered events, but a generic career page cannot decide how a particular incident should be handled. Ask a prospective employer how trainees learn the communication and safety procedures relevant to the agency and vehicle.\n\nA rail transit agency establishes the qualifications, training and local operating procedures for its positions within the applicable regulatory framework. O*NET's occupation page describes job tasks, not an individual hiring determination. Ask whether training is paid, what stages are supervised and what assessments and local requirements apply. A general service dispatch background can support concise communication but does not grant permission to operate a transit vehicle.\n\nCalifornia's Public Utilities Commission describes oversight of rail transit agencies and their safety plans. New York's Public Transportation Safety Board describes safety oversight of public transportation systems receiving state transit operating assistance. Both are examples of agency and system oversight; neither page establishes a universal personal occupational license for every subway or streetcar operator. Federal Transit Administration requirements and actual agency rules may also apply to covered operations.\n\nBe precise about reporting. The public California form identifies a type of event report and its limits, not a universal form for every delay. The Federal Transit Administration describes a two-hour notification requirement for rail transit safety events meeting specified thresholds. Do not infer that a message discrepancy meets those thresholds. An actual employer's training should identify the applicable immediate communication, documentation and escalation process.\n\nAsk a service employer how it verifies resource availability, prioritizes competing requests and hands work to the next shift. Is the desk responsible for a roster, customer updates or field staff, and who approves a change? A useful employee can explain the difference between a request, a proposal and an acknowledged assignment. Ask how the employer supports new staff when information is incomplete rather than assuming every desk has the same authority.\n\nFor an operator position, ask about the agency's training program, route and vehicle qualification, shifts, rest arrangements and how operators report a problem. The employer may require examinations, background screening, medical standards or other steps according to the role and agency. Seek the current posting and official requirements rather than treating a salary figure or interest code as evidence of eligibility.\n\nConsider the work environment as well as wages. Service dispatch may involve tracking multiple requests and communicating with people away from the desk. Transit operation requires attention to the vehicle, surroundings, passengers and agency procedures. Neither role's written exercise represents live job conditions. Ask for the paid schedule, training pay, shift details and advancement criteria in writing, and compare similar offers in the same area.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who verifies an unconfirmed change and how is it communicated?"
+    ],
+    "crossTrackNote": "A paper exercise does not authorize a real assignment or transit movement.",
+    "offlinePrintHint": "Bring questions to an employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Resource queue",
+        "summary": "Track requests and tentative availability.",
+        "interviewQuestions": [
+          "Who approves assignments?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Vehicle status",
+        "summary": "Separate received messages from confirmed notices.",
+        "interviewQuestions": [
+          "Who verifies a notice?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Escalation",
+        "summary": "Identify missing station and timing.",
+        "interviewQuestions": [
+          "Who verifies details?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Reporting",
+        "summary": "Describe a problem through agency channels.",
+        "interviewQuestions": [
+          "How is reporting taught?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Competing requests",
+        "summary": "Ask how requests are prioritized.",
+        "interviewQuestions": [
+          "How is the queue handed over?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Shift work",
+        "summary": "Ask about schedules and training.",
+        "interviewQuestions": [
+          "How are shifts assigned?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Software",
+        "summary": "Ask how scheduling tools are taught.",
+        "interviewQuestions": [
+          "Who supports trainees?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Qualifications",
+        "summary": "Ask about vehicle-specific assessment.",
+        "interviewQuestions": [
+          "Which training is paid?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a service handoff",
+    "summary": "Write Jordan a five-minute handoff.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "CPUC minor event report in CPUC manual",
+        "href": "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/rail-safety-division/rtsb/cpuc-ssoa-program-standard-procedures-manual---20250409.pdf#page=175",
+        "note": "PDF page 175; the form is not for fatalities or defined injuries requiring immediate off-site medical attention."
+      },
+      {
+        "label": "Service dispatcher tasks",
+        "href": "https://www.onetonline.org/link/details/43-5032.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Transit operator tasks",
+        "href": "https://www.onetonline.org/link/details/53-4041.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "At 2:00 p.m. a desk receives a request for a passenger guide. A guide is free at 2:15; an operator received an unverified stop-change message. Station, start time, approved notice and operating authority are unknown. CPUC’s public manual, PDF page 175, shows CPUC form fields for location and time; it excludes fatalities and defined injuries requiring immediate off-site medical attention. This does not establish a reportable event. Write Jordan. No vehicle movement, guide assignment, contact or report submission is authorized.",
+    "taskA": {
+      "title": "Track A · Service dispatch",
+      "instruction": "Draft a provisional staffing handoff. Calculate the time between request and availability, name two unknowns and ask an authorized coordinator to confirm station, start time and assignment. Cite the public form's location and time fields and one O*NET dispatch task. Explain why a free guide does not approve a stop change. Jordan approves the paper exercise and you correct your note."
+    },
+    "taskB": {
+      "title": "Track B · Transit operation",
+      "instruction": "Draft an operator status note for the designated supervisor or control role. Calculate the same interval, name two unknowns and ask for verification of the approved notice and the relevant operating authority. Cite the public form's location and time fields and one O*NET operator task. Explain why the unverified message does not authorize a change. Jordan approves the paper exercise and you correct your note."
+    },
+    "rubricTitle": "Review the paper handoff",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common and selected-track checks.",
+    "rubricItems": [
+      "Common: Address Jordan, cite form location and time fields and the selected O*NET duty, calculate 15 minutes, and identify two unknowns.",
+      "Common: Explain that the available guide does not approve a stop change; Jordan approves paper and the writer corrects. No real assignment, movement or report is authorized.",
+      "Track A: Draft a provisional staffing note and ask an authorized coordinator to confirm station, start time and assignment.",
+      "Track B: Draft a status note for the designated supervisor or control role; request verification of the approved notice and operating authority."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Jordan, the guide is reported free at 2:15, fifteen minutes after the 2:00 request. The CPUC form on page 175 separates location and time; O*NET describes dispatching workers. Station and start time are unknown. Please ask the authorized coordinator to confirm station, time and assignment. A free guide does not approve a stop change. You approve this paper exercise and I correct my note; no real assignment, vehicle movement, contact or report submission is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Jordan, the guide is reported free at 2:15, fifteen minutes after the 2:00 request. The CPUC form on page 175 separates location and time; O*NET describes operators reporting delays and problems. The station and approved notice are unknown. Please ask the designated supervisor or control role to verify the approved notice and operating authority. A free guide does not approve a stop change, and an unverified message does not authorize a change. You approve this paper exercise and I correct my note; no real assignment, vehicle movement or report submission is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Dispatchers",
+        "href": "/en/career/jobs/dispatchers-except-police-fire-and-ambulance"
+      },
+      {
+        "label": "Subway and Streetcar Operators",
+        "href": "/en/career/jobs/subway-and-streetcar-operators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "May 2025 national OEWS employee median annual wages were $50,340 for the broad dispatcher category excluding police, fire and ambulance and $86,380 for subway and streetcar operators, a $36,040 per year difference. Distributions overlap and do not predict an individual offer."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting wages?",
+      "answer": "No. National annual percentiles cover employees across experience levels. Ask about entry pay, paid training and guaranteed hours."
+    },
+    {
+      "id": "3",
+      "question": "Do OEWS wages include overtime and self-employment?",
+      "answer": "OEWS excludes self-employed earnings, overtime pay, shift differentials and employer benefits, though some commissions and production bonuses are included. Compare self-employed revenue after business costs."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare pay and progression?",
+      "answer": "Compare similar local offers by fixed hourly base times guaranteed paid hours and weeks or stated salary. Separate conditional premiums, bonuses, benefits and preparation costs. Ask how grade and experience affect pay. For service dispatch, ask about supported scheduling and exception handling rather than only copying messages. For transit operation, ask about paid vehicle training, supervision and qualification rather than assuming a title grants authority. More responsibility does not guarantee higher pay."
+    },
+    {
+      "id": "5",
+      "question": "Does a service dispatcher authorize train movement?",
+      "answer": "A service staffing assignment does not itself authorize rail movement. Transit agencies designate operating roles, procedures and communication channels."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace either role in 2026?",
+      "answer": "O*NET lists software used for service dispatch. An approved assistant might help organize a paper handoff, but a person must verify source, time and authority. AI output is not an approved notice or operating instruction. This possible workflow does not establish universal adoption."
+    },
+    {
+      "id": "7",
+      "question": "Is every delay reportable on the CPUC form?",
+      "answer": "No. The form shown in CPUC’s public manual has a defined event scope and excludes fatalities and defined injuries requiring immediate off-site medical attention. A delay alone does not establish reportability; follow the agency’s actual procedures."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "sources",
+      "title": "Occupational, transit and state sources",
+      "links": [
+        {
+          "label": "Service dispatcher tasks",
+          "href": "https://www.onetonline.org/link/details/43-5032.00"
+        },
+        {
+          "label": "Transit operator tasks",
+          "href": "https://www.onetonline.org/link/details/53-4041.00"
+        },
+        {
+          "label": "CPUC form in public CPUC manual",
+          "href": "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/rail-safety-division/rtsb/cpuc-ssoa-program-standard-procedures-manual---20250409.pdf#page=175"
+        },
+        {
+          "label": "California oversight",
+          "href": "https://www.cpuc.ca.gov/industries-and-topics/rail-safety/rail-transit-safety"
+        },
+        {
+          "label": "New York oversight",
+          "href": "https://www.dot.ny.gov/divisions/operating/osss/ptsb"
+        },
+        {
+          "label": "FTA event notification",
+          "href": "https://www.transit.dot.gov/regulations-and-programs/safety/two-hour-safety-event-notification-guide"
+        },
+        {
+          "label": "BLS occupational characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    }
+  ]
+}

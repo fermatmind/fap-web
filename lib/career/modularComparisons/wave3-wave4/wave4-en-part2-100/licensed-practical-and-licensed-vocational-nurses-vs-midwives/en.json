@@ -1,0 +1,628 @@
+{
+  "pairId": "licensed-practical-and-licensed-vocational-nurses-vs-midwives",
+  "locale": "en",
+  "title": "LPN vs. Midwife: Care, Licensing, Pay, and Training",
+  "shortTitle": "LPN vs. Midwife",
+  "description": "Compare licensed practical nursing with direct-entry midwifery in the United States: daily work, state licenses, pay evidence, and education.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A patient needs nursing care during a facility shift; a pregnant client needs a clear discussion about birth care and transfer arrangements. Both jobs support health, but they organize responsibility differently. An LPN or LVN delivers nursing care within state rules and the assigned care team. A direct-entry licensed midwife may provide pregnancy and birth care within the state’s midwifery scope. Choose based on the work, training, hours, and the license required where you plan to practice—not on a shared interest in helping people. This comparison uses O*NET 29-9099.01 for midwives, including direct-entry titles; certified nurse-midwives are a distinct nursing pathway.",
+    "roleA": {
+      "badgeTitle": "Licensed Practical and Licensed Vocational Nurse",
+      "riasecLabel": "Holland SRC",
+      "aliases": "Licensed practical nurse, LPN, licensed vocational nurse, LVN",
+      "keywords": "Nursing care, vital signs, documentation, NCLEX-PN"
+    },
+    "roleB": {
+      "badgeTitle": "Direct-Entry Midwife",
+      "riasecLabel": "Holland SRI",
+      "aliases": "Licensed midwife, LM, certified professional midwife, CPM",
+      "keywords": "Prenatal care, informed choice, birth, transfer planning"
+    },
+    "interviewBoundaryTitle": "Ask about actual responsibility",
+    "interviewBoundaryQuestions": [
+      "Who supervises this nursing position, and what observations must I report during a shift?",
+      "Who explains the disclosure, arranges transfer and takes over when care exceeds the midwife’s scope?"
+    ],
+    "riasecBoundaryNote": "These badges order the FermatMind interest vectors. Nursing has Social first, with Realistic and Conventional tied; its stored short code is SCR. Midwifery is SRI by vector and SR by stored short code. Interests are not evidence of skill, license, readiness or hiring eligibility."
+  },
+  "topology": {
+    "title": "One handoff, two kinds of responsibility",
+    "summary": "In this simulated administrative handoff, a nursing supervisor and a licensed midwife are named in advance. Real teams and rules vary by state and setting; the diagram does not assign a clinical action to an unlicensed reader.",
+    "ariaLabel": "Nursing and midwifery routes communicate about a disclosure and referral plan.",
+    "leftZoneTitle": "LPN or LVN: nursing team",
+    "leftSteps": [
+      {
+        "title": "Notice the gap",
+        "detail": "Compare the information available with the team’s assigned documentation."
+      },
+      {
+        "title": "Report the gap",
+        "detail": "Send facts and unanswered questions to the designated nursing supervisor."
+      },
+      {
+        "title": "Record the handoff",
+        "detail": "Note the recipient and unresolved fields without inventing answers or signing for anyone."
+      }
+    ],
+    "centerZoneTitle": "Shared information",
+    "upperBridge": {
+      "title": "Nursing handoff",
+      "line1": "Observed missing information",
+      "line2": "Supervisor receives the note"
+    },
+    "lowerBridge": {
+      "title": "Midwife response",
+      "line1": "Explanation and corrections",
+      "line2": "Client retains their choice"
+    },
+    "rightZoneTitle": "Licensed midwife: disclosure",
+    "rightSteps": [
+      {
+        "title": "Prepare the disclosure",
+        "detail": "The midwife supplies the required details for the client."
+      },
+      {
+        "title": "Explain and listen",
+        "detail": "Discuss the information and questions without substituting the reader’s choice for the client’s."
+      },
+      {
+        "title": "Complete the record",
+        "detail": "Each person signs for themselves and missing details are resolved through the responsible professionals."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before the title",
+    "summary": "These are role boundaries and possible settings, not a promise that every opening includes every task. Review the position, state rules and clinical supervision arrangements together.",
+    "roleAColumn": "Licensed Practical and Licensed Vocational Nurse",
+    "roleBColumn": "Direct-Entry Midwife",
+    "expandButtonLabel": "Show 3 more rows: education, credentials and pay",
+    "collapseButtonLabel": "Hide education, credentials and pay",
+    "rows": [
+      {
+        "id": "care",
+        "dimension": "Care and deliverables",
+        "roleA": "An LPN or LVN provides nursing care for people who are ill, injured, recovering or living with disabilities. A shift can involve observing a person, documenting care and reporting changes to the appropriate clinician. The nursing plan, employer policies and state rules determine what the nurse is authorized to do. The work product is often a reliable record and handoff rather than an independent diagnosis.",
+        "roleB": "A licensed direct-entry midwife’s care centers on pregnancy, birth and the postpartum period within state law. In California, the Medical Board describes care during normal pregnancy and childbirth as well as immediate newborn care. A deliverable can include a disclosure and a documented referral or transfer plan. The scope of a specific license matters more than a generic birth-worker title.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and clients",
+        "roleA": "Nursing homes, hospitals, clinics and home-care settings appear in the occupational description. A facility shift may serve several patients and involve other nursing staff. A home-health position can differ in travel, scheduling and access to a supervisor. A job title does not establish the number of patients, the tasks assigned or whether a particular shift is safe for a new graduate.",
+        "roleB": "A midwife may work with a birth center or home-birth practice, depending on state law and the organization. Texas describes licensed midwifery services at home or a birthing facility. Ask how the practice arranges backup, transfer, documentation and on-call coverage. A birth center’s facility license and an individual midwife’s license are different forms of authorization.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work",
+        "dimension": "Real conditions and tradeoffs",
+        "roleA": "Nursing can involve standing, moving patients, infection precautions, shifts and communication with patients and families under stress. A nursing home’s schedule and a clinic’s schedule may differ considerably. Before accepting an offer, ask about staffing, lifting help, orientation, weekend assignments and how to reach an appropriate supervisor when a patient’s condition changes.",
+        "roleB": "Birth timing may require unpredictable hours and on-call arrangements. Client education and emotionally difficult discussions are part of the work, while a transfer can require coordination outside the planned setting. Ask how often the specific practice schedules call, who covers time off, whether travel is paid and how it supports staff after a difficult event. Do not assume a home-birth role offers predictable hours.",
+        "defaultVisible": true
+      },
+      {
+        "id": "scope",
+        "dimension": "Authority and escalation",
+        "roleA": "In Texas, vocational nursing is a directed scope and requires appropriate supervision. The Texas Board of Nursing describes acceptable supervisors and notes that supervision is not always physical presence at the bedside. An LVN’s documentation and reporting do not automatically make the LVN responsible for an independent assessment or give authority to change the care plan.",
+        "roleB": "A Texas licensed midwife is regulated by TDLR, while certified nurse-midwives are registered nurses regulated by the nursing board. A midwife’s scope is not the same as a physician’s or an LVN’s. State law, training and individual authorization govern the circumstances in which consultation, referral or transfer is needed. A client’s informed decision remains their own.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records",
+        "roleA": "Depending on the assignment, nursing work can use vital-sign equipment, a medication administration record and an electronic health record. The practical challenge is to enter the correct information and communicate an exception to the right person, while respecting access and privacy. A screen may record a care event, but it does not confer permission to perform that event.",
+        "roleB": "Midwifery documentation can include prenatal records, informed-choice disclosures, a transfer plan and newborn-screening arrangements. The Texas disclosure asks for the midwife’s license information, resuscitation certification dates, a transfer hospital and signatures. Its presence does not replace conversation, local procedures or clinical judgment. Treat actual client records as confidential.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and transition",
+        "roleA": "BLS identifies a state-approved practical nursing education program and a license as the entry route. California BVNPT lists approved-school and other qualification routes, the practical nursing licensing examination, application and board processing. Moving from an LPN to registered nursing or midwifery requires meeting the new program and licensing requirements; experience alone is not a conversion.",
+        "roleB": "Direct-entry education is organized through midwifery rather than an automatic nursing-to-midwifery conversion. California lists accepted three-year programs and describes requirements for supervised student practice. Texas lists CPM certification or specified approved educational routes, along with examination and other requirements. Check each state and school before spending tuition or arranging any clinical training.",
+        "defaultVisible": false
+      },
+      {
+        "id": "credentials",
+        "dimension": "Credentials and hiring",
+        "roleA": "NCLEX-PN is an examination, while the state board issues the practical or vocational nursing license after the relevant requirements are satisfied. An employer can add orientation or specialty qualifications to a job. A certificate of course completion, an examination result and an active state license answer different questions; check each separately.",
+        "roleB": "A CPM is a professional credential issued by NARM; an LM is a state license. Texas accepts CPM as one of its education pathways, with additional state application requirements. Neither a CPM credential nor an LM label alone proves the person is a registered nurse or certified nurse-midwife. The state regulator is the place to verify current status.",
+        "defaultVisible": false
+      },
+      {
+        "id": "money",
+        "dimension": "Pay and progression",
+        "roleA": "A nursing offer may be expressed as an hourly wage with scheduled shifts, differentials and benefits. Compare guaranteed hours, paid orientation, overtime eligibility and benefit contributions. A higher hourly figure does not necessarily mean greater annual cash if hours are not guaranteed. Ask how the employer classifies experience and which responsibilities the position actually includes.",
+        "roleB": "A midwife may encounter salaried employment, contracted work or a practice business model. Compare cash pay with on-call expectations, travel, malpractice coverage, supplies and other costs borne by the worker. The available broad federal wage category is not a midwife-only distribution, and it excludes self-employed workers. It cannot show that either occupation pays more.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A disclosure with missing information",
+    "summary": "This is a paper simulation, not a real patient case. The setting has assigned an RN as the nursing supervisor and a licensed midwife as the person who provides the disclosure.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "A Texas midwife disclosure is described as having a license number and expiration entered, while the CPR expiration, transfer hospital address and both signatures remain missing.",
+    "triggerCaveat": "The actual public form is blank. Do not create patient data, give clinical instructions or sign on anyone’s behalf.",
+    "rows": [
+      {
+        "stage": "Identify",
+        "roleLabel": "LVN",
+        "tone": "roleA",
+        "verifiedFacts": "In the simulation, the number and license expiration are entered.",
+        "openGaps": "The CPR expiration, exact transfer hospital address and signatures are missing.",
+        "actionAndApproval": "Send the factual note to the designated RN, who coordinates the nursing response; do not fill the gaps by guesswork."
+      },
+      {
+        "stage": "Explain",
+        "roleLabel": "Licensed midwife",
+        "tone": "roleB",
+        "verifiedFacts": "The public form identifies the midwife as the person who provides and explains it.",
+        "openGaps": "The missing details and the client’s understanding are not established.",
+        "actionAndApproval": "The licensed midwife supplies and explains the disclosure, including the information still missing. The client retains their own decision."
+      },
+      {
+        "stage": "Close the handoff",
+        "roleLabel": "Responsible professionals",
+        "tone": "neutral",
+        "verifiedFacts": "The missing items have been identified for follow-up.",
+        "openGaps": "There is no completed disclosure or signed acknowledgment in the scenario.",
+        "actionAndApproval": "The assigned professionals verify the information; the client and midwife sign for themselves. The LVN records the handoff under the employer’s process."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When is the administrative handoff complete?",
+    "recoveryAcceptanceCriteria": "The responsible person has supplied the missing information, the midwife has explained the disclosure, and the client and midwife have signed for themselves. Until then the document remains pending. This is an exercise condition, not a substitute for current legal requirements.",
+    "defenseLayerNote": "A documentation handoff is not a patient assessment, a transfer decision or authority to practice outside a state license."
+  },
+  "payAndCerts": {
+    "title": "Pay and the price of entry",
+    "summary": "Use matching geography and occupation scope before comparing numbers. Education cost, time without full-time earnings and the kind of employment can change your decision.",
+    "salaryHeading": "What the wage tables can and cannot show",
+    "salaryBody": "The national 75th percentile for LPN/LVN employees, $76,030, exceeds the national median of the broad residual healthcare group, $65,790; that overlap does not compare nurses with midwives. May 2025 OEWS annual 10th / 25th / 50th / 75th / 90th percentiles for LPN/LVN are $49,740 / $59,000 / $64,400 / $76,030 / $83,440 nationally; $64,390 / $74,840 / $79,750 / $93,720 / $100,450 in California; and $48,910 / $57,110 / $62,240 / $68,410 / $76,140 in Texas. O*NET displays a broader 29-9099 Healthcare Practitioners and Technical Workers, All Other proxy for 29-9099.01 midwives: nationally $38,660 / $47,750 / $65,790 / $97,000 / $129,830 and in Texas $35,360 / $47,760 / $62,420 / $89,700 / $123,910. California proxy figures were not verified. Both tables use 2025 annual dollars, but the second group includes other occupations; do not subtract its median from the LPN median or call it a midwife wage. OEWS covers wage and salary workers, excludes the self-employed, and omits overtime premiums and benefits.\n\nNursing offers can combine an hourly base, guaranteed hours, shift differentials and benefits. Midwifery arrangements may be employment or self-employment, with compensation and business expenses structured differently. Check whether orientation, on-call time, travel, malpractice insurance and professional fees are paid separately. The employer or contract determines whether experience, duties or an additional qualification affects the rate; no credential guarantees a raise.\n\nPut the offers in the same city, year and expected paid hours. First calculate guaranteed annual cash without optional overtime. Then list insurance, retirement, leave, travel, licensing costs, tuition net of grants and debt separately. Compare an employee offer against an employee offer where possible; for a business proposal deduct the actual operating costs before comparing it with wages. The five-year illustration below uses explicit assumptions, not a wage forecast.",
+    "certs": [
+      {
+        "name": "State LPN or LVN license and NCLEX-PN",
+        "officialScope": "State boards regulate practical or vocational nursing; California identifies the practical nursing examination among its licensure requirements.",
+        "workplaceBoundary": "An examination pass or education certificate is not the same thing as an issued, current state license. Employer orientation does not replace licensure.",
+        "verificationTips": "Check the state board, education route, examination and active status for the intended workplace.",
+        "officialLinks": [
+          {
+            "label": "California BVNPT requirements",
+            "href": "https://www.bvnpt.ca.gov/applicants/summary_vn.html",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Texas licensed midwife and CPM",
+        "officialScope": "Texas TDLR lists CPM certification as one education pathway for a state midwife license, alongside other routes and additional requirements.",
+        "workplaceBoundary": "CPM is a certification; the state LM license is a separate authorization. Neither identifies a person as an RN or CNM.",
+        "verificationTips": "Check TDLR’s current application, examination and license verification information.",
+        "officialLinks": [
+          {
+            "label": "Texas midwife application",
+            "href": "https://www.tdlr.texas.gov/midwives/apply.htm",
+            "note": ""
+          },
+          {
+            "label": "Texas exam information",
+            "href": "https://www.tdlr.texas.gov/midwives/mwvexam.htm",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "California licensed midwife and CNM",
+        "officialScope": "The California Medical Board licenses midwives; the Board of Registered Nursing regulates certified nurse-midwives.",
+        "workplaceBoundary": "A direct-entry midwife and a nurse-midwife follow distinct pathways. Clinical education and scope are controlled by the relevant state rules.",
+        "verificationTips": "Check the Medical Board’s approved programs and student-supervision information, then verify the individual license.",
+        "officialLinks": [
+          {
+            "label": "California licensed midwives",
+            "href": "https://www.mbc.ca.gov/Licensing/Licensed-Midwives/default.aspx",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to compare",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Schedule",
+        "question": "What paid hours, call, weekend coverage and orientation are guaranteed?"
+      },
+      {
+        "label": "Scope",
+        "question": "Who supervises or reviews the work, and who handles referral or transfer?"
+      },
+      {
+        "label": "Cost",
+        "question": "Who pays for travel, malpractice cover, equipment, license renewal and training?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Four weeks of safe paper work",
+    "summary": "Choose a track or try both. Use the public documents, make an individual paper artifact each week and cite its source. Do not use client data, sign forms, give clinical advice or perform clinical procedures. These exercises do not authorize practice or replace supervised training.",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "LPN or LVN track",
+        "badge": "Nursing work and entry",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the BLS LPN/LVN handbook. Make a one-page map of three settings, one nursing deliverable and one schedule or supervision question for each. Include the source link and distinguish the handbook’s description from what a particular employer must confirm."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the O*NET LPN/LVN task list to make a four-column paper map: task, observation or record, possible handoff, and authority to verify locally. Include three examples and mark unknown supervision and employer rules as questions, not permissions."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the BLS percentile explanation and California LPN/LVN wage table to produce a wage card with the 10th, median and 90th percentiles, period, occupation and units. Add two sentences explaining why the distribution is not a guaranteed offer."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use California BVNPT’s requirements to draw a route from an education pathway through application, examination and state licensure. Include one question about eligibility and one warning that an out-of-state license alone does not authorize California practice."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "Direct-entry midwife track",
+        "badge": "Disclosure and licensure",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the Texas TDLR consumer protection sheet. Make a one-page map identifying the LM regulator, the separate CNM regulator, normal-care scope and one transfer question. Include the source and do not infer that all states have the same rules."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the public Texas TDLR Apply for a New Midwife License webpage to list the education pathway, CPR and examination evidence categories. This is a paper checklist, not an application; do not collect names, Social Security numbers, addresses or real application details."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use TDLR’s examination page to draw a two-branch map of NARM examination or CPM evidence and the separate Texas jurisprudence examination. Label the state and add a reminder to check current application requirements before enrolling or paying."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the California Medical Board’s licensed midwife page to map accepted education, student supervision and the difference between an LM and a CNM. Include two questions about moving between states and identify what still needs a board answer."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from conditions",
+    "summary": "Select activities you want to explore and consider working conditions separately. These lists do not create a combined score or determine who is qualified.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "nursing",
+        "track": "roleA",
+        "label": "Document a handoff",
+        "summary": "State an observed fact, a missing fact and the designated nursing recipient.",
+        "interviewQuestions": [
+          "What information does a new LVN report to the supervising clinician?"
+        ]
+      },
+      {
+        "id": "routine",
+        "track": "roleA",
+        "label": "Follow a nursing plan",
+        "summary": "Practice reading an assigned task and identifying a question that needs a supervisor.",
+        "interviewQuestions": [
+          "How is a new hire oriented to the care plan and escalation process?"
+        ]
+      },
+      {
+        "id": "disclosure",
+        "track": "roleB",
+        "label": "Explain a disclosure",
+        "summary": "Practice translating the structure of the public informed-choice form into plain language without inventing patient advice.",
+        "interviewQuestions": [
+          "Who explains disclosures and how are questions recorded?"
+        ]
+      },
+      {
+        "id": "referral",
+        "track": "roleB",
+        "label": "Organize a transfer plan",
+        "summary": "Identify what a public form asks for and what remains missing, without choosing a hospital or making a care decision.",
+        "interviewQuestions": [
+          "How are backup and transfer arrangements documented?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "shifts",
+        "track": "roleA",
+        "label": "Shift work",
+        "summary": "Review scheduled hours, weekends, physical demands and access to a supervisor.",
+        "interviewQuestions": [
+          "How are staffing, shift swaps and lifting support arranged?"
+        ]
+      },
+      {
+        "id": "contact",
+        "track": "roleA",
+        "label": "Sustained patient contact",
+        "summary": "Consider direct care, documentation and emotionally difficult conversations across a shift.",
+        "interviewQuestions": [
+          "How much of this role is direct care, travel and charting?"
+        ]
+      },
+      {
+        "id": "call",
+        "track": "roleB",
+        "label": "Birth and on-call schedules",
+        "summary": "Consider unpredictable timing, travel, coverage and time away from work.",
+        "interviewQuestions": [
+          "How is call shared and compensated, and who provides backup?"
+        ]
+      },
+      {
+        "id": "responsibility",
+        "track": "roleB",
+        "label": "Client communication and transfer",
+        "summary": "Consider continuity of care and the need to explain limits and coordinate with other professionals.",
+        "interviewQuestions": [
+          "What support follows a transfer and who manages the documentation?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Ask for an example of the first-year duties, named supervisor or clinical lead, and an actual work schedule."
+    ],
+    "crossTrackNote": "A liking for a task and acceptance of its working conditions are separate decisions. Neither list establishes clinical competence or licensure.",
+    "offlinePrintHint": "Save the questions and compare the terms of actual openings."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a Texas disclosure form",
+    "summary": "Choose either track and make a paper note. No real client, diagnosis, clinical procedure, signature or transfer decision is involved. This administrative exercise is not clinical training.",
+    "publicLinksHeading": "Public source: ",
+    "publicLinks": [
+      {
+        "label": "Texas informed choice and disclosure statement",
+        "href": "https://www.tdlr.texas.gov/midwives/forms/InformedConsent.pdf",
+        "note": "June 2023, pages 1 and 2; the original form is blank."
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "In this simulation page 1 has the license number and license expiration entered, but the CPR certification expiration date is blank. Page 2 names a transfer hospital but leaves its exact address blank; the client and midwife signatures are absent. The setting has designated an RN as the LVN’s nursing supervisor. The licensed midwife provides and explains the disclosure. These entries are simulated; do not fill or sign the public form.",
+    "taskA": {
+      "title": "Track A: nursing handoff",
+      "instruction": "Write a note to the designated RN identifying the entered and missing fields. Ask the RN to coordinate clarification with the licensed midwife. Do not guess or decide for the client."
+    },
+    "taskB": {
+      "title": "Track B: midwife disclosure",
+      "instruction": "List the missing details, who supplies and explains the disclosure, and the signatures still needed. Keep the document pending; do not choose a hospital or sign for the client."
+    },
+    "rubricTitle": "Check your work",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Meet both shared checks plus both checks for your selected track.",
+    "rubricItems": [
+      "Shared: Identify the license number and license expiration as entered, and the CPR expiration and hospital address as missing.",
+      "Shared: Identify both signatures as missing; do not claim completion or make the client’s decision.",
+      "Track A: Send the factual note to the designated RN and distinguish nursing routing from the midwife’s disclosure role.",
+      "Track A: Request clarification without supplying a guessed date, address or signature.",
+      "Track B: Identify the licensed midwife as the person who supplies and explains the disclosure, including the missing details.",
+      "Track B: Keep the document pending and leave client and midwife to sign for themselves."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "The license number and license expiration are entered. The CPR certification expiration and the named hospital’s exact address are missing; the client and midwife signatures are also absent. I would send this incomplete disclosure note to the designated RN, asking the nursing supervisor to coordinate clarification with the licensed midwife rather than guessing either value. The midwife provides and explains the disclosure; my nursing handoff does not substitute for that discussion. I would not sign for either person, choose a hospital, or mark the document complete.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "The license number and license expiration are entered, but the CPR certification expiration and exact address of the named hospital remain blank. As the licensed midwife in this paper exercise, I would supply those missing details and explain the disclosure to the client; I would keep the document pending until they are resolved. Both the client’s and midwife’s signatures are absent. Each person must sign for themselves after the explanation; I would not sign for the client or select a hospital on the client’s behalf."
+  },
+  "tools": {
+    "title": "Choose the next useful step",
+    "summary": "Pick the tool that answers your present question; there is no need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore activities that attract you.",
+        "purposeHint": "Start here when your direction is still open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Explore preferred activities and work conditions.",
+        "purposeHint": "Use this when the working environment is your question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put another pair of occupations side by side.",
+        "purposeHint": "Use this when another occupation is on your shortlist.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Record your next action",
+        "description": "Save questions and next steps.",
+        "purposeHint": "Use this before an interview or program visit.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Explore the individual careers",
+    "profileLinks": [
+      {
+        "label": "Licensed Practical and Licensed Vocational Nurses",
+        "href": "/en/career/jobs/licensed-practical-and-licensed-vocational-nurses"
+      },
+      {
+        "label": "Midwives",
+        "href": "/en/career/jobs/midwives"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare the pay offers?",
+      "answer": "Start with guaranteed cash for the same location, hours and year, then separate any shift premium, on-call pay or bonus. Nursing offers may use an hourly base and benefits; a midwife contract can also involve travel, insurance, supplies and other costs. Ask whether the organization uses experience, added duties or a particular credential in its pay grade and review process, without assuming any one qualification causes a raise. Avoid an opening that promises the career you want but assigns only repetitive administrative work: request a realistic first-year assignment and the support available for core care responsibilities. For each offer, calculate paid hours times base pay, then compare leave, insurance, retirement contributions, education debt and expenses separately. The broad OEWS residual group is not a midwife salary; it cannot resolve the comparison."
+    },
+    {
+      "id": "cashflow",
+      "question": "What could education and earnings look like over five years?",
+      "answer": "This illustration uses invented assumptions, not observed midwife pay or a school quote. Both people start with a high school credential and no prior student debt; assume they meet their programs’ admissions requirements and complete the applicable state licenses on schedule. LPN route: year 1 has $12,000 net tuition after grants, $10,000 gross earnings from unrelated part-time work, and an $8,000 loan. Years 2–5 bring $50,000 gross each year as an employed LVN. Five-year gross earnings are $210,000; after tuition and loan proceeds cash is $206,000, with $8,000 debt, or $198,000 cash less principal. Midwife route: each of years 1–3 has $8,000 net tuition, $10,000 unrelated part-time earnings and $6,000 borrowing. Years 4–5 bring $45,000 gross each year as an employed licensed midwife. Earnings total $120,000; after tuition and borrowing cash is $114,000, with $18,000 debt, or $96,000 cash less principal. Both examples assume 0% interest and no repayment through year five only for simple arithmetic. The $102,000 difference follows from the assumptions, not a salary comparison. Taxes, living costs, interest, fees, lost work and benefits are excluded. Loans remain debts, not grants; compare actual aid offers and financing."
+    },
+    {
+      "id": "entry",
+      "question": "Does becoming a midwife require becoming an LPN first?",
+      "answer": "No. A direct-entry midwifery route and practical nursing are different education and licensing paths. Texas lists CPM certification, a MEAC-accredited course or a specified TDLR-approved course among midwifery education routes, together with other application requirements. California lists accepted three-year programs and requirements for supervised student practice. An LPN license can be valuable nursing experience but does not itself authorize midwifery; conversely a midwife license does not create an LPN or RN license. Confirm the target state, program approval, clinical placements, total cost and license examination requirements before committing."
+    },
+    {
+      "id": "cnm",
+      "question": "Are a licensed midwife and a certified nurse-midwife the same?",
+      "answer": "No. A certified nurse-midwife follows the registered-nursing and advanced midwifery pathway; an LM is a state-licensed midwife under that state’s laws. The California Medical Board regulates licensed midwives and identifies the Board of Registered Nursing as the CNM regulator. Texas TDLR regulates licensed midwives, while its nursing board regulates nurse-midwives. CPM is a certification and does not by itself make someone an RN or establish a state license. O*NET’s direct-entry midwife category is 29-9099.01; nurse-midwives have a separate occupation. Do not use nurse-midwife-specific wages as pay for this category."
+    },
+    {
+      "id": "states",
+      "question": "Can I take my license to another state?",
+      "answer": "A license issued by one state does not automatically settle eligibility in another. California BVNPT expressly says an out-of-state nursing license alone does not authorize practice as a California LVN. California’s Medical Board lists accepted midwifery education routes and specifies conditions for supervised students; the Texas midwife regulator has a separate application. Ask the destination board about your education, examination, license history and any endorsement or other route before moving. Do not begin clinical work on the assumption that a title, credential or training agreement is enough."
+    },
+    {
+      "id": "automation",
+      "question": "What can records software and AI help with in 2026?",
+      "answer": "A records system can store fields and help retrieve a disclosure or nursing handoff; a text tool may help draft a checklist for a human to check. Someone with the assigned authority must verify the actual source, missing information, privacy rules and the accuracy of any record before it is used. A generated draft cannot conduct the midwife’s informed-choice discussion, sign for a client, independently assess a patient or make a transfer decision. This is a task boundary, not a measured replacement rate or a forecast of employment."
+    },
+    {
+      "id": "choice",
+      "question": "Which route is better if I want to help families?",
+      "answer": "Choose the work and conditions that fit, rather than using the word “care” as the whole comparison. Nursing can mean supporting people across many ages and health situations within a team and shift schedule. Direct-entry midwifery focuses on pregnancy, birth and postpartum care within its legal scope, with client education and transfer planning. Compare the state-approved programs, cost after grants, supervision, paid hours, travel and on-call expectations. A paper exercise can test your interest in documentation, but it cannot establish clinical skill or replace supervised education."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupation, pay and methods",
+      "links": [
+        {
+          "label": "O*NET practical and vocational nurses",
+          "href": "https://www.onetonline.org/link/summary/29-2061.00",
+          "note": ""
+        },
+        {
+          "label": "O*NET midwives",
+          "href": "https://www.onetonline.org/link/summary/29-9099.01",
+          "note": ""
+        },
+        {
+          "label": "BLS nursing handbook",
+          "href": "https://www.bls.gov/ooh/healthcare/licensed-practical-and-licensed-vocational-nurses.htm",
+          "note": ""
+        },
+        {
+          "label": "2025 nursing wages: California and national",
+          "href": "https://www.onetonline.org/link/localwages/29-2061.00?st=CA",
+          "note": ""
+        },
+        {
+          "label": "2025 nursing wages: Texas and national",
+          "href": "https://www.onetonline.org/link/localwages/29-2061.00?st=TX",
+          "note": ""
+        },
+        {
+          "label": "2025 broad residual-group proxy: Texas and national",
+          "href": "https://www.onetonline.org/link/localwages/29-9099.01?st=TX",
+          "note": ""
+        },
+        {
+          "label": "BLS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": ""
+        },
+        {
+          "label": "BLS 2025 OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "Licensing and education",
+      "links": [
+        {
+          "label": "California vocational nursing license",
+          "href": "https://www.bvnpt.ca.gov/applicants/summary_vn.html",
+          "note": ""
+        },
+        {
+          "label": "California licensed midwives",
+          "href": "https://www.mbc.ca.gov/Licensing/Licensed-Midwives/default.aspx",
+          "note": ""
+        },
+        {
+          "label": "Texas vocational nursing scope",
+          "href": "https://bon.texas.gov/pdfs/practice_dept_pdfs/position_statements_pdfs/BON%20Position%20Statements%202026.pdf#page=56",
+          "note": "Texas Board of Nursing 2026 position statement 15.27."
+        },
+        {
+          "label": "Texas midwife license",
+          "href": "https://www.tdlr.texas.gov/midwives/apply.htm",
+          "note": ""
+        },
+        {
+          "label": "Texas midwife examination",
+          "href": "https://www.tdlr.texas.gov/midwives/mwvexam.htm",
+          "note": ""
+        },
+        {
+          "label": "Texas midwife application instructions",
+          "href": "https://www.tdlr.texas.gov/midwives/forms/mid-lic-001-midwife-application.pdf",
+          "note": ""
+        },
+        {
+          "label": "Texas midwives consumer protection",
+          "href": "https://www.tdlr.texas.gov/media/pdf/consumer-protection-midwives-2025.pdf",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Public disclosure",
+      "links": [
+        {
+          "label": "Texas informed choice and disclosure statement",
+          "href": "https://www.tdlr.texas.gov/midwives/forms/InformedConsent.pdf",
+          "note": "June 2023; pages 1–2."
+        }
+      ]
+    }
+  ]
+}

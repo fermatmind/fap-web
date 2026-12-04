@@ -1,5 +1,4 @@
-import { listModularComparisonSpecs } from "@/lib/career/modularComparisons";
-import { wave3ComparisonSpecs } from "@/lib/career/modularComparisons/wave3";
+import { legacyModularComparisonSpecs } from "@/lib/career/modularComparisons/legacy";
 import { describeRegisteredComparisons } from "../fixtures/career/registeredModularComparison";
 
-describeRegisteredComparisons(listModularComparisonSpecs().filter(spec => !wave3ComparisonSpecs.includes(spec)).slice(126), true);
+describeRegisteredComparisons(legacyModularComparisonSpecs.slice(126), true);

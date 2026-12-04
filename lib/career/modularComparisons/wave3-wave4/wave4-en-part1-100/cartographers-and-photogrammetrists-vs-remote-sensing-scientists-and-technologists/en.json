@@ -1,0 +1,602 @@
+{
+  "pairId": "cartographers-and-photogrammetrists-vs-remote-sensing-scientists-and-technologists",
+  "locale": "en",
+  "title": "Cartographers vs. Remote Sensing Scientists: Design the Map or Test the Image?",
+  "shortTitle": "Cartographers vs. Remote Sensing Scientists",
+  "description": "Compare mapmaking and remote sensing analysis, education, wages and the limits of imagery.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A community exhibit needs to explain how a California wildfire changed the landscape. A cartographer might organize a historical satellite image, caption and legend so visitors can understand what the map shows. A remote sensing scientist might ask which wavelengths, acquisition dates and validation data support an interpretation of the image. Both may use geographic information systems, but a clear map and a defensible scientific inference answer different questions.\n\nCartographers and photogrammetrists research and prepare maps and spatial data; photogrammetry uses imagery to derive measurements. Remote sensing scientists and technologists analyze data collected by sensors on satellites, aircraft or ground platforms and may develop methods or applications. Job titles and actual duties overlap, so ask which output the employer needs and who checks its accuracy. An illustrative exhibit is not a current fire perimeter or an evacuation tool.\n\nO*NET lists the mapping occupation as Holland CIR and remote sensing scientists and technologists as Holland IRC. These labels describe work interests, not qualifications, scientific judgment or authority to make a property boundary determination. Look at the actual tasks, supervision and working conditions before deciding whether either pattern fits.\n",
+    "roleA": {
+      "badgeTitle": "Cartographer or photogrammetrist",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Cartographer, photogrammetrist, mapping specialist",
+      "keywords": "Map, spatial data, audience, legend"
+    },
+    "roleB": {
+      "badgeTitle": "Remote sensing scientist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Remote sensing analyst, image scientist, sensor specialist",
+      "keywords": "Sensor, imagery, analysis, validation"
+    },
+    "interviewBoundaryTitle": "What output does this job own?",
+    "interviewBoundaryQuestions": [
+      "Who reviews the map, analysis and source data?",
+      "Does the assignment involve regulated land surveying?"
+    ],
+    "riasecBoundaryNote": "Interest codes describe work activities, not professional qualifications or authority."
+  },
+  "topology": {
+    "title": "One image, two decisions",
+    "summary": "A historical observation can support a map caption and an analysis note, each with its own checks.",
+    "ariaLabel": "Mapping and imagery handoff",
+    "leftZoneTitle": "Cartography",
+    "leftSteps": [
+      {
+        "title": "Frame",
+        "detail": "Identify the exhibit audience and purpose."
+      },
+      {
+        "title": "Check",
+        "detail": "Check source, date, scale and spatial information."
+      },
+      {
+        "title": "Explain",
+        "detail": "Draft a historical caption and legend."
+      }
+    ],
+    "centerZoneTitle": "Shared evidence",
+    "upperBridge": {
+      "title": "Source",
+      "line1": "Use the same historical USGS imagery.",
+      "line2": "Separate image dates from article and acreage dates."
+    },
+    "lowerBridge": {
+      "title": "Limits",
+      "line1": "Record unresolved data and review needs.",
+      "line2": "A paper note is not a live fire alert."
+    },
+    "rightZoneTitle": "Remote sensing",
+    "rightSteps": [
+      {
+        "title": "Question",
+        "detail": "Define the observation and research purpose."
+      },
+      {
+        "title": "Inspect",
+        "detail": "Identify sensor, bands and data quality."
+      },
+      {
+        "title": "Validate",
+        "detail": "Name missing independent evidence."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "A cartographer may use remote-sensing imagery, and a remote-sensing scientist may produce a map. The distinction is not a ban on shared tools. It is a way to ask whether a particular role owns the design and communication of a spatial product, the analysis of sensor observations, or both. Request an example deliverable, its data sources and the review process before treating a job title as a complete description.",
+    "roleAColumn": "Cartographer or photogrammetrist",
+    "roleBColumn": "Remote sensing scientist",
+    "expandButtonLabel": "Show 3 more rows",
+    "collapseButtonLabel": "Hide 3 rows",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Primary output",
+        "roleA": "A map or spatial product designed for a defined purpose and audience.",
+        "roleB": "An analysis, method or research finding drawn from sensor data.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Starting question",
+        "roleA": "What must this user see and understand, and at what scale?",
+        "roleB": "Which observation and method can answer the research question?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Spatial layers, imagery, source dates, coordinate information and accuracy.",
+        "roleB": "Sensor type, spectral bands, acquisition time, calibration and validation data.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "GIS, cartographic layout, imagery processing and spatial data systems.",
+        "roleB": "Image analysis, GIS, statistical methods and sensor or data-processing software.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Quality check",
+        "roleA": "Test legends, labels, source fit, spatial alignment and interpretation.",
+        "roleB": "Check data quality, clouds, method assumptions and independent validation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Employers and settings",
+        "roleA": "Government mapping offices, private mapping firms and other organizations need spatial products.",
+        "roleB": "Public agencies, research organizations and private firms use sensor data; exact teams vary.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Environment and cost",
+        "roleA": "Much map production is computer-based; some fieldwork extends the day, and source conflicts require revisions.",
+        "roleB": "Screen-based data processing can alternate with project-specific field travel; checking and reprocessing large datasets takes time.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Entry and regulated work",
+        "roleA": "A relevant bachelor's degree is typical; licensing depends on state and duties.",
+        "roleB": "Training and education depend on the scientific role; regulated surveying is a separate question.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One historical image, two outputs",
+    "summary": "USGS published historical Landsat 8 imagery showing the LNU Complex Fire in California. Its September 3, 2020 article explains that near-infrared and shortwave-infrared bands were used to make active burning and fire scars more prominent in false color. It reports more than 356,000 acres burned as of August 25. The article's reported acreage is a dated historical statement, not a number calculated from a visitor's visual impression of an image.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "In a simulated exhibit team, a mapper drafts a caption identifying the place, source and date; an image analyst writes a short note about the sensor, bands and limits. Both send a paper draft to coordinator Morgan Lee. Lee approves the wording of the note, and each assigned writer corrects their own draft. The team still lacks a validated perimeter, map scale, coordinate system and current conditions. The historical source does not authorize a current incident map, property boundary or alert.",
+    "triggerCaveat": "The dated imagery is not a current perimeter or alert.",
+    "rows": [
+      {
+        "stage": "Map caption",
+        "roleLabel": "Cartographer",
+        "tone": "roleA",
+        "verifiedFacts": "USGS identifies LNU, Landsat 8 and a dated acreage report.",
+        "openGaps": "A scale, coordinate system and validated current perimeter are not supplied.",
+        "actionAndApproval": "The mapper drafts a historical caption for Lee."
+      },
+      {
+        "stage": "Sensor note",
+        "roleLabel": "Remote sensing scientist",
+        "tone": "roleB",
+        "verifiedFacts": "USGS identifies near-infrared and shortwave-infrared false color.",
+        "openGaps": "Current source data and independent validation are not supplied.",
+        "actionAndApproval": "The scientist explains the observation and its limits to Lee."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review the historical exhibit notes",
+    "recoveryAcceptanceCriteria": "In a simulated exhibit team, a mapper drafts a caption identifying the place, source and date; an image analyst writes a short note about the sensor, bands and limits. Both send a paper draft to coordinator Morgan Lee. Lee approves the wording of the note, and each assigned writer corrects their own draft. The team still lacks a validated perimeter, map scale, coordinate system and current conditions. The historical source does not authorize a current incident map, property boundary or alert.",
+    "defenseLayerNote": "A useful handoff keeps the satellite observation, the source's reported acreage and the exhibit's explanatory text distinct. If a caption implies that the image shows present conditions, the map reviewer should send it back. If an analyst cannot document the acquisition, method or validation, the finding remains open. Shared GIS software does not erase the difference between designing a usable display and testing a scientific interpretation."
+  },
+  "payAndCerts": {
+    "title": "Pay, education and regulated work",
+    "summary": "Compare wage scopes and the duties of the actual assignment.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual wage percentiles for cartographers and photogrammetrists are $53,740 at the 10th percentile, $65,670 at the 25th, $81,390 at the median, $101,960 at the 75th and $126,950 at the 90th. O*NET supplies wages for the broader “Physical Scientists, All Other” group for its remote-sensing scientist profile: $67,000, $86,620, $122,570, $161,890 and $195,190 at the same five points. The latter group includes other physical scientists, so its $122,570 median is not a remote-sensing-only median. The figures show two distributions with different scopes, not a reliable individual salary gap.\n\nOEWS reports gross straight-time wages of employees and excludes self-employment, overtime, shift differentials and nonproduction bonuses. Certain production bonuses and commissions are included. A university research appointment, a private mapping firm and a public agency can differ in schedule, benefits and required experience. Ask for a written base offer, paid hours, field travel, equipment and benefits before comparing a role with a national wage point.\n\nFor a five-year cash-flow comparison, add assumed gross pay for each paid month and subtract net tuition, fees and borrowing costs. Keep taxes, health coverage, relocation and equipment costs separate. A paid internship or assistantship may change the timing of earnings, while a degree with unpaid periods can delay them. Use real program and offer information and test a later hiring date; neither survey median is a guaranteed starting salary.",
+    "certs": [
+      {
+        "name": "Education and experience",
+        "officialScope": "BLS says cartographers and photogrammetrists typically need a bachelor's degree in cartography, geography, geomatics, surveying or a related field. Coursework may include GIS and remote sensing; internships can provide practical experience. A remote sensing scientist's preparation depends on the job and field: ask whether the employer requires a bachelor's degree, graduate research, programming, a particular sensor or a portfolio. A research title alone does not prove that every position needs a doctorate.",
+        "workplaceBoundary": "A particular job defines its education and experience requirements.",
+        "verificationTips": "Ask about paid internships, methods and the job’s required degree.",
+        "officialLinks": [
+          {
+            "label": "BLS cartographers",
+            "href": "https://www.bls.gov/ooh/architecture-and-engineering/cartographers-and-photogrammetrists.htm"
+          },
+          {
+            "label": "O*NET remote sensing scientists",
+            "href": "https://www.onetonline.org/link/details/19-2099.01"
+          }
+        ]
+      },
+      {
+        "name": "California photogrammetry and Washington surveying",
+        "officialScope": "California's Board for Professional Engineers, Land Surveyors, and Geologists publishes the Professional Land Surveyors' Act. Section 8775 restricts use of the titles photogrammetrist and photogrammetric surveyor to a registered civil engineer, licensed land surveyor or licensed photogrammetric surveyor. Under section 8775.1 field surveys are performed by registered civil engineers or licensed land surveyors, and a topographic map delineating property corners or boundaries must be certified or attested by one of those professionals. Washington RCW 58.09.030 reserves signing, stamping or sealing documents for filing under that chapter to a land surveyor; board rules address supervised surveying activity. These examples concern defined regulated work and titles; they do not establish a general license for every map or every remote-sensing scientist.",
+        "workplaceBoundary": "Specific survey work and titles differ from general mapmaking or image research.",
+        "verificationTips": "Describe the actual deliverable and supervision to the responsible state board.",
+        "officialLinks": [
+          {
+            "label": "California Professional Land Surveyors’ Act, page 26",
+            "href": "https://www.bpelsg.ca.gov/laws/pls_act.pdf#page=26"
+          },
+          {
+            "label": "Washington survey records",
+            "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=58.09.030"
+          },
+          {
+            "label": "Washington survey supervision rules",
+            "href": "https://app.leg.wa.gov/wac/default.aspx?cite=196-16&dispo=true&full=true"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the assignment",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Deliverable",
+        "question": "Who is the audience and who reviews the map or analysis?"
+      },
+      {
+        "label": "Authority",
+        "question": "Does the work involve regulated land surveying or property boundaries?"
+      },
+      {
+        "label": "Data",
+        "question": "Which sensors, source data and validation methods are used?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a source-cited portfolio",
+    "summary": "Choose one track, cite public sources and use hypothetical exhibit requirements. Do not draw a current fire perimeter, claim to conduct a survey, issue an alert or represent a practice product as a licensed professional service.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Cartography",
+        "badge": "Map",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET cartographer Tasks and open the linked USGS lidar image. USGS describes the top-left Berthoud Pass view as orange vegetation and gray snow, and the top-right as vegetation removed with snow colored by elevation. Make an audience brief for a parks exhibit: identify the top two Berthoud Pass views and their source, an intended reader, and two facts the caption must not claim. Acceptance: a reader can distinguish a historical illustration from a current survey."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Using that same directly linked USGS lidar image and its top views, sketch a one-page exhibit layout with a title, source credit, two captions and a legend note. The right image shows an elevation-colored snow surface after vegetation removal, not automatically bare earth. Acceptance: each caption matches its described view and states the source and data limitations; no GIS installation or login is needed."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the California Professional Land Surveyors' Act, Article 5.5, and Washington RCW 58.09.030. Add an authority note to the layout identifying the specific protected titles, boundary-map certification and filed survey document rules. Acceptance: distinguish an exhibit from regulated survey work and identify a question for each state board."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Reopen the USGS lidar image and the exhibit brief's USGS view descriptions. Make a map-version review sheet for the Week 2 exhibit: check source credit, both captions, the elevation-colored snow surface, and unknown acquisition date and accuracy. Revise any unsupported claim. Acceptance: show before-and-after captions and a checked source list; leave unresolved information unknown and do not claim a certified survey."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Remote sensing",
+        "badge": "Sensor",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET remote sensing scientist Tasks and the directly linked USGS lidar image. USGS describes the top-left Berthoud Pass view as orange vegetation and gray snow; in the top-right, vegetation is removed and snow is colored by elevation. Write a one-page data-method card: identify lidar, the source's vegetation and snow descriptions, one processing difference and two missing inputs. Acceptance: distinguish the snow-surface view from a verified bare-earth model."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the abstract of the linked USGS cloud-detection validation study. Draw a source-cited workflow connecting Landsat imagery, manually derived cloud masks and a proposed comparison; mark actual scene choice and results unknown. Acceptance: the workflow identifies each input and does not claim a validation was performed."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the directly linked USGS lidar image and the USGS bare-earth DEM study abstract to produce a short interpretation panel contrasting bare-earth and surface models, and add one quality question about source data or classification. Acceptance: explain that a bare-earth DEM represents terrain while a DSM includes features such as vegetation; do not equate the illustrated snow surface with a bare-earth DEM."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read USGS LandsatLook and O*NET's remote-sensing wage page. Add a limitations panel to the portfolio explaining why a visual browse image is not recommended for digital analysis, then label the national wage figure as the broader Physical Scientists, All Other category. Acceptance: cite both sources and distinguish the proxy category from the specific occupation."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare skills and conditions",
+    "summary": "A mapping project can begin with a user's question and a collection of layers from different sources. A cartographer must decide which detail matters at the intended scale, check that layers align and choose labels and a legend that do not imply more precision than the data support. GIS and image-processing software can accelerate layout, but the person preparing the product still has to document source dates and explain limitations. Revisions can be substantial when an audience misunderstands a symbol or source data changes.\n\nA remote-sensing project can begin by selecting observations that match a scientific question. Sensor type, wavelength, timing, cloud cover and processing choices all affect interpretation. USGS explains that LandsatLook images are optimized for visual selection and are not recommended for digital analysis. A convincing preview is therefore not a substitute for obtaining the appropriate source data, documenting the method and testing a result against independent evidence.\n\nBoth roles may involve desk work, collaboration and field-related travel depending on the assignment. Ask how much time is spent on data cleaning, writing, coding, quality control, meetings and fieldwork. Find out who owns the final decision when a scientist's interpretation and a map's visual simplification are in tension. A map can communicate a finding well while the finding remains uncertain; a scientist can produce a defensible analysis that still needs a map designed for its audience.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Map audience",
+        "summary": "Choose an understandable caption and legend.",
+        "interviewQuestions": [
+          "Who tests the map with users?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Sensor evidence",
+        "summary": "Identify bands, date and validation needs.",
+        "interviewQuestions": [
+          "Who checks the analysis?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Spatial alignment",
+        "summary": "Compare source layers and coordinate information.",
+        "interviewQuestions": [
+          "How are source mismatches resolved?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Method review",
+        "summary": "Record data quality and method assumptions.",
+        "interviewQuestions": [
+          "What independent evidence is available?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Revision cycles",
+        "summary": "Ask how map design and review are scheduled.",
+        "interviewQuestions": [
+          "How many review stages are typical?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Data processing",
+        "summary": "Ask about coding, cleaning and validation.",
+        "interviewQuestions": [
+          "What proportion of the job is analysis?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Regulated scope",
+        "summary": "Ask whether work involves official land surveys.",
+        "interviewQuestions": [
+          "Who holds responsibility and signs?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Research scope",
+        "summary": "Ask about the sensor, degree and fieldwork.",
+        "interviewQuestions": [
+          "What travel and training are paid?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews the source, analysis and final output?"
+    ],
+    "crossTrackNote": "A historical image and a paper note do not authorize a current alert or survey.",
+    "offlinePrintHint": "Bring these questions to an employer or school."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try the same historical imagery",
+    "summary": "Choose one track and spend five minutes on a historical exhibit note.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "USGS historical imagery",
+        "href": "https://www.usgs.gov/news/fire-footprints-stretch-across-california-colorado",
+        "note": "First LNU pair."
+      },
+      {
+        "label": "Cartographer tasks",
+        "href": "https://www.onetonline.org/link/details/17-1021.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Remote sensing tasks",
+        "href": "https://www.onetonline.org/link/details/19-2099.01",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "Simulated team lead Morgan Lee asks for a paper note for a retrospective community exhibit. Lee approves the paper note and the assigned writer corrects it. The team has not supplied the imagery's map scale, coordinate system, raw image data, validated perimeter or present conditions. Neither note is a real map, a live alert, an evacuation instruction or an estimate of present acreage. USGS source note: Its September 3, 2020 article shows Landsat 8 imagery of California's LNU Complex Fire and reports over 356,000 acres as of August 25, 2020. Near-infrared and shortwave-infrared bands make active burning and fire scars more prominent. Use this note if the linked page is unavailable.",
+    "taskA": {
+      "title": "Track A · Map caption",
+      "instruction": "Write Lee a caption naming the fire, place, satellite, source and article date; give the dated acreage and a historical false-color legend or caption. Cite a cartographer task, name two missing map inputs and explain the current-perimeter limit."
+    },
+    "taskB": {
+      "title": "Track B · Sensor analysis",
+      "instruction": "Write Lee a sensor note naming the fire, place, satellite, source, article date and dated acreage. Explain the two infrared bands and their purpose; cite a remote-sensing task, name two missing inputs, distinguish approval and correction, and explain the alert limit."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet common checks and your track checks.",
+    "rubricItems": [
+      "Common: Cite USGS, LNU in California, Landsat 8 and the September 3, 2020 article; give the dated acreage report.",
+      "Common: Cite an O*NET task, give two missing inputs and current-status limit.",
+      "Track A: Propose a legend or caption, name Lee and state the perimeter limit.",
+      "Track B: Name both infrared bands and their purpose; distinguish approval from correction and state the alert limit."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: USGS's September 3, 2020 article shows Landsat 8 imagery of the LNU Complex Fire in California. It reports more than 356,000 acres burned as of August 25, 2020. A proposed exhibit caption should say “Historical Landsat 8 false-color imagery, 2020” and identify USGS as the source. O*NET lists compiling geographic and related data for maps as a cartographer task. Before making an actual map, check its scale and coordinate system. These historical images cannot establish the current fire perimeter. Leave missing or conflicting evidence open for Lee; no real map or alert is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "To Morgan Lee: USGS's September 3, 2020 article uses Landsat 8 imagery of California's LNU Complex Fire. It says near-infrared and shortwave-infrared bands make active burning and fire scars more prominent. USGS reports more than 356,000 acres as of August 25, 2020; this is its dated report, not my image measurement. O*NET lists analyzing satellite-acquired data as a remote-sensing task. To analyze a present fire, obtain current source imagery and a validated perimeter or other independent evidence. Lee approves this paper note; the assigned writer corrects it. The old imagery cannot support a current alert; escalate missing or conflicting evidence to Lee."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Cartographers",
+        "href": "/en/career/jobs/cartographers-and-photogrammetrists"
+      },
+      {
+        "label": "Remote Sensing Scientists",
+        "href": "/en/career/jobs/remote-sensing-scientists-and-technologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which field has the higher national median?",
+      "answer": "OEWS reports $81,390 for cartographers and photogrammetrists in May 2025. O*NET displays $122,570 for the broader Physical Scientists, All Other group alongside its remote-sensing profile. The latter is not a remote-sensing-only figure, so the two medians do not establish the pay gap between these specific careers."
+    },
+    {
+      "id": "2",
+      "question": "Do the reported wage ranges overlap?",
+      "answer": "Yes. The cartographer category's 90th percentile is $126,950, above the broader physical-scientist group's 25th percentile of $86,620. Because the second group includes other occupations, the overlap is descriptive of these published categories, not a precise comparison of remote-sensing workers."
+    },
+    {
+      "id": "3",
+      "question": "Are overtime and bonuses included?",
+      "answer": "OEWS covers gross straight-time employee wages and excludes overtime, shift differentials, self-employment and nonproduction bonuses. Certain production bonuses and commissions are included. Ask the employer about actual travel, research appointments, benefits and any separately paid work."
+    },
+    {
+      "id": "4",
+      "question": "How can I compare offers and progression?",
+      "answer": "Compare same-area offers at similar experience and responsibility: convert hourly pay using scheduled paid hours, then list base salary, any documented overtime, bonuses, benefits, travel and equipment separately. Ask how grades reflect responsibility and whether new hires can progress from routine map exports or data cleaning to supervised source review, map design or sensor analysis. A role limited to repetitive output may offer less exposure to those core skills. Confirm the actual progression and pay terms; a national high percentile is not a promised promotion."
+    },
+    {
+      "id": "5",
+      "question": "Is a degree required?",
+      "answer": "BLS says a related bachelor's degree is typical for cartographers and photogrammetrists. A particular remote sensing role may ask for a specific degree or research experience. Review actual job postings and ask whether internships, assistantships and training are paid; do not assume every research title requires the same degree."
+    },
+    {
+      "id": "6",
+      "question": "Does making a map require a license?",
+      "answer": "Requirements vary with the work and state. California restricts the titles photogrammetrist and photogrammetric surveyor to a registered civil engineer, licensed land surveyor or licensed photogrammetric surveyor; the specified boundary maps need certification or attestation by a registered civil engineer or land surveyor. Washington reserves signing, stamping or sealing a document for filing under RCW 58.09 to a land surveyor. An exhibit caption is not automatically a land survey. Check a real assignment with the employer and state board."
+    },
+    {
+      "id": "7",
+      "question": "Can AI do this work in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public document; this example does not establish that an employer uses the product. An approved tool can help organize metadata or draft a caption, but it may confuse false-color imagery with natural color, mistake a dated observation for current conditions or invent a validated boundary. A qualified person must inspect sources, check the method and use the project's review process. Generated text cannot independently establish a fire perimeter or authorize an alert."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET cartographers",
+          "href": "https://www.onetonline.org/link/details/17-1021.00"
+        },
+        {
+          "label": "Cartographer wages",
+          "href": "https://www.onetonline.org/link/localwages/17-1021.00"
+        },
+        {
+          "label": "O*NET remote sensing scientists",
+          "href": "https://www.onetonline.org/link/details/19-2099.01"
+        },
+        {
+          "label": "Broader physical scientist wages",
+          "href": "https://www.onetonline.org/link/localwages/19-2099.01"
+        },
+        {
+          "label": "BLS wage technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS cartographers",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/cartographers-and-photogrammetrists.htm"
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Imagery and state sources",
+      "links": [
+        {
+          "label": "USGS historical wildfire imagery",
+          "href": "https://www.usgs.gov/news/fire-footprints-stretch-across-california-colorado"
+        },
+        {
+          "label": "USGS lidar original image",
+          "href": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/uas-nusolidar.jpg"
+        },
+        {
+          "label": "USGS bare-earth and surface models",
+          "href": "https://pubs.usgs.gov/publication/70190090"
+        },
+        {
+          "label": "USGS cloud-mask validation study",
+          "href": "https://pubs.usgs.gov/publication/70186881"
+        },
+        {
+          "label": "USGS LandsatLook",
+          "href": "https://pubs.usgs.gov/publication/fs20113153"
+        },
+        {
+          "label": "California surveying law",
+          "href": "https://www.bpelsg.ca.gov/laws/pls_act.pdf#page=26"
+        },
+        {
+          "label": "Washington survey records",
+          "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=58.09.030"
+        },
+        {
+          "label": "Washington survey supervision",
+          "href": "https://app.leg.wa.gov/wac/default.aspx?cite=196-16&dispo=true&full=true"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,630 @@
+{
+  "pairId": "light-truck-drivers-vs-postal-service-clerks",
+  "locale": "en",
+  "title": "Light Truck Drivers vs. Postal Service Clerks: Route or Counter?",
+  "shortTitle": "Light Truck Drivers vs. Postal Service Clerks",
+  "description": "Compare U.S. delivery routes and postal counter work, wages, credentials and a practical paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A delivery van reaches a business with one parcel missing. Across town, a postal customer needs help mailing a parcel and understanding the postage. The driver checks the load and documents the exception; the postal clerk checks the mailing transaction and helps the customer choose a service. Choose driving if the moving route and physical handoffs appeal to you. Choose the counter if you prefer detailed service transactions and explaining rules to people. These are separate work streams, not an assumed direct handoff between the two occupations.",
+    "roleA": {
+      "badgeTitle": "Light Truck Drivers",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Light truck driver, delivery truck driver",
+      "keywords": "Route, shipping papers, vehicle, proof of delivery"
+    },
+    "roleB": {
+      "badgeTitle": "Postal Service Clerks",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Postal service clerk, sales and services distribution associate",
+      "keywords": "Postage, counter service, scale, mail acceptance"
+    },
+    "interviewBoundaryTitle": "Find out what you would own",
+    "interviewBoundaryQuestions": [
+      "When the count differs from the shipping paper, who may authorize a return or partial delivery, and what must the driver record?",
+      "At the postal counter, what does the customer prepare and sign, and what can I check or escalate before acceptance?"
+    ],
+    "riasecBoundaryNote": "Holland labels rank the three highest dimensions in FermatMind’s interest vectors. The separate O*NET short codes are RC for drivers and CR for clerks. Interests suggest activities to explore, not proof of skill, driving eligibility or hiring success."
+  },
+  "topology": {
+    "title": "One parcel, two possible workflows",
+    "summary": "The route and postal counter are separate examples. A parcel could travel through both systems, but this illustration does not assert that a light truck driver delivers directly to a postal clerk. Each organization determines its own handoff and authority.",
+    "ariaLabel": "Separate delivery route and postal counter workflows",
+    "leftZoneTitle": "Delivery route",
+    "leftSteps": [
+      {
+        "title": "Check the load",
+        "detail": "Compare physical goods to shipping papers and route records."
+      },
+      {
+        "title": "Drive and deliver",
+        "detail": "Follow the assigned route and record the verified stop."
+      },
+      {
+        "title": "Report an exception",
+        "detail": "Send the discrepancy to dispatch for disposition."
+      }
+    ],
+    "centerZoneTitle": "Parcel and records",
+    "upperBridge": {
+      "title": "Route record",
+      "line1": "Load and stop status",
+      "line2": "Receipt or exception"
+    },
+    "lowerBridge": {
+      "title": "Postal record",
+      "line1": "Sender declaration",
+      "line2": "Acceptance or pending review"
+    },
+    "rightZoneTitle": "Postal service",
+    "rightSteps": [
+      {
+        "title": "Check the request",
+        "detail": "Discuss destination, parcel and service needs."
+      },
+      {
+        "title": "Process acceptance",
+        "detail": "Weigh and enter the transaction under USPS rules."
+      },
+      {
+        "title": "Record or escalate",
+        "detail": "Provide a receipt or route an unresolved issue to a supervisor."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "The daily work side by side",
+    "summary": "Compare the output, the physical setting and the records you would own. The actual posting determines the mix of duties and authority.",
+    "roleAColumn": "Light Truck Drivers",
+    "roleBColumn": "Postal Service Clerks",
+    "expandButtonLabel": "Show 3 more rows",
+    "collapseButtonLabel": "Hide the extra rows",
+    "rows": [
+      {
+        "id": "0",
+        "dimension": "Core delivery",
+        "roleA": "Transport parcels or other small shipments, compare the load with shipping papers, obtain a receipt and record delivery or a discrepancy. Your route can include business docks, retail customers and residences; the assignment determines what a completed stop requires.",
+        "roleB": "Weigh and check mail, calculate postage for the service and destination, take payment where assigned and leave a transaction record. A clerk can also sort mail; a sales counter and a back room are different assignments to clarify before accepting a job.",
+        "defaultVisible": true
+      },
+      {
+        "id": "1",
+        "dimension": "Route and retail",
+        "roleA": "A driver plans and executes a sequence of stops within the instructions given. A blocked dock or a missing package can change the sequence; the useful artifact is an accurate stop status and a message dispatch can act on.",
+        "roleB": "A retail clerk turns a customer’s need into a service discussion. The customer chooses among available options after the clerk checks the destination, weight and service conditions. A printed receipt supports the transaction; it does not guarantee a delivery date.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Sorting and dispatch",
+        "roleA": "Load scanning and a delivery record connect physical items with a route list. If a carton cannot be located, record the identifier and the last verified location; do not call it delivered merely to close a screen. Dispatch decides the assigned next action.",
+        "roleB": "A clerk may sort incoming or outgoing items by destination or type and use postal equipment. Counter work and processing work can have distinct supervisors and procedures, so ask how time is allocated and how unresolved items are handed to the next shift.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools and materials",
+        "roleA": "Shipping papers, route list, vehicle inspection record, barcode scanner and proof of delivery are useful tools. A device can display a stop as completed, but the driver needs to verify the actual item and record any exception with the facts known.",
+        "roleB": "A scale, postage calculation system, labels, payment equipment and USPS customs forms support acceptance. A form can capture what a sender declares; it is not proof that a package meets every destination’s import requirements.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Work conditions",
+        "roleA": "A route can mean driving in traffic and weather, lifting or carrying loads, getting in and out of a vehicle and working against delivery windows. Ask about lifting limits, assistance, breaks and what happens when the route cannot safely fit within the shift.",
+        "roleB": "The counter is indoors, but standing, repetitive handling and a queue of customers can be demanding. Customer questions and payment accuracy add a different kind of pressure. Ask about shift times, weekend work, lifting assistance and relief at the counter.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Entry and transition",
+        "roleA": "The license class follows the vehicle and use, not the occupational title. A clean driving record can matter to an employer. A person moving from a counter role can use record-checking skills, but must meet the vehicle’s driving requirements before operating it.",
+        "roleB": "BLS lists no formal educational credential as the typical entry category for postal workers, not a waiver of USPS hiring rules. Someone moving from delivery can bring exception documentation and customer skills, then learn postal services, acceptance rules and the actual selection process.",
+        "defaultVisible": false
+      },
+      {
+        "id": "6",
+        "dimension": "Authority and escalation",
+        "roleA": "A driver can report a discrepancy and request instructions. Whether they may leave goods, return them or change the route is a local employer decision. A customer’s signature documents receipt as defined by the employer; it does not automatically resolve a shortage.",
+        "roleB": "A sender supplies and certifies a customs declaration. Postal staff process acceptance under USPS procedures, including any required weight and transaction entries. When information is missing, the clerk can ask for clarification or escalate; the clerk should not invent the sender’s declaration.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Employers and schedules",
+        "roleA": "Local carriers and businesses delivering their own products can use light trucks. Work may be tied to customer demand and route scheduling. Compare guaranteed paid hours, vehicle responsibility and whether waiting at a dock is paid rather than assuming one schedule for the occupation.",
+        "roleB": "The federal postal service is the occupational setting for this clerk classification. Work can include retail service and mail handling; openings have different appointment and schedule conditions. Read the actual posting for pay, benefits, shift and the possibility of noncareer status.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A discrepancy without an invented handoff",
+    "summary": "The following two events are simulations involving a parcel, used to compare the decisions. They do not describe a required connection between a delivery driver and a postal clerk.",
+    "triggerLabel": "What happens: ",
+    "triggerBody": "A route manifest lists five parcels, but the driver can locate only four. Separately, a postal customer presents a declaration with incomplete contents information.",
+    "triggerCaveat": "For this exercise only, dispatch is the driver’s decision maker and the postal supervisor is the clerk’s escalation point. Neither assignment replaces an actual organization’s rules.",
+    "rows": [
+      {
+        "stage": "Document the load",
+        "roleLabel": "Driver",
+        "tone": "roleA",
+        "verifiedFacts": "Five parcels listed; four physically located.",
+        "openGaps": "Location of the fifth and whether the receiver can accept four.",
+        "actionAndApproval": "The driver records the count and notifies dispatch. The designated dispatcher approves the disposition in this scenario; the driver executes it only after receiving that instruction."
+      },
+      {
+        "stage": "Review the declaration",
+        "roleLabel": "Postal clerk and sender",
+        "tone": "roleB",
+        "verifiedFacts": "The sender provided an incomplete declaration; a description or quantity is missing.",
+        "openGaps": "The actual contents and the sender’s completed certification.",
+        "actionAndApproval": "The clerk asks the sender to supply and certify the missing information, then follows the acceptance procedure. The supervisor decides any escalation under the simulated local assignment."
+      },
+      {
+        "stage": "Close each record",
+        "roleLabel": "Authorized recipient and postal supervisor",
+        "tone": "roleB",
+        "verifiedFacts": "A dispatch instruction exists for the load; the postal transaction has a completed sender declaration.",
+        "openGaps": "Receiver acknowledgement on the delivery and any unresolved postal restriction.",
+        "actionAndApproval": "The authorized receiver acknowledges only what was received. The clerk proceeds only when the required checks are satisfied; a supervisor resolves any remaining issue within their authority."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the two records usable",
+    "recoveryAcceptanceCriteria": "For the delivery, retain the manifest count, actual count, dispatcher instruction and the receiver’s acknowledgement or return record. For the postal transaction, retain the completed sender declaration, any required checks and the acceptance record, or record why it remains pending. A simulated supervisor’s decision does not replace customs or USPS authority.",
+    "defenseLayerNote": "A shipping paper, a sender’s customs declaration and a postal acceptance record have different authors and purposes. A route exception is not a customs decision, and a completed form alone does not prove an item is mailable."
+  },
+  "payAndCerts": {
+    "title": "Pay, eligibility and the first five years",
+    "summary": "A national distribution is a reference, not a promised starting salary. Put the same paid hours, location and benefits on both sides of your own comparison.",
+    "salaryHeading": "Wage distributions and offer terms",
+    "salaryBody": "The upper end overlaps despite different medians: the driver 90th percentile ($80,310) exceeds the clerk 75th percentile ($70,890). In May 2025 OEWS annual estimates, the 10th, 25th, 50th, 75th and 90th percentiles were $30,800 / $37,270 / $44,860 / $52,310 / $80,310 for light truck drivers and $42,600 / $56,740 / $62,130 / $70,890 / $75,030 for postal service clerks. These are two distinct national occupational categories, measured in the same period and units, so their median difference is $17,270; it is not a predicted individual raise. OEWS covers wage and salary employees, not self-employed workers, and excludes overtime premiums and employer-paid benefits.\n\nIn California the same five points were $36,750 / $42,160 / $46,790 / $56,840 / $93,280 for drivers and $54,330 / $57,430 / $63,650 / $75,030 / $76,360 for clerks. Texas driver figures were $28,120 / $34,800 / $42,500 / $50,170 / $91,280. The Texas clerk table was not readable for this research, so no state difference is calculated. A driver offer may use hourly pay, scheduled hours and overtime; a postal offer may specify an hourly rate, appointment category, schedule and benefits. Premiums and eligibility depend on the agreement and actual employment. Federal overtime rules apply to covered nonexempt workers; the actual agreement and any relevant state rules may offer different terms.\n\nCompare guaranteed paid hours times base rate before adding uncertain overtime, incentive pay or benefits separately. Account for commute, unpaid training, license fees, equipment and time between hire and the first paycheck. A five-year illustration makes the arithmetic concrete: assume a driver earns $40,000 in each of five years with $1,000 initial license and training costs, and a clerk earns $45,000 in each year with $500 initial preparation costs. With continuous paid work and no borrowing, gross earnings less these costs are $199,000 versus $224,500, a $25,500 difference. These invented inputs are not the OEWS medians, tax-adjusted income or offers. If the clerk waits six unpaid months in year one, subtract $22,500, leaving $202,000 and a $3,000 difference. Replace the assumptions with written offers, paid weeks, fees and any loan interest; neither role requires assuming a four-year degree.",
+    "certs": [
+      {
+        "name": "Driver license and vehicle class",
+        "officialScope": "A valid license appropriate to the vehicle and operation is required. In California, commercial classifications depend on vehicle configuration and endorsements, including hazardous material, passenger and tank situations. Texas distinguishes ordinary and commercial classes by vehicle and use.",
+        "workplaceBoundary": "The O*NET light-truck weight category is an occupational definition, not an automatic determination of the license needed for every vehicle, trailer or cargo.",
+        "verificationTips": "Obtain the vehicle’s GVWR, trailer rating, passenger capacity and cargo type, then use the state’s class guide and the employer’s requirements.",
+        "officialLinks": [
+          {
+            "label": "California license classes",
+            "href": "https://www.dmv.ca.gov/portal/file/fast-facts-5-requirements-for-a-california-drivers-license/"
+          },
+          {
+            "label": "Texas license classes",
+            "href": "https://www.dps.texas.gov/section/driver-license/classes-driver-licenses"
+          },
+          {
+            "label": "California commercial classes",
+            "href": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/commercial-driver-licenses-cdl/commercial-driver-license-classes-certifications/"
+          }
+        ]
+      },
+      {
+        "name": "USPS appointment eligibility",
+        "officialScope": "USPS generally requires age 18 at appointment, with defined exceptions for some applicants aged 16 or 17. The official rule includes assignment restrictions and limited exceptions.",
+        "workplaceBoundary": "A statistical entry-education category is not a USPS appointment decision. Hiring requirements, assessment and background screening are determined by the posting and USPS process.",
+        "verificationTips": "Read the specific vacancy and USPS eligibility page, including citizenship or work authorization and any role-specific requirements.",
+        "officialLinks": [
+          {
+            "label": "USPS age rules",
+            "href": "https://about.usps.com/handbooks/el312/el312c5_003.htm"
+          },
+          {
+            "label": "USPS hiring requirements",
+            "href": "https://about.usps.com/careers/how-to-apply/welcome.htm"
+          }
+        ]
+      },
+      {
+        "name": "Commercial endorsements and employer training",
+        "officialScope": "A commercial class or endorsement can be required for particular vehicle and cargo combinations. California and Texas publish different class descriptions and rules.",
+        "workplaceBoundary": "A CDL is not a universal requirement for every light-truck role. Employer orientation, route training or postal systems training is separate from legal driving authorization.",
+        "verificationTips": "Verify the exact assignment before paying for a credential; ask who pays for training and whether training time is compensated.",
+        "officialLinks": [
+          {
+            "label": "Texas license classes",
+            "href": "https://www.dps.texas.gov/section/driver-license/classes-driver-licenses"
+          },
+          {
+            "label": "California commercial classes",
+            "href": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/commercial-driver-licenses-cdl/commercial-driver-license-classes-certifications/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to compare in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Guaranteed income",
+        "question": "What hourly rate and minimum paid hours or weeks are guaranteed, and what premiums are conditional?"
+      },
+      {
+        "label": "Responsibility and progression",
+        "question": "Which route, customer transaction or supervision duties affect classification and pay steps?"
+      },
+      {
+        "label": "Training",
+        "question": "Is orientation paid, who pays fees, and when can a new hire practice the core work with supervision?"
+      },
+      {
+        "label": "Costs",
+        "question": "Which commute, equipment, benefits and waiting periods change the annual comparison?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two safe paper tracks",
+    "title": "Build a 30-day work sample",
+    "summary": "Choose either track. Each week produces a different document using free public material and invented data. No driving, live customer transaction, real addresses or submission is required. These samples show how you think; they do not qualify you for a job.",
+    "tracks": [
+      {
+        "id": "driver",
+        "title": "Delivery records",
+        "badge": "Driver track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET driver task list and prepare a one-page task map with at least five tasks, their physical output and one source link. Mark the distinction between driving qualifications and an employer’s own training."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a synthetic five-stop route manifest with unique package IDs, planned sequence and a status column. Check that every package appears once and that no real person or address is included."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write an exception and dispatch handoff for a missing item using the manifest. Include expected count, actual count, unknown location, proposed next question and a blank field for the designated dispatcher’s decision."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Compare California and Texas official license-class pages for two invented vehicle configurations. Record weight ratings, cargo, possible class and unresolved questions, with links; have a reader trace every conclusion to its source. This is a paper classification exercise, not authority to drive."
+          }
+        ]
+      },
+      {
+        "id": "clerk",
+        "title": "Postal counter records",
+        "badge": "Clerk track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET clerk tasks and make a one-page map of five actions, separating customer-provided information, clerk actions and records. Add a source link and mark an issue requiring supervisor guidance."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Using USPS Form 2976-R instructions, create a synthetic contents table with three different items. Compute unit quantity, weight and value and independently recalculate both totals; do not put any real sender or recipient details on it."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the USPS international mail manual acceptance guidance and draw a one-page flow separating sender preparation, retail weighing, transaction entry and escalation. Cite the section for each step and mark the information the sender must provide."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a customer conversation and shift handoff for an incomplete declaration, using only invented facts. Include the question to the sender, the unresolved issue, a supervisor decision field and a closure condition. Have a reader identify who can certify the declaration."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Check items you want to develop in the first column and conditions you can accept in the second. Do not combine them into a score: interest in a task and tolerance for the schedule are different decisions.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "load",
+        "track": "roleA",
+        "label": "Load verification",
+        "summary": "Match a count and identifier to a manifest, then write the discrepancy without guessing.",
+        "interviewQuestions": [
+          "How are discrepancies recorded and who decides the next step?"
+        ]
+      },
+      {
+        "id": "route",
+        "track": "roleA",
+        "label": "Route communication",
+        "summary": "Give dispatch a concise stop status and distinguish confirmed delivery from a delay.",
+        "interviewQuestions": [
+          "What information does dispatch need before changing a stop?"
+        ]
+      },
+      {
+        "id": "service",
+        "track": "roleB",
+        "label": "Counter explanation",
+        "summary": "Explain a service option in plain language and check that the customer understands what is and is not promised.",
+        "interviewQuestions": [
+          "What transactions will a new clerk learn first?"
+        ]
+      },
+      {
+        "id": "calculation",
+        "track": "roleB",
+        "label": "Accurate records",
+        "summary": "Check a unit price, weight or contents entry against the information actually provided.",
+        "interviewQuestions": [
+          "How are corrections reviewed before a transaction is completed?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "physical",
+        "track": "roleA",
+        "label": "Lifting and movement",
+        "summary": "Ask for the weight ranges, equipment and assistance actually available on the assignment.",
+        "interviewQuestions": [
+          "What happens when an item exceeds the safe solo handling limit?"
+        ]
+      },
+      {
+        "id": "route-hours",
+        "track": "roleA",
+        "label": "Route time",
+        "summary": "Consider traffic, weather and time outside the vehicle, including paid waiting and breaks.",
+        "interviewQuestions": [
+          "What happens when a route cannot safely be completed in the scheduled shift?"
+        ]
+      },
+      {
+        "id": "standing",
+        "track": "roleB",
+        "label": "Counter time",
+        "summary": "Consider standing, handling parcels and concentrating through interruptions.",
+        "interviewQuestions": [
+          "How are breaks and counter relief arranged?"
+        ]
+      },
+      {
+        "id": "service-pressure",
+        "track": "roleB",
+        "label": "Customer-facing work",
+        "summary": "Consider queues, difficult conversations and work on the posted schedule.",
+        "interviewQuestions": [
+          "What is the escalation path for a dispute or unclear mailing restriction?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does a successful first month look like?",
+      "What is the escalation path for a record that cannot be completed?"
+    ],
+    "crossTrackNote": "A checked skill does not cancel a working condition you cannot accept. Use separate notes and compare them with a real vacancy.",
+    "offlinePrintHint": "Print the two lists or copy the questions into your own interview notes."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes: a parcel on paper",
+    "summary": "Choose one track. The USPS form is real; the shipment and approval roles are simulated. Work only on paper.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "USPS customs declaration",
+        "href": "https://about.usps.com/forms/ps2976r.pdf"
+      },
+      {
+        "label": "USPS international mail manual",
+        "href": "https://pe.usps.com/text/IMM/immc1_009.htm"
+      },
+      {
+        "label": "O*NET light truck drivers",
+        "href": "https://www.onetonline.org/link/summary/53-3033.00"
+      }
+    ],
+    "factSummaryHeading": "Exercise material: ",
+    "factSummarySegments": [
+      {
+        "text": "A manifest lists five parcels; four are present. Dispatch is the designated decision maker, and the driver may carry out only its instruction. Separately, a sender lists two cotton shirts, each 8 oz and $10, and one book, 16 oz and $12. The USPS form asks for a detailed description in block 2, quantity in 3, each item’s net weight in 4, each item’s value in 5, and totals in 6. The contents sum is 2 lb; packaging adds 4 oz, so the measured parcel weighs 2 lb 4 oz. USPS acceptance guidance directs retail staff to weigh the parcel and enter that weight in block 6. The sender provides and certifies the declaration; for this scenario the postal supervisor resolves an unresolved acceptance question."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: delivery exception",
+      "instruction": "Write a short dispatch note using the manifest and observed count. State the unknown, who approves the disposition, who executes it and what evidence closes the delivery record."
+    },
+    "taskB": {
+      "title": "Track B: declaration review",
+      "instruction": "Set out blocks 2–6 for the sender’s stated items, calculate the totals, distinguish contents from parcel weight, and state who supplies and certifies the declaration and who resolves an open issue."
+    },
+    "rubricTitle": "Check your work",
+    "rubricHeading": "Each track checks four items",
+    "rubricPassRule": "Pass by meeting both shared checks and both checks for your selected track. Use only the supplied facts; an unknown must stay unknown.",
+    "rubricItems": [
+      "Both: Report the relevant facts and keep missing information unknown.",
+      "Both: Name the decision maker and the person authorized to execute or certify.",
+      "Track A: Record expected and observed parcel counts and the discrepancy.",
+      "Track A: Describe dispatch instruction and a receipt or return record needed to close the handoff.",
+      "Track B: Enter descriptions, quantities, per-unit weights and values, then calculate contents totals.",
+      "Track B: Distinguish the package weight from contents weight and identify sender certification and supervisor escalation."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Dispatch: the manifest lists five parcels and I located four, leaving one unaccounted for. Its location is unknown; I have not marked it delivered. Please decide whether to attempt a partial delivery or return the load under our assigned procedure. Dispatch is the designated approver in this exercise, and I will carry out only the instruction received. The record should contain the instruction and either the receiver’s acknowledgement of the four parcels actually received or a documented return. The fifth parcel remains unlocated.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Block 2 lists cotton shirts and a book. Blocks 3–5 are two shirts at 8 oz and $10 each, and one book at 16 oz and $12. The contents subtotal is 32 oz, or 2 lb, and $32. With packaging, the measured parcel weighs 2 lb 4 oz; the clerk enters that parcel weight in block 6 under USPS acceptance guidance, alongside the $32 value. Keep the contents subtotal distinct from the measured parcel weight. The sender supplies and certifies the declaration. If an acceptance question remains, the clerk escalates to the designated supervisor; do not invent missing information."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Pick the tool that answers your current question. You do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "Interest",
+        "tone": "roleA",
+        "title": "Explore your interests",
+        "description": "Use the Holland 60-question assessment if you have not settled on a direction.",
+        "purposeHint": "Identify activities worth exploring.",
+        "ctaLabel": "Explore interests",
+        "href": "/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare",
+        "meta": "Work style",
+        "tone": "roleB",
+        "title": "Check your work preferences",
+        "description": "Use the 94-question career assessment to reflect on work style and conditions.",
+        "purposeHint": "Look at how you want to work.",
+        "ctaLabel": "Explore work style",
+        "href": "/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Other roles",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose two other occupations and compare their tasks.",
+        "purposeHint": "Change the pair when your choices change.",
+        "ctaLabel": "Compare careers",
+        "href": "/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Notes",
+        "tone": "accent",
+        "title": "Record your next action",
+        "description": "Use the worksheet to save questions and plan an interview.",
+        "purposeHint": "Turn a question into a small next step.",
+        "ctaLabel": "Open worksheet",
+        "href": "/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Light Truck Drivers",
+        "href": "/career/jobs/light-truck-drivers"
+      },
+      {
+        "label": "Postal Service Clerks",
+        "href": "/career/jobs/postal-service-clerks"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the practical difference between these jobs?",
+      "answer": "A light truck driver’s core output is a physical delivery and its record; a postal clerk’s is a checked postal transaction or mail-handling record. A driver may spend time at multiple stops, while a clerk may handle consecutive transactions indoors. Either job can involve lifting and customer contact, so compare the actual assignment rather than treating either title as a complete description."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare the pay and the path to raises?",
+      "answer": "Start with guaranteed hourly cash and paid hours, then add separately any overtime, shift premium, incentive and benefits the written offer actually provides. A delivery employer may classify work by route, vehicle or added responsibilities; a postal opening specifies its appointment and pay terms. Check whether verified driving duties, transaction skills or supervision change the grade or step, without assuming they cause a raise. Avoid a role that never lets you learn the core delivery record or postal transaction if progression matters to you. For same-city offers at similar entry responsibility, calculate base rate times guaranteed annual hours, subtract mandatory costs, and list uncertain extras and employer benefits separately."
+    },
+    {
+      "id": "license",
+      "question": "Do I need a CDL to drive a light truck?",
+      "answer": "Not automatically. A driver needs the class and endorsements appropriate to the vehicle, trailer, cargo and jurisdiction. A light-truck occupational classification is not a license ruling. California and Texas provide different detailed class rules; check the actual vehicle ratings and intended use before purchasing training or accepting a driving assignment."
+    },
+    {
+      "id": "education",
+      "question": "Can I switch careers without a four-year degree?",
+      "answer": "Yes, a four-year degree is not the typical entry requirement identified for these occupations. You still need the appropriate driver license for the vehicle or the USPS eligibility and selection requirements for the clerk opening. A driver can practice written exception reporting; a clerk candidate can practice careful customer explanations and form checks. Paid training, eligibility and timing depend on the specific offer."
+    },
+    {
+      "id": "tools",
+      "question": "What can automation or AI do in 2026?",
+      "answer": "A scanner can record a package event and retail software can assist with a transaction or label. A person must still verify the physical item and the information entered, handle an exception under the organization’s procedures and remain responsible for decisions assigned to them. The sender certifies a customs declaration; generated text cannot certify actual contents. These examples describe task boundaries, not a measured replacement rate or a forecast of job losses."
+    },
+    {
+      "id": "forms",
+      "question": "Does a postal clerk complete and certify the sender’s customs declaration?",
+      "answer": "The sender is responsible for providing accurate declaration information and certification. Postal retail staff follow the acceptance process, which includes weighing and transaction entries described in USPS guidance. A clerk can ask for missing information or escalate uncertainty; they should not guess contents or sign on the sender’s behalf. Destination and item rules must also be checked."
+    },
+    {
+      "id": "schedule",
+      "question": "Which job has the easier schedule?",
+      "answer": "Neither title guarantees an easier schedule. Driving can combine traffic, weather, lifting and route deadlines; counter work can involve standing, customers and scheduled service hours. Compare actual start and end times, paid waiting, weekend requirements, breaks and help with heavy items. Ask for the schedule attached to the vacancy rather than inferring it from the national occupation."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Sources and scope",
+      "links": [
+        {
+          "label": "O*NET light truck drivers",
+          "href": "https://www.onetonline.org/link/summary/53-3033.00"
+        },
+        {
+          "label": "O*NET postal service clerks",
+          "href": "https://www.onetonline.org/link/summary/43-5051.00"
+        },
+        {
+          "label": "Driver wages: California and national",
+          "href": "https://www.onetonline.org/link/localwages/53-3033.00?st=CA"
+        },
+        {
+          "label": "Driver wages: Texas",
+          "href": "https://www.onetonline.org/link/localwages/53-3033.00?st=TX"
+        },
+        {
+          "label": "Clerk wages: California and national",
+          "href": "https://www.onetonline.org/link/localwages/43-5051.00?st=CA"
+        },
+        {
+          "label": "BLS wage methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "BLS percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm"
+        },
+        {
+          "label": "USPS customs declaration",
+          "href": "https://about.usps.com/forms/ps2976r.pdf"
+        },
+        {
+          "label": "USPS international mail manual",
+          "href": "https://pe.usps.com/text/IMM/immc1_009.htm"
+        },
+        {
+          "label": "California license classes",
+          "href": "https://www.dmv.ca.gov/portal/file/fast-facts-5-requirements-for-a-california-drivers-license/"
+        },
+        {
+          "label": "Texas license classes",
+          "href": "https://www.dps.texas.gov/section/driver-license/classes-driver-licenses"
+        },
+        {
+          "label": "California commercial classes",
+          "href": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/commercial-driver-licenses-cdl/commercial-driver-license-classes-certifications/"
+        },
+        {
+          "label": "BLS postal work",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/postal-service-workers.htm"
+        },
+        {
+          "label": "BLS delivery work",
+          "href": "https://www.bls.gov/ooh/transportation-and-material-moving/delivery-truck-drivers-and-driver-sales-workers.htm"
+        },
+        {
+          "label": "USPS age rules",
+          "href": "https://about.usps.com/handbooks/el312/el312c5_003.htm"
+        },
+        {
+          "label": "USPS hiring requirements",
+          "href": "https://about.usps.com/careers/how-to-apply/welcome.htm"
+        },
+        {
+          "label": "Federal overtime FAQ",
+          "href": "https://www.dol.gov/agencies/whd/flsa/faq"
+        }
+      ]
+    }
+  ]
+}

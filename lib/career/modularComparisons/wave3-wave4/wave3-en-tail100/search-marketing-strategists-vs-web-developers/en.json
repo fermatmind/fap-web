@@ -1,0 +1,555 @@
+{
+  "hero": {
+    "directAnswer": "A search marketing strategist specifies which library-hours question a branch page needs to answer. A web developer prepares the shared template change and its acceptance record when a proposed version drops Saturday hours. The strategist’s brief tells the team which visitors need the information and translates that need into a measurable outcome. The developer compares page states across branches, preserving the difference between missing information and a confirmed closure. Choose strategy to own the search demand and landing-page decision. Choose development to build dependable page behavior and give a reviewer evidence that it meets the requirements.",
+    "roleA": {
+      "badgeTitle": "Search Marketing Strategist",
+      "riasecLabel": "Holland ECI",
+      "aliases": "SEO Strategist, Search Marketing Analyst",
+      "keywords": "Intent analysis, page brief, measurement"
+    },
+    "roleB": {
+      "badgeTitle": "Web Developer",
+      "riasecLabel": "Holland CIA",
+      "aliases": "Website Developer, Front-End Developer",
+      "keywords": "Template, expected states, acceptance evidence"
+    },
+    "interviewBoundaryTitle": "Find out what a first assignment would produce",
+    "interviewBoundaryQuestions": [
+      "Who writes the requirement for the page and decides which audience it should serve?",
+      "Who owns the shared template change and what evidence does the reviewer expect?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe work interests. Check which artifacts, authority and skills the hiring team really expects."
+  },
+  "topology": {
+    "title": "The audience requirement becomes a contract for the page",
+    "summary": "Follow the Saturday-hours question from the search brief to the expected behavior in more than one branch’s paper record.",
+    "ariaLabel": "Landing-page request and template acceptance",
+    "leftZoneTitle": "Strategy brief",
+    "leftSteps": [
+      {
+        "title": "Name the job the visitor needs to finish",
+        "detail": "Identify whether the query seeks ordinary hours, a specific Saturday or a confirmed closure. Make the date and destination explicit."
+      },
+      {
+        "title": "Write the scope of the change",
+        "detail": "Keep known content and missing source information separate. State which branches or page types the first review covers and what text the page can currently support."
+      },
+      {
+        "title": "Propose an outcome measure",
+        "detail": "Define the reader outcome and which later observations would support it. Preserve the interval, denominator and expected comparison before drawing a conclusion."
+      }
+    ],
+    "centerZoneTitle": "Shared requirements",
+    "upperBridge": {
+      "title": "The brief says what must be known",
+      "line1": "A branch can have posted hours or an explicit closure.",
+      "line2": "An unconfirmed schedule needs a visible distinction."
+    },
+    "lowerBridge": {
+      "title": "The record says what was observed",
+      "line1": "A paper record can mark a requirement unmet.",
+      "line2": "Final acceptance uses approved evidence for the actual version."
+    },
+    "rightZoneTitle": "Development handoff",
+    "rightSteps": [
+      {
+        "title": "Inventory output states",
+        "detail": "Document a known hours case, an explicit closure and a case with information still missing. Keep the state and source row together."
+      },
+      {
+        "title": "Compare evidence with the requirement",
+        "detail": "Match each prepared observation to its expected branch text. Record the version, missing reviewer input and any mismatch without treating another page as proof."
+      },
+      {
+        "title": "Present the approval record",
+        "detail": "Give the release owner a traceable status. Keep draft evidence linked to the planned version and leave approval open until the named reviewers complete it."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences when a shared template loses content",
+    "summary": "The first five show the outputs and the responsibilities they create. Expand for feedback cycle, employers and project scope and training and entry.",
+    "roleAColumn": "Search Marketing Strategist",
+    "roleBColumn": "Web Developer",
+    "expandButtonLabel": "Show 3 rows: Feedback cycle, Employers and project scope, Training and entry",
+    "collapseButtonLabel": "Hide 3 rows: Feedback cycle, Employers and project scope, Training and entry",
+    "rows": [
+      {
+        "id": "core-work-product",
+        "dimension": "Core work product",
+        "roleA": "A landing-page brief specifies the audience, intent, source and intended outcome. It gives a prioritization reason other teams can inspect.",
+        "roleB": "A template change with associated acceptance evidence. A reviewer can see the old and proposed behavior and which cases remain open.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools-used-in-the-work",
+        "dimension": "Tools used in the work",
+        "roleA": "Search performance reporting, a spreadsheet for grouping queries, an issue tracker and a brief used by product or content teams.",
+        "roleB": "Code editor, version control, browser tools and a test or issue record. The tools serve the person building the page and the people reviewing its output.",
+        "defaultVisible": true
+      },
+      {
+        "id": "different-responsibilities",
+        "dimension": "Different responsibilities",
+        "roleA": "The strategist owns the case for serving a search need and may set a measurement plan. Content owners establish real data and release teams clear a change.",
+        "roleB": "The developer owns technical implementation and appropriate evidence for the assigned behavior. A designated reviewer and release owner can hold or clear it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost-that-can-make-you-leave",
+        "dimension": "Cost that can make you leave",
+        "roleA": "Demand can move before results are comparable or another team can decide when a change goes out. You may repeat the same scope explanation after priorities change.",
+        "roleB": "One template can serve many pages. A small change can break one case while leaving the most obvious page intact, forcing more checking and review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "what-a-handoff-must-preserve",
+        "dimension": "What a handoff must preserve",
+        "roleA": "Cite the relevant query group, intended page and precise claim. List the branch fact that still requires approval rather than assuming all branches share hours.",
+        "roleB": "Preserve expected and observed results, fixture names and the version boundary. Mark missing cases rather than inferring they match the best example.",
+        "defaultVisible": true
+      },
+      {
+        "id": "feedback-cycle",
+        "dimension": "Feedback cycle",
+        "roleA": "A brief can be reviewed quickly but meaningful post-change outcome evidence may take longer. Ask who owns the follow-up if the work spans campaigns.",
+        "roleB": "The team can see some mistakes in a review immediately. Remaining cases may wait for content confirmation, accessibility review or another person’s availability.",
+        "defaultVisible": false
+      },
+      {
+        "id": "context-switching",
+        "dimension": "Employers and project scope",
+        "roleA": "The broader BLS marketing category linked by O*NET lists professional services and finance. For a search role, ask whether the brief serves one organization or several clients and who can follow the decision through to the next review.",
+        "roleB": "BLS lists computer systems design and information among large employers of web developers. Compare ongoing ownership of an organization’s pages with handoff after a client project. Ask how the team confirms what was accepted.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Training and entry",
+        "roleA": "O*NET places search marketing strategists in Job Zone Four, where a four-year degree is common across the category. Bring an example of turning recurring audience questions into an evidence-backed page priority.",
+        "roleB": "BLS reports that education for web developers and digital designers ranges from a high school diploma to a bachelor’s degree. Prior projects can demonstrate ability. Bring a project with an acceptance record that shows what you delivered and how another person could check it.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The same template handles open, closed and unconfirmed hours",
+    "summary": "A proposed branch template shows an approved Saturday time for one site but hides the difference between a confirmed closure and missing data.",
+    "triggerLabel": "Missing branch state: ",
+    "triggerBody": "The strategy team asked for Saturday hours. The candidate content notes show that the display of explicit closure and missing data can look the same to a reader.",
+    "triggerCaveat": "The sample asks for reviewing static records. It cannot establish live behavior, accessibility conformance or release readiness.",
+    "rows": [
+      {
+        "stage": "Identify likely audience impact",
+        "roleLabel": "Search Marketing Strategist",
+        "tone": "roleA",
+        "verifiedFacts": "The request record shows people asking for Saturday information by branch.",
+        "openGaps": "There is no comparison showing how a revised template affects outcomes.",
+        "actionAndApproval": "Write the intent brief and identify which branch state is relevant to the request."
+      },
+      {
+        "stage": "Review the observed paper fixture",
+        "roleLabel": "Web Developer",
+        "tone": "roleB",
+        "verifiedFacts": "Expected states distinguish confirmed hours, explicit closure and unconfirmed information.",
+        "openGaps": "The captured version treats two of those states the same, and one observation is absent.",
+        "actionAndApproval": "Record each variance and send the evidence requirements to the technical reviewer."
+      },
+      {
+        "stage": "Check the wording against the source",
+        "roleLabel": "Search Marketing Strategist",
+        "tone": "roleA",
+        "verifiedFacts": "T6 lists the expected wording for each branch. V2 records the paper observations separately. Neither records public wording approval.",
+        "openGaps": "Changing visitor-facing text could overstate a branch’s actual schedule.",
+        "actionAndApproval": "Ask the content owner which statements are supported before recommending next steps."
+      },
+      {
+        "stage": "Resolve the candidate decision",
+        "roleLabel": "Web Developer",
+        "tone": "roleB",
+        "verifiedFacts": "The change record can list every assessed state and reviewer contact.",
+        "openGaps": "Approval remains open until all required evidence and sign-offs are available.",
+        "actionAndApproval": "Leave the package pending and give the release owner the current records for review."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Evidence needed for a complete review",
+    "recoveryAcceptanceCriteria": [
+      "The audience request and applicable branch data are traceable.",
+      "Expected and observed versions show separate open, closed and unconfirmed outcomes.",
+      "Named reviewers can see which evidence is missing before deciding what to approve."
+    ],
+    "defenseLayerNote": "A page can satisfy one visitor’s question while the shared template still has an unreviewed state."
+  },
+  "payAndCerts": {
+    "title": "Read the two occupation rows and the actual offer",
+    "summary": "The Search Marketing Strategist uses the broader marketing specialist series. Web Developers has its own published row.",
+    "salaryHeading": "May 2025 U.S. national annual wages",
+    "salaryBody": "The $108,310 75th percentile for the broader Market Research Analysts and Marketing Specialists category is $15,660 above the $92,650 Web Developers median. The published 13-1161 category includes Search Marketing Strategists and others. Its annual P10, P25, median, P75 and P90 were $43,390, $58,350, $78,760, $108,310 and $155,480. The Web Developers category, 15-1254, shows $48,100, $64,230, $92,650, $126,230 and $162,290. The published group medians differ by $13,890. May 2025 OEWS measures gross straight-time pay of covered wage and salary workers, excluding overtime premiums, shift differentials, employer benefits and self-employment earnings.\n\nA role with responsibility for one public template is different from a role building many public services or joining an agency client rotation. A strategist may own an organic acquisition program or primarily prepare monthly reports. Compare region, sector, company and experience as well as actual review, technical and writing scope. Identify typical work hours and apparent responsibilities that are held elsewhere before making a career move based on the table.\n\nBuild a comparable first-quarter budget. Record guaranteed base and pay dates, then add the expected timing of variable pay, equipment or training costs and benefits deductions. Ask who pays for support or after-hours coverage and whether the time is scheduled or may arrive unexpectedly. For project rates, count included reviews and dates that trigger payment. Hold ordinary hours, region, level and assumed expenses steady before comparing take-home cash and workload.",
+    "certs": [
+      {
+        "name": "Search and web development preparation",
+        "officialScope": "O*NET places the search specialty in Job Zone Four and describes web developers documenting results and considering accessibility. BLS notes that web developer education requirements vary and that prior projects may demonstrate ability.",
+        "workplaceBoundary": "A study credential or prior page project can support hiring. The employer defines who may accept technical evidence and who approves a release. The project's accessibility obligations are a separate question.",
+        "verificationTips": "Ask which routes the posting accepts and whether paid training counts toward the first review. Compare tuition after aid and time without earnings with the time needed to build a project a reviewer can assess.",
+        "officialLinks": [
+          {
+            "label": "O*NET Search Marketing Strategists",
+            "href": "https://www.onetonline.org/link/summary/13-1161.01"
+          },
+          {
+            "label": "O*NET Web Developers",
+            "href": "https://www.onetonline.org/link/summary/15-1254.00"
+          },
+          {
+            "label": "Google Search Essentials",
+            "href": "https://developers.google.com/search/docs/essentials"
+          },
+          {
+            "label": "W3C Understanding 2.4.6, Headings and Labels",
+            "href": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels.html"
+          }
+        ]
+      },
+      {
+        "name": "State website obligations",
+        "officialScope": "California’s web standards cite the AB 434 requirement for departments to post accessibility certification for their state entity websites. New York ITS policy NYS-P08-005 §§4.2 and 4.3 describe WCAG 2.2 Level AA criteria for newly launched or significantly changed agency websites to the extent practicable and a January 1, 2027 conformance condition for state entity websites, including covered third-party sites.",
+        "workplaceBoundary": "State rules apply to specified organizations and work. For a real project, verify scope, exceptions and evidence requirements with the entity’s site and accessibility owners.",
+        "verificationTips": "Ask which version and criteria the organization applies and who retains test reports and authorizes any compliance notice.",
+        "officialLinks": [
+          {
+            "label": "California state web accessibility and certification",
+            "href": "https://webstandards.ca.gov/web-policies/accessibility/"
+          },
+          {
+            "label": "New York State ITS accessibility policy NYS-P08-005",
+            "href": "https://its.ny.gov/system/files/documents/2026/11/nys-p08-005-accessibility-of-information-communication-technology-1.pdf"
+          },
+          {
+            "label": "W3C Web Content Accessibility Guidelines 2.2",
+            "href": "https://www.w3.org/TR/WCAG22/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions about the actual assignment",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Strategy",
+        "question": "Would I own branch-hour search intent and the measurement plan or receive it in a task request?"
+      },
+      {
+        "label": "Development",
+        "question": "What evidence would I provide for changes to a shared template and who accepts it?"
+      },
+      {
+        "label": "Compensation",
+        "question": "What workload and review rounds does the offered level include?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the search decision from the page behavior",
+    "summary": "Build one sample that a hiring manager can read without seeing the real project systems.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "draft-a-query-to-page-decision",
+        "track": "roleA",
+        "label": "Draft a query-to-page decision",
+        "summary": "Identify a narrow visitor request and note what source lets the destination answer it. State what future result you intend to observe.",
+        "interviewQuestions": [
+          "Who reviews how priorities are justified and checks each source?"
+        ]
+      },
+      {
+        "id": "define-a-meaningful-outcome",
+        "track": "roleA",
+        "label": "Define a meaningful outcome",
+        "summary": "Give a numerator and denominator for a single audience measure. Identify which stage of the visitor task it covers.",
+        "interviewQuestions": [
+          "How does the employer tell whether a better landing-page answer helped visitors?"
+        ]
+      },
+      {
+        "id": "read-three-expected-states",
+        "track": "roleB",
+        "label": "Read three expected states",
+        "summary": "Write one evidence row for confirmed opening, confirmed closure and unconfirmed information. Label the case, observed result and actual owner.",
+        "interviewQuestions": [
+          "Who decides how much evidence is appropriate for a shared template?"
+        ]
+      },
+      {
+        "id": "prepare-reviewer-handoff",
+        "track": "roleB",
+        "label": "Prepare reviewer handoff",
+        "summary": "Connect a page requirement to a version and a recorded outcome. Add one open question and who can decide it.",
+        "interviewQuestions": [
+          "What is the most common reason a handoff is returned?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "check-ownership-of-measurement",
+        "track": "roleA",
+        "label": "Check ownership of measurement",
+        "summary": "Find out whether you can follow an improvement into later evidence and how many products the role supports.",
+        "interviewQuestions": [
+          "When does a strategist learn an approved change reached the audience?"
+        ]
+      },
+      {
+        "id": "check-review-time",
+        "track": "roleB",
+        "label": "Check review time",
+        "summary": "Ask how reviewers are assigned and whether implementation time includes documentation, manual checks and follow-up.",
+        "interviewQuestions": [
+          "How much of the role’s normal week is spent revising after peer review?"
+        ]
+      },
+      {
+        "id": "check-scope-of-reusable-work",
+        "track": "roleB",
+        "label": "Check scope of reusable work",
+        "summary": "Find out whether pages are changed individually or through a template and which teams own the content on those pages.",
+        "interviewQuestions": [
+          "Who resolves a disagreement between a template requirement and a branch’s verified data?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      {
+        "label": "Ask for a normal example",
+        "question": "Which artifact is comparable to what I would do as a new hire?"
+      },
+      {
+        "label": "See the next decision",
+        "question": "What has to be reviewed before my work can be used?"
+      }
+    ],
+    "crossTrackNote": "Compare where you want to spend your review time. A prototype brief can be sharpened by better evidence. A template record can be sharpened by clearer expected states and a reproducible disposition.",
+    "offlinePrintHint": "Note the role, employer, evidence owner and grade for the interview record."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a three-branch template record",
+    "summary": "Choose one track using the supplied synthetic branch records. Read for one minute, write for three and check for one. The occupational and heading sources provide context. Use the paper observations only.",
+    "publicLinks": [
+      {
+        "label": "Google Search Essentials",
+        "href": "https://developers.google.com/search/docs/essentials"
+      },
+      {
+        "label": "O*NET Web Developers",
+        "href": "https://www.onetonline.org/link/summary/15-1254.00"
+      },
+      {
+        "label": "W3C Understanding 2.4.6, Headings and Labels",
+        "href": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels.html"
+      }
+    ],
+    "factSummary": "Packet L79 is due 14:05. Intent sheet Q4 records 20 Saturday-hours questions among 32 branch-hour questions. Fixture T6 expects Alder “Saturday 10 to 2,” Birch “Closed Saturday,” and Cedar “Saturday hours unconfirmed.” First paper observation V2 gets Alder right, shows Birch as unconfirmed and has no Cedar observation. There is no technical sign-off or release approval. Nia owns the search brief, Bo owns the template evidence and routes the missing review, and Cam approves any release. No rank or user outcome data is supplied.",
+    "taskA": {
+      "title": "Write a branch-hours priority brief",
+      "instruction": "Give Q4’s share and which parts of the page should help that audience. Compare expected and observed output for all branches and preserve the missing results, cutoff and three responsibilities."
+    },
+    "taskB": {
+      "title": "Write a template evidence note",
+      "instruction": "Compare all three T6 expectations to the V2 observations, including the missing one. Include the Q4 proportion, named owners, pending approvals and deadline. Leave the release decision with Cam."
+    },
+    "rubricTitle": "Score the paper handoff",
+    "rubricPassRule": "Use all four Common items and one chosen track item, five total. A complete draft earns five.",
+    "rubricItems": [
+      "Common: Include L79, 14:05, Q4 and 20 of 32 or 62.5%.",
+      "Common: Record Alder’s matching hours, Birch’s closure mismatch and missing Cedar observation.",
+      "Common: Keep technical sign-off, approval and real audience effects unknown.",
+      "Common: Name Nia, Bo and Cam with their respective assignments.",
+      "Track A: Give a usable audience priority.",
+      "Track B: Provide a template evidence disposition."
+    ],
+    "sampleAnswerA": "L79 search brief due 14:05. Q4 has 20 of 32 Saturday questions, 62.5%. Prioritize confirmed branch-specific Saturday hours and closures. T6 and V2 agree Alder is 10 to 2. Birch should say Closed Saturday but shows unconfirmed. Cedar should say Saturday hours unconfirmed and lacks an observation. No sign-off, release approval or real audience outcome is recorded. Nia owns the brief, Bo owns evidence and routes review, and Cam approves release.",
+    "sampleAnswerB": "L79 template note due 14:05. Q4 shows 20 of 32 Saturday hours questions, 62.5%. V2 matches T6 Alder Saturday 10 to 2. Birch should say Closed Saturday but shows unconfirmed. Cedar should say Saturday hours unconfirmed and has no observation. Hold the review for missing evidence. Bo owns the evidence and routes review. Nia owns the brief and Cam approves release. Technical sign-off, release approval and audience effects remain unknown.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "pairId": "search-marketing-strategists-vs-web-developers",
+  "locale": "en",
+  "title": "Search Marketing Strategist vs. Web Developer: Who Keeps Saturday Hours on the Page?",
+  "description": "Compare a search and landing-page brief with a shared template’s acceptance evidence using U.S. wage data and a paper exercise.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the question you most want to resolve about the job.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore whether the requirement or its page behavior holds your interest.",
+        "purposeHint": "Select an actual task to discuss with a practitioner."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Review how deadline shifts and many review inputs fit your work style.",
+        "purposeHint": "Bring a question about review time to a hiring team."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Compare related content and technical roles.",
+        "purposeHint": "Keep page responsibility and project size in view."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Record the user task, expected result and approval owner.",
+        "purposeHint": "Use the notes to compare two teams."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Search Marketing Strategist",
+        "href": "/en/career/jobs/search-marketing-strategists"
+      },
+      {
+        "label": "Web Developer",
+        "href": "/en/career/jobs/web-developers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "how-do-i-compare-search-marketing-and-web-development-compensation",
+      "question": "How do I compare search marketing and web development compensation?",
+      "answer": "Compare guaranteed pay and ordinary hours, with bonus, review time and after-hours payments recorded separately. Ask whether the weekly responsibility includes creating the landing-page requirement brief or owning the template evidence, and how that corresponds to the offered level. If the work looks limited to updating reports or assembling small tickets, request an anonymized release handoff. Compare geography, employer, project scope and benefits before applying the national wage context."
+    },
+    {
+      "id": "does-a-strategist-normally-change-the-template",
+      "question": "Does a strategist normally change the template?",
+      "answer": "Some teams combine responsibilities. Ask who writes requirements, who actually owns the change and who can review the evidence. Use a real sample from the team to confirm what happens in an ordinary week."
+    },
+    {
+      "id": "what-would-count-as-progress-before-more-visitors-arrive",
+      "question": "What would count as progress before more visitors arrive?",
+      "answer": "The team can verify whether the three branch states have the expected content and whether a release is approved. That is separate from changes in query outcomes, which need their own comparable observation."
+    },
+    {
+      "id": "what-happens-when-a-page-lacks-confirmed-hours",
+      "question": "What happens when a page lacks confirmed hours?",
+      "answer": "Record the missing source as its own state and route it to the content owner. A site can distinguish unconfirmed hours from a reported closure without inventing details."
+    },
+    {
+      "id": "what-can-ai-help-with-in-2026",
+      "question": "What can AI help with in 2026?",
+      "answer": "It can draft a description of expected states or summarize recorded observations. People verify the facts, ensure the record matches the actual version and approve the change. Google’s AI guidance describes search eligibility and does not establish a placement outcome."
+    },
+    {
+      "id": "what-should-a-junior-developer-show-to-a-reviewer",
+      "question": "What should a junior developer show to a reviewer?",
+      "answer": "Use a safe paper example of a distinct branch outcome and a clearly bounded expected and observed result. Name the version and the evidence needed before anyone could mark it complete."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-may-2025-wages",
+      "title": "Occupations and May 2025 wages",
+      "links": [
+        {
+          "label": "O*NET Search Marketing Strategists",
+          "href": "https://www.onetonline.org/link/summary/13-1161.01"
+        },
+        {
+          "label": "O*NET Web Developers",
+          "href": "https://www.onetonline.org/link/summary/15-1254.00"
+        },
+        {
+          "label": "O*NET wage crosswalk for Search Marketing Strategists",
+          "href": "https://www.onetonline.org/link/localwages/13-1161.01"
+        },
+        {
+          "label": "May 2025 OEWS Market Research Analysts and Marketing Specialists",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=130000&measure=01&occupation=131161&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Web Developers",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=150000&measure=01&occupation=151254&year=2025"
+        },
+        {
+          "label": "BLS OEWS wage and employee definitions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        },
+        {
+          "label": "BLS Web Developers and Digital Designers education",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm#tab-4"
+        }
+      ]
+    },
+    {
+      "id": "search-and-website-guidance",
+      "title": "Search and website guidance",
+      "links": [
+        {
+          "label": "Google Search Essentials",
+          "href": "https://developers.google.com/search/docs/essentials"
+        },
+        {
+          "label": "Google Search Central generative AI features guide",
+          "href": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+        },
+        {
+          "label": "Google Search Central people-first content guidance",
+          "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+        },
+        {
+          "label": "W3C Understanding 2.4.6, Headings and Labels",
+          "href": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels.html"
+        },
+        {
+          "label": "California state web accessibility and certification",
+          "href": "https://webstandards.ca.gov/web-policies/accessibility/"
+        },
+        {
+          "label": "New York State ITS accessibility policy NYS-P08-005",
+          "href": "https://its.ny.gov/system/files/documents/2026/11/nys-p08-005-accessibility-of-information-communication-technology-1.pdf"
+        },
+        {
+          "label": "W3C Web Content Accessibility Guidelines 2.2",
+          "href": "https://www.w3.org/TR/WCAG22/"
+        }
+      ]
+    }
+  ]
+}

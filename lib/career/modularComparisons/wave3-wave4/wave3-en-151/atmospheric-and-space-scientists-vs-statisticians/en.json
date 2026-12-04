@@ -1,0 +1,642 @@
+{
+  "pairId": "atmospheric-and-space-scientists-vs-statisticians",
+  "locale": "en",
+  "title": "Atmospheric and Space Scientists vs. Statisticians: Issue the Forecast or Test Its Skill?",
+  "shortTitle": "Atmospheric and Space Scientists vs. Statisticians",
+  "description": "Compare forecasting and statistical evaluation in the United States, from storm decisions and verification methods to federal hiring screens and salary.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A festival organizer needs to know the chance of rain before opening the gates. A month later the same organizer wants to know whether the forecast probabilities were any good. The first question asks for a physically sound outlook in time to act. The second needs an event definition, matching observed outcomes and a defensible comparison across forecasts. An atmospheric scientist can produce both kinds of work, but a forecast hire and a statistician hire can have very different assignments. If you want to work where physics, observations and deadlines meet, start with operational and applied meteorology. If defining what counts as a fair test interests you across weather, healthcare, government or product research, look more closely at statistics.",
+    "roleA": {
+      "badgeTitle": "Atmospheric scientist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Meteorologist, weather forecaster, atmospheric research scientist",
+      "keywords": "AWIPS, National Blend of Models, forecast discussion, situational awareness"
+    },
+    "roleB": {
+      "badgeTitle": "Statistician",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Statistician, applied statistician, statistical analyst",
+      "keywords": "Brier score, calibration, reliability diagram, sampling design"
+    },
+    "interviewBoundaryTitle": "Find the deliverable you would own",
+    "interviewBoundaryQuestions": [
+      "What local observation has changed an issued probability during a shift, and who communicates the update to partners?",
+      "Which recent analysis required resetting the denominator or changing the sample before the comparison could go out?"
+    ],
+    "riasecBoundaryNote": "Use the Holland labels to name activities you might enjoy, such as physical reasoning or analytical work. They do not establish mathematical readiness, authorization to issue a forecast or tolerance for a rotating schedule."
+  },
+  "topology": {
+    "title": "From a forecast to an evaluation",
+    "summary": "One team must be useful before the outcome is known. The other must compare the original predictions with observations collected later. The method can feed back into a new forecast, provided that observations, times and decisions remain attached to the right version.",
+    "ariaLabel": "Forecast production and statistical evaluation across a shared event definition",
+    "leftZoneTitle": "Forecast operations",
+    "centerZoneTitle": "Matched time, place and threshold",
+    "rightZoneTitle": "Statistical verification",
+    "leftSteps": [
+      {
+        "title": "Frame the weather question",
+        "detail": "Translate a client's decision into a location, threshold and valid period. A pool of regional forecasts answers a different question from a six-hour event at a named site."
+      },
+      {
+        "title": "Review guidance and observations",
+        "detail": "Use tools such as AWIPS and the National Blend of Models where assigned. Look at the evidence behind the forecast so a deadline doesn't turn one output into an unquestioned answer."
+      },
+      {
+        "title": "Brief and retain the issue",
+        "detail": "Record which probability was actually released and when. Preserve the discussion or decision note so verification can recover the forecast that existed when the customer made the decision."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Design a matched set",
+        "detail": "Specify the observation source and event definition. Match forecasts only where the valid window, site, threshold and verifying observations are comparable."
+      },
+      {
+        "title": "Estimate and diagnose",
+        "detail": "Calculate a Brier score for a binary forecast or look at calibration in a reliability diagram when the sample supports it. Keep event counts, lead times and uncertain observations visible."
+      },
+      {
+        "title": "Report a qualified finding",
+        "detail": "Explain what the score captures, where observations were missing and what evidence would justify changing the operational product. Make the result independently reproducible."
+      }
+    ],
+    "upperBridge": {
+      "title": "Issue record",
+      "line1": "Deliver the probability and issue and valid times.",
+      "line2": "Preserve the original version and later changes separately."
+    },
+    "lowerBridge": {
+      "title": "Evidence for the desk",
+      "line1": "Return scores, matching criteria and counts behind them.",
+      "line2": "The duty team can evaluate changes through its own review process."
+    }
+  },
+  "matrix": {
+    "title": "The job behind the weather plot",
+    "summary": "A job that scores forecast performance is different from one that answers emergency or customer calls. You can also choose statistical work where the outcome is a survey estimate or an experiment result, with weather no longer the subject.",
+    "roleAColumn": "Atmospheric scientist",
+    "roleBColumn": "Statistician",
+    "expandButtonLabel": "Show 3 more rows: academic screen, transfer into another field, entry project",
+    "collapseButtonLabel": "Hide 3 comparison rows",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "Core deliverable",
+        "roleA": "Create a weather outlook or a physical explanation that a user can act on. At a research team, you might assemble a case for a mechanism and show the atmospheric evidence that supports it.",
+        "roleB": "Design an analysis and deliver a documented estimate, model or test. In verification, the work includes whether cases are comparable and whether the finding can travel beyond the sample.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Employer and cycle",
+        "roleA": "Forecast offices, utilities and commercial weather providers can run ongoing services. An academic or public research role may instead be funded to investigate a bounded physical problem within a program cycle.",
+        "roleB": "Government statistical programs, universities and private product or research groups can fund different kinds of work. A recurring survey locks in dates and definitions, while an experiment can turn on when a decision needs evidence.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Tools and materials",
+        "roleA": "The National Blend of Models is guidance. AWIPS can display observations and forecast inputs in operational settings. Surface and radar evidence matter because a model's time window or misses may have immediate consequences.",
+        "roleB": "Use R or another statistical language, instrument metadata, an observation archive and a reproducible analysis record. A reliability diagram needs enough forecasts in bins to make the comparison meaningful. A neat chart is only the finish.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Working conditions and costs",
+        "roleA": "A round-the-clock service may require nights, holidays or shift changes during severe conditions. The work can also mean giving timely answers while the evidence is incomplete. A research desk has different clock and field obligations.",
+        "roleB": "Long stretches of data cleaning and review precede a result. Rebuilding a matched sample can erase days of visible output. Some assignments require delivering uncertainty to people who had expected a simple winner.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Decision boundary",
+        "roleA": "An assigned forecaster releases the authorized weather product. A planner uses it under their own thresholds. Keep the public forecast, technical reasoning and external action separate.",
+        "roleB": "An analyst recommends what the evidence supports. Study or product leadership acts under its review process. A favorable score alone does not authorize a production switch.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "Academic screen",
+        "roleA": "For federal meteorology, atmospheric science, physics and mathematics course coverage can matter explicitly. Degree title alone does not answer whether you meet that federal screen.",
+        "roleB": "The federal statistics series accepts defined education or an allowed combination under OPM's standard. Some research and industry employers look for graduate coursework or evidence of advanced design and computation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Transfer into another field",
+        "roleA": "Weather expertise can support transportation, energy or planning work where the coupling between conditions and a decision is clear. A new sector has its own exposure and data constraints.",
+        "roleB": "A defensible workflow for design, inference or validation can travel among policy, manufacturing and health research. Transfer the method and relearn how a particular domain defines an event.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "Entry project",
+        "roleA": "Ask for a supervised forecast, a shift case review or an atmospheric analysis with evidence from multiple instruments. Keep issued messages distinguishable from practice ones.",
+        "roleB": "Seek a project where you can define a comparison from the beginning, confirm coded outcome values and describe missingness. Dashboard grooming alone leaves little evidence of methodological judgment.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An apparent rain forecast winner",
+    "summary": "Two forecast methods are under consideration for a county recreation dashboard. The demo team prepares headline scores and then realizes one method was evaluated on two extra days. This simulation makes the stat and atmospheric responsibilities visible before anyone alters a customer-facing feed.",
+    "triggerLabel": "The comparison breaks: ",
+    "triggerBody": "The trial period had a station outage and an afternoon with a changed issue time. Early scorecards look better for one method but include different dates. The site coordinator asks the duty desk to start using the apparent winner next week.",
+    "triggerCaveat": "The forecast supervisor, verification lead and recreation coordinator are roles for this exercise. Actual approval and communication follow the forecast provider's procedures.",
+    "recoveryAcceptanceTitle": "Demonstrate a reproducible matched run",
+    "recoveryAcceptanceCriteria": "Recover the forecasts as issued and document valid period, event definition and the common station observations. Compare on the same cases and review site sensitivity. Have the verification lead review the evaluation, then send it to the forecast supervisor for any product change. Continue the existing service until those decisions are made.",
+    "defenseLayerNote": "A missing observation cannot stand in for dry weather. A claim about method quality travels only with the cases and lead-time conditions that support it.",
+    "rows": [
+      {
+        "stage": "Operational record",
+        "roleLabel": "Duty forecaster",
+        "tone": "roleA",
+        "verifiedFacts": "The forecast archive can recover what the customer saw, including changes in issue time. The original desk discussion provides context on late developments.",
+        "openGaps": "The station outage leaves dates without a confirming outcome. The operational forecaster can explain the conditions but cannot reconstruct an observed value by preference.",
+        "actionAndApproval": "Supply original issue versions and call out regime changes. Keep releasing under the existing workflow while the supervisor considers evidence for a different method."
+      },
+      {
+        "stage": "Revised comparison",
+        "roleLabel": "Statistician",
+        "tone": "roleB",
+        "verifiedFacts": "The alternative methods can be scored on a common set after invalid or unmatched cases are listed separately. Save the event definition and sample counts.",
+        "openGaps": "Scores on the matched set may be informative without supporting a general ranking. Check whether the remaining dates represent the weather decisions the dashboard serves.",
+        "actionAndApproval": "Submit a scored and reproducible comparison to the verification lead, including exclusions and sensitivity questions. The forecast supervisor owns the deployment decision in this scenario."
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "Compare pay and how long it takes to earn it",
+    "summary": "The national survey puts both careers in six-figure territory across much of their distributions. Your first decision may be more about coursework, paid training and the first full-time grade than about the national medians.",
+    "salaryHeading": "National wage distributions and early-career cash flow",
+    "salaryBody": "National wage distributions overlap despite a higher median for statisticians. The atmospheric 75th percentile is above the statisticians' median. These are separate, same-period detailed occupations and can be compared as employee distributions. A difference in their medians cannot predict a raise from moving between jobs. May 2025 U.S. Bureau of Labor Statistics OEWS figures, in annual U.S. dollars at the 10th, 25th, 50th, 75th and 90th percentiles, are $53,060, $73,350, $99,070, $129,960, $161,890 for atmospheric and space scientists (SOC 19-2021) and $64,000, $82,220, $105,650, $141,490, $174,050 for statisticians (SOC 15-2041). California medians are $124,920 and $135,960 in that order. New York medians are $117,540 and $136,020. These statewide figures are same-period samples across covered employers. OEWS measures straight-time gross wages of covered wage and salary employees. It excludes overtime premiums, employer benefit costs and self-employment.\n\nAn agency pay schedule may separate grade, step and locality. Forecast coverage can add a schedule or duty premium where the agreement provides it. Statistical roles can offer regular salary, grant-funded appointments or an incentive linked to project, business or research milestones. Compare an employer's written base, payment for expected coverage and the amount that changes with performance or funding. A bonus tied to team outcomes is different from a published step increase.\n\nUse your next five years as the comparison period. Itemize required academic credits, net tuition after aid and what you can earn in a paid internship, assistantship or related entry job. Track loan proceeds separately from earnings and include interest and repayment. A paid weather-support role could reduce the gap before a forecast position. A funded statistics program changes the cost of graduate study relative to a self-funded degree. Convert offers in the same area to a comparable grade and paid work year before adding coverage premiums, retirement contributions, equipment and relocation.",
+    "certs": [
+      {
+        "name": "Federal Meteorology 1340",
+        "officialScope": "OPM specifies the federal meteorology series subject preparation in atmospheric science and supporting coursework.",
+        "workplaceBoundary": "Series eligibility and an actual operational assignment are different decisions. The posting and forecast office define selection and release responsibilities.",
+        "verificationTips": "Compare transcripts to OPM's credit and topic requirements. Ask the agency recruiter to explain what course evidence it requests.",
+        "officialLinks": [
+          {
+            "label": "OPM Meteorology 1340",
+            "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1300/meteorology-series-1340/",
+            "note": "Federal series subject and credit requirements."
+          }
+        ]
+      },
+      {
+        "name": "Federal Statistics 1530",
+        "officialScope": "OPM identifies the federal statistics series' basic degree or combination requirements and statistics coursework.",
+        "workplaceBoundary": "The personnel standard screens federal positions in the series. Employers can add role-specific skills and seniority.",
+        "verificationTips": "Keep syllabi and transcripts for classes with ambiguous names. Check the advertised series and skill requirements rather than assuming every analyst vacancy is 1530.",
+        "officialLinks": [
+          {
+            "label": "OPM Statistics 1530",
+            "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1500/statistics-series-1530/",
+            "note": "Federal basic qualifications and statistics coursework."
+          }
+        ]
+      },
+      {
+        "name": "State research and statistical classifications",
+        "officialScope": "California's research data ladder distinguishes reviewed assignments from methodological leadership, and New York's Statistician Trainee has specified course and experience routes.",
+        "workplaceBoundary": "These are named examples of public employers separating entry and advanced work. Neither establishes a universal credential for all statistical jobs.",
+        "verificationTips": "Use the posting, class specification and duty statement. Check whether you would execute a design or choose it.",
+        "officialLinks": [
+          {
+            "label": "California CalHR Research Data series guide",
+            "href": "https://www.calhr.ca.gov/wp-content/uploads/sites/361/2025/06/research-data-series-allocation-guide.pdf#page=3",
+            "note": "Research Data Series Allocation Guidelines, PDF page 3. Compare the typical complexity, independence and method responsibility of state roles."
+          },
+          {
+            "label": "New York Civil Service Statistician Trainee 1",
+            "href": "https://www.cs.ny.gov/pco/pco-title-details/title-info.cfm?jobcode=0705201&type=Select",
+            "note": "Minimum qualification routes and grade for the specified state title."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Read the offer against the actual job",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Shift obligation",
+        "question": "Which shifts, on-call periods and partner briefings are included in the base, and what is separately stated in the offer?"
+      },
+      {
+        "label": "Method authority",
+        "question": "At this level do I choose the verification criteria, or run established reports under review?"
+      },
+      {
+        "label": "Year-two evidence",
+        "question": "When candidates progress from this grade, what work sample shows readiness for greater responsibility?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Work sample or working agreement?",
+    "summary": "Test the event definition and the schedule separately. You can be excited by a forecast assessment while preferring slower research cycles to shifts where a phone call interrupts the analysis.",
+    "skillsHeading": "Methods to practice",
+    "conditionsHeading": "Conditions to verify",
+    "crossTrackNote": "Keep both answers. A strong statistics portfolio does not settle whether a job gives you protected time to do careful work.",
+    "offlinePrintHint": "Attach the date, reviewer and open question to any printout of your work example.",
+    "skillsOptions": [
+      {
+        "id": "skills-1",
+        "track": "roleA",
+        "label": "Translate a forecast probability",
+        "summary": "Write an event definition and valid period next to your explanation. Keep the original probability in the handoff rather than rounding it into certainty.",
+        "interviewQuestions": [
+          "Who reviews a junior forecaster's partner briefings?"
+        ]
+      },
+      {
+        "id": "skills-2",
+        "track": "roleA",
+        "label": "Read a model with an observation nearby",
+        "summary": "Pair a surface or radar observation with a model field and explain a mismatch without inventing an observation.",
+        "interviewQuestions": [
+          "What observation sources will I have for local verification?"
+        ]
+      },
+      {
+        "id": "skills-3",
+        "track": "roleB",
+        "label": "Construct a paired verification file",
+        "summary": "Use issue time, forecast lead, place and threshold to align predictions with a complete set of observed outcomes.",
+        "interviewQuestions": [
+          "Who chooses the source of verifying observations and the missing-data rule?"
+        ]
+      },
+      {
+        "id": "skills-4",
+        "track": "roleB",
+        "label": "Explain calibration in plain language",
+        "summary": "Show what it would mean if forecasts issued near a stated probability systematically corresponded to another event frequency in an adequate sample.",
+        "interviewQuestions": [
+          "How does the team review calibration plots with sparse bins?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "conditions-1",
+        "track": "roleA",
+        "label": "Pressure from the clock",
+        "summary": "Forecast offices can maintain service when other staff have left for the day. Schedule fit matters even when the analysis itself feels absorbing.",
+        "interviewQuestions": [
+          "How far ahead is the operations rota posted?"
+        ]
+      },
+      {
+        "id": "conditions-2",
+        "track": "roleB",
+        "label": "Long review cycles",
+        "summary": "A rigorous result may be delayed by bad joins or ambiguity in the original design. Significant work can happen before the client sees a chart.",
+        "interviewQuestions": [
+          "When can analysts raise design flaws before a deadline?"
+        ]
+      },
+      {
+        "id": "conditions-3",
+        "track": "roleB",
+        "label": "Scope of responsibility",
+        "summary": "If the post includes regular stakeholder reviews, you may need to describe why attractive evidence doesn't answer the original question.",
+        "interviewQuestions": [
+          "Who arbitrates when a sponsor asks to widen a report's conclusion?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What work would I deliver in the first quarter?"
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with two rain forecasts",
+    "summary": "Choose one track and use the paper card. The probability sources explain real product and scoring concepts. These three cases and the approval roles are supplied for practice, and the numbers do not represent an actual forecast service.",
+    "publicLinksHeading": "Public originals: ",
+    "publicLinks": [
+      {
+        "label": "NWS Melbourne probabilistic decision support",
+        "href": "https://www.weather.gov/mlb/probabilistic",
+        "note": "Examples of forecast thresholds and the National Blend of Models."
+      },
+      {
+        "label": "MET verification measures appendix",
+        "href": "https://metplus.readthedocs.io/projects/met/en/main_v12.0/Users_Guide/appendixC.html",
+        "note": "Probabilistic verification definitions and Brier score."
+      }
+    ],
+    "showPublicLinkNotes": false,
+    "collapseAnswersInitially": true,
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "The event is measurable rain at Park Station during the six hours ending at 18:00 local time on the stated day. For each method, these are the probabilities as issued at 12:00 local time. Tuesday: X 0.75, Y 0.50, rain observed. Wednesday: X 0.25, Y 0.50, no rain. Thursday: X 0.80, Y 0.20, outcome unavailable. The Brier score here is the mean of squared differences between the probability and a binary outcome, 1 for rain and 0 for no rain. Omit an unavailable outcome for both methods. Score lower is better on the sample.\n\nThe duty forecaster approves outgoing weather notes, the statistical lead accepts a verification memo, and the forecast supervisor controls changes to the operational method.",
+    "taskA": {
+      "title": "Write the noon handoff",
+      "instruction": "Treat Thursday as a current briefing. State the event and time window and convey what X and Y say, including who can release a note. Add what the small set can and cannot settle about changing methods."
+    },
+    "taskB": {
+      "title": "Write the verification memo",
+      "instruction": "List matched and omitted cases. Compute the two scores, name the method favored on this set and identify who accepts the memo and who can change the operating forecast."
+    },
+    "rubricTitle": "Four checks for each track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Choose one track and meet both common checks plus the checks for your selected track.",
+    "rubricItems": [
+      "Common: Preserve the shared site and six-hour event window.",
+      "Common: Treat Thursday as unavailable for verification and keep any method change with the forecast supervisor.",
+      "Track A: Translate the two noon probabilities without presenting either as an observed outcome.",
+      "Track A: Identify the duty forecaster as the note's approval role.",
+      "Track B: Use the same matched cases in both denominators and calculate both Brier scores correctly.",
+      "Track B: Label the result limited and give the memo to the statistical lead."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Thursday’s 12:00 local-time forecasts apply to measurable rain at Park Station during the six hours ending at 18:00 local time. X gives 80 percent and Y gives 20 percent. This is one shared six-hour event with two different estimates, and Thursday has no observed outcome in the file. The duty forecaster approves the outgoing weather note. Tuesday and Wednesday alone are too few cases to justify a general performance claim. Any decision about switching the operational method belongs to the forecast supervisor.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "For measurable rain at Park Station during the six hours ending at 18:00 local time, pair both forecasts with the observed outcomes for Tuesday and Wednesday. Thursday has no observation and is omitted for both methods. X scores (0.0625 + 0.0625) / 2 = 0.0625. Y scores (0.25 + 0.25) / 2 = 0.25. X is better on this two-case sample only. The statistical lead reviews the verification memo with the missing case documented. The forecast supervisor retains authority over a change in the operating method."
+  },
+  "tools": {
+    "title": "Decide what evidence to pursue next",
+    "summary": "Compare the core profiles for course and work details. Then pick a tool only if a question remains about interest, work conditions, another occupation or your follow-up.",
+    "cards": [
+      {
+        "id": "holland-60",
+        "badge": "Interest",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland 60",
+        "description": "See how your interests cluster across investigative, practical and structured activities.",
+        "purposeHint": "Try this if you enjoy both theory and applications and need a wider set of directions.",
+        "ctaLabel": "Take the interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-94",
+        "badge": "Work style",
+        "meta": "Career exploration",
+        "tone": "accent",
+        "title": "Career Test 94",
+        "description": "Explore when you want to work under short deadlines versus slower analytic review.",
+        "purposeHint": "Turn the work style output into one question about shifts or protected analysis time.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "roleA",
+        "title": "Compare two careers",
+        "description": "Build another pair around forecasting or another quantitative occupation.",
+        "purposeHint": "Use this when the real choice is between statistics and a third field.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan next steps",
+        "meta": "Career exploration",
+        "tone": "roleB",
+        "title": "Career interest worksheet",
+        "description": "Keep a list of transcript gaps, interview questions and portfolio pieces you can show.",
+        "purposeHint": "Record the first artifact you would use to demonstrate fit.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the two profiles and compare entry evidence",
+    "profileLinks": [
+      {
+        "label": "Atmospheric and Space Scientists career profile",
+        "href": "/en/career/jobs/atmospheric-and-space-scientists"
+      },
+      {
+        "label": "Statisticians career profile",
+        "href": "/en/career/jobs/statisticians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "Do I have to give up weather to become a statistician?",
+      "answer": "No. Forecast verification, environmental measurements and applied climate work can use statistical methods directly. Look for a position where your primary delivery is the reliability or interpretation of results. A position whose core obligation is issuing operational forecasts may need qualifications in atmospheric science even when statistics occupy a large part of the technical work."
+    },
+    {
+      "id": "faq-2",
+      "question": "What should I compare if both jobs quote annual salaries?",
+      "answer": "Start with role-specific pay for the work year. List base, fixed schedule payments and variable items such as outcome awards. To judge the grade or raise potential, check where independent forecast calls and design ownership enter performance review. Avoid positions where you are hired to verify results but only move numbers into slides, or hired for weather but never see the forecast review process. Convert both written offers to the same city, schedule and career level, then price unpaid training time or changes in benefit costs separately."
+    },
+    {
+      "id": "faq-3",
+      "question": "Can one good score establish that a method is more reliable?",
+      "answer": "Only in a narrow sense. The Brier score describes overall probability error on the cases used, and a well-supported reliability diagram shows how observed event frequency aligns with probability bins. Neither gives a universal ranking independent of lead time, event, geography and sample. Retain those details and observe whether the comparison survives changed sample assumptions."
+    },
+    {
+      "id": "faq-4",
+      "question": "What can software automate in 2026?",
+      "answer": "A verification package can join forecast and observed cases when keys are defined, tally missing rows and compute scores. Forecast systems can display a revised probability map. A statistician still needs to define and review the comparison, and a forecaster still checks the meteorological context and follows the release process. An automatic refresh cannot resolve a missing outcome or determine what a client should do."
+    },
+    {
+      "id": "faq-5",
+      "question": "Should I get a graduate degree before entering either route?",
+      "answer": "Start with the duties and course requirements in target jobs. Federal series requirements and individual academic appointments are different gates. A forecasting position can care about specific atmospheric coursework, while a statistical research role may ask for graduate methods and computing. A paid assistant or trainee route can expose which work sample you need before you incur more tuition."
+    },
+    {
+      "id": "faq-6",
+      "question": "Which signal helps tell a methods job from a reporting job?",
+      "answer": "Ask who chose the population, prediction window and missing-data rule in a recent analysis. A methods role can own or revise those decisions and document the reason. Reporting work may still be valuable, but filling an established dashboard will offer less evidence that you can design a study or a verification plan."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work-sources",
+      "title": "Work, qualifications and practice materials",
+      "links": [
+        {
+          "label": "OPM Meteorology 1340",
+          "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1300/meteorology-series-1340/",
+          "note": "Federal series subject and credit requirements."
+        },
+        {
+          "label": "OPM Statistics 1530",
+          "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1500/statistics-series-1530/",
+          "note": "Federal basic qualifications and statistics coursework."
+        },
+        {
+          "label": "NWS Melbourne probabilistic decision support",
+          "href": "https://www.weather.gov/mlb/probabilistic",
+          "note": "Examples of forecast thresholds and the National Blend of Models."
+        },
+        {
+          "label": "NOAA technical attachment on the Brier score",
+          "href": "https://repository.library.noaa.gov/view/noaa/33800/noaa_33800_DS1.pdf#page=1",
+          "note": "Binary forecast verification examples and score range."
+        },
+        {
+          "label": "MET verification measures appendix",
+          "href": "https://metplus.readthedocs.io/projects/met/en/main_v12.0/Users_Guide/appendixC.html",
+          "note": "Probabilistic verification definitions and Brier score."
+        },
+        {
+          "label": "California CalHR Research Data series guide",
+          "href": "https://www.calhr.ca.gov/wp-content/uploads/sites/361/2025/06/research-data-series-allocation-guide.pdf#page=3",
+          "note": "Research Data Series Allocation Guidelines, PDF page 3. Compare the typical complexity, independence and method responsibility of state roles."
+        },
+        {
+          "label": "New York Civil Service Statistician Trainee 1",
+          "href": "https://www.cs.ny.gov/pco/pco-title-details/title-info.cfm?jobcode=0705201&type=Select",
+          "note": "Minimum qualification routes and grade for the specified state title."
+        },
+        {
+          "label": "NOAA careers in meteorology",
+          "href": "https://www.noaa.gov/careers/meteorology",
+          "note": "Operational and applied meteorology examples."
+        },
+        {
+          "label": "NOAA surface analysis archive",
+          "href": "https://www.wpc.ncep.noaa.gov/archives/web_pages/sfc/sfc_archive.php",
+          "note": "Archived WPC maps."
+        },
+        {
+          "label": "NWS New York forecast office AWIPS overview",
+          "href": "https://www.weather.gov/okx/Tour_AWIPS",
+          "note": "Operational processing and display workflow example."
+        }
+      ]
+    },
+    {
+      "id": "wage-sources",
+      "title": "Occupation and compensation data",
+      "links": [
+        {
+          "label": "U.S. Department of Labor O*NET: Atmospheric and Space Scientists",
+          "href": "https://www.onetonline.org/link/summary/19-2021.00",
+          "note": "Reported job duties, titles and work context."
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Atmospheric and Space Scientists, national",
+          "href": "https://www.onetonline.org/link/localwages/19-2021.00",
+          "note": "United States row, annual wage percentiles. See salary section for scope."
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Atmospheric and Space Scientists, CA",
+          "href": "https://www.onetonline.org/link/localwages/19-2021.00?st=CA",
+          "note": "Annual wages or Hourly wages table > California; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Atmospheric and Space Scientists, NY",
+          "href": "https://www.onetonline.org/link/localwages/19-2021.00?st=NY",
+          "note": "Annual wages or Hourly wages table > New York; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "U.S. Department of Labor O*NET: Statisticians",
+          "href": "https://www.onetonline.org/link/summary/15-2041.00",
+          "note": "Reported job duties, titles and work context."
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Statisticians, national",
+          "href": "https://www.onetonline.org/link/localwages/15-2041.00",
+          "note": "United States row, annual wage percentiles. See salary section for scope."
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Statisticians, CA",
+          "href": "https://www.onetonline.org/link/localwages/15-2041.00?st=CA",
+          "note": "Annual wages or Hourly wages table > California; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Statisticians, NY",
+          "href": "https://www.onetonline.org/link/localwages/15-2041.00?st=NY",
+          "note": "Annual wages or Hourly wages table > New York; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Wage components, worker coverage and annual calculation."
+        },
+        {
+          "label": "BLS guide to wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Published percentile definitions."
+        },
+        {
+          "label": "Federal Student Aid: evaluating financial aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net cost and grant versus loan comparisons."
+        },
+        {
+          "label": "Federal overtime statute, 29 U.S.C. 207",
+          "href": "https://uscode.house.gov/us/usc/119-120/t29/s207/",
+          "note": "Federal regular-rate and overtime framework for covered workers."
+        },
+        {
+          "label": "BLS May 2025 wage release archive",
+          "href": "https://www.bls.gov/news.release/archives/ocwage_05152026.pdf",
+          "note": "National survey release and selected detailed occupation rows."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Make a forecast brief or an evaluation packet",
+    "summary": "Use publicly readable NWS and MET documentation. Keep inputs separate from the original product and label any scored reconstruction as practice.",
+    "tracks": [
+      {
+        "id": "weeks_a",
+        "title": "Forecast evidence portfolio",
+        "badge": "Atmospheric scientist",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read a public forecast discussion and draft a timing diagram that ties valid periods to three decisions with different lead times. Mark which decision would be made before the observations arrive."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use NOAA surface-analysis maps from two times to brief the evolution of a front. The map issue and valid times should be visible in the written notes, and another reader should be able to find them."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Review the NWS probabilistic decision-support examples and create two short briefings for different audiences from one example. Leave the event definition unchanged and vary the decision context."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create an archived forecast package with a release log, observation record and discussion excerpt. Have a reviewer find the issued version and verify the valid period from the packet."
+          }
+        ]
+      },
+      {
+        "id": "weeks_b",
+        "title": "Statistical evidence portfolio",
+        "badge": "Statistician",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the MET glossary and write a one-page comparison of a binary event Brier score and a threshold-based categorical score, with one reproducible numerical example of each."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use a public survey codebook to define a population, an outcome and exclusions. Give a reviewer the exact fields needed to test the denominator without relying on your interpretation."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a practice reliability diagram from published quantile or probability examples and a labeled simulated outcome file. Report counts and show one case where a sparse bin cannot carry a conclusion."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a scorecard for a supervisor using a transparent matched evaluation and an alternative missing-data rule. Make the reviewer able to reproduce both sample sizes and see what changes."
+          }
+        ]
+      }
+    ]
+  }
+}

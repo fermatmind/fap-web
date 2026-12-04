@@ -1,0 +1,586 @@
+{
+  "pairId": "concierges-vs-travel-guides",
+  "locale": "en",
+  "title": "Concierges vs. Travel Guides: Coordinate a Guest's Stay or Lead a Trip?",
+  "shortTitle": "Concierges vs. Travel Guides",
+  "description": "Compare guest-service coordination and travel guiding through real tasks, U.S. pay, working conditions, and a paper-only exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A visitor wants to know where to stay and eat; a group wants someone to explain the place they are visiting. Would you rather resolve the guest's individual request or organize and communicate a shared travel experience? A concierge connects guests with information and services. A travel guide plans, accompanies, or explains parts of an itinerary for travelers. The same visitor may need both, but a recommendation, a confirmed reservation, and permission to lead a tour are three different things.",
+    "roleA": {
+      "badgeTitle": "Concierges",
+      "riasecLabel": "Holland SEC",
+      "aliases": "Concierge; guest services concierge",
+      "keywords": "Guest request, lodging, dining, reservations, service directory"
+    },
+    "roleB": {
+      "badgeTitle": "Travel Guides",
+      "riasecLabel": "Holland SEC",
+      "aliases": "Travel guide; tour guide",
+      "keywords": "Itinerary, group, tour route, visitor information, schedule"
+    },
+    "interviewBoundaryTitle": "Questions that reveal the actual assignment",
+    "interviewBoundaryQuestions": [
+      "For the concierge position, which requests can I resolve directly, and which bookings or promises require another person's approval?",
+      "For the guide position, who creates the itinerary, what information must I explain, and who decides whether a route or activity can proceed?"
+    ],
+    "riasecBoundaryNote": "The Holland labels use the three highest values in FermatMind's interest vectors; the separate interest shorthand for each occupation is SEC. Interest is not a measure of demonstrated ability, a license, or a guarantee of job fit."
+  },
+  "topology": {
+    "title": "One visitor, two different kinds of help",
+    "summary": "A traveler may need both a practical answer and a clear explanation of a group experience. The precise handoff and approval authority belong to the actual organizations involved.",
+    "ariaLabel": "Three concierge steps, shared visitor information, and three travel-guide steps",
+    "leftZoneTitle": "Concierge: the guest request",
+    "leftSteps": [
+      {
+        "title": "Understand the request",
+        "detail": "Identify what the guest wants, when they need it, and which details remain missing. A request for lodging and dining information is not itself an order or an authorization to purchase anything."
+      },
+      {
+        "title": "Check and prepare options",
+        "detail": "Use available service information to prepare a concise response. Distinguish an advertised facility from a confirmed opening time or available room, and identify a question that needs a current answer."
+      },
+      {
+        "title": "Hand over the response",
+        "detail": "Record the recommendation and any unresolved details for the person responsible for review. In a real workplace, whether the concierge can make or change a reservation depends on their actual authority."
+      }
+    ],
+    "centerZoneTitle": "Shared visitor information",
+    "upperBridge": {
+      "title": "The same public place",
+      "line1": "The National Park Service describes lodging and dining at Bryce Canyon Lodge.",
+      "line2": "A visitor can use the same published information to frame a stay and a group briefing."
+    },
+    "lowerBridge": {
+      "title": "Keep unknowns visible",
+      "line1": "Actual availability, operating hours, permissions, and the visitor's final choices are not supplied.",
+      "line2": "In the simulated paper handoff, a reviewer returns or approves the combined response; a coordinator sends it only after approval."
+    },
+    "rightZoneTitle": "Travel guide: the group experience",
+    "rightSteps": [
+      {
+        "title": "Understand the itinerary",
+        "detail": "Identify the group, the information to communicate, and the order of activities. A published description of a lodge is a source for a briefing, not proof that a particular group has a booking."
+      },
+      {
+        "title": "Prepare the explanation",
+        "detail": "Turn relevant public information into a short briefing the group can follow. Separate facts in the source from details that still require verification, such as actual timing or access."
+      },
+      {
+        "title": "Submit the group note",
+        "detail": "Carry forward the guest-service note and add a guide-facing explanation for review. Leading an actual group, selecting a route, or changing an activity requires the relevant organization's real instructions and permission."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences that can change your choice",
+    "summary": "Start with the deliverable, tools, environment, and entry route. Expand four more rows covering decisions, employers, handoffs, and trade-offs.",
+    "roleAColumn": "Concierge",
+    "roleBColumn": "Travel guide",
+    "expandButtonLabel": "Show four more differences",
+    "collapseButtonLabel": "Hide four differences",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core deliverable",
+        "roleA": "A useful response to an individual guest request: for example, a set of lodging or dining options, directions, or a service referral. A recommendation becomes a reservation only when an authorized person has actually confirmed one.",
+        "roleB": "A group-facing itinerary, explanation, or guided experience that connects the travelers with places and activities. A written briefing can prepare a guide, but it does not itself establish access, availability, or permission to lead a group.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Front-line tools and materials",
+        "roleA": "Guest request records, service directories, maps, reservation information, and communications tools help organize answers. The specific systems and permissions belong to the employer; a public listing alone does not reveal live inventory.",
+        "roleB": "An itinerary, visitor information, maps, schedules, and a group briefing are working materials. A guide needs to distinguish a published description from a current operating notice and know who can change the plan.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Environment and real costs",
+        "roleA": "Guest-facing work can involve a desk or lobby, interruptions, multiple requests, and emotionally demanding conversations. Ask about standing, breaks, late shifts, guest escalation, and how the team handles an unavailable service.",
+        "roleB": "A guide may work with a group away from a desk, speak for extended periods, travel between locations, or face weather and walking demands. Ask about the actual route, transport, pace, breaks, and contingency support.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and entry",
+        "roleA": "Investigate employer training in local information, service communication, and the reservation systems actually used. A degree should not be assumed to be a universal requirement; compare paid training, supervision, and the first assigned tasks.",
+        "roleB": "Investigate how an employer trains guides on interpretation, group communication, itineraries, and the places served. Relevant subject knowledge can help, but a course certificate does not automatically establish access rights or permission to lead a particular activity.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Decisions and approval",
+        "roleA": "The role can involve arranging services or providing information, but a title does not tell you who can promise a refund, commit funds, access a guest account, or confirm a third-party booking. Ask for the actual delegation.",
+        "roleB": "A guide may provide information and accompany travelers, but the title alone does not establish authority to change a vendor booking, override a site restriction, or approve a safety decision. Ask who owns the itinerary and escalation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and changing demand",
+        "roleA": "Explore lodging, visitor-service, and other guest-facing settings. A property's operating calendar and guest mix affect its staffing questions; one example cannot establish a national pattern or guarantee year-round hours.",
+        "roleB": "Explore tour operators and organizations offering guided travel or visitor experiences. Ask whether work is scheduled by trip, season, location, or another arrangement, and how cancellations affect paid time.",
+        "defaultVisible": false
+      },
+      {
+        "id": "handoff",
+        "dimension": "Information that travels",
+        "roleA": "The useful handoff identifies the guest's request, supported options, unresolved questions, and any action already confirmed. Avoid passing an assumption about availability as if it were a completed booking.",
+        "roleB": "The useful handoff translates relevant facts into an understandable group briefing and records missing schedule or access information. Avoid presenting a paper itinerary as a current route authorization.",
+        "defaultVisible": false
+      },
+      {
+        "id": "tradeoff",
+        "dimension": "A reason you might say no",
+        "roleA": "If a steady stream of individual requests, complaints, and interruptions would drain you, even an appealing hospitality setting may not fit. Ask who takes difficult escalations and what support exists during busy shifts.",
+        "roleB": "If speaking to groups, traveling with a fixed schedule, or handling outdoor and physical demands feels exhausting, guiding may not fit. Ask how long assignments last and what happens when conditions change.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A lodging request and a weather-sensitive group plan",
+    "summary": "A simulated group asks about Bryce Canyon Lodge and hopes to attend a ranger program. The weather message, participants, reviewer, coordinator, and handoff are simulated.",
+    "triggerLabel": "Public sources and simulated request: ",
+    "triggerBody": "The group of six wants lodging and a summer ranger program. NPS describes 114 rooms, including lodge suites, motel rooms, and cabins; it recommends lodging reservations and lists breakfast, lunch, and dinner. NPS says ranger programs are canceled during inclement weather and that summer cancellations are typically due to thunderstorms when lightning is within 10 miles of the park. A simulated message reports lightning eight miles away. Actual conditions, program status, dates, availability, itinerary, access, and permissions are unknown.",
+    "triggerCaveat": "The lodging reservation recommendation does not establish a restaurant reservation policy. The simulated report is not an actual observation or a decision by NPS.",
+    "rows": [
+      {
+        "stage": "A: guest-service note",
+        "roleLabel": "Concierge",
+        "tone": "roleA",
+        "verifiedFacts": "The NPS lodge description identifies 114 rooms, lodging categories, and three meals.",
+        "openGaps": "The group's date, room availability, dining hours, and actual booking authority are unknown.",
+        "actionAndApproval": "A asks for the date and availability, prepares a lodging note, and passes the program request and simulated weather message to B without booking or promising service."
+      },
+      {
+        "stage": "B: group briefing",
+        "roleLabel": "Travel guide",
+        "tone": "roleB",
+        "verifiedFacts": "NPS describes weather-related ranger program cancellations and a typical summer lightning condition; the eight-mile report is an exercise input.",
+        "openGaps": "Actual weather, program status, itinerary, access, and authority are unknown.",
+        "actionAndApproval": "B retains A's lodging note, leaves the program unconfirmed, identifies program status and access for verification, and submits the combined paper briefing for review without canceling a program or leading a group."
+      },
+      {
+        "stage": "Review and issue",
+        "roleLabel": "Simulated reviewer and coordinator",
+        "tone": "neutral",
+        "verifiedFacts": "The notes distinguish the public descriptions from the simulated report and keep the lodging recommendation separate from dining.",
+        "openGaps": "No actual weather, live availability, program decision, itinerary approval, or organizational authority has been established.",
+        "actionAndApproval": "The reviewer returns the response for correction and re-review or approves it. After reviewer approval, the coordinator separately approves before sending."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When is the paper handoff ready to send?",
+    "recoveryAcceptanceCriteria": "The notes accurately present lodging and dining, leave the program unconfirmed, distinguish the simulated weather report from actual conditions, identify the outstanding checks, and record both simulated reviewer and coordinator approval before sending.",
+    "defenseLayerNote": "This is a paper exercise. Do not contact the property, make a booking, use real personal information, lead a group, or carry out a route."
+  },
+  "payAndCerts": {
+    "title": "Pay, first-five-year cash flow, and entry boundaries",
+    "summary": "Compare the national wage distributions first, then translate actual offers into the same hours and cost basis. Business registration and an individual's permission to perform a particular assignment are separate questions.",
+    "salaryHeading": "Read the distributions before comparing offers",
+    "salaryBody": "In 2025 U.S. BLS wage data reported by O*NET, the concierge median was slightly higher, but the guide distribution extended higher at the 75th and 90th percentiles: the distributions overlap substantially. At the 10th, 25th, 50th, 75th, and 90th percentiles, concierges earned $31,620, $35,660, $38,950, $47,350, and $57,570 annually; tour and travel guides earned $28,520, $32,910, $38,120, $47,700, and $60,930. These are same-year, national occupational employee estimates, not starting salaries or individual forecasts. OEWS measures employee straight-time gross pay and excludes self-employed workers, overtime premium pay, shift differentials, and the employer cost of benefits. The annual estimates are not proof of year-round employment for a particular worker.\n\nCompare hourly and annual figures separately. The reported median hourly wage is $18.73 for concierges and $18.33 for tour and travel guides; the corresponding annual medians are the figures above. Pay arrangements may include a base hourly wage or salary and, where an offer provides them, tips, commissions, bonuses, travel-related allowances, or other additions. Their availability and treatment depend on the actual position and agreement; do not assume a benefit or tip amount from a title. A guide's paid trip time, preparation, travel between assignments, or cancellation terms can change the practical comparison; a concierge's schedule, paid training, and shift coverage can do the same.\n\nFor each of the first five years, multiply paid hours by the offered hourly rate for hourly work; for a salaried offer, adjust the annual salary for the actual paid period rather than multiplying it by hours. Separately add documented extras without double-counting and subtract tuition, equipment, commuting, and other route-specific costs. Include unpaid training and any periods without assigned hours; record borrowing costs and treat future raises as assumptions. For example, a paid employer-training route and a course requiring tuition plus unpaid study can produce different first-year cash flow even if their later hourly offers match. Compare the five-year totals under stated assumptions, not by multiplying a national median by five. Recalculate with a lower-hours scenario before relying on the result.",
+    "certs": [
+      {
+        "name": "Employer training and permission to guide",
+        "officialScope": "O*NET describes occupational tasks for concierges and tour and travel guides. It does not establish one universal national personal license for either job title.",
+        "workplaceBoundary": "A training certificate, a job offer, permission to use an employer's booking system, and permission to lead a specific activity are different things. Site, activity, employer, and local rules may introduce additional requirements.",
+        "verificationTips": "Ask what training is paid, what is assessed, who reviews a beginner's work, and what the actual assignment permits. Check the venue and jurisdiction for the activity before making a legal assumption.",
+        "officialLinks": [
+          {
+            "label": "O*NET: Concierges",
+            "href": "https://www.onetonline.org/link/summary/39-6012.00"
+          },
+          {
+            "label": "O*NET: Tour and Travel Guides",
+            "href": "https://www.onetonline.org/link/summary/39-7012.00"
+          }
+        ]
+      },
+      {
+        "name": "California seller-of-travel registration",
+        "officialScope": "California's Attorney General describes registration for covered sellers of travel. The rule concerns covered travel-selling activities and must be read with its definitions and exceptions.",
+        "workplaceBoundary": "Do not turn business registration for a covered travel seller into a universal individual license for every concierge or guide. Whether a proposed operation sells covered travel services requires a fact-specific check.",
+        "verificationTips": "Identify who sells the service, where the business operates, and how customer payments are handled; consult the current state materials for the actual business model.",
+        "officialLinks": [
+          {
+            "label": "California Attorney General: Seller of Travel",
+            "href": "https://oag.ca.gov/travel"
+          }
+        ]
+      },
+      {
+        "name": "Washington seller-of-travel registration",
+        "officialScope": "Washington law addresses registration before acting as a seller of travel. It also provides an exemption from separate registration for an employee, independent contractor, or outside agent when the specified conditions involving the registered seller and processing of funds are met.",
+        "workplaceBoundary": "This is a travel-selling rule with stated conditions, not a blanket personal guide credential. A title alone does not show that an individual or business qualifies for an exemption.",
+        "verificationTips": "Read the current statute and identify the contracting entity, the name under which sales are made, and how customer funds are collected and processed.",
+        "officialLinks": [
+          {
+            "label": "Washington Legislature: seller-of-travel registration",
+            "href": "https://apps.leg.wa.gov/rcw/default.aspx?cite=19.138.100"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare two opportunities on the same basis",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid time",
+        "question": "What are the base rate, expected paid hours, paid preparation, travel between assignments, and cancellation terms?"
+      },
+      {
+        "label": "Variable pay",
+        "question": "Are tips, bonuses, commissions, or allowances offered, and how are they allocated and documented?"
+      },
+      {
+        "label": "Core work",
+        "question": "Will a beginner handle guest-service decisions or guide briefings with feedback, or only peripheral administrative tasks?"
+      },
+      {
+        "label": "Progression",
+        "question": "Which skills, responsibilities, or credentials affect the employer's pay review, and when is it conducted?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate your preferred tasks from your working conditions",
+    "summary": "Use these lists independently to prepare questions. They are not a combined score or a qualification test.",
+    "skillsHeading": "Activities to explore",
+    "skillsOptions": [
+      {
+        "id": "request",
+        "track": "roleA",
+        "label": "Clarifying an individual request",
+        "summary": "You want to turn a guest's incomplete question into a useful, accurately bounded response.",
+        "interviewQuestions": [
+          "How does a new concierge document a request and escalate an answer they cannot verify?"
+        ]
+      },
+      {
+        "id": "service",
+        "track": "roleA",
+        "label": "Coordinating services",
+        "summary": "You are interested in checking lodging, dining, or transport information while distinguishing a recommendation from a confirmed booking.",
+        "interviewQuestions": [
+          "Which reservations can this role make, and who approves exceptions or spending?"
+        ]
+      },
+      {
+        "id": "briefing",
+        "track": "roleB",
+        "label": "Explaining a place to a group",
+        "summary": "You enjoy turning sourced information into a short explanation that travelers can understand.",
+        "interviewQuestions": [
+          "How are new guides trained and given feedback on a briefing?"
+        ]
+      },
+      {
+        "id": "itinerary",
+        "track": "roleB",
+        "label": "Following an itinerary",
+        "summary": "You want to connect group information, timing, and place-specific instructions without inventing missing details.",
+        "interviewQuestions": [
+          "Who owns the itinerary and decides what happens when an activity changes?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "hours",
+        "label": "Schedule and paid hours",
+        "summary": "The number and timing of paid hours can matter as much as the advertised rate.",
+        "interviewQuestions": [
+          "How are shifts or trips assigned, and are preparation and travel time paid?"
+        ]
+      },
+      {
+        "id": "physical",
+        "label": "Physical demands",
+        "summary": "A lobby assignment and a traveling group can involve different standing, walking, voice, and weather demands.",
+        "interviewQuestions": [
+          "What are the actual walking distances, standing periods, breaks, and transport arrangements?"
+        ]
+      },
+      {
+        "id": "support",
+        "label": "Support during a problem",
+        "summary": "The person responsible for an escalation matters when a guest is unhappy or a planned activity cannot proceed.",
+        "interviewQuestions": [
+          "Who is available to help, and what decisions may I make without approval?"
+        ]
+      },
+      {
+        "id": "income",
+        "label": "Income variability",
+        "summary": "Scheduled hours, seasonal work, cancellations, and variable pay should be examined in the actual offer.",
+        "interviewQuestions": [
+          "How are cancellations, low-demand periods, and any variable pay handled?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does a successful first month look like, and who provides feedback?",
+      "Which decisions can this role make directly, and which require approval?"
+    ],
+    "crossTrackNote": "Both paths use communication and accurate information. Enjoying hospitality or travel does not by itself establish skill, physical fit, or authority.",
+    "offlinePrintHint": "Save or print the questions that matter to you and record the answers beside each opportunity."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: a guest request and a weather decision",
+    "summary": "Choose a track and prepare a paper handoff. All people and weather reports are simulated. Do not contact, book or lead a route.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Shared facts and simulated request: ",
+    "factSummary": "NPS describes 114 rooms at Bryce Canyon Lodge and nearby motel structures, including suites, motel rooms and cabins. It recommends lodging reservations and lists breakfast, lunch and dinner. NPS says ranger programs are canceled during inclement weather; summer cancellations are typically due to thunderstorms with lightning within 10 miles.\n\nA simulated group of six wants lodging and a summer ranger program. A paper message reports lightning eight miles away; actual conditions and program status are unknown. Dates, availability, access and authority are unknown. A sends a note to B, who adds a briefing. The reviewer returns both for correction or approves; after approval, the coordinator separately approves before sending.",
+    "publicLinks": [
+      {
+        "label": "National Park Service: Bryce Canyon Lodge",
+        "href": "https://www.nps.gov/places/000/bryce-canyon-lodge.htm",
+        "note": "The reservation recommendation concerns lodging, not dining."
+      },
+      {
+        "label": "National Park Service: Bryce Canyon Ranger Programs",
+        "href": "https://www.nps.gov/brca/planyourvisit/ranger-programs.htm",
+        "note": "The lightning report is simulated, not an observation."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: prepare a guest-service note",
+      "instruction": "Identify lodging and meal information, ask for the missing date and availability, and pass the group's program request and simulated weather message to B. Do not book or promise a service."
+    },
+    "taskB": {
+      "title": "Track B: prepare a group briefing",
+      "instruction": "Retain A’s note. Decide whether the program is confirmed, explain why and list checks needed before briefing. Submit both notes for review."
+    },
+    "rubricTitle": "Check your selected track",
+    "rubricHeading": "Paper checklist: four checks per track",
+    "rubricPassRule": "Include both common checks and both checks for the track you chose.",
+    "rubricItems": [
+      "Common: State the lodging and meal facts accurately, and keep the reservation recommendation limited to lodging.",
+      "Common: Treat actual conditions and authority as unknown. A reviewer may return the notes for correction and re-review; after reviewer approval, the coordinator separately approves before sending.",
+      "Track A: Ask for the missing date and availability without claiming a booking or guaranteed service.",
+      "Track A: Pass the program request and simulated eight-mile report to B.",
+      "Track B: Leave the program unconfirmed and connect the simulated report to the NPS weather description without claiming to cancel it.",
+      "Track B: Identify the program status and relevant access or itinerary details for verification, then submit both notes for review."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "NPS describes 114 rooms, including suites, motel rooms and cabins, recommends lodging reservations and lists breakfast, lunch and dinner. This does not establish restaurant reservation policy. Please provide dates; availability and meal hours are unknown. I pass the program request and simulated eight-mile report to B without booking. Actual conditions and authority are unknown. The reviewer may return the notes for correction and re-review; after reviewer approval, the coordinator separately approves before sending.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "I retain A’s note: NPS describes 114 rooms, including suites, motel rooms and cabins, recommends lodging reservations and lists three meals, without establishing restaurant reservation policy. The simulated eight-mile report falls within NPS’s typical summer cancellation distance, but actual conditions and authority are unknown. I leave the program unconfirmed; I cannot cancel it. Verify status, itinerary and access. The reviewer may return both notes for correction and re-review; after reviewer approval, the coordinator separately approves before sending."
+  },
+  "tools": {
+    "title": "Choose the next step for your question",
+    "summary": "Each tool serves a different purpose. You do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "Interest",
+        "tone": "roleA",
+        "title": "Explore work interests",
+        "description": "Use the Holland interest test if you are still deciding which activities you want to investigate.",
+        "purposeHint": "Start here when your direction is unclear.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Reflect",
+        "meta": "Work style",
+        "tone": "roleB",
+        "title": "Consider work style and conditions",
+        "description": "Use the career test when you want to reflect on work activities, working style, and conditions.",
+        "purposeHint": "Use this when your working conditions are the main question.",
+        "ctaLabel": "Explore work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two careers",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Place another two occupations side by side as your options change.",
+        "purposeHint": "Use this when you have another pair in mind.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Next action",
+        "tone": "roleB",
+        "title": "Record your questions",
+        "description": "Keep the questions and next actions you want to take to a career conversation.",
+        "purposeHint": "Use this before an interview or application.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Concierges",
+        "href": "/en/career/jobs/concierges"
+      },
+      {
+        "label": "Travel Guides",
+        "href": "/en/career/jobs/travel-guides"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the practical difference between a concierge and a travel guide?",
+      "answer": "A concierge focuses on responding to individual guest requests and coordinating information or services; a travel guide focuses on the information and experience delivered to travelers or a group. Both may use a map or itinerary, but the concierge's output can be a verified service recommendation while the guide's can be a group briefing. A real employer defines the exact responsibilities and handoffs."
+    },
+    {
+      "id": "pay",
+      "question": "Which role pays more, and what should I look for in an offer?",
+      "answer": "The 2025 national concierge median was slightly higher, while the guide 75th and 90th percentiles were higher; neither distribution predicts an individual offer. Break each offer into base pay, paid hours, and any documented tips, commissions, allowances, or bonuses. For progression, ask which additional duties, language or subject knowledge, and credentials the employer actually includes in pay reviews, and when reviews occur. Be wary of an opportunity advertised as guest-service or guide training if you cannot practice preparing a guest response or group briefing with feedback. Compare offers in the same local market and at a similar experience level, convert them to expected paid hours, and subtract travel, tuition, and equipment costs. Treat uncertain tips and future raises as separate scenarios."
+    },
+    {
+      "id": "degree",
+      "question": "Do I need a college degree to enter either field?",
+      "answer": "Do not assume that either title has a universal degree requirement. Read the actual job requirements and compare paid employer training with any course you are considering. For concierge work, ask how local service information and booking systems are taught; for guiding, ask how the employer teaches its subject, group communication, and itinerary. A course can build knowledge without conferring site access or workplace authority."
+    },
+    {
+      "id": "license",
+      "question": "Do all travel guides need the same U.S. license?",
+      "answer": "No nationwide individual license follows simply from the title in the sources on this page. California and Washington have rules for covered sellers of travel, but a travel-selling business rule is not a universal personal guide license. Identify the state, actual activities, employer, venue, and any specialized requirements before deciding which rules apply."
+    },
+    {
+      "id": "conditions",
+      "question": "Which role is less physically demanding?",
+      "answer": "The actual assignment matters more than the title. A concierge may spend substantial time on their feet and handle interruptions or difficult guest interactions; a guide's assignment can include walking, travel, prolonged speaking, or weather exposure. Ask about the specific shift or trip, breaks, accessibility, transport, and support before deciding whether the work fits your needs."
+    },
+    {
+      "id": "ai",
+      "question": "How can digital tools or AI affect these roles in 2026?",
+      "answer": "Where a workplace uses them, digital tools can help organize a request, draft routine text, or display itinerary information. A draft does not establish live availability, a reservation, an approved route, or permission to promise a service. A person must check the current source, interpret the guest or group situation, and follow the organization's actual approval process. The sources here do not establish a replacement percentage or an adoption rate for either occupation."
+    },
+    {
+      "id": "transition",
+      "question": "Can I move from concierge work into guiding?",
+      "answer": "Guest communication, accurate information handling, and awareness of visitor needs can give you useful experience to discuss. Guiding also requires learning the specific itinerary, group communication, site requirements, and employer procedures. Ask what paid training and supervised practice are offered; a concierge title alone does not authorize you to lead a particular tour."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-wages",
+      "title": "U.S. occupational tasks and employee wages",
+      "links": [
+        {
+          "label": "O*NET: Concierges",
+          "href": "https://www.onetonline.org/link/summary/39-6012.00",
+          "note": "Occupational task description for concierges."
+        },
+        {
+          "label": "O*NET: Tour and Travel Guides",
+          "href": "https://www.onetonline.org/link/summary/39-7012.00",
+          "note": "Occupational task description for tour and travel guides."
+        },
+        {
+          "label": "O*NET: Concierge wages",
+          "href": "https://www.onetonline.org/link/localwages/39-6012.00",
+          "note": "2025 national BLS occupational wage percentiles."
+        },
+        {
+          "label": "O*NET: Tour and Travel Guide wages",
+          "href": "https://www.onetonline.org/link/localwages/39-7012.00",
+          "note": "2025 national BLS occupational wage percentiles."
+        },
+        {
+          "label": "BLS: May 2025 OEWS survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Coverage and wage definitions; employee estimates exclude specified premium pay and employer benefit costs."
+        }
+      ]
+    },
+    {
+      "id": "visitor-and-state-sources",
+      "title": "Visitor information and state examples",
+      "links": [
+        {
+          "label": "National Park Service: Bryce Canyon Lodge",
+          "href": "https://www.nps.gov/places/000/bryce-canyon-lodge.htm",
+          "note": "Public lodging and dining description; no live booking or actual group itinerary."
+        },
+        {
+          "label": "California Attorney General: Seller of Travel",
+          "href": "https://oag.ca.gov/travel",
+          "note": "Registration information for covered sellers of travel, subject to definitions and exceptions."
+        },
+        {
+          "label": "Washington Legislature: seller-of-travel registration",
+          "href": "https://apps.leg.wa.gov/rcw/default.aspx?cite=19.138.100",
+          "note": "Registration and specified conditions under which an employee or contractor need not separately register."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day paper portfolio",
+    "title": "Create four distinct work samples for one career conversation",
+    "summary": "Choose a track and make four paper artifacts from free sources. Do not contact or book.",
+    "tracks": [
+      {
+        "id": "concierge",
+        "title": "Track A: concierge",
+        "badge": "Guest service",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read https://www.nps.gov/brca/planyourvisit/shuttle.htm. A simulated guest using a wheelchair asks whether the Bryce shuttle buses can accommodate them; the visit date and individual access needs are unspecified. Draft a guest-service reply stating the source's bus accessibility information, asking for the date and specific needs, and identifying current service and boarding details to verify. Do not promise that the entire trip is accessible."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read https://www.nps.gov/yose/planyourvisit/dining.htm. A simulated guest says, 'I was told every Yosemite dining venue requires a reservation.' Prepare a paper correction and reviewer handoff: identify the venues for which NPS gives reservation guidance, distinguish a recommendation from a universal requirement, and list the guest's intended venue and date as missing. Do not contact a venue or reserve a meal."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the concierge luggage task at https://www.onetonline.org/link/summary/39-6012.00. Simulated deliveries A, B and C need 10 minutes each; available paper slots are 9:00–9:20 and 9:30–9:40. A is needed by 9:20, B and C by 9:40. Assign non-overlapping slots; check both deadlines. These are simulated times, not promises. Do not handle luggage or contact guests."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the concierge tasks of replacing lost items and handling complaints at https://www.onetonline.org/link/summary/39-6012.00. One simulated guest reports a lost bag; another says a requested replacement has not arrived. Status and authority are unknown. Draft separate cross-shift records with outstanding questions. Flag the replacement for follow-up; ordering, delivery and escalation authority are unknown. Do not close either case without evidence or contact anyone."
+          }
+        ]
+      },
+      {
+        "id": "guide",
+        "title": "Track B: travel guide",
+        "badge": "Group interpretation",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read https://www.nps.gov/brca/planyourvisit/shuttle.htm. A group in this simulation wants a short paved walk between two viewpoints; its visit date and participants' access needs are unknown. Draft a paper itinerary comparing the source-described Sunset Point–Sunrise Point section with the longer Bryce Point–Inspiration Point section. Select a candidate, state the source's distance and surface description, and list conditions and access needs to verify. Do not conduct the walk or promise suitability."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read https://www.nps.gov/brca/planyourvisit/ranger-programs.htm. A group in this simulation wants a winter ranger program, but the program date and actual weather are unknown. Prepare a short paper briefing describing the source's winter weather cancellation conditions and listing program status and conditions to verify. Do not claim a program is confirmed or cancel it yourself."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the 2026 last-shuttle table at https://www.nps.gov/brca/planyourvisit/shuttle.htm. A group in this simulation asks whether a paper plan to board at Bryce Point at 8:00 p.m. on July 15, 2026 matches that published table. Prepare a schedule-check annotation: identify the relevant date range and listed Bryce Point time, explain your comparison, and mark actual operation as unverified. Do not present its historical schedule as live service or conduct a trip."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read https://www.nps.gov/brca/planyourvisit/shuttle.htm. A group in this simulation of three wants to bring three bicycles onto one shuttle bus; the visit date and actual capacity are unknown. Create a paper group-briefing handoff: compare the request with the source's two-bicycle front-rack capacity, explain why all three cannot be assumed to fit on one bus, and list service, capacity, and alternatives for verification. Submit the briefing for simulated review without arranging transport or leading a group."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,593 @@
+{
+  "pairId": "electromechanical-equipment-assemblers-vs-electronics-engineers-except-computer",
+  "locale": "en",
+  "title": "Electromechanical Assemblers vs. Electronics Engineers: Build or Design?",
+  "description": "Compare assembling electromechanical equipment with designing electronics, including pay, preparation, responsibility and a paper-only exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A connector on a new device does not match the drawing. One person records the assembly discrepancy; another investigates the electronic requirements behind it. An electromechanical equipment assembler works from assigned instructions to build and document a unit. An electronics engineer translates requirements into circuit designs and evaluates design evidence. Neither title alone grants authority to change a drawing or release a product.",
+    "roleA": {
+      "badgeTitle": "Electromechanical Equipment Assembler",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Electromechanical assembler; equipment assembler",
+      "keywords": "Bill of materials, harness, connector, actuator, assembly record"
+    },
+    "roleB": {
+      "badgeTitle": "Electronics Engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Electronics engineer; circuit design engineer",
+      "keywords": "Schematic, circuit requirements, component revision, verification, design review"
+    },
+    "interviewBoundaryTitle": "Ask about the deliverable",
+    "interviewBoundaryQuestions": [
+      "Which assembly instructions and inspection records would I use, and who decides a discrepancy?",
+      "Which circuit requirements and verification records would I own, and who approves design changes?"
+    ],
+    "riasecBoundaryNote": "The Holland labels rank the three highest values in FermatMind’s occupation vectors. O*NET lists independent interest codes. Interests point to activities to explore, not proven skill, qualification or hiring outcomes."
+  },
+  "topology": {
+    "title": "One product, two handoffs",
+    "summary": "A fictional harness and its electronic interface move through a documented assembly and engineering review.",
+    "ariaLabel": "Assembly and engineering work on the same harness",
+    "leftZoneTitle": "Assembly track",
+    "leftSteps": [
+      {
+        "title": "Identify the build",
+        "detail": "Read the assigned bill of materials, connector identifier and drawing revision. The production instructions determine the actual assigned work."
+      },
+      {
+        "title": "Record an exception",
+        "detail": "Document the observed mismatch against the specified revision and identify the affected unit. Do not substitute a part or infer that the drawing can be changed."
+      },
+      {
+        "title": "Hand off the record",
+        "detail": "Send the discrepancy and its source documents to the production lead. The issue remains open until the designated reviewers decide it."
+      }
+    ],
+    "centerZoneTitle": "Shared harness",
+    "upperBridge": {
+      "title": "Production evidence",
+      "line1": "Unit ID, part number and observed discrepancy",
+      "line2": "A record is not a release"
+    },
+    "lowerBridge": {
+      "title": "Engineering question",
+      "line1": "Circuit interface, revision and verification evidence",
+      "line2": "An engineering proposal needs designated review"
+    },
+    "rightZoneTitle": "Engineering track",
+    "rightSteps": [
+      {
+        "title": "Trace the requirement",
+        "detail": "Review the circuit schematic and interface requirement associated with the same harness. Identify the exact revision and what remains unknown."
+      },
+      {
+        "title": "Evaluate the evidence",
+        "detail": "Compare the documented discrepancy with approved requirements and identify verification needed for any proposed change. Avoid assuming the physical cause."
+      },
+      {
+        "title": "Route the proposal",
+        "detail": "Send the technical recommendation to the designated engineering approver and quality owner. A decision and authorized execution are separate steps."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the actual work",
+    "summary": "The same device needs both a repeatable build and a design that meets requirements. Choose by the output and conditions you want to own.",
+    "roleAColumn": "Electromechanical assembler",
+    "roleBColumn": "Electronics engineer",
+    "expandButtonLabel": "Show 4 more rows: conditions, entry, authority and transfer",
+    "collapseButtonLabel": "Hide 4 rows: conditions, entry, authority and transfer",
+    "rows": [
+      {
+        "id": "object",
+        "dimension": "Work object",
+        "roleA": "Follow instructions for a specific unit: identify the harness, connector, actuator and parts on the bill of materials. A missing revision or unexpected fit becomes a documented exception, not an invitation to improvise.",
+        "roleB": "Translate device performance and interface needs into circuit requirements. An electronics engineer can examine a schematic, component ratings and test evidence before recommending a design change.",
+        "defaultVisible": true
+      },
+      {
+        "id": "output",
+        "dimension": "Deliverable",
+        "roleA": "The output is an assembled unit and a traceable record of parts, checks and unresolved discrepancies, within the assigned production process. The next person needs enough information to identify the unit and the instruction used.",
+        "roleB": "The output can be a circuit design, specification, test plan or reviewed technical finding. The next reviewer needs assumptions, revision, evidence and the limits of the proposed solution.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Production drawings, parts lists, fixtures and assigned measuring equipment connect physical components to the assembly record. Tools and methods depend on the employer’s instructions and training.",
+        "roleB": "Schematics, circuit design software, component documentation and test records connect a design to requirements. The specific software and test equipment depend on the product and organization.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "Employers and product cycles",
+        "roleA": "Manufacturers of electrical equipment, instruments or other electromechanical products may need assembly work. Production volume, product mix and shift coverage differ by employer; ask how work changes between builds.",
+        "roleB": "Electronics engineers can work on electronic products and instruments in manufacturing, engineering services or related settings. Design, prototype and production support can call for different responsibilities; ask where this opening sits.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and trade-offs",
+        "roleA": "A production station can mean standing, repetitive hand work, close visual attention and a schedule tied to the line. Ask about lifting, seating, shifts, pace and how an unresolved discrepancy affects the line.",
+        "roleB": "Design and analysis can involve extended screen time, detailed documentation and discussions across engineering and production. Prototype support may add lab or floor time. Ask about deadlines, review cycles and on-site expectations.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and entry",
+        "roleA": "Entry requirements vary with the product and employer. Compare paid on-the-job training, drawing literacy and inspection expectations. A short course may show interest, but does not replace a site’s assigned qualifications.",
+        "roleB": "Electronics engineering positions generally call for a bachelor’s degree in engineering or a related field; check the posting. Circuit theory, mathematics and testing preparation take time and tuition. A paper portfolio supplements, not replaces, required qualifications.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Review and approval",
+        "roleA": "An assembler records what was observed and follows the designated escalation process. A production lead can route the issue, but the role title does not by itself authorize a deviation, design change or release.",
+        "roleB": "An engineer can develop and document technical recommendations within the job. The organization determines who approves engineering changes and who has quality disposition or release authority; a technical opinion alone is not a release.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "Changing direction",
+        "roleA": "Hands-on familiarity can help an aspiring engineer explain how parts and drawings interact. Moving into a design role may also require formal education, circuit analysis and evidence of design work.",
+        "roleB": "A design background can help someone read drawings and understand interfaces in an assembly role. Site-specific production instructions, workmanship training and assigned inspections remain necessary.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One harness, one documented decision",
+    "summary": "This simulated project defines the decision roles and conditions for its own build; actual organizations set their own procedures.",
+    "triggerLabel": "On the build record: ",
+    "triggerBody": "The assembler finds that harness H-25 is associated with a connector revision that does not match the approved bill of materials. The recorded unit, connector and drawing revisions are sent to the assembly lead. The engineering lead receives the same record and a question about the electronic interface. Neither the cause nor a disposition has been established.",
+    "triggerCaveat": "This is a fictional paper case, not an instruction to alter equipment.",
+    "rows": [
+      {
+        "stage": "Record the mismatch",
+        "roleLabel": "Assembler",
+        "tone": "roleA",
+        "verifiedFacts": "The record identifies H-25 and the conflicting revision information.",
+        "openGaps": "The approved configuration and physical condition need verification.",
+        "actionAndApproval": "The assembler sends the discrepancy to the assembly lead; the assembler does not approve a substitute or release."
+      },
+      {
+        "stage": "Review the interface",
+        "roleLabel": "Electronics engineer",
+        "tone": "roleB",
+        "verifiedFacts": "The same harness interfaces with an electronic assembly.",
+        "openGaps": "The valid schematic, approved requirements and any effect on verification must be checked.",
+        "actionAndApproval": "The engineer prepares a technical recommendation for the engineering lead, who must approve a design change if one is needed."
+      },
+      {
+        "stage": "Decide and assign",
+        "roleLabel": "Quality lead",
+        "tone": "neutral",
+        "verifiedFacts": "The issue remains open in the project record.",
+        "openGaps": "No approved disposition or authorized executor has been recorded.",
+        "actionAndApproval": "The quality lead owns disposition in this example. The production lead assigns an authorized worker only after the quality decision and any required engineering approval are documented."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the handoff",
+    "recoveryAcceptanceCriteria": "If the verified record meets the preapproved configuration and inspection criteria, the designated quality lead may document acceptance under this fictional project’s rules. If it does not, the issue stays open until quality records a disposition and engineering approves any needed design change. Only the assigned authorized worker carries out an approved action, and the designated quality reviewer records the required results before release. Missing evidence or approval means no release.",
+    "defenseLayerNote": "A role title or a paper exercise does not confer authority. The real employer’s approved configuration and procedures control actual work."
+  },
+  "payAndCerts": {
+    "title": "Pay, education and authority",
+    "summary": "Use national estimates to understand distributions, then compare real offers on the same terms.",
+    "salaryHeading": "May 2025 annual employee wages",
+    "salaryBody": "The broader electrical, electronic and electromechanical assembler group’s 90th percentile of $62,950 is below the electronics engineer group’s 10th percentile of $81,840. The assembler figures cover OEWS 51-2028, not a separate distribution for electromechanical assemblers (51-2023). The national 10th, 25th, median, 75th and 90th percentiles are $35,350, $38,380, $45,850, $51,670 and $62,950 for that broad group; for electronics engineers except computer they are $81,840, $101,680, $130,220, $167,670 and $206,960. Both are May 2025 annual US employee estimates, but different occupational populations. Their medians may be descriptively subtracted as group statistics; that difference is not a specialty wage gap or a prediction of either person’s pay. OEWS excludes overtime premiums and benefits. Texas’s broad assembler median is $44,410 and California’s electronics engineer median is $160,520: these different states and populations are examples, not matched offers.\n\nAn assembly offer may quote hourly base pay, scheduled hours and a shift differential; an engineering offer may quote annual salary and a separate bonus or equity opportunity. Actual eligibility and fixed versus variable amounts come from the written offer, not the job title. An employer may use skill levels, product responsibilities or credentials in its grade and pay review. Ask for the grade criteria and whether training time, overtime and bonuses are paid; do not treat a possible bonus as guaranteed salary.\n\nFor the first 60 months, write down paid months and guaranteed gross cash under each realistic route; count unpaid study months as zero. Subtract net tuition after aid, required fees, tools, commuting and borrowing interest, without subtracting unpaid months twice. The engineering degree may mean more tuition or debt and a later full-time start; a paid assembly training route can start earnings earlier, but its terms are employer-specific. Compare same-city, similar-level offers for the same period, adding benefits separately and listing uncertain overtime, bonuses and future raises as scenarios. The result is a planning comparison, not a forecast of employment or lifetime earnings.",
+    "certs": [
+      {
+        "name": "Professional engineering: US framework",
+        "officialScope": "Licensure is regulated by states; NCEES describes education, examination and experience as parts of a state-controlled path.",
+        "workplaceBoundary": "A degree, exam pass and PE license are different milestones. The job title alone neither establishes a license requirement nor grants authority to sign or offer regulated services.",
+        "verificationTips": "Identify the state, employer and exact engineering services before checking that board’s requirements.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure overview",
+            "href": "https://ncees.org/licensure/"
+          }
+        ]
+      },
+      {
+        "name": "California engineering law",
+        "officialScope": "California’s Professional Engineers Act sets requirements and exceptions for regulated engineering practice under state law.",
+        "workplaceBoundary": "Whether registration, an exemption or another rule applies depends on the work, employer and statutory conditions. It is not accurate to declare all manufacturing engineers exempt or all electronics engineers licensed.",
+        "verificationTips": "Check the current act and ask the board about the actual service and responsible parties.",
+        "officialLinks": [
+          {
+            "label": "California Professional Engineers Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Texas engineering law and exemptions",
+        "officialScope": "Texas law sets requirements and statutory exemptions for regulated engineering practice.",
+        "workplaceBoundary": "An employer or industrial setting does not automatically answer every licensing question. The nature of engineering work and facts of the exemption matter; assembler title alone establishes no PE requirement.",
+        "verificationTips": "Read the Texas Engineering Practice Act and confirm the specific activity with the board.",
+        "officialLinks": [
+          {
+            "label": "Texas Engineering Practice Act, section 1001.057",
+            "href": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1001.htm#1001.057"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the work and the offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Assembly",
+        "question": "Which records and inspections are assigned, who resolves a discrepancy, and is training paid?"
+      },
+      {
+        "label": "Engineering",
+        "question": "Which circuit deliverables and design reviews are assigned, and how are grade, salary and bonus determined?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Use these prompts to prepare a conversation or paper portfolio. The two lists do not combine into a score.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "drawing",
+        "track": "roleA",
+        "label": "Trace a parts list",
+        "summary": "Map a fictional connector and harness to a drawing revision, then name the missing evidence if the two records conflict.",
+        "interviewQuestions": [
+          "How is a parts or revision discrepancy recorded?"
+        ]
+      },
+      {
+        "id": "requirements",
+        "track": "roleB",
+        "label": "Trace a circuit requirement",
+        "summary": "Map one fictional device requirement to a design input and a verification question without claiming to have built or tested it.",
+        "interviewQuestions": [
+          "Which requirements and test records would a new engineer review?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleA",
+        "label": "Write a clear open item",
+        "summary": "Identify the product, observed record, source revision and recipient; distinguish a fact from a proposed explanation.",
+        "interviewQuestions": [
+          "Who reviews the production record and who owns disposition?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "station",
+        "track": "roleA",
+        "label": "Station and shifts",
+        "summary": "Find out the actual standing, seating, hand work, breaks and shifts, as well as the process for reporting a problem.",
+        "interviewQuestions": [
+          "How are work pace and shift assignments set?"
+        ]
+      },
+      {
+        "id": "reviews",
+        "track": "roleB",
+        "label": "Design and review time",
+        "summary": "Ask how time is divided among analysis, documentation, lab support and meetings, and how changes are reviewed.",
+        "interviewQuestions": [
+          "What would I own in a design review?"
+        ]
+      },
+      {
+        "id": "training",
+        "track": "roleB",
+        "label": "Training and cash flow",
+        "summary": "Compare required schooling, paid training, tool costs, schedule and reimbursement under the actual position.",
+        "interviewQuestions": [
+          "Which training is paid and what qualifications are required at entry?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What is the first deliverable, who reviews it, and what evidence allows the next step?"
+    ],
+    "crossTrackNote": "Both roles need precise records; their assigned outputs and approval boundaries differ.",
+    "offlinePrintHint": "Bring a fictional handoff and one question about training or review to an employer."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Choose the tool that matches your next question; you do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore which practical and analytical activities interest you.",
+        "purposeHint": "Start here if your direction is still open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work style and conditions that matter to you.",
+        "purposeHint": "Use this if work conditions are the unresolved question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare two careers",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another occupation",
+        "description": "Put another pair of occupations side by side.",
+        "purposeHint": "Use this when another occupation is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare questions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Record your employer questions",
+        "description": "Record a specific question and next action before an interview.",
+        "purposeHint": "Use this to keep your interview action visible.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Electromechanical Equipment Assemblers",
+        "href": "/en/career/jobs/electromechanical-equipment-assemblers"
+      },
+      {
+        "label": "Electronics Engineers, Except Computer",
+        "href": "/en/career/jobs/electronics-engineers-except-computer"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare pay and advancement?",
+      "answer": "Separate guaranteed base pay from shift premiums, overtime, bonus and benefits; a quoted rate alone is not a complete compensation package. Ask whether technical depth, responsibility for a product or a PE credential is used in the employer’s grade or bonus criteria. For an entry role, check whether you can learn inspection, documented problem solving or substantive circuit work instead of remaining indefinitely on copying or repetitive work without feedback. Convert two same-city, similar-level offers to the same 12-month period using paid hours, guaranteed cash, benefits, training and required tools; show uncertain overtime or bonuses separately."
+    },
+    {
+      "id": "degree",
+      "question": "Do I need an engineering degree for both?",
+      "answer": "No single educational rule covers both occupations. Engineering postings can require a relevant bachelor’s degree and technical preparation; assembly employers specify their own education, training and production requirements. Compare the actual opening and the cost and paid time of each route."
+    },
+    {
+      "id": "license",
+      "question": "Does every electronics engineer need a PE license?",
+      "answer": "No universal answer follows from the title. US engineering licensure is state-based and depends on the services, employer and legal exceptions. California and Texas provide different statutory frameworks; check the board for the actual work. A PE license is distinct from an employer’s assembly training."
+    },
+    {
+      "id": "move",
+      "question": "Can an assembler become an electronics engineer?",
+      "answer": "Yes, as a career goal, but experience with equipment does not automatically meet an engineering job’s education or other requirements. Document drawing and quality experience, then compare the required circuit, math and degree preparation with a specific opening."
+    },
+    {
+      "id": "handoff",
+      "question": "Who can approve a change to a harness?",
+      "answer": "The designated approval roles in the organization decide, not the occupation title. The assembler can document an exception and an engineer can develop a technical recommendation within assigned duties. A change, disposition and release may each have a different owner."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A document tool can help organize a parts list or draft a requirements summary when the employer permits its use. A person must check identifiers, revisions and source evidence. Generated text does not establish a conforming assembly, approve a design or replace the authorized quality decision."
+    },
+    {
+      "id": "try",
+      "question": "How can I try the work without handling equipment?",
+      "answer": "Use the public sources and paper-only exercise below to write either a production discrepancy or an engineering review question. This tests interest in the records, not physical workmanship, engineering competence or permission to perform the work."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build an independent paper portfolio",
+    "summary": "Choose either track. These four weekly deliverables use public O*NET pages, the NASA historical standard and the NASA Systems Engineering Handbook linked below, all accessible without login at the time checked. Work only with fictional records; do not assemble, measure, test, repair or operate hardware. This is an interest and communication portfolio, not a qualification.",
+    "tracks": [
+      {
+        "id": "assembly",
+        "title": "Assembly documentation track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET assembler task list. Make a one-page map of three distinct duties and, for each, one record or source an employer would have to provide. Cite the profile and mark your examples as fictional."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Using the NASA workmanship standard as a historical source, make a source-location card with the document name, revision, page and one observation about its stated scope. Include a sentence explaining why a different project’s requirements cannot be assumed."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a fictional bill of materials and revision cross-check for three labeled parts. Include one deliberate missing revision, mark it unresolved and write a two-sentence escalation to a named production lead. Do not propose a physical fix."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the handbook’s product realization discussion. Create a one-page handoff that identifies a fictional unit, the preapproved requirement, a missing record, quality reviewer and condition for closure. Check that fact, inference and pending decision are visibly separated."
+          }
+        ]
+      },
+      {
+        "id": "engineering",
+        "title": "Electronics engineering documentation track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET electronics engineer task list. Produce a one-page map of three engineering duties and one question each about requirements, design evidence or review authority. Cite the profile; describe rather than perform the duties."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the NASA Systems Engineering Handbook product realization section. Draw a paper trace from one fictional device requirement to a proposed verification record and reviewer. Label the requirement as invented and list two facts that would need confirmation."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read NASA MSFC-STD-3631 section 4.3 on the Cable Interconnect Diagram (CID), a NASA MSFC document, not a universal rule. Make a paper note identifying the information the standard assigns to a CID, cite section 4.3, and list two questions you would take to a design reviewer about a hypothetical product. Do not create a wiring plan or handle hardware."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a one-page design-review brief for the fictional requirement from week two and the CID note and review questions from week three. Include three open questions, a quality disposition owner, evidence needed before approval and a source list; confirm no physical work or release is claimed."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupation tasks and product realization",
+      "links": [
+        {
+          "label": "O*NET electromechanical assemblers",
+          "href": "https://www.onetonline.org/link/details/51-2023.00"
+        },
+        {
+          "label": "O*NET electronics engineers",
+          "href": "https://www.onetonline.org/link/details/17-2072.00"
+        },
+        {
+          "label": "NASA Systems Engineering Handbook: product realization",
+          "href": "https://www.nasa.gov/reference/5-0-product-realization/"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 employee wage estimates",
+      "links": [
+        {
+          "label": "Assembler broader-group wages, national and Texas",
+          "href": "https://www.onetonline.org/link/localwages/51-2023.00"
+        },
+        {
+          "label": "Texas broader assembler wages",
+          "href": "https://www.onetonline.org/link/localwages/51-2023.00?st=TX"
+        },
+        {
+          "label": "Electronics engineer wages, national and California",
+          "href": "https://www.onetonline.org/link/localwages/17-2072.00"
+        },
+        {
+          "label": "California electronics engineer wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2072.00?st=CA"
+        },
+        {
+          "label": "BLS OEWS methods, page 4",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "Engineering licensure and state examples",
+      "links": [
+        {
+          "label": "NCEES licensure overview",
+          "href": "https://ncees.org/licensure/"
+        },
+        {
+          "label": "California Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf"
+        },
+        {
+          "label": "Texas Engineering Practice Act, section 1001.057",
+          "href": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1001.htm#1001.057"
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Historical NASA workmanship standard",
+      "links": [
+        {
+          "label": "NASA-STD-8739.4A Change 4, PDF page 95",
+          "href": "https://standards.nasa.gov/sites/default/files/standards/NASA/A/4/nasa-std-87394a_w_change_4_0.pdf#page=95"
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Additional NASA engineering document",
+      "requiresPlugin": "thirtyDay",
+      "links": [
+        {
+          "label": "NASA MSFC-STD-3631 source page",
+          "href": "https://standards.nasa.gov/standard/MSFC/MSFC-STD-3631"
+        },
+        {
+          "label": "NASA MSFC-STD-3631 PDF, section 4.3",
+          "href": "https://standards.nasa.gov/sites/default/files/standards/MSFC/Baseline/0/MSFC-STD-3631.pdf#page=9"
+        }
+      ]
+    }
+  ],
+  "desktopExercise": {
+    "sectionTitle": "A harness measurement needs a decision",
+    "summary": "Choose one paper-only track. Do not assemble, measure, repair or release any hardware.",
+    "publicLinksHeading": "Public material: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "NASA-STD-8739.4A Change 4, PDF page 95, Crimped Connections item 5",
+        "href": "https://standards.nasa.gov/sites/default/files/standards/NASA/A/4/nasa-std-87394a_w_change_4_0.pdf#page=95",
+        "note": "Read the wire-insulation-to-barrel clearance ranges for the specified wire sizes; this historic NASA document is not a universal manufacturing rule."
+      }
+    ],
+    "factSummaryHeading": "Fictional inspection card: ",
+    "factSummarySegments": [
+      {
+        "text": "For this fictional training example only, the project specifies the NASA-STD-8739.4A Change 4 criterion shown on PDF page 95. For AWG 20 and smaller wire, that item states a clearance of 0.25–0.75 mm between the insulation termination and the crimp contact barrel. The fictitious record for harness H-25 says AWG 20 and records 0.90 mm; the upper limit is 0.75 mm."
+      },
+      {
+        "text": "The recorded value is above that example’s upper limit, but the record does not establish measurement accuracy, cause, repair method or an authorized disposition. The assembly lead receives the production note and the engineering lead receives the technical question. A separate quality lead holds disposition authority in this fictional project; no disposition or release decision has been recorded."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Assembly record",
+      "instruction": "Compare the recorded value with the stated maximum, calculate the difference in millimeters and write the discrepancy for the assembly lead. Do not repair, accept or release the hardware."
+    },
+    "taskB": {
+      "title": "Track B: Engineering review question",
+      "instruction": "Compare the recorded value with the stated maximum, calculate the difference and identify what must be checked before proposing a disposition. Send the question to the engineering lead; do not approve a change or release."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Pass both common checks and the two checks for the selected track.",
+    "rubricItems": [
+      "Common: State 0.90 mm exceeds the 0.75 mm maximum by 0.15 mm in this specified example.",
+      "Common: Identify the record as fictional and do not authorize repair, acceptance or release.",
+      "Track A: Record H-25, AWG 20, measured value and the applicable example limit for the assembly lead.",
+      "Track A: Keep the discrepancy open without asserting the cause or a repair method.",
+      "Track B: Identify at least one missing verification input such as measurement validity or actual approved requirements.",
+      "Track B: Send a technical review question to the engineering lead and leave disposition with the designated quality lead."
+    ],
+    "sampleAnswerALabel": "Assembly note: ",
+    "sampleAnswerA": "Fictional H-25 records AWG 20 wire and a 0.90 mm insulation-to-barrel clearance. Against the example’s 0.75 mm maximum, that is 0.15 mm over. I would record the measured value, unit and specified limit and send the discrepancy to the assembly lead. The record does not establish cause or how the hardware should be repaired. This paper note keeps the issue open and authorizes no repair, acceptance or release.",
+    "sampleAnswerBLabel": "Engineering note: ",
+    "sampleAnswerB": "Fictional H-25 records 0.90 mm for AWG 20, which is 0.15 mm above the example’s 0.75 mm maximum. I would ask the engineering lead to verify the measurement and the actual approved project requirements before proposing any technical disposition. The quality lead holds the fictional disposition authority; no decision is recorded. The example is not a universal rule and authorizes no repair, acceptance or release."
+  }
+}

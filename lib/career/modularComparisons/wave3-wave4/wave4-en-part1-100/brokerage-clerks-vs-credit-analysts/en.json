@@ -1,0 +1,597 @@
+{
+  "pairId": "brokerage-clerks-vs-credit-analysts",
+  "locale": "en",
+  "title": "Brokerage Clerks vs. Credit Analysts: Reconcile Transactions or Assess Borrowing Risk?",
+  "shortTitle": "Brokerage Clerks vs. Credit Analysts",
+  "description": "Compare brokerage operations and credit analysis work, pay, training and regulated activities.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A brokerage operations team finds that two records for a securities transaction do not match. A brokerage clerk checks the identifiers, dates and supporting documents and sends the exception to the responsible reviewer. At a lender, a credit analyst may examine a borrower's financial statements and document questions about repayment risk. Both work with financial information, but their core outputs differ: an accurate transaction record and an escalation versus a documented credit assessment for an authorized decision-maker.\n\nBrokerage clerks help process and maintain records associated with securities transactions. Credit analysts review financial data and credit information to help evaluate lending or credit risk. A clerk may work with sophisticated systems and a credit analyst may perform detailed data checks; neither title alone grants authority to recommend a security, execute a trade or approve a loan. The employer's responsibilities, registrations and review rules matter.\n\nFermatMind's six-axis interest rankings are Holland CES for brokerage clerks and Holland CEI for credit analysts. O*NET's shorter brokerage interest code is CE, a separate shorthand. These patterns identify activities to explore; they do not certify financial judgment, grant access to customer data or authorize a regulated activity.\n",
+    "roleA": {
+      "badgeTitle": "Brokerage clerk",
+      "riasecLabel": "Holland CES",
+      "aliases": "Brokerage operations clerk, securities clerk",
+      "keywords": "Transaction records, reconciliation, exceptions"
+    },
+    "roleB": {
+      "badgeTitle": "Credit analyst",
+      "riasecLabel": "Holland CEI",
+      "aliases": "Credit risk analyst, lending analyst",
+      "keywords": "Financial statements, credit risk, review"
+    },
+    "interviewBoundaryTitle": "Who makes the decision?",
+    "interviewBoundaryQuestions": [
+      "Who reviews or corrects a transaction exception?",
+      "Who approves credit after analysis?"
+    ],
+    "riasecBoundaryNote": "Interest rankings do not grant access to customer data or regulated authority."
+  },
+  "topology": {
+    "title": "From record to review",
+    "summary": "Two financial workflows use evidence for different decisions.",
+    "ariaLabel": "Brokerage operations and credit analysis workflows",
+    "leftZoneTitle": "Brokerage record",
+    "leftSteps": [
+      {
+        "title": "Identify",
+        "detail": "Locate the transaction and supporting record."
+      },
+      {
+        "title": "Reconcile",
+        "detail": "Compare assigned fields and flag a discrepancy."
+      },
+      {
+        "title": "Escalate",
+        "detail": "Send the exception to the authorized reviewer."
+      }
+    ],
+    "centerZoneTitle": "Shared controls",
+    "upperBridge": {
+      "title": "Evidence",
+      "line1": "Preserve source, date and units.",
+      "line2": "Separate a teaching example from client records."
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "The designated reviewer approves follow-up.",
+      "line2": "Assigned staff perform authorized work."
+    },
+    "rightZoneTitle": "Credit assessment",
+    "rightSteps": [
+      {
+        "title": "Gather",
+        "detail": "Identify relevant financial information."
+      },
+      {
+        "title": "Analyze",
+        "detail": "Calculate and document a defined measure."
+      },
+      {
+        "title": "Report",
+        "detail": "Explain limitations to the credit reviewer."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Compare records, financial analysis, entry paths and authority.",
+    "roleAColumn": "Brokerage clerk",
+    "roleBColumn": "Credit analyst",
+    "expandButtonLabel": "Show entry and training, working cost and registration",
+    "collapseButtonLabel": "Hide entry and training, working cost and registration",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main object",
+        "roleA": "Securities transaction records, account details and operational exceptions.",
+        "roleB": "Borrower financial information, repayment capacity and credit risk.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Deliverable",
+        "roleA": "A reconciled record or documented exception for an authorized operations reviewer.",
+        "roleB": "A financial analysis, risk summary or recommendation for an authorized credit decision-maker.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Transaction-processing systems, spreadsheets, settlement records and exception queues.",
+        "roleB": "Financial statements, spreadsheets, credit reports, cash-flow analysis and underwriting records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Employer and setting",
+        "roleA": "Broker-dealers and securities operations teams working around processing and settlement deadlines.",
+        "roleB": "Banks, lenders and other organizations assessing consumer or business credit.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Decision boundary",
+        "roleA": "Verify and escalate within assigned scope; a clerical title does not confer trading or recommendation authority.",
+        "roleB": "Analyze under the employer's standards; an analyst's worksheet does not itself approve or decline a loan.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Entry and training",
+        "roleA": "Ask the employer about education, systems training and supervised exception handling.",
+        "roleB": "Employers often seek finance, accounting or analytical preparation; requirements depend on the credit portfolio and position.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Working cost",
+        "roleA": "Reconciliation deadlines, detailed data entry and end-of-day exceptions can require sustained attention.",
+        "roleB": "Incomplete borrower information, documentation standards and review deadlines can require repeated analysis.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Registration",
+        "roleA": "FINRA rules address particular associated-person functions; solely clerical or ministerial exceptions have precise scope.",
+        "roleB": "A credit job title alone does not establish an MLO license requirement; specific residential mortgage activities can be regulated.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One teaching statement, two questions",
+    "summary": "Imagine a training team receives the FDIC/SBA teaching balance sheet for Company ABC. The brokerage clerk is asked to check whether three stated current-asset entries add to the printed subtotal. The credit analyst is asked to calculate the difference between current assets and current liabilities using a stated definition. The example is a small-business balance sheet, not a real brokerage ledger or an actual borrower file; it is used only to practice reading and documenting numbers.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "For this simulation an operations supervisor approves the plan for a record review, and an assigned clerk records the source, date, amounts and arithmetic. A designated credit reviewer approves the scope of a separate analysis and an assigned analyst documents the calculation and limitations. Neither task authorizes a transaction correction or lending decision. The source includes prepaid expenses in current assets, so the difference between current assets and liabilities is not the same thing as cash on hand.",
+    "triggerCaveat": "Company ABC is a teaching example, not a customer record or credit application.",
+    "rows": [
+      {
+        "stage": "Record check",
+        "roleLabel": "Brokerage clerk",
+        "tone": "roleA",
+        "verifiedFacts": "The teaching statement lists current-asset entries and a total.",
+        "openGaps": "No real brokerage transaction or settlement record is supplied.",
+        "actionAndApproval": "The invented operations supervisor approves the record review; an assigned clerk documents the check."
+      },
+      {
+        "stage": "Credit worksheet",
+        "roleLabel": "Credit analyst",
+        "tone": "roleB",
+        "verifiedFacts": "The teaching statement lists current assets and current liabilities.",
+        "openGaps": "An actual applicant’s cash flow, debt terms and credit file are not supplied.",
+        "actionAndApproval": "The designated credit reviewer approves the scope; an assigned analyst documents the calculation."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review the paper exercise",
+    "recoveryAcceptanceCriteria": "In the invented paper exercise, the operations supervisor signs the record check only if the three stated entries sum to the printed $72,425 and the source, date and gaps are recorded. The credit reviewer signs the calculation only if $72,425 minus $18,245 is recorded as $54,180 with the cash and credit limits. A missing or conflicting result stays open for correction. Neither signature settles a trade or approves credit.",
+    "defenseLayerNote": "The example is a public educational balance sheet, not a live transaction or lending decision. Prepaid expenses are not cash; a complete review requires appropriate current data and the organization’s own rules."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and regulated activities",
+    "summary": "Distinguish financial operations, credit analysis and the authority for each.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 annual 10th, 25th, median, 75th and 90th percentiles for brokerage clerks are $50,260, $58,620, $65,750, $79,800 and $102,010. For credit analysts the corresponding values are $56,250, $65,210, $83,510, $122,460 and $169,230. The clerk median is close to the analyst 25th percentile, and the distributions overlap. They describe different occupational groups and experience levels; they do not establish an individual's starting pay or a guaranteed salary after a particular credential.\n\nOEWS reports straight-time gross employee wages and excludes self-employed workers, overtime, shift differentials and employer benefit costs. Ask an operations employer about base pay, scheduled hours, processing deadlines, overtime and benefits. Ask a credit employer about base pay, bonus conditions, portfolio assignment and review responsibilities. Compare written terms in the same labor market and at similar levels where possible; do not assume that a national percentile includes a particular bonus.\n\nFor a five-year estimate, sum each period's paid months times assumed gross monthly pay, then subtract net tuition, required fees and borrowing costs. This is a limited pretax earnings-minus-education-cost estimate, not take-home income. Compare taxes and benefits separately. A paid operations trainee, an accounting course and a finance degree can begin earnings at different times. Use actual course costs, grants and written offers instead of assuming that an analyst median is immediately available after graduation.",
+    "certs": [
+      {
+        "name": "FINRA registration and clerical exception",
+        "officialScope": "FINRA Rule 1230 identifies categories of associated persons exempt from registration, including persons whose functions are solely and exclusively clerical or ministerial. That wording is narrower than saying every person with a brokerage clerk title is exempt. A job that includes soliciting, recommending or other regulated activity may have different requirements. Ask the firm's compliance team which actual duties are assigned, what registration applies and who reviews customer communications.",
+        "workplaceBoundary": "A job title alone does not settle registration; assigned functions matter.",
+        "verificationTips": "Ask the firm’s compliance team about actual activities.",
+        "officialLinks": [
+          {
+            "label": "FINRA Rule 1230",
+            "href": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1230"
+          }
+        ]
+      },
+      {
+        "name": "Securities Industry Essentials exam",
+        "officialScope": "FINRA describes the Securities Industry Essentials exam as a general securities knowledge exam. Passing it alone does not qualify a person for registration; an appropriate role-specific exam, firm association and other requirements may also apply.",
+        "workplaceBoundary": "The SIE is not permission to recommend a security or execute a trade.",
+        "verificationTips": "Check current exam and registration requirements with FINRA and the firm.",
+        "officialLinks": [
+          {
+            "label": "FINRA SIE exam",
+            "href": "https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam"
+          }
+        ]
+      },
+      {
+        "name": "California and New York mortgage activity",
+        "officialScope": "California's Department of Financial Protection and Innovation describes a mortgage loan originator as a person who, for compensation or expected compensation, takes a residential mortgage application or offers or negotiates terms, subject to the legal definitions and exceptions. It distinguishes purely administrative or clerical tasks from offering or negotiating terms. New York's Department of Financial Services also describes state MLO licensing and an exception for certain loan processor or underwriter activities, with conditions including independent-contractor considerations. These are two named state examples for specific residential mortgage activities, not a claim that all credit analysts must hold an MLO license. California DRE separately explains the MLO endorsement for its real estate licensees and describes a limited clerical and loan-processing boundary. Its licensing context is distinct from DFPI’s; neither makes an MLO credential universal for credit analysts.",
+        "workplaceBoundary": "These rules concern defined residential mortgage activities, not all credit analysis.",
+        "verificationTips": "Describe the actual duties and employment relationship to the state agency.",
+        "officialLinks": [
+          {
+            "label": "California DFPI MLO overview",
+            "href": "https://dfpi.ca.gov/regulated-industries/mortgage-loan-originators/about-mortgage-loan-originators/"
+          },
+          {
+            "label": "New York DFS mortgage originators",
+            "href": "https://www.dfs.ny.gov/who_we_supervise"
+          },
+          {
+            "label": "California DRE MLO endorsement information",
+            "href": "https://www.dre.ca.gov/Licensees/MLOLicense.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the real roles",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Which records and financial decisions does the role handle?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who reviews corrections, customer communications or credit recommendations?"
+      },
+      {
+        "label": "Training",
+        "question": "What supervised training and paid hours are provided?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two paper portfolios",
+    "summary": "Use public educational materials and invented records. Do not use a real customer account, place a trade, request private borrower information or present an exercise as a lending decision.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Brokerage operations",
+        "badge": "Records",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's brokerage clerk task list. Map transaction processing, recordkeeping and exception escalation; cite two tasks and identify who would review a correction in an invented workflow."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "The SEC explains that a balance sheet shows assets, liabilities and equity at a point in time; an income statement shows revenue and expenses over a period; and a cash-flow statement shows cash inflows and outflows over a period. Use these source notes to make a glossary distinguishing the three statements; cite the SEC guide and do not treat a company's statement as a transaction ledger."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read FINRA Rule 1230 and identify the wording of the clerical or ministerial registration exception. Prepare two questions for an employer's compliance team about actual assigned duties; do not decide your own registration status from a title."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the O*NET task list and design a blank invented exception handoff with record identifier, date, discrepancy, source and reviewer. Check that it contains no real account information or instruction to execute a transaction."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Credit analysis",
+        "badge": "Credit review",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's credit analyst task list. Map financial review, documentation and communication with a decision-maker; cite two tasks and distinguish analysis from approval."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "The SEC explains that a balance sheet shows assets, liabilities and equity at a point in time; an income statement shows revenue and expenses over a period; and a cash-flow statement shows cash inflows and outflows over a period. Use these source notes to make a one-page comparison of balance-sheet and cash-flow questions an analyst might ask; cite the SEC guide and note what one statement cannot establish."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the California Department of Real Estate MLO License Endorsement page, especially its definition and loan-processing section, and the New York DFS mortgage originator overview. Make a two-state question sheet covering the regulated activity, license context and stated exceptions. Cite both sources; do not infer that every credit analyst needs an MLO license."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the FDIC/SBA Participant Guide's Company XYZ teaching example on page 11: cash $10,000, equipment $25,000 and inventory $20,000; liabilities $20,000 and equity $35,000. Prepare two columns, add each side and check the published $55,000 totals. Cite the guide, label the example as teaching material and do not recommend credit."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions",
+    "summary": "For a brokerage operations opening, ask which part of the transaction lifecycle the team handles and which identifiers are reconciled. Ask what happens when a trade date, quantity or account record differs, who can correct a record and how errors are escalated. Find out whether the role works around market close or settlement deadlines and how overtime is treated. Do not request or use an actual customer's account information for a public portfolio.\n\nFor a credit role, ask whether the position evaluates commercial borrowers, consumer files or portfolio trends. Ask which statements and cash-flow data a new analyst reviews, how assumptions are documented and who approves credit. A ratio can focus a question but cannot replace a full review of financial condition, collateral, loan terms and policy. An analyst should be able to explain missing information and limits rather than treating a single figure as a decision rule.\n\nThe best entry path depends on your starting experience. An operations trainee may learn a firm's transaction system and controls, while a credit candidate may need accounting and financial-statement analysis. Ask about supervised practice, feedback and paid training. A public teaching statement can support a paper exercise, but it is not evidence of access to confidential client records or of authority to approve a transaction.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Reconciliation",
+        "summary": "Compare transaction identifiers and supporting records.",
+        "interviewQuestions": [
+          "Who reviews an exception?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Financial analysis",
+        "summary": "Document a calculation and its limitations.",
+        "interviewQuestions": [
+          "Who approves a credit decision?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Operations handoff",
+        "summary": "Preserve dates and unresolved discrepancies.",
+        "interviewQuestions": [
+          "Who can correct a record?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Risk documentation",
+        "summary": "Explain assumptions and missing information.",
+        "interviewQuestions": [
+          "How is an analysis reviewed?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Processing deadlines",
+        "summary": "Ask about settlement cycles and overtime.",
+        "interviewQuestions": [
+          "What deadlines shape the shift?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Review deadlines",
+        "summary": "Ask about portfolio and documentation expectations.",
+        "interviewQuestions": [
+          "How are incomplete files escalated?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Registration scope",
+        "summary": "Check assigned customer-facing activities.",
+        "interviewQuestions": [
+          "Which functions require registration?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Credit authority",
+        "summary": "Check approval and regulated mortgage activities.",
+        "interviewQuestions": [
+          "Who has credit approval authority?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews and authorizes this work?"
+    ],
+    "crossTrackNote": "Interest does not grant access to customer data or regulated authority.",
+    "offlinePrintHint": "Bring these questions to an employer conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Reconcile a teaching balance sheet",
+    "summary": "Choose one track and spend five minutes on this invented exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "FDIC/SBA Financial Management Participant Guide, page 12",
+        "href": "https://catalog.fdic.gov/catalog/sfc/servlet.shepherd/version/download/068t000000gdqwOAAQ#page=12",
+        "note": "Read Company ABC’s opening balance sheet dated September 15, 2015; this is a teaching example."
+      }
+    ],
+    "factSummary": "In this invented exercise the clerk sends a note to the brokerage supervisor. A designated reviewer approves any real follow-up and assigned staff perform authorized work. The table is not a customer account or loan application; prepaid expenses are not cash, and no transaction or credit decision is authorized.",
+    "taskA": {
+      "title": "Track A · Check a record",
+      "instruction": "Copy the cash, inventories and prepaid-expense entries from current assets, add those three stated figures and compare the sum with the table's total current assets. Identify the invented brokerage supervisor receiving your note and two pieces of information you would need before reconciling an actual brokerage record. Explain why this teaching balance sheet cannot establish that a securities trade settled."
+    },
+    "taskB": {
+      "title": "Track B · Analyze a balance",
+      "instruction": "Copy total current assets and current liabilities from the same table. For this exercise define working capital as current assets minus current liabilities and calculate it in dollars. Name two additional financial or business facts needed to assess an actual applicant, and distinguish the reviewer who approves follow-up from staff who perform authorized analysis. Explain why the result does not by itself establish cash available, creditworthiness or a lending decision."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite the FDIC/SBA guide, Company ABC, statement date and dollar units.",
+      "Common: Give two relevant information gaps before a real reconciliation or credit assessment.",
+      "Track A: Show the three-entry sum, compare the printed subtotal and name the recipient.",
+      "Track A: Explain why the teaching table cannot establish settlement.",
+      "Track B: Calculate current assets minus current liabilities, distinguish approval from execution and state the cash and credit limits."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "FDIC/SBA's Company ABC opening balance sheet dated September 15, 2015 lists cash of $17,250, inventories of $46,800 and prepaid expenses of $8,375. Their sum is $72,425, matching printed total current assets. I would send this to the invented brokerage supervisor. An actual reconciliation would need the relevant transaction identifier and settlement record. This teaching balance sheet is not a securities ledger and cannot establish that a trade settled.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "FDIC/SBA's Company ABC opening balance sheet dated September 15, 2015 lists current assets of $72,425 and current liabilities of $18,245. Under the exercise definition, working capital is $72,425 − $18,245 = $54,180. I would request current financial statements and cash-flow information for an actual applicant. A credit reviewer approves follow-up and assigned staff perform authorized analysis. The figure includes prepaid expenses and does not by itself establish cash available, creditworthiness or a lending decision."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Brokerage Clerks",
+        "href": "/en/career/jobs/brokerage-clerks"
+      },
+      {
+        "label": "Credit Analysts",
+        "href": "/en/career/jobs/credit-analysts"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher reported median?",
+      "answer": "May 2025 national medians are $65,750 for brokerage clerks and $83,510 for credit analysts. The figures cover different employers and experience levels and do not predict a particular offer."
+    },
+    {
+      "id": "2",
+      "question": "Do the wage distributions overlap?",
+      "answer": "Yes. The clerk median of $65,750 is close to the analyst 25th percentile of $65,210. Percentiles are employee distribution points, not guaranteed rates at a given age or rank."
+    },
+    {
+      "id": "3",
+      "question": "Does OEWS include overtime or bonuses?",
+      "answer": "The survey reports straight-time gross wages and excludes overtime, shift differentials, self-employed workers and employer benefit costs. BLS includes certain incentive pay such as production bonuses and commissions but excludes nonproduction bonuses; ask how the offer defines any bonus rather than assuming it is reflected in a particular figure."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare offers and advancement?",
+      "answer": "Compare same-area positions at similar experience and responsibility levels where possible. Multiply an hourly base by scheduled paid hours or compare written annual salaries; list overtime, bonus conditions and benefits separately. Ask whether reconciliation depth, analytical responsibilities, qualifications and review authority enter job grades, raises or bonuses. If skill growth matters, ask whether the clerk can learn supervised exception resolution rather than only copy fields, and whether the analyst receives feedback on a complete credit review rather than only transferring numbers. Routine records matter; these questions do not prove a pay ceiling."
+    },
+    {
+      "id": "5",
+      "question": "How do training costs affect a five-year comparison?",
+      "answer": "Sum paid months times assumed gross monthly pay for each period and subtract net tuition, required fees and borrowing costs. Compare taxes and benefits separately. Check paid trainee time, course prices, grants and when an offer begins instead of using a senior wage as an entry assumption."
+    },
+    {
+      "id": "6",
+      "question": "Does every brokerage clerk need FINRA registration or every credit analyst an MLO license?",
+      "answer": "No universal answer follows from either title. FINRA's exemption is tied to solely clerical or ministerial functions, and California and New York MLO rules address specified residential mortgage activities and exceptions. Ask the firm's compliance team and relevant regulator about actual duties."
+    },
+    {
+      "id": "7",
+      "question": "Can AI do this work in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public document; this example does not establish that any employer uses the product. A summary may misread a balance sheet, confuse prepaid expenses with cash or invent a credit conclusion. Check the source, protect customer information and follow the firm's access and review rules; generated text cannot authorize a trade or approve credit."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET brokerage clerks",
+          "href": "https://www.onetonline.org/link/details/43-4011.00"
+        },
+        {
+          "label": "Brokerage clerk wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4011.00"
+        },
+        {
+          "label": "O*NET credit analysts",
+          "href": "https://www.onetonline.org/link/details/13-2041.00"
+        },
+        {
+          "label": "Credit analyst wages",
+          "href": "https://www.onetonline.org/link/localwages/13-2041.00"
+        },
+        {
+          "label": "BLS wage technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS wage definition FAQ",
+          "href": "https://www.bls.gov/bls/faqs.htm"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "title": "Financial records and regulated activities",
+      "links": [
+        {
+          "label": "FDIC/SBA financial management guide",
+          "href": "https://catalog.fdic.gov/catalog/sfc/servlet.shepherd/version/download/068t000000gdqwOAAQ#page=12"
+        },
+        {
+          "label": "SEC beginner’s guide to financial statements",
+          "href": "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements"
+        },
+        {
+          "label": "FINRA Rule 1230",
+          "href": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1230"
+        },
+        {
+          "label": "FINRA Securities Industry Essentials exam",
+          "href": "https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam"
+        },
+        {
+          "label": "California DFPI MLO overview",
+          "href": "https://dfpi.ca.gov/regulated-industries/mortgage-loan-originators/about-mortgage-loan-originators/"
+        },
+        {
+          "label": "New York DFS mortgage originators",
+          "href": "https://www.dfs.ny.gov/who_we_supervise"
+        },
+        {
+          "label": "California DRE MLO endorsement",
+          "href": "https://www.dre.ca.gov/Licensees/MLOLicense.html"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

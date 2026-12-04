@@ -1,0 +1,604 @@
+{
+  "pairId": "education-teachers-postsecondary-vs-family-and-consumer-sciences-teachers-postsecondary",
+  "locale": "en",
+  "title": "Education Teachers vs. Family and Consumer Sciences Teachers: What Will You Teach?",
+  "description": "Compare college teaching in education and family and consumer sciences through lesson design, applied subject work, qualifications and pay.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A student reads a food label and mistakes the numbers for the whole package. One college instructor asks future teachers how they would uncover and correct that misunderstanding. Another asks students to interpret the serving information and explain the result. An education teacher’s example focuses on the learning objective, instructional activity and feedback. A family and consumer sciences teacher’s example focuses on subject knowledge: reading the label, calculating for a stated amount and recognizing what the information cannot establish. The actual course assignment determines what either instructor teaches. In another class, a family and consumer sciences instructor might use a weekly household cash-flow table to show how the timing of income and bills affects the balance. An education instructor could instead ask teacher candidates to design an activity and a rubric for teaching that concept.",
+    "roleA": {
+      "badgeTitle": "Education Teacher",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Postsecondary education instructor, teacher educator",
+      "keywords": "Lesson plan, learning objective, assessment rubric, observation"
+    },
+    "roleB": {
+      "badgeTitle": "Family and Consumer Sciences Teacher",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Postsecondary family and consumer sciences instructor",
+      "keywords": "Nutrition Facts label, family finance, household budget, laboratory"
+    },
+    "interviewBoundaryTitle": "Ask about the course",
+    "interviewBoundaryQuestions": [
+      "How are future educators’ lesson designs and field observations assessed in this appointment?",
+      "Which subject areas, projects and facilities would this family and consumer sciences appointment include?"
+    ],
+    "riasecBoundaryNote": "These three-letter labels rank the top three scores in FermatMind’s six-axis occupation vectors. O*NET also reports a shorter interest code. Interests suggest activities to explore; they do not establish qualifications, teaching skill or a hiring outcome."
+  },
+  "topology": {
+    "title": "Turn one label into two learning outcomes",
+    "summary": "A shared consumer document can serve different objectives. The person assigning the course decides which work the students must demonstrate.",
+    "ariaLabel": "Teaching-methods and consumer-sciences cycles connected by a food label",
+    "leftZoneTitle": "Education course",
+    "leftSteps": [
+      {
+        "title": "Define the objective",
+        "detail": "Identify what a future teacher should be able to explain or design. Make the result observable in a brief student response."
+      },
+      {
+        "title": "Plan an instructional move",
+        "detail": "Choose an activity and an exit ticket that show whether students can apply the serving multiplier. Anticipate a common misunderstanding without presuming every student has it."
+      },
+      {
+        "title": "Assess the design",
+        "detail": "Review whether the plan, question and feedback align with the stated objective. Give the teacher candidate a concrete revision, not merely a score."
+      }
+    ],
+    "centerZoneTitle": "Shared input",
+    "upperBridge": {
+      "title": "FDA example",
+      "line1": "Serving size and values per serving",
+      "line2": "A stated amount larger than one serving"
+    },
+    "lowerBridge": {
+      "title": "Different evidence",
+      "line1": "An instructional plan and feedback",
+      "line2": "An accurate calculation and a bounded explanation"
+    },
+    "rightZoneTitle": "Family and consumer sciences course",
+    "rightSteps": [
+      {
+        "title": "Name the consumer question",
+        "detail": "State the subject question and choose its evidence. For a household budget, separate a beginning weekly balance, income and expenses; for a food label, identify the stated amount and serving size."
+      },
+      {
+        "title": "Work with the information",
+        "detail": "Find the serving size and calculate the values for the stated amount. Distinguish a label serving from a recommendation of how much an individual should eat."
+      },
+      {
+        "title": "Evaluate the explanation",
+        "detail": "Check the arithmetic and whether the response describes the right amount. Ask students to identify information the label cannot provide."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare teaching methods and subject instruction",
+    "summary": "Either person can teach and assess students. The distinction in this example is what the course asks students to demonstrate.",
+    "roleAColumn": "Education teacher",
+    "roleBColumn": "Family and consumer sciences teacher",
+    "expandButtonLabel": "Show 4 more rows",
+    "collapseButtonLabel": "Hide 4 rows",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Work product",
+        "roleA": "A course plan, learning objective, observation prompt or rubric can help future educators examine instructional decisions. The specific assignment may also include research and advising.",
+        "roleB": "A course plan or applied project can teach subject matter such as nutrition and foods, family finance or family management. The position determines which areas are assigned.",
+        "defaultVisible": true
+      },
+      {
+        "id": "question",
+        "dimension": "Question for students",
+        "roleA": "How could a teacher detect a misunderstanding of serving size and provide feedback that helps a learner recalculate? The teaching decision itself becomes the object of assessment. In a financial-literacy lesson, a candidate could create a rubric for checking whether learners carry a weekly balance forward.",
+        "roleB": "What do the label values mean for a specified amount, and what can the label not tell a consumer? The subject interpretation and explanation become the object of assessment. In a family-finance lesson, students could use a cash-flow table to calculate a weekly ending balance and explain why payment timing matters.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "A syllabus, lesson plan, observation notes, learning objective, rubric and course platform support planning and feedback. Ask which tools the institution provides.",
+        "roleB": "A Nutrition Facts label, household budget, course project, spreadsheet and, where assigned, laboratory materials can support applied learning. Facilities and access vary by course.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Workload and trade-offs",
+        "roleA": "Preparing classes, reviewing teaching plans and providing specific feedback can compete with advising, field coordination or research. Ask how the appointment recognizes work beyond class meetings.",
+        "roleB": "Preparing demonstrations, evaluating applied projects and, if assigned, setting up laboratory work can compete with advising or research. Ask who supplies materials and what preparation time is recognized.",
+        "defaultVisible": true
+      },
+      {
+        "id": "evidence",
+        "dimension": "Evidence of learning",
+        "roleA": "Look for alignment among the objective, lesson activity, learner response and rubric. A teaching idea can be interesting without yet showing how learning will be observed. In a field placement, an education instructor may review an assigned observation and discuss a candidate’s instructional choices with a school mentor; the specific position determines that responsibility.",
+        "roleB": "Look for correct subject interpretation, a calculation with units, an explanation and a stated limit. A correct number without the amount or serving basis can mislead. For a budget project, an instructor can check whether the ending balance becomes the next week’s starting balance rather than treating monthly totals as a complete account of timing.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Preparation",
+        "roleA": "Graduate study and teaching evidence should fit the advertised education course. Teacher-preparation and field-supervision responsibilities can require additional experience or credentials in a specific posting.",
+        "roleB": "Graduate preparation and subject expertise should fit the department’s advertised course. Nutrition, family finance and other specialties are not interchangeable qualifications.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Authority and handoff",
+        "roleA": "The instructor assesses assigned course work under the institution’s procedures. A school partner’s placement or credential decision belongs to the designated authority, not automatically to the college instructor.",
+        "roleB": "The instructor assesses work within the assigned course. A classroom example is not individualized nutrition advice; laboratory procedures and supervision belong to the relevant institution and assignment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "contract",
+        "dimension": "Appointment terms",
+        "roleA": "Compare guaranteed pay, dates, sections, field visits, grading and benefits. Ask how teaching, research and service are evaluated before deciding that the title fits.",
+        "roleB": "Compare the same period, courses, project or laboratory preparation, benefits and any separately paid work. Do not presume summer courses or a renewed contract are guaranteed.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A serving-size misunderstanding reaches two classes",
+    "summary": "In this simulated case the same label supports a teaching-methods response and a consumer-science response.",
+    "triggerLabel": "In the classroom: ",
+    "triggerBody": "A student treats the calories for one serving as the calories for two servings. The education instructor wants future teachers to plan useful feedback. The family and consumer sciences instructor wants students to calculate the stated amount accurately. In this practice institution, the course lead reviews changes to an assignment and the assigned instructor uses the approved version.",
+    "triggerCaveat": "The scenario and approval arrangement are editorial. Actual assignments and authority depend on the institution.",
+    "rows": [
+      {
+        "stage": "Investigate the teaching move",
+        "roleLabel": "Education instructor",
+        "tone": "roleA",
+        "verifiedFacts": "The practice response reports one serving’s calories for a stated two-serving amount.",
+        "openGaps": "The response does not show why the student used that value.",
+        "actionAndApproval": "Propose a prompt that asks the learner to locate the serving size and count servings. Send the revised assignment to the designated course lead for review in this scenario."
+      },
+      {
+        "stage": "Correct the subject calculation",
+        "roleLabel": "Family and consumer sciences instructor",
+        "tone": "roleB",
+        "verifiedFacts": "The current FDA example lists 230 calories and 10 g added sugars per serving.",
+        "openGaps": "A label alone cannot determine an individual’s dietary needs or why the calculation was mistaken.",
+        "actionAndApproval": "Propose a question that shows the serving multiplier and reports both values for the stated amount. Submit the change to the designated lead rather than giving personal health advice."
+      },
+      {
+        "stage": "Review and implement",
+        "roleLabel": "Course lead and assigned instructor",
+        "tone": "roleB",
+        "verifiedFacts": "The two proposed changes have separate instructional objectives.",
+        "openGaps": "Neither proposed prompt has been approved or shown to establish every student’s understanding.",
+        "actionAndApproval": "The course lead reviews the proposals in this practice case. The assigned instructor implements the approved version. Keep any item without its approval or executor open."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A complete teaching handoff",
+    "recoveryAcceptanceCriteria": "The approved prompt specifies the label, amount, expected student work and matching criteria. The assigned instructor receives the approved version. If the approval or executor is missing, record the issue and keep it open.",
+    "defenseLayerNote": "A serving multiplier is not personal health advice. A lesson-plan score is not an occupational credential."
+  },
+  "payAndCerts": {
+    "title": "Pay, qualifications and the appointment",
+    "summary": "Use national employee estimates as context, then compare the actual course assignment, contract and preparation costs.",
+    "salaryHeading": "May 2025 national annual wages",
+    "salaryBody": "The national employee wage distributions overlap substantially even though the family and consumer sciences median is $520 higher. Annual 10th, 25th, median, 75th and 90th percentiles were $39,530, $53,770, $75,350, $97,590 and $126,860 for education teachers, compared with $47,830, $57,410, $75,870, $99,320 and $130,790 for family and consumer sciences teachers. The education 75th percentile exceeds the other field’s median; neither percentile is a promised salary or academic rank. May 2025 OEWS measures straight-time gross wages for covered wage and salary employees; self-employed workers, overtime premiums and employer benefit costs are excluded.\n\nA concrete California State University Fresno 2026–27 temporary lecturer pool lists $5,507–$6,677 per month for a master’s-qualified full-time assignment of 15 weighted teaching units. The posting says actual monthly salary is adjusted to assigned units and appointments depend on budget and enrollment. This is one employer’s academic-year pool, not a universal rate or a promise of future sections. Ask how contract dates, guaranteed workload, preparation, grading, benefits and separately paid duties affect an individual offer. OEWS publishes annual rather than hourly estimates for teaching occupations that generally do not work a standard 2,080-hour year; do not invent an hourly conversion.\n\nBoth paths can involve graduate study. Compare the first 60 months using tuition after aid, fees, actual assistantship wages or stipends, borrowing interest and the time before paid work. Account for unpaid gaps and personal costs, and do not count a stipend twice or assume a job lasts five years. Ask a prospective employer which subject expertise, degree and teaching evidence a specific position requires before paying for a program. This comparison is a cash-flow estimate, not a promise of admission, an appointment or future earnings.",
+    "certs": [
+      {
+        "name": "Institutional appointment",
+        "officialScope": "BLS says requirements vary by subject and institution; a doctorate is typical in four-year institutions and some community-college appointments may accept a master’s.",
+        "workplaceBoundary": "The hiring institution determines the position’s required field, qualifications and evidence. Some education appointments may require a teaching license.",
+        "verificationTips": "Read the actual vacancy and ask about required degree, teaching experience, scholarship, field duties and contract terms.",
+        "officialLinks": [
+          {
+            "label": "BLS postsecondary teachers",
+            "href": "https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm"
+          }
+        ]
+      },
+      {
+        "name": "California school credential example",
+        "officialScope": "California’s Commission on Teacher Credentialing says public elementary and secondary teachers need certification.",
+        "workplaceBoundary": "A K–12 credential rule is not a universal license requirement for college faculty. A particular teacher-preparation appointment can specify credentials or school experience.",
+        "verificationTips": "Check both the particular position and any school assignment with the employer and the Commission.",
+        "officialLinks": [
+          {
+            "label": "California credential FAQ",
+            "href": "https://www.ctc.ca.gov/credentials/faq/"
+          },
+          {
+            "label": "CSU curriculum and instruction lecturer pool",
+            "href": "https://csucareers.calstate.edu/en-us/job/556748/2627-ay-temporary-faculty-pool-lecturer-curriculum-instruction"
+          }
+        ]
+      },
+      {
+        "name": "New York school certificate example",
+        "officialScope": "New York State Education Department distinguishes professional and permanent classroom teacher certificates and registration by employment setting.",
+        "workplaceBoundary": "Those school certification rules do not by themselves establish a general postsecondary faculty license.",
+        "verificationTips": "Identify the school assignment, certificate and employment setting before using the state table; check faculty eligibility in the institution’s posting.",
+        "officialLinks": [
+          {
+            "label": "NYSED registration and continuing education table",
+            "href": "https://www.nysed.gov/teaching-initiatives/registration-and-ctle-chart"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the course and contract",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Course",
+        "question": "Which learning outcomes, subject areas and materials would I be responsible for, and who approves changes?"
+      },
+      {
+        "label": "Appointment",
+        "question": "What is guaranteed, and how are preparation, project assessment, fieldwork or laboratory duties recognized?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test an activity and check the conditions",
+    "summary": "A shared label does not make the two assignments identical. Select one skill to practice and one appointment condition to investigate.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "lesson",
+        "track": "roleA",
+        "label": "Align a lesson",
+        "summary": "Write an observable objective, activity and exit ticket. Check whether the response actually shows the learning you intended.",
+        "interviewQuestions": [
+          "How does the program evaluate a teaching demonstration or lesson plan?"
+        ]
+      },
+      {
+        "id": "label",
+        "track": "roleB",
+        "label": "Explain a cash-flow handoff",
+        "summary": "Use the CFPB weekly cash-flow table to identify beginning balance, income, expenses and ending balance. Explain why the next week starts with the previous ending balance; use invented figures rather than a real household’s financial information.",
+        "interviewQuestions": [
+          "Which subject topics and applied projects would this course include?"
+        ]
+      },
+      {
+        "id": "feedback",
+        "track": "roleA",
+        "label": "Respond to an error",
+        "summary": "Create a fictional answer that uses one serving for two. Draft a question that returns the learner to the amount and multiplier instead of simply marking it wrong.",
+        "interviewQuestions": [
+          "How much time is available for feedback on student work?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "planning",
+        "track": "roleA",
+        "label": "Preparation and grading",
+        "summary": "Ask how sections, students, grading and course preparation fit inside the appointment. Class contact time alone does not describe all the work.",
+        "interviewQuestions": [
+          "How are preparation and assessment included in the workload?"
+        ]
+      },
+      {
+        "id": "facilities",
+        "track": "roleB",
+        "label": "Materials and laboratory work",
+        "summary": "If the position includes demonstrations or laboratories, ask about facilities, setup, safety procedures and who is responsible for supervision. Do not infer these duties from the title.",
+        "interviewQuestions": [
+          "Which facilities and supplies are provided for the assigned course?"
+        ]
+      },
+      {
+        "id": "contract",
+        "track": "roleB",
+        "label": "Income and appointment dates",
+        "summary": "Review guaranteed sections, benefits, summer work, renewal and cancellation conditions in writing. Compare two offers over the same time period.",
+        "interviewQuestions": [
+          "When are course assignments confirmed and what is guaranteed?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which outcomes and student projects would I own in the first term?"
+    ],
+    "crossTrackNote": "An education course and a family and consumer sciences course may use the same material. Compare what students are asked to demonstrate and the actual contract.",
+    "offlinePrintHint": "Bring one completed activity and one question about the position to an instructor or hiring conversation."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Choose a next step that answers your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore interests in teaching, inquiry and practical subject work.",
+        "purposeHint": "Use it to find activities you want to try.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities and conditions.",
+        "purposeHint": "Use it when workload and appointment terms matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare two careers",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another occupation",
+        "description": "Compare another education or consumer-sciences occupation.",
+        "purposeHint": "Use it when another occupation is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare questions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Record your employer questions",
+        "description": "Record course, qualification and contract questions.",
+        "purposeHint": "Use it before a conversation about a specific opening.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Education Teachers, Postsecondary",
+        "href": "/en/career/jobs/education-teachers-postsecondary"
+      },
+      {
+        "label": "Family and Consumer Sciences Teachers, Postsecondary",
+        "href": "/en/career/jobs/family-and-consumer-sciences-teachers-postsecondary"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare the two faculty salaries?",
+      "answer": "An academic appointment can specify a monthly or academic-year salary tied to an assigned workload. In one 2026–27 Fresno lecturer pool, the listed full-time master’s range is $5,507–$6,677 per month for 15 weighted teaching units; actual monthly salary adjusts with assigned units, and budget and enrollment affect appointments. This is a single posting, not a universal pay scale or a guarantee of later courses. Ask how teaching, scholarship, supervision and service enter rank or pay review. For an entry role, check whether assigned work develops lesson design or consumer-science instruction rather than only indefinite support. Compare similar institutions and experience levels over the same period, including guaranteed sections, unpaid gaps, benefits and personal costs."
+    },
+    {
+      "id": "same-case",
+      "question": "Can both courses use the same nutrition label?",
+      "answer": "Yes. An education course can assess the design of instruction and feedback; a family and consumer sciences course can assess interpretation of the label and the student’s reasoning. The assignment’s stated learning outcome determines which evidence matters."
+    },
+    {
+      "id": "degree",
+      "question": "What degree do I need for a college teaching appointment?",
+      "answer": "BLS says a doctorate is typical at four-year institutions and some community-college positions may accept a master’s. Requirements vary by institution and subject. Check the advertised degree, disciplinary field, teaching experience and research expectations for the actual course."
+    },
+    {
+      "id": "license",
+      "question": "Is a school teaching license required to teach at a college?",
+      "answer": "Do not treat a K–12 license as a universal college faculty requirement. A specific education appointment can ask for a teaching credential or school experience. Separate qualifications for a school assignment from the institution’s requirements for a postsecondary course."
+    },
+    {
+      "id": "lab",
+      "question": "Will family and consumer sciences faculty teach in a laboratory?",
+      "answer": "Some assignments can include applied or laboratory work, but a title does not establish a particular facility, safety duty or approval authority. Ask which course is assigned, which materials are provided and who supervises the work."
+    },
+    {
+      "id": "transition",
+      "question": "Can subject expertise support a move into education teaching?",
+      "answer": "It can be relevant to a position preparing teachers in that subject. The appointment may also require education-related study, teaching experience or research evidence. Compare your qualifications with the specific posting before assuming the subject expertise alone is sufficient."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "Software can help format a draft rubric or organize arithmetic. The instructor still needs to verify the source, calculation, alignment with the learning objective and feedback before using it. Follow institutional rules for student information and permitted tools; a generated explanation is not proof that a learner understands the serving calculation."
+    },
+    {
+      "id": "finance",
+      "question": "What does family finance work look like in a course?",
+      "answer": "An instructor might use the CFPB cash-flow worksheet to show how income and bill timing changes a weekly balance. In its printed example, the $250 starting balance plus $300 and $100 receipts gives $650; subtracting expenses of $200, $35 and $15 leaves $400, which becomes the next week’s starting balance. A family and consumer sciences course can assess the calculation and explanation. An education course can assess the activity and feedback a future teacher designs around that same process. The example is educational, not personal financial advice."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build a teaching-methods or consumer-science portfolio",
+    "summary": "Choose one track using the CFPB weekly cash-flow worksheet and the IES guide to teacher-delivered behavioral interventions in grades K–5 linked in the sources. Use fictional examples; these artifacts are neither credentials nor personal financial advice.",
+    "tracks": [
+      {
+        "id": "education",
+        "title": "Education methods track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the IES guide to teacher-delivered behavioral interventions in grades K–5 and select two recommendations about classroom behavior. Write a source note explaining each recommendation and its purpose; distinguish the guide’s wording from your own proposed K–5 classroom use."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the CFPB cash-flow worksheet on PDF page 102 to make a 20-minute teacher-preparation lesson. State one measurable objective about carrying the ending balance into the next week, and include a timed activity and exit ticket. Use only fictional figures."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a rubric with three observable criteria and two levels for the lesson plan. Score two invented teacher-candidate plans, including one that fails to explain the weekly carryover. Explain each score and one specific feedback action."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Develop a field-observation feedback note using a simulated K–5 classroom lesson: identify one observable behavior-related teaching action, one uncertainty and a question for the candidate. Compare that action with a named recommendation from the IES K–5 behavioral intervention guide, and revise the note if it confuses observation with inference."
+          }
+        ]
+      },
+      {
+        "id": "consumer",
+        "title": "Family and consumer sciences track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the CFPB cash-flow worksheet on PDF page 102. Make a field guide showing how beginning balance, income, expenses and ending balance connect across weeks. Use an invented household with no names or account numbers."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a four-week fictional income and bill calendar. Transfer its figures to the CFPB weekly table and calculate each ending balance, carrying it into the next week. Have another reader check the arithmetic and timing."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a family-finance course assignment asking students to explain how payment timing affects a weekly balance. Create two fictional student responses and score their arithmetic, carryover and explanation using a three-criterion subject rubric."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the FDA serving-size guide linked below to prepare a separate one-page consumer-information handout explaining the difference between serving size and a recommendation. Include one source citation and an uncertainty a label alone cannot resolve; do not provide individualized dietary advice."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupation duties and preparation",
+      "links": [
+        {
+          "label": "O*NET education teachers",
+          "href": "https://www.onetonline.org/link/summary/25-1081.00"
+        },
+        {
+          "label": "O*NET family and consumer sciences teachers",
+          "href": "https://www.onetonline.org/link/summary/25-1192.00"
+        },
+        {
+          "label": "BLS postsecondary teachers",
+          "href": "https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 national employee wages",
+      "links": [
+        {
+          "label": "Education teacher wages",
+          "href": "https://www.onetonline.org/link/localwages/25-1081.00"
+        },
+        {
+          "label": "Family and consumer sciences wages",
+          "href": "https://www.onetonline.org/link/localwages/25-1192.00"
+        },
+        {
+          "label": "OEWS methods, pages 4–5",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "School certification and appointment examples",
+      "links": [
+        {
+          "label": "California Commission credential FAQ",
+          "href": "https://www.ctc.ca.gov/credentials/faq/"
+        },
+        {
+          "label": "NYSED registration table",
+          "href": "https://www.nysed.gov/teaching-initiatives/registration-and-ctle-chart"
+        },
+        {
+          "label": "CSU curriculum and instruction lecturer pool",
+          "href": "https://csucareers.calstate.edu/en-us/job/556748/2627-ay-temporary-faculty-pool-lecturer-curriculum-instruction"
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "FDA Nutrition Facts teaching example",
+      "links": [
+        {
+          "label": "FDA example and guidance, pages 1–2",
+          "href": "https://www.fda.gov/media/135197/download?aff_id=1242#page=1"
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Teaching and family finance resources",
+      "requiresPlugin": "thirtyDay",
+      "links": [
+        {
+          "label": "IES teacher-delivered behavioral interventions in grades K–5",
+          "href": "https://ies.ed.gov/ncee/wwc/PracticeGuide/31"
+        },
+        {
+          "label": "FDA serving size guidance",
+          "href": "https://www.fda.gov/food/nutrition-facts-label/serving-size-nutrition-facts-label"
+        }
+      ]
+    },
+    {
+      "id": "cash-flow",
+      "title": "Household cash-flow example",
+      "links": [
+        {
+          "label": "CFPB weekly cash-flow worksheet, PDF page 102",
+          "href": "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_financial-empowerment_toolkit.pdf#page=102"
+        }
+      ]
+    }
+  ],
+  "desktopExercise": {
+    "sectionTitle": "One food label, two teaching decisions",
+    "summary": "Choose a track and use the FDA example on paper. This exercise is not individual health advice.",
+    "publicLinksHeading": "Public materials: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "FDA Nutrition Facts labels, page 1",
+        "href": "https://www.fda.gov/media/135197/download?aff_id=1242#page=1",
+        "note": "Use the current label on the right."
+      }
+    ],
+    "factSummaryHeading": "Offline label card: ",
+    "factSummarySegments": [
+      {
+        "text": "The FDA’s current sample label lists 8 servings per container. One serving is 2/3 cup (55 g), with 230 calories and 10 g added sugars per serving. For this practice case, the amount is 1 1/3 cups. FDA explains that a serving size is not a recommendation for how much to eat."
+      },
+      {
+        "text": "Practice class: students have the label and paper. Track A prepares a teaching-methods activity for future educators. Track B prepares a family and consumer sciences question. Evaluate the work using the checks below. The numbers describe the stated amount of this sample, not anyone’s individual needs."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Design a teaching activity",
+      "instruction": "Write a learning objective, one short activity and an exit-ticket question about calculating the label values for 1 1/3 cups. Show the expected calculation and one feedback action for a student who writes 230 calories."
+    },
+    "taskB": {
+      "title": "Track B: Explain the consumer information",
+      "instruction": "Write a subject question asking students to calculate calories and added sugars for 1 1/3 cups. Show the arithmetic, explain what the numbers describe and identify a conclusion the label alone cannot support."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common items and both items for that track.",
+    "rubricItems": [
+      "Common: Identify 1 1/3 cups as two servings and calculate 460 calories and 20 g added sugars.",
+      "Common: Tie the result to the stated amount and avoid an individual health recommendation.",
+      "Track A: Connect an observable objective, activity and exit ticket.",
+      "Track A: Respond to the 230-calorie error with feedback that returns to the serving multiplier.",
+      "Track B: Give a subject question and show multiplication for both values.",
+      "Track B: Name a conclusion that the label alone cannot establish."
+    ],
+    "sampleAnswerALabel": "Education sample: ",
+    "sampleAnswerA": "Objective: the teacher candidate will design an explanation that lets a student calculate label values for a stated amount. Have the student mark one serving as 2/3 cup and compare it with 1 1/3 cups. Exit ticket: how many calories and grams of added sugars are in that amount, and what multiplier did you use? Two servings give 2 × 230 = 460 calories and 2 × 10 = 20 g added sugars. If the student writes 230 calories, ask them to find the serving size and count the servings in the stated amount.",
+    "sampleAnswerBLabel": "Family and consumer sciences sample: ",
+    "sampleAnswerB": "On this label, what are the calories and added sugars for 1 1/3 cups? Show how you use the serving size. Since 1 1/3 cups is twice 2/3 cup, the stated amount contains 2 × 230 = 460 calories and 2 × 10 = 20 g added sugars. These values describe that quantity of this sample food. The label alone cannot tell us whether a particular person should eat that amount: the question gives no individual context and does not call for health advice."
+  }
+}

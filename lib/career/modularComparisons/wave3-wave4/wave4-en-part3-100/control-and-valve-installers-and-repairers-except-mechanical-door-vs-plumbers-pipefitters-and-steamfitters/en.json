@@ -1,0 +1,519 @@
+{
+  "pairId": "control-and-valve-installers-and-repairers-except-mechanical-door-vs-plumbers-pipefitters-and-steamfitters",
+  "locale": "en",
+  "title": "Control and Valve Repairer vs. Plumber: Device Diagnosis or Piping Systems?",
+  "shortTitle": "Control and Valve Repairer vs. Plumber",
+  "description": "Compare control and valve repair with plumbing and pipefitting through everyday work, training, wages, working conditions, and a paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A building has water in its pipes, but a regulating device is giving an unexpected reading. One worker may be asked to investigate the control or valve; another may be responsible for installing or repairing the piping and connections around it. The first path centers on devices, their condition, and maintenance records. The second centers on piping systems, fixtures, layouts, and connections. Actual assignments can overlap, and neither title alone tells you who is authorized to perform a particular task.",
+    "roleA": {
+      "badgeTitle": "Control and valve installer or repairer",
+      "riasecLabel": "Holland RCI",
+      "aliases": "The occupational category covers control and valve installers and repairers, except mechanical door work.",
+      "keywords": "Regulators · gauges · valves · maintenance records"
+    },
+    "roleB": {
+      "badgeTitle": "Plumber, pipefitter, or steamfitter",
+      "riasecLabel": "Holland RCI",
+      "aliases": "The occupational category groups plumbers, pipefitters, and steamfitters, whose individual assignments can differ.",
+      "keywords": "Piping · fittings · drawings · fixtures"
+    },
+    "interviewBoundaryTitle": "Two questions that separate the offers",
+    "interviewBoundaryQuestions": [
+      "Will the control and valve role involve troubleshooting and documented device maintenance, or mainly routine replacement and peripheral tasks?",
+      "Will the plumbing or pipefitting role develop piping layout and installation skills, or focus on a narrower service or support assignment?"
+    ],
+    "riasecBoundaryNote": "The labels describe interest patterns associated with these occupations in FermatMind's career data. Interest does not establish skill, physical readiness, licensing, or suitability for a particular assignment."
+  },
+  "topology": {
+    "title": "A device and a piping system: related work, different outputs",
+    "summary": "These are occupational responsibilities, not instructions for performing work. The actual work sequence and authority depend on the employer, site, equipment, and law.",
+    "ariaLabel": "Three stages for control and valve work and three stages for plumbing and pipefitting, connected by shared information and authorization.",
+    "leftZoneTitle": "Control and valve installer or repairer",
+    "leftSteps": [
+      {
+        "title": "Identify the device and concern",
+        "detail": "Read the work order and identify the regulator, valve, meter, or control device and the reported symptom. A device name alone does not establish its current condition."
+      },
+      {
+        "title": "Investigate and maintain",
+        "detail": "Depending on the assignment, the work can include inspecting, testing, repairing, or calibrating equipment. The technician uses the equipment and procedures provided for that job."
+      },
+      {
+        "title": "Record and hand off",
+        "detail": "The maintenance record can identify test results, materials, repairs, and unresolved questions. The person receiving that information still needs the actual approval and release process."
+      }
+    ],
+    "centerZoneTitle": "Shared system information",
+    "upperBridge": {
+      "title": "A common installation",
+      "line1": "A control device and connected piping can be parts of one installation.",
+      "line2": "A finding about one component does not establish the condition of the whole system."
+    },
+    "lowerBridge": {
+      "title": "Separate decisions",
+      "line1": "Each worker communicates observations and the limits of the available information.",
+      "line2": "Site authorization and any required inspection remain decisions for the responsible people."
+    },
+    "rightZoneTitle": "Plumber, pipefitter, or steamfitter",
+    "rightSteps": [
+      {
+        "title": "Read the system assignment",
+        "detail": "Review drawings, specifications, and the assigned scope to understand the piping route, connections, fixtures, and materials involved."
+      },
+      {
+        "title": "Build or repair the system",
+        "detail": "The occupation includes measuring, laying out, assembling, installing, and repairing pipe and fittings. A plumber's service call and an industrial pipefitting assignment can look quite different."
+      },
+      {
+        "title": "Communicate the work",
+        "detail": "A useful handoff identifies the section and connections involved and separates completed information from an unresolved question. A note does not replace the required inspection or release."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences that affect the choice",
+    "summary": "The first four rows cover the work and its costs. Expand the remaining four for entry, authority, employers, and progression.",
+    "roleAColumn": "Control and valve installer or repairer",
+    "roleBColumn": "Plumber, pipefitter, or steamfitter",
+    "expandButtonLabel": "Show 4 more dimensions",
+    "collapseButtonLabel": "Hide entry, authority, employers, and progression",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Immediate output",
+        "roleA": "A documented device inspection, repair, or maintenance outcome, with the equipment and unresolved observations identified.",
+        "roleB": "A piping or fixture installation or repair that follows the assigned drawings and specifications, with connections and outstanding information identified.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "Pressure gauges, meters, regulators, valves, hand tools, and precision testing equipment appear in the occupational task descriptions. A particular job may use only part of this range.",
+        "roleB": "Pipe, fittings, measuring instruments, levels, pipe threaders, and joining equipment are associated with the occupation. Materials and joining methods depend on the actual system.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Working conditions and real costs",
+        "roleA": "Device work can mean moving between equipment locations, troubleshooting under time pressure, and working around hazardous energy or process equipment. A person who wants a predictable desk day should inspect the actual schedule and site conditions.",
+        "roleB": "Construction, maintenance, and service work can involve awkward positions, lifting, travel, confined areas, or urgent calls. Outdoor work, hot piping, and customer-facing service may affect whether an attractive hourly rate feels worthwhile.",
+        "defaultVisible": true
+      },
+      {
+        "id": "thinking",
+        "dimension": "The question you work on",
+        "roleA": "What device is involved, what does the documented reading or test show, and what remains unknown? Troubleshooting requires care with the identity of the equipment and the quality of the record.",
+        "roleB": "Where should the assigned piping and connections go, what materials and dimensions are specified, and what must the next person know? The work connects drawings with a physical system.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and entry",
+        "roleA": "The route depends on the device, employer, and assignment. A course may introduce controls or maintenance, but its title alone does not establish authorization to work on electrical, gas, or pressurized equipment.",
+        "roleB": "BLS identifies a high school diploma or equivalent and apprenticeship as typical entry preparation for the broad occupational category. A specific employer or state can impose different requirements.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Responsibility and sign-off",
+        "roleA": "The technician can document assigned work and observations. A maintenance note does not by itself authorize energizing, opening, or returning equipment to service.",
+        "roleB": "A worker's assigned installation or repair does not automatically confer contractor licensing, permit, inspection, or final acceptance authority. Those responsibilities depend on the job and jurisdiction.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and industry cycles",
+        "roleA": "Opportunities can be tied to utilities, facilities, and industrial maintenance. Maintenance work and capital projects have different staffing drivers; local vacancies determine the actual mix.",
+        "roleB": "Construction contractors, service businesses, and industrial employers can use these skills. New construction, building service, and plant maintenance follow different demand cycles; a broad national category does not predict your local openings.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Moving forward",
+        "roleA": "A useful next step is deeper responsibility for diagnosing and documenting the specific devices used by the employer. Experience with a control does not automatically qualify someone for a different trade or system.",
+        "roleB": "Progress can involve broader piping layouts, more complex installations, or a licensed role where required. An apprenticeship or course is not itself proof of contractor status or authority to sign off a project.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One valve location, two different records",
+    "summary": "This paper scenario distinguishes a device record from a piping handoff. It is a document exercise and does not authorize physical work.",
+    "triggerLabel": "Scenario: ",
+    "triggerBody": "A maintenance note identifies regulator R-2 and says a reading needs review; it does not contain a disposition. A separate piping note identifies the north connection as documented and the south connection as awaiting confirmation. A draft handoff mentions the south connection without preserving that uncertainty.",
+    "triggerCaveat": "The identifiers and records are supplied solely for this desk exercise. They are not measurements or evidence about an actual installation.",
+    "rows": [
+      {
+        "stage": "1. Device record",
+        "roleLabel": "Control and valve worker",
+        "tone": "roleA",
+        "verifiedFacts": "The exercise note identifies R-2 and records that its reading needs review.",
+        "openGaps": "The record contains no disposition and does not establish the status of either piping connection.",
+        "actionAndApproval": "Prepare an internal paper note retaining the unknown disposition and pass it to the other track. Do not declare the device ready for use."
+      },
+      {
+        "stage": "2. Piping record",
+        "roleLabel": "Plumber or pipefitter",
+        "tone": "roleB",
+        "verifiedFacts": "The north connection is documented; the south connection is awaiting confirmation.",
+        "openGaps": "The north record does not establish the south connection's status or resolve the device reading.",
+        "actionAndApproval": "Correct the draft to retain the south-connection gap and send the combined paper record to the designated reviewer. Do not infer system readiness."
+      },
+      {
+        "stage": "3. Document review",
+        "roleLabel": "Reviewer and coordinator",
+        "tone": "neutral",
+        "verifiedFacts": "The draft can identify the separate records and both unresolved questions.",
+        "openGaps": "A completed draft does not establish approval or a field decision.",
+        "actionAndApproval": "A returned draft is corrected and resubmitted. After reviewer approval, a separate coordinator decides whether the internal record may be sent to the designated recordkeeper."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When is the paper handoff complete?",
+    "recoveryAcceptanceCriteria": "The record names R-2, preserves the unknown disposition, distinguishes north from south, and retains south as awaiting confirmation. A returned draft is corrected and reviewed again. Reviewer approval precedes the coordinator's separate decision about sending the internal record. This is document completion only.",
+    "defenseLayerNote": "Document review, equipment status, piping status, and authorization to conduct or resume field work are separate matters."
+  },
+  "payAndCerts": {
+    "title": "Pay, training, and credentials",
+    "summary": "National employee wages frame the search; the terms of a real offer determine the comparison.",
+    "salaryHeading": "Understand the overlapping wage distributions",
+    "salaryBody": "The control and valve occupation has the higher national median in this comparison, but the distributions overlap: the plumbing group's 75th percentile is above the control and valve median. May 2025 U.S. annual OEWS estimates at the 10th, 25th, 50th, 75th, and 90th percentiles were $45,910, $54,950, $74,340, $97,120, and $112,500 for control and valve installers and repairers, and $44,150, $50,190, $63,800, $85,110, and $108,420 for plumbers, pipefitters, and steamfitters. They describe covered wage and salary employees, not self-employed business profits; straight-time wages exclude overtime premiums and benefits. Percentiles are not career stages or a forecast of an individual offer.\n\nFor an actual offer, separate the hourly base and guaranteed hours from overtime, shift differentials, travel pay, bonuses, and benefits. Ask how a trainee's pay changes during documented progression and whether classroom time, tuition, books, tools, or travel are paid by the worker. Apprenticeship can provide earnings while learning, but its terms differ by program. A short paid course, an unpaid course, and a paid apprenticeship have different cash-flow consequences even before comparing the eventual hourly wage.\n\nCompare offers in the same area and at a similar experience level. Annualize guaranteed base pay using guaranteed hours, list conditional additions separately, and subtract commuting, equipment, training, and borrowing costs. Then compare benefits and the schedule. By year five, accumulated earnings depend on paid learning time, actual hours, tuition or debt, and raises; the national distributions do not establish which individual will have earned more.",
+    "certs": [
+      {
+        "name": "Registered apprenticeship",
+        "officialScope": "A registered apprenticeship is a structured route combining paid work and related instruction under a registered program.",
+        "workplaceBoundary": "Program completion and a state or local license are distinct questions. The program and jurisdiction determine the requirements for a particular role.",
+        "verificationTips": "Ask for the program's registration, wage schedule, instructional costs, duration, and the work experience it provides.",
+        "officialLinks": [
+          {
+            "label": "U.S. Department of Labor: Apprenticeship",
+            "href": "https://www.apprenticeship.gov/"
+          }
+        ]
+      },
+      {
+        "name": "California C-36 plumbing contractor classification",
+        "officialScope": "California CSLB describes C-36 plumbing contracting, including piping, gas or water systems and maintenance of regulating valves within the classification.",
+        "workplaceBoundary": "C-36 is a contractor classification; it does not mean that every employee performing either occupation must personally hold this contractor license.",
+        "verificationTips": "Identify the contracting business and actual work scope, then check the current state and local rules.",
+        "officialLinks": [
+          {
+            "label": "California CSLB C-36 classification",
+            "href": "https://www2.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C36"
+          }
+        ]
+      },
+      {
+        "name": "Texas journeyman plumber license",
+        "officialScope": "Texas State Board of Plumbing Examiners lists qualifying routes for the journeyman examination, including specified prior registration or license status and at least 8,000 hours of trade experience.",
+        "workplaceBoundary": "The requirements concern this particular individual license and do not automatically determine every valve technician's status or authorize a plumbing business.",
+        "verificationTips": "Check the full current prerequisites, experience documentation, examination and work scope with the Texas board.",
+        "officialLinks": [
+          {
+            "label": "Texas Board: journeyman plumber",
+            "href": "https://tsbpe.texas.gov/license-types/journeyman/"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Consider skills and conditions separately",
+    "summary": "Select the questions relevant to you. Neither column is a score or proof that you are qualified to work on equipment or piping.",
+    "skillsHeading": "Work you want to learn",
+    "skillsOptions": [
+      {
+        "id": "device",
+        "track": "roleA",
+        "label": "Device diagnosis",
+        "summary": "You want to understand how a regulator, meter, or valve is identified, documented, and evaluated within an assigned maintenance process.",
+        "interviewQuestions": [
+          "Which devices and diagnostic records would a new hire learn, and who reviews the work?"
+        ]
+      },
+      {
+        "id": "system",
+        "track": "roleB",
+        "label": "Piping layout and connections",
+        "summary": "You want to connect drawings and specifications with pipe, fittings, fixtures, and the work of other trades.",
+        "interviewQuestions": [
+          "How much of the position involves learning layout and assembly rather than only moving material or assisting?"
+        ]
+      },
+      {
+        "id": "records",
+        "label": "Precise handoffs",
+        "summary": "You are willing to identify the specific component and keep unresolved information visible instead of assuming that another record answers it.",
+        "interviewQuestions": [
+          "Who receives an incomplete maintenance or installation record?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can accept",
+    "conditionsOptions": [
+      {
+        "id": "physical",
+        "label": "Physical setting",
+        "summary": "Consider lifting, awkward spaces, site travel, and exposure to equipment or piping as part of the decision.",
+        "interviewQuestions": [
+          "What physical tasks, environments, and protective arrangements apply to this assignment?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Hours and travel",
+        "summary": "Emergency calls, overtime, commute, and shifts can change the practical value of a wage.",
+        "interviewQuestions": [
+          "Which hours are guaranteed, and how are calls, travel, overtime, and shift work compensated?"
+        ]
+      },
+      {
+        "id": "learning",
+        "label": "Supervised learning",
+        "summary": "Both routes require learning the specific equipment and procedures of the job; prior experience should not be treated as universal authorization.",
+        "interviewQuestions": [
+          "What training is paid, who supervises it, and how is progression documented?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What equipment, piping system, and work setting would I actually encounter?",
+      "What pay and hours are guaranteed, and which additions are conditional?",
+      "Who supervises training and makes the relevant inspection or release decisions?"
+    ],
+    "crossTrackNote": "Keep skill interests separate from conditions. Enjoying troubleshooting does not make an unacceptable schedule acceptable, and interest in piping does not replace training or licensing.",
+    "offlinePrintHint": "Save or print your selected questions for a conversation with an employer or training provider."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: identify two unresolved records",
+    "summary": "Choose one track and use only the information below. Read and write on paper or a screen; do not handle a valve, pipe, electrical equipment, or a real work order.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public background: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Desk exercise records: ",
+    "publicLinks": [
+      {
+        "label": "Emerson 24000 bulletin, Table 2, PDF page 5",
+        "href": "https://www.emerson.com/is/content/emerson/en/final-control/flow-controls/documents/d103327x012.pdf#page=5",
+        "note": "Valve table lists Cv values at 100% opening, not an installed configuration."
+      },
+      {
+        "label": "Plastics Pipe Institute TR-49, Table 1, PDF page 12",
+        "href": "https://plasticpipe.org/common/Uploaded%20files/Technical/PPI-TR-49.pdf#page=12",
+        "note": "Read only the published nominal dimensions; the exercise does not authorize pipe work."
+      }
+    ],
+    "factSummarySegments": [
+      {
+        "text": "Simulated valve record: Fisher 24000, NPS 1/2, 0.8125-inch orifice, 0.50-inch travel, series 577; the draft lists Cv 5. The table instead lists 4 or 6 at 100% plug opening. The installed configuration is unknown."
+      },
+      {
+        "text": "Simulated piping record: a draft lists nominal 3/4 IPS pipe diameter as 0.840 inches. PPI Table 1 lists 3/4 IPS at 1.050 inches and 1/2 IPS at 0.840 inches. The actual pipe identity is unknown; the table does not authorize material selection."
+      },
+      {
+        "text": "Paper route: A sends to B, then reviewer; correct and resubmit returns. After reviewer approval, a separate coordinator decides whether to approve sending to the designated recordkeeper. This is not site work authorization."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: device note",
+      "instruction": "Compare the valve record with the specified source row and state the discrepancy, unknown configuration and simulated paper route. Do not choose a component."
+    },
+    "taskB": {
+      "title": "Track B: piping note",
+      "instruction": "Compare both nominal pipe sizes with the source table and explain the discrepancy, unknown identity and simulated paper route. Do not select or handle pipe."
+    },
+    "rubricTitle": "Check your paper note",
+    "rubricHeading": "Shared and track-specific checks",
+    "rubricPassRule": "Choose one track. Meet both common items and both items for that track; the full list contains six items.",
+    "rubricItems": [
+      "Common: Identify both records and the approval route as simulated; do not infer equipment suitability or authorize site work.",
+      "Common: Send A to B to reviewer; correct and resubmit returns. After reviewer approval a separate coordinator decides whether to approve sending to the designated recordkeeper.",
+      "Track A: Identify NPS 1/2, 0.8125-inch orifice, 0.50-inch travel, series 577 and Cv 4 or 6 at 100% opening.",
+      "Track A: Flag the draft value 5 and retain the installed configuration as unknown.",
+      "Track B: State that 3/4 IPS is 1.050 inches and 1/2 IPS is 0.840 inches in the source table.",
+      "Track B: Flag the draft mismatch and retain actual pipe identity as unknown."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "The valve and pipe records and their approval route are simulated. Fisher Table 2 lists Cv 4 or 6 for NPS 1/2, 0.8125-inch orifice, 0.50-inch travel and series 577 at 100% opening. The draft's 5 differs and the installed configuration is unknown. A sends to B and then reviewer; correct and resubmit returns. After approval, a separate coordinator decides whether to approve sending to the recordkeeper. This does not authorize site work.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "The valve and pipe records and their approval route are simulated. PPI Table 1 gives 3/4 IPS as 1.050 inches and 1/2 IPS as 0.840 inches. The 3/4 draft entry is inconsistent; actual pipe identity is unknown. A sends to B and then reviewer; correct and resubmit returns. After approval, a separate coordinator decides whether to approve sending to the recordkeeper. The paper comparison does not select pipe or authorize site work."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the tool that answers your current question; you do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore the activities that interest you before narrowing your options.",
+        "purposeHint": "Use it when you are still deciding what kinds of work to investigate.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Consider work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities and conditions that matter to your planning.",
+        "purposeHint": "Use it when the working environment is central to your choice.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another two occupations side by side.",
+        "purposeHint": "Use it when your shortlist includes a different occupation.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your next action",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Organize your questions",
+        "description": "Keep a record of the pay, training, and working conditions you want to check.",
+        "purposeHint": "Use it before talking with an employer or training provider.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Control and valve installers and repairers",
+        "href": "/en/career/jobs/control-and-valve-installers-and-repairers-except-mechanical-door"
+      },
+      {
+        "label": "Plumbers, pipefitters, and steamfitters",
+        "href": "/en/career/jobs/plumbers-pipefitters-and-steamfitters"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between these careers?",
+      "answer": "Choose the control and valve path to investigate work focused on regulating devices and their maintenance; investigate plumbing or pipefitting if your interest is piping, connections, fixtures, and system layout. The occupations can meet at the same installation, and actual duties may overlap."
+    },
+    {
+      "id": "pay",
+      "question": "Which career pays more?",
+      "answer": "The 2025 national median is higher for control and valve installers and repairers, but the distributions overlap and neither number predicts an individual offer. Compare base pay and guaranteed hours first, then overtime, shift pay, bonuses, and benefits. Check what documented training or responsibility affects the employer's grade and raise criteria. Avoid a role that leaves you indefinitely on peripheral tasks if your goal is to learn the occupation's central work. For same-area, same-level offers, annualize guaranteed pay and account separately for conditional pay, travel, tuition, tools, schedule, and benefits."
+    },
+    {
+      "id": "degree",
+      "question": "Do I need a college degree?",
+      "answer": "A four-year degree is not the only route into these occupations. BLS identifies a high school diploma or equivalent and apprenticeship as typical entry preparation for the broad plumber, pipefitter, and steamfitter category. Control and valve entry depends on the employer and device. A course or apprenticeship should be evaluated for its content, costs, paid experience, and relevance to the actual assignment."
+    },
+    {
+      "id": "license",
+      "question": "Can one license cover every job in both occupations?",
+      "answer": "No single title answers every licensing question. California's C-36 is a plumbing contractor classification that includes defined piping and regulating-valve work. Texas lists a journeyman plumber application route with specified registration or license status and at least 8,000 trade hours. A business classification and an individual's license are different; confirm the exact work, employer and local requirements."
+    },
+    {
+      "id": "switch",
+      "question": "Can I move from one path to the other?",
+      "answer": "You can explore a transition, but experience with one device or piping assignment does not automatically establish qualification for the other. Compare the new employer's training, supervision, required experience, and any state or local licensing requirements. A familiar valve in a piping system can be an entry point for learning without making the two occupations interchangeable."
+    },
+    {
+      "id": "automation",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "Microsoft Excel's documented AutoFilter can show rows meeting a column criterion, such as an equipment identifier or a missing entry in a material register. This feature does not establish adoption in either occupation. A generated summary can omit the device identifier or an unresolved condition; a person must compare it with the source and follow the responsible review route. Software does not establish equipment condition or authorize field work."
+    },
+    {
+      "id": "choice",
+      "question": "Which role should I investigate first?",
+      "answer": "Start with control and valve work if diagnosing specific devices and recording maintenance outcomes interests you. Start with plumbing or pipefitting if you want to understand piping routes, fittings, fixtures, and installation. In either case, compare the actual site's physical demands, schedule, paid training, local vacancies, and opportunities to learn the central work before deciding."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation-pay",
+      "title": "U.S. occupational work and wages",
+      "links": [
+        {
+          "label": "O*NET: Control and Valve Installers and Repairers",
+          "href": "https://www.onetonline.org/link/summary/49-9012.00",
+          "note": "Occupational tasks and scope; SOC 49-9012.00."
+        },
+        {
+          "label": "O*NET: Plumbers, Pipefitters, and Steamfitters",
+          "href": "https://www.onetonline.org/link/summary/47-2152.00",
+          "note": "Occupational tasks and scope; SOC 47-2152.00."
+        },
+        {
+          "label": "O*NET: Control and valve 2025 national wages",
+          "href": "https://www.onetonline.org/link/localwages/49-9012.00",
+          "note": "2025 U.S. annual wage percentile table."
+        },
+        {
+          "label": "O*NET: Plumbing and pipefitting 2025 national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2152.00",
+          "note": "2025 U.S. annual wage percentile table."
+        },
+        {
+          "label": "BLS: Education and training by occupation",
+          "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm",
+          "note": "Typical education and training assignments; not an individual hiring requirement."
+        }
+      ]
+    },
+    {
+      "id": "training-state",
+      "title": "Training and state examples",
+      "links": [
+        {
+          "label": "U.S. Department of Labor apprenticeship",
+          "href": "https://www.apprenticeship.gov/"
+        },
+        {
+          "label": "California CSLB C-36",
+          "href": "https://www2.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C36"
+        },
+        {
+          "label": "Texas Board journeyman plumber",
+          "href": "https://tsbpe.texas.gov/license-types/journeyman/"
+        }
+      ]
+    },
+    {
+      "id": "exercise-and-software",
+      "title": "Exercise and software",
+      "links": [
+        {
+          "label": "Emerson 24000 bulletin, Table 2, PDF page 5",
+          "href": "https://www.emerson.com/is/content/emerson/en/final-control/flow-controls/documents/d103327x012.pdf#page=5",
+          "note": "Valve table lists Cv values at 100% opening, not an installed configuration."
+        },
+        {
+          "label": "Plastics Pipe Institute TR-49, Table 1, PDF page 12",
+          "href": "https://plasticpipe.org/common/Uploaded%20files/Technical/PPI-TR-49.pdf#page=12",
+          "note": "Read only the published nominal dimensions; the exercise does not authorize pipe work."
+        },
+        {
+          "label": "Microsoft Excel AutoFilter",
+          "href": "https://support.microsoft.com/en-us/office/filter-data-in-a-range-or-table-01832226-31b5-4568-8806-38c37dcc180e",
+          "note": "Filtering capability, not evidence of adoption."
+        }
+      ]
+    }
+  ]
+}

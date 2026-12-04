@@ -1,0 +1,535 @@
+{
+  "pairId": "electrical-and-electronics-drafters-vs-electronics-engineers-except-computer",
+  "locale": "zh-TW",
+  "title": "電機電子繪圖人員 vs 電子工程師：樣品清冊出現兩個版次，誰補圖誰決定驗證",
+  "description": "用印刷電路板樣品的工程變更單，比較繪圖人員怎麼交裝配圖和材料清單，以及電子工程師怎麼核變更與驗證範圍。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "P27 樣品卡的裝配圖用 D2，物料清單還是 M1，硬體主管的回覆只涵蓋樣品文件。電機電子繪圖人員要留差異、問可改哪份圖，電子工程師要查替代料為何換、哪些驗證要補，才送主管審。你可用這張卡試出自己喜歡讓 ECAD 圖面和清單一致，或擅長追條件和產品責任。樣品用的核可範圍需留原回覆，是否能交量產有另一個審核欄位。",
+    "roleA": {
+      "badgeTitle": "電機電子繪圖人員",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "電子製圖、電路板繪圖助理",
+      "keywords": "ECAD、裝配圖、工程變更單"
+    },
+    "roleB": {
+      "badgeTitle": "電子工程師",
+      "riasecLabel": "何倫 RIC",
+      "aliases": "電子產品工程師、硬體研發工程師",
+      "keywords": "印刷電路板、樣品驗證、BOM"
+    },
+    "interviewBoundaryTitle": "樣品變更的批准寫在哪",
+    "interviewBoundaryQuestions": [
+      "圖面、裝配圖與 BOM 不一致時，繪圖會收到哪種核可輸入？",
+      "樣品和量產放行由誰決定？工程師負責列測試需求、審結果或做出變更決策的哪一段？"
+    ],
+    "riasecBoundaryNote": "繪圖職以何倫 RCI 開頭，電子工程師為 RIC。相較喜歡同一檔案整理得可交班，工程工作的偏好可從追零件替代理由、整理驗證條件和各端如何接受變更看。進職場仍看雇主任用與實際授權。"
+  },
+  "topology": {
+    "title": "一張工程變更單把兩端串起來",
+    "summary": "P27 橫跨裝配圖、物料清單和樣品報告。文件範圍改了多少，產品要不要重驗，兩種問題要用不同證據回答。",
+    "ariaLabel": "電機電子繪圖人員與電子工程師的交接流程",
+    "leftZoneTitle": "電機電子繪圖人員",
+    "leftSteps": [
+      {
+        "title": "核同一張板的文件",
+        "detail": "由組裝圖、料表和工程變更單確認對應的產品代碼與版次。先保留圖為 D2、BOM 是 M1 的來源。"
+      },
+      {
+        "title": "標記圖與料的差異",
+        "detail": "在繪圖副本標可讀疑點，帶出參照頁。若硬體只批准樣品版本，紙面註明樣品用途，對量產維持待核。"
+      },
+      {
+        "title": "經核可再更新文件",
+        "detail": "將更改與差異交圖務責任人確認，文管按核定範圍發圖，附可清楚找到同一批樣品附件的索引。"
+      }
+    ],
+    "rightZoneTitle": "電子工程師",
+    "rightSteps": [
+      {
+        "title": "查這次改動目的",
+        "detail": "確認需替代的料和適用批。用途、相容性要求、樣品報告與物料清單分開寫，核清楚先決條件。"
+      },
+      {
+        "title": "列需驗證的證據",
+        "detail": "把要看的零件資料、機構相容和樣品報告框住，注明缺有效資料的欄。硬體主管核後，交指定承辦補件。"
+      },
+      {
+        "title": "判斷何時能升級",
+        "detail": "如果只取得樣品文件批准，先按該範圍整理，量產須另有正式批准與該批准所依版本。取得實據後，再同步有權接件人。"
+      }
+    ],
+    "centerZoneTitle": "P27 樣品變更卡",
+    "upperBridge": {
+      "title": "圖務交硬體",
+      "line1": "帶裝配圖 D2、物料清單 M1 和引用欄。",
+      "line2": "留哪兩份附件尚未同步。"
+    },
+    "lowerBridge": {
+      "title": "硬體交圖務",
+      "line1": "送回核可欄位和適用批別。",
+      "line2": "收到批准才走該範圍，原版可回查。"
+    }
+  },
+  "matrix": {
+    "title": "工具可能重疊，工作結果有兩種",
+    "summary": "用一次樣品變更問誰定設計依據、誰保證附件讀得到、誰能宣布下一階段。工具授權與可更改產品的權限請分開問。",
+    "roleAColumn": "電機電子繪圖人員",
+    "roleBColumn": "電子工程師",
+    "expandButtonLabel": "展開其餘 2 列",
+    "collapseButtonLabel": "收起 2 列",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "主要交付",
+        "roleA": "給出同一版裝配圖、BOM 對照表、版本索引及圈記。下一手須從紙面辨認樣品還是量產文件，接到舊件也能查來源。",
+        "roleB": "交樣品變更評估、驗證需求及適用範圍。工程決策要寫改了哪個產品條件，預期需補何種報告，待誰核定才交圖務。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "要查的證據",
+        "roleA": "圖號、版次、改版時間、封面和送出回執都能對讀。舊物料清單仍在時先保留，請能核變更的人確認影響哪些欄。",
+        "roleB": "用替代料提案、工程變更單及已存樣品報告，比對原目標是否仍成立。附件只寫樣品用途時，產品是否可轉量產還要另核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "一線工具",
+        "roleA": "在 ECAD 與 PDF 圖框比圖號、連接位置的標籤和版次。在版本庫建立追溯連結，請人覆核投影圖頁有沒有不同版本。",
+        "roleB": "以需求表、BOM、設計變更單和樣品報告整理判斷。設計與量測的團隊分工依雇主，履歷可寫自己負責哪個條件或驗收。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "批准界線",
+        "roleA": "按已核稿修圖，查到錯的圖標或料表時先列差，不由繪圖決定材料能否換或是否可量產。文管據批准發布對應版本。",
+        "roleB": "依專案角色出工程評估，提硬體主管核。樣品和量產可能不同授權人，需依文件所列和實際公司責任來判別。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "一個容易勸退的代價",
+        "roleA": "打樣幾小時內多筆插單容易同時進來，重複核標和改版可能比畫新圖耗時。問是否需晚間補件、當班有幾人分攤。",
+        "roleB": "供應商推替代料時可能有交期壓力。若不想跟生產、採購與測試輪流補證，先問從提出到核案由誰協調。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "績效和責任",
+        "roleA": "詢問以正確出圖、過版率或返工次數如何計。參照資料晚到時是否可依待證狀態延後，不被當作出圖失敗。",
+        "roleB": "確認設計評估看品質、成本或交期哪項，如何記誰覆核及未通過的判定。做不了的驗證要交代原因、時間與接手責任。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "轉換時要準備",
+        "roleA": "若從圖務轉電子設計，可補樣品規格、驗證目的和零件約束之間的關係，說明哪些數字由誰查和核定。",
+        "roleB": "設計轉圖務時要練跨版資料的一致性和封面索引，一欄標明用途。不能在繁忙時只把最後改好的文件丟給產線。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "裝配圖先改，物料清單要不要一起換",
+    "summary": "P27 有裝配圖 D2 和料表 M1，硬體主管明說回覆只及樣品文件。哪一份附件應更改和量產批准分別待證。",
+    "triggerLabel": "觸發情況：",
+    "triggerBody": "10:05 收到樣品卡。裝配圖為 D2，BOM 為 M1，硬體主管回覆只涵蓋樣品文件。驗證結果、量產核可未見。",
+    "triggerCaveat": "本例只看圖面與文件分工，所有欄位為合成，無電路、腳位或實際零件資料。",
+    "rows": [
+      {
+        "stage": "整理圖面差異",
+        "roleLabel": "電機電子繪圖人員",
+        "tone": "roleA",
+        "verifiedFacts": "裝配圖 D2 和物料清單 M1 均有版號，硬體主管回覆限定樣品。",
+        "openGaps": "M1 是否需改、可發頁面、量產核可待查。",
+        "actionAndApproval": "10:25 繪圖承辦問圖務主管哪些欄准動，圖務主管核清冊後由繪圖承辦留待查版。文管只依核可範圍發。"
+      },
+      {
+        "stage": "補驗證證據",
+        "roleLabel": "電子工程師",
+        "tone": "roleB",
+        "verifiedFacts": "目前已知的核可範圍只有樣品文件。",
+        "openGaps": "用料依據、樣品驗證結果、量產授權尚待證。",
+        "actionAndApproval": "10:25 電子工程師查硬體主管與品質窗口。主管核可補證集合後，工程師依決定送品質窗口接件。"
+      },
+      {
+        "stage": "分開發送與適用",
+        "roleLabel": "電機電子繪圖人員",
+        "tone": "roleA",
+        "verifiedFacts": "樣品、量產可在同一清冊分欄。",
+        "openGaps": "未見量產批准，不能依圖面新版推定有授權。",
+        "actionAndApproval": "後續才補核定版、範圍和收件。未查到時把交接留在樣品，量產欄不動。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交班驗收",
+    "recoveryAcceptanceCriteria": "能回查 D2、M1 其版別與樣品批准原話，10:25 找清圖務及硬體查證點，保留驗證結果、量產核可和承辦時點的缺口。",
+    "defenseLayerNote": "找主管示範公司什麼時候用檔案版號、何時用產品版號。兩者變化不必同步發生，畫出關聯比改名更能降低誤用。"
+  },
+  "payAndCerts": {
+    "title": "繪圖與電子工程的所得",
+    "summary": "產業子欄可看電子零組件的受僱背景。寬組仍涵蓋不同產品、代工與職務。",
+    "salaryHeading": "臺灣全時受僱薪資",
+    "salaryBody": "114 年 7 月底在職全時受僱者平均經常性月薪（元）與 113 年全年均在職全時受僱者平均全年薪資所得（萬元）是兩個不同母群的平均。符合口徑的績效、年終等非固定給付可進全年欄，聘書保證年額另看。調查排除政府機關、國小以上公私立學校、兼職和自營。表 3 實體 32 頁（ODS 136）製圖員 30,856 人、月 38,981 元、年 52.4 萬元。實體 30 頁（ODS 28）電機、電子工程師 143,816 人、月 75,649 元、年 140.6 萬元。表 5 電子零組件製造業子欄實體 67 頁（ODS 92）製圖員 1,301 人、月 44,863 元、年 71.0 萬元。實體 65 頁（ODS 27）電機、電子工程師 54,509 人、月 82,498 元、年 184.1 萬元。未單列電子繪圖與非電腦電子工程。\n\n圖務要問底薪、晚間趕圖或支援津貼、送件品質獎金。電子工程師詢問底薪、研發責任加給、產品里程碑或年終的發放條件。工程團隊共領和各自可得的部分，請用同一段考核期拆開。\n\n以同城同職級同聘型及相近產品階段比較，保底年薪除以合約全年工時。再加入打樣與量產交界的延時、出差和補休條件，別把可能領到的產品獎金算為保證。",
+    "certs": [
+      {
+        "name": "電腦輔助機械設計製圖",
+        "officialScope": "勞動部技能檢定中心 20800 是 CAD 能力準備的參考。",
+        "workplaceBoundary": "電子裝配圖與印刷電路板的文件流程由雇主授權，需另核公司工具、版本和製造附件。",
+        "verificationTips": "用匿名雙版本樣本演示差異和待查，請雇主具名指出是否另有入職證照。",
+        "officialLinks": [
+          {
+            "label": "技能檢定中心電腦輔助機械設計製圖公告",
+            "href": "https://www.wdasec.gov.tw/News_Content.aspx?Create=1&n=F240F6BB01FE46BA&s=D77876921C0829D1&sms=DD855C7DF840A224&state=F5D336F102ACBC68",
+            "note": "職類 20800，乙、丙級術科參考修訂。可作繪圖訓練線索。"
+          }
+        ]
+      },
+      {
+        "name": "電子工程職務與法定技師資格",
+        "officialScope": "iCAP 電子工程人員 V3，代碼 MPM2152-001v3，2024 年 12 月 15 日更新，行業 C2699 未分類其他電子零組件製造業。依法執行電子工程科技師業務，核相應科別的技師證書。一般須具二年以上服務年資並領有效執業執照。經檢覈及格或全部、部分科目免試及格取得技師資格者，不受上述年資限制。執業仍須加入該科技師公會。",
+        "workplaceBoundary": "公司的樣品文件核可、驗證結果與量產批准應分別查證。法定技師簽署另依適用科別、業務及委託，圖樣及書表由本人簽署並蓋執業圖記。",
+        "verificationTips": "問工作是在畫與維護圖、做設計判斷、擬驗證或承擔法定簽證。若涉及後者，另核委託與執照。",
+        "officialLinks": [
+          {
+            "label": "勞動部 iCAP 職能一覽表｜電子工程人員",
+            "href": "https://icap.wda.gov.tw/ap/get_file.php?c=%E8%81%B7%E8%83%BD%E5%9F%BA%E6%BA%96%E4%B8%80%E8%A6%BD%E8%A1%A8.pdf&e=20261111172732.pdf&t=download#page=15",
+            "note": "115 年 11 月一覽表實體第 15 頁第 609 列。職能基準實體第 1 頁可離線核對電子工程人員、MPM2152-001v3、V3、2024-12-15 更新、C2699 未分類其他電子零組件製造業。"
+          },
+          {
+            "label": "iCAP《電子工程人員職能基準》V3",
+            "href": "https://icap.wda.gov.tw/File/datum/107026001v3.pdf#page=1",
+            "note": "實體第 1 頁版本紀錄與基本資料可按來源索引核對。若直連逾時，沿用本卡列出的 V3、代碼、更新日及行業欄。"
+          },
+          {
+            "label": "《技師法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022",
+            "note": "第 5、7、8 條為證書、執業方式、年資及執業執照，第 13、16 條限定科別、本人簽章與簽證，第 24 條為加入該科技師公會。"
+          },
+          {
+            "label": "工程會各科技師執業範圍",
+            "href": "https://www.pcc.gov.tw/content/cp.aspx?lang=1&n=A36A5CEFA29376CE",
+            "note": "分科表第十二列是電子工程科。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "薪資、資格及權責面談",
+    "interviewChecklistQuestions": [
+      {
+        "label": "收入細目",
+        "question": "底薪、晚班津貼、專案獎金和里程碑款的保證與發放條件各在哪？"
+      },
+      {
+        "label": "認列與升等",
+        "question": "若已協調過裝配圖、物料與驗證，哪些年資計入定級及調薪？"
+      },
+      {
+        "label": "核對責任",
+        "question": "能否用匿名案例說明這個職缺平日只套版，或負責差異處置和設計依據？"
+      },
+      {
+        "label": "同條件換算",
+        "question": "同城同聘型先對齊職等，列保底年額與合約全年工時。"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "帶一個可查圖版的作品去面談",
+    "summary": "先說想幫團隊解掉哪種問題，再用同一件變更看變更單和核可如何相互支持。空白需要能找到下一位查證人。",
+    "skillsHeading": "你想練的工作任務",
+    "skillsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "把圖面查到引用",
+        "summary": "從裝配圖與 BOM 找版號，不只單看後綴。每次待查附一個具體圖號和對應產品。",
+        "interviewQuestions": [
+          "收件表如何辨認已核的版和僅供討論的版？"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleA",
+        "label": "處理手上的變更圈記",
+        "summary": "練在受影響圖頁留需要核的欄，記上一版和須回誰答覆。",
+        "interviewQuestions": [
+          "可先按哪個範圍更新圖面？"
+        ]
+      },
+      {
+        "id": "option-3",
+        "track": "roleB",
+        "label": "補齊驗證前提",
+        "summary": "列缺的零件證明和對哪一批樣品適用，先把要追的支持放一起。",
+        "interviewQuestions": [
+          "驗證紀錄有誰查證與簽收？"
+        ]
+      },
+      {
+        "id": "option-4",
+        "track": "roleB",
+        "label": "拆試作和量產",
+        "summary": "舉一次從樣品到製造的交接，指出誰接受、什麼資料支撐之、未核時哪一欄先留白。",
+        "interviewQuestions": [
+          "如何撤回誤送的檔案或範圍？"
+        ]
+      }
+    ],
+    "conditionsHeading": "你願意承擔的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "急改也得留件",
+        "summary": "樣品打樣前會同時收多人的要求時，願意確認來源及記各人是否已接到新版。",
+        "interviewQuestions": [
+          "打樣前碰到插單怎麼分時間？"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleA",
+        "label": "重看同組圖多次",
+        "summary": "流程可能反覆圈記與退回，確認有覆核人能幫查易漏欄，面談問重複修改的例。",
+        "interviewQuestions": [
+          "一件改版會跨多少清單和圖頁？"
+        ]
+      },
+      {
+        "id": "option-3",
+        "track": "roleB",
+        "label": "容忍驗證還不齊",
+        "summary": "假如要等品質端試作結果，先說明未證事項及下一步。查雇主如何為缺件排順序。",
+        "interviewQuestions": [
+          "沒拿到驗證結果，由誰對內說明交期？"
+        ]
+      },
+      {
+        "id": "option-4",
+        "track": "roleB",
+        "label": "可承擔協調成本",
+        "summary": "工作可能要在材料可得性、產品要求和交期間解釋理由。請雇主示範主責與支援如何分配。",
+        "interviewQuestions": [
+          "供應商資料晚到可否調派人力？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "如何辨認樣品與量產放行？",
+      "誰能批准改料與改圖，文管是否用同一規則？"
+    ],
+    "crossTrackNote": "看職缺兼做 CAD 與樣品驗證，帶一張工程變更單問哪些欄能自行核、哪些需其他人會簽。",
+    "offlinePrintHint": "印版次、裝配圖與 BOM、樣品、量產和覆核人五欄。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘桌面試做｜P27 樣品變更卡",
+    "summary": "五分鐘任選一軌。先遮樣答，讀同一張樣品卡，拿題內兩份文件版號和公司回覆寫交接。題目用合成資料，離線也可做。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開原件：",
+    "publicLinks": [
+      {
+        "label": "鐵道局《第 01330 章 資料送審》",
+        "href": "https://www.rb.gov.tw/public/files/artsinfo/1627284573-m0.pdf#page=1",
+        "note": "第 1 頁 1.2.1 有圖號、日期和差異欄。它是另一種工程的文件範例，樣品判斷只看 P27 合成題面。"
+      },
+      {
+        "label": "技能檢定中心電腦輔助機械設計製圖公告",
+        "href": "https://www.wdasec.gov.tw/News_Content.aspx?Create=1&n=F240F6BB01FE46BA&s=D77876921C0829D1&sms=DD855C7DF840A224&state=F5D336F102ACBC68",
+        "note": "查 20800 技術士職類名稱，只比紙面繪圖職能，依題內角色重做。"
+      }
+    ],
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "紙面題目：",
+    "factSummary": "10:05 的 P27 樣品卡有裝配圖 D2、物料清單 M1，硬體主管回覆只涵蓋樣品文件。樣品驗證結果與量產核可未見。兩個檔案目前未同步，不可從版號代填結果。\n\n10:25 繪圖承辦問圖務主管可變更的欄位，主管核清冊後，繪圖承辦記待查。\n\n電子工程師在同一時點查硬體主管與品質窗口，硬體主管核補證範圍後由工程師送品質窗口。",
+    "taskA": {
+      "title": "A 軌留圖務清冊",
+      "instruction": "寫兩個版號、核可範圍及兩個未知。列 10:25 找誰核清冊，承辦如何留待查及量產欄的狀態。"
+    },
+    "taskB": {
+      "title": "B 軌留驗證補件單",
+      "instruction": "寫兩個版號、核可範圍及兩個未知。列 10:25 查哪些窗口、何人核補證範圍及送件人。"
+    },
+    "rubricTitle": "每軌檢查兩項",
+    "rubricHeading": "共用一項和本軌一項",
+    "rubricPassRule": "兩項都做到再看本軌樣答。",
+    "rubricItems": [
+      "共用：P27 的裝配圖 D2 與物料清單 M1 未同步，批准只及樣品文件，樣品驗證結果及量產核可未證。",
+      "A軌：10:25 繪圖承辦問圖務主管，主管核清冊，承辦留待查，不動量產欄。",
+      "B軌：10:25 工程師查硬體主管與品質窗口，硬體主管核補證範圍，工程師送品質窗口，未知不補值。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "P27 裝配圖 D2、物料清單 M1 未同步，硬體回覆的批准只及樣品文件。樣品驗證結果及量產核可均未見。十點二十五分由繪圖承辦請圖務主管核可改欄位，再由主管核清冊，承辦記版號、待改處與待查。量產欄維持現況，保留回覆原件給下班核對。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "P27 裝配圖 D2 與物料清單 M1 未同步，已知批准只涵蓋樣品文件。樣品驗證結果及量產核可均待證。十點二十五分由電子工程師向硬體主管和品質窗口查證，等硬體主管核可補證範圍，由工程師依批准送品質窗口。保留依據、送件時間與後續接件，未知不補值。"
+  },
+  "tools": {
+    "title": "把一次試做帶去下一步",
+    "summary": "由試做發現自己更願意追版、查樣品條件，或跟品質端反覆溝通。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "興趣量表",
+        "meta": "工作活動",
+        "tone": "neutral",
+        "title": "何倫職業興趣測驗",
+        "ctaLabel": "前往何倫測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "description": "可用品號、圖版、驗證期限各擇一項說出興趣。",
+        "purposeHint": "想想哪一類日常可長期做下去。"
+      },
+      {
+        "id": "career94",
+        "badge": "職涯測驗",
+        "meta": "職涯偏好",
+        "tone": "accent",
+        "title": "費馬職涯測驗 94 題",
+        "ctaLabel": "查看測驗說明",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "description": "把能接受的打樣壓力和你喜歡的工作活動分開記錄。目前作答頁與完整興趣報告範例使用簡體中文。",
+        "purposeHint": "用結果選面談提問，資格看雇主。"
+      },
+      {
+        "id": "compare",
+        "badge": "職業對比",
+        "meta": "其他職業配對",
+        "tone": "roleA",
+        "title": "職業對比工具",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare",
+        "description": "再看電機系統職缺，問同樣的設計權、版次和負責範圍。",
+        "purposeHint": "沿用 P27 做比較。"
+      },
+      {
+        "id": "worksheet",
+        "badge": "探索紀錄",
+        "meta": "履歷及面談",
+        "tone": "roleB",
+        "title": "職業興趣工作表",
+        "ctaLabel": "開啟工作表",
+        "href": "/zh-TW/career/interest-worksheet",
+        "description": "列裝配圖、量產批准、考核與學習門檻給面談使用。",
+        "purposeHint": "整理班別和責任證據。"
+      }
+    ],
+    "profileLinksLabel": "看兩份完整職業檔案",
+    "profileLinks": [
+      {
+        "label": "電機電子繪圖人員",
+        "href": "/zh-TW/career/jobs/electrical-and-electronics-drafters"
+      },
+      {
+        "label": "電子工程師",
+        "href": "/zh-TW/career/jobs/electronics-engineers-except-computer"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "salary",
+      "question": "繪圖和電子工程薪酬要怎麼比？",
+      "answer": "各找同城同職級同聘型的類似產品職缺。問底薪、趕圖津貼、保證與考核獎金，並確認繪圖、樣品驗證或主責量產哪段算有經驗、何時升等。請拿匿名案看工作只套版還是能核變更。將聘書保底年薪除以合約全年工時，另列試產支援工時和浮動給付。"
+    },
+    {
+      "id": "job",
+      "question": "做電子工程師都需要技師證嗎？",
+      "answer": "電子產品研發按職缺與公司授權，樣品驗證及量產批准要各查權責。依法執行電子工程技師業務，須核相應科別的技師證書、有效執業執照及該科技師公會。一般須至少二年服務年資，檢覈及格或全部、部分科目免試及格另有例外。"
+    },
+    {
+      "id": "handoff",
+      "question": "裝配圖更新就可以更改物料了嗎？",
+      "answer": "裝配圖和物料清單各有編號及核可紀錄。先確認產品、批別和主管同意的範圍，改圖若牽涉換料就先查工程變更單。樣品核定只在獲准用途內使用，量產另查。"
+    },
+    {
+      "id": "tradeoff",
+      "question": "樣品接近交期才改版可能多花什麼？",
+      "answer": "繪圖要回看其他頁的圖號、清單及已發對象，工程師需要解釋假設和重驗範圍。有時要補品質端資料。應徵時問接到不齊輸入怎麼排優先、是否有主責覆核及補休。"
+    },
+    {
+      "id": "switch",
+      "question": "繪圖轉電子設計應先補哪個作品？",
+      "answer": "挑一個去識別的樣品變更例，附原設計條件、替代理由、需驗證的問題與批准結果。面談說明哪些證據能由你查、最後誰核，也能避免只示範了工具操作。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能做哪些圖務或研發整理？",
+      "answer": "獲准的工具可列出兩份料表字面差異或草擬待查欄。實際設計適用性、樣品驗證資料和量產批准由責任人核。未授權的設計檔、材料配方或客戶規格留在公司指定系統。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "圖務、電子研發與執業來源",
+      "links": [
+        {
+          "label": "技能檢定中心電腦輔助機械設計製圖公告",
+          "href": "https://www.wdasec.gov.tw/News_Content.aspx?Create=1&n=F240F6BB01FE46BA&s=D77876921C0829D1&sms=DD855C7DF840A224&state=F5D336F102ACBC68",
+          "note": "職類 20800，乙、丙級術科參考修訂。可作繪圖訓練線索。"
+        },
+        {
+          "label": "鐵道局《第 01330 章 資料送審》",
+          "href": "https://www.rb.gov.tw/public/files/artsinfo/1627284573-m0.pdf#page=1",
+          "note": "110/01 版。實體第 1 頁圖號、日期及差異欄，第 2–3 頁界面、再送審與核可；僅為該契約規範。"
+        },
+        {
+          "label": "勞動部 iCAP 職能一覽表｜電子工程人員",
+          "href": "https://icap.wda.gov.tw/ap/get_file.php?c=%E8%81%B7%E8%83%BD%E5%9F%BA%E6%BA%96%E4%B8%80%E8%A6%BD%E8%A1%A8.pdf&e=20261111172732.pdf&t=download#page=15",
+          "note": "115 年 11 月一覽表實體第 15 頁第 609 列。職能基準實體第 1 頁可離線核對電子工程人員、MPM2152-001v3、V3、2024-12-15 更新、C2699 未分類其他電子零組件製造業。"
+        },
+        {
+          "label": "iCAP《電子工程人員職能基準》V3",
+          "href": "https://icap.wda.gov.tw/File/datum/107026001v3.pdf#page=1",
+          "note": "實體第 1 頁版本紀錄與基本資料可按來源索引核對。若直連逾時，沿用本卡列出的 V3、代碼、更新日及行業欄。"
+        },
+        {
+          "label": "《技師法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022",
+          "note": "第 5、7、8 條為證書、執業方式、年資及執業執照，第 13、16 條限定科別、本人簽章與簽證，第 24 條為加入該科技師公會。"
+        },
+        {
+          "label": "工程會各科技師執業範圍",
+          "href": "https://www.pcc.gov.tw/content/cp.aspx?lang=1&n=A36A5CEFA29376CE",
+          "note": "分科表第十二列是電子工程科。"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "勞動部製圖與工程薪資欄",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查摘要",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/114summary.pdf#page=6",
+          "note": "附錄實體第 6 頁。月與年兩個在職母群，定義及排除項。"
+        },
+        {
+          "label": "勞動部表 3 電機電子及機械工程師",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30",
+          "note": "合本實體第 30 頁，表 3。"
+        },
+        {
+          "label": "勞動部表 3 製圖員",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=32",
+          "note": "合本實體第 32 頁，表 3。"
+        },
+        {
+          "label": "勞動部表 5 電子零組件工程師",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=65",
+          "note": "合本實體第 65 頁，表 5。"
+        },
+        {
+          "label": "勞動部表 5 電子零組件製圖",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=67",
+          "note": "合本實體第 67 頁，表 5。"
+        }
+      ]
+    }
+  ]
+}

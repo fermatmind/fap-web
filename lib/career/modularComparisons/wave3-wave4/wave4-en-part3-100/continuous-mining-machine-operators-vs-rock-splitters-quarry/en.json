@@ -1,0 +1,575 @@
+{
+  "pairId": "continuous-mining-machine-operators-vs-rock-splitters-quarry",
+  "locale": "en",
+  "title": "Continuous Mining Machine Operator vs. Quarry Rock Splitter: Material Flow or Individual Stone Blocks?",
+  "shortTitle": "Continuous Mining Machine Operator vs. Quarry Rock Splitter",
+  "description": "Compare underground machine work and quarry stone splitting by duties, training, working conditions, and U.S. pay.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "Imagine two production conversations: one asks whether extracted material can move from a mine face to the next part of the operation; the other asks whether a particular stone block fits an order. A continuous mining machine operator works with an extraction machine and the movement of mined material. A quarry rock splitter separates and examines pieces of dimension stone, where the size and condition of an individual block matter. Both require training and coordination, but the work object and the conditions around it can make the choice feel very different.",
+    "roleA": {
+      "badgeTitle": "Continuous mining machine operator",
+      "riasecLabel": "Holland RCI",
+      "aliases": "O*NET occupation: Continuous Mining Machine Operators",
+      "keywords": "Continuous miner, mine face, shuttle car, material flow, equipment handoff"
+    },
+    "roleB": {
+      "badgeTitle": "Quarry rock splitter",
+      "riasecLabel": "Holland RCI",
+      "aliases": "O*NET occupation: Rock Splitters, Quarry",
+      "keywords": "Dimension stone, grain, wedges and feathers, rough block, size and defects"
+    },
+    "interviewBoundaryTitle": "Ask about the actual work before choosing",
+    "interviewBoundaryQuestions": [
+      "For the machine operator: what material does this mine extract, which machine would I learn, and how does the crew hand off equipment and production information?",
+      "For the quarry splitter: what kind of stone and finished block does the customer need, and who decides whether a damaged or undersized block can be used?"
+    ],
+    "riasecBoundaryNote": "The three letters describe the highest occupational-interest dimensions in the current vectors. Both occupations also have the shorter independent interest code RC. Interest is a starting point for exploration; it does not establish competence, certification, safety readiness, or a hiring outcome."
+  },
+  "topology": {
+    "title": "Follow the material through each job",
+    "summary": "The same word, extraction, covers two different objects: a flow of mined material and identifiable pieces of stone. The diagram is a way to compare work, not an operating procedure.",
+    "ariaLabel": "Three stages of continuous mining work and three stages of quarry stone work, with coordination and records between them",
+    "leftZoneTitle": "Continuous mining machine operator",
+    "leftSteps": [
+      {
+        "title": "Understand the assignment",
+        "detail": "Learn the assigned mine, machine, crew, and handoff. The operator's work is connected to extraction and movement of material, not an independent promise to deliver a particular order."
+      },
+      {
+        "title": "Work with the extraction flow",
+        "detail": "O*NET describes operating a continuous mining machine to remove material and convey it toward transport equipment such as shuttle cars. The actual machine and crew arrangements depend on the mine."
+      },
+      {
+        "title": "Pass on the status",
+        "detail": "A useful handoff distinguishes observed information from an unresolved issue. The crew and the people assigned by the mine determine the next operational decisions."
+      }
+    ],
+    "centerZoneTitle": "Shared coordination",
+    "upperBridge": {
+      "title": "Production information",
+      "line1": "Amounts, identifiers, and status answer different questions.",
+      "line2": "A shift note is not automatically an approved external report."
+    },
+    "lowerBridge": {
+      "title": "Safety and authorization",
+      "line1": "Training and assigned duties depend on the operation.",
+      "line2": "A paper exercise does not qualify anyone for site work."
+    },
+    "rightZoneTitle": "Quarry rock splitter",
+    "rightSteps": [
+      {
+        "title": "Read the stone and order",
+        "detail": "The splitter's work concerns stone grain, required dimensions, and the condition of the material. A block suitable for one use may not meet another order."
+      },
+      {
+        "title": "Separate rough stone",
+        "detail": "O*NET identifies tools such as wedges, feathers, hammers, and jackhammers in this occupation. These names explain the work; they are not instructions for using them."
+      },
+      {
+        "title": "Identify and communicate the result",
+        "detail": "A block can be identified by its size and visible condition. A question about a defect goes to the person responsible for the site's quality decision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What changes when you change jobs?",
+    "summary": "The first four dimensions are shown initially; expand the remaining four to compare education and training, responsibility and approval, changing occupations, and practical fit.",
+    "roleAColumn": "Continuous mining machine operator",
+    "roleBColumn": "Quarry rock splitter",
+    "expandButtonLabel": "Show 4 more: training, approval, transition, and fit",
+    "collapseButtonLabel": "Hide 4 dimensions",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Work object and output",
+        "roleA": "Extracted material enters a mine's production flow. A useful handoff describes what is known about the assigned equipment or material and separates measured information from an unresolved item.",
+        "roleB": "The object is a piece of dimension stone. Its dimensions, grain, and visible defects matter because the customer may need a particular block rather than an interchangeable quantity.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "A continuous mining machine removes material; conveyor arrangements and shuttle cars are part of the related movement described by O*NET. Equipment and controls vary with the site.",
+        "roleB": "Stone, rules and chalk lines, wedges and feathers, sledgehammers, and jackhammers appear in O*NET's task descriptions. Tool use belongs to trained workers under the site's arrangements.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and reasons to reconsider",
+        "roleA": "Underground work can mean confined surroundings, machinery, noise, dust, and a shift tied to a crew. Consider whether you can accept the location, schedule, and safety requirements before treating a higher median as the whole decision.",
+        "roleB": "A surface stone quarry can involve outdoor exposure, noise, dust, and physical handling. The visible result may appeal to you, but the work is not a low-effort version of mining; ask about weather, lifting, and the site's shift arrangement.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and demand",
+        "roleA": "Look at underground mines and their contractors, then check the material extracted and whether the advertised job actually uses a continuous miner. Production plans and the local mine's circumstances affect available work.",
+        "roleB": "Look at dimension-stone quarry employers and contractors. Ask what stone is produced and whether the role splits rough blocks, handles later fabrication, or combines several duties. One quarry vacancy does not describe the whole market.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and training",
+        "roleA": "BLS lists no formal educational credential as the typical entry education and moderate-term on-the-job training. That classification does not remove federal or state training and certification requirements.",
+        "roleB": "BLS lists no formal educational credential as the typical entry education and short-term on-the-job training. The employer still needs to identify the applicable mine-safety training and site-specific task instruction.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Responsibility and approval",
+        "roleA": "Operators contribute observations and perform assigned tasks. They should not assume they personally approve a mine-wide restart or submit an operator's regulatory report.",
+        "roleB": "A splitter can communicate a block's observed size or apparent defect. A designated quality decision-maker determines disposition under the actual operation's arrangements; a handoff alone is not shipment approval.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Changing between the occupations",
+        "roleA": "Attention to equipment status and clear crew handoffs can transfer. The new learning task is to distinguish individual block identity, dimensions, and quality questions rather than treating output only as a flow.",
+        "roleB": "Care with material condition and communicating exceptions can transfer. The new learning task is the assigned mine's equipment, material movement, crew coordination, and underground training requirements.",
+        "defaultVisible": false
+      },
+      {
+        "id": "fit",
+        "dimension": "A practical fit question",
+        "roleA": "Would you rather work with a machine and a coordinated flow of material even when your shift depends on other crew members and equipment availability?",
+        "roleB": "Would you rather pay close attention to the characteristics of individual pieces of stone even when a defect or change in the order means the block needs another decision?",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One planning meeting, two different handoffs",
+    "summary": "The following is a paper scenario involving separate operations in one company's planning process. It illustrates records and decision boundaries, not a mine-control or stone-cutting procedure.",
+    "triggerLabel": "A shared planning problem: ",
+    "triggerBody": "The underground operation has 60 short tons measured against an 80-ton internal plan; the remaining 20 tons have not been measured. At a separate non-coal quarry, order Q-26 contains two identified blocks. B1 matches the example's recorded size and visual checks; B2 has a visible issue awaiting a quality decision. A coordinator wants an internal update before planning transport.",
+    "triggerCaveat": "These numbers and block records are simulated. The two sites do not need to use the same material, equipment, reporting system, or production measure. Nothing here establishes permission to restart equipment or dispatch a block.",
+    "rows": [
+      {
+        "stage": "1. Report the flow",
+        "roleLabel": "Machine operator",
+        "tone": "roleA",
+        "verifiedFacts": "The exercise states 60 tons measured against an 80-ton plan.",
+        "openGaps": "The other 20 tons remain unmeasured; the example provides no approved final total.",
+        "actionAndApproval": "Prepare an internal note that keeps measured and pending amounts separate. Send it through the simulated review chain; do not treat the plan as completed production."
+      },
+      {
+        "stage": "2. Report the blocks",
+        "roleLabel": "Quarry splitter",
+        "tone": "roleB",
+        "verifiedFacts": "B1 has the recorded example checks; B2 has an unresolved visible issue.",
+        "openGaps": "The exercise does not contain a quality decision for B2 or authorization to ship either block.",
+        "actionAndApproval": "Prepare an internal note identifying B1 and B2 separately and describing the unresolved issue without deciding its disposition."
+      },
+      {
+        "stage": "3. Review and coordinate",
+        "roleLabel": "Designated reviewer and coordinator",
+        "tone": "neutral",
+        "verifiedFacts": "The reviewer has two draft notes and knows which item is pending in each.",
+        "openGaps": "The reviewer has not approved the notes; the coordinator has not independently approved sending them.",
+        "actionAndApproval": "In this simulation, A sends to B, B sends the combined draft to the reviewer, and the reviewer returns errors for correction and re-review. Only after reviewer approval does the coordinator make an independent decision to approve sending the internal record to the designated recordkeeper."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What completes the example?",
+    "recoveryAcceptanceCriteria": "For the internal record, completion means that the corrected notes still distinguish measured from unmeasured tons and identify B2 as awaiting a quality decision; the reviewer has approved the corrected draft; and the coordinator has separately approved sending it to the designated recordkeeper. This is a document workflow only. Any actual production restart, block disposition, shipment, or regulatory submission requires the relevant operation's own authorized decisions.",
+    "defenseLayerNote": "A record can be accurate enough to pass a document review while a production or quality question remains open. Never convert a pending quantity into a measured total or an observed defect into an approved disposition merely to make a report look complete."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry, and what a credential actually does",
+    "summary": "National wages help you compare distributions. They do not establish the pay, hours, benefits, or legal requirements of a particular mine or quarry.",
+    "salaryHeading": "2025 U.S. wage distribution",
+    "salaryBody": "In the May 2025 U.S. Occupational Employment and Wage Statistics estimates, annual wages at the 10th, 25th, 50th, 75th, and 90th percentiles were $46,770, $51,610, $61,810, $77,570, and $86,210 for continuous mining machine operators, and $37,340, $42,670, $48,740, $60,030, and $67,710 for quarry rock splitters. Read these as a lower range at the 10th and 25th percentiles, a middle at the median, and an upper range at the 75th and 90th percentiles. The quarry 75th percentile exceeds the machine-operator 25th percentile: the distributions overlap. A percentile is not a guaranteed starting wage or a prescribed seniority level.\n\nOEWS covers employees and reports straight-time gross wages; overtime premium pay and benefits are excluded. Annual figures use the survey's standard annualization and do not promise a particular number of paid hours. An actual offer can include a base rate, conditional shift premiums or incentives, overtime under applicable rules, and benefits. Ask whether required mine-safety and task training is paid, who provides it, and how the employer assesses progression to the assigned machine or stone work. A training certificate alone does not establish a wage increase or authorize every task.\n\nCompare offers on the same basis: base hourly rate multiplied by realistic paid hours, then separately list confirmed premiums, overtime terms, benefit contributions, travel and equipment costs, and possible interruptions. BLS lists no formal educational credential as the typical entry education for both occupations, with moderate-term on-the-job training for machine operators and short-term training for quarry splitters; these categories do not waive federal or state requirements. If considering a degree or a registered apprenticeship, compare tuition or other costs, time before earning, whether training hours are paid, and the actual occupation and employer pathway. Neither a degree nor an apprenticeship is a universal prerequisite for these two occupations.",
+    "certs": [
+      {
+        "name": "MSHA Part 48 training",
+        "officialScope": "Part 48 covers training for miners at mines within its scope, including underground mines. New-miner, task, and refresher requirements depend on the person's duties and experience.",
+        "workplaceBoundary": "A training record is evidence of training; it is not, by itself, a universal machine-operator license or authority to perform every task.",
+        "verificationTips": "Ask the mine which training plan and task instruction apply, who provides them, and how prior experience is evaluated.",
+        "officialLinks": [
+          {
+            "label": "MSHA Parts 46 and 48 reference guide",
+            "href": "https://www.msha.gov/sites/default/files/Training_Education/OT%2056%20-%20Parts%2046%20%26%2048%20Reference%20Guide.pdf"
+          }
+        ]
+      },
+      {
+        "name": "MSHA Part 46 training",
+        "officialScope": "Part 46 applies to miners at specified surface operations, including surface stone and surface limestone mines. Determine coverage from the operation and the worker's duties.",
+        "workplaceBoundary": "A quarry is not automatically governed by an underground coal miner's training or state certification route. Some operations fall under a different federal training framework.",
+        "verificationTips": "Ask the quarry which part applies to its operation and which new-miner, task, and site-specific training the employer requires.",
+        "officialLinks": [
+          {
+            "label": "MSHA: Part 46 or Part 48",
+            "href": "https://arlweb.msha.gov/S%26HINFO/minersrights/OnlineTraining/health_safety_training_part_46_or_part_48.html"
+          }
+        ]
+      },
+      {
+        "name": "State certification: Pennsylvania and Virginia examples",
+        "officialScope": "Pennsylvania lists bituminous miner and machine-operator certification. Virginia distinguishes surface and underground general coal miner certification and also maintains a separate mineral-mining certification program.",
+        "workplaceBoundary": "A Pennsylvania bituminous qualification is not a national quarry credential. Virginia's coal certification rules concern coal; its mineral-mining program is a separate route. A foreman or blaster credential is not automatically required for every splitter.",
+        "verificationTips": "Check the mine type, state, exact role, and current application instructions. Ask whether the employer pays for required training and when a new hire can begin supervised duties.",
+        "officialLinks": [
+          {
+            "label": "Pennsylvania mine safety certification",
+            "href": "https://www.pa.gov/agencies/dep/programs-and-services/mining/bureau-of-mine-safety/certification"
+          },
+          {
+            "label": "Virginia general coal miner rule",
+            "href": "https://law.lis.virginia.gov/admincode/title4/agency25/chapter20/section255/"
+          },
+          {
+            "label": "Virginia mineral mining certification",
+            "href": "https://energy.virginia.gov/mineral-mining/TrainingClasses.shtml"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the whole offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay structure",
+        "question": "What is the base hourly rate, and which premiums or incentives are conditional rather than guaranteed?"
+      },
+      {
+        "label": "Time and overtime",
+        "question": "How many paid hours are expected, how are overtime and shift changes handled, and what happens if production is interrupted?"
+      },
+      {
+        "label": "Training and progression",
+        "question": "Which training is paid, how is the assigned task assessed, and what evidence is needed to move to another classification?"
+      },
+      {
+        "label": "Costs and conditions",
+        "question": "What travel, equipment, benefit contributions, schedule, and work location are attached to the offer?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test skills and working conditions separately",
+    "summary": "Choose the statements you want to investigate. These lists are conversation prompts, not a score or a prediction of performance. A skill you can develop and a condition you cannot accept should not cancel each other out.",
+    "skillsHeading": "Skills and tasks to explore",
+    "skillsOptions": [
+      {
+        "id": "flow",
+        "track": "roleA",
+        "label": "Follow a material-flow handoff",
+        "summary": "You want to distinguish a measured amount, an estimate, and an unresolved equipment or production question.",
+        "interviewQuestions": [
+          "What information does the outgoing crew pass to the incoming crew?",
+          "Who resolves conflicting production figures?"
+        ]
+      },
+      {
+        "id": "blocks",
+        "track": "roleB",
+        "label": "Track individual stone blocks",
+        "summary": "You are interested in relating block identity, size, grain, and visible condition to an order.",
+        "interviewQuestions": [
+          "How are blocks identified through the quarry's process?",
+          "Who makes the final decision on an uncertain defect?"
+        ]
+      },
+      {
+        "id": "communication",
+        "label": "Communicate a question precisely",
+        "summary": "You can practice stating what you observed, what is missing, and who needs to make the next decision.",
+        "interviewQuestions": [
+          "How does a new employee raise an issue?",
+          "How does the team record a correction?"
+        ]
+      },
+      {
+        "id": "learning",
+        "label": "Learn a task with supervision",
+        "summary": "You are willing to learn the operation's actual procedures and demonstrate the required knowledge before accepting responsibility.",
+        "interviewQuestions": [
+          "Who teaches the task?",
+          "How is readiness assessed and documented?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to decide whether you can accept",
+    "conditionsOptions": [
+      {
+        "id": "underground",
+        "track": "roleA",
+        "label": "Underground setting",
+        "summary": "Consider the mine's physical setting, commute, crew schedule, and the practical demands of working around large equipment.",
+        "interviewQuestions": [
+          "Where is the work performed?",
+          "What is the shift pattern and how does it change?"
+        ]
+      },
+      {
+        "id": "outdoors",
+        "track": "roleB",
+        "label": "Surface quarry setting",
+        "summary": "Consider outdoor weather, dust and noise controls, physical handling, and the distance to the quarry.",
+        "interviewQuestions": [
+          "Which tasks are outdoors?",
+          "How does weather affect scheduling?"
+        ]
+      },
+      {
+        "id": "hours",
+        "label": "Hours and income variability",
+        "summary": "A high hourly rate may not produce the income you expect if paid hours, overtime, or production schedules differ from your assumptions.",
+        "interviewQuestions": [
+          "Which hours are guaranteed?",
+          "How are interruptions and overtime handled?"
+        ]
+      },
+      {
+        "id": "location",
+        "label": "Local opportunities",
+        "summary": "A national occupation can have few suitable openings within commuting distance. Check the real location and employer before making a training or relocation commitment.",
+        "interviewQuestions": [
+          "Is the job at one site or several?",
+          "What travel is paid?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would a successful first three months look like for someone new to this exact role?",
+      "Which training is completed before the employee performs assigned work, and who assesses it?",
+      "What part of the schedule or working environment do applicants most often misunderstand?"
+    ],
+    "crossTrackNote": "A preference for individual blocks does not rule out machine work, and comfort with equipment does not automatically establish readiness for a quarry. Compare task interest and conditions independently.",
+    "offlinePrintHint": "Write down the two or three questions that could change your decision and bring them to an employer conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: read the right record",
+    "summary": "Use the public MSHA form and simulated records. Work on paper only: do not visit a mine, use machinery, file a report or contact a regulator.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Free public document: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "MSHA Form 7000-2: Quarterly Mine Employment and Coal Production Report",
+        "href": "https://www.msha.gov/sites/default/files/Support_Resources/Forms/MSHA_7000-2.pdf",
+        "note": "Page 1 lists operation subunit, average persons, employee-hours and clean coal; page 2 gives instructions. Block quality is not a coal-production field."
+      }
+    ],
+    "factSummaryHeading": "Simulated input card: ",
+    "factSummary": "Underground coal operation M: quarterly employee-hours are 4,800; clean coal production is 1,200 short tons. Its internal shift note separately says 60 tons measured against an 80-ton plan, with 20 tons not yet measured. Separate surface non-coal stone quarry Q: quarterly employee-hours are 1,600; B1 passes the example's recorded size and visual checks; B2 has an unresolved surface issue. A is the simulated machine-operator note writer; B is the simulated quarry note writer. The designated reviewer, coordinator, and recordkeeper are different people.",
+    "taskA": {
+      "title": "A: write the underground note",
+      "instruction": "Identify M and its quarterly hours and coal. Separate measured and pending shift amounts, then describe the internal approval sequence."
+    },
+    "taskB": {
+      "title": "B: write the quarry note",
+      "instruction": "Identify Q and its quarterly hours and block statuses. Explain the coal-field boundary and describe the internal approval sequence."
+    },
+    "rubricTitle": "Check your note",
+    "rubricPassRule": "Meet both common checks and both checks for your selected track. No site work, shipment or filing is authorized.",
+    "rubricItems": [
+      "Common: Identify the chosen operation and its simulated quarterly employee-hours.",
+      "Common: Keep the internal sequence A to B to reviewer. If the reviewer returns the draft, correct it and obtain another review. After reviewer approval, the coordinator separately approves and sends the record to the designated recordkeeper.",
+      "Track A: Identify M's 1,200 short tons as simulated quarterly clean-coal production, separate from the internal shift note.",
+      "Track A: Report 60 shift tons measured against an 80-ton plan and retain the remaining 20 tons as unmeasured.",
+      "Track B: Identify B1 as having passed the example's recorded checks and B2 as having an unresolved surface issue.",
+      "Track B: Explain that the clean-coal production field is not a non-coal quarry block-quality field; do not use it to record either block's status."
+    ],
+    "sampleAnswerALabel": "Sample answer, underground note: ",
+    "sampleAnswerA": "Simulated operation M has 4,800 quarterly employee-hours and 1,200 short tons of clean coal. A separate shift note records 60 tons measured against an 80-ton plan; 20 remain unmeasured. A sends the internal note to B, who sends both notes to the reviewer. A returned draft needs correction and re-review. After reviewer approval, the coordinator separately approves and sends the record to the recordkeeper. This is not a filing.",
+    "sampleAnswerBLabel": "Sample answer, quarry note: ",
+    "sampleAnswerB": "Simulated quarry Q has 1,600 quarterly employee-hours. B1 passed the stated checks; B2 has an unresolved surface issue. The clean-coal field is not a stone-block quality field. A sends to B, who sends both notes to the reviewer. A returned draft needs correction and re-review. After reviewer approval, the coordinator separately approves and sends the record to the recordkeeper. No shipment or filing is authorized."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use the tool that answers your current question. You do not need to take two assessments in sequence.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Holland 60",
+        "tone": "roleA",
+        "title": "Start with work interests",
+        "description": "Explore the kinds of activities that attract you before narrowing the occupation list.",
+        "purposeHint": "Best when you are still deciding which directions to investigate.",
+        "ctaLabel": "Explore Holland interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Compare preferences",
+        "meta": "Career test",
+        "tone": "roleB",
+        "title": "Explore work style and conditions",
+        "description": "Consider work activities, ways of working, and conditions alongside your occupation research.",
+        "purposeHint": "Best when the setting and work pattern matter as much as the title.",
+        "ctaLabel": "Explore the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two occupations",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put another two occupations side by side when your shortlist changes.",
+        "purposeHint": "Best when you have two specific alternatives.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record actions",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Keep your interview questions",
+        "description": "Organize what you want to learn and the next action for each possibility.",
+        "purposeHint": "Best after you have identified the questions that could change your decision.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Continuous mining machine operator",
+        "href": "/en/career/jobs/continuous-mining-machine-operators"
+      },
+      {
+        "label": "Quarry rock splitter",
+        "href": "/en/career/jobs/rock-splitters-quarry"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between these jobs?",
+      "answer": "The machine operator works with extraction and the movement of mined material; the quarry splitter works with individual pieces of dimension stone. Both rely on other people and site procedures, but the production information they pass on can look different. Confirm the actual duties in a vacancy because employers may combine tasks."
+    },
+    {
+      "id": "degree",
+      "question": "Do I need a college degree to start?",
+      "answer": "A college degree is not the typical entry credential listed by BLS for either occupation. BLS lists moderate-term on-the-job training for continuous mining machine operators and short-term on-the-job training for quarry rock splitters. Those occupational categories do not waive required mine-safety training, state certification, or an employer's own selection criteria."
+    },
+    {
+      "id": "pay",
+      "question": "Which job pays more, and what should I compare in an offer?",
+      "answer": "The 2025 national median was $61,810 for continuous mining machine operators and $48,740 for quarry rock splitters, but the two distributions overlap. Compare base hourly pay and realistic paid hours first; then list confirmed shift premiums, overtime terms, benefits, travel costs, and possible interruptions. Ask how the employer assigns classifications, pays for training, and reviews progression rather than assuming a certificate guarantees a raise. Also check whether an entry position includes a supported path to the core work: learning the assigned machine for an operator or working with stone and block identification for a splitter. A role confined to unrelated duties may offer less relevant learning, even if its title sounds promising. Be cautious of an annual figure that assumes overtime or bonuses without explaining the hours and conditions needed to earn them."
+    },
+    {
+      "id": "states",
+      "question": "Does the same miner certification apply in every state and at every quarry?",
+      "answer": "No. Federal training rules depend on the type of operation, while state requirements depend on state law and the job. Pennsylvania lists a bituminous miner and machine-operator certification process. Virginia separately distinguishes underground and surface coal certifications and maintains mineral-mining certifications. A coal rule should not be assumed to apply to a non-coal quarry."
+    },
+    {
+      "id": "ai",
+      "question": "Can software or AI replace the work in 2026?",
+      "answer": "A spreadsheet can help sort or filter recorded information; that does not establish that it can safely operate a mine or decide whether a stone block is acceptable. For example, Excel's documented filters can display rows meeting chosen criteria, but a person must check the underlying identifiers, missing measurements, and the meaning of a defect. Any generated summary also needs human verification against the actual records. The site retains responsibility for its own trained personnel, equipment decisions, quality decisions, and reporting; no replacement percentage follows from this example."
+    },
+    {
+      "id": "transfer",
+      "question": "Can I move from one occupation to the other?",
+      "answer": "You can investigate a move, but previous experience does not automatically authorize the new tasks. A machine operator may bring disciplined handoffs to block identification; a splitter may bring attention to material condition to a mining crew. The receiving employer must assess relevant experience, applicable training, and the assigned equipment or quarry tasks."
+    },
+    {
+      "id": "trial",
+      "question": "Can the five-minute exercise qualify me to work at a mine?",
+      "answer": "No. The exercise develops only a paper-record comparison using simulated information and a public form. It neither trains nor certifies you to enter a mine, operate equipment, split stone, approve shipments, or file a report. Ask the employer about the actual training and qualification path."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupation tasks and entry",
+      "links": [
+        {
+          "label": "O*NET: Continuous Mining Machine Operators",
+          "href": "https://www.onetonline.org/link/summary/47-5041.00",
+          "note": "U.S. occupation tasks and context."
+        },
+        {
+          "label": "O*NET: Rock Splitters, Quarry",
+          "href": "https://www.onetonline.org/link/summary/47-5051.00",
+          "note": "U.S. occupation tasks and tools."
+        },
+        {
+          "label": "BLS occupational projections and characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Typical education and on-the-job training classifications."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "U.S. wage distributions",
+      "links": [
+        {
+          "label": "O*NET: Continuous mining machine operators wages",
+          "href": "https://www.onetonline.org/link/localwages/47-5041.00",
+          "note": "BLS 2025 wage data, national percentiles."
+        },
+        {
+          "label": "O*NET: Quarry rock splitters wages",
+          "href": "https://www.onetonline.org/link/localwages/47-5051.00",
+          "note": "BLS 2025 wage data, national percentiles."
+        },
+        {
+          "label": "BLS: wage percentile estimates",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "How to interpret occupational wage percentiles."
+        },
+        {
+          "label": "BLS: OEWS survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Survey scope and wage measurement."
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "title": "Federal and state training",
+      "links": [
+        {
+          "label": "MSHA Parts 46 and 48 reference guide",
+          "href": "https://www.msha.gov/sites/default/files/Training_Education/OT%2056%20-%20Parts%2046%20%26%2048%20Reference%20Guide.pdf",
+          "note": "Compare training coverage by operation and miner status."
+        },
+        {
+          "label": "Pennsylvania mine safety certification",
+          "href": "https://www.pa.gov/agencies/dep/programs-and-services/mining/bureau-of-mine-safety/certification",
+          "note": "Bituminous miner and machine-operator certification materials."
+        },
+        {
+          "label": "Virginia general coal miner certification rule",
+          "href": "https://law.lis.virginia.gov/admincode/title4/agency25/chapter20/section255/",
+          "note": "Distinguishes surface and underground coal certification."
+        },
+        {
+          "label": "Virginia mineral mining certification",
+          "href": "https://energy.virginia.gov/mineral-mining/TrainingClasses.shtml",
+          "note": "Separate mineral-mining certification program."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Public records and software",
+      "links": [
+        {
+          "label": "MSHA Form 7000-2",
+          "href": "https://www.msha.gov/sites/default/files/Support_Resources/Forms/MSHA_7000-2.pdf",
+          "note": "Quarterly employment, hours, and coal production form and instructions."
+        },
+        {
+          "label": "Microsoft: Filter data in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "note": "Documents a software filtering function, not an automated mining or quality decision."
+        }
+      ]
+    }
+  ]
+}

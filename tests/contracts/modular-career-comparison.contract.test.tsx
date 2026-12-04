@@ -12,8 +12,7 @@ import {
   type ModularPluginPreset,
 } from "@/lib/career/modularComparison";
 import { infosecComparisonZhSpec } from "@/lib/career/modularComparisons/infosecComparisonZh";
-import { listModularComparisonSpecs } from "@/lib/career/modularComparisons";
-import { wave3ComparisonSpecs } from "@/lib/career/modularComparisons/wave3";
+import { legacyModularComparisonSpecs } from "@/lib/career/modularComparisons/legacy";
 import { describeRegisteredComparisons } from "../fixtures/career/registeredModularComparison";
 import { wave2ComparisonSpecs } from "@/lib/career/modularComparisons/wave2";
 
@@ -49,7 +48,7 @@ describe("ModularCareerComparison v5.0 master contract", () => {
   });
 
   it("keeps Wave 2 answers collapsed with the exercise tasks still available", () => {
-    const wave2 = listModularComparisonSpecs().find(
+    const wave2 = legacyModularComparisonSpecs.find(
       (spec) => spec.locale === "zh" && spec.pairId === "acupuncturists-vs-physical-therapists"
     )!;
     const wave2Pair = resolveFixedComparisonPair(wave2.pairId)!;
@@ -559,4 +558,4 @@ describe("ModularCareerComparison v5.0 master contract", () => {
 });
 
 // Keep Wave 1/2 registration order and cover the second half in a separate Vitest worker.
-describeRegisteredComparisons(listModularComparisonSpecs().filter(spec => !wave3ComparisonSpecs.includes(spec)).slice(0, 126), true);
+describeRegisteredComparisons(legacyModularComparisonSpecs.slice(0, 126), true);

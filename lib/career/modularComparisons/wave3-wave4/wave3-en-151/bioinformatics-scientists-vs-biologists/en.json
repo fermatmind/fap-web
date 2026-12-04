@@ -1,0 +1,616 @@
+{
+  "pairId": "bioinformatics-scientists-vs-biologists",
+  "locale": "en",
+  "title": "Bioinformatics Scientists vs. Biologists: Own the Data Release or the Biological Conclusion?",
+  "shortTitle": "Bioinformatics Scientists vs. Biologists",
+  "description": "Compare bioinformatics scientists and biologists by research deliverables, work settings, graduate training, and what the shared U.S. wage row can tell you.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A plant table contains two identical rows. The analyst has to find out whether a copy step doubled a record. The biologist has to decide whether two plants could have produced the same rounded measurements. Both questions matter before the lab reports the result. A bioinformatics scientist builds an auditable route from identifiers, observations and reference versions to a repeatable output. A biologist sets or interprets the study's biological question and documents how the evidence was collected. A small lab can assign both to one person. In a core facility or field program, the workflows can sit under separate supervisors. Choose by the kind of uncertainty you want to resolve every week.",
+    "roleA": {
+      "badgeTitle": "Bioinformatics Scientists",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Bioinformatics Scientist, Bioinformaticist, Bioinformatics Research Associate",
+      "keywords": "Sample manifest, GEO accession, reference annotation, data dictionary, reproducible report"
+    },
+    "roleB": {
+      "badgeTitle": "Biologists",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Biologist, Research Biologist",
+      "keywords": "Phenotyping, biological replicates, voucher specimen, field observation, interpretation"
+    },
+    "interviewBoundaryTitle": "Ask what you would be allowed to change",
+    "interviewBoundaryQuestions": [
+      "Would I inherit a report to maintain, or would I own input acceptance, identifier reconciliation and the decision to raise a batch exception?",
+      "Would I help choose the biological comparison and observation conditions, or mainly collect measurements under a protocol owned elsewhere?"
+    ],
+    "riasecBoundaryNote": "Both roles have the same Holland top three on this index. Interest in investigation can lead to either job. Compare whether you enjoy debugging a reproducible data product or clarifying how organisms and environments support a biological claim. The shared code leaves data and research skills to be demonstrated separately."
+  },
+  "topology": {
+    "title": "From plant observation to a claim a reader can audit",
+    "summary": "The biological team documents what was observed and under what conditions. A computational teammate makes those records traceable into a repeatable release. In this example the project lead reviews the claim after both sides return evidence.",
+    "ariaLabel": "The biological team documents what was observed and under what conditions. A computational teammate makes those records traceable into a repeatable release. In this example the project lead reviews the claim after both sides return evidence.",
+    "leftZoneTitle": "Bioinformatics Scientists",
+    "rightZoneTitle": "Biologists",
+    "centerZoneTitle": "Measurement and record identity",
+    "leftSteps": [
+      {
+        "title": "Review the manifest",
+        "detail": "Keep source accession, data version and the expected observation unit together."
+      },
+      {
+        "title": "Validate the transfer",
+        "detail": "Count source and destination rows and isolate ambiguous matches before the summary."
+      },
+      {
+        "title": "Reproduce the output",
+        "detail": "Document data definitions and issue a rebuildable table with exceptions visible."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Define the comparison",
+        "detail": "Specify the trait, observation conditions and biological replicates."
+      },
+      {
+        "title": "Collect and annotate evidence",
+        "detail": "Document units, labels, voucher specimen information or other provenance where the study uses it."
+      },
+      {
+        "title": "Check biological interpretation",
+        "detail": "Review whether measured differences support the proposed claim for the sampled material."
+      }
+    ],
+    "upperBridge": {
+      "title": "Data steward to study lead",
+      "line1": "Changes in record counts and category mapping",
+      "line2": "A report that links observations to the derived table"
+    },
+    "lowerBridge": {
+      "title": "Study lead to data steward",
+      "line1": "Meaning of sampling unit and measurement",
+      "line2": "Resolution or documented uncertainty for ambiguous rows"
+    }
+  },
+  "matrix": {
+    "title": "Compare the work in a core, a lab and the field",
+    "summary": "A plot can be the endpoint of either workflow. Trace it back to see whether you would own measurement design, data integrity, interpretation or some combination. The employer examples show possible divisions of work.",
+    "roleAColumn": "Bioinformatics Scientists",
+    "roleBColumn": "Biologists",
+    "expandButtonLabel": "Show 2 rows: education and switching direction, project cycles and continuity",
+    "collapseButtonLabel": "Hide 2 rows: education and switching direction, project cycles and continuity",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Primary output",
+        "roleA": "A versioned table or report with a sample manifest, exception log and reproducible analysis. The work is visible when someone else can identify input records and rerun the same transformation after a staffing change. A new annotation version can be a legitimate source of output differences.",
+        "roleB": "A biological observation or study with enough context to interpret the result. For example, an agricultural research group may document a phenotyping comparison, while a survey program can document observations and identification evidence. What counts as adequate supporting material depends on the scientific question and assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Where the work lives",
+        "roleA": "An academic data core can serve several research groups, each with different inputs and expectations. Agricultural research can include plant data interpretation, and a public-sector research group can assign narrower data stewardship or analytics responsibilities within a larger program. Look for which records and users are actually in scope.",
+        "roleB": "University labs can isolate a research question and connect it to a manuscript. Government or conservation work can link field evidence to inventories or program recommendations. A greenhouse or agricultural group can organize work around seasonal observations and shared facilities. Compare outputs before treating every biology title as interchangeable.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "First-line tools and materials",
+        "roleA": "Use R or Python for data summaries, a versioned reference annotation and a data dictionary to define the columns, and a sample manifest to bind records to their source. A GEO accession locates repository material. The identifier alone cannot tell you whether that material matches your population or sampling unit.",
+        "roleB": "Use an observation sheet, trait definitions and material identifiers. In plant fieldwork a voucher specimen can support verification of an identification when the protocol uses vouchers. A growing or sampling log may explain date, handling context or material differences. Spreadsheets and R can still belong in the biologist's toolkit.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Work conditions and reasons to opt out",
+        "roleA": "Time at a screen can be dominated by unchecked metadata, repetitive quality checks and debugging discrepancies whose owners are in another group. If you enjoy biological discussion but avoid reading trace logs or documenting edge cases, ask to look at a representative review task before you choose a program.",
+        "roleB": "Field and greenhouse work can tie your availability to observation windows and site conditions. Bench or measurement-heavy work can involve repeat observations and delayed results. If physical work, variable conditions or living-material care are hard constraints, ask how much time the target role puts into collection, analysis, and coordination.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Output review and approval",
+        "roleA": "Decide or recommend whether a data deliverable meets its stated acceptance checks within the assigned role. Flag discrepancies that can change the scientific conclusion. Publication, release and access decisions follow the designated project owner or organization rather than a software permission alone.",
+        "roleB": "Own assigned biological interpretation, justify what evidence supports it, and state the limits. A principal investigator, program lead or designated reviewer may approve external release under the project's process. Producing or annotating data does not itself confer authority over a permit or an agency decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and switching direction",
+        "roleA": "A background in biology plus software, data management or statistics can support junior work with supervision. For independent method development, look at graduate coursework and prior research expectations on the posting. Prove that another analyst can rerun a public dataset project from your instructions.",
+        "roleB": "A biology degree can support field, lab or research support roles whose requirements match it. Independent scientist positions may ask for a graduate degree or equivalent specialist experience. To switch from computing, show how you would design a comparison, define the specimen-level observation and defend a claim within the available data.",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "Project cycles and continuity",
+        "roleA": "A one-year research contract can change when the project or sponsor changes. A core can keep shared tools under maintenance across projects. Ask who receives operational work between analyses, who pays for dependencies, and whether support and authorship expectations are clear before accepting.",
+        "roleB": "A field season or defined study can set delivery dates and affect the work calendar. Fixed-term study work and permanent staff work come with different continuity expectations. Ask which laboratory, field or writing work is included between observation periods and whether the employer can support another line of research.",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "Some public appointments combine domain research and data stewardship. A California senior bioinformatics duty statement assigns both advisory and analytics responsibilities in one role.",
+      "linkLabel": "California senior bioinformatics duty statement",
+      "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=29135080&name=DA-BIU.530.RSIV%28Chem.Sci%29.909.SrBioinformatician-ResearchDataAnalyst.SEP25.pdf",
+      "suffix": "The sample illustrates a specific team structure and grade. Read each posting's output and supervision to see whether the same mix applies."
+    }
+  },
+  "incident": {
+    "title": "When a data duplicate may be a real observation",
+    "summary": "A simulated university plant collection is preparing a descriptive trait summary. Just before the report is handed to a collaborator, two rows match in all measured columns. The archive from which the team drew the table records one plant per row but contains no plant identifier in the plain-text file. Deleting the extra row immediately could change the count.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "A reviewer locates the two appearances at separate source positions. The import log records both and has no evidence of an extra processing step. The team still lacks collection identifiers.",
+    "triggerCaveat": "Identical trait values can arise from rounding, repeated measurement or a duplicate record. The available file alone does not resolve which case produced this pair.",
+    "rows": [
+      {
+        "stage": "Keep the trail intact",
+        "roleLabel": "Bioinformatics Scientists",
+        "tone": "roleA",
+        "verifiedFacts": "Both rows occur in the archived file. The import retained those two source positions.",
+        "openGaps": "The sample manifest cannot be reconciled to original plants from the published table alone. A derived report could be incorrectly deduplicated if the repeated values are treated as identifiers.",
+        "actionAndApproval": "The data analyst records the two source positions, preserves both records in the faithful import and opens a quality exception. Any documented exclusion must travel with the derived table and be reviewable by the project lead."
+      },
+      {
+        "stage": "Review the biological unit",
+        "roleLabel": "Biologists",
+        "tone": "roleB",
+        "verifiedFacts": "The published description identifies each instance as a plant. Equal measurements can occupy separate source positions.",
+        "openGaps": "Original specimen labels and how repeated measurements were resolved at collection are unavailable.",
+        "actionAndApproval": "The biologist assesses what the unit description supports and asks the project owner to confirm the identification trail if a claim requires it. The project lead reviews whether a descriptive summary can proceed with explicit caveats and authorizes external release here."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A defensible release note",
+    "recoveryAcceptanceCriteria": "State what the count means and keep the two raw rows traceable. The report should link each exclusion or unresolved exception to its rationale. Have the technical reviewer validate the transformation and the project lead check the scope of the final claim before revising the shared version.",
+    "defenseLayerNote": "A reliable import can report genuine ambiguity. The handoff keeps a software duplicate rule from becoming a biological decision."
+  },
+  "payAndCerts": {
+    "title": "Pay, study costs and where employers set grades",
+    "summary": "The federal wage label covers these titles together. To price either offer, use the work the employer actually assigns and the structure it uses to pay for that responsibility. Specialist bench or field work and research data stewardship can have different funding and review arrangements inside one organization.",
+    "salaryHeading": "One U.S. wage series for two job identities",
+    "salaryBody": "One national curve stretches from $60,430 at the 10th percentile to $168,010 at the 90th. That spread describes a residual group containing both tracks and other biological scientists. May 2025 BLS OEWS U.S. annual wages in USD, at the 10th, 25th, 50th, 75th and 90th percentiles: Residual biological scientists group (19-1029) $60,430, $76,800, $98,920, $127,670, $168,010. The bioinformatics scientist and biologist titles have separate O*NET task records but no two separate May 2025 OEWS wage series here. There is no title-level wage difference to subtract. The survey also excludes most agricultural production, which matters if your target is a field or crop role. OEWS measures covered payroll employees’ gross straight-time wages. It excludes self-employment, overtime premiums and employer benefits. The same group median was $113,530 in California and $104,120 in New York. These are state examples on the same annual payroll-wage basis. Subtracting them would compare markets for the residual group and would not isolate a title difference.\n\nA university lab or data core can offer an institutional research grade on a grant or operating budget. A state agency can use a civil-service classification and step. A commercial employer can layer incentive pay on salary if the agreement provides it. Compare the work expected at each level, including database stewardship, staff review, field responsibilities or study leadership. A bachelor's-level support role can start paid work sooner than a graduate research route. Model year five with tuition after aid, any stipend, time in a fixed-term appointment, benefits and debt. A funded program can change the calculation substantially when its stipend, fees and committed duration are written down.\n\nBuild a comparison for two equal-level offers in one labor market. Annualize guaranteed salary or covered hours, add separately documented incentives, compare employer benefits, then subtract unreimbursed site travel or equipment costs. A temporary research contract should include the gap between appointments in your downside case. A higher grade can reflect responsibilities you have not yet been assigned. Ask how a current project can lead to the next level and whether you will receive the core work required to build that record.",
+    "certs": [
+      {
+        "name": "Research job grade",
+        "officialScope": "Research titles in the settings compared here are defined by hiring and appointment requirements rather than a clinical practice license. A California senior bioinformatics duty statement places the role in a research scientist classification with a reporting line to a unit chief.",
+        "workplaceBoundary": "A scientist title can include method advice, data stewardship and review under a named supervisor. Public job classification applies to that appointment and should be read independently of national OEWS occupation codes.",
+        "verificationTips": "Match degree and experience requirements to the opening. Ask what you can independently deliver, which data a senior reviewer must approve and who authorizes release.",
+        "officialLinks": [
+          {
+            "label": "California CDPH senior bioinformatics duty statement",
+            "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=29135080&name=DA-BIU.530.RSIV%28Chem.Sci%29.909.SrBioinformatician-ResearchDataAnalyst.SEP25.pdf",
+            "note": "Senior Bioinformatician / Research Data Analyst, Research Scientist IV, supervisory reporting and role allocation; 2025 duty sample before California’s classification change."
+          },
+          {
+            "label": "O*NET Bioinformatics Scientists",
+            "href": "https://www.onetonline.org/link/summary/19-1029.01",
+            "note": "Public O*NET task profile, software skills and title examples; narrower than the parent wage series."
+          }
+        ]
+      },
+      {
+        "name": "Field or plant science appointment",
+        "officialScope": "California State Parks documents a botanical specialist duty statement. New York’s civil-service standard distinguishes specialist biologist assignments and supervisory levels in conservation work.",
+        "workplaceBoundary": "The botanical duty statement and wildlife classification illustrate agency appointment boundaries. A given post's title is not a national assessment of pay or permission to conduct activities at any site.",
+        "verificationTips": "If you plan to collect or manage materials, verify the exact role, location, authorization and supervisor before assuming your job title lets you make a decision.",
+        "officialLinks": [
+          {
+            "label": "California State Parks botanical duty statement",
+            "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=17733715&name=DutyStatement.pdf",
+            "note": "Senior Environmental Scientist botanical specialty; plant identification and field surveys."
+          },
+          {
+            "label": "New York Civil Service Biologist classification standard",
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=6109001F",
+            "note": "Biologist 1 duties and higher class distinctions; qualifications reflect the version of the standard."
+          },
+          {
+            "label": "O*NET Biologists",
+            "href": "https://www.onetonline.org/link/summary/19-1029.04",
+            "note": "Tasks, work products and title examples; narrower than the parent wage series."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Identify grade and continuity",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Project boundaries",
+        "question": "Is the contract a named grant appointment or a permanent role with time allocated across several projects?"
+      },
+      {
+        "label": "Evidence of progression",
+        "question": "What must the next grade show, and will I get to design field evidence, approve a data-quality conclusion or lead an analysis with a named reviewer?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Choose the kind of work you can defend",
+    "summary": "A coding portfolio and a collection record answer different questions. Use the skills column to choose an artifact and the conditions column to decide whether the setting is livable.",
+    "skillsHeading": "Skills for a work sample",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Reconcile source records",
+        "summary": "Use public plant data to write a source manifest and name the observation unit. Give a separate list of exceptions and show the row count before and after any change.",
+        "interviewQuestions": [
+          "Where does this role document the cost of resolving intake exceptions?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Describe an observation and its limit",
+        "summary": "Write a one-page public plant trait brief. Show what collection and identification metadata you would need before generalizing to new plants or sites.",
+        "interviewQuestions": [
+          "Who owns the trait definitions and checks their use across projects?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleA",
+        "label": "Make a change explainable",
+        "summary": "Prepare a before-and-after comparison with the versions visible. Separate a research question change from a change in file or category handling.",
+        "interviewQuestions": [
+          "Can I take an intake issue through review and see how its disposition affects the summary?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to ask about",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleB",
+        "label": "Seasonal observation windows",
+        "summary": "A field or greenhouse schedule can move with the site and the material. Ask how work is assigned between collection, analysis and writing rather than assuming the work is entirely outside.",
+        "interviewQuestions": [
+          "Which portions of the work require a fixed presence and when do the reporting periods fall?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleA",
+        "label": "Shared service interruptions",
+        "summary": "A core assignment can put several groups' requests on one calendar. Decide how you feel about switching contexts when an analysis and a data-access request collide.",
+        "interviewQuestions": [
+          "Who prioritizes competing support requests and how is method development protected?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleB",
+        "label": "Writing time and scientific credit",
+        "summary": "Verify how the group allocates time for interpretation and write-up. An opening with extensive collection responsibility can provide a different record of scientific work from one with time to lead a comparison.",
+        "interviewQuestions": [
+          "How are scientific responsibility, technical contributions and authorship decisions documented?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Would I inherit a report to maintain, or would I own input acceptance, identifier reconciliation and the decision to raise a batch exception?",
+      "Would I help choose the biological comparison and observation conditions, or mainly collect measurements under a protocol owned elsewhere?"
+    ],
+    "crossTrackNote": "Use one work sample to see which question pulls you in first. Do you want to resolve where a surprising number came from or which biological comparison it can support?",
+    "offlinePrintHint": "Log the interesting output, its reviewer, and the part of the workweek you need to verify."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes: read two identical plant records",
+    "summary": "Choose a single track and write a short review using only the archived table and the release scenario. The offline record contains all the numbers needed.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Case inputs: ",
+    "factSummary": "UCI Iris archive file iris.data, with no header. Data rows 35 and 38 each read 4.9, 3.1, 1.5, 0.1, Iris-setosa. The columns are sepal length and width, petal length and width, all in centimeters, then species label. The archive describes one plant per instance and shows no specimen identifier in this file.\n\nIn the simulated release review, both source positions survived import under the original labels. The designated data lead reviews fidelity. The project lead approves public interpretation.",
+    "publicLinks": [
+      {
+        "label": "UCI Iris dataset and data dictionary",
+        "href": "https://archive.ics.uci.edu/dataset/53/iris",
+        "note": "Variable units, class counts, and differing values documented in the Additional Information section."
+      },
+      {
+        "label": "UCI Iris data file",
+        "href": "https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.data",
+        "note": "Original archive plain text trait table, no header."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: write an intake exception",
+      "instruction": "Record the two positions and how many rows to retain in a faithful import. Specify what would resolve identity and who reviews your data deliverable."
+    },
+    "taskB": {
+      "title": "Track B: bound the biological claim",
+      "instruction": "Record the measured match and its units. Explain what can be said about independent plants and how to route a claim that needs that determination."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass the two Common checks and the two checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite the UCI file and both row positions.",
+      "Common: Keep plant identity unresolved from the measurements alone.",
+      "Track A: Preserve both rows and request original specimen identifiers.",
+      "Track A: Assign import review to the data lead.",
+      "Track B: Give the centimeter values and bound the inference.",
+      "Track B: Assign review for public interpretation to the project lead."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "UCI iris.data has two matching records at rows 35 and 38. I preserve two source rows and keep the row positions in the intake log. Equal values cannot establish whether the plant is the same. I would request original specimen identifiers or a collection record that resolves the correspondence. I send the paired rows and the exception to the designated data lead to review fidelity before the table travels further.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "UCI iris.data reports the same traits at rows 35 and 38: 4.9 and 3.1 for sepals and 1.5 and 0.1 for petals, all in centimeters. Both say Iris-setosa. Rounded values can agree even across different plants. I describe two matching observations and leave biological independence unresolved. I ask for collection documentation and send the bounded statement to the project lead for review before public interpretation."
+  },
+  "tools": {
+    "title": "Follow the stronger question",
+    "summary": "Use your response to the sample to pick one next action. A data aptitude interest and a preference for field work can coexist. An interview or work sample helps decide which one you want as the center of a job.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Review six RIASEC interest dimensions and a three-letter interest code.",
+        "purposeHint": "Use this for early exploration if you are weighing investigation, field activities and structured data work.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare work preferences",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style, and working conditions.",
+        "purposeHint": "Use this when the main decision is how you like to work across desks, field sites and shared facilities.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two job profiles side by side",
+        "description": "Check duties and fit signals for two careers you are considering.",
+        "purposeHint": "Compare either track with a related occupation such as a statistician or conservation scientist.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next steps",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Keep a record of your questions",
+        "description": "Collect questions and follow-up actions for a conversation or a job shadow.",
+        "purposeHint": "Keep a record of which research artifacts and settings you want to ask about.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Open the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Bioinformatics Scientists",
+        "href": "/en/career/jobs/bioinformatics-scientists"
+      },
+      {
+        "label": "Biologists",
+        "href": "/en/career/jobs/biologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How do bioinformatics scientist and biologist offers differ if the wage table groups them together?",
+      "answer": "An academic or public appointment can pay a grade-based salary, while an employer in industry can also offer variable compensation. Ask whether the next grade rewards data product ownership, review of complex analysis, or responsibility for specimen evidence and study interpretation. Skip positions that offer only spreadsheet transfers or repetitive observation without a route into the core work you want. For the same city and level, compare fixed cash, written variable terms, expected hours, benefit costs, appointment limits and unreimbursed field or commute costs."
+    },
+    {
+      "id": "auto",
+      "question": "Which tasks can software or AI help with in 2026?",
+      "answer": "Software can flag duplicated keys, check data types and rerun a grouping or report from explicit inputs. Biologists can use software to organize observations or suggest candidate categories. Auditing identities and confirming which organisms were actually observed remain human responsibilities. A generated explanation of why a record matches another is a hypothesis until someone checks the documented collection and transformation trail."
+    },
+    {
+      "id": "training",
+      "question": "Which courses transfer when I change directions?",
+      "answer": "Courses in genetics, statistics, programming and experimental design can serve both. For bioinformatics, build evidence that your data definitions and report are reproducible. For a biology role, show how you would identify the unit of observation and connect the study to a defensible inference. Match a particular employer's degree and experience requirements before selecting a graduate program."
+    },
+    {
+      "id": "school",
+      "question": "Can I work in bioinformatics without becoming a full-time software engineer?",
+      "answer": "Yes, research data roles can center on analysis, provenance and collaboration rather than building a commercial application. You still need enough programming and versioning to make your work repeatable. Ask whether the posting is for a scientist choosing analyses or a technical specialist maintaining infrastructure, and whether that split fits your goal."
+    },
+    {
+      "id": "field",
+      "question": "Is the biologist route always outdoors?",
+      "answer": "No. Field specialists, greenhouse researchers, bench scientists and analysts can have different work calendars. The title alone will not tell you the balance. Read the concrete outputs in the duty statement, such as survey records, phenotyping, specimen interpretation or a research report, and look for who is assigned to collect evidence."
+    },
+    {
+      "id": "shared",
+      "question": "Can the same employee do both jobs?",
+      "answer": "Yes, particularly where a research question needs data handling and domain interpretation within one assignment. Follow the job's actual deliverables and review chain. Ask who can change a data inclusion rule, who defends the biological conclusion and who approves sharing a report outside the team."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "wages",
+      "title": "U.S. occupational definitions and wages",
+      "links": [
+        {
+          "label": "May 2025 U.S. OEWS: Biological Scientists, All Other",
+          "href": "https://www.onetonline.org/link/localwages/19-1029.01",
+          "note": "Annual wages or Hourly wages table > United States; BLS 2025 wage data attribution; occupation 19-1029."
+        },
+        {
+          "label": "May 2025 California OEWS: Biological Scientists, All Other",
+          "href": "https://www.onetonline.org/link/localwages/19-1029.01?st=CA",
+          "note": "Annual wages or Hourly wages table > California; BLS 2025 wage data attribution; occupation 19-1029."
+        },
+        {
+          "label": "May 2025 New York OEWS: Biological Scientists, All Other",
+          "href": "https://www.onetonline.org/link/localwages/19-1029.01?st=NY",
+          "note": "Annual wages or Hourly wages table > New York; BLS 2025 wage data attribution; occupation 19-1029."
+        },
+        {
+          "label": "O*NET Bioinformatics Scientists",
+          "href": "https://www.onetonline.org/link/summary/19-1029.01",
+          "note": "Public O*NET task profile, software skills and title examples; narrower than the parent wage series."
+        },
+        {
+          "label": "O*NET Biologists",
+          "href": "https://www.onetonline.org/link/summary/19-1029.04",
+          "note": "Tasks, work products and title examples; narrower than the parent wage series."
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey scope, wage definition, straight-time wages, and exclusions."
+        },
+        {
+          "label": "BLS 2018 Standard Occupational Classification",
+          "href": "https://www.bls.gov/soc/2018/major_groups.htm",
+          "note": "Detail codes 19-1029, 15-2041 and 15-2021 and the healthcare occupation codes."
+        },
+        {
+          "label": "BLS occupational wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentile definitions for reading distributions."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Professional standards and state examples",
+      "links": [
+        {
+          "label": "California CDPH senior bioinformatics duty statement",
+          "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=29135080&name=DA-BIU.530.RSIV%28Chem.Sci%29.909.SrBioinformatician-ResearchDataAnalyst.SEP25.pdf",
+          "note": "Senior Bioinformatician / Research Data Analyst, Research Scientist IV, supervisory reporting and role allocation; 2025 duty sample before California’s classification change."
+        },
+        {
+          "label": "California State Parks botanical duty statement",
+          "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=17733715&name=DutyStatement.pdf",
+          "note": "Senior Environmental Scientist botanical specialty; plant identification and field surveys."
+        },
+        {
+          "label": "New York Civil Service Biologist classification standard",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=6109001F",
+          "note": "Biologist 1 duties and higher class distinctions; qualifications reflect the version of the standard."
+        },
+        {
+          "label": "California Research Scientist classification consolidation",
+          "href": "https://hrnet.calhr.ca.gov/CalHRNet/Documents/PayLetters/pdf/pl2606.pdf?AspxAutoDetectCookieSupport=1",
+          "note": "Pay Letter 26-06, February 2, 2026; abolition and retitling actions effective January 30, 2026."
+        },
+        {
+          "label": "U.S. Department of Labor FLSA FAQ",
+          "href": "https://www.dol.gov/agencies/whd/flsa/faq",
+          "note": "Covered nonexempt overtime and federal rules."
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "Public exercise materials and tool documentation",
+      "links": [
+        {
+          "label": "NCBI Gene Expression Omnibus repository update",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10767856/",
+          "note": "Repository accession types and terminology; used for careers/portfolio scope, not clinical or wet-lab instructions."
+        },
+        {
+          "label": "UCI Iris dataset and data dictionary",
+          "href": "https://archive.ics.uci.edu/dataset/53/iris",
+          "note": "Variable units, class counts, and differing values documented in the Additional Information section."
+        },
+        {
+          "label": "UCI Iris data file",
+          "href": "https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.data",
+          "note": "Original archive plain text trait table, no header."
+        },
+        {
+          "label": "R datasets iris documentation",
+          "href": "https://stat.ethz.ch/R-manual/R-devel/RHOME/library/datasets/html/iris.html",
+          "note": "Measured variables and species labels. Treat as a distinct distribution from the UCI file."
+        },
+        {
+          "label": "R datasets PlantGrowth documentation",
+          "href": "https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/PlantGrowth.html",
+          "note": "Dry weights and treatment/control grouping. Documentation does not specify units."
+        },
+        {
+          "label": "R base merge documentation",
+          "href": "https://stat.ethz.ch/R-manual/R-devel/library/base/html/merge.html",
+          "note": "Join keys, duplicate matches and unmatched row behavior."
+        },
+        {
+          "label": "R aggregate documentation",
+          "href": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/aggregate.html",
+          "note": "Grouped calculations contingent on specified grouping columns."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Four-week work sample",
+    "title": "Make a plant-data work sample in four weeks",
+    "summary": "Use public trait tables and metadata. Each track ends with artifacts another reader can inspect. One emphasizes release fidelity and the other the interpretation of documented observations.",
+    "tracks": [
+      {
+        "id": "A",
+        "title": "Data provenance and QA",
+        "badge": "Bioinformatics track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the UCI and R Iris descriptions. Build a source card for each with publication or package identity, trait names, units, class labels and any documented version discrepancies. A reviewer should be able to trace every field back to its own source."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the R merge documentation to plan a merge demonstration on a local mock index derived from public Iris row numbers. Map expected one-to-one and repeated matches. Submit a count and exception table that explains any intentionally unmatched rows."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the GEO repository overview paper and create a metadata vocabulary card for Series, Sample and Platform concepts, with one labeled analogy to the Iris source and its rows. Show where the analogy breaks and retain the original paper citation."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Package an Iris summary with a data dictionary, source citations and a short reproducibility note. Ask a reader to reconstruct one group count from the input without contacting you. Record any ambiguity and revise the instructions."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "title": "Evidence and plant interpretation",
+        "badge": "Biology track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the UCI Iris trait definitions. Make an observation sheet for the published records that distinguishes sepal and petal traits, states measurement units and distinguishes reported labels from any inference you make."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a plot using public Iris widths and lengths to compare group spread. Mark the number of observations, name the traits and describe one region of overlap before writing any conclusion about how the groups differ."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use R PlantGrowth's documentation to write a short evidence review of a different measurement object. Describe what dry weight represents, which groups are documented and one question the record leaves open about the collection conditions."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a one-page note distinguishing measured traits, species labels and a claim about a new specimen. Attach the public evidence and state which additional observation, image or voucher documentation you would request before signing off on a new identification."
+          }
+        ]
+      }
+    ]
+  }
+}

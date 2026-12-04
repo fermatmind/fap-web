@@ -1,0 +1,613 @@
+{
+  "pairId": "pile-driver-operators-vs-riggers",
+  "locale": "en",
+  "title": "Pile Driver Operator vs. Rigger: Foundation Equipment or Load Coordination?",
+  "description": "Compare pile driver operators and riggers by duties, earnings, training, certification and qualified-person responsibilities.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At a foundation project, a crew gathers around a large piece of equipment while different people account for equipment operation and rigging responsibilities. A pile driver operator works with a pile driver mounted on crawler treads or a barge, contributing foundation piles for a bridge or building. A rigger may work with cables, pulleys and winches around heavy machinery or theatrical sets, depending on the employer’s assignment. The work may intersect, but certification for one role does not automatically establish the other person’s qualifications or assign the same responsibility.\n\nDecide which path interests you by looking at the actual employer, equipment, training route and scope of the assignment. Operator requirements can depend on the machine and federal, state and local rules; some work requires equipment-specific certification plus an employer’s evaluation. OSHA describes qualified-rigger status as task-specific and says a certified operator is not necessarily a qualified rigger. A state or city can impose additional requirements for work within its jurisdiction. Ask who evaluates a trainee, what the paid progression looks like and who has authority over site decisions. This page’s trial is an office exercise using simulated documents: it does not teach or authorize a lift, rigging, machine operation, inspection or field work.",
+    "roleA": {
+      "badgeTitle": "Pile Driver Operators",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Pile driver operator, foundation equipment operator",
+      "keywords": "Pile equipment, foundations, operator evaluation, crew records"
+    },
+    "roleB": {
+      "badgeTitle": "Riggers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Rigger, construction rigger, rigging worker",
+      "keywords": "Rigging, load coordination, qualified rigger, employer evaluation"
+    },
+    "interviewBoundaryTitle": "Clarify who is responsible for which work",
+    "interviewBoundaryQuestions": [
+      "Which foundation equipment would a trainee be assigned to, and who verifies that operator’s qualifications?",
+      "How does the employer determine rigger qualifications for its actual assignments and identify the responsible supervisor?"
+    ],
+    "riasecBoundaryNote": "Holland badges show FermatMind’s top three interest dimensions, not a license or practical qualification. The source short interest codes for these two occupations are RC; RCI is the separate three-dimension vector ranking."
+  },
+  "topology": {
+    "title": "A shared crew, separate work and qualification",
+    "summary": "The following is a career overview, not a lift plan or sequence for a real project.",
+    "ariaLabel": "Three pile operator responsibilities and three rigger responsibilities connect through an employer-defined assignment.",
+    "leftZoneTitle": "Pile operator",
+    "leftSteps": [
+      {
+        "title": "Assignment",
+        "detail": "A foundation contractor may assign a crawler-mounted or barge-mounted pile driver to work on pilings for a bridge, pier or building."
+      },
+      {
+        "title": "Authorized role",
+        "detail": "The qualified operator’s work centers on the pile-driving machine and its controls, within the employer’s assignment and rules."
+      },
+      {
+        "title": "Record and handoff",
+        "detail": "On a public project, a pile record can identify the pile and date for the project inspector; an operator record alone is not engineering acceptance."
+      }
+    ],
+    "centerZoneTitle": "Crew coordination",
+    "upperBridge": {
+      "title": "Distinct role",
+      "line1": "Pile driver and pilings",
+      "line2": "Cables and heavy loads"
+    },
+    "lowerBridge": {
+      "title": "Decision authority",
+      "line1": "Employer qualification process",
+      "line2": "Project-specific oversight"
+    },
+    "rightZoneTitle": "Rigger",
+    "rightSteps": [
+      {
+        "title": "Assignment",
+        "detail": "A shipyard, manufacturing plant, construction contractor or entertainment employer defines the rigging assignment and determines who is qualified."
+      },
+      {
+        "title": "Authorized role",
+        "detail": "Depending on the job, a rigger’s work may involve cables, pulleys or winches and the movement of heavy machinery or theatrical sets."
+      },
+      {
+        "title": "Record and handoff",
+        "detail": "The job contributes to an employer-assigned move or support of material; unresolved assignment or qualification records go to the designated employer representative."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare role, authority and work conditions",
+    "summary": "The people may share a project while their qualifications, responsibility and daily work remain distinct.",
+    "roleAColumn": "Pile driver operator",
+    "roleBColumn": "Rigger",
+    "expandButtonLabel": "Show 3 more rows: authority, training and changing roles",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Work outcome",
+        "roleA": "A pile driver operator contributes to foundation pilings for structures such as bridges, piers or buildings, using a machine that may be mounted on crawler treads or a barge. Project design and acceptance remain with responsible professionals; an operator’s record alone is not an engineering conclusion. The machine and output depend on the employer and project.",
+        "roleB": "A rigger contributes to assigned movement or support of material, which might be heavy machinery at a plant or a theatrical set. O*NET also describes work in shipyards and construction. Duties vary with the employer and a job title is not proof that a person is qualified for every task.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Work carriers",
+        "roleA": "A pile driver head, machine controls and pilings are distinctive work objects; a New York DOT summary form distinguishes a pile number from a date. These are examples of work materials, not directions to use equipment or fill a real project record.",
+        "roleB": "Cables, pulleys and winches are named examples in O*NET’s rigger occupation profile; a specific job may use different equipment. California’s construction assembly/disassembly rule uses qualified rigger within a defined scope. A career reader should not select gear, estimate capacity or determine a real worker’s qualification.",
+        "defaultVisible": true
+      },
+      {
+        "id": "team",
+        "dimension": "Division of responsibility",
+        "roleA": "The operator may coordinate with riggers, signal personnel, supervisors and inspectors according to the employer’s plan. An equipment operator’s qualification is specific to the applicable equipment and process. Ask who evaluates a trainee, who can stop work and how a record issue is escalated.",
+        "roleB": "A rigger may coordinate with an operator and other designated crew members. OSHA says the employer determines whether a person is qualified for the specific rigging task; one credential or one previous assignment does not automatically establish qualification for all work. Ask the employer how it records the assignment and supervision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working environment",
+        "roleA": "Foundation construction can involve outdoor work, large equipment, noise, project schedules and travel. Paid hours may be affected by the employer, weather or a project ending. Ask for the actual shift, training location, travel expectations and how a new employee receives supervision.",
+        "roleB": "Rigging positions occur in more than one industry and can have different locations, shifts and physical demands. Ask whether the role is at a fixed facility or moves between projects, who supplies work-related equipment, and how the employer handles a work stoppage or an unresolved concern.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Qualification is not interchangeable",
+        "roleA": "OSHA and state rules can require training, certification and employer evaluation for covered operator work, subject to equipment and other exceptions. California distinguishes construction rules from general-industry rules; New York’s state crane information describes requirements outside New York City. Verify the particular assignment.",
+        "roleB": "OSHA’s qualified-rigger framework is task-specific and does not itself require a third-party certification for every qualified rigger. California construction rules and local licensing can have their own scope. New York City’s special-rigger license applies to a defined city role; it is not a claim that every worker with a rigger title needs that license.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Training and paid progression",
+        "roleA": "An employer program or apprenticeship may lead toward foundation equipment work. Ask whether the opportunity is registered, which hours are paid, how instruction is provided, what fees apply and how the employer evaluates a trainee. Registration alone does not authorize independent operation of a particular machine.",
+        "roleB": "Riggers may come from different construction or industrial routes. Ask the sponsor and employer which training is paid, what experience is recognized, which credentials are required and how task-specific qualification is determined. A short course or certificate should not be represented as automatic approval for every load or project.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Changing roles",
+        "roleA": "A foundation operator can bring experience with records and crew communication to a rigging pathway. That experience may help a conversation with an employer, but OSHA says operator certification does not necessarily make someone a qualified rigger. The employer must assess the specific assignment under the relevant rules.",
+        "roleB": "A rigger can bring experience working with a crew to an operator pathway, but rigging experience does not automatically establish the certification, employer evaluation or state authorization for a covered machine. Obtain a written training plan and verify the actual requirements before accepting operator duties.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A project packet has two open questions",
+    "summary": "This simulated office scenario involves no real lift, equipment, site inspection or determination of qualification.",
+    "triggerLabel": "Open paperwork: ",
+    "triggerBody": "A foundation summary has a date but no pile number. A separate personnel packet contains an operator certificate, while the employer’s rigger qualification decision for an assignment is not documented.",
+    "triggerCaveat": "In this made-up workflow the coordinator checks document status only; actual employer and project rules determine the authorized decision makers.",
+    "rows": [
+      {
+        "stage": "Foundation record",
+        "roleLabel": "Pile driver operator",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated foundation note has an identifier; a separate summary has the same date but lacks one.",
+        "openGaps": "The packet does not show that both records refer to the same pile or that any work has been accepted.",
+        "actionAndApproval": "The coordinator routes the missing identifier question to the designated project inspector. The inspector owns the project review; this paper exercise does not authorize equipment or approve a foundation."
+      },
+      {
+        "stage": "Qualification status",
+        "roleLabel": "Rigger",
+        "tone": "roleB",
+        "verifiedFacts": "The packet includes an operator certificate but no documented employer decision for the rigger assignment.",
+        "openGaps": "The operator certificate does not establish the separate task-specific rigger determination or the person’s authority to perform work.",
+        "actionAndApproval": "The coordinator routes the unresolved status to the designated employer representative. The employer handles any qualification decision under the applicable rules; no reader makes that determination."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A complete administrative handoff",
+    "recoveryAcceptanceCriteria": "The coordinator marks the two missing items as pending, identifies the project inspector and employer representative as recipients, and preserves the original document status. Each responsible party handles its own decision under the actual project process. This check cannot clear a site, certify a person or approve a lift.",
+    "defenseLayerNote": "A dated note, an operator certificate and an employer’s task-specific qualification decision are separate evidence."
+  },
+  "payAndCerts": {
+    "title": "Pay, apprenticeship and qualification boundaries",
+    "summary": "Read national employee wages first, then evaluate a particular employer, location and qualification pathway.",
+    "salaryHeading": "Compare the full distribution",
+    "salaryBody": "The rigger 90th percentile exceeds the pile driver operator median, although the operator median is higher. For May 2025, national OEWS annual estimates for pile driver operators were $48,790, $58,510, $73,300, $106,430 and $124,600 at the 10th, 25th, median, 75th and 90th percentiles. The corresponding rigger figures were $40,680, $48,210, $62,640, $80,180 and $97,850. The medians differ by $10,660. These are cross-sectional estimates for covered wage and salary employees, not an individual progression or a promised first offer. OEWS excludes self-employed workers, overtime premiums and employer benefit costs from this wage measure.\n\nPay structures depend on the employer, setting and agreement. California’s 2026-2 public-works apprentice determination for the pile-driver carpenter classification in listed counties separates a basic hourly rate from benefits and other employer contributions. It applies under its own registration and project conditions, not automatically to the OEWS operator occupation. A 2026 City of San Gabriel stage-rigger posting gave an hourly range for a part-time theater role; that is a different setting, not a current offer or a construction wage schedule. For either job, ask whether paid time includes training, travel or standby, whether hours are guaranteed and how conditional overtime, shift premiums or benefits work. An hourly package total is not necessarily take-home pay.\n\nFor the same city, level and year, multiply an offer’s guaranteed hourly base by guaranteed paid weekly hours and 52, adjusting for unpaid weeks; divide a guaranteed annual salary by guaranteed annual paid hours for an hourly equivalent. Keep benefits, travel, conditional overtime and seasonal gaps separately visible. Ask how the employer determines the grade, reviews wage steps and gives a new hire supervised access to core work. For a five-year cash-flow scenario beginning on the same date, add annual paid earnings and loan disbursements, subtract training fees net of grants, living and travel costs and actual loan payments, then total the annual flows. Report remaining debt separately; borrowed money is not earned income. State hours, taxes and interest assumptions, and do not present a scenario as a guaranteed return.",
+    "certs": [
+      {
+        "name": "Federal qualification boundaries",
+        "officialScope": "OSHA’s construction crane standard addresses operator training, certification and evaluation for covered equipment with stated exceptions. OSHA’s qualified-rigger guidance describes task-specific qualification and an employer determination.",
+        "workplaceBoundary": "A certified operator is not automatically a qualified rigger. A third-party rigger certificate is not universally required by OSHA’s construction crane rule, but employers must determine qualification for the relevant task and other jurisdictional rules may apply.",
+        "verificationTips": "Confirm the actual equipment, assignment, employer evaluation and current federal, state and local requirements.",
+        "officialLinks": [
+          {
+            "label": "OSHA operator rule",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1427",
+            "note": "Construction scope and exceptions."
+          },
+          {
+            "label": "OSHA crane and rigger FAQ",
+            "href": "https://www.osha.gov/cranes-derricks-construction/faq",
+            "note": "Qualified-rigger and operator distinction."
+          }
+        ]
+      },
+      {
+        "name": "California construction example",
+        "officialScope": "California Title 8 §5006.2 addresses training, certification and evaluation for covered construction crane and derrick operators. Section 5010.1 includes a qualified-rigger requirement within its assembly/disassembly scope.",
+        "workplaceBoundary": "These rules govern different responsibilities. The applicable machine, operation, employer and exceptions must be identified before deciding what is required; a qualification under one provision should not be treated as a blanket permission.",
+        "verificationTips": "Read the current construction standards and consult Cal/OSHA and the employer about the specific work.",
+        "officialLinks": [
+          {
+            "label": "California operator rule",
+            "href": "https://www.dir.ca.gov/Title8/5006_2.html",
+            "note": "Construction crane and derrick operators."
+          },
+          {
+            "label": "California assembly/disassembly rule",
+            "href": "https://dir.ca.gov/title8/5010_1.html",
+            "note": "Qualified-rigger provision in context."
+          }
+        ]
+      },
+      {
+        "name": "New York state and city examples",
+        "officialScope": "New York State Department of Labor describes a crane operator certificate for covered construction outside New York City. New York City’s Department of Buildings describes a separate special-rigger license with defined city eligibility requirements.",
+        "workplaceBoundary": "A city special-rigger license is not proof that every employee called a rigger needs that license. State crane certificates and city licensing address different activities and jurisdictions.",
+        "verificationTips": "Check the machine, exact work and location with the state, city and employer; identify any exceptions and additional project rules.",
+        "officialLinks": [
+          {
+            "label": "New York crane examinations",
+            "href": "https://dol.ny.gov/crane-exams",
+            "note": "State crane certificate context."
+          },
+          {
+            "label": "NYC special-rigger license",
+            "href": "https://www.nyc.gov/site/buildings/industry/obtain-a-special-rigger-license.page",
+            "note": "City-specific license information."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for an employer or sponsor",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Assignment",
+        "question": "Which machine or rigging role is involved, and who determines qualification for this particular work?"
+      },
+      {
+        "label": "Training",
+        "question": "Which training hours are paid, what are the wage steps and who supervises the trainee?"
+      },
+      {
+        "label": "Location",
+        "question": "Which state or city rules apply to this job, and which approvals or evaluations are still needed?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Explore fit before investing in training",
+    "summary": "Ask about the employer’s real assignments, compensation and supervision; occupation labels alone do not answer those questions.",
+    "skillsHeading": "Interests to explore",
+    "skillsOptions": [
+      {
+        "id": "machine",
+        "label": "Foundation equipment environment",
+        "summary": "A pile operator role can appeal to someone interested in large equipment and project coordination. Real work requires training and authorization for the specific equipment. A paper career exercise cannot measure operating competence and must not involve machinery.",
+        "interviewQuestions": [
+          "Which machine types and trainee assignments are associated with this position?"
+        ]
+      },
+      {
+        "id": "crew",
+        "label": "Crew coordination",
+        "summary": "A rigger’s work depends on an employer-defined assignment and communication with other crew members. Consider whether you want varied projects, supervision and responsibility for documentation. Reading a task list is not a practical rigging exercise.",
+        "interviewQuestions": [
+          "How does the employer determine qualifications for different rigging assignments?"
+        ]
+      },
+      {
+        "id": "record",
+        "label": "Trace a pending record",
+        "summary": "An administrative handoff can state what a simulated document includes and what is missing. It must not guess at an approval, determine qualification or provide a safety clearance. Use the public sources and simulated card below, not actual personnel records.",
+        "interviewQuestions": [
+          "Who receives a missing credential or project-record question?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "hours",
+        "label": "Paid time and travel",
+        "summary": "A project schedule, work location and time between assignments can affect annual income. Ask whether travel, waiting and instruction are paid and which hours are guaranteed. A posted hourly rate does not determine a year’s earnings.",
+        "interviewQuestions": [
+          "What paid hours and travel commitments are written into the offer?"
+        ]
+      },
+      {
+        "id": "training",
+        "label": "Mentorship and fees",
+        "summary": "An apprenticeship or employer program may combine instruction with paid work. Wage steps, entry conditions, fees and supervision vary. Confirm whether the specific program is registered and ask for a written progression before paying for training.",
+        "interviewQuestions": [
+          "Which fees and training hours are paid, and how are wage steps documented?"
+        ]
+      },
+      {
+        "id": "authority",
+        "label": "Decision boundaries",
+        "summary": "Operators, riggers, inspectors and supervisors may have separate duties. Qualifications can be equipment- and task-specific. Ask how a worker raises an unresolved issue and who has the authority to make the relevant workplace determination.",
+        "interviewQuestions": [
+          "Who evaluates qualifications and receives a concern outside my assignment?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What tasks and qualifications are required for a new hire at this site?"
+    ],
+    "crossTrackNote": "Crew communication and accurate records can transfer; operator certification, employer evaluation and task-specific rigger qualification remain distinct.",
+    "offlinePrintHint": "Before an interview, write a question about paid training and another about the actual qualification decision."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Compare two simulated paperwork handoffs",
+    "summary": "Choose a track and study the public sources on paper. Do not use equipment, rig loads, visit a site, assess safety or authorize work.",
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "New York DOT pile summary",
+        "href": "https://www.dot.ny.gov/main/business-center/contractors/construction-division/construction-repository/MURK_8-1.pdf",
+        "note": "MURK 8-1 date and pile-number headings."
+      },
+      {
+        "label": "California construction rule §5010.1",
+        "href": "https://dir.ca.gov/title8/5010_1.html",
+        "note": "Read subsection (o)(1) for the qualified-rigger reference."
+      }
+    ],
+    "factSummaryHeading": "Training desk card: ",
+    "factSummary": "An invented office packet contains a foundation note showing P-12 and August 3. A separate pile summary shows August 3 but leaves pile number blank. The packet also contains a copied operator certificate for a person called Worker A; the employer’s decision about whether Worker A is a qualified rigger for a particular assignment is not documented. A simulated coordinator routes the pile-summary question to the designated project inspector and the qualification-status question to the designated employer representative. No real workers, equipment, worksite or approval are involved.",
+    "taskA": {
+      "title": "Track A: Pile record handoff",
+      "instruction": "Identify the two named fields in the public NYDOT summary. Compare the simulated note and summary, then draft a brief handoff through the coordinator to the project inspector. Do not insert a number or decide whether work is complete."
+    },
+    "taskB": {
+      "title": "Track B: Qualification-status handoff",
+      "instruction": "Find the qualified-rigger reference in the California rule and distinguish the operator certificate in the simulated card from the missing employer determination. Draft a brief handoff through the coordinator to the employer representative. Do not judge anyone qualified or plan a lift."
+    },
+    "rubricTitle": "Check shared and selected-track items",
+    "rubricPassRule": "Choose one track. Meet both common checks and both checks for that track.",
+    "rubricItems": [
+      "Common: Identify the relevant original document and distinguish it from the invented packet.",
+      "Common: Route the missing information through the coordinator to the named recipient; make no construction or safety decision.",
+      "Track A: Identify August 3 in both records and the missing pile number in the summary.",
+      "Track A: Note P-12 appears in the separate note; a matching date alone does not prove both records refer to the same pile.",
+      "Track B: Identify the California subsection as a qualified-rigger requirement within its scope, not a general operating instruction.",
+      "Track B: Note the operator certificate exists but the employer’s rigger qualification determination is undocumented; do not equate the two."
+    ],
+    "sampleAnswerALabel": "Pile record handoff: ",
+    "sampleAnswerA": "The NYDOT summary includes separate pile-number and date fields. In the simulated packet both records say August 3, but the summary has no pile number; P-12 appears only in the separate foundation note. The common date does not prove the records refer to the same pile. Please route the missing identifier to the project inspector through the coordinator. I have not filled a project form, inspected a pile, operated equipment or approved construction work.",
+    "sampleAnswerBLabel": "Qualification handoff: ",
+    "sampleAnswerB": "California §5010.1(o)(1) refers to a qualified rigger for rigging within that assembly/disassembly rule. The simulated packet contains an operator certificate, but it does not document the employer’s decision about the named assignment. I cannot treat the certificate as proof of that separate determination. Please route the missing status through the coordinator to the employer representative. This paper note does not qualify anyone, assess equipment, plan a lift or authorize any construction activity."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Explore both jobs without field work",
+    "summary": "Choose a track and use public documents plus simulated notes. Do not visit a site, handle equipment, rig, hoist, measure, calculate forces, inspect conditions or approve work.",
+    "tracks": [
+      {
+        "id": "operator",
+        "title": "Map an operator pathway",
+        "badge": "Pile operator",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET pile driver operator description and make a one-page map with three work categories and one unanswered employer question. Completion: cite each category and include no operating or lifting steps."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the New York DOL crane exams page to make a credential-boundary card. Completion: name the issuing agency, state the page’s outside-NYC scope and list two questions about a specific machine and employer evaluation. Do not apply or operate anything."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the O*NET national pile driver operator wage table at https://www.onetonline.org/link/localwages/47-2072.00. Make a source-linked card naming the year, market, unit and 25th, median and 75th percentiles. Completion: reproduce the three figures and label them employee estimates, not a guaranteed progression."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare four questions about paid instruction, equipment authorization, work location and guaranteed hours. Completion: identify a recipient for each question and link two to the earlier source cards. No contact or site visit is required."
+          }
+        ]
+      },
+      {
+        "id": "rigger",
+        "title": "Map a rigger qualification pathway",
+        "badge": "Rigger",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET’s rigger occupation description. Make a one-page map of three work categories and two questions about employer-defined assignments. Completion: cite each category and do not describe rigging methods or work steps."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read Washington WAC 296-155-53306 subsection (1) only. Draw a two-column map of third-party and employer evaluator documentation options for that state’s covered work. Completion: note that the employer-evaluator option is not portable and list one scope question; do not assess a person or plan a lift."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the O*NET national rigger wage table. Make a source-linked card naming the year, market, unit and 25th, median and 75th percentiles. Completion: reproduce the three figures and label them employee estimates, not a guaranteed progression."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write four questions about task-specific qualification, supervision, paid training and seasonal hours. Completion: name the intended recipient for each and tie at least two questions to earlier source cards. No contact, site work or practical demonstration is required."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use these resources to compare preferences and prepare source-based questions.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Pile Driver Operators",
+        "href": "/en/career/jobs/pile-driver-operators"
+      },
+      {
+        "label": "Riggers",
+        "href": "/en/career/jobs/riggers"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work conditions and preferences.",
+        "purposeHint": "Use when schedule and work structure matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore a different career comparison.",
+        "purposeHint": "Use when another occupation interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Save questions for an employer.",
+        "purposeHint": "Use before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the difference between a pile driver operator and a rigger?",
+      "answer": "A pile driver operator works with assigned foundation equipment. A rigger works within an employer-defined rigging assignment and coordinates with the crew. A project may involve both, but each assignment has its own training, qualification and authorization requirements."
+    },
+    {
+      "id": "median",
+      "question": "Which occupation has the higher national median wage?",
+      "answer": "May 2025 OEWS national medians were $73,300 for pile driver operators and $62,640 for riggers, a difference of $10,660. These are covered employee estimates, not a guaranteed wage, paid-hours figure or self-employment income."
+    },
+    {
+      "id": "overlap",
+      "question": "Can a rigger earn more than a pile driver operator?",
+      "answer": "The national distributions overlap: the 2025 rigger 90th percentile was $97,850, above the pile operator median of $73,300. Percentiles compare groups at one point in time and do not predict an individual offer or career progression."
+    },
+    {
+      "id": "offer",
+      "question": "How should I compare pay offers?",
+      "answer": "An operator offer may list an hourly base, apprenticeship steps and employer contributions. A rigger offer may use an hourly rate with a schedule that differs by facility or project. Compare guaranteed hours and base pay for the same location and level, and separate conditional overtime, travel and benefits. Ask how grades and credentials affect review and when a trainee can enter supervised core work."
+    },
+    {
+      "id": "cost",
+      "question": "How can I compare training costs over five years?",
+      "answer": "From a common start date, add annual paid earnings and loan disbursements, then subtract training fees net of grants, living and travel costs and actual loan payments. Report the remaining loan balance separately: borrowing is not earnings. Use the actual paid training start and wage schedule and state your assumptions about weeks worked and taxes."
+    },
+    {
+      "id": "qualification",
+      "question": "Does crane operator certification automatically make someone a qualified rigger?",
+      "answer": "No. OSHA says a certified operator is not necessarily a qualified rigger; the employer determines qualification for the particular task. Equipment, assignment, federal requirements and state or local rules all matter. A short paper exercise cannot establish anyone’s qualification."
+    },
+    {
+      "id": "license",
+      "question": "Does every rigger need a New York City special-rigger license?",
+      "answer": "Do not infer that requirement from a job title. The city license concerns a defined role and jurisdiction. Check the exact work, project location and current city, state and employer requirements; New York State crane operator rules address a different credential and context."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI assist with in 2026?",
+      "answer": "An approved tool may help organize public career questions or a simulated administrative record. It cannot select rigging equipment, plan or approve a lift, assess a person’s qualification, determine site safety or replace responsible professionals. Do not enter confidential project records or use AI as an operating guide."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupation descriptions and national wages",
+      "links": [
+        {
+          "label": "O*NET pile driver operators",
+          "href": "https://www.onetonline.org/link/details/47-2072.00",
+          "note": "Occupation and work context."
+        },
+        {
+          "label": "O*NET riggers",
+          "href": "https://www.onetonline.org/link/details/49-9096.00",
+          "note": "Occupation and work context."
+        },
+        {
+          "label": "Pile driver operator wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2072.00",
+          "note": "BLS 2025 national percentiles."
+        },
+        {
+          "label": "Rigger wages",
+          "href": "https://www.onetonline.org/link/localwages/49-9096.00",
+          "note": "BLS 2025 national percentiles."
+        },
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey coverage and wage concepts."
+        },
+        {
+          "label": "California apprentice prevailing wage",
+          "href": "https://www.dir.ca.gov/OPRL/PWAppWage/wage/26213520.html?VarWageId=26213520",
+          "note": "2026-2 pile-driver carpenter classification; specific counties and conditions."
+        },
+        {
+          "label": "San Gabriel stage-rigger posting",
+          "href": "https://www.governmentjobs.com/careers/sangabrielcity/jobs/newprint/4388405",
+          "note": "2026 historical employer example, not a current offer."
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "Qualification and jurisdiction examples",
+      "links": [
+        {
+          "label": "OSHA operator rule",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1427",
+          "note": "Construction operator training and certification."
+        },
+        {
+          "label": "OSHA rigger FAQ",
+          "href": "https://www.osha.gov/cranes-derricks-construction/faq",
+          "note": "Qualified-rigger determination."
+        },
+        {
+          "label": "California operator rule",
+          "href": "https://www.dir.ca.gov/Title8/5006_2.html",
+          "note": "Construction equipment context."
+        },
+        {
+          "label": "California qualified-rigger provision",
+          "href": "https://dir.ca.gov/title8/5010_1.html",
+          "note": "Section 5010.1(o)(1)."
+        },
+        {
+          "label": "New York crane exams",
+          "href": "https://dol.ny.gov/crane-exams",
+          "note": "State jurisdiction context."
+        },
+        {
+          "label": "NYC special-rigger license",
+          "href": "https://www.nyc.gov/site/buildings/industry/obtain-a-special-rigger-license.page",
+          "note": "City-specific role and eligibility."
+        },
+        {
+          "label": "Washington rigger qualifications",
+          "href": "https://apps.leg.wa.gov/wac/default.aspx?cite=296-155-53306",
+          "note": "Employer and third-party evaluator options."
+        },
+        {
+          "label": "New York registered apprenticeship",
+          "href": "https://dol.ny.gov/apprentices",
+          "note": "Paid on-the-job and related training."
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "title": "Public paper exercise materials",
+      "links": [
+        {
+          "label": "NYDOT MURK 8-1",
+          "href": "https://www.dot.ny.gov/main/business-center/contractors/construction-division/construction-repository/MURK_8-1.pdf",
+          "note": "Date and pile-number headings."
+        },
+        {
+          "label": "California rule §5010.1",
+          "href": "https://dir.ca.gov/title8/5010_1.html",
+          "note": "Qualified-rigger reference; no practical task."
+        }
+      ]
+    }
+  ]
+}

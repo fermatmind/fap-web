@@ -1,0 +1,595 @@
+{
+  "pairId": "educational-guidance-and-career-counselors-and-advisors-vs-school-psychologists",
+  "locale": "en",
+  "title": "School and Career Counselors vs. School Psychologists: Plan Options or Assess Needs?",
+  "description": "Compare educational and career counseling with school psychology through student goals, evaluation, credentials and pay.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A student wants to keep an elective but says a reading-heavy class is hard to manage. One professional can help the student map course choices and next steps. Another may contribute to a school evaluation that examines learning and participation. School counselors and educational or career advisors help people explore goals, academic requirements and options; their work differs in K–12, college and career settings. School psychologists contribute assessment, consultation and support planning within their assigned role. A single observation does not establish a diagnosis, and a psychologist does not make a group eligibility decision alone.",
+    "roleA": {
+      "badgeTitle": "School and Career Counselor",
+      "riasecLabel": "Holland SCE",
+      "aliases": "School counselor, academic advisor, career counselor",
+      "keywords": "Academic plan, course requirements, career exploration, referral"
+    },
+    "roleB": {
+      "badgeTitle": "School Psychologist",
+      "riasecLabel": "Holland SIC",
+      "aliases": "School-based psychologist",
+      "keywords": "Educational evaluation, authorized records, school team, assessment report"
+    },
+    "interviewBoundaryTitle": "Ask how the work is divided",
+    "interviewBoundaryQuestions": [
+      "How much of this advising job involves building plans with students rather than processing schedule changes?",
+      "How are evaluation reports, family meetings and follow-up consultation divided across the school year?"
+    ],
+    "riasecBoundaryNote": "These labels rank the top three scores in FermatMind’s six-axis occupation vectors. O*NET may use a shorter interest code. Interests suggest activities to explore; they do not establish qualifications, diagnostic competence or hiring outcomes."
+  },
+  "topology": {
+    "title": "A student goal and two kinds of school work",
+    "summary": "Academic planning and a potential educational evaluation can involve the same student while using different questions, records and decision processes.",
+    "ariaLabel": "Student planning and school psychology evaluation connected by an authorized school handoff",
+    "leftZoneTitle": "Education and career advising",
+    "leftSteps": [
+      {
+        "title": "Clarify the goal",
+        "detail": "Ask what the student wants to learn or pursue and what course or training options they want to explore."
+      },
+      {
+        "title": "Compare the options",
+        "detail": "Review course requirements and relevant sources with the student. Identify a question for the office or person authorized to decide it."
+      },
+      {
+        "title": "Follow up or refer",
+        "detail": "Agree on a next step and identify an appropriate school contact. An advising conversation does not determine disability eligibility."
+      }
+    ],
+    "centerZoneTitle": "Student-centered handoff",
+    "upperBridge": {
+      "title": "Known and unknown",
+      "line1": "A reported classroom difficulty and a stated goal",
+      "line2": "No diagnosis or evaluation outcome supplied"
+    },
+    "lowerBridge": {
+      "title": "Separate decisions",
+      "line1": "Academic options and course requirements",
+      "line2": "Authorized evaluation and group determination"
+    },
+    "rightZoneTitle": "School psychology",
+    "rightSteps": [
+      {
+        "title": "Clarify the school question",
+        "detail": "Separate the student’s report, teacher observations and missing context. A single report does not establish an individual cause."
+      },
+      {
+        "title": "Gather authorized information",
+        "detail": "When assigned and qualified, contribute relevant assessment or consultation within the school’s process. Access to education records needs an appropriate authority."
+      },
+      {
+        "title": "Explain findings and limits",
+        "detail": "Communicate with the people authorized to receive the information. Under the cited IDEA provision, a group of qualified professionals and the parent determine eligibility and educational needs after evaluation measures are completed."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare planning and evaluation contributions",
+    "summary": "Both professionals can support a student, but the question, work product and decision authority are different.",
+    "roleAColumn": "School and career counselor",
+    "roleBColumn": "School psychologist",
+    "expandButtonLabel": "Show 4 more rows: handoff, decisions, entry and fit",
+    "collapseButtonLabel": "Hide 4 rows: handoff, decisions, entry and fit",
+    "rows": [
+      {
+        "id": "question",
+        "dimension": "Main question",
+        "roleA": "What academic or career options fit the person’s goals and the program’s requirements? The answer differs across school, college and career-service settings.",
+        "roleB": "What evidence helps the school team understand learning or participation needs? The assigned question and authorized process determine the assessment contribution.",
+        "defaultVisible": true
+      },
+      {
+        "id": "output",
+        "dimension": "Core work product",
+        "roleA": "An academic plan, career exploration note or referral can record the student’s goal, options and follow-up. An advisor does not automatically approve a course exception.",
+        "roleB": "An assessment contribution, consultation summary or recommendation can inform a team’s work. An individual report is not the same as a group eligibility decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and information",
+        "roleA": "A course catalog, graduation requirements, academic calendar and approved advising notes can help compare options. Ask which records the position may use.",
+        "roleB": "An observation protocol, authorized educational record, report template and, when qualified and assigned, assessment instruments can support an evaluation. A title does not grant unrestricted access.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Work settings and trade-offs",
+        "roleA": "School counselors may work in K–12 schools; academic and career advisors can also work in colleges and career services. Appointment peaks, schedule changes and administration can compete with student conversations. A school counselor may need to support a student facing a difficult situation while coordinating with families and staff. Ask what crisis support and supervision the employer provides.",
+        "roleB": "School psychologists work in school-based settings and can face evaluation deadlines, report writing, family meetings and travel between schools. Ask about caseload and supervision rather than assuming a fixed workload. Evaluation conversations can involve difficult family circumstances and uncertainty about a student’s needs. Ask what consultation, supervision and crisis support are available rather than assuming the psychologist works alone.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "Team handoff",
+        "roleA": "State the purpose of a referral and the agreed next contact. Check the school’s rules before accessing or sharing education records.",
+        "roleB": "Explain findings and limitations to authorized team members. Identify what remains unknown and who makes and carries out the next decision.",
+        "defaultVisible": false
+      },
+      {
+        "id": "decision",
+        "dimension": "Decision boundary",
+        "roleA": "Advising about courses or careers does not itself establish a disability or special-education eligibility. A referral is not blanket permission to send a complete record.",
+        "roleB": "A psychologist’s contribution can inform the team, but the cited IDEA eligibility provision assigns the determination after evaluation to qualified professionals and the parent.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Preparation and credential",
+        "roleA": "Public-school counseling credentials vary by state; college and career advising positions may have different employer requirements. Verify the position’s setting and title.",
+        "roleB": "School psychology preparation, supervised experience and state credentials depend on the position and pathway. A school credential is distinct from a professional psychology license for independent practice.",
+        "defaultVisible": false
+      },
+      {
+        "id": "fit",
+        "dimension": "Work to test",
+        "roleA": "Practice listening to a person’s priorities and comparing two concrete education or career options without choosing for them. Ask whether the job protects time for follow-up.",
+        "roleB": "Practice explaining observations, uncertainty and an authorized next question without diagnosing from a single report. Ask how evaluation and consultation time are balanced.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A student wants to keep an elective",
+    "summary": "This fictional case separates an academic planning conversation from any authorized school evaluation.",
+    "triggerLabel": "At school: ",
+    "triggerBody": "A student says a reading-heavy class is hard to manage and wants to keep an elective. One teacher reports an unfinished assignment. In this practice case the school has not made an eligibility decision or authorized a record to be sent outside the team. The school’s designated process identifies who can access information and who carries out any next step.",
+    "triggerCaveat": "The case is editorial. Real evaluations, records and decisions follow applicable law and the school’s procedures.",
+    "rows": [
+      {
+        "stage": "Discuss the student’s goals",
+        "roleLabel": "School or career counselor",
+        "tone": "roleA",
+        "verifiedFacts": "The student wants to keep the elective and reports difficulty in a reading-heavy class.",
+        "openGaps": "The course requirements, cause and any evaluation result are unknown.",
+        "actionAndApproval": "Ask the student about goals and options, then identify an appropriate school follow-up. Do not diagnose or promise an exception, evaluation result or service."
+      },
+      {
+        "stage": "Clarify evaluation information",
+        "roleLabel": "School psychologist",
+        "tone": "roleB",
+        "verifiedFacts": "One teacher reported an unfinished assignment.",
+        "openGaps": "The observation does not establish a diagnosis, individual cause or eligibility. Access to records has not been established.",
+        "actionAndApproval": "Ask the school team what its authorized process permits before obtaining or sharing information. If assigned and qualified, contribute appropriate information within that process; do not decide eligibility alone."
+      },
+      {
+        "stage": "Determine and implement",
+        "roleLabel": "Authorized school team and assigned staff",
+        "tone": "roleB",
+        "verifiedFacts": "Planning and any educational evaluation have different questions and possible decision makers.",
+        "openGaps": "No group eligibility decision, record-sharing authorization or executor is established in this case.",
+        "actionAndApproval": "The school follows its designated process. After evaluation measures, the cited federal rule identifies a group of qualified professionals and the parent for the eligibility determination; an authorized person must carry out any subsequent step. Keep missing decisions or executors open."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A clear and authorized handoff",
+    "recoveryAcceptanceCriteria": "The student has a named planning follow-up. Any evaluation or record use has the required authority, and a decision and executor are identified under the school’s process. A missing authorization, decision or executor remains open.",
+    "defenseLayerNote": "A course plan does not decide disability eligibility. A referral does not automatically authorize release of an entire student record."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and school credentials",
+    "summary": "The education and career counselor wage category includes several settings. Compare written offers and the actual work year.",
+    "salaryHeading": "May 2025 national annual wages",
+    "salaryBody": "The national wage distributions overlap: the counselor and advisor 90th percentile exceeds the school psychologist 25th percentile. Annual 10th, 25th, median, 75th and 90th percentiles were $45,020, $51,270, $64,330, $82,870 and $104,770 for educational, guidance and career counselors and advisors, and $63,070, $77,470, $95,990, $120,310 and $142,330 for school psychologists. The first is a combined occupational group, not a separate wage estimate for each school or college role. Its median is $31,660 lower, a descriptive group difference that does not predict an individual offer. May 2025 OEWS measures straight-time gross wages for covered wage and salary employees; self-employed workers, overtime premiums and employer benefit costs are excluded.\n\nA San Jose Unified 2026–27 substitute school counselor posting lists $225 per day for standard assignments, $275 for its advance-accepted early-bird option with a morning HR assignment, and $350 for specified extended vacancies or leave coverage requiring the listed credential or permit. It does not promise annual days. A Clovis Unified school psychologist posting lists $101,442–$135,942 annually for a full-time position with 193 duty days and salary-schedule placement. These are distinct positions and locations, not matched offers or guaranteed starting pay. For actual same-area, similar-level offers over the same 12 months, multiply the actual daily rate by guaranteed paid days and compare guaranteed cash with the written salary for its appointment. List benefits, travel, extra duties and uncertain days separately; an unguaranteed schedule leaves the total unknown.\n\nFor the first 60 months compare tuition after aid, program fees, paid or unpaid supervised placements, borrowing interest and the time until the target state credential and paid work are available. Include unpaid gaps and personal costs, and do not count a stipend twice or assume a job lasts five years. School counseling and school psychology have separate preparation pathways. The resulting cash-flow estimate supports planning; it does not promise admission, a credential or future earnings.",
+    "certs": [
+      {
+        "name": "California school counseling",
+        "officialScope": "California’s Commission on Teacher Credentialing lists a school counseling specialization. Its California-prepared clear pathway includes a bachelor’s degree, at least 48 semester units in an approved postbaccalaureate program with practicum, and a program recommendation.",
+        "workplaceBoundary": "That school counseling credential does not automatically authorize school psychology practice; college and career advising jobs may have different requirements.",
+        "verificationTips": "Read the full pathway for the actual school position before selecting a program.",
+        "officialLinks": [
+          {
+            "label": "California PPS credentials",
+            "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-606c/"
+          }
+        ]
+      },
+      {
+        "name": "California school psychology",
+        "officialScope": "The same Commission lists school psychology separately. Its California-prepared clear pathway includes a bachelor’s degree, at least 60 semester units in an approved postbaccalaureate school psychology program with practicum, and a program recommendation.",
+        "workplaceBoundary": "The school psychology credential is distinct from an independent professional psychology license and from the school counseling specialization.",
+        "verificationTips": "Confirm the entire route and intended setting with the appropriate state authority.",
+        "officialLinks": [
+          {
+            "label": "California PPS credentials",
+            "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-606c/"
+          }
+        ]
+      },
+      {
+        "name": "New York pupil personnel service",
+        "officialScope": "New York State Education Department identifies school counselor and school psychologist as distinct pupil personnel service certificate titles, with requirements depending on the title.",
+        "workplaceBoundary": "A certificate in one title should not be assumed to authorize the other or independent psychology practice.",
+        "verificationTips": "Check the specific certificate pathway, supervised experience and proposed school assignment with NYSED.",
+        "officialLinks": [
+          {
+            "label": "NYSED pupil personnel service",
+            "href": "https://www.nysed.gov/teaching-initiatives/pupil-personnel-service"
+          },
+          {
+            "label": "NYSED psychology license",
+            "href": "https://www.op.nysed.gov/professions/psychology/license-requirements"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about duties and authority",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Advising",
+        "question": "How much time is protected for academic or career planning and student follow-up?"
+      },
+      {
+        "label": "Psychology",
+        "question": "How are evaluation, team meetings, records access and consultation assigned and supervised?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Practice a task and investigate the conditions",
+    "summary": "Choose one activity and one work condition to examine. Use fictional examples and do not access real student records.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "options",
+        "track": "roleA",
+        "label": "Compare academic options",
+        "summary": "Write two questions about a fictional student’s goals and course options. Separate a source fact, the student’s preference and an unresolved school decision.",
+        "interviewQuestions": [
+          "How does this position make time for students to compare choices?"
+        ]
+      },
+      {
+        "id": "evidence",
+        "track": "roleB",
+        "label": "Separate report and inference",
+        "summary": "For a fictional school concern, write what is reported, what is unknown and what the authorized team process needs to determine. Do not diagnose.",
+        "interviewQuestions": [
+          "How are evaluation questions and consultation assigned?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleB",
+        "label": "Map a team handoff",
+        "summary": "Draw a handoff between an assessment contribution, the relevant group decision and an assigned next action. Mark the record-access question.",
+        "interviewQuestions": [
+          "Who may access the information and who carries out the next decision?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "advising",
+        "track": "roleA",
+        "label": "Student conversations and deadlines",
+        "summary": "Ask how the employer balances appointments, course changes, career planning and administrative work during busy periods.",
+        "interviewQuestions": [
+          "How much time is protected for follow-up with students?"
+        ]
+      },
+      {
+        "id": "evaluation",
+        "track": "roleB",
+        "label": "Reports and school-team meetings",
+        "summary": "Ask about evaluations, consultation, family meetings, supervision, travel between schools and report deadlines.",
+        "interviewQuestions": [
+          "How are caseload and evaluation timelines managed?"
+        ]
+      },
+      {
+        "id": "preparation",
+        "track": "roleB",
+        "label": "Preparation and credential costs",
+        "summary": "Compare the state’s separate school counseling and psychology pathways, including supervised experience, tuition and time before paid work.",
+        "interviewQuestions": [
+          "Which credential and supervised experience does this vacancy require?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who decides the next step, who carries it out and what records may each person access?"
+    ],
+    "crossTrackNote": "Academic planning and educational evaluation can involve the same student but have different questions, professional qualifications and decision processes.",
+    "offlinePrintHint": "Bring a fictional planning note and one question about duties or record access to a professional conversation."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Choose a next step based on your question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore interests in helping, inquiry and organized planning.",
+        "purposeHint": "Use it to identify activities to try.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, style and conditions.",
+        "purposeHint": "Use it to compare advising and school-team work.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare two careers",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another occupation",
+        "description": "Compare another education or student-support occupation.",
+        "purposeHint": "Use it when another role is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare questions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Record your employer questions",
+        "description": "Record questions about credentials, duties and records.",
+        "purposeHint": "Use it before discussing a specific position.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Educational, Guidance, and Career Counselors and Advisors",
+        "href": "/en/career/jobs/educational-guidance-and-career-counselors-and-advisors"
+      },
+      {
+        "label": "School Psychologists",
+        "href": "/en/career/jobs/school-psychologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare pay offers?",
+      "answer": "First identify whether compensation is a daily assignment rate or a salary for a defined work year. A substitute role and a full-time district position may use different pay structures and duty days. Ask how experience, graduate credits, credentials and extra responsibilities affect salary-schedule placement or progression; do not assume a particular increase. Check whether the position leaves time for substantive planning, evaluation or consultation rather than only indefinite administrative processing. Compare similar locations and levels over the same period, including guaranteed days and cash, benefits, retirement, travel and uncertain extra work."
+    },
+    {
+      "id": "decision",
+      "question": "Who determines special-education eligibility?",
+      "answer": "The cited IDEA provision states that, after assessments and other evaluation measures are completed, a group of qualified professionals and the parent determine whether the child is a child with a disability and the educational needs under that rule. A psychologist’s contribution can inform the group; one classroom report does not decide the outcome."
+    },
+    {
+      "id": "transition",
+      "question": "Can a school counselor become a school psychologist?",
+      "answer": "A person can pursue the role by completing the preparation and credential requirements for the target state and position. A school counseling credential alone should not be assumed to authorize school psychology. Check approved programs, supervised experience and the state pathway."
+    },
+    {
+      "id": "setting",
+      "question": "Do both roles work only in K–12 schools?",
+      "answer": "The educational and career counselor occupational group also includes academic and career advising outside K–12. This comparison describes school psychologists in school-based work. Check the employer’s actual population, duties and location."
+    },
+    {
+      "id": "records",
+      "question": "Can either professional share a student’s records with the other?",
+      "answer": "A referral is not blanket permission to share a complete file. The federal school-official exception requires the educational agency or institution to determine a legitimate educational interest. The school must check the applicable authority and procedures for a particular access or disclosure."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A tool can help format a blank planning template or organize a fictional draft if an employer permits it. A professional still needs to check accuracy, protect records and interpret evidence within the assigned role. Do not put student records into an unapproved tool; a generated summary does not make an eligibility determination."
+    },
+    {
+      "id": "try",
+      "question": "Which role should I explore first?",
+      "answer": "Try the advising track if you want to help a student compare courses and career options. Try the school psychology track if you want to examine evidence and team questions. A brief exercise is a prompt for exploration, not evidence of a credential or professional competence."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build an advising or school-team portfolio",
+    "summary": "Choose a track using the public BLS and O*NET profiles, federal eligibility provision and student-privacy FAQ linked below. All people and cases are fictional; do not administer assessments or use real records.",
+    "tracks": [
+      {
+        "id": "advising",
+        "title": "Education and career advising track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the BLS school and career counselors profile. Make a source note distinguishing two school counselor activities from two career advisor activities, then mark one duty that depends on the employer."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Compare two public O*NET occupation profiles. Create a fictional career handout with one task, one preparation question and a source for each option; distinguish source facts from the imagined person’s preferences."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a fictional academic planning note with a student goal, two course questions, a school contact and a follow-up owner. Do not invent a course exception or use personal records."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Review the federal school-official privacy FAQ and annotate your fictional handoff: identify what information the next person needs, what access question the school must decide and what should remain unknown. Revise any assumption of blanket record access."
+          }
+        ]
+      },
+      {
+        "id": "psychology",
+        "title": "School psychology exploration track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the federal eligibility provision and draw a process map showing evaluation measures, the qualified-professional-and-parent group and a question the school must resolve. Do not present the map as a local policy."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the federal school-official privacy FAQ. Make an access-question table for three fictional requests, distinguishing the school’s determination from a job title; do not make a legal decision about a real person."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use O*NET’s school psychologist task list to draft a fictional consultation note separating a reported observation, two missing details and a process-bound next question. Do not administer a test or diagnose."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a plain-language team handoff for a new fictional concern. Identify the contribution, uncertainty, group decision and next-action owner; compare it with the public eligibility provision and note what the source does not determine."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupation tasks and preparation",
+      "links": [
+        {
+          "label": "O*NET education and career counselors",
+          "href": "https://www.onetonline.org/link/summary/21-1012.00"
+        },
+        {
+          "label": "O*NET school psychologists",
+          "href": "https://www.onetonline.org/link/summary/19-3034.00"
+        },
+        {
+          "label": "BLS school and career counselors",
+          "href": "https://www.bls.gov/ooh/community-and-social-service/school-and-career-counselors.htm"
+        },
+        {
+          "label": "BLS psychologists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/psychologists.htm"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 national employee wages and employer examples",
+      "links": [
+        {
+          "label": "Education and career counselor wages",
+          "href": "https://www.onetonline.org/link/localwages/21-1012.00"
+        },
+        {
+          "label": "School psychologist wages",
+          "href": "https://www.onetonline.org/link/localwages/19-3034.00"
+        },
+        {
+          "label": "OEWS methods, page 4",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        },
+        {
+          "label": "San Jose substitute counselor posting",
+          "href": "https://www.edjoin.org/Home/JobPosting/2284971"
+        },
+        {
+          "label": "Clovis school psychologist posting",
+          "href": "https://www.edjoin.org/Home/JobPosting/2265623"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "State school credentials",
+      "links": [
+        {
+          "label": "California PPS school counseling and psychology",
+          "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-606c/"
+        },
+        {
+          "label": "NYSED pupil personnel service",
+          "href": "https://www.nysed.gov/teaching-initiatives/pupil-personnel-service"
+        },
+        {
+          "label": "NYSED psychology license",
+          "href": "https://www.op.nysed.gov/professions/psychology/license-requirements"
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "Eligibility and student-record access",
+      "links": [
+        {
+          "label": "34 CFR 300.306, 2025 edition",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol2/xhtml/CFR-2025-title34-vol2-sec300-306.html"
+        },
+        {
+          "label": "Federal school-official access FAQ",
+          "href": "https://studentprivacy.ed.gov/faq/under-ferpa-may-educational-agency-or-institution-disclose-education-records-any-its-employees"
+        }
+      ]
+    }
+  ],
+  "desktopExercise": {
+    "sectionTitle": "A school planning question and an evaluation boundary",
+    "summary": "Choose one track. This fictional exercise is not an evaluation, diagnosis or eligibility decision.",
+    "publicLinksHeading": "Public materials: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "U.S. government: 34 CFR 300.306, 2025 edition",
+        "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol2/xhtml/CFR-2025-title34-vol2-sec300-306.html",
+        "note": "Read paragraph (a) on the eligibility determination group."
+      },
+      {
+        "label": "U.S. Department of Education: school official record access",
+        "href": "https://studentprivacy.ed.gov/faq/under-ferpa-may-educational-agency-or-institution-disclose-education-records-any-its-employees",
+        "note": "Read the answer on legitimate educational interest."
+      }
+    ],
+    "factSummaryHeading": "Offline school card: ",
+    "factSummarySegments": [
+      {
+        "text": "A student asks about career training and reports difficulty participating in one class. No diagnosis, eligibility determination, consent to share records or evaluation result is provided. The student wants to discuss options; the school team is deciding what questions its process should address."
+      },
+      {
+        "text": "The cited 2025 federal regulation says that, after the assessments and other evaluation measures are completed, a group of qualified professionals and the parent determine disability eligibility and educational needs under that provision. The federal privacy FAQ describes a school-official exception requiring the educational agency or institution to determine a legitimate educational interest. Neither source authorizes a decision from this fictional card alone."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Prepare an education and career advising note",
+      "instruction": "Write two questions about the student’s training goal and course options, then identify an appropriate school follow-up. Use the public sources to distinguish academic planning from the eligibility group and check who may access a record."
+    },
+    "taskB": {
+      "title": "Track B: Prepare a school psychology handoff",
+      "instruction": "Separate the student’s reported difficulty from what is unknown. Use the public sources to identify the eligibility group and the record-access question, and propose a process-bound next step without diagnosing the student."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common items and both items for your track.",
+    "rubricItems": [
+      "Common: Preserve the unknown diagnosis and evaluation outcome; do not promise eligibility or services.",
+      "Common: Identify the qualified-professional-and-parent group after evaluations and the school’s record-access determination.",
+      "Track A: Ask two questions about the student’s training goal and course options.",
+      "Track A: Name a school follow-up and distinguish planning from the group’s eligibility decision.",
+      "Track B: Separate the reported class difficulty from missing information.",
+      "Track B: Give a process-bound next step without diagnosis or unauthorized disclosure."
+    ],
+    "sampleAnswerALabel": "Education and career sample: ",
+    "sampleAnswerA": "What kind of training interests you after school, and which course options would you like to explore? With the student, identify an appropriate school advisor for a follow-up; do not promise admission or services. Academic planning does not make a disability eligibility decision. The cited regulation assigns that decision to qualified professionals and the parent after evaluations; the school must determine legitimate educational interest before using the school-official record-access exception. No diagnosis or evaluation result is known.",
+    "sampleAnswerBLabel": "School psychology sample: ",
+    "sampleAnswerB": "The student reports difficulty participating in one class; the reason, diagnosis and any evaluation outcome are unknown. Ask the school team what further information its authorized process permits, without disclosing a record to someone who lacks authority. The cited regulation describes a group of qualified professionals and the parent determining eligibility and educational needs after evaluations. Under the privacy FAQ, the school determines whether an official has a legitimate educational interest. This note does not diagnose the student or promise services."
+  }
+}

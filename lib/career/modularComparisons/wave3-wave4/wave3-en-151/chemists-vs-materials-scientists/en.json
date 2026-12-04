@@ -1,0 +1,703 @@
+{
+  "pairId": "chemists-vs-materials-scientists",
+  "locale": "en",
+  "title": "Chemists vs. Materials Scientists: Identify What’s In It or Explain How It Fails?",
+  "description": "Compare chemists and materials scientists by the decisions their evidence supports, industry entry routes, pay and a side-by-side paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Two lots meet the same filler-content limit. One stiffness report uses condition D and the other uses E. The chemist can establish what the filler measurements support. The materials scientist checks whether either stiffness result answers the question about the intended use. Choose chemical analysis if you want to own claims about identity, amount or the quality of a method. Choose materials science if you want to connect measurements to the performance of a material in a part or environment. Some jobs combine both, especially when a laboratory supports product development or investigation. Read the work product and the next decision, since an instrument list on its own can make the two jobs sound identical.",
+    "roleA": {
+      "badgeTitle": "Chemists",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Analytical chemist; chemical research scientist",
+      "keywords": "Composition, analytical development and laboratory quality"
+    },
+    "roleB": {
+      "badgeTitle": "Materials Scientists",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Materials scientist; characterization scientist",
+      "keywords": "Structure, properties, qualification and failure analysis"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the assignment",
+    "interviewBoundaryQuestions": [
+      "Can you describe a chemistry report where the method scope forced the team to withdraw an apparently clear answer?",
+      "Which materials decision would my analysis support, and who decides whether the evidence covers the intended use condition?"
+    ],
+    "riasecBoundaryNote": "Both profiles have Holland IRC as the top three dimensions. The matching code is a reason to sample both kinds of work. It cannot distinguish their judgment calls or show whether you have the training for either position."
+  },
+  "topology": {
+    "title": "One material, two paths for its evidence",
+    "summary": "Follow the measurement all the way to the person who can act on it. The physical object can move through both groups even when each group uses a different definition of done.",
+    "ariaLabel": "Three steps each for Chemists and Materials Scientists",
+    "leftZoneTitle": "Chemists",
+    "leftSteps": [
+      {
+        "title": "Specify the analytical question",
+        "detail": "Say which constituent, measurement range or identity claim is in scope."
+      },
+      {
+        "title": "Trace the signal",
+        "detail": "Link an infrared spectrum or other data export to lot identity, method revision, reference material and uncertainty."
+      },
+      {
+        "title": "Write a finding",
+        "detail": "Record the supported claim and a clear exception for a quality or project reviewer to resolve."
+      }
+    ],
+    "centerZoneTitle": "Matching lot IDs",
+    "upperBridge": {
+      "title": "Send the chemistry evidence",
+      "line1": "Include the method and stated uncertainty.",
+      "line2": "Keep unmeasured properties explicit."
+    },
+    "lowerBridge": {
+      "title": "Return a scoped question",
+      "line1": "Identify the property and use condition.",
+      "line2": "Ask only for chemistry evidence that can address it."
+    },
+    "rightZoneTitle": "Materials Scientists",
+    "rightSteps": [
+      {
+        "title": "Define the use problem",
+        "detail": "Name a condition and performance quantity such as stiffness, failure location or retention of an initial property."
+      },
+      {
+        "title": "Compare competing explanations",
+        "detail": "Read X-ray diffraction and physical property evidence with lot and condition labels attached. Document alternatives where patterns are incomplete."
+      },
+      {
+        "title": "Recommend the next decision",
+        "detail": "Write a failure analysis or material recommendation that links a structure–property relationship to the use and records what is still needed."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before you compare the titles",
+    "summary": "Analytical and materials teams can work on the same product and even share instruments. The differences worth comparing are the allowable claim, the review burden and the exposure to decisions beyond the laboratory.",
+    "roleAColumn": "Chemists",
+    "roleBColumn": "Materials Scientists",
+    "expandButtonLabel": "Show Approval and risk and Career direction",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "dimension": "Core output",
+        "roleA": "A composition or identity finding can include a versioned measurement record. Sample ID, source and method version help a peer locate the original evidence and check whether its limits support the claim.",
+        "roleB": "A characterization or qualification report, failure-analysis note or recommendation for a property under stated conditions. A good work product makes it possible for a reviewer to see why an observation is relevant to the intended use.",
+        "id": "dimension-1",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "Tools and materials",
+        "roleA": "An infrared spectrum, NIST Chemistry WebBook comparison, reference material certificate, sample record and an analytical worksheet. A reference spectrum can narrow an interpretation. Traceability still depends on the actual measurement chain.",
+        "roleB": "A property curve, diffraction plot, imaging record, lot history and fit output from a tool such as GSAS-II. A diffraction reference constrains interpretation of line position or shape; it cannot stand in for use-performance testing.",
+        "id": "dimension-2",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "Work conditions and costs",
+        "roleA": "The work spans laboratory and desk time. A quality deadline may still require re-review when a sample record is incomplete. If you want an immediate decision, the cost is time spent documenting which sample, method and conditions the evidence covers.",
+        "roleB": "Characterization can depend on instrument availability and coordinated work with engineering. You may have to tell a project team that two apparently clear plots cannot be compared. Failure work can leave a question open while an internal or outside lab supplies missing records.",
+        "id": "dimension-3",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "Employers and cycles",
+        "roleA": "Chemical manufacturing, analytical services, government and R&D have different rhythms. A testing team may work to customer or release deadlines; a development team may work to grant or product milestones. Ask which work is in the queue now.",
+        "roleB": "Research employers, manufacturers and technical services can need different levels of independent analysis. Materials work can support electronics, transportation or energy, with deadlines tied to product development, qualification or failure investigations.",
+        "id": "dimension-4",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "Degrees and crossover",
+        "roleA": "A bachelor's in chemistry or a related physical science can fit selected entry paths. Look for coursework, evidence review and supervised reporting. Graduate qualifications may matter for independent research; a job posting can specify the allowed work experience in place of study.",
+        "roleB": "A bachelor's in materials science, chemistry or a related subject can be relevant. An applied scientist needs to explain comparisons across properties and conditions, and some research positions require postgraduate training. A move from chemistry is stronger with an interpretable property record than a list of instrument names.",
+        "id": "dimension-5",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "Approval and risk",
+        "roleA": "An analyst's name on a memo identifies responsibility for the analytical reasoning. Formal approval of a deviation, release or external statement depends on the assigned quality system and the use of the data.",
+        "roleB": "A scientist can attach a limitation and recommend further review. A project or design authority may decide whether to qualify a new material, while separate quality authority controls production disposition.",
+        "id": "dimension-6",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "Career direction",
+        "roleA": "Movement toward investigation, method ownership and technical leadership makes reports more consequential. A production-support chemist and a development chemist may advance on different responsibilities even in the same pay family.",
+        "roleB": "Movement toward failure-analysis leadership, design liaison or a materials research specialty changes which groups depend on your records. Ask whether your path gains responsibility for a claim or only a larger volume of charts.",
+        "id": "dimension-7",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "Mixed assignments exist. ",
+      "linkLabel": "New York Senior Engineering Materials Chemist classification",
+      "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=6125300F",
+      "suffix": " describes both chemical and physical testing, with written reports and support for specifications. It is an archived civil-service class example, so check current hiring criteria."
+    }
+  },
+  "incident": {
+    "title": "One lot comparison, two different gates",
+    "summary": "A product group has two lots of an inert polymer insert. Each measured filler range meets the same specification. Its two stiffness records use different conditions. The program owner needs to know which lot, if either, has stiffness evidence for the intended condition.",
+    "triggerLabel": "What changed across lots: ",
+    "triggerBody": "Both chemistry reports cite the same method revision. The property test records show that one coupon was reviewed under a different condition. Management asks the lab to rank the lots from the best available chart.",
+    "triggerCaveat": "This paper-only exercise uses synthetic reports. The roles and approval sequence are assigned for this case. No materials are measured or processed.",
+    "rows": [
+      {
+        "stage": "Issue the analytical scope memo",
+        "roleLabel": "Chemists",
+        "tone": "roleA",
+        "verifiedFacts": "Both reports show the same version and report a result inside the specified chemical range.",
+        "openGaps": "The reported evidence has no matched property comparison. It cannot reconcile the bend readings.",
+        "actionAndApproval": "The chemist prepares the scope memo. The quality reviewer approves the language and the analyst files the approved memo."
+      },
+      {
+        "stage": "Write the qualification gap",
+        "roleLabel": "Materials Scientists",
+        "tone": "roleB",
+        "verifiedFacts": "The property chart separates the two rows by lot, but comparison conditions are different.",
+        "openGaps": "A matched set must use the same qualified condition with a prior threshold and traceable records for each lot.",
+        "actionAndApproval": "The materials scientist opens a comparison gap. The program owner decides acceptance and the coordinator implements the approved shortlist."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes this review?",
+    "recoveryAcceptanceCriteria": "The quality reviewer approves a memo limited to the measured composition, and the analyst publishes it to the project file. The materials project owner can approve pilot use after comparable property records are accepted against the defined condition and threshold. The program coordinator then updates the approved candidate list.",
+    "defenseLayerNote": "Meeting the filler rule is useful evidence even when a materials decision remains open. Put the specification, each lot’s result range and the different stiffness conditions on the same handoff. The next reviewer can see which claim needs more evidence."
+  },
+  "payAndCerts": {
+    "title": "Pay, credentials and entry routes",
+    "summary": "The two national wage rows can be compared as distributions. To price a real job, match market, experience, responsibility and funding before asking how the employer values specialist work.",
+    "salaryHeading": "Compare the wage distributions and the contracts",
+    "salaryBody": "May 2025 national BLS OEWS places the materials scientist P50 above the chemist P50, yet the chemist P75 is higher than the materials scientist P50. The two detailed occupations are distinct and measured in annual dollars in the same release. At P10, P25, P50, P75 and P90, respectively, Chemists were at $58,460, $69,460, $91,240, $125,550, $160,830 per year. Materials Scientists were at $66,820, $89,990, $117,790, $150,550, $197,290 per year. State medians in the same role order were $97,860 a year and $177,030 a year in California, and $90,600 a year and $131,740 a year in New York. These statewide estimates pool different employers and are neither city quotes nor starting rates. OEWS measures straight-time gross wages for covered wage-and-salary employees, excluding the self-employed, overtime premiums, shift differentials and employer-paid benefits.\n\nA chemist could take an hourly testing role or a salaried analytical development position. A materials scientist could take a fixed-term research appointment or a salaried qualification role. An offer may separate base pay and overtime or award an incentive at a defined date and grade. Chemistry job families may distinguish routine work from method authority. Materials job families may distinguish generating plots from handling a program’s qualification recommendation. Look for those distinctions in the specific grade structure. The published percentiles give context for base and other counted wages, not an employer’s premium for a given skill.\n\nCompare the same metro and level by filling in start date, guaranteed cash, coverage period, realistic compensated hours, separate conditional pay, benefits, travel and relocation. Make a year-five cash comparison from your current level of education: subtract actual tuition and fees after gift aid, include paid internships or funding, then enter foregone earnings and loan interest. If both jobs hire at your current degree, compare early promotions and responsibility for a work product. If one path needs graduate study, model an actual funded offer and a self-funded alternative before attributing the wage gap to the degree.",
+    "certs": [
+      {
+        "name": "Chemical-science employer eligibility",
+        "officialScope": "California’s Research Scientist I Chemical Sciences bulletin is a state hiring examination. New York’s Environmental Chemist 2 sample describes a promotion process tied to eligible workers in named predecessor roles.",
+        "workplaceBoundary": "These are employer gates, and do not confer industrywide approval or report authority. Scientific preparation may transfer across sectors even when a public eligibility list does not.",
+        "verificationTips": "Read the current qualification and selection sections and compare them to the duties in the actual job.",
+        "officialLinks": [
+          {
+            "label": "California Research Scientist I, Chemical Sciences",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=2991",
+            "note": "Civil-service examination and minimum qualifications."
+          },
+          {
+            "label": "New York Environmental Chemist 2",
+            "href": "https://www.cs.ny.gov/examannouncements/announcements/prom/31-559020.cfm",
+            "note": "Minimum Qualifications and eligible-list appointment conditions."
+          }
+        ]
+      },
+      {
+        "name": "Materials hiring examples",
+        "officialScope": "California’s Physical/Engineering Sciences Research Scientist I lists a related bachelor's and relevant research experience or its stated substitution. The archived New York materials chemist classification describes work on construction materials and asks candidates to confirm current qualifications.",
+        "workplaceBoundary": "State hiring grades show two ways work can be allocated. They do not imply that all materials scientists need the same degree or a professional license.",
+        "verificationTips": "Check whether the job asks for physical evidence, a science research product, or an engineering duty with independent statutory requirements.",
+        "officialLinks": [
+          {
+            "label": "California Research Scientist I, Physical/Engineering Sciences",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=3304",
+            "note": "Related degree, research experience and limits of class authority."
+          },
+          {
+            "label": "New York Senior Engineering Materials Chemist classification",
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=6125300F",
+            "note": "Archived illustrative duties; agency requires checking current appointment qualifications."
+          }
+        ]
+      },
+      {
+        "name": "Measurement documentation and approval",
+        "officialScope": "NIST reference documentation describes specific properties and intended uses. Traceability also depends on the measurement record and valid chain connecting it to the reference.",
+        "workplaceBoundary": "A certificate is evidence for a particular reference. Employer review and authority still apply to the actual sample claim or material decision.",
+        "verificationTips": "Ask which quantities are covered, who can review the evidence and who may approve a finding for external use.",
+        "officialLinks": [
+          {
+            "label": "NIST metrological traceability FAQ",
+            "href": "https://www.nist.gov/metrology/metrological-traceability",
+            "note": "See §5.4.4, which distinguishes buying an SRM from establishing traceability."
+          },
+          {
+            "label": "NIST SRM 350c certificate",
+            "href": "https://tsapps.nist.gov/srmext/certificates/350c.pdf#page=1",
+            "note": "Page 1 has intended use, assigned value, uncertainty and certification terms."
+          },
+          {
+            "label": "NIST silicon diffraction reference certificate",
+            "href": "https://tsapps.nist.gov/srmext/certificates/archives/640f.pdf#page=1",
+            "note": "Page 1 identifies intended purpose and the certified parameter plus uncertainty."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Three items to check in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Match the salary grade",
+        "question": "Does the grade include interpretation and writing, or collection and initial review?"
+      },
+      {
+        "label": "Price review-driven time",
+        "question": "When deadline work exceeds expected hours, how is that time recorded or compensated?"
+      },
+      {
+        "label": "Value the next assignment",
+        "question": "What reviewed deliverable is expected before an analyst or scientist moves to a higher grade?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Separate liking a problem from liking the workplace that supplies it. You can favor the chemistry question and still decide against a high-throughput job.",
+    "skillsHeading": "Skills I want to develop",
+    "skillsOptions": [
+      {
+        "id": "skills-1",
+        "label": "Defend one analytical claim",
+        "summary": "State what the instrument output can support, its version and what inference would go beyond it.",
+        "interviewQuestions": [
+          "Can I see the kind of report where method scope and review comments make the biggest difference?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "skills-2",
+        "label": "Translate a property claim into a use limit",
+        "summary": "Write one condition a decision depends on and the criterion that would make the comparison usable.",
+        "interviewQuestions": [
+          "Who reviews a qualification memo before it is handed to the design team?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "skills-3",
+        "label": "Write conclusions that survive cross-checks",
+        "summary": "Join a result to a lot, unit and reference with no missing identifiers.",
+        "interviewQuestions": [
+          "Do reviewers have access to the raw record and use conditions when reading a summary?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions I can accept",
+    "conditionsOptions": [
+      {
+        "id": "conditions-1",
+        "label": "Sustain an analytical review queue",
+        "summary": "Decide how much scheduled repeat work and documentary rework you can handle before judgment suffers.",
+        "interviewQuestions": [
+          "How much of a first-year chemist's week is scheduled measurement review versus method learning?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "conditions-2",
+        "label": "Work with delayed results",
+        "summary": "Think about leading a conversation where an answer depends on another team's records or access to equipment.",
+        "interviewQuestions": [
+          "Who negotiates changing deadlines when characterization is booked out?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "conditions-3",
+        "label": "Pick a sector with an acceptable cycle",
+        "summary": "Compare continuity in a service or quality lab against a project-based appointment.",
+        "interviewQuestions": [
+          "What happens to the team after the current product milestone or funding period?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can you describe a chemistry report where the method scope forced the team to withdraw an apparently clear answer?",
+      "Which materials decision would my analysis support, and who decides whether the evidence covers the intended use condition?"
+    ],
+    "crossTrackNote": "Strong technical interest can coexist with a firm limit on unpredictable hours. Capture those two judgments separately and look for an employer that meets both.",
+    "offlinePrintHint": "Print or copy these questions and add the evidence you want an interviewer to show you."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Both lots meet the filler limit. Is stiffness comparable?",
+    "summary": "Spend five minutes on one track. Use the complete synthetic record below. The public references illustrate how assigned values and intended uses are documented. The numbers are invented for paper comparison, with no equipment or sample work.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "CM-3 v1. The analytical method records Lot A at 12.1 mass % and Lot B at 12.2 mass % for the same named inert filler. The acceptance interval is 11.5–12.5 mass %, endpoints included. Each result has a listed expanded uncertainty of 0.2 percentage points. This case requires the full stated interval to fit inside the specification.\n\nThe stiffness worksheet gives A as 8.2 GPa in condition D and B as 7.1 GPa in condition E. The product brief requires 8.0 GPa or above in D. There are no other property records. The analytical reviewer approves the memo and the chemist files it. The qualification lead approves any candidate change and the program coordinator updates the list.",
+    "publicLinks": [
+      {
+        "label": "NIST metrological traceability FAQ",
+        "href": "https://www.nist.gov/metrology/metrological-traceability",
+        "note": "See §5.4.4, which distinguishes buying an SRM from establishing traceability."
+      },
+      {
+        "label": "NIST silicon diffraction reference certificate",
+        "href": "https://tsapps.nist.gov/srmext/certificates/archives/640f.pdf#page=1",
+        "note": "Page 1 identifies intended purpose and the certified parameter plus uncertainty."
+      }
+    ],
+    "taskA": {
+      "title": "Write a chemistry report margin note",
+      "instruction": "Give the interval for each lot and the resulting status under the mock chemistry rule. Record what the chemistry comparison implies for a decision that needs a matched stiffness record. State the approval and filing roles."
+    },
+    "taskB": {
+      "title": "Write a materials qualification note",
+      "instruction": "Write the scope of the stiffness evidence. Record the composition status for both lots, identify which stiffness result can speak to the condition D brief and request the missing record. Name the approval and update roles."
+    },
+    "rubricTitle": "Check your work",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass when both common checks and both checks for your selected track are met.",
+    "rubricItems": [
+      "Common: Calculate A as 11.9–12.3 mass % and B as 12.0–12.4 mass %.",
+      "Common: Mark both intervals inside the composition specification; rule out a direct stiffness ranking across D and E.",
+      "Track A: Use the given decision rule and keep the memo limited to the filler measurement.",
+      "Track A: Assign approval to the analytical reviewer and filing to the chemist.",
+      "Track B: Identify A above the D threshold and B unresolved; ask for B's traceable D record.",
+      "Track B: Assign approval to the qualification lead and list update to the program coordinator."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "In CM-3 v1 Lot A spans 11.9–12.3 mass % and Lot B spans 12.0–12.4 mass %. Both full stated intervals fit 11.5–12.5 mass %, so both meet this mock filler rule. This chemistry finding says nothing about a direct stiffness ranking across D and E. Limit the memo to the reported filler results and their stated uncertainty. The analytical reviewer approves the note. The chemist files it.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Lot A spans 11.9–12.3 mass % and B 12.0–12.4 mass %, both inside the filler specification. A’s stiffness of 8.2 GPa in D exceeds the 8.0 GPa criterion. The 7.1 GPa value for B is in E and gives no comparable D ranking. Request B's traceable record in D before changing candidate status. The qualification lead approves any change and the program coordinator updates the list."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "If you liked both tracks, look for a job that specifies which reports you could own. If neither held your attention, use one of the tools below to test a different decision.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Read your six RIASEC interest dimensions and a three-letter code.",
+        "purposeHint": "Use it when you want activities to try before narrowing your shortlist.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Explore work activities, work style and working conditions.",
+        "purposeHint": "Use it when the daily setup is the main decision.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two other careers side by side",
+        "description": "Choose two occupation profiles and compare the work.",
+        "purposeHint": "Use it when an adjacent role might fit the evidence you want to work with.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next actions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Prepare for an interview",
+        "description": "Record the evidence you want to see, the condition you want to verify and your next action.",
+        "purposeHint": "Use it once you have a posting or a person to interview.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read both occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Chemists",
+        "href": "/en/career/jobs/chemists"
+      },
+      {
+        "label": "Materials Scientists",
+        "href": "/en/career/jobs/materials-scientists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "Which degree gives me more options if I like both?",
+      "answer": "Start with the target assignments and compare their coursework requirements. A chemistry program can prepare you for analytical work and may qualify for related materials openings. A materials program can give you more direct evidence in physical characterization and performance. If you want a research-intensive path, check the exact graduate expectation and what projects would let you work with both kinds of evidence. Pay attention to the senior people you would learn from and whether undergraduate research or a paid internship is available."
+    },
+    {
+      "id": "faq-2",
+      "question": "Why does the same composition sometimes go with different properties?",
+      "answer": "Composition describes part of the material evidence. Structure and conditions of use can also matter. Two samples that agree within a particular method’s scope can still differ on a property chart. Treat the chemistry report as one input, then look at comparable property conditions, measurement differences and any alternative explanation the evidence supports. This is why a single composition result can be enough for one chemistry decision and insufficient for selecting a material."
+    },
+    {
+      "id": "faq-3",
+      "question": "What would make the lower posted salary the better offer?",
+      "answer": "A lower guaranteed salary can be a better match if the role gives protected time to learn a core deliverable or pays for work that another offer leaves out of its guarantee. Put hourly or salaried bases, renewal dates, bonus terms, overtime and travel allowances on one sheet. Read the promotion criteria for method ownership or independent characterization review, and ask how long trainees spend transcribing rows or preparing routine summaries. Then price same-city, same-level offers with confirmed hours and a conservative incentive case. Add benefits, relocation and expected costs separately, so a one-time benefit cannot hide a lower continuing base."
+    },
+    {
+      "id": "faq-4",
+      "question": "Can I show hiring managers a safe example without a proprietary report?",
+      "answer": "Yes. Take one public reference and a synthetic use case. A chemist’s sample should let somebody audit a numerical claim to its units, document revision and scope. A materials sample can record a characterization observation and explain which decision it supports. Supply the raw public citation and a versioned memo, and make clear where you invented an input. A reviewer can see judgment without needing the assay or failure record from a former employer."
+    },
+    {
+      "id": "faq-5",
+      "question": "What should I expect automation and AI to handle in 2026?",
+      "answer": "A spreadsheet can highlight threshold exceptions and Argonne’s GSAS-II can fit peaks from provided diffraction data. Those outputs remain inspectable and depend on supplied inputs. A generative tool could help outline a report on synthetic or authorized material, but NIST flags confident false content. Confirm every claim against the original record, inspect fit assumptions, and keep instrument context tied to the lot. A chemist or materials scientist still explains whether the evidence answers the question, and the named reviewer retains approval authority."
+    },
+    {
+      "id": "faq-6",
+      "question": "What if a listing just says research scientist?",
+      "answer": "Look for the nouns in the first deliverable. A statement about specificity, a calibration report or an uncertainty memo points toward analytical work. A comparison across use conditions, a reliability gate or a failure record points toward materials science. Both can live in one role, especially on a small project. Ask whom the scientist hands findings to, which approvals the job owns and whether progress is evaluated on study quality, report turnaround or a qualification milestone."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "wages",
+      "title": "May 2025 wage tables and coverage",
+      "links": [
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "May 2025 survey coverage and straight-time wage definitions."
+        },
+        {
+          "label": "BLS May 2025 OEWS release, Table 1",
+          "href": "https://www.bls.gov/news.release/archives/ocwage_05152026.pdf",
+          "note": "National occupational wage rows and the annualization footnote."
+        },
+        {
+          "label": "US wage table: Chemists",
+          "href": "https://www.onetonline.org/link/localwages/19-2031.00",
+          "note": "Annual wages or Hourly wages table > United States; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "US wage table: Materials Scientists",
+          "href": "https://www.onetonline.org/link/localwages/19-2032.00",
+          "note": "Annual wages or Hourly wages table > United States; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "CA wage table: Chemists",
+          "href": "https://www.onetonline.org/link/localwages/19-2031.00?st=CA",
+          "note": "Annual wages or Hourly wages table > California; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "CA wage table: Materials Scientists",
+          "href": "https://www.onetonline.org/link/localwages/19-2032.00?st=CA",
+          "note": "Annual wages or Hourly wages table > California; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "NY wage table: Chemists",
+          "href": "https://www.onetonline.org/link/localwages/19-2031.00?st=NY",
+          "note": "Annual wages or Hourly wages table > New York; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "NY wage table: Materials Scientists",
+          "href": "https://www.onetonline.org/link/localwages/19-2032.00?st=NY",
+          "note": "Annual wages or Hourly wages table > New York; BLS 2025 wage data attribution"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Occupation, appointment and work evidence",
+      "links": [
+        {
+          "label": "BLS chemists and materials scientists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/chemists-and-materials-scientists.htm",
+          "note": "Duties, education, settings and separate wage rows."
+        },
+        {
+          "label": "O*NET chemist tasks",
+          "href": "https://www.onetonline.org/link/summary/19-2031.00#Tasks",
+          "note": "Analytical methods, records and reports."
+        },
+        {
+          "label": "California Research Scientist I, Chemical Sciences",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=2991",
+          "note": "Civil-service examination and minimum qualifications."
+        },
+        {
+          "label": "New York Environmental Chemist 2",
+          "href": "https://www.cs.ny.gov/examannouncements/announcements/prom/31-559020.cfm",
+          "note": "Minimum Qualifications and eligible-list appointment conditions."
+        },
+        {
+          "label": "NIST Chemistry WebBook guide",
+          "href": "https://webbook.nist.gov/chemistry/guide/",
+          "note": "See Spectrum Displays and Gas Phase IR Spectra."
+        },
+        {
+          "label": "NIST metrological traceability FAQ",
+          "href": "https://www.nist.gov/metrology/metrological-traceability",
+          "note": "See §5.4.4, which distinguishes buying an SRM from establishing traceability."
+        },
+        {
+          "label": "NIST SRM 350c certificate",
+          "href": "https://tsapps.nist.gov/srmext/certificates/350c.pdf#page=1",
+          "note": "Page 1 has intended use, assigned value, uncertainty and certification terms."
+        },
+        {
+          "label": "Microsoft Excel conditional formatting",
+          "href": "https://support.microsoft.com/en-us/excel/use-conditional-formatting-to-highlight-information-in-excel?ns=EXCEL&version=90",
+          "note": "Rules display provided values; the user defines the formula and range."
+        },
+        {
+          "label": "O*NET materials scientist tasks",
+          "href": "https://www.onetonline.org/link/summary/19-2032.00#Tasks",
+          "note": "Studies of composition, structure and performance."
+        },
+        {
+          "label": "California Research Scientist I, Physical/Engineering Sciences",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=3304",
+          "note": "Related degree, research experience and limits of class authority."
+        },
+        {
+          "label": "New York Senior Engineering Materials Chemist classification",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=6125300F",
+          "note": "Archived illustrative duties; agency requires checking current appointment qualifications."
+        },
+        {
+          "label": "NIST silicon diffraction reference certificate",
+          "href": "https://tsapps.nist.gov/srmext/certificates/archives/640f.pdf#page=1",
+          "note": "Page 1 identifies intended purpose and the certified parameter plus uncertainty."
+        },
+        {
+          "label": "Argonne GSAS-II help: Powder Diffraction",
+          "href": "https://advancedphotonsource.github.io/GSAS-II-tutorials/docs/GSASII-help.pdf#page=89",
+          "note": "PDF page 89 describes PeakFit and the difference curve."
+        },
+        {
+          "label": "NIST Material Measurement Laboratory",
+          "href": "https://www.nist.gov/mml/about-mml",
+          "note": "Scope covers measurement research, certified materials and critically evaluated data."
+        }
+      ]
+    },
+    {
+      "id": "artifacts",
+      "title": "Tools, reference records and career cost",
+      "links": [
+        {
+          "label": "NIST AI 600-1: Generative AI Profile",
+          "href": "https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf#page=10",
+          "note": "Confabulation risk; not an occupation-specific adoption or performance study."
+        },
+        {
+          "label": "Federal Student Aid: compare financial aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net price, gift aid, work-study and loans."
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Public starting material for the portfolio",
+      "requiresPlugin": "thirtyDay",
+      "links": [
+        {
+          "label": "NIST Chemistry WebBook guide",
+          "href": "https://webbook.nist.gov/chemistry/guide/",
+          "note": "See Spectrum Displays and Gas Phase IR Spectra."
+        },
+        {
+          "label": "NIST metrological traceability FAQ",
+          "href": "https://www.nist.gov/metrology/metrological-traceability",
+          "note": "See §5.4.4, which distinguishes buying an SRM from establishing traceability."
+        },
+        {
+          "label": "NIST SRM 350c certificate",
+          "href": "https://tsapps.nist.gov/srmext/certificates/350c.pdf#page=1",
+          "note": "Page 1 has intended use, assigned value, uncertainty and certification terms."
+        },
+        {
+          "label": "Microsoft Excel conditional formatting",
+          "href": "https://support.microsoft.com/en-us/excel/use-conditional-formatting-to-highlight-information-in-excel?ns=EXCEL&version=90",
+          "note": "Rules display provided values; the user defines the formula and range."
+        },
+        {
+          "label": "NIST Material Measurement Laboratory",
+          "href": "https://www.nist.gov/mml/about-mml",
+          "note": "Scope covers measurement research, certified materials and critically evaluated data."
+        },
+        {
+          "label": "NIST silicon diffraction reference certificate",
+          "href": "https://tsapps.nist.gov/srmext/certificates/archives/640f.pdf#page=1",
+          "note": "Page 1 identifies intended purpose and the certified parameter plus uncertainty."
+        },
+        {
+          "label": "GSAS-II help, Peak List",
+          "href": "https://advancedphotonsource.github.io/GSAS-II-tutorials/docs/GSASII-help.pdf#page=89",
+          "note": "Page 89, powder-diffraction Peak List and PeakFit."
+        },
+        {
+          "label": "BLS chemists and materials scientists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/chemists-and-materials-scientists.htm",
+          "note": "Duties, education, settings and separate wage rows."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Four weeks of paper work samples",
+    "summary": "Choose one desk track. Keep the dated public sources with the work. The role simulation uses synthetic values and document review throughout.",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "Chemists",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the NIST Chemistry WebBook viewing guide to select a public spectrum record. Build a one-page citation sheet with metadata, observable features and one reason identification would need corroboration."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "From the NIST 350c reference certificate and traceability FAQ, build an evidence register with assigned quantity, uncertainty, document date and intended use. Test the register by writing which line each claim depends on."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use Microsoft’s conditional-formatting examples to design a paper exception sheet for six synthetic rows. Include one omitted unit and document why a magnitude-only highlight would miss it."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a handoff memo alongside NIST’s measurement laboratory mission. State a narrow purpose, a review owner and a revision number; ask a peer to trace two statements to the table you supplied."
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "Materials Scientists",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the NIST 640f purpose and certified value. Write a comparison card distinguishing a reference parameter from a physical property of interest in a hypothetical structural part."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the GSAS-II Peak List manual to make a paper annotation of a synthetic fit, showing one residual feature alongside the output and a question it leaves open."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Take two use cases from the general materials measurement mission and write a separate evidence requirement for each using a sketch of an inert article. Check that each decision has a property, condition and verifier."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "From the BLS materials duties and NIST traceability guidance, draft a one-page qualification recommendation backed by a synthetic evidence index. Carry one unresolved condition to the next reviewer with an explicit acceptance criterion."
+          }
+        ]
+      }
+    ]
+  }
+}

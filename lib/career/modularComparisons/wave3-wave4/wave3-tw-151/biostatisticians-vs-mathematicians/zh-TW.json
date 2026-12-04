@@ -1,0 +1,606 @@
+{
+  "pairId": "biostatisticians-vs-mathematicians",
+  "locale": "zh-TW",
+  "title": "生物統計師 vs 數學研究員：想解讀研究結果，還是證明算法何時翻轉？",
+  "description": "從臺灣醫療研究和數學研究的工作看分層、分母、權重、證明與反例。另查用人、薪資口徑、試做與四週作品。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "兩個服務點各自看，甲方案的問卷回覆比例都比較高，但合起來卻變成乙方案領先。你會先查研究是否把兩批人放進同一分母，還是想寫出比例何時反轉的條件？生物統計師在臺灣的醫藥或公衛研究中交設計、分析與可解讀的結果；數學研究員交證明、反例或可移用的數值方法。兩邊都可能用同一張表，交付卻各有驗收方式。",
+    "roleA": {
+      "badgeTitle": "生物統計師",
+      "riasecLabel": "何倫 ICS",
+      "aliases": "生物統計分析師、健康資料統計分析師、研究統計",
+      "keywords": "統計分析計畫、分析集、分母、分層"
+    },
+    "roleB": {
+      "badgeTitle": "數學研究員",
+      "riasecLabel": "何倫 ICA",
+      "aliases": "數學研究人員、應用數學研究助理",
+      "keywords": "條件機率、辛普森悖論、反例、母體權重"
+    },
+    "interviewBoundaryTitle": "先問入職後交的第一份成果",
+    "interviewBoundaryQuestions": [
+      "統計分析計畫由誰擬定，誰能核分析集、分母和資料使用範圍？",
+      "我要交證明與反例，還是要交能在新資料上重做的數值方法？"
+    ],
+    "riasecBoundaryNote": "何倫前三碼可以用來挑想投入的工作活動。資格及研究能力仍需看訓練、實際交件和團隊權責。"
+  },
+  "topology": {
+    "title": "從兩份比例得到兩種研究成果",
+    "summary": "生物統計要解釋目標族群與研究問題，數學研究要說明何種假設能推出結果。表面相似的百分比需要不同說明。",
+    "ariaLabel": "分層生物統計與數學反例的工作流程",
+    "leftZoneTitle": "生物統計師",
+    "leftSteps": [
+      {
+        "title": "定義問題和分母",
+        "detail": "釐清研究是在比較回覆、持續參與，還是描述公共服務。列分析集、分母、時點及無法取得的欄。"
+      },
+      {
+        "title": "對照分層與合併",
+        "detail": "列每站數字與權重，再看差異是否來自各站取樣比例。資料不足的情況應保留，不能自動歸入未完成。"
+      },
+      {
+        "title": "交分析與限制",
+        "detail": "把表、分析方法、未回覆與資料來源交成一份可讀報告。正式研究按主持人、資料及倫理權限處理。"
+      }
+    ],
+    "centerZoneTitle": "共同材料：兩個服務點",
+    "upperBridge": {
+      "title": "先對齊",
+      "line1": "每層分母、時間與可用來源。",
+      "line2": "相同公式也需相同權重定義。"
+    },
+    "lowerBridge": {
+      "title": "最後交付",
+      "line1": "一邊說清研究所見與未知。",
+      "line2": "一邊說清結論成立的條件。"
+    },
+    "rightZoneTitle": "數學研究員",
+    "rightSteps": [
+      {
+        "title": "把現象寫成數學問題",
+        "detail": "先定義比例、兩組權重和分層的比較，再問固定共同權重可否保留所有分層的同方向關係。"
+      },
+      {
+        "title": "做反例再推一般式",
+        "detail": "檢查不同權重如何改變加總，找一組成立的反例。用共同權重驗一個特例，再寫出更廣的條件。"
+      },
+      {
+        "title": "交可重做的證明",
+        "detail": "把假設、推導、反例和適用邊界留成筆記。用數值計算輔查，讓同事可逐步重算或挑戰。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "八個差別幫你挑對職缺",
+    "summary": "查看雇主使用的資料、討論對象，以及有沒有讓你參與定義或方法，而非只做固定報表。",
+    "roleAColumn": "生物統計師",
+    "roleBColumn": "數學研究員",
+    "expandButtonLabel": "展開 3 項",
+    "collapseButtonLabel": "收合進階對照",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "主要交付",
+        "roleA": "按研究問題寫統計分析計畫或分析說明。成果可含分母與分析集、分層表、區間、敏感度分析和限制，讓研究者明白何處還不足。",
+        "roleB": "純數交命題、證明、反例及成立範圍；應數交模型、誤差分析或可驗的計算方法。能讓同事換一種輸入而知道該怎麼檢查。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具及材料",
+        "roleA": "研究文件、資料字典、分析清單、公開彙整表及 R、SAS 等。先備明確的資料欄與樣本進出規則，再用軟體重算統計。",
+        "roleB": "用定義、證明稿與反例表來檢查論證，工具可包括 LaTeX、紙筆或數值程式。電腦找出的特例仍需說明能否證成一般命題。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "典型雇主和合作",
+        "roleA": "臺大健康資料研究中心把醫藥研究設計和統計分析放入徵才。醫院研究部、公衛或合作研究案可與研究主持人、資料與領域人員協作。",
+        "roleB": "中研院數學所、理論科學中心、大學數學或應數所都可見研究或教研職。職缺可能偏證明與研討，也可能做跨域建模。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "可能長時間核欄位、缺值、定義及核稿，改一次分母就需重做表。需要與領域同事反覆確認，如果只想單獨寫公式，會議和紀錄也占工時。",
+        "roleB": "一個想法可能推了幾週才遇到反例，可能要放棄原結論、換假設。應用研究也會因輸入改變而重新驗證，跨領域的假設討論值得先試。",
+        "defaultVisible": true
+      },
+      {
+        "id": "education",
+        "dimension": "學歷及轉行分水嶺",
+        "roleA": "數學、統計或公衛背景可從研究助理及資料分析走入，但要補研究設計、情境詞彙與資料權限。學士碩士聘用可看招募原樣本。",
+        "roleB": "研究、博士後與專任教研各有學位和成果門檻。想轉應數可先展現建模或可重做的數值檢查，純數更看推導與論證訓練。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "誰核稿與誰能使用資料",
+        "roleA": "統計師可負責分析、方法及限制，主持人擬計畫及分工。涉及人體研究需依適用倫理審查、資料與同意處理，不能自行擴張用途。",
+        "roleB": "作者對假設和論證負責，正式版本可由團隊主持人或同行審閱。若成果用到受限資料或其他研究合作，沿用對應資料權與核可。",
+        "defaultVisible": false
+      },
+      {
+        "id": "timeline",
+        "dimension": "案期和工作去向",
+        "roleA": "可由整理表格走到設計比較、覆核分析和跨部門溝通。定期聘任要看研究或資料結束日期，接案則看資料可用與交付時點。",
+        "roleB": "純數可累積可發表證明，應數可累積方法或數值流程。長週期研究、研討及助理案期互相影響，找職缺時核有無專注推導時間。",
+        "defaultVisible": false
+      },
+      {
+        "id": "overlap",
+        "dimension": "兩者接在同一團隊時",
+        "roleA": "生物統計可以把數學方法用到醫藥研究，但要回原研究問題核分析集、變項及可解讀性。",
+        "roleB": "數學研究員可用生物統計資料建反例或測算法，最終仍要交方法範圍及條件，而不是泛化某一項研究結果。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "研究簡報出現兩個方向，還能給合作方嗎？",
+    "summary": "以下是公開彙整報告的情境模擬。參與者只用紙面表，沒有個別資料或正式研究權限。",
+    "triggerLabel": "情境：",
+    "triggerBody": "進報告前發現每個點位的方向一致，但合併比較卻翻轉。統計同事要說清原資料，數學同事要查方法。",
+    "triggerCaveat": "主持人只在查明資料邊界後核准文字，授權成員才能交件。任何未列研究條件都保留未知。",
+    "rows": [
+      {
+        "stage": "重做分層表",
+        "roleLabel": "生物統計師",
+        "tone": "roleA",
+        "verifiedFacts": "兩站可各自算比例，兩個方案在兩站的樣本量不同。",
+        "openGaps": "調查配置、基線、未回覆及資料完整度。",
+        "actionAndApproval": "授權統計師整理四個分母及合併數，主持人核描述範圍。"
+      },
+      {
+        "stage": "找反轉條件",
+        "roleLabel": "數學研究員",
+        "tone": "roleB",
+        "verifiedFacts": "兩個方案合併時，站點權重不同。",
+        "openGaps": "若改共同權重，哪些條件保留方向。",
+        "actionAndApproval": "數學研究員提供簡單推導及共同權重例，交主持人核方法；不是原研究估計。"
+      },
+      {
+        "stage": "核稿",
+        "roleLabel": "生物統計師",
+        "tone": "roleA",
+        "verifiedFacts": "原表、改權重試算及未知各有欄位。",
+        "openGaps": "能否補足研究設計與未回覆分布。",
+        "actionAndApproval": "主持人確認文句與可提供範圍，受權同事按版次交付。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "能送出的最低條件",
+    "recoveryAcceptanceCriteria": "列每站分子分母、合併值與共同權重，另說哪一種可當描述。主持人核對方法與限制，承辦用同版表和文字交件。",
+    "defenseLayerNote": "原表與共同權重試算分開保留。缺研究設計和未回覆資訊時，不把比例差直接表述成措施效果。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資及研究聘用怎麼拆",
+    "summary": "先分臨床或公衛研究助理、數學專案、博士後及研究職。學位門檻、固定薪、研究預算和個人收入可能不在同一張表。",
+    "salaryHeading": "同年度兩種合併職類會因涵蓋範圍變動",
+    "salaryBody": "勞動部 114 年職類別薪資調查完整表 3，「統計及精算專業人員」經常性月薪平均新臺幣 80,937 元、全年薪資所得 128.9 萬元；「數理工程及地球科學研究人員」為 76,607 元、111.6 萬元。表 15 研究發展服務業相同兩群分別為 62,044 元、73.8 萬元及 76,900 元、111.9 萬元。月薪取 114 年 7 月底在職、年薪取 113 年全年均在職，皆限全時受僱；不含政府機關、小學以上公私立學校、兼職與自營。統計期及單位一致，兩個合併類和行業切片的排序不同，不能相減當成生物統計和數學研究的精確薪差；大專聘用另查。\n\n生統可按研究助理月薪、機構固定給付或諮詢契約計，查學位、年資和研究經費。數學端可從計畫助理、博士後到研究與教研聘任，按實際職等、聘期及書面給付。獎助金、差旅、顧問費或專案總額分開看，並核可保證的月份。\n\n比較同城、同職級條件，先對齊保證給付及實際月數。另列報告審查、授課、白天會議、修訂和無薪空窗；接案查是否需自付軟體、資料、場地和保險。將基本薪、固定津貼、績效和實際工時各自留欄，就能按自己的生活支出重算。",
+    "certs": [
+      {
+        "name": "學研機構聘任",
+        "officialScope": "中研院按正式研究、研究技術、博士後及助理等職務分流；臺灣的醫藥研究分析和數學研教雇主各有學歷門檻。",
+        "workplaceBoundary": "雇主用人條件與學研計畫約用各自適用。會統計工具不能直接取代研究訓練、學歷或正式聘任。",
+        "verificationTips": "查第一年的研究成果、教學、資料及職稱責任，在聘書核學歷及年資怎麼認列。",
+        "officialLinks": [
+          {
+            "label": "中央研究院研究人員聘任分類",
+            "href": "https://www.sinica.edu.tw/cp/582"
+          },
+          {
+            "label": "中研院數學所 2027 年研究人員徵才",
+            "href": "https://www.mathjobs.org/jobs/list/28821",
+            "note": "中研院數學所刊登於 MathJobs；研究導向，該任用不含授課。"
+          },
+          {
+            "label": "臺大健康資料研究中心統計分析師徵才",
+            "href": "https://epm.ntu.edu.tw/web/news/news_in.jsp?lang=tw&np_no=NP1785210052412"
+          }
+        ]
+      },
+      {
+        "name": "人體研究倫理與分析授權",
+        "officialScope": "涉及《人體研究法》時，主持人擬計畫，依審查及適用例外確認。研究期間使用、變更與同意依其條件。",
+        "workplaceBoundary": "統計師可依授權處理核定範圍內的分析。公開彙整、公開課和個人臨床資料是不同用途。",
+        "verificationTips": "先看現行審查狀態及團隊分工；做作品可用公開或自編彙整，不使用個案資料。",
+        "officialLinks": [
+          {
+            "label": "《人體研究法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020176"
+          },
+          {
+            "label": "臺大醫院研究倫理申請指引",
+            "href": "https://www.ntuh.gov.tw/RECO/Fpage.action?fid=5537&muid=5005"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿聘書核研究時間與實得薪資",
+    "interviewChecklistQuestions": [
+      {
+        "label": "年資",
+        "question": "學位、獨立分析或方法研究經驗，如何納入薪級與續聘？"
+      },
+      {
+        "label": "案期",
+        "question": "哪些經費已批，實際可保證多久，中途增加分析或授課怎麼算？"
+      },
+      {
+        "label": "核心交付",
+        "question": "是整理資料、統計分析計畫、數學方法，還是在既有工具跑固定輸出？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週桌面作品",
+    "title": "用公開課與數學案例做四週作品",
+    "summary": "每軌每週各留一件可複查的作品。可直接閱讀臺大及中研院公開說明，數值一律自編。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "生物統計師",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀臺大生物統計的描述性章節，做一頁欄位卡。列可用範圍、分母、遺漏及統計日期，請同學讀出各欄代表什麼。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀國健署公開彙整查詢的分組說明，用自編表演示年度、地區和年齡分類，標重疊與無法比較的區間。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "參考臺大生物統計類別資料章，建立二乘二及分層表，另寫你的分析計畫。請同學由原始分母重算一個比例。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交一頁報告及讀者條件，寫資料是否夠用、未回覆未知、下一步怎麼補證。請同學重做結果並找一項不可外推的地方。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "數學研究員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀中研院《數學傳播》反轉案例的表一，自寫一張分子分母表，讓兩層方向相同而合併反轉。標哪組權重不同。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀臺大公開講義的函數與條件，寫一個共同非負權重的命題，逐步從定義推到正差。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "寫兩個反例，改變分母或把共同權重放寬。每個都附可手算步驟，說清哪些假設被拿掉。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "整合命題、反例與可執行的驗算表，請同學改一組權重重算，交回確定的適用範圍及待查問題。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "分開查你想練的技能和工作節奏",
+    "summary": "解一個問題可以喜歡統計也可以喜歡證明。各挑一項技能與一項工作條件，帶去對讀不同雇主。",
+    "skillsHeading": "技能檢查",
+    "skillsOptions": [
+      {
+        "id": "denom",
+        "track": "roleA",
+        "label": "整理分析集與分母",
+        "summary": "先寫下誰被納入、何時量測、缺值在哪。交同事一份能重做比例及核統計範圍的表。",
+        "interviewQuestions": [
+          "新進成員可參與定義樣本和分析方法，或只處理既有程式？"
+        ]
+      },
+      {
+        "id": "proof",
+        "track": "roleB",
+        "label": "用條件和反例查結論",
+        "summary": "寫出共用權重的條件，挑一個最小反例來看條件拿掉會怎樣。",
+        "interviewQuestions": [
+          "組內誰可共同檢查證明與範例？"
+        ]
+      },
+      {
+        "id": "repro",
+        "label": "交可重算的輸出",
+        "summary": "從圖回到數值、原表和必要假設，讓另一人用相同版本驗算。",
+        "interviewQuestions": [
+          "交件規格是否包括可重做方法與資料定義？"
+        ]
+      }
+    ],
+    "conditionsHeading": "工作條件檢查",
+    "conditionsOptions": [
+      {
+        "id": "meet",
+        "track": "roleA",
+        "label": "能否接受跨領域的反覆溝通",
+        "summary": "一場會議可重新定義分析，資料釋出時間也會改變排程。",
+        "interviewQuestions": [
+          "臨床或公衛同事多久核一次分析，需要同時支援幾份研究？"
+        ]
+      },
+      {
+        "id": "wait",
+        "track": "roleB",
+        "label": "能否接受長期推理未有結果",
+        "summary": "長時間嘗試、找反例和學習研究方向都是工作。",
+        "interviewQuestions": [
+          "失敗的推導和方法怎麼記錄？會不會有固定討論時段？"
+        ]
+      },
+      {
+        "id": "pay",
+        "label": "研究員、助理和博士後的聘期差",
+        "summary": "把計畫空窗、備課、撰稿與技能訓練寫入全年安排。",
+        "interviewQuestions": [
+          "下一次續聘日期與成果條件是什麼？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "統計分析計畫由誰擬定，誰能核分析集、分母和資料使用範圍？",
+      "我要交證明與反例，還是要交能在新資料上重做的數值方法？"
+    ],
+    "crossTrackNote": "若兩邊都想做，問實際要複核的結果是研究解讀還是方法本身、如何在一週內知道有進展。",
+    "offlinePrintHint": "面試用公開材料與自己的紙面示例，保留單位、分母及版本，別帶個案資料。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘：同一張回覆表，兩種比較",
+    "summary": "任選一軌，手算並留一張說明卡。只用公開方法與自編的服務點彙整，無須收集任何個人資料。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "臺大生物統計學一公開課",
+        "href": "https://ocw.aca.ntu.edu.tw/courses/108S101/resources",
+        "note": "參考條件機率及類別資料。"
+      },
+      {
+        "label": "中研院數學所出版《如何設計滿足辛普森悖論的例子》",
+        "href": "https://www.math.sinica.edu.tw/media/pdf/d412/41205.pdf#page=1",
+        "note": "第 1 頁表 1 示範比例方向可翻轉。"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummary": "情境模擬。同一週的回覆數除以各自名單數：甲點甲方案十二比二十、乙方案五十四比一百；乙點甲方案八比八十、乙方案一比二十。沒有個別資料、抽樣方法或未回覆原因。\n\n本題的共同權重試算讓兩點各占一半，和原樣本合併分開記；兩軌都須保留原表。主持人核准卡片與可提供範圍，授權成員才可提交。",
+    "taskA": {
+      "title": "A 軌交分層表",
+      "instruction": "列四個組內比例及兩個合併比例，核對方向是否改變，說明未知的設計與誰能核准。"
+    },
+    "taskB": {
+      "title": "B 軌交權重檢查",
+      "instruction": "算採共同權重時兩方案比例，說明為何只要各層差為正且共同權重非負、總和為一，合成差也為正。"
+    },
+    "rubricTitle": "核對交付",
+    "rubricHeading": "共用與各軌檢核",
+    "rubricPassRule": "選一軌作答，通過共用及所選軌的所有評分條件。",
+    "rubricItems": [
+      "共用：留原表、週期、分母或權重及未知，不推論因果。",
+      "共用：主持人核卡及範圍，授權成員提交。",
+      "A軌：交四個組內比例與兩個合併比例，指出反轉。",
+      "B軌：交共同權重下兩值與正差條件，和原合併值分開。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "同週甲點六成與五成四，乙點一成與半成；原合併為二十比一百、五十五比一百二十，為百分之二十及約百分之四十五點八。分層甲案較高、合併卻較低。保留原表及各分母，抽樣和未回覆原因未知，不推因果。主持人核卡及可提供範圍，授權成員再交。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "同週兩點各半，甲方案三成五、乙方案百分之二十九點五，和原合併另列。各層都為正差；共同權重非負且總和為一，至少有一個正權重，加權差就仍為正。保留原表，抽樣與未回覆未知，不能當因果。主持人核卡及範圍，授權成員再交。"
+  },
+  "tools": {
+    "title": "從想做的工作挑一個下一步",
+    "summary": "接著可用興趣、工作條件、另一組對比或探索表來決定。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "整理興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "accent",
+        "title": "釐清喜歡整理證據、算式或研究問題",
+        "description": "用六向度找出你想反覆做的工作活動。",
+        "purposeHint": "還在選課程或方向。",
+        "ctaLabel": "開始職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核對工作方式",
+        "meta": "費馬職業測驗 94 題",
+        "tone": "roleB",
+        "title": "核對研究節奏和跨團隊工作",
+        "description": "用職業測驗入口整理工作方式及條件。目前作答頁與完整興趣報告範例使用簡體中文。",
+        "purposeHint": "想知道是否能接受密集資料核對或長期推導。",
+        "ctaLabel": "查看職業測驗入口",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "繼續比較",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "對照鄰近研究職",
+        "description": "也可比較統計師和其他資料研究職，找出第一個核心差異。",
+        "purposeHint": "已選出另外兩種工作。",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下求職行動",
+        "meta": "職涯探索工作表",
+        "tone": "neutral",
+        "title": "記下研究或面談要問的條件",
+        "description": "留一項分析、方法及工作節奏相關的證據要查。",
+        "purposeHint": "已開始投遞。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "生物統計師職業檔案",
+        "href": "/zh-TW/career/jobs/biostatisticians"
+      },
+      {
+        "label": "數學研究員職業檔案",
+        "href": "/zh-TW/career/jobs/mathematicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "喜歡統計也喜歡證明，應先找哪一種研究？",
+      "answer": "想在特定研究問題上決定資料能回答什麼，先試生統。想證明方法可用於何種條件，或找反例，先做數學。應數可同時碰到領域問題和模型，讀第一份交付再選。"
+    },
+    {
+      "id": "pay",
+      "question": "數學和生物統計的研究助理，怎麼看薪資與調薪？",
+      "answer": "先按月薪、固定給付、聘期及專案獎金拆，照書面核固浮。定級時問能獨立撰寫分析計畫、證明或驗證方法是否計入職等。只整理表頭或轉檔的職缺，查能否接觸分析設計與論證。用同城同級的邀約對齊保證工時、休假、審稿、交通與空窗，再算全年保證金額。"
+    },
+    {
+      "id": "switch",
+      "question": "是數學系畢業，可以做生物統計嗎？",
+      "answer": "可用證明、機率、程式和資料處理找入門職。要另外理解研究對象、分析集、倫理及個別資料權限。可先做一份公開彙整資料說明，查學歷和研究設計能力是否足以申請。"
+    },
+    {
+      "id": "simpson",
+      "question": "合併結果翻轉，哪一種數字算錯？",
+      "answer": "兩種都可能算對。先查各層分母、加總權重及比較對象。若目標是看兩類人各自怎麼變，分層比整體更能指出差異；若看總體表，也須說清各類人數及比例，不能從差異直接推因果。"
+    },
+    {
+      "id": "private",
+      "question": "可以用病歷或研究計畫內容做作品集嗎？",
+      "answer": "求職先用公開資料或自己做的彙整示例。研究案、個別資料及使用許可各依機構、審查及授權。做一個可以重算的反例、分析流程或表頭，比攜出資料更能展現方法。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年 AI 或統計軟體能替兩職做哪一段？",
+      "answer": "R 的 weighted.mean 可按指定權重算平均，AI 可草擬空白說明或協助核公式。生物統計師仍須查分母與研究條件，數學研究員要逐步驗證假設和反例；資料授權及對外成果各受相應責任管理。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "bio",
+      "title": "臺灣生物統計與研究倫理",
+      "links": [
+        {
+          "label": "臺大健康資料研究中心統計分析師徵才",
+          "href": "https://epm.ntu.edu.tw/web/news/news_in.jsp?lang=tw&np_no=NP1785210052412"
+        },
+        {
+          "label": "臺大醫學院公布碩士級統計分析師徵才",
+          "href": "https://www.mc.ntu.edu.tw/public_upload/news/2023/bee637c1-ca8d-4b2f-8e6d-1c8cac8e3b20.pdf#page=1"
+        },
+        {
+          "label": "臺大生物統計學一公開課",
+          "href": "https://ocw.aca.ntu.edu.tw/courses/108S101/resources"
+        },
+        {
+          "label": "臺大生物統計相關與迴歸講義",
+          "href": "https://ocw.aca.ntu.edu.tw/uploads/course_item_file/file/12856/108S101_CT79L01.pdf#page=1"
+        },
+        {
+          "label": "國健署癌症登記線上互動查詢介紹",
+          "href": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=18955"
+        },
+        {
+          "label": "國民健康署報告資料",
+          "href": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=591&pid=980"
+        },
+        {
+          "label": "《人體研究法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020176"
+        },
+        {
+          "label": "臺大醫院研究倫理申請指引",
+          "href": "https://www.ntuh.gov.tw/RECO/Fpage.action?fid=5537&muid=5005"
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "title": "臺灣數學研究與公開課",
+      "links": [
+        {
+          "label": "中研院數學所 2027 年研究人員徵才",
+          "href": "https://www.mathjobs.org/jobs/list/28821",
+          "note": "中研院數學所刊登於 MathJobs；研究導向，該任用不含授課。"
+        },
+        {
+          "label": "臺大數學系暨應數所專任教師公告",
+          "href": "https://www.math.ntu.edu.tw/node/4517"
+        },
+        {
+          "label": "國家理論科學研究中心數學組聘任",
+          "href": "https://ncts.ntu.edu.tw/apply/positions"
+        },
+        {
+          "label": "臺大應用數學科學研究所課程",
+          "href": "https://www.math.ntu.edu.tw/~iams/course.html"
+        },
+        {
+          "label": "臺大公開微積分講義",
+          "href": "https://www.math.ntu.edu.tw/~hchu/Calculus/"
+        },
+        {
+          "label": "中研院數學所出版《如何設計滿足辛普森悖論的例子》",
+          "href": "https://www.math.sinica.edu.tw/media/pdf/d412/41205.pdf#page=1"
+        },
+        {
+          "label": "中央研究院研究人員聘任分類",
+          "href": "https://www.sinica.edu.tw/cp/582"
+        },
+        {
+          "label": "國科會研究人力約用注意事項",
+          "href": "https://law.nstc.gov.tw/LawContent.aspx?id=FL028686"
+        },
+        {
+          "label": "R 加權平均文件",
+          "href": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/weighted.mean.html"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "臺灣全時受僱調查",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查統計方法",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部調查摘要",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/114summary.pdf#page=6"
+        },
+        {
+          "label": "勞動部 114 年 PSDN 完整表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部 114 年 PSDN 表 15",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=142"
+        }
+      ]
+    }
+  ]
+}

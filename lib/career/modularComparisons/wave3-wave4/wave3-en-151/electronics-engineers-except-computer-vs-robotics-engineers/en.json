@@ -1,0 +1,568 @@
+{
+  "pairId": "electronics-engineers-except-computer-vs-robotics-engineers",
+  "locale": "en",
+  "title": "Electronics Engineers vs. Robotics Engineers: Prove a Board or Prove a Robot Task?",
+  "description": "Compare board design and robot systems integration, U.S. pay and qualifications, and try the separate evidence reviews each engineer delivers.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A packaging-cell review opens with one missing board report and a factory task observation no reviewer has accepted. One engineer checks which circuit evidence is linked. The other checks which machine-task outcomes the factory record supports. Choose electronics engineering if you want to own circuit requirements, the PCB revision and the measured evidence that travels with it. Choose robotics engineering if you want to own the connection between sensing, behavior and the task a cell has to complete. The first path here uses the federal electronics engineering occupation that excludes computer hardware engineers. The second includes work on robotic products as well as application integration. A small automation team might advertise both skill sets in one position, so read the deliverable and the review assignment before reading the title as a career track.",
+    "roleA": {
+      "badgeTitle": "Electronics Engineers",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Search terms include hardware design engineer and electronics design engineer. Read the description for actual circuit ownership.",
+      "keywords": "PCB, ECAD, interface specification, EMI/EMC, verification evidence"
+    },
+    "roleB": {
+      "badgeTitle": "Robotics Engineers",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Search terms include robotics systems engineer and automation integration engineer. Check whether the posting owns robot behavior or coordinates deployment.",
+      "keywords": "Robot simulation, systems integration, task coverage, factory acceptance test"
+    },
+    "interviewBoundaryTitle": "How to tell which job is being offered",
+    "interviewBoundaryQuestions": [
+      "Will I be assigned an electrical interface requirement and get to write the verification disposition for the next board revision?",
+      "Who defines the robot task and who owns the factory acceptance test when a subsystem passes but an end-to-end case remains open?"
+    ],
+    "riasecBoundaryNote": "The published interest vectors put practical and investigative activities near the top for both occupations. The code is an interest cue. Circuit design, software integration and authorization require their own evidence."
+  },
+  "topology": {
+    "title": "From evidence on a board to evidence on a robot",
+    "summary": "In a manufacturer, a circuit design release can be an input into a larger machine program. In a robotics OEM or a systems integrator, the final deliverable may be an acceptance record for a customer task. The work converges at the interface. A useful handoff gives both sides a revision, the requirement it addresses and a record of any gap still open when the packet was sent.",
+    "ariaLabel": "Three stages of board verification and robot task acceptance",
+    "leftZoneTitle": "Electronics design evidence",
+    "leftSteps": [
+      {
+        "title": "Define the interface",
+        "detail": "Locate the signal and the owner of the specification."
+      },
+      {
+        "title": "Review the board evidence",
+        "detail": "Tie the recorded check to the exact board revision."
+      },
+      {
+        "title": "Record disposition",
+        "detail": "Submit verified items and exceptions for design review."
+      }
+    ],
+    "centerZoneTitle": "Shared interface baseline",
+    "upperBridge": {
+      "title": "Design evidence moves forward",
+      "line1": "Board revision and requirement ID",
+      "line2": "Report reference and known exceptions"
+    },
+    "lowerBridge": {
+      "title": "Task evidence comes back",
+      "line1": "Scenario, system version and outcome",
+      "line2": "Reproducible observation and assigned owner"
+    },
+    "rightZoneTitle": "Robotics task evidence",
+    "rightSteps": [
+      {
+        "title": "Define task cases",
+        "detail": "Give each customer task an observable acceptance condition."
+      },
+      {
+        "title": "Review case coverage",
+        "detail": "Tie simulation or factory test records to the same system build."
+      },
+      {
+        "title": "Submit for system acceptance",
+        "detail": "Separate ready cases from exceptions and unresolved ownership."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What you will make, use and be asked to defend",
+    "summary": "Electronics offers design depth in a component and its interfaces. Robotics offers a wider slice of the system, with dependencies you may inherit. Open the final rows to compare employers, entry evidence and the effect of a late change on each role.",
+    "roleAColumn": "Electronics engineer",
+    "roleBColumn": "Robotics engineer",
+    "expandButtonLabel": "Show employers, entry evidence and change exposure",
+    "collapseButtonLabel": "Hide employers, entry evidence and change exposure",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "defaultVisible": true,
+        "roleA": "A revisioned drawing and verification package that explains what belongs in the build and what evidence supports the board or interface requirements. One assignment can go from an initial design review to a manufacturing handoff with known exceptions attached.",
+        "roleB": "A system task definition, integration evidence and a customer-facing handoff that shows which tasks the installed or proposed system can demonstrate. A factory acceptance test, or FAT, can provide evidence for a portion of that decision before any separate site acceptance."
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "defaultVisible": true,
+        "roleA": "An ECAD schematic and PCB layout, a bill of materials and recorded oscilloscope captures can all be part of the evidence. EMI/EMC documentation for electromagnetic interference and compatibility may have its own specialist owner. Ask which artifacts you are expected to interpret and which you will revise.",
+        "roleB": "Robot simulation, interface diagrams, task-state descriptions, scenario lists and FAT reports serve different jobs. A simulation screenshot is one artifact. A traceable outcome linked to the named task and tested configuration gives a review team something it can actually use."
+      },
+      {
+        "id": "approval",
+        "dimension": "Responsibility and signoff",
+        "defaultVisible": true,
+        "roleA": "Design engineers prepare and defend the component evidence. Authorized design and release owners approve a disposition. If the assignment reaches state-regulated fixed electrical engineering work, identify the responsible licensed engineer and the firm's authority separately.",
+        "roleB": "A robotics engineer can own integration evidence and still receive signoff from a different system owner or customer. Distinguish who writes the scenario, who signs the acceptance record and who is assigned any site work. Those names can differ even within one project."
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and reasons to walk away",
+        "defaultVisible": true,
+        "roleA": "Expect genuine desk and lab work wherever the job owns design verification. A single board review can involve long stretches of document cleanup and repeated questions about build identity. If you need an unbroken design day, support rotation or repeated prototype handoffs can change the experience.",
+        "roleB": "A job can include simulation at a desk, a build site, or customer acceptance windows. A late site milestone can put several teams in the same meeting, each with a different blocker. Travel, overnight availability and protected recovery time are worth comparing before you accept."
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers",
+        "defaultVisible": false,
+        "roleA": "Explore electronics OEMs, instrumentation businesses and engineering services teams. A product owner may put new design work, supplier changes and long-term support into separate jobs. A sustaining assignment has real value if you own the evidence behind revision decisions.",
+        "roleB": "Compare robot OEMs, industrial automation integrators and manufacturing teams that own their own cells. Product teams can work through repeated releases. Integrators may move from one customer's acceptance window to another. Read each posting for which cycle sets the calendar."
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry evidence",
+        "defaultVisible": false,
+        "roleA": "A bachelor's degree is the BLS typical entry education for the electronics occupation. A candidate with school projects can make their contribution clear through a requirements table, a revision note and an attached measurement record that someone else could interpret.",
+        "roleB": "Electrical, mechanical and computer engineering can each lead into a robotics team. A paper integration portfolio can show how you connect a stated task, an interface dependency and an observed result. It complements relevant degree work, internships or a formally supervised build experience."
+      },
+      {
+        "id": "change",
+        "dimension": "Change exposure",
+        "defaultVisible": false,
+        "roleA": "A supplier substitution or a revised enclosure can make an earlier evidence package stale. Someone has to identify which claims still stand and which require a new review. Look for ownership of a slice of that decision even in a junior job.",
+        "roleB": "A sensor change can affect the system even if the new component complies with its own specification. Ownership includes figuring out which task cases need new evidence. An attractive role makes time for defining and documenting those cases, including when a buyer would rather see a demo."
+      }
+    ]
+  },
+  "incident": {
+    "title": "The board and factory packets have different evidence gaps",
+    "summary": "The packaging equipment builder prepares a buyer review of build R12. The electronics register is missing one of four required report links. The factory sheet records an observation for its third scenario but no reviewer acceptance.",
+    "triggerLabel": "Review trigger: ",
+    "triggerBody": "IC-41 revision C has current reports linked for C1, C2 and C3. C4 has none. FAT-12 revision 2 records reviewer acceptance for R1 and R2 and only an observation for R3.",
+    "triggerCaveat": "This is a document handoff scenario. The team names below describe the simulation's assignments.",
+    "rows": [
+      {
+        "stage": "Identify the board version",
+        "roleLabel": "Electronics engineer",
+        "tone": "roleA",
+        "verifiedFacts": "Three reports are linked to build R12 in the revision C electronics register.",
+        "openGaps": "C4 lacks its required report link. The board evidence packet is incomplete.",
+        "actionAndApproval": "Write an evidence reconciliation note for the electronics design lead. After the lead approves the disposition, the records coordinator publishes the note to the design packet."
+      },
+      {
+        "stage": "Reconcile the task case",
+        "roleLabel": "Robotics engineer",
+        "tone": "roleB",
+        "verifiedFacts": "The factory acceptance sheet records an observation for R3, alongside accepted entries for R1 and R2.",
+        "openGaps": "No reviewer acceptance is recorded for R3. The task outcome remains pending.",
+        "actionAndApproval": "Prepare a system coverage exception for the integration lead. The coordinator records the approved review decision and sends it to the assigned customer reviewer."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A packet ready for the review",
+    "recoveryAcceptanceCriteria": "The current board record, task result and configuration reference resolve to the same release or an approved explanation of the difference. The design lead owns the component claim and the named integration approver owns the task claim. Open exceptions remain visible in both handoffs.",
+    "defenseLayerNote": "For a product, a partner receiving a report should be able to tell which evidence they inherited and which decision they now own. The same distinction matters when buying a cell, working at a robot OEM or supporting an installed customer system."
+  },
+  "payAndCerts": {
+    "title": "Compare the job offer and who can sign the work",
+    "summary": "A salary table prices an occupation as coded. A candidate needs one more layer of detail about the assignment. Compare internal design or integration, customer engineering, and regulated building work before treating the postings as equivalent.",
+    "salaryHeading": "May 2025 U.S. annual employee wages",
+    "salaryBody": "The national electronics median is higher than the robotics wage proxy, but the proxy's 75th percentile is above that electronics median. May 2025 BLS OEWS, displayed by O*NET, gives annual USD at the 10th, 25th, 50th, 75th and 90th percentiles. Electronics Engineers, Except Computer (17-2072): $81,840 / $101,680 / $130,220 / $167,670 / $206,960. Robotics Engineers (17-2199.08) displays the residual Engineers, All Other series (17-2199): $66,810 / $90,970 / $122,930 / $158,090 / $189,950. California reports medians of $160,520 for electronics and $130,850 for the residual series. New York reports $119,180 and $117,600, respectively. The figures share a survey period and annual wage unit. Subtracting them does not identify a robotics specialty premium in either market. OEWS covers straight-time gross employee wages, excluding overtime premium, benefits and the self-employed. National percentiles cannot identify a local new graduate or internship offer.\n\nOn a device team, price the design level separately from a hire-on, an annual bonus target, equity and paid support time. On an integrator's offer, separate base pay from travel reimbursement and any contractual pay for site work or off-hours support. Some project details are paid expenses without adding any earnings. An offer that quotes hourly pay needs realistic paid hours and a written policy for travel or overtime. The exact blend depends on the offer. Neither annual wage row tells you how much of a year someone spends at a lab or a customer site.\n\nCompare jobs at the same level and metro area. Start with guaranteed pay, then add a conservative estimate of variable pay, compare benefits and subtract travel or relocation costs that are yours. Compare yearly time commitments even if both jobs quote salary. If you need a degree, map each aid award to tuition after grants, then count loan payments and months available for paid internships before your first regular engineering salary. For an existing engineering graduate, a lateral move can replace much of the tuition decision with the cost of a lower level or fewer paid project weeks. Build the first five years from those different starting points.",
+    "certs": [
+      {
+        "name": "Engineering degree, FE and PE",
+        "officialScope": "ABET accredits programs. The NCEES pathway brings together education, experience and exams, with each state board setting its application rules. An FE result or an engineer-in-training designation is one waypoint, while a state license is a distinct credential.",
+        "workplaceBoundary": "A board verification role can be employer-authorized product work. A job that offers regulated engineering services to others is a separate case. Ask which branch, licensee, firm and deliverables the assignment requires.",
+        "verificationTips": "Look up the program and ask which state accepts the education and experience you expect to document."
+      },
+      {
+        "name": "California electrical engineering documents",
+        "officialScope": "Plans, specifications, calculations and reports prepared by or under the responsible charge of a licensed electrical engineer carry the engineer's name and number. Electrical plans and specifications for permit or release for construction, and final electrical calculations and reports, require the licensee's dated signature and seal or stamp.",
+        "workplaceBoundary": "A robotic cell design review and a package of permitted facility electrical plans can exist on the same contract. The internal integration review stays separate from the licensed electrical work.",
+        "verificationTips": "Identify the responsible California electrical engineer and which documents are issued for permit, construction or final reliance."
+      },
+      {
+        "name": "Texas work at a fixed facility",
+        "officialScope": "A licensed PE designing a fixed system on public or someone else's property may require signed and sealed plans or specifications from a manufacturer if the designer plans to incorporate the product.",
+        "workplaceBoundary": "The designer can exercise that authority. An integration assignment or internal product review does not convey it.",
+        "verificationTips": "Ask whether the licensed fixed-work designer has required the manufacturer's documents and who owns the engineering responsibility at the customer site."
+      }
+    ],
+    "interviewChecklistTitle": "Find the offer's actual level",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Evidence ownership",
+        "question": "Which board requirement or system acceptance case will I be able to investigate, write up and take to review within the first release?"
+      },
+      {
+        "label": "Hours at a site",
+        "question": "Which travel days count as paid work, and what does the written policy cover when the buyer moves an acceptance window?"
+      },
+      {
+        "label": "Review assignment",
+        "question": "Who resolves a contradiction between two accepted evidence packages, and can a junior engineer follow that decision through the next version?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with two review packets",
+    "summary": "Pick one track. Work entirely from the supplied paper data and compare your answer with the corresponding example after you finish. Each track checks a separate deliverable for the same invented robot build R12. The public originals explain the document formats.",
+    "publicLinksHeading": "Public originals: ",
+    "publicLinks": [
+      {
+        "label": "NASA handbook Appendix D, verification matrix",
+        "href": "https://www.nasa.gov/reference/system-engineering-handbook-appendix/"
+      },
+      {
+        "label": "NISTIR 8090, task performance measures",
+        "href": "https://nvlpubs.nist.gov/nistpubs/ir/2015/NIST.IR.8090.pdf#page=37"
+      }
+    ],
+    "factSummaryHeading": "Paper inputs: ",
+    "factSummary": "Electronics issue register IC-41 revision C lists four required trace references for build R12. C1, C2 and C3 each have a linked revision C report. C4 has no linked report. The design lead approves the disposition and the records coordinator publishes an approved note.\n\nFactory acceptance sheet FAT-12 revision 2 lists three required task scenarios for R12. R1 and R2 have accepted reviewer entries. R3 has an observation but no reviewer entry. The integration lead owns the factory acceptance decision. The coordinator records only the approved status. All counts are document entries. A blank is missing evidence, and counts never establish a physical failure or authorize work.",
+    "taskA": {
+      "title": "Write a design evidence note",
+      "instruction": "Identify the correct revision, give linked references as a count over the required total, name the missing row and write one sentence for the owner who can dispose of it."
+    },
+    "taskB": {
+      "title": "Write a scenario status entry",
+      "instruction": "Identify the factory acceptance sheet and revision, give accepted scenarios as a count over the required total, and state who can decide whether the pending scenario can close."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite the requested register or sheet and its revision for build R12.",
+      "Common: Treat an absent entry as an evidence gap and identify the approver and the recorder.",
+      "Track A: Calculate linked report references against all required electronics rows and identify the missing row.",
+      "Track A: Write a design evidence note and give its present status.",
+      "Track B: Calculate reviewed and accepted scenarios against all required scenarios and identify the pending row.",
+      "Track B: Write a factory scenario status entry and give its present status."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Design evidence note for IC-41 revision C, build R12. Three of four required trace references link to revision C reports, giving 75 percent coverage. C4 has no linked report and stays incomplete in the packet. That gap leaves the row unsupported and tells us nothing about how the physical board performed. The design lead owns the evidence disposition. The records coordinator can publish the note after the lead approves it.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Factory scenario status for FAT-12 revision 2, build R12. Two of three required scenarios have accepted reviewer entries, giving about 66.7 percent accepted coverage. R3 has an observation but is still pending because its reviewer entry is missing. The sheet cannot support an accepted result for that row. The integration lead owns the factory acceptance decision and the coordinator records the status after approval. Leave R3 visible in the handoff.",
+    "collapseAnswersInitially": true
+  },
+  "checklist": {
+    "title": "Test your interest and your week separately",
+    "summary": "Use the skills list to identify work you can show and the conditions list to check whether the job fits the rest of your life. Give your interviewer one sample of evidence and one specific question about the commitment the role asks for.",
+    "skillsHeading": "Evidence you can practice",
+    "skillsOptions": [
+      {
+        "id": "trace",
+        "track": "roleA",
+        "label": "Requirements traceability",
+        "summary": "Take a small public requirements example and create a short record showing which reported claim depends on each revision.",
+        "interviewQuestions": [
+          "May I see a de-identified disposition template and the type of requirement a new engineer would own?"
+        ]
+      },
+      {
+        "id": "task",
+        "track": "roleB",
+        "label": "System task definition",
+        "summary": "Describe a demonstrable task so a buyer and an integrator can independently understand what an acceptable outcome includes. Keep the evidence separate from the outcome definition.",
+        "interviewQuestions": [
+          "What is one acceptance criterion this role has responsibility for defining?"
+        ]
+      },
+      {
+        "id": "exceptions",
+        "label": "Exceptions people can route",
+        "summary": "Produce a note that distinguishes a missing attachment, a true contradiction and an authorized change. Naming the correct owner is part of the work.",
+        "interviewQuestions": [
+          "Who owns reopening evidence when a supplier makes a change?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Commitments you can verify",
+    "conditionsOptions": [
+      {
+        "id": "lab",
+        "track": "roleA",
+        "label": "Project-specific lab and desk time",
+        "summary": "A design job can include prototype priorities and repeat reviews of earlier releases. Get a breakdown of your team's design, testing and support assignment rather than relying on the advertised job family.",
+        "interviewQuestions": [
+          "How was the last prototype review staffed, and what happened when its owner had a second deadline?"
+        ]
+      },
+      {
+        "id": "acceptance",
+        "track": "roleB",
+        "label": "Travel and acceptance windows",
+        "summary": "Find out whether another team handles installation and customer support, and how frequently your group is asked to cover extended acceptance windows.",
+        "interviewQuestions": [
+          "In the last completed quarter, how many nights away and off-hours windows did this exact position need?"
+        ]
+      },
+      {
+        "id": "reviewers",
+        "label": "Access to a technical reviewer",
+        "summary": "An early-career role is easier to evaluate if a named reviewer gives comments and a second chance to finish the evidence. Determine whether the position includes an actual review loop.",
+        "interviewQuestions": [
+          "Who approves my first deliverable and how much time will I have to make corrections?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which deliverable belongs to this position, who reviews it and which other team's records does it need?"
+    ],
+    "crossTrackNote": "Choose skills to practice and conditions to negotiate independently. A strong interest in a domain leaves the schedule decision open.",
+    "offlinePrintHint": "Copy one example of your own evidence and add one timing question for the interview."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Four weeks to see what you like owning",
+    "summary": "Choose one path. Use a harmless invented appliance or classroom sorting task with the public document formats. The result should make your thought process reviewable in a portfolio conversation.",
+    "tracks": [
+      {
+        "id": "board",
+        "title": "Electronics evidence portfolio",
+        "badge": "Design evidence",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create an interface requirements page from the organization in NASA Appendix D. Give five invented requirements unique identifiers and identify who would approve each, with one requirement explicitly out of scope."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a revision comparison for two versions of your paper appliance. Mark each claim as still supported, evidence needed or removed. Cite the older record for every claim you carry forward."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a supplier change review memo with a short impact table. Give three consequences, name their owners and mark one uncertainty that prevents a confident decision."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build a submission cover sheet. Include an evidence index, two explicitly open gaps and a release reviewer line. Ask a peer to find each related requirement using only the index."
+          }
+        ]
+      },
+      {
+        "id": "robot",
+        "title": "Robot integration evidence portfolio",
+        "badge": "Acceptance evidence",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Adapt the distinction between capabilities and whole task outcomes from NISTIR 8090. Write a one-page simulated classroom sorting brief with three observable promised outcomes."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a dependency map for the brief. Mark a board document, a task design decision and an acceptance record, then give every arrow a reason to exist."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a coverage report for two invented versions. Make it possible for a second reader to point to one comparable outcome and explain why another outcome lacks comparable evidence."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a buyer review summary, a scope exception and a signoff routing block. Have a peer point out which approval is a design approval and which is a customer acceptance decision."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Use the next tool that answers your question",
+    "summary": "Pick by what you still need to decide. If a task already appeals to you, the profiles and a focused interview may be the best place to spend your time.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore the work activities you like across six broad interest areas.",
+        "purposeHint": "For choosing a direction before comparing two job titles.",
+        "ctaLabel": "Explore work interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on the work activities, conditions and ways of working you'd like to investigate.",
+        "purposeHint": "For comparing the kinds of working days these jobs offer.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "roleB",
+        "title": "Career Comparison",
+        "description": "Put another pair of occupations side by side if your preferred work falls between design and systems.",
+        "purposeHint": "For a new shortlist.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare",
+        "meta": "Interview notes",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "description": "Put the exact design or integration responsibility you want to verify into your interview notes.",
+        "purposeHint": "For turning a comparison into one action.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the complete occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Electronics Engineers",
+        "href": "/en/career/jobs/electronics-engineers-except-computer"
+      },
+      {
+        "label": "Robotics Engineers",
+        "href": "/en/career/jobs/robotics-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Is a robotics engineer just an electronics engineer who works on robots?",
+      "answer": "Choose robotics if the success measure you want to own is an end-to-end task. The electronics engineer can own a circuit or the quality of an interface, including an interface destined for a robot. A robotics engineer has to explain how sensing and control relate to the task result, even when those pieces came from different suppliers. For an ambiguous job, find the review document the manager expects you to bring and identify the decision someone makes from it."
+    },
+    {
+      "id": "earnings",
+      "question": "How should I compare electronics and robotics compensation before taking interviews?",
+      "answer": "For electronics, separate base pay, bonus, equity and any product support compensation. For an integrator, separate the same items from travel reimbursement or a written site allowance. Compare the next level by responsibility: authority to disposition a board issue and ownership of integration acceptance are different ways to show project scope. Avoid a job advertised as design where you only transcribe measurement results, or an integration job where you only copy acceptance dates out of emails. For same-city offers at the same level, put guaranteed pay, expected rather than headline variable pay, paid travel and benefits on the same annual basis. Then compare out-of-pocket costs and total expected work hours."
+    },
+    {
+      "id": "license",
+      "question": "Do I need a PE license to design electronics or enter robotics?",
+      "answer": "The job title alone doesn't answer it. Internal product design and task-evidence review can be separate from a state-regulated engineering service. In California, licensed electrical engineering work has document and signature rules, including for electrical plans issued for permit or construction. Texas allows the licensed PE designing a covered fixed work on public or other property to require sealed manufacturer documents for a product the designer plans to incorporate. If the role overlaps both product and building work, ask for a responsibility chart and the actual state license requirement before making licensure part of your training budget."
+    },
+    {
+      "id": "switch",
+      "question": "Can I move from electronics into robotics or back into hardware?",
+      "answer": "An electronics engineer can carry interface reasoning into robotics if they add evidence of whole-system task definition and cross-team review. To move toward hardware, use integration experience to explain an interface clearly, then show where you owned a circuit requirement, controlled a design revision and defended evidence tied to it. For either move, ask what the target team expects you to own before the end of a first project."
+    },
+    {
+      "id": "conditions",
+      "question": "Which job makes it harder to keep a predictable schedule?",
+      "answer": "Look first at the assignment. A robotics product job may have different commitments from a customer integrator's trip schedule. An electronics role can feel predictable until a lab or supplier problem becomes a support escalation. Ask for one completed project calendar and the last example of off-hours work. Who took the call, how long did it take and who provided backup? Those answers describe the job more directly than a general claim about either occupation."
+    },
+    {
+      "id": "automation",
+      "question": "Where can software and AI help electronics or robotics engineers in 2026?",
+      "answer": "ECAD checks and acceptance spreadsheets can handle configured checks or incomplete fields. A permitted text assistant can help turn approved notes into a draft evidence summary. The engineer still verifies that the document refers to the correct revision, that each observation matches the stated task, and that the underlying record supports any significant conclusion. The designated reviewer decides on acceptance or exceptions. A clean-generated summary is evidence of formatting and drafting work only."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Role and work evidence",
+      "links": [
+        {
+          "label": "O*NET electronics engineering tasks",
+          "href": "https://www.onetonline.org/link/summary/17-2072.00#Tasks"
+        },
+        {
+          "label": "O*NET robotics engineering tasks",
+          "href": "https://www.onetonline.org/link/summary/17-2199.08#Tasks"
+        },
+        {
+          "label": "BLS electrical and electronics engineers",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm"
+        },
+        {
+          "label": "NASA Systems Engineering Handbook Appendix D",
+          "href": "https://www.nasa.gov/reference/system-engineering-handbook-appendix/",
+          "note": "Rev. 2 requirements verification matrix."
+        },
+        {
+          "label": "NISTIR 8090 assembly performance measures",
+          "href": "https://nvlpubs.nist.gov/nistpubs/ir/2015/NIST.IR.8090.pdf#page=37",
+          "note": "2015; PDF page 37 on task-level metrics."
+        },
+        {
+          "label": "NIST performance assessment framework",
+          "href": "https://www.nist.gov/programs-projects/performance-assessment-framework-robotic-systems"
+        },
+        {
+          "label": "NIST manufacturing robotics testbed",
+          "href": "https://www.nist.gov/laboratories/tools-instruments/manufacturing-robotics-testbed"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 wage rows and methods",
+      "links": [
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS OEWS percentile guide",
+          "href": "https://www.bls.gov/oes/oes_perc.htm"
+        },
+        {
+          "label": "Electronics national wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2072.00"
+        },
+        {
+          "label": "Robotics wage mapping and national residual wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.08"
+        },
+        {
+          "label": "California electronics engineers",
+          "href": "https://www.onetonline.org/link/localwages/17-2072.00?st=CA"
+        },
+        {
+          "label": "California residual engineering series",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.08?st=CA"
+        },
+        {
+          "label": "New York electronics series",
+          "href": "https://www.onetonline.org/link/localwages/17-2072.00?st=NY"
+        },
+        {
+          "label": "New York residual engineering series",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.08?st=NY"
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "title": "Education and state responsibility",
+      "links": [
+        {
+          "label": "ABET accredited program finder",
+          "href": "https://www.abet.org/accreditation/find-programs/"
+        },
+        {
+          "label": "NCEES engineering licensure pathway",
+          "href": "https://ncees.org/licensure/"
+        },
+        {
+          "label": "California Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act_unannotated.pdf#page=13",
+          "note": "2026, section 6735.3(a)."
+        },
+        {
+          "label": "Texas Engineering Practice Act",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf#page=13",
+          "note": "TBPELS June 18, 2026, printed p. 13, §1001.057(c)(1). The licensed PE designing the fixed work may require the manufacturer's signed and sealed plans or specifications."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    }
+  ]
+}

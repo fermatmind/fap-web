@@ -1,0 +1,625 @@
+{
+  "pairId": "medical-and-clinical-laboratory-technologists-vs-microbiologists",
+  "locale": "zh-TW",
+  "title": "醫事檢驗師 vs 微生物研究人員：你想處理當班紀錄，還是比較一批資料的來源？",
+  "shortTitle": "醫事檢驗師 vs 微生物研究人員",
+  "description": "臺灣醫事檢驗師和微生物研究人員，從醫事資格、資料納入、食品與環境研究、班別及薪酬到五分鐘紙面試做。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "兩份清冊各寫十筆，對起來卻有一個識別碼找不到。醫事檢驗師先確認是哪筆紀錄不能照常交班，微生物研究人員先確認這批資料少一筆後，還能代表多大的範圍。前者把醫療服務的資料狀態、品質例外和授權交清楚；後者用來源、資料字典和條件解釋一組樣本。喜歡按班別照顧每件正式紀錄，先看醫事檢驗。想跨批次看環境、食品或其他研究結果的可比性，先看微生物研究和資料品質相關職缺。",
+    "roleA": {
+      "badgeTitle": "醫事檢驗師",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "醫事檢驗師、醫檢師、臨床檢驗、醫學實驗室",
+      "keywords": "LIS、品質交班、識別碼、受控報告"
+    },
+    "roleB": {
+      "badgeTitle": "微生物研究人員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "微生物研究助理、微生物研究員、食品品質研究、環境資料研究",
+      "keywords": "批次、資料字典、環境資料、納入旗標"
+    },
+    "interviewBoundaryTitle": "遇到缺一筆，工作由誰繼續追？",
+    "interviewBoundaryQuestions": [
+      "醫事交班最需要記哪些資料缺口？哪種版本由誰確認？",
+      "研究端怎麼定資料納入、重算及限制？誰看你交的資料字典？"
+    ],
+    "riasecBoundaryNote": "何倫碼依本站興趣向量前三項排列，適合拿來探索工作活動。資格、受聘與可獨立承擔的工作另按規定及實際分工確認。"
+  },
+  "topology": {
+    "title": "同一批假紀錄，分別做醫事交班和研究資料整理",
+    "summary": "醫事端逐筆核識別碼，無佐證的差異交品質覆核；研究端依已定規則列可比較數與待核筆數。資料缺口可以回報，各自在自己取得授權的範圍留存。",
+    "ariaLabel": "醫事檢驗師與微生物研究人員的分工",
+    "leftZoneTitle": "醫事檢驗師",
+    "leftSteps": [
+      {
+        "title": "核識別碼",
+        "detail": "確認兩份清冊的來源和版本"
+      },
+      {
+        "title": "標單筆例外",
+        "detail": "保留待查差異，交當班"
+      },
+      {
+        "title": "留複核狀態",
+        "detail": "有權覆核者才更新原紀錄"
+      }
+    ],
+    "centerZoneTitle": "交接",
+    "upperBridge": {
+      "title": "對照資料狀態",
+      "line1": "碼號與版本",
+      "line2": "不交換未授權資料"
+    },
+    "lowerBridge": {
+      "title": "回報不一致",
+      "line1": "哪一筆待補",
+      "line2": "統計先維持哪一版"
+    },
+    "rightZoneTitle": "微生物研究人員",
+    "rightSteps": [
+      {
+        "title": "查適用批次",
+        "detail": "依資料字典看版本和需納入的欄"
+      },
+      {
+        "title": "計有效筆數",
+        "detail": "來源未核者暫不列比較"
+      },
+      {
+        "title": "描述可用範圍",
+        "detail": "記分母、排除理由與責任"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "八個工作差異：看單筆醫事責任與跨批研究",
+    "summary": "同樣會讀檢驗或研究品質用語，工作的讀者和權限不同。想找臨床、食品、環境或學研，都先看最終文件由誰使用，再看你要負哪一段。",
+    "roleAColumn": "醫事檢驗師",
+    "roleBColumn": "微生物研究人員",
+    "expandButtonLabel": "展開三列",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "id": "row-0",
+        "dimension": "每天交付",
+        "roleA": "醫事端要把正式檢驗紀錄、異常狀態和下一班的待辦說清楚。發現來源不一致，記哪筆資料可能受影響以及目前是否可採用，等授權覆核。",
+        "roleB": "微生物研究交排除紀錄、資料來源、適用批次及對研究問題的解釋。資料若跨時點或來源，要說清合理比較條件和不能推出的結論。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-1",
+        "dimension": "醫院與公共資料",
+        "roleA": "醫事檢驗資料依病人服務和醫院分工使用。醫學實驗室品質管理重視結果能回查，遇到度量或紀錄問題，先照機構的報告與品質流程。",
+        "roleB": "環境或研究機構可使用公開彙整或已獲准資料，先核地點、日期和欄位定義能否放在同一組。交付不必牽涉單一病人的診斷。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "食品與產業品質",
+        "roleA": "依實際醫事場域查醫檢師法、設置標準及業務授權。食品產業的合規或品質說明是另一件事；醫事資格不等於任何食品品質依據。",
+        "roleB": "食品相關研究可讀公開規範及分類，報告先留品類、版本和比較條件。企業品質、法規查核、學術微生物研究各有職缺，不把研究結論當主管機關判定。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "典型雇主與週期",
+        "roleA": "醫院、檢驗所依照護需求和班表調度；某些醫院具名徵才會寫上需證書及實務安排。要看單位班別，不由「醫檢」兩字推每個人的工作時段。",
+        "roleB": "研究機構、大學、食品或環境研究部門可有計畫聘期；也有以產品品質或資料彙整為主的職務。遇研究選題變動，要核何時才能交成果。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "誰可用資料和核對",
+        "roleA": "具醫事證書與執照後按機構授權工作。資料修訂須有原始佐證與可查核責任；判讀是否能採用，由現場權責依規定決定。",
+        "roleB": "研究人員可整理和提出納入說明，主持人與資料管理者按方案確認。涉及人體資料時，另查適用的倫理及使用條件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "一線工具",
+        "roleA": "LIS、受控清冊、品質紀錄及 TAF 認證說明。先看資料有無識別欄與版次，可避免在兩個畫面間改錯一筆。",
+        "roleB": "公開資料索引、資料字典、批次對照、納入旗標、R 或試算表。產出數字必須附母體定義、分母和排除原因。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-6",
+        "dimension": "學歷與轉行",
+        "roleA": "適合從醫技訓練、國家考試、證書與執業登記核起點，再查醫事機構分工。轉到研究時可展示交班及品質能力，但要補問題與資料方法。",
+        "roleB": "多看研究案著重的領域及技能。公開研究助理樣本可有學士或碩士途徑；要當計畫主責或研究員再核學位及成果，不以一份職缺泛推。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "同一班會有待辦及回報，處理時間與記錄責任可能同時壓上來。輪班、久站或長時間看畫面要按工作區確認。",
+        "roleB": "研究進度可能因資料不能比較而停一段時間；需要反覆檢查同一份清冊和重寫結果說明。計畫期限也不同於當日交班的時效。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "已核清冊和匯出稿各十列，找不到的那一筆要放哪裡？",
+    "summary": "情境模擬：資料甲八目前僅有摘要，缺另一份可對照記錄。醫事欄先留例外，研究欄先留納入條件。",
+    "triggerLabel": "識別碼有一筆無法相配：",
+    "triggerBody": "教學表沒有真實檢驗資料。醫事端的已核清冊和研究端的可用副本互有獨立版次，不能拿一邊修訂去批另一份。",
+    "triggerCaveat": "全案只讀公開規則及自己編的欄位，不使用任何實體生物、檢體、監測設備、操作規範或真實病人資料。",
+    "rows": [
+      {
+        "stage": "標出單筆例外",
+        "roleLabel": "醫事檢驗師",
+        "tone": "roleA",
+        "verifiedFacts": "從已核清冊和匯出稿可定位同一批。",
+        "openGaps": "甲八缺可核對的副本，尚未有原因。",
+        "actionAndApproval": "先留原狀態與資料來源，交授權品質人員查。"
+      },
+      {
+        "stage": "計算可比較部分",
+        "roleLabel": "微生物研究人員",
+        "tone": "roleB",
+        "verifiedFacts": "有九筆來源與兩份記錄均可對上。",
+        "openGaps": "多出或少一筆可能只是版本差，不能當成真實樣本變化。",
+        "actionAndApproval": "研究端以九筆做可用資料紀錄，另標甲八待核，送主持人看範圍。"
+      },
+      {
+        "stage": "各自確認後留版本",
+        "roleLabel": "醫事品質覆核人與研究主持人",
+        "tone": "roleA",
+        "verifiedFacts": "驗收時，最終文件須能找回原清冊及待核理由。",
+        "openGaps": "差異沒有授權結論時仍待覆核，不能自動改正式記錄。",
+        "actionAndApproval": "權責人各自確認可更新及發布的範圍，指定承辦留兩份不同用途的記錄。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "用研究彙整以前要查哪三件事？",
+    "recoveryAcceptanceCriteria": "清冊來源可回查，單筆例外有責任人，研究納入規則和有效分母可重算。需要更正醫事紀錄時，看原始證據與機構授權，不以研究排除標記作正式更正。",
+    "defenseLayerNote": "醫事交班關心單筆狀態；研究試算關心這一組結果代表哪些資料。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資、班別與資格差異",
+    "summary": "數字以全時受僱職類閱讀，美化職稱不會讓群組平均變成個人待遇。",
+    "salaryHeading": "檢驗列和生命科學廣組的定義不同",
+    "salaryBody": "勞動部表 3「醫學及病理檢驗人員」為民國 114 年 7 月平均經常性薪資新臺幣 51,378 元及 113 年全年在職者平均薪資所得 77.1 萬元；表 18 醫療保健業同額但 10,263 人而全體為 10,270 人。「生命科學及生物科技專業人員（含生態環境）」表 3 為 62,095 元、85.5 萬元；表 15 研究發展服務業同組為 67,705 元、93.6 萬元。各列同以新臺幣計，月薪與年所得各依原表的期間及在職條件。這些是較廣職類，無法算出兩個精確職名的同城差額。\n\n醫事端將本薪、夜班、值勤津貼、績效與加班各列。研究端要寫契約月給、保證月數、收尾及續聘，產業研究另看專案責任與獎金。若被聘來只維護清冊，收入和職涯能力都按實際任務查。\n\n同城市相近經驗的條件，先算保證年收入，再列輪班、交通、計畫空窗與獎金。排班不同，將實際工作時間變成同口徑，並分別查證照是否加給、流程負責是否影響職級。",
+    "certs": [
+      {
+        "name": "醫事檢驗師國考、證書及執業登記",
+        "officialScope": "考試及格並領有醫事檢驗師證書；向執業所在地主管機關申請執業登記，領執業執照後始得執業。",
+        "workplaceBoundary": "依法製作檢驗結果紀錄、出具報告並簽名或蓋章；現場依機構工作分工辦理。TAF 認證以實驗室為對象。",
+        "verificationTips": "對考選部、衛生主管機關與聘用單位分別查應考、登記與工作。",
+        "officialLinks": [
+          {
+            "label": "醫事檢驗師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020090"
+          },
+          {
+            "label": "專技高考醫事人員考試規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=R0040044"
+          },
+          {
+            "label": "TAF 醫學實驗室 ISO 15189 認證",
+            "href": "https://www.taftw.org.tw/applyCert/field/iso15189MedLab/"
+          },
+          {
+            "label": "醫療機構設置標準",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020025"
+          }
+        ]
+      },
+      {
+        "name": "食品微生物規範與研究聘用",
+        "officialScope": "衛福主管機關的食品中微生物衛生標準按食品類別規範，與學研助理或微生物研究人員的聘用資格不同。",
+        "workplaceBoundary": "研究機構依職缺要求學位、資料能力與計畫分工；食品規範的讀表能力不能替代醫事執業。",
+        "verificationTips": "出示工作關聯的公開資料筆記，另查目標單位的學歷、受訓及使用權。",
+        "officialLinks": [
+          {
+            "label": "食品中微生物衛生標準",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=L0040142"
+          },
+          {
+            "label": "中研院生物多樣性研究中心公開徵才",
+            "href": "https://biodiv.sinica.edu.tw/joinus-20260605103147"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "先核四件會影響領薪與負責範圍的事",
+    "interviewChecklistQuestions": [
+      {
+        "label": "帶訓",
+        "question": "醫院先學交班、品質或正式文件覆核？誰能看簽核狀態？"
+      },
+      {
+        "label": "可用權限",
+        "question": "研究助理能否負責資料字典、跨批比對或寫研究限制？"
+      },
+      {
+        "label": "雇用",
+        "question": "是全職定期或不定期？研究經費何時定續聘？"
+      },
+      {
+        "label": "額外時間",
+        "question": "班別、最晚收件和報告截止怎麼估工時？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "選出想磨的資料技能和能適應的時間",
+    "summary": "欄位分開比，面試時拿實際成果驗證。",
+    "skillsHeading": "技能｜你想做好哪種交付？",
+    "skillsOptions": [
+      {
+        "id": "skills-0",
+        "track": "roleA",
+        "label": "對上唯一識別碼",
+        "summary": "在來源和交接中找一致鍵和差異。",
+        "interviewQuestions": [
+          "哪類資料只能由指定人查？"
+        ]
+      },
+      {
+        "id": "skills-1",
+        "track": "roleA",
+        "label": "為例外留查證證據",
+        "summary": "寫知道什麼、哪筆未知、交誰。",
+        "interviewQuestions": [
+          "多久會親手負責品質文書？"
+        ]
+      },
+      {
+        "id": "skills-2",
+        "track": "roleB",
+        "label": "保留資料來源與時間",
+        "summary": "環境、地點及版本要能查回。",
+        "interviewQuestions": [
+          "研究有沒有資料字典或來源索引？"
+        ]
+      },
+      {
+        "id": "skills-3",
+        "track": "roleB",
+        "label": "說明有效分母",
+        "summary": "清楚區分收件和可納入。",
+        "interviewQuestions": [
+          "團隊怎麼處理一筆待核資料？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜哪些安排做得久？",
+    "conditionsOptions": [
+      {
+        "id": "terms-0",
+        "track": "roleA",
+        "label": "配合輪班",
+        "summary": "留接班人和即時回報事項。",
+        "interviewQuestions": [
+          "夜間品質覆核有誰支援？"
+        ]
+      },
+      {
+        "id": "terms-1",
+        "track": "roleA",
+        "label": "習慣紙面紀律",
+        "summary": "同一筆差異可能須等兩份佐證。",
+        "interviewQuestions": [
+          "交接在固定時點還是做完為止？"
+        ]
+      },
+      {
+        "id": "terms-2",
+        "track": "roleB",
+        "label": "接受研究資料重查",
+        "summary": "可能須停下清理或延後摘要。",
+        "interviewQuestions": [
+          "資料缺件時會不會影響計畫工時？"
+        ]
+      },
+      {
+        "id": "terms-3",
+        "track": "roleB",
+        "label": "接受計畫聘期",
+        "summary": "有些研究任用隨計畫。",
+        "interviewQuestions": [
+          "提前多久知道續聘？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "醫事交班最需要記哪些資料缺口？哪種版本由誰確認？",
+      "研究端怎麼定資料納入、重算及限制？誰看你交的資料字典？"
+    ],
+    "crossTrackNote": "想把醫事紀錄素養用於環境研究，可用公開統計做一頁納入與排除表，觀察自己是否喜歡解釋跨來源差異。",
+    "offlinePrintHint": "列印後在技能與條件各圈一項。去面試前，寫下希望誰用哪份紀錄回答。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜清冊比對請留一份便條",
+    "summary": "任選一軌，寫一份四行便條。TAF 與政府環境公開資料提供欄位範例；代碼、筆數、權限與日期皆假設，完全沒有臨床或微生物操作。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開原件：",
+    "publicLinks": [
+      {
+        "label": "TAF 醫學實驗室 ISO 15189 認證",
+        "href": "https://www.taftw.org.tw/applyCert/field/iso15189MedLab/"
+      },
+      {
+        "label": "環境部河川水質季監測資料欄位",
+        "href": "https://data.moenv.gov.tw/dataset/detail/WQX_P_12"
+      }
+    ],
+    "factSummaryHeading": "可離線重做的題面：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：十月七日丙批，核定清冊十筆，另一份匯出稿也是十筆，但只有九筆識別碼能一對一查到。甲八未能對應，原因未知。兩份檔案都留原版。"
+      },
+      {
+        "text": "醫事卡：甲八維持待複核，當班主管查原始移交紀錄。醫事欄未更正，由授權人確認後才更新。"
+      },
+      {
+        "text": "研究卡：只比較相符九筆，以原十筆作此批查核分母。甲八不納入，主持人尚未同意改規則。保留納入旗標和待核。"
+      }
+    ],
+    "rubricTitle": "展開核對條件及雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌。兩個共用點加上所選軌兩點，四點都能在便條找到才完成。",
+    "rubricItems": [
+      "共用：十月七日丙批，兩個清冊各十筆，只有九筆能對上。",
+      "共用：甲八未對應、原因未知、保留兩份原版。",
+      "A軌：甲八待複核，交當班主管查原始移交。",
+      "A軌：醫事尚未更正，授權者確認才更新。",
+      "B軌：以原十筆作分母，相符九筆即百分之九十，甲八不納入。",
+      "B軌：保留旗標，主持人未同意變更前維持規則。"
+    ],
+    "taskA": {
+      "title": "A軌｜寫醫事例外",
+      "instruction": "寫兩份清冊、差異、目前狀態、接手人與更新條件。"
+    },
+    "sampleAnswerALabel": "A軌樣答：",
+    "sampleAnswerA": "十月七日丙批已核清冊和匯出稿各十筆，僅九筆相符。甲八未對應，原因待查，兩版都留原狀。甲八先標待複核，交當班主管查原始移交紀錄。醫事欄尚未更正，等授權人確認後才更新。兩份來源和甲八原狀都記入交班便條。",
+    "taskB": {
+      "title": "B軌｜寫研究資料備忘",
+      "instruction": "寫共同事實，算相符比例並列納入例外、核准及待辦。"
+    },
+    "sampleAnswerBLabel": "B軌樣答：",
+    "sampleAnswerB": "十月七日丙批已核清冊和匯出稿各十筆，九筆相符；甲八無法對應，原因待查，兩份都留原版。以原十筆作分母，相符九筆是百分之九十，甲八不納入比較，保留納入旗標及待查原因。主持人未同意變更前維持原規則，暫不擴大比較。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週作品｜醫事文件核對或資料來源比較",
+    "summary": "每週用公開制度、環境資料欄位或假清冊完成一項紀錄。作品只限資料及文件。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "醫事檢驗師",
+        "badge": "醫事檢驗師",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交一張醫檢師法資格卡，列國考、證書、執業地點與正式機構授權。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交一頁品質責任索引。用 TAF 說明列實驗室認證與醫檢師執業兩軸，想好哪些資訊能向兩個機構查。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交一份模擬清冊差異表。用公開清單欄位建立五筆假資料，版本、識別碼、來源及未知各列。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "用臺大醫院聘用樣本認識任用背景，參照 TAF 的品質制度，交一頁模擬交班紀錄。用自編代號寫交班時間、待查狀態及覆核責任人。自訂下次追查時間並標為情境假設，讓同學核時間、責任人及狀態是否齊備。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "微生物研究人員",
+        "badge": "微生物研究人員",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交公開環境資料欄位卡。挑兩個不同測站或期間的公開彙整，寫來源、日期、地點至多三欄。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交食品規範適用分類卡。只讀主管機關公告的食品分類與版本，查何時不能混成同類，不做檢測或判定。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交研究職技能圖。讀中研院公開職缺的學歷和職位類型，整理佐證需求與可用公開作品。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交兩張來源表的可比性備忘。列兩份資料的待核點和哪些統計目前不可重算，請同學指出正確分母。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "把比較變成一個下一步",
+    "summary": "先辨興趣、班別和研究型問題，選一個能核對下一步的工具。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫職業興趣測試 60 題",
+        "tone": "accent",
+        "title": "先整理想多做的活動",
+        "description": "看自己更享受逐案品質、觀察模式或書面管理。",
+        "purposeHint": "還在探索時使用",
+        "ctaLabel": "開始興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對工作方式與條件",
+        "description": "核對輪值、計畫聘任與資料責任。",
+        "purposeHint": "有方向但還想理解日常時使用",
+        "ctaLabel": "開始職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "兩個候選",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換一組職業來比",
+        "description": "可另查醫檢師和食品品質，或微生物和生醫研究。",
+        "purposeHint": "已有另一組選擇時使用",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試提醒",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "記下想核的證據",
+        "description": "記錄最想問的交班或有效分母欄。",
+        "purposeHint": "準備面試或轉職時使用",
+        "ctaLabel": "打開探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "醫事檢驗師職業檔案",
+        "href": "/zh-TW/career/jobs/medical-and-clinical-laboratory-technologists"
+      },
+      {
+        "label": "微生物研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/microbiologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "醫檢師一定會做微生物研究嗎？",
+      "answer": "須看工作區和計畫。臨床醫事執業和微生物研究的套用對象不同，日常品質與資料能力可以共享；醫事紀錄、食品合規與研究結論不能互相代用。"
+    },
+    {
+      "id": "qualification",
+      "question": "要從事微生物研究一定要有醫事檢驗師證書嗎？",
+      "answer": "一般研究聘任看雇主學歷方法及分工；若要依法做醫事檢驗業務，須核醫檢師資格、執業登記及機構授權。別從研究領域推資格。"
+    },
+    {
+      "id": "authority",
+      "question": "一筆待核可直接丟掉嗎？",
+      "answer": "應先找來源與研究納入規則。醫事端保留例外，依機構正式流程；研究端保留排除旗標、理由和原版，不重寫輸入來使結果漂亮。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "醫檢師和微生物研究如何比薪資？",
+      "answer": "本薪、固定津貼、輪班與加班、研究聘期及浮動獎金分開，固浮依書面。定級查是否有能力負初核、長期維護資料或分析比較，證照是否有給付。若只轉錄或只清檔，核可否進核心。用同城同年資書面條件算保障年額、空窗、夜班與實際工時。"
+    },
+    {
+      "id": "workday",
+      "question": "微生物研究會在哪些地方工作？",
+      "answer": "研究機構可做生態和文獻證據，產業可能碰食品品質或法規資料，醫院也可有研究部門。看職缺要交研究報告、品質紀錄還是資料產品。"
+    },
+    {
+      "id": "transition",
+      "question": "可以用興趣碼直接選嗎？",
+      "answer": "用興趣碼定優先試做即可。兩邊都重視分析和紀律，真正的差異在工作節奏、法定資格、資料權責與交給誰。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年工具或 AI 可以直接判定哪一筆錯嗎？",
+      "answer": "Power Query 可按既定鍵合併並顯示未配對；R 可重算有效分母。源資料的識別碼、用途與採用權責須由人核，工具報差異不能改醫事資料，也不證明研究排除正確。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "臺灣薪資正式報告",
+      "links": [
+        {
+          "label": "勞動部詳細表 3｜正式報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部詳細表 3｜正式報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=32"
+        },
+        {
+          "label": "勞動部詳細表 15｜正式報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=142"
+        },
+        {
+          "label": "勞動部詳細表 18｜正式報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=165"
+        }
+      ]
+    },
+    {
+      "id": "clinical",
+      "title": "醫事資格和品質制度",
+      "links": [
+        {
+          "label": "醫事檢驗師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020090"
+        },
+        {
+          "label": "專技高考醫事人員考試規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=R0040044"
+        },
+        {
+          "label": "醫療機構設置標準",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020025"
+        },
+        {
+          "label": "TAF 醫學實驗室 ISO 15189 認證",
+          "href": "https://www.taftw.org.tw/applyCert/field/iso15189MedLab/"
+        },
+        {
+          "label": "臺大醫院檢驗醫學部專案醫檢師聘用樣本",
+          "href": "https://www.ntuh.gov.tw/ckfinder_file/ntuh/files/20251031%E6%AA%A2%E9%A9%97%E9%86%AB%E5%AD%B8%E9%83%A8_%E5%B0%88%E6%A1%88%E9%86%AB%E4%BA%8B%E8%BC%94%E5%8A%A9%E5%93%A1%28%E9%86%AB%E4%BA%8B%E6%AA%A2%E9%A9%97%E5%B8%AB%29%281%29.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "title": "食品公開規範、環境資料和雇主樣本",
+      "links": [
+        {
+          "label": "食品中微生物衛生標準",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=L0040142"
+        },
+        {
+          "label": "環境部河川水質季監測資料欄位",
+          "href": "https://data.moenv.gov.tw/dataset/detail/WQX_P_12"
+        },
+        {
+          "label": "中研院生物多樣性研究中心公開徵才",
+          "href": "https://biodiv.sinica.edu.tw/joinus-20260605103147"
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "title": "報表和統計工具",
+      "links": [
+        {
+          "label": "Microsoft Power Query 原廠文件",
+          "href": "https://learn.microsoft.com/zh-tw/power-query/power-query-what-is-power-query"
+        },
+        {
+          "label": "R 原廠手冊",
+          "href": "https://cran.r-project.org/doc/manuals/r-release/R-intro.html"
+        }
+      ]
+    }
+  ]
+}

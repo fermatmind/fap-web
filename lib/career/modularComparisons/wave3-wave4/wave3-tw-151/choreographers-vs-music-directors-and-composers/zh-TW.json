@@ -1,0 +1,574 @@
+{
+  "pairId": "choreographers-vs-music-directors-and-composers",
+  "locale": "zh-TW",
+  "title": "舞蹈編創與排練指導 vs 音樂總監與作曲家：舞者還有四拍，音樂哪個版本才會跟得到",
+  "shortTitle": "舞蹈編創與排練指導 vs 音樂總監與作曲家",
+  "description": "在臺灣劇場，同場演出的編舞與音樂交付有不同的拍數、版次和演出權。比較排練、薪資口徑和入行證據。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "第三版舞段需要八拍，音樂索引卻還留兩個版本。編創負責動作、走位和舞者如何收到提示；音樂總監或作曲家要交樂譜、樣帶、停止點或可執行的播放索引。想改隊形與動作，先看編創。想控制節奏、編制和聲音如何支援整段，先試做音樂交付。",
+    "roleA": {
+      "badgeTitle": "舞蹈編創與排練指導",
+      "riasecLabel": "何倫 ASE",
+      "aliases": "編舞者、排練指導、舞作創作者",
+      "keywords": "編舞、走位、舞者提示"
+    },
+    "roleB": {
+      "badgeTitle": "音樂總監與作曲家",
+      "riasecLabel": "何倫 AES",
+      "aliases": "作曲家、音樂總監、劇場音樂創作",
+      "keywords": "作曲、段落時間、聲音交付"
+    },
+    "interviewBoundaryTitle": "用交付辨認你想做的劇場工作",
+    "interviewBoundaryQuestions": [
+      "改一段舞，哪個人通知全體舞者與排練助理？",
+      "音樂職是否需帶合奏、交播放版、校譜或處理錄音？"
+    ],
+    "riasecBoundaryNote": "編創何倫前三是藝術、社會、企業；音樂總監與作曲家為藝術、企業、社會。興趣可用於選試做，專業仍由作品、合作責任及聘用條件核對。"
+  },
+  "topology": {
+    "title": "舞段與音樂各留一個可查的交付版本",
+    "summary": "編創和作曲可以同步改稿。一端需要知道舞者在第幾拍走到位置，另一端要知道檔案到哪裡出聲、哪裡停。只有先約定單位，才會聽懂彼此的回覆。",
+    "ariaLabel": "左舞蹈排練、右音樂交付，中間交換拍數、起止與版本。",
+    "leftZoneTitle": "編創把動作安排交給舞者",
+    "leftSteps": [
+      {
+        "title": "先決定段落目的",
+        "detail": "編舞可從同一動作組拆出進場、方向和停點。先寫起訖拍數，再用簡圖標出人從哪裡移動。"
+      },
+      {
+        "title": "排練時寫下分組",
+        "detail": "按舞者狀態排試走，再記哪些動作、間距和變形需要重做。現場受限，加入改版理由與適用空間。"
+      },
+      {
+        "title": "確認交件版",
+        "detail": "把走位圖、拍數及仍待修的段落交排練助理復核，再將會影響其他組的變化傳到舞監。"
+      }
+    ],
+    "centerZoneTitle": "交換已確認的舞段與聲音時間",
+    "upperBridge": {
+      "title": "編創交音樂",
+      "line1": "排練版、走位及舞者進出點",
+      "line2": "有變更就標哪一拍的條件不同"
+    },
+    "lowerBridge": {
+      "title": "音樂回到舞監",
+      "line1": "段落的檔名、時間與提示",
+      "line2": "列查證、可使用範圍及更新人"
+    },
+    "rightZoneTitle": "音樂把作品變成可執行的提示",
+    "rightSteps": [
+      {
+        "title": "釐清聲音所需功能",
+        "detail": "作曲要寫音樂結構或安排樣帶，音樂總監也可能同時負責曲目、樂手與排練解釋。"
+      },
+      {
+        "title": "用同一版去對提示",
+        "detail": "將樂譜、播放檔、起入時間與停止點寫成同一份索引。沒有時間或停止點就列待核。"
+      },
+      {
+        "title": "分交檔與准用",
+        "detail": "約定是否交分軌、譜與可用版，小型演出也要問場次、錄影或重演是否在授權內。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列比舞段與音樂如何交件",
+    "summary": "預設五列看成果、工具、工作分工、代價及權責。展開其餘 2 列看初篩與工作後續。",
+    "roleAColumn": "舞蹈編創與排練指導",
+    "roleBColumn": "音樂總監與作曲家",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合初篩與後續",
+    "rows": [
+      {
+        "id": "document",
+        "dimension": "交付重心",
+        "roleA": "交走位圖、動作段落及每一組舞者的排練記錄。舞段拆成可練的拍數與位置，即使另換排練助理，也看得懂哪幾拍要留給走位。遇改版時寫哪些動作仍可沿用。",
+        "roleB": "交樂譜、樣帶或演出播放檔及音樂提示索引。應具名版本、起入及停止點、適用段落和未決授權。若有樂手，另需協調編制、各聲部排練及現場取得的譜。",
+        "defaultVisible": true
+      },
+      {
+        "id": "team",
+        "dimension": "合作和工作場域",
+        "roleA": "可與舞團、跨領域劇團、場館與製作團隊合作。舞者排練和正式技術時間分開，亦可能跟燈光、舞監和音樂協調。先問組裡是否有排練助理接段落及紀錄。",
+        "roleB": "舞台配樂可和編創、音響、舞監及表演者合作。音樂會或跨媒介案也可有樂手、錄音與不同音樂交付。歌劇院節目能看出實例，同一人是否兼任由該案判定。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具與欄位",
+        "roleA": "數拍、排練錄影的時間標記、平面走位圖、排練日誌。分組、路徑、時間與版本可獨立核，攝錄、保存與交流也要先確認可見範圍。",
+        "roleB": "樂譜或製譜軟體、數位音訊工作站、曲目表及播放提示單。版本、檔名、時碼、樂手或演出端的取得條件都列出。紙上可以只交文字索引。",
+        "defaultVisible": true
+      },
+      {
+        "id": "trade",
+        "dimension": "時間與勸退點",
+        "roleA": "舞者、場地與服裝道具的時間不一致時，很難維持完整排練。調一個轉身可能改到隊形及段落時間，工作還需帶排練、回訊及等場。確認每次改稿和補排如何計。",
+        "roleB": "編曲、校譜、試聽、進場對時間與演出可能集中在短期。即使音樂已交，仍須等編創與主辦確認，另可能被要求修改檔案或重交聲部。先問是否含錄音、裝台或演出陪同。",
+        "defaultVisible": true
+      },
+      {
+        "id": "limit",
+        "dimension": "核准及使用界線",
+        "roleA": "編創能核舞者位置和段落版本，場館的時段與現場啟動另由授權角色處理。舞作的錄影與重演條件按權利人和契約，不把排練交件當所有利用的同意。",
+        "roleB": "作曲者或音樂總監可核作品版本或藝術適用性。對外發布或讓他人利用的地域、時間和方法要照權利及契約，由負責人核，節目前還要跟舞監或音響確認啟動。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "初篩和可帶作品",
+        "roleA": "舞團委託可看作品及排練經歷。臺藝表演廳檔期申請需備活動企劃等資料，這屬場館行政；舞蹈系專案師資才依該職缺的學歷與審定。",
+        "roleB": "音樂創作委託可帶樂譜、試聽及交付經驗。臺藝表演廳列活動企劃、使用時段暨設備及檔期審查資料；教職另核陽明交大樣本所列博士或同等學歷。",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "交付後還有哪些工作",
+        "roleA": "作品可能為不同舞者或場地重排，本來動作節奏、空間與舞者分工甚至要更新。面談問是否可主責重演改版，停演或臨時換人是否另列工作。",
+        "roleB": "曲目可能因重排、縮長、換樂手或換製作再交新版。要看是否持續負責版本備援、舊資料保存以及後續聽審。對照最初的使用約定，核出下一次工作要交什麼。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "排練還有四拍，檔案列表卻有新舊兩版",
+    "summary": "情境模擬。下次排練要確定第三版舞段能從入口走到終點，聲音資料要先對到同一版。",
+    "triggerLabel": "第三版排練桌面：",
+    "triggerBody": "A 的進場四拍，移到定點四拍。B 的 M2 為舊版，M3 為第三版，12 秒入場、16 秒停。",
+    "triggerCaveat": "本題只核紙面文件，未核進場排練或正式播出。舞監核交件，排練承辦記錄。",
+    "rows": [
+      {
+        "stage": "編創核動作銜接",
+        "roleLabel": "舞蹈編創與排練指導",
+        "tone": "roleA",
+        "verifiedFacts": "進場四拍，走位四拍，總計八拍。",
+        "openGaps": "終點空間是否足夠尚未驗。",
+        "actionAndApproval": "保留第八拍結束，請排練負責人實地確認空間。"
+      },
+      {
+        "stage": "音樂核檔案版次",
+        "roleLabel": "音樂總監與作曲家",
+        "tone": "roleB",
+        "verifiedFacts": "M3 版本相符，12 秒至 16 秒。",
+        "openGaps": "正式播出使用待確認，M2 不用於本次。",
+        "actionAndApproval": "音樂端交第三版提示索引，留待權利窗口確認使用。"
+      },
+      {
+        "stage": "兩份文件交給舞監",
+        "roleLabel": "舞蹈編創與排練指導",
+        "tone": "roleA",
+        "verifiedFacts": "第三版案面可分別查動作和播音。",
+        "openGaps": "排練及正式播放都未核。",
+        "actionAndApproval": "舞監先核交件，排練承辦記錄；下一次到場前仍需覆核。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "同版動作、提示與核准要各能回查",
+    "recoveryAcceptanceCriteria": "舞監可說出八拍分在哪兩段、哪個檔案可放入索引、以及哪些證據還沒到。合在一張紙時保留每組的核准界線。",
+    "defenseLayerNote": "拍數和秒數各有用途。這個案例沒有拍速，先別把八拍換成四秒或要求兩端自動同步。"
+  },
+  "payAndCerts": {
+    "title": "在臺灣，先看受僱、排練和授權怎麼計",
+    "summary": "劇團或機構受僱和製作委託有不同的成本。曲目、舞段、場次、預演，以及錄音或錄影再利用都應看書面約定。",
+    "salaryHeading": "表演藝術寬群是背景，沒有兩職的單列",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本表 3，表演藝術人員（含演員、配音員）在 114 年 7 月底在職的全時受僱員工中，7 月平均經常性薪資為新臺幣 36,739 元。表 19 藝術、娛樂及休閒服務業中，同一表演藝術職類的 7 月平均經常性薪資是 36,512 元。兩列都是寬群，編舞、作曲與音樂總監均未分列，無法用差額估兩職。全國樣本排除金門、連江、公共行政業，且不含未領薪雇主、自營作業者、無酬家屬工作者、部分工時及個人接案等。另排除國防部各軍事機關的工廠、免工商登記的福利社與學校實習場所等。\n\n兩職均可遇團體受僱或按案、場次計費。編創應列創作、排練、改版、加場及差旅。音樂依曲目、分鐘、版本、樂手及錄音另看工作範圍，區分製作費、報酬與重演或錄影使用。獎金、版稅或後續分帳若非已承諾給付，列浮動。保留付款時點和哪些空檔要待命。\n\n同地、同規模及同契約，先比可保證的報酬與排練、交稿和修訂工時，再問多演、場勘與交通。官方 113 年全年薪資所得使用全年均在職全時受僱員工，與 114 年 7 月底在職群不同。不要把一場收入或七月平均乘成同一種年所得。",
+    "certs": [
+      {
+        "name": "場館檔期申請與作品交接",
+        "officialScope": "臺藝表演廳場地租借列檔期審查申請書、使用時段暨設備申請表及活動企劃書。",
+        "workplaceBoundary": "上述文件適用該場館申請。受僱編創及音樂職仍依各聘用或委託條件。",
+        "verificationTips": "問誰備活動企劃、時段設備、演出版本及待核資料。",
+        "officialLinks": [
+          {
+            "label": "臺藝表演廳場地租借",
+            "href": "https://artcenter.ntua.edu.tw/rental",
+            "note": "檔期申請流程及三份文件。"
+          }
+        ]
+      },
+      {
+        "name": "學校聘任另看教師資格",
+        "officialScope": "台南應用科技大學舞蹈系曾徵編制外講師以上師資；陽明交通大學電子音樂等專任師資樣本有博士或同等學歷路徑。",
+        "workplaceBoundary": "這些是教師職，同藝術委託或音樂指導合作不同。任教需求與藝術作品評選應分開了解。",
+        "verificationTips": "若想兼課，先查任用級別、學歷、作品及教學經驗。",
+        "officialLinks": [
+          {
+            "label": "台南應用科技大學舞蹈系專案教師",
+            "href": "https://www.nstc.gov.tw/folksonomy/detail/b8ebbed6-e24f-431a-b7ef-dbdcb582cc90?l=ch",
+            "note": "特定職缺師資。"
+          },
+          {
+            "label": "陽明交通大學音樂所公告",
+            "href": "https://imu.nycu.edu.tw/anno.php?id=4376",
+            "note": "聘用條件。"
+          }
+        ]
+      },
+      {
+        "name": "委託作品與著作利用",
+        "officialScope": "《著作權法》對受僱及出資聘請完成的著作有不同規範，授權的地域、時間、內容或利用方法按約定。",
+        "workplaceBoundary": "在案的是交檔、演出、錄影公開或另期重演，要分開核權利與許可。",
+        "verificationTips": "找契約與原權利人確認用途、期間與改作。",
+        "officialLinks": [
+          {
+            "label": "著作權法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017",
+            "note": "受僱、出資與授權，見第11、12、37條。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談帶這三題去看書面合作",
+    "interviewChecklistQuestions": [
+      {
+        "label": "費用",
+        "question": "排練超時、加場、另次錄音、臨時取消如何給付？"
+      },
+      {
+        "label": "範圍",
+        "question": "交的舞段、曲目與存檔各能在何地何時使用？"
+      },
+      {
+        "label": "核可",
+        "question": "改版本、進場、試播由誰核，何時算已交付？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週交可讀的舞段或音樂索引",
+    "summary": "根據臺灣公開場館材料，自訂拍數、秒數和代號。全程用紙面圖與索引，無須買票、進場或下載作品。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "舞蹈編創與排練指導",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "看歌劇院新人新視野的編舞、排練及舞者欄，替自訂四人舞寫角色表、八拍進場與集合點。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "看歌劇院場地管理文件的排練場及技術會議說明，畫紙上起點、終點與避開區，注明等誰覆核。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀臺藝表演廳場地租借的檔期申請流程，借活動企劃與使用時段暨設備表的分工。以自訂舞段填段落、分組、需要的時段與一筆待確認空間，不用下載表單。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "再借新人新視野的創作和技術分立欄位，交走位、拍數、舞監核可及備用方案，請同學查能否從紙上照排。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "音樂總監與作曲家",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀歌劇院《流逝的粒子》署名中的音樂設計、舞台監督與執行製作。用自訂音樂片段排一張交件表，分列三個角色各收哪份資料。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀歌劇院音樂劇讀劇頁的作曲及製作角色，安排自訂樣帶代號、起入秒數及停點。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀臺藝表演廳場地租借的使用時段暨設備申請表及活動企劃說明。以自訂片段寫用聲時段、假定設備及版本，把聲音索引放在自己的企劃附件。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "讀著作權法授權利用段，為自訂索引另外列演出、錄影、重用是否在約定內，交一頁兩版差異。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "先選你願意管到最後一輪的成果",
+    "summary": "能交哪一份文件，以及能不能接受排練時段，分開看。面談時問最近一次變更誰主責，改版要付多少工時。",
+    "skillsHeading": "可帶去證明的工作",
+    "skillsOptions": [
+      {
+        "id": "map",
+        "track": "roleA",
+        "label": "能讓下一位舞者看懂走位",
+        "summary": "知道如何標起點、終點、拍數及改版責任。",
+        "interviewQuestions": [
+          "當舞者缺席時，誰可另排？"
+        ]
+      },
+      {
+        "id": "pause",
+        "track": "roleA",
+        "label": "會保留尚待確認的場地條件",
+        "summary": "紙上時間和實際安全需分開驗證，先保留異動。",
+        "interviewQuestions": [
+          "哪次試排要場館或舞監在？"
+        ]
+      },
+      {
+        "id": "audio",
+        "track": "roleB",
+        "label": "能交一份可查的聲音索引",
+        "summary": "每個版本跟曲目、起入和停點有明確對照。",
+        "interviewQuestions": [
+          "舞監和音響各需要什麼格式？"
+        ]
+      },
+      {
+        "id": "rights",
+        "track": "roleB",
+        "label": "能整理哪些使用須另外核可",
+        "summary": "交件不混同外發，分清重演、錄音及公開傳輸。",
+        "interviewQuestions": [
+          "主辦方或權利人誰核？"
+        ]
+      }
+    ],
+    "conditionsHeading": "這些工作代價你能負擔嗎",
+    "conditionsOptions": [
+      {
+        "id": "rehearsal",
+        "track": "roleA",
+        "label": "願意配合舞者合排的時段",
+        "summary": "可能跨晚上和週末，身體負荷及等候要算進工作。",
+        "interviewQuestions": [
+          "加排如何核工時和臨時換人？"
+        ]
+      },
+      {
+        "id": "revision",
+        "track": "roleB",
+        "label": "願意陪伴幾輪音樂改稿",
+        "summary": "音樂改版後還要重核起點及譜；聲音使用範圍也可能延後。",
+        "interviewQuestions": [
+          "通常哪一類修改按輪或另計？"
+        ]
+      },
+      {
+        "id": "credit",
+        "track": "roleB",
+        "label": "在意錄音及署名的權利",
+        "summary": "演出後仍可能重演或流通，確認哪些用途已寫入契約。",
+        "interviewQuestions": [
+          "如果要再利用，誰找原權利人？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請用一則公開節目證明藝術、播放與演出核決怎麼交接。"
+    ],
+    "crossTrackNote": "音樂、舞蹈與導演有時由同一人兼做。確認你在不同工作裡何時可做主責、何時仍須等技術或權利確認。",
+    "offlinePrintHint": "圈你最能展示的一份交付，另記工作量及等待時段。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：找得到第八拍，也找得到第三版聲音",
+    "summary": "在離線卡任選一軌，先寫資料及晚一步才可執行的原因。完成再展開樣答。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可直接讀的劇場資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "臺藝表演廳場地租借",
+        "href": "https://artcenter.ntua.edu.tw/rental",
+        "note": "可參考檔期、時段設備和活動企劃。題目可離線。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "第三版排練交件。舞段進場四拍，移到定點再四拍，終點空間尚未確認，排練負責人待查。音樂名單 M2 是第二版，M3 是第三版，M3 從 12 秒進、16 秒停。正式播出使用仍待權利窗口確認。拍速沒有給，兩組時間不能相互換算。舞監核交件，排練承辦依核可記錄。未核進場排練或正式播出。",
+    "taskA": {
+      "title": "A 軌｜交舞者走位與拍數",
+      "instruction": "算總拍數，保留兩段和未確認的地方，寫誰接手及核可。"
+    },
+    "taskB": {
+      "title": "B 軌｜交同版音樂提示",
+      "instruction": "選對檔案、起止和總秒數，保留舊版與使用待核，寫交接。"
+    },
+    "rubricTitle": "四格可由下一手核對",
+    "rubricHeading": "共用兩項及所選軌兩項",
+    "rubricPassRule": "共用兩項加本軌兩項。版本與正式啟動都須列明。",
+    "rubricItems": [
+      "共用：第三版交件，未核進場排練或正式播出。",
+      "共用：舞監核交件，排練承辦依核可記錄。",
+      "A軌：四拍進場加四拍走到定點，共八拍。",
+      "A軌：終點空間未知，由排練負責人確認。",
+      "B軌：只列 M3，12 秒進、16 秒停，長四秒。",
+      "B軌：M2 舊版保留而不用，權利窗口未確認正式播出。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "第三版走位分兩段，進場四拍，到定點再四拍，合計八拍，交件表留第八拍為定點。紙上未確認終點空間，請排練負責人回查，不以音樂秒數代替拍數。先由舞監核本次交件，再由排練承辦依核可記錄。進場排練與正式播出都仍未獲核准。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "第三版提示單選 M3，十二秒進、十六秒停，段落共四秒。保留 M2 為第二版紀錄，本次不列使用，索引註明。正式播出仍待權利窗口確認，題面也沒有拍速可核舞段同步。舞監先核本次交件，排練承辦依核可記錄。進場排練及正式播出皆未核准。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "從實作找舞台興趣",
+        "description": "比較編動作、排練、配曲和安排樂手的興趣。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "整理你想承擔的工作節奏",
+        "description": "問自己能承擔晚班、現場改版或長時間製譜。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "找另一組劇場工作",
+        "description": "可比技術端、製作端或教學。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留下兩個面談問題",
+        "description": "寫你會交的表，以及最需問明的場次與權利。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "舞蹈編創與排練指導職業檔案",
+        "href": "/zh-TW/career/jobs/choreographers"
+      },
+      {
+        "label": "音樂總監與作曲家職業檔案",
+        "href": "/zh-TW/career/jobs/music-directors-and-composers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "編舞和作曲在同一場演出，工作怎麼分？",
+      "answer": "編舞設動作、走位及排練條件，音樂工作要交曲目或作品、播放提示和相同版本。有人兼任，也要逐份確認哪件由誰簽。"
+    },
+    {
+      "id": "pay",
+      "question": "本薪、場次及費用怎麼比，何時有加價依據？",
+      "answer": "先拆固定月薪或場次、排練、改稿、錄音與授權費。編創能主責重排、音樂能交可執行的索引與樂手，或承擔著作利用，都是議價責任。面談請看最近一次交件，問能不能決定走位或曲目、否則是否只代轉排練與檔名。以同城同規模的保底總額及排練、差旅和修訂有效工時比，浮動另列。"
+    },
+    {
+      "id": "scope",
+      "question": "現場試排可用舊版樣帶嗎？",
+      "answer": "先問使用哪一版及是否在權限內。不屬本次交件的舊版仍可作紀錄。若新舊的提示或停止點不同，要安排舞監及音樂端用同版確認。"
+    },
+    {
+      "id": "hiring",
+      "question": "一定要舞蹈或音樂相關博士嗎？",
+      "answer": "教師聘任有機構與級別條件，演出案以作品與責任分工談合作。依場館申請、舞團委託或學校聘用各自確認，請勿用一張招聘公告套整個職業。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能代替哪些交接？",
+      "answer": "可協助草擬節拍名稱、表格、版次及限制清單。舞者站位、工具畫的停點是否符合實聽、作品能否在當次使用與誰核可，還要由專業與權責者確認。"
+    },
+    {
+      "id": "rights",
+      "question": "接了案，可以以後拿同一段曲子做宣傳嗎？",
+      "answer": "先重新查允許用途、時地、公開方式與授權範圍。交件或現場播放不會自動一併涵蓋剪成宣傳。看原權利及契約約定。"
+    },
+    {
+      "id": "begin",
+      "question": "沒有排練室，第一份作品從哪裡開始？",
+      "answer": "用自訂短舞段的走位紙加八拍記錄，或為同一段畫音樂入出及版本索引。請同學找一個缺口和要覆核的角色。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "duties",
+      "title": "場館節目及工作實例",
+      "links": [
+        {
+          "label": "臺中國家歌劇院16th新人新視野",
+          "href": "https://www.npac-ntt.org/program/events/c-LaBg6SmvHTw",
+          "note": "《流逝的粒子》分列音樂設計、舞台監督及執行製作。"
+        },
+        {
+          "label": "臺中國家歌劇院音樂劇讀劇",
+          "href": "https://www.npac-ntt.org/program/events/c-ptZQdsCfLUA",
+          "note": "作曲與製作工作例。"
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "公開行政與作品材料",
+      "links": [
+        {
+          "label": "臺藝表演廳場地租借",
+          "href": "https://artcenter.ntua.edu.tw/rental",
+          "note": "檔期申請書、時段暨設備申請表及活動企劃書。"
+        },
+        {
+          "label": "臺中國家歌劇院場地管理要點",
+          "href": "https://www.npac-ntt.org/dispUploadBox/PJ-/Ckeditor/20221213094024304.pdf#page=8",
+          "note": "技術會議、排練空間。"
+        },
+        {
+          "label": "陽明交通大學音樂所教師職",
+          "href": "https://imu.nycu.edu.tw/anno.php?id=4376",
+          "note": "專任聘任，不用來推作品委託門檻。"
+        },
+        {
+          "label": "台南應用科技大學舞蹈系徵聘",
+          "href": "https://www.nstc.gov.tw/folksonomy/detail/b8ebbed6-e24f-431a-b7ef-dbdcb582cc90?l=ch",
+          "note": "教師職。"
+        }
+      ]
+    },
+    {
+      "id": "stat",
+      "title": "薪資及權利",
+      "links": [
+        {
+          "label": "勞動部114年薪資調查",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "表3及表19。"
+        },
+        {
+          "label": "著作權法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017",
+          "note": "第11、12、37條。"
+        }
+      ]
+    }
+  ]
+}

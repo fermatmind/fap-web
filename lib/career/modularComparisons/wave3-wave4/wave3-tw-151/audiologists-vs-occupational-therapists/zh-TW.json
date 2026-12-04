@@ -1,0 +1,574 @@
+{
+  "pairId": "audiologists-vs-occupational-therapists",
+  "locale": "zh-TW",
+  "title": "聽力師 vs 職能治療師：你想釐清聽覺，還是讓日常活動做得起來？",
+  "description": "比較臺灣聽力師和職能治療師的評估、工具、工作負荷、國考與薪酬，並用同一個出院準備情境試寫兩種轉介便條。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "出院前，家屬回報長輩聽完口頭出院說明後請人重複，穿外套時也需要協助拉拉鍊。聽力師要釐清聲音怎麼被聽到、在什麼條件下有困難；職能治療師要找出是哪一步、哪個環境或哪種功能限制了穿衣。喜歡讀聽力圖、核對量測條件和聽覺輔具，先看聽力師。喜歡拆解人的動作、物品和環境，再追會不會用到生活裡，可看職能治療師。",
+    "roleA": {
+      "badgeTitle": "聽力師",
+      "riasecLabel": "何倫 ISR",
+      "aliases": "聽力師、耳鼻喉部聽力師、聽力室聽力師；注意徵才寫的是醫事資格或助聽器門市。",
+      "keywords": "純音聽力檢查、聽力圖、鼓室圖、聽覺輔具、聽覺復健"
+    },
+    "roleB": {
+      "badgeTitle": "職能治療師",
+      "riasecLabel": "何倫 SIR",
+      "aliases": "職能治療師、復健科職能治療師；可再加成人生理、兒童復健、職災職能復健。",
+      "keywords": "活動分析、日常生活活動、感覺統合、副木、生活輔具"
+    },
+    "interviewBoundaryTitle": "面試用一件成果確認日常",
+    "interviewBoundaryQuestions": [
+      "聽力室：新人會接到哪些測試與族群？從核對照會、確認資料品質到留存紀錄，誰複核？",
+      "治療端：每次治療是跟著既定訓練，還是要從活動表現設定目標？哪一種紀錄顯示日常功能有變化？"
+    ],
+    "riasecBoundaryNote": "兩職都可能吸引重視助人與研究的人。何倫碼描述所偏好的活動，不能推論視聽能力、同理能力、能力認證或是否會被錄取。"
+  },
+  "topology": {
+    "title": "同一個出院問題，分成兩份能追蹤的資料",
+    "summary": "聽覺線要留下當事人聽到什麼、量測條件和資料限制；生活線要留下做哪件事、在哪一步需要幫忙。同時有困難時，照護團隊先核兩端資料再安排後續，不從家屬的一句描述直接下結論。",
+    "ariaLabel": "聽力師在照會下評估聽覺；職能治療師評估活動、環境與後續功能需要。",
+    "leftZoneTitle": "聽力師｜把聽覺狀況寫清",
+    "leftSteps": [
+      {
+        "title": "對照照會",
+        "detail": "釐清目前是在問聽覺檢查、輔具使用或追蹤，核已有的來源及限制。"
+      },
+      {
+        "title": "整理聽力資料",
+        "detail": "依實際委託選擇工作材料，留下檢查情境、品質和需補的資料。"
+      },
+      {
+        "title": "回到團隊",
+        "detail": "以本人所做的紀錄說明可支持的範圍，供醫師及團隊依分工使用。"
+      }
+    ],
+    "centerZoneTitle": "出院準備資料",
+    "upperBridge": {
+      "title": "補聽覺線索",
+      "line1": "保留口頭提醒的場景、資料來源和未確認點。",
+      "line2": "由醫師及受指派的聽力師接手。"
+    },
+    "lowerBridge": {
+      "title": "補活動線索",
+      "line1": "保留穿衣卡關的動作和已有協助。",
+      "line2": "由職能治療師回看生活情境。"
+    },
+    "rightZoneTitle": "職能治療師｜把生活活動拆開看",
+    "rightSteps": [
+      {
+        "title": "了解希望做回的事",
+        "detail": "核個案與家屬在意的日常活動、既有協助和居家環境。"
+      },
+      {
+        "title": "辨認活動與環境限制",
+        "detail": "整理卡住的步驟和當下情境，再按法定依據及工作分工評估。"
+      },
+      {
+        "title": "交目標與追蹤依據",
+        "detail": "用可觀察的活動表現描述起點、介入反應及需回報的問題。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "測出聽覺資料，或把評估落到活動",
+    "summary": "耳鼻喉部與復健部都可能在同一所醫院。工作台、交付紀錄和治療節奏並不一樣；也要把小兒、成人、社區或職災去向分開看。",
+    "roleAColumn": "聽力師",
+    "roleBColumn": "職能治療師",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "主要交付",
+        "roleA": "聽覺、前庭或聽覺輔具的評估紀錄。報告要能查到測試類別、條件、結果、簽名與日期。門診可能回到醫師照會問題，助聽輔具工作另有使用追蹤。",
+        "roleB": "職能評估、活動分析、治療目標、療程與功能追蹤。出院準備可交活動及環境建議；兒童或職災職務則依場景關心活動參與或工作能力。",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "雇主與服務場景",
+        "roleA": "醫院耳鼻喉部、聽力室、依法設立的聽力所或認可機構。成人純音、幼兒客觀檢查和人工耳蝸術前後評量要看單位能力及實際分工。",
+        "roleB": "醫院復健部、職能治療所及認可機構；雇主樣本另有兒童與成人生理復健、職災職能復健。涉及到宅或跨點時，核何種方案及支持。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具與材料",
+        "roleA": "純音聽力檢查、聽力圖、鼓室圖、隔音室與聽力計；也可見耳聲傳射或語音聽力檢查。資料要看測試對象、欄位及來源，不能拿語音欄替另一種測試。",
+        "roleB": "日常生活活動評估、治療紀錄、生活情境及輔具；副木、功能性輔具或感覺統合材料依專業分工。用活動分析把動作、人與環境分開理解再合回目標。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "在安靜的檢查環境維持測試品質，還要與對聆聽或配戴感受不確定的受檢者及家屬溝通。若不喜歡重複核量測條件，先問每班檢查類型與跨科追蹤比例。",
+        "roleB": "站走、反覆示範與備物可能和長時間記錄並存。治療目標要持續與個案、家屬或團隊協商。若對身體協助、感官刺激或兒童場域負荷敏感，先看實際排案。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "職責與簽審",
+        "roleA": "法定聽力師業務須經醫師診斷，依照會或醫囑執行。聽力師親自製作紀錄、署名及註明日期，臨床團隊依分工整合後續醫療決定。",
+        "roleB": "疾病治療情境依醫師開具診斷、照會或醫囑。職能治療師做本職評估及紀錄；生活功能資訊可回到出院團隊，不能從一條片段紀錄決定去向。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "學歷與轉職門檻",
+        "roleA": "符合聽力學主修、合格實習及畢業等報考資格，考試及格領證後仍要執業登記。轉職先查是否能拿到相關主修與實習證明。",
+        "roleB": "核職能治療相關科系及實習，考試及格、領職能治療師證書後做執業登記。聽力師的訓練及證書可提供先前經驗，兩個類科仍各自取得資格。",
+        "defaultVisible": false
+      },
+      {
+        "id": "pace",
+        "dimension": "工作節奏與案源",
+        "roleA": "醫院的成人、兒童及輔具服務可依檢查類型排時段。聲音反應品質不足時，要區分可記、待複核與其他團隊資訊，個別院所另有短期職或正常班。",
+        "roleB": "復健療程重複回診時要比較同一活動進展；出院準備重場景、職災職能復健另重工作需求。場次、紀錄和家屬合作會改變每週排程。",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "專長與下一步",
+        "roleA": "可比較兒童聽力、成人門診、聽覺輔具或聽覺復健。問現有職缺能否接觸完整報告與追蹤，而非只票務或整理資料。",
+        "roleB": "可比較成人神經與骨科、兒童、生活輔具或職災方向。各處常用材料和個案不同，先問新人有無督導與可跟完整療程。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "模擬出院準備｜聽不清楚和穿不順，怎麼分流？",
+    "summary": "出院準備訪談收到兩條家屬資訊。早上口頭說明返家安排後，當事人請重複；稍晚穿外套時需要家人協助拉鍊。團隊正在查正式轉介與資料，接手人不能用這兩條描述判定原因。",
+    "triggerLabel": "收到兩段描述：",
+    "triggerBody": "口頭提醒和穿衣協助各記了時間、說話者。尚未查看正式聽力圖，穿衣紀錄也沒說介入前原本能做到哪一步。",
+    "triggerCaveat": "情境只用於理解工作。醫師評估相應照會或醫囑，兩位專業人員按資格與分工處理；個案的出院與治療安排由團隊依實際情況決定。",
+    "rows": [
+      {
+        "stage": "核聽覺背景",
+        "roleLabel": "聽力師",
+        "tone": "roleA",
+        "verifiedFacts": "有家屬轉述口頭說明需重複，知道時間和情境來源。",
+        "openGaps": "未查到正式聽力圖，不能把「再說一次」填為閾值或判定聽覺缺損。",
+        "actionAndApproval": "等團隊核實醫師診斷及照會或醫囑。由受指派聽力師核既有資料，需補的部分留記錄，向團隊回覆已確認及待評估內容。"
+      },
+      {
+        "stage": "核穿衣活動",
+        "roleLabel": "職能治療師",
+        "tone": "roleB",
+        "verifiedFacts": "家屬描述拉鍊需要幫忙，這是一段活動步驟及旁人協助。",
+        "openGaps": "還不知道當事人在其他穿衣步驟的完成情況、原來的能力及居家環境。",
+        "actionAndApproval": "醫師依此疾病照護情境安排照會或醫囑。職能治療師補活動背景及限制，安排職責範圍內的評估並留下追蹤依據。"
+      },
+      {
+        "stage": "確認兩筆資料去向",
+        "roleLabel": "出院準備團隊",
+        "tone": "roleB",
+        "verifiedFacts": "聽覺與生活活動各有對應專業及紀錄來源。",
+        "openGaps": "待正式評估的資料、其他出院條件與回報時點仍有缺口。",
+        "actionAndApproval": "團隊回查兩份專業紀錄、仍缺的資訊和下一手。補件完成後再整合出院安排，不用其中一軌代填另一軌。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "會議可以核對的交接條件",
+    "recoveryAcceptanceCriteria": "兩條轉介線各能說清已知、待查及接手人。發現缺聽力圖或缺穿衣步驟紀錄時，口頭轉述仍標來源與時間，暫不補成正式判讀。出院會議能找到正式版本和回報者。",
+    "defenseLayerNote": "醫師診斷、專業評估和家屬觀察應各有出處。個案資料只在機構允許的管道處理，課堂與作品練習可各用合成紙面材料。"
+  },
+  "payAndCerts": {
+    "title": "薪資與國考｜合組統計看不到聽力師單列",
+    "summary": "同一產業的調查能給背景。比較實際招聘時，還要拆開聘期、職等、治療安排和績效起算。",
+    "salaryHeading": "從兩張勞動部表讀到的範圍",
+    "salaryBody": "勞動部 114 年全體表，「聽力及語言治療師」114 年 7 月經常性薪資為新臺幣 50,814 元、113 年全年薪資所得為 69.7 萬元，「職能治療師」為 47,733 元及 65.7 萬元。醫療保健及社會工作服務業表，兩個職類依序為 50,760 元及 69.6 萬元、47,733 元及 65.7 萬元。兩表同欄的期間及單位一致，月薪只對應 114 年 7 月底在職全時受僱者，年薪只對應 113 年全年均在職全時受僱者。政府機關、小學以上各級公私立學校、兼職和自營等不在調查範圍，學校聘用、兼差或自營機構的收入要另外看。聽力這一列是合組，職能則有職類列，不能相減作同城兩職薪差。\n\n醫院受僱可先看本薪、試用或考核後的調整，再看績效與留任是否有起算日。已核聽力職有月薪外另列績效的案例，職能也有績效從特定月份開始的案例。短期替代、正式編制與自營治療所的所得有不同風險及成本，不能混為年收入。\n\n比較同城同級的書面條件，把保證月薪、固定給付及保證次數換算到相同聘期，再單列有條件的考核、出勤及績效。把衛教與紀錄、器材準備、晚診或跨點交通放進同一套工時算法，自營者另算空檔、租金和持續訓練。",
+    "certs": [
+      {
+        "name": "聽力師證書與執業執照",
+        "officialScope": "須符合聽力學主修、實習與畢業等報考條件；考試及格後領聽力師證書，另向所在地辦執業登記、領執業執照，加入當地公會。",
+        "workplaceBoundary": "聽力師的法定業務依醫師診斷、照會或醫囑，執業時由聽力師親自作成紀錄；設立聽力所另須開業核准及合格負責聽力師。",
+        "verificationTips": "先查考試規則的主修及實習證明；任用時核執業地點、醫師照會方式和簽章分工。",
+        "officialLinks": [
+          {
+            "label": "聽力師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020149"
+          },
+          {
+            "label": "考試院聽力師考試規則",
+            "href": "https://law.exam.gov.tw/LawContent.aspx?id=FL050505"
+          }
+        ]
+      },
+      {
+        "name": "職能治療師證書與執業執照",
+        "officialScope": "符合相關科系畢業及實習資格後應考，及格後取得職能治療師證書。執登、執業執照及所在地公會另辦。",
+        "workplaceBoundary": "疾病治療依醫師開具的診斷、照會或醫囑；非以疾病治療為目的者有例外，但仍有資格、執登及業務範圍。",
+        "verificationTips": "先問學校能否出具報考證明，再問雇主實際工作場域、職務及訓練分工。",
+        "officialLinks": [
+          {
+            "label": "職能治療師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020039"
+          },
+          {
+            "label": "教育部職能治療師證照目錄",
+            "href": "https://me.moe.edu.tw/license/view.php?cid=111&frm=1&lid=18"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "聘書上先找三條資訊",
+    "interviewChecklistQuestions": [
+      {
+        "label": "保證給付",
+        "question": "基本薪和固定津貼各保證發多久？試用或短聘到期如何計？"
+      },
+      {
+        "label": "浮動給付",
+        "question": "哪一種服務或考核會影響績效？起算及發放何時？"
+      },
+      {
+        "label": "實務工時",
+        "question": "備物、記錄、輔具追蹤、家庭溝通或移動怎樣納入排程？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把想學的技能與願意承擔的條件分欄",
+    "summary": "技能欄看成果能否出示，條件欄看一週能否持續。各挑一條去了解課程、受訓或徵才。",
+    "skillsHeading": "技能｜我想做出什麼",
+    "skillsOptions": [
+      {
+        "id": "hearing-source",
+        "track": "roleA",
+        "label": "找得到檢查資料的來源",
+        "summary": "分清純音、語音或其他資料，每一筆結果能回找情境和原紀錄。",
+        "interviewQuestions": [
+          "遇到檢查反應不一致，新人怎麼查資料與求助？"
+        ]
+      },
+      {
+        "id": "hearing-feedback",
+        "track": "roleA",
+        "label": "清楚說明證據的界線",
+        "summary": "分開受檢者描述和專業紀錄，向團隊回覆哪件事還要補。",
+        "interviewQuestions": [
+          "哪一類聽力報告允許新人先整理，由哪個角色複核？"
+        ]
+      },
+      {
+        "id": "activities",
+        "track": "roleB",
+        "label": "把卡關的活動拆成步驟",
+        "summary": "把動作、環境和他人協助分開描述，同一件事能在不同時點追蹤。",
+        "interviewQuestions": [
+          "例行治療時，怎麼記下個案目標和實際完成程度？"
+        ]
+      },
+      {
+        "id": "environment",
+        "track": "roleB",
+        "label": "能把輔具與真實情境連起來",
+        "summary": "先了解生活需要，再談設備與環境的評估資料。",
+        "interviewQuestions": [
+          "遇到出院返家時，治療師可用什麼材料了解原生活環境？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜我願意交換的時間和體力",
+    "conditionsOptions": [
+      {
+        "id": "testing-room",
+        "track": "roleA",
+        "label": "能在檢查室維持專注",
+        "summary": "一天多次核對條件、寫聽覺資料，也要配合不同年齡的溝通。",
+        "interviewQuestions": [
+          "一天的測試安排如何切換？有急件或臨時轉介如何調度？"
+        ]
+      },
+      {
+        "id": "family",
+        "track": "roleA",
+        "label": "能處理重複說明與期待",
+        "summary": "一對一解釋資料限制、下一步和家屬期待會占工作時間。",
+        "interviewQuestions": [
+          "門診或輔具追蹤遇到不同意見時，有誰一起回覆？"
+        ]
+      },
+      {
+        "id": "physical",
+        "track": "roleB",
+        "label": "可接受活動示範與準備",
+        "summary": "場次之間要準備不同活動、收整設備及寫紀錄。",
+        "interviewQuestions": [
+          "需要多少站走、移位協助或跨診間準備？"
+        ]
+      },
+      {
+        "id": "follow-up",
+        "track": "roleB",
+        "label": "願意追逐步變化",
+        "summary": "療程和家屬合作可能需好幾次觀察，重點是保持紀錄與目標可複核。",
+        "interviewQuestions": [
+          "治療紀錄與家屬說明各留多少工時？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "我有機會先觀摩哪件完整成果？",
+      "當資料與現場不一致，由哪一位同仁複核？"
+    ],
+    "crossTrackNote": "若兩職都吸引你，先問一處聽力門診及一處職能治療機構。看每個單位新人的第一件正式交付，再對照教育與實習。",
+    "offlinePrintHint": "在每欄圈出一項，用同一個問題比較兩個實際職缺。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜把兩筆描述送到正確的專業",
+    "summary": "任選一軌讀紙面卡，寫三句給出院團隊。取臺大公開聽力門診材料和職能治療出院準備材料的欄位概念。案例資料是情境設定，只做書面交接，沒有施測、評分或建議治療。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "臺大醫院｜聽力檢查說明，第 1 頁",
+        "href": "https://www.ntuh.gov.tw/ckfinder_file/OPD/files/DOCEMENT/inst065.pdf#page=1"
+      },
+      {
+        "label": "臺大醫院｜職能治療出院準備",
+        "href": "https://www.ntuh.gov.tw/PMR-OT/Fpage.action?fid=3879"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "官方材料摘要。聽力門診有純音、語音與鼓室圖等檢查；居家準備的職能治療看生活習慣、環境和活動。\n\n情境紀錄甲：早上九點，家屬報告長輩聽口頭返家說明時請重複，手邊找不到正式聽力圖。乙：下午兩點，家屬報告長輩穿外套需要幫忙拉拉鍊，其餘步驟與過往表現未記。兩筆都是家屬回報。\n\n情境權責：出院團隊請醫師確認照會，聽力師或職能治療師各按職責核資料。現在尚未取得正式結果。",
+    "taskA": {
+      "title": "聽力軌｜寫聆聽轉介便條",
+      "instruction": "第一句對讀兩條紀錄及來源，第二句指出聽覺端欠哪一份資料，第三句寫由誰確認照會、由誰核資料及暫不下什麼結論。"
+    },
+    "taskB": {
+      "title": "職能軌｜寫活動轉介便條",
+      "instruction": "第一句對讀兩條紀錄及來源，第二句寫穿衣活動哪一步已知、欠哪個背景，第三句寫由誰確認照會、由誰核資料及暫不下什麼結論。"
+    },
+    "rubricTitle": "展開核對點與雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，核對共用點與所選軌各點，每軌四個核對點都有文字即可。",
+    "rubricItems": [
+      "共用：早上九點請重複，下午兩點拉拉鍊需協助，均為家屬回報。",
+      "共用：醫師確認照會；只記資料，暫不做臨床判定。",
+      "A軌：缺正式聽力圖，未填成聽力已知。",
+      "A軌：聽力師接相應照會，核既有聽力資料。",
+      "B軌：拉鍊需協助，其餘步驟或以往情況待查。",
+      "B軌：職能治療師接相應照會，核活動及環境背景。"
+    ],
+    "sampleAnswerALabel": "聽力軌樣答：",
+    "sampleAnswerA": "家屬回報九點口頭說明時長輩請重複，兩點拉拉鍊需人協助。現有資料缺正式聽力圖，不能判定聽覺狀態或代填檢查結果。由醫師確認是否有相應照會，聽力師接手後核既有聽力資料；找到原件前，把所缺紀錄及家屬來源留在便條。",
+    "sampleAnswerBLabel": "職能軌樣答：",
+    "sampleAnswerB": "家屬回報九點口頭說明被要求重複，兩點穿外套拉拉鍊需協助。其餘穿衣步驟與過往表現未記，先不判定整體穿衣能力。由醫師確認是否有相應照會，職能治療師依分工核活動表現和環境背景，保留尚待詢問的資料與回報來源。"
+  },
+  "tools": {
+    "title": "選一個下一步",
+    "summary": "可以用一個入口整理興趣、工作條件、職業比較或求職行動。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "釐清你喜歡的日常活動",
+        "description": "用六個向度比較自己偏好的研究、觀察、協作和助人活動。",
+        "purposeHint": "方向尚未確定。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對喜歡的工作條件",
+        "description": "整理工作活動、做事方式和環境，帶回檢查室與治療現場對照。",
+        "purposeHint": "想核一天的工作。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換兩個職業",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "再比較其他實際候選",
+        "description": "把想讀的兩個職業放一起，例如職能治療與物理治療。",
+        "purposeHint": "已有兩個候選。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記錄行動",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "把要問的資格與分工留下",
+        "description": "記一項想練的成果、一個實習條件及下一次要查的職缺。",
+        "purposeHint": "有方向，想留下行動。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "聽力師職業檔案",
+        "href": "/zh-TW/career/jobs/audiologists"
+      },
+      {
+        "label": "職能治療師職業檔案",
+        "href": "/zh-TW/career/jobs/occupational-therapists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "兩種工作都幫助生活，真正差在哪？",
+      "answer": "看最後要交什麼。聽力師用聽覺資料回答受檢者如何接收聲音、輔具如何評估及需補什麼；職能治療師以活動、動作與環境描述需要的協助和追蹤方式。住院或返家可能兩職都參與，兩種資料都可供團隊參考。"
+    },
+    {
+      "id": "degree",
+      "question": "念職能治療可以直接轉聽力師嗎？",
+      "answer": "可以帶著對復健與溝通的經驗轉學習方向，報考時須走聽力師的相關主修、實習及畢業條件。反過來轉職能治療也要核對職能治療相關學歷和實習。先請系所確認能開哪些應考證明，再查考試當期條件。"
+    },
+    {
+      "id": "licenses",
+      "question": "有證書後能接兩種業務或自己開業嗎？",
+      "answer": "個人證書、執業登記、執業執照與機構開業是不同條件。計畫做聽力師業務先核法定聽覺項與醫師照會；計畫做職能治療先核執業範圍及疾病治療依據。若要設所，另看各自設置和負責人要求。"
+    },
+    {
+      "id": "settings",
+      "question": "同是復健工作，要一直在同一個診間嗎？",
+      "answer": "看職務和場地。聽力工作可在醫院聽力室、門診或合規聽力所，兒童檢查與成人追蹤的安排不同。職能治療可能在治療室、病房、社區或職災場域。若不想頻繁移動，面試先核每週固定據點、助理支援及交通如何計。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "有績效的聽力師或職能治療師，哪一份薪資比較有成長空間？",
+      "answer": "先核同城同級的保證本薪，再看雇主是否按專業責任定級。聽力端問能否獨立交正式報告、配合輔具追蹤或接受專門訓練；職能端核完整療程、居家評估、督導或職災分工是否列入考核。長期只登資料、備物或做簡單例行支援的職缺，按實際接觸核心交付的機會判斷。比較書面聘期、職務加給、獎金起算、晚診、報告與通勤；自營的設備、場租和空檔另算。"
+    },
+    {
+      "id": "contexts",
+      "question": "聽力輔具與生活輔具可以互相代做嗎？",
+      "answer": "先查要處理的問題。聲音接收、裝置使用的聽覺效果和配戴相關聽力資料屬聽覺線；生活輔具要看穿衣、移位等活動是否能在該環境完成。碰到同一人兩種需求，可把已做的評估、困難和待查欄各自轉介。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年，軟體或 AI 能代做檢查和治療紀錄嗎？",
+      "answer": "工具可協助資料移轉、出報表和整理格式，評估與決策需要專業人員確認。Interacoustics 的 Diagnostic Suite 可轉傳、檢視和保存鼓室圖資料，也能加註和列印報告；臺大復健部的電子紀錄支援保存治療資料。聽力師仍要核受測條件、量測品質與紀錄，職能治療師要核活動表現和建議是否符合個案當下情境。把 AI 草稿帶入機構系統前，須先遵守機構資料與核簽流程。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "臺灣薪資調查及涵蓋範圍",
+      "links": [
+        {
+          "label": "勞動部完整報告表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=31",
+          "note": "正式全本 PDF 第 31 頁"
+        },
+        {
+          "label": "勞動部完整報告表 18",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=164",
+          "note": "醫療保健及社會工作服務業，第 164 頁"
+        },
+        {
+          "label": "勞動部統計結果及定義",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        }
+      ]
+    },
+    {
+      "id": "licenses",
+      "title": "法定資格與業務範圍",
+      "links": [
+        {
+          "label": "聽力師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020149"
+        },
+        {
+          "label": "職能治療師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020039"
+        },
+        {
+          "label": "考試院聽力師考試規則",
+          "href": "https://law.exam.gov.tw/LawContent.aspx?id=FL050505"
+        },
+        {
+          "label": "教育部職能治療師證照目錄",
+          "href": "https://me.moe.edu.tw/license/view.php?cid=111&frm=1&lid=18"
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "title": "臺灣臨床服務與工作工具",
+      "links": [
+        {
+          "label": "臺大醫院成人聽力檢查說明書",
+          "href": "https://www.ntuh.gov.tw/ckfinder_file/OPD/files/DOCEMENT/inst065.pdf#page=1"
+        },
+        {
+          "label": "臺北榮總耳科常用聽力與前庭功能檢查",
+          "href": "https://wd.vghtpe.gov.tw/ent/Fpage.action?fid=4360"
+        },
+        {
+          "label": "新竹臺大分院耳鼻喉部服務",
+          "href": "https://www.hch.gov.tw/?aid=61&pid=23"
+        },
+        {
+          "label": "臺大職能治療居家環境改造諮詢",
+          "href": "https://www.ntuh.gov.tw/PMR-OT/Fpage.action?fid=3879"
+        },
+        {
+          "label": "臺大生活輔具評估流程",
+          "href": "https://www.ntuh.gov.tw/PMR-OT/Fpage.action?fid=3877"
+        },
+        {
+          "label": "衛福部職能治療訓練指引",
+          "href": "https://www.mohw.gov.tw/dl-90094-c2da3cf5-1c47-428d-b8a3-d689a7dd9d4e.html"
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "院所徵才與軟體功能",
+      "links": [
+        {
+          "label": "高雄長庚編制內聽力師",
+          "href": "https://www.cgmh.org.tw/tw/Systems/RecruitContent/3/202602020007",
+          "note": "歷史公告"
+        },
+        {
+          "label": "土城醫院職能治療師徵才",
+          "href": "https://www.cgmh.org.tw/TW/Systems/RecruitContent/3/202606020055",
+          "note": "歷史公告"
+        },
+        {
+          "label": "林口長庚職災職能復健中心徵才",
+          "href": "https://www.cgmh.org.tw/index.aspx/Systems/RecruitContent/3/202611130029",
+          "note": "歷史公告"
+        },
+        {
+          "label": "Interacoustics Diagnostic Suite 原廠手冊",
+          "href": "https://dmadminpanelstrapiprod18.blob.core.windows.net/strapi-uploads/assets/D_0134431_B_2023_09_Instructions_for_Use_Diagnostic_Suite_EN_3d11606877.pdf#page=20",
+          "note": "原廠 2023 年 9 月版，PDF 第 20 頁（印刷第 17 頁），第 6.5 節"
+        },
+        {
+          "label": "臺大復健部科部介紹與電子紀錄",
+          "href": "https://www.ntuh.gov.tw/ntuh/Fpage.action?fid=3097&muid="
+        },
+        {
+          "label": "臺大職能治療技術科沿革",
+          "href": "https://www.ntuh.gov.tw/PMR-OT/Fpage.action?fid=3873&muid=4054"
+        }
+      ]
+    }
+  ]
+}

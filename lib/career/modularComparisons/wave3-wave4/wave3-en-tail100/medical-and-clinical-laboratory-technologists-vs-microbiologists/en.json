@@ -1,0 +1,603 @@
+{
+  "pairId": "medical-and-clinical-laboratory-technologists-vs-microbiologists",
+  "locale": "en",
+  "title": "Medical and Clinical Laboratory Technologists vs. Microbiologists: Would You Verify the Clinical Result or Interpret the Evidence?",
+  "description": "Compare clinical lab technologists and microbiologists by result review, study eligibility, education, U.S. pay and a five-minute desk task.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A result is marked preliminary in a hospital record. A microbiology project is about to include it in a summary next to verified results. The clinical laboratory technologist checks the result’s reporting status and routes unresolved issues to the designated reviewer. The microbiologist asks whether the result meets the project’s inclusion rule and what the resulting evidence can support. You can work with similar information on either team and be responsible for a different decision. Shortlist the technologist path if you want to protect the reliability of patient-facing reports. Shortlist microbiology if you want to characterize microbial evidence in research, monitoring or quality work.",
+    "roleA": {
+      "badgeTitle": "Medical and Clinical Laboratory Technologists",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Medical Technologist, Medical Laboratory Scientist, Clinical Laboratory Scientist",
+      "keywords": "Laboratory information system, release status, CLIA"
+    },
+    "roleB": {
+      "badgeTitle": "Microbiologists",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Microbiologist, Research Microbiologist",
+      "keywords": "Study eligibility, review status, data validation"
+    },
+    "interviewBoundaryTitle": "Ask who owns the work",
+    "interviewBoundaryQuestions": [
+      "Which record states can I change under supervision, and what counts as completing the report review?",
+      "Where does this position spend its time between interpreting results and writing or checking project conclusions?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe work interests. Use them to choose activities to explore. Qualifications and job performance depend on other evidence."
+  },
+  "topology": {
+    "title": "Follow a result through two review processes",
+    "summary": "A clinical designation supplies evidence for a report’s status. A project may use it as one eligibility criterion, alongside its own requirements for dates, definitions or sources.",
+    "ariaLabel": "Follow a result through two review processes",
+    "leftZoneTitle": "Medical and Clinical Laboratory Technologists",
+    "leftSteps": [
+      {
+        "title": "Find the right record",
+        "detail": "Check the case identifier, reporting period and state in the laboratory information system (LIS)."
+      },
+      {
+        "title": "Resolve the exception",
+        "detail": "Review the permitted quality control (QC) log and record the missing approval or conflicting state. Keep the report’s status traceable."
+      },
+      {
+        "title": "Confirm reporting",
+        "detail": "Send the documented issue to the authorized reviewer. Update the record if assigned after a disposition is authorized."
+      }
+    ],
+    "centerZoneTitle": "Verified status and provenance",
+    "upperBridge": {
+      "title": "From clinical review to the project",
+      "line1": "Share only approved status and source details.",
+      "line2": "State whether the label was preliminary, final or amended as of the extract."
+    },
+    "lowerBridge": {
+      "title": "From project review to the source",
+      "line1": "If the label is ambiguous, send a focused question through the data steward.",
+      "line2": "Record the extract version and which conclusion depends on the answer."
+    },
+    "rightZoneTitle": "Microbiologists",
+    "rightSteps": [
+      {
+        "title": "Define use",
+        "detail": "Check the intended population, time frame and study eligibility before summarizing a row."
+      },
+      {
+        "title": "Validate the input",
+        "detail": "Verify the version and chain of custody or record provenance where used. Keep pending and accepted evidence distinguishable."
+      },
+      {
+        "title": "Report bounded findings",
+        "detail": "Use accepted records for the stated purpose, disclose limitations and preserve the review note."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "A clinical lab can have a microbiology department. Read the output and authority in the vacancy before comparing the labels. The same technical interest can lead to different schedules, credentials and decision-making responsibilities.",
+    "roleAColumn": "Medical and Clinical Laboratory Technologists",
+    "roleBColumn": "Microbiologists",
+    "expandButtonLabel": "Show Subfields and assignments and Moving between jobs",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "A patient testing record that has verified identifiers, status and authorized report information, or an exception package for someone who can resolve it. A reporting delay can affect care coordination.",
+        "roleB": "An interpretation, surveillance summary or quality review of microbial data with a stated scope. The unit might be a dataset or reporting period. The intended use determines what the team can reasonably conclude.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Tools and documentation",
+        "roleA": "LIS worklists, exception logs, QC records and release audit trails. The CLIA framework applies to covered testing. A local laboratory procedure assigns what staff are allowed to do.",
+        "roleB": "A data dictionary, chain of custody record where relevant, validation log and comparison table. Tools such as an approved spreadsheet help reconcile records from several sources. Project-specific data quality rules set what can be reported.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Authority",
+        "roleA": "A designated role evaluates exceptions and authorizes release according to the laboratory’s procedure. A technologist can review within documented competence. Resolving a record state does not itself determine a patient’s diagnosis.",
+        "roleB": "A microbiologist documents evidence quality and recommends a conclusion. A project, agency or quality authority approves the output according to its remit. If a microbiologist also performs regulated patient testing, separate clinical requirements may apply.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Setting and trade-offs",
+        "roleA": "A hospital service may require shift or weekend coverage. A pending result competes with other work and can trigger calls from care teams. Ask how much of a shift consists of review and how handoffs work when an issue is unresolved.",
+        "roleB": "Research, environmental monitoring, regulatory science and industrial quality bring different calendars. A project can involve repeated review of logs, submissions or trend tables without a clean conclusion. Ask who owns follow-up when the source evidence is incomplete.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Employers and entry",
+        "roleA": "Hospital and diagnostic labs employ technologists. BLS describes a bachelor’s degree as typical for the technologist route. Clinical training and state eligibility may change which academic program is practical.",
+        "roleB": "BLS describes a bachelor’s degree in microbiology or a related field as typical. Some research jobs seek graduate preparation. FDA career descriptions and the microbiology professional society show possible regulatory and industry paths as well as academic ones.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Subfields and assignments",
+        "roleA": "Look separately at clinical microbiology, hematology and other diagnostic sections. Ask which job actually spends time on report review, instrument or records quality, and the department’s regular coverage.",
+        "roleB": "Environmental programs can specify data usability in a quality plan. Industry positions can emphasize quality documentation, and academic positions can emphasize interpretation and publication. Check which task shows up in a normal work week.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Moving between jobs",
+        "roleA": "Clinical documentation and discrepancy review can be a foundation for an environmental or research data role. Add a defended comparison rule and practice explaining why a routine clinical category might be insufficient for analysis.",
+        "roleB": "A microbiology degree is useful background for some clinical pathways. Verify accepted coursework, clinical training, certification and state requirements. Scientific experience alone does not determine what a clinical lab may assign.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The preliminary row that should not enter a summary",
+    "summary": "In this simulation one approved historical-record extract is available to a microbiology project. The project’s current inclusion rule uses verified final records only.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "The extract lists three entries. One retains a preliminary label, and the project has no source-confirmed amendment for that entry.",
+    "triggerCaveat": "The named authorities in this scene are part of a mock governance process. Real records require institutional permissions and approved data access.",
+    "rows": [
+      {
+        "stage": "Check the source status",
+        "roleLabel": "Clinical laboratory technologist",
+        "tone": "roleA",
+        "verifiedFacts": "The clinical record matches the identifier and shows preliminary.",
+        "openGaps": "No final reporting decision is attached.",
+        "actionAndApproval": "Send the status question to the designated lab reviewer. Keep the reporting state visible rather than editing history to fit the project."
+      },
+      {
+        "stage": "Check eligibility",
+        "roleLabel": "Microbiologist",
+        "tone": "roleB",
+        "verifiedFacts": "The project rule specifies final records and the row is still marked preliminary in the approved extract.",
+        "openGaps": "No revised export or valid exception is available.",
+        "actionAndApproval": "Mark the row excluded under the rule and record the source status. Send a proposed inclusion-log change to the project lead if stronger evidence arrives."
+      },
+      {
+        "stage": "Resume after separate decisions",
+        "roleLabel": "Laboratory and project reviewers",
+        "tone": "roleB",
+        "verifiedFacts": "A properly dated final record could resolve the status gap.",
+        "openGaps": "Release would still need to be represented in an approved extract.",
+        "actionAndApproval": "The laboratory reviewer acts under clinical procedure. The project lead approves any new eligibility decision and an authorized steward supplies the extract for the next summary."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Verify both statuses before changing the summary",
+    "recoveryAcceptanceCriteria": "Check that the approved extract traces to the correct release state and date. Recalculate the project denominator after the project lead confirms use. Retain the older export and log why the count changed.",
+    "defenseLayerNote": "Eligibility is a statement about a defined analysis, so leaving a row out of a summary should not change what the clinical source records."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "Compare a laboratory workforce series with an exact microbiologist series and compare the actual work contract separately.",
+    "salaryHeading": "What the U.S. wage figures measure",
+    "salaryBody": "The May 2025 U.S. distributions overlap substantially. OEWS shows $38,910, $47,650, $62,930, $81,450 and $100,990 for Clinical Laboratory Technologists and Technicians (29-2010) at p10, p25, p50, p75 and p90. The occupation row combines technologists and technicians. Microbiologists (19-1022) is exact at $54,670, $67,100, $87,990, $122,350 and $150,000. These are same-period national annual straight-time gross wages for covered employees, excluding overtime premiums and employer benefits. A subtraction cannot isolate the wage difference between a technologist and a microbiologist because the first series includes another occupation.\n\nA hospital may quote a salary or hourly base and describe differentials in a separate plan. An industry microbiologist position may use salary with a variable award, while academic work may have funding or appointment limits. Compare the written wage, paid hours, eligibility for additions and appointment dates.\n\nFor similar-level offers in the same city, list base cash, guaranteed hours or funded months, documented variable income, exams and recurring commute. Put training, net tuition and forgone earnings into a five-year comparison in the year they occur. Check normal hours and a low-variable-pay scenario before depending on supplements or extensions.",
+    "certs": [
+      {
+        "name": "Clinical laboratory personnel requirements",
+        "officialScope": "New York’s Clinical Laboratory Technologist license and California’s CLS pathway are two examples of state-level requirements for clinical work. CLIA sets federal requirements for covered laboratories.",
+        "workplaceBoundary": "The role and jurisdiction determine personal qualification. The facility certificate addresses a different question. One state’s license should not be assumed to qualify you in another.",
+        "verificationTips": "Check the employer duties and state education and exam routes before paying for a program.",
+        "officialLinks": [
+          {
+            "label": "California CLS generalist and limited licenses",
+            "href": "https://www.cdph.ca.gov/Programs/OSPHLD/LFS/Pages/CLS.aspx"
+          },
+          {
+            "label": "New York full technologist license",
+            "href": "https://www.op.nysed.gov/professions/clinical-laboratory-technologists/full-license-requirements"
+          },
+          {
+            "label": "CMS CLIA",
+            "href": "https://www.cms.gov/medicare/quality/clinical-laboratory-improvement-amendments"
+          }
+        ]
+      },
+      {
+        "name": "Medical Laboratory Scientist credentials",
+        "officialScope": "ASCP Board of Certification describes education and examination routes for laboratory credentials.",
+        "workplaceBoundary": "A certification can help meet an employer or state requirement when accepted. Release or review still depends on employment role and competency.",
+        "verificationTips": "Check the requested designation and the regulator’s acceptance language.",
+        "officialLinks": [
+          {
+            "label": "ASCP certification",
+            "href": "https://www.ascp.org/boc/earn-a-credential"
+          }
+        ]
+      },
+      {
+        "name": "Microbiology education and assigned authority",
+        "officialScope": "Microbiologist jobs span multiple sectors and educational levels. BLS describes the national entry baseline and graduate preparation for some roles.",
+        "workplaceBoundary": "A project authorization establishes permission for that project. A microbiologist doing patient-related testing may face separate clinical personnel requirements.",
+        "verificationTips": "Check which results the employee handles, whether it is a clinical assignment, and what role writes or approves the conclusions.",
+        "officialLinks": [
+          {
+            "label": "BLS microbiologists",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/microbiologists.htm"
+          },
+          {
+            "label": "FDA microbiologist career description",
+            "href": "https://www.fda.gov/about-fda/career-descriptions/microbiologist-positions-fda"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to check before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Coverage",
+        "question": "Who covers an unresolved exception during a shift change or reporting deadline?"
+      },
+      {
+        "label": "Level review",
+        "question": "Which documented responsibility separates the first level from the next?"
+      },
+      {
+        "label": "Pay dates",
+        "question": "When does training pay start, and which additions or other benefits are guaranteed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolio",
+    "title": "Four weeks to show documentation judgment",
+    "summary": "Use public descriptions and invented records. Keep each sample reviewable by someone working offline.",
+    "tracks": [
+      {
+        "id": "plan-1",
+        "title": "Technologist track",
+        "badge": "Report record portfolio",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create a three-state status dictionary for a mock record system. Give a reader example records and ask them to identify which are open."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the public test report standard and draft an inventory of report information. Label which entries describe the record and which only identify who can use it."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write an exception log with a source and reviewer field. Include an ambiguous status and leave it open with an ownership request."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make an administrative version and amendment history. Add proof that the old status stays visible while the approved state is clearly identified."
+          }
+        ]
+      },
+      {
+        "id": "plan-2",
+        "title": "Microbiology track",
+        "badge": "Use and scope portfolio",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read an EPA data verification reference and make a scope card for a synthetic monitoring summary. List its intended use and limits."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Compare two synthetic exports and identify a row whose status changed. Record version dates and reproduce each status without overwriting either export."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft an eligibility table with three mock row states and a written rule. Ask a reader to independently derive the accepted count."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write one paragraph about a synthetic summary, with date range, chosen records and a limitation. Trace every number back to an approved source table."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "What would you like to check twice?",
+    "summary": "Compare the work you want to learn with conditions you can live with. Use an evidence sample for the skills column and an actual position for the setting column.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Follow an identifier",
+        "summary": "Match a record to the right time and source before using the displayed state.",
+        "interviewQuestions": [
+          "What evidence attaches to a corrected state?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Write a clear use limit",
+        "summary": "Explain which information can be used for the current purpose and why.",
+        "interviewQuestions": [
+          "Who checks whether a data limitation affects the conclusion?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Escalate a disagreement",
+        "summary": "Name the owner, evidence gap and next review without making the decision yourself.",
+        "interviewQuestions": [
+          "Which exceptions should reach me and which belong elsewhere?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Reporting time",
+        "summary": "Hospital work can have specific coverage and response periods.",
+        "interviewQuestions": [
+          "What calls or reviews continue outside regular hours?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Project time",
+        "summary": "Research or monitoring can follow a contract, funding or reporting cycle.",
+        "interviewQuestions": [
+          "How much guaranteed work is in the current appointment?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Review depth",
+        "summary": "Find a role that gives you a path to the decisions you want to practice.",
+        "interviewQuestions": [
+          "When do newer staff start contributing to documentation or interpretation review?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which record states can I change under supervision, and what counts as completing the report review?",
+      "Where does this position spend its time between interpreting results and writing or checking project conclusions?"
+    ],
+    "crossTrackNote": "Interest in microbiology can fit several environments. Decide which output and review cycle you prefer.",
+    "offlinePrintHint": "Bring these questions to a hiring conversation without using records from another employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with three reporting states",
+    "summary": "Choose either track and write a short decision note. Read for one minute, draft for three, then check the note for one minute. All records are synthetic. Public references describe reporting and data verification, and no live systems are needed.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "In the approved project extract dated June 12, Q11 is labeled final, Q12 preliminary and Q13 final. The source record available to the clinical reviewer also shows Q12 as preliminary. It has no final release in the log. The designated clinical reviewer may verify and update the state under the exercise rules."
+      },
+      {
+        "text": "The project counts only records labeled final in an approved extract. The project lead approves any later change in interpretation and the authorized steward supplies a revised extract if the source changes. Keep original statuses visible in the version history. The exercise asks only about workflow and counts."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "GovInfo clinical laboratory reporting standard",
+        "href": "https://www.govinfo.gov/app/details/CFR-2025-title42-vol5/CFR-2025-title42-vol5-sec493-1291"
+      },
+      {
+        "label": "EPA data verification and validation",
+        "href": "https://www.epa.gov/choose-fish-and-shellfish-wisely/data-verification-reporting-and-validation"
+      }
+    ],
+    "taskA": {
+      "title": "A. Write a clinical status note",
+      "instruction": "Name the date of the project extract and identify the open status on Q12. Keep the record pending and explain who can verify and document a different reporting state."
+    },
+    "taskB": {
+      "title": "B. Draft a project eligibility note",
+      "instruction": "List the included rows and count them. Explain why Q12 is held out now and describe the source and approval evidence needed before reevaluating it."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass by meeting every Common check and every check for your selected track.",
+    "rubricItems": [
+      "Common: Cite the June 12 extract and Q12 as preliminary.",
+      "Common: Preserve the old status and distinguish final review from research eligibility.",
+      "Track A: Do not change or release Q12 on the given evidence.",
+      "Track A: Route the documented state to the clinical reviewer.",
+      "Track B: Include Q11 and Q13 and state the count.",
+      "Track B: Hold Q12 outside the summary pending any approved change."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "The June 12 project extract identifies Q12 as preliminary, matching the available source status. I would keep it pending and preserve the existing label in the history. Send the documented status and record identifier to the designated lab reviewer. Only an authorized disposition under the mock rules changes the reporting state. If that state changes later, I would report the verified status through the approved channel so the study can evaluate it separately.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "In the June 12 approved extract I include Q11 and Q13 for two final records. Q12 is preliminary and remains outside the current summary. Keep the original label visible so a second reader can reproduce the count. Keep Q12 excluded until the designated clinical reviewer documents its disposition, the authorized steward supplies a revised approved extract, and the project lead approves the revised eligibility decision. Leave the clinical source untouched."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "If you are torn between the careers because the job titles sound alike, record which artifact you want to review and which decision you want to own.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Medical and Clinical Laboratory Technologists",
+        "href": "/en/career/jobs/medical-and-clinical-laboratory-technologists"
+      },
+      {
+        "label": "Microbiologists",
+        "href": "/en/career/jobs/microbiologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "jobs",
+      "question": "Can a microbiologist work in a hospital laboratory?",
+      "answer": "Yes, when the job and the person’s qualifications match the duties. Some hospital roles focus on research or project evidence, while patient testing falls under clinical requirements and assigned competencies. Ask what work the title covers."
+    },
+    {
+      "id": "changes",
+      "question": "What is the difference between a released result and an eligible project record?",
+      "answer": "A release confirms the status within the source workflow. The project applies its own rules for using that record. Dates, comparability and approved access can make a final record unsuitable for a particular summary."
+    },
+    {
+      "id": "pay",
+      "question": "How do these jobs set pay after entry?",
+      "answer": "Compare base pay with shift terms, contract period and documented incentives. Check whether advancement recognizes review authority, validated data or responsibility for a study conclusion. Watch for a job that only rekeys records or moves queue items. Compare same-city, similar-level offers on pay dates, eligible hours, tuition costs and benefits."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can tools or AI assist with in 2026?",
+      "answer": "Approved tools can reconcile fields or flag records matching a configured rule. A spreadsheet can count accepted statuses. A person still checks whether the rule matches its intended use, whether evidence supports a disposition and who has authorized it before the result enters either workflow."
+    },
+    {
+      "id": "degree",
+      "question": "Is a graduate degree required for microbiology?",
+      "answer": "BLS describes a bachelor’s as typical for entry, and some employers prefer graduate training. For independent research, check the actual duties and requirements. For a clinical assignment, check the state and employer separately."
+    },
+    {
+      "id": "trial",
+      "question": "How can I test my interest before entering a laboratory?",
+      "answer": "Review public sources and mock records. Try tracing a changed status and explaining what it means for a clearly defined question. Then ask someone in the target role what part of their work your sample resembles."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupation and U.S. pay evidence",
+      "links": [
+        {
+          "label": "O*NET clinical technologists",
+          "href": "https://www.onetonline.org/link/summary/29-2011.00#Tasks"
+        },
+        {
+          "label": "O*NET microbiologists",
+          "href": "https://www.onetonline.org/link/summary/19-1022.00#Tasks"
+        },
+        {
+          "label": "BLS lab technologists and technicians",
+          "href": "https://www.bls.gov/ooh/healthcare/clinical-laboratory-technologists-and-technicians.htm"
+        },
+        {
+          "label": "BLS microbiologists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/microbiologists.htm"
+        },
+        {
+          "label": "BLS May 2025 OEWS tables",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "label": "BLS wage methodology",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "O*NET combined wage mapping",
+          "href": "https://www.onetonline.org/link/localwages/29-2011.00"
+        },
+        {
+          "label": "O*NET microbiologist wages",
+          "href": "https://www.onetonline.org/link/localwages/19-1022.00"
+        }
+      ]
+    },
+    {
+      "id": "clinical",
+      "title": "Clinical reporting and preparation",
+      "links": [
+        {
+          "label": "CMS CLIA",
+          "href": "https://www.cms.gov/medicare/quality/clinical-laboratory-improvement-amendments"
+        },
+        {
+          "label": "Federal test report standard",
+          "href": "https://www.govinfo.gov/app/details/CFR-2025-title42-vol5/CFR-2025-title42-vol5-sec493-1291"
+        },
+        {
+          "label": "California CDPH CLS",
+          "href": "https://www.cdph.ca.gov/Programs/OSPHLD/LFS/Pages/CLS.aspx"
+        },
+        {
+          "label": "New York technologist full license",
+          "href": "https://www.op.nysed.gov/professions/clinical-laboratory-technologists/full-license-requirements"
+        },
+        {
+          "label": "ASCP certification",
+          "href": "https://www.ascp.org/boc/earn-a-credential"
+        },
+        {
+          "label": "Mayo clinical laboratory career guide",
+          "href": "https://college.mayo.edu/academics/explore-health-care-careers/careers-a-z/medical-laboratory-scientist/"
+        }
+      ]
+    },
+    {
+      "id": "micro",
+      "title": "Microbiology careers and quality records",
+      "links": [
+        {
+          "label": "FDA microbiologist positions",
+          "href": "https://www.fda.gov/about-fda/career-descriptions/microbiologist-positions-fda"
+        },
+        {
+          "label": "ASM microbiology career overview",
+          "href": "https://asm.org/articles/2018/november/careers-in-microbiology-and-the-microbial-sciences"
+        },
+        {
+          "label": "EPA project quality tools",
+          "href": "https://www.epa.gov/quality/epa-quality-management-tools-projects"
+        },
+        {
+          "label": "EPA verification and validation",
+          "href": "https://www.epa.gov/choose-fish-and-shellfish-wisely/data-verification-reporting-and-validation"
+        },
+        {
+          "label": "Microsoft Power Query documentation",
+          "href": "https://support.microsoft.com/en-us/excel/power-query-for-excel-help"
+        }
+      ]
+    }
+  ]
+}

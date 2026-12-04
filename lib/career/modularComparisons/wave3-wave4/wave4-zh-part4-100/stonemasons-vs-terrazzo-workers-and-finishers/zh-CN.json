@@ -1,0 +1,605 @@
+{
+  "pairId": "stonemasons-vs-terrazzo-workers-and-finishers",
+  "locale": "zh",
+  "title": "石匠 vs 水磨石工与整修工：基座标高吻合，地面分格怎么还没交？",
+  "shortTitle": "石匠 vs 水磨石工与整修工",
+  "description": "比较石匠的石砌基座检查与现制水磨石的分格及完成面，区分两套交付与验收资料。",
+  "regionLabel": "中国大陆求职参照",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "公共大厅的石砌基座已经量过顶面标高，承包方却还在等地面分格与样板。石匠要做对基座本体和位置，交石砌用料、砌体记录和检查结果；水磨石工与整修工要做出整片完成面，交分格、颜色、表面和待整修清单。喜欢一处构件从图到定位的工作，优先核石砌岗；喜欢看连续面层在多个时点怎样成形和返验，再看水磨石。这里讲现场整体面层，预制水磨石板块铺装另有材料与验收依据。",
+    "roleA": {
+      "badgeTitle": "石匠",
+      "riasecLabel": "霍兰德 RCA",
+      "aliases": "石工、石砌班组",
+      "keywords": "石砌基座、顶面标高、轴线、砂浆"
+    },
+    "roleB": {
+      "badgeTitle": "水磨石工与整修工",
+      "riasecLabel": "霍兰德 RCA",
+      "aliases": "水磨石地面、面层整修",
+      "keywords": "分格条、面层、样板、磨痕"
+    },
+    "interviewBoundaryTitle": "面试先问清两件事",
+    "interviewBoundaryQuestions": [
+      "如果基座实测超差，石工要交什么原始记录、质量负责人是谁？",
+      "我交的是现制水磨石面层、预制板块还是旧地面整修？样板和成品复验怎么定？"
+    ],
+    "riasecBoundaryNote": "石匠的向量前三 RCA、档案简码 R；水磨石岗向量前三 RCA、简码 RC。兴趣靠实际偏好继续验证，不能据此判断健康条件、项目质量责任或资格。"
+  },
+  "topology": {
+    "title": "石砌基座之外，另有整片地坪要交",
+    "summary": "同一大厅用构件号判断位置，用地面分区判断图案与表面。两份结果可以互相提醒，不能混成交货完成。",
+    "ariaLabel": "石匠与水磨石工与整修工的交接图",
+    "leftZoneTitle": "石匠",
+    "rightZoneTitle": "水磨石工与整修工",
+    "centerZoneTitle": "基座和地坪交界",
+    "leftSteps": [
+      {
+        "title": "认石砌构件和标高参照",
+        "detail": "实际石匠按图选料砌筑或维修，关注基座、墙段或基础的位点。图纸变更可能影响石料和部位，要先确认施工团队的有效版本。"
+      },
+      {
+        "title": "把砌体检查留到构件索引",
+        "detail": "位置、顶面标高及材料证明分别归档。查实际质检记录，不能拿邻近地面的照片推断基座的偏差或材料合格。"
+      },
+      {
+        "title": "交结构一侧的后续状态",
+        "detail": "部位及工班记录交项目施工质量人员，材料或接收疑点保留。正式工程验收和日常自查分在相应层级。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "围绕面层的设计和样板",
+        "detail": "施工岗位围绕现制水磨石地面从整片分格出发，协作形成面层并整修磨光效果。关注颜色图案、样板及相邻界面，完工资料按区域组织。"
+      },
+      {
+        "title": "留下分格与外观凭证",
+        "detail": "成品检查谈颜色、石粒、裂纹或磨痕等可见质量，一项外观观察没有对应时分清未录、需复查、已验，避免抄相邻分区结果。"
+      },
+      {
+        "title": "把面层整修交责任单位",
+        "detail": "整理设计与样板版本及待核检验批。如果旁边石砌构件另有偏差，需找能确认界面的人，水磨石岗不能替对方改构件资料。"
+      }
+    ],
+    "upperBridge": {
+      "title": "一处边界两份交付",
+      "line1": "基座轴线与标高记录各有依据",
+      "line2": "地坪分格与外观比照实测和样板"
+    },
+    "lowerBridge": {
+      "title": "复查要往哪里找",
+      "line1": "用构件号找负责的施工质量人",
+      "line2": "用地面分区找面层检验批"
+    }
+  },
+  "matrix": {
+    "title": "关键工作差异",
+    "summary": "石砌交到建筑构件，水磨石交到走动可见的完整面。问工期时也要弄清砌筑班是在一个区域结束工作，还是需要反复回大厅配合完工检查。",
+    "roleAColumn": "石匠",
+    "roleBColumn": "水磨石工与整修工",
+    "expandButtonLabel": "展开其余3行",
+    "collapseButtonLabel": "收起扩展对照",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "实物与材料",
+        "roleA": "石砌基座等构件，随图、检查记录与部位；重点是砌体符合项目要求。",
+        "roleB": "现制水磨石完成面及相邻分格，含样板、面层与整修资料。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "雇主与工作流",
+        "roleA": "施工石工班组、砌体分包或建筑维修队；按材料、部位及其他班组交接。",
+        "roleB": "地坪专业队、建筑装饰公司或整修承包商；按批、面层和复查交接。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一线工具与材料",
+        "roleA": "石砌体资料可回查材料证明、标高和砂浆。表7.3.1按检查项目列工具，经纬仪对应轴线位置，水准仪对应顶面标高，靠尺对应相应表面平整检查。",
+        "roleB": "水磨石用分格条与磨整设备，按GB 50209第5.4节可核钢尺、小锤等质量检查工具。样板、分区记录和实际合格状态分开。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "签认和交接",
+        "roleA": "工人交自检和施工原始记录，施工和监理各按项目权限审。",
+        "roleB": "班组交面层完成情况和待整修，项目质量角色核外观与合格资料。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "环境与劝退代价",
+        "roleA": "兼做户外与多工区任务时，要把搬运、换点和在岗等待算进日程。天气和材料是否到齐也影响安排。",
+        "roleB": "有地坪低位工作、长时站立、噪声与粉尘。面层可能需要跨时点回到同一区域验收，先问工时。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "入行需要看什么",
+        "roleA": "先分石工与兼任砌筑，师傅是否教实际选材、读图及部位自查。",
+        "roleB": "先确认做现制、预制板还是整修，企业要求的培训与技能评价按实际工种。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "定级与分工",
+        "roleA": "能否带班读砌体图、核测量和料证据，问由谁反馈返验原因。",
+        "roleB": "核是否能接面层分格、样板对照、整修复验或只做辅助搬运。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "转岗该学",
+        "roleA": "转地坪要补成品图案、质地和多个分区的外观记录。",
+        "roleB": "转石砌要学基座位置、材料验收与构件交接，不能用面层评分替整体验收。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "展厅要开放，基座和面层还差两份证据",
+    "summary": "模拟基座回执给了一个标高，另外一个部位留空。地坪班已经交样板比对，但另一分区缺相同条件的外观记录。",
+    "triggerLabel": "触发条件：",
+    "triggerBody": "有人建议照基座出数的结果，把毗邻两处地坪也写成已交。",
+    "triggerCaveat": "只审空白竣工文书与模拟资料，不接触工程或设备，不提供任何作业方法。",
+    "rows": [
+      {
+        "stage": "复核石砌基座高度记录",
+        "roleLabel": "石匠",
+        "tone": "roleA",
+        "verifiedFacts": "B1 坐标关联点的顶面比项目基准高4毫米，B2没有实测。",
+        "openGaps": "不能从B1推B2或签石砌部位合格。",
+        "actionAndApproval": "施工质量复核人核实测，授权石工记录员按部位登原值。"
+      },
+      {
+        "stage": "复核水磨石外观与分格",
+        "roleLabel": "水磨石工与整修工",
+        "tone": "roleB",
+        "verifiedFacts": "F1有当期外观以及分格审阅记录，F2仅有分格审阅。",
+        "openGaps": "F2缺外观资料，两区正式完成面验收未证。",
+        "actionAndApproval": "项目面层负责人核F2，授权地坪文书员留原分格与待补栏。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "更新状态前核对的证据",
+    "recoveryAcceptanceCriteria": "构件由施工质量复核人核标高证据，地坪另由项目面层负责人查分区、外观与样板。两个结果都看签认。",
+    "defenseLayerNote": "上报时基座与地坪各有编号与状态，原样板、原测量和变更版次留档。"
+  },
+  "payAndCerts": {
+    "title": "同为按面积报价，也要拆等工和返场",
+    "summary": "要先问石砌按部位工程量还是班次，水磨石按完成面积还是整修数。不同业务停等的时间归属影响实际所得。",
+    "salaryHeading": "薪资口径与报价构成",
+    "salaryBody": "国统局2025年全国规上企业表7建筑业生产制造及有关人员平均69,081元/年，可作建筑施工宽口径。两岗同属建筑用工时没有两套职类工资可相减，不能得同城差额。\n\n石砌问日工、项目、工程量及到场没有料的时数，地坪问分格、成品、返场、样板延期及复查工时。比较带班或负责一处完整交付是否进入薪资档。\n\n把两份同城同级报价转成税前保证年现金与目标年现金，前者除以后者比较固定工资占比。另列返工、待工、社保、劳保和跨项目旅费。",
+    "certs": [
+      {
+        "name": "石砌体工种、材料和图纸",
+        "officialScope": "大典6-29-01-02支持石工选材及砌筑任务。实际兼砌筑工时，2023版国家职业标准的五级是技能评价，独立与施工准入和实际聘用不同。",
+        "workplaceBoundary": "砌体位置可查GB 50203第7.3节。现行按GB 55007等强制规范，旧第7.1.10和7.2.1条已废止。班组自检不能替施工和监理项目签认。",
+        "verificationTips": "问自己核哪一类石砌体、哪个单位培训，项目是按技能等级定岗还是另有资格要求。",
+        "officialLinks": [
+          {
+            "label": "职业分类大典 石工",
+            "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=535",
+            "note": "2022版PDF第535页印页528，6-29-01-02列天然石料选材、加工、砌筑、维修、养护，与邻栏砌筑工6-29-01-01有区别。"
+          },
+          {
+            "label": "砌筑工国家职业标准2023年版",
+            "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/zyyjnpj/202304/W020230414729511788159.pdf#page=5",
+            "note": "PDF第5至6页，6-29-01-01职业、五个等级和申报条件。按兼任砌筑工情况讨论，不把评价套成石工本身的执业资格。"
+          },
+          {
+            "label": "GB 50203—2011 砌体结构工程质量验收规范",
+            "href": "https://jncc.jinan.gov.cn/cms_files/jcms1/web19/site/attach/0/86c3edc22a0045f89f6b929ffc81bb94.pdf?fileName=86c3edc22a0045f89f6b929ffc81bb94.pdf#page=31",
+            "note": "PDF第30至32页石砌体第7章，7.1.1核砌体类型，7.3及表7.3.1定位石砌体尺寸、位置。7.1.10及7.2.1已由GB 55007公告附件废止。"
+          },
+          {
+            "label": "住建部发布 GB 55007—2021 砌体结构通用规范",
+            "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2021/art_17339_761188.html",
+            "note": "自2022年1月1日实施，全条文强制，不一致时按该规范。公告附件第2项列GB 50203的7.1.10、7.2.1等废止条款。"
+          },
+          {
+            "label": "《建设工程质量管理条例》",
+            "href": "https://xzfg.moj.gov.cn/front/law/detail?LawID=537",
+            "note": "2019年二次修订，第16、28至33、37条分别核验收组织、材料与隐蔽检查、职工教育培训和监理签认。"
+          }
+        ]
+      },
+      {
+        "name": "水磨石面层和预制板块",
+        "officialScope": "GB 50209 第5.4节对应水磨石面层，第6.4节列包括水磨石板块的预制板块。现制与预制据此分别找材料和检验。",
+        "workplaceBoundary": "这两个节次是工程验收对象，对人没有发证效力。项目质量控制遇冲突按全文强制的 GB 55032 等，企业技能与签审分别核。",
+        "verificationTips": "询问负责现制、整修还是预制铺装，找单位培训与质量交付，不能只看熟练工叫法。",
+        "officialLinks": [
+          {
+            "label": "GB 50209—2010 水磨石面层",
+            "href": "https://jncc.jinan.gov.cn/cms_files/jcms1/web19/site/attach/0/b0b0fb7faa5342c49061445cfae5da53.pdf?fileName=b0b0fb7faa5342c49061445cfae5da53.pdf#page=39",
+            "note": "PDF第39至41页第5.4节，5.4.1颜色与图案按设计，5.4.12表面及石粒外观。第60页起第6.4节另有预制板块面层。"
+          },
+          {
+            "label": "职业分类大典 装饰装修工",
+            "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=545",
+            "note": "2022版PDF第545页装饰装修工6-29-04-01，含陶瓷饰面装饰工、地坪铺装工，不能普遍等同任一种项目签审或国外固定职业。"
+          },
+          {
+            "label": "住建部发布 GB 55032—2022 建筑与市政工程施工质量控制通用规范",
+            "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2024/art_17339_767714.html",
+            "note": "公告号2022年第117号，2023年3月1日实施，全条文强制，覆盖冲突条款及公布废止清单。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "招聘与工作交接",
+    "interviewChecklistQuestions": [
+      {
+        "label": "先确认施工面",
+        "question": "负责的是基座或墙段，还是按分格交一片地坪？哪个节点可独立工作？"
+      },
+      {
+        "label": "看看谁带教",
+        "question": "新人能读到原测量、样板及复验反馈，还是先长期辅助？"
+      },
+      {
+        "label": "费用向谁确认",
+        "question": "换工区、返场、复核和停工分别算哪些工时，付款方是否相同？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "纸面作品",
+    "title": "两条互相独立的工区质量资料线",
+    "summary": "读取本页GB 50203 PDF第30至32页、质量条例第29至30条，以及GB 50209 PDF第39至41页。旧资料按现行强制规范筛选，作品只交纸面索引。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "石匠",
+        "badge": "A轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "用GB 50203 PDF第30页第7.1.1条编石砌体类型卡，验收能按原文复查适用对象和缺少的项目资料。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "用GB 50203 PDF物理第32页表7.3.1制作空白检查索引，顶面标高对应基础和墙砌体的适用字段，写毫米和原证。试做的+4毫米是模拟差值，不作实际验收结论。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "按质量条例第29条给一张带缺件的材料检验提交页，验收能核待补内容、书面记录与签字。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "按质量条例第30条交一张隐蔽检查的职责图，要求第三人能找到条文、检查记录和通知角色。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "水磨石工与整修工",
+        "badge": "B轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "按GB 50209第39至40页第5.4节画一张分区到样板关系图，验收能定位颜色和图案的设计依据。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "用同一PDF第41页第5.4.12条写出一份空白外观简报，验收能区分表面和石粒观察字段。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "用GB 50209 PDF物理第41页5.4.11及5.4.12分别做面层与下一层的结合证据、面层外观两个纸面检查目录。记录哪条从小锤检查记录取证，哪条从外观记录取证，绝不做实物检查。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "提交第39至41页来源绑定的面层资料清单，让同伴指出一项面层证据和一项仍未经授权的状态。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "在同一张平面示意里圈两种资料",
+    "summary": "为石砌部位、地面分区各写出一条报告索引，再选择自己愿不愿意反复复核该类交付。",
+    "skillsHeading": "技能准备",
+    "skillsOptions": [
+      {
+        "id": "skills-1",
+        "track": "roleA",
+        "label": "认基座位置记录",
+        "summary": "懂得原测值对应哪个构件和参照，不能照抄同层别件。",
+        "interviewQuestions": [
+          "基座实测由班组还是项目人员归档？"
+        ]
+      },
+      {
+        "id": "skills-2",
+        "track": "roleA",
+        "label": "石砌材料归档",
+        "summary": "找材料和砂浆报告，区分收到及复核。",
+        "interviewQuestions": [
+          "怎样查指定部位的原材料和验收？"
+        ]
+      },
+      {
+        "id": "skills-3",
+        "track": "roleB",
+        "label": "按面区对照图样",
+        "summary": "知道分格线、样板和成品复查不是同一张记录。",
+        "interviewQuestions": [
+          "是否有专人定版与追样板？"
+        ]
+      },
+      {
+        "id": "skills-4",
+        "track": "roleB",
+        "label": "整修回写到正确区",
+        "summary": "记外观待证、已复查与正式绩效或质量结果。",
+        "interviewQuestions": [
+          "谁给面层的返验反馈和整修安排？"
+        ]
+      }
+    ],
+    "conditionsHeading": "工作条件",
+    "conditionsOptions": [
+      {
+        "id": "conditions-1",
+        "track": "roleA",
+        "label": "工地层级与交通",
+        "summary": "核随部位换工点以及相关有薪时间。",
+        "interviewQuestions": [
+          "雇主是石工班组、直接工程单位或劳务公司？"
+        ]
+      },
+      {
+        "id": "conditions-2",
+        "track": "roleB",
+        "label": "室内工况",
+        "summary": "核防护、粉尘噪声、地坪姿势和多次返场。",
+        "interviewQuestions": [
+          "现场工时是否另计准备和返修？"
+        ]
+      },
+      {
+        "id": "conditions-3",
+        "track": "roleB",
+        "label": "样板与工序安排",
+        "summary": "核面层变更归口和有薪等候。",
+        "interviewQuestions": [
+          "因它方未交基面而滞留怎么算？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "如果基座实测超差，石工要交什么原始记录、质量负责人是谁？",
+      "我交的是现制水磨石面层、预制板块还是旧地面整修？样板和成品复验怎么定？"
+    ],
+    "crossTrackNote": "做石砌转地面要习惯按区汇报完成面，做地面转石砌要分材料、部位、控制点与批准角色。",
+    "offlinePrintHint": "用空白平面和两栏状态，不画操作方案、不填项目真实数据。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "5 分钟记基座标高或面层待验",
+    "summary": "任选一轨，用纸面报送所需的时点、版次、单位、比率、复核及登记，保留原件。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可对照的公开原件：",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "离线题面：",
+    "factSummarySegments": [
+      {
+        "text": "大厅 H9 周四17:00、V6，基座 B1 顶面804毫米，B2没有实测。模拟项目参照为800毫米。没有石砌正式验收。"
+      },
+      {
+        "text": "地坪 F1 有本版分格及样板外观审阅，F2 只有分格审阅。未见正式面层验收签认。"
+      },
+      {
+        "text": "施工质量复核人核A，授权石工记录员录；项目面层负责人核B，授权地坪文书员录。现用版图、原值、分区文件和截点保留。"
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "GB 50203—2011 砌体结构工程质量验收规范",
+        "href": "https://jncc.jinan.gov.cn/cms_files/jcms1/web19/site/attach/0/86c3edc22a0045f89f6b929ffc81bb94.pdf?fileName=86c3edc22a0045f89f6b929ffc81bb94.pdf#page=31",
+        "note": "PDF第30至32页石砌体第7章，7.1.1核砌体类型，7.3及表7.3.1定位石砌体尺寸、位置。7.1.10及7.2.1已由GB 55007公告附件废止。"
+      },
+      {
+        "label": "GB 50209—2010 水磨石面层",
+        "href": "https://jncc.jinan.gov.cn/cms_files/jcms1/web19/site/attach/0/b0b0fb7faa5342c49061445cfae5da53.pdf?fileName=b0b0fb7faa5342c49061445cfae5da53.pdf#page=39",
+        "note": "PDF第39至41页第5.4节，5.4.1颜色与图案按设计，5.4.12表面及石粒外观。第60页起第6.4节另有预制板块面层。"
+      }
+    ],
+    "rubricTitle": "每轨检查四项",
+    "rubricHeading": "交卷核对",
+    "rubricPassRule": "任选一轨，完成共用两项与本轨两项即通过。",
+    "rubricItems": [
+      "共用：写H9、周四17:00、V6，分母及本轨单位。",
+      "共用：写本轨复核和登记，保留截点及原件。",
+      "A轨：B1高4毫米，实测1/2件，B2缺实测。",
+      "A轨：两件石砌正式验收未知。",
+      "B轨：双证1/2区，F2缺样板外观审阅。",
+      "B轨：两区正式面层验收未知。"
+    ],
+    "taskA": {
+      "title": "交基座标高资料",
+      "instruction": "算一件偏差及有实测占两件的比例，写另一件及验收待证，列两角色。"
+    },
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "H9 周四17:00、V6，B1 较800毫米参照值高4毫米；B2缺实测。两件中已有实测记录1/2件。施工质量复核人查确切点位，请授权石工记录员回链到原测记录及截点，随后再查B2原值。两件石砌正式验收无凭据，先写未知。后续只补该点原记录，不能用邻接地面的完成面信息代填。",
+    "taskB": {
+      "title": "交面层材料缺件",
+      "instruction": "算本版双证比例，指出缺项，明确无验收凭据及复核和登记。"
+    },
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "H9 周四17:00、V6，F1 分格与样板外观审阅齐，F2只有分格；两区齐1/2区。由项目面层负责人核F2的外观材料，授权地坪文书员依截点记待补，保留分区与原文书。面层正式验收两区都未知，不把样板证据抄成整区验收。补审阅时要核同版样板和实际区域，保留已经收到的分格资料。"
+  },
+  "tools": {
+    "title": "按下一步行动选工具",
+    "summary": "先想每天在单个构件还是整片地面看结果，再决定需要测兴趣、查工况还是追问雇主。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "方向未定",
+        "meta": "60 题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "description": "对照构件、图案和质量复查的兴趣。",
+        "purposeHint": "60题用于探索方向。",
+        "ctaLabel": "看职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "条件核对",
+        "meta": "94 题",
+        "tone": "roleB",
+        "title": "职业测试",
+        "description": "核工地节奏、体力和协作感受。",
+        "purposeHint": "94题用于核工作方式。",
+        "ctaLabel": "核对工作方式",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "继续比岗",
+        "meta": "两岗对照",
+        "tone": "neutral",
+        "title": "双岗对比",
+        "description": "另比石材铺设或工程质量工作。",
+        "purposeHint": "想再换一对。",
+        "ctaLabel": "重选对比岗位",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "准备面试",
+        "meta": "探索工作表",
+        "tone": "accent",
+        "title": "职业探索工作表",
+        "description": "写下实际工种、样板和复验责任。",
+        "purposeHint": "有招聘信息待问。",
+        "ctaLabel": "记录面试问题",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "继续看两岗档案",
+    "profileLinks": [
+      {
+        "label": "石匠",
+        "href": "/zh/career/jobs/stonemasons"
+      },
+      {
+        "label": "水磨石工与整修工",
+        "href": "/zh/career/jobs/terrazzo-workers-and-finishers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "现制水磨石和铺预制水磨石板是一个交付吗？",
+      "answer": "整体面层与预制块面层有不同章节和交付资料。先核负责的是分格成面、板块铺装还是修复维护。"
+    },
+    {
+      "id": "faq-2",
+      "question": "地面验过能说明石砌基座也合格吗？",
+      "answer": "两份检查对象与报验链不同。核各自有效的部位、依据和批准人，界面一致也不能互相代签。"
+    },
+    {
+      "id": "faq-3",
+      "question": "面层磨痕一定是石工的问题吗？",
+      "answer": "先区分石砌构件外观与水磨石分区，再查图样、面层记录和复验；相邻区域只提供问题定位。"
+    },
+    {
+      "id": "faq-4",
+      "question": "怎样知道结算面积算了什么，定级有没有空间？",
+      "answer": "石砌先分固定工日和质量验收后的块件或工程量奖励，水磨石先列月度保底、确认面积计件以及返场整修结算。问样板交验或基座质量复核是否纳入定级；只扫屑、搬料而不参与检验复核时，要问真实轮岗安排。同城同级以书面税前保证和目标收入、实际有薪班次核算，驻点补助和报销分栏。"
+    },
+    {
+      "id": "faq-5",
+      "question": "2026 年图表能自动验收两个工区吗？",
+      "answer": "表格可核部位号、记原值和样板漏件。构件与地面实测、观感、验收责任仍需由相应人员核实和签认。"
+    },
+    {
+      "id": "faq-6",
+      "question": "学会砌石能否应聘地坪整修？",
+      "answer": "可用读图和材料意识作基础，同时展示能跟分格和外观证据，核雇主具体产品与带教。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "cn-docs",
+      "title": "中国大陆原件与实务样本",
+      "links": [
+        {
+          "label": "职业分类大典 石工",
+          "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=535",
+          "note": "2022版PDF第535页印页528，6-29-01-02列天然石料选材、加工、砌筑、维修、养护，与邻栏砌筑工6-29-01-01有区别。"
+        },
+        {
+          "label": "职业分类大典 装饰装修工",
+          "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=545",
+          "note": "2022版PDF第545页装饰装修工6-29-04-01，含陶瓷饰面装饰工、地坪铺装工，不能普遍等同任一种项目签审或国外固定职业。"
+        },
+        {
+          "label": "GB 50203—2011 砌体结构工程质量验收规范",
+          "href": "https://jncc.jinan.gov.cn/cms_files/jcms1/web19/site/attach/0/86c3edc22a0045f89f6b929ffc81bb94.pdf?fileName=86c3edc22a0045f89f6b929ffc81bb94.pdf#page=31",
+          "note": "PDF第30至32页石砌体第7章，7.1.1核砌体类型，7.3及表7.3.1定位石砌体尺寸、位置。7.1.10及7.2.1已由GB 55007公告附件废止。"
+        },
+        {
+          "label": "住建部发布 GB 55007—2021 砌体结构通用规范",
+          "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2021/art_17339_761188.html",
+          "note": "自2022年1月1日实施，全条文强制，不一致时按该规范。公告附件第2项列GB 50203的7.1.10、7.2.1等废止条款。"
+        },
+        {
+          "label": "GB 50209—2010 水磨石面层",
+          "href": "https://jncc.jinan.gov.cn/cms_files/jcms1/web19/site/attach/0/b0b0fb7faa5342c49061445cfae5da53.pdf?fileName=b0b0fb7faa5342c49061445cfae5da53.pdf#page=39",
+          "note": "PDF第39至41页第5.4节，5.4.1颜色与图案按设计，5.4.12表面及石粒外观。第60页起第6.4节另有预制板块面层。"
+        },
+        {
+          "label": "住建部发布 GB 55032—2022 建筑与市政工程施工质量控制通用规范",
+          "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2024/art_17339_767714.html",
+          "note": "公告号2022年第117号，2023年3月1日实施，全条文强制，覆盖冲突条款及公布废止清单。"
+        },
+        {
+          "label": "《建设工程质量管理条例》",
+          "href": "https://xzfg.moj.gov.cn/front/law/detail?LawID=537",
+          "note": "2019年二次修订，第16、28至33、37条分别核验收组织、材料与隐蔽检查、职工教育培训和监理签认。"
+        },
+        {
+          "label": "砌筑工国家职业标准2023年版",
+          "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/zyyjnpj/202304/W020230414729511788159.pdf#page=5",
+          "note": "PDF第5至6页，6-29-01-01职业、五个等级和申报条件。按兼任砌筑工情况讨论，不把评价套成石工本身的执业资格。"
+        },
+        {
+          "label": "国家统计局2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "2026年5月15日公布。教育表2/5为所有岗位；表7生产制造及有关人员制造业79,182、建筑业69,081元/年；不可直接报具体工种价格。"
+        }
+      ]
+    },
+    {
+      "id": "identity-tasks",
+      "title": "固定职业境外任务参照",
+      "links": [
+        {
+          "label": "美国 O*NET 石匠",
+          "href": "https://www.onetonline.org/link/summary/47-2022.00",
+          "note": "固定职业的石料砌筑、位置和构筑物任务。"
+        },
+        {
+          "label": "美国 O*NET 水磨石工与整修工",
+          "href": "https://www.onetonline.org/link/summary/47-2053.00",
+          "note": "支持水磨石完成面、分格及表面工作的职业身份。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,602 @@
+{
+  "pairId": "occupational-therapy-aides-vs-occupational-therapy-assistants",
+  "locale": "en",
+  "title": "Occupational Therapy Aides vs. Occupational Therapy Assistants: Work, Pay, and Training",
+  "shortTitle": "Occupational Therapy Aides vs. Occupational Therapy Assistants",
+  "description": "Compare OT aide and occupational therapy assistant duties, supervision, U.S. pay and training. Test a real checklist on paper before choosing a path.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A client arrives to practice getting dressed after an injury. One worker checks that the room and materials are ready; another carries out an assigned activity and tells the occupational therapist what happened. An occupational therapy aide supports room preparation, supplies and delegated tasks. An occupational therapy assistant (OTA) delivers assigned therapy activities and records observations under occupational therapist (OT) supervision. Choose the aide route to explore support work sooner; explore OTA education if direct activity delivery and professional responsibility justify the longer preparation. Both roles can involve clients, but neither title makes a person the independent owner of the OT treatment plan.",
+    "roleA": {
+      "badgeTitle": "Occupational therapy aide",
+      "riasecLabel": "Holland SRC",
+      "aliases": "OT aide; rehabilitation aide",
+      "keywords": "Room readiness, equipment, scheduling, handoffs"
+    },
+    "roleB": {
+      "badgeTitle": "Occupational therapy assistant",
+      "riasecLabel": "Holland SRC",
+      "aliases": "OTA; certified occupational therapy assistant",
+      "keywords": "Activity delivery, observations, adaptive equipment, documentation"
+    },
+    "interviewBoundaryTitle": "Find the actual handoff",
+    "interviewBoundaryQuestions": [
+      "Which room preparation and client-related tasks are assigned to an aide, and who supervises each?",
+      "Which activities does the OTA carry out under the OT plan, and how are observations reviewed?"
+    ],
+    "riasecBoundaryNote": "The badges rank the three highest dimensions in FermatMind interestRelease vectors. Its separate interest codes are SRC for aides and SCR for assistants. Interest describes possible work preferences; it does not establish clinical ability, certification or permission to practice."
+  },
+  "topology": {
+    "title": "One appointment, two distinct contributions",
+    "summary": "In an outpatient visit, the occupational therapist evaluates the client and directs the plan. The aide prepares the space and reports problems; the assistant uses assigned activities and communicates observations back to the therapist. The exact delegation and supervision depend on the state, setting and employer. A hospital, school or skilled nursing facility may arrange the handoff differently, so use the job description to identify the real work and the person responsible for supervision.",
+    "ariaLabel": "Aide preparation and assistant activity delivery feed a supervised therapist plan.",
+    "leftZoneTitle": "Aide support",
+    "leftSteps": [
+      {
+        "title": "Prepare",
+        "detail": "Check assigned room, supplies and equipment against local instructions."
+      },
+      {
+        "title": "Report",
+        "detail": "Tell the designated supervisor when a required item is unavailable or its status is unclear."
+      },
+      {
+        "title": "Reset",
+        "detail": "Complete assigned non-client support and hand off any unresolved item."
+      }
+    ],
+    "centerZoneTitle": "OT plan and supervision",
+    "upperBridge": {
+      "title": "Before the appointment",
+      "line1": "The OT directs the therapy plan.",
+      "line2": "Aides and assistants follow authorized assignments."
+    },
+    "lowerBridge": {
+      "title": "After the appointment",
+      "line1": "The assistant reports observations.",
+      "line2": "The OT interprets and decides plan changes."
+    },
+    "rightZoneTitle": "Assistant contribution",
+    "rightSteps": [
+      {
+        "title": "Review",
+        "detail": "Review the plan and the activity assigned by the OT."
+      },
+      {
+        "title": "Carry out",
+        "detail": "Deliver assigned activities with required supervision and notice the client’s response."
+      },
+      {
+        "title": "Document",
+        "detail": "Record observations and communicate concerns for the OT’s review."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before comparing the title",
+    "summary": "The first rows show the decision points; expand for tools and materials, approval and supervision, working conditions, and change of direction.",
+    "roleAColumn": "Occupational therapy aide",
+    "roleBColumn": "Occupational therapy assistant",
+    "expandButtonLabel": "Show 4 more rows",
+    "collapseButtonLabel": "Show less",
+    "rows": [
+      {
+        "id": "r0",
+        "dimension": "Output",
+        "roleA": "Room and equipment readiness, supply and scheduling information, plus a clear report when something is missing. A checklist is a support record rather than permission to change care.",
+        "roleB": "Delivery of assigned activities and records of participation or observed response. The assistant reports information the therapist can use to decide whether the plan needs review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r1",
+        "dimension": "Client interaction",
+        "roleA": "May escort clients or assist with selected tasks when delegated and supervised under state and facility rules. A job title alone does not establish authority for treatment.",
+        "roleB": "Works with clients on assigned activities within the OT plan and supervision requirements. Distinguish objective observations from a diagnosis or independent evaluation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r2",
+        "dimension": "Work setting",
+        "roleA": "Aide positions exist in hospitals, therapy offices and nursing facilities. Ask whether a role serves OT alone or supports other rehabilitation services as well.",
+        "roleB": "Assistant positions exist across hospitals, nursing facilities, therapy offices, home health and educational services. The setting changes scheduling, travel and documentation needs.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r3",
+        "dimension": "Training",
+        "roleA": "A high school diploma or equivalent and on-the-job training are the BLS entry profile. An aide job offers exposure but does not by itself confer an OTA license.",
+        "roleB": "An accredited associate-level program is the BLS typical entry; ACOTE also lists bachelor-level programs. Fieldwork, certification eligibility and state licensing add time and expense.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r4",
+        "dimension": "Tools and materials",
+        "roleA": "Room checklist, scheduling system, treatment materials and assigned equipment cleaning supplies. Product choice and cleaning procedure follow the employer and manufacturer, not a generic paper exercise.",
+        "roleB": "Treatment plan, activity materials, adaptive equipment and documentation system. Select or modify interventions only within the OT’s direction, the person’s competence and state rules.",
+        "defaultVisible": false
+      },
+      {
+        "id": "r5",
+        "dimension": "Approval and supervision",
+        "roleA": "The supervising practitioner decides which support work is delegated. California imposes extra conditions on client-related aide tasks; Texas defines on-site contact for aide supervision.",
+        "roleB": "The supervising OT retains plan responsibility. California requires weekly plan review and periodic on-site observation; Texas directs the OT to initiate and modify the plan.",
+        "defaultVisible": false
+      },
+      {
+        "id": "r6",
+        "dimension": "Working conditions",
+        "roleA": "Room turnover, standing, moving supplies and interacting with people can make the work physically and emotionally demanding. Ask about lifting rules, staffing and how interruptions are handled.",
+        "roleB": "Delivering activities, assisting movement and documenting observations can combine physical effort with emotional demands. Ask about safe handling, travel, documentation time and caseload expectations.",
+        "defaultVisible": false
+      },
+      {
+        "id": "r7",
+        "dimension": "Change of direction",
+        "roleA": "An aide can investigate the environment before paying for a degree, but hours at work do not replace accredited education or licensing requirements. Check school admission prerequisites separately.",
+        "roleB": "The assistant route takes a larger educational commitment before entry and requires ongoing credential maintenance. Moving toward OT requires a separate OT education and licensing pathway.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A missing clearance before a visit",
+    "summary": "This is a paper scenario, not a clinical protocol. A tray table on a room-monitoring checklist is marked not cleaned before an appointment. No one has established the cause, the correct product, or whether the room is ready. The aide and assistant see the same status but have different contributions.",
+    "triggerLabel": "Trigger: ",
+    "triggerBody": "A room record shows a tray table is not cleaned. The scheduled activity and client information are not supplied.",
+    "triggerCaveat": "A checklist status alone does not establish who is authorized to clean, when a room can be used, or whether an intervention should be changed.",
+    "rows": [
+      {
+        "stage": "Report the issue",
+        "roleLabel": "Occupational therapy aide",
+        "tone": "roleA",
+        "verifiedFacts": "The tray status is not cleaned; other equipment and room conditions remain unknown.",
+        "openGaps": "The assigned cleaning procedure, designated worker and clearance are not in the record.",
+        "actionAndApproval": "Report the status to the designated supervisor. Do not mark it clean or release the room on an assumption."
+      },
+      {
+        "stage": "Protect the handoff",
+        "roleLabel": "Occupational therapy assistant",
+        "tone": "roleB",
+        "verifiedFacts": "The assistant knows only that the tray is not cleared; there is no information about a client response.",
+        "openGaps": "The OT plan, facility policy and clearance are not supplied.",
+        "actionAndApproval": "Notify the OT and designated staff and await the appropriate direction. Do not independently rewrite the plan or document an event that did not occur."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When is the handoff complete?",
+    "recoveryAcceptanceCriteria": "The designated person confirms the room status using the facility’s procedure, and the OT or other authorized person determines whether the assigned activity can proceed. The record identifies the remaining uncertainty and recipient; it does not invent a time or a signature.",
+    "defenseLayerNote": "California and Texas have different aide supervision rules. This illustration does not assign a universal approval chain or authorize either reader to work with a real client."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and permission to work",
+    "summary": "Use national distributions as context, then compare actual offers and the cost and timing of entering each route.",
+    "salaryHeading": "What do national wages measure?",
+    "salaryBody": "An aide at the 90th percentile ($70,200) earns more than the assistant 10th percentile ($51,490), although the assistant median is higher. O*NET’s official reproduction of May 2025 BLS OEWS national annual wages shows aide SOC 31-2012 at the 10th, 25th, 50th, 75th and 90th percentiles: $29,430, $35,920, $39,160, $46,780 and $70,200. For assistant SOC 31-2011 the same points are $51,490, $61,710, $72,300, $79,160 and $89,780. These are two exact occupational categories in the same national period and unit, so medians differ by $33,140; they are not a prediction for two individuals. OEWS covers wage and salary employees and measures straight-time gross wages; overtime premiums and benefits are excluded.\n\nAn aide offer may be hourly and a clinic may schedule full-time or part-time hours. OTA offers can also specify hourly or annual pay, and evenings or weekends may be part of a schedule. The actual package can include differentials, paid leave or employer-paid costs, but none is guaranteed by the occupation. The aide route may generate earnings earlier; an accredited OTA program can require tuition, fees, transport, fieldwork time and borrowing before licensed work begins. Compare net education cost after grants, loan repayment and interest, and paid hours available during training. A five-year comparison must use your own dates and offers rather than multiplying a national median by five.\n\nFor offers in the same locality and setting, convert base pay using guaranteed paid hours, not assumed overtime. List shift premiums, paid leave, health coverage, license or exam fees, travel and paid documentation separately. For an OTA program subtract grants from total attendance costs while keeping loans as debt, not free aid. Compare cumulative earnings after training costs by year five and test a slower graduation or fewer work hours. This exposes the timing trade-off without claiming either route guarantees a higher personal return.",
+    "certs": [
+      {
+        "name": "Aide training and delegated work",
+        "officialScope": "BLS describes high school or equivalent and on-the-job training as the entry pattern. Aide delegation and supervision depend on state law.",
+        "workplaceBoundary": "An employer’s training or an aide certificate is not an OTA state license and does not authorize independent evaluation.",
+        "verificationTips": "Ask for written job duties, training and supervision procedures, then check the state board.",
+        "officialLinks": [
+          {
+            "label": "BLS entry profile",
+            "href": "https://www.bls.gov/ooh/Healthcare/Occupational-therapy-assistants-and-aides.htm"
+          },
+          {
+            "label": "California supervision rules",
+            "href": "https://www.bot.ca.gov/board_activity/laws_regs/cc_regulations.shtml"
+          }
+        ]
+      },
+      {
+        "name": "ACOTE education and NBCOT COTA",
+        "officialScope": "For U.S.-educated candidates, NBCOT identifies graduation from an ACOTE-accredited entry-level OTA program as a COTA exam eligibility requirement.",
+        "workplaceBoundary": "Program accreditation, exam eligibility and certification are distinct from the state license to practice. Candidate status is not the same as accredited status.",
+        "verificationTips": "Check the current program status, fieldwork arrangements, exam eligibility and fees directly.",
+        "officialLinks": [
+          {
+            "label": "ACOTE school directory",
+            "href": "https://acoteonline.org/all-schools/"
+          },
+          {
+            "label": "NBCOT eligibility",
+            "href": "https://www.nbcot.org/get-certified/eligibility"
+          }
+        ]
+      },
+      {
+        "name": "State OTA licensure",
+        "officialScope": "State boards set licensing requirements and supervise practice. California and Texas both specify supervision and limits on delegation.",
+        "workplaceBoundary": "Do not treat national certification, an employer offer or experience in another state as the state license itself.",
+        "verificationTips": "Check the destination board’s current application, supervision and renewal requirements before committing to a program.",
+        "officialLinks": [
+          {
+            "label": "California board rules",
+            "href": "https://www.bot.ca.gov/board_activity/laws_regs/cc_regulations.shtml"
+          },
+          {
+            "label": "Texas board rules",
+            "href": "https://ptot.texas.gov/wp-content/uploads/2026/06/OT-Rules-June-2026.pdf"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "What to compare in an offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay and hours",
+        "question": "What are the base rate, guaranteed hours, paid documentation time and shift differentials?"
+      },
+      {
+        "label": "Training",
+        "question": "Which training, exam, renewal and fieldwork costs are paid, and when?"
+      },
+      {
+        "label": "Practice",
+        "question": "Who is the supervising OT and what process handles a concern during a visit?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day exploration",
+    "title": "Build two separate paper portfolios",
+    "summary": "Choose either track or compare both. These are research and communication exercises, not clinical practice, certification or a promise of employment. Use the linked public sources and avoid real patient information. Each week produces a distinct artifact you can check and discuss.",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "Aide support track",
+        "badge": "Aide",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the O*NET aide profile to create a one-page map with four named tasks and two examples of information that must be handed to a supervisor. For each entry, cite the task and identify the proposed recipient as an assumption, not a legal rule."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the CDC monitoring form to make a blank four-surface room-status sheet. Include the three original status categories and a separate unresolved-issue field. Check that an absent item cannot be mistaken for a cleaned item. Do not use a real room."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the CDC Environmental Services guidance on medical equipment and housekeeping surfaces. Draft a one-page question sheet for a facility supervisor covering the responsible worker, equipment manufacturer instructions, product instructions, facility policy and how to report an unresolved status. Check that all five topics appear. This is a paper planning exercise, not permission to select a product or clean equipment."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Using California and Texas supervision sources, draw a two-column comparison of aide delegation and supervision. Identify one verified difference, one shared need for training, and two questions for an employer. Include source links and do not claim the comparison covers other states."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "Assistant exploration track",
+        "badge": "OTA",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "From the O*NET assistant profile, select four reported tasks and sort them into activity delivery, reporting, or equipment support. Add a sentence explaining that a task list does not override the OT plan or state practice rules."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Using California’s OTA supervision rules, draw a three-box flow from OT plan to assigned activity to assistant observation and OT review. Include who can modify the plan and distinguish contribution to evaluation from independent evaluation."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the ACOTE directory and NBCOT eligibility page to make a program comparison worksheet with accreditation status, degree level, fieldwork, projected attendance cost and exam eligibility. Mark unknown fields as questions, not as established facts."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use Cape Fear Community College’s public 2025–2027 OTA cost table to create a semester-by-semester education-cost timeline. Identify the in-state or out-of-state column, list tuition and fees separately from books and supplies, and note that immunizations and other costs vary. Use Federal Student Aid’s net-price guidance: list hypothetical grants separately from loans and label assumptions. Add unpaid fieldwork time and any illustrated wage as unknown unless you have a documented offer. The dated table is a practice source, not a current quote or a promise of admission."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Use the columns independently. A skill you want to develop and a condition you cannot accept are different decisions; these are prompts, not a combined suitability score.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "s1",
+        "label": "Accurate handoff",
+        "summary": "Record the room status and send an unresolved item to the right person.",
+        "interviewQuestions": [
+          "How is an incomplete setup handed to the next shift?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "s2",
+        "label": "Observation and documentation",
+        "summary": "Describe what occurred without adding a clinical conclusion that is outside the assignment.",
+        "interviewQuestions": [
+          "How does the OT review an assistant’s notes?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "s3",
+        "label": "Organization",
+        "summary": "Keep supplies and assigned work traceable when priorities change.",
+        "interviewQuestions": [
+          "What records and training will a new hire use?"
+        ]
+      },
+      {
+        "id": "s4",
+        "label": "Communication",
+        "summary": "Listen to a client or colleague and report uncertainty clearly.",
+        "interviewQuestions": [
+          "Who can a new staff member contact during an unfamiliar situation?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "c1",
+        "label": "Physical demands",
+        "summary": "Standing, equipment movement and assisting clients can be part of the environment; the exact demands differ by role and facility.",
+        "interviewQuestions": [
+          "What equipment and assistance are available for safe handling?"
+        ]
+      },
+      {
+        "id": "c2",
+        "label": "Schedule and travel",
+        "summary": "An offer may include evening, weekend or travel obligations.",
+        "interviewQuestions": [
+          "Which hours are guaranteed and how are changes communicated?"
+        ]
+      },
+      {
+        "id": "c3",
+        "label": "Education commitment",
+        "summary": "OTA education requires a financial and time commitment before the credential and state application.",
+        "interviewQuestions": [
+          "Can the program provide its current fieldwork schedule and full cost?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "c4",
+        "label": "Supervision access",
+        "summary": "Work with clients requires an identified supervision arrangement that fits the state and setting.",
+        "interviewQuestions": [
+          "Who is available for a concern and how quickly can they respond?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does the first month of training look like?"
+    ],
+    "crossTrackNote": "A high interest in one task does not erase an unacceptable working condition. Use the two lists separately and revisit them after a job shadow or an admissions conversation.",
+    "offlinePrintHint": "Save your selected questions for an informational conversation; avoid including real patient information."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute room-status handoff",
+    "summary": "Choose one track. Use a paper-only simulation based on the CDC terminal-cleaning monitoring form; do not inspect or clean an actual room. The form supplies the rows and status choices, while the four statuses below are invented for this exercise.",
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "CDC environmental monitoring checklist, one page",
+        "href": "https://www.cdc.gov/infection-control/media/pdfs/Guidelines-Environmental-Cleaning-Checklist-2010-P.pdf",
+        "note": "The form names the four surfaces and the Cleaned, Not Cleaned and Not Present in Room columns. The selected data are an exercise, not a CDC case."
+      }
+    ],
+    "factSummaryHeading": "Exercise material: ",
+    "factSummarySegments": [
+      {
+        "text": "Chair: Cleaned. Tray table: Not Cleaned. Bed rails/controls: Not Present in Room. Call box/button: Cleaned. These are all four rows in this exercise; no other surfaces are counted."
+      },
+      {
+        "text": "The form is a monitoring checklist and has an optional field for environmental services staff initials. This exercise provides no cleaner identity, reason for the unclean status, treatment plan or room-clearance authority. Product selection follows institution policy. For this exercise report uncertainty to a designated supervisor; that reporting instruction is a simulation."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: prepare the aide handoff",
+      "instruction": "Count cleaned rows among rows that are present. Write the denominator and fraction. Record the four statuses accurately and explain what you would report and what you cannot declare."
+    },
+    "taskB": {
+      "title": "Track B: prepare the assistant handoff",
+      "instruction": "Count cleaned rows among rows that are present. Write the denominator and fraction. Identify the issue to communicate to the OT and designated staff, and state what cannot be inferred about care."
+    },
+    "rubricTitle": "Check your handoff",
+    "rubricHeading": "Each track checks four items",
+    "rubricPassRule": "Choose one track and meet both common checks plus both checks for your selected track.",
+    "rubricItems": [
+      "Both: Count three present rows and two cleaned, giving 2/3 or about 66.7%.",
+      "Both: Distinguish the absent bed rails from the unclean tray and do not claim room clearance.",
+      "Track A: Preserve the four supplied row statuses in the handoff.",
+      "Track A: Report the unresolved tray to the designated supervisor without changing its status.",
+      "Track B: Notify the OT and designated staff about the tray status.",
+      "Track B: State that no treatment plan or client response can be inferred."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Three of the four listed surfaces are present; two of those three are marked cleaned, or 2/3, about 66.7%. Chair and call box are cleaned, tray table is not cleaned, and bed rails are not present. I would report the tray status to the designated supervisor and retain it as not cleaned until an authorized update. The exercise does not tell me who cleans the table or whether the room is cleared. I would not change a status or claim it is ready merely because the other two present surfaces are marked cleaned.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The record has three present surfaces, of which two are cleaned: 2/3, about 66.7%. The tray is not cleaned; the bed rails are absent rather than unclean. I would notify the OT and designated staff of the tray status and wait for the appropriate room-clearance direction. I cannot infer a client response, a treatment plan, the reason the tray is unclean, or permission to change an activity. This is a paper handoff only; it does not establish that any actual room is safe or ready."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Select the tool that fits your current decision. You do not need to take two assessments in sequence.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Explore interests",
+        "description": "Undecided about a direction? Identify work activities you want to investigate.",
+        "purposeHint": "Undecided about a direction? Identify work activities you want to investigate.",
+        "ctaLabel": "Start interest test",
+        "href": "/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Check work conditions",
+        "description": "Already have a direction? Explore work preferences and conditions that matter to you.",
+        "purposeHint": "Already have a direction? Explore work preferences and conditions that matter to you.",
+        "ctaLabel": "Explore work style",
+        "href": "/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Have two other occupations in mind? Put their responsibilities and entry paths side by side.",
+        "purposeHint": "Have two other occupations in mind? Put their responsibilities and entry paths side by side.",
+        "ctaLabel": "Open comparison",
+        "href": "/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Save your next questions",
+        "description": "Ready to speak with a program or employer? Organize the questions and next actions you want to follow up.",
+        "purposeHint": "Ready to speak with a program or employer? Organize the questions and next actions you want to follow up.",
+        "ctaLabel": "Open worksheet",
+        "href": "/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Explore each occupation",
+    "profileLinks": [
+      {
+        "label": "Occupational therapy aides",
+        "href": "/career/jobs/occupational-therapy-aides"
+      },
+      {
+        "label": "Occupational therapy assistants",
+        "href": "/career/jobs/occupational-therapy-assistants"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq0",
+      "question": "Is an aide the same as an OTA?",
+      "answer": "No. An aide supports the therapy service through preparation and delegated work; an OTA carries out assigned interventions and contributes observations under an occupational therapist’s supervision. Titles can overlap in a posting, so inspect the actual duties and state rules rather than assuming an aide has an OTA license."
+    },
+    {
+      "id": "faq1",
+      "question": "Can an aide provide care to a client?",
+      "answer": "Selected client-related tasks can be delegated in some states under specific conditions. California requires the OT to consider predictability, a stable situation, prior client performance and the aide’s competence; client-related aide work requires direct in-sight supervision under its law. Texas defines supervision of aides as on-site contact with immediate ability to respond. Neither example is a nationwide authorization."
+    },
+    {
+      "id": "faq2",
+      "question": "Does aide experience replace OTA education?",
+      "answer": "No. It can help you learn about a workplace, but the COTA exam route for U.S.-educated candidates identifies graduation from an ACOTE-accredited OTA program. Review admission prerequisites, program status and fieldwork timing, then check the destination state’s licensing process. A candidate program and an accredited program have different statuses."
+    },
+    {
+      "id": "faq3",
+      "question": "What separates certification from a state license?",
+      "answer": "Certification and licensure are distinct decisions. NBCOT determines eligibility for its COTA certification process; a state board controls state licensure and practice requirements. An employer may also set hiring conditions. Confirm all three before assuming a credential, a job offer or experience in another state permits practice."
+    },
+    {
+      "id": "faq4",
+      "question": "How should I compare pay beyond the median?",
+      "answer": "Start with base rate and guaranteed paid hours; list shift differentials, benefits, travel, unpaid documentation and training costs separately. Employers can set grades and raises using role responsibilities, credential requirements and experience, so ask whether those items actually affect the target employer’s pay scale. For an aide role, check whether the job includes meaningful room and team coordination instead of only repetitive errands. For an OTA role, check whether assigned clinical activity and supervised documentation are part of the job. Compare local offers at the same level and convert the hours and benefits consistently; the national distribution is context, not a guaranteed offer."
+    },
+    {
+      "id": "faq5",
+      "question": "Can software or AI do these jobs in 2026?",
+      "answer": "Software can help organize schedules, checklists and draft documentation, but a draft must be checked against actual events and the user’s authority. An aide cannot turn a generated suggestion into independent treatment; an OTA must work within the OT plan and supervision rules. The supervising practitioner and organization remain responsible for decisions under their rules. No replacement percentage follows from a checklist or a software feature."
+    },
+    {
+      "id": "faq6",
+      "question": "Which setting should I investigate first?",
+      "answer": "Choose by the work and conditions you can verify. A therapy office may involve appointments and room turnover, a nursing facility may involve residents and team handoffs, and home health may involve travel. These are possible settings, not promises about an individual shift. Ask about assigned tasks, physical assistance, schedule and access to supervision before accepting a role."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "identity",
+      "title": "Occupation and pay",
+      "links": [
+        {
+          "label": "O*NET aide profile",
+          "href": "https://www.onetonline.org/link/summary/31-2012.00"
+        },
+        {
+          "label": "O*NET OTA profile",
+          "href": "https://www.onetonline.org/link/summary/31-2011.00"
+        },
+        {
+          "label": "BLS Occupational Outlook Handbook",
+          "href": "https://www.bls.gov/ooh/Healthcare/Occupational-therapy-assistants-and-aides.htm"
+        },
+        {
+          "label": "O*NET aide national wage distribution, BLS 2025",
+          "href": "https://www.onetonline.org/link/localwages/31-2012.00?st=CA",
+          "note": "Full Details, United States row."
+        },
+        {
+          "label": "O*NET assistant national wage distribution, BLS 2025",
+          "href": "https://www.onetonline.org/link/localwages/31-2011.00?st=CA",
+          "note": "Full Details, United States row."
+        },
+        {
+          "label": "BLS OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Education, licensing and supervision",
+      "links": [
+        {
+          "label": "California board regulations",
+          "href": "https://www.bot.ca.gov/board_activity/laws_regs/cc_regulations.shtml"
+        },
+        {
+          "label": "Texas board rules, June 2026",
+          "href": "https://ptot.texas.gov/wp-content/uploads/2026/06/OT-Rules-June-2026.pdf"
+        },
+        {
+          "label": "ACOTE school directory",
+          "href": "https://acoteonline.org/all-schools/"
+        },
+        {
+          "label": "NBCOT exam eligibility",
+          "href": "https://www.nbcot.org/get-certified/eligibility"
+        },
+        {
+          "label": "CDC terminal-cleaning checklist",
+          "href": "https://www.cdc.gov/infection-control/media/pdfs/Guidelines-Environmental-Cleaning-Checklist-2010-P.pdf"
+        },
+        {
+          "label": "CDC Environmental Services guidance for healthcare facilities",
+          "href": "https://www.cdc.gov/infection-control/hcp/environmental-control/environmental-services.html",
+          "note": "Medical equipment and housekeeping surfaces sections; facility policy and manufacturer instructions govern the specific setting."
+        },
+        {
+          "label": "Cape Fear Community College OTA estimated cost of attendance",
+          "href": "https://cfcc.edu/occupational-therapy-assistant/estimated-cost-of-attendance/",
+          "note": "Dated 2025–2027 cohort estimate; fees and other costs may change."
+        },
+        {
+          "label": "Federal Student Aid: evaluate aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Compare total cost, grants and scholarships, and loans; check current eligibility and terms."
+        }
+      ]
+    }
+  ]
+}

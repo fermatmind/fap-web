@@ -1,0 +1,542 @@
+{
+  "pairId": "continuous-mining-machine-operators-vs-roof-bolters-mining",
+  "locale": "en",
+  "title": "Continuous Mining Machine Operator vs. Roof Bolter: Extraction or Ground Support?",
+  "shortTitle": "Continuous Miner vs. Roof Bolter",
+  "description": "Compare underground extraction and roof support through their work, training, pay, practical costs, and a paper-only exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "One person works with the machine that cuts and loads material; the other works with the equipment that installs underground roof support. Both contribute to the same underground operation, but their immediate outputs are different: extracted material and equipment status on one side, installed support and location-specific information on the other. Choose between them by comparing the work you want to learn, the physical environment you can accept, and the training offered for the actual assignment.",
+    "roleA": {
+      "badgeTitle": "Continuous mining machine operator",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Also reported as continuous miner, continuous miner operator, or bore miner operator.",
+      "keywords": "Extraction · continuous miner · conveyor · shuttle car"
+    },
+    "roleB": {
+      "badgeTitle": "Roof bolter, mining",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Also reported as roof bolter, bolt machine operator, or underground roof bolter.",
+      "keywords": "Ground support · roof bolting machine · support record"
+    },
+    "interviewBoundaryTitle": "Two questions that separate the jobs",
+    "interviewBoundaryQuestions": [
+      "For the continuous miner: what equipment and material handling system would a new operator learn, and who checks and receives equipment concerns?",
+      "For the roof bolter: what support work is in the assignment, and who checks and communicates the status of each area?"
+    ],
+    "riasecBoundaryNote": "These labels describe interests associated with the occupations in FermatMind's career data. An interest pattern does not establish physical readiness, skill, training, or suitability for underground work."
+  },
+  "topology": {
+    "title": "Two outputs in one underground operation",
+    "summary": "The paths below describe occupational responsibilities, not instructions for working underground. The actual sequence and people responsible depend on the mine and its approved plans.",
+    "ariaLabel": "Three stages for extraction and three stages for roof support, connected by information and supervision.",
+    "leftZoneTitle": "Continuous mining machine operator",
+    "leftSteps": [
+      {
+        "title": "Understand the assignment",
+        "detail": "The operator needs the assigned area, machine, material route, and information relevant to the work from the people responsible for the section."
+      },
+      {
+        "title": "Contribute to extraction",
+        "detail": "A continuous mining machine cuts material and loads it onto a conveyor, shuttle car, or truck. The exact equipment and division of work depend on the mine."
+      },
+      {
+        "title": "Communicate status",
+        "detail": "A machine concern or incomplete assignment needs a clear handoff. A written note is information for the receiving team, not permission to resume work."
+      }
+    ],
+    "centerZoneTitle": "Shared information",
+    "upperBridge": {
+      "title": "Area and assignment",
+      "line1": "The same underground operation needs accurate location-specific information.",
+      "line2": "A record for one area cannot establish the status of another."
+    },
+    "lowerBridge": {
+      "title": "Review and authority",
+      "line1": "Workers pass observations to the designated people.",
+      "line2": "The mine's authorized personnel make decisions within their responsibilities."
+    },
+    "rightZoneTitle": "Roof bolter",
+    "rightSteps": [
+      {
+        "title": "Understand support work",
+        "detail": "The bolter's assignment concerns underground roof support, with the mine's plan and supervision defining the actual work."
+      },
+      {
+        "title": "Contribute to support",
+        "detail": "The occupation uses machinery to install roof support bolts. Equipment and materials are specific to the mine and its support system."
+      },
+      {
+        "title": "Communicate location",
+        "detail": "A useful handoff distinguishes the area described from other areas and identifies information that still needs confirmation."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "The differences that change a career decision",
+    "summary": "The first four rows compare the work and its costs. Expand the other four for training, supervision, employers, and progression.",
+    "roleAColumn": "Continuous mining machine operator",
+    "roleBColumn": "Roof bolter, mining",
+    "expandButtonLabel": "Show 4 more dimensions",
+    "collapseButtonLabel": "Hide training, supervision, employers, and progression",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Immediate output",
+        "roleA": "Works with a self-propelled continuous mining machine that cuts material from the face and loads it into a material-handling system. A useful handoff also identifies machine or assignment issues for the receiving team.",
+        "roleB": "Works with machinery that installs roof support bolts underground. The meaningful distinction is the support work and its location, not the amount of material extracted by the section.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline equipment and materials",
+        "roleA": "A continuous miner is connected to the production chain through conveyors, shuttle cars, or trucks. The specific machine, controls, and receiving equipment differ by operation.",
+        "roleB": "A roof bolting machine, roof bolts, and the mine's support system are central to the work. Do not assume that a familiar equipment name means two mines use the same support design.",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "Environment and the real cost",
+        "roleA": "Underground work can mean restricted space, noise, dust, heavy equipment, and shifts that affect sleep and family time. The need to remain attentive around a production system is part of the job, not an occasional inconvenience.",
+        "roleB": "The work is also underground and physically demanding. Support work requires attention to the assigned area and communication with the crew. If confined conditions, demanding shifts, or serious ground hazards are unacceptable, the wage difference will not remove that cost.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "What the other crew needs",
+        "roleA": "A clear account of the assigned machine and area, including an unresolved equipment concern, is more useful than a vague statement that a shift is finished.",
+        "roleB": "A clear account identifies the area to which support information belongs and separates known information from an area still awaiting confirmation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and entry",
+        "roleA": "BLS assigns no formal educational credential as the typical entry education and moderate-term on-the-job training. That classification is not a promise that a particular employer has no education or training requirement.",
+        "roleB": "BLS assigns a high school diploma or equivalent as typical entry education and moderate-term on-the-job training. The classification is a national occupational description, not an individual hiring decision.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Supervision and responsibility",
+        "roleA": "The operator communicates observations and works within the assignment and training provided. A machine-status note does not authorize a return to use.",
+        "roleB": "The bolter communicates support-related information within the assignment. A record is not a substitute for the mine's required examinations or decisions by authorized personnel.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and work availability",
+        "roleA": "Mining employers and contractors can use continuous extraction equipment in coal, metal, and nonmetal operations. Material, mine design, and the local employment market affect the jobs actually available.",
+        "roleB": "The occupation is defined around underground roof support. The number of local openings can be much smaller than the number of national workers suggests, so compare real vacancies and travel requirements.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Transfer and progression",
+        "roleA": "Equipment awareness, communication, and familiarity with a mine do not by themselves establish qualification on a different machine or for roof support work.",
+        "roleB": "Support experience can make the underground environment familiar, but it does not automatically qualify someone to operate a continuous miner or take a supervisory role. Ask how task training and documented assignment changes work.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A handoff with two different missing answers",
+    "summary": "This simulated paper scenario shows why an equipment note and a support record answer different questions. It does not describe or authorize field work.",
+    "triggerLabel": "Scenario: ",
+    "triggerBody": "A shift note says continuous miner CM-2 was referred to maintenance, but the record contains no maintenance disposition. A separate support record identifies the west area as recorded complete and the east area as awaiting confirmation. A draft handoff mentions east without stating that its support status remains unconfirmed.",
+    "triggerCaveat": "The machine identifier, areas, records, and approval route are invented for this example. No conclusion about actual equipment, ground conditions, or permission to work follows from them.",
+    "rows": [
+      {
+        "stage": "1. Equipment information",
+        "roleLabel": "Continuous miner operator",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated note records a maintenance referral for CM-2. It does not record the outcome of that referral.",
+        "openGaps": "The maintenance disposition is unknown. The equipment note also says nothing about whether the east area's support status has been confirmed.",
+        "actionAndApproval": "A prepares an internal paper note identifying the source and unknown disposition, then passes it to B. A does not declare CM-2 available or authorize any action."
+      },
+      {
+        "stage": "2. Area information",
+        "roleLabel": "Roof bolter",
+        "tone": "roleB",
+        "verifiedFacts": "The simulated support record associates a completed entry with west and an unconfirmed entry with east.",
+        "openGaps": "The west entry does not establish east's status. The support record also does not supply a maintenance outcome for CM-2.",
+        "actionAndApproval": "B adds the area distinction to the paper handoff and sends the combined draft to the designated reviewer. B does not infer that either area is safe or authorize a return to work."
+      },
+      {
+        "stage": "3. Document review",
+        "roleLabel": "Reviewer and coordinator",
+        "tone": "neutral",
+        "verifiedFacts": "The combined draft can identify the separate sources, the equipment gap, and the east-area gap.",
+        "openGaps": "Preparing a draft does not itself produce reviewer approval or the coordinator's separate decision.",
+        "actionAndApproval": "A returned draft is corrected and resubmitted to the reviewer. After reviewer approval, a separate coordinator decides whether to approve sending the internal record to the designated recordkeeper."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When is the paper handoff complete?",
+    "recoveryAcceptanceCriteria": "The internal record names CM-2, retains the unknown maintenance disposition, distinguishes west from east, and leaves east unconfirmed. If returned, it has been revised and reviewed again. Reviewer approval precedes a separate coordinator approval before the record is sent to the designated recordkeeper. This closes only the simulated document handoff; it does not establish field readiness.",
+    "defenseLayerNote": "Equipment status, location-specific support information, internal document approval, and actual mine authorization are distinct. A statement in one record cannot supply a missing decision in another."
+  },
+  "payAndCerts": {
+    "title": "Pay, training, and the meaning of credentials",
+    "summary": "National wage distributions help frame a search; a written offer and the mine's training requirements determine what you can actually compare.",
+    "salaryHeading": "Read the distributions before comparing offers",
+    "salaryBody": "The roof bolter median is higher, but the continuous miner's 90th percentile exceeds the roof bolter median: the two distributions overlap. In May 2025 U.S. OEWS annual estimates, the 10th, 25th, 50th, 75th, and 90th percentiles were $46,770, $51,610, $61,810, $77,570, and $86,210 for continuous mining machine operators, and $63,750, $71,390, $78,540, $81,860, and $92,830 for roof bolters. These are the same national period, annual U.S. dollar unit, and separate occupational categories, so their published thresholds can be compared. They describe covered wage and salary employees' straight-time gross pay, excluding self-employed workers, overtime premiums, and employer benefit costs; they do not predict an individual offer or a same-experience pay gap.\n\nA real offer may include an hourly base rate, scheduled hours, shift differentials, overtime under the applicable rules, and benefits. A production or attendance incentive should be treated as conditional unless its terms say otherwise. Both occupations have moderate-term on-the-job training in the BLS classification; that does not establish whether a particular training period is paid, who pays for travel, or when a trainee moves to an independently assigned job. A diploma or course is not the same thing as mine-specific training and assignment.\n\nFor two offers in the same area and at a comparable level, first annualize guaranteed base pay using the actual guaranteed hours, then show shift pay, overtime, bonuses, and benefits separately. Deduct the practical costs of commuting, accommodation, and any employee-paid training. Compare the schedule as well as the total: an apparently larger annual amount may depend on more hours or an inconvenient shift. By year five, accumulated earnings can differ with paid training time, hours available, debt or tuition, and actual raises; no national percentile tells you which individual will be ahead.",
+    "certs": [
+      {
+        "name": "Federal mine safety training",
+        "officialScope": "MSHA's underground training rules address training for covered miners and new task assignments under their stated conditions.",
+        "workplaceBoundary": "A training record is not a blanket state license or evidence that a person may perform every mine function. The mine and task determine the relevant training plan.",
+        "verificationTips": "Ask the employer which approved training applies to the mine and assignment, how prior training is evaluated, and who documents task training.",
+        "officialLinks": [
+          {
+            "label": "30 CFR 48.7: Training of miners assigned to a task",
+            "href": "https://www.ecfr.gov/current/title-30/chapter-I/subchapter-H/part-48/subpart-A/section-48.7"
+          }
+        ]
+      },
+      {
+        "name": "Pennsylvania bituminous mine qualifications",
+        "officialScope": "Pennsylvania DEP lists separate bituminous miner and machine operator certification materials. Its mining-law FAQ says a certified miner qualification requires one year of bituminous coal mine experience, not necessarily inby the last open crosscut.",
+        "workplaceBoundary": "That answer concerns certified miner qualification, not every machine-operator credential. Confirm the mine type and function; a noncertified foreman trainee may not direct workers on matters involving safety.",
+        "verificationTips": "Identify the mine type and exact job duties, then use the Department of Environmental Protection's certification and mining-law resources to check the credential and experience required.",
+        "officialLinks": [
+          {
+            "label": "Pennsylvania mine safety certification",
+            "href": "https://www.pa.gov/agencies/dep/programs-and-services/mining/bureau-of-mine-safety/certification"
+          },
+          {
+            "label": "Pennsylvania mining-law FAQs",
+            "href": "https://www.pa.gov/agencies/dep/programs-and-services/mining/bureau-of-mine-safety/services/mine-inspection/mining-law-faqs"
+          }
+        ]
+      },
+      {
+        "name": "West Virginia underground miner and foreman credentials",
+        "officialScope": "West Virginia Code §22A-2-7 requires an operator to employ a certified mine foreman-fire boss when an underground mine employs at least five people during a 24-hour period.",
+        "workplaceBoundary": "The underground apprentice route and mine foreman credential serve distinct functions; a foreman credential is not automatically required merely because an employee operates a miner or roof bolter.",
+        "verificationTips": "Check the agency's current applications, training, examinations, and experience requirements for the precise underground or surface role before paying for a course.",
+        "officialLinks": [
+          {
+            "label": "West Virginia Code §22A-2-7",
+            "href": "https://code.wvlegislature.gov/22A-2-7/"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Choose the statements that matter to you in each column. These are prompts for exploration, not a score or a test of whether you can safely perform either occupation.",
+    "skillsHeading": "What would you like to learn?",
+    "skillsOptions": [
+      {
+        "id": "equipment",
+        "track": "roleA",
+        "label": "Follow an extraction system",
+        "summary": "You want to understand how a continuous miner fits with the conveyor, shuttle car, or truck receiving material.",
+        "interviewQuestions": [
+          "How is a new operator introduced to the assigned equipment and its connection to the material-handling team?"
+        ]
+      },
+      {
+        "id": "support",
+        "track": "roleB",
+        "label": "Understand support work",
+        "summary": "You want to learn how roof support assignments and area-specific records fit into the mine's work.",
+        "interviewQuestions": [
+          "How does a new roof bolter learn the assigned support system and communicate an incomplete or unclear record?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Communicate precise information",
+        "summary": "You are willing to distinguish the machine, area, source, and unresolved question in a handoff instead of filling gaps by assumption.",
+        "interviewQuestions": [
+          "Who receives an equipment concern or a question about the status of a particular area?"
+        ]
+      }
+    ],
+    "conditionsHeading": "What conditions can you accept?",
+    "conditionsOptions": [
+      {
+        "id": "underground",
+        "label": "Underground environment",
+        "summary": "Consider confined space, noise, dust, and serious hazards before treating either occupation as a simple equipment job.",
+        "interviewQuestions": [
+          "What conditions, protective measures, and health surveillance apply to this mine and this assignment?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Shift and travel",
+        "summary": "A long commute, overnight shift, or changing schedule can change the value of an otherwise attractive hourly rate.",
+        "interviewQuestions": [
+          "What are the scheduled hours, travel expectations, and rules for overtime and shift differentials?"
+        ]
+      },
+      {
+        "id": "training",
+        "label": "Supervised learning",
+        "summary": "You can accept a period of learning and assessment before taking on a new task or moving between the roles.",
+        "interviewQuestions": [
+          "Is initial and new-task training paid, and how does the mine document completion and assignments?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which mine, commodity, machine, and team would this offer actually involve?",
+      "What is included in the guaranteed rate and hours, and what pay depends on overtime or bonuses?",
+      "Who is responsible for training, supervision, and receiving unresolved concerns?"
+    ],
+    "crossTrackNote": "Answer the skills and conditions columns separately. Interest in equipment does not cancel an unacceptable schedule, and familiarity with underground work does not replace new-task training.",
+    "offlinePrintHint": "Save or print your selected questions and bring them to a conversation with the employer or training provider."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: read two mining references",
+    "summary": "Choose one track and compare only the source and simulated notes below. This exercise is document reading: do not visit a mine, operate machinery, choose a support design or use these figures to decide whether any area is safe.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public original: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Simulated records: ",
+    "publicLinks": [
+      {
+        "label": "Komatsu: Joy 12CM series, specifications table, page 4",
+        "href": "https://www.komatsu.com/content/dam/komatsu/sales-and-marketing-documents/brochures/room-pillar/12cm/en-12cms01-12cms-series.pdf#page=4",
+        "note": "Page 4: conveyor width row, 12CM12 and 12CM15. Specifications do not establish actual equipment."
+      },
+      {
+        "label": "NIOSH: Geologic Conditions Affecting Coal Mine Ground Control, roof control section, PDF page 168",
+        "href": "https://stacks.cdc.gov/view/cdc/234919/cdc_234919_DS1.pdf#page=168",
+        "note": "Historical examples, not a current mine plan or operating instruction."
+      }
+    ],
+    "factSummarySegments": [
+      {
+        "text": "Simulated inventory: 12CM15 is recorded with a 38-inch conveyor. The configuration is unknown. The published table lists 12CM12 at 38 inches and 12CM15 at 30 inches. A discrepancy needs verification; it does not identify the machine present."
+      },
+      {
+        "text": "Simulated support draft: a historical NIOSH report gives one fixed cut length for all conditions. The report instead contrasts a common 20-foot example with a 10-foot example in poor roof conditions. The historical contrast cannot establish any current mine condition or plan."
+      },
+      {
+        "text": "Paper route: A sends to B, B to reviewer; returned drafts are corrected and resubmitted. After approval, a separate coordinator decides whether to approve sending to the designated recordkeeper. No field action is authorized."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: continuous miner handoff",
+      "instruction": "Compare the inventory entry to both model widths, flag the mismatch and unknowns, and state the paper route."
+    },
+    "taskB": {
+      "title": "Track B: roof support handoff",
+      "instruction": "Correct the overgeneralization using the report, explain its limits for a current mine, and state the paper route."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Paper checklist",
+    "rubricPassRule": "A complete answer meets both shared items and both items for the chosen track. The list contains six items in total.",
+    "rubricItems": [
+      "Common: Identify the records and approval route as a simulation; do not decide equipment suitability, a support design or mine safety.",
+      "Common: Route A to B to reviewer; correct and resubmit returns. After reviewer approval, a separate coordinator decides whether to approve sending to the designated recordkeeper.",
+      "Track A: Report 12CM12 at 38 inches and 12CM15 at 30 inches in the cited table.",
+      "Track A: Flag the simulated 38-inch 12CM15 entry as inconsistent with the table without inferring actual configuration or machine identity.",
+      "Track B: Explain that the report contrasts a common 20-foot example with a 10-foot example in poor roof conditions, rather than one universal number.",
+      "Track B: State that the historical examples do not establish a current site condition, approved mine plan or safe operating decision."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "In this simulated record and approval route, 12CM15 is listed as 38 inches; the table says 12CM15 is 30 and 12CM12 is 38. Flag the discrepancy; actual configuration is unknown. A sends to B, then reviewer. Correct and resubmit returns; after approval, a separate coordinator decides whether to approve sending to the designated recordkeeper. This does not establish suitability or mine safety.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "In this simulated draft and approval route, the historical report gives a common 20-foot example and a 10-foot example in poor roof conditions, not a universal number. It cannot establish the current mine condition or plan. A sends to B, then reviewer. Correct and resubmit returns; after approval, a separate coordinator decides whether to approve sending to the designated recordkeeper. This does not determine support design or mine safety."
+  },
+  "tools": {
+    "title": "Choose one useful next step",
+    "summary": "Use the tool that fits your current question. You do not need to complete both assessments.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore the kinds of activities that interest you before narrowing your list of occupations.",
+        "purposeHint": "Use this when you are still deciding which activities to investigate.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Consider work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities and conditions that matter to your planning.",
+        "purposeHint": "Use this when the working environment is central to your decision.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of occupations side by side when neither of these roles answers your question.",
+        "purposeHint": "Use this when your shortlist contains another occupation.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your next action",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Organize your interview questions",
+        "description": "Record the training, schedule, pay, and working conditions you want to verify with an employer.",
+        "purposeHint": "Use this when you are ready to prepare for a conversation.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Continuous mining machine operator",
+        "href": "/en/career/jobs/continuous-mining-machine-operators"
+      },
+      {
+        "label": "Roof bolter, mining",
+        "href": "/en/career/jobs/roof-bolters-mining"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the practical difference between a continuous miner and a roof bolter?",
+      "answer": "The continuous miner works with equipment that cuts and loads material, while the roof bolter works with machinery that installs underground roof support. Both jobs depend on other members of a mine team, but the immediate output and the information needed for a handoff are different. A machine note cannot establish the support status of an area, and a support record cannot settle a maintenance question."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare pay for the two jobs?",
+      "answer": "Compare guaranteed hourly pay and hours first, then separate shift differentials, overtime, bonuses, and benefits. Check whether added machine responsibility, support experience, training, or a formal supervisory appointment affects the employer's grade or raise criteria; the national data do not prove that any one credential causes higher pay. Avoid a vacancy that leaves you indefinitely on peripheral tasks if your goal is to learn the occupation's central work. For same-area, same-level offers, annualize guaranteed hours, list conditional pay separately, and include commute, housing, training costs, schedule, and benefits."
+    },
+    {
+      "id": "entry",
+      "question": "Do I need a college degree to enter either occupation?",
+      "answer": "BLS does not assign a college degree as the typical entry education for either occupation. It lists no formal educational credential for continuous mining machine operators and a high school diploma or equivalent for roof bolters, with moderate-term on-the-job training for both. A specific mine may set additional hiring conditions. Neither national classification replaces required training or establishes that a new hire can immediately perform a particular task."
+    },
+    {
+      "id": "training",
+      "question": "Does training for one role automatically qualify me for the other?",
+      "answer": "No. Familiarity with the underground environment can help you understand the setting, but a different task or machine can require additional instruction. Federal Part 48 addresses new-task training for underground mines within its scope, including instruction before certain new assignments. Ask the mine how its approved training plan applies to your previous experience and the exact new work."
+    },
+    {
+      "id": "state",
+      "question": "Are mining certifications the same in every state?",
+      "answer": "Federal training and state qualifications answer different questions. Pennsylvania DEP says certified miner qualification requires one year of bituminous coal mine experience; it separately lists machine-operator certification materials. West Virginia requires an operator to employ a certified mine foreman-fire boss when an underground mine employs at least five people in 24 hours. That supervisory requirement is not a universal personal license for either operator. Ask the state agency about the mine, function and specific credential."
+    },
+    {
+      "id": "automation",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A spreadsheet such as Microsoft Excel can filter rows in a working record so a reviewer can focus on a particular code or missing field. A language tool could draft a summary from permitted, non-sensitive text, but a fluent summary may omit a qualifier or invent a conclusion. A person must compare it with the original records, resolve missing information through the responsible people, and retain the mine's actual authority and review process. Neither a filter nor a generated summary establishes equipment availability or ground safety."
+    },
+    {
+      "id": "switch",
+      "question": "Which role should I investigate first?",
+      "answer": "Start with continuous mining if the extraction and material-handling chain is the work you want to understand; start with roof bolting if support work and location-specific ground-support information interest you more. Before pursuing either, compare the underground environment, physical demands, shift, travel, paid training, and local openings. Use the paper exercise to test how you handle incomplete information, not to simulate hazardous work or claim job readiness."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation-pay",
+      "title": "U.S. occupational tasks, education, and wages",
+      "links": [
+        {
+          "label": "O*NET: Continuous Mining Machine Operators",
+          "href": "https://www.onetonline.org/link/summary/47-5041.00",
+          "note": "Occupation definition and tasks; SOC 47-5041.00."
+        },
+        {
+          "label": "O*NET: Roof Bolters, Mining",
+          "href": "https://www.onetonline.org/link/summary/47-5043.00",
+          "note": "Occupation definition and tasks; SOC 47-5043.00."
+        },
+        {
+          "label": "O*NET: Continuous miner 2025 national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-5041.00",
+          "note": "BLS wage percentiles, U.S. annual and hourly tables."
+        },
+        {
+          "label": "O*NET: Roof bolter 2025 national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-5043.00",
+          "note": "BLS wage percentiles, U.S. annual and hourly tables."
+        },
+        {
+          "label": "BLS occupational projections and characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Separate occupational rows and typical education and training assignments."
+        },
+        {
+          "label": "BLS OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Survey coverage and wage concepts."
+        }
+      ]
+    },
+    {
+      "id": "training-state",
+      "title": "Federal training and state examples",
+      "links": [
+        {
+          "label": "30 CFR §48.7: Training for new tasks",
+          "href": "https://www.ecfr.gov/current/title-30/chapter-I/subchapter-H/part-48/subpart-A/section-48.7",
+          "note": "Underground mine new-task training provisions and their conditions."
+        },
+        {
+          "label": "Pennsylvania DEP: Mine safety certification",
+          "href": "https://www.pa.gov/agencies/dep/programs-and-services/mining/bureau-of-mine-safety/certification",
+          "note": "Specific state mine official certification materials; not a blanket license for both jobs."
+        },
+        {
+          "label": "West Virginia Code §22A-2-7",
+          "href": "https://code.wvlegislature.gov/22A-2-7/",
+          "note": "Mine foreman-fire boss requirements under the stated circumstances."
+        }
+      ]
+    },
+    {
+      "id": "paper-tools",
+      "title": "Public form and software reference",
+      "links": [
+        {
+          "label": "MSHA Form 7000-2",
+          "href": "https://www.msha.gov/sites/default/files/Support_Resources/Forms/MSHA_7000-2.pdf",
+          "note": "September 2024 form, page 1 fields and page 2 instructions."
+        },
+        {
+          "label": "Microsoft: Filter data in a range or table",
+          "href": "https://support.microsoft.com/en-us/office/filter-data-in-a-range-or-table-01832226-31b5-4568-8806-38c37dcc180e",
+          "note": "Spreadsheet filtering capability; it does not validate mine records."
+        }
+      ]
+    },
+    {
+      "id": "exercise-originals",
+      "title": "Paper exercise primary documents",
+      "links": [
+        {
+          "label": "Komatsu: Joy 12CM series, specifications table, page 4",
+          "href": "https://www.komatsu.com/content/dam/komatsu/sales-and-marketing-documents/brochures/room-pillar/12cm/en-12cms01-12cms-series.pdf#page=4",
+          "note": "Compare the conveyor-width row for 12CM12 and 12CM15. Product specifications alone do not establish an equipment assignment or suitability."
+        },
+        {
+          "label": "NIOSH: Geologic Conditions Affecting Coal Mine Ground Control, roof control section, PDF page 168",
+          "href": "https://stacks.cdc.gov/view/cdc/234919/cdc_234919_DS1.pdf#page=168",
+          "note": "The historical report contrasts example cut lengths in different roof conditions; it is not a current mine plan or operational instruction."
+        }
+      ]
+    }
+  ]
+}

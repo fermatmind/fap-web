@@ -1,0 +1,673 @@
+{
+  "pairId": "blockchain-engineers-vs-information-security-analysts",
+  "locale": "en",
+  "title": "Blockchain Engineers vs. Information Security Analysts: Build the Permission or Review the Evidence?",
+  "shortTitle": "Blockchain Engineers vs. Information Security Analysts",
+  "description": "Compare U.S. blockchain engineers and information security analysts by duties, wages and entry. Try a paper-based access review from either role.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A delivery partner should be able to mark its own shipments as delivered. A release packet shows it can also edit the final delivery time, which the agreement reserves for internal staff. A blockchain engineer investigates the approved behavior and prepares evidence that the change implements it. An information security analyst writes up the discrepancy, identifies affected roles and sends the finding to the person who owns its disposition. Choose engineering if you want to own the component and its test evidence. Choose analysis if you want to weigh requirements against observed results, brief the right owner and follow the issue through review. An opening can combine these skills. Ask whose work is independently reviewed and who has authority to release.",
+    "roleA": {
+      "badgeTitle": "Blockchain Engineers",
+      "riasecLabel": "Holland CIR",
+      "aliases": "DLT software engineer, blockchain consultant",
+      "keywords": "Shared applications, identity rules, policy implementation, test evidence"
+    },
+    "roleB": {
+      "badgeTitle": "Information Security Analysts",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Information security analyst, security analyst",
+      "keywords": "Access review, evidence and findings, governance, response coordination"
+    },
+    "interviewBoundaryTitle": "Which part of a release would you own?",
+    "interviewBoundaryQuestions": [
+      "Would I write the rule and demonstrate its behavior, or review the evidence and recommend disposition?",
+      "Who can accept a time-limited exception, authorize release and confirm the exception was closed?"
+    ],
+    "riasecBoundaryNote": "The Holland badges show the three highest FermatMind interest dimensions for each career. They describe activities to explore. An interest result does not establish technical competence, security authorization or hiring eligibility."
+  },
+  "topology": {
+    "title": "Trace one change through implementation and review",
+    "summary": "A permission requirement, an implementation result and a disposition belong to distinct records. Explicit ownership helps a reviewer see which claims were verified and which ones still need a decision.",
+    "ariaLabel": "The blockchain engineer hands over test evidence and the information security analyst returns a finding and evidence request.",
+    "leftZoneTitle": "Ledger engineering",
+    "leftSteps": [
+      {
+        "title": "Read the agreement",
+        "detail": "List roles and allowed actions."
+      },
+      {
+        "title": "Verify behavior",
+        "detail": "Check expected and observed outcomes."
+      },
+      {
+        "title": "Submit the packet",
+        "detail": "Record artifact version and scope."
+      }
+    ],
+    "centerZoneTitle": "Membership change",
+    "upperBridge": {
+      "title": "Engineering to review",
+      "line1": "Requirement and version",
+      "line2": "Evidence for each expected outcome"
+    },
+    "lowerBridge": {
+      "title": "Review to engineering",
+      "line1": "Finding and severity context",
+      "line2": "Evidence needed for closure"
+    },
+    "rightZoneTitle": "Security analysis",
+    "rightSteps": [
+      {
+        "title": "Compare to policy",
+        "detail": "Identify excess or missing access."
+      },
+      {
+        "title": "Trace the exposure",
+        "detail": "Record scope and assigned owner."
+      },
+      {
+        "title": "Recommend disposition",
+        "detail": "Check evidence after approved remediation."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Which queue would you want on a busy day?",
+    "summary": "On one side, compare work that ends in an integration and documented behavior. On the other, compare access, monitoring and assurance work that ends in evidence, a finding and a decision route.",
+    "roleAColumn": "Blockchain Engineers",
+    "roleBColumn": "Information Security Analysts",
+    "expandButtonLabel": "Show 3 more dimensions: Entry, Public-Sector Samples and Authority",
+    "collapseButtonLabel": "Hide 3 additional dimensions",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "Main deliverable",
+        "roleA": "Submit a change to a permissioned ledger application with an agreed version, expected behavior and evidence from an assigned environment. A new partner may require identity and authorization checks alongside shared-event rules. Write down which tests verify a submission and which tests show an action is rejected under the requirements.",
+        "roleB": "Document safeguards and findings. An access review can identify the permission, the relevant approved role, evidence of actual behavior and the accountable owner. A security operations handoff adds the event timeline, confidence and adverse impact still under investigation. The assigned authority chooses what action to approve.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Types of employers and project rhythms",
+        "roleA": "An integration vendor, enterprise product group or participating organization can need someone to build and support a shared application. Track whose release schedule matters and who handles updates to a participant agreement. Different positions can focus on platform components, products that consume the ledger or compatibility across partners.",
+        "roleB": "A government agency, finance organization, enterprise security team or consulting provider can have operations or assurance work. A role may divide time between monitoring, planned access checks and review of proposed changes. Ask which queue supplies most of the assignments and how an urgent incident takes precedence.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Tools and industry materials",
+        "roleA": "Use Hyperledger Fabric’s identity model and endorsement policy documentation to check which organizations can participate in a transaction and what evidence is required. Application permissions still have to follow the role agreement. Record test environment, software revision and the scope of evidence in the release packet.",
+        "roleB": "Use the access inventory, policy identifiers and approved log records. NIST SP 800-53 separates account management from least privilege. NIST CSF 2.0 helps frame the broader outcome a control supports. A ticket records the owner, evidence gaps and required follow-up against the organization’s criteria.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Working conditions and tradeoffs",
+        "roleA": "Expect detailed integration review and responsibility for explaining behavior that multiple parties rely on. A release may need to wait for an unrelated partner team. Ask whether the job also includes services outside core development, and how the team allocates support for a change that must be revisited.",
+        "roleB": "Review work can involve long stretches of checking records followed by time pressure when a finding or alert requires action. Working conditions differ between a planned assurance role and a staffed monitoring rotation. Ask who handles after-hours escalation and how feedback reaches the person who opened the finding.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "When duties overlap",
+        "roleA": "Engineering work can include responsibility for safeguards of the component you build. Verification evidence helps a reviewer, but each organization sets the rules for independent review and approval. In a small team, identify who independently reviews changes prepared by a developer with several responsibilities.",
+        "roleB": "A security analyst can discuss control design and identify evidence needed in a test. The analyst may build a dashboard or maintain detection rules if the position calls for it. Clarify system ownership and what approval is needed before an analyst can make changes to a shared application.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "Entry",
+        "roleA": "Build core software and distributed-systems skills and show you can translate a participant agreement into testable requirements. A portfolio artifact can include a versioned rule and both expected and unexpected cases using approved synthetic records. Describe exactly which claims the evidence supports.",
+        "roleB": "BLS describes a computing-related bachelor’s and related work experience as typical for its analyst category. Support, systems or audit work can provide evidence about access, logs and review under a named owner. A certification can support an application when the employer values it. Check job-specific experience, oversight and credential expectations.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Public-Sector Samples",
+        "roleA": "California’s blockchain working group studied candidate uses and risks. New York DFS addresses the dividing line between purely technical software development and regulated business activity. They are examples of technology and business governance. A software résumé still needs specific work evidence for the role you want.",
+        "roleB": "The California Military Department’s Security Analyst duty statement includes access audits, event triage and work under its Information Security Officer. New York’s Information Technology Specialist information security series describes a range of duties and supervision by level. The samples indicate how two public employers can organize a security role.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "Authority",
+        "roleA": "Implement an approved rule in the environment assigned to you and submit the test evidence. The designated release owner authorizes the shared change. A partner may also need to agree under its own process. A valid record does not establish that the rollout or a policy exception was approved.",
+        "roleB": "Record the evidence and escalate a discrepancy under the organization’s procedures. The risk owner can accept an exception within their delegated scope. An authorized operator carries out approved changes. Response recommendations, decision authority and operating access can sit with different teams.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The integration evidence contradicts the role agreement",
+    "summary": "In this simulated logistics release review, a carrier may submit delivery status on its own shipments. A duty reserved for internal support is included in a recorded test outcome for that carrier.",
+    "triggerLabel": "The evidence packet: ",
+    "triggerBody": "Agreement R7 reserves delivery-time correction for internal support. The isolated test record shows carrier role MOVE can submit delivery status on its own shipment and can also correct the time. Whether the same combination exists in production has yet to be established.",
+    "triggerCaveat": "The release owner approves deployment. The security risk owner decides any exception. The engineering lead clears isolated test changes. The designated integrator then applies them to the test packet. The authorized release operator handles deployment after release approval.",
+    "rows": [
+      {
+        "stage": "Inspect the implementation evidence",
+        "roleLabel": "Blockchain engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The packet identifies R7, the carrier role, the allowed submission and the extra outcome.",
+        "openGaps": "Whether the evidence associates the exact role and revision with all required review cases.",
+        "actionAndApproval": "Submit a change recommendation and ask the assigned integrator to record approved revisions and validation results. Leave production scope open."
+      },
+      {
+        "stage": "Write and route the finding",
+        "roleLabel": "Information security analyst",
+        "tone": "roleB",
+        "verifiedFacts": "An isolated result is inconsistent with the stated role agreement.",
+        "openGaps": "Production exposure, decision about release, and whether a formal exception is requested.",
+        "actionAndApproval": "Recommend holding the carrier change pending evidence or an authorized exception. Route the finding to the release and risk owners and track its status."
+      },
+      {
+        "stage": "Record disposition",
+        "roleLabel": "Release owner and risk owner",
+        "tone": "roleB",
+        "verifiedFacts": "The team can distinguish the test observation, recommendation and open production question.",
+        "openGaps": "Whether the retest satisfies the release criteria and whether any exception fits its scope.",
+        "actionAndApproval": "The risk owner decides any exception and records scope and expiry. The release owner decides deployment. The operator proceeds only under approved scope."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What evidence supports the next release decision",
+    "recoveryAcceptanceCriteria": "Match the approved agreement and the tested revision. Document the authorized action and the restricted action, their expected and observed outcomes, which environment supplied the evidence and any risk exception. Keep production exposure open until checked by the assigned team. Save the release decision with its owner and the executing operator’s record.",
+    "defenseLayerNote": "An engineering result tells the reviewer what the component did under the tested conditions. The finding explains what that result means against the approved requirement and who should decide what happens next."
+  },
+  "payAndCerts": {
+    "title": "Compare what the job pays for and what it authorizes",
+    "summary": "Reference the general pay tables, then check local schedules and qualifying rules. A named certification or hiring series does not transfer a release or risk decision to the job holder.",
+    "salaryHeading": "U.S. wage benchmarks and entry costs",
+    "salaryBody": "The Information Security Analysts median is above the residual computer group’s median. The residual group’s 75th percentile is above the analyst median. In BLS May 2025 national OEWS, annual USD at the 10th, 25th, 50th, 75th and 90th percentiles in order: Computer Occupations, All Other (SOC 15-1299): $55,940, $79,370, $116,580, $157,500, $188,470. Information Security Analysts (SOC 15-1212): $75,090, $97,810, $129,180, $163,500, $199,850. The two rows share the same U.S. period and units. Information Security Analysts is a detailed wage category. Computer Occupations, All Other includes Blockchain Engineers and other jobs. A difference between the two wage medians cannot answer what one of these specialties earns compared with the other. OEWS covers wage and salary employees and measures straight-time gross pay. Overtime premiums, shift differentials, employer-paid benefits and self-employment are outside that measure.\n\nA product team can offer annual base and conditional incentive or equity. An operations or assurance employer can price the job on a salary band, written shift terms or a contract rate. A prospective analyst may build related experience in a paying support role and fund training through work. A prospective ledger engineer could pursue a degree, paid internships and then a product job. Put net tuition after grants, exam costs and interest next to the actual paid months on each path.\n\nFor your first five years, compare earnings from paid months after net education, travel and financing costs. Keep outstanding debt separate from pay. When comparing offers in one city at similar levels, put annual guaranteed salary, expected hours and paid coverage on the same basis. Show annual bonuses, equity and certification reimbursement separately, and use their written conditions. The wage table is useful as occupational context for that comparison.",
+    "certs": [
+      {
+        "name": "CompTIA Security+",
+        "officialScope": "The certification exam objectives cover foundational security concepts, operations and oversight. Employers identify which certifications they accept or prefer.",
+        "workplaceBoundary": "A certification can signal tested knowledge. Access, risk acceptance and authority to operate systems still come from the employer’s assignments.",
+        "verificationTips": "Compare the current exam objectives with the work in the vacancy. Confirm approval and renewal expense before paying for training.",
+        "officialLinks": [
+          {
+            "label": "CompTIA Security+ exam and objectives",
+            "href": "https://www.comptia.org/en-us/certifications/security/",
+            "note": "Security concepts, operations and program oversight exam domains."
+          }
+        ]
+      },
+      {
+        "name": "Federal 2210 and state specialist hiring",
+        "officialScope": "OPM’s federal competency standard is grade-specific, and agencies specify technical requirements. California and New York use their own classifications or job duties for state employees.",
+        "workplaceBoundary": "Hiring eligibility and role-based system permission answer different questions. New York’s information security series also distinguishes assignments by level.",
+        "verificationTips": "Match work evidence to the vacancy, then ask what scope an entry-level specialist receives under supervision.",
+        "officialLinks": [
+          {
+            "label": "OPM 2210 competency-based qualification standard",
+            "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/competency-based-policy/general-schedule/2200/2210-competency-based-policy/competency-based-qualification-standard/",
+            "note": "Competencies by grade and agency-specific technical requirements."
+          },
+          {
+            "label": "New York civil-service information security classifications",
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=0815350F",
+            "note": "Brief Description and Distinguishing Characteristics of security roles."
+          },
+          {
+            "label": "California Military Department security analyst duties",
+            "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=30607271&name=InformationSecurityAnalystSPEC1DutyStatement.pdf",
+            "note": "Pages 1–2: ISO supervision, access audits, evidence and triage."
+          }
+        ]
+      },
+      {
+        "name": "Business and operational authority",
+        "officialScope": "The New York regulator separates purely technical software development by itself from regulated virtual-currency activity. The employer also assigns its own operating and approval roles.",
+        "workplaceBoundary": "This business licensing question is separate from a security analyst’s certification or a software engineer’s test assignment. Escalate the business scope through its compliance owner.",
+        "verificationTips": "Read the job’s expected activities and ask who confirms coverage for any regulated work and who approves changes to live systems.",
+        "officialLinks": [
+          {
+            "label": "New York DFS virtual currency licensing FAQ",
+            "href": "https://www.dfs.ny.gov/apps_and_licensing/virtual_currency_businesses#frequently-asked-questions",
+            "note": "Separates regulated business activity from software development by itself."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions to confirm in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Assignment",
+        "question": "Which part of the offer reflects live monitoring, partner rollout or on-call work?"
+      },
+      {
+        "label": "Progression",
+        "question": "What evidence would qualify me to own a control review or a ledger change?"
+      },
+      {
+        "label": "Support",
+        "question": "Will training time, exam fees or renewal expenses be covered, and what requirements apply after hiring?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the portfolio and the shift",
+    "summary": "Record demonstrable skills separately from working conditions. A defensive review role and a product build can draw on the same technical vocabulary but have different response and review expectations.",
+    "skillsHeading": "Skills you can show",
+    "skillsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "Translate a rule into evidence",
+        "summary": "Make a role and outcome table with two allowed cases and one restricted case under a signed-off policy.",
+        "interviewQuestions": [
+          "Can a new engineer see the rule, version and expected outcomes before a partner release?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleB",
+        "label": "Write a finding without overclaiming",
+        "summary": "Use an approved requirement, one observed result and the unresolved scope to draft a clear handoff.",
+        "interviewQuestions": [
+          "Does the team expect the analyst to assign severity, recommend it, or gather evidence for someone else?"
+        ]
+      },
+      {
+        "id": "option-3",
+        "track": "roleB",
+        "label": "Track remediation closure",
+        "summary": "Connect a finding to the right owner and a follow-up date. State what evidence a reviewer needs before closing it.",
+        "interviewQuestions": [
+          "Who can approve closure, and how is a temporary exception tracked?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can work with",
+    "conditionsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "Change windows and partner reviews",
+        "summary": "Approval delays may make a small implementation effort stretch over calendar time.",
+        "interviewQuestions": [
+          "How much of the week is allocated to partner coordination and release preparation?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleB",
+        "label": "Scheduled work and escalation",
+        "summary": "Check what can interrupt a workday, whether there is backup during a busy shift and where incident ownership goes.",
+        "interviewQuestions": [
+          "How many shifts are staffed, who takes escalations and how does on-call compensation work?"
+        ]
+      },
+      {
+        "id": "option-3",
+        "track": "roleB",
+        "label": "Independent review under pressure",
+        "summary": "A team may want to proceed while a finding remains unresolved. Check whether the role has access to an independent risk owner.",
+        "interviewQuestions": [
+          "If engineering and security disagree about a release, who makes and records the decision?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Where do the test artifacts live?",
+      "Who reviews a new hire’s early work before it leaves the team?"
+    ],
+    "crossTrackNote": "For a mixed job, check who supplies independent review and what your contract says about after-hours work. Decide whether one of those conditions is a limit for you.",
+    "offlinePrintHint": "Write one test-evidence question and one escalation question beside the work settings you would accept."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a carrier role review",
+    "summary": "Choose one track and write a short handoff on paper without opening the samples. All records below are synthetic and concern approval evidence from an isolated test. Use the public policy references for vocabulary.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Official access references: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Synthetic review record: ",
+    "factSummary": "Packet R7, test build T4. Carrier role MOVE is permitted to mark its own shipment delivered. Internal support alone may correct a delivered time. Evidence shows MOVE can perform both actions on its own shipment. The expected assignment for other shipments and the state of production are unknown.\n\nThe risk owner handles exceptions. The release owner decides deployment. The engineering lead clears test changes and the assigned integrator implements them. The release operator handles approved deployment. None of those approvals is recorded.",
+    "publicLinks": [
+      {
+        "label": "NIST SP 800-53 Rev. 5 security and privacy controls",
+        "href": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+        "note": "AC-2 Account Management and AC-6 Least Privilege."
+      },
+      {
+        "label": "Hyperledger Fabric endorsement policies",
+        "href": "https://hyperledger-fabric.readthedocs.io/en/latest/endorsement-policies.html",
+        "note": "Organization endorsements and validation rules."
+      }
+    ],
+    "taskA": {
+      "title": "Track A | Prepare engineering evidence",
+      "instruction": "List expected versus observed for both actions. State what a new test record must demonstrate, preserving which environment and authority apply."
+    },
+    "taskB": {
+      "title": "Track B | Write the finding",
+      "instruction": "State the policy discrepancy and what is unknown. Recommend a disposition and document the approver and operator boundaries."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricHeading": "Score your own handoff",
+    "rubricPassRule": "Choose one track. Pass all common checks and both checks for your track before opening its sample answer.",
+    "rubricItems": [
+      "Common: Name R7, T4 and both observed actions in the isolated test.",
+      "Common: Keep cross-shipment and production scope open and name decisions and execution separately.",
+      "Track A: Identify the expected results for both actions and require a new evidence record.",
+      "Track A: Route any test change to the assigned integrator after approval.",
+      "Track B: Tie the gap to the reserved internal permission and recommend a bounded hold.",
+      "Track B: Request scoped evidence and document the separate risk and release owners."
+    ],
+    "sampleAnswerALabel": "Engineering evidence sample: ",
+    "sampleAnswerA": "In R7, test build T4 allowed MOVE to mark its own shipment delivered and correct the time. The first action matches the agreement. The correction should be reserved for internal support. After the engineering lead approves the change and the assigned integrator applies it, I would request a new isolated acceptance record showing the expected and actual observed result for each action. Other shipments and production are unverified. The risk owner decides exceptions, the release owner decides deployment and the release operator acts once cleared. No approval is documented.",
+    "sampleAnswerBLabel": "Analyst finding sample: ",
+    "sampleAnswerB": "R7 reserves delivered-time corrections for internal support. In isolated build T4, MOVE marked its own shipment delivered as allowed and also corrected the time. I would recommend holding the carrier release and request evidence for both actions at the next review. Cross-shipment and production scope remain unknown. The risk owner handles exceptions. The release owner decides deployment, the engineering lead clears test changes for the assigned integrator, and the release operator implements any cleared deployment. No decision is recorded."
+  },
+  "tools": {
+    "title": "Choose your next career step",
+    "summary": "Pick one next step based on whether you are exploring activities, evaluating work conditions or preparing for an interview.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Compare your interests across six types of work activity.",
+        "purposeHint": "Use this if you are exploring what draws you to building systems, investigating evidence or structured ownership.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on the activities, work styles and conditions you want from your next role.",
+        "purposeHint": "Use it to reflect on incident duty, team handoffs and different review rhythms.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two careers side by side",
+        "description": "Compare duties and work settings when another role belongs on your shortlist.",
+        "purposeHint": "Compare a security engineer or software developer if either also appears on your list.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next steps",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Take a question into an interview",
+        "description": "Collect your work sample and the questions you want a team to answer.",
+        "purposeHint": "Record the person responsible for exceptions and the kind of evidence you would like to see from the team.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Blockchain Engineers",
+        "href": "/en/career/jobs/blockchain-engineers"
+      },
+      {
+        "label": "Information Security Analysts",
+        "href": "/en/career/jobs/information-security-analysts"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "Do ledger engineers and information security analysts earn the same kind of pay?",
+      "answer": "Compare the business and work arrangement. A product ledger role can use base and written annual incentive or equity terms. A security job may pay a salary band with documented shift terms, paid overtime where it applies, or a consulting rate. Check whether accountable design, incident coordination or findings review is part of the employer’s level and compensation review. Avoid a product role where you only maintain integrations if you want design, and a security role where you only forward alerts if you want analysis. Compare annual guaranteed cash, role level, city, benefits and expected hours before adding conditional compensation."
+    },
+    {
+      "id": "tools-2026",
+      "question": "What can software and AI handle in 2026?",
+      "answer": "A platform can apply configured validation policies, and an access review tool can collect assigned roles for review. Log tooling can group records for analysts under approved rules. A drafting assistant can structure an engineering report or finding when used under the organization’s data rules. People still compare the approved scope with evidence, assign a meaningful disposition and act under delegated authority. A summary cannot establish what happened in an unverified environment or authorize a policy exception."
+    },
+    {
+      "id": "credentials",
+      "question": "Is Security+ required to enter analysis?",
+      "answer": "Read the job announcement. CompTIA Security+ can provide a tested credential and an employer can choose to accept or require it. The exam objectives describe the covered material. Build evidence of review and judgment as well, such as a control record tied to a requirement and owner. A certificate does not grant access to incident records or approval authority. Ask what supervised assignments are available while you learn the employer’s tools."
+    },
+    {
+      "id": "scope",
+      "question": "Does a valid ledger transaction prove someone had the right access?",
+      "answer": "A valid transaction is evidence that the platform’s configured validation accepted it. An authorization review also compares the approved role agreement with behavior, inputs and scope. In the test, verify which software and agreement versions produced the result. A finding about one environment remains bounded to that environment until other evidence establishes a wider scope. This is why engineers and reviewers keep both an expected result and a verified outcome."
+    },
+    {
+      "id": "movement",
+      "question": "How do I switch between the careers?",
+      "answer": "A software engineer can bring test evidence and design review skills into analysis. Add experience writing an independent finding, handling evidence and tracking decisions. An analyst can move toward implementation by showing how an approved requirement becomes a verifiable deliverable. Describe your contribution and identify who was authorized to approve or perform an operation. Look beyond the title to see whether the new position provides supervised practice with the deliverable you need."
+    },
+    {
+      "id": "settings",
+      "question": "Is security analysis always a monitoring shift?",
+      "answer": "Some roles are assigned to monitoring and response. Others spend their time on readiness, assessment or governance. The California and New York public samples give different examples of scope and supervision. Ask what arrives in the queue, what counts as done and who covers the work overnight. If you like scheduled reviews more than time-sensitive triage, the distinction matters before you accept the offer."
+    },
+    {
+      "id": "release",
+      "question": "Who can let a partner change go live?",
+      "answer": "The organization’s designated release authority decides under its policy. An engineer can provide validation results and propose changes. An analyst can provide a finding and track evidence. Someone delegated to accept risk may need to decide an exception separately. Ask for the decision sequence in a recent change and check where the assigned operator appears. Seeing a change in a test record establishes neither production state nor the authority to deploy."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "U.S. occupation definitions and wage tables",
+      "links": [
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey scope, straight-time wages and exclusions."
+        },
+        {
+          "label": "BLS wage percentile definitions",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentiles describe the surveyed wage distribution."
+        },
+        {
+          "label": "Federal Standard Occupational Classification",
+          "href": "https://www.bls.gov/soc/2018/major_groups.htm",
+          "note": "SOC detailed occupations and residual groups."
+        },
+        {
+          "label": "Blockchain Engineers duties and preparation",
+          "href": "https://www.onetonline.org/link/summary/15-1299.07",
+          "note": "O*NET-SOC 15-1299.07, Tasks and Job Zone."
+        },
+        {
+          "label": "Computer Occupations, All Other national wages",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.07",
+          "note": "US BLS May 2025 annual percentiles as displayed for O*NET-SOC 15-1299.07. Published wage occupation: Computer Occupations, All Other."
+        },
+        {
+          "label": "Computer Occupations, All Other wages in California",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.07?st=CA",
+          "note": "California table, BLS May 2025. State benchmark for Computer Occupations, All Other."
+        },
+        {
+          "label": "Computer Occupations, All Other wages in New York",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.07?st=NY",
+          "note": "New York table, BLS May 2025. State benchmark for Computer Occupations, All Other."
+        },
+        {
+          "label": "Information Security Analysts duties and preparation",
+          "href": "https://www.onetonline.org/link/summary/15-1212.00",
+          "note": "O*NET-SOC 15-1212.00, Tasks and Job Zone."
+        },
+        {
+          "label": "Information Security Analysts national wages",
+          "href": "https://www.onetonline.org/link/localwages/15-1212.00",
+          "note": "US BLS May 2025 annual percentiles as displayed for O*NET-SOC 15-1212.00. Published wage occupation: Information Security Analysts."
+        },
+        {
+          "label": "Information Security Analysts wages in California",
+          "href": "https://www.onetonline.org/link/localwages/15-1212.00?st=CA",
+          "note": "California table, BLS May 2025. State benchmark for Information Security Analysts."
+        },
+        {
+          "label": "Information Security Analysts wages in New York",
+          "href": "https://www.onetonline.org/link/localwages/15-1212.00?st=NY",
+          "note": "New York table, BLS May 2025. State benchmark for Information Security Analysts."
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Identity, defensive controls and incident response",
+      "links": [
+        {
+          "label": "Hyperledger Fabric ledger and world state",
+          "href": "https://hyperledger-fabric.readthedocs.io/en/latest/ledger/ledger.html",
+          "note": "Ledger, world state and transaction log definitions."
+        },
+        {
+          "label": "Hyperledger Fabric identity and membership",
+          "href": "https://hyperledger-fabric.readthedocs.io/en/latest/identity/identity.html",
+          "note": "Identities, principals and membership service providers."
+        },
+        {
+          "label": "Hyperledger Fabric endorsement policies",
+          "href": "https://hyperledger-fabric.readthedocs.io/en/latest/endorsement-policies.html",
+          "note": "Organization endorsements and validation rules."
+        },
+        {
+          "label": "NIST Cybersecurity Framework 2.0",
+          "href": "https://www.nist.gov/cyberframework",
+          "note": "Framework functions and organization-level cybersecurity outcomes."
+        },
+        {
+          "label": "NIST SP 800-53 Rev. 5 security and privacy controls",
+          "href": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+          "note": "AC-2 Account Management and AC-6 Least Privilege."
+        },
+        {
+          "label": "NIST SP 800-61 Rev. 3 incident-response guidance",
+          "href": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+          "note": "Incident response recommendations and considerations within CSF 2.0."
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Job duties, hiring and business boundaries",
+      "links": [
+        {
+          "label": "BLS information security analyst handbook",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm",
+          "note": "Education, related experience, duties and on-call work."
+        },
+        {
+          "label": "California Military Department security analyst duties",
+          "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=30607271&name=InformationSecurityAnalystSPEC1DutyStatement.pdf",
+          "note": "Pages 1–2: ISO supervision, access audits, evidence and triage."
+        },
+        {
+          "label": "New York civil-service information security classifications",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=0815350F",
+          "note": "Brief Description and Distinguishing Characteristics of security roles."
+        },
+        {
+          "label": "California Information Technology Specialist I exam",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=5621",
+          "note": "CalCareers EX-5621, qualification routes and classification links."
+        },
+        {
+          "label": "OPM 2210 competency-based qualification standard",
+          "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/competency-based-policy/general-schedule/2200/2210-competency-based-policy/competency-based-qualification-standard/",
+          "note": "Competencies by grade and agency-specific technical requirements."
+        },
+        {
+          "label": "CompTIA Security+ exam and objectives",
+          "href": "https://www.comptia.org/en-us/certifications/security/",
+          "note": "Security concepts, operations and program oversight exam domains."
+        },
+        {
+          "label": "California Government Operations blockchain use-case report",
+          "href": "https://www.govops.ca.gov/wp-content/uploads/sites/11/2021/06/BWG-Final-Report-2020-July1.pdf",
+          "note": "2020 final report, executive summary and use-case decision matrix. Historical policy assessment."
+        },
+        {
+          "label": "New York DFS virtual currency licensing FAQ",
+          "href": "https://www.dfs.ny.gov/apps_and_licensing/virtual_currency_businesses#frequently-asked-questions",
+          "note": "Separates regulated business activity from software development by itself."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net cost and aid by type."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a month of engineering or security evidence",
+    "summary": "Work from official documentation and synthetic role records. Keep every activity on paper or in a private offline worksheet. Your portfolio can show defensible reasoning using a complete audit trail.",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "Policy implementation and release track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the Fabric identity and endorsement references. Draft a design showing separate records for a participating organization’s approval and one carrier’s two application actions. Offline input: Membership owner G accepts carrier C as a member, while C can submit status and cannot approve a correction. The reviewer should be able to find each boundary without a platform."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a versioned expected-outcome matrix for build Q1. Use carrier C, internal reviewer S, one C-owned package and two approved action labels. Record what you know about the requirement and leave any unassigned cases marked open. Accept the document when every expected outcome has an approved rule reference."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a version-change explanation for a partner move from document Q1 to Q2 with different effective dates for two members. Keep authorization decisions linked to the version each member has accepted. Success means a reviewer can identify which case cannot yet be cleared from the available evidence."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Hand over a release decision packet linking the sign-off roles, the policy record and four validated paper outcomes. Have a peer check whether any release status relies on an unapproved exception. Save the revision that resolves the issue or explain the evidence still missing."
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "Defensive review and ownership track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Map NIST SP 800-53 AC-2 and AC-6 to a sample access inventory. Use active Staff-A, inactive Staff-B and active Partner-C. Give each a documented owner and a review state. Accept the inventory when the reviewer can trace every status to a supplied record or an open item."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use NIST CSF 2.0’s Govern and Protect outcomes to build a two-page policy and evidence map. Offline inputs are three dated records: receipt, reviewed role list and missing disposition. The map should show which record satisfies each requirement and which question needs escalation."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create an incident coordination timeline based on NIST SP 800-61 Rev. 3. In a synthetic, defensive tabletop, use alert receipt at 09:10, owner acknowledgement at 09:20 and an unresolved decision at 09:30. Label action ownership, public notification authority as unassigned in the fixture, and the next review time."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write an exception and closure register with one open item and one expired item. Bind each to a synthetic agreement version, scope, assigned owner and approved expiry. Ask a peer to locate evidence for each state and explain how a new review opens once an expiry passes."
+          }
+        ]
+      }
+    ]
+  }
+}

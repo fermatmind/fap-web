@@ -1,0 +1,599 @@
+{
+  "pairId": "blockchain-engineers-vs-penetration-testers",
+  "locale": "en",
+  "title": "Blockchain Engineers vs. Penetration Testers: Ship the Change or Write the Assessment?",
+  "shortTitle": "Blockchain Engineers vs. Penetration Testers",
+  "description": "Compare shipping a ledger change with producing an authorized security assessment. See scope, report ownership, US pay limits and a paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A consortium’s stockroom ledger now shows when a partner accepted an inventory handoff. The release manager also has a security report with a blank evidence line. The blockchain engineer shows that the feature meets the agreed requirement. The penetration tester explains what a separately authorized assessment established and what remains open. For a first job, decide which type of work you want to own: getting software ready to ship or building a report a client can act on even when the evidence is incomplete.",
+    "roleA": {
+      "badgeTitle": "Blockchain Engineers",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Blockchain software engineer or ledger platform engineer as search terms",
+      "keywords": "Chaincode, shared state, change delivery and compatibility"
+    },
+    "roleB": {
+      "badgeTitle": "Penetration Testers",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Penetration tester or security assessment consultant as search terms",
+      "keywords": "Scope, evidence provenance, report findings and remediation verification"
+    },
+    "interviewBoundaryTitle": "Follow the work from kickoff to signoff",
+    "interviewBoundaryQuestions": [
+      "Would my first deliverable be a release candidate and compatibility note or a report for a formally scoped engagement?",
+      "Who authorizes the work, and whose decision closes a finding or releases the product?"
+    ],
+    "riasecBoundaryNote": "FermatMind’s Holland badges rank the three highest interest dimensions in each profile. Use them to identify activities to try. Verify preparation, performance and authorization separately."
+  },
+  "topology": {
+    "title": "How engineering and assessment evidence meet",
+    "summary": "A feature acceptance record and an assessment report can concern the same release without answering the same question. At a company that keeps the reviews separate, the release owner reads both and checks their limits before recording a decision.",
+    "ariaLabel": "Work passes between Blockchain Engineers and Penetration Testers.",
+    "leftZoneTitle": "Blockchain Engineers",
+    "leftSteps": [
+      {
+        "title": "Name behavior",
+        "detail": "Tie it to a requirement."
+      },
+      {
+        "title": "Package evidence",
+        "detail": "Bind results to a version."
+      },
+      {
+        "title": "Submit a recommendation",
+        "detail": "Identify a release owner."
+      }
+    ],
+    "centerZoneTitle": "Versioned release",
+    "upperBridge": {
+      "title": "Product to reviewer",
+      "line1": "Version and artifact list",
+      "line2": "Scope references"
+    },
+    "lowerBridge": {
+      "title": "Review to product",
+      "line1": "Evidence-bound report",
+      "line2": "Residual exceptions"
+    },
+    "rightZoneTitle": "Penetration Testers",
+    "rightSteps": [
+      {
+        "title": "Read authorization",
+        "detail": "Check scope and exclusions."
+      },
+      {
+        "title": "Evaluate supplied evidence",
+        "detail": "Label open and verified items."
+      },
+      {
+        "title": "Write the report",
+        "detail": "Record limits and recipients."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare a product backlog with an assessment engagement",
+    "summary": "Software and security vocabulary overlap. The work is easier to distinguish when you identify whose deadline you serve, the artifact that ends your assignment, and which decisions somebody else must make.",
+    "roleAColumn": "Blockchain Engineers",
+    "roleBColumn": "Penetration Testers",
+    "expandButtonLabel": "Show Day-to-day tools, Entry and mobility (2 more)",
+    "collapseButtonLabel": "Hide 2 extra dimensions",
+    "rows": [
+      {
+        "id": "work-1",
+        "dimension": "Product team or consulting assignment",
+        "roleA": "At a ledger vendor, define how changes to shared state fit the product contract and build the release evidence. Integration work can add meetings with partners whose downstream software has its own release schedule.",
+        "roleB": "At an internal assurance group or a consultancy, reconcile the asset list with the signed scope and document limits in a findings register. The client or internal asset owner needs to understand the evidence and decide how to respond.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-2",
+        "dimension": "What good work looks like",
+        "roleA": "A requirement can be traced through a design decision to a versioned release candidate and its acceptance record. Show how a consumer knows which version produced a change to the ledger, especially when the consumer uses a different client release.",
+        "roleB": "An observation has a clear evidence reference, an affected version or scope note, a review status and an owner. If evidence covers one component, the report says so. When retest evidence is absent, record the gap with a remediation or follow-up owner.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-3",
+        "dimension": "Adjacent work",
+        "roleA": "Enterprise systems work can center on chaincode, integration APIs or data models. A platform job may emphasize how a piece of software behaves across member organizations, while an app job may center on what a downstream user sees.",
+        "roleB": "Internal assurance can include writing scope clarifications and handing reports to multiple product teams. Consulting can add a customer readout with commercial deadlines. Check how follow-up is contracted when a remediation owner belongs to a different company.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-4",
+        "dimension": "Signoff and authority",
+        "roleA": "A product or engineering owner can accept evidence against the requirement, while a release owner decides whether the candidate may go out. Operations applies the approved release under its assigned rights and records which version was used.",
+        "roleB": "The asset owner or authorized sponsor signs the statement of work and rules of engagement. The tester reports within that authorization. The product owner owns remediation assignment or technical acceptance, and any risk decision follows the organization’s process.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-5",
+        "dimension": "Work conditions and tradeoffs",
+        "roleA": "It can be frustrating to answer for an integration whose other side works on a different calendar. Ask whether the work includes partner escalation and how approval timing affects evenings or planned release windows. Compare the amount of code ownership with release coordination.",
+        "roleB": "A client deadline can compress writing, evidence review and presentation into the same week. Check travel, number of active engagements, the separation between delivery and sales, and whether a second reviewer helps when a client disputes wording.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-6",
+        "dimension": "Day-to-day tools",
+        "roleA": "A ledger design may refer to the Hyperledger Fabric endorsement policy and commit event as different artifacts. GitHub can bind code review and configured status checks to a candidate. Keep a separate description of the user-facing result and supported versions.",
+        "roleB": "An approved statement of work, a rules-of-engagement record and a findings register are practical work inputs. A reviewable spreadsheet can link static evidence IDs and decisions. The report needs enough provenance for reviewers to understand it without sharing restricted customer details.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-7",
+        "dimension": "Entry and mobility",
+        "roleA": "Show that you can reason across component boundaries, maintain a versioned change and tell a reviewer exactly what the evidence covers. Ordinary backend work becomes relevant when you can explain shared state and backward compatibility.",
+        "roleB": "A newcomer can show good report judgment from supplied sanitized evidence and practice writing scope exclusions without touching a system. Systems knowledge still matters. Look for roles with supervised scoping, evidence reviews and a second reader for the first client report.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The feature is accepted and the assessment still has an open item",
+    "summary": "A consortium adds a readable time zone to the handoff event on its shared inventory ledger. In this scenario engineering works with a review group outside the feature team. Both groups use named record versions so the release owner can tell what was evaluated.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "The engineering team brings a successful R2 ledger record for the shared handoff. The assessment coordinator receives a proposed R1 closeout note. Finding F4 for R2 remains open.",
+    "triggerCaveat": "The scenario is a paper release meeting using synthetic, sanitized records. Authorization for a real engagement is set by its written scope and the named asset owner.",
+    "rows": [
+      {
+        "stage": "Match the feature evidence",
+        "roleLabel": "Blockchain Engineers",
+        "tone": "roleA",
+        "verifiedFacts": "Acceptance record A2 shows that the R2 handoff event was committed as valid and displays 17:20 UTC, the readable time zone required by P3.",
+        "openGaps": "Asset assessment status still belongs to the review record.",
+        "actionAndApproval": "The engineer submits evidence for product acceptance. The assigned release owner decides after reading both records."
+      },
+      {
+        "stage": "Resolve the report status",
+        "roleLabel": "Penetration Testers",
+        "tone": "roleB",
+        "verifiedFacts": "The packet contains a proposed closeout note labeled R1. It leaves formal closure for R1 unknown and provides no closeout evidence for R2.",
+        "openGaps": "Whether the same conclusion holds on the current version remains unknown.",
+        "actionAndApproval": "The tester records the limit. The assessment sponsor approves any scope change, and the designated owner decides follow-up."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Keep the two decisions readable",
+    "recoveryAcceptanceCriteria": "The release docket states which version met feature requirements and identifies the assessment status for that same version. Any open finding has a separate decision and owner. An authorized release operator acts on an approved release and attaches a record identifying the deployed version.",
+    "defenseLayerNote": "A feature team and a review team can collaborate closely and still preserve a clear trail of what each checked. Make it possible for a reader to reproduce the document match from version and evidence IDs alone."
+  },
+  "payAndCerts": {
+    "title": "Pay and permission to do the work",
+    "summary": "A product position and a client engagement can quote pay in very different ways. Start with the wage classification, then account for what an offer is actually paying you to deliver.",
+    "salaryHeading": "Wages and the cost of getting in",
+    "salaryBody": "One broad wage row spans from below $60,000 at the 10th percentile to above $180,000 at the 90th. It cannot tell you which of these specialties pays more. Both specialties map to the same May 2025 U.S. BLS Occupational Employment and Wage Statistics (OEWS) group, Computer Occupations, All Other (15-1299). Its 10th, 25th, 50th, 75th and 90th annual percentiles are $55,940, $79,370, $116,580, $157,500, $188,470. The gap between the low and high percentiles describes dispersion across the parent group. There are no two sets of figures to subtract. The same parent-group median is California $134,440 and New York $116,990. OEWS covers wage and salary employment and measures straight-time gross wages. It excludes overtime premiums, shift differentials and employer benefit costs.\n\nA ledger product offer may combine base pay, a cash incentive and an equity award. Contract work can quote an hourly or project rate and leave gaps between assignments unpaid. Security assessment can be salaried or tied to client projects. A consulting rate charged to a client and an employee’s compensation belong in separate columns. Scope quality, technical review ownership and client communication may factor into an employer’s leveling. Ask to see the levels and learn how review responsibilities are recognized.\n\nMake a five-year ledger showing income, net tuition, required fees and any opportunity cost from leaving paid work to study. Estimate the same lines for an employer-supported software or systems route. Separate borrowed money from discounts and grants. For employee offers compare same-city salary, scheduled load and paid travel under a shared time horizon. For contract work add gaps between assignments, insurance and unpaid work before comparing annual cash. Keep signing and equity payments distinct from guaranteed recurring pay.",
+    "certs": [
+      {
+        "name": "Engagement authorization",
+        "officialScope": "NIST SP 800-115 describes planning assessments, analyzing results and developing mitigation strategies.",
+        "workplaceBoundary": "A tester acts under written permission from the assigning owner. A professional title or credential is evidence of preparation and carries no permission on its own.",
+        "verificationTips": "Find the required qualifications in the opening. Ask who signs the scope and who controls delivery of the report.",
+        "officialLinks": [
+          {
+            "label": "NIST SP 800-115, publication abstract",
+            "href": "https://csrc.nist.gov/pubs/sp/800/115/final",
+            "note": "September 2008 public abstract only: planning, evidence analysis and mitigation."
+          }
+        ]
+      },
+      {
+        "name": "Repository permissions and product release",
+        "officialScope": "GitHub protected branches can require reviews or status checks before a change is merged.",
+        "workplaceBoundary": "A merged change, a product acceptance record and approval to release are separate gates when the organization assigns them separately.",
+        "verificationTips": "Ask whether the opening can only propose changes or can also approve or deploy them.",
+        "officialLinks": [
+          {
+            "label": "GitHub protected branches",
+            "href": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
+            "note": "Required reviews and status checks protect a repository boundary."
+          },
+          {
+            "label": "Hyperledger Fabric documentation · Transaction Flow",
+            "href": "https://hyperledger-fabric.readthedocs.io/en/latest/txflow.html",
+            "note": "Public example of chaincode, endorsement and the commit event."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Read the written terms",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Product level",
+        "question": "Who owns compatibility decisions, and how does that responsibility map to an engineering level?"
+      },
+      {
+        "label": "Client terms",
+        "question": "How are travel, report revisions and time between engagements accounted for?"
+      },
+      {
+        "label": "Ramp cost",
+        "question": "Who pays for required study or certifications, and does reimbursement carry repayment conditions?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build a release packet or a static assessment portfolio",
+    "summary": "Use free public guidance and create your own clearly labeled synthetic documents. Your assessment portfolio shows scope judgment, evidence quality and professional writing.",
+    "tracks": [
+      {
+        "id": "portfolio-a",
+        "title": "Blockchain Engineers",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read Hyperledger Fabric’s Transaction Flow. Produce a vocabulary sheet that distinguishes proposal, endorsement and commit evidence with one reader-facing interpretation of each."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a two-version contract chart inspired by Fabric’s example business state. Show which field label changed and name a consumer that needs a new review."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use GitHub’s protected-branch guide to make a release evidence map. Map three sample IDs to a required check, a reviewer record and a versioned feature acceptance."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Craft a one-page release recommendation from those paper artifacts. Show the decision owner, release operator and one condition that would keep the proposal open."
+          }
+        ]
+      },
+      {
+        "id": "portfolio-b",
+        "title": "Penetration Testers",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the public abstract of NIST SP 800-115. Make a scope card for a paper engagement with a sponsor, two included documents and one excluded document."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a findings register for three invented, already-sanitized statements supplied to your paper team. Mark an evidence ID, review state and limits for each."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Prepare a client readout from the register. Give each of two open items a priority rationale and a named remediation owner while keeping unsupported claims visibly unresolved."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Draft a closure memo with a version mismatch and a version match in separate rows. Link the conclusion to the correct evidence and record who can accept follow-up."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Would you rather carry a release or defend a report?",
+    "summary": "Coding skill, writing stamina and schedule fit are separate questions. Pick the evidence you would like to own, then test whether the corresponding delivery conditions fit your life.",
+    "skillsHeading": "Which skills would you like to develop?",
+    "skillsOptions": [
+      {
+        "id": "item-0-1",
+        "track": "roleA",
+        "label": "Trace a requirement",
+        "summary": "Show how one requirement became a versioned product change and an acceptance record another team can read.",
+        "interviewQuestions": [
+          "What is the minimum evidence a new engineer must attach to a release proposal?"
+        ]
+      },
+      {
+        "id": "item-0-2",
+        "track": "roleB",
+        "label": "Write a defensible finding",
+        "summary": "Use a supplied evidence reference, a clear scope and a short next step. Leave open anything the material cannot establish.",
+        "interviewQuestions": [
+          "Who reviews junior reports before a client sees them?"
+        ]
+      },
+      {
+        "id": "item-0-3",
+        "track": "roleB",
+        "label": "Check the engagement boundary",
+        "summary": "Tell which supplied evidence belongs to the authorized version and which needs clarification.",
+        "interviewQuestions": [
+          "Where are scope changes recorded and who signs them?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Which conditions can you take on?",
+    "conditionsOptions": [
+      {
+        "id": "item-1-1",
+        "track": "roleA",
+        "label": "Partner coordination",
+        "summary": "Plan engineering time around a dependency that may ship on its own calendar.",
+        "interviewQuestions": [
+          "How many teams must agree a compatibility date?"
+        ]
+      },
+      {
+        "id": "item-1-2",
+        "track": "roleB",
+        "label": "Client readout",
+        "summary": "Explain an open item plainly even when somebody would rather hear a clean answer.",
+        "interviewQuestions": [
+          "What happens when a client disputes the evidence in a report?"
+        ]
+      },
+      {
+        "id": "item-1-3",
+        "track": "roleB",
+        "label": "Deadline and travel",
+        "summary": "Find out whether a long report week overlaps client travel or another engagement.",
+        "interviewQuestions": [
+          "How are travel days and client handoffs scheduled?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would a senior colleague review before my first customer handoff?"
+    ],
+    "crossTrackNote": "Pick a practice artifact first. Separately decide which schedule tradeoff you could carry for six months. A technically interesting assignment can still be a poor fit if its workflow leaves no time to learn.",
+    "offlinePrintHint": "Write down one skill you want to practice and one work condition you need to verify before you talk to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes: Review a release and a scope packet",
+    "summary": "Choose either track. Write a short recommendation using the public reference and the supplied paper records. The exercise involves only static evidence and approval decisions.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Desk packet: ",
+    "factSummary": "Reference idea: a ledger commit record can carry a validation status. An assessment report tracks findings separately from product acceptance.\n\nSynthetic packet: Requirement P3 needs a readable time zone beside the shared inventory handoff event. Paper ledger acceptance record A2 identifies candidate R2, records the handoff as committed and valid, and displays 17:20 UTC. Signed scope S1 covers the R2 reporting document and excludes the archived R1 report. Finding F4 has a proposed closeout note labeled R1. The packet leaves formal R1 closure unknown and gives no R2 closeout record. The sponsor approves scope changes. The release owner decides release. The release operator acts after approval.",
+    "publicLinks": [
+      {
+        "label": "NIST SP 800-115 · publication abstract",
+        "href": "https://csrc.nist.gov/pubs/sp/800/115/final",
+        "note": "The abstract explains assessment planning, analysis and mitigation. Read only that overview."
+      },
+      {
+        "label": "GitHub protected branches",
+        "href": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
+        "note": "See the distinction between configured merge checks and the organization’s separate release decision."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Release recommendation",
+      "instruction": "Match the paper ledger record to its requirement and version. State the visible handoff time, validation status, remaining decision and who may carry it out."
+    },
+    "taskB": {
+      "title": "Track B · Report status",
+      "instruction": "Write a finding status with scope, version mismatch, missing evidence, and the responsible decision-maker."
+    },
+    "rubricTitle": "Check the common items and your track",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose one track. Meet both common checks plus the two checks for your chosen track.",
+    "rubricItems": [
+      "Common: Identify the absent R2 closure evidence for F4.",
+      "Common: Distinguish the release owner from the person executing a release.",
+      "Track A: Match P3 and A2 to R2 using the committed, valid handoff event and visible 17:20 UTC label.",
+      "Track A: Record product acceptance for the shared handoff field and keep the report finding open.",
+      "Track B: State that S1 excludes the archived R1 report.",
+      "Track B: Leave F4 open and name the sponsor as the scope-change approver."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Acceptance record A2 shows a committed, valid handoff event on candidate R2 and displays 17:20 UTC. That is the shared inventory evidence for P3, which calls for a readable time zone. F4 has only a proposed note labeled R1. Formal R1 closure is unknown, and there is no R2 closeout evidence. I submit the feature evidence and the open finding to the release owner for a decision. The release operator acts after approval.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "S1 covers the R2 reporting document and excludes the archived R1 report. The packet gives us a proposed closeout note labeled R1, leaving formal closure for R1 unknown. It provides no R2 closeout evidence, so I leave F4 open. I ask for an R2 record and refer any scope-change request to the sponsor. The release owner decides about release with that open status visible. The release operator acts only after the owner approves."
+  },
+  "tools": {
+    "title": "Choose the next career question to answer",
+    "summary": "Use the profiles to compare a software delivery path with a scoped assessment path. Pick one tool if you need more detail about your interests, schedule fit, another career pair or what to ask at an interview.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "accent",
+        "title": "Holland career interest test",
+        "description": "Explore the activities that attract you before committing to a job family.",
+        "purposeHint": "Use this if the two jobs sound interesting for different reasons and you want to describe that difference.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Career and work style test",
+        "description": "Consider the work activities, conditions and ways of working you would prefer.",
+        "purposeHint": "Use this if you know the kind of task you enjoy and still need to check the working conditions.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Place a different pair of careers next to each other.",
+        "purposeHint": "Use this if one role remains on your list and the other is no longer a useful comparison.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Notes",
+        "meta": "Interview planning",
+        "tone": "roleB",
+        "title": "Career interest worksheet",
+        "description": "Record and export the evidence and questions you want to bring to a conversation.",
+        "purposeHint": "Use this when you have a next step and want to record what you still need to learn.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupational profiles",
+    "profileLinks": [
+      {
+        "label": "Blockchain Engineers",
+        "href": "/en/career/jobs/blockchain-engineers"
+      },
+      {
+        "label": "Penetration Testers",
+        "href": "/en/career/jobs/penetration-testers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "question-1",
+      "question": "Can the same team build software and assess it?",
+      "answer": "A company can assign both functions nearby. A shared team still needs clear review ownership and written authority for each assessment. If you want independent reporting experience, ask how a finding can stay open when delivery pressure rises and whether reviewers can present it without product edits. If you want engineering work, ask whose name stays on the change after a client submits a finding and how that owner receives the evidence."
+    },
+    {
+      "id": "question-2",
+      "question": "What should a first portfolio show for assessment work?",
+      "answer": "Use a sanitized report built from supplied evidence and scope records. Include one observation with enough provenance to review, one limit a client should know and one unresolved item with a sensible owner. Treat methods and systems knowledge as preparation for authorized work. Being able to explain what the packet leaves unknown is itself a useful sample. Private client artifacts and identifiable logs belong outside a public portfolio."
+    },
+    {
+      "id": "question-3",
+      "question": "How do I compare pay for a product job and a project-based assessment job?",
+      "answer": "Break out base cash, production or utilization incentives, and separately priced equity or travel. The written offer defines who qualifies and when pay arrives. Ask how the level recognizes cross-partner releases or client report ownership. Avoid roles where a newcomer stays on meeting notes or report cleanup with no reviewed deliverable of their own. Compare same-city, same-level annual cash, likely hours, paid travel, benefits and realistic contract utilization."
+    },
+    {
+      "id": "question-4",
+      "question": "What can software or AI handle in 2026?",
+      "answer": "GitHub protected branches can automatically enforce configured review and status requirements. A findings register can sort open entries and flag missing fields. Neither function decides what a signed scope permits or whether a stale evidence record can close a current finding. A person checks the version, context and authorization before communicating conclusions. Drafting help is defensible when a reviewer verifies the wording against the source artifact."
+    },
+    {
+      "id": "question-5",
+      "question": "Does a certificate grant permission to assess a product?",
+      "answer": "A certificate can document study and may matter to a hiring team. Permission comes from the entity authorized to define the engagement, recorded in the approved scope. A request from someone who can answer product questions may still need sponsor approval to extend coverage. In interviews ask who signs scope, how edits are tracked and what an analyst should do if the latest version is missing from the paperwork."
+    },
+    {
+      "id": "question-6",
+      "question": "How do I tell which ledger product opening actually owns shipping?",
+      "answer": "Ask where the first assigned change lives and which reviewers sign before release. A feature engineering job should give you a requirement, an implementation responsibility and visibility into how the acceptance evidence was produced. A role that mainly attends partner discussions may be better preparation for delivery or integration coordination. Ask which issue stays with the engineer after launch and which one moves to a separate support team."
+    },
+    {
+      "id": "question-7",
+      "question": "Can engineering experience transfer into independent assessment?",
+      "answer": "Yes, if you build evidence-writing habits alongside system knowledge. A strong engineer can explain what an application should do. The assessment report must also say why a finding is supported, where the evidence stops and who receives the decision. In the other direction, a reviewer who wants product work should practice a versioned change and explain its maintenance ownership after release."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupational duties and preparation",
+      "links": [
+        {
+          "label": "O*NET occupation profile · Blockchain Engineers",
+          "href": "https://www.onetonline.org/link/summary/15-1299.07",
+          "note": "Tasks, preparation, work activities and titles. The O*NET occupation code identifies the profile."
+        },
+        {
+          "label": "O*NET occupation profile · Penetration Testers",
+          "href": "https://www.onetonline.org/link/summary/15-1299.04",
+          "note": "Tasks, preparation, work activities and titles. The O*NET occupation code identifies the profile."
+        }
+      ]
+    },
+    {
+      "id": "oews",
+      "title": "U.S. national and state wage data",
+      "links": [
+        {
+          "label": "Blockchain Engineers · national OEWS view",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.07",
+          "note": "Computer Occupations, All Other (15-1299). United States annual 10th, 25th, 50th, 75th and 90th percentiles."
+        },
+        {
+          "label": "Penetration Testers · national OEWS view",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.04",
+          "note": "Computer Occupations, All Other (15-1299). United States annual 10th, 25th, 50th, 75th and 90th percentiles."
+        },
+        {
+          "label": "California · Blockchain Engineers",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.07?st=CA",
+          "note": "Computer Occupations, All Other (15-1299). Annual median in the named state."
+        },
+        {
+          "label": "California · Penetration Testers",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.04?st=CA",
+          "note": "Computer Occupations, All Other (15-1299). Annual median in the named state."
+        },
+        {
+          "label": "New York · Blockchain Engineers",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.07?st=NY",
+          "note": "Computer Occupations, All Other (15-1299). Annual median in the named state."
+        },
+        {
+          "label": "New York · Penetration Testers",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.04?st=NY",
+          "note": "Computer Occupations, All Other (15-1299). Annual median in the named state."
+        },
+        {
+          "label": "BLS May 2025 OEWS tables",
+          "href": "https://www.bls.gov/oes/tables.htm",
+          "note": "May 2025 national and state dataset downloads. Use the named SOC categories."
+        },
+        {
+          "label": "BLS technical notes · May 2025",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey coverage, wage components, exclusions and annual wages."
+        },
+        {
+          "label": "BLS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "How to interpret percentiles."
+        },
+        {
+          "label": "Federal Student Aid · comparing offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Compare net education cost and financing separately."
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Public standards, work materials and eligibility",
+      "links": [
+        {
+          "label": "Hyperledger Fabric documentation · Transaction Flow",
+          "href": "https://hyperledger-fabric.readthedocs.io/en/latest/txflow.html",
+          "note": "Public example of chaincode, endorsement and the commit event."
+        },
+        {
+          "label": "NIST SP 800-115, publication abstract",
+          "href": "https://csrc.nist.gov/pubs/sp/800/115/final",
+          "note": "September 2008 public abstract only: planning, evidence analysis and mitigation."
+        },
+        {
+          "label": "GitHub protected branches",
+          "href": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
+          "note": "Required reviews and status checks protect a repository boundary."
+        },
+        {
+          "label": "Hyperledger Fabric ledger concepts",
+          "href": "https://hyperledger-fabric.readthedocs.io/en/latest/ledger/ledger.html",
+          "note": "World state, transaction history and external digital objects."
+        },
+        {
+          "label": "GitHub pull request reviews",
+          "href": "https://docs.github.com/en/pull-requests/reference/pull-request-reviews",
+          "note": "Review decision types and separate repository merge requirements."
+        },
+        {
+          "label": "O*NET blockchain engineer preparation",
+          "href": "https://www.onetonline.org/link/summary/15-1299.07#JobZone",
+          "note": "Job Zone and preparation."
+        }
+      ]
+    }
+  ]
+}

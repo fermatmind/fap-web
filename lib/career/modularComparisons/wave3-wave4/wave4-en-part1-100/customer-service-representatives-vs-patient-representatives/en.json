@@ -1,0 +1,601 @@
+{
+  "pairId": "customer-service-representatives-vs-patient-representatives",
+  "locale": "en",
+  "title": "Customer Service Representatives vs. Patient Representatives: Resolve a Service Question or Navigate a Patient Concern?",
+  "shortTitle": "Customer Service Representatives vs. Patient Representatives",
+  "description": "Compare US customer service and patient representative work, pay, preparation and privacy boundaries.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A simulated caller asks how to request a copy of their health record. A customer service representative may provide verified general information and route the question. A patient representative may help the person navigate the organization's process and identify the appropriate records or privacy team. Neither a request nor a paper handoff establishes that a particular record can be released, and neither role should collect health details without the organization's authorized process.\n\nCustomer service representatives respond to questions and handle service issues across many industries. Patient representatives help people understand and navigate concerns, policies and services in healthcare settings. The roles share listening and documentation skills, but a patient-facing position can involve specific privacy, organizational and escalation procedures. Actual decision rights depend on the employer and the person's responsibilities.\n\nO*NET lists Holland CES for customer service representatives and Holland SIC for patient representatives. These occupational patterns describe work activities, not empathy, clinical competence or legal authority. Compare the work environment and responsibilities you want to learn, and verify the actual job description rather than assuming the title defines every duty.\n",
+    "roleA": {
+      "badgeTitle": "Customer service representative",
+      "riasecLabel": "Holland CES",
+      "aliases": "Customer service agent, client services representative",
+      "keywords": "Inquiries, service, referral"
+    },
+    "roleB": {
+      "badgeTitle": "Patient representative",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Patient advocate, patient relations representative",
+      "keywords": "Patient concerns, navigation, privacy"
+    },
+    "interviewBoundaryTitle": "Who may access or release a record?",
+    "interviewBoundaryQuestions": [
+      "Who provides general information?",
+      "Who handles record access and disclosure?"
+    ],
+    "riasecBoundaryNote": "Interest patterns describe activities, not clinical competence or authority."
+  },
+  "topology": {
+    "title": "An access question and a paper handoff",
+    "summary": "General service and patient relations use different workflows.",
+    "ariaLabel": "Service and patient-relations handoff",
+    "leftZoneTitle": "Customer service",
+    "leftSteps": [
+      {
+        "title": "Listen",
+        "detail": "Understand the information request."
+      },
+      {
+        "title": "Check",
+        "detail": "Consult a current public source."
+      },
+      {
+        "title": "Refer",
+        "detail": "Propose a respectful paper handoff."
+      }
+    ],
+    "centerZoneTitle": "Shared limits",
+    "upperBridge": {
+      "title": "Request",
+      "line1": "A simulated caller asks how to request a copy.",
+      "line2": "The request is not a release decision."
+    },
+    "lowerBridge": {
+      "title": "Public form",
+      "line1": "VA Form 10-5345a lists lab results and a date range.",
+      "line2": "Delivery choice, coverage and authority are unknown."
+    },
+    "rightZoneTitle": "Patient relations",
+    "rightSteps": [
+      {
+        "title": "Clarify",
+        "detail": "Separate the request from a determination."
+      },
+      {
+        "title": "Record",
+        "detail": "Identify public form fields and missing choices."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Propose privacy or records team review."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "Some customer service workers support healthcare organizations, and some patient representatives answer general questions. Ask who can access a record, explain a policy, investigate a concern and authorize disclosure in the specific organization.",
+    "roleAColumn": "Customer service representative",
+    "roleBColumn": "Patient representative",
+    "expandButtonLabel": "Show 3 more rows: Work cost, Preparation, Boundary",
+    "collapseButtonLabel": "Hide 3 rows: Work cost, Preparation, Boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main purpose",
+        "roleA": "Answer service questions and handle routine customer issues.",
+        "roleB": "Help patients navigate concerns, information and organizational processes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Work product",
+        "roleA": "A service response, ticket or referral.",
+        "roleB": "A patient-concern record, explanation or team handoff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Customer request, service policy, account information and history.",
+        "roleB": "Patient request, organizational policy, authorized records and team response.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Phone or contact-center software and a CRM such as Salesforce; the employer selects the system.",
+        "roleB": "Patient feedback tools such as Feedback MonitorPro or, where authorized, an EHR such as Epic; access varies.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Customers, supervisors, service teams and providers.",
+        "roleB": "Patients, families, clinical teams, records staff and privacy personnel.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Contact volume, difficult conversations and performance targets.",
+        "roleB": "Sensitive concerns, privacy requirements and emotionally demanding cases.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "Communication, systems and employer-specific training.",
+        "roleB": "Healthcare navigation, communication, confidentiality and local procedures.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A referral does not promise a records release.",
+        "roleB": "A patient request alone does not establish release authority or legal scope.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A simulated records-information request",
+    "summary": "HHS explains that individuals generally have a right under the HIPAA Privacy Rule to access information about themselves in a designated record set maintained by or for a covered entity, subject to specified exceptions. A request must be handled under the applicable federal and state rules and the organization's process. HHS has announced changes to the access rule with future effective and compliance dates, so verify the current requirements and transition dates instead of relying on an old deadline.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "A simulated caller asks how to obtain a copy of their own record. VA’s public blank Form 10-5345a, page 1, includes lab results and date range, delivery options and patient signature/date. For this paper scenario, date range and delivery choice are unspecified. The caller, actual coverage, record scope, authorization, deadline and organizational policy are unknown; the form is not filled out.",
+    "triggerCaveat": "The public VA form does not establish coverage, deadlines or release authority.",
+    "rows": [
+      {
+        "stage": "Information",
+        "roleLabel": "Customer service representative",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated caller asks how to request a record copy.",
+        "openGaps": "Coverage, date range and delivery choice are unknown.",
+        "actionAndApproval": "Propose a respectful paper referral without collecting health information."
+      },
+      {
+        "stage": "Patient relations",
+        "roleLabel": "Patient representative",
+        "tone": "roleB",
+        "verifiedFacts": "The VA form has record-scope, delivery and signature/date fields.",
+        "openGaps": "Date range, delivery choice and authorization are unknown.",
+        "actionAndApproval": "Propose a paper privacy or records team handoff."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Separate request and access determination",
+    "recoveryAcceptanceCriteria": "Both notes cite VA, the role and HHS, identify unknowns and authorize no real action.",
+    "defenseLayerNote": "A customer service note can propose a respectful paper referral without requesting health information or promising access. A patient representative note can distinguish the request from a determination and propose a paper handoff to a privacy or records team. Lead Morgan Lee approves paper drafts; each writer corrects their own. No actual patient, call, record, identity check, disclosure, clinical advice or system access is authorized."
+  },
+  "payAndCerts": {
+    "title": "Pay and preparation",
+    "summary": "Compare employee wages and the broad patient-representative wage proxy.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $31,750, $36,870, $44,770, $51,780 and $63,590 for customer service representatives. O*NET maps patient representatives to the broader Health Technologists and Technicians, All Other wage group, whose corresponding points were $38,180, $44,170, $50,290, $64,340 and $85,270. The broad group's median was $5,520 higher, while the customer-service 90th percentile was close to the broad group's 75th percentile. The broader estimate is not patient-representative-specific and cannot predict a particular offer.\n\nOEWS covers wage and salary employees and excludes self-employed earnings, overtime pay and employer-provided benefits. Customer service offers may be hourly or salaried with different shifts or incentives. A patient representative position may have a hospital or health-system pay grade, schedule and benefits that vary by employer. Ask about guaranteed hours, paid orientation, shift coverage and support for difficult cases rather than assuming that a broader occupational median is an entry wage.\n\nCompare same-area offers at similar levels using guaranteed annual base pay and scheduled hours. List benefits, commuting, required courses, fees and any unpaid preparation separately; treat overtime and bonuses as scenarios. If preparation differs, estimate the first five years from each paid start, subtract net tuition after grants and borrowing costs, and show unpaid study months. The result depends on the actual offers and assumptions. Ask how healthcare experience, responsibility and grade affect raises.",
+    "certs": [
+      {
+        "name": "Customer service preparation",
+        "officialScope": "BLS describes a high school diploma or equivalent and short-term on-the-job training as typical for customer service representatives, with employer requirements varying by industry. Ask whether onboarding includes paid coaching, how current policies are maintained and when a representative must refer a question. Some financial or insurance customer service duties may require a state license; verify the specific role and jurisdiction rather than applying that condition to all service jobs. California insurance agents or brokers selling homeowners insurance need a specified state license; this is activity-specific, not a universal customer service credential.",
+        "workplaceBoundary": "General training does not authorize record disclosure.",
+        "verificationTips": "Ask about training and verify the duties and state-specific licensing scope.",
+        "officialLinks": [
+          {
+            "label": "BLS customer service",
+            "href": "https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm"
+          },
+          {
+            "label": "California insurance agents",
+            "href": "https://www.insurance.ca.gov/01-consumers/105-type/findagtbrk.cfm"
+          }
+        ]
+      },
+      {
+        "name": "Patient representative preparation",
+        "officialScope": "Patient representative positions vary in required education, healthcare experience and employer training. O*NET describes tasks including explaining policies, investigating concerns and coordinating with staff. Ask which systems are taught, how privacy and records requests are handled and who resolves an issue beyond the representative's authority. A general customer-service certificate is not a clinical credential or authorization to access patient records.",
+        "workplaceBoundary": "A title or certificate does not authorize clinical care or record release.",
+        "verificationTips": "Ask about privacy onboarding, assigned access and escalation.",
+        "officialLinks": [
+          {
+            "label": "O*NET patient representatives",
+            "href": "https://www.onetonline.org/link/details/29-2099.08"
+          }
+        ]
+      },
+      {
+        "name": "California and New York records information",
+        "officialScope": "California's Department of Public Health describes access to personal information in records the department creates or maintains. New York's Department of Health describes a hospital patient's right to review their medical record and obtain a copy under its stated conditions. These are state-specific institutional examples, not universal occupational licenses or identical rules for every record. Federal requirements, state law and organizational policies must be checked for the actual request.",
+        "workplaceBoundary": "These state sources apply to different entities and do not create universal occupational licenses.",
+        "verificationTips": "Check current federal and state rules and the actual entity.",
+        "officialLinks": [
+          {
+            "label": "California CDPH privacy rights",
+            "href": "https://www.cdph.ca.gov/Programs/OLS/Pages/Your-Privacy-Rights.aspx"
+          },
+          {
+            "label": "New York hospital patient rights",
+            "href": "https://www.health.ny.gov/professionals/patients/patient_rights/nyspbr_addnl_info"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the role",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Service",
+        "question": "Who provides general information?"
+      },
+      {
+        "label": "Privacy",
+        "question": "Who handles record access and disclosure?"
+      },
+      {
+        "label": "Pay",
+        "question": "What base hours and training are guaranteed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore service and patient relations",
+    "summary": "Map tasks, make simulated workflows, interpret public privacy sources and prepare state-scope employer questions.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Customer service representative",
+        "badge": "Service",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET customer service tasks (https://www.onetonline.org/link/details/43-4051.00). Map three tasks to an input, output and uncertainty in nine labeled cells. Use public or invented information; do not contact patients or access records."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read O*NET customer service tasks (https://www.onetonline.org/link/details/43-4051.00). Draft a simulated late-order case note: issue, policy source, proposed remedy, owner and follow-up; mark one approval boundary and one unknown. Use invented data and do not contact a customer."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read HHS Privacy Rule summary (https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html). Make a source card with the general access right, one scope limit and two questions for an authorized team. Use public or invented information; do not contact patients or access records."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the Medical Board of California medical-records FAQ (https://www.mbc.ca.gov/FAQs/default.aspx?cat=Consumer&topic=Complaint%3A+Medical+Records). Write three employer questions about a physician’s record-copy process, training and referral; identify this source as a physician-specific California example, not a universal rule. Use public or simulated information; do not contact patients or access records."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Patient representative",
+        "badge": "Patient relations",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET patient representative tasks (https://www.onetonline.org/link/details/29-2099.08). Map three tasks to an input, output and authority question in nine labeled cells. Use public or invented information; do not contact patients or access records."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read O*NET patient representative tasks (https://www.onetonline.org/link/details/29-2099.08). Create a simulated care-concern workflow with four stages, a clinical escalation point, a community-resource referral and a follow-up owner. Use invented data and no patient information."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read HHS Privacy Rule summary (https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html). Make a source card distinguishing an access request, designated record set and exceptions, with two unknowns. Use public or invented information; do not contact patients or access records."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read New York hospital patient rights (https://www.health.ny.gov/professionals/patients/patient_rights/nyspbr_addnl_info). Write three employer questions on hospital scope, privacy and records-team authority; cite the source. Use public or invented information; do not contact patients or access records."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the working week",
+    "summary": "A customer service representative may handle a disputed bill by listening to the question, checking the employer’s current billing policy and recording the reason for contact. If an adjustment is within their authority, they can explain the next step; otherwise they route it to the team empowered to resolve it. The practical output is a traceable case note: issue, policy source, action, owner and follow-up. O*NET lists contact-center and Salesforce CRM software among examples, not a requirement that every employer uses either product.\n\nA patient representative may interview a patient or family member about a care concern, coordinate communication with clinical or administrative staff, and follow up on a complaint. A separate navigation task is to identify a relevant community service and explain how a patient can reach it. The output may be a concern record, a referral or a response from the responsible team. O*NET lists patient-feedback software and Epic among examples; actual access and permissions depend on the employer.\n\nIn records and privacy handoffs, a public HHS summary can help explain that a right of access generally concerns information in a designated record set, subject to exceptions. A real organization must verify the current law, request, identity and record scope through its approved process. California CDPH's own-records policy and New York's hospital patient information have different scopes; they should not be treated as interchangeable universal deadlines. No real health data is needed to practice a paper referral.\n\nImagine a customer says an order arrived late and asks for a charge review. The service worker checks the order history and policy, records the discrepancy and either applies an authorized remedy or refers the case. The hard part is communicating uncertainty while the queue continues: a fast answer based on an outdated policy can create a second complaint. Ask how the employer balances contact targets, coaching, breaks and authority to correct errors.\n\nImagine a patient reports confusion about a hospital service. The patient representative listens, identifies the appropriate administrative or care team, explains the next step and follows the concern until an answer is available. O*NET also describes reporting encounter data and suggesting improvements when appropriate. This work can involve distress and several handoffs; the representative does not independently make clinical decisions. Ask how urgent concerns reach clinical staff and how language support is arranged.\n\nA navigation assignment asks a different question from a records request: what community resource can help with a need? A representative can maintain a list of services, confirm the organization’s referral procedure and provide a clear route to the appropriate team. The quality of the handoff depends on current contact information and follow-up, not simply the number of referrals. Real patient information must stay within authorized systems and local procedures.\n\nTo compare employers, ask a customer-service manager which products the team supports and which billing or order issues staff can resolve without approval. Request an example of coaching on a difficult call and ask whether training is paid. If the work involves insurance sales or regulated advice, ask the relevant state authority and employer which license the actual duties require; a generic job title does not answer that question.\n\nFor patient relations, ask for the split between complaint follow-up, community-resource navigation and general information. Which team owns a response if a clinical concern remains unresolved? What are the employee’s permitted EHR and feedback-system functions, and how does the organization train staff in confidentiality? Ask for an example of how the team reports a recurring problem and measures whether a change helped.\n\nCompare guaranteed pay and preparation with the specific offer. A general service role may include short-term training, while a healthcare employer may expect additional experience or orientation. Model any course fees, borrowing, unpaid study and paid start date, then compare cumulative guaranteed pay over the first five years under stated assumptions. Ask how experience, grade and responsibility affect raises and whether the position teaches supervised patient-support skills.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Service information",
+        "summary": "Verify the source and request.",
+        "interviewQuestions": [
+          "Who updates the source?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Patient concern",
+        "summary": "Separate a concern from a determination.",
+        "interviewQuestions": [
+          "Who owns the response?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Referral",
+        "summary": "Identify the next authorized team.",
+        "interviewQuestions": [
+          "Who handles escalation?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Privacy",
+        "summary": "Identify scope and unknowns.",
+        "interviewQuestions": [
+          "Who can authorize release?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Contact volume",
+        "summary": "Ask about quality and support.",
+        "interviewQuestions": [
+          "How are requests assigned?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Sensitive concerns",
+        "summary": "Ask about escalation and support.",
+        "interviewQuestions": [
+          "Who handles urgent issues?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask about employer procedures.",
+        "interviewQuestions": [
+          "Is onboarding paid?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Records access",
+        "summary": "Ask about permissions and privacy.",
+        "interviewQuestions": [
+          "Who can view records?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who provides information and who handles records access?"
+    ],
+    "crossTrackNote": "A paper handoff does not authorize access to or release of a record.",
+    "offlinePrintHint": "Bring these questions to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a records-information handoff",
+    "summary": "Choose one track; allow five minutes.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "VA Form 10-5345a: request for own health information",
+        "href": "https://www.va.gov/files/2022-12/VA%20Form%2010-5345a%20Individuals%27%20Request%20for%20a%20Copy%20of%20Their%20Own%20Health%20Information.pdf#page=1",
+        "note": "Blank official form, page 1; inspect labels only, never fill it with real data."
+      },
+      {
+        "label": "HHS HIPAA Privacy Rule summary",
+        "href": "https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html",
+        "note": "General access right and exceptions."
+      },
+      {
+        "label": "Customer service tasks",
+        "href": "https://www.onetonline.org/link/details/43-4051.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Patient representative tasks",
+        "href": "https://www.onetonline.org/link/details/29-2099.08",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "VA Form 10-5345a, page 1, is a blank request for one’s own VA records. It includes a Description of Information Requested section with lab results and a date range, a delivery section including paper or CD-ROM, and patient signature and date fields. A simulated caller asks about lab results; date range and delivery method are unspecified. No form is completed. Coverage, record scope, authorization and policy are unknown. Morgan Lee approves paper drafts; each writer corrects their own. No real patient data, contact, identity check, form submission, record release or clinical advice is authorized.",
+    "taskA": {
+      "title": "Track A · Service referral",
+      "instruction": "Write Lee a customer-service handoff citing the VA form, HHS and an O*NET task. Give two respectful sentences explaining that the form includes record-scope and delivery fields, plus a paper question for the records team. Identify two unknowns; do not collect personal data or promise release."
+    },
+    "taskB": {
+      "title": "Track B · Patient-relations handoff",
+      "instruction": "Write Lee a patient-representative handoff citing the VA form, HHS and an O*NET task. Identify the lab-results/date-range, delivery and signature/date sections; ask two records-team questions about the simulated missing choices. Explain why a blank form does not establish coverage or release authority. Do not complete or submit it."
+    },
+    "rubricTitle": "Check",
+    "rubricHeading": "Review",
+    "rubricPassRule": "Meet common and chosen-track checks.",
+    "rubricItems": [
+      "Common: Address Lee, cite VA Form 10-5345a, HHS and the role task, give two unknowns and make no coverage or release determination.",
+      "Common: Lee approves paper drafts; each author corrects their own. No real patient data, contact, identity check, form submission, record release or clinical advice is authorized.",
+      "Track A: Provide two respectful sentences identifying record-scope and delivery fields and a separate paper referral question; promise no release.",
+      "Track B: Identify lab results/date range, delivery and signature/date sections, ask two records-team questions and distinguish a request from a release decision."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Lee, VA Form 10-5345a contains record-scope and delivery sections; HHS describes access rights subject to its rules, and O*NET lists responding to inquiries. “The public VA form has fields for the records requested. It also lists delivery options.” On paper, what is the records team’s process? The date range and delivery choice are unknown; I cannot promise access or release. You approve my draft and I correct it. No real patient data, contact, identity check, form submission, release or clinical advice is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Lee, VA Form 10-5345a includes lab results and a date range, delivery choices, and signature/date fields; HHS describes access rights subject to its rules, and O*NET lists coordinating patient concerns. On paper, how should the records team clarify the date range? How should it clarify the delivery method? The simulated caller has not supplied either, and coverage and release authority are unknown. The blank form does not decide access. You approve my draft and I correct it. No real patient data, contact, identity check, form submission, release or clinical advice is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Customer Service Representatives",
+        "href": "/en/career/jobs/customer-service-representatives"
+      },
+      {
+        "label": "Patient Representatives",
+        "href": "/en/career/jobs/patient-representatives"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "May 2025 employee medians were $44,770 for customer service representatives and $50,290 for the broader health technologists and technicians, all other group used for patient representatives; the $5,520 difference is not patient-representative-specific. Service jobs may be hourly or salaried; healthcare employers may use grades and benefits, while overtime and employer benefits are outside OEWS wages. Compare same-city guaranteed base pay and scheduled hours at similar levels, listing benefits and training costs separately. Ask how healthcare experience and responsibility affect grade and raises, and whether the job provides supervised patient navigation and privacy training rather than only routine call routing; learning does not guarantee promotion."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting wages?",
+      "answer": "No. National percentiles cover employees across experience levels and employers. Ask about the actual starting grade, guaranteed hours and paid orientation."
+    },
+    {
+      "id": "3",
+      "question": "Do the figures include benefits?",
+      "answer": "OEWS excludes employer-provided benefits, overtime and self-employed income. Compare insurance, paid time off, shift pay and any incentives separately from guaranteed base wages."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare training and growth?",
+      "answer": "Compare same-city offers at similar levels using guaranteed pay and hours, then list benefits, fees and unpaid preparation separately. Estimate five-year cumulative guaranteed pay from each paid start and subtract net education and borrowing costs. Ask how healthcare experience and responsibility affect grade and raises, and whether supervised navigation and privacy training are available rather than only routine call routing."
+    },
+    {
+      "id": "5",
+      "question": "Can a customer service worker become a patient representative?",
+      "answer": "Listening, documentation and escalation can transfer. A healthcare employer may expect additional privacy, complaint-handling or organizational training. Ask about a supervised pathway and the vacancy's actual requirements."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these roles in 2026?",
+      "answer": "In 2026, Microsoft documents generating a document summary in Copilot in Word; availability depends on licensing and organization settings. An educator could summarize a simulated public-information handoff and compare it with the source. Use no real patient information in this exercise. A summary cannot authorize record release, substitute for clinical advice or predict either occupation’s disappearance."
+    },
+    {
+      "id": "7",
+      "question": "Which role fits me?",
+      "answer": "Compare a service role that may span many industries with a healthcare-facing role involving patient concerns, privacy and coordination. Ask about supervision, emotional demands, training and decision rights in the actual position."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "Customer service tasks",
+          "href": "https://www.onetonline.org/link/details/43-4051.00"
+        },
+        {
+          "label": "Customer service wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4051.00"
+        },
+        {
+          "label": "Patient representative tasks",
+          "href": "https://www.onetonline.org/link/details/29-2099.08"
+        },
+        {
+          "label": "Broad health technician wages",
+          "href": "https://www.onetonline.org/link/localwages/29-2099.08"
+        },
+        {
+          "label": "Conventional interests",
+          "href": "https://www.onetonline.org/explore/interests/Conventional"
+        },
+        {
+          "label": "Social interests",
+          "href": "https://www.onetonline.org/explore/interests/Social"
+        },
+        {
+          "label": "VA Form 10-5345a, page 1",
+          "href": "https://www.va.gov/files/2022-12/VA%20Form%2010-5345a%20Individuals%27%20Request%20for%20a%20Copy%20of%20Their%20Own%20Health%20Information.pdf#page=1"
+        },
+        {
+          "label": "Microsoft Copilot in Word summaries",
+          "href": "https://support.microsoft.com/en-us/word/copilot/create-a-summary-of-your-document-with-copilot-in-word"
+        },
+        {
+          "label": "Medical Board of California medical records FAQ",
+          "href": "https://www.mbc.ca.gov/FAQs/default.aspx?cat=Consumer&topic=Complaint%3A+Medical+Records"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Privacy and state sources",
+      "links": [
+        {
+          "label": "HHS HIPAA Privacy Rule summary",
+          "href": "https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html"
+        },
+        {
+          "label": "HHS access rule changes",
+          "href": "https://www.hhs.gov/hipaa/for-professionals/privacy/changes-support-coordinated-care-individual-engagement-reduce-regulatory-burdens-final-rule.html"
+        },
+        {
+          "label": "California CDPH privacy rights",
+          "href": "https://www.cdph.ca.gov/Programs/OLS/Pages/Your-Privacy-Rights.aspx"
+        },
+        {
+          "label": "NY hospital patient rights",
+          "href": "https://www.health.ny.gov/professionals/patients/patient_rights/nyspbr_addnl_info"
+        }
+      ]
+    }
+  ]
+}

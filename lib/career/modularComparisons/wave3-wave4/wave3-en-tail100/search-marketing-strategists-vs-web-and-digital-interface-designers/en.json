@@ -1,0 +1,614 @@
+{
+  "hero": {
+    "directAnswer": "A search marketing strategist writes a query-to-page brief after workshop visitors search for open seats and land on a page that mainly lists class times. A web and digital interface designer makes a prototype showing how a visitor can find a Saturday class with a seat and tell when no class meets both criteria. The strategist decides which search intent the page needs to address and how to compare evidence over time. The designer turns the task into labels, steps and visible states that another person can observe. Choose search marketing to work on which audience need a page serves. Choose interface design to work on whether the people already on the page can complete their task.",
+    "roleA": {
+      "badgeTitle": "Search Marketing Strategist",
+      "riasecLabel": "Holland ECI",
+      "aliases": "SEO Strategist, Search Marketing Analyst",
+      "keywords": "Query groups, landing brief, search intent"
+    },
+    "roleB": {
+      "badgeTitle": "Web and Digital Interface Designer",
+      "riasecLabel": "Holland IAC",
+      "aliases": "Web Designer, Digital Interface Designer",
+      "keywords": "Task flow, annotated prototype, interaction state"
+    },
+    "interviewBoundaryTitle": "Ask who owns the next version",
+    "interviewBoundaryQuestions": [
+      "Who decides which visitor need the work should serve first?",
+      "Who specifies interface states and takes the result through a design review?"
+    ],
+    "riasecBoundaryNote": "Holland interests help you choose a sample task. Use the actual job requirements and work products to assess the opening."
+  },
+  "topology": {
+    "title": "The search question becomes an interface task",
+    "summary": "Search terms can identify what visitors ask for. The interface needs to show enough information for them to act on that interest.",
+    "ariaLabel": "Search brief and interface design",
+    "leftZoneTitle": "Before the visitor sees the page",
+    "leftSteps": [
+      {
+        "title": "Read the intent evidence",
+        "detail": "Look at the phrases and the page they reached. Group sessions by the decision the visitor appears to be trying to make and record how large each observation is."
+      },
+      {
+        "title": "Define a precise task",
+        "detail": "Explain why finding a date and finding an available seat might require different content. Name what counts as a useful answer for each visitor."
+      },
+      {
+        "title": "Make the brief testable",
+        "detail": "Identify which task the team should prioritize, what page information is needed and how to tell an improved handoff from a more attractive heading."
+      }
+    ],
+    "centerZoneTitle": "Shared task definition",
+    "upperBridge": {
+      "title": "The evidence is about a question",
+      "line1": "Search phrases give one source of intent.",
+      "line2": "A task observation shows what participants did with one page or prototype."
+    },
+    "lowerBridge": {
+      "title": "The change needs a reviewer",
+      "line1": "Specify which state and group you are evaluating.",
+      "line2": "Send the version with its evidence limits to the person who owns approval."
+    },
+    "rightZoneTitle": "After the visitor reaches the page",
+    "rightSteps": [
+      {
+        "title": "Map the interaction",
+        "detail": "Write the first question and the outcome the visitor needs. Use labels that preserve the difference between day, time and availability."
+      },
+      {
+        "title": "Draw contrasting states",
+        "detail": "Sketch an initial view, an available result and the no-match case. Indicate what a reader knows after selecting a filter and which choice can clear it."
+      },
+      {
+        "title": "Prepare a usable handoff",
+        "detail": "Send the prototype and acceptance question to the design reviewer. Record which alternatives are still open and what evidence would change the decision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences from demand to usable design",
+    "summary": "The visible rows cover ownership and evidence. Expand for feedback rhythm, working scope and training and entry.",
+    "roleAColumn": "Search Marketing Strategist",
+    "roleBColumn": "Web and Digital Interface Designer",
+    "expandButtonLabel": "Show 3 rows: Feedback rhythm, Working scope, Training and entry",
+    "collapseButtonLabel": "Hide 3 rows: Feedback rhythm, Working scope, Training and entry",
+    "rows": [
+      {
+        "id": "core-work-product",
+        "dimension": "Core work product",
+        "roleA": "A search-intent brief links a real visitor question to a destination and a measure. A reviewer can follow the evidence and understand the target audience.",
+        "roleB": "A task flow, annotated prototype or design specification describes how people act and which states the team must support.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools-used-during-an-ordinary-week",
+        "dimension": "Tools used during an ordinary week",
+        "roleA": "Use query and landing-page reports, spreadsheets and a brief or experiment tracker. Filters and time windows belong with the row you cite.",
+        "roleB": "Use a prototype editor such as Figma, a component library, usability notes and accessibility criteria. Mark the variant and device context in the handoff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "where-judgment-sits",
+        "dimension": "Where judgment sits",
+        "roleA": "The strategist argues which query cluster should be served and how to measure results. The page owner and other reviewers may approve changes.",
+        "roleB": "The designer proposes an interaction that users can complete. The design and accessibility reviewers check evidence and hand the resulting specification to developers.",
+        "defaultVisible": true
+      },
+      {
+        "id": "a-cost-that-can-make-you-leave",
+        "dimension": "A cost that can make you leave",
+        "roleA": "An agreed priority can change with demand or a new business commitment. You may have to defend a small, useful finding when stakeholders want a stronger headline.",
+        "roleB": "A visually finished design can fail a simple task. Reworking an awkward state takes time and often involves a designer, content specialist and developer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "good-evidence",
+        "dimension": "Good evidence",
+        "roleA": "Record the query group, denominator, destination and date. Compare an outcome the business can observe without treating interest as proof of a cause.",
+        "roleB": "Attach the screen version, observed task, participant group and actual outcome. One completion result does not show that the whole interface is usable.",
+        "defaultVisible": true
+      },
+      {
+        "id": "feedback-rhythm",
+        "dimension": "Feedback rhythm",
+        "roleA": "A longer comparison window delays useful audience evidence. Client comments can arrive before the agreed measurement window closes.",
+        "roleB": "Design can have several short feedback rounds in a week, followed by longer waits on recruitment, content or implementation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "working-scope",
+        "dimension": "Working scope",
+        "roleA": "The broader BLS marketing category linked by O*NET lists professional services and finance. For a search role, ask whether the brief serves one organization or several clients and who can follow the decision through to the next review.",
+        "roleB": "BLS reports interface design work in information and computer systems design services, alongside self-employment. Ask whether the role covers an ongoing product or client contracts and whether you can review evidence for a particular design change.",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "Training and entry",
+        "roleA": "O*NET puts search marketing strategists in Job Zone Four, where a four-year degree is common across the category. A career changer can show a task-priority brief that keeps search-query and usability evidence on separate denominators.",
+        "roleB": "BLS describes web and digital design education as ranging from a high school diploma to a bachelor’s degree and says prior projects can show ability. Bring an annotated prototype with task labels, an empty state and an evidence-based revision.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The workshop list answers the day but hides the seat status",
+    "summary": "A mobile walkthrough raises a concrete usability question. Search demand and task success need to be interpreted independently.",
+    "triggerLabel": "Task selection conflict: ",
+    "triggerBody": "The page lists Saturday workshops, but the observer cannot tell which sessions have open seats. The product team sees search interest in both schedules and seats.",
+    "triggerCaveat": "A paper walkthrough can motivate a change. It provides evidence about the stated sample only.",
+    "rows": [
+      {
+        "stage": "Read the query record",
+        "roleLabel": "Search Marketing Strategist",
+        "tone": "roleA",
+        "verifiedFacts": "The packet separates open-seat phrases and time-only phrases.",
+        "openGaps": "The search sample does not say which people used the prototype.",
+        "actionAndApproval": "Name the groups and cite them as separate evidence from the task trial."
+      },
+      {
+        "stage": "Identify the confusing state",
+        "roleLabel": "Web and Digital Interface Designer",
+        "tone": "roleB",
+        "verifiedFacts": "Two of five people in the simulated walkthrough found a Saturday class with a seat. D1 lists times and lacks a separate seat-availability label.",
+        "openGaps": "The team has no observation of a clearer seat label or no-match screen.",
+        "actionAndApproval": "State the expected screen behavior and ask for a design review."
+      },
+      {
+        "stage": "Recommend a page question",
+        "roleLabel": "Search Marketing Strategist",
+        "tone": "roleA",
+        "verifiedFacts": "The team can explain why open-seat information matters for the specified intent.",
+        "openGaps": "The query counts do not establish whether a proposed change will improve search or completion.",
+        "actionAndApproval": "Send the product owner the bounded priority and the next thing to measure."
+      },
+      {
+        "stage": "Describe the proposed interaction",
+        "roleLabel": "Web and Digital Interface Designer",
+        "tone": "roleB",
+        "verifiedFacts": "The intended task requires visitors to choose a day and see availability.",
+        "openGaps": "The new state is a proposal without review approval.",
+        "actionAndApproval": "Document both available and no-match outcomes and name the design reviewer."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What a reviewer can check",
+    "recoveryAcceptanceCriteria": [
+      "The source brief preserves the query evidence and separately reports task outcomes.",
+      "The interface handoff makes filter labels and result states readable on their own.",
+      "The record leaves proposed changes and measurement decisions open until their designated owners act."
+    ],
+    "defenseLayerNote": "A stronger task label may help people understand the choices. Its observed effects depend on a later evaluation."
+  },
+  "payAndCerts": {
+    "title": "Use wage categories and the actual role scope",
+    "summary": "The role doing search strategy has a broader BLS wage reference. The interface designer has a direct national occupation row.",
+    "salaryHeading": "May 2025 U.S. national annual wages",
+    "salaryBody": "The $108,310 75th percentile for the broader Market Research Analysts and Marketing Specialists category is $4,310 above the $104,000 median for Web and Digital Interface Designers. Search Marketing Strategists are part of the broader 13-1161 reference, whose annual P10, P25, median, P75 and P90 were $43,390, $58,350, $78,760, $108,310 and $155,480. Web and Digital Interface Designers (15-1255) reports $53,750, $73,290, $104,000, $158,820 and $201,550 in the same order. The published medians differ by $25,240. May 2025 OEWS measures covered wage and salary workers’ gross straight-time pay, excluding overtime premiums, shift differentials, employer benefits and self-employment earnings.\n\nThe job scope can be quite specific even when the wage rows are broad. A strategist may own an audience plan for one product or split time across clients that decide what to implement. An interface designer may own a flow from research to handoff or inherit final screens from another group. Compare employer, industry, geography and level. Ask who gives you time with the relevant evidence and who reviews your actual decisions before interpreting the difference in pay.\n\nMake a cash calendar with guaranteed pay, pay dates and ordinary hours. Add incentive timing, expenses, equipment and employer benefits separately. A contract design rate should account for paid or unpaid feedback and how many full review rounds are included. An agency search offer may tie variable pay to an account measure and have a gap before payment. Write down which conditions are documented and compare the first three months at equivalent hours and benefits.",
+    "certs": [
+      {
+        "name": "Search and interface design preparation",
+        "officialScope": "O*NET classifies the search specialty in Job Zone Four. BLS describes varied education requirements in web and digital design and recognizes demonstrated ability through prior projects. W3C has separate provisions for descriptive headings and labels and for instructions for input.",
+        "workplaceBoundary": "An annotated prototype can document design ability. The employer sets hiring criteria and assigns project review. Formal accessibility criteria concern the covered product and do not grant an individual approval authority.",
+        "verificationTips": "Ask which credentials the posting requires and whether it accepts a prior project. Compare course time and tuition after aid with the time needed to build a prototype the reviewer can assess.",
+        "officialLinks": [
+          {
+            "label": "O*NET Search Marketing Strategists",
+            "href": "https://www.onetonline.org/link/summary/13-1161.01"
+          },
+          {
+            "label": "O*NET Web and Digital Interface Designers",
+            "href": "https://www.onetonline.org/link/summary/15-1255.00"
+          },
+          {
+            "label": "Google Search Central people-first content guidance",
+            "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+          },
+          {
+            "label": "W3C explanation of WCAG 2.2 criterion 3.3.2 Labels or Instructions",
+            "href": "https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html"
+          },
+          {
+            "label": "W3C explanation of WCAG 2.2 criterion 2.4.6 Headings and Labels",
+            "href": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels.html"
+          }
+        ]
+      },
+      {
+        "name": "Accessibility requirements for state website work",
+        "officialScope": "California’s state guidance describes departments’ obligation under AB 434 to post a certification for their state entity website. New York ITS policy NYS-P08-005 §4.3 directs state entity websites, including covered third-party sites, to conform to WCAG 2.2 AA or successor guidelines by January 1, 2027.",
+        "workplaceBoundary": "A prototype can address a specific criterion. Site certification or conformity involves the applicable project scope and evidence defined by the responsible organization.",
+        "verificationTips": "Ask which state requirement and version applies, who checks the design and who approves the public compliance evidence.",
+        "officialLinks": [
+          {
+            "label": "California state web accessibility and certification",
+            "href": "https://webstandards.ca.gov/web-policies/accessibility/"
+          },
+          {
+            "label": "New York State ITS accessibility policy NYS-P08-005",
+            "href": "https://its.ny.gov/system/files/documents/2026/11/nys-p08-005-accessibility-of-information-communication-technology-1.pdf"
+          },
+          {
+            "label": "W3C Web Content Accessibility Guidelines 2.2",
+            "href": "https://www.w3.org/TR/WCAG22/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for a work sample conversation",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Search decision",
+        "question": "Can I show you how I assign one query group to a page task?"
+      },
+      {
+        "label": "Design decision",
+        "question": "Which interface states would I specify and who has final design review?"
+      },
+      {
+        "label": "Compensation",
+        "question": "Does the offer level assume research, implementation coordination or both?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Decide whether you want the evidence brief or the design handoff",
+    "summary": "Try asking what the audience needs and how the interface helps. Compare the work you would enjoy revising after review.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "separate-types-of-query-intent",
+        "track": "roleA",
+        "label": "Separate types of query intent",
+        "summary": "Put searches for a seat and searches for a time into separate groups. Write what each person needs from the same page.",
+        "interviewQuestions": [
+          "How does the search team document intent before it asks other teams to revise a page?"
+        ]
+      },
+      {
+        "id": "state-one-evidence-limit",
+        "track": "roleA",
+        "label": "State one evidence limit",
+        "summary": "Write one comparison from a sample with its denominator and one reason it cannot establish an overall change.",
+        "interviewQuestions": [
+          "What would you need before calling a change successful?"
+        ]
+      },
+      {
+        "id": "sketch-the-form-states",
+        "track": "roleB",
+        "label": "Sketch the form states",
+        "summary": "Write an accessible day label, one result state and an empty state, with a clear action the visitor can take next.",
+        "interviewQuestions": [
+          "Which interface states tend to get sent back in design review?"
+        ]
+      },
+      {
+        "id": "write-a-usability-observation",
+        "track": "roleB",
+        "label": "Write a usability observation",
+        "summary": "Define a success action and keep what a person actually did separate from their comment or your interpretation.",
+        "interviewQuestions": [
+          "When does the role get time with usability evidence?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "learn-the-review-cadence",
+        "track": "roleA",
+        "label": "Learn the review cadence",
+        "summary": "Ask how often a strategist sees enough evidence to follow up and how other priorities affect time for research.",
+        "interviewQuestions": [
+          "Does the team expect completed landing-page tests or recommendations only?"
+        ]
+      },
+      {
+        "id": "check-access-to-design-feedback",
+        "track": "roleB",
+        "label": "Check access to design feedback",
+        "summary": "Find out who recruits participants and how designers work with reviewers when an accessibility concern is open.",
+        "interviewQuestions": [
+          "Who will observe or interpret the first task trial I plan?"
+        ]
+      },
+      {
+        "id": "find-the-recurring-deliverable",
+        "track": "roleB",
+        "label": "Find the recurring deliverable",
+        "summary": "Ask whether a designer works across full paths or responds to a queue of individual component changes.",
+        "interviewQuestions": [
+          "How many review rounds fit an ordinary design assignment?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      {
+        "label": "Bring a concrete sample",
+        "question": "What is the smallest example that would show I can do the work here?"
+      },
+      {
+        "label": "Trace approval",
+        "question": "Who would accept the finding or design specification I produce?"
+      }
+    ],
+    "crossTrackNote": "Try both samples with a time limit and compare the kind of decision you would like to own even when the first proposal is returned.",
+    "offlinePrintHint": "Write the job title, actual deliverable and reviewer beside your interview notes."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a workshop page and no clear seat label",
+    "summary": "Choose one track. Use one minute to read, three to write and one to check. The public material explains purpose and labeling. The printed evidence is enough for an intent brief or paper prototype.",
+    "publicLinks": [
+      {
+        "label": "Google Search Central people-first content guidance",
+        "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      },
+      {
+        "label": "W3C explanation of WCAG 2.2 criterion 3.3.2 Labels or Instructions",
+        "href": "https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html"
+      }
+    ],
+    "factSummary": "Packet P78 is due 11:25. Search sheet Q8 records 18 open-seat queries and 12 time-only queries to the same workshop page. Walkthrough W2 has 2 of 5 synthetic visitors locate a Saturday class with a seat on current screen D1. D1 lists times but has no separate seat label. There is no result for a revised screen and no experimental evidence tying search and completion. Asha owns the search brief, Theo owns the design, and Mei approves any proposal. No proposal is approved.",
+    "taskA": {
+      "title": "Write a query-to-page brief",
+      "instruction": "Show the distribution of the 30 queries and the separate walkthrough result. Choose one task to prioritize. Identify the unknown evidence and all owners by the deadline."
+    },
+    "taskB": {
+      "title": "Draw two interface states",
+      "instruction": "Name the target task, give separate day and seat labels, and show a matching result and a no-match state. Add the evidence, its limitations and all owners to the sketch by the deadline."
+    },
+    "rubricTitle": "Use the shared evidence for either result",
+    "rubricPassRule": "Score four Common items plus your chosen track’s item, five possible points. All five make a reviewable handoff.",
+    "rubricItems": [
+      "Common: Include P78 and 11:25 with workshop context.",
+      "Common: Record Q8 as 18 of 30 open-seat, 12 time-only, and W2 as 2 of 5 on D1.",
+      "Common: Keep revised completion, causal evidence and approval open.",
+      "Common: Name Asha, Theo and Mei with documented roles.",
+      "Track A: Recommend a visible page task with a bounded reason.",
+      "Track B: Draw descriptive day and availability states with a fallback."
+    ],
+    "sampleAnswerA": "P78 by 11:25. Q8 shows 18 of 30 open-seat queries and 12 time-only. Prioritize finding a Saturday seat. W2 shows 2 of 5 could find one on D1, which lists times without a separate seat label. Revised completion and a causal link are unknown. Asha owns the search brief, Theo owns the design and Mei approves any proposal. Approval is pending. Preserve a separate time-only task in later review.",
+    "sampleAnswerB": "P78 by 11:25. Label filters Day and Seat availability. Show Saturday with Open seat when matched, or No Saturday seats and Clear day filter when empty. Q8 has 18 of 30 open-seat queries and 12 time-only. W2 found 2 of 5 completions on D1. New completion, causal evidence and approval are unknown. Theo owns design, Asha owns the search brief and Mei approves the proposal. Review it as a draft.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day paper portfolio",
+    "title": "Build four reviewable artifacts per path",
+    "summary": "Use only the printed input or the exact public section. Keep the acceptance test with the work.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Search intent",
+        "badge": "Track A",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read Google’s helpful content section Focus on people-first content. Create a decision brief for a page used by weekend visitors comparing drop-in and scheduled help. Accept if it assigns two distinct user needs and cites the section."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a comparison table from sheet M1: 14 schedule questions, 7 price questions and 7 travel questions. Accept if proportions total 100% and the note defines the source group."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a measurement definition for synthetic ticket O4. Of 25 visitors shown the same guide with 35 openings, nine marked at least one as suitable. Later booking status was unobserved. Accept if the definition uses 9 of 25 visitors for the measured share, tracks 35 openings separately and identifies the missing booking outcome."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a priority memo for page T8: address information is verified, opening hours are provisional and online booking is outside this page. Accept if the proposed reader task depends only on verified material."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Interface design",
+        "badge": "Track B",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read W3C Understanding 2.4.6, Intent. Annotate three proposed labels for a library reservation: Library branch, Pick-up date and Confirm reservation. Accept if the annotation explains each label’s distinct purpose."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "From record R1, two museums have weekday admission and only North House is open Sunday. Draw a three-state paper flow for finding a Sunday visit. Accept if the flow includes the initial choices and both a result and no-match response."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read W3C Understanding 3.3.2, Success Criterion and Intent. Build a label-and-instructions inventory for a workshop request using Date, Number of seats and Contact method. Accept if every field identifies the input and confusing choices have explicit instructions."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a design review note for prototype V2. Four people tried to save a library event, three succeeded and one stopped at an unlabeled bookmark. Accept if the note distinguishes the observed sample, one proposed label and review ownership for designer Lee."
+          }
+        ]
+      }
+    ]
+  },
+  "pairId": "search-marketing-strategists-vs-web-and-digital-interface-designers",
+  "locale": "en",
+  "title": "Search Marketing Strategist vs. Web and Digital Interface Designer: Can Visitors Find an Open Seat?",
+  "description": "Compare a search-intent brief and an interface prototype when a workshop page fails to show visitors which classes still have open seats.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the question you most want to resolve about the job.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore whether you want to identify a reader need or design the visible path to meet it.",
+        "purposeHint": "Pick a work artifact to try twice."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Check the balance of research, reviews and rapid revisions.",
+        "purposeHint": "Bring a question about one condition to the hiring team."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Compare related research, content or design openings.",
+        "purposeHint": "Keep the visitor’s actual task constant across the comparison."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Capture a query, an outcome and an approval owner.",
+        "purposeHint": "Use the notes to ask for a real example."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Search Marketing Strategist",
+        "href": "/en/career/jobs/search-marketing-strategists"
+      },
+      {
+        "label": "Web and Digital Interface Designer",
+        "href": "/en/career/jobs/web-and-digital-interface-designers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "how-do-i-compare-search-strategist-and-interface-designer-pay",
+      "question": "How do I compare search strategist and interface designer pay?",
+      "answer": "Compare guaranteed pay and typical hours, then map variable compensation and cash dates. Ask which roles regularly author the query-to-page decision brief or the interaction specification, and how that work affects the offered level. If the role mainly moves labels or updates reports, ask for a redacted brief or prototype handoff. Match geography, sector and seniority and confirm included review rounds before choosing the closest wage benchmark."
+    },
+    {
+      "id": "can-a-search-strategist-tell-a-designer-which-filter-to-use",
+      "question": "Can a search strategist tell a designer which filter to use?",
+      "answer": "The strategist can show which need has evidence. The designer tests ways to support the task, and the team’s approval process determines what becomes the specification."
+    },
+    {
+      "id": "do-high-search-counts-prove-a-page-is-hard-to-use",
+      "question": "Do high search counts prove a page is hard to use?",
+      "answer": "Search terms describe what people sought in the reporting sample. A task observation provides a separate view of what they did after arrival. Link the evidence only when your collection method supports that conclusion."
+    },
+    {
+      "id": "what-does-a-designer-hand-to-a-developer",
+      "question": "What does a designer hand to a developer?",
+      "answer": "Ask for the expected states, labels, success action and how a reviewer will judge the result. Include supporting observations and the exact prototype version."
+    },
+    {
+      "id": "what-can-ai-help-with-in-2026",
+      "question": "What can AI help with in 2026?",
+      "answer": "It can suggest query categories, outline an interface state or summarize notes. People verify the group labels against their sources and check a real task or approved prototype. Google’s guide describes search foundations and eligibility, leaving outcomes dependent on the search system."
+    },
+    {
+      "id": "can-this-exercise-verify-a-site-s-accessibility",
+      "question": "Can this exercise verify a site’s accessibility?",
+      "answer": "It can help you practice writing descriptive labels and a visible state. A real accessibility decision uses the applicable standard and evidence across the required site or service scope."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "u-s-occupational-and-wage-sources",
+      "title": "U.S. occupational and wage sources",
+      "links": [
+        {
+          "label": "O*NET Search Marketing Strategists",
+          "href": "https://www.onetonline.org/link/summary/13-1161.01"
+        },
+        {
+          "label": "O*NET Web and Digital Interface Designers",
+          "href": "https://www.onetonline.org/link/summary/15-1255.00"
+        },
+        {
+          "label": "O*NET wage crosswalk for Search Marketing Strategists",
+          "href": "https://www.onetonline.org/link/localwages/13-1161.01"
+        },
+        {
+          "label": "May 2025 OEWS Market Research Analysts and Marketing Specialists",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=130000&measure=01&occupation=131161&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Web and Digital Interface Designers",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=150000&measure=01&occupation=151255&year=2025"
+        },
+        {
+          "label": "BLS OEWS wage and employee definitions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        },
+        {
+          "label": "BLS Web Developers and Digital Designers education",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm#tab-4"
+        }
+      ]
+    },
+    {
+      "id": "search-design-and-public-website-requirements",
+      "title": "Search, design and public website requirements",
+      "links": [
+        {
+          "label": "Google Search Essentials",
+          "href": "https://developers.google.com/search/docs/essentials"
+        },
+        {
+          "label": "Google Search Central people-first content guidance",
+          "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+        },
+        {
+          "label": "Google Search Central generative AI features guide",
+          "href": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+        },
+        {
+          "label": "W3C Web Content Accessibility Guidelines 2.2",
+          "href": "https://www.w3.org/TR/WCAG22/"
+        },
+        {
+          "label": "W3C explanation of WCAG 2.2 criterion 3.3.2 Labels or Instructions",
+          "href": "https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html"
+        },
+        {
+          "label": "W3C explanation of WCAG 2.2 criterion 2.4.6 Headings and Labels",
+          "href": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels.html"
+        },
+        {
+          "label": "California state web accessibility and certification",
+          "href": "https://webstandards.ca.gov/web-policies/accessibility/"
+        },
+        {
+          "label": "New York State ITS accessibility policy NYS-P08-005",
+          "href": "https://its.ny.gov/system/files/documents/2026/11/nys-p08-005-accessibility-of-information-communication-technology-1.pdf"
+        }
+      ]
+    }
+  ]
+}

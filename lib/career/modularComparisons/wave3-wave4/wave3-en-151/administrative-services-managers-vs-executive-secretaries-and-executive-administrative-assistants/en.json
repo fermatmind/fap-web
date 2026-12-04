@@ -1,0 +1,664 @@
+{
+  "pairId": "administrative-services-managers-vs-executive-secretaries-and-executive-administrative-assistants",
+  "locale": "en",
+  "title": "Administrative Services Managers vs. Executive Administrative Assistants: Who Owns the Office and Who Owns the Calendar?",
+  "shortTitle": "Administrative Services Managers vs. Executive Administrative Assistants",
+  "description": "Compare office operations and executive support in the U.S. See who allocates shared resources, who changes the calendar, and how to compare pay and preparation.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "An executive lands an hour early. The only room with a screen is full of people halfway through training. The assistant has to rebuild the itinerary around the executive’s commitments and confirm what can move. The administrative services manager has to protect shared room, equipment and staffing commitments. If you like managing the resources that whole departments rely on, explore administrative services. If you like protecting a leader’s attention and keeping their decisions and visitors on track, try executive support. The work joins at the point where a real room or service has to match a calendar promise.",
+    "roleA": {
+      "badgeTitle": "Administrative Services Managers",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Administrative manager, administrative services manager",
+      "keywords": "Shared services, staffing, purchase orders, service coverage"
+    },
+    "roleB": {
+      "badgeTitle": "Executive Administrative Assistants",
+      "riasecLabel": "Holland CES",
+      "aliases": "Executive assistant, executive secretary",
+      "keywords": "Calendar delegation, briefing packet, itinerary, meeting follow-up"
+    },
+    "interviewBoundaryTitle": "Ask which commitment you would own",
+    "interviewBoundaryQuestions": [
+      "If a visitor requires an unplanned room and staff time, which resource decisions may I authorize and what must go through a department owner?",
+      "If a meeting with outside visitors conflicts with a board deadline, which calendar changes can I make under delegation and where does the executive decide?"
+    ],
+    "riasecBoundaryNote": "The Holland badges rank FermatMind’s three highest interest dimensions for each job. Both involve organized work and coordination. The leading letters show a difference in interest order and can guide exploration. Eligibility, discretion and performance require their own evidence."
+  },
+  "topology": {
+    "title": "Match two schedules before you send the invitation",
+    "summary": "The assistant owns the proposed itinerary and obtains agreement to change a commitment. The services manager manages the real supply of rooms, reception and equipment. Each sends information the other can verify before anyone tells visitors where to go.",
+    "ariaLabel": "The assistant requests resources for the itinerary and the manager confirms coverage and constraints.",
+    "leftZoneTitle": "Administrative services",
+    "leftSteps": [
+      {
+        "title": "Check the facility",
+        "detail": "Verify rooms, equipment and staffing."
+      },
+      {
+        "title": "Protect existing work",
+        "detail": "Carry forward prior commitments."
+      },
+      {
+        "title": "Confirm allocation",
+        "detail": "Tell the office teams what changed."
+      }
+    ],
+    "centerZoneTitle": "Same visit",
+    "upperBridge": {
+      "title": "Office to assistant",
+      "line1": "Available room and time",
+      "line2": "Support limits"
+    },
+    "lowerBridge": {
+      "title": "Assistant to office",
+      "line1": "Approved itinerary",
+      "line2": "Visitor and equipment needs"
+    },
+    "rightZoneTitle": "Executive support",
+    "rightSteps": [
+      {
+        "title": "Clarify priorities",
+        "detail": "Check the fixed and flexible items."
+      },
+      {
+        "title": "Draft the itinerary",
+        "detail": "Set up a decision with alternatives."
+      },
+      {
+        "title": "Update people",
+        "detail": "Confirm and distribute the approved change."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "The decision behind each calendar entry",
+    "summary": "Compare centralized workplace services, a senior leader’s office, and the team that supports several leaders. A room reservation can appear in all three. Follow the outputs and approvals to see what kind of job you would do.",
+    "roleAColumn": "Administrative Services Managers",
+    "roleBColumn": "Executive Administrative Assistants",
+    "expandButtonLabel": "Show 3 more rows: Approval and discretion, Entry, progression and transfer, Where reach expands",
+    "collapseButtonLabel": "Hide 3 dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Deliverable and owner",
+        "roleA": "A coverage plan keeps shared services usable. It identifies the staff or vendor supplying each service, the request route, working hours and who deals with an exception. In a larger employer, office services may have a service-level agreement, budget, or staffing model. Ask what the role must deliver when two departments ask for the same resource.",
+        "roleB": "A useful itinerary and briefing packet lets the executive arrive prepared, gives guests a current schedule and shows what decisions are still open. The assistant may manage calendars, travel bookings, correspondence and meeting materials. The accepted meeting should match what the executive delegated and what participants can actually attend.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Corporate and public settings",
+        "roleA": "At a headquarters, university or public-agency workplace, the role can include office procedures, support staff and inventory or contracts. The bottleneck may be who can approve extra coverage or place a purchase order. Separate actual spending authority from the responsibility to assemble documentation and make a recommendation.",
+        "roleB": "An executive assistant can support one leader or more than one senior officer. A hospital, agency or corporate office can each have different confidentiality and approval policies. Find out if the job supports a board, a cabinet of directors, or one leader. Access to sensitive material changes the care needed for distribution and handoff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Cross-team coordination",
+        "roleA": "A manager may coordinate routine visitors, space and supplies across departments. To see whether an opening includes substantive oversight, ask about unresolved service requests, the purchase approval path and who owns the results when a vendor misses a service commitment. Look for authority and resources aligned with the outcome.",
+        "roleB": "The assistant has to sequence appointments, preparation, travel buffers and follow-through. A calendar entry can have several stakeholders who think they control it. A strong assistant uses delegated rules and preserves the context behind a priority, so changing a meeting does not erase the action or commitment that created it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Tools and working materials",
+        "roleA": "The work can include space requests, vendor service records, staffing rosters and purchase orders. A simple run sheet may list rooms, reception and equipment owners. Its value comes from showing which offices are committed and what they can accept. Ask whether the tool carries written priority and escalation rules.",
+        "roleB": "Outlook Scheduling Assistant and Room Finder can help find free times and rooms in supported environments. Calendar delegation, a briefing packet and Microsoft Teams meetings can attach decisions to a schedule. Verify whether a room is authorized and equipped, and whether the version of the briefing packet matches the updated meeting.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "The cost of the work",
+        "roleA": "Repeated interruptions and service complaints can occupy time you expected to spend planning. A one-time absence can require reprioritizing staff or renegotiating service coverage. Ask how weekends, site visits and after-hours vendor failures are handled, and whether you would have backup. A job can require both repeated negotiation and close attention to routine requests.",
+        "roleB": "A travel delay or a leader’s late change can force you to reopen completed work and notify several groups quickly. Handling confidential materials adds judgment to seemingly simple distribution tasks. Ask how leaders share an assistant, who covers vacation, whether you are expected to answer outside business hours, and how busy periods are defined.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Approval and discretion",
+        "roleA": "A scope change, room exception or purchase may need a department, facilities or procurement approver. The manager can coordinate work and apply the written delegation they hold. If two teams need the same space, check who can actually displace a booking and how that decision is recorded.",
+        "roleB": "The executive or a designated delegate authorizes changes that affect commitments. The assistant can execute under existing delegation and document consent for decisions beyond it. Calendar write access is a technical permission. It does not automatically carry meeting, travel, purchasing or briefing release authority.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Entry, progression and transfer",
+        "roleA": "The BLS manager family describes a bachelor’s degree and related experience as typical. Office coordinator and vendor-service assignments can help you build useful examples. A credible case shows how a service request became a funded plan, what changed and how you tracked delivery. Check how the employer credits previous budgeting or staff supervision.",
+        "roleB": "Executive support draws on related administrative experience, with some employers preferring college education for their executive openings. A move from general administrative support needs examples of prioritization, controlled information and follow-through. Give a hiring manager a redacted or invented artifact showing how you handled a complex change and verified receipt.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "Where reach expands",
+        "roleA": "A manager might move from one site to multiple offices, from scheduling rooms to managing service contracts, or from service delivery to improving how requests are routed. Determine which step the opening actually offers. A change in title can still leave a position centered on internal coordination rather than on approving a budget.",
+        "roleB": "An assistant can move toward complex executive, board or cross-time-zone work. The job may add supervision or operations projects, depending on its reporting line. A title such as executive business partner is worth examining against the calendar, information and decision responsibilities. Ask who would set priorities if two senior leaders ask for work at once.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The visitor can meet at nine, the room cannot",
+    "summary": "In this example, a senior leader has an earlier arrival and a fixed departure. The scheduled room is in use for training. The assistant and services manager can propose a viable alternative before an itinerary is approved.",
+    "triggerLabel": "The change request: ",
+    "triggerBody": "Reception has an earlier arrival and a request to keep a screen-dependent item. A second room can handle a discussion, but moving a training class requires its own owner.",
+    "triggerCaveat": "This paper simulation gives the administrative services manager authority over open office rooms. The department owns the existing training booking and the executive retains decision authority for moving the priority meeting.",
+    "rows": [
+      {
+        "stage": "Assess the itinerary",
+        "roleLabel": "Executive assistant",
+        "tone": "roleB",
+        "verifiedFacts": "Arrival changed. The executive cannot extend the departure window.",
+        "openGaps": "Which topic can be handled before the main room opens?",
+        "actionAndApproval": "Ask the executive to confirm the revised order and preserve the briefing materials and attendee consent."
+      },
+      {
+        "stage": "Check physical resources",
+        "roleLabel": "Administrative services manager",
+        "tone": "roleA",
+        "verifiedFacts": "A smaller room is available, and the screen stays in the room used by training.",
+        "openGaps": "Whether the meeting can work as two segments while keeping the room commitment.",
+        "actionAndApproval": "Confirm when training releases the main room and arrange reception using the approved office assignment."
+      },
+      {
+        "stage": "Publish and acknowledge",
+        "roleLabel": "Executive assistant and support leads",
+        "tone": "roleB",
+        "verifiedFacts": "The revised time and room sequence have been confirmed by the relevant parties.",
+        "openGaps": "If a guest cannot move, escalate the conflict before calling the change final.",
+        "actionAndApproval": "The assistant distributes the verified itinerary and obtains acknowledgment. Reception and office support apply the resource plan."
+      }
+    ],
+    "recoveryAcceptanceTitle": "One itinerary, one resource plan",
+    "recoveryAcceptanceCriteria": "Before sending, match the calendar against the approved room release, visitor instructions, screen requirement and confirmed decision owner. Use a single updated packet and name the person responsible for notifying each stakeholder group.",
+    "defenseLayerNote": "An assistant owns a feasible proposal and accurate distribution under delegation. A manager keeps shared resources usable for the office, including groups outside the executive’s meeting."
+  },
+  "payAndCerts": {
+    "title": "Compensation and how the jobs level",
+    "summary": "Compare national figures where their definitions match. Then compare written terms for office scope, executive coverage, overtime, paid training and off-hours availability.",
+    "salaryHeading": "Two detailed occupations, same national release",
+    "salaryBody": "Executive support’s 90th percentile of $109,850 in national May 2025 BLS OEWS exceeds the 25th percentile for administrative services managers ($86,460), even though the managerial median is higher. At p10, p25, p50, p75 and p90 in annual USD, Administrative Services Managers (11-3012, 263,960 estimated covered positions) were $67,100 / $86,460 / $114,130 / $157,420 / $207,720. Executive Secretaries and Executive Administrative Assistants (43-6011, 459,910 estimated covered positions) were $50,560 / $61,390 / $76,590 / $94,390 / $109,850. These are exact detailed occupational groups, the same geography and period. The $37,540 difference compares national medians, and does not price matched appointments. The data reflect straight-time gross wages for covered employees, excluding overtime premiums, employer benefits and self-employed business income.\n\nAn office services manager might have annual base salary, a written performance component and benefits. Executive support pay can be hourly or salaried with separately negotiated coverage or overtime terms. The FLSA overtime test depends on actual duties and pay conditions for an exemption, with a general federal floor after 40 hours for covered nonexempt employees. For training, compare net tuition, aid and borrowing against pay you can earn while working. An associate or certificate route plus related administrative work can build employment history earlier when it meets the employer’s expectations. A bachelor’s program may meet manager job filters earlier. Count registered apprenticeship wages only when you have a real sponsor and job terms.\n\nAt year five, compare total wages earned, remaining debt and documented experience in addition to job titles. Line up offers at the same metro, level and paid schedule. Price guaranteed salary or hourly pay, then list overtime, benefits, leave and expected after-hours travel separately. For a manager role, ask which staff, sites and vendors change the evaluation and pay band. For executive support, ask how the employer grades support of multiple executives, sensitive matters or cross-time-zone coverage. A large schedule with uncertain boundaries can be expensive in time even when the base pay looks comparable.",
+    "certs": [
+      {
+        "name": "U.S. hiring and preparation",
+        "officialScope": "BLS describes a bachelor’s degree and relevant experience as typical for administrative services and facilities management. Executive assistants generally need related administrative experience and employers may require or prefer further education.",
+        "workplaceBoundary": "Treat degree filters and work experience as hiring rules for a particular position. The two occupational titles do not confer permission to approve records, budgets or schedules.",
+        "verificationTips": "Compare which experience and education the posting accepts and what responsibilities are actually delegated after hiring.",
+        "officialLinks": [
+          {
+            "label": "BLS Administrative Services and Facilities Managers",
+            "href": "https://www.bls.gov/ooh/management/administrative-services-managers.htm",
+            "note": "How to Become One"
+          },
+          {
+            "label": "BLS Secretaries and Administrative Assistants",
+            "href": "https://www.bls.gov/ooh/office-and-administrative-support/secretaries-and-administrative-assistants.htm",
+            "note": "Executive preparation / What They Do"
+          },
+          {
+            "label": "O*NET Administrative Services Managers",
+            "href": "https://www.onetonline.org/link/summary/11-3012.00#Tasks",
+            "note": "Occupational tasks, reported titles and work context"
+          },
+          {
+            "label": "O*NET Executive Secretaries and Executive Administrative Assistants",
+            "href": "https://www.onetonline.org/link/summary/43-6011.00#Tasks",
+            "note": "Occupational tasks, reported titles and work context"
+          }
+        ]
+      },
+      {
+        "name": "Purchasing delegation and calendar delegation",
+        "officialScope": "Employer policies determine private responsibilities. In public work, Texas offers a state procurement guide and California describes state purchasing authority in the State Contracting Manual. Outlook documentation explains scheduling tools available to supported accounts.",
+        "workplaceBoundary": "A public procurement delegation is separate from an account permission. A calendar tool can show free time, while the executive’s office owns approval to change commitments outside routine delegated rules.",
+        "verificationTips": "Request a concrete example of who can approve an extra purchase and who authorizes a sensitive schedule change.",
+        "officialLinks": [
+          {
+            "label": "Texas Comptroller state procurement manual",
+            "href": "https://comptroller.texas.gov/purchasing/publications/procurement-contract.php",
+            "note": "Procurement and Contract Management Guide"
+          },
+          {
+            "label": "California DGS Department’s Purchasing Authority",
+            "href": "https://www.dgs.ca.gov/PD/Resources/SCM/TOC/1/1-3",
+            "note": "State Contracting Manual, Chapter 1, Department’s Purchasing Authority. See the purchasing authority application and how the department documents subdelegated staff and purchasing limits."
+          },
+          {
+            "label": "Microsoft Outlook Scheduling Assistant",
+            "href": "https://support.microsoft.com/en-us/outlook/use-the-scheduling-assistant-and-room-finder-for-meetings-in-outlook",
+            "note": "Free/busy and Room Finder"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Get every compensation assumption in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Coverage hours",
+        "question": "What time is actually paid, and when do travel, evening messages or weekend calls fit in the compensation policy?"
+      },
+      {
+        "label": "Level and scope",
+        "question": "Which departments, leaders, staff or purchasing responsibilities separate this level from the one above it?"
+      },
+      {
+        "label": "First projects",
+        "question": "Could I own a supervised service improvement or a visit packet in the first quarter?"
+      },
+      {
+        "label": "Cash and education",
+        "question": "What can I earn while preparing, and do any tuition or relocation benefits require repayment?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Pick what to practice and what to verify",
+    "summary": "Both jobs reward judgment with competing demands. The manager may carry more obligations to a broader group. The assistant may work very close to the decisions and changing schedule of one executive.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Resource reconciliation",
+        "summary": "Draft an office allocation with a backup for reception, equipment and space. Add the person allowed to change each item.",
+        "interviewQuestions": [
+          "What conflict would I be able to settle without asking for another approval?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Calendar prioritization",
+        "summary": "Write a two-option itinerary showing what moves, what stays and whose consent each option needs.",
+        "interviewQuestions": [
+          "Which changes can an assistant make before notifying the executive?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Document control",
+        "summary": "Create a briefing packet marked by intended readers and approval status. Practice updating the source document before forwarding the new version.",
+        "interviewQuestions": [
+          "Who may approve briefing distribution and where are older versions retained?"
+        ]
+      },
+      {
+        "id": "skill-4",
+        "label": "Supplier follow-up",
+        "summary": "Make a status note that traces a service failure to an agreed response and an owner.",
+        "interviewQuestions": [
+          "Can you show how a missed vendor deadline gets resolved and documented?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "After-hours availability",
+        "summary": "Decide what time zones and on-call commitments you can manage. Learn how an employer distinguishes something to resolve now from an item you can leave for the next working day.",
+        "interviewQuestions": [
+          "What was an example of a schedule change outside normal hours and who handled it?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Department pressure",
+        "summary": "Consider whether you can say no to competing service requests and still communicate the policy clearly to people you see every day.",
+        "interviewQuestions": [
+          "Who backs up a shared-services decision that disappoints a senior team?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Sensitive work",
+        "summary": "Decide how you feel about handling confidential packets, awkward questions and information you cannot relay broadly.",
+        "interviewQuestions": [
+          "What guidance does the executive’s office give on sharing information across departments?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What is a week with routine priorities like here?",
+      "When do I need written approval before executing a change?"
+    ],
+    "crossTrackNote": "Keep the answers separate so a skill you can demonstrate does not override your conditions around hours, travel or discretion.",
+    "offlinePrintHint": "Mark one work sample to prepare and one coverage question to verify."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute practice: rebuild an executive visit",
+    "summary": "Pick the office services or executive support track. Use the simulated calendar and room record. Microsoft’s public Room Finder documentation explains the underlying availability check, and the Texas procurement guide illustrates formal approval in a public setting.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Case facts: ",
+    "factSummarySegments": [
+      {
+        "text": "Record V6 for the same morning. Arrival is 09:00 and departure is 10:30. Five people need a 20-minute confidential discussion and a 20-minute slide review in that order. The enclosed six-seat Willow Room is open 09:15–10:00 and has no screen. Training reserves the screened Cedar Room until 10:00. Cedar is available 10:00–10:30 and seats eight. Example rules protect training and give the services manager open room allocation. The executive approves itinerary changes. The assistant sends the confirmed version."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "Microsoft Outlook Scheduling Assistant",
+        "href": "https://support.microsoft.com/en-us/outlook/use-the-scheduling-assistant-and-room-finder-for-meetings-in-outlook",
+        "note": "Free/busy and Room Finder"
+      },
+      {
+        "label": "Texas Comptroller state procurement manual",
+        "href": "https://comptroller.texas.gov/purchasing/publications/procurement-contract.php",
+        "note": "Procurement and Contract Management Guide"
+      }
+    ],
+    "taskA": {
+      "title": "Track A — Confirm the room plan",
+      "instruction": "Identify the two spaces and feasible time slots. Show how you protect the training booking and when your resource confirmation goes to the assistant."
+    },
+    "taskB": {
+      "title": "Track B — Draft the revised itinerary",
+      "instruction": "Propose times and rooms for the two segments, mark who must approve the change, and state who distributes the final plan and what they check."
+    },
+    "rubricTitle": "Review your handoff",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track. Meet the two common checks and the two checks for your chosen track.",
+    "rubricItems": [
+      "Common: Respect 09:00 arrival, 10:30 departure, order and both 20-minute minimums.",
+      "Common: Avoid using Cedar before 10:00.",
+      "Track A: Check Willow seats and Cedar screen access, then send the feasible allocation to the assistant.",
+      "Track A: Keep training intact and leave itinerary approval with the executive.",
+      "Track B: Route the proposed itinerary to the executive and keep the resource allocation with services.",
+      "Track B: Distribute one approved itinerary after confirmation and check that attendees receive it."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Willow seats all five, so I can confirm it for the confidential discussion from 09:15 to 09:35. Cedar can accommodate all five for the slide review from 10:00 to 10:20 because it has the screen and is released after training. The room plan preserves training and allows the 10:30 departure. I would send these resource confirmations to the assistant. The executive owns approval of the resulting itinerary.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "I would propose Willow for the discussion from 09:15 to 09:35 and Cedar for the slide review from 10:00 to 10:20. Arrival stays at 09:00 and departure at 10:30. Services confirms the room allocation and Cedar is untouched until training ends. I would ask the executive to approve the itinerary. After approval and room confirmation, I would send one current packet and verify that all attendees have the update."
+  },
+  "tools": {
+    "title": "Keep the next step small",
+    "summary": "Choose the tool for the decision you still need to make, then open the role profiles if you want to check a qualification or job setting.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "60 questions",
+        "meta": "Interests",
+        "tone": "neutral",
+        "title": "Explore work interests",
+        "description": "Compare your interests in coordinating work, supporting leaders and making routine systems usable.",
+        "purposeHint": "Use if you are also exploring careers outside an office.",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "ctaLabel": "Take the Holland test"
+      },
+      {
+        "id": "career",
+        "badge": "94 questions",
+        "meta": "Work style",
+        "tone": "accent",
+        "title": "Compare working conditions",
+        "description": "Check preferences about interruptions, discretion and control over time.",
+        "purposeHint": "Use if day-to-day conditions matter more than the title.",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "ctaLabel": "Open the career test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two roles",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Put executive support next to another office occupation.",
+        "purposeHint": "Use to check whether leadership contact is the part you want.",
+        "href": "/en/career/compare",
+        "ctaLabel": "Open the comparison tool"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Action notes",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Save your interview questions",
+        "description": "Record a question about delegated authority or evening coverage.",
+        "purposeHint": "Bring it to your next hiring conversation.",
+        "href": "/en/career/interest-worksheet",
+        "ctaLabel": "Open the worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Administrative Services Managers",
+        "href": "/en/career/jobs/administrative-services-managers"
+      },
+      {
+        "label": "Executive Administrative Assistants",
+        "href": "/en/career/jobs/executive-secretaries-and-executive-administrative-assistants"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "Is an office manager the same as an executive assistant?",
+      "answer": "An office manager opening may cover recurring support services and staff, while an executive assistant opening may center on calendar, travel, briefing and follow-through for leaders. A smaller employer can place both responsibilities in a single opening. To evaluate a hybrid, look at who receives requests, what decisions the role can authorize and what outcome appears in its performance review. Ask which responsibility wins when a staff coverage problem and an executive schedule conflict happen at once."
+    },
+    {
+      "id": "faq-2",
+      "question": "Does the executive assistant report to administrative services?",
+      "answer": "Reporting varies with the organization. Executive support may report to a leader or a centralized team. An office manager may manage the shared facilities and services that the executive’s office uses. A reporting chart helps with assignment, but ask how decisions are delegated in practice. In a shared visit, one person might approve resource use and a separate person can confirm a calendar change. Identify the owner for both decisions before interpreting a reporting line."
+    },
+    {
+      "id": "faq-3",
+      "question": "Which role pays more for the same number of hours?",
+      "answer": "Both can have a base rate or annual salary and variable coverage or performance pay. Compare whether the employer levels an office manager by staffing, purchasing and vendor scope, and whether an executive support opening changes grade with leadership complexity, confidentiality or travel. Avoid spending a year on forwarding requests or moving invitations without judgment, ownership or review. In the same city, compare guaranteed annual pay at equal paid hours, then calculate overtime, night or travel expectations, benefits, bonuses and paid leave separately."
+    },
+    {
+      "id": "faq-4",
+      "question": "Can executive support lead to management?",
+      "answer": "It can, especially if you build evidence of managing a service instead of just completing tasks for a leader. Run a small office process with documented inputs, assigned responsibilities, a change decision and a measurable outcome. Vendor follow-through and staffing plans can provide evidence for managing work across departments. Confirm whether a target manager role also expects purchasing authority, employee supervision or budget planning. Then choose a project that builds a missing responsibility while staying within your current delegation."
+    },
+    {
+      "id": "faq-5",
+      "question": "What does a hybrid office and executive support job feel like?",
+      "answer": "It depends on whether the employer backs the combined assignment with authority and coverage. Ask how priority is set when a service failure overlaps with a high-priority visit. Verify who can take over front-desk or vendor issues while you support the executive. Look for a concrete operating rhythm, such as a protected planning window or agreed escalation rules. A broad title can be workable when there is a documented answer to who decides and who provides backup."
+    },
+    {
+      "id": "faq-6",
+      "question": "What can automation and AI handle in 2026?",
+      "answer": "Outlook’s Scheduling Assistant can show availability for supported accounts. Microsoft Teams Copilot can summarize discussion and suggest action items in enabled meetings. Neither output checks whether a department agreed to give up a room or whether a person was authorized to accept an action. The manager verifies staffing, equipment and resource conflicts. The assistant checks executive priorities, permissions and what can be sent to which recipients. Review generated minutes against the actual discussion before distributing a controlled packet."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "source-1",
+      "title": "Scope and training",
+      "links": [
+        {
+          "label": "O*NET Administrative Services Managers",
+          "href": "https://www.onetonline.org/link/summary/11-3012.00#Tasks",
+          "note": "Occupational tasks, reported titles and work context"
+        },
+        {
+          "label": "O*NET Executive Secretaries and Executive Administrative Assistants",
+          "href": "https://www.onetonline.org/link/summary/43-6011.00#Tasks",
+          "note": "Occupational tasks, reported titles and work context"
+        },
+        {
+          "label": "BLS Administrative Services and Facilities Managers",
+          "href": "https://www.bls.gov/ooh/management/administrative-services-managers.htm",
+          "note": "How to Become One"
+        },
+        {
+          "label": "BLS Secretaries and Administrative Assistants",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/secretaries-and-administrative-assistants.htm",
+          "note": "Executive preparation / What They Do"
+        }
+      ]
+    },
+    {
+      "id": "source-2",
+      "title": "United States pay",
+      "links": [
+        {
+          "label": "May 2025 national wages for Administrative Services Managers",
+          "href": "https://www.onetonline.org/link/localwages/11-3012.00",
+          "note": "United States row; annual 10th / 25th / median / 75th / 90th percentile"
+        },
+        {
+          "label": "May 2025 national wages for Executive Secretaries and Executive Administrative Assistants",
+          "href": "https://www.onetonline.org/link/localwages/43-6011.00",
+          "note": "United States row; annual 10th / 25th / median / 75th / 90th percentile"
+        },
+        {
+          "label": "BLS May 2025 national OEWS employment",
+          "href": "https://www.bls.gov/news.release/ocwage.htm",
+          "note": "Table 1, detailed six-digit SOC rows"
+        },
+        {
+          "label": "May 2025 OEWS Survey Methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Concepts, pages 2–4"
+        },
+        {
+          "label": "BLS percentile wages",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentile definitions"
+        }
+      ]
+    },
+    {
+      "id": "source-3",
+      "title": "Public office delegation",
+      "links": [
+        {
+          "label": "Texas Comptroller state procurement manual",
+          "href": "https://comptroller.texas.gov/purchasing/publications/procurement-contract.php",
+          "note": "Procurement and Contract Management Guide"
+        },
+        {
+          "label": "California DGS Department’s Purchasing Authority",
+          "href": "https://www.dgs.ca.gov/PD/Resources/SCM/TOC/1/1-3",
+          "note": "State Contracting Manual, Chapter 1, Department’s Purchasing Authority. See the purchasing authority application and how the department documents subdelegated staff and purchasing limits."
+        }
+      ]
+    },
+    {
+      "id": "source-4",
+      "title": "Portfolio references",
+      "links": [
+        {
+          "label": "NARA General Records Schedules",
+          "href": "https://www.archives.gov/records-mgmt/grs",
+          "note": "Federal records schedule index"
+        },
+        {
+          "label": "NARA GRS 5.1 Common Office Records",
+          "href": "https://www.archives.gov/files/records-mgmt/grs/grs05-1.pdf",
+          "note": "Items 010 and 020"
+        }
+      ],
+      "requiresPlugin": "thirtyDay"
+    },
+    {
+      "id": "source-5",
+      "title": "Calendar and meeting tools",
+      "links": [
+        {
+          "label": "Microsoft Outlook Scheduling Assistant",
+          "href": "https://support.microsoft.com/en-us/outlook/use-the-scheduling-assistant-and-room-finder-for-meetings-in-outlook",
+          "note": "Free/busy and Room Finder"
+        },
+        {
+          "label": "Copilot in Microsoft Teams meetings",
+          "href": "https://support.microsoft.com/en-us/office/use-copilot-in-microsoft-teams-meetings-0bf9dd3c-96f7-44e2-8bb8-790bedf066b1",
+          "note": "Summarize discussion, action items"
+        },
+        {
+          "label": "SharePoint version history",
+          "href": "https://support.microsoft.com/en-us/sharepoint/data-and-lists/view-the-version-history-of-an-item-or-file-in-a-list-or-library",
+          "note": "Version history"
+        }
+      ]
+    },
+    {
+      "id": "source-6",
+      "title": "Offer and education support",
+      "links": [
+        {
+          "label": "DOL overtime",
+          "href": "https://www.dol.gov/agencies/whd/overtime",
+          "note": "Covered nonexempt employees"
+        },
+        {
+          "label": "Federal Student Aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Compare aid offers and net price"
+        },
+        {
+          "label": "U.S. DOL Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/",
+          "note": "Paid jobs and indicated sponsor opportunities"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build a workplace or executive support sample set",
+    "summary": "Use public sources linked below and invented client names. All work can be completed on paper. The aim is a package another person can check without a company calendar or private records.",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "Office service ownership",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "From NARA GRS 5.1, learn how office record descriptions distinguish administrative work. Sketch a one-page service catalog for an invented training center with four services, a named owner for each and two records the office would need."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the Texas Comptroller procurement guidance to draft a public-agency example of a request for a recurring courier service. Identify the outcome, review authority and what a small monthly service report would need to show."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the California DGS Department’s Purchasing Authority chapter in the source list. Use its treatment of department authorization, subdelegated staff and purchasing limits to draw a three-level approval map for a practice organization. Route two requests through the map and mark which person may prepare each request and which authorized person would approve it."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a paper continuity plan for a reception desk with a staff absence. Include who answers urgent requests, what vendors will hear, and a handback check. Have a reader find the handback owner and deadline without asking you."
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "Executive support and controlled updates",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read Microsoft’s public Outlook Scheduling Assistant documentation. Build a calendar grid for a three-time-zone interview loop using invented availability, and label where a time zone and room assumption must be verified."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a one-page briefing packet for a meeting about public procurement using the Texas guide. Include an agenda, decision owner and limited distribution list. Put version and date on the copy that would go to attendees."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use Microsoft’s public Teams Copilot guide to identify a suggested action item workflow. Draft four invented minutes entries as a table, and for each one note who verbally confirmed ownership, where you would verify it and who may receive the record."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a handover for another assistant covering a leader for two days. Include backup contacts, outstanding decisions and a permission map. A reader should be able to identify what they can approve and which change needs explicit consent."
+          }
+        ]
+      }
+    ]
+  }
+}

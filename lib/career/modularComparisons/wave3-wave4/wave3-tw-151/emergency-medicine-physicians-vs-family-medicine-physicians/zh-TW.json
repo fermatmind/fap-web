@@ -1,0 +1,560 @@
+{
+  "pairId": "emergency-medicine-physicians-vs-family-medicine-physicians",
+  "locale": "zh-TW",
+  "title": "急診醫學科醫師 vs 家庭醫學科醫師：診間收到轉接回條，下一位負責人寫了嗎",
+  "description": "從匿名行政轉接包比較急診醫學科與家庭醫學科的交接、訓練、任用與臺灣薪資口徑。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "行政轉接包 H39 一側蓋了核發章，附件欄卻空白；另一側有收件回條，後續窗口尚未填。急診醫學科醫師的工作著重當次急診服務與團隊交班。家庭醫學科訓練著重初級照護，在門診或社區服務中協調長期照護。想在變動快的班別環境工作，先看急診；想陪同一批人跨次就醫，先看家醫。這一頁只用紙上的行政材料認識兩種工作。",
+    "roleA": {
+      "badgeTitle": "急診醫學科醫師",
+      "riasecLabel": "何倫 ISC",
+      "aliases": "急診醫學科醫師、急診專科醫師、急診醫師",
+      "keywords": "當班責任、轉接、發件、附件"
+    },
+    "roleB": {
+      "badgeTitle": "家庭醫學科醫師",
+      "riasecLabel": "何倫 SIC",
+      "aliases": "家庭醫學科醫師、家醫科醫師、家庭醫師",
+      "keywords": "門診、連續照護、收件、追蹤責任"
+    },
+    "interviewBoundaryTitle": "問兩種場景的長期代價",
+    "interviewBoundaryQuestions": [
+      "急診班與休息安排怎麼訂？在院內交接誰負責留存文件及當班摘要？",
+      "家醫門診、社區工作和團隊追蹤各有多少時間與支援？"
+    ],
+    "riasecBoundaryNote": "何倫可用來比較研究、社會互動和規則偏好。醫師資格、當班承擔與機構任用另核。"
+  },
+  "topology": {
+    "title": "一份行政轉接包，先分發件和承接",
+    "summary": "只見核發與收件文件，還需要知道附件及承辦人。這些紙面狀態各由行政權責者查。",
+    "ariaLabel": "發件與收件分權",
+    "leftZoneTitle": "急診離開本班前交文件查核",
+    "leftSteps": [
+      {
+        "title": "列核發狀態",
+        "detail": "先從本軌確認摘要編號及核發章。摘要有章只證可見的核發欄，不能替代發件回條。"
+      },
+      {
+        "title": "查附件清單",
+        "detail": "附件索引有空欄，就留下一位有權確認的人及資料缺口。避免用口頭轉述覆蓋原件。"
+      },
+      {
+        "title": "交急診行政負責人",
+        "detail": "請查本次發件及附件狀態。行政摘要不更改醫療紀錄或臨床責任。"
+      }
+    ],
+    "centerZoneTitle": "行政轉接包 H39",
+    "upperBridge": {
+      "title": "急診回覆文件狀態",
+      "line1": "列現有出處、不確定及下一位。",
+      "line2": "保留原紙面，不推斷已寄。"
+    },
+    "lowerBridge": {
+      "title": "家醫回覆承接情況",
+      "line1": "收件回條獨立成一欄。",
+      "line2": "誰接後續由責任人核。"
+    },
+    "rightZoneTitle": "家醫收件後查行政承接",
+    "rightSteps": [
+      {
+        "title": "確認收件回條",
+        "detail": "寫回條時刻及識別，分清回條時點和這次共同封面登記時點。"
+      },
+      {
+        "title": "找有權確認窗口",
+        "detail": "責任欄空，先保留未知，請家醫收件負責人核窗口及是否補件。"
+      },
+      {
+        "title": "留接續證據",
+        "detail": "同一份轉接包若分不同權限，紙面只看准用附件。後續不代作分流或處置。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "兩種工作要維持的時間尺度",
+    "summary": "醫師服務環境受院所、值班及聘任安排影響。以下辨認職務責任，不是就醫選擇或病情建議。",
+    "roleAColumn": "急診醫學科醫師",
+    "roleBColumn": "家庭醫學科醫師",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "核心工作",
+        "roleA": "在急診時段承擔當次醫療服務、醫療紀錄與團隊交班，職務分工依機構授權。",
+        "roleB": "以初級、連續及協調照護為訓練方向，安排不同次服務與團隊追蹤責任。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "行政成品",
+        "roleA": "當班紀錄、轉接摘要及發件證據。由機構指定有權人核用。",
+        "roleB": "收件回條、後續窗口及追蹤責任卡，和院內外工作人員保持聯繫。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "常用工具",
+        "roleA": "院內核准的病歷系統及交班工具。本文只用自製行政表，沒有真病歷。",
+        "roleB": "院所核准的門診、排程及追蹤系統。臨床資料與行政記錄的權限另分。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "跨組工作",
+        "roleA": "和急診團隊、病房和行政窗口協作，交班時限、授權與覆核依院所。",
+        "roleB": "和門診團隊、其他科別及社區夥伴協調；家庭醫師計畫須看參與院所的責任。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "取捨代價",
+        "roleA": "班別可含夜間、假日及轉班，工作量波動需要休息安排。連續值班與班後再做文書要問清。",
+        "roleB": "長期承接可能有多次回覆與追蹤期限。有些職缺還兼教學或社區服務，需核長期工時。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "訓練門檻",
+        "roleA": "先查醫師領證與執業，再看一般醫學訓練、急診專科訓練及甄審，依招收年次。",
+        "roleB": "專科訓練課程重周全、連續與協調。認定計畫和個人甄審各有時點。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "聘用差異",
+        "roleA": "分訓練住院醫師、專科主治、醫院聘用及約聘等類型，不以一個薪額代入。",
+        "roleB": "可能是院所受僱、教學、診所合作或自行開業，固定待遇與服務收入不能直接比。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "面談要核對",
+        "roleA": "實際每班時數、交班人、經常休息，以及當班如何支援臨時文書。",
+        "roleB": "預約診、追蹤協調、院外服務與非門診時段由誰接，怎麼認列工時。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "行政轉接只有收件證據，接續責任還沒核",
+    "summary": "同一張 H39 封面旁有兩份各自可讀的文件。分別保留已核、已收與未證。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "十七時十分為本次紙面收件，家醫附件另載十七時五分的回條。",
+    "triggerCaveat": "只有合成行政代碼，沒有症狀、病歷與個人資料。任何醫療決定依正式機構安排，本題只寫文件交接。",
+    "rows": [
+      {
+        "stage": "核發側",
+        "roleLabel": "急診端",
+        "tone": "roleA",
+        "verifiedFacts": "E2 轉接摘要核發欄有章，附件索引 F 欄空。",
+        "openGaps": "F 是附件索引中的空白欄。是否已寄出仍未知。",
+        "actionAndApproval": "記來源，交急診行政負責人查。"
+      },
+      {
+        "stage": "收件側",
+        "roleLabel": "家醫端",
+        "tone": "roleB",
+        "verifiedFacts": "十七時五分的回條可見。",
+        "openGaps": "追蹤窗口未填，受理負責人未知。",
+        "actionAndApproval": "交家醫收件負責人確認。"
+      },
+      {
+        "stage": "登記後",
+        "roleLabel": "兩位負責人",
+        "tone": "roleB",
+        "verifiedFacts": "兩軌現有紙稿分開保存。",
+        "openGaps": "未提供補件與承接完成時間。",
+        "actionAndApproval": "只覆核轉接文件，不動任何原件。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "下一位拿到摘要應能回查",
+    "recoveryAcceptanceCriteria": "寫核發欄而不據此推完整已寄。分回條與本次校對時點。哪一位能核資料及追蹤責任。",
+    "defenseLayerNote": "依院所授權接續，紙面不取用臨床資料，也不推論任何人的需求。"
+  },
+  "payAndCerts": {
+    "title": "臺灣受僱醫師薪資同列，分科待遇取決於聘任",
+    "summary": "兩科沒有各自的同口徑公開數列。表中能讀到醫師廣組和醫療業子欄。",
+    "salaryHeading": "全體、醫療保健及社會工作服務業",
+    "salaryBody": "勞動部 114 年職類別薪資調查。表 3 工業及服務業全體醫師有 56,063 人，114 年 7 月平均經常性薪資新臺幣 180,007 元，113 年全年平均薪資所得 249.7 萬元。表 18 醫療保健及社會工作服務業總計醫師 56,039 人、180,007 元、249.7 萬元；醫療保健業子欄 56,033 人、180,010 元、249.7 萬元。各表的月薪欄彼此同口徑，各表的年薪欄亦同。人數與月均是 114 年 7 月底在職的全時受僱員工，年均是 113 年全年均在職的全時受僱員工。全年薪資所得含本薪、符合口徑的績效、年終獎金及津貼，排除加班費與免稅額度內的伙食津貼。政府機關、小學以上各級公私校、兼職及自營不在調查內。不含自行開業所得，也沒有兩科單列，無法推算同城、同院所的精確薪差。\n\n急診聘任可問值班、夜間與假日如何另計，哪些輪值屬保證或另按條件；家醫聘任可問門診、團隊、教學或參與計畫的安排。健保署 115 年 6 月 26 日公告計畫自 115 年 1 月 1 日實施，當次兩項新增支付自 7 月 1 日實施。此為計畫與院所給付，個人固定薪、津貼和績效另依契約。\n\n同城、同雇用、同職等與同工時，比固定月薪 × 保證月數＋全年固定津貼，作保底年額再除以全年約定工時。把夜間、備勤、院外支援、門診後服務以及訓練聘期各列，核升等或年資認定。自營或合作開業另計成本與風險。",
+    "certs": [
+      {
+        "name": "醫師領證、登記與急診專科",
+        "officialScope": "依《醫師法》醫師考試及格後請領醫師證書；向執業所在地主管機關登記、領執業執照，加入所在地醫師公會。",
+        "workplaceBoundary": "《專科醫師分科及甄審辦法》在民國 115 年 4 月 28 日修正。依相應學制及招收年次完成一年期或二年期畢業後一般醫學訓練，再於認定醫院接受分科訓練並通過甄審，另領專科證書。急診一年期一般醫學訓練所對應的專科課程修正自 113 年 8 月 1 日生效，113 年 7 月 31 日前已招收者依舊規。二年期另查相應基準。外國專科證書經認可等情形另依原法。",
+        "verificationTips": "急診和家醫分科甄審。用衛福部公告查各招收年次的急診課程與訓練醫院，別將其他學制的訓練年期套用；院所聘為住院醫師或主治仍看實際任用。",
+        "officialLinks": [
+          {
+            "label": "醫師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020001"
+          },
+          {
+            "label": "專科醫師分科及甄審辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020028"
+          },
+          {
+            "label": "衛福部專科醫師訓練課程基準",
+            "href": "https://dep.mohw.gov.tw/DOMA/fp-2713-77194-106.html"
+          },
+          {
+            "label": "衛福部專科甄審修正公告",
+            "href": "https://www.mohw.gov.tw/cp-7407-86295-1.html"
+          },
+          {
+            "label": "衛福部醫事人力培育與年度名單",
+            "href": "https://dep.mohw.gov.tw/DOMA/cp-2713-46862-106.html"
+          }
+        ]
+      },
+      {
+        "name": "家庭醫學科專科訓練及受聘角色",
+        "officialScope": "同樣先核醫師執業及專科甄審。家醫訓練計畫和課程基準的版本與適用年次各自核對。",
+        "workplaceBoundary": "115 年 4 月公告的新家醫課程自 116 年 8 月 1 日生效；116 年 7 月 31 日前已招收者適用修正前規定。另有 116 年度起的訓練計畫認定公告。",
+        "verificationTips": "先查衛福部公告及訓練醫院。健保計畫為參與院所的服務規定，與個人的專科證書和聘約分開。",
+        "officialLinks": [
+          {
+            "label": "專科醫師分科及甄審辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020028"
+          },
+          {
+            "label": "家庭醫學科專科醫師訓練課程基準 PDF",
+            "href": "https://www.mohw.gov.tw/dl-99989-08d02a40-2555-4a3e-9632-8267816dcf70.html#page=1"
+          },
+          {
+            "label": "家庭醫學科訓練計畫認定修訂令",
+            "href": "https://www.mohw.gov.tw/dl-100105-361b942b-a0b8-4d0f-bc17-cb31df1703b8.html#page=1"
+          },
+          {
+            "label": "健保署115年度家庭醫師整合性照護計畫",
+            "href": "https://www.nhi.gov.tw/ch/cp-19992-048aa-3258-1.html",
+            "note": "115-06-26 公告，計畫自 115-01-01 實施，新增兩項支付自 115-07-01 實施。院所計畫給付與個人聘薪各自查核。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "先問培訓與聘期",
+    "interviewChecklistQuestions": [
+      {
+        "label": "任用",
+        "question": "這份是住院醫師訓練或主治任用，適用哪一期的課程及聘書？"
+      },
+      {
+        "label": "工作負擔",
+        "question": "夜間、行政交班或團隊追蹤如何安排，哪些時間另計？"
+      },
+      {
+        "label": "授權",
+        "question": "誰核文件的用途及收件責任，哪些情況有行政支援？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "怎樣辨認自己想長期負責的服務",
+    "summary": "從可接受的工時與團隊合作出發，先用行政合成例理解責任。",
+    "skillsHeading": "可先理解的工作習慣",
+    "skillsOptions": [
+      {
+        "id": "release",
+        "track": "roleA",
+        "label": "能把轉接時點說清楚",
+        "summary": "區分核發、受理、發件及對方確認的時戳。",
+        "interviewQuestions": [
+          "本職缺怎麼留行政交班資料？"
+        ]
+      },
+      {
+        "id": "roles",
+        "track": "roleA",
+        "label": "能查明當班及覆核責任",
+        "summary": "交下一班前把能看的來源、缺欄和要問的人留在同頁。",
+        "interviewQuestions": [
+          "院所是否有工時內行政支援？"
+        ]
+      },
+      {
+        "id": "tracking",
+        "track": "roleB",
+        "label": "願意長期追蹤責任人",
+        "summary": "用接收回條及追蹤欄維持接續，不以發件者口頭回覆替代資料。",
+        "interviewQuestions": [
+          "哪個行政窗口負責維護追蹤狀況？"
+        ]
+      },
+      {
+        "id": "interval",
+        "track": "roleB",
+        "label": "能分辨回條與後續接手",
+        "summary": "不因收件就視為已安排完成，把仍缺哪位負責人留給主管。",
+        "interviewQuestions": [
+          "門診之外的文件責任怎樣分？"
+        ]
+      }
+    ],
+    "conditionsHeading": "能接受的長期條件",
+    "conditionsOptions": [
+      {
+        "id": "shift",
+        "track": "roleA",
+        "label": "能接受輪值與假日時段",
+        "summary": "問急診班表、臨時代班、連續值班後休息和行政時間。",
+        "interviewQuestions": [
+          "是否有固定班別或點數以外的保障？"
+        ]
+      },
+      {
+        "id": "turnover",
+        "track": "roleA",
+        "label": "能在短時限說清資料限制",
+        "summary": "現場有壓力時仍要說出原件及待查。",
+        "interviewQuestions": [
+          "文書、臨床工作及人手如何安排？"
+        ]
+      },
+      {
+        "id": "repeat",
+        "track": "roleB",
+        "label": "想較長期經營服務關係",
+        "summary": "可能會重複協調或追縱向資料，確認追蹤分工符合自己的期待。",
+        "interviewQuestions": [
+          "跨院所與社區分工能否由團隊支援？"
+        ]
+      },
+      {
+        "id": "organization",
+        "track": "roleB",
+        "label": "能接受服務外的協調",
+        "summary": "教學、社區服務及院務可能另有要求，應計入整體工時。",
+        "interviewQuestions": [
+          "書面主要責任和升等怎樣核？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "院方如何分住院醫師訓練、專科任用與正式執業權責？",
+      "夜班、追蹤窗口和行政協調分配由誰核？"
+    ],
+    "crossTrackNote": "想兼支援其他科、教學或社區服務時，把訓練資格、實際授權及工時分別列。",
+    "offlinePrintHint": "只帶行政合成卡作職涯討論，勿留任何病歷或可辨識個人的資料。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜核發、收件與承接各證到哪一步",
+    "summary": "任選一軌。只讀行政轉接包 H39 的共同封面和本軌附件。十七時十分開始本題收件覆核。用合成行政資料，不作醫療決定。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "醫師法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020001"
+      },
+      {
+        "label": "健保署115年度家庭醫師整合性照護計畫",
+        "href": "https://www.nhi.gov.tw/ch/cp-19992-048aa-3258-1.html",
+        "note": "115-06-26 公告，計畫自 115-01-01 實施，新增兩項支付自 115-07-01 實施。院所計畫給付與個人聘薪各自查核。"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "《醫師法》與健保計畫各對應醫師制度和參與機構責任。離線開行政單號、原件、回條、時點、用途、未知及下一位有權人欄。\n\nA 急診附件：轉接摘要 E2 核發欄有章，附件索引 F 欄空；是否已寄未知。B 家醫附件：收件回條寫十七時五分，追蹤窗口欄未填，受理負責人未知。\n\n用途是紙面轉交。A 交急診行政負責人，B 交家醫收件負責人；不互看附件、不看真實資料、不改原件或安排臨床服務。",
+    "taskA": {
+      "title": "交核發及附件待查",
+      "instruction": "寫 E2 核發、附檔 F 和尚未知道有否寄出，標下一位。"
+    },
+    "taskB": {
+      "title": "交收件及窗口待查",
+      "instruction": "分本題十七時十分與回條十七時五分，列誰能核承接。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：列 H39、十七時十分、只閱本軌。",
+      "共用：維持原件與待查，只交行政草稿。",
+      "A軌：E2 核發欄有章，F 欄空，是否寄出未知。",
+      "A軌：交急診行政負責人。",
+      "B軌：回條十七時五分，追蹤窗口欄空、受理負責人未知。",
+      "B軌：交家醫收件負責人，不認定已承接。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "H39 十七時十分核對，只用急診附件。轉接摘要 E2 的核發欄有章；附件索引 F 欄空白，不能從核發推定已寄。把 E2、附檔欄及來源記入行政草稿，交急診行政負責人核有無發件及附件。原件與待查狀態保留，未送出新文件或安排任何醫療服務。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "H39 十七時十分查共同封面和家醫附件，回條時點為十七時五分。追蹤窗口未填，受理負責人未知，收件只能先登記，不能視為已有人承接。把回條及未核欄交家醫收件負責人查，保存原件狀態。這是行政轉交草稿，沒有讀另一附件、改資料或安排服務。"
+  },
+  "tools": {
+    "title": "從一頁交接對照到職涯問題",
+    "summary": "以任用、工時及服務模式作下一步。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "看喜歡的工作活動",
+        "description": "用何倫思考面對多人、時間壓力和長期協調的偏好。",
+        "purposeHint": "興趣供職涯提問，不替代醫師資格。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "比較班表與合作方式",
+        "description": "把輪值、交班、連續服務和授權一起查。",
+        "purposeHint": "目前作答頁與完整興趣報告範例使用簡體中文。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "再比其他照護職業",
+        "description": "可探索醫療行政、跨團隊服務或其他職涯。",
+        "purposeHint": "只以工作方式及任用責任比較。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "留下訓練和聘用問題",
+        "description": "寫下需核課程、聘期、執業及班表。",
+        "purposeHint": "以紙面合成例作交談起點。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "急診醫學科醫師職業檔案",
+        "href": "/zh-TW/career/jobs/emergency-medicine-physicians"
+      },
+      {
+        "label": "家庭醫學科醫師職業檔案",
+        "href": "/zh-TW/career/jobs/family-medicine-physicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "兩科的醫師與專科證書能互用嗎？",
+      "answer": "醫師證書與地區執業登記是共同基礎，急診與家醫的專科訓練和甄審分科核。不同任用、支援與實際權責仍依院所及法規。"
+    },
+    {
+      "id": "faq-2",
+      "question": "回條代表下一位已接下責任嗎？",
+      "answer": "先讀回條證到哪一層。行政收件時間可留；承接窗口或附件未明須請具權責者核，不能從回條推定安排完成。"
+    },
+    {
+      "id": "faq-3",
+      "question": "2026 年 AI 可幫醫師做交班嗎？",
+      "answer": "在機構允許下協助整理獲准的行政欄位和提示缺件，人員確認資料、權限、交件與專業責任。工具不能用於本題以外的診斷、分流或處置。"
+    },
+    {
+      "id": "faq-4",
+      "question": "面談兩科薪資要問什麼？",
+      "answer": "先核保底月薪、保證月份、固定津貼和夜間、績效等條件給付。問住院與主治定級、年資或調薪規則。問是否多在轉傳回條、抄登資料或催件，是否有訓練時間。用同城、同雇用、同職等及同工時對照。"
+    },
+    {
+      "id": "faq-5",
+      "question": "115 年家醫規則一公布就用新課程嗎？",
+      "answer": "先看是哪個公告。家醫課程此次修正自 116 年 8 月起生效，之前招收者依修正前規定；訓練計畫認定另自 116 年度適用。查主管機關當期訓練名單。"
+    },
+    {
+      "id": "faq-6",
+      "question": "急診或家醫哪一個比較不需要夜班？",
+      "answer": "機構、職等和聘用不同，無法由專科名稱斷定。對照書面班表、當班頻率、備援、實際離院時間及休息輪班條件。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "臺灣醫師薪資原表",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部表3 工業及服務業全體",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部表18 醫療保健及社會工作服務業總計",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=164"
+        },
+        {
+          "label": "勞動部表18 醫療保健業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=165"
+        }
+      ]
+    },
+    {
+      "id": "license",
+      "title": "醫師領證、執業及甄審",
+      "links": [
+        {
+          "label": "醫師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020001"
+        },
+        {
+          "label": "專科醫師分科及甄審辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020028"
+        },
+        {
+          "label": "衛福部專科甄審修正公告",
+          "href": "https://www.mohw.gov.tw/cp-7407-86295-1.html"
+        },
+        {
+          "label": "衛福部專科醫師訓練課程基準",
+          "href": "https://dep.mohw.gov.tw/DOMA/fp-2713-77194-106.html"
+        },
+        {
+          "label": "衛福部醫事人力培育與年度名單",
+          "href": "https://dep.mohw.gov.tw/DOMA/cp-2713-46862-106.html"
+        }
+      ]
+    },
+    {
+      "id": "service",
+      "title": "院所服務、家醫訓練與共同照護",
+      "links": [
+        {
+          "label": "臺北榮總急診部簡介",
+          "href": "https://wd.vghtpe.gov.tw/vghtper_er/Fpage.action?muid=1"
+        },
+        {
+          "label": "臺北榮總家庭醫學部簡介",
+          "href": "https://vghtpehh.vghtpe.gov.tw/Category/168.html"
+        },
+        {
+          "label": "家庭醫學科專科醫師訓練課程基準 PDF",
+          "href": "https://www.mohw.gov.tw/dl-99989-08d02a40-2555-4a3e-9632-8267816dcf70.html#page=1"
+        },
+        {
+          "label": "家庭醫學科訓練計畫認定修訂令",
+          "href": "https://www.mohw.gov.tw/dl-100105-361b942b-a0b8-4d0f-bc17-cb31df1703b8.html#page=1"
+        },
+        {
+          "label": "健保署115年度家庭醫師整合性照護計畫",
+          "href": "https://www.nhi.gov.tw/ch/cp-19992-048aa-3258-1.html",
+          "note": "115-06-26 公告，計畫自 115-01-01 實施，新增兩項支付自 115-07-01 實施。院所計畫給付與個人聘薪各自查核。"
+        }
+      ]
+    }
+  ]
+}

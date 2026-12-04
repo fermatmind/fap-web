@@ -1,0 +1,601 @@
+{
+  "pairId": "concierges-vs-lodging-managers",
+  "locale": "en",
+  "title": "Concierges vs. Lodging Managers: Coordinate a Guest Request or Run the Property?",
+  "shortTitle": "Concierges vs. Lodging Managers",
+  "description": "Compare US guest service and lodging management duties, pay, preparation and reservation handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A guest requests an accessible room. One mock reservation system shows the room blocked, while another still shows it available. A concierge can record the guest's request and ask the property team to verify the information. A lodging manager can coordinate a review of the reservation workflow and staff responsibilities. Neither should promise a room or infer a legal violation from two simulated statuses without the missing facts.\n\nConcierges help guests and residents with personal services, information and arrangements. Lodging managers oversee an accommodation's operations, staff and guest service. A concierge may resolve an individual request, while a manager may need to coordinate front desk, housekeeping, maintenance and the systems supporting the whole property. Specific duties and decision rights vary by employer.\n\nO*NET lists Holland SEC for concierges and Holland ECS for lodging managers. These occupational interest codes describe activities and preferences, not a person's ability, personality or eligibility for a role. Use them to develop questions about the work, not as a hiring decision.\n",
+    "roleA": {
+      "badgeTitle": "Concierge",
+      "riasecLabel": "Holland SEC",
+      "aliases": "Hotel concierge, guest services concierge",
+      "keywords": "Guest, local information, reservations"
+    },
+    "roleB": {
+      "badgeTitle": "Lodging manager",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Hotel manager, lodging manager, property manager",
+      "keywords": "Staffing, rooms, operations, guest experience"
+    },
+    "interviewBoundaryTitle": "Who owns the decision?",
+    "interviewBoundaryQuestions": [
+      "Who verifies a guest request?",
+      "Who can change a room status or approve an expense?"
+    ],
+    "riasecBoundaryNote": "Interest codes describe work activities, not competence or eligibility."
+  },
+  "topology": {
+    "title": "One guest request, two responsibilities",
+    "summary": "Guest service and property operations use distinct records and approvals.",
+    "ariaLabel": "Guest and lodging management handoff",
+    "leftZoneTitle": "Guest service",
+    "leftSteps": [
+      {
+        "title": "Listen",
+        "detail": "Record the guest’s request."
+      },
+      {
+        "title": "Verify",
+        "detail": "Ask the property team about details."
+      },
+      {
+        "title": "Update",
+        "detail": "Avoid promising an unverified room."
+      }
+    ],
+    "centerZoneTitle": "Shared evidence",
+    "upperBridge": {
+      "title": "Statuses",
+      "line1": "Two simulated systems disagree.",
+      "line2": "Acceptance and synchronization are unknown."
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "A draft does not reserve a room.",
+      "line2": "The relevant property team reviews the facts."
+    },
+    "rightZoneTitle": "Property operations",
+    "rightSteps": [
+      {
+        "title": "Assign",
+        "detail": "Propose a paper verification owner."
+      },
+      {
+        "title": "Compare",
+        "detail": "Identify both system statuses and timestamps."
+      },
+      {
+        "title": "Follow up",
+        "detail": "Prepare a neutral guest update."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "The boundary is not absolute: a concierge may coordinate several teams and a manager may respond to an individual guest. Ask what the position actually owns, what it can approve and who takes responsibility when a request crosses departments or shifts.",
+    "roleAColumn": "Concierge",
+    "roleBColumn": "Lodging manager",
+    "expandButtonLabel": "Show 3 more rows: Work cost, Preparation, Boundary",
+    "collapseButtonLabel": "Hide 3 rows: Work cost, Preparation, Boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main purpose",
+        "roleA": "Coordinate information and personal services for guests or residents.",
+        "roleB": "Manage a lodging property's people, operations and guest experience.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Work product",
+        "roleA": "A guest itinerary, provider request or service handoff.",
+        "roleB": "A staffing plan, operating decision, budget or property-wide follow-up.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Guest preferences, provider availability and confirmed service details.",
+        "roleB": "Occupancy, room status, staff coverage, budgets and service records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Reservation calendars, local directories, messaging and supplier contacts.",
+        "roleB": "Property-management systems, staffing schedules, budgets and incident records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Guests, residents, local providers and property staff.",
+        "roleB": "Front desk, housekeeping, maintenance, owners, vendors and guests.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Busy arrivals, changing requests and evening or weekend shifts.",
+        "roleB": "Staffing gaps, property-wide issues, budgets and after-hours escalation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "Guest service, local knowledge and employer-specific training.",
+        "roleB": "Related lodging experience, supervision, operations and employer requirements.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A request to a provider is not a confirmed booking.",
+        "roleB": "A management title does not make an unverified status a legal finding.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A room appears in two systems",
+    "summary": "In a paper exercise, a simulated guest has asked the hotel to reserve an accessible room. System A shows the room blocked; system B still shows it available. The time of each record, whether the request was accepted, synchronization status, room ownership and current property policy are unknown. These simulated statuses do not prove that a reservation is confirmed or that an actual violation occurred.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "Federal regulation 28 CFR 36.302(e)(1)(iv) addresses covered lodging reservations, including reserving requested accessible rooms and ensuring the requested rooms are blocked and removed from all reservation systems. Section (e)(2) provides an exception to clauses (iii) through (v) for certain individual units neither owned nor substantially controlled by the owner, lessee or operator of the overall facility. The exception is not an exemption from the whole lodging-reservations rule. An actual case requires its own facts and applicable law.",
+    "triggerCaveat": "The mock records do not establish a reservation or legal violation.",
+    "rows": [
+      {
+        "stage": "Guest request",
+        "roleLabel": "Concierge",
+        "tone": "roleA",
+        "verifiedFacts": "A mock request exists; system A says blocked and B says available.",
+        "openGaps": "Request acceptance and timestamps are unknown.",
+        "actionAndApproval": "Propose a respectful paper verification question."
+      },
+      {
+        "stage": "System review",
+        "roleLabel": "Lodging manager",
+        "tone": "roleB",
+        "verifiedFacts": "The two simulated system statuses differ.",
+        "openGaps": "Synchronization, ownership and policy are unknown.",
+        "actionAndApproval": "Propose a paper assignment and neutral guest update."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Separate request, record and decision",
+    "recoveryAcceptanceCriteria": "Both notes identify the system statuses, cite the relevant federal provision and role task, preserve unknowns and authorize no real booking or system change.",
+    "defenseLayerNote": "A concierge's paper note can state both mock statuses and propose a respectful question to the designated property team before promising a room. A lodging manager's note can propose that a team verify timestamps, acceptance, system synchronization and the relevant property facts, then prepare a neutral guest update. The guest, property and systems are simulated; no actual booking, disclosure, system change, contact or legal determination is authorized. A lead approves paper drafts and each writer corrects their own."
+  },
+  "payAndCerts": {
+    "title": "Pay and preparation",
+    "summary": "Compare employee wages and the actual property responsibilities.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $31,620, $35,660, $38,950, $47,350 and $57,570 for concierges. For lodging managers the corresponding points were $40,070, $49,530, $69,250, $94,030 and $128,880. The manager median was $30,300 higher, while the concierge 90th percentile exceeded the manager 25th percentile. These are national employee distributions, not predictions of individual offers.\n\nOEWS excludes self-employed earnings, overtime pay and employer-provided benefits while its wage concept includes tips. Concierge compensation may include variable tips or incentives; lodging managers can have different salary, bonus, housing or on-call arrangements. Ask which hours are guaranteed, what benefits and training are provided and how any variable payment is calculated. A national median is not a starting wage or a promise that management is a better financial choice for every worker.\n\nFor comparable local offers, calculate guaranteed annual base pay from the stated rate and scheduled hours. List benefits, commuting, housing, paid training and required expenses separately; treat tips, bonuses and overtime as scenarios. Include tuition or course fees, borrowing, time to promotion and a delayed-opportunity scenario. Ask how supervisory responsibility and experience affect the employer's grade and raises.",
+    "certs": [
+      {
+        "name": "Concierge preparation",
+        "officialScope": "BLS describes on-the-job training for concierges. A person can build local service knowledge, guest communication and vendor coordination through hospitality or other customer-facing work. Ask what the property trains, whether a concierge can confirm reservations or only request them, and how the team verifies details for a guest. A hospitality certificate may be useful but does not itself authorize a booking or a policy exception.",
+        "workplaceBoundary": "A certificate does not confer booking authority.",
+        "verificationTips": "Ask which skills and training the employer requires.",
+        "officialLinks": [
+          {
+            "label": "O*NET concierge",
+            "href": "https://www.onetonline.org/link/details/39-6012.00"
+          }
+        ]
+      },
+      {
+        "name": "Lodging management preparation",
+        "officialScope": "Lodging managers may enter through related experience, education or a combination specified by the employer. The work can require staffing, budgeting, property systems and service recovery. Ask whether an assistant manager role includes supervision, scheduling and operational decisions, and how a new manager is coached. A title alone does not establish authority to make a capital purchase or change a reservation system.",
+        "workplaceBoundary": "Property responsibilities and approvals vary.",
+        "verificationTips": "Ask about supervision, budget and paid training.",
+        "officialLinks": [
+          {
+            "label": "O*NET lodging manager",
+            "href": "https://www.onetonline.org/link/details/11-9081.00"
+          }
+        ]
+      },
+      {
+        "name": "California and New York public accommodations",
+        "officialScope": "California's Department of Justice describes disability access rights in public accommodations, including hotels. New York Human Rights Law section 296 addresses discrimination and reasonable modifications in public accommodations. These are state examples relevant to a property's services, not universal occupational licenses for concierges or lodging managers. An actual property must evaluate its facts and current obligations.",
+        "workplaceBoundary": "These sources address public accommodation, not universal occupational licenses.",
+        "verificationTips": "Verify the actual property and requirements.",
+        "officialLinks": [
+          {
+            "label": "California DOJ guide",
+            "href": "https://oag.ca.gov/system/files/media/drb-access-businesses.pdf"
+          },
+          {
+            "label": "New York Human Rights Law",
+            "href": "https://www.nysenate.gov/legislation/laws/EXC/296"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the property",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Guest",
+        "question": "Who confirms a service or reservation?"
+      },
+      {
+        "label": "Operations",
+        "question": "Who approves room-status changes?"
+      },
+      {
+        "label": "Pay",
+        "question": "What hours and training are guaranteed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore guest service and property operations",
+    "summary": "Week 1 maps role tasks; week 2 creates a distinct service or staffing artifact; week 3 records a federal source boundary; week 4 prepares state-source employer questions. Use only public or simulated information.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Concierge",
+        "badge": "Guest service",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET concierge tasks (https://www.onetonline.org/link/details/39-6012.00). Map three guest-service tasks to their evidence and contacts. Cite the source and label simulated information; do not contact guests or change a system."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read O*NET concierge tasks (https://www.onetonline.org/link/details/39-6012.00). Create a simulated local itinerary checklist with three provider facts to verify, without making a booking. Cite the source and label simulated information; do not contact guests or change a system."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read DOJ lodging regulations (https://www.ada.gov/law-and-regs/regulations/title-iii-regulations/). Make a source card on feature information and guest choice, without evaluating a real property. Cite the source and label simulated information; do not contact guests or change a system."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California DOJ public-accommodation guide (https://oag.ca.gov/system/files/media/drb-access-businesses.pdf). Write a one-page list of three employer questions about service information and escalation. Cite the source and label simulated information; do not contact guests or change a system."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Lodging manager",
+        "badge": "Operations",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET lodging manager tasks (https://www.onetonline.org/link/details/11-9081.00). Map three property-management tasks to staff and operating records. Cite the source and label simulated information; do not contact guests or change a system."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read O*NET lodging manager tasks (https://www.onetonline.org/link/details/11-9081.00). Draft a simulated shift coverage table with staff roles, time and an unresolved question. Cite the source and label simulated information; do not contact guests or change a system."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read DOJ lodging regulations (https://www.ada.gov/law-and-regs/regulations/title-iii-regulations/). Create a source card distinguishing room feature information from the limited reservation exceptions. Cite the source and label simulated information; do not contact guests or change a system."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read New York Human Rights Law section 296 (https://www.nysenate.gov/legislation/laws/EXC/296). Write a one-page list of three employer questions about public accommodation and escalation. Cite the source and label simulated information; do not contact guests or change a system."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the working week",
+    "summary": "In guest services, a concierge may arrange transport, recommend local activities or coordinate a request with a provider. A successful handoff records the guest's preference, the provider's actual confirmation and any detail that remains open. If accessibility matters, provide verified information for the guest to assess independently rather than assuming that a generic label answers the question. The worker should know who can verify a specific feature and how to avoid collecting unnecessary personal details.\n\nIn property operations, a lodging manager may coordinate front desk coverage, housekeeping readiness, maintenance and inventory. Room availability is not merely a number on one screen if several channels are involved. Ask how the property handles a discrepancy, who can change a room status and how staff communicate when a room is unavailable. A manager's responsibility can include coaching the team and following up after the immediate guest issue is resolved.\n\nIn service recovery, both roles may respond to an unexpected change. A concierge can listen, collect the guest's preferences and communicate verified options. A manager may allocate staff, authorize an expense within delegated limits or coordinate with a vendor. Neither should promise a service before the relevant provider or property team confirms it. Ask how an organization documents the outcome and who owns the next update.\n\nA concierge may work at a desk during arrivals, contact local providers and adapt plans when a guest's schedule changes. Work can include standing, evenings, weekends and holidays. Ask about staffing, breaks, tips, local resources and how an unresolved request is passed to the next shift. A good guest-facing role needs time and support to verify the information it provides.\n\nA lodging manager may work across departments and respond when staffing, room readiness or a guest concern changes. Some properties operate around the clock, making on-call expectations and time off important. Ask how many employees and rooms are in scope, what decisions require owner approval, how emergencies are escalated and whether the manager has support from other departments.\n\nBoth roles benefit from a clear record: what the guest asked, what the property or provider confirmed, what remains unknown and who owns the next step. A guest service note should avoid unnecessary personal information. A manager's dashboard should not silently convert an unverified request into a confirmed reservation or a closed issue.\n\nFor a concierge position, ask whether the job involves local research, direct booking, vendor coordination or a mixture. Is there a current directory, paid orientation and a way to confirm accessible features? Are tips pooled, variable or not part of the role? Ask how the team handles a request that cannot be answered before the shift ends.\n\nFor lodging management, ask about the number of departments, supervisory authority, staffing levels and budget responsibility. Who can authorize a guest-service expense or adjust an inventory record? How are performance and promotion assessed? A role that mainly records occupancy may be a useful starting point, but ask for a concrete development plan if you want to manage teams and operating decisions.\n\nCompare education and training costs with realistic earnings and time to qualify. A hospitality course may help build knowledge; an employer may also provide paid training. Ask whether a credential is required or preferred, what it costs to renew and whether it provides supervised management experience. Neither a course nor a job title automatically determines the property's legal obligations.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Guest request",
+        "summary": "Record the guest’s preference.",
+        "interviewQuestions": [
+          "Who verifies the service?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Room status",
+        "summary": "Separate requests and system records.",
+        "interviewQuestions": [
+          "Who approves a status change?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Provider handoff",
+        "summary": "Distinguish a request from confirmation.",
+        "interviewQuestions": [
+          "How are vendors contacted?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Staff coordination",
+        "summary": "Assign a clear follow-up owner.",
+        "interviewQuestions": [
+          "Who reviews the outcome?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Guest schedule",
+        "summary": "Ask about arrivals and weekends.",
+        "interviewQuestions": [
+          "What hours are guaranteed?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Property coverage",
+        "summary": "Ask about staffing and on-call work.",
+        "interviewQuestions": [
+          "Who covers time off?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask how local details are verified.",
+        "interviewQuestions": [
+          "Is orientation paid?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Decision rights",
+        "summary": "Ask about budgets and approvals.",
+        "interviewQuestions": [
+          "Who can authorize an expense?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who confirms a request and who owns property decisions?"
+    ],
+    "crossTrackNote": "A paper note does not establish a booking or a legal conclusion.",
+    "offlinePrintHint": "Bring these questions to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a reservation-system handoff",
+    "summary": "Choose one track: five minutes.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "28 CFR 36.302(e)",
+        "href": "https://www.ecfr.gov/current/title-28/chapter-I/part-36/subpart-C/section-36.302",
+        "note": "Covered lodging reservations and exception."
+      },
+      {
+        "label": "Concierge tasks",
+        "href": "https://www.onetonline.org/link/details/39-6012.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Lodging manager tasks",
+        "href": "https://www.onetonline.org/link/details/11-9081.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated guest has asked the simulated hotel to reserve an accessible room. In mock records, system A shows the room blocked and system B still shows it available. The timestamp, whether the request was accepted, system synchronization, actual room ownership and current property policy are unknown. No real person, room, property or reservation is involved. \n\nLead Morgan Lee approves paper drafts; each writer corrects their own. No real booking, system change, disclosure, contact, legal finding or guest relocation is authorized.",
+    "taskA": {
+      "title": "Track A · Guest note",
+      "instruction": "Write Lee a concierge-oriented note citing a relevant O*NET task and the federal provision. State the two mock statuses, identify two unknowns and draft a respectful paper question to the designated property team before promising any room to the guest. Explain why one system's status does not establish a confirmed reservation or actual violation."
+    },
+    "taskB": {
+      "title": "Track B · Property note",
+      "instruction": "Write Lee a lodging-manager-oriented note citing an O*NET task, section (e)(1)(iv) and the (e)(2) scope exception. Identify two missing facts needed before evaluating an actual case, propose a paper assignment for verifying both systems and describe a neutral follow-up to the guest without claiming the reservation or a violation is established. Distinguish Lee's approval of the draft from your own correction."
+    },
+    "rubricTitle": "Check",
+    "rubricHeading": "Review",
+    "rubricPassRule": "Meet common and chosen-track checks.",
+    "rubricItems": [
+      "Common: Cite the federal provision and role task, list two unknowns and authorize no real activity.",
+      "Track A: State both system statuses and propose a respectful question without promising a room.",
+      "Track B: Explain the limited exception, propose paper verification and distinguish approval from correction."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Morgan, the mock guest requested an accessible room. System A shows blocked and system B shows available; acceptance of the request and the system timestamps are unknown. O*NET lists assisting guests with special needs as a concierge task. 28 CFR 36.302(e)(1)(iv) addresses blocking requested accessible rooms in all reservation systems. Could the designated property team verify the request and the two records before a guest is promised a room? One status does not establish a confirmed booking or a violation. You approve this paper draft and I correct it; no real contact is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Morgan, O*NET lists coordinating front-desk activities as a lodging manager task. Under 28 CFR 36.302(e)(1)(iv), covered lodging entities must reserve requested accessible rooms and block them across reservation systems; (e)(2) excepts certain units that are neither owned nor substantially controlled by the owner, lessee or operator of the overall facility from clauses (iii)–(v), not all reservations duties. The request's acceptance and room ownership are unknown. I propose a paper assignment for the designated team to verify both statuses. My paper-only guest update says the matter is still being checked and the room cannot yet be confirmed. This is not a booking or a violation finding. You approve the draft and I correct my own note; no actual work is assigned."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Concierges",
+        "href": "/en/career/jobs/concierges"
+      },
+      {
+        "label": "Lodging Managers",
+        "href": "/en/career/jobs/lodging-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "The May 2025 US employee median for lodging managers was $69,250 versus $38,950 for concierges, a $30,300 difference; their wage distributions overlap and neither predicts an individual offer. Compare guaranteed base pay, hours, benefits, paid training and costs; OEWS includes tips but excludes overtime and self-employed income. Ask how experience and supervisory responsibility affect grade and raises. Compare same-city offers at a similar level using guaranteed annual hours and list tips, bonuses and overtime as variable scenarios. Ask for supervised staffing, budget and operating decisions before assuming a narrow role offers a management path."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting wages?",
+      "answer": "No. The distributions include employees at different levels and properties. Ask what base pay and hours are guaranteed and whether tips or bonuses vary."
+    },
+    {
+      "id": "3",
+      "question": "Do the figures include independent income?",
+      "answer": "OEWS excludes self-employed earnings and overtime pay; its wage concept includes tips. A property owner's business revenue and expenses require a separate calculation."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare training and growth?",
+      "answer": "Include course costs, paid or unpaid training, borrowing and time to promotion. Ask how the property sets grade and raises and whether the job provides supervised staffing, budgeting and operational decisions."
+    },
+    {
+      "id": "5",
+      "question": "Can a concierge become a lodging manager?",
+      "answer": "Guest-service and coordination experience can transfer. The employer may expect additional supervisory, budgeting or property-operations experience or education. Ask what an assistant manager role actually teaches."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these roles in 2026?",
+      "answer": "AI assistance does not establish that either role will be replaced in 2026. Oracle describes OPERA Cloud Assistant as answering hotel workflow questions and supporting room assignment recommendations; availability depends on the product and customer arrangements. This vendor example does not establish that a particular employer uses it or that a room meets a guest’s needs. Staff must verify current room features, protect guest information and retain authority over any reservation or response."
+    },
+    {
+      "id": "7",
+      "question": "Which path fits me?",
+      "answer": "Compare direct guest arrangements with responsibility for staffing, property systems and the performance of multiple teams. Ask employers about the actual schedule and decision rights before relying on a title.\n\nSources: O*NET occupation, interest and wage pages; BLS concierge and lodging manager guidance; 28 CFR 36.302(e); California DOJ and New York Human Rights Law."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "Concierge tasks",
+          "href": "https://www.onetonline.org/link/details/39-6012.00"
+        },
+        {
+          "label": "Concierge wages",
+          "href": "https://www.onetonline.org/link/localwages/39-6012.00"
+        },
+        {
+          "label": "Lodging manager tasks",
+          "href": "https://www.onetonline.org/link/details/11-9081.00"
+        },
+        {
+          "label": "Lodging manager wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9081.00"
+        },
+        {
+          "label": "Social interests",
+          "href": "https://www.onetonline.org/explore/interests/Social"
+        },
+        {
+          "label": "Enterprising interests",
+          "href": "https://www.onetonline.org/explore/interests/Enterprising"
+        },
+        {
+          "label": "BLS concierge",
+          "href": "https://www.bls.gov/ooh/personal-care-and-service/concierges.htm"
+        },
+        {
+          "label": "BLS lodging managers",
+          "href": "https://www.bls.gov/ooh/management/lodging-managers.htm"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Lodging and public accommodation sources",
+      "links": [
+        {
+          "label": "Federal lodging reservations",
+          "href": "https://www.ecfr.gov/current/title-28/chapter-I/part-36/subpart-C/section-36.302"
+        },
+        {
+          "label": "DOJ Title III regulations",
+          "href": "https://www.ada.gov/law-and-regs/regulations/title-iii-regulations/"
+        },
+        {
+          "label": "California DOJ disability guide",
+          "href": "https://oag.ca.gov/system/files/media/drb-access-businesses.pdf"
+        },
+        {
+          "label": "NY Human Rights Law",
+          "href": "https://www.nysenate.gov/legislation/laws/EXC/296"
+        },
+        {
+          "label": "California CRD public accommodations",
+          "href": "https://calcivilrights.ca.gov/Unruh/"
+        }
+      ]
+    },
+    {
+      "id": "hotel-software",
+      "title": "Hotel software example",
+      "links": [
+        {
+          "label": "Oracle OPERA Cloud Assistant announcement",
+          "href": "https://www.oracle.com/news/announcement/new-ai-capabilities-in-oracle-opera-cloud-supercharge-hotel-operations-2026-06-16/"
+        }
+      ]
+    }
+  ]
+}

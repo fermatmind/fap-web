@@ -1,0 +1,548 @@
+{
+  "pairId": "orthodontists-vs-prosthodontists",
+  "locale": "en",
+  "title": "Orthodontists vs. Prosthodontists: Would You Own Alignment or Plan the Restoration?",
+  "description": "Compare orthodontics and prosthodontics through professional scope, dental training, U.S. wages and a short referral-document exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "Two specialists receive the same referral. One has been asked about alignment and how the teeth meet. The other has been asked about replacing a missing tooth and restoring function. The orthodontist is responsible for the alignment and bite assessment. The prosthodontist is responsible for the restoration or replacement assessment. Both can be involved in the same case, but their records should say what each person evaluated and who owns the next decision. Choose orthodontics if you want to assess and revisit alignment over a course of care. Choose prosthodontics if you want to integrate restoration goals, documentation and coordination with other professionals or a dental laboratory.",
+    "roleA": {
+      "badgeTitle": "Orthodontists",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Orthodontist, Orthodontics and Dentofacial Orthopedics Specialist",
+      "keywords": "Alignment, bite, specialist referral"
+    },
+    "roleB": {
+      "badgeTitle": "Prosthodontists",
+      "riasecLabel": "Holland RIS",
+      "aliases": "Prosthodontist, Maxillofacial Prosthodontist",
+      "keywords": "Restoration, replacement, dental laboratory records"
+    },
+    "interviewBoundaryTitle": "Ask who owns the work",
+    "interviewBoundaryQuestions": [
+      "What does a full episode of orthodontic care look like in this practice, and who owns documentation between visits?",
+      "How are restorative responsibilities divided among the prosthodontist, dental laboratory and other specialists?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe work interests. Use them to choose activities to explore. Qualifications and job performance depend on other evidence."
+  },
+  "topology": {
+    "title": "A referral can contain two separate questions",
+    "summary": "A specialist’s record states which question was assigned to the service, what evidence the professional reviewed and what remains outstanding. A shared timeline is useful when it preserves responsibility.",
+    "ariaLabel": "A referral can contain two separate questions",
+    "leftZoneTitle": "Orthodontists",
+    "leftSteps": [
+      {
+        "title": "Read the referral",
+        "detail": "Confirm scope and the source record. Identify the alignment or bite question and what information was provided."
+      },
+      {
+        "title": "Record the specialist review",
+        "detail": "The orthodontist evaluates within their professional authority and records the findings in a separate note. Incomplete records stay marked for follow-up."
+      },
+      {
+        "title": "Share the authorized outcome",
+        "detail": "Document the next owner and plan status. Use the approved record and channel when communicating with a referring dentist or another service."
+      }
+    ],
+    "centerZoneTitle": "Authorized referral summary",
+    "upperBridge": {
+      "title": "What can be shared",
+      "line1": "Send the reviewed scope, record date and status.",
+      "line2": "Identify anything outstanding before the receiving team relies on it."
+    },
+    "lowerBridge": {
+      "title": "What remains with each service",
+      "line1": "Each specialist owns their own professional decision.",
+      "line2": "A coordinator verifies records and receipt without making treatment decisions."
+    },
+    "rightZoneTitle": "Prosthodontists",
+    "rightSteps": [
+      {
+        "title": "Clarify the restoration question",
+        "detail": "Use the referral and approved records to identify the function or replacement question."
+      },
+      {
+        "title": "Record the restorative review",
+        "detail": "Document the professional assessment and requirements within the prosthodontist’s assignment. An appropriate dental laboratory request is a separate controlled record."
+      },
+      {
+        "title": "Confirm the handoff",
+        "detail": "Keep the source and reviewer identifiable if the record is returned for clarification. Update the service’s status after required review."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "Both are dental specialties. Compare the kind of evaluation the job expects you to own and the work that follows it. Team structure, referrals and overhead can change the experience of practicing the same specialty.",
+    "roleAColumn": "Orthodontists",
+    "roleBColumn": "Prosthodontists",
+    "expandButtonLabel": "Show Practice priorities and Moving between specialties",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "An alignment and bite evaluation and documentation over a course of care. Orthodontists may coordinate with other oral healthcare professionals when the referral has several needs.",
+        "roleB": "A restorative or replacement evaluation and professional plan for oral function and related structures. Work can involve coordinating a series of appointments and professional communications with dental laboratories.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Tools and source records",
+        "roleA": "Dental records, referral history, imaging or digital records subject to authorization, appointment history and progress documentation. The receiving professional needs to know which record the referral actually references.",
+        "roleB": "Dental records, restorative documentation and, where applicable, a dental laboratory prescription and work communication. A versioned record distinguishes a referral question from a signed instruction or accepted plan.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Decision authority",
+        "roleA": "Diagnosis and treatment within professional scope belong to the licensed dentist with the required preparation and applicable assignment. A coordinator can organize and route the documents but does not determine the care.",
+        "roleB": "Clinical care decisions remain with the responsible licensed dentist. A dental laboratory can carry out authorized technical work within its role. It cannot infer the clinician’s decision from a missing or ambiguous instruction.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Work setting and trade-offs",
+        "roleA": "Practice, group and academic roles can span many follow-up visits. The time spent revisiting a case, coordinating with families or tracking missed appointments can be substantial even when each visit is short. Verify the schedule and support.",
+        "roleB": "Complex cases can require repeated record review, longer consultations and coordination with colleagues or a laboratory. Administrative delays can add scheduling pressure. Ask how the practice funds and plans for revised records or delayed cases.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Education and entry",
+        "roleA": "U.S. dental education provides a DDS or DMD foundation. Orthodontics and dentofacial orthopedics is a recognized specialty with advanced educational standards. The state and employer determine the requirements for the actual position.",
+        "roleB": "Prosthodontics is also a recognized specialty with distinct advanced education standards. General dental licensure, professional specialty credentials and site privileges or employment decisions are separate steps.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Practice priorities",
+        "roleA": "An orthodontic practice can follow many patients through scheduled progress reviews. Ask how new consultations, follow-up, teaching, office management and collaboration divide the week.",
+        "roleB": "A prosthodontic practice can emphasize referrals, restorative planning, laboratory coordination or academic care. Ask what kinds of cases are accepted and who handles communication when a referral remains incomplete.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Moving between specialties",
+        "roleA": "Experience with referrals and aligned documentation can help during interdisciplinary work. Check admission and specialty training for a career switch. Learning how another specialist reads a record is different from transferring practice authority.",
+        "roleB": "Experience in complex cases, correspondence and assessing function transfers to team collaboration. A different specialty pathway still has its own formal preparation, and an employer must verify the appropriate responsibilities.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A shared referral is missing a reviewed attachment",
+    "summary": "In this paper example a referring office sends a two-specialty packet to a coordinating clinic. The team wants a reliable status update before the next administrative review.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "The orthodontic referral references a missing reviewed document. The prosthodontic referral has an attachment, but the document header and referral list show different revisions. No clinical decision has been recorded.",
+    "triggerCaveat": "The named roles and approvals belong to this exercise. Record routing, receipt and revision confirmation only. No diagnosis, appliance, restoration or clinical plan is selected.",
+    "rows": [
+      {
+        "stage": "Log the gap",
+        "roleLabel": "Orthodontic referral reviewer",
+        "tone": "roleA",
+        "verifiedFacts": "The office knows which attachment the referral references.",
+        "openGaps": "The reviewed attachment is absent from the received packet.",
+        "actionAndApproval": "Mark the concern as awaiting the requested record. Ask the referring coordinator to supply it through the approved process, then route it to the orthodontist for review."
+      },
+      {
+        "stage": "Confirm the controlling revision",
+        "roleLabel": "Prosthodontic referral reviewer",
+        "tone": "roleB",
+        "verifiedFacts": "The attachment is present and the revision label differs from the referral list.",
+        "openGaps": "The prosthodontist has not approved either version for this referral.",
+        "actionAndApproval": "Open a revision query. Keep the two labels in the record and ask the referring coordinator to confirm the version. Send the confirmed record to the prosthodontist."
+      },
+      {
+        "stage": "Verify independent receipt",
+        "roleLabel": "Coordinator and specialists",
+        "tone": "roleB",
+        "verifiedFacts": "The coordinator can check whether the requested materials arrived and identify each recipient.",
+        "openGaps": "Receipt does not establish that a clinical review was completed.",
+        "actionAndApproval": "Log record revision, receipt date and responsible reviewer for each service. Record any continued review as pending."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Confirm who received which record",
+    "recoveryAcceptanceCriteria": "The receiving clinic can trace the supplied attachment, revision and responsible specialist. Any unsupported field remains open. A file is ready for the appropriate reviewer after documentary checks, while specialty decisions still require professional review.",
+    "defenseLayerNote": "Keeping the two gaps separate helps avoid a referral being marked complete because another service’s records arrived."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "Compare employee wage distributions and then compare the actual contract. A national salary estimate does not show net income from owning a dental practice.",
+    "salaryHeading": "What the U.S. wage figures measure",
+    "salaryBody": "May 2025 U.S. BLS OEWS estimates for Orthodontists (29-1023) were $99,850, $146,580, $289,140, $342,300 and $416,000 at the annual 10th, 25th, 50th, 75th and 90th percentiles. The exact occupation row for Prosthodontists (29-1024) reports $103,510, $252,050, $311,180, $333,480 and $344,750. The prosthodontist median is $22,040 higher, while the high percentiles reverse the ordering. Both rows are same-period U.S. annual employee straight-time gross wages. They exclude overtime premiums, benefits and self-employed practice income. These estimates do not establish what a specialist will earn from a particular practice.\n\nOffers can specify a salary, guarantee or variable terms tied to production or collections. Employer definitions and timing matter. Practice ownership adds expenses and distributions that differ from employee pay. Obtain a clear starting amount, review terms and any continued obligation after the first guarantee.\n\nMap five years from the present decision point. List net dental and specialty tuition after aid, loans, exams, paid training and regular earnings in the correct year. Compare same-city jobs at similar training and experience levels with guaranteed cash, benefits and clinical time, then model delays and payments that depend on workload or collections. Extend the model if independent work starts after year five.",
+    "certs": [
+      {
+        "name": "Dental licensure",
+        "officialScope": "States govern dental licensure. New York describes education, exams and an approved residency path with distinct endorsement provisions. California describes licensure based on specifically approved general dentistry residency programs.",
+        "workplaceBoundary": "State requirements for a dental license are distinct from orthodontic or prosthodontic specialty education. California’s residency pathway names General Practice Residency and Advanced Education in General Dentistry.",
+        "verificationTips": "Check the pathway for your education and state. Texas also publishes different licensure routes with specific criteria, so verify the route named in an individual job or application.",
+        "officialLinks": [
+          {
+            "label": "New York dentist license",
+            "href": "https://www.op.nysed.gov/professions/dentists/license-requirements"
+          },
+          {
+            "label": "California licensure based on residency",
+            "href": "https://www.dbc.ca.gov/applicants/licensure_by_residency.shtml"
+          },
+          {
+            "label": "Texas dentist licensure packet",
+            "href": "https://tsbde.texas.gov/78i8ljhbj/DDS-Licensure_2026.pdf#page=4"
+          }
+        ]
+      },
+      {
+        "name": "Specialty education",
+        "officialScope": "The National Commission recognizes both specialties. CODA publishes separate standards for advanced dental education.",
+        "workplaceBoundary": "Specialty training has its own program requirements. A general dentist license, specialty program completion and professional board certification serve different purposes.",
+        "verificationTips": "Check the applicable program standard and the state and employer’s specialty requirements.",
+        "officialLinks": [
+          {
+            "label": "Recognized dental specialties",
+            "href": "https://ncrdscb.ada.org/recognized-dental-specialties/"
+          },
+          {
+            "label": "CODA advanced standards",
+            "href": "https://coda.ada.org/standards/advanced-standards"
+          }
+        ]
+      },
+      {
+        "name": "Specialty board certification",
+        "officialScope": "The American Board of Orthodontics and American Board of Prosthodontics publish their own certification processes.",
+        "workplaceBoundary": "Board credentials do not substitute for state licensure or, where relevant, a clinic’s assigned authority and responsibilities.",
+        "verificationTips": "Check what a position describes as required, preferred or expected after hire.",
+        "officialLinks": [
+          {
+            "label": "American Board of Orthodontics",
+            "href": "https://www.americanboardortho.com/"
+          },
+          {
+            "label": "American Board of Prosthodontics",
+            "href": "https://www.abpros.org/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to check before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Case mix",
+        "question": "Who refers cases and who accepts them for each specialty?"
+      },
+      {
+        "label": "Case review",
+        "question": "How is time for reviewing records and coordinating with colleagues included in the schedule?"
+      },
+      {
+        "label": "Pay basis",
+        "question": "What amount is guaranteed and how is any production-based payment calculated and paid?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Which professional work holds your attention?",
+    "summary": "Use the skills examples to explore record and team responsibilities. The work setting and schooling costs call for separate checks.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Read a referral carefully",
+        "summary": "Identify the stated question, record revision and owner before treating a packet as complete.",
+        "interviewQuestions": [
+          "How are referrals screened and assigned in this practice?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Explain a missing document",
+        "summary": "Write a gap that another office can address without interpreting a patient’s condition.",
+        "interviewQuestions": [
+          "Which records should remain pending until a specialist reviews them?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Trace a review decision",
+        "summary": "Practice showing who received an attachment and which version they saw.",
+        "interviewQuestions": [
+          "Where can staff verify that the right specialist received the current record?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Time between visits",
+        "summary": "Ongoing care can involve schedules and follow-up even away from the appointment itself.",
+        "interviewQuestions": [
+          "How much time is available for documentation and follow-up?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Laboratory and team contact",
+        "summary": "The workload can depend on coordination outside the practice and the clarity of shared records.",
+        "interviewQuestions": [
+          "Who owns delays or missing information when other teams are involved?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Long training pathway",
+        "summary": "Estimate academic costs and supervised training time before a full salary.",
+        "interviewQuestions": [
+          "What forms of educational support are available and when does regular work begin?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does a full episode of orthodontic care look like in this practice, and who owns documentation between visits?",
+      "How are restorative responsibilities divided among the prosthodontist, dental laboratory and other specialists?"
+    ],
+    "crossTrackNote": "Match the specialty to the professional responsibility you want. Compare workload, schedule and debt separately.",
+    "offlinePrintHint": "Use only synthetic records for a sample. Ask about formal observation or educational pathways if you want to see clinical work."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with two pending dental referrals",
+    "summary": "Choose either track. Allow one minute to read, three minutes to write and one minute to check. Use the synthetic records below. The reference explains what referral information a practice may document.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Packet D7 includes an orthodontic referral O2 and a prosthodontic referral R5. O2 references a review attachment marked A2 in its list. The received packet has no A2. In R5, the list names revision B3, but the attached document header reads B2. Both referrals remain administratively pending."
+      },
+      {
+        "text": "The referring coordinator can send A2 and confirm the controlling revision for R5. Each assigned dentist reviews the materials for their specialty. The person writing the dispatch note may record receipt and defects, but has no authority to choose a clinical decision or correct the source document."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "American Dental Association specialty referral guidance",
+        "href": "https://www.ada.org/resources/practice/practice-management/specialty-referrals"
+      },
+      {
+        "label": "ADA documentation and patient records overview",
+        "href": "https://www.ada.org/resources/practice/practice-management/documentation-patient-records"
+      }
+    ],
+    "taskA": {
+      "title": "A. Route the orthodontic document gap",
+      "instruction": "Identify the missing attachment and who supplies it. Preserve the status of both referrals and explain who owns the orthodontic review."
+    },
+    "taskB": {
+      "title": "B. Route the prosthodontic version conflict",
+      "instruction": "Identify the reference list and header versions. State what the coordinator must confirm and who reviews the corrected packet. Preserve both pending statuses."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass by meeting every Common check and every check for your selected track.",
+    "rubricItems": [
+      "Common: Identify D7 and keep O2 and R5 pending.",
+      "Common: State both document gaps without inferring a clinical decision.",
+      "Track A: Request attachment A2 from the referring coordinator.",
+      "Track A: Keep professional review with the assigned orthodontist.",
+      "Track B: Preserve both B3 and B2 until the controlling revision is confirmed.",
+      "Track B: Route the verified packet to the assigned prosthodontist."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "D7 remains pending for both referrals. O2 lists A2, which is missing from the received records. Ask the referring coordinator to send A2 and record receipt before forwarding it to the assigned orthodontist for review. R5 lists B3 while the attachment header says B2, so its version remains unresolved. Record both gaps and leave the orthodontic assessment and any other clinical decisions to the appropriate specialists.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "In D7, R5 lists B3 but the attachment says B2. Keep both references visible and ask the referring coordinator to confirm the controlling revision. Send a verified packet to the assigned prosthodontist for review after the mismatch is resolved. O2 remains pending because it is missing A2, and R5 remains pending because its revision has not been confirmed. No source or clinical decision changes in this note."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Choose a next step that clarifies your coursework, financing or target practice setting before you commit to a specialty.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Orthodontists",
+        "href": "/en/career/jobs/orthodontists"
+      },
+      {
+        "label": "Prosthodontists",
+        "href": "/en/career/jobs/prosthodontists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "bite",
+      "question": "Can both dental specialists assess the bite?",
+      "answer": "Both can assess how teeth meet as part of their own work. Orthodontics focuses on alignment and related relationships. Prosthodontics assesses oral function and restoration or replacement needs. The referral and professional scope help guide which specialist owns each question."
+    },
+    {
+      "id": "difference",
+      "question": "Does a referral note give either specialist permission to treat?",
+      "answer": "It presents a requested question and supporting information. The responsible dentist evaluates the information and follows licensure, site and patient agreement requirements. A completed handoff only confirms the documentary step."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare two specialist offers?",
+      "answer": "Write down salary or guarantee, bonuses, production or collection terms and any associate expenses. Compare how the practice rewards clinical responsibility, mentoring and independent work, and check that your role involves real specialty judgment. In the same city and at similar levels, compare guaranteed cash, benefits, pay dates, expenses and training debt separately."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "Authorized record tools can index documents, organize appointment history and flag an inconsistent field for review. An approved drafting tool can help structure a message. The specialist must verify its source and relevance, and the practice has to protect clinical information. A software output does not establish a professional finding or consent."
+    },
+    {
+      "id": "switch",
+      "question": "Can a dentist move from one specialty to the other?",
+      "answer": "Formal advanced preparation and employment expectations differ. Prior dental training can be relevant if a program accepts it, and earlier case coordination helps prepare for interdisciplinary work. Ask the program or regulator what is recognized before estimating the extra training."
+    },
+    {
+      "id": "path",
+      "question": "How can I explore both before committing to residency?",
+      "answer": "Read the specialty education standards and ask an authorized training program about observation, mentorship and what faculty expect graduates to do. A paper referral review helps you compare how the two services coordinate, while supervised education shows the clinical work."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "career",
+      "title": "Occupation and wage evidence",
+      "links": [
+        {
+          "label": "O*NET orthodontists",
+          "href": "https://www.onetonline.org/link/summary/29-1023.00#Tasks"
+        },
+        {
+          "label": "O*NET prosthodontists",
+          "href": "https://www.onetonline.org/link/summary/29-1024.00#Tasks"
+        },
+        {
+          "label": "Orthodontist May 2025 wage row",
+          "href": "https://www.onetonline.org/link/localwages/29-1023.00"
+        },
+        {
+          "label": "Prosthodontist May 2025 wage row",
+          "href": "https://www.onetonline.org/link/localwages/29-1024.00"
+        },
+        {
+          "label": "BLS dentists",
+          "href": "https://www.bls.gov/ooh/healthcare/dentists.htm"
+        },
+        {
+          "label": "BLS May 2025 tables",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "label": "BLS wage methodology",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "title": "Licensing and dental specialty education",
+      "links": [
+        {
+          "label": "New York dental licensure",
+          "href": "https://www.op.nysed.gov/professions/dentists/license-requirements"
+        },
+        {
+          "label": "California licensure based on approved residency",
+          "href": "https://www.dbc.ca.gov/applicants/licensure_by_residency.shtml"
+        },
+        {
+          "label": "Texas dental license packet",
+          "href": "https://tsbde.texas.gov/78i8ljhbj/DDS-Licensure_2026.pdf#page=4"
+        },
+        {
+          "label": "CODA advanced standards",
+          "href": "https://coda.ada.org/standards/advanced-standards"
+        },
+        {
+          "label": "Recognized dental specialties",
+          "href": "https://ncrdscb.ada.org/recognized-dental-specialties/"
+        },
+        {
+          "label": "American Board of Orthodontics",
+          "href": "https://www.americanboardortho.com/"
+        },
+        {
+          "label": "American Board of Prosthodontics",
+          "href": "https://www.abpros.org/"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Public specialty and practice documentation",
+      "links": [
+        {
+          "label": "American Association of Orthodontists",
+          "href": "https://aaoinfo.org/"
+        },
+        {
+          "label": "ACP scope statement",
+          "href": "https://www.prosthodontics.org/about-acp/position-statement-scope-of-practice/"
+        },
+        {
+          "label": "American Dental Association referral guidance",
+          "href": "https://www.ada.org/resources/practice/practice-management/specialty-referrals"
+        },
+        {
+          "label": "American Dental Association documentation",
+          "href": "https://www.ada.org/resources/practice/practice-management/documentation-patient-records"
+        }
+      ]
+    }
+  ]
+}

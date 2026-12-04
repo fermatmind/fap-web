@@ -1,0 +1,583 @@
+{
+  "pairId": "electrical-and-electronics-repairers-powerhouse-substation-and-relay-vs-power-plant-operators",
+  "locale": "en",
+  "title": "Substation Relay Repairers vs. Power Plant Operators: Which Power System Work Fits You?",
+  "description": "Compare protective equipment repair with generation operations through work records, training, pay and a safe paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A substation alarm points toward a protective device; a plant control room sees a changing generation reading. One worker investigates assigned electrical equipment and documents the result, while the other follows plant procedures, monitors the unit and hands its status to the next shift. Both work around electric power, but their deliverables differ: a repair record versus an operating record. A title alone does not grant authority to test, switch or return equipment to service.",
+    "roleA": {
+      "badgeTitle": "Powerhouse and Substation Electrical Repairer",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Relay technician, substation technician",
+      "keywords": "Protective relay, setting sheet, test record, substation"
+    },
+    "roleB": {
+      "badgeTitle": "Power Plant Operator",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Control operator, auxiliary operator",
+      "keywords": "Generator, turbine, plant indicators, shift log"
+    },
+    "interviewBoundaryTitle": "Find the actual assignment",
+    "interviewBoundaryQuestions": [
+      "Which relay or substation equipment would I learn, and who reviews test records and authorizes restoration?",
+      "Which generating equipment and shift duties would I cover, and how does a trainee progress to independent assignments?"
+    ],
+    "riasecBoundaryNote": "These labels rank FermatMind’s six-axis occupation vectors. The separate interest codes are RCI for repairers and RC for operators. Interests suggest activities to explore, not competence, permission or hiring outcomes."
+  },
+  "topology": {
+    "title": "One equipment concern, two different records",
+    "summary": "A fictional relay concern shows the handoff between an equipment team and the operating shift. The employer’s procedures govern actual work.",
+    "ariaLabel": "Equipment repair and plant operations handoff",
+    "leftZoneTitle": "Equipment repair",
+    "leftSteps": [
+      {
+        "title": "Identify the device",
+        "detail": "The repairer links a work order to the correct relay, drawing and assigned location. A similar device name alone is not enough to establish identity."
+      },
+      {
+        "title": "Document assigned work",
+        "detail": "Qualified personnel use controlled information and employer procedures, then record the evidence and open items. A missing test result remains missing."
+      },
+      {
+        "title": "Send for review",
+        "detail": "The designated equipment reviewer receives the record, limitations and outstanding questions; the repairer does not independently promise restoration."
+      }
+    ],
+    "centerZoneTitle": "Coordinated handoff",
+    "upperBridge": {
+      "title": "Equipment evidence",
+      "line1": "Device identity and recorded result",
+      "line2": "Review and authorization remain distinct"
+    },
+    "lowerBridge": {
+      "title": "Operating status",
+      "line1": "Plant indication and shift record",
+      "line2": "The shift needs a confirmed operating decision"
+    },
+    "rightZoneTitle": "Plant operations",
+    "rightSteps": [
+      {
+        "title": "Observe and record",
+        "detail": "The operator records the source, time and plant status of the indication under site procedures; an alarm is not itself a diagnosis."
+      },
+      {
+        "title": "Coordinate the work",
+        "detail": "The operating crew communicates plant conditions and restrictions to the designated equipment team through the site’s established process."
+      },
+      {
+        "title": "Handoff the decision",
+        "detail": "The authorized role decides the next operating step using the site procedure and reviewed information. The next shift receives the status and open items."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare equipment repair with generation operations",
+    "summary": "Four rows are visible; expand for working conditions, entry, authority and movement between roles.",
+    "roleAColumn": "Powerhouse and substation repairer",
+    "roleBColumn": "Power plant operator",
+    "expandButtonLabel": "Show 4 more rows: conditions, entry, authority and transfer",
+    "collapseButtonLabel": "Hide 4 rows: conditions, entry, authority and transfer",
+    "rows": [
+      {
+        "id": "object",
+        "dimension": "Work object",
+        "roleA": "A protective relay, control circuit or other electrical equipment at a powerhouse or substation is an assigned repair object. The repairer relates a component to a controlled drawing and setting information, rather than treating the whole plant as the repair.",
+        "roleB": "Generating machinery and auxiliary equipment are the operating object. A plant operator follows indicators and procedures for the assigned unit; the actual fuel, equipment and degree of control depend on the facility.",
+        "defaultVisible": true
+      },
+      {
+        "id": "output",
+        "dimension": "Deliverable",
+        "roleA": "A work record identifies equipment, assigned work, results and unresolved issues for review. A result belongs to the specific device and work performed, not to every relay at a station.",
+        "roleB": "A shift record connects readings or events to a point and time, including outstanding restrictions. It helps the incoming crew understand plant status without replacing the site’s operating instructions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Controlled drawings, relay setting sheets, electrical instruments and equipment records support the authorized assignment. An instrument reading has meaning only with the correct device, procedure and context.",
+        "roleB": "Control-room displays, gauges, operating procedures, shift logs and equipment-round records support the assigned operating work. A display or log entry must be checked against its source and time.",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "Employer and cycle",
+        "roleA": "A utility or generating organization can assign maintenance on equipment that must be coordinated with service and outage schedules. College Station’s relay technician posting is one municipal utility example, not proof of a national schedule.",
+        "roleB": "Generating employers arrange coverage around their plant and operating needs. Burbank’s posting describes a turbo-electric plant assignment; a hydroelectric or another facility can have different machinery and staffing.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Environment and trade-offs",
+        "roleA": "The work can involve substations, equipment rooms, outdoor conditions, detailed records and coordination around outages. Ask about travel, callouts, lifting, weather exposure and the employer’s paid qualification time; do not assume a desk schedule.",
+        "roleB": "A plant role can involve shift coverage, equipment rounds, monitoring and careful turnover. Nights or rotating hours can affect sleep and family plans; ask for the actual roster, overtime policy and physical demands before comparing offers.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and training",
+        "roleA": "Electrical theory, diagrams and instrument literacy are useful preparation, but the utility defines the qualifications and supervised work for its equipment. The Texas sample has specific employer requirements; an online exercise is not practical qualification.",
+        "roleB": "The California plant example requires specified high-pressure boiler experience or completion of its trainee program. Other employers set their own criteria. Ask about paid training, qualification milestones and whether the role includes both rounds and control-room duties.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Review and release",
+        "roleA": "The repairer records the work and hands off results. An employer-designated reviewer and authorized operating personnel apply their own procedures; a completed form alone does not grant permission to energize equipment.",
+        "roleB": "The operating shift records status and coordinates plant operations within assigned authority. A shift log, alarm or public data table does not independently authorize switching, maintenance, startup or return to service.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Moving between roles",
+        "roleA": "Electrical diagrams, equipment names and precise documentation can help an applicant communicate with an operations team. They do not replace facility-specific operating qualification or experience.",
+        "roleB": "Plant process knowledge and a disciplined shift handoff can help an applicant understand equipment context. Repairing protection devices still requires the employer’s equipment-specific training and authorization.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A fictional protection concern crosses a shift",
+    "summary": "A relay record and a plant indication must be connected carefully without inventing a diagnosis.",
+    "triggerLabel": "At handoff: ",
+    "triggerBody": "In this fictional generating facility, an operating shift records an unusual indication and identifies the associated protective relay as R-19. The repair team receives that same equipment record with no functional result. The site shift supervisor is the designated operating approver and an employer-qualified repair technician is the designated executor for any work assigned under site procedure. The cause and restoration decision remain unknown.",
+    "triggerCaveat": "The scenario is illustrative; it does not describe the EIA plant in the exercise or authorize physical work.",
+    "rows": [
+      {
+        "stage": "Record the equipment question",
+        "roleLabel": "Electrical repairer",
+        "tone": "roleA",
+        "verifiedFacts": "The fictional plant and repair team refer to the same relay R-19; its functional result is missing.",
+        "openGaps": "The record does not establish device condition, cause or completed work.",
+        "actionAndApproval": "Send the device identity and missing result to the designated equipment lead for review; follow actual employer procedures for any assigned work."
+      },
+      {
+        "stage": "Preserve operating context",
+        "roleLabel": "Plant operator",
+        "tone": "roleB",
+        "verifiedFacts": "The shift recorded an unusual indication associated with fictional relay R-19.",
+        "openGaps": "Its source, cause and implications have not been confirmed.",
+        "actionAndApproval": "Record the point, time and known status; communicate the open item to the shift lead without claiming a diagnosis or changing equipment."
+      },
+      {
+        "stage": "Resolve the handoff",
+        "roleLabel": "Designated leads",
+        "tone": "roleB",
+        "verifiedFacts": "The two records describe different parts of the same simulated question.",
+        "openGaps": "The equipment review, operating decision and authorized executor remain unrecorded.",
+        "actionAndApproval": "The equipment reviewer checks the result against the previously approved acceptance criteria and resolves or documents any exception. The shift supervisor approves the operating decision under site procedures and assigns a qualified, authorized executor; if any element is missing, the item stays open."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What a complete handoff contains",
+    "recoveryAcceptanceCriteria": "A qualified equipment reviewer confirms that the result meets the previously approved acceptance criteria or that any exception has been resolved under site procedure. The shift supervisor then records the operating decision and assigns a qualified, authorized executor. The incoming shift receives the reviewed result, plant status and remaining restrictions. A missing review, decision or executor keeps the item open.",
+    "defenseLayerNote": "This paper example does not authorize testing, switching or operation."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and the scope of credentials",
+    "summary": "Compare employee wage estimates and actual offers using the same period and location; identify the specific work before applying a licensing rule.",
+    "salaryHeading": "May 2025 national employee wages",
+    "salaryBody": "These are two precise occupational categories in the same national May 2025 OEWS employee dataset, in annual dollars. For powerhouse, substation and relay repairers (49-2095), the 10th, 25th, median, 75th and 90th percentiles were $65,730, $81,860, $103,020, $118,870 and $129,920. For power plant operators (51-8013), they were $61,790, $79,690, $102,040, $119,080 and $131,940. The repairer median is $980 higher, a descriptive difference between distributions, not an individual premium. OEWS straight-time gross wages exclude overtime premiums, shift differentials, employer benefit costs and self-employed workers.\n\nA Texas College Station relay technician posting listed a hiring range of $33.32–$47.67 per hour and closed March 2, 2026. A California Burbank plant operator posting listed $47.05–$63.05 per hour and closed November 13, 2026. These public samples differ in location, employer and qualifications; they are neither matched offers nor current vacancies. Base hourly pay can be supplemented by employer-specific shift or overtime terms, while paid training, benefits and callout provisions vary. Neither quoted range guarantees a worker’s annual earnings.\n\nFor offers at similar responsibility in the same labor market, compare guaranteed paid hours and base cash over the same 12 months. List shift, overtime and callout pay separately using written rules, rather than assuming extra shifts. Compare health and retirement benefits, required tools, travel, training costs and schedules. For a longer training route, map actual or guaranteed cash month by month, including unpaid months once, and subtract identifiable tuition, fees and commuting costs. Do not assume a future raise or continued employment.",
+    "certs": [
+      {
+        "name": "California electrician certification",
+        "officialScope": "California DIR states that certification is required for electricians working for a C-10 electrical contractor; its general electrician route lists 8,000 hours of experience and an examination, and separately describes registered apprentices in approved programs.",
+        "workplaceBoundary": "This construction-contractor rule does not establish that every utility relay repairer or power plant operator needs this certification. The assigned employer and work matter.",
+        "verificationTips": "Check the contractor classification, work and any applicable exception with DIR before selecting a training path.",
+        "officialLinks": [
+          {
+            "label": "California DIR Electrician Certification Program",
+            "href": "https://www.dir.ca.gov/dlse/ecu/ElectricalTrade.html"
+          }
+        ]
+      },
+      {
+        "name": "Washington electrician certificate",
+        "officialScope": "Washington L&I states that workers in the electrical construction trade need an L&I electrician certificate; it also describes trainee and examination routes.",
+        "workplaceBoundary": "Electrical construction is a defined scope; this does not establish a universal credential for every utility repair or plant operating assignment.",
+        "verificationTips": "Confirm the specific task, employer and applicable category with L&I.",
+        "officialLinks": [
+          {
+            "label": "Washington L&I electrician certification",
+            "href": "https://www.lni.wa.gov/licensing-permits/electrical/electrical-licensing-exams-education/electrician"
+          }
+        ]
+      },
+      {
+        "name": "Nuclear reactor operator license",
+        "officialScope": "NRC licenses operators for specified commercial nuclear reactor duties and describes facility-specific training and examination.",
+        "workplaceBoundary": "Nuclear power reactor operators are a separate occupation, SOC 51-8011. An NRC reactor license is not a universal requirement for power plant operators in SOC 51-8013.",
+        "verificationTips": "Check the facility and assigned reactor duties with the employer and NRC; do not infer the requirement from the phrase plant operator.",
+        "officialLinks": [
+          {
+            "label": "NRC operator licensing",
+            "href": "https://www.nrc.gov/licensing-applications/licensing-process-for-operators"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the offer and responsibility",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Equipment",
+        "question": "Which devices and locations are assigned, who reviews test records, and how are callouts and training paid?"
+      },
+      {
+        "label": "Plant",
+        "question": "Which unit, schedule and trainee milestones apply, and who approves operating changes?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Explore the work and the conditions",
+    "summary": "These independent checklists help you plan questions; they do not score skill or qualify you for electrical work.",
+    "skillsHeading": "Skills to investigate",
+    "skillsOptions": [
+      {
+        "id": "drawings",
+        "track": "roleA",
+        "label": "Read an equipment record",
+        "summary": "Identify a device, its source document and missing result without claiming a diagnosis.",
+        "interviewQuestions": [
+          "How are drawings and relay settings controlled and reviewed?"
+        ]
+      },
+      {
+        "id": "shift",
+        "track": "roleB",
+        "label": "Trace a shift entry",
+        "summary": "Connect a fictional indication to a point, time and open question; do not invent plant status.",
+        "interviewQuestions": [
+          "How are unresolved indications handed to the next shift?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleA",
+        "label": "Separate review from release",
+        "summary": "Write who receives an equipment question and what remains unknown.",
+        "interviewQuestions": [
+          "Who reviews results and who authorizes return to service?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "field",
+        "track": "roleA",
+        "label": "Locations and callouts",
+        "summary": "Ask about outdoor work, travel between stations, lifting and paid callout arrangements.",
+        "interviewQuestions": [
+          "What are the scheduled and on-call expectations?"
+        ]
+      },
+      {
+        "id": "roster",
+        "track": "roleB",
+        "label": "Plant roster",
+        "summary": "Ask for actual shift rotation, nights, overtime and the mix of rounds and monitoring.",
+        "interviewQuestions": [
+          "How far in advance is the shift roster published?"
+        ]
+      },
+      {
+        "id": "training",
+        "track": "roleB",
+        "label": "Paid qualification",
+        "summary": "Compare supervision, paid training time and qualification milestones across specific employers.",
+        "interviewQuestions": [
+          "What happens if a trainee needs more time to qualify?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which tasks are assigned to this role and who approves the operating or equipment decision?"
+    ],
+    "crossTrackNote": "Both roles need careful records, but an equipment result and a shift operating decision have different purposes.",
+    "offlinePrintHint": "Bring a paper handoff and two questions to an employer conversation."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Choose the question you want to investigate.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore interests in practical work and structured investigation.",
+        "purposeHint": "Use it when your direction is still open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work style, schedules and conditions.",
+        "purposeHint": "Use it when working conditions are your next question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare two careers",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another occupation",
+        "description": "Compare another power or electrical occupation.",
+        "purposeHint": "Use it when another occupation is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare questions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Record your employer questions",
+        "description": "Record questions about training, shifts and authorization.",
+        "purposeHint": "Use it to prepare an employer conversation.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Powerhouse, substation and relay repairers",
+        "href": "/en/career/jobs/electrical-and-electronics-repairers-powerhouse-substation-and-relay"
+      },
+      {
+        "label": "Power plant operators",
+        "href": "/en/career/jobs/power-plant-operators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare two offers beyond the quoted rate?",
+      "answer": "Start with the pay mechanism. A utility classification can state an hourly range, while a plant job can use an hourly or negotiated schedule; actual shift, callout and overtime provisions must be read in the offer. Check whether equipment scope, operating qualification or supervision enters the employer’s grade and progression rules instead of assuming one credential guarantees a higher ceiling. Ask whether an entry role develops core relay records or plant operating skills rather than limiting you indefinitely to clerical copying. For same-area, similar-level offers, compare guaranteed cash and paid hours over the same period; list benefits, tools, travel, training costs and uncertain overtime separately."
+    },
+    {
+      "id": "same",
+      "question": "Are these the same job with different titles?",
+      "answer": "No. Repairers work on assigned electrical equipment and produce equipment records; operators monitor and operate generating machinery within plant procedures and hand off unit status. Some employers combine duties, so read the actual assignment rather than relying on a title."
+    },
+    {
+      "id": "license",
+      "question": "Does every power plant operator need an NRC license?",
+      "answer": "No. NRC reactor licensing applies to specified commercial nuclear reactor operator duties and facilities. Nuclear reactor operators are separately classified from power plant operators in SOC 51-8013. State electrical construction credentials also have their own scopes and cannot automatically be applied to all utility employees."
+    },
+    {
+      "id": "entry",
+      "question": "Can I enter without a four-year degree?",
+      "answer": "A degree is not a universal rule established by these occupation titles. Employers set education, experience and training requirements. The Burbank sample specifies high-pressure boiler experience or completion of its trainee program; ask another employer about its own paid entry route and progression."
+    },
+    {
+      "id": "transfer",
+      "question": "Can an operator move into relay repair?",
+      "answer": "Plant equipment knowledge and careful documentation may help, but they do not authorize relay testing or replace electrical training. Ask the receiving employer about supervised experience, drawings, instrument skills and its qualification process."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "If employer rules allow it, a document tool can organize a draft handoff or flag missing fields for a person to review. A worker must check the actual device, reading, time and source, and the designated authority decides what happens next. A generated summary is not a test result, switching authorization or plant operating decision."
+    },
+    {
+      "id": "try",
+      "question": "How can I try the work safely?",
+      "answer": "Use the public EIA table and the fictional relay note in the paper exercise. Compare a source-based plant handoff with an equipment-record question. Do not visit, test, energize or operate equipment as part of this exercise."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build a paper power-systems portfolio",
+    "summary": "Choose either track. Inputs below are public and require no login. Use fictional records and paper analysis only; no field access, testing, switching or operation is required.",
+    "tracks": [
+      {
+        "id": "repair",
+        "title": "Protective equipment track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the public O*NET repairer profile. Make a one-page map of three assigned equipment tasks, two possible work locations and one question about who reviews results. Cite the profile; do not perform the tasks."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read Reclamation FIST 4-1B section 26.1. Write a source card explaining a protective relay’s purpose and distinguishing relay output from its protection circuit. Include the page and two limits of your interpretation; do not follow test procedures."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the public College Station relay technician posting to make a qualification map: list three stated duties, one stated requirement and two questions about supervised training. Label the posting as a closed employer example, not an offer."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a fictional equipment handoff with a device ID, source document, unknown result, designated reviewer and explicit open status. Review it against the source card and mark any unsupported conclusion; do not prescribe a field action."
+          }
+        ]
+      },
+      {
+        "id": "operator",
+        "title": "Generation operations track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET’s power plant operator profile. Map three documented activities to a fictional shift record and write two questions about the assigned plant. Cite the source; do not operate equipment."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read EIA’s public 2024 California Tables 2A and 2B. Create a comparison card for High Desert with capacity, annual generation, units and rankings, plus two things historical tables cannot establish about a current shift."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the public Burbank plant operator posting. Write a qualification map with the plant type, stated experience or trainee route and two shift or training questions. Mark the posting closed and avoid treating its pay as your offer."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a fictional shift turnover with a point, time, known indication, unknown cause and designated shift lead. Check that it makes no operating decision and records one open item for the incoming crew."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupation profiles and employer examples",
+      "links": [
+        {
+          "label": "O*NET relay and substation repairers",
+          "href": "https://www.onetonline.org/link/summary/49-2095.00"
+        },
+        {
+          "label": "O*NET power plant operators",
+          "href": "https://www.onetonline.org/link/summary/51-8013.00"
+        },
+        {
+          "label": "College Station relay technician posting, closed 2026",
+          "href": "https://www.governmentjobs.com/careers/cstx/jobs/newprint/4913541"
+        },
+        {
+          "label": "Burbank power plant operator posting, closed 2026",
+          "href": "https://www.governmentjobs.com/careers/burbankca/jobs/newprint/5525036"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 employee wages and methods",
+      "links": [
+        {
+          "label": "Relay repairer wage distribution",
+          "href": "https://www.onetonline.org/link/localwages/49-2095.00"
+        },
+        {
+          "label": "Plant operator wage distribution",
+          "href": "https://www.onetonline.org/link/localwages/51-8013.00"
+        },
+        {
+          "label": "BLS OEWS wage definition, page 4",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Public historical tables and protection reference",
+      "links": [
+        {
+          "label": "EIA California 2024 state tables workbook, sheets 2A and 2B",
+          "href": "https://www.eia.gov/electricity/state/xls/SEP%20Tables%20for%20CA.xlsx"
+        },
+        {
+          "label": "U.S. Bureau of Reclamation FIST 4-1B, section 26.1, PDF page 99",
+          "href": "https://www.usbr.gov/power/data/fist/FIST_4-1B_%2801-2026%29.pdf#page=99"
+        }
+      ]
+    },
+    {
+      "id": "credential",
+      "title": "Official licensing scope",
+      "links": [
+        {
+          "label": "California electrician certification",
+          "href": "https://www.dir.ca.gov/dlse/ecu/ElectricalTrade.html"
+        },
+        {
+          "label": "Washington electrician certification",
+          "href": "https://www.lni.wa.gov/licensing-permits/electrical/electrical-licensing-exams-education/electrician"
+        },
+        {
+          "label": "NRC operator licensing",
+          "href": "https://www.nrc.gov/licensing-applications/licensing-process-for-operators"
+        }
+      ]
+    }
+  ],
+  "desktopExercise": {
+    "sectionTitle": "One power plant in two federal tables",
+    "summary": "Choose one paper-only track; the records do not authorize work.",
+    "publicLinksHeading": "Public materials: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "EIA California 2024 state tables workbook, sheets 2A and 2B",
+        "href": "https://www.eia.gov/electricity/state/xls/SEP%20Tables%20for%20CA.xlsx",
+        "note": "Read High Desert in Table 2A row 13 and Table 2B row 5."
+      },
+      {
+        "label": "U.S. Bureau of Reclamation FIST 4-1B, section 26.1, PDF page 99",
+        "href": "https://www.usbr.gov/power/data/fist/FIST_4-1B_%2801-2026%29.pdf#page=99",
+        "note": "Read the general protective-relay description, not test procedures."
+      }
+    ],
+    "factSummaryHeading": "Record card: ",
+    "factSummarySegments": [
+      {
+        "text": "EIA’s 2024 California Table 2A ranks High Desert Power Plant tenth by net summer capacity at 876 MW; Table 2B ranks it second by annual generation at 4,596,087 MWh. Each identifies natural gas as its primary energy source. MW of capacity and MWh of annual generation are different quantities. These historical tables do not establish current output or the condition of any specific equipment."
+      },
+      {
+        "text": "Separately, fictional equipment note R-19 names a protective relay but does not provide a functional result. Reclamation describes relays as protecting power-generation and delivery equipment during abnormal conditions and distinguishes relay functional output from the protection circuit. The employer assigns an equipment lead for R-19 and a plant shift lead for the EIA source question; neither lead has made a field decision in this simulation."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Equipment-record handoff",
+      "instruction": "Explain the relay’s protective purpose and distinguish its functional output from the protection circuit. Identify R-19’s missing result and why EIA tables cannot establish relay condition. Route the gap to the equipment lead."
+    },
+    "taskB": {
+      "title": "Track B: Plant-information handoff",
+      "instruction": "Explain both EIA table rows, units and rankings. Tell the plant shift lead what 2024 data cannot establish about a current shift; do not connect the fictional relay to this plant."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Pass both common checks and both checks for the selected track.",
+    "rubricItems": [
+      "Common: Separate the public historical plant rows from fictional R-19 and do not claim the relay belongs to that plant.",
+      "Common: Route the open item to the assigned lead without authorizing physical work or operations.",
+      "Track A: Explain relay protective purpose and distinguish functional output from the protection circuit.",
+      "Track A: Identify the missing relay result and avoid inferring condition from EIA data.",
+      "Track B: Correctly report 876 MW capacity and 4,596,087 MWh annual generation, including their different table rankings.",
+      "Track B: Explain that 2024 annual data cannot establish current shift output or equipment condition."
+    ],
+    "sampleAnswerALabel": "Equipment handoff: ",
+    "sampleAnswerA": "Reclamation describes a protective relay as detecting abnormal conditions to protect generation and delivery equipment. Its functional output is the relay’s response; the protection circuit is the wider circuit in which that output operates. R-19 has no functional result, so I would send that gap to the equipment lead. EIA’s historical plant tables cannot establish this relay’s condition or show that it belongs to the named plant. This paper note authorizes no testing, switching or operation.",
+    "sampleAnswerBLabel": "Plant handoff: ",
+    "sampleAnswerB": "EIA’s 2024 California tables list High Desert tenth in net summer capacity at 876 MW and second in annual generation at 4,596,087 MWh. Capacity and annual energy use different units and describe different quantities. I would tell the plant shift lead that these historical numbers do not establish current shift output or equipment condition. R-19 is a separate fictional note, not evidence about this plant. This handoff authorizes no operational or physical work."
+  }
+}

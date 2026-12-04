@@ -1,0 +1,536 @@
+{
+  "pairId": "aircraft-service-attendants-vs-transportation-inspectors",
+  "locale": "en",
+  "title": "Aircraft Service Attendants vs. Transportation Inspectors: Would you hand off an assignment or write the inspection decision record?",
+  "description": "Compare aircraft service attendant and transportation inspector roles, federal and state scopes, employee wages, and a five-minute desk exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "One shift leaves a baggage or cargo service handoff awaiting receipt. Across town, a transportation agency has an inspection report file that still lacks its authorized certificate decision. An aircraft service attendant works as part of a ground-service team and takes responsibility for the assigned aircraft support and its handoff. A transportation inspector checks evidence and documents findings within a specific transportation program. Depending on the appointment, a designated inspector or another agency official decides the certificate status. Choose the airport service role for hands-on support within a shift. Choose inspection if you want to examine evidence and defend an agency finding within a defined mode.",
+    "roleA": {
+      "badgeTitle": "Aircraft Service Attendants",
+      "riasecLabel": "Holland RCE",
+      "aliases": [
+        "Aircraft Refueler",
+        "Fueler"
+      ],
+      "keywords": [
+        "assignment handoff",
+        "status record",
+        "service employer"
+      ]
+    },
+    "roleB": {
+      "badgeTitle": "Transportation Inspectors",
+      "riasecLabel": "Holland CRI",
+      "aliases": [
+        "Inspector",
+        "Marine Surveyor"
+      ],
+      "keywords": [
+        "jurisdiction",
+        "case evidence",
+        "inspection decision"
+      ]
+    },
+    "interviewBoundaryTitle": "Ask who owns the work",
+    "interviewBoundaryQuestions": [
+      "Who reviews an open status when two shifts read the same record differently?",
+      "Which evidence am I authorized to record and which decisions require someone else’s approval?",
+      "What work location, schedule and time for documentation are part of the job?"
+    ],
+    "riasecBoundaryNote": "Holland codes summarize interest patterns. Use them to choose activities to explore. Formal qualifications and job performance depend on other evidence."
+  },
+  "topology": {
+    "title": "Two kinds of accountable handoff",
+    "summary": "Service status and regulatory disposition have different evidence and approval rules. A reader should be able to see which applies from the title and assignment record.",
+    "ariaLabel": "Two kinds of accountable handoff",
+    "leftZoneTitle": "Aircraft Service Attendants",
+    "leftSteps": [
+      {
+        "title": "Review the assigned record",
+        "detail": "Identify the employee, work reference and assigned scope from the employer register. Locate the current status and the evidence behind it."
+      },
+      {
+        "title": "Record a pending point",
+        "detail": "State what acknowledgment is missing and who can check it. Record the source time. Avoid closing a record based on an expectation or verbal summary."
+      },
+      {
+        "title": "Give the receiver a usable note",
+        "detail": "Share the service status, open items and the next scheduled review. Keep the closed and pending lines identifiable for the person who inherits the file."
+      }
+    ],
+    "centerZoneTitle": "A status that shows its source",
+    "upperBridge": {
+      "title": "Service employer ownership",
+      "line1": "Work completion records follow the employer’s scope and approval.",
+      "line2": "Any other legal decision needs its own identified owner and documentation."
+    },
+    "lowerBridge": {
+      "title": "Inspection program ownership",
+      "line1": "A jurisdiction’s file indicates which unit and role are assigned.",
+      "line2": "The signed finding or disposition belongs in that agency’s record."
+    },
+    "rightZoneTitle": "Transportation Inspectors",
+    "rightSteps": [
+      {
+        "title": "Identify the mandate",
+        "detail": "State which program and assignment give the reviewer authority. Locate the source that establishes the program’s scope."
+      },
+      {
+        "title": "Build a discrepancy inventory",
+        "detail": "Match the documents to their expected slots. Retain duplicates or drafts as provenance while distinguishing them from signed evidence."
+      },
+      {
+        "title": "Record a disposition or route it",
+        "detail": "Write the issue, its supporting record and the next authorized step. A final signature belongs only to an assigned and authorized official."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "Compare outputs, authority, desk tools, working costs and entry. Open Work setting and Scope changes for employer examples and what changes between programs.",
+    "roleAColumn": "Aircraft Service Attendants",
+    "roleBColumn": "Transportation Inspectors",
+    "expandButtonLabel": "Show Work setting and Scope changes",
+    "collapseButtonLabel": "Hide Work setting and Scope changes",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Primary output",
+        "roleA": "Assigned airline or ground-handler service, which can include baggage, cargo or cabin support. The shift records the service status and the handoff recipient. An agency inspection report cannot stand in for the employer’s acknowledgment.",
+        "roleB": "A report of conditions or compliance evidence under an authorized program. In New York’s Motor Vehicle Inspector classification, the inspection report and an issue-or-withhold certificate decision have specific assigned authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Authority",
+        "roleA": "The employer or service provider assigns responsibilities. Document a pending status for the designated supervisor. The job title does not itself convey authority over a government inspection decision.",
+        "roleB": "The governing program and appointment determine the authorization. New York’s Motor Vehicle Inspector classification expressly includes certain reports and certificate decisions within its program.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Administrative tools",
+        "roleA": "Use the employer’s authorized work system, assignment register and handoff record. An open record should show when the owner was last confirmed.",
+        "roleB": "Use the relevant program policy, case system, report templates and evidence index. A reader should see where the reference ends and an approved agency decision begins.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Recurring burden",
+        "roleA": "Shift work, time pressure and an outdoor setting may be real factors. Ask when records get reviewed and how long an appropriate owner is available when a handoff has a problem.",
+        "roleB": "Travel and writing can land in the same week, depending on program. New York’s official classification describes substantial travel within an assigned area. A document may return from review if its authority is unclear.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Training and entry",
+        "roleA": "BLS lists high school completion or equivalent and short-term on-the-job training for 53-6032. If changing from service or warehouse work, show a synthetic pending-assignment handoff with a dated source and supervisor.",
+        "roleB": "BLS lists high school completion or equivalent and moderate-term on-the-job training for the detailed 53-6051 category. O*NET lists Job Zone Four for its profile. Check the actual vacancy for specialist experience, and bring a synthetic evidence and jurisdiction memo.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Work setting",
+        "roleA": "Swissport’s Houston station illustrates a contracted ground-services setting. O*NET records outdoor work context for Aircraft Service Attendants. Verify the employer’s role description, shift and assignments for any actual opening.",
+        "roleB": "Some postings involve on-site review and office reporting. The New York State Department of Transportation’s Motor Vehicle Inspector role is a specific state government example within this broader occupation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Scope changes",
+        "roleA": "A transfer to another service provider can change assignments, review owners and paid terms. Ask which earlier training and documentation the provider will recognize.",
+        "roleB": "A move from one mode or program to another can change statutory authority, required experience and report signoff. A state highway example leaves aviation or marine authority to their own programs.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A baggage handoff and a state carrier certificate have different records",
+    "summary": "A ground-service cover sheet incorrectly marks a baggage handoff as received. A training version of a New York passenger-vehicle inspection file treats a duplicated discrepancy note as sufficient for a certificate decision.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "Monday at 9 a.m., Kelly Park links the activity sheets. Carmen Liu reviews the employer baggage service handoff Tuesday at 9 a.m. Blake Hill reviews the New York carrier inventory Tuesday at 11 a.m. The records establish administrative review assignments only.",
+    "triggerCaveat": "The documents are generated in a training office. They contain no transport equipment details, real operations or evidence from which to make a technical decision.",
+    "rows": [
+      {
+        "stage": "Locate the baggage handoff receipt",
+        "roleLabel": "Service attendant",
+        "tone": "roleA",
+        "verifiedFacts": "S99 has the service ID, assigned ground-team owner and dated handoff.",
+        "openGaps": "No employer receiving acknowledgment appears.",
+        "actionAndApproval": "Ask Carmen to confirm the receiving record. Keep baggage handoff status pending."
+      },
+      {
+        "stage": "Read the New York carrier inventory",
+        "roleLabel": "Transportation inspector",
+        "tone": "roleB",
+        "verifiedFacts": "V99 names the New York passenger-vehicle program. The same discrepancy note appears in two slots.",
+        "openGaps": "The signed certificate decision is missing. The vehicle condition and certificate outcome remain unknown.",
+        "actionAndApproval": "Send the incomplete administrative inventory to Blake. Retain the open agency outcome."
+      },
+      {
+        "stage": "Retain two decisions",
+        "roleLabel": "Assigned reviewers",
+        "tone": "roleA",
+        "verifiedFacts": "The assigned reviewers can verify separate records. The baggage handoff and carrier certificate have different acceptance authority.",
+        "openGaps": "No signed substantive authorization appears in the exercise.",
+        "actionAndApproval": "Retain the original inventories and capture each reviewer’s decision separately."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What the next reader should find",
+    "recoveryAcceptanceCriteria": "Both expected lists reconcile. A person can tell which document went missing, which reviewer owns the next decision and what the status does and does not represent.",
+    "defenseLayerNote": "Keep a copy of the original source index before updating. Where an approval has its own required evidence, give it its own row and record history."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "The occupation figures overlap at the low end of the inspector scale. Transportation inspection spans multiple modes, so check the local job’s grade or pay band.",
+    "salaryHeading": "What the U.S. wage figures measure",
+    "salaryBody": "The Transportation Inspectors 25th percentile of $58,780 is above the Aircraft Service Attendants 90th percentile of $57,610. May 2025 U.S. Bureau of Labor Statistics OEWS annual 10th, 25th, 50th, 75th and 90th percentiles were $33,830, $35,740, $40,450, $46,830, $57,610 for Aircraft Service Attendants (SOC 53-6032), and $40,330, $58,780, $92,100, $108,890, $138,670 for Transportation Inspectors (SOC 53-6051). Both are exact wage categories for the matched occupations. The figures represent straight-time gross employee pay and exclude shift differentials, overtime premiums and employer-paid benefits. The Transportation Inspectors 10th percentile of $40,330 is close to the Aircraft Service Attendants median of $40,450. The inspector classification spans modes, so the wages do not establish an aviation-inspector-specific rate.\n\nRead an attendant offer for the base hourly or salary rate, guaranteed hours, training time and any added shift terms. Review the inspector offer for grade, step progression, appointment length, travel reimbursement and paid report-writing time. Compare the same twelve-month period. Add a variable premium, expense or benefit value separately. Make sure a higher rate covers any longer commute or unpaid transition your calendar shows.\n\nEstimate earnings and out-of-pocket expenses for both paths over five calendar years. Put a later hiring date into one version if an inspector appointment could take longer than expected. List schooling or employer-specific training, travel between assigned sites and any time when one job would end before the other starts. Ask how the employer rewards increased assignment scope and what local stage comparison is fair. Do not translate the difference between national medians into a guaranteed return on a career move.",
+    "certs": [
+      {
+        "name": "Federal airport program boundary",
+        "officialScope": "FAA Part 139 describes the certification of certain airports within a defined federal program. It identifies a type of regulated entity.",
+        "workplaceBoundary": "An airport certificate serves a program function. A worker’s employer assignment and an inspector’s official authorization have their own terms.",
+        "verificationTips": "Ask which job posting or agency program establishes the limits of the work and its signoff.",
+        "officialLinks": [
+          {
+            "label": "FAA Part 139 airport certification overview",
+            "href": "https://www.faa.gov/airports/airport_safety/part139_cert/what-is-part-139"
+          }
+        ]
+      },
+      {
+        "name": "California permit and service examples",
+        "officialScope": "Caltrans describes state airport permits and separately identifies a federal contract for specified public-use airports outside Part 139. Swissport’s Houston station illustrates a ground-services employer setting.",
+        "workplaceBoundary": "The Caltrans program context defines a public agency role. The employer example concerns a different jurisdiction and a service assignment.",
+        "verificationTips": "Read the Caltrans scope and the employer posting separately. Identify whose records the position maintains.",
+        "officialLinks": [
+          {
+            "label": "Caltrans Airport Permits",
+            "href": "https://dot.ca.gov/programs/aeronautics/airport-permits"
+          },
+          {
+            "label": "Swissport Houston ground-services station",
+            "href": "https://www.swissport.com/en/network/north-america/united-states/iah"
+          }
+        ]
+      },
+      {
+        "name": "New York highway program",
+        "officialScope": "NYSDOT describes a bus inspection program for covered passenger vehicles. New York Civil Service’s Motor Vehicle Inspector classification assigns report and specific certificate responsibilities to a state DOT position.",
+        "workplaceBoundary": "The New York classifications apply within their highway program. The occupational wage series covers transportation inspectors more broadly.",
+        "verificationTips": "Find the written vacancy and compare the modes, employer and decisions the posting actually assigns.",
+        "officialLinks": [
+          {
+            "label": "New York State DOT Bus Inspection program",
+            "href": "https://www.dot.ny.gov/inspection"
+          },
+          {
+            "label": "New York Civil Service Motor Vehicle Inspector 7866200",
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=7866200F"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to check before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Which agency or employer assignments would I hold at first?"
+      },
+      {
+        "label": "Review",
+        "question": "Who can certify a final case or close an employer record while I am learning?"
+      },
+      {
+        "label": "Offer",
+        "question": "Which hours, locations, expenses and training time are guaranteed in writing?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Pick a paper sample to practice",
+    "summary": "Use a synthetic status record and ask an employer how its role fits the real schedule and authority. Document the kind of review you want.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Write a handoff",
+        "summary": "Give a source, owner, time and clear open status.",
+        "interviewQuestions": [
+          "What makes the shift record ready for its next reader?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Identify jurisdiction",
+        "summary": "Trace an inspection record to the program that authorized it.",
+        "interviewQuestions": [
+          "Who verifies an assignment with a disputed boundary?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Keep a decision trail",
+        "summary": "Make the previous and current statuses independently readable.",
+        "interviewQuestions": [
+          "Which evidence lets the team close a record?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Work setting",
+        "summary": "Check travel, site and schedule conditions before applying.",
+        "interviewQuestions": [
+          "Which locations and paid hours would I cover?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Training",
+        "summary": "Find out whether the employer pays for onboarding and specialized qualifications.",
+        "interviewQuestions": [
+          "What does paid training cover in the first month?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Review continuity",
+        "summary": "Verify when named decision owners can take over a pending issue.",
+        "interviewQuestions": [
+          "Who accepts the record if the usual reviewer is away?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews an open status when two shifts read the same record differently?",
+      "Which evidence am I authorized to record and which decisions require someone else’s approval?",
+      "What work location, schedule and time for documentation are part of the job?"
+    ],
+    "crossTrackNote": "Use a clean status record to explore documentation habits. Check the actual job’s field setting, training and authority before treating a paper exercise as evidence of general readiness.",
+    "offlinePrintHint": "Bring one example of how you preserved an open record. Ask which decision is yours and which is reserved for a senior appointee."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute trial: Separate a baggage handoff from a carrier certificate",
+    "summary": "Choose a track and write a short administrative note. Only a record for the specified service or program counts. The example contains no actual airport or vehicle evidence.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Service file S99 is an invented baggage service transfer. It contains a service ID, assigned ground-team owner and dated baggage handoff. The employer receiving acknowledgment is absent. New York file V99 is a synthetic passenger-vehicle inspection inventory. It contains the NY program assignment, source register and discrepancy note. A copy of that note occupies the signed certificate decision slot. The state classification describes an inspection report and an issue-or-withhold certificate decision as separate outputs."
+      },
+      {
+        "text": "Carmen Liu can hold or accept the baggage service handoff Tuesday at 9 a.m. Blake Hill checks the New York agency inventory Tuesday at 11 a.m. Blake can return incomplete evidence. The certificate outcome and actual vehicle condition remain unknown."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "California Caltrans permit program scope",
+        "href": "https://dot.ca.gov/programs/aeronautics/airport-permits"
+      },
+      {
+        "label": "New York state job classification scope",
+        "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=7866200F"
+      }
+    ],
+    "taskA": {
+      "title": "Write a baggage service handoff exception",
+      "instruction": "State both matched shares, owners and times. Name the missing baggage receipt and request confirmation from Carmen. Say why the carrier paperwork cannot close a ground-service handoff."
+    },
+    "taskB": {
+      "title": "Write a carrier inspection inventory exception",
+      "instruction": "State both shares, owners and times. Separate the discrepancy note from the New York certificate decision. Request administrative review without inferring the certificate outcome or vehicle condition."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass by meeting the two Common checks and the two checks for your selected track. The other track’s checks do not count toward your score.",
+    "rubricItems": [
+      "Common: Give three of four matched slots on each side and one unresolved fact.",
+      "Common: Name Carmen Tuesday at 9 a.m. and Blake Tuesday at 11 a.m. with their two review scopes.",
+      "Track A: Name the missing baggage receiving acknowledgment and ask Carmen directly to confirm it.",
+      "Track A: Explain why a carrier inspection record does not accept a ground-service handoff.",
+      "Track B: Identify the duplicate New York discrepancy note and missing signed certificate decision.",
+      "Track B: Request an administrative review and keep certificate outcome and vehicle condition open."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Both files have three of four matched records, or 75%. S99 has a dated baggage service handoff and is missing the employer receiving acknowledgment. Ask Carmen Liu to confirm that receipt at the Tuesday 9 a.m. review and leave the handoff pending. Blake Hill reviews the separate carrier file Tuesday at 11 a.m. Its inspection discrepancy note and any eventual certificate concern a different program and cannot show that the baggage handoff was received.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Both files match three of four records, or 75%. New York V99 contains a duplicated discrepancy note in the signed certificate decision slot. Record the missing decision and ask Blake Hill to return the incomplete inventory at the Tuesday 11 a.m. review. The report and certificate serve separate purposes. Neither an actual vehicle condition nor a certificate outcome can be asserted from this file. Carmen Liu reviews the separate baggage receipt Tuesday at 9 a.m."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Prepare a one-page record with an open decision and a named owner. Ask your interviewer what changes when that kind of file crosses shifts or agencies.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Aircraft Service Attendants",
+        "href": "/en/career/jobs/aircraft-service-attendants"
+      },
+      {
+        "label": "Transportation Inspectors",
+        "href": "/en/career/jobs/transportation-inspectors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "What explains the difference in the published wage bands?",
+      "answer": "The national medians compare exact named categories, and the transportation category spans multiple modes. OEWS straight-time gross employee wages exclude shift and overtime premiums and employer-paid benefits. Service offers may differ in guaranteed hours and inspector offers by grade, program and travel. More complex assignments or authority may support advancement. Repeating status entries without learning review or responsibility can hold you at one level. Compare local cash, schedule, travel and training at a similar career stage."
+    },
+    {
+      "id": "move",
+      "question": "Could an aircraft service attendant move into inspection?",
+      "answer": "Employer experience can produce evidence of accurate documentation and responsible escalation. An inspection role can have a distinct program, specialist experience or authority. Begin with the actual posting and compare its requirements with your experience."
+    },
+    {
+      "id": "authority",
+      "question": "Does an airport’s certificate authorize someone to be a transportation inspector?",
+      "answer": "The FAA Part 139 document identifies an airport certification program. The role’s decision authority depends on its employer and applicable program appointment. Check which official document establishes the role’s scope."
+    },
+    {
+      "id": "mode",
+      "question": "Are all transportation inspector jobs aviation jobs?",
+      "answer": "The BLS classification includes multiple transportation modes. New York’s state DOT classification is an example from road transportation. Review the program and its authorized scope before treating duties or pay as specific to a mode."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI help with in 2026?",
+      "answer": "Caltrans’s Office of Airports updates FAA Airport Master Records for specified public-use airports under contract. In an approved document workflow, software can compare two public record versions and flag missing dates or a duplicated reference. A reviewer checks which state or federal program owns the record. A local service supervisor confirms the employer handoff. The authorized agency reviewer controls any agency disposition. A draft summary carries neither approval."
+    },
+    {
+      "id": "holland",
+      "question": "What can I try if both profiles sound practical?",
+      "answer": "Use Holland RCE for aircraft service and CRI for transportation inspection as interest prompts grounded in their ranked dimensions. Try a concise assignment handoff and a source-and-authority memo. Then compare where the employers expect you to do the work and who reviews it."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupational tasks and entry evidence",
+      "links": [
+        {
+          "label": "Aircraft Service Attendants tasks and reported titles",
+          "href": "https://www.onetonline.org/link/summary/53-6032.00"
+        },
+        {
+          "label": "Transportation Inspectors tasks and reported titles",
+          "href": "https://www.onetonline.org/link/summary/53-6051.00"
+        },
+        {
+          "label": "BLS employment projections by occupation",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "May 2025 U.S. employee wages",
+      "links": [
+        {
+          "label": "OEWS May 2025 tables",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "label": "OEWS wage definition and exclusions",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "Aircraft Service Attendants wage reference",
+          "href": "https://www.onetonline.org/link/localwages/53-6032.00"
+        },
+        {
+          "label": "Transportation Inspectors wage reference",
+          "href": "https://www.onetonline.org/link/localwages/53-6051.00"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "Employer and program context",
+      "links": [
+        {
+          "label": "Swissport Houston official station services",
+          "href": "https://www.swissport.com/en/network/north-america/united-states/iah"
+        },
+        {
+          "label": "BLS occupation education and training",
+          "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+        },
+        {
+          "label": "FAA Part 139",
+          "href": "https://www.faa.gov/airports/airport_safety/part139_cert/what-is-part-139"
+        },
+        {
+          "label": "Caltrans Airport Permits",
+          "href": "https://dot.ca.gov/programs/aeronautics/airport-permits"
+        },
+        {
+          "label": "NYSDOT Bus Inspection program",
+          "href": "https://www.dot.ny.gov/inspection"
+        },
+        {
+          "label": "New York Civil Service 7866200",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=7866200F"
+        }
+      ]
+    }
+  ]
+}

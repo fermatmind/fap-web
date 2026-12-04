@@ -1,0 +1,586 @@
+{
+  "pairId": "craft-artists-vs-potters-manufacturing",
+  "locale": "en",
+  "title": "Craft Artists vs. Manufacturing Potters: Design an Object or Repeat a Specification?",
+  "shortTitle": "Craft Artists vs. Manufacturing Potters",
+  "description": "Compare US craft artists and production potters, work, wages, sales obligations and preparation.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A buyer admires a handmade bowl and asks for a group of similar pieces. A craft artist might decide how shape, decoration and materials support the idea, then discuss price and variation with the buyer. A manufacturing potter might work from a production specification, record measurements and flag pieces outside the agreed range. One person can do both kinds of work, but the decisions, ownership and pay arrangement deserve separate questions.\n\nCraft artists make functional or decorative objects by hand using materials that can include clay, glass, wood, textiles or metal. Manufacturing potters use clay and equipment such as wheels or production machines to form ceramic ware. Their tasks can include glazing and firing. Craft does not mean every item is unique; manufacturing does not mean every worker lacks skill or judgment. An employer, commission or independent business determines the actual task mix.\n\nThe six O*NET occupational interest scores for craft artists place Artistic and Realistic tied first, with Enterprising third; this page renders that ordering as Holland ARE while explicitly preserving the tie. Manufacturing potters' three highest scores are Realistic, Conventional and Artistic, or Holland RCA. O*NET separately publishes shorter codes AR and RC. These are occupational activity patterns, not a person's test result or a hiring requirement.",
+    "roleA": {
+      "badgeTitle": "Craft artist",
+      "riasecLabel": "Holland ARE",
+      "aliases": "Artisan, ceramic artist",
+      "keywords": "Material, concept, finish, craft sales"
+    },
+    "roleB": {
+      "badgeTitle": "Manufacturing potter",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Potter, production potter",
+      "keywords": "Clay, wheel, production, specification"
+    },
+    "interviewBoundaryTitle": "Who chooses and who checks?",
+    "interviewBoundaryQuestions": [
+      "Who agrees on the craft brief and revisions?",
+      "Who owns the production specification and accepts a batch?"
+    ],
+    "riasecBoundaryNote": "Craft Artistic and Realistic scores are tied; O*NET publishes the shorter AR and RC codes. Interest patterns are not credentials."
+  },
+  "topology": {
+    "title": "From a recorded object to a simulated check",
+    "summary": "A museum description is separate from an invented manufacturing specification.",
+    "ariaLabel": "Craft and production choices",
+    "leftZoneTitle": "Craft artist",
+    "leftSteps": [
+      {
+        "title": "Observe",
+        "detail": "Read the historical object record."
+      },
+      {
+        "title": "Design",
+        "detail": "Ask about material, use and finish."
+      },
+      {
+        "title": "Review",
+        "detail": "Separate a new brief from museum facts."
+      }
+    ],
+    "centerZoneTitle": "Shared facts",
+    "upperBridge": {
+      "title": "Object",
+      "line1": "The Met lists a 20.3 cm diameter.",
+      "line2": "That is 203 mm, not a manufacturing tolerance."
+    },
+    "lowerBridge": {
+      "title": "Simulation",
+      "line1": "The invented 203 ± 2 mm range is 201–205 mm.",
+      "line2": "Two of three invented values fit."
+    },
+    "rightZoneTitle": "Manufacturing",
+    "rightSteps": [
+      {
+        "title": "Read",
+        "detail": "Identify the invented range."
+      },
+      {
+        "title": "Compare",
+        "detail": "Classify each paper value."
+      },
+      {
+        "title": "Escalate",
+        "detail": "Ask who reviews measurement and specification."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "One role spans many craft materials; the other is a clay-production occupation.",
+    "roleAColumn": "Craft artist",
+    "roleBColumn": "Manufacturing potter",
+    "expandButtonLabel": "Show 3 more rows: real work cost, preparation and boundary",
+    "collapseButtonLabel": "Hide 3 rows: real work cost, preparation and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Primary output",
+        "roleA": "A functional or decorative handmade object and, sometimes, its sales presentation.",
+        "roleB": "Ceramic ware and production or inspection records under an employer’s process.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Decisions",
+        "roleA": "Explore concept, materials, finish and client brief.",
+        "roleB": "Form, finish or check assigned wares against work instructions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Material properties, design brief, costs and customer agreement.",
+        "roleB": "Product specification, process stage, quantities and measurement record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Craft tools, materials, portfolio, inventory and sales records.",
+        "roleB": "Wheel or production machine, measuring tools and shift records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Work relationships",
+        "roleA": "Customers, galleries, suppliers or a craft employer.",
+        "roleB": "Production team, maintenance, quality staff and supervisors.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Real work cost",
+        "roleA": "Material expenses, unsold stock, marketing and physical studio work.",
+        "roleB": "Repetitive work, production pace, shifts and exposure controls.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "Skills developed through practice and supervised or formal training.",
+        "roleB": "Employer-specific training in materials, equipment and quality records.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "Historical object details are not a new commission or product standard.",
+        "roleB": "An invented measurement does not prove a real batch passes or fails.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A historical object and a paper specification",
+    "summary": "The Metropolitan Museum of Art records a ninth-century earthenware bowl, object 63.159.4, painted in blue on an opaque white glaze. Its Artwork Details list a diameter of 8 inches, or 20.3 centimeters, and a height of 2 3/8 inches, or 6 centimeters. The record describes a historical object; it does not provide a modern production specification, a food-safety determination or permission to reproduce it.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "For a separate simulated paper exercise, convert the listed metric diameter to 203 millimeters and invent a target of 203 mm with a tolerance of plus or minus 2 mm. That simulated range is 201–205 mm inclusive. Three invented measurements are 200, 202 and 204 mm. Two are within the invented range and one is below it. The museum did not supply the tolerance, the measurements, a customer order or any production instruction. The paper numbers do not establish how a real bowl was measured, whether a real batch passes, or what caused a difference.",
+    "triggerCaveat": "The tolerance and values are invented, not museum measurements.",
+    "rows": [
+      {
+        "stage": "Craft brief",
+        "roleLabel": "Craft artist",
+        "tone": "roleA",
+        "verifiedFacts": "The Met records earthenware, blue on opaque white glaze, and a 20.3 cm diameter.",
+        "openGaps": "An imagined customer’s intended use and finish are unknown.",
+        "actionAndApproval": "Ask about a new brief; do not infer food safety."
+      },
+      {
+        "stage": "Production check",
+        "roleLabel": "Manufacturing potter",
+        "tone": "roleB",
+        "verifiedFacts": "Against the invented 201–205 mm inclusive range, 202 and 204 fit; 200 is below.",
+        "openGaps": "The method, equipment status and actual specification are unknown.",
+        "actionAndApproval": "Request a paper review; do not diagnose a cause or authorize production."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Keep the museum and simulated records distinct",
+    "recoveryAcceptanceCriteria": "Each track explains what is sourced, what is invented and who reviews the draft.",
+    "defenseLayerNote": "No real artifact, kiln, clay, sale or production activity is involved."
+  },
+  "payAndCerts": {
+    "title": "Pay, learning and selling",
+    "summary": "Separate employee wages from independent business revenue and seller obligations.",
+    "salaryHeading": "National employee wage distributions",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, median, 75th and 90th percentiles for craft artists were $25,960, $35,020, $46,080, $58,240 and $71,990. For the broader occupation molders, shapers and casters, except metal and plastic, the figures were $35,850, $39,280, $46,170, $53,000 and $61,530. Manufacturing potters are one O*NET suboccupation in that broader wage group; those figures are not potter-only wages. The medians differ by $90, while the five-point distributions overlap substantially. Neither result predicts an individual worker's income.\n\nOEWS covers wage-and-salary employees and excludes self-employed earnings, employer benefits and overtime premiums. An artist's sales revenue is not the same measure as an employee's wages, and a production employee's overtime or shift premium should not be inferred from the survey median. BLS separately estimates that self-employed workers represented 58% of craft and fine artist jobs in 2025; that combined group is broader than craft artists alone and its employment coverage differs from OEWS employee wage rates. Compare an actual local job's guaranteed base, paid hours, benefits and expenses with a realistic business budget, including unsold work and sales costs.\n\nBLS assigns no formal educational credential and long-term on-the-job training to craft artists, and high school or equivalent and long-term training to the broader manufacturing wage group; actual roles vary. In an invented five-year comparison, an employed artist earns $31,000 each year and pays $5,000 in training and material costs, leaving $150,000 gross wages less these costs. A factory trainee earns $30,000 in year one and $34,000 in each of four years, paying $1,000 in training costs, leaving $165,000 on that same limited basis. Neither scenario is a forecast; both omit taxes, living costs, benefits and wage changes. For comparable local employee offers multiply the guaranteed hourly base by paid hours and weeks, or compare written annual salaries, and separately list uncertain premiums and expenses.",
+    "certs": [
+      {
+        "name": "Craft artist preparation",
+        "officialScope": "BLS assigns no formal educational credential and long-term on-the-job training to craft artists; actual preparation varies.",
+        "workplaceBoundary": "A portfolio does not establish a sale or guarantee income.",
+        "verificationTips": "Compare paid work and net training costs.",
+        "officialLinks": [
+          {
+            "label": "BLS craft and fine artists",
+            "href": "https://www.bls.gov/ooh/arts-and-design/craft-and-fine-artists.htm"
+          }
+        ]
+      },
+      {
+        "name": "Manufacturing potter preparation",
+        "officialScope": "BLS assigns high school or equivalent and long-term on-the-job training to the broader molders, shapers and casters group.",
+        "workplaceBoundary": "A paper example does not authorize use of a wheel or kiln.",
+        "verificationTips": "Ask about paid equipment and safety training.",
+        "officialLinks": [
+          {
+            "label": "BLS education assignments",
+            "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+          }
+        ]
+      },
+      {
+        "name": "California and New York sales registration",
+        "officialScope": "California describes permits for sellers of new or handcrafted items, including temporary sales. New York describes a regular Certificate of Authority for craft-show vendors.",
+        "workplaceBoundary": "Sales-tax registration applies to defined sellers and transactions, not automatically to every manufacturing employee.",
+        "verificationTips": "Check who is the seller, location, tax status and current rules.",
+        "officialLinks": [
+          {
+            "label": "California temporary sellers",
+            "href": "https://cdtfa.ca.gov/industry/temporary-sellers/"
+          },
+          {
+            "label": "New York sales tax registration",
+            "href": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/how_to_register_for_nys_sales_tax.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask before committing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Craft",
+        "question": "Who owns the brief, revisions and customer relationship?"
+      },
+      {
+        "label": "Production",
+        "question": "Who trains new hires and reviews out-of-range measurements?"
+      },
+      {
+        "label": "Pay",
+        "question": "Which hours and training costs are guaranteed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore craft and production records",
+    "summary": "Use simulated examples, public sources and paper only.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Craft artist",
+        "badge": "Craft",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET craft-artist tasks. Make a table for three different materials showing an idea, a material property and a question for a customer. Do not assume all craft artists work in ceramics. Public source: https://www.onetonline.org/link/details/27-1012.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the Met object 63.159.4 Artwork Details. Create a cited paper object card with medium, diameter, height and one question about historical context. Separate museum facts from your own invented design. Public source: https://www.metmuseum.org/art/collection/search/451715"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the BLS craft and fine artists work-environment section to list five cost or work-time questions for an independent maker, including one about unsold work. Label your figures invented; do not claim an estimate is an official wage. Public source: https://www.bls.gov/ooh/arts-and-design/craft-and-fine-artists.htm"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California CDTFA temporary sellers guidance, Crafts section. Create a seller-versus-employee question card and identify why a sales-tax permit is not an occupational license. No registration or sale is involved. Public source: https://cdtfa.ca.gov/industry/temporary-sellers/"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Manufacturing potter",
+        "badge": "Production",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET manufacturing-potter tasks. Map forming, glazing and firing to a possible input, output and supervisor question. State that one employee may not perform every task. Public source: https://www.onetonline.org/link/details/51-9195.05"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the Met object record and create a simulated paper check with a separately invented target, tolerance and three values. Calculate the interval and document which values fit it; do not measure a real object or treat the museum record as a specification. Public source: https://www.metmuseum.org/art/collection/search/451715"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read OSHA's silica background page and list three questions about materials, tasks and workplace controls for an employer. The paper card is not an exposure assessment, a respirator selection or permission to work. Public source: https://www.osha.gov/silica-crystalline/background-info"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Revisit O*NET manufacturing potter tasks and create a simulated shift handoff: identify the product, process stage, three recorded paper checks, one unresolved measurement and the supervisor who reviews it. Then read New York’s sales-tax registration bulletin and add one sentence distinguishing the seller at a craft show from a production employee. No application, sale, clay or equipment use is involved. Public source: https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/how_to_register_for_nys_sales_tax.htm Additional public source: https://www.onetonline.org/link/details/51-9195.05"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the complete work cycle",
+    "summary": "A craft artist may begin with an idea for a vessel, woven object, piece of jewelry or another functional or decorative work. Choosing material involves qualities such as texture, weight, color, strength and size. The artist may sketch alternatives, try a technique, revise the design and present a finished work. O*NET includes concept development, material selection, finishing and the hand creation of objects across many media; pottery is only one part of the occupation.\n\nAn independent maker may also photograph work, maintain a portfolio, discuss a commission, package an order and arrange sales. The artist's share depends on the agreement with a customer, gallery or dealer. Gross sales are not take-home pay: materials, shipping, market fees, workspace, equipment, taxes and time spent on work that does not sell can change the result. BLS notes that some artists have another job while developing their practice. An employee working for an organization may have a different division of business and design duties.\n\nCreative ownership is not an unlimited guarantee. A commission may specify an intended use, appearance, budget, deadline or number of pieces, and the agreement may require review before a change. Ask what is negotiable, who approves a sample and how revisions are paid. A portfolio can explain an object's purpose and the choices behind it without suggesting that a historical museum object belongs to the artist or serves as a manufacturing order.\n\nA manufacturing potter may work with a rotating wheel, jigger or other production equipment to shape clay into wares. O*NET also lists applying glaze and operating kilns among tasks, but not every vacancy includes each step. The actual employer may divide forming, drying, glazing, firing, inspection and packaging among workers. A shift handoff should identify the product, specification revision, quantity, process stage and unresolved questions rather than assume all pieces are alike.\n\nConsistency is a skilled task. A worker may check whether a recorded dimension or appearance matches the employer's agreed specification, report an unexpected result and ask the designated supervisor for a decision. A small deviation in a record is a reason to check the measurement method and applicable tolerance, not proof of a cause. Clay, drying, firing and measurement conditions matter; a paper exercise cannot determine which process produced an observed value.\n\nA manufacturing operation may use production quotas, scheduled shifts and approved methods. Ask how new workers are trained on the actual equipment, how the site records product checks, who decides whether a piece is accepted, and whether a trainee has paid time to learn. Repetition can be rewarding for someone who likes precise physical work, but it can also involve pace pressure and sustained manual motions. Creative contributions vary by employer and product.\n\nA craft studio and a factory can both involve clay dust, glazes, hot kilns and equipment. OSHA says respirable crystalline silica can be a hazard when particular tasks release fine airborne dust, including during ceramic and pottery manufacturing. The hazard depends on the material and activity; not every clay task creates the same exposure. Employers must evaluate and control exposures where relevant standards apply. Ask about materials, training, ventilation and the actual workplace procedure rather than choosing protective equipment from a hypothetical example.\n\nA craft artist may use a notebook, camera, hand tools, materials inventory and sales records alongside studio equipment. Time may be divided among making, customer communication and shipping. A manufacturing potter may use a wheel or jigger, measurement tools, a production sheet and kiln-related equipment when assigned and trained. Ask about physical demands, time on the feet, handling loads and the pace expected on a shift. A portfolio exercise using only paper does not authorize handling clay, measuring a real artifact or operating a kiln.\n\nAn employee's scheduled hours, benefits and training may provide a different cash-flow pattern from independent sales, but neither route guarantees continuous work. Before accepting an offer, ask about paid hours, overtime, benefits, tool costs and production expectations. For a commission, ask about deposits, revision terms, the price of materials, ownership and the timeline for payment. Keep these figures separate from employee wage statistics.\n\nThe sources here do not establish a universal adult craft-artist or manufacturing-potter occupational license. A business that sells taxable goods may have separate state registration obligations. These attach to the seller and transaction, not automatically to every employee who shapes clay. Determine who the seller is, where and how the item is sold, and whether a marketplace or gallery handles the transaction before applying a rule.\n\nCalifornia's Department of Tax and Fee Administration says that people selling new or handcrafted items, even temporarily, need a seller's permit in the circumstances described in its temporary-sellers guidance. The agency also explains the distinction between temporary and ongoing registration and other seller situations. New York's Department of Taxation and Finance says a seller making sales at a craft show must apply for a regular Certificate of Authority, even for an occasional show; it distinguishes this from a temporary certificate. These examples are sales-tax registrations, not claims that a craft worker personally needs an occupational license.\n\nBefore a real sale, check the current state guidance and the actual selling arrangement. Ask who collects and remits tax, which business is registered, whether sales are taxable, and what records must be kept. A manufacturing employee who does not sell the finished goods should not assume the employee is the seller. This page's simulated exercise does not involve a real sale, tax application or customer.\n\nIf you are exploring craft work, compare a proposed commission's paid time, client feedback and actual materials with the freedom you expect to have. Ask whether the role is an employee position, a gallery arrangement or your own business, and who owns the product and customer relationship. A studio tour or training opportunity requires the host's permission and safety rules; a paper portfolio can be prepared without pretending you have completed a commission.\n\nIf manufacturing attracts you, ask what the facility produces, which stage the vacancy covers, how a specification is communicated and how deviations reach a supervisor. Ask whether training is paid and how output expectations change while you learn. A small workshop and a large plant may divide work differently. Interest in ceramics can support both paths, but a shared material does not make their income structures, decision rights or working conditions identical.\n\nUse the paper records as a starting point for questions rather than as proof of aptitude. The Met's object is a historical artifact with its own context; the simulated figures are an arithmetic exercise. Neither establishes a product standard, license, safe material or business outcome. Keep evidence, assumptions and approval boundaries visible when comparing actual opportunities.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who approves a design, specification or production decision?"
+    ],
+    "crossTrackNote": "A paper record does not authorize making or a sale.",
+    "offlinePrintHint": "Bring these questions to an employer or advisor.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Material choices",
+        "summary": "Match a craft concept to a material.",
+        "interviewQuestions": [
+          "Who approves the brief?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Production records",
+        "summary": "Compare recorded values with a specification.",
+        "interviewQuestions": [
+          "Who reviews deviations?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Business communication",
+        "summary": "Clarify a commission and revision costs.",
+        "interviewQuestions": [
+          "Who owns the customer relationship?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Forming tasks",
+        "summary": "Learn assigned process steps under supervision.",
+        "interviewQuestions": [
+          "Which machines require training?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Variable sales",
+        "summary": "Ask about expenses and unsold inventory.",
+        "interviewQuestions": [
+          "When is payment due?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Shift pace",
+        "summary": "Ask about output and training.",
+        "interviewQuestions": [
+          "How are breaks scheduled?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Studio safety",
+        "summary": "Ask about materials and ventilation.",
+        "interviewQuestions": [
+          "Who provides training?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Workplace controls",
+        "summary": "Ask about dust exposure and procedures.",
+        "interviewQuestions": [
+          "Who assesses the task?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a paper handoff",
+    "summary": "Choose one track and write to Lee.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "Met object 63.159.4",
+        "href": "https://www.metmuseum.org/art/collection/search/451715",
+        "note": "Artwork Details: medium, height and diameter."
+      },
+      {
+        "label": "Craft artist tasks",
+        "href": "https://www.onetonline.org/link/details/27-1012.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Manufacturing potter tasks",
+        "href": "https://www.onetonline.org/link/details/51-9195.05",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "The Met lists a historical bowl’s diameter as 20.3 cm, or 203 mm. A separate simulated note sets a target of 203 ± 2 mm inclusive and reports 200, 202 and 204 mm. The museum did not supply this tolerance, readings or a production order. The measurement method, equipment and customer approval are unknown. Lee approves a paper draft and its writer corrects it. No real artifact, clay, kiln, sale or production is involved.",
+    "taskA": {
+      "title": "Track A · Craft",
+      "instruction": "Cite the Met and an O*NET craft task. State the historical material and finish, convert the diameter, calculate the simulated interval and classify all three values. Ask two questions about an imagined object’s intended use and finish, name two unknowns and separate museum facts from invented values. Do not claim food safety or authorize work; distinguish approval and correction."
+    },
+    "taskB": {
+      "title": "Track B · Production",
+      "instruction": "Cite the Met and an O*NET potter task. Convert the diameter, calculate the simulated interval and classify each value. Ask two questions about the measuring method, equipment, specification revision or reviewer; name two unknowns and separate museum facts from invented values. Do not diagnose a cause or authorize production; distinguish approval and correction."
+    },
+    "rubricTitle": "Check your paper note",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common checks and all checks for the chosen track.",
+    "rubricItems": [
+      "Common: Address Lee, cite both sources, convert 20.3 cm to 203 mm, calculate 201–205 mm inclusive, classify 200 below and 202 and 204 inside, name two unknowns and distinguish museum facts from invented values.",
+      "Common: Lee approves the paper draft; the writer corrects it. No real making, sale or production is authorized.",
+      "Track A: Identify the museum’s material and finish, ask two intended-use or finish questions and avoid a food-safety claim.",
+      "Track B: Ask two relevant measurement or review questions and do not diagnose a cause or authorize a production decision."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Lee, the Met describes earthenware painted blue on opaque white glaze, diameter 20.3 cm or 203 mm; O*NET lists selecting materials. The invented 203 ± 2 mm range is 201–205 mm inclusive: 200 is below; 202 and 204 are inside. What use and finish does the imagined client want? The method and client approval are unknown. The museum did not supply the tolerance or readings, and the record does not establish food safety. You approve this paper draft; I correct it. No real making, sale or production is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Lee, the Met lists 20.3 cm or 203 mm; O*NET lists shaping ceramic ware. The invented 203 ± 2 mm interval is 201–205 mm inclusive: 200 is below, 202 and 204 inside. What measurement method and specification revision should the reviewer use? Equipment status and approval are unknown. The museum supplied neither the tolerance nor trial values; this does not establish a cause or a real batch result. You approve this paper draft; I correct it. No real making, sale or production is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Craft Artists",
+        "href": "/en/career/jobs/craft-artists"
+      },
+      {
+        "label": "Manufacturing Potters",
+        "href": "/en/career/jobs/potters-manufacturing"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "The available national data cannot establish which pays more for manufacturing potters specifically. May 2025 OEWS employee medians were $46,080 for craft artists and $46,170 for the broader molders, shapers and casters group that includes potters; $90 is the difference between those two statistical series, not a potter-specific pay gap. These annualized rates generally use 2,080 hours to convert hourly wages, not guaranteed annual income; neither predicts a particular worker’s earnings."
+    },
+    {
+      "id": "2",
+      "question": "Are these typical starting wages?",
+      "answer": "No. OEWS percentiles describe distributions across employees, not guaranteed entry pay. Ask about the actual trainee rate, paid hours, benefits, supervision and material or course costs."
+    },
+    {
+      "id": "3",
+      "question": "Do employee wages include independent craft sales?",
+      "answer": "No. OEWS excludes self-employed earnings as well as employer benefits and overtime premiums. Revenue from a craft sale is not take-home income; compare expenses, unsold work, taxes, paid hours and gaps separately."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare offers and progression?",
+      "answer": "Compare similar-level local employee offers using guaranteed hourly base times paid hours and weeks, or written salary; list overtime, shift premiums, benefits, training and material costs separately. For a business, calculate sales less costs and vary the number of sales. Ask how supervised production or portfolio development affects advancement, including whether a repetitive entry role offers access to core work."
+    },
+    {
+      "id": "5",
+      "question": "Does a potter need the same occupational license in every state?",
+      "answer": "The cited sources do not establish a universal adult occupational license. California and New York describe sales-tax registration for specified sellers and situations; a manufacturing employee is not automatically the seller. Check the transaction and current state requirements."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace craft artists or potters in 2026?",
+      "answer": "In 2026, Adobe documents Generative Recolor in Illustrator: select colored vector artwork, describe a palette, generate variations and preview a choice. A maker might explore a digital surface-design concept this way, but the tool does not establish glaze chemistry, fired color or manufacturing tolerances. A person must verify the brief, materials, measurements and permissions. A generated design is not an inspection, safe-work authorization or a prediction that a job will disappear."
+    },
+    {
+      "id": "7",
+      "question": "Can a craft artist also work in pottery production?",
+      "answer": "Yes, a person can have both kinds of work. Compare the actual employer’s equipment training, specification, quality checks and role responsibilities; experience in one setting does not automatically certify the other."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "sources",
+      "title": "Occupations, museum record, safety and state sources",
+      "links": [
+        {
+          "label": "Craft artist tasks",
+          "href": "https://www.onetonline.org/link/details/27-1012.00"
+        },
+        {
+          "label": "Manufacturing potter tasks",
+          "href": "https://www.onetonline.org/link/details/51-9195.05"
+        },
+        {
+          "label": "Met historical object",
+          "href": "https://www.metmuseum.org/art/collection/search/451715"
+        },
+        {
+          "label": "Craft and fine artists",
+          "href": "https://www.bls.gov/ooh/arts-and-design/craft-and-fine-artists.htm"
+        },
+        {
+          "label": "Craft artist wages",
+          "href": "https://www.onetonline.org/link/localwages/27-1012.00"
+        },
+        {
+          "label": "Broader manufacturing wages",
+          "href": "https://www.onetonline.org/link/localwages/51-9195.05"
+        },
+        {
+          "label": "OSHA silica background",
+          "href": "https://www.osha.gov/silica-crystalline/background-info"
+        },
+        {
+          "label": "California temporary sellers",
+          "href": "https://cdtfa.ca.gov/industry/temporary-sellers/"
+        },
+        {
+          "label": "New York sales tax registration",
+          "href": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/how_to_register_for_nys_sales_tax.htm"
+        },
+        {
+          "label": "BLS education assignments",
+          "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "NIST AI profile",
+          "href": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+        },
+        {
+          "label": "Adobe Illustrator Generative Recolor workflow",
+          "href": "https://helpx.adobe.com/au/illustrator/desktop/use-generative-ai/recolor-artwork-with-generative-recolor.html"
+        }
+      ]
+    }
+  ]
+}

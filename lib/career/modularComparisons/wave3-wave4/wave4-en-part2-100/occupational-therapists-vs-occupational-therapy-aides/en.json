@@ -1,0 +1,571 @@
+{
+  "pairId": "occupational-therapists-vs-occupational-therapy-aides",
+  "locale": "en",
+  "title": "Occupational Therapist vs. Occupational Therapy Aide: Who Plans the Care?",
+  "shortTitle": "Occupational Therapist vs. Occupational Therapy Aide",
+  "description": "Compare occupational therapists and occupational therapy aides by duties, state rules, education, pay and a five-minute desk exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A person wants to brush their teeth without help; one worker assesses the task and chooses a care plan, while another gets the room and supplies ready. Occupational therapists are licensed clinicians who evaluate function, set goals and review intervention. Aides support the service through assigned nonprofessional work; they do not independently plan or deliver occupational therapy. An occupational therapy assistant is a separate occupation, with its own education and supervision rules. Neither the shared workplace nor a friendly title makes these roles interchangeable.",
+    "roleA": {
+      "badgeTitle": "Occupational therapist",
+      "riasecLabel": "Holland SIR",
+      "aliases": "Occupational therapist; OT",
+      "keywords": "Evaluation, goals, intervention, review"
+    },
+    "roleB": {
+      "badgeTitle": "Occupational therapy aide",
+      "riasecLabel": "Holland SRC",
+      "aliases": "Occupational therapy aide; support worker",
+      "keywords": "Room readiness, equipment, scheduling, handoff"
+    },
+    "interviewBoundaryTitle": "Ask about the actual work",
+    "interviewBoundaryQuestions": [
+      "For therapists: who conducts the initial evaluation and how is progress reviewed?",
+      "For support staff: which preparation tasks are assigned, and whom do you notify if supplies are missing?"
+    ],
+    "riasecBoundaryNote": "Holland labels describe occupational interest patterns, not personal aptitude, clinical competence, or a license. The underlying short codes are SI for therapists and SRC for aides; the three displayed dimensions follow the site's interest vectors."
+  },
+  "topology": {
+    "title": "Two routes through the same service",
+    "summary": "A rehabilitation service moves from a person's goal to a prepared setting and then to professional review. The two tracks meet at a handoff, but an aide's familiarity with the room does not turn a support checklist into a treatment plan.",
+    "ariaLabel": "Therapist and support worker routes with a handoff",
+    "leftZoneTitle": "Therapist: clinical pathway",
+    "leftSteps": [
+      {
+        "title": "Listen and evaluate",
+        "detail": "Discuss the daily activity that matters to the person, review relevant information and assess performance within professional competence. The clinical question is what prevents participation, not simply whether a task was completed."
+      },
+      {
+        "title": "Plan and intervene",
+        "detail": "Translate findings into goals and select an intervention or environmental change. Work with the client and team, document the plan and apply the employer's and state's rules on referrals, consent and delegation."
+      },
+      {
+        "title": "Review and adjust",
+        "detail": "Check response against the goals, record relevant findings and decide whether the intervention should change. A clinician remains accountable for judgments made in the professional service."
+      }
+    ],
+    "centerZoneTitle": "Shared handoff",
+    "upperBridge": {
+      "title": "Preparation request",
+      "line1": "The therapist communicates the materials needed for the visit.",
+      "line2": "A support worker prepares only assigned supplies and reports a problem."
+    },
+    "lowerBridge": {
+      "title": "Escalation",
+      "line1": "A missing or damaged item is reported before use.",
+      "line2": "The responsible clinician decides on a safe replacement under local procedure."
+    },
+    "rightZoneTitle": "Aide: support pathway",
+    "rightSteps": [
+      {
+        "title": "Prepare the setting",
+        "detail": "Follow the employer's checklist to assemble supplies, check the room and make equipment available. If an item is missing or damaged, separate it from ready supplies and tell the designated supervisor."
+      },
+      {
+        "title": "Keep work moving",
+        "detail": "Depending on the job, handle appointment information, organize materials, restock or clean according to instruction. Use the facility's privacy and infection-control procedures; do not improvise a cleaning method."
+      },
+      {
+        "title": "Close and hand over",
+        "detail": "Record the operational status in the permitted format and tell the next worker what is ready or unavailable. Clinical interpretation and changes to the plan go to the authorized professional."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What changes between the jobs?",
+    "summary": "Compare the object of the work, the authority attached to it, and what it costs to enter. These descriptions are national orientation; state law and the written job description decide the permitted tasks.",
+    "roleAColumn": "Occupational therapist",
+    "roleBColumn": "Occupational therapy aide",
+    "expandButtonLabel": "Show 3 more rows",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "0",
+        "dimension": "Deliverable",
+        "roleA": "An evaluation, goals, intervention and progress documentation linked to activities the client wants to perform.",
+        "roleB": "A ready space, organized supplies, appointment support or an operational handoff, as assigned by the employer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "1",
+        "dimension": "Decision authority",
+        "roleA": "Uses clinical judgment under state law and workplace policies; reviews whether an intervention fits the person.",
+        "roleB": "Follows assigned support procedures and escalates uncertainty. Does not independently evaluate, set goals or change a treatment plan.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Employers and settings",
+        "roleA": "Hospitals, outpatient clinics, nursing facilities, schools and home-care services offer different populations and documentation demands.",
+        "roleB": "Rehabilitation offices, hospitals and care facilities may employ support staff. Job titles and the permitted task list vary by jurisdiction and employer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Entry and preparation",
+        "roleA": "An entry-level accredited OT program and examination lead toward state licensure; the program includes supervised fieldwork.",
+        "roleB": "BLS identifies high school or equivalent and on-the-job training as the typical entry route. Training for a support job is not the OT or OTA credential.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools and materials",
+        "roleA": "Evaluation instruments, activity materials, adaptive equipment and clinical documentation support an individualized plan. Tools do not replace professional judgment.",
+        "roleB": "Room checklists, scheduling systems, linen, supplies and prepared equipment support workflow. Handle and clean items only after local training.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Work environment and tradeoffs",
+        "roleA": "Visits may involve standing, moving with patients, documentation and emotionally difficult conversations; fieldwork and graduate education add time and cost before licensure.",
+        "roleB": "The job can involve standing, cleaning, transport, repetitive setup and interruptions. More immediate entry comes with a narrower scope and less authority over clinical decisions.",
+        "defaultVisible": false
+      },
+      {
+        "id": "6",
+        "dimension": "Handoff and accountability",
+        "roleA": "States the requested materials and decides what a reported change means for care. The clinician checks whether the proposed activity remains suitable.",
+        "roleB": "Reports what is missing or damaged to the named person and waits for an authorized instruction. It is not the aide’s role to select a new treatment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Growth and mobility",
+        "roleA": "Specialty work, leadership, education and settings can change responsibilities; check actual requirements rather than assuming a specialty credential changes a state license.",
+        "roleB": "A support role can expose a learner to rehabilitation operations. Becoming an OTA or OT requires the relevant separate education, examination and state authorization; experience alone is not conversion.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When the planned supplies are not ready",
+    "summary": "This simulated handoff uses an oral-hygiene visit to show how a practical interruption reaches the right decision maker. It is a paper example, not a protocol for treatment or cleaning.",
+    "triggerLabel": "Trigger: ",
+    "triggerBody": "A toothbrush and a tube of toothpaste appear on the therapist's preparation request, but the toothpaste in the supply cabinet is missing. The client has not started the activity.",
+    "triggerCaveat": "Local law, employer procedure, the client's needs and the supervising professional's direction control any real task. No learner should interact with a client as part of this exercise.",
+    "rows": [
+      {
+        "stage": "1. Identify",
+        "roleLabel": "Support worker",
+        "tone": "roleB",
+        "verifiedFacts": "The requested toothpaste is unavailable; the toothbrush is present.",
+        "openGaps": "A replacement has not been identified and no clinical activity has started.",
+        "actionAndApproval": "Mark the setup incomplete and notify the designated supervisor. Do not substitute a product or ask the client to begin."
+      },
+      {
+        "stage": "2. Decide",
+        "roleLabel": "Therapist",
+        "tone": "roleA",
+        "verifiedFacts": "The requested item is unavailable; the worker has reported it.",
+        "openGaps": "The therapist must determine a suitable next step under the actual plan and facility procedure.",
+        "actionAndApproval": "An authorized clinician decides whether an acceptable replacement or another arrangement is appropriate. Follow the employer's process for any supply approval."
+      },
+      {
+        "stage": "3. Confirm",
+        "roleLabel": "Support worker",
+        "tone": "roleB",
+        "verifiedFacts": "The decision and the available supplies are communicated by the authorized person.",
+        "openGaps": "The room is not ready until the assigned checklist is complete.",
+        "actionAndApproval": "Prepare the authorized items, report completion and leave clinical observation and documentation to the appropriately qualified staff."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When can the visit proceed?",
+    "recoveryAcceptanceCriteria": "The designated clinician has selected the next step, the assigned materials are available and the support worker has confirmed readiness. The therapist decides whether the client can proceed; the checklist itself does not approve treatment.",
+    "defenseLayerNote": "In New York unlicensed staff cannot deliver professional OT services; California has its own rules on aide supervision. Apply the state and setting that actually govern the work."
+  },
+  "payAndCerts": {
+    "title": "Pay, education and the cost of entry",
+    "summary": "The two wage distributions describe employees in different occupations, not a promise to a new graduate. Compare the time and cash required to enter each role as well as the eventual wage.",
+    "salaryHeading": "What the national figures can and cannot tell you",
+    "salaryBody": "The 90th-percentile aide wage is slightly below the 10th-percentile therapist wage in this particular national dataset; the difference is $1,490, not a guarantee that any individual therapist earns more than every aide. May 2025 OEWS national annual wages at the 10th, 25th, 50th, 75th and 90th percentiles are $71,690, $82,510, $100,330, $116,670 and $131,950 for occupational therapists, and $29,430, $35,920, $39,160, $46,780 and $70,200 for occupational therapy aides. These are exact occupational categories in the same market, period and unit, as displayed by O*NET from BLS. Their medians differ by $61,170; that descriptive difference is not a causal premium. OEWS covers wage and salary employees and uses straight-time gross pay, excluding overtime pay, shift differentials and employer benefit costs; some annual figures are based on 2,080 hours.\n\nA therapist job may quote a salary or hourly rate, while an aide job may be hourly or salaried; the actual agreement determines paid hours, overtime eligibility, leave and any differentials or bonus. A graduate route also has tuition, fees, fieldwork expenses and a period in which full-time study may limit paid work. The aide route may permit earlier wages while training on the job, although hours and benefits are not guaranteed. In a five-year comparison, add net tuition after grants, borrowing and interest, expected earnings during study and paid work after entry. Graduation, certification and licensure dates are assumptions to verify for the particular program and state, not promises.\n\nFor two local offers, convert hourly rates using realistic paid hours and weeks rather than automatically assuming 2,080. Compare base pay, guaranteed hours, overtime and differentials, leave, health coverage, retirement contributions, commuting and licensing or education costs. Ask how experience, clinical responsibilities and credentials enter the employer's pay bands. For a support offer, check whether the work includes trained setup and meaningful handoffs as well as cleaning or repetitive clerical tasks; for a clinical offer, examine supervision, documentation time and caseload. A higher gross figure alone does not settle either comparison.",
+    "certs": [
+      {
+        "name": "State OT license",
+        "officialScope": "All states require occupational therapists to be licensed; exact requirements and verification come from the state regulator.",
+        "workplaceBoundary": "A degree, an examination result and a state license are separate steps. Licensure does not make every intervention appropriate for every clinician.",
+        "verificationTips": "Check the state board's application and license lookup before accepting an offer.",
+        "officialLinks": [
+          {
+            "label": "California board applications",
+            "href": "https://bot.ca.gov/applicants/application.shtml"
+          },
+          {
+            "label": "New York OT requirements",
+            "href": "https://www.op.nysed.gov/professions/occupational-therapists/license-requirements"
+          }
+        ]
+      },
+      {
+        "name": "ACOTE entry-level program and NBCOT OTR examination",
+        "officialScope": "ACOTE lists accredited OT programs. NBCOT sets exam eligibility, including a separate route for internationally educated candidates.",
+        "workplaceBoundary": "NBCOT certification is not itself a state license. The OTA credential is a separate route and is not an aide qualification.",
+        "verificationTips": "Check program accreditation and degree level, the NBCOT eligibility rules, and the destination state's license requirements.",
+        "officialLinks": [
+          {
+            "label": "ACOTE program directory",
+            "href": "https://acoteonline.org/all-schools/"
+          },
+          {
+            "label": "NBCOT eligibility",
+            "href": "https://www.nbcot.org/get-certified/eligibility"
+          }
+        ]
+      },
+      {
+        "name": "Aide and support assignments",
+        "officialScope": "California sets rules for OT aide supervision. New York does not recognize OT aide as a professional title and prohibits unlicensed staff from providing professional services.",
+        "workplaceBoundary": "An employer's training checklist does not confer an OT or OTA license. Assigned activities and permitted supervision vary with state and setting.",
+        "verificationTips": "Read the local board guidance and compare it with the proposed written duties.",
+        "officialLinks": [
+          {
+            "label": "California supervision FAQ",
+            "href": "https://bot.ca.gov/forms_pubs/supervision_faqs.shtml"
+          },
+          {
+            "label": "New York practice FAQ",
+            "href": "https://www.op.nysed.gov/professions/occupational-therapists/practice-issues-faqs"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Before signing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Hours",
+        "question": "What hours are guaranteed and how are overtime and canceled visits handled?"
+      },
+      {
+        "label": "Training",
+        "question": "Which assigned tasks are taught, documented and supervised?"
+      },
+      {
+        "label": "Clinical responsibility",
+        "question": "Who evaluates, changes the care plan and resolves a failed setup?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build two safe portfolios",
+    "summary": "Choose a track and make four separate paper artifacts using publicly available resources. Do not collect patient information, practice treatment, claim credentials or submit a real clinical assessment. These pieces demonstrate research and communication, not eligibility to practice.",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "Therapist exploration",
+        "badge": "Clinical reasoning as a learner",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use BLS's occupational therapist profile to make a one-page map of three work settings and one example of participation in each. Cite the profile and mark every case as an illustrative scenario; completion means three distinct settings and three corresponding activities. Public input: https://www.bls.gov/ooh/healthcare/occupational-therapists.htm."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the ACOTE directory to compare two entry-level programs. Produce a two-column table with degree, accreditation status and a link for each, plus a note to verify costs and admissions directly. Completion requires both program records and the date checked. Public input: https://acoteonline.org/all-schools/."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the NBCOT eligibility page and one state licensing page. Draw a four-step education-to-license timeline that distinguishes exam eligibility, certification and state authorization. Add the actual source links and one uncertainty requiring confirmation. Public input: https://www.nbcot.org/get-certified/eligibility and https://www.op.nysed.gov/professions/occupational-therapists/license-requirements."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a one-page fictional activity-analysis reflection: the person's stated goal, two environmental factors, two questions for a qualified clinician and one boundary on your own role. Do not diagnose or prescribe. Check that each element appears and no real personal information is used. Public input: https://www.bls.gov/ooh/healthcare/occupational-therapists.htm. Start from the BLS duties and work-environment sections to select an activity and the setting; the scenario and questions are your own paper exercise."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "Support exploration",
+        "badge": "Operations and handoff",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the O*NET aide task list to sort six duties into room preparation, inventory and clerical support. Make a three-column worksheet with two tasks in each category and a source link. Mark that state rules may narrow the assignment. Public input: https://www.onetcenter.org/dl_files/database/db_31_0_csv/task_statements.csv. In the Task Statements CSV, filter O*NET-SOC Code 31-2012.00 and read the Task column; a task statement can contain multiple distinct duties."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use California's supervision FAQ and New York's practice FAQ to produce a two-state boundary card: one documented rule for each and one question about an employer's written assignment. Completion means both sources are linked and neither state's rule is presented as national law. Public input: https://bot.ca.gov/forms_pubs/supervision_faqs.shtml and https://www.op.nysed.gov/professions/occupational-therapists/practice-issues-faqs."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a paper-only inventory sheet for five fictional supplies. Include item, starting count, amount used, remaining count and a reporting contact. Check arithmetic for each row and flag one missing item; no real supply ordering or cleaning is involved. Public input: https://www.onetcenter.org/dl_files/database/db_31_0_csv/task_statements.csv."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Draft a short simulated shift handoff from your inventory sheet: ready items, one unresolved shortage, the person to notify and the next confirmation needed. Check all four elements are present and exclude clinical interpretation or treatment advice. Public input: https://www.onetonline.org/link/summary/31-2012.00#Tasks."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions separately",
+    "summary": "Choose statements that describe what you want to investigate. These are prompts for evidence, not a score or a prediction of success. A skill can be learned; a working condition is something to examine in a real offer.",
+    "skillsHeading": "Skills to develop",
+    "skillsOptions": [
+      {
+        "id": "s1",
+        "label": "Notice task detail",
+        "summary": "Describe an activity in observable steps instead of guessing why it was difficult.",
+        "interviewQuestions": [
+          "How are new staff taught to report an observation?"
+        ]
+      },
+      {
+        "id": "s2",
+        "label": "Communicate a handoff",
+        "summary": "State what is ready, what is missing and whom you informed.",
+        "interviewQuestions": [
+          "What does a useful shift handoff contain?"
+        ]
+      },
+      {
+        "id": "s3",
+        "label": "Learn professional boundaries",
+        "summary": "Identify which decisions require a licensed professional and when to stop and report.",
+        "interviewQuestions": [
+          "How are assignments and escalation routes explained?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to examine",
+    "conditionsOptions": [
+      {
+        "id": "c1",
+        "label": "Time before entry",
+        "summary": "Compare graduate study and fieldwork with a support role's job-specific training.",
+        "interviewQuestions": [
+          "What are the dates and costs of the required training?"
+        ]
+      },
+      {
+        "id": "c2",
+        "label": "Physical work",
+        "summary": "Consider time standing, setup, moving around the facility and the employer's safe handling practices.",
+        "interviewQuestions": [
+          "What physical tasks are in this job and what equipment is provided?"
+        ]
+      },
+      {
+        "id": "c3",
+        "label": "Clinical responsibility",
+        "summary": "Consider whether you want responsibility for clinical decisions or prefer an operational support role.",
+        "interviewQuestions": [
+          "Who makes the plan and who can change it?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "How are new staff trained?"
+    ],
+    "crossTrackNote": "Skills and conditions are separate lists; selecting an item in one does not determine the other.",
+    "offlinePrintHint": "Print the lists and bring your own questions to a program or employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with an occupational task table",
+    "summary": "Choose one track. Find the records by occupation code and Task ID, or use the offline card. Work only on paper; no patient contact or treatment.",
+    "publicLinksHeading": "Public source and license: ",
+    "publicLinks": [
+      {
+        "label": "O*NET 31.0 Task Statements CSV",
+        "href": "https://www.onetcenter.org/dl_files/database/db_31_0_csv/task_statements.csv"
+      },
+      {
+        "label": "CC BY 4.0 license",
+        "href": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "label": "Database content license and attribution",
+        "href": "https://www.onetcenter.org/license_db.html"
+      }
+    ],
+    "factSummaryHeading": "Offline table card: ",
+    "factSummary": "Columns: O*NET-SOC Code, Task ID, Task, Task Type and Date. The therapist record 29-1122.00 / 349 is Core, dated 08/2021, and describes evaluating abilities and information for rehabilitation goals. The aide record 31-2012.00 / 9403 is Core, dated 08/2020, and describes preparing work areas, materials and equipment and maintaining supply inventory. A second aide record, 9407, dated 08/2020, describes clerical work including restocking or scheduling. These paraphrases are not delegation rules; state law and employer assignments govern actual work. This exercise adapts O*NET 31.0 Database task information from the U.S. Department of Labor, Employment and Training Administration, under CC BY 4.0; FermatMind has paraphrased and added the paper case. USDOL/ETA has not approved or endorsed these changes. O*NET® is a USDOL/ETA trademark.",
+    "taskA": {
+      "title": "Track A: map the professional work",
+      "instruction": "Identify both code and task-ID pairs, Core status and dates. Explain what task 349 contributes to a therapist's work and who may perform a real clinical evaluation or choose a treatment plan. Do not assess a person."
+    },
+    "taskB": {
+      "title": "Track B: make a support handoff",
+      "instruction": "Identify both code and task-ID pairs, Core status and dates. On a paper inventory checklist based on task 9403, mark one fictional missing supply and tell the designated supervisor. Explain how task 9407 relates to a separate desk duty and what determines whether an actual assignment is permitted."
+    },
+    "rubricTitle": "Check each track",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Pass your chosen track when both common checks and both checks for that track are met.",
+    "rubricItems": [
+      "Common: Match therapist 29-1122.00 to 349 and aide 31-2012.00 to 9403.",
+      "Common: Identify both as Core and distinguish dates 08/2021 and 08/2020 respectively.",
+      "Track A: Explain that 349 concerns evaluating abilities and information for rehabilitation goals.",
+      "Track A: Reserve actual clinical evaluation and treatment decisions for an authorized professional under applicable law.",
+      "Track B: Use 9403 for a paper inventory, flag a missing item and report it to the supervisor.",
+      "Track B: Identify 9407 as desk support and check the actual state rules and employer assignment."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "The therapist record pairs 29-1122.00 with task 349, marked Core and dated 08/2021. The aide record pairs 31-2012.00 with task 9403, also Core but dated 08/2020. Task 349 describes evaluating abilities and information to establish realistic rehabilitation goals. I can compare the table on paper, but I cannot evaluate a real person or choose treatment simply because I read it. A qualified professional must make actual clinical decisions under the governing state and workplace rules.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The therapist pair is 29-1122.00 and 349, Core, dated 08/2021; the aide pair is 31-2012.00 and 9403, Core, dated 08/2020. For 9403 I would make a paper list of room supplies, mark a fictional missing item and report the shortage to the designated supervisor. Record 9407 describes desk duties such as scheduling or restocking. The table is not a delegation rule: state law and the employer's assignment decide which actual support tasks are permitted."
+  },
+  "tools": {
+    "title": "Choose the next useful step",
+    "summary": "You do not need to take every assessment. Pick the tool that addresses your current question, then use your notes to explore programs or actual job descriptions.",
+    "cards": [
+      {
+        "id": "h",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "accent",
+        "title": "Explore interests",
+        "description": "Use the Holland interest assessment if you are still choosing a direction.",
+        "purposeHint": "Identify activities you want to explore.",
+        "ctaLabel": "Explore interests",
+        "href": "/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "c",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Examine work preferences",
+        "description": "Use the career assessment when your question is about working style and conditions.",
+        "purposeHint": "Consider how you prefer to work.",
+        "ctaLabel": "Explore work style",
+        "href": "/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two occupations",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Change the two occupations when a different decision needs attention.",
+        "purposeHint": "See another side-by-side comparison.",
+        "ctaLabel": "Compare careers",
+        "href": "/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "Next action",
+        "tone": "roleB",
+        "title": "Keep an exploration worksheet",
+        "description": "Record questions, evidence and follow-up actions before an interview or program visit.",
+        "purposeHint": "Turn research into a next step.",
+        "ctaLabel": "Open worksheet",
+        "href": "/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Occupational therapists",
+        "href": "/career/jobs/occupational-therapists"
+      },
+      {
+        "label": "Occupational therapy aides",
+        "href": "/career/jobs/occupational-therapy-aides"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "0",
+      "question": "Are an OT aide and an OT assistant the same?",
+      "answer": "No. An occupational therapy assistant is a distinct occupation with its own education, state authorization and supervision requirements. An aide or support worker performs assigned support duties, which can be narrower depending on the state. Check the actual job description and the state regulator; a similar title does not establish clinical authority."
+    },
+    {
+      "id": "1",
+      "question": "Can an aide become an occupational therapist?",
+      "answer": "Yes, by completing the education, examination and state licensing pathway; experience as an aide alone does not confer a license. A support job can help you investigate the setting and learn operational vocabulary. Compare ACOTE program status, prerequisites, total net cost and fieldwork arrangements before enrolling, and verify the rules in the state where you intend to practice."
+    },
+    {
+      "id": "2",
+      "question": "Which occupation earns more?",
+      "answer": "In May 2025 the national OEWS median was $100,330 for therapists and $39,160 for aides. The statistic covers wage and salary employees, not a particular offer. A contract can include base pay, guaranteed hours, overtime or shift differentials and benefits; compare those items over the same time period. Ask whether the employer includes experience, scope and credentials in its pay bands. Avoid an offer that promises a clinical learning pathway but assigns only repetitive errands without training or a named supervisor. Compare paid hours, benefits, commuting, education cost and debt alongside gross pay."
+    },
+    {
+      "id": "3",
+      "question": "Do both jobs require a license?",
+      "answer": "Occupational therapists require state licensure; aide or support-worker assignments are governed differently. California sets supervision requirements for aides. New York says unlicensed people cannot provide professional OT services and cautions against the OT aide title. The job title alone does not resolve whether a particular task is permitted; read the local board guidance and the actual employer assignment."
+    },
+    {
+      "id": "4",
+      "question": "What is the biggest education difference?",
+      "answer": "A current U.S. entry-level OT route generally involves an ACOTE-accredited master’s or doctoral program, fieldwork and the NBCOT pathway before meeting state requirements. BLS describes high school or equivalent and on-the-job training as typical for aides. Compare tuition net of grants and borrowing, time without full-time wages, and fieldwork costs against earlier potential earnings in a support role. Existing state-recognized credentials and international education have separate rules."
+    },
+    {
+      "id": "5",
+      "question": "Can software or AI replace these jobs in 2026?",
+      "answer": "Software can assist with structured scheduling, checklists and drafting, but a generated note must be checked against the actual record and workplace policy. A licensed therapist remains responsible for clinical evaluation, intervention and professional documentation; a support worker still needs to notice a missing item and report it. Do not put identifiable patient information into an unapproved tool, and do not infer a replacement percentage from these workflow examples."
+    },
+    {
+      "id": "6",
+      "question": "Which role is a better fit for a first look at rehabilitation?",
+      "answer": "A support job can provide a closer view of the environment with a shorter typical entry route; it will not let you independently practice occupational therapy. The therapist route fits a goal of taking clinical responsibility but requires a longer educational and licensing commitment. Compare the daily work, physical demands, finances and supervision in an actual opportunity rather than relying only on the titles."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "primary",
+      "title": "Sources and boundaries",
+      "links": [
+        {
+          "label": "BLS occupational therapists",
+          "href": "https://www.bls.gov/ooh/healthcare/occupational-therapists.htm"
+        },
+        {
+          "label": "BLS aides and assistants",
+          "href": "https://www.bls.gov/ooh/healthcare/occupational-therapy-assistants-and-aides.htm"
+        },
+        {
+          "label": "O*NET therapist wages, BLS 2025",
+          "href": "https://www.onetonline.org/link/localwages/29-1122.00?st=CA"
+        },
+        {
+          "label": "O*NET aide wages, BLS 2025",
+          "href": "https://www.onetonline.org/link/localwages/31-2012.00?st=CA"
+        },
+        {
+          "label": "OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "California supervision",
+          "href": "https://bot.ca.gov/forms_pubs/supervision_faqs.shtml"
+        },
+        {
+          "label": "New York practice FAQ",
+          "href": "https://www.op.nysed.gov/professions/occupational-therapists/practice-issues-faqs"
+        },
+        {
+          "label": "ACOTE directory",
+          "href": "https://acoteonline.org/all-schools/"
+        },
+        {
+          "label": "NBCOT eligibility",
+          "href": "https://www.nbcot.org/get-certified/eligibility"
+        },
+        {
+          "label": "O*NET 31.0 task statements, CSV",
+          "href": "https://www.onetcenter.org/dl_files/database/db_31_0_csv/task_statements.csv"
+        },
+        {
+          "label": "O*NET 31.0 database license",
+          "href": "https://www.onetcenter.org/license_db.html"
+        },
+        {
+          "label": "CC BY 4.0",
+          "href": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    }
+  ]
+}

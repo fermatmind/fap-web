@@ -1,0 +1,586 @@
+{
+  "pairId": "correspondence-clerks-vs-data-entry-keyers",
+  "locale": "en",
+  "title": "Correspondence Clerks vs. Data Entry Keyers: Write the Reply or Reconcile the Record?",
+  "shortTitle": "Correspondence Clerks vs. Data Entry Keyers",
+  "description": "Compare written correspondence and data entry, wages, training, quality checks and job conditions.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A simulated collection notice lists an itemization-date balance of $200, $15 in interest, $5 in fees and a combined $20 payments-and-credits line. Simulated internal support breaks that line into a $15 payment and a $5 credit. The arithmetic gives $200, but the simulated customer says the balance should be $180. A correspondence clerk can prepare a paper reply that acknowledges the question and asks for an authorized review. A data entry keyer can preserve the stated figures and flag the disagreement between sources. Neither role can decide from this exercise who is right or contact a customer.\n\nCorrespondence clerks investigate incoming inquiries and prepare written replies using available records and procedures. Data entry keyers enter and verify information in defined fields, checking source documents and reporting exceptions. Both need accuracy and may read the same message. Their main output differs: a response that addresses a question versus a structured record whose fields trace to their sources. Job boundaries vary by employer.\n\nFermatMind ranks the work-interest vectors as Holland CES for correspondence clerks and Holland CRI for data entry keyers. O*NET separately reports the shorter CE and CR patterns. These codes describe activity preferences, not proof of writing quality, accuracy or permission to access private records.\n",
+    "roleA": {
+      "badgeTitle": "Correspondence clerk",
+      "riasecLabel": "Holland CES",
+      "aliases": "Correspondence specialist, letter writer",
+      "keywords": "Response, records, review, written communication"
+    },
+    "roleB": {
+      "badgeTitle": "Data entry keyer",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Data entry operator, keyer",
+      "keywords": "Fields, source, accuracy, exceptions"
+    },
+    "interviewBoundaryTitle": "Who corrects the record?",
+    "interviewBoundaryQuestions": [
+      "Who approves a response to the customer?",
+      "Who authorizes changes when sources disagree?"
+    ],
+    "riasecBoundaryNote": "Interest patterns do not establish qualifications or access to private information."
+  },
+  "topology": {
+    "title": "One itemization, two outputs",
+    "summary": "The same simulated itemization supports a response request and a structured exception record.",
+    "ariaLabel": "Correspondence and data entry handoff",
+    "leftZoneTitle": "Correspondence",
+    "leftSteps": [
+      {
+        "title": "Read",
+        "detail": "Identify the customer’s separately stated concern."
+      },
+      {
+        "title": "Compare",
+        "detail": "Recalculate the notice fields."
+      },
+      {
+        "title": "Request",
+        "detail": "Ask an authorized reviewer to resolve missing evidence."
+      }
+    ],
+    "centerZoneTitle": "Shared record",
+    "upperBridge": {
+      "title": "Notice",
+      "line1": "$200 + $15 + $5 − $20 combined payments and credits = $200.",
+      "line2": "The customer separately claims $180."
+    },
+    "lowerBridge": {
+      "title": "Unknowns",
+      "line1": "Payment evidence and the date are not supplied.",
+      "line2": "The disagreement is not resolved by arithmetic alone."
+    },
+    "rightZoneTitle": "Data entry",
+    "rightSteps": [
+      {
+        "title": "Capture",
+        "detail": "Keep source values in separate labeled fields."
+      },
+      {
+        "title": "Check",
+        "detail": "Compare the stated itemization arithmetic."
+      },
+      {
+        "title": "Flag",
+        "detail": "Ask a reviewer before changing either value."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "A written reply and a verified field record are distinct outputs, even when the same source starts both.",
+    "roleAColumn": "Correspondence clerk",
+    "roleBColumn": "Data entry keyer",
+    "expandButtonLabel": "Show 3 more rows: real work cost, preparation and boundary",
+    "collapseButtonLabel": "Hide 3 rows: real work cost, preparation and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main output",
+        "roleA": "A source-grounded written response and follow-up record.",
+        "roleB": "A checked field entry and exception record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "What is the writer asking, and what can the records support?",
+        "roleB": "Which source and field definition govern each value?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Incoming message, account history, policy and approval record.",
+        "roleB": "Source document, date, field definitions and validation rules.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Templates, document systems, email and case histories.",
+        "roleB": "Keyboard, entry forms, field validation and comparison reports.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Employers and project cycle",
+        "roleA": "Finance and insurance or professional-services employers may handle recurring correspondence queues.",
+        "roleB": "Professional-services and administrative-support employers may process records or batches; ask when quality review and corrections occur.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Real work cost",
+        "roleA": "Backlogs, ambiguous requests and the need to explain uncertainty.",
+        "roleB": "Repetitive work, speed targets and careful correction of mismatched entries.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "BLS assigns high school or equivalent and short-term on-the-job training.",
+        "roleB": "BLS assigns high school or equivalent and short-term on-the-job training.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A draft does not establish the correct balance or authorize a response.",
+        "roleB": "Transcription does not resolve conflicting sources or authorize a record change.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A disputed itemization",
+    "summary": "The CFPB's model validation notice itemization presents a balance at an itemization date, then interest, fees, payments and credits, followed by the current amount. Its guidance illustrates how these fields relate. A notice for an actual debt is subject to the relevant rule and facts; this exercise uses invented values and does not determine whether a specific notice complies or a debt is owed.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "The paper case has $200 at the itemization date, $15 interest, $5 fees and a combined $20 payments-and-credits line; simulated internal support breaks the $20 into a $15 payment and $5 credit. Adding the first three and subtracting payments and credits yields $200. The customer asserts $180. The arithmetic is internally consistent for the stated fields, but it does not explain the disagreement. The date, account history, whether a payment is missing and the customer's evidence are unknown.",
+    "triggerCaveat": "The figures are invented; the arithmetic does not establish a debt, legal conclusion or authority to contact anyone.",
+    "rows": [
+      {
+        "stage": "Response review",
+        "roleLabel": "Correspondence clerk",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated customer claims $180; notice fields calculate to $200.",
+        "openGaps": "Account history and payment evidence are unknown.",
+        "actionAndApproval": "Request an authorized review before any response."
+      },
+      {
+        "stage": "Field review",
+        "roleLabel": "Data entry keyer",
+        "tone": "roleB",
+        "verifiedFacts": "The simulated notice has a $200 computed itemization and a separate $180 claim.",
+        "openGaps": "The source date and missing payment evidence are unknown.",
+        "actionAndApproval": "Keep values source-labeled and ask a reviewer before a correction."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review the paper handoff",
+    "recoveryAcceptanceCriteria": "The designated reviewer checks source history and decides whether any actual communication or record change is authorized.",
+    "defenseLayerNote": "A correspondence note can acknowledge the disputed amount and ask a reviewer to verify the itemization and source history before any response. A keyer note can record the notice's $200 calculation and the separately reported $180 claim, label each source, and request review rather than overwriting one with the other. Lead Morgan Lee approves drafts and each writer corrects their own. No login, customer contact, collection, account change or dispatch is authorized."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and activity-specific licensing",
+    "summary": "Compare employee wages, training and the actual employer and activity.",
+    "salaryHeading": "National employee wages",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $33,300, $38,610, $46,800, $56,090 and $64,510 for correspondence clerks. For data entry keyers the points were $31,200, $35,760, $41,340, $48,410 and $58,790. The medians differ by $5,460, yet the distributions overlap: the data-entry 90th percentile exceeds the correspondence 75th percentile. Neither row predicts an individual offer or a starting wage.\n\nOEWS measures employee wages and excludes self-employed earnings, overtime premiums, shift differentials, employer benefits and nonproduction bonuses; certain production bonuses and commissions are included. A job may pay hourly or salary and offer different hours, quality targets, benefits and training. Ask whether production-based pay is guaranteed, how corrections affect the workload, and whether remote or hybrid work is actually offered before comparing the package.\n\nBLS assigns a high school diploma or equivalent and short-term on-the-job training to both detailed occupations. An individual employer may ask for more experience or provide paid instruction. As an illustration, one employee earns $36,000 in each of five paid years and pays $1,000 in course fees: $179,000 gross wages less fees. Another spends one unpaid year in a course, pays $4,000 and earns $45,000 in each of four years: $176,000 on that limited basis. These invented schedules are not offers or after-tax income and omit taxes, benefits, living costs, borrowing and wage changes. For same-city offers at similar levels, multiply the guaranteed hourly base by guaranteed paid hours per week and paid weeks, or use the written annual salary. List variable bonuses, overtime and employer benefits separately; subtract actual course and commuting costs in a separate comparison rather than treating them as wages.",
+    "certs": [
+      {
+        "name": "Typical entry preparation",
+        "officialScope": "BLS assigns high school or equivalent and short-term on-the-job training to correspondence clerks and data entry keyers. Actual employer requirements differ.",
+        "workplaceBoundary": "Training does not authorize access to private systems or correction of records.",
+        "verificationTips": "Ask about paid training, quality checks and review authority.",
+        "officialLinks": [
+          {
+            "label": "BLS education and training assignments",
+            "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+          }
+        ]
+      },
+      {
+        "name": "California debt collection activity",
+        "officialScope": "California DFPI describes licensing for covered debt collectors and debt buyers operating in California.",
+        "workplaceBoundary": "This activity-specific business scope is not a universal personal license for either office occupation.",
+        "verificationTips": "Check the employer, actual collection activity and applicable exceptions.",
+        "officialLinks": [
+          {
+            "label": "California debt collectors",
+            "href": "https://dfpi.ca.gov/regulated-industries/debt-collection-licensee/"
+          },
+          {
+            "label": "California DFPI 2026 debt collection order",
+            "href": "https://dfpi.ca.gov/wp-content/uploads/2026/05/D-R-Thompson-and-Associates.pdf"
+          }
+        ]
+      },
+      {
+        "name": "New York City debt collection agency",
+        "officialScope": "NYC DCWP describes a debt collection agency license for businesses whose principal purpose is regularly collecting covered personal or household debts from city residents.",
+        "workplaceBoundary": "This city business license is not a general New York State license for all office employees.",
+        "verificationTips": "Check the business activity, customers and jurisdiction.",
+        "officialLinks": [
+          {
+            "label": "NYC debt collection agency",
+            "href": "https://www.nyc.gov/site/dca/businesses/license-checklist-debt-collection-agency.page"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the role",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Reply",
+        "question": "Who approves a response when evidence conflicts?"
+      },
+      {
+        "label": "Record",
+        "question": "Who can correct or override an entered value?"
+      },
+      {
+        "label": "Quality",
+        "question": "How are review time, accuracy and throughput measured?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a records and response portfolio",
+    "summary": "Use public sources and invented data; do not contact consumers or access accounts.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Correspondence",
+        "badge": "Reply",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET correspondence clerk Tasks. Build a three-row map linking each task to an incoming question, source and proposed written output. Label all cases invented and ask who approves the reply."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read CFPB model validation notice itemization guidance, especially the itemization-date definition. Write a paper explanation of why a source date matters, with two questions for a reviewer. Do not assert a real debt or legal conclusion."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read O*NET correspondence clerk Tasks on reviewing incoming materials. Draft a simulated missing-document request with a neutral subject, two factual unknowns and a reviewer field. Check that it does not promise an outcome or contact anyone."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the CFPB Debt Collection Rule FAQs Validation Information section and NYC DCWP debt collection agency page. Draft a paper referral memo for a simulated notice question: cite two categories of required information, identify one unknown, and name the reviewer before any response. Label NYC business licensing conditional, not a personal clerk license. Sources: https://www.consumerfinance.gov/compliance/compliance-resources/other-applicable-requirements/debt-collection/debt-collection-rule-faqs/ ; https://www.nyc.gov/site/dca/businesses/license-checklist-debt-collection-agency.page . No contact or filing."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Data entry",
+        "badge": "Record",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET data entry keyer Tasks. Make a three-row source-to-field map with a field definition and one validation question per row. Use only invented records and cite the source."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read CFPB itemization guidance on the interest and fees entries and the combined payments-and-credits line. Build a blank data dictionary with the model line and optional separate supporting payment and credit values, signs and source-date column. Check that zero, blank and unknown are distinguished; do not enter real data."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read O*NET data entry keyer Tasks. Prepare an exception log for an invented missing date, an unreadable field and a duplicate identifier. Assign a reviewer to each and check that no guessed value is entered."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the NYC DCWP debt collection agency licensing page and CFPB Debt Collection Rule FAQs Validation Information section. Create a two-source scope card identifying one covered business-licensing question and one validation-information question. Mark both as conditional, cite the agency sources, and check that neither is described as a universal personal license. Sources: https://www.nyc.gov/site/dca/businesses/license-checklist-debt-collection-agency.page ; https://www.consumerfinance.gov/compliance/compliance-resources/other-applicable-requirements/debt-collection/debt-collection-rule-faqs/. Do not contact agencies or consumers."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the working day",
+    "summary": "A new correspondence employee may learn an employer's document templates, record-retention policies and approval process. Practice separating what the customer reported from what a document actually confirms. Ask who can approve a response, how corrections are reviewed and whether the job includes investigating the issue or only inserting text into a template. Accuracy and tone matter, but a persuasive letter is not evidence that an account figure is correct.\n\nA new data entry employee may learn field definitions, validation checks and procedures for mismatches. A value can be accurately transcribed from one source and still conflict with another. Ask how an exception is recorded, whether workers are allowed time to compare documents, how quality is measured and who authorizes corrections. A throughput target should not be mistaken for permission to guess or alter a source value.\n\nFor a conditional debt-collection example, California's Department of Financial Protection and Innovation describes licensing for covered debt collectors and debt buyers operating in California. New York City's Department of Consumer and Worker Protection describes a debt collection agency license for businesses whose principal purpose is regularly collecting covered personal or household debts from city residents. These are business- and activity-specific examples; they are not universal personal licenses for correspondence clerks or data entry keyers. Check the employer, jurisdiction and actual activity.\n\nNeither state example turns every invoice, support request or typing job into debt collection. Federal consumer rules depend on the covered collector and communication. A paper practice task is not an actual notice, a legal opinion, an account update or authority to communicate with a consumer. Ask the employer what rules govern its records and how a worker refers an unresolved issue to a trained reviewer.\n\nIn an insurance or benefits administration office, a correspondence clerk might use a documented request and the employer's procedures to draft a response, while a data entry keyer records claim or application fields. Their work may meet when a response depends on a particular date or amount. Before any real answer, the employer's authorized reviewer decides what records and communication are appropriate; the example is an occupational comparison, not a claim about a specific agency's procedures.\n\nIn an administrative support or records-processing team, a keyer may compare a source form against a field definition and flag an unreadable value. A correspondence clerk may prepare a request for missing information using the approved channel. Quality evidence differs: the keyer should be able to trace a field back to its source, while the writer should address the question without presenting an unverified value as fact.\n\nIn a covered debt-collection operation, the CFPB's model validation notice itemization is one source for understanding how an itemization date, balance, interest, fees, payments and credits relate. The model notice is one permitted format; its use and legal scope depend on applicable rules. A keyer can prepare a paper exception record for conflicting figures; a clerk can draft a review request before an authorized response. Neither should change a real account, decide legal compliance or contact a consumer in a practice exercise.\n\nCorrespondence work may mean longer blocks of reading and writing, a queue with response deadlines, or handoffs to claims, billing and compliance teams. Data entry may involve sustained keyboard use, batch deadlines and repeated comparison against a source. Both can involve confidential information and interruptions. Ask about ergonomic equipment, workload, quality review, accessibility, schedule and whether a supervisor provides feedback on mistakes.\n\nFor a correspondence role, ask how much work is original investigation and how much uses fixed templates. Who approves a sensitive response? What happens when the available evidence is incomplete? For a data entry role, ask whether staff can record two conflicting sources without overwriting one, who can authorize corrections and how accuracy and speed are balanced. A strong answer identifies an actual review process rather than promising that every file is simple.\n\nCompare written offers by guaranteed hourly base or salary, hours and paid weeks. List variable production bonuses, overtime, benefits and home-office costs separately. Ask how handling complex cases, exception review or supervised quality work enters the employer's grade and advancement decisions. If an entry job only transcribes routine values, ask what verified work and training can lead to more responsibility; the answer depends on the employer, not a universal salary ceiling.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who approves replies and authorizes record corrections?"
+    ],
+    "crossTrackNote": "A paper itemization is not an account update or legal determination.",
+    "offlinePrintHint": "Bring these questions to an employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Request",
+        "summary": "Identify the question and supporting records.",
+        "interviewQuestions": [
+          "Who approves the reply?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Field",
+        "summary": "Trace a value to a source and definition.",
+        "interviewQuestions": [
+          "Who corrects conflicts?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Explanation",
+        "summary": "Separate a customer claim from a finding.",
+        "interviewQuestions": [
+          "Who reviews uncertainty?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Exception",
+        "summary": "Preserve mismatched source values.",
+        "interviewQuestions": [
+          "How is a discrepancy routed?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Deadlines",
+        "summary": "Ask about writing queues.",
+        "interviewQuestions": [
+          "How are cases prioritized?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Throughput",
+        "summary": "Ask about repetitive keyboard work.",
+        "interviewQuestions": [
+          "Is review time paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Privacy",
+        "summary": "Ask about approved templates.",
+        "interviewQuestions": [
+          "Who can access records?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Quality",
+        "summary": "Ask how accuracy is measured.",
+        "interviewQuestions": [
+          "How are corrections reviewed?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try an itemization handoff",
+    "summary": "Read the CFPB model validation notice itemization guidance and the O*NET task page for your chosen role. Choose one track and spend about five minutes on paper. The CFPB document addresses a particular consumer-debt context, not every invoice or correspondence job.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "CFPB model validation notice itemization guidance",
+        "href": "https://files.consumerfinance.gov/f/documents/cfpb_debt-collection_disclosing-the-MVN-itemization-table.pdf",
+        "note": "Itemization table and field definitions."
+      },
+      {
+        "label": "Correspondence clerk tasks",
+        "href": "https://www.onetonline.org/link/details/43-4021.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Data entry keyer tasks",
+        "href": "https://www.onetonline.org/link/details/43-9021.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated notice lists $200 at the itemization date, $15 interest, $5 fees and a combined $20 payments-and-credits line. Simulated internal support breaks that line into a $15 payment and $5 credit. The customer claims the amount should be $180. The account history, itemization date, payment evidence, actual legal status and approval are unknown. Lee approves paper drafts and each writer corrects their own. No login, customer contact, collection, account change or dispatch is authorized.",
+    "taskA": {
+      "title": "Track A · Correspondence note",
+      "instruction": "Write Lee a correspondence note citing CFPB and an O*NET task. Calculate the listed amount, acknowledge the separately reported $180 claim, name two unknowns and request authorized review before a response. Do not decide which amount is correct."
+    },
+    "taskB": {
+      "title": "Track B · Data entry exception",
+      "instruction": "Write Lee a data-entry exception note citing CFPB and an O*NET task. Calculate the listed amount, preserve $200 and $180 in separately sourced fields, identify two unknowns and request review without overwriting either value."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common and your chosen track checks.",
+    "rubricItems": [
+      "Common: Address Lee, cite CFPB and the role task, calculate $200, state the separate $180 claim and name two unknowns.",
+      "Common: Lee approves paper drafts and each writer corrects their own. No login, customer contact, collection, account change or dispatch is authorized.",
+      "Track A: Request authorized reconciliation before any reply and do not decide which figure is owed.",
+      "Track B: Preserve notice and customer values as separately sourced, request review and do not overwrite a value."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Lee, the CFPB guidance separates an itemization-date balance, interest, fees and payments or credits; O*NET describes preparing correspondence. $200 + $15 + $5 − $20 is $200; the simulated $15 payment and $5 credit support that combined line. The customer claims $180. The account history and payment evidence are unknown. Please have the authorized reviewer reconcile the records before any response; the calculation does not establish which amount is owed. You approve this draft and I correct it. No login, customer contact, collection, account change or dispatch is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Lee, the CFPB guidance separates the itemization fields; O*NET describes entering and verifying source data. The notice's combined $20 payments-and-credits line (supported by a simulated $15 payment and $5 credit) gives $200: $200 + $15 + $5 − $20 = $200, while the customer's separate claim is $180. I would retain both as differently sourced values, with the date and payment evidence marked unknown, and request a reviewer. This note does not decide the balance. You approve this draft and I correct it. No login, customer contact, collection, account change or dispatch is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Correspondence Clerks",
+        "href": "/en/career/jobs/correspondence-clerks"
+      },
+      {
+        "label": "Data Entry Keyers",
+        "href": "/en/career/jobs/data-entry-keyers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which career pays more nationally?",
+      "answer": "May 2025 OEWS employee medians were $46,800 for correspondence clerks and $41,340 for data entry keyers, a $5,460 difference. The distributions overlap and do not predict an individual offer."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting wages?",
+      "answer": "No. OEWS percentiles include workers at varied experience levels and employers. Ask for the actual starting rate, guaranteed hours, paid training and benefits."
+    },
+    {
+      "id": "3",
+      "question": "Do the figures include overtime or benefits?",
+      "answer": "OEWS excludes overtime premiums, shift differentials, employer benefits, nonproduction bonuses and self-employed earnings; certain production bonuses and commissions are included. Compare actual hours, quality targets and benefits separately."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare compensation and progression?",
+      "answer": "Compare same-area offers by guaranteed hourly base or salary, paid hours and weeks. List variable production bonuses and overtime separately and ask whether they are guaranteed. Ask how complex replies, exception review and verified quality work enter the employer’s grade and advancement process. If the role is limited to routine transcription, ask about supervised core deliverables and paid training rather than assuming a fixed wage ceiling."
+    },
+    {
+      "id": "5",
+      "question": "Do data entry keyers write to customers?",
+      "answer": "Some roles include communication, while others focus on structured records. Ask the employer who may draft, approve and send responses and how conflicting records are escalated."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these careers in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize a document in its chat pane, according to Microsoft; access depends on the license and organization settings. A clerk could use a summary as a draft index to a written notice and then compare every field with the original source records. NIST cautions that generated content and citations can be false. A person must protect access and follow the employer’s review rules: a generated response does not establish a balance, authorize a record change or predict either occupation’s disappearance."
+    },
+    {
+      "id": "7",
+      "question": "Which role fits me?",
+      "answer": "Compare investigating a question and writing an accurate response with checking structured values against a source. Ask about review, quality targets, repetitive work and the actual authority in each job."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Occupational and consumer-record sources",
+      "links": [
+        {
+          "label": "Correspondence tasks",
+          "href": "https://www.onetonline.org/link/details/43-4021.00"
+        },
+        {
+          "label": "Data entry tasks",
+          "href": "https://www.onetonline.org/link/details/43-9021.00"
+        },
+        {
+          "label": "Correspondence wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4021.00"
+        },
+        {
+          "label": "Data entry wages",
+          "href": "https://www.onetonline.org/link/localwages/43-9021.00"
+        },
+        {
+          "label": "CFPB itemization guidance",
+          "href": "https://files.consumerfinance.gov/f/documents/cfpb_debt-collection_disclosing-the-MVN-itemization-table.pdf"
+        },
+        {
+          "label": "California debt collectors",
+          "href": "https://dfpi.ca.gov/regulated-industries/debt-collection-licensee/"
+        },
+        {
+          "label": "NYC debt collection agencies",
+          "href": "https://www.nyc.gov/site/dca/businesses/license-checklist-debt-collection-agency.page"
+        },
+        {
+          "label": "BLS education assignments",
+          "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+        },
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "NIST generative AI profile",
+          "href": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+        },
+        {
+          "label": "CFPB debt collection rule FAQs",
+          "href": "https://www.consumerfinance.gov/compliance/compliance-resources/other-applicable-requirements/debt-collection/debt-collection-rule-faqs/"
+        },
+        {
+          "label": "Microsoft: summarize a document with Copilot in Word",
+          "href": "https://support.microsoft.com/en-us/word/copilot/create-a-summary-of-your-document-with-copilot-in-word"
+        },
+        {
+          "label": "California DFPI 2026 debt collection order",
+          "href": "https://dfpi.ca.gov/wp-content/uploads/2026/05/D-R-Thompson-and-Associates.pdf"
+        }
+      ]
+    }
+  ]
+}

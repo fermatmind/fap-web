@@ -1,0 +1,642 @@
+{
+  "pairId": "electrical-and-electronics-installers-and-repairers-transportation-equipment-vs-electronic-equipment-installers-and-repairers-motor-vehicles",
+  "locale": "en",
+  "title": "Transportation Equipment Electronics Workers vs. Motor Vehicle Electronics Installers: Fleet Records or Customer Work Orders?",
+  "shortTitle": "Transportation Equipment Electronics Workers vs. Motor Vehicle Electronics Installers",
+  "description": "Compare electronics work on fleet equipment and road vehicles through platform records, customer authorizations, work settings and U.S. pay.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "One company has a radio ticket for a locomotive and a device appointment for a service van. The names sound similar, but the rail shop needs a record tied to the named asset. The automotive shop needs a work order tied to the customer and exact vehicle. Transportation equipment electronics workers can service electronics on platforms such as rail and marine equipment. Motor vehicle electronics installers and repairers work on vehicle electronics such as audio, navigation or communications accessories. Pick the setting before you pick the job title. Supporting a fleet through shift handoffs feels different from explaining costs and authorized scope to a vehicle customer.",
+    "roleA": {
+      "badgeTitle": "Transportation Equipment Electronics Workers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Electronic Bench Technician, Locomotive Electrician",
+      "keywords": "Locomotive inspection report, asset register, equipment history"
+    },
+    "roleB": {
+      "badgeTitle": "Motor Vehicle Electronics Installers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Car Stereo Installer, Installation Technician",
+      "keywords": "Vehicle work order, fitment record, written estimate, supplemental authorization"
+    },
+    "interviewBoundaryTitle": "Get past the phrase installation technician",
+    "interviewBoundaryQuestions": [
+      "Which platforms and equipment are named in your fleet asset register, and how does an unfinished job pass to the next shift?",
+      "Who documents a customer’s approved scope when an installation estimate changes, and where does the shop record it?"
+    ],
+    "riasecBoundaryNote": "The same RCI order makes sense for two practical occupations with recordkeeping. Try the different paperwork and compare the pressure created by a fleet deadline or a customer appointment. The Holland letters identify the three highest dimensions in FermatMind’s occupational interest vector. Use them to compare what sounds engaging. Judge skill, training, eligibility and employer selection separately."
+  },
+  "topology": {
+    "title": "The work order starts with a different kind of customer",
+    "summary": "Fleet work can answer to an equipment owner and operating organization. A vehicle shop can answer to the person authorizing a recorded scope and price. The handoff gets much easier to follow once each record has its own identity.",
+    "ariaLabel": "The work order starts with a different kind of customer",
+    "leftZoneTitle": "Fleet package",
+    "leftSteps": [
+      {
+        "title": "Identify the fleet asset",
+        "detail": "Use the asset register to match the equipment request with the correct platform record and configuration revision."
+      },
+      {
+        "title": "Record the evidence",
+        "detail": "Write what has been documented and which review remains. Point to the named attachment rather than a vague ticket update."
+      },
+      {
+        "title": "Submit to fleet",
+        "detail": "The designated fleet reviewer reads the evidence within their role. Keep unverified entries open when the packet goes to the next shift."
+      }
+    ],
+    "centerZoneTitle": "Company service coordination",
+    "upperBridge": {
+      "title": "Fleet record",
+      "line1": "Exact asset, reference and review status",
+      "line2": "Operations sees which equipment record is in scope"
+    },
+    "lowerBridge": {
+      "title": "Vehicle record",
+      "line1": "Vehicle ID, approved scope and price record",
+      "line2": "Customer and shop see the same authorization history"
+    },
+    "rightZoneTitle": "Vehicle installation file",
+    "rightSteps": [
+      {
+        "title": "Identify the vehicle appointment",
+        "detail": "Match the request to its vehicle and customer scope. Keep the estimate and fitment record attached to the right order."
+      },
+      {
+        "title": "Capture scope changes",
+        "detail": "If the work request changes, create a distinct record for the new scope and route it to the authorization owner. Keep the original estimate retrievable."
+      },
+      {
+        "title": "Close the document history",
+        "detail": "The shop records what the customer approved and what was documented. An invoice and a fleet record serve different readers."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Fleet electronics and motor vehicle installation side by side",
+    "summary": "A shop’s job mix determines how much you spend on equipment history, appointment changes or coordination after a device order. Ask a manager for a recent example of each before inferring the work from a familiar tool.",
+    "roleAColumn": "Transportation Equipment Electronics Workers",
+    "roleBColumn": "Motor Vehicle Electronics Installers",
+    "expandButtonLabel": "Show 3 more rows: Employers and cycles, What gets reworked, Transferable experience",
+    "collapseButtonLabel": "Hide the 3 extra rows",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "An equipment service record tied to a specific transportation asset, with evidence references and a handoff status. A rail fleet may also maintain a separate locomotive inspection report under the relevant rules. The record follows the asset when shifts or locations change.",
+        "roleB": "A vehicle work order with the accessory request, fitment record, agreed scope, charges and evidence of authorization as needed. The shop and customer can see what was requested, what changed and which work belongs to which appointment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "First-line tools",
+        "roleA": "Asset register, configuration revision, equipment document set and fleet tracking records. An inspection report can document named roles under a specific platform rule. Read the evidence attachment and status before telling the next crew which record is complete.",
+        "roleB": "Service or point-of-sale work order, vehicle-specific parts information, manufacturer fitment materials and a written estimate. For covered California repair, the additional authorization record connects added scope and price to the original work order.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Approval and signatures",
+        "roleA": "An employer can assign particular equipment and paperwork. Inspectors or identified personnel sign records when rules specify it. An internal ticket’s review status follows the fleet organization’s workflow and confirms only what that record covers.",
+        "roleB": "The business holds any required repair dealer registration. The customer or someone authorized by that customer controls additional covered repair scope. The shop’s designated reviewer can accept its paperwork. Those responsibilities remain distinct.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Work setting and trade-offs",
+        "roleA": "Check whether the role is at a depot, rail yard or vessel service location, and whether it follows a shift or projected equipment schedule. The friction is stopping with an unresolved record while the next crew must resume accurately with the available evidence.",
+        "roleB": "Check whether the job is bench, bay or mobile installation. Interior access can mean working in tight spaces or moving around a vehicle. Appointment promises, job rework and customer calls can make an otherwise predictable workday change quickly.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Entry and career changes",
+        "roleA": "BLS lists a postsecondary nondegree award and moderate-term on-the-job training as typical for the detailed occupation. Compare training in electronic systems and documentation with the target platform, and check what the employer pays during onboarding.",
+        "roleB": "BLS lists a high school diploma or equivalent and moderate-term on-the-job training as typical. Relevant supervised work may teach vehicle-specific document lookup, order scope and fitment records. An entry-role title does not specify the full progression.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Employers and cycles",
+        "roleA": "Employers can include railroad or water transportation companies and support shops. A maintenance role can follow an organization’s asset roster, while a vendor may work across customers and scheduled service windows. Compare project and location continuity.",
+        "roleB": "Employers can include auto service or parts retailers and specialty electronics or accessory shops. Demand may follow appointments and product promotions. Ask whether the job covers both customer intake and installation, especially on days when the shop is short staffed.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "What gets reworked",
+        "roleA": "Evidence attached to the wrong asset can move an open item to the wrong queue. A useful closeout identifies which configuration was reviewed and which entries still need the fleet lead. The next crew needs to know why the open item exists.",
+        "roleB": "An estimate can become stale when a customer changes the scope or a product record identifies a different fitment. An updated appointment note should preserve agreement on the authorized scope and amount and let a later reviewer reconstruct any change.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "Transferable experience",
+        "roleA": "An organized handoff can open related work in fleet documentation, transportation maintenance planning or quality support. Carry a scrubbed or invented example that shows exact IDs, status reasoning and the line between your records and the lead’s acceptance.",
+        "roleB": "Clear estimates, customer communication and document traceability transfer into installation lead or service-advisor work. If you move toward fleets, add formal platform records and shift handoff. Customer approval and fleet authorization are different experiences.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One company, two records for one appointment day",
+    "summary": "A railroad vendor handles an electronics documentation request for a fleet asset while its service van is at an accessories shop. A shared coordination note says everything is ready, but the underlying records have two different gaps.",
+    "triggerLabel": "What the scheduler received: ",
+    "triggerBody": "The fleet record identifies the right locomotive and links a completed status report, but the assigned fleet document review is open. The van order has an approved original estimate. A proposed added item and price are in a revised estimate with no documented customer response.",
+    "triggerCaveat": "The named authorities below apply to this example. A covered shop follows its actual regulatory and customer authorization process. The scenario involves only records.",
+    "rows": [
+      {
+        "stage": "Check the asset and attachment",
+        "roleLabel": "Transportation equipment electronics worker",
+        "tone": "roleA",
+        "verifiedFacts": "The locomotive and completed status report match the current fleet record.",
+        "openGaps": "Assigned fleet approval is absent.",
+        "actionAndApproval": "Route the report to the fleet reviewer and keep the field pending. The fleet reviewer accepts this record under the example."
+      },
+      {
+        "stage": "Record the estimate revisions",
+        "roleLabel": "Motor vehicle electronics installer",
+        "tone": "roleB",
+        "verifiedFacts": "The original estimate was authorized. A later version proposes an additional item and price.",
+        "openGaps": "Customer approval of the added scope has not been recorded.",
+        "actionAndApproval": "Send the revised estimate to the shop advisor. Under the example the customer authorizes additions, and the advisor documents the response."
+      },
+      {
+        "stage": "Update each schedule line",
+        "roleLabel": "Fleet and shop coordinators",
+        "tone": "roleA",
+        "verifiedFacts": "Each department has its own original and revised references.",
+        "openGaps": "Any open acceptance or authorization stays with its owner.",
+        "actionAndApproval": "Show two statuses and retain the supporting history. The scheduler mirrors the recorded outcomes once the lead or advisor updates the relevant file."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the two tickets can clear",
+    "recoveryAcceptanceCriteria": "The fleet report can be marked reviewed after acceptance by the named reviewer. The van file can reflect expanded authorization only after customer approval of the revised scope is documented. The scheduler can carry two separate statuses.",
+    "defenseLayerNote": "Separate the approval of scope from the acceptance of evidence. The shared company name is useful for scheduling, but the reviewers need individual records."
+  },
+  "payAndCerts": {
+    "title": "Shop and fleet pay use different clocks",
+    "summary": "One offer might promise paid coverage for a shift. Another might pay partly for work completed during appointments. Use the same paid-hours and cost assumptions before comparing them.",
+    "salaryHeading": "May 2025 annual wage percentiles and offer math",
+    "salaryBody": "The transportation equipment median is $36,470 above the motor vehicle electronics median, but their national wage distributions overlap: the vehicle occupation’s 90th percentile exceeds the fleet occupation’s 25th percentile. May 2025 BLS OEWS shows the annual 10th, 25th, 50th, 75th and 90th percentiles, in that order. Transportation Equipment Electronics Installers and Repairers (49-2093): $50,750 / $63,560 / $84,890 / $98,850 / $116,810. Motor Vehicle Electronics Installers and Repairers (49-2096): $35,590 / $43,310 / $48,420 / $58,500 / $70,170. These are separate detailed occupation rows from the same U.S. release, in annual dollars. California medians were $84,820 and $48,500 respectively, versus $87,360 and $60,220 in New York. The same-period, same-market rows can be subtracted as descriptive wage comparisons. A city, starter job or individual requires its own evidence. The survey covers wage and salary employees. Straight-time wages exclude overtime premiums and employer benefits, and the survey excludes self-employment.\n\nFleet work can pay an hourly base and separate shift, on-call or overtime terms. Motor vehicle installation can be offered by the hour, with additional commission or a per-job structure where the employer uses one. Under any output-linked plan, check how the agreement treats waiting for parts, customer cancellations, training and unpaid comeback work. A company can recognize different grades for coverage of multiple fleet assets or for independently handling a complex estimate. Use the grade description or pay plan rather than assuming a task carries a fixed premium.\n\nCompare guaranteed hours and base cash in a single city. Keep overtime, variable installation pay, tool purchases, unpaid rework and transport expenses in separate rows. Compare a technical certificate with supervised learning on payroll and a possible associate route only if those options actually fit the employer’s screening. In a paid trainee or apprenticeship option, use dated wage steps. In an education option, use net tuition after grants, debt costs and the first paid work month. By year five the cheaper entry route can have an early cash advantage even if a higher later grade makes the paths converge.",
+    "certs": [
+      {
+        "name": "Business registration and customer scope",
+        "officialScope": "Auto repair business requirements vary with activity and jurisdiction. California BAR registers automotive repair dealers for covered work and explains estimates and authorizations. New York DMV describes its registered repair shop process and customer rights.",
+        "workplaceBoundary": "A registration belongs to the covered business. It does not by itself authorize an individual to enlarge the work order. The documented customer decision and the person recording it can be different.",
+        "verificationTips": "Look up the facility’s status and identify what the target employer does when an installation request becomes a repair or the scope and price change.",
+        "officialLinks": [
+          {
+            "label": "California BAR repair business applications",
+            "href": "https://www.bar.ca.gov/apply",
+            "note": "Automotive Repair Dealer Registration for covered business activities."
+          },
+          {
+            "label": "California BAR Write It Right",
+            "href": "https://www.bar.ca.gov/wir",
+            "note": "Estimate, Additional Authorization and Invoice: documentation and authorization for covered repair."
+          },
+          {
+            "label": "New York DMV repair shop rights",
+            "href": "https://dmv.ny.gov/know-your-rights-in-auto-repair",
+            "note": "Registered shop, written estimate and authorization sections. Business-level requirements."
+          }
+        ]
+      },
+      {
+        "name": "Fleet and platform authorization",
+        "officialScope": "Rail inspection report duties for covered locomotives and covered aviation maintenance credentials are sector-specific. Each framework defines its own scope and people with authority.",
+        "workplaceBoundary": "Employers assign the work and may require documented training or credentials. A job title or an auto business registration does not transfer acceptance rights into a fleet organization.",
+        "verificationTips": "Verify the platform and exact activities. Ask for the documented handoff between the individual preparing a record and the person authorized to accept it.",
+        "officialLinks": [
+          {
+            "label": "FRA locomotive inspection report requirements",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol4/xhtml/CFR-2025-title49-vol4-part229.html",
+            "note": "49 CFR 229.21(a), report scope, identification, recording and signature. Limited to covered locomotives."
+          },
+          {
+            "label": "FAA aviation maintenance career guidance",
+            "href": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_65-30B.pdf",
+            "note": "AC 65-30B §17.2.1, May 23, 2023. Aircraft example only."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Find the missing line in the pay offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Fleet",
+        "question": "Is the overnight differential guaranteed by the schedule, and is travel between work locations paid?"
+      },
+      {
+        "label": "Shop",
+        "question": "Do estimates, waiting for parts, customer no-shows and comeback appointments count as paid hours?"
+      },
+      {
+        "label": "Training",
+        "question": "Who coaches new hires and what changes at the first pay review?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Make two clean portfolios for different customers",
+    "summary": "All inputs below are public guidance or desk-only made-up records, and all expected outputs are documentation. A peer should be able to trace every disposition from its own source.",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "Fleet records and evidence track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the FRA daily-inspection report provision and build an extract of fields for a mock train ledger. For each field label whether the source requires it in the covered example or you added it for scheduling. Keep the authority column separate."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "From O*NET’s transportation occupation, choose one platform and develop a sample equipment roster. Build a 5-row asset-reference index with two similar IDs. Have a peer match every record without confusing the two similar ones."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use Microsoft’s Excel criteria-sum example to plan a paper weekly workload report. Include two status categories and one duplicate request. Write a reconciliation showing how it changes the correct count and what a supervisor still needs to verify."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use NASA’s configuration identification guidance to assemble a photo-free record history for a mock fleet asset. Include three records, two shifts and one open item. A reader must be able to identify the latest file and the assigned reviewer."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "Motor vehicle order documentation track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read California BAR’s estimate section and create a training estimate with separate parts, labor and total. Use made-up services and label the document as a sample. Another reader should be able to reconstruct the total."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "From BAR’s Additional Authorization section, create a two-version order history. Include the written scope in each version and a separate authorization event. Pass if a reader can tell which amount the customer actually approved."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read New York DMV’s consumer rights guide and California BAR’s registration page. Draw a comparison card for what a business displays or files versus what an installer records. Include two state-specific business checks and one clearly marked unresolved question."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use O*NET’s motor vehicle electronics tasks and BAR’s Invoice section to assemble a mock delivery file. Include an estimate, one documented change and an invoice. The reader can align final price and scope with the approvals without asking the author."
+          }
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a fleet ticket and an estimate",
+    "summary": "Pick either paper role. The FRA source shows an inspection record tied to an individual locomotive, and the California BAR guide explains supplemental authorization for covered repairs. The records and prices below are simulated. Use the stated permissions only.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Desk materials: ",
+    "factSummary": "At noon fleet order F-18 identifies locomotive R-12. Attached status record C-5 matches R-12. C-6 belongs to R-13. Fleet order F-18 has no review decision.\n\nVehicle appointment V-24 has estimate E-1 for $165 with recorded customer approval. Draft E-2 adds a $40 item to that amount. No customer approval exists for E-2. A shared note says both records are ready.\n\nPaper permissions: the fleet reviewer marks F-18 reviewed after accepting C-5. The vehicle customer authorizes added scope. The shop advisor records that response and maintains the estimates.",
+    "publicLinks": [
+      {
+        "label": "FRA locomotive inspection report requirements",
+        "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol4/xhtml/CFR-2025-title49-vol4-part229.html",
+        "note": "49 CFR 229.21(a), report scope, identification, recording and signature. Limited to covered locomotives."
+      },
+      {
+        "label": "California BAR Write It Right",
+        "href": "https://www.bar.ca.gov/wir",
+        "note": "Estimate, Additional Authorization and Invoice: documentation and authorization for covered repair."
+      }
+    ],
+    "taskA": {
+      "title": "Track A — write the shift handoff",
+      "instruction": "Match the available attachment and the asset to the fleet ticket. Give the next reviewer the remaining gap and name who can mark that fleet record reviewed."
+    },
+    "taskB": {
+      "title": "Track B — write the estimate update",
+      "instruction": "Compute the revised total and separate it from the current approved amount. Give the advisor the documentation for the open authorization and say who records the response."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your selected track.",
+    "rubricItems": [
+      "Common: Keep F-18 and V-24 separate and identify both outstanding decisions.",
+      "Common: Treat the shared note as inadequate evidence for either open decision.",
+      "Track A: Link C-5 only to R-12 and leave C-6 with R-13.",
+      "Track A: Name the fleet reviewer as the person who can mark F-18 reviewed after accepting C-5.",
+      "Track B: Calculate $205 proposed and retain $165 as currently approved.",
+      "Track B: Keep E-2 pending customer authorization and name the shop advisor as recorder."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "F-18 names R-12. C-5 matches R-12 and should remain with that order. C-6 belongs to R-13, so it remains with that asset. The fleet decision is still open. The fleet reviewer can mark F-18 reviewed after accepting C-5. I would send that handoff separately from V-24, which is waiting for the customer to authorize E-2. The shared ready note does not establish the fleet reviewer’s decision or the customer’s authorization.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "For V-24 the approved E-1 amount is $165. Draft E-2 adds $40, for a proposed total of $205. Keep the extra scope pending until the customer approves it, and send the two estimates to the shop advisor to record the response. I would leave V-24 separate from F-18 because F-18 still awaits fleet review. The shared ready note does not establish an authorized estimate revision or fleet acceptance for either open decision."
+  },
+  "checklist": {
+    "title": "Separate document evidence from shop conditions",
+    "summary": "Use specific examples from job ads or informational interviews. Check how much of the workday is devoted to the pieces you want to learn.",
+    "skillsHeading": "Skills to demonstrate",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Follow a fleet record",
+        "summary": "Keep a configuration and evidence ID tied to one asset.",
+        "interviewQuestions": [
+          "Which field prevents two similar locomotives from being confused?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Trace an approved estimate",
+        "summary": "Distinguish original from added scope and verify each attachment.",
+        "interviewQuestions": [
+          "Who contacts the customer and who records the response?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Write a handoff",
+        "summary": "State what is approved, documented or pending in plain language.",
+        "interviewQuestions": [
+          "What does the next employee need to find in two minutes?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Fleet scheduling",
+        "summary": "Choose your limit for shop, yard, shift or travel coverage.",
+        "interviewQuestions": [
+          "What hours and locations were assigned in a recent schedule?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Customer pacing",
+        "summary": "Decide how much of an appointment-driven day you can handle.",
+        "interviewQuestions": [
+          "Who gets pulled off the next appointment when a job comes back?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Paid support work",
+        "summary": "Decide what amount of compensated training or record work you need.",
+        "interviewQuestions": [
+          "Which activities are paid when the primary installation is waiting?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which platforms and equipment are named in your fleet asset register, and how does an unfinished job pass to the next shift?"
+    ],
+    "crossTrackNote": "A fleet assignment can be attractive even when rotating shifts are unsustainable. A vehicle shop may offer manageable hours but require frequent customer follow-up.",
+    "offlinePrintHint": "Print or copy the selected questions before your conversation."
+  },
+  "tools": {
+    "title": "Take an example to a real interview",
+    "summary": "Use one asset or vehicle order to check whose decisions are recorded in the kind of job you want.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Map which kinds of work activities hold your attention.",
+        "purposeHint": "Use it while your career direction is still open.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and job conditions.",
+        "purposeHint": "Use it when the work environment or weekly schedule is the sticking point.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the shortlist",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two occupations",
+        "description": "Put another occupation next to one of these roles and compare their public profiles.",
+        "purposeHint": "Use it once you have two plausible alternatives.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next actions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Organize your interview questions",
+        "description": "Capture one example of a role’s work and the questions you still need answered.",
+        "purposeHint": "Use it before your next interview or informational conversation.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read both full job profiles",
+    "profileLinks": [
+      {
+        "label": "Transportation Equipment Electronics Installers and Repairers",
+        "href": "/en/career/jobs/electrical-and-electronics-installers-and-repairers-transportation-equipment"
+      },
+      {
+        "label": "Motor Vehicle Electronics Installers and Repairers",
+        "href": "/en/career/jobs/electronic-equipment-installers-and-repairers-motor-vehicles"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "identity",
+      "question": "Is a car audio installer the same occupation as a transportation electronics technician?",
+      "answer": "No. The U.S. detailed occupations separate road vehicle electronics from transportation equipment electronics. Compare the platform, customer and work record described in the listing. A vehicle accessory shop may work with one appointment and estimate at a time. A fleet team can track equipment issues through multiple shifts and delegated reviewers."
+    },
+    {
+      "id": "pay",
+      "question": "Which questions make the two pay plans comparable?",
+      "answer": "Start by pricing what happens during an ordinary week without extra jobs. 1. Separate the fleet base and shift premiums. In installation work separate base or guaranteed draw from incentive pay and define how it accrues. 2. Check review criteria for a higher fleet coverage or vehicle fitment grade. 3. Avoid roles limited to repetitive removals, appointment intake or data entry without a path to learn the approved equipment or order documentation. 4. Use the same city and count paid weeks, expense reimbursement, return appointments, tools and downtime. Then check the actual money per compensated hour."
+    },
+    {
+      "id": "automation",
+      "question": "How can software help with electronics job records in 2026?",
+      "answer": "Microsoft’s Excel for Microsoft 365 or Excel 2024 documentation shows how SUMIFS can total entries against more than one condition. A supervisor could total recorded estimates by approval status or fleet costs by asset category. A person confirms the asset, checks the source approval and determines which rows really belong together. The assigned lead or customer controls the underlying decision according to the job."
+    },
+    {
+      "id": "credentials",
+      "question": "Do I need the same credentials for both kinds of electronics work?",
+      "answer": "No. Check the employer, platform and scope. A covered automotive repair business can require registration and documentation of the customer’s authorization. A fleet employer may need workers trained and assigned under its own sector rules. In aviation, further checks apply for particular duties. A credential’s use depends on what you would do or sign in the actual role."
+    },
+    {
+      "id": "transfer",
+      "question": "Can experience in car electronics help me move into fleet work?",
+      "answer": "Yes, especially if you can show accurate equipment records, disciplined scope changes and readable handoffs. Add training that fits the target platform. Ask for a sample asset record and find out who trains new hires on shift handoffs and submission rules. Explain which parts of the previous work were specific to customer appointments and which skills carry."
+    },
+    {
+      "id": "balance",
+      "question": "Which job has more interaction with customers?",
+      "answer": "For vehicle appointments check whether an advisor handles customer authorizations or the installer also takes those calls. In a fleet role much of the visible interaction can be with other crews, supervisors or customer organizations. The actual split depends on the team. Ask who you speak to when the estimated work does not match the information available."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupation and entry evidence",
+      "links": [
+        {
+          "label": "BLS Occupational Outlook Handbook, Electrical and Electronics Installers and Repairers",
+          "href": "https://www.bls.gov/ooh/installation-maintenance-and-repair/electrical-and-electronics-installers-and-repairers.htm",
+          "note": "Profiles include transportation equipment and motor vehicle specialists; training varies by assignment."
+        },
+        {
+          "label": "BLS Employment Projections, Table 1.2",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Detailed SOC typical entry education and on-the-job training; no site-specific hiring inference."
+        },
+        {
+          "label": "2018 Standard Occupational Classification Manual",
+          "href": "https://www.bls.gov/soc/2018/soc_2018_manual.pdf",
+          "note": "Detailed occupation definitions and excluded occupations; use the individual SOC code printed above."
+        },
+        {
+          "label": "Transportation Equipment Electronics Installers and Repairers — O*NET 49-2093.00",
+          "href": "https://www.onetonline.org/link/summary/49-2093.00#Tasks",
+          "note": "Tasks, alternate job titles, software and work context for this occupation."
+        },
+        {
+          "label": "Motor Vehicle Electronics Installers and Repairers — O*NET 49-2096.00",
+          "href": "https://www.onetonline.org/link/summary/49-2096.00#Tasks",
+          "note": "Tasks, alternate job titles, software and work context for this occupation."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 OEWS pay sources",
+      "links": [
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Scope of survey; wage and salary employees, straight-time wage definition and exclusions."
+        },
+        {
+          "label": "Transportation Equipment Electronics Installers and Repairers — National wage row",
+          "href": "https://www.onetonline.org/link/localwages/49-2093.00",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 49-2093.00 for National."
+        },
+        {
+          "label": "Transportation Equipment Electronics Installers and Repairers — California wage row",
+          "href": "https://www.onetonline.org/link/localwages/49-2093.00?st=CA",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 49-2093.00 for California."
+        },
+        {
+          "label": "Transportation Equipment Electronics Installers and Repairers — New York wage row",
+          "href": "https://www.onetonline.org/link/localwages/49-2093.00?st=NY",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 49-2093.00 for New York."
+        },
+        {
+          "label": "Motor Vehicle Electronics Installers and Repairers — National wage row",
+          "href": "https://www.onetonline.org/link/localwages/49-2096.00",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 49-2096.00 for National."
+        },
+        {
+          "label": "Motor Vehicle Electronics Installers and Repairers — California wage row",
+          "href": "https://www.onetonline.org/link/localwages/49-2096.00?st=CA",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 49-2096.00 for California."
+        },
+        {
+          "label": "Motor Vehicle Electronics Installers and Repairers — New York wage row",
+          "href": "https://www.onetonline.org/link/localwages/49-2096.00?st=NY",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 49-2096.00 for New York."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice, hiring and education references",
+      "links": [
+        {
+          "label": "FRA locomotive inspection report requirements",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol4/xhtml/CFR-2025-title49-vol4-part229.html",
+          "note": "49 CFR 229.21(a), report scope, identification, recording and signature. Limited to covered locomotives."
+        },
+        {
+          "label": "FAA aviation maintenance career guidance",
+          "href": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_65-30B.pdf",
+          "note": "AC 65-30B §17.2.1, May 23, 2023. Aircraft example only."
+        },
+        {
+          "label": "California BAR Write It Right",
+          "href": "https://www.bar.ca.gov/wir",
+          "note": "Estimate, Additional Authorization and Invoice: documentation and authorization for covered repair."
+        },
+        {
+          "label": "California BAR repair business applications",
+          "href": "https://www.bar.ca.gov/apply",
+          "note": "Automotive Repair Dealer Registration for covered business activities."
+        },
+        {
+          "label": "New York DMV repair shop rights",
+          "href": "https://dmv.ny.gov/know-your-rights-in-auto-repair",
+          "note": "Registered shop, written estimate and authorization sections. Business-level requirements."
+        },
+        {
+          "label": "Microsoft Excel SUMIFS",
+          "href": "https://support.microsoft.com/en-us/excel/sum-values-based-on-multiple-conditions",
+          "note": "Excel for Microsoft 365 and Excel 2024 syntax and criteria-based sums. Documentation checked in 2026."
+        },
+        {
+          "label": "NASA Systems Engineering Handbook, Configuration Management",
+          "href": "https://www.nasa.gov/reference/6-5-configuration-management/",
+          "note": "Sections 6.5.1.1 and 6.5.1.2.2–3: inputs, baseline IDs, approvals and change-control roles. Cross-industry concept reference; exercise data and permissions are simulated."
+        },
+        {
+          "label": "Federal Student Aid financial aid dictionary",
+          "href": "https://studentaid.gov/articles/financial-aid-dictionary/",
+          "note": "Net price, grants, scholarships and loans."
+        },
+        {
+          "label": "U.S. Department of Labor Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/about-us",
+          "note": "Registered Apprenticeship and paid pathways with work-based learning."
+        }
+      ]
+    },
+    {
+      "id": "reference-versions",
+      "title": "Companion regulation sources",
+      "links": [
+        {
+          "label": "Current FRA daily inspection and report rule",
+          "href": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-II/part-229/subpart-B/section-229.21",
+          "note": "Current rule. The separately linked GovInfo edition supports the scoped paper exercise."
+        }
+      ]
+    }
+  ]
+}

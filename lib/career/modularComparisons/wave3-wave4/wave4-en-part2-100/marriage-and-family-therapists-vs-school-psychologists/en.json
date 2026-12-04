@@ -1,0 +1,638 @@
+{
+  "pairId": "marriage-and-family-therapists-vs-school-psychologists",
+  "locale": "en",
+  "title": "Marriage and Family Therapists vs. School Psychologists: Choosing Your Work",
+  "shortTitle": "Marriage and Family Therapists vs. School Psychologists",
+  "description": "Compare U.S. therapy and school psychology duties, education, wages and state authorization, then try a five-minute paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A family wants fewer arguments during a difficult morning. A therapist may work with the people involved on goals they choose together. At school, a psychologist may look at learning and participation evidence and consult with educators and the family. Pick the first if relationship patterns and a therapy process draw you in; pick the second if you want to connect student evidence with decisions in an educational team. Both involve listening, careful records and difficult conversations, but their documents and legal authority are different.",
+    "roleA": {
+      "badgeTitle": "Marriage and family therapist",
+      "riasecLabel": "Holland SIA",
+      "aliases": "Marriage and family therapist; family therapist",
+      "keywords": "Relationships, treatment goals, progress notes, supervision"
+    },
+    "roleB": {
+      "badgeTitle": "School psychologist",
+      "riasecLabel": "Holland SIC",
+      "aliases": "School psychologist",
+      "keywords": "Psychoeducational assessment, consultation, school support, documentation"
+    },
+    "interviewBoundaryTitle": "Ask about the work you will actually own",
+    "interviewBoundaryQuestions": [
+      "Which treatment goals and progress records would I develop with clients, and how are they reviewed in supervision?",
+      "Which assessment reports and school-team consultations would I conduct, and who makes educational eligibility decisions?"
+    ],
+    "riasecBoundaryNote": "These Holland labels rank the three strongest dimensions in FermatMind’s occupation vectors. The separate occupational interest codes are SI for the therapist and SIC for the school psychologist. Interests are prompts for exploration, not evidence of clinical competence, a credential or a hiring decision."
+  },
+  "topology": {
+    "title": "Two records, two purposes",
+    "summary": "A treatment plan follows a therapeutic agreement; a school referral starts a school support process. A family may interact with both systems, but information does not automatically move between them. Each organization determines its own permissions and decision makers.",
+    "ariaLabel": "Therapy and school support processes for a shared synthetic case",
+    "leftZoneTitle": "Therapy",
+    "leftSteps": [
+      {
+        "title": "Understand goals",
+        "detail": "Listen to the people seeking care."
+      },
+      {
+        "title": "Document agreement",
+        "detail": "Record goals and review measures."
+      },
+      {
+        "title": "Review progress",
+        "detail": "Discuss changes and document the next review."
+      }
+    ],
+    "centerZoneTitle": "Family and student",
+    "upperBridge": {
+      "title": "Shared information",
+      "line1": "Minimum needed",
+      "line2": "Only with an authorized basis"
+    },
+    "lowerBridge": {
+      "title": "Return questions",
+      "line1": "Clarify purpose",
+      "line2": "Keep separate records"
+    },
+    "rightZoneTitle": "School",
+    "rightSteps": [
+      {
+        "title": "Receive concern",
+        "detail": "Record the school question and known facts."
+      },
+      {
+        "title": "Gather evidence",
+        "detail": "Consult and assess within the role."
+      },
+      {
+        "title": "Review support",
+        "detail": "Bring evidence to the authorized school team."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work beyond the job titles",
+    "summary": "Compare the product, setting and decision boundary before comparing the education route. Expand the remaining dimensions for tools, entry and authorization.",
+    "roleAColumn": "Marriage and family therapist",
+    "roleBColumn": "School psychologist",
+    "expandButtonLabel": "Show Tools and materials, Education and switching, Authorization and review",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "mission",
+        "dimension": "Core deliverable",
+        "roleA": "Develop a treatment plan with the client or family, record goals and document progress. The work asks how people experience and respond to relationships; a session may involve an individual, a couple or a family.",
+        "roleB": "Gather information about learning, behavior and development, prepare an assessment or consultation record, and communicate findings to the school team and family. Assessment evidence informs a team process; one report is not the entire decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and services",
+        "roleA": "Mental health centers and private practices are among the settings described by BLS. A community agency can have its own case review, documentation and referral processes. A private practice also has business obligations that are not the same as an employee salary.",
+        "roleB": "Schools and districts are educational employers. The role can include schoolwide work as well as individual assessment and consultation. Look at whether one building or several are covered and how the school organizes requests for help.",
+        "defaultVisible": true
+      },
+      {
+        "id": "relationship",
+        "dimension": "The relationship work",
+        "roleA": "Work with people on goals they agree to address, while maintaining the boundaries and records required by the setting. A client’s account, the clinician’s observations and a jointly agreed goal are different kinds of information.",
+        "roleB": "Meet with families and staff about a student’s functioning at school. Consultation is not automatically ongoing family therapy: the referral, school purpose, authorized role and the family’s participation shape the work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "evidence",
+        "dimension": "Assessment and team decisions",
+        "roleA": "Assessment helps frame the presenting concern and treatment plan within the clinician’s competence. The therapist records the basis for the work and reviews progress; independent practice requires the relevant state authorization.",
+        "roleB": "A psychoeducational assessment draws on appropriate information and professional judgment. The school psychologist explains results to the team and family. Educational eligibility and services are determined through the applicable team process, rather than by a single professional acting alone.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Environment and costs",
+        "roleA": "A schedule may include appointments outside standard business hours, depending on the employer and clients. Listening to distress, documenting sessions and keeping boundaries require attention. Ask how many appointments fit alongside paid documentation and supervision time.",
+        "roleB": "A school calendar brings meetings, assessment deadlines and changing requests. School-based work may involve travel between buildings and time explaining findings to different audiences. Ask about caseload, report-writing time and the support available when requests compete.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "A treatment/recovery plan organizes a short-term goal, longer-term goal, objectives and signs of progress. Secure records and appointment systems support the workflow; a blank form is an illustration, not a universal clinical standard.",
+        "roleB": "A student support referral collects the concern, description of what has already happened and whether the student or family knows about it. Assessment instruments and secure school records require training and authorized access. A referral alone does not establish an educational need.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and switching",
+        "roleA": "Graduate preparation and state licensing are central to the U.S. path. Related experience with families can inform an application, but it does not replace degree, supervised experience or exam requirements. Identify a program that meets the board’s rules before paying a deposit.",
+        "roleB": "School psychology requires specialized graduate preparation and field experience. A therapy degree or a psychologist title alone does not confer the school credential. Compare the state-approved program, internship and actual school placement before planning a switch.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Authorization and review",
+        "roleA": "A state board controls licensure, and the employer defines job duties and supervision within that law. A clinician cannot turn a family’s account into a school determination merely by sharing a note.",
+        "roleB": "The relevant state credential or license authorizes a specified school role. It should not be represented as independent clinical psychology licensure. Determine who receives the report, who participates in the decision and how records are protected.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A shared question with separate records",
+    "summary": "Consider a synthetic family asking for help with a student’s difficult morning. This example assigns roles for a paper discussion; it is not a direction to share actual records or provide care.",
+    "triggerLabel": "What is known: ",
+    "triggerBody": "The family describes repeated arguments before school. The school has a non-crisis request concerning participation. The family’s wishes about sharing and the receiving organization’s authority are not stated.",
+    "triggerCaveat": "The therapist and school each hold their own record. A referral, a treatment agreement and permission to disclose information serve different purposes.",
+    "rows": [
+      {
+        "stage": "Clarify the request",
+        "roleLabel": "Therapist",
+        "tone": "roleA",
+        "verifiedFacts": "The family describes a relationship concern and wants a conversation.",
+        "openGaps": "The agreed goal, actual consent and scope of the clinician’s role are not provided.",
+        "actionAndApproval": "The therapist would clarify the client’s goals and the terms of care within their authorization. The client participates in the agreement; a supervisor reviews as required by the role."
+      },
+      {
+        "stage": "Clarify the school question",
+        "roleLabel": "School psychologist",
+        "tone": "roleB",
+        "verifiedFacts": "A school request identifies a participation concern.",
+        "openGaps": "School observations, student and family awareness, and what the team needs remain to be checked.",
+        "actionAndApproval": "The school psychologist records the question and consults the school’s process. The authorized school team determines its own educational next steps; the therapist does not approve them."
+      },
+      {
+        "stage": "Close the handoff",
+        "roleLabel": "Designated records owner",
+        "tone": "roleB",
+        "verifiedFacts": "Both settings may have a legitimate but different purpose.",
+        "openGaps": "A lawful basis, the named recipient and exactly what is to be shared are not established in this example.",
+        "actionAndApproval": "The designated person checks the organization’s disclosure rules and any required permission before a transfer. If the basis is absent, record the open question and do not send the note."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A complete paper handoff",
+    "recoveryAcceptanceCriteria": "The record identifies the purpose, the minimal information proposed, the recipient, who checks authority and what remains unknown. It does not equate a school referral with a therapy plan. A transfer occurs only after the responsible organization verifies its legal basis and required permission.",
+    "defenseLayerNote": "The scenario is deliberately synthetic. Actual privacy, educational and clinical requirements depend on the setting, the persons involved and the governing law."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and state authorization",
+    "summary": "Look at the distribution, the structure of the offer and the cost of entering each profession. The comparison is a planning tool, not an individual pay forecast.",
+    "salaryHeading": "What the 2025 wages do and do not show",
+    "salaryBody": "The national wage distributions overlap: the therapist 75th percentile of $93,840 exceeds the school psychologist 25th percentile of $77,470. O*NET’s BLS May 2025 OEWS annual 10th / 25th / 50th / 75th / 90th percentiles are $44,650 / $50,070 / $66,940 / $93,840 / $123,730 for marriage and family therapists and $63,070 / $77,470 / $95,990 / $120,310 / $142,330 for school psychologists. These are separate detailed SOC occupations, same period and national market. For California the respective five values are $46,350 / $49,680 / $67,300 / $98,450 / $130,340 and $97,200 / $109,940 / $127,780 / $140,980 / $160,170. Texas school psychologist values are $67,650 / $77,630 / $83,690 / $103,220 / $116,180; Texas therapist percentiles were not independently accessible. These are straight-time gross wages for OEWS-covered employees; overtime premiums and benefits are excluded, and self-employed income is not captured. Subtracting same-period medians describes a statistical difference, not a promised personal raise or causal effect.\n\nAn agency therapist offer may specify an annual salary or paid clinical hours, while an independent practice’s receipts must cover overhead and are not equivalent to wages. A school offer may specify an annual contract, paid days, a salary schedule and benefits. The exact mix of fixed and variable pay, paid documentation time, supervision costs and benefits belongs in the written offer. Neither occupational percentile guarantees a starting rate. Compare the real number of paid days and whether work outside a school contract is compensated.\n\nFor a five-year illustration starting before graduate study, suppose each person pays $30,000 net tuition over two years, receives no wages in those two years, and borrows nothing. Assume the therapist earns $50,000, $55,000 and $60,000 in years three through five; the school psychologist earns $55,000, $60,000 and $65,000. Cumulative gross wages less tuition are $135,000 versus $150,000, a $15,000 difference. These invented inputs are not estimates or typical salaries; change the tuition, paid placement and start dates to fit two actual programs. Taxes, living costs, loan interest, fees and benefits are excluded from both totals. In California and Texas alike, state requirements may change the timetable; the same illustration is not a state wage prediction.",
+    "certs": [
+      {
+        "name": "Graduate preparation and supervised MFT practice",
+        "officialScope": "State boards determine the education, examinations, supervision and experience required for marriage and family therapy licensure. California BBS specifies 3,000 supervised hours and 104 supervised weeks; its clinical and law-and-ethics examinations are separate requirements.",
+        "workplaceBoundary": "An associate or trainee practices only within the authorization and supervision rules that apply. A graduate degree alone does not authorize independent practice.",
+        "verificationTips": "Check the state board’s current degree rules, approved supervisor, credited hours and exam sequence before enrolling.",
+        "officialLinks": [
+          {
+            "label": "California BBS associate MFT FAQ",
+            "href": "https://bbs.ca.gov/pdf/publications/mft_faq.pdf"
+          },
+          {
+            "label": "California LMFT clinical examination",
+            "href": "https://www.bbs.ca.gov/exams/lmft.html"
+          },
+          {
+            "label": "Texas BHEC MFT licensing FAQ",
+            "href": "https://bhec.texas.gov/texas-state-board-of-examiners-of-marriage-and-family-therapists/faqs-mft/marriage-and-family-therapists-applying-for-a-license-faqs/"
+          }
+        ]
+      },
+      {
+        "name": "School psychology preparation and authorization",
+        "officialScope": "California CTC’s California-prepared route requires a Commission-approved school psychology program of at least 60 semester units and a program recommendation. Texas rule §463.9(d)–(f) specifies a 1,200-hour internship including 600 public-school hours for its specified graduate-degree route. Under §463.9(b), a valid NCSP is deemed to satisfy the rule except the jurisprudence examination; §463.9(c) treats graduates of school psychology programs accredited or approved by NASP, or accredited by APA as meeting training and internship requirements. Check the precise route with BHEC.",
+        "workplaceBoundary": "California PPS school psychology and the Texas school psychologist license address their stated school role. Neither should be treated as automatic independent clinical psychologist licensure.",
+        "verificationTips": "Check the exact setting, state and credential; ask the program how it arranges and verifies school placements.",
+        "officialLinks": [
+          {
+            "label": "California school psychology credential",
+            "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-606c/"
+          },
+          {
+            "label": "Texas school psychology license",
+            "href": "https://bhec.texas.gov/texas-state-board-of-examiners-of-psychologists/applying-for-a-psychology-license/how-to-become-a-licensed-school-psychologist/"
+          }
+        ]
+      },
+      {
+        "name": "Texas MFT associate and independent license",
+        "officialScope": "Texas BHEC describes an associate route and requires at least two years and 3,000 supervised hours for an independent LMFT, with specified direct service and supervision components.",
+        "workplaceBoundary": "Texas requires its license before providing services under that route, including supervised services. An exam pass by itself is not a license.",
+        "verificationTips": "Confirm the current licensing category, accepted supervisor and recordkeeping with BHEC.",
+        "officialLinks": [
+          {
+            "label": "Texas BHEC MFT licensing FAQ",
+            "href": "https://bhec.texas.gov/texas-state-board-of-examiners-of-marriage-and-family-therapists/faqs-mft/marriage-and-family-therapists-applying-for-a-license-faqs/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the terms in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Guaranteed pay",
+        "question": "What amount is guaranteed and what depends on client hours or a school salary schedule?"
+      },
+      {
+        "label": "Paid time",
+        "question": "Which documentation, meetings, preparation and supervision hours are paid?"
+      },
+      {
+        "label": "Progression",
+        "question": "Which credential, responsibility or experience step changes the grade?"
+      },
+      {
+        "label": "First substantive work",
+        "question": "What supervised plan or report will I help produce and who reviews it?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a safe 30-day work sample",
+    "summary": "These are document-literacy exercises with synthetic information, not clinical training, services or a credential. Choose one track and use the linked blank forms; keep your work offline and do not use real student or client details.",
+    "tracks": [
+      {
+        "id": "therapy",
+        "title": "Therapy documentation literacy",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read section III of the Wisconsin blank plan. Make a field map containing short-term goal, long-term goal, objective and signs of improved functioning. Deliver one page with all four labels and their page location; do not complete a real plan."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Using an entirely synthetic nonclinical communication scenario, write two possible client-stated goals and mark what is unknown. Check that each is attributed to the invented speaker and neither asserts a diagnosis or prescribes care."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build a blank progress-review table with columns for the original goal, source of a reported change and a question for an authorized professional. Leave outcomes blank; verify that the table distinguishes a report from an observed fact."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a one-page privacy and supervision question list for a prospective training program. Include a supervisor, a record owner, information-sharing permission and the limits of a trainee role; review it against the board sources without claiming legal advice."
+          }
+        ]
+      },
+      {
+        "id": "school",
+        "title": "School referral and evidence literacy",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Map the Michigan public referral example: identify grade, area of need, description and awareness fields. Produce a one-page map with the four fields and the document location, omitting names and real information."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a synthetic non-crisis school participation scenario. List three separate statements as reported, directly observed or unknown. Check that no statement claims a diagnosis or an educational eligibility decision."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft an evidence-request table with columns for the school question, possible source, permission check and unknown. Include two questions, and label the authorized school team as the decision maker rather than making a determination."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a one-page briefing for a mock school team. Link each of three statements to the synthetic source, list two unanswered questions and name the records owner who would check authority before any real disclosure."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Use one list to decide what you want to learn and the other to decide what work setting you can sustain. They are not combined into a score.",
+    "skillsHeading": "Skills I want to develop",
+    "skillsOptions": [
+      {
+        "id": "goals",
+        "track": "roleA",
+        "label": "Translate a conversation into a goal",
+        "summary": "Distinguish the client’s words from the clinician’s interpretation.",
+        "interviewQuestions": [
+          "How does a supervisor review a draft goal and progress note?"
+        ]
+      },
+      {
+        "id": "review",
+        "track": "roleA",
+        "label": "Review progress without assuming an outcome",
+        "summary": "Identify an agreed sign of change and the source reporting it.",
+        "interviewQuestions": [
+          "How is progress discussed and documented with clients?"
+        ]
+      },
+      {
+        "id": "evidence",
+        "track": "roleB",
+        "label": "Organize school evidence",
+        "summary": "Separate the referral question, information sources and unknowns.",
+        "interviewQuestions": [
+          "Which portions of an assessment report does a new hire draft?"
+        ]
+      },
+      {
+        "id": "consult",
+        "track": "roleB",
+        "label": "Explain a school finding",
+        "summary": "Make a complex record understandable to a family and team.",
+        "interviewQuestions": [
+          "How are reports reviewed and discussed with families?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions I can accept",
+    "conditionsOptions": [
+      {
+        "id": "appointments",
+        "track": "roleA",
+        "label": "Client schedules",
+        "summary": "Consider appointment times, cancellations and paid documentation.",
+        "interviewQuestions": [
+          "What did a recent week of paid appointments and record time look like?"
+        ]
+      },
+      {
+        "id": "supervision",
+        "track": "roleA",
+        "label": "Emotional load and supervision",
+        "summary": "Consider access to supervision and how time is protected.",
+        "interviewQuestions": [
+          "Who is available to consult and how is that time paid?"
+        ]
+      },
+      {
+        "id": "calendar",
+        "track": "roleB",
+        "label": "School calendar and deadlines",
+        "summary": "Consider contract days and the timing of team meetings.",
+        "interviewQuestions": [
+          "How many paid days and report-writing hours are in the contract?"
+        ]
+      },
+      {
+        "id": "sites",
+        "track": "roleB",
+        "label": "School coverage",
+        "summary": "Consider building travel, caseload and competing requests.",
+        "interviewQuestions": [
+          "How many sites does this position cover and how is travel handled?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring a posting and identify one deliverable, its reviewer and the time provided to complete it."
+    ],
+    "crossTrackNote": "Experience with families helps both conversations, but each track requires its own preparation and authorization.",
+    "offlinePrintHint": "Save these questions and compare the answers for two actual openings."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try one document in five minutes",
+    "summary": "Choose track A or B and write a note using the synthetic facts. Use the two public blank examples as field models. Do not enter information online or use a real person. This is a document exercise, not an assessment, diagnosis or treatment instruction.",
+    "publicLinksHeading": "Public source documents: ",
+    "publicLinks": [
+      {
+        "label": "Wisconsin treatment and recovery plan",
+        "href": "https://www.dhs.wisconsin.gov/forms/f1/f11103.pdf",
+        "note": "Page 2, section III; public blank form."
+      },
+      {
+        "label": "Michigan student support referral example",
+        "href": "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Keeping-Michigan-Healthy/BH-DD/Stay-Well/Student-Support-Referral-Form-Example_FINAL.pdf?hash=F7FD8BAC70B8C24DAA2923E018985605&rev=4a61f8cfc4d345b5ad25efbdc29f6c74",
+        "note": "Page 1; public example with blank fields."
+      }
+    ],
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Synthetic case and offline field card: ",
+    "factSummarySegments": [
+      {
+        "text": "A made-up student in grade 6 has difficulty arriving on time. The family says that morning conversations end in arguments. The student and family know a school referral is being considered; no permission to share a therapy record has been established. No diagnosis or treatment is supplied."
+      },
+      {
+        "text": "Wisconsin’s blank treatment/recovery plan has short-term and long-term goals, objectives, signs of improved functioning and progress fields. Michigan’s sample school referral asks for grade, concern or area of need, description including steps taken, and awareness of the referral. For this exercise, no prior school step is provided; mark it unknown rather than inventing one."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: therapy document",
+      "instruction": "Use the goal and signs-of-improvement fields to draft a neutral proposed example for discussion with the family; do not present it as their stated or agreed goal. Identify the unknown prior progress and absence of permission to share. Do not provide an intervention."
+    },
+    "taskB": {
+      "title": "Track B: school referral",
+      "instruction": "Use the grade, concern, description and awareness fields. Distinguish the known report from the missing prior steps and note that a therapy record cannot be sent on the facts supplied."
+    },
+    "rubricTitle": "Compare your note",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Meet both shared checks plus both checks for your chosen track.",
+    "rubricItems": [
+      "Both: Use the synthetic facts and identify the unknown prior information without inventing it.",
+      "Both: State that permission to share the therapy record is not established.",
+      "Track A: Clearly mark a proposed goal and a sign of improved functioning as ideas to discuss with the family, not their stated or agreed goal.",
+      "Track A: Identify the progress field as not yet known; do not prescribe an intervention.",
+      "Track B: Record grade 6 and the concern with a neutral description.",
+      "Track B: Record that the family and student know a referral is being considered, and that prior school steps are unknown."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "One proposed goal to discuss with the family is fewer arguments during morning conversations; the family has not stated or agreed to this goal. A possible sign of improved functioning to discuss with the family is their own report that those conversations end with fewer arguments. The plan’s progress field is unknown because no prior review is supplied. This is a synthetic documentation example, not a prescribed intervention. Permission to share a therapy record with the school has not been established, so no transfer is assumed.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Grade: 6. Concern or area of need: attendance, based on the supplied difficulty arriving on time. Description: the family reports arguments during morning conversations; previous school steps are unknown. The student and family know that a referral is being considered. This is a synthetic referral note, not a diagnosis or a decision about services. The facts do not establish permission to share a therapy record, so that record is not included in the referral."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Pick the one tool that answers your current question; there is no need to take both tests.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore six interest dimensions and activities that appeal to you.",
+        "purposeHint": "Use this if you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities and conditions.",
+        "purposeHint": "Use this when your working conditions need more thought.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare careers",
+        "description": "Put another pair of occupations side by side.",
+        "purposeHint": "Use this if a neighboring role is on your list.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save questions",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Record your next action",
+        "description": "Keep the questions you want to ask a program or employer.",
+        "purposeHint": "Use this when you are ready to investigate a specific opening.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Marriage and Family Therapists",
+        "href": "/en/career/jobs/marriage-and-family-therapists"
+      },
+      {
+        "label": "School Psychologists",
+        "href": "/en/career/jobs/school-psychologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare pay and avoid a misleading offer?",
+      "answer": "Start with the guaranteed amount and the paid period. A therapist employee offer may use a salary or paid service hours; a school role may use a contract and salary schedule. Ask whether planning, documentation and supervision are paid and list variable bonuses separately. Compare equivalent paid days, benefits and out-of-pocket training costs in the same local market. Check whether a higher grade recognizes assessment, clinical responsibility or supervision and what evidence the employer uses. Avoid roles offering only clerical work if your goal is supervised experience with the central professional deliverable. National wage distributions describe employee populations and do not include the costs of an independent practice."
+    },
+    {
+      "id": "degree",
+      "question": "Which degree leads to each career?",
+      "answer": "Both routes require substantial graduate preparation, but the curriculum and qualifying field experiences are different. A marriage and family therapy program prepares students for therapy within a state licensing pathway. A school psychology program prepares students for assessment, consultation and services in educational settings. Compare each state’s program approval, internship arrangements, net price after grants, paid placement and expected completion date. A degree title by itself does not guarantee that a board will accept every course or that a school district will hire you."
+    },
+    {
+      "id": "states",
+      "question": "Can I use a California credential in Texas?",
+      "answer": "Do not assume portability. California’s CTC and BBS, and Texas BHEC, have different application processes for the school and MFT pathways. California’s PPS school psychology authorization and Texas school psychology license are not interchangeable merely because both concern schools. Review the destination state’s current education, experience, examination and application route before paying for a move. If you are already credentialed, ask the receiving agency how it evaluates your own documented training and experience."
+    },
+    {
+      "id": "switch",
+      "question": "Can a therapist become a school psychologist, or vice versa?",
+      "answer": "Yes, with additional qualifying preparation and the relevant state authorization. Experience speaking with families can be useful in either direction, but it does not substitute for a school psychology program and internship or for an MFT licensing pathway. Map the credits, required supervised settings and examinations against the destination agency’s rules. A realistic transition budget includes tuition, time away from paid work, placement costs and the possibility that prior hours do not transfer."
+    },
+    {
+      "id": "decisions",
+      "question": "Who decides whether a student receives school services?",
+      "answer": "The school uses its governing educational process and the authorized team makes the relevant decision. A school psychologist contributes assessment and consultation within the role; a therapist’s treatment plan does not automatically establish school eligibility. Families participate according to the relevant process. If both professionals are involved, identify the purpose and legal basis for sharing before transmitting information, and keep clinical treatment decisions distinct from educational decisions."
+    },
+    {
+      "id": "ai",
+      "question": "What can digital tools assist with in 2026?",
+      "answer": "A digital form can collect the fields of a school referral, and a record system can organize a treatment-plan template or remind staff that a review is due. These tools do not establish consent, verify that an account is accurate, interpret an assessment or take responsibility for a clinical or educational decision. The authorized professional checks the source, context and privacy rules; a team makes decisions within its own authority. A public form example does not establish that automated clinical recommendations are safe or valid."
+    },
+    {
+      "id": "fit",
+      "question": "Which role might fit my interests?",
+      "answer": "Choose therapy for a closer look at relationship-focused goals and an ongoing therapeutic record; choose school psychology for evidence about participation and learning within a school team. Test the distinction with the paper exercise and an informational interview. Then compare supervision, working hours, education cost and emotional demands independently. An interest code can help you select experiences to explore, but it cannot tell you whether you are qualified or whether a job will suit you."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupational tasks, settings and wages",
+      "links": [
+        {
+          "label": "O*NET marriage and family therapists",
+          "href": "https://www.onetonline.org/link/details/21-1013.00"
+        },
+        {
+          "label": "O*NET school psychologists",
+          "href": "https://www.onetonline.org/link/details/19-3034.00"
+        },
+        {
+          "label": "BLS therapist occupational handbook",
+          "href": "https://www.bls.gov/ooh/community-and-social-service/marriage-and-family-therapists.htm"
+        },
+        {
+          "label": "BLS psychologist occupational handbook",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/psychologists.htm"
+        },
+        {
+          "label": "O*NET 2025 OEWS wages, therapists",
+          "href": "https://www.onetonline.org/link/localwages/21-1013.00?st=CA",
+          "note": "National and California percentiles; exact occupation."
+        },
+        {
+          "label": "O*NET 2025 OEWS wages, school psychologists",
+          "href": "https://www.onetonline.org/link/localwages/19-3034.00?st=CA",
+          "note": "National and California percentiles; exact occupation."
+        },
+        {
+          "label": "O*NET Texas school psychologist wages",
+          "href": "https://www.onetonline.org/link/localwages/19-3034.00?st=TX",
+          "note": "Texas 2025 percentiles; exact occupation."
+        },
+        {
+          "label": "BLS OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "State authorization and preparation costs",
+      "links": [
+        {
+          "label": "California BBS associate MFT FAQ",
+          "href": "https://bbs.ca.gov/pdf/publications/mft_faq.pdf"
+        },
+        {
+          "label": "California school psychology credential",
+          "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-606c/"
+        },
+        {
+          "label": "California LMFT clinical examination",
+          "href": "https://www.bbs.ca.gov/exams/lmft.html"
+        },
+        {
+          "label": "Texas BHEC MFT licensing FAQ",
+          "href": "https://bhec.texas.gov/texas-state-board-of-examiners-of-marriage-and-family-therapists/faqs-mft/marriage-and-family-therapists-applying-for-a-license-faqs/"
+        },
+        {
+          "label": "Texas school psychology license",
+          "href": "https://bhec.texas.gov/texas-state-board-of-examiners-of-psychologists/applying-for-a-psychology-license/how-to-become-a-licensed-school-psychologist/"
+        },
+        {
+          "label": "Federal Student Aid: compare offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    },
+    {
+      "id": "forms",
+      "title": "Public blank documents used in the exercise",
+      "links": [
+        {
+          "label": "Wisconsin treatment and recovery plan",
+          "href": "https://www.dhs.wisconsin.gov/forms/f1/f11103.pdf",
+          "note": "Page 2, section III; public blank form."
+        },
+        {
+          "label": "Michigan student support referral example",
+          "href": "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Keeping-Michigan-Healthy/BH-DD/Stay-Well/Student-Support-Referral-Form-Example_FINAL.pdf?hash=F7FD8BAC70B8C24DAA2923E018985605&rev=4a61f8cfc4d345b5ad25efbdc29f6c74",
+          "note": "Page 1; public example with blank fields."
+        }
+      ]
+    }
+  ]
+}

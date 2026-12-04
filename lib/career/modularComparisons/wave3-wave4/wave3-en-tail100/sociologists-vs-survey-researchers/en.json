@@ -1,0 +1,602 @@
+{
+  "pairId": "sociologists-vs-survey-researchers",
+  "locale": "en",
+  "title": "Sociologists vs. Survey Researchers: Are you defining social support or designing a question to measure it?",
+  "description": "Compare sociologist and survey researcher work, U.S. wages, qualifications, and a short exercise about two meanings of neighborhood support.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A community brief says neighborhood support fell. The first questionnaire asked whether someone could get help from a neighbor. The second asked whether they had received help in the previous 30 days. A sociologist writes an explanation of which forms of social support the project can observe and how the local context might influence them. A survey researcher documents the questions, eligibility and recall period, then rules on whether a trend is defensible. Choose sociology if you want to explain the relationship and its context. Choose survey research if you want to design a measure and find out whether different people can interpret it consistently.",
+    "roleA": {
+      "badgeTitle": "Sociologists",
+      "riasecLabel": "Holland ISA",
+      "aliases": [
+        "Social Scientist",
+        "Medical Sociologist"
+      ],
+      "keywords": [
+        "social support",
+        "institutional context",
+        "interpretation"
+      ]
+    },
+    "roleB": {
+      "badgeTitle": "Survey Researchers",
+      "riasecLabel": "Holland ICE",
+      "aliases": [
+        "Survey Methodologist"
+      ],
+      "keywords": [
+        "recall period",
+        "instrument specification",
+        "survey comparability"
+      ]
+    },
+    "interviewBoundaryTitle": "Ask who owns the work",
+    "interviewBoundaryQuestions": [
+      "How much of my work would define a social question versus design an instrument?",
+      "Who resolves a disagreement about which kind of support a question measures?",
+      "Can you show the document that would need my signoff on a typical study?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests in work activities. Use them to choose activities to explore. Qualifications and work performance depend on other evidence."
+  },
+  "topology": {
+    "title": "From a social concept to an item people can answer",
+    "summary": "A construct gives the research question its meaning. The instrument determines what a response can tell you about it. Keep the connection visible in both work products.",
+    "ariaLabel": "From a social concept to an item people can answer",
+    "leftZoneTitle": "Sociologists",
+    "leftSteps": [
+      {
+        "title": "Define the construct",
+        "detail": "Distinguish available, sought and received support. Decide how people, relationships or institutions fit the study and give examples of where the categories differ."
+      },
+      {
+        "title": "Develop an explanation",
+        "detail": "Use earlier studies and documented context to ask why one kind of support might be common while another is rare. Give a rival explanation and say what observation would help."
+      },
+      {
+        "title": "Write the finding",
+        "detail": "Distinguish observed answers from interpretations. Send the interpretation and any supporting evidence to the project lead for review."
+      }
+    ],
+    "centerZoneTitle": "A question with traceable meaning",
+    "upperBridge": {
+      "title": "From concept to instrument",
+      "line1": "Explain what you intend to measure and what the construct excludes.",
+      "line2": "Document examples showing what a question should and should not capture."
+    },
+    "lowerBridge": {
+      "title": "From answers to an interpretation",
+      "line1": "Show the exact question, eligibility, time reference and answer options behind each result.",
+      "line2": "Record unresolved differences before the project attempts a larger claim."
+    },
+    "rightZoneTitle": "Survey Researchers",
+    "rightSteps": [
+      {
+        "title": "Design the question",
+        "detail": "Translate the construct into precise wording, explicit eligibility and usable response options. Give the necessary timeframe or reference situation."
+      },
+      {
+        "title": "Check the versions",
+        "detail": "Compare wording and response conditions. Propose test cases that could show whether a change affected what people understand or which answers they give."
+      },
+      {
+        "title": "Decide reporting scope",
+        "detail": "Give the authorized lead a decision memo covering the version, denominator and any defensible comparison. Preserve one clear source for each published result."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "Compare the artifact you would produce, the decisions that change it, and the work you do when the evidence is incomplete.",
+    "roleAColumn": "Sociologists",
+    "roleBColumn": "Survey Researchers",
+    "expandButtonLabel": "Show When the work peaks and What to share in an interview",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Primary artifact",
+        "roleA": "A concept and interpretation memo or study design linking social relationships or institutions to evidence, with clearly labeled explanations for review.",
+        "roleB": "A versioned questionnaire and instrument specification, tests of the item and a comparability memo describing which responses can support an estimate or trend.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Who owns a change",
+        "roleA": "Propose a new definition of support and explain how it changes the research question. Ask the research lead to clear the change before the team carries it into a report.",
+        "roleB": "Propose changes to wording, answer options and timing. Check that the intended construct survives the change. Flag a break in a series for approval before using the new version.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "What you work in",
+        "roleA": "Literature databases, coded documents and analysis software can organize evidence and alternative explanations. Keep a clear trail from notes to text.",
+        "roleB": "An instrument editor, response-code map and versioned review record help a team verify wording, routing and what was actually asked.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "What wears on people",
+        "roleA": "A university or R&D sociologist can move between desk analysis and field observation. When colleagues want one clean conclusion, you may have to defend an interpretation with limits. The defensible revision may be shorter than the first draft.",
+        "roleB": "A polling or nonprofit survey team may divide office-based design from interviews and focus groups. A single wording change can create translation, design or approval work. You may have to hold back a trend the employer assumed the survey would provide.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Training and entry",
+        "roleA": "BLS lists a master’s degree as typical for sociologists. If you come from community program work, show a concept memo that distinguishes access from use and proposes a way to evaluate an alternative explanation.",
+        "roleB": "BLS lists a master’s degree as typical for survey researchers, with some entry roles accepting a bachelor’s. If you come from reporting, bring two versions of an item and a documented comparison decision based on wording, population and timeframe.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "When the work peaks",
+        "roleA": "In university or scientific research, a lead may need a defensible conclusion for a report, article or presentation while another project uses the same time. Check how assignments and authorship are managed.",
+        "roleB": "In survey research firms and educational settings, work can spike before instrument approval and at reporting deadlines. Check what happens if feedback requires a revision after a plan has already been scheduled.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "What to share in an interview",
+        "roleA": "Bring a short interpretation that connects concept, institution and observed evidence. Describe one possible explanation you would resist treating as a finding.",
+        "roleB": "Bring a marked-up survey specification or a desk-only test plan that explains why a new version can or cannot be connected with earlier results.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The project changed the meaning of support",
+    "summary": "An internal draft uses responses from two practice forms to suggest neighborhood support fell. The team spots a change from possible access to recently received help.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "Monday at 9 a.m., Rosa Vega, methods reviewer, flags the two forms. The reporting team has eight generated returns and an approval cutoff Wednesday at 2 p.m. Rosa can inspect the version mapping and arithmetic Wednesday at 10 a.m. Malik Davis, research lead, approves or holds wording at 2 p.m.",
+    "triggerCaveat": "Groups are separate practice returns. No response identifies a person, no study follows people over time, and the forms do not establish why any response is blank.",
+    "rows": [
+      {
+        "stage": "Clarify the construct",
+        "roleLabel": "Sociologist",
+        "tone": "roleA",
+        "verifiedFacts": "Available support and received support answer different questions. Someone could have access to help and have no recent occasion to use it.",
+        "openGaps": "No information says who needed help, which relationship offered it or whether their neighborhood changed.",
+        "actionAndApproval": "Send Malik an interpretation note and a plausible alternative explanation before the Wednesday 2 p.m. decision."
+      },
+      {
+        "stage": "Check the measure",
+        "roleLabel": "Survey researcher",
+        "tone": "roleB",
+        "verifiedFacts": "One item records possible access and the other records received help in 30 days. Both apply to all forms in their respective packet.",
+        "openGaps": "An instrument change and separate groups make an apparent trend uninterpretable. Why one item was left blank remains unknown.",
+        "actionAndApproval": "Give Rosa the version map, counts by status and a comparable-evidence requirement at Wednesday 10 a.m. Put separate labels on the two rates."
+      },
+      {
+        "stage": "Approve a precise description",
+        "roleLabel": "Research lead",
+        "tone": "roleA",
+        "verifiedFacts": "The arithmetic and original wording can be rechecked from the packet.",
+        "openGaps": "The project has no common question or comparison design to support a change-over-time claim.",
+        "actionAndApproval": "Malik may publish two qualified descriptions or hold the brief Wednesday at 2 p.m. He records the permitted wording and explanation of the hold."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What can go in the brief",
+    "recoveryAcceptanceCriteria": "Keep the wording and denominator next to each percentage. The two results describe different constructs and cannot establish a decline or an effect of changing neighborhood conditions.",
+    "defenseLayerNote": "Save each questionnaire and the approval record alongside your interpretation. A reader should be able to find which wording gave rise to a result without relying on the shared chart label."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "The lower end of sociologist pay overlaps with the survey researcher distribution. Compare how each job handles project time, training and review.",
+    "salaryHeading": "What the U.S. wage figures measure",
+    "salaryBody": "The sociologist 10th percentile of $65,160 is between the survey researcher 25th percentile of $51,270 and the survey researcher median of $69,460. May 2025 U.S. BLS OEWS annual p10, p25, p50, p75 and p90 were $65,160, $82,300, $106,030, $137,420, and $172,550 for Sociologists (19-3041), and $39,260, $51,270, $69,460, $99,760, and $130,860 for Survey Researchers (19-3022). Both are exact published occupations with same-period U.S. annual straight-time gross wages for covered employees. Overtime premiums and employer benefits are excluded. The two U.S. medians are $36,570 apart.\n\nA salaried research job, hourly project offer and academic appointment can pay over different periods. Record the dates and hours for guaranteed cash. Ask what happens during a gap between studies, how an agency pays for client revisions and whether the job funds professional development or instrument training. Identify which expenses the employer covers and which you would pay. Check whether overtime or shift terms and employer-paid benefits add value outside the straight-time pay comparison.\n\nCompare the next five years under both routes. List cash wages under the current job and proposed move, any confirmed stipend, tuition and lost work hours separately. Mark when funding expires and what a delay before the first new appointment would cost. Include benefits or a move in separate lines. Use the same geography and career stage when comparing opportunities. An internal transfer that gives you supervised measurement or methods duties can change the costs before a graduate degree does.",
+    "certs": [
+      {
+        "name": "Education and career-change evidence",
+        "officialScope": "BLS lists master’s study as typical for both occupations. Some survey researcher positions accept bachelor’s training. Specific academic or research-intensive sociology jobs can require doctoral work.",
+        "workplaceBoundary": "Educational requirements and advancement depend on the actual opening. Employers assign instrument and reporting approval separately.",
+        "verificationTips": "Ask whether you need prior independent study work or supervised design work, and show the relevant kind of memo in your application.",
+        "officialLinks": [
+          {
+            "label": "BLS Sociologists",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/sociologists.htm"
+          },
+          {
+            "label": "BLS Survey Researchers",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/survey-researchers.htm"
+          },
+          {
+            "label": "BLS typical entry education table",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+          }
+        ]
+      },
+      {
+        "name": "California and New York measurement examples",
+        "officialScope": "California CHIS publishes questionnaire versions across mode, age group and language in its public index. New York City CHS ties questionnaires and codebooks to yearly documentation, with a matrix showing when topics were available.",
+        "workplaceBoundary": "These are examples of instrument and evidence management on public projects. The requirements associated with those files are specific to the programs.",
+        "verificationTips": "Find a California instrument entry by mode and year. In New York City, find where the question matrix and an annual questionnaire are listed.",
+        "officialLinks": [
+          {
+            "label": "California CHIS instruments",
+            "href": "https://healthpolicy.ucla.edu/our-work/california-health-interview-survey-chis/chis-design-and-methods/survey-topics-and-questionnaires"
+          },
+          {
+            "label": "New York City CHS documentation and topic matrix",
+            "href": "https://www.nyc.gov/site/doh/data/data-sets/community-health-survey-public-use-data.page"
+          },
+          {
+            "label": "New York City CHS methods",
+            "href": "https://www.nyc.gov/site/doh/data/data-sets/community-health-survey-methodology.page"
+          }
+        ]
+      },
+      {
+        "name": "Disclosure and publication review",
+        "officialScope": "AAPOR’s public disclosure standards describe the importance of instrument wording and context. They help a reader assess what a claim is based on.",
+        "workplaceBoundary": "The employer establishes which colleagues have instrument or publication authority. The research team can have different owners for the two decisions.",
+        "verificationTips": "Ask which version, dates and review approvals would accompany the result you work on.",
+        "officialLinks": [
+          {
+            "label": "AAPOR disclosure standards",
+            "href": "https://aapor.org/standards-and-ethics/disclosure-standards/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to check before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Concept",
+        "question": "What kind of work would let me propose a new definition and review it with the method owner?"
+      },
+      {
+        "label": "Instrument",
+        "question": "How do you check whether a new question can be compared with previous releases?"
+      },
+      {
+        "label": "Career and pay",
+        "question": "What guaranteed paid research time and review responsibilities come with this appointment?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolio",
+    "title": "Four weeks of concept and instrument work",
+    "summary": "Each week has a separate output. Use the named public pages or the stated generated inputs. You can finish without collecting any answers.",
+    "tracks": [
+      {
+        "id": "plan-1",
+        "title": "Document a social concept",
+        "badge": "Sociologist track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Build a small concept map from four vignettes: a neighbor says they could help, a neighbor drives someone to an appointment, a neighbor is asked and declines, and a nearby office supplies a list of services. Identify the type of support or attempted support shown in each. Give a rule a second reader can apply."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Compare two synthetic program announcements. Site X says callers can request help on any weekday. Site Y lists one monthly drop-in session. Write two plausible accounts for different reported levels of use and name one evidence source for each."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Open California’s questionnaire index and New York’s public-use page. Make a provenance sheet giving each title, a questionnaire year covered, and which alternate versions or years a reader would need to check before drawing a broad inference."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Redline a draft claiming support improved because of a new bulletin. In the practice file, yes answers rise from 4 to 7, both cohorts are 10, and the bulletin date is absent. Preserve 40% and 70% as descriptive under the same stated question and label the missing evidence for attribution."
+          }
+        ]
+      },
+      {
+        "id": "plan-2",
+        "title": "Document a survey measure",
+        "badge": "Survey researcher track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Write a version comparison for an item asking about help today versus any help in the prior week. Use the supplied events today and five days ago. State whether each would qualify and show why a reader can verify the labels."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write an answer-option test with three inputs: a person did not need help, a person requested help and received none, and a person received help. Specify which options could separate them and note how a yes/no question would combine cases."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the California public 2025 English adult index and the New York City public-use index. Build a version register identifying California telephone and web and the New York City 2020 questionnaire and codebook listing. A reviewer can find all four without opening the data."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Draft a redesign decision for two hypothetical items. Both ask about the last month, but one asks about a friend and one asks about a neighbor. A test response records help from a friend who lives elsewhere. Write a decision memo outlining the denominator, differences in who counts and one additional review step before joining a series."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Choose a comparison to bring to an interview",
+    "summary": "Use one prompt to investigate how the job makes decisions and one to learn what it costs to do the work well.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Distinguish a construct",
+        "summary": "Practice describing how related social ideas create different claims.",
+        "interviewQuestions": [
+          "What concept did the team change after seeing how people interpreted it?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Specify a measure",
+        "summary": "Write inclusion, time period and version on one sheet.",
+        "interviewQuestions": [
+          "How do you document why an item changed?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Explain a limitation",
+        "summary": "Name a sentence you would remove from a report and state the evidence that could restore it.",
+        "interviewQuestions": [
+          "When was the last time different kinds of evidence changed a published interpretation?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Analysis time",
+        "summary": "Check whether the employer allows time to evaluate the evidence for a claim.",
+        "interviewQuestions": [
+          "How many days are usually available between draft and release approval?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Review access",
+        "summary": "Ask where you would get guidance if a study plan or item version needs a change.",
+        "interviewQuestions": [
+          "Who sees a question before it reaches a questionnaire?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Employment terms",
+        "summary": "Verify how funding gaps, revisions or cancellations affect paid time.",
+        "interviewQuestions": [
+          "What happens to project hours when a report is delayed?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "How much of my work would define a social question versus design an instrument?",
+      "Who resolves a disagreement about which kind of support a question measures?",
+      "Can you show the document that would need my signoff on a typical study?"
+    ],
+    "crossTrackNote": "A sociology job may include survey work and a survey job may need social theory. Choose by the work you would own and how much time the team protects for it.",
+    "offlinePrintHint": "Write down one decision, its receiver and the evidence that recipient needs. Use it to prepare a short example."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute trial: Decide what two support questions can show",
+    "summary": "Write four to six lines on the track you choose. The packet has eight generated returns and no information outside the two questions and their counts.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Form A asks ‘Could you get help from a neighbor if you needed it?’ Four eligible returns have three yes and one no. Form B asks ‘Did you receive help from a neighbor in the past 30 days?’ Four different eligible returns have one yes, two no and one blank. Use only yes and no for the valid-answer denominator. No return provides a reason for a blank or indicates whether help was needed."
+      },
+      {
+        "text": "Rosa Vega can check the questions, denominator and arithmetic Wednesday at 10 a.m. Malik Davis clears or holds wording Wednesday at 2 p.m. No common item, identifiers or study design link the two different groups."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "California CHIS questionnaire index",
+        "href": "https://healthpolicy.ucla.edu/our-work/california-health-interview-survey-chis/chis-design-and-methods/survey-topics-and-questionnaires"
+      },
+      {
+        "label": "New York City CHS questionnaires and codebooks",
+        "href": "https://www.nyc.gov/site/doh/data/data-sets/community-health-survey-public-use-data.page"
+      }
+    ],
+    "taskA": {
+      "title": "Write an interpretation note",
+      "instruction": "Give each valid-answer result, then explain the two meanings of support. Suggest a concrete reason they could differ and evidence to distinguish that possibility. Name the data review and release decisions and times."
+    },
+    "taskB": {
+      "title": "Write the comparability memo",
+      "instruction": "Give each valid-answer result and the missing count. Identify the difference in time and construct and recommend whether to report a decline. Name one requirement for a future desk review and the data check and the release decision, with both scheduled times."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass by meeting the two Common checks and the two checks for your selected track. The other track’s checks do not count toward your score.",
+    "rubricItems": [
+      "Common: Give 3/4 (75%) for A and 1/3 (33.3%) for B among valid answers.",
+      "Common: Name Rosa Wednesday at 10 a.m. and Malik Wednesday at 2 p.m. and state one unknown.",
+      "Track A: Distinguish available from received support and suggest relevant evidence about the difference.",
+      "Track A: Qualify an explanation and avoid claiming the two forms measured a change.",
+      "Track B: Preserve the blank separately and identify the 30-day recall period on B.",
+      "Track B: Hold a trend and name the common instrument condition or evidence a later comparison would need."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Among valid responses, A is 3/4 (75%) for possible help, and B is 1/3 (33.3%) for received help with one blank. People might have available help and have no reason to use it that month. Neither form records whether help was needed. Measure occasions when help was needed to look into that possibility. The groups cannot establish a trend. Rosa Vega verifies Wednesday 10 a.m. Malik Davis decides Wednesday 2 p.m.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "A has 3/4 valid yes (75%). B has 1/3 (33.3%) and one blank among four eligible returns. B introduces a 30-day period and measures receipt instead of availability. The blank has no verified outcome. Hold the trend. Test a common question and recall period with comparable eligible groups. Keep unanswered items in a separate field. Rosa Vega checks Wednesday 10 a.m. Malik Davis clears or holds wording Wednesday 2 p.m."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Bring a concept memo or questionnaire review to your next interview. Ask the team which kind of decision its new hire would be expected to document.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Sociologists",
+        "href": "/en/career/jobs/sociologists"
+      },
+      {
+        "label": "Survey Researchers",
+        "href": "/en/career/jobs/survey-researchers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "Do sociologists earn more than survey researchers?",
+      "answer": "The sociologist national median is higher. Both jobs can be paid in salary bands or fixed project terms. May 2025 OEWS uses gross straight-time employee pay and excludes shift premiums, overtime premiums and employer-paid benefits. Advancement can mean becoming responsible for independent interpretation or for instrument and design decisions. Watch for a role limited to reformatting reports or lightly editing items without authority or feedback. Compare local guaranteed pay, coverage, training cost and project months at an equivalent career stage."
+    },
+    {
+      "id": "entry",
+      "question": "Can a sociology degree lead to survey research?",
+      "answer": "It can be relevant when you can show how you defined a construct, designed a question and evaluated which interpretation the answer supports. Compare actual entry postings and whether they expect study design or questionnaire experience you can document."
+    },
+    {
+      "id": "work",
+      "question": "Which role gets more time to talk about meaning?",
+      "answer": "Ask whether the employer needs a new study question, an interpretation of evidence or an approved set of questions. The selection depends on the role’s work and review responsibilities, especially at employers where titles are broad."
+    },
+    {
+      "id": "trend",
+      "question": "When is a survey trend defensible?",
+      "answer": "The series needs comparable evidence for the target quantity. Review the population, wording, answer options, mode and reference period before treating two estimates as a trend. A methods note should identify known breaks and explain what research can address them."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI help with in 2026?",
+      "answer": "An approved tool can help compare public question wording, outline a synthetic item review or suggest alternative language. Authorized people still decide what a concept means in the study, confirm wording and eligibility, verify counts and approve publication. Keep material outside the tool’s authorized scope out of it."
+    },
+    {
+      "id": "holland",
+      "question": "How can I use the Holland patterns here?",
+      "answer": "Investigative interests appear in both. Sociology’s ISA can be explored through an evidence-based interpretation of relationships. Survey research’s ICE can be explored through an instrument-design review with explicit criteria. Let the activities inform your questions about the work rather than using the letters to predict success."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "U.S. tasks and entry evidence",
+      "links": [
+        {
+          "label": "Sociologists tasks",
+          "href": "https://www.onetonline.org/link/summary/19-3041.00#Tasks"
+        },
+        {
+          "label": "Survey Researchers tasks",
+          "href": "https://www.onetonline.org/link/summary/19-3022.00#Tasks"
+        },
+        {
+          "label": "BLS Sociologists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/sociologists.htm"
+        },
+        {
+          "label": "BLS Survey Researchers",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/survey-researchers.htm"
+        },
+        {
+          "label": "BLS Sociologists work environment",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/sociologists.htm#tab-3"
+        },
+        {
+          "label": "BLS Survey Researchers work environment",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/survey-researchers.htm#tab-3"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 employee wages",
+      "links": [
+        {
+          "label": "BLS wage files",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "label": "BLS methods and definition",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "Sociologists percentiles",
+          "href": "https://www.onetonline.org/link/localwages/19-3041.00"
+        },
+        {
+          "label": "Survey Researchers percentiles",
+          "href": "https://www.onetonline.org/link/localwages/19-3022.00"
+        }
+      ]
+    },
+    {
+      "id": "places",
+      "title": "Question formats and methodological scope",
+      "links": [
+        {
+          "label": "California CHIS questionnaire index",
+          "href": "https://healthpolicy.ucla.edu/our-work/california-health-interview-survey-chis/chis-design-and-methods/survey-topics-and-questionnaires"
+        },
+        {
+          "label": "New York City CHS questionnaires and methods files",
+          "href": "https://www.nyc.gov/site/doh/data/data-sets/community-health-survey-public-use-data.page"
+        },
+        {
+          "label": "New York City CHS methodology",
+          "href": "https://www.nyc.gov/site/doh/data/data-sets/community-health-survey-methodology.page"
+        },
+        {
+          "label": "AAPOR Disclosure Standards",
+          "href": "https://aapor.org/standards-and-ethics/disclosure-standards/"
+        }
+      ]
+    }
+  ]
+}

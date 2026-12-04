@@ -1,0 +1,643 @@
+{
+  "pairId": "electrical-engineers-vs-robotics-engineers",
+  "locale": "en",
+  "title": "Electrical Engineers vs. Robotics Engineers: Design the Electrical Interface or Own the Robot Task",
+  "shortTitle": "Electrical Engineers vs. Robotics Engineers",
+  "description": "Compare electrical design and robotics integration in the U.S., including who owns acceptance evidence, what pay data can tell you, and how to try both.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At a U.S. packaging factory, an equipment supplier brings a tidy drawing package to review. The assembly cell still misses part of its documented sorting task. Electrical engineers can determine what the equipment interface was designed and verified to do. Robotics engineers can reconcile the end effector, machine vision and task evidence across the cell. The same team can need both roles at once. Pick electrical engineering if you want to own electrical requirements across many kinds of products or facilities. Pick robotics if you want your success judged by a machine accomplishing a defined task in context, with the interfaces and exceptions documented.",
+    "roleA": {
+      "badgeTitle": "Electrical Engineers",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Electrical Design Engineer and Electrical Project Engineer are entry points into the search. Read which subsystem the posting assigns.",
+      "keywords": "Electrical CAD, interface specification, bill of materials, verification"
+    },
+    "roleB": {
+      "badgeTitle": "Robotics Engineers",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Robotics Engineer or Automation Engineer can describe integration work. Confirm who owns robot task acceptance.",
+      "keywords": "End effector, machine vision, cell integration, acceptance criteria"
+    },
+    "interviewBoundaryTitle": "Find out what you would own",
+    "interviewBoundaryQuestions": [
+      "Does the electrical hire own the interface specification through product review?",
+      "Does the robotics hire define acceptance criteria for the whole task, or deliver one subsystem to the integrator?"
+    ],
+    "riasecBoundaryNote": "Both profiles show Holland RIC as the first three dimensions of the site’s vectors. You may enjoy both work samples. The profile measures interests. It gives no evidence about readiness to design or integrate a system."
+  },
+  "topology": {
+    "title": "From component requirements to robot task evidence",
+    "summary": "An electrical subsystem can meet its requirements while the integrated task remains unproven. The handoff carries the revision, test context and claim each record supports.",
+    "ariaLabel": "Electrical Engineers and Robotics Engineers work and handoff",
+    "leftZoneTitle": "Electrical design",
+    "leftSteps": [
+      {
+        "title": "Draft the interface specification",
+        "detail": "Record what the adjacent subsystem is expected to provide or receive."
+      },
+      {
+        "title": "Read component verification",
+        "detail": "Tie the evidence to the identified revision and requirement."
+      },
+      {
+        "title": "Send the engineering disposition",
+        "detail": "Show the verified interface claims and the unresolved design issues."
+      }
+    ],
+    "centerZoneTitle": "Interface evidence",
+    "upperBridge": {
+      "title": "Electrical to robotics",
+      "line1": "Approved interface scope",
+      "line2": "Open assumptions and evidence limits"
+    },
+    "lowerBridge": {
+      "title": "Robotics to electrical",
+      "line1": "Task evidence scoped to its conditions",
+      "line2": "Interface gap with a named owner"
+    },
+    "rightZoneTitle": "Robotics integration",
+    "rightSteps": [
+      {
+        "title": "Scope the task",
+        "detail": "Describe what counts as a completed sorting or assembly task and which conditions the evidence covers."
+      },
+      {
+        "title": "Review cell integration results",
+        "detail": "Separate end effector, machine vision and system-level records."
+      },
+      {
+        "title": "Submit acceptance evidence",
+        "detail": "Explain which task claims reach the designated reviewer and which remain open."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Where the job changes when the cell is yours",
+    "summary": "Use the rows to separate engineering discipline from system ownership. The same integrator can advertise both titles or give a single hire partial responsibility for each.",
+    "roleAColumn": "Electrical Engineers",
+    "roleBColumn": "Robotics Engineers",
+    "expandButtonLabel": "Show 3 more: Entry route, Transferable evidence, Job ad warning signs",
+    "collapseButtonLabel": "Hide Entry route, Transferable evidence, Job ad warning signs",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core delivery",
+        "roleA": "A drawing package, equipment requirements and a verification record for an electrical subsystem. A product engineer may also coordinate changes with the manufacturer and explain why an earlier result still applies.",
+        "roleB": "A documented robotic task and integration evidence. The work asks whether the system meets acceptance criteria under stated conditions. The accepted evidence might include machine vision, an end effector and a separate task-level result.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records",
+        "roleA": "Electrical CAD, schematic reports, the bill of materials and an interface specification. Review tools help expose a mismatched component reference. The engineer owns the claim the package makes.",
+        "roleB": "Simulation and test results, requirements links and the integration issue log. The NIST manufacturing robotics testbed gives examples of real disciplines joining up around perception and manipulation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "ownership",
+        "dimension": "Approval boundary",
+        "roleA": "Prepare a design change and substantiate it with revision-controlled evidence. A lead or responsible engineer determines the release scope under the firm’s process and governing practice rules.",
+        "roleB": "Prepare an integration disposition. The employer’s acceptance and safety processes determine reviewer and executor assignments. A successful test result carries the limits of its documented test context.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work conditions and deal-breakers",
+        "roleA": "Expect the work to include repeated document reviews and coordination when components or supplier evidence change. Some electrical jobs include site or lab work. Ask who handles short-notice travel and when the engineer has access to a reviewer.",
+        "roleB": "Factory deployment and integration assignments can add travel and work around production windows. Research roles can spend more time evaluating prototypes. Ask who covers on-site acceptance, customer travel and follow-up issues.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and cycles",
+        "roleA": "Equipment OEMs, utilities and engineering services have different design cycles. Look for a role where junior engineers can see requirements, revisions and product testing connect.",
+        "roleB": "OEMs, robot integrators and manufacturing sites can all use robotics expertise. An integrator’s work may follow customer acceptance windows. A product team may revisit the same platform across several releases.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry route",
+        "roleA": "A bachelor’s degree is the BLS entry baseline for electrical engineers. Compare program content and internships by the electrical design or test evidence you can own before leaving school.",
+        "roleB": "Preparation to investigate includes engineering or computing coursework and a cross-discipline integration project. Ask whether the vacancy expects depth in perception, mechanical design or controls from day one.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Transferable evidence",
+        "roleA": "Document a requirement, the version tested and the technical rationale for an engineering decision. That is useful in power projects, equipment development and interface-focused robotics roles.",
+        "roleB": "Show how evidence from several disciplines supports a single task claim. That work can transfer from assembly integration to material handling or research evaluation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "friction",
+        "dimension": "Job ad warning signs",
+        "roleA": "A drawing-heavy job can be valuable if you get to resolve requirements and defects. Ask how junior staff can move from editing drawings to designing and defending an interface.",
+        "roleB": "A robotics title may mask a narrow support assignment. Ask whether you will compare acceptance results and investigate integrations, or only relay supplier issues to someone else.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An assembly-cell report passes the wrong claim",
+    "summary": "The equipment group shows a component check. The robotics group has an acceptance sheet for the full sorting task. Each piece of evidence has a clear purpose, and the revision labels decide what can be said at review.",
+    "triggerLabel": "What lands on the desk: ",
+    "triggerBody": "The interface reviewer receives a report marked component revision C, while the acceptance docket names cell configuration D. The docket cites a vision check and leaves the combined sorting result blank.",
+    "triggerCaveat": "This is a paper review of a simulated assembly record. The design lead owns the component claim and the integration reviewer owns the task disposition. A designated records analyst updates the acceptance docket after review.",
+    "rows": [
+      {
+        "stage": "Component review",
+        "roleLabel": "Electrical Engineers",
+        "tone": "roleA",
+        "verifiedFacts": "The report substantiates a specific component claim for revision C.",
+        "openGaps": "The documents omit the link between component C and the interface used in configuration D.",
+        "actionAndApproval": "Return the traceability gap to the design lead. The package stays usable for its stated revision while the lead reviews whether it can support D."
+      },
+      {
+        "stage": "Task review",
+        "roleLabel": "Robotics Engineers",
+        "tone": "roleB",
+        "verifiedFacts": "The vision check is attached to D. The combined sorting field has no result.",
+        "openGaps": "Evidence for the whole task remains incomplete even if component compatibility is established.",
+        "actionAndApproval": "Mark the task as pending and route the missing record to the integration reviewer. The records analyst posts the review outcome after it is approved."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the document review",
+    "recoveryAcceptanceCriteria": "Close the document review once the design lead records whether C applies to D and the integration reviewer accepts or rejects the scope of the combined task evidence. Record the two dispositions separately. An empty task field remains open until addressed with an authorized record.",
+    "defenseLayerNote": "A fast component result can be valuable without carrying the entire release decision. This distinction makes an interview question concrete: which result is yours to deliver, and which decision is yours to own?"
+  },
+  "payAndCerts": {
+    "title": "Pay, entry costs, and credentials",
+    "summary": "The wage table measures a detailed electrical occupation and a broad residual engineering group. Robotics specialists are grouped with other engineering specialties in that source.",
+    "salaryHeading": "May 2025 wage distributions and two offer paths",
+    "salaryBody": "The proxy’s lower quartile trails electrical engineering, while its median and upper quartile sit higher. That crossover tells you how the two published distributions compare. May 2025 U.S. OEWS annual USD at the 10th, 25th, 50th, 75th and 90th percentiles: Electrical Engineers $76,550 / $92,830 / $120,630 / $152,950 / $184,300. Engineers, All Other, 17-2199, shown by O*NET for robotics: $66,810 / $90,970 / $122,930 / $158,090 / $189,950. The two rows share survey, period, market and units. The gap between them is a group-level comparison and cannot isolate a robotics wage premium. These are straight-time gross wage estimates for covered employees. Overtime premiums, shift differentials and employer benefit costs are excluded. California medians are $144,040 for electrical engineering and $130,850 for the proxy. New York reports $119,010 and $117,600 in the same order.\n\nBoth routes can include salaried base pay and incentives. An integrator may also put travel terms and customer-site expectations in writing. An OEM role may specify an annual bonus or a product release calendar. Check whether a robotics degree is what the job requires or whether an electrical engineering program with an integration co-op meets the entry requirements. Compare degree and community-college transfer routes using net tuition after grants, room and transport costs, loan repayment and actual paid placements.\n\nBuild five annual columns beginning at the date you can start each route. Place unpaid coursework, paid internship or lab assistant months and any licensing or travel costs in the appropriate year. Compare earnings after program costs and loan obligations by year five, then compare two city-matched job offers with base and incentives on separate lines. Record how much time is spent off-site and which hours employers reimburse.",
+    "certs": [
+      {
+        "name": "Professional Engineer licensure",
+        "officialScope": "The national path described by NCEES combines qualifying education, experience and exams. A state board issues the practice license and determines the scope of work that requires it.",
+        "workplaceBoundary": "A PE addresses professional engineering practice under state law. Internal robot integration and engineering services offered to the public have different practice questions. A PE does not define an employer’s integration acceptance role.",
+        "verificationTips": "A California assignment preparing covered construction electrical plans involves a licensed electrical engineer in responsible charge and a signed, sealed and dated release. Texas can exempt product work under the direct supervision and control of a company that manufactures the robot. The licensed PE designing a fixed system on public or another owner's property may still require signed and sealed manufacturer plans before incorporating the product. Ask whether the vacancy owns an internal product interface or engineering deliverables for a customer site.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure path",
+            "href": "https://ncees.org/licensure/"
+          },
+          {
+            "label": "California Professional Engineers Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf"
+          },
+          {
+            "label": "Texas practice act and rules",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Employer integration and acceptance authority",
+        "officialScope": "A technical program, training badge or robot vendor certificate may be evidence that you studied equipment or software. The employer assigns the role and controls acceptance under its process.",
+        "workplaceBoundary": "A new hire may prepare a test summary before being authorized to dispose of an acceptance record. Research experience and OEM training answer different hiring questions.",
+        "verificationTips": "Ask for the team’s own reviewer assignments and what a junior hire can submit after training.",
+        "officialLinks": [
+          {
+            "label": "O*NET work scope",
+            "href": "https://www.onetonline.org/link/summary/17-2199.08#Tasks"
+          },
+          {
+            "label": "NIST performance assessment",
+            "href": "https://www.nist.gov/programs-projects/performance-assessment-framework-robotic-systems"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the grade, deadline and travel",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Travel",
+        "question": "Who pays for transit time and what travel schedule is guaranteed?"
+      },
+      {
+        "label": "Scope",
+        "question": "Which requirement or acceptance record changes between this and the next grade?"
+      },
+      {
+        "label": "Bonus",
+        "question": "What conditions trigger project incentives and when are they paid?"
+      },
+      {
+        "label": "Learning",
+        "question": "Which documents can a junior hire prepare and defend in the first six months?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check your evidence skills and your travel tolerance",
+    "summary": "A good test memo tells you that a kind of work may fit. Write a second answer about where and when you can do the job.",
+    "skillsHeading": "Check the work you can practice",
+    "skillsOptions": [
+      {
+        "id": "interface",
+        "track": "roleA",
+        "label": "Specify a boundary",
+        "summary": "Describe one subsystem interface from a public overview and mark a claim the description does not establish.",
+        "interviewQuestions": [
+          "What shows an interface has passed design review?"
+        ]
+      },
+      {
+        "id": "task",
+        "track": "roleB",
+        "label": "Separate test scope",
+        "summary": "Compare a perception result with a complete task result and describe what the latter must add.",
+        "interviewQuestions": [
+          "Which acceptance evidence belongs to this hire?"
+        ]
+      },
+      {
+        "id": "revision",
+        "track": "roleA",
+        "label": "Identify configuration",
+        "summary": "State which drawing or report revision a public document supports and which version question a reviewer should ask.",
+        "interviewQuestions": [
+          "How does document control handle supplier revisions?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Check the conditions you can live with",
+    "conditionsOptions": [
+      {
+        "id": "plant",
+        "track": "roleB",
+        "label": "Plan around deployment",
+        "summary": "Plot a sample week with on-site work and return travel. Decide what arrangements make that sustainable.",
+        "interviewQuestions": [
+          "Which trips or after-hours approvals are expected?"
+        ]
+      },
+      {
+        "id": "desk",
+        "track": "roleA",
+        "label": "Make room for waiting",
+        "summary": "Decide if iterative supplier and approval delays are an acceptable part of doing rigorous design work.",
+        "interviewQuestions": [
+          "Does the role carry a design package across external reviews?"
+        ]
+      },
+      {
+        "id": "focus",
+        "track": "roleB",
+        "label": "Choose breadth or concentration",
+        "summary": "Think about whether alternating among software, mechanical and electrical colleagues suits the kind of day you want.",
+        "interviewQuestions": [
+          "Who owns integration when priorities conflict?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What belongs in a first-year portfolio?",
+      "Who can approve it?"
+    ],
+    "crossTrackNote": "You may want technical depth with fewer customer trips, or integration scope with longer periods at one site. Use the checklists to distinguish those preferences from the skills you can practice.",
+    "offlinePrintHint": "Print the two lists or copy your chosen items into your interview notes. Leave the skill and working-condition decisions on separate lines."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute desk trial: scope a robot acceptance claim",
+    "summary": "Review the supplied pass and open findings for the track you choose.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "NIST robotics performance assessment",
+        "href": "https://www.nist.gov/programs-projects/performance-assessment-framework-robotic-systems",
+        "note": "Use the distinction between performance of a component and performance of the combined task."
+      },
+      {
+        "label": "NIST manufacturing robotics testbed",
+        "href": "https://www.nist.gov/laboratories/tools-instruments/manufacturing-robotics-testbed",
+        "note": "Shows the roles of grippers and sensing in research, without providing this exercise’s case data."
+      },
+      {
+        "label": "NISTIR 8090: Manufacturing assembly robot performance",
+        "href": "https://nvlpubs.nist.gov/nistpubs/ir/2015/NIST.IR.8090.pdf#page=6",
+        "note": "PDF p. 6. Read the distinction between component measures and system task examples for the paper status report."
+      },
+      {
+        "label": "NASA verification report form",
+        "href": "https://www.nasa.gov/wp-content/uploads/2018/09/nasa_systems_engineering_handbook_0.pdf#page=104",
+        "note": "Table 5.3-1: configuration and results."
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "Simulated paper docket for a packaging cell. The component check passes for interface revision C. The whole-cell docket identifies configuration D. A vision evidence entry is present for D. The combined sorting task result is blank. No traceability entry links C to D.\n\nThe design lead owns the interface disposition. The integration reviewer owns the task disposition. The assigned records analyst files an approved update. All entries describe simulated documents. The question is which claim can reach review and what remains unresolved. NIST distinguishes component measures from task results. NASA's form shows where to state configuration and results. Use only the C and D document entries given here.",
+    "taskA": {
+      "title": "A. Write an interface review note",
+      "instruction": "Record the revision mismatch and task gap. State which component claim can be retained, the missing traceability evidence, and who can decide how far the interface result applies."
+    },
+    "taskB": {
+      "title": "B. Write a task acceptance memo",
+      "instruction": "Report the component and task status separately. Identify the configuration named by the vision entry and the claim it leaves open. Name who decides task disposition and files an approved update."
+    },
+    "rubricTitle": "Check your memo",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Pass if you meet both common items and the two items for your chosen track. Use only one track to score your memo.",
+    "rubricItems": [
+      "Common: Keep the C and D identifiers attached to their own evidence.",
+      "Common: Name both unknowns: C-to-D traceability and the blank combined result.",
+      "Track A: Preserve the passing component claim within C.",
+      "Track A: Route any extension beyond C to the design lead.",
+      "Track B: Distinguish D’s vision entry from the complete sorting claim.",
+      "Track B: Keep acceptance pending with the integration reviewer and assign filing to the records analyst."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "The interface check passed for C. D has a vision entry but the combined sorting result is blank. No traceability row links C to D. I would retain the passing result as support for the component claim at C and send the traceability gap to the design lead. The design lead would decide whether a verified link allows the component evidence to support D. Even after that decision, the combined task result would still need its own evidence and reviewer.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "C has a passing interface check. D has a vision entry and an empty combined sorting result. The docket contains no traceability link from C to D, so I would keep the source of the vision entry tied to D and leave the sorting task pending. The integration reviewer decides the task disposition after the combined evidence is addressed. The assigned records analyst files the approved update. The component result remains available for design review within the scope printed on its report."
+  },
+  "tools": {
+    "title": "Choose your next career question",
+    "summary": "If a robotics title sounds attractive but leaves the actual scope unclear, read the individual profiles and use one tool that addresses the gap in your decision.",
+    "cards": [
+      {
+        "id": "interest",
+        "badge": "Holland 60",
+        "meta": "Explore interests",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "When the two settings both sound plausible, use six interest dimensions to name the activities you want to sample.",
+        "purposeHint": "Choose this if you still need to put words to the work you enjoy.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Career 94",
+        "meta": "Compare working conditions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Use the work-style prompts if the schedule, environment or kind of handoff matters more than the title.",
+        "purposeHint": "Choose this when you want to investigate work activities, work style and conditions.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Change the pairing",
+        "tone": "neutral",
+        "title": "Career comparison tool",
+        "description": "Replace one role with an adjacent role on your job list to see which distinction is driving your decision.",
+        "purposeHint": "Choose this if a third title keeps turning up in job descriptions.",
+        "ctaLabel": "Compare another pair",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Worksheet",
+        "meta": "Prepare an interview",
+        "tone": "accent",
+        "title": "Career interest worksheet",
+        "description": "Record one work sample, an unresolved condition and a question for a recruiter or hiring manager.",
+        "purposeHint": "Choose this if you have a real posting or training route to investigate.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Electrical Engineers",
+        "href": "/en/career/jobs/electrical-engineers"
+      },
+      {
+        "label": "Robotics Engineers",
+        "href": "/en/career/jobs/robotics-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "What drives offer differences for electrical engineering and robotics roles?",
+      "answer": "Separate the electrical package salary and any product bonus from a robotics salary plus variable incentives, paid travel or site terms. Compare promotion criteria such as owning a revision or defending whole-task acceptance evidence. A role spent copying materials lists, or one spent forwarding robot service tickets, may give little exposure to those decisions. For two same-city and same-level offers, compare guaranteed cash, hours of expected travel, bonus eligibility and retirement contribution, then add explicitly reimbursed expenses separately from pay. Use the residual wage row as context only."
+    },
+    {
+      "id": "ai",
+      "question": "Where can automation and AI help in 2026?",
+      "answer": "Reporting and summarization have a clear boundary. AutoCAD Electrical can collect component records into schematic reports. MathWorks Simulink Test can generate test outcome summaries and identify the comparison criteria used. An AI assistant could help draft a review note from approved materials. The electrical lead still checks requirement and configuration scope, and the integration reviewer determines whether the evidence covers the whole task. A tidy report and convincing explanation do not establish what was tested."
+    },
+    {
+      "id": "degree",
+      "question": "Can an electrical engineering degree lead to robotics work?",
+      "answer": "Yes, when your experience shows how an electrical or controls decision affects the full task. Compare jobs that need component ownership with integration openings that expect a broader portfolio. Choose coursework and paid project experience by the work products you will have by graduation. A robot-themed capstone can be useful if it leaves a way for another reader to trace your role, the test evidence and one unresolved limit."
+    },
+    {
+      "id": "science",
+      "question": "What does a public NIST robotics benchmark tell a job applicant?",
+      "answer": "It is a way to see why test context matters. NIST describes assessing robot capabilities across distinct areas including perception and dexterity. A result tied to one task tells a smaller story than whole-cell acceptance. Use a benchmark to ask which evidence the employer reviews, what configurations it includes and what a junior analyst contributes. The testbed describes research, so its hardware inventory is no basis for predicting every employer’s tools."
+    },
+    {
+      "id": "titles",
+      "question": "How can I distinguish a controls opening from a robotics opening?",
+      "answer": "Look for the owner of the end-to-end task. Controls specialists may handle one essential subsystem. The project may also assign them the integration scope. Ask the hiring team to name its deliverable in one sentence, then ask whose name goes on the acceptance disposition. If those answers point to different teams, the advertised title tells you less than the interface between them."
+    },
+    {
+      "id": "first",
+      "question": "Could I move from robot integration back to electrical design?",
+      "answer": "A move is easier to explain when your experience includes electrical requirements, design rationale and reviewable revision work. Integration experience can help you explain how a subsystem decision affects the wider task. For openings drawn toward detailed electrical design, expect the employer to look for depth independent of your ability to coordinate a system. Bring one example where you changed or defended an electrical requirement and can identify the evidence behind it."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "tasks",
+      "title": "Occupation tasks and employer settings",
+      "links": [
+        {
+          "label": "BLS electrical and electronics engineers",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm",
+          "note": "Read the duties, entry and work environment sections with electrical engineering identified separately."
+        },
+        {
+          "label": "O*NET electrical engineer occupation",
+          "href": "https://www.onetonline.org/link/summary/17-2071.00#Tasks",
+          "note": "Electrical design, documentation and coordination."
+        },
+        {
+          "label": "O*NET Robotics Engineers",
+          "href": "https://www.onetonline.org/link/summary/17-2199.08#Tasks",
+          "note": "Tasks and Technology Skills describe integration and evaluation across subsystems."
+        },
+        {
+          "label": "NIST manufacturing robotics testbed",
+          "href": "https://www.nist.gov/laboratories/tools-instruments/manufacturing-robotics-testbed",
+          "note": "Manufacturing and material-handling research context."
+        },
+        {
+          "label": "NIST performance assessment framework",
+          "href": "https://www.nist.gov/programs-projects/performance-assessment-framework-robotic-systems",
+          "note": "Capability models and test context."
+        },
+        {
+          "label": "NISTIR 8090: Manufacturing assembly robot performance",
+          "href": "https://nvlpubs.nist.gov/nistpubs/ir/2015/NIST.IR.8090.pdf#page=6",
+          "note": "PDF p. 6. Read the distinction between component measures and system task examples for the paper status report."
+        },
+        {
+          "label": "NASA verification report form",
+          "href": "https://www.nasa.gov/wp-content/uploads/2018/09/nasa_systems_engineering_handbook_0.pdf#page=104",
+          "note": "Table 5.3-1: configuration and results."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 wage rows and coverage",
+      "links": [
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Scope of survey and definition of straight-time gross wages."
+        },
+        {
+          "label": "Electrical engineers national wage row",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00",
+          "note": "United States annual five percentiles."
+        },
+        {
+          "label": "Robotics Engineers national wage view",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.08",
+          "note": "O*NET wage view reports Engineers, All Other 17-2199, the residual group."
+        },
+        {
+          "label": "California electrical engineers wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00?st=CA",
+          "note": "Annual wages, California row."
+        },
+        {
+          "label": "California Robotics Engineers wage view",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.08?st=CA",
+          "note": "O*NET wage view reports Engineers, All Other 17-2199, the residual group."
+        },
+        {
+          "label": "New York electrical engineers wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00?st=NY",
+          "note": "Annual wages, New York row."
+        },
+        {
+          "label": "New York Robotics Engineers wage view",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.08?st=NY",
+          "note": "O*NET wage view reports Engineers, All Other 17-2199, the residual group."
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "Education, licensure and authority",
+      "links": [
+        {
+          "label": "NCEES education, experience and exam path",
+          "href": "https://ncees.org/licensure/"
+        },
+        {
+          "label": "ABET accredited program finder",
+          "href": "https://amspub.abet.org/aps/"
+        },
+        {
+          "label": "California engineering practice act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf",
+          "note": "California 2026 Professional Engineers Act §6735.3(a), printed p. 13. Scope of electrical plans and final calculations and reports."
+        },
+        {
+          "label": "Texas engineering practice act and rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf",
+          "note": "TBPELS Acts and Rules effective June 18, 2026. §1001.057(a)(2) and (c), printed p. 13."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net school cost, grants and loans."
+        }
+      ]
+    },
+    {
+      "id": "workflow",
+      "title": "Public work records and software references",
+      "links": [
+        {
+          "label": "AutoCAD Electrical 2026 reports",
+          "href": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Electrical/files/GUID-59638E32-5B69-487D-B162-09A479EE8349.htm"
+        },
+        {
+          "label": "MathWorks Simulink Test",
+          "href": "https://www.mathworks.com/products/simulink-test.html"
+        },
+        {
+          "label": "NASA Systems Engineering Handbook",
+          "href": "https://www.nasa.gov/wp-content/uploads/2018/09/nasa_systems_engineering_handbook_0.pdf",
+          "note": "Product verification and requirements traceability."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Four paper work samples for each route",
+    "summary": "Spend a month building short, reviewable documents. Use the public material below as reading and keep all artifacts at a desk. No hardware, licensed software or credentials are needed.",
+    "tracks": [
+      {
+        "id": "design",
+        "title": "Electrical interface evidence",
+        "badge": "Electrical engineering",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the BLS duties page to produce a role map for an equipment review. A reader can find three outputs, one collaborator and the scope of each output."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the Autodesk reports page to write a report provenance note. Identify two report types and one question about drawing selection for each."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the NASA handbook's product verification section to draft a three-row requirements traceability table using self-authored nontechnical document requirements. Each row has evidence and a status."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the NCEES licensure page to write a one-page training timeline. Distinguish coursework, supervised experience and exams, and mark one state-specific question."
+          }
+        ]
+      },
+      {
+        "id": "specialty",
+        "title": "Robotics integration evidence",
+        "badge": "Specialty track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the NIST testbed page to make a role diagram around a manufacturing research task. Label sensing, manipulation and task evidence using three source links or section references."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use NIST’s performance assessment page to create a glossary of three capability categories. For each, write what a result could and could not support."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the MathWorks Simulink Test product documentation to outline a readable report. Name which sections would show outcome, comparison criteria and coverage. Use blank paper."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the O*NET robotics task profile to prepare an interview portfolio index. Include two integration outputs and one concrete question about who reviews each."
+          }
+        ]
+      }
+    ]
+  }
+}

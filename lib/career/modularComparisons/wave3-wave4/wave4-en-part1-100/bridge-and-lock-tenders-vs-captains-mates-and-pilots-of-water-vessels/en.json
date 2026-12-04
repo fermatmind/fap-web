@@ -1,0 +1,585 @@
+{
+  "pairId": "bridge-and-lock-tenders-vs-captains-mates-and-pilots-of-water-vessels",
+  "locale": "en",
+  "title": "Bridge and Lock Tenders vs. Captains, Mates, and Pilots of Water Vessels: Manage a Crossing or Navigate?",
+  "shortTitle": "Bridge and Lock Tenders vs. Vessel Officers",
+  "description": "Compare lock and bridge operations with vessel officer work, pay, credentials and schedules.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A tow approaches a lock while the person on duty checks the facility's status and communicates with vessel traffic. On the vessel, the captain or another authorized officer considers the route, conditions and instructions relevant to the voyage. The two roles meet at a crossing, but their responsibilities differ: a bridge or lock tender works with a fixed facility and its traffic; a captain, mate or pilot works from the vessel's navigational and operational context.\n\nO*NET describes bridge and lock tenders operating or tending bridges, canal locks and related equipment. Captains, mates and pilots form a broad occupational group with different duties, credentials, vessels and routes. A state-licensed harbor pilot is not automatically the same role as a vessel's captain or mate. In an actual passage, the responsible lock authority and the vessel's authorized officers follow their respective rules and communicate under current local procedures. This comparison is not a set of instructions for moving a gate or a vessel.\n\nThe FermatMind bridge and lock tender profile and O*NET list Holland RC; O*NET lists Holland RCE for the vessel occupation group. The two-letter code reflects the published source rather than an invented third letter. Interest patterns help you investigate activities; they do not confer a mariner credential, facility authorization or navigational judgment.\n\n\nThe US Army Corps of Engineers is an example of a public lock operator; movable-bridge opportunities can also arise with public transportation agencies, depending on the facility. Vessel work spans inland towing, deep-sea shipping and passenger services. BLS notes that some Great Lakes and vacation-related work can be seasonal. For entry, the facility applicant should ask for the employer's minimum education and supervised equipment training; water transportation entry requirements vary by role, and a vessel officer route requires the relevant credential and experience rather than a tender's facility orientation. BLS describes both entry-level vessel work and approved training routes; neither establishes a single required degree for all positions.",
+    "roleA": {
+      "badgeTitle": "Bridge and lock tender",
+      "riasecLabel": "Holland RC",
+      "aliases": "Lock operator, bridge tender",
+      "keywords": "Fixed facility, traffic, operating log"
+    },
+    "roleB": {
+      "badgeTitle": "Captain, mate or vessel pilot",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Vessel master, mate, marine pilot",
+      "keywords": "Vessel navigation, watch, communications"
+    },
+    "interviewBoundaryTitle": "Who owns each decision?",
+    "interviewBoundaryQuestions": [
+      "Who controls the facility and its signals?",
+      "Which vessel duties does the specific credential and rank cover?"
+    ],
+    "riasecBoundaryNote": "Interest codes do not grant facility authorization or a mariner credential."
+  },
+  "topology": {
+    "title": "From facility status to vessel handoff",
+    "summary": "Separate authorities coordinate during a passage.",
+    "ariaLabel": "Lock facility and vessel officer workflows",
+    "leftZoneTitle": "Facility",
+    "leftSteps": [
+      {
+        "title": "Check",
+        "detail": "Review site status under local procedures."
+      },
+      {
+        "title": "Communicate",
+        "detail": "Receive and relay relevant traffic information."
+      },
+      {
+        "title": "Record",
+        "detail": "Document the handoff and unresolved issue."
+      }
+    ],
+    "centerZoneTitle": "Shared communication",
+    "upperBridge": {
+      "title": "Identity",
+      "line1": "Record vessel and facility.",
+      "line2": "Confirm the time and message."
+    },
+    "lowerBridge": {
+      "title": "Responsibility",
+      "line1": "The lock authority controls the facility.",
+      "line2": "The vessel follows its procedures."
+    },
+    "rightZoneTitle": "Vessel",
+    "rightSteps": [
+      {
+        "title": "Plan",
+        "detail": "Check route and current navigation information."
+      },
+      {
+        "title": "Coordinate",
+        "detail": "Communicate with the facility and crew."
+      },
+      {
+        "title": "Record",
+        "detail": "Maintain the assigned watch or voyage record."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Compare responsibilities, tools, routes and working costs.",
+    "roleAColumn": "Bridge and lock tender",
+    "roleBColumn": "Captain, mate or vessel pilot",
+    "expandButtonLabel": "Show entry and training, working cost and credentials",
+    "collapseButtonLabel": "Hide entry and training, working cost and credentials",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main object",
+        "roleA": "A fixed movable bridge or lock, its equipment and traffic.",
+        "roleB": "A vessel, its voyage and assigned navigational responsibilities.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Deliverable",
+        "roleA": "Facility operation records, traffic communications and an orderly handoff under local procedure.",
+        "roleB": "Navigation, watch or vessel-operation records and communications within the officer's role.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Facility controls, signals, communication equipment and operating logs.",
+        "roleB": "Nautical charts, navigation and communication equipment, vessel records and route information.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Working setting",
+        "roleA": "A fixed site where water traffic can interact with road or rail traffic. Public agencies, including the US Army Corps of Engineers, operate some facilities.",
+        "roleB": "A vessel, waterway, port or route; work and time away vary by assignment. Employers can include inland, deep-sea or passenger vessel operators; some routes are seasonal.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Authority",
+        "roleA": "Operate the facility only under employer training and the responsible authority's rules.",
+        "roleB": "Follow the credential, endorsement, vessel assignment and route; captain, mate and pilot duties differ.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Entry and training",
+        "roleA": "Ask the employer for the minimum education, supervised facility training and independent-duty qualification.",
+        "roleB": "Compare the assigned rank, approved training, documented service and relevant US Coast Guard endorsement; routes vary.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Working cost",
+        "roleA": "Rotating shifts, isolated duty and interruptions may matter at a particular site.",
+        "roleB": "Watch schedules, weather, time away from home and responsibility for a vessel can shape the work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Credentials",
+        "roleA": "A mariner credential is not automatically a prerequisite for tending a lock.",
+        "roleB": "A Coast Guard merchant mariner credential and a state pilot license answer distinct questions.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One crossing, two records",
+    "summary": "Imagine a vessel reports that its estimated arrival has changed. The lock worker records the time, identity and reported update, and follows the facility's communication and escalation procedures. The vessel's authorized officer updates the voyage record and consults current navigation and facility information. A historical annual table cannot say whether the lock is currently available, when the vessel will be admitted, or which maneuver is safe.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "The lock authority controls its own facility operations; the vessel's crew follows its procedures and the applicable navigation information. This invented handoff is not a real passage and does not assign a named authority to a particular employee. Ask an employer who handles an unexpected communications failure, how updates reach the next watch and who can approve a change to the local plan. Never interpret a case study as permission to operate a bridge, a lock gate or a vessel.",
+    "triggerCaveat": "This is an invented handoff, not a real transit instruction.",
+    "rows": [
+      {
+        "stage": "Facility handoff",
+        "roleLabel": "Bridge and lock tender",
+        "tone": "roleA",
+        "verifiedFacts": "The invented vessel reports a changed estimated arrival.",
+        "openGaps": "The actual facility status and transit decision are not given.",
+        "actionAndApproval": "In this simulation a lock supervisor approves closing the communication record; the assigned lock worker records and hands it off."
+      },
+      {
+        "stage": "Vessel handoff",
+        "roleLabel": "Captain, mate or vessel pilot",
+        "tone": "roleB",
+        "verifiedFacts": "The invented voyage record needs an updated arrival estimate.",
+        "openGaps": "Current navigation information and lock availability are not supplied.",
+        "actionAndApproval": "The authorized vessel officer records the update under vessel procedures and confirms its receipt; facility and vessel retain separate operational authority."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review the handoff",
+    "recoveryAcceptanceCriteria": "For the invented handoff, the record includes the vessel identity, message time, reported arrival, recipient and unresolved status; the lock supervisor verifies the fields and approves closing the communication record, while the assigned worker records it. The authorized vessel officer acknowledges the message under vessel procedures. This closes a paper record, not a gate or voyage authorization.",
+    "defenseLayerNote": "The Bureau of Transportation Statistics' 2020 report publishes a table of historical US Army Corps of Engineers lock-system usage and delay. It is useful for practicing the difference between a lockage, a vessel count and an aggregate average. It does not report this invented vessel, its estimated arrival or the condition of a specific lock today. The table's note explains that a single lock cycle may involve more than one vessel or other material; lockages cannot be relabeled as vessels.\n\nThe named supervisor, assigned worker and vessel officer in the handoff are invented roles for this exercise. Their simulated record closure does not establish any real organization's approval chain or grant permission for passage."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and credentials",
+    "summary": "Compare different roles, working schedules and licensing authorities.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "The May 2025 annual 10th, 25th, median, 75th and 90th percentiles for bridge and lock tenders are $28,090, $38,640, $57,700, $69,620 and $75,360. For captains, mates and pilots of water vessels the corresponding values are $47,420, $63,880, $92,460, $127,180 and $170,640. The tender median sits below the vessel group's 25th percentile, but its 75th percentile exceeds the vessel group's 10th: the distributions overlap. The vessel category combines distinct ranks and routes, so it cannot predict a newly credentialed mate's or a state pilot's offer.\n\nOEWS measures straight-time gross employee pay and excludes self-employment, overtime, shift differentials and employer benefit costs. Ask whether a tender offer includes hourly base, scheduled shifts, callout terms and benefits. For a vessel position, request the base pay period, guaranteed paid days, travel, overtime treatment, rotation and benefits in writing. Do not assume that a daily rate is paid for every day of a calendar year, or that time away from home and paid time are identical.\n\nFor a five-year estimate, sum paid months times assumed gross monthly pay for each period, then subtract net course costs, credential fees and borrowing costs in dollars. This is a limited pretax earnings-minus-training-cost estimate; compare taxes, living costs and benefits separately. A vessel route may require paid sea service before a higher endorsement, while a facility may provide employer training. Confirm actual paid days, required courses and progression before comparing a reachable entry offer with a senior officer's wage.",
+    "certs": [
+      {
+        "name": "US Coast Guard merchant mariner credential",
+        "officialScope": "The US Coast Guard National Maritime Center explains how applicants obtain merchant mariner credentials and endorsements. The specific credential and endorsement depend on the vessel, route, service and position. A certificate for one tonnage or waterway does not automatically authorize every voyage or position. Ask a prospective employer which endorsement it requires, what sea service counts and who pays for medical, training and renewal costs.",
+        "workplaceBoundary": "Vessel, role and route determine the relevant endorsement.",
+        "verificationTips": "Ask the National Maritime Center and employer about the precise assignment.",
+        "officialLinks": [
+          {
+            "label": "USCG merchant mariner credential",
+            "href": "https://www.dco.uscg.mil/nmc/merchant_mariner_credential/"
+          }
+        ]
+      },
+      {
+        "name": "Washington state pilotage",
+        "officialScope": "Washington's Board of Pilotage Commissioners describes qualifications for its state pilot training route, including specified sea time and license level; it states that federal pilotage is not required to qualify for the exam or enter training. Oregon's Board of Maritime Pilots describes selection, training and licensing for its state-regulated pilots. These are two named state examples for state pilotage, not a claim that every vessel captain or mate needs both a Washington and an Oregon pilot license. Federal and state authority should be checked against the actual route and assignment.",
+        "workplaceBoundary": "A state pilot license is not the same question as every vessel officer credential.",
+        "verificationTips": "Check route and training requirements with the board.",
+        "officialLinks": [
+          {
+            "label": "Washington pilot requirements",
+            "href": "https://pilotage.wa.gov/requirements-1"
+          }
+        ]
+      },
+      {
+        "name": "Oregon maritime pilotage",
+        "officialScope": "Oregon regulates selection, training and education for its state maritime pilots. The scope depends on the pilotage ground and the assignment.",
+        "workplaceBoundary": "Do not generalize this state pilot route to every captain or mate.",
+        "verificationTips": "Check the Oregon Board of Maritime Pilots for the relevant ground.",
+        "officialLinks": [
+          {
+            "label": "Oregon maritime pilot overview",
+            "href": "https://www.oregon.gov/puc/bmp/pages/becoming-a-pilot.aspx"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare offers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "What facility or vessel and which duties are assigned?"
+      },
+      {
+        "label": "Training",
+        "question": "Which training or sea-service hours are paid and documented?"
+      },
+      {
+        "label": "Schedule",
+        "question": "What shifts, voyage rotation, leave and benefits are guaranteed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two paper portfolios",
+    "summary": "Use public materials and paper exercises only. Do not enter a lock, operate a bridge, navigate a vessel or present an invented record as a real passage.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Facility operations",
+        "badge": "Bridge and lock",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET bridge and lock tender task list. Make a one-page map of equipment, traffic communication and recordkeeping; cite two tasks and label employer-specific authority as a question."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the BTS 2020 report Table 2-1 and its lockage note. Create a glossary distinguishing a lock cycle, a vessel and a historical aggregate. Include a source citation and check that no term is used as a synonym for another."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the USACE St. Paul District 2024 Lock and Dam 5A navigation summary and the O*NET task list. Draft an employer question sheet about training, shift coverage, escalation and communication; cite both and do not infer the facility's current schedule."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the O*NET task list to create a blank mock shift handoff with facility identity, time, observation, recipient and open question. Verify that it contains no instruction to move equipment and is labeled as a simulation."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Vessel officer",
+        "badge": "Vessel",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET captain, mate and pilot task list. Make a role map separating a vessel's watch, route information and communications. Cite two tasks and mark duties that depend on actual rank and assignment."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read 46 CFR 10.109 in the official 2025 GovInfo edition, linked in sources, and identify two officer endorsement categories it lists. Make a checklist of vessel, route, tonnage and position questions for an employer before researching a specific endorsement. Cite the provision; do not claim eligibility from a title alone."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read Washington's pilot trainee requirements and Oregon's maritime pilot overview. Compare the state boards' roles and write one qualification question for each; do not imply every captain needs a state pilot credential."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the BTS report's Table 2-1 note and O*NET vessel task list. Create a mock voyage-information request identifying the vessel, planned time, current lock status source and a communication recipient. Check that the annual table is not used as a real-time status source."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and working conditions",
+    "summary": "Ask a facility employer how many movable bridges or locks one worker covers, who receives a report if equipment or a signal is unclear, and how staff are trained before independent duty. Clarify whether the site runs nights, weekends or on-call shifts, whether the work is solitary and how breaks and handoffs are organized. A fixed workplace can still involve weather exposure, interruptions and high-consequence communication.\n\nFor a vessel role, ask about voyage length, watch rotation, crew size, living arrangements, paid leave and the path to the next endorsement. A master, mate and state pilot can have very different responsibilities and experience requirements. Ask what a new hire actually does on a watch, how the organization records qualifying service and whether required courses occur on paid time. A national occupational median combines these positions and should not be mistaken for a specific starting rate.\n\nBoth roles reward attention to procedures and clear communication, but they do not trade authority. A facility's status and the vessel's navigation plan are separate facts. A useful career conversation asks how each team verifies an update, records a handoff and escalates uncertainty. It does not ask an untrained applicant to demonstrate live equipment operation.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Facility records",
+        "summary": "Maintain a dated handoff of site observations.",
+        "interviewQuestions": [
+          "Who reviews a shift log?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Voyage records",
+        "summary": "Identify route, watch and information sources.",
+        "interviewQuestions": [
+          "Who verifies a voyage plan?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Traffic communication",
+        "summary": "Use the employer's communication rules.",
+        "interviewQuestions": [
+          "How are unclear messages escalated?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Navigation information",
+        "summary": "Check current information relevant to the route.",
+        "interviewQuestions": [
+          "How does a trainee learn route planning?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Shift coverage",
+        "summary": "Ask about solo duty, nights and handoffs.",
+        "interviewQuestions": [
+          "What shifts are scheduled?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Time aboard",
+        "summary": "Ask about rotation, leave and living conditions.",
+        "interviewQuestions": [
+          "How long is a typical voyage?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Site training",
+        "summary": "Clarify supervised equipment training.",
+        "interviewQuestions": [
+          "When does independent duty begin?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Credentials",
+        "summary": "Clarify sea service and endorsement costs.",
+        "interviewQuestions": [
+          "Which route and rank does this offer require?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who has authority for each decision?"
+    ],
+    "crossTrackNote": "Interest is not a credential or authorization.",
+    "offlinePrintHint": "Bring these questions to a career conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read a lock operations table",
+    "summary": "Choose one track and spend five minutes on this invented exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "BTS Transportation Statistics Annual Report 2020, Table 2-1, PDF page 57",
+        "href": "https://rosap.ntl.bts.gov/view/dot/53936/dot_53936_DS1.pdf#page=57",
+        "note": "Read the 2018 and 2019 rows and headings. The report summarizes the USACE system, not all US locks or any one passage."
+      }
+    ],
+    "factSummary": "In this invented training discussion the lock worker sends a note to the lock supervisor. The responsible lock authority controls the facility; authorized vessel officers follow vessel procedures and current navigation information. Historical annual figures are not current status or authorization to operate a gate or vessel.",
+    "taskA": {
+      "title": "Track A · Prepare a lock note",
+      "instruction": "Copy the 2018 and 2019 values from the total lockages column, calculate 2019 minus 2018 and state its direction and unit. Give two pieces of information you would need before investigating operations on one particular shift. Identify the invented supervisor receiving your note, and explain why a count of lockages does not tell you the number of vessels."
+    },
+    "taskB": {
+      "title": "Track B · Prepare a vessel note",
+      "instruction": "Copy the 2018 and 2019 values from average delay in minutes, calculate 2019 minus 2018 and state its direction and unit. Give two pieces of information you would need before planning a particular vessel's passage. Identify who controls the lock and who follows the vessel's navigation procedures in the invented scenario. Explain why an annual average cannot predict that vessel's actual delay."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite Table 2-1, the USACE system scope, years and relevant column and unit.",
+      "Common: Calculate the requested 2019 minus 2018 change and its direction.",
+      "Common: Give two relevant gaps for a particular shift or voyage.",
+      "Track A: Name the note recipient and distinguish lockages from vessels.",
+      "Track B: Distinguish facility and vessel responsibilities and explain the annual-average limit."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "BTS Table 2-1 reports 563,442 total lockages in 2018 and 506,838 in 2019 across the specified USACE lock system, a decrease of 56,604 lockages. I would send the note to the invented lock supervisor and request the date and the operating record for the shift being investigated. An annual aggregate is not a shift log. One lockage is a lock cycle and can involve multiple vessels or other material, so it is not a vessel count.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "BTS Table 2-1 reports an average delay of 210.1 minutes in 2018 and 246.9 minutes in 2019 across the specified USACE lock system, an increase of 36.8 minutes. Before planning one passage I would request the expected arrival time and current lock status or navigation notice. The responsible lock authority controls the facility, while authorized vessel officers follow vessel procedures and current information. This annual average cannot predict an individual vessel's delay."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Bridge and Lock Tenders",
+        "href": "/en/career/jobs/bridge-and-lock-tenders"
+      },
+      {
+        "label": "Captains, Mates, and Pilots of Water Vessels",
+        "href": "/en/career/jobs/captains-mates-and-pilots-of-water-vessels"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher reported median?",
+      "answer": "The 2025 national median is $57,700 for bridge and lock tenders and $92,460 for the combined captains, mates and pilots group. The vessel figure combines roles and experience levels and does not establish a new entrant's wage."
+    },
+    {
+      "id": "2",
+      "question": "Do the wage ranges overlap?",
+      "answer": "Yes. The tender 75th percentile is $69,620, above the vessel group's 10th percentile of $47,420. Percentiles describe employee distributions, not guaranteed wages or salary levels at a particular age or rank."
+    },
+    {
+      "id": "3",
+      "question": "Are overtime and shift premiums included?",
+      "answer": "OEWS reports straight-time gross pay and excludes overtime, shift differentials, self-employed workers and employer benefit costs. Ask for base pay, paid days, premiums and benefits in each written offer."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare pay growth and offers?",
+      "answer": "In the same labor market, compare positions with similar experience and responsibility when possible. Multiply hourly base by scheduled paid hours or use the guaranteed paid days and daily rate; list overtime, travel, callout, benefits and bonus conditions separately. Ask how a tender advances to independent duty or a senior facility role and how a vessel employee qualifies for higher endorsements and pay. Watch for a job that only copies logs without supervised equipment learning, or only carries messages without access to watchkeeping training, if those skills are your goal. These questions do not establish a pay ceiling."
+    },
+    {
+      "id": "5",
+      "question": "How do credentials change five-year cash flow?",
+      "answer": "Sum paid months times assumed gross monthly pay for each period, then subtract net courses, credential fees and borrowing costs. Compare tax and benefits separately, and verify paid sea service, employer-funded training and the dates of required renewals rather than assuming immediate senior-officer pay."
+    },
+    {
+      "id": "6",
+      "question": "Does a lock tender need a captain's credential?",
+      "answer": "A facility job's training and qualification depend on the employer and role; its title alone does not establish a vessel officer credential requirement. For vessel work, check the US Coast Guard endorsement relevant to the vessel, position and route. Washington and Oregon state pilotage rules apply to their respective state pilot roles, not to every captain everywhere."
+    },
+    {
+      "id": "7",
+      "question": "Can AI replace these jobs in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public historical report; this example does not establish that any particular employer uses the product. A summary might confuse a lockage with a vessel or treat an old average as current conditions. Verify information against official current sources, protect operational data and follow facility and vessel procedures. Generated text does not replace authorized personnel or the communications required for a real passage."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET bridge and lock tenders",
+          "href": "https://www.onetonline.org/link/details/53-6011.00"
+        },
+        {
+          "label": "Tender wages",
+          "href": "https://www.onetonline.org/link/localwages/53-6011.00"
+        },
+        {
+          "label": "O*NET vessel officers",
+          "href": "https://www.onetonline.org/link/details/53-5021.00"
+        },
+        {
+          "label": "Vessel officer wages",
+          "href": "https://www.onetonline.org/link/localwages/53-5021.00"
+        },
+        {
+          "label": "BLS wage technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS water transportation outlook",
+          "href": "https://www.bls.gov/ooh/transportation-and-material-moving/water-transportation-occupations.htm"
+        }
+      ]
+    },
+    {
+      "id": "navigation",
+      "title": "Navigation and credentials",
+      "links": [
+        {
+          "label": "BTS report Table 2-1",
+          "href": "https://rosap.ntl.bts.gov/view/dot/53936/dot_53936_DS1.pdf#page=57"
+        },
+        {
+          "label": "USACE 2024 Lock and Dam 5A summary",
+          "href": "https://www.mvp.usace.army.mil/Home/Projects/Article/4036202/corps-of-engineers-releases-2024-lock-and-dam-5a-navigation-stats/"
+        },
+        {
+          "label": "US Coast Guard credential",
+          "href": "https://www.dco.uscg.mil/nmc/merchant_mariner_credential/"
+        },
+        {
+          "label": "Washington pilot requirements",
+          "href": "https://pilotage.wa.gov/requirements-1"
+        },
+        {
+          "label": "Oregon maritime pilot overview",
+          "href": "https://www.oregon.gov/puc/bmp/pages/becoming-a-pilot.aspx"
+        },
+        {
+          "label": "46 CFR 10.109, classification of endorsements",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol1/xhtml/CFR-2025-title46-vol1-sec10-109.html"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

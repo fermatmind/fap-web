@@ -1,0 +1,544 @@
+{
+  "pairId": "customer-service-representatives-vs-retail-salespersons",
+  "locale": "en",
+  "title": "Customer Service Representative vs. Retail Salesperson: Resolve the Return or Find the Replacement?",
+  "shortTitle": "Customer Service Representative vs. Retail Salesperson",
+  "description": "Compare U.S. customer service and retail sales by return authority, product advice, wage patterns, hiring signals, and a short paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A customer brings back a lamp with a cracked base and wants a smaller one. One employee checks the original receipt and works out whether the return can proceed. Another checks the shelf, the floor model and the available sizes before offering a replacement. Customer service is a stronger fit if you want to reconstruct what happened after a sale and carry a policy decision to closure. Retail sales is a stronger fit if you want to spend more of the day comparing merchandise and helping customers decide what to buy. In a store with a blended role, make the return and purchase permissions explicit before judging the title.",
+    "roleA": {
+      "badgeTitle": "Customer Service Representative",
+      "riasecLabel": "Holland CES",
+      "aliases": "Customer Service Agent or Customer Care Representative",
+      "keywords": "Original receipt, service case, return authorization, exception routing"
+    },
+    "roleB": {
+      "badgeTitle": "Retail Salesperson",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Sales Associate or Retail Sales Associate",
+      "keywords": "SKU, POS, stock-on-hand, product demonstration, price override"
+    },
+    "interviewBoundaryTitle": "Find out which side of the transaction you own",
+    "interviewBoundaryQuestions": [
+      "If a return falls outside ordinary policy, who writes the case, who approves the exception and who posts it?",
+      "When a shopper needs a size that the shelf and inventory screen disagree about, who confirms availability and what can I promise in the meantime?"
+    ],
+    "riasecBoundaryNote": "The Holland codes describe interest patterns. They do not establish product knowledge, case judgment, sales ability, register authority or eligibility for a job."
+  },
+  "topology": {
+    "title": "Follow the original transaction and the next purchase separately",
+    "summary": "The service record follows a transaction that already happened. The merchandise decision starts with the customer's current constraints and ends with a supported option or authorized sale. The replacement may be useful even before the return is approved, provided each status is described clearly.",
+    "ariaLabel": "Three return workflow steps and three sales workflow steps with an exchange between the desk and floor",
+    "leftZoneTitle": "Return or service case",
+    "centerZoneTitle": "Original purchase and replacement request",
+    "rightZoneTitle": "Merchandise decision",
+    "upperBridge": {
+      "title": "Send the product need",
+      "line1": "Service identifies the confirmed item and the reason a replacement is wanted.",
+      "line2": "Sales checks relevant options and current stock."
+    },
+    "lowerBridge": {
+      "title": "Keep the terms separate",
+      "line1": "Sales sends the supported product and price information.",
+      "line2": "Service records return approval separately."
+    },
+    "leftSteps": [
+      {
+        "title": "Find the original receipt",
+        "detail": "Match the original transaction, SKU and customer-reported problem. An order confirmation and a completed refund describe different events."
+      },
+      {
+        "title": "Apply the return process",
+        "detail": "Record what the policy permits, such as a standard return or a request for a lead to review. An RMA can track a return without proving it has been accepted or refunded."
+      },
+      {
+        "title": "Record the disposition",
+        "detail": "Use the service case and POS history to show who decided, what was posted and whether the next employee owes a callback."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Convert the need into a constraint",
+        "detail": "Use the size, features and budget to narrow the options. Check whether the display model is the same SKU as the item a shopper can buy."
+      },
+      {
+        "title": "Check price and stock-on-hand",
+        "detail": "Read the product details and confirm whatever the store requires before describing a unit as available. Flag a pricing discrepancy before asking for a price override."
+      },
+      {
+        "title": "Close the merchandise decision",
+        "detail": "Give the shopper the supported options and complete a sale only when terms and permissions are clear. A proposed replacement can stay open while the earlier transaction is reviewed."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the store desk, the sales floor and the blended job",
+    "summary": "Remote service may take the entire case by phone or chat. Store service may handle merchandise in person. The floor puts more of the decision around selection, demonstration, stock and checkout. Read how new hires rotate before treating a blended posting as one occupation with two titles.",
+    "roleAColumn": "Customer service representative",
+    "roleBColumn": "Retail salesperson",
+    "expandButtonLabel": "Show 3 more rows: entry signals, performance measures, growth paths",
+    "collapseButtonLabel": "Hide 3 rows: entry signals, performance measures, growth paths",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "Leave a return or billing record with an evidence trail, a decision or an owner waiting on approval. A useful note lets the next person tell whether the customer requested a refund, the item moved or the register actually posted the credit.",
+        "roleB": "Help the shopper make an informed choice from real options. Identify the product and its availability, explain the distinction that matters, and process a purchase when the customer and store can proceed. If nothing fits, a clear unavailable outcome is still useful work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "The original receipt, POS transaction lookup, RMA record and service case serve different purposes. Cases that start in a contact center may involve shipping or warehouse information as well. Treat records from each system as evidence of the event that system records.",
+        "roleB": "Use the SKU, inventory lookup, product label, display stock and POS. Learn to check model or variant details before discussing what is on the shelf. When a sticker and register differ, preserve the price and time in the review request instead of changing a number without authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Permission and handoff",
+        "roleA": "An agent may collect evidence for a return authorization. A lead can decide an exception if the store delegates that power. The authorized operator records the decision and the posted payment or inventory action so a later employee can see what is complete and what is waiting.",
+        "roleB": "A floor employee can describe a product and confirm supported choices. A price override, hold, stock adjustment or unusual payment may require a different permission. In a shared job, investigate whether changing screen roles also changes the person's authority and which lead reviews mistakes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Work settings and retail cycles",
+        "roleA": "Service work spans retail, insurance, business support and other sectors. A store-based desk can connect physical returns with online orders. A contact center might send a case to a store or fulfillment team and continue to own the follow-up while somebody else sees the item.",
+        "roleB": "A store might specialize in apparel, appliances or building supplies. Seasonal floor layouts and restocking can change how you find products and when you get uninterrupted customer time. The fit decision depends on the assortment, staffing plan and schedules for peak shopping periods.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and reasons to walk away",
+        "roleA": "Repeated disputes, monitoring and a queue that keeps moving while you write can drain you. Ask how difficult cases transfer and whether someone picks them up before your shift ends. A physical desk can require standing and handling items in addition to listening to complaints.",
+        "roleB": "BLS describes prolonged standing and schedules that may include evenings, weekends or holidays. Learn the lifting, stocking and closing expectations for that store. If a sales target pressures you to recommend the wrong item, find out whether the employer tracks returns or customer outcomes too.",
+        "defaultVisible": true
+      },
+      {
+        "id": "hiring",
+        "dimension": "Entry signals",
+        "roleA": "BLS describes high school preparation and on-the-job training. A clean sample of a reconstructed transaction is more relevant than a broad customer-facing claim. For a remote role, verify what employer equipment and training are provided before paying to set up a workspace.",
+        "roleB": "BLS describes on-the-job learning and no formal educational credential for entry to the broad retail sales category. Product categories can have separate rules or knowledge expectations. Demonstrate that you can compare two items against the same stated constraint instead of memorizing every word in a catalog.",
+        "defaultVisible": false
+      },
+      {
+        "id": "measures",
+        "dimension": "Performance measures",
+        "roleA": "A return desk can measure time, policy accuracy and repeated customer contacts. A speedy closure can create another ticket if the credit never posted. If your employer uses scorecards, find out which action ends the case and whether escalation is credited when appropriate.",
+        "roleB": "A store can track sales, product returns, transaction quality or stock accuracy. An incentive plan may treat a returned sale differently from a sale kept by the customer. A written policy can explain who gets credit when one employee assists and another finishes the checkout.",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "Growth paths",
+        "roleA": "Case quality, product specialization and team supervision are different next steps. Open tickets that require judgment and reliable follow-up can supply stronger interview stories than forwarding a high volume of requests without seeing the resolution.",
+        "roleB": "A specialist role can deepen product advice, while a floor lead can take on scheduling and stock coordination. Read the next level's duties to see whether the move adds responsibility, a different pay arrangement or both. Experience at the register alone does not show that you can own the other work.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One item goes back and two possible replacements are on the sales floor",
+    "summary": "In a simulated store, a shopper brings in a cracked lamp and needs something that fits a narrow shelf. The desk needs a disposition for the old sale. The floor needs a supported new option. An employee can work both tracks only if the store assigned both sets of permissions.",
+    "triggerLabel": "At the counter: ",
+    "triggerBody": "The original receipt matches the returned item. The requested exception needs a service lead. Meanwhile the stock screen shows one unit of a smaller option, and the shelf appears empty.",
+    "triggerCaveat": "These are mock workplace roles and conditions. Real stores set their own return, inventory and price-authority procedures.",
+    "rows": [
+      {
+        "stage": "Document the old transaction",
+        "roleLabel": "Service desk",
+        "tone": "roleA",
+        "verifiedFacts": "The SKU and original receipt agree. The damage report is recorded and the case needs a service lead decision under the exercise policy.",
+        "openGaps": "No exception decision or posted credit is on record. The service desk also cannot confirm the floor inventory from the customer's suggestion.",
+        "actionAndApproval": "Route the evidence and proposed resolution to the designated service lead. A permitted register employee completes the transaction after a recorded approval. Service communicates the updated case status."
+      },
+      {
+        "stage": "Find a supported purchase option",
+        "roleLabel": "Sales floor",
+        "tone": "roleB",
+        "verifiedFacts": "A smaller lamp is listed and the screen shows a positive stock count. The customer needs a model within the stated shelf width.",
+        "openGaps": "The unit's physical location and saleable condition are unconfirmed. The shopper has not chosen a substitute pending those facts.",
+        "actionAndApproval": "Ask the designated stock employee to verify the unit and compare the model details with the shopper's measurements. Record which options are confirmed. Keep the decision on the previous transaction with the desk."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Write down what is complete for each transaction",
+    "recoveryAcceptanceCriteria": "For the existing purchase, the case says whether a lead approved the exception and whether the credit posted. For the proposed purchase, the store confirms the correct SKU, dimensions, price and saleable availability before commitment. If either remains unresolved, give the shopper a clear open status without implying the other transaction is complete.",
+    "defenseLayerNote": "The desk should be able to reopen its evidence trail without reading floor notes about every alternative. The floor should have enough data to verify the merchandise without access to personal or payment details."
+  },
+  "payAndCerts": {
+    "title": "Compare the base, the sales plan and the return authority",
+    "summary": "Store roles can differ in hours, incentive credit and access to transaction decisions. Separate the employee's register permissions from the seller's tax registration.",
+    "salaryHeading": "May 2025 pay and the cash cost of getting in",
+    "salaryBody": "The retail sales 90th percentile of $47,890 exceeds the customer service median of $44,770. The service 75th percentile is higher than both at $51,780. BLS May 2025 OEWS national annual 10th, 25th, 50th, 75th and 90th percentiles were $31,750, $36,870, $44,770, $51,780 and $63,590 for Customer Service Representatives (43-4051), and $27,210, $29,900, $35,410, $38,670 and $47,890 for Retail Salespersons (41-2031). California medians, in the same order, were $49,560 and $38,440. New York medians were $48,000 and $37,720. These are two detailed occupational rows for the same period and annual units, distinct from the broader BLS retail sales workers grouping. Differences describe covered employees, not what two same-city stores will offer. OEWS uses straight-time gross wages and excludes overtime premiums and employer benefit costs. Annual equivalents can overstate cash from a part-time schedule.\n\nService compensation can include a base rate, shift differential and an incentive tied to service or business measures. Retail offers can use base pay, commissions or team incentives. Check how the plan treats split credit, merchandise returns and the commission chargeback period before projecting income. Look for different job grades when responsibility extends to return exceptions, specialized product advice or supervising a floor. Ask whether those responsibilities are recognized in an established pay band or simply come with the current job.\n\nCompare guaranteed hours, paid weeks and a low, ordinary and high incentive scenario for the same local job level. Set benefit deductions, commuting and clothing or equipment costs beside gross pay. For year one, count paid training, hours lost between jobs and any unreimbursed training expense. For five years, model the base that starts now and make a separately labeled case for a promotion. These paths can support earning while learning. A paid role with genuine product or exception ownership can be a better test than an elective course while you are still choosing between them.",
+    "certs": [
+      {
+        "name": "State seller registration examples",
+        "officialScope": "California CDTFA describes a seller's permit for covered businesses. New York's Tax Department describes the Certificate of Authority for sellers making taxable sales.",
+        "workplaceBoundary": "These are obligations for the seller in the respective state. Having a register login or new-hire training is a separate matter and leaves price approval with the employer's process.",
+        "verificationTips": "Confirm the state and seller activity from the official guidance. Read role permissions and hiring requirements in the employer's documentation."
+      },
+      {
+        "name": "Service and sales entry training",
+        "officialScope": "BLS describes employer training for both roles and gives separate education guidance for the occupational profiles.",
+        "workplaceBoundary": "Ordinary employer system training can authorize a specific in-store task under policy. It cannot create general authority to change prices or issue refunds. A regulated product line can add its own requirements.",
+        "verificationTips": "Ask what the staff member is authorized to do after onboarding, who signs off and which rules apply to the product category."
+      }
+    ],
+    "interviewChecklistTitle": "Read the two documents that change the choice",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Incentive plan",
+        "question": "How are product returns, shared sales and training hours handled in the written plan?"
+      },
+      {
+        "label": "Return policy",
+        "question": "Which exceptions can this role decide, and when can the employee only build the request for someone else?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Try the judgment before you compare the job ads",
+    "summary": "First identify evidence of the skill. Then ask whether the physical conditions, hours and incentive rules make the job a fit for you.",
+    "skillsHeading": "Skills you can demonstrate",
+    "conditionsHeading": "Working conditions to verify",
+    "crossTrackNote": "Experience advising a shopper can help on either side. Choose whether you want requests that arrive after a transaction or decisions that happen before one.",
+    "offlinePrintHint": "Export or print the questions you want to ask a store lead or customer support supervisor.",
+    "skillsOptions": [
+      {
+        "id": "receipt",
+        "track": "roleA",
+        "label": "Reconstruct the original sale",
+        "summary": "Match the receipt and item and write down the stage of the requested remedy.",
+        "interviewQuestions": [
+          "Which facts must be present before the return is eligible for review?"
+        ]
+      },
+      {
+        "id": "stock",
+        "track": "roleB",
+        "label": "Validate an item against real constraints",
+        "summary": "Compare fit, price and saleable stock rather than reading off the first inventory result.",
+        "interviewQuestions": [
+          "How do staff verify stock when the screen and shelf disagree?"
+        ]
+      },
+      {
+        "id": "message",
+        "label": "Explain two statuses without confusing them",
+        "summary": "Give a usable answer when one outcome is confirmed and the other is waiting.",
+        "interviewQuestions": [
+          "Can you give an example of a good handoff between the two desks?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "queue",
+        "track": "roleA",
+        "label": "Handle an unresolved customer queue",
+        "summary": "Decide how you feel about dispute volume and follow-up that may outlast a shift.",
+        "interviewQuestions": [
+          "Who takes open cases when the queue gets busy or my shift ends?"
+        ]
+      },
+      {
+        "id": "floor",
+        "track": "roleB",
+        "label": "Work a physical sales floor",
+        "summary": "Check actual standing, lifting, stock work and foot traffic for the department.",
+        "interviewQuestions": [
+          "How are closing, merchandising and holiday schedules assigned?"
+        ]
+      },
+      {
+        "id": "pay",
+        "label": "Budget for schedule and incentives",
+        "summary": "Compare low-hour weeks and written guarantees before counting variable earnings.",
+        "interviewQuestions": [
+          "Can I see an anonymized example of a quiet month and a peak month?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which of the duties in the posting will take most of my first month?",
+      "Can I train on the other side of the desk after I learn this role?"
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a return slip and a product card",
+    "summary": "Choose a track and write one paper note. Work from the figures below using only the synthetic IDs and mock store policy. No purchases, live systems or customer information are needed.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public work descriptions: ",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "O*NET retail sales tasks: merchandise selection, inventory and returns",
+        "href": "https://www.onetonline.org/link/summary/41-2031.00"
+      },
+      {
+        "label": "BLS service duties: returns, documentation and referrals",
+        "href": "https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm"
+      }
+    ],
+    "factSummaryHeading": "Offline store card: ",
+    "factSummary": "Receipt R18 shows an LM8 lamp at $64. The returned lamp is LM8. Its base is cracked. The mock service representative may authorize refunds up to $50. A service lead must approve the full $64 request before a designated register operator can post it. No approval appears on the slip.\n\nThe shelf limit is 8 inches of base width. Lamp LM3 costs $52 and is 7 inches wide. The screen shows one unit but nobody has checked that it is saleable. LM5 costs $58 and is 9 inches wide, with two confirmed units. Do not combine the $64 with any price. The sales associate can report product facts and request a physical check. The stock lead confirms saleable availability.",
+    "factSummarySegments": [
+      {
+        "text": "Receipt R18 shows an LM8 lamp at $64. The returned lamp is LM8. Its base is cracked. The mock service representative may authorize refunds up to $50. A service lead must approve the full $64 request before a designated register operator can post it. No approval appears on the slip.\n\nThe shelf limit is 8 inches of base width. Lamp LM3 costs $52 and is 7 inches wide. The screen shows one unit but nobody has checked that it is saleable. LM5 costs $58 and is 9 inches wide, with two confirmed units. Do not combine the $64 with any price. The sales associate can report product facts and request a physical check. The stock lead confirms saleable availability."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Request the return decision",
+      "instruction": "Write a handoff with the verified receipt, the gap above your limit, the approval and posting chain, and the status you can report now."
+    },
+    "taskB": {
+      "title": "Track B · Explain the only compatible option",
+      "instruction": "Compare both base widths with the shelf. Write the supported price and stock status of the compatible option and name who confirms it."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Meet both common checks and both checks for the track you chose.",
+    "rubricItems": [
+      "Common: Keep the original $64 sale distinct from the proposed purchase.",
+      "Common: Record a verified fact and a pending decision without promising a refund or replacement.",
+      "Track A: Match R18 and LM8 and calculate the $14 excess.",
+      "Track A: Identify the service lead as approver and the designated register operator as executor after recorded approval.",
+      "Track B: Show that 7 inches fits and 9 inches exceeds the limit by 1 inch.",
+      "Track B: Identify the $52 LM3 as conditional on a saleable-stock check by the stock lead."
+    ],
+    "sampleAnswerALabel": "Return sample: ",
+    "sampleAnswerA": "R18 matches the cracked LM8 and records the original price of $64. The request is $14 above my $50 authorization limit. I record the issue and send the full $64 request to the service lead for a decision. It stays pending because no approval is recorded. Only the designated register operator can post the credit after approval. I can report that the return is under review. Any new item and its price belong to a separate transaction.",
+    "sampleAnswerBLabel": "Merchandise sample: ",
+    "sampleAnswerB": "LM3 has a 7-inch base, so it fits the 8-inch shelf. Its price is $52. One unit appears on screen but I will ask the stock lead to check whether that unit is saleable before promising it. LM5 is one inch over the limit at 9 inches, so its confirmed stock does not solve the need. The $64 is tied to the separate LM8 purchase, whose return request remains pending review. The new price stays separate."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Offline portfolio",
+    "title": "Four weeks of service or merchandising evidence",
+    "summary": "Choose a track and use the public occupational task descriptions as your reference. Build papers or simple offline spreadsheets from made-up store data. Leave check cases with the finished artifacts so a friend can assess them without signing in.",
+    "tracks": [
+      {
+        "id": "desk",
+        "title": "Return and service portfolio",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a three-channel transaction timeline from synthetic receipt, delivery and contact records. Show which events support each date. Verify that a reviewer can identify the first confirmed problem and the newest note without asking you."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a one-page routing table with one standard return, one unmatched receipt and one policy exception. Run six paper cases through it and add a traceable owner and outcome to every row."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a credit reconciliation sheet with amount requested, approval, posting and customer update. Include two discrepancies. The sheet passes when both outstanding actions are visible without exposing any payment detail."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Review three made-up repeat contacts for missing evidence or unclear promises. Turn one into a supervisor memo and include a revised workflow with a measurable check for closure."
+          }
+        ]
+      },
+      {
+        "id": "sales",
+        "title": "Sales floor portfolio",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Produce a four-product comparison card informed by O*NET selection duties. Include dimensions, use constraints and a reason each item might be rejected. Test it against three customer needs."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a stock-check sheet for six synthetic SKUs. Include a display unit, a saleable unit and a count discrepancy. The reviewer should be able to tell which items can be described as ready."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build a paper shelf-label audit with five price and variant records. Match each tag to a SKU, preserve one discrepancy and identify the person authorized to review it."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create two written option memos from different budget and size constraints. Ask a reader to identify the recommended option and why the next-best model was rejected in each case."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose the next step that fits the decision",
+    "summary": "Explore interests when several paths are open, or use a decision tool once you already know which work conditions or skills you need to test.",
+    "profileLinksLabel": "Explore the full career profiles",
+    "profileLinks": [
+      {
+        "label": "Customer Service Representatives",
+        "href": "/en/career/jobs/customer-service-representatives"
+      },
+      {
+        "label": "Retail Salespersons",
+        "href": "/en/career/jobs/retail-salespersons"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "See which work activities attract you across several occupations.",
+        "purposeHint": "Useful while you are still forming a shortlist.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Check which day-to-day activities and working conditions suit you.",
+        "purposeHint": "Useful when you know the jobs but feel torn about the environment.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Career Comparison",
+        "description": "Compare another pair, such as a sales role and a neighboring store occupation.",
+        "purposeHint": "Use when this pair reveals an adjacent role worth exploring.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare",
+        "meta": "Action notes",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Save the questions about placement, coaching and pay you want to verify.",
+        "purposeHint": "Use before an interview or a visit to the worksite.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay-structure",
+      "question": "How can I compare service pay with commission-based retail sales?",
+      "answer": "Use a guaranteed floor first. In service look for the hourly base and separately stated premiums or bonuses. In retail, start with the fixed component and read the commission plan for qualification, shared credit and the timing of reversals. Project variable amounts separately and confirm whether the role is paid for onboarding hours."
+    },
+    {
+      "id": "pay-grade",
+      "question": "What work might qualify me for a higher grade?",
+      "answer": "A higher service grade may recognize documented exception ownership or coaching. A retail grade may recognize product specialization, leading a shift or training staff. Check which specific duties the target employer ties to a different grade or pay band and whether employees can demonstrate readiness before a vacancy opens."
+    },
+    {
+      "id": "pay-work",
+      "question": "How do I spot a low-learning position despite an attractive rate?",
+      "answer": "Read what the job lets you own. A desk that only opens tickets may provide less case practice than one with access to evidence and a supervisor feedback loop. A floor role that spends the shift scanning purchases may develop different skills from one that regularly tests product fit and verifies inventory."
+    },
+    {
+      "id": "pay-normalize",
+      "question": "How should I adjust for schedules and returns when comparing offers?",
+      "answer": "Use a same-city and same-level comparison with recorded paid hours. Keep base pay, holiday or late premiums and benefit contributions visible on separate lines. Estimate commission under identical assumptions about transactions kept, returned or shared, then test what happens to your take-home plan in a quiet month."
+    },
+    {
+      "id": "crossover",
+      "question": "Does being a salesperson help me move to a returns desk?",
+      "answer": "Yes, if you can show you already checked item identity, order records and what you had permission to change. Add one redacted example of a return or discrepancy with the eventual outcome and the lead who resolved it. That shows more than a list of sales targets."
+    },
+    {
+      "id": "seller",
+      "question": "Do retail sales employees need a seller's permit to run a register?",
+      "answer": "The California permit and New York Certificate of Authority concern covered sellers and businesses. An employee at a store learns the particular register and return permissions the business assigns. If you instead operate your own sales business, the state guidance addresses different obligations from the duties of a store employee."
+    },
+    {
+      "id": "ai-2026",
+      "question": "Where can automation and AI help in a store in 2026?",
+      "answer": "A register can locate a matching receipt and inventory software can suggest likely stock. An approved text tool can summarize a case or help compare published features. Someone still checks the physical merchandise, selects the right product variant and confirms that an override or credit was actually approved. A stock estimate and a completed transaction come from different records."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "National profiles and state seller requirements",
+      "links": [
+        {
+          "label": "BLS service representatives: duties and entry",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm"
+        },
+        {
+          "label": "BLS retail sales workers: duties, standing and schedules",
+          "href": "https://www.bls.gov/ooh/sales/retail-sales-workers.htm"
+        },
+        {
+          "label": "O*NET customer service tasks",
+          "href": "https://www.onetonline.org/link/summary/43-4051.00"
+        },
+        {
+          "label": "O*NET retail sales tasks",
+          "href": "https://www.onetonline.org/link/summary/41-2031.00"
+        },
+        {
+          "label": "California CDTFA: obtaining a seller's permit",
+          "href": "https://cdtfa.ca.gov/taxes-and-fees/faqseller.htm"
+        },
+        {
+          "label": "New York Tax Bulletin ST-175: registration for taxable sales",
+          "href": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/do_i_need_to_register_for_sales_tax.htm"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 wage percentiles and coverage",
+      "links": [
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS wage percentile definitions",
+          "href": "https://www.bls.gov/oes/oes_perc.htm"
+        },
+        {
+          "label": "Customer service national wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4051.00"
+        },
+        {
+          "label": "Retail salespersons national wages",
+          "href": "https://www.onetonline.org/link/localwages/41-2031.00"
+        },
+        {
+          "label": "Customer service California wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4051.00?st=CA"
+        },
+        {
+          "label": "Retail salespersons California wages",
+          "href": "https://www.onetonline.org/link/localwages/41-2031.00?st=CA"
+        },
+        {
+          "label": "Customer service New York wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4051.00?st=NY"
+        },
+        {
+          "label": "Retail salespersons New York wages",
+          "href": "https://www.onetonline.org/link/localwages/41-2031.00?st=NY"
+        }
+      ]
+    }
+  ]
+}

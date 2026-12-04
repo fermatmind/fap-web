@@ -1,0 +1,496 @@
+{
+  "pairId": "real-estate-sales-agents-vs-title-examiners-abstractors-and-searchers",
+  "locale": "zh-CN",
+  "title": "房地产销售 vs 产权审查、摘要与检索员：带看时说的房况，哪张纸能确认？",
+  "description": "用同一套房比较交易沟通与产权资料查验；分清房源发布、登记机构查询、职位资格和薪酬折算。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "中介带你看房时，卖方说储藏室和房子一起卖，资料里却只见套房编号。有人要把房源的交易条件写清，另一个人先确认登记查询覆盖的到底是哪一个不动产单元。\n\n这里的房地产销售以大陆经纪活动为主，交委托、房屋状况说明书和谈判进度。产权审查、摘要与检索员是固定职业称谓，大陆按登记资料、交易尽调和房源核验相邻任务找岗，核心交付是可追溯的单元、来源和未核条件。各自的工作资料与登记机关出具的查询结果分开。",
+    "roleA": {
+      "badgeTitle": "房地产销售",
+      "riasecLabel": "霍兰德 ECS",
+      "aliases": "存量房查房地产经纪或房产经纪",
+      "keywords": "委托、房屋状况说明书、沟通"
+    },
+    "roleB": {
+      "badgeTitle": "产权审查、摘要与检索员",
+      "riasecLabel": "霍兰德 CEI",
+      "aliases": "大陆查登记资料、交易尽调和权属核验任务",
+      "keywords": "不动产单元、登记簿、查询结果"
+    },
+    "interviewBoundaryTitle": "看岗位交付的内容和签名",
+    "interviewBoundaryQuestions": [
+      "谁查看房屋及委托证明、编制房屋状况说明书，哪位主管复核信息发布？",
+      "谁获准查哪个单元，谁出具查询结果，谁能看到原件与摘要？"
+    ],
+    "riasecBoundaryNote": "霍兰德前三维按兴趣向量排序，可用于探索工作活动。胜任、资格和岗位聘用条件要分别核对。"
+  },
+  "topology": {
+    "title": "带看条件和权属材料并行核对",
+    "summary": "问清让谁出什么，再将交易材料与不动产单元对齐。合同约定、挂牌描述、登记结果和口头介绍各有来源，不把写在同一聊天里的信息并成一个结论。",
+    "ariaLabel": "房地产销售和产权审查、摘要与检索员的交接",
+    "leftZoneTitle": "交易服务",
+    "leftSteps": [
+      {
+        "title": "识别委托",
+        "detail": "查委托范围和出示材料，记录想同时处置的对象。"
+      },
+      {
+        "title": "编制房屋说明",
+        "detail": "把房况、对外发布范围和未核事项分别写。"
+      },
+      {
+        "title": "交接客户沟通",
+        "detail": "确认房屋、身份及权属等资料已查验、房屋状况说明书已编制，再按机构流程复核和核书面同意。"
+      }
+    ],
+    "centerZoneTitle": "同一交易包",
+    "upperBridge": {
+      "title": "销售到资料",
+      "line1": "提供必要的房源索引",
+      "line2": "注明要查的对象"
+    },
+    "lowerBridge": {
+      "title": "资料回经纪",
+      "line1": "反馈已覆盖与缺项",
+      "line2": "注明用途和时点"
+    },
+    "rightZoneTitle": "登记与尽调资料",
+    "rightSteps": [
+      {
+        "title": "区分资料类型",
+        "detail": "登记簿等登记结果与登记原始资料采用不同获取条件。"
+      },
+      {
+        "title": "绑定单元",
+        "detail": "先用可用的具体坐落、证书号或单元号比对。"
+      },
+      {
+        "title": "写摘要边界",
+        "detail": "只抄结果覆盖范围，待查项走授权和登记机构。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "适合做客户谈判，还是适合查资料",
+    "summary": "首屏四行看交付、工具、签审与日常压力；下方可展开招聘方向、训练和转岗。新房销售与存量经纪的岗位范围并不相同，具体按用人单位的服务与用工关系核。",
+    "roleAColumn": "房地产销售",
+    "roleBColumn": "产权审查、摘要与检索员",
+    "expandButtonLabel": "展开其余3行",
+    "collapseButtonLabel": "收起其余3行",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "核心交付",
+        "roleA": "形成客户需求、带看材料、报价或经纪服务合同的待办。委托出售或出租的经纪服务要核房屋、相关证明并编制说明书，向客户写清尚未确认的部分。",
+        "roleB": "制作按不动产单元分行的资料目录，摘要记录出具主体、查询日期、适用对象及相关限制。内部复核能由摘要找到来源并指出漏项。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一线工具和材料",
+        "roleA": "委托书、房屋状况说明书、带看记录、房源核验与网签系统。在机构权限内录入资料，客户意见与登记证明分栏存。",
+        "roleB": "登记簿查询结果、授权文件、单元号和查询日期、权属证书或经准查阅的原始资料。目标是识别覆盖和缺项，表格不是出证工具。",
+        "defaultVisible": true
+      },
+      {
+        "id": "sign",
+        "dimension": "责任与签审",
+        "roleA": "对外发布前核实际房屋、委托人身份和权属证明，编制房屋状况说明书并取得书面同意。经纪业务及报酬由机构统一承接、收取。",
+        "roleB": "登记机构负责登记资料查询管理及相应结果。内部尽调岗只能按获准范围核对，商业交易是否继续由实际有权限的机构和当事人处理。",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "真实环境与劝退代价",
+        "roleA": "带看要和客户、业主及同事协调时间与地点，可能安排周末。面对出价变动或临时取消还要维持服务记录，外出和情绪劳动都应计入时间账。",
+        "roleB": "更多工作在文件、窗口材料或后台系统中逐项对读。缺授权或单元号时要等回复，催件与规则核查并行，想靠口头经验迅速结案会很难。",
+        "defaultVisible": true
+      },
+      {
+        "id": "markets",
+        "dimension": "典型雇主和工作来源",
+        "roleA": "经纪机构及门店有出售、出租代理任务，也可辨别开发商新房销售与经纪机构渠道。带看、获客与交易跟进须以岗位说明为准。",
+        "roleB": "登记服务、交易支持、机构合规或其他交易尽调岗可能需要资料核验。直接做登记机构岗位核具体公告；商业岗位不取得机关职责。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "入行与培养",
+        "roleA": "经纪人协理及经纪人属于水平评价资格路径；机构备案、实际聘用和可以负责什么业务分别看。新人先核是否能看到完整委托与房源核验链。",
+        "roleB": "按实际雇主核档案、登记材料、合规处理和工具的训练；大陆无已核对的一一同名岗位证。政府岗位和企业岗位各适用其招聘与授权。",
+        "defaultVisible": false
+      },
+      {
+        "id": "switch",
+        "dimension": "从一侧转另一侧",
+        "roleA": "客户沟通和流程跟进可迁移到交易支持。转权属查验要补单元索引、查询日期与来源区分，学会解释空白栏的边界。",
+        "roleB": "资料归纳、重复核验和记录来源可迁移到交易岗位。转销售还要补预约、报价与异议沟通，避免用一份摘要替代交易说明。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "套房和储藏间一起说，单元号能不能一起写",
+    "summary": "模拟经纪机构核一套房源。周二上午，客户考虑把套房甲和储藏间乙一起挂牌。甲的查询材料已经提供给授权人员，乙只在委托人提供的附图上看到位置。",
+    "triggerLabel": "交接异常：",
+    "triggerBody": "委托人想把两样都写进一条对外说明，但乙的单元与权属尚未核，发布范围的书面同意还没给。",
+    "triggerCaveat": "真实办案按申请人资格、用途和登记机构规则。本场景没有登记结论及成交决定。",
+    "rows": [
+      {
+        "stage": "先记录委托范围",
+        "tone": "roleA",
+        "roleLabel": "房地产销售",
+        "verifiedFacts": "客户希望同时挂牌，已经提供储藏间附图；仅能记录委托意向。",
+        "openGaps": "乙的单元与权属未核，书面同意未提供。",
+        "actionAndApproval": "销售写内部说明书草稿给主管，由机构等相关资料与同意齐备后按权限安排发布。"
+      },
+      {
+        "stage": "按对象摘要",
+        "tone": "roleB",
+        "roleLabel": "产权审查、摘要与检索员",
+        "verifiedFacts": "甲的查询结果仅适用于甲，乙只有位置线索。",
+        "openGaps": "乙的查询对象与申请授权需要核。",
+        "actionAndApproval": "资料岗给经授权申请的人留索引和缺项，登记机构依法查并提供结果，资料岗只摘要。"
+      },
+      {
+        "stage": "对客户更新进度",
+        "tone": "roleA",
+        "roleLabel": "房地产销售",
+        "verifiedFacts": "交易资料仍可说清取得了什么与还缺什么。",
+        "openGaps": "双方意向、资料补齐和书面同意尚待确认。",
+        "actionAndApproval": "售方材料及书面同意齐备、房屋状况说明书经复核后，获授权人员只按已核范围发布。乙缺权属材料不纳入，甲其余条件仍逐项核对。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "分别满足资料可用和房源可发",
+    "recoveryAcceptanceCriteria": "各单元分别可追溯。发布前核房屋、身份与权属证明，编房屋状况说明书交复核，取得委托人书面同意后由获授权人员按范围发布。乙资料未足先排除，甲其余发布条件另核。",
+    "defenseLayerNote": "销售承诺、客户意思与登记结果可并列说明；三者各由实际责任人确认。"
+  },
+  "payAndCerts": {
+    "title": "同在房产服务，薪酬能直接比吗",
+    "summary": "同一城市也要区分机构服务收入和受聘者实际报酬。比较时分别看计薪项目、考核/结算与岗位权限。",
+    "salaryHeading": "行业代理与同城Offer折算",
+    "salaryBody": "国家统计局2025年城镇单位工资表2和表5按行业门类、单位性质列，单位元每年。房地产经纪和商业资料岗位若归房地产业，没有两套职业数；登记服务机构若归别的行业，仍是代理。即使同年同市场也不能拿汇总相减估差。\n\n房地产销售可按底薪、书面提成或奖金、退佣与成交/回款节点拆；查验方向可按固定工资、项目质量、岗位级别和有明文的加班或外勤津贴拆。经纪机构收取的费用不能当作员工提成。固浮比与考核均以书面 Offer 或合同为准。\n\n固定月薪乘书面承诺的发薪月数，再加已明确补贴。提成要按适用的成交、回款或退单时点单列，查验方另核项目周期是否连续。对比同城同级实际时长、周末带看、外勤费、社保和公积金缴费后再看可兑现水平。",
+    "certs": [
+      {
+        "name": "房地产经纪专业人员职业资格",
+        "officialScope": "国家设水平评价类，分经纪人协理与经纪人等相应等级，按制度报名。",
+        "workplaceBoundary": "职业评价和机构备案、岗位聘级及独立职责要分别核。",
+        "verificationTips": "查看当期考试与单位职务说明是否要求适用等级。",
+        "officialLinks": [
+          {
+            "label": "房地产经纪专业人员职业资格暂行规定",
+            "href": "https://policy.mofcom.gov.cn/claw/clawContent.shtml?id=6880",
+            "note": "人社部发〔2015〕47号，第3条为水平评价，职业与证书等级见正文。"
+          }
+        ]
+      },
+      {
+        "name": "经纪机构备案与房源发布",
+        "officialScope": "经纪服务由已备案机构承接。出售、出租委托须查验房屋、权属证书和委托人身份证明等并编制房屋状况说明书；材料未提供或不符应拒绝接受委托。对外发布另须委托人书面同意。",
+        "workplaceBoundary": "个人证书与机构承接分别查。登记结果另由相应登记渠道依法提供。",
+        "verificationTips": "在地方主管部门核机构备案和网签权限，并请单位说明发布谁复核。",
+        "officialLinks": [
+          {
+            "label": "房地产经纪管理办法",
+            "href": "https://www.mohurd.gov.cn/gongkai/zhengce/gzk/art/2022/art_17337_763827.html",
+            "note": "2016年修正，第9–10、14、21–23条，资格、机构承接、说明书和房源发布。"
+          },
+          {
+            "label": "规范房地产经纪服务的意见",
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/jjjzs/art/2023/art_54ae47e32a87445ba0aae5c4fa36709c.html",
+            "note": "2023年两部门，第一、六、七部分，机构备案、网签与个人信息。"
+          }
+        ]
+      },
+      {
+        "name": "登记资料查阅资格与用途",
+        "officialScope": "查询人、单元、理由及所需材料依自然资源部规则。查询结果与登记原始资料各有权限。",
+        "workplaceBoundary": "企业内部资料职责不能外推为任何对象均可查询；结果也要按目的使用。",
+        "verificationTips": "看本地办理指引，区分权利人、利害关系人及其代理人。",
+        "officialLinks": [
+          {
+            "label": "不动产登记资料查询暂行办法",
+            "href": "https://zrzy.dt.gov.cn/dtsghhzrzyjzz/zcbz/202312/319a78b45db9445faecaa46d40e389d9/files/c1a437b441e645b38d9c170a52b90936.pdf#page=9",
+            "note": "2024年第二次修正，PDF第9页第24–25条的索引、单元及使用范围；第1页第2条区分结果与原始资料。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面试核对的三件事",
+    "interviewChecklistQuestions": [
+      {
+        "label": "项目分工",
+        "question": "带看、房况说明、权属核对和交易环节分别由谁签审？"
+      },
+      {
+        "label": "待遇兑现",
+        "question": "成交退单、分佣和回款时点怎样改变月度提成或奖金？"
+      },
+      {
+        "label": "成长条件",
+        "question": "是否能跟完整委托和查验；哪些文书可由新人负责，谁带教？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "一次看房前做的两张练习卡",
+    "summary": "分别挑技能和工作条件。愿意解释价格与愿意逐证核查，可由不同材料观察。",
+    "skillsHeading": "技能证据",
+    "skillsOptions": [
+      {
+        "id": "skill1",
+        "track": "roleA",
+        "label": "写清委托对象",
+        "summary": "用纸面房源把楼栋、套房和附属空间分处记录，同时列出需取得的意愿和授权。",
+        "interviewQuestions": [
+          "发布时怎样检查房屋状况说明和委托人书面确认？"
+        ]
+      },
+      {
+        "id": "skill2",
+        "track": "roleB",
+        "label": "让摘要回到单元",
+        "summary": "对两张合成资料标索引和发布日期，再把未核对象单列。",
+        "interviewQuestions": [
+          "缺单元号时先查哪类材料，登记结果谁可依法申请？"
+        ]
+      },
+      {
+        "id": "skill3",
+        "label": "维护未核项",
+        "summary": "写一条可用进度、一条仍待核事项和接手人，隔一天让同伴复述。",
+        "interviewQuestions": [
+          "系统里口头说明、来源和正式确认分在哪几栏？"
+        ]
+      }
+    ],
+    "conditionsHeading": "能接受的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "condition1",
+        "track": "roleA",
+        "label": "愿意外出及接客",
+        "summary": "实际外出、周末带看和多次协调会占用时间，提前核候场、出行和主管支援。",
+        "interviewQuestions": [
+          "客户临时改约、下班后协商按哪类时段计工时？"
+        ]
+      },
+      {
+        "id": "condition2",
+        "track": "roleB",
+        "label": "能接受按材料等",
+        "summary": "接受某些事项要等授权与补件，留余量告知上下游，不能靠猜测结案。",
+        "interviewQuestions": [
+          "每类查询资料待处理后，由哪个岗位跟进并回填？"
+        ]
+      },
+      {
+        "id": "condition3",
+        "label": "慎用客户信息",
+        "summary": "不拿真实证件做个人作品，面试用合成编号说明字段和用途即可。",
+        "interviewQuestions": [
+          "机构怎么控制客户资料的权限、复制与归档？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "你们可以展示一张脱敏的房源或登记摘要样张吗？"
+    ],
+    "crossTrackNote": "把能接的工作与可接触的数据分开。会写摘要的人也可以优先选择工时稳定的用工场景。",
+    "offlinePrintHint": "记一个可核的登记或委托问题与一个书面薪酬问题。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟试做：套房和储藏间分两行",
+    "summary": "任选一轨，依据离线表手写一张便签。公开文件只帮助理解岗位责任，全程无公开上传、无实际查档，材料里的编号为模拟。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公开原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "房地产经纪管理办法",
+        "href": "https://www.mohurd.gov.cn/gongkai/zhengce/gzk/art/2022/art_17337_763827.html",
+        "note": "看委托条件和发布要求。"
+      },
+      {
+        "label": "不动产登记资料查询暂行办法",
+        "href": "https://zrzy.dt.gov.cn/dtsghhzrzyjzz/zcbz/202312/319a78b45db9445faecaa46d40e389d9/files/c1a437b441e645b38d9c170a52b90936.pdf#page=9",
+        "note": "按单元读授权边界、结果范围与使用目的。"
+      }
+    ],
+    "factSummaryHeading": "题面：",
+    "factSummary": "周二上午十点，委托人想把套房甲、储藏间乙一起挂牌，尚未书面同意对外发布。六月六日的查询结果仅覆盖甲，甲是否满足其余发布条件待核。乙附图只见位置，单元号和权属材料均缺，当前排除在发布范围外。两样均未签买卖合同；甲抵押状态和登记事件日期未给。\n\n模拟机构须查验房屋、委托人身份及权属证明等材料，编制房屋状况说明书并经主管复核、取得委托人书面同意后，由获授权销售按确认范围发布。资料岗只做内部摘要；乙先核查询主体及授权，由符合条件者向登记机构申请。",
+    "taskA": {
+      "title": "A轨 · 起草给主管的房源便签",
+      "instruction": "分开两样对象，写交易现状、能确认和待查的范围、主管复核及可发布的条件。"
+    },
+    "taskB": {
+      "title": "B轨 · 做两行内部资料摘要",
+      "instruction": "写甲的查询日期及覆盖范围，写乙仍需核的对象和授权，保留不适用于乙的边界。"
+    },
+    "rubricTitle": "交卷自查",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，满足共用两项和本轨两项即通过。",
+    "rubricItems": [
+      "共用：周二十点，甲乙均未签买卖合同。",
+      "共用：六月六日结果仅覆盖甲，乙只有位置线索，单元及权属待核。",
+      "A轨：草稿交机构主管复核，注明客户还没书面同意。",
+      "A轨：乙排除在发布范围外，甲其余条件待核；查验材料、编说明书并经复核、取得书面同意后授权销售才发布。",
+      "B轨：只做内部摘要，不外推甲的抵押或登记事件日期。",
+      "B轨：乙先核查询主体及授权，合规申请由登记机构处理。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "周二十点两样均未签买卖。六月六日查询只覆盖甲，甲其余发布条件待核；乙仅有位置，单元及权属待核，暂不发布。先查房屋、身份和权属证明，编房屋状况说明书交主管复核。委托人尚未书面同意；条件齐备后才由获授权销售按批准范围发布。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "周二十点，甲乙都未签买卖合同。六月六日查询结果仅覆盖套房甲，只写内部摘要，抵押与登记事件日期均不能推知。乙只有位置线索，单元号及权属待核。先核乙的查询主体和授权，再由符合条件的人向登记机构依法申请结果。"
+  },
+  "tools": {
+    "title": "把一条交易疑点带进求职",
+    "summary": "按当前卡住的工作决策选一个入口。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "兴趣",
+        "meta": "60题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "ctaLabel": "看兴趣",
+        "description": "想比较面对买卖者和持续读登记文书的兴趣。",
+        "purposeHint": "先留一个可在来访或见习验证的活动。"
+      },
+      {
+        "id": "career",
+        "badge": "工作方式",
+        "meta": "94题",
+        "tone": "accent",
+        "title": "职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test",
+        "ctaLabel": "看工作偏好",
+        "description": "两边都能胜任时，进一步梳理外出、沟通及等待条件。",
+        "purposeHint": "记一项最在意的工作方式。"
+      },
+      {
+        "id": "compare",
+        "badge": "比较",
+        "meta": "双岗对照",
+        "tone": "roleB",
+        "title": "职业对比工具",
+        "href": "/zh/career/compare",
+        "ctaLabel": "比较两岗",
+        "description": "还在经纪、物业或交易支持间挑第二组选项。",
+        "purposeHint": "换成两条招聘方向再比较。"
+      },
+      {
+        "id": "worksheet",
+        "badge": "行动",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "职业探索工作表",
+        "href": "/zh/career/interest-worksheet",
+        "ctaLabel": "记录下一步",
+        "description": "准备见用人方，记下权限、排班和结算问句。",
+        "purposeHint": "面试后回填证据和负责人。"
+      }
+    ],
+    "profileLinksLabel": "继续查看岗位详情",
+    "profileLinks": [
+      {
+        "label": "房地产销售",
+        "href": "/zh/career/jobs/real-estate-sales-agents"
+      },
+      {
+        "label": "产权审查、摘要与检索员",
+        "href": "/zh/career/jobs/title-examiners-abstractors-and-searchers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "new",
+      "question": "做新房销售也需要按本文查经纪手续吗？",
+      "answer": "先看是否是开发方雇员还是经纪机构承接代理，以及实际提供的服务。本文主要对照经纪机构的存量房任务，岗位名称相近时回雇主主体、业务范围、资格和地方流程。"
+    },
+    {
+      "id": "record",
+      "question": "房屋状况说明书能代替官方登记结果吗？",
+      "answer": "说明书用于经纪服务信息披露，登记结果来自登记机构。可以将双方材料放在一起核单元，说明书或聊天不能将未检索的附属空间写成已确认。"
+    },
+    {
+      "id": "scope",
+      "question": "客户同意看房，能直接查其登记原始资料吗？",
+      "answer": "不能仅凭看房同意。按查询人资格、用途、身份证明与授权核对实际权益，并由登记机构判断应提供的资料范围。区分原始资料与登记结果。"
+    },
+    {
+      "id": "salary",
+      "question": "比较底薪加佣金与固定薪酬，要做什么？",
+      "answer": "把销售提成拆成交与回款，把查验岗位奖金拆质量、级别和阶段，固浮以书面 Offer 为准。问独立完成委托或可复核摘要能否进入定级，避开长期只拉客或复印资料。用同城同级的固定月薪乘承诺月数，加可兑现项，再比真实工时、出行和退单影响。"
+    },
+    {
+      "id": "ai",
+      "question": "2026年房源或登记工具能自动成为权属确认吗？",
+      "answer": "公开政策支持交易平台和网签备案；登记系统按身份及授权提供查询。规则工具可提示编号不一致，获授权的工作人员应核材料范围与可见数据，登记结果以机构依法提供的文书为准。"
+    },
+    {
+      "id": "skill",
+      "question": "文档查验改做销售，哪些能力有用？",
+      "answer": "可以带上辨材料真伪与范围、做核对清单的习惯。再补带看、客户表达、谈判和机构委托流程。亲自核一份经纪岗位说明，确认有没有主管支持和合规材料。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "agency",
+      "title": "经纪服务与资格",
+      "links": [
+        {
+          "label": "房地产经纪管理办法",
+          "href": "https://www.mohurd.gov.cn/gongkai/zhengce/gzk/art/2022/art_17337_763827.html",
+          "note": "2016年修正，第9–10、14、21–23条，资格、机构承接、说明书和房源发布。"
+        },
+        {
+          "label": "房地产经纪专业人员职业资格暂行规定",
+          "href": "https://policy.mofcom.gov.cn/claw/clawContent.shtml?id=6880",
+          "note": "人社部发〔2015〕47号，第3条为水平评价，职业与证书等级见正文。"
+        },
+        {
+          "label": "规范房地产经纪服务的意见",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/jjjzs/art/2023/art_54ae47e32a87445ba0aae5c4fa36709c.html",
+          "note": "2023年两部门，第一、六、七部分，机构备案、网签与个人信息。"
+        },
+        {
+          "label": "北京房屋状况说明书示范文本",
+          "href": "https://zjw.beijing.gov.cn/bjjs/xxgk/zcwj2024/qtzcwj/xxyx13/436470347/index.shtml",
+          "note": "2022年租赁场景通知及附件1入口，示范仅用于对应地方场景。"
+        }
+      ]
+    },
+    {
+      "id": "registry",
+      "title": "登记管理与统计",
+      "links": [
+        {
+          "label": "不动产登记资料查询暂行办法",
+          "href": "https://zrzy.dt.gov.cn/dtsghhzrzyjzz/zcbz/202312/319a78b45db9445faecaa46d40e389d9/files/c1a437b441e645b38d9c170a52b90936.pdf#page=9",
+          "note": "2024年第二次修正，PDF第9页第24–25条的索引、单元及使用范围；第1页第2条区分结果与原始资料。"
+        },
+        {
+          "label": "广州市登记查询办理指引",
+          "href": "https://ghzyj.gz.gov.cn/ywpd/bdcdj/bszy/content/post_8345466.html",
+          "note": "2024-04-25，适用情形、缴交材料和办理机构。"
+        },
+        {
+          "label": "国家统计局2025年城镇单位工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "2026-05-15，表2/5为分单位性质的行业门类，表7为规上企业五类大岗位。单位元每年，附注1–2为统计口径。"
+        }
+      ]
+    }
+  ]
+}

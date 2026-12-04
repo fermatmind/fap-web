@@ -1,0 +1,618 @@
+{
+  "pairId": "climate-change-policy-analysts-vs-sustainability-specialists",
+  "locale": "en",
+  "title": "Climate Change Policy Analysts vs. Sustainability Specialists: Write the Policy or Run the Project?",
+  "description": "Compare climate policy briefs with sustainability projects, emissions inventories, budgets and hiring requirements. Try a short city energy case on paper.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A city wants lower energy bills and asks whether to change the rules or fix its own buildings first. The climate change policy analyst compares who a proposed policy would reach. The sustainability specialist builds a project someone can run and checks what the organization’s meters actually show. Choose based on whether you would rather defend a policy choice or keep a project measurable when the source data, budget and building schedules are imperfect.",
+    "roleA": {
+      "badgeTitle": "Climate Change Policy Analysts",
+      "riasecLabel": "Holland IEC",
+      "aliases": "Climate policy analyst when the brief centers on options and impacts",
+      "keywords": "Policy brief, coverage, effects, implementation"
+    },
+    "roleB": {
+      "badgeTitle": "Sustainability Specialists",
+      "riasecLabel": "Holland IEC",
+      "aliases": "Sustainability specialist or sustainability coordinator on an implementation brief",
+      "keywords": "Greenhouse gas inventory, project register, facilities, tracking"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the actual assignment",
+    "interviewBoundaryQuestions": [
+      "Which piece of a policy brief would I write and how does an option reach the body that can adopt it?",
+      "Which utility bills would I reconcile and who can approve the procurement and publication decisions?"
+    ],
+    "riasecBoundaryNote": "The Holland labels summarize three interests from each occupation profile. They are prompts for exploration. Assess skill, working conditions and job requirements separately."
+  },
+  "topology": {
+    "title": "Policy coverage and a project’s reporting boundary",
+    "summary": "Public-sector policy work starts with the reach of a measure. Consulting can put that comparison into a client brief. A campus, company or public facilities team may instead need to deliver a procurement or operations project and measure the result. Both paths use emissions data. The number you choose has to match the entity or population covered by the decision.",
+    "ariaLabel": "Climate Change Policy Analysts and Sustainability Specialists, separate workflows connected by handoffs",
+    "leftZoneTitle": "Climate Change Policy Analysts",
+    "rightZoneTitle": "Sustainability Specialists",
+    "centerZoneTitle": "Shared problem and a traceable baseline",
+    "leftSteps": [
+      {
+        "title": "Set the decision scope",
+        "detail": "Name the authorizing body, measures being compared, expected population and timeframe."
+      },
+      {
+        "title": "Compare instruments",
+        "detail": "List implementation costs, likely effects and who pays or benefits. Carry forward data gaps."
+      },
+      {
+        "title": "Send a recommendation",
+        "detail": "Deliver a policy brief and separate adopted requirements from proposals and later decisions."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Assemble the inventory",
+        "detail": "Match meters, invoices, obligations and the baseline year to the organization’s reporting boundary."
+      },
+      {
+        "title": "Design a measurable pilot",
+        "detail": "Put a named owner, start date, metric and funding status in the project register."
+      },
+      {
+        "title": "Recheck and report",
+        "detail": "Reconcile electricity and fuel inputs to the same facility list and period before asking for a public claim."
+      }
+    ],
+    "upperBridge": {
+      "title": "Policy sends implementation terms",
+      "line1": "Who is covered and what is required",
+      "line2": "The operations team can estimate resources and data needs."
+    },
+    "lowerBridge": {
+      "title": "Operations returns measured inputs",
+      "line1": "Pilot result and remaining coverage gaps",
+      "line2": "The analyst can judge whether it transfers to a broader policy."
+    }
+  },
+  "matrix": {
+    "title": "Compare the work before you compare the job titles",
+    "summary": "The rows compare a public or client-facing recommendation with implementation inside an organization. Both roles can write reports, convene people and present results. The content of the decision record reveals which role a job actually needs.",
+    "roleAColumn": "Climate Change Policy Analysts",
+    "roleBColumn": "Sustainability Specialists",
+    "expandButtonLabel": "Show 2 more rows: Approval and implementation, How a first role can grow",
+    "collapseButtonLabel": "Hide 2 rows",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "What you deliver",
+        "roleA": "Write a policy brief or options matrix that a decision maker can use. Show which facilities and people a measure covers, what authority is needed and what data support its effects. Preserve uncertainty when the estimate depends on participation. A recommendation can still be useful when the cost model has ranges, if the finding changes when an assumption changes.",
+        "roleB": "Deliver a greenhouse gas inventory, a project register and a measured progress report. A project entry names the owner, budget, deadline and a useful baseline year or period. Check the data behind utility bills and meter boundaries before claiming a change in CO2e. An approved inventory and a working project are distinct products.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Employers and work cycles",
+        "roleA": "A public agency, research organization or consultancy can assign analysis of energy, transportation and other climate policies. The work can follow a proposal, consultation, legislative budget or implementation review. The best test of technical scope is whether you will own assumptions, compare feasible alternatives and see the response when a decision maker sends the brief back.",
+        "roleB": "A campus, company or government operations team can assign work around facilities, waste, purchasing and energy use. A project may move through screening, funding, procurement, installation and follow-up. Confirm how the role stays attached after the ribbon cutting. The strongest practice includes comparing a result to the design and correcting the data when it does not reconcile.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Tools and materials on the job",
+        "roleA": "Work with a policy brief, comment log, draft language, scenario spreadsheet, emissions inventory or impact model. Keep the proposal, current rule and adopted final text in distinct versions. Study a changes table to see whose coverage actually moved. For any forecast, record the baseline year and the source that sets the emission factor.",
+        "roleB": "Use utility bills, meter and facility lists, activity data, emissions factors and the project register. EPA’s Local Greenhouse Gas Inventory Tool distinguishes community sources from government operations. A spreadsheet can calculate CO2e after you define which rows enter the boundary. Keep the procurement record, commissioning date and reported savings attached to the right project.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Work setting and deal breakers",
+        "roleA": "This route can involve long stretches of reading and writing, then tight windows for responding to stakeholder criticism. The analysis may be public before the result is settled. Pay attention to whether the employer gives time to check sources and whether you would enjoy defending a careful caveat when the room wants one number.",
+        "roleB": "This route can involve facilities coordination, invoice cleanup, maintenance constraints and delays between an approved idea and a funded installation. An annual reporting deadline can arrive while a meter or vendor record is incomplete. If you want field involvement, check whether the role visits sites or manages the project entirely through contractors and finance.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Education and entry evidence",
+        "roleA": "Study in policy, economics or environmental science can support work that joins quantitative and legal evidence. The actual civil service classification may require a degree from listed fields and experience. Show how you compare an option or explain a rule in plain language. A coursework transcript alone will not show whether you tracked the boundary of a legal or empirical claim.",
+        "roleB": "Experience in facilities, procurement, accounting or data analysis can support project delivery. For a technical position, show a small ledger that reconciles totals, flags missing bills and explains what the number can support. A degree or professional certificate may count toward hiring criteria. Ask which part of project delivery the role owns before investing in a specific credential.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Approval and implementation",
+        "roleA": "The analyst prepares an options record and may submit it for review. A legislature, board, agency or other authorized decision maker adopts the policy under its process. A newly adopted strategy can require later rulemaking or procurement. A citation to the scoping plan gives no authority to speak for that body or spend its funds.",
+        "roleB": "A sustainability specialist can prepare and track a request. Finance or procurement approves spending through established authority and a qualified owner handles implementation. Public statements can require sign-off from communications or leadership. Record the source status, whether the change is planned or measured, and the person who released the resulting claim.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "How a first role can grow",
+        "roleA": "A junior researcher can develop one portion of a memo into an assigned option comparison, then explain findings during review. Get evidence of where your work changed the assumptions or recommendation. Compiling news headlines with no connection to a draft decision is a weaker start if you want to take responsibility for policy trade-offs.",
+        "roleB": "A junior specialist can start by fixing a recurring data gap, then own a project metric and make a budget case. Measure conditions before and after a change while preserving the same scope. Moving figures into slides without tracing where they came from gives you little opportunity to improve a project or defend a result.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The utility bill drops just before a progress update",
+    "summary": "In this public-sector operations simulation a policy team proposes an energy measure and facilities begins a retrofit pilot. A lower bill arrives before all of the buildings are reconciled.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "A meter was left out of the latest delivery. The preliminary sum is below baseline, but the mayor’s office wants a reduction claim and a decision about expanding the program. The city measure would cover a different group from the pilot.",
+    "triggerCaveat": "The operations workbook is still incomplete. The parties here are hypothetical, and their division of approval is specified for this case.",
+    "rows": [
+      {
+        "stage": "Prepare the policy choice",
+        "roleLabel": "Climate Change Policy Analysts",
+        "tone": "roleA",
+        "verifiedFacts": "The policy brief concerns coverage beyond the pilot. It can identify the proposed entity and claims that would require common data.",
+        "openGaps": "Owner participation and effects outside the two participating buildings are unknown.",
+        "actionAndApproval": "The analyst keeps the public claim out of the recommendation and gives alternatives to the authorized policy body for review."
+      },
+      {
+        "stage": "Reconcile the project result",
+        "roleLabel": "Sustainability Specialists",
+        "tone": "roleB",
+        "verifiedFacts": "The specialist identifies the missing meter and flags the lower total. The floor area and project periods need to align with the inventory.",
+        "openGaps": "The missing bill and a weather or occupancy explanation are unverified.",
+        "actionAndApproval": "The specialist requests the missing record from facilities. An authorized implementation owner acts on approved work. The reporting approver determines when a claim can be released."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the handoff ready",
+    "recoveryAcceptanceCriteria": "Bring the matched baseline and comparison months with the same meters and facility scope. Document any adjustment and show which measure the pilot actually tested. The reporting approver can then review the organization’s claim. The policy body still considers how the pilot evidence applies to the broader proposal.",
+    "defenseLayerNote": "The EPA inventory tool treats community emissions and government operations as different scopes. A department’s result can inform a decision without representing the whole city."
+  },
+  "payAndCerts": {
+    "title": "Pay ranges, the work they include and public hiring boundaries",
+    "summary": "The published wage data put these jobs in broader categories. Look at the grades, salary ranges and project responsibilities in places you would actually work.",
+    "salaryHeading": "May 2025 U.S. wages and what a written offer buys",
+    "salaryBody": "The two national medians are close, but the broader business operations group has the lower 10th percentile and the higher 90th percentile. May 2025 national BLS OEWS, 10th / 25th / 50th / 75th / 90th percentiles. Environmental Scientists and Specialists, Including Health: $52,520 / $64,490 / $82,220 / $107,970 / $140,010 per year and $25.25 / $31.01 / $39.53 / $51.91 / $67.31 per hour. Residual business operations specialists group: $47,880 / $62,640 / $83,050 / $114,010 / $150,010 per year and $23.02 / $30.12 / $39.93 / $54.81 / $72.12 per hour. Climate policy uses Environmental Scientists and Specialists, Including Health. Sustainability uses the residual group for business operations specialists. These are distinct broader BLS occupational rows in matched place, period and units. Subtracting them describes a gap between those statistics only and would not establish the pay difference between the named jobs. OEWS measures straight-time gross wages of covered employees and excludes self-employment, overtime premiums and employer benefit costs. California median rates: Environmental Scientists and Specialists, Including Health $51.21/hour ($106,510/year in the published annual column), Residual business operations specialists group $42.10/hour ($87,570/year in the published annual column). New York median rates: Environmental Scientists and Specialists, Including Health $39.50/hour ($82,160/year in the published annual column), Residual business operations specialists group $40.12/hour ($83,450/year in the published annual column). These are state samples in the same release. Use the stated pay unit and local hiring terms when comparing a job.\n\nA public analyst role may have a base salary tied to a civil-service class or salary schedule and negotiated benefits. A private consultancy may pay a base salary and evaluate assignments, utilization or a discretionary bonus under written rules. A sustainability specialist may have a base salary tied to internal project or facilities level. Travel reimbursement, a possible project bonus and benefits need separate treatment. A contract study or self-employed consultant’s invoice represents gross business receipts. Its project expenses and available billable time affect the amount eventually paid to the worker.\n\nFor two same-city and same-level offers, list annual base, guaranteed hours or term, leave and insurance, retirement contributions, overtime treatment, reporting travel and contingencies around grants. Compare the cost of a graduate degree after grants to paid analyst assistant or trainee work. Count foregone wages, loan payments and the time before a real scope increase. Only a verified DOL Registered Apprenticeship has the program terms to enter as such. In year five compare actual step, accumulated take-home after training and loan costs, and concrete work delivered.",
+    "certs": [
+      {
+        "name": "Analysis and implementation authority",
+        "officialScope": "Neither an occupational classification nor a portfolio grants authority to enact a policy, commit procurement or release an emissions claim. Government appointment, project delegation and publication review follow their own processes.",
+        "workplaceBoundary": "A recommendation can go to an authorized body. The implementation owner acts inside the approved budget and the organization defines who clears an external data statement.",
+        "verificationTips": "Trace a sample project from a scoping-plan measure to the action the employer is authorized to take.",
+        "officialLinks": [
+          {
+            "label": "CARB scoping-plan notice p. 1",
+            "href": "https://ww2.arb.ca.gov/sites/default/files/2022-12/2022-sp-appendix-b-notice-of-decision.pdf#page=1"
+          },
+          {
+            "label": "New York Scoping Plan, Executive Summary",
+            "href": "https://climate.ny.gov/-/media/project/climate/files/nys-climate-action-council-final-scoping-plan-2022.pdf#page=13"
+          }
+        ]
+      },
+      {
+        "name": "California Environmental Scientist example",
+        "officialScope": "The CalCareers Environmental Scientist exam bulletin gives specific education or listed graduate admission routes in sciences and related areas. The classification exam evaluates eligibility for that class.",
+        "workplaceBoundary": "A state opening can use eligibility criteria independent of whether the posting resembles private climate policy or sustainability work. The analyst’s staff role does not confer board approval power.",
+        "verificationTips": "Verify the employer’s class and current exam or transfer pathway, then check the role’s actual duties and reporting chain.",
+        "officialLinks": [
+          {
+            "label": "California Environmental Scientist exam bulletin",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=4286"
+          }
+        ]
+      },
+      {
+        "name": "New York Environmental Program Specialist Trainee example",
+        "officialScope": "New York lists accepted degree fields for this trainee classification, including climate change, environmental policy and sustainability. The Climate Policy Analyst classification has its own documented qualifications.",
+        "workplaceBoundary": "These are appointment routes for named government classifications. Private sustainability roles and public authorizations for procurement or policy action follow their own conditions.",
+        "verificationTips": "Read the Minimum Qualifications in the exact classification and posting, including which work experiences count for higher roles.",
+        "officialLinks": [
+          {
+            "label": "New York trainee classification",
+            "href": "https://www.cs.ny.gov/pco/pco-title-details/title-info.cfm?jobcode=1631110&type=Select"
+          },
+          {
+            "label": "New York climate classification",
+            "href": "https://www.cs.ny.gov/pco/pco-title-details/title-info.cfm?jobcode=1632011&type=Select"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the terms in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay basis",
+        "question": "Which part of base or step placement is guaranteed, and which parts depend on a review or funded project?"
+      },
+      {
+        "label": "Scope",
+        "question": "Does this job own the option comparison or publish a data-backed progress result?"
+      },
+      {
+        "label": "Funding",
+        "question": "What happens to the offer when grant funding or the facilities capital budget changes?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks",
+    "title": "Build a climate options brief or an operations project file",
+    "summary": "Use the linked free scoping plan and EPA sources. Build original paper or local spreadsheet work with synthetic figures. The goal is an auditable sample of a career task, with an explicit policy or data boundary.",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "Climate Change Policy Analysts",
+        "badge": "Paper portfolio",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the New York Scoping Plan’s Next Steps and draft a one-page table distinguishing a proposal, adoption and implementation. Choose one energy idea and show which entity makes each decision. A reader should locate the supporting page and identify one action that still requires approval."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use CARB’s local climate planning page as a source for a comparison of two local measures. Draw a coverage map on paper and list the affected buildings, implementer and one burden for each option. Finish when someone can find what is outside each measure without reading your notes."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read EPA’s explanation of community and government operations inventories and write a baseline-method note for a synthetic policy comparison. Choose a period and one activity unit. Show one included source and one excluded source, plus what evidence would justify moving a source into scope."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the NYSDEC local-government scoping fact sheet to write a response table for three imagined public comments. Cite the supporting passage, state the change you would make and name one actor who still needs to decide. Mark the final row ready for an authorized policy body to review."
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "Sustainability Specialists",
+        "badge": "Paper portfolio",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the EPA inventory page to draft a two-facility inventory workbook on paper or in a local spreadsheet. Mark the year, meter list and sample unit. Make one unrelated building a deliberate exclusion and write why it is excluded from the operations boundary."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use O*NET’s sustainability tracking duties to build a reconciliation log for a synthetic electricity series. Include one missing month and one duplicate. Demonstrate how to detect the duplicate and let a reader find the unresolved month without inventing its usage."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use CARB local planning as an example of where to find measures. Make a project register for a small improvement using synthetic costs, responsible owners and dates. Include a procurement gate, a commissioning step and a measured outcome. Distinguish the budget request from budget approval."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use EPA’s inventory guidance to create a before-and-after reporting page for an unrelated operations example. Attach meter labels and the baseline period and show one correction to a reporting error. Verify that a reviewer can reproduce the count and identify who clears an external claim."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and working conditions separately",
+    "summary": "Research and project operations reward different kinds of attention. Try a small deliverable before using the role title to judge your fit.",
+    "skillsHeading": "Skills you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "skills-0",
+        "track": "roleA",
+        "label": "Separate recommendation from authority",
+        "summary": "Name who can adopt an option before writing what it would accomplish.",
+        "interviewQuestions": [
+          "Which decision maker receives new staff analysis?"
+        ]
+      },
+      {
+        "id": "skills-1",
+        "track": "roleA",
+        "label": "Document an assumption under pressure",
+        "summary": "Identify the one missing input that could reverse a recommended policy.",
+        "interviewQuestions": [
+          "Does this role prepare or defend a scenario comparison?"
+        ]
+      },
+      {
+        "id": "skills-2",
+        "track": "roleB",
+        "label": "Reconcile a scope",
+        "summary": "Match organizational inventory rows to actual facilities and dates.",
+        "interviewQuestions": [
+          "Who can access and verify the source bills?"
+        ]
+      },
+      {
+        "id": "skills-3",
+        "track": "roleB",
+        "label": "Turn a project into a measured outcome",
+        "summary": "Tie the owner, implementation date and outcome check to one request.",
+        "interviewQuestions": [
+          "What portion of the project register would this hire own?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions you can accept",
+    "conditionsOptions": [
+      {
+        "id": "conditions-0",
+        "track": "roleA",
+        "label": "Public review and compressed deadlines",
+        "summary": "Think about having assumptions challenged with limited time to check them.",
+        "interviewQuestions": [
+          "When drafts go public, who is available to help check changes?"
+        ]
+      },
+      {
+        "id": "conditions-1",
+        "track": "roleB",
+        "label": "Vendor and finance dependencies",
+        "summary": "A project schedule depends on materials, funding and operational cooperation.",
+        "interviewQuestions": [
+          "How do procurement or site delays get reflected in targets?"
+        ]
+      },
+      {
+        "id": "conditions-2",
+        "track": "roleB",
+        "label": "Time spent reconciling records",
+        "summary": "Compare interest in project delivery with willingness to resolve repeat billing gaps.",
+        "interviewQuestions": [
+          "Would I spend part of the role in facilities or mainly at a desk?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which piece of a policy brief would I write and how does an option reach the body that can adopt it?",
+      "Which utility bills would I reconcile and who can approve the procurement and publication decisions?"
+    ],
+    "crossTrackNote": "Policy work can suit someone who accepts public review. Implementation can suit someone comfortable with records that arrive late. Check each condition against the specific employer.",
+    "offlinePrintHint": "Copy one skill item and one work condition into your interview notes along with the artifact you plan to discuss."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Paper energy packet: test scope before reporting a result",
+    "summary": "Pick a track and take five minutes. Use the paper inputs to write a handoff, then check it against the rubric. The original documents show the real work behind the exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "factSummaryHeading": "Paper case inputs: ",
+    "factSummary": "Use this original city case. The pilot covers two city-operated facilities. The baseline for the same month is 120 MWh at Library and 80 MWh at Pool. Library used 100 MWh in the matched current billing month, on the same meter and basis. Pool’s current bill is missing and the specialist requests it. A broader policy would include private sites. A city data liaison seeks matched private-site bills, which are unavailable here. The policy analyst sends a recommendation to the city policy committee. The specialist prepares the pilot status for a reporting director. The committee can decide whether to advance the proposal. The reporting director clears an external claim. No new bill is needed to complete this paper exercise.",
+    "publicLinks": [
+      {
+        "label": "EPA Local Greenhouse Gas Inventory Tool, inventory scopes",
+        "href": "https://www.epa.gov/statelocalenergy/local-greenhouse-gas-inventory-tool"
+      },
+      {
+        "label": "New York Scoping Plan, Executive Summary",
+        "href": "https://climate.ny.gov/-/media/project/climate/files/nys-climate-action-council-final-scoping-plan-2022.pdf#page=13"
+      }
+    ],
+    "taskA": {
+      "title": "Write the policy note",
+      "instruction": "Calculate the matched value and state why it cannot establish a citywide result. Give the committee two genuinely different choices and an information requirement. Say which body can decide whether to advance a proposal."
+    },
+    "taskB": {
+      "title": "Write the project status",
+      "instruction": "Show the matched calculation, label the Pool gap, and give the director a clear release condition. Name who is allowed to release a statement and who will prepare the updated file."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Pass when you meet both common checks and the two checks for your chosen track. Treat an unknown as an open item with an owner.",
+    "rubricItems": [
+      "Common: Compute the Library change as 20 MWh lower, 20 divided by 120, or about 16.7%.",
+      "Common: Assign the missing Pool bill to the specialist and private records to the city data liaison. Claim neither a whole-pilot nor a citywide change.",
+      "Track A: Give two policy choices with an information requirement tied to scope.",
+      "Track A: Name the city policy committee as the body that decides whether to advance.",
+      "Track B: Name the specialist as preparer and the reporting director as release authority.",
+      "Track B: Require a matched Pool bill and complete comparison before making a two-site claim."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Library alone fell by 20 MWh from 120 to 100, about 16.7%. The specialist must obtain Pool’s bill, while the city data liaison seeks private-site data. I would give the city policy committee two choices: continue the two-site pilot or prepare a wider proposal for private sites. The second option needs defined coverage and activity data for that group. The committee decides whether to advance the proposal. No citywide or whole-pilot saving follows from the one matched billing comparison.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The specialist prepares a pilot status showing Library at 100 MWh against 120 MWh, a 20 MWh or about 16.7% drop on that meter. Pool’s baseline is 80 MWh. The specialist should request a matching current Pool bill and recalculate before proposing a two-site claim. A city data liaison seeks private-site data separately. Only the reporting director releases the approved statement."
+  },
+  "tools": {
+    "title": "Choose one way to continue",
+    "summary": "Use the selected entry below to test the part of the decision you still cannot answer. The career profiles go beyond one municipal energy project.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Undecided",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Compare the activities you want to explore across six RIASEC dimensions.",
+        "purposeHint": "Useful when both kinds of work still sound appealing.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work preferences",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, working style and conditions that shape your decision.",
+        "purposeHint": "Useful when the work appeals to you but the setting or schedule is in doubt.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Another shortlist",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two other careers",
+        "description": "Put two career profiles side by side when an adjacent position belongs on the shortlist.",
+        "purposeHint": "Useful when the job title in an actual posting describes different work.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview preparation",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Turn your observations into interview questions",
+        "description": "Write down the specific artifact, work condition and open question you want to check with an employer.",
+        "purposeHint": "Useful once you have a named team or project to investigate.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full career profiles",
+    "profileLinks": [
+      {
+        "label": "Climate Change Policy Analysts",
+        "href": "/en/career/jobs/climate-change-policy-analysts"
+      },
+      {
+        "label": "Sustainability Specialists",
+        "href": "/en/career/jobs/sustainability-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "fit",
+      "question": "Can the same job include policy and sustainability work?",
+      "answer": "Yes, when the employer assigns both research and implementation. Read the work products. A brief that compares who a rule reaches is policy work. A document that tracks projects, metrics, and owners inside an organization is sustainability work. The person who makes recommendations can also maintain a project register, as long as review, spending and publication authorities remain clear."
+    },
+    {
+      "id": "pay-structure",
+      "question": "How do I read the compensation for this kind of job?",
+      "answer": "Begin with the pay decision in the posting. A government job may list a grade and a salary step, while a private job may list a range plus conditional compensation. An outside consultant’s fee can also have reimbursable travel or separately funded subcontracting. Count only guaranteed compensation in your base comparison and show bonus or a funding renewal in a separate scenario. Look at the funding term before treating a short project salary as a permanent arrangement."
+    },
+    {
+      "id": "pay-level",
+      "question": "What should I ask about level and advancement?",
+      "answer": "On the policy side, check whether own-methods work and negotiation with implementers count in class or grade progression. In implementation, check whether budget responsibilities and measured outcomes enter level review. One public class may assess specific years and subject matter, while another employer may promote based on expanding work ownership. Ask for the relevant written rubric and one example of a decision a person at the next level can make."
+    },
+    {
+      "id": "pay-scope",
+      "question": "When does an entry sustainability role become mostly reporting support?",
+      "answer": "A person who copies invoices into slides without seeing the meter list gets little practice in boundary decisions. A good first assignment might give you a source ledger to reconcile and a supervisor who explains how the correction changes the outcome. On the policy side, look for a chance to write or test an alternative, not just update the headline. These are observable work assignments you can verify with a sample."
+    },
+    {
+      "id": "pay-offer",
+      "question": "How do I compare a government position with a corporate project offer?",
+      "answer": "Match city, level and whole-year paid time. Add employer-paid benefits separately from cash and list required travel, commuting, expected weekends and time on grants. Separate any bonus percentage from its eligibility and written payment conditions. Use the same dollar assumptions for both offers, then run a second comparison where the discretionary payment is zero or the funded term is shorter."
+    },
+    {
+      "id": "automation",
+      "question": "Can AI do the climate analysis or inventory in 2026?",
+      "answer": "Excel’s Copilot can suggest a formula, summarize a table or generate a lookup in supported Excel configurations. The policy analyst must still confirm which actor a measure covers and whether the source is a proposal or an adopted action. The sustainability specialist must check meter scope, missing months, units and emission factors against source records. A formula can make a wrong boundary easier to repeat. Adoption and publication remain human decisions."
+    },
+    {
+      "id": "scope",
+      "question": "Could one electricity bill establish that a climate target was met?",
+      "answer": "A bill can support a calculation for the facility and period it measures. Target claims also need a defined reporting boundary, the relevant baseline, matched activity data, conversion factors where needed and a review trail. A community-wide goal may cover sources outside government operations. Start by matching the claimed result to the inventory that actually measures it."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work-and-authority",
+      "title": "Occupational duties, tools and approvals",
+      "links": [
+        {
+          "label": "O*NET climate change policy analyst tasks",
+          "href": "https://www.onetonline.org/link/summary/19-2041.01#Tasks"
+        },
+        {
+          "label": "O*NET sustainability specialist tasks",
+          "href": "https://www.onetonline.org/link/summary/13-1199.05#Tasks"
+        },
+        {
+          "label": "California Air Resources Board approval notice",
+          "href": "https://ww2.arb.ca.gov/sites/default/files/2022-12/2022-sp-appendix-b-notice-of-decision.pdf#page=1",
+          "note": "2022, p. 1, Board project approval and coverage."
+        },
+        {
+          "label": "CARB local climate action planning",
+          "href": "https://ww2.arb.ca.gov/our-work/programs/local-actions-climate-change/climate-action-planning"
+        },
+        {
+          "label": "New York final Scoping Plan",
+          "href": "https://climate.ny.gov/-/media/project/climate/files/nys-climate-action-council-final-scoping-plan-2022.pdf#page=13",
+          "note": "Chapter 1, section 1.5 and implementation responsibilities."
+        },
+        {
+          "label": "NYSDEC local government fact sheet",
+          "href": "https://dec.ny.gov/sites/default/files/2025-05/localgovscopingfactsheet.pdf#page=1"
+        },
+        {
+          "label": "EPA Local Greenhouse Gas Inventory Tool",
+          "href": "https://www.epa.gov/statelocalenergy/local-greenhouse-gas-inventory-tool",
+          "note": "Scope and January 2025 workbook."
+        },
+        {
+          "label": "California Environmental Scientist exam",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=4286"
+        },
+        {
+          "label": "New York Environmental Program Specialist Trainee",
+          "href": "https://www.cs.ny.gov/pco/pco-title-details/title-info.cfm?jobcode=1631110&type=Select"
+        },
+        {
+          "label": "New York Climate Policy Analyst classification",
+          "href": "https://www.cs.ny.gov/pco/pco-title-details/title-info.cfm?jobcode=1632011&type=Select"
+        },
+        {
+          "label": "Microsoft Copilot in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel"
+        }
+      ]
+    },
+    {
+      "id": "oews-wages",
+      "title": "Wages and education financing",
+      "links": [
+        {
+          "label": "BLS source label for sustainability specialists",
+          "href": "https://www.onetonline.org/link/localwages/13-1199.05",
+          "note": "Business Operations Specialists, All Other. May 2025 OEWS values apply to this broader residual group."
+        },
+        {
+          "label": "Environmental Scientists and Specialists, Including Health national wage series",
+          "href": "https://www.onetonline.org/link/localwages/19-2041.01",
+          "note": "May 2025 OEWS, national annual and hourly five percentiles."
+        },
+        {
+          "label": "Environmental Scientists and Specialists, Including Health in California",
+          "href": "https://www.onetonline.org/link/localwages/19-2041.01?st=CA",
+          "note": "May 2025 OEWS California occupational median."
+        },
+        {
+          "label": "Environmental Scientists and Specialists, Including Health in New York",
+          "href": "https://www.onetonline.org/link/localwages/19-2041.01?st=NY",
+          "note": "May 2025 OEWS New York occupational median."
+        },
+        {
+          "label": "Residual business operations specialists group national wage series",
+          "href": "https://www.onetonline.org/link/localwages/13-1199.05",
+          "note": "May 2025 OEWS, national annual and hourly five percentiles."
+        },
+        {
+          "label": "Residual business operations specialists group in California",
+          "href": "https://www.onetonline.org/link/localwages/13-1199.05?st=CA",
+          "note": "May 2025 OEWS California occupational median."
+        },
+        {
+          "label": "Residual business operations specialists group in New York",
+          "href": "https://www.onetonline.org/link/localwages/13-1199.05?st=NY",
+          "note": "May 2025 OEWS New York occupational median."
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Wage definition and survey coverage."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net price, cost and borrowing."
+        },
+        {
+          "label": "U.S. Department of Labor Apprenticeship 101",
+          "href": "https://www.apprenticeship.gov/sites/default/files/Apprenticeship101-20260501.pdf",
+          "note": "Registered Apprenticeship program framework."
+        }
+      ]
+    }
+  ]
+}

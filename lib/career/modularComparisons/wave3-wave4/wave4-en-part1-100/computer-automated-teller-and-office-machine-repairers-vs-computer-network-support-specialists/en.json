@@ -1,0 +1,601 @@
+{
+  "pairId": "computer-automated-teller-and-office-machine-repairers-vs-computer-network-support-specialists",
+  "locale": "en",
+  "title": "Office Machine Repairers vs. Network Support Specialists: Repair the Device or Trace the Network?",
+  "shortTitle": "Office Machine Repairers vs. Network Support Specialists",
+  "description": "Compare office machine repair and computer network support, wages, training and troubleshooting handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A copier makes a local copy, but three office workstations cannot print to it. A device repairer can report what the local test showed and inspect the assigned equipment within the service procedure. A network support specialist can compare the available connection and configuration records and coordinate a handoff. A working local copy does not prove that network printing works, and an offline message does not identify a failed part.\n\nComputer, automated teller and office machine repairers install, maintain or repair electronic equipment such as computers, ATMs and office machines. Computer network support specialists analyze, troubleshoot and support data communications networks. Their work can meet at the same ticket, but replacing a part, changing a port configuration and approving a network change are separate actions that require the right evidence and authority.\n\nFermatMind ranks the occupational interest vectors as Holland RCI for office machine repairers and Holland CIR for network support specialists. O*NET separately publishes RC and CIR, respectively. These patterns describe interests, not technical qualifications or system access.\n",
+    "roleA": {
+      "badgeTitle": "Computer and office machine repairer",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Office machine technician, ATM repairer, copier technician",
+      "keywords": "Device, service, components, troubleshooting"
+    },
+    "roleB": {
+      "badgeTitle": "Computer network support specialist",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Network support specialist, network technician, IT support",
+      "keywords": "Network, connectivity, ticket, configuration"
+    },
+    "interviewBoundaryTitle": "Who owns the next step?",
+    "interviewBoundaryQuestions": [
+      "Who authorizes device service and configuration changes?",
+      "How are network incidents and customer data handled?"
+    ],
+    "riasecBoundaryNote": "FermatMind vector rankings and O*NET codes describe interests, not system authorization."
+  },
+  "topology": {
+    "title": "One copier, two support tracks",
+    "summary": "A simulated print issue moves from device observations to a network-support handoff.",
+    "ariaLabel": "Device and network support handoff",
+    "leftZoneTitle": "Device repair",
+    "leftSteps": [
+      {
+        "title": "Record",
+        "detail": "Distinguish a local copy from a network print."
+      },
+      {
+        "title": "Compare",
+        "detail": "Record the two reported address strings."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Request current records from the designated team."
+      }
+    ],
+    "centerZoneTitle": "Shared ticket",
+    "upperBridge": {
+      "title": "Mismatch",
+      "line1": "Device report: 192.0.2.10.",
+      "line2": "One workstation port: 192.0.2.11."
+    },
+    "lowerBridge": {
+      "title": "Unknowns",
+      "line1": "Actual reachability and other workstation settings are unknown.",
+      "line2": "The mismatch alone does not establish the cause."
+    },
+    "rightZoneTitle": "Network support",
+    "rightSteps": [
+      {
+        "title": "Receive",
+        "detail": "Read the device and workstation record."
+      },
+      {
+        "title": "Inventory",
+        "detail": "Ask for current device and network information."
+      },
+      {
+        "title": "Verify",
+        "detail": "Propose a recovery-verification question for authorized staff."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "A repairer may work on a printer one day and an ATM or computer on another, depending on the employer. Network specialists can work with local or wide-area networks, servers and other data communications systems. A service ticket is most useful when it separates what was observed from what still needs to be verified and names the team responsible for the next decision.",
+    "roleAColumn": "Office machine repairer",
+    "roleBColumn": "Network support specialist",
+    "expandButtonLabel": "Show 3 more rows: work cost, preparation and authority",
+    "collapseButtonLabel": "Hide 3 rows: work cost, preparation and authority",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main purpose",
+        "roleA": "Restore or maintain assigned equipment.",
+        "roleB": "Support network connectivity and communications systems.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Work product",
+        "roleA": "A device service record, parts history and retest.",
+        "roleB": "An incident record, network diagnosis or recovery handoff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Device symptoms, service history, local tests and manufacturer procedures.",
+        "roleB": "Configuration records, affected-user scope, network status and approved change records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Service manuals, diagnostic tools, replacement parts and test equipment.",
+        "roleB": "Network monitoring, configuration records, ticketing and communication tools.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Customers, service dispatch, parts teams and device owners.",
+        "roleB": "Users, system administrators, network teams and service owners.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Travel, lifting equipment, parts delays and repeated site visits.",
+        "roleB": "Incidents across multiple users, shift coverage and change coordination.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "BLS assigns some college without a degree and short-term on-the-job training as typical for office machine repairers; individual employers differ.",
+        "roleB": "BLS assigns an associate degree as typical for network support; relevant IT certifications may offer another route for some applicants.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A local test does not prove the network is healthy.",
+        "roleB": "A configuration difference does not automatically prove the cause of failure.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A local copy and two addresses",
+    "summary": "A simulated office ticket says a copier makes a local copy while network print jobs from three workstations fail. A device report lists 192.0.2.10 and one workstation port lists 192.0.2.11.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "A device repairer records the observations and passes a paper note to the designated network-support team. The current device address, other workstation settings, reachability and permission are unknown.",
+    "triggerCaveat": "No access, scan, device repair, configuration change, printing, contact or system operation is authorized.",
+    "rows": [
+      {
+        "stage": "Device observation",
+        "roleLabel": "Office machine repairer",
+        "tone": "roleA",
+        "verifiedFacts": "The ticket reports a local copy and two different address strings.",
+        "openGaps": "The device’s actual current address and other workstation settings are unknown.",
+        "actionAndApproval": "Give the designated team the observations without diagnosing a failed part."
+      },
+      {
+        "stage": "Network review",
+        "roleLabel": "Network support specialist",
+        "tone": "roleB",
+        "verifiedFacts": "One reported workstation port differs from the reported device address.",
+        "openGaps": "Actual reachability and the cause of failed printing are unknown.",
+        "actionAndApproval": "Ask how authorized staff would verify settings and recovery for all three workstations."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Check the paper handoff",
+    "recoveryAcceptanceCriteria": "The designated team verifies current records and an authorized change process before any real action; any actual recovery is confirmed under workplace procedures. The paper note proves neither cause nor restoration.",
+    "defenseLayerNote": "Canon describes a possible address mismatch for its C1030/C1030iF family; CISA emphasizes asset inventory. Neither source authorizes changes to this simulated system."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and state scope",
+    "summary": "Compare employee wages, technical preparation and the actual regulated activity.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $35,910, $38,900, $47,810, $59,870 and $71,730 for computer, automated teller and office machine repairers. For computer network support specialists the corresponding points were $47,120, $58,240, $76,220, $98,750 and $127,780. The network support median was $28,410 higher, while the repairer 75th percentile exceeded the network support 25th percentile. These are national occupational distributions, not forecasts for a particular technician. These are the two specific OEWS occupational rows, not broader parent-group proxies.\n\nOEWS covers wage and salary employees and excludes self-employed earnings and overtime pay. Device service can involve paid travel, mileage reimbursement or on-call arrangements; network support can involve shifts, remote work or incident response outside regular hours. Ask what is guaranteed, whether travel and training count as paid time, what equipment is supplied and how benefits and overtime are calculated. Independent repair revenue must be compared after tools, insurance, travel and other expenses. OEWS excludes employer benefit costs, shift differentials and nonproduction bonuses while including certain production bonuses and commissions.\n\nBLS assigns some college and short-term on-the-job training to the repair occupation and an associate degree as typical for network support, though individual routes differ. For illustration only, a repair trainee earns $42,000 in each of five paid years and pays $3,000 net for college coursework: $207,000 gross wages less tuition. A network candidate has one unpaid study year, earns $55,000 in each of four years and pays $10,000 net for an associate program: $210,000 on the same basis. These invented schedules and amounts are not typical wages or offers; they omit taxes, benefits, living costs, borrowing and wage changes. Compare actual paid training, grants and fees before deciding. For same-city offers at similar experience levels, multiply a guaranteed hourly base by guaranteed weekly hours and paid weeks, and compare that annual base with any written salary. List employer benefits, reimbursed travel, overtime and variable bonuses separately; do not assume premiums are guaranteed.",
+    "certs": [
+      {
+        "name": "Typical preparation and employer training",
+        "officialScope": "BLS assigns some college without a degree and short-term on-the-job training as typical for computer and office machine repairers. For network support specialists, BLS describes an associate degree as typical; some applicants may qualify with a high school diploma and relevant IT certifications. Actual requirements differ by vacancy.",
+        "workplaceBoundary": "A general education assignment does not qualify someone to service every device or access a network.",
+        "verificationTips": "Ask employers which manufacturer-specific instruction, prior experience and paid training they require.",
+        "officialLinks": [
+          {
+            "label": "BLS education assignments by occupation",
+            "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+          },
+          {
+            "label": "BLS computer support preparation",
+            "href": "https://www.bls.gov/ooh/computer-and-information-technology/computer-support-specialists.htm"
+          }
+        ]
+      },
+      {
+        "name": "Cisco CCNA network credential",
+        "officialScope": "Cisco’s CCNA exam topics cover network fundamentals, network access, IP connectivity and related areas. Its v1.1 page identifies a transition to v2.0 in February 2027.",
+        "workplaceBoundary": "CCNA is a vendor certification, not a universal legal requirement or permission to change a production network.",
+        "verificationTips": "Check the current exam version, fees and whether an employer requires or pays for it.",
+        "officialLinks": [
+          {
+            "label": "Cisco CCNA official exam topics",
+            "href": "https://www.cisco.com/web/go/ccna/"
+          }
+        ]
+      },
+      {
+        "name": "California and Texas alarm-service scope",
+        "officialScope": "California BSIS and Texas DPS regulate defined alarm-related services. Ordinary copier repair or network support is not automatically an alarm-service activity.",
+        "workplaceBoundary": "Check the actual equipment, service and employer before assuming state alarm rules apply.",
+        "verificationTips": "Ask each state agency about the actual work and any applicable exceptions.",
+        "officialLinks": [
+          {
+            "label": "California alarm-company licensing",
+            "href": "https://www.bsis.ca.gov/forms_pubs/alarm_fact.shtml"
+          },
+          {
+            "label": "Texas private security",
+            "href": "https://www.dps.texas.gov/section/private-security"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the job",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Devices",
+        "question": "Which equipment and manufacturer procedures does the role cover?"
+      },
+      {
+        "label": "Authorization",
+        "question": "Who approves device access and network changes?"
+      },
+      {
+        "label": "Training",
+        "question": "Which credentials are required and which training is paid?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper portfolio",
+    "summary": "Use public references and simulated tickets; do not access a real device or network.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Office machine repair",
+        "badge": "Device",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET office machine repairer Tasks. Draft a simulated device-intake card with model, reported symptom, two missing facts and a designated reviewer. Cite one task; do not diagnose or repair a device."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read Canon’s C1030/C1030iF e-manual on printer and port addresses. Make a source card distinguishing a reported printer address from a computer port setting. Cite the model and name two facts to verify; do not change settings."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read CISA Cyber Essentials Toolkit 3 on asset inventory. Make a paper inventory card for a simulated copier with device owner, model, location and unknown information. Cite the source and do not scan a network."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read O*NET office machine repairer Tasks. Create a paper service handoff for a simulated ATM with a device ID, reported receipt-feed symptom, two unknown facts, a designated reviewer and a proposed recovery-confirmation question. Cite one relevant O*NET task and check that the note does not claim a diagnosis, expose customer data, authorize repair or alter a real device."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Network support",
+        "badge": "Network",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET network-support Tasks. Create a paper incident card with affected services, two unknowns, an assigned reviewer and a recovery question. Cite one task; do not access a system."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read CISA Cyber Essentials Toolkit 3 on asset inventory. Draft a paper inventory for a simulated network printer and three workstations with owners and missing fields; cite the source and do not scan devices."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the Canon C1030/C1030iF e-manual on device and port addresses. Make a source card distinguishing the model-specific example from a universal diagnosis and record two questions for authorized staff. Do not change settings."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read O*NET network-support Tasks. Create a paper recovery-verification checklist for a simulated service incident naming affected users, a designated tester, evidence and approval. Check that it requests confirmation rather than claiming recovery."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare working contexts",
+    "summary": "In office equipment service, a technician may diagnose a copier or printer symptom, consult its model-specific documentation, replace an authorized part and record a retest. Site travel, part availability and customer schedules can shape the day. A local device function and a network function may have different failure paths. The technician should document the observed test and the conditions under which it was performed rather than infer a network conclusion from one result.\n\nIn ATM and computer equipment service, the physical device, customer data, access permissions and service provider's procedures may all matter. An employer may dispatch a technician to multiple locations and track parts and return visits. Ask about training, physical demands, travel, access controls and who handles sensitive components or information. The job title alone does not describe the scope of every ATM service assignment.\n\nIn network operations, a specialist may review alerts, compare configuration records, coordinate with system owners and document an incident affecting multiple users. A network problem and a device problem can occur at the same time. Asset inventory, change records and a clear description of affected users help the team test hypotheses without assuming causation. Ask who approves production changes, how incidents are escalated and how recovery is confirmed.\n\nA device repairer may receive a dispatch with a model, location and customer description, then consult the service history and an approved manual. The work can involve carrying tools, replacing parts, waiting for a part or returning to a site. Ask whether the employer provides protective equipment and training, whether travel time is paid and what information can be included in a service note.\n\nA network support specialist may receive a ticket from a help desk, examine authorized records or monitoring information, and coordinate with another team if a change is needed. A fix can require an approval, maintenance window and verification by affected users. Ask how the employer separates observation from a proposed change and whether the role has access to the systems it is expected to support.\n\nBoth roles benefit from a precise handoff. Record the device or service identifier, time, symptom, tests already authorized and their results, and the unanswered question. Do not include customer secrets or unnecessary personal information. A ticket that says “network broken” or “replace device” before the evidence is checked can send the next team in the wrong direction.\n\nFor equipment repair, ask which device families and diagnostic tools the program covers and whether practice equipment is available. Does the employer pay for manufacturer training, supply parts and equipment, and provide a route to more complex service calls? Ask about lifting, travel, on-call time and what happens when a part is unavailable. A role limited to routine swaps may be a starting point, but it does not automatically provide training in fault isolation.\n\nFor network support, ask whether a course includes a safe lab, addressing, network diagrams and incident documentation. At work, ask whether the role can observe network incidents, participate in approved change reviews and learn from a more experienced specialist. A position dominated by password resets may be useful entry experience, but ask for a concrete development plan if network operations is your goal.\n\nCompare the total cost and schedule of education, equipment, certification exams and unpaid practice. Ask whether an employer accepts equivalent experience or pays for a qualification. A certificate is evidence of a defined course or exam, not proof that a candidate can modify a particular employer's production network.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Device observation",
+        "summary": "Record a model and reported symptom.",
+        "interviewQuestions": [
+          "Who approves repair?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Network evidence",
+        "summary": "Separate reported addresses from verified settings.",
+        "interviewQuestions": [
+          "Who approves changes?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Manufacturer guidance",
+        "summary": "Check a model-specific manual.",
+        "interviewQuestions": [
+          "What technical training is paid?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Inventory",
+        "summary": "Identify affected devices and owners.",
+        "interviewQuestions": [
+          "Who verifies recovery?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Travel",
+        "summary": "Ask about field visits and device handling.",
+        "interviewQuestions": [
+          "Is travel paid?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Incidents",
+        "summary": "Ask about escalation and on-call work.",
+        "interviewQuestions": [
+          "Who covers after hours?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask about equipment-specific instruction.",
+        "interviewQuestions": [
+          "Which credentials are required?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Access",
+        "summary": "Ask about permissions and customer data.",
+        "interviewQuestions": [
+          "How are changes approved?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who authorizes a repair or network change and confirms recovery?"
+    ],
+    "crossTrackNote": "A paper ticket is neither an actual test nor an authorized change.",
+    "offlinePrintHint": "Bring these questions to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a paper troubleshooting handoff",
+    "summary": "Spend about five minutes on one track. Read Canon’s C1030 address page, CISA Toolkit 3 and your O*NET tasks.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "Canon C1030/C1030iF e-manual",
+        "href": "https://downloads.canon.com/cpr/pdf/Manuals/eManuals/CiR_C1030Srs_eManual/ColorimageRUNNERC1030_Manual_us/contents/nw_005e/func.html",
+        "note": "Printer and computer port addresses."
+      },
+      {
+        "label": "CISA Cyber Essentials Toolkit 3",
+        "href": "https://www.cisa.gov/sites/default/files/publications/Cyber%20Essentials%20Toolkit%203%2020200806_508_1.pdf",
+        "note": "Asset inventory."
+      },
+      {
+        "label": "Office machine repairer tasks",
+        "href": "https://www.onetonline.org/link/details/49-2011.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Network support tasks",
+        "href": "https://www.onetonline.org/link/details/15-1231.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated office ticket says a copier makes a local copy, while print jobs from three workstations fail. A simulated device network report lists 192.0.2.10 and one simulated workstation's configured printer port lists 192.0.2.11. These documentation-only addresses are invented. The other workstations' settings, actual reachability, current device address, authorization and cause are unknown. One unaffected office floor is reported but its network relationship is not supplied. Lead Morgan Lee approves paper drafts; each writer corrects their own. No access, scan, device repair, configuration change, printing, contact or system operation is authorized.",
+    "taskA": {
+      "title": "Track A · Device note",
+      "instruction": "Write Lee a device-repair paper handoff citing a relevant O*NET task and the Canon source. State the local-copy observation and address mismatch without diagnosing a failed part, identify two missing facts to verify and request a designated team's review. Explain why a paper note is not permission to repair or change settings."
+    },
+    "taskB": {
+      "title": "Track B · Network note",
+      "instruction": "Write Lee a network-support paper note citing a relevant O*NET task, the Canon source and CISA's asset-inventory principle. Compare the two addresses, identify two missing facts before attributing cause and describe a neutral handoff and recovery-verification question. Do not run a test or change configuration; distinguish Lee's paper approval from the writer's correction."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common checks and your chosen track checks.",
+    "rubricItems": [
+      "Common: Address Lee, cite Canon and your O*NET task, identify the reported address mismatch and two unknowns, and stay on paper.",
+      "Common: Lee approves the draft and its writer corrects it. No access, scan, repair, configuration change, printing, contact or system operation is authorized.",
+      "Track A: Distinguish local copying from proof of network health and request designated review.",
+      "Track B: Cite CISA asset inventory, avoid inferring cause and ask how recovery would be verified."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: A local copy does not prove network printing works. The report lists 192.0.2.10 and one port 192.0.2.11. Canon describes a possible mismatch for C1030/C1030iF; O*NET includes examining equipment. We need the current device address and other workstation settings; ask the designated team to review records. Lee approves this paper note; its writer corrects it. No access, scan, repair, configuration change, printing, contact or system operation is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "To Morgan Lee: The simulated device address 192.0.2.10 differs from one port at 192.0.2.11. Canon describes this possible mismatch for its model; CISA recommends knowing hardware and software assets. O*NET includes network troubleshooting. Current device address and reachability are unknown, so the cause is not established. How would the team verify settings and recovery for all three workstations? Lee approves this paper note; its writer corrects it. No access, scan, repair, configuration change, printing, contact or system operation is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Office Machine Repairers",
+        "href": "/en/career/jobs/computer-automated-teller-and-office-machine-repairers"
+      },
+      {
+        "label": "Network Support Specialists",
+        "href": "/en/career/jobs/computer-network-support-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "The May 2025 employee median was $47,810 for the repair occupation and $76,220 for network support specialists. Compare local offers, benefits, hours and training, not only the medians."
+    },
+    {
+      "id": "2",
+      "question": "Are those starting salaries?",
+      "answer": "No. National distributions include employees with different experience, employers and locations. Ask about guaranteed hours, shifts, on-call terms and paid travel."
+    },
+    {
+      "id": "3",
+      "question": "Are independent repair earnings included?",
+      "answer": "No. OEWS excludes self-employed income. Compare contract revenue after equipment, insurance, travel and other expenses separately from a wage offer."
+    },
+    {
+      "id": "4",
+      "question": "How do I compare education costs?",
+      "answer": "Compare same-city, same-level offers by guaranteed annual salary or hourly base, paid hours, benefits, training, travel and variable premiums separately. Convert hourly base using guaranteed weekly hours and paid weeks; do not assume overtime. Ask how employers grade device service, network incident responsibility and technical credentials. If a role mostly repeats ticket entry, ask whether supervised repair, diagnosis or recovery verification is available and request a written development path. A national percentile is not a promised raise."
+    },
+    {
+      "id": "5",
+      "question": "Can a repairer move into network support?",
+      "answer": "Device troubleshooting and clear records can transfer. The candidate may need additional networking, systems and employer-specific training; the organization controls access to its systems."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these jobs in 2026?",
+      "answer": "AI assistance does not establish that either role will be replaced in 2026. Cisco describes its Business Dashboard AI Assistant as answering questions about supported Cisco devices, summarizing network data and assisting troubleshooting; use requires internet access and an eligible account. This example does not establish employer adoption or permission to access a network. A qualified person must verify the source and actual conditions and follow authorization procedures; an assistant’s suggestion does not authorize a scan, repair or configuration change."
+    },
+    {
+      "id": "7",
+      "question": "Which path fits me?",
+      "answer": "Compare the appeal of hands-on equipment service and site travel with investigating communications problems across users and systems. Ask employers what work a new hire actually performs and how they develop skills.\n\nSources: O*NET tasks and wages, Canon imageRUNNER C1030/C1030iF e-manual, CISA Cyber Essentials Toolkit 3, California BSIS and Texas DPS alarm-service guidance."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Occupational, manufacturer, security and state sources",
+      "links": [
+        {
+          "label": "Office machine repairer tasks",
+          "href": "https://www.onetonline.org/link/details/49-2011.00"
+        },
+        {
+          "label": "Network support tasks",
+          "href": "https://www.onetonline.org/link/details/15-1231.00"
+        },
+        {
+          "label": "Repairer wages",
+          "href": "https://www.onetonline.org/link/localwages/49-2011.00"
+        },
+        {
+          "label": "Network support wages",
+          "href": "https://www.onetonline.org/link/localwages/15-1231.00"
+        },
+        {
+          "label": "BLS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "Canon C1030 e-manual",
+          "href": "https://downloads.canon.com/cpr/pdf/Manuals/eManuals/CiR_C1030Srs_eManual/ColorimageRUNNERC1030_Manual_us/contents/nw_005e/func.html"
+        },
+        {
+          "label": "CISA Cyber Essentials Toolkit 3",
+          "href": "https://www.cisa.gov/sites/default/files/publications/Cyber%20Essentials%20Toolkit%203%2020200806_508_1.pdf"
+        },
+        {
+          "label": "California alarm-company licensing",
+          "href": "https://www.bsis.ca.gov/forms_pubs/alarm_fact.shtml"
+        },
+        {
+          "label": "Texas private security",
+          "href": "https://www.dps.texas.gov/section/private-security"
+        },
+        {
+          "label": "BLS education and training assignments",
+          "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+        },
+        {
+          "label": "BLS computer support preparation",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/computer-support-specialists.htm"
+        },
+        {
+          "label": "Cisco CCNA official exam topics",
+          "href": "https://www.cisco.com/web/go/ccna/"
+        }
+      ]
+    },
+    {
+      "id": "network-software",
+      "title": "Network software example",
+      "links": [
+        {
+          "label": "Cisco Business Dashboard AI Assistant guide",
+          "href": "https://www.cisco.com/c/en/us/td/docs/cloud-systems-management/network-automation-and-management/cisco-business-dashboard/admin-guide/b_Cisco_Business_Dashboard_Admin/m_ai-assistant.pdf"
+        }
+      ]
+    }
+  ]
+}

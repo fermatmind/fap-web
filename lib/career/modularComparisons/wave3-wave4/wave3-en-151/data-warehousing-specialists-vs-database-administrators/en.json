@@ -1,0 +1,579 @@
+{
+  "pairId": "data-warehousing-specialists-vs-database-administrators",
+  "locale": "en",
+  "title": "Data Warehousing Specialists vs. Database Administrators: Trust the Report or Trust the Database Service?",
+  "description": "Compare warehouse data quality with database service reliability, including the OEWS parent-group wage limits and a Power BI sample workbook exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At a U.S. retailer’s morning meeting, the dashboard opens on time but yesterday’s sales are missing. The warehousing specialist traces what made it into the report. The database administrator checks whether the service meets its agreed operating conditions. The warehouse output is trusted analytical data with a declared grain, freshness expectation and source reconciliation. The DBA supports the health and continuity of the database service. A warehouse can be reachable and still contain stale or duplicated rows. A well-reconciled load can still live on a service that misses its reliability target. Choose the role whose kind of failure you want to investigate.",
+    "roleA": {
+      "badgeTitle": "Data Warehousing Specialists",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Data Warehouse Specialist, Data Warehouse Analyst",
+      "keywords": "ETL, fact table grain, load reconciliation"
+    },
+    "roleB": {
+      "badgeTitle": "Database Administrators",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Database Administrator, DBA",
+      "keywords": "Database service, monitoring, recovery evidence"
+    },
+    "interviewBoundaryTitle": "Ask who owns the next handoff",
+    "interviewBoundaryQuestions": [
+      "Who defines and accepts a report-ready load when events arrive after the cutoff?",
+      "Which service checks does a DBA own, and who approves closure when evidence disagrees?"
+    ],
+    "riasecBoundaryNote": "Holland badges show the three highest interests in FermatMind’s current six-dimension vector. Interests describe activities you may prefer. Readiness depends separately on skill, work samples and any employer qualifications."
+  },
+  "topology": {
+    "title": "The dashboard has two upstream promises",
+    "summary": "Reporting requires a data promise and a service promise. Follow a source delivery from arrival through both evidence checks.",
+    "ariaLabel": "Data Warehousing Specialists and Database Administrators three-step workflows and handoffs",
+    "leftZoneTitle": "Data Warehousing Specialists",
+    "leftSteps": [
+      {
+        "title": "Define the row",
+        "detail": "Identify the source cutoff and declare the grain of the fact table, such as one row per participating sales line."
+      },
+      {
+        "title": "Transform and reconcile",
+        "detail": "In the extract, transform and load (ETL) process, match dimensions and reconcile counts, totals and late arrivals against the agreed source."
+      },
+      {
+        "title": "Show that data is ready",
+        "detail": "Publish the reconciliation and load watermark for the data owner. Document exclusions before a consumer relies on the report."
+      }
+    ],
+    "upperBridge": {
+      "title": "Ready for analysis",
+      "line1": "Send the approved snapshot and its cutoff.",
+      "line2": "The consumer can see whether it is current."
+    },
+    "centerZoneTitle": "One reporting window",
+    "lowerBridge": {
+      "title": "Service condition",
+      "line1": "Send the service check with timestamp.",
+      "line2": "Availability and data completeness each need evidence."
+    },
+    "rightZoneTitle": "Database Administrators",
+    "rightSteps": [
+      {
+        "title": "Read service expectations",
+        "detail": "Identify the service, observation window and measures required for its operating agreement."
+      },
+      {
+        "title": "Review evidence",
+        "detail": "Compare recorded observations with thresholds, noting any gaps in coverage and leaving undocumented assumptions open."
+      },
+      {
+        "title": "Report status for approval",
+        "detail": "Describe what met the criterion and what did not. The designated owner decides whether to close or escalate."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Two roles that share systems and answer different questions",
+    "summary": "A warehouse job may sit in analytics engineering, BI or data platforms. A DBA may own engines in several products. The responsibilities in the posting decide what evidence each hire must produce.",
+    "roleAColumn": "Data Warehousing Specialists",
+    "roleBColumn": "Database Administrators",
+    "expandButtonLabel": "Show 3 more: Approval, Red flags, Next capability",
+    "collapseButtonLabel": "Hide additional details",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "A documented data load or reporting model that analysts can use. Include a defined grain, dimension mapping and reconciliation that explains why the warehouse output agrees or differs from the source.",
+        "roleB": "An operating database service and an accurate record of its health. Show what was observed within the service owner’s expected window and whether the evidence supports closure.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "First-line tools and materials",
+        "roleA": "SQL, source extracts, ETL job records, fact tables, dimension tables and failed-row samples. A load watermark says through which source or event time a snapshot has progressed. Report consumers use it alongside a reconciliation.",
+        "roleB": "Database engine documentation such as PostgreSQL, monitoring dashboards, request and incident tickets, run histories and service evidence. A timestamped status note should identify the environment, time window and which observations were available.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Work setting and its cost",
+        "roleA": "A reporting cutoff creates dependencies on teams that deliver source data. Month-end or a metric release can produce urgent questions about disputed totals and definition changes. A seemingly simple request for a number can require negotiation over returns or late events.",
+        "roleB": "Operating roles may include scheduled maintenance windows or on-call coverage. The friction is interrupted concentration, follow-up when evidence is incomplete and accountability for services colleagues rely on. Ask how coverage is staffed and what counts as a page.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Employers and calendars",
+        "roleA": "Retail and finance teams can use warehouses for repeated reporting, while public programs can use them for consistent analysis across sources. Daily loads, reporting cycles and one-time integrations create distinct calendars. Define how stale the data may be before an alert or note is required.",
+        "roleB": "A database team can support line-of-business systems, a vendor platform or public services. Separate the employer’s routine service checks from project tasks that end at a handoff. California’s IT guide describes systems engineering across system elements, including databases.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Hiring and transition",
+        "roleA": "A work sample can show an exact metric, a reconciled source and test cases for delayed or repeated events. A degree can provide foundations. An analyst, QA or junior data platform assignment can provide paid evidence with supervised review.",
+        "roleB": "BLS describes bachelor’s-level education as typical for its administrator and architect group. A paid systems support position can demonstrate disciplined service evidence and escalation. New York’s civil service database series illustrates different levels that combine design and maintenance.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Approval",
+        "roleA": "The specialist can flag an upstream error or propose a metric definition. The business or metric owner decides what belongs in the published definition. The designated release owner verifies the artifact under the organization’s process.",
+        "roleB": "The DBA gathers health and continuity evidence within assigned duties. A service owner agrees the status and risk treatment. Role-title overlap with warehouse work does not confer release authority.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Red flags",
+        "roleA": "A green ETL status can coexist with a partial data load. Ask where the job records rejected rows, when it treats changes in source structure as breaking, and who sees the totals.",
+        "roleB": "A green service flag can hide a missing observation window. Ask whether an expected observation is itself a requirement, and what proof distinguishes having a continuity plan from meeting its acceptance criteria.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "Next capability",
+        "roleA": "Build evidence across more than one source and practice explaining reconciliation in business terms. Exact SQL syntax matters less to a report owner than knowing which rows belong in the result.",
+        "roleB": "Deepen either engine knowledge or service coordination, depending on the offer. A work sample can show that someone else can read your timestamped status note and reach the same decision.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The chart opens but yesterday’s number is suspect",
+    "summary": "A team depends on a sales report and the database that serves it. Reporting identifies a copied row at the same time as an incomplete service evidence window.",
+    "triggerLabel": "What changes: ",
+    "triggerBody": "The warehouse draft repeats one source row. In the same period, two of ten scheduled service observations are missing. The observations available show success.",
+    "triggerCaveat": "This is a paper review shared by a data owner and a service owner. It calls for documentary judgments within stated responsibilities.",
+    "rows": [
+      {
+        "stage": "Separate the reporting error",
+        "roleLabel": "Data Warehousing Specialists",
+        "tone": "roleA",
+        "verifiedFacts": "The duplicated line increases the sales total. The expected grain is one row per source line in the exercise.",
+        "openGaps": "The consumer needs a reconciliation of both row count and total, with the cutoff and metric version identified.",
+        "actionAndApproval": "Prepare the variance note for the metric owner. That person accepts whether the figures are usable."
+      },
+      {
+        "stage": "Separate the service question",
+        "roleLabel": "Database Administrators",
+        "tone": "roleB",
+        "verifiedFacts": "Eight service observations were recorded successfully. Two required entries are missing.",
+        "openGaps": "A successful subset gives insufficient evidence about the full window. No service failure has been proved by the missing entries alone.",
+        "actionAndApproval": "Describe the evidence gap to the service owner. The owner determines how to classify the window under the stated policy."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close two questions with two facts",
+    "recoveryAcceptanceCriteria": "The data owner accepts a reconciled source-to-report total at the declared grain. The service owner separately accepts an evidence record that covers the required observations or records a disposition for each gap.",
+    "defenseLayerNote": "Source reconciliation protects data meaning. Service acceptance verifies agreed operating conditions. One approval cannot supply missing evidence for the other."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry and responsibility",
+    "summary": "The warehouse occupation has a fixed O*NET identity. The U.S. national wage estimates available for that identity come from the Database Architects parent occupation.",
+    "salaryHeading": "What the wage data and offer actually measure",
+    "salaryBody": "The wage data show overlapping employee distributions, with the DBA 75th percentile of $135,460 close to the database-architect parent median of $139,500. May 2025 U.S. BLS OEWS gives no separate five-percentile row for Data Warehousing Specialists O*NET 15-1243.01. Its published wage proxy, SOC 15-1243 Database Architects, reports annual 10th, 25th, 50th, 75th and 90th percentiles of $86,240, $109,370, $139,500, $169,290 and $204,000. Exact SOC 15-1242 Database Administrators reports $60,230, $79,610, $104,620, $135,460 and $163,320. Same-period national annual rows can be subtracted as statistical categories. A $34,880 median difference between the rows does not estimate a warehouse specialist premium. OEWS covers wage and salary workers and excludes the self-employed, overtime premiums and employer benefits.\n\nEmployee warehouse offers may combine base salary, eligible bonus and benefits. Short engagements can specify a delivery window and acceptance milestone. An administrator’s offer can likewise use base salary but may specify paid rotation coverage or after-hours conditions separately. A salary that includes an operating obligation and a contractor rate quoted for delivery must be translated to the same work period before drawing any pay conclusion.\n\nCompare offers in one labor market and job level. List guaranteed base, expected time, insurance and leave, and record variable compensation separately from the baseline. Record each education route’s net tuition and attendance cost after grants, and track fees, borrowing and any confirmed paid work. California’s Department of Technology guide identifies a part-time student employment route subject to eligibility. Over five years, compare confirmed paid months and remaining debt with the likely eligibility benefit of formal study, and distinguish an actual offer from a role you hope to qualify for.",
+    "certs": [
+      {
+        "name": "Degree or employer skills screen",
+        "officialScope": "BLS identifies typical degree-level preparation for administrators and architects. Warehouse-specific preparation can also be assessed from documented analytical work.",
+        "workplaceBoundary": "The qualification screen governs entry into an employer’s hiring process. System-level approval comes from organizational assignment.",
+        "verificationTips": "Read degree, experience and work-sample criteria separately, and check the actual title’s qualification language.",
+        "officialLinks": [
+          {
+            "label": "BLS database occupations handbook",
+            "href": "https://www.bls.gov/ooh/computer-and-information-technology/database-administrators.htm"
+          }
+        ]
+      },
+      {
+        "name": "California civil service IT path",
+        "officialScope": "California CDT describes an IT series with domains and classifications, and a separate student work route.",
+        "workplaceBoundary": "Class eligibility and assignment scope depend on the recruitment and duty statement. A general IT class does not establish a specific production role.",
+        "verificationTips": "Review the actual classification and posting before inferring whether the job centers on reporting or service support.",
+        "officialLinks": [
+          {
+            "label": "California Department of Technology hiring guide",
+            "href": "https://www.cdt.ca.gov/wp-content/uploads/2023/02/CDT-Career-Opportunities-Guide.pdf"
+          }
+        ]
+      },
+      {
+        "name": "New York civil service database series",
+        "officialScope": "New York lists Information Technology Specialist 3 and 4 database class duties and supervisory distinctions.",
+        "workplaceBoundary": "It is a state employer’s classification example combining development and service tasks under assigned supervision.",
+        "verificationTips": "Check the advertised grade and its duty statement. Treat the role’s review and decision powers as separate hiring details.",
+        "officialLinks": [
+          {
+            "label": "New York Civil Service classification",
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=0815420F"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "What to confirm before committing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Role grade",
+        "question": "What does this employer require at the next level, and what review evidence would document readiness?"
+      },
+      {
+        "label": "Cutoff and rotation",
+        "question": "Which seasonal cutoffs or service windows carry paid coverage terms?"
+      },
+      {
+        "label": "Cash and training",
+        "question": "Which paid duties and coursework support appear in the written offer?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Make a portfolio from a public workbook and a paper service file",
+    "summary": "Use the public Microsoft Financial Sample, star schema guide and PostgreSQL documentation. Work from paper or downloaded copies, with no connection to a live database.",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "Data Warehousing Specialists",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use Sheet1 of the Microsoft workbook to define a grain for a selected ten-row extract and document the sample cutoff. Write which columns act as descriptive dimensions and identify the expected number of source rows."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a paper dimensional model with one fact table and two dimension tables from the sample. Give a test that detects when one fact matches two dimension entries."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a one-page ETL reconciliation report with raw, accepted and held row counts. Use a paper duplicate and a paper late arrival, and show why each decision changes a published total or date."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a data delivery note with version, grain, freshness limit and acceptance owner. Have a reader trace one sales figure to the selected source cells."
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "Database Administrators",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read PostgreSQL’s public Backup and Restore chapter overview to identify the kinds of evidence a service policy would need. Draft a terminology sheet that distinguishes existence of a backup artifact from owner acceptance, without executing any steps."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Design a monitoring evidence sheet with a hypothetical observation window, timestamp and outcome fields. Fill in one missed observation and check whether a reader can spot the gap."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the New York class standard to write a role map for review and escalation. Separate the person collecting service evidence from the person responsible for accepting it."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble a paper handoff that reconciles a status summary to observation records. Include two conditions that remain open, one timestamp for every observation and a named owner for each unresolved decision."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check your skills and work conditions",
+    "summary": "Pick a task skill and a work condition separately. Sharing a tool does not make the recurring constraints the same.",
+    "skillsHeading": "Skills to demonstrate",
+    "skillsOptions": [
+      {
+        "id": "option-1",
+        "label": "Declare row grain",
+        "summary": "Explain to a report user why a row, an order and a customer are different possible units.",
+        "interviewQuestions": [
+          "Where is the accepted grain and metric definition stored?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "label": "Trace a mismatch",
+        "summary": "Follow a total from output back to one source line and recorded review.",
+        "interviewQuestions": [
+          "Can an analyst reproduce a reconciliation without the original author present?"
+        ]
+      },
+      {
+        "id": "option-3",
+        "label": "Interpret service evidence",
+        "summary": "Find missing periods and explain what cannot be inferred from the recorded subset.",
+        "interviewQuestions": [
+          "What observation makes an owner close or escalate a service issue?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to test separately",
+    "conditionsOptions": [
+      {
+        "id": "option-1",
+        "label": "Source dependency",
+        "summary": "Compare a finance cutoff and the timing of the underlying delivery.",
+        "interviewQuestions": [
+          "Who makes a call when sources are late?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "label": "Coverage and interruptions",
+        "summary": "Check how the team schedules rotating or after-hours work.",
+        "interviewQuestions": [
+          "How many people share service coverage and what work is separately compensated?"
+        ]
+      },
+      {
+        "id": "option-3",
+        "label": "Coordination with users",
+        "summary": "Expect to explain caveats to someone who only sees a dashboard or status message.",
+        "interviewQuestions": [
+          "Who contacts consumers while evidence is incomplete?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who defines and accepts a report-ready load when events arrive after the cutoff?",
+      "Which service checks does a DBA own, and who approves closure when evidence disagrees?"
+    ],
+    "crossTrackNote": "SQL familiarity can carry between the roles. Demonstrate separately that you can reconcile business data and explain the boundaries of a service observation.",
+    "offlinePrintHint": "Copy one condition and one work sample to your notes. Record separately which task you enjoyed and what evidence you produced."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Can the worksheet and service report both pass?",
+    "summary": "Choose one track for five minutes. Use the same two workbook rows, plus the paper snapshot and observation notes below.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Microsoft Financial Sample workbook",
+        "href": "https://download.microsoft.com/download/1/4/E/14EDED28-6C58-4055-A65C-23B4DA81C4DE/Financial%20Sample.xlsx",
+        "note": "Open Sheet1. Find the Sales values at J2 and J3 and check the Country and Month Name fields in the same rows. The service observations are made for this exercise."
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Sheet1 has Canada January 2014 sales of 32,370 at J2 and Germany January 2014 sales of 26,420 at J3. This exercise selects these two rows only, with one fact per source line. Draft W1 repeats row 3 and therefore has three records. A separate service note for the same review window shows eight successful observations, two missing and zero recorded failures. Policy for the exercise requires ten observations. The metric owner accepts the data and the service owner approves the status."
+      }
+    ],
+    "taskA": {
+      "title": "A · Reconciliation",
+      "instruction": "Add the two source sales values. Record the service evidence coverage beside your arithmetic. Calculate the W1 total and difference, identify the duplicated line and give the metric owner a recommendation."
+    },
+    "taskB": {
+      "title": "B · Service status note",
+      "instruction": "Add the two original sales values to identify the data window. Compute service evidence coverage and say whether the evidence establishes health for the full window. State who can accept the status."
+    },
+    "rubricTitle": "Four checks for each track",
+    "rubricHeading": "Check your entry against the shared case",
+    "rubricPassRule": "Choose either track. Meet both shared checks plus the two checks for your chosen track.",
+    "rubricItems": [
+      "Common: Identify J2 and J3 and obtain 58,790 in source sales from two records.",
+      "Common: Use 8 out of 10 scheduled observations for 80% evidence coverage.",
+      "Track A: Compute W1 as 85,210 and attribute the 26,420 excess to the repeated J3.",
+      "Track A: Send the discrepancy to the metric owner and recommend withholding W1 data acceptance.",
+      "Track B: Record zero observed failures and two unknown observations, with incomplete evidence for the full window.",
+      "Track B: Leave the status decision to the service owner and keep sales reconciliation separate."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Sheet1 cells J2 and J3 give 32,370 plus 26,420, or 58,790 from two source lines. W1 adds J3 again for a total of 85,210, an excess of 26,420. The service note covers 8 of 10 observations, or 80%. I would write the exact source locations and duplicate in the reconciliation sent to the metric owner. I recommend withholding data acceptance until that discrepancy is resolved.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The two Sheet1 cells J2 and J3 total 58,790 for two records. The service note includes 8 of 10 observations, so the coverage is 80%. It records zero failures among observed checks and leaves two checks unknown. The evidence does not establish the service condition for the full window. I would report the gap and leave the decision to the service owner, with the sales reconciliation handled separately."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use a work sample to identify which distinction felt more interesting: why the report is wrong, or what the evidence establishes about the service.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Career interests",
+        "meta": "Explore",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Use the interest test when several types of activity sound appealing and you want language for sorting them.",
+        "purposeHint": "Start here if your shortlist is still open.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "Reflect",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Explore the work activities and conditions you prefer. Bring one concrete question about your results to a conversation with someone in the role.",
+        "purposeHint": "Use this when one job already interests you.",
+        "ctaLabel": "Explore work conditions",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare careers",
+        "meta": "Compare",
+        "tone": "roleA",
+        "title": "Career comparison tool",
+        "description": "Put a different pair side by side if a neighboring role better matches the work you want to try.",
+        "purposeHint": "Use this when the job title on your shortlist changes.",
+        "ctaLabel": "Compare another pair",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your next step",
+        "meta": "Plan",
+        "tone": "roleB",
+        "title": "Career interest worksheet",
+        "description": "Keep your evidence from the exercise together with one question to check against a posting or in an interview.",
+        "purposeHint": "Use this after you have tried a task or read a posting.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Data Warehousing Specialists",
+        "href": "/en/career/jobs/data-warehousing-specialists"
+      },
+      {
+        "label": "Database Administrators",
+        "href": "/en/career/jobs/database-administrators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay-structure",
+      "question": "Which components of a warehouse or DBA offer can be conditional?",
+      "answer": "Bonus and stock terms depend on the employer. On a warehouse project, a contract can also tie money to deliverable acceptance. On a service team, coverage pay can depend on actual assignment to a schedule. Put any variable item behind its own condition, and make sure the comparison uses the same baseline period."
+    },
+    {
+      "id": "pay-level",
+      "question": "What kinds of responsibilities are worth comparing at a higher level?",
+      "answer": "A warehouse role may take ownership of definitions or reconcile several systems. An administrator may lead evidence review or own a service area. Ask which responsibilities the employer includes in the level and compensation criteria. Larger tables and more services matter only if the offer assigns specific accountability."
+    },
+    {
+      "id": "pay-low-value",
+      "question": "How do I spot a warehouse or DBA role with limited growth?",
+      "answer": "Look for a real work product and an opportunity for review. A warehouse job devoted to rerunning jobs with no access to reconciliation feedback can teach little about data modeling. A service job that only forwards alerts may give little evidence of judgment. Seek a specific example of work the new hire prepares and someone else evaluates."
+    },
+    {
+      "id": "pay-compare",
+      "question": "How should I compare an analytics contract with a staff database offer?",
+      "answer": "Start with paid months and cash already committed, then compare total expected time and benefits. Account for unpaid gaps between contracts and explicitly required on-call windows. Leave the national proxy separate as context. It cannot decide what a warehouse specialist in the same city should be offered."
+    },
+    {
+      "id": "automation",
+      "question": "Where can AI assist a warehouse and DBA team in 2026?",
+      "answer": "Microsoft documents that Power BI Copilot can draft a report page from a selected semantic model. That can accelerate a rough view in an approved environment. The metric owner still checks grain and reconciliation, and the DBA still needs independent service evidence. A well-formatted page provides no proof of data completeness or service acceptance."
+    },
+    {
+      "id": "transition",
+      "question": "Can I move from DBA work into warehousing?",
+      "answer": "Yes, if you develop a record of working with source definitions and data quality. Learn to state fact-table grain, define time cutoffs and document rejected rows. Show a reconciliation someone can reproduce. Reciprocal moves need evidence of service thinking, such as explaining what an incomplete observation window does and does not establish."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupation and public employer descriptions",
+      "links": [
+        {
+          "label": "O*NET Data Warehousing Specialists",
+          "href": "https://www.onetonline.org/link/summary/15-1243.01#Tasks",
+          "note": "Warehouse duties and scope."
+        },
+        {
+          "label": "O*NET Database Administrators",
+          "href": "https://www.onetonline.org/link/summary/15-1242.00#Tasks",
+          "note": "Administration duties and scope."
+        },
+        {
+          "label": "BLS handbook",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/database-administrators.htm",
+          "note": "Occupation duties and typical education."
+        },
+        {
+          "label": "California CDT role guide",
+          "href": "https://www.cdt.ca.gov/wp-content/uploads/2023/02/CDT-Career-Opportunities-Guide.pdf",
+          "note": "Printed pages 4–7, domains, class descriptions and student route."
+        },
+        {
+          "label": "New York Civil Service",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=0815420F",
+          "note": "Database specialist Grade 23 and Grade 25 class descriptions."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "Wages and education",
+      "links": [
+        {
+          "label": "O*NET warehousing wage display",
+          "href": "https://www.onetonline.org/link/localwages/15-1243.01",
+          "note": "2025 national wages explicitly attributed to Database Architects."
+        },
+        {
+          "label": "Exact parent group national wages",
+          "href": "https://www.onetonline.org/link/localwages/15-1243.00",
+          "note": "May 2025 annual five percentiles."
+        },
+        {
+          "label": "Database Administrators national wages",
+          "href": "https://www.onetonline.org/link/localwages/15-1242.00",
+          "note": "May 2025 annual five percentiles."
+        },
+        {
+          "label": "OEWS methods",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Definition and exclusions."
+        },
+        {
+          "label": "Federal Student Aid",
+          "href": "https://studentaid.gov/articles/financial-aid-dictionary/",
+          "note": "Net price after grants and scholarships."
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "Public work artifacts",
+      "links": [
+        {
+          "label": "Microsoft star schema",
+          "href": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
+          "note": "Fact tables, dimension tables and grain."
+        },
+        {
+          "label": "Microsoft workbook landing page",
+          "href": "https://learn.microsoft.com/en-us/power-bi/create-reports/sample-financial-download",
+          "note": "Financial Sample direct download, Sheet1 J2 and J3."
+        },
+        {
+          "label": "PostgreSQL 19 Backup and Restore overview",
+          "href": "https://www.postgresql.org/docs/19/backup.html",
+          "note": "Concept types only in the portfolio."
+        },
+        {
+          "label": "Microsoft Power BI Copilot",
+          "href": "https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-create-reports",
+          "note": "Documented report creation feature and limits."
+        }
+      ]
+    }
+  ]
+}

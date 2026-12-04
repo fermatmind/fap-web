@@ -1,0 +1,611 @@
+{
+  "pairId": "sociologists-vs-statisticians",
+  "locale": "en",
+  "title": "Sociologists vs. Statisticians: Would you explain a place-based pattern or choose a fair comparison?",
+  "description": "Compare sociologist and statistician duties, U.S. wages, degree requirements, and a five-minute decision about two sites with different schedules.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A Monday report shows that Site B has more completed visits per scheduled visit than Site A overall. Yet Site A has the higher completion rate in both morning and evening sessions. The sociologist writes an interpretation memo about access, schedules and the organization of participation, with clear limits on causal claims. The statistician writes a methods note that defines what is being compared, how session mix affects it and what uncertainty can be assessed. Both need the same table. Their primary decisions concern different things. One explains which social processes merit investigation. The other decides which number can answer the stated question.",
+    "roleA": {
+      "badgeTitle": "Sociologists",
+      "riasecLabel": "Holland ISA",
+      "aliases": [
+        "Social Scientist",
+        "Medical Sociologist"
+      ],
+      "keywords": [
+        "institutional context",
+        "sociological methods",
+        "interpretation memo"
+      ]
+    },
+    "roleB": {
+      "badgeTitle": "Statisticians",
+      "riasecLabel": "Holland ICR",
+      "aliases": [
+        "Statistical Analyst",
+        "Mathematical Statistician"
+      ],
+      "keywords": [
+        "standardization",
+        "estimand",
+        "uncertainty"
+      ]
+    },
+    "interviewBoundaryTitle": "Ask who owns the work",
+    "interviewBoundaryQuestions": [
+      "Which deliverable will I make independently after the first review cycle?",
+      "Who can approve a new site definition, comparison target or final description?",
+      "When a headline and the analytic evidence conflict, how does the team decide what to publish?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests in work activities. Use them to choose activities to explore. Qualifications and work performance depend on other evidence."
+  },
+  "topology": {
+    "title": "Two routes from the same site table",
+    "summary": "Distinguish what the schedule itself says from what it would take to explain a difference. Every move to a wider claim needs a named decision owner.",
+    "ariaLabel": "Two routes from the same site table",
+    "leftZoneTitle": "Sociologists",
+    "leftSteps": [
+      {
+        "title": "Define the behavior",
+        "detail": "Decide whether the project is about visits, individuals, participation or institutional access. Write one example showing how the definitions would count the same event differently."
+      },
+      {
+        "title": "Read the institutions",
+        "detail": "Compare the sites’ hours, policies and implementation history with the pattern. Document credible alternatives and what evidence could separate them."
+      },
+      {
+        "title": "Write the interpretation",
+        "detail": "Submit a memo connecting concepts to evidence and explaining what the table cannot establish. Set aside questions the team cannot yet answer."
+      }
+    ],
+    "centerZoneTitle": "One table, two different claims",
+    "upperBridge": {
+      "title": "What context contributes",
+      "line1": "Schedule and access information can show which comparisons matter to the project.",
+      "line2": "A sociologist should show how the context is evidenced before treating it as an explanation."
+    },
+    "lowerBridge": {
+      "title": "What the method contributes",
+      "line1": "A named reference mix allows readers to distinguish observed totals from a common-weight comparison.",
+      "line2": "The statistician records the target and checks how a different choice would alter the result."
+    },
+    "rightZoneTitle": "Statisticians",
+    "rightSteps": [
+      {
+        "title": "Name the target",
+        "detail": "Specify whether the question is about actual completed visits under observed scheduling or comparable rates under a defined schedule mix."
+      },
+      {
+        "title": "Compute the alternatives",
+        "detail": "Check row totals and within-session rates. If the team wants a common-mix contrast, record its weights and apply them equally."
+      },
+      {
+        "title": "Qualify the estimate",
+        "detail": "Show the resulting percentages, any uncertainty that can be justified, and how the display preserves the distinction between a descriptive calculation and a wider inference."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "The practical difference appears in design ownership, review costs, and what someone else can verify in your work.",
+    "roleAColumn": "Sociologists",
+    "roleBColumn": "Statisticians",
+    "expandButtonLabel": "Show Employer and schedule and What impresses a reviewer",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Main deliverable",
+        "roleA": "A sociological study plan or interpretation memo naming the concept, linking it to institutional evidence, and setting boundaries for an explanation.",
+        "roleB": "A statistical design or analysis memo naming a target, describing the estimand and calculation, and explaining what precision or uncertainty belongs with the number.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Authority on a project",
+        "roleA": "Propose definitions and rival explanations. Bring changes to the research lead and obtain whatever clearance the project requires before widening a claim.",
+        "roleB": "Recommend weighting, inclusion and model assumptions. Record the approval decision and make the numerical work reproducible for a second reader.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Ordinary tools",
+        "roleA": "A literature database, annotated versions and a qualitative coding system can connect policy and practice to research questions. The sources should remain traceable in the memo.",
+        "roleB": "Use R, Python, a spreadsheet or an approved statistical tool. The table and versioned analysis must reconcile before you defend a more complicated estimate.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Recurring friction",
+        "roleA": "A sociologist may combine office analysis with interviews or observations at a study location. Stakeholders may disagree on how the institution works or who counts as participating. Some project time goes to meeting, checking and revising an explanation that first looked simple.",
+        "roleB": "A statistician may work in an office alongside subject experts. Analysis can be precise for the wrong target. A reviewer may send you back to specify the population or defend how you handled a design feature, even when the code runs.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Training and entry",
+        "roleA": "BLS lists a master’s degree as typical for sociologists. If changing from program operations, bring a short institutional interpretation with a rival claim and cite evidence that would distinguish the two.",
+        "roleB": "BLS describes a master’s degree as typical for statisticians and notes some jobs accept a bachelor’s. If changing from reporting, bring a worked comparison under two estimands with reproducible weights and an uncertainty boundary.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Employer and schedule",
+        "roleA": "BLS lists scientific R&D and educational services among sociologists’ employers. Research centers, educational settings and government teams can organize jobs differently. Ask whether a role owns a question or primarily prepares reports under a contract schedule.",
+        "roleB": "At a federal agency or a research and development employer, assignments may center on design, review or recurring estimates. Ask how many deadlines overlap, how often you present your reasoning and how much time is available for validation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "What impresses a reviewer",
+        "roleA": "Show the route from document to concept to claim. Explain a conclusion you narrowed after a reviewer asked for stronger evidence.",
+        "roleB": "Show the route from target to formula to output. Give a simple check and identify a result that needs either additional evidence or an explicit caveat.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A clear headline hides a reversed comparison",
+    "summary": "The initial site memo says B performs better. The schedule mix differs, so a summer committee asks the project team to back up its headline.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "On Monday at 2 p.m., Tessa Lin, methods reviewer, receives the synthetic table and denominator definition. Each unit is one scheduled visit with a completed or incomplete status. Tessa checks the calculation Wednesday at 11 a.m. Daniel Soto, research director, decides about wording Wednesday at 3 p.m.",
+    "triggerCaveat": "The table describes visits, and the same person could appear in more than one visit. It contains no record of why a visit was completed or how hours were assigned.",
+    "rows": [
+      {
+        "stage": "Start with context",
+        "roleLabel": "Sociologist",
+        "tone": "roleA",
+        "verifiedFacts": "The sites schedule very different mixes of morning and evening visits. That makes an institutional scheduling explanation worth checking.",
+        "openGaps": "The table cannot establish whether opening times, transportation, repeat attendance or another process produced the difference.",
+        "actionAndApproval": "Frame the pattern as an access question. Send Daniel one context hypothesis, a reason for it and a specific missing source before Wednesday at 3 p.m."
+      },
+      {
+        "stage": "Choose and verify a comparison",
+        "roleLabel": "Statistician",
+        "tone": "roleB",
+        "verifiedFacts": "Rates can be shown as recorded and as calculated under a stipulated fifty-fifty mix. Each calculation answers a named question.",
+        "openGaps": "There is no study design or information about repeated visits that supports an uncertainty interval for a larger population.",
+        "actionAndApproval": "Give Tessa a reproducible set of numbers by Wednesday at 11 a.m. Give Daniel both contrasts and their scope by 3 p.m."
+      },
+      {
+        "stage": "Approve bounded wording",
+        "roleLabel": "Research director",
+        "tone": "roleA",
+        "verifiedFacts": "The table, the assumption about reference mix and the context memo can be reviewed together without merging their claims.",
+        "openGaps": "There is no evidence that reallocating actual visits would reproduce the common-mix numbers.",
+        "actionAndApproval": "Daniel can approve a comparison that names visits and separates observed from standardized results. He holds causal or individual claims outside the available evidence."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the comparison can be circulated",
+    "recoveryAcceptanceCriteria": "A second reader verifies all four cells, both crude percentages and both common-mix percentages. The text distinguishes visits from people and states why causal language needs more evidence.",
+    "defenseLayerNote": "Use the recorded question, analysis version and release decision to settle what the numbers can support. New site practice or a different target calls for another review."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "These May 2025 medians are close enough that comparing offers at similar levels matters. The upper and lower ranges differ across the two occupations.",
+    "salaryHeading": "What the U.S. wage figures measure",
+    "salaryBody": "The sociologist median of $106,030 is above the statistician median of $105,650 and below the statistician 75th percentile of $141,490. May 2025 U.S. BLS OEWS annual p10, p25, p50, p75 and p90 were $65,160, $82,300, $106,030, $137,420, and $172,550 for Sociologists (19-3041), and $64,000, $82,220, $105,650, $141,490, and $174,050 for Statisticians (15-2041). Both are exact published occupations with same-period U.S. annual straight-time gross wages for covered employees. Overtime premiums and employer benefits are excluded. The two U.S. medians differ by $380.\n\nCompare pay bands, scheduled months and guaranteed work first. A sociologist’s offer may include a research appointment with separate summer funding or a project end date. A statistician’s offer may include multiple lines of pay and a defined promotion ladder. Ask which cash is guaranteed, which work is credited, whether extra review time changes pay and which benefits continue between assignments. A local government band, an academic appointment and a commercial salary can have very different promotion and renewal terms.\n\nPut one calendar under both five-year scenarios. Write confirmed earnings, tuition and fees, tax withholding and stipends on separate lines. If you would leave a job or cut hours to study, price that reduction and possible gaps in benefits. Add a scenario where the new role starts one cycle later. Compare the next level of responsibility at the same kind of employer and location. Ask whether funded training or a supervised methods assignment would let you build a work sample before you commit to a degree.",
+    "certs": [
+      {
+        "name": "Graduate entry and proof of work",
+        "officialScope": "BLS lists a master’s degree as typical for both roles. Some statistician positions accept a bachelor’s and particular sociology roles specify a PhD or other subject training.",
+        "workplaceBoundary": "The job’s requirements may depend on its discipline, institution and duties. Release, data and review permissions follow the actual project.",
+        "verificationTips": "Find two examples at the same career stage. Ask what research or methods training may count and what your first reviewed artifact would be.",
+        "officialLinks": [
+          {
+            "label": "BLS sociologist work and entry",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/sociologists.htm"
+          },
+          {
+            "label": "BLS statistician work and entry",
+            "href": "https://www.bls.gov/ooh/math/mathematicians-and-statisticians.htm"
+          },
+          {
+            "label": "BLS typical education table",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+          }
+        ]
+      },
+      {
+        "name": "California and New York research workplaces",
+        "officialScope": "California’s UCLA CHIS publishes separate survey methods and sample design information. New York City’s CHS public-use documentation links to analyst guidance and notes limitations for comparisons across years.",
+        "workplaceBoundary": "The documents model two decisions relevant to the work: identifying how context enters the design and checking how design enters the estimate. These are program-specific obligations.",
+        "verificationTips": "Find one California design report and one New York City analytic consideration. Record the year or documented issue and ask what inference it changes.",
+        "officialLinks": [
+          {
+            "label": "California CHIS design and methods",
+            "href": "https://healthpolicy.ucla.edu/our-work/california-health-interview-survey-chis/chis-design-and-methods"
+          },
+          {
+            "label": "New York City CHS analytic considerations",
+            "href": "https://www.nyc.gov/site/doh/data/data-sets/community-health-survey-analytic.page"
+          },
+          {
+            "label": "New York City CHS data documentation",
+            "href": "https://www.nyc.gov/site/doh/data/data-sets/community-health-survey-public-use-data.page"
+          }
+        ]
+      },
+      {
+        "name": "Review and accountability",
+        "officialScope": "ASA’s ethics guidance addresses the assumptions and limits of statistical work. Human-subject protections apply in contexts covered by the federal regulations or institutional rules.",
+        "workplaceBoundary": "An employer can split document review, methods review and publication authority among different people. Find out what applies in the role you are considering.",
+        "verificationTips": "Ask who will check study scope, who can change a method and whose documented approval makes a conclusion public.",
+        "officialLinks": [
+          {
+            "label": "ASA Ethical Guidelines",
+            "href": "https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice"
+          },
+          {
+            "label": "HHS regulations for covered research",
+            "href": "https://www.hhs.gov/ohrp/regulations-and-policy/regulations/45-cfr-46/index.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to check before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Research remit",
+        "question": "What is a research question I could help define, and how does the team approve that definition?"
+      },
+      {
+        "label": "Statistical remit",
+        "question": "Which comparison choices would I own independently after onboarding?"
+      },
+      {
+        "label": "Offer detail",
+        "question": "How do appointment length, benefits, study time and advancement actually work in this offer?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolio",
+    "title": "Four weeks of interpretation and comparison work",
+    "summary": "Use the synthetic examples or the named public documentation pages. Each week produces its own artifact and gives a reader something to verify.",
+    "tracks": [
+      {
+        "id": "plan-1",
+        "title": "Interpret documented context",
+        "badge": "Sociologist track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Map three types of observation: 12 scheduled visits, 8 completed visits and 6 unique visitors in a practice log. Define visits and people and list which totals can answer each of three questions: appointments booked, appointments completed and unique visitors observed."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a rival-explanation card. In a synthetic policy file Site A announces its schedule one month ahead. Site B issues schedules weekly. Both offer two morning sessions. Give two plausible accounts of why use might differ and identify a document or observation that distinguishes them."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use California CHIS design and New York City methods or analytic guidance. Trace a stated design choice for each program, record the exact section and write how a report might overinterpret the available population."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Redline a manager’s claim that published hours were the reason attendance rose. The supplied memos show hours were announced Tuesday, counts rose from 10 to 15, and recording software changed that same week. Write a defensible replacement referencing what denominators and evidence are absent."
+          }
+        ]
+      },
+      {
+        "id": "plan-2",
+        "title": "Document a comparative estimate",
+        "badge": "Statistician track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create a denominator chart for 40 scheduled visits, 36 known statuses and 27 known completions. Distinguish the verified-completion rate 27/36 from the all-scheduled count share 27/40 and label remaining unknowns."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a reference-weight table using Site C morning 2/4 and evening 3/4 with morning weight one quarter and evening weight three quarters. Give 68.75% and show two weighted terms adding to that total. State it is a chosen reference mix."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Inspect one technical document list entry for California CHIS and one analytic limitation for New York City CHS, using the linked public pages. Give a two-entry register with a location and why the condition matters to a comparison."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Review a synthetic chart marked ‘people’ with 32 scheduled visits, 24 completed and no person identifier. Correct the label, recalculate 75%, and write the minimum evidence needed before the chart could support a claim about unique people."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Decide which argument you want to defend",
+    "summary": "Use these questions to identify the artifact a job actually lets you make and the review you would receive.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Define a social outcome",
+        "summary": "Show how a count changes when the research question is about people rather than visits.",
+        "interviewQuestions": [
+          "When did you last change the outcome after learning how a site works?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Specify a comparison",
+        "summary": "Name the target and justify why the same weights are appropriate for both sides.",
+        "interviewQuestions": [
+          "Who reviews the statistical target before the calculations start?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Explain limits",
+        "summary": "Work on one sentence connecting an inference to its supporting evidence.",
+        "interviewQuestions": [
+          "What kinds of conclusions routinely get narrowed during review?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Approval",
+        "summary": "Find out how much room the role has to question a stakeholder’s framing.",
+        "interviewQuestions": [
+          "Who decides what a policy memo may actually say?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Revision time",
+        "summary": "Check whether deadlines allow both a recalc and a context check.",
+        "interviewQuestions": [
+          "How far before release is the comparison given to reviewers?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Research support",
+        "summary": "Learn whether you have time and access to build new methods.",
+        "interviewQuestions": [
+          "What did the last new hire learn in their first year?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which deliverable will I make independently after the first review cycle?",
+      "Who can approve a new site definition, comparison target or final description?",
+      "When a headline and the analytic evidence conflict, how does the team decide what to publish?"
+    ],
+    "crossTrackNote": "Explore the roles through different deliverables. A well-written memo about context shows a different readiness from a fully reproducible calculation with clearly stated weights.",
+    "offlinePrintHint": "Print only the role questions that fit your target. Keep one question on scope, one on feedback and one on guaranteed time."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute trial: Explain the context or write the comparison",
+    "summary": "Choose a track and write four to six lines. The two sites and review roles are generated. Use the visit table and the stated reference mix.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Site A lists morning 8 completed of 10 scheduled and evening 36 of 90. Site B lists morning 63 completed of 90 scheduled and evening 3 of 10. Each cell has the same unit, a scheduled visit. Crude percentages add all completed visits and divide by all scheduled visits at that site. The reference mix gives morning and evening equal weight in both sites. There are no unique visitor counts or individual assignment records."
+      },
+      {
+        "text": "Tessa Lin checks arithmetic on Wednesday at 11 a.m. Daniel Soto clears or holds the wording Wednesday at 3 p.m. The record cannot establish the effect of changing hours. Keep the observed and equal-mix results distinct."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "California CHIS design and methods",
+        "href": "https://healthpolicy.ucla.edu/our-work/california-health-interview-survey-chis/chis-design-and-methods"
+      },
+      {
+        "label": "New York City CHS analytic considerations",
+        "href": "https://www.nyc.gov/site/doh/data/data-sets/community-health-survey-analytic.page"
+      }
+    ],
+    "taskA": {
+      "title": "Write an institutional interpretation",
+      "instruction": "Report each observed and common-mix percentage. Describe one plausible institutional explanation and request evidence that would help test it. State both owners and deadlines. Restrict your interpretation to visits."
+    },
+    "taskB": {
+      "title": "Write a methods note",
+      "instruction": "Show each site’s session totals, crude fraction and equal-weight calculation. Label the two targets and explain why no sampling uncertainty or causal result can be reported from this packet. Name each reviewer and time."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass by meeting the two Common checks and the two checks for your selected track. The other track’s checks do not count toward your score.",
+    "rubricItems": [
+      "Common: Give the observed 44%/66% and equal-mix 60%/50% for A/B.",
+      "Common: Name Tessa Wednesday at 11 a.m. and Daniel at 3 p.m. and state one evidence limit.",
+      "Track A: Name an institution-level explanation as a possibility and request a relevant new source.",
+      "Track A: Avoid claiming an effect on people or a causal impact of hours.",
+      "Track B: Give both same-session rates per site and show the shared equal weights.",
+      "Track B: Name the observed and reference targets and qualify missing evidence on uncertainty."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "A is 44/100 and B is 66/100 as scheduled. At a common mix the comparison is A 60%, B 50%. B schedules many more visits in the higher-completion morning period. An assignment policy may change which visits reach that period. We would need scheduling records to test it. The unit is a visit and no effect of hours is established. Tessa Lin checks Wednesday at 11 a.m. Daniel Soto decides Wednesday at 3 p.m.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "A shows 8/10 morning and 36/90 evening, or 80% and 40%. B shows 63/90 morning and 3/10 evening, or 70% and 30%. The actual schedule gives 44/100 for A and 66/100 for B. Weight both sessions equally to obtain 60% and 50% for a common reference mix of scheduled visits. The 50/50 calculation is descriptive. The packet supplies no sampling design or evidence to estimate the effect of changing hours. Tessa Lin checks Wednesday at 11 a.m. Daniel Soto clears or holds wording Wednesday at 3 p.m."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Pick the detail you would defend in a work sample. Bring the context memo or checked percentage table and ask who would review it in the job.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Sociologists",
+        "href": "/en/career/jobs/sociologists"
+      },
+      {
+        "label": "Statisticians",
+        "href": "/en/career/jobs/statisticians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "Do sociologists and statisticians earn about the same?",
+      "answer": "Their national medians differ by $380, with additional differences across pay percentiles. OEWS uses straight-time gross employee pay and excludes shift premiums, overtime premiums and employer-paid benefits. Organizations may use appointment or employer salary bands. Sociologist advancement can bring independent study design and research leadership. For a statistician, ask whether the next grade adds design ownership or methods review. Work limited to repeatedly summarizing tables can stall growth on either side. Compare guaranteed earnings, months, graduate costs and benefits for jobs at the same local career stage."
+    },
+    {
+      "id": "entry",
+      "question": "What would I need to change from sociology to statistics?",
+      "answer": "Look at quantitative coursework and employer requirements for designs, reproducible analysis and model checks. Develop an example that documents the target and uncertainty. If a posting specifies graduate training, compare how much your current program or supervised work already covers."
+    },
+    {
+      "id": "methods",
+      "question": "Do sociologists use quantitative methods?",
+      "answer": "Many use quantitative methods, while others work mainly with qualitative methods or combine them. Compare which questions you would be assigned and what the job would expect you to deliver independently."
+    },
+    {
+      "id": "rates",
+      "question": "Why does a shared reference mix matter?",
+      "answer": "Comparing results under the same mix holds the selected composition fixed for that calculation. Present it alongside the respective observed mix when each answers a live question. A reference calculation by itself does not explain why a pattern arose."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI help with in 2026?",
+      "answer": "An approved tool can help format an aggregate example or suggest wording for a public methods explanation. The statistician checks units, weights and independently reruns the result. The sociologist checks what documents support the interpretation. The designated lead retains approval. Use only material the policy permits."
+    },
+    {
+      "id": "holland",
+      "question": "Should I start with Holland codes for these jobs?",
+      "answer": "Both highlight Investigative interests. Try a sociologist’s ISA pattern through a context and explanation memo, and a statistician’s ICR pattern through a reproducible comparison. Consider the work costs, supervisor and training alongside the activities."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupation scope and training",
+      "links": [
+        {
+          "label": "Sociologists tasks",
+          "href": "https://www.onetonline.org/link/summary/19-3041.00#Tasks"
+        },
+        {
+          "label": "Statisticians tasks",
+          "href": "https://www.onetonline.org/link/summary/15-2041.00#Tasks"
+        },
+        {
+          "label": "BLS sociologist entry",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/sociologists.htm"
+        },
+        {
+          "label": "BLS mathematicians and statisticians",
+          "href": "https://www.bls.gov/ooh/math/mathematicians-and-statisticians.htm"
+        },
+        {
+          "label": "BLS Sociologists work environment",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/sociologists.htm#tab-3"
+        },
+        {
+          "label": "BLS Mathematicians and Statisticians work environment",
+          "href": "https://www.bls.gov/ooh/math/mathematicians-and-statisticians.htm#tab-3"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "BLS occupational employee wages",
+      "links": [
+        {
+          "label": "May 2025 OEWS files",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "label": "Wage definition and exclusions",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "Sociologists percentiles",
+          "href": "https://www.onetonline.org/link/localwages/19-3041.00"
+        },
+        {
+          "label": "Statisticians percentiles",
+          "href": "https://www.onetonline.org/link/localwages/15-2041.00"
+        }
+      ]
+    },
+    {
+      "id": "places",
+      "title": "Methods and workplace detail",
+      "links": [
+        {
+          "label": "California CHIS technical design",
+          "href": "https://healthpolicy.ucla.edu/our-work/california-health-interview-survey-chis/chis-design-and-methods"
+        },
+        {
+          "label": "New York City CHS analysis",
+          "href": "https://www.nyc.gov/site/doh/data/data-sets/community-health-survey-analytic.page"
+        },
+        {
+          "label": "New York City CHS data documentation",
+          "href": "https://www.nyc.gov/site/doh/data/data-sets/community-health-survey-public-use-data.page"
+        },
+        {
+          "label": "ASA Ethical Guidelines",
+          "href": "https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice"
+        },
+        {
+          "label": "HHS federal research protections",
+          "href": "https://www.hhs.gov/ohrp/regulations-and-policy/regulations/45-cfr-46/index.html"
+        }
+      ]
+    }
+  ]
+}

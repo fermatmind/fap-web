@@ -1,0 +1,540 @@
+{
+  "pairId": "electrical-and-electronics-installers-and-repairers-transportation-equipment-vs-electricians",
+  "locale": "zh-TW",
+  "title": "運輸設備電氣裝修人員 vs 電工：同一場站交班，車載簽署與固定設備誰核",
+  "description": "用場站交班封面比較運輸設備電氣裝修與電工，拆開車輛檢修、承裝用電資格與兩張驗收附件。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "D38 場站交班封面有車載工單 R3 及固定設備工單 F2，車載附紀錄但未見指定人簽署，固定設備則欠驗收回執。運輸設備電氣裝修人員追回車號及檢修欄，電工或承裝業人員查固定設備範圍及驗收人。若你喜歡跟著車輛一批一批追維修，先看機務或車載工作。若想對建築與場站用電設備維持長期台帳，電工值得看。兩張工單可放在同一份交班封面，已經具備的證據和仍待核的責任仍各有來源。",
+    "roleA": {
+      "badgeTitle": "運輸設備電氣裝修人員",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "車載電氣維修、運輸設備電子裝修",
+      "keywords": "鐵路車輛、檢修紀錄、指定簽署人"
+    },
+    "roleB": {
+      "badgeTitle": "電工",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "室內配線工、場站固定電氣維護",
+      "keywords": "用電場所、配線、承裝業、固定設備"
+    },
+    "interviewBoundaryTitle": "用兩份工單辨認施作區域與身分",
+    "interviewBoundaryQuestions": [
+      "招聘內容是車載電氣裝修，還是依法列舉的維修檢查人員？指定簽署人另列嗎？",
+      "這個職缺在場站自聘、承裝業或用電設備檢驗維護業？被指派的用電範圍與驗收權限分別在哪？"
+    ],
+    "riasecBoundaryNote": "兩個職業的何倫前三碼均為 RCI。喜歡追車輛的維修變更，與喜歡固定設備的留證與完工交接，都可能符合這組偏好。實際該選哪個，需要看場站、輪值、移動與相關資格，不只看代碼。"
+  },
+  "topology": {
+    "title": "分隔車與站的同一張交班封面",
+    "summary": "D38 的附件用不相連的識別碼。核對結果、簽署或回執時要帶上正確對象，才知道主管可做哪一種決策。",
+    "ariaLabel": "運輸設備電氣裝修人員與電工的交接流程",
+    "leftZoneTitle": "運輸設備電氣裝修人員",
+    "leftSteps": [
+      {
+        "title": "循車號掌握檢修欄",
+        "detail": "從車載工單核車號、日期、級別及紀錄結果是否相符。先留下有簽名欄但沒有可讀證據的狀態，別替別班補完成時間。"
+      },
+      {
+        "title": "認定具名權責",
+        "detail": "依機構分工找指定簽章人。維修承辦可能需回報紀錄，是否被派任依法列舉的維修檢查人員則另查。"
+      },
+      {
+        "title": "用有憑的結果交班",
+        "detail": "回傳車號、紀錄版次和所缺的簽章。正式結果及任何車輛出場狀態要照機構程序追查，合併封面只供交接。"
+      }
+    ],
+    "rightZoneTitle": "電工",
+    "rightSteps": [
+      {
+        "title": "先看界面表",
+        "detail": "以設備代碼、樓層或場區之範圍與配線圖版別確認工作屬於固定用電。交班要保留雇主、承裝和驗收窗口。"
+      },
+      {
+        "title": "查批准或驗收原件",
+        "detail": "找固定設備工單的回執與核可範圍。場站管理者和驗收人身分不同時，承辦記各自能確認的資料。"
+      },
+      {
+        "title": "綁定到合適的設備",
+        "detail": "確認驗收回執列的是同一固定設備和同一版，不要拿車上工作單對應固定設備。核准才由承辦把交班副本同步到相應窗口。"
+      }
+    ],
+    "centerZoneTitle": "D38 場站交班封面",
+    "upperBridge": {
+      "title": "機務交窗口",
+      "line1": "附車載紀錄與簽署待證欄。",
+      "line2": "標明不能據封面推斷車輛可出場。"
+    },
+    "lowerBridge": {
+      "title": "固定設備交窗口",
+      "line1": "附固定配線工單和驗收回執狀態。",
+      "line2": "只有找到指定回執才回填實際驗收。"
+    }
+  },
+  "matrix": {
+    "title": "同一班次的工作對象、工具與責任",
+    "summary": "以下比較以鐵路車輛端和場站固定用電為例。其他運輸設備另看雇主、機種與業別規定。先分工作物，再看職稱。",
+    "roleAColumn": "運輸設備電氣裝修人員",
+    "roleBColumn": "電工",
+    "expandButtonLabel": "展開其餘 2 列",
+    "collapseButtonLabel": "收起 2 列",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "要留下的工作物",
+        "roleA": "車載檢修紀錄要辨認哪一車、哪一級及結果欄。若有待確認的簽章，在機構存件規則下交檢查或簽署人續辦。",
+        "roleB": "固定設備留界面表、用電工單、配線圖版次及驗收回執。下一班能看哪張屬場站設備、哪個窗等業主或有權驗收人。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "何時回查來源",
+        "roleA": "檢修結果依實際紀錄，簽署按機構規定。若看到主封面為已收，回車載附件核簽名，而後問另有無出場決定。",
+        "roleB": "從設備標識、用電場所或承裝文件查是否在這次工作範圍。遇代辦或委外，不把收件或完工通知改成正式驗收。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "一線工具",
+        "roleA": "使用機構工單系統、車輛台帳與檢修紀錄欄。較遠的窗要能依車號找受理附件，開啟電子紀錄時也要查簽署人和時間。",
+        "roleB": "使用設備台帳、固定配線圖、用電場所清冊和驗收表。場站與承裝業可能有兩套系統，面談問能否從同編號重找附件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "法定身分",
+        "roleA": "鐵路機構訂紀錄簽署人。若派任規則列舉的維修檢查人員，依體格與技能檢定等規則辦理，不能拿一般工單資格代替。",
+        "roleB": "若任職電器承裝業，查業者等級、承裝範圍及實際工作資格。用電場所需要配置的專任電氣技術人員另依法規查其類別和登記。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "容易勸退的代價",
+        "roleA": "可能依列車排程輪值，檢修文件在交班前仍需補查。若不願配合固定場次或臨時跨班，向雇主要實際一週安排。",
+        "roleB": "場站設備工作可能要跨點、到現場及等業主或委外廠商。若不接受夜間候辦或戶外移動，先核班表、交通與授權界線。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "何時能結案",
+        "roleA": "簽章原件、車種和工單範圍看齊才回填。本班沒收到紀錄時，留待證和下次追查時間。出場有各家正式授權。",
+        "roleB": "找到符合設備和範圍的驗收回執，再由被授權的承辦更新。要查返工或待修事項時，留哪個窗口核其狀態及後續。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "轉職帶得走什麼",
+        "roleA": "車載經驗可帶檢修紀錄、跨班交接與物件識別方法。轉固定設備前，補用電場所、承裝資格和固定設備台帳。",
+        "roleB": "由電工轉車載可帶現場紀錄與工單管理。須補鐵路機構流程與派任條件，尤其不要自行假定可簽車輛檢修。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同一封面兩份待證，下一班問誰",
+    "summary": "D38 用兩個識別碼分車載與固定設備。A 端保留檢修簽章待證，B 端將固定設備驗收回執留待查。",
+    "triggerLabel": "觸發情況：",
+    "triggerBody": "07:40，D38 有車載 R3 檢修紀錄、固定設備 F2 有工單。R3 未見指定人簽章，F2 未見驗收回執。",
+    "triggerCaveat": "兩張工單均為合成。所列組長與主管為題內權責，實際出車及場站驗收仍按機構、用電場所或正式合約。",
+    "rows": [
+      {
+        "stage": "車載簽章",
+        "roleLabel": "運輸設備電氣裝修人員",
+        "tone": "roleA",
+        "verifiedFacts": "R3 已有車號及檢修紀錄，簽章欄待證。",
+        "openGaps": "車載簽章與出場證據均不明。",
+        "actionAndApproval": "08:00 車載承辦找機構指定簽署人。機務主管核交班範圍，承辦按範圍回覆，簽章未證如實留待查。"
+      },
+      {
+        "stage": "固定驗收",
+        "roleLabel": "電工",
+        "tone": "roleB",
+        "verifiedFacts": "F2 有固定設備工單，界面與車載分開。",
+        "openGaps": "是否已有驗收，回執仍未見。",
+        "actionAndApproval": "08:00 電工承辦找固定設備驗收窗口。設施主管核交班範圍，承辦照核可回報。"
+      },
+      {
+        "stage": "保留同封面",
+        "roleLabel": "運輸設備電氣裝修人員",
+        "tone": "roleA",
+        "verifiedFacts": "兩筆工作代碼可以在同一封面追，證據出處各自分列。",
+        "openGaps": "任何簽章或回執都待真實證據；車輛出場也需另查。",
+        "actionAndApproval": "只按本次核可回報已知與待查，後到的新附件再貼實際收到時間。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交班驗收",
+    "recoveryAcceptanceCriteria": "可在封面找到 R3 記載、F2 工單、各自缺的欄、08:00 窗口與回報權限。兩張附件都可以分開重找。出場、簽章及正式驗收不能由封面反推。",
+    "defenseLayerNote": "若同一公司有電力段與機務段，先問哪張表屬於哪一段、誰可核、交班後去哪核對。參照臺鐵一則公開分工例確認這兩類工作可以並存。"
+  },
+  "payAndCerts": {
+    "title": "車載電氣與固定電工的薪資參照",
+    "summary": "這兩個職名可能進同一個寬組。產業子欄描出輪值場景，不直接比較單職名所得。",
+    "salaryHeading": "臺灣全時受僱薪資",
+    "salaryBody": "114 年 7 月底在職全時受僱者平均經常性月薪（元）與 113 年全年均在職全時受僱者平均全年薪資所得（萬元）是兩個不同母群的平均。符合口徑的績效、年終等非固定給付可進全年欄，聘書保證年額另看。調查排除政府機關、國小以上公私立學校、兼職和自營。表 3 實體第 35 頁（ODS 333）的電力、電子、資通訊設備裝修人員（含水電工）150,806 人、月 42,990 元、年 65.2 萬元。表 10 鐵路及捷運運輸業子欄實體第 106 頁（ODS 116）同職類 1,888 人、月 52,715 元、年 81.2 萬元。表 8 營建工程業總計實體第 96 頁（ODS 105）同職類 55,449 人、月 42,338 元、年 58.5 萬元。各欄都沒拆車載與固定設備。\n\n車載職缺問固定給付、班別或基地津貼及檢修品質獎金，確認哪個考核段發。固定電工問底薪、出勤或場站津貼、完工或維護績效，另核外派、值班與資格加給有何書面條件。\n\n同城同職級、同聘型與相近輪值來對照。用聘書保底年薪除以合約全年工時，另列夜班、待命及外點支援的實際時數。車載與場站的工資架構不宜由兩個產業均數推回。",
+    "certs": [
+      {
+        "name": "鐵路派任與檢修紀錄",
+        "officialScope": "機構依車輛檢修規則作紀錄並指定簽署人。被派任規則列舉的維修檢查人員，依技能檢定及體格檢查合格後指派，法定既有人員例外另查。",
+        "workplaceBoundary": "規則列的是特定設施或機車車輛的檢修後檢查人員。雇主的內部維修承辦、指定簽署與出場決定依實際安排分列。",
+        "verificationTips": "問職缺何者為法定派任，資格、在職訓練和班別由誰管，什麼紀錄能查驗。",
+        "officialLinks": [
+          {
+            "label": "《鐵路機車車輛檢修規則》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0030003",
+            "note": "113-04-08 修正，第 2–3、5 條，營運客貨機車車輛、檢修必要欄、機構規定人員簽章及機構程序。"
+          },
+          {
+            "label": "《鐵路行車人員技能體格檢查規則》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0030011",
+            "note": "112-03-20 修正，第 2–4、15 條，列舉適用的維修檢查人員、指派及體格和技能門檻。"
+          },
+          {
+            "label": "《鐵路法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0030001",
+            "note": "第 56 條之 1、之 2、之 4，分機構設施養護、機車車輛檢修及訓練派任。"
+          }
+        ]
+      },
+      {
+        "name": "承裝業與用電場所專任資格",
+        "officialScope": "丙級承裝業只承裝低壓單相受電用戶的用電設備工程。申請該級登記，業者須依法僱用至少一名符合資格者，例如電機技師、丙級以上室內配線技術士或經考驗領證的甲種、乙種電匠。",
+        "workplaceBoundary": "符合規定的用電場所按受電類型及契約容量配置專任電氣技術人員，或委託依法登記的用電設備檢驗維護業擔任，由場所負責人向所在地主管機關辦理登記。F2 工單無受電或契約容量資料，不能從封面判定適用級別或專任身分。",
+        "verificationTips": "分別查承裝業等級、受僱人資格與工程範圍，或查場所受電資料、專任資格和登記。F2 驗收另依約定找正式回執。",
+        "officialLinks": [
+          {
+            "label": "《電器承裝業管理規則》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030054",
+            "note": "第 4 條第 4 款為丙級承裝範圍，第 8 條為僱用資格及人數，第 10 條為不得兼任的登記職務。"
+          },
+          {
+            "label": "《用電場所及專任電氣技術人員管理規則》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130071",
+            "note": "114-10-29 修正。第 3、5、6、7 條為場所範圍、配置或委託、個人資格及登記。"
+          },
+          {
+            "label": "《電業法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030011",
+            "note": "第 59 條為承裝業登記，第 60 條為用電場所配置專任或委託檢驗維護業。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "薪資、資格及權責面談",
+    "interviewChecklistQuestions": [
+      {
+        "label": "固定與變動",
+        "question": "哪一欄是底薪、哪一欄是班別或外點津貼，檢修或驗收獎金如何算？"
+      },
+      {
+        "label": "年資和調薪",
+        "question": "認列哪種車載或場站年資？獨立對接紀錄或承擔驗收後有何職級和薪率？"
+      },
+      {
+        "label": "核真正職責",
+        "question": "能用一個匿名工單指明這份職缺是否要查台帳、跨班留證或只是照單重複做？"
+      },
+      {
+        "label": "保底與工時",
+        "question": "分兩職核聘型與晚班，把保底年薪除以合約全年工時。"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "可以把車載與固定工作說成兩段嗎",
+    "summary": "挑一項自己願意承擔的工作。帶一件合成案例，一目了然地寫待查、實際責任及交班時間。",
+    "skillsHeading": "你想練的工作任務",
+    "skillsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "先核紀錄",
+        "summary": "用車號及級別找到相應記錄，看清時間與簽章的空白。先問一個具體可核問題。",
+        "interviewQuestions": [
+          "沒有簽章時下一班找哪位？"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleA",
+        "label": "留下各批狀態",
+        "summary": "把工單已有、簽章未證與是否出場分欄。雇用時展示如何保留資訊來源。",
+        "interviewQuestions": [
+          "哪張能證明這一車現況？"
+        ]
+      },
+      {
+        "id": "option-3",
+        "track": "roleB",
+        "label": "拆設備界面",
+        "summary": "將固定配線、設備代碼與對應的驗收人放一起，遇車載訊息不要併入同欄。",
+        "interviewQuestions": [
+          "一張工單涉及兩區，誰安排會查？"
+        ]
+      },
+      {
+        "id": "option-4",
+        "track": "roleB",
+        "label": "追驗收回執",
+        "summary": "標有工單但缺哪個回覆，驗收人核了哪些資料，交回主管保留範圍。",
+        "interviewQuestions": [
+          "可拿到回執和授權對照嗎？"
+        ]
+      }
+    ],
+    "conditionsHeading": "你願意承擔的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "能接受按車排班",
+        "summary": "要問同工種有無固定基地、輪值及休息，有沒有輪調不同維修班。",
+        "interviewQuestions": [
+          "週末有誰在場接班？"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleA",
+        "label": "交班必須能追回證據",
+        "summary": "當場急需答案也要查工單，願意為未證留欄並追查，問有哪些聯絡管道。",
+        "interviewQuestions": [
+          "簽署人換班後找誰？"
+        ]
+      },
+      {
+        "id": "option-3",
+        "track": "roleB",
+        "label": "會在不同場站工作",
+        "summary": "若職缺有外點和臨時輪值，問派車或交通時間如何算，夜班待命津貼是否有條件。",
+        "interviewQuestions": [
+          "跨站連續排班多久？"
+        ]
+      },
+      {
+        "id": "option-4",
+        "track": "roleB",
+        "label": "願意查多重任用身分",
+        "summary": "確認自己只做指定工作，或同時須符合法定配置與證照要求，向雇主拿工作範圍。",
+        "interviewQuestions": [
+          "是否需要專任資格和何時辦登記？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請指出同一封面的車載與固定設備附件。",
+      "維修交接如何確認可查責任和換班？"
+    ],
+    "crossTrackNote": "若同一職缺寫車上與場站都處理，先問兩類工單占比、外出和加班，以及哪人能代為核對。",
+    "offlinePrintHint": "列工單編號、版次、指定簽署人、驗收回執、下一班查核時點。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘桌面試做｜D38 場站聯合交班",
+    "summary": "五分鐘任選一軌。先遮樣答，依同一封面拆車載與固定設備。外部連結僅供對照紀錄和資格；題內已附工作物及權責，離線可重做。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開原件：",
+    "publicLinks": [
+      {
+        "label": "《鐵路機車車輛檢修規則》",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0030003",
+        "note": "第 3 條列車輛檢修紀錄與機構指定簽章，本題只用紙面欄位。"
+      },
+      {
+        "label": "《電器承裝業管理規則》",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030054",
+        "note": "第 4 條第 4 款為丙級承裝範圍，第 8 條為僱用資格及人數，第 10 條為不得兼任的登記職務。"
+      }
+    ],
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "紙面題目：",
+    "factSummary": "07:40 合成 D38 封面上，R3 車載檢修已有紀錄、未見指定人簽章；F2 固定設備有工單、未見驗收回執。車輛能否出場未知。\n\n08:00 車載承辦找機構指定簽署人，機務主管核交班範圍，車載承辦回覆。\n\n電工承辦在同一時點找固定設備驗收窗口，設施主管核可交班範圍後，電工承辦據以回報。未見原件時兩欄各留待證。",
+    "taskA": {
+      "title": "A 軌留車載附件狀態",
+      "instruction": "寫兩工單與未知。列 08:00 查誰、誰核回報範圍、誰回，車輛出場欄保持未知。"
+    },
+    "taskB": {
+      "title": "B 軌留固定設備交班",
+      "instruction": "寫兩工單與未知。列 08:00 查驗收哪個窗口，誰核、誰回及何時可填正式驗收。"
+    },
+    "rubricTitle": "每軌檢查兩項",
+    "rubricHeading": "共用一項和本軌一項",
+    "rubricPassRule": "兩項都做到再看本軌樣答。",
+    "rubricItems": [
+      "共用：R3 有檢修紀錄、指定簽章未證，F2 有工單、驗收回執未證，車輛出場待查。",
+      "A軌：08:00 車載承辦找指定簽署人，機務主管核回覆，承辦回報；出場另留待查。",
+      "B軌：08:00 電工承辦找固定設備驗收窗口，設施主管核回覆，承辦回報；有原回執才填正式驗收。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "D38 的 R3 有車載檢修紀錄，未見指定人簽章；F2 有固定工單，未見驗收回執，車輛出場也待查。八點由車載承辦向機構指定簽署人查詢，機務主管核交班範圍，再由車載承辦依核准回覆。未見證據就留簽章及出場待查，回執留固定設備窗口查。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "D38 的 R3 有檢修紀錄，指定簽章未證，出場待查；F2 有固定設備工單，驗收回執未見。八點由電工承辦找固定設備驗收窗口，設施主管核可交班範圍後，電工承辦依核定回報。收到對應 F2 的正式回執才填實際驗收，否則仍留待證，時點與來源也留在同一列。"
+  },
+  "tools": {
+    "title": "把一次試做帶去下一步",
+    "summary": "想清楚自己更願意追車輛紀錄，還是固定設備與承裝窗口。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "興趣量表",
+        "meta": "工作活動",
+        "tone": "neutral",
+        "title": "何倫職業興趣測驗",
+        "ctaLabel": "前往何倫測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "description": "比較移動設備、固定工作場域與管理資料的興趣。",
+        "purposeHint": "對照你最常願意做的作業。"
+      },
+      {
+        "id": "career94",
+        "badge": "職涯測驗",
+        "meta": "職涯偏好",
+        "tone": "accent",
+        "title": "費馬職涯測驗 94 題",
+        "ctaLabel": "查看測驗說明",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "description": "把工時、資格與備援支援想清楚再看其他職業。目前作答頁與完整興趣報告範例使用簡體中文。",
+        "purposeHint": "把興趣結果和場站條件配著看。"
+      },
+      {
+        "id": "compare",
+        "badge": "職業對比",
+        "meta": "其他職業配對",
+        "tone": "roleA",
+        "title": "職業對比工具",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare",
+        "description": "也可看汽車電裝或電機工程師，問工作物的證據。",
+        "purposeHint": "用同樣的交班提問比較。"
+      },
+      {
+        "id": "worksheet",
+        "badge": "探索紀錄",
+        "meta": "履歷及面談",
+        "tone": "roleB",
+        "title": "職業興趣工作表",
+        "ctaLabel": "開啟工作表",
+        "href": "/zh-TW/career/interest-worksheet",
+        "description": "把鐵路指派與用電場所登記的提問各留一格。",
+        "purposeHint": "用面談補足真實職缺條件。"
+      }
+    ],
+    "profileLinksLabel": "看兩份完整職業檔案",
+    "profileLinks": [
+      {
+        "label": "運輸設備電氣裝修人員",
+        "href": "/zh-TW/career/jobs/electrical-and-electronics-installers-and-repairers-transportation-equipment"
+      },
+      {
+        "label": "電工",
+        "href": "/zh-TW/career/jobs/electricians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "salary",
+      "question": "車載和場站電工的薪水該怎麼比？",
+      "answer": "各以同城、同職級、同聘型與相近班別拆底薪、夜班及場站津貼、品質或完工獎金。問認列哪些年資，能獨立按工單負責或取得證照後何時調薪。拿一張匿名工單確認是否只照單做，抑或要協調與交驗。聘書保底年薪除以合約全年工時，待命和浮動給付另核。"
+    },
+    {
+      "id": "job",
+      "question": "有配線技術士證就能簽鐵路檢修紀錄嗎？",
+      "answer": "鐵路檢修紀錄由機構指定人員簽章，依法派任的維修檢查人員另查技能與體格。固定設備如屬丙級承裝，該業者依法僱用且工程限低壓單相受電用戶設備。符合規定的用電場所，須按條件置專任電氣技術人員或委託檢驗維護業，另辦登記。"
+    },
+    {
+      "id": "state",
+      "question": "一張封面能同時表示車與站已完成嗎？",
+      "answer": "封面可彙整。車載簽章、是否可出場和固定設備驗收回執都要看到各自證據。若只知道附件有收件，就寫已收到哪份。未見原回覆，指派下一班查時點及窗口。"
+    },
+    {
+      "id": "tradeoff",
+      "question": "車載與固定電工都要輪班嗎？",
+      "answer": "問雇主實際一週排班、外點頻率和待命。車載可能配合檢修場次，固定設備可能配合場站或業主時間。輪值頻率依機構與契約，不由職名推估。"
+    },
+    {
+      "id": "switch",
+      "question": "從場站固定設備轉到車載需要補什麼？",
+      "answer": "先補車輛狀態、檢修冊和班組交接，問雇主會不會派任需檢定的角色。作品可用自己做的去識別版次清冊，顯示你能把已查、待證和交付對象說清楚。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能代填維修簽章或驗收嗎？",
+      "answer": "可用經許可工具整理合成欄、標缺的附件及對照版次。簽章與驗收證據由實際責任人核，AI 不能從工單狀態補認可。勿把未授權線路圖及場站資料放進工具。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "臺灣鐵路、電器承裝與用電場所",
+      "links": [
+        {
+          "label": "《鐵路機車車輛檢修規則》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0030003",
+          "note": "113-04-08 修正，第 2–3、5 條，營運客貨機車車輛、檢修必要欄、機構規定人員簽章及機構程序。"
+        },
+        {
+          "label": "《鐵路行車人員技能體格檢查規則》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0030011",
+          "note": "112-03-20 修正，第 2–4、15 條，列舉適用的維修檢查人員、指派及體格和技能門檻。"
+        },
+        {
+          "label": "《鐵路法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0030001",
+          "note": "第 56 條之 1、之 2、之 4，分機構設施養護、機車車輛檢修及訓練派任。"
+        },
+        {
+          "label": "臺鐵花蓮區工作視察公告",
+          "href": "https://www.railway.gov.tw/tra-tip-web/tip/tip009/tip911/newsDtl?newsNo=8ae4cac2a13bdb4d01a13eaced0c06e2&page=0",
+          "note": "同一雇主分述機務與電力工作，職缺配置依各雇主。"
+        },
+        {
+          "label": "《電器承裝業管理規則》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030054",
+          "note": "第 4 條第 4 款為丙級承裝範圍，第 8 條為僱用資格及人數，第 10 條為不得兼任的登記職務。"
+        },
+        {
+          "label": "《用電場所及專任電氣技術人員管理規則》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130071",
+          "note": "114-10-29 修正。第 3、5、6、7 條為場所範圍、配置或委託、個人資格及登記。"
+        },
+        {
+          "label": "《電業法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030011",
+          "note": "第 59 條為承裝業登記，第 60 條為用電場所配置專任或委託檢驗維護業。"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "勞動部全時受僱寬組",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查摘要",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/114summary.pdf#page=6",
+          "note": "附錄實體第 6 頁。月與年兩個在職母群，定義及排除項。"
+        },
+        {
+          "label": "勞動部表 3 電力電子資通裝修",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=35",
+          "note": "合本實體第 35 頁，表 3。"
+        },
+        {
+          "label": "勞動部表 10 鐵路及捷運裝修",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=106",
+          "note": "合本實體第 106 頁，表 10。"
+        },
+        {
+          "label": "勞動部表 8 營建工程業裝修",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=96",
+          "note": "合本實體第 96 頁，表 8。"
+        }
+      ]
+    }
+  ]
+}

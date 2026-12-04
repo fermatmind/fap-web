@@ -1,0 +1,629 @@
+{
+  "pairId": "educational-guidance-and-career-counselors-and-advisors-vs-social-and-community-service-managers",
+  "locale": "en",
+  "title": "School and Career Counselors vs. Social and Community Service Managers: Make a Referral or Expand the Program?",
+  "shortTitle": "School and Career Counselors vs. Social and Community Service Managers",
+  "description": "Compare U.S. school and career counseling with community service management through different responsibilities for referrals, capacity, budgets, and results.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A school shares information about a nonprofit’s job-readiness workshop. Students have asked about a time that works around class, and the session is full. The school or career counselor explains verified alternatives and follows up. The community service manager measures unmet demand, checks the staffing and budget, and takes a proposal for a second session to the person who can authorize it.",
+    "roleA": {
+      "badgeTitle": "School and Career Counselors",
+      "riasecLabel": "Holland SCE",
+      "aliases": "School counselor, career counselor, academic advisor",
+      "keywords": "Options, appointments, student support, referral follow-up"
+    },
+    "roleB": {
+      "badgeTitle": "Social and Community Service Managers",
+      "riasecLabel": "Holland ESC",
+      "aliases": "Program manager, social services director, community services manager",
+      "keywords": "Capacity, completed referrals, staffing plan, grant progress report"
+    },
+    "interviewBoundaryTitle": "Two questions to ask about the job",
+    "interviewBoundaryQuestions": [
+      "Would I carry the relationship through an individual follow-up, or own the staffing response and explain program outcomes?",
+      "Who verifies a referral and who may commit staff, approve costs or change the service calendar?"
+    ],
+    "riasecBoundaryNote": "FermatMind ranks SCE for school and career counselors and ESC for social and community service managers. Social interest can show up in supporting learners or making services easier to reach. Enterprising interest includes organizing resources and advocating for a decision. Conventional interest includes consistent follow-up and reporting. The activities invite exploration. Credentials, ability and delegated responsibilities have independent requirements."
+  },
+  "topology": {
+    "title": "How an access problem becomes a program decision",
+    "summary": "A counselor can document a barrier, offer informed choices and follow up under school or campus policy. A manager can aggregate demand, compare capacity and send a resource request through the agency's approval process. The manager can return verified availability, which gives the counselor better facts for the next appointment.",
+    "ariaLabel": "Counselor and program manager exchange aggregate demand and confirmed workshop capacity.",
+    "leftZoneTitle": "School and Career Counselors",
+    "leftSteps": [
+      {
+        "title": "Clarify the barrier",
+        "detail": "Check the schedule, verified options and what the person wants to do."
+      },
+      {
+        "title": "Route the request",
+        "detail": "Use the approved referral channel and share the minimum needed."
+      },
+      {
+        "title": "Follow up",
+        "detail": "Record what was offered, accepted or remains unresolved."
+      }
+    ],
+    "centerZoneTitle": "One workshop schedule",
+    "upperBridge": {
+      "title": "Counselor to program",
+      "line1": "Aggregate barrier and demand",
+      "line2": "Referral or inquiry status"
+    },
+    "lowerBridge": {
+      "title": "Program to counselor",
+      "line1": "Verified times and seats",
+      "line2": "Approved change or pending decision"
+    },
+    "rightZoneTitle": "Social and Community Service Managers",
+    "rightSteps": [
+      {
+        "title": "Reconcile demand",
+        "detail": "Separate unique participants, contacts and completed referrals."
+      },
+      {
+        "title": "Check resources",
+        "detail": "Review seats, staff coverage and the funding or facility constraint."
+      },
+      {
+        "title": "Resolve the proposal",
+        "detail": "Send the staffing and cost impact to the decision owner and report the outcome."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Where the two jobs spend their time",
+    "summary": "Both roles can run programs and work with individuals. For a school or campus advisor, check who carries follow-up for an individual. For community services management, check which staff, capacity and reporting decisions are on the job description.",
+    "roleAColumn": "School and Career Counselors",
+    "roleBColumn": "Social and Community Service Managers",
+    "expandButtonLabel": "Show 3 more: Tools, Preparation, Pressure",
+    "collapseButtonLabel": "Hide 3: Tools, Preparation, Pressure",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Primary deliverable",
+        "roleA": "An educational plan, documented career option or referral with a clear next step. A school counselor may also coordinate parts of the school's counseling program. In a college career center, the output can include group workshops and a specific follow-up after an appointment.",
+        "roleB": "An operating plan, funded service schedule, coverage grid or report on outcomes. A program manager can document how the team uses resources and recommend changing hours or staffing based on verified demand. BLS describes staff coordination and program effectiveness as core work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Evidence to check",
+        "roleA": "Ask whether the person can attend and which immediate option is confirmed. Keep a referral, its acceptance and completion as distinct statuses. Someone else on the team should be able to read what comes next.",
+        "roleB": "Count events, people and outcomes separately. Pin the reporting period and identify overlaps between wait lists. The count that helps a supervisor plan another session may differ from the count that goes to a funder.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Authority",
+        "roleA": "The school or campus sets advising and referral procedures. A counselor tracks educational choices and follows the applicable role limits. A public-school counseling appointment may require an approved state credential. A campus job and a K–12 role use different hiring processes.",
+        "roleB": "A manager may coordinate schedules and supervise staff. A larger expense or contract change may go to an executive, fiscal officer or board. The grant agreement and agency delegation matter for which costs can be approved and reported.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Partner relationship",
+        "roleA": "A community agency can verify whether a program is available. The counselor can keep the participant’s next action clear and share a barrier in aggregate with an authorized partner. An offer of information may still leave the person free to decline.",
+        "roleB": "Partner agreements and grant terms shape who does outreach, runs events and confirms outcomes. Check the expected inputs from a school before redesigning a service. A manager also has to explain capacity limits to partner organizations.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Tools",
+        "roleA": "An appointment calendar, approved student information system or degree audit such as DegreeWorks supports planning and follow-up. A referral log makes a next contact visible if an appointment changes. Access depends on institutional policy.",
+        "roleB": "Use a capacity spreadsheet, fiscal report and grant reporting system such as CalJOBS for covered workforce reporting. Programs can use different tools and measures. A good operating report reconciles its totals against a stated definition and date range.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Preparation",
+        "roleA": "Public-school counseling requires state-specific preparation. A postgraduate credential can take supervised time. Academic advising or career services hiring needs vary by employer and assignment. Investigate both the day-to-day work and the actual degree path.",
+        "roleB": "BLS describes a bachelor’s degree and related experience as typical for this management occupation, with some positions requiring a master’s. Evidence from frontline service, coordinating a schedule or developing a grant report can help show how you would run a program.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Pressure",
+        "roleA": "The appointment calendar can fill while written follow-up builds up. Urgent issues may interrupt planned appointments. Consider whether you can sustain frequent person-to-person work and still record what happened within the workday.",
+        "roleB": "Staff vacancies can shrink capacity while expectations and reporting dates stay in place. The manager needs to explain changes to staff, leaders and partners. Check evening coverage, budget discretion and the cost of having accountability without hiring or spending flexibility.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A full workshop and a possible second session",
+    "summary": "A community organization sees repeated contacts about a job-readiness workshop. The counselor confirms the published options and offers to follow up. The manager checks whether underlying demand and resources support opening another session.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "The morning workshop is full. Some contacts appear more than once, the evening session has neither approval nor a published time and the completion ledger records two completed referrals separately.",
+    "triggerCaveat": "All case data and assigned roles are simulated. California workforce reporting and a historical New York provider contract illustrate reporting subject to specific program rules. The paper exercise defines its own counts and authority.",
+    "rows": [
+      {
+        "stage": "Confirm an option",
+        "roleLabel": "School or career counselor",
+        "tone": "roleA",
+        "verifiedFacts": "The published session is full. The evening session is pending. The public wait list can accept an expression of interest.",
+        "openGaps": "Whether the participant wants the wait list and whether another session will be approved.",
+        "actionAndApproval": "Explain the verified choices and offer a follow-up. The provider handles the wait-list request through its intake process if the person chooses it."
+      },
+      {
+        "stage": "Review demand and costs",
+        "roleLabel": "Community service manager",
+        "tone": "roleB",
+        "verifiedFacts": "Duplicate contact entries, a full session and recorded completions answer separate operating questions.",
+        "openGaps": "Whether another staff member and room can be scheduled with available resources.",
+        "actionAndApproval": "Deduplicate contact codes and separate completed referrals. Send the cost, staffing and room needs to the executive director for an expenditure decision."
+      },
+      {
+        "stage": "Communicate available capacity",
+        "roleLabel": "Executive director and scheduling coordinator",
+        "tone": "roleB",
+        "verifiedFacts": "A service schedule needs confirmed resources and an approval record.",
+        "openGaps": "Whether the program will be able to publish an evening opening and begin accepting referrals.",
+        "actionAndApproval": "The executive director approves the expense; the assigned coordinator checks and schedules the approved session. The counselor reports confirmed availability, and the manager keeps the approval and counts."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What has to be confirmed before offering a place",
+    "recoveryAcceptanceCriteria": "A manager's decision record lists the deduplicated wait-list count for the relevant week, the completed referrals separately, the facility limit and the spending decision. A counselor's note lists the verified options and next follow-up. The new time enters the referral list when the provider confirms and publishes approved capacity.",
+    "defenseLayerNote": "Grant conditions depend on the award and administrator. Manage a contact count, wait-list count and completed service as different measures. An individual's decision about referral remains separate from the agency's funding authorization."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay and qualifications",
+    "summary": "Pay depends on the school or program’s working calendar, scope and funding. The employment distributions put the next two offers in context.",
+    "salaryHeading": "Wage benchmarks and offer structure",
+    "salaryBody": "The counselor and advisor group’s 75th percentile, $82,870, is above the service management group’s $80,390 median despite the lower counseling median. May 2025 U.S. annual OEWS P10/P25/P50/P75/P90 were $45,020, $51,270, $64,330, $82,870 and $104,770 for Educational, Guidance, and Career Counselors and Advisors (21-1012), versus $53,150, $64,290, $80,390, $103,200 and $132,260 for Social and Community Service Managers (11-9151). They cover wage and salary employment in each detailed group and exclude self-employment, overtime premiums and employer benefits. California medians were $86,500 and $83,210 respectively. New York medians were $71,610 and $95,980. The order reverses between those states. The figures describe occupational medians, and actual offers can differ by hours, grade and employer.\n\nA school counselor may be paid on a school-year salary scale with step placement and separate extra duties. College advisors may work a campus calendar. A manager may be hired at a salary for one funded program or for an ongoing multi-program portfolio. Verify the funding term, authorized purchases, evening work and any defined supplemental pay. California's PPS School Counseling requirements and New York's certification pathways govern public-school appointments. California workforce grantee reporting and New York’s historical provider contract example concern program accountability. The employer determines spending and staffing authority.\n\nCompare proposals in the same metro over twelve months. Start with guaranteed cash and the work calendar. Price evening obligations, benefits, commuting and the risk that funding ends separately. Model five years of preparation. A paid frontline service job can build experience and produce income before a management move. A counseling path can add net graduate tuition, supervised placement hours and a later start to counselor earnings. Include grants, a stipend, employment flexibility and debt when forecasting savings. A paid apprenticeship affects the comparison if you can verify an eligible program, paid job and schedule.",
+    "certs": [
+      {
+        "name": "State School Counselor credential",
+        "officialScope": "California's California-prepared PPS School Counseling route includes approved study and a practicum. New York's Individual Evaluation pathway includes a 100-hour practicum and 600-hour internship.",
+        "workplaceBoundary": "An appointment following these requirements has a specific education setting. Campus career advising has separate hiring requirements, and neither establishes independent treatment authority.",
+        "verificationTips": "Confirm the setting and review the accepted supervised preparation route with the issuing state.",
+        "officialLinks": [
+          {
+            "label": "California PPS School Counseling",
+            "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-606c/"
+          },
+          {
+            "label": "NYSED School Counselor requirements",
+            "href": "https://www.nysed.gov/teaching-initiatives/school-counselor-certificate-and-content-specialty-test-cst-requirements"
+          }
+        ]
+      },
+      {
+        "name": "Program authority and grant conditions",
+        "officialScope": "BLS describes employers across nonprofit, government and for-profit social services. California's grantee resources and New York's historical provider contract show reporting tied to the program and administrator.",
+        "workplaceBoundary": "Check who can authorize an expense and how much documentation a program requires. Running a service and approving reimbursement can sit with different people.",
+        "verificationTips": "Read the agreement and an authority schedule for staffing, tied funding and quarterly review before assuming the job owns any of those decisions.",
+        "officialLinks": [
+          {
+            "label": "BLS service management",
+            "href": "https://www.bls.gov/ooh/management/social-and-community-service-managers.htm"
+          },
+          {
+            "label": "California Workforce Development Board grantee guidance",
+            "href": "https://cwdb.ca.gov/cwdb-home/grant-information/grantee-guidance/"
+          },
+          {
+            "label": "New York City 2024–2025 provider example",
+            "href": "https://otda.ny.gov/resources/employment-plans/plans/New-York-City-County-EP.pdf#page=72"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Verify the terms of the offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Calendar",
+        "question": "How many evenings, school events and reporting deadlines land outside the regular schedule?"
+      },
+      {
+        "label": "Funding",
+        "question": "What happens to this position if an award or annual funding period ends?"
+      },
+      {
+        "label": "Scope",
+        "question": "Who approves the budget and who reviews an unresolved referral or program expense?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Portfolio",
+    "title": "Make a career advising or program operations portfolio",
+    "summary": "Use public sources and neutral invented examples. Work with aggregate counts or synthetic codes. Each artifact should include a source and a way to check your decisions.",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "Career advising",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the CUNY advisement overview to design a pathway from a made-up career question to public information and an appropriate office. Include a verification point and a follow-up date. Check that the artifact needs no names or real student records."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a paper demonstration of the DegreeWorks what-if feature with two invented requirements. Include a status needing verification. Ask someone to find where your model displays an option and where it records official confirmation."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use California and New York counselor guidance to make a scope map of preparation, supervision and employment for an invented posting. Check that every observed rule is tied to its own state, role and route."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the Jobs NYC Workforce1 public Overview and Eligibility sections to write a sample workshop information sheet. Add a contact for status checks and one follow-up question. Identify which details still require center confirmation, and avoid making an eligibility decision."
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "Service management",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use California workforce grantee guidance to design a reporting calendar with a financial and program track. Include a submission owner and review date for each item. Check requirements against the specific example program."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use this historical oversight summary for a paper approval map. NYC’s 2024–25 plan distinguishes monitoring budgets and invoices from reviewing provider performance reports and evaluating contract delivery. In your simulation, assign a provider to supply both records, a manager to review them and a named funder to approve expenses. Mark those roles as invented for this exercise."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the weekday appointment window in the Jobs NYC Workforce1 schedule FAQ as context. Make a paper schedule with a six-seat workshop and two 30-minute appointment blocks. Remove one block after a simulated absence. Mark the still-open slots and list the assumptions that need confirmation before publishing."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use a public workforce reporting definition and four weeks of invented aggregate data to write a brief results report. Set the numerator, denominator and time period. Check that another person can reproduce the trend and identify what it leaves unexplained."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check the job and the working conditions",
+    "summary": "Pick the evidence you want to show and the conditions you need to clarify. Use each set on its own.",
+    "skillsHeading": "Skills to demonstrate",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Verify a choice",
+        "summary": "Describe where the provider confirms eligibility and where a neutral referral stays pending.",
+        "interviewQuestions": [
+          "Can you show a public referral policy and tell me where a provider confirms completion?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Reconcile counts",
+        "summary": "Trace a total back to definitions, events and people in a specific period.",
+        "interviewQuestions": [
+          "How does the team handle repeat contacts and change a definition after reporting starts?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Route a decision",
+        "summary": "Capture who can act and which decision requires approval.",
+        "interviewQuestions": [
+          "Can the role authorize spending or only send a staffing proposal to a fiscal or executive owner?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Contact time",
+        "summary": "Plan for both appointments and administrative follow-up.",
+        "interviewQuestions": [
+          "Where do appointment notes and callbacks fit if a day is fully booked?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Evening coverage",
+        "summary": "A program’s published hours may extend past your regular schedule.",
+        "interviewQuestions": [
+          "Who covers after-hours service problems and what time or pay is allotted?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Grant term",
+        "summary": "Funding restrictions can steer staffing, schedules and reporting.",
+        "interviewQuestions": [
+          "Is this job funded permanently or for a named program term?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can you show a public referral policy and tell me where a provider confirms completion?",
+      "Where do appointment notes and callbacks fit if a day is fully booked?"
+    ],
+    "crossTrackNote": "Evaluate evidence of your skills and the working conditions separately.",
+    "offlinePrintHint": "Keep a copy with the job listing and annotate the answers after an interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute referral and capacity exercise",
+    "summary": "Choose either track and spend five minutes on paper. Make a written handoff using the invented facts. The public examples illustrate why contact and outcome counts need clear definitions.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Paper case: ",
+    "factSummarySegments": [
+      {
+        "text": "The California guidance links workforce program reporting instructions. The New York City example describes performance reporting for particular provider contracts. The following workshop reflects an invented scenario.\n\nDuring one week, the wait-list contact log shows A1, A2, A1, A3 and A2. The completion ledger separately shows two completed referrals in that week and no linkage to the wait-list entries. Saturday morning is full at ten seats. The public wait list remains open. A proposed evening session has no approval, room or staff assigned. A neutral inquiry requests an evening option. The advisor can explain the public wait list and follow up Friday. Only the executive director can approve an additional expense. The scheduling coordinator verifies the room and staffing and can publish a confirmed session after approval."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "California Workforce Development Board grantee guidance",
+        "href": "https://cwdb.ca.gov/cwdb-home/grant-information/grantee-guidance/"
+      },
+      {
+        "label": "New York City historical employment plan, PDF page 72",
+        "href": "https://otda.ny.gov/resources/employment-plans/plans/New-York-City-County-EP.pdf#page=72"
+      }
+    ],
+    "taskA": {
+      "title": "Explain the choices",
+      "instruction": "Write a neutral reply and internal note. Give the confirmed available step, status of the proposed evening session and a follow-up time."
+    },
+    "taskB": {
+      "title": "Write a capacity note",
+      "instruction": "Show how the program should count this week. Identify missing resources, who authorizes an expense and who may publish a confirmed change."
+    },
+    "rubricTitle": "Check four items per track",
+    "rubricPassRule": "Choose either track. To pass, meet both Common items and both items for the track you chose.",
+    "rubricItems": [
+      "Common: Keep Saturday full at ten seats and the evening session unapproved.",
+      "Common: Name the distinct decision owner and keep the public status accurate.",
+      "Track A: Offer the existing public wait list without promising a place.",
+      "Track A: Record a Friday follow-up and leave the decision to the person.",
+      "Track B: Report five wait-list contacts, three unique codes and two separately recorded completions.",
+      "Track B: Route spending to the executive director and publication to the scheduling coordinator after checks."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "The Saturday morning session is full at ten seats. The public wait list is open if you want to use it. The evening session is a proposal with no approval, room or staff, so there is no booking to offer. The executive director decides any additional expense, and the scheduling coordinator publishes a session after confirmation. I can follow up Friday with any verified change. My note records an inquiry and an offered wait-list option, with no assumption that the person chose it.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "This week’s wait-list log shows five contacts across three codes: A1, A2 and A3. The completion ledger shows two separate completed referrals, with no linkage to those contacts. Saturday is full at ten seats. Check whether a room and staff can cover an evening session, document the cost and route added expense to the executive director. Keep the evening option unapproved until a decision exists and the scheduling coordinator verifies the resources and publishes it. The public wait list remains the confirmed option."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Pick the tool that helps with your next decision.",
+    "cards": [
+      {
+        "id": "holland-test",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland career interest test",
+        "description": "Explore which activities hold your attention before picking a job title.",
+        "purposeHint": "Use when the work is interesting but your direction is still open.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-test",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career planning and work style test",
+        "description": "Think through how you want work structured and what conditions matter.",
+        "purposeHint": "Use when you want to check your preferred way of working.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "career-compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "neutral",
+        "title": "Career comparison",
+        "description": "Put the next two jobs alongside each other and check the tasks each would give you.",
+        "purposeHint": "Use when a different pair is on your shortlist.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "interest-worksheet",
+        "badge": "Plan",
+        "meta": "Worksheet",
+        "tone": "accent",
+        "title": "Career interest worksheet",
+        "description": "Record one interview question and what would count as a useful answer.",
+        "purposeHint": "Use when you are ready to take an action and capture what you learn.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the two career profiles",
+    "profileLinks": [
+      {
+        "label": "Educational, Guidance, and Career Counselors and Advisors",
+        "href": "/en/career/jobs/educational-guidance-and-career-counselors-and-advisors"
+      },
+      {
+        "label": "Social and Community Service Managers",
+        "href": "/en/career/jobs/social-and-community-service-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay-components",
+      "question": "How do I compare school-year advising with a year-round community program role?",
+      "answer": "Separate salary, extra duty and grant-funded months. Ask whether the higher band accounts for authorized staffing or budget review versus a counselor’s preparation and scope. Check whether the offer provides supported case follow-up or program decision work beyond appointment routing and spreadsheet extraction. Compare matched city and level over 12 months. Keep leave, retirement, scheduled coverage and funding expiry visible in separate lines."
+    },
+    {
+      "id": "pay-level",
+      "question": "What could affect my pay grade beyond a job title?",
+      "answer": "A district’s schedule may recognize verified credits and years of service. A college advising office may have its own staff progression. Look for program size, staff responsibility, budget authority and reporting in the manager's classification. Check whether the employer actually recognizes a broader assignment in its grade rather than simply adding duties. A step placement, promotion process and grant budget can each constrain how compensation changes."
+    },
+    {
+      "id": "pay-low-scope",
+      "question": "What should I look for if I want to build skills that transfer later?",
+      "answer": "A counseling or advising job limited to routing appointment requests offers little practice in mapping options and checking follow-up. A program job limited to extracting spreadsheet totals can leave you outside staffing, budget reviews and service evaluation. Ask what work the role completes from discovery to follow-up, who reviews it and who can describe its impact during a promotion or future search."
+    },
+    {
+      "id": "pay-compare",
+      "question": "How do I compare a school-year job with a larger annual management offer?",
+      "answer": "Build a local twelve-month budget with expected work hours, guaranteed cash, any additional coverage and the calendar for paid leave. Add the portion of health coverage and retirement paid by the employer. Model an unpaid school break or a grant ending on its stated date. Compare net transportation and training costs, and note what happens when you change employers, especially if service or retirement credits matter."
+    },
+    {
+      "id": "ai-in-2026",
+      "question": "What can software and AI help with in 2026?",
+      "answer": "An approved appointment system can flag overdue follow-up and a report can count repeated synthetic or authorized identifiers by rule. A drafting tool can help edit a public workshop description. The counselor verifies eligibility information, communication scope and a participant’s choice. The manager checks the data definitions, privacy boundaries and staff and budget authorization. A generated summary cannot verify that a service was actually completed."
+    },
+    {
+      "id": "transition",
+      "question": "Can school counselors or career advisors progress into community management?",
+      "answer": "Yes, when they can show program operations beyond individual appointments. Document how you designed workshops, resolved capacity constraints or used aggregate results to change a service. A community manager interested in school counseling has a separate state credential path and should check supervised preparation. Campus positions may value planning, referral coordination and relevant advising work under different hiring criteria."
+    },
+    {
+      "id": "authority",
+      "question": "Does a service manager ever see individual clients?",
+      "answer": "Yes. A small organization may give a manager some direct service or referral work. The distinction is the manager’s responsibility for program staffing, resources and effectiveness and the counselor’s responsibility for guidance and follow-up under the position's authority. Verify workload split, supervision and record access for any job that includes both."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "wage-data",
+      "title": "May 2025 U.S. and state wage data",
+      "links": [
+        {
+          "label": "National wages, 21-1012.00",
+          "href": "https://www.onetonline.org/link/localwages/21-1012.00",
+          "note": "Annual wage table, 10th through 90th percentile. Read the reported BLS category in the attribution."
+        },
+        {
+          "label": "National wages, 11-9151.00",
+          "href": "https://www.onetonline.org/link/localwages/11-9151.00",
+          "note": "Annual wage table, 10th through 90th percentile. Read the reported BLS category in the attribution."
+        },
+        {
+          "label": "CA median, 21-1012.00",
+          "href": "https://www.onetonline.org/link/localwages/21-1012.00?st=CA",
+          "note": "State annual wage table, median column."
+        },
+        {
+          "label": "CA median, 11-9151.00",
+          "href": "https://www.onetonline.org/link/localwages/11-9151.00?st=CA",
+          "note": "State annual wage table, median column."
+        },
+        {
+          "label": "NY median, 21-1012.00",
+          "href": "https://www.onetonline.org/link/localwages/21-1012.00?st=NY",
+          "note": "State annual wage table, median column."
+        },
+        {
+          "label": "NY median, 11-9151.00",
+          "href": "https://www.onetonline.org/link/localwages/11-9151.00?st=NY",
+          "note": "State annual wage table, median column."
+        },
+        {
+          "label": "BLS survey technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "May 2025 survey definitions, straight-time wages and excluded workers or compensation."
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Roles, state credentials and campus advising",
+      "links": [
+        {
+          "label": "BLS school and career counselors and advisors",
+          "href": "https://www.bls.gov/ooh/community-and-social-service/school-and-career-counselors.htm",
+          "note": "Duties, setting, preparation and group scope."
+        },
+        {
+          "label": "BLS social and community service managers",
+          "href": "https://www.bls.gov/ooh/management/social-and-community-service-managers.htm",
+          "note": "Direct service, staff coordination, programs and preparation."
+        },
+        {
+          "label": "CUNY Academic Advisement",
+          "href": "https://www.cuny.edu/about/administration/offices/student-success-initiatives/academic-advisement-offices/",
+          "note": "Local college advisory role and planning responsibilities."
+        },
+        {
+          "label": "CCNY DegreeWorks",
+          "href": "https://www.ccny.cuny.edu/registrar/degreeworks",
+          "note": "Public descriptions of audit and advising functions."
+        },
+        {
+          "label": "California CTC PPS",
+          "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-606c/",
+          "note": "California prepared School Counseling route."
+        },
+        {
+          "label": "NYSED School Counselor certification requirements",
+          "href": "https://www.nysed.gov/teaching-initiatives/school-counselor-certificate-and-content-specialty-test-cst-requirements",
+          "note": "Individual Evaluation pathway and practicum and internship sections."
+        },
+        {
+          "label": "Federal Student Aid guide to evaluating offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Aid and net cost before borrowing."
+        }
+      ]
+    },
+    {
+      "id": "program",
+      "title": "Public workforce program examples",
+      "links": [
+        {
+          "label": "California Workforce Development Board grantee guidance",
+          "href": "https://cwdb.ca.gov/cwdb-home/grant-information/grantee-guidance/",
+          "note": "Grant administration and CalJOBS reporting references."
+        },
+        {
+          "label": "California Workforce Development Board reporting toolkit",
+          "href": "https://cwdb.ca.gov/wp-content/uploads/sites/43/2026/01/2026_01_16_Data-Reporting-Toolkit.pdf",
+          "note": "January 2026, PDF page 6, program reporting scope."
+        },
+        {
+          "label": "New York City 2024–25 employment plan",
+          "href": "https://otda.ny.gov/resources/employment-plans/plans/New-York-City-County-EP.pdf#page=72",
+          "note": "Historical provider monitoring, PDF page 72."
+        },
+        {
+          "label": "New York OTDA employment-plan guide",
+          "href": "https://otda.ny.gov/policy/directives/2023/LCM/23-LCM-15-Attachment-B.pdf#page=6",
+          "note": "Historical guidance, PDF page 6, provider evaluation and contracts."
+        },
+        {
+          "label": "IES AI decision protocols",
+          "href": "https://nces.ed.gov/use-work/resource-library/resource/other-resource/helping-district-leaders-make-informed-decisions-about-ai",
+          "note": "Scope of educational decision rights and privacy."
+        }
+      ]
+    },
+    {
+      "id": "service-portfolio-originals",
+      "title": "Public service and contract oversight inputs",
+      "links": [
+        {
+          "label": "Jobs NYC Workforce1 description and schedule",
+          "href": "https://www.nyc.gov/employment/programs/workforce1",
+          "note": "Overview, Eligibility and schedule FAQ. Schedules vary by center."
+        },
+        {
+          "label": "NYC HRA historical employment plan overview",
+          "href": "https://www.nyc.gov/assets/hra/downloads/pdf/news/2024_2025_BIENNIAL_TEMPORARY_ASSISTANCE_AND_SNAP_EMPLOYMENT_PLAN_FOR_NYC.pdf#page=4",
+          "note": "PDF p. 4 for plan scope. For the historical oversight details use the OTDA plan subsection or the supplied public summary."
+        }
+      ]
+    }
+  ]
+}

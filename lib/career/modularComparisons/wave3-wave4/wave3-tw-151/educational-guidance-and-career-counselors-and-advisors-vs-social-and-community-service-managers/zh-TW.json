@@ -1,0 +1,581 @@
+{
+  "pairId": "educational-guidance-and-career-counselors-and-advisors-vs-social-and-community-service-managers",
+  "locale": "zh-TW",
+  "title": "學校生涯輔導教師與職涯顧問 vs 社福與社群服務主管：可用的是群體意向，十五組卻只有十二席",
+  "shortTitle": "學校生涯輔導教師與職涯顧問 vs 社福與社群服務主管",
+  "description": "比較校園職涯和社區服務主管如何處理匿名資源、服務容量及候補。核臺灣的法定角色、聘用報酬及權責。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "第三版工作坊分流卡上，A6 只有十五組意向總數可用。同梯每組占一席，十二席少三席，候補規則還未核。職涯顧問整理通用資源與轉介方向。社福與社群服務主管核容量、人力及候補方案。",
+    "roleA": {
+      "badgeTitle": "學校生涯輔導教師與職涯顧問",
+      "riasecLabel": "何倫 SCE",
+      "aliases": "校園職涯顧問、職涯輔導人員",
+      "keywords": "生涯探索、進路、資源追蹤"
+    },
+    "roleB": {
+      "badgeTitle": "社福與社群服務主管",
+      "riasecLabel": "何倫 ESC",
+      "aliases": "社區方案主管、社福專案主管",
+      "keywords": "服務容量、分流、督導"
+    },
+    "interviewBoundaryTitle": "你想負責一段進路討論，還是一輪服務分配",
+    "interviewBoundaryQuestions": [
+      "工作會負責職涯資源與回饋，或有法定專業輔導聘任？",
+      "職缺主責服務容量、人員與預算，是否同時是法定機構主管？"
+    ],
+    "riasecBoundaryNote": "何倫前三，生涯輔導與職涯顧問是社會、事務、企業，簡碼 SCE。社福主管是企業、社會、事務，簡碼 ESC。兩軌都服務人群，個別支持與整體服務資源是不同責任。"
+  },
+  "topology": {
+    "title": "一份進路工作坊簡表，用途與席次各查原件",
+    "summary": "職涯端按可使用的欄位討論學習或求職選擇，社區端核自己的場次、人力及預算。服務資訊和誰可分配人數，各有責任與書面。",
+    "ariaLabel": "左為職涯資源與同意，右為方案人力與容量，中間為匿名分流卡。",
+    "leftZoneTitle": "職涯輔導先核可用欄位",
+    "leftSteps": [
+      {
+        "title": "確認使用目的",
+        "detail": "選通用求職、進修或就業資源。涉及個別資料時按學校或服務機構授權與流程，不由一筆群體資料回推個人。"
+      },
+      {
+        "title": "提出適用資源與待查",
+        "detail": "查何種資料能分享，列通用資訊、未獲同意項及適用的請示人，需專業介入時交相關服務。"
+      },
+      {
+        "title": "交接保持匿名與角色界線",
+        "detail": "交匿名群體需求與資源方向。實際個別轉介、對外提供資料或聯絡依權責另核。"
+      }
+    ],
+    "centerZoneTitle": "先寫這格是否能用，再寫下一手",
+    "upperBridge": {
+      "title": "職涯",
+      "line1": "匿名總數、通用資源、同意",
+      "line2": "查個別欄的使用是否合法"
+    },
+    "lowerBridge": {
+      "title": "社區",
+      "line1": "場次、容量、候補、權責",
+      "line2": "查何時才可配位"
+    },
+    "rightZoneTitle": "社區服務管理先核資源",
+    "rightSteps": [
+      {
+        "title": "盤人力、席次及服務承擔",
+        "detail": "按方案查受理對象、可用人員、場次和預算。用書面記實際容量與需求來源。"
+      },
+      {
+        "title": "看容量差及資格待核",
+        "detail": "以總件數計數後提出可能調整和候補的待議。未核方案不替任何人排順位。"
+      },
+      {
+        "title": "交主管決定及承辦通知",
+        "detail": "把需求、出席資源、可確認人員與同意的通知方式放入文件，待主管核准後由承辦執行。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列看校園職涯和社區服務管理",
+    "summary": "先看五列的交件、證據、工具、權責和合作對口。展開 2 列查看入行與工時。",
+    "roleAColumn": "學校生涯輔導教師與職涯顧問",
+    "roleBColumn": "社福與社群服務主管",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合入行與工作代價",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "日常交付物",
+        "roleA": "交生涯探索與求職資源、合宜的轉介和匿名後續回饋，讓工作人員能了解下一步。",
+        "roleB": "交方案容量、人員時段、候補及預算等書面紀錄。公開案場和內部分責要查可實際提供的服務。",
+        "defaultVisible": true
+      },
+      {
+        "id": "proof",
+        "dimension": "什麼算有證據",
+        "roleA": "可供該用途使用的群體需求、公共資源、同意和可取用欄。任何個別資料按查閱權限及用途審查。",
+        "roleB": "服務計畫、現有場地、工作人員狀態與資格、容量及主管核可。提出新增一梯要先核人力與預算。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "工作工具",
+        "roleA": "用生涯資料索引、反饋、活動清單和服務資源連結。大專 UCAN 公開說明可核工作方向，診斷和報告工具另需權限。",
+        "roleB": "用預算、時段表、服務量台帳、資源圖和督導紀錄。匿名統計與個案紀錄依規則分開。",
+        "defaultVisible": true
+      },
+      {
+        "id": "limits",
+        "dimension": "誰准用及簽署",
+        "roleA": "職涯承辦按聘用可做一般資源、活動及轉介。法定專業輔導依教育或執業規範，不由一般職稱取得。",
+        "roleB": "方案主管可擬容量、安排資源和督導。社會工作師依證書及執業規範；兒少福利機構主管另適用其資格。",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "通常交給誰",
+        "roleA": "與學校、產業、校友、就業與必要的專業窗口合作。接資料前先核可使用範圍。",
+        "roleB": "與社工、志工、場館、補助機關及第一線服務人員合作，問誰核服務調整、資料分享及預算。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行與作品",
+        "roleA": "以職涯活動、公開資源及轉介紙面作品了解校內或方案職缺。實際聘任、語言及資格仍按原雇主。",
+        "roleB": "可帶匿名預算、容量、權責與服務記錄。若雇主指定社會工作督導、兒少機構或法定執業，另查職缺及其規定。",
+        "defaultVisible": false
+      },
+      {
+        "id": "pressure",
+        "dimension": "工時與工作代價",
+        "roleA": "工作坊、回覆及伴隨活動的時段可能是夜間或假日；個別資料與跨單位交接需要管理。",
+        "roleB": "人手臨時短少、負責緊急調度、計畫期末與訪查都可能累積工時。問責任、值班及加班如何算。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "第三版分流卡的意向和容量各有缺證",
+    "summary": "工作坊尚未分配名額。職涯、方案管理分別寫本輪可用的內部資料及待查。",
+    "triggerLabel": "第三版分流卡：",
+    "triggerBody": "A6 的十五組群體意向只准用總數，聯絡欄未見移交同意。每組占一席，同梯十二席，少三席。候補規則未核。",
+    "triggerCaveat": "A 職涯帶領人核、職涯承辦依核可登；B 方案主管核、服務文管依核可登。無正式分配、資料移交或通知。",
+    "rows": [
+      {
+        "stage": "可用整批意向做通用資源",
+        "roleLabel": "學校生涯輔導教師與職涯顧問",
+        "tone": "roleA",
+        "verifiedFacts": "A6 只有十五組總量可用。",
+        "openGaps": "聯絡欄未見移交同意，問資料保管人。",
+        "actionAndApproval": "職涯帶領人核，職涯承辦依核可登錄。"
+      },
+      {
+        "stage": "登錄少三席及候補待審",
+        "roleLabel": "社福與社群服務主管",
+        "tone": "roleB",
+        "verifiedFacts": "十五組每組占一席，對照同梯十二席，少三席。",
+        "openGaps": "候補規則未核，找方案規則持有人；保留席次原狀。",
+        "actionAndApproval": "方案主管核，服務文管依核可登錄。"
+      },
+      {
+        "stage": "留核內件和後續執行",
+        "roleLabel": "跨單位對口",
+        "tone": "roleB",
+        "verifiedFacts": "第三版僅作內部。",
+        "openGaps": "正式分配、移交與通知均未准。",
+        "actionAndApproval": "收到權責書面核可再排正式工作。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "接手人能查群體欄、容量和權責",
+    "recoveryAcceptanceCriteria": "把匿名意向、每組一席、同梯十二席、少三席、缺證及內件核可人寫在同一張卡。未核分配暫不對外。",
+    "defenseLayerNote": "題面不讀真實個案、聯絡資料或服務紀錄。"
+  },
+  "payAndCerts": {
+    "title": "校內職涯與方案督導用實際聘用資料比",
+    "summary": "學校職涯約用、社福社工、地方政府方案督導與機構主管，各有職務條件和權限。讀職缺原文分清背景。",
+    "salaryHeading": "校內職涯沒有 PSDN 單列，社工及心理是寬組",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本的教育業排除小學以上各級公私立學校，表 17 沒有大專校內職涯職。調查的 7 月人數與平均經常性薪資取 114 年 7 月底在職全時受僱者，全年平均薪資所得取 113 年全年均在職的全時受僱者，含薪資扣繳憑單給付總額及法定不列入薪資課稅的退撫提撥。表 3 社工師、心理專業人員 5,055 人，月平均新臺幣 45,737 元、年平均 64.9 萬元；表 18 社會工作服務業同組 1,954 人，月平均 46,406 元、年平均 63.1 萬元。合組可作服務業背景，不能相減當成同縣市兩職薪差，社福主管未單列。調查排除金門、連江、公共行政業、國防部所屬軍事機關工廠、免辦工商登記的團體福利社或消費合作社、學校實習場所、救濟機關習藝所與監獄人犯作業場所等，也不含部分工時、無酬家屬、自營作業者及未支薪雇主。\n\n臺北市立大學 115 年 11 月 17 日的留臺就業輔導計畫專任助理樣本，學士級 36,300 元起、碩士級 41,500 元起，須照其約用及年終比例。新北市社會局 115 年 10 月 12 日截止的歷史社會工作督導聘用為脫貧方案家庭服務。具社會工作人員滿四年及社工師考試規則的應考資格，原聘第一年從 360 薪點、新臺幣 51,984 元起敘。曾任社會工作人員（師）滿兩年且符合公告的社工師應考資格，另須有社工相關系所碩士以上學歷或社工師執業執照之一，原聘第一年從 376 薪點、54,294 元起敘。兩組金額只適用這次聘用。先分固定、績效、待命及出勤。\n\n月平均與年平均的統計期間及在職條件不同。用同縣市、職級與聘型先用書面保底年額除以全年約定工時，再比實際負擔。把職涯活動、個別追蹤、跨單位會議、緊急排班和報告時間都列入，各自確認固定津貼與條件給付。",
+    "certs": [
+      {
+        "name": "職涯顧問、輔導教師及專業輔導",
+        "officialScope": "《學生輔導法》具名輔導教師適用高級中等以下，專業輔導人員須有臨床心理師、諮商心理師或社會工作師證書並依法進用。",
+        "workplaceBoundary": "大專職涯助理及顧問有一般就業準備、活動和職涯資源，按聘缺及組織程序與法定專業業務分開。",
+        "verificationTips": "查僱用條件、個別資料用途、服務轉介和活動工時。",
+        "officialLinks": [
+          {
+            "label": "學生輔導法",
+            "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL001380",
+            "note": "第 3、6 條，法定輔導職務及分級。"
+          },
+          {
+            "label": "青年發展署 115 年大專職涯輔導補助計畫",
+            "href": "https://www.yda.gov.tw/upload/plan/file/2fdd7f05-419e-402a-9ac6-da5f22914c02.pdf#page=2",
+            "note": "作業須知實體第 1–2 頁，適用對象、目的、類別與作業階段。"
+          },
+          {
+            "label": "臺北市立大學留臺就業輔導專任助理公告",
+            "href": "https://international.utaipei.edu.tw/p/404-1006-135315.php?Lang=zh-tw",
+            "note": "115 年 11 月 17 日，學士／碩士月薪與約用期間。"
+          }
+        ]
+      },
+      {
+        "name": "社會工作師及兒少福利機構主管",
+        "officialScope": "《社會工作師法》規定，通過社會工作師考試並領有證書，才具社工師身分。執業須向執業所在地的直轄市或縣市主管機關登記，領取執業執照，並加入所在地社會工作師公會。",
+        "workplaceBoundary": "《兒童及少年福利機構專業人員資格及訓練辦法》按機構類型定主管資格。早期療育機構的主管可循幼兒教育、社會工作或特殊教育等相關學士途徑，另具兩年以上社會福利相關機關或機構年資，並取得主管人員專業訓練結業證書。一般社區方案管理按雇主和實際場域核責任。",
+        "verificationTips": "核是否有法定執業或機構主管責任、需要什麼書面證明及適用場域。",
+        "officialLinks": [
+          {
+            "label": "新北市社會局社會工作督導徵才",
+            "href": "https://www.sw.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=30a433c31d0e316c137aa0736b88330a&id=dec5a2b78aef6c85",
+            "note": "115 年 9 月 23 日發布，10 月 12 日截止。學歷／檢定要求列資格兩分支，備註第 1 款第（1）（2）目列第一年 360／376 薪點及適用對象。"
+          },
+          {
+            "label": "社會工作師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050125",
+            "note": "第 4、9、12、31 條，證書、執業執照、業務及公會。"
+          },
+          {
+            "label": "兒童及少年福利機構專業人員資格及訓練辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0050013",
+            "note": "第 2、10 至 14 條依機構類型；第 11 條第 1 項第 2 款有早期療育機構主管學士、兩年年資及訓練途徑。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談先問你可以看與可以決定什麼",
+    "interviewChecklistQuestions": [
+      {
+        "label": "資料",
+        "question": "誰核匿名和個別欄的使用？"
+      },
+      {
+        "label": "容量",
+        "question": "多出名額及輪值由主管或機構誰核？"
+      },
+      {
+        "label": "報酬",
+        "question": "非排定時間的活動和臨時服務算幾小時？"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜第三版工作坊分流卡",
+    "summary": "任選職涯或社區主管一軌，寫紙面交接。沒有真名、個別資料或需通知的人。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開職涯及督導材料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "青年發展署 115 年大專職涯輔導補助計畫",
+        "href": "https://www.yda.gov.tw/upload/plan/file/2fdd7f05-419e-402a-9ac6-da5f22914c02.pdf#page=2",
+        "note": "作業須知實體第 1–2 頁，適用對象、目的、類別與作業階段。"
+      },
+      {
+        "label": "新北市社會局社會工作督導徵才",
+        "href": "https://www.sw.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=30a433c31d0e316c137aa0736b88330a&id=dec5a2b78aef6c85",
+        "note": "115 年 9 月 23 日發布，10 月 12 日截止。學歷／檢定要求列資格兩分支，備註第 1 款第（1）（2）目列第一年 360／376 薪點及適用對象。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "共用｜第三版分流卡只交內部，正式分配、資料移交和通知均未准。\n\nA 軌｜A6 的十五組意向只准用總數，未見個別聯絡欄移交同意，問資料保管人。職涯帶領人先核，職涯承辦依核可登錄。\n\nB 軌｜同梯有十五組需求，每組占一席，可用十二席。候補規則未核，問方案規則持有人。方案主管先核，服務文管依核可登錄。",
+    "taskA": {
+      "title": "A 軌｜留匿名資源用途",
+      "instruction": "寫 A6 哪些能用、哪欄待證和找誰。"
+    },
+    "taskB": {
+      "title": "B 軌｜留容量差與候補",
+      "instruction": "算缺幾席，以及候補規則未核時怎麼留紙面。"
+    },
+    "rubricTitle": "每軌核四格",
+    "rubricHeading": "先核共用兩條",
+    "rubricPassRule": "選一路，兩條共用和該軌兩條都具備。",
+    "rubricItems": [
+      "共用：第三版只交內部，正式分配、資料移交和通知未准。",
+      "共用：具名核可人先核，指定承辦依核可登錄。",
+      "A軌：A6 僅准用十五組意向總數。",
+      "A軌：個別聯絡欄未見移交同意，找資料保管人查。",
+      "B軌：十五組每組占一席，同梯十二席，少三席。",
+      "B軌：候補規則未核，向方案規則持有人補證，保留待審。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "第三版先用 A6 已允使用的十五組意向總數備通用資源。個別聯絡欄未見移交同意，我另留待證，請資料保管人查。職涯帶領人核本次內件，職涯承辦依核可登錄，並讓接手者看得出只有總量可用。這張紙只交內部，正式分配、資料移交及通知都沒有批准。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "第三版分流欄列十五組需求，每組占一席，同梯十二席，少三席。我把差額留給方案審閱，不填候補順位，請方案規則持有人補未核的規則。方案主管核內件，服務文管按核可登錄，保留需求與實際獲配的差別。只交內部，正式分配、資料移交與通知仍都未獲批准。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週另造兩種工作坊的紙面成品",
+    "summary": "官方公開場域與規範能直接讀。離線用不同案型、匿名人數與替代時段，不取得學生或社政個案。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "學校生涯輔導教師與職涯顧問",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀青年署補助計畫作業須知的在學對象與合作目的。離線設大專在學與求職準備兩種群體，各給兩份公共資源。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "看臺北市立大學公告的參訪、諮詢與就業活動。離線把一場公開說明、一次諮詢和同意待查分欄，做另案資源卡。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "按《學生輔導法》的發展性輔導及具名專業職務，將匿名求職資源、進路支持與轉介窗口分欄，保留需要授權之用途。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交兩群的資源和一項不供分享的資料類型。讓同學用角色、用途與批准欄核可。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "社福與社群服務主管",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀新北社會工作督導公告的方案、團隊與聘用條件。離線另做上午八席、下午十席的紙面班表，共十八席，十九組匿名需求每組占一席。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "閱讀兒少福利機構主管資格的適用場域。離線將一般社區工作坊及法定機構服務分欄，為後者額外標需核的聘用身分。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "用方案督導公告的方案及相關對口，再增一筆 八席及十席的分梯人力書面不足的狀況，標容量可算、人力待證。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交一份 19 組需求及 18 席的紙面提案，列差額、候補規則與批核。請同學找誰能通知和缺哪項原件。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "從工作坊的服務及人力回到每天會做的事",
+    "summary": "面談查看需查的原件、可提出的選擇，以及下游是否有權改正式決定。",
+    "skillsHeading": "帶作品可以證明",
+    "skillsOptions": [
+      {
+        "id": "support",
+        "track": "roleA",
+        "label": "按群體需求選公開資源",
+        "summary": "把資源、回饋與資料用途分欄。",
+        "interviewQuestions": [
+          "我能主提方案並見回覆嗎？"
+        ]
+      },
+      {
+        "id": "privacy",
+        "track": "roleA",
+        "label": "知道哪些欄位留待許可",
+        "summary": "一頁寫同意範圍和轉介。",
+        "interviewQuestions": [
+          "誰核個別資料何時能移交？"
+        ]
+      },
+      {
+        "id": "capacity",
+        "track": "roleB",
+        "label": "能列服務容量與人力",
+        "summary": "用名額、時段與同意檢核。",
+        "interviewQuestions": [
+          "我可比較增梯方案還是只抄排班？"
+        ]
+      },
+      {
+        "id": "elig",
+        "track": "roleB",
+        "label": "有分法定和方案責任",
+        "summary": "用雇主職缺及具名資格說清分責。",
+        "interviewQuestions": [
+          "依法執業及方案督導如何安排？"
+        ]
+      }
+    ],
+    "conditionsHeading": "先談工作代價",
+    "conditionsOptions": [
+      {
+        "id": "event",
+        "track": "roleA",
+        "label": "接受方案工作時段",
+        "summary": "先核晚間、假日與回訪工作。",
+        "interviewQuestions": [
+          "這些時間會如何計入？"
+        ]
+      },
+      {
+        "id": "staff",
+        "track": "roleB",
+        "label": "願意處理現場資源不足",
+        "summary": "問備援、人員資格和服務量的限制。",
+        "interviewQuestions": [
+          "跨區支援是否有補償？"
+        ]
+      },
+      {
+        "id": "role",
+        "track": "roleB",
+        "label": "可負責書面審閱",
+        "summary": "核是否需要簽責及是否有代理。",
+        "interviewQuestions": [
+          "出勤責任與方案額外給付怎樣寫？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請對方回放一輪有缺額的工作坊，看原件、提方案和核決有哪些是聘缺主責。"
+    ],
+    "crossTrackNote": "職涯顧問交可用的探索及資源，主管交可做的服務人力和容量建議。",
+    "offlinePrintHint": "寫一個匿名數、缺一份原件和有權的人。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "探索生涯支持及服務管理",
+        "description": "看看喜歡做資源與引導或方案統籌。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核工作方式與條件",
+        "description": "比較夜間活動、分流及人力壓力。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "繼續看其他就業和社福職務",
+        "description": "從角色及證明找差異。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "把權限與支持問題留下",
+        "description": "記工作坊、資料用途和容量。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "學校生涯輔導教師與職涯顧問職業檔案",
+        "href": "/zh-TW/career/jobs/educational-guidance-and-career-counselors-and-advisors"
+      },
+      {
+        "label": "社福與社群服務主管職業檔案",
+        "href": "/zh-TW/career/jobs/social-and-community-service-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "same",
+      "question": "兩職都幫青年找資源，每天有什麼不同？",
+      "answer": "職涯顧問關注意向、探索與資源，社福主管關注可提供的人力、服務容量及方案是否達目標。先問該職能決定的事情。"
+    },
+    {
+      "id": "pay",
+      "question": "校內職涯和方案督導薪資怎麼核？",
+      "answer": "問本薪範圍、保證津貼、年終、續聘和輪值。定級調薪核年資、是否主責諮詢或督導及專案。拿最近一案查原件、提方案及見核決，辨只填表轉通知。同縣市、職級及聘別算保底與有效工時。"
+    },
+    {
+      "id": "qual",
+      "question": "社福主管一定要社會工作師證嗎？",
+      "answer": "一般方案管理依職缺核服務、人力與督導責任。若兼任法定機構主管，需按場域查資格。早期療育機構的主管可循幼兒教育、社會工作或特殊教育等相關學士途徑，另具兩年以上社會福利相關機關或機構年資，並取得主管人員專業訓練結業證書。若以社工師執業，另須經考試領證、向執業所在地主管機關登記領執照，並加入所在地公會。"
+    },
+    {
+      "id": "data",
+      "question": "有十五組意向，就可以把聯絡欄給服務團隊嗎？",
+      "answer": "總數允許不代表個別欄可移交。先查目的、同意及有權人，可先整理通用資訊與匿名需求。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能幫忙排服務名額與評估需求嗎？",
+      "answer": "可幫彙整允許的匿名總量、檢查容量或排版通用資源。實際資格、資料同意、候補與通知由負責人核。"
+    },
+    {
+      "id": "capacity",
+      "question": "十二席少三席，能把最後三組直接放候補嗎？",
+      "answer": "紙面差額能提示需要方案。候補資格、順位、人力及告知尚須按規則與批准；案件只寫待審，不替任何人排隊。"
+    },
+    {
+      "id": "study",
+      "question": "表 18 的平均代表社福主管嗎？",
+      "answer": "社工師、心理專業人員是實際調查的寬職類，與方案主管不等同。用雇主原件和實際責任核主管給付。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "a",
+      "title": "A 軌職務與試做原證",
+      "links": [
+        {
+          "label": "學生輔導法",
+          "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL001380",
+          "note": "第 3、6 條，法定輔導職務及分級。"
+        },
+        {
+          "label": "青年發展署 115 年大專職涯輔導補助計畫",
+          "href": "https://www.yda.gov.tw/upload/plan/file/2fdd7f05-419e-402a-9ac6-da5f22914c02.pdf#page=2",
+          "note": "作業須知實體第 1–2 頁，適用對象、目的、類別與作業階段。"
+        },
+        {
+          "label": "臺北市立大學留臺就業輔導專任助理公告",
+          "href": "https://international.utaipei.edu.tw/p/404-1006-135315.php?Lang=zh-tw",
+          "note": "115 年 11 月 17 日，學士／碩士月薪與約用期間。"
+        },
+        {
+          "label": "教育部 UCAN 教學規劃公開說明",
+          "href": "https://ucan.moe.edu.tw/application/application_2_2_1.aspx",
+          "note": "讀職涯進路、核心能力、課程地圖說明；教師應用工具另需登入。"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "title": "B 軌職務與試做原證",
+      "links": [
+        {
+          "label": "新北市社會局社會工作督導徵才",
+          "href": "https://www.sw.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=30a433c31d0e316c137aa0736b88330a&id=dec5a2b78aef6c85",
+          "note": "115 年 9 月 23 日發布，10 月 12 日截止。學歷／檢定要求列資格兩分支，備註第 1 款第（1）（2）目列第一年 360／376 薪點及適用對象。"
+        },
+        {
+          "label": "社會工作師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050125",
+          "note": "第 4、9、12、31 條，證書、執業執照、業務及公會。"
+        },
+        {
+          "label": "兒童及少年福利機構專業人員資格及訓練辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0050013",
+          "note": "第 2、10 至 14 條依機構類型；第 11 條第 1 項第 2 款有早期療育機構主管學士、兩年年資及訓練途徑。"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "職類與行業薪資",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查合訂本",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "合訂本 PDF 12、表 3 PDF 31、表 18 PDF 165 社會工作服務業。"
+        }
+      ]
+    }
+  ]
+}

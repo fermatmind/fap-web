@@ -1,0 +1,579 @@
+{
+  "pairId": "choreographers-vs-producers-and-directors",
+  "locale": "zh-TW",
+  "title": "舞蹈編創與排練指導 vs 製作人與導演：這版舞段還能保留，還是得請製作重排轉場",
+  "shortTitle": "舞蹈編創與排練指導 vs 製作人與導演",
+  "description": "以臺灣小劇場為例，對照編舞、導演與製作如何處理走位、技術會議、時間窗口及報酬。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "舞段有一條路線還要覆核，道具及撤場又會吃掉轉場時間。編創把動作、隊形和舞者準備做成可排版本。製作人從人力、預算與場地排可行方案，導演核作品整體及場次呈現。小團隊可兼任，進場與改窗口仍要找場館或有權角色。先問職缺要你主責哪一種決定。",
+    "roleA": {
+      "badgeTitle": "舞蹈編創與排練指導",
+      "riasecLabel": "何倫 ASE",
+      "aliases": "編舞、舞作創作、排練指導",
+      "keywords": "走位、舞者動作、道具清點"
+    },
+    "roleB": {
+      "badgeTitle": "製作人與導演",
+      "riasecLabel": "何倫 AEC",
+      "aliases": "劇場製作人、演出導演、節目製作",
+      "keywords": "轉場、通告表、預算、場館"
+    },
+    "interviewBoundaryTitle": "看誰能改動作，誰能改檔期",
+    "interviewBoundaryQuestions": [
+      "排練版本是由你核，還是只協助帶舞者？",
+      "製作與導演分別核哪份通告，各由誰對接場館和預算？"
+    ],
+    "riasecBoundaryNote": "舞蹈編創前三為藝術、社會、企業。製作人與導演前三為藝術、企業、事務。先拿一頁作品試做，任用與授權仍看契約。"
+  },
+  "topology": {
+    "title": "舞者走位能交，整場轉場還要跨組核定",
+    "summary": "編創寫場形與舞者如何保持動作；導演確認整場目的，製作核場館、組別和現實時間。把同一版本傳給舞監，避免排練用的是一套，通告是另一套。",
+    "ariaLabel": "左排練走位、右製作與導演核時間，中間交排練限制和版本。",
+    "leftZoneTitle": "編創交可重做的舞段",
+    "leftSteps": [
+      {
+        "title": "讀場形",
+        "detail": "先查入口、退出、集合點和可用區域。即使同一支舞，換場也可能得改準備和隊形。"
+      },
+      {
+        "title": "拆出未核路線",
+        "detail": "為較複雜的變化留安全覆核與提醒，做在不影響要呈現的重點。"
+      },
+      {
+        "title": "準備可對照的替案",
+        "detail": "將準備時間、舞者出入、道具交還與未決分開，交排練負責人。"
+      }
+    ],
+    "centerZoneTitle": "換版本也要更新走位與通告",
+    "upperBridge": {
+      "title": "排練交製作",
+      "line1": "兩條走位、現場未知和所需時間",
+      "line2": "留排練負責人及可替代方案"
+    },
+    "lowerBridge": {
+      "title": "製作回舞監",
+      "line1": "技術會議、場館時段和最後核准",
+      "line2": "把等待與未核如實列在交班"
+    },
+    "rightZoneTitle": "製作排窗口，導演核呈現",
+    "rightSteps": [
+      {
+        "title": "盤人和時間",
+        "detail": "以通告表記進場、演出及撤場窗口，問哪段可以並行、哪段場地要求先後。"
+      },
+      {
+        "title": "問整體呈現",
+        "detail": "導演看剪或換哪段會影響主題、表演及理解，製作同步查人力與費用影響。"
+      },
+      {
+        "title": "送場館與各組",
+        "detail": "確認目前僅備案、已核文件或已核演出。變動寫新時間、影響和需通知的人。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列核舞段與製作轉場的責任",
+    "summary": "五列先看交付、合作、工具、現場代價及權責。展開其餘 2 列看入行及長期責任。",
+    "roleAColumn": "舞蹈編創與排練指導",
+    "roleBColumn": "製作人與導演",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合入行與長期責任",
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "交付差異",
+        "roleA": "交動作、隊形、走位圖、排練版次、道具進退及舞者回覆。真正要讓同一組舞者能連做兩次，再記哪一段因場形要改，讓替補也能接。",
+        "roleB": "交製作進度、人力及預算、場館通告、演出及導演整體意圖。製作人管到預算及窗口，導演可核作品呈現、表演與轉場語意。誰管舞監需看個案。",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "一線合作",
+        "roleA": "舞者準備、排練助理、排練場館、服裝道具等都會影響動作。排練前逐組把來得及熟悉的內容和需要另練的段落說明。",
+        "roleB": "與製作管理、導演、各設計、舞監、技術、前台與場館共同協作。若演出和另一檔共用場地，要整理前後場次及無法並行的用量。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "現場工具與欄位",
+        "roleA": "可用排練記錄、平面圖、畫線或道具清點表。在紙上看舞者前進、停留與退出。出入口尺寸與場形照公開資料和現場確認，不能憑排練影片認定。",
+        "roleB": "用通告表、人力表、預算試算、技術會議紀錄和場館裝撤資訊。交接記誰收到哪版、用哪段窗口、有何其他成本，並保留場地和權責待確認。",
+        "defaultVisible": true
+      },
+      {
+        "id": "pressure",
+        "dimension": "時間代價",
+        "roleA": "展演可以集中夜間和週末，排練與其他班次會撞。修改隊形不只改一張圖，還要讓全組熟悉。作品遠赴其他場地重排需確認差旅、裝臺和排練工時。",
+        "roleB": "預算、人力和場租危及時程時，製作須調整；導演則要判斷哪些內容可以縮。演出時段固定仍可能增加協調和候場。問多場、加班和臨時撤場的給付。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "核決界線",
+        "roleA": "編創可決定動作版本與排練重點，場館及特定技術檢核由有權角色處理。確定安全條件與場地適配後，才更新正式通告並回到舞者。",
+        "roleB": "製作可提窗口或人力調整，導演可確認縮段後的呈現。正式改時段、增加預算、進場或公開演出依場館和書面授權，不以小組同意代替。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "學歷、作品及相鄰入口",
+        "roleA": "雲門 2025 舞者甄選列舞蹈系所畢業或應屆，屬舞者入口而非編舞學位。編舞可展示作品、排練協作及場地變更。公開編舞計畫亦有邀請形式。",
+        "roleB": "歌劇院舞監助理培訓的任務是場館執行、器材與技術協作，屬製作相鄰入口。製作及導演可交通告、預算、影響與執行紀錄，學歷或經驗以各聘缺。",
+        "defaultVisible": false
+      },
+      {
+        "id": "progress",
+        "dimension": "累積成長",
+        "roleA": "從排練協作到主責改編，需能解釋動作和不同空間的變化。問下一套作品是否能一起做編創，演出後誰整理可再用的段落。",
+        "roleB": "能從一項執行升到具整體責任，要連結預算、人員、前置、排練與演出。問每次改動能否直接見導演及場館，是否有金額或授權上限。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "短排前兩個轉場方案，只有一個在窗口內",
+    "summary": "情境模擬。舞段路線和製作轉場各有可用方案，兩份交接都只待書面核定。",
+    "triggerLabel": "第二版技術協調紙：",
+    "triggerBody": "原走位 S1 道具離場路線未確認。S2 改留原出口及道具位置，供排練審閱。窗口 18:25 到 18:55，準備 12 分、撤出 6 分，兩案轉場分別 10 和 16 分。",
+    "triggerCaveat": "題內舞監核交件，製作助理登錄。場館未核更換時段，任何正式進場均未核准。",
+    "rows": [
+      {
+        "stage": "編創比較走位",
+        "roleLabel": "舞蹈編創與排練指導",
+        "tone": "roleA",
+        "verifiedFacts": "S2 保留原出口及道具位置。",
+        "openGaps": "S1 的道具離場仍未確認，不當已可用。",
+        "actionAndApproval": "先送 S2 供審，排練負責人問道具對口確認 S1。"
+      },
+      {
+        "stage": "製作算共用窗口",
+        "roleLabel": "製作人與導演",
+        "tone": "roleB",
+        "verifiedFacts": "窗口 30 分鐘，短案 28 分，長案 34 分。",
+        "openGaps": "長案超四分鐘，未核准延時，也尚無實地回報。",
+        "actionAndApproval": "製作送短案供審，長案需回場館及導演確認可否另排。"
+      },
+      {
+        "stage": "留下書面交接",
+        "roleLabel": "製作人與導演",
+        "tone": "roleB",
+        "verifiedFacts": "第二版可查文件與後續窗口。",
+        "openGaps": "尚未正式進場，時段也未獲准更改。",
+        "actionAndApproval": "舞監核交件，製作助理登錄。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "下一班能知道哪件可交審",
+    "recoveryAcceptanceCriteria": "兩份交接寫版號、剩餘時間或走位證據、確認人及未核事項。通告與正式啟用仍按有權角色。",
+    "defenseLayerNote": "備案、書面核交與正式實行分別留時間，後續才不會因為表上出現就當已批准。"
+  },
+  "payAndCerts": {
+    "title": "臺灣舞蹈與製作薪資分工作、聘用和窗口",
+    "summary": "舞團、場館及製作公司計薪與委託各自不同。先區分長聘、個人接案、團體製作服務費。",
+    "salaryHeading": "導演有合組統計，藝術同業留缺值",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本表 3，114 年 7 月底在職的全時受僱員工，其 7 月平均經常性薪資中，表演藝術人員（含演員、配音員）新臺幣 36,739 元，電影、舞台及有關導演與製作人 48,741 元。表 19 藝術、娛樂及休閒服務業的表演藝術人員是 36,512 元，導演與製作人合組的該業總計未提供數字。表 3 的合列包含跨業別的導演與製作人，沒有獨立劇場導演行情，編舞亦未單列。排除金門、連江與公共行政業，亦排除自營作業者、無酬家屬、未領薪雇主、部分工時與個人接案等。另排除國防部各軍事機關的工廠、免工商登記的福利社與學校實習場所等。\n\n編創可按場次、排練、創作與重演談；受僱可有固定本薪及津貼。製作及導演可按月、階段或整案報價，問前置會議、增場、場勘、出差、縮案或重拍如何計。製作費可包含器材及第三方人力，不能整筆當個人薪資。固定與浮動、票房與權利金都先分開。\n\n同城同規模且同聘用形式，用固定、保證場次及交付期限算本期下限，再比交通、排練、裝撤場與各輪修訂時數。官方 113 年全年薪資所得只計全年均在職的全時受僱員工，與 114 年 7 月底的人群不同。別以一場或一個月直接推年所得。",
+    "certs": [
+      {
+        "name": "場館技術安排要照正式文件",
+        "officialScope": "臺中國家歌劇院的場地空間管理包括技術會議、場地使用與更動。",
+        "workplaceBoundary": "該場館使用人須依規則與簽約關係核時間。單一職稱不直接決定可否改場或動用設備。",
+        "verificationTips": "問場館窗口、技術會議、裝撤時段與替代方案。",
+        "officialLinks": [
+          {
+            "label": "歌劇院管理要點",
+            "href": "https://www.npac-ntt.org/dispUploadBox/PJ-/Ckeditor/20221213094024304.pdf#page=8",
+            "note": "場館使用及技術會議。"
+          }
+        ]
+      },
+      {
+        "name": "職稱對照與初篩",
+        "officialScope": "雲門舞者甄選是相鄰表演入口；歌劇院舞監助理是相鄰場館技術入口。",
+        "workplaceBoundary": "編舞、製作與導演的初篩依雇主、委託型態和作品。莫將特定甄選規定當成法定共通資格。",
+        "verificationTips": "用近期作品的隊形更動或通告變更向對方問實際責任。",
+        "officialLinks": [
+          {
+            "label": "雲門舞者甄選",
+            "href": "https://www.cloudgate.org.tw/news/1527",
+            "note": "2025特定甄選。"
+          },
+          {
+            "label": "歌劇院舞監助理招募培訓",
+            "href": "https://www.npac-ntt.org/blog/c-U6umJPtQ8Lv",
+            "note": "場館技術實務入口。"
+          }
+        ]
+      },
+      {
+        "name": "受僱與委託作品的利用",
+        "officialScope": "《著作權法》就受僱及出資完成作品有不同安排，授權依約定範圍。",
+        "workplaceBoundary": "因改排、錄影或巡演要另查作品使用、資料分享與核准，不以已完成排練作為憑證。",
+        "verificationTips": "查權利人、用途、期間及約定要提供的成果。",
+        "officialLinks": [
+          {
+            "label": "著作權法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017",
+            "note": "第11、12、37條。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談問清楚預算、工作時間與發包",
+    "interviewChecklistQuestions": [
+      {
+        "label": "工時",
+        "question": "備案、技術檢討、等待及臨時跨場怎麼計？"
+      },
+      {
+        "label": "權限",
+        "question": "走位改過、場地延後兩者誰各自核可？"
+      },
+      {
+        "label": "保障",
+        "question": "拍板的排練或演出取消時，費用如何約定？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "用四週交一次走位改案或可核的製作通告",
+    "summary": "讀臺灣演出及場館公開材料，以紙地圖和示意數搭配。不需要進場、看未公開文件或買票。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "舞蹈編創與排練指導",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀小事製作年度製作的編舞及表演分工，替自訂小段寫四位角色及兩個進退場點。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀歌劇院技術資料的排練空間公開說明，只借空間尺度與圖示，做原場形和改場形的兩份簡圖。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀雲門工作計畫中邀請編舞家做短篇的段落，為自訂舞段寫排練版本與保留核心動作。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "用小事製作節目分工列三項回覆點，交走位改版、道具和待覆核一頁，找同學角色扮演審。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "製作人與導演",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀歌劇院行政人才培育簡章所列劇場製作、預算、合約，做三列自訂製作清單與核決。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀歌劇院場地要點內的技術會議，做誰可調動時段的書面表。把紙面窗口 18:25 至 18:55 寫入，另設已備與已核欄。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀小事製作節目頁所列製作人、執行製作及舞台監督。用這三個角色做自己的通告，列短案、長案時間及不能併做的條件，核件仍照題面角色。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "再看歌劇院場地管理文件的調整與核可，完成轉場備忘，讓同學只拿紙能重算剩餘或超時。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "先分你想做的製作、表演與安排",
+    "summary": "工作跨組會影響工時，請用作品和問題辨認自己接得住哪一步。",
+    "skillsHeading": "可帶去面談的交件",
+    "skillsOptions": [
+      {
+        "id": "layout",
+        "track": "roleA",
+        "label": "能解釋走位和變體",
+        "summary": "同樣目的可用兩條路徑，各列影響。",
+        "interviewQuestions": [
+          "改版後舞者怎麼收到正確版本？"
+        ]
+      },
+      {
+        "id": "inventory",
+        "track": "roleA",
+        "label": "把舞者與道具進退分開",
+        "summary": "作品、隊形與空間條件均能回查。",
+        "interviewQuestions": [
+          "哪一組能覆核路線？"
+        ]
+      },
+      {
+        "id": "budget",
+        "track": "roleB",
+        "label": "能把通告和成本互相連起來",
+        "summary": "能寫清延時、人力、加租與退場。",
+        "interviewQuestions": [
+          "製作端可以核哪種異動？"
+        ]
+      },
+      {
+        "id": "direct",
+        "track": "roleB",
+        "label": "能寫替案不遺漏藝術目的",
+        "summary": "改動時保留最重要一段並向設計說明。",
+        "interviewQuestions": [
+          "創作、導演和舞監最後如何確認？"
+        ]
+      }
+    ],
+    "conditionsHeading": "希望問明的工作安排",
+    "conditionsOptions": [
+      {
+        "id": "travel",
+        "track": "roleA",
+        "label": "能承擔異地與不同舞者的排練",
+        "summary": "演出外還有候場、翻排與道具排程。",
+        "interviewQuestions": [
+          "誰處理晚到與臨時替補？"
+        ]
+      },
+      {
+        "id": "dependencies",
+        "track": "roleB",
+        "label": "能承擔不同組的衝突",
+        "summary": "場館、技術、人力與原編排可能同時變。",
+        "interviewQuestions": [
+          "無法並行時誰決定取捨？"
+        ]
+      },
+      {
+        "id": "deadline",
+        "track": "roleB",
+        "label": "可做現場之外的行政確認",
+        "summary": "更改時段之前，需要確定通知人和證明。",
+        "interviewQuestions": [
+          "同組何時結清加排與交通？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "能否用公開資料舉例，最近一次改短的排練與正式演出各由誰核？"
+    ],
+    "crossTrackNote": "同一件作品的雙重角色要能分清工作範圍及核決。面談留一紙記核何種預算及時間。",
+    "offlinePrintHint": "寫一項可以練的材料，以及一題最直接的工作限制。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：兩張走位紙和一個三十分鐘窗口",
+    "summary": "選走位或製作一軌。先按離線卡寫可送審和未決，完成再和樣答核。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開場館行政說明：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "歌劇院場地管理要點",
+        "href": "https://www.npac-ntt.org/dispUploadBox/PJ-/Ckeditor/20221213094024304.pdf#page=8",
+        "note": "借技術會議和時段核可，紙面資料在下方。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "第二版協調紙。S1 原走位的道具離場路線未確認，由排練負責人找道具對口。S2 保留原出口及道具位置，可送排練審閱。製作窗口 18:25 到 18:55；準備 12 分、撤出 6 分，與轉場順序串行。短案轉場 10 分、長案 16 分。長案如要另排須找場館及導演。本次舞監核交件，製作助理依核可登錄。正式進場及延時均未核准。",
+    "taskA": {
+      "title": "A 軌｜交走位版本與待查",
+      "instruction": "寫哪案可送、哪案欠何證及誰查，加核可交接。"
+    },
+    "taskB": {
+      "title": "B 軌｜交轉場算表",
+      "instruction": "算窗口及兩案用時，說明可提何案、誰核長案，不把送審寫成開始。"
+    },
+    "rubricTitle": "每一軌各核四條",
+    "rubricHeading": "共用兩項和本軌兩項",
+    "rubricPassRule": "共用兩項加本軌兩項。正式開始仍要核准。",
+    "rubricItems": [
+      "共用：第二版，正式進場和延時皆未核。",
+      "共用：舞監先核交件，製作助理依核可登錄。",
+      "A軌：S2 保留原出口及道具位置，列可送排練審閱。",
+      "A軌：S1 離場路線未明，排練負責人找道具對口。",
+      "B軌：18:25 至 18:55 共 30 分，短案 28 分，可提。",
+      "B軌：長案 34 分、超 4 分，另排找場館及導演。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "第二版走位交接列兩案。S2 保留原出口及道具位置，已可列為送排練審閱的版本。S1 道具離場路線未確認，請排練負責人向道具對口查，再把結果附回原圖。舞監先核本次書面交件，製作助理依核可登錄，正式進場及延時皆未核准。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "第二版窗口十八時二十五到五十五分，共三十分鐘。準備十二分、撤出六分，短案加轉場十分，共二十八分，可提審。長案加十六分共三十四分，超四分，請場館與導演確認另排。舞監先核交件，製作助理登錄，正式進場和延時皆未核。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "找你願意處理的排練事",
+        "description": "比較設動作、審整體與排時段的興趣。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "整理工作條件偏好",
+        "description": "用工時、體力、跨組與等核對照兩職。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "換看節目或技術職務",
+        "description": "進一步對比同場工作角色。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "寫下一頁可以展示的作品",
+        "description": "留下走位、通告或預算問題。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "舞蹈編創與排練指導職業檔案",
+        "href": "/zh-TW/career/jobs/choreographers"
+      },
+      {
+        "label": "製作人與導演職業檔案",
+        "href": "/zh-TW/career/jobs/producers-and-directors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "編創和製作人與導演可以由同一人做嗎？",
+      "answer": "可以依團隊工作分配兼任。仍須把編舞動作、導演呈現與製作時程或預算分開寫，場館和技術權責另依規則。"
+    },
+    {
+      "id": "pay",
+      "question": "同城同規模的費用、定級及工時怎麼問？",
+      "answer": "先拆固定月薪、每場或分期費、排練、交通與加場。定級看是否主責整段編創、隊形修訂、導演呈現、簽通告或管預算。請主管拿近期改場或改舞段的例子，問自己能否提出備案和見到核決，辨認只填時段或轉通知的職缺。按同城、同規模、同聘別算保障收入與有效工時。"
+    },
+    {
+      "id": "experience",
+      "question": "場館需要證照或學位才能擔任編舞或製作？",
+      "answer": "先核具體徵件、聘用與場館。舞團有相鄰舞者入口，場館亦有舞監助理培訓；作品及履歷可提改版原因，避免從單次門檻推所有編舞及製作。"
+    },
+    {
+      "id": "place",
+      "question": "技術會議可以直接改已訂的演出時間嗎？",
+      "answer": "會議可確認需求及提替代。正式調整由有權者照場館及契約處理。交接明列待核和誰負責通知。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能幫忙寫通告或走位嗎？",
+      "answer": "可協助整理不涉私密的排練筆記、做時間表及檢查遺漏。安全、場館及人力可行性、藝術取捨和誰核准仍靠正式權責與現場。"
+    },
+    {
+      "id": "evidence",
+      "question": "沒有演出紀錄，什麼紙面作品可展示？",
+      "answer": "用兩張走位或兩個可重算的轉場方案。交一紙讓人能找到角色、判斷受限時間與待覆核，並把模擬和真實履歷分開。"
+    },
+    {
+      "id": "approval",
+      "question": "通告已備妥，舞者是否可以進場？",
+      "answer": "準備表已到和場館、舞監正式准入分開。先請當班有權窗口確認，同步核使用或材料限制，再依核可通知。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "公開劇場實務",
+      "links": [
+        {
+          "label": "小事製作年度製作",
+          "href": "https://www.opentix.life/event/2092150277024677889",
+          "note": "公開分列製作人、執行製作及舞台監督。"
+        },
+        {
+          "label": "雲門工作計畫",
+          "href": "https://www.cloudgate.org.tw/sites/default/files/u1028/113.pdf#page=6",
+          "note": "舞蹈創作平台。"
+        },
+        {
+          "label": "歌劇院組織架構",
+          "href": "https://www.npac-ntt.org/about/organization",
+          "note": "舞監及設計分工。"
+        },
+        {
+          "label": "歌劇院舞監助理招募培訓",
+          "href": "https://www.npac-ntt.org/blog/c-U6umJPtQ8Lv",
+          "note": "相鄰培訓。"
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "進場、排練與製作材料",
+      "links": [
+        {
+          "label": "歌劇院場館技術資料",
+          "href": "https://www.npac-ntt.org/venuehire/technical/c-nsMq2dkt6Xe",
+          "note": "不同排練空間。"
+        },
+        {
+          "label": "歌劇院場地管理要點",
+          "href": "https://www.npac-ntt.org/dispUploadBox/PJ-/Ckeditor/20221213094024304.pdf#page=8",
+          "note": "技術會議及場地。"
+        },
+        {
+          "label": "歌劇院藝術行政人才培育簡章",
+          "href": "https://www.npac-ntt.org/dispUploadBox/PJ-/Ckeditor/20260416101722889.pdf#page=1",
+          "note": "劇場製作、預算與合約。"
+        }
+      ]
+    },
+    {
+      "id": "law",
+      "title": "臺灣薪資及適用權利",
+      "links": [
+        {
+          "label": "勞動部114年職類別薪資調查",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "表3及19。"
+        },
+        {
+          "label": "著作權法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017",
+          "note": "第11、12、37條。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,598 @@
+{
+  "pairId": "customer-service-representatives-vs-postal-service-mail-carriers",
+  "locale": "en",
+  "title": "Customer Service Representatives vs. Postal Mail Carriers: Resolve a Question or Deliver the Route?",
+  "shortTitle": "Customer Service Representatives vs. Postal Mail Carriers",
+  "description": "Compare US customer service and postal carrier work, pay, driving conditions and route responsibilities.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A customer asks why mail did not arrive on Tuesday. The reported day and concern are known, but the route status and mailbox access are not. A customer service representative might explain where to find public USPS information and refer the inquiry to an appropriate postal team. A mail carrier's work centers on sorting, scanning and delivering along an assigned route, with authorized reporting of conditions encountered. Neither worker can infer the cause of this simulated report or confirm that service was suspended from an incomplete note.\n\nCustomer service representatives handle inquiries, document interactions and resolve or refer issues across many industries. Postal service mail carriers sort and deliver USPS mail by foot or vehicle and may collect mail and record delivery information. Both may communicate with the public and maintain records. Their main outputs differ: one manages a service case and handoff; the other carries out a route and documents delivery activity. A postal organization can also have customer-facing service roles, so inspect the actual job description.\n\nThe six occupational scores rank Conventional, Enterprising and Social highest for customer service (Holland CES) and Conventional, Realistic and Enterprising highest for postal carriers (Holland CRE). O*NET separately publishes the shorter carrier code CR. These interest patterns are exploration prompts, not hiring thresholds or a substitute for route training. Consider whether you prefer working through varied inquiries or repeatedly organizing and completing a physical route under changing conditions.",
+    "roleA": {
+      "badgeTitle": "Customer service representative",
+      "riasecLabel": "Holland CES",
+      "aliases": "Customer service agent, customer care representative",
+      "keywords": "Inquiry, case, policy, escalation"
+    },
+    "roleB": {
+      "badgeTitle": "Postal service mail carrier",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Mail carrier, letter carrier",
+      "keywords": "Route, mail, scan, delivery"
+    },
+    "interviewBoundaryTitle": "What can the record establish?",
+    "interviewBoundaryQuestions": [
+      "Who investigates the inquiry?",
+      "Who reports and reviews route conditions?"
+    ],
+    "riasecBoundaryNote": "The three-letter ordering uses six occupational scores; O*NET separately publishes the carrier short code CR. Interest is not a qualification."
+  },
+  "topology": {
+    "title": "A missed-mail question",
+    "summary": "A public FAQ provides contact guidance but not the status of an unnamed address.",
+    "ariaLabel": "Customer service and carrier paths",
+    "leftZoneTitle": "Service",
+    "leftSteps": [
+      {
+        "title": "Listen",
+        "detail": "Record the reported pattern."
+      },
+      {
+        "title": "Clarify",
+        "detail": "Ask a neutral question."
+      },
+      {
+        "title": "Refer",
+        "detail": "Prepare a paper handoff."
+      }
+    ],
+    "centerZoneTitle": "USPS FAQ",
+    "upperBridge": {
+      "title": "Guidance",
+      "line1": "Two days without mail or the specified two-week pattern.",
+      "line2": "Both are conditions for contacting USPS."
+    },
+    "lowerBridge": {
+      "title": "Boundary",
+      "line1": "A report is not an observed route status.",
+      "line2": "A mailbox-access issue is not established."
+    },
+    "rightZoneTitle": "Carrier",
+    "rightSteps": [
+      {
+        "title": "Prepare",
+        "detail": "Sequence mail for the route."
+      },
+      {
+        "title": "Deliver",
+        "detail": "Use authorized route procedures."
+      },
+      {
+        "title": "Report",
+        "detail": "Escalate observations through the employer."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Both use records and communication, while a carrier completes a physical route.",
+    "roleAColumn": "Customer service",
+    "roleBColumn": "Postal carrier",
+    "expandButtonLabel": "Show 3 more rows: real work cost, preparation and boundary",
+    "collapseButtonLabel": "Hide 3 rows: real work cost, preparation and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Primary output",
+        "roleA": "A service response, case record or referral.",
+        "roleB": "Mail delivered or collected and an authorized route record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Focus",
+        "roleA": "A customer question and its policy or account context.",
+        "roleB": "A physical route, mail sequence, delivery and collection.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Reported concern, current source and permissions.",
+        "roleB": "Mail, route information, scans and observed conditions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Phone, CRM, messaging and knowledge base.",
+        "roleB": "Delivery scans, route sequence, satchel, cart or vehicle.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Employers and people",
+        "roleA": "Employers span retail, insurance and other industries; work may involve customers, leads and receiving teams.",
+        "roleB": "USPS mail carriers serve residents and coordinate with route supervisors and postal colleagues.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Real work cost",
+        "roleA": "Queues, varied cases and difficult conversations.",
+        "roleB": "Outdoor movement, weather, carrying mail and safe access.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "BLS describes a high school diploma or equivalent and short-term training as typical; changing industry may require new product or policy training.",
+        "roleB": "BLS assigns no formal educational credential as typical; postal hiring conditions, driving tests where relevant and route training still apply.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A reported missed day does not establish its cause.",
+        "roleB": "A practice note does not authorize a route or suspension decision.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Three reported patterns",
+    "summary": "USPS public FAQ 000007110 advises contacting USPS when no mail arrives within a two-day period or a specific weekday is irregular for at least two consecutive weeks. Delivery times can vary and are not guaranteed.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "In a simulated comparison, A reports no mail for two days, B reports irregular receipt on the same weekday for two consecutive weeks, and C reports one day without mail. On these assumed facts A and B match the respective contact-guidance conditions; C alone does not. This does not prove a delivery failure or suspension.",
+    "triggerCaveat": "No real contact, address lookup, records, route visit or service decision is authorized.",
+    "rows": [
+      {
+        "stage": "Service",
+        "roleLabel": "Customer service representative",
+        "tone": "roleA",
+        "verifiedFacts": "The USPS FAQ describes two separate contact-guidance conditions.",
+        "openGaps": "Actual scheduled mail and route status are unknown.",
+        "actionAndApproval": "Clarify and refer on paper without promising delivery."
+      },
+      {
+        "stage": "Route",
+        "roleLabel": "Postal carrier",
+        "tone": "roleB",
+        "verifiedFacts": "The FAQ distinguishes a temporarily vehicle-blocked box from a continual curbline or rural access problem with controllable parking.",
+        "openGaps": "Mailbox access and carrier observation are unknown.",
+        "actionAndApproval": "Request authorized review without visiting or deciding service."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Keep the report and the observation separate",
+    "recoveryAcceptanceCriteria": "Each note identifies the source conditions, unknowns and paper-only boundary.",
+    "defenseLayerNote": "A reported pattern does not establish a route event or a service suspension."
+  },
+  "payAndCerts": {
+    "title": "Wages, postal hiring and driving",
+    "summary": "Compare employee rates and the conditions of the actual assignment.",
+    "salaryHeading": "May 2025 employee wages",
+    "salaryBody": "May 2025 OEWS national annualized employee wage estimates at the 10th, 25th, median, 75th and 90th percentiles were $31,750, $36,870, $44,770, $51,780 and $63,590 for customer service representatives. For postal service mail carriers the corresponding values were $42,390, $48,940, $60,550, $81,000 and $81,040. The 75th and 90th carrier values are close, as reported; they are distinct points. The medians differ by $15,780. These estimates use a standard 2,080-hour year for hourly wages and do not promise a part-time worker's actual annual income or starting rate.\n\nOEWS measures employee wages and excludes self-employed workers, employer benefits and premium pay such as overtime or shift differentials. Compare an actual offer's guaranteed paid hours, base rate, training, benefits, vehicle or travel costs and employment status. A simulated service offer of $20 per hour for 30 hours over 48 weeks yields $28,800 before tax. A simulated carrier offer of $23 per hour for 40 hours over 48 weeks yields $44,160 before tax, excluding unguaranteed premiums. These are arithmetic examples, not typical rates or forecasts.\n\nFor a simulated five-year comparison, Route A starts paid work immediately at $30,000 each year, with no tuition or borrowing, producing $150,000 before tax. Route B has an unpaid first year and $10,000 net training costs funded by $4,000 own cash and a $6,000 zero-interest loan; it then earns $36,000 in each of years 2–5 and repays $1,500 principal annually. Its cash is $144,000 − $4,000 − $6,000 = $134,000, $16,000 less under those invented assumptions. Borrowed tuition is counted through repayment, not deducted twice. Actual training requirements, paid hours, interest and wages vary.",
+    "certs": [
+      {
+        "name": "Postal hiring and training",
+        "officialScope": "BLS describes postal hiring, a written exam and on-the-job training; a driving job has additional requirements.",
+        "workplaceBoundary": "A job title does not establish the actual employer, route or vehicle.",
+        "verificationTips": "Check the vacancy and paid training.",
+        "officialLinks": [
+          {
+            "label": "BLS postal workers",
+            "href": "https://www.bls.gov/ooh/office-and-administrative-support/postal-service-workers.htm"
+          }
+        ]
+      },
+      {
+        "name": "California and New York driving context",
+        "officialScope": "California explains license classes; New York describes valid driving licenses and recognition of certain out-of-state licenses. Specific federal and contractor status requires verification.",
+        "workplaceBoundary": "These state driving rules do not imply a universal occupational license for every service worker or postal employee.",
+        "verificationTips": "Check employer, vehicle, current rules and any exception.",
+        "officialLinks": [
+          {
+            "label": "California license classes",
+            "href": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/the-california-driver-license/"
+          },
+          {
+            "label": "New York licenses",
+            "href": "https://dmv.ny.gov/new-york-state-drivers-manual-and-practice-tests/chapter-1-driver-licenses"
+          },
+          {
+            "label": "California 2020 handbook, historical federal-employee exception",
+            "href": "https://www.dmv.ca.gov/web/eng_pdf/dl600.pdf#page=14"
+          }
+        ]
+      },
+      {
+        "name": "California insurance sales activity",
+        "officialScope": "California requires agents or brokers selling homeowners insurance to hold a specified Property and Casualty Broker-Agent or Personal Lines Broker-Agent license. This is an activity-specific example, not a license for all customer service work.",
+        "workplaceBoundary": "A service job alone does not establish insurance sales duties or a licensing requirement.",
+        "verificationTips": "Ask the employer which actual activities are assigned and verify current licensing rules.",
+        "officialLinks": [
+          {
+            "label": "California Department of Insurance: finding an agent",
+            "href": "https://www.insurance.ca.gov/01-consumers/105-type/findagtbrk.cfm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask the employer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Service",
+        "question": "Who verifies delivery status and reviews a case?"
+      },
+      {
+        "label": "Carrier",
+        "question": "Does this route involve a vehicle, and who trains new hires?"
+      },
+      {
+        "label": "Pay",
+        "question": "Which hours, training and premiums are guaranteed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore case and route handoffs",
+    "summary": "Use public sources and simulated data; no real route or customer.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Customer service representative",
+        "badge": "Service",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET customer service tasks (https://www.onetonline.org/link/details/43-4051.00). Map three tasks to an input, output and authority limit in nine cells using invented cases."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the task page to draft a simulated billing case note with five fields: concern, source, action, owner and follow-up. Mark one policy condition unknown and do not promise a refund. Source: https://www.onetonline.org/link/details/43-4051.00 ."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read O*NET customer service tasks (https://www.onetonline.org/link/details/43-4051.00). Create a simulated delayed-order handoff with five fields: concern, source, unresolved issue, receiving team and follow-up owner; add a two-sentence update. No contact or delivery promise is authorized."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read CFPB’s sample credit-card statement, account summary on PDF page 1. Build a simulated service explanation card showing previous balance, payments and credits, purchases, interest and new balance; reproduce and check the source arithmetic, then add one unresolved customer question and a review owner. Do not contact a customer or alter an account. Public source: https://files.consumerfinance.gov/f/documents/cfpb_building_blocks_activities_understanding-credit-card-statement_poster.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Postal mail carrier",
+        "badge": "Route",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET carrier tasks (https://www.onetonline.org/link/details/43-5052.00). Map three tasks to an input, output and authority question in nine cells using a simulated route."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the O*NET task page to create a three-line paper route-sequence exercise with invented stop labels, one status unknown and a review owner. No actual address, route or mail is used. Source: https://www.onetonline.org/link/details/43-5052.00 ."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the USPS FAQ (https://faq.usps.com/articles/FAQ/No-Mail-Delivery). Prepare a simulated two-row supervisor briefing contrasting a temporary vehicle obstruction with a continual curbline access problem: for each, state the source condition, an unknown fact and the next authorized question. Do not report or decide an actual delivery."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read USPS PS Form 3849 Redelivery Notice FAQ. Make a three-row paper handoff identifying attempted mailpiece type, why it was not left and possible pickup or redelivery options. Add one eligibility unknown and a supervisor reviewer; do not access tracking, contact a recipient or deliver mail. Public source: https://faq.usps.com/articles/FAQ/PS-Form-3849-Redelivery-Notice"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare a working shift",
+    "summary": "A customer service representative may receive a question about an order, bill, policy or delivery. The worker listens, checks a current source they are authorized to use and explains the next step. If the matter requires another team's decision, a clear case note can record what was reported, what was verified, what remains unknown and who will follow up. The representative should not treat a reported problem as proof of its cause or promise an outcome outside their authority.\n\nFor a postal inquiry, the appropriate team and information depend on the employer's process. The public USPS “No mail delivery?” page explains that delivery times can vary and are not guaranteed. A representative can point a customer toward that source and ask a neutral question without asserting why a particular item did not arrive. A paper example should not collect an actual address or request access to a route system.\n\nA different service stream is a billing inquiry. CFPB’s sample credit-card statement shows a previous balance of $482.42, payments and credits of $350.42, purchases of $1,258.56 and $2.15 interest, producing the displayed $1,392.71 new balance. A representative preparing a reviewed explanation can identify each line, show the arithmetic $482.42 − $350.42 + $1,258.56 + $2.15 = $1,392.71, and ask an authorized specialist about a disputed charge. That public teaching sample is not a real account, a finding that a bill is correct or permission to change a balance. The deliverable is a source-linked case note plus a clear explanation of any still-unresolved question.\n\nService workers may use phone, messaging, CRM software and knowledge articles. O*NET lists Salesforce among CRM examples, although employers choose their own systems. A fast response is useful only when it respects the source and the worker's permissions. Ask how cases are assigned, who handles unresolved issues, what training is paid and how performance measures balance speed with accurate follow-up.\n\nO*NET describes postal carriers sorting mail into delivery sequence, scanning labels, delivering by vehicle or on foot, collecting mail and completing required records. A route may include residences or businesses. The occupation description includes carriers employed by USPS contractors, so confirm whether a particular opening is a USPS position or a contractor role. A route is a coordinated sequence of physical work, not simply a series of customer calls.\n\nA carrier may encounter a question from a resident while still needing to complete route responsibilities and follow postal procedures. Delivery conditions can change with weather, access or other circumstances. Workers need a current employer process for reporting issues and protecting mail and their own safety. A paper handoff should record only what is known and direct unresolved questions to the authorized team; it cannot substitute for an actual observation or service decision.\n\nA separate carrier stream involves an attempted item that cannot be delivered. USPS describes PS Form 3849 as a notice giving the attempted mailpiece type, why it was not left and available options such as pickup or redelivery. A carrier follows the actual item’s rules and employer process; a useful reviewed paper handoff identifies the attempted item category, a documented reason and an available option without inventing eligibility. The public FAQ is a description, not authority for a reader to deliver mail or access tracking records.\n\nUSPS discusses several possible reasons mail may not be delivered. Its FAQ says that when a mailbox is temporarily blocked by a vehicle, a city or rural carrier should get out to deliver. For a curbline or rural box where difficulty is continual and the customer can control street parking, the postmaster may withdraw delivery service. Those conditions matter: a single unanswered inquiry or a blank access field does not prove obstruction, suspension or an exception. The current USPS source and employer procedures govern the real situation.\n\nCustomer service work may use a CRM, phone, messaging and a knowledge base. The worker's challenge is to maintain accurate records and communicate limits while handling multiple requests. Employers differ in whether the position is on-site, hybrid or remote and how calls, breaks and training are managed. Ask who can authorize an exception and how a case moves between teams.\n\nMail carriers may use route sequencing, delivery scans, satchels, carts or vehicles, depending on the assignment. Physical movement, weather, carrying mail and safe access can be important. BLS describes carriers as mostly working outdoors and notes that workers who operate a vehicle need a driver's license and carriers must meet driving requirements. Verify the actual job's route, physical demands, training, schedule and vehicle obligations with the employer.\n\nBoth roles use accuracy and communication. A customer service record can help another team investigate an inquiry; a carrier's authorized scan or report can support route accountability. Neither system makes an unknown fact known automatically. Ask how a new hire learns procedures, who reviews difficult cases or route exceptions and how the organization supports safe work under pressure.\n\nBLS describes postal worker hiring and training, including a written exam and employer training. It says postal workers operating vehicles need a driver's license and mail carriers have driving requirements. Check the current opening and employer's eligibility, road-test and training rules; the job title does not reveal whether a particular route uses a vehicle or whether a contractor and USPS job have identical terms.\n\nCalifornia DMV explains that drivers need the correct class for the vehicle type. Its older handbook describes an exception for certain federal employees operating government vehicles on federal business, with a commercial-vehicle limitation. The interaction of federal employment, contractor status, vehicle type and current law requires verification; do not apply the general state rule as a blanket individual postal credential. Ask the employer and DMV about the actual assignment.\n\nNew York DMV states that a valid driver license is needed to drive legally in New York and recognizes valid out-of-state licenses under stated conditions. That is driving context, not a separate license for every customer service worker or a claim about a particular federal employee's status. The exercise below involves no real driving or delivery.\n\nFor service, ask which questions staff can resolve, which require a postal or delivery team, how records are protected and whether training is paid. Who can confirm a delivery status and how are unresolved cases handed off? For a carrier opening, ask whether the job is with USPS or a contractor, whether the route uses a vehicle, which training and driving checks apply, and how physical demands and weather are managed.\n\nCompare guaranteed hours, paid preparation, benefits, premiums and equipment costs in the written offer. Ask whether a new service worker can prepare a reviewed handoff and whether a new carrier receives supervised route and safety training. A title does not guarantee a promotion or a specific schedule.\n\nA representative who receives a missing-mail question may have several unrelated cases waiting. The transferable skill is to distinguish a customer's report from an independently verified status, use the current public information and leave a clear handoff. A well-written note makes it easier for a postal team to identify the next question without treating an unconfirmed reason as fact. The representative should follow the employer's rules for privacy, account access and escalation.\n\nA carrier's shift combines sorting and sequencing with actual delivery, scanning and collection. Conditions along the route can change, and the worker must follow the current postal and employer procedures rather than turning a practice example into an instruction. Ask a prospective employer how new carriers learn the route, report problems, obtain help and manage physical demands. Compare that routine with the service role's queues and case follow-up: both require reliable communication, but the location, tools and consequences of an error can be different.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who verifies a report and approves a service decision?"
+    ],
+    "crossTrackNote": "A paper handoff cannot establish actual delivery status.",
+    "offlinePrintHint": "Bring these questions to an employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Clarification",
+        "summary": "Separate a report from verified status.",
+        "interviewQuestions": [
+          "Who reviews the case?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Route sequence",
+        "summary": "Organize the assigned mail and records.",
+        "interviewQuestions": [
+          "Who supervises training?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Referral",
+        "summary": "Ask a receiving team a focused question.",
+        "interviewQuestions": [
+          "Who owns follow-up?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Reporting",
+        "summary": "Describe a condition without guessing.",
+        "interviewQuestions": [
+          "How are exceptions reported?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Contact queue",
+        "summary": "Ask about case volume and support.",
+        "interviewQuestions": [
+          "How is quality measured?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Physical route",
+        "summary": "Ask about weather, carrying and access.",
+        "interviewQuestions": [
+          "What are the physical demands?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask about systems and escalation.",
+        "interviewQuestions": [
+          "Is preparation paid?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Driving",
+        "summary": "Ask about the vehicle and status.",
+        "interviewQuestions": [
+          "What checks are required?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a missed-mail handoff",
+    "summary": "Choose one track.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "USPS No mail delivery?",
+        "href": "https://faq.usps.com/articles/FAQ/No-Mail-Delivery",
+        "note": "Article 000007110, Customer Information and Mailbox blocked."
+      },
+      {
+        "label": "Customer service tasks",
+        "href": "https://www.onetonline.org/link/details/43-4051.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Mail carrier tasks",
+        "href": "https://www.onetonline.org/link/details/43-5052.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "USPS suggests contact when no mail arrives within two days or irregular receipt on a specific weekday occurs for at least two consecutive weeks. simulated A reports no mail for two days, B reports irregular receipt on the same weekday for two consecutive weeks, and C reports one day without mail. Assume the reports are accurate only for this comparison. Scheduled mail, route status and access are unknown. Lee approves the paper draft and the writer corrects it; no real contact, lookup, route visit, delivery or service decision is authorized.",
+    "taskA": {
+      "title": "Track A · Customer service",
+      "instruction": "Cite USPS and an O*NET service task. State both contact conditions, compare A–C, name two unknowns and infer no cause or suspension. Write two polite sentences with a neutral question and a separate paper referral. No delivery promise; distinguish approval from correction."
+    },
+    "taskB": {
+      "title": "Track B · Carrier",
+      "instruction": "Cite USPS and an O*NET carrier task. State both contact conditions, compare A–C and name two unknowns. Request paper review of route status and access. Distinguish temporary vehicle blockage from the conditional continual curbline/rural parking case; neither is established. Distinguish approval from correction."
+    },
+    "rubricTitle": "Review the note",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet the common checks and every check for the selected track.",
+    "rubricItems": [
+      "Common: Address Lee; cite USPS and the role task; state the two conditions, classify A–C, name two unknowns and infer no cause or suspension.",
+      "Common: Lee approves the paper draft and the writer corrects it. No real contact, lookup, records, visit, delivery or decision is authorized.",
+      "Track A: Give two respectful customer-facing sentences including a clarification and a separate paper referral; promise no delivery.",
+      "Track B: Request authorized review of route and access, distinguish the temporary vehicle and conditional continual curbline/rural parking cases, and do not infer either occurred."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Lee, USPS advises contact after two days without mail or an irregular same-weekday pattern over at least two consecutive weeks; O*NET lists responding to inquiries. On the simulated facts, A and B match those conditions, C does not. Scheduled mail and route status are unknown; none establishes a cause or suspension. “Thank you for your inquiry. Which day are you asking about?” On paper, what information does the postal team need? You approve this draft and I correct it. No real contact, lookup, records, visit, delivery or decision is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Lee, USPS describes contact after two days without mail or an irregular same-weekday pattern over at least two consecutive weeks; O*NET lists route delivery. On the simulated facts A and B match, C does not. Scheduled mail and route status are unknown; the reports prove no cause or suspension. On paper, ask the authorized team to review route status and access. USPS says the carrier should get out for a temporarily vehicle-blocked box; for a continual curbline or rural access problem where the customer controls parking, the postmaster may withdraw service. Neither condition is established. You approve this draft; I correct it. No real contact, lookup, records, visit, delivery or decision is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Customer Service Representatives",
+        "href": "/en/career/jobs/customer-service-representatives"
+      },
+      {
+        "label": "Postal Mail Carriers",
+        "href": "/en/career/jobs/postal-service-mail-carriers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which job pays more nationally?",
+      "answer": "May 2025 OEWS employee medians were $44,770 for customer service and $60,550 for postal carriers, a $15,780 difference. The annualized rates generally convert hourly wages using 2,080 hours; actual paid time and individual offers differ."
+    },
+    {
+      "id": "2",
+      "question": "Are the percentiles starting wages?",
+      "answer": "No. The percentiles describe employee wage-rate distributions, not entry guarantees. Ask about the actual trainee rate, hours, employer and benefits."
+    },
+    {
+      "id": "3",
+      "question": "Do the figures include overtime and benefits?",
+      "answer": "OEWS excludes employer benefits, overtime premiums and shift differentials. Compare the guaranteed base, paid hours, vehicle costs, benefits and variable premiums separately."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare pay and progression?",
+      "answer": "Compare similar-level local offers using guaranteed hourly base times paid hours and weeks or a written salary, listing overtime, benefits, training and travel separately. Ask how pay grades and experience change rates. A service trainee can ask when supervised case resolution and follow-up are available rather than only transfers; a carrier trainee can ask about supervised route preparation, delivery records and safety training rather than only repetitive sorting."
+    },
+    {
+      "id": "5",
+      "question": "Do all these jobs require a driver license?",
+      "answer": "No. Driving requirements depend on the actual assignment and employer. State rules, vehicle class and possible federal-employee exceptions require fact-specific verification; a non-driving customer-service title does not itself establish a driving requirement."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace either role in 2026?",
+      "answer": "Salesforce describes a tool that can suggest replies for a person to review and edit. A draft does not establish delivery status, observe a route or authorize a postal decision. Employers choose their own tools and controls."
+    },
+    {
+      "id": "7",
+      "question": "Does one day without mail prove a suspension?",
+      "answer": "No. USPS notes that delivery times vary and an address may have no mail scheduled. Its contact guidance and access scenarios depend on stated conditions; the actual cause and service status require appropriate review."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "sources",
+      "title": "Occupational, postal and state sources",
+      "links": [
+        {
+          "label": "Customer service tasks",
+          "href": "https://www.onetonline.org/link/details/43-4051.00"
+        },
+        {
+          "label": "Postal carrier tasks",
+          "href": "https://www.onetonline.org/link/details/43-5052.00"
+        },
+        {
+          "label": "USPS no-mail FAQ",
+          "href": "https://faq.usps.com/articles/FAQ/No-Mail-Delivery"
+        },
+        {
+          "label": "BLS postal workers",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/postal-service-workers.htm"
+        },
+        {
+          "label": "California license classes",
+          "href": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/the-california-driver-license/"
+        },
+        {
+          "label": "California 2020 handbook historical exception",
+          "href": "https://www.dmv.ca.gov/web/eng_pdf/dl600.pdf#page=14"
+        },
+        {
+          "label": "New York driver licenses",
+          "href": "https://dmv.ny.gov/new-york-state-drivers-manual-and-practice-tests/chapter-1-driver-licenses"
+        },
+        {
+          "label": "Customer service wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4051.00"
+        },
+        {
+          "label": "Carrier wages",
+          "href": "https://www.onetonline.org/link/localwages/43-5052.00"
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "Salesforce Service Replies",
+          "href": "https://help.salesforce.com/s/articleView?id=reply_recs_service_replies_email_intro.htm&language=en_US&type=5"
+        },
+        {
+          "label": "CFPB sample credit card statement",
+          "href": "https://files.consumerfinance.gov/f/documents/cfpb_building_blocks_activities_understanding-credit-card-statement_poster.pdf#page=1"
+        },
+        {
+          "label": "USPS PS Form 3849 FAQ",
+          "href": "https://faq.usps.com/articles/FAQ/PS-Form-3849-Redelivery-Notice"
+        },
+        {
+          "label": "BLS customer-service representative education and work settings",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm"
+        },
+        {
+          "label": "California insurance agent licensing example",
+          "href": "https://www.insurance.ca.gov/01-consumers/105-type/findagtbrk.cfm"
+        }
+      ]
+    }
+  ]
+}

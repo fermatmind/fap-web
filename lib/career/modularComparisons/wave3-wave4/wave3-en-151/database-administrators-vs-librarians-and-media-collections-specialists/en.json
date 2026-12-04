@@ -1,0 +1,642 @@
+{
+  "pairId": "database-administrators-vs-librarians-and-media-collections-specialists",
+  "locale": "en",
+  "title": "Database Administrators vs. Librarians and Media Collections Specialists: Why Does the Catalog Show the Wrong Edition?",
+  "shortTitle": "Database Administrators vs. Librarians and Media Collections Specialists",
+  "description": "Compare database administrators and librarians and media collections specialists in the United States, including daily decisions, wages, entry routes and a short paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A patron searches the library catalog for the third edition of a study guide. The search works, yet the record points to an earlier edition at the wrong branch. The database administrator shows whether the service came back with the expected data and relationships. The librarian checks which edition the catalog describes, which branch holds it and what the patron can actually use. The same work division matters in library system conversions, digital collections and campus service recovery. Pick database administration if you want to own service and data continuity. Pick library or media collections work if you want to make material discoverable and help people choose the right version.",
+    "roleA": {
+      "badgeTitle": "Database Administrators",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Database Administrator, Database Analyst",
+      "keywords": "Database recovery, change review, data integrity, capacity and performance"
+    },
+    "roleB": {
+      "badgeTitle": "Librarians and Media Collections Specialists",
+      "riasecLabel": "Holland CSI",
+      "aliases": "Catalog Librarian, School Librarian, Library Media Specialist",
+      "keywords": "Cataloging, metadata, reader service, editions, holdings and collections"
+    },
+    "interviewBoundaryTitle": "Two questions that expose the real assignment",
+    "interviewBoundaryQuestions": [
+      "When a vendor declares a catalog restore complete, who checks which patron-facing workflows are represented in the evidence?",
+      "How much of the position is edition and holdings work, and how much is reader help, instruction or collection selection?"
+    ],
+    "riasecBoundaryNote": "The badges rank the first three activity interests in FermatMind’s occupational RIASEC vector. The separate occupational short codes are CI and CSI, respectively. Holland describes interests in activities. Aptitude, credentials and hiring decisions each need their own evidence."
+  },
+  "topology": {
+    "title": "How the work moves between teams",
+    "summary": "Start with a public catalog that appears to be back. Follow the evidence each team receives, what it checks and what it can hand over. Someone who likes the inputs to both jobs can use the final sign-off question to identify which responsibility they want.",
+    "ariaLabel": "Three work stages for each occupation and two directions of handoff",
+    "leftZoneTitle": "DBA",
+    "leftSteps": [
+      {
+        "title": "Trace the catalog service",
+        "detail": "Identify the PostgreSQL or other database behind the integrated library system and the observation window that matters to service owners."
+      },
+      {
+        "title": "Compare the known data state",
+        "detail": "Use the recovery point objective and application reconciliation notes to see which catalog changes can be substantiated."
+      },
+      {
+        "title": "Hand off an evidence report",
+        "detail": "Describe the timed recovery and which patron workflows still need review. The library system owner can then decide whether the database service meets its criteria."
+      }
+    ],
+    "centerZoneTitle": "Shared case",
+    "upperBridge": {
+      "title": "Catalog service brief",
+      "line1": "Service observation, data age and reconciliation coverage",
+      "line2": "Technical services receives the affected scope"
+    },
+    "lowerBridge": {
+      "title": "Collection evidence",
+      "line1": "Edition statement, holdings and patron access gap",
+      "line2": "The service owner receives the catalog acceptance condition"
+    },
+    "rightZoneTitle": "Librarian",
+    "rightSteps": [
+      {
+        "title": "Read the edition description",
+        "detail": "Use the title page and the MARC 21 edition statement when two works or editions look interchangeable."
+      },
+      {
+        "title": "Connect the correct holdings",
+        "detail": "Check the branch and collection attached to the stated edition, and read any separate evidence about availability."
+      },
+      {
+        "title": "Clarify what patrons can use",
+        "detail": "Document the mapping for the cataloging lead. Explain what the patron can find right now and who needs to confirm any unclear availability."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would take home",
+    "summary": "Compare the two roles by output, assessment and the work environment you would have to accept. An employer can put related tasks in one job description, so the specific duty matters more than the title alone.",
+    "roleAColumn": "Database Administrators",
+    "roleBColumn": "Librarians and Media Collections Specialists",
+    "expandButtonLabel": "Show 3 more rows: Entry route, Quality checks, and Review authority",
+    "collapseButtonLabel": "Hide entry route, quality checks, and review authority",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core deliverable",
+        "roleA": "A usable database and a recovery or change record that explains what data state was observed, when it became available and which checks still depend on the application owner.",
+        "roleB": "A discoverable and usable collection. A cataloger reconciles the work, edition and holdings, while a public-service librarian may help a reader find an alternative or work with collection staff on what should be acquired.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "A PostgreSQL or SQL Server database, the database activity report, the recovery evidence sheet and the change ticket. SQL Server Management Studio is one example of a console for SQL Server work. A surface-level count and a business reconciliation answer separate questions.",
+        "roleB": "An integrated library system, MARC 21 bibliographic and holdings formats, and a tool such as OCLC WorldShare Record Manager. An edition statement describes the edition. Holdings link the item to the organization or location where a reader can get it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Work environment and costs",
+        "roleA": "The cost can be an after-hours maintenance window followed by a handoff the next morning. Work may also include quiet periods of checking small discrepancies. Find out whether storage, cloud support and application teams join after hours and how that time is paid or recorded.",
+        "roleB": "Public desk interruptions and evenings or weekends matter in service roles. Technical services can involve lengthy reconciliation of similar titles, and a collection project can involve physical materials. Ask how desk shifts and cataloging time are shared and what coverage is expected.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and project cycles",
+        "roleA": "Enterprise IT, public agencies and hosted application providers offer different versions of the work. In a migration the emphasis may be version and compatibility evidence. On a long-lived service it can be health, capacity and continuity. New York State’s database specialist series makes the separation between assisting and leading explicit.",
+        "roleB": "Public, academic and school libraries and specialist collections offer different jobs. Public library reference, academic electronic-resource maintenance and school media instruction have different calendars, readers and appointment requirements. A vendor catalog conversion is another lens on the work; local librarians still judge the reader-facing record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry route",
+        "roleA": "BLS describes a bachelor’s route for database administrators and architects. A support or junior data operations job can let you earn while collecting supervised evidence in reconciliation and incident handoffs. Compare the actual entry duties and credit requirements before counting on a direct jump into administration.",
+        "roleB": "BLS lists a master’s degree as typical entry education for the combined occupation. Paid library assistant or technician work can help you test service or metadata before financing an MLIS. Those roles have their own hiring terms. A school setting or a covered public appointment can require separate state credentials.",
+        "defaultVisible": false
+      },
+      {
+        "id": "quality",
+        "dimension": "Quality checks",
+        "roleA": "A report saying a task completed is a weak promotion example. An evidence sheet that separates elapsed time, recoverable data state, integrity and application acceptance makes your contribution visible.",
+        "roleB": "Copying catalog fields proves very little when editions conflict. A short note that matches a title-page statement to the correct edition and distinguishes a location claim from verified access is a far better work sample.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Review authority",
+        "roleA": "The service owner approves the technical disposition. The authorized platform coordinator records it and documents the library-side gap.",
+        "roleB": "The cataloging lead approves the catalog correction record. The authorized catalog editor records the approved change for public service staff.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The online catalog opens before the patron-facing check is done",
+    "summary": "A library consortium moves a public catalog between vendor environments. The project team can open the search interface, but a branch reports that some search results group an edition together with the holdings of an earlier printing.",
+    "triggerLabel": "What the team sees: ",
+    "triggerBody": "A published title appears in more than one edition. The portal shows holdings without establishing which edition they belong to. The database activity status and the cataloging evidence can both be credible while answering different questions.",
+    "triggerCaveat": "This paper scenario distinguishes database observations, bibliographic description and holdings. Live circulation status or remote-access terms would have their own evidence.",
+    "rows": [
+      {
+        "stage": "First evidence",
+        "roleLabel": "DBA",
+        "tone": "roleA",
+        "verifiedFacts": "The DBA reads the observation record, timestamp and reconciliation sample to see which database state the catalog represents.",
+        "openGaps": "A row-level count cannot identify the edition a patron needs or decide which branch record should attach to it.",
+        "actionAndApproval": "The service owner approves the technical disposition. The authorized platform coordinator records it and documents the library-side gap."
+      },
+      {
+        "stage": "Second evidence",
+        "roleLabel": "Librarian",
+        "tone": "roleB",
+        "verifiedFacts": "The printed edition statement and its corresponding MARC 21 entries support a catalog correction proposal. Holdings supply location evidence.",
+        "openGaps": "An associated holdings record does not establish that a copy is ready to borrow or that a license permits the patron to open it.",
+        "actionAndApproval": "The cataloging lead approves the catalog correction record. The authorized catalog editor records the approved change for public service staff."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the handoff complete",
+    "recoveryAcceptanceCriteria": "The service evidence points to an identified data state and lists supported workflows. The cataloging evidence matches the edition to its own holdings and records any availability claim that remains unverified. A patron-facing status can then explain what is known without promising a checkout or a digital copy.",
+    "defenseLayerNote": "A bibliographic description identifies the particular edition. A holdings statement identifies the holding organization or a location. A branch shelf, circulation record or licensed resource can add a further layer of availability evidence."
+  },
+  "tools": {
+    "title": "Choose your next career step",
+    "summary": "Choose the next action that answers your remaining question. Use the occupation profiles to check the full roles and revisit the matrix with a specific job in mind.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Compare your interests across six activity dimensions and see your three-letter code.",
+        "purposeHint": "Start here if you want a shortlist of activities to try in different jobs.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on activities, work style and conditions such as the schedules and coordination demands discussed above.",
+        "purposeHint": "Use this when you have job options and need to clarify how you want to work.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two more occupations side by side",
+        "description": "Check how the adjacent role changes which work output, training and employer context you would look for.",
+        "purposeHint": "Open this when an additional career belongs on your shortlist.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Record an interview plan",
+        "description": "Put your case notes, open questions and evidence together. Copy, export or print your notes when finished.",
+        "purposeHint": "Use this if you already have a job description or interview to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Database Administrators",
+        "href": "/en/career/jobs/database-administrators"
+      },
+      {
+        "label": "Librarians and Media Collections Specialists",
+        "href": "/en/career/jobs/librarians-and-media-collections-specialists"
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "Pay, hiring and credentials",
+    "summary": "Use OEWS to frame the labor market and use the actual job description and offer to price the responsibility, hours and route into the work.",
+    "salaryHeading": "May 2025 employee wages and what an offer includes",
+    "salaryBody": "The national librarian and media collections 75th percentile is above the DBA 25th percentile, and its 90th percentile is close to the DBA median. That crossover matters if you are comparing a particular senior library system job with an early administration position. At the 10th, 25th, 50th, 75th and 90th percentiles, annual U.S. wages are $60,230 / $79,610 / $104,620 / $135,460 / $163,320 for the detailed Database Administrators row and $43,660 / $56,310 / $68,270 / $84,480 / $103,990 for the combined Librarians and Media Collections Specialists row. The May 2025 OEWS survey covers wage and salary employees and reports straight-time gross wages. Overtime premiums, shift differentials and employer-paid benefits are outside these figures. California statewide medians in that order are $113,060 and $89,790. New York statewide medians are $105,900 and $78,590. The figures are for the same period and units. Subtract two matching group estimates to describe a group gap, and compare job offers separately. Statewide rows pool employers and local markets.\n\nA DBA offer can price maintenance and on-call coverage separately. Public library and school offers can depend on a pay grade, number of paid months or hours and the employee contribution to benefits. A campus or vendor job may present a different mix. Compare only what the job explicitly gives you for the calendar you would work.\n\nCompare a technical bachelor’s or paid support route with the tuition, graduate credit hours and potential borrowing of an MLIS. Paid library assistant work may provide an earlier paycheck, but covered appointments can still require documented education or a state credential. Build a five-year cash view from the first paid month and put grants, net tuition and eligibility dates on separate lines. For written offers, line up the same city, duty level and paid time. Put guaranteed pay, scheduled premiums, bonuses and benefits on separate lines. Base your budget on the terms you can confirm and keep contingent terms visible.",
+    "certs": [
+      {
+        "name": "Oracle database certification",
+        "officialScope": "Oracle’s issuer paths establish knowledge of specified Oracle technology and distinguish credential levels. Select the active administration credential and required exam version based on the target job.",
+        "workplaceBoundary": "This is a vendor qualification. A database team assigns production work and approval authority through its own role and change policy.",
+        "verificationTips": "Read the job’s database engine and vendor credential language before paying for an exam. Ask whether the employer evaluates a recovery memo or supervised experience alongside the credential.",
+        "officialLinks": [
+          {
+            "label": "Oracle: certification levels and database paths",
+            "href": "https://www.oracle.com/education/certification/",
+            "note": "Oracle vendor-level credential guide. Check the issuer’s current platform and credential scope."
+          }
+        ]
+      },
+      {
+        "name": "New York public librarian professional certificate",
+        "officialScope": "New York State Library identifies a certificate for permanent professional librarian appointments in covered public, free association and Indian libraries. The state’s regulations govern particular appointments and library staffing.",
+        "workplaceBoundary": "The appointment-specific state credential and an MLIS serve different purposes. Ask the library how it classifies the particular position, especially for small-library or temporary appointments.",
+        "verificationTips": "Check the official state guidance and the actual job description before paying for a program. Ask the hiring library to identify the appointment category.",
+        "officialLinks": [
+          {
+            "label": "New York State Library: Careers in New York State",
+            "href": "https://nysl.nysed.gov/libdev/librarycareers",
+            "note": "Permanent professional appointments in covered libraries and active public librarian certificate."
+          }
+        ]
+      },
+      {
+        "name": "California teacher librarian authorization",
+        "officialScope": "California requires a credential of the proper grade authorizing teacher librarian services in elementary or secondary schools.",
+        "workplaceBoundary": "A school assignment has a credential boundary distinct from university technical services, consortium support and public-library work.",
+        "verificationTips": "Match the proposed grades and service to the CTC authorization and the school district’s actual assignment.",
+        "officialLinks": [
+          {
+            "label": "California CTC: Teacher Librarian Authorizations",
+            "href": "https://www.ctc.ca.gov/employers/assignment-resources/services/librarian-media/teacher-auth/",
+            "note": "California elementary and secondary teacher-librarian services and scope of credential."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check the written terms against the work",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Core responsibility",
+        "question": "When a vendor declares a catalog restore complete, who checks which patron-facing workflows are represented in the evidence?"
+      },
+      {
+        "label": "First paid milestone",
+        "question": "When does supervised work begin, and which specific duty or appointment requirement controls advancement to this job?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks of paper work",
+    "title": "Build two kinds of work samples in 30 days",
+    "summary": "Pick a track and use the official references in the source list and your own short, made-up paper inputs. Each week should produce something a colleague can validate. The four artifacts should make a different part of the job observable.",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "Database Administrators",
+        "badge": "DBA",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Catalog dependency inventory. Use NIST’s business impact material and a drawing of a branch catalog, item service and public index. List three dependent user workflows and each observable piece of evidence a service owner would need before accepting them."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Monitoring field guide. Use PostgreSQL monitoring documentation. Pick four named statistics or status observations and write a sentence on how reading each report can help a catalog platform team. Identify what it cannot show about a patron request."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Data reconciliation worksheet. Draw two paper counts for loans, holds and branch transfers. Reconcile by branch and show how a balanced total can hide a mismatch in one category."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Library technology handoff. Use the New York database class standard and the publicly available MARC holdings description. Write a one-page boundary note that gives technical observations to the library lead and routes one public-access decision separately."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "Librarians and Media Collections Specialists",
+        "badge": "Librarian",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Edition mapping sheet. Use Library of Congress MARC 21 field 250 examples and two published-looking cover and title cards you create. Show the evidence for distinct edition statements and describe one ambiguous printing description."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Holdings map. Use the public examples for MARC 21 field 852. Produce a paper diagram linking three item or branch holdings to their corresponding titles. Include a case in which the same title is available at two locations."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Patron question card. Use the BLS library profile’s duties and the MARC holdings definition. Draft short responses for three patrons looking for different editions and make one location and one unverified availability statement unmistakable."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Appointment comparison. Read the New York careers page, California teacher librarian authorization and the ALA program directory. Produce a decision sheet for a covered public appointment and a school service assignment. Call out which facts depend on the state credential versus the hiring employer."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Decide what to practice and what to ask",
+    "summary": "Pick skills you want to practice and working conditions you need to verify. Consider each separately before you narrow the shortlist.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "s0",
+        "label": "Explain what came back",
+        "summary": "Read a short catalog service record and connect its timestamp to one missing reader-facing check.",
+        "interviewQuestions": [
+          "When a vendor declares a catalog restore complete, who checks which patron-facing workflows are represented in the evidence?"
+        ]
+      },
+      {
+        "id": "s1",
+        "label": "Reconcile two editions",
+        "summary": "Compare a title page, edition statement and a holdings card. Identify evidence that supports the match.",
+        "interviewQuestions": [
+          "How much of the position is edition and holdings work, and how much is reader help, instruction or collection selection?"
+        ]
+      },
+      {
+        "id": "s2",
+        "label": "Handle the reader’s question",
+        "summary": "Explain how you would communicate which branch is listed and what still needs confirmation before a patron travels.",
+        "interviewQuestions": [
+          "What artifact from this assignment can a new hire produce under supervision?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "c0",
+        "label": "Service window duties",
+        "summary": "Ask whether the library’s vendor, campus IT group or library staff owns after-hours service handoffs.",
+        "interviewQuestions": [
+          "Who owns the next handoff if the issue arrives at shift change?"
+        ]
+      },
+      {
+        "id": "c1",
+        "label": "Desk and cataloging balance",
+        "summary": "Find out what happens to detailed metadata work when the public desk has a long line.",
+        "interviewQuestions": [
+          "Who decides which team acts when the evidence is disputed?"
+        ]
+      },
+      {
+        "id": "c2",
+        "label": "Academic and public calendars",
+        "summary": "Compare weekend service and school-year appointments against the actual number of paid hours and available training time.",
+        "interviewQuestions": [
+          "Which parts of this work continue at the same pace after the next project closes?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "When a vendor declares a catalog restore complete, who checks which patron-facing workflows are represented in the evidence?",
+      "How much of the position is edition and holdings work, and how much is reader help, instruction or collection selection?"
+    ],
+    "crossTrackNote": "Bring a skill example and one work condition you need to verify to the interview. A person can enjoy the evidence work and prefer an employer with a different schedule or review process.",
+    "offlinePrintHint": "Print or copy the case, your evidence notes and the interview questions you want to carry into a hiring conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Compare a catalog status with an edition card",
+    "summary": "Choose one track. Spend five minutes reading the printed inputs and write a short handoff note. Both jobs see the same catalog, and the Library of Congress reference supplies the shared industry distinction between edition and holdings.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public material: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Library of Congress: MARC 21 bibliographic 250",
+        "href": "https://www.loc.gov/marc/bibliographic/bd250.html",
+        "note": "See the edition statement and $a. If the site is unavailable, use the case inputs."
+      },
+      {
+        "label": "Library of Congress holdings 852",
+        "href": "https://www.loc.gov/marc/holdings/hd852.html",
+        "note": "Field definition and $a/$b. The case inputs reproduce the relevant structure."
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "taskA": {
+      "title": "Write the catalog service note",
+      "instruction": "Calculate both intervals, compare with L2 and name who decides and records. Point out which edition and holdings question remains separate."
+    },
+    "taskB": {
+      "title": "Write the cataloging note",
+      "instruction": "Identify the correct edition and linked holding, state the public list discrepancy and checkout gap, and give both service calculations and the catalog decision roles."
+    },
+    "rubricTitle": "Check four items per track",
+    "rubricPassRule": "Choose one track. Pass both shared checks and the two checks on your selected track.",
+    "rubricItems": [
+      "Common: Calculate the service elapsed time and data gap from the supplied clocks.",
+      "Common: Name the edition and holding that fit the request and explain why the service evidence alone cannot confirm checkout.",
+      "Track A: Compare both observations with L2 and state the technical recommendation.",
+      "Track A: Name Pat and Kit and keep the catalog correction with the other track.",
+      "Track B: Use the edition statement and supplied holding to identify the public list mismatch. Keep checkout status open.",
+      "Track B: Name Ira as approver and Sam as recorder of the catalog decision."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "L2 elapsed time is 28 minutes, three above the 25-minute limit. Its 12-minute data gap meets the 15-minute limit. Both limits must be met, so I recommend withholding technical acceptance. Pat approves disposition and Kit records it. The third edition is R2, with West Branch in the holdings record. Checkout availability remains unknown and the wrong East Branch listing goes to the catalog lane.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "R2 describes the third edition in MARC 21 field 250 and carries the West Branch holding. East Branch belongs to the second edition, R1. I would send that mismatch to cataloging lead Ira for a decision and ask catalog editor Sam to record the approved result. Checkout availability stays open because a location is all the holding supplies. The service evidence shows 28 minutes of elapsed time and a 12-minute data gap, observations separate from the catalog match.",
+    "factSummary": "At 14:00 local time the catalog became unavailable. Signed service brief L2 sets a maximum 25-minute recovery and 15-minute data gap. The state observed represents 13:48 and the service observation is at 14:28. Service owner Pat approves technical disposition and operations lead Kit records it.\n\nThe reader requests the third edition. Use 250 $a for edition, 852 $a for the holding institution and $b for branch. Simulated R1: 250 $a Second edition, 852 $a City Library $b East Branch. Simulated R2: 250 $a Third edition, 852 $a City Library $b West Branch. The public list currently attaches East Branch to R2. A holding describes location, and checkout status is unknown. Cataloging lead Ira approves the catalog recommendation and catalog editor Sam records it."
+  },
+  "faqs": [
+    {
+      "id": "q1",
+      "question": "How should I compare the two employers’ pay schedules and job grades?",
+      "answer": "Find out whether the quoted amount covers an academic year, the full calendar or paid standby hours. Compare the official professional librarian class or the database tier that owns service review before assuming a higher step. Ask whether a starter assignment includes a supervised edition correction or an evidence review beyond shelving or ticket routing. Put same-city and same-grade offers on the same calendar with guaranteed paid weeks, training costs, leave and retirement contributions distinct."
+    },
+    {
+      "id": "q2",
+      "question": "What can change my grade after I enter library or database work?",
+      "answer": "Ask whether the library has separate classes for assistants, professional librarians and managers, and which appointments require credentials. In technical work, look for a ladder that distinguishes supporting a system from owning service review for several systems. Check whether advancement is a grade move requiring a new appointment, a salary step within the existing grade or a supervisor’s decision."
+    },
+    {
+      "id": "q3",
+      "question": "Is a shelf, ticket or data-entry job a real stepping stone?",
+      "answer": "It can be if it lets you see decisions beyond the queue. In a library, ask about reconciling an edition and holdings error or assisting a supervised reference shift. In database support, ask whether the role lets you read a service evidence packet and explain an unresolved mismatch. That work sample signals more than the number of record edits or tickets handled."
+    },
+    {
+      "id": "q4",
+      "question": "Can I compare an academic-year contract with a year-round technical offer?",
+      "answer": "Yes, by calculating guaranteed cash over the same 12 months in the same commuting area. Enter paid weeks and schedule separately from full-time equivalency. Compare leave, retirement contributions and premiums under written terms. If a degree or a state credential is still ahead of you, include the tuition cost and the employment date on which you could actually move into that band."
+    },
+    {
+      "id": "q5",
+      "question": "Do all librarians need a license?",
+      "answer": "Check the appointment. New York State Library describes an active public librarian certificate for permanent professional positions in covered libraries. California’s teacher librarian rule applies to specified school services. A university cataloging position or vendor metadata job has its own employer requirements, and a degree and a credential serve different purposes."
+    },
+    {
+      "id": "q6",
+      "question": "What can automation help with in a 2026 catalog or database?",
+      "answer": "OCLC’s WorldShare Record Manager documents validation in its MARC 21 editor. Validation can flag format issues, while a librarian compares the edition statement and holdings with the actual item. Microsoft documents database questions in GitHub Copilot for SQL Server Management Studio. A DBA checks any drafted explanation against the observed state and the acceptance evidence before a service decision."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation-and-wages",
+      "title": "Occupations and May 2025 employee wage tables",
+      "links": [
+        {
+          "label": "O*NET: Database Administrators",
+          "href": "https://www.onetonline.org/link/summary/15-1242.00",
+          "note": "Summary, reported titles, tasks, tools and Job Zone for 15-1242.00."
+        },
+        {
+          "label": "United States wage table: Database Administrators",
+          "href": "https://www.onetonline.org/link/localwages/15-1242.00",
+          "note": "May 2025 BLS OEWS annual USD, the detailed Database Administrators row. See the United States row."
+        },
+        {
+          "label": "California wage table: Database Administrators",
+          "href": "https://www.onetonline.org/link/localwages/15-1242.00?st=CA",
+          "note": "May 2025 BLS OEWS annual USD, the detailed Database Administrators row. See the California row."
+        },
+        {
+          "label": "New York wage table: Database Administrators",
+          "href": "https://www.onetonline.org/link/localwages/15-1242.00?st=NY",
+          "note": "May 2025 BLS OEWS annual USD, the detailed Database Administrators row. See the New York row."
+        },
+        {
+          "label": "O*NET: Librarians and Media Collections Specialists",
+          "href": "https://www.onetonline.org/link/summary/25-4022.00",
+          "note": "Summary, reported titles, tasks, tools and Job Zone for 25-4022.00."
+        },
+        {
+          "label": "United States wage table: Librarians and Media Collections Specialists",
+          "href": "https://www.onetonline.org/link/localwages/25-4022.00",
+          "note": "May 2025 BLS OEWS annual USD, the combined Librarians and Media Collections Specialists row. See the United States row."
+        },
+        {
+          "label": "California wage table: Librarians and Media Collections Specialists",
+          "href": "https://www.onetonline.org/link/localwages/25-4022.00?st=CA",
+          "note": "May 2025 BLS OEWS annual USD, the combined Librarians and Media Collections Specialists row. See the California row."
+        },
+        {
+          "label": "New York wage table: Librarians and Media Collections Specialists",
+          "href": "https://www.onetonline.org/link/localwages/25-4022.00?st=NY",
+          "note": "May 2025 BLS OEWS annual USD, the combined Librarians and Media Collections Specialists row. See the New York row."
+        },
+        {
+          "label": "BLS May 2025 OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4",
+          "note": "Page 4, wage definition, straight-time gross pay, coverage and exclusions."
+        },
+        {
+          "label": "BLS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Wage percentile interpretation. A percentile is a point in a wage distribution."
+        }
+      ]
+    },
+    {
+      "id": "work-and-evidence",
+      "title": "Work settings, standards and tool documentation",
+      "links": [
+        {
+          "label": "NIST SP 800-34 Rev. 1: Contingency Planning Guide",
+          "href": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf#page=31",
+          "note": "§3.2.1, printed p. 17, compares RTO and RPO. Federal guidance, with exercise targets supplied separately."
+        },
+        {
+          "label": "New York State Civil Service database series",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=0815420F",
+          "note": "Database specialist grade 23 and grade 25. See Classification Criteria and Illustrative Activities and Tasks."
+        },
+        {
+          "label": "BLS handbook: Database Administrators and Architects",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/database-administrators.htm",
+          "note": "Combined handbook profile, preparation and work environment. Wage data on this comparison use the separate DBA row."
+        },
+        {
+          "label": "BLS ORS: Librarians and Media Collections Specialists",
+          "href": "https://www.bls.gov/ors/factsheet/librarians-and-media-collections-specialists.htm",
+          "note": "Work context evidence for the combined occupation."
+        },
+        {
+          "label": "BLS handbook: Librarians and Media Collections Specialists",
+          "href": "https://www.bls.gov/ooh/education-training-and-library/librarians.htm",
+          "note": "Entry education and work setting distinctions for the combined occupation."
+        },
+        {
+          "label": "PostgreSQL cumulative statistics documentation",
+          "href": "https://www.postgresql.org/docs/current/monitoring-stats.html",
+          "note": "Monitoring database activity. Observed service metrics alone do not establish business acceptance."
+        },
+        {
+          "label": "Library of Congress: MARC 21 bibliographic 250",
+          "href": "https://www.loc.gov/marc/bibliographic/bd250.html",
+          "note": "July 2022, field definition and subfield $a examples for edition statements."
+        },
+        {
+          "label": "Library of Congress: MARC 21 holdings 852",
+          "href": "https://www.loc.gov/marc/holdings/hd852.html",
+          "note": "June 2021, field definition and subfields $a–$c for location details."
+        },
+        {
+          "label": "OCLC: About WorldShare Record Manager",
+          "href": "https://help.oclc.org/Metadata_Services/WorldShare_Record_Manager/Get_started/About_Record_Manager",
+          "note": "March 2026, editor types and metadata workflow."
+        },
+        {
+          "label": "OCLC: Validate bibliographic records",
+          "href": "https://help.oclc.org/Metadata_Services/Fundamentals/WorldShare_Record_Manager_Fundamentals/Bibliographic_records_Fundamentals/MARC_21_view_Fundamentals/Validate_bibliographic_records_Fundamentals",
+          "note": "MARC 21 validation in the Fundamentals editor."
+        },
+        {
+          "label": "ALA directory of accredited programs",
+          "href": "https://www.ala.org/educationcareers/accreditedprograms/directory",
+          "note": "Accredited library and information studies programs, a separate matter from state appointment credentials."
+        },
+        {
+          "label": "Microsoft Learn: GitHub Copilot in SSMS",
+          "href": "https://learn.microsoft.com/en-us/ssms/copilot/copilot-in-ssms-scenarios",
+          "note": "Scenarios overview. The feature answers database questions and supports review of output."
+        },
+        {
+          "label": "Microsoft 2026 SSMS release notes",
+          "href": "https://learn.microsoft.com/sql/ssms/release-notes-ssms",
+          "note": "2026 version entries document Copilot in SSMS. Feature notes do not establish workplace results."
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "Education and credential authorities",
+      "links": [
+        {
+          "label": "Oracle: certification levels and database paths",
+          "href": "https://www.oracle.com/education/certification/",
+          "note": "Oracle vendor-level credential guide. Check the issuer’s current platform and credential scope."
+        },
+        {
+          "label": "New York State Library: Careers in New York State",
+          "href": "https://nysl.nysed.gov/libdev/librarycareers",
+          "note": "Permanent professional appointments in covered libraries and active public librarian certificate."
+        },
+        {
+          "label": "California CTC: Teacher Librarian Authorizations",
+          "href": "https://www.ctc.ca.gov/employers/assignment-resources/services/librarian-media/teacher-auth/",
+          "note": "California elementary and secondary teacher-librarian services and scope of credential."
+        },
+        {
+          "label": "Federal Student Aid: 2026–27 Handbook on comparing costs",
+          "href": "https://fsapartners.ed.gov/knowledge-center/fsa-handbook/2026-2027/vol2/ch6-consumer-information-and-school-reporting",
+          "note": "Consumer information and financial aid offers. Net costs and loan terms are separate inputs."
+        },
+        {
+          "label": "U.S. DOL Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/",
+          "note": "Paid employment model. Availability and entry terms vary by actual employer and program."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,669 @@
+{
+  "pairId": "information-security-engineers-vs-security-management-specialists",
+  "locale": "zh-TW",
+  "title": "資安工程師 vs 企業安全管理專員：機房換廠商，你想管數位權限還是實體進出？",
+  "shortTitle": "資安工程師 vs 企業安全管理專員",
+  "description": "比較臺灣資安工程師與企業安全管理專員。看 IAM、控制變更驗收、廠區門禁與保全履約，拆清薪資、法定資格和五分鐘紙面作品。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "機房更換外包商，新機房同仁需要進門，也要用自己的帳號查服務狀態。門禁名冊說人員已更新，數位權限的驗收清冊卻還沒有相同的適用日期。\n\n資安工程師把安全要求改成可以複核的控制設計，交權限範圍、核准紀錄、驗收證據與回復條件。企業安全管理專員查值勤、進出規則與履約文件，交給業主一份列出場域缺件、責任和期限的表。想追設計界線、變更證據和跨系統責任，先看資安工程；願意在現場協調並向供應商追交接證明，可看企業安全管理。\n\n中華電信的公開資安工程職樣本含安全查核和改善追蹤；廠區保全徵才則呈現門禁與巡邏分工。求職時分清治理窗口、技術設計人與實際值勤人。",
+    "roleA": {
+      "badgeTitle": "資安工程師",
+      "riasecLabel": "何倫 CIR",
+      "aliases": "資安技術工程、企業資安、資安系統整合。",
+      "keywords": "IAM、MFA、ISMS、設計驗收、資通系統防護基準"
+    },
+    "roleB": {
+      "badgeTitle": "企業安全管理專員",
+      "riasecLabel": "何倫 CIR",
+      "aliases": "企業安全、廠區安全管理、駐點保全管理。",
+      "keywords": "門禁、機房、人員交接、保全合約、履約驗收"
+    },
+    "interviewBoundaryTitle": "從面試問出你實際要交哪份成果",
+    "interviewBoundaryQuestions": [
+      "資安方案中的權限適用範圍由誰定義，驗收證據會由另一位工程師複核嗎？",
+      "若更換廠商，誰管理門禁名冊，誰能判定交接完成，專員要跟多少據點合作？"
+    ],
+    "riasecBoundaryNote": "何倫碼取本站六個興趣維度的前三項，拿來對照喜歡做的活動。技能、聘用資格及實際表現要另外驗證。"
+  },
+  "topology": {
+    "title": "機房交接拆成數位權限和現場通行",
+    "summary": "兩組工作都可能出現「有權進入」，前者談數位服務可用的權限，後者談實體進出受控場所。應找得到個別紀錄及核定人。",
+    "ariaLabel": "資安工程師與企業安全管理專員的雙軌工作及交接",
+    "leftZoneTitle": "資安工程師",
+    "leftSteps": [
+      {
+        "title": "先確立適用範圍",
+        "detail": "以身分與存取管理 IAM 的角色、服務及期限界定控制，記下設計要保護什麼。"
+      },
+      {
+        "title": "整理驗收與回復證據",
+        "detail": "畫出新的角色範圍，整理版本、對照結果、核定角色和回復判據。"
+      },
+      {
+        "title": "送協作與核准",
+        "detail": "交系統擁有人與變更權責人審查，依核准版本由授權人員處理。"
+      }
+    ],
+    "centerZoneTitle": "交接清冊索引",
+    "upperBridge": {
+      "title": "資安工程提供",
+      "line1": "新權限的適用範圍",
+      "line2": "哪份核准和結果可查"
+    },
+    "lowerBridge": {
+      "title": "場域管理提供",
+      "line1": "新值勤與門禁名冊版本",
+      "line2": "現場例外和待補欄"
+    },
+    "rightZoneTitle": "企業安全管理專員",
+    "rightSteps": [
+      {
+        "title": "看保全義務",
+        "detail": "保全服務契約或業主內規界定名冊、值勤及緊急聯絡要求。"
+      },
+      {
+        "title": "找場域證明",
+        "detail": "見到名冊新版，逐項確認有施行日期、關鍵窗口和接班佐證。"
+      },
+      {
+        "title": "向業主交履約意見",
+        "detail": "缺的資料指派補件，正式驗收給權責窗口，保全督導依約辦理交班。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "同叫安全，工作品質是怎麼被查出來的",
+    "summary": "用同一個機房交接看兩邊怎麼留證。展開可再看學習、職務發展和容易讀錯的績效。",
+    "roleAColumn": "資安工程師",
+    "roleBColumn": "企業安全管理專員",
+    "expandButtonLabel": "展開其餘 3 列",
+    "collapseButtonLabel": "收合延伸比較",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "主要交付",
+        "roleA": "把控制需求寫成可複核的安全設計與變更單。應能指出適用的帳號或服務類型、驗收方式、版本、核准者、執行人與回復條件。",
+        "roleB": "把場域風險、實體門禁及保全履約寫成缺失追蹤表。名冊、值勤時段和通報窗口有各自的證明，業主從索引可找原資料。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "一線工具與材料",
+        "roleA": "以 IAM 權限審查、MFA 驗收報表、ISMS 控制清單和工單做案卷。ISMS 是資訊安全管理制度；以證據說明控制存在及適用狀態，別只填「已做」。",
+        "roleB": "用門禁管理系統的名冊與權限報表、廠商輪班交接表、現場紀錄，以及履約清冊。捨去不必要的個資，只把業主需查的版本及狀態寫進摘要。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "雇主與業務週期",
+        "roleA": "內部資訊技術團隊、資安整合商與電信業的安全技術工作都有案例。新服務、系統遷移和查核前可能集中收到設計或證明需求。",
+        "roleB": "廠區、資料中心與企業物業有交接管理需要。新據點、人員更替或委外續約帶動驗收工作，日常也要把值班與缺失處理串起來。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "環境與退場成本",
+        "roleA": "變更資料會因依賴系統不同而反覆重編。若職務須配合維護時段，也得把待命、回復決策壓力和事後追記算進工時；長時間讀文件和對照畫面。",
+        "roleB": "可能要跨樓層或據點，與值勤人員、物業和採購來回確認。想做純內勤會遇到現場差異和催款、驗收爭議等協商壓力。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "權責與簽審",
+        "roleA": "工程師能寫控制設計、標出驗收證明及提出回復判斷。業務擁有人、資安權責人和授權執行人不能從職稱直接推定，需按變更權責確認。",
+        "roleB": "業主安全專員按契約查缺失、寫驗收建議；保全督導排值勤，驗收人依業主安排決定結果。把管理文件、現場人員資格及業者許可分開查。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "學歷與轉行",
+        "roleA": "若從資訊維運轉職，展示對帳號生命週期、服務相依性與審查工作的理解。寫一份能看出控制如何被驗收的圖與證據清單，比堆證照縮寫具體。",
+        "roleB": "設施、總務、物業和採購可帶來治理經驗。把值勤或巡場紀錄轉成可驗證缺失、補件與簽核資料，也要知道何時請安全或法務協助。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "能走向的下一站",
+        "roleA": "可加深身分治理、雲端安全或技術架構，亦可往安全稽核與控制治理走。看目標職缺是協助填表，還是能定義本次設計的驗收條件。",
+        "roleB": "可往多據點設施安全、廠商績效、緊急整備或契約治理。讀職缺時區分偏現場管理與偏制度稽核，培養可判讀雙方資料的能力。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "績效容易被讀錯處",
+        "roleA": "控制完成打勾只說有人填報。工程交付要能讓另一位同仁追到適用範圍、設計版本和驗收結果，發現相依服務缺件才好處理。",
+        "roleB": "補件數下降不一定代表服務改善，可能是查核範圍變小。把缺失的覆蓋範圍、出現位置、責任人和完成依據一起保存。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "外包駐點換約，兩組怎麼準備複核",
+    "summary": "情境模擬。資料中心換維護廠商。安全工程拿到新權限清單，企業安全專員拿到新門禁值勤表。兩份表都寫同一服務日期，但各缺一個核對欄。",
+    "triggerLabel": "新合約交接：",
+    "triggerBody": "數位權限名單有新角色的說明，少了系統業務擁有人的確認。門禁值勤表有進駐日期，缺一處班別替補的聯絡確認。兩組都先列缺件、適用日與接手人。",
+    "triggerCaveat": "場景使用紙面假設，權責按實際業主、資訊系統與採購分工繪製。兩種通行管理都要確認資料適用範圍。",
+    "rows": [
+      {
+        "stage": "送數位權限底稿",
+        "roleLabel": "資安工程師",
+        "tone": "roleA",
+        "verifiedFacts": "工單上已列服務類型、新角色及生效日。",
+        "openGaps": "尚無業務擁有人確認，也沒有核准版本。",
+        "actionAndApproval": "資安工程師列缺件和相關業務風險，請擁有人複核適用範圍，再送授權主管決定。"
+      },
+      {
+        "stage": "追廠商值勤補件",
+        "roleLabel": "企業安全管理專員",
+        "tone": "roleB",
+        "verifiedFacts": "場域清冊列生效日和當班督導。",
+        "openGaps": "替補窗口未確認，尚無法證明新班能接到交接。",
+        "actionAndApproval": "專員依契約通知保全督導補件，業主驗收人接受或保留。"
+      },
+      {
+        "stage": "驗收數位控制",
+        "roleLabel": "資安工程師",
+        "tone": "roleA",
+        "verifiedFacts": "擁有人同意的範圍和證明可在相同版本回查。",
+        "openGaps": "若證據缺一類人員或服務的測試結果，待授權人員補文件。",
+        "actionAndApproval": "由變更主管決定是否通過，授權管理人依核准排程執行並保留證據。"
+      },
+      {
+        "stage": "複核實體交接",
+        "roleLabel": "企業安全管理專員",
+        "tone": "roleB",
+        "verifiedFacts": "新修名冊含替補且版本可查。",
+        "openGaps": "尚待確認新班實際收到對應名冊和交班告知。",
+        "actionAndApproval": "專員把接收證據送驗收；業主指定人判斷完成，保全督導依核定結果交班。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "可驗收的繳交狀態",
+    "recoveryAcceptanceCriteria": "資安文件同版可見適用角色、業務確認、變更核准和驗收證據。場域文件有日期、正班及替補確認、實際交班收件和驗收狀態。任一尚有缺件時記錄例外及接手角色。",
+    "defenseLayerNote": "同一承包商有人需要數位帳號，也有人只需到場。兩份名冊有共同代號即可互相查對，各自收限於必要資料，不因門禁允許而加給數位權限。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資與入行門檻",
+    "summary": "資訊控制設計、場域治理與班別值勤是三種不同的薪資參照。",
+    "salaryHeading": "用同口徑月薪辨識寬組，治理管理要回實際聘用",
+    "salaryBody": "勞動部 114 年職類別薪資調查詳細表 3，資訊及通訊專業人員平均經常性月薪新臺幣 75,442 元。表 12 同類的出版影音及資通訊業總計為 80,088 元。表 3 的建築物管理員、保全及警衛人員為 35,495 元，表 16 在保全及偵探業為 34,842 元。各值取 114 年 7 月全時受僱人員，單位相同。前者是寬組、後者為值勤等工作納入的發表組，沒有資安工程師對企業安全管理專員兩個精確職名的配對，不能相減。兩組數字放在一起可辨明產業和工作範圍。\n\n資安工程受僱工作，把本薪、績效、專案給付及維護待命分開。看固定津貼是否隨值班撤除、獎金是否隨交付或個人評核影響。場域安全管理則核本薪、跨點及職務津貼、假日出勤；實際在班值勤的保全另可能採班別安排。委外服務金額是公司對承攬範圍的對價，扣人力、保險和管理成本後還有其他支出，個人僅按聘用條件計薪。\n\n同城同年資把固定給付逐筆乘保證次數，年度固定薪可與按實際條件估的年額分欄。若聘書寫保十四個月，先看基數、服務期間與離職條件。再單列每月交通、離峰出勤、跨點與待命時數。最後看兩個職務的下一職等是否分別看控制設計、簽核角色和風險範圍，或看供應商管理、稽核與多點服務。",
+    "certs": [
+      {
+        "name": "iPAS 資訊安全工程師初級／中級",
+        "officialScope": "115 年度分初級、中級；第 2.1 節列建議對象，可直接報考中級。取得證書另依鑑定結果。",
+        "workplaceBoundary": "證明準備程度，可作技術和管理職的技能對照。但上正式系統及變更責任需另獲雇主授權。",
+        "verificationTips": "核職缺的控制設計、審查或治理重點，看證書是否屬履歷加分。",
+        "officialLinks": [
+          {
+            "label": "iPAS 資訊安全工程師 115 年鑑定簡章",
+            "href": "https://www.ipas.org.tw/api/proxy/uploads/certification/ISE/115%E5%B9%B4%E5%BA%A6%E8%B3%87%E8%A8%8A%E5%AE%89%E5%85%A8%E5%B7%A5%E7%A8%8B%E5%B8%AB%E8%83%BD%E5%8A%9B%E9%91%91%E5%AE%9A%E7%B0%A1%E7%AB%A0%28%E5%88%9D%E3%80%81%E4%B8%AD%E7%B4%9A%29_1150129_20260129102918.pdf#page=7",
+            "note": "115 年 1 月 29 日版，PDF 第 7 頁第 2.1 節是初級／中級的建議對象，可直接報考中級；第 2.2 節另列名額與報名程序。"
+          }
+        ]
+      },
+      {
+        "name": "資通安全專業證照或職能訓練證書",
+        "officialScope": "資通安全責任等級分級辦法規定納管機關依等級配置專職人員及查證書。",
+        "workplaceBoundary": "納管組織按制度核人員與認可證明。ISMS 文件能力、公司資格與個人職能也應分列。",
+        "verificationTips": "於資安署查認可名稱、等級與效期，確認職缺是否涉及納管單位配置。",
+        "officialLinks": [
+          {
+            "label": "資通安全責任等級分級辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030304",
+            "note": "115 年 1 月 7 日修正，等級附表與系統防護基準，依對象查義務。"
+          },
+          {
+            "label": "資安署資安專職人力及證照問答",
+            "href": "https://moda.gov.tw/ACS/laws/faq/03/636",
+            "note": "依現行分級辦法解釋專職核心工作、適當證照或職能訓練證書與維持效期。"
+          },
+          {
+            "label": "資安署證照清單",
+            "href": "https://ipfs.moda.gov.tw/ACS/laws/certificates/676.html",
+            "note": "認可清單適用對象限納管機關；核個別類目、版本與效期。"
+          }
+        ]
+      },
+      {
+        "name": "保全業許可與保全人員資格查核",
+        "officialScope": "保全業依法應取得許可和辦理登記，業者所聘保全人員另有資格限制和主管機關查核。",
+        "workplaceBoundary": "企業雇用專員管理門禁或評估外包，不因工作名稱自動成為保全業者或受其僱用的保全人員。",
+        "verificationTips": "依開缺公司的身份、契約及實際工作核查，避免把業者許可當個人證書。",
+        "officialLinks": [
+          {
+            "label": "保全業法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080081",
+            "note": "第 4、5、10、10-1 等條，保全業許可、保全人員資格查核與僱用限制。"
+          },
+          {
+            "label": "保全業法施行細則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080082",
+            "note": "保全業申請及資格查核程序與例外。企業內部管理職另依其職務。"
+          },
+          {
+            "label": "工程會勞務採購契約範本",
+            "href": "https://www.pcc.gov.tw/content/list?eid=5223",
+            "note": "官方範本入口。履約管理、驗收與分期方式須按個別契約。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "核對聘書上會生效的條件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "工作權責",
+        "question": "錄取後可不可以參與控制變更或現場履約的驗收？誰會核你的底稿？"
+      },
+      {
+        "label": "現場與輪值",
+        "question": "年額以外，備援待命、交通與租屋成本，哪一方較明確？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週分軌練內控文件與委外驗收",
+    "summary": "以來源清單的公開資料做自己的紙面文書，留下適用範圍、版本及別人可重查的條件。全程使用合成的名單與時程。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "設計一套他人能複核的資安文件",
+        "badge": "資安工程師",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交一張控制對照表。讀資安責任等級辦法的資通系統防護基準，由適用人員與能力說明擷取一項帳號管理條件，將對象、證明、責任和適用範圍分欄。留下正式條文定位。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交一頁同版驗收規格。以資安署維護計畫範本核心系統欄為起點，紙面列示虛擬服務、兩類人員、三項驗收欄與發現不符合時的審查角色。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交一份僅報告模式閱讀筆記。看 Microsoft Entra 原廠的報告評估說明，擬兩筆沒有真帳號的紙面紀錄，說明報告觀察與實際驗收的差異。請同伴指出哪件事仍需確認。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交版本及批准索引。用資安署參考附件和稽核辦法的證明查閱概念，索引一份控制規格、業務複核及驗收佐證，刻意留一個狀態待問。指出缺件仍能證實什麼。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "驗收場域安全與委外履約資料",
+        "badge": "企業安全管理專員",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交保全業者與雇用角色圖。查保全業法的許可及人員查核，列兩類責任與可查證明，再寫出企業內部場域治理負責哪個交接窗。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交履約範圍卡。參考工程會勞務採購契約範本，把一般工作、補件與書面驗收分列。每欄一種證明及負責提供者。不採用真實採購資訊。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交三列值勤與治理對照表。讀台灣就業通慶豐保全的工廠日班職缺，左欄記人車出入、巡邏、異常通報，右欄寫業主各會查哪一份紀錄。加註一筆由誰回報、誰複核及缺件處置。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交供應商履約後追蹤頁。用原民會公開的契約範本第 26 頁驗收內容，為自造案例追一個已補、一個未補情況，有日期、證明、負責角色和複核結果。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把能做的工作和想過的工作日分開",
+    "summary": "想像事前做設計審查的工時，以及交接當天到現場查證的工時。技能及工作條件分開練習和求證。",
+    "skillsHeading": "我想練的工作技能",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "label": "寫能反向驗證的控制說明",
+        "summary": "把角色、系統範圍、核准與可觀察驗收結果畫四格。用假資料即可。",
+        "interviewQuestions": [
+          "控制改動是獨立寫設計、協助整理驗收，還是接工單照做？"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "skill-1",
+        "label": "查外包服務有無完成",
+        "summary": "從契約提一項值勤要求，找得到哪種表單能支持哪個場域和班別。",
+        "interviewQuestions": [
+          "驗收資料是自己彙整還是由保全督導送件？"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "skill-2",
+        "label": "查證明有效範圍",
+        "summary": "一份證明要能說明誰、哪一版及哪個時段。遇到跨據點條件，要能說出不能共用哪一份證明。",
+        "interviewQuestions": [
+          "文件複核是誰負責，新人缺件時可向誰求助？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我願意接受的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "condition-0",
+        "label": "願意配合維護時段",
+        "summary": "加班、待命與緊急處理有不同的時間負擔，先試算每月可接受的離峰時數。",
+        "interviewQuestions": [
+          "工單超過原定窗口時，誰接手及安排補休？"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "condition-1",
+        "label": "願意走場域與跨點",
+        "summary": "實地核驗需要走路、來回移動和對不同班別說明，算入原本計畫工時。",
+        "interviewQuestions": [
+          "跨點巡場有無固定路線、交通補助與替補人？"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "condition-2",
+        "label": "願意承擔跨單位協調",
+        "summary": "合約與系統都可能有多份文件版本，確認工作文化允許在缺件時說明原因、請對方補件。",
+        "interviewQuestions": [
+          "主管如何處理業主、工程或保全廠商之間的歧見？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "資安方案中的權限適用範圍由誰定義，驗收證據會由另一位工程師複核嗎？",
+      "若更換廠商，誰管理門禁名冊，誰能判定交接完成，專員要跟多少據點合作？"
+    ],
+    "crossTrackNote": "工作技能即使都合適，維護窗口與現場移動仍是兩個決策。",
+    "offlinePrintHint": "沒有測驗結果也能使用。抄下最想驗證的一項技能和一項條件，面試後各記一筆具體證據。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：交接案的兩張清冊怎麼驗",
+    "summary": "任選一軌做五分鐘。用離線卡寫一段交接簽核備註，記明證據、缺件與權責。原始文件連結用於識別表單，紙面上即可完成。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開參考文件：",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "資安署資通安全維護計畫範本",
+        "href": "https://www-api.moda.gov.tw/File/Get/acs/zh-tw/UgMyEVhZ1zgCZ9a",
+        "note": "115 年 10 月 7 日版，參、柒、捌、玖：核心資通系統清冊、復原時限、防護及控制措施。參考機關使用，並非所有企業的統一授權。"
+      },
+      {
+        "label": "原民會公開採用之勞務採購契約範本",
+        "href": "https://www.cip.gov.tw/data/bid/202602/T-94899992.pdf?c=DFA5DEF8541B547D75832C7E86ABEE33&fn=7CAA9BA49EB4CAC56F90D620DFE1CBD715E6A529B9D3427D&s=2CF2D5F8ADDCD97E#page=26",
+        "note": "114 年 12 月 31 日修正範本，PDF 頁 26 有履約後復原／分期驗收等可選條款。不是本文案場契約。"
+      }
+    ],
+    "factSummaryHeading": "桌面題面：",
+    "factSummary": "官方文件用途摘要：資安署維護計畫範本可用來辨別系統、防護措施及佐證；勞務採購契約範本把履約與驗收分開，採書面驗收依個案勾選。\n\n情境模擬：同一機房交接為轉場31，週一上班生效。數位控制甲版涵蓋值勤查閱角色，缺系統業務擁有人確認。有名冊資訊不表示變更核准。場域乙版有正班窗口，附件漏替補接班紀錄。系統業務擁有人補範圍確認、變更主管核准，由授權管理員執行。保全督導補替補紀錄，業主驗收人複核，值勤督導安排交班。",
+    "taskA": {
+      "title": "A 軌｜寫數位控制備查",
+      "instruction": "列轉場31、時間、甲乙版。說明數位缺哪項確認，在完成複核前如何保留狀態，指明誰核准、誰執行。乙版的缺件轉業主驗收人。"
+    },
+    "taskB": {
+      "title": "B 軌｜寫場域履約備查",
+      "instruction": "列轉場31、時間、甲乙版。交代正班、應補替補接班證據、補件與驗收權責。數位甲版若缺核准，送變更主管續追。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，只核共用兩項及本軌兩項。四項都到位就算完成。",
+    "rubricItems": [
+      "共用：轉場31、週一生效為題設，數位甲版與場域乙版各自註記。",
+      "共用：寫出另一軌仍待查，轉題面該軌審查角色。",
+      "A軌：缺系統業務擁有人確認，數位變更狀態待審。",
+      "A軌：系統業務擁有人補證、變更主管核准、授權管理員執行。",
+      "B軌：正班已有窗口，缺替補接班紀錄，保全督導補件。",
+      "B軌：業主驗收人複核，值勤督導安排交班。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "轉場31，預定週一上班生效。數位甲版涵蓋值勤查閱角色，仍等業務擁有人補範圍確認。當前待審，變更主管核准後由授權管理員執行。場域乙版缺替補接班紀錄，交業主驗收人續核。兩份文件各保留審查狀態。我會另外記預定生效日在收到確認前仍是題設。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "轉場31，預定週一上班生效。場域乙版有正班窗口，請保全督導補替補接班紀錄，業主驗收人複核，再由值勤督導安排交班。數位甲版尚缺業務擁有人確認，屬待審，交變更主管續追。兩種通行分別歸檔，待替補紀錄補齊後再確認這次場域驗收。"
+  },
+  "tools": {
+    "title": "用一個工具接著驗證",
+    "summary": "依照目前手上的選項與問題，挑能完成下一步的工具。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "探索活動",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "先找自己想多做的活動",
+        "description": "方向還沒定時，先看自己喜歡的工作活動，再和資安工程師與企業安全管理專員的交付物對照。",
+        "purposeHint": "還在找方向。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "想清楚自己在意的工作條件",
+        "description": "用題目整理工作活動、工作方式和工作條件，挑一項偏好回對照表確認。",
+        "purposeHint": "已看到有興趣的工作。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "再比兩個職業",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "把新看到的兩個職業放在一起看",
+        "description": "手上已有兩個不同方向時，到對比工具重新選兩個職業。",
+        "purposeHint": "已有兩個候選。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "帶去面試",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "記下面試時要驗證的事",
+        "description": "把一份想看的交付物和一個工作條件寫成具體問題，面試後補上對方提供的證據。",
+        "purposeHint": "已有下一個查證動作。",
+        "ctaLabel": "開啟職業興趣工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩份職業檔案",
+    "profileLinks": [
+      {
+        "label": "資安工程師職業檔案",
+        "href": "/zh-TW/career/jobs/information-security-engineers"
+      },
+      {
+        "label": "企業安全管理專員職業檔案",
+        "href": "/zh-TW/career/jobs/security-management-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "資安工程師和企業安全管理都做權限，工作有何不同？",
+      "answer": "若權限是帳號、服務、使用期間和可追溯的控制證據，就偏數位資安。若權限是門禁、進出場域、班別安排與外包合約履約，就偏企業安全管理。同一案可以共用交接索引，角色與核準的文件各自核。"
+    },
+    {
+      "id": "salary",
+      "question": "資安控制設計和場域安全兩種薪酬結構怎麼比？",
+      "answer": "月薪先拆本薪、保證月份、跨點或待命津貼與績效，書面聘書決定固浮比。定級查明能否設計控制、說明驗收，或擔負廠商履約與多據點治理，是否有資格加給。只會替人填工單、登記值勤的工作應核是否接得到設計審查或契約驗收。同城同級比較保證年額、浮動額與待命、交通、實際出勤的時間。"
+    },
+    {
+      "id": "automation",
+      "question": "2026 年報告工具或試算表可以自動驗收嗎？",
+      "answer": "工具可提示要查哪裡，驗收要用對同一份條件。Microsoft Entra 僅報告模式可供觀察可能的原則影響，Excel 可標出值勤清冊的空白。前者應有人核受影響的範圍和資料來源，後者要核替補是否確有交接，兩邊均由權責角色核准。"
+    },
+    {
+      "id": "qualification",
+      "question": "iPAS 或廠商訓練能代替系統核准權嗎？",
+      "answer": "iPAS 能表明能力鑑定程度，變更的核准和執行要看系統擁有的授權和工作責任。保全公司的許可、人員查核和企業內部的管理角色也分開核，看到廠商訓練記錄時問它是用來證明什麼。"
+    },
+    {
+      "id": "transfer",
+      "question": "機房值勤背景可轉資安工程嗎？",
+      "answer": "可以從看得懂權限和服務依賴開始，先練安全控制文件、資訊系統基本概念和驗收。若偏愛現地核查與協商，廠區管理可累積從執勤到履約治理的作品，兩條路作品不同。"
+    },
+    {
+      "id": "shift",
+      "question": "哪邊比另一邊更累？",
+      "answer": "把累拆成維護時段、專注與溝通成本。資安工程若要配合離峰變更，得核事前備審和失敗後處理；場域治理若要跨區巡場，較有移動與交接成本。用目標工作日程判斷，不用單一職名排序。"
+    },
+    {
+      "id": "approver",
+      "question": "如果同一個主管管數位和門禁，還需要兩份驗收嗎？",
+      "answer": "共用同一核准角色可以，但要有兩類證明。數位驗收核服務範圍、權限與控制狀態；場域驗收核人員、班別和適用地點。即使主管一人兼任，仍可逐一指出是依哪份資料作成決定。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "台灣勞動部正式薪資調查",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查統計結果",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/",
+          "note": "115 年 5 月 29 日發布。方法段與附表註：114 年 7 月平均經常性薪資，113 年全年薪資所得另列；樣本為工業及服務業事業單位全時受僱員工。"
+        },
+        {
+          "label": "勞動部詳細報告表 3：全體按職類分",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=31",
+          "note": "PDF 第 31 頁，資訊及通訊專業人員 75,442 元。114 年 7 月平均經常性月薪。"
+        },
+        {
+          "label": "勞動部詳細表 3｜PDF 第 34 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=34",
+          "note": "PDF 第 34 頁，建築物管理員、保全及警衛人員 35,495 元。114 年 7 月平均經常性月薪。"
+        },
+        {
+          "label": "勞動部詳細表 12｜PDF 第 118 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=118",
+          "note": "資訊及通訊專業人員在出版影音及資通訊業總計 80,088 元。114 年 7 月全時受僱員工平均經常性月薪。"
+        },
+        {
+          "label": "勞動部詳細報告表 16：支援服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=158",
+          "note": "PDF 第 158 頁，保全及偵探業欄的建築物管理員、保全及警衛人員為 34,842 元。114 年 7 月平均經常性月薪；供值勤職群參照。"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "title": "資安控制、勞動市場與人員資格",
+      "links": [
+        {
+          "label": "資通安全管理法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030297",
+          "note": "受規範主體、機關維護計畫、責任等級、事件通報應變，不由個別職稱推定通報權限。"
+        },
+        {
+          "label": "資通安全責任等級分級辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030304",
+          "note": "115 年 1 月 7 日修正，等級附表與系統防護基準，依對象查義務。"
+        },
+        {
+          "label": "資安署資安專職人力及證照問答",
+          "href": "https://moda.gov.tw/ACS/laws/faq/03/636",
+          "note": "依現行分級辦法解釋專職核心工作、適當證照或職能訓練證書與維持效期。"
+        },
+        {
+          "label": "資安署資通安全維護計畫範本",
+          "href": "https://www-api.moda.gov.tw/File/Get/acs/zh-tw/UgMyEVhZ1zgCZ9a",
+          "note": "115 年 10 月 7 日版，參、柒、捌、玖：核心資通系統清冊、復原時限、防護及控制措施。參考機關使用，並非所有企業的統一授權。"
+        },
+        {
+          "label": "iPAS 資訊安全工程師 115 年鑑定簡章",
+          "href": "https://www.ipas.org.tw/api/proxy/uploads/certification/ISE/115%E5%B9%B4%E5%BA%A6%E8%B3%87%E8%A8%8A%E5%AE%89%E5%85%A8%E5%B7%A5%E7%A8%8B%E5%B8%AB%E8%83%BD%E5%8A%9B%E9%91%91%E5%AE%9A%E7%B0%A1%E7%AB%A0%28%E5%88%9D%E3%80%81%E4%B8%AD%E7%B4%9A%29_1150129_20260129102918.pdf#page=7",
+          "note": "115 年 1 月 29 日版，PDF 第 7 頁第 2.1 節是初級／中級的建議對象，可直接報考中級；第 2.2 節另列名額與報名程序。"
+        },
+        {
+          "label": "資安署維護計畫參考附件",
+          "href": "https://www-api.moda.gov.tw/File/Get/acs/zh-tw/R9Idrgg70aoMoMs",
+          "note": "115 年 6 月 1 日版，附表 1、4、6、7：分工、稽核紀錄、改善及追蹤。紙面作品取表單用途，機關應以其適用版本為準。"
+        },
+        {
+          "label": "資通安全維護計畫實施情形稽核辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030306",
+          "note": "稽核協力、文件證明、提出及追蹤改善報告。支持佐證與責任分流。"
+        },
+        {
+          "label": "資安署證照清單",
+          "href": "https://ipfs.moda.gov.tw/ACS/laws/certificates/676.html",
+          "note": "認可清單適用對象限納管機關；核個別類目、版本與效期。"
+        },
+        {
+          "label": "中華電信 115 年校園徵才簡章 V2",
+          "href": "https://www.cht.com.tw/home/cht/-/media/web/pdf/recruit-and-training/recruit/2026/115v2.pdf?sc_lang=zh-tw#page=1",
+          "note": "網路設計與營運、資安工程等職稱及分工樣本。"
+        },
+        {
+          "label": "Microsoft Learn：條件式存取僅報告評估",
+          "href": "https://learn.microsoft.com/zh-tw/entra/identity/conditional-access/concept-conditional-access-report-only",
+          "note": "條件式存取報告與人工判讀，僅作備審證據的能力說明。"
+        }
+      ]
+    },
+    {
+      "id": "facility",
+      "title": "場域管理、廠商履約與值勤對照",
+      "links": [
+        {
+          "label": "保全業法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080081",
+          "note": "第 4、5、10、10-1 等條，保全業許可、保全人員資格查核與僱用限制。"
+        },
+        {
+          "label": "保全業法施行細則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080082",
+          "note": "保全業申請及資格查核程序與例外。企業內部管理職另依其職務。"
+        },
+        {
+          "label": "工程會勞務採購契約範本",
+          "href": "https://www.pcc.gov.tw/content/list?eid=5223",
+          "note": "官方範本入口。履約管理、驗收與分期方式須按個別契約。"
+        },
+        {
+          "label": "台灣就業通：慶豐保全工廠日班保全",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=56775&HIRE_ID=14569309&R2=11",
+          "note": "慶豐保全股份有限公司，結構化職缺資料標記 2026 年 8 月 3 日刊登，桃園中壢，職缺 14569309。工作內容第 1、4、5 點為巡邏、人車出入及異常通報；其他工具欄有交通指揮與停車引導。只作值勤工作樣本。"
+        },
+        {
+          "label": "原民會公開採用之勞務採購契約範本",
+          "href": "https://www.cip.gov.tw/data/bid/202602/T-94899992.pdf?c=DFA5DEF8541B547D75832C7E86ABEE33&fn=7CAA9BA49EB4CAC56F90D620DFE1CBD715E6A529B9D3427D&s=2CF2D5F8ADDCD97E#page=26",
+          "note": "114 年 12 月 31 日修正範本，PDF 頁 26 有履約後復原／分期驗收等可選條款。不是本文案場契約。"
+        },
+        {
+          "label": "台積公司企業安全與安全控管歷史報告",
+          "href": "https://esg.tsmc.com/zh-Hant/file/public/c_all%2810%29.pdf#page=21",
+          "note": "98 年報告企業安全及安全控管段，曾區分實體安全、廠商管理、門禁系統和人員執勤。只證明歷史存在。"
+        },
+        {
+          "label": "台積公司 111 年度永續報告書",
+          "href": "https://esg.tsmc.com/zh-Hant/file/public/c-all_111.pdf#page=178",
+          "note": "新建工程之業主、廠商及安全管理協作，包含門禁管制與保全；範圍限該案場管理案例。"
+        },
+        {
+          "label": "Microsoft Support：Excel 條件式格式設定",
+          "href": "https://support.microsoft.com/zh-tw/excel/use-conditional-formatting-to-highlight-information-in-excel",
+          "note": "依要設定的規則標色以提示審查，標記不能代表決策結果。"
+        }
+      ]
+    }
+  ]
+}

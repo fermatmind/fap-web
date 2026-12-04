@@ -1,0 +1,576 @@
+{
+  "pairId": "document-management-specialists-vs-regulatory-affairs-managers",
+  "locale": "zh-TW",
+  "title": "企業文件與知識管理專員 vs 法規事務經理：Q3 只核內閱，管理代表變更能一起放行嗎",
+  "shortTitle": "企業文件與知識管理專員 vs 法規事務經理",
+  "description": "以同一份管理代表變更交接單比較醫材文控和法規事務管理，分開文件核准、對外變更及法定角色。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "第九版管理代表變更交接單有 Q2 現行文件與 Q3 的內閱核准，卻還沒有本回合的送件授權。文管核版本、准用範圍與保存。法規事務經理就製造許可變更評估缺件、時程及由誰核定下一步。",
+    "roleA": {
+      "badgeTitle": "企業文件與知識管理專員",
+      "riasecLabel": "何倫 CIE",
+      "aliases": "文管、文件管制專員",
+      "keywords": "有效版、文件履歷、保存"
+    },
+    "roleB": {
+      "badgeTitle": "法規事務經理",
+      "riasecLabel": "何倫 ECI",
+      "aliases": "醫材法規主管、法規事務主管",
+      "keywords": "製造許可、管理代表、決策權"
+    },
+    "interviewBoundaryTitle": "想守文件效力，或決定哪些資料可送審",
+    "interviewBoundaryQuestions": [
+      "能否核文件發布、失效留存和調閱責任？",
+      "能否主責盤點變更與審議優先序？實際對外送件及許可由誰核？"
+    ],
+    "riasecBoundaryNote": "何倫前三，文管為事務、研究、企業，獨立簡碼 CI；法規事務經理為企業、事務、研究，獨立 EC。兩類職都重視留證，經理常要多一層風險與責任協調。"
+  },
+  "topology": {
+    "title": "第九版交接先拆文件用途與製造許可",
+    "summary": "文件改版是品質系統的工作，法規部門另就變更類別、適用性及所需決策向上說明。兩條記錄同時存在，接手者要看得到各自的准用證據。",
+    "ariaLabel": "左為公司文控，右為法規事務管理，中間為內審及缺件。",
+    "leftZoneTitle": "文管維持可用版與歷程",
+    "leftSteps": [
+      {
+        "title": "核目前有效文件及範圍",
+        "detail": "看發布核准、文件版次、適用場所及最新狀態。新稿如果只核內閱，標示範圍並維持生效來源。"
+      },
+      {
+        "title": "保存及區分失效",
+        "detail": "製造業者須訂書面文控，識別現行與失效文件。失效留存依適用期限管理，不能與日常可用版本混淆。"
+      },
+      {
+        "title": "將未確定之處交權責者",
+        "detail": "遇批准用途、簽署頁或日期不足，留在待核，交品質主管或文件義務人補證。"
+      }
+    ],
+    "centerZoneTitle": "交接單保留來源、版次和授權",
+    "upperBridge": {
+      "title": "文控用途",
+      "line1": "Q2 有效、Q3 內閱",
+      "line2": "不改使用狀態保留批准範圍"
+    },
+    "lowerBridge": {
+      "title": "法規節點",
+      "line1": "派任、授權、外部回文",
+      "line2": "每一步留不同證明"
+    },
+    "rightZoneTitle": "法規主管管理責任及節點",
+    "rightSteps": [
+      {
+        "title": "辨識受規範的對象",
+        "detail": "製造許可及核定文件登錄事項、產品許可證是不同對象。管理代表變更要先確認適用的是哪個案型及機關。"
+      },
+      {
+        "title": "比對授權及公司文件",
+        "detail": "掌握核准擬案、有權批准人、實際送件窗口及原件歸屬。內部討論不等於人事指定文書或機關同意。"
+      },
+      {
+        "title": "交待補與正式狀態",
+        "detail": "法規經理可以提交風險、擬議時程及內審意見。是否正式送出、機關收件或核准分欄留記。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列看文件控制與醫材法規管理",
+    "summary": "先看五列的交付、原件、工具、權責、聯絡人。展開 2 列看入行、工作代價及追溯要求。",
+    "roleAColumn": "企業文件與知識管理專員",
+    "roleBColumn": "法規事務經理",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合入行與工作代價",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "日常交付物",
+        "roleA": "交文件有效清冊、批准歷程和調閱證據。對用稿人寫明哪一版可用與何時開始。",
+        "roleB": "交製造許可或應辦事項的適用說明、風險及變更交接。做一份主管能用來定責和排優先的紙面案卷。",
+        "defaultVisible": true
+      },
+      {
+        "id": "proof",
+        "dimension": "什麼算有證據",
+        "roleA": "以原核准文件、新舊版差異、指定發布範圍與有效日期核對。草擬或內閱各有識別。",
+        "roleB": "用製造許可、主管機關核准文件、公司最高管理階層書面指定或權限、擬辦事項和收件原證。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "工作工具",
+        "roleA": "文件管理系統、版次表、使用清冊與電子簽核紀錄。畫面可印作檢視但仍要能回查變更資料。",
+        "roleB": "法規清單、證照台帳、適用判定備忘、公司授權簽核與機關回文索引。用日期及文件版號追承認範圍。",
+        "defaultVisible": true
+      },
+      {
+        "id": "limits",
+        "dimension": "誰准用及簽署",
+        "roleA": "可依公司與品質制度整理、控管或發佈經核文件。發布前核可依法回製造業者書面程序，文管職稱不自動取得批准權。",
+        "roleB": "可提變更方向及部門資源分配。管理代表由最高管理階層指定，技術人員另按類別聘僱；外部正式許可以主管機關為準。",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "通常交給誰",
+        "roleA": "常與品質、文管、內稽、各文件撰稿人核日期、閱覽與留存。若多人用不同版，先發更正及待核通知。",
+        "roleB": "常與高階主管、品質管理代表、技術人員、法務及送件窗口合作。一次變更要知道哪一條線在等哪張書面。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行與作品",
+        "roleA": "作品可用匿名文件履歷、版次清冊及失效文件回查，入職條件依品質或文件職缺；可呈現閱讀制度與追件。",
+        "roleB": "以管理的複雜度及產業經驗面談。主管職可帶匿名變更矩陣、補缺與升級案例；如兼任具名法定角色，需另查適用資格。",
+        "defaultVisible": false
+      },
+      {
+        "id": "pressure",
+        "dimension": "工時與工作代價",
+        "roleA": "文件常在稽核或換版前集中退回。問是否另需保管、巡查分布、督導歷程或夜間支援。",
+        "roleB": "外部時限與部門改版卡在一起時，需反覆核範圍及替代時序。確認是否要兼管許可、海外協作或品質代表工作。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "第九版管理代表交接單還缺一張送件授權",
+    "summary": "口頭排了下一次審議，文管只能照既有書面批准。本回合不改任何正式狀態。",
+    "triggerLabel": "第九版內部交接：",
+    "triggerBody": "Q2 仍為現行版，Q3 僅核內閱。D8 有最高管理階層書面指定；F6 擬供製造許可管理代表變更，未見送件授權。",
+    "triggerCaveat": "文件主管核 A、文控助理照核可登錄；法規部主管核 B、法規文管照核可登錄。換版、對外送件與機關核准均未發生。",
+    "rows": [
+      {
+        "stage": "文管對兩個版本",
+        "roleLabel": "企業文件與知識管理專員",
+        "tone": "roleA",
+        "verifiedFacts": "Q2 現行；Q3 僅准內閱。",
+        "openGaps": "Q3 正式發布證明尚未收到，請品質文件持有人補證。",
+        "actionAndApproval": "文件主管核內件，文控助理依核可登錄。"
+      },
+      {
+        "stage": "法規主管對變更案",
+        "roleLabel": "法規事務經理",
+        "tone": "roleB",
+        "verifiedFacts": "D8 有最高管理階層書面指定，F6 仍為製造許可管理代表變更擬案。",
+        "openGaps": "未見公司送件授權，向公司授權窗口補證；本輪也未獲機關核准。",
+        "actionAndApproval": "法規部主管核內部待辦，法規文管依核可登錄。"
+      },
+      {
+        "stage": "備註後續責任",
+        "roleLabel": "公司主管",
+        "tone": "roleB",
+        "verifiedFacts": "第九版僅給內部交接。",
+        "openGaps": "新版正式發布、對外送件及機關核准均無。",
+        "actionAndApproval": "補證後由指定權責人再核，維持版本。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交接驗收看得到哪個權責先做了什麼",
+    "recoveryAcceptanceCriteria": "讓接手人能從 Q2、Q3、D8、F6 找已知、待查和內件核可人。管制發布與許可狀態各保留原證。",
+    "defenseLayerNote": "同一人可能兼任但職務上的授權各依法與文件確認。"
+  },
+  "payAndCerts": {
+    "title": "文控與法規管理各自核職責、產業及職等",
+    "summary": "同一產業可能有一般文管、資深品質文件專員與法規管理職。需要看是否管理人、具名責任或站在公司外部對口。",
+    "salaryHeading": "職類和製造業平均只做市場背景",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本。調查的 7 月人數與平均經常性薪資取 114 年 7 月底在職全時受僱者，全年平均薪資所得取 113 年全年均在職的全時受僱者，含薪資扣繳憑單給付總額及法定不列入薪資課稅的退撫提撥。表 3 辦公室綜合事務人員（含資料登錄、一般事務秘書）415,257 人，月平均新臺幣 39,102 元、年平均 54.4 萬元；法務人員 8,425 人，月平均 58,312 元、年平均 94.2 萬元。表 5 製造業總計的同兩組分別為 84,442 人、月平均 38,144 元、年平均 53.1 萬元，以及 979 人、月平均 62,854 元、年平均 100.2 萬元。寬職類和製造業旁參均未單列企業文管或醫材法規職，合組平均無法換算成同縣市兩個職名的薪差。調查排除金門、連江、公共行政業、國防部所屬軍事機關工廠、免辦工商登記的團體福利社或消費合作社、學校實習場所、救濟機關習藝所與監獄人犯作業場所等，也不含部分工時、無酬家屬、自營作業者及未支薪雇主。\n\n文控問底薪、固定職務津貼與稽核期加班，另外分跨廠、異地交件及是否維持文件系統。法規經理問固定職等、主管津貼與上市獎金、海外工時、組織責任及正式對外授權是否影響給付。\n\n月平均與年平均的統計期間及在職條件不同。同縣市、同職級與同受雇方式拿本薪及固定津貼算保底年額，先除以全年約定工時。另記稽核、外部回覆、品質協作及晚間工作時數，再以實際投入比較。案量獎金、維持資格的訓練或差旅另外列。",
+    "certs": [
+      {
+        "name": "醫材製造業者文控及管理代表",
+        "officialScope": "《醫療器材品質管理系統準則》要求書面管制、發布前核准、版本識別與防誤用。最高管理階層以書面規範權責，並指定品質管理系統管理代表。",
+        "workplaceBoundary": "管理代表確認書面流程、向最高管理階層報告制度有效性及改進。法定技術人員按製造、輸入、維修分流，製造與維修再分是否體外診斷用。製造技術人員的核心途徑之一為專科以上醫學工程相關科系畢業並領畢業證書，在醫材製造業者從事製造相關業務滿一年，體外診斷類也接受醫學檢驗相關科系。兩類均有專科以上理、工、醫、農相關科系畢業領證，加三年以上同類實務的途徑。",
+        "verificationTips": "問清公司依哪一業態聘僱技術人員，並查看資格和書面派任。法規經理職稱本身不構成法定指定。",
+        "officialLinks": [
+          {
+            "label": "醫療器材品質管理系統準則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030116",
+            "note": "第 12、13、19、20 條，文件與紀錄管制、權責及管理代表。"
+          },
+          {
+            "label": "食藥署醫療器材品質管理系統準則 PDF",
+            "href": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f637552920197166929#page=2",
+            "note": "實體第 2–4 頁，發布前核准、失效文件及書面分責。"
+          },
+          {
+            "label": "醫療器材技術人員管理辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030113",
+            "note": "第 2 至 8 條按製造、輸入、維修類別。第 3、4 條是製造場景的學歷、畢業證書及年資。"
+          }
+        ]
+      },
+      {
+        "name": "製造許可變更與產品許可證",
+        "officialScope": "食藥署列國產醫療器材製造許可所登錄的管理代表變更，公開文件有申請表、原製造許可影本（認可登錄函）、原廠管理代表委任證明影本。產品許可證另有標籤、說明書或包裝等變更類別。",
+        "workplaceBoundary": "D8 所代表的內部書面指定、公司送件授權和主管機關核准各自留證。內件核可只處理公司交接。",
+        "verificationTips": "問先管製造或產品許可、發展時程和機關回文何人驗收。",
+        "officialLinks": [
+          {
+            "label": "食藥署製造許可及核定文件登錄事項變更",
+            "href": "https://www.fda.gov.tw/TC/siteContent.aspx?sid=11632",
+            "note": "國產醫療器材製造許可變更（四）管理代表，見申請表、原製造許可影本與原廠管理代表委任證明影本。"
+          },
+          {
+            "label": "食藥署醫療器材許可證變更",
+            "href": "https://www.fda.gov.tw/TC/siteContent.aspx?sid=11643",
+            "note": "標籤、說明書或包裝變更和其他變更分類。"
+          },
+          {
+            "label": "醫療器材管理法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030106",
+            "note": "第 15、22、25、26 條等，技術人員、製造許可及產品許可證分開。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談把三道批准拆開",
+    "interviewChecklistQuestions": [
+      {
+        "label": "文件",
+        "question": "我負責起草、發布審閱還是登錄？"
+      },
+      {
+        "label": "法規",
+        "question": "製造許可變動怎樣確認適用類別和權責？"
+      },
+      {
+        "label": "薪酬",
+        "question": "對外回覆、稽核週和跨廠工時有何給付？"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜第九版管理代表交接",
+    "summary": "任選文管或法規主管一軌，寫給下一手的內部待件。題面全為代號。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開文控與變更原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "醫療器材品質管理系統準則",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030116",
+        "note": "第 12、13、19、20 條，文件與紀錄管制、權責及管理代表。"
+      },
+      {
+        "label": "食藥署製造許可及核定文件登錄事項變更",
+        "href": "https://www.fda.gov.tw/TC/siteContent.aspx?sid=11632",
+        "note": "國產醫療器材製造許可變更（四）管理代表，見申請表、原製造許可影本與原廠管理代表委任證明影本。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "共用｜第九版只供內部交接，換版、對外送件及機關核准都未發生。\n\nA 軌｜Q2 仍為現行版。Q3 只核內閱，未收到正式發布證明，問品質文件持有人。文件主管先核，文控助理依核可登錄。\n\nB 軌｜D8 是最高管理階層書面指定。F6 是製造許可管理代表變更擬案，未見公司送件授權，問公司授權窗口。法規部主管先核，法規文管依核可登錄。",
+    "taskA": {
+      "title": "A 軌｜核可用與內閱",
+      "instruction": "寫 Q2 與 Q3 的使用邊界、正式發布待誰補。"
+    },
+    "taskB": {
+      "title": "B 軌｜寫擬案分責",
+      "instruction": "寫 D8 及 F6 已知什麼，仍缺哪份授權、誰能補。"
+    },
+    "rubricTitle": "選一軌核四格",
+    "rubricHeading": "先分本輪批准及執行",
+    "rubricPassRule": "兩條共用加本軌兩條，任一軌都能獨立完成。",
+    "rubricItems": [
+      "共用：第九版只內部交接，換版、對外送件、機關核准均未發生。",
+      "共用：本軌指定主管先核，指定承辦依核可登錄。",
+      "A軌：Q2 仍現行，Q3 只核內閱。",
+      "A軌：缺 Q3 正式發布證明，向品質文件持有人詢證。",
+      "B軌：D8 是書面指定，F6 為製造許可管理代表擬案。",
+      "B軌：無公司送件授權證明，請公司授權窗口補。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "第九版保留 Q2 現行，Q3 先供內閱。正式發布證明沒有收到，我把它列待件請品質文件持有人補，先保留原狀。文件主管核內部交接，文控助理依核可登錄。本次交件限內部，換版、對外送件及機關核准均未發生，接手者仍可查兩個原版。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "第九版附 D8 的最高管理階層書面指定，F6 標製造許可管理代表變更擬案。送件授權還沒看到，留給公司授權窗口補，另留機關正式回文欄。法規部主管核待辦內件，法規文管按核可登錄。本輪只作內部交接，換版、對外送件及機關核准都沒有發生。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週做出書面分責及可查版本",
+    "summary": "直接讀食藥署或法規網站，可用離線權責欄另造 B6、B7、C6 的新案。作品無實際文件發送。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "企業文件與知識管理專員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀原 PDF 第二至三頁文控內容，離線用發布前審查、狀態識別、失效保存三欄，另造文件 B6 與 B7 兩版。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "看第 4 頁最高管理階層書面權責。離線給三個角色安排一份內閱版、一份可發布版及兩個不同日期。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "按公開準則的紀錄鑑別、儲存、保存欄，加一個「查到失效文件」新情境，另留能否放作品集未知。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交三版文控清冊，請同學圈出書面核可、不能發布的版本和失效保留的理由。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "法規事務經理",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀食藥署國產醫療器材的管理代表變更欄。離線用申請表、製造許可影本、原廠管理代表委任證明影本三欄做另一宗 C6，留公司核可待查。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "對照食藥署產品許可證的標籤、說明書或包裝變更。離線另設一張說明書改版卡，把產品許可證與 C6 的國產製造許可管理代表變更分欄。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀管理代表書面分責與《醫療器材技術人員管理辦法》類別。離線畫出最高管理階層、技術人員及申請授權三種不同責任。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "把 C6 的擬案、批准缺口、收件及許可各留日期欄，再請朋友找必須補哪一格。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "帶可以在紙面重核的交件去談",
+    "summary": "先核你能看哪類資料與批准，不因公司給了職稱就假設能放行。",
+    "skillsHeading": "可以拿來面談的證據",
+    "skillsOptions": [
+      {
+        "id": "revision",
+        "track": "roleA",
+        "label": "寫出版本與准用範圍",
+        "summary": "提供兩版和一個尚未得准的用途。",
+        "interviewQuestions": [
+          "我是否握有文件發布記錄？"
+        ]
+      },
+      {
+        "id": "store",
+        "track": "roleA",
+        "label": "能查失效版保留條件",
+        "summary": "分開留存、使用和取回者。",
+        "interviewQuestions": [
+          "誰能判已保存的版能作什麼用途？"
+        ]
+      },
+      {
+        "id": "change",
+        "track": "roleB",
+        "label": "能指出變更對象",
+        "summary": "先從製造許可或產品許可區別。",
+        "interviewQuestions": [
+          "會指定我評估路徑和核決嗎？"
+        ]
+      },
+      {
+        "id": "authority",
+        "track": "roleB",
+        "label": "會查書面授權",
+        "summary": "辨認公司授權、申請與機關核准。",
+        "interviewQuestions": [
+          "能看到正式回文及內部決定嗎？"
+        ]
+      }
+    ],
+    "conditionsHeading": "日常工作的代價",
+    "conditionsOptions": [
+      {
+        "id": "audit",
+        "track": "roleA",
+        "label": "接受稽核前密集查檔",
+        "summary": "看臨時調閱、改簽與重發工時。",
+        "interviewQuestions": [
+          "臨時加班查版本怎麼計？"
+        ]
+      },
+      {
+        "id": "urgency",
+        "track": "roleB",
+        "label": "能協調許可與產品時程",
+        "summary": "問外部截止、內審及人力。",
+        "interviewQuestions": [
+          "遇外部期限和內部缺證誰調節？"
+        ]
+      },
+      {
+        "id": "designate",
+        "track": "roleB",
+        "label": "知道兼任法定角色的負擔",
+        "summary": "另查被指定身份與訓練。",
+        "interviewQuestions": [
+          "報酬是否反映需額外簽責的角色？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請用最近退回的變更說明可看原件、提方案、追得批准的範圍。"
+    ],
+    "crossTrackNote": "想核版本和證明，先做一張文控卡；想安排變更和責任，先做主管要審的分責清單。",
+    "offlinePrintHint": "列三格：現行、待證，以及內部核可或對外決定。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "找你喜歡的文控或決策",
+        "description": "比較回查文件、法規和協調的興趣。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核工作方式與責任",
+        "description": "對照平時審核和申請時程。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "看相鄰醫材與文件職務",
+        "description": "從交件和權責認識另一組。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "保留要問的權責問題",
+        "description": "記下哪些文件能查、誰批和何時更新。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "企業文件與知識管理專員職業檔案",
+        "href": "/zh-TW/career/jobs/document-management-specialists"
+      },
+      {
+        "label": "法規事務經理職業檔案",
+        "href": "/zh-TW/career/jobs/regulatory-affairs-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "role",
+      "question": "文管也看法規，為什麼不算同樣職務？",
+      "answer": "文管為存取、版本與發布證據負責；法規主管要判變更適用、缺件與組織的行動選擇。權限各查實際工作。"
+    },
+    {
+      "id": "pay",
+      "question": "兩份職缺薪酬怎麼談？",
+      "answer": "問本薪範圍、固定津貼、主管或稽核責任、跨地及績效。定級與調薪問文件量能、相關年資、是否主責變更與可見主管機關回覆。拿一件最近的退件核是否能查、提意見和追核決，辨認只抄表或轉件。以同縣市、同職級與聘別比保底及有效工時。"
+    },
+    {
+      "id": "manager",
+      "question": "法規事務經理就是品質管理代表嗎？",
+      "answer": "品質管理代表由最高管理階層指派並書面定權責；各類技術人員依適用規範。職稱及整理、送件權限另依公司與對外授權。"
+    },
+    {
+      "id": "permit",
+      "question": "管理代表和產品包裝能用同一變更嗎？",
+      "answer": "食藥署公示製造許可與產品許可證的變更對象不同。核原許可、涉及事項及適用方式，交通知與對外核准分開。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 可以決定哪一版可發布嗎？",
+      "answer": "可整理已授權文件標題、版本及待補欄。正式發布、送件與機關許可依原件及權責人；未公開產品資料按內規處理。"
+    },
+    {
+      "id": "unknown",
+      "question": "組織已選人，何以還留 F6 待辦？",
+      "answer": "書面指定可證公司安排；送件授權與機關是否核准屬另外的證明。交接應寫各自已知。"
+    },
+    {
+      "id": "career",
+      "question": "想轉醫材法規管理先準備什麼？",
+      "answer": "用自設例寫製造許可與產品許可的對象、內部權責、要查的原證和批准狀態。不必帶真實產品資料。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "a",
+      "title": "A 軌職務與試做原證",
+      "links": [
+        {
+          "label": "醫療器材品質管理系統準則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030116",
+          "note": "第 12、13、19、20 條，文件與紀錄管制、權責及管理代表。"
+        },
+        {
+          "label": "食藥署醫療器材品質管理系統準則 PDF",
+          "href": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f637552920197166929#page=2",
+          "note": "實體第 2–4 頁，發布前核准、失效文件及書面分責。"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "title": "B 軌職務與試做原證",
+      "links": [
+        {
+          "label": "食藥署製造許可及核定文件登錄事項變更",
+          "href": "https://www.fda.gov.tw/TC/siteContent.aspx?sid=11632",
+          "note": "國產醫療器材製造許可變更（四）管理代表，見申請表、原製造許可影本與原廠管理代表委任證明影本。"
+        },
+        {
+          "label": "食藥署醫療器材許可證變更",
+          "href": "https://www.fda.gov.tw/TC/siteContent.aspx?sid=11643",
+          "note": "標籤、說明書或包裝變更和其他變更分類。"
+        },
+        {
+          "label": "醫療器材管理法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030106",
+          "note": "第 15、22、25、26 條等，技術人員、製造許可及產品許可證分開。"
+        },
+        {
+          "label": "醫療器材技術人員管理辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030113",
+          "note": "第 2 至 8 條按製造、輸入、維修類別。第 3、4 條是製造場景的學歷、畢業證書及年資。"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "職類與行業薪資",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查合訂本",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "表 3 PDF 33；表 5 PDF 44 製造業總計。"
+        }
+      ]
+    }
+  ]
+}

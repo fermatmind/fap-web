@@ -1,0 +1,631 @@
+{
+  "pairId": "conservation-scientists-vs-water-resource-specialists",
+  "locale": "en",
+  "title": "Conservation Scientist vs. Water Resource Specialist: Plan the Land Treatment or Test the Watershed?",
+  "shortTitle": "Conservation Scientist vs. Water Resource Specialist",
+  "description": "Follow a conservation plan from field boundaries to watershed evidence. Compare U.S. career paths, approval roles and a five-minute paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "After a thunderstorm, a farmer points to two bare slopes and asks where a conservation project should start. The town downstream asks a different question: can the same work change the flow at its bridge? The conservation scientist works with the land manager on the treatment area, maintenance and monitoring. The water resource specialist works across the drainage system, testing how an assumed change might affect water supply, runoff or water quality. Choose the first if you want to make land-management actions fit a particular place. Choose the second if you want to reconcile evidence and trade-offs across locations and users.",
+    "roleA": {
+      "badgeTitle": "Conservation Scientist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Search for soil conservationist or conservation planner and read the land-management duties.",
+      "keywords": "Conservation plan, practice selection, monitoring and maintenance."
+    },
+    "roleB": {
+      "badgeTitle": "Water Resource Specialist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Search for water resources planner or watershed specialist and read the analysis and decision duties.",
+      "keywords": "Water availability, watershed assessment, scenarios and monitoring evidence."
+    },
+    "interviewBoundaryTitle": "Ask where your work goes",
+    "interviewBoundaryQuestions": [
+      "What is the smallest treatment area you would let a new planner own, and who checks the practice against the local guide?",
+      "Which gages and scenarios would a new specialist be expected to defend, and who makes the decision after reading the memo?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests suggested by the role profile. Demonstrated skills, working conditions and credentials need separate evidence."
+  },
+  "topology": {
+    "title": "How a parcel decision reaches a basin review",
+    "summary": "A district can map a promising land treatment while a utility is still working out which storms or demand assumptions to test. The handoff works when the same area, time period and maintenance assumptions survive both documents. Outside agriculture, the same distinction appears in habitat restoration or supply planning. In a dry-year planning memo, withdrawals and demand take the place of a storm comparison. In either setting a treatment polygon alone comes with no accepted runoff or water availability outcome. Match its scope with the observation and analysis period.",
+    "ariaLabel": "Three work steps each for Conservation Scientist and Water Resource Specialist with their shared handoff",
+    "leftZoneTitle": "Conservation Scientist",
+    "leftSteps": [
+      {
+        "title": "Read the land",
+        "detail": "Match cover, soils and use to a management unit. Separate maps from observations."
+      },
+      {
+        "title": "Draft the practice scope",
+        "detail": "Map practice areas and exclusions. Check the local Field Office Technical Guide."
+      },
+      {
+        "title": "Hand off a monitored plan",
+        "detail": "Send the dated map, maintenance owner and observation schedule."
+      }
+    ],
+    "centerZoneTitle": "Treatment and assumptions",
+    "upperBridge": {
+      "title": "Planning handoff",
+      "line1": "Map with revision and practice area",
+      "line2": "Implementation status and maintenance assumptions"
+    },
+    "lowerBridge": {
+      "title": "Water analysis handoff",
+      "line1": "Scenario and observation limitations",
+      "line2": "Return the data request and allowable claim"
+    },
+    "rightZoneTitle": "Water Resource Specialist",
+    "rightSteps": [
+      {
+        "title": "Set the basin question",
+        "detail": "Name the outlet and event. Check the gage record for missing dates."
+      },
+      {
+        "title": "Test a comparable scenario",
+        "detail": "Compare simulated flow with observations for peak, timing and volume."
+      },
+      {
+        "title": "Explain what can proceed",
+        "detail": "State what the comparison supports and which evidence would change the decision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Work you would actually be hired to do",
+    "summary": "Compare the scale of the evidence you would be expected to defend. A credible parcel plan can still be weak evidence about downstream flow. A basin report can be sound while leaving maintenance terms for the land partner to settle.",
+    "roleAColumn": "Conservation Scientist",
+    "roleBColumn": "Water Resource Specialist",
+    "expandButtonLabel": "Show 2 more: Approval and execution and Learning curve and progression",
+    "collapseButtonLabel": "Show fewer dimensions",
+    "rows": [
+      {
+        "id": "comparison-1",
+        "dimension": "Core deliverable",
+        "roleA": "A land-use and practice plan that names where changes are proposed, why they fit that location and how their condition will be checked. A useful packet lets an owner distinguish a project recommendation from the commitment to maintain it.",
+        "roleB": "A scenario, assessment or options memo that reconciles observations and assumptions across the system. The recipient should be able to trace the result to its source record and tell a measured outcome from a modeled response.",
+        "defaultVisible": true
+      },
+      {
+        "id": "comparison-2",
+        "dimension": "Employers and project cycles",
+        "roleA": "Public conservation agencies, conservation districts and land-focused consulting teams can turn assessments into seasonal plans or restoration programs. Work also includes reviewing old practice commitments when land use or ownership changes.",
+        "roleB": "Look at utilities, environmental and water-resource consultancies and public agencies. Demand forecasts, watershed studies and water-use review operate on different calendars. A plan update can use annual supply data while an event study is tied to a handful of storms.",
+        "defaultVisible": true
+      },
+      {
+        "id": "comparison-3",
+        "dimension": "Tools and working materials",
+        "roleA": "Web Soil Survey contributes soil interpretations. QGIS can summarize mapped layers within a treatment polygon. A field sheet, separate from those tools, records what was observed and when. Check scale and map assumptions before quoting an acreage.",
+        "roleB": "HEC-HMS can represent a runoff analysis and compare a computed hydrograph with observed flow. A gage record, weather series and the basin model are separate inputs. Spreadsheet or GIS joins make review easier when dates and units travel with them.",
+        "defaultVisible": true
+      },
+      {
+        "id": "comparison-4",
+        "dimension": "Working conditions and trade-offs",
+        "roleA": "Landowner discussions, site travel and weather can interrupt a desk plan. Returning after a season to verify maintenance can feel slow if you want quick closure. Ask how much scheduled field time and travel this position budgets and how access is arranged.",
+        "roleB": "Expect to explain limitations to engineers, planners or stakeholders when their decisions run ahead of the evidence. Some roles include field coordination. Ask who owns monitoring logistics and whether you would inherit incomplete records before a public deadline.",
+        "defaultVisible": true
+      },
+      {
+        "id": "comparison-5",
+        "dimension": "Preparation and switch point",
+        "roleA": "BLS lists a bachelor’s degree as typical. Soil, plant and land-use knowledge helps you decide when a plausible practice is a poor match. A portfolio should show one place, its management constraint and the evidence you would collect next.",
+        "roleB": "Hydrology, statistics or water planning courses help, but the target job description determines required preparation. Bring a transparent comparison across periods or locations. If the position includes professional engineering, verify the employer’s education and licensure pathway separately.",
+        "defaultVisible": true
+      },
+      {
+        "id": "comparison-6",
+        "dimension": "Approval and execution",
+        "roleA": "A conservation scientist develops the recommendation and checks the practice criteria used by the team. The land manager or program authority authorizes the agreed work, and the named party does it. A plan alone grants neither access nor funding.",
+        "roleB": "The specialist may prepare analyses and contribute to permit materials. Permit approval belongs to the relevant authority. In a utility or consulting team, identify the engineer or program owner responsible for releasing each type of document.",
+        "defaultVisible": false
+      },
+      {
+        "id": "comparison-7",
+        "dimension": "Learning curve and progression",
+        "roleA": "Start by distinguishing an observation from a planning assumption. Progress toward comparing practices against soil, cover and maintenance constraints. A role that only digitizes boundaries may provide little chance to learn why the practice was chosen.",
+        "roleB": "Start by testing whether comparable observations exist. Progress toward defending scenario choices, then toward cross-program decisions and technical review. A role that only assembles charts may leave gage qualification and model judgment with another team.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When the county asks for a runoff claim",
+    "summary": "In this simulated county watershed program, a grant team wants to say new ground cover will reduce peak flow at a road crossing. The first draft lists two candidate farms. The teams have different release decisions, even though they share a map.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "The P2 map shows 20 proposed acres. Only eight currently have signed maintenance commitments. The downstream record contains a dry-day point at G and no reading for the storm in question.",
+    "triggerCaveat": "The simulated team reviews evidence on paper. Local jurisdiction, the program’s funding terms and any site-specific engineering or permit approvals would apply to a real project.",
+    "rows": [
+      {
+        "stage": "Define the land scope",
+        "roleLabel": "Conservation Scientist",
+        "tone": "roleA",
+        "verifiedFacts": "The north area has 12 proposed acres, eight with signed maintenance commitments. The south has eight proposed acres without documented commitments.",
+        "openGaps": "The remaining four north acres and all eight south acres lack documented maintenance commitments.",
+        "actionAndApproval": "The planner proposes discussing only the eight signed acres. The county project lead approves the discussion scope and the designated coordinator records it. Any field work requires separate approval."
+      },
+      {
+        "stage": "Qualify the downstream claim",
+        "roleLabel": "Water Resource Specialist",
+        "tone": "roleB",
+        "verifiedFacts": "The packet locates outlet G and includes one dated dry-day reading. It has no reading from the storm in question.",
+        "openGaps": "Peak, timing and volume cannot be checked for that event from this packet.",
+        "actionAndApproval": "The specialist requests the event record and records any planning-only sensitivity test. The county technical lead approves public use of a claim only after separate evidence review."
+      },
+      {
+        "stage": "Close the revision",
+        "roleLabel": "Conservation Scientist",
+        "tone": "roleA",
+        "verifiedFacts": "The two teams can identify which land map and water analysis belong together.",
+        "openGaps": "The program needs a dated status for the missing commitment and a correct public-facing claim.",
+        "actionAndApproval": "The coordinator records the approved discussion scope. A public storm-effect claim remains on hold pending separate technical review. Field implementation is a separate decision."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What clears the hold",
+    "recoveryAcceptanceCriteria": "Limit the P2 discussion to the eight acres with signed maintenance commitments. Add acreage only after its commitments are documented and the county project lead approves the revised discussion scope. Review a watershed effect separately after matching the event, gage coverage and model conditions to the actual claim. If no storm observations can be recovered, the technical reviewer can document an explicitly bounded scenario instead of certifying an observed effect.",
+    "defenseLayerNote": "The answer to “where can the project act?” can be ready weeks before the answer to “what happened at the bridge?” Keep the two acceptance decisions visible in the record."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry routes and who can approve",
+    "summary": "Read the employee wage tables separately from the cost of getting into either role. Use the U.S. and state sources below to verify the work you would actually be hired to do.",
+    "salaryHeading": "May 2025 wages and how to compare offers",
+    "salaryBody": "The national distribution offers a direct view of Conservation Scientists and only a broad management benchmark on the water side. In May 2025, Conservation Scientists had annual wages of $47,550 / $57,700 / $73,010 / $91,560 / $110,410 at the 10th, 25th, 50th, 75th and 90th percentiles. For Natural Sciences Managers, the parent group shown on the Water Resource Specialists wage page, those were $79,710 / $119,430 / $167,220 / $221,540 / $316,850. The conservation 75th exceeds the management 10th even across these different populations. You cannot subtract either median to estimate a specialist premium. California and New York Conservation Scientists medians were $79,810 and $76,990. The corresponding parent management medians were $210,230 and $134,680. Same period and dollars per year, different occupational scope. OEWS covers straight-time gross pay of covered employees, excluding overtime premiums and benefits. It omits the self-employed.\n\nA public agency offer may use a grade and step with defined progression. A consultant offer can include fixed salary plus variable pay tied to individual, project or firm results. A conservation planner can gain scope by taking responsibility for a complete plan and maintenance handoff. A water specialist can gain it by becoming accountable for scenario review or a program’s monitoring design. Those responsibilities help you read a level description. The employer’s pay schedule or written terms establish their price. An independent consultant bills services and also pays for insurance, overhead and time between projects.\n\nBuild a five-year cash calendar from the start date you can actually sustain. For the degree route, use tuition and supplies net of grants, loan balances and paid field or lab work during school. If you already hold a science degree, compare a focused hydrology or GIS course alongside paid work with a full additional degree. For two offers in one metro, put fixed pay, credible variable pay, field mileage, paid travel, benefits and loan payments on separate lines. Spread only genuinely recurring pay across all five years, and compare yearly cash and remaining debt before assuming a late promotion pays for an expensive program.",
+    "certs": [
+      {
+        "name": "Conservation practice criteria",
+        "officialScope": "NRCS national Conservation Practice Standards are a baseline. The state Field Office Technical Guide provides local adaptations.",
+        "workplaceBoundary": "The planner documents the standard used and the conditions checked. The funding or land-management authority reviews implementation within its program. A standards reference is neither a personal license nor delegated authority.",
+        "verificationTips": "Trace the practice title to the state guide and ask who reviews a plan, accepts completed work and owns maintenance.",
+        "officialLinks": [
+          {
+            "label": "NRCS Conservation Practice Standards",
+            "href": "https://www.nrcs.usda.gov/resources/guides-and-instructions/conservation-practice-standards",
+            "note": "Overview, national baseline and state Field Office Technical Guide. Planning and maintenance evidence, no project approval."
+          },
+          {
+            "label": "NRCS Web Soil Survey",
+            "href": "https://www.nrcs.usda.gov/resources/data-and-reports/web-soil-survey",
+            "note": "introductory and downloadable data sections. Planning inputs, not measured current conditions."
+          }
+        ]
+      },
+      {
+        "name": "Water project permits",
+        "officialScope": "Water authorization depends on the jurisdiction and activity. California State Water Board reviews applications to appropriate water by permit. New York DEC generally uses a 100,000 gallons/day withdrawal-system capacity threshold with exceptions.",
+        "workplaceBoundary": "The agencies authorize covered projects under their own frameworks. A specialist compiling evidence or preparing a draft does not issue the permit. A California Water Boards engineering sample explicitly prepares drafts for Regional Board adoption.",
+        "verificationTips": "Identify the source and proposed use and locate the agency’s current instructions. Separate capacity from average usage.",
+        "officialLinks": [
+          {
+            "label": "California State Water Board water rights applications",
+            "href": "https://www.waterboards.ca.gov/waterrights/water_issues/programs/applications/index.html",
+            "note": "How the agency reviews applications to appropriate water by permit."
+          },
+          {
+            "label": "New York DEC Water Withdrawal Permits",
+            "href": "https://dec.ny.gov/environmental-protection/water/water-quantity/water-withdrawal-permits-reporting/permits",
+            "note": "Who Needs a Permit and exemptions, 100,000 gallons/day capacity threshold subject to exceptions. Distinct from California's framework."
+          },
+          {
+            "label": "California Water Boards water resource control engineer duty statement",
+            "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=30581371&name=DSPROPOSED25-180-051WRCE3846-032.pdf#page=2",
+            "note": "Position Description, draft permits for Regional Board adoption. Adjacent engineering class, existence sample only."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Two questions before accepting an offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Entry assignment",
+        "question": "What land plan or water memo could a new hire prepare by month three?"
+      },
+      {
+        "label": "Review and progression",
+        "question": "What would earn greater responsibility, and who would review my first release?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks",
+    "title": "Four weeks of land and water evidence",
+    "summary": "Build one track on paper using the public NRCS and USACE references below. Each week produces a separate, reviewable artifact with versions and explicit assumptions.",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "Conservation Scientist",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use Web Soil Survey documentation to make a source card for a public example area. Include dataset, map scale caveat and one item you would corroborate before making a land decision."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read an NRCS practice description and an example state guide. Draft a one-page selection memo with one candidate practice, one rejected alternative and the local criterion that distinguishes them."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "With a blank sheet, make a paper map with two treatment boundaries and a legend. Attach a table for responsibility, date and maintenance status. Have a peer match every row to a mapped identifier."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a monitoring checklist. Give a baseline, one observation window and the reviewer for each entry. Leave a marked open item where the sample evidence stops."
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "Water Resource Specialist",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the calibration procedure and diagram a time series with rainfall and flow on different axes. Label a peak, a timing gap and distinct units, purely on paper."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a coverage table by source, gage, period and unit. Use the public calibration example for structure. Mark a missing observation and the downstream comparison it prevents."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the USACE runoff comparison to outline two paper scenarios. Keep weather and time assumptions constant and list only the factors you deliberately change."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a one-page review memo with an evidence gate, a validation event separate from calibration, and a sentence a program manager could quote without implying an observed result."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Make each requirement observable",
+    "summary": "Score nothing here. Select a skill you want to show and separately mark a work condition you would need to accept. One strong skill cannot compensate for a travel pattern that makes an offer unworkable.",
+    "skillsHeading": "Skills to demonstrate",
+    "skillsOptions": [
+      {
+        "id": "map",
+        "label": "Trace one polygon",
+        "summary": "Show a date, map source and excluded acres on a printed parcel sheet.",
+        "interviewQuestions": [
+          "Which map and site records do new planners reconcile?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "flow",
+        "label": "Qualify a flow series",
+        "summary": "Mark units, event window and two missing or suspect timestamps without smoothing them away.",
+        "interviewQuestions": [
+          "Who decides whether an observed record can support calibration?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "scope",
+        "label": "Describe a decision boundary",
+        "summary": "Write a recommendation, its evidence limitation and the owner of the next decision in separate sentences.",
+        "interviewQuestions": [
+          "Can I see a redacted plan or scenario memo that shows that boundary?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can accept",
+    "conditionsOptions": [
+      {
+        "id": "access",
+        "label": "Field access and weather",
+        "summary": "Determine whether day trips are scheduled around site access or short event windows.",
+        "interviewQuestions": [
+          "Which visits would I attend in a typical project month?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "review",
+        "label": "Public and technical review",
+        "summary": "Decide whether defending a limited conclusion in a public or technical meeting sounds sustainable.",
+        "interviewQuestions": [
+          "Who presents the figures and answers questions when data are incomplete?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "tempo",
+        "label": "Long feedback cycle",
+        "summary": "Decide whether you can wait a season or a reporting cycle to see whether your work held up.",
+        "interviewQuestions": [
+          "How does the team bring next season’s observations into this year’s plan?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What land plan or water memo could a new hire prepare by month three?",
+      "What would earn greater responsibility, and who would review my first release?"
+    ],
+    "crossTrackNote": "The two roles share GIS and data literacy. Choose by which decision you want to own and which review process you can live with.",
+    "offlinePrintHint": "On paper, keep three lines: an artifact you can already show, a condition you need to check, and a precise interview question."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes: two slopes and a missing storm",
+    "summary": "Choose either track. Use the paper brief below and a pencil. The references show why a practice area and an observed flow record have different jobs. All numerical inputs and roles in the brief are simulated.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Paper brief: ",
+    "publicLinks": [
+      {
+        "label": "NRCS Conservation Practice Standards",
+        "href": "https://www.nrcs.usda.gov/resources/guides-and-instructions/conservation-practice-standards",
+        "note": "Overview, national baseline and state Field Office Technical Guide. Planning and maintenance evidence, no project approval."
+      },
+      {
+        "label": "USACE HEC-HMS calibration procedure",
+        "href": "https://www.hec.usace.army.mil/confluence/hmsdocs/hmstrm/calibration/summary-of-the-calibration-procedure",
+        "note": "compare modeled and observed hydrographs, separate validation data. Public tutorial context used for paper evidence."
+      }
+    ],
+    "taskA": {
+      "title": "Track A • Mark the reviewable acres",
+      "instruction": "Write a scope note for P2. Give a fraction of reviewable acreage over all candidate acreage, name the withheld acreage by location, and write what would let the coordinator change the status. Say whether the same note can support the storm claim."
+    },
+    "taskB": {
+      "title": "Track B • Write the gage limitation",
+      "instruction": "State the committed acreage over all candidate acreage. Give one allowed planning use for the packet and write a condition for reviewing the storm claim. Identify the role that approves the scope and the role that logs it."
+    },
+    "rubricTitle": "Check your selected track",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose either track. Meet both common checks and both checks for your track.",
+    "rubricItems": [
+      "Common: Version P2, 8 committed acres out of 20 mapped candidate acres, with no storm claim cleared.",
+      "Common: Keep the county project lead’s scope approval separate from the coordinator’s logging after approval.",
+      "Track A: Withhold 4 North acres and all 8 South acres until the maintenance commitments are documented.",
+      "Track A: Name a decision the P2 scope actually supports and identify the missing storm evidence.",
+      "Track B: Treat the dry-day G reading as usable only for a bounded desk or data inventory purpose.",
+      "Track B: Name matched storm observations and assumptions and the technical lead as the storm claim gate."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Packet P2 supports discussion and tracking of 8 committed North acres out of 20 mapped candidate acres. I withhold 4 North acres and all 8 South acres until maintenance commitments are documented. The county project lead approves the discussion scope and the coordinator logs it after approval. Gage G has only a dry-day reading, so the packet cannot establish a storm peak or claim a change at the crossing. Keep that claim held for the technical lead’s separate review.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "For P2, 8 of 20 candidate acres have a maintenance commitment. The county project lead approves this scope for discussion and the coordinator logs it afterward. I would use the single dry-day reading from G to inventory what the gage file contains and mark the named storm missing. No storm claim clears on this record. The technical lead can reconsider after matched storm observations and assumptions are available for the outlet and the event in P2.",
+    "factSummary": "County desk packet P2. North has 12 mapped candidate acres, of which 8 have a signed maintenance commitment. South has 8 mapped candidate acres with no signed maintenance commitment. The scope decision is limited to committed acreage. No soil-data check or engineering approval is needed for this paper decision.\n\nOutlet gage G has one dry-day reading in the paper packet and no readings for the storm named in P2. Nobody has measured storm peak flow. The county project lead approves the scope for discussion. After approval the designated coordinator logs the approved scope. The technical lead alone clears a runoff claim after reviewing matched storm observations and assumptions."
+  },
+  "tools": {
+    "title": "Pick the next step that fits your decision",
+    "summary": "Choose one tool for the question you still have. Read the job profiles for a closer look at each role’s tasks and entry routes.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Use the interest profile when several kinds of work appeal to you and you need a starting vocabulary.",
+        "purposeHint": "Pick an activity to investigate from your interest pattern.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Use this when the role sounds appealing but the working conditions may decide whether you can sustain it.",
+        "purposeHint": "Identify a work condition worth testing in a real job description.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Choose another pair if you found a related title that owns a different part of the handoff.",
+        "purposeHint": "Put two job profiles side by side.",
+        "ctaLabel": "Choose a pair",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Interview worksheet",
+        "tone": "accent",
+        "title": "Career interest worksheet",
+        "description": "Capture your target role, the evidence that changed your mind, and one concrete follow-up for a recruiter or mentor.",
+        "purposeHint": "Record a question you can use.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each career profile",
+    "profileLinks": [
+      {
+        "label": "Conservation Scientist",
+        "href": "/en/career/jobs/conservation-scientists"
+      },
+      {
+        "label": "Water Resource Specialist",
+        "href": "/en/career/jobs/water-resource-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How do I compare a district job with a water consulting job?",
+      "answer": "Separate the district’s grade and step from consulting base pay and any stated variable compensation. Check whether maintaining complete land plans or signing off on method review counts toward progression at that employer. Screen out a role that only redraws parcel layers or transcribes gage tables if you want to learn the reasoning behind them. Use roles in the same metro and at a comparable level, convert any hourly terms with guaranteed paid hours, and price commute, field mileage, paid leave and professional development alongside cash."
+    },
+    {
+      "id": "ai",
+      "question": "What can automation and AI actually do in 2026?",
+      "answer": "QGIS can calculate zonal statistics and HEC-HMS can help compare observed and simulated flow and search parameter fits. Those documented features perform calculations. A generated draft can be used to propose wording only if every area, unit and event is checked against the underlying record. A planner verifies actual land constraints. A modeler checks whether assumptions are physically plausible and whether validation data support the intended decision. Neither a summary nor a parameter fit resolves absent observations or approves a release."
+    },
+    {
+      "id": "entry",
+      "question": "Do I need a hydrology degree to switch from conservation?",
+      "answer": "Match your learning to the job’s output. A watershed planning analyst may value a reproducible data comparison. A position responsible for engineered design can have different education and licensure requirements. Keep the soil, land use and stakeholder knowledge you already have and add rainfall/runoff reasoning, gage qualification and sensitivity analysis. Your first comparison can be a public example with a declared uncertainty. An honest limitation is better evidence than a polished figure without a time window."
+    },
+    {
+      "id": "approval",
+      "question": "Who decides whether the watershed work can go ahead?",
+      "answer": "The decision depends on what is being released. A land program can clear a treatment scope under its own terms. A utility can review a study or authorize its own planning. A statutory permit comes from the competent public authority. An accurate memo helps each decision, but the memo’s author inherits none of those powers by sending it. Determine which reviews your target job prepares and which decisions you will actually own."
+    },
+    {
+      "id": "fit",
+      "question": "Which role is a better fit if I want time outdoors?",
+      "answer": "A conservation field role is promising if you want land and maintenance evidence to shape your week. Some water positions also have field responsibilities, while others center on records, planning or engineering review. Compare a site-visit calendar, travel days and access conditions with regular analysis and meeting windows. A field component on a job description tells you it exists. The team’s staffing pattern tells you how often it lands on your desk."
+    },
+    {
+      "id": "portfolio",
+      "question": "What is the smallest useful portfolio piece?",
+      "answer": "Show one handoff across a boundary. For conservation, pair a mapped practice scope with a maintenance or access gap that changes the recommendation. For water, show what two comparable scenarios have in common, which input changes and which observation could test the result. State explicitly whether the reader can use it to choose a study question, plan a field check or draw an outcome conclusion. Each is a different level of evidence."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "U.S. occupation tasks and entry routes",
+      "links": [
+        {
+          "label": "Conservation Scientist O*NET task profile",
+          "href": "https://www.onetonline.org/link/summary/19-1031.00"
+        },
+        {
+          "label": "Water Resource Specialist O*NET task profile",
+          "href": "https://www.onetonline.org/link/summary/11-9121.02"
+        },
+        {
+          "label": "BLS conservation scientists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/conservation-scientists.htm",
+          "note": "conservation scientist vs forester sub-identities, degree and work environment."
+        },
+        {
+          "label": "BLS occupational projections and characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Detailed SOCs and typical education and training for entry."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 U.S. and state employee wages",
+      "links": [
+        {
+          "label": "Conservation Scientist national annual percentiles",
+          "href": "https://www.onetonline.org/link/localwages/19-1031.00",
+          "note": "United States annual wages table, p10 through p90, BLS May 2025."
+        },
+        {
+          "label": "Natural Sciences Managers parent series used for Water Resource Specialist national annual percentiles",
+          "href": "https://www.onetonline.org/link/localwages/11-9121.02",
+          "note": "United States annual wages table, p10 through p90, BLS May 2025."
+        },
+        {
+          "label": "Conservation Scientist California wages",
+          "href": "https://www.onetonline.org/link/localwages/19-1031.00?st=CA",
+          "note": "Annual wages table, state row, May 2025 OEWS."
+        },
+        {
+          "label": "Conservation Scientist New York wages",
+          "href": "https://www.onetonline.org/link/localwages/19-1031.00?st=NY",
+          "note": "Annual wages table, state row, May 2025 OEWS."
+        },
+        {
+          "label": "Natural Sciences Managers parent series used for Water Resource Specialist California wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9121.02?st=CA",
+          "note": "Annual wages table, state row, May 2025 OEWS."
+        },
+        {
+          "label": "Natural Sciences Managers parent series used for Water Resource Specialist New York wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9121.02?st=NY",
+          "note": "Annual wages table, state row, May 2025 OEWS."
+        },
+        {
+          "label": "BLS May 2025 technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "OEWS wage definition, survey coverage and reporting method."
+        },
+        {
+          "label": "BLS statewide May 2025 tables",
+          "href": "https://www.bls.gov/oes/2025/may/oessrcst.htm",
+          "note": "geographic tables and downloads."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "How to compare net price, grants and loans."
+        }
+      ]
+    },
+    {
+      "id": "practice-authority",
+      "title": "U.S. guidance and named state examples",
+      "links": [
+        {
+          "label": "NRCS Conservation Practice Standards",
+          "href": "https://www.nrcs.usda.gov/resources/guides-and-instructions/conservation-practice-standards",
+          "note": "Overview, national baseline and state Field Office Technical Guide. Planning and maintenance evidence, no project approval."
+        },
+        {
+          "label": "NRCS Web Soil Survey",
+          "href": "https://www.nrcs.usda.gov/resources/data-and-reports/web-soil-survey",
+          "note": "introductory and downloadable data sections. Planning inputs, not measured current conditions."
+        },
+        {
+          "label": "California State Water Board water rights applications",
+          "href": "https://www.waterboards.ca.gov/waterrights/water_issues/programs/applications/index.html",
+          "note": "How the agency reviews applications to appropriate water by permit."
+        },
+        {
+          "label": "New York DEC Water Withdrawal Permits",
+          "href": "https://dec.ny.gov/environmental-protection/water/water-quantity/water-withdrawal-permits-reporting/permits",
+          "note": "Who Needs a Permit and exemptions, 100,000 gallons/day capacity threshold subject to exceptions. Distinct from California's framework."
+        },
+        {
+          "label": "California Water Boards water resource control engineer duty statement",
+          "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=30581371&name=DSPROPOSED25-180-051WRCE3846-032.pdf#page=2",
+          "note": "Position Description, draft permits for Regional Board adoption. Adjacent engineering class, existence sample only."
+        }
+      ]
+    },
+    {
+      "id": "practice-material",
+      "title": "Practice materials and documented tools",
+      "links": [
+        {
+          "label": "USACE HEC-HMS calibration procedure",
+          "href": "https://www.hec.usace.army.mil/confluence/hmsdocs/hmstrm/calibration/summary-of-the-calibration-procedure",
+          "note": "compare modeled and observed hydrographs, separate validation data. Public tutorial context used for paper evidence."
+        },
+        {
+          "label": "USACE HEC-HMS user's manual",
+          "href": "https://www.hec.usace.army.mil/confluence/hmsdocs/hmsum/latest",
+          "note": "version 4.15 dated October 21 2026."
+        },
+        {
+          "label": "QGIS 3.44 Zonal statistics",
+          "href": "https://doc.qgis.org/3.44/en/docs/user_manual/processing_algs/qgis/rasteranalysis.html#zonal-statistics",
+          "note": "Summarize raster values within an overlapping polygon and check the boundary and input layer."
+        },
+        {
+          "label": "QGIS 3.44 measuring geometries",
+          "href": "https://doc.qgis.org/3.44/en/docs/user_manual/map_views/map_view.html#measuring",
+          "note": "coordinate and area settings shape output."
+        }
+      ]
+    }
+  ]
+}

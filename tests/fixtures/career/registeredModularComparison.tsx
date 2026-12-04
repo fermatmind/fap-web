@@ -37,7 +37,7 @@ export function describeRegisteredComparisons(
 
       const markup = renderToStaticMarkup(
         <ModularCareerComparison spec={pruned} locale={spec.locale} pair={pair!}
-          hasAllModularLocales={hasAllModularLocales} pluginFlags={requested} />
+          alternateLocales={hasAllModularLocales ? ["zh", "en", "zh-TW"] : []} pluginFlags={requested} />
       );
       const container = document.createElement("template");
       container.innerHTML = markup;

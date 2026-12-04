@@ -1,0 +1,547 @@
+{
+  "pairId": "derrick-operators-oil-and-gas-vs-riggers",
+  "locale": "en",
+  "title": "Derrick Operator vs. Rigger: Well Crew or Heavy-Load Work?",
+  "shortTitle": "Derrick Operator vs. Rigger",
+  "description": "Compare oil and gas derrick work with rigging across industries, including pay, training, working conditions, and a paper-only exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "Picture a drilling crew tracking mud circulation and pipe work at a well. Now picture a different crew preparing to move a heavy machine through a restricted space. An oil and gas derrick operator contributes to the well crew's drilling-fluid, pipe-handling, and equipment work; a rigger works with rigging and moving or supporting loads in settings that can include construction and manufacturing. Both depend on other workers, but the immediate work, employers, and training questions are different.",
+    "roleA": {
+      "badgeTitle": "Derrick operator, oil and gas",
+      "riasecLabel": "Holland RCI",
+      "aliases": "The oil and gas crew term derrickhand describes a related drilling-crew role; job titles and assignments vary.",
+      "keywords": "Drilling fluid · mud pumps · drill pipe · derrick"
+    },
+    "roleB": {
+      "badgeTitle": "Rigger",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Rigger titles can appear in construction, manufacturing, and other work involving heavy materials or machinery.",
+      "keywords": "Rigging · hoists · slings · load movement"
+    },
+    "interviewBoundaryTitle": "Two questions that separate the jobs",
+    "interviewBoundaryQuestions": [
+      "For a derrick opening: which drilling or well-service crew, location, schedule, and supervised duties does the offer cover?",
+      "For a rigger opening: which industry, loads, equipment, and qualification process apply to the actual assignment?"
+    ],
+    "riasecBoundaryNote": "The Holland labels describe interests associated with these occupations in FermatMind's career data. They do not establish physical readiness, competence, qualification, or suitability for hazardous work."
+  },
+  "topology": {
+    "title": "Two kinds of work, two kinds of handoff",
+    "summary": "These paths describe occupational responsibilities, not instructions for drilling or moving a load. The actual people and sequence depend on the employer and job.",
+    "ariaLabel": "Three stages for a derrick operator and three for a rigger, connected by shared information and review.",
+    "leftZoneTitle": "Derrick operator",
+    "leftSteps": [
+      {
+        "title": "Receive the well assignment",
+        "detail": "The worker joins a drilling or well-service crew and needs to understand the assigned equipment, crew responsibilities, and information received from the preceding shift."
+      },
+      {
+        "title": "Contribute to well-crew work",
+        "detail": "Drilling fluid helps carry cuttings to the surface and supports well control; OSHA describes monitoring properties including viscosity and density. The derrick occupation includes mud reports and equipment work. The actual crew and employer define each assignment."
+      },
+      {
+        "title": "Communicate the record",
+        "detail": "A useful handoff distinguishes the mud report or equipment observation from a missing disposition. A report provides information; it does not independently authorize an operation."
+      }
+    ],
+    "centerZoneTitle": "Shared information",
+    "upperBridge": {
+      "title": "Identify the work",
+      "line1": "A well record and a load record answer different questions, even if both appear on the same project.",
+      "line2": "A name or location on a form does not establish the current condition of equipment."
+    },
+    "lowerBridge": {
+      "title": "Keep authority clear",
+      "line1": "Workers communicate observations and unresolved questions to the people responsible.",
+      "line2": "A document reviewer, equipment operator, and person responsible for a field decision can be different people."
+    },
+    "rightZoneTitle": "Rigger",
+    "rightSteps": [
+      {
+        "title": "Receive the load assignment",
+        "detail": "The worker needs the assigned load, work setting, equipment, and the crew's communication arrangements. A construction job and a factory move need not have identical requirements."
+      },
+      {
+        "title": "Contribute to load work",
+        "detail": "A rigger’s work involves identifying the load, rigging gear and the communication needed with the equipment operator and other crew. OSHA describes sling identification including size, manufacturer and rated loads for specified configurations. These descriptions are not selection or operating instructions."
+      },
+      {
+        "title": "Communicate the status",
+        "detail": "A record can identify a load and an unresolved question for the receiving team. It cannot establish that the load, gear, or work area is ready."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before comparing the title",
+    "summary": "The first four rows cover outputs, tools, working conditions, and handoffs. Expand the remaining four for entry, authority, employers, and progression.",
+    "roleAColumn": "Derrick operator",
+    "roleBColumn": "Rigger",
+    "expandButtonLabel": "Show 4 more dimensions",
+    "collapseButtonLabel": "Hide entry, authority, employers, and progression",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Immediate contribution",
+        "roleA": "Contributes to the drilling-fluid system and mud reports. Fluid can carry cuttings to the surface and help manage well conditions; OSHA describes monitoring viscosity and density. A report informs the crew and does not independently authorize work.",
+        "roleB": "Contributes to assigned load movement or support with a crew. Rigging information links the load, equipment and communications; a sling identification record can identify manufacturer, size and rated-load conditions. Those records do not independently approve a lift.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline equipment and materials",
+        "roleA": "Drill pipe, drilling fluid, mud pumps, mud tanks, and the derrick are central occupational objects. Fluid information belongs to the specific well operation; a generic equipment name does not tell you how a particular crew divides duties.",
+        "roleB": "Rigging gear can include slings, cables, pulleys, hoists, and winches. A load may be machinery, industrial material, or another object. Equipment and responsibilities depend on the actual job, and recognizing a term does not qualify someone to use it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Environment and the real cost",
+        "roleA": "Oil and gas work can involve remote locations, outdoor exposure, physically demanding tasks, heights, moving equipment, and schedules that affect time at home. If travel or time away is a deal-breaker, find out the rotation and paid travel terms before treating the hourly rate as the whole offer.",
+        "roleB": "Work can involve heavy loads, physical effort, changing sites, noise, and coordination around other workers. An industrial assignment and a construction assignment may have very different travel and scheduling demands. A person who dislikes working near suspended loads should take that concern seriously.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "Information another person needs",
+        "roleA": "A clear note identifies the well or equipment concerned and separates a recorded observation from an unresolved question. It should not turn an incomplete mud report or equipment note into a claim that the system is ready.",
+        "roleB": "A clear note identifies the assigned load and the source of its information, including what remains unconfirmed. A well permit or a production record cannot establish the status of a particular load or replace the responsible crew's decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and learning",
+        "roleA": "Ask how a new hire enters the crew, which tasks are taught first, whether training time is paid, and how the employer assesses readiness for an assignment. A willingness to travel and learn matters, but neither substitutes for supervised training.",
+        "roleB": "Ask which load types and equipment are in the actual job, who assesses a new worker, and how instruction is documented. A course may help explain terminology, but its value depends on the work and the employer's assessment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Who decides",
+        "roleA": "OSHA's oil and gas glossary describes the driller as normally in charge of a particular drilling or workover crew. The derrickhand and driller are different crew roles; a worker's observation is not automatically the crew leader's decision.",
+        "roleB": "For covered construction crane work, OSHA describes circumstances requiring a qualified rigger and requires the employer to determine the person's qualification for the specific work. A rigger's qualification, a crane operator's certification, and a signal person's qualification are different questions.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and market",
+        "roleA": "The May 2024 BLS industry snapshot lists support activities for mining and oil and gas extraction among derrick employers. Drilling and service contractors can assign different crews, rotations and travel terms; the snapshot does not predict a local opening.",
+        "roleB": "The same national snapshot lists building equipment contractors, specialty contractors, ship and boat building, mining support and motion-picture work for riggers. A shipyard move, construction project and entertainment production can have different employers, loads, schedules and qualification boundaries.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Changing roles",
+        "roleA": "Experience with a drilling crew can help a worker understand its equipment and communication, but it does not automatically establish qualification for a separate rigging assignment, crane operation, or crew leadership.",
+        "roleB": "Experience with a particular load and equipment may help a worker learn another assignment, but OSHA emphasizes qualification for the particular work. Rigging experience alone does not establish the drilling-fluid or well-crew knowledge required for derrick work.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One project, two unanswered questions",
+    "summary": "This simulated document handoff shows why a well-related record and a load-related record cannot answer each other's questions. It is not a field procedure.",
+    "triggerLabel": "Scenario: ",
+    "triggerBody": "In a simulated maintenance packet for the same pump assignment, the well crew’s mud report lacks recorded viscosity and density; a separate sling identification card lacks its rated-load condition. The draft calls both records complete. Neither omission establishes an equipment condition or an approved lift.",
+    "triggerCaveat": "The project, pump, records, and internal approval route are simulated. No conclusion about an actual well, equipment, load, permit, or permission to work follows from them.",
+    "rows": [
+      {
+        "stage": "1. Well-crew information",
+        "roleLabel": "Derrick operator",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated mud record lacks viscosity and density entries; OSHA describes those properties as examples of monitored drilling-fluid information.",
+        "openGaps": "The actual values, equipment condition and disposition are unknown.",
+        "actionAndApproval": "A marks the missing report fields for the assigned reviewer and sends the paper note to B; A does not invent values or authorize work."
+      },
+      {
+        "stage": "2. Load information",
+        "roleLabel": "Rigger",
+        "tone": "roleB",
+        "verifiedFacts": "The simulated sling card identifies a manufacturer and size but lacks its rated-load condition.",
+        "openGaps": "The actual sling, load and suitability are unknown.",
+        "actionAndApproval": "B marks the missing identification information and sends the combined note to the reviewer without selecting gear or approving movement."
+      },
+      {
+        "stage": "3. Document review",
+        "roleLabel": "Reviewer and coordinator",
+        "tone": "neutral",
+        "verifiedFacts": "The draft can identify both unresolved issues and the sources from which they came.",
+        "openGaps": "A prepared draft is not reviewer approval, and reviewer approval is not the coordinator's separate decision.",
+        "actionAndApproval": "A returned draft is corrected and resubmitted. After reviewer approval, the coordinator separately decides whether to approve sending the internal record to its designated recordkeeper."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When is the paper handoff complete?",
+    "recoveryAcceptanceCriteria": "The paper record preserves missing mud properties and sling identification, remains tied to the simulated pump assignment, and routes each question to the designated reviewer. Returned drafts are corrected and resubmitted; a separate coordinator decides on sending after review. This is not field readiness.",
+    "defenseLayerNote": "A project permit, an equipment disposition, load information, document approval, and an actual field authorization are separate matters. None should be invented to fill a gap in another."
+  },
+  "payAndCerts": {
+    "title": "Pay, training, and what qualifications actually mean",
+    "summary": "National distributions frame a search. The actual employer, hours, location, travel, and terms of an offer determine what you would earn and what you must learn.",
+    "salaryHeading": "Read the same-period distributions",
+    "salaryBody": "The rigger median is higher in these national estimates, but the distributions overlap substantially: the derrick operator's 75th percentile is above the rigger median. For May 2025, the U.S. annual 10th, 25th, 50th, 75th, and 90th percentile estimates were $43,380, $49,880, $58,620, $71,610, and $81,800 for oil and gas derrick operators, and $40,680, $48,210, $62,640, $80,180, and $97,850 for riggers. These are separate occupational categories measured for the same national period. They are thresholds in wage distributions, not entry, intermediate, senior, supervisor, and expert pay grades. These OEWS estimates cover wage and salary employees, not self-employed business revenue; straight-time wages exclude overtime premiums and benefits, and annualized estimates do not guarantee paid hours.\n\nA derrick offer can include an hourly base, rotation, overtime, travel or lodging; a rigger offer can come from a construction contractor or an industrial employer with a different schedule. Compare guaranteed hours and base pay with conditional premiums and the employer's benefit contribution. Ask whether job-specific learning is paid and who pays for courses or travel. A course or construction qualification is not automatically a higher wage or authority for a different assignment.\n\nFor two offers, compare guaranteed base pay and guaranteed hours first. List overtime premiums, shift differentials, conditional incentives, benefits, paid training, travel, lodging, and employee-paid costs separately. A larger annual projection may require more hours away from home or depend on work that is not guaranteed. For a five-year comparison, include how quickly each employer allows paid progression, possible periods between assignments, travel costs, and the worker's actual raises; the national percentiles cannot predict which individual will come out ahead.",
+    "certs": [
+      {
+        "name": "Construction qualified rigger",
+        "officialScope": "OSHA's cranes and derricks in construction guidance explains when a qualified rigger is required and says the employer must determine qualification for the particular work.",
+        "workplaceBoundary": "The construction standard does not require every qualified rigger to hold third-party certification. An employer may use a third party and may set its own hiring conditions. This construction guidance is not a universal statement about every oilfield or industrial assignment.",
+        "verificationTips": "Identify the actual job and work setting, ask how the employer assesses the relevant load and equipment, and check any separate employer, customer, or local requirements before buying a course.",
+        "officialLinks": [
+          {
+            "label": "OSHA: Cranes and derricks in construction FAQ",
+            "href": "https://www.osha.gov/cranes-derricks-construction/faq"
+          }
+        ]
+      },
+      {
+        "name": "Construction signal-person qualification",
+        "officialScope": "For covered construction work, OSHA identifies a separate assessment and documentation process for signal persons, including the types of signals for which the person is qualified.",
+        "workplaceBoundary": "A rigger, crane operator, and signal person are distinct functions. A crane operator's certification does not automatically establish a person's signal-person qualification.",
+        "verificationTips": "Check whether the vacancy includes signaling and which assessment and documentation the employer uses for that assignment.",
+        "officialLinks": [
+          {
+            "label": "OSHA: Signal-person requirements in the construction FAQ",
+            "href": "https://www.osha.gov/cranes-derricks-construction/faq"
+          }
+        ]
+      },
+      {
+        "name": "Texas and Pennsylvania well applications",
+        "officialScope": "Texas uses Form W-1 in its well-permitting process. Pennsylvania publishes separate conventional and unconventional well permit application materials.",
+        "workplaceBoundary": "These are project or operator permitting materials. They are not personal occupational licenses for a derrick operator or a rigger and do not independently qualify someone to work on a crew.",
+        "verificationTips": "Use the relevant state agency's current materials to understand the project document; separately ask the employer about training and assignment requirements for the person.",
+        "officialLinks": [
+          {
+            "label": "Texas Railroad Commission: Oil and gas forms",
+            "href": "https://www.rrc.texas.gov/oil-and-gas/oil-and-gas-forms/"
+          },
+          {
+            "label": "Pennsylvania DEP: Oil and gas forms",
+            "href": "https://www.pa.gov/agencies/dep/programs-and-services/oil-and-gas/forms"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the work you want from the conditions you can accept",
+    "summary": "Select useful prompts in each column independently. These prompts do not score or certify you for either occupation.",
+    "skillsHeading": "What would you like to learn?",
+    "skillsOptions": [
+      {
+        "id": "fluid",
+        "track": "roleA",
+        "label": "Understand a well crew's information",
+        "summary": "You want to learn how drilling-fluid information, equipment observations, and a mud report contribute to a crew's work.",
+        "interviewQuestions": [
+          "How does a new worker learn the assigned mud-system duties and communicate an unresolved observation?"
+        ]
+      },
+      {
+        "id": "load",
+        "track": "roleB",
+        "label": "Understand load-related work",
+        "summary": "You want to learn how a crew identifies the load, equipment, and communication needed for its assigned rigging work.",
+        "interviewQuestions": [
+          "Which kinds of loads and settings does this job cover, and how is a new worker assessed?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Communicate an incomplete record",
+        "summary": "You are willing to identify the source, the missing answer, and the person receiving a question rather than guessing that a job is ready.",
+        "interviewQuestions": [
+          "Who receives equipment or assignment questions, and how are unresolved issues handed to the next shift?"
+        ]
+      }
+    ],
+    "conditionsHeading": "What conditions can you accept?",
+    "conditionsOptions": [
+      {
+        "id": "travel",
+        "label": "Travel and time away",
+        "summary": "A remote well or changing project site can affect housing, family time, and the practical value of the offer.",
+        "interviewQuestions": [
+          "What travel, lodging, rotation, and paid travel-time terms apply to this particular job?"
+        ]
+      },
+      {
+        "id": "physical",
+        "label": "Physical setting",
+        "summary": "Consider weather, noise, heights, heavy equipment, and the physical demands described for the actual assignment.",
+        "interviewQuestions": [
+          "What are the physical demands, work environment, and protective arrangements for a new worker?"
+        ]
+      },
+      {
+        "id": "training",
+        "label": "Supervised learning",
+        "summary": "Accepting a learning period matters in both paths. Interest in equipment does not replace training or the employer's assessment.",
+        "interviewQuestions": [
+          "Is training paid, who evaluates the assigned work, and what happens when duties change?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What site, crew, schedule, and assignment does this offer actually cover?",
+      "Which hours and pay are guaranteed, and which depend on overtime, travel, or incentives?",
+      "Who provides training and receives an unresolved equipment or work-assignment concern?"
+    ],
+    "crossTrackNote": "Answer the skills and conditions columns separately. Interest in one occupation does not erase an unacceptable schedule, and the paper exercise does not demonstrate field competence.",
+    "offlinePrintHint": "Save or print the questions you want to take to an employer or training provider."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: mud and sling records",
+    "summary": "Choose one track. Read the two public OSHA sources and the simulated records. Do not visit a site, handle equipment or perform field work.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public original: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Simulated packet: ",
+    "publicLinks": [
+      {
+        "label": "OSHA: drilling fluid functions and monitoring",
+        "href": "https://www.osha.gov/etools/oil-and-gas/drilling/drilling-ahead",
+        "note": "Read the drilling-fluid description; do not perform any site activity."
+      },
+      {
+        "label": "OSHA: wire-rope sling identification",
+        "href": "https://www.osha.gov/safe-sling-use/wire",
+        "note": "Read identification fields only; this exercise does not select or use a sling."
+      }
+    ],
+    "factSummarySegments": [
+      {
+        "text": "Simulated pump assignment: a mud report does not state viscosity or density. OSHA describes these as examples of monitored mud properties and notes that drilling fluid helps carry cuttings to the surface. Neither value nor equipment condition is supplied."
+      },
+      {
+        "text": "A separate simulated sling card names manufacturer Delta and a 3/4-inch size but omits rated-load information and its configuration. OSHA describes manufacturer, size, rated load and relevant hitch/angle information on new wire-rope sling identification. The actual load and sling are unknown."
+      },
+      {
+        "text": "Simulated paper route: A sends to B, then reviewer; correct and resubmit returns. After reviewer approval, a separate coordinator decides whether to approve sending to the recordkeeper. No equipment work or lift is authorized."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: derrick-crew note",
+      "instruction": "Identify the two missing mud properties and one documented fluid function. Keep actual values unknown and state the paper route."
+    },
+    "taskB": {
+      "title": "Track B: load-related note",
+      "instruction": "Identify the listed and missing sling identification information, keep actual suitability unknown, and state the paper route without selecting equipment."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Paper checklist",
+    "rubricPassRule": "A complete answer meets both common items and both items for the chosen track. There are six items in the full list.",
+    "rubricItems": [
+      "Common: Identify both records and approval route as simulated; do not infer field condition, load suitability or permission to work.",
+      "Common: Send A to B to reviewer; correct and resubmit returns. After reviewer approval, a separate coordinator decides whether to approve sending to the recordkeeper.",
+      "Track A: Identify missing viscosity and density and retain actual values as unknown.",
+      "Track A: State that drilling fluid helps carry cuttings to the surface, without describing field steps.",
+      "Track B: Identify Delta and 3/4 inch as simulated entries and the rated-load configuration as missing.",
+      "Track B: Name rated-load and hitch/angle information as source identification fields and do not select a sling."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "Both records and the approval route are simulated. The mud report lacks viscosity and density; actual values remain unknown. OSHA describes drilling fluid as helping carry cuttings to the surface. A sends to B and then reviewer; correct and resubmit returns. After reviewer approval, a separate coordinator decides whether to approve sending to the recordkeeper. The sling information also remains incomplete, and the note does not authorize field work.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "Both records and the approval route are simulated. The sling card says Delta and 3/4 inch but omits the rated load and its hitch/angle configuration. OSHA identifies rated load and hitch/angle information among the markings; actual load and suitability remain unknown, so I do not select a sling. A sends to B and then reviewer; correct and resubmit returns. After reviewer approval, a separate coordinator decides whether to approve sending to the recordkeeper. No lift is authorized."
+  },
+  "tools": {
+    "title": "Choose the next step that fits your question",
+    "summary": "Each tool serves a different stage. You do not need to complete both assessments.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore activities that interest you before narrowing your list of occupations.",
+        "purposeHint": "Use this if you are still choosing a direction to investigate.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Consider work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities and conditions that matter to your planning.",
+        "purposeHint": "Use this if working conditions are central to your decision.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Compare a different pair if another occupation belongs on your shortlist.",
+        "purposeHint": "Use this when neither of these roles answers your main question.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your next action",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Organize your interview questions",
+        "description": "Record questions about the crew, training, pay, schedule, and travel terms.",
+        "purposeHint": "Use this when preparing to speak with an employer.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Derrick operator, oil and gas",
+        "href": "/en/career/jobs/derrick-operators-oil-and-gas"
+      },
+      {
+        "label": "Rigger",
+        "href": "/en/career/jobs/riggers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the practical difference between a derrick operator and a rigger?",
+      "answer": "A derrick operator in this comparison contributes to an oil and gas crew's mud-system, derrick, pipe-related, and reporting work; a rigger contributes to moving or supporting loads in a range of settings. Both jobs involve equipment and coordination, but a well record and a load record answer different questions. Check the actual assignment because an employer may divide responsibilities differently from an occupational summary."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare pay for these two jobs?",
+      "answer": "Compare guaranteed hourly pay and hours, then show overtime, shift differentials, incentives, benefits, and travel separately. Ask which additional duties, assessed skills, or formal job grades affect an employer's pay progression; a certificate alone does not prove a higher rate. If an offer keeps you indefinitely away from the core work you want to learn, consider that opportunity cost as well as the immediate pay. For comparable offers, annualize guaranteed hours and subtract employee-paid travel, lodging, and training costs without treating conditional bonuses as guaranteed. For a derrick trainee ask when supervised learning reaches mud-system records and assigned equipment work, rather than only peripheral chores. For a rigger trainee ask when the employer teaches load identification and communication rather than only moving supplies."
+    },
+    {
+      "id": "license",
+      "question": "Does a well permit qualify me for a derrick or rigging job?",
+      "answer": "No. A Texas or Pennsylvania well application concerns a project and its operator; it is not a worker's personal license. The employer's training and assignment process and any rules applicable to the actual work are separate. Do not pay for a personal credential on the assumption that it is the same thing as a well permit."
+    },
+    {
+      "id": "rigger",
+      "question": "Does every qualified rigger need third-party certification?",
+      "answer": "No, under OSHA's cranes and derricks in construction guidance, third-party certification or assessment is not automatically required for a qualified rigger. The employer must determine qualification for the particular work, and an employer or customer may have additional conditions. This answer is limited to the cited construction guidance; it does not establish every rule for oilfield, maritime, or industrial assignments."
+    },
+    {
+      "id": "operator",
+      "question": "Is a rigger automatically a crane operator or signal person?",
+      "answer": "No. Rigging, equipment operation, and signaling are distinct functions. OSHA's construction guidance explains that a certified operator does not automatically satisfy the qualified-rigger or qualified-signal-person requirements. A person may perform more than one function when the relevant requirements are met, but a title alone does not establish that."
+    },
+    {
+      "id": "automation",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "Microsoft Excel AutoFilter can show rows meeting a selected criterion, such as an application type or missing field. Its documentation establishes the feature, not its adoption in either occupation. A generated summary can omit a qualifier or invent an answer; a person must check original records and route gaps. Neither tool determines a load's readiness or authorizes field work."
+    },
+    {
+      "id": "choice",
+      "question": "Which role should I investigate first?",
+      "answer": "Start with derrick work if the oil and gas crew, drilling-fluid information, and well environment interest you; start with rigging if load-related work across industries is the stronger draw. Before committing, compare the actual site's travel, physical demands, schedule, paid training, and responsibilities. The paper exercise tests how you preserve missing information; it is not a test of field readiness."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation-pay",
+      "title": "U.S. occupational tasks and pay",
+      "links": [
+        {
+          "label": "O*NET: Derrick Operators, Oil and Gas",
+          "href": "https://www.onetonline.org/link/summary/47-5011.00",
+          "note": "Occupational tasks and context; 47-5011.00."
+        },
+        {
+          "label": "O*NET: Riggers",
+          "href": "https://www.onetonline.org/link/summary/49-9096.00",
+          "note": "Occupational tasks and context; 49-9096.00."
+        },
+        {
+          "label": "O*NET: Derrick operator national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-5011.00",
+          "note": "BLS 2025 U.S. annual and hourly wage percentiles."
+        },
+        {
+          "label": "O*NET: Rigger national wages",
+          "href": "https://www.onetonline.org/link/localwages/49-9096.00",
+          "note": "BLS 2025 U.S. annual and hourly wage percentiles."
+        },
+        {
+          "label": "BLS: OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Coverage and wage concepts."
+        }
+      ]
+    },
+    {
+      "id": "qualification-and-states",
+      "title": "Crew roles, construction qualifications, and well documents",
+      "links": [
+        {
+          "label": "OSHA: Oil and gas glossary",
+          "href": "https://www.osha.gov/etools/oil-and-gas/glossary-of-terms-d",
+          "note": "Definitions of driller, drilling crew, and related terms."
+        },
+        {
+          "label": "OSHA: Cranes and derricks in construction FAQ",
+          "href": "https://www.osha.gov/cranes-derricks-construction/faq",
+          "note": "Qualified rigger and signal-person questions within the construction standard."
+        },
+        {
+          "label": "Texas Railroad Commission: Oil and gas forms",
+          "href": "https://www.rrc.texas.gov/oil-and-gas/oil-and-gas-forms/",
+          "note": "State project forms, including the W-1 well application."
+        },
+        {
+          "label": "Pennsylvania DEP: Oil and gas forms",
+          "href": "https://www.pa.gov/agencies/dep/programs-and-services/oil-and-gas/forms",
+          "note": "Well-permitting list, including conventional and unconventional applications."
+        }
+      ]
+    },
+    {
+      "id": "paper-tools",
+      "title": "Paper exercise and software reference",
+      "links": [
+        {
+          "label": "Pennsylvania DEP: Oil and gas forms",
+          "href": "https://www.pa.gov/agencies/dep/programs-and-services/oil-and-gas/forms",
+          "note": "Pennsylvania project application categories, cited in the state permit discussion; not used as the current exercise source."
+        },
+        {
+          "label": "Microsoft: Filter data in a range or table",
+          "href": "https://support.microsoft.com/en-us/office/filter-data-in-a-range-or-table-01832226-31b5-4568-8806-38c37dcc180e",
+          "note": "Spreadsheet filtering capability; filtering does not validate a project record."
+        }
+      ]
+    },
+    {
+      "id": "occupational-originals",
+      "title": "Occupational context and source examples",
+      "links": [
+        {
+          "label": "OSHA: Drilling ahead, drilling fluid",
+          "href": "https://www.osha.gov/etools/oil-and-gas/drilling/drilling-ahead",
+          "note": "Fluid functions and monitored properties; read as occupational context only."
+        },
+        {
+          "label": "OSHA: Wire-rope sling identification",
+          "href": "https://www.osha.gov/safe-sling-use/wire",
+          "note": "Source identification fields, not equipment-selection instructions."
+        },
+        {
+          "label": "BLS: May 2024 industry employment",
+          "href": "https://www.bls.gov/oes/2024/may/occ_ind_emp_chart/occ_ind_emp_chart.htm",
+          "note": "Industry examples for each occupation; historical national snapshot."
+        }
+      ]
+    }
+  ]
+}

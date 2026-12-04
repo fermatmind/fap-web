@@ -1,0 +1,663 @@
+{
+  "pairId": "librarians-and-media-collections-specialists-vs-library-technicians",
+  "locale": "en",
+  "title": "Librarians vs. Library Technicians: Collections, Pay, and Career Paths",
+  "shortTitle": "Librarians vs. Library Technicians",
+  "description": "Compare U.S. librarians and library technicians by daily work, salary, training, and real library records. Try a five-minute paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A reader challenges a book while another cannot find it in the catalog. A librarian may prepare the collection review and explain how the library serves readers; a library technician may check the item record, route the request, and carry out an authorized correction. Choose the librarian route if research, teaching, and collection decisions attract you. Choose the technician route if you enjoy accurate records, public service, and making established workflows work. Both roles can face the public and both can work behind the scenes.",
+    "roleA": {
+      "badgeTitle": "Librarian and Media Collections Specialist",
+      "riasecLabel": "Holland CSI",
+      "aliases": "Librarian, library media specialist",
+      "keywords": "Research, collection development, information literacy, reference"
+    },
+    "roleB": {
+      "badgeTitle": "Library Technician",
+      "riasecLabel": "Holland CSR",
+      "aliases": "Library technician, library technical assistant",
+      "keywords": "Circulation, catalog records, item processing, patron assistance"
+    },
+    "interviewBoundaryTitle": "Ask what you will actually hand over",
+    "interviewBoundaryQuestions": [
+      "For a challenged item, who prepares the evidence, who decides the outcome, and what can this position tell the reader?",
+      "For a catalog discrepancy, can a new hire edit the bibliographic record, or only document and route it for review?"
+    ],
+    "riasecBoundaryNote": "The badges sort FermatMind’s six interest-vector dimensions. The separate stored short codes are CSI and CS. These signals describe interests, not skill, job eligibility, or authority. Read the actual duties and test your preferences in both tracks."
+  },
+  "topology": {
+    "title": "From collection question to usable record",
+    "summary": "The object is the same library resource, but a selection decision and a catalog correction are separate outcomes. Public, school, and academic libraries assign authority differently; the handoff below is an example, not a universal chain of command.",
+    "ariaLabel": "Collection review and technical processing exchange information about the same resource.",
+    "leftZoneTitle": "Librarian: evaluation and service",
+    "leftSteps": [
+      {
+        "title": "Define the question",
+        "detail": "Clarify audience, collection policy, and what the request asks."
+      },
+      {
+        "title": "Research and recommend",
+        "detail": "Check the resource, related materials, and the applicable policy."
+      },
+      {
+        "title": "Record disposition",
+        "detail": "The designated decision maker approves the outcome; communicate it through the library process."
+      }
+    ],
+    "centerZoneTitle": "Shared resource",
+    "upperBridge": {
+      "title": "To technical services",
+      "line1": "Approved disposition",
+      "line2": "Record or processing instruction"
+    },
+    "lowerBridge": {
+      "title": "To librarian",
+      "line1": "Catalog discrepancy",
+      "line2": "Request and missing facts"
+    },
+    "rightZoneTitle": "Technician: record and service",
+    "rightSteps": [
+      {
+        "title": "Identify the item",
+        "detail": "Compare title, format, ISBN and the local item record."
+      },
+      {
+        "title": "Log the exception",
+        "detail": "Keep the original record and route unclear fields."
+      },
+      {
+        "title": "Apply authorized change",
+        "detail": "Verify discovery and document what was changed and by whom."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Where the jobs differ",
+    "summary": "Use the work product and the review boundary to compare openings. A title alone will not reveal the division of labor.",
+    "roleAColumn": "Librarian and Media Collections Specialist",
+    "roleBColumn": "Library Technician",
+    "expandButtonLabel": "Show 3 more rows",
+    "collapseButtonLabel": "Hide extra dimensions",
+    "rows": [
+      {
+        "id": "public",
+        "dimension": "Public library",
+        "roleA": "A librarian can select and review materials, answer research questions, and design public programs. A request to reconsider a title may involve reading the item and policy, gathering evidence, and preparing a recommendation. The library’s policy identifies who makes the final decision; a librarian title by itself does not grant that authority.",
+        "roleB": "A technician can register returns, prepare holds, handle basic reference questions, and maintain item information. If a reader raises a challenge, the technician can explain how to obtain the form and route it without promising removal or deciding its outcome. In a small branch the same person may also staff the desk.",
+        "defaultVisible": true
+      },
+      {
+        "id": "academic",
+        "dimension": "Academic and research library",
+        "roleA": "A librarian may teach students to evaluate sources, build subject collections, consult researchers, and negotiate or manage information resources. A useful deliverable might be a research guide with an audience, search strategy, and limitations. Faculty status and specialist subject requirements depend on the institution.",
+        "roleB": "A technician may receive and process resources, maintain holdings, resolve routine access problems and help patrons use a catalog. An exception such as a title mismatch can require a supervisor or cataloger. Ask whether the opening includes original cataloging, copy cataloging, acquisitions, or mostly circulation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "school",
+        "dimension": "School and instructional services",
+        "roleA": "A school librarian can coordinate a school collection with teachers and teach students how to locate and evaluate sources. A school-specific credential may be required for the particular position. California has a Teacher Librarian Services Credential; this is not a rule for every public or academic librarian.",
+        "roleB": "A school library technician may process books, help students find materials, maintain circulation and prepare instructional resources within the district’s assignment. A support position is not automatically the credentialed teacher librarian. Ask who plans lessons, who supervises students, and whether the schedule follows the school year.",
+        "defaultVisible": true
+      },
+      {
+        "id": "deliverables",
+        "dimension": "Deliverables and decisions",
+        "roleA": "A collection review might set out the request, policy, source information, evidence and a recommendation. Reference work can end with a search strategy rather than a single answer. A library director, board, or other person named in the local policy may make the final decision.",
+        "roleB": "A technician’s output can be an accurate circulation transaction, item record, processing checklist or clearly described discrepancy. In an integrated library system, changes may have different permission levels. Record what was observed and preserve the original value when a record is sent for review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Work environment and friction",
+        "roleA": "Public questions, competing priorities, budget discussions and challenges to materials can be emotionally demanding. Some public and academic openings include evenings or weekends. School, medical, public and academic environments have different calendars and service expectations; compare the actual schedule rather than assuming a quiet desk job.",
+        "roleB": "The job can involve prolonged standing, shelving, reaching, moving carts and repeated service interactions, as well as screen-based record work. A public or academic opening may include evening or weekend coverage. Ask about cart weight, desk rotation, accommodations and part-time benefits before deciding whether the routine fits.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "MARC 21 records and ISBNs help identify resources; an integrated library system links discovery, circulation and holdings. A librarian working on selection can consult publisher information, reviews and a written collection policy. A research librarian may use subject databases and citation tools suited to the audience.",
+        "roleB": "The same system can support checkouts, holds, receiving and record maintenance. MARC 245 describes the title statement and 020 carries ISBN information. OCLC WorldCat is a shared cataloging environment, but an employer decides system access and who can create or alter records. Check the actual workflow before presenting a change as approved.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and switching",
+        "roleA": "BLS identifies a master’s degree as typical entry education for librarians. An MLIS program accredited by ALA is relevant to many professional postings; check the actual accredited program and degree date. School roles may have separate state educator credentials, and a degree alone does not promise a job.",
+        "roleB": "BLS identifies a postsecondary certificate as typical preparation for library technicians; requirements for a particular employer vary. A certificate, associate degree or supervised experience can build a work sample, but none automatically converts a technician role into a librarian appointment. A technician can later pursue an MLIS while working if time, admission and funding permit.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Scope and credentials",
+        "roleA": "ALA accreditation applies to a master’s program, not a personal practice license. A California teacher librarian credential authorizes specified school services and has its own prerequisites. A Texas public library’s state-system accreditation is an institutional status: it is not a blanket individual license for everyone working in a Texas library.",
+        "roleB": "An employer may request a library technology certificate or cataloging experience. These are preparation or hiring signals unless a specific law or position says otherwise. ALA does not accredit associate programs. The technician can flag a questionable record, but the organization assigns edit rights and final acceptance.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A challenged book and a mismatched catalog entry",
+    "summary": "In this simulation the library has designated its director to decide a reconsideration request and its cataloging supervisor to authorize a record correction. The assignments are part of the exercise, not a claim about every library.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "A request names a book, while the local record has a different title statement. The request and the bibliographic discrepancy must be tracked separately; neither proves the book should be removed.",
+    "triggerCaveat": "Use a made-up case and no real reader data. The ALA sample form sends completed requests to a director, but each library’s policy sets its own steps and decision maker.",
+    "rows": [
+      {
+        "stage": "Receive and route",
+        "roleLabel": "Technician",
+        "tone": "roleB",
+        "verifiedFacts": "The resource type, title and discrepancy are documented.",
+        "openGaps": "The correct edition and whether the request has been reviewed.",
+        "actionAndApproval": "Route the request to the designated director and the record issue to the cataloging supervisor; do not remove the item or publish personal information."
+      },
+      {
+        "stage": "Review the request",
+        "roleLabel": "Librarian and director",
+        "tone": "roleA",
+        "verifiedFacts": "The request concerns a named resource and a stated concern.",
+        "openGaps": "Policy analysis, evidence and the director’s decision.",
+        "actionAndApproval": "The librarian prepares a policy-based note; the designated director decides and authorizes the response under the simulated procedure."
+      },
+      {
+        "stage": "Complete the record",
+        "roleLabel": "Cataloging supervisor and technician",
+        "tone": "roleB",
+        "verifiedFacts": "A discrepancy and original field values are retained.",
+        "openGaps": "Whether the correct edition and authorized update are confirmed.",
+        "actionAndApproval": "The supervisor approves the correction; an authorized technician applies it and checks title and ISBN display. The director’s request decision remains a separate record."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When is the handoff complete?",
+    "recoveryAcceptanceCriteria": "The request log records the director’s decision and communication; the catalog log records the approved correction, original value, changed value and a successful discovery check. If either remains unresolved, keep its own case open.",
+    "defenseLayerNote": "In actual work, follow local policy, access rights and privacy rules. Do not equate routing a request with approving a collection decision."
+  },
+  "payAndCerts": {
+    "title": "Pay, qualifications, and the cost of entry",
+    "summary": "Start with the same geographic market and occupation definition; then compare the offer and the education time needed to reach it.",
+    "salaryHeading": "What the 2025 wage distribution actually says",
+    "salaryBody": "The technician’s national 90th percentile of $63,080 exceeds the librarian’s 25th percentile of $56,310, so the distributions overlap even though their medians differ. May 2025 BLS OEWS national annual 10th / 25th / 50th / 75th / 90th percentiles are $43,660 / $56,310 / $68,270 / $84,480 / $103,990 for librarians and media collections specialists and $29,300 / $35,740 / $44,580 / $52,430 / $63,080 for library technicians. These are separate detailed SOC occupations in the same period and market; the $23,690 median difference is arithmetic across groups, not a forecast for an individual. OEWS covers wage and salary employees and excludes overtime premium and benefits. In California the corresponding medians are $89,790 and $53,260. Texas wage figures were not verified here.\n\nAn offer can use an annual salary or hourly base with scheduled hours, possibly a public pay grade and separate benefits. The hiring institution determines whether graduate education, cataloging, supervision or specialist work affects classification or progression. A part-time hourly technician offer needs paid weeks and hours before it can be compared with an annual librarian salary. Extra shifts, bonuses and premiums should be shown separately, not silently treated as guaranteed income.\n\nCompare same-city offers at the same hours and weeks, then list health coverage, employer retirement contribution, paid leave, commuting and education costs separately. For a nonexempt employee, federal overtime rules generally require at least 1.5 times the regular rate after 40 hours in a workweek; an employment title alone does not settle exemption. Compare a no-overtime case first. The five-year example below isolates education and loan assumptions; real taxes, living costs and financing can change the result.",
+    "certs": [
+      {
+        "name": "ALA-accredited MLIS",
+        "officialScope": "ALA reviews and accredits master’s programs in library and information studies; the program is accredited, not the individual.",
+        "workplaceBoundary": "Many professional librarian postings request an accredited degree. It is not a universal national license or automatic appointment.",
+        "verificationTips": "Check the ALA directory for the particular program and its status when you attend.",
+        "officialLinks": [
+          {
+            "label": "ALA program directory",
+            "href": "https://www.ala.org/educationcareers/accreditedprograms/directory",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "California Teacher Librarian Services Credential",
+        "officialScope": "California identifies a credential for specified teacher librarian services in schools, with listed eligibility pathways.",
+        "workplaceBoundary": "This is a school educator credential, not a general requirement for every librarian or library technician.",
+        "verificationTips": "Use the California Commission on Teacher Credentialing leaflet and check your preparation and teaching credential against the selected route.",
+        "officialLinks": [
+          {
+            "label": "California credential requirements",
+            "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-562/",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Library technology certificate and Texas library accreditation",
+        "officialScope": "A library technology certificate is an educational qualification. Texas State Library accreditation applies to public libraries in the state system.",
+        "workplaceBoundary": "Do not mistake an institution’s accreditation for a statewide personal license. An employer can set its own hiring qualifications.",
+        "verificationTips": "Check the job description, school program, and the Texas State Library accreditation guidance separately.",
+        "officialLinks": [
+          {
+            "label": "Texas public library accreditation",
+            "href": "https://www.tsl.texas.gov/ldn/accreditation",
+            "note": ""
+          },
+          {
+            "label": "ALA education directory",
+            "href": "https://www.ala.org/aboutala/offices/library-certificate-and-degree-programs",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the terms that matter",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay basis",
+        "question": "What are the guaranteed paid hours and weeks, pay grade, overtime eligibility, and benefits?"
+      },
+      {
+        "label": "Work scope",
+        "question": "Which records, classes or collection reviews will I own in the first year, and who reviews them?"
+      },
+      {
+        "label": "Education",
+        "question": "Is an accredited MLIS, school credential, or library technician certificate required for this exact position?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two different samples with public materials",
+    "summary": "Pick one track or compare both. Each week ends with a reviewable artifact; all sources are free to read. These exercises do not change a library record or require reader information.",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "Librarian track",
+        "badge": "Research and collection",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the BLS librarian handbook to write a one-page map of public, academic and school settings. Name one deliverable and one source of role-specific friction for each; include the handbook link."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use ALA’s public reconsideration form to draft an anonymous intake map: identify the resource fields, the question, and the person receiving the form. Mark the policy and decision criteria as information to obtain locally."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a one-page research guide for a hypothetical student question using Library of Congress MARC field documentation. Include three search terms, two evaluation checks, one source link and a note explaining what the guide cannot establish."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a one-page mock collection-review brief with issue, policy question, evidence, recommendation and decision owner. Label the scenario as a simulation and list two facts needing local verification; do not include real patron data."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "Technician track",
+        "badge": "Discovery and records",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the BLS technician handbook and diagram one resource’s path from receipt to catalog, shelf and checkout. Mark the points where a local exception must be handed to an authorized colleague."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the Library of Congress 245 documentation to make a field card for $a, $b and $c, with one example from the public documentation and a plain-English explanation of each subfield."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the Library of Congress 020 documentation to make a second field card distinguishing $a from $z. Write two checks for a mismatched edition and record why an ISBN alone does not settle a local correction."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Draft a receiving and discrepancy checklist with six steps, an original-value field, a named simulated reviewer and a final display check. Test it against your own mock record without accessing a live catalog or reader account."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Select activities you want to practice and separately decide which conditions are sustainable. These lists are not a combined score.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "review",
+        "track": "roleA",
+        "label": "Explain a collection recommendation",
+        "summary": "Connect the reader’s question, available evidence and the actual policy without claiming final authority.",
+        "interviewQuestions": [
+          "What collection decision would a new librarian prepare, and who decides?"
+        ]
+      },
+      {
+        "id": "research",
+        "track": "roleA",
+        "label": "Teach a search strategy",
+        "summary": "Turn a broad question into useful search terms and a way to evaluate sources.",
+        "interviewQuestions": [
+          "Can I see an example of an instruction session and its intended audience?"
+        ]
+      },
+      {
+        "id": "records",
+        "track": "roleB",
+        "label": "Trace a bibliographic discrepancy",
+        "summary": "Compare a title statement and ISBN with the resource and preserve the initial value.",
+        "interviewQuestions": [
+          "Which catalog fields may this position edit, and who reviews exceptions?"
+        ]
+      },
+      {
+        "id": "service",
+        "track": "roleB",
+        "label": "Complete a service handoff",
+        "summary": "Describe what happened, what remains open and who receives the next step.",
+        "interviewQuestions": [
+          "How are circulation and record work divided during a shift?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "public",
+        "track": "roleA",
+        "label": "Public and instructional work",
+        "summary": "Compare desk coverage, classes, research time and difficult conversations about materials.",
+        "interviewQuestions": [
+          "What did last month’s desk and instruction schedule look like?"
+        ]
+      },
+      {
+        "id": "deadlines",
+        "track": "roleA",
+        "label": "Competing reviews",
+        "summary": "Check how collection budgets, instruction and service deadlines fit together.",
+        "interviewQuestions": [
+          "How are collection decisions assigned during busy periods?"
+        ]
+      },
+      {
+        "id": "physical",
+        "track": "roleB",
+        "label": "Movement and repetitive tasks",
+        "summary": "Compare shelving, standing, screen time, lifting and available accommodations.",
+        "interviewQuestions": [
+          "What are the physical demands of a normal shift?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "track": "roleB",
+        "label": "Hours and benefits",
+        "summary": "An hourly offer may be part-time or include weekend shifts. Verify paid hours and eligibility for benefits.",
+        "interviewQuestions": [
+          "How many hours and weekends are scheduled and which benefits apply?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring a posting and identify its deliverable, reviewer and schedule."
+    ],
+    "crossTrackNote": "A preference for catalog work does not automatically determine the conditions you can accept. Consider both lists independently.",
+    "offlinePrintHint": "Save the questions to compare actual openings."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a real form and MARC record in five minutes",
+    "summary": "Choose one track. Work on paper from the sources and simulated case. Do not edit a live catalog, submit anything, or use real reader details.",
+    "publicLinksHeading": "Public source documents: ",
+    "publicLinks": [
+      {
+        "label": "ALA sample reconsideration form",
+        "href": "https://www.ala.org/sites/default/files/tools/content/samplepublic.pdf",
+        "note": ""
+      },
+      {
+        "label": "Library of Congress MARC 245",
+        "href": "https://www.loc.gov/marc/bibliographic/bd245.html",
+        "note": ""
+      },
+      {
+        "label": "Library of Congress MARC 020",
+        "href": "https://www.loc.gov/marc/bibliographic/bd020.html",
+        "note": ""
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "The ALA form identifies the resource and requested action; completed forms go to the director. LOC defines 245 $a as title, 245 $c as statement of responsibility, and 020 $z as a canceled or invalid ISBN. Simulation: a book request names River Stories by Lena Reed and asks for review of age placement. The item in hand says River Stories by Lena Reed; its printed number is 978-0-00-000000-0, identified as invalid in this simulation. The local record reads 245 $a River Story, 245 $c Lena Reed, 020 $z 978-0-00-000000-0. The number is simulated, not evidence of a valid ISBN or a real publication. The director decides requests; the cataloging supervisor approves changes. Neither decision nor correction has been made.",
+    "taskA": {
+      "title": "Track A: prepare the review handoff",
+      "instruction": "Write an intake note naming the resource, issue and existing catalog mismatch. Identify the director as decision maker. State what policy and evidence the director needs before a decision, without choosing an outcome."
+    },
+    "taskB": {
+      "title": "Track B: prepare the record discrepancy",
+      "instruction": "Write a discrepancy note comparing the item with each relevant MARC field. Name the cataloging supervisor as reviewer, preserve the original value, and state how an authorized correction will be checked."
+    },
+    "rubricTitle": "Check your work",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Meet both shared checks plus both checks for your selected track.",
+    "rubricItems": [
+      "Shared: Identify River Stories by Lena Reed and the age-placement review request.",
+      "Shared: Flag River Story versus River Stories and avoid claiming a decision or correction already exists.",
+      "Track A: Send the request to the designated director for a decision, not an automatic removal.",
+      "Track A: Identify the collection policy and relevant evidence as open review inputs.",
+      "Track B: Compare 245 $a and $c and invalid 020 $z with the item; preserve the original 245 $a and do not treat $z as valid.",
+      "Track B: Send the correction to the cataloging supervisor and require an authorized edit plus a display check."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "River Stories by Lena Reed is a book whose age placement has been submitted for review. The local 245 title says River Story, so I would flag that discrepancy separately; no correction has been made. I would send the request to the designated director, who decides the outcome. Before making a recommendation, I would gather the library’s collection and reconsideration policy and evidence about the item and the stated concern. The request alone does not establish that removal is appropriate.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "The request concerns age placement for River Stories by Lena Reed; it is still awaiting a decision. The book’s title is River Stories, but local 245 $a says River Story, which I would preserve in the discrepancy log. The 245 $c agrees with Lena Reed. The simulated invalid number appears on the item and in 020 $z; it is not a verified valid ISBN. I would send the comparison to the cataloging supervisor. After approval, an authorized person can correct 245 $a and check the displayed title; no edit has yet occurred."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use the tool that fits your current question; there is no need to take both tests.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore which kinds of activities attract you.",
+        "purposeHint": "Start here if your direction is still open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Consider your preferred work activities and conditions.",
+        "purposeHint": "Use this when the work setting is your question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put two occupations side by side.",
+        "purposeHint": "Use this when another role is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Record your next action",
+        "description": "Collect your questions and a concrete next step.",
+        "purposeHint": "Use this before an interview or job shadow.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Librarians and Media Collections Specialists",
+        "href": "/en/career/jobs/librarians-and-media-collections-specialists"
+      },
+      {
+        "label": "Library Technicians",
+        "href": "/en/career/jobs/library-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare librarian and technician pay?",
+      "answer": "The national 2025 median is higher for librarians, but pay ranges overlap and a specific offer depends on classification, market and hours. Compare guaranteed salary or hourly base, paid weeks, benefits and any premium separately. Ask whether an employer uses an accredited degree, specialist cataloging, instruction or supervisory duties in its grade and progression rules; do not assume a particular credential causes a raise. Avoid a role limited to repetitive data entry if you want collection review or a role limited to shelving if you want cataloging: ask for a sample first-year assignment. Convert both offers to expected annual cash in the same metro, then compare a no-overtime case and employer retirement, leave and insurance. Do not count employer benefit contributions as cash wages."
+    },
+    {
+      "id": "cashflow",
+      "question": "What might five years of education and earnings look like?",
+      "answer": "Here is an illustration, not an estimate or school quote. Start with a bachelor’s already completed for both people. Librarian route: two years of MLIS study, $10,000 net tuition and fees each year after grants, $15,000 annual part-time gross earnings each study year, then $60,000 gross salary each year for years three through five. Borrow $10,000 at the beginning of each study year; assume 0% interest and no repayments through year five solely to make the arithmetic transparent. Gross earnings total $210,000; net tuition totals $20,000. Borrowing pays the tuition, so cumulative cash before taxes, living costs and repayment is $210,000, with $20,000 debt remaining; cash less outstanding principal is $190,000. Technician route: pay $4,000 net certificate cost in year one, no borrowing, and earn $40,000 gross per year for five years. Gross earnings are $200,000, cash after tuition $196,000, and debt is $0. The technician is $6,000 ahead on this narrow cash-less-debt measure; change earnings, study time, loan interest, taxes or living costs and the result changes. The example assumes uninterrupted employment and does not predict either offer. Compare financial aid offers using grants separately from loans."
+    },
+    {
+      "id": "education",
+      "question": "Do I need an MLIS for both jobs?",
+      "answer": "No. BLS identifies a master’s degree as typical entry education for librarians and a postsecondary certificate for technicians. Many librarian employers specify an ALA-accredited master’s program. Technician postings can differ in education and experience, so read the position requirements. A school librarian position can add a state educator credential. If you already work in a library, ask whether the employer offers tuition support and whether study time fits your schedule; do not assume a support position automatically converts to a professional appointment."
+    },
+    {
+      "id": "school",
+      "question": "Does a school library position require a credential?",
+      "answer": "Some school librarian roles do, and the answer depends on the state and duties. California publishes a Teacher Librarian Services Credential with specific preparation and eligibility routes for the services it authorizes. A library technician or aide is a different position, and a public library job is not made into a school educator job by its title. Read the state requirements and the district posting together; a library science master’s and a teaching credential are separate questions."
+    },
+    {
+      "id": "texas",
+      "question": "What does Texas library accreditation mean for a worker?",
+      "answer": "Texas public library accreditation is an institutional status within the state library system, not a statewide personal license for every worker. TSLAC publishes standards and explains the institutional process. A specific employer may still require a degree or credentials for a position. Check the actual job posting and the library’s circumstances; Texas Government Code requires library accreditation for membership in the relevant library system; the Texas Register publishes the adopted accreditation rules. Check the institution and role before applying a requirement to yourself."
+    },
+    {
+      "id": "automation",
+      "question": "What can catalog software and AI help with in 2026?",
+      "answer": "A catalog system can store and display MARC fields and support repeatable circulation steps. A tool may suggest a record or text, but a person with the assigned authority must verify the edition, field values and local policy before an actual change. A draft recommendation cannot approve a reconsideration or replace a director’s decision. This describes task boundaries, not a measured rate of automation or a forecast of jobs replaced."
+    },
+    {
+      "id": "transition",
+      "question": "Can a library technician become a librarian?",
+      "answer": "Yes, if the person meets the education and other requirements of the target opening. Technician work can provide experience in circulation, discovery and patron service while the person evaluates accredited master’s programs. Check program cost after grants, admissions, time away from paid work and the specific school credential if relevant. A good transition plan includes a research or instruction sample as well as a record-processing sample; the employer still makes the appointment."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupations and pay",
+      "links": [
+        {
+          "label": "O*NET librarians",
+          "href": "https://www.onetonline.org/link/details/25-4022.00",
+          "note": ""
+        },
+        {
+          "label": "O*NET library technicians",
+          "href": "https://www.onetonline.org/link/summary/25-4031.00",
+          "note": ""
+        },
+        {
+          "label": "2025 librarian wages, national and California",
+          "href": "https://www.onetonline.org/link/localwages/25-4022.00?st=CA",
+          "note": ""
+        },
+        {
+          "label": "2025 technician wages, national and California",
+          "href": "https://www.onetonline.org/link/localwages/25-4031.00?st=CA",
+          "note": ""
+        },
+        {
+          "label": "BLS librarians handbook",
+          "href": "https://www.bls.gov/ooh/education-training-and-library/librarians.htm",
+          "note": ""
+        },
+        {
+          "label": "BLS library technicians handbook",
+          "href": "https://www.bls.gov/ooh/education-training-and-library/library-technicians-and-assistants.htm",
+          "note": ""
+        },
+        {
+          "label": "BLS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": ""
+        },
+        {
+          "label": "BLS OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": ""
+        },
+        {
+          "label": "U.S. overtime law",
+          "href": "https://uscode.house.gov/us/usc/119-120/t29/s207/",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "Credentials and education",
+      "links": [
+        {
+          "label": "ALA accredited program directory",
+          "href": "https://www.ala.org/educationcareers/accreditedprograms/directory",
+          "note": ""
+        },
+        {
+          "label": "ALA accreditation FAQ",
+          "href": "https://www.ala.org/educationcareers/accreditedprograms/faq",
+          "note": ""
+        },
+        {
+          "label": "California teacher librarian credential",
+          "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-562/",
+          "note": ""
+        },
+        {
+          "label": "Texas public library accreditation",
+          "href": "https://www.tsl.texas.gov/ldn/accreditation",
+          "note": ""
+        },
+        {
+          "label": "Texas Government Code 441.127",
+          "href": "https://tcss.legis.texas.gov/resources/GV/htm/GV.441.htm",
+          "note": ""
+        },
+        {
+          "label": "Texas Register adopted rules",
+          "href": "https://www.sos.state.tx.us/texreg/pdf/backview/0509/0509is.pdf#page=53",
+          "note": ""
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Public forms and catalog standards",
+      "links": [
+        {
+          "label": "ALA public library reconsideration form",
+          "href": "https://www.ala.org/sites/default/files/tools/content/samplepublic.pdf",
+          "note": ""
+        },
+        {
+          "label": "Library of Congress MARC 245",
+          "href": "https://www.loc.gov/marc/bibliographic/bd245.html",
+          "note": ""
+        },
+        {
+          "label": "Library of Congress MARC 020",
+          "href": "https://www.loc.gov/marc/bibliographic/bd020.html",
+          "note": ""
+        },
+        {
+          "label": "ALA formal reconsideration",
+          "href": "https://www.ala.org/tools/challengesupport/requestforreconsideration",
+          "note": ""
+        },
+        {
+          "label": "OCLC Record Manager",
+          "href": "https://help.oclc.org/Metadata_Services/WorldShare_Record_Manager/Get_started/About_Record_Manager",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

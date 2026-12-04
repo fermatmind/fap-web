@@ -1,0 +1,634 @@
+{
+  "pairId": "computer-network-support-specialists-vs-telecommunications-engineering-specialists",
+  "locale": "en",
+  "title": "Computer Network Support Specialists vs. Telecommunications Engineering Specialists: Keep Service Running or Specify the Next Upgrade?",
+  "description": "Compare network support and telecom engineering through recovery records, capacity planning, U.S. wage benchmarks and coverage evidence.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A library branch has usable service again after the morning rush, but the same slowdowns show up every Tuesday. One job records what recovered. The other has to design around the demand that keeps coming back. Computer network support specialists document service scope and recovery and hand off recurring issues. Telecommunications engineering specialists translate demand and service constraints into specifications, capacity plans and acceptance evidence. Check the posting for whether the deliverable is a shift handoff, a vendor specification or both. Enterprise communications, carrier work and public infrastructure can give otherwise similar titles different responsibilities.",
+    "roleA": {
+      "badgeTitle": "Computer Network Support Specialists",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Network Support Specialist, Network Technician",
+      "keywords": "Network operations, service desk, incident handoff"
+    },
+    "roleB": {
+      "badgeTitle": "Telecommunications Engineering Specialists",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Telecommunications Engineer, Telecommunications Specialist",
+      "keywords": "Capacity planning, service specifications, vendor acceptance"
+    },
+    "interviewBoundaryTitle": "Ask who owns the deliverable",
+    "interviewBoundaryQuestions": [
+      "Support: Which observations and groups let the service owner accept a recovery update, and who receives recurring issues?",
+      "Telecom: Which traffic, coverage or vendor delivery assumptions will I be responsible for defending when a design goes for approval?"
+    ],
+    "riasecBoundaryNote": "These Holland codes describe the top three interest dimensions in the career profiles. Use them to choose activities to explore. Qualifications, authorization and hiring depend on other evidence."
+  },
+  "topology": {
+    "title": "Move from recurring impact to a design decision",
+    "summary": "First document the bounds of service observation. Then use repeated observations and explicit assumptions to prepare engineering requirements, with evidence defined before the upgrade.",
+    "ariaLabel": "Three steps for Computer Network Support Specialists, two handoff arrows, and three steps for Telecommunications Engineering Specialists",
+    "leftZoneTitle": "Computer Network Support Specialists",
+    "leftSteps": [
+      {
+        "title": "Identify affected service",
+        "detail": "Separate a local LAN issue from a wider WAN or provider service report using authorized summaries."
+      },
+      {
+        "title": "Log return to service",
+        "detail": "Document the window, affected locations and evidence of normal service in the tested scope."
+      },
+      {
+        "title": "Refer repeated demand",
+        "detail": "Transfer a dated sequence of related reports and open questions to the engineering owner."
+      }
+    ],
+    "centerZoneTitle": "Service and demand history",
+    "upperBridge": {
+      "title": "Recorded impact",
+      "line1": "Observed scope and window",
+      "line2": "Remaining demand question"
+    },
+    "lowerBridge": {
+      "title": "Proposed acceptance",
+      "line1": "Capacity criteria and load",
+      "line2": "Ownership after delivery"
+    },
+    "rightZoneTitle": "Telecommunications Engineering Specialists",
+    "rightSteps": [
+      {
+        "title": "Define design inputs",
+        "detail": "Specify the load, service expectations and physical scope before comparing options."
+      },
+      {
+        "title": "Evaluate alternatives",
+        "detail": "Make assumptions about capacity, handoff and vendor responsibility explicit in a comparison memo."
+      },
+      {
+        "title": "Verify delivery evidence",
+        "detail": "Route proposed acceptance to the engineering owner and preserve the approved result for operations."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "A support queue versus a design and delivery cycle",
+    "summary": "Read past the word network. A support role has recurring service commitments. An engineering role may also own how much demand a service should handle, which options fit, and what evidence the organization will accept from a vendor.",
+    "roleAColumn": "Computer Network Support Specialists",
+    "roleBColumn": "Telecommunications Engineering Specialists",
+    "expandButtonLabel": "Show 2 more: Education and entry, Growth and mobility",
+    "collapseButtonLabel": "Hide 2: Education and entry, Growth and mobility",
+    "rows": [
+      {
+        "id": "work-1",
+        "dimension": "Core deliverable",
+        "roleA": "A service ticket and handoff describe the affected location, impact, timing and verified status. When a problem recurs, a good support note preserves the conditions so another team can compare episodes. The shift record distinguishes a working service at one time from a long-term capacity or coverage conclusion.",
+        "roleB": "An engineering requirements memo, evaluation or equipment specification names the intended service area, volume, design constraints and acceptance evidence. The scope can cover voice, data or other communications depending on the posting. A strong handoff balances need, existing infrastructure, vendor ownership and a decision about how to verify the result.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-2",
+        "dimension": "Employers and work cycles",
+        "roleA": "Internal support teams, communication providers, schools and service firms offer different queue rhythms. Enterprise support can focus on employees and their sites. A provider support team may manage scope across customers. Ask whether the team receives the evidence after a field visit or relies on another dispatch team to record it.",
+        "roleB": "Carrier, enterprise or public-sector work can involve capacity planning, design review, vendor coordination and equipment acceptance. Project work can sit alongside maintenance in one position. Procurement and construction windows may drive the calendar; enterprise communications work may instead focus on lifecycle or office relocations. Look for which part of the cycle the job owns.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-3",
+        "dimension": "Tools and materials",
+        "roleA": "A service desk record, approved monitoring workbook, network diagram and location inventory help describe service scope. Azure Monitor can display configured service observations. LAN and WAN records help label the boundary of a support issue, and an operator should keep the unit and scope behind any chart that is used to verify recovery.",
+        "roleB": "Work can draw on service specifications, coverage exhibits, vendor records and an acceptance checklist. For a public broadband availability claim, FCC Broadband Data Collection materials mark an important distinction. Fixed broadband availability is location-based; mobile coverage uses propagation modeling. Neither data product is a substitute for a scoped record of performance on a specific building floor.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-4",
+        "dimension": "Work environment and costs",
+        "roleA": "Onsite work and night or weekend coverage exist in network support. Work can also mean absorbing pressure from teams who depend on the same service when ownership sits elsewhere. A role with a broad territory can add travel. Ask how ongoing field work is coordinated, and who handles repeated updates when service is unavailable.",
+        "roleB": "Projects can require site walks, meetings with vendors, documentation review and scheduled acceptance windows. The cost may be extended follow-up between recommendation and approval, especially when performance and physical constraints are disputed. Verify travel, site access, and whether the team expects availability outside normal hours for coordinated acceptance work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-5",
+        "dimension": "Authority and handoff",
+        "roleA": "Support collects permitted observations and records restoration after acceptance by the service owner. A recurring-demand summary should preserve time, location and affected population when it passes to an engineering owner. An incident note can motivate investigation without authorizing purchases, design changes or a new service commitment.",
+        "roleB": "The specialist recommends options and compares approved evidence against acceptance criteria. A delegated owner can approve an internal plan or accept supplier evidence. Professional engineering and any required seal follow separate state rules and are not conferred by a job title. Procurement, vendors and delivery staff act within their assigned authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-6",
+        "dimension": "Education and entry",
+        "roleA": "BLS uses an associate degree as a typical reference for network support. A supervised position with documented handoffs helps a new specialist build experience. A certification can add a concrete vocabulary, while old service records show whether you can interpret evidence and work with a team responsible for the final restoration decision.",
+        "roleB": "For the broader network architect category, BLS describes bachelor’s-level education and related IT experience as typical. That is a parent-group reference for this telecom specialty, not a hiring rule. New York’s named data communications series illustrates that capacity planning and performance evaluation can sit beside maintenance; read education and deployment authority separately.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-7",
+        "dimension": "Growth and mobility",
+        "roleA": "A support specialist can deepen service ownership or move toward network planning by learning to frame recurring demand, compare options and distinguish engineering assumptions from observed results. Look for work where you can deliver a recurring-service summary that engineering actually receives, and later see what acceptance evidence came back.",
+        "roleB": "Engineering work can deepen into systems design, vendor technical review or network planning. It can also stay close to operations if the employer combines those duties. An effective portfolio explains what was assumed, what evidence changed the recommendation, and who owned the final tradeoff when schedule, cost, coverage and reliability pointed different ways.",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "Network planning and maintenance can appear under a single state title. ",
+      "linkLabel": "New York Data Communications classification",
+      "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=0815430F",
+      "suffix": " lists both. Read who owns acceptance and the work you would actually inherit."
+    }
+  },
+  "incident": {
+    "title": "A branch asks for an upgraded service after a recurring slowdown",
+    "summary": "A simulated library keeps support and engineering records distinct after a shift resolves reported service degradation. Users want to know whether a temporary recovery means the selected room can serve an afternoon crowd.",
+    "triggerLabel": "Trigger: ",
+    "triggerBody": "Support has repeated time-window observations. A planning memo points to an FCC mobile map reference and an independent fixed-location availability record.",
+    "triggerCaveat": "The map information answers reporting questions about availability. It gives no indoor performance measurement for the room.",
+    "rows": [
+      {
+        "stage": "Document the observed service",
+        "roleLabel": "Computer Network Support Specialists",
+        "tone": "roleA",
+        "verifiedFacts": "The agreed follow-up checks confirm scoped service for the observed users and period.",
+        "openGaps": "Whether all branches share the same pattern or a higher future load can be served.",
+        "actionAndApproval": "The service owner approves the scoped status and the assigned operator records it. Support transfers the observation history to engineering."
+      },
+      {
+        "stage": "Specify the acceptance condition",
+        "roleLabel": "Telecommunications Engineering Specialists",
+        "tone": "roleB",
+        "verifiedFacts": "The FCC reference separates modeled mobile coverage and fixed availability; neither gives this room an indoor reading.",
+        "openGaps": "Demand, indoor conditions and the performance target the library wants to fund.",
+        "actionAndApproval": "The specialist drafts a capacity and coverage evidence plan. The engineering owner approves it, and the designated delivery group provides observations under that plan."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Keep coverage evidence aligned with the decision",
+    "recoveryAcceptanceCriteria": "The recovery record has the scoped follow-up and named service owner. The engineering acceptance record states the intended location, time and service requirement, with evidence that can be compared to it. Keep unknown indoor conditions visible until the assigned people have accepted the agreed evidence.",
+    "defenseLayerNote": "The FCC describes what the public map reports and how mobile areas are modeled. The engineering team separately decides which observations a building-specific service decision requires."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay, job grades and credentials",
+    "summary": "Compare U.S. employee wage distributions and then build a cash and work-schedule comparison for the specific job level you can enter.",
+    "salaryHeading": "How the wages compare",
+    "salaryBody": "Network support’s 90th percentile is above the broader network architect row’s 25th but below its median. That overlap is real for the survey rows. The architect row does not isolate telecom engineering specialists. May 2025 U.S. Bureau of Labor Statistics OEWS annual percentiles (10th, 25th, 50th, 75th, 90th) are $47,120, $58,240, $76,220, $98,750, $127,780 for Computer Network Support Specialists (15-1231) and $79,900, $104,620, $134,050, $168,200, $202,680 for Computer Network Architects (15-1241). All figures are USD per year. OEWS covers employee straight-time gross wages, including certain incentives, and excludes overtime pay, shift premiums, nonproduction bonuses, employer benefits and self-employment. These are broad occupational benchmarks where named. Their arithmetic difference describes the published groups and cannot isolate a pay gap between these career titles. Statewide medians for the same rows are $79,190 and $158,870 in California, and $77,540 and $140,390 in New York. Each is a state example; city, grade and schedule can change a real comparison.\n\nNetwork support can be paid hourly or on salary, with standby, callback or shift provisions in the employer’s written terms. Engineering work can be salaried by scope and level or paid through a defined consulting or contract arrangement. Travel, site-per-diem and planned evening work change take-home cash and time. The exact structure depends on who employs you and the project. For employees covered by the federal overtime provision and classified nonexempt, the usual baseline is 1.5 times the regular rate after 40 hours in a workweek.\n\nCompare a shorter support program with a degree-plus-experience path using net tuition after grants, loan costs, and the points when paid support or supervised engineering work might actually start. At year five list cumulative cash, working months, study costs and remaining debt. Compare actual job offers separately at the same city and level. Price guaranteed cash and written variable terms; include travel nights, reimbursement, hours, benefits and gaps between contracts. The parent wage series offers market orientation before you do this narrower comparison.",
+    "certs": [
+      {
+        "name": "Cisco CCNA",
+        "officialScope": "Cisco’s certification covers networking fundamentals and related concepts.",
+        "workplaceBoundary": "A hiring signal for networking knowledge. An employer assigns access, supervision and change authority separately.",
+        "verificationTips": "Match the exam topics to the named assignment and ask which next role or pay grade recognizes the credential.",
+        "officialLinks": [
+          {
+            "label": "Cisco CCNA certification",
+            "href": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html",
+            "note": "Credential exam scope and official certification information."
+          }
+        ]
+      },
+      {
+        "name": "Civil-service classification",
+        "officialScope": "California and New York designate grades and publish minimum qualifications for specific IT classifications.",
+        "workplaceBoundary": "A class or qualifying exam can determine eligibility for those public positions. The assignment and delegated authority come from the hiring organization.",
+        "verificationTips": "Read both minimum qualifications and the posting’s duty statement. The same broad IT title may be attached to different specialties.",
+        "officialLinks": [
+          {
+            "label": "CalCareers Information Technology Specialist I exam bulletin",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=5621",
+            "note": "California classification 1402. Scope and alternative minimum qualifications."
+          },
+          {
+            "label": "New York IT Specialist 1 and 2 classification",
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=0815200FMinimum",
+            "note": "Class scope and open-competitive education or experience alternatives."
+          }
+        ]
+      },
+      {
+        "name": "Professional engineering authority when required",
+        "officialScope": "State law determines when regulated engineering and signing authority require a professional engineering license. Both California and New York define scope in statute, with separate exceptions or authorizations.",
+        "workplaceBoundary": "An internal acceptance of service evidence does not grant authority to seal a regulated design. California’s communications exemptions apply to specified work and roles. New York requires statutory authorization for covered professional engineering.",
+        "verificationTips": "Check the exact work, jurisdiction, employer and required signatory before treating internal approval as sufficient.",
+        "officialLinks": [
+          {
+            "label": "California 2026 Professional Engineers Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf#page=19",
+            "note": "Sections 6746–6746.1, specified communications exceptions with limits on civil practice and protected titles."
+          },
+          {
+            "label": "New York Education Law Article 145 §7202",
+            "href": "https://www.nysenate.gov/legislation/laws/EDN/7202",
+            "note": "Professional engineering and protected title require a license or other authority under Article 145."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Details to verify in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Coverage",
+        "question": "Which periods are regular, and which are rotation, callback or scheduled change time?"
+      },
+      {
+        "label": "Level",
+        "question": "Which deliverable, responsibility or worked example demonstrates the level used in the offer?"
+      },
+      {
+        "label": "Nonbase terms",
+        "question": "How do overtime classification, bonus timing, benefits and training support appear in writing?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Decide whether you want the service or the design problem",
+    "summary": "Judge the artifacts you can produce and the disruptions you can accept separately.",
+    "skillsHeading": "Skills you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "label": "Write a useful service history",
+        "summary": "Tie observations to time and location, and leave untested conditions visible.",
+        "interviewQuestions": [
+          "Who uses the history for the next engineering decision?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "skill-1",
+        "label": "Specify acceptance evidence",
+        "summary": "Name the requirement, evidence source, scope and threshold owner.",
+        "interviewQuestions": [
+          "Who decides that a vendor artifact satisfies a requirement?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "skill-2",
+        "label": "Read coverage assumptions",
+        "summary": "Distinguish a fixed availability indicator from a modeled mobile area.",
+        "interviewQuestions": [
+          "What coverage or service-performance evidence is required for a real site?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can accept",
+    "conditionsOptions": [
+      {
+        "id": "condition-0",
+        "label": "Variable service volume",
+        "summary": "Ticket arrivals may set your day’s pace.",
+        "interviewQuestions": [
+          "How is queue coverage handled during planned fieldwork?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "condition-1",
+        "label": "Site and vendor coordination",
+        "summary": "The work can require travel, planned access and multiple review rounds.",
+        "interviewQuestions": [
+          "Which group owns permissions, escort and acceptance scheduling?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "condition-2",
+        "label": "Long time to see a result",
+        "summary": "The approval and procurement steps can extend well beyond a design recommendation.",
+        "interviewQuestions": [
+          "Will I own the design through acceptance or hand it off at approval?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Support: Which observations and groups let the service owner accept a recovery update, and who receives recurring issues?",
+      "Telecom: Which traffic, coverage or vendor delivery assumptions will I be responsible for defending when a design goes for approval?"
+    ],
+    "crossTrackNote": "A reader who likes making uncertainty visible in an availability record may enjoy support. A reader who wants to resolve uncertainty before setting design or purchasing conditions may prefer engineering.",
+    "offlinePrintHint": "Print the work conditions and take one concrete question into an informational interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Write a support update or a coverage evidence request",
+    "summary": "Choose one track and spend five minutes writing a short handoff. The complete simulated record is below. You can use paper or a local text document. The original is for reference.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "FCC National Broadband Map data guide",
+        "href": "https://help.bdc.fcc.gov/hc/en-us/articles/13532984820379-What-s-on-the-National-Broadband-Map",
+        "note": "About the Data defines fixed availability and modeled mobile coverage."
+      },
+      {
+        "label": "New York Data Communications classification",
+        "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=0815430F",
+        "note": "Capacity planning, performance evaluation and maintenance in one state class series."
+      }
+    ],
+    "factSummaryHeading": "Case facts: ",
+    "factSummary": "Simulated library snapshot at 3:20 p.m. Pacific Tuesday. Between 3:00 and 3:20 p.m., three of five designated branch desks confirmed service on an existing connection. Two have no result. A planning sheet for a proposed reading room lists one fixed location with provider-reported availability and one modeled outdoor mobile coverage area. There are no indoor measurements or usage records for the proposed room.\n\nThe service owner approves a status change and the duty operator records it. The engineering owner approves an evidence request and the planning coordinator records and routes the approved request. The FCC public carrier map reports fixed availability by location and models mobile coverage outdoors or in a vehicle.",
+    "taskA": {
+      "title": "Track A · Branch status",
+      "instruction": "Write a service desk update that carries the observation time, scope and missing results. Keep the proposed reading room out of the recovery claim. Say who can approve the scoped status and who records it."
+    },
+    "taskB": {
+      "title": "Track B · Indoor evidence request",
+      "instruction": "Write a brief evidence request for the reading room decision. Include the service observation and name exactly what the two map rows support. Identify the missing evidence and who authorizes and routes the request."
+    },
+    "rubricTitle": "Check your handoff",
+    "rubricPassRule": "Pass all common items and all items for your chosen track. Leave the other track unchecked.",
+    "rubricItems": [
+      "Common: State Tuesday 3:20 p.m. Pacific, three of five desks and two without a result.",
+      "Common: Leave indoor room performance unknown.",
+      "Track A: Limit recovery to the existing service observation.",
+      "Track A: Use the service owner and duty operator roles.",
+      "Track B: Separate fixed reported availability from modeled outdoor mobile coverage and ask for scoped indoor evidence.",
+      "Track B: Use the engineering owner and planning coordinator roles."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "As of Tuesday 3:20 p.m. Pacific, three of five desks confirmed existing service during 3:00–3:20 and two checks have no result. Keep those two checks pending. The proposed reading room’s indoor performance is unknown and belongs to the separate planning record. Send this bounded service note to the service owner for approval. Once authorized, the duty operator records the status and keeps follow-up open for the desks without an observation.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "At 3:20 p.m. Pacific Tuesday, three of five desks on existing service confirmed access and two had no result. The fixed row reports availability for its location. The mobile row models outdoor coverage. Neither establishes indoor performance in the proposed reading room. Request an approved indoor observation with an agreed time, room and service criterion. The engineering owner approves the request, and the planning coordinator documents and routes it under that approval."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "If both roles are on your list, capture a question about whether you will own only recovery evidence or also prepare requirements and evaluate delivery.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Name the kinds of work you want to investigate across more than one job family.",
+        "purposeHint": "Start here when the work activities themselves are still unclear.",
+        "ctaLabel": "Explore work interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Explore which work activities, work style and work conditions deserve a closer look.",
+        "purposeHint": "Use this when the two jobs are clear and the day-to-day conditions are your open question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Career comparison tool",
+        "description": "Place another pair side by side after narrowing the kind of work you want.",
+        "purposeHint": "Use it when one role stays on your list and you have a different second choice.",
+        "ctaLabel": "Compare another pair",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next action",
+        "meta": "Worksheet",
+        "tone": "roleB",
+        "title": "Career interest worksheet",
+        "description": "Capture one example of work you enjoyed and one question to ask in an interview.",
+        "purposeHint": "Use it when you want a written action for the next conversation.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Computer Network Support Specialists",
+        "href": "/en/career/jobs/computer-network-support-specialists"
+      },
+      {
+        "label": "Telecommunications Engineering Specialists",
+        "href": "/en/career/jobs/telecommunications-engineering-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "q1",
+      "question": "How do I compare network support pay with a telecom engineering offer?",
+      "answer": "Support terms may include hourly base, staffed rotation or callback compensation. An engineering offer can specify a professional grade, project responsibility, incentive or travel terms. Look for documented progression that recognizes complex service ownership or the ability to deliver accepted specifications. A low-growth assignment can be routing tickets only or reformatting vendor documents without evaluating them. Compare same-market, same-level base, paid hours, ordinary and travel expenses, time off, contingent pay and benefits. Avoid turning the broader architect benchmark into specialty pay."
+    },
+    {
+      "id": "q2",
+      "question": "What can software automate in 2026?",
+      "answer": "Azure Monitor Workbooks can combine data views and present a consistent picture of selected service observations. That can save repeated report assembly during support coverage and make engineering inputs easier to read. The human still checks time, scope and whether the selected records represent the demand in question. A chart of current conditions cannot assign a design requirement or accept a vendor’s evidence. Engineers and the service owner have to document those decisions under their own approved process."
+    },
+    {
+      "id": "q3",
+      "question": "What is a practical transition from support to telecom design work?",
+      "answer": "Start with a recurring-service summary and add a design requirement a reviewer can check. State the target population, performance question and how an improvement would be accepted. New York’s Data Communications series provides one public work example where design, maintenance and performance evaluation coexist. It suggests useful language for a skills portfolio. It does not mean every employer offers that progression or that one experience route confers engineering sign-off."
+    },
+    {
+      "id": "q4",
+      "question": "Does FCC map coverage prove a carrier works indoors?",
+      "answer": "Use the correct data description before drawing any decision from the map. For fixed broadband, the map reports location availability. For mobile, the area comes from propagation modeling and reflects expected outdoor or in-vehicle conditions under defined assumptions. The FCC explicitly excludes indoor mobile availability from this map representation. Ask for evidence tied to the indoor location and intended use before specifying service or judging an upgrade."
+    },
+    {
+      "id": "q5",
+      "question": "Does a telecom engineering title itself authorize design or commissioning?",
+      "answer": "A telecom job title and internal delegation do not authorize regulated engineering or grant signing or sealing rights. An employer can delegate capacity studies and supplier acceptance. For professional engineering, California §§6746–6746.1 exempt specified communications work, with limits on protected titles and no civil-engineering exemption under §6746.1. New York requires a license or other statutory authorization for the practice covered by Education Law Article 145. Confirm which rule and designated signatory apply to the actual assignment."
+    },
+    {
+      "id": "q6",
+      "question": "Which direction works better if I like troubleshooting?",
+      "answer": "Choose a support assignment if you want to stay close to immediate service impact and covered users. Choose an engineering assignment if you want to use recurring problems to set design requirements or acceptance targets. Some jobs include both. Ask how time was actually split during a recent change and incident, then assess whether you want the decisions that remained open after the troubleshooting ended."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations, standards and workplace examples",
+      "links": [
+        {
+          "label": "O*NET Computer Network Support Specialists tasks",
+          "href": "https://www.onetonline.org/link/summary/15-1231.00#Tasks",
+          "note": "Work tasks, related titles and preparation. The fixed career is identified by the FermatMind slug."
+        },
+        {
+          "label": "O*NET Telecommunications Engineering Specialists tasks",
+          "href": "https://www.onetonline.org/link/summary/15-1241.01#Tasks",
+          "note": "Work tasks, related titles and preparation. The fixed career is identified by the FermatMind slug."
+        },
+        {
+          "label": "BLS Computer Support Specialists",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/computer-support-specialists.htm",
+          "note": "Network support rows, schedule, preparation and certification."
+        },
+        {
+          "label": "Cisco CCNA certification",
+          "href": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html",
+          "note": "Credential exam scope and official certification information."
+        },
+        {
+          "label": "CalCareers Information Technology Specialist I exam bulletin",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=5621",
+          "note": "California classification 1402. Scope and alternative minimum qualifications."
+        },
+        {
+          "label": "California Department of Technology hiring guide",
+          "href": "https://www.cdt.ca.gov/wp-content/uploads/2023/02/CDT-Career-Opportunities-Guide.pdf#page=4",
+          "note": "Pages 4–5 show nine classes and six domains."
+        },
+        {
+          "label": "New York IT Specialist 1 and 2 classification",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=0815200FMinimum",
+          "note": "Class scope and open-competitive education or experience alternatives."
+        },
+        {
+          "label": "BLS Computer Network Architects",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/computer-network-architects.htm",
+          "note": "Broader SOC context. The exact telecom specialty is separately identified in O*NET."
+        },
+        {
+          "label": "FCC National Broadband Map data guide",
+          "href": "https://help.bdc.fcc.gov/hc/en-us/articles/13532984820379-What-s-on-the-National-Broadband-Map",
+          "note": "About the Data defines fixed availability and modeled mobile coverage."
+        },
+        {
+          "label": "New York Data Communications classification",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=0815430F",
+          "note": "Capacity planning, performance evaluation and maintenance in one state class series."
+        },
+        {
+          "label": "Microsoft Azure Monitor Workbooks overview",
+          "href": "https://learn.microsoft.com/en-us/azure/azure-monitor/visualize/workbooks-overview",
+          "note": "Workbooks combine permitted data sources into visual reports."
+        },
+        {
+          "label": "California 2026 Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf#page=19",
+          "note": "Sections 6746–6746.1, specified communications exceptions with limits on civil practice and protected titles."
+        },
+        {
+          "label": "New York Education Law Article 145 §7202",
+          "href": "https://www.nysenate.gov/legislation/laws/EDN/7202",
+          "note": "Professional engineering and protected title require a license or other authority under Article 145."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "Wages, hours and education cost",
+      "links": [
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "See Concepts for surveyed employment, straight-time wages and excluded premiums."
+        },
+        {
+          "label": "Computer Network Support Specialists U.S. wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/15-1231.00",
+          "note": "May 2025 annual wage columns, linked O*NET occupation and underlying OEWS population."
+        },
+        {
+          "label": "Telecommunications Engineering Specialists U.S. wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/15-1241.01",
+          "note": "May 2025 annual wage columns, linked O*NET occupation and underlying OEWS population."
+        },
+        {
+          "label": "Computer Network Support Specialists California wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/15-1231.00?st=CA",
+          "note": "May 2025 OEWS annual wage estimate through O*NET. State example, not a metro offer."
+        },
+        {
+          "label": "Telecommunications Engineering Specialists California wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/15-1241.01?st=CA",
+          "note": "May 2025 OEWS annual wage estimate through O*NET. State example, not a metro offer."
+        },
+        {
+          "label": "Computer Network Support Specialists New York wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/15-1231.00?st=NY",
+          "note": "May 2025 OEWS annual wage estimate through O*NET. State example, not a metro offer."
+        },
+        {
+          "label": "Telecommunications Engineering Specialists New York wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/15-1241.01?st=NY",
+          "note": "May 2025 OEWS annual wage estimate through O*NET. State example, not a metro offer."
+        },
+        {
+          "label": "BLS occupational projections and worker characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Table 1.2 distinguishes occupational education from job-specific screens."
+        },
+        {
+          "label": "U.S. Department of Labor overtime fact sheet",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay",
+          "note": "Federal overtime baseline for covered nonexempt employees."
+        },
+        {
+          "label": "Federal Student Aid offer worksheet",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Use grants and scholarships to calculate net price and track borrowing separately."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Optional portfolio work",
+    "title": "Build a service file or a telecom planning portfolio",
+    "summary": "Use the free FCC guide, New York class specification and Microsoft reporting documentation. Build a portfolio from static practice inputs without touching a network or site.",
+    "tracks": [
+      {
+        "id": "track-0",
+        "title": "Computer Network Support Specialists",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use O*NET support tasks to create a service timeline for a practice branch system. Label sites and time windows so the reviewer can distinguish observed from unobserved service."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the publicly documented distinction between provider and customer service scope to sketch a paper handoff chart. Name both owners, the evidence exchanged and a handoff trigger."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Using the Microsoft Workbooks overview, sketch a summary of three recurring support incidents. Include date ranges and service denominators so an engineer can compare them."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Design a field visit summary from invented observations in two rooms. Record who made each observation and which location evidence is still missing before the project team can use it."
+          }
+        ]
+      },
+      {
+        "id": "track-1",
+        "title": "Telecommunications Engineering Specialists",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the FCC map guide and create a claim-evidence table. Include fixed, modeled outdoor mobile and unknown indoor rows, each with a clearly bounded use."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the New York public data communications class description to build a capacity requirements sheet for a practice office. Define a time window, user groups and two scenarios requiring acceptance evidence."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compare two invented vendor proposals on paper. Record the same requirements for both, one firm difference and two unresolved assumptions. Identify the role that can choose the option."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write an acceptance memo and an evidence inventory for a new case using the published FCC and role definitions. Include one known criterion, an open indoor claim and a signed-off decision field."
+          }
+        ]
+      }
+    ]
+  }
+}

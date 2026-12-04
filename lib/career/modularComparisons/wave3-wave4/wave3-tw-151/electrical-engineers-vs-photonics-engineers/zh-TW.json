@@ -1,0 +1,596 @@
+{
+  "pairId": "electrical-engineers-vs-photonics-engineers",
+  "locale": "zh-TW",
+  "title": "電機工程師 vs 光電研發工程師：光功率換算差 20 µW，能當驗收依據嗎",
+  "description": "以光收發模組送審夾看光學量測與電機驗收各缺的證據，再核臺灣薪資和入行。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "光收發模組送審夾 O23 裡，核准圖冊是 R6，讀出佐證仍為 R5。光電側兩筆光功率換算差 20 µW，第二筆距離與共同標準未給，效能差與合格都待證。電機工程師管讀出板和驗收附件能否對上核准圖。光電研發工程師查兩筆量測是否用了可比的條件。若你更想對整機交件負責，先看電機；若想把量測差異的真正來源查清楚，先看光電研發。",
+    "roleA": {
+      "badgeTitle": "電機工程師",
+      "riasecLabel": "何倫 RIC",
+      "aliases": "電機工程師、硬體設計或電氣驗證",
+      "keywords": "讀出板、驗收、圖冊、版本覆核"
+    },
+    "roleB": {
+      "badgeTitle": "光電研發工程師",
+      "riasecLabel": "何倫 RIC",
+      "aliases": "光電研發工程師、光學研發、矽光子驗證",
+      "keywords": "光功率、毫瓦、微瓦、距離、量測條件"
+    },
+    "interviewBoundaryTitle": "還有哪一處需要本人負責",
+    "interviewBoundaryQuestions": [
+      "電機設計放行時，你簽哪一頁、量測證據誰能覆核？",
+      "光學職缺會讓你定義距離和測試條件，還是只讀既有報告？"
+    ],
+    "riasecBoundaryNote": "兩職的何倫簡碼相近，參考偏好的活動。以驗收欄和量測條件的實際責任來做最後判斷。"
+  },
+  "topology": {
+    "title": "一張送審夾分出兩條證據鏈",
+    "summary": "先查圖冊改版是否反映在讀出板佐證，另查兩筆報告有沒有共同條件。主管最需要可重查的附件位置。",
+    "ariaLabel": "光收發模組左側看圖面、右側看量測",
+    "leftZoneTitle": "電機留下板件到核准圖的引用",
+    "leftSteps": [
+      {
+        "title": "登記放行圖冊",
+        "detail": "留封面、圖號與原始版本資訊，另找讀出板報告附件上的引用。不同歸檔處可能各有時間。"
+      },
+      {
+        "title": "把缺頁寫清楚",
+        "detail": "讀出佐證能用於哪一版，要以原表而非摘要標籤來判。驗收頁空時留下待補責任。"
+      },
+      {
+        "title": "把待驗交設計主管",
+        "detail": "一頁寫清已核版、佐證版以及需補的驗收紀錄，再由具權責的人確定是否受理。"
+      }
+    ],
+    "centerZoneTitle": "光收發模組送審夾 O23",
+    "upperBridge": {
+      "title": "電機呈圖冊與驗收差異",
+      "line1": "讀出附件先有歸檔才談適用。",
+      "line2": "變更設計或驗收須依授權。"
+    },
+    "lowerBridge": {
+      "title": "光學呈條件與缺件",
+      "line1": "原值原單位、換算值和距離分欄。",
+      "line2": "共同條件未明就保留比較待核。"
+    },
+    "rightZoneTitle": "光電留下可並列的證據範圍",
+    "rightSteps": [
+      {
+        "title": "建立量測對照",
+        "detail": "辨識光功率和頻寬是不同量，找原件的數值、單位、量測距離與空欄。"
+      },
+      {
+        "title": "換算後續查條件",
+        "detail": "原值留存，換算只供紙面比對。兩列若缺一邊的條件，報告上不能直接寫成表現改變。"
+      },
+      {
+        "title": "提交光學主管覆核",
+        "detail": "描述同條件是否已確定及需補什麼，讓驗證主管核原始資料和判定標準。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "想對硬體交件還是光學證據負責",
+    "summary": "光電開發跨板件、光路、封裝和系統，從實際的核准權與受用部門辨別職缺。",
+    "roleAColumn": "電機工程師",
+    "roleBColumn": "光電研發工程師",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "可交付的成果",
+        "roleA": "板件與圖冊的版次追溯、介面驗收、風險列表與變更審閱紀錄。",
+        "roleB": "光學特性或頻寬等報告的可比條件、來源索引和光學驗證摘要。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "常見不一致",
+        "roleA": "板件改版沒更新附件頁，設計端與驗證端各採一份報告。",
+        "roleB": "看似差異的數字來自單位或場景不同；可追原條件才知道比較上限。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "主要工具",
+        "roleA": "ECAD、BOM 與圖冊版控可追型號與版次。澤群科技公開電路工程師職缺列光電測試機開發、電路製圖與跨組協調。",
+        "roleB": "量測資料表、報告版本、單位字典或圖表；有可能另需學光學設計軟體。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "一起工作的人",
+        "roleA": "設計、驗證、韌體及整機，可能另有專案或品保負責驗收。",
+        "roleB": "與光學驗證、光機整合、電路、封裝及客戶端合作。把光學與電路證據分源。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "現實代價",
+        "roleA": "一張空白驗收頁可能卡出貨；如果不習慣問對方留原記錄，日後要承擔返工。",
+        "roleB": "同一組數字可能花幾天補條件。偏好立即有結論的人應先問平均有多少覆核時間。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "作品可做什麼",
+        "roleA": "用紙面上一版和新版說明讀出板佐證的適用位置，請他人重查一次。",
+        "roleB": "用合成報告展示原值換算、空欄和不能宣稱改善的理由，另寫要補的條件。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "入職路徑",
+        "roleA": "產品或設備工作看電氣、電子設計與驗證經歷。法定角色另依適用場合。",
+        "roleB": "看光電、物理或工程背景，以及實際負責矽光、電路、光學或產品應用。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "時間與協作",
+        "roleA": "問板件送驗是誰排，幾組人同時用一件樣品，需不需要夜間向外部窗口交報告。",
+        "roleB": "問測試資源排程和資料整理時數；光電職稱不保證能長期在研發端。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "兩個欄位缺口，各交一份核對摘記",
+    "summary": "接收 O23 後，同一封面保留收件。改版與量測條件由不同人追，範圍沒有交疊。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "十一時三十分的 O23 收件，圖冊已核為 R6。",
+    "triggerCaveat": "合成案例。各軌只閱獲准附件，沒有正式驗收、設備操作或發行。",
+    "rows": [
+      {
+        "stage": "圖冊端",
+        "roleLabel": "電機工程師",
+        "tone": "roleA",
+        "verifiedFacts": "核准圖冊 R6，讀出佐證 R5，驗收頁空。",
+        "openGaps": "R6 佐證與驗收結果未知。",
+        "actionAndApproval": "列待驗證明給電機設計主管。"
+      },
+      {
+        "stage": "光學端",
+        "roleLabel": "光電研發工程師",
+        "tone": "roleB",
+        "verifiedFacts": "0.40 mW 的距離 5 cm，380 µW 的距離空白。",
+        "openGaps": "第二筆距離和共同合格標準都未給，效能差及合格待證。",
+        "actionAndApproval": "保留轉換及條件對照，交光學驗證主管。"
+      },
+      {
+        "stage": "交件前",
+        "roleLabel": "兩位主管",
+        "tone": "roleB",
+        "verifiedFacts": "收件的兩份記錄各有來源。",
+        "openGaps": "兩份缺證仍未補，取得日未定。",
+        "actionAndApproval": "各自覆核，仍維持待核。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "下一個可覆核版本應做到",
+    "recoveryAcceptanceCriteria": "圖號與讀出佐證有配對依據。光學兩筆都留原單位及量測條件。合格判定與補件由具權責的人確認。",
+    "defenseLayerNote": "摘要可以同桌核，但只有封面資訊可共用。光學委託報告與硬體原附件各自保留。"
+  },
+  "payAndCerts": {
+    "title": "光學與電機的臺灣薪資能比到哪",
+    "summary": "先從同一製造子業的正式列看平均。光電研發可能含電路、光學或整合，詳細職務未必落在同一統計列。",
+    "salaryHeading": "全體與電子零組件製造業",
+    "salaryBody": "勞動部 114 年職類別薪資調查。表 3 工業及服務業全體的電機、電子工程師有 143,816 人，114 年 7 月平均經常性薪資 75,649 元，113 年全年平均薪資所得 140.6 萬元，均為新臺幣。同表光學工程師有 4,516 人，兩項平均為 69,890 元及 112.1 萬元。表 5 電子零組件製造業同期間、單位的兩項平均，電機、電子工程師是 54,509 人、82,498 元及 184.1 萬元，光學工程師是 2,867 人、74,900 元及 124.8 萬元。人數與月均是 114 年 7 月底在職的全時受僱員工，年均是 113 年全年均在職的全時受僱員工。全年薪資所得含本薪、符合口徑的績效、年終獎金及津貼，排除加班費與免稅額度內的伙食津貼。政府機關、小學以上各級公私校、兼職及自營不在調查內。研究職與公部門任用另核。這兩列無法拆出固定光電研發及純電機的同城精確薪差。\n\n若電機要參與硬體出貨或客訴，問加班、聯繫外地同仁的時段與到場津貼。若光電多在實驗室或技術支援，問固定補助和輪值，研究計畫的績效給付是否保證。一般固定工時與委外工程支援都有可能，取決於職缺。\n\n同城、同職等、同雇用、同工時，先用固定月薪 × 保證月數＋全年固定津貼算保底年額，再除以全年約定工時比較。外勤、跨班交接與臨時待命另列，對照產品責任及長期福利。把固定津貼與條件給付列兩行，問是否須自行培訓、出差如何報支、用人主管什麼時候按主責升等。工作若高度集中在貼圖、抄數值及交件行政，也問誰實際核可比條件。",
+    "certs": [
+      {
+        "name": "電機工程職缺與特定法定角色",
+        "officialScope": "一般電機工程師依職缺任用。《電業法》及《用電場所及專任電氣技術人員管理規則》規定，裝有電力設備的受電場所，特高壓應置高級電氣技術人員，高壓應置中級。裝有電力設備、低壓受電且契約容量達 50 瓩的工廠、礦場或供公眾使用建築物置初級。依法也可委託合格用電設備檢驗維護業，並向地方主管機關辦理登記。",
+        "workplaceBoundary": "高級可憑電機技師資格或規則所列甲級技術士，中級可憑甲種電匠、所列乙級技術士或高級資格，初級可憑乙種電匠、所列丙級技術士或上級資格。依《電業法》及《電業設備及用戶用電設備工程設計及監造範圍認定標準》，主管機關所定範圍的設計及監造由依法登記執業的電機技師或相關專業技師辦理。所定範圍外由電機技師或電器承裝業辦理。工程若僅供該政府機關或公營事業機構自用，可由該機關或機構內依法領有電機技師或相關專業技師證書的人員辦理設計及監造。考試資格、執業及內部驗收各有要求。",
+        "verificationTips": "拿一頁硬體版次和驗收摘要，問職缺哪一種責任計入職等。",
+        "officialLinks": [
+          {
+            "label": "電業法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030011"
+          },
+          {
+            "label": "用電場所及專任電氣技術人員管理規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130071"
+          },
+          {
+            "label": "電業設備及用戶用電設備工程設計及監造範圍認定標準",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130020"
+          },
+          {
+            "label": "考選部技師考試規則修正附件",
+            "href": "https://wwwc.moex.gov.tw/main/controls/wHandEditorExtend_File.ashx?Fun=Menu&file_id=1664&item_id=235&menu_id=235#page=11"
+          }
+        ]
+      },
+      {
+        "name": "光電量測與研究支援",
+        "officialScope": "工研院矽光子量測實驗室分光學特性、頻寬及眼圖等服務。中研院一則招募別列系統開發、檢測或技術文件。",
+        "workplaceBoundary": "研究助理、產品工程與光學驗證的要求不同。實驗室服務範圍不可視作所有雇主的准用範圍。",
+        "verificationTips": "面談核量測讀權、會否負責規格與測試方法、資料如何留痕。各公司設備安全訓練另問。",
+        "officialLinks": [
+          {
+            "label": "工研院矽光子量測實驗室",
+            "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=1034737430724246504&MmmID=1036461235100031417&SiteID=1"
+          },
+          {
+            "label": "中研院原分所研究助理公告",
+            "href": "https://www.sinica.edu.tw/tw/recruitment_content/53/12218"
+          },
+          {
+            "label": "標檢局國家度量衡標準實驗室",
+            "href": "https://www.bsmi.gov.tw/bsmiGIP/wSite/ct?ctNode=8972&mp=111&xItem=90402"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "從兩組原證問起",
+    "interviewChecklistQuestions": [
+      {
+        "label": "驗收",
+        "question": "未交新版佐證要誰查回文件，誰可以先退補？"
+      },
+      {
+        "label": "量測主責",
+        "question": "光電研發是否需定義可比條件，或僅整理已出的量測結果？"
+      },
+      {
+        "label": "待遇",
+        "question": "固定薪與有條件的輪班、外勤和專案績效如何列入總報酬？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "桌面作品",
+    "title": "四週做圖冊索引與光學報告讀法",
+    "summary": "紙上可完成。參考標檢局追溯與工研院公開分類，再用 O23b 加一個缺欄問題。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "建讀出證據追溯",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "從 O23 分 R5 佐證與 R6 已核圖，留空白驗收頁。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀標檢局國家度量衡標準實驗室業務一的校正追溯、報告版本及不確定度。離線另做合成「板件 X2、量測摘要標 V1、校正日期已列但不確定度未附」的追溯表。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "O23b 電機卡「R6 新增讀出佐證，只附前兩頁，驗收仍空」。保留 R5 舊件並標待驗。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交圖冊索引、可查來源及批准待核，讓同伴找缺的是驗收頁還是附件。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "做光學報告比較表",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "從 O23 各記兩筆光功率原值、單位、換算、欄位空缺。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀工研院矽光子量測實驗室「檢測服務說明」的光學特性、模組頻寬兩類。離線新卡 A 是「光學特性」、B 是「頻寬」；未給數值、同模組身分未知。做兩張分類卡，說明不能並成同一量。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "O23b 光電卡「380 µW 距離補為 6 cm，合格標準未知」。編一列原條件和補條件，保留比較限制。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交兩張分類卡及 O23 比對續頁，讓同伴覆核換算、距離與合格權責。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "先想你願意卡在哪一類問題上",
+    "summary": "你能做哪件，以及需要什麼工時條件，先各寫一條。",
+    "skillsHeading": "想累積的證據",
+    "skillsOptions": [
+      {
+        "id": "drawing",
+        "track": "roleA",
+        "label": "能查圖冊和附件對應",
+        "summary": "維持一筆圖冊主檔與兩份日期不同的佐證，留誰能核驗收。",
+        "interviewQuestions": [
+          "板件版本和設備標籤總是同步嗎，落後時找誰？"
+        ]
+      },
+      {
+        "id": "assembly",
+        "track": "roleA",
+        "label": "能讓驗收紀錄流到正確窗口",
+        "summary": "按交件流程保留退補日期、覆核責任及產品影響，讓整機看懂。",
+        "interviewQuestions": [
+          "會參與驗收，還是只整理舊測試結果？"
+        ]
+      },
+      {
+        "id": "condition",
+        "track": "roleB",
+        "label": "能辨識單位之外的變數",
+        "summary": "用紙面轉換，提醒距離及共同條件仍未給，而非直接說效能下降。",
+        "interviewQuestions": [
+          "誰負責記錄光學條件與訓練？"
+        ]
+      },
+      {
+        "id": "scope",
+        "track": "roleB",
+        "label": "能向下游說清可看範圍",
+        "summary": "對不同職務摘出允許讀的資訊，引用原報告與版次。",
+        "interviewQuestions": [
+          "客戶會看到哪些報告，誰覆核公開版？"
+        ]
+      }
+    ],
+    "conditionsHeading": "考慮到的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "ship",
+        "track": "roleA",
+        "label": "可接受交件前反覆覆核",
+        "summary": "跨團隊卡時間時仍需說清未核頁及風險。",
+        "interviewQuestions": [
+          "若尚未覆核，產品有沒有指定決策人？"
+        ]
+      },
+      {
+        "id": "travel",
+        "track": "roleA",
+        "label": "接受必要出差或客戶驗收",
+        "summary": "可能需要與其他地點同仁協調，查時區、交通與支援是否算工時。",
+        "interviewQuestions": [
+          "每次到場長度、值班補休和備援如何安排？"
+        ]
+      },
+      {
+        "id": "queue",
+        "track": "roleB",
+        "label": "接受儀器排隊或報告等待",
+        "summary": "無法立刻補條件時先把能溝通的差異寫成可追的文字。",
+        "interviewQuestions": [
+          "安排測試的權限在本職還是別組？"
+        ]
+      },
+      {
+        "id": "bounds",
+        "track": "roleB",
+        "label": "願意先保留觀察再追解釋",
+        "summary": "不急著給好壞結論，仍可讓主管知道下一步查報告的地方。",
+        "interviewQuestions": [
+          "條件不同時，主管會要求怎樣寫進對外摘要？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "可否看兩張去識別證明，哪一張隨板件版次更新？",
+      "光學條件能否查原來源，誰能決定重做？"
+    ],
+    "crossTrackNote": "遇兼做電路與光學的職務，問整機驗收、量測排程及不可接觸的資料由誰管理。",
+    "offlinePrintHint": "面試只帶合成的 O23 圖冊索引或比較表，讓對方試著按你留的條件重算。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜光功率能換算，驗收還要哪一頁",
+    "summary": "任選一軌。讀共同封面 O23 十一時三十分收件，以及本軌附件，寫待核草稿。題面給的是合成值。保留原值、單位和各項未知。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "工研院矽光子量測實驗室",
+        "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=1034737430724246504&MmmID=1036461235100031417&SiteID=1"
+      },
+      {
+        "label": "標檢局國家度量衡標準實驗室",
+        "href": "https://www.bsmi.gov.tw/bsmiGIP/wSite/ct?ctNode=8972&mp=111&xItem=90402"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "工研院原頁分光學特性與頻寬服務，標檢局說明量測版本與追溯。離線畫兩欄供圖面覆核、兩欄放數字與量測條件。題內一毫瓦等於一千微瓦。\n\n電機附件載核准圖冊 R6，讀出佐證 R5、驗收頁空。光電附件載 0.40 mW（5 cm）及 380 µW（距離欄空白）。\n\n未給共同合格標準及第二筆距離。電機設計主管核圖冊與驗收，光學驗證主管核條件；不得跨讀附件、改狀態或發正式結論。",
+    "taskA": {
+      "title": "交圖冊版次差異",
+      "instruction": "找到兩個版次和驗收頁，留原貌並指定查哪份證據。"
+    },
+    "taskB": {
+      "title": "交兩筆光學對照",
+      "instruction": "先換算到微瓦並列差值，再寫可否比與缺什麼。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：寫 O23、十一時三十分、只用本軌附件。",
+      "共用：保留原資料與待核，沒有正式驗收。",
+      "A軌：圖冊 R6 與佐證 R5，驗收頁空。",
+      "A軌：缺 R6 對應證明，交電機設計主管。",
+      "B軌：0.40 mW 是 400 µW，比 380 µW 多 20 µW。",
+      "B軌：第一筆 5 cm，第二距離及共用標準未知，交光學驗證主管。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "O23 十一時三十分收件，我只用電機附件。已核圖冊 R6，讀出佐證在 R5，驗收頁仍空。舊附件可留原框架，還欠 R6 對應佐證及驗收結果。我把版次、空頁位置和原件來源編入差異單，交電機設計主管核應補的資料與驗收權責。保持待核，不改圖冊，也未宣布驗收完成。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "O23 十一時三十分只看光電附件。第一筆 0.40 mW 換成 400 µW，較第二筆 380 µW 多 20 µW。第一筆標 5 cm，第二筆距離空白，共用合格標準也未給。只記算術差，不判效能升降，保留兩筆原值與來源，交光學驗證主管核量測條件與標準，原狀態待核。把條件空欄單獨標出，供下次回件覆核。"
+  },
+  "tools": {
+    "title": "找能長期做的驗證工作",
+    "summary": "用自己較想追的附件和條件挑入口。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "先看工作活動",
+        "description": "用何倫整理自己愛做硬體、研究或對證。",
+        "purposeHint": "拿結果再配雇主工作內容。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "比較工作方式",
+        "description": "把資料記錄、跨組追件與驗收時間放到一張選擇表。",
+        "purposeHint": "目前作答頁與完整興趣報告範例使用簡體中文。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "另比兩份工程職",
+        "description": "再看偏物理研究、硬體設計或製造驗證的職務。",
+        "purposeHint": "保留同一組比較條件。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "記下你的待核欄",
+        "description": "用工作表留下缺件、負責人和面試要問的事。",
+        "purposeHint": "將原值與換算分開寫。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "電機工程師職業檔案",
+        "href": "/zh-TW/career/jobs/electrical-engineers"
+      },
+      {
+        "label": "光電研發工程師職業檔案",
+        "href": "/zh-TW/career/jobs/photonics-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "兩筆光功率換成同一單位就能比嗎？",
+      "answer": "單位一致可以列算術差。沒有共同距離及判定標準時，不能據差值推測模組變好或變差。保留條件欄等光學主管覆核。"
+    },
+    {
+      "id": "faq-2",
+      "question": "光電研發等於光學工程師嗎？",
+      "answer": "勞動部職類可做近鄰參考。實際研發職可能偏光學、讀出電路、封裝或技術支援。看職缺的交件、面試要給的證據與任用條件。"
+    },
+    {
+      "id": "faq-3",
+      "question": "2026 年 AI 可替工程師做什麼？",
+      "answer": "可做獲准檔案的單位換算、版本比對或圖表草稿。用人員回讀原報告、核共同條件、追測量來源，並由負責人驗收。模型不確認實際物理狀態。"
+    },
+    {
+      "id": "faq-4",
+      "question": "如何問光電和電機的薪資？",
+      "answer": "先問保底薪、保證月數、固定津貼、有條件獎金。釐清定級、試用後調薪與升等門檻。問工作是否主要只貼圖、抄錄量測值或轉送報告。用同城、同雇用方式、同職等及同工時的書面條件比較。"
+    },
+    {
+      "id": "faq-5",
+      "question": "公司說會有人教，能追問什麼？",
+      "answer": "請問會先教紀錄、校正資料還是產品介面，哪些部門能帶你過審閱，以及是否有分階段授權。用匿名紙卡說明你會分開讀數、條件與批准。"
+    },
+    {
+      "id": "faq-6",
+      "question": "光電面試要帶量測原始資料嗎？",
+      "answer": "先確認哪些資訊可以公開。用合成卡就能展示原值及換算、缺漏與條件，另附公開原頁位置。若雇主要求看成品驗收，請問是否能用匿名寫法表達自己的責任與證據。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "臺灣行業原表",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部完整調查表 3 全體",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部表 5 電子零組件製造業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=65"
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "title": "任用與職稱",
+      "links": [
+        {
+          "label": "電業法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030011"
+        },
+        {
+          "label": "用電場所及專任電氣技術人員管理規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130071"
+        },
+        {
+          "label": "考選部技師考試規則修正附件",
+          "href": "https://wwwc.moex.gov.tw/main/controls/wHandEditorExtend_File.ashx?Fun=Menu&file_id=1664&item_id=235&menu_id=235#page=11"
+        },
+        {
+          "label": "中研院原分所研究助理公告",
+          "href": "https://www.sinica.edu.tw/tw/recruitment_content/53/12218"
+        },
+        {
+          "label": "電業設備及用戶用電設備工程設計及監造範圍認定標準",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130020"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "光電量測與追溯",
+      "links": [
+        {
+          "label": "工研院矽光子量測實驗室",
+          "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=1034737430724246504&MmmID=1036461235100031417&SiteID=1"
+        },
+        {
+          "label": "標檢局國家度量衡標準實驗室",
+          "href": "https://www.bsmi.gov.tw/bsmiGIP/wSite/ct?ctNode=8972&mp=111&xItem=90402"
+        },
+        {
+          "label": "TAF 測試實驗室認證",
+          "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/"
+        },
+        {
+          "label": "澤群科技電路工程師 14696737",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=921870&HIRE_ID=14696737&R2=11"
+        }
+      ]
+    }
+  ]
+}

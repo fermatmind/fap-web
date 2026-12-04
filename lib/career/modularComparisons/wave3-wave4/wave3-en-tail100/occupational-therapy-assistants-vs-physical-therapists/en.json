@@ -1,0 +1,634 @@
+{
+  "pairId": "occupational-therapy-assistants-vs-physical-therapists",
+  "locale": "en",
+  "title": "Occupational Therapy Assistants vs. Physical Therapists: Who Tracks Daily Tasks and Who Evaluates Mobility?",
+  "description": "Compare U.S. OTA and PT work through a school return, separate plan owners, national wages, training routes and two paper exercises.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A student can organize the materials needed for class when someone places the bag on a bench. A separate mobility record still leaves open how the student gets to the locker. The occupational therapy assistant records the assigned bag routine and reports the conditions to a supervising occupational therapist. The physical therapist evaluates movement and interprets the mobility evidence for the PT plan.\n\nThese jobs differ by discipline and responsibility. The OTA carries out assigned occupational therapy services under supervision. The PT is a clinician who evaluates movement and function, makes PT decisions and can provide treatment. A physical therapist assistant (PTA) is a different role. The comparison here helps you choose between supervised work inside an OT plan and examination and plan responsibility inside physical therapy.\n\nHospital discharge, school participation and outpatient rehabilitation can bring the professions into contact. Each can take a different part of the same daily routine. The useful question is what record you would own, which professional reviews it and what you are expected to do when an observation falls outside the plan.",
+    "roleA": {
+      "badgeTitle": "Occupational Therapy Assistants",
+      "riasecLabel": "Holland SCR",
+      "aliases": "Occupational therapy assistant (OTA), certified occupational therapy assistant (COTA) where credentialed",
+      "keywords": "Delegated ADL activity, treatment note, cue count, supervising OT"
+    },
+    "roleB": {
+      "badgeTitle": "Physical Therapists",
+      "riasecLabel": "Holland SIR",
+      "aliases": "Physical therapist (PT), rehabilitation physical therapist where assigned",
+      "keywords": "Movement examination, gait evidence, tests and measures, PT plan of care"
+    },
+    "interviewBoundaryTitle": "Ask what you would own",
+    "interviewBoundaryQuestions": [
+      "Who reviews an OTA’s daily task notes and who is authorized to change the occupational therapy plan?",
+      "At this workplace, who owns the gait or transfer evaluation and what counts as a comparable recheck?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe work interests. Training, authorization and performance require separate evidence."
+  },
+  "topology": {
+    "title": "Separate two plans before linking the records",
+    "summary": "Make the handoff about a shared task. Record the discipline, version and owner each time evidence crosses the team.",
+    "ariaLabel": "OTA and physical therapist each have three steps, with records exchanged under separate occupational and physical therapy plans.",
+    "leftZoneTitle": "Occupational Therapy Assistants",
+    "leftSteps": [
+      {
+        "title": "Check the OT assignment",
+        "detail": "Read the current task, measurement conditions and supervision arrangement."
+      },
+      {
+        "title": "Support and observe",
+        "detail": "Carry out the assigned activity and record the start setup, cues and response."
+      },
+      {
+        "title": "Return the record",
+        "detail": "Send the dated treatment note and missing information to the supervising OT."
+      }
+    ],
+    "centerZoneTitle": "Shared return routine",
+    "upperBridge": {
+      "title": "Activity record",
+      "line1": "Materials, setup and observed performance",
+      "line2": "The PT can see what that record actually measures."
+    },
+    "lowerBridge": {
+      "title": "Mobility record",
+      "line1": "Measured route and conditions",
+      "line2": "The OTA can forward relevant evidence to the supervising OT."
+    },
+    "rightZoneTitle": "Physical Therapists",
+    "rightSteps": [
+      {
+        "title": "Examine movement",
+        "detail": "Identify the functional mobility question and record relevant tests and measures."
+      },
+      {
+        "title": "Interpret conditions",
+        "detail": "Separate observed movement from conclusions that need a comparable setup."
+      },
+      {
+        "title": "Own PT review",
+        "detail": "Document the result, keep gaps open and communicate the current PT decision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the daily work and the entry route",
+    "summary": "Read job descriptions for the amount and kind of patient or student contact, how records are reviewed and what a new hire can own.",
+    "roleAColumn": "Occupational Therapy Assistants",
+    "roleBColumn": "Physical Therapists",
+    "expandButtonLabel": "Show Training and authorization, Switching and growth",
+    "collapseButtonLabel": "Hide Training and authorization, Switching and growth",
+    "rows": [
+      {
+        "id": "out",
+        "dimension": "Main work product",
+        "roleA": "A treatment note explains what happened during an occupational therapy activity in the active plan. It can record dressing, writing or organizing materials, including what was set up, what prompts were given and how the person responded.",
+        "roleB": "A physical therapist creates examination, evaluation and plan records that may focus on gait, transfers, movement or another functional question. A progress review compares later findings to a baseline and documents the relevant conditions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "materials",
+        "dimension": "Tools and materials",
+        "roleA": "Use the plan and electronic health record (EHR), everyday task materials and documentation for the activities of daily living (ADL) or participation work assigned. A tally without descriptions of setup and cues may be difficult to interpret.",
+        "roleB": "Use the examination record, tests and measures chosen by the PT, and the documentation system. A record can specify distance, time, pace, assistance and assistive device. The 10 Meter Walk Test (10MWT) is an example of how clinics can document repeatable mobility evidence.",
+        "defaultVisible": true
+      },
+      {
+        "id": "lanes",
+        "dimension": "Settings and assignments",
+        "roleA": "Hospitals and rehabilitation programs can assign daily activity practice, with observations returned to the OT. School or outpatient work can involve a different set of materials and transitions. Ask what proportion of the evaluated job description is direct service.",
+        "roleB": "Hospitals may assign mobility evaluation and discharge coordination. Offices and outpatient clinics can have another mix of evaluation, follow-up and progress records. School PT can contribute to educational participation when needed through the appropriate program process.",
+        "defaultVisible": true
+      },
+      {
+        "id": "owner",
+        "dimension": "Plan and review authority",
+        "roleA": "The OTA participates within an assigned and supervised occupational therapy scope. Report the PT note to the supervising OT if it changes what the team needs to know. The PT’s finding itself does not revise the occupational therapy plan.",
+        "roleB": "The PT evaluates movement and determines what the measurements support within PT scope. The PT may delegate qualifying activities to a physical therapist assistant under governing rules. That delegation relationship is distinct from the OT and OTA relationship.",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "What may make the work unsustainable",
+        "roleA": "Work may involve long portions of the day spent setting up practical activities, standing or assisting as assigned, then catching up on records. Check whether there is available supervision when sessions end close together or you have to cover several locations.",
+        "roleB": "Physical work can include standing, assisting mobility, moving equipment and working around time-sensitive patient needs. Documentation and evaluation decisions can extend a busy day. Ask about assistance available and whether the schedule protects evaluation time.",
+        "defaultVisible": true
+      },
+      {
+        "id": "route",
+        "dimension": "Training and authorization",
+        "roleA": "Look for an accredited OTA program and relevant fieldwork. The BLS describes associate-level preparation for entry. Certification exam eligibility and state authorization each need attention. More years at the same workplace do not automatically lead to a new discipline’s license.",
+        "roleB": "A U.S. PT entry program generally leads to a Doctor of Physical Therapy (DPT). Check CAPTE program accreditation, clinical education and the National Physical Therapy Examination (NPTE) pathway. The state issues licensure. A specific role may add experience or mentoring expectations.",
+        "defaultVisible": false
+      },
+      {
+        "id": "change",
+        "dimension": "Switching and growth",
+        "roleA": "If you want more core responsibility, compare an assigned treatment caseload with a job mostly setting up rooms or performing transport. If your interest moves to independent evaluation, decide which profession you would want to evaluate in and compare its entry route.",
+        "roleB": "If you want a different clinical focus, compare the caseload and resources to evaluate that condition under supervision or with mentoring. OTA experience can be relevant to a PT application, but PT education, examination and licensure remain separate.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two notes reach the school team before a return",
+    "summary": "In a mock rehabilitation-to-school handoff, one note concerns getting the supplies ready. Another measures movement to the locker. A combined summary says the routine is independent without preserving the conditions.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "The OTA note starts with the backpack on a bench. The PT mark uses a pool of movement records that identify the distance but disagree about whether the same equipment was used. The next review is coming up.",
+    "triggerCaveat": "The OTA and PT can correct their own evidence. The supervising OT owns OT plan revisions. The PT owns PT interpretation and plan revisions. Actual school decisions follow the school process.",
+    "rows": [
+      {
+        "stage": "Preserve the task record",
+        "roleLabel": "Occupational therapy assistant",
+        "tone": "roleA",
+        "verifiedFacts": "The task began with the bag on a bench and the client completed the assigned step under that setup.",
+        "openGaps": "Which steps occur when the bag starts in the locker and how much prompting is required there.",
+        "actionAndApproval": "Add the confirmed setup to the handoff. Send observations and gaps to the supervising OT. Keep plan changes open unless the supervising OT records one."
+      },
+      {
+        "stage": "Review the mobility evidence",
+        "roleLabel": "Physical therapist",
+        "tone": "roleB",
+        "verifiedFacts": "Two dated entries record a route length and result.",
+        "openGaps": "The device and assistance conditions are incomplete, so the measurements may describe different tasks.",
+        "actionAndApproval": "Trace each result to its mobility record. Document what can be compared and which evidence is missing. The PT takes responsibility for the authorized mobility plan and any decision it needs."
+      },
+      {
+        "stage": "Return a usable packet",
+        "roleLabel": "Supervising OT, PT and school staff",
+        "tone": "roleA",
+        "verifiedFacts": "Each record names the discipline and observation conditions.",
+        "openGaps": "A return decision and any service or support change are separate from the observations.",
+        "actionAndApproval": "The supervising OT reviews the OTA handoff and communicates the authorized OT plan. The PT returns the mobility interpretation. School staff receive the two records with relevant next actions and any remaining review questions."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Acceptance checks for the two-record handoff",
+    "recoveryAcceptanceCriteria": "Each note should have a date, role, task condition and observed result. Preserve unknowns in the original record. An activity summary cannot settle mobility, and a mobility measurement cannot settle how someone organizes the bag. A school team should be able to see what each discipline owns and what is still open.",
+    "defenseLayerNote": "IDEA includes related occupational and physical therapy where needed for a student to benefit from special education. School programming follows the education process. Do not treat a mock record, a timed route or a treatment note as permission to change a real plan."
+  },
+  "payAndCerts": {
+    "title": "Employee wages, training costs and licenses",
+    "summary": "The national comparisons cover an assistant occupation and a therapist occupation across settings. Compare education costs and first paid work separately.",
+    "salaryHeading": "May 2025 U.S. annual wage rows",
+    "salaryBody": "The PT median exceeds the OTA 90th percentile, while the upper OTA range overlaps the lower PT range. At the 10th, 25th, 50th, 75th and 90th percentile, the May 2025 BLS OEWS annual wages were $51,490, $61,710, $72,300, $79,160 and $89,780 for Occupational Therapy Assistants (31-2011), and $77,140, $86,160, $102,760, $121,160 and $135,140 for Physical Therapists (29-1123). These exact rows use annual U.S. dollars for employees in the same period. The assistant row excludes OT aides. The $30,460 difference compares group medians. Benefits, self-employed earnings and overtime premiums are outside coverage.\n\nAn OTA or PT offer may specify a salary, hourly pay or another paid visit arrangement. Pay for cancellations, notes, training, travel and weekend coverage can differ. A PT job may assign evaluations and supervision, and an OTA job may assign a schedule of repeated visits. Clarify how responsibilities enter the pay structure. A reported reimbursement or billed rate is different from an employee’s take-home cash.\n\nCompare the OTA and DPT routes from the same starting month and through year five. Price net tuition, prerequisites, exam costs, placements, borrowing and time until paid work. During clinical education, count income only when it is supported by a schedule you can keep. Run a second version for an extra semester or a delayed state application. Normalize two actual local offers by confirmed hours, documentation and travel pay, premiums, benefits and paid leave.",
+    "certs": [
+      {
+        "name": "ACOTE and NBCOT OTA route",
+        "officialScope": "NBCOT describes COTA exam eligibility through the relevant ACOTE-accredited OTA education. State authorization comes separately.",
+        "workplaceBoundary": "The credential and enrollment date affect entry planning. Check supervision and delegated service requirements separately from eligibility.",
+        "verificationTips": "Verify the program, fieldwork schedule and timing of a state license or authorization.",
+        "officialLinks": [
+          {
+            "label": "NBCOT eligibility",
+            "href": "https://www.nbcot.org/get-certified/eligibility"
+          },
+          {
+            "label": "California Occupational Therapy regulations",
+            "href": "https://bot.ca.gov/board_activity/laws_regs/cc_regulations.shtml"
+          },
+          {
+            "label": "New York authorized OTA rules",
+            "href": "https://www.op.nysed.gov/title8/regulations-commissioner-education/part-76"
+          }
+        ]
+      },
+      {
+        "name": "PT education and National Physical Therapy Examination",
+        "officialScope": "FSBPT describes CAPTE-accredited education or a recognized equivalent and state-side eligibility. Check the PT exam level and license requirements.",
+        "workplaceBoundary": "Passing a national exam is a licensing milestone. It does not allocate a particular job or specialty.",
+        "verificationTips": "Confirm the first date you could take an assignment and how the employer treats paid onboarding.",
+        "officialLinks": [
+          {
+            "label": "FSBPT NPTE eligibility",
+            "href": "https://www.fsbpt.org/Secondary-Pages/Exam-Candidates/National-Exam-NPTE/Eligibility-Requirements"
+          },
+          {
+            "label": "New York physical therapist license requirements",
+            "href": "https://www.op.nysed.gov/professions/physical-therapists/license-requirements"
+          }
+        ]
+      },
+      {
+        "name": "California and New York records",
+        "officialScope": "California’s boards describe separate occupational therapy supervision and PT signing obligations. New York publishes OTA delegation rules and professional guidance on PT service records.",
+        "workplaceBoundary": "An OT supervises the assigned OT work in the mock case. New York also defines a licensed-physician supervision route for OTA practice. A signed PT record remains a PT record.",
+        "verificationTips": "For a particular role, verify who signs each record and who acts on a new observation.",
+        "officialLinks": [
+          {
+            "label": "California PT record sign-off",
+            "href": "https://ptbc.ca.gov/publications/law_reference_guide.pdf#page=179"
+          },
+          {
+            "label": "New York documentation guidelines",
+            "href": "https://www.op.nysed.gov/professions/physical-therapists/professional-practice/documenting-the-provision-of-services"
+          },
+          {
+            "label": "New York OT practice rules",
+            "href": "https://www.op.nysed.gov/title8/regulations-commissioner-education/part-76"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check the offer terms",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Starting assignment",
+        "question": "What substantive evaluation or treatment records would I own in my first month?"
+      },
+      {
+        "label": "Pay conditions",
+        "question": "Who pays for interrupted visits, notes, travel and supervision time?"
+      },
+      {
+        "label": "Qualification timeline",
+        "question": "Which program, exam and state steps remain before paid work can begin?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the work sample from your work preferences",
+    "summary": "Try writing one useful record. Then verify the conditions in the job rather than deciding solely from the task.",
+    "skillsHeading": "Skills I want to practice",
+    "skillsOptions": [
+      {
+        "id": "support",
+        "track": "roleA",
+        "label": "Preserve the starting setup",
+        "summary": "Write a short paper note that names the objects already placed, the assigned action and what the person actually completed.",
+        "interviewQuestions": [
+          "Which occupational therapy activities and reports would a new OTA actually handle?"
+        ]
+      },
+      {
+        "id": "route",
+        "track": "roleA",
+        "label": "Send a precise supervision question",
+        "summary": "Record the plan version and the missing condition. Ask the reviewer a question that can be answered with a source or observation.",
+        "interviewQuestions": [
+          "How are notes reviewed when the supervising OT is covering several settings?"
+        ]
+      },
+      {
+        "id": "measure",
+        "track": "roleB",
+        "label": "Read measurement conditions",
+        "summary": "Compare time or distance entries and identify which detail makes the records comparable. Keep arithmetic separate from interpretation.",
+        "interviewQuestions": [
+          "Which mobility examinations would I own and how does the team check measurement quality?"
+        ]
+      },
+      {
+        "id": "responsibility",
+        "track": "roleB",
+        "label": "Explain a decision to another discipline",
+        "summary": "Record the condition, outcome and evidence gap in words that a colleague who works on daily tasks can understand.",
+        "interviewQuestions": [
+          "How do you share PT measures with occupational therapy without losing the setup?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions I can work with",
+    "conditionsOptions": [
+      {
+        "id": "blocks",
+        "track": "roleA",
+        "label": "Sustain a day of delegated visits",
+        "summary": "Compare transition time, documentation and availability of support. Repeated tasks can still require consistent effort and attention.",
+        "interviewQuestions": [
+          "What is a recent schedule that shows both visits and time for notes?"
+        ]
+      },
+      {
+        "id": "review",
+        "track": "roleA",
+        "label": "Obtain supervision when needed",
+        "summary": "Check whether flow is stable when the supervisor has another caseload and the work may have to pause for a decision.",
+        "interviewQuestions": [
+          "Who covers a question when the assigned OT is not available?"
+        ]
+      },
+      {
+        "id": "hands",
+        "track": "roleB",
+        "label": "Check mobility workload",
+        "summary": "Consider the expected standing, lifting, route and equipment responsibilities of the particular setting.",
+        "interviewQuestions": [
+          "What assistance and coverage would I have when a mobility assessment is scheduled?"
+        ]
+      },
+      {
+        "id": "mix",
+        "track": "roleB",
+        "label": "Compare direct care and documentation",
+        "summary": "Locate the blocks used for examination, follow-up and meetings. Check which service expands when demand changes.",
+        "interviewQuestions": [
+          "How do you schedule evaluation and paperwork when a session takes longer than booked?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Ask for the paid first-month assignment, reviewer and an example of the actual documentation."
+    ],
+    "crossTrackNote": "You can choose a skill to explore without agreeing to any particular job schedule.",
+    "offlinePrintHint": "Print your questions and compare two actual openings side by side."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a school-return handoff",
+    "summary": "Choose one track. The published material explains the records. Use the mock inputs to write a note. There is no walking test or real treatment to perform.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "CMS outpatient therapy documentation",
+        "href": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/bp102c15.PDF#page=187",
+        "note": "The daily note section separates date, service and author. The exercise uses its own OT assignment."
+      },
+      {
+        "label": "10 Meter Walk Test record considerations",
+        "href": "https://www.sralab.org/rehabilitation-measures/10-meter-walk-test",
+        "note": "The reference describes tracking equipment, assistance and distance or time. The paper distances below are illustrative entries."
+      }
+    ],
+    "factSummaryHeading": "Paper inputs: ",
+    "factSummary": "School return case R-5 has active OT plan OT-v2.\n\nOn May 2 the OTA recorded two of three bag-packing attempts completed with materials on a bench and one verbal cue each. There is no locker-start task record. On May 3 the PT recorded 6 meters in 12 seconds using a walker. On May 5 the PT recorded 6 meters in 10 seconds and left the device field blank. \n\nThe OTA owns the visit note, the supervising OT owns OT plan review and the PT owns mobility review. Keep OT-v2 active and do not decide school return.",
+    "taskA": {
+      "title": "Track A — Write the OTA handoff",
+      "instruction": "Read for one minute, write for three and check for one. Preserve your task result and setup. Put the PT device gap on its own line. Send the note to the proper reviewer."
+    },
+    "taskB": {
+      "title": "Track B — Write a PT comparison note",
+      "instruction": "Read for one minute, write for three and check for one. Compute both recorded speeds, explain the missing device condition and identify who reviews the separate OT record."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track and meet both common checks and both checks for your track.",
+    "rubricItems": [
+      "Common: Keep the OT result separate from the PT measurements and preserve both unknowns.",
+      "Common: Keep OT-v2 active. Assign OT review to the supervising OT and mobility review to the PT.",
+      "Track A: Preserve the May 2 count, bench setup and one verbal cue on each attempt.",
+      "Track A: Route the observation to the supervising OT and identify the missing locker-start record.",
+      "Track B: Calculate 0.50 and 0.60 meters per second from the two PT entries.",
+      "Track B: The blank device field prevents a same-condition improvement claim."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "May 2 shows two of three bag-packing attempts completed with materials on a bench and one verbal cue each. We have no locker-start task record. Keep OT-v2 active and send this note to the supervising OT, who owns OT plan review. I retain the original OTA observation. The May 3 and May 5 entries are mobility records, with May 5 device unknown. The PT owns interpreting those records. Leave the school-return decision open.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "May 3 is 6 meters in 12 seconds, or 0.50 meters per second, with a walker. May 5 is 6 meters in 10 seconds, or 0.60 meters per second, with device unknown. The two entries do not support a same-condition improvement claim. I own mobility review as the PT. Keep the OTA’s May 2 bag result separate, with locker start unobserved. The supervising OT reviews OT-v2, which stays active. The school-return decision remains open."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Make a four-week paper portfolio",
+    "summary": "Use public documentation and mock records only. For each artifact attach a source key, date and an unresolved condition or decision.",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "Occupational therapy assistant track",
+        "badge": "Assigned task evidence",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use CMS §220.3 treatment note sections to complete two paper notes about an assigned daily activity. Include service date, setup and author on both."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use California’s OT supervision rule to make a paper review log. Name the delegated activity, supervising reviewer and recorded method of supervision."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use New York Part 76 to build a completed handoff on one delegated task. Mark the observation the OTA can record and the plan question the supervisor needs to review."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use O*NET OTA tasks and the CMS treatment note shape to create a three-visit summary for a supervising OT. Keep every task result traceable to an original date."
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "Physical therapist track",
+        "badge": "Movement evidence",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use APTA’s initial evaluation description to create an evidence index for a mock mobility record. Distinguish recorded history, recorded observation and an incomplete measure."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the 10MWT documentation considerations to compare two paper entries. Identify device and assistance fields, calculate recorded speeds and state whether a same-condition comparison is possible."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the California PT record rule and New York PT guideline to build a signed-role map for an evaluation, visit and care plan. Write a completed evidence entry for each role."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use APTA’s visit and progress description to draft a mock reexamination summary. Include two dates, a measurement limitation and the PT review owner."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Choose the tool that fits where you are in the decision, from exploring activities to recording job-specific questions.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Review six RIASEC work interests and the three-letter code.",
+        "purposeHint": "Use this when deciding which work activities to sample.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use this when deciding what work arrangement you would accept.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two job profiles side by side",
+        "description": "Compare two U.S. career profiles by duties and work preferences.",
+        "purposeHint": "Use this when a different role enters your shortlist.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your next action",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Prepare for a structured interview",
+        "description": "Record the job conditions and questions you want to verify.",
+        "purposeHint": "Use this when you have a placement, school or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read both career profiles",
+    "profileLinks": [
+      {
+        "label": "Occupational Therapy Assistants",
+        "href": "/en/career/jobs/occupational-therapy-assistants"
+      },
+      {
+        "label": "Physical Therapists",
+        "href": "/en/career/jobs/physical-therapists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "what",
+      "question": "Is an OTA the same as a physical therapist assistant?",
+      "answer": "No. An OTA carries out occupational therapy assignments under the appropriate supervision. A physical therapist assistant carries out physical therapy assignments under a physical therapist. The PT in this comparison is the physical therapist, a separate evaluation and plan role with its own education and license."
+    },
+    {
+      "id": "ownership",
+      "question": "Can a PT evaluation change the occupational therapy plan?",
+      "answer": "The PT’s findings can inform an OT review. In the paper case, the OTA sends relevant information to the supervising OT, who decides what to do with the OT plan. The PT interprets mobility evidence in the PT record. Ask each employer how those records are exchanged and acknowledged."
+    },
+    {
+      "id": "training",
+      "question": "Does OTA experience shorten the route to physical therapist licensure?",
+      "answer": "Related experience can help you understand rehabilitation and make an informed application. PT licensure still follows the PT education and examination route. Credits or prerequisites depend on the school. Compare how many terms and placement months the program would actually require."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare an OTA offer with a PT offer?",
+      "answer": "Begin with guaranteed paid time and list salary, visit rates, premiums and travel separately. Ask whether the grade recognizes clinical evaluation, assigned caseload depth or supervising other staff. Get a first-month assignment list to identify a job limited to equipment setup, copying notes or coverage rather than core duties. Compare local offers by hours, benefits, denied or canceled visits, paid charting and actual first paid date."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A spreadsheet can calculate speed from a recorded distance and time. Microsoft also documents Word summaries for permitted files. An OTA still verifies which task and cue actually occurred. A PT must review measurement conditions and determine what can be interpreted. Neither a calculated number nor a summary establishes that a client improved or can return to a routine."
+    },
+    {
+      "id": "schools",
+      "question": "Can both jobs contribute to a student’s school return?",
+      "answer": "Yes, they can provide separate participation and mobility evidence within their assignments. The school and its team follow the appropriate educational process when considering services. Keep an OTA’s observed daily task, the PT’s mobility evaluation and any education decision identifiable as separate records."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "U.S. occupations and official wage definitions",
+      "links": [
+        {
+          "label": "BLS occupational therapy assistants and aides",
+          "href": "https://www.bls.gov/ooh/healthcare/occupational-therapy-assistants-and-aides.htm"
+        },
+        {
+          "label": "BLS physical therapists",
+          "href": "https://www.bls.gov/ooh/healthcare/physical-therapists.htm"
+        },
+        {
+          "label": "O*NET OTA tasks",
+          "href": "https://www.onetonline.org/link/summary/31-2011.00#Tasks"
+        },
+        {
+          "label": "O*NET PT tasks",
+          "href": "https://www.onetonline.org/link/summary/29-1123.00#Tasks"
+        },
+        {
+          "label": "BLS national May 2025 index",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm"
+        },
+        {
+          "label": "OEWS wage definitions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "Licensing, exam and school authority",
+      "links": [
+        {
+          "label": "California OT regulations",
+          "href": "https://bot.ca.gov/board_activity/laws_regs/cc_regulations.shtml"
+        },
+        {
+          "label": "California PT laws and record rules",
+          "href": "https://ptbc.ca.gov/publications/law_reference_guide.pdf#page=179"
+        },
+        {
+          "label": "New York OT and OTA Part 76",
+          "href": "https://www.op.nysed.gov/title8/regulations-commissioner-education/part-76"
+        },
+        {
+          "label": "New York PT documentation",
+          "href": "https://www.op.nysed.gov/professions/physical-therapists/professional-practice/documenting-the-provision-of-services"
+        },
+        {
+          "label": "New York PT license requirements",
+          "href": "https://www.op.nysed.gov/professions/physical-therapists/license-requirements"
+        },
+        {
+          "label": "NBCOT eligibility",
+          "href": "https://www.nbcot.org/get-certified/eligibility"
+        },
+        {
+          "label": "FSBPT NPTE eligibility",
+          "href": "https://www.fsbpt.org/Secondary-Pages/Exam-Candidates/National-Exam-NPTE/Eligibility-Requirements"
+        },
+        {
+          "label": "IDEA related services",
+          "href": "https://sites.ed.gov/idea/regs/b/a/300.34"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Daily activities and mobility records",
+      "links": [
+        {
+          "label": "CMS outpatient therapy documentation",
+          "href": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/bp102c15.PDF#page=187"
+        },
+        {
+          "label": "APTA initial examination",
+          "href": "https://www.apta.org/your-practice/documentation/defensible-documentation/elements-within-the-patientclient-management-model/initial-examination"
+        },
+        {
+          "label": "APTA daily visit and progress documentation",
+          "href": "https://www.apta.org/your-practice/documentation/defensible-documentation/elements-within-the-patientclient-management-model/documentation-of-a-visit"
+        },
+        {
+          "label": "Shirley Ryan AbilityLab 10 Meter Walk Test",
+          "href": "https://www.sralab.org/rehabilitation-measures/10-meter-walk-test"
+        },
+        {
+          "label": "Federal Student Aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        },
+        {
+          "label": "Microsoft Word summary feature",
+          "href": "https://support.microsoft.com/en-us/word/copilot/create-a-summary-of-your-document-with-copilot-in-word"
+        }
+      ]
+    }
+  ]
+}

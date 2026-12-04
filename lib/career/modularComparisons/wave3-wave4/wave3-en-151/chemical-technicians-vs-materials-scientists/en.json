@@ -1,0 +1,684 @@
+{
+  "pairId": "chemical-technicians-vs-materials-scientists",
+  "locale": "en",
+  "title": "Chemical Technician vs. Materials Scientist: Can You Compare the Two Test Results?",
+  "shortTitle": "Chemical Technician vs. Materials Scientist",
+  "description": "Decide between chemical technician and materials scientist work with U.S. wage data, lab training, sample traceability, and a film selection exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Two lab reports say one packaging film is stronger. One report covers a single piece, and the other covers five. A chemical technician makes the record clear enough to compare. A materials scientist decides whether the test answers the product question, and what other evidence would matter. Choose technician work if you like making a result traceable and repeatable. Choose materials science if you want to judge what the result says about the material and recommend the next test or candidate.",
+    "roleA": {
+      "badgeTitle": "Chemical Technician",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Analytical Lab Technician, Laboratory Analyst, Quality Control Technician",
+      "keywords": "Laboratory testing, instrument records, production quality, sample traceability"
+    },
+    "roleB": {
+      "badgeTitle": "Materials Scientist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Applications Scientist, Polymer Materials Consultant, Research Scientist",
+      "keywords": "Material characterization, structure and properties, candidate selection, failure analysis"
+    },
+    "interviewBoundaryTitle": "Ask where your name goes in the report",
+    "interviewBoundaryQuestions": [
+      "Would I perform and document a prescribed test, develop the comparison plan, or interpret results for a product decision?",
+      "When two specimens disagree, who can request a review, who checks the method, and who recommends what the product team should do?"
+    ],
+    "riasecBoundaryNote": "Both occupations display Holland IRC in the FermatMind release. The shared code makes sense for work with data, physical materials and exact records. An interest match can suggest a useful trial task. It does not establish proficiency or permission to use an instrument."
+  },
+  "topology": {
+    "title": "Two candidate films and one missing comparison",
+    "summary": "The technician makes the two results intelligible by preserving sample identities, versions, units and measurement conditions. The scientist identifies which comparison bears on the target use and sends a focused request back to the lab. The product gate can remain open even if both test records are complete.",
+    "ariaLabel": "Chemical Technician and Materials Scientist each follow three work stages. The exchange centers on a materials decision.",
+    "leftZoneTitle": "Chemical Technician",
+    "leftSteps": [
+      {
+        "title": "Receive samples",
+        "detail": "Check identifiers and method requests."
+      },
+      {
+        "title": "Document results",
+        "detail": "Keep units, instrument checks and any exceptions."
+      },
+      {
+        "title": "Send a usable record",
+        "detail": "Route gaps and the original table for review."
+      }
+    ],
+    "centerZoneTitle": "A materials decision",
+    "upperBridge": {
+      "title": "Bench to research",
+      "line1": "Original test record",
+      "line2": "Sample identity"
+    },
+    "lowerBridge": {
+      "title": "Research to bench",
+      "line1": "Comparison question",
+      "line2": "Conditions to match"
+    },
+    "rightZoneTitle": "Materials Scientist",
+    "rightSteps": [
+      {
+        "title": "Set the decision criterion",
+        "detail": "Identify the property that would discriminate between materials."
+      },
+      {
+        "title": "Read both reports",
+        "detail": "Check method, sample history and comparability."
+      },
+      {
+        "title": "Make a conditional recommendation",
+        "detail": "Explain what supports the decision and what needs another test."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Two different jobs can share a bench and an instrument",
+    "summary": "A contract testing service, a polymer development group and a manufacturing lab can all use similar equipment. Follow the report to see who is asked to support a decision and who is asked to make a defensible recommendation.",
+    "roleAColumn": "Chemical Technician",
+    "roleBColumn": "Materials Scientist",
+    "expandButtonLabel": "Show entry routes, review authority, and what changes with experience",
+    "collapseButtonLabel": "Hide entry routes, review authority, and what changes with experience",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "What the work produces",
+        "roleA": "A lab record ties an identified sample, method version and instrument to original results. An exception note states when one of those links is missing. Sample comparisons become easier when earlier shifts leave enough evidence to reconstruct what they did.",
+        "roleB": "A materials report explains the relationship between processing history, structure and a property that matters in use. It can support candidate selection, a technical explanation of a returned part or an independent research plan. A recommendation identifies which untested property could change the choice.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and industry rhythms",
+        "roleA": "A production lab can work against lot or shipment deadlines. Contract laboratories handle incoming requests and turnaround commitments. Research technicians may manage sequences of approved measurements and maintain equipment or data records for a study.",
+        "roleB": "A polymer developer may compare materials against an application requirement. A metals or ceramics group can work on failure analysis and altered material structures. A semiconductor research team may study thin films or interfaces. The applicable measurement method follows the material and question.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "A LIMS can connect results to a sample ID. A technician may review calibration status and make entries in a control chart. The gauge R&R vocabulary helps communicate when an observed difference could come from the measuring process. Strict record handling is itself a job skill.",
+        "roleB": "X-ray diffraction can characterize crystalline structure. A tensile test and suitable data analysis can help compare mechanical behavior. The scientist checks test direction, conditioning, method and sample history before making a structure-property relationship part of the recommendation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Where the work can wear on you",
+        "roleA": "A bench job can include standing, repeated method steps and the pressure to keep records current during a rush. A technician can flag a gap that delays work others expect to ship. Check whether a reviewer or senior technician is available when conflicts arise.",
+        "roleB": "Characterization can require instrument reservations and careful review before drawing a conclusion. A scientist can spend weeks separating material effects from test-condition or preparation effects. Estimate how much of the role involves designing comparisons and how much is responding to product or client deadlines.",
+        "defaultVisible": true
+      },
+      {
+        "id": "junior",
+        "dimension": "How a new hire earns trust",
+        "roleA": "Show a test table with specific sample IDs, original units, a method revision and an explicit discrepancy note. A reader should be able to locate the underlying data. Take care with duplicate entries, edited values and results that fall outside the purpose of the method.",
+        "roleB": "Show a short report that compares like measurements and keeps contradictory evidence. Include the decision that would change if a missing observation became available. A reader should be able to name the tested population from the first paragraph.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry routes",
+        "roleA": "BLS gives an associate degree or two years of postsecondary education as the usual route and notes exceptions and job training. A New York civil service laboratory technician classification permits several education and experience routes and describes supervision. That is one state employer example, with a broader scope than industrial chemistry.",
+        "roleB": "BLS gives bachelor’s entry in materials science, chemistry or a related field, with an advanced degree needed for some research assignments. Read job criteria for independent study design and analysis. A program with accessible characterization facilities can help you build evidence even when the target role specifies a degree.",
+        "defaultVisible": false
+      },
+      {
+        "id": "review",
+        "dimension": "Review authority",
+        "roleA": "A technician records the result and escalates departures from the method. A reviewer decides what correction, repetition or further work is allowed. California’s Caltrans materials lab duty statement illustrates work under engineering supervision in a neighboring testing specialty.",
+        "roleB": "The materials scientist normally owns the reasoning within an assigned study or recommendation. Research leadership, product quality and engineering have their own gates. A scientifically supported ranking can leave commercial qualification open.",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "What changes with experience",
+        "roleA": "A new technician may own a defined record routine, then learn more methods, review instrument data or help investigate recurring exceptions. Look for a trainer and a path toward documented responsibility. A job whose advancement stops at logging more samples may offer less practice in evidence review.",
+        "roleB": "Growing scope might mean selecting methods, designing a qualifying comparison or communicating results to a customer. Check whether the job gives data interpretation to the scientist or another team. A title can sound independent even while the actual outputs remain largely prescribed.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When the reports disagree on stronger film",
+    "summary": "A simulated packaging team wants one of two film candidates for a brief. The test sheets use different units and one leaves out the specimen direction. The product team would like a quick ranking. Both roles can help without filling the missing field by assumption.",
+    "triggerLabel": "What comes in: ",
+    "triggerBody": "Film labels K and L appear in the sample system, alongside two reported tensile results. A clipped table is missing the condition information on one record.",
+    "triggerCaveat": "The case assigns separate reviews for preserving the test record and making a product recommendation. The material, records and authority map are simulated.",
+    "rows": [
+      {
+        "stage": "Reconstruct the test file",
+        "roleLabel": "Chemical Technician",
+        "tone": "roleA",
+        "verifiedFacts": "The technician has both signed output tables and the sample log.",
+        "openGaps": "The direction of the L specimen is still unknown.",
+        "actionAndApproval": "The technician routes the missing field to a lab reviewer. The reviewer authorizes a trained technician to check and document the original test record."
+      },
+      {
+        "stage": "Check decision comparability",
+        "roleLabel": "Materials Scientist",
+        "tone": "roleB",
+        "verifiedFacts": "The two result units can be converted for a paper comparison.",
+        "openGaps": "The direction or conditions could change the meaning of the difference.",
+        "actionAndApproval": "The scientist writes a conditional statement for the materials lead, who approves any candidate recommendation."
+      },
+      {
+        "stage": "Handoff to the product owner",
+        "roleLabel": "Materials Scientist",
+        "tone": "roleB",
+        "verifiedFacts": "Both reports can now be filed with specific limitations.",
+        "openGaps": "Tensile strength can leave other product needs, such as sealing or compatibility, unanswered.",
+        "actionAndApproval": "The materials lead can approve an evidence-based request for additional characterization. The product owner controls the qualification gate."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the handoff",
+    "recoveryAcceptanceCriteria": "Close the record review when each value can be traced to a source sheet, sample and method, or its gap is explicitly logged. Advance a candidate recommendation only when the property and conditions support the intended use. Keep qualification status open until the product owner records a decision.",
+    "defenseLayerNote": "NIST treats measurement repeatability and reproducibility as characteristics to check. A calibration record is relevant evidence about an instrument. Comparability also depends on sample identity and context, which the paper handoff checks separately."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay and routes into the work",
+    "summary": "A production lab offer can turn on shift or hours. A research offer can depend on degree path and the scope of the decisions. Compare the state examples as occupations before applying them to a job.",
+    "salaryHeading": "What a bench offer and a research offer actually cover",
+    "salaryBody": "Chemical technicians at the 90th percentile earned $92,040, above the materials scientist 25th percentile of $89,990 and below that occupation’s $117,790 median. Both groups span a range of levels and settings. May 2025 national Bureau of Labor Statistics Occupational Employment and Wage Statistics (OEWS) annual percentiles, from the 10th through the 90th in the order 10th, 25th, 50th, 75th and 90th, were $41,740 / $48,530 / $60,390 / $75,900 / $92,040 for the chemical technician series (SOC 19-4031) and $66,820 / $89,990 / $117,790 / $150,550 / $197,290 for the materials scientist comparison series (SOC 19-2032), in U.S. dollars per year. Both BLS series describe detailed occupations. They pool employee jobs across employers, settings, and career levels. The estimates cover employee jobs and report gross straight-time wages. Overtime pay, shift differentials, nonproduction bonuses, and employer-paid benefits sit outside the measure. Self-employed workers fall outside the survey. The same-year national percentiles can be compared at the group level. Subtracting them does not give a same-city offer or a causal premium for changing careers.\n\nIn May 2025, the California median was $59,510 for chemical technicians and $177,030 for materials scientists. New York’s corresponding medians were $60,900 and $131,740, using the same occupational columns and annual units. These are state distributions, with different employers and jobs in each mix. A shift-based lab role can pay hourly with separate premiums. A materials R&D role can pay salary with incentives. A graduate appointment can pay a stipend with possible tuition support. Use the local mix as context, then price the actual job level, calendar and benefits.\n\nUse the same start date for a technician program and a materials degree. Enter grants against tuition and fees, leave borrowed principal on a separate debt line, and account for any loan charges. Add only months in paid lab work, co-op, research or a supported graduate appointment. A shorter program can provide earlier wages while a later degree can open different work. Compare the cumulative cash and debt still outstanding at the end of year five. Compare offers at comparable levels within the same metro, accounting for schedule, equipment or safety training, commute, retirement match and insurance rather than shifting between state medians.",
+    "certs": [
+      {
+        "name": "Postsecondary lab training",
+        "officialScope": "BLS lists education and experience paths for chemical technicians. New York’s state class example specifies college science credits or comparable training and experience for its own vacancy process.",
+        "workplaceBoundary": "The school gives educational preparation. The lab grants permission for duties after its training and review requirements are met.",
+        "verificationTips": "Ask which courses transfer, which are counted for hiring and which instruments require employer signoff.",
+        "officialLinks": [
+          {
+            "label": "New York laboratory technician class standard",
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=6204200F",
+            "note": "Distinguishing characteristics and minimum qualifications by class."
+          },
+          {
+            "label": "Caltrans Junior Materials Lab Technician duty statement",
+            "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=33103845&name=TET-JETCombinedDutyStatement.pdf#page=4",
+            "note": "July 17, 2026, Materials Lab statement, page 4. One adjacent public employer example."
+          }
+        ]
+      },
+      {
+        "name": "Materials study and research credentials",
+        "officialScope": "BLS distinguishes bachelor’s preparation from graduate study for some research work. NIST reference materials and the curation system illustrate provenance expectations in research.",
+        "workplaceBoundary": "A degree and a particular instrument authorization solve different problems. The exact posting tells you whether scientific independence is expected.",
+        "verificationTips": "Look for a course or project where you wrote an interpretation someone else reviewed.",
+        "officialLinks": [
+          {
+            "label": "NIST Materials Data Curation System",
+            "href": "https://www.nist.gov/programs-projects/materials-data-curation-system",
+            "note": "Structured data and record templates."
+          },
+          {
+            "label": "NIST Standard Reference Materials",
+            "href": "https://www.nist.gov/srm",
+            "note": "Certified reference materials and supporting documentation."
+          }
+        ]
+      },
+      {
+        "name": "State agency work and industrial scope",
+        "officialScope": "The Caltrans duty statement describes compiling data and performing materials laboratory work under a Senior Transportation Engineer. New York’s broader laboratory technician class standard differentiates standard entry work and closer supervision for advanced work.",
+        "workplaceBoundary": "These are organization-specific class descriptions. They provide no universal materials scientist or chemical technician license.",
+        "verificationTips": "Read the state classification’s exact title and assignment before using it as a career sample.",
+        "officialLinks": [
+          {
+            "label": "Caltrans Junior Materials Lab Technician duty statement",
+            "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=33103845&name=TET-JETCombinedDutyStatement.pdf#page=4",
+            "note": "July 17, 2026, Materials Lab statement, page 4. One adjacent public employer example."
+          },
+          {
+            "label": "New York laboratory technician class standard",
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=6204200F",
+            "note": "Distinguishing characteristics and minimum qualifications by class."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms worth confirming in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid study time",
+        "question": "Which class hours, training or certification attempts can I complete on paid time?"
+      },
+      {
+        "label": "Research scope",
+        "question": "Is instrument operation, study design or report interpretation part of the grade?"
+      },
+      {
+        "label": "Shift terms",
+        "question": "How many paid hours, weekends and evening premiums come with the written appointment?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Would you rather make the data usable or decide what it proves?",
+    "summary": "Mark skills you can practice on paper. Review working conditions separately. A high interest in materials can fit a routine test lab or a project role, depending on what you want to do all week.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "a-1",
+        "track": "roleA",
+        "label": "Preserve the actual observation",
+        "summary": "Prepare a measurement record that remains usable when somebody needs to see the original entry.",
+        "interviewQuestions": [
+          "Who decides how a discrepant result enters a corrected report?"
+        ]
+      },
+      {
+        "id": "a-2",
+        "track": "roleA",
+        "label": "Understand measurement variation",
+        "summary": "Distinguish equipment documentation, sample history and reproducibility checks.",
+        "interviewQuestions": [
+          "What does the laboratory use when it compares results between operators?"
+        ]
+      },
+      {
+        "id": "b-3",
+        "track": "roleB",
+        "label": "Set a decision criterion",
+        "summary": "Pick a property, write the intended use, and identify a condition that limits any comparison.",
+        "interviewQuestions": [
+          "Which part of a new product inquiry would I independently scope?"
+        ]
+      },
+      {
+        "id": "b-4",
+        "track": "roleB",
+        "label": "Recommend a candidate with an open question",
+        "summary": "Learn to write a recommendation that states what would reverse it.",
+        "interviewQuestions": [
+          "How does the team check alternative explanations for a failure?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to weigh",
+    "conditionsOptions": [
+      {
+        "id": "a-1",
+        "track": "roleA",
+        "label": "Repeated physical work",
+        "summary": "Check standing, lifting and the time allowed for records.",
+        "interviewQuestions": [
+          "Can I observe a normal bench shift before accepting the job?"
+        ]
+      },
+      {
+        "id": "a-2",
+        "track": "roleA",
+        "label": "A routine with exceptions",
+        "summary": "Consider whether a high-throughput schedule still leaves you time to resolve a questionable record.",
+        "interviewQuestions": [
+          "Who receives unresolved exceptions at shift handoff?"
+        ]
+      },
+      {
+        "id": "b-3",
+        "track": "roleB",
+        "label": "Long uncertainty cycles",
+        "summary": "Consider instrument downtime, disagreement and the time it takes to settle a recommendation.",
+        "interviewQuestions": [
+          "What happens when a study does not support its original proposal?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Would I perform and document a prescribed test, develop the comparison plan, or interpret results for a product decision?",
+      "When two specimens disagree, who can request a review, who checks the method, and who recommends what the product team should do?"
+    ],
+    "crossTrackNote": "If you enjoy both, compare a research technician and a junior scientist posting by control of the question. Use the accepted work sample as evidence of who owns each step.",
+    "offlinePrintHint": "Print your choices or copy them into notes before a job shadow."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes to challenge a fast film ranking",
+    "summary": "Use this simulated record for inert packaging film, with no handling or testing. The NIST reference explains why a measurement comparison depends on the device and conditions. Spend one minute reading, three minutes writing a short review, and one minute checking the calculation.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Offline record: ",
+    "factSummary": "At 14:00 on September 8, report R7 lists K at 27 MPa, the mean of five specimens tested lengthwise. At 16:30 the same day, the L log lists 28 N/mm² for one specimen. Its direction is blank. One N/mm² is one MPa. Both pages give method F2. The comparison dashboard currently ranks L first by its displayed result. No intended-use direction or second property has been supplied.\n\nThe lab supervisor authorizes a traceability review, carried out by a trained technician. The materials lead approves any candidate recommendation. The product owner has left the qualification gate open.",
+    "publicLinks": [
+      {
+        "label": "NIST gauge R&R handbook",
+        "href": "https://www.itl.nist.gov/div898/handbook/mpc/section4/mpc4.htm",
+        "note": "Distinguishes repeatability, reproducibility, bias and stability."
+      },
+      {
+        "label": "NIST Materials Data Curation System",
+        "href": "https://www.nist.gov/programs-projects/materials-data-curation-system",
+        "note": "Structured data and record templates."
+      },
+      {
+        "label": "NIST SI Guide on pressure, stress and prefixes",
+        "href": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes",
+        "note": "Pa equals N/m². Milli is 10⁻³ and mega is 10⁶, giving 1 N/mm² = 1 MPa."
+      }
+    ],
+    "taskA": {
+      "title": "Technician track",
+      "instruction": "Write an exception note that preserves both original entries and asks for the specific missing traceability field. Name the reviewer and executor."
+    },
+    "taskB": {
+      "title": "Materials track",
+      "instruction": "Write a comparison note explaining whether the dashboard supports L as the better option. Name the missing design information and the recommendation approver."
+    },
+    "rubricTitle": "Check your decision note",
+    "rubricPassRule": "Choose one track. Pass every common check plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Compare 27 MPa with 28 N/mm² using equal units and keep September 8 times.",
+      "Common: Keep the five-specimen average separate from the single result and leave qualification open.",
+      "Track A: Request L’s direction. Name the lab supervisor and trained technician.",
+      "Track B: Request intended-use direction and one relevant property. Name the materials lead as candidate recommendation approver."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "At 14:00 on September 8, R7 gives K as a five-specimen mean of 27 MPa. At 16:30, the L log gives a one-specimen reading of 28 N/mm², equal to 28 MPa. The direction of L is unknown. I would leave both entries as written and ask the lab supervisor to authorize a trained technician to review L’s original record for its test direction. The product owner’s qualification gate remains open.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "On September 8 at 14:00 K shows 27 MPa as the mean of five lengthwise specimens. At 16:30 L shows 28 N/mm², equivalent to 28 MPa, for a single specimen of unknown direction. The dashboard can sort those readings, but the results cannot rank the films for use. I would ask for the intended-use direction and another relevant property, then submit the limited comparison to the materials lead for candidate recommendation approval. Qualification stays open with the product owner."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build test-record and material-decision portfolios",
+    "summary": "Draw on the NIST handbook, NIST materials data documentation and public reference certificates. All work can be done from the document links or offline inputs. Keep source information and interpretation visibly separate.",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "Chemical Technician",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create a bench review index from the NIST gauge chapter. Give repeatability, reproducibility, stability and bias separate rows and name one record a reviewer could consult for each."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a two-record LIMS export mockup for inert paper strips. Use lot L5, method V1 and a missing date for one item. Preserve the time gap and link each result to the original sample ID."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the NIST traceability policy to annotate a blank calibration checklist. Include instrument ID, period and stated uncertainty. Keep fitness for purpose as a separate field with an evidence requirement."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Submit a one-page record audit for a new toy dataset with one unlinked instrument and one missing sample identifier. Give each exception a next owner and a visible status."
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "Materials Scientist",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the NIST curation project description to draft a structured materials record. Include fields for material family, intended use, sample preparation, test conditions and measurement limitations."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read a public NIST reference material certificate in an inert materials category. Build a comparison card with the certified property and its scope. For offline work use the public program’s distinction between property value and documentation, with the value left unknown."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draw a decision tree with two candidate polymers and two properties. Label test direction, units and comparability before comparing a result. State which unknown observation would reverse the ranking."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a short research request for a materials lead who must choose between a repeat measurement and a different characterization. Include the exact question each choice could resolve, and state what remains untested."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Pick your next step",
+    "summary": "Test whether you prefer the source table or the recommendation. Then compare the job descriptions, or write a question about who owns the parts of the work you want to learn.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Compare the six RIASEC interest dimensions.",
+        "purposeHint": "Use this when you are deciding which work activities to try first.",
+        "ctaLabel": "Explore Holland interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check the work setting",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Review your preferences for work activities, work style and conditions.",
+        "purposeHint": "Use this when a work environment or schedule is driving your choice.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Widen the comparison",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two occupations",
+        "description": "Choose two occupations for another side-by-side look.",
+        "purposeHint": "Use this when you want to check a third role against one from this page.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record a next action",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Save the details you want to bring to a job shadow or interview.",
+        "purposeHint": "Use this after you have chosen a career question to investigate.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full career profiles",
+    "profileLinks": [
+      {
+        "label": "Chemical Technician",
+        "href": "/en/career/jobs/chemical-technicians"
+      },
+      {
+        "label": "Materials Scientist",
+        "href": "/en/career/jobs/materials-scientists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Can a chemical technician become a materials scientist?",
+      "answer": "Yes, with the education and research experience the target role requires. Sample preparation, documentation and instrument experience can shorten the learning curve. For a scientist role you need evidence of choosing a method, interpreting results and linking the interpretation to a material decision. Compare programs by transfer credit, access to instruments and an opportunity to write a reviewed report rather than expecting a title change after a fixed number of shifts."
+    },
+    {
+      "id": "evidence",
+      "question": "Does the person who runs the test pick the best material?",
+      "answer": "The person who runs the test gives the decision maker a traceable observation. A materials scientist relates it to the intended performance, other properties and the limitations in the evidence. One person can do both parts in a small team if assigned and trained. The important distinction is which claim the record supports and who owns the product decision. A polished report that cannot be traced back to a specimen is weak in either role."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare a salary in materials R&D with lab hourly pay?",
+      "answer": "List fixed salary or guaranteed hours first, then price bonuses, paid training or shift premiums separately. Compare progression by the real expectations at the next level, such as signing your part of a measurement record or owning an interpretation that goes to a project review. Look past jobs where advancement consists of entering more results or redrawing a collaborator’s plots. For same-city, same-level offers, normalize hours and check benefits, commute, degree debt, vacation and premium coverage before calculating spendable income."
+    },
+    {
+      "id": "degree",
+      "question": "Is a Ph.D. necessary for materials science?",
+      "answer": "A bachelor’s can be enough for some engineering-adjacent development and characterization work. Some research positions call for graduate training and may expect independent study design. Read the education requirement beside the deliverable. A post with instrument operation and report support needs different evidence from a lab post taking responsibility for an original line of research. Compare assistantship funding and teaching time alongside the degree label."
+    },
+    {
+      "id": "authority",
+      "question": "What would a state testing job teach me about this comparison?",
+      "answer": "A state classification can give a concrete example of supervision, entry criteria and how a test becomes a record. California and New York list particular public materials or lab assignments. Private manufacturing and research teams may split the work differently. Compare the scope, not just the use of lab or scientist in the title. Ask how far the role goes beyond collecting information and what a new hire can decide after training."
+    },
+    {
+      "id": "automation",
+      "question": "What can software do for these jobs in 2026?",
+      "answer": "A LIMS can hold IDs and mark missing fields, and a materials data platform can enforce structure when it saves or retrieves records. Spreadsheet rules can convert compatible units and display an outlying value. The technician checks where the value came from and who confirmed it. The scientist decides whether the specimens and methods support the same claim. A tidy dashboard cannot supply missing test direction or choose a material for a use on its own."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "U.S. occupations and wage definitions",
+      "links": [
+        {
+          "label": "O*NET Chemical Technician",
+          "href": "https://www.onetonline.org/link/summary/19-4031.00",
+          "note": "Occupational tasks, sample titles, tools and work activities."
+        },
+        {
+          "label": "BLS handbook: Chemical Technician",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/chemical-technicians.htm",
+          "note": "U.S. duties, work setting and education."
+        },
+        {
+          "label": "May 2025 OEWS: Chemical Technician",
+          "href": "https://www.onetonline.org/link/localwages/19-4031.00",
+          "note": "United States annual 10th, 25th, 50th, 75th and 90th percentiles."
+        },
+        {
+          "label": "O*NET Materials Scientist",
+          "href": "https://www.onetonline.org/link/summary/19-2032.00",
+          "note": "Occupational tasks, sample titles, tools and work activities."
+        },
+        {
+          "label": "BLS handbook: Materials Scientist",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/chemists-and-materials-scientists.htm",
+          "note": "U.S. duties, work setting and education."
+        },
+        {
+          "label": "May 2025 OEWS: Materials Scientist",
+          "href": "https://www.onetonline.org/link/localwages/19-2032.00",
+          "note": "United States annual 10th, 25th, 50th, 75th and 90th percentiles."
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey concepts and exclusions, including treatment of premium pay."
+        },
+        {
+          "label": "BLS percentile wages guide",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentiles describe the distribution across sampled employee jobs."
+        },
+        {
+          "label": "BLS May 2025 occupation structure",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm",
+          "note": "Detailed wage rows and the 29-2010 combined clinical group."
+        },
+        {
+          "label": "Federal Student Aid net price guide",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Separate gift aid from loans and other financing."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice, state and work records",
+      "links": [
+        {
+          "label": "NIST gauge R&R handbook",
+          "href": "https://www.itl.nist.gov/div898/handbook/mpc/section4/mpc4.htm",
+          "note": "Distinguishes repeatability, reproducibility, bias and stability."
+        },
+        {
+          "label": "NIST metrological traceability policy",
+          "href": "https://www.nist.gov/metrology/metrological-traceability",
+          "note": "Definition, calibration chain, uncertainty and fit for purpose."
+        },
+        {
+          "label": "NIST Materials Data Curation System",
+          "href": "https://www.nist.gov/programs-projects/materials-data-curation-system",
+          "note": "Structured data and record templates."
+        },
+        {
+          "label": "NIST Standard Reference Materials",
+          "href": "https://www.nist.gov/srm",
+          "note": "Certified reference materials and supporting documentation."
+        },
+        {
+          "label": "NIST length units",
+          "href": "https://www.nist.gov/pml/owm/si-units-length",
+          "note": "U.S. customary length and SI relationship, including the international inch."
+        },
+        {
+          "label": "NIST CHIPS research programs",
+          "href": "https://www.nist.gov/chips/research-development-programs",
+          "note": "Examples of semiconductor research and metrology programs."
+        },
+        {
+          "label": "Caltrans Junior Materials Lab Technician duty statement",
+          "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=33103845&name=TET-JETCombinedDutyStatement.pdf#page=4",
+          "note": "July 17, 2026, Materials Lab statement, page 4. One adjacent public employer example."
+        },
+        {
+          "label": "New York laboratory technician class standard",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=6204200F",
+          "note": "Distinguishing characteristics and minimum qualifications by class."
+        },
+        {
+          "label": "California chemical analysis laboratory technician exam bulletin",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=5407",
+          "note": "Job description: standardized tests and escalation of unusual results. State employment example only."
+        },
+        {
+          "label": "Thermo Fisher SampleManager LIMS documentation",
+          "href": "https://www.thermofisher.com/order/catalog/product/INF-11000/faqs",
+          "note": "Configured sample and results fields, workflow traceability, audit logs and status notifications."
+        },
+        {
+          "label": "NIST X-ray diffraction instrument overview",
+          "href": "https://www.nist.gov/laboratories/tools-instruments/synchrotron-x-ray-diffraction-xrd",
+          "note": "Materials characterization of crystal and interface structure."
+        },
+        {
+          "label": "NIST SI Guide on pressure, stress and prefixes",
+          "href": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes",
+          "note": "Pa equals N/m². Milli is 10⁻³ and mega is 10⁶, giving 1 N/mm² = 1 MPa."
+        }
+      ]
+    },
+    {
+      "id": "state-wages",
+      "title": "May 2025 state wage examples",
+      "links": [
+        {
+          "label": "Chemical Technicians, California",
+          "href": "https://www.onetonline.org/link/localwages/19-4031.00?st=CA",
+          "note": "BLS May 2025 estimate for California, annual state median in U.S. dollars."
+        },
+        {
+          "label": "Materials Scientists, California",
+          "href": "https://www.onetonline.org/link/localwages/19-2032.00?st=CA",
+          "note": "BLS May 2025 estimate for California, annual state median in U.S. dollars."
+        },
+        {
+          "label": "Chemical Technicians, New York",
+          "href": "https://www.onetonline.org/link/localwages/19-4031.00?st=NY",
+          "note": "BLS May 2025 estimate for New York, annual state median in U.S. dollars."
+        },
+        {
+          "label": "Materials Scientists, New York",
+          "href": "https://www.onetonline.org/link/localwages/19-2032.00?st=NY",
+          "note": "BLS May 2025 estimate for New York, annual state median in U.S. dollars."
+        }
+      ]
+    }
+  ]
+}

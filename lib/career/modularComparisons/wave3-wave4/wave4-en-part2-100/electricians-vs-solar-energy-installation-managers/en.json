@@ -1,0 +1,615 @@
+{
+  "pairId": "electricians-vs-solar-energy-installation-managers",
+  "locale": "en",
+  "title": "Electricians vs. Solar Energy Installation Managers: Hands-on Electrical Work or Project Coordination?",
+  "description": "Compare electrical installation with solar project coordination, training, pay and licensing in the United States.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A rooftop solar delivery arrives with an inverter that does not match the approved plan. The electrician traces the electrical question and records what needs review; the solar installation manager coordinates the people, documents and schedule around the open decision. Electricians work on assigned electrical systems in homes, businesses and other facilities. Solar energy installation managers coordinate photovoltaic (PV) or solar-thermal installations, including crews, materials and milestones. A manager's title does not by itself authorize electrical work. Choose between depth in electrical work and accountability for coordinating a whole installation, while recognizing that employers can combine responsibilities only when the person is qualified and authorized.",
+    "roleA": {
+      "badgeTitle": "Electrician",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Electrician, inside wireman",
+      "keywords": "Wiring, service panel, drawings, work order"
+    },
+    "roleB": {
+      "badgeTitle": "Solar Installation Manager",
+      "riasecLabel": "Holland REC",
+      "aliases": "Solar installation manager, solar field supervisor",
+      "keywords": "PV array, solar thermal, crew, permit, schedule"
+    },
+    "interviewBoundaryTitle": "Ask where the work stops",
+    "interviewBoundaryQuestions": [
+      "Which electrical systems and records would I own, and who reviews changes to the plan?",
+      "Which decisions can I make about crews and schedules, and who approves design or electrical changes?"
+    ],
+    "riasecBoundaryNote": "Holland labels rank the top three scores in FermatMind’s six-axis occupation vectors. Interest is a starting point for exploration, not proof of competence, a license or an employment outcome."
+  },
+  "topology": {
+    "title": "One solar project, two contributions",
+    "summary": "A fictional inverter discrepancy moves through technical review and project coordination. A plan, delivery document and approval record are different things.",
+    "ariaLabel": "Electrical documentation and solar project coordination meet at an unresolved inverter decision",
+    "leftZoneTitle": "Electrical work",
+    "leftSteps": [
+      {
+        "title": "Read the plan",
+        "detail": "Identify the planned inverter and relevant electrical documents. A delivery document alone does not establish what was installed."
+      },
+      {
+        "title": "Document the discrepancy",
+        "detail": "The electrician records the two model identifiers and missing approved substitution, then sends the question to the electrical lead."
+      },
+      {
+        "title": "Carry out assigned work",
+        "detail": "After the project decision and required approvals, a qualified, authorized electrician follows the approved documents and employer procedures. A paper note is not permission to energize."
+      }
+    ],
+    "centerZoneTitle": "Shared project decision",
+    "upperBridge": {
+      "title": "Inverter model A vs. B",
+      "line1": "Approved plan and delivery record differ",
+      "line2": "No approved substitution is supplied"
+    },
+    "lowerBridge": {
+      "title": "Hold the affected item",
+      "line1": "Project lead decides within assigned authority",
+      "line2": "Inspection and utility approvals remain separate"
+    },
+    "rightZoneTitle": "Installation management",
+    "rightSteps": [
+      {
+        "title": "Track dependencies",
+        "detail": "The manager records the equipment issue, crew availability, permit status and pending inspection and interconnection milestones."
+      },
+      {
+        "title": "Route the decision",
+        "detail": "The manager sends the electrical lead’s documented question to the designated project lead and coordinates an updated schedule without approving the technical change."
+      },
+      {
+        "title": "Confirm the handoff",
+        "detail": "The manager records the approved disposition, authorized executor and outstanding inspection and utility requirements. A calendar appointment is not a passed inspection or permission to connect."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the actual work",
+    "summary": "The first four rows describe the work; expand the remaining four for conditions, entry, authority and transfer.",
+    "roleAColumn": "Electrician",
+    "roleBColumn": "Solar installation manager",
+    "expandButtonLabel": "Show 4 more rows: conditions, entry, authority and transfer",
+    "collapseButtonLabel": "Hide 4 rows: conditions, entry, authority and transfer",
+    "rows": [
+      {
+        "id": "object",
+        "dimension": "Work object",
+        "roleA": "Electrical wiring, service equipment and controls are the assigned technical object. The work can be on new construction, renovation or maintenance; the employer and project define the actual systems. A solar installation is one possible assignment rather than the definition of the occupation.",
+        "roleB": "A solar project is the coordinating object. O*NET describes supervision of PV and solar-thermal installations, including planning work, monitoring materials and personnel, and resolving project issues. Ask whether a specific opening concerns residential rooftops, commercial arrays or solar-thermal work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "output",
+        "dimension": "Deliverable and decision",
+        "roleA": "A documented electrical task connects a drawing or work order to the assigned installation, check or unresolved question. The electrician should identify which issue requires the electrical lead or design authority rather than silently change a specification.",
+        "roleB": "The manager produces coordinated work assignments, status and schedule information. A useful handoff identifies the decision owner, material status and unresolved dependencies so crews are not scheduled on the assumption that an unapproved change has already been accepted.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Electrical drawings, wire and conduit, service panels, meters and job records belong to the trade context. Equipment use requires training and the employer’s safety procedures; reading a public profile is not instruction to test a circuit.",
+        "roleB": "Plans, permit records, delivery lists, schedules and site communication tools help coordinate a PV array or solar-thermal installation. A manager uses a record to track an issue; a project schedule does not replace a technical review or an inspection.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "Employer and project cycle",
+        "roleA": "Electrical contractors and organizations maintaining facilities may assign installation or maintenance work. Construction schedules, service calls and the physical location of equipment affect the working day; confirm the employer’s mix and whether travel or overtime is paid.",
+        "roleB": "A solar installer or construction contractor may need a person to coordinate crews and materials from planning through inspection. Project demand and handoffs can change the workload. Ask what happens between projects and whether the role is field based, office based or mixed.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Conditions and trade-offs",
+        "roleA": "Wiring work can involve physical activity, confined spaces, ladders or exposure to electrical hazards. A precise technical task may be interrupted by site conditions or another trade. Ask about supervision, protective equipment, travel and how paid training is arranged.",
+        "roleB": "Rooftop projects involve fall hazards and multiple parties. A manager may face weather, delivery changes, crew availability and customer or inspector coordination at once. Ask about site travel, schedule changes, authority to pause work and who supports safety decisions.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and learning",
+        "roleA": "BLS describes high school or equivalent and apprenticeship as a typical entry route. Paid on-the-job learning and classroom instruction can reduce time without earnings, but fees, tools and state requirements vary. Compare written terms rather than assuming a free or guaranteed placement.",
+        "roleB": "A manager needs project and crew coordination as well as solar installation context. The employer determines its education and experience requirements; a degree or past trade experience may be useful, but neither alone grants authority to perform regulated electrical work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Review and authority",
+        "roleA": "The individual’s certification or license, employer assignment and project approval are separate questions. An electrician can identify a design discrepancy, but a job title does not automatically permit approving a substitution or bypassing the inspection process.",
+        "roleB": "The manager can coordinate a question and its schedule impact within the employer’s assignment. The designated decision maker resolves the design issue, and qualified authorized personnel perform the work. Local inspection and utility interconnection are distinct milestones.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "Changing direction",
+        "roleA": "Electrical drawing literacy and site experience can inform a move toward solar coordination. Add evidence of planning, crew communication and material tracking; verify whether the next job actually gives responsibility for those decisions.",
+        "roleB": "Project planning and handoff skills transfer toward other construction work. Moving into electrical installation requires the relevant training, individual credentials and authorized employment route; managing an electrical crew is not a substitute for those requirements.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An inverter delivery does not match the plan",
+    "summary": "A fictional PV project shows how an electrical question becomes a project coordination issue.",
+    "triggerLabel": "Project record: ",
+    "triggerBody": "The approved plan for PV-24 names inverter model A; a delivery record names model B. No approved substitution is supplied. The project lead is the designated simulated design decision maker, the electrical lead reviews the technical record, and the site manager coordinates the schedule. The documents do not establish which equipment is installed or its condition.",
+    "triggerCaveat": "This scenario is editorial. It does not establish current code compliance or authorize anyone to install, inspect, connect or operate equipment.",
+    "rows": [
+      {
+        "stage": "Document the difference",
+        "roleLabel": "Electrician",
+        "tone": "roleA",
+        "verifiedFacts": "The plan names A and the delivery record names B.",
+        "openGaps": "No approved substitution or verified installed equipment is recorded.",
+        "actionAndApproval": "Send both documents and the open question to the electrical lead; do not select or install a substitute."
+      },
+      {
+        "stage": "Coordinate the decision",
+        "roleLabel": "Solar installation manager",
+        "tone": "roleB",
+        "verifiedFacts": "The unresolved equipment question affects the planned work sequence.",
+        "openGaps": "The project lead has not recorded a decision; inspection and utility approval are not recorded as complete.",
+        "actionAndApproval": "Route the electrical lead’s question to the project lead and update the schedule. The manager does not approve the electrical design by virtue of the title."
+      },
+      {
+        "stage": "Assign and verify",
+        "roleLabel": "Project lead and authorized electrician",
+        "tone": "roleA",
+        "verifiedFacts": "The project lead is the simulated decision owner.",
+        "openGaps": "The record lacks an approved disposition, assigned executor and completed required approvals.",
+        "actionAndApproval": "The project lead records a decision against the approved project criteria; if the criteria cannot resolve the issue, retain the hold and escalate to the responsible design authority. A qualified authorized electrician carries out any permitted work under employer procedures."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Conditions for closing the handoff",
+    "recoveryAcceptanceCriteria": "Before the affected work resumes, the project lead records the disposition and any required approved change, the designated electrical reviewer confirms the documentation against preapproved project criteria, and an authorized executor is assigned. If the record fails those criteria, keep the item open and escalate; do not invent approval. Local inspection and utility interconnection are completed and documented at their respective stages before any required grid connection.",
+    "defenseLayerNote": "A scheduled inspection is not a passed inspection, and a delivery record does not establish installation or safety."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry costs and credentials",
+    "summary": "Compare employee wage distributions, then compare written terms for the actual work and jurisdiction.",
+    "salaryHeading": "May 2025 annual employee wages",
+    "salaryBody": "The distributions overlap: the electrician 75th percentile exceeds the broad supervisor group median. The May 2025 OEWS annual 10th, 25th, median, 75th and 90th percentiles for electricians were $42,640, $49,430, $63,190, $83,940 and $108,510. For the wider first-line supervisors of construction trades and extraction workers group they were $53,280, $63,400, $79,920, $101,460 and $128,260. O*NET maps solar installation managers to this broader group; it is not a solar-manager wage distribution. Although same-year national annual units are aligned, subtracting these medians would not measure a solar-manager versus electrician pay gap. OEWS covers wage and salary employees; estimates exclude self-employment, overtime premiums and benefits.\n\nCalifornia's 2025 median was $76,160 for electricians and $97,680 for the broad construction and extraction supervisor group; Texas figures were $58,570 and $74,520 respectively. These are state population estimates, not matched offers or solar-specific manager wages. An electrician offer can specify hourly pay, paid training and overtime rules. A manager offer may specify salary or hourly pay and possibly a project-related incentive; whether any incentive exists, its formula and guaranteed pay must come from the written offer. A supervisor title alone does not establish a particular bonus or pay level.\n\nFor each actual path, compare 60 months of written or known cash pay and paid hours, entering zero for unpaid months. Subtract tuition after aid, required tools, fees, commuting and borrowing interest; do not subtract unpaid months twice. Paid apprenticeship and a degree or other training route can have different costs and earning timelines, so calculate the fifth-year cumulative difference from the actual terms rather than assuming either path wins. Compare same-city, similar-level offers over the same period; list benefits, overtime, travel, variable pay and uncertain employment separately.",
+    "certs": [
+      {
+        "name": "California: C-46 and C-10 contractor classifications",
+        "officialScope": "California CSLB describes C-46 solar contractors as working on thermal and photovoltaic solar energy systems, with limits on other trades. C-10 is an electrical contractor classification; its scope and contractor licensing are distinct from an individual electrician certification.",
+        "workplaceBoundary": "A company’s contractor classification is not automatically a personal electrician credential. A manager title does not confer either.",
+        "verificationTips": "Check CSLB license status and classification for the contracting business, then ask DIR about the individual and work.",
+        "officialLinks": [
+          {
+            "label": "California CSLB C-46 scope",
+            "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C46"
+          },
+          {
+            "label": "California electrician certification and C-10",
+            "href": "https://www.dir.ca.gov/dlse/ecu/elecat.html"
+          }
+        ]
+      },
+      {
+        "name": "California: individual electrician certification",
+        "officialScope": "California DIR describes certification for electricians working under C-10 electrical contractors and provides the general electrician certification route. Specific work and exceptions require checking the agency’s current guidance.",
+        "workplaceBoundary": "Individual certification, eligibility for an examination and a contractor license are separate statuses; none is established by a project management title.",
+        "verificationTips": "Check the work, employer classification, examination and experience requirements with DIR before enrolling.",
+        "officialLinks": [
+          {
+            "label": "California general electrician",
+            "href": "https://www.dir.ca.gov/dlse/ecu/1a.html"
+          }
+        ]
+      },
+      {
+        "name": "Texas: electrical work and contractor",
+        "officialScope": "Texas TDLR states that non-exempt electrical work, including PV electrical installation, requires an individual license and must be performed through a licensed electrical contractor. Its guidance also describes exemptions; the facts of the job matter.",
+        "workplaceBoundary": "A turnkey solar provider has a contractor licensing requirement in TDLR’s guidance. Managing an installation does not itself authorize the manager to perform electrical work.",
+        "verificationTips": "Check the individual license, contractor, proposed work and any exemption with TDLR and the local authority.",
+        "officialLinks": [
+          {
+            "label": "Texas electricians at a glance",
+            "href": "https://www.tdlr.texas.gov/media/pdf/ELC%20at%20a%20Glance.pdf"
+          },
+          {
+            "label": "Texas journeyman electrician",
+            "href": "https://www.tdlr.texas.gov/ELECTRICIANS/apply/individuals/journeyman-electrician.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask before accepting an offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Electrician",
+        "question": "Which systems and training hours are assigned, and how are pay, tools, travel and license fees handled?"
+      },
+      {
+        "label": "Manager",
+        "question": "Who approves design changes and safety decisions, and how are salary, project incentives and time between projects handled?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Mark items you want to investigate. The two lists are independent and do not produce a qualification or score.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "drawing",
+        "track": "roleA",
+        "label": "Read an electrical record",
+        "summary": "Compare a fictional work order with a plan and identify a missing approval without performing electrical work.",
+        "interviewQuestions": [
+          "Who checks a discrepancy before field work proceeds?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "track": "roleB",
+        "label": "Map project dependencies",
+        "summary": "Create a paper sequence for material delivery, design review, inspection and utility coordination. Mark unknown dates as unknown.",
+        "interviewQuestions": [
+          "Who can revise the schedule and who makes the technical decision?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleB",
+        "label": "Make a useful handoff",
+        "summary": "Write the issue, source documents, decision owner, next action and open status in a concise fictional note.",
+        "interviewQuestions": [
+          "How does the team record and close an open item?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "physical",
+        "track": "roleA",
+        "label": "Physical work and training",
+        "summary": "Ask about ladders, confined spaces, site travel, supervision and paid time in training.",
+        "interviewQuestions": [
+          "What equipment and training does the employer provide?"
+        ]
+      },
+      {
+        "id": "site",
+        "track": "roleB",
+        "label": "Site coordination and weather",
+        "summary": "Ask how the team manages rooftop access, weather, materials and shifting inspection dates.",
+        "interviewQuestions": [
+          "Who has authority to stop and reschedule unsafe work?"
+        ]
+      },
+      {
+        "id": "pay",
+        "track": "roleA",
+        "label": "Pay and expenses",
+        "summary": "List base pay, paid hours, tools, travel, fees, overtime and any uncertain project incentive separately.",
+        "interviewQuestions": [
+          "Which expenses are reimbursed and what hours are guaranteed?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What work is assigned, who reviews it and which qualifications are required for this location?"
+    ],
+    "crossTrackNote": "A solar project can require electrical specialists and a manager. A coordinated schedule is not a technical approval, and a trade credential is not a project-management assignment.",
+    "offlinePrintHint": "Bring a fictional handoff and one question about the actual position to an interview."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Start with the question that is most useful now; you do not need to take both tests.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Explore activities",
+        "description": "Explore interests in practical and organizing activities.",
+        "purposeHint": "Use this if you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Explore conditions",
+        "description": "Reflect on work style and conditions that matter to you.",
+        "purposeHint": "Use this to consider field work, coordination and training.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare two careers",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another occupation",
+        "description": "Compare another pair of careers.",
+        "purposeHint": "Use this if another trade or project role is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare questions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Record your questions",
+        "description": "Record questions about tasks, pay and credentials.",
+        "purposeHint": "Use this to prepare a next conversation or interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Electricians",
+        "href": "/en/career/jobs/electricians"
+      },
+      {
+        "label": "Solar Energy Installation Managers",
+        "href": "/en/career/jobs/solar-energy-installation-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How do I compare the pay structure of two offers?",
+      "answer": "Start with guaranteed cash and the method of payment. An electrician may be paid hourly with training and overtime terms; a manager offer may state salary or hourly pay and, if offered, an incentive whose conditions need to be written down. Ask whether electrical qualifications, technical scope, crew responsibility and project decisions affect the employer’s grade or review. Avoid a role that leaves you indefinitely copying drawings or chasing dates without exposure to actual electrical deliverables or project decisions. For same-city, similar-level offers, compare the same twelve months of paid hours and guaranteed pay, then list benefits, tools, travel, training costs, overtime and uncertain incentives separately. The broad supervisor wage series is not a solar-manager salary."
+    },
+    {
+      "id": "license",
+      "question": "Does a solar installation manager need an electrician license?",
+      "answer": "The job title alone does not answer that question. State rules depend on the work performed, contractor and exceptions. Texas describes individual and contractor requirements for non-exempt electrical work including PV; California distinguishes contractor classifications from individual electrician certification. A manager who coordinates a crew is not automatically authorized to do electrical work."
+    },
+    {
+      "id": "solar",
+      "question": "Is solar management limited to rooftop PV?",
+      "answer": "No. O*NET’s solar energy installation manager occupation includes both photovoltaic and solar-thermal installations. An individual opening may cover a narrower project type. Ask what equipment, customers and stages the employer actually assigns."
+    },
+    {
+      "id": "entry",
+      "question": "Can I enter either path without a four-year degree?",
+      "answer": "A four-year degree is not automatically required by either title. BLS describes apprenticeship as an electrician entry route, while manager openings set their own education and experience requirements. Compare paid training, fees, time to qualification and actual supervisory opportunities rather than assuming a classroom credential grants a license or a management job."
+    },
+    {
+      "id": "transfer",
+      "question": "Can an electrician move into solar installation management?",
+      "answer": "Yes, experience with drawings, crews and electrical site work can inform the transition. The next employer still decides the management assignment. Build evidence of scheduling, coordination and issue tracking, and clarify who approves designs and directs work."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A document or scheduling tool can organize a material list, summarize an open item or flag a mismatch for review when the employer permits its use. A person must verify the source, model and project status; the designated authority decides a design change and qualified people perform assigned work. A generated summary cannot certify a safe installation, pass an inspection or grant utility permission."
+    },
+    {
+      "id": "try",
+      "question": "How can I try the work without visiting a site?",
+      "answer": "Use the public DOE checklist and a fictional project card to practice a written electrical question or a project handoff. The activity tests how you organize information, not your ability to inspect or install a system. Do not handle equipment, perform construction or connect anything."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build a paper electrical or solar project portfolio",
+    "summary": "Choose a track. Use public O*NET, DOE and licensing materials in the sources below and fictional records only. These exercises do not qualify you to work on equipment or replace a license, inspection or approved plan.",
+    "tracks": [
+      {
+        "id": "electrician",
+        "title": "Electrical documentation track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET electrician task profile. Produce a one-page map of three assigned electrical outputs and two questions about an employer’s actual systems. Cite the source and distinguish a task description from permission to perform it."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the DOE historical checklist. Make a two-column document map of four listed electrical or inverter record checks and the project documents each would reference. Mark the checklist as historical and do not inspect equipment."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use a fictional service-panel work order and plan to write an issue note with one documented mismatch, two unknowns, a named electrical reviewer and a proposed document handoff. Do not diagnose, change a plan or specify physical procedures."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California DIR’s general electrician page and Texas TDLR’s journeyman page. Create a comparison of the two routes with the agency, individual credential and at least two questions about current eligibility. Cite each jurisdiction separately; do not claim the exercise satisfies requirements."
+          }
+        ]
+      },
+      {
+        "id": "solar",
+        "title": "Solar coordination track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET’s solar manager profile. Map three coordination duties, two project types including PV and solar thermal, and one decision that must be assigned by an employer. Cite the profile; do not treat duties as a personal authorization."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read DOE’s permitting and inspection page. Draw a fictional project timeline identifying permit, installation, local inspection and utility interconnection as distinct milestones. Mark which status would need documentation before moving to the next step."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a fictional material and crew dependency log for a delayed delivery, separate from the inverter exercise. Include an affected milestone, two stakeholders, an unknown decision and one schedule alternative awaiting approval. Do not instruct anyone to work on a site."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California CSLB’s C-46 description and Texas TDLR’s electrical guidance. Write a one-page jurisdiction map separating contractor scope, individual electrical work and project management. Include two questions to verify before a real project and a source link for each state."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupation tasks and conditions",
+      "links": [
+        {
+          "label": "O*NET electricians",
+          "href": "https://www.onetonline.org/link/summary/47-2111.00"
+        },
+        {
+          "label": "O*NET solar energy installation managers",
+          "href": "https://www.onetonline.org/link/details/47-1011.03"
+        },
+        {
+          "label": "BLS electricians occupational outlook",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm"
+        },
+        {
+          "label": "OSHA solar fall hazards",
+          "href": "https://www.osha.gov/green-jobs/solar/falls"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 employee wage distributions",
+      "links": [
+        {
+          "label": "Electrician national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2111.00"
+        },
+        {
+          "label": "Solar manager wage mapping to broad supervisor group",
+          "href": "https://www.onetonline.org/link/localwages/47-1011.03"
+        },
+        {
+          "label": "California electrician wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2111.00?st=CA"
+        },
+        {
+          "label": "California broad supervisor wages",
+          "href": "https://www.onetonline.org/link/localwages/47-1011.00?st=CA"
+        },
+        {
+          "label": "Texas electrician wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2111.00?st=TX"
+        },
+        {
+          "label": "Texas broad supervisor wages",
+          "href": "https://www.onetonline.org/link/localwages/47-1011.00?st=TX"
+        },
+        {
+          "label": "OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "licenses",
+      "title": "State licensing authorities",
+      "links": [
+        {
+          "label": "California C-46 solar contractor",
+          "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C46"
+        },
+        {
+          "label": "California electrician certification",
+          "href": "https://www.dir.ca.gov/dlse/ecu/elecat.html"
+        },
+        {
+          "label": "California general electrician route",
+          "href": "https://www.dir.ca.gov/dlse/ecu/1a.html"
+        },
+        {
+          "label": "Texas electrical licensing overview",
+          "href": "https://www.tdlr.texas.gov/media/pdf/ELC%20at%20a%20Glance.pdf"
+        },
+        {
+          "label": "Texas journeyman electrician",
+          "href": "https://www.tdlr.texas.gov/ELECTRICIANS/apply/individuals/journeyman-electrician.htm"
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Public project documents",
+      "links": [
+        {
+          "label": "DOE historical solar PV post-evaluation checklist, page 3",
+          "href": "https://www1.eere.energy.gov/wip/pdfs/solarpv_checklist.pdf#page=3"
+        },
+        {
+          "label": "DOE rooftop solar permitting and inspection",
+          "href": "https://www.energy.gov/cmei/systems/permitting-and-inspection-rooftop-solar"
+        }
+      ]
+    }
+  ],
+  "desktopExercise": {
+    "sectionTitle": "A rooftop solar plan meets an open equipment question",
+    "summary": "Choose one track and spend five minutes on paper. Read the sources or use the offline card; this fictional exercise does not authorize installation, connection, inspection or operation.",
+    "publicLinksHeading": "Public materials: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "DOE Solar PV Post-Evaluation Checklist, PDF page 3",
+        "href": "https://www1.eere.energy.gov/wip/pdfs/solarpv_checklist.pdf#page=3",
+        "note": "Read the inverter/electrical checklist row comparing model numbers with plans; do not perform an inspection."
+      },
+      {
+        "label": "DOE rooftop solar permitting and inspection",
+        "href": "https://www.energy.gov/cmei/systems/permitting-and-inspection-rooftop-solar",
+        "note": "Read the distinction between local inspection and utility interconnection."
+      }
+    ],
+    "factSummaryHeading": "Fictional project card: ",
+    "factSummarySegments": [
+      {
+        "text": "Fictional project PV-24 lists inverter model A on its approved plan; the project document says model B was delivered. No approved substitution is in the supplied record. The permit is recorded as issued, while the local inspection and utility interconnection approval are not recorded as complete. The documents do not establish what equipment is installed or its condition."
+      },
+      {
+        "text": "DOE’s historical checklist includes a row comparing inverter model numbers with plans. Its rooftop permitting page distinguishes inspection and utility connection. The project assigns an electrical lead to receive equipment questions and a site manager to receive schedule questions; the project lead makes the simulated design decision. Neither a scheduled inspection nor this paper exercise approves a change or connection."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Electrical drawing question",
+      "instruction": "Identify both model values and the missing approved substitution. Send the plan and delivery-record discrepancy to the electrical lead without choosing, installing or connecting equipment."
+    },
+    "taskB": {
+      "title": "Track B: Installation schedule question",
+      "instruction": "Identify the unresolved model issue and two unfinished project dependencies. Send the issue to the site manager and project lead without claiming an inspection or utility approval occurred."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Pass both common checks and the two checks for your chosen track.",
+    "rubricItems": [
+      "Common: Identify the record as fictional and do not treat inspection or utility approval as completed.",
+      "Common: Keep the model discrepancy open without authorizing installation or operation.",
+      "Track A: State model A in the plan versus model B in the delivery document and identify the missing approved substitution.",
+      "Track A: Route the electrical documentation question to the electrical lead without selecting equipment.",
+      "Track B: Identify the model discrepancy and the missing inspection and utility approval.",
+      "Track B: Route the schedule/decision issue to the site manager and project lead without asserting authority to approve."
+    ],
+    "sampleAnswerALabel": "Electrical note: ",
+    "sampleAnswerA": "The fictional approved plan for PV-24 says inverter model A, while the delivery document says model B; no approved substitution is supplied. I would send both references to the electrical lead for review rather than select a model. The record does not show completed local inspection or utility approval, or establish the equipment actually installed. The discrepancy remains open; this paper note authorizes no installation, connection or operation.",
+    "sampleAnswerBLabel": "Schedule note: ",
+    "sampleAnswerB": "PV-24 is fictional. Its plan and delivery record disagree on the inverter model, and no approved substitution is supplied. Local inspection and utility approval are both unrecorded, so I would flag those dependencies and send the issue to the site manager and project lead for a decision and revised schedule. A scheduled inspection is not a passed inspection. The issue remains open, and this note authorizes no installation, connection or operation."
+  }
+}

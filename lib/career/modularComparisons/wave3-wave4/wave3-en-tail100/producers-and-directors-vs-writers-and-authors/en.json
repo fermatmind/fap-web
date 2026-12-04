@@ -1,0 +1,585 @@
+{
+  "hero": {
+    "directAnswer": "A producer checks whether a replacement location, crew and time slot can be approved after a courtyard becomes unavailable. A director works out how to stage the scene in the space the team can use. A writer revises the scene so it still delivers the crucial story fact, even when the original action no longer works. The producer and director are grouped together in the occupational data. Their actual assignments can divide budget and creative authority. Writers and Authors is a broad occupation too, and the writing example here comes from a scripted production. Pick the path by the work you would own when the design changes.",
+    "roleA": {
+      "badgeTitle": "Producer or Director",
+      "riasecLabel": "Holland AEC",
+      "aliases": "Producer, Director, Creative Producer",
+      "keywords": "Call sheet, scene coverage, production schedule"
+    },
+    "roleB": {
+      "badgeTitle": "Writer or Author",
+      "riasecLabel": "Holland AEC",
+      "aliases": "Writer, Author, Screenwriter",
+      "keywords": "Scene heading, continuity, revision notes"
+    },
+    "interviewBoundaryTitle": "Find the actual decision at the center of the job",
+    "interviewBoundaryQuestions": [
+      "Which scene, staffing or schedule decisions can I own on an ordinary day?",
+      "Which draft would I be paid to deliver and who can ask for changes?"
+    ],
+    "riasecBoundaryNote": "The Holland code is the same for these occupations. Compare your interest in coordinating a production with your interest in revising text, and verify how the employer assigns each."
+  },
+  "topology": {
+    "title": "A replacement location changes the plan and the page",
+    "summary": "The calls and the script advance from the same facts. Each has a separate approval and audience.",
+    "ariaLabel": "Production planning and scene revision",
+    "leftZoneTitle": "Production sequence",
+    "leftSteps": [
+      {
+        "title": "List the fixed constraints",
+        "detail": "Check who is already scheduled, when the site is available and which decision is time-sensitive. Record the source of the location status."
+      },
+      {
+        "title": "Sketch a proposed day",
+        "detail": "Work with department leads on the time, staffing and staging consequences. Keep dependencies visible for the producer and director who review the change."
+      },
+      {
+        "title": "Issue the cleared version",
+        "detail": "After the team has the permissions and review it needs, issue a dated call sheet or approved update. Make sure the next department can tell which earlier version it replaces."
+      }
+    ],
+    "centerZoneTitle": "Decisions shared across roles",
+    "upperBridge": {
+      "title": "Preserve the scene’s purpose",
+      "line1": "A new location can remove an object or action the plot depends on.",
+      "line2": "Write down which story fact must survive the change."
+    },
+    "lowerBridge": {
+      "title": "Trace what changed",
+      "line1": "A draft script and draft schedule can circulate at different speeds.",
+      "line2": "Identify their versions and the person who clears each for use."
+    },
+    "rightZoneTitle": "Writing sequence",
+    "rightSteps": [
+      {
+        "title": "Find the story requirement",
+        "detail": "Identify what the audience has to know and which character needs to know it by the end of the scene. Mark which details are flexible."
+      },
+      {
+        "title": "Revise on the page",
+        "detail": "Write an action, line or transition that works with the known location limits. Read it against adjacent beats so an item or fact does not appear without setup."
+      },
+      {
+        "title": "Hand over a controlled draft",
+        "detail": "Label the version and note the change to the editor or assigned approver. Record any unresolved production facts that still affect which version can be used."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences behind a shared creative label",
+    "summary": "Compare the output, people and hard days. Expand for project rhythm, hiring evidence and long-term scope.",
+    "roleAColumn": "Producer or Director",
+    "roleBColumn": "Writer or Author",
+    "expandButtonLabel": "Show 3 rows: Project rhythm, Hiring evidence, Long-term scope",
+    "collapseButtonLabel": "Hide 3 rows: Project rhythm, Hiring evidence, Long-term scope",
+    "rows": [
+      {
+        "id": "work-product",
+        "dimension": "Work product",
+        "roleA": "A production schedule, call sheet, rehearsal or coverage plan. A producer may own budget and resources while a director owns staging choices within the project’s authority.",
+        "roleB": "A script, manuscript or rewrite with a clear revision history. The screenwriting sample uses a scene revision and a short explanation for the next reader.",
+        "defaultVisible": true
+      },
+      {
+        "id": "daily-tools",
+        "dimension": "Daily tools",
+        "roleA": "Scheduling and budget software, a breakdown sheet, a storyboard and a shared call sheet. Each department needs a version it can recognize.",
+        "roleB": "A word processor or screenplay software, annotated notes, tracked versions and a continuity document. Link the revised passage to the request it answers.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority-and-review",
+        "dimension": "Authority and review",
+        "roleA": "The contract or employer decides who can release a schedule, approve a new expense or make a final creative call. Large crews often assign these approvals to different people.",
+        "roleB": "The assignment may grant control over revisions or require editor, client or showrunner approval. Authorship, credit, ownership and the power to release text have separate terms.",
+        "defaultVisible": true
+      },
+      {
+        "id": "a-cost-that-can-make-you-leave",
+        "dimension": "A cost that can make you leave",
+        "roleA": "A late site, cast or budget change can force calls to several teams at once, with each moving a different deadline. Some of the hardest days end with careful rescheduling instead of a shoot.",
+        "roleB": "Several rounds can remove the original line or scene you liked best. The role can involve waiting for notes, handling contradictory requests and rebuilding a page on a short deadline.",
+        "defaultVisible": true
+      },
+      {
+        "id": "feedback-under-pressure",
+        "dimension": "Feedback under pressure",
+        "roleA": "Ask which person can be reached for an immediate delivery or budget decision. Report a constraint with its schedule impact and a proposed fallback.",
+        "roleB": "Ask what one revision has to accomplish and which feedback takes priority. Save the version and record questions before polishing lines that may still change.",
+        "defaultVisible": true
+      },
+      {
+        "id": "project-rhythm",
+        "dimension": "Project rhythm",
+        "roleA": "Shoot days and deadlines can concentrate hours. If the job covers early planning and late edits, ask which dates require availability and how those periods are paid.",
+        "roleB": "Writing can move between long blocks of independent work and fast review cycles. Ask whether paid time includes meetings, research and revisions.",
+        "defaultVisible": false
+      },
+      {
+        "id": "hiring-evidence",
+        "dimension": "Hiring evidence",
+        "roleA": "Show a schedule, decision log or approved production plan that you can discuss without disclosing private material. Explain who used it.",
+        "roleB": "Bring original samples or work you have permission to share. A clean excerpt with a reasoned change note helps an editor see your revision judgment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "long-term-scope",
+        "dimension": "Long-term scope",
+        "roleA": "Look for greater responsibility for production size, department coordination or creative decisions. Experience directing a rehearsal and experience managing a budget may progress separately.",
+        "roleB": "Larger assignments can add longer formats, repeat clients, subject expertise or more influence on revisions. Confirm how credit and rights are set before pricing a job.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The story loses its courtyard",
+    "summary": "A scene originally gets a key fact across with an object in an outdoor location. A different setting might keep the story but needs written permission and production approval.",
+    "triggerLabel": "Location withdrawal: ",
+    "triggerBody": "The locations team reports that the planned courtyard is unavailable. A hallway may fit the timetable. The crew needs an approved location and the reader needs a revision that leaves the plot intact.",
+    "triggerCaveat": "Keep the scene on hold until the approvals required by the production are recorded. The example uses paper only.",
+    "rows": [
+      {
+        "stage": "Check the remaining window",
+        "roleLabel": "Producer or Director",
+        "tone": "roleA",
+        "verifiedFacts": "An availability note states when a substitute site could be free.",
+        "openGaps": "Written permission, the usable access window and the revised production plan are still open.",
+        "actionAndApproval": "Ask the location owner for a written disposition and send a conditional plan to the producer’s designated approver."
+      },
+      {
+        "stage": "Identify what the scene does",
+        "roleLabel": "Writer or Author",
+        "tone": "roleB",
+        "verifiedFacts": "The departing character has to learn a change that matters in a later scene.",
+        "openGaps": "The alternate location can remove the original object and staging action.",
+        "actionAndApproval": "Identify the fact in one line and propose an alternate exchange that preserves it."
+      },
+      {
+        "stage": "Prepare a trackable schedule change",
+        "roleLabel": "Producer or Director",
+        "tone": "roleA",
+        "verifiedFacts": "The schedule contains the scene number, cast and a held window.",
+        "openGaps": "The departments may still be using the courtyard version and its arrival notes.",
+        "actionAndApproval": "Prepare a marked revision and hold distribution as the approved call sheet. Name who will tell the team if the site is declined."
+      },
+      {
+        "stage": "Send the proposed script version",
+        "roleLabel": "Writer or Author",
+        "tone": "roleB",
+        "verifiedFacts": "The revised page can show the new action and the original plot information together.",
+        "openGaps": "The revision has yet to be chosen and the location remains conditional.",
+        "actionAndApproval": "Give the named story approver the script version and a short continuity note. Keep the prior draft retrievable."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Evidence that the update is usable",
+    "recoveryAcceptanceCriteria": [
+      "The team sees the correct site status and how much time is actually reserved.",
+      "The revised text communicates the same story fact with the known scene limits.",
+      "Each approval has an owner. The schedule and script can be matched to the versions the team received."
+    ],
+    "defenseLayerNote": "A producer may need to reschedule a scene even when the rewrite works. A writer may make a useful page revision while the physical location is still on hold."
+  },
+  "payAndCerts": {
+    "title": "Compare the payroll wage rows and project cash",
+    "summary": "Use the two broad occupational categories for context. Then map the actual project weeks and paid deliverables.",
+    "salaryHeading": "May 2025 U.S. national annual wages",
+    "salaryBody": "The $101,950 75th percentile for Writers and Authors is $11,590 above the $90,360 median for Producers and Directors in the May 2025 U.S. BLS OEWS tables. For Producers and Directors (27-2012), annual P10, P25, P50, P75 and P90 are $45,780, $62,670, $90,360, $134,800 and $198,540. Writers and Authors (27-3043) reports $44,310, $58,230, $76,910, $101,950 and $139,870 in the same order. The median difference is $13,450. Both categories include work beyond the film and scripted writing examples here. OEWS measures employee straight-time gross wages. It excludes self-employed earnings, overtime premiums and employer benefits.\n\nStart with actual hours and the type of contract. A salaried producer at one organization may handle planning through delivery year-round. Another person has a short engagement with a concentration of long days. A staff writer may have steady base pay while a contracted script project centers on milestones with variable timing. Ask about location, employer and experience level as well as who handles budgets, publication, editorial review and revision requests.\n\nMake a project cash timeline. Use only guaranteed weeks or contracted fees for the amount you can count on. Record when drafts, milestones or approved days trigger payment and the number of included revisions. List equipment, insurance, travel and time between projects as separate costs. Ask how cancellation, additional revisions and expenses are documented and which payments depend on acceptance, later sales or contingent compensation. Compare timing before translating an isolated fee into an annual wage.",
+    "certs": [
+      {
+        "name": "Authorship, assignment and creative review",
+        "officialScope": "The Copyright Office describes work made for hire in two situations: work by an employee within employment scope and certain specially ordered or commissioned works where the statutory requirements include an express signed written agreement.",
+        "workplaceBoundary": "A title, a credit or delivery of a file gives an incomplete account of ownership and authority. Guild provisions apply where the project is covered. Check who can order rewrites and who can distribute the result.",
+        "verificationTips": "Ask how credit, rights, revisions, approvals and usage are written down. Verify which parties can sign and keep each executed version accessible.",
+        "officialLinks": [
+          {
+            "label": "U.S. Copyright Office Circular 30",
+            "href": "https://www.copyright.gov/circs/circ30.pdf"
+          },
+          {
+            "label": "Writers Guild of America creative rights guide",
+            "href": "https://www.wga.org/contracts/know-your-rights/creative-rights-for-writers"
+          },
+          {
+            "label": "O*NET Producers and Directors",
+            "href": "https://www.onetonline.org/link/summary/27-2012.00"
+          },
+          {
+            "label": "O*NET Writers and Authors",
+            "href": "https://www.onetonline.org/link/summary/27-3043.00"
+          }
+        ]
+      },
+      {
+        "name": "State freelance contract examples",
+        "officialScope": "California’s SB 988 applies to defined bona fide independent contractors providing covered professional services at $250 or more by one contract or the same-party total over the preceding 120 days. New York General Business Law §§1410 and 1412 direct covered freelance arrangements to be in writing, with a threshold of $800 alone or aggregated over the immediately preceding 120 days.",
+        "workplaceBoundary": "Each law defines its hiring parties and covered work. California’s rules apply to qualifying contracts entered into or renewed from January 1, 2025. For New York payment dates, consult §1411. These examples address covered freelance terms, while rights and project approval have their own evidence.",
+        "verificationTips": "Ask who will sign the written contract, who approves completion, what payment date the contract specifies and which assignment and jurisdiction it actually covers.",
+        "officialLinks": [
+          {
+            "label": "California Senate Judiciary on SB 988, page 129",
+            "href": "https://sjud.senate.ca.gov/system/files/2025-01/2023-24-sjud-legislative-summaries-final-pdf.pdf#page=129"
+          },
+          {
+            "label": "California Judicial Council on SB 988, pages 28–29",
+            "href": "https://courts.ca.gov/system/files/file/2024_summaryofcourt-relatedlegislation.pdf#page=29"
+          },
+          {
+            "label": "New York Senate General Business Law Article 44-A official text",
+            "href": "https://legislation.nysenate.gov/pdf/laws/GBSA44-A"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions to bring to a hiring conversation",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Production duty",
+        "question": "Would I build and release the call sheet, or deliver an updated plan to the person who can release it?"
+      },
+      {
+        "label": "Writing duty",
+        "question": "What revision deliverable would I own, and how do reviewers record acceptance?"
+      },
+      {
+        "label": "Compensation",
+        "question": "What is paid at the first milestone, what remains contingent and who confirms the delivery date?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Try an approval handoff and a rewrite",
+    "summary": "Both roles need a clear next move from someone else. Decide which kind of revision you want to own repeatedly.",
+    "skillsHeading": "Work to try",
+    "skillsOptions": [
+      {
+        "id": "build-one-readable-call-sheet-change",
+        "track": "roleA",
+        "label": "Build one readable call-sheet change",
+        "summary": "Prepare a timed plan using a location note, a narrow staff window and one open permission. Show where each approval would appear.",
+        "interviewQuestions": [
+          "What does a producer or director have to get cleared before an updated schedule leaves the team?"
+        ]
+      },
+      {
+        "id": "rewrite-to-a-fixed-constraint",
+        "track": "roleB",
+        "label": "Rewrite to a fixed constraint",
+        "summary": "Change a short original scene after removing its starting location. Preserve one fact, an intended reaction and the fields needed for another person to recognize the new version.",
+        "interviewQuestions": [
+          "Who selects the rewrite and signs off on a change that affects later scenes?"
+        ]
+      },
+      {
+        "id": "maintain-approval-and-credit-record",
+        "track": "roleA",
+        "label": "Maintain approval and credit records",
+        "summary": "Tie a current creative file to the person authorizing the production change and use rights. Keep each decision dated.",
+        "interviewQuestions": [
+          "Who records manuscript or footage approvals when the schedule changes?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "check-the-hours-around-deadlines",
+        "track": "roleA",
+        "label": "Check the hours around deadlines",
+        "summary": "Ask which shoots or production days require early arrivals, hearing back late or moving work to a later day. Confirm how travel, prep and standby are funded.",
+        "interviewQuestions": [
+          "What happens to booked staff and compensation if a shoot day is moved?"
+        ]
+      },
+      {
+        "id": "check-the-notes-and-payment-process",
+        "track": "roleB",
+        "label": "Check the notes and payment process",
+        "summary": "Ask how a reviewer gives notes, when a draft counts as accepted and which additional revisions are paid.",
+        "interviewQuestions": [
+          "What is the most recent example of a revision that exceeded the original assignment?"
+        ]
+      },
+      {
+        "id": "check-work-between-projects",
+        "track": "roleB",
+        "label": "Check paid time between projects",
+        "summary": "Compare contracted draft and revision days with time between assignments, and ask what happens when the production moves a milestone.",
+        "interviewQuestions": [
+          "Which revision windows are paid when review gets pushed into the next month?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      {
+        "label": "Read one recent handoff",
+        "question": "What would a new hire see in an anonymized plan or revision package?"
+      },
+      {
+        "label": "Trace a chargeable decision",
+        "question": "Who decides when a late request changes the budget or commission scope?"
+      }
+    ],
+    "crossTrackNote": "Give both paper artifacts the same deadline. Compare whether you want to manage schedule and people dependencies or make wording and structure hold up under notes.",
+    "offlinePrintHint": "Save your comparison with the type of production or publication, reviewer and expected pay timing."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes after the location falls through",
+    "summary": "Use one minute to read, three to write and one to check per track. StudioBinder’s Call Sheet Definition introduces the document. The role descriptions give context for the writing handoff. The synthetic input below is enough to complete both tracks on paper.",
+    "publicLinks": [
+      {
+        "label": "StudioBinder call sheet guide",
+        "href": "https://www.studiobinder.com/blog/what-is-a-call-sheet/"
+      },
+      {
+        "label": "O*NET Writers and Authors",
+        "href": "https://www.onetonline.org/link/summary/27-3043.00"
+      },
+      {
+        "label": "O*NET Producers and Directors",
+        "href": "https://www.onetonline.org/link/summary/27-2012.00"
+      }
+    ],
+    "factSummary": "P65 handoffs due at 16:40. The courtyard is unavailable. Location note L1 lists a hallway as a candidate from 17:10 to 17:35, with full clearance by 17:35. L1 has no signed permission. Scene S1 has Miro reading a courtyard board to learn that the pickup moved from Gate 2 to Gate 4. A blank paper receipt is available for a rewrite. Location lead Kea obtains written site permission. Executive producer Jo approves the schedule. Story editor Lin approves the revised page. None of those approvals has arrived. No real site or production is involved.",
+    "taskA": {
+      "title": "Draft a conditional call-sheet entry",
+      "instruction": "Write the scene ID, proposed time window and clearance time, and identify the original plot fact. Assign all three owners and record what stays pending. Give Jo a basis to decide before scheduling anyone."
+    },
+    "taskB": {
+      "title": "Draft an original two-line scene change",
+      "instruction": "Use the paper receipt to convey the move from Gate 2 to Gate 4. Give Lin the new location and version with the proposed window, clearance time and deadline. Mark the approvals as pending and identify all three owners."
+    },
+    "rubricTitle": "Check the production record and the story fact",
+    "rubricPassRule": "Require all Common items and the chosen track item for a useful draft.",
+    "rubricItems": [
+      "Common: Cite P65, S1, L1 and the 16:40 handoff.",
+      "Common: Record 17:10 to 17:35 and the requirement to clear by 17:35.",
+      "Common: Preserve movement from Gate 2 to Gate 4 and name each approval owner.",
+      "Common: Keep site permission, production approval and story approval as pending.",
+      "Track A: Produce a conditional schedule entry.",
+      "Track B: Include a revised scene and a traceable version."
+    ],
+    "sampleAnswerA": "P65 for Jo by 16:40. S1 courtyard withdrawn. L1 lists hallway 17:10 to 17:35, full clearance by 17:35. Proposed call sheet only. Keep S1’s story point that pickup moved from Gate 2 to Gate 4, using a receipt if the rewrite is cleared. Kea obtains written site permission, Jo approves the schedule and Lin approves the revised page. All three are pending. Keep the scene on hold and circulate the schedule for review only.",
+    "sampleAnswerB": "P65, S1 revision 2, for Lin by 16:40. Interior hallway, conditional. Miro unfolds the receipt. He says, “Gate Four now. We can stop looking for Two.” Pickup moved from Gate 2 to Gate 4. L1 gives 17:10 to 17:35 with full clearance by 17:35. The courtyard is unavailable. Kea obtains written site permission. Jo approves the schedule. Lin approves this page. All three approvals are pending, so the new scene stays in draft.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day paper portfolio",
+    "title": "Test two ways of preparing the same project",
+    "summary": "Each week is a desk-sized deliverable. Use the provided inputs or the specified public chapter. Keep the acceptance check with the output.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Production planning",
+        "badge": "Track A",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read StudioBinder’s What is a Call Sheet and Who Sends Out Call Sheets sections. Create a five-line responsibility sheet for timing, locations and crew communication. Accept when each proposed responsibility has an owner and the call sheet has a clear audience."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a time budget from this new input: studio booked 9:00 to 10:00, setup 15 minutes, two portraits 12 minutes each, clearance 10 minutes. Show the gap or buffer and give the studio owner the exact end time. Accept when the total matches the booked hour with 11 minutes available."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a decision log: B3 promises five edited images Friday, a client asks for eight, and editor Rey has six complete. Jules reviews the scope after 12:15. Accept when original and requested scope are intelligible, and approver and unresolved work are recorded."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a distribution record for Release P3 rev 4, which corrects a Monday arrival from 08:30 to 09:00. Recipients Eden and Sol have revision 3. Owner Tay checks confirmations. Accept when the reader can identify the superseded version, replacement and notification status."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Writing and revision",
+        "badge": "Track B",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Write an original four-sentence paragraph where Nela chooses to return a borrowed clock before the shop closes at six. List the decision, reason and deadline. Accept when a fresh reader can identify all three without background notes."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a continuity table. Scene J1 says the spare key is inside a blue envelope. Later J2 has Mae open a green envelope and immediately use the key. Accept when the table cites both pages, records the conflict and gives an alternative that preserves the key’s origin."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a response to this complete note: editor Pax wants scene M2 shorter, permits removing the cafe description and requires keeping the printed appointment time of 10:15. Draft a two-line original revision and response. Accept if Pax can find the appointment and knows what changed."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read Copyright Office Circular 30 page 1, first two requirements paragraphs. Create an intake question sheet for this assignment: write an original narration from home for a client that has shared only a fee. Accept if the sheet identifies which employment or signed writing facts are missing and declines an ownership conclusion."
+          }
+        ]
+      }
+    ]
+  },
+  "pairId": "producers-and-directors-vs-writers-and-authors",
+  "locale": "en",
+  "title": "Producer or Director vs. Writer or Author: Who Changes the Plan When the Location Falls Through?",
+  "description": "Compare production schedules and script revisions when a location disappears, with pay, approval responsibilities and a five-minute desk exercise.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "tools": {
+    "title": "Choose the tool for your next decision",
+    "summary": "Pick the action that fits where you are in the search.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore whether managing the production or shaping the page sustains your attention.",
+        "purposeHint": "Select one realistic work sample to ask for."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Check how review rounds, deadlines and project hours fit your working conditions.",
+        "purposeHint": "Identify one condition you need to verify before choosing an assignment."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Explore related production, writing or editing careers.",
+        "purposeHint": "Keep an approval point or a work product constant."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Record the review owner, approved deliverable and earned payment date.",
+        "purposeHint": "Bring one concrete question to a practitioner."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Producer or Director",
+        "href": "/en/career/jobs/producers-and-directors"
+      },
+      {
+        "label": "Writer or Author",
+        "href": "/en/career/jobs/writers-and-authors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "how-should-i-compare-producer-director-or-writer-pay-across-project-offers",
+      "question": "How should I compare producer, director or writer pay across project offers?",
+      "answer": "Compare guaranteed weeks or draft fees, cancellation terms and payment dates before adding contingent amounts. Ask whether an ordinary day pays you to approve a new call sheet or revise a scene after notes, and where those duties change the rate or credit. If the role is largely coordination or copy changes, ask for a redacted schedule revision or editorial brief before comparing titles. Match region, project form, level and engagement length before using BLS wages for context."
+    },
+    {
+      "id": "are-producers-and-directors-the-same-job",
+      "question": "Are producers and directors the same job?",
+      "answer": "The wage data combines them in a published category. A specific production may assign the producer scheduling and resource decisions and the director staging and performance. Ask who controls each decision in the job being offered."
+    },
+    {
+      "id": "does-the-writing-role-have-to-be-screenwriting",
+      "question": "Does the writing role have to be screenwriting?",
+      "answer": "Writers and Authors is a broader group that includes people who write other material. The sample brings both page and production duties into the same decision. Ask for a job sample from the actual format you want to work in."
+    },
+    {
+      "id": "who-gets-to-approve-rewriting-and-distribution",
+      "question": "Who gets to approve rewriting and distribution?",
+      "answer": "Check the contract, assignments and project review process for both decisions. The fact that a person edits a draft or issues a schedule cannot settle all questions about credits, authorship and ownership."
+    },
+    {
+      "id": "what-can-ai-help-with-in-2026",
+      "question": "What can AI help with in 2026?",
+      "answer": "Software can extract dates, compare versions and draft a generic schedule or note. A human checks the source, decides how original creative material may be used and verifies project, employer and applicable agreement terms. Keep permission, approval and creative accountability with the named humans."
+    },
+    {
+      "id": "what-can-i-show-without-sharing-a-client-s-work",
+      "question": "What can I show without sharing a client’s work?",
+      "answer": "Prepare an original scene with a short change explanation or a synthetic schedule update with named dependencies. Ask a reviewer which details make it usable on a real project. Share prior materials only when you have permission."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupational-sources-and-wages",
+      "title": "Occupational sources and wages",
+      "links": [
+        {
+          "label": "O*NET Producers and Directors",
+          "href": "https://www.onetonline.org/link/summary/27-2012.00"
+        },
+        {
+          "label": "O*NET Writers and Authors",
+          "href": "https://www.onetonline.org/link/summary/27-3043.00"
+        },
+        {
+          "label": "May 2025 OEWS Producers and Directors",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=270000&measure=01&occupation=272012&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Writers and Authors",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=270000&measure=01&occupation=273043&year=2025"
+        }
+      ]
+    },
+    {
+      "id": "production-writing-and-contract-scope",
+      "title": "Production, writing and contract scope",
+      "links": [
+        {
+          "label": "StudioBinder call sheet guide",
+          "href": "https://www.studiobinder.com/blog/what-is-a-call-sheet/"
+        },
+        {
+          "label": "Writers Guild of America creative rights guide",
+          "href": "https://www.wga.org/contracts/know-your-rights/creative-rights-for-writers"
+        },
+        {
+          "label": "U.S. Copyright Office Circular 30",
+          "href": "https://www.copyright.gov/circs/circ30.pdf"
+        },
+        {
+          "label": "California Senate Judiciary on SB 988, page 129",
+          "href": "https://sjud.senate.ca.gov/system/files/2025-01/2023-24-sjud-legislative-summaries-final-pdf.pdf#page=129"
+        },
+        {
+          "label": "California Judicial Council on SB 988, pages 28–29",
+          "href": "https://courts.ca.gov/system/files/file/2024_summaryofcourt-relatedlegislation.pdf#page=29"
+        },
+        {
+          "label": "New York Senate General Business Law Article 44-A official text",
+          "href": "https://legislation.nysenate.gov/pdf/laws/GBSA44-A"
+        }
+      ]
+    }
+  ]
+}

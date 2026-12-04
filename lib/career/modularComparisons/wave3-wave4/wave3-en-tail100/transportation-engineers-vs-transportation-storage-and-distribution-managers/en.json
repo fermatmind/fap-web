@@ -1,0 +1,578 @@
+{
+  "hero": {
+    "directAnswer": "A transportation engineer reviews the plan that says where vehicles can wait at a warehouse entrance. A transportation, storage, and distribution manager prepares the shift’s dock schedule and decides which appointments can proceed within approved capacity. If the latest drawing and the operations note show different capacity, the engineer records the plan assumptions and who must approve them. The manager makes a workable schedule from capacity that is already authorized and flags the remainder. Choose transportation engineering if you want your work to support a design or technical decision. Choose distribution management if you prefer coordinating staff, space and arrivals when several commitments compete.",
+    "roleA": {
+      "badgeTitle": "Transportation Engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Traffic Engineer, Roadway Engineer",
+      "keywords": "Site circulation, plan review, design assumptions"
+    },
+    "roleB": {
+      "badgeTitle": "Transportation, Storage, and Distribution Manager",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Distribution Manager, Logistics Operations Manager",
+      "keywords": "Dock appointments, yard capacity, shift schedule"
+    },
+    "interviewBoundaryTitle": "Ask who can change each record",
+    "interviewBoundaryQuestions": [
+      "Who owns the drawing or circulation review in the first year?",
+      "Who can revise an appointment or confirm the working capacity for a shift?"
+    ],
+    "riasecBoundaryNote": "Holland interests help you decide which sample to try. Degree, employer and sign-off rules determine which responsibilities an opening can include."
+  },
+  "topology": {
+    "title": "A revised plan has to reach the people booking the yard",
+    "summary": "A change to the drawing and a change to the shift schedule have distinct evidence and approval owners.",
+    "ariaLabel": "Circulation design and warehouse scheduling",
+    "leftZoneTitle": "Engineering review",
+    "leftSteps": [
+      {
+        "title": "Find the stated basis",
+        "detail": "Trace the waiting-space count to the circulation plan, design assumption or field note the author used. Identify the version and scope before comparing it with the current operations record."
+      },
+      {
+        "title": "Record the conflict",
+        "detail": "Reconcile the note with the drawing and keep the observed and proposed versions apart. Explain what assumption could affect the design decision and what is still disputed."
+      },
+      {
+        "title": "Route the technical disposition",
+        "detail": "Send the question to the engineer in responsible charge and retain the reviewer’s disposition. Share only the approved interpretation with the operating team."
+      }
+    ],
+    "centerZoneTitle": "Where a plan meets a shift",
+    "upperBridge": {
+      "title": "One location with two records",
+      "line1": "The planned waiting area appears on a circulation drawing.",
+      "line2": "The appointment schedule uses the capacity authorized for the shift."
+    },
+    "lowerBridge": {
+      "title": "Two different decisions",
+      "line1": "The technical reviewer resolves the drawing issue.",
+      "line2": "The operations lead decides which bookings to make from approved capacity."
+    },
+    "rightZoneTitle": "Warehouse schedule",
+    "rightSteps": [
+      {
+        "title": "Check the live constraint in the record",
+        "detail": "Review the approved yard capacity, dock appointments and resources for the relevant shift. Write down which commitments can be handled under that information."
+      },
+      {
+        "title": "Make the exception visible",
+        "detail": "If demand exceeds the documented space, state how many accounts need follow-up. Check the customer and carrier deadlines with the people assigned to those contacts."
+      },
+      {
+        "title": "Document the schedule decision",
+        "detail": "Record confirmed and pending bookings separately. Give the next shift the version, the person who approved it and the open capacity question."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences at a warehouse entrance",
+    "summary": "Five rows open by default. Expand 3 more: Typical employers and industries, Season and workload, Progression.",
+    "roleAColumn": "Transportation Engineer",
+    "roleBColumn": "Transportation, Storage, and Distribution Manager",
+    "expandButtonLabel": "Show 3 rows: Typical employers and industries, Season and workload, Progression",
+    "collapseButtonLabel": "Hide 3 rows: Typical employers and industries, Season and workload, Progression",
+    "rows": [
+      {
+        "id": "core-deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "A circulation review, plan markup or design decision memo ties the assumption, source and review to the proposed drawing. A later reviewer can tell where the count came from.",
+        "roleB": "A yard and dock exception schedule describes booked and pending arrivals, staff or dock constraints, and the next update the carrier can expect.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools-at-work",
+        "dimension": "Tools at work",
+        "roleA": "CAD, GIS, turning exhibits, site notes and revision registers. A design team checks the limits of the source drawing before interpreting it.",
+        "roleB": "Transportation and warehouse management systems, appointment boards and shift rosters. The manager follows the exceptions that prevent dispatch or receiving.",
+        "defaultVisible": true
+      },
+      {
+        "id": "actual-review-authority",
+        "dimension": "Actual review authority",
+        "roleA": "A supervised designer may prepare work for a licensed professional who accepts responsibility on regulated projects. Ask who owns a conflict between site and design inputs.",
+        "roleB": "An employer assigns scheduling and staffing permission. A manager can coordinate bookings within that scope and escalate external permissions and engineering approvals.",
+        "defaultVisible": true
+      },
+      {
+        "id": "working-conditions-and-friction",
+        "dimension": "Working conditions and friction",
+        "roleA": "An old assumption can force rework after multiple disciplines have already reviewed a plan. Ask how much time goes to notes, agency comments and site visits.",
+        "roleB": "A missed appointment can affect labor and customer commitments before a report is complete. Ask about evenings, weekends and how much of the queue you inherit.",
+        "defaultVisible": true
+      },
+      {
+        "id": "education-and-transition-sample",
+        "dimension": "Education and transition sample",
+        "roleA": "Civil engineering typically starts with a relevant bachelor’s degree. Bring a supervised plan-issue memo or annotated comparison, with the source and sign-off boundaries visible.",
+        "roleB": "Related work experience is important, and education varies by employer. A dispatcher or warehouse lead can show a redacted backlog, usable exception schedule and staffing decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "typical-employers-and-industries",
+        "dimension": "Typical employers and industries",
+        "roleA": "Engineering consultancies and transportation or public works agencies can assign different balances of design, traffic review and stakeholder coordination.",
+        "roleB": "A distribution center, carrier, manufacturer or third-party logistics provider can shift the emphasis among storage, dispatch, equipment availability and service targets.",
+        "defaultVisible": false
+      },
+      {
+        "id": "season-and-workload",
+        "dimension": "Season and workload",
+        "roleA": "Reviews can accumulate near submittals and capital-program milestones. Ask how often a person in the role rotates between office review and field observation.",
+        "roleB": "Seasonal volume can change staffing and arrival windows. Ask how weekday and weekend shifts differ and whether the manager is called when another lead is on duty.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Progression",
+        "roleA": "Look for design ownership, review depth and supervised experience that the state board will evaluate. A grade change may still depend on project scope.",
+        "roleB": "Look for more authority over volume, carriers, staffing and exception approvals. A larger title alone does not show how much of the schedule you actually control.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Records disagree before dispatch confirms the shift",
+    "summary": "A pending plan shows space the approved shift record does not provide. The warehouse needs a clear commitment without assuming the new plan is cleared.",
+    "triggerLabel": "Capacity disagreement: ",
+    "triggerBody": "The current authorization names two waiting positions. A later design drawing shows three. The operations queue has three bookings due at the same time, and the latest drawing has no approval.",
+    "triggerCaveat": "This is a paper handoff. The record does not establish safe traffic operations or authorize use of any space.",
+    "rows": [
+      {
+        "stage": "Read the current approvals",
+        "roleLabel": "Transportation Engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The design versions record two different capacity assumptions.",
+        "openGaps": "The later drawing’s review status and its basis are missing.",
+        "actionAndApproval": "Log the version conflict. Ask the person in responsible charge which document controls and what evidence is needed."
+      },
+      {
+        "stage": "Compare bookings to authorization",
+        "roleLabel": "Transportation, Storage, and Distribution Manager",
+        "tone": "roleB",
+        "verifiedFacts": "The queue can be compared with the approved count.",
+        "openGaps": "No authority for a third commitment appears in the shift record.",
+        "actionAndApproval": "Use the approved count when documenting the mock schedule. Keep the extra appointment pending."
+      },
+      {
+        "stage": "Record the conditions",
+        "roleLabel": "Transportation Engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The memo can identify the precise assumption that differs.",
+        "openGaps": "A draft sizing change still needs applicable professional review.",
+        "actionAndApproval": "Preserve the existing authorized reference and the unresolved change request in the engineering file."
+      },
+      {
+        "stage": "Hand off the exception",
+        "roleLabel": "Transportation, Storage, and Distribution Manager",
+        "tone": "roleB",
+        "verifiedFacts": "The receiving team can see which appointments are within the approved capacity.",
+        "openGaps": "The remaining account needs a decision and a verified updated window.",
+        "actionAndApproval": "Give the next shift the booking state, carrier-contact owner and who can authorize changes."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What a later shift can verify",
+    "recoveryAcceptanceCriteria": [
+      "The decision names the source and version for current capacity.",
+      "The engineering approval and appointment authorization can be traced independently.",
+      "The record preserves all pending changes without relying on remembered instructions."
+    ],
+    "defenseLayerNote": "A plan review and appointment decision can advance at different times. Keep their approved versions attached to the records that other teams use."
+  },
+  "payAndCerts": {
+    "title": "Compare the wage groups, then price the actual hours",
+    "summary": "Transportation Engineers use a broader Civil Engineers wage reference. The management occupation has its own published row.",
+    "salaryHeading": "May 2025 U.S. national annual wages",
+    "salaryBody": "The $129,680 75th percentile for the broader Civil Engineers category is $22,450 above the $107,230 median for Transportation, Storage, and Distribution Managers. Civil Engineers (17-2051), which includes Transportation Engineers, reports $68,240, $79,930, $100,840, $129,680 and $163,220 at the annual P10, P25, median, P75 and P90. The published management group (11-3071) reports $65,120, $82,440, $107,230, $146,770 and $194,900. The group medians differ by $6,390. May 2025 U.S. OEWS covers gross straight-time wages of wage and salary workers. It excludes self-employment earnings, employer-paid benefits, shift differentials and overtime premiums. The gap is between published groups.\n\nCompare a consulting or agency engineering role with a manager role of similar seniority in the same labor market. The engineer may be offered a grade based on supervised design scope and project ownership. The manager may have performance terms tied to facility outcomes and multiple shifts. Confirm actual authority over approvals, staff and budgets. Ask which shift differentials, benefits and bonuses are documented. Treat reimbursement and discretionary amounts separately so a larger headline does not hide higher costs or irregular availability.\n\nMake a 90-day calendar showing base, dates of guaranteed payments and expected hours. Record any shift pay, overtime and performance pay on the dates they can be earned and paid. Compare insurance deductions, retirement contributions, travel costs and support for exams or training. Ask whether shifting into another schedule changes eligibility. Compare hours, location and written benefits before looking at an annual number or a self-employed contract quote.",
+    "certs": [
+      {
+        "name": "Professional engineering authorization",
+        "officialScope": "State boards govern regulated professional engineering. Texas Occupations Code §1001.401 requires the license holder’s seal on covered plans, specifications, plats and reports issued for projects to be used or built in Texas, subject to statutory exemptions. Oklahoma Title 59 §475.15 requires covered documents presented to clients, users or public agencies to be sealed and signed under board rules by a competent licensee in responsible charge.",
+        "workplaceBoundary": "A logistics appointment or shift roster reflects employer authority. A supervised engineer may prepare documents within the employer’s review process, and a duty needing professional responsibility follows separate state requirements.",
+        "verificationTips": "Ask who has responsible charge, whether the document is preliminary or final and where the jurisdiction and credential can be verified.",
+        "officialLinks": [
+          {
+            "label": "Texas Board engineering practice acts and rules",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+          },
+          {
+            "label": "Oklahoma Statutes Title 59 §475.15",
+            "href": "https://oklahoma.gov/pes/resources/regulatory-documents/statutes/section-475-15.html"
+          },
+          {
+            "label": "Oklahoma engineering board licensure pathways",
+            "href": "https://oklahoma.gov/pes/license-requirements/engineers.html"
+          }
+        ]
+      },
+      {
+        "name": "Logistics assignment and employer training",
+        "officialScope": "The BLS handbook describes related experience as important for transportation, storage and distribution managers. Education and internal qualifications differ by employer.",
+        "workplaceBoundary": "Distinguish scheduling, carrier management and any separate driver duties. A management title does not itself grant driving authority. Site access and scheduling are governed by the job and employer.",
+        "verificationTips": "Ask who can change the dock calendar, who covers staffed shifts and how the company trains someone to handle exceptions.",
+        "officialLinks": [
+          {
+            "label": "O*NET Transportation, Storage, and Distribution Managers",
+            "href": "https://www.onetonline.org/link/summary/11-3071.00"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for the workplace",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Engineering scope",
+        "question": "Would I prepare the circulation review and explain its assumptions or mainly update drawings?"
+      },
+      {
+        "label": "Management scope",
+        "question": "Would I own the exception schedule or forward requests to a separate shift lead?"
+      },
+      {
+        "label": "Cash and hours",
+        "question": "Which work schedule and benefits are part of the offer I am comparing?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare how you handle a disputed capacity count",
+    "summary": "Take a small design review and a small schedule exception to an informational interview. Get feedback on what the real role would add.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "trace-a-plan-assumption",
+        "track": "roleA",
+        "label": "Trace a plan assumption",
+        "summary": "Pair a plan revision with a source note and show what count each supports.",
+        "interviewQuestions": [
+          "What sort of plan conflict would reach me first?"
+        ]
+      },
+      {
+        "id": "write-a-short-review-memo",
+        "track": "roleA",
+        "label": "Write a short review memo",
+        "summary": "Report one mismatch and identify the engineer who decides it.",
+        "interviewQuestions": [
+          "How do you mark a draft that is safe to discuss but awaiting review?"
+        ]
+      },
+      {
+        "id": "read-the-arrival-constraint",
+        "track": "roleB",
+        "label": "Read the arrival constraint",
+        "summary": "List scheduled arrivals and authorized capacity without changing the record.",
+        "interviewQuestions": [
+          "Which limits matter most in a warehouse shift?"
+        ]
+      },
+      {
+        "id": "prepare-an-exception-handoff",
+        "track": "roleB",
+        "label": "Prepare an exception handoff",
+        "summary": "Write who contacts an unconfirmed carrier and who can authorize a new slot.",
+        "interviewQuestions": [
+          "What version do the next shift and dispatch see?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "check-the-mix-of-field-and-desk-work",
+        "track": "roleA",
+        "label": "Check the mix of field and desk work",
+        "summary": "Ask where source notes come from, who travels and how much of the week belongs to comment review.",
+        "interviewQuestions": [
+          "When are junior engineers expected to visit sites?"
+        ]
+      },
+      {
+        "id": "check-shift-coverage",
+        "track": "roleB",
+        "label": "Check shift coverage",
+        "summary": "Ask who can inherit the schedule, how late work is handled and whether rotating shifts are part of the position.",
+        "interviewQuestions": [
+          "What happens if the last outbound or inbound booking needs to move after my shift?"
+        ]
+      },
+      {
+        "id": "check-how-much-authority-is-delegated",
+        "track": "roleB",
+        "label": "Check how much authority is delegated",
+        "summary": "Ask how carrier changes, staffing costs and exception approvals are assigned.",
+        "interviewQuestions": [
+          "Which commitment can I revise without involving another person?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      {
+        "label": "Show one artifact",
+        "question": "Could we read an anonymized handoff from an ordinary work week?"
+      },
+      {
+        "label": "Check progression",
+        "question": "Which responsibility changes when a new person advances a grade?"
+      }
+    ],
+    "crossTrackNote": "Use the same deadline for either exercise. Compare whether the record you most want to improve is a design issue or a working appointment schedule.",
+    "offlinePrintHint": "Write down the department, versions, approval owners and shift conditions for each opening."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with three bookings and two approved spaces",
+    "summary": "Choose one track. Read for one minute, draft for three and score for one. The occupational sources explain the work products. Use only the synthetic paper records.",
+    "publicLinks": [
+      {
+        "label": "O*NET Transportation Engineers",
+        "href": "https://www.onetonline.org/link/summary/17-2051.01"
+      },
+      {
+        "label": "O*NET Transportation, Storage, and Distribution Managers",
+        "href": "https://www.onetonline.org/link/summary/11-3071.00"
+      }
+    ],
+    "factSummary": "Packet Y91 is due 08:20. Approved operations note O2 allows two simultaneous waiting positions. Preliminary plan P3 depicts three and has no professional approval. The 09:00 appointment board D4 lists Juniper first, Rowen second and Tide third. Site policy in this case keeps board order and uses O2 until a revision is approved. There is no approved alternate time or engineering disposition. Ena drafts the engineering memo. Pri is the professional plan reviewer. Sol owns carrier follow-up. Vera approves the schedule. All decisions described here are paper records.",
+    "taskA": {
+      "title": "Prepare the engineering discrepancy memo",
+      "instruction": "Compare P3 with O2 and D4. Identify surplus demand, current disposition and what remains open. Cite the deadline and all four owners. Give Pri a traceable review question."
+    },
+    "taskB": {
+      "title": "Prepare the schedule exception note",
+      "instruction": "Record who is within the two authorized positions and the third booking that remains pending. Note the version conflict, missing approvals, deadline and all four assigned roles."
+    },
+    "rubricTitle": "Check the shared record and chosen output",
+    "rubricPassRule": "Score four Common items plus the item for your chosen track, five possible. A complete handoff scores five.",
+    "rubricItems": [
+      "Common: Include Y91, 08:20 and the 09:00 appointments.",
+      "Common: Distinguish O2 two, P3 three, and D4 three in board order.",
+      "Common: Preserve pending approval and alternate time and the one-position difference.",
+      "Common: Name Ena, Pri, Sol and Vera with assigned duties.",
+      "Track A: Produce a plan-review question based on the document conflict.",
+      "Track B: List the two in-scope bookings and one pending."
+    ],
+    "sampleAnswerA": "Y91 due 08:20. O2 allows two. Preliminary P3 shows three with no professional approval. D4 at 09:00 lists Juniper, Rowen and Tide in that order, one more than O2. Use O2 and leave Tide pending with no alternate time. Ena drafts the memo. Ask Pri whether the documented third position in P3 has sufficient evidence and professional approval to replace the two-position limit in O2. Sol handles carrier follow-up and Vera approves the schedule. No engineering disposition is recorded.",
+    "sampleAnswerB": "Y91 schedule handoff at 08:20 for D4’s 09:00 Juniper, Rowen and Tide. O2 allows two simultaneous positions. Juniper and Rowen fit in board order, and Tide stays pending with no approved alternative. P3 depicts three spaces, a one-position difference with no professional approval or disposition. Ena drafts the engineering memo and Pri reviews it. Sol owns carrier follow-up. Vera approves the schedule. Keep O2 as the schedule basis.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "pairId": "transportation-engineers-vs-transportation-storage-and-distribution-managers",
+  "locale": "en",
+  "title": "Transportation Engineer vs. Transportation, Storage, and Distribution Manager: Who Clears the Third Truck?",
+  "description": "Compare a warehouse circulation plan issue with a dock appointment exception using U.S. pay and a five-minute desk exercise.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Start with the question that would affect your career choice.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore whether design responsibility or daily operations holds your attention.",
+        "purposeHint": "Pick the artifact to discuss with an employer."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Check your tolerance for field notes, review cycles and rotating shifts.",
+        "purposeHint": "Find the condition that could change your decision."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Compare a related design, logistics or warehouse role.",
+        "purposeHint": "Hold responsibility and work conditions steady."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Save the version, sign-off owner and question about hours.",
+        "purposeHint": "Use the notes in a short hiring conversation."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Transportation Engineer",
+        "href": "/en/career/jobs/transportation-engineers"
+      },
+      {
+        "label": "Transportation, Storage, and Distribution Manager",
+        "href": "/en/career/jobs/transportation-storage-and-distribution-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "how-do-i-compare-transportation-engineering-and-distribution-management-pay",
+      "question": "How do I compare transportation engineering and distribution management pay?",
+      "answer": "Start with base and hours, then ask how shift differential, bonus, travel or exam support is documented and when it arrives. Ask who regularly writes the plan review or owns the dock exception schedule, and how those responsibilities affect the grade. If the role mostly updates drawings or relays bookings, ask to see a redacted handoff. Compare region, seniority and benefits at similar hours. The national employee wage rows exclude self-employment, and the civil engineering row includes other specialties."
+    },
+    {
+      "id": "who-decides-whether-the-drawing-can-be-used",
+      "question": "Who decides whether the drawing can be used?",
+      "answer": "A regulated engineering deliverable follows the appropriate state practice rules and designated reviewer. Ask who has responsible charge and how a preliminary version is distinguished from a final one."
+    },
+    {
+      "id": "can-an-operations-manager-change-the-layout",
+      "question": "Can an operations manager change the layout?",
+      "answer": "The manager can propose changes and explain the operational need. The owning team and qualified reviewer decide the scope of a layout change and any professional approval needed."
+    },
+    {
+      "id": "what-makes-a-switch-into-distribution-management-credible",
+      "question": "What makes a switch into distribution management credible?",
+      "answer": "Show responsibility for a limited operational decision, the original inputs and its effect on a shift or customer handoff. Ask which operational experience the opening requires."
+    },
+    {
+      "id": "what-can-ai-help-with-in-2026",
+      "question": "What can AI help with in 2026?",
+      "answer": "It can organize a document comparison, summarize an approved note or draft an exception message. The people assigned to review the drawing and approve the schedule still verify the versions, evidence and permissions."
+    },
+    {
+      "id": "what-credential-matters-for-an-engineering-transition",
+      "question": "What credential matters for an engineering transition?",
+      "answer": "Start with the employer’s education and supervised experience requirements, then check the relevant state board for eligibility and the responsibilities that require licensure."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupational-and-wage-evidence",
+      "title": "Occupational and wage evidence",
+      "links": [
+        {
+          "label": "O*NET Transportation Engineers",
+          "href": "https://www.onetonline.org/link/summary/17-2051.01"
+        },
+        {
+          "label": "O*NET Transportation, Storage, and Distribution Managers",
+          "href": "https://www.onetonline.org/link/summary/11-3071.00"
+        },
+        {
+          "label": "O*NET wage classification for Transportation Engineers",
+          "href": "https://www.onetonline.org/link/localwages/17-2051.01"
+        },
+        {
+          "label": "May 2025 OEWS Civil Engineers",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=170000&measure=01&occupation=172051&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Transportation, Storage, and Distribution Managers",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=110000&measure=01&occupation=113071&year=2025"
+        },
+        {
+          "label": "BLS OEWS FAQ, benefits, employee scope and wage exclusions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        }
+      ]
+    },
+    {
+      "id": "state-professional-practice",
+      "title": "State professional practice",
+      "links": [
+        {
+          "label": "Texas Board engineering practice acts and rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+        },
+        {
+          "label": "Oklahoma Statutes Title 59 §475.15",
+          "href": "https://oklahoma.gov/pes/resources/regulatory-documents/statutes/section-475-15.html"
+        },
+        {
+          "label": "Oklahoma engineering board licensure pathways",
+          "href": "https://oklahoma.gov/pes/license-requirements/engineers.html"
+        },
+        {
+          "label": "FHWA Jason’s Law, Truck Parking Metrics, chapter 4",
+          "href": "https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch4.htm"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day optional practice",
+    "title": "Build a transportation review or fulfillment portfolio",
+    "summary": "Choose the track that matches the decision you want to practice. Use the public sources and synthetic records below. Each week produces a separate document another reader can review without access to a site or a company system.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Transportation engineering evidence",
+        "badge": "Track A",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read FHWA Truck Parking Metrics, Analysis of Methodologies and Metrics, for the supply and demand headings. Make a one-page evidence dictionary for a proposed planning review. Include listed spaces as supply and a separately defined truck activity count as demand context. Pass when each entry has its unit, named period and source heading."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a revision comparison for synthetic sources A1 (approved, two positions), A2 (draft, three positions) and A3 (drawing index, approval field blank). Pass when all three sources retain their status, the one-position difference is explicit, and the reviewer can see which plan is currently authorized."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read FHWA Truck Parking Metrics, Review of Truck Parking Metrics. Write a limitation memo for two synthetic snapshots: T1 lists 12 spaces for Area C on Tuesday; T2 counts nine vehicle arrivals during one hour on Friday. Pass when the units and time windows stay separate and you name evidence needed before drawing conclusions about adequacy."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the Texas Board law and rules, Occupations Code §1001.401, and synthetic review file R9, dated May 14, which has a draft review memo and an empty professional approval field. Write a sign-off trace for the document only. Pass if document preparation, license-related review and an unresolved release decision remain separately identified."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Fulfillment records and handoffs",
+        "badge": "Track B",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET Tasks for Transportation, Storage, and Distribution Managers alongside paper register D1: Jo owns the assignment list, Lex supplies the receipt count and Ari approves the next staffing record. Draw a three-role handoff card. Pass when each input, owner and acceptance decision can be traced to the stated record."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use synthetic fulfillment board H2 with twelve requests, eight confirmed, two awaiting reschedule and two missing a supervisor response. Make a status reconciliation. Pass if the four unresolved requests remain split into the two different evidence states and all counts reconcile to twelve."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read FHWA Truck Parking Metrics, Analysis of Methodologies and Metrics, and make a meeting note for synthetic W3. The planning team supplies an inventory of sixteen marked spaces; an internal shift log lists ten approved appointment slots. Shift supervisor Imani verifies that log. Pass when each count preserves its distinct unit and source and the note states who confirms the shift record."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a closeout packet from synthetic X4. The customer-facing status form is approved by Nia, the morning coverage roster has one reviewer comment still open with Kai listed as its owner, and the cost sheet of $210 is a draft. Pass when the packet gives each document a different status, assigns the roster comment to its owner Kai and keeps the draft cost outside authorized reporting."
+          }
+        ]
+      }
+    ]
+  }
+}

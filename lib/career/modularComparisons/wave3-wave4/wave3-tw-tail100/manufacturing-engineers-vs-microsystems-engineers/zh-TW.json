@@ -1,0 +1,659 @@
+{
+  "pairId": "manufacturing-engineers-vs-microsystems-engineers",
+  "locale": "zh-TW",
+  "title": "製造工程師 vs 微機電系統工程師：感測器試產良率掉了，先查整批還是元件？",
+  "shortTitle": "製造工程師 vs 微機電系統工程師",
+  "description": "在臺灣做製造工程還是 MEMS？從試產批次、品質管制、微感測器晶圓級封裝和量測，比較工作成果、薪資與入行準備。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "試做的感測器在研發桌上看起來可用，一上試產線就有數件沒通過。會議上兩個人都在看同一張表，想帶走的證據卻不一樣。製造工程師先分清哪一批、哪道站點和哪份製程紀錄要往回找；微機電系統工程師把元件、封裝和量測條件對到同一版，判斷這批資料能不能用來驗證功能。你若喜歡讓一條產線穩定交付，可看製造工程；若想解釋微型結構如何改變感測表現，先試 MEMS。",
+    "roleA": {
+      "badgeTitle": "製造工程師",
+      "riasecLabel": "何倫 RIC",
+      "aliases": "製造工程、試產轉量產、製程整合是求職搜尋詞；各廠定義不同。",
+      "keywords": "MES、SPC、批次履歷、良率、製程放行"
+    },
+    "roleB": {
+      "badgeTitle": "微機電系統工程師",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "MEMS 工程、微機電感測器、感測晶片製程。",
+      "keywords": "晶圓圖、微結構、晶圓級封裝、特性量測"
+    },
+    "interviewBoundaryTitle": "把職缺名稱換成兩個面試問題",
+    "interviewBoundaryQuestions": [
+      "新人能從 MES 找到批次、站點與檢驗條件，還是只負責整理月報？",
+      "微機電職缺以元件設計、晶圓試製、封裝還是量測為主？由誰審查樣本條件？"
+    ],
+    "riasecBoundaryNote": "何倫碼取六個興趣維度的前三項。可用來分辨喜歡的活動，技能、任用與實作表現各有另外的證據。"
+  },
+  "topology": {
+    "title": "同一份試產紀錄，拆成兩種驗證",
+    "summary": "先把產品代號、批次、樣品來源和版次對齊。兩邊都要看良率，但各自投資的問題不同。",
+    "ariaLabel": "製造工程師與微機電系統工程師的工作交接",
+    "leftZoneTitle": "製造工程師",
+    "leftSteps": [
+      {
+        "title": "看生產履歷",
+        "detail": "查製造執行系統 MES 的工單與站點，分清同一產品不同批次的資料。"
+      },
+      {
+        "title": "查比例和異常範圍",
+        "detail": "以共同檢驗標準算通過件數與母數，找變動集中在哪個批次或製程環節。"
+      },
+      {
+        "title": "交異常及放行建議",
+        "detail": "寫下需保留的批次、待查站點及品保複核角色，讓下一班沿資料追。"
+      }
+    ],
+    "centerZoneTitle": "共用的樣品索引",
+    "upperBridge": {
+      "title": "製造端提供",
+      "line1": "批次、站點、抽樣條件",
+      "line2": "分開列出已知和歸因待查"
+    },
+    "lowerBridge": {
+      "title": "微機電端提供",
+      "line1": "設計與封裝版次、量測證明",
+      "line2": "交代證據覆蓋了哪些樣品"
+    },
+    "rightZoneTitle": "微機電系統工程師",
+    "rightSteps": [
+      {
+        "title": "拆元件和封裝假設",
+        "detail": "比較微結構、封裝和量測條件各改了什麼。"
+      },
+      {
+        "title": "核對取樣與讀值",
+        "detail": "回查晶圓圖、量測報告及樣品標籤是否綁同一版本。"
+      },
+      {
+        "title": "提交驗證缺件",
+        "detail": "列出性能推論能取到哪一步、哪份資料需回量測端補。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "從晶圓試製到量產：分清你負責的那一段",
+    "summary": "先看交付物、工具和工作環境；其餘三列補學習路徑、可以往哪裡走及品質指標怎麼讀。",
+    "roleAColumn": "製造工程師",
+    "roleBColumn": "微機電系統工程師",
+    "expandButtonLabel": "展開其餘 3 列",
+    "collapseButtonLabel": "收合進一步比較",
+    "rows": [
+      {
+        "id": "row-0",
+        "dimension": "主要交付",
+        "roleA": "製程流程、批次履歷、試產報告和變更驗收。用同一檢驗標準比較，每批分列通過件數與受檢總數，再說明影響範圍和接手單位。",
+        "roleB": "微機電感測器的設計或製程驗證、元件特性與封裝後測試結果。產出要讓同事知道哪組樣品、哪一版設計支持哪一條功能判斷。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-1",
+        "dimension": "一線工具",
+        "roleA": "MES 查過站和工單，SPC 統計製程管制看波動，量測與批次表追資料從何而來。團隊也會以流程圖找產線各站交接責任。",
+        "roleB": "用元件模型與版圖、晶圓圖、封裝設計資料及量測報告。光學檢測可協助看缺陷；類別標出來之後還要回製程條件或功能資料確認。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "雇主與工作週期",
+        "roleA": "量產廠、代工廠和設備／製程導入團隊均可設此類職務。試產、變更、良率回顧與量產爬坡分配不同工時。",
+        "roleB": "感測器產品公司、晶圓代工、封測廠或研發機構各聚焦元件、製程、封裝、量測的一段。試製回合較長時要處理跨組等待與材料交期。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "工作環境與代價",
+        "roleA": "量產異常可打斷原本規劃；日班製程、需入潔淨室、待命或跨班交接都要看廠別。想做完一件才換下一件，要評估多批同時追蹤的負擔。",
+        "roleB": "部分職務要穿無塵衣進實驗線，或到量測室與封測端協調。反覆等待樣品與儀器、設計已改但報告仍在舊版，會拉長問題回饋時間。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "責任與簽審",
+        "roleA": "工程師提交量產變更、批次追蹤及放行建議。品保和製造主管按制度核放行或隔離，職稱本身不決定誰有權處置。",
+        "roleB": "元件工程、封裝、量測及產品團隊按分工提出證據；設計審查人確認版本與驗證範圍。試製結果不能直接當成量產放行。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "學歷與轉行",
+        "roleA": "工業工程、機械、材料、化工或電子背景可能對應不同產線。從產線或品質轉可先練看批次與工序，展示能回查母數的報告。",
+        "roleB": "電子、機械、材料或物理背景可從一組元件規格切入。若職缺是結構或元件研發要查學歷及研究經歷；製程與封測職先問實際設備與量測範圍。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-6",
+        "dimension": "經驗累積",
+        "roleA": "可從單站製程驗收練到跨站改善、設備導入或量產轉移。面試用一個決策說明證據如何讓品保和現場用得上。",
+        "roleB": "可往感測器設計、微製造、晶圓級封裝、可靠度或特性驗證發展。選擇哪一段與所在公司能否接觸元件設計有關。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "如何讀指標",
+        "roleA": "良率下滑先看抽樣範圍和判定基準；產品混線或換檢驗方式時，把各批計算留在原分母。",
+        "roleB": "單顆感測器表現不代表整片晶圓相同。對照取樣位置、量測條件和讀值分散程度，才可評估效能和量測不確定度。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "舊版量測報告能證明新封裝嗎",
+    "summary": "情境模擬。新封裝試產批的通過率低於前批。兩批使用同一檢驗標準，分開保留受檢件數、量測文件與產線紀錄。",
+    "triggerLabel": "試產檢討：",
+    "triggerBody": "工程例會手上有新批次數量和舊版元件報告。新批次的部分站點資訊尚未核實，近期改封裝亦尚缺對應的量測附件。",
+    "triggerCaveat": "用紙面範例比較分工。正式產品處置、量測判定與驗證標準要有該公司授權及適用規格。",
+    "rows": [
+      {
+        "stage": "列本批範圍",
+        "roleLabel": "製造工程師",
+        "tone": "roleA",
+        "verifiedFacts": "製造批次表可比新舊批通過件數和受檢數。",
+        "openGaps": "新增了哪些製程條件還待回查，原因未知。",
+        "actionAndApproval": "製造工程師註記這批及前一批，交品保複核，製程窗口協助補履歷。"
+      },
+      {
+        "stage": "核量測版本",
+        "roleLabel": "微機電系統工程師",
+        "tone": "roleB",
+        "verifiedFacts": "舊報告的樣品對應上一版封裝。",
+        "openGaps": "新版樣品的功能量測附件未收到。",
+        "actionAndApproval": "微機電系統工程師請量測窗口補新版紀錄，將功能結論交設計負責人複核。"
+      },
+      {
+        "stage": "整理下一輪證據",
+        "roleLabel": "製造工程師",
+        "tone": "roleA",
+        "verifiedFacts": "試產工單可分辨甲批 A 版與乙批 B 版，兩批採同一檢驗標準。",
+        "openGaps": "散落的站點報告要對到試產工單與抽樣資料。",
+        "actionAndApproval": "製造訂待查線索，在品保確認前按既有保留範圍歸檔。"
+      },
+      {
+        "stage": "提交元件驗證",
+        "roleLabel": "微機電系統工程師",
+        "tone": "roleB",
+        "verifiedFacts": "現有 A 版報告只對應甲批，乙批 B 版仍沒有原始量測。",
+        "openGaps": "需核量測樣本及前後條件是否能支持比較。",
+        "actionAndApproval": "由設計與量測權責人複核，交製造端一份適用批次明確的摘要。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "兩邊要有可重查的結果",
+    "recoveryAcceptanceCriteria": "製造報告按同一檢驗標準逐批列通過件數及受檢總數，並記品保決定；元件報告要對上封裝版次、樣品及量測來源，再列能支持的功能結論。",
+    "defenseLayerNote": "已有批次重點也可能不知道原因，已有設計報告也不能替全批保證。兩份證據各自有合適的確認角色。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資與資格",
+    "summary": "要知道職缺站在哪個分工，再看薪資和入行條件。",
+    "salaryHeading": "電子零組件業給產業線索，統計職類仍是寬組",
+    "salaryBody": "勞動部詳細表 3 的機械工程師（含造船、輪機、鑄造）為新臺幣 63,098 元，電機、電子工程師為 75,649 元；表 5 的電子零組件製造業同兩發表組是 71,378 元和 82,498 元。各值為臺灣 114 年 7 月全時受僱員工平均經常性月薪，兩張表的月份與計薪單位一致。製造工程與微機電職都可跨學科和職務分類，沒有兩套精確職名資料，不能把寬組彼此相減。\n\n量產製造聘用把底薪、按月固定津貼、班別或待命給付和績效分開。微機電研發職若有專案、技術里程碑、試產支援或額外獎金，核書面聘用規定是按月、按次或按成果給付。雇主若寫保十四個月，還要查是否只按本薪與是否滿足在職期間。\n\n同城同級先把各項書面保證給付用金額乘次數，計算保證年額。分紅、加班與不保證的績效另列。把夜間、無塵衣換裝、量測場地與交通成本放入時間比較，再問職等是否看跨批製程責任、獨立量測、設計改版或能完成整批驗收。",
+    "certs": [
+      {
+        "name": "iPAS 智慧生產工程師",
+        "officialScope": "經濟部產業人才能力鑑定。當年度簡章、考區安排與取得證明按公告。",
+        "workplaceBoundary": "可呈現智慧生產的學習準備，實際製程放行由雇主按權責指派。",
+        "verificationTips": "先確認職缺看生產資訊、品質或量測，再挑較貼近的準備。",
+        "officialLinks": [
+          {
+            "label": "iPAS 115 年智慧生產工程師能力鑑定簡章",
+            "href": "https://www.ipas.org.tw/api/proxy/uploads/certification_attachment/26de7cfabaa746ec92f6ba8e678e6c9c/115%E5%B9%B4%E5%BA%A6%E6%99%BA%E6%85%A7%E7%94%9F%E7%94%A2%E5%B7%A5%E7%A8%8B%E5%B8%AB%E8%83%BD%E5%8A%9B%E9%91%91%E5%AE%9A%E7%B0%A1%E7%AB%A0%28%E5%88%9D%E3%80%81%E4%B8%AD%E7%B4%9A%29_0410_20260410140827.pdf",
+            "note": "初級、中級，115 年 4 月版。鑑定、報考與雇用授權分開。"
+          },
+          {
+            "label": "iCAP 智慧生產工程師職能基準",
+            "href": "https://icap.wda.gov.tw/File/datum/108003001v2.pdf",
+            "note": "版本 v2，工作任務與工作產出；用於產線、品質、生產規劃和介面辨識。 部分連線可能逾時，試做另附可讀官方材料及離線摘要。"
+          }
+        ]
+      },
+      {
+        "name": "機械工程技師、電機工程技師、電子工程技師",
+        "officialScope": "專技高考列獨立類科，部分工作若依法須由技師執業或簽證，依科別與執業執照確認。",
+        "workplaceBoundary": "企業內部擔任製造或研發依雇主聘用，涉及法定技師工作時才另查適用規定。",
+        "verificationTips": "分清考試資格、技師證書、執業及個案文件授權。",
+        "officialLinks": [
+          {
+            "label": "技師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022",
+            "note": "取得技師資格、執業執照與法定簽證分開，適用專業執業。"
+          },
+          {
+            "label": "專技高考技師考試規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=R0040049",
+            "note": "115 年 3 月 30 日修正；機械、電機、電子及造船等具名類科。應考資格另核附表。"
+          }
+        ]
+      },
+      {
+        "name": "機電整合技術士",
+        "officialScope": "勞動部 17000 職類。分級、報考及檢定範圍依技能檢定中心當年度資料。",
+        "workplaceBoundary": "機電和現場工作可用來證明技能，微機電設計與元件驗證另要相應作品。",
+        "verificationTips": "核對職缺要操作、製程驗證或研發，證書用途各不同。",
+        "officialLinks": [
+          {
+            "label": "技能檢定中心現行技能檢定規範",
+            "href": "https://www.wdasec.gov.tw/News.aspx?Create=1&n=51954D6AB42BECBF&sms=4C9F24535BA50B1F",
+            "note": "核職類 01300 工業配線及 17000 機電整合。應考級別、最新適用版及功用分查。"
+          },
+          {
+            "label": "技能檢定中心 115 年 17000 與 01300 開辦例",
+            "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=CA85DA96A4E3C796&s=7134285DBD66871E&sms=E5CBABCA05395724",
+            "note": "115-01-28 公告，丙級機電整合與工業配線職類具名樣本；全國報考與級別回正式規範。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿聘書核清給付與責任",
+    "interviewChecklistQuestions": [
+      {
+        "label": "入職先做的事",
+        "question": "前兩批是獨立做品質追蹤，還是跟同事核樣品和量測？"
+      },
+      {
+        "label": "評薪依據",
+        "question": "年終的基數、獎金條件與實際值勤工時，是否分列在聘書？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週交製程或元件作品",
+    "summary": "依文末公開資料選一軌。只閱讀和整理文件；樣品、量測與批次都用自造代號。原文暫時讀不到，依週別註記先做紙面草稿。",
+    "tracks": [
+      {
+        "id": "track-0",
+        "title": "製造工程：從批次到品質建議",
+        "badge": "製造工程師",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交製程分工圖。以工研院產線數位轉型案例和勞動部智慧機械職務介紹，把備料、試產、品質確認、量產分成四欄，列責任和可回查附件。請同伴指出哪欄尚待遇到廠別條件再查。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交一張合成批次統計。讀工研院產線資料服務，做三批的批號、受檢、合格、規格版次，計算各批率。加入異版檢驗的一筆，能說明該筆如何獨立。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交站點資料欄位表。用 ISA-95 公開概覽，寫出企業端訂單、現場工單與品質記錄的對應關係。各列一例轉交角色，不接入實際製造系統。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交一頁試產變更備忘。依雇主公開職能分工，做製程端與品保交接清單；兩個證據已齊、一個待補，附適用批次與核准留欄。"
+          }
+        ]
+      },
+      {
+        "id": "track-1",
+        "title": "微機電：從感測功能到證據",
+        "badge": "微機電系統工程師",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交微感測器用途卡。由工研院智慧感測器試產驗證平台的智慧製造場景發想一項合成感測任務，分列使用需求、環境及預期讀值，再標一個原件未給的條件。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交封裝證據索引。工研院 MEMS 封測說明提到晶圓級氣密封裝。用自造元件把封裝選擇理由、元件標籤、量測條件寫三欄，不抄製程操作。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交晶圓取樣地圖。看工研院晶圓式電漿感測系統如何用多點讀值辨別位置差異。自畫四格，填合成的測點、讀值和來源版次，刻意漏一格讀值，請同伴指出要補哪格。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交一張設計驗證評讀。參照 AOIEA 公開檢測描述，區分外觀證據與功能證據，拿你自作的四筆資料做兩項結論及一項缺口，能回查每條結論來源。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "這些技能可先試，工作條件可先問",
+    "summary": "技能和可接受的工作條件各記一欄。先挑一項做小樣，再拿遇到的具體情況去核實職缺。",
+    "skillsHeading": "我想練的技能",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "label": "練批次表",
+        "summary": "用等規格資料重算良率，寫出分子、分母與資料位置。",
+        "interviewQuestions": [
+          "新人能查工單和抽樣基準嗎？"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "skill-1",
+        "label": "練元件驗證索引",
+        "summary": "選一個微感測器，列元件結構、封裝版次和量測證明。",
+        "interviewQuestions": [
+          "哪兩份報告會由同一人複核？"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "skill-2",
+        "label": "練判斷推論上限",
+        "summary": "先用一句話寫資料能證明什麼，再寫尚缺哪種來源。",
+        "interviewQuestions": [
+          "會有人和新人一起看缺件嗎？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我可接受的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "condition-0",
+        "label": "跨班異常",
+        "summary": "量產異常可能跨時段，先核自己是否接受值勤與接班。",
+        "interviewQuestions": [
+          "有夜間電話還是固定輪班？"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "condition-1",
+        "label": "無塵環境與實驗等待",
+        "summary": "先問工作日在試製線、實驗室和辦公室如何分配。",
+        "interviewQuestions": [
+          "進無塵室時段和排儀器頻率為何？"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "condition-2",
+        "label": "回饋週期",
+        "summary": "問清從試產或設計發現問題多久能拿到新證明。",
+        "interviewQuestions": [
+          "一批資料沒齊時，下一手怎麼接？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "新人能從 MES 找到批次、站點與檢驗條件，還是只負責整理月報？",
+      "微機電職缺以元件設計、晶圓試製、封裝還是量測為主？由誰審查樣本條件？"
+    ],
+    "crossTrackNote": "兩欄分開比較。看完職缺再確認哪些技能可在工作中累積，哪些條件影響你長期投入。",
+    "offlinePrintHint": "把選中的技能、工作條件和面試後拿到的證據寫在同一張紙。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：兩批感測器，量測報告該跟哪一批",
+    "summary": "任選一軌，做五分鐘紙面判讀。交一張含已知、未知與收件角色的短箋。公開資料用來辨識部門交件，運算及題設全列在下方。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開參考文件：",
+    "publicLinks": [
+      {
+        "label": "工研院產線數位轉型應用服務模組",
+        "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=13_content&MmmID=1036233405427625204&SiteID=1&Trt_idx=6274",
+        "note": "工廠資料採集、資訊傳遞與生產改善場景；產量無法外推。"
+      },
+      {
+        "label": "工研院智慧感測器製程整合試產驗證平台",
+        "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=743610304735652061&MmmID=1220237422646432531&SiteID=1",
+        "note": "技術簡介涵蓋感測器設計、雛型試製與導入試量產。提供工作的產業情境；題設的兩批量測與數字均為合成。"
+      }
+    ],
+    "factSummaryHeading": "桌面題面：",
+    "factSummary": "官方資料摘要：工研院產線數位轉型公開資料把現場生產資料與決策結合；工研院智慧感測器試產驗證平台描述感測器設計、雛型試製與導入試量產。\n\n情境模擬：感測器工單 S21。上週試製甲批受檢四十件，四十件通過。這週乙批受檢四十件，三十六件通過，題設兩批使用同一檢驗標準。乙批封裝改 B 版，收到的量測報告屬 A 版甲批。未給乙批 B 版原始量測，也未確認生產站點變更。製造領班補批次履歷，品保主管決定放行；量測窗口補 B 版乙批附件，設計負責人複核元件驗證。",
+    "taskA": {
+      "title": "A 軌｜交試產狀態單",
+      "instruction": "註明工單、兩批、受檢及通過件數。計算差異，以百分點寫，列缺件與品保權責。把量測版次差異交設計端。"
+    },
+    "taskB": {
+      "title": "B 軌｜交元件量測缺件單",
+      "instruction": "保留工單、甲乙、封裝與量測的版本。找哪一筆證據缺件、誰補與誰複核，避免把比例差直接當元件問題。製造單轉品保。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，完成共用兩項和本軌兩項即可。",
+    "rubricItems": [
+      "共用：工單 S21，分清甲批 A 版與乙批 B 版，A 報告屬甲批。",
+      "共用：原因未知，說明另一軌由哪個角色接手。",
+      "A軌：甲批四十件通過於四十件，乙批三十六於四十，即百分之一百與百分之九十，差十個百分點。",
+      "A軌：製造領班補履歷，品保主管決定放行。",
+      "B軌：B 版乙批量測缺件，A 版報告不足以證明 B 版表現。",
+      "B軌：量測窗口補 B 版乙批附件，設計負責人複核。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "S21，甲批 A 版 40/40＝100%，乙批 B 版 36/40＝90%，同檢驗標準，乙低 10 個百分點。缺件單：A 版量測報告屬甲批；乙批 B 版原始量測缺件，轉設計負責人。站點是否變更、良率原因待查，製造領班補履歷，品保主管決定放行。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "工單 S21 甲批封裝 A 版，報告隨甲批。乙批封裝 B 版，但 B 版乙批原始量測待補。請量測窗口補同批同版附件，設計負責人複核。乙批比例變化的原因未知，先把乙批異常交品保主管，再由製造端補履歷。我會在報告來源旁註明甲批，免得接班者誤用。"
+  },
+  "tools": {
+    "title": "挑一個工具，把下一步做完",
+    "summary": "依自己現在的求職階段選用。",
+    "cards": [
+      {
+        "id": "interest",
+        "badge": "方向未定",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "找出想多做的工作活動",
+        "description": "用六個興趣面向和三字碼整理你願意反覆做的活動，再對照兩邊的日常交付。",
+        "purposeHint": "還在找方向。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work",
+        "badge": "核工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleA",
+        "title": "確認在乎的工作條件",
+        "description": "用工作活動、工作方式和工作條件題目整理偏好，再拿一條去問實際班表和工作分工。",
+        "purposeHint": "對工作有興趣，想核日常。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "已有兩個方向",
+        "meta": "雙職業對比",
+        "tone": "roleB",
+        "title": "把另一對職缺放在一起看",
+        "description": "從目前的兩個候選出發，比較日常工作與投入，再找一項條件核查。",
+        "purposeHint": "眼前另有兩個方向。",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "保留行動",
+        "meta": "職業興趣工作表",
+        "tone": "neutral",
+        "title": "留下求職查證紀錄",
+        "description": "整理一件想看的產出、一項想問的工作條件和下一個驗證時間。",
+        "purposeHint": "已有一項需要查證。",
+        "ctaLabel": "打開職業興趣工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "分別讀兩份職業檔案",
+    "profileLinks": [
+      {
+        "label": "製造工程師職業檔案",
+        "href": "/zh-TW/career/jobs/manufacturing-engineers"
+      },
+      {
+        "label": "微機電系統工程師職業檔案",
+        "href": "/zh-TW/career/jobs/microsystems-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-0",
+      "question": "兩個職稱都說要改善良率，如何選？",
+      "answer": "想做好批次歸屬、流程穩定與量產交接，先看製造工程。想追元件結構、封裝後讀值和功能驗證，先看微機電。兩邊都可能接觸晶圓，但工程紀錄能從職缺問出實際比重。"
+    },
+    {
+      "id": "faq-1",
+      "question": "同城同級 Offer，怎麼分月薪、分紅與成長？",
+      "answer": "固定本薪和津貼先分開，獎金、夜班、試產或專案給付逐條核書面條件。定級可看能否主導批次改善或參與元件設計驗證，以及證書是否列加給。長期只登記工單或搬運樣品時，可核有無跟班看實際製程及量測。同步比較保證年額、浮動收入和班別、通勤、儀器等待等投入時間。"
+    },
+    {
+      "id": "faq-2",
+      "question": "2026 年數位工具能替工程師找出良率變低的原因嗎？",
+      "answer": "可以先找波動和缺件。現場試算表可用條件式格式標出較低比例，製造資料平台可讓人對照批次。人要核抽樣規格、設備、樣品和設計版次，再判斷該找哪條證據；核准仍依現場權責。"
+    },
+    {
+      "id": "faq-3",
+      "question": "微機電一定要做過 IC 設計嗎？",
+      "answer": "若職缺是微結構或元件開發，設計和量測背景有實際價值；若偏製程整合、封裝或可靠度，履歷可以用不同材料展示。讀雇主列的核心交件，別靠半導體三個字猜工作。"
+    },
+    {
+      "id": "faq-4",
+      "question": "有技師證書就能放行試產嗎？",
+      "answer": "放行是公司品保與製造權責。技師在法律適用的專業技術業務中須核科別和有效執業資格，不能直接替公司批放行。面試先問日常最常交的文件要給誰。"
+    },
+    {
+      "id": "faq-5",
+      "question": "從品保或設備轉去 MEMS，先補什麼？",
+      "answer": "先分清你想做製程、封裝或元件。能追批次和檢驗的品保經驗用來核資料來源；能掌握設備狀態的工作經驗用來解釋試製可能變因。再練把一項功能需求變成量測證據。"
+    },
+    {
+      "id": "faq-6",
+      "question": "不想久等樣品，也不想輪班，還有職缺嗎？",
+      "answer": "先查試量產支援、現場班表和實驗室排程。研發設計、品質資料與量產現場的作息不一樣。問一週的實際時段與等待時能否並行其他交付，較能找到適應的團隊。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "group-0",
+      "title": "臺灣薪資母體與製造業",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查統計結果",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/",
+          "note": "115 年 5 月 29 日發布；調查方法、全時受僱母體、114 年 7 月月薪與 113 年全年所得分列。"
+        },
+        {
+          "label": "勞動部詳細表 3：全體按職類分",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "印刷頁 6–11。機械工程師列 19、電機電子工程師列 26、電機電子技術員列 75、機械技術員列 78、船舶艙面水手列 231、數理工程及地球科學研究人員列 9。"
+        },
+        {
+          "label": "勞動部詳細表 5：製造業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods",
+          "note": "按電子零組件、機械設備、其他運輸工具及其零件等行業讀表；各列都保留寬組。"
+        }
+      ]
+    },
+    {
+      "id": "group-1",
+      "title": "製造工作、職能與量測背景",
+      "links": [
+        {
+          "label": "iCAP 智慧生產工程師職能基準",
+          "href": "https://icap.wda.gov.tw/File/datum/108003001v2.pdf",
+          "note": "版本 v2，工作任務與工作產出；用於產線、品質、生產規劃和介面辨識。 部分連線可能逾時，試做另附可讀官方材料及離線摘要。"
+        },
+        {
+          "label": "台積電人才招募與職涯介紹",
+          "href": "https://www.tsmc.com/static/chinese/careers/index.htm",
+          "note": "半導體製程整合、研發與製造分工的雇主說明。不能推所有工廠的工作比例。"
+        },
+        {
+          "label": "工研院產線數位轉型應用服務模組",
+          "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=13_content&MmmID=1036233405427625204&SiteID=1&Trt_idx=6274",
+          "note": "工廠資料採集、資訊傳遞與生產改善場景；產量無法外推。"
+        },
+        {
+          "label": "工研院工業大數據智能分析與管理系統",
+          "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=13_content&MmmID=1036233405427625204&SiteID=1&Trt_idx=5980",
+          "note": "公開技術案展示監測及分析；沒有宣告跨廠效益。"
+        },
+        {
+          "label": "ISA-95 企業與控制系統整合標準入口",
+          "href": "https://www.isa.org/standards-and-publications/isa-standards/isa-95-standard",
+          "note": "製造營運與企業、控制資料的角色。只用公開概覽。"
+        },
+        {
+          "label": "勞動部智慧機械職業訓練及職務介紹",
+          "href": "https://course.taiwanjobs.gov.tw/about/introduction?folkName=%E6%99%BA%E6%85%A7%E6%A9%9F%E6%A2%B0&nid=9fea0d9a-2391-48ab-b2de-5238c9a89549",
+          "note": "製程改善、機器人工程和技術技能列表。職缺由各雇主定義，不是強制職務資格。"
+        },
+        {
+          "label": "Microsoft Excel 條件式格式",
+          "href": "https://support.microsoft.com/zh-tw/excel/use-a-formula-to-apply-conditional-formatting-in-excel-for-mac",
+          "note": "可對既定條件醒目標記，不能判定原因或核准。"
+        }
+      ]
+    },
+    {
+      "id": "group-2",
+      "title": "微機電設計與產業實例",
+      "links": [
+        {
+          "label": "工研院智慧感測器製程整合試產驗證平台",
+          "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=743610304735652061&MmmID=1220237422646432531&SiteID=1",
+          "note": "技術簡介涵蓋感測器設計、雛型試製與導入試量產。提供工作的產業情境；題設的兩批量測與數字均為合成。"
+        },
+        {
+          "label": "工研院 MEMS 封測技術",
+          "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=13_content&MmmID=1036233405427625204&SiteID=1&Trt_idx=3632",
+          "note": "微機電構裝、晶圓級氣密封裝與元件功能的關聯。本文不使用製程參數。"
+        },
+        {
+          "label": "亞太優勢微系統公司簡介",
+          "href": "https://www.apmsinc.com/about",
+          "note": "公司自述為微機電晶圓專業代工廠，提供元件開發及量產服務。只引用公司所列的業務。"
+        },
+        {
+          "label": "工研院 AOIEA 自動光學檢測技術資料",
+          "href": "https://aoiea.itri.org.tw/Home/TechDetail/2598",
+          "note": "光學檢測領域的具名技術樣本。只支撐檢測應用存在。"
+        },
+        {
+          "label": "工研院機械與機電系統研究所",
+          "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=20&MGID=1345441372361640230&MmmID=1345421407343702276&SiteID=1",
+          "note": "產業技術研發與機電整合的研究雇主例。"
+        },
+        {
+          "label": "工研院晶圓式電漿感測系統",
+          "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=13_content&MmmID=1036233405427625204&SiteID=1&Trt_idx=11153",
+          "note": "技術簡介以晶圓多點感測對照不同位置的讀值。紙面作品借位置與證據的關係，四格皆為合成。"
+        }
+      ]
+    },
+    {
+      "id": "group-3",
+      "title": "法定與開放能力證明",
+      "links": [
+        {
+          "label": "技師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022",
+          "note": "取得技師資格、執業執照與法定簽證分開，適用專業執業。"
+        },
+        {
+          "label": "專技高考技師考試規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=R0040049",
+          "note": "115 年 3 月 30 日修正；機械、電機、電子及造船等具名類科。應考資格另核附表。"
+        },
+        {
+          "label": "技能檢定中心現行技能檢定規範",
+          "href": "https://www.wdasec.gov.tw/News.aspx?Create=1&n=51954D6AB42BECBF&sms=4C9F24535BA50B1F",
+          "note": "核職類 01300 工業配線及 17000 機電整合。應考級別、最新適用版及功用分查。"
+        },
+        {
+          "label": "iPAS 115 年智慧生產工程師能力鑑定簡章",
+          "href": "https://www.ipas.org.tw/api/proxy/uploads/certification_attachment/26de7cfabaa746ec92f6ba8e678e6c9c/115%E5%B9%B4%E5%BA%A6%E6%99%BA%E6%85%A7%E7%94%9F%E7%94%A2%E5%B7%A5%E7%A8%8B%E5%B8%AB%E8%83%BD%E5%8A%9B%E9%91%91%E5%AE%9A%E7%B0%A1%E7%AB%A0%28%E5%88%9D%E3%80%81%E4%B8%AD%E7%B4%9A%29_0410_20260410140827.pdf",
+          "note": "初級、中級，115 年 4 月版。鑑定、報考與雇用授權分開。"
+        },
+        {
+          "label": "技能檢定中心 115 年 17000 與 01300 開辦例",
+          "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=CA85DA96A4E3C796&s=7134285DBD66871E&sms=E5CBABCA05395724",
+          "note": "115-01-28 公告，丙級機電整合與工業配線職類具名樣本；全國報考與級別回正式規範。"
+        }
+      ]
+    }
+  ]
+}

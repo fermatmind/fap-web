@@ -1,0 +1,653 @@
+{
+  "pairId": "microbiologists-vs-zoologists-and-wildlife-biologists",
+  "locale": "en",
+  "title": "Microbiologist vs. Zoologist or Wildlife Biologist: Work and Pay",
+  "shortTitle": "Microbiologist vs. Zoologist or Wildlife Biologist",
+  "description": "Compare microbiology and wildlife biology work, U.S. pay, field permits and education, then try a five-minute paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A wetland manager sees a change in water conditions and fewer animals in a set of observations. A microbiologist asks what the laboratory result actually measures and whether the samples support a conclusion; a wildlife biologist asks whether survey effort and animal observations are comparable. Choose between evidence questions and working conditions, not simply between the labels “lab” and “outdoors.” Either career can involve research, documentation and teamwork, and neither title alone grants authority to approve a management action. Microbiologists investigate microorganisms such as bacteria, fungi and algae. A specific position may involve environmental data, food or pharmaceutical quality work, or research; clinical testing has separate workplace and jurisdictional requirements. Zoologists and wildlife biologists study animals and their relationships with habitats, including animal populations or the effects of land and water use. Field records, analysis and recommendations connect, but the job description and the project permit determine the actual scope.",
+    "roleA": {
+      "badgeTitle": "Microbiologist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Microbiologist, research microbiologist, quality control microbiologist",
+      "keywords": "Microorganisms, laboratory methods, quality control, evidence"
+    },
+    "roleB": {
+      "badgeTitle": "Zoologist or wildlife biologist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Wildlife biologist, zoologist, habitat biologist",
+      "keywords": "Animals, habitat, survey effort, population analysis"
+    },
+    "interviewBoundaryTitle": "What will I contribute?",
+    "interviewBoundaryQuestions": [
+      "Which methods and results would I work on, and who reviews a questionable laboratory result?",
+      "Which species or habitats will I study, and who reviews survey design and management recommendations?"
+    ],
+    "riasecBoundaryNote": "Both role vectors have Holland IRC as their top three interest dimensions; the separate occupational shorthand is IRC for microbiologists and IR for zoologists and wildlife biologists. Interests help you choose activities to investigate. They do not certify skills, predict success or authorize field or laboratory work."
+  },
+  "topology": {
+    "title": "Follow the evidence in each role",
+    "summary": "The same monitoring question can lead to different work products. Both scientists record the reach of their evidence; a designated project manager decides the next step under the actual project rules.",
+    "ariaLabel": "Microbial and wildlife evidence routes",
+    "leftZoneTitle": "Microbiology",
+    "leftSteps": [
+      {
+        "title": "Define",
+        "detail": "Specify the organism or process and the question the method can address."
+      },
+      {
+        "title": "Check",
+        "detail": "Review sample identity, method and quality-control results before interpreting measurements."
+      },
+      {
+        "title": "Explain",
+        "detail": "Report the result with its limitations to the authorized reviewer."
+      }
+    ],
+    "centerZoneTitle": "Shared project",
+    "upperBridge": {
+      "title": "Evidence",
+      "line1": "Site and date",
+      "line2": "Method and coverage"
+    },
+    "lowerBridge": {
+      "title": "Decision",
+      "line1": "Open questions",
+      "line2": "Assigned reviewer"
+    },
+    "rightZoneTitle": "Wildlife biology",
+    "rightSteps": [
+      {
+        "title": "Design",
+        "detail": "Define species, survey locations, observation effort and permitted activities."
+      },
+      {
+        "title": "Compare",
+        "detail": "Relate observations to effort and habitat conditions; flag gaps in coverage."
+      },
+      {
+        "title": "Advise",
+        "detail": "Present findings and uncertainty to the person responsible for the decision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work that fills a project",
+    "summary": "Read across the output, employer setting, working conditions and authority. An example establishes that work can occur; it does not establish its frequency for every employer.",
+    "roleAColumn": "Microbiologist",
+    "roleBColumn": "Zoologist or wildlife biologist",
+    "expandButtonLabel": "Show 3 more rows: tools, entry and authority",
+    "collapseButtonLabel": "Hide extra 3 dimensions",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "Main output",
+        "roleA": "A research result or quality report identifies the organism or process studied, method and limits. The work could inform an experiment, product quality investigation or environmental monitoring decision.",
+        "roleB": "A survey summary or analysis links animal observations and habitat information to an assessment. A report must say where, when and how observations were made before drawing a population or management conclusion.",
+        "defaultVisible": true
+      },
+      {
+        "id": "research",
+        "dimension": "Research setting",
+        "roleA": "Research teams investigate microbial growth, structure or responses. Sample preparation, controls, microscopy and analysis can serve a particular question; a trained supervisor sets the approved procedure.",
+        "roleB": "Researchers frame questions about animal behavior, populations or habitat. They may combine field observations with data analysis, publications and reports; project design determines what a study can support.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Food, product or public service",
+        "roleA": "A quality-control microbiologist may investigate results against a documented process. Ask whether the job includes method review and follow-up, or mainly prepares material for another team. A job title is not authority to release a product.",
+        "roleB": "A public agency or consulting team can evaluate habitat or survey data for a management question. Ask who receives recommendations, who decides the management response, and whether the contract includes follow-up.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environmental",
+        "dimension": "Shared environment",
+        "roleA": "A lab result about an environmental sample has a site, date, method and measurement scope. A result for one site cannot establish conditions throughout a reserve.",
+        "roleB": "A field report must preserve comparable survey effort and observation conditions. A change in sightings alone does not prove the population changed, especially when a camera or survey interval is missing.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Environment and friction",
+        "roleA": "A laboratory role can involve repetitive documentation, precise handling, scheduled sample work and safety rules; a research position may also require time at a computer. Ask about hours, protective requirements and how unexpected results are investigated.",
+        "roleB": "Fieldwork can bring travel, weather, physical demands and irregular schedules, followed by analysis and writing. Ask about field seasons, remote work, travel reimbursement, safety training and the share of time available for analysis.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Microscopes, laboratory records, methods, quality-control results and data-analysis software connect an observation to a documented result. A culture or molecular method is used only under the organization’s approved safety and training program.",
+        "roleB": "Survey forms, maps, camera-trap records, habitat data and statistical tools connect observations to an estimate. The method and number of observation opportunities matter as much as the reported count.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and transfer",
+        "roleA": "BLS describes a bachelor’s degree as the typical entry education. Research leadership and specialist positions may demand further study. A wildlife background can provide statistics and environmental context, but it does not replace microbiology coursework or lab training.",
+        "roleB": "A bachelor’s is the typical entry education; a master’s may be needed for higher-level work and a doctorate for independent research. Lab and statistical skills transfer, but animal identification, survey design and applicable permits need separate attention.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Responsibility and review",
+        "roleA": "The organization’s designated scientist or reviewer evaluates whether a result can be released. An analyst’s participation is not the same as authorization to alter a method, approve a diagnosis or decide public action.",
+        "roleB": "The scientist prepares an analysis within the project and permit. A designated project lead or agency decision-maker evaluates the findings and decides an authorized action. A degree, certificate or job title is not a collecting permit.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A wetland monitoring handoff",
+    "summary": "In this paper simulation, a project team has one water report and an animal camera log with a recording gap. It cannot conclude that a contaminant caused a change in wildlife from these records. The example roles below are assigned for the simulation, not evidence of a particular employer’s approval process.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "One water result covers a single site and date; the animal camera did not record for several nights. The project manager is the designated recipient of both notes in this example.",
+    "triggerCaveat": "No wildlife handling, sampling, diagnosis or actual management action is authorized by this scenario. Access, permits and review depend on the real project.",
+    "rows": [
+      {
+        "stage": "Review the laboratory record",
+        "roleLabel": "Microbiologist",
+        "tone": "roleA",
+        "verifiedFacts": "One water result exists for the documented site and date.",
+        "openGaps": "Other locations, dates, method limitations and whether quality controls met the project plan are unknown.",
+        "actionAndApproval": "The microbiologist flags coverage and quality questions for the designated lab reviewer. The researcher does not release an unreviewed conclusion or prescribe a field response."
+      },
+      {
+        "stage": "Review the survey",
+        "roleLabel": "Wildlife biologist",
+        "tone": "roleB",
+        "verifiedFacts": "The camera log has a recording gap and observed images for the remaining intervals.",
+        "openGaps": "Animal activity during missing nights, population size and any link to the water result remain unknown.",
+        "actionAndApproval": "The wildlife biologist reports the operational gap and comparable observation effort to the project manager. The biologist does not treat missing records as zero animals."
+      },
+      {
+        "stage": "Decide next step",
+        "roleLabel": "Project manager",
+        "tone": "roleB",
+        "verifiedFacts": "The two reports identify separate coverage limitations and a named recipient.",
+        "openGaps": "Whether more evidence is feasible and what activities existing permits allow.",
+        "actionAndApproval": "The designated manager reviews the notes, asks authorized staff to propose a plan and retains the unresolved question until the project’s review conditions are met."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close the handoff after review",
+    "recoveryAcceptanceCriteria": "The project manager acknowledges both notes, records the missing evidence and assigns an approved next step or explicitly leaves the question open. Any additional sampling or wildlife work begins only under the required organizational and permit conditions.",
+    "defenseLayerNote": "This is an invented paper case. Organizational review, land access and permits are project-specific; neither a career title nor this page grants those permissions."
+  },
+  "payAndCerts": {
+    "title": "Pay, education and activity permissions",
+    "summary": "The degree, the offer and an activity permit answer different questions. Compare their effects separately.",
+    "salaryHeading": "Read the wage distributions",
+    "salaryBody": "The two distributions overlap: the 2025 U.S. wildlife biologist 75th percentile, $96,100, is above the microbiologist median, $87,990. O*NET reproduces BLS OEWS 2025 national annual figures for the two exact occupations. Microbiologists’ 10th/25th/50th/75th/90th percentiles are $54,670/$67,100/$87,990/$122,350/$150,000; zoologists and wildlife biologists’ are $49,100/$61,180/$76,780/$96,100/$126,440. They use the same geography, period and units, allowing descriptive comparison; a subtraction of medians does not establish what a career switch will pay. OEWS employee wages are straight-time gross wages and exclude overtime premiums and benefits; self-employed earnings are not covered.\n\nAn employee offer can consist of salary or hourly base pay, with a contract-specific bonus or differential where provided. For wildlife work, travel or field allowances may reimburse costs rather than add unrestricted pay; ask how they are treated. For microbiology, ask whether scheduled shifts or on-call work bring a stated premium. Neither occupational distribution guarantees an entry salary, a shift payment, or a particular annual raise. Employers may grade scientific responsibilities, experience, education or project oversight differently, so check the actual pay band and criteria.\n\nCompare same-area offers at similar responsibility using guaranteed pay, paid weeks and hours, benefits, leave, travel costs and separately stated optional premiums. For either degree pathway, subtract grants and scholarships from total attendance costs, keep borrowing as debt rather than free aid, and include living costs and the date paid work can begin. By year five, accumulated pay, education costs and debt depend on the individual program and employment; a national percentile cannot predict them. The question is not only how much a position pays but whether its duties develop the analysis and evidence skills you want to use.",
+    "certs": [
+      {
+        "name": "California Scientific Collecting Permit",
+        "officialScope": "California issues permits for defined scientific take or possession of wildlife. General and specific uses have different scopes. Listed, candidate or fully protected animals can require separate authorization.",
+        "workplaceBoundary": "A permit applies to its authorized activities, wildlife, locations and people. An occupation title or employer’s project does not automatically authorize an individual to collect.",
+        "verificationTips": "Read the permit conditions, roles and reporting requirements for the proposed activity; seek any separate authorizations before work.",
+        "officialLinks": [
+          {
+            "label": "California scientific collecting law excerpts",
+            "href": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=161295",
+            "note": "Historical state agency excerpts, page 1; check current law and permit conditions."
+          }
+        ]
+      },
+      {
+        "name": "New York Scientific Collection License",
+        "officialScope": "New York describes a Scientific Collection License for specified collection and possession of fish and wildlife. The state describes bird banding separately; other federal or site-specific authorizations can be necessary.",
+        "workplaceBoundary": "The Scientific Collection License and designated-agent requirements apply to specified actions. It does not authorize migratory bird banding; the state has a separate banding license, and federal permits can also be required.",
+        "verificationTips": "Check the activity, species, named people and land access against the actual license and its conditions.",
+        "officialLinks": [
+          {
+            "label": "New York scientific collection",
+            "href": "https://dec.ny.gov/regulatory/permits-licenses/fish-wildlife-plant/special-licenses/scientific-collection",
+            "note": "Allowable activities, restrictions, designated agents and additional authorizations."
+          },
+          {
+            "label": "New York application",
+            "href": "https://dec.ny.gov/sites/default/files/2026-06/scientificcollectionlicense.pdf",
+            "note": "May 2026, pages 1–3: application and possible additional federal permits."
+          },
+          {
+            "label": "New York banding application",
+            "href": "https://dec.ny.gov/sites/default/files/2026-06/bandingapp.pdf",
+            "note": "Revised May 2026, page 1; separate banding application and stated term."
+          }
+        ]
+      },
+      {
+        "name": "Education and organizational training",
+        "officialScope": "BLS identifies a bachelor’s as typical entry education for both occupations; higher-level or independent research positions can require graduate study. Employers set role-specific training within applicable law.",
+        "workplaceBoundary": "An academic degree or employer training is not a wildlife collecting permit. A certificate, degree or occupational title does not independently establish authority to perform clinical testing or approve a result.",
+        "verificationTips": "Check the actual job’s education, training, supervision and permit requirements before paying for a program.",
+        "officialLinks": [
+          {
+            "label": "BLS microbiologist outlook",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/microbiologists.htm",
+            "note": "Education and work."
+          },
+          {
+            "label": "BLS wildlife outlook",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/zoologists-and-wildlife-biologists.htm",
+            "note": "Education and work."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions that change an offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Compensation",
+        "question": "What base pay, guaranteed hours, field allowances and premiums are written into the offer?"
+      },
+      {
+        "label": "Review",
+        "question": "Who reviews my analysis, controls or survey interpretation, and how is feedback given?"
+      },
+      {
+        "label": "Entry work",
+        "question": "Will I contribute to study design or interpreting results, and how can I progress beyond routine preparation?"
+      },
+      {
+        "label": "Conditions",
+        "question": "How are travel, protective equipment, field safety and paid training handled?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day work sample",
+    "summary": "Choose either track and use the linked public materials. Each week has a distinct output and check. This is desk research only: do not collect samples, culture organisms, enter restricted land or handle wildlife. A portfolio cannot substitute for training, a degree or a permit.",
+    "tracks": [
+      {
+        "id": "microbiology",
+        "title": "Microbiology paper portfolio",
+        "badge": "Laboratory track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET microbiologist tasks (https://www.onetonline.org/link/summary/19-1022.00). Make a four-row map matching a task to a hypothetical deliverable and identify one item requiring authorized laboratory review. Check four rows and distinguish job duties from a real person's permission."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read EPA section 5.2 (https://archive.epa.gov/water/archive/web/html/vms52.html), especially the biochemical oxygen demand explanation and Table 5.4. Produce a source-labeled diagram of sample identity, initial and later oxygen readings and an uncertainty note. Check units at all three steps; use no actual samples or procedures."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use BLS occupational outlook (https://www.bls.gov/ooh/life-physical-and-social-science/microbiologists.htm) and Federal Student Aid offer guidance (https://studentaid.gov/articles/evaluating-financial-aid-offers/) to compare two invented education pathways. Itemize four costs, separate grants from loans, and show net price and paid-work start as unknown where not given."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the information and single-value input list on the USGS DOTABLES page (https://water.usgs.gov/water-resources/software/DOTABLES/). Create a one-page dictionary for water temperature, barometric pressure, salinity or specific conductance, measured oxygen and calculated oxygen solubility; cite the listed units and label inputs separately from the output. Add a note that oxygen does not identify microbial species. Check the five entries against the page. Read only; do not enter data or run the tool."
+          }
+        ]
+      },
+      {
+        "id": "wildlife",
+        "title": "Wildlife paper portfolio",
+        "badge": "Wildlife track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET wildlife tasks (https://www.onetonline.org/link/summary/19-1023.00). Match four tasks to possible survey, analysis or reporting outputs, and identify one decision outside the occupation profile's authority."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Compare California’s scientific collecting law excerpts (https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=161295, page 1; historical excerpts, check current rules) with New York’s scientific collection application (https://dec.ny.gov/sites/default/files/2026-06/scientificcollectionlicense.pdf, page 1). Make a table showing agency, activity, species scope and additional federal or land requirements. Note that New York’s scientific collection license does not authorize migratory bird banding. A table is not a permit."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the USGS DOTABLES information and input list (https://water.usgs.gov/water-resources/software/DOTABLES/) alongside the wildlife occupational outlook (https://www.bls.gov/ooh/life-physical-and-social-science/zoologists-and-wildlife-biologists.htm). Design a blank hypothetical observation sheet with date, location, effort, species and count, plus temperature and oxygen context. Mark every animal field empty: the DOTABLES page describes oxygen variables, not animal observations. Check that no observations or permit authorizations are invented. Read only; do not submit data or go into the field."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use Federal Student Aid guidance (https://studentaid.gov/articles/evaluating-financial-aid-offers/) and the wildlife outlook to make a one-page pathway decision. Separate net cost, borrowing, paid work start and role-specific degree expectations; identify two unknowns. Make no promise of work or authorization."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Choose a skill to develop and a condition to investigate. The lists are independent; they are not a combined score or evidence that you are qualified for a position.",
+    "skillsHeading": "Skills to develop",
+    "skillsOptions": [
+      {
+        "id": "controls",
+        "track": "roleA",
+        "label": "Evaluate quality controls",
+        "summary": "Connect a result to method, sample identity and controls before interpreting it.",
+        "interviewQuestions": [
+          "How is an unusual lab result reviewed?"
+        ]
+      },
+      {
+        "id": "methods",
+        "track": "roleA",
+        "label": "Explain a method",
+        "summary": "Describe what a measurement can and cannot establish for a specific sample.",
+        "interviewQuestions": [
+          "Can new hires participate in interpreting results?"
+        ]
+      },
+      {
+        "id": "effort",
+        "track": "roleB",
+        "label": "Compare survey effort",
+        "summary": "Keep observation duration and camera uptime with the animal counts.",
+        "interviewQuestions": [
+          "How are missing survey intervals handled?"
+        ]
+      },
+      {
+        "id": "habitat",
+        "track": "roleB",
+        "label": "Connect data to habitat",
+        "summary": "Explain how site, season and method limit a wildlife observation.",
+        "interviewQuestions": [
+          "Who checks the survey design and analysis?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "lab",
+        "track": "roleA",
+        "label": "Lab schedule and safety",
+        "summary": "Check training, protective requirements and the timing of sample work.",
+        "interviewQuestions": [
+          "What training is paid before a new hire works independently?"
+        ]
+      },
+      {
+        "id": "writing",
+        "track": "roleA",
+        "label": "Documentation and review",
+        "summary": "Find out how much time is set aside for records, reporting and feedback.",
+        "interviewQuestions": [
+          "Who reviews quality-control problems?"
+        ]
+      },
+      {
+        "id": "travel",
+        "track": "roleB",
+        "label": "Field travel and terrain",
+        "summary": "Ask about season, locations, weather, physical requirements and travel reimbursement.",
+        "interviewQuestions": [
+          "What does a representative field assignment involve?"
+        ]
+      },
+      {
+        "id": "permits",
+        "track": "roleB",
+        "label": "Permits and access",
+        "summary": "Check who obtains project permissions and whether the role includes authorized fieldwork.",
+        "interviewQuestions": [
+          "Which activities and people does the project permit cover?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What are the first deliverables for a new hire?",
+      "Who approves the next step when a result is uncertain?"
+    ],
+    "crossTrackNote": "Skills and working conditions are separate choices. Neither list determines your fit or authorizes a task.",
+    "offlinePrintHint": "Save the questions you want to discuss before comparing offers."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute paper exercise",
+    "summary": "Choose one track. Use the EPA table as the assumed reference for an invented paper exercise. Read only: do not collect water, handle wildlife or use laboratory materials. This oxygen reference is not a microbial assay or animal survey.",
+    "publicLinksHeading": "Public source: ",
+    "publicLinks": [
+      {
+        "label": "EPA dissolved oxygen Table 5.3",
+        "href": "https://archive.epa.gov/water/archive/web/html/vms52.html",
+        "note": "Archived section 5.2; 10°C and 20°C rows and percent saturation instructions."
+      }
+    ],
+    "factSummaryHeading": "Exercise material: ",
+    "factSummary": "EPA Table 5.3 gives maximum dissolved oxygen of 11.27 mg/L at 10°C and 9.07 mg/L at 20°C. For this paper exercise only, assume the table values apply to the simulated reference conditions. Invented record A is 10°C with 9.016 mg/L; record B is 20°C with 7.256 mg/L. Divide each invented value by its table reference, multiply by 100 and round to a whole percent. Neither record is an EPA observation. Actual saturation also depends on local pressure, altitude and salinity; site, time, pressure, salinity, quality checks and animal observations are unknown here. Do not treat these simulated ratios as actual field saturation or evidence of a cause.",
+    "taskA": {
+      "title": "Track A: microbiology",
+      "instruction": "Write a laboratory data note giving both ratios under the assumed table reference conditions, explaining what oxygen cannot establish about microorganisms and requesting the method and controls needed for a microbial result. This is interpretation of a paper record, not an instruction to perform a laboratory test."
+    },
+    "taskB": {
+      "title": "Track B: wildlife",
+      "instruction": "Write a survey briefing giving both ratios under the assumed table reference conditions, identifying missing animal information and proposing a way to make observations comparable. Real field activity requires project authorization, access and any applicable permits; none is granted here."
+    },
+    "rubricTitle": "Check your response",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Count both shared checks and both checks for your selected track.",
+    "rubricItems": [
+      "Both: Use the 10°C and 20°C EPA reference values and calculate both simulated percentages under the assumed reference conditions.",
+      "Both: Identify a limitation, avoid an actual-field saturation or causal claim, and acknowledge that local pressure, altitude or salinity can affect saturation.",
+      "Track A: Explain why oxygen or biochemical oxygen demand does not identify a microorganism.",
+      "Track A: Request the microbial method and quality controls or blanks.",
+      "Track B: Identify the missing animal observations or counts.",
+      "Track B: Propose matched observation effort and check access and activity permissions."
+    ],
+    "sampleAnswerALabel": "Sample microbiology note: ",
+    "sampleAnswerA": "The EPA references are 11.27 mg/L at 10°C and 9.07 mg/L at 20°C. Under the assumed table reference conditions, each invented reading is 80% of its reference. This is not measured field saturation: local pressure, altitude and salinity can matter. Oxygen or biochemical oxygen demand does not identify a microbe or establish disease or cause. Before interpreting a microbial result, I would request the analytical method, sample record and quality controls or blanks. Two simulated records cannot characterize a wetland.",
+    "sampleAnswerBLabel": "Sample wildlife briefing: ",
+    "sampleAnswerB": "EPA’s references are 11.27 mg/L at 10°C and 9.07 mg/L at 20°C. Under the assumed table reference conditions, both invented readings are 80% of their reference. This does not establish field saturation: local pressure, altitude and salinity can matter. The records contain no animal counts and do not show a cause or wildlife response. I would request counts with matching duration, dates and locations, then check site access and any activity-specific permits before any fieldwork."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Select the tool for your current question. You do not need to take both tests.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore the six interest dimensions and activities you may want to try.",
+        "purposeHint": "Use when you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on working style and conditions.",
+        "purposeHint": "Use when work conditions are your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put two career profiles side by side.",
+        "purposeHint": "Use when another occupation is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Record your next actions",
+        "description": "Organize education and interview questions in one place.",
+        "purposeHint": "Use after choosing what to investigate.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Microbiologists",
+        "href": "/en/career/jobs/microbiologists"
+      },
+      {
+        "label": "Zoologists and wildlife biologists",
+        "href": "/en/career/jobs/zoologists-and-wildlife-biologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare pay beyond the national median?",
+      "answer": "Compare guaranteed pay first and add any optional payments as separate scenarios. A laboratory offer may specify base salary or an hourly rate and a shift differential; a field role may reimburse travel costs. Do not treat reimbursement as unrestricted wages or assume a bonus is guaranteed. Check whether the employer includes scientific responsibility, specialist training or oversight in its grade and raise decisions. Avoid a position that promises a research path while assigning only repetitive preparation without feedback or a route to interpretation. For the same area and comparable level, calculate paid weeks, scheduled hours, guaranteed premiums, leave, benefits, travel and education costs. The occupational percentiles describe a distribution, not an individual career premium."
+    },
+    {
+      "id": "training",
+      "question": "Do both careers need a degree?",
+      "answer": "BLS identifies a bachelor’s degree as typical entry education for both occupations. Individual postings can require particular coursework or experience, and a higher-level or independent wildlife research position can require graduate study. Compare programs by the work you hope to do, the actual scientific training, your net cost after grants and when paid work begins. Add borrowing and living costs rather than treating an advertised scholarship as a salary. By year five the financial and learning outcomes depend on enrollment, completion, debt and jobs obtained; neither path has a guaranteed outcome."
+    },
+    {
+      "id": "outdoors",
+      "question": "Does a wildlife biologist always work outdoors?",
+      "answer": "No. Wildlife work can combine field observation with analysis, report writing and collaboration. The balance depends on the employer, species, project and season. A remote field assignment can involve travel, weather and physical demands, while a data-focused period may be spent at a computer. Request the actual schedule, expected travel and safety arrangements. Microbiology is not necessarily restricted to a bench either: some projects include environmental sampling, data analysis or work across teams."
+    },
+    {
+      "id": "permit",
+      "question": "Does my degree allow me to collect wildlife?",
+      "answer": "No. A degree alone does not authorize take, possession or access. California and New York each have scientific collection systems tied to specific activities and species, and federal or land permissions can also apply. Check the permit holder, designated people, location, methods and conditions before work begins. The project lead or employer should explain who obtains and maintains the approvals. Do not treat the sample case or a course completion certificate as permission to handle wildlife."
+    },
+    {
+      "id": "switch",
+      "question": "Can I move between microbiology and wildlife biology?",
+      "answer": "Yes, with preparation tailored to the new role. A microbiologist can bring experimental design, quality control and data interpretation, then build species identification, survey design and habitat knowledge. A wildlife biologist can bring field records and analysis, then gain the microbiology coursework and supervised laboratory skills required by the target position. Review actual position requirements before paying for more education. Some skills transfer while specific activities remain subject to institutional training and permits."
+    },
+    {
+      "id": "same",
+      "question": "Can the two scientists answer the same environmental question?",
+      "answer": "Yes, but they contribute different evidence. A microbiologist can explain what a laboratory method and sample can support; a wildlife biologist can examine animal observations, survey effort and habitat context. A site result does not represent an entire region by itself, and a camera gap is not a zero count. A designated project lead integrates the reports and decides whether more information or an authorized management response is needed."
+    },
+    {
+      "id": "automation",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "Software can organize laboratory records, flag missing fields, calculate a ratio or summarize an observation log. A scientist must check the underlying records, method, quality controls and context before accepting the output. A generated summary cannot establish the identity of an organism from an oxygen value, fill in missing animal observations or grant a permit. The assigned reviewer and organizational procedures still govern release and the project manager’s decision. Do not enter sensitive or restricted data into an unapproved service."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupations, education and wages",
+      "links": [
+        {
+          "label": "O*NET microbiologists",
+          "href": "https://www.onetonline.org/link/summary/19-1022.00",
+          "note": "Tasks, tools and occupation identity, updated 2026."
+        },
+        {
+          "label": "O*NET zoologists and wildlife biologists",
+          "href": "https://www.onetonline.org/link/summary/19-1023.00",
+          "note": "Tasks and occupation identity, updated 2026."
+        },
+        {
+          "label": "BLS microbiologist outlook",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/microbiologists.htm",
+          "note": "Work, education and pay."
+        },
+        {
+          "label": "BLS wildlife outlook",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/zoologists-and-wildlife-biologists.htm",
+          "note": "Work, education and pay."
+        },
+        {
+          "label": "O*NET microbiologist wages",
+          "href": "https://www.onetonline.org/link/localwages/19-1022.00?st=CA",
+          "note": "Full Details, United States annual row; BLS OEWS May 2025 reproduced by O*NET."
+        },
+        {
+          "label": "O*NET wildlife wages",
+          "href": "https://www.onetonline.org/link/localwages/19-1023.00?st=CA",
+          "note": "Full Details, United States annual row; BLS OEWS May 2025 reproduced by O*NET."
+        },
+        {
+          "label": "BLS national release",
+          "href": "https://www.bls.gov/news.release/ocwage.t01.htm",
+          "note": "2025 occupational employee mean and median hourly pay."
+        },
+        {
+          "label": "Federal Student Aid offer guidance",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net price, grants and borrowing."
+        },
+        {
+          "label": "BLS percentile definitions",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Meaning of occupational wage percentiles."
+        }
+      ]
+    },
+    {
+      "id": "permits",
+      "title": "Research authorizations",
+      "links": [
+        {
+          "label": "California scientific collecting law excerpts",
+          "href": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=161295",
+          "note": "Historical agency excerpts, page 1; check current law and permit conditions."
+        },
+        {
+          "label": "New York scientific collection",
+          "href": "https://dec.ny.gov/regulatory/permits-licenses/fish-wildlife-plant/special-licenses/scientific-collection",
+          "note": "Scientific collection and banding are separate licenses; activity and federal authorizations differ."
+        },
+        {
+          "label": "New York application",
+          "href": "https://dec.ny.gov/sites/default/files/2026-06/scientificcollectionlicense.pdf",
+          "note": "Revised May 2026, pages 1–3."
+        },
+        {
+          "label": "U.S. Fish and Wildlife Service migratory bird permits",
+          "href": "https://www.fws.gov/program/migratory-bird-permits",
+          "note": "Federal permit program and activities."
+        },
+        {
+          "label": "California scientific collecting law excerpts",
+          "href": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=161295",
+          "note": "Historical agency excerpts, page 1; check current law and permit conditions."
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "Public monitoring and paper exercise",
+      "links": [
+        {
+          "label": "EPA dissolved oxygen Table 5.3",
+          "href": "https://archive.epa.gov/water/archive/web/html/vms52.html",
+          "note": "Archived section 5.2; 10°C and 20°C rows, and saturation calculation."
+        },
+        {
+          "label": "USGS DOTABLES documentation",
+          "href": "https://water.usgs.gov/water-resources/software/DOTABLES/",
+          "note": "Version 3.6; information and single-value input list: temperature, pressure, salinity, oxygen and solubility. Read-only reference."
+        },
+        {
+          "label": "California scientific collecting law excerpts",
+          "href": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=161295",
+          "note": "Historical agency excerpts, page 1: activities, species and conditions; check current law."
+        },
+        {
+          "label": "EPA water quality factsheets",
+          "href": "https://www.epa.gov/awma/factsheets-water-quality-parameters",
+          "note": "Separate oxygen, habitat, E. coli and other measurement categories."
+        }
+      ]
+    }
+  ]
+}

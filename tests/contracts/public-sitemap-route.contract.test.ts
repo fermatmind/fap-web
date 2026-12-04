@@ -72,8 +72,8 @@ describe("public sitemap route", () => {
     const byPath = ({ locale, pairId, dateModified }: Pick<(typeof specs)[number], "locale" | "pairId" | "dateModified">) =>
       [locale, pairId, dateModified].join("/");
     expect(listModularComparisonIndexEntries().map(byPath).sort()).toEqual(specs.map(byPath).sort());
-    expect(specs).toHaveLength(252 + 251);
-    expect(new Set(specs.map(({ pairId }) => pairId)).size).toBe(84 + 251);
+    expect(specs).toHaveLength(1705);
+    expect(new Set(specs.map(({ pairId }) => pairId)).size).toBe(735);
     const expected = specs.map(({ locale, pairId, dateModified }) => [
       `${locale}/career-compare/${pairId}`,
       new Date(dateModified).toISOString(),
@@ -85,8 +85,8 @@ describe("public sitemap route", () => {
       .map(locale => `${locale}/career-compare/${id}`)
       .filter(path => !registered.has(path))
     );
-    expect(unregistered).toHaveLength(502 + 1200);
-    expect(unregistered.filter(path => wave3Pairs.has(path.split("/")[2]))).toHaveLength(502);
+    expect(unregistered).toHaveLength(500);
+    expect(unregistered.filter(path => wave3Pairs.has(path.split("/")[2]))).toHaveLength(0);
     payload.items.push(...unregistered.map(path => ({ loc: `https://fermatmind.com/${path}` })));
     for (const locale of ["en", "zh", "zh-TW"]) {
       for (const suffix of ["", "/computer-systems-analysts-vs-database-architects",
@@ -104,7 +104,7 @@ describe("public sitemap route", () => {
       const xml = await response.text();
       const comparisons = [...xml.matchAll(/<loc>https:\/\/fermatmind\.com\/([^<]*\/career-compare\/[^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)];
       expect(comparisons.map(([, path, lastmod]) => [path, lastmod]).sort()).toEqual(expected);
-      expect(xml.match(/\/career-compare(?:\/|<)/g)).toHaveLength(252 + 251);
+      expect(xml.match(/\/career-compare(?:\/|<)/g)).toHaveLength(1705);
     }
     for (const name of PUBLIC_SITEMAP_FAMILIES.filter((name) => name !== "career")) {
       expect(await (await family(name)).text()).not.toContain("/career-compare");

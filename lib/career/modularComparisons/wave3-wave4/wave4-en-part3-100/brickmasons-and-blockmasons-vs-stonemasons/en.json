@@ -1,0 +1,607 @@
+{
+  "pairId": "brickmasons-and-blockmasons-vs-stonemasons",
+  "locale": "en",
+  "title": "Brickmasons and Blockmasons vs. Stonemasons: Build in Courses or Fit Natural Stone?",
+  "shortTitle": "Brick and Block Masonry vs. Stonemasonry",
+  "description": "Compare brick and block masonry with stonemasonry through daily tasks, tools, physical demands, training, pay and a paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Picture a building where repeated brick courses frame an opening and individually shaped stone forms part of the facing. One mason follows courses and corners across the wall; another works with stone pieces, their surfaces and joints. Brickmasons and blockmasons lay brick, concrete block or structural tile using mortar and alignment references. Stonemasons build or repair stonework, selecting and fitting natural stone to the assigned layout. Both trades reward careful measurement and physical work, but the material and the problems at each joint can feel different.",
+    "roleA": {
+      "badgeTitle": "Brickmasons and Blockmasons",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Brickmason; blockmason",
+      "keywords": "Brick, block, mortar, courses, line and level"
+    },
+    "roleB": {
+      "badgeTitle": "Stonemasons",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Stonemason; stone mason",
+      "keywords": "Natural stone, layout, shaping, fit and joints"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the actual work",
+    "interviewBoundaryQuestions": [
+      "For brick or block work: when will a beginner learn to establish corners, follow a line and check courses rather than only supplying materials?",
+      "For stone work: does the crew work with natural stone, manufactured units or both, and who teaches a beginner to read the layout and check fit?"
+    ],
+    "riasecBoundaryNote": "Holland labels describe occupational interest patterns, not competence, physical capacity, qualifications or a hiring decision. The three letters shown are the highest three values in FermatMind's release vector. The separate interest codes are RC for brickmasons and blockmasons and R for stonemasons."
+  },
+  "topology": {
+    "title": "Follow the material from layout to review",
+    "summary": "Both occupations can contribute to masonry work, but the required materials, project drawings and authorized decisions govern the actual assignment. This sequence is a way to compare responsibilities, not a claim that every project uses the same crews or handoff.",
+    "ariaLabel": "Three brick and block masonry steps, three stone masonry steps, and two shared information exchanges",
+    "leftZoneTitle": "Brick and block masonry",
+    "leftSteps": [
+      {
+        "title": "Read the wall layout",
+        "detail": "Review the assigned wall line, corners, openings and material requirements. Identify the reference points and questions that need clarification before treating a drawing as an instruction for a particular site."
+      },
+      {
+        "title": "Lay and check courses",
+        "detail": "Use brick or block and mortar to build the assigned assembly. A mason's line and level help the crew check alignment, while the actual specification determines what is acceptable."
+      },
+      {
+        "title": "Record the interface",
+        "detail": "Report the observed opening and course information through the project's process. A measurement made by a worker does not by itself change the drawing or approve another trade's work."
+      }
+    ],
+    "centerZoneTitle": "Shared information",
+    "upperBridge": {
+      "title": "Material and dimensions",
+      "line1": "A record should name the material and the location it describes, as well as the measurement and its source.",
+      "line2": "A nominal brick dimension, a measured opening and a stone-piece dimension are different kinds of information."
+    },
+    "lowerBridge": {
+      "title": "Review and release",
+      "line1": "A discrepancy can be documented and passed to the person designated by the project.",
+      "line2": "Actual authority to approve changes, accept work or issue instructions must be established for that project."
+    },
+    "rightZoneTitle": "Stone masonry",
+    "rightSteps": [
+      {
+        "title": "Read the stone layout",
+        "detail": "Review the assigned pattern, material and piece information. Stonework may require attention to how individual pieces and their visible surfaces meet the neighboring work."
+      },
+      {
+        "title": "Select, shape and fit",
+        "detail": "Work with natural stone using the tools and methods specified for the assignment. A chisel, hammer and measuring tools can be relevant; the material and project determine the actual method."
+      },
+      {
+        "title": "Check joints and report",
+        "detail": "Check the assigned fit and joint information and report a mismatch rather than silently changing the design. The person who records an issue is not necessarily the person authorized to resolve it."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences that affect the choice",
+    "summary": "The first four rows cover the output, tools, conditions and entry route. Expand the other four for responsibility, employers, scheduling and the friction that can make either path a poor fit.",
+    "roleAColumn": "Brickmasons and Blockmasons",
+    "roleBColumn": "Stonemasons",
+    "expandButtonLabel": "Show 4 more rows: responsibility, employers, schedule and trade-offs",
+    "collapseButtonLabel": "Hide 4 rows: responsibility, employers, schedule and trade-offs",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "A brick, block or structural-tile assembly laid in courses, with attention to the wall line, corners, openings and joints. The result may be visible finish work, a wall assembly or another assigned masonry element.",
+        "roleB": "Stonework built or repaired according to a layout and specification, with individual pieces selected or shaped and joints and fit checked. The work can involve new construction or existing stone, depending on the employer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Brick or block, mortar, a trowel, mason's line and level give the work a recognizable rhythm. Repeated units still require attention to dimensions, alignment and openings.",
+        "roleB": "Natural stone, measuring tools, a mason's hammer and chisel are relevant to stone work. Different pieces and finishes can make selection and fit important parts of the assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Conditions and physical cost",
+        "roleA": "Handling units and mortar, repeated bending and standing, and worksite exposure can be demanding. If the idea of moving material and repeating alignment checks for long periods is unattractive, a finished wall alone is not enough reason to enter. Cutting brick or block can expose workers to respirable silica; ask about assigned tasks and the employer’s exposure program.",
+        "roleB": "Stone can be heavy and awkward to handle, and shaping or fitting pieces calls for sustained physical attention. Site access, weather, dust controls and lifting support should be discussed with an employer rather than assumed. Cutting stone or tile can expose workers to silica-containing dust; ask about the actual material and exposure program.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and training",
+        "roleA": "A four-year degree is not the central entry credential for the trade. Apprenticeship and supervised work can combine instruction with practical experience; admission, pay and the amount of brick or block work depend on the program.",
+        "roleB": "A four-year degree is likewise not the central trade credential. A training opportunity should identify whether the learner will work with natural stone, what instruction is offered and who reviews the work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "responsibility",
+        "dimension": "Responsibility and approval",
+        "roleA": "A worker can check assigned measurements and report a conflict. Authority to revise a design, accept a wall or direct another trade belongs to the people designated by the actual project.",
+        "roleB": "A worker can identify fit or material questions and prepare a record for review. A stonework observation is not automatically permission to substitute material or change the approved layout.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and project type",
+        "roleA": "Masonry contractors and construction employers are relevant places to investigate. Ask whether the company's work is primarily new construction, repair or a mixture and whether apprentices see the full process.",
+        "roleB": "Investigate masonry contractors and employers whose work includes stone installation or repair. A company may use more than one material; its advertised title alone does not establish the share of natural-stone work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-cycle",
+        "dimension": "Project cycle and paid time",
+        "roleA": "Material deliveries, access and the readiness of other work can affect the sequence. Ask whether employees move between projects, where paid time begins and how interruptions are handled.",
+        "roleB": "The availability of pieces, access and the requirements of an existing surface can affect the sequence. Ask how the employer schedules work between projects and what a delay means for a new employee's hours.",
+        "defaultVisible": false
+      },
+      {
+        "id": "friction",
+        "dimension": "A reason to reconsider",
+        "roleA": "You may enjoy building but dislike repeated lifting, outdoor conditions or the patience needed to keep courses consistent. Ask to see a realistic job description before comparing only wage medians.",
+        "roleB": "You may admire stonework but dislike the weight of pieces, physical shaping or the attention required to resolve irregular fit. Do not assume that every stone job is fine carving or restoration.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One historic facade, two paper records",
+    "summary": "A National Park Service photograph shows natural granite and cast-stone trim on the same historic building. The following handoff is a paper simulation built around that source; it is not a record of the original workers or construction sequence.",
+    "triggerLabel": "Public record: ",
+    "triggerBody": "Preservation Brief 42 identifies the 1916 Delaware and Hudson Building in Albany, New York, as having random ashlar facing of natural granite combined with cast-stone trim. Cast stone is a precast concrete material, not quarried natural stone.",
+    "triggerCaveat": "The photograph and caption do not identify brickmasons or stonemasons on this work, establish a brick wall at this location, provide measurements, or show who had approval authority.",
+    "rows": [
+      {
+        "stage": "Prepare the wall record",
+        "roleLabel": "Simulated brick and block track",
+        "tone": "roleA",
+        "verifiedFacts": "The source names natural granite facing and cast-stone trim on the same building; it does not identify brick at the pictured interface.",
+        "openGaps": "The dimensions, actual trades, drawing requirements and real project authority are unknown.",
+        "actionAndApproval": "For the exercise only, a brick and block representative prepares a paper record that labels the two source materials and lists the missing wall and opening information. The representative sends that record to the simulated stone track without claiming that brick is visible."
+      },
+      {
+        "stage": "Check and return",
+        "roleLabel": "Simulated stone track",
+        "tone": "roleB",
+        "verifiedFacts": "The granite is natural stone; the cast-stone trim is a concrete product made to resemble stone.",
+        "openGaps": "The photograph is not a measured drawing and does not authorize a material substitution, repair or construction detail.",
+        "actionAndApproval": "The simulated stone representative checks the material labels, adds a question about piece and joint information, and returns the record to the brick and block representative for correction or completion."
+      },
+      {
+        "stage": "Review the combined record",
+        "roleLabel": "Simulated review lead",
+        "tone": "roleA",
+        "verifiedFacts": "The combined note can retain the source's distinction between natural granite and cast stone while identifying the hypothetical handoff as a simulation.",
+        "openGaps": "No actual lead, coordinator, approval or construction decision is established by the source.",
+        "actionAndApproval": "The simulated lead either returns the paper record for correction or approves it as an exercise record. Only after simulated approval does a simulated coordinator transmit the record; neither action authorizes site work."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the paper record is ready",
+    "recoveryAcceptanceCriteria": "The record names both materials correctly, identifies missing dimensions and source limits, shows the return from the stone track, and records the simulated lead's decision before any simulated transmission. Actual project authority and site conditions remain unknown.",
+    "defenseLayerNote": "The historic source supports the building and material identification. The roles, handoff and review sequence are teaching devices, not historical claims."
+  },
+  "payAndCerts": {
+    "title": "Pay, paid training and contractor rules",
+    "summary": "Start with comparable national employee wage distributions, then calculate what a particular offer could put in your pocket. A contractor's business obligations are a separate question from an employee's job title.",
+    "salaryHeading": "Compare distributions, then compare real offers",
+    "salaryBody": "In 2025 national OEWS data shown by O*NET, the annual 10th, 25th, 50th, 75th and 90th percentile wages for brickmasons and blockmasons were $44,820, $51,110, $62,120, $79,350 and $100,010. For stonemasons, the corresponding figures were $39,300, $45,450, $57,390, $71,630 and $86,180. The brick and block median was $4,730 higher, but the distributions overlap: the stone 75th percentile was above the brick and block median. These are national estimates for covered employees, not starting wages, individual promises or a comparison of equally experienced workers in the same city. OEWS straight-time gross wage definitions exclude overtime premiums and benefits.\n\nAn hourly employee wage, an apprentice's stated rate and a contractor's bid are different amounts. A business bid must cover costs and is not the worker's take-home pay. Registered apprenticeship combines paid work with instruction, but admission, wages, progression, fees and available hours depend on the particular program. An offer with a higher hourly rate can produce less annual cash if fewer hours are paid or travel and required purchases cost more. Ask for the written rate, expected paid hours, benefits, travel rules and the cost of tools, classes and fees.\n\nFor a five-year comparison, make one row for each year rather than multiplying a national median by five. In each row, estimate the offered hourly rate times plausible paid hours, subtract personally paid training, tools and travel, and keep taxes and benefits visible as separate assumptions. Add the five annual cash estimates, then test a lower-hours scenario and check whether a wage step is actually documented. A program that teaches layout, material identification and supervised quality checks may give a beginner more useful evidence of progression than a promise of a future raise with no training plan. The calculation is a planning estimate, not a wage forecast.",
+    "certs": [
+      {
+        "name": "Registered apprenticeship",
+        "officialScope": "The U.S. Department of Labor describes registered apprenticeship as a structured model combining paid employment and instruction.",
+        "workplaceBoundary": "Registration describes a training program; it is not a universal personal license or a guarantee of admission, a fixed wage scale or employment after completion.",
+        "verificationTips": "Ask the individual program for its admission requirements, wage progression, instruction schedule, costs and whether trainees learn brick, block, natural stone or a combination.",
+        "officialLinks": [
+          {
+            "label": "U.S. Department of Labor: registered apprenticeship",
+            "href": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program"
+          }
+        ]
+      },
+      {
+        "name": "California C-29 Masonry Contractor",
+        "officialScope": "California's Contractors State License Board lists C-29 as a masonry contractor classification covering masonry work, including work with brick, block and stone.",
+        "workplaceBoundary": "A contractor classification applies to the contracting business and its qualifying arrangements; it does not establish that every employee personally holds a C-29 license.",
+        "verificationTips": "Check the current CSLB classification, licensing rules and license status for the business and the proposed contract. Do not assume that a job title alone resolves an exemption or licensing question.",
+        "officialLinks": [
+          {
+            "label": "California contractor classifications",
+            "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Default.aspx"
+          }
+        ]
+      },
+      {
+        "name": "Oregon Construction Contractors Board license",
+        "officialScope": "Oregon CCB publishes a contractor licensing process that includes requirements for the business, bonding and insurance according to the license and work.",
+        "workplaceBoundary": "The contractor's business license is distinct from an employee's occupation. The state page does not establish a blanket personal-license rule or exemption for every mason.",
+        "verificationTips": "Before offering contracting services in Oregon, check the current CCB requirements for the entity, endorsement and work, including education, examination, bond and insurance requirements where applicable.",
+        "officialLinks": [
+          {
+            "label": "Oregon CCB licensing",
+            "href": "https://www.oregon.gov/ccb/pages/ccb%20license.aspx"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check the offer and learning route",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid hours",
+        "question": "What hours are paid when a site is unavailable, travel is required or work is interrupted?"
+      },
+      {
+        "label": "Training",
+        "question": "What are the written wage steps, instruction hours, fees and requirements for this particular apprenticeship or entry role?"
+      },
+      {
+        "label": "Actual material",
+        "question": "How much of the beginner's assigned work uses brick, block, natural stone or manufactured units, and who teaches layout and checking?"
+      },
+      {
+        "label": "Business responsibility",
+        "question": "If the offer is for subcontracting rather than employment, who holds the relevant license, insurance and contract responsibility?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the skills you want from the conditions you accept",
+    "summary": "Select any statements that matter to you. These are prompts for investigation, not scores, diagnoses or eligibility rules. You can be interested in a skill while deciding that a particular work environment is not right for you.",
+    "skillsHeading": "Skills to investigate",
+    "skillsOptions": [
+      {
+        "id": "brick-layout",
+        "track": "roleA",
+        "label": "Courses and corners",
+        "summary": "You want to learn how a wall line, corners and repeated courses turn a drawing into a consistent brick or block assembly.",
+        "interviewQuestions": [
+          "When does a beginner learn to use a line and level?",
+          "Who checks the first courses and explains corrections?"
+        ]
+      },
+      {
+        "id": "stone-fit",
+        "track": "roleB",
+        "label": "Stone selection and fit",
+        "summary": "You want to learn how a crew reads a stone layout, identifies pieces and checks the fit and joints of natural stone.",
+        "interviewQuestions": [
+          "Does the crew use natural stone, manufactured units or both?",
+          "What stone-related tasks can a supervised beginner learn?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Clear records",
+        "summary": "You are willing to record a measurement or material question and distinguish an observation from an approved change.",
+        "interviewQuestions": [
+          "How does the crew report a condition that differs from the drawing?",
+          "Who supplies the instruction after the issue is reviewed?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "physical",
+        "label": "Lifting and repetition",
+        "summary": "Consider the loads, bending, standing and repeated movements in the actual role, along with the equipment and help available.",
+        "interviewQuestions": [
+          "What does a new worker lift or carry during a typical assignment?",
+          "What lifting equipment and assistance does the crew provide?"
+        ]
+      },
+      {
+        "id": "sites",
+        "label": "Sites and travel",
+        "summary": "Construction and repair assignments can involve different access, exposure and travel conditions. Ask about the employer's actual work rather than assuming a fixed site.",
+        "interviewQuestions": [
+          "Where does paid time begin and end?",
+          "How are travel, parking and changes of site handled?"
+        ]
+      },
+      {
+        "id": "income",
+        "label": "Hours and interruptions",
+        "summary": "The number of paid hours and the handling of delays affect cash flow as much as the advertised hourly figure.",
+        "interviewQuestions": [
+          "What happens to scheduled hours when a site is not ready?",
+          "How much notice is normally given when the schedule changes?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What will a new employee actually produce or check during the first month?",
+      "Who reviews the work and teaches the next skill?"
+    ],
+    "crossTrackNote": "Measurement, alignment and communicating discrepancies can be useful habits in both trades. They do not automatically transfer material knowledge, qualifications or permission to work independently.",
+    "offlinePrintHint": "Save or print your selected questions for an employer or training-program conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: distinguish two facade materials",
+    "summary": "Choose one paper-only track using the public building record and separate simulated measurements.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Paper record: ",
+    "factSummary": "NPS Preservation Brief 42 page 2 Figure 2 describes Albany’s 1916 Delaware and Hudson Building with natural granite facing and concrete cast-stone trim; the image does not identify workers or show a brick interface. Separately, the simulated W1 record has six modular courses and an opening 48 inches wide with a proposed 47-inch stone piece. BIA Table 1 gives three modular courses as eight nominal inches. These dimensions are not historical measurements; joint requirements and actual authority are unknown.",
+    "publicLinks": [
+      {
+        "label": "National Park Service: Preservation Brief 42",
+        "href": "https://www.nps.gov/orgs/1739/upload/preservation-brief-42-cast-stone.pdf",
+        "note": "Read page 1 for the material description and page 2, Figure 2, for the building and facade caption."
+      },
+      {
+        "label": "Brick Industry Association dimensions",
+        "href": "https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf#page=4",
+        "note": "Table 1 provides nominal coursing for the separate simulation."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: brick and block record",
+      "instruction": "Identify the materials; calculate W1’s six-course nominal height and send it with the opening dimension and an unresolved joint question to the simulated stone reviewer."
+    },
+    "taskB": {
+      "title": "Track B: stone review",
+      "instruction": "Receive the same W1 record, distinguish the materials and calculate the difference between opening and proposed stone widths. Return a question about the missing joint requirement."
+    },
+    "rubricTitle": "Check your answer",
+    "rubricHeading": "Two common checks and two track checks",
+    "rubricPassRule": "Choose one track and meet both common checks plus both checks for that track.",
+    "rubricItems": [
+      "Common: Identify natural granite facing and concrete cast-stone trim, without claiming the source shows a brick interface.",
+      "Common: Separate simulated W1 from the historical building; simulated review does not establish real approval.",
+      "Track A: Six courses are 16 nominal inches using three per eight inches; pass the W1 record to the simulated stone reader.",
+      "Track A: Include the 48-inch opening and identify the missing joint requirement.",
+      "Track B: Receive W1 and calculate 48 − 47 = 1 inch as a simulated difference, not an approved fit.",
+      "Track B: Return a question about joint requirements to the simulated masonry reader."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "NPS identifies natural granite facing and concrete cast-stone trim, not a proven brick interface. Separately, W1’s six courses are 16 nominal inches and its opening is 48 inches; neither is a historic measurement. To the simulated stone reader: what joint requirement applies? Actual approval is unknown; this paper note is not a construction instruction.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "NPS identifies natural granite facing and concrete cast-stone trim, not a proven brick interface. After receiving simulated W1, I calculate 48 − 47 = 1 inch; this is not an approved fit or historic measurement. To the simulated masonry reader: what is the joint requirement? Actual approval is unknown."
+  },
+  "tools": {
+    "title": "Choose the next step that fits your question",
+    "summary": "Each tool serves a different stage. You do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "Interest",
+        "tone": "roleA",
+        "title": "Explore work interests",
+        "description": "Use the Holland career interest test if you are still deciding which activities you want to investigate.",
+        "purposeHint": "Start here when the direction itself is unclear.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Reflect",
+        "meta": "Work style",
+        "tone": "roleB",
+        "title": "Consider work style",
+        "description": "Use the career planning and work style test to reflect on work activities and conditions you want to examine.",
+        "purposeHint": "Choose this when working conditions are your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Another pair",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Place two other occupations side by side if you want to examine a different choice.",
+        "purposeHint": "Use it after identifying another realistic option.",
+        "ctaLabel": "Choose careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "Next actions",
+        "tone": "accent",
+        "title": "Record your questions",
+        "description": "Collect the questions and actions you want to take to an employer or training provider.",
+        "purposeHint": "Use it when you are ready to follow up.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Brickmasons and Blockmasons",
+        "href": "/en/career/jobs/brickmasons-and-blockmasons"
+      },
+      {
+        "label": "Stonemasons",
+        "href": "/en/career/jobs/stonemasons"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the practical difference between these masonry jobs?",
+      "answer": "Brickmasons and blockmasons work with brick, block or structural tile laid in courses, while stonemasons build or repair work using stone pieces. Both use layout and alignment, but material selection, fit and the appearance of joints can lead to different daily problems. An employer may work across materials, so ask what a particular opening actually involves."
+    },
+    {
+      "id": "stone",
+      "question": "Is cast stone the same as natural stone?",
+      "answer": "No. Cast stone is a manufactured concrete material made to resemble natural stone; granite is natural stone. The National Park Service's historic building example combines granite facing and cast-stone trim. Appearance alone does not establish the material, the trade responsible for a particular piece or the appropriate repair method."
+    },
+    {
+      "id": "entry",
+      "question": "Can I enter either trade without a college degree?",
+      "answer": "Yes, a four-year degree is not the central trade credential for either path. Investigate paid apprenticeship and supervised entry roles, then compare the program's admission rules, expected hours, instruction, fees and actual materials. A registered program is a structured training route, not a promise that every applicant is admitted or that every employer teaches the same mix of brick and stone work."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare pay and progression?",
+      "answer": "Compare paid hours, benefits and personal costs as well as the hourly rate. Employee wages, apprenticeship rates and contractor bids are different figures: a bid must cover business costs and is not take-home pay. Ask how the employer grades skills, what documented wage steps exist and whether the role teaches layout and checking rather than only material handling. For two offers in the same area, estimate each year's paid hours and subtract personally paid tools, travel and training costs; keep benefits and taxes separate. National percentiles describe a distribution, not your likely starting rate."
+    },
+    {
+      "id": "license",
+      "question": "Does an employee need a contractor license for either trade?",
+      "answer": "A contractor license and an employee's role are different questions. California lists C-29 for masonry contractors, while Oregon has its own contractor licensing process. These examples do not establish a universal personal-license rule or exemption. If you plan to contract independently, check the state authority's current requirements for the business and the work before accepting a contract."
+    },
+    {
+      "id": "physical",
+      "question": "Which trade is less physically demanding?",
+      "answer": "There is no reliable universal ranking in the sources used here. Both can involve heavy material, bending and worksite exposure; the actual loads, assistance, access and schedule depend on the assignment. Ask each employer about lifting equipment, protective measures and the tasks a beginner performs, then compare those conditions with your own needs."
+    },
+    {
+      "id": "ai",
+      "question": "Can AI replace either job in 2026?",
+      "answer": "A spreadsheet assistant can help organize or analyze suitable structured records, but it does not lay a course, identify a material on site or approve a construction change. Microsoft describes Copilot in Excel as a way to analyze workbook data; a person still needs to check the source values and decide whether an output is relevant. This evidence does not establish adoption in either trade or predict a replacement percentage."
+    },
+    {
+      "id": "switch",
+      "question": "Can skills transfer between brick and stone masonry?",
+      "answer": "Yes, layout awareness, measurement and clear reporting can provide a useful starting point, but they do not replace material-specific training. A brick worker exploring stone should ask about selecting and fitting natural pieces; a stone worker exploring brick or block should ask about courses, corners and line control. Confirm supervision, pay and the learning plan during a transition."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupational tasks and national wages",
+      "links": [
+        {
+          "label": "O*NET: Brickmasons and Blockmasons",
+          "href": "https://www.onetonline.org/link/summary/47-2021.00",
+          "note": "U.S. occupation 47-2021.00; tasks and occupational scope."
+        },
+        {
+          "label": "O*NET: Stonemasons",
+          "href": "https://www.onetonline.org/link/summary/47-2022.00",
+          "note": "U.S. occupation 47-2022.00; tasks and occupational scope."
+        },
+        {
+          "label": "O*NET: brick and block masonry national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2021.00",
+          "note": "BLS 2025 national annual wage percentiles."
+        },
+        {
+          "label": "O*NET: stonemason national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2022.00",
+          "note": "BLS 2025 national annual wage percentiles."
+        },
+        {
+          "label": "BLS: OEWS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "How to interpret occupational wage percentiles."
+        }
+      ]
+    },
+    {
+      "id": "training-and-licensing",
+      "title": "Training and state contractor rules",
+      "links": [
+        {
+          "label": "U.S. Department of Labor: registered apprenticeship",
+          "href": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program",
+          "note": "Paid work and instruction are features of the registered apprenticeship model; individual program terms vary."
+        },
+        {
+          "label": "California CSLB classifications",
+          "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Default.aspx",
+          "note": "C-29 masonry contractor classification; check the current rules for the proposed business and work."
+        },
+        {
+          "label": "Oregon CCB license",
+          "href": "https://www.oregon.gov/ccb/pages/ccb%20license.aspx",
+          "note": "Oregon contractor licensing process; not a blanket personal-license determination for employees."
+        }
+      ]
+    },
+    {
+      "id": "materials-and-tools",
+      "title": "Materials and software references",
+      "links": [
+        {
+          "label": "National Park Service: Preservation Brief 42",
+          "href": "https://www.nps.gov/orgs/1739/upload/preservation-brief-42-cast-stone.pdf",
+          "note": "Page 1 describes cast stone; page 2, Figure 2 identifies natural granite facing and cast-stone trim."
+        },
+        {
+          "label": "Brick Industry Association: dimensions and estimating",
+          "href": "https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf",
+          "note": "Technical Note 10, Table 1: nominal and specified brick dimensions and vertical coursing."
+        },
+        {
+          "label": "Microsoft: direct answers to data analysis questions in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/get-direct-answers-to-your-data-analysis-questions",
+          "note": "Describes workbook analysis; does not establish occupational adoption or replacement."
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "title": "Safety information",
+      "links": [
+        {
+          "label": "OSHA silica in construction",
+          "href": "https://www.osha.gov/silica-crystalline/construction",
+          "note": "General construction exposure information, not a finding about a particular site."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Make four paper samples for your chosen trade",
+    "summary": "Choose one track. The four weekly pieces use publicly readable sources and address different questions; they do not repeat the five-minute handoff. Work on paper or in a document, without handling materials, visiting a site or performing construction. These samples do not qualify or license anyone for trade work.",
+    "tracks": [
+      {
+        "id": "brick",
+        "title": "Track A: brick and block masonry",
+        "badge": "Courses and assemblies",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET profile at https://www.onetonline.org/link/summary/47-2021.00. Make a one-page task map connecting three brick or block activities with the material or tool named in the source. Check: distinguish an occupational description from an instruction to perform the work, and mark any task you want to ask a trainer about."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read Table 1 in the Brick Industry Association's dimension reference at https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf. Make a comparison card for the modular brick example, separating nominal from specified dimensions. Check: three nominal courses occupy eight inches; identify the source and do not treat the card as a construction drawing."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California's classifications at https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Default.aspx and Oregon's contractor process at https://www.oregon.gov/ccb/pages/ccb%20license.aspx. Make a two-state business-versus-employee question sheet. Check: identify C-29 as a California contractor classification and do not claim it is a personal license required of every employee."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the Department of Labor's registered apprenticeship description at https://www.apprenticeship.gov/employers/registered-apprenticeship-program to make a five-year offer-comparison worksheet. Include annual paid hours, stated rates, personally paid tools and training, and separate benefit assumptions. Check: leave unknown program-specific wage steps blank until an actual program supplies them."
+          }
+        ]
+      },
+      {
+        "id": "stone",
+        "title": "Track B: stonemasonry",
+        "badge": "Stone and fit",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET profile at https://www.onetonline.org/link/summary/47-2022.00. Create a one-page map of three stone-related activities and the tools or materials associated with them. Check: separate the source's occupational description from instructions to perform or supervise actual stone work."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read https://www.nps.gov/orgs/1739/upload/preservation-brief-42-cast-stone.pdf#page=1 and create a material-identification card for a hypothetical facade piece. Check: name cast stone as precast concrete and identify the source’s cement, sand and aggregate ingredients; list the missing evidence needed to identify a real piece without calling visual appearance proof."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read https://www.nps.gov/orgs/1739/upload/preservation-brief-42-cast-stone.pdf#page=5 and create a paper condition-record taxonomy with three source-listed cast-stone deterioration modes. Check: keep facing/core separation, aggregate deterioration and matrix erosion distinct, and leave actual building condition unknown; do not diagnose or prescribe repair."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use https://www.nps.gov/orgs/1739/upload/preservation-brief-42-cast-stone.pdf#page=6 and https://www.onetonline.org/link/summary/47-2022.00 to draft a paper component handoff for a simulated piece: source, material, observed-versus-unknown fields and reviewer question. Check: cite the source’s matrix-weathering example while declining to infer the condition or intervention of another building."
+          }
+        ]
+      }
+    ]
+  }
+}

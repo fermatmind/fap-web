@@ -1,0 +1,583 @@
+{
+  "pairId": "costume-attendants-vs-fashion-designers",
+  "locale": "en",
+  "title": "Costume Attendants vs. Fashion Designers: Maintain a Look or Develop a Garment?",
+  "shortTitle": "Costume Attendants vs. Fashion Designers",
+  "description": "Compare US wardrobe and fashion-design work, pay, preparation and career decisions.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A paper handoff says a jacket is blue, but leaves its source and closure blank. A costume attendant might ask where the item will come from and how its condition should be checked for an approved production. A fashion designer might ask what closure, fabric and fit should be specified for the intended wearer and market. The two records serve different decisions: a source log helps a wardrobe team track an item, while a design specification communicates details for development. Neither missing field proves that a garment is absent or that production approval has been denied.\n\nCostume attendants select, fit and care for costumes and may assist performers with changes. Fashion designers create clothing, accessories or footwear, research design directions and communicate designs and specifications. Their duties overlap more than the titles suggest: O*NET includes costume design or construction among attendant tasks and lists costume designer among fashion-designer titles. A production may assign design, making and daily maintenance to different people or combine them. Ask what a particular job actually owns.\n\nO*NET associates costume attendants with Holland ACR and fashion designers with Holland ARE. These patterns describe interests associated with occupational activities; they do not measure talent, determine admission to a program or guarantee a job. Use the distinction to try both a wardrobe handoff and a design brief, then notice which repeated work you want to practice.",
+    "roleA": {
+      "badgeTitle": "Costume attendant",
+      "riasecLabel": "Holland ACR",
+      "aliases": "Wardrobe attendant, dresser",
+      "keywords": "Costume log, fit, dressing"
+    },
+    "roleB": {
+      "badgeTitle": "Fashion designer",
+      "riasecLabel": "Holland ARE",
+      "aliases": "Apparel designer, costume designer",
+      "keywords": "Design, specification, sample"
+    },
+    "interviewBoundaryTitle": "Who tracks and who designs?",
+    "interviewBoundaryQuestions": [
+      "Who approves garment work?",
+      "Who approves a design or production order?"
+    ],
+    "riasecBoundaryNote": "Interest patterns are exploration prompts, not evidence of skill or authority."
+  },
+  "topology": {
+    "title": "One jacket, two records",
+    "summary": "Wardrobe and design use different information.",
+    "ariaLabel": "Wardrobe and fashion design paths",
+    "leftZoneTitle": "Wardrobe",
+    "leftSteps": [
+      {
+        "title": "Identify",
+        "detail": "Read the item record."
+      },
+      {
+        "title": "Source",
+        "detail": "Ask about stock, rental or purchase."
+      },
+      {
+        "title": "Check",
+        "detail": "Propose a supervisor review."
+      }
+    ],
+    "centerZoneTitle": "Shared record",
+    "upperBridge": {
+      "title": "Known",
+      "line1": "Jacket and blue are recorded.",
+      "line2": "Source and closure are blank."
+    },
+    "lowerBridge": {
+      "title": "Unknown",
+      "line1": "Fit, fabric and approval are unknown.",
+      "line2": "No real work is authorized."
+    },
+    "rightZoneTitle": "Design",
+    "rightSteps": [
+      {
+        "title": "Concept",
+        "detail": "Ask about use and market."
+      },
+      {
+        "title": "Specify",
+        "detail": "Clarify closure and fabric."
+      },
+      {
+        "title": "Review",
+        "detail": "Identify approval status as unknown."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "Both roles may include design and making; actual duties depend on the employer.",
+    "roleAColumn": "Costume attendant",
+    "roleBColumn": "Fashion designer",
+    "expandButtonLabel": "Show 3 more rows: Work cost, Preparation, Boundary",
+    "collapseButtonLabel": "Hide 3 rows: Work cost, Preparation, Boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Purpose",
+        "roleA": "Prepare and care for costumes and support performers.",
+        "roleB": "Develop garments, design details and specifications.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Output",
+        "roleA": "Dressing list, garment log or fit note.",
+        "roleB": "Sketch, material choice, sample note or specification.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Approved production plan, garment condition and source.",
+        "roleB": "Intended use, market, materials and design brief.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Costume log, garment tags, sewing tools and checklist.",
+        "roleB": "Sketch, digital design tool, swatches and measurement sheet.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Performers, wardrobe supervisor, designers and dressers.",
+        "roleB": "Product team, sample makers, suppliers and clients.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Standing, close assistance and time-sensitive changes.",
+        "roleB": "Deadlines, revisions, sourcing and production constraints.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "Garment skills and supervised wardrobe practice.",
+        "roleB": "Design training, portfolio and production knowledge.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A blank source does not prove a garment is missing.",
+        "roleB": "An incomplete record cannot demonstrate production approval.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A simulated jacket handoff",
+    "summary": "FAU's one-page COS-LOG has an item column and rent, buy, build and stock source columns. City Tech's student apparel project includes a specification example with a garment sketch, measurements, hardware or trim, and colors. The first helps record an item's source; the second shows design information that can be communicated. Neither document contains the simulated jacket below or establishes a mandatory rule for all employers.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "The invented handoff has four intended fields: item, source category, color and closure. Jacket and blue are recorded; source and closure are blank. Two of four fields are filled and two blank. Size, fit, fabric, performance use, target market, an actual garment and delivery date are unknown. The sheet cannot demonstrate that a jacket is ready to use or produce. No real performer, sample, order, purchase, fitting or alteration is authorized.",
+    "triggerCaveat": "This simulated record does not establish garment readiness or production approval.",
+    "rows": [
+      {
+        "stage": "Wardrobe",
+        "roleLabel": "Costume attendant",
+        "tone": "roleA",
+        "verifiedFacts": "The item is a blue jacket.",
+        "openGaps": "The source category is blank.",
+        "actionAndApproval": "Ask source and condition questions on paper."
+      },
+      {
+        "stage": "Design",
+        "roleLabel": "Fashion designer",
+        "tone": "roleB",
+        "verifiedFacts": "Two of four fields are filled.",
+        "openGaps": "Closure, fabric and approval are unknown.",
+        "actionAndApproval": "Propose specification questions on paper."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Keep approval status unknown",
+    "recoveryAcceptanceCriteria": "Both tracks identify missing information and authorize no real activity.",
+    "defenseLayerNote": "Neither a blank source nor an incomplete specification establishes what happened in a real project."
+  },
+  "payAndCerts": {
+    "title": "Pay and preparation",
+    "summary": "Compare employee wage distributions and business rules.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $32,150, $38,610, $50,400, $77,680 and $109,520 for costume attendants. For fashion designers the corresponding figures were $39,490, $51,940, $80,960, $106,470 and $146,870. The national medians differ by $30,560, but the distributions overlap. A percentile is a position in a distribution of employees, not a guaranteed starting rate or an experience level.\n\nOEWS excludes self-employed workers, employer benefits and overtime premiums from published wage measures. BLS reports that self-employed workers are a substantial part of fashion design, so an employee wage table cannot describe every independent designer's receipts or expenses. A costume engagement may be quoted by hour, day or production; a design offer may be salary or a contract. Compare actual guaranteed days, paid preparation and revisions, expenses, benefits and gaps. For illustration only, 100 paid days at an invented $200 yields $20,000 before tax; a $45,000 annual offer with $5,000 in necessary unreimbursed costs leaves $40,000 before tax. These are not typical rates or forecasts.\n\nBLS describes a bachelor's degree as a typical entry path for fashion designers; actual requirements depend on the vacancy. Costume roles may require practical garment, dressing or production experience, with training varying by employer. Compare net tuition, materials, borrowing, transportation and the first paid work date. In a five-year scenario, calculate expected cash using stated guaranteed work and deduct net costs and debt payments; vary unconfirmed project days or salary increases rather than inserting national medians as a personal promise. Consider one purely simulated five-year window, before taxes and benefits. Route A starts paid wardrobe work immediately at $30,000 each year for five years, with no training cost or borrowing: cumulative cash is $150,000. Route B studies without pay in year 1, has $20,000 net tuition funded by $8,000 own cash and a $12,000 zero-interest loan, then earns $40,000 in each of years 2–5 and repays $3,000 of principal in each of those four years. Its five-year cash is $160,000 − $8,000 − $12,000 = $140,000, or $10,000 less than Route A under these assumptions. The borrowed tuition is counted through repayment, not deducted a second time. Real costs, interest, hours and earnings differ; this is arithmetic, not a forecast.",
+    "certs": [
+      {
+        "name": "Costume attendant preparation",
+        "officialScope": "Practical garment and wardrobe training depends on the employer and duties.",
+        "workplaceBoundary": "A paper exercise does not authorize fitting or equipment use.",
+        "verificationTips": "Ask who trains and supervises.",
+        "officialLinks": [
+          {
+            "label": "O*NET costume attendants",
+            "href": "https://www.onetonline.org/link/details/39-3092.00"
+          }
+        ]
+      },
+      {
+        "name": "Fashion designer preparation",
+        "officialScope": "BLS describes a bachelor’s degree as typical; actual routes and employer requirements vary.",
+        "workplaceBoundary": "A sketch does not establish production approval.",
+        "verificationTips": "Ask about the portfolio, materials and review process.",
+        "officialLinks": [
+          {
+            "label": "BLS fashion designers",
+            "href": "https://www.bls.gov/ooh/arts-and-design/fashion-designers.htm"
+          }
+        ]
+      },
+      {
+        "name": "California and New York garment businesses",
+        "officialScope": "California's Labor Commissioner describes registration for persons engaged in the business of garment manufacturing, including relevant contracting for manufacturing operations. Its study guide distinguishes a tailor or individual who sews or alters a garment directly for the wearer from a company preparing garments for resale. A theater's wardrobe work should not automatically be called a garment-manufacturing business without checking its actual facts. A designer considering a manufacturing business should consult the agency about the specific activities and current rules. New York's Department of Labor states that apparel manufacturers and contractors must register and explains that a retailer working directly with a contractor to produce garments can be considered a manufacturer. That is a business registration rule, not a universal individual fashion-designer credential. Check the entity, place of production and actual arrangement with the state authority. This page's paper exercises do not create a business or authorize any production.",
+        "workplaceBoundary": "Business registrations are activity-specific, not universal individual licenses.",
+        "verificationTips": "Verify the entity, activity and state scope.",
+        "officialLinks": [
+          {
+            "label": "California garment FAQ",
+            "href": "https://www.dir.ca.gov/DLSE/GarmentFAQs/"
+          },
+          {
+            "label": "New York apparel industry",
+            "href": "https://dol.ny.gov/apparel-industry"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the position",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Wardrobe",
+        "question": "Who approves a fitting or repair?"
+      },
+      {
+        "label": "Design",
+        "question": "Who approves a specification?"
+      },
+      {
+        "label": "Pay",
+        "question": "Which workdays and revisions are paid?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore wardrobe and design",
+    "summary": "Make distinct paper artifacts from public examples using invented data.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Costume attendant",
+        "badge": "Wardrobe",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET costume attendant tasks (https://www.onetonline.org/link/details/39-3092.00). Map three tasks to an input, output and supervisor question in nine cells, with no performer information."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read FAU COS-LOG (https://wise.fau.edu/~shorrock/k/cos-log.pdf). Create a simulated three-item source log, marking one item each as stock, rental and source unknown. Do not buy, rent or handle garments."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read FAU's construction checklist (https://wise.fau.edu/~shorrock/k/cos-csck.pdf). Make a paper status card for one invented costume, with one complete, one pending and one unknown stage; do not perform a fitting or repair."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Return to O*NET's costume tasks. Draft a maintenance handoff for three simulated items, each with a condition note, supervisor question and proposed next check. Explicitly distinguish the invented record from an actual defect. Public source: https://www.onetonline.org/link/details/39-3092.00"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Fashion designer",
+        "badge": "Design",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET fashion designer tasks (https://www.onetonline.org/link/details/27-1022.00). Map three tasks to an input, output and review question in nine cells using an invented product."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the City Tech student project PDF page 15 (https://openlab.citytech.cuny.edu/lwu-eportfolio123/files/2022/05/Product-Development-Project.pdf#page=15). Draw your own simulated garment front and back, label two materials or details and mark one unknown; do not copy the student's design."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the same example as a format reference to create an original one-page specification with four simulated fields, one question about fit and one about intended use. Mark it unapproved and do not order or manufacture anything. Public source: https://openlab.citytech.cuny.edu/lwu-eportfolio123/files/2022/05/Product-Development-Project.pdf#page=15"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read New York DOL's apparel industry page (https://dol.ny.gov/apparel-industry). Make a responsibility map distinguishing a designer's employee role from a hypothetical manufacturer or contractor, and list two agency questions. Do not assert that every designer must register."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the work",
+    "summary": "A costume attendant may prepare a dressing list, organize garments by performer or scene, help with changes and record a repair or fit concern. The product is not just a visual look. A clear item log, accurate handoff or ready costume can help the rest of the production operate. Work may include checking condition, arranging cleaning or helping with alterations under the production's procedures. A show may require rapid changes, but the feasibility of a particular change depends on actual timing, staffing and rehearsal.\n\nA wardrobe team can use a costume plot, garment tags, a log of rented, purchased, built or stock items, and a maintenance checklist. Florida Atlantic University's public COS-LOG form provides columns for item and source category. It is an example of paperwork, not proof that every theater uses that form. A blank source category means the record lacks that information; it does not prove an item is missing. Ask the relevant supervisor before altering, purchasing or fitting a garment.\n\nCostume work can also involve design and construction. O*NET lists designing or constructing costumes as well as examining fit and writing alteration notes. A dresser in one organization may follow a designer's approved plan; another costume attendant may take on broader making or design responsibilities. The actual division depends on the production, budget, experience and employment agreement. Do not assume a wardrobe worker is purely mechanical or that all creative control rests in another department.\n\nA fashion designer may research a target market, develop a concept, sketch a garment and select fabrics, colors or details. O*NET includes creating designs and specifying materials or construction. Depending on the job, the designer may work with patternmakers, sample makers, product developers, buyers or manufacturers. An in-house retail position, a freelance contract and a theater assignment may divide those responsibilities differently.\n\nA design sketch alone is not always enough to communicate a garment. A student product-development example hosted by City Tech includes a drawing, measurements, hardware and color information. It illustrates the kinds of details a team may communicate; it is not a universal technical standard or an approved specification for another garment. A designer should identify the intended use, confirm missing measurements and materials, and consult the people responsible for the next stage rather than treating an incomplete brief as production authorization.\n\nThe work product may be a sketch, material selection, sample review or a revised specification. Fashion designers can also work in theater or dance, and costume designers can have a design process that resembles apparel development. Compare the position's actual output: does it emphasize a recurring performance's wardrobe, a market-oriented collection, individual client work, sample development, or a mixture? Ask who approves designs, owns the budget and receives the final handoff.\n\nCostume attendants can use a costume log, sewing tools, a steamer, garment labels and a checklist of dressing or repair needs. Working close to performers, standing for long periods and dealing with short change windows can be part of the role. Production schedules may include evenings or weekends. Safe equipment use, privacy during fitting and any physical assistance need the employer's training and procedures; a paper exercise is not permission to handle tools or fit a person.\n\nFashion designers can use sketches, digital design software, material swatches, measurement tables and sample notes. An idea has to be communicated well enough for another person to understand the design and its constraints. Deadlines, revisions, supplier communication and cost can compete with creative exploration. BLS describes work in apparel companies, wholesalers, retailers, design firms and performance organizations, with freelance arrangements also present. Travel, hours and creative authority vary by role.\n\nBoth paths require detailed observation and collaboration. A wardrobe worker who notices a seam problem may protect an established look; a designer who changes a fastening may need to explain how that affects production. In both cases, a missing value should be clarified with the appropriate person rather than guessed. Ask how feedback is given, who reviews a new worker's output and whether preparation and revisions are paid.\n\nFor wardrobe, ask whether the role includes dressing support, design, repairs, laundry or inventory. Who approves alterations and teaches equipment use? Are preparation, fitting, performance and wrap hours paid? What privacy and consent procedures apply to performers, and who helps with a quick change?\n\nFor fashion design, ask whether the job focuses on concept, technical specifications, sample review, sourcing or another part of product development. Who chooses the target market, approves materials and resolves changes? What software, portfolio and production knowledge does the employer expect, and how are revision time and materials compensated?\n\nFor either path, ask how a new worker can move beyond repetitive errands into supervised core work. A wardrobe trainee might prepare a reviewed dressing list or garment condition record; a junior designer might contribute a reviewed sketch or specification. Ask who provides feedback, whether training is paid and when responsibilities are revisited. These are opportunities to investigate, not promised promotions.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Garment care",
+        "summary": "Track source and condition.",
+        "interviewQuestions": [
+          "Who approves repairs?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Design brief",
+        "summary": "Clarify use and details.",
+        "interviewQuestions": [
+          "Who approves the design?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Dressing",
+        "summary": "Support an approved production.",
+        "interviewQuestions": [
+          "Who supervises fittings?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Specification",
+        "summary": "Document materials and fit.",
+        "interviewQuestions": [
+          "Who reviews the sample?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Performance schedule",
+        "summary": "Ask about paid preparation and wrap.",
+        "interviewQuestions": [
+          "Which hours are paid?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Revisions",
+        "summary": "Ask about deadlines and compensation.",
+        "interviewQuestions": [
+          "How are changes paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask about equipment and supervision.",
+        "interviewQuestions": [
+          "Who teaches safe use?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Materials",
+        "summary": "Ask about sourcing and costs.",
+        "interviewQuestions": [
+          "Who pays for samples?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews and approves the work?"
+    ],
+    "crossTrackNote": "A paper proposal authorizes no real garment work.",
+    "offlinePrintHint": "Bring these questions to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try two apparel records",
+    "summary": "Choose one track: five minutes.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "FAU Costume Log",
+        "href": "https://wise.fau.edu/~shorrock/k/cos-log.pdf",
+        "note": "One-page source log."
+      },
+      {
+        "label": "City Tech student specification",
+        "href": "https://openlab.citytech.cuny.edu/lwu-eportfolio123/files/2022/05/Product-Development-Project.pdf#page=15",
+        "note": "PDF page 15 example, not a standard."
+      },
+      {
+        "label": "Costume attendant tasks",
+        "href": "https://www.onetonline.org/link/details/39-3092.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Fashion designer tasks",
+        "href": "https://www.onetonline.org/link/details/27-1022.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated four-field jacket handoff records item and color: jacket, blue. Source category and closure are blank. Size, fit, fabric, performance use, market, actual garment and delivery date are unknown. FAU COS-LOG tracks item source; the City Tech student example shows a sketch and specification details. Morgan Lee approves paper drafts; each writer corrects their own. No real performer, sample, purchase, fitting or alteration is authorized.",
+    "taskA": {
+      "title": "Track A · Costume attendant",
+      "instruction": "Costume attendant. Use FAU's log to ask two source-category questions for the blue jacket and propose one wardrobe check to discuss with a supervisor. Explain why a blank source does not prove a garment is missing."
+    },
+    "taskB": {
+      "title": "Track B · Fashion designer",
+      "instruction": "Fashion designer. Use the City Tech example to ask two specification questions, one about closure and one about another missing garment detail. Add a question about intended use or market and explain why the record cannot demonstrate production approval."
+    },
+    "rubricTitle": "Check",
+    "rubricHeading": "Review",
+    "rubricPassRule": "Meet common and chosen-track checks.",
+    "rubricItems": [
+      "Common: Address Lee, cite both documents and the chosen role task, report two of four fields filled and two blank, name two other unknowns, explain why readiness is unproven, and distinguish paper approval from correction without real activity.",
+      "Track A: Ask two sourcing questions using FAU, propose a supervisor wardrobe check, and explain why a blank source does not prove a garment is missing.",
+      "Track B: Ask two specification questions including closure and another detail, ask about use or market, and explain why the record cannot demonstrate approval for production."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Morgan, the FAU log distinguishes rental, purchase, build and stock; the City Tech example shows garment details and a sketch. O*NET includes costume checks and inventory work. Two of four fields are filled and two blank; size and actual garment condition are also unknown. Is the blue jacket from stock or a rental? If neither, is it to be bought or built? I would ask the wardrobe supervisor which condition check is appropriate. A blank source does not prove a garment is missing, and the incomplete record cannot establish readiness. You approve this paper draft and I correct it; no purchase, fitting or alteration is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Morgan, the City Tech example includes a sketch, measurement and trim details; FAU's log records item sources. O*NET describes fashion designers developing designs and specifications. Two of four fields are filled and two blank; fit and fabric are also unknown. What closure is intended, and what fabric should the design specify? Who is the intended wearer or market? This incomplete record cannot prove readiness or demonstrate production approval because the necessary details and approval status are unknown. You approve this paper draft and I correct it; there is no real order or production authorization."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Costume Attendants",
+        "href": "/en/career/jobs/costume-attendants"
+      },
+      {
+        "label": "Fashion Designers",
+        "href": "/en/career/jobs/fashion-designers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "How should I compare the pay structure of these careers?",
+      "answer": "May 2025 employee medians were $50,400 for costume attendants and $80,960 for fashion designers, a $30,560 difference that is not an offer. First, separate guaranteed hourly, daily or salary pay from possible overtime, benefits, allowances and project fees; OEWS excludes employer benefits and overtime premiums. Second, ask whether fitting, garment responsibility, design scope or sample ownership affects a grade or bonus and request written criteria, without assuming a raise. Third, compare same-market, similar-level offers using guaranteed days, paid preparation and revisions, materials costs and gaps. Fourth, ask whether a new wardrobe worker can prepare a supervised dressing list and a junior designer can contribute a reviewed sketch or specification; check paid training and feedback. These are decision questions, not guarantees of promotion."
+    },
+    {
+      "id": "2",
+      "question": "Is the 10th percentile a starting wage?",
+      "answer": "No. Percentiles describe the distribution of employee wages, not an experience ladder. Ask for the actual rate, paid training, hours and production terms. Independent designers and self-employed workers are outside the OEWS employee wage measure."
+    },
+    {
+      "id": "3",
+      "question": "How do employers and location affect earnings?",
+      "answer": "Theater, apparel companies, retailers and independent contracts can have different rates and paid workloads. Compare actual local offers, guaranteed days, costs and benefits; a national median does not establish one employer’s offer."
+    },
+    {
+      "id": "4",
+      "question": "How can I compare five-year cash flow?",
+      "answer": "Use the same five-year window for both routes. In the simulated example above, immediate paid work yields $150,000 before tax, while one unpaid study year, $8,000 own tuition cash, a $12,000 zero-interest loan repaid over four paid years and $160,000 in wages leave $140,000. The $10,000 difference depends on those invented assumptions. Do not deduct the borrowed tuition twice; add actual interest if any, and vary net tuition, paid days, wages and the first paid date for your own offers."
+    },
+    {
+      "id": "5",
+      "question": "What can AI do in these careers in 2026?",
+      "answer": "Adobe documents Generative Recolor in Illustrator: a user selects colored vector artwork, describes a palette, generates variations and previews or refines a choice. It is an optional design aid, not evidence every employer uses it. A person must review the output, material and fit details, permissions and the actual production approval; a generated palette does not authorize garment work."
+    },
+    {
+      "id": "6",
+      "question": "Do these occupations need a state license?",
+      "answer": "The cited California and New York rules concern covered garment-manufacturing businesses, with definitions and distinctions by activity; they do not establish an individual license for every costume attendant or fashion designer. Verify the actual entity and arrangement with the state."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "Costume attendant tasks",
+          "href": "https://www.onetonline.org/link/details/39-3092.00"
+        },
+        {
+          "label": "Fashion designer tasks",
+          "href": "https://www.onetonline.org/link/details/27-1022.00"
+        },
+        {
+          "label": "Costume wages",
+          "href": "https://www.onetonline.org/link/localwages/39-3092.00"
+        },
+        {
+          "label": "Fashion wages",
+          "href": "https://www.onetonline.org/link/localwages/27-1022.00"
+        },
+        {
+          "label": "BLS fashion designers",
+          "href": "https://www.bls.gov/ooh/arts-and-design/fashion-designers.htm"
+        },
+        {
+          "label": "Adobe Generative Recolor",
+          "href": "https://helpx.adobe.com/illustrator/desktop/use-generative-ai/recolor-artwork-with-generative-recolor.html"
+        }
+      ]
+    },
+    {
+      "id": "forms",
+      "title": "Forms and state sources",
+      "links": [
+        {
+          "label": "FAU Costume Log",
+          "href": "https://wise.fau.edu/~shorrock/k/cos-log.pdf"
+        },
+        {
+          "label": "FAU construction checklist",
+          "href": "https://wise.fau.edu/~shorrock/k/cos-csck.pdf"
+        },
+        {
+          "label": "City Tech student project",
+          "href": "https://openlab.citytech.cuny.edu/lwu-eportfolio123/files/2022/05/Product-Development-Project.pdf#page=15"
+        },
+        {
+          "label": "California garment FAQ",
+          "href": "https://www.dir.ca.gov/DLSE/GarmentFAQs/"
+        },
+        {
+          "label": "New York apparel industry",
+          "href": "https://dol.ny.gov/apparel-industry"
+        }
+      ]
+    }
+  ]
+}

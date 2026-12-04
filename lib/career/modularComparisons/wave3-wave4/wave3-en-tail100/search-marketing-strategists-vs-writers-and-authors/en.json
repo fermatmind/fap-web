@@ -1,0 +1,624 @@
+{
+  "hero": {
+    "directAnswer": "A search marketing strategist writes a brief when a tool library’s visitors look for both free loans and a way to return tools after work. A writer turns the facts the library can confirm into an original guide and a claim ledger for the editor. The brief defines which question deserves attention and shows what visitors actually asked. The draft makes a useful promise the evidence can support and leaves fees out until the library verifies them. Choose strategy to determine which reader need a page should serve and how to measure that choice. Choose writing to make clear, accurate material and revise it when facts or editorial priorities change.",
+    "roleA": {
+      "badgeTitle": "Search Marketing Strategist",
+      "riasecLabel": "Holland ECI",
+      "aliases": "SEO Strategist, Search Marketing Analyst",
+      "keywords": "Query sample, audience brief, outcome measure"
+    },
+    "roleB": {
+      "badgeTitle": "Writer or Author",
+      "riasecLabel": "Holland AEC",
+      "aliases": "Content Writer, Copywriter, Author",
+      "keywords": "Original draft, claim ledger, editorial revision"
+    },
+    "interviewBoundaryTitle": "Ask which artifact you would get paid to deliver",
+    "interviewBoundaryQuestions": [
+      "Who owns the brief that decides which reader question comes first?",
+      "Who owns the draft and which editor or client can approve what it says?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests. Work samples reveal whether you prefer interpreting audience evidence or making precise language survive a review."
+  },
+  "topology": {
+    "title": "Reader demand meets editorial evidence",
+    "summary": "A search phrase can reveal a question that deserves an answer. The answer still needs a source the editor can verify.",
+    "ariaLabel": "Audience brief and editorial handoff",
+    "leftZoneTitle": "Strategy decisions",
+    "leftSteps": [
+      {
+        "title": "Classify the question",
+        "detail": "Group the relevant phrases by the decision they express. A price question may be different from an evening-return question even when both lead to the same guide."
+      },
+      {
+        "title": "Specify what should be useful today",
+        "detail": "Identify which user task the available facts support. Record an unmet need separately so the team can research it without making a premature promise."
+      },
+      {
+        "title": "Define the next evidence",
+        "detail": "Use the query window and intended outcome to plan a comparable observation. Decide what evidence, if any, would justify adding or changing a section."
+      }
+    ],
+    "centerZoneTitle": "Shared source boundary",
+    "upperBridge": {
+      "title": "What people ask",
+      "line1": "Use source and counts to prioritize the reader need.",
+      "line2": "Demand alone cannot prove that a service is free."
+    },
+    "lowerBridge": {
+      "title": "What the guide can say",
+      "line1": "Quote or summarize only approved facts at their actual scope.",
+      "line2": "Keep the unanswered question and decision owner in the handoff."
+    },
+    "rightZoneTitle": "Editorial decisions",
+    "rightSteps": [
+      {
+        "title": "Keep a claim ledger",
+        "detail": "List each factual claim and the exact note, date or approved text that supports it. Mark questions the source cannot answer."
+      },
+      {
+        "title": "Write the reader’s next step",
+        "detail": "Draft an original answer in plain language. Be specific about the documented service without assuming conditions that the source leaves open."
+      },
+      {
+        "title": "Request a bounded editorial decision",
+        "detail": "Give the editor the draft, claim ledger and any relevant version history. Note what needs a fact check before stronger wording can be approved."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences from audience research to finished copy",
+    "summary": "The first five focus on deliverables and authority. Expand for feedback timing, assignment scope and training and entry.",
+    "roleAColumn": "Search Marketing Strategist",
+    "roleBColumn": "Writer or Author",
+    "expandButtonLabel": "Show 3 rows: Feedback timing, Assignment scope, Training and entry",
+    "collapseButtonLabel": "Hide 3 rows: Feedback timing, Assignment scope, Training and entry",
+    "rows": [
+      {
+        "id": "core-work-product",
+        "dimension": "Core work product",
+        "roleA": "A search-intent and landing-page brief identifies an audience need, available evidence, a priority and a later measurement.",
+        "roleB": "An original draft, revision note or claim ledger lets an editor trace what can be published and which questions are open.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools-in-a-normal-week",
+        "dimension": "Tools in a normal week",
+        "roleA": "Query and page reports, spreadsheets, issue trackers and an editorial brief. Keep the measure and source window readable together.",
+        "roleB": "A word processor, tracked changes, source files and editorial workflow. Version notes help the right reader distinguish revised facts from stylistic changes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "decision-authority",
+        "dimension": "Decision authority",
+        "roleA": "The strategist can recommend how to serve an audience and track the outcome under employer policy. Subject owners verify specific claims.",
+        "roleB": "The writer turns verified material into a coherent text and can recommend revisions. Editors, clients and fact owners have the review rights assigned by the project.",
+        "defaultVisible": true
+      },
+      {
+        "id": "a-reason-the-work-might-wear-on-you",
+        "dimension": "A reason the work might wear on you",
+        "roleA": "Search interests can shift while a writer or subject owner checks a claim. If a client asks for a broader claim, show what your observation actually supports and record which evidence is still missing.",
+        "roleB": "A polished line may come out because the evidence is thin or the editor changes the focus. Multiple review rounds can compete with the next paid deadline.",
+        "defaultVisible": true
+      },
+      {
+        "id": "what-counts-as-useful-work",
+        "dimension": "What counts as useful work",
+        "roleA": "A brief helps a colleague judge which reader need to address, even when the largest group’s question cannot yet be answered.",
+        "roleB": "The draft makes the verified next action easy to find and can be edited without losing track of why important wording was limited.",
+        "defaultVisible": true
+      },
+      {
+        "id": "feedback-timing",
+        "dimension": "Feedback timing",
+        "roleA": "Sign-off on a brief may be quick. Useful follow-up comparisons can take longer or depend on another team completing the work.",
+        "roleB": "Expect a mix of quiet writing time and rounds of fast editorial response. Ask which notes return together and which can reopen a signed draft.",
+        "defaultVisible": false
+      },
+      {
+        "id": "assignment-scope",
+        "dimension": "Assignment scope",
+        "roleA": "The broader BLS marketing category linked by O*NET lists professional services and finance. For a search role, ask whether the brief serves one organization or several clients and who can follow the decision through to the next review.",
+        "roleB": "BLS reports substantial self-employment in writing and employment in professional services and information. Compare a staff role’s editorial queue and benefits with project fees, revision limits and payment timing when commissioning is the main route.",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "Training and entry",
+        "roleA": "O*NET places search marketing strategists in Job Zone Four, a broad preparation category in which a four-year degree is common. A career changer can bring a search brief with one audience decision and an exact source for the limits of its evidence.",
+        "roleB": "BLS describes a related college degree as a common expectation for salaried writing. For a career change, bring an original article, its source notes and a revision that shows how you handled editorial feedback.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An editor sees the word free in the guide’s draft",
+    "summary": "Readers ask about fees. The library’s only confirmed note concerns evening returns. The team can improve the guide while a price question remains unresolved.",
+    "triggerLabel": "Fee claim without evidence: ",
+    "triggerBody": "A draft implies free borrowing. An approved service note says eligible tools can be returned using an evening return point. The latest fee sheet does not appear in the file.",
+    "triggerCaveat": "This is an original paper example. The query counts show reader questions and support no inference about what the library charges.",
+    "rows": [
+      {
+        "stage": "Record what the audience asked",
+        "roleLabel": "Search Marketing Strategist",
+        "tone": "roleA",
+        "verifiedFacts": "The query note distinguishes fee questions from return-time questions.",
+        "openGaps": "The note does not verify fees, coverage or which service readers eventually used.",
+        "actionAndApproval": "Write down both audience needs and which one existing information can answer."
+      },
+      {
+        "stage": "Test the claim against the source",
+        "roleLabel": "Writer or Author",
+        "tone": "roleB",
+        "verifiedFacts": "The service note confirms the permitted return arrangement for eligible tools.",
+        "openGaps": "A current price schedule or approved fee statement is absent.",
+        "actionAndApproval": "Remove or hold any blanket fee claim and record the source needed before adding it back."
+      },
+      {
+        "stage": "Clarify the page scope",
+        "roleLabel": "Search Marketing Strategist",
+        "tone": "roleA",
+        "verifiedFacts": "A short guide can explain a confirmed after-work action and distinguish the reader’s unanswered issue.",
+        "openGaps": "There is no reliable observation of what would happen after the rewrite.",
+        "actionAndApproval": "Describe the allowed page promise and route the fee question to the library policy owner."
+      },
+      {
+        "stage": "Send an editorial version",
+        "roleLabel": "Writer or Author",
+        "tone": "roleB",
+        "verifiedFacts": "An original draft and its sourced claims can be reviewed with a clear version label.",
+        "openGaps": "The draft has yet to be approved, and fee information remains open.",
+        "actionAndApproval": "Send the editor the exact text, source note and unresolved question. Record any approval when it actually arrives."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the page handoff usable",
+    "recoveryAcceptanceCriteria": [
+      "The reader’s two purposes remain distinguishable in the brief.",
+      "The draft’s factual claim traces back to a specific source and its limits.",
+      "The policy and editorial approvals are separate and visibility of the page remains outside the observed sample."
+    ],
+    "defenseLayerNote": "A search report identifies the questions worth working on. The editorial record shows which answers the service can stand behind."
+  },
+  "payAndCerts": {
+    "title": "Compare employee wages and writing terms separately",
+    "summary": "Use the broader marketing wage category and the published Writers and Authors row. Decide what the actual offer pays for.",
+    "salaryHeading": "May 2025 U.S. national annual wages",
+    "salaryBody": "The $101,950 75th percentile for Writers and Authors is $23,190 above the $78,760 median for the broader Market Research Analysts and Marketing Specialists category. At P10, P25, median, P75 and P90, the broader 13-1161 category that includes Search Marketing Strategists reports $43,390, $58,350, $78,760, $108,310 and $155,480. The published Writers and Authors row, 27-3043, reports $44,310, $58,230, $76,910, $101,950 and $139,870. The group medians differ by $1,850. May 2025 OEWS measures covered wage and salary workers’ gross straight-time wages. It excludes self-employment earnings, overtime premiums, shift differentials and employer benefits.\n\nFocus on the work the employer actually buys. A search strategist may own a program with measurement duties or contribute research within an agency. A staff writer may have research and editing time included in salary. A commissioned writer might be paid per assignment, with time spent pitching or revising between paid work. Compare region, sector, experience and scope, keeping payroll salaries and project fees on their own terms.\n\nPut guaranteed pay and expected cash dates in the same three-month calendar. Record the payment trigger, revision rounds, rush terms, cancellation terms and benefits or expenses. For a search offer, ask what measured performance affects a variable payout and what is guaranteed. For commissioned writing, count paid research and accepted drafts separately from requested items outside the commission. Ask who confirms acceptance and what happens when the schedule or reviewer changes.",
+    "certs": [
+      {
+        "name": "Research and editorial preparation",
+        "officialScope": "O*NET places search marketing strategists in Job Zone Four. BLS describes a related college degree as a common route for salaried writers, and describes writing experience as beneficial. Freelance assignments may ask for samples and may have different selection terms.",
+        "workplaceBoundary": "A search brief can show evidence judgment. An original article with sources and an edited version can show writing and revision. A commissioning or employing organization sets its hiring criteria and designates who can approve facts or publication.",
+        "verificationTips": "For a degree route compare tuition after aid, lost paid hours and expected time to qualify. For a sample-led project route ask which clips qualify, how revisions are billed and when the first paid milestone arrives.",
+        "officialLinks": [
+          {
+            "label": "O*NET Search Marketing Strategists",
+            "href": "https://www.onetonline.org/link/summary/13-1161.01"
+          },
+          {
+            "label": "O*NET Writers and Authors",
+            "href": "https://www.onetonline.org/link/summary/27-3043.00"
+          },
+          {
+            "label": "Google Search Central people-first content guidance",
+            "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+          },
+          {
+            "label": "BLS Writers and Authors education",
+            "href": "https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm#tab-4"
+          }
+        ]
+      },
+      {
+        "name": "Two state examples for contracted freelance work",
+        "officialScope": "California’s Freelance Worker Protection Act, SB 988, covers specified professional services by qualifying independent contractors when a contract or covered same-party amounts in the previous 120 days total at least $250. Covered contracts entered into or renewed beginning January 1, 2025 are subject to written contract requirements. New York General Business Law §§1410 and 1412 require a writing in covered freelance arrangements and use $800 alone or aggregated over the preceding 120 days with the same hiring party.",
+        "workplaceBoundary": "Both laws have definitions and exclusions. Neither rule alone establishes who owns a text, who may approve a public claim or whether a particular worker should be classified as an employee.",
+        "verificationTips": "Ask which law and arrangement apply, who issues the signed scope, how revisions are accepted and which date triggers payment.",
+        "officialLinks": [
+          {
+            "label": "California Senate Judiciary SB 988 legislative summary, page 129",
+            "href": "https://sjud.senate.ca.gov/system/files/2025-01/2023-24-sjud-legislative-summaries-final-pdf.pdf#page=129"
+          },
+          {
+            "label": "California Judicial Council SB 988 enacted summary, pages 28–29",
+            "href": "https://courts.ca.gov/system/files/file/2024_summaryofcourt-relatedlegislation.pdf#page=29"
+          },
+          {
+            "label": "New York Senate General Business Law §1410, definitions",
+            "href": "https://legislation.nysenate.gov/pdf/laws/GBS1410"
+          },
+          {
+            "label": "New York Senate General Business Law §1412, written contracts",
+            "href": "https://legislation.nysenate.gov/pdf/laws/GBS1412"
+          },
+          {
+            "label": "New York Department of Labor Freelance Isn’t Free Act",
+            "href": "https://dol.ny.gov/freelance-isnt-free-act"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for the hiring team",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Brief ownership",
+        "question": "Who regularly writes the audience assumption and asks for evidence when a page’s purpose changes?"
+      },
+      {
+        "label": "Editorial ownership",
+        "question": "Who approves the wording, evidence and revision scope before the piece is used?"
+      },
+      {
+        "label": "Compensation",
+        "question": "Which paid deliverable and review rounds are explicitly in the offer?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Try the brief and the draft under the same deadline",
+    "summary": "Notice whether you want to keep asking who needs the information or whether you want to hone the answer those people can read.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "summarize-the-reader-split",
+        "track": "roleA",
+        "label": "Summarize the reader split",
+        "summary": "Use two query groups to specify a verified task and a separate open research question. Identify the source and sample size.",
+        "interviewQuestions": [
+          "How would the team take a proposed priority into an editorial meeting?"
+        ]
+      },
+      {
+        "id": "define-later-evidence",
+        "track": "roleA",
+        "label": "Define later evidence",
+        "summary": "Describe a measure and a comparable period, with the minimum evidence needed to interpret it.",
+        "interviewQuestions": [
+          "What would the hiring team consider enough evidence to revisit an audience priority?"
+        ]
+      },
+      {
+        "id": "write-a-source-bound-draft",
+        "track": "roleB",
+        "label": "Write a source-bound draft",
+        "summary": "Use an original paragraph that states the confirmed answer and omits any unsupported assertion.",
+        "interviewQuestions": [
+          "Which paid assignments require original research or interviews before writing?"
+        ]
+      },
+      {
+        "id": "give-an-editor-a-claim-ledger",
+        "track": "roleB",
+        "label": "Give an editor a claim ledger",
+        "summary": "Pair each important sentence with its source or mark it as unconfirmed. Include one question for the person who owns the policy.",
+        "interviewQuestions": [
+          "Which unsupported claims are typically caught at draft review?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "check-priority-and-review-ownership",
+        "track": "roleA",
+        "label": "Check priority and review ownership",
+        "summary": "Ask what happens when a search finding points to an important question without a verified answer.",
+        "interviewQuestions": [
+          "Who actually determines which work enters the editorial calendar?"
+        ]
+      },
+      {
+        "id": "check-included-review-cycles",
+        "track": "roleB",
+        "label": "Check included review cycles",
+        "summary": "Learn whether you would meet sources and write your own drafts or mainly revise copy from a central team.",
+        "interviewQuestions": [
+          "How are writer time and payment handled when an extra fact check changes the schedule?"
+        ]
+      },
+      {
+        "id": "check-publication-scope",
+        "track": "roleB",
+        "label": "Check publication scope",
+        "summary": "Ask who clears editorial interpretation and which clients or product teams supply facts.",
+        "interviewQuestions": [
+          "May a writer speak directly to the policy owner for this type of guide?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      {
+        "label": "Ask to see a work product",
+        "question": "Could we read a redacted brief or revision note from a typical week?"
+      },
+      {
+        "label": "Find the hidden deadline",
+        "question": "What usually has to arrive before your work can be accepted?"
+      }
+    ],
+    "crossTrackNote": "Compare how you handle a popular question without verified information. In strategy, it becomes a bounded research item. In writing, it becomes a careful draft decision with a fact owner.",
+    "offlinePrintHint": "Add the date, fact owner and paid assignment scope to your interview notes."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with an unverified fee claim",
+    "summary": "Choose one track. Spend one minute reading, three writing and one checking. Google’s people-first guidance and the O*NET writing profile give context. Work entirely from the printed records.",
+    "publicLinks": [
+      {
+        "label": "Google Search Central people-first content guidance",
+        "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      },
+      {
+        "label": "O*NET Writers and Authors",
+        "href": "https://www.onetonline.org/link/summary/27-3043.00"
+      }
+    ],
+    "factSummary": "Packet G80 is due 15:40. Synthetic Q3 contains 18 fee questions and 12 evening-return questions about a tool library. Service note S5 confirms that marked eligible tools can be returned until 8 p.m. at the east desk. It gives no price. Draft V1 says all loans are free. No current fee sheet or editorial approval is on record. Noor owns the audience brief. Isla owns the draft and claim ledger. Fen confirms the fee policy. Ren decides editorial approval. No post-change search or reader outcome is available.",
+    "taskA": {
+      "title": "Write a reader-priority brief",
+      "instruction": "Use both counts and the total. Tell the team what it can answer now and what evidence it needs before addressing fees. Record all owners, the cutoff, and what remains unknown."
+    },
+    "taskB": {
+      "title": "Write two original guide sentences and a claim note",
+      "instruction": "Use only S5 for the service statement. Document the Q3 counts, why V1’s fee claim remains open, the deadline and ownership of the draft, policy, brief and approval."
+    },
+    "rubricTitle": "Score one complete paper handoff",
+    "rubricPassRule": "Use the four Common items and the relevant single track item, five total. Require all five for a usable draft.",
+    "rubricItems": [
+      "Common: Include G80, 15:40, Q3 and both counts out of 30.",
+      "Common: Cite S5 and its eligible-tools, 8 p.m. and east-desk limits.",
+      "Common: Keep fee claims, editorial approval and later outcomes open.",
+      "Common: Name Noor, Isla, Fen and Ren with the documented responsibilities.",
+      "Track A: Prioritize a useful reader task and request fee evidence.",
+      "Track B: Give two original guide sentences and a traceable claim note."
+    ],
+    "sampleAnswerA": "G80 brief due 15:40. Q3 shows 18 fee and 12 evening-return questions out of 30. Prioritize the after-work return task now. S5 confirms marked eligible tools until 8 p.m. at the east desk. V1’s free-loan statement lacks a fee sheet. Noor owns the brief and Isla the draft and claim ledger. Ask Fen for the fee policy. Ren decides editorial approval. Fees, approval and later reader or search outcomes remain open.",
+    "sampleAnswerB": "G80 draft for Ren by 15:40. “Look for the eligibility mark on the tool before choosing an evening return. Bring marked eligible tools to the east desk by 8 p.m.” Claim note cites S5. Q3 has 18 fee and 12 return questions out of 30. V1’s free-loan claim awaits a fee sheet from Fen. Isla owns draft and ledger, Noor owns the brief, and Ren decides editorial approval. Fee, approval and later outcomes are open.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day paper portfolio",
+    "title": "Build a portfolio for a brief or editorial role",
+    "summary": "Use the named source section or the supplied paper facts. Keep each output and its acceptance requirement.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Search research portfolio",
+        "badge": "Track A",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read Google’s helpful content guidance, Focus on people-first content. Draft a one-page audience definition for evening visitors deciding between walk-in and booked sessions. Accept if the definition names two distinct tasks and the exact source section."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a category table from note A3: 12 pickup questions, 8 cost questions and 5 route questions. Accept if all 25 observations are assigned and the proportions add to 100%."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Prepare a measurement card for Q2: 40 synthetic readers see a class list and 16 mark a suitable class. No registrations are recorded. Accept when the numerator, denominator and unseen outcome are stated clearly."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write an editorial request for sample P6: two neighborhood centers have posted weekday hours, only one has confirmed weekend hours and there is no holiday record. Accept if the page priority uses confirmed facts and the two open coverage questions are visible."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Writing portfolio",
+        "badge": "Track B",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read Google helpful content, Content and quality questions. Write one original paragraph about a library reservation after reading R4: reservations last two days and pickup is at the north counter. Accept if both details are accurate and no fee or extension promise appears."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a claim ledger for two draft claims. Source P8 confirms the language class starts Wednesday. The draft also says workbooks are included. No workbook note exists. Accept if the claims receive different evidence statuses."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Prepare a tracked-change summary from editor Avery’s note M1: keep the last bus time at 6:10, replace the generic stop reference with Maple Square and remove the weekday fare claim because the record has no fare. Accept if all three dispositions appear in a traceable revision note."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read New York General Business Law §1412, written contracts. Draft questions for a commissioned article with a $900 fee and two revisions. The draft agreement names no payment date or deliverable acceptance. Accept if the checklist identifies the missing terms and avoids an eligibility conclusion."
+          }
+        ]
+      }
+    ]
+  },
+  "pairId": "search-marketing-strategists-vs-writers-and-authors",
+  "locale": "en",
+  "title": "Search Marketing Strategist vs. Writer or Author: What Can the Borrowing Guide Promise?",
+  "description": "Compare an audience decision brief and a fact-checked guide, including pay, review responsibilities and a five-minute desk exercise.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the question you most want to resolve about the job.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore whether you want to set audience priorities or develop the writing that serves them.",
+        "purposeHint": "Choose the sample you would like to refine."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Check how deadlines, evidence gaps and revisions fit your working conditions.",
+        "purposeHint": "Ask one question about an ordinary review."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Compare related content, search and editing roles.",
+        "purposeHint": "Keep the audience and approval scope fixed."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Record the paid work, claim source and approval owner.",
+        "purposeHint": "Use your questions in a practical interview."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Search Marketing Strategist",
+        "href": "/en/career/jobs/search-marketing-strategists"
+      },
+      {
+        "label": "Writer or Author",
+        "href": "/en/career/jobs/writers-and-authors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "how-should-i-compare-marketer-and-writer-compensation",
+      "question": "How should I compare marketer and writer compensation?",
+      "answer": "Compare guaranteed pay and paid hours first, then separate incentive timing, milestones, extra revisions and expenses. Ask who writes the search decision brief and who owns the fact ledger and draft in an ordinary week. Verify which responsibilities affect the offered grade or fee. If the role mostly transfers query lists or polishes copy, ask for a redacted brief or revision handoff. Use matching geography, employer type and level, and compare payroll and freelance cash on their own terms."
+    },
+    {
+      "id": "can-a-search-brief-say-a-service-is-free",
+      "question": "Can a search brief say a service is free?",
+      "answer": "It can register that people ask about fees. A verified answer needs the current fee policy and the right reviewer. Give the editor the evidence status before requesting headline or body wording."
+    },
+    {
+      "id": "how-much-writing-does-a-search-strategist-do",
+      "question": "How much writing does a search strategist do?",
+      "answer": "The strategist may write reports, recommendations and briefs. Website or editorial staff may own publishable prose. Ask which samples reflect the actual role and how much paid time is reserved for original writing."
+    },
+    {
+      "id": "can-a-writer-influence-how-a-guide-handles-search-intent",
+      "question": "Can a writer influence how a guide handles search intent?",
+      "answer": "Yes, by asking what readers need and making the verified answer easy to find. The query group helps set a priority, while the writer and editor still manage what the publication can support."
+    },
+    {
+      "id": "what-can-ai-help-with-in-2026",
+      "question": "What can AI help with in 2026?",
+      "answer": "A tool can group questions, suggest an outline or flag claims without a source attached. A person verifies the source and scope, writes or edits the final text, and decides what gets approved. Google’s people-first and AI search guidance discusses eligibility and quality without promising placement."
+    },
+    {
+      "id": "what-should-a-first-portfolio-sample-include",
+      "question": "What should a first portfolio sample include?",
+      "answer": "Show the source and audience priority in a brief, or original copy and the claim ledger in a writing sample. Include a question the evidence leaves open and the reviewer who could resolve it."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "united-states-wage-and-occupation-sources",
+      "title": "United States wage and occupation sources",
+      "links": [
+        {
+          "label": "O*NET Search Marketing Strategists",
+          "href": "https://www.onetonline.org/link/summary/13-1161.01"
+        },
+        {
+          "label": "O*NET Writers and Authors",
+          "href": "https://www.onetonline.org/link/summary/27-3043.00"
+        },
+        {
+          "label": "O*NET wage crosswalk for Search Marketing Strategists",
+          "href": "https://www.onetonline.org/link/localwages/13-1161.01"
+        },
+        {
+          "label": "May 2025 OEWS Market Research Analysts and Marketing Specialists",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=130000&measure=01&occupation=131161&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Writers and Authors",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=270000&measure=01&occupation=273043&year=2025"
+        },
+        {
+          "label": "BLS OEWS wage and employee definitions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        },
+        {
+          "label": "BLS Writers and Authors education",
+          "href": "https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm#tab-4"
+        }
+      ]
+    },
+    {
+      "id": "search-and-editorial-guidance",
+      "title": "Search and editorial guidance",
+      "links": [
+        {
+          "label": "Google Search Essentials",
+          "href": "https://developers.google.com/search/docs/essentials"
+        },
+        {
+          "label": "Google Search Central people-first content guidance",
+          "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+        },
+        {
+          "label": "Google Search Central generative AI features guide",
+          "href": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+        }
+      ]
+    },
+    {
+      "id": "state-freelance-authority",
+      "title": "State freelance authority",
+      "links": [
+        {
+          "label": "California Senate Judiciary SB 988 legislative summary, page 129",
+          "href": "https://sjud.senate.ca.gov/system/files/2025-01/2023-24-sjud-legislative-summaries-final-pdf.pdf#page=129"
+        },
+        {
+          "label": "California Judicial Council SB 988 enacted summary, pages 28–29",
+          "href": "https://courts.ca.gov/system/files/file/2024_summaryofcourt-relatedlegislation.pdf#page=29"
+        },
+        {
+          "label": "New York Senate General Business Law §1410, definitions",
+          "href": "https://legislation.nysenate.gov/pdf/laws/GBS1410"
+        },
+        {
+          "label": "New York Senate General Business Law §1412, written contracts",
+          "href": "https://legislation.nysenate.gov/pdf/laws/GBS1412"
+        },
+        {
+          "label": "New York Department of Labor Freelance Isn’t Free Act",
+          "href": "https://dol.ny.gov/freelance-isnt-free-act"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,593 @@
+{
+  "pairId": "postmasters-and-mail-superintendents-vs-transportation-storage-and-distribution-managers",
+  "locale": "en",
+  "title": "Postmaster vs. Distribution Manager: Postal Service or Network Flow?",
+  "description": "Compare postal leadership and transportation or distribution management by work, pay, experience, schedules and regulatory scope.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A postal supervisor starts a busy morning with a staffing gap and customers waiting at the counter. A distribution manager elsewhere is tracking delayed arrivals, dock appointments and the next receiving window. A postmaster or mail superintendent leads a postal operation: people, service and mail processing share the same day. A transportation, storage and distribution manager coordinates the movement or storage of goods, often across facilities, carriers and customers.\n\nBoth roles need decisions under pressure, but the constraints differ. Postal leadership combines public service and an employer-defined postal structure; a logistics position may focus on a warehouse, transportation network or distribution operation with different commercial goals. Compare the size of the team, staffing authority, hours and performance measures for the actual position. Previous experience often matters: a managerial title is not an automatic first job. The examples below use simulated records and public sources. They do not access real mail, customer addresses, employee records, carrier systems or a permit application.",
+    "roleA": {
+      "badgeTitle": "Postmasters and Mail Superintendents",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Postmaster, mail superintendent",
+      "keywords": "Postal service, staffing, processing, customer service"
+    },
+    "roleB": {
+      "badgeTitle": "Transportation, Storage and Distribution Managers",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Distribution manager, transportation manager, warehouse manager",
+      "keywords": "Freight, inventory, dispatch, warehouse operations"
+    },
+    "interviewBoundaryTitle": "Identify the management scope",
+    "interviewBoundaryQuestions": [
+      "Which postal site, employees and service targets would this role supervise, and who sets staffing authority?",
+      "Does this job manage a warehouse, transport providers or multiple sites, and which decisions belong to the manager?"
+    ],
+    "riasecBoundaryNote": "Holland labels are the three highest FermatMind interest-vector dimensions. The source short code for transportation managers is EC; ECR is a separate three-dimension ranking. Neither label proves leadership competence."
+  },
+  "topology": {
+    "title": "Two operations, different management decisions",
+    "summary": "A public postal site and a commercial logistics network can share handoffs without sharing the same authority.",
+    "ariaLabel": "Three postal leadership responsibilities and three distribution responsibilities connect through information exchange.",
+    "leftZoneTitle": "Postal leader",
+    "leftSteps": [
+      {
+        "title": "Staff the site",
+        "detail": "A postal leader organizes assigned staff and service coverage under the employer’s rules."
+      },
+      {
+        "title": "Monitor service",
+        "detail": "The operation handles mail processing, customer questions and a handoff to the next part of the network."
+      },
+      {
+        "title": "Communicate",
+        "detail": "Unresolved service or processing issues move to the responsible postal team; an unsigned note is not an official receipt."
+      }
+    ],
+    "centerZoneTitle": "Shared handoff",
+    "upperBridge": {
+      "title": "Operational flow",
+      "line1": "Postal site status",
+      "line2": "Transport or storage capacity"
+    },
+    "lowerBridge": {
+      "title": "Different authority",
+      "line1": "Postal service process",
+      "line2": "Carrier and employer requirements"
+    },
+    "rightZoneTitle": "Distribution manager",
+    "rightSteps": [
+      {
+        "title": "Plan capacity",
+        "detail": "A manager considers staffing, warehouse space, carrier commitments and scheduled deliveries within the job’s scope."
+      },
+      {
+        "title": "Coordinate movement",
+        "detail": "The team tracks shipments and exceptions using records such as inventory reports and transport schedules."
+      },
+      {
+        "title": "Escalate",
+        "detail": "A missing carrier record goes to the designated compliance owner; an identifier alone is not proof of operating authority."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind each title",
+    "summary": "The site, people and authority in the offer matter more than the job title alone.",
+    "roleAColumn": "Postmaster or mail superintendent",
+    "roleBColumn": "Distribution manager",
+    "expandButtonLabel": "Show 3 more rows: entry, authority and transition",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "What the role delivers",
+        "roleA": "A postmaster or mail superintendent directs an office or postal operation. Staffing, processing, customer service and reports can all be part of the job. The specific site and service obligations matter: a small office and a larger processing operation need not have identical staffing or authority.",
+        "roleB": "A transportation, storage and distribution manager plans or directs transportation and storage activities according to the employer’s policies and applicable requirements. One job may manage a single warehouse while another coordinates carriers and multiple locations. Ask which part of the network and budget is actually assigned.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Information on the desk",
+        "roleA": "Staff schedules, service reports, mail-processing information and customer inquiries help a postal leader see where a day is off plan. O*NET also identifies personnel and training responsibilities. The manager may have access to approved postal systems, but this exercise uses no real employee or customer information.",
+        "roleB": "A logistics manager may work with inventory records, carrier schedules, warehouse information systems and spreadsheet reports. Arrival windows, storage space and staff availability can interact: a vehicle arriving on time is not useful if the receiving team cannot handle it. Use only invented numbers when practicing.",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "Who needs an update",
+        "roleA": "Postal work may require coordination with counter employees, processing staff, customers and other postal facilities. A supervisor’s authority to change staffing or respond to an exception depends on the organization and position. Ask how a site escalates a service concern and who owns the customer response.",
+        "roleB": "A distribution manager may coordinate dispatchers, warehouse staff, carriers, suppliers and receiving customers. A missed appointment can affect more than one location. Ask whether the role can renegotiate capacity, approve expenditure or only recommend a change, and how the next shift receives an unresolved item.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Pressure and schedules",
+        "roleA": "Service peaks, employee absences, public-facing questions and processing deadlines can occur together. Early or late coverage varies by facility, and a role may involve weekends or responsibility beyond the public counter hours. Ask about staffing relief, paid hours and the escalation contact when a site is short-handed.",
+        "roleB": "Transport and warehousing can operate around early arrivals, late departures and changing demand. Some roles cover more than one shift or require travel between locations. A salary alone does not reveal how often a manager is contacted after hours, whether there is backup or how performance targets are set.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Path into management",
+        "roleA": "A postmaster role is a management position in the postal organization, not simply an entry-level mail-processing job with a different title. Relevant service and supervisory experience may help. Review the actual postal vacancy, selection requirements and internal opportunities; a source job zone is not a hiring guarantee.",
+        "roleB": "BLS describes a high school diploma or equivalent and related experience as typical entry-level preparation for transportation, storage and distribution managers. Employers may prefer additional education or specific industry experience. Ask which operations, team size and management responsibilities count toward the posted role.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Carrier and operating rules",
+        "roleA": "Postal work is governed by the postal employer’s procedures and the relevant federal framework. A customer’s request for a certificate is not the same as a completed, postmarked receipt or proof of delivery. An employee’s title does not authorize an outsider to create a record or make decisions for the office.",
+        "roleB": "California and Texas have carrier requirements that depend on operation, vehicle and jurisdiction. The California DMV identifies an exception for a carrier under USPS contract transporting only U.S. mail; other federal or state rules may still matter. These are examples of carrier obligations, not a blanket personal manager license.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Changing direction",
+        "roleA": "Experience coordinating teams, daily volume and public service may transfer to a logistics role. To bridge the difference, ask for supervised exposure to inventory measures, carrier relationships and cross-site planning. A postal title does not automatically establish experience with every private warehouse or transportation system.",
+        "roleB": "Distribution experience can bring useful scheduling and exception-management skills to postal leadership. A candidate still needs to meet the postal employer’s selection and site-specific requirements and learn its service and personnel processes. Compare the actual role and pay grade rather than assuming a lateral title has equivalent authority.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two questions arrive at a handoff",
+    "summary": "The following postal request and carrier card are simulated training materials.",
+    "triggerLabel": "Office packet: ",
+    "triggerBody": "A customer-service note records a request for a mailing certificate, but there is no postmarked receipt in the packet. A separate carrier card has an invented California identification number and mentions a renewal request, but it does not establish the carrier’s permit status.",
+    "triggerCaveat": "This exercise does not issue a postal receipt or determine operating authority.",
+    "rows": [
+      {
+        "stage": "Postal service",
+        "roleLabel": "Postmaster pathway",
+        "tone": "roleA",
+        "verifiedFacts": "The mock note records that a mailer requested a certificate for one item.",
+        "openGaps": "No postmarked receipt, date of presentation or delivery evidence is supplied. A request alone does not prove that the postal service accepted an item.",
+        "actionAndApproval": "A simulated coordinator refers the records question to the designated postal supervisor. The responsible postal employee determines the next administrative step; the reader creates no receipt."
+      },
+      {
+        "stage": "Carrier record",
+        "roleLabel": "Distribution manager pathway",
+        "tone": "roleB",
+        "verifiedFacts": "The mock carrier card shows an invented CA number and mentions a renewal packet request.",
+        "openGaps": "The card contains no evidence that a permit is current or what transportation activity the carrier actually conducts.",
+        "actionAndApproval": "The coordinator routes the unknown status to the company compliance representative. That person checks current sources and requirements; the reader does not approve or dispatch a vehicle."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A clear administrative handoff",
+    "recoveryAcceptanceCriteria": "An acceptable simulated note separates the request from any actual receipt, the carrier identifier from permit status, and names the two recipients. It does not contain personal information, certify mailing, declare a permit valid or release a vehicle.",
+    "defenseLayerNote": "A request, an identifier and a completed decision are different records."
+  },
+  "payAndCerts": {
+    "title": "Read the distribution and the pay structure",
+    "summary": "National employee estimates are a starting point; compare employer, level and working hours next.",
+    "salaryHeading": "Where the wage bands overlap",
+    "salaryBody": "The postal 25th percentile exceeds the distribution-manager 25th percentile, while the manager median and upper end are higher. May 2025 national OEWS annual estimates for postmasters and mail superintendents at the 10th, 25th, median, 75th and 90th percentiles were $85,090, $90,650, $96,660, $102,960 and $111,740. The corresponding figures for transportation, storage and distribution managers were $65,120, $82,440, $107,230, $146,770 and $194,900. The median gap is $10,570. These are cross-sectional estimates for covered wage and salary employees, not a path through pay grades or a guaranteed offer. OEWS excludes self-employed workers, overtime premiums and employer benefit costs from the wage measure.\n\nUSPS describes salary administration for nonbargaining employees in its Executive and Administrative Schedule and Pay Band framework, subject to stated exclusions. That framework should not be assumed for every postal worker or every vacancy. For the logistics occupation, BLS reported a 2025 median of $156,720 in management of companies and enterprises, compared with the national occupation median of $107,230 across industries; the industry estimate does not predict an individual role. Ask both employers about guaranteed base, schedule, team size, location, call coverage and benefits. Separate a conditional bonus or shift payment from the guaranteed amount, and find out whether training time and travel are paid.\n\nFor offers in the same labor market and at similar responsibility, divide guaranteed annual base by guaranteed paid hours, or multiply an hourly base by paid weekly hours and weeks. List variable incentives, overtime, employer benefits and unpaid gaps separately. Ask how postal site size, employee supervision and service accountability enter the grade and review, and how a distribution role’s budget, warehouse scope and network responsibilities affect its grade or incentive criteria. Avoid a role that promises management experience but offers only repetitive reporting without supervised access to core decisions. For a five-year comparison beginning on the same date, add earnings and loan proceeds, subtract education costs net of grants, living expenses and actual loan payments, and show remaining debt separately. State paid-training dates, work weeks, taxes and interest assumptions; borrowing is not earnings.",
+    "certs": [
+      {
+        "name": "Federal and employer context",
+        "officialScope": "USPS publishes personnel and salary policies for defined employee groups; carrier operations can also involve federal transportation regulation depending on their activity.",
+        "workplaceBoundary": "An occupational title or a training certificate does not establish hiring, management authority or a carrier’s operating status. USPS employee rules and external carrier rules address different subjects.",
+        "verificationTips": "Read the vacancy and ask the employer which selection, training and operating requirements apply to the specific position.",
+        "officialLinks": [
+          {
+            "label": "USPS pay administration",
+            "href": "https://about.usps.com/manuals/elm/html/elmc4_001.htm",
+            "note": "Nonbargaining EAS and Pay Band scope."
+          },
+          {
+            "label": "FMCSA registration",
+            "href": "https://www.fmcsa.dot.gov/registration",
+            "note": "Federal carrier registration context."
+          }
+        ]
+      },
+      {
+        "name": "California carrier example",
+        "officialScope": "California DMV describes motor carrier permit requirements for certain carriers and vehicle operations. Its FAQ identifies an exception for a carrier under USPS contract transporting only U.S. mail.",
+        "workplaceBoundary": "The requirement and exception depend on the actual operator and activity; a CA number is an identifier, not by itself proof that a permit is current. This is not a personal license for every manager or postmaster.",
+        "verificationTips": "Check the current DMV and federal requirements for the carrier and actual operation.",
+        "officialLinks": [
+          {
+            "label": "California motor carrier permits",
+            "href": "https://www.dmv.ca.gov/portal/vehicle-industry-services/motor-carrier-services-mcs/motor-carrier-permits/",
+            "note": "Carrier and operation scope."
+          },
+          {
+            "label": "California motor carrier FAQ",
+            "href": "https://www.dmv.ca.gov/portal/vehicle-industry-services/motor-carrier-services-mcs/motor-carrier-permits/motor-carrier-permits-mcp-faqs/",
+            "note": "USPS-only contract exception."
+          }
+        ]
+      },
+      {
+        "name": "Texas carrier example",
+        "officialScope": "Texas DMV describes registration for covered intrastate commercial motor carriers and lists vehicle, load and activity criteria.",
+        "workplaceBoundary": "An employer may have carrier obligations without every office manager needing a personal carrier registration. Interstate operations and other work can have different rules.",
+        "verificationTips": "Identify the carrier, route, vehicle and cargo; ask TxDMV or the employer’s compliance team about current obligations.",
+        "officialLinks": [
+          {
+            "label": "Texas motor carrier number",
+            "href": "https://www.txdmv.gov/motor-carriers/txdmv-number",
+            "note": "Intrastate registration criteria."
+          },
+          {
+            "label": "Texas carrier guidance",
+            "href": "https://www.txdmv.gov/motor-carriers/how-to-be-a-motor-carrier",
+            "note": "Identifier and operating authority distinction."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions to ask a hiring manager",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "How many people, facilities and decisions does this role actually manage?"
+      },
+      {
+        "label": "Pay",
+        "question": "How are starting grade, guaranteed pay, bonus and coverage hours determined?"
+      },
+      {
+        "label": "Support",
+        "question": "Who provides backup and receives an unresolved service, safety or carrier-compliance issue?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Choose the responsibilities, not just the label",
+    "summary": "A useful comparison includes the people, decisions, schedule and development path in an actual job.",
+    "skillsHeading": "Interests to investigate",
+    "skillsOptions": [
+      {
+        "id": "service",
+        "label": "Public service and a local team",
+        "summary": "Postal supervision can appeal to someone who likes supporting a local service and organizing a team around predictable and unpredictable demand. The work also includes staffing, customer issues and administrative responsibilities. Ask a postal employer how much authority the site leader actually has.",
+        "interviewQuestions": [
+          "What decisions can this site leader make without another approval?"
+        ]
+      },
+      {
+        "id": "flow",
+        "label": "Coordinating goods and capacity",
+        "summary": "Distribution management can appeal to someone who likes connecting inventory, space, carrier appointments and customer commitments. An attractive dashboard is only useful if its numbers are current and the team can act on them. Ask how exceptions are handled and who owns the next decision.",
+        "interviewQuestions": [
+          "Which measures are trusted and who can change a delivery plan?"
+        ]
+      },
+      {
+        "id": "people",
+        "label": "Coaching and difficult conversations",
+        "summary": "Both roles involve people as well as volume. Consider whether you want to train staff, address performance issues and communicate changing priorities. Ask about training for new managers and whether another supervisor is available when a shift faces conflicting demands.",
+        "interviewQuestions": [
+          "How are new managers coached and supported when staffing falls short?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "hours",
+        "label": "Hours and interruptions",
+        "summary": "An offer may involve a scheduled shift plus responsibility for an earlier or later operation. Ask how often late calls, weekends and emergency coverage occur, whether backup is available and which additional hours are paid. Do not compare annual salaries without understanding the time expected.",
+        "interviewQuestions": [
+          "What are the expected weekly hours and after-hours contacts?"
+        ]
+      },
+      {
+        "id": "scope",
+        "label": "Actual decision rights",
+        "summary": "A site leader might be measured on staffing or service outcomes without being able to change a budget. A distribution manager may coordinate a carrier but not control its availability. Ask for an example of an escalation and the point at which the role can approve a change.",
+        "interviewQuestions": [
+          "Which service, staffing or carrier decisions can I approve?"
+        ]
+      },
+      {
+        "id": "development",
+        "label": "Paid route to a larger role",
+        "summary": "Supervisory experience can be built inside a postal organization, warehouse or transportation operation. A degree may help with some opportunities, but a specific employer sets its own criteria. Ask about paid development, recognized experience, tuition costs and a realistic timeline for the next grade.",
+        "interviewQuestions": [
+          "What experience and paid training are considered for the next management level?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What people, budget and service measures are within the position’s authority?"
+    ],
+    "crossTrackNote": "Scheduling and clear handoffs can transfer, but postal appointment, carrier compliance and employer-specific decision rights remain separate.",
+    "offlinePrintHint": "Write one question about after-hours coverage and one about who can approve a staffing or capacity change."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Sort a service request from carrier status",
+    "summary": "Choose one track and read the public sources. The notes and organizations are simulated; do not use real mail, addresses, employee records, a carrier system or government forms.",
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "USPS Certificate of Mailing",
+        "href": "https://postalpro.usps.com/com",
+        "note": "PostalPro describes postmarked receipts for individual or firm mailings."
+      },
+      {
+        "label": "California MC 706 M reference",
+        "href": "https://www.dmv.ca.gov/portal/uploads/2020/05/mcp706app.pdf",
+        "note": "2016 document, PDF page 1: CA number and application categories; page 6: transportation activities."
+      }
+    ],
+    "factSummaryHeading": "Simulated office packet: ",
+    "factSummary": "Card A: A note says one mailer requested a certificate for one item. An unsigned note says “receipt requested,” but the packet contains no postmarked receipt, date of presentation or evidence of delivery. Card B: A mock carrier card shows an invented California identification number, CA# 100200, and says “renewal packet requested”; it contains no evidence of a current permit or of the carrier’s actual transportation activity. The coordinator sends postal questions to the designated postal supervisor and carrier-status questions to the designated company compliance representative. These names, numbers and records are invented.",
+    "taskA": {
+      "title": "Track A: Postal request",
+      "instruction": "Use the PostalPro description to distinguish a request from a postmarked receipt. State the missing information and draft a short note via the coordinator to the postal supervisor. Do not claim mailing or delivery or create a certificate."
+    },
+    "taskB": {
+      "title": "Track B: Carrier identifier",
+      "instruction": "Use page 1 of the California reference to identify the CA number and renewal category. State what the card does not establish and route the status question via the coordinator to the compliance representative. Do not determine legal applicability or dispatch a vehicle."
+    },
+    "rubricTitle": "Check the shared and selected-track items",
+    "rubricPassRule": "Choose one track and meet both shared checks and both checks for that track.",
+    "rubricItems": [
+      "Common: Separate the public source from the simulated packet and make no official certification or operating decision.",
+      "Common: Route the missing information through the coordinator to the named recipient, without adding unsupported facts.",
+      "Track A: Identify the one-item request and the absent postmarked receipt.",
+      "Track A: Explain that the request alone does not prove presentation or delivery.",
+      "Track B: Identify the invented CA# 100200 and renewal packet request.",
+      "Track B: Explain that neither establishes current permit status or the exact carrier activity."
+    ],
+    "sampleAnswerALabel": "Postal handoff: ",
+    "sampleAnswerA": "PostalPro describes a postmarked certificate returned to the mailer as a receipt. The simulated packet records a request concerning one item but includes no postmarked receipt or date of presentation. An unsigned request does not establish that USPS accepted the item, and the packet does not establish delivery. Please route the records question through the coordinator to the designated postal supervisor. I have not created a certificate, checked a real mailing or represented the request as an official postal record.",
+    "sampleAnswerBLabel": "Carrier handoff: ",
+    "sampleAnswerB": "The older California reference identifies a CA number and includes renewal as an application category. The simulated card lists CA# 100200 and says a renewal packet was requested, but it gives no evidence of a current permit or the actual activity. I cannot decide whether a particular exception applies or treat the identifier as proof of operating authority. Please route the status question through the coordinator to the company compliance representative. This note neither files an application nor authorizes a vehicle."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use these resources to compare preferences and prepare source-based questions.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Postmasters and Mail Superintendents",
+        "href": "/en/career/jobs/postmasters-and-mail-superintendents"
+      },
+      {
+        "label": "Transportation, Storage and Distribution Managers",
+        "href": "/en/career/jobs/transportation-storage-and-distribution-managers"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work conditions and preferences.",
+        "purposeHint": "Use when schedule and work structure matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore a different career comparison.",
+        "purposeHint": "Use when another occupation interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Save questions for an employer.",
+        "purposeHint": "Use before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the difference between a postmaster and a distribution manager?",
+      "answer": "A postmaster or mail superintendent leads a postal office or operation, including staffing and service. A transportation, storage and distribution manager directs activities such as warehousing, transportation and coordination with carriers. Scope, employer and authority vary by position."
+    },
+    {
+      "id": "median",
+      "question": "Which job has the higher national median pay?",
+      "answer": "May 2025 OEWS national employee medians were $96,660 for postmasters and mail superintendents and $107,230 for transportation, storage and distribution managers, a $10,570 difference. They combine locations and experience levels and do not predict an individual offer."
+    },
+    {
+      "id": "overlap",
+      "question": "Can a postmaster earn more than a distribution manager?",
+      "answer": "The national distributions overlap. The 2025 postmaster 75th percentile was $102,960, above the distribution-manager 25th percentile of $82,440. This compares groups at one point in time; it is not a career progression or a guarantee for either individual."
+    },
+    {
+      "id": "offer",
+      "question": "How should I compare two management offers?",
+      "answer": "Divide guaranteed annual base by guaranteed paid hours, or multiply hourly base by guaranteed hours and paid weeks. Compare similar locations and responsibility levels; list conditional bonus, overtime and benefits separately. Ask how postal site size and supervision or distribution budget, warehouse and network scope enter the employer’s grade, raise and incentive review. Check whether the role includes actual staff or operational decisions rather than only repetitive reporting without a path to core management work."
+    },
+    {
+      "id": "cost",
+      "question": "How can I compare the cost of preparation?",
+      "answer": "Use a common five-year start date. Add paid earnings and loan proceeds; subtract education costs net of grants, living costs and actual loan payments, then show remaining debt separately. Compare any degree or certificate with a paid internal development route using actual fees, paid start dates and work weeks. Borrowing is not earnings."
+    },
+    {
+      "id": "license",
+      "question": "Does every distribution manager need a carrier permit?",
+      "answer": "No universal personal permit follows from that title. California and Texas describe requirements for covered carrier operations, and rules depend on the carrier, route, vehicle and activity. Verify the actual employer’s obligations with the responsible authority; a carrier number alone does not prove current authority."
+    },
+    {
+      "id": "postal",
+      "question": "Does a request for a mailing certificate prove delivery?",
+      "answer": "A request is not itself a postmarked receipt or proof of delivery. USPS PostalPro describes a certificate of mailing as evidence associated with mailing, with the postmarked form returned to the mailer. For an actual service, consult USPS and the specific record."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI assist with in 2026?",
+      "answer": "An approved tool may summarize synthetic volume data or suggest questions about a simulated schedule. A manager must verify the data and retain responsibility for staffing, customer communication and carrier compliance. Do not enter private mail, customer, personnel or shipment records into an unapproved tool, and do not let a generated answer authorize an operation."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupation and wage evidence",
+      "links": [
+        {
+          "label": "O*NET postal management",
+          "href": "https://www.onetonline.org/link/summary/11-9131.00",
+          "note": "Tasks and work context."
+        },
+        {
+          "label": "O*NET distribution management",
+          "href": "https://www.onetonline.org/link/summary/11-3071.00",
+          "note": "Tasks and work context."
+        },
+        {
+          "label": "Postal national wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9131.00?st=DE",
+          "note": "2025 US percentiles."
+        },
+        {
+          "label": "Distribution manager wages",
+          "href": "https://www.onetonline.org/link/localwages/11-3071.00?st=TX",
+          "note": "2025 US percentiles."
+        },
+        {
+          "label": "BLS distribution manager outlook",
+          "href": "https://www.bls.gov/ooh/management/transportation-storage-and-distribution-managers.htm",
+          "note": "Entry, wages and industries."
+        },
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Employee wage definitions."
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Employer and carrier boundaries",
+      "links": [
+        {
+          "label": "USPS salary policy",
+          "href": "https://about.usps.com/manuals/elm/html/elmc4_001.htm",
+          "note": "Nonbargaining employee scope."
+        },
+        {
+          "label": "California permit rules",
+          "href": "https://www.dmv.ca.gov/portal/vehicle-industry-services/motor-carrier-services-mcs/motor-carrier-permits/",
+          "note": "Carrier requirements."
+        },
+        {
+          "label": "California permit FAQ",
+          "href": "https://www.dmv.ca.gov/portal/vehicle-industry-services/motor-carrier-services-mcs/motor-carrier-permits/motor-carrier-permits-mcp-faqs/",
+          "note": "USPS-only carrier exception."
+        },
+        {
+          "label": "Texas carrier registration",
+          "href": "https://www.txdmv.gov/motor-carriers/txdmv-number",
+          "note": "Covered intrastate operations."
+        },
+        {
+          "label": "Federal carrier registration",
+          "href": "https://www.fmcsa.dot.gov/registration",
+          "note": "Federal registration context."
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "title": "Public paper exercise references",
+      "links": [
+        {
+          "label": "USPS Certificate of Mailing",
+          "href": "https://postalpro.usps.com/com",
+          "note": "PostalPro description; not a completed receipt."
+        },
+        {
+          "label": "California MC 706 M",
+          "href": "https://www.dmv.ca.gov/portal/uploads/2020/05/mcp706app.pdf",
+          "note": "2016 reference, page 1 and page 6."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build two operations-management work samples",
+    "summary": "Choose a track. All records, quantities, staff and firms are invented; use paper or a spreadsheet without real customers, employees, mail, vehicles or operational systems.",
+    "tracks": [
+      {
+        "id": "postal",
+        "title": "Postal site management",
+        "badge": "Postal leader",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET Postmasters at https://www.onetonline.org/link/summary/11-9131.00. Build a simulated window-coverage grid: one window needs one person from 9–12 and one from 12–3; Alex is available 9–12, Blair 12–3 and Casey 9–3. Completion: assign Alex to the first shift and Blair to the second, identify Casey as unassigned backup, and list one staffing assumption. This is not a real USPS schedule."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a simulated three-day service-backlog chart. Opening backlog is 10; daily new cases are 18, 20, 12 and daily completed cases are 15, 16, 20. Completion: show closing backlogs 13, 17 and 9 and the arithmetic for each day; note that counts alone do not explain the cause or measure individual performance."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create an anonymized issue-category and owner matrix using these invented tickets: two counter wait-time complaints, one forwarding question and one certificate question. In this exercise route all four to a simulated service supervisor, without giving an official postal determination. Completion: count each category correctly, identify the owner and flag that no personal details or real cases were used."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a one-page simulated site briefing using the earlier grid, backlog chart and issue matrix. Completion: state one numerical trend, identify one staffing tradeoff and one unknown cause, and propose a question for the service supervisor. Do not claim a change was approved or that any real customer received a service."
+          }
+        ]
+      },
+      {
+        "id": "distribution",
+        "title": "Distribution operations management",
+        "badge": "Distribution manager",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET Transportation, Storage and Distribution Managers at https://www.onetonline.org/link/summary/11-3071.00. Draft a simulated dock appointment grid: one dock has four hourly slots, and orders A, B and C each require one slot. Completion: assign three separate slots, show one spare slot and identify an unverified assumption about arrivals. No real shipment is scheduled."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a simulated inventory reconciliation: opening quantity 120, receipts 40, shipments 35 and recorded closing quantity 123. Completion: calculate expected closing quantity 125 and a recorded-minus-expected difference of −2; flag it for an inventory owner without inventing a cause or changing a real record."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a simulated on-time delivery measure from 18 completed orders, of which 15 met their planned delivery date. Completion: show numerator 15, denominator 18 and 83.3% rounded to one decimal; explain that incomplete orders are outside this measure and the metric does not identify delay causes."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a capacity-exception brief for a simulated 110-unit order: option A has two planned vehicles of 50 units each, option B has one of 120. Completion: show A is short 10 and B has 10 nominal units spare, list two unknowns such as cost or availability, and name a simulated planning manager to review. Do not release, book or dispatch any vehicle."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,583 @@
+{
+  "pairId": "public-relations-managers-vs-writers-and-authors",
+  "locale": "en",
+  "title": "Public Relations Managers vs. Writers and Authors: Would You Own the Release or Write the Reader’s Message?",
+  "description": "Compare U.S. public relations management and writing by source verification, release authority, pay and a five-minute notice exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "An arts center cancels a Friday event before it knows the replacement date. The public relations manager verifies what the organization can say, gets the right approvals and coordinates updates across channels. The writer turns those verified facts into a clear notice that tells readers what happened and when to expect more information. Choose PR management if you want to coordinate the organization’s public communications and own the decisions that precede release. Choose writing if you want to research, draft and revise material for readers. Either role may write copy. Ask whether the job expects you to produce the message, to oversee its review and distribution, or to do both.",
+    "roleA": {
+      "badgeTitle": "Public Relations Managers",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Public Relations Manager, Communications Manager",
+      "keywords": "Communications brief, channel matrix, approval log"
+    },
+    "roleB": {
+      "badgeTitle": "Writers and Authors",
+      "riasecLabel": "Holland AEC",
+      "aliases": "Writer, Author, Content Writer",
+      "keywords": "Source notes, attribution, editorial revision"
+    },
+    "interviewBoundaryTitle": "Ask who owns the work",
+    "interviewBoundaryQuestions": [
+      "Who confirms the facts and has final authority to release information in each channel?",
+      "Which decisions about wording, structure and sourcing would I own, and who reviews the draft?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests in work activities. Choose tasks to explore from them. Qualifications and work performance depend on other evidence."
+  },
+  "topology": {
+    "title": "From confirmed facts to a coordinated release",
+    "summary": "A communications brief identifies source, audience, channel and approvals. The writer decides how to make its authorized content legible. A designated owner sends or publishes it.",
+    "ariaLabel": "From confirmed facts to a coordinated release",
+    "leftZoneTitle": "Public Relations Managers",
+    "leftSteps": [
+      {
+        "title": "Confirm what changed",
+        "detail": "Check the official event record and identify what remains uncertain. Give each fact a source."
+      },
+      {
+        "title": "Set the release plan",
+        "detail": "Record the affected channels, required reviewers and when another update is due."
+      },
+      {
+        "title": "Authorize the handoff",
+        "detail": "The PR manager records what can be released and who can release it. Keep unknowns outside any commitment."
+      }
+    ],
+    "centerZoneTitle": "Approved facts and release context",
+    "upperBridge": {
+      "title": "From PR to writer",
+      "line1": "Send a statement of confirmed facts, unknowns and the reader’s immediate need.",
+      "line2": "An approved brief is not a draft or publication record."
+    },
+    "lowerBridge": {
+      "title": "From writer to PR",
+      "line1": "Return the short notice and supporting source references for review.",
+      "line2": "Name unclear or unsupported claims before release."
+    },
+    "rightZoneTitle": "Writers and Authors",
+    "rightSteps": [
+      {
+        "title": "Read the brief",
+        "detail": "Identify the reader’s question and which statements the source actually supports."
+      },
+      {
+        "title": "Draft in plain language",
+        "detail": "Give the confirmed change, relevant date and next expected update. Use wording that does not imply a decision still open."
+      },
+      {
+        "title": "Revise through review",
+        "detail": "Keep track of the approved version, attribution and unresolved wording. The release owner uses the reviewed copy."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "Both roles can appear in agencies, organizations and publishing teams. The decision difference is who owns the public release process and who owns a particular finished artifact.",
+    "roleAColumn": "Public Relations Managers",
+    "roleBColumn": "Writers and Authors",
+    "expandButtonLabel": "Show Contexts to compare and Moving between roles",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "A communications plan, verified brief, channel coordination and documented approvals. A useful file records what the organization said, who accepted it and which version each channel used.",
+        "roleB": "A draft or final piece with a clear purpose and verifiable evidence. It can include a service notice, feature, script or independently developed manuscript. A revision record shows how wording changed.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Tools and sources",
+        "roleA": "An approval log, channel matrix, source fact sheet and publication schedule. A shared document repository helps distinguish confirmed content from a pending change.",
+        "roleB": "Research sources, a brief, an outline, an editable manuscript and tracked feedback. Document tools preserve where evidence, attribution or meaning changed.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Decision authority",
+        "roleA": "A manager can coordinate strategy and sign off where delegated. A legal, operations or editorial reviewer may own specific facts or requirements. A separate channel owner can hold publication authority.",
+        "roleB": "A writer owns draft development and proposes revisions. An editor or client can retain final approval or publication responsibility. Drafting text does not authorize a promise by the organization.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Setting and trade-offs",
+        "roleA": "Public questions and changing operations can interrupt work. A communications team can need coordinated updates at short notice and hold publication while a fact is checked. Ask who covers late decisions and events.",
+        "roleB": "Writing work can alternate between independent research and repeated review. A client can change the brief or ask for a significant revision near its deadline. Freelance assignments can shift paid time and cash flow.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Training and first responsibility",
+        "roleA": "BLS lists bachelor’s-level education as typical and reports substantial related experience for managerial roles. Early work can include coordinating approved information before owning a larger communications function.",
+        "roleB": "BLS describes bachelor’s-level education as typical for many salaried writing roles. A portfolio shows skill and revision. Ask if the position develops original material or mostly rewrites established copy.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Contexts to compare",
+        "roleA": "Corporate, nonprofit, public and agency settings have different review systems. A service notice is different from a commercial advertising claim. Check which facts and approvals the manager is responsible for.",
+        "roleB": "Editorial, creative and organizational writing can use different sources, rights and review arrangements. Separate the work you would choose to originate from the work assigned for revision.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Moving between roles",
+        "roleA": "A PR manager can bring audience context and approval discipline to writing. Build independent research, story structure and a polished portfolio to show individual craft.",
+        "roleB": "A writer can bring source judgment and readable language to communications management. Add coordination, decision logs, release timing and accountability for cross-channel messaging.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A cancellation notice needs an approval and a release owner",
+    "summary": "This case uses a synthetic event register and brief. The job is to announce a confirmed cancellation while an alternative and refund policy are still unknown.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "The operations record cancels the Friday session. A booking register shows 120 reservations. It does not show attendance or refunds. The manager asks the writer for a short notice and aligns the review across channels.",
+    "triggerCaveat": "The case roles, schedule and publication workflow are invented. The notice is for practice and will not be sent to anyone.",
+    "rows": [
+      {
+        "stage": "Confirm the scope",
+        "roleLabel": "Public relations manager",
+        "tone": "roleA",
+        "verifiedFacts": "The operations record verifies the cancellation and the event time.",
+        "openGaps": "The replacement and refund details remain open.",
+        "actionAndApproval": "Prepare an approved brief with the next update time. Keep unverified terms separate from the release packet."
+      },
+      {
+        "stage": "Draft and document",
+        "roleLabel": "Writer",
+        "tone": "roleB",
+        "verifiedFacts": "There is enough evidence for a clear cancellation notice.",
+        "openGaps": "The register cannot establish who attended or the eventual disposition of reservations.",
+        "actionAndApproval": "Draft a notice stating the confirmed cancellation and when more information is expected. Do not promise an unconfirmed result."
+      },
+      {
+        "stage": "Approve and distribute",
+        "roleLabel": "Manager and channel owner",
+        "tone": "roleA",
+        "verifiedFacts": "The notice can be compared with the operations record and approved brief.",
+        "openGaps": "Publication still requires verification of which copy each channel uses.",
+        "actionAndApproval": "Have the PR manager approve the brief. The assigned channel owner releases the reviewed notice and updates the publication log."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Confirm the same approved wording across channels",
+    "recoveryAcceptanceCriteria": "The release register identifies the approved version, assigned channel owner and release time. The next update has a named owner. Replacement and refund status remain open until operations verifies a change.",
+    "defenseLayerNote": "Mention a future update when that timing is confirmed. It is not evidence that anyone has already resolved the question the update will cover."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "The BLS rows describe very different levels of responsibility. Compare their distributions and then compare the actual offers and project terms.",
+    "salaryHeading": "What the U.S. wage figures measure",
+    "salaryBody": "The PR manager 10th percentile of $82,410 is above the writer median of $76,910 and below the writer 75th percentile of $101,950. May 2025 U.S. BLS OEWS annual p10, p25, p50, p75 and p90 were $82,410, $106,580, $146,910, $204,520 and $284,990 for Public Relations Managers (11-2032). Writers and Authors (27-3043) were at $44,310, $58,230, $76,910, $101,950 and $139,870. Both are exact same-period annual straight-time gross employee wages. Self-employment, overtime premiums and employer benefits are excluded. The $70,000 median difference describes these rows and does not show a person’s pay change.\n\nPR management offers can use salary with bonuses or other terms tied to the assignment. Writer pay can use employee salary or agreements priced by project, hour or deliverable. Consider revision limits, paid preparation, funding and expenses along with the headline amount.\n\nCompare same-city openings at equivalent levels on regular cash, timing, review or bonus terms and benefits. Put education cost after aid, paid internships, training, borrowing and time without work into a five-year schedule. Compare actual guaranteed cash and possible variable income separately, including a delayed assignment or start.",
+    "certs": [
+      {
+        "name": "Commercial claims and communications review",
+        "officialScope": "The FTC advertising substantiation policy describes an obligation to have a reasonable basis for objective claims where the policy applies. PRSA publishes professional ethics guidance on accuracy and responsible communication.",
+        "workplaceBoundary": "Advertising substantiation is a scoped regulatory context. A public schedule notice is not automatically an advertisement. The organization assigns its own review and release authority.",
+        "verificationTips": "Ask which type of claim the job handles, who verifies it and who can authorize release.",
+        "officialLinks": [
+          {
+            "label": "FTC advertising substantiation",
+            "href": "https://www.ftc.gov/legal-library/browse/ftc-policy-statement-regarding-advertising-substantiation"
+          },
+          {
+            "label": "PRSA Code of Ethics",
+            "href": "https://www.prsa.org/professional-development/prsa-resources/ethics"
+          }
+        ]
+      },
+      {
+        "name": "California covered freelance contracts",
+        "officialScope": "California’s enacted SB 988 is a named state work-arrangement example. The official sponsor explanation describes written contract protections for covered independent work.",
+        "workplaceBoundary": "The coverage conditions depend on the relationship and applicable facts. A state contract protection is distinct from employment, authorship and publication decisions.",
+        "verificationTips": "Check the written scope, payment and review terms against the actual assignment.",
+        "officialLinks": [
+          {
+            "label": "California Senate SB 988 enacted summary",
+            "href": "https://sd11.senate.ca.gov/news/governor-newsom-signs-senator-wieners-freelance-worker-bill-law"
+          }
+        ]
+      },
+      {
+        "name": "New York covered freelance contracts",
+        "officialScope": "New York DOL explains its state Freelance Isn’t Free Act for covered agreements.",
+        "workplaceBoundary": "The source is an example of work-arrangement protections in New York. It does not determine whether a role is an employee position or who may publish its work.",
+        "verificationTips": "Check coverage, due dates, rights terms and who approves scope changes before accepting independent work.",
+        "officialLinks": [
+          {
+            "label": "New York DOL freelance work",
+            "href": "https://dol.ny.gov/freelance-isnt-free-act"
+          },
+          {
+            "label": "U.S. Copyright Office work made for hire",
+            "href": "https://www.copyright.gov/circs/circ30.pdf"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to check before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Release authority",
+        "question": "Who approves and who can send an update in each channel?"
+      },
+      {
+        "label": "Schedule",
+        "question": "Which periods outside normal hours are paid or covered?"
+      },
+      {
+        "label": "Role progression",
+        "question": "What decisions move from the employee to the manager at the next level?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolio",
+    "title": "Four weeks of source-aware notices and release records",
+    "summary": "Use approved public examples or originals made for practice. Nothing is published. Each artifact has its own input and verification check.",
+    "tracks": [
+      {
+        "id": "plan-1",
+        "title": "PR management track",
+        "badge": "Release accountability",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use two public service notices to build a channel inventory. Record public channels, version and time context, and identify what the sources do not say about approval."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a fact-and-authority register for a simulated exhibit change. Include three confirmed facts, two open items and separate roles for checking, approving and releasing."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use a six-row synthetic campaign calendar to draft a release matrix. Show the planned sequence, separate owners and what event would hold each message."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a handoff audit for three invented message versions. A reviewer should identify which was approved, which was used in each mock channel and why one was held."
+          }
+        ]
+      },
+      {
+        "id": "plan-2",
+        "title": "Writing track",
+        "badge": "Reader-first drafting",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Choose a public service page and write a 100-word explanation for a reader encountering it for the first time. Mark the source for every date and contact detail."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a source annotation sheet for an original public-interest article. Pair three facts with source excerpts and mark one unsupported potential claim before writing."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write companion short and long versions of an invented event notice. Provide a consistency check showing why both carry the same facts and unknowns."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Revise one standalone piece after feedback and attach a decision memo. A reader can match each of three edits to evidence or reader need and identify one declined edit."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test whether you want to write, approve or coordinate",
+    "summary": "Practice with mock records. Check deadlines, reuse and availability separately before interpreting the title.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Summarize confirmed facts",
+        "summary": "Make a reader-friendly record of what can be said and what remains undecided.",
+        "interviewQuestions": [
+          "How does staff know the official fact changed?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Track approval",
+        "summary": "Keep draft, approved and released versions distinct.",
+        "interviewQuestions": [
+          "Who has authority to publish after the draft passes review?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Write a helpful update",
+        "summary": "State what happened and the next time people can expect information.",
+        "interviewQuestions": [
+          "Which wording must stay in sync across different channels?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Interruptions",
+        "summary": "Unplanned events can compete with regular writing or approvals.",
+        "interviewQuestions": [
+          "Who takes over if something changes outside assigned hours?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Revision scope",
+        "summary": "Determine which rounds and responsibilities are funded.",
+        "interviewQuestions": [
+          "When does a revised brief become a new assignment?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Author responsibility",
+        "summary": "Check whether the role owns original work, coordination or both.",
+        "interviewQuestions": [
+          "What draft and release decisions do I submit in my first six months?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who confirms the facts and has final authority to release information in each channel?",
+      "Which decisions about wording, structure and sourcing would I own, and who reviews the draft?"
+    ],
+    "crossTrackNote": "Work samples can show whether you prefer creating language or coordinating decisions. Apply those observations to actual job terms.",
+    "offlinePrintHint": "Keep any real unpublished work out of your portfolio unless you have the appropriate permission."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with an event notice",
+    "summary": "Choose one track. Read for one minute, draft for three and check for one. The arts center, event and records are synthetic. You will write and label a paper note only.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Operations record E4 cancels the Friday 6 p.m. session. Register R2 has 120 reservations. It contains no headcount or refund decisions. The replacement date and refund status are unknown. The next update is confirmed for 11 a.m. Saturday."
+      },
+      {
+        "text": "Operations verifies the facts. The PR manager approves the brief by 4 p.m. Thursday. The designated channel owner releases the reviewed notice by 5 p.m. Thursday. No draft can promise a new date or refund."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "Digital.gov plain language guide",
+        "href": "https://digital.gov/guides/plain-language"
+      },
+      {
+        "label": "PRSA professional ethics",
+        "href": "https://www.prsa.org/professional-development/prsa-resources/ethics"
+      }
+    ],
+    "taskA": {
+      "title": "A. Write the approval and release handoff",
+      "instruction": "Record the verified cancellation, quantity and source limits, the update time, and who approves and releases when."
+    },
+    "taskB": {
+      "title": "B. Write the short notice and approval note",
+      "instruction": "Give the reader the confirmed event and update time. Record the reservation count and limits in an internal approval note and identify the review route."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass by meeting every Common check and every check for your selected track.",
+    "rubricItems": [
+      "Common: State Friday 6 p.m. cancellation and Saturday 11 a.m. update.",
+      "Common: Name operations verification, manager approval by 4 and channel release by 5 Thursday.",
+      "Track A: Preserve 120 reservations with headcount, refund and replacement unknown.",
+      "Track A: Separate the approved brief and authorized release.",
+      "Track B: Give draft notice text without promising a refund or new date.",
+      "Track B: Keep the internal count as reservations only and preserve the unknowns."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "E4 confirms the Friday 6 p.m. cancellation, and the next update is Saturday at 11 a.m. R2 records 120 reservations, with no headcount or refund decision. The replacement date and refund status remain unknown. Operations verifies both records. Send the brief to the PR manager for approval by 4 p.m. Thursday, then route approved copy to the designated channel owner for release by 5 p.m. Thursday.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Draft: ‘The Friday 6 p.m. session is canceled. Our next update will be at 11 a.m. Saturday.’ For review, R2 lists 120 reservations, which does not give headcount, refund or replacement status. The last two remain unknown and the notice makes no promise about them. Operations checks the facts, the PR manager approves the brief by 4 p.m. Thursday, and the designated channel owner releases the reviewed notice by 5 p.m. Thursday."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Save one example of a verified brief or an evidence-backed draft, then use the next tool to explore the responsibility you want.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Public Relations Managers",
+        "href": "/en/career/jobs/public-relations-managers"
+      },
+      {
+        "label": "Writers and Authors",
+        "href": "/en/career/jobs/writers-and-authors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "jobs",
+      "question": "Does a PR manager write notices and other copy?",
+      "answer": "The job can include writing, but it also coordinates communications, approvals and release. A writer can be responsible for the words without deciding the organization’s official position. Ask where those duties sit in the actual job."
+    },
+    {
+      "id": "release",
+      "question": "Does a finished draft mean an organization can publish it?",
+      "answer": "Publish only under the assigned approval and release process. The draft may be accurate while the organization still needs fact, rights or channel approval. Keep the evidence and authorization in the version record."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare two actual offers?",
+      "answer": "Compare base pay, paid hours, revision workload, expenses and any bonus or project terms. Check whether a higher level owns strategy or only handles more copy. Compare similar-stage work in the same city using guaranteed cash, benefits and expected gaps."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "An approved tool can organize channel versions or suggest shorter phrasing. A writer verifies source and meaning, the communications team checks current facts and permissions, and the assigned owner still authorizes release."
+    },
+    {
+      "id": "claim",
+      "question": "Do FTC advertising rules cover every public notice?",
+      "answer": "Advertising obligations depend on the message and context. The FTC substantiation policy is relevant to covered advertising claims. In ordinary organizational notices, a separate review still helps prevent an unsupported statement or promise."
+    },
+    {
+      "id": "move",
+      "question": "How can a writer move toward communications management?",
+      "answer": "Show a clear draft, then add an evidence and approval log, a channel plan and a verified next-update owner. Ask whether the position teaches coordination and approval responsibility rather than only writing."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "U.S. occupations and wage data",
+      "links": [
+        {
+          "label": "O*NET PR managers",
+          "href": "https://www.onetonline.org/link/summary/11-2032.00#Tasks"
+        },
+        {
+          "label": "O*NET writers and authors",
+          "href": "https://www.onetonline.org/link/summary/27-3043.00#Tasks"
+        },
+        {
+          "label": "PR manager national wage row",
+          "href": "https://www.onetonline.org/link/localwages/11-2032.00"
+        },
+        {
+          "label": "Writer national wage row",
+          "href": "https://www.onetonline.org/link/localwages/27-3043.00"
+        },
+        {
+          "label": "BLS public relations and fundraising management work",
+          "href": "https://www.bls.gov/ooh/management/public-relations-managers.htm"
+        },
+        {
+          "label": "BLS writers and authors",
+          "href": "https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm"
+        },
+        {
+          "label": "May 2025 wage tables",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "label": "BLS wage methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Public claims and contract examples",
+      "links": [
+        {
+          "label": "FTC substantiation",
+          "href": "https://www.ftc.gov/legal-library/browse/ftc-policy-statement-regarding-advertising-substantiation"
+        },
+        {
+          "label": "PRSA ethics",
+          "href": "https://www.prsa.org/professional-development/prsa-resources/ethics"
+        },
+        {
+          "label": "California SB 988 official state summary",
+          "href": "https://sd11.senate.ca.gov/news/governor-newsom-signs-senator-wieners-freelance-worker-bill-law"
+        },
+        {
+          "label": "New York DOL freelance arrangements",
+          "href": "https://dol.ny.gov/freelance-isnt-free-act"
+        },
+        {
+          "label": "Copyright Office Circular 30",
+          "href": "https://www.copyright.gov/circs/circ30.pdf"
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Writing and review resources",
+      "links": [
+        {
+          "label": "Digital.gov plain language",
+          "href": "https://digital.gov/guides/plain-language"
+        },
+        {
+          "label": "Microsoft Track Changes",
+          "href": "https://support.microsoft.com/en-us/office/track-changes-in-word-197ba630-0f5f-4a8e-9a77-3712475e806a"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,588 @@
+{
+  "hero": {
+    "directAnswer": "A robot puts every carton in the right place, but orders still pile up. One engineer asks where the line is losing time. The other asks whether the robot can complete its assigned move within the required time and placement tolerance. Manufacturing engineers build a production process the plant can repeat. Robotics engineers make a robot and its tooling perform a defined task. Choose manufacturing if you want to coordinate the work between stations. Choose robotics if you want to explain why a particular motion, fixture, or end effector changes the result.",
+    "roleA": {
+      "badgeTitle": "Manufacturing Engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Manufacturing Engineer, Manufacturing Process Engineer",
+      "keywords": "Takt time, line balance, production readiness"
+    },
+    "roleB": {
+      "badgeTitle": "Robotics Engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Robotics Engineer, Robotics Systems Engineer",
+      "keywords": "End effector, accuracy, repeatability, cell acceptance"
+    },
+    "interviewBoundaryTitle": "Find the assignment behind an automation title",
+    "interviewBoundaryQuestions": [
+      "Do I own line capacity and process readiness even when a robot is only one step?",
+      "Do I own any robot task requirements and the evidence that makes the cell acceptable?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests. Prove readiness through the relevant technical samples, supervision and hiring criteria."
+  },
+  "topology": {
+    "title": "The line target and the robot target",
+    "summary": "A line and its robot can satisfy different measurements. Use the same product revision and demand window when they meet in a review.",
+    "ariaLabel": "Three steps on line readiness and three on robot task acceptance",
+    "leftZoneTitle": "Line engineering",
+    "leftSteps": [
+      {
+        "title": "Set the demand pace",
+        "detail": "Compare effective available time with required units to calculate takt time. Keep changeover and breaks visible in the available-time definition."
+      },
+      {
+        "title": "Measure where work waits",
+        "detail": "Use accepted station time records and a line-balance chart. Compare longest station intervals with the output requirement."
+      },
+      {
+        "title": "Request line acceptance",
+        "detail": "Recommend a controlled pilot using revised work balance or material coordination. The plant owner accepts changes under the site's process."
+      }
+    ],
+    "centerZoneTitle": "Packaging cell",
+    "upperBridge": {
+      "title": "Line to cell",
+      "line1": "Required volume and available time",
+      "line2": "Product and fixture conditions"
+    },
+    "lowerBridge": {
+      "title": "Cell to line",
+      "line1": "Completed task, limits, and exception",
+      "line2": "Acceptance evidence from agreed version"
+    },
+    "rightZoneTitle": "Robot engineering",
+    "rightSteps": [
+      {
+        "title": "Define the task",
+        "detail": "Describe the pick and placement, product revision, fixture and end effector before choosing metrics."
+      },
+      {
+        "title": "Compare capability",
+        "detail": "Review placement results, repeatability and cycle time for the robot task. A factory acceptance test covers the criteria agreed with the customer."
+      },
+      {
+        "title": "Submit the tested task evidence",
+        "detail": "Document what passed and what remains open. The designated technical owner and safety reviewers approve their own parts before operation is authorized."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What you would own from pilot to release",
+    "summary": "Look at the individual work product and the handoff it feeds. The same person can be assigned more than one duty.",
+    "roleAColumn": "Manufacturing Engineer",
+    "roleBColumn": "Robotics Engineer",
+    "expandButtonLabel": "Show work environment, entry route, and progression",
+    "collapseButtonLabel": "Hide work environment, entry route, and progression",
+    "rows": [
+      {
+        "id": "primary-output",
+        "dimension": "Primary output",
+        "roleA": "A line layout, balance study, process specification or readiness recommendation. It tells the plant how to make the specified volume with an accepted method.",
+        "roleB": "A task requirement, cell verification report or robotics design change request. It links placements, timing or accuracy to the agreed robot and tooling revision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "frontline-tools-and-materials",
+        "dimension": "Frontline tools and materials",
+        "roleA": "Line-balance chart, timed station observations, work instructions, throughput report and production calendar. A fixture can affect the work across two adjacent stations.",
+        "roleB": "Robot CAD or simulation such as FANUC ROBOGUIDE, end effector drawing, fixture record and task report. NIST assembly task boards illustrate how a benchmark can isolate one capability.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer-and-project-cycle",
+        "dimension": "Employer and project cycle",
+        "roleA": "A manufacturer can bring a new line through pilot, ramp and steady production. Process improvement still matters when a new product changes demand or part mix.",
+        "roleB": "An equipment builder, integrator or plant automation team can design, review and hand over a robot cell. Verification work can recur when a fixture, part family or accepted task changes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval-boundary",
+        "dimension": "Approval boundary",
+        "roleA": "The manufacturing engineer recommends how the line runs and documents limits. The plant sponsor and assigned quality or safety roles decide which changes can enter the pilot.",
+        "roleB": "The robotics engineer sets or evaluates design criteria and submits technical evidence. A designated technical owner reviews the design, and safety review is separate from shipping or restarting the cell.",
+        "defaultVisible": true
+      },
+      {
+        "id": "completion-evidence",
+        "dimension": "Completion evidence",
+        "roleA": "The approved pilot shows the line meets its volume and quality requirements for the specified product mix and time window. A shorter cycle on one component is useful only when it helps the line.",
+        "roleB": "The task test links the robot configuration to the criteria and reports exceptions. A tight placement grouping can still be centered away from the required location, so track repeatability and accuracy separately.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-environment",
+        "dimension": "Work environment",
+        "roleA": "Some projects need plant-floor presence and meetings between shifts. Ask how much time is spent on production support and when a change can be evaluated without interrupting orders.",
+        "roleB": "A site deployment can bring installation travel or a fixed window. A design assignment may be desk or lab based. Ask how late changes are reviewed and who travels to customer acceptance.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry-route",
+        "dimension": "Entry route",
+        "roleA": "Relevant engineering study and supervised production or quality work can build the skills. Show how you accounted for time lost between stations and changed a measured outcome.",
+        "roleB": "Mechanical, electrical, computer or related engineering study can support this work. Show how an end-effector or sensing requirement becomes an observable test rather than a promise in a drawing.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Progression",
+        "roleA": "A later role may own the design of several stations, a larger launch, or coordination among quality, supply and maintenance. Review who decides when the next process moves out of pilot.",
+        "roleB": "A later role may own architecture, integration or supplier acceptance across cells. Look for the shift from maintaining an established task to deciding the evidence that qualifies the design.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The robot passes a task while the line misses pace",
+    "summary": "A synthetic carton-line trial uses a shared production revision and different acceptance rules for line output and task performance.",
+    "triggerLabel": "Starting point: ",
+    "triggerBody": "The packaging sponsor says the robot is ready because its timed test meets the cell requirement. The line record shows a wait at a later station and orders are falling behind.",
+    "triggerCaveat": "A task report can finish before the line can be accepted. Check which part revisions, available time, and handoffs were represented in each record.",
+    "rows": [
+      {
+        "stage": "Review the line",
+        "roleLabel": "Manufacturing Engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The slowest observed station takes longer than the planned demand pace for the same product.",
+        "openGaps": "A short pilot does not show whether part mix, staffing or the material queue explains the difference.",
+        "actionAndApproval": "Submit a follow-up trial request to the plant owner. Assigned operations staff collect approved station evidence."
+      },
+      {
+        "stage": "Review the robot task",
+        "roleLabel": "Robotics Engineer",
+        "tone": "roleB",
+        "verifiedFacts": "The cell packet shows its placement and timing checks passed on the tested fixture.",
+        "openGaps": "The result covers that task and revision only. It cannot establish line capacity or prove safety for another arrangement.",
+        "actionAndApproval": "Submit the scoped result to the technical owner and identify any unresolved safety or design review. Assigned validation staff conduct an approved repeat if needed."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Accept each output separately",
+    "recoveryAcceptanceCriteria": "The plant owner accepts the line after the agreed product mix meets output and quality conditions. The technical owner may accept evidence for the tested robot task and revision. Putting the equipment into operation requires a separate safety authorization. A shared status can show task evidence accepted while line readiness and safety authorization remain open.",
+    "defenseLayerNote": "Simulation, plant timing and formal acceptance have different roles. Keep their source records distinguishable."
+  },
+  "payAndCerts": {
+    "title": "Compare parent wages and the written terms",
+    "summary": "The national distribution is useful context for the kinds of offers you may see. The data cannot isolate either engineering title.",
+    "salaryHeading": "May 2025 wage benchmarks and five-year cost",
+    "salaryBody": "The lower tail of the residual engineering group is below that of Industrial Engineers, while its median is higher. May 2025 U.S. BLS OEWS annual P10, P25, P50, P75 and P90 were $74,370, $83,600, $102,440, $129,250 and $159,860 for Industrial Engineers (17-2112), which includes Manufacturing Engineers (17-2112.03). Engineers, All Other (17-2199), which includes Robotics Engineers (17-2199.08), was $66,810, $90,970, $122,930, $158,090 and $189,950. Same national period and annual dollars, different parent scopes. Both include other work, so a subtraction would not isolate the titles. OEWS describes covered employees' straight-time gross wages and excludes overtime premiums, shift differentials and employer benefits.\n\nA plant role may offer salary plus an incentive tied to a production goal. An integrator may offer salary and terms for on-site projects, callbacks or travel, with expenses on a separate line. Scope can affect grade: carrying a whole launch and owning robot design acceptance are separate skills an employer may pay for. Compare what the offer guarantees with what depends on the assignment, performance or eligibility.\n\nMatch city and grade. Record base pay, guaranteed supplements, travel nights, expected after-hours time, incentive and benefits. Compare a degree-first path with paid production or automation support and part-time study. Estimate fees and tuition after grants, debt service, start date and any forgone wages. Project cumulative cash and remaining debt in year five, and treat an expected promotion as a separate case.",
+    "certs": [
+      {
+        "name": "Professional Engineer",
+        "officialScope": "State boards govern licensure. NCEES identifies education, experience, and exams as the general pathway.",
+        "workplaceBoundary": "Texas and California provide limited in-house manufacturing exceptions. Public work, protected titles, third-party engineering and required seals can change the answer.",
+        "verificationTips": "Have the employer identify the regulated deliverable and state before treating a PE as required or optional.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure",
+            "href": "https://ncees.org/licensure/"
+          },
+          {
+            "label": "Texas board: Engineering practice exemptions",
+            "href": "https://pels.texas.gov/exemptions.html"
+          },
+          {
+            "label": "California Professional Engineers Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act_unannotated.pdf#page=19"
+          },
+          {
+            "label": "California professional engineer applications",
+            "href": "https://www.bpelsg.ca.gov/applicants/appintrope.shtml"
+          }
+        ]
+      },
+      {
+        "name": "ASQ Certified Quality Engineer",
+        "officialScope": "ASQ's CQE covers quality engineering and related practices and has experience criteria.",
+        "workplaceBoundary": "An employer may value it for process validation. It grants no authority to approve a robot design or make a plant safety decision.",
+        "verificationTips": "Check whether the job values inspection or process design experience and compare the official experience rules with your background.",
+        "officialLinks": [
+          {
+            "label": "ASQ Certified Quality Engineer",
+            "href": "https://www.asq.org/cert/quality-engineer"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check the offer against the role",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pilot",
+        "question": "Who signs the line-readiness report and who signs the robot performance record?"
+      },
+      {
+        "label": "Travel",
+        "question": "Does the offer specify travel reimbursement, on-site hours, or night work during installation?"
+      },
+      {
+        "label": "Training",
+        "question": "Which exams or hours of supervised work does the employer pay for?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the evidence you can bring and the week you want",
+    "summary": "You may enjoy one kind of engineering and still need a different coverage schedule.",
+    "skillsHeading": "What you can show",
+    "skillsOptions": [
+      {
+        "id": "find-the-bottleneck",
+        "track": "roleA",
+        "label": "Find the bottleneck",
+        "summary": "Use comparable station measures and show which condition actually holds line output.",
+        "interviewQuestions": [
+          "Can I review a redacted line balance before my first pilot?"
+        ]
+      },
+      {
+        "id": "define-task-acceptance",
+        "track": "roleB",
+        "label": "Define task acceptance",
+        "summary": "Connect accuracy, repeatability or cycle time to the actual product and fixture.",
+        "interviewQuestions": [
+          "Which evidence makes a task acceptable at this grade?"
+        ]
+      },
+      {
+        "id": "preserve-version-history",
+        "track": "roleB",
+        "label": "Preserve version history",
+        "summary": "Keep simulation, observed task results and later revisions traceable.",
+        "interviewQuestions": [
+          "Who verifies that the tested cell matches the accepted configuration?"
+        ]
+      }
+    ],
+    "conditionsHeading": "What you can sustain",
+    "conditionsOptions": [
+      {
+        "id": "factory-interruptions",
+        "track": "roleA",
+        "label": "Factory interruptions",
+        "summary": "Allow for time to see a line around production and when priorities change.",
+        "interviewQuestions": [
+          "What is the expected shift crossover?"
+        ]
+      },
+      {
+        "id": "customer-travel",
+        "track": "roleB",
+        "label": "Customer travel",
+        "summary": "Count actual scheduled site days and notice.",
+        "interviewQuestions": [
+          "Can I see a sample integration calendar?"
+        ]
+      },
+      {
+        "id": "cross-team-ownership",
+        "track": "roleA",
+        "label": "Cross-team ownership",
+        "summary": "Find out whether you control a change or depend on staff in several departments.",
+        "interviewQuestions": [
+          "Who will marshal the team if the pilot needs new timing evidence?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which work product will someone review with me in my first month?"
+    ],
+    "crossTrackNote": "Assess practical conditions and demonstrated skills independently.",
+    "offlinePrintHint": "Bring a question from each list."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with line and robot records",
+    "summary": "Choose one track. Read the synthetic packet for a minute, write for three, and check for one. All figures and approval roles belong to the paper example. The NIST publication explains how task measures can be defined separately.",
+    "publicLinks": [
+      {
+        "label": "NISTIR 8090: Performance of manufacturing assembly robots",
+        "href": "https://www.nist.gov/publications/measuring-and-representing-performance-manufacturing-assembly-robots"
+      },
+      {
+        "label": "NIST assembly performance metrics",
+        "href": "https://www.nist.gov/el/intelligent-systems-division-73500/robotic-grasping-and-manipulation-assembly/assembly"
+      }
+    ],
+    "factSummary": "Case K-16, carton revision C3. Line record P1 shows 480 seconds of available pilot time and an order of 60 cartons. P2 shows comparable station times of 7 seconds for loading, 6 seconds for robotic placement, and 9 seconds for labeling. The simple pilot treats the slowest station as the pace setter. The plant owner decides line readiness, and assigned operations staff collect an approved repeat.\n\nRobot record R1 is a completed report on fixture F2 and C3 cartons. It records a 6-second robot task and maximum placement error of 1.2 mm. R2, the requirements card for that task, permits up to 7 seconds and 1.5 mm. The technical owner accepts the task evidence. Separate safety authorization is still open. Assigned validation staff return any requested confirmation.\n\nTwo decisions are due. The recorded numbers speak only to the specified conditions. You will write a recommendation for one decision maker.",
+    "taskA": {
+      "title": "Write the line review",
+      "instruction": "Use P1 and P2 to calculate takt time, identify the limiting station and recommend a next decision and evidence owner."
+    },
+    "taskB": {
+      "title": "Write the task acceptance note",
+      "instruction": "Check R1 against R2. Give the version, both comparisons and the scope of the technical decision. Identify the open approval."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricPassRule": "Use both Common items and both of your chosen track's items.",
+    "rubricItems": [
+      "Common: Name K-16 and C3 and keep the two decisions separate.",
+      "Common: Name a responsible decision owner and next evidence.",
+      "Track A: Show seconds per carton and identify the station over the demand pace.",
+      "Track A: Cite P1/P2 and specify the assigned operations role.",
+      "Track B: Cite R1/R2 and give both values and limits.",
+      "Track B: State the technical and separate safety status."
+    ],
+    "sampleAnswerA": "K-16, C3 line review. P1 gives 480 seconds for 60 cartons, or 8 seconds per carton. P2 lists labeling at 9 seconds, slower than the demand pace. Loading is 7 and robot placement is 6. Recommend that the plant owner hold line readiness and ask the assigned operations staff for a comparable repeat at labeling, keeping the same part and time basis. This review does not decide whether the robot met its own specifications.",
+    "sampleAnswerB": "K-16, C3 and F2 robot task. R1 reports 6 seconds and 1.2 mm, both within R2 limits of 7 seconds and 1.5 mm. The technical owner can accept these results for the tested task and send any repeat to assigned validation staff. Carry forward the open safety authorization. Keep it visible rather than treating the timings as permission to begin operating. The task result also does not answer the plant owner's line-capacity question.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "thirtyDayPlugin": {
+    "badge": "Portfolio practice",
+    "title": "Build a line or robotics evidence packet",
+    "summary": "Use safe paper records only. Each week produces a different artifact for a reviewer.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Line improvement",
+        "badge": "Production",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Build a line-balance worksheet with three stations, separate available time from shift length, and show how to reproduce the demand calculation."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draw the flow of two invented products. Capture a queue, a changeover and which station sets pace under each condition."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a standardized observation sheet for a pilot. Record time windows and grade the comparability of example rows."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a short line readiness recommendation containing the owner, quality condition and one future measurement needed."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Robot task verification",
+        "badge": "Robotics",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the NIST task metrics descriptions and map three invented assembly tasks to separate verification criteria."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Sketch a paper interface drawing for the part, fixture, and end effector. Label which revision controls each requirement."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a sample test report with one timing criterion, one placement criterion, and one unverified observation. Identify which result needs a repeat."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a customer acceptance summary separating design evidence, safety review, and a change request. Ask someone to identify who owns each decision."
+          }
+        ]
+      }
+    ]
+  },
+  "pairId": "manufacturing-engineers-vs-robotics-engineers",
+  "locale": "en",
+  "title": "Manufacturing Engineers vs. Robotics Engineers: Who Owns the Line Rate?",
+  "description": "Compare improving a whole production line with proving a robot can do its task. Read U.S. pay and credential boundaries and try a five-minute exercise.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "tools": {
+    "title": "Choose the tool for your next decision",
+    "summary": "Pick the action that fits where you are in the search.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore interests in flow, design, and measurement.",
+        "purposeHint": "Use when choosing a direction."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Compare shop-floor and customer-site conditions.",
+        "purposeHint": "Use when schedule or travel matters."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Compare another automation or manufacturing role.",
+        "purposeHint": "Use when weighing two adjacent titles."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Write questions about plant and robot signoff.",
+        "purposeHint": "Use to prepare for an interview."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Manufacturing Engineer",
+        "href": "/en/career/jobs/manufacturing-engineers"
+      },
+      {
+        "label": "Robotics Engineer",
+        "href": "/en/career/jobs/robotics-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "can-both-engineers-work-on-the-same-robot-cell",
+      "question": "Can both engineers work on the same robot cell?",
+      "answer": "Yes. A manufacturing engineer can plan where it fits and account for line delays. A robotics engineer can verify that its tooling and controls perform the assigned task. On a small integrated assignment, the same person may do both. Ask which handoffs, acceptance records, and availability commitments the posting assigns."
+    },
+    {
+      "id": "how-should-i-compare-plant-and-integrator-compensation",
+      "question": "How should I compare plant and integrator compensation?",
+      "answer": "For a plant offer, separate scheduled base, guaranteed differentials, and incentives. For an integrator, separate guaranteed pay from travel reimbursement, callouts and project bonuses. Check whether grade rewards line launch scope, robotics design review, or customer acceptance. If work is limited to recording timings or moving reports, ask when you can produce an engineering deliverable. Hold city and grade constant and add hours, travel costs, benefits and cash terms from the written offer."
+    },
+    {
+      "id": "is-the-robotics-track-mainly-programming",
+      "question": "Is the robotics track mainly programming?",
+      "answer": "Some jobs emphasize controls or software. Other roles emphasize mechanical design, sensing, tooling or integration. A useful entry project links a task to a measurable limit and states which evidence answers it. Ask which piece of the cell changes with a new product and who is responsible for preserving that change record."
+    },
+    {
+      "id": "can-i-transfer-from-manufacturing-to-robotics-engineering",
+      "question": "Can I transfer from manufacturing to robotics engineering?",
+      "answer": "Line and fixture experience helps when you can show why a task exists and how a change affects production. Add a design or verification sample that explains a measurable robot behavior under specified conditions. Compare a new role's education, design review and supervised learning requirements before relying on a shared automation title."
+    },
+    {
+      "id": "what-can-automation-and-ai-help-with-in-2026",
+      "question": "What can automation and AI help with in 2026?",
+      "answer": "A workcell simulator such as ROBOGUIDE can preview layout and estimate how one task runs in its model. Production software can organize station observations. Engineers still check version, loads and measurement assumptions, document where the evidence ends, and obtain the assigned release and safety decisions. A good rendering and a short cycle estimate cannot attest that an installed cell is accepted."
+    },
+    {
+      "id": "will-i-need-a-pe-to-design-factory-automation",
+      "question": "Will I need a PE to design factory automation?",
+      "answer": "Some internal product work fits limited state industrial exceptions. If the project includes a reserved engineering deliverable, outside consulting, or use of a protected title, seek the precise rule for the state and role. Texas and California specify different conditions. An employer can maintain internal authorization or customer acceptance requirements independently."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-wages",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET Manufacturing Engineers",
+          "href": "https://www.onetonline.org/link/summary/17-2112.03"
+        },
+        {
+          "label": "O*NET Robotics Engineers",
+          "href": "https://www.onetonline.org/link/summary/17-2199.08"
+        },
+        {
+          "label": "May 2025 OEWS: Industrial Engineers",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=170000&measure=01&occupation=172112&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS: Engineers, All Other",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=170000&measure=01&occupation=172199&year=2025"
+        },
+        {
+          "label": "Federal Student Aid: Comparing financial aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    },
+    {
+      "id": "robotics-and-production-evidence",
+      "title": "Robotics and production evidence",
+      "links": [
+        {
+          "label": "NISTIR 8090: Performance of manufacturing assembly robots",
+          "href": "https://www.nist.gov/publications/measuring-and-representing-performance-manufacturing-assembly-robots"
+        },
+        {
+          "label": "NIST assembly performance metrics",
+          "href": "https://www.nist.gov/el/intelligent-systems-division-73500/robotic-grasping-and-manipulation-assembly/assembly"
+        },
+        {
+          "label": "NIST framework for robot task performance",
+          "href": "https://www.nist.gov/programs-projects/performance-assessment-framework-robotic-systems"
+        },
+        {
+          "label": "FANUC ROBOGUIDE workcell simulation",
+          "href": "https://www.fanucamerica.com/products/software/robot/roboguide"
+        },
+        {
+          "label": "ARM Institute robotics workforce pathways",
+          "href": "https://arminstitute.org/our-work/workforce-development-services/"
+        },
+        {
+          "label": "NIST/SEMATECH process capability",
+          "href": "https://itl.nist.gov/div898/handbook/ppc/section4/ppc46.htm"
+        },
+        {
+          "label": "NIST/SEMATECH Engineering Statistics Handbook",
+          "href": "https://www.nist.gov/programs-projects/nistsematech-engineering-statistics-handbook"
+        },
+        {
+          "label": "NIST robot accuracy and repeatability",
+          "href": "https://www.nist.gov/publications/helping-robots-stay-target"
+        }
+      ]
+    },
+    {
+      "id": "professional-credentials-and-practice-scope",
+      "title": "Professional credentials and practice scope",
+      "links": [
+        {
+          "label": "NCEES licensure",
+          "href": "https://ncees.org/licensure/"
+        },
+        {
+          "label": "California Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act_unannotated.pdf#page=19"
+        },
+        {
+          "label": "California professional engineer applications",
+          "href": "https://www.bpelsg.ca.gov/applicants/appintrope.shtml"
+        },
+        {
+          "label": "Texas board: Engineering practice exemptions",
+          "href": "https://pels.texas.gov/exemptions.html"
+        },
+        {
+          "label": "ASQ Certified Quality Engineer",
+          "href": "https://www.asq.org/cert/quality-engineer"
+        },
+        {
+          "label": "Texas engineering statute",
+          "href": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1001.htm"
+        }
+      ]
+    }
+  ]
+}

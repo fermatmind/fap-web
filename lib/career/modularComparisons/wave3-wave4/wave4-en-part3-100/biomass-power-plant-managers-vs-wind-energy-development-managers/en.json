@@ -1,0 +1,664 @@
+{
+  "pairId": "biomass-power-plant-managers-vs-wind-energy-development-managers",
+  "locale": "en",
+  "title": "Biomass Plant Manager vs. Wind Development Manager: Run a Plant or Develop a Project?",
+  "shortTitle": "Biomass Plant Manager vs. Wind Development Manager",
+  "description": "Compare biomass plant operations and wind project development, including U.S. pay, permits, daily work and entry paths.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A wood-fired plant needs fuel, a staffed shift and a plan for equipment maintenance today. A proposed wind farm may still need land agreements, an interconnection study and permits before construction can begin. A biomass power plant manager coordinates work at an operating facility; a wind energy development manager advances project dependencies toward a construction decision. Both manage budgets and people, but their immediate deliverables are different.",
+    "roleA": {
+      "badgeTitle": "Biomass power plant manager",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Biomass plant manager; operations and maintenance manager",
+      "keywords": "Boiler and turbine operations, fuel supply, shifts, maintenance, safety"
+    },
+    "roleB": {
+      "badgeTitle": "Wind energy development manager",
+      "riasecLabel": "Holland ECI",
+      "aliases": "Wind development manager; renewable project development manager",
+      "keywords": "Site control, permits, interconnection, project budget, construction handoff"
+    },
+    "interviewBoundaryTitle": "Find the responsibility behind the title",
+    "interviewBoundaryQuestions": [
+      "Would I be accountable for an operating plant's shifts and maintenance, or for a proposed project's land, permit and interconnection milestones?",
+      "Which decisions can I make, and which belong to the facility owner, permitting authority or another project team?"
+    ],
+    "riasecBoundaryNote": "Holland labels describe interests to explore. They do not establish competence, qualifications, hiring prospects or suitability for either job."
+  },
+  "topology": {
+    "title": "Two energy projects, two management questions",
+    "summary": "These tracks can exist in the same energy portfolio, but the example does not assume that a biomass plant and a wind project share equipment, permits or staff.",
+    "ariaLabel": "Three biomass operations steps and three wind development steps connected by portfolio reporting and decision review",
+    "leftZoneTitle": "Biomass plant operations",
+    "leftSteps": [
+      {
+        "title": "Review the operating picture",
+        "detail": "Bring together shift reports, fuel supply, equipment status and safety or environmental information. Ask which data require follow-up before treating a report as complete."
+      },
+      {
+        "title": "Coordinate people and work",
+        "detail": "Arrange staffing and maintenance coordination within the facility's procedures. A manager may review a work request, while the assigned and qualified personnel perform the work."
+      },
+      {
+        "title": "Report unresolved issues",
+        "detail": "Provide the facility owner or responsible reviewer with operating results, open items and resource needs. A management summary does not itself authorize a restart or change a permit condition."
+      }
+    ],
+    "centerZoneTitle": "Portfolio-level information",
+    "upperBridge": {
+      "title": "Different project stages",
+      "line1": "An operating plant has historical production and maintenance records.",
+      "line2": "A proposed wind project can have estimates, applications and unresolved agreements rather than operating results."
+    },
+    "lowerBridge": {
+      "title": "Separate preparation from approval",
+      "line1": "Both managers can prepare information and coordinate specialists.",
+      "line2": "Facility decisions, project permits and construction commitments belong to the people or authorities assigned those powers."
+    },
+    "rightZoneTitle": "Wind project development",
+    "rightSteps": [
+      {
+        "title": "Screen a proposed site",
+        "detail": "Organize wind-resource, land-use, access and transmission information. Identify whose land rights, environmental review or engineering input must be confirmed."
+      },
+      {
+        "title": "Track dependencies",
+        "detail": "Coordinate budgets, schedules, permitting, interconnection studies and potential power-purchase arrangements with the relevant specialists and external parties."
+      },
+      {
+        "title": "Prepare the next-stage handoff",
+        "detail": "Document the proposed scope, assumptions, outstanding approvals and commercial questions for a construction or investment review. The schedule is not a permit."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the titles",
+    "summary": "One role is centered on a facility that produces power; the other can spend years coordinating whether and how a proposed wind project can proceed.",
+    "roleAColumn": "Biomass plant manager",
+    "roleBColumn": "Wind development manager",
+    "expandButtonLabel": "Show 4 more rows: entry, conditions, authority and handoff",
+    "collapseButtonLabel": "Hide 4 rows: entry, conditions, authority and handoff",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "An operating review and coordinated plan for staffing, fuel, maintenance and unresolved equipment or compliance questions at an existing plant.",
+        "roleB": "A project development plan with a site, budget, milestone schedule, dependencies and outstanding permit or agreement questions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "workstreams",
+        "dimension": "Workstreams and employers",
+        "roleA": "A plant owner or operations contractor may assign oversight of a wood-fired boiler, steam turbine, fuel yard and maintenance teams.",
+        "roleB": "A renewable developer or utility may assign a portfolio of wind projects, sometimes alongside solar or storage, from site screening to construction handoff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records",
+        "roleA": "Shift logs, work orders, fuel records, boiler and steam readings, distributed control system data and continuous emissions monitoring can support a plant review.",
+        "roleB": "GIS and land-status maps, project schedules, interconnection documents, environmental studies, budget forecasts and power-purchase agreement materials help track project dependencies.",
+        "defaultVisible": true
+      },
+      {
+        "id": "coordination",
+        "dimension": "People and coordination",
+        "roleA": "Coordinate operators, maintenance staff, fuel suppliers, contractors and the owner. A manager may review plant information without personally performing each technical task.",
+        "roleB": "Coordinate land, environmental, engineering, legal, finance and construction specialists, as well as landowners, utilities and permitting agencies.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and progression",
+        "roleA": "Plant management calls for evidence of operations, maintenance, safety and staff coordination. A position may cover one function or the whole plant.",
+        "roleB": "A development manager may need project experience across land, permitting, interconnection and commercial work. One employer's senior posting covers multiple renewable technologies.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working conditions and tradeoffs",
+        "roleA": "An operating facility can require shift coverage, site presence and escalation outside ordinary office hours. Fuel handling, boiler systems and planned outages create concrete coordination pressures; ask who takes overnight calls.",
+        "roleB": "Office analysis can be interrupted by site visits, negotiations, public meetings and changes to a project schedule. Land, permitting or interconnection uncertainty can delay work that has already required substantial effort.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Approval and responsibility",
+        "roleA": "The manager coordinates the plant's assigned work. Personal boiler-operation credentials, facility permits and authority to operate equipment are distinct questions.",
+        "roleB": "The manager can prepare or coordinate an application; the relevant government authority reviews and issues its project permit. An internal milestone is not regulatory approval.",
+        "defaultVisible": false
+      },
+      {
+        "id": "handoff",
+        "dimension": "When evidence is incomplete",
+        "roleA": "Identify the shift, unit, data source and open work item before routing a question to the authorized plant team.",
+        "roleB": "Identify the site, project stage, assumptions, decision owner and outstanding approval before presenting an estimate as ready for review.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "Compare pay, experience and permit boundaries",
+    "summary": "National employee wage distributions, a particular offer, a personal credential and a facility permit answer different questions.",
+    "salaryHeading": "What the national figures can tell you",
+    "salaryBody": "In May 2025, the U.S. annual 10th, 25th, median, 75th and 90th wage percentiles for Industrial Production Managers were $78,000, $98,160, $126,060, $161,880 and $205,520. O*NET uses that broader group as the reference for biomass power plant managers; the figures are not specific to biomass plants. The corresponding figures for Managers, All Other were $74,300, $102,880, $141,900, $186,300 and $238,270. That broader group is the wage reference for wind energy development managers, not a wind-development-only estimate. The distributions overlap, and the two medians do not determine which individual role offers more. These are employee wage estimates across experience levels, not starting, middle-management and senior pay bands. OEWS wage estimates exclude self-employed earnings and do not represent the full value of benefits or overtime premiums. A specific offer can combine guaranteed base pay with a conditional bonus, retirement contributions, health coverage or other benefits. Review each component separately rather than adding a maximum possible incentive to guaranteed salary.\n\nA RES Senior Development Manager posting covers wind, solar and storage and describes work across land, interconnection and permitting. A NAES Altavista biomass plant manager posting lists a $150,000–$209,000 annual base range and eligibility for a performance-based bonus, with extensive leadership experience. These are different employers, locations and roles, not a controlled comparison; hiring status can change.\n\nFor offers in the same labor market and at similar levels, compare guaranteed base pay on the same annual paid-hour basis, then list bonus conditions, benefits, travel reimbursement, on-call expectations and education costs. Ask how the employer places candidates on its grades and what evidence supports advancement: plant size, shift leadership, operating responsibility, project stage, contract scope or prior experience may be relevant to a particular employer's written criteria. If a role mainly transfers numbers between reports, ask whether it includes supervised analysis, ownership of meaningful follow-up and access to the people who make decisions. For a career change, compare net tuition and fees after grants, borrowing costs, paid training and forgone earnings over the same period. Existing plant experience may be useful in development, but it does not automatically provide land, interconnection or permitting experience. Conversely, a development manager moving into plant operations needs to establish the site-specific operating and leadership experience an employer requires.",
+    "certs": [
+      {
+        "name": "Massachusetts steam plant operator or person in charge",
+        "officialScope": "Massachusetts describes a Special Engineer licensing route for a person designated by an owner or user to operate or have charge of a steam plant within that license's scope.",
+        "workplaceBoundary": "A plant manager's title alone does not establish the applicable license class. The equipment, capacity, assigned activity and state requirements determine what must be checked.",
+        "verificationTips": "Ask which steam plant and duties the position covers, and verify the appropriate current license with the state program.",
+        "officialLinks": [
+          {
+            "label": "Massachusetts: Special Operator License",
+            "href": "https://www.mass.gov/how-to/apply-for-special-operator-license-special-to-have-charge-or-operate"
+          }
+        ]
+      },
+      {
+        "name": "Massachusetts clean energy project siting",
+        "officialScope": "Massachusetts' 2026 siting framework distinguishes small onshore wind projects below 25 MW from large projects at or above 25 MW, with different local and Energy Facilities Siting Board processes.",
+        "workplaceBoundary": "This is a project approval process, not a personal license for a wind development manager. Other project requirements and transition conditions must be checked for the actual proposal.",
+        "verificationTips": "Confirm the project size, filing date, current process and responsible authority before treating a milestone as complete.",
+        "officialLinks": [
+          {
+            "label": "Massachusetts: Energy Infrastructure Siting and Permitting Reforms",
+            "href": "https://www.mass.gov/info-details/energy-infrastructure-siting-and-permitting-reforms"
+          }
+        ]
+      },
+      {
+        "name": "South Dakota wind facility siting",
+        "officialScope": "The South Dakota Public Utilities Commission states that wind facilities of 100 MW or more need a commission permit before construction. Small wind projects exceeding 5 MW have a separate advance-notice requirement.",
+        "workplaceBoundary": "A PUC facility permit or notice is not a manager's personal credential. A smaller project outside the commission's siting authority may still face other applicable requirements.",
+        "verificationTips": "Check the facility's capacity, applicable local and state requirements, and the actual docket or permit conditions.",
+        "officialLinks": [
+          {
+            "label": "South Dakota PUC: Wind Energy",
+            "href": "https://puc.sd.gov/energy/Wind/default.aspx"
+          }
+        ]
+      },
+      {
+        "name": "Facility air permit",
+        "officialScope": "EPA explains that Title V operating permits apply to major air pollution sources and certain other sources. The facility and governing requirements determine whether a particular source needs one.",
+        "workplaceBoundary": "A facility air permit is separate from a person’s boiler credential or employer authorization. An individual project’s current conditions must be checked.",
+        "verificationTips": "Identify the actual facility, permitting authority and current permit and amendments.",
+        "officialLinks": [
+          {
+            "label": "EPA: Who has to obtain a Title V permit?",
+            "href": "https://www.epa.gov/title-v-operating-permits/who-has-obtain-title-v-permit"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the actual offers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay",
+        "question": "What are the guaranteed salary, bonus conditions, benefits and paid on-call or travel terms?"
+      },
+      {
+        "label": "Scope",
+        "question": "Which plant systems or project-development workstreams would I manage, and who reviews my decisions?"
+      },
+      {
+        "label": "Preparation",
+        "question": "Which experience, personal credentials or employer-provided training are required for the assigned work?"
+      },
+      {
+        "label": "Schedule",
+        "question": "How are shift escalation, public meetings, site travel and unexpected project delays handled?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: two decisions from one U.S. energy table",
+    "summary": "Choose one track and use one published national table on paper. The assignments are simulated; do not visit a plant, operate equipment or submit an application.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public table: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "EIA Electric Power Annual, Table 1.1",
+        "href": "https://www.eia.gov/electricity/annual/table.php?t=epa_01_01",
+        "note": "2025 and 2024 utility-scale net generation by energy source; figures are national aggregates."
+      }
+    ],
+    "factSummaryHeading": "What the table reports: ",
+    "factSummarySegments": [
+      {
+        "text": "EIA Electric Power Annual Table 1.1 reports U.S. utility-scale net generation in thousand megawatthours. Wood and wood-derived fuels were 31,179 in 2025 and 31,564 in 2024; wind was 461,577 in 2025 and 451,904 in 2024."
+      },
+      {
+        "text": "These are national totals for many facilities, not a particular plant’s output or a proposed wind project’s forecast. The table does not identify a fuel contract, a specific site, permit status, cause of change or actual decision-maker."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: biomass operations review",
+      "instruction": "Calculate the change in wood and wood-derived net generation from 2024 to 2025. List two plant-specific records or contacts needed before applying this national context to an operating facility."
+    },
+    "taskB": {
+      "title": "Track B: wind development review",
+      "instruction": "Calculate the change in wind net generation from 2024 to 2025. List two project-specific inputs or approvals needed before using this national context in a development decision."
+    },
+    "rubricTitle": "Check your selected track",
+    "rubricHeading": "Two common checks and two track checks",
+    "rubricPassRule": "Choose one track and meet both common checks plus both track checks.",
+    "rubricItems": [
+      "Common: identify EIA Table 1.1 as national utility-scale net generation, not a single facility or project.",
+      "Common: preserve the years and thousand-megawatthour unit, and leave causes and approvals unknown.",
+      "Track A: calculate 31,179 minus 31,564 as a decrease of 385 thousand megawatthours.",
+      "Track A: identify two plant-specific records or contacts for an operating review.",
+      "Track B: calculate 461,577 minus 451,904 as an increase of 9,673 thousand megawatthours.",
+      "Track B: identify two project-specific inputs or approvals for development review."
+    ],
+    "sampleAnswerALabel": "Biomass management example: ",
+    "sampleAnswerA": "EIA Table 1.1 shows utility-scale wood and wood-derived net generation changing by 31,179 − 31,564 = −385 thousand megawatthours from 2024 to 2025. This is a national total, not an individual biomass plant’s output. Before applying it to a facility, I would identify that plant’s dated generation record and the person responsible for its fuel-supply records. The table does not explain the change or establish any plant’s current condition, operating approval or fuel agreement. A real facility team must review its own evidence.",
+    "sampleAnswerBLabel": "Wind development example: ",
+    "sampleAnswerB": "EIA Table 1.1 shows utility-scale wind net generation changing by 461,577 − 451,904 = 9,673 thousand megawatthours from 2024 to 2025. This national total is not a forecast for a proposed wind project. Before using it in a project review, I would ask for site-specific wind-resource analysis and the status of interconnection or land rights. The table does not establish why national production changed or show that any project has a permit. A responsible project team must assess those inputs."
+  },
+  "incident": {
+    "title": "A national energy table reaches two management desks",
+    "summary": "Both roles use one EIA national table in a simulated portfolio review. A single paper record passes from one role to the other; it does not imply a shared facility or project.",
+    "triggerLabel": "Public table: ",
+    "triggerBody": "EIA Table 1.1 reports U.S. utility-scale 2025 and 2024 net generation for wood and wood-derived fuels and for wind, in thousand megawatthours.",
+    "triggerCaveat": "National aggregates do not establish a particular plant diagnosis or project forecast. The reviewers and handoff below are simulated; real decision authority is unknown.",
+    "rows": [
+      {
+        "stage": "Frame the plant question",
+        "roleLabel": "Biomass plant manager",
+        "tone": "roleA",
+        "verifiedFacts": "Wood and wood-derived generation is 31,179 in 2025 and 31,564 in 2024, in thousand megawatthours.",
+        "openGaps": "The table does not identify a particular plant, fuel contract or reason for the change.",
+        "actionAndApproval": "In this simulation, the plant manager records the wood row, its national scope and missing local fuel and generation evidence, then passes that same paper record to the wind development manager. This note authorizes no plant action."
+      },
+      {
+        "stage": "Frame the project question",
+        "roleLabel": "Wind development manager",
+        "tone": "roleB",
+        "verifiedFacts": "Wind generation is 461,577 in 2025 and 451,904 in 2024, in thousand megawatthours.",
+        "openGaps": "The table does not contain a proposed site’s wind-resource estimate, interconnection status or permit.",
+        "actionAndApproval": "The simulated wind development manager checks that the received wood figures retain their years and units, adds the wind row and missing site-specific resource and permit evidence to the same record, and sends it to a simulated portfolio review lead. No national number is a site forecast or approval."
+      },
+      {
+        "stage": "Review and return the shared record",
+        "roleLabel": "Simulated portfolio review lead",
+        "tone": "roleA",
+        "verifiedFacts": "Both notes refer to the same EIA national table and retain its units and years.",
+        "openGaps": "The publication names no actual plant or project decision-maker for these simulated assignments.",
+        "actionAndApproval": "In this exercise, the review lead either returns the record for correction or approves the paper summary; only after that simulated approval does a records coordinator send the approved version onward. The real reviewer, actual decision maker and authorized executor are unknown."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Paper review complete",
+    "recoveryAcceptanceCriteria": "The shared paper record retains both EIA rows, national scope, years and units; each local evidence gap remains visible. The simulated lead’s decision and, if approved, the coordinator’s transmission are recorded. No real facility or project action is authorized.",
+    "defenseLayerNote": "National production data provide context, not a plant diagnosis, project forecast or authorization."
+  },
+  "checklist": {
+    "title": "Compare the work and working conditions separately",
+    "summary": "Use these prompts to prepare questions for employers. They do not score aptitude or determine hiring eligibility.",
+    "skillsHeading": "Work to explore",
+    "skillsOptions": [
+      {
+        "id": "plant-review",
+        "track": "roleA",
+        "label": "Review an operating record",
+        "summary": "You want to connect plant readings, fuel information and maintenance questions without losing their units or time period.",
+        "interviewQuestions": [
+          "Which operating records and plant systems would this manager review?"
+        ]
+      },
+      {
+        "id": "plant-coordination",
+        "track": "roleA",
+        "label": "Coordinate shifts and maintenance",
+        "summary": "You want to track staffing, open work and the people responsible for follow-up.",
+        "interviewQuestions": [
+          "Who owns shift escalation, maintenance planning and the final operating decision?"
+        ]
+      },
+      {
+        "id": "wind-dependencies",
+        "track": "roleB",
+        "label": "Map a development project",
+        "summary": "You want to connect site control, environmental review, interconnection and commercial milestones.",
+        "interviewQuestions": [
+          "Which project dependencies would I own, and which are handled by specialist teams?"
+        ]
+      },
+      {
+        "id": "wind-assumptions",
+        "track": "roleB",
+        "label": "Explain a project estimate",
+        "summary": "You want to identify the assumptions and missing decisions behind a proposed energy project.",
+        "interviewQuestions": [
+          "How are energy estimates, risks and unresolved approvals presented to investment and construction teams?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to consider separately",
+    "conditionsOptions": [
+      {
+        "id": "shift-coverage",
+        "label": "Operating coverage",
+        "summary": "An operating plant's staffing and maintenance needs may require escalation beyond ordinary office hours.",
+        "interviewQuestions": [
+          "What shift coverage and on-call responsibilities apply to this position?"
+        ]
+      },
+      {
+        "id": "travel-meetings",
+        "label": "Travel and public meetings",
+        "summary": "A development assignment can include site travel and meetings with landowners or the public.",
+        "interviewQuestions": [
+          "How much travel is expected, and how often are evening meetings scheduled?"
+        ]
+      },
+      {
+        "id": "uncertainty",
+        "label": "Changing schedules",
+        "summary": "A plant outage and a delayed permit affect different deliverables, but both can require a revised plan.",
+        "interviewQuestions": [
+          "How are deadlines changed when equipment, permits or interconnection information are delayed?"
+        ]
+      },
+      {
+        "id": "qualification",
+        "label": "Qualifications and training",
+        "summary": "A facility permit, an individual credential and employer-specific experience are different requirements.",
+        "interviewQuestions": [
+          "Which personal credentials or employer-provided training apply to the actual duties?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would a successful first assignment produce, and who would review it?",
+      "Which decisions can this role make, and which belong to the owner, agency or another team?"
+    ],
+    "crossTrackNote": "Experience with an operating energy facility can inform project discussions, but land rights, interconnection and permitting require their own knowledge. Compare the actual work rather than assuming that one manager title transfers automatically to the other.",
+    "offlinePrintHint": "Save the questions and record each employer's answers beside the job description."
+  },
+  "tools": {
+    "title": "Choose the next tool for your question",
+    "summary": "Choose the entry that fits your decision. You do not need to complete two assessments in sequence.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Holland 60",
+        "tone": "neutral",
+        "title": "Start with work interests",
+        "description": "Explore the activities you may want to learn more about.",
+        "purposeHint": "Useful when you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "Career 94",
+        "tone": "accent",
+        "title": "Consider work-style conditions",
+        "description": "Explore work preferences alongside the actual demands of a role.",
+        "purposeHint": "Useful when the working environment is your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Put two occupations side by side to clarify their outputs and responsibilities.",
+        "purposeHint": "Useful when you already have two alternatives.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Interest worksheet",
+        "tone": "roleB",
+        "title": "Record your next questions",
+        "description": "Turn your research into questions for employers and preparation programs.",
+        "purposeHint": "Useful before an interview or further research.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Biomass power plant managers",
+        "href": "/en/career/jobs/biomass-power-plant-managers"
+      },
+      {
+        "label": "Wind energy development managers",
+        "href": "/en/career/jobs/wind-energy-development-managers"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper portfolio for one management track",
+    "summary": "Choose one track and use public materials to make four short deliverables. These exercises are for exploration: they do not qualify you to operate a plant, conduct field work, submit an application or make a project decision.",
+    "tracks": [
+      {
+        "id": "biomass",
+        "title": "Biomass plant management",
+        "badge": "Operating facility track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's biomass plant manager tasks and the NAES Altavista biomass plant manager description at https://recruiting2.ultipro.com/NAE1000NAES/JobBoard/f858dd65-f751-41a6-add7-7b877e9b6076/OpportunityDetail?opportunityId=ba153d51-88d2-4a9d-a3ce-3c122c68b0c4. Make a one-page map of operations, maintenance, fuel and environmental responsibilities, marking which decisions require a specific employer's authority. Source: https://www.onetonline.org/link/summary/11-3051.04. Check: Name the source for each responsibility and mark actual decision authority unknown."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read EPA's Rapids Energy report, Tables 2-2 and 2-3. Prepare a test-record summary with the date, fuel, heat input, steam-flow units and the report's coal-feed data limitation. Source: https://nepis.epa.gov/Exe/ZyPDF.cgi/P100CGGF.PDF?Dockey=P100CGGF.PDF#page=22. Check: Keep MMBtu/h distinct from Klb/h and state the historical coal-feed data limitation."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the DOE-hosted Menominee biomass utilization study. Sketch a paper flow of biomass fuel, boiler, turbine and district steam use, distinguishing reported design or operating information from any current facility claim. Source: https://www.energy.gov/sites/prod/files/2017/06/f35/menominee-tech-report.pdf. Check: Identify the reported system and period; do not present the paper flow as a current design."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read Maine’s boiler-operator and stationary-steam-engineer law at https://legislature.maine.gov/statutes/32/title32sec15109.html and EPA’s Title V overview at https://www.epa.gov/title-v-operating-permits/who-has-obtain-title-v-permit. Make a two-column comparison of individual licensing and facility air permits. Check: identify the person or source each rule concerns, note that exceptions and the actual plant’s facts matter, and do not treat one authority as the other."
+          }
+        ]
+      },
+      {
+        "id": "wind",
+        "title": "Wind energy development",
+        "badge": "Project development track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the RES development manager posting and DOE's wind project manager career map. Draw a paper dependency map for land, environmental review, interconnection, budget and construction handoff. Source: https://jobs.jobvite.com/resgroup/job/o8N9Bfwp. Check: Identify which dependency belongs to which project phase and leave actual agreements unconfirmed."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the DOE-hosted Owl Ridge collegiate report. Recalculate its gross-to-net annual energy estimate and write a short note identifying the 15% assumed loss and the proposed nature of the project. Source: https://www.energy.gov/sites/default/files/2021-11/uwm-projectdevelopmentreport-2021.pdf#page=9. Check: Show 431,615 × 0.85 = 366,872.75 MWh per year and label this as a proposed estimate."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the South Dakota PUC wind page at https://puc.sd.gov/energy/Wind/default.aspx to compare two simulated projects: 100 MW and 50 MW. Check: identify the PUC permit threshold at 100 MW or more and the separate advance-notice category for projects above 5 MW; mark local requirements and actual filing status as questions, not approvals."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use DOE's land-based wind development guide and the RES posting to prepare a one-page construction-handoff checklist covering site control, permits, interconnection, commercial agreements and the unresolved decision owner. Source: https://www.energy.gov/cmei/systems/career-map-project-manager. Check: Identify at least three review dependencies and mark the actual decision owner unknown."
+          }
+        ]
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between these careers?",
+      "answer": "A biomass plant manager coordinates work at an operating power facility, including the people, fuel, maintenance and records assigned to the role. A wind development manager coordinates the dependencies needed to advance a proposed project, such as land rights, permitting, interconnection and commercial arrangements. Both manage people and budgets, but one operating review cannot substitute for the other project's approval process."
+    },
+    {
+      "id": "pay",
+      "question": "Which role pays more, and how should I compare offers?",
+      "answer": "The May 2025 national medians were $126,060 for Industrial Production Managers and $141,900 for Managers, All Other, the broader groups used as references for the respective specialties. Neither figure is specific to its named specialty, and the distributions overlap. Compare guaranteed base salary, bonus conditions, benefits, paid hours, on-call expectations and travel separately. Ask how the employer grades plant scope, shift leadership, project stage, contracts and relevant experience, and how progression is reviewed. If an assignment is mostly report transfer, ask whether it includes supervised analysis and responsibility for meaningful follow-up. Compare offers in the same market at similar levels on the same annual paid-hour basis, including preparation and travel costs."
+    },
+    {
+      "id": "entry",
+      "question": "Can plant operations experience help me enter wind development?",
+      "answer": "Yes, as relevant energy-industry experience, but it does not automatically establish experience in land acquisition, interconnection, environmental permitting or project finance. Compare your operating and management record with the actual development posting, then identify the project workstreams where you need supervised experience or further study."
+    },
+    {
+      "id": "permit",
+      "question": "Does a wind development manager issue the project permit?",
+      "answer": "No. A manager can coordinate an application and its supporting work, but the applicable government authority makes the permit decision. Massachusetts and South Dakota use different project-size thresholds and processes, so check the particular project and current rules."
+    },
+    {
+      "id": "boiler",
+      "question": "Does every biomass plant manager need the same boiler license?",
+      "answer": "No single title establishes the answer. Massachusetts identifies a licensing route for a person designated to operate or have charge of a steam plant within the relevant scope. The plant, equipment, duties and applicable license class must be checked; a facility's air permit is a separate matter."
+    },
+    {
+      "id": "conditions",
+      "question": "Which role involves more time on site?",
+      "answer": "The answer depends on the assignment. A biomass operations manager may need to coordinate an operating facility and its shifts, while a development manager may combine office work with project travel, landowner discussions and public meetings. Ask each employer for the expected site schedule, travel and on-call arrangements."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can AI help with in these careers in 2026?",
+      "answer": "A named tool can help query energy data, but it does not make the manager's decision. ABB's March 2026 announcement describes an EMS Copilot that lets users ask questions about energy usage, emissions drivers, costs and equipment performance. That vendor description does not prove that a particular biomass plant or wind development team uses it, or that it improves their results. A responsible person still needs to check the source data, assumptions, permissions and review process before using an output in an operating or project decision."
+    },
+    {
+      "id": "try",
+      "question": "How can I explore these careers without visiting a site?",
+      "answer": "Use EIA Electric Power Annual Table 1.1 on paper. In the biomass track, calculate the change in national wood and wood-derived generation and identify facility records needed for an operating review. In the wind development track, calculate the change in national wind generation and identify site-specific project inputs. Neither national total is a plant diagnosis, a project forecast or an approval."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-pay",
+      "title": "Occupation profiles and national wages",
+      "links": [
+        {
+          "label": "O*NET: Biomass Power Plant Managers",
+          "href": "https://www.onetonline.org/link/summary/11-3051.04",
+          "note": "Occupation tasks, reported titles and role scope."
+        },
+        {
+          "label": "O*NET: Wind Energy Development Managers",
+          "href": "https://www.onetonline.org/link/summary/11-9199.10",
+          "note": "Occupation tasks and project-development scope."
+        },
+        {
+          "label": "O*NET: Biomass manager wage reference",
+          "href": "https://www.onetonline.org/link/localwages/11-3051.04",
+          "note": "May 2025 BLS national percentiles for Industrial Production Managers, a broader group."
+        },
+        {
+          "label": "O*NET: Wind development manager wage reference",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.10",
+          "note": "May 2025 BLS national percentiles for Managers, All Other, a broader group."
+        }
+      ]
+    },
+    {
+      "id": "paper-records",
+      "title": "Historical and proposed project records",
+      "links": [
+        {
+          "label": "EIA Electric Power Annual Table 1.1",
+          "href": "https://www.eia.gov/electricity/annual/table.php?t=epa_01_01",
+          "note": "2025 and 2024 national utility-scale net generation by source; thousand megawatthours."
+        },
+        {
+          "label": "EPA: Biomass co-firing at Rapids Energy",
+          "href": "https://nepis.epa.gov/Exe/ZyPDF.cgi/P100CGGF.PDF?Dockey=P100CGGF.PDF#page=22",
+          "note": "Table 2-2 PDF page 22 / printed 2-5; the report discusses invalid coal-feed-rate data and the derived blend."
+        },
+        {
+          "label": "DOE: Owl Ridge collegiate wind development report",
+          "href": "https://www.energy.gov/sites/default/files/2021-11/uwm-projectdevelopmentreport-2021.pdf#page=9",
+          "note": "A proposed collegiate project with a modeled gross-to-net annual energy estimate."
+        },
+        {
+          "label": "DOE: Menominee biomass utilization study",
+          "href": "https://www.energy.gov/sites/prod/files/2017/06/f35/menominee-tech-report.pdf",
+          "note": "Historical biomass combined heat and power system and district steam context."
+        }
+      ]
+    },
+    {
+      "id": "permit-boundaries",
+      "title": "State and facility permit boundaries",
+      "links": [
+        {
+          "label": "Massachusetts: Special Operator License",
+          "href": "https://www.mass.gov/how-to/apply-for-special-operator-license-special-to-have-charge-or-operate",
+          "note": "Personal steam-plant operation or charge within the described licensing scope."
+        },
+        {
+          "label": "Massachusetts: Energy Infrastructure Siting and Permitting Reforms",
+          "href": "https://www.mass.gov/info-details/energy-infrastructure-siting-and-permitting-reforms",
+          "note": "2026 small and large clean energy facility definitions and review processes."
+        },
+        {
+          "label": "South Dakota PUC: Wind Energy",
+          "href": "https://puc.sd.gov/energy/Wind/default.aspx",
+          "note": "Wind facility siting and notice thresholds."
+        },
+        {
+          "label": "EPA: Who has to obtain a Title V permit?",
+          "href": "https://www.epa.gov/title-v-operating-permits/who-has-obtain-title-v-permit",
+          "note": "Facility air-permit applicability differs from individual credentials."
+        }
+      ]
+    },
+    {
+      "id": "employers-and-careers",
+      "title": "Employer and career examples",
+      "links": [
+        {
+          "label": "NAES: Altavista Biomass Plant Manager",
+          "href": "https://recruiting2.ultipro.com/NAE1000NAES/JobBoard/f858dd65-f751-41a6-add7-7b877e9b6076/OpportunityDetail?opportunityId=ba153d51-88d2-4a9d-a3ce-3c122c68b0c4",
+          "note": "Virginia senior biomass plant manager salary, scope and bonus eligibility; hiring status may change."
+        },
+        {
+          "label": "RES: Senior Development Manager",
+          "href": "https://jobs.jobvite.com/resgroup/job/o8N9Bfwp",
+          "note": "A renewable development role spanning wind, solar and storage; individual responsibilities are employer-specific."
+        },
+        {
+          "label": "DOE: Wind Project Manager Career Map",
+          "href": "https://www.energy.gov/cmei/systems/career-map-project-manager",
+          "note": "Wind project construction coordination and handoff context."
+        },
+        {
+          "label": "DOE: Land-Based Wind Economic Development Guide",
+          "href": "https://www.energy.gov/cmei/systems/windexchange/land-based-economic-development-guide",
+          "note": "Project development, permitting, grid connection and community context."
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI product example",
+      "links": [
+        {
+          "label": "ABB: Generative AI in Energy Management System",
+          "href": "https://new.abb.com/news/detail/134577/abb-adds-generative-ai-capabilities-to-abb-ability-energy-management-system-to-accelerate-operational-insights",
+          "note": "March 30, 2026 vendor announcement describing natural-language queries of industrial energy data; not evidence of adoption or measured outcomes in these two occupations."
+        }
+      ]
+    }
+  ]
+}

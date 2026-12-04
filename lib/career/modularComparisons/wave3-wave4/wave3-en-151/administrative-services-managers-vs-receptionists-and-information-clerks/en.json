@@ -1,0 +1,649 @@
+{
+  "pairId": "administrative-services-managers-vs-receptionists-and-information-clerks",
+  "locale": "en",
+  "title": "Administrative Services Managers vs. Receptionists and Information Clerks: Fix the Front Desk or Work the Front Desk?",
+  "shortTitle": "Administrative Services Managers vs. Receptionists and Information Clerks",
+  "description": "Compare managing an office service with handling each visitor, call and appointment. See U.S. wages, entry routes and a five-minute desk exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Two visitors arrive together and the phone starts ringing. The receptionist needs to help the people in front of them, and the administrative services manager needs to find out why the same queue keeps forming. Choose reception if you like moving a conversation toward a clear next action while the day is unfolding. Choose administrative services if you want to own a repeatable procedure, staffing plan or support budget over several cycles. The two can work close together and face different problems. A front desk worker feels how confusing a procedure is within minutes; a manager has to turn that observation into a change other shifts can use.",
+    "roleA": {
+      "badgeTitle": "Administrative Services Managers",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Administrative director, administrative coordinator",
+      "keywords": "Coverage roster, office services, records, escalation procedure"
+    },
+    "roleB": {
+      "badgeTitle": "Receptionists and Information Clerks",
+      "riasecLabel": "Holland CES",
+      "aliases": "Receptionist, front desk receptionist",
+      "keywords": "Visitor log, appointment calendar, telephone routing, host confirmation"
+    },
+    "interviewBoundaryTitle": "Locate the decision in a working day",
+    "interviewBoundaryQuestions": [
+      "When the desk has a recurring service problem, who can change staff coverage or approve a new procedure?",
+      "If a host is unavailable, what can I tell a guest, what does the visitor log retain, and who handles access exceptions?"
+    ],
+    "riasecBoundaryNote": "The Holland letters come from FermatMind’s interest vector. Conventional and Enterprising interests appear in both badges in different order. Use them to discuss whether the work sounds engaging, then verify your skills and the hiring criteria with a separate check."
+  },
+  "topology": {
+    "title": "Turn one desk visit into a service improvement",
+    "summary": "A visitor log records a specific interaction; a coverage roster sets out who is available to handle it. The receptionist can report that the assigned host never answered. The administrative manager can redesign the backup route and test whether it works at a different hour. Build the service-level target around an observable step, such as the time to notify a host. An acknowledgment target can fit work the desk controls, while a resolution promise may depend on staff in another department.",
+    "ariaLabel": "Visitors reach an owner and the manager reviews the procedure using anonymized patterns",
+    "leftZoneTitle": "Service management",
+    "rightZoneTitle": "Front desk",
+    "centerZoneTitle": "One service queue",
+    "upperBridge": {
+      "title": "What the desk gets",
+      "line1": "Coverage roster",
+      "line2": "Current escalation procedure"
+    },
+    "lowerBridge": {
+      "title": "What management gets",
+      "line1": "Recurring reason codes",
+      "line2": "Wait and exception patterns"
+    },
+    "leftSteps": [
+      {
+        "title": "Set coverage",
+        "detail": "Assign staff to known peaks."
+      },
+      {
+        "title": "Publish guidance",
+        "detail": "Give the desk a clear route for exceptions."
+      },
+      {
+        "title": "Review the pattern",
+        "detail": "Compare the trial with the prior period."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Clarify the request",
+        "detail": "Find the correct host, service or department."
+      },
+      {
+        "title": "Route or hand off",
+        "detail": "Give the next step and record the status."
+      },
+      {
+        "title": "Log the friction",
+        "detail": "Preserve enough context for a follow-up."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Three types of front desk and the work behind them",
+    "summary": "Look at what the employer calls a finished interaction: directing a visitor, completing a check-in or connecting them with the employee who can decide. Then look at what the manager is responsible for changing. Measure the service policy against the point where it actually breaks.",
+    "roleAColumn": "Administrative Services Managers",
+    "roleBColumn": "Receptionists and Information Clerks",
+    "expandButtonLabel": "Show 3 more rows: Entry and progression, Authority over exceptions, Calendar and industry",
+    "collapseButtonLabel": "Hide Entry and progression, Authority over exceptions, Calendar and industry",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "Corporate or campus lobby",
+        "roleA": "Set rules for coverage, location changes, onboarding and host notification. Check whether the office has a relief person during meetings and lunch. If appointments and walk-ins share space, work with whoever controls access and space to clarify what each employee can decide.",
+        "roleB": "Check the appointment and call the host, give directions and update the visitor log as the building requires. When the schedule has a mismatch, offer the next service step without showing another person's booking or committing to access that the assigned host or security team controls.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Care or service desk",
+        "roleA": "Organize staff coverage, accessible communication, privacy-conscious processes and referrals across the locations the role supports. A clinic may use a different job family for clinical intake and medical records. Keep the manager’s office-service remit clear when you read a health employer’s posting.",
+        "roleB": "Route patient or visitor questions to the right service. Covered health settings may permit incidental disclosures under safeguards, as HHS illustrates with limited sign-in sheets. Follow the employer’s approved fields, keep clinical judgments with clinical staff and avoid putting reasons for a visit on a public sign-in list.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Public information",
+        "roleA": "Design how a state, city or campus information service hands off questions outside its remit. Map exactly who interprets program requirements. Publish a plain-language referral and an alternate contact so staff can keep the visitor moving when a particular employee is away.",
+        "roleB": "Explain public directions, appointments and the relevant contact using current approved information. A public lobby and a controlled work area can use different procedures. An information employee can direct a person to the decision desk while the designated authority decides the application or the access request.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Tools at the desk",
+        "roleA": "Use a coverage roster, ticket dashboard, procedure register and room or appointment reports. For trend analysis, group cases by reason code and comparable period. As service owner, check definitions and review whether a repeated issue is caused by volume, unclear instructions or a missing escalation owner.",
+        "roleB": "Use the appointment calendar, switchboard or call-routing screen, visitor log and contact directory. A quick desk reference should tell you where to send an unbooked visitor or when to request auxiliary aids from the designated staff member. A booking in the calendar is a record of an appointment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Conditions that change the decision",
+        "roleA": "Service redesign can require planned analysis plus unpredictable escalations across shifts or sites. Billing disputes, a failed phone route or relief cover can compete for the same afternoon. If you need clear off-duty time, inspect who carries escalations next and how coverage works when one manager is away.",
+        "roleB": "A face-to-face station may offer less control over short breaks and concentration time than a back-office role. Keep the emotional effort of a difficult visitor separate from the time physically spent at the desk. Ask for the actual relief, weekend or evening coverage rules and who steps in if the interaction escalates.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "Entry and progression",
+        "roleA": "BLS lists a bachelor’s and related experience as typical preparation. Give an example in which you used desk evidence to propose a change, got it reviewed, helped implement it and measured a result. Job families differ when the employer expects a service team lead versus multi-site responsibilities.",
+        "roleB": "BLS describes a high school diploma or equivalent and short-term training as a typical entry pattern. Demonstrate a correct handoff on a conflicting appointment, clear phone writing and the willingness to consult a current policy. Some employer screens add a specific scheduling platform, language or service background.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Authority over exceptions",
+        "roleA": "The office manager can prepare a local procedure but may need sign-off from security, a building office, accessibility staff or the service sponsor. Write out which categories can be delegated to the desk and which must return to the policy owner.",
+        "roleB": "Reception staff can record that an appointment or request could not be confirmed. Follow the prescribed fallback rather than using a desk log to make a decision about building access, medical priority or eligibility. When a supervisor takes over, preserve the time and status in the approved record.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "Calendar and industry",
+        "roleA": "Beginning-of-term arrivals, seasonal programs and changes in office occupancy can alter service demand. Compare which events the manager can plan for and which are handled through named backups. At a larger workplace, identify whether the scope is only front office support or includes records, mail or other central services.",
+        "roleB": "At an event-facing desk, opening hours can follow the venue. In care, coverage may follow appointment hours. In a corporate lobby, building hours and busy visiting windows can differ. Verify the actual workweek and which other tasks the employer adds when the desk is quiet.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A full lobby and an unreachable host",
+    "summary": "In a simulated professional office, a workshop and two individual meetings begin within fifteen minutes of each other. A host did not assign a backup, and the hall sign names a meeting room that is no longer being used. A visitor makes a communication request the desk needs to route.",
+    "triggerLabel": "What the desk knows: ",
+    "triggerBody": "Arrival volumes rise while the new room number is missing from the printed sign. The desk can notify staff and assist visitors while the office manager investigates a repeat issue.",
+    "triggerCaveat": "The simulated site uses an accessibility coordinator and a separate decision owner for admission. DOJ guidance explains the effective-communication objective and relevant factors; the site supplies the actual staff routing and follow-up.",
+    "rows": [
+      {
+        "stage": "Keep the visit moving",
+        "roleLabel": "Receptionist",
+        "tone": "roleB",
+        "verifiedFacts": "Which contacts were tried, which room versions differ and which people are still waiting.",
+        "openGaps": "The alternate host and the right routing for the communication request.",
+        "actionAndApproval": "Explain the current wait and route the access or aid request through the recognized owner. Keep sensitive information out of the shared queue view."
+      },
+      {
+        "stage": "Fix the repeat cause",
+        "roleLabel": "Administrative services manager",
+        "tone": "roleA",
+        "verifiedFacts": "The desk timestamps and meeting notices identify a point of failure at overlap.",
+        "openGaps": "Whether a room feed, unclear host policy or staffing hole created the queue.",
+        "actionAndApproval": "Propose a backup contact and updated room instructions. Send changes concerning admission and assistance to the owners of those policies for review."
+      },
+      {
+        "stage": "Check the next session",
+        "roleLabel": "Desk lead and service owner",
+        "tone": "roleA",
+        "verifiedFacts": "The corrected notice and staged backup can be checked before opening.",
+        "openGaps": "Whether staff on another shift received the change and can use it.",
+        "actionAndApproval": "Have the authorized manager publish the procedure, verify the revised signage, and compare acknowledgments under comparable appointment load."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A usable close leaves the next shift a clear route",
+    "recoveryAcceptanceCriteria": "Keep one dated procedure, one backup route for unconfirmed appointments and one owner for requests requiring additional help. Reconcile the published room and booking calendar first. Verify at the next overlap that a visitor can get an acknowledgment and that a desk worker can locate the correct owner without exposing someone else’s appointment.",
+    "defenseLayerNote": "The New York OGS public building example separates agency preapproval, check-in and identification from the rest of the visitor process. In California, public Capitol visits have their own published instructions. These examples show what a clear visitor policy can document. The desk's actual authority depends on the employer and location."
+  },
+  "payAndCerts": {
+    "title": "The wage gap compares management with a front-line occupation",
+    "summary": "Employee wage estimates capture different levels of responsibility and preparation. Compare short-term access to paid work with the longer path to owning office-wide service outcomes.",
+    "salaryHeading": "U.S. wages and offer terms",
+    "salaryBody": "The receptionist 90th percentile is below the administrative services manager 10th percentile in the national table. The May 2025 national BLS OEWS annual values, in order from the 10th, 25th and 50th to the 75th and 90th percentiles, were Administrative Services Managers (SOC 11-3012) at $67,100, $86,460, $114,130, $157,420, $207,720 and Receptionists and Information Clerks (SOC 43-4171) at $28,760, $33,960, $38,010, $45,130, $49,950. Both are exact detailed SOC rows for one period and market in USD per year, with no proxy needed. Those thresholds can be subtracted as a national description. OEWS covers employees and reports straight-time gross wages; overtime premiums, employer benefits and self-employment are outside the comparison. Annualized wages do not guarantee a particular number of paid hours.\n\nReception jobs may use an hourly schedule or a posted grade. Add eligible differentials, extra hours and pay for required handover time according to the actual written terms. Covered nonexempt employees have federal overtime rules, and local rules can differ. Management offers can be salary bands with grade progression, merit or target bonus provisions. The label manager alone does not determine federal exemption status, and a posted top step requires the employer’s progression rules.\n\nFor offers, compare guaranteed paid hours and weeks, premiums, employer health contributions, commute and the cost of covering off-hours. A desk job can begin generating wages before a degree route. For the degree, separate net school cost from borrowing and use an actual aid offer. Count foregone earnings and payroll start dates through year five, including a paid apprenticeship only when a real registered program is available. A formal apprenticeship is neither the standard entry condition for reception nor a prerequisite for this management role. Similar on-the-job training can have a very different cash effect if the employer funds it.",
+    "certs": [
+      {
+        "name": "Hiring preparation",
+        "officialScope": "BLS typical entry education is a labor-market description, with a different baseline for reception and management.",
+        "workplaceBoundary": "An employer may impose an exam, a qualification screen or an experience requirement. That establishes a hiring rule for its own job.",
+        "verificationTips": "Compare education equivalencies in a posting with what the role asks you to own.",
+        "officialLinks": [
+          {
+            "label": "BLS Employment Projections Table 1.2",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+            "note": "Use the cited SOC rows for education and related experience categories."
+          },
+          {
+            "label": "BLS Receptionists handbook",
+            "href": "https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm",
+            "note": "Work Environment and How to Become One."
+          },
+          {
+            "label": "BLS Administrative Services Managers handbook",
+            "href": "https://www.bls.gov/ooh/management/administrative-services-managers.htm",
+            "note": "Duties, environments and entry preparation."
+          }
+        ]
+      },
+      {
+        "name": "Public building procedures",
+        "officialScope": "New York OGS and public California Capitol materials describe their visitor rules in their named settings.",
+        "workplaceBoundary": "Admitting a visitor depends on policy and designated authority. A reception job title or badge is no substitute for that assignment.",
+        "verificationTips": "Check the current instructions at the location and name who can approve a change to the script.",
+        "officialLinks": [
+          {
+            "label": "New York OGS 110 State Street visitor page",
+            "href": "https://ogs.ny.gov/node/12351",
+            "note": "Visitor directions and check-in at the named building."
+          },
+          {
+            "label": "California State Capitol Museum visitor information",
+            "href": "https://capitolmuseum.ca.gov/visiting-the-capitol/?section=hours",
+            "note": "Official information for the public visitor setting."
+          }
+        ]
+      },
+      {
+        "name": "Effective communication and privacy",
+        "officialScope": "DOJ guidance describes auxiliary aids and services under the ADA. HHS describes permitted incidental disclosures with safeguards in covered settings.",
+        "workplaceBoundary": "These are service obligations in their respective scope. Employer procedures determine how front desk staff route help and which information they can use.",
+        "verificationTips": "Find the approved service route, escalation owner and privacy fields before rehearsing an actual workflow.",
+        "officialLinks": [
+          {
+            "label": "U.S. Department of Justice effective communication guidance",
+            "href": "https://www.ada.gov/resources/effective-communication/",
+            "note": "Auxiliary aids and services, context and effective communication."
+          },
+          {
+            "label": "HHS incidental uses and disclosures guidance",
+            "href": "https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/incidental-uses-and-disclosures/index.html",
+            "note": "Limited sign-in or calling names, reasonable safeguards, and scope."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about time, training and first ownership",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Payable schedule",
+        "question": "Which hours are guaranteed, and how are breaks, closeout and extra coverage treated?"
+      },
+      {
+        "label": "Grade",
+        "question": "Does a move into lead or manager level require staff oversight, budgeting or service change ownership?"
+      },
+      {
+        "label": "Evidence",
+        "question": "Could a receptionist join a review of recurring delays or help test a revised script?"
+      },
+      {
+        "label": "Desk coverage",
+        "question": "Which on-site and off-site responsibilities appear on the actual published roster?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Skills to build and demands to live with",
+    "summary": "Give each option its own yes or no. Strong visitor skills cannot make an unsustainable schedule workable, and a flexible schedule cannot replace good service design.",
+    "skillsHeading": "Skills to practice",
+    "conditionsHeading": "Conditions to verify",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "track": "roleA",
+        "label": "Measure a recurring delay",
+        "summary": "Count a named stage with a comparable period and denominator.",
+        "interviewQuestions": [
+          "Which operational measure can this role change?"
+        ]
+      },
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Write a procedure others can follow",
+        "summary": "Assign one backup, one decision owner and an observable close.",
+        "interviewQuestions": [
+          "Who reviews the desk procedure when workflow changes?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Give an accurate redirect",
+        "summary": "Summarize what the guest needs and name the destination without sharing another appointment.",
+        "interviewQuestions": [
+          "How do you test directory and calendar changes?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Keep the interaction record brief",
+        "summary": "Write an event, owner and next action in the approved fields.",
+        "interviewQuestions": [
+          "Which fields would you omit from a visible sign-in log?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "condition-0",
+        "track": "roleA",
+        "label": "Expect interruptions across services",
+        "summary": "Budget time for review while another site is handling an escalation.",
+        "interviewQuestions": [
+          "Who answers field calls when I work on a records or coverage project?"
+        ]
+      },
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Know the service boundary",
+        "summary": "Find out whether responsibility stops at the lobby or includes facilities, mail or records.",
+        "interviewQuestions": [
+          "Which services report directly to my job?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Sustain public-facing attention",
+        "summary": "Check relief and recovery time across blocks with continuous public contact.",
+        "interviewQuestions": [
+          "Who takes calls during an in-person queue or a break?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleB",
+        "label": "Verify physical and schedule demands",
+        "summary": "Ask about standing, rotating sites and hours for the specific desk.",
+        "interviewQuestions": [
+          "Could I see a typical week and the relief arrangement?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "When the desk has a recurring service problem, who can change staff coverage or approve a new procedure?",
+      "If a host is unavailable, what can I tell a guest, what does the visitor log retain, and who handles access exceptions?"
+    ],
+    "crossTrackNote": "A front desk background becomes management evidence when you can trace a repeated issue through an approved change and a measured result. Bring a redacted before-and-after script alongside any calendar or customer-service examples.",
+    "offlinePrintHint": "Print the questions or keep them beside the posting and your work sample."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try one lobby decision in five minutes",
+    "summary": "Choose the service management or desk track. Work from the named building’s public check-in policy and the complete invented timeline below. Provide a short written handoff. The simulation has its own approval rules and uses no actual visitor information.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "New York visitor policy reference: ",
+    "factSummaryHeading": "Offline queue and coverage card: ",
+    "publicLinks": [
+      {
+        "label": "New York OGS 110 State Street visitor page",
+        "href": "https://ogs.ny.gov/node/12351",
+        "note": "Visitor directions and check-in at the named building."
+      }
+    ],
+    "showPublicLinkNotes": true,
+    "factSummary": "The public New York building page describes advance approval by an agency representative and photo identification for visitors age 17 or older. See the Visitors section. The simulated desk instead uses two independently defined statuses: host confirmed means send to the receptionist’s appointed waiting point, and otherwise the guest stays in the lobby. Only the designated security coordinator may approve access.\n\nOn May 14, desk log version 1 shows three arrivals at 9:00. At 9:05, host N confirmed guest 04; host L did not reply for guest 05; guest 06 is a walk-in and needs help understanding the desk instructions. The approved alternate host list for the next shift is missing. The desk lead can route a communication request to the accessibility coordinator. The office manager proposes roster changes and the service sponsor approves them.",
+    "taskA": {
+      "title": "Service management track",
+      "instruction": "Draft a coverage correction for the next shift. Calculate how many arrivals have no confirmed host, explain the missing roster decision and state what desk test would verify that the new route works."
+    },
+    "taskB": {
+      "title": "Reception track",
+      "instruction": "Write three status lines and the immediate service next steps. Use visitor numbers, keep the accessibility request with its designated owner, and specify who can approve access."
+    },
+    "rubricTitle": "Check the record you would leave",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose one track and meet both common checks plus the two checks for your track.",
+    "rubricItems": [
+      "Common: Use the three arrivals and the 9:05 check from version 1.",
+      "Common: Preserve the distinction between host confirmation and access approval.",
+      "Track A: Count two of three without confirmed hosts and route a coverage change to the sponsor.",
+      "Track A: Specify a verification that uses the new backup during the next shift.",
+      "Track B: Handle each of 04, 05 and 06 at the correct waiting status.",
+      "Track B: Route the communication request to accessibility and admission to security."
+    ],
+    "sampleAnswerALabel": "Track A sample coverage note: ",
+    "sampleAnswerBLabel": "Track B sample desk note: ",
+    "sampleAnswerA": "Version 1 at 9:05 shows two of the three arrivals without a confirmed host. The one confirmed appointment does not grant admission. I will draft a next-shift coverage change for the service sponsor that identifies a backup for unanswered or walk-in requests and leaves accessibility and admission with their assigned owners. During the next shift, have the desk lead rehearse both types of inquiry and log whether staff can identify and reach the backup from the approved roster.",
+    "sampleAnswerB": "At the 9:05 check of version 1, 04 has a confirmed host and goes to the appointed waiting point. 05 stays in the lobby while I retry the host or seek the approved alternate. 06 is a walk-in and stays in the lobby while I route their communication request through the desk lead to the accessibility coordinator. All three entries remain separate. Only the security coordinator can authorize access, regardless of whether a host has responded."
+  },
+  "tools": {
+    "title": "Find the question that would change your choice",
+    "summary": "The first useful result can be a better question about a job you can already picture.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore whether direct service or organizing its procedures sounds more attractive.",
+        "purposeHint": "Use the interest categories to prioritize one kind of task.",
+        "ctaLabel": "Explore interest areas",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Compare your response to public contact, interruption and responsibility across shifts.",
+        "purposeHint": "Use the work-style prompts to define a working condition you want to check.",
+        "ctaLabel": "Review my work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare two roles",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Choose another career pair",
+        "description": "Set a receptionist role against office coordination or administrative management.",
+        "purposeHint": "Use the two slots once you have named roles on a shortlist.",
+        "ctaLabel": "Choose two roles",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record interview actions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Capture a question about relief, escalation or training before the interview.",
+        "purposeHint": "Take a short list you can refer to when talking with the desk lead.",
+        "ctaLabel": "Record a question",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Open each career profile",
+    "profileLinks": [
+      {
+        "label": "Administrative Services Managers",
+        "href": "/en/career/jobs/administrative-services-managers"
+      },
+      {
+        "label": "Receptionists and Information Clerks",
+        "href": "/en/career/jobs/receptionists-and-information-clerks"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How do I compare pay for a day desk, a late desk and a service lead?",
+      "answer": "Use the fixed schedule as the foundation. A front desk offer can add a time-specific premium while a lead grade might carry a service-team responsibility or a step plan. Keep conditional amounts in a separate column. Ask which measured responsibility changes the grade, especially relief coordination, staff training or an approved procedure. Beware of an upgrade in title that adds handoffs while leaving you with only call transfers and schedule entry. Compare matched local offers using the same paid weeks, premiums supported by the posted schedule, required on-site time, transport and actual benefits. The remaining lifestyle difference belongs beside the cash figure."
+    },
+    {
+      "id": "move",
+      "question": "Does reception work count as management experience?",
+      "answer": "It can supply evidence of staffing or service improvement if you owned part of a measurable change. A manager can verify an example that names the repeated problem, approval owner, new procedure and observed result. Service experience is valuable on its own. A portfolio that preserves the management decision makes the transition visible to someone who did not work at your desk."
+    },
+    {
+      "id": "privacy",
+      "question": "What do I do if a visitor asks for another person’s schedule?",
+      "answer": "Use approved contact or referral options, then handle the person’s own need. The desk’s ability to see an appointment does not establish a reason to disclose it. Record only what the organization allows you to retain and hand off a restricted matter to the designated owner."
+    },
+    {
+      "id": "career",
+      "question": "Which role is easier to enter without a four-year degree?",
+      "answer": "Front-line receptionist jobs have a lower typical formal preparation threshold in the national handbook. The specific job can require data entry, scheduling skills or a civil-service hiring condition. Administrative management hiring can treat experience and supervisory results as essential. Compare entry openings by actual prerequisites and build a sample matching the role’s central handoff."
+    },
+    {
+      "id": "care",
+      "question": "Is medical reception the same job as clinical intake?",
+      "answer": "A posting can contain duties from both. Scheduling and routing are visible reception tasks. Deciding clinical urgency or changing a care instruction belongs to the clinical team and the employer’s procedure. Ask how a front desk handles urgent symptoms, restricted information and requests for a clinician."
+    },
+    {
+      "id": "automation",
+      "question": "What can booking and phone tools handle in 2026?",
+      "answer": "Booking software can expose appointments according to configured lead time and availability. A call tree can route a known request, and office reporting can count repeated reason codes. A person needs to check a failed referral, respond to a communication request and decide whether to publish a change to hours or coverage. An automated response that gives the wrong destination should have an obvious way back to a person."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "U.S. occupations and wage methodology",
+      "links": [
+        {
+          "label": "O*NET occupation tasks, 11-3012.00",
+          "href": "https://www.onetonline.org/link/summary/11-3012.00",
+          "note": "Tasks, reported titles, preparation and work setting."
+        },
+        {
+          "label": "BLS wage data in O*NET, 11-3012.00",
+          "href": "https://www.onetonline.org/link/localwages/11-3012.00",
+          "note": "Annual wage table, United States row, May 2025 national estimates, 10th through 90th percentiles."
+        },
+        {
+          "label": "O*NET occupation tasks, 43-4171.00",
+          "href": "https://www.onetonline.org/link/summary/43-4171.00",
+          "note": "Tasks, reported titles, preparation and work setting."
+        },
+        {
+          "label": "BLS wage data in O*NET, 43-4171.00",
+          "href": "https://www.onetonline.org/link/localwages/43-4171.00",
+          "note": "Annual wage table, United States row, May 2025 national estimates, 10th through 90th percentiles."
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Concepts and wage inclusions and exclusions."
+        },
+        {
+          "label": "BLS percentile wage guidance",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentile interpretation and annualization."
+        },
+        {
+          "label": "BLS Employment Projections Table 1.2",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Use the cited SOC rows for education and related experience categories."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Total costs, grants and scholarships, and the separate treatment of loans."
+        },
+        {
+          "label": "DOL Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program",
+          "note": "Paid job, training and progressive wages for actual registered programs."
+        },
+        {
+          "label": "DOL federal overtime guidance",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay",
+          "note": "Covered, nonexempt employee rules and regular rate."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Work settings, rules and original materials",
+      "links": [
+        {
+          "label": "BLS Administrative Services Managers handbook",
+          "href": "https://www.bls.gov/ooh/management/administrative-services-managers.htm",
+          "note": "Duties, environments and entry preparation."
+        },
+        {
+          "label": "BLS Receptionists handbook",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm",
+          "note": "Work Environment and How to Become One."
+        },
+        {
+          "label": "U.S. Department of Justice effective communication guidance",
+          "href": "https://www.ada.gov/resources/effective-communication/",
+          "note": "Auxiliary aids and services, context and effective communication."
+        },
+        {
+          "label": "New York OGS 110 State Street visitor page",
+          "href": "https://ogs.ny.gov/node/12351",
+          "note": "Visitor directions and check-in at the named building."
+        },
+        {
+          "label": "California State Capitol Museum visitor information",
+          "href": "https://capitolmuseum.ca.gov/visiting-the-capitol/?section=hours",
+          "note": "Official information for the public visitor setting."
+        },
+        {
+          "label": "Microsoft Bookings scheduling policies",
+          "href": "https://support.microsoft.com/en-us/office/customize-your-booking-page",
+          "note": "Time increments, lead time and availability settings."
+        },
+        {
+          "label": "HHS incidental uses and disclosures guidance",
+          "href": "https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/incidental-uses-and-disclosures/index.html",
+          "note": "Limited sign-in or calling names, reasonable safeguards, and scope."
+        },
+        {
+          "label": "National Archives General Records Schedules",
+          "href": "https://www.archives.gov/records-mgmt/grs.html",
+          "note": "Current index, Transmittal 37, especially GRS 4.1 and 5.1. Federal scope."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolios",
+    "title": "Build a desk portfolio without handling visitor data",
+    "summary": "Choose service design or reception and use the federal public guides and authentic visitor policy examples linked below. A second person should be able to trace every rule choice to the particular example or marked simulation.",
+    "tracks": [
+      {
+        "id": "a",
+        "badge": "Track A",
+        "title": "Service design and coverage",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Start with the NARA schedule index. Create a records inventory for an imaginary office with three series, three owners and an explicit decision still needed before disposition."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Compare one public Capitol access notice and the OGS building instructions. Write a page that separates information the visitor sees from decisions the host or site staff handles."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use DOJ guidance to draft a communication handoff map for a simulated appointment desk. Provide an owner, alternate contact and no unnecessary personal details at each handoff."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make an evaluation sheet for a new relief shift. Use three simulated onset times and their first response times to show exactly how you calculate the same measure across shifts."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "badge": "Track B",
+        "title": "Reception and information",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Turn the OGS public directions page into a small desk cheat sheet. Include the correct office arrival route and mark which information is specific to that building."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use Microsoft’s Bookings guide to sketch two schedule rules on paper. Test one appointment at the boundary of your simulated lead-time rule and explain the result."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the HHS guidance to write a paper example of a covered clinic sign-in with limited fields. Document what the receptionist does when a visitor supplies a medical detail anyway."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the DOJ auxiliary-aids discussion and draft two short spoken exchanges for visitors with different requests. Ask a peer to identify the goal, the next step and who can take over."
+          }
+        ]
+      }
+    ]
+  }
+}

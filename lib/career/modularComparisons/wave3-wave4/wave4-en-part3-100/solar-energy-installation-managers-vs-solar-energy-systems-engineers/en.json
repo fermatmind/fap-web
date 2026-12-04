@@ -1,0 +1,622 @@
+{
+  "pairId": "solar-energy-installation-managers-vs-solar-energy-systems-engineers",
+  "locale": "en",
+  "title": "Solar Energy Installation Managers vs. Solar Energy Systems Engineers: Who Resolves a Rooftop Layout Change?",
+  "shortTitle": "Solar Installation Manager vs. Solar Systems Engineer",
+  "description": "Compare solar installation coordination with system design, pay references, licensing boundaries, and a paper-only rooftop handoff exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A rooftop array on the drawing conflicts with an access route. The installation manager organizes the people, materials, schedule, and question that must go back to the design team; the solar systems engineer evaluates the technical design and prepares or coordinates a revision. Both can support the same project, but a job title alone does not grant permission to approve a design, sign a drawing, or restart work.",
+    "roleA": {
+      "badgeTitle": "Installation management",
+      "riasecLabel": "Holland REC",
+      "aliases": "Installation manager, solar field supervisor, or commercial solar superintendent",
+      "keywords": "Crew coordination, materials, schedules, inspections, handoffs"
+    },
+    "roleB": {
+      "badgeTitle": "Solar systems engineering",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Solar design engineer, project engineer, or photovoltaic system designer",
+      "keywords": "Site information, design specifications, CAD, diagrams, technical review"
+    },
+    "interviewBoundaryTitle": "Ask where the work ends",
+    "interviewBoundaryQuestions": [
+      "When a roof drawing and a site constraint disagree, who records the issue, who proposes the revision, and who may approve it?",
+      "Will this job let me own a schedule or a design deliverable, and who reviews that work before it is used?"
+    ],
+    "riasecBoundaryNote": "Holland interest labels describe interests, not proven ability, licensure, or a prediction of success."
+  },
+  "topology": {
+    "title": "One solar project, two different kinds of ownership",
+    "summary": "Residential PV, commercial PV, and solar thermal projects all need a usable connection between technical information and project coordination. Team structures differ, so use the sequence as a way to ask about a particular employer rather than as a universal organization chart.",
+    "ariaLabel": "Three installation-management steps and three engineering steps connected by a design and schedule handoff",
+    "leftZoneTitle": "Installation management",
+    "leftSteps": [
+      {
+        "title": "Organize the work",
+        "detail": "Translate the project scope into a proposed schedule, materials list, staffing needs, and coordination points for installers and subcontractors. A plan is useful only when the people receiving it can identify which version it refers to."
+      },
+      {
+        "title": "Track dependencies",
+        "detail": "Compare deliveries, crew availability, drawings, and inspection appointments. Record missing information and the effect on the plan rather than silently substituting a different layout."
+      },
+      {
+        "title": "Carry the handoff",
+        "detail": "Send the design team a clear description of the discrepancy, identify the affected work and documents, and communicate the decision received from the people authorized for that project."
+      }
+    ],
+    "centerZoneTitle": "Shared project record",
+    "upperBridge": {
+      "title": "Question to design",
+      "line1": "Drawing version, affected area, and observed conflict",
+      "line2": "A requested review is not an approved change"
+    },
+    "lowerBridge": {
+      "title": "Decision back to coordination",
+      "line1": "Reviewed documents and the recorded approval route",
+      "line2": "The authorized project team decides what happens next"
+    },
+    "rightZoneTitle": "Solar systems engineering",
+    "rightSteps": [
+      {
+        "title": "Establish the inputs",
+        "detail": "Collect or review site information, equipment requirements, structural and electrical constraints, and the assumptions used in the design. Missing inputs become questions for the responsible party."
+      },
+      {
+        "title": "Develop the design",
+        "detail": "Prepare or coordinate plans, specifications, diagrams, and performance analysis. CAD can support a single-line diagram, while engineering judgment determines what the drawing must represent."
+      },
+      {
+        "title": "Review the change",
+        "detail": "Assess the proposed effect on the design, identify affected documents, and route a recommendation for the project’s required review. Whether a licensed professional must sign depends on the work and jurisdiction."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before comparing titles",
+    "summary": "The roles can overlap on a small team. These distinctions describe the work each role may own, not a promise that every employer separates it in the same way.",
+    "roleAColumn": "Installation manager",
+    "roleBColumn": "Solar systems engineer",
+    "expandButtonLabel": "Show 4 more rows: entry, conditions, pay and handoff",
+    "collapseButtonLabel": "Hide 4 rows: entry, conditions, pay and handoff",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "A coordinated installation plan: people, material quantities, timing, inspection appointments, and an issue record tied to the right project version. The job is to keep those pieces connected when a dependency changes.",
+        "roleB": "A design package or technical contribution: site assumptions, component specifications, a layout, diagrams, and review comments. The job is to make the technical basis clear enough for the next responsible person to evaluate.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Where the work fits",
+        "roleA": "A solar installation contractor or project delivery team can assign this work on residential or commercial projects. The operational question is how crews, subcontractors, and materials fit the approved scope.",
+        "roleB": "An engineering or solar project team can assign this work to the person developing or coordinating the design. Residential PV, commercial PV, and solar thermal are distinct project contexts, not interchangeable technical systems.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and working materials",
+        "roleA": "A schedule, material list, permit checklist, inspection calendar, drawing revision, and issue log help the manager see what must be coordinated. A spreadsheet is useful only if ownership and version are clear.",
+        "roleB": "CAD drawings, a single-line diagram, equipment specifications, PV array information, inverter details, and design assumptions support engineering work. Software output still needs a person to check its inputs and meaning.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Review and signing",
+        "roleA": "Coordinating a contractor or inspection does not make the manager the design approver. A contractor classification applies to the licensed contracting activity; it is not automatically a personal credential for every employee.",
+        "roleB": "An engineer may prepare or review technical work, but a title alone does not establish who can sign and seal a particular plan. Confirm the jurisdiction, the document, and the person responsible for it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and transition",
+        "roleA": "Explore the progression from installation or construction coordination toward supervising people, estimating resources, and managing project dependencies. Ask how a newcomer can learn the actual schedule and handoff process.",
+        "roleB": "Explore engineering education alongside site information, design work, and review experience. Ask whether the role develops engineering judgment or is limited to transferring instructions into drawings.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and real tradeoffs",
+        "roleA": "The role can involve project-site coordination, changing deliveries, inspections, and competing demands from several parties. A job requiring travel or site access may be a poor fit if you need a predictable desk-only schedule.",
+        "roleB": "The work can combine technical desk work, review cycles, and project-site information. Repeated design changes and responsibility for documenting assumptions can be frustrating if you prefer a quick decision over detailed checking.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "Pay comparison",
+        "roleA": "Published national wages use a construction-supervisor parent group, not a solar-manager-only sample. A specific offer may contain a base wage or salary and other terms that must be checked in writing.",
+        "roleB": "Published national wages use a residual engineering parent group, not a solar-engineering-only sample. The numbers describe a broad distribution rather than the price an employer must pay a particular solar engineer.",
+        "defaultVisible": false
+      },
+      {
+        "id": "handoff",
+        "dimension": "When the drawing changes",
+        "roleA": "Identify the affected work, quantities, and scheduling dependencies; send the discrepancy and current drawing version to the design contact. Do not convert an unreviewed proposal into instructions.",
+        "roleB": "Review the technical question, record assumptions and affected documents, and send the recommendation through the identified review route. Do not imply that a proposal has been approved merely because it was drawn.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A rooftop conflict: follow the document, not the job title",
+    "summary": "This is an editorial simulation for understanding a handoff. It is not a real project, a design review, an inspection, or an instruction to visit a roof or work on electrical equipment.",
+    "triggerLabel": "Paper scenario: ",
+    "triggerBody": "In the simulated S4 drawing, 18 modules are listed at 400 W each. An access-path conflict is reported near an existing vent. An unapproved S5 proposal removes two modules. The team must identify the resulting document and schedule questions before any authorized person decides the project’s next step.",
+    "triggerCaveat": "Dublin’s public checklist identifies roof-plan fields such as panel locations, access pathways, and existing vents. It does not supply S4, S5, the conflict, the module ratings, or the project’s approval assignments.",
+    "rows": [
+      {
+        "stage": "Record the issue",
+        "roleLabel": "Installation manager",
+        "tone": "roleA",
+        "verifiedFacts": "The paper record lists 18 modules on S4 and an S5 proposal with 16. The proposed quantity difference is two modules.",
+        "openGaps": "The engineering effect, approved revision, project schedule effect, and project-specific approval route have not been established.",
+        "actionAndApproval": "The simulated installation manager sends the version and quantity discrepancy to the systems engineer and a designated design reviewer. The manager cannot approve S5 by job title."
+      },
+      {
+        "stage": "Prepare the technical question",
+        "roleLabel": "Solar systems engineer",
+        "tone": "roleB",
+        "verifiedFacts": "At the stated ratings, S4 totals 7.2 kW and S5 totals 6.4 kW. The change is 0.8 kW, or about 11.1% of S4.",
+        "openGaps": "The calculation does not establish electrical compatibility, roof adequacy, compliance, energy production, or whether S5 can be used.",
+        "actionAndApproval": "The simulated engineer checks the rated totals and asks the designated reviewer to approve only the wording of a document-review request. The roof plan and a potentially affected single-line diagram are identified; S5 remains unapproved."
+      },
+      {
+        "stage": "Return a controlled response",
+        "roleLabel": "Document coordinator",
+        "tone": "roleA",
+        "verifiedFacts": "S5 is a proposed revision, and S4 and S5 are distinct paper versions.",
+        "openGaps": "No approved final document, permit determination, inspection result, or field authorization is supplied.",
+        "actionAndApproval": "After the simulated reviewer approves the request wording, the designated simulated document coordinator attaches that request to the shared packet. This paper record is not approval of S5, a permit or field work."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Paper-only completion criteria",
+    "recoveryAcceptanceCriteria": "The simulated coordinator records approval of the request wording and attaches it to the shared packet. Check both versions, 18 and 16 modules, the 0.8 kW difference and unresolved technical and approval questions. This closes only the paper handoff; S5 remains unapproved.",
+    "defenseLayerNote": "A clear handoff protects the decision trail: the manager coordinates the impact, the engineering team evaluates the design, and the project’s designated approver and authorized personnel retain their actual responsibilities."
+  },
+  "payAndCerts": {
+    "title": "Pay, career investment, and the right kind of credential",
+    "summary": "Use national wage distributions to understand broad reference groups, then compare real offers on the same basis. A contractor license, a professional engineering license, an employer’s job requirement, and a training credential answer different questions.",
+    "salaryHeading": "What the 2025 wage figures can and cannot tell you",
+    "salaryBody": "For May 2025, O*NET presents BLS wage data for two different parent groups. The construction and extraction first-line supervisor group associated with the installation-manager profile has annual 10th, 25th, median, 75th, and 90th percentiles of $53,280, $63,400, $79,920, $101,460, and $128,260. The residual engineering group associated with the solar-systems-engineer profile has corresponding figures of $66,810, $90,970, $122,930, $158,090, and $189,950. The distributions overlap: the supervisor group’s 75th percentile exceeds the engineering group’s 25th percentile. These are U.S. employee estimates for broad groups, not solar-only pay, entry-level rates, or a measured difference between these two jobs. OEWS wages exclude benefits and overtime premium pay. Self-employed income is outside OEWS employee coverage.\n\nAn offer may combine a fixed salary or hourly rate with separately specified overtime, bonus, travel reimbursement, or other conditions; the written offer determines which elements actually apply. For management, inspect how supervising crews, scheduling, procurement, and project coordination enter the role’s level and review. For engineering, inspect whether site analysis, design ownership, checking, and any required professional responsibility enter the level. Neither a credential nor a responsibility automatically produces a particular pay increase. Ask whether the position offers access to the substantive work instead of only chasing paperwork or copying another person’s drawing. Two employer postings illustrate different scopes, not a general wage gap. Blue Sky Energy's Los Angeles solar project manager example lists $65,000–$95,000+ depending on experience for coordinating crews, permits, materials and schedules. EDF's senior solar design engineer posting lists $107,200–$178,600 annually and bonus eligibility for a more senior engineering role. Verify the current terms, qualifications and location; these are not paired offers.\n\nCompare same-location offers by guaranteed base and paid hours, then separately list benefits, overtime premiums, travel costs and conditional pay. For illustration, $80,000 over 2,080 hours is about $38.46 per hour; over 2,340 hours it is about $34.19 before premiums. These invented values do not determine overtime eligibility. Consider net tuition, borrowing and the timing of paid experience when comparing entry routes.",
+    "certs": [
+      {
+        "name": "California C-46 solar contractor",
+        "officialScope": "California’s contractor classification covers installation, modification, maintenance, and repair of thermal and photovoltaic solar energy systems, with the stated limit on other trades.",
+        "workplaceBoundary": "This is a contractor classification, not evidence that every installation manager or employee must personally hold C-46. It does not replace the authority needed to sign an engineering plan.",
+        "verificationTips": "Check the contractor’s license and classification with California’s Contractors State License Board and confirm the scope of the work.",
+        "officialLinks": [
+          {
+            "label": "California CSLB: C-46 classification",
+            "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C46"
+          }
+        ]
+      },
+      {
+        "name": "Professional engineer licensing",
+        "officialScope": "State boards license professional engineers. NCEES describes a common route: qualifying engineering education, FE and PE examinations, and progressive experience; states set their own requirements and alternatives. Whether a plan needs a licensed signature depends on jurisdiction and document.",
+        "workplaceBoundary": "A solar engineering job title does not by itself establish that the individual holds a PE license or that every task must be signed by one. Training, employment, and authority to practice or seal work are separate questions.",
+        "verificationTips": "Use the relevant state engineering board to check the individual’s status and ask who is responsible for the specific project deliverable.",
+        "officialLinks": [
+          {
+            "label": "NCEES: engineering licensure path",
+            "href": "https://ncees.org/licensure"
+          },
+          {
+            "label": "Florida Board of Professional Engineers",
+            "href": "https://fbpe.org/"
+          }
+        ]
+      },
+      {
+        "name": "Florida residential PV application and design documents",
+        "officialScope": "Hillsborough County’s residential checklist identifies Florida EC or ER license holders who may apply and lists signed and sealed design-document requirements, including stated alternatives for electrical drawings.",
+        "workplaceBoundary": "This is a county checklist for its residential PV process, not a blanket rule for every Florida solar job or project. The applicant, design professional, engineer, and employee are not automatically the same person.",
+        "verificationTips": "Check the current county requirements and the credentials of the responsible applicant and design professional for the actual project.",
+        "officialLinks": [
+          {
+            "label": "Hillsborough County: residential solar PV checklist",
+            "href": "https://hcfl.gov/businesses/hillsgovhub/residential-and-mobile-home-checklists/solar-photovoltaic-system-checklist"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions that make two offers comparable",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay basis",
+        "question": "What are the base pay, expected hours, overtime rules, and written conditions for any bonus or travel reimbursement?"
+      },
+      {
+        "label": "Level",
+        "question": "Which project responsibilities are part of the level, and how are design review or crew coordination considered during performance reviews?"
+      },
+      {
+        "label": "Learning",
+        "question": "Will I contribute to an actual schedule, material decision, design package, or review, and who will give feedback?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who holds the contractor license, who signs required plans, and what decisions can this position make independently?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Optional paper portfolio",
+    "title": "Four weeks of different evidence for each track",
+    "summary": "Choose one track. Use public documents as reading material and clearly mark any invented inputs. These are desk-only learning artifacts, not designs for construction, applications, site inspections, or proof of job readiness. Do not visit a roof, operate equipment, energize a system, or submit any document.",
+    "tracks": [
+      {
+        "id": "management",
+        "title": "Installation management track",
+        "badge": "Coordination",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET manager task list and produce a one-page map connecting estimating, crew supervision, scheduling, and inspection coordination. Completion: each of four responsibilities has an observable output and a named information recipient."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the Dublin public checklist to make a document register for a hypothetical residential project. Completion: list at least six actual requested document or plan fields, identify the source page, and mark the responsible person as an assumption rather than a verified fact."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a simulated schedule dependency table: a drawing review is expected Monday, a material list is due Tuesday, and a delivery is proposed Wednesday; a vendor note says the delivery date is unconfirmed. Completion: show three dependencies, flag the uncertain delivery and request a simulated manager's review without issuing work instructions."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "A simulated document index lists equipment sheet E-1, but the inverter model field is blank. Draft a paper handoff to a simulated design lead and document coordinator. Completion: identify E-1, the missing field, both recipients and a request for source review; do not select equipment or submit documents."
+          }
+        ]
+      },
+      {
+        "id": "engineering",
+        "title": "Solar systems engineering track",
+        "badge": "Design review",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET engineer task list and create a design-input map. Completion: connect structural information, electrical information, a specification, and a review output without claiming that the map is an engineered design."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the Dublin checklist to annotate a blank list of roof-plan fields and related questions. Completion: distinguish four fields present in the public checklist from two project inputs that remain unknown."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Review the Hillsborough public checklist as a document-dependency exercise. Completion: list four categories of information requested for its residential process and distinguish a requirement in that county from a nationwide rule."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "A simulated plan index lists a roof plan and a single-line diagram, while its equipment sheet has no inverter model. Prepare a paper review note. Completion: name the missing input, identify both potentially affected documents and ask a simulated engineer to review; do not select equipment or calculate a live system."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the skills you want to build from the conditions you accept",
+    "summary": "Check the statements that interest you and take their questions to a real job description or interview. These are independent prompts, not a score or a hiring recommendation.",
+    "skillsHeading": "Work you want to practice",
+    "skillsOptions": [
+      {
+        "id": "manage-dependencies",
+        "track": "roleA",
+        "label": "Connect people, quantities, and timing",
+        "summary": "You want to keep an installation schedule understandable when materials, crews, and review dependencies change.",
+        "interviewQuestions": [
+          "Which schedule and materials decisions would I own, and who checks the first version?"
+        ]
+      },
+      {
+        "id": "manage-handoffs",
+        "track": "roleA",
+        "label": "Make project handoffs clear",
+        "summary": "You want to turn an issue into a concise record that a design team, contractor, or inspector can understand.",
+        "interviewQuestions": [
+          "How are drawing revisions and unresolved questions communicated to the team?"
+        ]
+      },
+      {
+        "id": "engineering-inputs",
+        "track": "roleB",
+        "label": "Trace design assumptions",
+        "summary": "You want to connect site information, equipment specifications, and a design deliverable while making unknowns visible.",
+        "interviewQuestions": [
+          "Which design inputs would I check, and how is missing information escalated?"
+        ]
+      },
+      {
+        "id": "engineering-review",
+        "track": "roleB",
+        "label": "Review technical documents",
+        "summary": "You want to understand how a layout, CAD drawing, and single-line diagram relate to the same project.",
+        "interviewQuestions": [
+          "Will I participate in technical review or primarily transfer information into drawings?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check separately",
+    "conditionsOptions": [
+      {
+        "id": "site",
+        "label": "Site access and travel",
+        "summary": "A role may include project-site visits or travel.",
+        "interviewQuestions": [
+          "Where is the work performed, and how much travel or site access is expected?"
+        ]
+      },
+      {
+        "id": "interruptions",
+        "label": "Interruptions and coordination",
+        "summary": "Installation coordination may require responding to changes across several people and deadlines.",
+        "interviewQuestions": [
+          "How are competing project requests prioritized and handed over?"
+        ]
+      },
+      {
+        "id": "review-cycles",
+        "label": "Detailed review cycles",
+        "summary": "Engineering work may involve documenting assumptions and revisiting a design when inputs or review comments change.",
+        "interviewQuestions": [
+          "Who reviews the work and how are design changes tracked?"
+        ]
+      },
+      {
+        "id": "training-cost",
+        "label": "Time and cost of entry",
+        "summary": "A degree, paid work experience, and licensing steps have different costs and timelines for different people.",
+        "interviewQuestions": [
+          "Which education or experience is required for this opening, and what training support is available?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would a successful first project deliverable look like?",
+      "Who approves changes and who is responsible for the associated documents?"
+    ],
+    "crossTrackNote": "A preference for coordination does not rule out engineering, and an interest in design does not rule out management. Compare actual tasks and working conditions separately.",
+    "offlinePrintHint": "Save or print your selected questions and add the employer’s answers alongside the job description."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: a rooftop revision",
+    "summary": "Choose one track and use only the public checklist and the simulated fact card below. Both tracks describe the same paper project. Do not visit a site, operate or energize equipment, approve a design, or submit a permit.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public original: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Paper fact card: ",
+    "factSummarySegments": [
+      {
+        "text": "Dublin’s residential PV checklist, page 1, asks a roof plan to show panel locations, access pathways, and existing vents. The checklist does not contain the following project or numbers."
+      },
+      {
+        "text": "Simulated S4: 18 modules × 400 W = 7,200 W = 7.2 kW. A reported conflict concerns an access path and a vent. Simulated S5 removes two modules: 16 × 400 W = 6,400 W = 6.4 kW. S5 is a proposal, not an approved design."
+      },
+      {
+        "text": "The paper project names a design approver and a document coordinator for the simulation. Their actual identities, engineering findings, permit status, and any authority to perform work are not provided."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "Dublin residential PV checklist, page 1",
+        "href": "https://www.dublin.ca.gov/DocumentCenter/View/74/Residential-Photovoltaic-System",
+        "note": "Use the roof-plan fields as a real document reference; the project and quantities are editorial simulation."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: installation coordination",
+      "instruction": "Write a short discrepancy note to the simulated design approver. State the two-module difference and the change in rated total, identify one schedule or material question, and explain what the document coordinator must wait to receive. Keep S5 unapproved."
+    },
+    "taskB": {
+      "title": "Track B: engineering review",
+      "instruction": "Write a short technical review request. Recalculate both totals and the difference, identify the roof plan and one other document that may need review, and state one missing technical input. Keep S5 unapproved and identify the simulated design approver."
+    },
+    "rubricTitle": "Check both common items and your track",
+    "rubricHeading": "Two shared items plus two track items",
+    "rubricPassRule": "Meet both common checks and both checks for the selected track.",
+    "rubricItems": [
+      "Common: calculate 7.2 kW, 6.4 kW, and a 0.8 kW reduction, and identify that two modules were removed.",
+      "Common: state that S5 is unapproved and distinguish the simulated approver from the document coordinator.",
+      "Track A: identify a material or schedule dependency and send the discrepancy to the simulated design approver.",
+      "Track A: state that the coordinator waits for the recorded review decision before distributing a final project document.",
+      "Track B: identify the roof plan and a second potentially affected document for review.",
+      "Track B: name a missing technical input and request review without asserting compliance or approval."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "S4 lists 18 modules at 400 W, or 7.2 kW. Proposed S5 lists 16, or 6.4 kW: two fewer modules and 0.8 kW less rated capacity. I would send the reported path and vent conflict, version numbers, and quantity change to the simulated design approver. The material list and schedule need review; no revised quantity is an instruction to install. S5 remains unapproved. The simulated document coordinator waits for the recorded decision before distributing any final project document.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "S4 is 18 × 400 W = 7.2 kW; S5 is 16 × 400 W = 6.4 kW, a reduction of two modules and 0.8 kW. I would ask the simulated design approver to review the roof plan and the potentially affected single-line diagram. The actual equipment and site details needed for technical review are missing, so this arithmetic does not establish compatibility or compliance. S5 remains unapproved; the separate simulated document coordinator waits for the recorded review decision."
+  },
+  "tools": {
+    "title": "Choose the next tool for your current question",
+    "summary": "Use one entry that fits your decision. You do not need to complete two assessments in sequence.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Holland 60",
+        "tone": "neutral",
+        "title": "Start with work interests",
+        "description": "Explore the kinds of activities you may want to learn more about.",
+        "purposeHint": "Useful when you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "Career 94",
+        "tone": "accent",
+        "title": "Consider work-style conditions",
+        "description": "Explore work preferences and conditions alongside the actual requirements of a role.",
+        "purposeHint": "Useful when the working environment is your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Put another pair of occupations side by side to clarify their different outputs and responsibilities.",
+        "purposeHint": "Useful when you already have two alternatives.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Interest worksheet",
+        "tone": "roleB",
+        "title": "Record your next questions",
+        "description": "Turn what you learned into a short list of questions and actions.",
+        "purposeHint": "Useful before an interview or further research.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Solar Energy Installation Managers",
+        "href": "/en/career/jobs/solar-energy-installation-managers"
+      },
+      {
+        "label": "Solar Energy Systems Engineers",
+        "href": "/en/career/jobs/solar-energy-systems-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the clearest difference between the two roles?",
+      "answer": "An installation manager coordinates how people, materials, schedules, and inspections come together; a solar systems engineer develops or coordinates the technical design and its supporting analysis. Both may communicate with the installation team, and a particular employer can combine duties. Ask which deliverable you would own and who reviews it."
+    },
+    {
+      "id": "pay",
+      "question": "Which offer pays better, and what should I compare?",
+      "answer": "A real offer can be compared only after its pay and working conditions are put on the same basis. Check fixed salary or hourly pay, expected hours, overtime, benefits, paid leave, travel costs, and any written bonus conditions. Ask how crew responsibility or design ownership affects the employer’s level and review process, and whether you can learn more than follow-up administration or mechanical drawing transfer. The national parent-group distributions above provide context, not a solar-specific pay gap or a guarantee of either offer. For an invented fixed-term comparison, $6,000 per month for nine paid months gives $54,000; twelve paid months at that rate gives $72,000, before benefits and expenses."
+    },
+    {
+      "id": "degree",
+      "question": "Do I need an engineering degree to manage a solar installation?",
+      "answer": "A management title does not by itself establish an engineering-degree requirement. The installation-management profile emphasizes coordinating crews, resources, and project work, while the systems-engineering profile emphasizes engineering analysis and design. Employers set their own hiring requirements, and a project’s licensed contractor or design professional may be a different person."
+    },
+    {
+      "id": "license",
+      "question": "Does every solar worker need a PE or a California C-46 license?",
+      "answer": "No. California C-46 is a contractor classification, not automatically each employee’s license. A PE is a separate professional credential: the common route includes qualifying education, FE and PE exams, and experience before state licensure. Requirements and the need for a seal depend on the jurisdiction and specific work."
+    },
+    {
+      "id": "change",
+      "question": "Can the installation manager approve a layout change to save time?",
+      "answer": "A manager can document the issue and coordinate the schedule, but the title alone does not grant design-approval authority. The technical team should receive the current version, the reported conflict, and the affected work. The project’s designated and qualified decision-makers determine the required review and any subsequent instructions."
+    },
+    {
+      "id": "ai",
+      "question": "How can software or AI help with solar project work in 2026?",
+      "answer": "Microsoft describes Copilot in Excel features that summarize workbook data and suggest formulas or trends. An employer-approved tool could help with permitted non-sensitive project records, but a person must verify source versions, inputs and results. It cannot approve a design, establish site safety or authorize electrical work. Never place confidential project data into an unapproved service."
+    },
+    {
+      "id": "transition",
+      "question": "Can I move from installation management into systems engineering?",
+      "answer": "Site and coordination experience can help you understand how a design reaches a project team, but moving into engineering also requires the education, technical work, and any professional qualifications demanded by the target role and jurisdiction. Work backward from a real job description: identify the design tasks, the reviewer, the education requirement, and whether a license is needed for a specific responsibility."
+    },
+    {
+      "id": "education-cost",
+      "question": "How can education and paid work affect early cash flow?",
+      "answer": "In a hypothetical example, four study years with $15,000 in annual wages plus one $42,000 work year yield $102,000; after $40,000 net tuition, $62,000 remains. Five paid-work years at $40,000 less $2,000 in fees yield $198,000, a $136,000 difference under those assumptions. These are not career predictions; separately track borrowing, repayment and remaining debt."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupation tasks and national wage references",
+      "links": [
+        {
+          "label": "O*NET: Solar Energy Installation Managers, tasks",
+          "href": "https://www.onetonline.org/link/summary/47-1011.03",
+          "note": "U.S. occupation-specific task profile."
+        },
+        {
+          "label": "O*NET: Solar Energy Systems Engineers, tasks",
+          "href": "https://www.onetonline.org/link/details/17-2199.11",
+          "note": "U.S. occupation-specific task profile."
+        },
+        {
+          "label": "O*NET: installation manager wage mapping",
+          "href": "https://www.onetonline.org/link/localwages/47-1011.03?st=MI",
+          "note": "The United States row uses the broader construction and extraction supervisor group; 2025 BLS wage data."
+        },
+        {
+          "label": "O*NET: solar systems engineer wage mapping",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.11",
+          "note": "The United States row uses the residual engineering group; 2025 BLS wage data."
+        },
+        {
+          "label": "Microsoft Copilot in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel",
+          "note": "Vendor workbook description; verify outputs and employer permission."
+        }
+      ]
+    },
+    {
+      "id": "project-documents",
+      "title": "Public project documents and licensing boundaries",
+      "links": [
+        {
+          "label": "City of Dublin: Residential Photovoltaic Solar Systems checklist",
+          "href": "https://www.dublin.ca.gov/DocumentCenter/View/74/Residential-Photovoltaic-System",
+          "note": "Page 1 identifies roof-plan and project-document fields; the exercise project is invented."
+        },
+        {
+          "label": "California CSLB: C-46 solar contractor",
+          "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C46",
+          "note": "California contractor classification and scope."
+        },
+        {
+          "label": "Hillsborough County: Solar Photovoltaic System Checklist",
+          "href": "https://hcfl.gov/businesses/hillsgovhub/residential-and-mobile-home-checklists/solar-photovoltaic-system-checklist",
+          "note": "County residential application and design-document requirements."
+        },
+        {
+          "label": "Florida Board of Professional Engineers",
+          "href": "https://fbpe.org/",
+          "note": "State engineering licensing authority; confirm the current requirements for a specific professional activity."
+        },
+        {
+          "label": "NCEES: engineering licensure path",
+          "href": "https://ncees.org/licensure",
+          "note": "National council’s common education, examination and experience framework; state rules and alternatives differ."
+        }
+      ]
+    },
+    {
+      "id": "employer-examples",
+      "title": "Employer examples",
+      "links": [
+        {
+          "label": "Blue Sky Energy solar project manager",
+          "href": "https://blueskyenergy.solar/jobs/solar-project-manager/",
+          "note": "Los Angeles-specific experienced project-management example; terms can change."
+        },
+        {
+          "label": "EDF senior solar design engineer",
+          "href": "https://careers-edf-re.icims.com/jobs/4972/senior-design-engineer-%5Bremote%5D/job?in_iframe=1",
+          "note": "Specific senior remote engineering role; terms can change."
+        }
+      ]
+    }
+  ]
+}

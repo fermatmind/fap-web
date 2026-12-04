@@ -1,0 +1,592 @@
+{
+  "pairId": "coil-winders-tapers-and-finishers-vs-machine-feeders-and-offbearers",
+  "locale": "en",
+  "title": "Coil Winders vs. Machine Feeders and Offbearers: Build the Component or Move the Material?",
+  "shortTitle": "Coil Winders vs. Machine Feeders",
+  "description": "Compare coil production with machine feeding and offbearing: daily tasks, pay, physical demands and a safe paper-only career trial.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A coil winder helps make an electrical component: the work order identifies the wire, insulation and component that belong together. A machine feeder or offbearer helps material move into or away from equipment, where the important question may be which batch is next and where the output belongs. Choose coil work if you want to learn a specific component and its production record. Explore feeding and offbearing if you prefer the flow of materials and handoffs around a machine. Both can involve repetitive physical work, production records and safety rules; neither title tells you the actual shift, lifting demands or authority at a particular plant.",
+    "roleA": {
+      "badgeTitle": "Coil production",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Reported titles include coil winder, hand winder and winder operator.",
+      "keywords": "Wire, insulation, work order, component record"
+    },
+    "roleB": {
+      "badgeTitle": "Machine material flow",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Reported titles include machine feeder, offbearer, dryer feeder and sawmill worker.",
+      "keywords": "Material identity, conveyor, output, production handoff"
+    },
+    "interviewBoundaryTitle": "Find the job behind the title",
+    "interviewBoundaryQuestions": [
+      "What material or component will a new employee handle, and what is the finished work handed to the next person?",
+      "Which machine tasks are assigned to this role, which belong to another operator, and who reviews a discrepancy?",
+      "What are the shift, lifting demands, paid training period and opportunities to learn the central work?"
+    ],
+    "riasecBoundaryNote": "The labels summarize the three highest dimensions in FermatMind's interest vectors for these occupations. Interest is a starting point for exploration, not proof of skill, physical capacity, qualification or hiring suitability."
+  },
+  "topology": {
+    "title": "Two ways to contribute to production",
+    "summary": "These are occupational task maps, not instructions for operating equipment. A real workplace decides assignments, checks and release authority.",
+    "ariaLabel": "Three steps for coil production and three for material feeding and offbearing",
+    "leftZoneTitle": "Coil winder",
+    "leftSteps": [
+      {
+        "title": "Read the order",
+        "detail": "Identify the specified component, wire and insulation on the work order. A question about a missing or conflicting specification goes to the person designated by the employer."
+      },
+      {
+        "title": "Produce the component",
+        "detail": "The occupation includes tending wire-coiling equipment and working with wire and insulation. The actual sequence, training and permitted actions depend on the workplace and product."
+      },
+      {
+        "title": "Record and hand off",
+        "detail": "Connect the component to its production information and pass any observed discrepancy to the assigned reviewer. A production record does not itself prove that the component has been accepted."
+      }
+    ],
+    "centerZoneTitle": "A shared production handoff",
+    "upperBridge": {
+      "title": "Identity travels with the work",
+      "line1": "The component or material needs a recognizable order or batch identity.",
+      "line2": "The next worker needs to know what is known and what is still unresolved."
+    },
+    "lowerBridge": {
+      "title": "Decisions need an owner",
+      "line1": "A worker can report an observation without claiming authority to approve a change.",
+      "line2": "The employer determines who reviews, accepts or releases the work."
+    },
+    "rightZoneTitle": "Machine feeder or offbearer",
+    "rightSteps": [
+      {
+        "title": "Identify the material",
+        "detail": "Read the production instruction and distinguish the material or product to be moved from other batches. The job may involve very different materials across industries."
+      },
+      {
+        "title": "Support material flow",
+        "detail": "Depending on the assignment, the worker feeds material into equipment or removes output from equipment that is automatic or tended by someone else. Handling methods are workplace-specific."
+      },
+      {
+        "title": "Mark and report",
+        "detail": "Identify output, record amounts or observations when assigned, and pass the material and information to the next station. The title alone does not confer machine-setting or quality-release authority."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What changes from one shift to the next?",
+    "summary": "The first five rows cover the work itself; expand the final three for entry, authority and progression. Conditions vary by employer and product.",
+    "roleAColumn": "Coil winders, tapers and finishers",
+    "roleBColumn": "Machine feeders and offbearers",
+    "expandButtonLabel": "Show three more differences",
+    "collapseButtonLabel": "Hide three differences",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core output",
+        "roleA": "A wound or finished electrical component and its associated production information. The component might be intended for equipment such as a motor or transformer; the exact item and acceptance criteria come from the order.",
+        "roleB": "Material or product transferred into or away from a machine, with identifying marks or production information when assigned. The output may be wood, textiles or another material rather than an electrical coil.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tasks",
+        "dimension": "A typical task mix",
+        "roleA": "Read specifications, select materials and tend a coiling process; O*NET also lists work with wire leads, insulation and production records. A job need not contain every listed task.",
+        "roleB": "Identify, load, remove, stack or transfer materials; the occupational profile also lists inspecting, measuring and recording quantities. One employer may divide feeding and offbearing differently.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Front-line tools and materials",
+        "roleA": "Wire-coiling machines, wire, insulation, pliers and wire scrapers appear in the occupational task description. Reading a work order accurately matters because the component and material must correspond.",
+        "roleB": "Conveyors, hand trucks, hand tools and measuring or weighing devices can support material movement and identification. The relevant equipment depends on the material and station.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and production setting",
+        "roleA": "Electrical component and equipment production is a natural place to investigate. Ask what the plant makes and whether its orders depend on a particular product line; the same title can cover different components.",
+        "roleB": "Manufacturing and transportation or warehousing are both represented in O*NET's industry information. Investigate the actual material, machine and customer flow rather than assuming every feeder works on an electrical line.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and deal-breakers",
+        "roleA": "Repeated attention to wire, insulation and component details may appeal to someone who likes seeing a specific part take shape. Repetition, standing, handling parts and production schedules can be a poor fit; ask about the actual workstation and shifts.",
+        "roleB": "Moving and identifying material can make progress visible across a production line, but repeated handling, standing, movement and the pace of a connected process may be demanding. Ask about weights, mechanical assistance, breaks and the actual schedule.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and changing careers",
+        "roleA": "A candidate can investigate employer training and entry requirements before paying for a program. Demonstrating careful reading and willingness to learn a component record is useful preparation, but a paper exercise is not practical qualification.",
+        "roleB": "Ask whether the employer trains new hires on material identification, handling and the boundaries of the station. Prior experience with inventory or physical work may be relevant, but the employer decides what it accepts.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Decisions and review",
+        "roleA": "A worker may record an observation or raise a specification mismatch. Who decides whether a component is acceptable, whether a change is permitted and who may release it must be established at the workplace.",
+        "roleB": "A worker may identify a damaged or mismatched item and record what was observed. The job title does not establish authority to change a production instruction, release a batch or service a machine.",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "Learning and next moves",
+        "roleA": "Look for paid opportunities to learn additional component types, documentation and quality expectations. Ask how the employer defines advancement rather than assuming that a title guarantees promotion.",
+        "roleB": "Look for paid training that adds material identification, recordkeeping or other assigned production skills. Ask whether a path to another station exists and what training or selection it requires.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A source note reverses the material flow",
+    "summary": "The public patent describes a coil winding apparatus. The two notes and their reviewer are a simulated paper handoff; the source does not assign real workers or authorize physical work.",
+    "triggerLabel": "Simulated record: ",
+    "triggerBody": "The patent describes wire on a supply bobbin, a wire passage and a spool around which wire is wound. A simulated note reverses the roles by calling the spool the wire source and the bobbin the receiver; the reviewer must return a source-reversed note.",
+    "triggerCaveat": "The historical patent does not establish an actual component order, material lot, machine condition or real approval.",
+    "rows": [
+      {
+        "stage": "1. Component record",
+        "roleLabel": "Coil production",
+        "tone": "roleA",
+        "verifiedFacts": "The patent describes winding wire around the spool; the simulated note calls that spool the supply.",
+        "openGaps": "Actual coil specification, material lot and workplace assignment are unknown.",
+        "actionAndApproval": "A flags the reversed spool claim and sends the source correction question to B without claiming a real coil exists."
+      },
+      {
+        "stage": "2. Material handoff",
+        "roleLabel": "Feeding and offbearing",
+        "tone": "roleB",
+        "verifiedFacts": "The patent describes wire on a supply bobbin and a passage, while the simulated note calls the bobbin the receiver.",
+        "openGaps": "A real lot, machine condition and authority are not established by the source.",
+        "actionAndApproval": "B retains A’s note, identifies the reversed bobbin claim and recommends return to the simulated reviewer without claiming a real lot or machine condition."
+      },
+      {
+        "stage": "3. Review and dispatch",
+        "roleLabel": "Designated reviewer and coordinator",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated note reverses both source roles, and the reviewer has a stated reason to return it.",
+        "openGaps": "Real lot, machine condition and approval authority are unknown.",
+        "actionAndApproval": "The simulated reviewer returns the reversed note; a corrected source summary can be approved as a paper request, after which the coordinator may send it. No physical work is authorized."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What would close the paper handoff?",
+    "recoveryAcceptanceCriteria": "The corrected paper summary identifies the source bobbin, wire passage and winding spool accurately; a reviewer approves it before the coordinator sends it. Real lot and equipment condition remain unknown.",
+    "defenseLayerNote": "The useful habit is to preserve the conflicting facts and the decision trail. Actual handling, release and hazardous-energy controls require the employer's procedures and trained, authorized personnel."
+  },
+  "payAndCerts": {
+    "title": "Pay and entry: compare the actual offer",
+    "summary": "National employee wage distributions provide context; they do not set an individual starting wage or establish a license requirement.",
+    "salaryHeading": "What do the wage numbers cover?",
+    "salaryBody": "The distributions overlap: the feeder 90th percentile exceeds the coil winder median, so a higher occupational median does not rank every offer. For May 2025, O*NET reports BLS OEWS national annual wages at the 10th, 25th, 50th, 75th and 90th percentiles of $37,540, $42,050, $48,220, $58,770 and $63,300 for coil winders, tapers and finishers, SOC 51-2021. For machine feeders and offbearers, SOC 53-7063, the corresponding figures are $32,220, $36,420, $41,220, $48,480 and $58,160. These are two distinct occupational categories, in the same national market, year and annual unit. The medians differ by $7,000, a descriptive difference between groups rather than a prediction of an individual's gain from switching. OEWS estimates cover employees and straight-time gross wages; overtime premiums and benefits are excluded. Percentiles are not career grades.\n\nAn offer may combine an hourly base rate with shift differentials, overtime, bonuses or benefits, depending on the employer and the worker's circumstances. A coil role's component-specific training and a feeder role's handling and production responsibilities may be valued differently by a particular employer; the national tables do not tell us the cause of the observed difference. For covered, nonexempt employees, federal overtime rules generally require at least one and one-half times the regular rate after 40 hours in a workweek. Eligibility, state rules and the regular-rate calculation matter, so do not assume a quoted base rate is the complete paycheck.\n\nPut two offers from the same area and comparable schedule on one sheet: base hourly rate, guaranteed paid hours, shift premium, likely rather than promised overtime, health and other benefits, commuting costs, paid training and required purchases. If a course is suggested, subtract its net cost and consider any borrowing against wages earned during paid training. Compare the first year and a five-year scenario using stated assumptions, not invented raises or guaranteed overtime. A lower advertised hourly rate can produce a different total when hours, premiums and out-of-pocket costs are included.",
+    "certs": [
+      {
+        "name": "Employer training and equipment authorization",
+        "officialScope": "Occupational profiles describe tasks; they are not licenses and do not grant permission to perform machine operation or servicing.",
+        "workplaceBoundary": "A job may require training on a particular workstation, material or safety procedure. Ask what is paid, how competency is checked and which tasks remain with another worker.",
+        "verificationTips": "Request the job's written training requirements and the person responsible for confirming completion.",
+        "officialLinks": [
+          {
+            "label": "OSHA: control of hazardous energy",
+            "href": "https://www.osha.gov/control-hazardous-energy"
+          }
+        ]
+      },
+      {
+        "name": "Texas electrician licensing: limited manufacturing exemption",
+        "officialScope": "Texas states that authorized employees of electrical equipment manufacturers who perform electrical work are not required by the state to be licensed as electricians under the described manufacturing exemption.",
+        "workplaceBoundary": "That limited exemption is not a universal license for either occupation, and it does not establish permissions for every employer, activity or location. A feeder title alone does not establish the exemption.",
+        "verificationTips": "Check the actual employer, employee authorization, work and any local requirements with the responsible authority.",
+        "officialLinks": [
+          {
+            "label": "Texas TDLR electrician exemptions",
+            "href": "https://www.tdlr.texas.gov/electricians/exemptions.htm"
+          }
+        ]
+      },
+      {
+        "name": "California electronic and appliance repair business registration",
+        "officialScope": "California's Bureau of Household Goods and Services regulates covered electronic and appliance repair service dealers and provides registration guidance.",
+        "workplaceBoundary": "This is a business-activity example, not a general personal credential for a coil winder or a machine feeder, and it does not automatically apply to a component factory.",
+        "verificationTips": "If the prospective business performs covered repair or installation, check the activity and registration with the bureau; also check relevant local rules.",
+        "officialLinks": [
+          {
+            "label": "California BHGS repair applicants",
+            "href": "https://bhgs.dca.ca.gov/applicants/ear.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Make the offer comparable",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid hours",
+        "question": "What paid hours and shift are expected, and which differentials are written into the offer?"
+      },
+      {
+        "label": "Training",
+        "question": "Is initial training paid, who provides equipment, and what must a trainee demonstrate before working independently?"
+      },
+      {
+        "label": "Progression",
+        "question": "Which component, material or documentation responsibilities are considered when the employer reviews pay or advancement?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate what you want to learn from what you can accept",
+    "summary": "Use the skill prompts to choose learning questions and the condition prompts to assess the setting. They are separate lists, not a combined score.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "component-order",
+        "track": "roleA",
+        "label": "Connect an order to a component",
+        "summary": "You enjoy tracing the relationship among a component identifier, wire, insulation and a production record. In an interview, look for a training explanation that uses the plant's actual product rather than only a job title.",
+        "interviewQuestions": [
+          "How does a trainee learn to read the component specification?",
+          "Who reviews an incomplete or conflicting record?"
+        ]
+      },
+      {
+        "id": "material-flow",
+        "track": "roleB",
+        "label": "Keep material identities clear",
+        "summary": "You want to understand where material enters and leaves a process and how a batch remains identifiable during handoff. This is broader than assuming the role only involves lifting.",
+        "interviewQuestions": [
+          "How are incoming and outgoing batches identified at this station?",
+          "Which records does the feeder or offbearer complete?"
+        ]
+      },
+      {
+        "id": "discrepancy",
+        "label": "Communicate a discrepancy",
+        "summary": "You can describe what a record says, what conflicts and what remains unknown without quietly changing the entry. Both jobs can benefit from a clear handoff, although the component and material information differ.",
+        "interviewQuestions": [
+          "How does a new employee report a mismatch?",
+          "Who decides whether the work can be accepted?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to explore",
+    "conditionsOptions": [
+      {
+        "id": "physical-demand",
+        "label": "Physical demands",
+        "summary": "Ask to understand the actual weights, frequency of handling, standing or walking and mechanical assistance at the station. A job title cannot tell you whether a particular arrangement will work for you.",
+        "interviewQuestions": [
+          "What materials or components does a trainee handle?",
+          "What handling assistance and breaks are provided?"
+        ]
+      },
+      {
+        "id": "pace",
+        "label": "Repetition and production pace",
+        "summary": "Component work can require repeated attention to small details; a feeder may experience the rhythm of a connected material flow. Decide whether the actual mix of repetition, movement and variation is sustainable for you.",
+        "interviewQuestions": [
+          "What changes between orders or batches?",
+          "How is a concern raised when a worker needs help?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Shift and paid learning",
+        "summary": "The advertised hourly rate matters alongside paid hours, shift timing, travel and whether training time is paid. Compare those conditions before committing to a course or accepting an offer.",
+        "interviewQuestions": [
+          "What schedule will a new hire actually work?",
+          "Which training and equipment costs does the employer cover?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does a new hire produce, move or document in the first month?",
+      "Who can explain the actual work area, its hazards and the training available?"
+    ],
+    "crossTrackNote": "A preference for precise records can transfer between tracks, but producing an electrical component and moving material around a machine are different jobs. Investigate both the task and its conditions before choosing.",
+    "offlinePrintHint": "Print or save the questions you want to discuss with an employer or training provider."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper trial: check a material-flow note",
+    "summary": "Choose one track. Use the public occupational descriptions and the simulated record below; this is a reading and writing exercise only. Do not connect power, assemble, operate, inspect or test equipment.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public occupation descriptions: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Paper record: ",
+    "factSummary": "The abstract of U.S. patent US4388952A describes wire on a supply bobbin, a wire passage and a spool around which wire is wound. A simulated note reverses the roles: “the spool supplies wire and the bobbin receives it.” The reviewer must return a note that reverses the source; a corrected source summary can be approved as a paper request. A sends a component note to B, B adds a material-flow note, and a coordinator sends only after reviewer approval. An actual order, lot, machine condition and workplace authority are unknown.",
+    "publicLinks": [
+      {
+        "label": "U.S. patent US4388952A: coil winding apparatus",
+        "href": "https://patents.google.com/patent/US4388952A/en",
+        "note": "The abstract describes a historical apparatus, not an actual workplace order or authorization."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: component record",
+      "instruction": "Compare the simulated note’s spool claim to the patent. Identify the source’s winding spool, flag the conflict and send a correction question to B; do not claim a real coil was produced."
+    },
+    "taskB": {
+      "title": "Track B: material handoff",
+      "instruction": "Retain A’s note, compare the bobbin and passage with the simulated claim, and recommend return or paper approval using the stated rule. Submit both notes to the reviewer without inventing a real lot."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Paper checklist",
+    "rubricPassRule": "Check both common items and both items for your track.",
+    "rubricItems": [
+      "Common: Distinguish the historical patent from an actual order or authorization and leave actual lot and machine condition unknown.",
+      "Common: Apply the source-check rule: return the reversed note; coordinator sends a corrected paper request only after reviewer approval.",
+      "Track A: Identify the spool as the winding destination in the source and flag the note’s opposing spool claim.",
+      "Track A: Send the component note to B without claiming a real coil was produced.",
+      "Track B: Identify the wire-bearing supply bobbin and the passage, and flag the reversed bobbin claim.",
+      "Track B: Retain A’s note and recommend return to the reviewer without claiming a real lot or equipment condition."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "The patent describes a spool around which wire is wound, so the simulated claim that the spool supplies the wire reverses that role. I send B a source-correction question and do not claim a coil was produced. This is a historical design, not an actual order or authorization; the real lot and machine condition are unknown. Under the stated rule the reviewer returns the reversed note, and the coordinator sends a corrected paper request only after approval.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "I retain A’s correction. The source describes wire on a supply bobbin and a passage toward the winding arrangement; the simulated note incorrectly makes the bobbin the receiver. I recommend that the reviewer return the reversed note. This historical design does not establish a real order, material lot, machine condition or authorization. The coordinator sends a corrected paper request only after the reviewer approves it."
+  },
+  "tools": {
+    "title": "Choose a useful next step",
+    "summary": "Select the tool for your present question; you do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "Interests",
+        "tone": "roleA",
+        "title": "Start with work interests",
+        "description": "Use the Holland interest test if you are still deciding which kinds of work deserve a closer look.",
+        "purposeHint": "Use this when your direction is unclear.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Reflect",
+        "meta": "Work style",
+        "tone": "roleB",
+        "title": "Consider work style and conditions",
+        "description": "Use the career planning and work style test if your main question is how you want to work and what conditions to investigate.",
+        "purposeHint": "Use this when work conditions are your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Another pair",
+        "tone": "neutral",
+        "title": "Compare two other careers",
+        "description": "Choose another pair if you want to compare either occupation with a different realistic option.",
+        "purposeHint": "Use this when you have another career in mind.",
+        "ctaLabel": "Choose careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "Next actions",
+        "tone": "accent",
+        "title": "Save your interview questions",
+        "description": "Organize the questions and next actions you want to take to an employer or training provider.",
+        "purposeHint": "Use this when you are ready to follow up.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each career profile",
+    "profileLinks": [
+      {
+        "label": "Coil Winders, Tapers, and Finishers",
+        "href": "/en/career/jobs/coil-winders-tapers-and-finishers"
+      },
+      {
+        "label": "Machine Feeders and Offbearers",
+        "href": "/en/career/jobs/machine-feeders-and-offbearers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the practical difference between the two jobs?",
+      "answer": "A coil winder's work centers on producing an electrical coil or related component; a feeder or offbearer's work centers on moving material into or away from equipment. The feeder's material may have nothing to do with coils. Both occupations can include recording information or checking material, but the product, station and assigned responsibilities determine what a particular employee actually does."
+    },
+    {
+      "id": "entry",
+      "question": "Do I need a degree or a license before applying?",
+      "answer": "Start with the employer's entry and paid-training requirements rather than assuming either title requires a particular degree or a universal personal license. A covered repair business or a separate kind of electrical work may have its own rules; California's repair dealer registration and Texas's limited manufacturing exemption address different situations. Local rules and employer requirements still need to be checked for the actual work."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare pay and future raises?",
+      "answer": "Compare the full written offer, not only the hourly headline. A base rate may be supplemented by shift premiums, overtime or bonuses, while benefits and out-of-pocket training costs change the value of the package. Ask which component skills, material responsibilities, review duties or credentials the employer uses in grading and pay reviews; those are questions about that employer, not proven universal causes of higher pay. Avoid an offer that promises growth but gives no chance to learn the occupation's central work. For two offers in the same area and at a comparable level, calculate expected paid hours, premiums, benefits, travel and training costs on the same assumptions."
+    },
+    {
+      "id": "physical",
+      "question": "Which job is more physically demanding?",
+      "answer": "The actual station matters more than the title. Coil work may involve standing and repeated detailed handling; feeding or offbearing may involve moving, lifting or stacking materials and keeping pace with a process. Ask for the material weights, frequency, assistance, break arrangements and shift before deciding whether either setting is sustainable for you."
+    },
+    {
+      "id": "automation",
+      "question": "What can automation or AI change in these jobs in 2026?",
+      "answer": "Digital tools can help organize production information or flag a mismatch when a workplace has configured the relevant records and rules. A suggested match does not establish the actual material identity or authorize a release: a person must check the evidence and the workplace's assigned reviewer makes the decision. The occupational descriptions alone do not establish an AI replacement rate, adoption rate or forecast for these workers."
+    },
+    {
+      "id": "switch",
+      "question": "Can experience in one role help me move to the other?",
+      "answer": "Recordkeeping, material identification and communicating a discrepancy can provide useful questions and examples for either application. Moving from material flow to coil production still requires learning the particular component and production process; moving in the other direction requires learning the actual material, station and handoff. An employer must assess training and authorization for its own equipment."
+    },
+    {
+      "id": "interest",
+      "question": "Both profiles show Holland RCI. Does that make them interchangeable?",
+      "answer": "No. The same top-three interest ordering can accompany quite different tasks and work conditions. Treat it as a prompt to investigate hands-on, organized and information-focused activities, then compare the actual component, material flow, physical demands and schedule. It does not determine competence or predict an employment decision."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupational tasks and wages",
+      "links": [
+        {
+          "label": "O*NET: coil winders, tapers, and finishers",
+          "href": "https://www.onetonline.org/link/details/51-2021.00",
+          "note": "2026 occupational profile, tasks and work activities; SOC 51-2021.00."
+        },
+        {
+          "label": "O*NET: machine feeders and offbearers",
+          "href": "https://www.onetonline.org/link/details/53-7063.00",
+          "note": "2026 occupational profile, tasks and work activities; SOC 53-7063.00."
+        },
+        {
+          "label": "O*NET: coil winder national wages",
+          "href": "https://www.onetonline.org/link/localwages/51-2021.00",
+          "note": "BLS 2025 national annual and hourly wage percentiles shown for the occupation."
+        },
+        {
+          "label": "O*NET: feeder and offbearer national wages",
+          "href": "https://www.onetonline.org/link/localwages/53-7063.00",
+          "note": "BLS 2025 national annual and hourly wage percentiles shown for the occupation."
+        },
+        {
+          "label": "BLS: assemblers and fabricators",
+          "href": "https://www.bls.gov/ooh/production/assemblers-and-fabricators.htm",
+          "note": "Occupational description and May 2025 median for coil winders."
+        },
+        {
+          "label": "BLS: OEWS percentile estimates",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Explanation of occupational wage percentiles."
+        },
+        {
+          "label": "BLS: OEWS methodology",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "May 2025 survey method and wage coverage."
+        },
+        {
+          "label": "U.S. patent US4388952A: coil winding apparatus",
+          "href": "https://patents.google.com/patent/US4388952A/en",
+          "note": "Abstract describes wire supply bobbin, passage and winding spool; a historical design, not a workplace assignment."
+        }
+      ]
+    },
+    {
+      "id": "safety-and-entry",
+      "title": "Safety, pay and state examples",
+      "links": [
+        {
+          "label": "OSHA: control of hazardous energy",
+          "href": "https://www.osha.gov/control-hazardous-energy",
+          "note": "Hazardous energy during servicing and maintenance; not a paper-exercise operating procedure."
+        },
+        {
+          "label": "U.S. Department of Labor: overtime pay",
+          "href": "https://www.dol.gov/agencies/whd/overtime",
+          "note": "Federal overtime framework and coverage."
+        },
+        {
+          "label": "Texas TDLR: electrician licensing exemptions",
+          "href": "https://www.tdlr.texas.gov/electricians/exemptions.htm",
+          "note": "Manufacturing exemption for authorized employees of electrical equipment manufacturers."
+        },
+        {
+          "label": "California BHGS: electronic and appliance repair applicants",
+          "href": "https://bhgs.dca.ca.gov/applicants/ear.html",
+          "note": "Covered repair business registration; not a general credential for these occupations."
+        },
+        {
+          "label": "California BHGS: consumer guide",
+          "href": "https://bhgs.dca.ca.gov/consumers/ear.shtml",
+          "note": "Scope and consumer context for regulated electronic and appliance repair."
+        },
+        {
+          "label": "Federal Student Aid: evaluating offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Compare education costs and financial aid when considering a paid course."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day paper portfolio",
+    "title": "Try the work questions before buying equipment or training",
+    "summary": "Choose a track and make four different paper artifacts from the free public sources linked below. This option is included because both O*NET profiles provide occupation-specific tasks and records that can be explored without operating equipment. Do not connect power, assemble, operate, inspect or test equipment. The portfolio is an exploration aid, not a credential or authorization.",
+    "tracks": [
+      {
+        "id": "coil",
+        "title": "Track A: coil component production",
+        "badge": "Component focus",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the task list at https://www.onetonline.org/link/details/51-2021.00. Make a one-page component task map linking a work order, wire, insulation and a production record to the tasks the profile actually lists. Mark which details the profile does not supply for a particular employer. Check that the map describes the occupation and does not instruct a reader to wind or test a coil."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the description and Figure 2 at https://patents.google.com/patent/US20190006901A1/en. Produce a component relationship card for coil 112, stator tooth 114 and motor housing 102. Cite the source and label it a historical design distinct from the trial apparatus; do not create assembly instructions."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read Work Context at https://www.onetonline.org/link/details/51-2021.00. Write a station-conditions brief using two named questions and displayed response categories; formulate two coil-employer questions and explain why national responses do not establish an actual workplace condition."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read page 57 of https://www.energy.gov/sites/default/files/2014/04/f15/amo_motors_handbook_web.pdf#page=57. Produce an evidence card identifying the winding turns, slot patterns and wire size discussed for motor repair. Explicitly distinguish repair background from a production order and do not supply any real equipment values."
+          }
+        ]
+      },
+      {
+        "id": "feeder",
+        "title": "Track B: material feeding and offbearing",
+        "badge": "Material flow focus",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read https://www.onetonline.org/link/details/53-7063.00 and draw a paper flow map with incoming material, equipment and outgoing material. Attach three source-listed tasks to the appropriate part of the map, and identify one decision the occupational description does not assign to a particular worker. No real material or equipment is needed."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the abstract of https://patents.google.com/patent/US5209414A/en. Create a material-flow source card distinguishing the described spool from the wire-feeding mechanism. Cite the abstract and identify this as a different historical design from the trial patent; no equipment or physical activity."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read Work Context at https://www.onetonline.org/link/details/53-7063.00. Write a material-handler station brief using two named survey questions and their response categories; add two employer questions about handling assistance or schedule and distinguish national responses from one workplace."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the feeder task list at https://www.onetonline.org/link/details/53-7063.00. Produce an evidence-review table: cite two source-described material identification or quantity tasks and identify one unsupported assumption that every feeder can approve a production release. Check that the source supports the first two and explain why the last cannot be inferred."
+          }
+        ]
+      }
+    ]
+  }
+}

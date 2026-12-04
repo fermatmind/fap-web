@@ -1,0 +1,582 @@
+{
+  "pairId": "dispatchers-except-police-fire-and-ambulance-vs-light-truck-drivers",
+  "locale": "en",
+  "title": "Dispatchers vs. Light Truck Drivers: Reassign the Work or Complete the Route?",
+  "shortTitle": "Dispatchers vs. Light Truck Drivers",
+  "description": "Compare dispatch excluding police, fire and ambulance and light-truck delivery, pay, licenses and handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A store moves its receiving cutoff to 3:30 p.m. A driver reports the earliest arrival is 3:40, while another vehicle appears free at 3:15. The dispatcher has to compare availability, customer instructions and whether a transfer is actually possible. The driver has to communicate the trip status when safely stopped and follow confirmed instructions. A free vehicle is not enough to promise a delivery when the load is elsewhere and no transfer has been approved.\n\nChoose dispatch excluding police, fire and ambulance if you enjoy coordinating multiple requests, schedules and handoffs from a central operation. Consider light truck driving if you prefer taking an assigned vehicle and shipment through a route and communicating what happens on the road. The occupations overlap in delivery and customer service, but they make different decisions and face different work conditions. This dispatcher category excludes police, fire and ambulance dispatch.\n",
+    "roleA": {
+      "badgeTitle": "Dispatcher excluding police, fire and ambulance",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Dispatcher, fleet dispatcher",
+      "keywords": "Assignments, vehicles, schedule, work orders"
+    },
+    "roleB": {
+      "badgeTitle": "Light truck driver",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Delivery driver, light truck driver",
+      "keywords": "Delivery, route, cargo, receiving"
+    },
+    "interviewBoundaryTitle": "What is actually approved?",
+    "interviewBoundaryQuestions": [
+      "Who verifies a changed delivery window?",
+      "Who confirms the vehicle, load and destination?"
+    ],
+    "riasecBoundaryNote": "Three-letter labels order six occupational scores; O*NET separately publishes short codes CR and RC. Interest does not confer a driver license."
+  },
+  "topology": {
+    "title": "A delayed load and a free vehicle",
+    "summary": "The delivery scenario is invented; SF 1103 only illustrates government-shipment fields.",
+    "ariaLabel": "Dispatch and driving handoffs",
+    "leftZoneTitle": "Dispatch",
+    "leftSteps": [
+      {
+        "title": "Compare",
+        "detail": "A reports 3:40 against a 3:30 cutoff."
+      },
+      {
+        "title": "Verify",
+        "detail": "Check destination, transfer and alternative window."
+      },
+      {
+        "title": "Propose",
+        "detail": "Ask an authorized operations lead before changes."
+      }
+    ],
+    "centerZoneTitle": "Unresolved",
+    "upperBridge": {
+      "title": "Timing",
+      "line1": "A is 10 minutes later than the cutoff.",
+      "line2": "B is free at 3:15 but A has the load."
+    },
+    "lowerBridge": {
+      "title": "Boundary",
+      "line1": "No transfer or site is approved.",
+      "line2": "Consignee and destination are unknown."
+    },
+    "rightZoneTitle": "Driver",
+    "rightSteps": [
+      {
+        "title": "Report",
+        "detail": "Draft status for use when safely stopped."
+      },
+      {
+        "title": "Confirm",
+        "detail": "Ask authorized dispatch for instructions."
+      },
+      {
+        "title": "Hold",
+        "detail": "No real vehicle or cargo action is authorized."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the handoffs",
+    "summary": "Dispatch plans across assignments; a driver carries out a confirmed route.",
+    "roleAColumn": "Dispatcher",
+    "roleBColumn": "Light truck driver",
+    "expandButtonLabel": "Show 3 more rows: real work cost, entry and boundary",
+    "collapseButtonLabel": "Hide 3 rows: real work cost, entry and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Primary output",
+        "roleA": "Coordinate requests, schedules, vehicles and status handoffs.",
+        "roleB": "Operate assigned vehicle and complete pickup or delivery documentation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "Which workers, vehicles, locations and time windows are available?",
+        "roleB": "What load, destination, route and instructions are confirmed?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools and work",
+        "roleA": "O*NET lists TMW PowerSuite and COMMANDconcrete among dispatcher software examples; actual scheduling systems vary by employer.",
+        "roleB": "Vehicle, delivery documents, route tools and assigned cargo-handling equipment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Quality check",
+        "roleA": "Confirm assignment, notification and acknowledgement with the right people.",
+        "roleB": "Check shipping information and report delays under employer procedures.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Employers and cycle",
+        "roleA": "Fleet, service and transport operations; queue, changes and shift handoff.",
+        "roleB": "Delivery employers; loading, travel, receiving and return or next stop.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Real work cost",
+        "roleA": "Interruptions and competing priorities without direct site visibility.",
+        "roleB": "Traffic, weather, lifting, multiple stops and paid or unpaid waiting.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Entry and transfer",
+        "roleA": "Employer-specific systems and scheduling instruction; driving knowledge can inform coordination.",
+        "roleB": "BLS typical high school or equivalent and short-term training; verify license for actual vehicle and operation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "Vehicle availability alone does not authorize cargo transfer.",
+        "roleB": "Receive changes safely and follow the employer’s confirmed procedures.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A receiving window changes",
+    "summary": "GSA SF 1103 provides government shipment-field examples; the local delivery is invented.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "A has the load and reports 3:40 against a 3:30 cutoff. B is free at 3:15, but no transfer or site is approved.",
+    "triggerCaveat": "Consignee, precise destination and replacement appointment are unknown; no real delivery is authorized.",
+    "rows": [
+      {
+        "stage": "Dispatch",
+        "roleLabel": "Dispatcher",
+        "tone": "roleA",
+        "verifiedFacts": "The reported arrival is ten minutes after cutoff.",
+        "openGaps": "Transfer, destination and alternative window are unconfirmed.",
+        "actionAndApproval": "Ask an authorized operations lead to verify before proposing a change."
+      },
+      {
+        "stage": "Route",
+        "roleLabel": "Light truck driver",
+        "tone": "roleB",
+        "verifiedFacts": "A holds the load and B is reported free.",
+        "openGaps": "B’s location and transfer authorization are unknown.",
+        "actionAndApproval": "Draft a status note for a safe stop and seek confirmed instructions from authorized dispatch."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Do not promise a transfer",
+    "recoveryAcceptanceCriteria": "Both notes preserve the ten-minute difference and unknowns; B availability is not proof of feasible transfer or timely delivery. This is paper only.",
+    "defenseLayerNote": "Alex approves the paper exercise; each writer corrects their note."
+  },
+  "payAndCerts": {
+    "title": "Pay, driver credentials and state scope",
+    "summary": "Compare employee wage rates, paid time and the actual vehicle.",
+    "salaryHeading": "May 2025 national employee wages",
+    "salaryBody": "The light-truck-driver 90th percentile exceeds the dispatcher 75th percentile even though the dispatcher median is higher; those percentiles describe different employee groups, not a predicted individual transition. May 2025 national OEWS employee wage estimates at the 10th, 25th, 50th, 75th and 90th percentiles were $36,030, $42,750, $50,340, $62,450 and $78,140 for dispatchers excluding police, fire and ambulance. For light truck drivers they were $30,800, $37,270, $44,860, $52,310 and $80,310. The medians differ by $5,480. Annualized hourly wages assume 2,080 hours; actual pay depends on paid hours. OEWS excludes self-employed earnings, overtime pay, shift differentials and employer benefits, though some commissions and production bonuses are included.\n\nCompare paid time and entry costs, not just the headline rate. A dispatch position may pay an hourly or salary base and require training on its system and service territory. A driver may have paid onboarding, a license expense or a schedule that includes loading and waiting. Ask whether time between stops, vehicle checks, travel and delays are paid, which benefits apply and who supplies equipment. A self-employed delivery operator's revenue must be reduced by vehicle, fuel, insurance, maintenance and unpaid administrative costs; OEWS employee wages are not that person's profit.\n\nFor an invented five-year example, one worker earns $35,000 annually while working and learning: $175,000 before tax over five years. Another pays $10,000 net training costs, earns $20,000 in year one and $42,500 in each of the next four years: $190,000 wages less $10,000 costs equals $180,000, or $5,000 more under these assumptions. Assume no debt, interest, benefits or overtime and no further wage increase after year two. This illustrates cash flow, not a forecast. Compare same-area similar-level written offers using guaranteed hourly base times paid hours and weeks or salary; list conditional bonuses, vehicle expenses, benefits, training and unpaid time separately.",
+    "certs": [
+      {
+        "name": "Driver license and possible CDL",
+        "officialScope": "California and Texas classify licenses using the actual vehicle, rating, passenger capacity and cargo; some operations require endorsements.",
+        "workplaceBoundary": "A light-truck job does not automatically require a CDL, but any real driver must hold the appropriate license.",
+        "verificationTips": "Ask each state and employer about the specific vehicle, cargo and route.",
+        "officialLinks": [
+          {
+            "label": "California CDL classes",
+            "href": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/commercial-driver-licenses-cdl/commercial-driver-license-classes-certifications/"
+          },
+          {
+            "label": "Texas license classes",
+            "href": "https://www.dps.texas.gov/section/driver-license/classes-driver-licenses"
+          }
+        ]
+      },
+      {
+        "name": "Powered industrial truck training",
+        "officialScope": "OSHA requires employer training, evaluation and certification for powered industrial truck operators under its standard.",
+        "workplaceBoundary": "This applies to the covered workplace equipment when operated; it is not a road driver license or a blanket requirement for dispatchers.",
+        "verificationTips": "Ask whether the assignment includes covered equipment and how the employer evaluates operators.",
+        "officialLinks": [
+          {
+            "label": "OSHA powered industrial truck training",
+            "href": "https://www.osha.gov/etools/powered-industrial-trucks/training"
+          }
+        ]
+      },
+      {
+        "name": "OSHA Outreach course",
+        "officialScope": "OSHA describes general safety-awareness courses with completion cards.",
+        "workplaceBoundary": "Outreach is not an OSHA certification and does not replace specific standard-required training or a driver license.",
+        "verificationTips": "Ask whether the employer accepts or requires a course for the actual work.",
+        "officialLinks": [
+          {
+            "label": "OSHA Outreach",
+            "href": "https://www.osha.gov/training/outreach"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Dispatch",
+        "question": "Who confirms a change and how is it acknowledged?"
+      },
+      {
+        "label": "Driving",
+        "question": "Which vehicle, cargo and license are required?"
+      },
+      {
+        "label": "Pay",
+        "question": "Are loading, waiting and training hours paid?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore dispatch and delivery handoffs",
+    "summary": "Use public sources and invented paper assignments only.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Dispatcher excluding police, fire and ambulance",
+        "badge": "Dispatch",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET dispatcher tasks. Draft an invented work-order queue with three requests, a status for each and a question for an authorized supervisor. Accept when the records reflect source-listed coordination tasks and no assignment is actually issued. Public source: https://www.onetonline.org/link/details/43-5032.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read GSA SF 1103 page 1. Build a paper checklist of shipment identity fields for an invented handoff, explicitly marking the form's government overseas context. Accept when origin, destination, shipper and consignee are present and no form is submitted. Public source: https://www.gsa.gov/system/files/SF_1103.pdf#page=1"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read O*NET's dispatcher tasks on communicating with personnel and supervisors. Draft an invented shift handoff with a scheduled request, one delay and an unresolved approval question. Accept when the next reader can distinguish confirmed facts from unknowns and no reassignment is promised. Public source: https://www.onetonline.org/link/details/43-5032.00"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read BLS's delivery-driver work description. Produce an invented coordination note identifying two points where a dispatcher needs driver-reported information and a question about the employer's communication process. Accept when it distinguishes desk coordination from physical driving and authorizes no road action. Public source: https://www.bls.gov/ooh/transportation-and-material-moving/delivery-truck-drivers-and-driver-sales-workers.htm"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Light truck driver",
+        "badge": "Delivery",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET light-truck-driver tasks. Draft an invented delivery handoff with fields for destination, package description and reported status. Accept when it cites a source task and contains no real address or delivery. Public source: https://www.onetonline.org/link/details/53-3033.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read BLS's delivery-driver profile. Create a paper route-day timeline showing three distinct stages such as loading, driving and delivery, with one question about which time is paid. Accept when the stages are tied to the source and no real route or vehicle is used. Public source: https://www.bls.gov/ooh/transportation-and-material-moving/delivery-truck-drivers-and-driver-sales-workers.htm"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read O*NET's light truck driver task list, including checks of tires, lights, brakes and other vehicle systems. Create an invented pre-trip condition report with three vehicle-system fields, a space for an observed concern and a question for the responsible supervisor. Accept when all conditions are labelled hypothetical and no real inspection or driving occurs. Public source: https://www.onetonline.org/link/details/53-3033.00"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read O*NET's light truck driver task list about records and deliveries. Prepare an invented delivery-exception record separating a recipient, package count, reported delivery issue and a question for dispatch. Accept when the record preserves all four fields and does not claim a real delivery, recipient contact or vehicle action. Public source: https://www.onetonline.org/link/details/53-3033.00"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare coordination and delivery",
+    "summary": "A dispatcher receives requests, assigns or schedules workers and vehicles, relays instructions and tracks changes. O*NET describes communicating with personnel, supervisors and customers and recording information such as work orders or delays. A dispatcher may work with delivery fleets, service technicians, transportation or another operation. The best assignment depends on the actual location, capacity, customer window, equipment and employer procedures; a screen showing that a vehicle is free is only one piece of the picture.\n\nA light truck driver operates a vehicle to deliver or pick up goods, checks shipping information, reports delays and may load or unload as assigned. BLS describes delivery work ranging from local routes with many stops to other kinds of scheduled delivery. A driver may handle a proof of delivery or customer interaction, but the actual vehicle, load, lifting and documentation requirements vary. The driver's first responsibility is to use the employer's safe procedures and applicable road rules, including communicating only when safe and permitted.\n\nTools overlap in a different sequence. O*NET lists TMW PowerSuite and COMMANDconcrete among software examples for dispatchers; these are examples, not tools every employer uses. A fleet dispatcher may match available vehicles to pickup windows, a service dispatcher may coordinate technician appointments, and a materials dispatcher may track delivery requests and changes. The actual system and approval rules vary. A light truck driver follows an assigned route, checks shipping documents and reports delays. A digital address or status is useful only if it matches the authorized order. Ask who confirms a changed destination and how a driver reports a missed window when safe to do so.\n\nDispatch can involve interruptions, multiple priorities and shift handoffs. A missed update can affect several people, and the person at the desk may not see a site condition directly. Driving adds traffic, weather, physical handling and time at pickup or receiving sites. Some drivers spend much of the day making short stops; others have different routes and schedules. Ask about paid loading, waiting, travel and breaks rather than comparing only a quoted hourly rate.\n\nBLS describes a high school diploma or equivalent and short-term on-the-job training as typical for light truck drivers. Preparation for dispatch excluding police, fire and ambulance varies by industry and employer; ask what systems, geography and escalation procedures are taught. A driver needs the correct license for the actual vehicle and operation. The vehicle's rating, passengers, cargo and applicable jurisdiction can affect the license class; the occupation name alone does not establish that every light truck driver needs a commercial driver's license.\n\nThe six occupational interest scores rank Conventional, Realistic and Enterprising first for dispatchers, shown as Holland CRE. For light truck drivers they rank Realistic, Conventional and Enterprising, shown as Holland RCE. O*NET separately publishes short codes CR and RC. These labels describe broad activity patterns and do not establish a driving qualification, safety record or ability to manage a busy dispatch queue.\n\nA dispatcher can ask whether another vehicle is available, but availability does not prove that cargo can be transferred, that a receiving site is open or that the second driver can reach it in time. An operations lead and the people responsible for the shipment must verify the actual conditions. The driver who already has the goods can report the current situation and ask for confirmed instructions; no one should infer permission to transfer a load from a schedule alone.\n\nGSA's SF 1103, revision September 2003, is a U.S. government bill of lading for international and domestic overseas shipments. Page 1 contains origin, destination, shipper, consignee, package count and article-description fields. It illustrates why identifying the parties and cargo matters, but it is not a universal local-delivery form and this exercise does not authorize filing it. A real carrier uses the documents and procedures that apply to its own operation.\n\nWhen a schedule changes, preserve the old and new facts separately. Record who reported the delay, which destination or consignee needs verification, and who can authorize an alternative. A clear handoff keeps the next decision visible without claiming a delivery occurred. A driver should use communication equipment and respond to changes only in compliance with law and employer safety policy; a paper exercise cannot approve real driving or cargo handling.\n\nCalifornia's DMV describes commercial license classes and the conditions for particular vehicles and endorsements. Texas's Department of Public Safety distinguishes noncommercial and commercial classes using vehicle ratings, combinations, passengers and cargo. A small vehicle can still trigger special requirements in some circumstances; a vehicle that does not require a CDL still requires an appropriate driver's license. Ask the state licensing agency and employer about the exact vehicle, cargo, route and endorsements rather than assuming that every light truck job requires the same credential.\n\nA dispatcher who does not drive as part of the assignment does not automatically need the driver's vehicle license simply because the fleet has trucks. An employer may require particular dispatch software, a safety course or industry-specific knowledge. A driver moving into dispatch can bring knowledge of receiving sites and delivery records, then learn the employer's scheduling and escalation system. A dispatcher moving into driving must separately meet the license and employer requirements for the actual vehicle.\n\nOptional credentials can support a job application but must be evaluated against the role. Ask who issues a training completion card, what it covers, whether the employer accepts it and whether the time and fee are paid. A course or paper portfolio is not a driver's license and cannot authorize a vehicle, load transfer or unsafe communication while driving.\n\nAsk a dispatch employer which requests the team coordinates, how many systems or communication channels are used and who decides when an assignment changes. Ask how a new worker learns the service area and what happens during a shift handoff. For a driver role, ask about vehicle type, physical handling, number of stops, paid waiting and how the employer handles a delivery that cannot be completed safely.\n\nCompare the whole offer: guaranteed hours, overtime eligibility, training, license costs, vehicle and fuel, benefits and schedule. Ask how grades and experience affect pay. A dispatch role that includes supported scheduling and exception resolution can offer different experience from one limited to copying messages; a driving role that includes route ownership and confirmed handoffs differs from one that offers no support for delays. Additional duties do not guarantee higher pay, so verify the written terms.\n\nFinally ask how the organization separates a proposed change from an approved one. A reliable process tells a dispatcher whom to consult and a driver how to receive a confirmed instruction when safely stopped. A paper portfolio can show careful communication; it does not replace a driving license, on-the-job training or an authorized delivery.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who approves a change and how does the driver receive it safely?"
+    ],
+    "crossTrackNote": "A paper handoff does not authorize driving or a transfer.",
+    "offlinePrintHint": "Bring questions to an employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Scheduling",
+        "summary": "Track requests, vehicles and confirmed windows.",
+        "interviewQuestions": [
+          "Who approves a change?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Delivery records",
+        "summary": "Match destination and load to instructions.",
+        "interviewQuestions": [
+          "Who confirms a mismatch?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Escalation",
+        "summary": "Separate available resources from approved transfer.",
+        "interviewQuestions": [
+          "Who verifies feasibility?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Safe communication",
+        "summary": "Report a delay under employer procedures.",
+        "interviewQuestions": [
+          "How is a change acknowledged?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Interruptions",
+        "summary": "Ask about queue and shift handoffs.",
+        "interviewQuestions": [
+          "How are competing tasks prioritized?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Road and lifting",
+        "summary": "Ask about vehicles, stops and physical handling.",
+        "interviewQuestions": [
+          "What training is paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Systems",
+        "summary": "Ask how dispatch tools are taught.",
+        "interviewQuestions": [
+          "Who handles exceptions?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Licenses",
+        "summary": "Check actual vehicle and route.",
+        "interviewQuestions": [
+          "Which class and endorsement apply?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a delivery handoff",
+    "summary": "Spend five minutes on one track and write to Alex.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "GSA SF 1103 government bill of lading",
+        "href": "https://www.gsa.gov/system/files/SF_1103.pdf#page=1",
+        "note": "Revision 9/2003, page 1; government international and domestic overseas shipments."
+      },
+      {
+        "label": "Dispatcher tasks",
+        "href": "https://www.onetonline.org/link/details/43-5032.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Light truck driver tasks",
+        "href": "https://www.onetonline.org/link/details/53-3033.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "An invented store changes its receiving cutoff to 3:30 p.m. Driver A reports an earliest arrival of 3:40. Vehicle B is free at 3:15, but A already has the load and neither a transfer site nor transfer is approved. The consignee, exact delivery address and new appointment are unknown.\n\nAlex approves the paper exercise and each writer corrects their note. No driving, transfer, contact, shipment, government filing or delivery is authorized.",
+    "taskA": {
+      "title": "Track A · Dispatch",
+      "instruction": "Ask an authorized operations lead to verify the consignee, destination, transfer and alternative window before proposing reassignment. Do not promise delivery or authorize a transfer."
+    },
+    "taskB": {
+      "title": "Track B · Driver",
+      "instruction": "Draft the driver's status update for use when safely stopped, preserving A's load and reported arrival. Ask the authorized dispatcher to confirm the destination and instructions. Do not operate a vehicle or move cargo."
+    },
+    "rubricTitle": "Review the paper handoff",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common and selected-track checks.",
+    "rubricItems": [
+      "Common: Address Alex, cite SF 1103 and selected O*NET task; calculate 10 minutes late, state A has the load and B is free at 3:15, and identify two unknowns.",
+      "Common: Explain that B availability does not prove a transfer or timely delivery; Alex approves paper and the writer corrects. No real action is authorized.",
+      "Track A: Ask an authorized operations lead to verify consignee, destination, transfer and new window; do not promise or authorize.",
+      "Track B: Draft the status for a safe stop and ask the authorized dispatcher to confirm destination and instructions; do not drive or transfer cargo."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Alex, SF 1103 illustrates consignee and destination fields; O*NET describes dispatchers assigning and communicating work. A has the load and reports 3:40, ten minutes after the 3:30 cutoff. B is free at 3:15, but the transfer site and transfer are not approved; the destination and new appointment are unknown. B's availability does not show the transfer or delivery is feasible. Please ask the authorized operations lead to verify the consignee, destination, transfer and alternate window before proposing a change. You approve the paper exercise and I correct my note; no delivery or transfer is authorized. No real action is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Alex, SF 1103 shows origin and consignee fields; O*NET describes drivers checking documents and reporting delays. When safely stopped, my paper status would say A has the load and earliest arrival is 3:40, ten minutes after the 3:30 cutoff. B is free at 3:15, but a transfer is not approved; the consignee and precise destination are unknown. B's availability alone cannot establish a feasible transfer or timely delivery. Please ask the authorized dispatcher to confirm the destination and instructions before any real change. You approve this paper exercise and I correct my note; no driving or cargo movement is authorized. No real action is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Dispatchers",
+        "href": "/en/career/jobs/dispatchers-except-police-fire-and-ambulance"
+      },
+      {
+        "label": "Light Truck Drivers",
+        "href": "/en/career/jobs/light-truck-drivers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "May 2025 OEWS employee medians were $50,340 for dispatchers excluding police, fire and ambulance and $44,860 for light truck drivers, a $5,480 difference. Distributions overlap and do not predict an individual offer."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting wages?",
+      "answer": "No. Percentiles cover national employee rates across experience levels. Ask about the actual entry rate, guaranteed hours and paid training."
+    },
+    {
+      "id": "3",
+      "question": "Do OEWS wages include self-employment and overtime?",
+      "answer": "OEWS excludes self-employed earnings, overtime pay, shift differentials and employer benefits, though some commissions and production bonuses are included. Self-employed revenue must be compared after business expenses."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare pay and advancement?",
+      "answer": "Compare same-area similar-level offers by guaranteed hourly base times paid hours and weeks or stated salary; separate conditional bonuses, benefits, waiting, loading, vehicle costs and training. Ask how grade and experience affect pay. For dispatch, ask whether the job teaches supported scheduling and exception resolution rather than only message copying. For driving, ask about paid route ownership, delivery handoffs and support for delays rather than an unsupported route. Added duties do not guarantee higher pay."
+    },
+    {
+      "id": "5",
+      "question": "Does every light truck driver need a CDL?",
+      "answer": "No blanket conclusion follows from the occupation title. California and Texas rules depend on the actual vehicle, rating, cargo and passengers; check the appropriate state and employer for the specific operation."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace either role in 2026?",
+      "answer": "O*NET lists scheduling and database software for dispatchers. If approved, a worker might organize requests in scheduling software and use an AI assistant to draft a summary; an authorized person must verify the actual vehicle, address and approval. AI cannot authorize a load transfer or make it safe to use a device while driving. This is a possible workflow, not proof of universal adoption."
+    },
+    {
+      "id": "7",
+      "question": "Does a free vehicle authorize a transfer?",
+      "answer": "No. A vehicle’s availability is not proof that the load, location, timing and transfer are approved. The actual employer’s authorized personnel must decide."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "sources",
+      "title": "Occupational, vehicle and state sources",
+      "links": [
+        {
+          "label": "Dispatcher tasks",
+          "href": "https://www.onetonline.org/link/details/43-5032.00"
+        },
+        {
+          "label": "Light truck driver tasks",
+          "href": "https://www.onetonline.org/link/details/53-3033.00"
+        },
+        {
+          "label": "GSA SF 1103",
+          "href": "https://www.gsa.gov/system/files/SF_1103.pdf#page=1"
+        },
+        {
+          "label": "BLS delivery drivers",
+          "href": "https://www.bls.gov/ooh/transportation-and-material-moving/delivery-truck-drivers-and-driver-sales-workers.htm"
+        },
+        {
+          "label": "California driver classes",
+          "href": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/commercial-driver-licenses-cdl/commercial-driver-license-classes-certifications/"
+        },
+        {
+          "label": "Texas driver classes",
+          "href": "https://www.dps.texas.gov/section/driver-license/classes-driver-licenses"
+        },
+        {
+          "label": "OSHA powered industrial truck training",
+          "href": "https://www.osha.gov/etools/powered-industrial-trucks/training"
+        },
+        {
+          "label": "OSHA Outreach",
+          "href": "https://www.osha.gov/training/outreach"
+        },
+        {
+          "label": "BLS occupation characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "Dispatcher wages",
+          "href": "https://www.onetonline.org/link/localwages/43-5032.00"
+        },
+        {
+          "label": "Driver wages",
+          "href": "https://www.onetonline.org/link/localwages/53-3033.00"
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    }
+  ]
+}

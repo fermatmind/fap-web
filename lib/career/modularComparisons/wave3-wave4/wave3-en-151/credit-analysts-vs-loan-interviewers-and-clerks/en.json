@@ -1,0 +1,659 @@
+{
+  "pairId": "credit-analysts-vs-loan-interviewers-and-clerks",
+  "locale": "en",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "title": "Credit Analyst vs. Loan Interviewer and Clerk: Evaluate the File or Get It Ready?",
+  "shortTitle": "Credit Analyst vs. Loan Interviewer and Clerk",
+  "description": "Compare credit analysis with loan processing. See who tracks missing documents, who reviews repayment evidence and where mortgage licensing starts.",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A lender opens a file and finds two months of statements where the review checklist asks for three. Someone traces the missing month and gets it into the right version of the file. Someone else decides what conclusions can be supported with the available evidence and writes up the remaining gaps. A loan interviewer or clerk keeps the application record usable and moves it to the right review queue. A credit analyst evaluates evidence and prepares a credit memo or recommendation for authorized review. Follow operations if you enjoy reducing friction for applicants and keeping a file moving through verifiable states. Follow analysis if you want to articulate how a fact changes a conclusion and defend that reasoning to a reviewer. The two roles can work on the same file, but a clean application record and a supportable credit recommendation are different results.",
+    "roleA": {
+      "badgeTitle": "Credit analyst",
+      "riasecLabel": "Holland CEI",
+      "aliases": "Credit risk analyst and credit administrator are reported occupational titles. Ask whether the seat does new-business analysis, periodic review or exception work.",
+      "keywords": "Credit memo, statement period, exception log"
+    },
+    "roleB": {
+      "badgeTitle": "Loan interviewer and clerk",
+      "riasecLabel": "Holland CES",
+      "aliases": "BLS calls people in this group loan interviewers, loan processors and loan clerks. Check the tasks, especially whether the posting concerns a licensed origination position.",
+      "keywords": "Loan origination system, document index, intake record"
+    },
+    "interviewBoundaryTitle": "Ask how a file changes hands",
+    "interviewBoundaryQuestions": [
+      "When a statement is missing, what may the analyst carry into a recommendation and whose decision is it to proceed?",
+      "Which communications are clerical and which need a licensed or registered mortgage loan originator in this team?"
+    ],
+    "riasecBoundaryNote": "Interest codes describe activity preferences. On-the-job performance depends on skills, training, supervision and the particular role."
+  },
+  "topology": {
+    "title": "Move the evidence, then make the case",
+    "summary": "The same file has two timelines. A processor's timeline records what arrived and when the review can start. An analyst's timeline records how new information changes a conclusion. A new version of the file can affect both timelines without changing the decision owner.",
+    "ariaLabel": "Three steps for reviewing credit and three steps for preparing the loan file joined by a document index and open questions",
+    "leftZoneTitle": "Credit review",
+    "leftSteps": [
+      {
+        "title": "Check the record",
+        "detail": "Use the approved sources and periods in the file. Check whether the named statement was issued for this borrower and date before bringing a value into the calculation."
+      },
+      {
+        "title": "Write the analysis",
+        "detail": "Separate calculations supported by evidence from assumptions and missing inputs. Document why the omitted material matters for the review instead of averaging across an unknown period."
+      },
+      {
+        "title": "Route to authority",
+        "detail": "Send the memo and unresolved exceptions to the designated reviewer. When the missing input arrives, reconcile versions and write what changed before resubmitting."
+      }
+    ],
+    "centerZoneTitle": "Versioned loan file",
+    "upperBridge": {
+      "title": "Operations to analysis",
+      "line1": "Document index and current version",
+      "line2": "Verified periods and open items"
+    },
+    "lowerBridge": {
+      "title": "Analysis to operations",
+      "line1": "Exact evidence request and owner",
+      "line2": "Review impact and next status check"
+    },
+    "rightZoneTitle": "Loan operations",
+    "rightSteps": [
+      {
+        "title": "Capture and index",
+        "detail": "Record which items arrived and attach them to the right application and dates. Assign a stable identifier to a version so another person can see which record was reviewed."
+      },
+      {
+        "title": "Resolve the intake gap",
+        "detail": "Through the authorized workflow, request the named item, record what is still outstanding and route rate or terms questions to the right person. Clerical contact and origination have different boundaries."
+      },
+      {
+        "title": "Hand off a reviewable file",
+        "detail": "Mark the document status and tell the analyst where the new version is. If the publication or attachment is unclear, preserve the open status and record the next follow-up."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "How the two seats spend a working day",
+    "summary": "Look across lending operations, credit review and the supervised mortgage workflow. The overlap is evidence quality. The differences are the artifact you hand off, the questions you may answer and the cost of finding something wrong late.",
+    "roleAColumn": "Credit analyst",
+    "roleBColumn": "Loan interviewer and clerk",
+    "expandButtonLabel": "Show 3 more rows: training and first work, decision and communication limits, and review cycles",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "artifact",
+        "dimension": "Core deliverable",
+        "roleA": "A credit memo or exception note that can be cited in a review. The reader should see which conclusion follows from the financial statements and which question remains unresolved. If two records disagree, identify what the difference changes and whose authority is needed.",
+        "roleB": "A complete, current and traceable application packet. The document index separates received, missing, inconsistent and reviewed items, and shows who owns the next step. A recipient can read it and see which file can move without opening every attachment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "Employer and work object",
+        "roleA": "Banks, specialty lenders and trade-credit teams can use a credit analyst. Commercial credit may start with company financials; a consumer-lending workflow can have different inputs and notices. Ongoing portfolio work uses reviews of already-booked borrowers rather than only new applications.",
+        "roleB": "A lending operations role can be part of a bank, mortgage company or other lender. Work can start at the applicant interview, document intake or downstream quality check. Ask which type of file and which member of the lending team depends on the position's work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records",
+        "roleA": "Use a spreadsheet or statement-spreading program to reconcile values, and a credit memo and exception log to make reasoning reviewable. In mortgage workflows a lender may also use an automated underwriting platform as one input, under its required safeguards.",
+        "roleB": "The loan origination system, approved communications channels and document index track which input belongs to which state and version of the file. The naming and status convention makes replay possible without relying on an applicant's memory or an internal chat history.",
+        "defaultVisible": true
+      },
+      {
+        "id": "quality",
+        "dimension": "Quality standard",
+        "roleA": "Make the conclusion match the quality and quantity of evidence. A decimal can be arithmetically right and still reflect the wrong month or a duplicated value. Put a label on estimates and keep formal decisions in the correct authority workflow.",
+        "roleB": "Make the file complete enough for the named review step. Resolve duplicate uploads, preserve the statement period and leave a verifiable trail for the next owner. Escalate the unanswered question with the requested item and date rather than using a generic note.",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "Work setting and costs",
+        "roleA": "Working through records on screen requires sustained attention. A reviewer can return an entire memo for a source question or changed assumption when the deadline still holds. A person drawn to quantitative work should also expect writing and explaining decisions to colleagues.",
+        "roleB": "Applicant calls, internal queues and service deadlines can interrupt each other. Chasing a missing document can involve repeat contacts about the same issue. The role can call for tact on the phone while still keeping narrow, auditable boundaries in the written file.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Training and first work",
+        "roleA": "A related degree can meet a hiring filter and a sample memo can show how you use it. Entry assignments may start with spreading and review support. Seek evidence of training in the team's own file standards and feedback on whole packets.",
+        "roleB": "BLS assigns high school or equivalent and short-term on-the-job training to the detailed occupation. Systems training and a supervised first queue are practical checks. If the job includes regulated origination, compare the additional education, licensing or registration requirements separately.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Decision and communication limits",
+        "roleA": "The analyst can assemble an evidence-linked recommendation. Approval, declination and required borrower notices are controlled by the creditor's applicable process and assigned authority. Regulated activity is defined by what someone does, beyond how the title reads.",
+        "roleB": "In the residential mortgage example, a supervised clerical employee can collect supporting documents and request missing information. Route offers, negotiation and rate or terms counseling to the originator. Covered contractor processing has a separate license requirement in California and New York.",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "Review cycle and growth",
+        "roleA": "A move from statement spreading to complete recommendations or portfolio review changes which evidence you must explain and who reads your work. Check the posting for whether it expects commercial borrower analysis, renewal cadence or a loan approval committee package.",
+        "roleB": "Operations can extend from interview and intake to quality assurance, processing or a later role such as loan officer after any required preparation. Closing schedules and employer handoffs shape workload. Ask what happens when an incomplete file pushes close to its scheduled review date.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The same missing month, two separate notes",
+    "summary": "A lender's simulated underwriting queue receives an application package indexed as three months of statements. Two documents are present and a duplicate upload was logged as though it were a third month. The next review checks completeness and needs one clear follow-up.",
+    "triggerLabel": "What the file shows: ",
+    "triggerBody": "The packet contains May and June, plus a second copy of June. Its index calls the last item July. The analyst has a three-month worksheet. The clerk has the job of correcting the index and routing the evidence request according to the assigned procedure.",
+    "triggerCaveat": "This is a training example. The internal review rule and authority belong to the scenario. Real disclosure and notification deadlines come from the lender's approved procedures and governing rules.",
+    "rows": [
+      {
+        "stage": "Correct the index",
+        "roleLabel": "Loan interviewer and clerk",
+        "tone": "roleB",
+        "verifiedFacts": "The June file appears twice. The July entry does not contain a July statement.",
+        "openGaps": "The original July statement has not appeared through the approved channel.",
+        "actionAndApproval": "Record one duplicate and mark July as missing. Route the exact evidence request under the supervisor's procedure, record pending status and link the next clean version when it arrives."
+      },
+      {
+        "stage": "Recheck the review",
+        "roleLabel": "Credit analyst",
+        "tone": "roleA",
+        "verifiedFacts": "Evidence supports two distinct periods. The three-month worksheet displays a value from a duplicate.",
+        "openGaps": "Repayment analysis using three verified months remains incomplete.",
+        "actionAndApproval": "Mark the three-month item unavailable, preserve the supported two-month evidence and send a written exception to the designated credit reviewer. Recompute only on verified July evidence."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What moves the case forward",
+    "recoveryAcceptanceCriteria": "The intake index has a separately verified July statement tied to the right application and file version, and the duplicated June document is marked accordingly. The analyst checks all three distinct periods before updating the work. The lender reviewer receives the revised source trail and decides the next step. A discussion about terms goes through the assigned origination workflow.",
+    "defenseLayerNote": "Treat completeness as a document property and a credit decision as a separately governed action. Fixing an index makes the review possible. The authorized reviewer still owns the conclusion and any resulting action under lender procedure."
+  },
+  "payAndCerts": {
+    "title": "U.S. wages and the mortgage licensing boundary",
+    "summary": "Both positions can be lender employees. The entry screens, training time and delegated work differ. A posting that combines loan intake with origination carries a different set of duties from verification-only processing.",
+    "salaryHeading": "May 2025 employee wages by detailed occupation",
+    "salaryBody": "The national 90th percentile for loan interviewers and clerks is higher than the 25th percentile for credit analysts; the national analyst median is higher than the clerical 90th percentile. The May 2025 U.S. OEWS 10th, 25th, 50th, 75th and 90th annual percentiles are $56,250, $65,210, $83,510, $122,460 and $169,230 for Credit Analysts, SOC 13-2041, and $37,330, $45,120, $50,020, $60,600 and $69,770 for Loan Interviewers and Clerks, SOC 43-4131. These are exact detailed rows with the same market, period and units. The national median gap is $33,490. California's state medians, in the same order, are $97,860 and $57,300. New York's are $133,270 and $58,120. OEWS measures straight-time gross wages for wage and salary employees, including certain incentives and excluding overtime premiums, employer benefits and self-employment income. Over five years compare net degree costs and any debt service with paid clerical training, years of early earnings and realistic access to an analyst promotion. Paid onboarding can shorten time to first earnings; availability is employer-specific and should not be treated as a registered apprenticeship.\n\nAnalyst pay can come as a salary or an hourly wage with a separate performance plan. A higher level might involve a different approval workflow, bigger or more complex cases or more independent memo ownership. Loan operations may have hourly pay, salary or incentives defined in the employer's own plan. Compare paid hours and shifts before considering whether the employer rewards document quality, file throughput or the ability to cover several kinds of case. Moving into origination brings its own authority and compensation questions. The training itself and what it qualifies a person to do are separate considerations.\n\nFor two written offers at a comparable level in one market, record gross guaranteed pay, scheduled paid hours, overtime terms, performance pay, leave, benefits and ability to attend training while paid. Compare upfront tuition, books, license or registration costs if the actual seat needs them, travel and schedule costs on a five-year calendar. Test an offer with and without a possible promotion. The hiring job and an advertised later rung on the ladder are different sources of expected earnings.",
+    "certs": [
+      {
+        "name": "SAFE Act framework for residential mortgage activity",
+        "officialScope": "The federal state-license baseline covers repeated commercial activity that combines taking a residential mortgage application with offering or negotiating paid terms. It also covers representing that one can or will do that work. An originator employed by a covered financial institution generally follows the federal registration path.",
+        "workplaceBoundary": "Exemptions can cover pure administrative work or clerical support under real supervision. For a regulated processor or underwriter working as an independent contractor, the federal baseline requires state licensure and registry identification with defined exceptions.",
+        "verificationTips": "Confirm the employer type, whether the work is supervised employment or contracting, and whose oversight applies to document requests and discussions of terms."
+      },
+      {
+        "name": "California supervised processing under the Financing Law",
+        "officialScope": "California’s Financing Law treats compensated application-taking or offering or negotiating residential mortgage terms as origination. A supervised employee who sticks to clerical duties and makes no public origination claims can qualify for the clerical exception. Covered independent contractors who process or underwrite residential mortgages need an active originator license.",
+        "workplaceBoundary": "The holding-out and supervision conditions concern the actual assignment. A clerical employee may collect background documents but routes rate or terms counseling to the originator.",
+        "verificationTips": "Confirm the California regime and employer sponsorship. Check the originator in the Nationwide Multistate Licensing System (NMLS)."
+      },
+      {
+        "name": "New York mortgage loan originator boundaries",
+        "officialScope": "New York treats compensated application-taking or offering or negotiating residential mortgage terms as origination. An independent contractor for an originating entity needs a state license and valid registry identifier before doing covered processing or underwriting.",
+        "workplaceBoundary": "Qualifying supervised clerical employees can collect permitted documents. A credit decision and any offering of terms go to their separately authorized owners.",
+        "verificationTips": "Verify the state license or federal registration route and the assigned oversight through the employer and New York DFS."
+      }
+    ],
+    "interviewChecklistTitle": "Separate the posting from the assigned authority",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Credit files",
+        "question": "What completed material can I produce in the first ninety days and which reviewer reads it?"
+      },
+      {
+        "label": "Clerical contact",
+        "question": "Which customer communications have an approved operations workflow, and where do rate or terms questions go?"
+      },
+      {
+        "label": "Progression",
+        "question": "Which paid training or development milestones are written into the job level or advancement path?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build two portfolios from public lending documents",
+    "summary": "Use only blank public forms and invented paper records. Keep the work focused on evidence quality and routing. Each week adds one document that another reader can check. Avoid recording or using a real applicant's information.",
+    "tracks": [
+      {
+        "id": "credit-portfolio",
+        "title": "Credit evidence",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the categories in Fannie Mae's general DU chapter to create a two-column source map for fictive income and assets. Document three places a mismatch might show up and how you would label a verified input."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a mock spreadsheet with two internally consistent periods and a clearly missing third period. Create a note showing which available figures could be used and which measures should remain blank. Have a reader locate the source for each available figure."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a one-page exception memo about a changed date and attach a source trail. Ask a reviewer to check that the memo distinguishes the date of the document, its reporting period and the review date."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a written version comparison against the first memo and explain everything the new fact changes. Keep all application decisions outside the portfolio. Deliver a packet whose reader can distinguish every open item from a verified input."
+          }
+        ]
+      },
+      {
+        "id": "ops-portfolio",
+        "title": "Loan file operations",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use public blank CFPB form sections to create a simple artifact index. Label which fields are identifiers, which are dates and which require an authorized staff member's interpretation."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a paper tracking grid for five invented document IDs and two versions. Introduce one duplicate and one undated record. Give a peer the grid and check that both problems are flagged without opening any live system."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draw a two-queue workflow separating evidence collection from the route for terms questions. Put one unclear authority question in the supervisor queue and explain why the clerical role needs a named owner."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build a shift handoff with attached document versions, a resolved item and an open item. Have a peer identify what can be done next and which sensitive or regulated requests need escalation."
+          }
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "A duplicate statement and a five-minute handoff",
+    "summary": "Choose one track. Read the public evidence workflow or use the desk card. Write either a review fragment or an operations note. Use the exercise's rules for the evidence count and keep every conclusion on paper.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "publicLinks": [
+      {
+        "label": "Fannie Mae Selling Guide, general DU file documentation",
+        "href": "https://selling-guide.fanniemae.com/sel/b3-2-01/general-information-du"
+      },
+      {
+        "label": "CFPB Regulation H, originator and support activities",
+        "href": "https://www.consumerfinance.gov/rules-policy/regulations/1008/103/"
+      }
+    ],
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Case inputs: ",
+    "factSummary": "The training file calls for three distinct statement periods: May, June and July. May reports 900 units and June reports 1,200 units. The attachment marked July duplicates June and shows 1,200. Its date range is June. Leave the required three-period check open pending a verified July. Units are arbitrary practice units.\n\nThe clerk may update the index and route a request for the correct document through a supervisor. The analyst may report calculations based on the available periods. The designated lender reviewer considers the updated evidence and owns the credit decision. Questions on mortgage terms go to the named originator.",
+    "factSummarySegments": [
+      {
+        "text": "The training file calls for three distinct statement periods: May, June and July. May reports 900 units and June reports 1,200 units. The attachment marked July duplicates June and shows 1,200. Its date range is June. Leave the required three-period check open pending a verified July. Units are arbitrary practice units.\n\nThe clerk may update the index and route a request for the correct document through a supervisor. The analyst may report calculations based on the available periods. The designated lender reviewer considers the updated evidence and owns the credit decision. Questions on mortgage terms go to the named originator."
+      }
+    ],
+    "taskA": {
+      "title": "Write the analyst's evidence note",
+      "instruction": "Record the verified-period count and compute only the verified-period average. Identify which check stays open and name the decision owner and destination for a terms question."
+    },
+    "taskB": {
+      "title": "Correct the intake record",
+      "instruction": "State the three monthly index statuses and the next document needed. Add the approval route and how to notify the reviewer when the corrected version arrives."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass by meeting both common checks and the two checks for your selected track.",
+    "rubricItems": [
+      "Common: Identify two verified periods of three and keep July open.",
+      "Common: Identify the lender review owner and direct terms questions to the named originator.",
+      "Track A: Report only the 1,050-unit average over May and June and label the denominator.",
+      "Track A: State why the three-period calculation must wait.",
+      "Track B: Mark May and June received and the July-labeled attachment a duplicate June record.",
+      "Track B: Request July through the supervisor and notify the analyst or reviewer when a verified index version is ready."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Two periods out of three are verified. May and June total 2,100 units, averaging 1,050 units across two months. The July-labeled file is a duplicate June statement, so July remains open and the three-month check waits for the verified July record. I would attach the revised calculation to the lender reviewer's file when the outstanding statement arrives. The designated lender reviewer owns the credit decision. Route any question about mortgage terms to the named originator.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Mark May and June received and verified, two required periods out of three. Mark the July slot open and identify its attachment as a duplicate of June. Request the correctly dated July document through the supervisor's workflow. When verified evidence arrives, issue a corrected index version and notify the analyst and lender reviewer. The lender reviewer retains responsibility for the credit decision. Route any terms questions to the named originator and leave July open until the period is verified."
+  },
+  "checklist": {
+    "title": "Know what would make the work sustainable",
+    "summary": "Test an evidence skill and a condition independently. Consider a file that has to change three times in a day and the work you would need to do when it does.",
+    "skillsHeading": "Skills to show in a work sample",
+    "skillsOptions": [
+      {
+        "id": "period",
+        "track": "roleA",
+        "label": "Period reconciliation",
+        "summary": "Identify the right number and attach its original date range before calculating a ratio.",
+        "interviewQuestions": [
+          "How can I find which entered number came from which statement?"
+        ]
+      },
+      {
+        "id": "memo",
+        "track": "roleA",
+        "label": "Credit memo clarity",
+        "summary": "State a conclusion, the evidence and the known gap in a form a reviewer can inspect quickly.",
+        "interviewQuestions": [
+          "Who comments on my first few memos?"
+        ]
+      },
+      {
+        "id": "exceptions",
+        "track": "roleA",
+        "label": "Exception handling",
+        "summary": "Record how a new document changes a prior analytical conclusion and what needs another decision.",
+        "interviewQuestions": [
+          "When does an analyst resubmit a file for approval instead of updating the note?"
+        ]
+      },
+      {
+        "id": "index",
+        "track": "roleB",
+        "label": "Document indexing",
+        "summary": "Keep the application, document version and reporting period identifiable across multiple uploads.",
+        "interviewQuestions": [
+          "What version naming rule does this team use?"
+        ]
+      },
+      {
+        "id": "follow-up",
+        "track": "roleB",
+        "label": "Precise follow-up",
+        "summary": "Tell the next owner what is missing using the approved channel and the exact date range.",
+        "interviewQuestions": [
+          "Which follow-ups stay with the processor and which go to a supervisor?"
+        ]
+      },
+      {
+        "id": "gates",
+        "track": "roleB",
+        "label": "Communication handoff",
+        "summary": "Separate a document request from an originator's terms discussion when you write a case note.",
+        "interviewQuestions": [
+          "Where do I route an applicant's request to change terms?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "deep",
+        "track": "roleA",
+        "label": "Concentrated reading",
+        "summary": "A high-quality memo can require an uninterrupted block even when a queue continues to fill.",
+        "interviewQuestions": [
+          "How does the team protect review time before a decision meeting?"
+        ]
+      },
+      {
+        "id": "edits",
+        "track": "roleA",
+        "label": "Revisions under review",
+        "summary": "An open question may return from a reviewer after you have already moved on to a new file.",
+        "interviewQuestions": [
+          "How are new priorities set when a reviewer returns multiple files?"
+        ]
+      },
+      {
+        "id": "own-authority",
+        "track": "roleA",
+        "label": "Approval handoff",
+        "summary": "You may need to explain a recommendation to someone who decides the result under delegated limits.",
+        "interviewQuestions": [
+          "How does the team document a decision that differs from my original recommendation?"
+        ]
+      },
+      {
+        "id": "queue",
+        "track": "roleB",
+        "label": "Queue and customer contact",
+        "summary": "Expect to balance response time with completeness. A repeated contact can require careful documentation.",
+        "interviewQuestions": [
+          "What happens to a follow-up if the employee who started it is off shift?"
+        ]
+      },
+      {
+        "id": "measure",
+        "track": "roleB",
+        "label": "Accuracy and throughput",
+        "summary": "An employer can track both volume and rework. Learn how the process handles an incomplete file under deadline.",
+        "interviewQuestions": [
+          "Which errors count against quality, and which count toward case volume?"
+        ]
+      },
+      {
+        "id": "licensed-supervisor",
+        "track": "roleB",
+        "label": "Active supervision",
+        "summary": "The amount of direct guidance differs across workplaces. In a supervised mortgage role the identity and duties of the supervisor matter.",
+        "interviewQuestions": [
+          "What does instruction or review look like when an originator is unavailable?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which part of the file is mine and what evidence closes that step?"
+    ],
+    "crossTrackNote": "Pick a practice item for the skill selection and a question about actual scheduling or authority for the work-condition selection.",
+    "offlinePrintHint": "Save your own notes before leaving or print the checklist."
+  },
+  "tools": {
+    "title": "Choose one useful next move",
+    "summary": "Explore an interest, check a work condition, compare a third role or plan an employer conversation.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Compare your favorite kinds of activity across the six Holland interest areas.",
+        "purposeHint": "Use it when choosing what to explore first.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career and Work Style Test",
+        "description": "Reflect on tasks, work habits and conditions you would accept in a real role.",
+        "purposeHint": "Use it when work conditions are the sticking point.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two occupations",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Put two occupation profiles side by side when a third role enters your shortlist.",
+        "purposeHint": "Use it for one more comparison.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Worksheet",
+        "meta": "Interview prep",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Record what evidence you still need and turn it into one question for an employer.",
+        "purposeHint": "Use it to investigate a specific role.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Explore the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Credit Analysts",
+        "href": "/en/career/jobs/credit-analysts"
+      },
+      {
+        "label": "Loan Interviewers and Clerks",
+        "href": "/en/career/jobs/loan-interviewers-and-clerks"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "title",
+      "question": "Is a loan processor the same as an originator?",
+      "answer": "A supervised clerical employee can collect a missing statement and update the index. The job changes when it includes taking a residential mortgage application in the regulated sense or counseling, offering or negotiating terms. Covered federal registration and state licensure depend on employer and activity. Under California’s Financing Law and New York’s rule for originating entities, covered independent-contractor processing requires an active originator license."
+    },
+    {
+      "id": "pay-structure",
+      "question": "Do credit analysis and loan operations use different ways to pay?",
+      "answer": "Both may use employee pay, with important differences in the written terms. Check whether the analyst offer uses a salaried grade and a performance plan and whether the operations offer has hourly wages, scheduling premiums or volume incentives. Use guaranteed cash as a starting point and add conditional pay only on its defined terms."
+    },
+    {
+      "id": "pay-level",
+      "question": "What changes as people move to a higher level?",
+      "answer": "Check the employer's own level criteria first. A credit path might add independent memo ownership, authority limits or portfolio review. An operations path might add quality ownership or a wider range of loan types. Verify whether the new duties have a separate wage band, and distinguish the person who trains you from the person who approves any promotion."
+    },
+    {
+      "id": "pay-scope",
+      "question": "Which entry work lets me progress beyond copying values?",
+      "answer": "Look for a seat that exposes a junior employee to the reasons a file is returned. In credit, a reviewed memo shows the link between evidence and conclusion. In operations, resolving a disputed file state reveals how the index, communication and review work together. Queue typing or copying numbers can be part of the job and still leave those learning opportunities absent."
+    },
+    {
+      "id": "pay-offer",
+      "question": "How do I price a paid entry route against further study?",
+      "answer": "Put the first five years on the same calendar. Include net tuition after grants, costs of borrowing, when paid employment begins and whether the employer offers training and progression. Now match the actual two offers by city, level and expected hours. Separate benefit contributions and variable compensation from guaranteed income. Run a comparison where the later promotion takes longer than hoped."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can automation handle in loan operations in 2026?",
+      "answer": "Fannie Mae's Desktop Underwriter validation service can assess eligible income, employment and asset components against electronic vendor reports. The Selling Guide still assigns the lender responsibility for accurate, complete data and the required review of the loan. Match an automated message to its component and source documentation. Preserve mismatches for review and keep the team responsible for the outcome visible in the file."
+    },
+    {
+      "id": "switch",
+      "question": "Can loan operations lead to credit analysis?",
+      "answer": "It can support the transition if you develop the evidence and writing skills required by the receiving team. Learn to explain a document mismatch and then show how it changes an authorized analyst's review. Use synthetic records for portfolio work. A hiring manager may still look for related coursework or experience with the relevant type of loan."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Role tasks and onboarding",
+      "links": [
+        {
+          "label": "O*NET Credit Analysts, Tasks and Job Zone",
+          "href": "https://www.onetonline.org/link/summary/13-2041.00"
+        },
+        {
+          "label": "O*NET Loan Interviewers and Clerks, Tasks",
+          "href": "https://www.onetonline.org/link/summary/43-4131.00"
+        },
+        {
+          "label": "BLS Financial Clerks, What They Do and How to Become One",
+          "href": "https://www.bls.gov/OOH/office-and-administrative-support/financial-clerks.htm"
+        },
+        {
+          "label": "BLS education assignments, row 43-4131",
+          "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+        },
+        {
+          "label": "CFPB blank disclosure model forms",
+          "href": "https://www.consumerfinance.gov/compliance/compliance-resources/mortgage-resources/tila-respa-integrated-disclosures/forms-samples/"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Mortgage functions and lender responsibility",
+      "links": [
+        {
+          "label": "CFPB Regulation H, state licensing and support functions",
+          "href": "https://www.consumerfinance.gov/rules-policy/regulations/1008/103/"
+        },
+        {
+          "label": "California DFPI, origination and administrative or clerical tasks",
+          "href": "https://dfpi.ca.gov/regulated-industries/mortgage-loan-originators/about-mortgage-loan-originators/"
+        },
+        {
+          "label": "California DFPI mortgage loan originator FAQs",
+          "href": "https://dfpi.ca.gov/regulated-industries/mortgage-loan-originators/mortgage-loan-originators-faqs/"
+        },
+        {
+          "label": "New York Banking Law, Article 12-E definitions",
+          "href": "https://www.nysenate.gov/legislation/laws/BNK/599-B"
+        },
+        {
+          "label": "New York DFS, Who We Supervise, Mortgage Loan Originators",
+          "href": "https://www.dfs.ny.gov/who_we_supervise"
+        },
+        {
+          "label": "Fannie Mae B3-2-01, General Information on DU",
+          "href": "https://selling-guide.fanniemae.com/sel/b3-2-01/general-information-du"
+        },
+        {
+          "label": "Fannie Mae B3-2-02, DU Validation Service",
+          "href": "https://selling-guide.fanniemae.com/sel/b3-2-02/du-validation-service"
+        },
+        {
+          "label": "CFPB Regulation B, creditor notifications",
+          "href": "https://www.consumerfinance.gov/rules-policy/regulations/1002/9/"
+        },
+        {
+          "label": "CFPB Regulation H, Appendix C, independent contractors and qualifying supervision",
+          "href": "https://www.consumerfinance.gov/rules-policy/regulations/1008/c/",
+          "note": "Examples of covered clerical or support duties under different employment and supervision arrangements."
+        },
+        {
+          "label": "CFPB Regulation G, covered financial institution employee registration",
+          "href": "https://www.consumerfinance.gov/rules-policy/regulations/1007/103/",
+          "note": "Employee registration provisions."
+        },
+        {
+          "label": "California SB 36, Financing Law origination and contractor processing",
+          "href": "https://www.leginfo.ca.gov/pub/09-10/bill/sen/sb_0001-0050/sb_36_bill_20091011_chaptered.html",
+          "note": "Chaptered Financial Code sections 22013–22014. Compare DFPI’s licensing guide for current employer-specific scope."
+        },
+        {
+          "label": "New York Banking Law, license and independent-contractor processing",
+          "href": "https://www.nysenate.gov/legislation/laws/BNK/599-C",
+          "note": "Section 599-c(3)–(4), registered-originator exception and independent contractor processor or underwriter."
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 OEWS national and state wage tables",
+      "links": [
+        {
+          "label": "BLS technical notes, Concepts",
+          "href": "https://www.bls.gov/oes/current/oes_tec.htm"
+        },
+        {
+          "label": "Credit analysts, United States annual percentiles",
+          "href": "https://www.onetonline.org/link/localwages/13-2041.00"
+        },
+        {
+          "label": "Loan interviewers and clerks, United States annual percentiles",
+          "href": "https://www.onetonline.org/link/localwages/43-4131.00"
+        },
+        {
+          "label": "California credit analysts, annual median",
+          "href": "https://www.onetonline.org/link/localwages/13-2041.00?st=CA"
+        },
+        {
+          "label": "California loan interviewers and clerks, annual median",
+          "href": "https://www.onetonline.org/link/localwages/43-4131.00?st=CA"
+        },
+        {
+          "label": "New York credit analysts, annual median",
+          "href": "https://www.onetonline.org/link/localwages/13-2041.00?st=NY"
+        },
+        {
+          "label": "New York loan interviewers and clerks, annual median",
+          "href": "https://www.onetonline.org/link/localwages/43-4131.00?st=NY"
+        }
+      ]
+    }
+  ]
+}

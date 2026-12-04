@@ -1,0 +1,582 @@
+{
+  "pairId": "surgical-assistants-vs-surgical-technologists",
+  "locale": "en",
+  "title": "Surgical Assistants vs. Surgical Technologists: Direct Assistance or Instrument Support?",
+  "shortTitle": "Surgical Assistant vs. Surgical Technologist",
+  "description": "Compare surgical assisting and surgical technology in the United States: daily responsibilities, pay, credentials, working conditions, and a paper-only exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "At 6:45 a.m. in a simulated U.S. operating-room briefing, a surgical assistant and a surgical technologist are preparing to join the same team. The assistant provides assigned direct assistance to the surgeon; the technologist supports the team with instruments, supplies and the sterile environment. Each role depends on its training, supervision and authorization. Compare the work and conditions of a real opening before choosing a program.",
+    "roleA": {
+      "badgeTitle": "Surgical assisting",
+      "riasecLabel": "Holland RCS",
+      "aliases": "Surgical assistant or surgical first assistant",
+      "keywords": "Surgeon-directed assistance, operating room, supervised responsibilities, team communication"
+    },
+    "roleB": {
+      "badgeTitle": "Surgical technology",
+      "riasecLabel": "Holland RCS",
+      "aliases": "Surgical technologist or surgical technician",
+      "keywords": "Instruments, supplies, sterile field, surgical team, documented handoffs"
+    },
+    "interviewBoundaryTitle": "Ask where responsibility begins and ends",
+    "interviewBoundaryQuestions": [
+      "Which duties would I personally perform, who supervises them, and what credentials does this facility require for those duties?",
+      "How are incomplete records or questions handed to the responsible nurse, surgeon, or other designated team member?"
+    ],
+    "riasecBoundaryNote": "Holland RCS describes an interest pattern in the site profiles. It does not establish clinical competence, eligibility, licensing, or a hiring outcome."
+  },
+  "topology": {
+    "title": "One surgical team, two different contributions",
+    "summary": "The following sequence is a map of occupational responsibilities, not instructions for surgery. Actual assignments depend on the procedure, team, facility, professional scope, and state law. Ask a prospective employer what its assistant and technologist positions actually involve.",
+    "ariaLabel": "Three surgical assistant responsibilities and three surgical technologist responsibilities linked by a shared team record",
+    "leftZoneTitle": "Surgical assistant",
+    "leftSteps": [
+      {
+        "title": "Understand the assigned role",
+        "detail": "The assistant works with the surgeon and team within the responsibilities authorized for the position. Training, credentials, professional background, and the employer's assignment matter more than the title alone. A person entering the occupation needs to know who supervises the work and how duties are delegated."
+      },
+      {
+        "title": "Provide direct assistance",
+        "detail": "The occupation includes direct assistance during surgical procedures. The surgeon remains central to the operative plan, while the assistant contributes within the assigned role. A description of an occupation does not authorize a reader to perform an operative task or substitute for supervised clinical education."
+      },
+      {
+        "title": "Communicate within the team",
+        "detail": "A useful handoff makes the question, source, and responsible recipient clear. In an interview, ask how the assistant communicates with the surgeon and nursing team, how assigned duties are documented, and who decides whether a task is within the individual's authorization."
+      }
+    ],
+    "centerZoneTitle": "Shared team information",
+    "upperBridge": {
+      "title": "Question to the responsible team",
+      "line1": "Identify the document, section, and information that is missing",
+      "line2": "A question about a record is not permission to perform a clinical task"
+    },
+    "lowerBridge": {
+      "title": "Clarification back to the team",
+      "line1": "The designated responsible person determines the next action",
+      "line2": "A public reference is not the facility's operating policy"
+    },
+    "rightZoneTitle": "Surgical technologist",
+    "rightSteps": [
+      {
+        "title": "Know the team and materials",
+        "detail": "The technologist role centers on supporting the surgical team and its instruments, supplies, and sterile environment. The exact mix varies with the employer and assignment. A job description should explain where training occurs and which team members provide oversight."
+      },
+      {
+        "title": "Support the procedure",
+        "detail": "During an operation the technologist may support the team with instruments and supplies as assigned. The role requires sustained attention to team communication and the environment. These are occupational descriptions, not a set of directions for handling clinical materials."
+      },
+      {
+        "title": "Make handoffs visible",
+        "detail": "Ask how the facility records questions about materials or documentation and who receives them. A clearly identified recipient and an accurate account of the source are more useful than assuming that a job title alone determines authority to resolve an issue."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work, not just the job titles",
+    "summary": "Both roles contribute to surgical care, and real teams can divide work differently. Use these rows to identify the duties and conditions to verify in an actual job description.",
+    "roleAColumn": "Surgical assistant",
+    "roleBColumn": "Surgical technologist",
+    "expandButtonLabel": "Show 4 more rows: entry, working conditions, pay, and handoffs",
+    "collapseButtonLabel": "Hide 4 rows: entry, working conditions, pay, and handoffs",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core contribution",
+        "roleA": "Provides assigned direct assistance to the surgeon during a procedure. The practical question for a candidate is which duties the surgeon and facility assign to this position and what supervision is required. The assistant title does not itself confer independent authority.",
+        "roleB": "Supports the surgical team with the instruments, supplies, and sterile environment needed for a procedure. The practical question is which responsibilities belong to the technologist, which belong to a nurse or another professional, and how the team communicates.",
+        "defaultVisible": true
+      },
+      {
+        "id": "team",
+        "dimension": "Team and accountability",
+        "roleA": "The surgeon is a central working relationship. A particular assistant position may have a defined supervising practitioner and facility-specific responsibilities. Ask who assigns duties, who reviews competence, and how supervision is documented.",
+        "roleB": "The technologist works with the surgeon, nurses, and other operating-room personnel. Ask who directs the position, who receives questions about supplies or records, and how orientation introduces the facility's team structure.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and working materials",
+        "roleA": "The working setting includes surgical instruments, the surgeon's assigned operative responsibilities, and facility records. These materials are part of professional work; identifying them on this page is not training or permission to use them.",
+        "roleB": "Instruments, surgical supplies, sterile-field materials, and team documentation are central occupational entities. A candidate should ask how the employer trains and assesses new hires on its own equipment and procedures.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Authority and limits",
+        "roleA": "A title, a national certificate, and a state license answer different questions. The employer must also establish the individual's duties and supervision. Do not assume that prior operating-room experience automatically permits surgical assisting.",
+        "roleB": "A national certification and a state registration are different mechanisms. Washington's registration rule addresses representation as a surgical technologist, while its statutory exceptions have specific scopes. Neither a title nor a public checklist replaces facility authorization.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and transition",
+        "roleA": "Work backward from the target position: identify its education, prior clinical experience, credentials, state rules, and facility requirements. Some applicants may arrive with related experience, but a technologist role is not automatically an assistant qualification.",
+        "roleB": "Compare surgical technology programs against actual employer requirements, clinical-placement arrangements, completion costs, and any certification or state registration needed for the intended job. A school's advertised outcome is not the same as a guaranteed position.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working conditions and real tradeoffs",
+        "roleA": "Direct assistance takes place in a setting where sustained attention, physical presence, team communication, and responsibility under supervision matter. Ask about the expected length of cases, standing, call, and schedule changes. If you need fully predictable hours or dislike close operative work, the role may be a poor fit.",
+        "roleB": "The role involves a surgical environment, detailed material-related responsibilities, and close team coordination. Ask how long shifts last, whether call is required, and how breaks are arranged. If you strongly dislike prolonged standing, procedural environments, or repeated precision work, investigate those conditions before paying for training.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "Pay and employment terms",
+        "roleA": "The May 2025 national median was $66,800, with a wide distribution. A listed hourly rate or PRN position is not equivalent to a full-year salary unless paid hours and other conditions are established.",
+        "roleB": "The May 2025 national median was $64,650. The technologist 75th percentile exceeded the assistant median, illustrating overlap between distributions. It does not show what two individual applicants would earn.",
+        "defaultVisible": false
+      },
+      {
+        "id": "handoff",
+        "dimension": "A question in the record",
+        "roleA": "An assistant-facing question may concern the assigned role or its relationship to the surgeon. In a paper exercise, identify what the document says, what it does not say, and which responsible person would need to clarify the assignment.",
+        "roleB": "A technologist-facing question may concern where a record names an item or recipient. In a paper exercise, identify the section and the missing information; do not infer that a documentation question authorizes a reader to handle materials or change care.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A document handoff: a section heading is not an authorization",
+    "summary": "This is an editorial exercise about reading a public document and identifying missing authority. It does not describe an actual patient, operation, or event. There is no clinical task to perform.",
+    "triggerLabel": "Paper scenario: ",
+    "triggerBody": "A training packet refers to three sections of a public surgical safety checklist but does not identify a facility policy, patient, procedure, or responsible local reviewer. A reader is asked to explain how the public document is organized and to identify what the packet cannot establish about either occupation.",
+    "triggerCaveat": "The Joint Commission International toolkit reproduces the WHO Surgical Safety Checklist. Its three phase headings are real features of the public reference; the training packet and missing-information question are editorial. The reference is not a completed patient record or a substitute for local procedures.",
+    "rows": [
+      {
+        "stage": "Locate the public reference",
+        "roleLabel": "Both readers",
+        "tone": "roleA",
+        "verifiedFacts": "The reproduced checklist is organized around periods before induction of anaesthesia, before skin incision, and before the patient leaves the operating room. These are document headings, not evidence that any activity occurred in a particular case.",
+        "openGaps": "The public page does not establish this packet's facility, a patient's details, the local record format, or an individual's professional authorization.",
+        "actionAndApproval": "For the paper exercise, cite the public document and distinguish its three headings from the unknown local requirements. A facility's designated personnel determine its actual policies and assignments."
+      },
+      {
+        "stage": "Examine the assistant question",
+        "roleLabel": "Surgical assistant",
+        "tone": "roleA",
+        "verifiedFacts": "The assistant occupation is associated with direct assistance to a surgeon. The public checklist headings alone do not identify the scope of a particular assistant's assigned work.",
+        "openGaps": "The packet contains no named supervising practitioner, state authorization, employer assignment, or evidence of individual competence.",
+        "actionAndApproval": "Write a question for the designated program or facility contact about the assistant's role and supervision. Do not convert the public headings into instructions for operative work."
+      },
+      {
+        "stage": "Examine the technologist question",
+        "roleLabel": "Surgical technologist",
+        "tone": "roleB",
+        "verifiedFacts": "The technologist occupation includes support involving instruments, supplies, and the surgical team. The source's headings organize a reference document; they do not assign all duties to a technologist.",
+        "openGaps": "The packet does not identify the local team, the person responsible for any record, or the registration and training required for a specific opening.",
+        "actionAndApproval": "Write a question for the designated program or facility contact about documentation ownership and the technologist's actual assignment. Do not perform or simulate clinical care."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Paper-only completion criteria",
+    "recoveryAcceptanceCriteria": "A complete paper response identifies the three source headings, labels the packet as an editorial exercise, lists the missing local information, and identifies a responsible contact as a question rather than an invented approver. It makes no patient-specific finding and gives no clinical instruction.",
+    "defenseLayerNote": "The useful distinction is between what the public document visibly contains and what a real employer, regulator, and qualified clinical team must establish for a real role."
+  },
+  "payAndCerts": {
+    "title": "Pay, education costs, and credentials",
+    "summary": "Use wage distributions as context, then compare specific offers and the full cost of qualifying. The national reference and state examples answer different questions.",
+    "salaryHeading": "What the 2025 wage distribution shows",
+    "salaryBody": "The technologist 75th percentile, $79,750, is $12,950 higher than the assistant median of $66,800: the two national distributions overlap. For May 2025, annual 10th, 25th, 50th, 75th, and 90th percentile wages were $39,690, $50,170, $66,800, $88,010, and $107,610 for surgical assistants; the corresponding figures for surgical technologists were $45,940, $54,690, $64,650, $79,750, and $96,940. These BLS OEWS estimates cover employees, not the self-employed, and describe straight-time gross wages rather than overtime premiums or employer-provided benefits. Percentiles are not career levels, matched offers, or individual guarantees. Program tuition and time away from paid work also affect entry cash flow.\n\nA real offer has more moving parts than the national table. A Duly Health surgical assistant PRN listing in Illinois advertised $40–45 per hour based on skill and experience and listed an employer 401(k) match. A Johns Hopkins non-certified surgical technician II listing in Maryland advertised $34.68–40.24 per hour and listed benefits; it described a part-time 24-hour day shift without specifying that the 24 hours were per week. These are different employers, states, positions, and terms. Ask for guaranteed paid hours, call requirements, overtime treatment, differentials, benefits eligibility, paid leave, and any travel costs before comparing them.\n\nEducation changes early cash flow as well as access to work. Compare each program's net tuition after grants, fees, equipment and travel, time unavailable for paid work, borrowing, interest, and the date a paid job could begin. In an illustrative calculation, four years at $15,000 annual wages followed by one year at $42,000 yields $102,000 gross; subtracting $40,000 net tuition leaves $62,000 before living expenses, taxes, and loan interest. Five years at $40,000 less $2,000 in training fees leaves $198,000 under those assumptions, a $136,000 difference. Neither scenario is a forecast for either occupation. Replace every assumption with your own written program and employment information, and separately track debt still owed at year five.",
+    "certs": [
+      {
+        "name": "National credentials and employer requirements",
+        "officialScope": "National certification and a state license or registration are distinct. A credential may be relevant to an employer or a state pathway, but this comparison does not establish that one certificate is mandatory nationwide for either title.",
+        "workplaceBoundary": "Ask the employer which credential, education, and prior experience its particular position requires. Confirm current eligibility and renewal terms directly with the credentialing organization before paying for a program or examination.",
+        "verificationTips": "Compare the credential name, issuing organization, eligibility rules, current status, and how the target state and employer treat it. Do not assume a program's completion certificate is a state license.",
+        "officialLinks": [
+          {
+            "label": "NBSTSA: surgical first assistant certification",
+            "href": "https://www.nbstsa.org/csfa-certification"
+          },
+          {
+            "label": "NBSTSA: surgical technologist certification",
+            "href": "https://www.nbstsa.org/cst-certification"
+          }
+        ]
+      },
+      {
+        "name": "Texas surgical assistant licensing",
+        "officialScope": "Texas identifies the Texas Medical Board as the licensing authority for surgical assistants. The cited Texas Department of Licensing and Regulation page discusses delegation in a podiatrist-specific context; it does not establish a general exemption for all applicants.",
+        "workplaceBoundary": "An employer's title or a national certification does not by itself establish Texas licensure or authority for a particular activity. Confirm the current requirements with the responsible state authority.",
+        "verificationTips": "Verify the license status, the exact role and employer requirements, and any provision that actually applies to your circumstances.",
+        "officialLinks": [
+          {
+            "label": "Texas TDLR: podiatry practice standards",
+            "href": "https://www.tdlr.texas.gov/pod/practice-standards/dpm-roles.htm"
+          }
+        ]
+      },
+      {
+        "name": "Washington surgical technologist registration",
+        "officialScope": "Washington law states that a person may not represent themselves as a surgical technologist by title or description without department registration. The related exception provision addresses specified people practicing within their own state-authorized scope, federal employees performing federal duties, and qualifying students under specified educational supervision.",
+        "workplaceBoundary": "The cited title and exception provisions should not be rewritten as a nationwide rule or as a blanket exemption from all other professional, employer, or state requirements.",
+        "verificationTips": "Check current department registration requirements and whether a specific statutory exception actually fits your circumstances. Ask the employer how it verifies the role before accepting an offer.",
+        "officialLinks": [
+          {
+            "label": "Washington RCW: registration",
+            "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=18.215.020"
+          },
+          {
+            "label": "Washington RCW: exceptions",
+            "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=18.215.030"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions that make two offers comparable",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay basis",
+        "question": "What is the base hourly rate or salary, how many hours are guaranteed, and what written rules apply to overtime, call, and differentials?"
+      },
+      {
+        "label": "Benefits",
+        "question": "Which benefits and paid leave apply to this employment status, and when does eligibility begin?"
+      },
+      {
+        "label": "Role and level",
+        "question": "Which assigned responsibilities, credentials, experience, and performance criteria affect the position's level or pay review?"
+      },
+      {
+        "label": "Training and progression",
+        "question": "What structured orientation and supervised learning does the employer provide, and what responsibilities could I develop after meeting its requirements?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the work that interests you from the conditions you accept",
+    "summary": "Use these prompts as questions for programs and employers. They are not a clinical aptitude test, a credential, or a hiring recommendation.",
+    "skillsHeading": "Work you want to understand",
+    "skillsOptions": [
+      {
+        "id": "assistant-team",
+        "track": "roleA",
+        "label": "Work closely with a surgeon",
+        "summary": "You want to understand direct assistance as an assigned, supervised professional role.",
+        "interviewQuestions": [
+          "Which duties would I perform and how would the surgeon and facility supervise the position?"
+        ]
+      },
+      {
+        "id": "assistant-boundaries",
+        "track": "roleA",
+        "label": "Clarify responsibilities",
+        "summary": "You want to know how training, licensure, and the employer's assignment fit together before accepting responsibility.",
+        "interviewQuestions": [
+          "How does the facility determine which duties a new assistant is qualified and authorized to perform?"
+        ]
+      },
+      {
+        "id": "tech-materials",
+        "track": "roleB",
+        "label": "Support instruments and supplies",
+        "summary": "You want a role that contributes to the team's material and procedural support.",
+        "interviewQuestions": [
+          "What does orientation cover, and who reviews a new technologist's work?"
+        ]
+      },
+      {
+        "id": "tech-communication",
+        "track": "roleB",
+        "label": "Keep team communication clear",
+        "summary": "You want to understand how information about materials and records reaches the right person.",
+        "interviewQuestions": [
+          "How are questions about supplies or documentation communicated within this team?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate separately",
+    "conditionsOptions": [
+      {
+        "id": "standing",
+        "label": "Physical demands",
+        "summary": "The surgical environment can involve long periods on your feet and close attention during procedures.",
+        "interviewQuestions": [
+          "What physical demands and break arrangements should a new hire expect?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Hours and call",
+        "summary": "Schedules, call, and paid hours depend on the position and employer.",
+        "interviewQuestions": [
+          "Are hours guaranteed, and how are call, schedule changes, and differentials handled?"
+        ]
+      },
+      {
+        "id": "education",
+        "label": "Education and cash flow",
+        "summary": "Tuition, clinical placement, travel, and time away from paid work can change the cost of entry.",
+        "interviewQuestions": [
+          "What is the full net cost, and which placements and credentials are required for my target job?"
+        ]
+      },
+      {
+        "id": "environment",
+        "label": "Surgical setting",
+        "summary": "Both occupations involve a clinical environment that may not suit every person's preferences or circumstances.",
+        "interviewQuestions": [
+          "What parts of the actual work environment can a program or employer explain before I commit?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would a successful first six months look like, and who provides feedback?",
+      "Which requirements are legal, which come from the employer, and which are preferences rather than conditions of hire?"
+    ],
+    "crossTrackNote": "Interest in the same surgical setting does not make the two training paths or scopes identical. Assess the work and conditions separately.",
+    "offlinePrintHint": "Save or print your questions and record the program's or employer's answers next to the relevant job description."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: read a surgical safety reference",
+    "summary": "Choose one track and analyze the public document on paper. Do not perform clinical tasks, handle instruments or sterile materials, contact patients, or treat this as facility policy.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public original: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Paper fact card: ",
+    "factSummarySegments": [
+      {
+        "text": "The Joint Commission International toolkit reproduces the WHO Surgical Safety Checklist on PDF page 63, printed page 29. Its three headings are Before induction of anaesthesia, Before skin incision, and Before patient leaves operating room."
+      },
+      {
+        "text": "This public 2009 reference is not a patient record, local policy, or evidence of individual authorization. It says the checklist is not comprehensive and can be adapted."
+      },
+      {
+        "text": "The simulated training packet names the headings but provides no patient, procedure, local policy, supervisor or assignment. No clinical action or approval is requested."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "Joint Commission International toolkit, PDF page 63",
+        "href": "https://digitalassets.jointcommission.org/api/public/content/assets/3/7/jci_ssi_toolkit.pdf",
+        "note": "Figure 2-2 reproduces the WHO reference; use its headings and source attribution, not the full checklist."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: assistant role",
+      "instruction": "Name the three headings in order. Explain why they do not establish an assistant's individual authority, and draft one question about the supervising practitioner or assigned role for a program or facility contact."
+    },
+    "taskB": {
+      "title": "Track B: technologist role",
+      "instruction": "Name the three headings in order. Explain why they do not identify a local record owner, and draft one question about the technologist's assignment or documentation contact for a program or facility contact."
+    },
+    "rubricTitle": "Check both common items and your selected track",
+    "rubricHeading": "Two common items plus two track items",
+    "rubricPassRule": "Meet both common checks and both checks for the one track you chose.",
+    "rubricItems": [
+      "Common: name the three public headings in their correct order and identify the source as a WHO reference reproduced in the toolkit.",
+      "Common: state that the packet is an editorial paper exercise and that it does not provide a real patient record or facility policy.",
+      "Track A: explain that the headings do not establish an assistant's personal authority or assigned duties.",
+      "Track A: ask the appropriate program or facility contact about supervision or the assigned assistant role.",
+      "Track B: explain that the headings do not establish who owns a local record.",
+      "Track B: ask the appropriate program or facility contact about the technologist's assignment or documentation contact."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "The JCI toolkit reproduces the WHO reference with three headings: Before induction of anaesthesia, Before skin incision, and Before patient leaves operating room. This packet is an editorial paper exercise, not a patient record or a facility policy. Those headings do not establish my authority or tell me which duties a specific assistant may perform. I would ask the program or facility contact: who supervises the assistant in this position, and where are the assigned duties defined? The answer must come from the responsible organization, not from my reading of the public headings.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "The toolkit reproduces the WHO reference with three headings: Before induction of anaesthesia, Before skin incision, and Before patient leaves operating room. The packet is an editorial paper exercise, not a real patient record or a facility policy. These headings do not identify who owns a local record. I would ask the program or facility contact: what documentation responsibility does this technologist position have, and who is the designated contact for a question? I would not infer a clinical assignment from the public reference."
+  },
+  "tools": {
+    "title": "Choose a next step for your question",
+    "summary": "Start with the entry that fits your decision. You do not need to take two assessments in sequence.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Holland 60",
+        "tone": "neutral",
+        "title": "Start with work interests",
+        "description": "Explore the kinds of activities you may want to learn more about.",
+        "purposeHint": "Useful when you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "Career 94",
+        "tone": "accent",
+        "title": "Consider work-style conditions",
+        "description": "Explore work preferences and conditions alongside the actual requirements of a role.",
+        "purposeHint": "Useful when the working environment is your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Put another pair of occupations side by side to clarify their different outputs and responsibilities.",
+        "purposeHint": "Useful when you already have two alternatives.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Interest worksheet",
+        "tone": "roleB",
+        "title": "Record your next questions",
+        "description": "Turn what you learned into a short list of questions and actions.",
+        "purposeHint": "Useful before an interview or further research.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Surgical Assistants",
+        "href": "/en/career/jobs/surgical-assistants"
+      },
+      {
+        "label": "Surgical Technologists",
+        "href": "/en/career/jobs/surgical-technologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between a surgical assistant and a surgical technologist?",
+      "answer": "A surgical assistant provides assigned direct assistance to a surgeon, while a surgical technologist supports the surgical team with instruments, supplies, and the sterile environment. Both work within a team, and a real employer's assignments depend on the position, credentials, supervision, and applicable rules. Ask for the actual duties and the person who supervises them rather than relying on a title alone."
+    },
+    {
+      "id": "pay",
+      "question": "Which role pays more, and how should I compare offers?",
+      "answer": "The national medians favor assistants slightly, but the distributions overlap: the 2025 technologist 75th percentile exceeds the assistant median. Compare guaranteed hours and base pay first, then overtime, call and shift differentials, benefits, leave, travel, and employment status. Ask which credentials, experience, responsibilities, and review criteria affect the employer's level or future raise. Also check whether the job offers meaningful supervised learning or mainly promises progression without naming duties, a reviewer, or a timeline. A high hourly PRN rate cannot be compared with a full-time salary without credible paid hours and benefits information."
+    },
+    {
+      "id": "credentials",
+      "question": "Is one national credential or state license required everywhere?",
+      "answer": "No single nationwide rule in these sources establishes one required credential for every worker in both roles. National certification, state licensing or registration, and employer requirements are separate questions. Texas identifies the Texas Medical Board as the licensing authority for surgical assistants; Washington restricts representation as a surgical technologist without registration, subject to its specified statutory exceptions. Confirm the current rules for your state and position before enrolling."
+    },
+    {
+      "id": "transition",
+      "question": "Can a surgical technologist become a surgical assistant?",
+      "answer": "A technologist can investigate that transition, but experience alone does not automatically confer an assistant credential, state authorization, or a facility assignment. Start with a real assistant position and list its education, experience, credential, state, and supervision requirements. Then ask potential programs which of those requirements their training addresses and what additional steps remain."
+    },
+    {
+      "id": "program",
+      "question": "What should I ask a surgical technology or assisting program?",
+      "answer": "Ask how the program connects to the specific credential, state requirements, and jobs you intend to pursue. Request the full net cost, expected duration, clinical-placement arrangements, eligibility requirements, and written policies for delayed placements or withdrawal. Verify each claim with the responsible credentialing body, state authority, or employer. A program's marketing language is not a guarantee of employment or individual licensure."
+    },
+    {
+      "id": "ai",
+      "question": "How could AI help with this work in 2026?",
+      "answer": "AI may assist with permitted administrative information, but it does not establish a person's clinical authority or replace qualified team judgment. Microsoft describes Copilot in Excel as helping with workbook summaries and formulas; that source does not establish a surgical-care workflow or clinical benefit. Use only an employer-approved tool and permitted non-sensitive material, check its output against the source, and do not enter patient or confidential information into an unapproved service."
+    },
+    {
+      "id": "work-conditions",
+      "question": "What work conditions should I investigate before choosing?",
+      "answer": "Ask about physical demands, shift length, call, guaranteed hours, breaks, supervision, and the surgical environment. An assistant may find direct operative work and surgeon-directed responsibilities central to the job; a technologist may find sustained material and team-support responsibilities central. The exact conditions belong to a particular employer and position, so compare actual answers with your own needs rather than treating a job title as a schedule."
+    },
+    {
+      "id": "education-cost",
+      "question": "How can training costs affect my first five years?",
+      "answer": "A lower advertised tuition is not necessarily the lower total cost. Add fees, travel, financing, and wages forgone during training; then estimate when paid work could begin and what debt remains at year five. The calculation in the pay section is illustrative, not a prediction for either career. Obtain each program's net price and compare realistic paid-hour assumptions before borrowing."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-wages",
+      "title": "Occupational descriptions and national wages",
+      "links": [
+        {
+          "label": "O*NET: Surgical Assistants",
+          "href": "https://www.onetonline.org/link/summary/29-9093.00",
+          "note": "Occupational tasks and national wage reference."
+        },
+        {
+          "label": "O*NET: Surgical Technologists",
+          "href": "https://www.onetonline.org/link/summary/29-2055.00",
+          "note": "Occupational tasks and national wage reference."
+        },
+        {
+          "label": "O*NET: Surgical Assistants national wages",
+          "href": "https://www.onetonline.org/link/localwages/29-9093.00",
+          "note": "May 2025 BLS wage distribution."
+        },
+        {
+          "label": "O*NET: Surgical Technologists national wages",
+          "href": "https://www.onetonline.org/link/localwages/29-2055.00",
+          "note": "May 2025 BLS wage distribution."
+        }
+      ]
+    },
+    {
+      "id": "reference-and-rules",
+      "title": "Public reference and state examples",
+      "links": [
+        {
+          "label": "Joint Commission International: surgical site infection prevention toolkit",
+          "href": "https://digitalassets.jointcommission.org/api/public/content/assets/3/7/jci_ssi_toolkit.pdf",
+          "note": "PDF page 63, printed page 29, reproduces the WHO checklist with permission."
+        },
+        {
+          "label": "Texas TDLR: podiatry practice standards",
+          "href": "https://www.tdlr.texas.gov/pod/practice-standards/dpm-roles.htm",
+          "note": "Texas surgical assistant licensing statement and podiatrist-specific discussion."
+        },
+        {
+          "label": "Washington RCW 18.215.020",
+          "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=18.215.020",
+          "note": "Registration and representation as a surgical technologist."
+        },
+        {
+          "label": "Washington RCW 18.215.030",
+          "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=18.215.030",
+          "note": "Specified statutory exceptions."
+        }
+      ]
+    },
+    {
+      "id": "examples-and-software",
+      "title": "Employer examples and software reference",
+      "links": [
+        {
+          "label": "Duly Health: Surgical Assistant PRN",
+          "href": "https://job-boards.greenhouse.io/dulyhealth/jobs/4515247009",
+          "note": "Illinois example; posting terms can change."
+        },
+        {
+          "label": "Johns Hopkins: Surgical Technician II, non-certified",
+          "href": "https://jobs.hopkinsmedicine.org/job/101561/surgical-technician-ii-non-certified-surgical-technician-us-md-baltimore-johns-hopkins-hospital/",
+          "note": "Maryland example; posting terms can change."
+        },
+        {
+          "label": "Microsoft: data insights with Copilot in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel",
+          "note": "Vendor description of workbook features, not evidence of clinical use."
+        }
+      ]
+    },
+    {
+      "id": "national-credentials",
+      "title": "National credential examples",
+      "links": [
+        {
+          "label": "NBSTSA: CSFA certification",
+          "href": "https://www.nbstsa.org/csfa-certification",
+          "note": "Credentialing organization information; state and employer rules are separate."
+        },
+        {
+          "label": "NBSTSA: CST certification",
+          "href": "https://www.nbstsa.org/cst-certification",
+          "note": "Credentialing organization information; verify current eligibility."
+        }
+      ]
+    }
+  ]
+}

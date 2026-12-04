@@ -1,0 +1,556 @@
+{
+  "pairId": "power-plant-operators-vs-stationary-engineers-and-boiler-operators",
+  "locale": "en",
+  "title": "Power Plant Operator vs. Stationary Engineer: Electricity Generation or Building Utilities?",
+  "description": "Compare power plant operators and stationary engineers by systems, pay, licensing, training and shift schedules.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "At a generating station before the morning handoff, the operations team has a question about an incomplete electricity-generation report. At a hospital across town, a stationary engineer may be responsible for boiler and other building-utility equipment. Both jobs involve complex machinery, but the facility’s purpose, the equipment assignment and the workday are not interchangeable.\n\nPower plant operators work with systems that generate electricity. Stationary engineers and boiler operators work with stationary engines, boilers and related machinery supplying utilities to buildings or industrial facilities. A steam-electric plant may have both a boiler and a generator, so a real position’s assignment can overlap these descriptions. Ask about the particular employer and plant instead of assuming the titles define separate, nonoverlapping worksites. Neither a personality label nor a paper exercise qualifies a person to operate equipment.",
+    "roleA": {
+      "badgeTitle": "Power Plant Operators",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Generating station operator, plant operator",
+      "keywords": "Generation, control room, output records, shift work"
+    },
+    "roleB": {
+      "badgeTitle": "Stationary Engineers and Boiler Operators",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Stationary engineer, boiler operator, utilities operator",
+      "keywords": "Steam, building utilities, boiler records, machinery"
+    },
+    "interviewBoundaryTitle": "Identify the facility and scope",
+    "interviewBoundaryQuestions": [
+      "Which generating technology, systems and training stages are part of this position?",
+      "Which boiler or utility systems are in this job, and which license class does the employer require?"
+    ],
+    "riasecBoundaryNote": "Holland RCI reflects the three highest interest-vector dimensions for each role. O*NET gives the shorter interest code RC for power plant operators; these interests do not establish ability, licensure or permission to operate."
+  },
+  "topology": {
+    "title": "Generation and utility service in context",
+    "summary": "A job can involve equipment in a shared facility, while responsibility follows the actual assignment.",
+    "ariaLabel": "Three generation work contexts and three building-utility work contexts connected by communication.",
+    "leftZoneTitle": "Power plant operator",
+    "leftSteps": [
+      {
+        "title": "Facility",
+        "detail": "A power station produces electricity using technology that varies across generating sites."
+      },
+      {
+        "title": "Information",
+        "detail": "Plant assignments can involve generation records, control displays and communication with the operations team."
+      },
+      {
+        "title": "Handoff",
+        "detail": "An incomplete production record goes to the facility’s designated reporting personnel."
+      }
+    ],
+    "centerZoneTitle": "A possible shared system",
+    "upperBridge": {
+      "title": "Example",
+      "line1": "Boiler supplies steam",
+      "line2": "Steam turbine drives a generator"
+    },
+    "lowerBridge": {
+      "title": "Assignment",
+      "line1": "Employment title alone is not a duty roster",
+      "line2": "Facility procedures determine authority"
+    },
+    "rightZoneTitle": "Stationary engineer",
+    "rightSteps": [
+      {
+        "title": "Facility",
+        "detail": "Hospitals, schools, government sites and industry can need building or industrial utilities."
+      },
+      {
+        "title": "Information",
+        "detail": "The work can involve boilers, mechanical rooms and records for assigned equipment."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Record questions go to the designated personnel; the reader does not infer equipment condition."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare outputs, workplaces and entry",
+    "summary": "Compare the actual assignment and facility, not only the occupational title.",
+    "roleAColumn": "Power plant operator",
+    "roleBColumn": "Stationary engineer",
+    "expandButtonLabel": "Show 3 more rows: entry, credentials and transition",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "purpose",
+        "dimension": "Primary output",
+        "roleA": "The central setting is a station that generates electrical energy. A particular position may focus on one unit or associated equipment; fuel, technology and employer organization vary. Learn whether the vacancy is at a generating station and what work the employee actually performs.",
+        "roleB": "The occupation maintains and operates stationary machinery that provides utilities to a building or industrial facility. A hospital may need steam and climate systems; another site has a different equipment mix. The word stationary describes the machinery, not a promise that the employee remains seated.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Equipment and records",
+        "roleA": "A control room can contain displays, indicators and records associated with generating equipment. Operators communicate within a team and follow site procedures. An electricity-generation report is a distinct administrative product; a reader of the report cannot establish present equipment condition.",
+        "roleB": "A boiler room or mechanical room may contain boilers, engines and related building-utility equipment. The job can include both monitoring and maintenance duties under employer procedures. Records identify an assigned plant and period, but a blank field is not evidence that equipment is safe or unsafe.",
+        "defaultVisible": true
+      },
+      {
+        "id": "workday",
+        "dimension": "People and pace",
+        "roleA": "Generating plants can run around the clock. Responsibilities may be divided among an operations crew and other facility personnel, with shifts exchanging information. Ask how many workers cover a shift and how a new hire is supervised rather than assuming a standard control-room staffing model.",
+        "roleB": "A small facility can have one stationary engineer on duty, while a larger building may have a broader crew. Some positions follow regular hours; facilities serving people continuously can use rotating coverage. Ask whether maintenance, multiple buildings and calls outside scheduled hours belong to the role.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Conditions and tradeoffs",
+        "roleA": "Shift rotation, weekends and sustained attention can affect sleep and family routines. Site location may add commuting time. Ask for the actual published roster, holiday coverage, relief arrangements and time paid for training; an annual salary estimate says nothing about these details.",
+        "roleB": "Mechanical rooms can be noisy, hot or dirty, and BLS describes physical positions such as crouching or kneeling in some maintenance work. The workload varies by site. Ask about the physical job description, staffing, equipment access and the share of time spent in planned versus unexpected work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and learning",
+        "roleA": "BLS lists a high school diploma or equivalent and long-term on-the-job training as typical preparation. A particular employer can add screening and facility-specific requirements. Ask when paid employment starts, how trainees are evaluated and what happens if they need additional time.",
+        "roleB": "BLS describes a high school diploma or equivalent and long-term supervised training; some workers complete an apprenticeship. A degree is not a universal prerequisite. Compare a paid apprenticeship with any optional school program by actual fees, paid work, schedule and support for required examinations.",
+        "defaultVisible": false
+      },
+      {
+        "id": "credentials",
+        "dimension": "License and jurisdiction",
+        "roleA": "The NRC licensing program covers people operating or supervising controls of specified nuclear reactors. This is a specific nuclear role, not a universal license for all generating-station jobs. A facility can also have state, local or employer-specific requirements for assigned machinery.",
+        "roleB": "Massachusetts and Minnesota each have boiler engineer license classes; New York City has a high-pressure boiler operating engineer license. These are examples with defined scope, not a national rule for every stationary engineer. The required class depends on equipment, location, duties and current rules.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Transferring experience",
+        "roleA": "Records discipline, shift communication and familiarity with industrial workplaces may help frame an application to another employer. They do not automatically transfer plant authorization. Ask what prior experience counts toward the next employer’s supervised training and pay grade.",
+        "roleB": "Boiler and utility experience may be relevant to a generating site with related systems. The receiving employer and regulator determine whether a credential, experience or examination applies. A similarly named license in another jurisdiction is not automatically accepted; verify the precise transfer process before paying for a move.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One steam-electric site, two incomplete records",
+    "summary": "EIA describes steam-electric generation in which a boiler and generator belong to one system. The records below are simulated.",
+    "triggerLabel": "Shared packet: ",
+    "triggerBody": "At simulated Plant Cedar, boiler B1 supplies steam to the turbine connected to generator G1. An October generation reporting draft names G1 but leaves net generation blank. The boiler record-book cover identifies Plant Cedar and October but leaves its record-book number blank.",
+    "triggerCaveat": "The EIA reporting form and Massachusetts book cover are examples from different contexts; neither is evidence that the simulated plant uses either government form.",
+    "rows": [
+      {
+        "stage": "Generation draft",
+        "roleLabel": "Power plant operator",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated monthly draft identifies G1 and October, while its net-generation field is blank.",
+        "openGaps": "The book cover identifies a different record and cannot supply monthly generation or current equipment status.",
+        "actionAndApproval": "The coordinator routes the missing reporting entry to the generation-records lead and alerts the shift lead. Actual operating approvers are not identified."
+      },
+      {
+        "stage": "Boiler book cover",
+        "roleLabel": "Stationary engineer",
+        "tone": "roleB",
+        "verifiedFacts": "The simulated cover names Plant Cedar and a record period but omits its record-book number.",
+        "openGaps": "The generation draft cannot provide the missing book number or establish the condition of boiler B1.",
+        "actionAndApproval": "The coordinator routes the missing identifier to the boiler-records lead and alerts the shift lead. No reader fills an operational record or authorizes work."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close only the documentation handoff",
+    "recoveryAcceptanceCriteria": "Identify both separate blanks and route each to its records lead through the simulated coordinator; tell the shift lead that both remain pending. No operating condition, approval, number or work instruction can be inferred.",
+    "defenseLayerNote": "A report value, a book identifier and authority to operate are separate matters."
+  },
+  "payAndCerts": {
+    "title": "Compare pay and qualification by assignment",
+    "summary": "Start with national estimates, then obtain a written local offer and current licensing guidance.",
+    "salaryHeading": "Distributions overlap",
+    "salaryBody": "The stationary engineer 90th percentile exceeds the power plant operator median even though the latter has the higher median. May 2025 national OEWS annual estimates at the 10th, 25th, 50th, 75th and 90th percentiles were $61,790, $79,690, $102,040, $119,080 and $131,940 for power plant operators, versus $50,590, $63,160, $78,620, $101,150 and $125,390 for stationary engineers and boiler operators. The difference between medians is $23,420. OEWS describes wage and salary employees and excludes self-employed workers; its wage measure excludes overtime premiums and employer benefit costs. These are distributions at one point in time, not guaranteed starting pay or a forecast of one person’s career.\n\nEmployer and industry matter. BLS reports a 2025 stationary-engineer median of $105,500 in local government excluding schools and hospitals, $80,800 in hospitals, and $74,130 in manufacturing. These are different groups, not an estimate of the raise a person receives by changing employer. Generating-station compensation also depends on facility, bargaining agreements where present, training stage and the actual position. Ask whether the offered figure is a guaranteed base, which hours are paid, whether a trainee step applies, and how nights, callouts, benefits and premium time are treated.\n\nCompare offers over equivalent paid hours and weeks: multiply hourly base by guaranteed hours or divide annual base by guaranteed hours. List conditional overtime, shift premiums, travel and benefits separately. Ask how equipment scope, experience and qualification affect the pay grade, raises and any incentive, and whether a trainee has a written route to supervised core work rather than indefinite support tasks. For a five-year comparison beginning on the same date, add earned pay and loan proceeds; subtract tuition net of grants, travel, living costs and actual loan payments; then show remaining debt separately. Compare optional schooling against employer-paid training, noting work weeks, taxes and interest. Borrowed money is not earnings.",
+    "certs": [
+      {
+        "name": "Massachusetts fireman and engineer classes",
+        "officialScope": "The Massachusetts Department of Fire Services describes several classes of fireman and engineer licenses and their application and examination process.",
+        "workplaceBoundary": "The relevant class and legal requirement depend on the equipment, duties and rules for the facility; the title alone does not establish eligibility.",
+        "verificationTips": "Ask the employer which class applies to the specific vacancy, then confirm current requirements with the state.",
+        "officialLinks": [
+          {
+            "label": "Massachusetts licensing",
+            "href": "https://www.mass.gov/how-to/apply-for-fireman-and-engineer-licenses",
+            "note": "Classes and application."
+          },
+          {
+            "label": "State record book templates",
+            "href": "https://www.mass.gov/how-to/engineers-record-book-and-operators-log-book-templates",
+            "note": "Government records."
+          }
+        ]
+      },
+      {
+        "name": "Minnesota boiler engineer license classes",
+        "officialScope": "Minnesota Department of Labor and Industry describes boiler engineer and operator licenses for low- and high-pressure boilers, with different classifications.",
+        "workplaceBoundary": "This state example concerns covered boiler work; it does not establish a universal credential for all generating-station or stationary-engineer positions.",
+        "verificationTips": "Ask the employer which equipment and duties are assigned and check the current class and eligibility with Minnesota DLI.",
+        "officialLinks": [
+          {
+            "label": "Minnesota boiler engineers",
+            "href": "https://www.dli.mn.gov/workers/boiler-engineers",
+            "note": "State licensing and classifications."
+          },
+          {
+            "label": "Minnesota boiler engineer licensing",
+            "href": "https://dli.mn.gov/workers/boiler-engineer/licensing-boiler-engineer",
+            "note": "State examination and application information."
+          }
+        ]
+      },
+      {
+        "name": "New York City high-pressure boiler license",
+        "officialScope": "The city Department of Buildings explains the high-pressure boiler operating engineer license and application requirements.",
+        "workplaceBoundary": "This is a New York City example, not a statewide rule for all generating or stationary-engineer jobs.",
+        "verificationTips": "Check the actual city, equipment and position with the city and hiring employer.",
+        "officialLinks": [
+          {
+            "label": "NYC Buildings license",
+            "href": "https://www.nyc.gov/site/buildings/industry/obtain-a-high-pressure-boiler-operating-engineer-license.page",
+            "note": "City-specific scope and application."
+          }
+        ]
+      },
+      {
+        "name": "Nuclear reactor controls",
+        "officialScope": "The Nuclear Regulatory Commission licenses individuals operating or supervising controls of covered nuclear reactors.",
+        "workplaceBoundary": "This is a reactor-specific role and does not make an NRC license a general requirement for every power plant or boiler job.",
+        "verificationTips": "Identify the site and assigned work before asking the NRC and employer about the relevant credential.",
+        "officialLinks": [
+          {
+            "label": "NRC operator licensing",
+            "href": "https://www.nrc.gov/licensing-applications/about-operator-licensing",
+            "note": "Reactor operator scope."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Assignment",
+        "question": "Which facility and equipment are included in the position?"
+      },
+      {
+        "label": "Training",
+        "question": "Which training hours are paid, and how is progression evaluated?"
+      },
+      {
+        "label": "Schedule",
+        "question": "What is the actual shift roster, call requirement and relief coverage?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Choose the work and the conditions",
+    "summary": "A preference for machinery is a starting point, not proof of job readiness.",
+    "skillsHeading": "Interests to investigate",
+    "skillsOptions": [
+      {
+        "id": "electricity",
+        "label": "Electricity generation",
+        "summary": "A power station can appeal to someone interested in a large interconnected operation and a team accountable for assigned generation work. Different generating technologies produce different work settings. Ask about a specific job, its equipment and training, not just a general interest in electricity.",
+        "interviewQuestions": [
+          "What generating technology and assigned systems does a new hire learn?"
+        ]
+      },
+      {
+        "id": "building",
+        "label": "Building utility service",
+        "summary": "A stationary engineer may support essential services in a hospital, school, industrial plant or other site. Find out which systems are part of the role and whether the position includes routine maintenance, reporting across buildings or responding to interruptions.",
+        "interviewQuestions": [
+          "Which utilities and buildings are assigned to this position?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Accurate communication",
+        "summary": "Both paths depend on communicating information to other people. Try separating a missing administrative entry from a known fact. The paper exercise below cannot establish equipment condition or authorize anyone to use machinery.",
+        "interviewQuestions": [
+          "How are documentation questions escalated at a shift change?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "schedule",
+        "label": "Roster and relief",
+        "summary": "A continuously operating power station may require nights, weekends and rotating shifts. Building-utility schedules also differ: a hospital may need coverage around the clock, while another employer uses a different roster. Ask for expected hours and the relief plan before comparing base pay.",
+        "interviewQuestions": [
+          "Can I see a typical roster and the holiday and relief arrangements?"
+        ]
+      },
+      {
+        "id": "physical",
+        "label": "Physical environment",
+        "summary": "Stationary engineers may spend time in hot or noisy mechanical rooms and perform physically demanding maintenance. Plant work environments also differ by equipment and site. Obtain the employer’s actual physical requirements, travel expectations and staffing information rather than assuming every job is alike.",
+        "interviewQuestions": [
+          "What are the physical requirements and how often does the job cover multiple sites?"
+        ]
+      },
+      {
+        "id": "progress",
+        "label": "Paid learning",
+        "summary": "An apprenticeship or employer program can combine paid work and instruction; an optional college or trade course may have tuition and travel costs. Ask about wages at each stage, who pays required fees, supervision, assessment and the consequences of needing more training.",
+        "interviewQuestions": [
+          "Which learning hours and examination fees are paid, and when is the next pay review?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which equipment and supervised duties belong to this vacancy, and how are trainees evaluated?"
+    ],
+    "crossTrackNote": "A recordkeeping habit may transfer between employers; site-specific permission and credentials do not automatically transfer.",
+    "offlinePrintHint": "Write down one schedule question and one training-cost question before comparing offers."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Compare two records for one simulated plant",
+    "summary": "Choose one paper-only track. Do not operate equipment or assess conditions.",
+    "publicLinksHeading": "Public reference examples: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Historical EIA-923 generation reporting example",
+        "href": "https://www.reginfo.gov/public/do/DownloadDocument?objectID=126697301#page=7",
+        "note": "PDF page 7 includes generator ID and net generation; this is a monthly example, not a shift log."
+      },
+      {
+        "label": "Massachusetts engineer record book",
+        "href": "https://www.mass.gov/doc/bpv-026-mass-engineers-state-record-book/download",
+        "note": "Cover page: location, date range and record-book number. It is a different government example from EIA-923."
+      },
+      {
+        "label": "EIA on electricity generation",
+        "href": "https://www.eia.gov/energyexplained/electricity/how-electricity-is-generated.php",
+        "note": "Describes how a boiler, steam turbine and generator can form a generating system."
+      }
+    ],
+    "factSummaryHeading": "Invented information: ",
+    "factSummary": "At simulated Plant Cedar, boiler B1 supplies steam to the turbine connected to generator G1. An October 2026 monthly generation draft names G1 but leaves net generation blank. A separate boiler-book cover names Plant Cedar and October but omits the record-book number. The coordinator forwards generation questions to the generation-records lead, boiler-book questions to the boiler-records lead, and informs the shift lead. The two public examples are not Plant Cedar forms.",
+    "taskA": {
+      "title": "Track A: Generation report",
+      "instruction": "Locate generator ID and net generation in the EIA example. Identify G1 and the missing value in the simulated monthly draft; say why the boiler-book cover does not supply it. Route a note without entering a value."
+    },
+    "taskB": {
+      "title": "Track B: Boiler book",
+      "instruction": "Locate location, date range and record-book number on the Massachusetts cover. Identify the invented plant and omitted number; say why the generation draft does not supply it. Route a short note without assessing the boiler."
+    },
+    "rubricTitle": "Check the common items and your chosen track",
+    "rubricPassRule": "Choose one track and meet both common checks and both checks for that track.",
+    "rubricItems": [
+      "Common: Distinguish the government reference from the invented information; do not make an operating or safety decision.",
+      "Common: Route the missing item via the coordinator to its named records lead and inform the shift lead without inventing an entry.",
+      "Track A: Identify G1 and the blank net-generation entry in the October monthly draft.",
+      "Track A: Explain that a boiler-book cover does not provide the missing monthly generation value.",
+      "Track B: Identify Plant Cedar, October and the omitted record-book number on the invented cover.",
+      "Track B: Explain that a generator report does not provide the missing boiler record-book identifier."
+    ],
+    "sampleAnswerALabel": "Generation note: ",
+    "sampleAnswerA": "The historical EIA reporting example separates generator ID from net generation; it is not a shift log. In the simulated October draft, generator G1 is identified but net generation is blank. The separate boiler-book cover does not supply that monthly entry. Please send the gap through the coordinator to the generation-records lead and notify the shift lead. This note does not calculate a value, establish a condition, decide safety or authorize work.",
+    "sampleAnswerBLabel": "Boiler-book note: ",
+    "sampleAnswerB": "The Massachusetts record-book cover has fields for location, dates and a record-book number. The reference is not a Plant Cedar form. The invented cover names Plant Cedar and October but omits the book number; the generation report cannot supply it. Please send this gap through the coordinator to the boiler-records lead and notify the shift lead. I have not assessed boiler B1, entered a number or authorized work."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use these resources to compare preferences and prepare source-based questions.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Power Plant Operators",
+        "href": "/en/career/jobs/power-plant-operators"
+      },
+      {
+        "label": "Stationary Engineers and Boiler Operators",
+        "href": "/en/career/jobs/stationary-engineers-and-boiler-operators"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work conditions and preferences.",
+        "purposeHint": "Use when schedule and work structure matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore a different career comparison.",
+        "purposeHint": "Use when another occupation interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Save questions for an employer.",
+        "purposeHint": "Use before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the difference between a power plant operator and a stationary engineer?",
+      "answer": "Power plant operators work in electricity-generating facilities. Stationary engineers and boiler operators work with machinery supplying building or industrial utilities. Some generating facilities use boilers, so actual work can overlap; the employer’s assignment defines the position."
+    },
+    {
+      "id": "median",
+      "question": "Which role has the higher national median?",
+      "answer": "The May 2025 OEWS national employee median was $102,040 for power plant operators and $78,620 for stationary engineers and boiler operators, a $23,420 difference. These estimates combine locations and experience levels and are not starting salaries."
+    },
+    {
+      "id": "overlap",
+      "question": "Can a stationary engineer earn more than a power plant operator?",
+      "answer": "The national estimates overlap: the stationary-engineer 90th percentile was $125,390, above the power-plant median of $102,040. These cross-sectional figures do not predict pay for two particular workers or prove a career trajectory."
+    },
+    {
+      "id": "offers",
+      "question": "How should I compare two offers?",
+      "answer": "Convert guaranteed hourly pay and paid hours to a common annual period, or divide annual base by guaranteed hours. List shift differentials, callout pay, overtime and benefits separately from guaranteed base because they may depend on the roster or eligibility. Ask how equipment assignment, experience and credentials affect grades, raises and incentives. Check whether a paid trainee can progress to supervised generation or building-utility work, rather than remain indefinitely in repetitive administrative support with no clear assessment or next step."
+    },
+    {
+      "id": "costs",
+      "question": "How should I compare education and apprenticeship costs?",
+      "answer": "Use the same five-year start date, count earned pay and loan proceeds, subtract tuition net of grants, travel, living costs and actual loan payments, and report remaining debt separately. Compare optional school against paid training with stated tax, work-week and interest assumptions. A loan is not earnings."
+    },
+    {
+      "id": "credential",
+      "question": "Do both jobs require the same license?",
+      "answer": "Not necessarily. Massachusetts and Minnesota have boiler engineer license classes, while New York City has a high-pressure boiler operating engineer license for its defined scope. Reactor operator licensing is separate. Check the exact site, work and current rules with the employer and regulator."
+    },
+    {
+      "id": "education",
+      "question": "Do I need a college degree?",
+      "answer": "BLS describes a high school diploma or equivalent and long-term on-the-job training as typical for both occupations. Some stationary engineers enter through apprenticeships. Employers and particular licenses can impose additional requirements; verify the position before spending money on a program."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI assist with in 2026?",
+      "answer": "An approved tool may help organize public job information or a simulated administrative handoff. It cannot determine equipment condition, diagnose faults, select settings, authorize operations, issue a license or replace the site’s procedures. Do not enter confidential records into an unapproved service."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and national wages",
+      "links": [
+        {
+          "label": "O*NET power plant operators",
+          "href": "https://www.onetonline.org/link/summary/51-8013.00",
+          "note": "Tasks and occupational identity."
+        },
+        {
+          "label": "O*NET stationary engineers",
+          "href": "https://www.onetonline.org/link/summary/51-8021.00",
+          "note": "Tasks and occupational identity."
+        },
+        {
+          "label": "Power plant national wages",
+          "href": "https://www.onetonline.org/link/localwages/51-8013.00",
+          "note": "May 2025 US percentiles."
+        },
+        {
+          "label": "Stationary engineer national wages",
+          "href": "https://www.onetonline.org/link/localwages/51-8021.00",
+          "note": "May 2025 US percentiles."
+        },
+        {
+          "label": "BLS stationary engineer outlook",
+          "href": "https://www.bls.gov/ooh/production/stationary-engineers-and-boiler-operators.htm",
+          "note": "Industry medians, training and working conditions."
+        },
+        {
+          "label": "BLS power plant outlook",
+          "href": "https://www.bls.gov/ooh/production/power-plant-operators-distributors-and-dispatchers.htm",
+          "note": "Work and typical preparation."
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Population and wage definitions."
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Regulator examples",
+      "links": [
+        {
+          "label": "Massachusetts license classes",
+          "href": "https://www.mass.gov/how-to/apply-for-fireman-and-engineer-licenses",
+          "note": "State classes and applications."
+        },
+        {
+          "label": "Minnesota boiler engineer licenses",
+          "href": "https://www.dli.mn.gov/workers/boiler-engineers",
+          "note": "State classes and covered boiler work."
+        },
+        {
+          "label": "NYC high-pressure boiler license",
+          "href": "https://www.nyc.gov/site/buildings/industry/obtain-a-high-pressure-boiler-operating-engineer-license.page",
+          "note": "City-specific license."
+        },
+        {
+          "label": "NRC operator licensing",
+          "href": "https://www.nrc.gov/licensing-applications/about-operator-licensing",
+          "note": "Scope of reactor licensing."
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "title": "Public exercise references",
+      "links": [
+        {
+          "label": "EIA-923 historical example",
+          "href": "https://www.reginfo.gov/public/do/DownloadDocument?objectID=126697301#page=7",
+          "note": "PDF page 7."
+        },
+        {
+          "label": "Massachusetts record book",
+          "href": "https://www.mass.gov/doc/bpv-026-mass-engineers-state-record-book/download",
+          "note": "Cover page."
+        },
+        {
+          "label": "EIA electricity generation",
+          "href": "https://www.eia.gov/energyexplained/electricity/how-electricity-is-generated.php",
+          "note": "Example of a steam generating system."
+        }
+      ]
+    }
+  ]
+}

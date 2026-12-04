@@ -1,0 +1,614 @@
+{
+  "pairId": "conservation-scientists-vs-environmental-compliance-inspectors",
+  "locale": "en",
+  "title": "Conservation Scientists vs. Environmental Compliance Inspectors: Plan Land Care or Verify a Requirement?",
+  "shortTitle": "Conservation Scientists vs. Environmental Compliance Inspectors",
+  "description": "Compare US conservation planning and environmental inspection, wages, training and evidence.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "After a storm, a landowner's sketch shows a vegetated strip below a field and a note mentions concentrated runoff. A conservation scientist may investigate the land, consult the local practice standard and develop options with the landowner. An environmental compliance inspector may need a different record: the relevant permit, inspection authority and evidence of what actually happened. A sketch is a useful question, not a design approval or proof of a violation.\n\nConservation scientists use soil, water, vegetation and land-use information to develop and evaluate conservation plans. Environmental compliance inspectors examine activities and records against requirements within the authority of a specific program. Their work can overlap: a scientist may consider regulations, and an inspector may need environmental science. Compare the decisions and evidence the actual job owns rather than treating either title as a universal license or enforcement power.\n\nO*NET lists Holland IRC for conservation scientists and Holland CIR for environmental compliance inspectors. These occupational patterns describe interests associated with work activities; they do not measure ability, confer qualifications or decide a person's career. Use them to ask whether land planning, field evidence or records review is more satisfying in practice.\n",
+    "roleA": {
+      "badgeTitle": "Conservation scientist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Conservationist, soil conservationist",
+      "keywords": "Soil, land, planning, vegetation"
+    },
+    "roleB": {
+      "badgeTitle": "Environmental compliance inspector",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Environmental inspector, compliance inspector",
+      "keywords": "Permit, inspection, records, evidence"
+    },
+    "interviewBoundaryTitle": "What decision is yours?",
+    "interviewBoundaryQuestions": [
+      "Who approves the local conservation plan?",
+      "Who may inspect and issue a finding?"
+    ],
+    "riasecBoundaryNote": "Interests describe activities, not qualifications or authority."
+  },
+  "topology": {
+    "title": "A sketch and an incomplete record",
+    "summary": "Planning and inspection share evidence but have different decisions.",
+    "ariaLabel": "Conservation and inspection handoff",
+    "leftZoneTitle": "Conservation",
+    "leftSteps": [
+      {
+        "title": "Assess",
+        "detail": "Identify soil, slope and flow questions."
+      },
+      {
+        "title": "Check",
+        "detail": "Request the local practice standard."
+      },
+      {
+        "title": "Plan",
+        "detail": "Propose a review, not an installation."
+      }
+    ],
+    "centerZoneTitle": "Shared facts",
+    "upperBridge": {
+      "title": "Sketch",
+      "line1": "A 120-by-20-foot rectangle is 2,400 square feet.",
+      "line2": "Actual shape and flow are unverified."
+    },
+    "lowerBridge": {
+      "title": "Record",
+      "line1": "Three photos requested, two listed.",
+      "line2": "One simulated attachment gap, not a violation."
+    },
+    "rightZoneTitle": "Inspection",
+    "rightSteps": [
+      {
+        "title": "Inventory",
+        "detail": "Compare requests and attachment records."
+      },
+      {
+        "title": "Verify",
+        "detail": "Identify source, date and authority."
+      },
+      {
+        "title": "Report",
+        "detail": "Keep observations separate from conclusions."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "A conservation plan can support a regulated operation, and an inspection can identify a need for technical advice. Ask which program employs the worker, who approves a plan, what records exist and who may make a formal finding.",
+    "roleAColumn": "Conservation scientist",
+    "roleBColumn": "Environmental compliance inspector",
+    "expandButtonLabel": "Show 3 more rows: Work cost, Preparation, Boundary",
+    "collapseButtonLabel": "Hide 3 rows: Work cost, Preparation, Boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main purpose",
+        "roleA": "Develop and evaluate land and resource conservation approaches.",
+        "roleB": "Examine activities and records against requirements under a defined program.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Work product",
+        "roleA": "A resource assessment, practice plan or monitoring recommendation.",
+        "roleB": "An inspection record, evidence review or compliance report.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Soil, slopes, vegetation, land use, flow and landowner objectives.",
+        "roleB": "Permit terms, observations, samples, records and inspection authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Field maps, soil information, GPS, photos and planning guides.",
+        "roleB": "Inspection checklists, permits, cameras, sampling records and databases.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Landowners, conservation districts, technical specialists and agencies.",
+        "roleB": "Facility representatives, agency staff, laboratories and program managers.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Field travel, weather, uncertain measurements and negotiation.",
+        "roleB": "Documentation deadlines, potentially difficult conversations and evidence gaps.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "BLS describes a typical bachelor's degree in a relevant field.",
+        "roleB": "Requirements vary by agency, program and specific inspection role.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A national practice reference is not a locally approved design.",
+        "roleB": "A suspected condition or missing record alone is not a proven violation.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A sketch and an incomplete record",
+    "summary": "The NRCS July 2026 national Filter Strip standard, code 393, describes a vegetated area at the lower edge of a field and identifies uniform sheet flow as a general criterion. It states concentrated flow should be dispersed before it enters the strip. The operation and maintenance section discusses checking after storms and addressing gullies. NRCS's landing page cautions that national standards are not used to plan, design or install a practice; the local Field Office Technical Guide is the starting point for actual planning.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "A simulated sketch labels a 120-foot field edge and a 20-foot strip. Multiplying those dimensions gives 2,400 square feet only if the shape is rectangular; the dimensions do not establish a real site's area or the adequacy of a proposed strip. A separate simulated record requests three photos but lists two attachments, a difference of one. Neither number establishes a real missing photograph, actual runoff, a permit, an inspection right or a violation.",
+    "triggerCaveat": "The simulated records establish neither real site conditions nor a violation.",
+    "rows": [
+      {
+        "stage": "Planning",
+        "roleLabel": "Conservation scientist",
+        "tone": "roleA",
+        "verifiedFacts": "A 120-by-20-foot rectangle would have 2,400 square feet.",
+        "openGaps": "Actual shape, slope and measured flow are unknown.",
+        "actionAndApproval": "Propose a paper request for local criteria."
+      },
+      {
+        "stage": "Inspection record",
+        "roleLabel": "Environmental compliance inspector",
+        "tone": "roleB",
+        "verifiedFacts": "Three mock photos are requested and two attachments listed.",
+        "openGaps": "Photo content, date, relevant permit and authority are unknown.",
+        "actionAndApproval": "Propose a paper evidence inventory."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Separate records and findings",
+    "recoveryAcceptanceCriteria": "Both notes cite role tasks and NRCS, preserve missing facts and authorize no real action.",
+    "defenseLayerNote": "The conservation track can write a paper request for local criteria, slope, flow and landowner objectives. The inspector track can propose checking what the photo list refers to, which dates and source records are missing and which program or permit would apply before drawing a conclusion. Lead Morgan Lee approves paper drafts; each author corrects their own. No field visit, sampling, contact, installation, design approval or formal finding is authorized."
+  },
+  "payAndCerts": {
+    "title": "Pay and preparation",
+    "summary": "Compare occupational wages, education and specific program requirements.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, median, 75th and 90th percentiles for conservation scientists were $47,550, $57,700, $73,010, $91,560 and $110,410. Environmental compliance inspectors are mapped to the broader compliance officers wage group, whose corresponding points were $48,220, $61,280, $80,730, $109,010 and $133,720. The broad group's median is $7,720 higher; the distributions overlap, and the broader group is not an inspector-specific estimate or an individual offer.\n\nOEWS describes employee wages, excluding self-employed earnings, overtime pay and employer-provided benefits. A public agency may use a published grade and step; a consulting employer may offer a salary or hourly arrangement with different travel and field expectations. Ask how travel time, overtime eligibility, equipment, seasonal employment and field allowances are treated. Compare an actual agency classification with its duties rather than assuming every environmental job shares the same pay scale.\n\nFor local offers at a similar level, calculate guaranteed annual base compensation from the stated rate and hours. List benefits, travel, vehicle costs, equipment, seasonal gaps and any variable overtime separately. Include tuition, field-course fees, borrowing and time before paid work; compare paid training with unpaid qualifications. Ask how education, experience, inspection authority and supervisory responsibility affect grade and raises.",
+    "certs": [
+      {
+        "name": "NRCS certified conservation planner pathway",
+        "officialScope": "NRCS offers conservation planner certification with levels and state-specific training; its Level 4 competency exhibit requires a Level 3 designation and assisting with two state quality assurance reviews and further training. This is a program designation, not a universal license for conservation scientists. BLS says conservation scientists typically need a bachelor's degree in a natural-resources field or a related area. Field methods, soil science, mapping and communication with landowners can be valuable, but individual hiring requirements differ. Ask whether a position includes mentoring, paid field training and responsibility for recommending or approving a practice. A national technical standard is a source to read, not permission to prepare or install a design.",
+        "workplaceBoundary": "A national reference is not an approved local design.",
+        "verificationTips": "Ask the relevant NRCS state office about the current pathway and practical review.",
+        "officialLinks": [
+          {
+            "label": "NRCS planner requirements",
+            "href": "https://www.nrcs.usda.gov/getting-assistance/technical-assistance/technical-service-providers/tsp-state-specific-training"
+          },
+          {
+            "label": "NRCS Level 4 exhibit",
+            "href": "https://directives.nrcs.usda.gov/sites/default/files2/1723060456/Exhibit%204%20-%20Level%204%20Certified%20Planner%20Core%20Competencies%20and%20Course%20Requirements.pdf"
+          }
+        ]
+      },
+      {
+        "name": "EPA 2022 CGP qualified inspector training",
+        "officialScope": "For inspections under Part 4 of EPA’s 2022 CGP, Part 6.3 sets a qualified-person training pathway: complete EPA’s course and pass its exam, or hold a current qualifying construction inspection certification or license covering the required topics. This is permit-specific and does not itself grant site-entry or enforcement powers. Environmental compliance inspector requirements vary by program, employer and the type of inspection. O*NET describes reviewing permits and compiling inspection records among the role's work; it does not give every worker legal authority to enter a site or issue a finding. Ask how the agency assigns inspections, trains staff in safety and evidence handling, and reviews reports. A certificate may be required for a specific program or employer without being a universal title-wide license.",
+        "workplaceBoundary": "A job title alone does not authorize inspection.",
+        "verificationTips": "Confirm the applicable permit, qualification, assignment and agency authority.",
+        "officialLinks": [
+          {
+            "label": "EPA inspector training",
+            "href": "https://www.epa.gov/npdes/construction-general-permit-inspector-training"
+          },
+          {
+            "label": "O*NET environmental inspectors",
+            "href": "https://www.onetonline.org/link/details/13-1041.01"
+          }
+        ]
+      },
+      {
+        "name": "California and New York public hiring examples",
+        "officialScope": "A California Department of Fish and Wildlife environmental scientist posting, JC-540999, describes environmental review, investigations and field travel under supervision; it is a time-bound example with its own civil-service eligibility, not a general conservation or inspection license. New York's Environmental Program Specialist Trainee 1 career page lists a bachelor's or higher degree in specified fields for that route. These state examples illustrate public hiring pathways, not identical requirements for every private or public job.",
+        "workplaceBoundary": "These are role-specific examples, not universal occupational licenses.",
+        "verificationTips": "Read current eligibility and vacancy details.",
+        "officialLinks": [
+          {
+            "label": "California environmental scientist posting",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=540999"
+          },
+          {
+            "label": "New York program trainee",
+            "href": "https://www.cs.ny.gov/pco/pco-title-details/title-info.cfm?jobcode=1631110&type=Select"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the role",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Field",
+        "question": "Who reviews and approves a plan?"
+      },
+      {
+        "label": "Inspection",
+        "question": "What authority and evidence procedures apply?"
+      },
+      {
+        "label": "Pay",
+        "question": "How are travel and training paid?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore land care and inspection",
+    "summary": "Map role tasks, create a simulated planning or evidence record, distinguish source scope and prepare state hiring questions.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Conservation scientist",
+        "badge": "Land care",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET conservation tasks (https://www.onetonline.org/link/details/19-1031.00). Make a table of three distinct tasks, each with one input, one output and one uncertainty; completion requires all nine cells and a role citation. Use simulated data; do not contact people or conduct field work."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read NRCS filter strip standard (https://www.nrcs.usda.gov/publications/nhcp-notice-179/393-cps-filter-strip-2026.pdf). Create a simulated site intake sheet with at least six questions across soil, slope, water and landowner objectives; mark every answer unknown and do not design a strip. Use simulated data; do not contact people or conduct field work."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read NRCS standard landing page (https://www.nrcs.usda.gov/resources/guides-and-instructions/filter-strip-ac-393-conservation-practice-standard). Create a planning decision tree with three branches: proposed purpose, missing site evidence and the local-guide review owner; cite the national-to-local notice and make no site decision. Use simulated data; do not contact people or conduct field work."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California environmental scientist posting (https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=540999). Write three distinct questions about supervision, hiring and paid travel, cite the posting and label its application deadline; do not assume the job remains open. Use simulated data; do not contact people or conduct field work."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Environmental compliance inspector",
+        "badge": "Evidence",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET inspector tasks (https://www.onetonline.org/link/details/13-1041.01). Make a table of three distinct inspection tasks, each with a record, decision and uncertainty; completion requires all nine cells and a role citation. Use simulated data; do not contact people or conduct field work."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read EPA construction permit (https://www.epa.gov/system/files/documents/2025-04/2022-cgp-permit-as-modified.pdf). Create a three-row mock evidence index with source, date, coverage and missing-field columns; label every entry invented and do not infer an actual violation. Use simulated data; do not contact people or conduct field work."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read EPA inspector training (https://www.epa.gov/npdes/construction-general-permit-inspector-training). Build a two-column decision chart comparing EPA course plus exam with the qualifying non-EPA credential route; label both conditional on the 2022 CGP and distinguish training from site authority. Use simulated data; do not contact people or conduct field work."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read New York program trainee (https://www.cs.ny.gov/pco/pco-title-details/title-info.cfm?jobcode=1631110&type=Select). Write three distinct questions about eligibility, trainee duties and assigned authority, cite the state source and identify one fact requiring an employer answer. Use simulated data; do not contact people or conduct field work."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the working week",
+    "summary": "In agricultural conservation, a scientist may discuss landowner objectives, examine maps and soil information, and develop a proposal for a field or watershed. A filter strip's purpose is to reduce particular contaminants in runoff, but its layout depends on local criteria and site conditions. The July 2026 NRCS national standard describes sheet flow and dispersion of concentrated flow; it does not authorize using the national document alone for a local installation. A field assessment and a locally applicable standard must precede an actual design decision.\n\nIn construction stormwater, an inspector may review the applicable permit, site map, inspection records and observations before documenting findings. EPA's modified 2022 Construction General Permit Part 4.2 describes alternative inspection schedules, with increased or reduced frequencies in other sections. It applies only to covered situations and locations; a state permit may be different. A rainfall total, an absent attachment or a photograph cannot by itself establish which schedule applies or whether a violation occurred.\n\nIn restoration and follow-up, both roles may need clear records of observations and change over time. A conservation scientist may compare vegetation establishment or erosion concerns against a locally approved plan; an inspector may verify dates, sources and permitted requirements. Separate what was observed, what was reported by someone else and what requires additional evidence. The person authorized to approve a design or issue a formal determination depends on the agency and project.\n\nConservation work can combine desk analysis, landowner meetings and field travel. Weather, uneven ground, remote locations, seasonal timing and long drives can shape the schedule. Ask who assesses field safety, whether mileage and travel time are paid, how data are recorded and whether there is a second reviewer for technical recommendations. Working outdoors also means returning to the office to document assumptions and explain a plan.\n\nInspection work can involve facility visits, records review, travel, report deadlines and conversations where the inspected party disagrees with the finding. Ask about field safety, protective equipment, supervisor review, authority to enter a site and the procedures for preserving evidence. A job that primarily reviews records can differ substantially from one that conducts frequent field visits. Neither role should be assumed to carry law-enforcement authority.\n\nA useful handoff distinguishes an observation from an inference, identifies the source and date, notes the governing document if known and names the next responsible person. Record a requested photo as missing from the simulated attachment list only when that is what the list says. Avoid claiming that a real photo never existed or that a condition violates an unidentified permit. A complete record helps the next reviewer ask the right question.\n\nFor conservation science, ask what proportion of time goes to field visits, mapping, landowner assistance and plan development. Which local technical standards and review procedures are used? Who makes the final approval? Is the work seasonal, and are travel, field equipment and training paid? A position focused on technical assistance may offer a different day-to-day experience from a research or regulatory job with the same broad title.\n\nFor inspection, ask which laws, permits or programs the role covers, what evidence can be collected, and which decisions require legal or supervisory review. How are training, access rights, sampling procedures and difficult interactions handled? Is the job based in an office, a field region or a mixture? Ask for a sample inspection report with confidential information removed.\n\nCompare preparation costs with the actual hiring route. Conservation science typically calls for a relevant bachelor's degree; inspection qualifications depend on the specific job and program. Calculate fees, borrowing, transport and lost paid time as well as the wages offered during training. Ask whether the position provides supervised field experience and the chance to develop analysis and judgment, rather than only moving paperwork between systems.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Site assessment",
+        "summary": "Identify slope and flow questions.",
+        "interviewQuestions": [
+          "Who reviews local criteria?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Evidence index",
+        "summary": "Record the source and date.",
+        "interviewQuestions": [
+          "Who validates evidence?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Landowner handoff",
+        "summary": "Separate goals and site facts.",
+        "interviewQuestions": [
+          "Who approves a plan?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Permit review",
+        "summary": "Identify the governing document.",
+        "interviewQuestions": [
+          "Who makes a formal finding?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Field travel",
+        "summary": "Ask about terrain and weather.",
+        "interviewQuestions": [
+          "How is travel paid?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Inspection work",
+        "summary": "Ask about safety and supervision.",
+        "interviewQuestions": [
+          "What authority is assigned?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask about field mentoring.",
+        "interviewQuestions": [
+          "Is training paid?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Report deadlines",
+        "summary": "Ask how records are reviewed.",
+        "interviewQuestions": [
+          "Who handles escalation?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who approves a plan and who may make a finding?"
+    ],
+    "crossTrackNote": "A paper record does not authorize a design or enforcement action.",
+    "offlinePrintHint": "Bring these questions to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a filter-strip handoff",
+    "summary": "Choose one track: five minutes.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "NRCS Filter Strip 393, July 2026",
+        "href": "https://www.nrcs.usda.gov/publications/nhcp-notice-179/393-cps-filter-strip-2026.pdf",
+        "note": "Pages 1 and 5."
+      },
+      {
+        "label": "NRCS national standard notice",
+        "href": "https://www.nrcs.usda.gov/resources/guides-and-instructions/filter-strip-ac-393-conservation-practice-standard",
+        "note": "Use local guidance for planning."
+      },
+      {
+        "label": "Conservation tasks",
+        "href": "https://www.onetonline.org/link/details/19-1031.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Inspector tasks",
+        "href": "https://www.onetonline.org/link/details/13-1041.01",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated sketch shows a 120-foot edge of a field and a proposed 20-foot-wide vegetated strip; a mock note says concentrated runoff appears at one entrance. A separate mock record requests three photos and lists two attachments. No photo, real field, measured flow, local standard, permit, inspection authority, dates or landowner consent is provided. Lead Morgan Lee approves paper drafts; each writer corrects their own. No field visit, sampling, contact, design approval, installation, order or violation finding is authorized.",
+    "taskA": {
+      "title": "Track A · Planning note",
+      "instruction": "Write Lee a conservation-planning note citing an O*NET task and the NRCS standard. Calculate the rectangular area, identify two missing site facts and explain why the national reference is insufficient to design or approve the strip. Explain sheet flow and concentrated flow, and propose a paper request for the local standard without field action."
+    },
+    "taskB": {
+      "title": "Track B · Inspection note",
+      "instruction": "Write Lee an inspector-oriented note citing an O*NET task and the same reference. Calculate the difference between requested and attached mock photos, identify two missing facts and propose a paper evidence-verification sequence. Explain why the mock note cannot establish actual conditions, a violation or the permit that applies. Distinguish Lee's approval from your correction."
+    },
+    "rubricTitle": "Check",
+    "rubricHeading": "Review",
+    "rubricPassRule": "Meet common and chosen-track checks.",
+    "rubricItems": [
+      "Common: Cite the role task and NRCS, list two unknowns and authorize no real activity.",
+      "Track A: Calculate rectangular area, explain flow and request the local guide without designing.",
+      "Track B: Calculate the attachment gap, propose verification and distinguish approval from correction."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Morgan, O*NET lists planning soil conservation measures as a conservation scientist task. The July 2026 NRCS Filter Strip 393 standard says entering flow should be uniform sheet flow and concentrated flow dispersed before entry. A 120-by-20-foot rectangle is 2,400 square feet; the real shape and slope are unknown. Location and measured flow are also missing. I propose a paper request for the local Field Office Technical Guide and site facts before considering any plan; the national standard alone cannot approve a design. You approve this draft and I correct it. No field work, contact or installation is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Morgan, O*NET lists reviewing permits and compiling inspection records as inspector tasks. The July 2026 NRCS Filter Strip 393 standard discusses sheet flow and post-storm maintenance, but it is not an inspection permit. Three requested photos minus two listed attachments is one simulated attachment gap; no actual photo has been examined. The photo date and permit applicability are unknown. On paper, compare the request with the attachment list, identify source and date gaps, and seek the applicable program and authority before any conclusion. The note does not prove field conditions or a violation. You approve the draft; I correct it. No contact, inspection or order is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Conservation Scientists",
+        "href": "/en/career/jobs/conservation-scientists"
+      },
+      {
+        "label": "Environmental Compliance Inspectors",
+        "href": "/en/career/jobs/environmental-compliance-inspectors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "May 2025 employee medians were $73,010 for conservation scientists and $80,730 for the broader compliance officers group that includes environmental inspectors; the $7,720 difference is not inspector-specific. Public employers may use grades and steps; consultants may earn business revenue after expenses, outside OEWS. Ask how education, experience and responsibility affect grade and raises. Compare same-city guaranteed base pay at similar levels, listing benefits, travel, seasonal gaps and overtime separately. Ask whether the role develops supervised field judgment and report writing rather than only routine record processing; this does not guarantee promotion."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting salaries?",
+      "answer": "No. The national percentiles cover workers across experience levels and employers. Ask for the grade, scheduled hours and paid training of the specific position."
+    },
+    {
+      "id": "3",
+      "question": "Do the figures include self-employed consulting income?",
+      "answer": "OEWS excludes self-employed earnings, overtime and employer-provided benefits. Consulting revenue must be compared after expenses and unpaid business time, not directly with employee wages."
+    },
+    {
+      "id": "4",
+      "question": "How can I compare progression and education costs?",
+      "answer": "Compare same-city offers at similar levels using guaranteed base pay and hours. List benefits, field travel and overtime separately, and ask how education, responsibility and public grades affect raises. Include tuition, borrowing and time before paid work; ask whether the role develops field judgment and supervised report writing."
+    },
+    {
+      "id": "5",
+      "question": "Can a conservation scientist become an inspector?",
+      "answer": "Field and environmental knowledge can transfer. The new role may require specific program knowledge, record handling, training or agency appointment. Read the vacancy and ask who grants inspection authority."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these jobs in 2026?",
+      "answer": "A tool’s availability does not establish that either career will disappear in 2026. EPA’s ECHO provides facility searches and public inspection and enforcement information; it is a records tool, not proof that an AI system made a finding. Check the record’s date, coverage and underlying documents, and leave compliance judgments to authorized people. A public record does not replace a site assessment or grant entry."
+    },
+    {
+      "id": "7",
+      "question": "Which role fits me?",
+      "answer": "Try the difference between developing a land-care recommendation with site and landowner information and reviewing an activity against a documented requirement. A job preview and questions about field time and decision authority are more useful than a title alone."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "Conservation tasks",
+          "href": "https://www.onetonline.org/link/details/19-1031.00"
+        },
+        {
+          "label": "Conservation wages",
+          "href": "https://www.onetonline.org/link/localwages/19-1031.00"
+        },
+        {
+          "label": "Inspector tasks",
+          "href": "https://www.onetonline.org/link/details/13-1041.01"
+        },
+        {
+          "label": "Broad compliance wages",
+          "href": "https://www.onetonline.org/link/localwages/13-1041.00"
+        },
+        {
+          "label": "Investigative interests",
+          "href": "https://www.onetonline.org/explore/interests/Investigative"
+        },
+        {
+          "label": "Conventional interests",
+          "href": "https://www.onetonline.org/explore/interests/Conventional"
+        },
+        {
+          "label": "BLS conservation scientists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/conservation-scientists.htm"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Technical and public hiring sources",
+      "links": [
+        {
+          "label": "NRCS national Filter Strip standard",
+          "href": "https://www.nrcs.usda.gov/publications/nhcp-notice-179/393-cps-filter-strip-2026.pdf"
+        },
+        {
+          "label": "NRCS local guide notice",
+          "href": "https://www.nrcs.usda.gov/resources/guides-and-instructions/filter-strip-ac-393-conservation-practice-standard"
+        },
+        {
+          "label": "EPA modified 2022 construction permit",
+          "href": "https://www.epa.gov/system/files/documents/2025-04/2022-cgp-permit-as-modified.pdf"
+        },
+        {
+          "label": "California hiring example",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=540999"
+        },
+        {
+          "label": "New York trainee",
+          "href": "https://www.cs.ny.gov/pco/pco-title-details/title-info.cfm?jobcode=1631110&type=Select"
+        }
+      ]
+    },
+    {
+      "id": "environmental-data-tool",
+      "title": "Environmental records tool",
+      "links": [
+        {
+          "label": "EPA ECHO FAQ",
+          "href": "https://echo.epa.gov/resources/general-info/echo-faq"
+        },
+        {
+          "label": "EPA ECHO data coverage",
+          "href": "https://echo.epa.gov/resources/echo-data/about-the-data"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,606 @@
+{
+  "pairId": "producers-and-directors-vs-writers-and-authors",
+  "locale": "zh-TW",
+  "title": "製作人與導演 vs 作家與內容創作者：會寫一段好故事，也想把它真正做成片嗎？",
+  "shortTitle": "製作人與導演 vs 作家與內容創作者",
+  "description": "對照臺灣製作人、導演與作者的作品、產製、劇本及權利責任，含影視補助、勞動部薪資與可離線試做。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "有一段好故事，把稿子寫完要讓讀者看懂；改做影像還要決定誰出場、哪一段能用、能否在時間與預算內完整交付。作家先對文本、出處及修稿負責，製作人多對資源及交付負責，導演多對敘事、表演及視聽選擇負責。小團隊可以同人兼任，先看這個職缺會付你完成哪一步、哪份素材由誰取得權利、最後誰核成品。",
+    "roleA": {
+      "badgeTitle": "製作人與導演",
+      "riasecLabel": "何倫 AEC",
+      "aliases": "職缺搜尋可從：影視製作、製片、節目編導、導演",
+      "keywords": "企畫、製作期程、分場、交件"
+    },
+    "roleB": {
+      "badgeTitle": "作家與內容創作者",
+      "riasecLabel": "何倫 AEC",
+      "aliases": "職缺搜尋可從：專題寫作、編劇、文字編輯、內容創作者",
+      "keywords": "試稿、來源、改編、修訂"
+    },
+    "interviewBoundaryTitle": "面談先問本職是交文本或對成品交付",
+    "interviewBoundaryQuestions": [
+      "製作人要控哪些預算、期程、權利和對外承諾？導演的剪輯決定由誰確認？",
+      "作者交原稿、影視改編稿還是編輯稿？改幾次、可在哪裡使用？"
+    ],
+    "riasecBoundaryNote": "何倫碼是本站依職業興趣向量取前三碼，可用來辨認想試的活動；能力、學歷及授權仍以工作證據判斷。"
+  },
+  "topology": {
+    "title": "故事從原稿到成片，什麼時候算交接",
+    "summary": "作者交可追版本、可用引文及改編待確認部分。製作人整理資金、時程和權利，導演評估視聽敘事與可以替換的段落；稿件採用、素材准用、成片交付各有核定。",
+    "ariaLabel": "製作人與導演與作家與內容創作者的交接",
+    "leftZoneTitle": "製作人與導演",
+    "centerZoneTitle": "文件交接",
+    "rightZoneTitle": "作家與內容創作者",
+    "leftSteps": [
+      {
+        "title": "分場並核資源",
+        "detail": "核拍攝、時長、製作及替代可能"
+      },
+      {
+        "title": "確認授權狀態",
+        "detail": "把不可用素材先移出候選"
+      },
+      {
+        "title": "核成品版本",
+        "detail": "製作、內容和發布分別記"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "交段落及來源",
+        "detail": "說主張、讀者或觀眾與版本"
+      },
+      {
+        "title": "補編輯說明",
+        "detail": "保留改寫原因、改編與授權限制"
+      },
+      {
+        "title": "交可替換文字",
+        "detail": "等編輯或製作方確認可採"
+      }
+    ],
+    "upperBridge": {
+      "title": "交可讀的稿件",
+      "line1": "原文、改版、能用的引文",
+      "line2": "重用須另外查約定"
+    },
+    "lowerBridge": {
+      "title": "回敘事需求與長度",
+      "line1": "每段需呈現的資訊",
+      "line2": "刪改與發布另核"
+    }
+  },
+  "matrix": {
+    "title": "比較八種工作差異",
+    "summary": "用同一故事看三份作品：作者交文本，製作人與導演分別交資源判斷與視聽敘事，一些團隊合併兩職。",
+    "roleAColumn": "製作人與導演",
+    "roleBColumn": "作家與內容創作者",
+    "expandButtonLabel": "展開其餘 3 項",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "主要交件",
+        "roleA": "製作人交製作企畫、預算、時程、授權與交件清單；導演交分場、畫面、聲音及剪輯方向，途中一起讀哪些段落可完成、有哪些權利限制。",
+        "roleB": "從提案、故事大綱、試寫、初稿和改稿往成稿進，交讀者理解、引文來源及文字權利。作者也可能用編劇格式，後續依稿約評估可改作範圍。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "同樣講故事時",
+        "roleA": "導演要用場景、視聽、受訪者、動作及節奏讓觀眾接收。製作人要把創意跟修改、人力和時間限制協調在一起。",
+        "roleB": "作者可用段落、情節、敘述視角將證據和人物寫清。交稿需要能獨立閱讀，即使拍不出來，仍可與有權決定的人討論改寫。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "用人學經歷",
+        "roleA": "公視職務體系列製作人、編導、企畫和執行製作等；同一組不同職等責任不同。公視客家電視台的執行製作樣本要求三年以上節目製作、兩年以上剪輯；學歷欄列大學以上，附加條件寫「大學以上畢業尤佳」，實際門檻可再核。",
+        "roleB": "出版社、媒體、品牌或委託方會查文字、深度、作品及期限。Openbook 全職編輯曾列兩年以上出版或媒體經驗與自傳或作品集，徵件或稿約資格另看。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "一線工具",
+        "roleA": "用預算表、時程、分鏡、通告、素材權利表與剪輯時間軸。導演的剪輯意見應留版本；製作人要能指出受影響的工期和文件。",
+        "roleB": "用 Word 追蹤修訂、稿件版次、來源卡、人物或訪談表及故事大綱。稿件關鍵時計誰改、為何改和哪份文本可以給外部。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "同意和核定",
+        "roleA": "有內容版本不代表可用素材都核過。製作先確認權利、期程及預算，導演提出視聽取捨，對外發布按契約及主辦流程。",
+        "roleB": "作者自己寫的文本也可能受雇用或委託合約約束。取得原文、同意採訪、著作可改編、作品可刊出，各自保留約定。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "稍改一段的代價",
+        "roleA": "多一個場景就可能改人力、時數、素材和剪輯預算。製作與導演要接受方案來回和現場節奏變換，不能只看自己的版本。",
+        "roleB": "一則查證可能推翻前幾頁，且可能有編輯多輪回饋。接案稿要盤點等待、改稿、付款延誤與公開後的更正。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "轉向對方工作",
+        "roleA": "導演或製作轉文字，可帶結構、人物與現場經驗，補讀者定位、來源格式和一份獨立可刊的稿件。",
+        "roleB": "帶自己的大綱、分場與授權狀態，再補預算時程、協作與驗收。能寫出不靠聲音畫面也讀得懂的段落，有別於把故事真的製作完。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "離職成本前先問",
+        "roleA": "喜歡說故事但不想排人、追費用或承受現場失誤，可看編劇或企畫，再確認是否仍要跟製作。製作人和導演也未必同部門。",
+        "roleB": "若只愛第一稿，不想等消息、對讀、改稿或等稿酬，可能較適合短案或內部內容職；也要自己看能否承受長桌寫作與多次修稿。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "片段只准內審，如何重排公開版",
+    "summary": "情境模擬。長度和素材用途一起變，製作端重排三段，作者另供替代文字供審。",
+    "triggerLabel": "粗剪 v2 長 90 秒，丙段公開權利待證：",
+    "triggerBody": "星期一十一時，粗剪 v2 的甲 30 秒、乙 35 秒已核可供公開，丙 25 秒只准內部審。成片未核發，目標最多 90 秒。",
+    "triggerCaveat": "素材、時間、版本與人物都為自編。准用指題面授權範圍，未表示剪輯成品能公開。",
+    "rows": [
+      {
+        "stage": "重排並保留 v2",
+        "roleLabel": "製作人與導演",
+        "tone": "roleA",
+        "verifiedFacts": "甲、乙共 65 秒可用。",
+        "openGaps": "丙未核公開方案。",
+        "actionAndApproval": "先不採丙，以 20 秒文字替代，備 v3 草稿，送製作主管及導演依責任確認。"
+      },
+      {
+        "stage": "交替代稿",
+        "roleLabel": "作家與內容創作者",
+        "tone": "roleB",
+        "verifiedFacts": "甲段自撰來源有角色及日期；可把同一事實換寫。",
+        "openGaps": "丙原影像或聲音仍只限內部。",
+        "actionAndApproval": "交不含丙的新句給編輯及製作權責，各核其使用。"
+      },
+      {
+        "stage": "保留發布狀態",
+        "roleLabel": "文件承辦",
+        "tone": "roleA",
+        "verifiedFacts": "當前只有素材准用，尚無成品核定。",
+        "openGaps": "替代段的稿與剪輯需核。",
+        "actionAndApproval": "待素材和成品都核妥後，由授權發布者登錄。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "素材核對之後，能發布哪一版？",
+    "recoveryAcceptanceCriteria": "提交可公開素材及來源與成片候選，標文字替代稿的審閱人。內容、權利和製作核妥後，依發行或委製流程核定，發布才更新版本。",
+    "defenseLayerNote": "同一故事有稿件可讀、素材可用和成品可發的差別。留各自的證據才能接手。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資與資格怎麼看？",
+    "summary": "製作與作者都可能受僱、接案或按階段計價。勞動部表中的受僱廣組不含完整接案與版權市場。",
+    "salaryHeading": "表 3 廣組及影視、出版子欄各自採用",
+    "salaryBody": "勞動部 114 年職類別薪資調查詳細表 3，電影、舞台及有關導演與製作人 114 年 7 月平均經常性薪資為 48,741 元、113 年全年均在職者平均薪資所得 65.1 萬元；表 12 廣播、電視節目編排及傳播業子欄 51,386 元、72.6 萬元；同列影片及電視節目業、聲音錄製及音樂發行業未揭露。表 3 編輯、作家及有關撰稿人員 44,430 元、58.2 萬元；表 12 出版業 44,496 元、57.8 萬元。兩組含不同業態與年資，代入個別劇組報酬或以差額猜本地換職增幅都不合口徑。\n\n受僱製作把本薪、夜工、超時、外景及獎金分欄；按部或按季製作的案款另確認人力、交通、器材或代墊不算個人薪。作家受僱看薪資與績效，接稿分稿酬、改稿、使用、版稅或分期，申請補助不是每月收入。\n\n同城同級以書面保證年額或照聘期換算，將無償改稿、拍攝及會議的工時列入。核能否從協助做到統籌與決定人力、素材，或從寫短稿到可主筆和協商利用範圍。若只有替團隊轉抄版本或代查片段，按實際支援量和能否留作品評估。",
+    "certs": [
+      {
+        "name": "影視局紀錄片製作補助要點",
+        "officialScope": "115 年度要點分前期開發與製作等申請途徑，按申請者及相關企畫資料審查。",
+        "workplaceBoundary": "申請與領取補助的事業、團隊及責任，和製作人、導演的民間用人條件分開。",
+        "verificationTips": "對照要點、正式申請題名、企畫、權利文件和作品階段，使用所屬年度版本。",
+        "officialLinks": [
+          {
+            "label": "影視局｜115 年度紀錄片製作補助令",
+            "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032058/ch05/type2/gov46/num10/Eg.htm"
+          },
+          {
+            "label": "影視局｜115 年度紀錄片企畫書應備欄",
+            "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032058/ch05/type2/gov46/num10/Eg.pdf#page=6",
+            "note": "同一正式要點的製作期程、工作團隊、資金與著作財產權。"
+          },
+          {
+            "label": "公共電視｜不定期人員職務體系",
+            "href": "https://info-material.pts.org.tw/rule/AM105_11.0Job_level.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "name": "著作權、改作與授權範圍",
+        "officialScope": "著作權法規範出資聘請著作、改作與授權；各按著作人、財產權、合約及實際用途確認。",
+        "workplaceBoundary": "公播、影展、社群、內部用及寫進原稿是不同情形。接到檔案或被允許試閱無法推成全域使用。",
+        "verificationTips": "查媒介、期間、地區、改作、宣傳、署名及再利用；有爭議時找權利或法律窗口。",
+        "officialLinks": [
+          {
+            "label": "經濟部｜著作權法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017"
+          },
+          {
+            "label": "國藝會｜第九屆臺灣書寫專案",
+            "href": "https://www.ncafroc.org.tw/news_detail.html?id=8a808285a1a59cba01a1ec79113603b2"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "到面談時核對書面條件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "責任",
+        "question": "製作、導演、作者各交哪份文件，誰核終稿和時程？"
+      },
+      {
+        "label": "權利",
+        "question": "原稿、影像、聲音、片段和宣傳可在哪裡用？"
+      },
+      {
+        "label": "工時",
+        "question": "拍攝變更或改稿逾約會怎麼計費，交通能核銷嗎？"
+      },
+      {
+        "label": "發展",
+        "question": "會從執行到管理哪個環節？作品可否放成果集？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "想做的事與能接受的條件分開選",
+    "summary": "圈一個想做的工作和一個可接受的條件，再讀相關用人與合作契約。",
+    "skillsHeading": "技能｜想交什麼成果",
+    "conditionsHeading": "條件｜可以維持的工作方式",
+    "skillsOptions": [
+      {
+        "id": "check-1",
+        "track": "roleA",
+        "label": "能修時程及製作方案",
+        "summary": "刪或改一段，能看出預算、部門及素材會怎麼動。",
+        "interviewQuestions": [
+          "製作主管和內容誰負責？"
+        ]
+      },
+      {
+        "id": "check-2",
+        "track": "roleA",
+        "label": "能清楚交剪輯方向",
+        "summary": "分場、敘事和聲音都有依據與版本。",
+        "interviewQuestions": [
+          "誰核粗剪及成片？"
+        ]
+      },
+      {
+        "id": "check-3",
+        "track": "roleB",
+        "label": "會找來源及改稿",
+        "summary": "一段話已承諾給誰、多久與何用途另留。",
+        "interviewQuestions": [
+          "編輯如何回饋第一稿？"
+        ]
+      },
+      {
+        "id": "check-4",
+        "track": "roleB",
+        "label": "能交讀者可懂的作品",
+        "summary": "用自己的話說同一事實，避免不必要引用。",
+        "interviewQuestions": [
+          "能看刊物的稿件規格嗎？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "check-1",
+        "track": "roleA",
+        "label": "接受拍攝和排程變動",
+        "summary": "現場、會議和剪輯的排程不一定穩定。",
+        "interviewQuestions": [
+          "外出和等待時間是否清楚？"
+        ]
+      },
+      {
+        "id": "check-2",
+        "track": "roleB",
+        "label": "願意重寫與追權利",
+        "summary": "多人改同一段後還要核原出處。",
+        "interviewQuestions": [
+          "付費修改輪數怎麼約？"
+        ]
+      },
+      {
+        "id": "check-3",
+        "track": "roleB",
+        "label": "接受案件及給付週期",
+        "summary": "報酬可能分期，作品須等確認後才可公開。",
+        "interviewQuestions": [
+          "何時驗收、付款與署名？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "製作人要控哪些預算、期程、權利和對外承諾？導演的剪輯決定由誰確認？",
+      "作者交原稿、影視改編稿還是編輯稿？改幾次、可在哪裡使用？"
+    ],
+    "crossTrackNote": "兩者都感興趣可從編導、紀錄片企畫或編劇切入，先查每天需要交版次、作品、製作預算或採訪。",
+    "offlinePrintHint": "兩欄各圈一項，帶實際職缺來核對。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜90 秒粗剪，有 25 秒只准內部",
+    "summary": "用五分鐘任選一軌寫四行。按公報的製作期程、公開發表規畫、著作財產權欄做文件；下列時長、角色及原稿全為自編，請先不剪也不對外發。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開材料：",
+    "publicLinks": [
+      {
+        "label": "影視局｜115 年度紀錄片企畫書應備欄",
+        "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032058/ch05/type2/gov46/num10/Eg.pdf#page=6",
+        "note": "同一正式要點的製作期程、工作團隊、資金與著作財產權。"
+      },
+      {
+        "label": "經濟部｜著作權法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017"
+      },
+      {
+        "label": "Microsoft｜Word 追蹤修訂",
+        "href": "https://support.microsoft.com/zh-tw/word/training/track-changes-in-word"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：星期一十一時，粗剪 v2 甲 30 秒、乙 35 秒都核可公開；丙 25 秒只供內審，原件留存，成片尚未核發。成片最多 90 秒。"
+      },
+      {
+        "text": "製作卡：丙先撤，備 20 秒的自撰文字替代，放入 v3 草稿，交製作主管核時程及權利、導演核敘事；授權發布者才改上線狀態。"
+      },
+      {
+        "text": "作者卡：甲稿原句「週一清晨，市場開始點燈」，改寫一行給觀眾。註來源，避開丙的影像及聲音，用甲稿原事實寫，送編輯及製作權責。"
+      }
+    ],
+    "taskA": {
+      "title": "A軌｜製作調整便條",
+      "instruction": "寫時間、v2 三段時間及用途、原件與成品狀態、目標；列 v3 去丙、加替代後的算式及合不合上限，分誰核與誰可更新發布。"
+    },
+    "taskB": {
+      "title": "B軌｜替代稿交接",
+      "instruction": "寫時間、v2 三段時長與用途、原件與成品狀態、目標；列甲稿來源、給觀眾一句改寫、不用什麼及交誰審。"
+    },
+    "rubricTitle": "展開評分及雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌交便條。共用兩點和所選軌的兩點都找得到，即完成該軌。",
+    "rubricItems": [
+      "共用：星期一十一時，v2 甲 30 秒、乙 35 秒可公開，丙 25 秒僅內審。",
+      "共用：原件留存，成品未核發，最多 90 秒。",
+      "A軌：v3 去丙，算 30＋35＋20＝85 秒，未逾上限。",
+      "A軌：製作主管核時程及權利、導演核敘事，授權發布者才改狀態。",
+      "B軌：引甲稿來源，給觀眾一句維持原事實的改寫，避開丙影像聲音。",
+      "B軌：送編輯及製作權責，各核文本或使用。"
+    ],
+    "sampleAnswerALabel": "A軌樣答：",
+    "sampleAnswerA": "星期一十一時，v2 甲 30、乙 35 秒可公開，丙 25 秒僅內審。留原件，成品未核發，上限 90 秒。v3 去丙加 20 秒文字，30＋35＋20＝85 秒，距上限 5 秒。製作主管核時程權利，導演核敘事，授權發布者才改發布。",
+    "sampleAnswerBLabel": "B軌樣答：",
+    "sampleAnswerB": "星期一十一時，v2 甲 30、乙 35 秒可公開，丙 25 秒僅內審；原件留，成片未核發，最多 90 秒。依甲稿改寫：「週一一早，市場開始亮燈。」不使用丙的影像和聲音。送編輯核文本及製作權責核用途。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週做迷你製作案或一份可審稿",
+    "summary": "用自寫題材，或公有領域且已確認權利的資料。作品留版次，形成可以重查的交付清單。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "製作人與導演",
+        "badge": "製作人與導演",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交一頁前期開發提綱。依影視局正式企畫欄，離線列內容大綱、工作團隊、期程和權利，設一位觀眾與兩個片段。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交工期表及兩個決策。用自編場景估時段、人力、可替素材和權利，其中一筆無外部准用，清楚標待核。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交以聲音、畫面及時長分列的分場表。依公視節目企製職類看交付位置，離線用場、作用、來源及接手人，讓同伴找權限。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交一頁成片審閱書。附三樣素材、各自用途、工期及發布條件，口頭回顧後再留另一版差異。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "作家與內容創作者",
+        "badge": "作家與內容創作者",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交題材提案。讀國藝會第九屆臺灣書寫的寫作計畫及試寫稿條件，離線寫受眾、故事問題、預計來源及短試寫。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交一份素材與引文清冊。參考著作權法的出資著作及授權，列出作者、來源、准用媒介、時間和待核者；自寫一個可替代段。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交原稿和修訂稿。用 Word 追蹤修訂或手寫修改，留一處來源補充、一句縮寫、一處權利備註及編輯需看的問題。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交可給製作的改編備忘。選兩段說哪些事實必須保留、哪些能換畫面、哪份素材未授權，讓同伴照欄重寫一段。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "把職業差異變成下一步",
+    "summary": "把喜歡的故事形式、工作方式和權利責任分開查。",
+    "cards": [
+      {
+        "id": "compare",
+        "badge": "另選職業",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換成眼前想投的兩個方向",
+        "description": "比較自己想投的節目製作、導演助理、編劇或撰稿工作。",
+        "purposeHint": "已有兩個職缺，想放一起查。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談備忘",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留下要查的工作證據",
+        "description": "記下要看的製作表、試稿條件、權利與計酬欄，帶去面談。",
+        "purposeHint": "已有方向，想記下核對事項。",
+        "ctaLabel": "打開探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      },
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "挑想實際試的工作活動",
+        "description": "挑你更想編寫故事、協調資源或指揮表演，再做小試。",
+        "purposeHint": "想整理興趣。",
+        "ctaLabel": "開始何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對想保留的工作條件",
+        "description": "核偏好的合作節奏、長時間寫作及現場工期。",
+        "purposeHint": "有興趣，想核工作環境。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      }
+    ],
+    "profileLinksLabel": "分開讀職業檔案",
+    "profileLinks": [
+      {
+        "label": "製作人與導演職業檔案",
+        "href": "/zh-TW/career/jobs/producers-and-directors"
+      },
+      {
+        "label": "作家與內容創作者職業檔案",
+        "href": "/zh-TW/career/jobs/writers-and-authors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "會寫劇本可以同時做製作或導演嗎？",
+      "answer": "可以練同一素材的三種交付。文字先負責故事和原稿；做製作需要預算、時程與協作，做導演需要視聽驗收。小團隊可能兼任，仍把責任分開。"
+    },
+    {
+      "id": "entry",
+      "question": "沒有電影學歷，可以做影視製作嗎？",
+      "answer": "看職缺是節目助理、協調、掛名製作還是獨立主責。先做能交出時間、權利與成品的案例，加上招募所要求的學歷和經驗。"
+    },
+    {
+      "id": "authority",
+      "question": "拿到原稿的改作同意，就能發布影片嗎？",
+      "answer": "還要查同意涵蓋的媒介與期間，並核演出、素材、聲音與成品的對外範圍。製作協議、最終交片與各項權利記錄分開。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "影視案費與文字稿酬，怎樣算進個人收入？",
+      "answer": "先按書面保證的個人給付和版稅、抽成、獎金分列，製作成本另存。查主責預算與敘事或著作及權利能否提級。只做轉抄、跑流程的經歷按支援。用同城同級的淨保證所得與工作工時對讀，再帶浮動情境。"
+    },
+    {
+      "id": "workday",
+      "question": "導演與製作人差在哪？",
+      "answer": "製作人要對資源、交付和協作；導演要讓敘事、表演、畫面及聲音在成片成立。預算或改時程需共同處理，實際核決回合約或組織。"
+    },
+    {
+      "id": "transition",
+      "question": "寫作者想轉編導，作品要補什麼？",
+      "answer": "交一份能從文字變成影像的分場，附場次、時間、替代素材及授權，並標哪種畫聲有證據。製作人可以接上工期和交件安排。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年工具能代選成片版本嗎？",
+      "answer": "Word 追蹤修訂可標文稿差異，剪輯工具能試排時長。敘事選擇、約定的素材使用、改作及成品發布仍由相應人員決定。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "勞動部職類別薪資調查",
+      "links": [
+        {
+          "label": "114 年統計結果",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "表 3｜導演製作及編輯撰稿廣組",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=31"
+        },
+        {
+          "label": "表 12｜廣播電視製作子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=119"
+        },
+        {
+          "label": "表 12｜出版業撰稿子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=118"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "title": "影視用人與文字工作",
+      "links": [
+        {
+          "label": "公共電視｜不定期人員職務體系",
+          "href": "https://info-material.pts.org.tw/rule/AM105_11.0Job_level.pdf#page=1"
+        },
+        {
+          "label": "公共電視｜客家電視台節目執行製作",
+          "href": "https://www.1111.com.tw/job/103700158/?mid=searchlist"
+        },
+        {
+          "label": "Openbook 閱讀誌｜全職編輯徵才",
+          "href": "https://www.openbook.org.tw/article/p-69269"
+        }
+      ]
+    },
+    {
+      "id": "rights",
+      "title": "製作及創作原件",
+      "links": [
+        {
+          "label": "影視局｜115 年度紀錄片製作補助令",
+          "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032058/ch05/type2/gov46/num10/Eg.htm"
+        },
+        {
+          "label": "影視局｜115 年度紀錄片企畫書應備欄",
+          "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032058/ch05/type2/gov46/num10/Eg.pdf#page=6",
+          "note": "同一正式要點的製作期程、工作團隊、資金與著作財產權。"
+        },
+        {
+          "label": "經濟部｜著作權法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017",
+          "note": "出資著作第 12 條、改作第 28 條、授權第 37 條。"
+        },
+        {
+          "label": "國藝會｜第九屆臺灣書寫專案",
+          "href": "https://www.ncafroc.org.tw/news_detail.html?id=8a808285a1a59cba01a1ec79113603b2"
+        },
+        {
+          "label": "Microsoft｜Word 追蹤修訂",
+          "href": "https://support.microsoft.com/zh-tw/word/training/track-changes-in-word"
+        }
+      ]
+    }
+  ]
+}

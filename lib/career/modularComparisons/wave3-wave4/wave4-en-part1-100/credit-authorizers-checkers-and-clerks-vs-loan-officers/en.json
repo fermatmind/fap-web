@@ -1,0 +1,591 @@
+{
+  "pairId": "credit-authorizers-checkers-and-clerks-vs-loan-officers",
+  "locale": "en",
+  "title": "Credit Authorizers, Checkers and Clerks vs. Loan Officers: Verify a Credit Request or Evaluate a Loan?",
+  "shortTitle": "Credit Authorizers vs. Loan Officers",
+  "description": "Compare US credit verification and loan officer duties, pay, preparation and authority.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A simulated checklist names five of six information categories described in a public mortgage guide; the Social Security number category is not listed, and no number or real personal data is requested. A credit authorizer or checker can flag the record gap for an authorized reviewer. A loan officer can explain what information the guide describes and what still needs review. The missing label does not prove that actual information is absent, that a real application exists or that a loan decision has been made.\n\nCredit authorizers, checkers and clerks verify credit information, maintain records and may authorize transactions within assigned limits. Loan officers evaluate, recommend or authorize loan applications under their employer's policies and delegated authority. Some tasks overlap, including reviewing records and communicating with customers, but an occupational title does not establish the product, approval limit or access rights of a particular employee.\n\nO*NET lists Holland CES for both occupations. This pattern describes activities associated with the occupations, not a person's judgment, qualifications or legal authority. Compare the actual work: a role focused on account checks may differ from one that evaluates loan applications and communicates terms, even when both involve customer contact.\n\nBanks, credit unions and mortgage companies employ loan officers, according to BLS. A card issuer’s credit operations may focus on assigned account or authorization checks; workflows and authority vary by employer and product.\n",
+    "roleA": {
+      "badgeTitle": "Credit authorizer, checker or clerk",
+      "riasecLabel": "Holland CES",
+      "aliases": "Credit authorizer, credit checker, credit clerk",
+      "keywords": "Credit records, verification, requests"
+    },
+    "roleB": {
+      "badgeTitle": "Loan officer",
+      "riasecLabel": "Holland CES",
+      "aliases": "Loan officer, commercial lender, mortgage loan officer",
+      "keywords": "Loan analysis, customers, decision limits"
+    },
+    "interviewBoundaryTitle": "Who may decide?",
+    "interviewBoundaryQuestions": [
+      "Who verifies credit information?",
+      "Who evaluates or approves a loan?"
+    ],
+    "riasecBoundaryNote": "Interest patterns describe activities, not qualifications or authority."
+  },
+  "topology": {
+    "title": "An information count and a loan review",
+    "summary": "Credit verification and loan evaluation have distinct decision boundaries.",
+    "ariaLabel": "Credit and lending handoff",
+    "leftZoneTitle": "Credit operations",
+    "leftSteps": [
+      {
+        "title": "Count",
+        "detail": "Compare six categories with five listed."
+      },
+      {
+        "title": "Flag",
+        "detail": "Flag the unlisted Social Security number category, not a number."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Propose review without a credit decision."
+      }
+    ],
+    "centerZoneTitle": "Shared evidence",
+    "upperBridge": {
+      "title": "Information",
+      "line1": "The public guide describes six categories.",
+      "line2": "The Social Security number category is unlisted; no number is requested."
+    },
+    "lowerBridge": {
+      "title": "Estimate",
+      "line1": "A Loan Estimate is not approval or denial.",
+      "line2": "Product exceptions and actual scope matter."
+    },
+    "rightZoneTitle": "Loan officer",
+    "rightSteps": [
+      {
+        "title": "Review",
+        "detail": "Check the public source and six category labels."
+      },
+      {
+        "title": "Verify",
+        "detail": "Identify records an authorized team would review."
+      },
+      {
+        "title": "Decide",
+        "detail": "Leave the decision pending."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "A credit authorizer may make decisions within delegated limits, and a loan officer may ask another team to verify a record. Ask what the particular employer allows, which products the role covers and how exceptions are reviewed.",
+    "roleAColumn": "Credit operations",
+    "roleBColumn": "Loan officer",
+    "expandButtonLabel": "Show 3 more rows: Work cost, Preparation, Boundary",
+    "collapseButtonLabel": "Hide 3 rows: Work cost, Preparation, Boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main purpose",
+        "roleA": "Verify credit information and handle assigned requests.",
+        "roleB": "Evaluate, recommend or authorize loan applications within limits.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Work product",
+        "roleA": "A credit check, account record or exception handoff.",
+        "roleB": "A loan analysis, recommendation, approved decision or referral.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Account data, requested information, policy and delegated limits.",
+        "roleB": "Application information, credit, income, collateral and lender policy.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "O*NET lists Microsoft Access for credit operations; an authorized worker might filter a record queue before checking the source.",
+        "roleB": "O*NET lists Access, Excel and LoanMaster among loan-officer software skills; actual lender tools and permissions vary.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Customers, merchants, operations staff and supervisors.",
+        "roleB": "Applicants, underwriters, processors, credit teams and supervisors.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Repeated checks, sensitive information and possible time pressure.",
+        "roleB": "Complex files, client deadlines, sales expectations and decision accountability.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "Employer procedures, accurate records and role-specific training.",
+        "roleB": "BLS says a bachelor's is typical; related experience may provide another route.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "An account or title does not authorize every credit decision.",
+        "roleB": "A Loan Estimate is not a loan approval or denial.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A mock information count",
+    "summary": "The Consumer Financial Protection Bureau explains that a lender generally provides a Loan Estimate after receiving six pieces of information for the covered mortgage process: name, income, Social Security number, property address, estimated property value and desired loan amount. The public explanation lists product exceptions, including reverse mortgages and home equity lines of credit. Receipt of a Loan Estimate does not mean that the lender has approved or denied a loan. The actual transaction and current rules matter.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "A simulated checklist marks five category labels: name, income, property address, estimated property value and desired loan amount. The sixth label, Social Security number, is unlisted; six minus five equals one. These are labels only, with no values or documents. The gap does not establish actual missing information, an application, applicant or filing date. The property, lender, product scope and verification status are unknown. The exercise contains no personal information and asks readers not to collect any.",
+    "triggerCaveat": "The mock count does not establish a real application, deadline or decision.",
+    "rows": [
+      {
+        "stage": "Credit check",
+        "roleLabel": "Credit authorizer",
+        "tone": "roleA",
+        "verifiedFacts": "Six categories minus five listed is one simulated gap.",
+        "openGaps": "No actual value, lender or product scope is known.",
+        "actionAndApproval": "Propose a paper verification handoff."
+      },
+      {
+        "stage": "Loan review",
+        "roleLabel": "Loan officer",
+        "tone": "roleB",
+        "verifiedFacts": "A Loan Estimate does not establish approval or denial.",
+        "openGaps": "Product scope and verification status are unknown.",
+        "actionAndApproval": "Propose a paper review sequence without collecting data."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Separate a count, estimate and decision",
+    "recoveryAcceptanceCriteria": "Both notes cite the role and CFPB, identify gaps and authorize no real activity.",
+    "defenseLayerNote": "A credit operations note can propose a paper handoff to an authorized reviewer by flagging the unlisted category label without requesting a number or making a credit decision. A loan officer note can describe the six-category context and propose a paper review while preserving the distinction between an estimate and a decision. Lead Morgan Lee approves paper drafts; each writer corrects their own. No actual contact, credit pull, application processing, pricing, decision or system change is authorized."
+  },
+  "payAndCerts": {
+    "title": "Pay and preparation",
+    "summary": "Compare employee wages, entry routes and actual lending authority.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $30,260, $40,520, $50,080, $60,860 and $72,700 for credit authorizers, checkers and clerks. For loan officers the corresponding figures were $39,430, $52,730, $76,690, $104,080 and $153,180. The loan-officer median was $26,610 higher, while the credit-operations 90th percentile exceeded the loan-officer 25th percentile. These employee distributions overlap and cannot predict an individual offer.\n\nOEWS includes commissions and incentive pay in its wage concept but excludes self-employed earnings, overtime pay and employer-provided benefits. A credit operations position may be hourly or salaried; loan officers may have a salary, commission or a combination depending on the employer. Ask which amount is guaranteed, how variable compensation is calculated and whether training, business expenses and benefits are provided. Independent contracting revenue requires a separate calculation after expenses.\n\nCompare local offers at similar levels using guaranteed base pay and scheduled hours. List benefits, commuting, education, licensing fees, borrowing and any unpaid preparation separately; treat commissions and overtime as scenarios. For a five-year entry comparison, total assumed guaranteed earnings during paid months for each route and subtract net tuition after grants, fees and borrowing costs. Record the actual paid start and any study time; the result depends on offers and assumptions, not national medians. Ask how product knowledge, experience and decision authority affect grade and raises.",
+    "certs": [
+      {
+        "name": "Credit operations preparation",
+        "officialScope": "Credit authorizers, checkers and clerks learn employer-specific systems, record procedures, privacy requirements and delegated limits. O*NET lists investigating credit information and maintaining records among the occupational tasks. Ask whether onboarding is paid, which requests the position can authorize and when a supervisor must review an exception. A certificate or job title alone does not confer unrestricted credit authority.",
+        "workplaceBoundary": "A title does not confer unrestricted credit authority.",
+        "verificationTips": "Ask about paid onboarding, limits and escalation.",
+        "officialLinks": [
+          {
+            "label": "O*NET credit operations",
+            "href": "https://www.onetonline.org/link/details/43-4041.00"
+          }
+        ]
+      },
+      {
+        "name": "Loan officer education",
+        "officialScope": "BLS says loan officers typically need a bachelor's degree and on-the-job training, although some people may enter with related banking, sales or customer service experience. Commercial lending may require financial-statement skills, while mortgage roles have distinct origination requirements. Ask whether a vacancy provides supervised analysis and how the employer determines approval limits. A degree does not replace a required license, registration or employer authorization.",
+        "workplaceBoundary": "A degree is not a license or employer authorization.",
+        "verificationTips": "Ask about supervised analysis and product-specific training.",
+        "officialLinks": [
+          {
+            "label": "BLS loan officers",
+            "href": "https://www.bls.gov/ooh/business-and-financial/loan-officers.htm"
+          }
+        ]
+      },
+      {
+        "name": "California and New York mortgage origination",
+        "officialScope": "California's Department of Real Estate explains that its real estate licensees performing residential mortgage loan origination need an MLO endorsement, with specified exceptions for certain processing or underwriting activities. New York's Department of Financial Services describes licensing for individuals engaged in mortgage loan origination with limited exceptions. These examples concern particular activities and institutions, not a universal license for every credit worker or loan officer. Depository-institution registration and state licensing can differ; confirm the actual role and jurisdiction.",
+        "workplaceBoundary": "State MLO licensing or registration depends on the actual activity and institution.",
+        "verificationTips": "Verify current jurisdiction, employer and role.",
+        "officialLinks": [
+          {
+            "label": "California DRE MLO endorsement",
+            "href": "https://www.dre.ca.gov/Licensees/MLOLicense.html"
+          },
+          {
+            "label": "New York DFS",
+            "href": "https://www.dfs.ny.gov/who_we_supervise"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the role",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Credit",
+        "question": "What decisions are delegated?"
+      },
+      {
+        "label": "Loans",
+        "question": "Who evaluates or approves a file?"
+      },
+      {
+        "label": "Pay",
+        "question": "What base pay and training are guaranteed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore credit and loan decisions",
+    "summary": "Map tasks, create simulated workflows, interpret public information and prepare state-scope employer questions.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Credit authorizer, checker or clerk",
+        "badge": "Credit verification",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET credit tasks (https://www.onetonline.org/link/details/43-4041.00). Create a credit-request evidence inventory for three fictitious request types; for each name an authorized source, potential discrepancy and escalation owner. Use no actual records. Use public or invented data; do not request identifiers, contact customers or process loans."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read O*NET credit tasks (https://www.onetonline.org/link/details/43-4041.00). Create a mock authorization-limit decision tree with three hypothetical request outcomes, two escalation points and one supervisor review; do not approve any request. Use public or invented data; do not request identifiers, contact customers or process loans."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read O*NET credit tasks (https://www.onetonline.org/link/details/43-4041.00). Build a quality-review checklist for three simulated transaction records with source, timestamp and unresolved-status fields; do not process transactions. Use public or invented data; do not request identifiers, contact customers or process loans."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California DRE MLO endorsement (https://www.dre.ca.gov/Licensees/MLOLicense.html). Produce a one-page comparison of two California DRE MLO endorsement situations and a non-origination support boundary, citing the source and marking role-specific unknowns. Use public or invented data; do not request identifiers, contact customers or process loans."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Loan officer",
+        "badge": "Loan evaluation",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET loan officer tasks (https://www.onetonline.org/link/details/13-2072.00). Create an invented loan-review outline with three evidence categories, two assumptions and one documented decision limit; cite a loan-officer task. Use public or invented data; do not request identifiers, contact customers or process loans."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read O*NET loan officer tasks (https://www.onetonline.org/link/details/13-2072.00). Build a commercial-loan financial-statement question sheet with three data categories, two uncertainty flags and an authorized-review owner; no borrower or decision. Use public or invented data; do not request identifiers, contact customers or process loans."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read CFPB Loan Estimate explainer (https://www.consumerfinance.gov/owning-a-home/loan-estimate/). Annotate three public Loan Estimate fields with source, purpose and one verification question each; include two product-scope exceptions and no borrower data. Use public or invented data; do not request identifiers, contact customers or process loans. For product scope, also read CFPB’s six-information guidance (https://www.consumerfinance.gov/ask-cfpb/what-information-do-i-have-to-provide-a-lender-in-order-to-receive-a-loan-estimate-en-1987/). If it does not load, CFPB identifies reverse mortgages and home equity lines of credit among products that do not receive a Loan Estimate or Closing Disclosure; other disclosures may apply."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read New York DFS supervised entities (https://www.dfs.ny.gov/who_we_supervise). Create a New York MLO pathway comparison listing state licensing, an applicable registration-or-exception question and two role-specific checks; cite DFS without claiming universal licensing. Use public or invented data; do not request identifiers, contact customers or process loans."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the working week",
+    "summary": "In credit operations, a worker may check an account, review a request and respond or escalate within assigned limits. The record should show which information was received, what remains unverified and who can resolve an exception. A count of listed categories alone cannot identify a missing item. The worker should follow privacy and identity procedures and avoid copying unnecessary personal data into a handoff.\n\nIn consumer lending, a loan officer may discuss a product, collect or review information and evaluate or recommend an application under the lender's rules. CFPB's Loan Estimate explanation identifies six information categories for the covered mortgage process and notes product exceptions. Receiving an estimate is not the same as an approval or denial. A real loan officer must use the current rules, institution procedures and assigned authority; a public example cannot decide a specific case.\n\nIn commercial lending, the loan officer may review business financial statements, obligations and other evidence with a credit team. A credit operations worker may support a different part of the process by checking records or routing requests. Ask how the employer divides analysis, customer communication and approval. A responsible handoff identifies assumptions and missing evidence without turning an incomplete record into a conclusion.\n\nCredit operations can involve repeated requests, calls or messages, accuracy targets and access to sensitive financial information. Ask about typical volume, decision limits, quality review, shift coverage and escalation. A role that offers supervised investigation may have different development opportunities from one that only transfers entries between systems. Both require careful records and respect for privacy.\n\nLoan officers may work with applicants, processors, underwriters and managers under deadlines. Some positions involve travel, business development or variable compensation; others are primarily office based. Ask about the products covered, sales expectations, supervision, guaranteed pay and how decisions outside the officer's limits are handled. Mortgage and commercial roles can have different training and regulatory requirements.\n\nA clear handoff identifies the request, source, date, verified status and next authorized reviewer. It must not include unnecessary account numbers or personal identifiers. In the simulated exercise, the only known count is five listed categories out of six; the unlisted Social Security number category is a label only; no actual value or applicant is known. A paper note is not permission to contact someone or pull a credit report.\n\nFor credit operations, ask which accounts or requests the employee handles, what limits are delegated and who reviews a disputed or incomplete record. How are speed and accuracy measured? What systems and privacy practices are taught? Ask whether there is supervised credit analysis or a documented path into another role.\n\nFor loan officers, ask which loan products and clients the position serves, who makes final decisions and how compensation combines guaranteed pay and commissions. Does the employer pay for required education, registration or licensing? Ask how much time is spent on new business, file review and customer questions, and what support is available for complex cases.\n\nCompare the entry timeline and the actual offer. BLS describes a bachelor's degree as typical for loan officers but also notes experience-based entry for some people. Estimate five-year guaranteed earnings from each paid start, subtract net tuition and borrowing costs, and show unpaid study or licensing time separately. Ask how responsibility, experience and product specialization affect grade and raises; do not treat a national median as a promise.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Credit check",
+        "summary": "Separate record and decision.",
+        "interviewQuestions": [
+          "Who reviews an exception?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Loan analysis",
+        "summary": "Identify evidence and scope.",
+        "interviewQuestions": [
+          "Who reviews the file?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Authorization",
+        "summary": "Identify delegated limits.",
+        "interviewQuestions": [
+          "Who can approve?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Disclosure",
+        "summary": "Separate an estimate from a decision.",
+        "interviewQuestions": [
+          "Who explains terms?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Volume",
+        "summary": "Ask about time and quality checks.",
+        "interviewQuestions": [
+          "How are requests assigned?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Client work",
+        "summary": "Ask about sales and file workload.",
+        "interviewQuestions": [
+          "Who handles exceptions?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask about employer procedures.",
+        "interviewQuestions": [
+          "Is onboarding paid?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Compensation",
+        "summary": "Ask about guaranteed and variable pay.",
+        "interviewQuestions": [
+          "How are commissions calculated?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who verifies records and who may decide?"
+    ],
+    "crossTrackNote": "A paper handoff does not authorize a credit or loan action.",
+    "offlinePrintHint": "Bring these questions to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a Loan Estimate information handoff",
+    "summary": "Choose one track: five minutes.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "CFPB Loan Estimate information",
+        "href": "https://www.consumerfinance.gov/ask-cfpb/what-information-do-i-have-to-provide-a-lender-in-order-to-receive-a-loan-estimate-en-1987/",
+        "note": "Six categories and product exceptions."
+      },
+      {
+        "label": "Credit operations tasks",
+        "href": "https://www.onetonline.org/link/details/43-4041.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Loan officer tasks",
+        "href": "https://www.onetonline.org/link/details/13-2072.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated checklist names the six CFPB category labels. Five are listed: name, income, property address, estimated property value and desired loan amount; Social Security number is unlisted as a label. No values or documents are provided. Actual information, applicant, property, filing date, lender, product scope and verification are unknown. Lead Morgan Lee approves paper drafts; each writer corrects their own. No real application or applicant exists. No request for personal data, contact, credit pull, application processing, pricing, approval, denial or system change is authorized.",
+    "taskA": {
+      "title": "Track A · Credit note",
+      "instruction": "Write Lee a credit operations note citing an O*NET task and CFPB. Compare the six labels with the five listed, calculate and name the unlisted category without requesting a number, identify two unknowns and propose a paper handoff. Explain why the label does not establish missing real information or a credit decision."
+    },
+    "taskB": {
+      "title": "Track B · Loan note",
+      "instruction": "Write Lee a loan officer note citing an O*NET task and CFPB. Give a three-step paper source, product-scope and authorized-review sequence, record the unlisted category as a label only, and explain that a Loan Estimate is not approval or denial. Identify two unknowns, include product exceptions and separate Lee's approval from your correction; request no data."
+    },
+    "rubricTitle": "Check",
+    "rubricHeading": "Review",
+    "rubricPassRule": "Meet common and chosen-track checks.",
+    "rubricItems": [
+      "Common: Address Lee, cite the role and CFPB, list two unknowns and authorize no data collection or real activity.",
+      "Track A: Calculate six minus five equals one unlisted SSN category, request no number, propose a paper handoff and explain it proves no real gap or credit decision.",
+      "Track B: Flag the SSN category without requesting a number, give a source/scope/review sequence, note exceptions and no-decision boundary, and distinguish approval from correction."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Morgan, O*NET lists checking credit information and maintaining records among credit operations tasks. CFPB describes six information categories for a Loan Estimate in the covered mortgage process, with product exceptions. The simulated list shows five of six category labels: six minus five equals one unlisted label, Social Security number. I am not requesting a number. A missing label does not prove a real information gap. The lender and product scope are unknown. I propose a paper handoff to an authorized reviewer to check the source and the list without collecting data. The count does not establish a credit decision. You approve this draft and I correct it; no contact, credit pull or processing is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Morgan, O*NET lists evaluating or recommending loan applications among loan officer tasks. CFPB describes six categories of information for a Loan Estimate in the covered mortgage process, with exceptions such as reverse mortgages and HELOCs. Receipt of an estimate is not approval or denial. The product scope and verification status are unknown. The mock list omits the Social Security number category label; I request no number. I propose a paper sequence: check the public source, confirm product scope and exceptions, then identify what an authorized team would review while leaving the decision pending. You approve the draft; I correct it. No personal-data request, contact, application, pricing or decision is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Credit Authorizers, Checkers and Clerks",
+        "href": "/en/career/jobs/credit-authorizers-checkers-and-clerks"
+      },
+      {
+        "label": "Loan Officers",
+        "href": "/en/career/jobs/loan-officers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "May 2025 employee medians were $50,080 for credit authorizers, checkers and clerks and $76,690 for loan officers, a $26,610 difference; distributions overlap. Credit offers may be hourly or salaried; loan officers may receive base pay and variable commissions, while independent revenue is outside OEWS. Ask how experience, product knowledge and decision limits affect grade and raises. Compare same-city guaranteed base pay and hours at similar levels, listing benefits, commission scenarios and education costs separately. Ask whether the position develops supervised financial analysis or mainly routine record transfer; learning does not guarantee promotion."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting salaries?",
+      "answer": "No. National percentiles include employees at different levels and employers. Ask about the specific starting grade, guaranteed hours and paid training."
+    },
+    {
+      "id": "3",
+      "question": "Do the figures include all compensation?",
+      "answer": "OEWS excludes overtime, employer benefits and self-employed earnings. Ask how commissions or bonuses are calculated and compare guaranteed wages separately from variable pay and business expenses."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare education and growth?",
+      "answer": "Compare same-city offers at similar levels using guaranteed base pay and hours. Estimate five-year cumulative pay from each paid start and subtract net education, licensing and borrowing costs; show unpaid preparation. Ask how experience and responsibility affect grade and raises and whether the role develops supervised analysis rather than only routine record transfer."
+    },
+    {
+      "id": "5",
+      "question": "Can a credit authorizer become a loan officer?",
+      "answer": "Credit records and customer communication experience can transfer. The vacancy may require additional analysis, education or experience, and residential mortgage origination can require licensing or registration. Ask for a supervised development path and verify the actual jurisdiction."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these roles in 2026?",
+      "answer": "In 2026, Microsoft documents filtering Access database records by values or blanks; O*NET lists Access for both roles. An authorized worker could use a filter to organize a queue and then compare records with their sources. This is a database feature, not a claim of AI use or universal adoption. A filter does not verify identity, determine eligibility or replace the person with assigned decision authority."
+    },
+    {
+      "id": "7",
+      "question": "Which role fits me?",
+      "answer": "Compare verifying credit requests within documented procedures with evaluating loan applications and discussing products under an employer's authority. Ask about customer contact, decision rights, pay structure and training in the actual position."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "Credit operations tasks",
+          "href": "https://www.onetonline.org/link/details/43-4041.00"
+        },
+        {
+          "label": "Credit wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4041.00"
+        },
+        {
+          "label": "Loan officer tasks",
+          "href": "https://www.onetonline.org/link/details/13-2072.00"
+        },
+        {
+          "label": "Loan officer wages",
+          "href": "https://www.onetonline.org/link/localwages/13-2072.00"
+        },
+        {
+          "label": "BLS loan officers",
+          "href": "https://www.bls.gov/ooh/business-and-financial/loan-officers.htm"
+        },
+        {
+          "label": "Conventional interests",
+          "href": "https://www.onetonline.org/explore/interests/Conventional"
+        },
+        {
+          "label": "Social interests",
+          "href": "https://www.onetonline.org/explore/interests/Social"
+        },
+        {
+          "label": "Microsoft Access filter documentation",
+          "href": "https://support.microsoft.com/en-us/access/apply-a-filter-to-view-select-records-in-an-access-database"
+        },
+        {
+          "label": "BLS loan officer work settings",
+          "href": "https://www.bls.gov/ooh/business-and-financial/loan-officers.htm"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Mortgage and state sources",
+      "links": [
+        {
+          "label": "CFPB Loan Estimate information",
+          "href": "https://www.consumerfinance.gov/ask-cfpb/what-information-do-i-have-to-provide-a-lender-in-order-to-receive-a-loan-estimate-en-1987/"
+        },
+        {
+          "label": "CFPB Loan Estimate explainer",
+          "href": "https://www.consumerfinance.gov/owning-a-home/loan-estimate/"
+        },
+        {
+          "label": "California DRE MLO endorsement",
+          "href": "https://www.dre.ca.gov/Licensees/MLOLicense.html"
+        },
+        {
+          "label": "New York DFS supervised entities",
+          "href": "https://www.dfs.ny.gov/who_we_supervise"
+        }
+      ]
+    }
+  ]
+}

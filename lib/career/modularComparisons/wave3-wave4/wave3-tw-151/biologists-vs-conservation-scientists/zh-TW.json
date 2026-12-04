@@ -1,0 +1,584 @@
+{
+  "pairId": "biologists-vs-conservation-scientists",
+  "locale": "zh-TW",
+  "title": "生物學研究人員 vs 自然保育研究人員：你要確認哪筆觀測可用，還是決定步道哪一段先繞開",
+  "shortTitle": "生物學研究人員 vs 自然保育研究人員",
+  "description": "臺灣生物學與自然保育都需要現場證據。從步道改線的紀錄出處、迴避與未評估範圍，看兩種研究工作、入行和薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "步道改線的草圖壓過有植物紀錄的林緣，另一段只有一張找不到原檔的照片。想負責判讀每筆紀錄，留下能追查的證據，可先試生物學研究。想把證據變成迴避、補評估和可交給設計端的條件，可先試自然保育。兩邊對未知的寫法，會決定後面的人能做哪一步。",
+    "roleA": {
+      "badgeTitle": "生物學研究人員",
+      "riasecLabel": "何倫 ICR",
+      "aliases": "生物研究人員、生物科學研究助理",
+      "keywords": "物種判讀、資料典藏、研究解釋"
+    },
+    "roleB": {
+      "badgeTitle": "自然保育研究人員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "自然保育人員、保育專案研究人員、工程生態專案方向",
+      "keywords": "棲地評估、關注區域圖、替代方案"
+    },
+    "interviewBoundaryTitle": "核對手上的成果會交給誰",
+    "interviewBoundaryQuestions": [
+      "研究職可核學名與範圍，還是只整理專案已有的名錄？",
+      "保育職能加入改線討論嗎？誰回覆設計端和在地意見？"
+    ],
+    "riasecBoundaryNote": "生物學的何倫前三是研究、事務、實作，自然保育為研究、實作、事務。先選想多做的一種交付，職缺的學歷、工時與權責要另外確認。"
+  },
+  "topology": {
+    "title": "一份可追的名錄，接上一張帶處置的圖",
+    "summary": "研究端先處理紀錄的出處與辨識層級，保育端再把證據放進工程可能影響的範圍。兩端都保留缺口，工程改版才知道哪項仍要回頭問。",
+    "ariaLabel": "左為研究紀錄，右為保育方案，中間往返版本與問題。",
+    "leftZoneTitle": "把看到的事記到能證明的程度",
+    "leftSteps": [
+      {
+        "title": "定義這一筆是什麼",
+        "detail": "區分出現紀錄及調查事件。一筆相片能否支援學名，要看實際來源及辨識人所用原圖。"
+      },
+      {
+        "title": "記目前可以確認的層級",
+        "detail": "先寫已確認的欄位，再保留疑似名稱、影像缺口及待核的責任人。不要把遺漏的紀錄補成不存在。"
+      },
+      {
+        "title": "列版號和範圍",
+        "detail": "交證據目錄和判釋範圍。若改過學名，附明確的舊名、新名與理由，讓對方能比照。"
+      }
+    ],
+    "centerZoneTitle": "讓同一段林緣有同一個版本",
+    "upperBridge": {
+      "title": "研究端交到保育端",
+      "line1": "證據紀錄、版本與適用範圍",
+      "line2": "標出待核的相片、地圖不能推論的地方"
+    },
+    "lowerBridge": {
+      "title": "保育端回研究端",
+      "line1": "路線改動與缺口追問",
+      "line2": "指定需複核區段及審閱日期"
+    },
+    "rightZoneTitle": "把棲地資訊寫成可以審的安排",
+    "rightSteps": [
+      {
+        "title": "畫工程影響範圍",
+        "detail": "草圖包含步道、臨時使用範圍和可能影響處，保留設計日期。"
+      },
+      {
+        "title": "把確定和待核分開",
+        "detail": "已確認區段可以討論迴避，未評估區段先找缺什麼。若改線帶來新範圍，也要跟著重畫。"
+      },
+      {
+        "title": "交建議和下一關",
+        "detail": "比較迴避方案，記剩餘問題及負責人。由有權者看完整圖面後決定，必要時送主管機關。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列對照從觀測目錄走到替代方案",
+    "summary": "先看五列交付、工具、工時與責任，可展開其餘 2 列查學歷及發展。",
+    "roleAColumn": "生物學研究人員",
+    "roleBColumn": "自然保育研究人員",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合學歷與發展",
+    "rows": [
+      {
+        "id": "evidence",
+        "dimension": "交付物",
+        "roleA": "交觀測證據目錄、物種名稱和可核對的出處，再寫研究可回答的問題。原圖、辨識用圖與修正名稱可各自追查。未知時記到能確認的層級，保留原填內容。",
+        "roleB": "交生態關注區域圖、替代方案比較及議題處理表。每一項保育建議要能追到已確認的資料，寫清哪個工區要畫迴避、哪個區域需要補充評估及何時再審。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "機構與合作對象",
+        "roleA": "大學、研究機構及典藏團隊可做族群與環境關聯、分類或長期觀測。公開生物資料也由不同機構產製，工作要能把各方命名和觀測目的接回來。",
+        "roleB": "政府保育計畫、工程生態團隊、研究站或受委託團隊會和設計、承辦及在地居民協作。對外說明要交代方案影響界線、問題由誰回覆及承諾如何追蹤。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具與圖表",
+        "roleA": "可用試算表核相片索引、學名版本與事件編號，用 R 整理研究結果。Darwin Core 的 occurrenceID 用於辨識紀錄，eventID 用於連回調查事件。",
+        "roleB": "可用 QGIS 或紙面圖層對照步道線、臨時作業區與生態關注區域；把重疊的段落抄入議題處理表。再用圖例分開已確認、來源待補和未評估的區段。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "現場與工時代價",
+        "roleA": "現場天候與研究排程會影響資料完整度。回辦公室要整理圖像、修表與寫報告，進度慢時需要重查以前的辨識或空白欄。想做長期題目可先問續聘、交通和資料交班。",
+        "roleB": "初版交件後可能隨設計變更重畫影響範圍，也要向不同人說明同一風險。現勘、雨後調整及跨單位會議會擠壓文書時間，先問誰能審查、改版工時及出差如何計。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "可提建議和誰有權核",
+        "roleA": "研究人員核來源、提出可辨認層級及下一輪研究缺口。判釋與公開資料可追到採用版本，計畫的最終審閱和發布依合作分工。",
+        "roleB": "保育人員能提出替代線、迴避區和再次評估的條件。委託機關依案件決策，涉及法定重要棲息環境等情形，再依主管機關程序處理。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "學歷初篩與作品",
+        "roleA": "中研院生多中心魚類族群研究助理樣本要求生命科學碩士或以上，相關統計經驗加分。拿一份觀測目錄或研究摘要，寫自己做的判釋、有哪些來源限制。",
+        "roleB": "中研院綠島長期社會生態觀測平台的專任助理接受學士或碩士，並列長駐及駕駛條件。另看保育顧問的圖資和溝通要求，拿一頁方案圖及處理表核雇主需求。",
+        "defaultVisible": false
+      },
+      {
+        "id": "future",
+        "dimension": "累積成果的方式",
+        "roleA": "研究歷程累積文獻、資料來源和長期觀測解釋。想往典藏與資料管理走，先問機構能否讓你主責版本或維護公開資料。",
+        "roleB": "保育專案累積的是審查、協議和追蹤紀錄。想往計畫主持及工程生態協作走，查能不能接觸設計早期、完工後追蹤與對外說明。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "公園步道第二版重疊兩段林緣",
+    "summary": "情境模擬。園區承辦要在比較會議前知道草圖哪段可以討論迴避，哪段資料還不能下結論。",
+    "triggerLabel": "草圖第二版：",
+    "triggerBody": "現有路線踩進 X、Y 圖格。X 有兩張已核出處的紀錄，Z 有一張，Y 的相片沒有原檔及出處。替代線繞過 X，仍壓過 Y。",
+    "triggerCaveat": "全為匿名紙面資料。題內計畫主持人核定交件，承辦再轉設計。場址法定資格未知。",
+    "rows": [
+      {
+        "stage": "核出處",
+        "roleLabel": "生物學研究人員",
+        "tone": "roleA",
+        "verifiedFacts": "K1、K2 可以支持 X，K3 可以支持 Z。",
+        "openGaps": "K4 在 Y 的原檔及出處待補，影像辨識結果暫不採。",
+        "actionAndApproval": "留下舊欄及待核原因，向來源端追索。"
+      },
+      {
+        "stage": "把紀錄接上草圖",
+        "roleLabel": "自然保育研究人員",
+        "tone": "roleB",
+        "verifiedFacts": "原線同時碰 X、Y，替代線只避掉 X。",
+        "openGaps": "Y 未評估，不能因照片缺失把區域判成沒影響。",
+        "actionAndApproval": "建議設計先比較避開 X 的方案，Y 補評估後再審。"
+      },
+      {
+        "stage": "留待確認安排",
+        "roleLabel": "自然保育研究人員",
+        "tone": "roleB",
+        "verifiedFacts": "Z 的紀錄有出處，這版兩條路線均未碰 Z。",
+        "openGaps": "沒查法定區位，未取得任何工程核准。",
+        "actionAndApproval": "由計畫主持人核定交件，園區承辦依核定轉給設計，計畫另查場址及法規。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "會議桌上的資料能指出何時回來重看",
+    "recoveryAcceptanceCriteria": "交件應可查第二版、三筆採用及一筆待核。標出替代線仍經 Y，列補評估人和回來審閱的安排。主持人核交件後再由承辦轉設計。",
+    "defenseLayerNote": "圖上沒標某物種，不表示調查過且沒看見。各段保留證據狀態，下一版改線要按新影響範圍重核。"
+  },
+  "payAndCerts": {
+    "title": "臺灣研究與保育的薪資、學歷和責任",
+    "summary": "研究聘期、調查出差及工程委託的階段款會影響實領。先找到同地的同層級書面職缺再比。",
+    "salaryHeading": "官方合併職類只能給市場背景",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本表 3，114 年 7 月底在職全時受僱員工的 7 月平均經常性薪資，生命科學及生物科技專業人員（含生態環境）為新臺幣 62,095 元。表 15 專業、科學及技術服務業總計，同列為 66,213 元。兩張表同期間、同幣別、同職類總體和行業子群，沒有將這兩職名分列；兩個數字不能分給研究及保育各一個。調查排除金門、連江與公共行政業，另排除自營作業者、無酬家屬工作者和未領薪雇主等。\n\n生物研究的受僱合約可按學位年資月領，另查固定津貼及期末續聘。保育專案受僱可按月薪，現勘交通、出差費或加班依聘書和差勤計。委託單位按報告期、成果驗收付費，是承攬契約，應另看交付責任、修改次數及收益風險。兩邊都把固定月數與成果、年終或標案相關給付各自列出。\n\n在同一地點比助理及助理、主責及主責，換算現有聘期的保障收入，逐項問加班、代理、交通、續聘和付費時點。勞動部的 113 年全年薪資所得取全年均在職的全時受僱員工，與 114 年 7 月底該批在職口徑不同。遇跨半年聘期和付費階段時，先核承諾的月份，勿用七月平均直接乘十二。",
+    "certs": [
+      {
+        "name": "生態研究的學歷篩選",
+        "officialScope": "中研院魚類族群研究助理樣本接受生命科學相關碩士及以上。",
+        "workplaceBoundary": "拿學歷、研究訓練及寫作樣本核篩選，個別計畫再看題目及外勤需要。",
+        "verificationTips": "整理一份可查的紀錄目錄，附自己的工作範圍。",
+        "officialLinks": [
+          {
+            "label": "中研院生多中心研究助理",
+            "href": "https://biodiv.sinica.edu.tw/zh_joinus-20251117021325",
+            "note": "研究內容及初篩。"
+          }
+        ]
+      },
+      {
+        "name": "駐站條件與駕照",
+        "officialScope": "中研院綠島平台專任助理樣本接受學士或碩士，列汽車駕照和兩年以上道路駕駛經驗，進階潛水條件屬優先。",
+        "workplaceBoundary": "有駕照及工作技能只能核該次履歷條件，調查、工程與發布權限另行確認。",
+        "verificationTips": "問駐地、實地工作安排與公務交通是否另有規範。",
+        "officialLinks": [
+          {
+            "label": "中研院綠島徵才",
+            "href": "https://www.sinica.edu.tw/recruitment_content/53/12210",
+            "note": "初篩、工作方式及地點。"
+          }
+        ]
+      },
+      {
+        "name": "重要棲息環境的案件許可",
+        "officialScope": "《野生動物保育法》第 8 條列公告重要棲息環境相關土地利用及特定開發程序。",
+        "workplaceBoundary": "證據圖與意見表供審閱，工程或土地利用權限由適用機關依案件決定。",
+        "verificationTips": "先核場址是否屬公告範圍、誰是正式申請或審閱人及流程。",
+        "officialLinks": [
+          {
+            "label": "野生動物保育法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0120001",
+            "note": "第8條。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談帶著圖和聘書條件問三件事",
+    "interviewChecklistQuestions": [
+      {
+        "label": "聘期",
+        "question": "本期保障幾個月，續聘及年終要符合什麼條件？"
+      },
+      {
+        "label": "外勤",
+        "question": "跨地點差旅、輪休與天候改期怎麼安排？"
+      },
+      {
+        "label": "決策",
+        "question": "報告寫完後，誰另負責方案審查和追蹤？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週各留一份別人可以接手的證據",
+    "summary": "兩軌都可用公開說明、紙筆和自訂匿名資料做完，作業不提交真實定位或個資。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "生物學研究人員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀 TBN 觀測紀錄說明，自訂四筆公園植物觀測，為每筆做識別碼、影像出處、日期和名稱欄。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "對照 TaiBIF 資料標準化的出現與事件層級，同一調查填兩筆紀錄，畫好出現鍵連到事件鍵。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "借 TBN 資料集資訊的來源欄寫兩張元資料卡，另記一筆影像缺失，留下「待原來源確認」及目前能用的範圍。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "用 TBN 下載欄位說明檢查初稿缺欄，交錯誤前後對照及兩則保留理由，請另一人順著表找到來源。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "自然保育研究人員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀環境部生態檢核適用範圍和問答集，畫匿名公園圖，分開步道、臨時作業區和影響範圍。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "借水利署參考手冊的關注區域圖與分區欄，用三色紙筆替假想地圖標已確認、待核與未評估，另註明是自訂題內標示。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "按林業保育署友善機制的策略，畫兩條自訂替代線，對照迴避位置與剩餘缺口，為每個缺口寫回查時間。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "再用水利署既有表單的工程影響評析欄做一頁審閱單，標出圖版、權責及會議決定，將缺口保留在下一版。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "選職缺時，一個能力配一個代價",
+    "summary": "把可展示的成果和想維持的作息分別記下，面談再看該組工作和誰搭配。",
+    "skillsHeading": "能用紙面作品展示的能力",
+    "skillsOptions": [
+      {
+        "id": "identity",
+        "track": "roleA",
+        "label": "從一筆紀錄追到來源",
+        "summary": "保留版本和原填，知道哪一段可判讀、哪邊欠原圖。",
+        "interviewQuestions": [
+          "研究資料平時由誰查核名稱？"
+        ]
+      },
+      {
+        "id": "limit",
+        "track": "roleA",
+        "label": "從名錄指認沒查過的地方",
+        "summary": "用資料說明差異，同時標記適用範圍。",
+        "interviewQuestions": [
+          "成果要做公開資料還是只交研究報告？"
+        ]
+      },
+      {
+        "id": "overlay",
+        "track": "roleB",
+        "label": "能畫出影響範圍和重疊",
+        "summary": "同時看步道、作業帶與已知棲地，保留版本。",
+        "interviewQuestions": [
+          "圖面異動有沒有固定回查節點？"
+        ]
+      },
+      {
+        "id": "follow",
+        "track": "roleB",
+        "label": "能把意見寫成待辦",
+        "summary": "逐條紀錄責任人、處置、完成條件和下次確認日。",
+        "interviewQuestions": [
+          "機關、監造與設計之間誰承接？"
+        ]
+      }
+    ],
+    "conditionsHeading": "願意承擔的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "weather",
+        "track": "roleA",
+        "label": "時間受觀測與天候影響",
+        "summary": "回程後還有判讀、入表及修正。",
+        "interviewQuestions": [
+          "是否有外勤代理和交通計法？"
+        ]
+      },
+      {
+        "id": "meet",
+        "track": "roleB",
+        "label": "願意做跨單位議題協調",
+        "summary": "同一點要解釋給設計、承辦及當地使用者。",
+        "interviewQuestions": [
+          "分歧由誰主持，多久確認下一版？"
+        ]
+      },
+      {
+        "id": "rev",
+        "track": "roleB",
+        "label": "可接受方案改版再評",
+        "summary": "新作業帶可能超出舊資料，需要重估。",
+        "interviewQuestions": [
+          "改版加開會議和出差如何列工時？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "現有案例中，哪份紀錄曾讓原先的方案需要改版？"
+    ],
+    "crossTrackNote": "同一團隊可有研究及保育兩份工作。職稱和學位之外，再問你會簽初稿還是負責後面每一次改版。",
+    "offlinePrintHint": "圈一件想帶的證據，再寫一題關於出差或審閱的問題。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：把可信的記錄接到步道草圖",
+    "summary": "任選一軌，只用離線卡和筆。先顯示第二版、目前確定、還欠什麼、誰接棒，完成後才展開樣答。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開的生態檢核說明：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "環境部生態檢核問答",
+        "href": "https://eag.moenv.gov.tw/Ecological.aspx",
+        "note": "用工程影響範圍與生態關注區域的概念。可直接依下方匿名資料作答。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "第二版草圖，原線依次通過 X、Y，替代線只通過 Y，兩條均不經 Z。紀錄 K1、K2 在 X，K3 在 Z，這三筆原相片與出處已重核。K4 標在 Y，只有低清縮圖，原相片和出處未補。Y 尚無其他評估，沒有場址法定區位資訊。小組需要比較路線，同時保留待回查證據。題內計畫主持人核定交件，承辦才轉交設計；目前未核交件，這張草圖沒有正式動工許可。",
+    "taskA": {
+      "title": "A 軌｜交一張有來源的證據目錄",
+      "instruction": "寫採用與待核筆數及編號、各在哪個圖格，讓人知道哪幾張能拿去評估、待核照片欠什麼。補一句交接。"
+    },
+    "taskB": {
+      "title": "B 軌｜交一張兩線比較意見單",
+      "instruction": "寫原線和替代線分別碰到哪一格；說清 X 如何處理、Y 要什麼補件、Z 的資料能支援哪一句結論。補一句交接。"
+    },
+    "rubricTitle": "每軌核四項便可交練習件",
+    "rubricHeading": "先共用、再看所選軌",
+    "rubricPassRule": "兩條共用及本軌兩條符合即可。待核欄保留，先由題內角色確認下一手。",
+    "rubricItems": [
+      "共用：列第二版，Y 的評估未完成，不能判成無影響。",
+      "共用：主持人先核交件，由承辦轉設計，動工許可未給。",
+      "A軌：三筆可用，X 有 K1、K2，Z 有 K3。",
+      "A軌：一筆待核，Y 的 K4 缺原相片及出處。",
+      "B軌：原線碰 X 和 Y，替代線只碰 Y，皆不碰 Z。",
+      "B軌：比較替代線以避開 X，Y 補 K4 原相片、出處和影響範圍評估後再審。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "第二版三筆可用，X 是 K1、K2，Z 是 K3。Y 一筆待核，K4 的原相片及出處未補，暫不採為評估依據。Y 尚未完成評估，不能寫無影響。由主持人核交件，承辦再轉設計，這張草圖沒有正式動工許可。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "第二版原線經 X、Y，替代線只經 Y，皆不經 Z。建議比較替代線以避開 X。Y 補 K4 的原相片、出處及影響範圍評估再審，影響未知。Z 有核實紀錄，草圖只顯示線位未穿越。主持人核交件、承辦轉設計，尚無動工許可。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "先找想重做一次的活動",
+        "description": "在查物種紀錄和做棲地方案之間，挑你願投入的工作。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "看你怎麼安排研究和協作",
+        "description": "想像天候改期、資料整理和跨單位會議的節奏。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "比較另一組生態工作",
+        "description": "從研究、資料管理和自然資源領域找想看的職務。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "記下帶去面談的草圖",
+        "description": "把可展示的證據、限制和出差問題放到同一張紙。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "生物學研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/biologists"
+      },
+      {
+        "label": "自然保育研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/conservation-scientists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "生物學研究人員和自然保育研究人員最大的差異在哪裡？",
+      "answer": "在專案要交的成果。生物研究要清楚說明某筆證據如何判讀和能支持哪些問題。保育把實地證據放到決策範圍，交迴避、追蹤及何時再審的安排。兩職都要知道自己可確認到哪一層。"
+    },
+    {
+      "id": "pay",
+      "question": "同城同級的兩個職缺如何比薪資？",
+      "answer": "把研究薪級、保證月數與計畫津貼分開，也問保育月薪、現勘加給、交通和續聘。任務若涵蓋長期資料、擔任對外協調或負責下次審查，按實際責任談定級。避開沒有書面保障、要求先墊長期外勤成本或頻繁重畫卻不算工時的安排。用同城同級的保障收入、固定支出、尖峰工時和浮動條件逐項比。"
+    },
+    {
+      "id": "entry",
+      "question": "沒有保育顧問經歷，怎麼找第一份相關工作？",
+      "answer": "先找對層級。中研院綠島平台樣本接受學士及碩士並要求長駐及駕照，生多中心族群研究樣本則要求相關碩士。用一頁圖和一頁證據表展示自己能做哪段，再問新手是否能跟會議或接觸資料審查。"
+    },
+    {
+      "id": "gis",
+      "question": "會畫 QGIS 圖就能自己決定哪一段可開工嗎？",
+      "answer": "圖層有助辨識重疊與影響。實際方案由委託或主管機關依權責核准；遇公告野生動物重要棲息環境，另依適用法規處理。先寫圖版、證據狀態、可迴避處及尚待補評估處。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能省去哪一段？",
+      "answer": "可協助整理表頭、生成議題追蹤表初稿，GIS 也可依版本檢查圖層重疊。清單有無出處、影像能辨認到哪裡、影響範圍是否完整及誰簽出處置，仍由資料與案件權責人查核。"
+    },
+    {
+      "id": "photo",
+      "question": "只有一張縮圖，生態案要怎麼交代？",
+      "answer": "把紀錄與縮圖照現況留下，註明無原檔、出處未確認及補件人。後續若無法證明，再由審閱者依研究目的與影響範圍處理，圖上留下待核，不能直接寫該段沒有物種。"
+    },
+    {
+      "id": "portfolio",
+      "question": "想先做一份作品，可直接在公開地圖找受關注物種嗎？",
+      "answer": "可從公開欄位說明直接開工，選匿名代碼與自行畫的圖，練查來源、判定待核和比較兩案。使用實際紀錄前先核公開與授權範圍；紙面作品不需要寫敏感點位。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "臺灣研究與工作樣本",
+      "links": [
+        {
+          "label": "中研院魚類族群生態助理公開聘任",
+          "href": "https://biodiv.sinica.edu.tw/zh_joinus-20251117021325",
+          "note": "工作及學歷。"
+        },
+        {
+          "label": "中研院綠島平台專任助理",
+          "href": "https://www.sinica.edu.tw/recruitment_content/53/12210",
+          "note": "在地專案及資格。"
+        }
+      ]
+    },
+    {
+      "id": "public",
+      "title": "可直接閱讀的臺灣公開材料",
+      "links": [
+        {
+          "label": "TBN 觀測紀錄資訊",
+          "href": "https://www.tbn.org.tw/about/faq/80178775",
+          "note": "觀測欄位及出處。"
+        },
+        {
+          "label": "TBN 資料集資訊",
+          "href": "https://www.tbn.org.tw/about/faq/80178776",
+          "note": "資料集來源與紀錄。"
+        },
+        {
+          "label": "TBN 下載欄位說明",
+          "href": "https://www.tbn.org.tw/about/faq/82958628",
+          "note": "欄位可先讀，不必下載資料。"
+        },
+        {
+          "label": "TaiBIF 資料標準化",
+          "href": "https://portal.taibif.tw/zh-hant/open-standard",
+          "note": "調查與出現資料概念。"
+        },
+        {
+          "label": "環境部生態檢核",
+          "href": "https://eag.moenv.gov.tw/Ecological.aspx",
+          "note": "適用原則及問答。"
+        },
+        {
+          "label": "水利署生態檢核手冊",
+          "href": "https://www-ws.wra.gov.tw/Download.ashx?n=57aT5r%2Bf6YOo5rC05Yip572y5rKz5bed44CB5Y2A5Z%2Bf5o6S5rC05Y%2BK5rW35bK45bel56iL55Sf5oWL5qqi5qC45Y%2BD6ICD5omL5YaK57SA6YyE5qC85byPLTExMjA0MTIucGRm&u=LzAwMS9VcGxvYWQvNDMwL3JlbGZpbGUvOTkxMy8xMDc2Mi81MzFlMjAzYi1mYTgwLTRiMzktODQxOS1lZWM0NjAzMTk4NmEucGRm#page=18",
+          "note": "區域圖及影響評析。"
+        },
+        {
+          "label": "林業保育署生態友善機制",
+          "href": "https://www.forest.gov.tw/0002990",
+          "note": "策略及工程階段。"
+        }
+      ]
+    },
+    {
+      "id": "pay_law",
+      "title": "薪資與法定權責",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查合訂本",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "表3、表15。"
+        },
+        {
+          "label": "野生動物保育法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0120001",
+          "note": "第8條。"
+        }
+      ]
+    }
+  ]
+}

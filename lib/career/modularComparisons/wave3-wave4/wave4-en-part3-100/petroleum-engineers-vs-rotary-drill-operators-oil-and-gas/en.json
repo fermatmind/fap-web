@@ -1,0 +1,540 @@
+{
+  "pairId": "petroleum-engineers-vs-rotary-drill-operators-oil-and-gas",
+  "locale": "en",
+  "title": "Petroleum Engineers vs. Rotary Drill Operators: Analyze the Well or Work the Rig?",
+  "description": "Compare US petroleum engineering and rotary drill operator careers through work products, shifts, pay, qualifications and a paper-only records exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A daily report and a shift log disagree about when a pause began. The engineer needs to know whether the discrepancy changes an analysis; the drill operator needs the crew record and its handoff to remain traceable. A petroleum engineer develops and reviews engineering analyses and plans using well and reservoir information. A rotary drill operator works as part of an authorized rig crew and communicates assigned shift observations. Choose engineering if you want to develop technical models and recommendations. Choose the operator route if the rig crew’s assigned work, physical setting and shift handoffs fit your goals. The records example below is paper-only and does not authorize a field action. Rotary drill operators do more than keep records: the occupational profile includes operating rotary drills, monitoring drilling progress and directing rig crews as assigned. These are descriptions of professional duties, not tasks for the paper exercise.",
+    "roleA": {
+      "badgeTitle": "Petroleum Engineers",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Drilling engineer, reservoir engineer, production engineer",
+      "keywords": "Reservoir, well plan, completion, analysis"
+    },
+    "roleB": {
+      "badgeTitle": "Rotary Drill Operators, Oil and Gas",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Rotary drill operator, driller, rig operator",
+      "keywords": "Rig crew, shift log, well activity, handoff"
+    },
+    "interviewBoundaryTitle": "Ask where the responsibility starts and ends",
+    "interviewBoundaryQuestions": [
+      "Which engineering deliverable can an entry-level hire prepare, and who reviews the assumptions before it is used?",
+      "What duties are assigned to a new operator, and who leads the crew and approves changes under the site procedure?"
+    ],
+    "riasecBoundaryNote": "Holland badges rank the three strongest FermatMind interest dimensions. Interest is not proof of engineering competence, field readiness or authorization."
+  },
+  "topology": {
+    "title": "One well, two information paths",
+    "summary": "Engineers use reviewed data to inform a plan or analysis. The rig crew performs assigned work and communicates field observations through its own chain. Their records meet, but their decisions are not interchangeable.",
+    "ariaLabel": "Three engineering steps and three rig crew information steps connect through a well record.",
+    "leftZoneTitle": "Engineering analysis",
+    "leftSteps": [
+      {
+        "title": "Frame the question",
+        "detail": "Identify whether the assignment concerns a reservoir, well plan, completion or production question. Record what the analysis needs and which source version is available."
+      },
+      {
+        "title": "Evaluate the evidence",
+        "detail": "Compare data and assumptions in the approved analytical workflow. A discrepancy in source records should remain visible instead of being silently averaged or replaced."
+      },
+      {
+        "title": "Submit for review",
+        "detail": "Document the result, uncertainty and reviewer. A recommendation becomes a project decision only through the organization’s actual authorization process."
+      }
+    ],
+    "centerZoneTitle": "Shared records",
+    "upperBridge": {
+      "title": "Well information",
+      "line1": "Daily report and shift log",
+      "line2": "A timestamp disagreement"
+    },
+    "lowerBridge": {
+      "title": "Two handoffs",
+      "line1": "Analysis sent to reviewer",
+      "line2": "Crew record sent through chain"
+    },
+    "rightZoneTitle": "Rig crew documentation",
+    "rightSteps": [
+      {
+        "title": "Receive the assignment",
+        "detail": "The crew works under site procedures and supervision. A job title by itself does not establish who can change a plan or approve an exception. O*NET describes operating rotary drills and directing rig crews among the occupation’s tasks. The employer determines the actual assignment and supervision."
+      },
+      {
+        "title": "Record assigned observations",
+        "detail": "Keep the relevant shift record traceable to its source, time and version. If entries disagree, do not present one as verified without the designated record check."
+      },
+      {
+        "title": "Hand off the open item",
+        "detail": "Send the conflict through the designated records and crew chain. The responsible reviewer decides how a correction or document status is handled."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the deliverables and working conditions",
+    "summary": "The difference is visible in the information each person receives, the work setting and who makes the next decision.",
+    "roleAColumn": "Petroleum engineer",
+    "roleBColumn": "Rotary drill operator",
+    "expandButtonLabel": "Show 3 more rows: when records disagree, review and authorization, and entry and development",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Primary deliverable",
+        "roleA": "An engineering analysis, well plan contribution or recommendation that identifies assumptions, data and the required review. Reservoir, drilling and production teams can ask different questions of the same well, so an entry-level engineer should know which result the team expects.",
+        "roleB": "Assigned rig-crew work and a clear communication of shift information, including the relevant observations and unresolved issues. The exact record and tasks depend on the site. A log entry is evidence for a handoff, not an engineering design approval. O*NET also lists directing crews during drilling, maintaining drilling records and monitoring drilling progress. Ask the employer how its rig team divides those tasks and what supervision a new operator receives.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Well and reservoir data, technical drawings, engineering models, calculations and reports can be part of the work. The particular software and data set depend on the employer. A model’s output should remain connected to the input version and assumptions used.",
+        "roleB": "The operator works around a rotary drilling rig and associated equipment as assigned and may communicate through crew records and shift handoffs. A daily report and shift log are document examples, not a tutorial for controls or equipment use. Ask the employer which tasks the role actually includes. The occupational description includes rotary drill rigs, draw works, drill pipe and pumps. The work involves monitoring progress and equipment as part of the assigned operation; this page does not provide control settings, procedures or instructions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "Workplace and cost",
+        "roleA": "Engineering can combine office analysis with site visits or travel. Project deadlines, changing data and reviews can require returning to an assumption after a report is drafted. Ask how much of the role is office-based and how site visits are supported.",
+        "roleB": "Rig work can involve outdoor conditions, physical demands, crew coordination and rotations. A shift handoff must communicate what is still open. Ask for the actual rotation, travel arrangements, protective requirements and how the employer manages fatigue and supervision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "paths",
+        "dimension": "Distinct project settings",
+        "roleA": "Reservoir analysis focuses on information used to understand a resource; drilling engineering contributes to well planning; production engineering can focus on well performance after completion. These are examples of distinct work questions, not a guarantee that one person owns all approvals. Employers include oil and gas extraction companies and engineering services. Commodity prices, project investment and employer staffing can change; the sources here do not quantify a hiring cycle for a particular location. Ask how a team staffs analysis during a slowdown and what work continues across projects.",
+        "roleB": "Rotary drill operators can work on oil or gas projects with different employers and well assignments. Ask whether a position involves a drilling or workover crew, the expected crew role and how a new worker is supervised. The available records do not establish hiring frequency across those settings. Operators may work for drilling contractors or oil and gas companies. A contractor serving several projects can have a different rotation from an operator employed by an owner. Ask how the employer assigns crews between wells and what the written schedule and pay terms say when work pauses; no frequency or hiring forecast is inferred.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "When records disagree",
+        "roleA": "The engineer identifies the analysis or summary that depends on the conflicting input, requests traceable evidence and submits a correction for the designated reviewer. A timestamp conflict alone does not establish the correct entry or a safe operational response.",
+        "roleB": "The operator keeps the shift log and daily report references distinct and routes the discrepancy through the assigned chain. A crew member should not infer a corrected time from an engineering summary. The simulated records coordinator obtains the original entries.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Review and authorization",
+        "roleA": "An engineering degree, a job title and a professional license are different things. State law and the project determine which engineering services require licensure and who may sign or approve work. An entry-level analysis still has a reviewer.",
+        "roleB": "The employer’s site procedures define assignments, crew supervision and who can make field decisions. A record handoff does not authorize changing or resuming operations. Ask how the organization separates reporting, supervision and approval.",
+        "defaultVisible": false
+      },
+      {
+        "id": "training",
+        "dimension": "Entry and development",
+        "roleA": "BLS says petroleum engineers typically need a bachelor’s degree in petroleum engineering or a related engineering field. Compare program accreditation, net tuition, paid practical experience and the supervision offered to new graduates.",
+        "roleB": "BLS assigns no formal education credential and moderate-term on-the-job training as typical for rotary drill operators. A specific employer may require prior experience or documented training. Ask how a new crew member progresses and which training time is paid.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two records, one unresolved time",
+    "summary": "This is a simulated document-control example. It does not describe an actual well or instruct anyone to operate equipment.",
+    "triggerLabel": "What remains open: ",
+    "triggerBody": "A daily report records a pause at 9:00 a.m.; a shift log records 9:30 a.m. An engineering summary uses 9:00 a.m., but the original entries and time zone are missing.",
+    "triggerCaveat": "The exercise assigns a records coordinator, designated records reviewer and project lead for document decisions. Real employers define their own authority and site procedures.",
+    "rows": [
+      {
+        "stage": "Analysis note",
+        "roleLabel": "Petroleum engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The two simulated documents report different times for the same event. The summary currently uses the earlier entry.",
+        "openGaps": "The packet lacks the original entries, time-zone context and a verified correction. A timeline or duration depending on the time remains uncertain.",
+        "actionAndApproval": "The assigned records coordinator may request the originals. The designated records reviewer approves a correction to the summary; the engineer records the uncertainty until review."
+      },
+      {
+        "stage": "Shift handoff",
+        "roleLabel": "Rotary drill operator",
+        "tone": "roleB",
+        "verifiedFacts": "The simulated shift log and daily report are separate records with a 30-minute difference.",
+        "openGaps": "Neither provided copy establishes which entry is correct, and no correction or approval is recorded. The document conflict alone cannot determine a field action.",
+        "actionAndApproval": "The assigned operator records the references for handoff. The records coordinator requests source entries; the project lead decides the document package status."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A complete document handoff",
+    "recoveryAcceptanceCriteria": "The designated reviewers can locate the original entries, identify the date and time-zone basis, document the correction or retained uncertainty and record the responsible decision. This closes only the simulated document question; site operations follow the actual employer procedure.",
+    "defenseLayerNote": "Keep the source entry, proposed correction and approved version distinguishable. A summary should not silently become proof that the underlying record was corrected."
+  },
+  "payAndCerts": {
+    "title": "Wages, training and professional authority",
+    "summary": "National employee wages and training costs answer different questions. Compare the same market and pay period, then examine the written offer and the authority of the actual role.",
+    "salaryHeading": "Read the national wage distributions",
+    "salaryBody": "The petroleum-engineer 10th percentile is only $80 above the rotary-drill-operator 75th percentile, while the engineering median is higher. May 2025 national annual OEWS estimates for SOC 17-2171 are $81,440, $106,270, $144,910, $197,920 and $253,200 at the 10th, 25th, 50th, 75th and 90th percentiles. For SOC 47-5012 the corresponding points are $47,010, $53,810, $67,890, $81,360 and $101,860. The medians differ by $77,020. These are distributions for covered wage and salary employees, not a career progression or guaranteed offer. They exclude self-employment, overtime premiums and the value of employer benefits.\n\nA written offer may include base salary or hourly pay, paid training, shift premiums, overtime or bonuses under its specific terms. Compare guaranteed hours, travel and housing arrangements, rotation and any variable component separately. An engineering employer may grade work by reviewed responsibilities and experience; a rig employer may have its own progression and assignment rules. Ask what duties and review are attached to each grade instead of assuming that a title or one certification determines pay. A project location can materially change the costs you must include in the comparison.\n\nBuild a five-year cash-flow comparison with the actual offers and education options. For the engineering route include tuition and fees after grants, borrowing expense, paid internships and the timing of full-time earnings. For the crew route include the paid start date, training rate, scheduled hours and any verified cost of travel or required equipment. Add health coverage contributions and distinguish guaranteed base pay from optional overtime or bonuses. Neither national distribution tells you how many years one person takes to recover school costs. Model future raises as separate scenarios unless written terms guarantee them.",
+    "certs": [
+      {
+        "name": "Engineering education and PE",
+        "officialScope": "BLS describes a bachelor’s degree in petroleum or related engineering as typical and notes that entry-level petroleum engineering positions do not require licensure. Each state regulates professional engineering under its own law.",
+        "workplaceBoundary": "A degree and a Professional Engineer license are different credentials. Whether a particular service requires licensure, a seal or another approval depends on the facts and state law.",
+        "verificationTips": "Check the relevant state board’s current requirements and the actual job’s supervised responsibilities before treating any exam or license as required."
+      },
+      {
+        "name": "Texas engineering practice",
+        "officialScope": "The Texas Board of Professional Engineers and Land Surveyors publishes the state engineering practice act and rules, including specific exemptions and limits.",
+        "workplaceBoundary": "An exemption is conditional. Neither an engineering job title nor the word oil automatically proves that a particular activity is exempt or that a person can sign for a project.",
+        "verificationTips": "Use the board’s current act and the facts of the service, employer and public offering when checking the scope.",
+        "officialLinks": [
+          {
+            "label": "Texas engineering practice act",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf",
+            "note": "Board publication; examine the relevant exemption and definitions."
+          }
+        ]
+      },
+      {
+        "name": "Oklahoma engineering practice",
+        "officialScope": "Oklahoma’s engineering board publishes statutory requirements concerning regulated engineering practice and the use of professional titles.",
+        "workplaceBoundary": "The statute concerns regulated professional practice. It should not be recast as an individual rotary drill operator license.",
+        "verificationTips": "Check the current statute and board guidance for the specific service and jurisdiction.",
+        "officialLinks": [
+          {
+            "label": "Oklahoma engineering statute",
+            "href": "https://oklahoma.gov/pes/resources/regulatory-documents/statutes/section-475-1.html",
+            "note": "Title 59, section 475.1."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for an employer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Review",
+        "question": "Who reviews a new hire’s analysis or shift record, and how are source discrepancies documented?"
+      },
+      {
+        "label": "Schedule",
+        "question": "What are the expected rotation, travel, housing and paid training arrangements?"
+      },
+      {
+        "label": "Authority",
+        "question": "Which duties require a licensed engineer or designated supervisor, and who approves a document correction?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check the thinking work and working conditions",
+    "summary": "Both roles use information from a well project. Decide separately which deliverable interests you and which environment you can sustain.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "analysis",
+        "label": "Trace an assumption",
+        "summary": "Write down which source and time a summary uses. Identify the calculation that would change if that source were corrected.",
+        "interviewQuestions": [
+          "How are data sources and assumptions reviewed for a new engineer’s work?"
+        ]
+      },
+      {
+        "id": "records",
+        "label": "Prepare a handoff",
+        "summary": "Keep two conflicting records separate and make the missing evidence visible to the next reviewer.",
+        "interviewQuestions": [
+          "How does the crew record an unresolved discrepancy at shift change?"
+        ]
+      },
+      {
+        "id": "decision",
+        "label": "Identify an approval boundary",
+        "summary": "Name who can request information, who reviews a correction and who decides document status.",
+        "interviewQuestions": [
+          "Which decisions remain with the supervisor or licensed professional?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "travel",
+        "label": "Travel and time away",
+        "summary": "A position can include site visits or rotations. Compare actual travel, housing and time away rather than assuming the job title fixes the schedule.",
+        "interviewQuestions": [
+          "What is the rotation and how is travel time handled?"
+        ]
+      },
+      {
+        "id": "physical",
+        "label": "Physical setting",
+        "summary": "Rig work can involve outdoor exposure and physical demands. Engineering work may include site visits as well as office analysis.",
+        "interviewQuestions": [
+          "What physical tasks and safety training are assigned to a new hire?"
+        ]
+      },
+      {
+        "id": "review",
+        "label": "Responsibility and review",
+        "summary": "Both jobs can involve decisions that affect another team. Consider how comfortable you are recording uncertainty and waiting for the authorized decision.",
+        "interviewQuestions": [
+          "How are changes reviewed and communicated across shifts or teams?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who owns the next decision when records disagree?"
+    ],
+    "crossTrackNote": "Practical interest can fit both roles. Compare whether you prefer the engineering question or the assigned rig-crew environment and handoff.",
+    "offlinePrintHint": "Write one skills question and one schedule question before an interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Resolve a timestamp conflict on paper",
+    "summary": "Choose one track for a five-minute document exercise. All operational facts below are simulated. Do not access a well, change an operating plan, touch equipment or make a field decision.",
+    "publicLinksHeading": "Public document: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Texas RRC completion reporting manual, Section F, PDF page 3",
+        "href": "https://www.rrc.texas.gov/media/ru1fhcdb/section_f.pdf#page=3",
+        "note": "Read items C and D on page 3. Identify the application and the completion or recompletion report and log; the times below are simulated."
+      }
+    ],
+    "factSummaryHeading": "Record card: ",
+    "factSummary": "A simulated oil-well document packet contains an application label and a completion report label, but no form identifiers. The daily report says a pause began at 9:00 a.m.; the shift log says 9:30 a.m. The packet lacks original entries, a verified correction and time-zone context. An engineering summary currently uses 9:00 a.m. The assigned records coordinator may request the originals. The designated records reviewer approves any summary correction; the project lead decides the document package status. No approval or correction has occurred. This is document control, with no authority to resume or change field work.",
+    "taskA": {
+      "title": "Track A: Prepare an engineering note",
+      "instruction": "Use checklist items C and D to identify the two document labels. State the conflict, the affected summary and who approves a correction."
+    },
+    "taskB": {
+      "title": "Track B: Prepare a shift-record handoff",
+      "instruction": "Use checklist items C and D to identify the two document labels. Index the times and name who requests originals and who decides package status."
+    },
+    "rubricTitle": "Check the common items and your track",
+    "rubricPassRule": "Choose one track. Meet the two common checks and both checks for that track.",
+    "rubricItems": [
+      "Common: Identify W-1 as the application and W-2 as the completion or recompletion report and log.",
+      "Common: Keep both simulated times and mark the missing originals and approval as open.",
+      "Track A: Identify the affected engineering summary without choosing an unverified time.",
+      "Track A: Route a possible summary correction to the records reviewer.",
+      "Track B: Index daily report and shift log separately without directing field work.",
+      "Track B: Name the records coordinator and project lead in the handoff."
+    ],
+    "sampleAnswerALabel": "Engineering note: ",
+    "sampleAnswerA": "The RRC checklist identifies W-1 as the application and W-2 as the completion or recompletion report and log. In the simulated packet, the daily report says 9:00 a.m. and the shift log says 9:30 a.m. The engineering summary uses 9:00, but its timeline cannot be confirmed. Ask the assigned coordinator for original entries and time-zone context. The designated records reviewer approves any correction; none has been approved. This note does not authorize field work.",
+    "sampleAnswerBLabel": "Shift handoff: ",
+    "sampleAnswerB": "The public checklist labels W-1 as the application and W-2 as the completion or recompletion report and log. Index the simulated daily report at 9:00 a.m. and the shift log at 9:30 a.m.; neither supplied copy verifies the original. Keep the conflict, missing originals and time-zone context open. The assigned records coordinator may request the originals, and the project lead decides package status. No approval has occurred. This is a document handoff, not an instruction for the rig."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Explore the records without approaching a rig",
+    "summary": "Choose one track. Read public sources and create simulated documents on paper or screen. Do not contact a site, enter operational values, use equipment, submit a filing or direct field work.",
+    "tracks": [
+      {
+        "id": "engineering",
+        "title": "Build an engineering evidence map",
+        "badge": "Engineering",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the public Texas RRC Section F overview of completion reporting. Make a source index distinguishing a completion-report form from the simulated timestamp conflict in the five-minute exercise."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a conceptual map of three different questions: reservoir information, well completion documentation and production reporting. Cite a public occupational source for each broad role, without proposing a well design."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a hypothetical analysis brief with fields for source version, assumption, uncertainty and reviewer. Leave technical parameters blank and mark the document as a training example."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Produce a separate reviewer checklist for whether the brief identifies its evidence and unresolved assumptions. Ask a reader to locate the source and approval field without interpreting any real well data."
+          }
+        ]
+      },
+      {
+        "id": "crew",
+        "title": "Explore rig crew responsibilities on paper",
+        "badge": "Rig crew",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the public O*NET rotary drill operator task list. Create a source-linked role map separating operating and monitoring tasks, crew coordination and recordkeeping. Do not write steps for performing those tasks."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the same public task list to prepare a glossary of rotary drill rig, drill pipe, draw works and pump as named equipment categories. Explain which items are source terms and which definitions need an instructor; include no settings or operating instructions."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a simulated shift-handoff map that links a monitoring observation to the crew member, supervisor and designated reviewer as hypothetical roles. Leave physical action, operating values and actual equipment decisions outside the map."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a two-column interview guide distinguishing the occupational task description from questions for an employer about crew supervision, training and rotation. Ask a reader to identify the source for each task and the person whose authority must be verified."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose the next step for your decision",
+    "summary": "Use one tool that answers the question you have now.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Petroleum Engineers",
+        "href": "/en/career/jobs/petroleum-engineers"
+      },
+      {
+        "label": "Rotary Drill Operators, Oil and Gas",
+        "href": "/en/career/jobs/rotary-drill-operators-oil-and-gas"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore the activities that interest you.",
+        "purposeHint": "Use when your direction is still open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work style and conditions.",
+        "purposeHint": "Use when travel or shift conditions matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore an adjacent career pair.",
+        "purposeHint": "Use when another occupation interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Save questions for an employer.",
+        "purposeHint": "Use before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between these roles?",
+      "answer": "A petroleum engineer develops engineering analyses or plans. A rotary drill operator works within an authorized rig crew. Both may depend on well records, but an engineering recommendation and an assigned crew duty have different review and authorization chains."
+    },
+    {
+      "id": "switch",
+      "question": "Can a rig worker become a petroleum engineer?",
+      "answer": "A rig worker can bring field context and record awareness into engineering education. BLS identifies a bachelor’s degree in petroleum or related engineering as typical for entry. Verify program cost, credit options, paid experience and the employer’s entry requirements."
+    },
+    {
+      "id": "pay",
+      "question": "How can I compare pay across the two routes?",
+      "answer": "Separate guaranteed base salary or hourly pay and scheduled hours from overtime, bonuses and allowances. Ask which reviewed responsibilities are associated with each grade and how progression is documented. For an engineering trainee, ask whether the role includes supervised analysis and documented assumptions; for a crew trainee, ask what progression leads toward assigned rig duties under supervision rather than indefinite unrelated support. Compare offers in the same market, at the same level and over the same period, including education, travel, housing and benefit costs."
+    },
+    {
+      "id": "license",
+      "question": "Does either role automatically require a PE license?",
+      "answer": "A PE is a state professional engineering license, not a rotary-operator credential. BLS notes that entry-level petroleum engineering positions do not require licensure. The state, service and actual duties determine whether regulated engineering work requires a license or seal."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "Software can organize records and flag mismatched timestamps or versions for review. A tool cannot establish which source is correct when original entries and time-zone context are missing. The assigned people must verify the evidence and follow the employer’s approval process; the tool does not authorize a field decision."
+    },
+    {
+      "id": "sample",
+      "question": "What is a safe work sample for an interview?",
+      "answer": "Bring a simulated evidence map or document handoff with source, version, uncertainty and reviewer fields. Keep real well and employer data out. A paper-only exercise can show how you communicate uncertainty without giving instructions for field operations."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupation tasks and wages",
+      "links": [
+        {
+          "label": "O*NET petroleum engineer",
+          "href": "https://www.onetonline.org/link/details/17-2171.00",
+          "note": "Tasks and occupation scope."
+        },
+        {
+          "label": "O*NET rotary drill operator",
+          "href": "https://www.onetonline.org/link/details/47-5012.00",
+          "note": "Tasks and occupation scope."
+        },
+        {
+          "label": "Petroleum engineer national wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2171.00",
+          "note": "BLS 2025 national percentiles."
+        },
+        {
+          "label": "Rotary drill operator national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-5012.00",
+          "note": "BLS 2025 national percentiles."
+        },
+        {
+          "label": "BLS petroleum engineer education",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/petroleum-engineers.htm",
+          "note": "Typical education and licensing context."
+        },
+        {
+          "label": "BLS training table",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Typical entry education and training by occupation."
+        },
+        {
+          "label": "BLS OEWS survey definitions",
+          "href": "https://download.bls.gov/pub/time.series/oe/oe.txt",
+          "note": "Employee coverage and exclusion of self-employed workers."
+        }
+      ]
+    },
+    {
+      "id": "states",
+      "title": "State authorities and public forms",
+      "links": [
+        {
+          "label": "Texas engineering practice act",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf",
+          "note": "State act and rules."
+        },
+        {
+          "label": "Oklahoma engineering statute",
+          "href": "https://oklahoma.gov/pes/resources/regulatory-documents/statutes/section-475-1.html",
+          "note": "State law on engineering practice."
+        },
+        {
+          "label": "Texas RRC Section F",
+          "href": "https://www.rrc.texas.gov/media/ru1fhcdb/section_f.pdf#page=3",
+          "note": "Completion-report discussion."
+        },
+        {
+          "label": "Texas RRC W-1 FAQ",
+          "href": "https://www.rrc.texas.gov/about-us/faqs/oil-gas-faq/drilling-permit-application-faqs/",
+          "note": "Public filing terminology; no filing is required for this exercise."
+        }
+      ]
+    }
+  ]
+}

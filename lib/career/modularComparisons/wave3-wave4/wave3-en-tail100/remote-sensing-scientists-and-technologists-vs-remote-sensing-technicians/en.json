@@ -1,0 +1,628 @@
+{
+  "pairId": "remote-sensing-scientists-and-technologists-vs-remote-sensing-technicians",
+  "locale": "en",
+  "title": "Remote Sensing Scientists and Technologists vs. Remote Sensing Technicians: Who Can Explain an Image Seam?",
+  "description": "Compare the science behind a land-change finding with the production work that makes imagery traceable. Try both on a public Landsat metadata example.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A county’s before-and-after map shows a straight new edge across a wetland. The line also follows the edge of an image tile. A remote sensing scientist or technologist decides whether the observations can support a wetland change claim and writes the limits of that claim. A remote sensing technician traces which image, dates and QA records went into the mosaic and delivers an input record another person can reproduce. The first job leans toward choosing how to measure and checking whether a result holds up. The second leans toward making the evidence traceable under real production deadlines. Either can include time in GIS, writing and troubleshooting. For work that controls how a finding gets used, look for validation and review ownership in the posting. For work that controls whether others can reliably repeat an image workflow, look for ownership of intake, QA or delivery. An analyst or research associate title alone leaves those questions open.",
+    "roleA": {
+      "badgeTitle": "Remote Sensing Scientists and Technologists",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Remote sensing scientist, sensor specialist, geospatial intelligence analyst",
+      "keywords": "Study design, change detection, validation, technical interpretation"
+    },
+    "roleB": {
+      "badgeTitle": "Remote Sensing Technicians",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Digital cartographic technician, geospatial extractor, research associate",
+      "keywords": "Imagery production, scene manifests, pixel QA, reproducible exceptions"
+    },
+    "interviewBoundaryTitle": "Find out what you would own",
+    "interviewBoundaryQuestions": [
+      "If a bright image seam is the biggest apparent change, who proposes the test that would distinguish a scene artifact from change on the ground?",
+      "When someone questions a mosaic, which scene IDs, processing settings and exception records would I be expected to reconstruct myself?"
+    ],
+    "riasecBoundaryNote": "The Holland codes describe possible interests. They tell you which activities you may want to explore. Work samples, training and employer requirements establish readiness and eligibility."
+  },
+  "topology": {
+    "title": "From imagery intake to a supportable claim",
+    "summary": "The science loop starts with a decision that needs evidence. The production loop starts with an input and ends with a traceable set of outputs. They meet when an observation enters a claim or returns for more checking.",
+    "ariaLabel": "Remote Sensing Scientists and Technologists and Remote Sensing Technicians handoff diagram",
+    "leftZoneTitle": "Remote Sensing Scientists and Technologists",
+    "leftSteps": [
+      {
+        "title": "Define the question",
+        "detail": "State the place, time window, feature and decision the analysis is meant to inform. A county tracking wetland loss and a researcher testing a method can ask different things of the same imagery."
+      },
+      {
+        "title": "Design the check",
+        "detail": "Pick comparable observations, the unit of comparison and a reference that can challenge the apparent change. Record what would count as insufficient coverage."
+      },
+      {
+        "title": "Review the interpretation",
+        "detail": "Write the supported conclusion, its spatial limits and what would alter it. Route the evidence and the proposed wording to the designated review lead."
+      }
+    ],
+    "centerZoneTitle": "A shared image manifest",
+    "upperBridge": {
+      "title": "The scientist’s request",
+      "line1": "Record the required dates, product type and area of interest.",
+      "line2": "Tell production where exclusions can affect the conclusion."
+    },
+    "lowerBridge": {
+      "title": "The technician’s return",
+      "line1": "Return product IDs, QA flags, rerun settings and open gaps.",
+      "line2": "Tie each uncertain input to an affected area."
+    },
+    "rightZoneTitle": "Remote Sensing Technicians",
+    "rightSteps": [
+      {
+        "title": "Identify the source",
+        "detail": "Match scene and product identifiers against WRS path/row, acquisition date and collection. Keep the processing date separate from the observation date."
+      },
+      {
+        "title": "Check the package",
+        "detail": "Use metadata and pixel-level QA to document missing or flagged inputs. Preserve enough detail to pull the same named version during investigation."
+      },
+      {
+        "title": "Return a reproducible batch",
+        "detail": "Give production QA the completed manifest, the checks you ran and a record of unresolved exceptions. A received batch can still have withheld inputs."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What you work on and what you hand off",
+    "summary": "Both roles can use Landsat and ArcGIS. The practical difference is the question the next person expects you to answer when the map and the supporting records disagree.",
+    "roleAColumn": "Remote Sensing Scientists and Technologists",
+    "roleBColumn": "Remote Sensing Technicians",
+    "expandButtonLabel": "Show Handoff and corrections, Employers and project cycles, Moving across roles",
+    "collapseButtonLabel": "Hide additional work dimensions",
+    "rows": [
+      {
+        "id": "dimension-0",
+        "dimension": "Primary deliverable",
+        "roleA": "A scoped analysis or validation memo links the proposed interpretation to images, time windows, reference observations and exclusions. Its useful outcome may be a small defensible area or an explicit uncertainty.",
+        "roleB": "A checked scene package, manifest and exception log link the derivative to source files and processing settings. Its useful outcome may be a batch with one scene withheld and enough evidence to trace the issue.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-1",
+        "dimension": "Decision ownership",
+        "roleA": "Design a test and defend the scope and wording. A principal investigator, client lead or designated agency reviewer may own the acceptance or release step.",
+        "roleB": "Verify sources and document defects within the production plan. An assigned QA lead may accept the package or send it back while the interpretation lead owns what the map means.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Tools and working materials",
+        "roleA": "LandsatLook metadata, Level-2 surface reflectance, GIS such as ArcGIS and a reference dataset support comparisons. The map and methods memo should show which part of the study area was actually assessed.",
+        "roleB": "WRS path/row, Collection 2 identifiers, metadata, QA_PIXEL and QA_RADSAT give a version trail and flag conditions worth checking. A compact exception register makes a rerun inspectable.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Work setting and personal cost",
+        "roleA": "Agency, academic and environmental consulting work can include evidence review, scope negotiation and repeated tests. An uncomfortable result can consume a week and still produce a narrower statement than the project sponsor wanted.",
+        "roleB": "Production teams, data vendors and research groups can assign extended screen work and repetitive checking. Backlogs or late arrivals can create deadline pressure even when the reason for a hold is sound.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Preparation and a first sample",
+        "roleA": "Study spatial statistics, environmental interpretation or an adjacent geoscience subject. Show one comparison where you recorded a plausible alternative explanation and tested how it affected the conclusion.",
+        "roleB": "Show that another reviewer can find the same scenes and understand a decision to include, exclude or hold each one. Coursework in GIS or remote sensing can give you a usable source package for this sample.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Handoff and corrections",
+        "roleA": "A method revision can invalidate a published comparison across multiple periods. Record which claims depend on the changed assumption and which retain their original support.",
+        "roleB": "A corrected filename or status can affect several derived outputs. Trace the old and new source through the manifest so the reviewer knows which export needs attention.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Employers and project cycles",
+        "roleA": "Look at research labs, public land and water programs and consulting studies. Ask what happens between grant cycles or when a client requests a conclusion beyond the approved geographic extent.",
+        "roleB": "Look at imagery vendors, geospatial programs and project production teams. Ask whether work repeats on a delivery calendar, changes with seasonal collections or concentrates around a discrete contract.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Moving across roles",
+        "roleA": "Production experience helps you anticipate missing inputs. To add research responsibility, show work that justified comparison design or estimated the consequences of an exclusion.",
+        "roleB": "Scientific training can help troubleshoot a failed test. To add production responsibility, show a batch another reviewer reproduced from your source trail without a meeting.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When the line might belong to the image",
+    "summary": "A wetland planning team is preparing a map with a possible change along the seam. The project has a delivery time, but the mapping lead has asked for evidence tied to the wetland area itself.",
+    "triggerLabel": "What the team has: ",
+    "triggerBody": "Two dated image records show a straight transition. Their scene-level cloud cover differs, and the shared packet lacks a local pixel QA extract for the area on one side.",
+    "triggerCaveat": "This sample describes project document roles. The project reviewer decides the claim. Production QA decides whether a documented replacement scene meets the team’s intake requirement.",
+    "rows": [
+      {
+        "stage": "Trace the seam",
+        "roleLabel": "Remote Sensing Technicians",
+        "tone": "roleB",
+        "verifiedFacts": "The technician can identify which product and acquisition date cover each side. A clean-looking image thumbnail is a browse view, and the scene percentage describes the whole scene.",
+        "openGaps": "The local QA status and a same-date comparison at the seam remain unknown.",
+        "actionAndApproval": "The technician records the exception and proposes a named comparison input. The QA lead authorizes any manifest change and asks the technician to issue the corrected inventory."
+      },
+      {
+        "stage": "Test the proposed change",
+        "roleLabel": "Remote Sensing Scientists and Technologists",
+        "tone": "roleA",
+        "verifiedFacts": "One section of the image contains apparently usable evidence. The image join remains a plausible competing explanation for the line across the wetland.",
+        "openGaps": "The conclusion depends on confirmed local visibility and a comparison the science reviewer accepts for that part of the wetland.",
+        "actionAndApproval": "The scientist proposes geographically limited wording with a validation requirement. The science reviewer decides what can be shared and which area remains unassessed."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the exception",
+    "recoveryAcceptanceCriteria": "The updated package names the comparison scene and its acquisition and processing dates, shows usable local coverage or explicitly records missing coverage, and lets a second reader reopen the affected portion. Only the project’s science reviewer can accept a change statement at that extent.",
+    "defenseLayerNote": "Log separately whether the input was accepted and whether the interpretation was approved. A fully reproducible input package can still be insufficient for the claim the requester wanted."
+  },
+  "payAndCerts": {
+    "title": "Pay, project ownership and credentials",
+    "summary": "The wage references come from two larger occupations. A science title, a certification and the authority to release an interpretation each answer a different hiring question.",
+    "salaryHeading": "National pay and your five-year cash flow",
+    "salaryBody": "The May 2025 U.S. technician-group P90 of $102,690 exceeds the scientist-group P25 of $86,620, even though the broader scientist group has the higher median. National BLS OEWS annual P10, P25, P50, P75 and P90 are $67,000, $86,620, $122,570, $161,890 and $195,190 for Physical Scientists, All Other (19-2099), and $39,000, $48,030, $62,280, $79,780 and $102,690 for Life, Physical, and Social Science Technicians, All Other (19-4099). Both are wider residual groups and cover different sets of jobs beyond remote sensing. All figures are in U.S. dollars for the same national release, measuring covered employee gross straight-time wages and excluding overtime premiums and benefits. There are no separate remote-sensing specialty estimates in these rows. Subtracting the medians would describe these broad groups only.\n\nBase salary, hourly pay, approved extra hours, benefits and contract length can make two postings in one city economically different. Science roles may put weight on method design and sponsored-project deliverables. Production work may pay for shift coverage, timely batch delivery or supervised specialization if those terms are in the offer. Record the difference between a guaranteed amount and a discretionary payment. Ask whether the position is funded for the whole year and who carries the cost when a project stops. Compare the intake workload, analysis responsibility and chances to move onto validation work rather than counting the word analyst in the title.\n\nCompare the first five years after today, including years in school or in paid work. Start with an education offer’s net tuition after grants, then add fees, living-cost differences, loan interest and hours you cannot work. An imagery production job with paid time can bring earnings forward. A degree path can buy access to hiring filters and deeper methods coursework, with no guaranteed salary or start date. For each offer, use the same metro, hours, start date and review cycle. Keep bonuses and extra hours as scenarios. Track the opening balance, borrowing and guaranteed income year by year to see how long a later pay step would have to last to offset a longer unpaid start.",
+    "certs": [
+      {
+        "name": "ASPRS remote sensing credentials",
+        "officialScope": "The American Society for Photogrammetry and Remote Sensing offers voluntary remote sensing credentials at scientist and technologist levels. Published guidance sets requirements for documenting experience and qualifying for an exam.",
+        "workplaceBoundary": "The credential can help match experience to a contract or an employer’s job level. Hiring and project review follow the employer’s own criteria. Legal survey authority comes from the relevant state framework.",
+        "verificationTips": "Read the scientist and technologist descriptions. Ask whether the employer recognizes a particular credential or mainly wants an inspectable work sample.",
+        "officialLinks": [
+          {
+            "label": "ASPRS certification manual",
+            "href": "https://www.asprs.org/wp-content/uploads/2025/01/ASPRS_Certification_Manual_2025-01-08.pdf#page=4"
+          },
+          {
+            "label": "ASPRS Certification Program",
+            "href": "https://www.asprs.org/certification"
+          }
+        ]
+      },
+      {
+        "name": "California land surveying scope",
+        "officialScope": "California’s Board publishes the Professional Land Surveyors’ Act. Its regulated scope includes certain determinations using photogrammetry and specifies direct supervision for subordinate work.",
+        "workplaceBoundary": "For a California project whose client requests legally accountable measurements for a survey deliverable, route the work through the supervising qualified professional. An internal land-cover study can have a separate scientific review role.",
+        "verificationTips": "Identify the promised deliverable and verify the signer or supervisor through the state board if the team offers regulated survey work.",
+        "officialLinks": [
+          {
+            "label": "California 2026 Professional Land Surveyors’ Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pls_act.pdf",
+            "note": "Sections 8705, 8726 and 8727 scope and supervision."
+          }
+        ]
+      },
+      {
+        "name": "Texas professional surveying",
+        "officialScope": "Texas defines professional surveying and sets registration and practice boundaries. Its rules address supervision, end-product control and use of a seal on professional surveying work.",
+        "workplaceBoundary": "For a Texas boundary deliverable, identify the registered professional in control of the end product. A technical employee can help prepare evidence under direct supervision. A project lead’s acceptance of an imagery analysis is another review.",
+        "verificationTips": "Ask who reviews and seals the specific package when required and which parts of the job are analysis support under that person’s supervision.",
+        "officialLinks": [
+          {
+            "label": "Texas Occupations Code, Chapter 1071",
+            "href": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1071.htm",
+            "note": "Sections 1071.002, .251 and .351."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Bring concrete questions to the offer call",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Work examples",
+        "question": "Can you show an anonymous methods memo and image delivery package and identify which one I’d own by my first review?"
+      },
+      {
+        "label": "Funding and review",
+        "question": "What months are already funded, which compensation comes from the base rate and when can the job grade be reconsidered?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Try the work and assess the way it is assigned",
+    "summary": "Pick the activities you want to do often, then inspect the conditions separately. An appealing validation question can come with a review schedule that you would rather avoid.",
+    "skillsHeading": "Skills you want to practice",
+    "skillsOptions": [
+      {
+        "id": "option-0",
+        "label": "Disprove an image explanation",
+        "summary": "Write what you would need to find before calling an observed bright edge real change. Identify at least one pattern that could arise from scene timing or acquisition conditions.",
+        "interviewQuestions": [
+          "Could I see a project where a validation result narrowed the original claim?"
+        ]
+      },
+      {
+        "id": "option-1",
+        "label": "Document an input exception",
+        "summary": "Take a source identifier apart and return a short log another person can connect to an exported map. Include the record you couldn’t confirm.",
+        "interviewQuestions": [
+          "Does QA own documented holds for inconsistent products, and what does the reviewer need to lift one?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "label": "Explain why an exclusion matters",
+        "summary": "Describe the consequence of withholding a feature near a scene edge. Give the reviewer a plain-language description of the map area where a finding remains supportable.",
+        "interviewQuestions": [
+          "Who writes the method limitation a nontechnical customer sees?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you’re willing to accept",
+    "conditionsOptions": [
+      {
+        "id": "option-0",
+        "label": "Long review and revision loops",
+        "summary": "A defensible result can survive several cycles of disagreement over what it means and how it should be used. Consider whether you want to keep answering the same concern from different decision-makers.",
+        "interviewQuestions": [
+          "How many teams review an interpretation before it can be cited externally?"
+        ]
+      },
+      {
+        "id": "option-1",
+        "label": "Batch work and screen time",
+        "summary": "Reading scene IDs and following exceptions across versions rewards attention through repetitive work. Ask whether the position spends a whole shift on intake during collection peaks.",
+        "interviewQuestions": [
+          "What months or events create the largest input queues?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "label": "Fixed-term project exposure",
+        "summary": "A research grant or project production contract can put a clear finish date on the work. Ask whether the team can move people between deliverables or contracts and when they decide.",
+        "interviewQuestions": [
+          "Does the position continue if this study or imagery contract ends?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "If a bright image seam is the biggest apparent change, who proposes the test that would distinguish a scene artifact from change on the ground?",
+      "When someone questions a mosaic, which scene IDs, processing settings and exception records would I be expected to reconstruct myself?"
+    ],
+    "crossTrackNote": "You may prefer the scientific questions and the technician’s rhythm. Keep both observations and compare actual job assignments before selecting a track.",
+    "offlinePrintHint": "Keep a paper copy of the questions you selected and add the answer or artifact you receive."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a Landsat seam",
+    "summary": "Choose one five-minute track. Use this desk card on paper and leave the samples hidden.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "USGS LandsatLook 2.0 guide",
+        "href": "https://landsatlook.usgs.gov/assets/documents/LandsatLook_2.0_User_Guide.pdf#page=24"
+      },
+      {
+        "label": "USGS Collection 2 QA bands",
+        "href": "https://www.usgs.gov/landsat-missions/landsat-collection-2-quality-assessment-bands"
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Public fields: The LandsatLook examples use Product ID, Date and Scene Cloud Cover. In Landsat 8–9 QA_PIXEL the cloud and cloud shadow flags are bits 3 and 4. "
+      },
+      {
+        "text": "Review packet Q6: West scene W was acquired August 9 and has 0.49% scene cloud cover. East scene E was acquired August 16 and has 22.63% scene cloud cover. Both are Level-2 Collection 2 T1. The straight color edge matches the join. Only W has a local QA excerpt: W shows no high-confidence cloud or cloud shadow at the reviewed point. E’s local QA and a date-matched pair for the seam are missing. "
+      },
+      {
+        "text": "Deadline: 2 p.m. for the internal briefing packet. Permissions: The science lead approves interpretation. The QA lead approves manifest changes. The scientist writes the decision note. The technician prepares any amended manifest after approval."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Decide what can be said",
+      "instruction": "Write a briefing note stating what the seam supports and what evidence the science lead needs."
+    },
+    "taskB": {
+      "title": "Track B · Prepare the source record",
+      "instruction": "Write an exception entry giving separate W and E records and a manifest revision gate."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Record Q6, the 2 p.m. briefing deadline and E’s missing local QA and the missing date-matched pair.",
+      "Common: Name both leads and both preparers. Keep the proposed release and manifest decisions separate.",
+      "Track A: Explain why the join and scene-wide percentages cannot establish wetland change.",
+      "Track A: Require local QA and a comparable same-date comparison spanning the seam before proposing a change statement.",
+      "Track B: List W August 9 at 0.49% and E August 16 at 22.63%, and distinguish W’s point-level QA from E’s unresolved status.",
+      "Track B: Hold E for the comparison and give the QA lead the retrievable QA and scene record needed for a revised manifest."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Q6, 2 p.m. internal briefing. E’s local QA and a date-matched pair are missing. The line matches the join. Scene-wide percentages describe whole images and can’t establish wetland change at the seam. I would describe an unresolved image contrast. Before proposing a change statement, I need the local QA and a comparable same-date view spanning both sides, for the science lead to assess. The scientist writes this note and the science lead approves any interpretation. The technician prepares an amended manifest only after the QA lead approves the change.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Q6, 2 p.m. internal briefing. W: August 9, 0.49% scene cloud and a point check with neither high-confidence flag. E: August 16, 22.63% scene cloud and missing local QA. The date-matched pair is missing. Hold E for this comparison. Give the QA lead a retrievable local QA excerpt and the matching source record for any proposed revision. The QA lead approves the change and the technician prepares the amended manifest. The scientist writes the separate decision note and the science lead approves any interpretation."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Pick the next step that helps you tell whether your interest is in defending an interpretation, building the imagery record or working on both in a specific opening.",
+    "profileLinksLabel": "Read the individual job profiles",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Use this if the two jobs both sound plausible and you want language for the activities you prefer. Focus on the kinds of work you would seek out without an assignment.",
+        "purposeHint": "Start with interests",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-test",
+        "badge": "Check work preferences",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Test",
+        "description": "Use this if the tasks appeal to you but the review cadence, schedule or work setting may change your decision. Identify the conditions you would need to do the work consistently.",
+        "purposeHint": "Check work conditions",
+        "ctaLabel": "Explore work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Career Comparison",
+        "description": "Use this if a different role came up in your search. Put that role next to your current favorite and compare the outputs you would be accountable for.",
+        "purposeHint": "Compare a different pair",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record an action",
+        "meta": "Exploration worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Use this if you already know which employer or job to investigate. Record the posting, one concrete question and the evidence that would help you decide.",
+        "purposeHint": "Record the next conversation",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinks": [
+      {
+        "label": "Remote Sensing Scientists and Technologists",
+        "href": "/en/career/jobs/remote-sensing-scientists-and-technologists"
+      },
+      {
+        "label": "Remote Sensing Technicians",
+        "href": "/en/career/jobs/remote-sensing-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "titles",
+      "question": "How can I tell whether an analyst opening is actually the science track?",
+      "answer": "Look for a deliverable that requires choosing or validating a method. A posting that asks you to rerun a supplied model, resolve scene conflicts and maintain the imagery log is describing production responsibility. Ask for a recent example where the posted role decided what a pattern could mean and another example where it checked the inputs for someone else’s analysis. The answers will help you separate the use of the word analyst from decision authority."
+    },
+    {
+      "id": "evidence",
+      "question": "Does a lower scene cloud percentage make it the better image?",
+      "answer": "Use scene cloud cover to screen candidates. For a small study area, check local visibility and relevant pixel QA before choosing what to compare. A mostly clear scene can still cover the wetland with a cloud or shadow, and a scene with a high percentage can contain usable evidence in one accessible corner. Include the area's scale and any missing pixels when describing why an input made it through review."
+    },
+    {
+      "id": "pay",
+      "question": "How can I spot a job with little responsibility for the stated pay?",
+      "answer": "Check whether the written amount is fixed base pay, hourly pay or contingent pay such as eligible extra shifts or a project bonus. For the next pay level, look for evidence that the employer evaluates method ownership, reproducible QA or approval-ready handoffs. Ask for an anonymized first-month work sample. If all junior staff do is rename files, and someone else handles every exception, the role may offer little development in either track. Compare same-city offers using guaranteed hours, project duration, paid tuition, retirement contributions and review timing. Model variable earnings separately."
+    },
+    {
+      "id": "legal",
+      "question": "Can a remote sensing credential qualify me to sign a land survey?",
+      "answer": "Verify the state’s regulated scope and the actual deliverable before counting on any signing authority. In California, the act describes photogrammetric work in its practice definition and identifies subordinate work under direct supervision. In Texas, a professional survey deliverable has specific registration, supervision and seal rules. An ASPRS certification can describe experience and skill. A prospective employer should name the credential and person that the client and state expect for the work promised."
+    },
+    {
+      "id": "entry",
+      "question": "What can I show if all my experience is in a GIS class?",
+      "answer": "Show the part you can make independently reproducible. For a production interview, include where the source came from and an exception you found. For a science interview, explain the decision your comparison supports, the evidence that would change it and what the source cannot resolve. Pick a small public example with labeled sources. A modest browser export and a clean audit trail give the interviewer a better artifact to discuss than a large map with no named inputs."
+    },
+    {
+      "id": "ai",
+      "question": "What can 2026 AI and software automation do for image QA?",
+      "answer": "Use rule-based tools to extract defined QA bits and tabulate flagged observations. The USGS Landsat QA ArcGIS toolbox documents extracting and classifying flags. A generative assistant can draft an exception note from a checked register, but a person must match the note to the original product and verify local visibility, comparison design and permitted release wording. Record the product and rule version alongside any automated output you reuse. Pixel flags answer narrower questions than a causal statement about a wetland."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "role",
+      "title": "Occupation scope and U.S. national pay",
+      "links": [
+        {
+          "label": "O*NET remote sensing scientists and technologists",
+          "href": "https://www.onetonline.org/link/summary/19-2099.01"
+        },
+        {
+          "label": "O*NET remote sensing technicians",
+          "href": "https://www.onetonline.org/link/details/19-4099.03"
+        },
+        {
+          "label": "O*NET scientific remote sensing wage mapping",
+          "href": "https://www.onetonline.org/link/localwages/19-2099.01"
+        },
+        {
+          "label": "O*NET technical remote sensing wage mapping",
+          "href": "https://www.onetonline.org/link/localwages/19-4099.03"
+        },
+        {
+          "label": "BLS May 2025 OEWS Survey Methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "BLS Percentile Wages",
+          "href": "https://www.bls.gov/oes/oes_perc.htm"
+        },
+        {
+          "label": "Federal Student Aid, evaluating offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    },
+    {
+      "id": "image",
+      "title": "Public Landsat inputs and QA",
+      "links": [
+        {
+          "label": "USGS LandsatLook 2.0 guide",
+          "href": "https://landsatlook.usgs.gov/assets/documents/LandsatLook_2.0_User_Guide.pdf#page=24",
+          "note": "Figures 25–27, metadata table, metadata viewer and input scenes."
+        },
+        {
+          "label": "USGS Collection 2 Data Dictionary",
+          "href": "https://www.usgs.gov/centers/eros/science/landsat-collection-2-data-dictionary",
+          "note": "See Landsat Product Identifier L2 and Date Acquired."
+        },
+        {
+          "label": "USGS Landsat Collection 2",
+          "href": "https://www.usgs.gov/landsat-missions/landsat-collection-2"
+        },
+        {
+          "label": "USGS Collection 2 Level-2 Science Products",
+          "href": "https://www.usgs.gov/landsat-missions/landsat-collection-2-level-2-science-products"
+        },
+        {
+          "label": "USGS Collection 2 QA bands",
+          "href": "https://www.usgs.gov/landsat-missions/landsat-collection-2-quality-assessment-bands",
+          "note": "Use the Landsat 8–9 QA_PIXEL bit table."
+        },
+        {
+          "label": "USGS Collection 2 known issues",
+          "href": "https://www.usgs.gov/landsat-missions/landsat-collection-2-known-issues",
+          "note": "Landsat 8–9 surface reflectance cloud-edge NoData issue."
+        },
+        {
+          "label": "USGS Landsat QA ArcGIS Toolbox",
+          "href": "https://www.usgs.gov/landsat-missions/landsat-quality-assessment-arcgis-toolbox"
+        }
+      ]
+    },
+    {
+      "id": "state",
+      "title": "Professional boundaries",
+      "links": [
+        {
+          "label": "California 2026 Professional Land Surveyors’ Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pls_act.pdf",
+          "note": "Sections 8705, 8726 and 8727 scope and supervision."
+        },
+        {
+          "label": "Texas Occupations Code, Chapter 1071",
+          "href": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1071.htm",
+          "note": "Sections 1071.002, .251 and .351."
+        },
+        {
+          "label": "ASPRS certification manual",
+          "href": "https://www.asprs.org/wp-content/uploads/2025/01/ASPRS_Certification_Manual_2025-01-08.pdf#page=4"
+        },
+        {
+          "label": "ASPRS Certification Program",
+          "href": "https://www.asprs.org/certification"
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Portfolio materials",
+      "links": [
+        {
+          "label": "USGS LandsatLook 2.0 guide",
+          "href": "https://landsatlook.usgs.gov/assets/documents/LandsatLook_2.0_User_Guide.pdf#page=24",
+          "note": "Figures 25–27, metadata table, metadata viewer and input scenes."
+        },
+        {
+          "label": "USGS Collection 2 QA bands",
+          "href": "https://www.usgs.gov/landsat-missions/landsat-collection-2-quality-assessment-bands",
+          "note": "Use the Landsat 8–9 QA_PIXEL bit table."
+        },
+        {
+          "label": "USGS Collection 2 known issues",
+          "href": "https://www.usgs.gov/landsat-missions/landsat-collection-2-known-issues",
+          "note": "Landsat 8–9 surface reflectance cloud-edge NoData issue."
+        },
+        {
+          "label": "USGS Collection 2 Data Dictionary",
+          "href": "https://www.usgs.gov/centers/eros/science/landsat-collection-2-data-dictionary",
+          "note": "See Landsat Product Identifier L2 and Date Acquired."
+        },
+        {
+          "label": "USGS Collection 2 Level-2 Science Products",
+          "href": "https://www.usgs.gov/landsat-missions/landsat-collection-2-level-2-science-products"
+        }
+      ],
+      "requiresPlugin": "thirtyDay"
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Four weeks of imagery evidence work",
+    "summary": "Use public originals and an offline document or spreadsheet. Each week produces a separate artifact a reviewer can open and check. Keep any map interpretation within a public teaching exercise.",
+    "tracks": [
+      {
+        "id": "portfolio-0",
+        "title": "Remote Sensing Scientists and Technologists",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 · Compare observation windows",
+            "deliverable": "Use the LandsatLook guide Figure 25. Copy the two surface-reflectance rows for paths/rows 042/035 and 043/035. Write a short note explaining why August 22 and August 29 observations confound a claim of same-day change. Pass when another reader can trace both dates and the affected scope to Figure 25."
+          },
+          {
+            "weekLabel": "Week 2 · Design a QA sensitivity check",
+            "deliverable": "Use the Landsat 8–9 QA_PIXEL table. On a paper grid label four synthetic cells clear, fill, dilated cloud and high-confidence shadow. Compare a cloud-only rule with a strict four-cell inclusion rule you declare. Pass with an inclusion list for both rules and one consequence for the claim."
+          },
+          {
+            "weekLabel": "Week 3 · Bound a caveat",
+            "deliverable": "Use the USGS Known Issues section on cloud-edge NoData for Landsat 8–9 surface reflectance. Draft a limitations paragraph and a note distinguishing a recorded NoData gap from a supported finding of no change. Pass with separate conditional language for the two cases."
+          },
+          {
+            "weekLabel": "Week 4 · Specify review criteria",
+            "deliverable": "Use the USGS Data Dictionary headings Date Acquired, Date Product Generated L2 and Data Type L2. Write three acceptance rules for a proposed two-date Level-2 science comparison and mark which would force a restricted conclusion. Pass if each rule cites a field and a concrete hold condition."
+          }
+        ]
+      },
+      {
+        "id": "portfolio-1",
+        "title": "Remote Sensing Technicians",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 · Inventory an export",
+            "deliverable": "Use guide Figure 27. Catalog the four August 16 rows for 043/034 and 043/035. Pass with four rows that keep SR and ST labels separate, retain the two distinct cloud cover values and match each product to its path and row."
+          },
+          {
+            "weekLabel": "Week 2 · Write a field glossary",
+            "deliverable": "Use Figure 26 of the guide and the USGS Data Dictionary’s Landsat Product Identifier L2 section. Annotate the product ID in Figure 26 by component and name three metadata sections shown in the screenshot. Pass if someone can point to both the acquisition and processing dates and find all three sections."
+          },
+          {
+            "weekLabel": "Week 3 · Draft a QA legend",
+            "deliverable": "Use the USGS QA bands page, Landsat 8–9 QA_PIXEL bit table. Build a one-page legend for bits 0, 1, 3 and 4 with both meanings for each bit. Pass if someone can distinguish fill from high-confidence cloud and trace every label to the table."
+          },
+          {
+            "weekLabel": "Week 4 · Hand back a corrected archive index",
+            "deliverable": "Use Figure 25’s 042/035 ST and SR records and the Level-2 Science Products page. Assume the two labels were swapped in a practice index. Write the corrected two rows and a revision trail. Pass when both original and corrected labels remain visible and each product suffix is matched to the right product family."
+          }
+        ]
+      }
+    ]
+  }
+}

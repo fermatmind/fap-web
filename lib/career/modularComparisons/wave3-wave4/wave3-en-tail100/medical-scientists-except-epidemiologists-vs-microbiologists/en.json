@@ -1,0 +1,611 @@
+{
+  "pairId": "medical-scientists-except-epidemiologists-vs-microbiologists",
+  "locale": "en",
+  "title": "Medical Scientists vs. Microbiologists: Which Evidence Can Support a Four-Week Health Claim?",
+  "description": "Compare medical research and microbiology by evidence scope, work settings, U.S. salary, preparation and a short exercise with two summaries.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A study team has four weeks of participant questionnaires and a microbiology summary from the first week. The medical scientist asks what the questionnaires measure and whether they support the proposed health conclusion. The microbiologist checks what the second report represents and which weeks it actually covers. Choose medical science if you want to define a question about health and defend the evidence that answers it. Choose microbiology if you want to specialize in evidence about microorganisms across research, environmental monitoring or quality work. On a shared study, one job can lead the health question while the other keeps the microbial interpretation within what was observed.",
+    "roleA": {
+      "badgeTitle": "Medical Scientists",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Medical Research Scientist, Research Scientist",
+      "keywords": "Primary outcome, study protocol, research interpretation"
+    },
+    "roleB": {
+      "badgeTitle": "Microbiologists",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Microbiologist, Research Microbiologist",
+      "keywords": "Reference period, data validation, microbial evidence"
+    },
+    "interviewBoundaryTitle": "Ask who owns the work",
+    "interviewBoundaryQuestions": [
+      "Which outcomes, study decisions or publications would I help shape here?",
+      "Which evidence reviews and scope statements would I own, and who approves the final interpretation?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe work interests. Use them to choose activities to explore. Qualifications and job performance depend on other evidence."
+  },
+  "topology": {
+    "title": "Match the claim to its evidence window",
+    "summary": "The two teams can write about the same project without having measured the same thing or measured it across the same dates.",
+    "ariaLabel": "Match the claim to its evidence window",
+    "leftZoneTitle": "Medical Scientists",
+    "leftSteps": [
+      {
+        "title": "Define the outcome",
+        "detail": "Identify the primary outcome, population and time frame in the approved study protocol."
+      },
+      {
+        "title": "Check the research record",
+        "detail": "Trace questionnaire wording, response records and any change in measurement to the data dictionary."
+      },
+      {
+        "title": "Set the claim boundary",
+        "detail": "Decide what the health data support and send the proposed interpretation to the study lead for review."
+      }
+    ],
+    "centerZoneTitle": "Separate records with shared metadata",
+    "upperBridge": {
+      "title": "What the scientist needs",
+      "line1": "Receive the microbial summary’s coverage period, unit and authorized use.",
+      "line2": "A scope statement prevents a week-one record from silently standing for four weeks."
+    },
+    "lowerBridge": {
+      "title": "What the microbiologist needs",
+      "line1": "Receive the planned comparison and patient or cohort definition only as permitted.",
+      "line2": "Return a limitation if the scopes do not line up."
+    },
+    "rightZoneTitle": "Microbiologists",
+    "rightSteps": [
+      {
+        "title": "Identify the evidence",
+        "detail": "Confirm the source, version, reference period and intended purpose of the summary."
+      },
+      {
+        "title": "Verify that it fits",
+        "detail": "Apply the project’s data validation and usability criteria. Mark absent periods as unavailable."
+      },
+      {
+        "title": "Document a bounded conclusion",
+        "detail": "Report microbial evidence within its supported dates and units. Submit any broader comparison to the appropriate team lead."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "Start by asking which evidence you would be responsible for. Then compare preparation and work conditions. The same title can appear in a university, government office or industry team with different assignments.",
+    "roleAColumn": "Medical Scientists",
+    "roleBColumn": "Microbiologists",
+    "expandButtonLabel": "Show Settings and specialties and Career change",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "A study design, outcome definition, analysis interpretation, report or article tied to a health question. A useful deliverable states who was studied, what was measured and the limits of the result.",
+        "roleB": "A microbial evidence summary, project report or quality finding with established provenance and scope. It may describe a defined period or investigate whether records support a result in a specific setting.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Tools and documents",
+        "roleA": "A protocol, outcome definitions, study record, data dictionary, versioned tables and analysis notes. A data management and sharing plan can state how data will be described and shared for applicable NIH research.",
+        "roleB": "A quality plan, verification notes, source metadata, versioned observations and review history. EPA’s quality assurance project plan (QAPP) materials give relevant environmental programs a way to organize data requirements and usability checks.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Authority and review",
+        "roleA": "A medical scientist can design or interpret research under the project’s plan. The study lead or institution determines who can approve changes and release a report. Human-subjects oversight can also apply depending on the work.",
+        "roleB": "A microbiologist can explain what the evidence supports and recommend a reporting decision. The appropriate research, quality or regulatory authority decides release for that setting. Microbiological expertise does not confer patient-care authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Setting and trade-offs",
+        "roleA": "A medical research project can follow grant milestones, study reviews and revision cycles. Months of preparation can end in a result too uncertain to support the intended claim. Ask how the team balances original research, routine coordination and writing.",
+        "roleB": "Monitoring, regulatory work and academic research can each set a different pace. You may need to reconcile repeated reporting differences long after a project deadline is set. Ask what proportion of the job involves interpretation, quality records or laboratory duties.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Education and first role",
+        "roleA": "BLS describes a doctoral or professional degree as typical. Some positions accept a master’s with experience. Careers can start in research support or training positions whose responsibilities are narrower than those of an independent scientist.",
+        "roleB": "BLS describes a bachelor’s degree in microbiology or a related field as typical. Some employers prefer graduate work. Identify whether the role expects you to support a project or independently lead research or interpretation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Settings and specialties",
+        "roleA": "U.S. academic medical centers, universities and industry can all host medical research. A team studying the experience of a condition uses different evidence and deadlines from a team assessing a program’s outcomes.",
+        "roleB": "Universities, manufacturers, public agencies and environmental programs can use microbiological expertise. A position focused on regulatory submissions asks different questions from a research position evaluating a conceptual hypothesis.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Career change",
+        "roleA": "A medical scientist can bring study design and interpretation to a microbiology role. Add the discipline knowledge needed to evaluate the sources and describe what microbial data represent in the target field.",
+        "roleB": "A microbiologist can bring evidence quality and interpretation into health research. Add patient or population outcome definitions, study methods and writing for a clinical audience. Discuss which experience the hiring team wants to see.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two summaries with different coverage",
+    "summary": "A mock project reviews a four-week questionnaire and a supplied evidence summary. The question is whether the team can describe a relationship across the entire period.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "The questionnaire covers four weeks. The microbial exhibit explicitly covers week one and gives no later records. Both sources can be accurate while supporting different statements.",
+    "triggerCaveat": "The scenario provides documents and aggregate counts only. The project’s named approval roles are part of the exercise.",
+    "rows": [
+      {
+        "stage": "State the health outcome",
+        "roleLabel": "Medical scientist",
+        "tone": "roleA",
+        "verifiedFacts": "The questionnaire scope covers four weeks and its outcome is defined in the study notes.",
+        "openGaps": "The records do not demonstrate a four-week relationship with the separate exhibit.",
+        "actionAndApproval": "Write the supported questionnaire finding and put the proposed relationship claim on hold. Send the revised interpretation to the study lead."
+      },
+      {
+        "stage": "Audit the evidence window",
+        "roleLabel": "Microbiologist",
+        "tone": "roleB",
+        "verifiedFacts": "The exhibit reports microbial evidence only for week one.",
+        "openGaps": "There is no record for later weeks and no row-level linkage in the packet.",
+        "actionAndApproval": "Document the reference period, unit and missing coverage. Return the scope note to the project lead and preserve the original exhibit."
+      },
+      {
+        "stage": "Review the report",
+        "roleLabel": "Study and evidence leads",
+        "tone": "roleB",
+        "verifiedFacts": "Each document can support a separate scoped statement.",
+        "openGaps": "An across-period relationship would require matched evidence with permission and appropriate study design.",
+        "actionAndApproval": "The project reviewers confirm that both statements retain their dates and units. Any later comparison requires separately approved data and analysis."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Make both scopes easy to find",
+    "recoveryAcceptanceCriteria": "The report states the health observation period beside its result. It states the microbial summary’s period beside that result. The reviewers can locate the source definition and reproduce each quoted count.",
+    "defenseLayerNote": "Recording that a week has no evidence is different from recording that it had no events. The distinction can prevent a polished report from making a claim neither dataset supports."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "The national wage rows cover both job categories directly. Employer sector, appointment stage and the timing of paid training can still change an offer substantially.",
+    "salaryHeading": "What the U.S. wage figures measure",
+    "salaryBody": "The published employee wage ranges overlap. May 2025 U.S. OEWS annual p10, p25, p50, p75 and p90 for Medical Scientists, Except Epidemiologists (19-1042) were $64,800, $79,840, $103,410, $139,380 and $177,780. For Microbiologists (19-1022) they were $54,670, $67,100, $87,990, $122,350 and $150,000. Both are exact same-period U.S. gross straight-time wage rows for covered employees. They exclude overtime premiums and benefits. Subtracting the medians describes a $15,420 difference between employee distributions. It does not estimate the return to a degree or predict two job offers.\n\nUniversity and government jobs can use salaried appointments or pay grades. Industry jobs may add variable pay to a base. A stipend can fund a training period with different terms from employment. Compare how the agreement sets duration, review, pay dates, ownership of deliverables and eligibility for benefits.\n\nLay out five calendar years, entering net tuition after aid, any loan costs, paid research time, employment start and lost income in the appropriate year. At the same city and comparable level, compare guaranteed base cash and paid months before adding variable amounts. Test the case where a short contract ends without renewal.",
+    "certs": [
+      {
+        "name": "Research degrees",
+        "officialScope": "BLS describes usual preparation for both occupational categories. A doctoral or professional degree is typical for medical scientists and a bachelor’s is typical for microbiologists.",
+        "workplaceBoundary": "A specific employer can seek different preparation and experience. The degree is distinct from project permissions and any clinical credential.",
+        "verificationTips": "Check the actual vacancy and whether it calls for independent research, technical work or regulatory review.",
+        "officialLinks": [
+          {
+            "label": "BLS medical scientist entry",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/medical-scientists.htm"
+          },
+          {
+            "label": "BLS microbiologist entry",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/microbiologists.htm"
+          }
+        ]
+      },
+      {
+        "name": "Study approval and access",
+        "officialScope": "The U.S. HHS regulations address covered work with human subjects. NIH data expectations concern applicable funded projects.",
+        "workplaceBoundary": "Approvals, exemptions and data access depend on the actual project and institution. A research title or a completed course does not establish review authority.",
+        "verificationTips": "Clarify the approved use, data steward and roles permitted to interpret or share records.",
+        "officialLinks": [
+          {
+            "label": "HHS human-subjects rules",
+            "href": "https://www.hhs.gov/ohrp/regulations-and-policy/regulations/45-cfr-46/index.html"
+          },
+          {
+            "label": "NIH Data Management and Sharing Policy",
+            "href": "https://grants.nih.gov/grants/guide/notice-files/not-od-21-013.html"
+          }
+        ]
+      },
+      {
+        "name": "Work in regulated clinical settings",
+        "officialScope": "Certain assigned patient-testing duties follow separate facility and personnel rules. California and New York publish their own pathways for clinical personnel.",
+        "workplaceBoundary": "Neither research job label establishes authority to report results for patient care. A role focused on research or project interpretation has its own authorization.",
+        "verificationTips": "Ask whether the posting includes patient testing and check the precise state and role requirements if it does.",
+        "officialLinks": [
+          {
+            "label": "California CDPH clinical license",
+            "href": "https://www.cdph.ca.gov/Programs/OSPHLD/LFS/Pages/CLS.aspx"
+          },
+          {
+            "label": "New York laboratory technologist license",
+            "href": "https://www.op.nysed.gov/professions/clinical-laboratory-technologists/full-license-requirements"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to check before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Work product",
+        "question": "What kind of analysis or review would I own in my first project?"
+      },
+      {
+        "label": "Funding runway",
+        "question": "When do paid duties begin, and which period is already funded?"
+      },
+      {
+        "label": "Level review",
+        "question": "Which responsibilities distinguish this level from the next?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolio",
+    "title": "Four weeks with public documents and synthetic evidence",
+    "summary": "Build separate health-research and evidence-quality portfolios. Use the guides to understand record structure without working on samples or private records.",
+    "tracks": [
+      {
+        "id": "plan-1",
+        "title": "Medical science track",
+        "badge": "Outcome and interpretation",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use a public study record to identify a primary outcome and observation period. Explain why a different time window would answer a different question."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a small synthetic data dictionary with timing and missing-value definitions. Ask a second reader to classify five invented rows using only the dictionary."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a mock data management and sharing outline using NIH headings. State which records could be shared and what constraints affect the decision."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a one-page research interpretation from a synthetic summary. Ask a reviewer to flag any claim whose population, date range or outcome cannot be located in the table."
+          }
+        ]
+      },
+      {
+        "id": "plan-2",
+        "title": "Microbiology track",
+        "badge": "Provenance and usable scope",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read EPA’s project quality overview and write a scope card for an invented monitoring report. Include reporting date, intended use and one unsupported inference."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a short version history for two synthetic submissions. Attach a source identifier to each entry and explain how someone can reproduce the status change."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build a table that distinguishes recorded evidence, absent data and data excluded by the stated quality rule. Have a reviewer identify each independently."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a one-page quality note for an imagined oversight team. Include the supported time period, limitation, authorized next reviewer and one clear criterion for completion."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Choose which work to practice",
+    "summary": "Use the checklist to choose an artifact. Check schedule and project terms separately when evaluating a vacancy.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Define an outcome",
+        "summary": "State what evidence would answer a specific health question.",
+        "interviewQuestions": [
+          "Which study decisions can I propose or own?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Verify scope",
+        "summary": "Check a date, source and measurement label before combining records.",
+        "interviewQuestions": [
+          "What makes a scope issue serious enough to stop a report?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Give a reviewer an actionable note",
+        "summary": "Make the uncertainty, owner and next decision easy to find.",
+        "interviewQuestions": [
+          "Who responds when the source records conflict?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Long projects",
+        "summary": "Know how much work is covered by a current appointment.",
+        "interviewQuestions": [
+          "When does this project expect its next funding or staffing decision?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Time in review",
+        "summary": "Check how much work changes after a disagreement or new evidence.",
+        "interviewQuestions": [
+          "How is effort divided among project work, review and writing?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Ownership",
+        "summary": "Separate independent interpretation from routine record processing.",
+        "interviewQuestions": [
+          "Which decision would I be expected to defend in a review?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which outcomes, study decisions or publications would I help shape here?",
+      "Which evidence reviews and scope statements would I own, and who approves the final interpretation?"
+    ],
+    "crossTrackNote": "A strong interest in both roles is compatible with preferring one institution’s hours or path to independence.",
+    "offlinePrintHint": "Save one public report or work sample so you can ask about concrete review work."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with two reporting windows",
+    "summary": "Choose either track. Read for a minute, draft a short review note in three, and check it for a minute. The public sources illustrate study and data verification records. Both inputs below are synthetic and complete for this exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "The study lead’s record says that 12 of 20 respondents reported improved everyday comfort across weeks 1–4. This questionnaire outcome is a reported experience. The report is descriptive and contains no evidence of a cause. The study lead reviews health-outcome language."
+      },
+      {
+        "text": "Exhibit M records eight reviewed microbial observations from week 1 only. It gives no observations for weeks 2–4 and no link between exhibits and individual questionnaire responses. The microbiology reviewer can verify the dates and scope. The project lead approves conclusions across reports."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "ClinicalTrials.gov study record guide",
+        "href": "https://clinicaltrials.gov/study-basics/how-to-read-study-record"
+      },
+      {
+        "label": "EPA verification and validation overview",
+        "href": "https://www.epa.gov/choose-fish-and-shellfish-wisely/data-verification-reporting-and-validation"
+      }
+    ],
+    "taskA": {
+      "title": "A. Review the health claim",
+      "instruction": "Report the questionnaire outcome with its time window and denominator. Decide whether the combined evidence can support a four-week relationship. Name who reviews the wording."
+    },
+    "taskB": {
+      "title": "B. Review the evidence scope",
+      "instruction": "Annotate Exhibit M with its count and covered week. Explain what later weeks and a connection to the questionnaire would require before the project could support a broader claim."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass by meeting every Common check and every check for your selected track.",
+    "rubricItems": [
+      "Common: State that the questionnaire covers four weeks and Exhibit M covers week 1 only.",
+      "Common: Leave the four-week relationship unresolved and preserve the two scopes.",
+      "Track A: Report 12 of 20 as a descriptive experience, without causal attribution.",
+      "Track A: Send revised health wording to the study lead.",
+      "Track B: Identify eight reviewed observations in week 1 and the absent later periods.",
+      "Track B: State the needed matched evidence and project approval."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "The questionnaire covers weeks 1–4. Twelve of 20 respondents reported improved comfort during that period. This is a descriptive record of their experience. Exhibit M covers week 1 only and does not link to their responses, so a four-week relationship remains unresolved. I would preserve both source windows and send this narrower wording to the study lead for review before the finding is shared.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Exhibit M contains eight reviewed observations in week 1. The questionnaire covers weeks 1–4, but Exhibit M has no records for weeks 2–4 and does not connect to individual responses. Preserve those scope notes. I cannot support a four-week relationship from this packet. I would seek approved, matched records for the full window. The microbiology reviewer verifies their dates and scope, and the project lead approves any broader cross-report conclusion."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Pick one tool that helps you decide which artifact you want to make, or save a question about the evidence you would be assigned to review.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Medical Scientists",
+        "href": "/en/career/jobs/medical-scientists-except-epidemiologists"
+      },
+      {
+        "label": "Microbiologists",
+        "href": "/en/career/jobs/microbiologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "choice",
+      "question": "Which role is closer to a health research question?",
+      "answer": "Medical scientists are accountable for the design and interpretation of research about health. Microbiologists can contribute specialized evidence, either in a health project or in a different field. Inspect the question you would spend most of the week answering."
+    },
+    {
+      "id": "comparison",
+      "question": "Can both roles sign off on the same result?",
+      "answer": "They may contribute to the same report, with authority assigned by the project or institution. A microbiologist can confirm what a microbial record covers. The medical scientist or research lead assesses what it supports for the health question. Ask whose review is required for each statement."
+    },
+    {
+      "id": "pay",
+      "question": "What matters beyond wage percentiles when I change sectors?",
+      "answer": "Start with salary or stipend, paid months and genuine bonus terms. Ask how levels reflect study responsibility, independent interpretation or review authority. A higher title that leaves you only copying results may not develop the role you want. Compare same-city appointments at comparable levels with guaranteed pay, actual start, tuition and benefits aligned."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "Approved data tools can organize table metadata or flag mismatched windows. Drafting tools can help arrange text for review. The researchers still need to verify provenance, distinguish missing periods from zero events and decide whether the evidence supports the claim. Use institutional permissions when choosing what inputs a tool may see."
+    },
+    {
+      "id": "credential",
+      "question": "Do I need a research doctorate to enter microbiology or medical science?",
+      "answer": "The U.S. typical preparation differs. BLS lists a bachelor’s for microbiologists and a doctoral or professional degree for medical scientists. Some medical research jobs accept experience with a master’s. Inspect the job’s actual responsibilities before choosing how far to train."
+    },
+    {
+      "id": "port",
+      "question": "What work sample can I share without a laboratory?",
+      "answer": "Use public documents or synthetic data. For medical science, write an outcome note explaining what observation supports your claim. For microbiology, write a scope and provenance note that lets a second reader reproduce the supporting evidence without guessing."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "career",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET medical scientists",
+          "href": "https://www.onetonline.org/link/summary/19-1042.00#Tasks"
+        },
+        {
+          "label": "O*NET microbiologists",
+          "href": "https://www.onetonline.org/link/summary/19-1022.00#Tasks"
+        },
+        {
+          "label": "BLS medical scientists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/medical-scientists.htm"
+        },
+        {
+          "label": "BLS microbiologists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/microbiologists.htm"
+        },
+        {
+          "label": "May 2025 BLS wage tables",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "label": "BLS wage methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "Medical scientist wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/19-1042.00"
+        },
+        {
+          "label": "Microbiologist wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/19-1022.00"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "title": "Study records and review",
+      "links": [
+        {
+          "label": "ClinicalTrials.gov study record",
+          "href": "https://clinicaltrials.gov/study-basics/how-to-read-study-record"
+        },
+        {
+          "label": "NIH data sharing policy",
+          "href": "https://grants.nih.gov/grants/guide/notice-files/not-od-21-013.html"
+        },
+        {
+          "label": "NIH data management plan",
+          "href": "https://grants.nih.gov/policy-and-compliance/policy-topics/sharing-policies/dms/writing-dms-plan"
+        },
+        {
+          "label": "HHS human-subjects research",
+          "href": "https://www.hhs.gov/ohrp/regulations-and-policy/regulations/45-cfr-46/index.html"
+        },
+        {
+          "label": "California Health Interview Survey methods",
+          "href": "https://healthpolicy.ucla.edu/our-work/california-health-interview-survey-chis/chis-design-and-methods"
+        },
+        {
+          "label": "New York State Health Data Hub",
+          "href": "https://science.health.ny.gov/state-health-data-hub"
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Microbiology and data quality",
+      "links": [
+        {
+          "label": "EPA project quality",
+          "href": "https://www.epa.gov/quality/epa-quality-management-tools-projects"
+        },
+        {
+          "label": "EPA data verification",
+          "href": "https://www.epa.gov/choose-fish-and-shellfish-wisely/data-verification-reporting-and-validation"
+        },
+        {
+          "label": "FDA microbiologist careers",
+          "href": "https://www.fda.gov/about-fda/career-descriptions/microbiologist-positions-fda"
+        },
+        {
+          "label": "ASM microbiology careers",
+          "href": "https://asm.org/articles/2018/november/careers-in-microbiology-and-the-microbial-sciences"
+        },
+        {
+          "label": "CA laboratory personnel path",
+          "href": "https://www.cdph.ca.gov/Programs/OSPHLD/LFS/Pages/CLS.aspx"
+        },
+        {
+          "label": "NY laboratory personnel path",
+          "href": "https://www.op.nysed.gov/professions/clinical-laboratory-technologists/full-license-requirements"
+        },
+        {
+          "label": "Microsoft Power Query",
+          "href": "https://support.microsoft.com/en-us/excel/power-query-for-excel-help"
+        }
+      ]
+    }
+  ]
+}

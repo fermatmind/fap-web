@@ -1,0 +1,594 @@
+{
+  "pairId": "electrical-and-electronics-installers-and-repairers-transportation-equipment-vs-recreational-vehicle-service-technicians",
+  "locale": "en",
+  "title": "Transportation Electrical Repairers vs. RV Service Technicians: Which Systems Fit You?",
+  "description": "Compare transportation equipment electrical repair and RV service by vehicle systems, work orders, training and pay.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A fleet electric bus has a documented electrical concern. An RV owner has a question about a living-area system. Both jobs involve vehicles, but the assigned systems and service settings can differ. Transportation equipment electrical and electronics workers focus on assigned vehicle electrical or electronic assemblies. RV service technicians may work across appliances, plumbing, heating, cooling or other assigned RV systems. A particular RV job does not automatically include chassis work. Ask which equipment the employer assigns, who reviews it and what training the work requires.",
+    "roleA": {
+      "badgeTitle": "Transportation Electrical Repairer",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Transit electrical mechanic, transportation electronics installer",
+      "keywords": "Fleet vehicle, wiring diagram, electrical component, repair order"
+    },
+    "roleB": {
+      "badgeTitle": "RV Service Technician",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Recreational vehicle technician, RV service technician",
+      "keywords": "RV, appliance, plumbing, customer approval, inspection record"
+    },
+    "interviewBoundaryTitle": "Ask about the assigned systems",
+    "interviewBoundaryQuestions": [
+      "Which vehicle platforms and electrical systems would I learn, and who reviews the service record?",
+      "Which RV living-area systems are assigned to this shop, and which work is referred to another specialist?"
+    ],
+    "riasecBoundaryNote": "These labels rank the top three scores in FermatMind’s six-axis occupation vectors. O*NET also publishes shorter interest codes. Interests suggest activities to explore; they do not establish repair competence, qualification or hiring outcomes."
+  },
+  "topology": {
+    "title": "Two service orders at one desk",
+    "summary": "A vehicle electrical concern and an RV living-area concern need their own evidence, lead and approval. The diagram describes records only.",
+    "ariaLabel": "Transportation electrical and RV service work routed to separate service leads",
+    "leftZoneTitle": "Transportation equipment",
+    "leftSteps": [
+      {
+        "title": "Identify the vehicle",
+        "detail": "Record the assigned vehicle, electrical system and reported concern. The fleet’s manufacturer information and employer procedures define the actual work."
+      },
+      {
+        "title": "Review source context",
+        "detail": "A public recall can describe a particular vehicle population without proving that a different vehicle is affected or safe."
+      },
+      {
+        "title": "Send the open item",
+        "detail": "Route the vehicle-specific question and record to the designated fleet lead. A document handoff does not authorize repair or release."
+      }
+    ],
+    "centerZoneTitle": "Separate service questions",
+    "upperBridge": {
+      "title": "Fleet record",
+      "line1": "An electrical system and a vehicle identifier",
+      "line2": "Recall applicability and condition remain to be verified"
+    },
+    "lowerBridge": {
+      "title": "RV record",
+      "line1": "An assigned living-area or support system",
+      "line2": "Customer approval and service status remain separate"
+    },
+    "rightZoneTitle": "RV service",
+    "rightSteps": [
+      {
+        "title": "Clarify the concern",
+        "detail": "Identify the RV, the customer’s reported issue and the assigned system. A living-area service request does not automatically include chassis work."
+      },
+      {
+        "title": "Keep unknowns visible",
+        "detail": "A public recall may concern a particular model and system. Do not infer that a different RV is affected or that its condition is known."
+      },
+      {
+        "title": "Send the service handoff",
+        "detail": "Route the RV-specific question to the designated service lead. Any physical work follows the shop’s procedures and assigned authority."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare fleet electrical work and RV service",
+    "summary": "Both can involve vehicles, but the system, customer and assigned service scope differ.",
+    "roleAColumn": "Transportation electrical repairer",
+    "roleBColumn": "RV service technician",
+    "expandButtonLabel": "Show 4 more rows: conditions, entry, authority and transfer",
+    "collapseButtonLabel": "Hide 4 rows: conditions, entry, authority and transfer",
+    "rows": [
+      {
+        "id": "object",
+        "dimension": "Assigned system",
+        "roleA": "An electrical or electronic assembly on assigned transport equipment may include controls, communications or other vehicle systems. The employer specifies the platform and actual duties. San Francisco’s transit mechanic classification describes assigned work on light rail vehicles and trolley coaches, including their electrical and electronic components.",
+        "roleB": "An RV service assignment can involve appliances, plumbing, heating, cooling, electrical or exterior components. Whether chassis work is included depends on the shop and job. A Mesa RV dealership’s technician posting describes multiple living-area systems and asks technicians to communicate with service advisors and customers; that is one shop’s scope.",
+        "defaultVisible": true
+      },
+      {
+        "id": "output",
+        "dimension": "Service record",
+        "roleA": "A record connects the correct vehicle and electrical component to documented work and open checks. A recall report does not itself prove a different vehicle’s condition.",
+        "roleB": "A repair order connects an owner’s concern to the assigned RV system, service status and any approval still needed. A reported concern is not a diagnosis.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Vehicle-specific wiring diagrams, equipment manuals, component identifiers and maintenance records support qualified work. Testing equipment and procedures depend on the employer.",
+        "roleB": "RV and appliance manuals, service records, parts information and relevant diagrams support the assigned systems. Physical work requires the shop’s training and procedures.",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "Employer and setting",
+        "roleA": "A transit agency, fleet or transport-equipment shop may schedule work around vehicle availability and service. Ask which platforms the position actually covers.",
+        "roleB": "A dealership or RV service shop can coordinate several living-area systems and communicate status to owners. Ask how assignments and customer approvals are handled.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Workload and trade-offs",
+        "roleA": "Vehicle access, detailed electrical documentation, service schedules and potential shift or road-call work can shape the day. Ask about paid hours and the actual assignment.",
+        "roleB": "Switching among unrelated RV systems, working in tight spaces and explaining unfinished work to customers can be demanding. Ask about shop workload, tools and scheduling.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Training and entry",
+        "roleA": "Compare electronics preparation with the employer’s vehicle platforms, supervision and qualification requirements. A generic course does not automatically qualify a worker on every fleet. The San Francisco classification lists four years of qualifying journey-level experience, with a relevant trade-school program or degree substituting for up to two years, and a Class C driver license; this is one employer’s requirement.",
+        "roleB": "Compare RV-system training with the shop’s service scope, supervision and any task-specific credential. A job title alone does not establish permission to work on every system. The Mesa posting describes both skilled and entry-level opportunities, lists a high school diploma or GED and a driver license, and expects skilled staff to supply tools. Confirm the exact position and current terms.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Review and handoff",
+        "roleA": "A fleet reviewer needs the correct vehicle, component, documentation and open questions. A service note is not automatic approval to return a vehicle to service.",
+        "roleB": "A service reviewer needs the customer concern, assigned system and pending approval. A signed receipt or inspection note does not automatically close the repair.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Moving between roles",
+        "roleA": "Drawing literacy and vehicle documentation can transfer, but a new shop still determines training and authorization for its actual systems.",
+        "roleB": "Experience across RV systems may help with a related vehicle role, but employer-specific electrical equipment, supervision and qualifications remain necessary.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A bus report and an RV report arrive together",
+    "summary": "This fictional handoff separates a transport electrical concern from an RV living-area concern.",
+    "triggerLabel": "At the service desk: ",
+    "triggerBody": "Bus ticket T-51 has a public electric-bus recall report attached. RV ticket R-51 has a separate public LP-hose recall report attached. In this practice case the fleet lead reviews T-51 and the RV service lead reviews R-51. Neither report establishes the condition or recall applicability of the fictional vehicle on the ticket.",
+    "triggerCaveat": "The tickets and assigned leads are editorial. No physical inspection, repair, testing or release is requested.",
+    "rows": [
+      {
+        "stage": "Review the fleet question",
+        "roleLabel": "Transportation electrical repairer",
+        "tone": "roleA",
+        "verifiedFacts": "T-51 has a report about a specific electric bus recall attached.",
+        "openGaps": "T-51’s vehicle-specific applicability and condition are not supplied.",
+        "actionAndApproval": "Send the record and vehicle-specific question to the fleet lead. Do not infer that a switch position establishes a safe or unpowered state."
+      },
+      {
+        "stage": "Review the RV question",
+        "roleLabel": "RV service technician",
+        "tone": "roleB",
+        "verifiedFacts": "R-51 has a report about a particular RV population and an LP hose concern.",
+        "openGaps": "The fictional RV’s inclusion and condition are unknown.",
+        "actionAndApproval": "Send the applicability question to the RV service lead. Do not diagnose the RV, handle its systems or promise a repair."
+      },
+      {
+        "stage": "Decide and assign",
+        "roleLabel": "Fleet and RV service leads",
+        "tone": "roleB",
+        "verifiedFacts": "The two reports concern different vehicle populations and systems.",
+        "openGaps": "The relevant leads have not recorded a decision or an authorized next-action owner.",
+        "actionAndApproval": "Each lead reviews the correct record in this case. The employer assigns qualified and authorized people for any actual work; a missing decision, customer approval or executor remains open."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A complete service handoff",
+    "recoveryAcceptanceCriteria": "Each lead receives the correct vehicle record and unresolved question. Any needed decision, customer approval and authorized next-action owner are recorded under the employer’s procedures; a missing item is not treated as a release.",
+    "defenseLayerNote": "A public recall does not establish another vehicle’s condition. A paper handoff is not authorization for electrical, gas, water or mechanical work."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and task-specific credentials",
+    "summary": "Compare national employee estimates with the actual fleet or RV offer and the systems it assigns.",
+    "salaryHeading": "May 2025 national annual wages",
+    "salaryBody": "The wage distributions overlap: the RV technician 75th percentile is just above the transportation electrical repairer 25th percentile. Annual 10th, 25th, median, 75th and 90th percentiles were $50,750, $63,560, $84,890, $98,850 and $116,810 for transportation equipment electrical and electronics installers and repairers, and $36,120, $44,920, $52,000, $63,890 and $77,960 for RV service technicians. The first median is $32,890 higher, a descriptive group difference that does not predict an individual’s offer. May 2025 OEWS measures straight-time gross wages for covered wage and salary employees; self-employed workers, overtime premiums, shift differentials and employer benefit costs are excluded.\n\nSan Francisco’s electrical transit mechanic classification lists $63.825 per hour at step 5 effective July 2026 and says appointments enter at that step. A Mesa RV dealership posting lists $30–$50 or more per hour and offers hourly or flat-rate compensation depending on preference. These are different employers, locations and qualifications, not matched offers or guaranteed hours. For actual same-area, similar-level offers over the same 12 months, compare written guaranteed cash and paid hours. If a plan uses flat-rate or credited work, ask exactly how credited hours, actual hours, unpaid gaps and minimum pay are calculated; do not assume a quoted flat rate is paid for every hour on site. List benefits, overtime, tools and uncertain work separately.\n\nFor the first 60 months, enter actual or written guaranteed wages month by month, using zero for unpaid months. Subtract identifiable costs such as tuition after aid, required tools, fees, commuting and borrowing interest; do not subtract the unpaid interval again. Compare paid training and the actual qualifications of each offer without assuming future raises or continued employment. A paper portfolio does not establish repair competence or permission to work.",
+    "certs": [
+      {
+        "name": "Federal motor-vehicle air conditioning",
+        "officialScope": "EPA says a person who repairs or services a motor vehicle air-conditioning system for compensation must be trained and certified under Section 609 by an approved program.",
+        "workplaceBoundary": "That task-specific requirement does not mean every fleet electrical repairer or RV technician performs motor-vehicle air-conditioning service. Other equipment can be governed by different rules.",
+        "verificationTips": "Identify the exact system and paid task, then check EPA and the employer before choosing training.",
+        "officialLinks": [
+          {
+            "label": "EPA Section 609 technician certification",
+            "href": "https://www.epa.gov/mvac/section-609-technician-training-and-certification-programs"
+          }
+        ]
+      },
+      {
+        "name": "California repair business example",
+        "officialScope": "California’s Bureau of Automotive Repair licenses automotive repair businesses and says a BAR license is not required to work as a general automotive repair mechanic. The agency lists exceptions to its business registration scope.",
+        "workplaceBoundary": "A business registration is not the same as an individual technician license. Do not assume it covers every fleet or RV task.",
+        "verificationTips": "Check the establishment, vehicle and work against BAR’s stated scope and exceptions.",
+        "officialLinks": [
+          {
+            "label": "California Bureau of Automotive Repair licensing",
+            "href": "https://www.bar.ca.gov/apply"
+          }
+        ]
+      },
+      {
+        "name": "New York repair business example",
+        "officialScope": "New York DMV says the repair shops and related businesses it regulates must register to operate.",
+        "workplaceBoundary": "A repair-shop registration is a business requirement, not proof of an individual mechanic’s competence or a universal license for either job title.",
+        "verificationTips": "Ask NY DMV about the precise establishment and work; check separate task-specific qualifications with the employer.",
+        "officialLinks": [
+          {
+            "label": "NY DMV regulated businesses",
+            "href": "https://dmv.ny.gov/business/complaints-charges-and-hearings-for-businesses-regulated-by-dmv"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about service scope and pay",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Fleet",
+        "question": "Which vehicles and electronic systems would I work on, and how are training and shifts paid?"
+      },
+      {
+        "label": "RV shop",
+        "question": "Which RV systems are assigned, who approves repairs and how are actual versus credited work hours paid?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Explore service records and job conditions",
+    "summary": "Use public reports and fictional work orders only. These activities do not qualify anyone to inspect, repair or operate a vehicle.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "fleet",
+        "track": "roleA",
+        "label": "Read a fleet report",
+        "summary": "Identify the reported event, source vehicle population and what remains unknown about another vehicle. Do not treat a switch position as proof of safety.",
+        "interviewQuestions": [
+          "How are recall information and vehicle-specific records reviewed?"
+        ]
+      },
+      {
+        "id": "rv",
+        "track": "roleB",
+        "label": "Sort an RV service question",
+        "summary": "Use the public RV recall report to identify the reported living-area system and the limited vehicle population. Do not infer a different RV’s condition.",
+        "interviewQuestions": [
+          "Which RV systems are assigned and who approves a repair?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleB",
+        "label": "Write an open-item handoff",
+        "summary": "Create a fictional service note with the correct vehicle, reported concern, missing information and assigned lead. Do not claim completion.",
+        "interviewQuestions": [
+          "Who decides when a service record can be closed?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "shift",
+        "track": "roleA",
+        "label": "Fleet schedules and equipment",
+        "summary": "Ask about vehicle access, shifts, road calls, documentation and the paid training for the assigned platform.",
+        "interviewQuestions": [
+          "How are road calls and work outside scheduled hours handled?"
+        ]
+      },
+      {
+        "id": "systems",
+        "track": "roleB",
+        "label": "RV systems and customer contact",
+        "summary": "Ask which living-area systems the shop assigns, who communicates with owners and whether work in tight spaces is expected.",
+        "interviewQuestions": [
+          "Which work is referred to a specialist rather than assigned to this role?"
+        ]
+      },
+      {
+        "id": "pay",
+        "track": "roleB",
+        "label": "Tools and pay plan",
+        "summary": "Ask for written terms for hourly or flat-rate pay, credited versus actual hours, minimum pay, tools and benefits.",
+        "interviewQuestions": [
+          "How is pay calculated if a job takes longer than the credited time?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which vehicle and system are assigned, who reviews the record, and who authorizes any work?"
+    ],
+    "crossTrackNote": "Both roles can involve vehicle systems. An RV living-area request does not automatically include chassis work, and a public recall does not establish another vehicle’s condition.",
+    "offlinePrintHint": "Bring a fictional handoff and one question about the assigned system or pay plan to an employer."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Choose the question you want to investigate.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore interests in practical work and organized problem solving.",
+        "purposeHint": "Use it to identify activities to learn about.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, style and conditions.",
+        "purposeHint": "Use it when fleet shifts, shop work and customer contact matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare two careers",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another occupation",
+        "description": "Compare another vehicle or repair occupation.",
+        "purposeHint": "Use it when another role is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare questions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Record your employer questions",
+        "description": "Record questions about systems, training and pay.",
+        "purposeHint": "Use it before discussing a specific opening.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Electrical and Electronics Installers and Repairers, Transportation Equipment",
+        "href": "/en/career/jobs/electrical-and-electronics-installers-and-repairers-transportation-equipment"
+      },
+      {
+        "label": "Recreational Vehicle Service Technicians",
+        "href": "/en/career/jobs/recreational-vehicle-service-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare fleet and RV service offers?",
+      "answer": "Ask how each employer defines base pay and guaranteed work. A public fleet classification may use a job-class step, while an RV shop may offer hourly or flat-rate pay. For a flat-rate plan, ask how credited work, actual time, minimum pay and delays interact rather than assuming the quoted rate applies to every hour on site. Ask how platform knowledge, systems responsibility and supervision affect grade or progression. Check whether an entry role teaches substantive electrical or RV-system work rather than only indefinite intake. Compare similar local offers over the same period with benefits, tools, overtime, training costs and uncertain work separately."
+    },
+    {
+      "id": "chassis",
+      "question": "Does an RV technician automatically repair the chassis?",
+      "answer": "No. The employer assigns the work. An RV job may focus on living-area appliances, plumbing or other systems, while another shop may assign different vehicle work. Check the exact service scope and qualification requirements."
+    },
+    {
+      "id": "electrical",
+      "question": "Can both roles involve an RV electrical system?",
+      "answer": "Potentially, but the assigned equipment and employer matter. An RV technician may be assigned a living-area electrical issue; a transport electrical worker may specialize in other vehicle equipment. Neither title alone establishes permission to perform a particular task."
+    },
+    {
+      "id": "credentials",
+      "question": "Do both jobs require one universal license?",
+      "answer": "Do not infer one from the title. A state repair-business registration, a task-specific federal refrigerant certification and an employer’s training requirement are different things. Check the vehicle, system, paid task and relevant authority."
+    },
+    {
+      "id": "move",
+      "question": "Can experience transfer between the roles?",
+      "answer": "Vehicle documentation and reading service information can transfer, but a new employer still determines equipment-specific training, supervision and authorization. Experience with one RV system does not establish qualification on every fleet platform."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A document tool can organize a work-order summary if the employer permits it. A person must verify the vehicle, source and missing information. A generated summary does not establish safe condition, authorize repair or release a vehicle."
+    },
+    {
+      "id": "try",
+      "question": "How can I explore without working on a vehicle?",
+      "answer": "Read public recall reports and write a fictional service handoff. Do not inspect, test, repair or operate a vehicle or its electrical, gas, water or mechanical systems. A paper exercise is not a qualification."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build a paper fleet or RV service portfolio",
+    "summary": "Choose a track using public O*NET profiles, NHTSA recall reports, EPA and employer sources linked below. Use fictional records only; do not inspect, test, repair or operate vehicles or systems.",
+    "tracks": [
+      {
+        "id": "fleet",
+        "title": "Transportation electrical track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET transportation electrical repair task list. Create a source note separating two vehicle-system duties from two questions only the employer can answer; do not perform the tasks."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the NHTSA bus recall report’s population and chronology. Map the reported vehicle type, event and source dates; mark what a fleet must verify for a different vehicle. Do not reproduce the remedy."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a fictional fleet work-order handoff for a documentation gap distinct from the five-minute switch example. Identify vehicle, assigned system, known report, missing information and the fleet reviewer without a diagnosis or release."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read San Francisco’s transit mechanic classification. Make a qualification map with two assigned vehicle types, two electrical responsibilities, the stated experience or education substitution, and one employer-specific question. Cite the source and do not perform the work."
+          }
+        ]
+      },
+      {
+        "id": "rv",
+        "title": "RV service track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET’s RV service technician task list. Create a system map separating two living-area systems from work that a particular shop would need to confirm; do not assume chassis work."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read EPA’s public Section 609 certification page. Make a paper scope card stating which compensated task the page addresses, one question about the assigned equipment and the difference between task certification and a shop registration."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the separate public NHTSA RV trailer safety-chain report linked below to identify its vehicle population, reported equipment concern and limits; do not inspect or repair a trailer."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the Mesa RV dealership’s technician posting. Produce a one-page scope and pay-question map listing three assigned systems, the stated hourly or flat-rate choice, required tools and two questions about actual hours or supervision. Keep the posting distinct from a personal offer."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupation tasks and employer examples",
+      "links": [
+        {
+          "label": "O*NET transportation electrical repairers",
+          "href": "https://www.onetonline.org/link/summary/49-2093.00"
+        },
+        {
+          "label": "O*NET RV service technicians",
+          "href": "https://www.onetonline.org/link/summary/49-3092.00"
+        },
+        {
+          "label": "San Francisco transit mechanic classification",
+          "href": "https://careers.sf.gov/classifications/?classCode=7371&setId=SFMTA"
+        },
+        {
+          "label": "Mesa RV dealership technician posting",
+          "href": "https://rcrv.talentnest.com/en/posting/239864"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 national employee wages",
+      "links": [
+        {
+          "label": "Transportation electrical repair wages",
+          "href": "https://www.onetonline.org/link/localwages/49-2093.00"
+        },
+        {
+          "label": "RV service technician wages",
+          "href": "https://www.onetonline.org/link/localwages/49-3092.00"
+        },
+        {
+          "label": "OEWS methods, page 4",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "Task and repair-business requirements",
+      "links": [
+        {
+          "label": "EPA Section 609 certification",
+          "href": "https://www.epa.gov/mvac/section-609-technician-training-and-certification-programs"
+        },
+        {
+          "label": "California automotive repair licensing",
+          "href": "https://www.bar.ca.gov/apply"
+        },
+        {
+          "label": "New York DMV repair businesses",
+          "href": "https://dmv.ny.gov/business/complaints-charges-and-hearings-for-businesses-regulated-by-dmv"
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Public vehicle recall reports",
+      "links": [
+        {
+          "label": "NHTSA bus recall 26V226, PDF page 4",
+          "href": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V226-7268.pdf#page=4"
+        },
+        {
+          "label": "NHTSA RV recall 26V285, PDF page 1",
+          "href": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V285-0897.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Additional RV report",
+      "requiresPlugin": "thirtyDay",
+      "links": [
+        {
+          "label": "NHTSA RV trailer recall 26V667, PDF pages 1–2",
+          "href": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V667-3053.pdf#page=1"
+        }
+      ]
+    }
+  ],
+  "desktopExercise": {
+    "sectionTitle": "Two vehicle records, two different reports",
+    "summary": "Choose one track. This is paper analysis only; do not inspect, test, repair or operate any vehicle or system.",
+    "publicLinksHeading": "Public materials: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "NHTSA electric bus recall 26V226, PDF page 4",
+        "href": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V226-7268.pdf#page=4",
+        "note": "Read the March 10 and March 18 chronology, not the physical remedy."
+      },
+      {
+        "label": "NHTSA RV recall 26V285, PDF page 1",
+        "href": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V285-0897.pdf#page=1",
+        "note": "Read the vehicle population and reported issue, not a repair procedure."
+      }
+    ],
+    "factSummaryHeading": "Offline service card: ",
+    "factSummarySegments": [
+      {
+        "text": "NHTSA recall report 26V226 describes an electric bus moving with a high-voltage disconnect switch “Off” on March 10, 2026; its March 18 entry describes an unconnected disconnect that could leave the distribution module powered. This is a specific report, not evidence of another vehicle’s state."
+      },
+      {
+        "text": "NHTSA recall report 26V285 identifies certain 2026–2027 Winnebago Solis RVs and a reported LP hose heat-exposure concern. In this fictional desk case, bus ticket T-51 and RV ticket R-51 have the respective reports attached, but neither vehicle’s applicability or condition is established. Each service lead reviews their own order; no work or release is authorized."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Prepare the transportation record",
+      "instruction": "Use the bus chronology to explain why the switch position does not establish the reported module is unpowered. Identify T-51 and its unknown vehicle-specific status, then route the question to the fleet lead."
+    },
+    "taskB": {
+      "title": "Track B: Prepare the RV service record",
+      "instruction": "Use the RV report to identify the reported system and limited vehicle population. Identify R-51 and its unknown applicability, then route the question to the RV service lead without diagnosing a vehicle."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common items and both items for that track.",
+    "rubricItems": [
+      "Common: Keep T-51 and R-51 as separate fictional records; do not claim either vehicle is safe or approved.",
+      "Common: Send the open question to its designated lead; do not authorize physical work or release.",
+      "Track A: Identify the March 10 and March 18 bus report facts and distinguish them from T-51’s unknown condition.",
+      "Track A: Explain why the switch position alone does not establish the reported distribution module is unpowered.",
+      "Track B: Identify the reported LP hose concern and the report’s 2026–2027 Solis population.",
+      "Track B: State that the report alone does not establish R-51’s applicability or condition."
+    ],
+    "sampleAnswerALabel": "Transportation sample: ",
+    "sampleAnswerA": "The bus report says a vehicle moved with the switch “Off” on March 10, and its March 18 entry describes an unconnected disconnect that could leave the distribution module powered. Neither fact establishes T-51’s condition. Send the T-51 record and vehicle-specific question to the fleet lead; do not infer the reported module is unpowered from switch position alone. R-51 is a separate RV record. This paper note does not approve inspection, repair or release of either vehicle.",
+    "sampleAnswerBLabel": "RV service sample: ",
+    "sampleAnswerB": "The RV report concerns certain 2026–2027 Winnebago Solis vehicles and describes an LP hose exposed to heat. It does not establish whether fictional R-51 is included or what condition that RV is in. Send the R-51 record and applicability question to the RV service lead. T-51 is a separate bus ticket. Do not diagnose, inspect or repair either vehicle, and do not treat this note as approval to return either one to service."
+  }
+}

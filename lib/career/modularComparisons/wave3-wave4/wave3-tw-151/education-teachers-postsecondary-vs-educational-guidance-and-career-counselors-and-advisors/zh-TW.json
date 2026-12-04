@@ -1,0 +1,586 @@
+{
+  "pairId": "education-teachers-postsecondary-vs-educational-guidance-and-career-counselors-and-advisors",
+  "locale": "zh-TW",
+  "title": "大專校院教育領域教師 vs 學校生涯輔導教師與職涯顧問：教案已可評閱，職涯意向能交下一位嗎",
+  "shortTitle": "大專校院教育領域教師 vs 學校生涯輔導教師與職涯顧問",
+  "description": "透過一份匿名成果交接卡，分開大專教育教學與校園職涯輔導。核任用、原件、薪資條件及可用範圍。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "第七版成果交接卡的 T2 教案已齊，反思 T3 未收；另有一張職涯意向紙，卻未見可供使用的書面同意。大專教育領域教師交評閱與學習回饋。校園職涯顧問整理進路問題與可用資源。",
+    "roleA": {
+      "badgeTitle": "大專校院教育領域教師",
+      "riasecLabel": "何倫 SIC",
+      "aliases": "大專教育學教師、教育領域講師",
+      "keywords": "教案、評閱、課程與研究"
+    },
+    "roleB": {
+      "badgeTitle": "學校生涯輔導教師與職涯顧問",
+      "riasecLabel": "何倫 SCE",
+      "aliases": "校園職涯顧問、職涯輔導人員",
+      "keywords": "生涯探索、進路、資源追蹤"
+    },
+    "interviewBoundaryTitle": "想評學習成果，還是助學生縮小進路",
+    "interviewBoundaryQuestions": [
+      "是否要對課程評閱、教學、研究及系務負責？",
+      "能主責職涯諮詢或方案嗎？何時要另找法定專業輔導人員？"
+    ],
+    "riasecBoundaryNote": "何倫前三，大專教育教師為社會、研究、事務，獨立 SI；生涯輔導與職涯顧問為社會、事務、企業，簡碼 SCE。相近的是與人協作，最後交的證據不一樣。"
+  },
+  "topology": {
+    "title": "課程評閱與進路討論各有範圍",
+    "summary": "教學端看作業是否能往下一輪評閱。職涯端先看探索資料和使用許可，準備通用資源或依授權接手。雙方不因是同一份交接卡就能讀全部內容。",
+    "ariaLabel": "左側大專教師，右側職涯顧問，中間是學習成果及意向的內部資料。",
+    "leftZoneTitle": "從教案和評量原件開始",
+    "leftSteps": [
+      {
+        "title": "看課程要求",
+        "detail": "交作業、評分依據、給學員的回饋與補交規則。查適用哪一次繳交。"
+      },
+      {
+        "title": "核作品和遺漏",
+        "detail": "做課程判讀時分已讀、未交、待核的材料。缺反思時先給補件提示，不在沒有資料時給完成結論。"
+      },
+      {
+        "title": "保留教師及系所權責",
+        "detail": "授課及評閱依該課規定及權責，課程或正式成績改動按校內程序。研究、服務與教學另有考核。"
+      }
+    ],
+    "centerZoneTitle": "用一張卡寫明可用與待補",
+    "upperBridge": {
+      "title": "教案欄",
+      "line1": "版本、評閱依據、待補",
+      "line2": "作業與正式成績各記"
+    },
+    "lowerBridge": {
+      "title": "進路欄",
+      "line1": "資源、資料同意、回覆",
+      "line2": "可公開的一般資料先備"
+    },
+    "rightZoneTitle": "從進路目標與資料用途開始",
+    "rightSteps": [
+      {
+        "title": "先確認選擇問題",
+        "detail": "詢問是了解職類、選課、實習或求職，準備可用的公開資訊，並整理中立的下一步。"
+      },
+      {
+        "title": "確認分享和委託邊界",
+        "detail": "課堂材料可以在適合用途下參考；個別意向、談話內容或同意書應由有權人查可用範圍。未見同意就先留。"
+      },
+      {
+        "title": "交後續安排及需轉介處",
+        "detail": "視聘缺與服務，留下統合活動、職涯諮詢或轉介。涉及法定專業輔導另查證照與進用，不把所有就業協助叫心理諮商。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列看兩種學校工作",
+    "summary": "先看五列的成品、證據、工具、權責與聯絡人。展開 2 列看聘用與時數。",
+    "roleAColumn": "大專校院教育領域教師",
+    "roleBColumn": "學校生涯輔導教師與職涯顧問",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合入行與工作代價",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "日常交付物",
+        "roleA": "設課、考核及回饋大專學生，兼顧研究及學術服務。用評量準則說明哪些能力有證明。",
+        "roleB": "帶職涯探索、求職資源、導師或活動專案。分清一般資訊、個別諮詢及其他專業轉介。",
+        "defaultVisible": true
+      },
+      {
+        "id": "proof",
+        "dimension": "什麼算有證據",
+        "roleA": "看課綱、作業版本、評量準則、回饋及批准。未收到的反思留待補，不能由一次教案代填。",
+        "roleB": "看可用意向或活動紀錄、資料目的、分享範圍和學生回覆。通用職涯介紹不需要保留可辨識資料。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "工作工具",
+        "roleA": "課程管理平台、評量表、作業清單及教學紀錄，研究另需文獻及規範。從課綱核到當次作業。",
+        "roleB": "用職涯資源表、會談或轉介紀錄、工作坊排程及大專就業職能平台公開資料。學生報告與後台依權限。",
+        "defaultVisible": true
+      },
+      {
+        "id": "limits",
+        "dimension": "誰准用及簽署",
+        "roleA": "課程教師可依聘任和課程責任評閱、回饋。正式課程、成績調整、教師聘用有校內管理。",
+        "roleB": "專案助理或顧問可依聘用權責辦資源及諮詢；法定專業輔導人員另依《學生輔導法》定義進用。個別資料的提供按程序。",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "通常交給誰",
+        "roleA": "與系所、教務、學習支持與其他教師合作，對學生的作品收件和補交保持一致。",
+        "roleB": "與學務、教務、企業、校友及專業輔導對口協作。若需轉介，問哪個角色能接後續及使用資料。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行與作品",
+        "roleA": "專科以上依法有講師、助理教授、副教授和教授等級，依資格、專業及學校教評議程。面談備教學、研究和服務證據。",
+        "roleB": "校內職涯與就業協助原聘用可列行政、方案、外語等學經歷。另按依法進用的專業輔導身分查證書，不以職名推資格。",
+        "defaultVisible": false
+      },
+      {
+        "id": "pressure",
+        "dimension": "工時與工作代價",
+        "roleA": "教學時數外要備課、評閱、回覆、研究、會議和服務。問減免授課或學期外支援如何計。",
+        "roleB": "職涯活動常落在午間、晚上或徵才季，另有後續諮詢及報表。問加班、年度續聘與個人資料責任。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "第七版成果交接卡的評閱與意向不同步",
+    "summary": "兩軌都只寫內審。需要修課、分配機會或傳達意向時，另由有權人核。",
+    "triggerLabel": "第七版成果交接：",
+    "triggerBody": "T2 教案已齊可進內部評閱，T3 反思未收。紙本 P6 有職涯意向，未見可用的書面同意；另有公開資源表 U1。",
+    "triggerCaveat": "教師召集人核 A、課務助理依核可登；職涯主管核 B、職涯行政依核可登。正式評分、對外分享與安排活動都未准。",
+    "rows": [
+      {
+        "stage": "先交評閱範圍",
+        "roleLabel": "大專校院教育領域教師",
+        "tone": "roleA",
+        "verifiedFacts": "T2 已齊，可以放入本次內部評閱。",
+        "openGaps": "T3 未收，找課務資料對口。",
+        "actionAndApproval": "教師召集人核內件，課務助理依核可登錄。"
+      },
+      {
+        "stage": "先用公開資源",
+        "roleLabel": "學校生涯輔導教師與職涯顧問",
+        "tone": "roleB",
+        "verifiedFacts": "U1 可用於草擬通用資源說明。",
+        "openGaps": "P6 未見書面同意，請資料保管人補證。",
+        "actionAndApproval": "職涯主管核內件，職涯行政依核可登錄。"
+      },
+      {
+        "stage": "後續使用",
+        "roleLabel": "學校方案",
+        "tone": "roleB",
+        "verifiedFacts": "第七版仍只是內部交接。",
+        "openGaps": "正式評分、對外分享及活動未能由此批准。",
+        "actionAndApproval": "維持現狀，補件後另送具權人核。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交成品時逐欄核已知與待查",
+    "recoveryAcceptanceCriteria": "同事要看得到可先處理的資料、範圍、缺件與批准角色。已取得的公開資源和未授權的意向分開。",
+    "defenseLayerNote": "題面不含姓名、學號、真實評分及真實同意資料。"
+  },
+  "payAndCerts": {
+    "title": "大專教職及計畫職涯聘用的薪酬證據",
+    "summary": "以待遇條例與校內公告核條件。先確定有編制的專任教育職、專案教師或就業計畫聘用，才知道要問哪種給付。",
+    "salaryHeading": "官方調查未涵蓋小學以上學校",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本的教育業明確排除小學以上各級公私立學校。表 17 的範圍是學前教育、教育輔助及其他教育業。表 3 與表 17 都沒有這兩個校內職名的可比平均，不能以補教平均推大專聘用，或將相鄰寬組相減當作同城薪差。實際聘用可查原雇主。臺北市立大學 115 年 11 月 17 日留臺就業輔導專任助理公告為約用，學士級月薪 36,300 元起、碩士 41,500 元起，年終按在職月份比例，只有該公告適用。大專編制內依法具資格的專任教師依《教師待遇條例》及聘約查本薪、加給及獎金。\n\n大專教職可問起敘薪級、服務年資採計、學術研究加給及另計的主管加給。職涯專任助理問固定月薪、年終、活動工時和是否期滿續聘。中央大學職涯發展中心 115 年 11 月 19 日的原缺以校內契約報酬表支薪。\n\n同縣市、同聘任型態及同職等以書面保底年額除以全年約定工時。教職看每週授課、備課、評閱、研究和服務，職涯聘用看活動、人次追蹤及跨校工時。條件獎金和限制先分欄，再談有效時數。",
+    "certs": [
+      {
+        "name": "專科以上學校教師任用",
+        "officialScope": "《教育人員任用條例》列各教師職級。講師可循研究院所碩士或同等學歷且成績優良的途徑；另有大學或獨立學院畢業後任助教協助教學或研究四年以上，或從事相關研究、職業或職務六年以上的途徑，均須成績優良並有專門著作。助理教授可循博士或同等學歷、成績優良且有專門著作的途徑，也有碩士加相關年資、任講師或特定臨床年資等途徑，均另核成績及專門著作。大學教師聘任由教師評審委員會審議。",
+        "workplaceBoundary": "大專教師工作可能包括教學、研究、輔導及服務。編制、專案與兼任依聘任條件，書面薪級與職務問學校。",
+        "verificationTips": "核受聘等級及雇主要求，準備可分享的教案、教學證據及研究服務。",
+        "officialLinks": [
+          {
+            "label": "教育人員任用條例",
+            "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=FL009439",
+            "note": "第 14、16、16-1、26 條，依教師職級核學歷、年資、著作及聘任程序。"
+          },
+          {
+            "label": "大學法",
+            "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=FL008606",
+            "note": "第 19、20 條，教師聘任程序與教師評審委員會審議。"
+          },
+          {
+            "label": "教師待遇條例",
+            "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL001446",
+            "note": "第 3 至第 6 條，待遇、適用範圍及按月支給。"
+          }
+        ]
+      },
+      {
+        "name": "一般校園職涯與法定專業輔導分責",
+        "officialScope": "《學生輔導法》的法定輔導教師是高級中等以下學校依法聘任的職務。專業輔導人員須具臨床心理師、諮商心理師或社會工作師證書並依法進用。",
+        "workplaceBoundary": "大專一般職涯中心承辦或顧問可按聘缺做活動、職涯探索及轉介，與心理或社工專屬服務分開。",
+        "verificationTips": "確認是否負責個別諮詢、一般就業協助或另有法定進用身分，同時核資料接觸權。",
+        "officialLinks": [
+          {
+            "label": "學生輔導法",
+            "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL001380",
+            "note": "第 3、6 條，法定輔導職務及分級。"
+          },
+          {
+            "label": "國立中央大學職涯發展中心專任助理公告",
+            "href": "https://careercenter.ncu.edu.tw/news/show/3083",
+            "note": "115 年 11 月 19 日刊登，原頁更新至 12 月 7 日中午截止，依契約報酬表。"
+          },
+          {
+            "label": "臺北市立大學留臺就業輔導專任助理公告",
+            "href": "https://international.utaipei.edu.tw/p/404-1006-135315.php?Lang=zh-tw",
+            "note": "115 年 11 月 17 日，學士／碩士月薪與約用期間。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談三個文件問題",
+    "interviewChecklistQuestions": [
+      {
+        "label": "教師",
+        "question": "我的評量及學術服務可由何人核？"
+      },
+      {
+        "label": "職涯",
+        "question": "意向用途、可查資料及轉介誰批准？"
+      },
+      {
+        "label": "時數",
+        "question": "教學外工時或晚間活動如何計？"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜第七版匿名成果交接",
+    "summary": "任選教學或職涯一軌，交一段內部文字。參考資料可看，所有試做輸入在題紙。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開教學與職涯參考：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "教育部 UCAN 教學規劃公開說明",
+        "href": "https://ucan.moe.edu.tw/application/application_2_2_1.aspx",
+        "note": "讀職涯進路、核心能力、課程地圖說明；教師應用工具另需登入。"
+      },
+      {
+        "label": "青年發展署 115 年大專職涯輔導補助計畫",
+        "href": "https://www.yda.gov.tw/upload/plan/file/2fdd7f05-419e-402a-9ac6-da5f22914c02.pdf#page=2",
+        "note": "作業須知實體第 1–2 頁，適用對象、目的、類別與作業階段。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "共用｜第七版成果交接卡只供內部交接，正式評分、對外分享及安排活動均未准。\n\nA 軌｜T2 教案已齊，可作內部評閱。T3 反思未收，問課務資料對口。教師召集人先核，課務助理依核可登錄。\n\nB 軌｜公開資源表 U1 可作通用說明，意向紙 P6 未見使用的書面同意，問資料保管人。職涯主管先核，職涯行政依核可登錄。",
+    "taskA": {
+      "title": "A 軌｜寫評閱待件",
+      "instruction": "列能先評閱的資料、待補項和本輪批准角色。"
+    },
+    "taskB": {
+      "title": "B 軌｜寫資源及資料用途",
+      "instruction": "列可用公開材料及仍不能採用的意向，標補件及批准。"
+    },
+    "rubricTitle": "任選一軌四格",
+    "rubricHeading": "先核用途",
+    "rubricPassRule": "共用兩條，加你選的一軌兩條。",
+    "rubricItems": [
+      "共用：第七版只交內部，正式評分、對外分享及安排活動未准。",
+      "共用：本軌指定主管先核，指定人員按核可登錄。",
+      "A軌：T2 教案可進內部評閱。",
+      "A軌：T3 反思未收，請課務資料對口補。",
+      "B軌：U1 可供草擬通用資源說明。",
+      "B軌：P6 的使用同意未見，請資料保管人補證。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "第七版先把 T2 教案列入內部評閱，另留證據欄供下一手查。T3 反思目前沒收到，請課務資料對口補，避免將內部評閱寫成完成判定。教師召集人核這次內件，課務助理依核可登錄。這個回合只交給內部看，正式評分、對外分享及安排活動均未獲准。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "第七版先用 U1 的公開資源草擬通用說明。P6 意向紙沒有使用同意書可查，我先不採用，請資料保管人補證，留下公開資料與受限資料的兩種用途。職涯主管核內件，職涯行政依核可登錄。本回合只交內部，正式評分、對外分享與安排活動都未獲准。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週把課程成果和生涯步驟變成作品",
+    "summary": "公開 UCAN 說明及青年署作業須知；不用師長帳號、學員診斷或原始意向。另設兩個領域的匿名材料。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "大專校院教育領域教師",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "用 UCAN 公開說明的進路、核心能力與課程地圖。離線用幼教活動設計和成人學習兩例，另設觀察、回饋兩欄。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "看教育人員任用條例的等級與資格差異。用自設教案和研究問題分兩個工作證據，不以課堂示例當教師資格。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀 UCAN 課程地圖的公開流程，增加一個學習成果與一個未交反思。離線用教師、共評者及課務三欄做審閱備忘。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交兩門自設課的目標、成果、回饋與待證，一頁可由同學重查且不含個人。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "學校生涯輔導教師與職涯顧問",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀青年署大專職涯補助作業須知的適用對象和目的。離線寫校內在學、公開資源、外部合作三欄，做另一個群體的進路工作坊。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "參考中央大學原聘用的企業導師及求職資源，把活動前、中、後欄和個別意向待許可分開。自設兩種公開資源。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀《學生輔導法》的發展性輔導與具名專業職務，把職涯資源、必要轉介及書面同意留席。匿名例可設活動選擇，沒有個案資料。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交群體型職涯資源頁和一張證明缺口表，讓另一人用公開、授權待查、需轉介三格回核。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "用一份實際交件問教學或職涯責任",
+    "summary": "在面談說你能查哪類原件，再看上手後是否能提意見與跟到核決。",
+    "skillsHeading": "可出示的能力",
+    "skillsOptions": [
+      {
+        "id": "grade",
+        "track": "roleA",
+        "label": "能依評量看教學證據",
+        "summary": "寫作品、準則、缺件與回饋。",
+        "interviewQuestions": [
+          "可以參與課程回顧與設計嗎？"
+        ]
+      },
+      {
+        "id": "teach",
+        "track": "roleA",
+        "label": "能分教師聘任與課務",
+        "summary": "把授課、研究及服務分欄。",
+        "interviewQuestions": [
+          "不同學期的備課如何認列？"
+        ]
+      },
+      {
+        "id": "choice",
+        "track": "roleB",
+        "label": "能按需求提公開資源",
+        "summary": "說明適用人群及下次確認。",
+        "interviewQuestions": [
+          "是否獨立帶諮詢或活動？"
+        ]
+      },
+      {
+        "id": "consent",
+        "track": "roleB",
+        "label": "會標資料用途",
+        "summary": "保留同意、轉介及已可讀欄。",
+        "interviewQuestions": [
+          "誰批准資料交下一手？"
+        ]
+      }
+    ],
+    "conditionsHeading": "日常工作條件",
+    "conditionsOptions": [
+      {
+        "id": "workload",
+        "track": "roleA",
+        "label": "考慮教學與研究負荷",
+        "summary": "問授課以外的評閱和服務。",
+        "interviewQuestions": [
+          "校務工作是否納入載量？"
+        ]
+      },
+      {
+        "id": "event",
+        "track": "roleB",
+        "label": "接受活動檔期",
+        "summary": "問晚間或假日補休與代理。",
+        "interviewQuestions": [
+          "企業參訪出勤怎麼計？"
+        ]
+      },
+      {
+        "id": "term",
+        "track": "roleB",
+        "label": "可接受約聘期限",
+        "summary": "查報酬表、年終與續聘。",
+        "interviewQuestions": [
+          "考核與調薪能查到什麼標準？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請用近期一張匿名交件說明，能查原件、提修正、看到批准分別在何時。"
+    ],
+    "crossTrackNote": "教師關注能判斷的學習資料，職涯要核下一步選擇與資料用途。",
+    "offlinePrintHint": "圈一份原件、未證事項及工時問題。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "找更偏教學或生涯支持的興趣",
+        "description": "從資料及協作方式找方向。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核兩份工作的日常",
+        "description": "比授課、進路討論與活動時段。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "繼續看其他學校職務",
+        "description": "對照課務、輔導及方案。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留下原件和工時問題",
+        "description": "帶回應、授權與工作條件去面談。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "大專校院教育領域教師職業檔案",
+        "href": "/zh-TW/career/jobs/education-teachers-postsecondary"
+      },
+      {
+        "label": "學校生涯輔導教師與職涯顧問職業檔案",
+        "href": "/zh-TW/career/jobs/educational-guidance-and-career-counselors-and-advisors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "role",
+      "question": "大專教師可以兼做職涯指導嗎？",
+      "answer": "教學可包含學生建議。專任職涯、學校輔導或依法進用的心理及社工業務各有聘約和資格，案卷取用也看用途。"
+    },
+    {
+      "id": "pay",
+      "question": "大專教育教師與職涯助理怎麼談薪酬？",
+      "answer": "問本薪區間、保證津貼、年終及出勤。問定級調薪依年資、授課及研究或方案負責。請拿一件退件回放，查可看原件、主提和追核決，辨認只收資料或轉通知。以同城、同職等、同聘別比保底和有效工時。"
+    },
+    {
+      "id": "scope",
+      "question": "調查的補教業教師可以代表大專聘用嗎？",
+      "answer": "調查合訂本排除小學以上各級公私立校。大專教師依待遇、聘任與職等看，大專職涯助理看原雇主契約。"
+    },
+    {
+      "id": "qual",
+      "question": "一般職涯顧問一定要心理師嗎？",
+      "answer": "場域、實際工作及聘用身分決定資格。校內一般職涯資源與法定專業輔導分責；需要專屬業務時依該法規辦理。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能代寫評量或替學生選職涯嗎？",
+      "answer": "可整理公開課程與資源、提示證據缺漏。實際評量及進路選擇各有當事人或責任者，未獲同意的資料不要交外部服務。"
+    },
+    {
+      "id": "evidence",
+      "question": "課堂作品可直接給職涯諮詢用嗎？",
+      "answer": "先查用途、書面同意與校內規範，資訊不足時先用可公開資料。教師評閱可以依師生課程權責獨立進行。"
+    },
+    {
+      "id": "work",
+      "question": "想轉學校職涯中心可先做什麼？",
+      "answer": "用匿名群體與兩份公開資源做一頁方案。標個別資料未用、是否需轉介、預期回饋和資料負責人。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "a",
+      "title": "A 軌職務與試做原證",
+      "links": [
+        {
+          "label": "教育人員任用條例",
+          "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=FL009439",
+          "note": "第 14、16、16-1、26 條，依教師職級核學歷、年資、著作及聘任程序。"
+        },
+        {
+          "label": "大學法",
+          "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=FL008606",
+          "note": "第 19、20 條，教師聘任程序與教師評審委員會審議。"
+        },
+        {
+          "label": "教師待遇條例",
+          "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL001446",
+          "note": "第 3 至第 6 條，待遇、適用範圍及按月支給。"
+        },
+        {
+          "label": "教育部 UCAN 教學規劃公開說明",
+          "href": "https://ucan.moe.edu.tw/application/application_2_2_1.aspx",
+          "note": "讀職涯進路、核心能力、課程地圖說明；教師應用工具另需登入。"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "title": "B 軌職務與試做原證",
+      "links": [
+        {
+          "label": "學生輔導法",
+          "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL001380",
+          "note": "第 3、6 條，法定輔導職務及分級。"
+        },
+        {
+          "label": "青年發展署 115 年大專職涯輔導補助計畫",
+          "href": "https://www.yda.gov.tw/upload/plan/file/2fdd7f05-419e-402a-9ac6-da5f22914c02.pdf#page=2",
+          "note": "作業須知實體第 1–2 頁，適用對象、目的、類別與作業階段。"
+        },
+        {
+          "label": "國立中央大學職涯發展中心專任助理公告",
+          "href": "https://careercenter.ncu.edu.tw/news/show/3083",
+          "note": "115 年 11 月 19 日刊登，原頁更新至 12 月 7 日中午截止，依契約報酬表。"
+        },
+        {
+          "label": "臺北市立大學留臺就業輔導專任助理公告",
+          "href": "https://international.utaipei.edu.tw/p/404-1006-135315.php?Lang=zh-tw",
+          "note": "115 年 11 月 17 日，學士／碩士月薪與約用期間。"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "職類與行業薪資",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查合訂本",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "合訂本 PDF 12 調查範圍與 PDF 160–163 教育業表 17。"
+        }
+      ]
+    }
+  ]
+}

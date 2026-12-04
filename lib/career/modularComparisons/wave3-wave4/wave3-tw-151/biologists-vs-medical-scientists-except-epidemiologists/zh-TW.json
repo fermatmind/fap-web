@@ -1,0 +1,574 @@
+{
+  "pairId": "biologists-vs-medical-scientists-except-epidemiologists",
+  "locale": "zh-TW",
+  "title": "生物學研究人員 vs 生醫研究人員：圖表能不能引用，和研究計畫能不能照新版執行",
+  "shortTitle": "生物學研究人員 vs 生醫研究人員",
+  "description": "同樣做研究，圖表可引用和文件有核准是兩種交付。看臺灣生物學與生醫職缺如何管版本、薪資與責任。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "研究會議拿出三張公開圖，只有一張仍指向舊來源；同桌的生醫研究計畫又只有第一版獲倫理審查通過。喜歡釐清研究證據和結論適用範圍，可以試生物學研究。想在跨組計畫中管好計畫版本、審查與成果，可試生醫研究。面談要問清這份工作把多少時間分給研究判讀、文件和協調。",
+    "roleA": {
+      "badgeTitle": "生物學研究人員",
+      "riasecLabel": "何倫 ICR",
+      "aliases": "生物研究人員、生物科學研究助理",
+      "keywords": "公開研究摘要、來源索引、比較與解釋"
+    },
+    "roleB": {
+      "badgeTitle": "生醫研究人員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "生醫研究人員、生物醫學研究助理",
+      "keywords": "研究進度、文件版控、倫理審查交接"
+    },
+    "interviewBoundaryTitle": "問清楚證據主責與文件主責",
+    "interviewBoundaryQuestions": [
+      "會獨立核對來源與圖表嗎？誰決定改稿後的公開版本？",
+      "這個職位有多少時間在研究、整理審查文件及接跨組合作者？"
+    ],
+    "riasecBoundaryNote": "何倫前三中，生物學是研究、事務、實作；生醫是研究、實作、事務。結果可用來挑工作活動。是否具備學歷、研究任務能力與實際授權，另依職缺確認。"
+  },
+  "topology": {
+    "title": "研究結論的出處和計畫文件的權限，都要留痕",
+    "summary": "能查到資料來源，要靠紀錄與圖表一致。能判斷計畫可用哪一版，要核審查對象與文件範圍。兩邊以版次為共通欄位，但各自找不同的證明。",
+    "ariaLabel": "左為生物研究證據，右為生醫研究文件，中間交換版本與缺口。",
+    "leftZoneTitle": "把公開研究說明接回來源",
+    "leftSteps": [
+      {
+        "title": "找出圖用的是什麼",
+        "detail": "看圖表下方的來源、年份與欄位。有資料版本才知道數字從哪個來源抽出。"
+      },
+      {
+        "title": "分清資料和結論",
+        "detail": "來源核實可支持對應期間的描述；把推論及假設寫在備註，另查是否需更長資料。"
+      },
+      {
+        "title": "做成果索引",
+        "detail": "將已對版、待更正和未引用分欄，附誰改、何時核，不替別組默默更新公開檔。"
+      }
+    ],
+    "centerZoneTitle": "交版次、可用範圍和下一手",
+    "upperBridge": {
+      "title": "送研究文件與證據版本",
+      "line1": "圖表來源、資料時間和確認狀態",
+      "line2": "待更正的文字不能當已審內容"
+    },
+    "lowerBridge": {
+      "title": "回送核准與變更的狀態",
+      "line1": "文件版次、審查範圍和徵詢窗口",
+      "line2": "指出哪些等待原審查會確認"
+    },
+    "rightZoneTitle": "使用文件前先核版本和狀態",
+    "rightSteps": [
+      {
+        "title": "建立文件一覽",
+        "detail": "研究案用文件名稱、版次、日期、狀態和可用範圍。正式紀錄留在機構核定的地方。"
+      },
+      {
+        "title": "把變更放進流程",
+        "detail": "看到新版須核何時送、誰確認，以及審查文件是否涵蓋新版。未知就向主持人回報。"
+      },
+      {
+        "title": "交接未決事項",
+        "detail": "寫各欄狀態時同時寫權責人與下一步，讓協作組知道舊版與新版的界線。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列核對研究成果、倫理分工與工時",
+    "summary": "先看五列交付、合作、工具、責任與代價，展開其餘 2 列核學歷及發展。",
+    "roleAColumn": "生物學研究人員",
+    "roleBColumn": "生醫研究人員",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合學歷與發展",
+    "rows": [
+      {
+        "id": "product",
+        "dimension": "交付物",
+        "roleA": "交研究摘要、可追溯的圖表索引、資料集的來源與涵蓋時間。若圖表改過版，要讓審閱的人找得到正確版次並看懂原先結論哪些要收回。",
+        "roleB": "整理研究資料、彙整結果並交研究報告或簡報。適用人體研究時，倫理送審及變更紀錄另按版本留存，由主持人與審查會依權責處理。流行病學家主要研究人群健康結果的分布與影響因素，在本比較屬另一職類。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "場域與合作對象",
+        "roleA": "可在研究機構、大學典藏與公開資料團隊，和分類、紀錄提供者或不同研究助理合作。論文、典藏異動及研究公開摘要可能是同一題目的不同交付。",
+        "roleB": "可在研究機構、大學、醫院研究部門或企業研究團隊。以文件治理而言，會與計畫主持人、協作單位、資料管理者或機構倫理窗口核對交件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具與必查欄",
+        "roleA": "可用試算表或 R 做來源、分析和圖表對照。資料字典寫採用版本、涵蓋期間、分組定義與空缺，圖表高低才有足夠上下文。",
+        "roleB": "用文件版控、研究計畫文件清單及審查資料紀錄，保留版次、日期、適用範圍和確認人。起草、已送審、已通過要用不同狀態表示。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "錯誤影響與工作代價",
+        "roleA": "來源漏填可能害讀者引用舊圖與不符期間的結論。稿件進入審閱才發現異動，需要回頭核整理表、稿件和公開格式，研究時程會受影響。",
+        "roleB": "同一文件在不同小組出現多個版本，查版本及更正交付會壓縮可用時間。審查回覆與跨組交接需要連續追蹤，待決事項可能讓進度延後。",
+        "defaultVisible": true
+      },
+      {
+        "id": "decision",
+        "dimension": "能決定什麼",
+        "roleA": "研究人員能提出假設、校對圖表及建議修稿。對外資料的使用及發布，照來源授權、機構流程和計畫角色確認。",
+        "roleB": "研究團隊可核版本、準備說明與提醒原定責任。適用法規時倫理審查由審查會處理，個別研究角色的核可權限需依機構程序確認。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "學歷與可展示的交付",
+        "roleA": "中研院海洋古生物研究室的助理招募有學士或碩士級的樣本。面談可展示公開紀錄如何重建證據鏈，另問學位及題目是否有專業加分。",
+        "roleB": "國衛院計畫助理樣本要求生物等相關碩士以上，博士後則須博士。可展示模擬版本清單及一頁審查交接，實際權限仍依計畫角色。",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "聘期與發展",
+        "roleA": "早期可能從索引、圖表與文獻回查做起，之後爭取擔任課題主責或資源管理。每個題目都問可否接觸研究設計、資料引用及稿件。",
+        "roleB": "可以從專任研究助理、研究協調往方法工作或課題主責發展。面談確認有沒有機會參與文件之外的研究解讀，並問前期延誤會否落到個人續聘。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "一頁公開摘要和一份計畫變更包，同一天進研究例會",
+    "summary": "情境模擬。會議只分派修訂與後續審查。紙上沒有個人資料、個別健康資訊或既有研究案卷。",
+    "triggerLabel": "桌上是第二版交接清單：",
+    "triggerBody": "D1、D3 的摘要圖和已公開來源版相符；D2 仍引用來源舊版。先前審查函對應生醫研究計畫第一版，第二版變更包只收到收件通知。",
+    "triggerCaveat": "主持人核定內部交接，助理記錄。適用人體研究的實際變更需依原審查會審查，本題只整理進度。",
+    "rows": [
+      {
+        "stage": "公開摘要先做查核",
+        "roleLabel": "生物學研究人員",
+        "tone": "roleA",
+        "verifiedFacts": "三張圖中 D1、D3 可接回正確版本。",
+        "openGaps": "D2 是否只需修出處或也需改結論，要由圖表作者核。",
+        "actionAndApproval": "在來源索引將 D2 標待更正，保留舊引用。"
+      },
+      {
+        "stage": "變更包先核實狀態",
+        "roleLabel": "生醫研究人員",
+        "tone": "roleB",
+        "verifiedFacts": "函與研究計畫第一版一致。",
+        "openGaps": "第二版只有收件，審查結果尚無。",
+        "actionAndApproval": "在交接清單保持第二版待審，提醒主持人核對審查結果。"
+      },
+      {
+        "stage": "兩件事各自交棒",
+        "roleLabel": "生醫研究人員",
+        "tone": "roleB",
+        "verifiedFacts": "第二版交接清單可逐項找證據。",
+        "openGaps": "公開摘要尚未補 D2，第二版變更也未獲同意。",
+        "actionAndApproval": "主持人核交接後助理登錄，兩個待查各找權責人處理。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "兩份清單都能追到版本及接手的人",
+    "recoveryAcceptanceCriteria": "能區分二張可用圖與一張待修，第一版通過與第二版收件。將圖表交作者、計畫變更告知主持人，內部登錄不改審查狀態。",
+    "defenseLayerNote": "同叫第二版的交接清單與計畫書是不同文件。每次寫狀態附完整文件名稱，才不會把日期或核准貼錯。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪調、機構聘用與倫理審查要各看哪一欄",
+    "summary": "研究機構可以按助理與博士後分級聘用，醫院另有專任、計畫及兼任。問清工作聘用與案件審查由誰負責。",
+    "salaryHeading": "研究職薪資要看合併列和行業",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本表 3 的生命科學及生物科技專業人員（含生態環境），114 年 7 月底在職全時受僱員工 7 月平均經常性薪資為新臺幣 62,095 元。表 18 醫療保健及社會工作服務業內的醫療保健業，同寬群為 55,658 元。兩職未分列，表 18 行業限受訪醫療保健業；不能代表所有生醫研究機構。調查不含金門、連江、公共行政業，另排除自營作業者、無酬家屬工作者和未領薪雇主等。\n\n生物研究助理可依學歷、年資和機構標準表敘薪，另查固定津貼及續聘。生醫研究亦有同類型研究計畫聘期，醫院、企業或研究機構可能另列職務加給、年終與績效。問合作案的審查等待時間是否計入工時，或期末只涵蓋本期。全職與兼任、委託交付費分開算。\n\n同城同級以聘書保障月數估本期收入，逐一換算固定給付、浮動條件、工時與尖峰差勤。官方 113 年全年薪資所得為 113 年全年均在職的全時受僱員工，與次年 7 月底在職口徑不同。不同契約期或不同年度，不用七月月薪乘十二去當保證年薪。",
+    "certs": [
+      {
+        "name": "生物學研究的學位初篩",
+        "officialScope": "中研院海洋古生物研究室招募有學士或碩士級研究助理。",
+        "workplaceBoundary": "學位確認與獨立研究文件責任分開。經手已公開來源仍需核授權及再用範圍。",
+        "verificationTips": "看當次要求的學位、寫作材料和職稱，不用用一份助理公告推所有研究主責。",
+        "officialLinks": [
+          {
+            "label": "中研院海洋古生物研究助理",
+            "href": "https://www.biodiv.sinica.edu.tw/zh_joinus-20260820150442",
+            "note": "學士或碩士級樣本。"
+          }
+        ]
+      },
+      {
+        "name": "生醫研究的學位層級",
+        "officialScope": "國衛院細胞及系統醫學研究所招募列計畫研究助理須相關碩士以上，博士後須有博士。",
+        "workplaceBoundary": "聘用條件說明研究專業，實際角色能接觸或簽核哪些文件再依機構與核准計畫。",
+        "verificationTips": "問這份職缺如何評估研究、文件管理和合作。",
+        "officialLinks": [
+          {
+            "label": "國衛院研究職徵才",
+            "href": "https://www.nhri.edu.tw/news/more?id=2af75548027844d1b4b4580a4415ea0e",
+            "note": "助理、博士後與資料職責。"
+          }
+        ]
+      },
+      {
+        "name": "人體研究法第 5 條",
+        "officialScope": "適用人體研究的研究主持人原則上先擬定計畫，經倫理審查委員會通過後實施；主管機關公告的免審範圍另依規定。",
+        "workplaceBoundary": "研究內容變更依法經原審查通過的審查會同意後才實施。上傳收件、內部同意與審查同意分別記錄。",
+        "verificationTips": "有疑問請由研究團隊與機構倫理窗口核對案件適用、現行版本和書面狀態。",
+        "officialLinks": [
+          {
+            "label": "人體研究法第4、5條",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020176",
+            "note": "適用範圍及變更。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "三題確認研究與文件的日常",
+    "interviewChecklistQuestions": [
+      {
+        "label": "聘期",
+        "question": "目前承諾到哪一月，年終與下期聘用何時確認？"
+      },
+      {
+        "label": "分工",
+        "question": "誰答圖表異動，誰管文件期限，是否設代理？"
+      },
+      {
+        "label": "工時",
+        "question": "送審及期末報告撞期時，工時如何記錄和調整？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週完成一張圖表索引或文件交接清單",
+    "summary": "只讀臺灣公開說明或空白文件名稱，不用取得個案，也不送件。兩軌各有一份可供同學核對的紙面交付。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "生物學研究人員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "借 TBN 資料集資訊的來源與涵蓋範圍，為自己的兩張示意圖做元資料卡，標來源、版本、日期。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀 TaiBIF 資料標準化的共享欄位，定義示意圖用的三欄和可比較範圍，交一頁欄位字典。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "對照 TBN 下載欄位說明，給每張圖補用途與限制，再自訂一次圖表改版，記更新的引用和仍未確認處。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "用 TBN 頁面的來源資訊格式排一頁研究公開摘要索引，請同學指出舊圖還在不在、版本和期間能否找回。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "生醫研究人員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀《人體研究法》第 4、5 條，自訂一張分工表，寫主持人、原審查會及研究助理是誰，列原則與例外的判斷權。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀疾管署公示 IRB-002 和 IRB-006 的表單清單，用紙做「新案、變更」兩張封面索引，各標文件版次、狀態和日期。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "對照臺大醫院公開程序目錄的變更與文件保管兩列，編一段新舊版本交接，讓同學指出收件與審查同意是不同狀態。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "取疾管署公示清單的期中、結案和資料管理表名，做模擬交班頁，標手邊具備的核准、待確認和找哪位角色。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你想主責哪種核對，願意接受哪種時程",
+    "summary": "帶一份你做得到的交付，以及一題關於日常安排的問題。興趣與能否擔任某角色各自確認。",
+    "skillsHeading": "能展示的研究工作能力",
+    "skillsOptions": [
+      {
+        "id": "source",
+        "track": "roleA",
+        "label": "能讓圖表追到來源",
+        "summary": "寫出資料範圍、版本和圖表引用能支持的敘述。",
+        "interviewQuestions": [
+          "你們怎麼同步圖和資料更新？"
+        ]
+      },
+      {
+        "id": "editor",
+        "track": "roleA",
+        "label": "能寫出研究結論的限制",
+        "summary": "指出哪種訊息只有描述用途，並註明接續需什麼原證。",
+        "interviewQuestions": [
+          "研究稿在哪個階段會再核來源？"
+        ]
+      },
+      {
+        "id": "doc",
+        "track": "roleB",
+        "label": "能核對通過文件的版次",
+        "summary": "用清單區分草稿、收件、已審及適用範圍。",
+        "interviewQuestions": [
+          "狀態對不到時，誰能和倫理窗口確認？"
+        ]
+      },
+      {
+        "id": "owner",
+        "track": "roleB",
+        "label": "能交待決清單和下一手",
+        "summary": "記下一次追蹤日期，各欄要可移交。",
+        "interviewQuestions": [
+          "誰負責跨組回覆時程？"
+        ]
+      }
+    ],
+    "conditionsHeading": "願意承受的制約",
+    "conditionsOptions": [
+      {
+        "id": "redo",
+        "track": "roleA",
+        "label": "圖表來源變更時重查",
+        "summary": "同一結果可能出現在簡報與公開稿，兩邊都需核對。",
+        "interviewQuestions": [
+          "報告交件後誰維護圖表？"
+        ]
+      },
+      {
+        "id": "delay",
+        "track": "roleB",
+        "label": "排程受外部審查影響",
+        "summary": "跨組協作要等不同核准，能推進與需停下的事要分清。",
+        "interviewQuestions": [
+          "會收到什麼通知，誰負責追進度？"
+        ]
+      },
+      {
+        "id": "renew",
+        "track": "roleB",
+        "label": "可接受約定期研究聘用",
+        "summary": "期末多項報告、代理與下一年度的不確定性可能重疊。",
+        "interviewQuestions": [
+          "近兩年續聘與編制如何？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "可否說明一件研究成果從資料改版到發表如何核？"
+    ],
+    "crossTrackNote": "主管願意讓一人同做分析和文件時，要問工時與主責排序。用最常被追的交付判斷自己要投入哪一邊。",
+    "offlinePrintHint": "在面談筆記寫一份作品、角色範圍和最晚確認日。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：舊圖引用與審查收件各怎麼記",
+    "summary": "以離線卡任選一軌寫交班句，逐筆說明目前可用內容和需要找的人，再展開樣答比較。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開版研究倫理規定：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "法務部人體研究法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020176",
+        "note": "可參考第 5 條。資料全為公共摘要與行政狀態的模擬。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "第二版交接清單列公開研究摘要圖 D1、D2、D3。D1、D3 與公開來源的正確版相符，D2 用了舊版引用，更正後圖意是否受影響仍未知。另有一個適用人體研究法的模擬生醫研究計畫，第一版有通過函，第二版變更只有收件通知，沒有原審查會的同意。公開圖與計畫書是兩個各自編號的案件。研究主持人核交接，助理依核准登錄；圖表作者回覆引用，原審查會依程序決定研究變更。",
+    "taskA": {
+      "title": "A 軌｜交研究摘要圖表索引",
+      "instruction": "寫可用及待修的數字和圖號，交代 D2 追問誰與保留什麼。並註明索引交接如何核准。"
+    },
+    "taskB": {
+      "title": "B 軌｜交研究計畫的變更狀態",
+      "instruction": "寫哪一版有什麼文件、第二版目前能不能實施、還要等誰確認，並交代內部交班怎麼記。"
+    },
+    "rubricTitle": "用第二版清單核四個判斷",
+    "rubricHeading": "共用兩項，加你選的一軌",
+    "rubricPassRule": "每軌四項全符合即可。沿用題內的授權分工。",
+    "rubricItems": [
+      "共用：標第二版交接清單，圖表和計畫是不同編號。",
+      "共用：主持人核內部交接，助理依核可登錄。",
+      "A軌：兩張來源相符，D1 和 D3；D2 一張待修。",
+      "A軌：保留 D2 舊引用，詢圖表作者，圖意是否需改仍未知。",
+      "B軌：計畫第一版通過，第二版目前只有收件。",
+      "B軌：第二版待原審查會同意才能實施，內部登錄不取代。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "機構第二版交接清單的圖表索引與研究計畫依各自案號登錄。D1、D3 兩張可用，D2 一張待修。保留 D2 舊引用，請圖表作者確認新來源和圖意，是否需改仍未知。主持人先核內部交接，助理再登錄。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "第二版交接清單中，研究計畫和公開圖表依各自案號登錄。計畫第一版已通過，第二版只有收件通知，不可先實施，等原審查會同意才改。主持人核定內部交接，助理登錄；登錄只留狀態。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "選出想反覆做的研究活動",
+        "description": "區分你對找來源、核研究結論和追文件的喜好。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "檢查研究工時和協作偏好",
+        "description": "把獨立分析、跨組審閱和期限放入工作選擇。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "換一組實際職務比較",
+        "description": "研究助理、資料管理或跨團隊工作都可拿來比較。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "帶一張摘要索引進面談",
+        "description": "記哪項可演示、如何說明期限與授權問題。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "生物學研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/biologists"
+      },
+      {
+        "label": "生醫研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/medical-scientists-except-epidemiologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "scope",
+      "question": "生物學與生醫都做研究，為什麼要分兩個選擇？",
+      "answer": "可看研究問題和交付的主要讀者。生物學工作的例子中，需要把生物紀錄和圖表解釋交回來源；生醫研究會有跨組計畫、核准範圍及文件版次，有適用人體研究時會再多一道正式的倫理審查。"
+    },
+    {
+      "id": "pay",
+      "question": "同城同級怎麼判斷薪資和進階條件？",
+      "answer": "先比保證薪級、固定月數、年終與績效條件，再列學歷、研究經驗、是否主責跨組交件及專案協調作為定級線索。警惕續聘含糊、跨組回覆常超時、兼任任務混算全職待遇。把兩份同城同級書面承諾換成保障年額及有效工時，再看交通、津貼和變動給付。"
+    },
+    {
+      "id": "degree",
+      "question": "生醫研究人員入行一定要博士嗎？",
+      "answer": "國衛院的樣本同時列研究助理和博士後，前者要求相關碩士或以上，後者要求博士。各單位依題目再挑學歷及研究成果。面談可先問這份職位是否負責獨立研究、文件或跨組行政。"
+    },
+    {
+      "id": "permission",
+      "question": "有研究助理職稱就能核准計畫變更嗎？",
+      "answer": "研究助理可協助彙整、登錄和追蹤。適用人體研究法的案件，變更依第 5 條要獲原審查會同意才能實施，主持人確認內部交接是不同環節。遇需免審或適用不明，請照機構窗口查明。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能接手這兩職的哪些文書？",
+      "answer": "可以協助比對已公開的標題和版次、草擬變更表欄或做缺欄提醒。來源真實性、圖表是否仍支持結論、審查函與計畫是否相符，以及誰能確認，都由有權的人核。可練習用自訂資料做版本比對。"
+    },
+    {
+      "id": "proof",
+      "question": "圖表來源引用改了，摘要需要整頁重寫嗎？",
+      "answer": "先找改的是文字、分組、期間或原始紀錄。請圖表作者確認是否改變結論，留下舊引用和待判斷內容。能清楚追到兩版才決定哪些段落更新，並由原權責角色核定發布。"
+    },
+    {
+      "id": "portfolio",
+      "question": "從本科轉生醫研究，有哪些作品可以先準備？",
+      "answer": "可用匿名示例做版本查核和研究摘要索引，練習找公開規定、解釋版次、指名誰能審。也可做一份讀過的公開研究圖註校對。履歷說清楚哪些只是紙上模擬，以及實際職缺想學什麼。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "學研聘用公開例",
+      "links": [
+        {
+          "label": "中研院海洋古生物研究助理",
+          "href": "https://www.biodiv.sinica.edu.tw/zh_joinus-20260820150442",
+          "note": "學士或碩士級。"
+        },
+        {
+          "label": "國衛院細胞及系統醫學研究所徵才",
+          "href": "https://www.nhri.edu.tw/news/more?id=2af75548027844d1b4b4580a4415ea0e",
+          "note": "職務列資料整理與管理、研究成果彙整、報告及簡報；統計或資料分析為加分條件。"
+        }
+      ]
+    },
+    {
+      "id": "workshop",
+      "title": "公開閱讀材料",
+      "links": [
+        {
+          "label": "TBN 資料集呈現",
+          "href": "https://www.tbn.org.tw/about/faq/80178776",
+          "note": "版本、來源。"
+        },
+        {
+          "label": "TaiBIF 資料標準化",
+          "href": "https://portal.taibif.tw/zh-hant/open-standard",
+          "note": "欄位定義。"
+        },
+        {
+          "label": "TBN 下載欄位說明",
+          "href": "https://www.tbn.org.tw/about/faq/82958628",
+          "note": "讀欄位不用下載紀錄。"
+        },
+        {
+          "label": "疾管署研究倫理表單",
+          "href": "https://www.cdc.gov.tw/Category/ListContent/FcYPTXz3yjkxGdwTvJXIWw?uaid=lWnrwMRCc2M1G5eFHv2mtw",
+          "note": "公示清單提供新案、變更及資料管理表名。"
+        },
+        {
+          "label": "臺大醫院研究倫理組 SOP",
+          "href": "https://www.ntuh.gov.tw/RECO/Fpage.action?fid=1964&muid=2104",
+          "note": "程序目錄含變更與文件保管。"
+        }
+      ]
+    },
+    {
+      "id": "qualified",
+      "title": "法規與薪酬證據",
+      "links": [
+        {
+          "label": "人體研究法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020176",
+          "note": "第 4、5 條。"
+        },
+        {
+          "label": "勞動部職類別薪資 114 年合訂本",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "表3及表18。"
+        }
+      ]
+    }
+  ]
+}

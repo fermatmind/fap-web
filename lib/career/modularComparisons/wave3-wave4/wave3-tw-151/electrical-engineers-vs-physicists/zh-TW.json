@@ -1,0 +1,541 @@
+{
+  "pairId": "electrical-engineers-vs-physicists",
+  "locale": "zh-TW",
+  "title": "電機工程師 vs 物理研究人員：E1 的 +2.2 比 E2 正限 +2.0 高 0.2 單位，能驗收嗎",
+  "description": "從溫度漂移摘要比較電機設計驗證與物理研究的規格、樣本、推論界線、臺灣薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "溫度漂移摘要 P24 的 E1 讀值 +2.2，與 E2 正限 +2.0 跨版紙面相比高 0.2 單位；E2 同版讀值沒附。研究附件缺乙組樣本數及共同對照資訊。電機工程師要交代哪版產品已有驗證、哪版應補；物理研究人員要評估兩組摘要是否能支持同一個解釋。想以規格和版次為依據交結果，先看電機；想追現象、對照與推論，先看物理研究。",
+    "roleA": {
+      "badgeTitle": "電機工程師",
+      "riasecLabel": "何倫 RIC",
+      "aliases": "電機工程師、設計驗證、電氣工程",
+      "keywords": "驗證版本、規格、界線、簽核與追溯"
+    },
+    "roleB": {
+      "badgeTitle": "物理研究人員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "物理研究人員、物理研究員、物理專題研究",
+      "keywords": "樣本數、對照、不確定度、研究備忘"
+    },
+    "interviewBoundaryTitle": "面談怎麼看原始證據",
+    "interviewBoundaryQuestions": [
+      "新舊設計並存時，驗證主管如何判定已覆核的版本？",
+      "研究職的資料和署名權在誰手上，有多少時間可建立自己的題目？"
+    ],
+    "riasecBoundaryNote": "兩職都有研究與實作需求。何倫可協助整理喜歡哪種活動，研究任用和工程簽核再照職缺核。"
+  },
+  "topology": {
+    "title": "工程規格與研究假設，各有可核的證據",
+    "summary": "同一份摘要有工程界線和分群資料。兩線都要回來源，但能落定的事情不同。",
+    "ariaLabel": "電機規格驗證與物理資料限制",
+    "leftZoneTitle": "先核工程讀值屬哪版",
+    "leftSteps": [
+      {
+        "title": "用規格定核對欄",
+        "detail": "把核准版、界線、單位和日期抄成可讀的對照表，使接手的人能看出是值超出還是版本不明。"
+      },
+      {
+        "title": "逐筆回驗證原頁",
+        "detail": "把測試讀值和物件版本放同一列。沒有新版的資料，只能標待驗，不能用對照讀值替新版結案。"
+      },
+      {
+        "title": "交給設計驗證主管",
+        "detail": "提出缺少新版報告的事實及原頁來源。主管核可選擇退件、補測證明或協調交付。"
+      }
+    ],
+    "centerZoneTitle": "溫度漂移摘要 P24",
+    "upperBridge": {
+      "title": "傳達工程驗收侷限",
+      "line1": "說清讀值比較僅憑一版文件。",
+      "line2": "標缺新版量測，方便主管決定改哪張交件。"
+    },
+    "lowerBridge": {
+      "title": "傳達研究推論侷限",
+      "line1": "寫明樣本數、對照與統計口徑。",
+      "line2": "不以平均差直接認因果。"
+    },
+    "rightZoneTitle": "先核物理解釋有多少範圍",
+    "rightSteps": [
+      {
+        "title": "整理兩組基本資料",
+        "detail": "把均值、樣本數、群組條件與時點分欄，區分哪些資料沒給和確定沒有。"
+      },
+      {
+        "title": "從數字回研究設計",
+        "detail": "看是否有合用對照、重複測量或不確定度資訊。標出條件未知會限制哪種解釋。"
+      },
+      {
+        "title": "保留可再讀的備忘",
+        "detail": "將描述性差異和原因推論分開，交研究主持人確認資料可比性及後續研究方向。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "把要交的證據與能選的題目一起問",
+    "summary": "研究及電機驗證都有數據，但用人端往往看重不同的責任和訓練。",
+    "roleAColumn": "電機工程師",
+    "roleBColumn": "物理研究人員",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "成品",
+        "roleA": "規格版次、驗證差異、覆核和發行資料，由專案或設計線使用。",
+        "roleB": "研究備忘、資料字典、圖表與論文或技術報告。留下研究條件和可再讀的出處。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "看資料要做的事",
+        "roleA": "找明確上下限與單位，核數字是否真出自當前物件版本。",
+        "roleB": "先看資料分群、樣本數、不確定度與共同對照，保留原因和量測條件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "工具",
+        "roleA": "版控、驗證紀錄與試算表，必要時另學設計或驗證軟體。",
+        "roleB": "研究筆記、統計與圖表工具。附件預期會說明資料如何取得及哪一筆有缺。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "合作角色",
+        "roleA": "設計、驗證、產品及品保對上放行門檻，另一位覆核者看重要假設。",
+        "roleB": "與主持人、共同作者、統計或量測支援人員對齊方法。影響對外發表由團隊核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "做久的代價",
+        "roleA": "看見超界的數字仍得先追版本，受到專案時程和合約驗收的催促。",
+        "roleB": "短期沒有可明確解釋的結果也要寫清資料。若期待每週交結論，這種等待會有壓力。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "培訓",
+        "roleA": "可從原圖受理與驗證開始。勤眾興業電子硬體職缺列可靠度驗證、文件審查與跨部門合作，屬具名雇主案例。",
+        "roleB": "研究助理、研究技師與研究人員各有學經歷。物理所研究職要求博士或相當學歷及博士後經歷。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "可辨識的作品",
+        "roleA": "一張規格對照說明數值如何判、哪一版仍待驗及誰核正式結果。",
+        "roleB": "一頁資料摘要寫哪些條件受限，另有能讓讀者確認均值是怎麼來的原證。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "時間",
+        "roleA": "問驗收期是否固定、客戶期限遇更版時誰議價或談延期。",
+        "roleB": "問聘期、經費、升遷及發表，若需同時做支援或教學，先確認工時分配。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "相差零點四的摘要，能支持哪些問題",
+    "summary": "P24 各保留驗證或研究附件。電機追版次，物理追樣本證據。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "十六時收件。工程線看到核准規格 E2，研究線收到甲乙兩組均值。",
+    "triggerCaveat": "用合成摘要，不接觸真設備；各軌只有共同封面和自己的記錄可閱，不能先定原因。",
+    "rows": [
+      {
+        "stage": "工程第一讀",
+        "roleLabel": "電機工程師",
+        "tone": "roleA",
+        "verifiedFacts": "E2 界線 ±2.0，E1 兩筆為 +1.8 和 +2.2。",
+        "openGaps": "未給 E2 讀值。",
+        "actionAndApproval": "交設計驗證主管核新版驗證。"
+      },
+      {
+        "stage": "研究第一讀",
+        "roleLabel": "物理研究人員",
+        "tone": "roleB",
+        "verifiedFacts": "甲均值 1.8、樣本四筆，乙均值 2.2。",
+        "openGaps": "乙樣本數與共同對照是否存在未知。",
+        "actionAndApproval": "寫描述性差，交研究主持人核來源。"
+      },
+      {
+        "stage": "覆核前",
+        "roleLabel": "兩位主管",
+        "tone": "roleB",
+        "verifiedFacts": "兩種缺件已寫明來源與版次。",
+        "openGaps": "未提供是否同條件及正式審閱時點。",
+        "actionAndApproval": "主管各自核稿，暫保持待核。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "離開會議前兩份註記要各自能讀",
+    "recoveryAcceptanceCriteria": "工程只用正確版本核正式驗證。研究摘要分數量差與可推論範圍。待補件與完成日期明確保留未知。",
+    "defenseLayerNote": "主動問需要哪一張資料才能判定，讓討論集中在可補的證據。"
+  },
+  "payAndCerts": {
+    "title": "臺灣物理研究與電機工程的待遇口徑",
+    "summary": "受聘研究人員、計畫研究助理和企業工程的責任與待遇分開看。統計寬組只支持對照調查列。",
+    "salaryHeading": "全體與專業、科學及技術服務業",
+    "salaryBody": "勞動部 114 年職類別薪資調查。表 3 工業及服務業全體的電機、電子工程師有 143,816 人，114 年 7 月平均經常性薪資 75,649 元，113 年全年平均薪資所得 140.6 萬元，均為新臺幣。同表數理工程及地球科學研究人員有 903 人，兩項平均為 76,607 元及 111.6 萬元。表 15 專業、科學及技術服務業總計的電機、電子工程師是 14,161 人、84,906 元和 126.4 萬元，研究寬組是 888 人、76,900 元和 111.9 萬元，都是同期間與單位的平均。人數與月均是 114 年 7 月底在職的全時受僱員工，年均是 113 年全年均在職的全時受僱員工。全年薪資所得含本薪、符合口徑的績效、年終獎金及津貼，排除加班費與免稅額度內的伙食津貼。政府機關、小學以上各級公私校、兼職及自營不在調查內。物理研究也會在公部門或大學，另查任用。單一電機及物理未單列，無法推算同城精確薪差。\n\n研究單位公告應查是正式研究人員、技師、約聘助理或博士後，核薪依學經歷、機構及計畫。中研院原分所原公告的碩士級光電研究助理起薪新臺幣 44,968 元，工作地點為臺大校總區；它是單一研究支援職缺。工程職標準可另問專案、固定津貼、產線支援和條件獎金。\n\n按同城、同雇用型態、同職等及同工時，先用固定月薪 × 保證月數＋全年固定津貼算保底年額，再除以全年約定工時比較。研究聘期、續聘及計畫結束另列；工程支援時數和補休亦另核。將保證總額與不保證的專案、獎金另記，了解正式待遇能維持多久。",
+    "certs": [
+      {
+        "name": "電機工程職缺與特定法定角色",
+        "officialScope": "一般電機工程師依職缺任用。《電業法》及《用電場所及專任電氣技術人員管理規則》規定，裝有電力設備的受電場所，特高壓應置高級電氣技術人員，高壓應置中級。裝有電力設備、低壓受電且契約容量達 50 瓩的工廠、礦場或供公眾使用建築物置初級。依法也可委託合格用電設備檢驗維護業，並向地方主管機關辦理登記。",
+        "workplaceBoundary": "高級可憑電機技師資格或規則所列甲級技術士，中級可憑甲種電匠、所列乙級技術士或高級資格，初級可憑乙種電匠、所列丙級技術士或上級資格。依《電業法》及《電業設備及用戶用電設備工程設計及監造範圍認定標準》，主管機關所定範圍的設計及監造由依法登記執業的電機技師或相關專業技師辦理。所定範圍外由電機技師或電器承裝業辦理。工程若僅供該政府機關或公營事業機構自用，可由該機關或機構內依法領有電機技師或相關專業技師證書的人員辦理設計及監造。考試資格、執業及內部驗收各有要求。",
+        "verificationTips": "用一張規格及版本覆核表證明資料追溯，再問主管如何授權外部簽核與內部驗收。",
+        "officialLinks": [
+          {
+            "label": "電業法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030011"
+          },
+          {
+            "label": "用電場所及專任電氣技術人員管理規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130071"
+          },
+          {
+            "label": "電業設備及用戶用電設備工程設計及監造範圍認定標準",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130020"
+          },
+          {
+            "label": "考選部技師考試規則修正附件",
+            "href": "https://wwwc.moex.gov.tw/main/controls/wHandEditorExtend_File.ashx?Fun=Menu&file_id=1664&item_id=235&menu_id=235#page=11"
+          }
+        ]
+      },
+      {
+        "name": "物理研究員與研究支援任用",
+        "officialScope": "中研院物理所公開研究人員需博士或相當學歷、適當博士後經歷；研究技師公告另有技術支援的專長條件。",
+        "workplaceBoundary": "不同機構可能有研究助理、博士後、研究技師及研究人員。原分所單一公告是碩士級光電研究助理，要求與正式研究人員不同。",
+        "verificationTips": "看公告聘期、研究自主度、成果及署名，再核自己能展示的研究資料。",
+        "officialLinks": [
+          {
+            "label": "中研院物理所研究人員與研究技師",
+            "href": "https://www.phys.sinica.edu.tw/brow.php?fid=9&id=72"
+          },
+          {
+            "label": "中研院原分所研究助理公告",
+            "href": "https://www.sinica.edu.tw/tw/recruitment_content/53/12218"
+          },
+          {
+            "label": "標檢局國家度量衡標準實驗室",
+            "href": "https://www.bsmi.gov.tw/bsmiGIP/wSite/ct?ctNode=8972&mp=111&xItem=90402"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面試問哪些資料拿得到",
+    "interviewChecklistQuestions": [
+      {
+        "label": "核准圖",
+        "question": "工程驗證能讀核准圖與原表，還是只有整理比對後的截圖？"
+      },
+      {
+        "label": "研究條件",
+        "question": "有誰支援建資料、模型與報告，主要時間能否留給自己的題目？"
+      },
+      {
+        "label": "工時和聘期",
+        "question": "如工作需等隊列或跨組覆核，時間如何認列，續聘依什麼？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "選規格驗證或追物理原因",
+    "summary": "各挑一條日常能做的事及一條希望雇主說清的條件。",
+    "skillsHeading": "可帶入職缺的技能",
+    "skillsOptions": [
+      {
+        "id": "limits",
+        "track": "roleA",
+        "label": "會寫量測差異與來源",
+        "summary": "把值、單位、界線及版本繫到同一份原證，說清已核範圍。",
+        "interviewQuestions": [
+          "新版原件未給時由誰要資料？"
+        ]
+      },
+      {
+        "id": "validate",
+        "track": "roleA",
+        "label": "會管理驗證未結案的下一步",
+        "summary": "交主管一張期限與證據表，使下一次覆核可重播。",
+        "interviewQuestions": [
+          "驗收前有幾輪審閱，對外文件誰負責？"
+        ]
+      },
+      {
+        "id": "groups",
+        "track": "roleB",
+        "label": "喜歡追重複與對照",
+        "summary": "一筆摘要可以先列已知和未知，不會太早提出結論。",
+        "interviewQuestions": [
+          "研究者能否追原始測量及樣本資訊？"
+        ]
+      },
+      {
+        "id": "writing",
+        "track": "roleB",
+        "label": "能斷開差值與原因",
+        "summary": "可向不熟研究的讀者說明為何一次均值差只支持描述。",
+        "interviewQuestions": [
+          "研究備忘或發表由誰核解釋與用語？"
+        ]
+      }
+    ],
+    "conditionsHeading": "需要長期承受的條件",
+    "conditionsOptions": [
+      {
+        "id": "due",
+        "track": "roleA",
+        "label": "能在期限中把錯誤提早說",
+        "summary": "發現版本差可能打亂下游，願意提早確認缺頁。",
+        "interviewQuestions": [
+          "能否調整交付時程，還是需要同日補完？"
+        ]
+      },
+      {
+        "id": "time",
+        "track": "roleA",
+        "label": "知道值班和支援的底線",
+        "summary": "核不同場地的工時、休息及續約前負責同事。",
+        "interviewQuestions": [
+          "實際外勤頻度，核對是遠端還是到場？"
+        ]
+      },
+      {
+        "id": "uncertain",
+        "track": "roleB",
+        "label": "能接受一段時間沒有結論",
+        "summary": "研究成果未必能按週出現，想想哪些活動仍讓你覺得有進展。",
+        "interviewQuestions": [
+          "續聘看論文、計畫、教學或技術支援？"
+        ]
+      },
+      {
+        "id": "attribution",
+        "track": "roleB",
+        "label": "希望知道成果署名及資料去處",
+        "summary": "研究工作可能涉及跨校或外部計畫，面談問可留在作品集的範圍。",
+        "interviewQuestions": [
+          "原資料、圖表和摘要可怎麼對外分享？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "現在的職缺最需要你覆核的是驗收書還是研究備忘？",
+      "掌握證據的角色可否給新手安排讀原件？"
+    ],
+    "crossTrackNote": "若同時做產品工程與研究，問專案優先次序、資料權責及職等是否兼顧兩端。",
+    "offlinePrintHint": "可帶 P24 匿名規格對照或分群摘要，準備哪題不能先答的理由。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜規格線可以算，哪個結論還要保留",
+    "summary": "任選一軌。讀溫度漂移摘要 P24 的共同封面，十六時收件；只拿自己的附件。紙上寫驗證札記或研究備忘，保留原值和未知。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "標檢局國家度量衡標準實驗室",
+        "href": "https://www.bsmi.gov.tw/bsmiGIP/wSite/ct?ctNode=8972&mp=111&xItem=90402"
+      },
+      {
+        "label": "中研院物理所研究人員與研究技師",
+        "href": "https://www.phys.sinica.edu.tw/brow.php?fid=9&id=72"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "標檢局說明量測追溯及不確定度，中研院物理所原頁區分研究及技術支援。離線可畫版本、界線、讀值、樣本數、對照及負責人。\n\nA 附件 E2 為已核規格，偏移界線為正負 2.0 單位；兩筆讀值 +1.8、+2.2 均在 E1 覆核表。沒有 E2 讀值。B 附件甲均值 1.8 與四筆樣本，乙均值 2.2，未給乙樣本數。\n\n共同對照是否存在未知。工程交設計驗證主管；研究交主持人。不能跨閱、改原件、判定新版驗收或原因。",
+    "taskA": {
+      "title": "交版次及規格差異",
+      "instruction": "算讀值和正界線的差，明寫同版驗證缺口與覆核人。"
+    },
+    "taskB": {
+      "title": "交樣本證據備忘",
+      "instruction": "寫甲乙均值差、兩組樣本數的已知與未知，保留共同對照未知。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：寫 P24、十六時及原附件分權。",
+      "共用：原狀待核，無正式判定。",
+      "A軌：E1 的 +1.8 比 E2 正界線低 0.2 單位，+2.2 高 0.2 單位。",
+      "A軌：沒有 E2 同版讀值，交設計驗證主管。",
+      "B軌：乙較甲多 0.4，甲四筆、乙樣本數未知。",
+      "B軌：對照是否存在未知，不推原因，交研究主持人。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "P24 十六時收件，只看工程附件。用核准 E2 的正界線 2.0 做紙面對照，E1 的 +1.8 低 0.2 單位，+2.2 高 0.2 單位。結果只說數字差，兩筆原件皆屬 E1，未見 E2 讀值，不能判新版通過或失敗。保留版次和頁面來源給設計驗證主管，先留待核，不改原件也不宣布正式驗收，並請核補件的人員與原表位置。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "P24 十六時收件，只看研究附件。乙均值 2.2，較甲的 1.8 多 0.4；甲有四筆，乙樣本數未給。是否有共同對照未知，不能把均值差寫成物理原因。我保留研究附件內兩組摘要的群組和來源，交研究主持人核樣本數、對照與可推論範圍。只交備忘，原件與待核狀態維持。"
+  },
+  "tools": {
+    "title": "找到想追的那種差異",
+    "summary": "先用差異單看想做工程覆核還是研究限制，再看適合的工作。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "看你的工作興趣",
+        "description": "用何倫分辨規格驗證、動手與追原因的興趣。",
+        "purposeHint": "先探索自己願意花時間的證據。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "用工作方式核職缺",
+        "description": "把主管覆核、短期成果、重複測量與合作都列出。",
+        "purposeHint": "目前作答頁與完整興趣報告範例使用簡體中文。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "試另一組職務",
+        "description": "想做硬體或學術研究可另看領域相近的職務。",
+        "purposeHint": "仍以自己最想交的作品為主。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "留三個面試查核點",
+        "description": "記版本、樣本、覆核責任和工時。",
+        "purposeHint": "以合成的差異單做對話起點。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "電機工程師職業檔案",
+        "href": "/zh-TW/career/jobs/electrical-engineers"
+      },
+      {
+        "label": "物理研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/physicists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "已經有一筆超過界線，能直接認定新版失敗嗎？",
+      "answer": "看讀值所在版次。把舊版讀值和核准界線比較只支持數值關係，新版驗證缺件仍不能定結果。交具權責的驗證人員核。"
+    },
+    {
+      "id": "faq-2",
+      "question": "物理研究需要博士嗎？",
+      "answer": "中研院物理所研究人員招募原文要求博士或相當學歷及適當博士後經歷。研究技師與支援職缺看另外的學經歷和任務，院所與企業職務也各有任用。"
+    },
+    {
+      "id": "faq-3",
+      "question": "2026 年 AI 可協助寫研究摘要嗎？",
+      "answer": "可以整理獲准資料的版次與均值、標空欄或起草圖說。人要核樣本和原證，覆核可比性、因果推論與正式驗收，還要遵循機構的資料規定。"
+    },
+    {
+      "id": "faq-4",
+      "question": "怎麼比較研究和電機待遇？",
+      "answer": "先問保底月薪、保證月份、固定津貼與有條件給付。再問定級、試用後調薪及升等標準。問工作是否主要只抄表、轉寄紀錄或整理格式。對照同城、同雇用、同職等及同工時的書面待遇。"
+    },
+    {
+      "id": "faq-5",
+      "question": "工程驗證經驗能用到研究嗎？",
+      "answer": "能帶走資料追溯、版本管理與明示未知的習慣。研究還要瞭解對照、重複量測和推論邊界。找職缺時可問進組後要補的方法。"
+    },
+    {
+      "id": "faq-6",
+      "question": "博士班專題能否當第一份研究作品？",
+      "answer": "先查指導老師與研究機構的資料授權。面試可說明研究問題、對照如何紀錄、樣本缺口及數字可以支持到哪裡，只用公開或自製資料。若申請電機設計驗證，再補一張版本與規格的對照，說清楚讀值是來自何物件、用哪一份界線以及誰核對。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "勞動部薪資原頁",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部完整調查表 3 全體",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部表 15 專業、科學及技術服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=136"
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "title": "電機任用與研究職缺",
+      "links": [
+        {
+          "label": "電業法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030011"
+        },
+        {
+          "label": "用電場所及專任電氣技術人員管理規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130071"
+        },
+        {
+          "label": "考選部技師考試規則修正附件",
+          "href": "https://wwwc.moex.gov.tw/main/controls/wHandEditorExtend_File.ashx?Fun=Menu&file_id=1664&item_id=235&menu_id=235#page=11"
+        },
+        {
+          "label": "中研院物理所研究人員與研究技師",
+          "href": "https://www.phys.sinica.edu.tw/brow.php?fid=9&id=72"
+        },
+        {
+          "label": "中研院原分所研究助理公告",
+          "href": "https://www.sinica.edu.tw/tw/recruitment_content/53/12218"
+        },
+        {
+          "label": "電業設備及用戶用電設備工程設計及監造範圍認定標準",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130020"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "量測及校正溯源與驗證",
+      "links": [
+        {
+          "label": "標檢局國家度量衡標準實驗室",
+          "href": "https://www.bsmi.gov.tw/bsmiGIP/wSite/ct?ctNode=8972&mp=111&xItem=90402"
+        },
+        {
+          "label": "TAF 測試實驗室認證",
+          "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/"
+        },
+        {
+          "label": "勤眾興業電子硬體工程師 14774881",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=364946&HIRE_ID=14774881&R2=11"
+        }
+      ]
+    }
+  ]
+}

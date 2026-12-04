@@ -1,0 +1,597 @@
+{
+  "hero": {
+    "directAnswer": "A ferry is getting a heavier replacement pump. Someone must account for the change in the design records, and someone onboard must tell the officer what the crew observed about the existing equipment. A marine design engineer or naval architect prepares the technical evidence for the ship change. A sailor or marine oiler keeps an accurate onboard handoff under the officer responsible for the watch. Choose design if you would like to reason from drawings, machinery requirements and weight records. Choose a crew route if you want to work with a watch and help maintain the vessel's daily operation. The marine design occupation here is distinct from a credentialed shipboard engineering officer.",
+    "roleA": {
+      "badgeTitle": "Marine Engineer or Naval Architect",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Naval Architect, Marine Architect",
+      "keywords": "General arrangement, lightship, machinery systems"
+    },
+    "roleB": {
+      "badgeTitle": "Sailor or Marine Oiler",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Deckhand, Able Seafarer, Oiler",
+      "keywords": "Deck watch, engine watch, equipment log"
+    },
+    "interviewBoundaryTitle": "Ask what kind of marine work the vacancy means",
+    "interviewBoundaryQuestions": [
+      "Is this a shore design or shipyard assignment, and what part of the engineering submission would I own?",
+      "Is this deck or engine work, and which rating, route and watch schedule does the employer require?"
+    ],
+    "riasecBoundaryNote": "Holland codes reflect interests. The vessel, credential, technical preparation and work sample address eligibility and readiness."
+  },
+  "topology": {
+    "title": "One refit, two records to trust",
+    "summary": "The owner needs a versioned engineering packet and current shipboard observations. A common equipment identifier makes it possible to compare them without blending authority.",
+    "ariaLabel": "Three design review steps and three crew handoff steps",
+    "leftZoneTitle": "Design and yard",
+    "leftSteps": [
+      {
+        "title": "Freeze the configuration",
+        "detail": "Compare the current general arrangement drawing, equipment list and latest approved lightship records, where relevant."
+      },
+      {
+        "title": "Identify the design delta",
+        "detail": "Record additions, removals and relocations. Review what the change may mean for weight, machinery access or the reference in the stability booklet."
+      },
+      {
+        "title": "Submit the design package",
+        "detail": "Give the owner the evidence and open issues for formal review. Identify when an authorized regulator or classification organization must review relevant plans."
+      }
+    ],
+    "centerZoneTitle": "Ferry machinery refit",
+    "upperBridge": {
+      "title": "Design evidence",
+      "line1": "Revision, equipment records and question",
+      "line2": "Next engineering or regulatory review"
+    },
+    "lowerBridge": {
+      "title": "Crew evidence",
+      "line1": "Time-stamped observation and status",
+      "line2": "Receiving officer and unresolved item"
+    },
+    "rightZoneTitle": "Onboard watch",
+    "rightSteps": [
+      {
+        "title": "Identify the watch record",
+        "detail": "Give the watch times and equipment identifier. A deck and an engine watch report different observations."
+      },
+      {
+        "title": "Separate fact from explanation",
+        "detail": "Write what was observed and whether a source confirmation or recheck is missing."
+      },
+      {
+        "title": "Pass it to the officer",
+        "detail": "Take the report to the assigned watch officer or engineer. Keep outstanding decisions visible at relief, without changing equipment or operating status yourself."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What you would produce and where you would work",
+    "summary": "A shipyard job and a watch aboard a ferry can both be called marine work. The deliverable and assigned authority distinguish the career.",
+    "roleAColumn": "Marine Engineer or Naval Architect",
+    "roleBColumn": "Sailor or Marine Oiler",
+    "expandButtonLabel": "Show work environment, entry route, and progression",
+    "collapseButtonLabel": "Hide work environment, entry route, and progression",
+    "rows": [
+      {
+        "id": "primary-output",
+        "dimension": "Primary output",
+        "roleA": "Drawing revisions, machinery design records, stability or weight review, or a submission for part of a new build or refit. Your work helps a ship owner evaluate whether the proposed design meets the requirements.",
+        "roleB": "A watch log, maintenance observation or deck handoff with date, time, location and responsible officer. A sailor can work with deck activities. An oiler works in the engine department under its officers.",
+        "defaultVisible": true
+      },
+      {
+        "id": "frontline-tools-and-materials",
+        "dimension": "Frontline tools and materials",
+        "roleA": "General arrangement drawings, equipment schedules, lightship records, stability booklet, and design analysis software such as Orca3D. The baseline and arrangement must match the vessel under review.",
+        "roleB": "Watch log, machinery log and asset identifier, work assignments and daily handoff records. The oiler can record conditions in machinery spaces. Deck crew record or report assigned observations in their own area.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer-and-project-cycle",
+        "dimension": "Employer and project cycle",
+        "roleA": "Design firms, shipbuilders, shipyards and owner engineering teams can develop a vessel, prepare a retrofit, or respond to review questions. A fit-up decision at the yard may need an updated drawing.",
+        "roleB": "Ferries, commercial vessel operators and other water transportation employers staff deck and engine ratings. Washington and Alaska public ferry employers show different fleets, local job postings and onboard assignment routes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval-boundary",
+        "dimension": "Approval boundary",
+        "roleA": "The engineer can prepare calculations and make a recommendation. The owner, assigned engineering reviewer and any relevant regulatory or classification authority each make separate decisions. The scope depends on the vessel and change.",
+        "roleB": "Crew members report and carry out assigned duties in their endorsed capacity. The officer or engineer in charge makes watch decisions under the vessel's procedures. A signed report documents an observation or handoff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "completion-evidence",
+        "dimension": "Completion evidence",
+        "roleA": "The report gives the recognized drawing revision, weight source and changed location or access assumption. The decision record names the approver and keeps any required vessel review open until resolved.",
+        "roleB": "The next watch can identify the asset and time, distinguish observed from unknown, and see who received the report. An incomplete observation should not disappear because the watch changed.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-environment",
+        "dimension": "Work environment",
+        "roleA": "A shore design job can involve desk calculation and shipyard visits with access limits or a ship delivery deadline. Ask how much time is spent in the yard, traveling and reviewing installation records.",
+        "roleB": "A deck assignment can involve weather and physical work. Engine spaces can involve heat or noise. Overnight or multiday duty and time away from home depend on the vessel and operator.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry-route",
+        "dimension": "Entry route",
+        "roleA": "A bachelor's degree in marine engineering, naval architecture or a related field can support a design route. Seek experience reading drawings, comparing revisions and documenting design assumptions.",
+        "roleB": "Find out which entry rating the vessel accepts. An entry-level ordinary seafarer or wiper route is different from filling an able seafarer or qualified engine rating. Sea service and exams can matter to advancement.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Progression",
+        "roleA": "A junior may take responsibility for equipment selection, a defined design package or a larger vessel integration review. Ask when you begin to represent the work to the owner or reviewer.",
+        "roleB": "A deck rating can build qualifying service and pursue a higher endorsement. Engine crew can work toward QMED or a later officer pathway under separate requirements. Ask how the employer will document qualifying service.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A new pump shows up in two different reports",
+    "summary": "This synthetic civilian ferry refit uses a weight-change note and an engine watch entry. The records share an equipment reference.",
+    "triggerLabel": "Starting point: ",
+    "triggerBody": "The yard plans to replace the auxiliary pump. The drawing still names the earlier arrangement. The existing watch record has two readings, and the second has no time entry.",
+    "triggerCaveat": "The design review and the current watch status answer different questions. A work log is not approval of the new design.",
+    "rows": [
+      {
+        "stage": "Review the replacement",
+        "roleLabel": "Marine Engineer or Naval Architect",
+        "tone": "roleA",
+        "verifiedFacts": "The equipment list gives the old and new weights against the current design revision.",
+        "openGaps": "A weight difference is not a finished stability analysis. The design owner still needs to confirm the location and correct baseline.",
+        "actionAndApproval": "Send the revision issue to the assigned engineering reviewer. The owner coordinates any required regulator or class review and the yard executes approved work."
+      },
+      {
+        "stage": "Record the observation",
+        "roleLabel": "Sailor or Marine Oiler",
+        "tone": "roleB",
+        "verifiedFacts": "The watch log identifies the pump. One observation needs follow-up before the incoming watch can use it as a reliable trend.",
+        "openGaps": "The written entry does not establish the cause or change the equipment's operating status.",
+        "actionAndApproval": "Report to the responsible engineer of the watch. Assigned crew verify unresolved evidence when directed and record what the supervising officer decides."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Keep the approval and the watch decision visible",
+    "recoveryAcceptanceCriteria": "The engineering packet must account for the weight and location against the approved baseline and the relevant review. The officer needs a complete handoff and the verified record before deciding the equipment's status. Close each item on the evidence the decision requires.",
+    "defenseLayerNote": "The crew can give designers evidence about access or operation. The design packet still needs its own engineering and vessel approvals."
+  },
+  "payAndCerts": {
+    "title": "National wages and the calendar behind the paycheck",
+    "summary": "These are two published national categories. A crew offer can include vessel, route, schedule and agreement terms invisible in a national number.",
+    "salaryHeading": "May 2025 annual pay and five years of training costs",
+    "salaryBody": "The top-decile sailor and oiler wage is close to the 10th percentile of the design group. May 2025 national BLS OEWS annual P10, P25, P50, P75 and P90 for Marine Engineers and Naval Architects (17-2121) were $83,010, $99,250, $112,230, $137,690 and $173,330. Sailors and Marine Oilers (53-5011) were $34,560, $41,430, $51,520, $67,590 and $83,620. Period, national market and annual dollars match. The published median gap is $60,710 across the two groups. It cannot isolate a deck or engine rating, contract, port, or shipboard engineering officer. OEWS covers straight-time gross employee pay and excludes overtime premiums, shift differentials and employer benefits.\n\nShore-side design pay may be base plus a performance award or paid project travel under written terms. A crew contract can specify a rate or salary, paid duty and off-duty periods, and additional compensation for authorized overtime or relief work. An agreement may separately address travel or lodging. Check actual days paid and what changes at the next grade or rating. Living aboard while assigned and receiving pay while off rotation are different arrangements.\n\nFor offers at matching port market and grade, compare guaranteed annual pay, duty days, travel you pay for, benefit contributions and time away. A design degree can add net tuition, borrowing and foregone earnings. A paid entry-rating path can start wages earlier but also involves exam or document costs, processing time and qualifying sea service before advancement. Estimate five-year cash and debt and keep promotion conditional on documented eligibility and an available job.",
+    "certs": [
+      {
+        "name": "Merchant Mariner Credential and ratings",
+        "officialScope": "USCG issues the MMC with national and, where required, international endorsements. Ordinary seafarer or seaman and wiper are entry ratings. Able seafarer and QMED-Oiler involve additional qualifications.",
+        "workplaceBoundary": "The vessel, route and actual capacity determine the required credential. An oiler rating does not authorize service as an engineering officer. Employers can require additional training or documents for the job.",
+        "verificationTips": "Read the National Maritime Center checklist and live job description, then verify sea service, medical and other application requirements for the exact rating.",
+        "officialLinks": [
+          {
+            "label": "GovInfo: 46 CFR Part 15, vessel manning requirements",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol1/pdf/CFR-2025-title46-vol1-part15.pdf"
+          },
+          {
+            "label": "GovInfo: U.S. national mariner rating regulations",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol1/xhtml/CFR-2025-title46-vol1-part12.html"
+          },
+          {
+            "label": "GovInfo: Merchant Mariner Credential endorsements",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol1/xhtml/CFR-2025-title46-vol1-part10-subpartA.html"
+          }
+        ]
+      },
+      {
+        "name": "State PE and vessel plan review",
+        "officialScope": "State engineering boards issue PE licenses. Washington and Alaska publish separate engineering practice statutes and exceptions. The USCG Marine Safety Center reviews vessel plans under federal authority where required.",
+        "workplaceBoundary": "Whether a shore design assignment calls for a state PE depends on the duty and jurisdiction. State registration, federal plan review and a shipboard MMC cover different matters.",
+        "verificationTips": "Identify the actual design deliverable, location, vessel and reviewing authority before selecting a license path.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure",
+            "href": "https://ncees.org/licensure/"
+          },
+          {
+            "label": "Washington engineering practice and exceptions",
+            "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=18.43.130"
+          },
+          {
+            "label": "Alaska engineering statutes and regulations",
+            "href": "https://www.commerce.alaska.gov/web/Portals/5/pub/AELSstatutesregs.pdf"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the contract and the actual role",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Work calendar",
+        "question": "What dates count as paid duty days, and is travel time paid or reimbursed?"
+      },
+      {
+        "label": "Qualification",
+        "question": "Which credentials are required at hire, and what qualifying experience would the employer document?"
+      },
+      {
+        "label": "Review authority",
+        "question": "Who decides design acceptance or receives watch status before work changes?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare preparation with the vessel schedule",
+    "summary": "A taste for machinery can lead either to design or to the engine department. Check which duties and conditions you can sustain.",
+    "skillsHeading": "Evidence to bring",
+    "skillsOptions": [
+      {
+        "id": "reconcile-revisions",
+        "track": "roleA",
+        "label": "Reconcile revisions",
+        "summary": "Match the equipment schedule and a drawing reference before describing the change.",
+        "interviewQuestions": [
+          "Who maintains the drawing and change register?"
+        ]
+      },
+      {
+        "id": "write-a-usable-watch-entry",
+        "track": "roleB",
+        "label": "Write a usable watch entry",
+        "summary": "Preserve time, location, asset and what you actually observed.",
+        "interviewQuestions": [
+          "Who checks a new worker's watch handoff?"
+        ]
+      },
+      {
+        "id": "identify-the-endorsement",
+        "track": "roleB",
+        "label": "Identify the endorsement",
+        "summary": "Use the USCG and employer documents to find the capacity required for one job.",
+        "interviewQuestions": [
+          "Does the operating schedule change the endorsements needed?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to confirm",
+    "conditionsOptions": [
+      {
+        "id": "yard-access",
+        "track": "roleA",
+        "label": "Yard access",
+        "summary": "Check when construction and refit deadlines bring office staff aboard or to the yard.",
+        "interviewQuestions": [
+          "How many trips and site days come with a refit?"
+        ]
+      },
+      {
+        "id": "onboard-time",
+        "track": "roleB",
+        "label": "Onboard time",
+        "summary": "Count overnight assignments, rotation, commuting, or time away.",
+        "interviewQuestions": [
+          "What did the last normal duty rotation look like?"
+        ]
+      },
+      {
+        "id": "physical-conditions",
+        "track": "roleB",
+        "label": "Physical conditions",
+        "summary": "Learn which assignment involves weather, noise or machinery spaces.",
+        "interviewQuestions": [
+          "Which parts of a shift are normally spent in those spaces?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which evidence tells you a new hire can carry the first assignment under supervision?"
+    ],
+    "crossTrackNote": "Keep the evidence and the conditions on two separate lines.",
+    "offlinePrintHint": "Bring a drawing or log question, plus a pay calendar question."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a ferry refit packet",
+    "summary": "Choose one track and use paper. Read for one minute, write for three and check for one. The vessel, readings and roles are synthetic. The federal references cover stability records and mariner ratings.",
+    "publicLinks": [
+      {
+        "label": "GovInfo: Vessel stability records and review requirements",
+        "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol7/pdf/CFR-2025-title46-vol7-part170.pdf"
+      },
+      {
+        "label": "GovInfo: U.S. national mariner rating regulations",
+        "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol1/xhtml/CFR-2025-title46-vol1-part12.html"
+      }
+    ],
+    "factSummary": "Case F-32 concerns a passenger ferry's auxiliary pump P17. Yard record D1 lists the current installed assembly at 82 kg. D2 lists the proposed replacement at 97 kg on the same drawing location. The requirements card needs a design review for any addition greater than 10 kg. The assigned engineering reviewer decides whether the evidence is complete, and the vessel owner coordinates any required outside review. The yard executes only approved work.\n\nWatch sheet W1 records 61°C for P17 at 14:10. The comparison row W2 shows 64°C for P17 with its observation time missing. There is no approved trend determination in the sheet. The engineer of the watch receives the report and decides follow-up. Assigned crew return the approved check record. \n\nUse only these records for both tracks.",
+    "taskA": {
+      "title": "Write the design review request",
+      "instruction": "Name F-32 and P17 and calculate the mass change using both sources. Compare it with the review trigger. State the next document needed, responsible reviewer and approval boundary."
+    },
+    "taskB": {
+      "title": "Write the watch handoff",
+      "instruction": "Name F-32 and P17 and cite both readings and their time status. State what you may conclude and who receives the open item. Keep the existing pump separate from the proposed refit."
+    },
+    "rubricTitle": "Check the handoff for your track",
+    "rubricPassRule": "Check both Common items and both items for your selected track.",
+    "rubricItems": [
+      "Common: Name F-32 and P17 and keep the work scopes separate.",
+      "Common: Identify an unresolved fact and who can act on it.",
+      "Track A: Cite D1/D2 and apply the mass trigger with units.",
+      "Track A: Separate engineering review, owner coordination and approved yard work.",
+      "Track B: Cite W1/W2 with values, units and time status.",
+      "Track B: Name the engineer of the watch and assigned crew."
+    ],
+    "sampleAnswerA": "F-32, P17 design review. D1 lists 82 kg and D2 lists 97 kg at the same drawing location. The difference is 15 kg, which exceeds the 10 kg review trigger. Send the drawing and weight records to the engineering reviewer and confirm the approved baseline and location. The owner coordinates any required outside review and the yard executes approved work. This mass result does not settle stability or decide the current watch status.",
+    "sampleAnswerB": "F-32, P17 engine watch. W1 gives 61°C at 14:10. W2 gives 64°C without a recorded time, so the records do not establish a timed increase. Ask the engineer of the watch to decide how to verify W2, with assigned crew returning the approved evidence. Keep the source record and time gap visible in the handoff. These observations concern the existing pump and provide no approval for the proposed refit.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "thirtyDayPlugin": {
+    "badge": "Portfolio practice",
+    "title": "Make a paper vessel design or watch portfolio",
+    "summary": "Use classroom examples or synthetic records. This practice gives no vessel authority or qualifying sea service.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Design review",
+        "badge": "Shore design",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Compare two synthetic general arrangement revisions and mark a changed equipment location. Include the document owner and revision history."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the definition of documented alterations in the federal vessel definitions linked below. In a paper register for three invented weight changes, mark the drawing revision, measured or proposed weight, and whether the approved record reflects each entry. A peer must be able to identify the unverified changes without doing stability calculations."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Prepare a paper review memo on an invented equipment replacement. Include a question about installation access and who must resolve it."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Produce a review register that separates owner approval, commissioned work and any external acceptance. Ask a peer to identify the open item."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Watch handoff",
+        "badge": "Crew work",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the federal national mariner ratings regulation in the sources. Compare the deck and engine rating sections in Subparts D and E. Build a one-page map that shows where each route asks for a service record, an exam or other evidence, and mark a requirement that depends on the endorsement sought."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a synthetic handoff log with asset, time, unit and observation. Include one ambiguous entry and name the source that could resolve it."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Prepare a sample record of two shifts that preserves an open follow-up and the receiving officer without speculating about a cause."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Review a paper case with two competing sources. Decide which difference to report and build a clean handoff that leaves the officer's decision open."
+          }
+        ]
+      }
+    ]
+  },
+  "pairId": "marine-engineers-and-naval-architects-vs-sailors-and-marine-oilers",
+  "locale": "en",
+  "title": "Marine Engineers and Naval Architects vs. Sailors and Marine Oilers: Will You Design the Refit or Stand the Watch?",
+  "description": "Compare shore design and shipyard engineering with deck and engine watch work, including U.S. credentials, wage ranges and a five-minute paper exercise.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "tools": {
+    "title": "Choose the tool for your next decision",
+    "summary": "Pick the action that fits where you are in the search.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore interests in vessel design and onboard work.",
+        "purposeHint": "Use when narrowing the field."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Compare rotations, site visits and technical working conditions.",
+        "purposeHint": "Use when assessing a realistic schedule."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Compare another shore or shipboard job.",
+        "purposeHint": "Use if you have two adjacent titles in view."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Write down credential and rotation questions.",
+        "purposeHint": "Use when preparing for a hiring conversation."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Marine Engineer or Naval Architect",
+        "href": "/en/career/jobs/marine-engineers-and-naval-architects"
+      },
+      {
+        "label": "Sailor or Marine Oiler",
+        "href": "/en/career/jobs/sailors-and-marine-oilers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "is-a-marine-design-engineer-the-same-as-a-shipboard-engineering-officer",
+      "question": "Is a marine design engineer the same as a shipboard engineering officer?",
+      "answer": "A shore design job produces vessel or machinery designs and review evidence. A shipboard engineering officer serves in an endorsed capacity and oversees equipment under vessel authority. An oiler works as an engine rating under that hierarchy. Read the location, credential and duty statement before treating the title as a design role or an officer opening."
+    },
+    {
+      "id": "how-should-i-compare-vessel-and-shore-compensation",
+      "question": "How should I compare vessel and shore compensation?",
+      "answer": "Write down base and guaranteed pay for both. On shore, check project bonuses and paid travel. A vessel offer needs paid days, relief and any extra pay separated from expense reimbursement. Check whether the next grade values design responsibility, sea service or an additional endorsement. If the job mostly copies plans or records without letting you build the relevant evidence, ask about supervised progression. Match port market and level, then compare annual cash, actual duty, travel, benefits and days away."
+    },
+    {
+      "id": "what-do-washington-and-alaska-ferry-examples-show",
+      "question": "What do Washington and Alaska ferry examples show?",
+      "answer": "Both state operators show shipboard career paths, and their posted roles cannot be treated as a national rule. Washington describes entry deck work and a QMED-based engine role. Alaska lists a mix of deck, engineering and vessel operations careers. Use the current posting and USCG endorsement checklist together for your actual job."
+    },
+    {
+      "id": "can-a-sailor-qualify-as-a-vessel-designer",
+      "question": "Can a sailor qualify as a vessel designer?",
+      "answer": "Onboard work can build knowledge of serviceability and duties at sea. Shore design hiring still looks for engineering education or demonstrated skills in drawings, analysis and review. A design graduate considering a crew job also needs the vessel's rating and qualifying experience. Experience helps a transition when it supports the specific new work rather than merely sharing an industry."
+    },
+    {
+      "id": "what-can-software-or-ai-do-in-2026",
+      "question": "What can software or AI do in 2026?",
+      "answer": "Hydrostatics software can calculate results from a specified model and load case. A structured digital watch log can sort entries by asset and time. Engineers check that the model, equipment weights and baseline describe the actual vessel. The watch officer still needs people aboard to establish what occurred and which record supports the handoff. A formatted result is only as useful as the input and the authority behind the decision."
+    },
+    {
+      "id": "which-work-has-more-time-away-from-home",
+      "question": "Which work has more time away from home?",
+      "answer": "A shoreside vacancy may have a stable base with occasional yard or vessel visits. A shipboard job follows the vessel's work and relief schedule, which can range from local ferry routes to multi-day assignments. Check duty days, travel start point, overnight expectations and the first posted rotation instead of making a decision from the title alone."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-wage-data",
+      "title": "Occupations and wage data",
+      "links": [
+        {
+          "label": "O*NET Marine Engineers and Naval Architects",
+          "href": "https://www.onetonline.org/link/summary/17-2121.00"
+        },
+        {
+          "label": "O*NET Sailors and Marine Oilers",
+          "href": "https://www.onetonline.org/link/summary/53-5011.00"
+        },
+        {
+          "label": "May 2025 OEWS: Marine Engineers and Naval Architects",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=170000&measure=01&occupation=172121&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS: Sailors and Marine Oilers",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=530000&measure=01&occupation=535011&year=2025"
+        },
+        {
+          "label": "Federal Student Aid: Comparing financial aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    },
+    {
+      "id": "vessel-records-and-career-examples",
+      "title": "Vessel records and career examples",
+      "links": [
+        {
+          "label": "Employment with Washington State Ferries",
+          "href": "https://wsdot.wa.gov/travel/washington-state-ferries/about-us/employment-washington-state-ferries"
+        },
+        {
+          "label": "Alaska Department of Transportation recruitment",
+          "href": "https://dot.alaska.gov/jobs/"
+        },
+        {
+          "label": "Orca3D advanced hydrostatics and stability capabilities",
+          "href": "https://orca3d.com/pages/advanced-hydrostatics-stability"
+        },
+        {
+          "label": "SNAME maritime career descriptions",
+          "href": "https://sname.org/careers-maritime-industry"
+        },
+        {
+          "label": "ASNE: naval architect, marine design engineer, and seagoing officer roles",
+          "href": "https://www.navalengineers.org/Publications/Read-a-Little-Learn-a-Lot-The-Official-Blog-of-ASNE/ArticleID/28/Naval-Architect-vs-Marine-Engineer-Which-Career-Path-Is-Right-for-You"
+        },
+        {
+          "label": "Washington State Ferries, fleet and crew roles",
+          "href": "https://apps.wsdot.wa.gov/travel/washington-state-ferries/ferries-terminals/about-our-fleet"
+        },
+        {
+          "label": "Alaska Marine Highway long-range plan summary",
+          "href": "https://dot.alaska.gov/amhs/operations/summary.shtml"
+        }
+      ]
+    },
+    {
+      "id": "credentials-and-practice-authority",
+      "title": "Credentials and practice authority",
+      "links": [
+        {
+          "label": "GovInfo: 46 CFR Part 15, vessel manning requirements",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol1/pdf/CFR-2025-title46-vol1-part15.pdf"
+        },
+        {
+          "label": "GovInfo: National deck and engine rating rules, 46 CFR Part 12 Subparts D and E",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol1/xhtml/CFR-2025-title46-vol1-part12.html"
+        },
+        {
+          "label": "GovInfo: Merchant Mariner Credential endorsements",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol1/xhtml/CFR-2025-title46-vol1-part10-subpartA.html"
+        },
+        {
+          "label": "NCEES licensure",
+          "href": "https://ncees.org/licensure/"
+        },
+        {
+          "label": "Washington engineering practice and exceptions",
+          "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=18.43.130"
+        },
+        {
+          "label": "Alaska engineering statutes and regulations",
+          "href": "https://www.commerce.alaska.gov/web/Portals/5/pub/AELSstatutesregs.pdf"
+        },
+        {
+          "label": "GovInfo: Vessel stability records and review requirements",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol7/pdf/CFR-2025-title46-vol7-part170.pdf"
+        },
+        {
+          "label": "GovInfo: Documented alterations in approved vessel stability records",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol7/xhtml/CFR-2025-title46-vol7-sec170-055.html",
+          "note": "46 CFR §170.055(h), working definition for the paper portfolio."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,622 @@
+{
+  "pairId": "dietitians-and-nutritionists-vs-family-and-consumer-sciences-teachers-postsecondary",
+  "locale": "en",
+  "title": "Dietitians vs. Family and Consumer Sciences Professors: Nutrition Care or Teaching?",
+  "shortTitle": "Dietitians vs. Family and Consumer Sciences Professors",
+  "description": "Compare US nutrition services and postsecondary family and consumer sciences teaching, pay and preparation.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A community program wants to use a Nutrition Facts label in a learning activity. A dietitian may explain food-label information as part of nutrition education or assess an individual's needs within their role. A postsecondary family and consumer sciences teacher can turn the same label into a learning objective, assignment and feedback. A classroom calculation demonstrates what a student knows; it does not become an individual nutrition plan merely because both roles use the same source.\n\nChoose dietetics if you want to apply nutrition science to foodservice, community programs or individual care and complete the credentials required for the work. Consider postsecondary family and consumer sciences teaching if you prefer designing courses, assessing student work and possibly combining teaching with research. Some people hold qualifications for both roles, but their academic appointment and nutrition-practice authority must each be established separately.\n",
+    "roleA": {
+      "badgeTitle": "Dietitian or nutritionist",
+      "riasecLabel": "Holland SIE",
+      "aliases": "Dietitian, nutritionist",
+      "keywords": "Nutrition assessment, foodservice, care"
+    },
+    "roleB": {
+      "badgeTitle": "Postsecondary family and consumer sciences teacher",
+      "riasecLabel": "Holland SIA",
+      "aliases": "Family and consumer sciences professor, college instructor",
+      "keywords": "Syllabus, learning outcome, rubric, research"
+    },
+    "interviewBoundaryTitle": "What is the output?",
+    "interviewBoundaryQuestions": [
+      "Who assesses an individual nutrition request?",
+      "Who defines and assesses the course objective?"
+    ],
+    "riasecBoundaryNote": "Three-letter labels order occupational scores; O*NET separately publishes short code SI for both. Interest is not a credential or faculty appointment."
+  },
+  "topology": {
+    "title": "One label, two kinds of work",
+    "summary": "An FDA sample supports a simulated care question and an instructional activity.",
+    "ariaLabel": "Nutrition service and teaching",
+    "leftZoneTitle": "Nutrition",
+    "leftSteps": [
+      {
+        "title": "Ask",
+        "detail": "Identify goals and food access."
+      },
+      {
+        "title": "Review",
+        "detail": "Request authorized professional review."
+      },
+      {
+        "title": "Limit",
+        "detail": "Do not prescribe from a sample label."
+      }
+    ],
+    "centerZoneTitle": "FDA sample",
+    "upperBridge": {
+      "title": "Single serving",
+      "line1": "8 servings/container; 2/3 cup, 55g, 230 calories.",
+      "line2": "Two servings: 1 1/3 cups, 110g, 460 calories."
+    },
+    "lowerBridge": {
+      "title": "Boundary",
+      "line1": "Serving size is not a personal recommendation.",
+      "line2": "Individual history and goals are unknown."
+    },
+    "rightZoneTitle": "Teaching",
+    "rightSteps": [
+      {
+        "title": "Define",
+        "detail": "Write a measurable learning objective."
+      },
+      {
+        "title": "Ask",
+        "detail": "Draft a two-part student question."
+      },
+      {
+        "title": "Check",
+        "detail": "Compare arithmetic and label evidence."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare care and teaching",
+    "summary": "The same source can support different professional deliverables.",
+    "roleAColumn": "Dietitian or nutritionist",
+    "roleBColumn": "Postsecondary teacher",
+    "expandButtonLabel": "Show 3 more rows: real work cost, entry and boundary",
+    "collapseButtonLabel": "Hide 3 rows: real work cost, entry and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Primary output",
+        "roleA": "Nutrition assessment, foodservice plan or community education.",
+        "roleB": "Course materials, instruction, assessment and sometimes research.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "What are the person’s goals, food access and relevant history?",
+        "roleB": "What should students learn and how will it be assessed?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools and work",
+        "roleA": "Intake records, health-record systems, foodservice plans and follow-up.",
+        "roleB": "Syllabus, learning outcomes, course platform and assessment rubric.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Quality check",
+        "roleA": "Review evidence and coordinate care within credentials and setting.",
+        "roleB": "Check student reasoning, source use and work against assessment criteria.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Employers and cycle",
+        "roleA": "Hospitals, clinics, foodservice and community programs; appointments and follow-up.",
+        "roleB": "Universities and community colleges; academic terms, grading and research where assigned.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Real work cost",
+        "roleA": "Documentation, education costs and care-team coordination.",
+        "roleB": "Preparation, grading and potentially research or per-course scheduling.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Entry and transfer",
+        "roleA": "BLS typical bachelor’s and internship; current CDR exam pathway generally needs graduate degree and accredited practice.",
+        "roleB": "BLS typical doctoral or professional degree; individual appointments differ in subject and teaching expectations.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "Individual care requires relevant facts and professional authority.",
+        "roleB": "A classroom calculation is not an individual nutrition plan.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An FDA label for two purposes",
+    "summary": "The FDA sample is a public educational resource; the individual and class are simulated.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "The label shows 8 servings/container and 230 calories per 55g serving; two servings are 460 calories, 110g and 1 1/3 cups.",
+    "triggerCaveat": "Serving size is not a personal recommendation; no actual care or grading is authorized.",
+    "rows": [
+      {
+        "stage": "Nutrition",
+        "roleLabel": "Dietitian or nutritionist",
+        "tone": "roleA",
+        "verifiedFacts": "The sample label provides serving and nutrient information.",
+        "openGaps": "The person’s goals and food access are not supplied.",
+        "actionAndApproval": "Ask intake questions and request review by an authorized nutrition professional."
+      },
+      {
+        "stage": "Teaching",
+        "roleLabel": "Postsecondary teacher",
+        "tone": "roleB",
+        "verifiedFacts": "A class exercise can ask students to use the FDA label.",
+        "openGaps": "No real student work or course authorization is supplied.",
+        "actionAndApproval": "Draft a learning objective and a check for arithmetic and evidence; do not grade a real student."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Separate teaching from care",
+    "recoveryAcceptanceCriteria": "Both notes preserve the FDA values, identify individual unknowns and avoid converting the label into a personal diet. Only paper work is authorized.",
+    "defenseLayerNote": "Riley approves this paper exercise and each writer corrects their note."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and credentials",
+    "summary": "Compare employee wage rates with the actual appointment and education costs.",
+    "salaryHeading": "May 2025 national employee wages",
+    "salaryBody": "The teacher 90th percentile exceeds the dietitian 25th percentile even though the dietitian median is slightly higher; the two employee distributions are not a prediction for one person changing careers. May 2025 OEWS national wage-and-salary estimates at the 10th, 25th, 50th, 75th and 90th percentiles were $49,090, $63,080, $76,400, $89,340 and $103,720 for dietitians and nutritionists. For postsecondary family and consumer sciences teachers the figures were $47,830, $57,410, $75,870, $99,320 and $130,790. The medians differ by $530. OEWS excludes self-employed earnings, overtime pay, shift differentials and employer benefits, though some commissions and production bonuses are included. For occupations such as teachers, OEWS publishes annual wages without an hourly rate because their work year may not be 2,080 hours; do not convert the teacher figure using that assumption.\n\nEducation and appointment structure affect cash flow. A dietetics pathway can require graduate study, supervised practice and examination before the RDN credential; programs differ in tuition and whether practice is paid. A college teacher may spend years in graduate study and may begin with a part-time course or an appointment covering an academic year. Ask what the written contract pays, which months and duties it covers, whether preparation and office hours are compensated, and whether benefits or summer work are included. A per-course payment is not directly comparable with an annual full-time salary without the number of courses and paid duties.\n\nFor an invented five-year example, one worker earns $35,000 annually during work and study: five years total $175,000 before tax. Another pays $10,000 net tuition, earns $20,000 in year one and $42,500 in each of the following four years: $190,000 wages minus $10,000 tuition equals $180,000, or $5,000 more under these assumptions. Assume no debt, interest, benefits or overtime and no further wage increase after year two. The example illustrates timing rather than typical returns. Compare written same-city offers at similar levels: annual or academic-year salary for the specified duties, or per-course compensation times the courses actually guaranteed; separately list unpaid preparation, summer pay, benefits, tuition and credential costs.",
+    "certs": [
+      {
+        "name": "CDR Registered Dietitian Nutritionist pathway",
+        "officialScope": "Current examination eligibility includes graduate degree, ACEND-accredited coursework and supervised practice, followed by examination.",
+        "workplaceBoundary": "The broad occupation is not identical to RDN registration; state requirements are separate.",
+        "verificationTips": "Check program accreditation, supervised practice and the state rules.",
+        "officialLinks": [
+          {
+            "label": "CDR examination eligibility",
+            "href": "https://www.cdrnet.org/RDNeligibility"
+          }
+        ]
+      },
+      {
+        "name": "Postsecondary teaching preparation",
+        "officialScope": "BLS describes doctoral or professional degree as typical entry for the occupation; requirements vary by appointment and institution.",
+        "workplaceBoundary": "A faculty appointment is not itself a license for individual nutrition care.",
+        "verificationTips": "Check degree, teaching, research and service expectations in the vacancy.",
+        "officialLinks": [
+          {
+            "label": "BLS postsecondary teachers",
+            "href": "https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm"
+          },
+          {
+            "label": "Occupation tasks",
+            "href": "https://www.onetonline.org/link/details/25-1192.00"
+          }
+        ]
+      },
+      {
+        "name": "Texas and New York nutrition rules",
+        "officialScope": "Texas describes a dietitian license; New York protects specified certified titles and notes certification is not required for all nutritional counseling.",
+        "workplaceBoundary": "These state rules do not automatically authorize nutrition services by a teacher.",
+        "verificationTips": "Check the actual title, service, location and qualification.",
+        "officialLinks": [
+          {
+            "label": "Texas dietitian application",
+            "href": "https://www.tdlr.texas.gov/diet/dietapply.htm"
+          },
+          {
+            "label": "New York consumer information",
+            "href": "https://www.op.nysed.gov/professions/dietetics-nutrition/consumer-information"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the role",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Care",
+        "question": "Which credentials and supervised practice does the nutrition role require?"
+      },
+      {
+        "label": "Teaching",
+        "question": "What teaching, research and service duties are paid?"
+      },
+      {
+        "label": "Contract",
+        "question": "Which months, courses and preparation hours are guaranteed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore nutrition and teaching outputs",
+    "summary": "Use public sources and simulated paper work only.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Dietitian or nutritionist",
+        "badge": "Nutrition",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET dietitian tasks. Create a three-row map of assessment, foodservice and community education, each with a source-backed output and an employer question. Accept when each row is distinct and contains no personal recommendation. Public source: https://www.onetonline.org/link/details/29-1031.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read FDA's sample label guide page 1. Write a short public-education handout distinguishing serving size from a personal recommendation, using the sample's 55-gram serving. Accept when the numbers match the source and no individualized diet is prescribed. Public source: https://www.fda.gov/media/135625/download#page=1"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read FDA's explanation of serving information. Prepare a blank intake-question worksheet asking about goals, food access and a source-label question for an authorized professional to review. Accept when it clearly separates questions from known facts and includes no personal data or advice. Public source: https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read USDA Food Buying Guide Method 1 Example G on cooked oatmeal. Make a paper foodservice calculation showing 70 one-cup servings as 140 half-cup servings, divide by the example yield of 23.40 half-cup servings per pound of dry instant rolled oats, and record 5.98 pounds rounded to 6 as USDA does. Accept when units, source and all three steps are visible; this repeats an educational example and approves no real menu or personal diet. Public source: https://foodbuyingguide.fns.usda.gov/Home/About"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Family and consumer sciences teacher",
+        "badge": "Teaching",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET family and consumer sciences teacher tasks. Create a separate three-row map linking a syllabus, student assessment and course discussion to distinct source-listed activities. Accept when every row includes an example output and an employer question. Public source: https://www.onetonline.org/link/details/25-1192.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read Cornell's learning-outcomes guidance. Draft one measurable outcome and one short label-reading question for a simulated class. Accept when the question asks students to demonstrate the outcome and no real student is assessed. Public source: https://teaching.cornell.edu/teaching-resources/preparing-teach/designing-your-course/defining-learning-outcomes"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read Cornell's rubric guidance. Create a two-criterion paper rubric for a simulated label calculation: arithmetic and source evidence. Accept when each criterion has an observable description and the rubric contains no real student's work. Public source: https://teaching.cornell.edu/teaching-resources/assessing-student-learning/using-rubrics"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read Cornell's Course Development Checklist, page 1. Create a simulated one-page syllabus excerpt with a learning outcome, assignment, assessment method and schedule. Accept when each section is present and the example uses no real student, grading decision or private data; label Cornell's checklist as guidance rather than a universal institutional rule. Public source: https://teaching.cornell.edu/sites/default/files/2019-01/Course%20Setup%20Checklist%20Work%20Copy%20Updated%201.10.2019.pdf#page=1"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare professional outputs",
+    "summary": "Dietitians and nutritionists work in settings including hospitals, clinics, community programs and foodservice. A clinical role may involve a nutrition assessment, a documented plan, follow-up and coordination with a care team. A foodservice position can involve menu planning, operational quality and work across a population. Community nutrition may focus on education and program delivery. The amount of direct consultation, documentation or management varies with the position.\n\nPostsecondary family and consumer sciences teachers teach college or university courses in areas such as nutrition, food science, family relationships, child development or household management. O*NET describes preparing syllabi and course materials, facilitating discussions, evaluating assignments and advising students. Some appointments also involve research, publication, grants or service; others emphasize instruction. A community-college teaching role may have a different balance of classroom time and scholarly work from a research-university appointment.\n\nThe tools reflect the different outputs. A nutrition professional may use a dietary history, a foodservice plan, an approved health-record system and a follow-up note. A teacher may use a syllabus, an accessible learning resource, a grading rubric and a course platform. Both need to explain evidence and listen carefully. An individual care plan, however, depends on an appropriately qualified professional and sufficient individual information; a syllabus or homework exercise is built to support learning and assess the student's work.\n\nTheir schedules have different pressures. Nutrition services can run on appointments, care-team deadlines and documentation requirements. Academic work follows terms, teaching loads, grading periods and sometimes research deadlines. A part-time instructor may teach at more than one institution or combine teaching with another occupation. Ask whether an academic contract covers one course, an academic year or a full calendar year, and what paid time is provided for preparation, office hours, grading and summer work.\n\nBLS classifies a bachelor's degree and internship or residency as typical entry for the broad dietitian and nutritionist occupation. Current CDR eligibility to take the registered dietitian examination generally requires a graduate degree plus ACEND-accredited coursework and supervised practice. BLS classifies a doctoral or professional degree as typical entry for postsecondary family and consumer sciences teachers; individual colleges and positions may use different criteria. The national occupational category is not a guarantee that every teaching vacancy needs an identical degree or that a faculty title grants clinical authority.\n\nThe six occupational scores rank Social, Investigative and Enterprising first for dietitians, shown as Holland SIE. For postsecondary family and consumer sciences teachers they rank Social, Investigative and Artistic, shown as Holland SIA. O*NET publishes short codes SI for both. These labels can help describe interests in education, evidence and people; they do not predict teaching performance, clinical qualification or a job offer.\n\nFDA's March 2023 guide to the Nutrition Facts label includes a sample with eight servings per container, a serving size of two-thirds of a cup or 55 grams, and 230 calories per serving. The guide explains that serving size reflects an amount people typically consume and is not a recommendation of how much an individual should eat. Two sample servings equal 110 grams and 460 calories, or one and one-third cups. That calculation describes the label, not a person's needs.\n\nA dietitian or nutritionist can use a label to support an educational conversation, but a personal assessment needs more information than a sample package provides. Goals, food access, relevant history and the person's own preferences may affect what questions a qualified professional asks. The correct next step in a simulated exercise is to identify missing information and seek appropriate review, not infer a diagnosis or prescribe an intake.\n\nA teacher can use the same label to ask students to identify a serving and justify a two-serving calculation. A learning objective should describe what students will be able to do, while a rubric or answer check explains what evidence demonstrates that learning. The teacher can assess arithmetic and source use without claiming that an exercise is clinical care. Cornell University's teaching center describes learning outcomes and rubrics as ways to align assessment with what students are expected to learn.\n\nCDR lists a graduate degree, ACEND-accredited coursework and supervised practice among current requirements for eligibility to take the RD examination. Eligibility is a step before passing the examination and does not mean that every worker in the broad dietitian and nutritionist wage category is an RDN. Check program accreditation, practice arrangements and the state rules for the service you intend to provide.\n\nTexas's Department of Licensing and Regulation describes its dietitian license application and the examinations it accepts. New York's Office of the Professions protects specified certified dietitian and nutritionist titles; it also states that certification is not required for all nutritional counseling. These are different state frameworks. Neither example establishes that a college teaching appointment automatically authorizes individual nutrition practice, nor that a national credential replaces every state requirement.\n\nFor an academic role, ask about the degree, subject expertise, teaching experience and any research or service expectations in the actual vacancy. A college may value a professional nutrition credential for a particular course, but a universal requirement cannot be inferred from one job title. Confirm whether an advertised appointment is tenure-track, term, full-time or per-course and what duties the contract compensates.\n\nAsk a nutrition employer about the share of time spent on individual assessment, foodservice, education and documentation. Ask which credentials and supervised practice the actual position requires, and how it handles referrals or questions beyond the worker's scope. For a teaching post, ask about class size, course preparation, office hours, grading support and whether research or service is part of the appointment.\n\nCompare the contract as well as the headline salary. A full-year clinical salary, an academic-year appointment and a per-course adjunct payment may cover different time and duties. Ask how many courses are guaranteed, which months are paid, whether preparation and summer instruction are compensated and whether benefits are available. A $530 difference between national medians cannot answer those offer-specific questions.\n\nFinally, ask how an institution handles the boundary between learning and service. A classroom label calculation may be useful practice, but an individual nutrition recommendation requires the appropriate professional, facts and authority. A paper portfolio can show how you communicate, build a rubric and preserve uncertainty; it does not establish an RDN credential, teaching appointment or clinical privilege.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who owns the individual service and who assesses course work?"
+    ],
+    "crossTrackNote": "A teaching example is not individual nutrition care.",
+    "offlinePrintHint": "Bring questions to an employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Nutrition intake",
+        "summary": "Identify goals and food access.",
+        "interviewQuestions": [
+          "Who reviews an assessment?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Learning outcomes",
+        "summary": "Define what students can demonstrate.",
+        "interviewQuestions": [
+          "How is it assessed?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Service coordination",
+        "summary": "Document within the role and setting.",
+        "interviewQuestions": [
+          "Who receives a referral?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Feedback",
+        "summary": "Check work against clear criteria.",
+        "interviewQuestions": [
+          "What support is provided?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Preparation",
+        "summary": "Compare tuition and supervised practice.",
+        "interviewQuestions": [
+          "Is practice paid?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Academic calendar",
+        "summary": "Ask about term, course and research duties.",
+        "interviewQuestions": [
+          "Which months are paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "State rules",
+        "summary": "Check credentials and service scope.",
+        "interviewQuestions": [
+          "What does the position require?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Appointment",
+        "summary": "Ask about per-course or annual terms.",
+        "interviewQuestions": [
+          "Are preparation and grading paid?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a label and teaching handoff",
+    "summary": "Choose a track and write to Riley.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "FDA Nutrition Facts sample",
+        "href": "https://www.fda.gov/media/135625/download#page=1",
+        "note": "March 2023, page 1; serving size is not an individual recommendation."
+      },
+      {
+        "label": "Dietitian tasks",
+        "href": "https://www.onetonline.org/link/details/29-1031.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Family and consumer sciences teacher tasks",
+        "href": "https://www.onetonline.org/link/details/25-1192.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated community-program coordinator wants two separate paper notes about the FDA sample. Two identical sample servings equal 460 calories and 110 grams, or one and one-third cups. No person's dietary goals, health history, allergies or food access are supplied.\n\nTraining lead Riley approves the paper exercise; each writer corrects their own note. No real participant contact, clinical advice, data disclosure, student grading or prescribed food is authorized.",
+    "taskA": {
+      "title": "Track A · Nutrition intake",
+      "instruction": "Ask two intake questions about the person's goals and food access, and request an authorized nutrition professional's review before any individual assessment. Do not prescribe a diet or infer a diagnosis."
+    },
+    "taskB": {
+      "title": "Track B · Teaching activity",
+      "instruction": "Draft a clear learning objective and a two-part student question using the sample label. Specify how an instructor would check the arithmetic and label evidence. Do not grade a real student or call a class calculation nutrition care."
+    },
+    "rubricTitle": "Review the paper note",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common and selected-track checks.",
+    "rubricItems": [
+      "Common: Address Riley, cite FDA and selected O*NET task; state 8 servings/container, 2/3 cup (55g) and 230 calories per serving; calculate two servings as 1 1/3 cups, 110g and 460 calories.",
+      "Common: Name two individual unknowns, explain serving size is not a personal recommendation, identify Riley as paper approver and the writer as corrector; no real contact, advice, disclosure or grading is authorized.",
+      "Track A: Ask about goals and food access and request authorized nutrition professional review; do not prescribe a diet or infer diagnosis.",
+      "Track B: Provide a learning objective, one two-part label question and an instructor check for arithmetic and source evidence; do not grade a real student or provide individual care."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Riley, FDA's label shows eight servings per container, each two-thirds cup or 55 grams and 230 calories. Two servings are one and one-third cups, 110 grams and 460 calories. The serving size is not a recommendation for this person. O*NET describes dietitians assessing nutrition needs; the person's goals and food access are unknown. What are their goals, and what foods can they obtain? Please ask an authorized nutrition professional to review the request before an individual assessment. You approve this paper exercise and I correct my note; no clinical advice or contact is authorized. No disclosure, grading or prescribed food is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Riley, FDA's example lists eight servings per container, two-thirds cup or 55 grams and 230 calories per serving. Two servings are one and one-third cups, 110 grams and 460 calories. The serving size is not a personal recommendation; the person's goals and health history are unknown. O*NET describes teachers preparing and assessing coursework. Objective: students will use a label to calculate two servings. Question: (1) What is one serving's size and calories? (2) What are the cups, grams and calories for two servings? An instructor would compare arithmetic and cited label fields with FDA's sample. You approve this paper exercise and I correct my note; no real grading or care is authorized. No participant contact, disclosure or prescribed food is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Dietitians",
+        "href": "/en/career/jobs/dietitians-and-nutritionists"
+      },
+      {
+        "label": "Family and Consumer Sciences Professors",
+        "href": "/en/career/jobs/family-and-consumer-sciences-teachers-postsecondary"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "May 2025 OEWS employee medians were $76,400 for dietitians and nutritionists and $75,870 for postsecondary family and consumer sciences teachers, a $530 difference. Their distributions overlap and do not predict an individual offer."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting wages?",
+      "answer": "No. Percentiles describe national employee wage rates across experience levels. Ask about the actual appointment, paid duties and entry offer."
+    },
+    {
+      "id": "3",
+      "question": "Can I divide the teacher annual wage by 2,080 hours?",
+      "answer": "Do not assume that. OEWS publishes annual wages without hourly estimates for occupations including teachers whose work year may differ from 2,080 hours. It also excludes self-employed earnings, overtime pay, shift differentials and employer benefits."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare pay and progression?",
+      "answer": "Compare same-city similar-level offers by written annual or academic-year salary and duties, or per-course payment times guaranteed courses; separate conditional bonuses, benefits, summer work, unpaid preparation, tuition and credential costs. Ask how grade and experience affect pay and whether nutrition work includes supervised assessment or teaching includes course design and feedback instead of only repetitive tasks; added duties do not guarantee higher pay."
+    },
+    {
+      "id": "5",
+      "question": "Is a label lesson an individual nutrition plan?",
+      "answer": "No. A class calculation assesses learning from a source. An individual nutrition assessment needs relevant facts, appropriate professional qualifications and the applicable state and employer scope."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these roles in 2026?",
+      "answer": "O*NET lists nutrition analysis and office software for dietitians and course-management or office software for teachers. Where permitted, an assistant might draft a simulated handout or organize authorized information; a qualified person must verify facts, protect private data and decide on instruction or care. This is a possible workflow, not evidence of universal adoption."
+    },
+    {
+      "id": "7",
+      "question": "Does a faculty appointment confer dietetics credentials?",
+      "answer": "No. A teaching appointment, CDR registration and state requirements are different authorities. Check the actual service, title, location and qualifications."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "sources",
+      "title": "Occupational, education and state sources",
+      "links": [
+        {
+          "label": "USDA food buying guide Example G",
+          "href": "https://foodbuyingguide.fns.usda.gov/Home/About"
+        },
+        {
+          "label": "USDA food buying guide resource center",
+          "href": "https://foodbuyingguide.fns.usda.gov/Home/ResourceCenter"
+        },
+        {
+          "label": "Cornell course setup checklist",
+          "href": "https://teaching.cornell.edu/sites/default/files/2019-01/Course%20Setup%20Checklist%20Work%20Copy%20Updated%201.10.2019.pdf#page=1"
+        },
+        {
+          "label": "BLS dietitians and nutritionists",
+          "href": "https://www.bls.gov/ooh/healthcare/dietitians-and-nutritionists.htm"
+        },
+        {
+          "label": "FDA serving size",
+          "href": "https://www.fda.gov/food/nutrition-facts-label/serving-size-nutrition-facts-label"
+        },
+        {
+          "label": "Cornell assessing student learning",
+          "href": "https://teaching.cornell.edu/teaching-resources/assessing-student-learning"
+        },
+        {
+          "label": "CDR credential use",
+          "href": "https://www.cdrnet.org/use-misuse"
+        },
+        {
+          "label": "BLS occupational characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "Dietitian tasks",
+          "href": "https://www.onetonline.org/link/details/29-1031.00"
+        },
+        {
+          "label": "FCS postsecondary teacher tasks",
+          "href": "https://www.onetonline.org/link/details/25-1192.00"
+        },
+        {
+          "label": "FDA label sample",
+          "href": "https://www.fda.gov/media/135625/download#page=1"
+        },
+        {
+          "label": "FDA serving information",
+          "href": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"
+        },
+        {
+          "label": "CDR eligibility",
+          "href": "https://www.cdrnet.org/RDNeligibility"
+        },
+        {
+          "label": "Texas dietitian application",
+          "href": "https://www.tdlr.texas.gov/diet/dietapply.htm"
+        },
+        {
+          "label": "New York consumer information",
+          "href": "https://www.op.nysed.gov/professions/dietetics-nutrition/consumer-information"
+        },
+        {
+          "label": "BLS postsecondary teachers",
+          "href": "https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm"
+        },
+        {
+          "label": "BLS OEWS methods p5",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=5"
+        },
+        {
+          "label": "Cornell learning outcomes",
+          "href": "https://teaching.cornell.edu/teaching-resources/preparing-teach/designing-your-course/defining-learning-outcomes"
+        },
+        {
+          "label": "Cornell rubrics",
+          "href": "https://teaching.cornell.edu/teaching-resources/assessing-student-learning/using-rubrics"
+        },
+        {
+          "label": "Dietitian wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1031.00"
+        },
+        {
+          "label": "Teacher wages",
+          "href": "https://www.onetonline.org/link/localwages/25-1192.00"
+        }
+      ]
+    }
+  ]
+}

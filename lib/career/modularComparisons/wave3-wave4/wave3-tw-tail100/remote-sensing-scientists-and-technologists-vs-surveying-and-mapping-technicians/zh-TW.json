@@ -1,0 +1,618 @@
+{
+  "pairId": "remote-sensing-scientists-and-technologists-vs-surveying-and-mapping-technicians",
+  "locale": "zh-TW",
+  "title": "遙測研究與分析人員 vs 測量與製圖技術人員：看見疑似新屋頂，圖層可以直接改嗎？",
+  "shortTitle": "遙測研究與分析人員 vs 測量與製圖技術人員",
+  "description": "以遙測判釋與測量、製圖技術的臺灣分工，核對圖台、測量證據、任用和薪資，試寫影像或候選圖層的交件。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "衛星或航照上多了一塊像屋頂的形狀，工程圖卻還是舊版。遙測研究與分析人員要確認影像和前期能不能比、看見的是什麼線索；測量與製圖技術人員要核原始測繪紀錄、坐標系統和版次，才知道候選圖層該怎麼留。想研究景觀為什麼改變，先找遙測分析方向。喜歡讓地物正確落到工程製圖並有人接手，先看測量製圖。公開地籍參考、研究圖與依法核定的成果分開看。",
+    "roleA": {
+      "badgeTitle": "遙測研究與分析人員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "職缺搜尋可從：遙測分析、影像變遷研究、地理資訊研究助理",
+      "keywords": "影像期、分類、遮蔽、比較"
+    },
+    "roleB": {
+      "badgeTitle": "測量與製圖技術人員",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "職缺搜尋可從：測量助理、工程測量、GIS 製圖、測繪技術",
+      "keywords": "外業紀錄、地物、坐標系、候選圖"
+    },
+    "interviewBoundaryTitle": "拿一份真實交件問能負責哪一步",
+    "interviewBoundaryQuestions": [
+      "方法、影像條件及分類表由誰定，研究是否需要補地面來源？",
+      "工作需要外業、整理測點還是更新圖層？交件最後誰核？"
+    ],
+    "riasecBoundaryNote": "何倫碼依本站職業興趣向量排列前三。可用來挑有興趣的活動，學經歷、能力及工作授權另核。"
+  },
+  "topology": {
+    "title": "影像理解和圖層更新的交接",
+    "summary": "研究端用影像對期與條件辨變化線索。製圖端核地物或測點的證據與坐標，保留圖層未核狀態。研究判釋、圖層核可與權利界址由各權責確認。",
+    "ariaLabel": "遙測研究與分析人員與測量與製圖技術人員的交接",
+    "leftZoneTitle": "遙測研究與分析人員",
+    "leftSteps": [
+      {
+        "title": "先釐清比較範圍",
+        "detail": "日期、影像與同一區"
+      },
+      {
+        "title": "說明可限縮的觀察",
+        "detail": "屋頂樣輪廓、陰影或未知"
+      },
+      {
+        "title": "交研究審查",
+        "detail": "資料限制與補證需求"
+      }
+    ],
+    "centerZoneTitle": "交接證據",
+    "upperBridge": {
+      "title": "交可指到的圖面差異",
+      "line1": "區碼、期別、圖層",
+      "line2": "候選觀察保留待證"
+    },
+    "lowerBridge": {
+      "title": "回原件和可改畫範圍",
+      "line1": "測繪資料與缺欄清單",
+      "line2": "另查發布及法定責任"
+    },
+    "rightZoneTitle": "測量與製圖技術人員",
+    "rightSteps": [
+      {
+        "title": "追回原測繪紀錄",
+        "detail": "圖層版次、點號及坐標參考"
+      },
+      {
+        "title": "地物與版次對照",
+        "detail": "缺欄先記待補仍不發布"
+      },
+      {
+        "title": "送製圖覆核",
+        "detail": "核可後再依授權更版"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "比較八種工作差異",
+    "summary": "遙測與測繪常用同一套地圖介面，兩種責任的成品分別要能支持研究解釋和圖層品質。",
+    "roleAColumn": "遙測研究與分析人員",
+    "roleBColumn": "測量與製圖技術人員",
+    "expandButtonLabel": "展開其餘 3 項",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "第一份文件",
+        "roleA": "研究便條寫清問題、影像期別、可比區、疑似類別及仍無法確認的範圍。需要說明可比資料如何選，讓他人重做。",
+        "roleB": "測繪工作會交原始紀錄、圖層來源、地物代號及變更備忘。確認哪份能進候選圖，誰能覆核實際更新。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "碰到新地物",
+        "roleA": "同一片多出輪廓先當影像線索，注意陰影、季節及像元差。研究可補公開圖或經核實的地面資料再推，先別說現況和權利。",
+        "roleB": "有地物異動，要核工區、資料日期、坐標參考、點號及舊圖版。看出不同還要留來源，確認兩份資料負責的用途。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "學歷與用人",
+        "roleA": "中研院環變中心的衛星遙測助理例收學士及碩士，工作含分析、繪圖或統計歸因，要求程式基礎，資料分析經驗優先。獨立研究與助理的任用不同。",
+        "roleB": "永璋測繪助理公告列高職以上、經驗不拘、重型機車駕照及外業。國土測繪中心 115 年測量助理甄試已收件截止，該梯次列高中職相當學歷、丙級以上測量技術士或認可測量與資訊課程合計 4 學分或 72 小時；另需至少六個月相關實務及普通重型機車、小型車駕照。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "一線工具",
+        "roleA": "影像圖台、QGIS、研究程式及圖幅索引。先看取得日與坐標，記為何某區不比、為何換來源，別讓工具套疊代替方法。",
+        "roleB": "圖層、測點資料、圖說修訂記錄和工程製圖軟體；在工作安排內與外業互查。版次、點號、地物碼與坐標說明須能合讀。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "證據權責",
+        "roleA": "研究端的疑似類別可寫在研究報告，不能以顏色、屋頂輪廓或網頁地籍線判決地界、合法性或實際用途。",
+        "roleB": "技術員支援與整理，測繪業受委託成果由測量技師依法簽證；涉及土地權利的界址依地政程序。兩者都不因會操作地圖而取得。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "工作場景",
+        "roleA": "環境、都市、災害或其他研究可能跨不同資料集，研究圖不是工程驗收圖。研究組和業主的審查要求不同。",
+        "roleB": "工程顧問、測繪公司與地政機關各有工期和外業安排。也可能有人專做圖層整理，與進現場記錄的同事交接。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "換職可帶什麼",
+        "roleA": "把研究圖的來源、坐標及限制做成品質索引，可銜接資料或製圖。若改成現場或法定業務，另外補適用技能和任用條件。",
+        "roleB": "外業和原件能力可支持研究驗證，需補跨時期模型、判釋條件、研究設計與結果說明，避免只呈現完稿。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "半年工作代價",
+        "roleA": "會有一輪輪查重疊、剔除欄及修改報告。若只喜歡畫地圖，先問工作是不是長期以方法修訂與證據等待為主。",
+        "roleB": "外業改期、反覆核圖和現場交通是實在的時間。只想做數位圖的求職者應查是否固定要出勤、交通與工時如何計。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "候選圖 v2 有兩條未決證據",
+    "summary": "情境模擬。研究端收到兩區影像，製圖端收到新測繪記錄。兩份工作都要等相應證據，才可以改決定。",
+    "triggerLabel": "甲區可作疑似判釋，乙區還缺資料：",
+    "triggerBody": "十一月二十八日十四時，比較甲乙兩區。甲區兩期影像同季，後期多一塊屋頂樣輪廓；乙後期影像有陰影。v1 已核，v2 只為候選，乙區新增的測繪紀錄漏坐標系。所有原件留存，未核可更版。",
+    "triggerCaveat": "資料自編。影像輪廓不能證明合法、用途或權利界址。",
+    "rows": [
+      {
+        "stage": "整理影像對照",
+        "roleLabel": "遙測研究與分析人員",
+        "verifiedFacts": "甲區同季可比，疑似屋頂樣輪廓出現。",
+        "openGaps": "乙有陰影，不能判定兩區共同變化。",
+        "actionAndApproval": "送研究主持人，先作甲區疑似變化備忘。",
+        "tone": "roleA"
+      },
+      {
+        "stage": "維護測繪記錄",
+        "roleLabel": "測量與製圖技術人員",
+        "verifiedFacts": "乙新增紀錄尚無坐標系。",
+        "openGaps": "不能將乙的候選地物連到正式工作圖。",
+        "actionAndApproval": "請外業承辦補坐標系，送製圖負責人，維持 v1。",
+        "tone": "roleB"
+      },
+      {
+        "stage": "保留狀態",
+        "roleLabel": "文件承辦",
+        "verifiedFacts": "兩版、影像及測繪記錄留存。",
+        "openGaps": "圖層更新和研究結論仍須分別核對。",
+        "actionAndApproval": "證據齊後再送核，未取得核可不發布新圖。",
+        "tone": "roleA"
+      }
+    ],
+    "recoveryAcceptanceTitle": "何時能改正式圖？",
+    "recoveryAcceptanceCriteria": "先回測繪原件核坐標、日期、用途及覆核紀錄，再按工作流程出新版候選。研究判釋若已能補乙也另核。涉及權利界址仍依地政機關程序。",
+    "defenseLayerNote": "研究可以標「疑似」，製圖可標「待補」。兩個狀態都要有日期、原件與下一手。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資與資格怎麼看？",
+    "summary": "兩端都只能使用臺灣受僱廣組。研究與土木工程不同產業，交件及津貼應回雇主。",
+    "salaryHeading": "研究服務與土木工程，各看可回查的窄欄",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3，數理工程及地球科學研究人員在 114 年 7 月平均經常性薪資為新臺幣 76,607 元，113 年全年均在職者平均薪資所得為 111.6 萬元；表 15 研究發展服務業子欄 76,900 元、111.9 萬元。表 3 營建工程技術員（含建築、土木、景觀、測量、水利、消防）是 47,876 元、67.6 萬元；表 8 土木工程業子欄是 47,530 元、66.8 萬元。表 15 建築、工程服務及技術檢測、分析服務業同一廣類為 41,388 元、53.0 萬元。這些受僱平均包括不同工作、年資及地區，沒有兩項精確職名的同城差，月、年採各自期間。\n\n研究職可以是計畫按月、學校或機構支薪，核聘期、基本薪、是否有固定加給及能否續聘，資料費與差旅列公務。測量製圖分基本薪、外業日、交通、駐點及延長工時；承包案費須扣公司、器材與交通成本，別當個人薪資。公部門代理回個別公告期限。\n\n把同城同級保證月薪、契約月數、外出與有效工時對讀，浮動不要臆估。研究看能否承擔研究方法和交付，測量看能否由代抄圖面做到核原件、查圖層和主責成果。問職級、責任或考證會否改敘薪，不拿一張圖或一個頭銜推高報酬。",
+    "certs": [
+      {
+        "name": "國土測繪法與測量技師簽證",
+        "officialScope": "測繪業受委託辦理測繪業務之成果，由測量技師按簽證規則簽證。另有工程技術服務及其他適用別規的情形。",
+        "workplaceBoundary": "初階製圖、工程協助與依法簽證不同。成為技師需按報考、執業與成果要求查證。",
+        "verificationTips": "詢問成果類別、雇主及簽證責任，查技師執業與機構資格。",
+        "officialLinks": [
+          {
+            "label": "國土測繪法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060090"
+          },
+          {
+            "label": "國土測繪中心｜圖資供應說明",
+            "href": "https://www.nlsc.gov.tw/cp.aspx?n=1547"
+          }
+        ]
+      },
+      {
+        "name": "國土測繪中心助理甄試與公開圖資",
+        "officialScope": "國土測繪中心 115 年測量助理甄試已收件截止，該梯次列高中職相當學歷、丙級以上測量技術士或認可測量與資訊課程合計 4 學分或 72 小時；另需至少六個月相關實務及普通重型機車、小型車駕照。舊梯次的實務年資及課程口徑不同，請以當梯公告為準。公開地籍圖限相對位置參考。",
+        "workplaceBoundary": "研究判釋、地政外業及技師資格彼此不取代；地籍線的法律界址需走正式程序。",
+        "verificationTips": "查實際任用文件、圖資使用說明和地政機關的受理規定。",
+        "officialLinks": [
+          {
+            "label": "國土測繪中心｜115 年測量助理甄試簡章",
+            "href": "https://ws.moi.gov.tw/001/Upload/407/relfile/9273/5785/20c485b0-109d-458a-9c1c-d12a0a528ddf.pdf#page=2"
+          },
+          {
+            "label": "國土測繪中心｜圖資供應說明",
+            "href": "https://www.nlsc.gov.tw/cp.aspx?n=1547"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談核對書面條件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "研究工作",
+        "question": "這職缺有自己的範圍判斷還是依指令製圖？誰核論述？"
+      },
+      {
+        "label": "外業和內業",
+        "question": "現場、道路與圖資維護各有多少時間，交通怎麼算？"
+      },
+      {
+        "label": "書面職等",
+        "question": "按案、月薪或公部門聘約，保證什麼、差旅另不另計？"
+      },
+      {
+        "label": "成果核可",
+        "question": "報告、圖層、交付及簽證分由誰負責？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "想做的技能、能接受的工作條件分開",
+    "summary": "先圈想交的文件，再圈能接受的研究與外業安排。",
+    "skillsHeading": "技能｜想完成哪種交件",
+    "conditionsHeading": "條件｜想保留怎樣的工作安排",
+    "skillsOptions": [
+      {
+        "id": "check-1",
+        "track": "roleA",
+        "label": "能從圖像找限制",
+        "summary": "分辨變化、陰影、不同影像期與資料不足。",
+        "interviewQuestions": [
+          "來源不一致時誰決定可否比較？"
+        ]
+      },
+      {
+        "id": "check-2",
+        "track": "roleA",
+        "label": "能寫可重做的備忘",
+        "summary": "保留原圖、區碼、月份及判釋理由。",
+        "interviewQuestions": [
+          "誰能讀原件、看到結果怎麼得來？"
+        ]
+      },
+      {
+        "id": "check-3",
+        "track": "roleB",
+        "label": "能核圖層及坐標",
+        "summary": "寫明原始測繪、坐標系和更版原因。",
+        "interviewQuestions": [
+          "有固定的交件樣張嗎？"
+        ]
+      },
+      {
+        "id": "check-4",
+        "track": "roleB",
+        "label": "能查核地物與來源",
+        "summary": "從候選圖追到當次記錄與核准。",
+        "interviewQuestions": [
+          "發現衝突會如何註記？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "check-1",
+        "track": "roleA",
+        "label": "能接受資料等待",
+        "summary": "比較規則改動可造成獨立重算。",
+        "interviewQuestions": [
+          "研究助理的續聘以什麼衡量？"
+        ]
+      },
+      {
+        "id": "check-2",
+        "track": "roleB",
+        "label": "接受非固定外業",
+        "summary": "可能跨點、看畫面和等外業紀錄。",
+        "interviewQuestions": [
+          "臨時改期何時通知？"
+        ]
+      },
+      {
+        "id": "check-3",
+        "track": "roleB",
+        "label": "願意維護圖層品質",
+        "summary": "圖層異動要留舊版及用途。",
+        "interviewQuestions": [
+          "誰有權核新版並通知使用者？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "方法、影像條件及分類表由誰定，研究是否需要補地面來源？",
+      "工作需要外業、整理測點還是更新圖層？交件最後誰核？"
+    ],
+    "crossTrackNote": "如果喜歡看地圖也願意做研究，可以先比較工程製圖、遙測判釋與空間資料分析，看各自實際有多少時間做成品。",
+    "offlinePrintHint": "技能和條件各選一項，帶同城實際職缺核對。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜看到屋頂樣輪廓，兩份候選怎麼交？",
+    "summary": "五分鐘任選一軌。圖台手冊的底圖來源及 QGIS 的坐標欄可直接參照；下列日期、影像內容和角色自編為紙面資料。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可直接對照的公開材料：",
+    "publicLinks": [
+      {
+        "label": "國土管理署圖台手冊｜底圖來源",
+        "href": "https://nsp.nlma.gov.tw/ngis/HELP.pdf#page=6"
+      },
+      {
+        "label": "國土測繪中心｜國土利用調查",
+        "href": "https://www.nlsc.gov.tw/cp.aspx?n=13710"
+      },
+      {
+        "label": "QGIS 官方手冊｜坐標參考系統",
+        "href": "https://docs.qgis.org/latest/en/docs/user_manual/working_with_projections/working_with_projections.html"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：十一月二十八日十四時，v1 已核，v2 是候選。甲區兩期同季，後期多屋頂樣輪廓；乙後期有陰影，另附一筆未附坐標系的測繪紀錄。全部原件留存，未核可更版。"
+      },
+      {
+        "text": "研究卡：兩區只有甲可比。可寫疑似變化，不能推乙、用途、合法性或權利界址，交研究主持人。"
+      },
+      {
+        "text": "製圖卡：維持 v1，乙待補坐標系。請外業承辦補；製圖負責人核後由資料維護人更新，v2 暫不發布。"
+      }
+    ],
+    "taskA": {
+      "title": "A軌｜影像判釋備忘",
+      "instruction": "記時間、兩版、甲乙狀態、原件及更版；列可比區及分母，算比例，寫只可說與不能說的事及受件者。"
+    },
+    "taskB": {
+      "title": "B軌｜候選圖層交件",
+      "instruction": "記時間、兩版、甲乙狀態、原件及核定；列有效版本、乙缺欄、補件人、核可與更新人。"
+    },
+    "rubricTitle": "展開評分及雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌交便條；共用兩點和該軌兩點都寫到，即完成。",
+    "rubricItems": [
+      "共用：十一月二十八日十四時；甲同季有新輪廓，乙有陰影且測繪紀錄缺坐標系。",
+      "共用：留原件；v1 已核，v2 候選未核可更版。",
+      "A軌：甲一區占兩區，覆蓋 50%，僅甲可寫疑似變化。",
+      "A軌：不判乙、用途、合法性或界址，送研究主持人。",
+      "B軌：維持 v1，v2 不發布；外業承辦補乙坐標系。",
+      "B軌：製圖負責人核，資料維護人再更新。"
+    ],
+    "sampleAnswerALabel": "A軌樣答：",
+    "sampleAnswerA": "十一月二十八日十四時，甲兩期同季，後期多一塊屋頂樣輪廓，乙後期有陰影且測繪紀錄缺坐標系。留原件，v1 已核、v2 候選未核。甲一區除兩區為 50%，只說甲疑似變化；不判乙、用途、合法性或權利界址。交研究主持人。",
+    "sampleAnswerBLabel": "B軌樣答：",
+    "sampleAnswerB": "十一月二十八日十四時，甲兩期同季，後期多一塊屋頂樣輪廓，乙後期有陰影且測繪紀錄漏坐標系。留原件，v1 已核仍維持，v2 候選未核不發布。請外業承辦補乙坐標系，送製圖負責人核，再由資料維護人更新。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週做遙測判釋卷或製圖交接件",
+    "summary": "公開手冊和資料說明當參考，自己繪兩張紙面圖及欄位。每週各有可另驗的交件。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "遙測研究與分析人員",
+        "badge": "遙測研究與分析人員",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交兩期圖資適用表。圖台手冊底圖來源可讀，離線分臺灣通用電子地圖、通用版正射影像及福衛二號混合地圖，列資料期與目的。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交影像判釋字典。依官方調查的來源與坐標要求設兩類形狀、一類陰影不判；選自己畫的圖，不用真實個資。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交變遷筆記。取自編兩期三區，列哪些同季可比、哪些要補來源，留分母及限制，再用紙筆重算。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交有原件索引的研究備忘。請另一人照區碼找圖，在結論標出哪項可寫、哪項只能當待查；可用口頭回饋修版。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "測量與製圖技術人員",
+        "badge": "測量與製圖技術人員",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交圖種與用途一頁卡。據國土測繪中心 GIS 地籍圖說明辨相對位置及正式證明；離線三欄寫用途、來源與責任。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交圖層與坐標記錄。參照 QGIS 手冊的圖層及專案坐標欄，在兩張自編格網寫不同代號、版本與缺欄。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交外業證據索引。參照永璋測量製圖與戶外工作描述，自編兩筆點位及編碼、記錄人、日期、候選圖度量；不去現場。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交更版簽核表。選一筆可納入，一筆退回，誰可核和誰被授權更新各留。判準是同伴能查回兩份原件。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "把工作差異變成下一步",
+    "summary": "從研究方法、圖面品質或工作生活選一個入口。",
+    "cards": [
+      {
+        "id": "compare",
+        "badge": "另選職業",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換成眼前想投的兩個方向",
+        "description": "把遙測、地政外業和工程製圖中的實際職缺放一起比較。",
+        "purposeHint": "已看中兩份工作。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談備忘",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留下要查的職務證據",
+        "description": "記錄想看一份原件及工作中會不會定期外出。",
+        "purposeHint": "已有方向，想記下核對。",
+        "ctaLabel": "打開探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      },
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "挑想實際試的工作活動",
+        "description": "看對資料、判釋與空間整理哪一類活動更有興趣。",
+        "purposeHint": "想整理偏好的工作活動。",
+        "ctaLabel": "開始何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對想保留的工作方式",
+        "description": "核你希望的外業、資料清理和研究自主節奏。",
+        "purposeHint": "想核對工作環境。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      }
+    ],
+    "profileLinksLabel": "分開讀職業檔案",
+    "profileLinks": [
+      {
+        "label": "遙測研究與分析人員職業檔案",
+        "href": "/zh-TW/career/jobs/remote-sensing-scientists-and-technologists"
+      },
+      {
+        "label": "測量與製圖技術人員職業檔案",
+        "href": "/zh-TW/career/jobs/surveying-and-mapping-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "看地圖是研究或製圖，要看哪一張成果？",
+      "answer": "研究拿影像解釋變化，先看比較條件與限制。製圖支援看原件、圖層、坐標及更版。面談同時看審閱者和工作地點。"
+    },
+    {
+      "id": "entry",
+      "question": "不用相關科系能做測量助理嗎？",
+      "answer": "永璋單一職缺列高職以上、科系與經驗不拘，另有駕照及外業條件。國土測繪中心 115 年測量助理甄試已收件截止，該梯次列高中職相當學歷、丙級以上測量技術士或認可測量與資訊課程合計 4 學分或 72 小時；另需至少六個月相關實務及普通重型機車、小型車駕照。測量技師的應考、執業及簽證另核。"
+    },
+    {
+      "id": "authority",
+      "question": "用兩期影像看見新建物就是正式地籍證據嗎？",
+      "answer": "影像可以提供核查線索，還需按用途查正式測繪及地政程序。公開地籍圖當相對位置參考，不能因此判建物合法或界址。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "研究職和測量助理的書面待遇怎麼比？",
+      "answer": "保證本薪及月數先合，再加固定津貼，案量、續約或加班別當已保證。查能否做研究方法、原件或圖層品質來提高職等。只改檔或描線按支援。同城同級比較保證年額及實際工時，再另算外業和變動。"
+    },
+    {
+      "id": "workday",
+      "question": "遙測是辦公室工作、測量一定是外業嗎？",
+      "answer": "室內外占比因組別而異。遙測也可能做地面資料協作，測量也有圖層檢查及內業。工作樣本比職名更準。"
+    },
+    {
+      "id": "transition",
+      "question": "從測量製圖轉遙測研究，作品差哪一步？",
+      "answer": "把原件及坐標證據保留，新增兩期影像的納入條件、異常類型、比較和可遵循的判斷。能讓另一人重做是好證明。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年圖層工具能代核版本或地界嗎？",
+      "answer": "QGIS 能讀或轉換坐標參考並套疊圖層。資料能否採用要核原件與精度，是否認定、簽證或更新仍須有適用權責。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "勞動部職類別薪資調查",
+      "links": [
+        {
+          "label": "114 年職類別調查發布",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "表 3｜研究廣組",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "表 3｜營建工程技術廣組",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=31"
+        },
+        {
+          "label": "表 8｜土木工程業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=95"
+        },
+        {
+          "label": "表 15｜研究發展服務業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=142"
+        },
+        {
+          "label": "勞動部｜詳細表 15 工程服務同職類",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=144",
+          "note": "PDF 第 144 頁，ODS 第一工作表第 80 實體列，建築、工程服務及技術檢測、分析服務業 6,242 人。"
+        }
+      ]
+    },
+    {
+      "id": "hire",
+      "title": "臺灣職缺定位",
+      "links": [
+        {
+          "label": "中研院｜衛星遙測與大氣資料科學助理",
+          "href": "https://www.1111.com.tw/job/132485253/?mid=searchlist"
+        },
+        {
+          "label": "台灣就業通｜永璋測繪助理",
+          "href": "https://job.taiwanjobs.gov.tw/internet/index/JobDetail.aspx?EMPLOYER_ID=62173&HIRE_ID=14760345&R2=5"
+        },
+        {
+          "label": "國土測繪中心｜114 年測量助理甄試簡章",
+          "href": "https://ws.moi.gov.tw/001/Upload/407/relfile/9273/5617/4f2578f6-d75d-488b-b95b-8e5722a4efee.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "map",
+      "title": "公開圖層及法定界線",
+      "links": [
+        {
+          "label": "國土測繪中心｜國土利用調查",
+          "href": "https://www.nlsc.gov.tw/cp.aspx?n=13710"
+        },
+        {
+          "label": "國土管理署圖台手冊｜底圖來源",
+          "href": "https://nsp.nlma.gov.tw/ngis/HELP.pdf#page=6"
+        },
+        {
+          "label": "國土測繪中心｜圖資供應說明",
+          "href": "https://www.nlsc.gov.tw/cp.aspx?n=1547"
+        },
+        {
+          "label": "QGIS 官方手冊｜坐標參考系統",
+          "href": "https://docs.qgis.org/latest/en/docs/user_manual/working_with_projections/working_with_projections.html"
+        },
+        {
+          "label": "國土測繪法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060090",
+          "note": "第 35 條測繪業及例外；第 41 條測量技師簽證。"
+        },
+        {
+          "label": "國土測繪中心｜115 年測量助理甄試簡章",
+          "href": "https://ws.moi.gov.tw/001/Upload/407/relfile/9273/5785/20c485b0-109d-458a-9c1c-d12a0a528ddf.pdf#page=2",
+          "note": "PDF 第2頁一般資格，已截止。"
+        },
+        {
+          "label": "國土測繪中心｜測量助理甄試公告",
+          "href": "https://www.nlsc.gov.tw/cp.aspx?n=23473",
+          "note": "115 年 9 月 23 日的增額公告延後收件至 10 月 6 日。後續看新簡章。"
+        }
+      ]
+    }
+  ]
+}

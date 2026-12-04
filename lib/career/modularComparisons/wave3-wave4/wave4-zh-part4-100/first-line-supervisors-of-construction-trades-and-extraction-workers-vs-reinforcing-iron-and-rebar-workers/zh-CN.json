@@ -1,0 +1,626 @@
+{
+  "pairId": "first-line-supervisors-of-construction-trades-and-extraction-workers-vs-reinforcing-iron-and-rebar-workers",
+  "locale": "zh",
+  "title": "建筑施工与采掘业工人一线主管 vs 钢筋工：混凝土浇筑前，谁报验，谁交钢筋实物",
+  "description": "从钢筋翻样、配料、现场安装到浇筑前隐蔽验收，对比房建一线主管与钢筋工的工具、工资、证照和纸面试做。",
+  "regionLabel": "中国大陆职业探索",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "混凝土还没浇，钢筋到场、位置核过、验收完成是三种状态。现场主管盯哪些施工面能交接、哪些证据还差，钢筋工盯实物和图纸能不能一一对上。一线主管固定职业同时覆盖施工和采掘，下文聚焦大陆房屋市政施工；采掘的班组工艺与准入另核。钢筋工的两条技术路径可以从加工配料和现场安装看，工长或施工员仅作为相近管理方向理解。",
+    "roleA": {
+      "badgeTitle": "建筑施工与采掘业工人一线主管",
+      "riasecLabel": "霍兰德 ECR",
+      "aliases": "房建可查工长、施工员、班组带班岗位",
+      "keywords": "施工日志、技术交底、浇筑窗口"
+    },
+    "roleB": {
+      "badgeTitle": "钢筋工",
+      "riasecLabel": "霍兰德 RCI",
+      "aliases": "可查钢筋工、钢筋加工、钢筋绑扎安装",
+      "keywords": "钢筋翻样、配料单、隐蔽验收"
+    },
+    "interviewBoundaryTitle": "面试先核工作交付",
+    "interviewBoundaryQuestions": [
+      "主管职位承担哪几个工种的工序协调？报验、质量检查和监理签认分别交给谁？",
+      "钢筋工新人是长期只做单一加工，还是可学翻样、看料牌与参与安装自检？"
+    ],
+    "riasecBoundaryNote": "三字排序来自费马职业兴趣向量。它描述活动偏好，胜任力、从业资格和录用各有独立判断。"
+  },
+  "topology": {
+    "title": "从钢筋进场到浇筑前，两边各交什么",
+    "summary": "进场材料、加工标识、安装实物、隐蔽记录和工序放行分开留痕。加工与安装间追料牌，施工计划与验收间追部位和签认。如果混凝土遮盖了钢筋，补记也不能让原有现场重新出现。",
+    "ariaLabel": "建筑施工与采掘业工人一线主管与钢筋工的分工流程",
+    "leftZoneTitle": "建筑施工与采掘业工人一线主管",
+    "leftSteps": [
+      {
+        "title": "锁工序窗口",
+        "detail": "从施工图、前序交底与施工日志核工作面。"
+      },
+      {
+        "title": "协调跨工种",
+        "detail": "确认模板、预埋和后续混凝土相互依赖。"
+      },
+      {
+        "title": "组织报验",
+        "detail": "把自检、质量复核和未闭项分别报有权人员。"
+      }
+    ],
+    "centerZoneTitle": "双方交接",
+    "upperBridge": {
+      "title": "要求对方知道什么",
+      "line1": "标清有效图纸与施工面",
+      "line2": "写清回传材料和时间"
+    },
+    "lowerBridge": {
+      "title": "钢筋班组回传什么",
+      "line1": "带区段与料牌的自检",
+      "line2": "异议与缺项单列"
+    },
+    "rightZoneTitle": "钢筋工",
+    "rightSteps": [
+      {
+        "title": "核翻样和配料",
+        "detail": "按实际分工对照配料单、料牌和有效图。"
+      },
+      {
+        "title": "加工或安装交接",
+        "detail": "把成型件、批次和安装部位对应起来。"
+      },
+      {
+        "title": "反馈实物差异",
+        "detail": "记录连接、位置等待核项并提交，保留未覆盖部分。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "带班协调与钢筋技能逐项对照",
+    "summary": "招聘名称很像项目组织架构。先看你对跨工种安排负责，还是对一批加工件、一个施工面或一种工序的实作和记录负责。",
+    "roleAColumn": "建筑施工与采掘业工人一线主管",
+    "roleBColumn": "钢筋工",
+    "expandButtonLabel": "展开其余3行",
+    "collapseButtonLabel": "收起扩展对照",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "核心交付",
+        "roleA": "施工组织安排、技术交底、施工日志、问题跟踪与报验资料。任务变动时要能判断模板、预埋、钢筋、浇筑之间哪个接口需要重排。",
+        "roleB": "加工段交付配料单、料牌和成型件，安装段交付按有效图定位、连接的钢筋与自检。一个岗位可能分配其中一段，学习范围要问清。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "一线工具与材料",
+        "roleA": "有效施工图、排程表、技术交底记录、施工日志和报验资料。把施工面、责任班组、复核时间连到同一个问题号，现场人员才知道下一步。",
+        "roleB": "钢筋翻样图、配料单、料牌、尺具和相应加工机具服务于同批件。钢筋保护层、连接与位置等要按项目制度对照图纸并反馈差异。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "真实环境与劝退代价",
+        "roleA": "露天巡查、反复在班组与办公室之间切换，临近计划节点可能随时改人手或叫回交底。干不下去的原因可以是多工种争同一工作面和反复催办。",
+        "roleB": "加工工作可能重复与噪声并存，安装工作有弯腰、搬运、户外日晒或受降雨影响的时段。实际安排取决于项目与分工；可先核工序轮换、机械协助与带教。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "责任与签审",
+        "roleA": "可承担过程协调、核查记录与组织交检。发现图纸冲突向技术链路提出；工程签认由有权主体完成。会写日志的班组长也不自动有变更权。",
+        "roleB": "工人熟悉成型件和安装实况，可按安排反馈位置偏差和待检部位。自检记录属于实物交接，不能当作隐蔽验收签认或下一道工序许可。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "入行与学习路径",
+        "roleA": "以能读图、拆工序和组织交底为起点，再看具体职位对学历、专业、施工经验和证书的要求。工长、施工员和项目负责人需按实际单位分工辨认。",
+        "roleB": "从看配料单、识标签、对图和自检切入，向雇主核一般技能培训与项目班组要求。涉及目录内特种作业时再按操作项目核取证与实习。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "雇主与开工周期",
+        "roleA": "总包、专业分包或班组带班服务在职项目，前置资源、检查和起段日期都会改变计划。换项目时问是否常驻、空档是否计薪、工作面是否跨标段。",
+        "roleB": "分包钢筋班组、现场加工点或集中加工场可接不同任务。工人在加工处和工作面之间的变化，影响劳动强度、兑现工作量与学习机会。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "迁移到对方的成本",
+        "roleA": "从管理转技能要留下能证明识图、尺寸和批次核对的证据，并在正规单位带教下取得实作机会。仅会催节点不足以接触所有钢筋操作。",
+        "roleB": "从技能转现场协调可展示一份工序交接、问题记录和复核跟进，另补临近工种沟通和对计划调整负责的经验。会绑扎并不自动拥有全班组安排权。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "看什么才算核心经验",
+        "roleA": "只代抄日报要追问能否参与质量、安全和交底反馈；试用结束前争取用一份去识别的工序交接证明自己怎样防止信息断点。",
+        "roleB": "只做搬运要追问能否学读料牌、配料和自检。把净工作量、返工原因和自检职责分开看，避免按试工量许诺可独立走所有工序。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "浇筑排到下午，自检表还缺一块",
+    "summary": "桌面情境用于理解混凝土覆盖前的交接。审批分工按题设，真正工地应看施工组织、项目质量制度和现行验收要求。",
+    "triggerLabel": "情境：",
+    "triggerBody": "钢筋班组送来部分安装资料，模板和混凝土班组都在按原计划排时间。施工面缺一份与本版图纸相符的钢筋位置复核。",
+    "triggerCaveat": "见到计划上的浇筑时间，仍应分辨是预计、施工单位自检后报验，还是监理等有权人员签认后的安排。",
+    "rows": [
+      {
+        "stage": "定位实物与图",
+        "roleLabel": "钢筋工",
+        "tone": "roleB",
+        "verifiedFacts": "用工作面编号核实哪段已自检、哪张图纸属于这段；找到缺位置复核的区段。",
+        "openGaps": "不能只从上一段表格推断本区段状态，不能补签未看到的实物。",
+        "actionAndApproval": "钢筋工补交经授权可提供的自检资料，发现不一致先报班组和项目管理。"
+      },
+      {
+        "stage": "重新安排报验",
+        "roleLabel": "建筑施工与采掘业工人一线主管",
+        "tone": "roleA",
+        "verifiedFacts": "主管看到当前记录、原定时间和影响的下游班组。",
+        "openGaps": "是否达到报验、签认或转工序条件仍由有权人员核验。",
+        "actionAndApproval": "协调班组重排待办，组织施工质量复核并提交；由指定监理工程师按项目程序签认。"
+      },
+      {
+        "stage": "回传状态",
+        "roleLabel": "建筑施工与采掘业工人一线主管",
+        "tone": "roleA",
+        "verifiedFacts": "复核结果能对应区段、版本和时间。",
+        "openGaps": "有一条复核记录不代表各前置条件都已满足。",
+        "actionAndApproval": "授权主管在取得所需签认后按项目安排通知，获授权班组才执行相应工序。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "什么时候能换到下一道工序",
+    "recoveryAcceptanceCriteria": "问题位置、图纸版本、补交记录和签认状态都能追到对应施工面，项目按权限处理；原排程不能充当放行。读者只用纸面演示交接，不到施工现场。",
+    "defenseLayerNote": "施工单位自检与隐蔽前通知、中间质量签认、最终工程验收分属不同环节。清单作了记录，不代表责任已移交。"
+  },
+  "payAndCerts": {
+    "title": "薪酬、证照与聘用",
+    "summary": "项目主管的月度收入和钢筋班组的实物工作量跨了两套计价办法。先找合同支付的是工序协调时间，还是某人完成的可核计量。",
+    "salaryHeading": "两份收入怎么算",
+    "salaryBody": "统计局 2025 年全国规模以上企业表按行业门类与岗位大类统计，单位人民币元／年，建筑业一行只是行业代理。房建两岗可在同一行业门类找到背景，但没有两套精确职业工资。统计期和单位相同，同城同级与岗位口径缺失，不能相减；采掘业也不能借建筑业数字代用。\n\n主管可按合同约定月薪、现场津贴或节点绩效，盯工序窗口也会产生等待和补班。钢筋加工与安装可能按计时或计件，核实际约定的确认人、个人分摊、返工性质和统一结算时点。地方工资支付样本显示工资表可列出出勤工日、计件量与标准。\n\n若在同城同级比 Offer，把税前保证工资、社保公积金、住宿与出行、交通和工作时间列同一工作年。钢筋岗核工日、停待与需自付的开支，主管核跨项目空档、连班和奖金条件。确认合同工资、工作量结算和项目工程款的关系，分别列保底和假设的浮动情景。",
+    "certs": [
+      {
+        "name": "施工员岗位培训与胜任要求",
+        "officialScope": "建筑与市政施工现场专业人员职业标准列出施工员工作职责和评价维度。",
+        "workplaceBoundary": "岗位培训可说明参加过对应能力培训，带班与工作授权另由单位确认，专业签认按相关制度。",
+        "verificationTips": "核企业岗位设置、培训记录与项目授权表，跟进新人可承担的工序。",
+        "officialLinks": [
+          {
+            "label": "建筑与市政工程施工现场专业人员职业标准",
+            "href": "https://zjw.beijing.gov.cn/bjjs/zyryzg/cyrykh/tg76/qt92/743958381/index.shtml",
+            "note": "施工员工作职责、能力层级及土建、装饰等子专业。"
+          },
+          {
+            "label": "建设工程质量管理条例",
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_e42ecef60e9146af83cf9846821fac6c.html",
+            "note": "施工单位工序控制与隐蔽记录、监理单位及相关签字职责。"
+          }
+        ]
+      },
+      {
+        "name": "钢筋工技能能力证明",
+        "officialScope": "职业分类大典规定钢筋工任务，包括加工、配料、连接与安装；地方配备导则可有职业培训要求。",
+        "workplaceBoundary": "技能记录或地方培训要求不能简单等同全国所有钢筋工的准入证。总包或专业分包可依项目核分工和培训。",
+        "verificationTips": "先查地方住建规定和项目实际条款，再对照技能评价的对象。",
+        "officialLinks": [
+          {
+            "label": "中华人民共和国职业分类大典",
+            "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=535",
+            "note": "2022年版，钢筋工与石工条目。"
+          },
+          {
+            "label": "北京建筑工程施工现场技能工人配备导则",
+            "href": "https://zjw.beijing.gov.cn/bjjs/xxgk/zcwj2024/qtzcwj/xxyx13/436470979/index.shtml",
+            "note": "技能工人培训和项目配备地方样本。"
+          }
+        ]
+      },
+      {
+        "name": "建筑施工特种作业操作资格",
+        "officialScope": "房屋市政工程按实际列入目录的工种和项目核操作资格。初次取证后，正式上岗前由用人单位安排不少于六个月实习；穿戴醒目的实习标志，由从事相应工种六年以上的人员指导，不得独立作业。用人单位记录实习，相关作业人员签字确认。",
+        "workplaceBoundary": "岗位名、一般技能培训、现场书面交底与许可各有用途。采掘、厂内等场景按相应用工和监管目录查。",
+        "verificationTips": "到当地住建政务入口核证书项目和有效期，再查项目拟分配的作业。",
+        "officialLinks": [
+          {
+            "label": "建筑施工特种作业人员管理规定",
+            "href": "https://www.mohurd.gov.cn/tsgb/gzk/art/2025/art_33002693.html",
+            "note": "住建部令第60号，自2026年6月实施，房屋市政工种与实习管理。"
+          },
+          {
+            "label": "三部门特种作业目录",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+            "note": "2026年版，按建筑、应急管理类的具体项目查证。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "看合同前先问清",
+    "interviewChecklistQuestions": [
+      {
+        "label": "计量谁认",
+        "question": "钢筋加工和安装都做时，多少量按哪种单价由谁确认？"
+      },
+      {
+        "label": "调薪依据",
+        "question": "入职后从单区段到跨班组协调，是否有书面岗位评定或补贴条件？"
+      },
+      {
+        "label": "停待费用",
+        "question": "图纸、材料或验收造成等待时，按工日还是项目阶段结算？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你愿意扛哪一种现场责任",
+    "summary": "把两项不同的问题分开写。一项是技能是否有可见痕迹，另一项是能否接受排程和体力条件。",
+    "skillsHeading": "我具备哪些技能",
+    "skillsOptions": [
+      {
+        "id": "choice-1",
+        "track": "roleA",
+        "label": "拆工序与责任",
+        "summary": "用纸上三道工序画出前置关系、复核责任和最晚回传时间。",
+        "interviewQuestions": [
+          "入职能从一个施工面开始跟，旁边谁审我的安排？"
+        ]
+      },
+      {
+        "id": "choice-2",
+        "track": "roleA",
+        "label": "写差异记录",
+        "summary": "用同一工作面口径写清已核与待核，以及该找质检还是技术负责人。",
+        "interviewQuestions": [
+          "不一致项在哪个系统留痕，主管需写什么？"
+        ]
+      },
+      {
+        "id": "choice-3",
+        "track": "roleB",
+        "label": "识图与料牌",
+        "summary": "给一张模拟配料单和标签逐项对照编号，不把表上全勾当作实物状态。",
+        "interviewQuestions": [
+          "新人能看到配料和安装反馈间的回传吗？"
+        ]
+      },
+      {
+        "id": "choice-4",
+        "track": "roleB",
+        "label": "带着实物问题交接",
+        "summary": "用准确区段、部位和差异写一条交接，保留待测内容。",
+        "interviewQuestions": [
+          "试工后可看哪类自检反馈，由谁带教？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我接受怎样的工作条件",
+    "conditionsOptions": [
+      {
+        "id": "choice-1",
+        "track": "roleA",
+        "label": "临场和协调",
+        "summary": "核开工时段、跨班组叫回频率及施工面变化后谁接手。",
+        "interviewQuestions": [
+          "我如果负责两处交界，异常由谁一起协调？"
+        ]
+      },
+      {
+        "id": "choice-2",
+        "track": "roleB",
+        "label": "体力和季节",
+        "summary": "将重复工序、户外环境、集中加工安排和休息日按周列清。",
+        "interviewQuestions": [
+          "是否能轮换加工和安装，天气停工怎么安排？"
+        ]
+      },
+      {
+        "id": "choice-3",
+        "track": "roleB",
+        "label": "计量透明",
+        "summary": "看自己能否接受计件，要有个人可查的工量确认与返工区分。",
+        "interviewQuestions": [
+          "一份班组工作量怎样对应到我的工资表？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "能否看一份去识别的施工问题跟踪单，看看谁提交、谁复核、谁放行？"
+    ],
+    "crossTrackNote": "把技能已有证据和工作条件底线分别写进面试记录。",
+    "offlinePrintHint": "用纸笔分开记录已核事实、未知项和下一次面试要追问的问题。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟试做：混凝土浇筑前的纸面交接",
+    "summary": "任选一轨，纸笔完成。公开原件说明浇筑前隐蔽验收及检查记录的性质。下面的时间和区段仅供纸面分析。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "桌面题面：",
+    "factSummary": "当天14:00，施工面梁板区本轮3个区段甲乙丙，计划15:00浇筑。台账甲有自检及监理签认，乙有自检但未见签认，丙未收到自检、签认未知。题设让指定监理工程师完成剩余签认，由获授权主管发内部工序通知。\n\n钢筋明细仅乙区。14:00这一版共查4张料牌，3张号与图相符，1张编号模糊；实物位置与连接质量未知。项目质检员复核自检提交，指定钢筋工负责补交核对说明。",
+    "publicLinks": [
+      {
+        "label": "建设工程质量管理条例",
+        "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_e42ecef60e9146af83cf9846821fac6c.html",
+        "note": "施工单位工序控制与隐蔽记录、监理单位及相关签字职责。"
+      },
+      {
+        "label": "混凝土结构工程施工质量验收规范",
+        "href": "https://jncc.jinan.gov.cn/api-gateway/jpaas-web-server/front/document/download?fileName=19505f327ed4405f85dc29a809a5cf3d.pdf&fileUrl=n9s7FT%2FT21J6Ntg6aan3xDmP2b3NP5aKuPuvnTGi6yyhTdS6DMBvaSmo%2FiW8JGMCS7Gy1Aex3qhmVqvl2lg9mo9%2BydIeIAB7teVclEcrIcz46EmM5560Tzy95VdbS7JJ#page=21",
+        "note": "GB 50204-2015，钢筋分项及浇筑前验收字段。"
+      }
+    ],
+    "taskA": {
+      "title": "A轨｜报验待办",
+      "instruction": "在14:00快照算有签认的区段数；按状态列乙、丙待项，给出15:00计划如何交接和谁审批谁执行。"
+    },
+    "taskB": {
+      "title": "B轨｜料牌自检说明",
+      "instruction": "按14:00的乙区牌数算已对上比例，标出模糊牌和两项实物未知。写清是谁复核、谁补交，不代签。"
+    },
+    "rubricTitle": "完成后自行核对",
+    "rubricHeading": "每轨检查四项",
+    "rubricPassRule": "任选一轨，用共用项加本轨项判定；四项都齐才通过。",
+    "rubricItems": [
+      "共用：本轨对象、快照时间和计数单位、分母完整。",
+      "共用：列本轨审批或复核角色、执行角色，材料记录不等同工序放行。",
+      "A轨：区分甲有自检及签认、乙有自检但台账未见签认、丙自检未收且签认未知。",
+      "A轨：15:00仅计划，未补签与复核的区段不能从台账推定可转工序。",
+      "B轨：算料牌相符数量，保留模糊牌和两项实物未知。",
+      "B轨：提交的是自检说明，不能代签或判定实物合格。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "14:00梁板区，已证实签认1区段／3区段。甲有自检及签认，乙有自检，台账未见签认，丙自检未收、签认未知。15:00只是浇筑计划，先组织补齐材料，再由指定监理工程师签认。获授权主管收到项目所需签认后才发内部工序通知，台账记录不能作放行。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "14:00乙区4张料牌中3张编号与图相符，1张模糊，已对上3张／4张。实物位置和连接质量未知。指定钢筋工补交核对说明，交项目质检员复核自检材料；这张说明只对乙区本版料牌编号，模糊牌另列复核，不能代签隐蔽验收、断定实物合格或放行。"
+  },
+  "tools": {
+    "title": "按你的进度选一个入口",
+    "summary": "先选与你眼下问题最相关的一项，也可以直接查看某一岗的工作任务。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "找方向",
+        "meta": "60题",
+        "tone": "neutral",
+        "title": "霍兰德职业兴趣测试",
+        "description": "用活动偏好梳理你想探索的工作方向。",
+        "purposeHint": "还没想清自己想做哪类事时选这张。",
+        "ctaLabel": "看兴趣倾向",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "核工作方式",
+        "meta": "94题",
+        "tone": "accent",
+        "title": "职业测试",
+        "description": "把活动之外的节奏、环境和协作方式纳入考虑。",
+        "purposeHint": "已经对岗位有兴趣，想再核工作方式或条件时使用。",
+        "ctaLabel": "核对工作条件",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "换一对岗位",
+        "meta": "自选两岗",
+        "tone": "roleA",
+        "title": "职业对比工具",
+        "description": "自己选两个职业，换一个对照对象看看差异。",
+        "purposeHint": "当其中一岗很明确、另一岗还在犹豫时使用。",
+        "ctaLabel": "选择对比职业",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "准备面试",
+        "meta": "探索记录",
+        "tone": "roleB",
+        "title": "职业探索工作表",
+        "description": "写下一条证据、一项疑问和一个面试行动。",
+        "purposeHint": "已经有职位描述或试做记录时，先整理问题。",
+        "ctaLabel": "打开工作表",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "两岗职业档案",
+    "profileLinks": [
+      {
+        "label": "建筑施工与采掘业工人一线主管",
+        "href": "/zh/career/jobs/first-line-supervisors-of-construction-trades-and-extraction-workers"
+      },
+      {
+        "label": "钢筋工",
+        "href": "/zh/career/jobs/reinforcing-iron-and-rebar-workers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "scope",
+      "question": "钢筋工和一线主管最实在的区别是什么？",
+      "answer": "钢筋工用有效图、配料单和料牌交出能对回图纸的实物与自检。主管要把这个实物放进整个工序，让模板、预埋、检查与浇筑之间对得上时间和信息。双方可能都看图，但现场主管还要说清“哪个班组接手、哪个状态还不能接”。"
+    },
+    {
+      "id": "promotion",
+      "question": "会绑钢筋可以转施工主管吗？",
+      "answer": "现场经验能帮助理解施工面，但还要练交底、拆工序和沟通验收窗口。优先找允许跟一个区段并接受复核的岗位，留一份计划遇到图纸变化怎样重排的纸面例子。至于学历和项目授权，按实际工长或施工员招聘再核。"
+    },
+    {
+      "id": "hold",
+      "question": "钢筋自检单交了，就能安排浇筑吗？",
+      "answer": "浇筑前要按项目制度完成隐蔽验收，两张表发挥的是不同作用。自检单回答班组核了什么，审批人还要看材料、连接、位置等条件是否满足。主管根据资格明确的签认和工序安排通知下一班组，不能用计划时间顶替验收结果。"
+    },
+    {
+      "id": "salary",
+      "question": "主管月薪和钢筋计件怎样比？",
+      "answer": "主管拆月度固定工资、驻场和计划绩效；钢筋岗拆计时保底、已确认件量和返工计算。若雇主把独立管理施工面、会翻样或能做自检纳入定级，要求看岗位标准或工资档。识别低积累的纯代填日志或只搬料岗位。拿同城同级报价，统一算实际工作周、通勤食宿、加班、停工、社保和按月结算；件量要用可核个人份额。"
+    },
+    {
+      "id": "cert",
+      "question": "钢筋工是不是拿了建筑特种作业证就能上岗？",
+      "answer": "先按列明的实际操作项目核需要哪一类资格。钢筋的一般加工和安装技能、项目培训及某项特种作业资格有各自效力。如果兼做目录里的作业，再查对应证与正式上岗前实习规定。报考资格也要读发证机关当期说明，不能从一个岗位名反推所有权利。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年翻样软件和进度台账能给主管自动放行吗？",
+      "answer": "软件可辅助出料表、按编号比对版本、检查台账缺项或显示计划冲突。识图、现场核实批次和位置、确认质量及审批分别由有权人员履行。表格由软件算过只能表明一次计算，在工程中还要对回有效图和现场证据。"
+    },
+    {
+      "id": "route",
+      "question": "在加工场和在现场安装，有什么不同的入门收益？",
+      "answer": "加工段更容易直接看原材、配料和成型件怎样对应，现场段更能看部位、工序接口和自检。优先确认雇主是否安排新人轮转和谁给反馈。如果机会只覆盖单道工序，把能得到的实际技能写清，再决定是否接受驻场与计件。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "evidence-1",
+      "title": "施工组织、钢筋工与质量交接",
+      "links": [
+        {
+          "label": "中华人民共和国职业分类大典",
+          "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=535",
+          "note": "2022年版，钢筋工与石工条目。"
+        },
+        {
+          "label": "建筑与市政工程施工现场专业人员职业标准",
+          "href": "https://zjw.beijing.gov.cn/bjjs/zyryzg/cyrykh/tg76/qt92/743958381/index.shtml",
+          "note": "施工员工作职责、能力层级及土建、装饰等子专业。"
+        },
+        {
+          "label": "建设工程质量管理条例",
+          "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_e42ecef60e9146af83cf9846821fac6c.html",
+          "note": "施工单位工序控制与隐蔽记录、监理单位及相关签字职责。"
+        },
+        {
+          "label": "混凝土结构工程施工质量验收规范",
+          "href": "https://jncc.jinan.gov.cn/api-gateway/jpaas-web-server/front/document/download?fileName=19505f327ed4405f85dc29a809a5cf3d.pdf&fileUrl=n9s7FT%2FT21J6Ntg6aan3xDmP2b3NP5aKuPuvnTGi6yyhTdS6DMBvaSmo%2FiW8JGMCS7Gy1Aex3qhmVqvl2lg9mo9%2BydIeIAB7teVclEcrIcz46EmM5560Tzy95VdbS7JJ#page=21",
+          "note": "GB 50204-2015，钢筋分项及浇筑前验收字段。"
+        },
+        {
+          "label": "北京建筑工程施工现场技能工人配备导则",
+          "href": "https://zjw.beijing.gov.cn/bjjs/xxgk/zcwj2024/qtzcwj/xxyx13/436470979/index.shtml",
+          "note": "技能工人培训和项目配备地方样本。"
+        },
+        {
+          "label": "湖南工程质量问题防范专篇",
+          "href": "https://zjt.hunan.gov.cn/zjt/gczlxf/202511/t20251105_33842923.html",
+          "note": "钢筋自检、交接检及保护层控制实例。"
+        }
+      ]
+    },
+    {
+      "id": "evidence-2",
+      "title": "特种作业适用范围",
+      "links": [
+        {
+          "label": "建筑施工特种作业人员管理规定",
+          "href": "https://www.mohurd.gov.cn/tsgb/gzk/art/2025/art_33002693.html",
+          "note": "住建部令第60号，自2026年6月实施，房屋市政工种与实习管理。"
+        },
+        {
+          "label": "三部门特种作业目录",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+          "note": "2026年版，按建筑、应急管理类的具体项目查证。"
+        },
+        {
+          "label": "湖北建筑特种作业人员考核换证问答",
+          "href": "https://zjt.hubei.gov.cn/bmdt/ztzl/zcwd/202610/t20261030_6045687.shtml",
+          "note": "2026-10，地方考核换证、工种代码。"
+        }
+      ]
+    },
+    {
+      "id": "evidence-3",
+      "title": "计薪与统计背景",
+      "links": [
+        {
+          "label": "上海建筑工人工资支付规定",
+          "href": "https://zjw.sh.gov.cn/jsgl/20250910/d2515bd1dea9413dbee1beeb6a99cef0.html",
+          "note": "地方工资表样本，含计时、计件、工作量及结算字段。"
+        },
+        {
+          "label": "国家统计局 2025 年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "第三节表7，规模以上企业行业门类与岗位大类，人民币元／年。"
+        }
+      ]
+    },
+    {
+      "id": "evidence-local",
+      "title": "岗位样本与办理出处",
+      "links": [
+        {
+          "label": "新疆建筑领域技术工种职业技能培训大纲",
+          "href": "https://zjt.xinjiang.gov.cn/xjzjt/c113382/202306/063b63feaf7d4b288d9a89760e8033fa/files/%E9%99%84%E4%BB%B6%EF%BC%9A%E6%96%B0%E7%96%86%E7%BB%B4%E5%90%BE%E5%B0%94%E8%87%AA%E6%B2%BB%E5%8C%BA%E5%BB%BA%E7%AD%91%E9%A2%86%E5%9F%9F%E6%8A%80%E6%9C%AF%E5%B7%A5%E7%A7%8D%E8%81%8C%E4%B8%9A%E6%8A%80%E8%83%BD%E5%9F%B9%E8%AE%AD%E5%A4%A7%E7%BA%B2.pdf#page=17",
+          "note": "2023年版钢筋工培训篇，钢筋识读与材料，不作全国资格。"
+        },
+        {
+          "label": "建筑施工类特种作业项目附件",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/W020260526532904903760.pdf",
+          "note": "三部门2026年目录第二部分，核建筑起重司索信号工、登高设备操作工和建筑焊工。"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "四周纸面作品",
+    "title": "30 天纸面作品：钢筋报验包与班组交接包",
+    "summary": "输入为公开施工员职责、混凝土结构验收规范和职业分类大典，可免登录。用自编构件和纸面台账，避免真实尺寸或实施动作。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "建筑施工与采掘业工人一线主管",
+        "badge": "A轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "施工面依赖图。从施工员公开职责提取交底、检查、移交三类动作，自编四个工序节点，至少标出两个跨班组依赖。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "图纸变更流转单。构造两版资料和一条版本冲突，把提出、技术核实、班组通知与确认分别放进四个角色行。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "隐蔽前材料索引。把钢筋分项条目转成材料来源、提交人、复核人和覆盖位置四列；清单里故意保留两个未知，不代签。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "计划修订对照。写原计划和更新计划，逐项说明延迟影响、已取得的签认与待审批内容，由读者能复原每项调整。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "钢筋工",
+        "badge": "B轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "分类索引。按职业分类资料区分原材、成型件、连接与安装，给出一页词汇对照和各自可留下的证据，不进行加工。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "模拟料牌卡。给三个自编原材批次和四张标签配虚拟编号与图纸版；设置一张误贴牌并在交接表上定位。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "安装资料包。参考公开隐蔽工程的字段，纸上写一份部位与图号对照及残缺一项的自检材料，另附待复核人。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "工量与工序边界说明。用两组自设的计时、件量写可复算账页，再列实物录入、质量签认和工资核验分别由谁确认。"
+          }
+        ]
+      }
+    ]
+  }
+}

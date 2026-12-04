@@ -1,0 +1,627 @@
+{
+  "pairId": "hosts-and-hostesses-restaurant-lounge-and-coffee-shop-vs-lodging-managers",
+  "locale": "en",
+  "title": "Restaurant Host vs. Lodging Manager: Seat Guests or Coordinate a Hotel?",
+  "shortTitle": "Restaurant Hosts vs. Lodging Managers",
+  "description": "Compare seating and hotel operations, wages, working conditions and entry routes, then try a paper work sample.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A family arrives hungry while another guest is waiting for a room. A restaurant host finds a suitable table and keeps the dining waitlist accurate; a lodging manager coordinates staff and room information so the property can respond to arrivals and problems. Choose the first if you enjoy making quick, visible seating decisions and explaining a wait. Consider the second if you want broader responsibility for a lodging operation, people and guest service. A hotel may have a restaurant, but a dining table and a guest room follow different availability checks. The job posting and delegated authority determine the actual mix of duties.",
+    "roleA": {
+      "badgeTitle": "Restaurant Hosts and Hostesses",
+      "riasecLabel": "Holland SEC",
+      "aliases": "Restaurant host, hostess, dining room host",
+      "keywords": "Greeting, waitlist, party size, tables and reservations"
+    },
+    "roleB": {
+      "badgeTitle": "Lodging Managers",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Hotel manager, innkeeper, lodging manager",
+      "keywords": "Guest service, room status, staffing and property operations"
+    },
+    "interviewBoundaryTitle": "Find out what you would own",
+    "interviewBoundaryQuestions": [
+      "Would I assign tables and maintain the waitlist, or coordinate the staff and decisions behind guest-room readiness?",
+      "Who handles exceptions to a reservation, a guest complaint or a room that is not ready?"
+    ],
+    "riasecBoundaryNote": "Holland labels rank the top three dimensions of FermatMind’s six-axis occupational vectors. They are prompts for exploration, not measures of competence, hiring eligibility or authority."
+  },
+  "topology": {
+    "title": "A shared arrival, two operational decisions",
+    "summary": "In this invented hotel-and-restaurant setting, a group arrives early. Assignments and approvals are illustrative; the actual property and restaurant define their own rules.",
+    "ariaLabel": "Dining availability and room readiness connect through separate checks and handoffs.",
+    "leftZoneTitle": "Restaurant host",
+    "leftSteps": [
+      {
+        "title": "Record the party",
+        "detail": "Check size, arrival and any reservation."
+      },
+      {
+        "title": "Check the floor",
+        "detail": "Match a suitable available table to the approved seating policy."
+      },
+      {
+        "title": "Communicate",
+        "detail": "Update the waitlist and tell the hotel contact what is confirmed."
+      }
+    ],
+    "centerZoneTitle": "Group arrival",
+    "upperBridge": {
+      "title": "Dining update",
+      "line1": "Confirmed seats",
+      "line2": "Unconfirmed wait"
+    },
+    "lowerBridge": {
+      "title": "Guest update",
+      "line1": "Room readiness",
+      "line2": "Next contact"
+    },
+    "rightZoneTitle": "Lodging manager",
+    "rightSteps": [
+      {
+        "title": "Check the report",
+        "detail": "Identify room status and outstanding reservations."
+      },
+      {
+        "title": "Coordinate staff",
+        "detail": "Ask housekeeping and the front desk to confirm readiness and restrictions."
+      },
+      {
+        "title": "Close the loop",
+        "detail": "The authorized employee assigns a confirmed room and the manager follows up on exceptions."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the welcome",
+    "summary": "Both roles speak with guests. The decisions, records and scope of responsibility can be very different. Use these dimensions to compare actual openings rather than assuming a title fixes every duty.",
+    "roleAColumn": "Restaurant Hosts and Hostesses",
+    "roleBColumn": "Lodging Managers",
+    "expandButtonLabel": "Show 3 more: Tools, Education and Credentials",
+    "collapseButtonLabel": "Hide 3 extra: Tools, Education and Credentials",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Deliverable and daily decisions",
+        "roleA": "The host greets parties, records the size and arrival, and matches guests to tables under the restaurant’s seating policy. A usable waitlist distinguishes a new arrival from an offer, a seated party and a departure. The host may also answer reservation questions and communicate with servers.",
+        "roleB": "The lodging manager coordinates a property’s guest service and operations. A useful output might be a shift plan, a response to a complaint or an action list for housekeeping and the front desk. One issue can involve several employees and a decision that remains open after the guest conversation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and operating cycle",
+        "roleA": "Restaurants, lounges and coffee shops have different floor plans, service styles and reservation systems. A meal period brings arriving parties and changing table availability; the job can involve repeated interruptions and a need to keep guests informed without inventing a wait.",
+        "roleB": "Lodging managers work in hotels, motels and other accommodation settings. A property must coordinate arrivals, departures and room servicing; its size affects whether the manager oversees departments or works closely with a small team. The BLS also identifies self-employment as a route in the occupation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "Guest requests and handoff",
+        "roleA": "For a guest with a reservation, verify the time, party size and seating instructions before telling the team what is known. A table that appears empty may still be reserved or in a section that is not ready. The host should follow the restaurant’s policy on changes and escalation.",
+        "roleB": "For a room request, a manager can ask the front desk and housekeeping to check status, reservations and any restrictions. The person delegated to assign rooms then acts on confirmed information. A clean status alone does not establish a room is free for a particular guest at that moment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Work environment and trade-offs",
+        "roleA": "Expect direct guest contact, standing or moving around the entrance and floor, and competing demands during service. A difficult part is explaining a delay when a guest sees an empty table but staff or reservation constraints are unresolved. Ask about breaks, paid hours and meal-period scheduling.",
+        "roleB": "A manager balances guest expectations with staffing, property conditions and business obligations. BLS notes that schedules can include evenings, weekends and holidays and that some managers are on call. The emotional cost can include complaints and unfinished issues; ask who provides coverage and how time away is protected.",
+        "defaultVisible": true
+      },
+      {
+        "id": "responsibility",
+        "dimension": "Responsibility and review",
+        "roleA": "A host can maintain a record and carry out an authorized seating decision, but should not assume authority to change a reservation policy, promise compensation or bypass a restriction. Those boundaries depend on the establishment. Practice a handoff that reports the problem and names the next decision maker.",
+        "roleB": "A lodging manager may coordinate staffing, service quality and budgets, with authority set by the employer or owner. A manager is not automatically the employee who cleans, inspects and assigns every room. Clarify who authorizes guest compensation, room release and maintenance work at the particular property.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "A seating chart, waitlist, reservation book or application and a floor plan make party size, order and server sections visible. A host needs to keep the live record consistent with what staff have confirmed. A neatly entered table is not proof that it is ready to use.",
+        "roleB": "A property-management system, room status report, arrival list and shift log help coordinate departments. The report can distinguish housekeeping status from reservation and block status. A manager checks the freshness and meaning of records and asks the responsible team about any discrepancy.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and transition",
+        "roleA": "The occupation’s task profile makes greeting, organization and communication useful evidence. A new hire can practice a waitlist or gain supervised experience at a restaurant. Requirements for education, training and food handling depend on the specific opening and actual duties.",
+        "roleB": "BLS describes routes through experience with a high school diploma, an associate degree or certificate, and a bachelor’s degree in hospitality or hotel management. A front-desk or housekeeping background can help show operations knowledge, but management openings can require additional experience and financial or staffing skills.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Credentials and scope",
+        "roleA": "A food-handler credential can matter when the actual assignment involves covered food handling. Seating guests by itself is not enough to conclude that a particular state requirement applies. Compare the job description with the regulator’s definition, exemptions and local enforcement.",
+        "roleB": "A lodging-manager title does not automatically establish that a person handles food or must hold a food-handler card. A manager assigned food-service duties may face separate requirements. Voluntary hospitality education can show knowledge but does not itself grant authority to operate a property or override local rules.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When early guests need both food and rooms",
+    "summary": "In this fictional scenario a hotel and restaurant coordinate an early group arrival. The two organizations may instead be separate in real life; use their actual procedures and permissions.",
+    "triggerLabel": "Arrival: ",
+    "triggerBody": "A group asks for lunch while some rooms are not yet confirmed ready. The host has a current dining waitlist; the manager has a room status report and can ask the front desk and housekeeping to check it.",
+    "triggerCaveat": "The scenario illustrates a handoff and does not grant access to a real reservation, room or restaurant system.",
+    "rows": [
+      {
+        "stage": "Dining",
+        "roleLabel": "Restaurant host",
+        "tone": "roleA",
+        "verifiedFacts": "The host can report only tables confirmed available under the restaurant’s policy.",
+        "openGaps": "Whether every party can be seated and how long others will wait.",
+        "actionAndApproval": "The host records party sizes and offers confirmed seating. A supervisor handles an exception beyond the host’s authority."
+      },
+      {
+        "stage": "Rooms",
+        "roleLabel": "Lodging manager",
+        "tone": "roleB",
+        "verifiedFacts": "A report lists room status; it is a snapshot, not a promise that a specific room is available now.",
+        "openGaps": "Current cleaning, inspection, reservation and block status.",
+        "actionAndApproval": "The manager asks housekeeping and the front desk to reconcile the information. An authorized employee assigns only a verified suitable room."
+      },
+      {
+        "stage": "Follow-up",
+        "roleLabel": "Authorized staff",
+        "tone": "roleB",
+        "verifiedFacts": "Dining availability and room readiness are separate confirmations.",
+        "openGaps": "Which guest still needs an update and who owns the next contact.",
+        "actionAndApproval": "The teams tell the guest what is confirmed and set a follow-up owner. A manager decides any exception or compensation within property policy."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the handoff is complete",
+    "recoveryAcceptanceCriteria": "The dining list reflects accepted offers and remaining parties; the room team has confirmed current status and recorded the authorized assignment or open issue. Each waiting guest has a named next contact. These are exercise conditions, not a substitute for a real property’s procedures.",
+    "defenseLayerNote": "Accessible-room reservations have separate federal requirements. Staff should preserve any reserved accessible room and follow the property’s process for the guest’s actual needs."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry costs and credentials",
+    "summary": "Compare the scope and distribution of wages, then price the terms in the written offer and the cost of the route into work.",
+    "salaryHeading": "National wages and the actual offer",
+    "salaryBody": "At the high end of the surveyed host distribution and the low end of the lodging-manager distribution, the numbers overlap: $43,990 at the host 90th percentile is above $40,070 at the manager 10th percentile. O*NET's official display attributes the following national annual employee-wage estimates to BLS for 2025. At the 10th, 25th, 50th, 75th and 90th percentiles, hosts and hostesses (SOC 35-9031) show $22,340, $27,570, $31,200, $36,250 and $43,990; lodging managers (SOC 11-9081) show $40,070, $49,530, $69,250, $94,030 and $128,880. These are distinct detailed occupations, in the same country, year and annual unit. Their medians differ by $38,050 as a descriptive difference between groups, not as an estimate of one person's raise, or evidence that the job change caused it. OEWS describes wage-and-salary employment in its survey scope; straight-time gross pay includes reported tips but excludes overtime premium pay and employer-paid benefits. Annual estimates derived from hourly wages assume 2,080 hours and need not equal a part-time worker’s annual earnings. O*NET is the wage table actually consulted here; the underlying BLS rows were not directly read.\n\nA host offer may specify an hourly base, a schedule and, in some circumstances, a lawful share of tips; do not assume tips are paid to every host. A lodging-manager offer may specify salary, a performance bonus, benefits and call or travel expectations; a title alone does not establish overtime exemption or a bonus. Federal tip rules depend on the pooling arrangement, the employee's duties and whether the employer claims a tip credit; state law can provide greater protection. A host entry route can bring paid work sooner without a degree requirement in a particular opening. The BLS describes lodging-management paths that include work experience with a high school diploma, an associate degree or certificate, and a bachelor's degree. Compare net tuition after grants, living expenses, debt and paid work while training. Assume a host earns $20,000 yearly; the management route has two unpaid study years and then earns $40,000 a year, with $25,000 net tuition paid without a loan. By year five, cumulative gross earnings less tuition are $100,000 versus $95,000. These assumptions omit taxes and living costs. For your budget subtract annual living expenses and loan payments from each route, and use explicit future wage assumptions rather than treating raises as known. Work during study or borrowing can change the result.\n\nFor same-city offers with similar responsibility levels, calculate guaranteed cash from the written rate and realistically paid hours; list tip share, bonus and overtime separately rather than treating them as guaranteed. Add insurance contributions, paid leave, commute, housing if offered, training costs, and unpaid or on-call obligations. A more demanding schedule may alter the value of a higher salary. Keep occupational percentiles in view as context, not a promised starting wage.",
+    "certs": [
+      {
+        "name": "Food handler card: California example",
+        "officialScope": "Butte County describes a California food handler as a person involved in preparation, storage or service of food in a food facility. Its guidance states that covered employees obtain a card within 30 days. California Retail Food Code section 113948 identifies exceptions with specific conditions.",
+        "workplaceBoundary": "A person who only greets and seats guests is not automatically shown to fall within that definition. A host assigned food service or preparation should check the actual duties and local rules; lodging managers are not automatically covered because of their title.",
+        "verificationTips": "Check the county guidance and California Retail Food Code section 113948 for the precise exceptions, then confirm current local enforcement before choosing a course.",
+        "officialLinks": [
+          {
+            "label": "Butte County: Food handler card",
+            "href": "https://www.buttecounty.ca.gov/DocumentCenter/View/3785/Food-Handler-Card-Certification-PDF?bidId=",
+            "note": "Food handling scope and timing."
+          },
+          {
+            "label": "California Retail Food Code: section 113948",
+            "href": "https://www.buttecounty.ca.gov/DocumentCenter/View/3767/California-Retail-Food-Code-PDF#page=48",
+            "note": "Conditions and exceptions to food-handler card requirements."
+          }
+        ]
+      },
+      {
+        "name": "Food handler training: Texas example",
+        "officialScope": "Texas DSHS defines a food employee by work with unpackaged food, food equipment, utensils or food-contact surfaces. Its FAQ describes accredited food handler training within 30 days for covered employees and lists exceptions.",
+        "workplaceBoundary": "Exemptions and special arrangements depend on the circumstances. Neither a restaurant-host title nor a lodging-manager title alone proves the person is covered or exempt.",
+        "verificationTips": "Match the actual tasks and establishment to the DSHS definition and exemptions, then verify the current accepted program.",
+        "officialLinks": [
+          {
+            "label": "Texas DSHS: Food handler training",
+            "href": "https://www.dshs.texas.gov/licensing-food-handler-training-programs/frequently-asked-questions-food-handler-education-or-training-programs",
+            "note": "Food employee definition, timing and exemptions."
+          }
+        ]
+      },
+      {
+        "name": "Hospitality education and credentials",
+        "officialScope": "BLS describes several education and experience pathways to lodging management. An employer may value a hospitality degree, certificate or relevant work experience.",
+        "workplaceBoundary": "A voluntary education credential is not the same as food-handler training or an employer’s authorization to approve a guest-service exception.",
+        "verificationTips": "Compare net course cost, experience requirements, the work you will perform and whether the employer pays for training.",
+        "officialLinks": [
+          {
+            "label": "BLS: Lodging managers",
+            "href": "https://www.bls.gov/ooh/management/lodging-managers.htm",
+            "note": "Work, schedules and routes into the occupation."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to put side by side",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay",
+        "question": "What rate and paid hours are guaranteed, and how are tips or bonus calculated?"
+      },
+      {
+        "label": "Level",
+        "question": "Which staffing, guest-service or budget duties affect grade and review?"
+      },
+      {
+        "label": "Learning",
+        "question": "Will a new hire make supervised seating or operational decisions?"
+      },
+      {
+        "label": "Conditions",
+        "question": "What are the schedule, benefits, on-call and training costs?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day work sample without a login",
+    "summary": "Choose one track. Use the public sources below and invented information on paper or in a local file. Each week produces a different artifact. These samples show reasoning, not a job offer, legal qualification or permission to use a real system.",
+    "tracks": [
+      {
+        "id": "host",
+        "title": "Host portfolio",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Task map. Input: O*NET host tasks. Make a one-page map of at least six listed tasks under greeting, seating and records, with the source wording or link beside each. Acceptance: a reader can trace each activity to the occupation source; a separate line identifies which decisions need the particular restaurant's policy."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Waitlist and handoff. Input: MakeTheQueue restaurant form. Draw its fields, invent four parties of different sizes and arrival times, and create a second column showing which offers remain pending, accepted or declined under a written invented seating policy. Acceptance: each update has a consistent time and status; no real name or phone number appears; the handoff identifies an unresolved party and its next owner."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Capacity sketch. Input: the same public waitlist and O*NET host tasks. Draw a fictional dining room with four numbered tables and labeled capacities, two server sections and a reservation marked pending confirmation. Write three rules for recording actual availability and one exception for a supervisor. Acceptance: every proposed seating fits a specific table, reserved status is not silently overwritten, and no occupancy assumption appears as a fact about a real restaurant."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Communication portfolio. Input: your fictional seating sketch, the waitlist fields and Butte County's food-handler guidance. Produce a one-page shift handoff with two guest updates and a separate credential-scope note distinguishing seating from actual food preparation, storage or service. Acceptance: list the next owner and unresolved issue; the credential note traces its wording to the county and does not label all hosts covered."
+          }
+        ]
+      },
+      {
+        "id": "manager",
+        "title": "Lodging portfolio",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Operations map. Input: O*NET lodging-manager tasks and BLS lodging manager career guide. Group at least six occupation tasks into guest service, staff coordination and property operations. Acceptance: each task has a source; label any delegated approval or staffing assumption as fictional."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Status reconciliation. Input: AutoClerk Cloud manual, printed page 273. Draw four rows from the sample and separate housekeeping from reservation status. Write a manager's handoff identifying which row is a candidate for verification and which need cleaning, repair or occupancy clarification. Acceptance: preserve the source states and record that current readiness and blocks require confirmation; no room is actually assigned."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Accessible reservation checklist. Input: ADA Title III reservations rule, section 36.302(e). Produce a five-row crosswalk of reservation duties, the information needed and an owner to consult. Acceptance: trace each row to that section, distinguish information from a real guest's individualized needs and do not invent legal exemptions or release an accessible room."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Manager handoff and coaching. Input: BLS career guide and AutoClerk report. Write a one-page synthetic shift brief covering guest requests, a status discrepancy, housekeeping follow-up and the decision owner; add a two-item coaching checklist for a front-desk employee. Acceptance: separate observed report entries from invented follow-up, specify who confirms readiness and when the open issue is handed back. No real guest, staff or property records are used."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Choose a skill to practice and independently decide which conditions fit your life. Neither list is a score or a prediction of hiring.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "queue",
+        "track": "roleA",
+        "label": "Maintain a waitlist",
+        "summary": "Record a party, a suitable table and an unresolved offer.",
+        "interviewQuestions": [
+          "What seating decision can a new host make independently?"
+        ]
+      },
+      {
+        "id": "guest",
+        "track": "roleA",
+        "label": "Explain a delay",
+        "summary": "Give a factual update without a false wait promise.",
+        "interviewQuestions": [
+          "Who handles a request outside the seating policy?"
+        ]
+      },
+      {
+        "id": "status",
+        "track": "roleB",
+        "label": "Reconcile room status",
+        "summary": "Separate housekeeping, reservation and block information.",
+        "interviewQuestions": [
+          "Who verifies and releases a room at this property?"
+        ]
+      },
+      {
+        "id": "team",
+        "track": "roleB",
+        "label": "Coordinate a handoff",
+        "summary": "Assign an owner and follow-up for an unresolved guest issue.",
+        "interviewQuestions": [
+          "What team and budget responsibilities belong to this manager?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "standing",
+        "track": "roleA",
+        "label": "Standing and meal periods",
+        "summary": "Consider time on your feet, breaks and busy service windows.",
+        "interviewQuestions": [
+          "What does a recent host schedule look like?"
+        ]
+      },
+      {
+        "id": "hours",
+        "track": "roleA",
+        "label": "Hours and tips",
+        "summary": "Compare guaranteed hours and the written tip policy.",
+        "interviewQuestions": [
+          "How many hours were actually scheduled in a recent week?"
+        ]
+      },
+      {
+        "id": "coverage",
+        "track": "roleB",
+        "label": "Evenings and call",
+        "summary": "Consider coverage during nights, holidays or emergencies.",
+        "interviewQuestions": [
+          "Who covers the manager when they are off?"
+        ]
+      },
+      {
+        "id": "stress",
+        "track": "roleB",
+        "label": "People and operational pressure",
+        "summary": "Consider guest complaints, employee issues and deadlines.",
+        "interviewQuestions": [
+          "Which issues must the manager resolve personally?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring one job description and mark the deliverable, decision owner and schedule to verify."
+    ],
+    "crossTrackNote": "Guest communication transfers between the tracks, but a host role does not itself establish experience managing a property or authority to assign rooms.",
+    "offlinePrintHint": "Save these questions beside each offer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a dining or room decision in five minutes",
+    "summary": "Choose one track and use paper. The sources are independent examples, not records from the same merchant. The entries, policy and permissions below are simulated.",
+    "publicLinksHeading": "Public sources: ",
+    "publicLinks": [
+      {
+        "label": "MakeTheQueue: Restaurant waitlist",
+        "href": "https://makethequeue.com/tools/waitlist-template",
+        "note": "Public blank restaurant form and its columns; no login required."
+      },
+      {
+        "label": "AutoClerk Cloud: Room Status Report",
+        "href": "https://www.myautoclerk.com/wp-content/uploads/2025/05/AutoClerk-Cloud-User-Manual-5.30.2025b.pdf#page=273",
+        "note": "2025 manual, printed page 273, example report; verify its PDF page if needed."
+      }
+    ],
+    "factSummaryHeading": "Paper facts: ",
+    "factSummary": "At 6:00, the restaurant has one available four-seat table; only that table is confirmed for immediate use. Parties Adams, four people, arrived at 5:50; Baker, two, arrived at 5:55. Neither has been notified or seated. Under this scenario's manager-approved policy, offer the first waiting party a suitable table, then leave other parties waiting without promising a time. A host may offer that table and update the waitlist, but may not invent availability or change the policy.\n\nThe AutoClerk sample shows room 100 out of order, 101 dirty and vacant, 102 dirty with a stay-over, and 103 clean and vacant. A simulated lodging manager may ask housekeeping and the front desk to verify current status and any block before an assignment. Only the fictional front-desk employee authorized by the property can assign a verified room. A clean/vacant row does not prove current availability.",
+    "taskA": {
+      "title": "Track A: dining",
+      "instruction": "Write the next waitlist update and two short guest messages. Identify who can be seated, who waits, timing and when to escalate."
+    },
+    "taskB": {
+      "title": "Track B: lodging",
+      "instruction": "Write a manager's handoff for one arriving guest. Identify the report row to verify first and two rows that cannot be treated as immediately available; name who checks status, who may assign, and what to do if a block is found."
+    },
+    "rubricTitle": "Compare your response",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Meet both shared checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Both: Distinguish a source record from current confirmed availability and do not invent a promise.",
+      "Both: Stay within the assigned authority and identify a handoff or escalation.",
+      "Track A: Offer Adams the four-seat table and keep Baker waiting.",
+      "Track A: Record the outcome or unresolved offer and avoid a fabricated wait time.",
+      "Track B: Nominate 103 for verification and identify 100 and 101 as not immediately ready.",
+      "Track B: Request front-desk and housekeeping confirmation and keep a blocked room unassigned pending resolution."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "At 6:00 I offer Adams, party of four, the available four-seat table; the waitlist shows the offer pending until they accept, then records seated if they do. Baker, party of two, remains waiting. I would say, “Your table is available” to Adams and “We have no confirmed table or reliable wait time yet” to Baker. If Adams declines or the table becomes unavailable, I update the list and ask the supervisor how to proceed under the approved policy.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Room 103 is the clean/vacant row to check first, but the report is a snapshot, not a present authorization. Room 100 is out of order and room 101 is dirty, so neither is immediately ready on the supplied record. I ask housekeeping to confirm 103's current condition and the front desk to check reservations and blocks. If verified and unblocked, the authorized front-desk employee can assign it. If blocked, keep it unassigned and escalate for another confirmed option without promising a room."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Pick the tool that addresses your current question; you do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore six interest dimensions and activities you might try.",
+        "purposeHint": "Start here if your direction is still open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on activities, work style and conditions.",
+        "purposeHint": "Use this when work conditions are your question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put another pair of career profiles side by side.",
+        "purposeHint": "Use this when another role is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record actions",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Keep interview questions",
+        "description": "Record duties, conditions and evidence to check.",
+        "purposeHint": "Use this when you are ready to follow up.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Restaurant Hosts and Hostesses",
+        "href": "/en/career/jobs/hosts-and-hostesses-restaurant-lounge-and-coffee-shop"
+      },
+      {
+        "label": "Lodging Managers",
+        "href": "/en/career/jobs/lodging-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How are the two offers priced, and what should I compare?",
+      "answer": "A host's written package can combine an hourly base with a policy-governed tip share; a manager's can combine salary with a contingent bonus or other benefits. Ask which amounts are guaranteed and when they are paid. An employer may place staff scheduling, guest recovery, budget responsibility or food-safety duties in a higher grade or bonus review; confirm the actual grading criteria instead of assuming any one duty raises the pay ceiling. In an entry role, a job limited to copying names offers less chance to demonstrate table assignment or guest communication; likewise, a manager-track job restricted to transcribing room statuses without supervised decisions may provide less evidence of operational leadership. Compare access to substantive training as well as title. Normalize two local offers to guaranteed annual cash and expected paid hours, then show conditional tips, bonus, overtime, benefits, commute and training costs separately. Review the result both with and without the variable amounts."
+    },
+    {
+      "id": "entry",
+      "question": "Can a restaurant host become a lodging manager?",
+      "answer": "Yes, but the transition needs evidence beyond a shared welcome. Guest communication and managing a queue can help with front-desk work; lodging management adds staffing, room coordination and sometimes budgeting. BLS describes several routes, including experience with a high school diploma, an associate degree or certificate, and a bachelor’s degree. Compare the net cost and the paid work available during study. A simulated room-status handoff can help you discuss the difference between reporting an issue and making an authorized management decision."
+    },
+    {
+      "id": "credentials",
+      "question": "Does either title always require food-handler training?",
+      "answer": "No. The actual duties and jurisdiction determine the question. Butte County describes food handling through preparation, storage or service; Texas DSHS defines food employees by work with unpackaged food, food equipment, utensils or food-contact surfaces and lists exemptions. A host who only seats guests is not automatically covered by title, and neither is a lodging manager. If a role includes food work, check the current local authority, the required course and the timing before relying on a credential."
+    },
+    {
+      "id": "schedule",
+      "question": "Which schedule is easier to combine with family life?",
+      "answer": "That depends on the particular schedule and your needs. A host may work around meal periods; the BLS notes that lodging-manager work can include evenings, weekends, holidays and on-call duties. Ask for a recent schedule, guaranteed paid hours, break coverage and the person who handles issues when a manager is away. Compare commute and actual availability at home as well as the hourly or annual figure."
+    },
+    {
+      "id": "automation",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A waitlist application can record arrival order and party size, and hotel software can display room statuses and reservations. A text tool may help draft an authorized guest update. A person still checks whether the information is current, whether a table or room is suitable, and whether an exception needs approval. Do not paste real guest details into an unapproved tool. A generated message does not release a reserved room, resolve a complaint or replace the person accountable for the decision."
+    },
+    {
+      "id": "exercise",
+      "question": "What does the five-minute exercise tell me?",
+      "answer": "It lets you compare a host’s live seating record with a manager’s room-status handoff. The restaurant form and lodging report come from separate sources, and all permissions and guest details in the exercise are simulated. Your answer can reveal which type of task you want to investigate further; it cannot establish professional skill, legal eligibility or permission to operate a real system."
+    },
+    {
+      "id": "accessible",
+      "question": "Can a clean room always be assigned to a waiting guest?",
+      "answer": "No. Cleanliness is one part of availability. Reservations, blocks, room type, the guest’s needs and current property procedures also matter. Federal rules address how covered lodging providers reserve and hold accessible rooms. Check the current information with the front desk and housekeeping, and leave assignment to the person authorized by the property."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and national wages",
+      "links": [
+        {
+          "label": "O*NET: Restaurant hosts and hostesses",
+          "href": "https://www.onetonline.org/link/summary/35-9031.00",
+          "note": "Detailed occupation tasks and titles."
+        },
+        {
+          "label": "O*NET: Lodging managers",
+          "href": "https://www.onetonline.org/link/summary/11-9081.00",
+          "note": "Detailed occupation tasks and titles."
+        },
+        {
+          "label": "O*NET: Host wages",
+          "href": "https://www.onetonline.org/link/localwages/35-9031.00",
+          "note": "National 2025 annual percentiles, BLS data displayed by O*NET."
+        },
+        {
+          "label": "O*NET: Lodging manager wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9081.00",
+          "note": "National 2025 annual percentiles, BLS data displayed by O*NET."
+        },
+        {
+          "label": "BLS: Lodging managers",
+          "href": "https://www.bls.gov/ooh/management/lodging-managers.htm",
+          "note": "Work, schedules and routes into the occupation."
+        },
+        {
+          "label": "BLS: OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Survey coverage and wage definitions."
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "Food handling, pay and accessible reservations",
+      "links": [
+        {
+          "label": "Butte County: Food handler card",
+          "href": "https://www.buttecounty.ca.gov/DocumentCenter/View/3785/Food-Handler-Card-Certification-PDF?bidId=",
+          "note": "Food handling scope and timing."
+        },
+        {
+          "label": "California Retail Food Code: section 113948",
+          "href": "https://www.buttecounty.ca.gov/DocumentCenter/View/3767/California-Retail-Food-Code-PDF#page=48",
+          "note": "Conditions and exceptions to food-handler card requirements."
+        },
+        {
+          "label": "Texas DSHS: Food handler training",
+          "href": "https://www.dshs.texas.gov/licensing-food-handler-training-programs/frequently-asked-questions-food-handler-education-or-training-programs",
+          "note": "Food employee definition, timing and exemptions."
+        },
+        {
+          "label": "U.S. Department of Labor: Tipped employees",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-flsa",
+          "note": "Federal tip credit and pooling rules; state law may differ."
+        },
+        {
+          "label": "U.S. Department of Labor: Managers and tips",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/15b-managers-supervisors-tips-flsa",
+          "note": "Rules for managers and supervisors and employees’ tips."
+        },
+        {
+          "label": "ADA: Title III reservation rules",
+          "href": "https://www.ada.gov/law-and-regs/regulations/title-iii-regulations/",
+          "note": "Section 36.302(e), reservations for accessible guest rooms."
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Public practice materials",
+      "links": [
+        {
+          "label": "MakeTheQueue: Restaurant waitlist",
+          "href": "https://makethequeue.com/tools/waitlist-template",
+          "note": "Public blank restaurant form and its columns; no login required."
+        },
+        {
+          "label": "AutoClerk Cloud: Room Status Report",
+          "href": "https://www.myautoclerk.com/wp-content/uploads/2025/05/AutoClerk-Cloud-User-Manual-5.30.2025b.pdf#page=273",
+          "note": "2025 manual, printed page 273, example report; verify its PDF page if needed."
+        }
+      ]
+    }
+  ]
+}

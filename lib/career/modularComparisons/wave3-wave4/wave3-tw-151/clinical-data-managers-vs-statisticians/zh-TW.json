@@ -1,0 +1,593 @@
+{
+  "pairId": "clinical-data-managers-vs-statisticians",
+  "locale": "zh-TW",
+  "title": "臨床試驗資料管理師 vs 統計師：同一份收件數字有兩種分母，你要先修表，還是說清比較？",
+  "description": "以合成研究表單流程，比較臺灣臨床試驗資料管理師與統計師的凍結、重複列、估計、聘用與薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "同一份研究交接表有一筆重複，兩組收件占預計與已收件可用率也不一樣。臨床試驗資料管理師要交原列、重複及缺值處理；統計師要交用哪個分母、比較在哪個範圍成立。想讓版本和來源可重跑，先看資料管理；想分清估計量、計數與結論，先看統計師。兩職可用同一套工具，但交付仍由不同責任人核。",
+    "roleA": {
+      "badgeTitle": "臨床試驗資料管理師",
+      "riasecLabel": "何倫 CIE",
+      "aliases": "臨床資料管理師、臨床研究資料管理、資料品質專員。看研究場域和資料任務。",
+      "keywords": "eCRF、資料凍結、唯一鍵、查詢單"
+    },
+    "roleB": {
+      "badgeTitle": "統計師",
+      "riasecLabel": "何倫 ICR",
+      "aliases": "統計師、統計分析師、統計研究員。依領域也可能在研究中心或管理部門。",
+      "keywords": "分母、分析計畫、差值、統計報告"
+    },
+    "interviewBoundaryTitle": "面談拿一份工作物核分工",
+    "interviewBoundaryQuestions": [
+      "一筆資料重複時，誰判鍵、誰提出修訂及誰核凍結？有無後續查回的紀錄？",
+      "統計人員能在設計前參與嗎？誰定分母、解釋限制，成果由誰覆核？"
+    ],
+    "riasecBoundaryNote": "何倫 CIE 與 ICR 可分別對照資料條理、研究、協作與實作。能力看實際訓練、雇主和研究責任。"
+  },
+  "topology": {
+    "title": "原始匯出和分析表之間，需要兩張證據",
+    "summary": "先對觀測的唯一性、來源與空欄留紀錄，才知道統計的樣本與分母。整理完成也不等於結果能作因果推論。",
+    "ariaLabel": "用一個 N8 交接包示意資料品質與統計分母。",
+    "leftZoneTitle": "資料軌｜原匯出、查詢、定版",
+    "leftSteps": [
+      {
+        "title": "清點原件",
+        "detail": "記表單為單位，記收到、可用及缺值，標來源和當前截點。"
+      },
+      {
+        "title": "核重複與剩餘問題",
+        "detail": "查同一識別重複、處理完列數及待回問題。重複留痕，比較時只納一次。"
+      },
+      {
+        "title": "交核定版",
+        "detail": "附原檔與差異、可提供摘要及待核事項，由資料主管核凍結。"
+      }
+    ],
+    "centerZoneTitle": "研究交接 N8",
+    "upperBridge": {
+      "title": "同一原件先守版本",
+      "line1": "可用的欄與待問的欄分清。",
+      "line2": "摘要分母按研究問題選。"
+    },
+    "lowerBridge": {
+      "title": "結果須可回查",
+      "line1": "統計端使用獲准摘要。",
+      "line2": "資料端保留原始與排除紀錄。"
+    },
+    "rightZoneTitle": "統計軌｜問題、估計量與解釋",
+    "rightSteps": [
+      {
+        "title": "定比較條件",
+        "detail": "分預計與實收，問要說受理流程或已收件中可用比例。"
+      },
+      {
+        "title": "交可重算分母與結果",
+        "detail": "列兩群的分子、分母及比例，以百分點描述收件率差，再註明讀值限制。"
+      },
+      {
+        "title": "說明可外推性",
+        "detail": "只有表單流程，不知來源差異及其他因素，交統計主管及主持人複核。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "把可用分母和可追溯欄位分開驗收",
+    "summary": "兩個職稱在研究時可能一起討論。哪一部分要你採判斷、簽核、呈現和說明，請讀雇主的工作物。",
+    "roleAColumn": "臨床試驗資料管理師",
+    "roleBColumn": "統計師",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "核心成果",
+        "roleA": "可重跑資料表、欄位字典、查詢及凍結證據。使用者能找到排除、原件及其責任人。",
+        "roleB": "研究問題、分析計畫、統計表、比較與不確定性。可按設計與用途採不同模型或描述。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "工作地方",
+        "roleA": "醫院研究團隊、研究委託服務和資料設施。實際接哪裡的資料依研究機構和雇主。",
+        "roleB": "統計諮詢、學研、政府、企業及醫院。此頁僅取研究作例，不把統計職等同臨床。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一線工具",
+        "roleA": "電子個案報告表、資料字典、欄位查詢與稽核軌跡。用雇主允許平台及權限版本。",
+        "roleB": "R 或 SAS、分析計畫、估計表、模型診斷與圖表。用原件及核准範圍重現輸出。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "實際工作代價",
+        "roleA": "其他人遲交時不能自行補值，截止前要把問題回問並留紀錄。少了來源可能要重新凍結。",
+        "roleB": "有分母、估計量或解釋不一致時可能需要重做比較。若只想執行指令，面談要問有多少定義和溝通。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "錯誤與核可",
+        "roleA": "資料品質和版本是否可交由研究資料流程確認；資料職可提異常與分流，沒有釋出授權時不替他人核。",
+        "roleB": "統計人員核能回答的問題、分母、估計及是否外推；正式報告依專案由專業主管及主持人核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "培訓",
+        "roleA": "研究資料治理、資訊、統計或醫學基礎依雇主。可用安全合成題做列數和版本驗證。",
+        "roleB": "數理、統計、應用領域與程式或溝通。研究、政府及商業的任用條件各核。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "時間點",
+        "roleA": "反覆收件、待查、補件、凍結及交付，版本一改要留影響和接手人。",
+        "roleB": "蒐集前先定分析目的，出結果後要檢查假設、外推、解釋及報告。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "發展方向",
+        "roleA": "從資料品質和規格走向流程或企業資料標準，問能否設計欄位而非只操作。",
+        "roleB": "從呈現描述到建立估計、諮詢與方法，可能轉市場、公共或研究統計。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "兩個分母都能算，卻不能互換",
+    "summary": "N8 有一張已知重複列，資料端要保留排除憑據，統計端要先辨收件率還是可用比例。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "十七時截止，A 群預計二十、已收十五、可用十二；B 群二十、十、八。B 的原匯出多一筆已收件重複，摘要十已扣。",
+    "triggerCaveat": "各看自己的授權附件。未給重複原因及兩群差異原因；這只是文件流程，不是研究結果或參與者狀態。",
+    "rows": [
+      {
+        "stage": "清點匯出",
+        "roleLabel": "臨床試驗資料管理師",
+        "tone": "roleA",
+        "verifiedFacts": "原表有 B 群重複，摘要已扣。",
+        "openGaps": "原因和待回欄位要保留。",
+        "actionAndApproval": "留原件與例外，兩個版的列數和處理憑據交資料主管核。"
+      },
+      {
+        "stage": "確認分母",
+        "roleLabel": "統計師",
+        "tone": "roleB",
+        "verifiedFacts": "可算預計中已收，以及已收中可用。",
+        "openGaps": "無因果或醫療結果。",
+        "actionAndApproval": "寫兩個分母與兩群比例，統計主管與主持人按分工核描述範圍。"
+      },
+      {
+        "stage": "回交研究團隊",
+        "roleLabel": "兩軌權責人",
+        "tone": "roleB",
+        "verifiedFacts": "結果可對上當日截點及來源。",
+        "openGaps": "如有新附件需查下一版。",
+        "actionAndApproval": "依權限分流，留版本、待補與覆核日期。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "下一位能依紙卡重算",
+    "recoveryAcceptanceCriteria": "保留原始摘要、已知重複列及扣除依據。能依預計件數與已收件數分別說清收件率、已收中可用率的分子與分母。資料凍結及統計描述分交各自權責人核定。",
+    "defenseLayerNote": "以合成表單筆數練資料品質與比較，沒有病例、實驗或臨床結果。"
+  },
+  "payAndCerts": {
+    "title": "統計寬職類有數，資料管理職仍要看聘書",
+    "summary": "職缺在學校、醫院、研究業或企業的定級和所得來源不同。表列數據要看統計範圍。",
+    "salaryHeading": "全體與專業技術服務業的統計類背景",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3，工業及服務業全體「統計及精算專業人員」114 年 7 月經常性薪資新臺幣 80,937 元、113 年全年薪資所得 128.9 萬元；表 15 專業、科學及技術服務業總計同組是 62,044 元和 73.8 萬元。前者有 1,338 名，後者 75 名，為 7 月底就業人數估計。月欄限 114 年 7 月底在職，年欄為 113 年全年均在職，皆全時受僱；政府機關、小學以上各級公私立學校、兼職及自營等排除。校聘研究員、公務統計人員或自行接案應另核。同一寬組包含精算且無統計師單獨數，臨床試驗資料管理也無可核單列。\n\n資料職進研究中心可能按學歷及聘期，需核案末、補件及凍結時間。統計師的工作可從報表到定規則和分析，問是固定薪或專案獎金、雇主是否提供同儕覆核，以及實際業務量。\n\n同城且同雇用形式下，比保障月數、續聘與固定津貼，再把交付會議、加班、資料重整及交通列入工時。確認獨立解釋、資料品質或方法責任有無薪階，而非只用職稱可否掌握同一套軟體。",
+    "certs": [
+      {
+        "name": "資料職培訓與研究權限",
+        "officialScope": "雇主可查資料格式、品質工作及研究訓練。研究行為依實際法規、核准和分工。",
+        "workplaceBoundary": "資料管理是支援研究工作，需按委託者、研究機構、主持人或資料主管的實際權責。",
+        "verificationTips": "請雇主查需用的工具、版本、授權與實際資料交付範圍。",
+        "officialLinks": [
+          {
+            "label": "藥品優良臨床試驗作業準則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030056"
+          },
+          {
+            "label": "人體研究法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020176"
+          },
+          {
+            "label": "臺大醫院統計諮詢工作流程",
+            "href": "https://www.ntuh.gov.tw/LARD-IMD/Fpage.action?fid=7835&muid=7324"
+          }
+        ]
+      },
+      {
+        "name": "統計訓練與研究委任",
+        "officialScope": "可用統計學位、應用領域、方法和報告材料證明能力；學研與公司分別查任用。",
+        "workplaceBoundary": "正式研究結果依研究權限及其審查，分析不改由他人核定的研究資料版本。",
+        "verificationTips": "問需做比例報表、分析計畫、研究設計或模型，誰審結論。",
+        "officialLinks": [
+          {
+            "label": "臺大統計碩士學程教學目標",
+            "href": "https://www.stat.ntu.edu.tw/cp_n_196543.html"
+          },
+          {
+            "label": "臺中榮總臨床試驗中心分工",
+            "href": "https://ctc.vghtc.gov.tw/Front/Introduction/Introduction1/Page.aspx?id=uiHdRYIUPjE%3D"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "問聘用及有效研究時間",
+    "interviewChecklistQuestions": [
+      {
+        "label": "底薪",
+        "question": "保障幾個月，固定給付及浮動怎麼算？"
+      },
+      {
+        "label": "責任與職級",
+        "question": "完成資料凍結或設計比較如何認列？"
+      },
+      {
+        "label": "工時",
+        "question": "協作、報告、補件或通勤怎麼算？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "桌面作品",
+    "title": "四週產出凍結核對表或描述比較備忘",
+    "summary": "四週只用 N8 紙卡和公開資料規則，手算即可。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "匯出品質與待查",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "從表 8 的字典、時間、空欄借欄位；抄 N8 的兩組原摘要及 B 匯出多一筆的資訊。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "將同一 B 重複列的說明記入例外及原件索引。寫哪個摘要已扣及其他狀態未變。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "合成追加「原報告多了一筆待追原因，未結案」。記新版待查欄，不任意改已收件數。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交目前版次、重複紀錄、未知、誰核與何時回查。從原卡可逐欄核對。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "兩種分母與比較範圍",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "看基隆市統計教材第 22 頁的百分比與百分點，用 N8 原卡分預計、已收、可用。交每個比例分母的文字。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用題卡手算兩群收件率、已收中的可用率及收件差，列不同問題不要混答。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "合成加件「B 群新增一份已收，仍不可用」；另做一版比較表並保留舊版，說哪個分母改變。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交描述備忘，報兩類分母及差異範圍，任何因果或研究結果寫無證據，邀同伴依紙卡重算。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "從想負責的成果選一條路",
+    "summary": "兩軌都需要注意資料細節，回到最願意反覆追的證據。",
+    "skillsHeading": "技能｜動手整理哪一份工作物",
+    "skillsOptions": [
+      {
+        "id": "dedup",
+        "track": "roleA",
+        "label": "核原始列及排除",
+        "summary": "確認重新整理後仍找得回源紀錄。",
+        "interviewQuestions": [
+          "工作是否要核原匯出、字典或例外？"
+        ]
+      },
+      {
+        "id": "release",
+        "track": "roleA",
+        "label": "管理可交版本",
+        "summary": "在有待查時說得清核可範圍。",
+        "interviewQuestions": [
+          "誰決定凍結，能否追查異常？"
+        ]
+      },
+      {
+        "id": "baseline",
+        "track": "roleB",
+        "label": "核分母與比例",
+        "summary": "依問題使用預計或已收。",
+        "interviewQuestions": [
+          "新人能參與設計與規格討論嗎？"
+        ]
+      },
+      {
+        "id": "interpret",
+        "track": "roleB",
+        "label": "說清描述的限制",
+        "summary": "將觀察和自己的推論分開。",
+        "interviewQuestions": [
+          "面談可看一張分析計畫和同儕審查嗎？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜自己願意碰的壓力",
+    "conditionsOptions": [
+      {
+        "id": "schedule",
+        "track": "roleA",
+        "label": "接受補件與返工",
+        "summary": "有時需要等上游回覆，先確定原版和缺口。",
+        "interviewQuestions": [
+          "什麼事會使交件要改期？"
+        ]
+      },
+      {
+        "id": "system",
+        "track": "roleA",
+        "label": "能追欄位與版本",
+        "summary": "做完還需保留證據，並留查詢歷程。",
+        "interviewQuestions": [
+          "有工具或專人管理版本嗎？"
+        ]
+      },
+      {
+        "id": "consult",
+        "track": "roleB",
+        "label": "願意跨組界定問題",
+        "summary": "合作方可能不清楚比例的含義，要有時間說明。",
+        "interviewQuestions": [
+          "諮詢和獨立分析各占多少？"
+        ]
+      },
+      {
+        "id": "report",
+        "track": "roleB",
+        "label": "能重算及重讀報告",
+        "summary": "面向多種讀者時，需給原始分母及對照。",
+        "interviewQuestions": [
+          "報告有沒有同儕覆核時間？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "這份職缺第一季的兩個驗收成果是什麼？",
+      "如果數字還不能推論，如何寫入週報？"
+    ],
+    "crossTrackNote": "可從一件研究專案了解兩軌，但紙面作品應能明確指出各自分工及來源。",
+    "offlinePrintHint": "印紙卡，兩種分母各畫一條線。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜做清理交接，或做一張比例比較",
+    "summary": "任選一軌。只寫同一 N8 交接包的合成表單；各用獲准附件，無受試與試驗內容。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "政府開放資料品質指引表 8",
+        "href": "https://data.gov.tw/about/doc?chapter=65&doc=12"
+      },
+      {
+        "label": "基隆市統計圖表教材",
+        "href": "https://www.klcg.gov.tw/wSite/public/Attachment/02203/f1753167414327.pdf#page=22"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "公開字典指引區分缺值和欄位，主計教材用百分點表示兩個百分比相減。本題只算表單流程。\n\n十七時，A 群預計二十、已收十五、可用十二；B 群二十、十、八。B 匯出多一重複已收列，摘要十已扣重複。\n\n原因未知。資料主管核凍結；統計主管與主持人核描述。各只用獲准附件並保存來源。",
+    "taskA": {
+      "title": "資料軌｜交版本與重複",
+      "instruction": "留原件與兩群摘要，說明重複及如何保留未核狀態。"
+    },
+    "taskB": {
+      "title": "統計軌｜寫兩種比例",
+      "instruction": "算 A、B 收件率、已收中可用率及收件率差，限制解釋。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：寫 N8 十七時，僅用授權附件、留原件。",
+      "共用：差異原因未知、寫正確核可者。",
+      "A軌：B 原匯出多一，摘要已扣，十不再扣。",
+      "A軌：保留兩群三數並交資料主管核凍結。",
+      "B軌：收件率 75% 與 50%，相差 25 個百分點；已收中兩群皆 80%。",
+      "B軌：只描述表單流程，統計主管及主持人核。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "N8 十七時，用獲准的資料附件留原件。A 預計二十、已收十五、可用十二；B 二十、十、八。原匯出 B 多一筆已收重複，摘要十已扣一次，不再扣。原因未知，將原列與例外表交資料主管核凍結，核前保留當時版本、每筆原摘要與待後續查證的狀態。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "N8 十七時，限獲准摘要，保留原件。收件以預計件數為分母，A 15/20=75%、B 10/20=50%，差 25 個百分點。已收中可用率 A 12/15=80%、B 8/10=80%。各留分子、分母與比例；差異原因未知，只描述表單收送流程，兩種比率分開登錄，也保留各群原始件數。交統計主管及主持人核定使用範圍，原始筆數照存。"
+  },
+  "tools": {
+    "title": "從比例或版本開始比較工作",
+    "summary": "挑一個入口，帶著具體產出回到職缺。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "看研究與資料興趣",
+        "description": "對照整理、研究與統計協作活動。",
+        "purposeHint": "先試方向。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核日常的工作偏好",
+        "description": "比對反覆追來源或和合作方改定義。",
+        "purposeHint": "比較工作日。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "看看其他資料職",
+        "description": "併排核分析、品質及研究職責。",
+        "purposeHint": "已有多個選項。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "留下要追的問題",
+        "description": "記下對資料主管及統計職的面試提問。",
+        "purposeHint": "準備行動。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "臨床試驗資料管理師職業檔案",
+        "href": "/zh-TW/career/jobs/clinical-data-managers"
+      },
+      {
+        "label": "統計師職業檔案",
+        "href": "/zh-TW/career/jobs/statisticians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "兩種工作都會先清理資料，怎麼分？",
+      "answer": "資料管理的交付是來源、例外、版本及授權資料；統計師為比較目的定義分母、分析及結果限度。有時同一人碰兩軌，職缺可問責任。"
+    },
+    {
+      "id": "faq-2",
+      "question": "為何收件率不能和已收中可用率直接對比？",
+      "answer": "前者分母是預計表單，後者是已收，對應不同流程問題。若多一筆未測或重複，需先核資料規則而非偷偷更換分母。"
+    },
+    {
+      "id": "faq-3",
+      "question": "學統計是否還要懂研究資料流程？",
+      "answer": "要能追分析依據、版本與限度。是否需要參與收件、欄位與凍結由研究分工；實際參與研究要遵規和授權。"
+    },
+    {
+      "id": "faq-4",
+      "question": "面試如何查薪資、職級及例行工作比例？",
+      "answer": "先分保底本薪、保證月份、固定津貼和浮動獎金。向雇主問資料發布、估計設計或結果解釋如何定級與調薪。用去識別舊成果辨只匯出、貼報表，或負責例外、比較和專業覆核。以同城同雇用的正常、加班、會議或出差名目計有效工時。"
+    },
+    {
+      "id": "faq-5",
+      "question": "這一題能不能進一步比較治療結果？",
+      "answer": "題面全是文件收件的合成計數，沒有治療、分組配置原因或健康結果。可以比較流程，不延伸到因果、成效或臨床。"
+    },
+    {
+      "id": "faq-6",
+      "question": "2026 年 AI 能算分母及寫結論嗎？",
+      "answer": "用機構許可的合成資料可先排版及提示檢核。資料管理師核重複、原列及版本；統計師回讀分母、估計範圍及結果。工具報表仍要獨立重算與核可。"
+    },
+    {
+      "id": "faq-7",
+      "question": "想做統計但也想看實驗室資料怎麼選？",
+      "answer": "可查生醫、環境、工業或社會的統計方向。先看資料授權和角色，再問職缺是否能做研究設計與分析，而不只有縮寫。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "臺灣全體和專業技術服務業",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查定義",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部完整報告表 3 統計及生命科學",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部完整報告表 15 專業科學技術服務",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=136"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "研究流程及統計雇主例",
+      "links": [
+        {
+          "label": "藥品優良臨床試驗作業準則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030056"
+        },
+        {
+          "label": "臺大醫院統計諮詢工作流程",
+          "href": "https://www.ntuh.gov.tw/LARD-IMD/Fpage.action?fid=7835&muid=7324"
+        },
+        {
+          "label": "臺中榮總臨床試驗中心分工",
+          "href": "https://ctc.vghtc.gov.tw/Front/Introduction/Introduction1/Page.aspx?id=uiHdRYIUPjE%3D"
+        },
+        {
+          "label": "臺大統計碩士學程教學目標",
+          "href": "https://www.stat.ntu.edu.tw/cp_n_196543.html"
+        },
+        {
+          "label": "臺大醫院臨床試驗研究助理公告",
+          "href": "https://www.ntuh.gov.tw/ckfinder_file/ntuh/files/20260211%E5%85%A7%E5%A4%96%E7%A7%91%E5%8A%A0%E8%AD%B7%E7%97%85%E6%88%BF_%E8%87%A8%E5%BA%8A%E8%A9%A6%E9%A9%97%E7%A0%94%E7%A9%B6%E5%8A%A9%E7%90%86.pdf#page=1"
+        },
+        {
+          "label": "主計總處統計口徑說明例",
+          "href": "https://www.stat.gov.tw/News_Content.aspx?n=3703&s=26071"
+        }
+      ]
+    },
+    {
+      "id": "study",
+      "title": "公開紙面欄位和描述統計",
+      "links": [
+        {
+          "label": "政府開放資料品質指引表 8",
+          "href": "https://data.gov.tw/about/doc?chapter=65&doc=12"
+        },
+        {
+          "label": "基隆市統計圖表教材",
+          "href": "https://www.klcg.gov.tw/wSite/public/Attachment/02203/f1753167414327.pdf#page=22"
+        },
+        {
+          "label": "R 算術平均工具說明",
+          "href": "https://stat.ethz.ch/R-manual/R-devel/library/base/html/mean.html"
+        }
+      ]
+    }
+  ]
+}

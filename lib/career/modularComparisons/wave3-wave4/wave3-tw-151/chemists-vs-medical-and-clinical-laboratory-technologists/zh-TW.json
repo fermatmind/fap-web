@@ -1,0 +1,574 @@
+{
+  "pairId": "chemists-vs-medical-and-clinical-laboratory-technologists",
+  "locale": "zh-TW",
+  "title": "化學家 vs 醫事檢驗師：同是實驗室工作，你要核方法還是守住檔案放行？",
+  "description": "比較臺灣化學家與醫事檢驗師的工作、報告授權、實驗室認證及執業資格，以合成紙面資料試做。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "同一份八月十二日的非臨床交接包附兩張紙。化學家拿重量卡查方法版次；醫事檢驗師的紙面練習用同案文件目錄核各檔案的版本、覆核及提供範圍。實際醫檢報告應在合法執業場所依制度處理。前者可在企業研發、研究或測試工作；後者有專技考試、證書及所在地執業登記。你若想研究方法或材料差異，先看化學；若想在明確的醫事制度中守住正確交付，就查醫檢。這頁只練良性標籤及空白檔案治理。",
+    "roleA": {
+      "badgeTitle": "化學家",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "化學分析專員、化學研究員",
+      "keywords": "原始紀錄、方法版次、分析報告"
+    },
+    "roleB": {
+      "badgeTitle": "醫事檢驗師",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "醫檢師",
+      "keywords": "醫事證書、執業登記、覆核與權限"
+    },
+    "interviewBoundaryTitle": "拿兩份沒有內容的流程表去面談",
+    "interviewBoundaryQuestions": [
+      "分析職可參與驗證方法嗎？主管有沒有說明只能讀哪些來源及誰可簽報告？",
+      "醫檢師執業地點、班別及覆核交接各由誰確認？何時能接資料品質責任？"
+    ],
+    "riasecBoundaryNote": "費馬職業檔案何倫向量前三碼為 IRC、IRC，獨立簡碼為 IRC、IRC。兩職何倫前三碼相同。日常任用、權限及排班由實際工作決定；興趣不等於可依法執業或簽技術報告。"
+  },
+  "topology": {
+    "title": "核資料與核交付，順序各不相同",
+    "summary": "從原始檔到版次及核准，都可做桌面演練。化學端把結果連到分析方法；醫檢端紙面把核准接到版本、角色和收件範圍。",
+    "ariaLabel": "化學資料和醫檢檔案的責任交界",
+    "leftZoneTitle": "化學家",
+    "leftSteps": [
+      {
+        "title": "記哪一份是原值",
+        "detail": "收表先看材料、日期、方法版本及單位，原始結果維持可查。若缺版號、來源不符或記錄有改動，記錄不得以覆寫補抓。"
+      },
+      {
+        "title": "把可支持的結果寫成摘要",
+        "detail": "例如在良性紙片資料算重量平均，原值、單位、分母與試算另列。如果方法版次沒有主管證據，先作內部工作卡及待核註記。"
+      },
+      {
+        "title": "分清報告與正式簽核",
+        "detail": "如果報告屬測試實驗室認可場域，認證依 ISO/IEC 17025 相應範圍，還要查實驗室授權。研發摘要不因使用同一儀器而自動成為認證報告。"
+      }
+    ],
+    "centerZoneTitle": "原始檔及授權",
+    "upperBridge": {
+      "title": "可以一起練的欄位",
+      "line1": "日期、原檔代號、目前版本、負責人與去向。",
+      "line2": "化學端重方法證據，醫檢端還有醫事執業和資料機密的法定邊界。"
+    },
+    "lowerBridge": {
+      "title": "只交已核可的內容",
+      "line1": "待查內容保留不修改，承接者知道何時再核、找誰查。",
+      "line2": "化學分析主管核分析卡；醫學實驗室管理者核紙面流程卡。"
+    },
+    "rightZoneTitle": "醫事檢驗師",
+    "rightSteps": [
+      {
+        "title": "核授權並保護個資",
+        "detail": "在合格場所依身分與權限做工作。結果檔與文件紀錄按各自的授權提供，紙面演練用純代號與空白紀錄，無真實人與醫療資料。"
+      },
+      {
+        "title": "追版次與審閱狀態",
+        "detail": "把準備、待核、完成覆核各放對位置。某份檔記為已核仍要核它是哪一版、供誰使用；修訂需保留原版與責任人的交接紀錄。"
+      },
+      {
+        "title": "讓收件者知道下一步",
+        "detail": "傳遞完成核准文件時依對象與範圍。缺版、缺核准或越過權限，先留下待辦，不讓收件者把它視為已核正式資料。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "一樣叫實驗室，交付條件不同",
+    "summary": "用職務內容區分研究分析、依規作業及資料治理。要看職缺是否含支援人力、報告責任及輪班。",
+    "roleAColumn": "化學家",
+    "roleBColumn": "醫事檢驗師",
+    "expandButtonLabel": "展開 3 項",
+    "collapseButtonLabel": "收合進階對照",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "核心交付",
+        "roleA": "方法與適用範圍、原始量測檔、報告及待查例外，推動研究或品質工作。",
+        "roleB": "依機構流程完成專業檢驗業務、品質紀錄及報告，妥善留覆核或更正，依職責提供。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "工作場域",
+        "roleA": "企業或研究機構分析、研發及第三方測試，按具體用人方向看工作。",
+        "roleB": "醫療機構、醫事檢驗所或其他依法認可的機構，依法辦理執業及支援。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "一線工具",
+        "roleA": "分析儀器結果檔、方法庫、原始記錄、樣品或資料清冊及實驗室資料系統。",
+        "roleB": "實驗室資訊系統 LIS、權限表、報告版本及品質紀錄。紙面試題只給非臨床空白卡。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "工作代價",
+        "roleA": "儀器排程及重驗會影響期限。資料欄位錯一處可能需要回頭重查，仍得跟客戶或品質團隊說明限制。",
+        "roleB": "班別與急件依機構和單位定，錯版與資料外流的後果需防範。交班需能查前一版及覆核，交接時間應計入工時。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "任用與資格",
+        "roleA": "雇主查化學背景、方法與工作能力。具 TAF 認可的是機構而非化學家通用執照。",
+        "roleB": "經專技考試及格並領醫事檢驗師證書，依所在地申請執業登記與執照，按規定更新及完成繼續教育。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "報告核簽",
+        "roleA": "內部分析與帶認證聲明的報告要分開，找適用的認可範圍和簽署人。",
+        "roleB": "就醫事工作依機構授權完成覆核和提供，不以報告覆核等同獨立作醫療診斷。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "轉職門檻",
+        "roleA": "可帶給醫檢的經驗包括核數、文件留存與品質觀念，進入執業仍須依法合格。",
+        "roleB": "轉化學分析可沿用異常紀錄、文件治理及品質交接，須補新材料方法和目標職缺條件。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "交班檢核",
+        "roleA": "同事能找回原值、單位與方法版次，未證實條件單列。",
+        "roleB": "誰覆核哪一版、可以給誰、何時覆核皆可查。待查資料不透過私人管道傳送。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "檔案進來了，但並不都能交",
+    "summary": "八月十二日的非臨床交接包有兩份附件。重量卡供化學分析，列紙片讀值並標記方法版次待核；同案的三檔目錄是檔案權限用，列版本、覆核與可交的窗口。",
+    "triggerLabel": "看到兩件事：",
+    "triggerBody": "重量附件有三筆讀值，方法版次待核；目錄附件有三份訓練文件，只有甲版二已核且有指定收件窗口。",
+    "triggerCaveat": "只有合成數字和文件代號，沒有任何醫療資料。不得把範例當作檢驗、臨床判讀、實際診斷或真實放行。",
+    "rows": [
+      {
+        "stage": "紀錄初稿",
+        "roleLabel": "化學家",
+        "tone": "roleA",
+        "verifiedFacts": "紙片三筆同單位，可算平均及記錄時間。",
+        "openGaps": "方法版次的核准紀錄待補。",
+        "actionAndApproval": "分析員先保留原值，分析主管審內容及範圍，授權承辦交內部卡。"
+      },
+      {
+        "stage": "核紙面檔案狀態",
+        "roleLabel": "醫事檢驗師",
+        "tone": "roleB",
+        "verifiedFacts": "甲已核，乙缺明確版次，丙尚未覆核。",
+        "openGaps": "乙的真正版本及丙的結果未知。",
+        "actionAndApproval": "實驗室管理者核文件分享範圍，授權承辦僅提供已核甲並記後續責任。"
+      },
+      {
+        "stage": "更新下個班次",
+        "roleLabel": "化學家",
+        "tone": "roleA",
+        "verifiedFacts": "兩側都保留截止日與原檔標記。",
+        "openGaps": "需查的來源及誰能提供是否明確，仍由下一手接。",
+        "actionAndApproval": "只對已核內容做交接；任何新版本依權限重新核對。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "班末怎麼驗收",
+    "recoveryAcceptanceCriteria": "查化學卡原值、平均及待核方法，查檔案卡可提供與待補文件、覆核者及範圍。不因準備或複核中就對外。",
+    "defenseLayerNote": "紙面兩附件各自核可。分析主管核重量卡及其提供範圍；醫學實驗室管理者核目錄卡及其提供範圍。正式醫事報告由親自檢驗的醫事檢驗師依法出具並簽章。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資與任用條件",
+    "summary": "化學家與醫檢師的聘用機構、排班、資格與專業責任不同。調查分類只能各提供有限背景。",
+    "salaryHeading": "先核統計口徑，再核聘書",
+    "salaryBody": "勞動部 114 年職類別薪資調查月薪取 114 年 7 月底在職、年薪取 113 年全年均在職，均限全時受僱；不含政府機關、小學以上公私立學校、兼職與自營。表 3「數理工程及地球科學研究人員」903 人，月均經常性 76,607 元，年均所得 111.6 萬元；表 15 研究發展服務業同群 888 人、76,900 元、111.9 萬元。表 3「醫學及病理檢驗人員」10,270 人、51,378 元、77.1 萬元；表 18 醫療保健業同群 10,263 人、51,378 元、77.1 萬元。人數指 7 月底，兩組均未拆本頁單職，不把兩廣組相減。\n\n化學職看實際方法、工作等級、案期、班別及績效，受研究或產業產品周期影響。醫檢看任用類別，有些職需輪值；底薪、專業或特殊班別加給、值班、保證月數和績效分開問。是否將執業資格、年資及品質工作算入定級或調薪，請以目標雇主書面規定為準。\n\n同一通勤區、同樣聘期比較底薪及保證金額，另估輪值、交班、重驗紀錄、場域支援或培訓。獎金未保證則逐項列條件。醫檢的持證及繼續教育支援、化學的技術訓練與簽署時程，可以納入比較但不算已領現金。",
+    "certs": [
+      {
+        "name": "化學分析職及實驗室認可",
+        "officialScope": "雇主可評估學歷、分析工作及品質相關能力；ISO/IEC 17025 認可由機構取得。",
+        "workplaceBoundary": "要核對認可所及測項、方法及簽署人，再依工作授權提供報告。研究與課程示範沒有這個授權。",
+        "verificationTips": "問實驗室內部如何培訓、核方法、確認簽署人及提供對象。",
+        "officialLinks": [
+          {
+            "label": "台灣就業通化學分析專員公告",
+            "href": "https://job.taiwanjobs.gov.tw/internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=43146",
+            "note": "2026-07-31 雇主單例，分析方法開發調整、實務訓練及依學經歷核薪。"
+          },
+          {
+            "label": "TAF ISO/IEC 17025 測試實驗室",
+            "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/",
+            "note": "機構、認可資料及認證標誌使用邊界；不授個人執照。"
+          },
+          {
+            "label": "TAF 化學測試實驗室簽署說明",
+            "href": "https://www.taftw.org.tw/report/2021/41/chemical/",
+            "note": "報告簽署人能力範圍及實驗室內授權。"
+          }
+        ]
+      },
+      {
+        "name": "醫事檢驗師證書、登記與執照",
+        "officialScope": "醫事檢驗師須經專技考試及格並領取證書，加入執業所在地醫事檢驗師公會，並向所在地主管機關完成登記及領取執照後執業。執照更新和繼續教育依現行規定。",
+        "workplaceBoundary": "正式醫事檢驗報告由親自檢驗的醫事檢驗師出具並簽名或蓋章。試做裡的管理者只核檔案卡及可提供範圍。ISO 15189 認證是機構範圍，執業場域及支援另依法規定。",
+        "verificationTips": "用現行醫事人員共通辦法查文件與時效，問院所輪班、繼續教育及核准條件。",
+        "officialLinks": [
+          {
+            "label": "《醫事檢驗師法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020090",
+            "note": "第 1、4、5、7、9 條關於考試、證書、登記與場域；第 11 條所在地公會，第 14、15 條由親自檢驗者出具報告並簽名或蓋章。"
+          },
+          {
+            "label": "《醫事人員執業登記及繼續教育辦法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020181",
+            "note": "111-08-26 修正；第 2–7、13 條涵蓋醫事檢驗師、登記證明、執照更新及繼續教育。舊專屬辦法 102 年廢止。"
+          },
+          {
+            "label": "TAF ISO 15189 醫學實驗室",
+            "href": "https://www.taftw.org.tw/applyCert/field/iso15189MedLab/",
+            "note": "醫學機構認證按業務範圍；僅支援資料權責，不作檢驗。"
+          },
+          {
+            "label": "TAF ISO 15189 認證規範第四版公告",
+            "href": "https://www.taftw.org.tw/news/accredited/lab/TSTafNews-000498/",
+            "note": "採 ISO 15189:2022 的醫學實驗室認證依據；醫檢師執業另依法。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談核薪和工時",
+    "interviewChecklistQuestions": [
+      {
+        "label": "定級與考核",
+        "question": "怎樣認年資、醫檢證照、分析方法和品質責任，何時具調薪資格？"
+      },
+      {
+        "label": "工作深度",
+        "question": "可否參與方法審閱、文件治理及例外判斷，還是只幫忙轉檔？"
+      },
+      {
+        "label": "班別及保障",
+        "question": "夜班、交班、候補時間、出勤和繼續教育是怎麼計給？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "用合成卡測你想接的工作",
+    "summary": "把最想問的化學方法和醫檢檔案交接各準備一題。拿空白案例對齊主管、授權及日常作業時間。",
+    "skillsHeading": "我想練的能力",
+    "skillsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "想查方法與版次",
+        "summary": "看到未核來源就願意往回查完整條件。",
+        "interviewQuestions": [
+          "工作會要求寫或驗證方法嗎？"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleB",
+        "label": "想做好覆核交接",
+        "summary": "可同時跟蹤待核、已核和權限，讓每一份目錄可查。",
+        "interviewQuestions": [
+          "是否有誰核交班檔、如何記完成的制度？"
+        ]
+      },
+      {
+        "id": "option-3",
+        "label": "願意守不確定性",
+        "summary": "能說明什麼證據不足，先用空白或假資料核對。",
+        "interviewQuestions": [
+          "什麼樣的報告或原始檔可提供哪一組？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我想核的條件",
+    "conditionsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "實驗室與報告責任",
+        "summary": "查研發、委託測試或品質部門真正需要的工作。",
+        "interviewQuestions": [
+          "證明方法和簽署資格的機會有嗎？"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleB",
+        "label": "執業與排班",
+        "summary": "依證書、執照、場所及工作內容核用人。",
+        "interviewQuestions": [
+          "輪班與繼續教育可否同時計入合理工時？"
+        ]
+      },
+      {
+        "id": "option-3",
+        "label": "實際授權與資料政策",
+        "summary": "留各自的工作時間、固定給付、證照、資料權限。",
+        "interviewQuestions": [
+          "待查檔更正由誰核，正式資料如何交班？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "分析職可參與驗證方法嗎？主管有沒有說明只能讀哪些來源及誰可簽報告？",
+      "醫檢師執業地點、班別及覆核交接各由誰確認？何時能接資料品質責任？"
+    ],
+    "crossTrackNote": "相似的紀錄習慣可跨職使用。實際任用與資料權限需逐份聘書核對。",
+    "offlinePrintHint": "將資料用途、角色、班別及應查法規寫在同一清單。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘：三個量測值，三份待交檔",
+    "summary": "任選一軌。以下是同一份八月十二日非臨床交接包的兩份合成附件，可離線核對。TAF 原頁說明兩種實驗室的認證範圍。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "TAF ISO/IEC 17025 測試實驗室",
+        "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/",
+        "note": "機構、認可資料及認證標誌使用邊界；不授個人執照。"
+      },
+      {
+        "label": "TAF ISO 15189 醫學實驗室",
+        "href": "https://www.taftw.org.tw/applyCert/field/iso15189MedLab/",
+        "note": "醫學機構認證按業務範圍；僅支援資料權責，不作檢驗。"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummary": "八月十二日非臨床交接包。重量卡是分析附件，良性紙片合成讀值為一百、一百零二、一百零四毫克。原件保留，方法版次及允許外送的範圍尚未核。\n\n同案的提供權限附件列三個非臨床練習檔。甲版二已核且允許交指定窗口；乙未標版次；丙版一尚未覆核。乙版次及丙核可未知。分析主管只核 A 卡與其範圍。醫學實驗室管理者只核 B 卡與其範圍。各由授權承辦交付。",
+    "taskA": {
+      "title": "A 軌交內部分析卡",
+      "instruction": "列原值、平均和單位，標未知及能否發正式報告，交代核決和交付。"
+    },
+    "taskB": {
+      "title": "B 軌交檔案盤點卡",
+      "instruction": "列三個檔案、准交及待查的數量，標版次或覆核缺口，說明誰核及怎麼交。"
+    },
+    "rubricTitle": "核對交付",
+    "rubricHeading": "共用與各軌檢核",
+    "rubricPassRule": "選一軌作答，通過共用及所選軌的所有評分條件。",
+    "rubricItems": [
+      "共用：留八月十二日及各自原始紀錄，列本軌未知，只准授權承辦交。",
+      "A軌：三值及平均一百零二毫克，方法版次與外送範圍未知；不發正式報告，分析主管核卡與範圍。",
+      "B軌：甲版二可交指定窗口，乙版次、丙版一覆核待查；共一可交兩待查，管理者核卡與提供範圍。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "八月十二日保留紙片原值一百、一百零二、一百零四毫克，平均一百零二毫克。方法版次、允許外送的範圍尚未核，標內部試算，不發正式報告。分析主管核 A 卡及可提供範圍，只有授權承辦可交；現有原始資料照留待複查。三筆為紙面同批讀值。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "八月十二日留原紀錄。甲版二已核，可交指定窗口，共一份。乙版次未知，丙版一尚未覆核，共兩份待查，先找版次及覆核紀錄。醫學實驗室管理者核 B 卡及其提供範圍，授權承辦才交已核甲，另一組只留待查狀態。保留原目錄，記待查責任人。"
+  },
+  "tools": {
+    "title": "做完試做後的下一步",
+    "summary": "用自己的試作卡查一次真實任用條件。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "整理興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "accent",
+        "title": "何倫職業興趣測驗 60 題",
+        "description": "選擇感興趣的活動，是驗原值還是核權限與交班。",
+        "purposeHint": "把興趣記成一件想練的事。",
+        "ctaLabel": "開始職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核對工作方式",
+        "meta": "費馬職業測驗 94 題",
+        "tone": "roleB",
+        "title": "費馬職業測驗 94 題",
+        "description": "想想自己能接受的日常、值勤與例外處理方式。目前作答頁與完整興趣報告範例使用簡體中文。",
+        "purposeHint": "用真實交付核對工作條件。",
+        "ctaLabel": "查看職業測驗入口",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "繼續比較",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "雙職業對比",
+        "description": "增比較材料或品質職，核是否需要執業資格或有班別。",
+        "purposeHint": "用同一條件看另一職缺。",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下求職行動",
+        "meta": "職涯探索工作表",
+        "tone": "neutral",
+        "title": "職涯探索工作表",
+        "description": "記下實際工作負荷、收入及哪些人可核報告。",
+        "purposeHint": "記下要找的證據和窗口。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "化學家職業檔案",
+        "href": "/zh-TW/career/jobs/chemists"
+      },
+      {
+        "label": "醫事檢驗師職業檔案",
+        "href": "/zh-TW/career/jobs/medical-and-clinical-laboratory-technologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay-level",
+      "question": "臺灣化學家和醫事檢驗師有可比單一薪資嗎？",
+      "answer": "沒有同口徑獨立數字。用底薪、專業加給、值班、績效及聘期核各雇主，調查只給廣組或行業背景。"
+    },
+    {
+      "id": "pay-grade",
+      "question": "依什麼定級或調薪？",
+      "answer": "化學端查可認的年資、方法與決定權。醫檢端查證照、年資、班別和實際品質職責。請人事提供職級與考核規則。"
+    },
+    {
+      "id": "pay-scope",
+      "question": "如何辨別只輸入值或轉交檔案的缺？",
+      "answer": "問一個去識別的例外案例，按步驟指出誰可查版次、補證與改流程，確認是否有機會參與核心報告工作。"
+    },
+    {
+      "id": "pay-compare",
+      "question": "同城同資歷兩份 offer 如何算？",
+      "answer": "同期間列底薪、保證月數、已知津貼與真正工時。夜班、待命、課程及有條件績效另核，再按相同工作期間比較。"
+    },
+    {
+      "id": "job",
+      "question": "化學系背景可以直接做醫檢師嗎？",
+      "answer": "先核應考資格。考試及格後請領證書，加入執業所在地醫事檢驗師公會，辦理執業登記並取得執照。正式檢驗報告由親自檢驗的醫事檢驗師依法出具、簽名或蓋章。紙面練習的檔案提供核可只有行政交接用途。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能幫忙整理檔案與結果嗎？",
+      "answer": "可用無個資合成稿整理欄位和版本差異。化學端核方法與原數，醫檢端按授權和核對流程確認文件，真實醫療資料不放入未核准工具。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "臺灣化學及醫檢職務原證",
+      "links": [
+        {
+          "label": "勞動部職訓網化學相關研究員",
+          "href": "https://course.taiwanjobs.gov.tw/learningMap/jobCategoryDetail?id=d7766713-a82a-47c4-9a5c-41f8eb86afad",
+          "note": "化學現象、分析與改良，屬工作分類；現場程序不採用。"
+        },
+        {
+          "label": "台灣就業通化學分析專員公告",
+          "href": "https://job.taiwanjobs.gov.tw/internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=43146",
+          "note": "2026-07-31 雇主單例，分析方法開發調整、實務訓練及依學經歷核薪。"
+        },
+        {
+          "label": "勞動部職業分類化學家",
+          "href": "https://statdb.mol.gov.tw/html/svy12/%E7%AC%AC2%E6%AC%A1%E4%BF%AE%E8%A8%82.pdf#page=18",
+          "note": "PDF 18 舊版職業定義，只理解研究與分析，不能取作本年度薪資映射。"
+        },
+        {
+          "label": "TAF 化學測試實驗室簽署說明",
+          "href": "https://www.taftw.org.tw/report/2021/41/chemical/",
+          "note": "報告簽署人能力範圍及實驗室內授權。"
+        },
+        {
+          "label": "《醫事檢驗師法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020090",
+          "note": "第 1、4、5、7、9 條關於考試、證書、登記與場域；第 11 條所在地公會，第 14、15 條由親自檢驗者出具報告並簽名或蓋章。"
+        },
+        {
+          "label": "《醫事人員執業登記及繼續教育辦法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020181",
+          "note": "111-08-26 修正；第 2–7、13 條涵蓋醫事檢驗師、登記證明、執照更新及繼續教育。舊專屬辦法 102 年廢止。"
+        },
+        {
+          "label": "TAF ISO 15189 醫學實驗室",
+          "href": "https://www.taftw.org.tw/applyCert/field/iso15189MedLab/",
+          "note": "醫學機構認證按業務範圍；僅支援資料權責，不作檢驗。"
+        },
+        {
+          "label": "TAF ISO 15189 認證規範第四版公告",
+          "href": "https://www.taftw.org.tw/news/accredited/lab/TSTafNews-000498/",
+          "note": "採 ISO 15189:2022 的醫學實驗室認證依據；醫檢師執業另依法。"
+        },
+        {
+          "label": "TAF 醫學實驗室認證文件",
+          "href": "https://www.taftw.org.tw/document/scheme/medLab/",
+          "note": "文件與適用角色，紙面不連真資料。"
+        }
+      ]
+    },
+    {
+      "id": "salary",
+      "title": "薪資及調查範圍",
+      "links": [
+        {
+          "label": "勞動部 114 年調查統計方法",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/",
+          "note": "樣本與月年在職期間。"
+        },
+        {
+          "label": "勞動部 114 年調查摘要",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/114summary.pdf#page=6",
+          "note": "PDF 6 小學以上公私校、政府機關、兼職與自營不在調查。"
+        },
+        {
+          "label": "勞動部 PSDN 表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30",
+          "note": "PDF 30–35；研究廣組 PDF30 ODS XML 11：903／76,607／111.6。PDF31 表演 ODS XML 81：1,729／36,739／47.8；PDF32 醫學及病理檢驗 ODS XML 115：10,270／51,378／77.1。"
+        },
+        {
+          "label": "勞動部 PSDN 表 15",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=136",
+          "note": "PDF136 專業科學及技術服務業總計、PDF142 研究發展服務業分欄；同職群 ODS 實體 12 均 888／76,900／111.9，非兩筆獨立薪酬。"
+        },
+        {
+          "label": "勞動部 PSDN 表 18",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=165",
+          "note": "PDF164 總計，PDF165 醫療保健業，同一醫學及病理檢驗人員 10,263／51,378／77.1，ODS 第40列。"
+        }
+      ]
+    },
+    {
+      "id": "try",
+      "title": "測試文件與紙面練習",
+      "links": [
+        {
+          "label": "TAF ISO/IEC 17025 測試實驗室",
+          "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/",
+          "note": "機構、認可資料及認證標誌使用邊界；不授個人執照。"
+        },
+        {
+          "label": "TAF 認證文件架構及用途",
+          "href": "https://www.taftw.org.tw/report/2024/52/TAFAR10/",
+          "note": "區分規範與指引，測試校正 ISO/IEC 17025 和醫學 ISO 15189。"
+        },
+        {
+          "label": "TAF 校正／測試實驗室座談",
+          "href": "https://www.taftw.org.tw/report/2026/59/2025-OJT/",
+          "note": "方法適用性、合約及認證標誌問答；座談用途。"
+        },
+        {
+          "label": "TAF 測試方法適用範圍文件",
+          "href": "https://www.taftw.org.tw/export/sites/taf/files/document/01.pdf#page=2",
+          "note": "PDF 2 認證範圍及方法適用性，僅借查核與保留佐證。"
+        },
+        {
+          "label": "TAF 查詢認可名錄說明",
+          "href": "https://www.taftw.org.tw/report/2014/14/scheme/",
+          "note": "查方法與能否出具帶認證標誌的報告；本頁不引用歷史家數。"
+        }
+      ]
+    }
+  ]
+}

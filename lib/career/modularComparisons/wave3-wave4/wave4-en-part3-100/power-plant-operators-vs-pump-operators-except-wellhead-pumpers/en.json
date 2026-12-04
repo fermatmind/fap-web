@@ -1,0 +1,553 @@
+{
+  "pairId": "power-plant-operators-vs-pump-operators-except-wellhead-pumpers",
+  "locale": "en",
+  "title": "Power Plant Operator vs. Pump Operator: Generating Electricity or Moving Materials?",
+  "description": "Compare power plant and pump operators by workplace, earnings, training, shift patterns and qualification scope.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A generating station’s control-room team follows the status of electricity-producing equipment, while a pump operator at another facility may be responsible for equipment used to move liquid or other materials. A power plant operator works with a generating unit and its associated systems. A pump operator may work in a transfer station, industrial site or another setting where pumps move material. A generating plant can contain pumps, but the two occupation titles describe different primary responsibilities.\n\nThe pump occupation discussed here is the federal category that excludes wellhead pumpers; petroleum refinery operators and drinking-water system operators are also distinct occupational contexts. Compare the actual facility, materials, shift schedule and training rather than assuming every pump job looks alike. The training and licenses attached to reactor controls, public drinking water or another regulated assignment are not automatically required for every job in either broad category. This page uses invented administrative paperwork only. It does not teach equipment operation, transfer methods, response to alarms, switching, isolation, inspection, fault diagnosis or safety decisions.",
+    "roleA": {
+      "badgeTitle": "Power Plant Operators",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Generating station operator, plant operator",
+      "keywords": "Generation, control room, generating unit, shift handoff"
+    },
+    "roleB": {
+      "badgeTitle": "Pump Operators",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Pump station operator, pipeline operator",
+      "keywords": "Transfer equipment, pump station, materials, operating records"
+    },
+    "interviewBoundaryTitle": "Ask about the actual facility",
+    "interviewBoundaryQuestions": [
+      "What type of generating equipment does this position cover, and who supervises a trainee before independent responsibilities?",
+      "What material and pump setting does this position cover, and what training and site-specific credentials does the employer require?"
+    ],
+    "riasecBoundaryNote": "Holland RCI is the top-three interest-vector ranking used by FermatMind for both occupations; the source short code for each is RC. These labels do not establish technical competence or authorization."
+  },
+  "topology": {
+    "title": "Different systems, separate handoffs",
+    "summary": "The following identifies work contexts, not operating instructions.",
+    "ariaLabel": "Three generating-plant responsibilities and three pump-operation responsibilities connect through authorized communication.",
+    "leftZoneTitle": "Power plant operator",
+    "leftSteps": [
+      {
+        "title": "Facility",
+        "detail": "A generating facility produces electric power using equipment and systems that vary by plant type."
+      },
+      {
+        "title": "Work context",
+        "detail": "An operator may work with unit indicators, control-room records and assigned generating equipment under facility procedures."
+      },
+      {
+        "title": "Handoff",
+        "detail": "The shift communicates the documented status and any unresolved record to the authorized facility team."
+      }
+    ],
+    "centerZoneTitle": "Shared communication",
+    "upperBridge": {
+      "title": "Work objects",
+      "line1": "Generating unit and records",
+      "line2": "Pump station and transfer records"
+    },
+    "lowerBridge": {
+      "title": "Decision authority",
+      "line1": "Facility procedures",
+      "line2": "Assigned supervisor and scope"
+    },
+    "rightZoneTitle": "Pump operator",
+    "rightSteps": [
+      {
+        "title": "Facility",
+        "detail": "A pump position may involve a pipeline, industrial plant or transfer operation; the job’s material and site vary."
+      },
+      {
+        "title": "Work context",
+        "detail": "The occupation uses powered pumps and related equipment to move materials between processes or locations."
+      },
+      {
+        "title": "Handoff",
+        "detail": "A missing transfer record is directed to the designated team; another system’s log cannot establish the missing transfer details."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare systems, shifts and training",
+    "summary": "Both occupations may encounter pumps, but their primary work systems and employer requirements differ.",
+    "roleAColumn": "Power plant operator",
+    "roleBColumn": "Pump operator",
+    "expandButtonLabel": "Show 3 more rows: training, authority and transition",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "What the system does",
+        "roleA": "A power plant operator works in a facility that generates electricity. Generating units, output indicators and associated equipment are part of the setting. A facility can use several technologies, and a position may include control-room and other assigned work. The individual job description and plant procedures determine responsibility.",
+        "roleB": "The federal pump-operator category covers powered pumps and manifold systems used to transfer gases, liquids, slurries or powders. It excludes wellhead pumpers. A job may be in construction, transportation, extraction or another industry; a utility or wastewater title must be checked against its actual duties rather than assumed to share the same SOC classification.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Information on the job",
+        "roleA": "Unit indicators, control-room displays and operating logs are recognizable plant work objects. A shift record can show what a team documented, but a reader cannot infer the condition of equipment or make an operating choice from this career page. The particular displays and procedures belong to the facility.",
+        "roleB": "Pump stations, powered pumps, manifolds and transfer records are work objects identified in occupational descriptions. The material, employer and facility determine the actual assignment. A record of one system does not automatically establish what happened in a different transfer system. No settings or equipment actions are taught here.",
+        "defaultVisible": true
+      },
+      {
+        "id": "team",
+        "dimension": "Communication and authority",
+        "roleA": "A plant operator works with other operators and facility personnel. An unresolved discrepancy belongs in the site’s reporting and authorization process, with decisions made by the responsible team. Ask who trains new hires, who receives a handoff and how the employer defines supervised duties.",
+        "roleB": "A pump operator can coordinate with a lead, another shift or maintenance personnel. Ask whether the job is at a fixed station or requires travel, who supplies support and who receives an incomplete record. A newcomer should not infer equipment status or authority from a job title.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Cost of the schedule",
+        "roleA": "Generating facilities may operate around the clock, with rotating shifts, weekends and sustained attention to displays and records. Control-room time can coexist with other assigned work. Ask how the facility schedules nights, paid training and relief, and how much notice employees receive when shifts change.",
+        "roleB": "A pump role can involve a fixed station or travel between sites, depending on the operation. Hours, callouts and work environment vary with the material and employer. Ask about nights, on-call expectations, travel time and paid standby; a national annual figure cannot reveal the schedule of a particular vacancy.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Training and progression",
+        "roleA": "BLS describes a high school diploma or equivalent and long-term on-the-job training as typical for power plant operators. Some positions have additional screening, facility training or licensing. Ask which learning periods are paid and how a trainee’s progress is assessed; reading public material is not operator qualification.",
+        "roleB": "BLS lists high school or equivalent and moderate-term on-the-job training as typical for the federal pump-operator category. A particular water, industrial or transport job can add its own requirements. Ask the employer for the training schedule, supervision, fees and the first date on which training is paid.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Licensing depends on the work",
+        "roleA": "The Nuclear Regulatory Commission licenses people who operate or supervise reactor controls in its specified nuclear facilities. That is a distinct reactor-operator scope, not evidence that every power plant operator needs an NRC license. Other facility and jurisdictional requirements may apply.",
+        "roleB": "California and Texas regulate specified public drinking-water operator functions. Those credentials are relevant to the covered water role and do not automatically describe every industrial pump operator or all power plant jobs. Check the actual system, duties and applicable exemptions with the regulator and employer.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Moving between facilities",
+        "roleA": "Experience with accurate records and shift communication can help someone discuss a pump-operation opening. It does not transfer a facility’s authorization or demonstrate competence on different equipment. Request a written training plan and ask when a new employer evaluates the assigned work.",
+        "roleB": "An operator’s experience with transfer records and shift communication can be useful when exploring a generating-facility role. A new plant has its own equipment, training and authorization process. A public paper exercise cannot prove readiness for operating controls or replace employer evaluation.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One facility, two records and an open handoff",
+    "summary": "EPA describes a real generating facility whose cooling system includes pumps. The incident below is invented and uses no real operating values.",
+    "triggerLabel": "Shared packet: ",
+    "triggerBody": "At simulated Plant North, a pump designated P2 is associated with the cooling-water system serving generator G2. A draft monthly generation record identifies G2 but leaves net generation blank; a separate P2 daily record for October 12 leaves run time blank. Neither record establishes current equipment condition.",
+    "triggerCaveat": "This paper scenario only routes documentation gaps. EPA’s drinking-water pump log is a separate reference example, not a form used by Plant North.",
+    "rows": [
+      {
+        "stage": "Generation record",
+        "roleLabel": "Power plant operator",
+        "tone": "roleA",
+        "verifiedFacts": "The invented reporting draft identifies generator G2 and an October reporting period, but its net-generation entry is blank.",
+        "openGaps": "A daily pump record is not a source for the missing monthly net generation; the packet does not establish an output value or equipment condition.",
+        "actionAndApproval": "The simulated coordinator sends the missing generation entry to the named generation-records lead. The actual site approver and anyone authorized to execute work are not identified; the reader does not calculate output or operate the unit."
+      },
+      {
+        "stage": "Pump record",
+        "roleLabel": "Pump operator",
+        "tone": "roleB",
+        "verifiedFacts": "The invented October 12 record identifies pump P2 and leaves its run-time entry blank.",
+        "openGaps": "A monthly generator summary does not supply the missing pump run time or establish pump condition.",
+        "actionAndApproval": "The coordinator routes the missing P2 entry to the named pump-records lead and flags it to the shift lead as an unresolved documentation gap. Real operating approval and execution remain with personnel identified by actual facility procedures; no reader initiates or changes work."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A bounded shared handoff",
+    "recoveryAcceptanceCriteria": "A simulated handoff names G2, P2 and the two separate missing record entries, routes each to its designated records lead, and tells the shift lead both remain pending. Neither lead is asserted to be the real approver. The exercise supplies no basis to assess condition, infer a reading or authorize operations.",
+    "defenseLayerNote": "A monthly generation total, a daily pump run-time entry and an operating approval are different things."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualification depend on the facility",
+    "summary": "Compare national employee distributions, then obtain an actual local offer and training plan.",
+    "salaryHeading": "Look at the overlapping range",
+    "salaryBody": "The pump-operator 90th percentile is higher than the power-plant operator 25th percentile, although the plant operator median is higher. May 2025 national OEWS annual estimates for power plant operators at the 10th, 25th, median, 75th and 90th percentiles were $61,790, $79,690, $102,040, $119,080 and $131,940. For pump operators excluding wellhead pumpers, the figures were $39,420, $47,560, $61,770, $77,210 and $91,820. The median gap is $40,270. These cross-sectional estimates cover wage and salary employees, not self-employed workers; OEWS wages exclude overtime premiums and employer benefit costs. Percentiles are neither a promised first offer nor an individual progression.\n\nPay depends on facility and grade. A 2026 City of Pasadena power plant operator bulletin listed an hourly range of $48.94–$58.14; a City of San Diego pump station operator class specification listed $33.32–$39.79 per hour for its stated wastewater classification. These are different employers and locations, not current offers or proof that either posting matches every job in the national occupation. Ask whether an offer has a guaranteed hourly base, a trainee step, paid instruction, callout or rotation terms, and which benefits are separate. Do not assume an advertised annual number includes the same working hours or premium payments as another role.\n\nFor offers in the same location and at comparable levels, multiply guaranteed hourly base by paid hours and weeks, or divide annual base by guaranteed paid hours for an hourly equivalent. Keep shift premiums, overtime, travel and benefits separate when they are conditional. Ask how equipment scope, site authorization and experience enter the employer’s grade, raise and incentive review, and whether a trainee can reach supervised core work rather than remain in repetitive support tasks without a progression plan. For a five-year cash-flow scenario from a shared start date, add paid income and loan proceeds, subtract tuition net of grants, living and travel costs and actual loan payments, and show remaining debt separately. Compare any optional school with paid employer training and state the work-week, tax and interest assumptions; borrowing is not income.",
+    "certs": [
+      {
+        "name": "Nuclear reactor controls",
+        "officialScope": "The NRC licenses individuals who operate or supervise the controls of specified commercial power and research reactors. Its licensing process describes facility-specific training, examinations and application requirements.",
+        "workplaceBoundary": "Nuclear reactor operator is a defined scope. This does not make an NRC license a universal requirement for every power plant worker or pump operator, and a training note or application is not a license.",
+        "verificationTips": "Identify the facility and actual duties; consult the NRC and employer about the relevant license and training.",
+        "officialLinks": [
+          {
+            "label": "NRC operator licensing",
+            "href": "https://www.nrc.gov/licensing-applications/about-operator-licensing",
+            "note": "Who is licensed."
+          },
+          {
+            "label": "NRC licensing process",
+            "href": "https://www.nrc.gov/licensing-applications/licensing-process-for-operators",
+            "note": "Facility-specific application and training context."
+          }
+        ]
+      },
+      {
+        "name": "California drinking-water example",
+        "officialScope": "California’s State Water Resources Control Board publishes certification requirements for drinking-water distribution operators, including grade-specific examination and certification criteria.",
+        "workplaceBoundary": "A drinking-water distribution certificate concerns that regulated function. It should not be generalized to every pump station, industrial material transfer or electricity-generating role.",
+        "verificationTips": "Ask the employer and California Water Boards which system, duties and grade are relevant.",
+        "officialLinks": [
+          {
+            "label": "California distribution qualifications",
+            "href": "https://www.waterboards.ca.gov/drinking_water/certlic/occupations/documents/opcert/distribution_qualifications.pdf",
+            "note": "Appendix I, page 1, grade D1."
+          },
+          {
+            "label": "California operator certification",
+            "href": "https://www.waterboards.ca.gov/drinking_water/certlic/occupations/DWopcert.html",
+            "note": "Program information."
+          }
+        ]
+      },
+      {
+        "name": "Texas drinking-water example",
+        "officialScope": "TCEQ describes licensing for public water-system operators performing covered drinking-water process-control duties, subject to exemptions and program rules.",
+        "workplaceBoundary": "This is a public-water-system example, not evidence that all pump or plant operators need the same Texas water license. The employer’s actual system and assignments matter.",
+        "verificationTips": "Consult TCEQ and the employer about the job, training and current licensing requirements.",
+        "officialLinks": [
+          {
+            "label": "Texas water operator licensing",
+            "href": "https://www.tceq.texas.gov/agency/licensing/licenses/waterlic",
+            "note": "Public drinking-water operator scope."
+          },
+          {
+            "label": "Texas occupational licensing",
+            "href": "https://www.tceq.texas.gov/licensing/",
+            "note": "Licensing program and current notices."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions before accepting an offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "System",
+        "question": "What facility, equipment and material does the assignment actually cover?"
+      },
+      {
+        "label": "Training",
+        "question": "Which instruction and supervised hours are paid, and who evaluates progression?"
+      },
+      {
+        "label": "Schedule",
+        "question": "What are guaranteed hours, shift rotation, travel and on-call expectations?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test the conditions around the job",
+    "summary": "Interest in equipment is only one part of a decision about the facility, schedule and training route.",
+    "skillsHeading": "Interests to investigate",
+    "skillsOptions": [
+      {
+        "id": "generation",
+        "label": "Electricity generation",
+        "summary": "A generating station can appeal to someone interested in a large, interconnected facility and the records associated with electric output. Actual work requires employer training and authorization. Reading an occupation profile does not show that a person can operate equipment.",
+        "interviewQuestions": [
+          "What generating technology and control-room duties are part of this position?"
+        ]
+      },
+      {
+        "id": "transfer",
+        "label": "Material movement",
+        "summary": "The pump-operator category covers a range of materials and workplaces. Consider whether a stationary facility or travel between sites interests you, and ask what an employee is assigned to do. Do not infer that a water-system credential covers unrelated industrial equipment.",
+        "interviewQuestions": [
+          "What material and station or site would a new hire be assigned to?"
+        ]
+      },
+      {
+        "id": "records",
+        "label": "Careful shift communication",
+        "summary": "Both roles use information that must be communicated accurately. A paper exercise can distinguish a missing record from an available one, but cannot diagnose a fault or establish a safe operating condition. A real shift follows its own approved procedures.",
+        "interviewQuestions": [
+          "How does a trainee raise an incomplete record or uncertainty with the shift lead?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "rotation",
+        "label": "Night shifts and relief",
+        "summary": "Continuous facilities can require rotating shifts, nights, weekends and relief coverage. A pump position may use a different schedule or on-call arrangement. Ask for the actual roster and how changes are communicated rather than assuming all operator roles have the same pattern.",
+        "interviewQuestions": [
+          "How are nights, weekends, callouts and schedule changes handled?"
+        ]
+      },
+      {
+        "id": "learning",
+        "label": "Paid instruction",
+        "summary": "National training categories summarize typical preparation, not the program at a particular employer. Compare the paid start date, classroom and supervised work, assessment, fees and what happens if additional instruction is needed. A license application is not itself authorization to operate.",
+        "interviewQuestions": [
+          "Which training hours are paid and who evaluates readiness for assigned duties?"
+        ]
+      },
+      {
+        "id": "mobility",
+        "label": "Location and travel",
+        "summary": "One job may be based at a single generating site while another may cover several pump locations. Ask whether a vehicle is supplied, whether travel between sites is paid and what happens when a shift ends away from the usual workplace.",
+        "interviewQuestions": [
+          "How much travel is expected and when does paid time begin?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What facility, training and supervised responsibilities are attached to this vacancy?"
+    ],
+    "crossTrackNote": "Recordkeeping and shift communication may transfer; site-specific equipment training, licenses and authorizations do not automatically transfer.",
+    "offlinePrintHint": "Write one question about paid training and one about shift coverage before comparing offers."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Compare generation and pump documentation",
+    "summary": "Choose one paper-only track. Do not operate equipment, assess conditions or make safety decisions.",
+    "publicLinksHeading": "Public record examples: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "EIA-923 generation form example",
+        "href": "https://www.reginfo.gov/public/do/DownloadDocument?objectID=126697301#page=7",
+        "note": "Historical blank example, PDF page 7: generator ID and net generation columns; not a shift log."
+      },
+      {
+        "label": "EPA booster pump log example",
+        "href": "https://www.epa.gov/sites/default/files/2018-03/documents/07_-_july_tasks_and_logs.pdf#page=43",
+        "note": "Small drinking-water system example, PDF page 43: pump number, date and run time; not a power-plant form."
+      },
+      {
+        "label": "EPA generating-station fact sheet",
+        "href": "https://www.epa.gov/sites/default/files/2020-07/documents/copf00107-jmshafer-generating-station-fact-sheet.pdf#page=10",
+        "note": "Page 10 describes a generating facility and its cooling-system pumps; the following packet is invented."
+      }
+    ],
+    "factSummaryHeading": "Simulated shared packet: ",
+    "factSummary": "At simulated Plant North, pump P2 serves generator G2’s cooling system. The October 2026 generation draft names G2 but leaves net generation blank. The October 12 pump record names P2 but leaves run time blank. Neither record provides the other’s missing entry. A coordinator sends generation questions to the generation-records lead, pump questions to the pump-records lead and flags both gaps to the shift lead. EPA’s public pump form is a drinking-water example, not a Plant North document.",
+    "taskA": {
+      "title": "Track A: Generation record",
+      "instruction": "Find generator ID and net-generation headings in the EIA example. Identify G2 and the missing monthly field; explain why the pump record cannot supply it. Route a note without calculating or entering a value."
+    },
+    "taskB": {
+      "title": "Track B: Pump record",
+      "instruction": "Find pump number, date and run-time headings in the EPA example. Identify P2, October 12 and the missing field; explain why the generation draft cannot supply it. Route a note without inferring equipment state."
+    },
+    "rubricTitle": "Check both shared items and your track",
+    "rubricPassRule": "Choose one track and meet both common checks and both checks for that track.",
+    "rubricItems": [
+      "Common: Distinguish the public reference from the invented packet; make no operating or safety decision.",
+      "Common: Route the gap via the coordinator to the specified records lead and flag it to the shift lead without inventing a value.",
+      "Track A: Identify generator G2 and the blank net-generation field in the October monthly draft.",
+      "Track A: Explain that a daily pump record cannot supply the missing monthly generation entry.",
+      "Track B: Identify pump P2, October 12 and the blank run-time field in the simulated daily record.",
+      "Track B: Explain that the monthly generator summary cannot supply the missing pump run time."
+    ],
+    "sampleAnswerALabel": "Generation handoff: ",
+    "sampleAnswerA": "The historical EIA-923 example has separate generator ID and net-generation columns; it is a monthly reporting example, not a shift log. In the simulated October draft, G2 is named but net generation is blank. The separate P2 daily pump record does not provide that monthly value. Please send the missing entry through the coordinator to the generation-records lead and flag it to the shift lead. I have not calculated output, entered a number, assessed equipment or authorized work.",
+    "sampleAnswerBLabel": "Pump handoff: ",
+    "sampleAnswerB": "The EPA’s drinking-water example includes a pump number, date and run-time field; it is not a form from the simulated power plant. The invented P2 record for October 12 has no run-time entry. The monthly G2 generation draft does not supply that pump value. Please route the missing entry through the coordinator to the pump-records lead and flag it to the shift lead. This note does not infer a reading, diagnose the pump, assess conditions or authorize any operation."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use these resources to compare preferences and prepare source-based questions.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Power Plant Operators",
+        "href": "/en/career/jobs/power-plant-operators"
+      },
+      {
+        "label": "Pump Operators, Except Wellhead Pumpers",
+        "href": "/en/career/jobs/pump-operators-except-wellhead-pumpers"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work conditions and preferences.",
+        "purposeHint": "Use when schedule and work structure matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore a different career comparison.",
+        "purposeHint": "Use when another occupation interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Save questions for an employer.",
+        "purposeHint": "Use before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the difference between a power plant operator and a pump operator?",
+      "answer": "A power plant operator works with a facility’s electricity-generating equipment and associated systems. A pump operator works with powered pumps and related systems that transfer materials. The federal pump category here excludes wellhead pumpers; actual assignments can overlap but have different facility-specific requirements."
+    },
+    {
+      "id": "median",
+      "question": "Which occupation has the higher national median pay?",
+      "answer": "The 2025 OEWS national employee median was $102,040 for power plant operators and $61,770 for pump operators excluding wellhead pumpers, a $40,270 difference. These estimates combine locations and experience levels and do not guarantee a starting salary."
+    },
+    {
+      "id": "overlap",
+      "question": "Can a pump operator earn more than a power plant operator?",
+      "answer": "The national distributions overlap. In 2025 the pump-operator 90th percentile was $91,820, above the plant-operator 25th percentile of $79,690. This compares groups at one point in time and does not predict any two individuals’ earnings or progression."
+    },
+    {
+      "id": "offer",
+      "question": "How should I compare offers?",
+      "answer": "Multiply a guaranteed hourly base by guaranteed paid hours and weeks, or divide an annual base by paid hours, to compare an equivalent period. List conditional overtime, shift premiums, travel and benefits separately. Ask how plant equipment scope or pump-site duties, experience and authorization enter the employer’s grade and raise review; seek a paid path to supervised core work rather than indefinite repetitive support."
+    },
+    {
+      "id": "cost",
+      "question": "How do I compare the cost of training?",
+      "answer": "From a common five-year start date, add paid earnings and loan proceeds, subtract tuition net of grants, living and travel costs and actual loan payments, and report remaining debt separately. Compare a paid employer training route with any optional school, using actual start dates, work weeks, taxes and interest assumptions. Borrowed funds are not earnings."
+    },
+    {
+      "id": "license",
+      "question": "Does every power plant operator need an NRC reactor license?",
+      "answer": "No. The NRC licensing scope concerns individuals operating or supervising controls of covered nuclear reactors. Other generating facilities and roles have different requirements. Check the specific facility, assignment and current rules with the employer and regulator."
+    },
+    {
+      "id": "water",
+      "question": "Does a water operator certificate cover every pump operator?",
+      "answer": "No. California and Texas drinking-water rules concern specified regulated public-water functions. Industrial pumps move different materials and can fall under different employer and legal requirements. A credential’s relevance depends on the actual work and jurisdiction."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI assist with in 2026?",
+      "answer": "An approved tool may help organize public job information or a simulated administrative status note. It cannot decide an equipment setting, diagnose a fault, assess safety, issue a license or replace the site’s authorized operating process. Do not enter confidential operational or personnel records into an unapproved system."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and national wages",
+      "links": [
+        {
+          "label": "O*NET power plant operators",
+          "href": "https://www.onetonline.org/link/summary/51-8013.00",
+          "note": "Occupation and duties."
+        },
+        {
+          "label": "O*NET pump operators",
+          "href": "https://www.onetonline.org/link/summary/53-7072.00",
+          "note": "Excludes wellhead pumpers."
+        },
+        {
+          "label": "Power plant national wages",
+          "href": "https://www.onetonline.org/link/localwages/51-8013.00",
+          "note": "2025 national percentiles."
+        },
+        {
+          "label": "Pump national wages",
+          "href": "https://www.onetonline.org/link/localwages/53-7072.00?st=ND",
+          "note": "2025 US percentiles."
+        },
+        {
+          "label": "BLS power plant outlook",
+          "href": "https://www.bls.gov/ooh/production/power-plant-operators-distributors-and-dispatchers.htm",
+          "note": "Training and work setting."
+        },
+        {
+          "label": "BLS pump operator profile",
+          "href": "https://www.bls.gov/ooh/about/data-for-occupations-not-covered-in-detail.htm",
+          "note": "Occupational training and median."
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Coverage and wage definitions."
+        },
+        {
+          "label": "Pasadena power plant bulletin",
+          "href": "https://www.governmentjobs.com/careers/pasadena/jobs/newprint/5458879",
+          "note": "Historical hourly posting example."
+        },
+        {
+          "label": "San Diego pump class specification",
+          "href": "https://www.governmentjobs.com/careers/sandiego/classspecs/newprint/770216",
+          "note": "Wastewater job classification, not all pump jobs."
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Regulator and employer boundaries",
+      "links": [
+        {
+          "label": "NRC operator licensing",
+          "href": "https://www.nrc.gov/licensing-applications/about-operator-licensing",
+          "note": "Reactor control scope."
+        },
+        {
+          "label": "California drinking water certification",
+          "href": "https://www.waterboards.ca.gov/drinking_water/certlic/occupations/documents/opcert/distribution_qualifications.pdf",
+          "note": "Grade-specific drinking-water example."
+        },
+        {
+          "label": "Texas water operator licensing",
+          "href": "https://www.tceq.texas.gov/agency/licensing/licenses/waterlic",
+          "note": "Covered water-system duties."
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "title": "Public paper exercise references",
+      "links": [
+        {
+          "label": "Historical EIA-923 example",
+          "href": "https://www.reginfo.gov/public/do/DownloadDocument?objectID=126697301#page=7",
+          "note": "Page 7, generator ID and generation fields; not a shift log."
+        },
+        {
+          "label": "EPA booster pump log",
+          "href": "https://www.epa.gov/sites/default/files/2018-03/documents/07_-_july_tasks_and_logs.pdf#page=43",
+          "note": "Page 43, drinking-water example, not the simulated plant form."
+        },
+        {
+          "label": "EPA generating-station fact sheet",
+          "href": "https://www.epa.gov/sites/default/files/2020-07/documents/copf00107-jmshafer-generating-station-fact-sheet.pdf#page=10",
+          "note": "Page 10, cooling pumps in a generating facility; not the simulated plant."
+        }
+      ]
+    }
+  ]
+}

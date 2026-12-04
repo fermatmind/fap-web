@@ -1,0 +1,594 @@
+{
+  "pairId": "climate-change-policy-analysts-vs-sustainability-specialists",
+  "locale": "zh-TW",
+  "title": "氣候變遷政策分析人員 vs 永續管理專員：評估區域會有多熱，還是查公司本期該列哪些資料",
+  "shortTitle": "氣候變遷政策分析人員 vs 永續管理專員",
+  "description": "比較臺灣氣候政策的調適資料和企業永續揭露的列報邊界、審查責任及受僱行情。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "氣候政策分析交的是一地的危害、暴露、脆弱度與調適選項，口徑要說得清楚，才能供主管機關參考。永續管理專員查企業邊界、揭露期間、紀錄歸屬與核可，把欠資料的部門追到能回查。區域高溫可提示公司查據點，正式揭露仍需企業側證據。",
+    "roleA": {
+      "badgeTitle": "氣候變遷政策分析人員",
+      "riasecLabel": "何倫 IEC",
+      "aliases": "氣候調適政策研析、氣候風險分析",
+      "keywords": "高溫日、基準期、暴露度"
+    },
+    "roleB": {
+      "badgeTitle": "永續管理專員",
+      "riasecLabel": "何倫 IEC",
+      "aliases": "企業永續發展、永續資料管理",
+      "keywords": "揭露邊界、董事會、盤查登錄"
+    },
+    "interviewBoundaryTitle": "面談先問所服務的決策對象",
+    "interviewBoundaryQuestions": [
+      "我要比較、評估與提選項，還是只彙整意見？",
+      "我可覆核原始佐證與邊界嗎，誰簽送董事會的版本？"
+    ],
+    "riasecBoundaryNote": "兩職何倫前三皆為研究、企業、事務。試做時觀察你更願意談政策取捨，或追到企業原件。"
+  },
+  "topology": {
+    "title": "區域高溫證據如何轉成調適或企業待辦",
+    "summary": "從區域評估移到企業時，先列明原件僅證明哪一種危害、覆蓋空間及期間。企業再用自身業務、設施與財務資料評估。兩邊都保留待核項及責任人。",
+    "ariaLabel": "左為區域情境、右為企業揭露，中間傳證據和限制。",
+    "leftZoneTitle": "政策側交可比較範圍",
+    "leftSteps": [
+      {
+        "title": "核評估尺度",
+        "detail": "先用同期間、同指標、同資料版本。高溫日定義、基準年和時間都要在圖下可回查。"
+      },
+      {
+        "title": "問暴露和脆弱度",
+        "detail": "了解功能或群體為何受影響，標資料缺口。只有區域危害資訊時，先不下完整風險結論。"
+      },
+      {
+        "title": "把選項送審",
+        "detail": "把所依資訊及異質條件放進備忘。留下一輪要問的地方或業務窗口。"
+      }
+    ],
+    "centerZoneTitle": "移交證據時要一併移交限制",
+    "upperBridge": {
+      "title": "政策備註",
+      "line1": "證據期間與比較條件",
+      "line2": "標示目前只支持區域排序或待查"
+    },
+    "lowerBridge": {
+      "title": "由企業對回原件",
+      "line1": "列報、範圍與剩餘問題",
+      "line2": "另存公司證據與正式核可"
+    },
+    "rightZoneTitle": "企業側交可追溯揭露資料",
+    "rightSteps": [
+      {
+        "title": "先鎖本期邊界",
+        "detail": "與財務確認永續相關財務資訊與相關財報是同一報導個體及期間。新增或合併時先查判準，環境部法定排放盤查另核邊界。"
+      },
+      {
+        "title": "確認誰有原件",
+        "detail": "向營運或廠務持有人確認期間、紀錄、覆核與缺件。必要時補到相同口徑，不把空白當零。"
+      },
+      {
+        "title": "交治理流程",
+        "detail": "就適用的工作向內部覆核、董事會決議或外部查驗交件。先確認誰有權做哪項決定；遇退件更新版本並留原因。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "對比調適建議及揭露底稿的七件事",
+    "summary": "預設五列從交件查到核決，展開 2 列看雇主篩選與壓力。",
+    "roleAColumn": "氣候變遷政策分析人員",
+    "roleBColumn": "永續管理專員",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合入行及工作代價",
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "主交付",
+        "roleA": "寫氣候衝擊和區域調適備忘。某地的危害趨勢之外，應交代暴露及脆弱度命題、目前無法得知之處、可替代做法及如何觀察成效。",
+        "roleB": "交本期永續資料及缺件表。需可查明誰保管各欄、哪一版已核、期間或邊界為何，遇包含子公司或據點的變化要能說明緣由。",
+        "defaultVisible": true
+      },
+      {
+        "id": "partners",
+        "dimension": "日常對口",
+        "roleA": "找氣象、地理空間、部門、縣市和研究者核資料。方案研究可能要求說明受益者、執行者、預期代價及何時須重作風險評估。",
+        "roleB": "找財務、廠務、採購、人資及公司治理窗口。合併時問是否有跨期時差或新納入據點，資料有落差找實際持有人。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "手邊工具",
+        "roleA": "用 GIS、情境圖圖例、基準期資料字典、引用和調適選項表。截圖寫圖層、日期與空間解析度，保留重讀原件的方式。",
+        "roleB": "用試算表或企業資料平台、來源資料清單、年度索引、異動記錄及覆核矩陣。整理出一般主管能問回原件、日期、擁有人與計算說明的底稿。",
+        "defaultVisible": true
+      },
+      {
+        "id": "comparison",
+        "dimension": "可用證據",
+        "roleA": "相同門檻及時空條件才比較。即使排在同一幅圖，也要看圖層導讀；不能把暖化情境上的差值冒充某年某日的實測值。",
+        "roleB": "企業報告有列報邊界和期間。廢表或上一期原件可能可輔助解釋，但要另對本期、方法及適用要求。未核新據點要用未決呈現。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "核決權",
+        "roleA": "研究與分析可提出調適備忘。國家層級調適計畫由中央主管機關彙整擬訂、報行政院核定。地方方案另受地方擬訂徵詢及中央核定流程約束。",
+        "roleB": "符合接軌條件的上市櫃公司，永續相關財務資訊依年報準則編製，由董事會決議通過後以年報專章揭露。法定溫室氣體查驗另由認證及許可的機構負責。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "初篩和能力證明",
+        "roleA": "宜蘭大學轉載的災防科技中心特定計畫人員招募，調適政策研析要求自然或社會科學相關碩博士。帶比較底稿並說明一筆資料為何剔除。",
+        "roleB": "台灣就業通所載矽品精密的企業永續缺，曾列環境工程系大學、經驗不拘、無證照要求。可帶紙面報告邊界和三條可追回原件。",
+        "defaultVisible": false
+      },
+      {
+        "id": "pressure",
+        "dimension": "工期與取捨",
+        "roleA": "可能等跨部門回覆、變更政策或重跑口徑。面談查實際參與討論、圖表修訂及會議晚間時段，約聘另問計畫延續。",
+        "roleB": "年報與查驗集中在一段時間，上游部門修改遲會推遲自己。問能否直接請持有人補件、覆核輪數、截止後的加班與責任。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "一份熱風險簡報，區域圖與公司新增據點各待核",
+    "summary": "模擬一張工作底稿。兩軌都需在主管收件前標明可用證據和尚不應對外引用的部分。",
+    "triggerLabel": "第五版收件卡：",
+    "triggerBody": "A 甲、乙同區域及同高溫日門檻，基準期都是 1991–2020 年；丙是 1981–2010 年。B 本期公司已確定納入 H、J，新據點 K 是否納入待財務書面回覆，表上有一筆上期 K。",
+    "triggerCaveat": "主管核書面、承辦依准做下一版，均未准送外。題內只比較氣候危害，無須推算健康或資產影響。",
+    "rows": [
+      {
+        "stage": "區域證據分列",
+        "roleLabel": "氣候變遷政策分析人員",
+        "tone": "roleA",
+        "verifiedFacts": "甲、乙依同區域、門檻及基準期可併比。",
+        "openGaps": "丙基準期不同。暴露及脆弱度資料未提供。",
+        "actionAndApproval": "列丙不可同基準比較，等研究小組提出轉換或合適資料。"
+      },
+      {
+        "stage": "公司列報範圍",
+        "roleLabel": "永續管理專員",
+        "tone": "roleB",
+        "verifiedFacts": "H、J 為本期已核範圍。",
+        "openGaps": "K 本期納入待財務書面；舊表不足證明。",
+        "actionAndApproval": "K 留待確認欄，向財務追本期書面回覆。"
+      },
+      {
+        "stage": "送審後才更新",
+        "roleLabel": "永續管理專員",
+        "tone": "roleB",
+        "verifiedFacts": "兩軌都帶第五版。",
+        "openGaps": "主管尚未核對外。",
+        "actionAndApproval": "主管先核紙，承辦依核改版並保留缺件。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "把缺證寫在決策旁邊",
+    "recoveryAcceptanceCriteria": "覆核人拿原件能辨認可用來源、待確認來源、誰補及何種用途。",
+    "defenseLayerNote": "區域比較與企業列報各用各的證據，若後續取用同張圖亦另核適用。"
+  },
+  "payAndCerts": {
+    "title": "氣候研究、永續顧問與企業職薪資怎麼看",
+    "summary": "公務、專案聘用、企業內部永續及受僱顧問各有聘別。同業比較要先找與自己應徵工作最近的市場。",
+    "salaryHeading": "臺灣調查的近似職類與範圍",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本表 3 的 114 年 7 月底在職全時受僱員工，7 月平均經常性薪資，生命科學及生物科技專業人員（含生態環境）62,095 元、專案管理師（含經營管理顧問）67,709 元。表 15 專業、科學及技術服務業相同職類 66,213、64,483 元。金額均為新臺幣，僅寬職類參考，兩職未獨立列。排除金門、連江、公共行政業、自營作業者、未領薪雇主、無酬家屬及部分工時。另排除國防部各軍事機關的工廠，以及無須工商登記的部分福利社、學校實習場所等。\n\n研究機構先確認按月、年度計畫或職等起敘，另問續聘、開會、外地調研的給付。企業永續或外部顧問可有月薪、主管津貼、年終與績效，確認承擔哪份對外報告及協調。公司內屬於製造業時，顧問同業只提供參照；公務職依法定或機關職等和實際公告查。\n\n同城、同聘別、同職等比固定月薪、書面保證給付與有效工時；獎金及交通另列，確認缺件、重作與截止期回覆是否算工時。官方 113 年全年薪資所得只納 113 年全年均在職的全時受僱者，與 114 年 7 月底母群不同。",
+    "certs": [
+      {
+        "name": "政府調適工作由各有權機關擬訂及核定",
+        "officialScope": "《氣候變遷因應法》由中央主管機關及中央科技主管機關透過科學研究、報告與風險評估支援調適。",
+        "workplaceBoundary": "政策分析人員可給證據與選項，政府方案由機關執行徵詢與核定，研究者不能以職稱發布。",
+        "verificationTips": "問是研析、寫幕僚資料或依法代表機關，並核定期計畫聘用範圍。",
+        "officialLinks": [
+          {
+            "label": "氣候變遷因應法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=O0020098",
+            "note": "第 18–20 條。"
+          }
+        ]
+      },
+      {
+        "name": "盤查與法定查驗分工",
+        "officialScope": "公告排放源依《氣候變遷因應法》盤查登錄。環境部盤查依目的事業主管機關核准設立、登記或營運的邊界；公告指定查驗者由經認證及許可的機構查驗。",
+        "workplaceBoundary": "企業內部專員可彙資料及回應覆核，法定查驗需具資格的獨立機構與核可人員，內部盤查訓練不能代替。",
+        "verificationTips": "確認義務主體、應查驗範圍、人員清冊與機構許可。",
+        "officialLinks": [
+          {
+            "label": "盤查登錄及查驗管理辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0020102",
+            "note": "盤查邊界、登錄、查驗。"
+          },
+          {
+            "label": "認證機構及查驗機構管理辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0020104",
+            "note": "查驗機構許可及人員。"
+          }
+        ]
+      },
+      {
+        "name": "上市櫃永續揭露分階段接軌",
+        "officialScope": "依《公開發行公司年報應行記載事項準則》與金管會接軌令，適用的上市櫃公司分階段依認可的 IFRS 永續揭露準則編製，報導個體與期間和相關財務報告一致。",
+        "workplaceBoundary": "適用者由董事會決議通過後以年報專章揭露。環境部排放盤查依目的事業主管機關核准設立、登記或營運的邊界，和年報列報分開確認。",
+        "verificationTips": "問公司落在哪一階段、適用年度、所用財務報告及董事會決議版本。",
+        "officialLinks": [
+          {
+            "label": "金管會《公開發行公司年報應行記載事項準則》",
+            "href": "https://law.fsc.gov.tw/LawContent.aspx?id=FL007032",
+            "note": "第 7 條第 2 項、第 10 條之 1。"
+          },
+          {
+            "label": "金管會接軌令",
+            "href": "https://law.fsc.gov.tw/LawContent.aspx?id=GL004194",
+            "note": "分階段接軌與治理要求。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "問清期程與部門的責任",
+    "interviewChecklistQuestions": [
+      {
+        "label": "責任",
+        "question": "我要判斷哪類指標，最終誰核最低基準？"
+      },
+      {
+        "label": "定級",
+        "question": "哪一級開始主責重要判斷或回覆查驗？"
+      },
+      {
+        "label": "工時",
+        "question": "計畫或年報截止前加班會怎麼計？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "用四週把同一項區域危害轉成兩種工作證據",
+    "summary": "用 TCCIP、災防科技中心及金管會的公開原件，加入下方匿名材料。作品不用內部財報、機關案卷或真實個資。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "氣候變遷政策分析人員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "閱讀氣候科學報告頁上第五章摘要，畫危害、暴露、脆弱度三欄。離線卡只給危害，留另兩欄待補。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "依 Dr.A 常見問題圖層導讀，選兩張同一種公開圖層，記圖例、空間尺度與可用範圍，勿抄非公開等級數字。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "依科學報告第三章未來推估與第二章歷史觀測的區別，寫基準期檢查。把甲乙和丙分成可比與待補。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "讀氣候變遷因應法的地方調適方案流程，替自己寫一頁調適選項備忘，附證據、範圍、缺口及覆核。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "永續管理專員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀金管會《公開發行公司年報應行記載事項準則》的編製條件，先在紙上寫「和相關財報同一報導個體及期間」，再用 H、J、K 分已核與待補。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀環境部盤查登錄及查驗管理辦法，以主管機關核准設立、登記或營運的邊界另做盤查欄，和年報列報分開，寫哪個窗口有本期證據。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "依金管會接軌令查上市櫃公司的適用年度，在示例中留適用期待查欄，另列董事會決議通過的文件與版本。題內主管只核內部書面。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "讀查驗機構管理辦法用語，交一頁追件表與責任界線，讓同學找到誰能補 K、誰核紙以及誰能查驗。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "拿一份資料缺口去問你有沒有完整責任",
+    "summary": "面試時先講你最想做的決定，再用具體原件核職缺。",
+    "skillsHeading": "可舉例的工作",
+    "skillsOptions": [
+      {
+        "id": "baseline",
+        "track": "roleA",
+        "label": "看得出基準不同",
+        "summary": "情境與實測需不同欄，查多久以及向誰要。",
+        "interviewQuestions": [
+          "資料看法不合，主管怎麼改？"
+        ]
+      },
+      {
+        "id": "options",
+        "track": "roleA",
+        "label": "能提出調適取捨",
+        "summary": "說明效益、希望影響的對象與限制。",
+        "interviewQuestions": [
+          "職位可進入方案審查會議嗎？"
+        ]
+      },
+      {
+        "id": "scope",
+        "track": "roleB",
+        "label": "釐清年度及組織邊界",
+        "summary": "獨立寫一張新據點的待確認紀錄。",
+        "interviewQuestions": [
+          "由財務哪一個窗口出具書面，誰確認是否缺件？"
+        ]
+      },
+      {
+        "id": "trace",
+        "track": "roleB",
+        "label": "可帶其他部門一起追件",
+        "summary": "交來源、版本、審查狀態。",
+        "interviewQuestions": [
+          "收到新資料，可否修訂已送件？"
+        ]
+      }
+    ],
+    "conditionsHeading": "可承受的時程",
+    "conditionsOptions": [
+      {
+        "id": "research",
+        "track": "roleA",
+        "label": "能維持合作研究紀錄",
+        "summary": "研究計畫或委託期屆滿可能改聘。",
+        "interviewQuestions": [
+          "延續與交接何時評估？"
+        ]
+      },
+      {
+        "id": "deadline",
+        "track": "roleB",
+        "label": "可以應對年報及查驗期",
+        "summary": "預算、別部門時程與內外部覆核都會變。",
+        "interviewQuestions": [
+          "新據點補件誰有期限管理權？"
+        ]
+      },
+      {
+        "id": "verify",
+        "track": "roleB",
+        "label": "願意把無法證明寫出",
+        "summary": "保留差異正面交接，避免只為填滿。",
+        "interviewQuestions": [
+          "哪些欄需留下採用理由？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請舉上次報告改版，我會看到哪些證據，能對哪一類判斷提出建議？"
+    ],
+    "crossTrackNote": "紙面可跨用情境或台帳習慣，移到另一邊先查適用邊界和核決層級。",
+    "offlinePrintHint": "備忘留一條已可用、一條待核及一位責任人。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：兩種邊界各缺一項證明",
+    "summary": "任擇一軌。用下列第五版離線卡，寫上你要先留在正式資料外的那筆。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "臺灣公開資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Dr.A 氣候變遷調適平台常見問題",
+        "href": "https://dra.ncdr.nat.gov.tw/Frontend/Home/CommonQA",
+        "note": "可先讀圖層與解讀限制。紙面資料全在下方。"
+      },
+      {
+        "label": "金管會永續金融網",
+        "href": "https://esg.fsc.gov.tw/SinglePage/Criterion/Company/",
+        "note": "可比報告流程，試做不須開站。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "第五版待核資料。A 的甲乙丙是同一區域、同高溫日門檻，甲乙基準期均 1991–2020 年，丙為 1981–2010 年。三筆都只給危害，未給暴露或脆弱度。B 本期公司已確定納入 H、J，新據點 K 只有上期舊表，本期是否納入未確認，由財務補本期書面。兩軌均由主管核書面、承辦依准更新，尚未准對外。",
+    "taskA": {
+      "title": "A 軌｜列區域可比的危害",
+      "instruction": "說清甲乙和丙如何分，寫目前不應下哪一類結論。"
+    },
+    "taskB": {
+      "title": "B 軌｜標出本期可用列報邊界",
+      "instruction": "把 H、J 與 K 標對狀態，指定誰補何原件。"
+    },
+    "rubricTitle": "留下能覆核的四個判斷",
+    "rubricHeading": "先共用再查選軌",
+    "rubricPassRule": "兩項共用加所選軌兩項，不用作答另一軌。",
+    "rubricItems": [
+      "共用：第五版，只作內部待核，尚未准對外。",
+      "共用：主管先核書面，承辦依准更新。",
+      "A軌：甲乙同區域同門檻同基準期可比；丙不同基準，不並比較。",
+      "A軌：只看危害，缺暴露與脆弱度，無完整風險結論。",
+      "B軌：本期已核 H 與 J，K 標待確認。",
+      "B軌：K 上期表不能證明本期是否納入，請財務給本期書面。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "第五版甲乙的區域、高溫日門檻和一九九一至二〇二〇年基準都相同，可各留一列供比較。丙用一九八一至二〇一〇年，留在不可同基準比較欄。現在只知道危害，缺暴露與脆弱度，不能填完整風險。送主管核書面、承辦依核更新，目前尚未准對外。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "第五版邊界表先記本期已核的 H 與 J。新據點 K 在上期舊表有一筆，但舊表無法證明這一年度要不要納入，先寫待確認，請財務補本期的書面範圍和相應版本。把兩種狀態一併提主管核書面，承辦依准更新，維持內部待核、尚未准對外。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "辨認你喜歡的氣候與管理工作",
+        "description": "從研究線索和跨部門執行找各自吸引你的環節。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "估工作時程是否符合",
+        "description": "對照研究計畫、年報、集中覆核與合作需求。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "看更多風險或資料管理職",
+        "description": "用交件和決策責任比相鄰工作。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "寫下一個真正要問的證據",
+        "description": "記下想核的職等、資料權限或時程。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "氣候變遷政策分析人員職業檔案",
+        "href": "/zh-TW/career/jobs/climate-change-policy-analysts"
+      },
+      {
+        "label": "永續管理專員職業檔案",
+        "href": "/zh-TW/career/jobs/sustainability-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "區域氣候風險可直接寫進公司揭露嗎？",
+      "answer": "先交時間、尺度和危害含義，公司再核具體營運、資產、期間和適用揭露。區域情境能指引後續評估，完整敘述還要回原件。"
+    },
+    {
+      "id": "pay",
+      "question": "兩職的薪資、定級與報價要怎麼問？",
+      "answer": "逐項問月薪範圍、津貼、年終或績效與期聘支付。定級問帶研究、對部門覆核或查驗回覆的年資與責任，何時從助理升主責。面談請對方說最近一次異動你能否看原件、提方案與追核決，辨認只轉通知或排版的職缺。按同地、同聘別、同職級比保證收入和有效工時。"
+    },
+    {
+      "id": "credential",
+      "question": "永續管理有全職通用的執業證嗎？",
+      "answer": "先核任務。企業內部盤查與法定獨立查驗分工。須查驗的案件由經認證取得許可的機構及核可人員辦理。公司用人的學歷、技能與訓練則以聘用公告。"
+    },
+    {
+      "id": "board",
+      "question": "誰批准上市櫃公司的永續相關財務資訊？",
+      "answer": "適用的上市櫃公司按金管會條件分階段接軌 IFRS 永續揭露準則。永續相關財務資訊的報導個體與期間和財務報告一致，經董事會決議通過後以年報專章揭露。環境部排放盤查的邊界另依目的事業主管機關核准的設立、登記或營運確認。詳見頁末來源的《公開發行公司年報應行記載事項準則》。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 可以把缺資料補齊嗎？",
+      "answer": "可對已批准的非機密文件整理來源列表與摘要，協助發現基準或欄位不一致。缺數、適用邊界、揭露義務、機關核定和查驗都不能用生成值替代。"
+    },
+    {
+      "id": "entry",
+      "question": "氣候研析要哪類背景？",
+      "answer": "看雇主和任務。研究機構可按風險評估與政策研析要求自然或社會科學碩博士。作品可放一筆不能同基準比較的理由和要補的資料。"
+    },
+    {
+      "id": "market",
+      "question": "兩職都會有年報季壓力嗎？",
+      "answer": "企業永續依年度揭露和驗證安排，政策研析可能受方案期、會議、審議及研究委託時點影響。面談可問去年哪三週最密集。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "role",
+      "title": "臺灣職缺與風險證據",
+      "links": [
+        {
+          "label": "宜蘭大學轉載災防科技中心徵才",
+          "href": "https://civil.niu.edu.tw/p/406-1025-33407,r1023.php?Lang=zh-tw",
+          "note": "調適政策研析區分研究方向和碩博士背景。"
+        },
+        {
+          "label": "台灣就業通矽品永續職缺",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=20940&HIRE_ID=14650405&R2=11",
+          "note": "歷史聘用樣本，工作條件、學歷及分工。"
+        },
+        {
+          "label": "國家氣候變遷科學報告",
+          "href": "https://tccip.ncdr.nat.gov.tw/ScientificReport2024/index.aspx",
+          "note": "各章用途及版本。"
+        },
+        {
+          "label": "Dr.A 平台常見問題",
+          "href": "https://dra.ncdr.nat.gov.tw/Frontend/Home/CommonQA",
+          "note": "風險圖層和下載限制。"
+        }
+      ]
+    },
+    {
+      "id": "law",
+      "title": "政策、排放與企業揭露",
+      "links": [
+        {
+          "label": "氣候變遷因應法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=O0020098",
+          "note": "第 18–22 條。"
+        },
+        {
+          "label": "溫室氣體排放量盤查登錄及查驗管理辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0020102",
+          "note": "第 3 條及盤查登錄。"
+        },
+        {
+          "label": "溫室氣體認證機構及查驗機構管理辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0020104",
+          "note": "查驗許可、資格及清冊。"
+        },
+        {
+          "label": "金管會《公開發行公司年報應行記載事項準則》",
+          "href": "https://law.fsc.gov.tw/LawContent.aspx?id=FL007032",
+          "note": "董事會決議與年報專章，第 7 條第 2 項；相同報導個體與期間，第 10 條之 1。"
+        },
+        {
+          "label": "金管會接軌令",
+          "href": "https://law.fsc.gov.tw/LawContent.aspx?id=GL004194",
+          "note": "按條件分三階段適用。"
+        }
+      ]
+    },
+    {
+      "id": "salary",
+      "title": "官方薪資及母群",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "表 3、15。"
+        }
+      ]
+    }
+  ]
+}

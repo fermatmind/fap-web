@@ -1,0 +1,609 @@
+{
+  "pairId": "facilities-managers-vs-security-management-specialists",
+  "locale": "en",
+  "title": "Facilities Managers vs. Security Management Specialists: Who Owns the Work Record and Who Verifies the Procedure Record?",
+  "description": "Compare facilities service records with physical security governance documentation, including delegation, wage scope and a paper-only exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A team has a new cover sheet for its monthly service record. Somebody can confirm the building-service evidence. Somebody else has to verify who owns the procedure record before the cover sheet can be issued. Facilities managers coordinate maintenance and asset records. Physical security management specialists may review procedures, check documentation and put unresolved responsibilities in front of the accountable leader. In the simulated case, version 3 remains proposed and version 2 remains current. Choose facilities if you want your central question to be whether the building work is documented and acceptable. Explore security governance if you want the question to be whether a procedure has clear evidence, a named owner and a decision trail.",
+    "roleA": {
+      "badgeTitle": "Facilities Managers",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Facilities manager, building facilities manager",
+      "keywords": "Preventive maintenance, CMMS, service readiness, work orders"
+    },
+    "roleB": {
+      "badgeTitle": "Security Management Specialists",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Security management specialist, physical security specialist",
+      "keywords": "Document register, evidence review, corrective-action ownership"
+    },
+    "interviewBoundaryTitle": "Two questions to test the job description",
+    "interviewBoundaryQuestions": [
+      "What records can I accept for a completed building service, and which records need a separate governance decision?",
+      "Who approves the procedure record and closes a corrective action? Which of those responsibilities would I hold?"
+    ],
+    "riasecBoundaryNote": "The Holland labels show the top three dimensions of the active FermatMind interest vectors. Facilities emphasizes Enterprising and Conventional interests, followed by Realistic. The security specialist vector leads with Conventional, Investigative and Realistic. Use the badges to decide which tasks to explore. Assess skills, qualifications, and delegated responsibility separately."
+  },
+  "topology": {
+    "title": "One document can contain two independent decisions",
+    "summary": "A service owner confirms that the building record describes the work. A governance reviewer focuses on the identity and responsibility of the record. The governance lead approves the revision after reviewing the needed evidence, and the designated records custodian publishes it.",
+    "ariaLabel": "Facilities Managers and Security Management Specialists work sequence and transfer points",
+    "leftZoneTitle": "Facilities Managers",
+    "leftSteps": [
+      {
+        "title": "Identify the work record",
+        "detail": "Use the work order and dated evidence to identify the item under review."
+      },
+      {
+        "title": "Reconcile the condition",
+        "detail": "Distinguish documented service from open follow-up and link both to the current revision."
+      },
+      {
+        "title": "Prepare site acceptance",
+        "detail": "Submit the verified record or list each reason why it remains pending."
+      }
+    ],
+    "centerZoneTitle": "A controlled service record",
+    "upperBridge": {
+      "title": "Provide service evidence",
+      "line1": "Point to the work record and approved source version.",
+      "line2": "Carry forward the current state and open items."
+    },
+    "lowerBridge": {
+      "title": "Return the governance decision",
+      "line1": "Supply the responsibility record and its open questions.",
+      "line2": "Send an approved revision to publishing when authorized."
+    },
+    "rightZoneTitle": "Security Management Specialists",
+    "rightSteps": [
+      {
+        "title": "Locate the record owner",
+        "detail": "Compare the draft register with the assignment and version history."
+      },
+      {
+        "title": "Document the gap",
+        "detail": "Describe the unassigned item and where official ownership must be confirmed."
+      },
+      {
+        "title": "Follow the decision",
+        "detail": "Track the accountable leader’s sign-off and ensure the custodian publishes only the authorized revision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Technical service records and governance records",
+    "summary": "Both roles can use the word verification. Ask what evidence they review, what decision they can make, and which follow-up remains with the person who owns the work.",
+    "roleAColumn": "Facilities Managers",
+    "roleBColumn": "Security Management Specialists",
+    "expandButtonLabel": "Show Entry pathways, Transfer and fit, Growth and responsibility",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "axis-1",
+        "dimension": "Main deliverable",
+        "roleA": "An asset or service record with work performed, remaining condition, accountable role and authorized handoff. It can support preventive plans, expense review or vendor closeout. Link an acceptance statement to the original service evidence.",
+        "roleB": "A document register entry, governance review or corrective-action record that states the issue, accountable owner and decision. It lets a reviewer tell whether a recommendation was assigned, accepted or left open. The final decision rests with the appropriate authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "axis-2",
+        "dimension": "Employers and cycles",
+        "roleA": "A campus, hospital or property operations contractor can build the role around scheduled maintenance, capital planning and coordination with qualified trades. The focal point is the reliable operation of assigned facilities.",
+        "roleB": "An organization with a physical security administration function can employ specialists to review policies, clarify responsibilities and document follow-up. This page focuses on paper governance within that broad occupational identity. Confirm how much of an advertised role is administration, management or separately regulated activity.",
+        "defaultVisible": true
+      },
+      {
+        "id": "axis-3",
+        "dimension": "Tools and materials",
+        "roleA": "The computerized maintenance management system, or CMMS, keeps an asset record, work order and service evidence together. Site teams also use preventive calendars, budgets and closeout checklists. A version change should preserve the service history.",
+        "roleB": "A document register, version history, responsibility matrix and audit trail link a finding to its owner and state. A corrective action has a defined evidence requirement and acceptance owner. A completed draft enters review with its status and source intact.",
+        "defaultVisible": true
+      },
+      {
+        "id": "axis-4",
+        "dimension": "Sign-off and authority",
+        "roleA": "The manager can organize proof and make a recommendation. A qualified checker can verify work, while an assigned site authority or budget approver can release a decision. A work-order status alone does not delegate another person's responsibility.",
+        "roleB": "The specialist can prepare a procedure review and identify incomplete ownership. An accountable leader may approve changed governance documents, and a designated custodian can publish them. Ask for the role’s responsibility to recommend, review, approve or communicate.",
+        "defaultVisible": true
+      },
+      {
+        "id": "axis-5",
+        "dimension": "Work environment and tradeoffs",
+        "roleA": "Site appointments and vendor schedules can interrupt project planning. The job can involve walking buildings and coordinating work outside office hours. Ask how much time is spent gathering records versus planning work before delays occur.",
+        "roleB": "Procedure work can involve long stretches reviewing minor wording and following up with several teams. The emotional cost may come from repeatedly seeking a documented decision when teams disagree. Check whether you enjoy incomplete information and being accountable for a record you cannot approve.",
+        "defaultVisible": true
+      },
+      {
+        "id": "axis-6",
+        "dimension": "Entry pathways",
+        "roleA": "Build experience in asset documentation, preventive planning and qualified-service handoff. BLS describes an undergraduate degree and related work as typical preparation. An individual opening can place different weight on site experience.",
+        "roleB": "O*NET classifies the specialist in Job Zone Four, a broad considerable-preparation category. Relevant experience can include writing procedures, documenting corrective actions, taking an issue to an owner and verifying the resulting record separately under supervision.",
+        "defaultVisible": false
+      },
+      {
+        "id": "axis-7",
+        "dimension": "Transfer and fit",
+        "roleA": "To bring governance experience into facilities, learn how an asset’s service history connects to an operating decision. Show a work order you can follow from scope to evidence and delegated sign-off.",
+        "roleB": "To bring facilities experience into governance, show how you identify responsibilities across teams without broadening the original decision. Practice documenting an open issue, owner and evidence requirement until an accountable decision arrives.",
+        "defaultVisible": false
+      },
+      {
+        "id": "axis-8",
+        "dimension": "Growth and responsibility",
+        "roleA": "Progression can mean moving from one building to shared works and capital planning, or from work-order coordination to owner acceptance. Track changes in who can authorize and who is expected to resolve disputed evidence.",
+        "roleB": "Progression can mean supervising reviews or owning a larger procedure portfolio. Ask whether advancement changes authority to sign, responsibility to document decisions or both. The artifacts should show who owns each action.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The proposed cover sheet",
+    "summary": "A monthly equipment service record needs a revised cover sheet. The facilities side can reconcile the supporting record. The governance side checks which role owns sign-off before publication.",
+    "triggerLabel": "Simulated handoff: ",
+    "triggerBody": "At 11:20 local, simulated register DR-6 v3 documents two of three required cover-sheet fields: record title and source work-order reference. The accountable record owner is unconfirmed. Revision v3 is proposed. Revision v2 remains the current cover sheet. No transfer or publication of v3 has occurred.",
+    "triggerCaveat": "This paper case concerns document title, task ownership and revision only. All IDs and work roles are generic.",
+    "rows": [
+      {
+        "stage": "Reconcile service evidence",
+        "roleLabel": "Facilities Managers",
+        "tone": "roleA",
+        "verifiedFacts": "DR-6 v3 links the record title to the source work-order reference at 11:20 local.",
+        "openGaps": "The record owner is unknown and v3 has no sign-off.",
+        "actionAndApproval": "The facilities manager prepares the service evidence. The site service lead accepts it, and the facilities records clerk attaches the accepted evidence to the draft."
+      },
+      {
+        "stage": "Review governance ownership",
+        "roleLabel": "Security Management Specialists",
+        "tone": "roleB",
+        "verifiedFacts": "Two of three fields are present, and v2 is still current.",
+        "openGaps": "The accountable record owner and v3 publication are pending.",
+        "actionAndApproval": "The specialist asks the governance lead to confirm the owner and approve any change. The records custodian would publish the authorized revision."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the cover sheet can be issued",
+    "recoveryAcceptanceCriteria": "Record the confirmed owner, obtain site acceptance for the supporting evidence and obtain the governance lead’s approval. The records custodian can publish v3 after those conditions are met. Until then keep v2 current and preserve the open question on v3.",
+    "defenseLayerNote": "Confirmation of a work-order reference and confirmation of document responsibility are distinct decisions."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and the boundary between governance and guard work",
+    "summary": "Wage estimates cover the facilities occupation directly. A broad business operations row serves only as regional and national context for the specialist.",
+    "salaryHeading": "May 2025 employee wages and what your offer includes",
+    "salaryBody": "The broad specialist parent group’s upper quartile extends above the facilities national median. That overlap describes the parent distribution and cannot show where these specialists are paid. In order from the 10th, 25th, 50th, 75th to 90th percentile, Facilities Managers show $64,480, $82,020, $106,660, $138,870, $176,120. Business Operations Specialists, All Other, the residual parent group with no standalone line for Security Management Specialists, shows $47,880, $62,640, $83,050, $114,010, $150,010. These are May 2025 BLS OEWS annual USD straight-time wage estimates for covered employees. The parent group includes other occupations, so subtracting its wages would not measure a specialist pay gap. Same-release state median examples in the same role order (using the same parent group in the second position) are $118,620 and $87,570 in California and $131,350 and $83,450 in New York. OEWS excludes the self-employed, overtime premiums, and employer benefit costs.\n\nA facilities role may include base pay and separately defined site, coverage or performance terms. A security governance role may include grade-based salary or documented allowances for scope or schedule. Compare employee pay with employee pay. An independent consulting fee also pays for business costs and unpaid development time. Extra duties may have different wage and credential rules depending on the position and jurisdiction.\n\nFor a same-city offer write the base cash, guaranteed hours, standby payments and conditional compensation in separate columns. Record net degree or training costs and the earnings available while completing any requirements. Project year one and year five using the actual entry path, and make each assumption about a future grade visible.",
+    "certs": [
+      {
+        "name": "IFMA Certified Facility Manager",
+        "officialScope": "IFMA awards a professional certification based on eligibility and exam results.",
+        "workplaceBoundary": "Use it as evidence of facilities knowledge. Decisions about approving a service record still depend on job assignment.",
+        "verificationTips": "Check the published handbook and any written job-grade policy.",
+        "officialLinks": [
+          {
+            "label": "IFMA CFM",
+            "href": "https://www.ifma.org/credentials/certified-facility-manager-cfm/"
+          }
+        ]
+      },
+      {
+        "name": "California proprietary private security officer registration",
+        "officialScope": "California BSIS describes a proprietary private security officer as unarmed and employed exclusively by one employer, with security as the primary duty for that employer and services not contracted to others. The fact sheet also identifies requirements involving a distinctive uniform and likely public interaction.",
+        "workplaceBoundary": "A title that includes management or governance does not settle whether a job’s actual duties come within that definition. Paper procedure review by itself supplies no evidence of covered guard activity.",
+        "verificationTips": "Read the BSIS fact sheet and current governing rules for the role category, exceptions and employer relationships.",
+        "officialLinks": [
+          {
+            "label": "California BSIS proprietary officer fact sheet",
+            "href": "https://www.bsis.ca.gov/forms_pubs/ppso_fact.shtml",
+            "note": "Definition and registration context."
+          }
+        ]
+      },
+      {
+        "name": "New York security guard registration and training",
+        "officialScope": "The Department of State describes Article 7-A registration and training requirements for people engaged in security guard activities, subject to statutory exemptions.",
+        "workplaceBoundary": "A procedure-review role is different from a posting assigning covered guard duties. Compare the activities and any claimed exemption, even if the job title sounds managerial.",
+        "verificationTips": "Use the Department of State pages to confirm whether the actual duties trigger registration, training or an exemption.",
+        "officialLinks": [
+          {
+            "label": "New York DOS guard training requirements",
+            "href": "https://dos.ny.gov/security-guard-training-requirements",
+            "note": "Article 7-A scope and exemptions."
+          },
+          {
+            "label": "New York DOS Security Guard",
+            "href": "https://dos.ny.gov/security-guard"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Pin down the responsibilities behind the offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Current ownership",
+        "question": "Who is responsible for building-service evidence and who owns revisions to the governance documents?"
+      },
+      {
+        "label": "Compensation scope",
+        "question": "Does this role include scheduled duty outside office hours, and where is it classified for pay?"
+      },
+      {
+        "label": "Actual duties",
+        "question": "Do the position’s stated duties involve covered guard work? Which actor establishes that distinction for the posting?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Assess how you handle a document that cannot be closed yet",
+    "summary": "One list asks whether you can show clear evidence. The other asks whether you want the operating conditions that produce the record in the first place.",
+    "skillsHeading": "Work samples you can show",
+    "conditionsHeading": "Conditions you would actually accept",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Show an asset handoff",
+        "summary": "Summarize a simulated work record with one open field and the source that could resolve it.",
+        "interviewQuestions": [
+          "Who attests to the service record before it is offered for approval?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Draft a governance finding",
+        "summary": "Give the document version, decision still needed and the person authorized to make it.",
+        "interviewQuestions": [
+          "How does this team distinguish an owner from a contributor?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Track a correction",
+        "summary": "Make an evidence chain linking an issue to the approved record and review date.",
+        "interviewQuestions": [
+          "Who documents what changed between two approved versions?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Site obligations",
+        "summary": "Decide whether scheduled site rounds and after-hours appointments fit your preferred week.",
+        "interviewQuestions": [
+          "Which checks are part of the position’s own schedule?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Follow-up and ambiguity",
+        "summary": "Decide whether unresolved owners and multiple review rounds would be sustainable.",
+        "interviewQuestions": [
+          "Who can escalate a deferred sign-off to the accountable leader?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Time for concentration",
+        "summary": "Identify whether the job gives you enough uninterrupted time to review records.",
+        "interviewQuestions": [
+          "How is a deadline handled when a reviewer is unavailable?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What records can I accept for a completed building service, and which records need a separate governance decision?",
+      "Who approves the procedure record and closes a corrective action? Which of those responsibilities would I hold?"
+    ],
+    "crossTrackNote": "Record what you can demonstrate and what schedule or working conditions you would accept in two columns. A strong example in one column never fills a gap in the other.",
+    "offlinePrintHint": "Print either list or copy it into your own notes. Keep your evidence and the question you will ask alongside each item."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a building-service or procedure-record review",
+    "summary": "Choose one track for five minutes. Read the packet, write the requested note, then compare it with the four checks for your track. Work entirely on paper or in a local text file.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public document: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Offline case inputs: ",
+    "factSummary": "The National Archives guidance separates information about the office maintaining records from record title. Its federal inventory context is separate from the simulated review in this exercise.\n\nAt 11:20 local, DR-6 v3 has two of three required cover-sheet fields: record title and source work-order reference. The accountable record owner is unconfirmed. Version 3 is proposed, and v2 remains current. The packet has no transfer or publication of v3.\n\nThe site service lead can accept the service evidence and the facilities records clerk attaches the accepted evidence. The governance lead confirms the owner and has approval authority for revised wording. The records custodian publishes the authorized cover sheet after approval.",
+    "publicLinks": [
+      {
+        "label": "National Archives Records Inventory: Data Elements",
+        "href": "https://www.archives.gov/records-mgmt/scheduling/inventory-elements",
+        "note": "The fields Office maintaining the files (§2) and Series title (§5) are separate in this federal record example."
+      }
+    ],
+    "taskA": {
+      "title": "Prepare the facility evidence note",
+      "instruction": "Record the present version, confirmed fields and gap. State which evidence action the site service lead can take and who carries out that action."
+    },
+    "taskB": {
+      "title": "Prepare the procedure review note",
+      "instruction": "Explain what still prevents publishing and name the approver and implementer of any revision."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Use DR-6 v3 at 11:20 local and two of three fields; the accountable owner is unknown.",
+      "Common: Keep v3 proposed and v2 current. Record title and source work-order reference only.",
+      "Track A: Name the site service lead as service-evidence approver.",
+      "Track A: Name the facilities records clerk as implementer, with attachment only after acceptance.",
+      "Track B: Name the governance lead as the owner-confirmation and revision authority.",
+      "Track B: Keep publication pending and name the records custodian as publisher after approval."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "At 11:20 local, DR-6 v3 has two of three fields recorded, the title and source work-order reference. The accountable owner is unknown. Revision v3 is still proposed and v2 remains current. I would submit the existing service evidence to the site service lead for acceptance. The facilities records clerk attaches accepted evidence to the draft. Acceptance of that evidence would leave document ownership and publication pending.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "DR-6 v3 at 11:20 local has the title and source work-order reference, two of three required fields. The governance lead needs to confirm the accountable owner before approving the cover-sheet revision. Version 2 remains current and version 3 is proposed. The governance lead confirms the accountable owner and approves the revised cover sheet if the conditions are met. Only then does the records custodian publish it."
+  },
+  "tools": {
+    "title": "Choose the next step that fits your decision",
+    "summary": "Bring a paper evidence example to an interview and ask which record the job actually owns. If the scopes are still too broad, compare the specialist with another governance role or the facilities manager with a coordinator role.",
+    "profileLinksLabel": "Read the full occupational profiles",
+    "profileLinks": [
+      {
+        "label": "Facilities Managers",
+        "href": "/en/career/jobs/facilities-managers"
+      },
+      {
+        "label": "Security Management Specialists",
+        "href": "/en/career/jobs/security-management-specialists"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "accent",
+        "title": "Holland Career Interest Test",
+        "description": "Explore which activities hold your interest across six dimensions.",
+        "purposeHint": "Use it when both job titles still sound equally appealing.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-test",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Career Test",
+        "description": "Compare work activities, work styles and working conditions.",
+        "purposeHint": "Use it when you have a direction and need to check the working conditions.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two occupations",
+        "tone": "roleA",
+        "title": "Compare other careers",
+        "description": "Put another pair of occupations side by side.",
+        "purposeHint": "Use it when a third role looks like a better bridge from your current work.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Personal worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Organize the evidence you gathered as interview questions and next actions.",
+        "purposeHint": "Use it when you know what to investigate and want a record to take with you.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "question-1",
+      "question": "How should I compare governance and facilities pay in the same market?",
+      "answer": "Ask how base salary and any guaranteed off-hours terms apply to the assigned work. Facilities grades may follow a portfolio or budget, and governance grades may follow procedure ownership or decision scope. Check how the next level changes who can review evidence or authorize a disposition. Ticket forwarding or document reformatting alone leaves little proof of that judgment. Put the actual written offers at the same level and time period beside each other. Separate on-call, benefits, premiums and training costs. The OEWS residual group cannot price a specialist opening by itself."
+    },
+    {
+      "id": "question-2",
+      "question": "What kind of document can I show in a governance portfolio?",
+      "answer": "Use a simulated inventory of procedure titles, versions, accountable roles and status. Keep a short note that explains why one entry stays unresolved. Reviewers can assess the clarity of the decision trail without seeing real procedures or private systems."
+    },
+    {
+      "id": "question-3",
+      "question": "Can a service record establish who owns the governing procedure?",
+      "answer": "It can establish where the work evidence originated if the reference is reliable. Ownership needs its own approved assignment. A coordinator can preserve those two entries in the same file with the source clearly marked for each."
+    },
+    {
+      "id": "question-4",
+      "question": "Where do facilities and governance roles share review work?",
+      "answer": "A site team may submit the maintenance record and an evidence gap for review. The procedure owner checks who is accountable for the wording and whether publication is authorized. Early exposure to both records helps a job seeker understand which authority the opening carries."
+    },
+    {
+      "id": "question-5",
+      "question": "What can software and AI assist with in 2026?",
+      "answer": "A CMMS can group service records and a document system can show revision differences. A tool can assist with a draft summary using authorized material. The assigned worker verifies references, identifies evidence gaps and sends the record to the person who can accept it. A generated summary cannot appoint the owner or approve publication."
+    },
+    {
+      "id": "question-6",
+      "question": "Does a security management title settle whether I need guard registration?",
+      "answer": "Read the actual duties, employer relationship and state rules. California distinguishes a proprietary officer category under specified employment and duty conditions. New York’s rule addresses actual guard activities and exemptions. Preparing procedure records gives a hiring team different evidence from performing duties covered by guard registration."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "tasks",
+      "title": "Occupational tasks and pathways",
+      "links": [
+        {
+          "label": "Facilities Managers",
+          "href": "https://www.onetonline.org/link/summary/11-3013.00#Tasks",
+          "note": "Tasks, Job Titles, and Job Zone."
+        },
+        {
+          "label": "Security Management Specialists",
+          "href": "https://www.onetonline.org/link/summary/13-1199.07#Tasks",
+          "note": "Tasks, Job Titles, and Job Zone."
+        },
+        {
+          "label": "BLS Employment Projections, Table 1.2",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Detailed occupation rows for typical entry preparation."
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 employee wage tables",
+      "links": [
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey concepts, earnings and population."
+        },
+        {
+          "label": "Facilities Managers, United States",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.00",
+          "note": "Annual wages table, area shown."
+        },
+        {
+          "label": "Facilities Managers, California",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.00?st=CA",
+          "note": "Annual wages table, area shown."
+        },
+        {
+          "label": "Facilities Managers, New York",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.00?st=NY",
+          "note": "Annual wages table, area shown."
+        },
+        {
+          "label": "Business Operations Specialists, All Other, United States",
+          "href": "https://www.onetonline.org/link/localwages/13-1199.07",
+          "note": "BLS parent SOC 13-1199."
+        },
+        {
+          "label": "Business Operations Specialists, All Other, California",
+          "href": "https://www.onetonline.org/link/localwages/13-1199.07?st=CA",
+          "note": "BLS parent SOC 13-1199."
+        },
+        {
+          "label": "Business Operations Specialists, All Other, New York",
+          "href": "https://www.onetonline.org/link/localwages/13-1199.07?st=NY",
+          "note": "BLS parent SOC 13-1199."
+        }
+      ]
+    },
+    {
+      "id": "official",
+      "title": "Official practice and credential references",
+      "links": [
+        {
+          "label": "National Archives inventory data elements",
+          "href": "https://www.archives.gov/records-mgmt/scheduling/inventory-elements",
+          "note": "The fields Office maintaining the files (§2) and Series title (§5) are separate in this federal record example."
+        },
+        {
+          "label": "California BSIS proprietary officer fact sheet",
+          "href": "https://www.bsis.ca.gov/forms_pubs/ppso_fact.shtml",
+          "note": "Definition, distinctive uniform and likely public interaction points."
+        },
+        {
+          "label": "New York DOS guard training requirements",
+          "href": "https://dos.ny.gov/security-guard-training-requirements",
+          "note": "Actual guard activities and stated exemptions."
+        },
+        {
+          "label": "New York DOS security guard",
+          "href": "https://dos.ny.gov/security-guard",
+          "note": "Registration overview."
+        },
+        {
+          "label": "IFMA CFM",
+          "href": "https://www.ifma.org/credentials/certified-facility-manager-cfm/",
+          "note": "Professional credential scope."
+        },
+        {
+          "label": "DOE O&M guide",
+          "href": "https://www.energy.gov/cmei/femp/articles/operations-and-maintenance-best-practices-guide-achieving-operational-efficiency",
+          "note": "Federal maintenance records example."
+        },
+        {
+          "label": "BLS SOC definitions",
+          "href": "https://www.bls.gov/soc/2018/major_groups.htm",
+          "note": "Parent occupation 13-1199, Business Operations Specialists, All Other."
+        },
+        {
+          "label": "BLS facilities preparation",
+          "href": "https://www.bls.gov/ooh/management/administrative-services-managers.htm",
+          "note": "Education, related experience and work environment."
+        },
+        {
+          "label": "U.S. DOL overtime pay",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay",
+          "note": "Overtime for covered nonexempt employees."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Optional portfolio plan",
+    "title": "Build a paper portfolio in service or governance records",
+    "summary": "Use the National Archives and DOE material for document structure. Use generic teaching records and no real systems or operational security work.",
+    "tracks": [
+      {
+        "id": "practice-a",
+        "title": "Facility documentation",
+        "badge": "Facilities Managers",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the DOE guide to assemble a five-entry service evidence inventory. List the record purpose, asset ID, date and assigned reviewer."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Design a preventive follow-up calendar for three simulated service records. Each due date must tie to an asset ID and a named role."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Produce a checklist for accepting evidence that supports a simulated service completion. Mark four checks as satisfied, missing or unclear and provide a reason for every mark."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a short service summary with a count of complete records out of a defined total. Reconcile all records and give an owner for the remaining follow-up."
+          }
+        ]
+      },
+      {
+        "id": "practice-b",
+        "title": "Procedure documentation",
+        "badge": "Security Management Specialists",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use NARA’s inventory elements to create a two-series register for generic meeting and maintenance summaries. Include office, title and inclusive dates."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draw a paper responsibility matrix for six document activities. Assign a single approver to each activity and note the role that prepares the record."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a revision comparison showing four changes to a teaching procedure cover sheet. Include source version, prospective version and unknown status where appropriate."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Compile a corrective-action list for three generic paperwork defects. For each item, name the expected evidence and approver and mark which items remain pending."
+          }
+        ]
+      }
+    ]
+  }
+}

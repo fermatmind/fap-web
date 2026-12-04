@@ -1,0 +1,606 @@
+{
+  "pairId": "brownfield-redevelopment-specialists-and-site-managers-vs-urban-and-regional-planners",
+  "locale": "en",
+  "title": "Brownfield Redevelopment Specialists vs. Urban Planners: Resolve Site Conditions or Shape Land Use?",
+  "shortTitle": "Brownfield Redevelopment Specialists vs. Urban Planners",
+  "description": "Compare brownfield redevelopment and urban planning work, wages, training and authority.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A neighborhood wants a walking connection through a former industrial property. The environmental team says the eastern area needs further assessment; residents want access from the north. A brownfield specialist documents the investigation and site restrictions. An urban planner compares land-use and access options, records public input and identifies the decisions still needed. A line on a concept map does not establish that a path is safe, allowed or ready to build.\n\nBrownfield redevelopment specialists and site managers coordinate assessment, cleanup and reuse of properties with actual or suspected contamination. Urban and regional planners evaluate land use, development proposals, infrastructure and community needs. Both can help a community consider future uses, but the site coordinator follows investigation and cleanup handoffs while the planner examines the proposal in its land-use and public-decision context. Ask the employer which work the position actually owns.\n\nFermatMind's six-axis interest rankings are Holland CER for the brownfield occupation and Holland IEC for urban and regional planners. These patterns describe interests and offer a way to choose tasks to explore; they do not establish ability, competence, qualifications or hiring suitability. They do not authorize site access, certify a cleanup or approve a land-use change.\n",
+    "roleA": {
+      "badgeTitle": "Brownfield redevelopment specialist",
+      "riasecLabel": "Holland CER",
+      "aliases": "Brownfield site manager, redevelopment coordinator",
+      "keywords": "Site history, cleanup, reuse"
+    },
+    "roleB": {
+      "badgeTitle": "Urban and regional planner",
+      "riasecLabel": "Holland IEC",
+      "aliases": "Urban planner, regional planner",
+      "keywords": "Land use, community input, development"
+    },
+    "interviewBoundaryTitle": "Who reviews the site and land use?",
+    "interviewBoundaryQuestions": [
+      "Who verifies the investigation and site restrictions?",
+      "Who reviews land-use options and public input?"
+    ],
+    "riasecBoundaryNote": "Interests describe preferences, not competence, qualifications or hiring suitability; they do not authorize site access or approvals."
+  },
+  "topology": {
+    "title": "From site conditions to land-use options",
+    "summary": "Two teams bring different evidence to a reuse decision.",
+    "ariaLabel": "Brownfield site and urban planning workflows",
+    "leftZoneTitle": "Site coordination",
+    "leftSteps": [
+      {
+        "title": "Collect",
+        "detail": "Assemble site history and investigation status."
+      },
+      {
+        "title": "Identify",
+        "detail": "Record restrictions and missing technical review."
+      },
+      {
+        "title": "Hand off",
+        "detail": "Send site conditions to qualified reviewers."
+      }
+    ],
+    "centerZoneTitle": "Shared controls",
+    "upperBridge": {
+      "title": "Evidence",
+      "line1": "Separate historical proposals from current conditions.",
+      "line2": "Record the date and source of each claim."
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "A director approves the paper note.",
+      "line2": "Agency and land-use decisions remain separate."
+    },
+    "rightZoneTitle": "Planning review",
+    "rightSteps": [
+      {
+        "title": "Map",
+        "detail": "Review local land use and access."
+      },
+      {
+        "title": "Consult",
+        "detail": "Record community priorities and alternatives."
+      },
+      {
+        "title": "Present",
+        "detail": "Explain conditions to the decision-maker."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "A proposed reuse needs both kinds of evidence. The site team can identify an area requiring investigation and the next technical reviewer. The planner can compare an entrance with land-use rules, connectivity and community needs, while marking the environmental gap. A public meeting does not certify cleanup, and an environmental report does not by itself change zoning. Ask how each employer documents those handoffs and who makes the final decisions.",
+    "roleAColumn": "Brownfield specialist",
+    "roleBColumn": "Urban planner",
+    "expandButtonLabel": "Show entry and training, working cost and credentials",
+    "collapseButtonLabel": "Hide entry and training, working cost and credentials",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main output",
+        "roleA": "Site history, investigation status, cleanup coordination and reuse handoffs.",
+        "roleB": "Land-use analysis, development options, planning documents and public consultation records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Evidence",
+        "roleA": "Prior uses, environmental reports, property access, cleanup plans and agency conditions.",
+        "roleB": "Existing land use, zoning, maps, population data, public facilities and community feedback.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Site maps, sampling reports, soil vapor extraction plans and community air monitoring records.",
+        "roleB": "GIS, zoning maps, public datasets, meeting records and plan documents.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "People",
+        "roleA": "Owners, environmental consultants, regulators, contractors and community members.",
+        "roleB": "Residents, planning boards, local officials, developers, agencies and technical teams.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Authority",
+        "roleA": "Coordinates site records; qualified professionals and agencies retain cleanup decisions.",
+        "roleB": "Recommends or administers planning work; designated public authorities decide applicable land-use actions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Entry and training",
+        "roleA": "Ask about supervised environmental reports, site coordination and paid field safety training.",
+        "roleB": "Ask about planning education, GIS, public engagement and the state's professional requirements.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Working cost",
+        "roleA": "Office coordination may alternate with site visits, walking and weather; new findings can change schedules.",
+        "roleB": "Desk research and map work can be joined by site visits, evening meetings and difficult public tradeoffs.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Credentials",
+        "roleA": "Specific cleanup documents can require a qualified professional and agency review.",
+        "roleB": "Credential and licensing requirements depend on the role and jurisdiction; certification and a license differ.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A path through an area under assessment",
+    "summary": "In an invented reuse project, the available site note says the eastern area needs further investigation. A draft walking path crosses that area, and residents ask for access from a north entrance. The site coordinator records the outstanding investigation and requests review from the qualified environmental team. The planner compares the path concept with an alternative and records the access request. The information supplied does not establish whether either route is safe, feasible or approved.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "Project director Morgan Lee approves a paper comparison and assigns a coordinator and planner to prepare their notes. Lee may close the invented note only if it records the eastern investigation as open, identifies the north access request as community input rather than an approved design, and names the missing current site and land-use records and the next reviewers. A conflict or missing record stays open for correction and escalation. The exercise authorizes no site entry, cleanup, zoning change, construction or spending.",
+    "triggerCaveat": "This is an invented paper exercise, not a project authorization.",
+    "rows": [
+      {
+        "stage": "Site constraints",
+        "roleLabel": "Brownfield specialist",
+        "tone": "roleA",
+        "verifiedFacts": "The invented eastern area requires further investigation.",
+        "openGaps": "Current safety and access conditions are not established.",
+        "actionAndApproval": "Director Morgan Lee approves the paper comparison and assigns the coordinator."
+      },
+      {
+        "stage": "Land-use options",
+        "roleLabel": "Urban planner",
+        "tone": "roleB",
+        "verifiedFacts": "Residents requested a north entrance in the invented scenario.",
+        "openGaps": "The proposed route and current land-use approvals are unverified.",
+        "actionAndApproval": "Lee approves the note; the assigned planner documents options."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Complete or escalate the simulation",
+    "recoveryAcceptanceCriteria": "Project director Morgan Lee approves a paper comparison and assigns a coordinator and planner to prepare their notes. Lee may close the invented note only if it records the eastern investigation as open, identifies the north access request as community input rather than an approved design, and names the missing current site and land-use records and the next reviewers. A conflict or missing record stays open for correction and escalation. The exercise authorizes no site entry, cleanup, zoning change, construction or spending.",
+    "defenseLayerNote": "A real project needs current site investigation, property access, local land-use records, community consultation and the responsible agencies' review. The historical New York documents in the exercise below describe separate processes at the same address in 2021 and 2024. They show why dates, applicants and the type of decision matter; they do not prove the property's current condition or that one proposal was approved as another."
+  },
+  "payAndCerts": {
+    "title": "Pay, credentials and project authority",
+    "summary": "Brownfield wage figures use a broader OEWS manager category.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "O*NET links brownfield specialists to the broader OEWS category Managers, All Other. Its May 2025 annual 10th, 25th, median, 75th and 90th percentiles are $74,300, $102,880, $141,900, $186,300 and $238,270. Urban and regional planners have corresponding national figures of $60,010, $72,020, $89,320, $110,030 and $134,490. The manager series does not isolate brownfield specialists. These distributions overlap and include different seniority levels; their medians do not establish a local, equal-responsibility pay gap or a trainee's wage.\n\nOEWS reports straight-time gross employee wages and excludes self-employed workers, overtime, shift differentials and employer benefit costs. BLS includes certain production bonuses and commissions but excludes nonproduction bonuses. Ask a site employer about paid safety training, travel reimbursement and project ownership. Ask a planning employer about public-sector pay grades, evening meetings, GIS responsibilities and promotion criteria. A written offer's hours, overtime, benefits and any conditional bonus deserve separate comparison.\n\nFor a five-year estimate, sum paid months multiplied by assumed gross monthly pay for each period and subtract net tuition, required fees and borrowing costs. This pretax earnings-minus-training-cost estimate is not take-home pay. Compare taxes, benefits, commuting and unpaid study separately. A paid site assistant and a student in a graduate planning program can begin earning at different times. Use actual program costs, training dates and local offers rather than treating a broad manager median as an entry salary.",
+    "certs": [
+      {
+        "name": "Planning education and AICP certification",
+        "officialScope": "BLS describes planning education and work experience as common preparation, with a bachelor's or master's degree in an accredited planning program as typical entry education. The American Institute of Certified Planners offers a professional certification pathway with an exam and qualifying experience. Certification is distinct from a state license and does not itself approve a plan or authorize a cleanup. Employers may have different expectations, so check the position and current credential requirements.",
+        "workplaceBoundary": "Certification and state licensure are different.",
+        "verificationTips": "Check the employer’s actual requirements and current credential rules.",
+        "officialLinks": [
+          {
+            "label": "BLS urban and regional planners",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/urban-and-regional-planners.htm"
+          },
+          {
+            "label": "AICP certification",
+            "href": "https://www.planning.org/certification/"
+          }
+        ]
+      },
+      {
+        "name": "New Jersey professional planning",
+        "officialScope": "New Jersey's 2001 legislation amended qualifications for a professional planner license, including education, experience and examination provisions at that time. It is a historical legislative source rather than a complete statement of current requirements. A planning-related job title does not by itself determine a license requirement. Ask the New Jersey State Board of Professional Planners about actual services, location and the current education and exam path.",
+        "workplaceBoundary": "A planning-related title in another state does not itself determine New Jersey licensure.",
+        "verificationTips": "Describe the actual services and location to the board.",
+        "officialLinks": [
+          {
+            "label": "New Jersey 2001 planner qualification amendment",
+            "href": "https://pub.njleg.gov/bills/2000/PL01/27_.HTM"
+          }
+        ]
+      },
+      {
+        "name": "New York and Florida cleanup documents",
+        "officialScope": "New York DEC describes approvals and professional certification for specified Brownfield Cleanup Program documents. Florida DEP describes a different document boundary: where engineering controls are needed for closure, a PE certification statement is submitted after construction, while the separate engineering control maintenance plan does not itself require that statement. These examples concern particular cleanup documents, not every planner or site coordinator. For a real project, identify the jurisdiction, document and authorized professional separately from the local body deciding land-use actions.",
+        "workplaceBoundary": "Cleanup certification and land-use decisions have separate approval paths.",
+        "verificationTips": "Ask each agency who prepares and certifies the specific document.",
+        "officialLinks": [
+          {
+            "label": "New York DEC Brownfield Cleanup Program",
+            "href": "https://dec.ny.gov/environmental-protection/site-cleanup/brownfield-and-state-superfund-programs/brownfield"
+          },
+          {
+            "label": "Florida DEP contaminated site documents",
+            "href": "https://floridadep.gov/waste/district-business-support/content/documents-and-reports-contaminated-sites"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare actual responsibilities",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Evidence",
+        "question": "Who owns site constraints and land-use information?"
+      },
+      {
+        "label": "Review",
+        "question": "Who signs cleanup documents and decides planning actions?"
+      },
+      {
+        "label": "Training",
+        "question": "What paid field, GIS or planning experience is available?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two paper portfolios",
+    "summary": "Use public sources and invented notes. Do not enter a site, prepare an official plan, contact residents for private information or claim that an exercise approves a project.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Brownfield site coordination",
+        "badge": "Site",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's brownfield redevelopment task list. Map site history, investigation, cleanup review and reuse handoffs; cite two tasks and identify an invented reviewer."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read EPA's Brownfields FAQ on assessment, cleanup and state oversight. Draw a handoff distinguishing funding support from a state or Tribal cleanup decision."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read NY DEC's Brownfield Cleanup Program reporting section and Florida DEP's engineering-control certification and maintenance-plan steps. Make one question for each state about a specific document and responsible professional."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the 2024 Consumers Park Brewery fact sheet. Prepare a one-page historical timeline of planned remediation and next reports, cite page numbers and mark current conditions as unverified; do not repeat the exercise's boundary and depth calculation."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Urban and regional planning",
+        "badge": "Land use",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's urban and regional planner tasks. Map land-use evidence, public input and decision-maker review; cite two tasks and name an invented reviewer."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the BLS planner handbook's duties and work environment. Compare a local development-review assignment with a long-range planning assignment and identify different stakeholders and outputs."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "New Jersey's 2001 professional-planner qualification amendment listed multiple education-and-experience routes and a qualifying written examination. Read NY DEC's Brownfield Cleanup Program reporting section. Using that historical source note and the NY reporting material, make a question sheet distinguishing the old qualification record from current cleanup document review. Cite both sources; later changes and present-day New Jersey requirements are unverified, so do not determine anyone's licensure."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read EPA's Revitalization-Ready Guide chapter on a reuse plan. Draft an invented community meeting agenda with land-use goals, environmental constraints and decision questions; cite the guide and leave all project decisions open."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions",
+    "summary": "Brownfield jobs can be municipal, consulting or owner-side. A city coordinator may track a portfolio of sites, grants and public updates. A consultant may assemble site histories and agency submissions. A site manager may follow property access, investigation schedules and contractor handoffs. Ask what field visits involve, who supplies safety training and how technical reports are reviewed. Unexpected findings or an incomplete investigation can delay a reuse schedule even when a community has a clear vision.\n\nThe 2024 Consumers Park Brewery fact sheet illustrates what a site coordinator may need to track without personally performing technical work: possible underground storage tank removal, excavation and post-excavation sampling, planned in-situ groundwater treatment, soil vapor extraction, a site health and safety plan (HASP), and a community air monitoring plan (CAMP). The coordinator can record the document version, responsible qualified team, schedule and open questions, then hand technical findings to the planner. The historical plan does not prove these activities are complete or authorize a reader to carry them out.\n\nPlanning also contains distinct tracks. A local government planner may review development applications, interpret adopted plans and prepare material for a board. A regional or transportation planner may compare infrastructure, housing and land-use patterns across jurisdictions. A consulting or community planning team may assemble alternatives and document public priorities. Ask whether the job is current development review, long-range planning or community engagement; the stakeholders, deadlines and work products differ. Some meetings occur outside ordinary office hours, so ask how the employer handles the schedule.\n\nCompare the evidence you want to handle. A brownfield specialist may trace an investigation report and a cleanup condition for one property. A planner may compare zoning, connectivity, housing and community priorities across a neighborhood. Both can read maps and facilitate handoffs, and both need to explain uncertainty. Moving toward planning may require GIS, policy and public engagement experience; moving toward site coordination may require learning environmental reports and qualified-professional boundaries. Neither move makes the other role's approval authority automatic.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Site records",
+        "summary": "Track site history and investigation gaps.",
+        "interviewQuestions": [
+          "Who validates the report?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Land-use analysis",
+        "summary": "Compare local plans and access options.",
+        "interviewQuestions": [
+          "Who reviews the planning assumptions?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Constraint handoff",
+        "summary": "Record reviewers and site conditions.",
+        "interviewQuestions": [
+          "Who owns the site register?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Public input",
+        "summary": "Document community priorities and alternatives.",
+        "interviewQuestions": [
+          "How is feedback used?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Site coordination",
+        "summary": "Ask about travel and paid safety training.",
+        "interviewQuestions": [
+          "How much field time is expected?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Public meetings",
+        "summary": "Ask about evening meetings and review deadlines.",
+        "interviewQuestions": [
+          "How is meeting time scheduled?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Professional scope",
+        "summary": "Check which work requires certification.",
+        "interviewQuestions": [
+          "Who signs cleanup documents?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Planning credentials",
+        "summary": "Check state requirements and employer expectations.",
+        "interviewQuestions": [
+          "Which credentials are needed for assigned services?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews and approves this work?"
+    ],
+    "crossTrackNote": "A land-use concept does not certify cleanup or authorize construction.",
+    "offlinePrintHint": "Bring these questions to an employer conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read historical site and planning records",
+    "summary": "Choose one track and spend five minutes on this invented exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "NYSDEC 2024 Consumers Park Brewery fact sheet, pages 1–2",
+        "href": "https://extapps.dec.ny.gov/data/DecDocs/C224381/Fact%20Sheet.BCP.C224381.2024-11-04.Factsheet_RA_Start.pdf",
+        "note": "Read cleanup highlights, site description and proposed development."
+      },
+      {
+        "label": "NYSDEC 2021 960 Franklin Avenue rezoning notice",
+        "href": "https://dec.ny.gov/news/environmental-notice-bulletin/2021-09-22/seqr/kings-county-brooklyn-the-new-york-city-0",
+        "note": "Read the requested actions; the earlier application is distinct from the later proposal."
+      }
+    ],
+    "factSummary": "In invented training, director Morgan Lee approves the notes and assigned staff correct them. Historical records do not establish current site or zoning status or authorize work.",
+    "taskA": {
+      "title": "Track A · Prepare a site note",
+      "instruction": "From the 2024 fact sheet, identify the north and east site boundaries and the planned excavation depths for southern and northern areas. Calculate the difference in feet and name Lee as recipient. Identify two current site inputs needed before assessing a walking path, and explain why a historical work plan does not establish today's condition or approve access."
+    },
+    "taskB": {
+      "title": "Track B · Prepare a planning note",
+      "instruction": "From the 2021 notice identify two requested land-use actions, and from the 2024 fact sheet identify the proposed building. Give two current local inputs needed before evaluating a present land-use or access proposal. Distinguish Lee's approval of the note from assigned staff correcting it. Explain why the historical actions and later proposal do not establish current zoning or grant approval."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite the agency, document names and dates, page or section, and address or site ID.",
+      "Common: Identify two current missing inputs and preserve historical and authorization limits.",
+      "Track A: State north and east boundaries, planned depths and difference in feet, and name Morgan Lee as recipient.",
+      "Track A: Explain why the historical plan does not establish current conditions or approve access.",
+      "Track B: Identify two requested actions and the later proposed building; distinguish approval of the note from correction and state current-zoning and approval limits."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "NYSDEC's November 2024 Consumers Park Brewery Site fact sheet for C224381 lists Montgomery Street as the north boundary and Franklin Avenue as the east boundary on page 2. Page 1 describes planned excavation to 13 feet in the south and 20 feet in the north and hotspots, a difference of 7 feet. I would send the note to director Morgan Lee. A current route map and latest investigation results are needed; this historical plan does not prove present conditions or permit access.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "NYSDEC's September 22, 2021 Environmental Notice Bulletin for 960 Franklin Avenue describes a requested zoning map amendment and a zoning text amendment to establish a Mandatory Inclusionary Housing area. Its November 2024 Consumers Park Brewery fact sheet, page 2, separately describes a proposed seven-story residential building with affordable housing. Current zoning and local access plans are needed. Morgan Lee approves this note; assigned staff correct it. These historical records do not establish current zoning or grant approval."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Brownfield Redevelopment Specialists",
+        "href": "/en/career/jobs/brownfield-redevelopment-specialists-and-site-managers"
+      },
+      {
+        "label": "Urban Planners",
+        "href": "/en/career/jobs/urban-and-regional-planners"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher national median?",
+      "answer": "May 2025 medians are $141,900 for Managers, All Other and $89,320 for urban and regional planners. The manager category is broader than the named brownfield specialty; neither number predicts a local entry offer."
+    },
+    {
+      "id": "2",
+      "question": "Do the distributions overlap?",
+      "answer": "Yes. The planner 90th percentile is $134,490, above the broad manager 10th percentile of $74,300. These groups contain different duties and experience levels, so the figures do not establish a matched pay comparison."
+    },
+    {
+      "id": "3",
+      "question": "Are overtime and bonuses included?",
+      "answer": "OEWS measures straight-time gross employee wages and excludes overtime, shift differentials, self-employed workers and employer benefit costs. Certain production bonuses are included; nonproduction bonuses are excluded. Ask how the actual offer treats evening meetings, travel and any conditional bonus."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare offers and advancement?",
+      "answer": "Compare same-area roles at similar experience and responsibility, using hourly base times scheduled paid hours or written annual salary. List overtime, travel reimbursement, benefits and any bonus separately. Ask whether project size, public engagement, technical review, GIS depth or supervisory responsibility affects grade, raises or bonus review. Ask whether a trainee can trace site constraints or evaluate supervised options instead of only copying fields. Routine documentation matters; a title does not guarantee advancement."
+    },
+    {
+      "id": "5",
+      "question": "How do education and training affect five-year cash flow?",
+      "answer": "Add paid months times assumed gross monthly pay, then subtract net tuition, required fees and borrowing costs. Compare taxes, benefits and unpaid study separately. Verify paid internships and program costs before comparing the start dates."
+    },
+    {
+      "id": "6",
+      "question": "Does every planner need an engineering license?",
+      "answer": "No universal rule follows from a planning title. New Jersey’s 2001 amendment described professional-planner qualification rules at that time; current requirements have not been verified here. New York and Florida identify qualified professionals for specified cleanup documents. Ask the relevant board, agency and employer about the actual duties and document."
+    },
+    {
+      "id": "7",
+      "question": "Can AI do this work in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public document; this example does not establish that any employer uses the product. A summary may merge proposals from different years or invent an approval. Verify the source, date, applicant and decision; generated text cannot certify cleanup, change zoning or authorize site work."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET brownfield specialists",
+          "href": "https://www.onetonline.org/link/details/11-9199.11"
+        },
+        {
+          "label": "Broad manager wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.11"
+        },
+        {
+          "label": "O*NET urban and regional planners",
+          "href": "https://www.onetonline.org/link/details/19-3051.00"
+        },
+        {
+          "label": "Planner wages",
+          "href": "https://www.onetonline.org/link/localwages/19-3051.00"
+        },
+        {
+          "label": "BLS planner handbook",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/urban-and-regional-planners.htm"
+        },
+        {
+          "label": "BLS wage technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "planning",
+      "title": "Site records and planning authority",
+      "links": [
+        {
+          "label": "NYSDEC 2024 Consumers Park Brewery fact sheet",
+          "href": "https://extapps.dec.ny.gov/data/DecDocs/C224381/Fact%20Sheet.BCP.C224381.2024-11-04.Factsheet_RA_Start.pdf"
+        },
+        {
+          "label": "NYSDEC 2021 rezoning notice",
+          "href": "https://dec.ny.gov/news/environmental-notice-bulletin/2021-09-22/seqr/kings-county-brooklyn-the-new-york-city-0"
+        },
+        {
+          "label": "EPA Brownfields FAQ",
+          "href": "https://www.epa.gov/brownfields/frequently-asked-questions"
+        },
+        {
+          "label": "EPA Reuse Plan Guide",
+          "href": "https://www.epa.gov/land-revitalization/revitalization-ready-guide-chapter-4-reuse-plan"
+        },
+        {
+          "label": "New Jersey 2001 planner qualification amendment",
+          "href": "https://pub.njleg.gov/bills/2000/PL01/27_.HTM"
+        },
+        {
+          "label": "AICP certification",
+          "href": "https://www.planning.org/certification/"
+        },
+        {
+          "label": "New York DEC Brownfield Cleanup Program",
+          "href": "https://dec.ny.gov/environmental-protection/site-cleanup/brownfield-and-state-superfund-programs/brownfield"
+        },
+        {
+          "label": "Florida DEP contaminated site documents",
+          "href": "https://floridadep.gov/waste/district-business-support/content/documents-and-reports-contaminated-sites"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

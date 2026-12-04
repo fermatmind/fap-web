@@ -1,0 +1,614 @@
+{
+  "pairId": "facilities-managers-vs-property-real-estate-and-community-association-managers",
+  "locale": "en",
+  "title": "Facilities Managers vs. Property, Real Estate, and Community Association Managers: Who Clears the Repair and Who Answers to Residents?",
+  "description": "Separate building readiness from lease, owner and resident decisions. Compare U.S. pay, qualifications and a proposed service change.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A shared laundry room has one machine out of service. Somebody needs to verify the machine before it can come back. Somebody also needs to tell residents what service remains available. Facilities managers own the work-order side of the decision, coordinating trades and tracking evidence that the asset can be returned. Property, real estate and community association managers can own the lease or association side, tracking requests, owner commitments and spending against the management agreement. In the simulated case below the service notice is a proposal and the machine remains unavailable. If you want a day structured around asset condition, choose facilities. If you want to decide how a building's service affects owners and occupants, examine property operations, then check whether the actual duties include licensed transactions.",
+    "roleA": {
+      "badgeTitle": "Facilities Managers",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Facilities manager, building facilities manager",
+      "keywords": "Preventive maintenance, CMMS, service readiness, work orders"
+    },
+    "roleB": {
+      "badgeTitle": "Property, Real Estate, and Community Association Managers",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Property manager, community association manager",
+      "keywords": "Resident service, leases, operating budget, owner reporting"
+    },
+    "interviewBoundaryTitle": "Two questions to test the job description",
+    "interviewBoundaryQuestions": [
+      "Who can confirm service readiness after an inspection, and who releases the building or equipment to users?",
+      "Would I be arranging maintenance, applying association policies or negotiating leases and collecting rent for someone else?"
+    ],
+    "riasecBoundaryNote": "The Holland labels show the top three dimensions of the active FermatMind interest vectors. Facilities ranks Enterprising and Conventional jointly highest in the active vector, with Realistic third. Property management ranks Enterprising, Conventional and Social. Use the badges to decide which tasks to explore. Assess skills, qualifications, and delegated responsibility separately."
+  },
+  "topology": {
+    "title": "How an asset problem becomes an occupant decision",
+    "summary": "A site team produces an evidence-backed status. A property team takes that status into the relationship with residents, the owner or the association. The outputs can be prepared in parallel and have different release conditions.",
+    "ariaLabel": "Facilities Managers and Property, Real Estate, and Community Association Managers work sequence and transfer points",
+    "leftZoneTitle": "Facilities Managers",
+    "leftSteps": [
+      {
+        "title": "Log the service problem",
+        "detail": "Identify the asset, affected room, evidence and qualified party responsible for inspection."
+      },
+      {
+        "title": "Coordinate restoration",
+        "detail": "Track the work history and check what remains available during the outage."
+      },
+      {
+        "title": "Verify site status",
+        "detail": "Send the signed technical conclusion or identify the remaining hold."
+      }
+    ],
+    "centerZoneTitle": "Service status and management authority",
+    "upperBridge": {
+      "title": "Send the service limit",
+      "line1": "Supply the unavailable asset and next update time.",
+      "line2": "State whether inspection or release is still pending."
+    },
+    "lowerBridge": {
+      "title": "Send the occupant decision",
+      "line1": "Share authorized service arrangements and reporting commitments.",
+      "line2": "Escalate lease or board exceptions separately."
+    },
+    "rightZoneTitle": "Property, Real Estate, and Community Association Managers",
+    "rightSteps": [
+      {
+        "title": "Read the agreement",
+        "detail": "Identify who controls the affected service and any proposed spending or communication."
+      },
+      {
+        "title": "Prepare a response",
+        "detail": "Use verified site status to set a specific expectation for occupants."
+      },
+      {
+        "title": "Close the service record",
+        "detail": "Update the owner and replace the temporary notice once the release is confirmed."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "A building has both an asset ledger and a management agreement",
+    "summary": "The same maintenance call can demand two forms of judgment. Compare whose questions you answer, which records you maintain and which obligations carry over when the repair team goes home.",
+    "roleAColumn": "Facilities Managers",
+    "roleBColumn": "Property, Real Estate, and Community Association Managers",
+    "expandButtonLabel": "Show Entry and credentials, Career movement, Promotion evidence",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "axis-1",
+        "dimension": "Main deliverable",
+        "roleA": "A service status tied to a named asset, work order and acceptance check. A manager can show what was verified, whether a qualified trade still needs to act and what can be handed to operations.",
+        "roleB": "An occupant and owner record showing service obligations, approvals, communication and any follow-up. A community association manager may also prepare documented items for board decisions or budget discussion.",
+        "defaultVisible": true
+      },
+      {
+        "id": "axis-2",
+        "dimension": "Employers and operating cycle",
+        "roleA": "A campus, hospital site or corporate facility can tie maintenance to its own operating schedule. Preventive maintenance, renewals, quoted work and emergency calls pull on the same staffing plan. Ask which buildings the advertised position covers.",
+        "roleB": "An ownership group, property services firm or association may set the job around resident service, vacancies, budgets, meetings or contract renewal. Identify whether the role supports rentals, a commercial portfolio, an association or a mix before you compare offers.",
+        "defaultVisible": true
+      },
+      {
+        "id": "axis-3",
+        "dimension": "Tools and records",
+        "roleA": "A computerized maintenance management system, or CMMS, links the work order to equipment history and preventive maintenance. A handoff also needs proof from the party assigned to confirm service readiness. A closed status by itself cannot show what was checked.",
+        "roleB": "A lease or management agreement, rent roll, reserve budget, board minutes and service notice capture different decisions. A rent roll records financial occupancy facts. A board minute provides a record of a decision. An approved notice tells occupants what they can use and when to expect an update.",
+        "defaultVisible": true
+      },
+      {
+        "id": "axis-4",
+        "dimension": "Who says yes",
+        "roleA": "Facilities makes repair scope and readiness visible within delegated limits. When a trade, safety role or building owner must sign, the manager assembles their evidence. Contracting authority and technical verification can rest with separate people.",
+        "roleB": "Property management can recommend expenditure, communicate approved policy or coordinate services. Authority to negotiate leases, collect rent, commit funds and take board actions can rest in separate places. Verify the delegations that accompany the management contract.",
+        "defaultVisible": true
+      },
+      {
+        "id": "axis-5",
+        "dimension": "Work environment and tradeoffs",
+        "roleA": "Site rounds and contractor coordination can interrupt scheduled work. A planned maintenance window can displace your evening even when the management role is mostly office-based. Check travel between buildings, after-hours rotation and whether an on-site lead handles the first response.",
+        "roleB": "Resident complaints and owner requests can arrive together. An association meeting may fall after hours, and a disputed expense may take several rounds of explanation. Ask who fields escalated conversations and whether you're expected to manage several properties at once.",
+        "defaultVisible": true
+      },
+      {
+        "id": "axis-6",
+        "dimension": "Entry and credentials",
+        "roleA": "Work-order coordination, building operations support or vendor closeout can build evidence before a manager role. A degree can fit many job specifications, and experience with maintenance budgets and acceptance records helps you show what the education enables.",
+        "roleB": "Leasing administration, resident-service work and association support build distinct experience. A role with regulated leasing activity can require state authority before you perform it. Check whether the role is supervised and whether the employer pays for preparation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "axis-7",
+        "dimension": "Career movement",
+        "roleA": "A property employee can use complaint trends and contract experience to enter maintenance coordination. Develop an asset register, an inspection handoff and a clear way to show what actually returned to service.",
+        "roleB": "A facilities coordinator can use contractor and repair records to enter property operations. Add knowledge of lease responsibility, notices and the way an owner or board approves recurring costs.",
+        "defaultVisible": false
+      },
+      {
+        "id": "axis-8",
+        "dimension": "Promotion evidence",
+        "roleA": "Show how you connected repeat faults, preventive work, staffing and multiyear replacement decisions. A portfolio job that owns annual operating plans differs from a single site focused on work orders.",
+        "roleB": "Show that you can present resident impact, service cost and outstanding decisions together. Managing a larger portfolio adds reporting and approval lines. Ask what changes before the next grade is earned.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The laundry room service note",
+    "summary": "The mechanical condition of one machine and the information users receive need separate evidence. The same service change can be communicated before a repair is complete if the notice is authorized and explicit.",
+    "triggerLabel": "Simulated handoff: ",
+    "triggerBody": "At 09:30 local, simulated service packet LR-7 v3 records one of two machines unavailable. Machine B remains available. A 13:00 status update is proposed in the tenant notice. Inspection of Machine A is pending and there is no clearance or authorized notice.",
+    "triggerCaveat": "One of two refers to machines in this room. It does not describe portfolio availability. The next update would report a status even if service stays limited.",
+    "rows": [
+      {
+        "stage": "Document building service",
+        "roleLabel": "Facilities Managers",
+        "tone": "roleA",
+        "verifiedFacts": "Version LR-7 v3 records Machine A unavailable and Machine B available at 09:30.",
+        "openGaps": "Inspection outcome and readiness approval for A remain unknown.",
+        "actionAndApproval": "The facilities manager requests a check from the qualified technician. The site operations lead approves any return after receiving documented evidence."
+      },
+      {
+        "stage": "Prepare resident communication",
+        "roleLabel": "Property, Real Estate, and Community Association Managers",
+        "tone": "roleB",
+        "verifiedFacts": "The packet supports a draft describing one available machine and a proposed 13:00 update.",
+        "openGaps": "The notice is pending and no reopening time is approved.",
+        "actionAndApproval": "The property manager prepares the notice. The property director approves the notice, and the resident-services coordinator posts the approved text."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Conditions for updating the record",
+    "recoveryAcceptanceCriteria": "Maintain the recorded status until the site operations lead accepts the technician’s documented check. A notice can describe the current restriction if the property director authorizes it. Update the service ticket and replace the notice when a new status is verified.",
+    "defenseLayerNote": "An owner request for faster resolution does not supply inspection evidence or transfer technical acceptance authority."
+  },
+  "payAndCerts": {
+    "title": "Pay for technical and property responsibilities",
+    "summary": "Compare what the job is expected to own alongside what the offer pays. A similar regional job title can hide a different asset count or leasing obligation.",
+    "salaryHeading": "May 2025 employee wages and what your offer includes",
+    "salaryBody": "The facilities median exceeds the property occupation’s 75th percentile nationally, yet the property 90th percentile sits just above the facilities 75th. There is room for individual offers to differ from the median ranking. In order from the 10th, 25th, 50th, 75th to 90th percentile, Facilities Managers show $64,480, $82,020, $106,660, $138,870, $176,120. Property, Real Estate, and Community Association Managers show $41,010, $50,720, $69,990, $97,910, $139,680. These are May 2025 BLS OEWS annual USD straight-time wage estimates for covered employees. The two detailed SOC rows share the same release, geography and annual units. You can subtract matched estimates to describe those national distributions. A national difference cannot predict a local offer or establish a promotion premium. Same-release state median examples in the same role order are $118,620 and $77,030 in California and $131,350 and $99,390 in New York. OEWS excludes the self-employed, overtime premiums, and employer benefit costs.\n\nFacilities pay may combine base salary with a documented duty premium or performance bonus. Property compensation can combine base pay with separately defined leasing or occupancy incentives, where the job and state authority allow the activity. Look for whether housing, travel between locations or after-hours coverage carries a written term. Independent management fees are business receipts. Keep them distinct from wage income, and account separately for insurance and unpaid administrative time.\n\nPlace guaranteed salary, eligible cash incentives, retirement contribution and work expenses into separate categories. Record net tuition or certification fees and any paid study time. Compare year-one cash and a year-five path only after stating the expected first held role, promotion conditions and how much time you'll spend on required training.",
+    "certs": [
+      {
+        "name": "Certified Facility Manager",
+        "officialScope": "IFMA offers the CFM as a professional certification with experience requirements and a competency exam.",
+        "workplaceBoundary": "It can show facility management knowledge. Delegation to sign a technical acceptance or act for the building owner depends on the position and contract.",
+        "verificationTips": "Read the current eligibility requirements and identify where the employer uses the certification in its hiring or classification.",
+        "officialLinks": [
+          {
+            "label": "IFMA CFM",
+            "href": "https://www.ifma.org/credentials/certified-facility-manager-cfm/"
+          }
+        ]
+      },
+      {
+        "name": "California real estate broker activities",
+        "officialScope": "California DRE identifies leasing, negotiating leases and collecting rent for another for compensation or in expectation of it within the broker definition. The statute excludes a resident manager of an apartment building, complex or court and that manager's employees from this provision. Other exclusions have separately stated conditions.",
+        "workplaceBoundary": "Coordinating repairs alone is different from negotiating a lease for the owner. Check which person or entity acts for whom, the permitted duties and any exception before accepting regulated work.",
+        "verificationTips": "Read the current DRE law and verify the actual activities, employment relationship, supervision and brokerage authority.",
+        "officialLinks": [
+          {
+            "label": "DRE 2026 Real Estate Law, broker definition and exclusions",
+            "href": "https://www.dre.ca.gov/files/pdf/relaw/2026/relaw.pdf#page=13",
+            "note": "Business and Professions Code §§ 10131(b) and 10131.01."
+          }
+        ]
+      },
+      {
+        "name": "New York Article 12-A",
+        "officialScope": "New York DOS describes negotiating rentals or collecting rents for another and for a fee as generally subject to real estate broker licensing. Article 12-A requires licenses for covered brokers and salespersons. Its exceptions depend on the activity and employment relationship.",
+        "workplaceBoundary": "A maintenance ticket alone does not place someone in a brokerage role. For an opening with leasing or collection duties, identify the license category, who holds it and what the employee can perform under it.",
+        "verificationTips": "Read the DOS broker FAQ alongside Article 12-A and check the employing relationship. Confirm any claimed exception with DOS.",
+        "officialLinks": [
+          {
+            "label": "New York DOS Article 12-A",
+            "href": "https://dos.ny.gov/system/files/documents/2025/05/real-estate-license-law_02.2025-eff-07.2025.pdf#page=3",
+            "note": "Definitions and license requirement, §§ 440 and 440-a."
+          },
+          {
+            "label": "New York DOS broker FAQ",
+            "href": "https://dos.ny.gov/real-estate-broker-frequently-asked-questions"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Pin down the responsibilities behind the offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Number of assets",
+        "question": "Which sites and work classes count toward my assignment, and who owns overdue inspections?"
+      },
+      {
+        "label": "Management agreement",
+        "question": "Who decides what property services the team can promise, and how is delegated spending recorded?"
+      },
+      {
+        "label": "Accessible promotion",
+        "question": "What evidence is required to move from coordination to ownership of a budget or regulated responsibility?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Prove a transferable skill, then choose the working conditions",
+    "summary": "A service ticket can show that you can think in evidence. A separate conversation about your availability tells you if the workplace would be sustainable.",
+    "skillsHeading": "Work samples you can show",
+    "conditionsHeading": "Conditions you would actually accept",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Show a maintenance handoff",
+        "summary": "Use a dated work order and a status statement that keeps the technical evidence visible.",
+        "interviewQuestions": [
+          "Who checks the work log when a contractor says the job is done?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Show communication under a service limit",
+        "summary": "Draft a resident note and link each promise to an authorized decision.",
+        "interviewQuestions": [
+          "What commitments may I put in a notice without returning to a supervisor?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Explain a budget approval",
+        "summary": "Sketch who can recommend and who can commit a cost under a sample policy.",
+        "interviewQuestions": [
+          "What goes straight to management and what must reach the owner or board?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Site coverage",
+        "summary": "Decide how far you will travel between work sites and which off-hours checks you can share.",
+        "interviewQuestions": [
+          "Who is first on call on a weekend?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Resident conflict",
+        "summary": "Decide how much tenant or association-facing work you want to carry through resolution.",
+        "interviewQuestions": [
+          "Who handles a dispute over a promised service or an announced fee?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Calendar flexibility",
+        "summary": "Check how shutdown scheduling, open meetings and response deadlines interact.",
+        "interviewQuestions": [
+          "Which evening obligations may be rotated or covered by another person?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who can confirm service readiness after an inspection, and who releases the building or equipment to users?",
+      "Would I be arranging maintenance, applying association policies or negotiating leases and collecting rent for someone else?"
+    ],
+    "crossTrackNote": "Record what you can demonstrate and what schedule or working conditions you would accept in two columns. A strong example in one column never fills a gap in the other.",
+    "offlinePrintHint": "Print either list or copy it into your own notes. Keep your evidence and the question you will ask alongside each item."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Write one side of a laundry-room handoff",
+    "summary": "Choose one track for five minutes. Read the packet, write the requested note, then compare it with the four checks for your track. Work entirely on paper or in a local text file.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public document: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Offline case inputs: ",
+    "factSummary": "The public HUD management review organizes property operations and maintenance as review areas. The simulated packet below gives the evidence for this exercise. Keep the occupation decision and the form's context separate.\n\nLR-7 v3, 09:30 local. One of two laundry machines is unavailable. Machine A is out of service with the technical check pending. Machine B remains available. The tenant notice proposes a status update at 13:00 local. No notice or reopening has been approved.\n\nThe qualified technician checks Machine A. The facilities manager coordinates and records the check, and the site operations lead may authorize return if the evidence supports it. The property director approves any notice, and the resident-services coordinator posts only the approved version.",
+    "publicLinks": [
+      {
+        "label": "HUD Management Review for Multifamily Housing Projects",
+        "href": "https://www.hud.gov/sites/documents/9834.pdf#page=11",
+        "note": "HUD-9834 (06/2016), Part C, Maintenance. Use the maintenance review section as an example of distinguishing records from status."
+      }
+    ],
+    "taskA": {
+      "title": "Prepare an asset status note",
+      "instruction": "Use the packet ID, status time and both machines. Say what evidence is required and who performs and authorizes the next action."
+    },
+    "taskB": {
+      "title": "Draft a tenant service note",
+      "instruction": "Write a proposed update that occupants could understand. State the available machine, distinguish a status update from an approved reopening, and record who authorizes and posts."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Use LR-7 v3 and 09:30 local; state one unavailable machine of two.",
+      "Common: Keep the technical check and reopening pending; Machine B remains available.",
+      "Track A: Name the qualified technician as checker and the site operations lead as approver.",
+      "Track A: Keep the facilities manager with the work-order record and preserve the hold for A.",
+      "Track B: Keep the notice in draft and identify 13:00 local as proposed update time.",
+      "Track B: Name the property director as approver and the resident-services coordinator as poster."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "LR-7 v3 at 09:30 local shows one of two laundry machines unavailable. Hold Machine A with the technical check still pending. Machine B remains available. I would coordinate the qualified technician’s check and record the result on the work order. The site operations lead decides whether A may return after reviewing evidence that it passes. Until that decision, the work order and any shared status should continue to show the hold.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Draft for review, LR-7 v3 at 09:30 local: One of our two laundry machines is unavailable. Machine B is available. Machine A is still awaiting a technical check and approval to return. We propose to update the service status at 13:00 local. The proposed time is for an update only. The property director approves any notice. The resident-services coordinator posts the authorized version after approval."
+  },
+  "tools": {
+    "title": "Choose the next step that fits your decision",
+    "summary": "Choose the next step based on the work you want. Compare another operations role if you enjoy acceptance decisions, or write down the service and authority questions you would take to a property interview.",
+    "profileLinksLabel": "Read the full occupational profiles",
+    "profileLinks": [
+      {
+        "label": "Facilities Managers",
+        "href": "/en/career/jobs/facilities-managers"
+      },
+      {
+        "label": "Property, Real Estate, and Community Association Managers",
+        "href": "/en/career/jobs/property-real-estate-and-community-association-managers"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "accent",
+        "title": "Holland Career Interest Test",
+        "description": "Explore which activities hold your interest across six dimensions.",
+        "purposeHint": "Use it when both job titles still sound equally appealing.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-test",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Career Test",
+        "description": "Compare work activities, work styles and working conditions.",
+        "purposeHint": "Use it when you have a direction and need to check the working conditions.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two occupations",
+        "tone": "roleA",
+        "title": "Compare other careers",
+        "description": "Put another pair of occupations side by side.",
+        "purposeHint": "Use it when a third role looks like a better bridge from your current work.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Personal worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Organize the evidence you gathered as interview questions and next actions.",
+        "purposeHint": "Use it when you know what to investigate and want a record to take with you.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "question-1",
+      "question": "How should I compare facilities and property management pay packages?",
+      "answer": "List base salary and every written premium or incentive. A site offer may bundle on-call coverage into salary. A property offer may pay on a leasing milestone or an owner contract. Ask when either item actually earns cash. Compare the grade behind the title: assets and acceptance responsibility on one side, portfolio scope, delegated spending and regulated activities on the other. Ticket forwarding or notice copying gives little evidence of advancement. In the same commuting zone, count staffed sites, calls, meetings and guaranteed pay over equal weeks. Run a separate scenario for canceled leasing milestones or unplanned callouts."
+    },
+    {
+      "id": "question-2",
+      "question": "Can a building owner combine the two jobs?",
+      "answer": "A small portfolio can assign both types of work to one person. Check whether the role keeps maintenance vendors, occupant communications, delegated spending and any covered brokerage duties under separately named authorities. A combined title tells you little about that split."
+    },
+    {
+      "id": "question-3",
+      "question": "What belongs in a maintenance closeout?",
+      "answer": "Look for the reported condition, service evidence, reviewer and any unresolved work. A closed service record supports a bounded statement about an asset. A property notice still needs review for what it says and when it will be sent."
+    },
+    {
+      "id": "question-4",
+      "question": "What changes across apartment and community association roles?",
+      "answer": "An apartment role may be organized around residents and leases. An association role may answer to a board and work within a different budget process. Ask who approves communications, what records are in scope and which actions the job is delegated to take."
+    },
+    {
+      "id": "question-5",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A CMMS can surface repeat tickets, and approved tools can assist with a draft service notice. An employee still checks the asset record, resolves disputed dates or lease obligations, and obtains the right approval to send the notice. A generated summary cannot do the technician’s inspection."
+    },
+    {
+      "id": "question-6",
+      "question": "Which role has more contact with occupants?",
+      "answer": "Property roles handling resident services give you direct conversations about policy, delays and complaints. A facilities role can also have occupant contact through building rounds or maintenance coordination. For a mixed opening, trace one past request from the front line through approval to see where you actually spend time."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "tasks",
+      "title": "Occupational tasks and pathways",
+      "links": [
+        {
+          "label": "Facilities Managers",
+          "href": "https://www.onetonline.org/link/summary/11-3013.00#Tasks",
+          "note": "Tasks, Job Titles, and Job Zone."
+        },
+        {
+          "label": "Property, Real Estate, and Community Association Managers",
+          "href": "https://www.onetonline.org/link/summary/11-9141.00#Tasks",
+          "note": "Tasks, Job Titles, and Job Zone."
+        },
+        {
+          "label": "BLS Employment Projections, Table 1.2",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Detailed occupation rows for typical entry preparation."
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 employee wage tables",
+      "links": [
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey concepts, earnings and population."
+        },
+        {
+          "label": "Facilities Managers, United States",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.00",
+          "note": "Annual wages table, area shown."
+        },
+        {
+          "label": "Facilities Managers, California",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.00?st=CA",
+          "note": "Annual wages table, area shown."
+        },
+        {
+          "label": "Facilities Managers, New York",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.00?st=NY",
+          "note": "Annual wages table, area shown."
+        },
+        {
+          "label": "Property, Real Estate, and Community Association Managers, United States",
+          "href": "https://www.onetonline.org/link/localwages/11-9141.00",
+          "note": "Annual wages table, area shown."
+        },
+        {
+          "label": "Property, Real Estate, and Community Association Managers, California",
+          "href": "https://www.onetonline.org/link/localwages/11-9141.00?st=CA",
+          "note": "Annual wages table, area shown."
+        },
+        {
+          "label": "Property, Real Estate, and Community Association Managers, New York",
+          "href": "https://www.onetonline.org/link/localwages/11-9141.00?st=NY",
+          "note": "Annual wages table, area shown."
+        }
+      ]
+    },
+    {
+      "id": "official",
+      "title": "Official practice and credential references",
+      "links": [
+        {
+          "label": "HUD management review",
+          "href": "https://www.hud.gov/sites/documents/9834.pdf#page=11",
+          "note": "Maintenance and management review sections."
+        },
+        {
+          "label": "California 2026 real estate law",
+          "href": "https://www.dre.ca.gov/files/pdf/relaw/2026/relaw.pdf",
+          "note": "B&P §§ 10131(b), 10131.01."
+        },
+        {
+          "label": "NY Article 12-A",
+          "href": "https://dos.ny.gov/system/files/documents/2025/05/real-estate-license-law_02.2025-eff-07.2025.pdf",
+          "note": "§§ 440 and 440-a, pp. 3–5."
+        },
+        {
+          "label": "NY broker FAQ",
+          "href": "https://dos.ny.gov/real-estate-broker-frequently-asked-questions",
+          "note": "Identified covered activities for another and for a fee."
+        },
+        {
+          "label": "IFMA CFM",
+          "href": "https://www.ifma.org/credentials/certified-facility-manager-cfm/",
+          "note": "Requirements and exam overview."
+        },
+        {
+          "label": "IFMA candidate handbook",
+          "href": "https://www.ifma.org/media/cp1jq2pm/cfm_handbook_rev-01-2026.pdf#page=5",
+          "note": "January 2026 eligibility."
+        },
+        {
+          "label": "BLS property managers handbook",
+          "href": "https://www.bls.gov/ooh/management/property-real-estate-and-community-association-managers.htm",
+          "note": "Preparation and work setting."
+        },
+        {
+          "label": "BLS facilities preparation",
+          "href": "https://www.bls.gov/ooh/management/administrative-services-managers.htm",
+          "note": "Education, related experience and work environment."
+        },
+        {
+          "label": "U.S. DOL overtime pay",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay",
+          "note": "Overtime for covered nonexempt employees."
+        },
+        {
+          "label": "DOE building operations and maintenance guide",
+          "href": "https://www.energy.gov/cmei/femp/articles/operations-and-maintenance-best-practices-guide-achieving-operational-efficiency",
+          "note": "Federal facilities O&M guide; reference for maintenance and CMMS."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Optional portfolio plan",
+    "title": "Two documentation portfolios for building work",
+    "summary": "Build small paper artifacts using the official sources below. Invent the data for every record and label it as simulated.",
+    "tracks": [
+      {
+        "id": "practice-a",
+        "title": "Facilities service portfolio",
+        "badge": "Facilities Managers",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Using the maintenance section of the HUD review as a source, make a five-item asset register. Give each asset an ID, evidence field and separate owner."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the BLS facilities tasks. Sketch a one-month preventive calendar for three assets with review milestones. Check that each scheduled line points to your asset register."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write an acceptance record for a simulated repair, with three observable checks and one deferred item. Have a reader distinguish the preparer, checker and approver."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Roll six simulated tickets into a service memo. Show the denominator, date range, reopened cases and owner of the next review."
+          }
+        ]
+      },
+      {
+        "id": "practice-b",
+        "title": "Property service portfolio",
+        "badge": "Property, Real Estate, and Community Association Managers",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the HUD review to separate three operational topics. Draft a management agenda whose evidence column tells the reader exactly what to bring."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a simulated quarterly service budget showing approved amounts, commitments and variance. The total must reconcile across four lines and identify who could approve an exception."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the two state regulators’ descriptions to classify six hypothetical activities by role and unresolved conditions. Include a citation and state for each decision."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a one-page owner report with two resolved service commitments and two still awaiting action. Check that every resident promise has a corresponding authorized record."
+          }
+        ]
+      }
+    ]
+  }
+}

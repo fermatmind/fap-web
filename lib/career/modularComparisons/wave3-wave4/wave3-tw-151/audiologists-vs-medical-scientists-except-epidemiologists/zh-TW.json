@@ -1,0 +1,573 @@
+{
+  "pairId": "audiologists-vs-medical-scientists-except-epidemiologists",
+  "locale": "zh-TW",
+  "title": "聽力師 vs 生醫研究人員：想交個別聽力評量，還是做可核對的研究結論？",
+  "description": "用臺灣聽力服務和公開領證統計比較聽力師、生醫研究。查聽力師執業、IRB、臨床和公開資料分工、聘用及薪資口徑。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "診間問一份聽力紀錄能不能交回醫師，研究會議卻問十年之間多了多少名持證者。你想依法完成一個人的聽力評量，還是追一份公開統計的分母，寫出可檢驗的研究結論？臺灣的聽力師在核准場域工作，依規定辦理評量及紀錄；生醫研究人員可做研究設計、資料方法和分析。兩者都可能在醫院工作，判讀資料的目的、資格與審查各異。",
+    "roleA": {
+      "badgeTitle": "聽力師",
+      "riasecLabel": "何倫 ISR",
+      "aliases": "醫院聽力師、耳鼻喉科聽力師、聽力所聽力師",
+      "keywords": "純音聽力圖、聽力計、醫師照會、執業執照"
+    },
+    "roleB": {
+      "badgeTitle": "生醫研究人員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "生醫研究助理、醫學研究人員、博士後研究",
+      "keywords": "研究主持人、IRB、領證人口、分母與研究設計"
+    },
+    "interviewBoundaryTitle": "從你會對誰負責開始讀職缺",
+    "interviewBoundaryQuestions": [
+      "我負責什麼類型的聽力評量，照會和醫囑怎麼確認？正式紀錄由誰親自製作和簽章？",
+      "這份工要我做統計方法、文獻或資料整理？誰擬計畫、誰核資料權限與研究結論？"
+    ],
+    "riasecBoundaryNote": "何倫代碼可用來整理你對探究、助人、實作或資料整理的興趣。聽力師須有相應資格和執業執照，研究工作仍按聘用及審查程序分派。"
+  },
+  "topology": {
+    "title": "從聽力資料看清兩條責任線",
+    "summary": "臨床紀錄說明個案接受的服務。研究資料的目標是回答可檢驗的問題，必須分清用途、分母和來源。",
+    "ariaLabel": "個案聽力評量與生醫研究設計的交接路徑",
+    "leftZoneTitle": "聽力師",
+    "leftSteps": [
+      {
+        "title": "核照會、醫囑及服務範圍",
+        "detail": "先知道在什麼機構、依什麼照會或醫囑進入。聽力師依法判斷哪些工作在自己的業務範圍。"
+      },
+      {
+        "title": "完成相應聽力評量",
+        "detail": "純音聽力圖或其他檢查輸出與服務條件一起保存。依實際結果與分工交接，不把服務資料拿去作其他用途。"
+      },
+      {
+        "title": "親製紀錄並依法簽章",
+        "detail": "紀錄包括適用的醫師照會、醫囑或轉介等欄位，簽名或蓋章，並加上業務日期。核准場域內用權限傳遞。"
+      }
+    ],
+    "centerZoneTitle": "共同主題：聽力服務證據",
+    "upperBridge": {
+      "title": "能交換的資料",
+      "line1": "在適當權限內使用必要交接欄。",
+      "line2": "公開彙整資料也要辨認定義。"
+    },
+    "lowerBridge": {
+      "title": "輸出各自留",
+      "line1": "臨床依資格簽章，研究依審查走。",
+      "line2": "同一數值不同用途分開說明。"
+    },
+    "rightZoneTitle": "生醫研究人員",
+    "rightSteps": [
+      {
+        "title": "把問題限定到研究範圍",
+        "detail": "確定要比的是領證人口、服務接觸或研究的目標族群；公開彙整資料和可辨識個人資料有不同規則。"
+      },
+      {
+        "title": "寫對照和適用審查",
+        "detail": "研究主持人擬問題、來源、樣本界線和方法。涉及人體研究時查倫理審查或主管機關公告例外，依機構程序確認。"
+      },
+      {
+        "title": "交可追溯的研究報告",
+        "detail": "列統計期間、單位、分母與未知。若不同資料無法互比，就留原欄並調整結論的範圍。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "一份個別評量和一份研究計畫怎麼分",
+    "summary": "在臺灣醫院、聽力所與研究機構找職缺時，看最早需要對照的資料、最後交出去的成果，以及不能由你自行決定的部分。",
+    "roleAColumn": "聽力師",
+    "roleBColumn": "生醫研究人員",
+    "expandButtonLabel": "展開 3 項",
+    "collapseButtonLabel": "收合進階對照",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "核心交付",
+        "roleA": "交個案的聽力評量、適用的輔具或聽能復健評量與專業紀錄。照會、適用醫囑及聽力師自己的紀錄，服務端都有對應的內容。",
+        "roleB": "交研究問題、計畫及可重做的資料定義或分析報告。用公開統計做題目時，也要說清目標、分母和能否從行政統計推回疾病問題。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具與材料",
+        "roleA": "聽力計、純音聽力圖、檢查環境及醫師照會是醫院聽力業務的材料。不同服務使用的聽力檢查與正式紀錄依該場域規定。",
+        "roleB": "公開統計表、資料字典、研究計畫、倫理文件和計算腳本；分析人可用 R 等工具記欄位、計算與例外。處理輸出時要明確標時間與來源。",
+        "defaultVisible": true
+      },
+      {
+        "id": "sites",
+        "dimension": "在地雇主及場域",
+        "roleA": "臺大醫院耳鼻喉部聽力檢查室的文件列純音、語音及兒童聲場等檢查。長庚的聘用樣本可見定期契約和編制職，聽力所另按核准條件執業。",
+        "roleB": "中研院生醫所可見研究人員、博士後、助理以及分析職。醫院也有研究及倫理分工，聘用樣本要查研究主持、協作分析或專案管理要求。",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "個別服務可能要依溝通能力及年齡調整安排，感受上需要耐心與專注，還有逐案記錄與協作。若只喜歡做資料、不想長期接觸個案，先查門診比例。",
+        "roleB": "研究要處理時間跨度長、沒有結論或回應審查的情況，表頭與樣本版本可能重查。若希望每天有明確服務結果，研究的回饋速度可能較不合。",
+        "defaultVisible": true
+      },
+      {
+        "id": "school",
+        "dimension": "學歷及轉職界線",
+        "roleA": "要報考聽力師須符合聽力學相關學歷及實習，再走考試、領證與登記。原先會做影音或擅長數理，都不能替代法定臨床資格。",
+        "roleB": "生醫、公共衛生、統計等背景可查學研助理或分析職；研究與博士後職級依各別學歷、成果及能力評估。研究聘用不是聽力師資格。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "簽章、審查與資料權",
+        "roleA": "聽力師依法執行業務，並親自製作及簽章紀錄，對個案資料有保密責任。正式資料能否提供其他用途要依權限核對。",
+        "roleB": "研究主持人擬計畫，研究倫理審查委員會（IRB）按適用規範審查。資料保管者及機構確認資料能否使用，研究者不得自行把個別紀錄納入研究。",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "工作週期及後續方向",
+        "roleA": "門診、聽力所或其他核准場域的排班、檢查類型及個案追蹤不同。走兒童或輔具服務要看培訓與角色分工，開業另查法定條件。",
+        "roleB": "可做學術研究、公開資料分析或研究協調等工作，時間可跟計畫或聘期走。想延伸至資料管理或跨部門協作，要說清資料治理和統計成果。",
+        "defaultVisible": false
+      },
+      {
+        "id": "overlap",
+        "dimension": "同一個醫院也有不同角色",
+        "roleA": "若聽力師參與研究，照會、執業及臨床紀錄仍按規定；研究協作要另外查計畫及資料授權。",
+        "roleB": "本頁的生醫研究人員以醫學與生醫研究為範圍，可與臨床團隊合作，並依計畫分工。若主要研究疾病或健康結果在人群中的分布及其影響因素，則另看流行病學家的職涯方向。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "院內服務報告能不能接成研究？",
+    "summary": "臺灣醫院的情境模擬。只談欄位、權限及公開彙整資料；無個案資料、實作評量或研究招募。",
+    "triggerLabel": "情境：",
+    "triggerBody": "門診要先整理尚待覆核的聽力紀錄。研究同仁提出用公開領證數比較，另外詢問院內個別紀錄能否納入。",
+    "triggerCaveat": "季報和個案照護有不同用途。情境中授權主管可確認工作卡可交，個別臨床紀錄由實際執業者處理；人體研究依正式審查與資料權。",
+    "rows": [
+      {
+        "stage": "辨認臨床紀錄狀態",
+        "roleLabel": "聽力師",
+        "tone": "roleA",
+        "verifiedFacts": "簽章和照會相關欄位可依權限查，部分列仍未完成。",
+        "openGaps": "待查原因、實際服務情形和正式簽章者。",
+        "actionAndApproval": "受權承辦只列待查，交原合格聽力師處理。臨床主管確認工作卡後再交授權同仁。"
+      },
+      {
+        "stage": "確認研究資料分界",
+        "roleLabel": "生醫研究人員",
+        "tone": "roleB",
+        "verifiedFacts": "衛福部已有公開領證統計，可以核年份和分類。",
+        "openGaps": "個別紀錄能否取得，目的、審查與資料使用條件尚未確定。",
+        "actionAndApproval": "研究主持人先把公開統計與擬議的個別資料分開；正式研究由相應程序確認，主管核可公開報告範圍。"
+      },
+      {
+        "stage": "交回兩種成果",
+        "roleLabel": "生醫研究人員",
+        "tone": "roleB",
+        "verifiedFacts": "彙整表只有計算與報告摘要，未載可識別個人資料。",
+        "openGaps": "領證規則及年代間變化是否影響比較。",
+        "actionAndApproval": "承辦依受權內容遞交，留下原表、改動和下一步責任。未查的個別資料維持封存。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交接的驗收條件",
+    "recoveryAcceptanceCriteria": "臨床卡需辨認照會、簽章與未處理狀態，交合格聽力師確認。公開研究卡要列年份、領證定義與分母，非公開資料則等權責機構確認後再討論。",
+    "defenseLayerNote": "任何會議投影片都要說清來自哪種資料。照護紀錄、公開彙總與可能的研究材料分開保存與使用。"
+  },
+  "payAndCerts": {
+    "title": "薪資、執業及研究審查",
+    "summary": "醫院臨床職、聽力所和學研專案各有不同用人方式。先核資格，再看薪資統計能涵蓋哪種聘用。",
+    "salaryHeading": "臺灣合併職類報表不是個別職名差額",
+    "salaryBody": "勞動部 114 年職類別薪資調查完整表 3，「聽力及語言治療師」月薪平均新臺幣 50,814 元、年薪 69.7 萬元；「生命科學及生物科技專業人員（含生態環境）」為 62,095 元、85.5 萬元。表 18 醫療保健及社會工作服務業同兩群依序是 50,760 元、69.6 萬元以及 55,658 元、73.0 萬元。表 15 研究發展服務業的後一群為 67,705 元及 93.6 萬元。月薪取 114 年 7 月底在職，年薪取 113 年全年均在職，限全時受僱；不含政府機關、小學以上公私立學校、兼職及自營。同期和單位相同，這些仍是合併職類和行業切片，無法相減求兩職差額或推大學研究、領牌自營所得。\n\n醫院可能有編制內與定期契約，按職級、年資、本薪、固定津貼及班別計付。研究助理、博士後及專任研究各有聘期、學位及專案條件。聽力所若受僱按書面約定報酬；依法開業的收入需扣人力、場地、設備與營運等成本，不等於受僱月薪。\n\n先把同城同級的聘書換成保證年額、實際工時、請假與續聘空窗。查可列薪的門診支援、紀錄、加班或研究報告時段，再分開列保證月數、固定津貼與年終。器材相關的營運成本和研究經費各自算，不拿對外收費或計畫總額當個人實得。",
+    "certs": [
+      {
+        "name": "聽力師證書與執業執照",
+        "officialScope": "依法核主修聽力學的學歷與至少六個月或三百七十五小時實習及格，符合條件始得應考。考試及格請領聽力師證書後，應向所在地主管機關登記並領執業執照。",
+        "workplaceBoundary": "在核准醫療機構、聽力所或認可機構執業；須加入公會，業務依規定經醫師診斷，按照會或醫囑為之。執業紀錄由聽力師親自製作及簽章。",
+        "verificationTips": "報考查系所及考選部，受聘查執業登記、機構、人員支援例外與繼續教育。",
+        "officialLinks": [
+          {
+            "label": "《聽力師法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020149"
+          },
+          {
+            "label": "考選部 115 年醫事人員高等考試須知",
+            "href": "https://wwwc.moex.gov.tw/main/Exam/FileHandler.ashx?File=4052&MCode=7811&PCode=5141&f=115&t=P#page=5"
+          },
+          {
+            "label": "臺大醫院 113 年聽力師招募簡則",
+            "href": "https://www.ntuh.gov.tw/ckfinder_file/ntuh/files/113%E5%B9%B4_06%E8%81%BD%E5%8A%9B%E5%B8%AB%E7%B0%A1%E5%89%87.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "name": "負責聽力師及聽力所開業",
+        "officialScope": "聽力所須由所在地主管機關核准開業，設負責聽力師。負責者須在中央主管機關指定機構執行業務二年以上，採計依規定。",
+        "workplaceBoundary": "受聘在診間執業與成立聽力所分開。要承擔督導責任，須核機構、有效資格、工作紀錄及執業年資。",
+        "verificationTips": "準備自營先核聽力師法、設置條件、效期及開業費用，別把未扣成本的營收當個人薪資。",
+        "officialLinks": [
+          {
+            "label": "《聽力師法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020149"
+          }
+        ]
+      },
+      {
+        "name": "人體研究倫理審查與學研聘任",
+        "officialScope": "人體研究按規定由主持人擬計畫，經審查通過後進行；主管機關公告得免審查的情形另依範圍處理。需要取得研究同意時，按通過的方式辦理。",
+        "workplaceBoundary": "研究助理與博士後依聘用資格及計畫分工；許可或審查針對計畫、資料與人員權責，與聽力師證書用途不同。",
+        "verificationTips": "應徵先看你會交分析、方法還是研究協調，以及主持人、審查會和資料保管者的權限。",
+        "officialLinks": [
+          {
+            "label": "《人體研究法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020176"
+          },
+          {
+            "label": "衛生福利部人體研究業務",
+            "href": "https://dep.mohw.gov.tw/DOMA/cp-2782-9538-106.html"
+          },
+          {
+            "label": "臺大醫院倫理中心免審作業說明",
+            "href": "https://www.ntuh.gov.tw/RECO/FormData!detail.action?af=166722"
+          },
+          {
+            "label": "中研院生醫所工作機會",
+            "href": "https://www.ibms.sinica.edu.tw/ch/job/jobs.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "核醫院聘期、研究職等與實際給付",
+    "interviewChecklistQuestions": [
+      {
+        "label": "臨床工時",
+        "question": "門診、檢查紀錄、不同據點支援與繼續教育如何排？有無加給或調休？"
+      },
+      {
+        "label": "計畫聘期",
+        "question": "目前保證聘幾月，展延與續聘取決於哪項經費或研究成果？"
+      },
+      {
+        "label": "職等",
+        "question": "依法簽章、負責帶訓、研究設計或資料管理是否計入定級及升等？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把面對個案與研究資料的日常分開",
+    "summary": "你可以同時想做助人工作與研究。先選要練的技能，再選能接受的條件，拿去查真正職缺。",
+    "skillsHeading": "想練的技能",
+    "skillsOptions": [
+      {
+        "id": "clinical",
+        "track": "roleA",
+        "label": "辨認臨床紀錄需要誰確認",
+        "summary": "用空白欄位列日期、照會、簽章及待核狀態，說明哪些只能由合格人員處理。",
+        "interviewQuestions": [
+          "新進聽力師的照會、儀器及正式紀錄，分別由誰安排與複核？"
+        ]
+      },
+      {
+        "id": "analysis",
+        "track": "roleB",
+        "label": "把公開統計拆成分母和期間",
+        "summary": "找到兩期資料後，先寫表頭的領證定義及全體人口單位，保留資料不能回答的問題。",
+        "interviewQuestions": [
+          "需要寫研究計畫與統計方法，還是維護報表？如何查統計分母和版本？"
+        ]
+      },
+      {
+        "id": "authority",
+        "label": "講清楚角色與資料使用",
+        "summary": "紙面流程先分持照執業、研究主持人、審查會及資料保管人，不以跨職能代替正式授權。",
+        "interviewQuestions": [
+          "研究或門診事件的資料權限在哪一層取得？"
+        ]
+      }
+    ],
+    "conditionsHeading": "可接受的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "patient",
+        "track": "roleA",
+        "label": "接受面對個案與現場排程",
+        "summary": "臨床各時段可能有不同個案、溝通與工作紀錄需求。若重視固定節奏，先問門診及支援是否分班。",
+        "interviewQuestions": [
+          "主要在聽力檢查室，還是兼其他服務與跨點支援？"
+        ]
+      },
+      {
+        "id": "grant",
+        "track": "roleB",
+        "label": "接受計畫周期和審查進度",
+        "summary": "可能有研究延宕、改版與聘期變動，需能持續把未確認事項整理成下一步。",
+        "interviewQuestions": [
+          "計畫何時預期交初稿？修訂與追加工作如何安排？"
+        ]
+      },
+      {
+        "id": "confidential",
+        "label": "在嚴格資料限制下交作業",
+        "summary": "不同角色只能查相應資訊，求職者得用公開或自製材料證明技能。",
+        "interviewQuestions": [
+          "可以公開什麼工作成果？誰負責複核簡歷材料？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "我負責什麼類型的聽力評量，照會和醫囑怎麼確認？正式紀錄由誰親自製作和簽章？",
+      "這份工要我做統計方法、文獻或資料整理？誰擬計畫、誰核資料權限與研究結論？"
+    ],
+    "crossTrackNote": "若想保留兩條路，先看研究成果是否能不使用個案資料完成，臨床訓練再透過合格學程及場域。",
+    "offlinePrintHint": "求職說明用公開或自編範例，不攜帶個案聽力圖、病歷、研究參與者資料或任何識別欄。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘：個案交接和領證統計的分母",
+    "summary": "任選一軌，用紙寫一張工作卡。沒有真實病歷，也不嘗試做聽力檢查或接觸研究參與者。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "《聽力師法》",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020149",
+        "note": "看依法製作紀錄與簽章的條文。"
+      },
+      {
+        "label": "衛生福利部世界聽力日統計通報",
+        "href": "https://www.mohw.gov.tw/dl-71602-6232e24e-dda8-4acb-9096-ca93f3818c39.html#page=1",
+        "note": "第 1 頁二節是臺灣歷史領證統計。 若下載逾時，可用下方同表摘值。"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummary": "A 軌情境模擬。同一日有十列待覆核紀錄，兩列缺聽力師簽章，另外一列缺照會或醫囑的交接紀錄，彼此不重疊。欄位僅用於本題分類，不表示可做服務。\n\nB 軌公開資料。衛福部通報列二〇〇九年底聽覺機能障礙領證者十一萬五千三百二十二人，二〇一九年底十二萬四千四百八十五人。同期每十萬人五百及五百二十七位。\n\nA 由受權臨床主管核卡、承辦交合格聽力師；B 由研究主持人確認允許用的公開結論，受權人整理報告。",
+    "taskA": {
+      "title": "A 軌整理紀錄狀態",
+      "instruction": "算可進入覆核及待查的比例，寫誰負責追查、為何不能由此判定個案聽力。"
+    },
+    "taskB": {
+      "title": "B 軌整理總數和人口比",
+      "instruction": "算增加人數及每十萬人差值，註記年代與文件，交代未知的推估或個人狀況。"
+    },
+    "rubricTitle": "核對交付",
+    "rubricHeading": "共用與各軌檢核",
+    "rubricPassRule": "選一軌作答，通過共用及所選軌的所有評分條件。",
+    "rubricItems": [
+      "共用：交分母和未知，原表保留，不做診斷。",
+      "共用：依題設核准角色，受權人才能送出。",
+      "A軌：算通過覆核前分類與待查比例，缺欄交合格人員處理。",
+      "B軌：分開兩個年份、增加的人數與人口比，僅限領證統計。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "同日十列，扣掉兩列缺簽章及另列缺照會或醫囑，七比十可交覆核、三比十待查。先保留原欄，缺簽章由原合格聽力師處理，照會缺欄循院內流程向開立端查證，不能由承辦代簽、也不能用欄位判定個案聽力。受權主管確認分類，再由承辦照批准方式交。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "衛福部通報比較二〇〇九與二〇一九年底，領證人數相減多九千一百六十三位，每十萬人口多二十七位。記下原表及人口分母，這是領證人口，未領證者和個人情況未知。研究主持人確認公開結論，受權人按範圍整理。"
+  },
+  "tools": {
+    "title": "挑一個能核對入行路線的工具",
+    "summary": "用工具做現階段最需要的一步。想清楚要服務個案、分析資料，或先比相鄰職缺。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "整理興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "accent",
+        "title": "整理你對助人、儀器和研究的興趣",
+        "description": "用六個維度找出需要試得更深的工作。",
+        "purposeHint": "還在選相關科系。",
+        "ctaLabel": "開始職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核對工作方式",
+        "meta": "費馬職業測驗 94 題",
+        "tone": "roleB",
+        "title": "核對面對個案與研究的工作方式",
+        "description": "查看費馬職業測驗入口的工作活動、條件及協作題型。目前作答頁與完整興趣報告範例使用簡體中文。",
+        "purposeHint": "收到職缺內容，想考慮工作節奏。",
+        "ctaLabel": "查看職業測驗入口",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "繼續比較",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換一組醫事或研究方向對讀",
+        "description": "可改看語言治療或生物統計等相鄰方向，找實際產出和資格。",
+        "purposeHint": "手上有另一對選項。",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下求職行動",
+        "meta": "職涯探索工作表",
+        "tone": "neutral",
+        "title": "寫下要查的執業或資料問題",
+        "description": "把照會、執照、聘期、資料權限與想練的技能寫成一個面談行動。",
+        "purposeHint": "準備投遞、選系或聯絡課程。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "聽力師職業檔案",
+        "href": "/zh-TW/career/jobs/audiologists"
+      },
+      {
+        "label": "生醫研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/medical-scientists-except-epidemiologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "choose",
+      "question": "喜歡聽力研究，要念聽力方向還是生醫研究？",
+      "answer": "若希望親自做個案聽力業務，先查聽力學課程、實習、國考和執業。若希望釐清資料、設計比較或寫研究報告，可先看生醫或研究訓練。兩條能力可在同一團隊相遇，仍要把是否執業與研究任務拆開。"
+    },
+    {
+      "id": "pay",
+      "question": "聽力師和生醫研究職談薪，有什麼最容易漏？",
+      "answer": "先把受僱固定本薪、津貼、班別、聘期或續聘條件列好，獎金以書面核。查雇主是否按相應證書、可獨立交紀錄、研究設計或資料責任定級。若助理只做行政跑單或重複標表，問何時能在合適的資格或範圍內接臨床評量、研究方法及解讀。同城同級再比保證年額、實際工時、空窗、交通、休日與自行負擔的訓練費。"
+    },
+    {
+      "id": "hearing",
+      "question": "有生醫博士，可以不經聽力師考試直接做聽力評量嗎？",
+      "answer": "想以聽力師身分執業，要有相應應考學歷與實習、考試及格、領證與登記，並符合處所、公會和業務要求。生醫博士可依聘用、專業訓練與倫理規範參與研究，若另有臨床角色就按相應資格處理。"
+    },
+    {
+      "id": "secondary",
+      "question": "拿到去掉姓名的聽力圖，可否直接做研究？",
+      "answer": "先查資料性質、使用目的、可否識別與機構授權。涉及人體研究時，依適用的審查會流程及主管機關公告例外核定，不能由研究人員自行把去名當成免審。練研究方法可先選經公開發布的彙整表，保留分母和用途。"
+    },
+    {
+      "id": "measure",
+      "question": "領證人口增加，為什麼不能直接寫聽力障礙盛行率上升？",
+      "answer": "這份公開表統計的是已領證的人。會不會領證還和制度、定義及申辦有關，不能覆蓋所有可能有聽力困擾的人。可比較同口徑的行政資料，解釋疾病情形則要另找對應研究和分母。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年工具或 AI 可以做哪些整理？",
+      "answer": "依核准流程，R 的 table 可按已定分類計算公開統計或自編表格，AI 可協助擬空白架構。臨床資料和參與者資料受保密及授權管理；正式評量、簽章、研究設計和倫理審查仍由各自的合格人員與權責機構確認。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "clinical",
+      "title": "臺灣聽力師法、臨床工作與公開統計",
+      "links": [
+        {
+          "label": "《聽力師法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020149"
+        },
+        {
+          "label": "考選部 115 年醫事人員高等考試須知",
+          "href": "https://wwwc.moex.gov.tw/main/Exam/FileHandler.ashx?File=4052&MCode=7811&PCode=5141&f=115&t=P#page=5"
+        },
+        {
+          "label": "臺大醫院 113 年聽力師招募簡則",
+          "href": "https://www.ntuh.gov.tw/ckfinder_file/ntuh/files/113%E5%B9%B4_06%E8%81%BD%E5%8A%9B%E5%B8%AB%E7%B0%A1%E5%89%87.pdf#page=1"
+        },
+        {
+          "label": "臺大醫院聽力檢查室說明",
+          "href": "https://www.ntuh.gov.tw/ckfinder_file/OPD/files/DOCEMENT/inst065.pdf#page=1"
+        },
+        {
+          "label": "嘉義長庚耳鼻喉科定期契約聽力師",
+          "href": "https://www.cgmh.org.tw/tw/Systems/RecruitContent/3/202606180023"
+        },
+        {
+          "label": "高雄長庚耳鼻喉部編制內聽力師招募",
+          "href": "https://www.cgmh.org.tw/tw/Systems/RecruitContent/3/202602020007"
+        },
+        {
+          "label": "衛生福利部世界聽力日統計通報",
+          "href": "https://www.mohw.gov.tw/dl-71602-6232e24e-dda8-4acb-9096-ca93f3818c39.html#page=1"
+        },
+        {
+          "label": "衛生福利部身心障礙統計專區",
+          "href": "https://dep.mohw.gov.tw/DOS/fp-5224-62359-113.html"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "title": "臺灣生醫研究、倫理與用人",
+      "links": [
+        {
+          "label": "《人體研究法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020176"
+        },
+        {
+          "label": "衛生福利部人體研究業務",
+          "href": "https://dep.mohw.gov.tw/DOMA/cp-2782-9538-106.html"
+        },
+        {
+          "label": "臺大醫院倫理中心免審作業說明",
+          "href": "https://www.ntuh.gov.tw/RECO/FormData!detail.action?af=166722"
+        },
+        {
+          "label": "中研院醫學研究倫理委員會資料",
+          "href": "https://bm.irb.sinica.edu.tw/pages/2450"
+        },
+        {
+          "label": "中研院生醫所工作機會",
+          "href": "https://www.ibms.sinica.edu.tw/ch/job/jobs.html"
+        },
+        {
+          "label": "中研院生醫所研究助理及博士後徵求",
+          "href": "https://www.ibms.sinica.edu.tw/ch/job/jobs-1271.html"
+        },
+        {
+          "label": "中研院研究類受聘分類",
+          "href": "https://www.sinica.edu.tw/cp/582"
+        },
+        {
+          "label": "國科會補助專題研究計畫研究人力約用注意事項",
+          "href": "https://law.nstc.gov.tw/LawContent.aspx?id=FL028686"
+        },
+        {
+          "label": "R stats 官方基礎統計軟體文件",
+          "href": "https://stat.ethz.ch/R-manual/R-devel/library/base/html/table.html"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "臺灣全時受僱薪資表",
+      "links": [
+        {
+          "label": "勞動部官方調查方法",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部 PSDN 114 調查摘要",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/114summary.pdf#page=6"
+        },
+        {
+          "label": "勞動部 PSDN 114 完整表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=31"
+        },
+        {
+          "label": "勞動部 PSDN 114 醫療社工表 18",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=164"
+        },
+        {
+          "label": "勞動部 PSDN 114 研究發展表 15",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=142"
+        }
+      ]
+    }
+  ]
+}

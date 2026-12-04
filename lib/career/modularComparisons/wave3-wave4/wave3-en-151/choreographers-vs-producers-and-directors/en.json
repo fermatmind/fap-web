@@ -1,0 +1,605 @@
+{
+  "pairId": "choreographers-vs-producers-and-directors",
+  "locale": "en",
+  "title": "Choreographers vs. Producers and Directors: Change the Dance or the Shot?",
+  "description": "Compare choreography with producing and directing in the U.S. See who owns a movement revision, shot coverage, shoot approval, and the cost of a reshoot.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A dancer disappears off the edge of the screen just before the reveal. The choreographer can tighten the path, the director can change the framing, and the producer can decide whether the revised plan fits the schedule and budget. These are separate jobs even when one person fills more than one role. Pick the role by the decision you want to keep making after the mistake is easy to see.",
+    "roleA": {
+      "badgeTitle": "Choreographers",
+      "riasecLabel": "Holland ASE",
+      "aliases": "Guest choreographer or choreographic lead on the movement brief",
+      "keywords": "Blocking, rehearsal, spacing, performance"
+    },
+    "roleB": {
+      "badgeTitle": "Producers and Directors",
+      "riasecLabel": "Holland AEC",
+      "aliases": "Producer or director on the production credits",
+      "keywords": "Coverage, scheduling, budget, delivery"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the actual assignment",
+    "interviewBoundaryQuestions": [
+      "Can you show the handoff from a movement rehearsal to the director’s shot list?",
+      "When a director wants another setup, who checks crew time, location terms and spending before it goes onto the call sheet?"
+    ],
+    "riasecBoundaryNote": "The Holland labels summarize three interests from each occupation profile. They are prompts for exploration. Assess skill, working conditions and job requirements separately."
+  },
+  "topology": {
+    "title": "How a dance sequence becomes something an audience can see",
+    "summary": "A film crew decides what enters the frame. A stage audience keeps its own view and can follow whichever performer attracts the eye. A multi-camera show sits between them. The movement package must work in the room, while the directing package must explain what the audience sees and the production package must make the work possible on the day.",
+    "ariaLabel": "Choreographers and Producers and Directors, separate workflows connected by handoffs",
+    "leftZoneTitle": "Choreographers",
+    "rightZoneTitle": "Producers and Directors",
+    "centerZoneTitle": "One planned performance sequence",
+    "leftSteps": [
+      {
+        "title": "Set the movement logic",
+        "detail": "Identify which gesture or reveal must read and how the performers get to it."
+      },
+      {
+        "title": "Map travel and count",
+        "detail": "Show how the performer reaches the final mark while preserving entrances, exits and timing."
+      },
+      {
+        "title": "Clear a revised block",
+        "detail": "Record the approved blocking and rehearsal evidence. Give the director the movement elements that can change."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Design coverage",
+        "detail": "Plan the shot sizes and angles that let the audience follow action and see the payoff."
+      },
+      {
+        "title": "Cost the setup",
+        "detail": "Check the crew, location and schedule needed for the preferred option before committing the new shot."
+      },
+      {
+        "title": "Release the plan",
+        "detail": "Pass the approved shot list and call sheet to the relevant departments. Specify which version is being rehearsed or shot."
+      }
+    ],
+    "upperBridge": {
+      "title": "The movement lead sends",
+      "line1": "Blocking revision and protected gesture",
+      "line2": "The director can see what the crop must include."
+    },
+    "lowerBridge": {
+      "title": "Production sends back",
+      "line1": "Approved frame and call constraints",
+      "line2": "The cast can rehearse the version that will be used."
+    }
+  },
+  "matrix": {
+    "title": "Compare the work before you compare the job titles",
+    "summary": "Use the table to separate what happens in the room, what appears in the cut, and what a producer can schedule. A project can be highly creative and still ask a junior employee to spend nearly all their time on one limited slice.",
+    "roleAColumn": "Choreographers",
+    "roleBColumn": "Producers and Directors",
+    "expandButtonLabel": "Show 2 more rows: Approval and release, What the next job can build on",
+    "collapseButtonLabel": "Hide 2 rows",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core work product",
+        "roleA": "Hand over choreography performers can repeat: movement counts, starting marks, travel lanes, transitions and rehearsal notes. A camera can make a small gesture visible, so a properly documented revision also describes the physical experience of the performer. On stage the material needs to survive new sightlines and cast changes. Your next user may be a dance captain or rehearsal lead.",
+        "roleB": "Directors hand off creative decisions such as coverage and performance notes. Producers organize the practical commitments that get the piece made and delivered, including crew and schedule. A storyboard, shot list and call sheet answer different questions. More clips alone will do little if the editor cannot match the movement from one angle to the next.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Common work settings",
+        "roleA": "Dance companies and stage productions can hire around a season or run. A film or branded production may hire for a single movement sequence with separate rehearsal and shoot calls. In a remount, someone must preserve what the prior production approved and adapt it to the new space without losing the intended stage picture.",
+        "roleB": "BLS describes film, television and stage production in this category. Screen staff may move from preproduction to location days to postproduction with different deliverables. A theater director has an opening and a stage handoff. In either setting, clarify if the employment is for development, the shoot or performance run, or through final delivery.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Tools and materials on the job",
+        "roleA": "Mark a floor plan with starting positions and travel directions. Use counts and a rehearsal log to tie a specific revision to a specific pass. A framing reference can help identify where visibility fails. Use it with the director’s permission and keep it distinct from footage cleared for public use.",
+        "roleB": "A storyboard gives a proposed view, a shot list specifies coverage, and a call sheet tells people where and when to report. Continuity notes support an edit when angle, eyeline or performer position changes. In post, a timeline can reveal a coverage problem but cannot create the missing movement the crew never captured.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Work setting and deal breakers",
+        "roleA": "The work can mix quiet planning with standing, teaching and repeated demonstrations. Rehearsal notes can be public and fast-paced. Changes to a dancer’s route require attention to traffic and physical ability, especially near set edges or in a tight rehearsal space. Ask who pauses the run and who works with performers if a proposed movement feels unsuitable.",
+        "roleB": "The work can include deadlines, location changes, long days and difficult trade-offs between people whose priorities all matter. Directing puts creative feedback in front of the cast and production departments. Producing can put negotiation and budget control alongside creative input. Ask what happens to the rest of the day if one setup takes twice as long.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Education and entry evidence",
+        "roleA": "An original movement packet that a second reader can restage gives more information than a montage of favorite performances. Dance training and performing experience can help build technique and the language to teach it. For an assistant position, inspect whether the portfolio can include a supervised rehearsal revision and an explanation of how someone verified it.",
+        "roleB": "BLS describes a bachelor’s degree and related production experience as usual entry preparation for producers and directors. A production assistant assignment can expose the schedule and department boundaries. An editor, actor or cinematographer can also bring detailed set experience. Ask whether the employer values a shot sequence with revision notes or a production budget and coverage plan.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Approval and release",
+        "roleA": "The choreographer can propose an adjustment and supervise a rehearsal if assigned. A disposition like “usable in rehearsal” should be recorded separately from approval to shoot or distribute. Changing the choreography may also require rights review if another person controls reuse. The approved block should tell the camera team which changes were actually accepted.",
+        "roleB": "A director can approve a preferred creative solution within the production arrangement. A producer can authorize time or expense within delegated limits. Their decisions do not substitute for approval from the property and permitting authority. Track the dependencies before changing the location, calling crew or disclosing filming plans as confirmed.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "What the next job can build on",
+        "roleA": "A supervised rehearsal can develop into ownership of a sequence or responsibility for restaging. Early exposure to performer feedback is more valuable for this path than simply counting takes. A movement role that never sends a formal note to another department may give little practice making a change a crew can use.",
+        "roleB": "A first role may build toward managing a location day, preparing a short project for review or leading a creative unit. A person who only distributes a call sheet has less evidence of production judgment than someone who can compare two schedules and identify the crew, clearance and contingency implications of each.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A dancer moves outside the agreed frame",
+    "summary": "In this paper simulation a short movement sequence is already scheduled for a one-camera shoot. The creative team must protect a reveal and preserve a fixed crew window.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "The rehearsal image loses the lead dancer’s raised hand during the reveal. A marked route leaves the camera frame just before the gesture. The end position and room are already in the director’s continuity notes.",
+    "triggerCaveat": "The camera setup, performers, permit and runtime have separate owners. The example concerns internal rehearsal, with no approval to move the public location or distribute a recording.",
+    "rows": [
+      {
+        "stage": "Map the movement option",
+        "roleLabel": "Choreographers",
+        "tone": "roleA",
+        "verifiedFacts": "The existing shot loses an arm gesture along the outer travel line. Moving the whole formation inward would also change the exit.",
+        "openGaps": "It is unclear whether moving only the lead dancer inward preserves the relationship with the other dancers and avoids a crossing.",
+        "actionAndApproval": "The choreographer proposes a new mark for the lead and marks the unchanged exit. The movement lead clears a paper walk-through for comparison."
+      },
+      {
+        "stage": "Approve the shot and schedule",
+        "roleLabel": "Producers and Directors",
+        "tone": "roleB",
+        "verifiedFacts": "The director knows what the shot must reveal. The producer has a fixed crew window and must account for reset time.",
+        "openGaps": "The wider setup may fit the lens and crew limits. The draft storyboard does not establish either condition.",
+        "actionAndApproval": "The director decides which framing to try, the producer confirms resources, and the camera operator and assistant director act under those approvals."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the handoff ready",
+    "recoveryAcceptanceCriteria": "At a private run approved by production, keep the complete gesture and lead’s exit visible on the selected coverage. Reconcile marks with continuity and verify the crew can finish before the scheduled cutoff. Production releases the approved call sheet. The location’s separate permissions must be in place before filming.",
+    "defenseLayerNote": "An internal shot decision clears a creative choice. A budget or permit is its own decision. In a live stage production, preserving the audience’s view can mean changing the block even when nobody changes a camera angle."
+  },
+  "payAndCerts": {
+    "title": "Compare the fee, the shoot window and clearance duties",
+    "summary": "A single project may pay a weekly producer, an employee director and a freelance movement lead under different terms. A self-employed job quote can include production expenses and needs its own time and cost estimate.",
+    "salaryHeading": "May 2025 U.S. wages and what a written offer buys",
+    "salaryBody": "The producer and director median is above the choreographer upper quartile, yet the choreographer 90th percentile is above the producer and director upper quartile. May 2025 national BLS OEWS, 10th / 25th / 50th / 75th / 90th percentiles. Choreographers: $34,090 / $41,600 / $55,310 / $75,710 / $138,630 per year and $16.39 / $20.00 / $26.59 / $36.40 / $66.65 per hour. Producers and Directors: $45,780 / $62,670 / $90,360 / $134,800 / $198,540 per year and $22.01 / $30.13 / $43.44 / $64.81 / $95.45 per hour. The rows cover distinct detailed occupations in matched national units and month. They can be compared as employee distributions, while the combined producers and directors row yields no director-only or producer-only gap. The choreography annual column is a full-time annualized rate. Use paid weeks to estimate project-year receipts. OEWS measures straight-time gross wages of covered employees and excludes self-employment, overtime premiums and employer benefit costs. California median rates: Choreographers $36.06/hour ($75,000/year in the published annual column), Producers and Directors $62.40/hour ($129,790/year in the published annual column). New York median rates: Choreographers $83.22/hour ($173,100/year in the published annual column), Producers and Directors $51.71/hour ($107,550/year in the published annual column). These are state samples in the same release. Use the stated pay unit and local hiring terms when comparing a job.\n\nA producer or director job can be priced as base salary, a weekly production assignment or a project fee. A choreography engagement can separate creation, rehearsal days, performance support, approved travel and later remount work. A multi-week payroll arrangement with benefits is different from an independent contract that requires invoicing, rehearsal space or out-of-pocket travel. An employee can have paid prep, call and wrap obligations. Independent-contract revenue, production expenses and deductions need their own worksheet. Keep payment milestones and contingent fees separate until the deal defines them.\n\nCompare equal city and level first, then list paid and unpaid hours, annual guaranteed weeks, incidentals, mileage, overtime terms, benefits, cancellation and dates of payment. A $1,250 flat fee for choreography is only comparable after you account for research, rehearsal and the wrap. For film school versus supervised paid work, compare net tuition, loan costs and years of delayed earnings with actual paid weeks and living costs. An informal assistant role can provide valuable experience even if it has no progressive registered apprenticeship wage schedule. At year five compare actual savings and access to a sequence or production decision.",
+    "certs": [
+      {
+        "name": "Selection for choreographic and production work",
+        "officialScope": "The federal career profiles describe experience and education routes. A director assignment, producer signing limit and movement assignment are negotiated or delegated by the employer or production.",
+        "workplaceBoundary": "Studio experience or a degree can help with hiring. Creative decision authority and the ability to sign expenditures must be shown by the engagement rather than inferred from the education route.",
+        "verificationTips": "Read the actual job brief for approval limits and authority to hire vendors or approve additional work.",
+        "officialLinks": [
+          {
+            "label": "BLS producers and directors",
+            "href": "https://www.bls.gov/ooh/entertainment-and-sports/producers-and-directors.htm"
+          },
+          {
+            "label": "BLS dancers and choreographers",
+            "href": "https://www.bls.gov/ooh/entertainment-and-sports/dancers-and-choreographers.htm"
+          }
+        ]
+      },
+      {
+        "name": "California state park location",
+        "officialScope": "California State Parks guidance says to coordinate with the park contact and apply through the California Film Commission after verifying availability. This is a location process for state park filming.",
+        "workplaceBoundary": "A producer can arrange the application and budget for required support. Choreography and directing still work within what the property authorization permits.",
+        "verificationTips": "Verify the property, activity and park contact before committing a shoot date. Hold conditional coverage and location plans separately.",
+        "officialLinks": [
+          {
+            "label": "California State Parks filming guidelines p. 2",
+            "href": "https://cdn.film.ca.gov/wp-content/uploads/2024/11/State-Parks-Filming-Guidelines.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "name": "New York state parks in the NYC region",
+        "officialScope": "New York State Parks describes an initial feasibility request for this region, followed by a permit application for a proposed shoot that proceeds. Permit conditions depend on the project and site.",
+        "workplaceBoundary": "Portfolios and artistic approvals do not authorize filming. An authorized production representative coordinates the location process and the agency decides whether to approve it.",
+        "verificationTips": "Contact the responsible park or film office for current forms and timing. The workflow varies with site and activity.",
+        "officialLinks": [
+          {
+            "label": "New York State Parks film request guidance p. 1",
+            "href": "https://parks.ny.gov/sites/default/files/FilmPhotoPermits.pdf#page=1"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the terms in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Timing",
+        "question": "Which prep, rehearsal, filming and wrap work are guaranteed or billable?"
+      },
+      {
+        "label": "Scope",
+        "question": "Who sees the revised shot cost, signs off on it and informs the crew?"
+      },
+      {
+        "label": "Continuity",
+        "question": "If a location or date changes, how does the offer allocate idle time, travel and cancellation?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks",
+    "title": "Build a movement package or a production packet",
+    "summary": "Use the linked no-login original documents as references. Keep all locations, performers and scenes on paper. A drawing, redline or annotated schedule is enough to test your next career decision.",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "Choreographers",
+        "badge": "Paper portfolio",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read BLS on choreographic duties and create a one-page brief for an original movement scene with a clear beginning, turn and payoff. List the required physical marks and a rehearsal question. Finish when a reader can explain what the audience should notice at the payoff."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use Circular 52’s description of an integrated dance work to document an unrelated eight-count phrase. Build two views of the blocking for different audiences, with left and right defined. Ask a second reader to follow the diagram from entry to exit and circle ambiguous marks."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draw a rehearsal log for a different short scene informed by the O*NET choreographer tasks. Record three observations with the time, revision and person who must read the note. Distinguish feedback on movement clarity from a change to the floor setup that requires another decision."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a one-page continuity handoff for a second performer on a paper adaptation of your own work. Give them counts, one safe alternate path and a status for filming permission. Verify they can identify the gesture to preserve and say who would approve the next change."
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "Producers and Directors",
+        "badge": "Paper portfolio",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the BLS description of the director to storyboard a new dialogue-free scene with three clearly different framing decisions. Write what each shot must show and mark a cut point. A reader should tell which shot carries the consequence of the action."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use California State Parks’ public guide as a location planning example. Mock up a dependency list for an imagined shoot, distinguishing park availability, filed paperwork and agency approval. A second reader should be able to tell which dependency would still stop a shoot."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the New York State Parks process to make a paper-only preproduction schedule for a different scenario. Back-plan review and submission from a made-up target date and write an alternative indoor schedule. Identify which dates are guesses and which are grounded in the source."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Using Adobe’s text-based editing overview, draw a postproduction decision log with a short invented dialogue transcript and matching frame notes. Show where a text-based cut could be made and where gesture coverage must be inspected. Deliver it alongside an updated short shot list."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and working conditions separately",
+    "summary": "Bring a work sample you can explain and a work condition you can defend. The two answers can point to different next moves.",
+    "skillsHeading": "Skills you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "skills-0",
+        "track": "roleA",
+        "label": "Mark a movement revision",
+        "summary": "Show how a redraw changes a gesture or path without changing the entire sequence.",
+        "interviewQuestions": [
+          "Which movement problem would I own at my level?"
+        ]
+      },
+      {
+        "id": "skills-1",
+        "track": "roleA",
+        "label": "Explain continuity from the cast side",
+        "summary": "Keep a mark, count and body orientation stable across versions when that is the priority.",
+        "interviewQuestions": [
+          "Who passes continuity notes between movement and camera?"
+        ]
+      },
+      {
+        "id": "skills-2",
+        "track": "roleB",
+        "label": "Compare two pieces of coverage",
+        "summary": "Use stick figures to explain why the audience sees a reveal in one frame and misses it in another.",
+        "interviewQuestions": [
+          "At what point would I write the coverage plan?"
+        ]
+      },
+      {
+        "id": "skills-3",
+        "track": "roleB",
+        "label": "Estimate the cost of a reset",
+        "summary": "List crew time, location time, extra equipment and which costs are conditional.",
+        "interviewQuestions": [
+          "How would a junior team member prepare a revised day plan for your review?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions you can accept",
+    "conditionsOptions": [
+      {
+        "id": "conditions-0",
+        "track": "roleA",
+        "label": "Repeat movement in front of a team",
+        "summary": "Estimate what standing, demonstrating or guiding corrections you can sustain.",
+        "interviewQuestions": [
+          "What physical support or cast lead is available during a long rehearsal?"
+        ]
+      },
+      {
+        "id": "conditions-1",
+        "track": "roleB",
+        "label": "Work around location and deadline",
+        "summary": "A shoot day may depend on when a venue is accessible and when other departments can work.",
+        "interviewQuestions": [
+          "Which changes reset the day, and how much notice does the crew get?"
+        ]
+      },
+      {
+        "id": "conditions-2",
+        "track": "roleB",
+        "label": "Defend trade-offs in public",
+        "summary": "You may need to cut coverage, defer a scene or explain a spend inside a tense schedule.",
+        "interviewQuestions": [
+          "Who is authorized to arbitrate between creative and production priorities?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can you show the handoff from a movement rehearsal to the director’s shot list?",
+      "When a director wants another setup, who checks crew time, location terms and spending before it goes onto the call sheet?"
+    ],
+    "crossTrackNote": "Someone who likes blocking and a quiet rehearsal may dislike a long shoot day. Someone who likes scheduling can still want more time developing creative judgment. Record the constraint by employer and assignment.",
+    "offlinePrintHint": "Copy one skill item and one work condition into your interview notes along with the artifact you plan to discuss."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Paper shoot: keep a key gesture visible",
+    "summary": "Pick a track and take five minutes. Use the paper inputs to write a handoff, then check it against the rubric. The original documents show the real work behind the exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "factSummaryHeading": "Paper case inputs: ",
+    "factSummary": "Use this original paper shoot. The performer must finish with both hands visible at mark B. The current shot keeps marks A and B in frame but crops the hands between them. There are 12 minutes left for a test before the location closes. The shorter movement route can be blocked and checked in 6 minutes. A wider setup needs 9 minutes plus a 4-minute reset. The movement lead clears revisions. The director approves framing, the producer confirms the time and the camera operator runs an approved test. External filming permission for a new location is unknown. Compare paper schedules only.",
+    "publicLinks": [
+      {
+        "label": "California State Parks location planning, p. 2",
+        "href": "https://cdn.film.ca.gov/wp-content/uploads/2024/11/State-Parks-Filming-Guidelines.pdf#page=2"
+      },
+      {
+        "label": "New York State Parks film shoot request, p. 1",
+        "href": "https://parks.ny.gov/sites/default/files/FilmPhotoPermits.pdf#page=1"
+      }
+    ],
+    "taskA": {
+      "title": "Revise blocking",
+      "instruction": "Write one change to the travel path that keeps the mark B payoff. Compare the test times against the location window, identify who clears the movement change and name the visibility check you would perform before production releases the plan."
+    },
+    "taskB": {
+      "title": "Prepare the shoot decision",
+      "instruction": "Choose what to schedule now, show the minutes used by the wider setup and name who approves framing and timing. Specify which crew role runs the test. Preserve the mark B payoff and leave a location switch unresolved."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Pass when you meet both common checks and the two checks for your chosen track. Treat an unknown as an open item with an owner.",
+    "rubricItems": [
+      "Common: Keep both hands visible at mark B and identify the 12-minute window.",
+      "Common: Keep the new location unresolved instead of treating a crew decision as permission.",
+      "Track A: Use the shorter route and its 6-minute estimate.",
+      "Track A: Name the movement lead and a visibility test from the current framing.",
+      "Track B: Compute 9 + 4 = 13 minutes and defer the wider setup.",
+      "Track B: Name the director and producer decisions and the camera operator as authorized tester."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Use the shorter inside route and keep the ending at B. Ask the movement lead to clear a six-minute blocking test inside the 12-minute window. The wider setup takes 13 minutes and misses that window. From the current frame, verify the hands are visible during the revised travel and both hands remain visible at B. Keep the ending mark unchanged so continuity can inspect the result. If the test fails, return the problem to the director and producer. A new location remains open until production verifies external permission.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Defer the wide setup. Nine minutes plus a four-minute reset is 13 minutes against the 12-minute window. Request the six-minute blocking test if the movement lead clears it. The director approves the current framing for the test, the producer confirms the time, and the camera operator runs it under their direction. Verify the hands are visible at B before releasing a revised shot plan. Hold any new location until the responsible property or permit authority grants permission."
+  },
+  "tools": {
+    "title": "Choose one way to continue",
+    "summary": "Use your shot or movement note to pick a next step. The job profiles provide a separate look at each occupation beyond this one production case.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Undecided",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Compare the activities you want to explore across six RIASEC dimensions.",
+        "purposeHint": "Useful when both kinds of work still sound appealing.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work preferences",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, working style and conditions that shape your decision.",
+        "purposeHint": "Useful when the work appeals to you but the setting or schedule is in doubt.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Another shortlist",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two other careers",
+        "description": "Put two career profiles side by side when an adjacent position belongs on the shortlist.",
+        "purposeHint": "Useful when the job title in an actual posting describes different work.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview preparation",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Turn your observations into interview questions",
+        "description": "Write down the specific artifact, work condition and open question you want to check with an employer.",
+        "purposeHint": "Useful once you have a named team or project to investigate.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full career profiles",
+    "profileLinks": [
+      {
+        "label": "Choreographers",
+        "href": "/en/career/jobs/choreographers"
+      },
+      {
+        "label": "Producers and Directors",
+        "href": "/en/career/jobs/producers-and-directors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "fit",
+      "question": "Should the camera move when the movement leaves frame?",
+      "answer": "Start by identifying what the audience needs to see and which continuity mark is fixed. If the performance depends on its travel, another angle may preserve more of the idea. If a larger frame weakens the reveal or the schedule will not accommodate it, a small blocking change can solve the actual problem. The production must agree on both fit and authorization before changing the day plan."
+    },
+    {
+      "id": "pay-structure",
+      "question": "How do I avoid underquoting a movement job for a film?",
+      "answer": "Separate a creative package from paid rehearsals, shoot support, any remount or pickup sessions and your out-of-pocket cost. Define who provides a rehearsal room and who pays if a shoot moves. For a staff or weekly production position, map the base and expected paid schedule first and list contingent compensation on its own line. Check the written terms before treating a contingent payment as income."
+    },
+    {
+      "id": "pay-level",
+      "question": "When would expanded responsibilities change a rate?",
+      "answer": "Look for an explicit change in the assignment, such as supervising an additional unit, accepting continuity responsibility across two locations or handling a pickup shoot. The producer or hiring organization may price that change as a new job tier, a weekly adjustment or an extra call. The title by itself cannot predict the adjustment. Record which deliverable you are agreeing to own and when the price will be updated."
+    },
+    {
+      "id": "pay-scope",
+      "question": "Is an assistant role worth it if I never lead a shoot?",
+      "answer": "It can be if you can connect a real piece of work to the decision later taken. For an aspiring producer, reconcile one revised call sheet with the approved crew plan and costs. For a choreographer, create a dated note that the rehearsal lead can put into use. If the entire job is forwarding unchanged documents, ask what supervised work is available before assuming it leads to either path."
+    },
+    {
+      "id": "pay-offer",
+      "question": "How can a day rate be compared to an annual number?",
+      "answer": "Compute guaranteed paid days times the rate before estimating discretionary work, then show prep, gaps and expenses separately. Put annual benefits and overtime terms on their own lines. A flat fee can still be a reasonable choice when the paid time is lower and approval windows are clear. Compare offers in the same labor market and role level to avoid treating California and New York department mixes as one market."
+    },
+    {
+      "id": "automation",
+      "question": "Can AI in an editing suite replace a coverage review in 2026?",
+      "answer": "Premiere’s Text-Based Editing can generate a timecoded transcript of spoken material and reflect transcript edits in a rough cut. A silent movement cue remains a visual review task. A transcript also does not check continuity, body framing, clearance or rights. A director or editor reviews the actual frames. A producer and the location authority retain their own approvals before any additional shoot can happen."
+    },
+    {
+      "id": "authority",
+      "question": "Do I need a permit just to plan choreography for a shoot?",
+      "answer": "Scope the actual activity first. Preparing an original paper sequence does not itself amount to filming on public property. When the work becomes a shoot, the venue, location authority and activity control the permission process, as the California and New York state park examples show. A choreographer can flag a dependency and a producer can coordinate the filing. An artistic approval or a receipt for the request leaves the agency decision open."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work-and-authority",
+      "title": "Occupational duties, tools and approvals",
+      "links": [
+        {
+          "label": "BLS dancers and choreographers",
+          "href": "https://www.bls.gov/ooh/entertainment-and-sports/dancers-and-choreographers.htm"
+        },
+        {
+          "label": "BLS producers and directors",
+          "href": "https://www.bls.gov/ooh/entertainment-and-sports/producers-and-directors.htm"
+        },
+        {
+          "label": "O*NET choreographer tasks",
+          "href": "https://www.onetonline.org/link/summary/27-2032.00#Tasks"
+        },
+        {
+          "label": "O*NET producers and directors tasks",
+          "href": "https://www.onetonline.org/link/summary/27-2012.00#Tasks"
+        },
+        {
+          "label": "Circular 52, choreography",
+          "href": "https://www.copyright.gov/circs/circ52.pdf",
+          "note": "Pages 1–3, class of work and fixation."
+        },
+        {
+          "label": "California State Parks film guidelines",
+          "href": "https://cdn.film.ca.gov/wp-content/uploads/2024/11/State-Parks-Filming-Guidelines.pdf#page=2",
+          "note": "Page 2, applying for a permit."
+        },
+        {
+          "label": "California Film Commission application process",
+          "href": "https://film.ca.gov/state-permits/permit-application/"
+        },
+        {
+          "label": "New York State Parks film shoot request",
+          "href": "https://parks.ny.gov/sites/default/files/FilmPhotoPermits.pdf#page=1",
+          "note": "Page 1, NYC region application and approval."
+        },
+        {
+          "label": "New York State Parks permit FAQ",
+          "href": "https://parks.ny.gov/about/contact-us/FAQ"
+        },
+        {
+          "label": "Adobe text-based editing",
+          "href": "https://helpx.adobe.com/premiere/desktop/edit-projects/edit-video-using-text-based-editing/overview-of-text-based-editing.html"
+        }
+      ]
+    },
+    {
+      "id": "oews-wages",
+      "title": "Wages and education financing",
+      "links": [
+        {
+          "label": "Choreographers national wage series",
+          "href": "https://www.onetonline.org/link/localwages/27-2032.00",
+          "note": "May 2025 OEWS, national annual and hourly five percentiles."
+        },
+        {
+          "label": "Choreographers in California",
+          "href": "https://www.onetonline.org/link/localwages/27-2032.00?st=CA",
+          "note": "May 2025 OEWS California occupational median."
+        },
+        {
+          "label": "Choreographers in New York",
+          "href": "https://www.onetonline.org/link/localwages/27-2032.00?st=NY",
+          "note": "May 2025 OEWS New York occupational median."
+        },
+        {
+          "label": "Producers and Directors national wage series",
+          "href": "https://www.onetonline.org/link/localwages/27-2012.00",
+          "note": "May 2025 OEWS, national annual and hourly five percentiles."
+        },
+        {
+          "label": "Producers and Directors in California",
+          "href": "https://www.onetonline.org/link/localwages/27-2012.00?st=CA",
+          "note": "May 2025 OEWS California occupational median."
+        },
+        {
+          "label": "Producers and Directors in New York",
+          "href": "https://www.onetonline.org/link/localwages/27-2012.00?st=NY",
+          "note": "May 2025 OEWS New York occupational median."
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Wage definition and survey coverage."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net price, cost and borrowing."
+        },
+        {
+          "label": "U.S. Department of Labor Apprenticeship 101",
+          "href": "https://www.apprenticeship.gov/sites/default/files/Apprenticeship101-20260501.pdf",
+          "note": "Registered Apprenticeship program framework."
+        }
+      ]
+    }
+  ]
+}

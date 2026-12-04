@@ -1,0 +1,591 @@
+{
+  "pairId": "operating-engineers-and-other-construction-equipment-operators-vs-pile-driver-operators",
+  "locale": "en",
+  "title": "Operating Engineers and Other Construction Equipment Operators vs. Pile Driver Operators: Which Crew Owns the Site Handoff?",
+  "description": "Compare general construction equipment work and pile driving by site responsibility, training, U.S. wages and a desk exercise in work records.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Two crews are scheduled for the same construction site. The grading record says the east zone is ready for review and the west is still in use. A separate foundation packet names a pile identifier that does not match the current project list. The general equipment operator documents the completed work area and unresolved boundaries. The pile driver operator records the mismatch so the right field lead can resolve the assignment. Choose general equipment work if you want varied assignments preparing or shaping construction sites. Choose pile driving if you want to specialize in a foundation crew whose work and reporting depend on a narrower set of equipment, records and handoffs.",
+    "roleA": {
+      "badgeTitle": "Operating Engineers and Other Construction Equipment Operators",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Operating Engineer, Heavy Equipment Operator",
+      "keywords": "Grading plan, daily work report, work area"
+    },
+    "roleB": {
+      "badgeTitle": "Pile Driver Operators",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Pile Driver Operator, Piledriver",
+      "keywords": "Foundation work package, pile ID, field review"
+    },
+    "interviewBoundaryTitle": "Ask who owns the work",
+    "interviewBoundaryQuestions": [
+      "How much of the role is moving among assignments or machines, and who checks the area before it changes hands?",
+      "Who verifies the work package and decides how an ID mismatch gets resolved when another crew is waiting?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe work interests. Use them to choose activities to explore. Qualifications and job performance depend on other evidence."
+  },
+  "topology": {
+    "title": "A work area and a foundation record have different readiness checks",
+    "summary": "The next crew needs to know the area’s status and the approved task before accepting a handoff. A note about one cannot settle the other.",
+    "ariaLabel": "A work area and a foundation record have different readiness checks",
+    "leftZoneTitle": "Operating Engineers and Other Construction Equipment Operators",
+    "leftSteps": [
+      {
+        "title": "Find the assigned area",
+        "detail": "Match the work area and task on the grading plan or work package to the day’s approved assignment."
+      },
+      {
+        "title": "Record what is complete",
+        "detail": "Use the daily report or site record to describe area status and open conflicts. Identify the version and reviewer who needs to see it."
+      },
+      {
+        "title": "Pass the handoff to the owner",
+        "detail": "The designated site lead accepts or holds the area handoff. The operator keeps unconfirmed zones visible."
+      }
+    ],
+    "centerZoneTitle": "Assigned area, plan and disposition",
+    "upperBridge": {
+      "title": "What passes to the foundation crew",
+      "line1": "Send the confirmed area status and who approved the handoff.",
+      "line2": "Keep any open zone separately identified."
+    },
+    "lowerBridge": {
+      "title": "What goes back to the field lead",
+      "line1": "Report a work package revision or ID mismatch without choosing a design change.",
+      "line2": "Name which approved source you need to resolve it."
+    },
+    "rightZoneTitle": "Pile Driver Operators",
+    "rightSteps": [
+      {
+        "title": "Check the assignment record",
+        "detail": "Read the approved foundation package and its pile identifiers. Compare the packet date or revision with the reference for the shift."
+      },
+      {
+        "title": "Record evidence or flag a conflict",
+        "detail": "Document completion or raise an identification discrepancy through the local process. Keep the open item attached to the correct package."
+      },
+      {
+        "title": "Accept the verified disposition",
+        "detail": "The authorized field or engineering owner confirms which document applies. Record the answer, date and reviewer in the handoff."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "An equipment title tells you which work may be assigned. The useful comparison is the report you produce and the crew that needs your decision next.",
+    "roleAColumn": "Operating Engineers and Other Construction Equipment Operators",
+    "roleBColumn": "Pile Driver Operators",
+    "expandButtonLabel": "Show Project mix and Changing paths",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Deliverable",
+        "roleA": "Assigned earthwork or site preparation and a traceable completion or exception record. The task can move from one zone or phase to another over the life of a project.",
+        "roleB": "Assigned pile work and a record tied to a particular foundation work package. A status or discrepancy is useful only when it identifies the right work item and version.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Tools and records",
+        "roleA": "Depending on the assignment, the role uses heavy equipment such as graders and excavators. For coordinating work, the team uses approved plan references, work maps and daily work reports.",
+        "roleB": "The assignment uses specialized pile driving equipment. The documentary side includes the foundation work package, pile ID list, reports and changes accepted by an authorized reviewer. This comparison uses paperwork only.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Approval boundary",
+        "roleA": "Operators document field status and flag conflicts. A supervisor or other appointed owner accepts the area handoff and directs disposition of changes within their authority.",
+        "roleB": "An operator reports the assigned work item and evidence. A field supervisor or engineering authority confirms a change to the approved foundation package. The authorization depends on the project and equipment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Work setting and trade-offs",
+        "roleA": "Outdoor sites and changing assignments can involve weather, travel, uneven project demand and early starts. Time waiting for a work area or another crew can make an otherwise clear task unpredictable.",
+        "roleB": "Foundation schedules can involve coordination with cranes, contractors, inspectors and civil crews. Piling can be assigned to specialized sites. Time away, noise and schedule changes matter even when the position sounds focused.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Employers and start",
+        "roleA": "Construction and civil infrastructure employers can hire through registered apprenticeship, employer training or other programs. BLS describes high school or equivalent as typical preparation.",
+        "roleB": "The foundation or marine construction employer may value specialized apprenticeship or assigned training. Ask when you can document, assist or take an authorized assignment and who evaluates readiness.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Project mix",
+        "roleA": "A general operator role can follow site preparation and projects of different sizes. Ask which equipment and work types are actually part of the opening.",
+        "roleB": "A pile driver opening may serve commercial foundations, transportation or marine infrastructure. Verify how long specialists stay on a project and how assignments are handled between phases.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Changing paths",
+        "roleA": "Experience with work plans and site coordination can carry into a foundation specialty. Special equipment, assignments, certification and employer evaluation need separate verification.",
+        "roleB": "Specialty site documentation can transfer to wider equipment work. Verify opportunities to build breadth and the employer’s training and evaluation for every relevant assignment.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An area handoff and an unmatched item number",
+    "summary": "This is a simulated administrative handoff. No equipment is operated. Each crew reads a different work record.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "A daily report states east-zone grading is complete and west-zone survey is in progress. The pile work order says P2 and the project list says P3. The packet contains no signed change.",
+    "triggerCaveat": "The project roles and release steps here are mock rules. Actual project records, access, authorization and safe work are governed by the employer and site.",
+    "rows": [
+      {
+        "stage": "Report the area status",
+        "roleLabel": "General equipment operator",
+        "tone": "roleA",
+        "verifiedFacts": "East grading is recorded complete. West is occupied by surveying.",
+        "openGaps": "East is awaiting area acceptance and west remains unavailable.",
+        "actionAndApproval": "Record both conditions and ask the assigned site lead for the handoff disposition. Keep the west zone open."
+      },
+      {
+        "stage": "Flag the unmatched ID",
+        "roleLabel": "Pile driver operator",
+        "tone": "roleB",
+        "verifiedFacts": "The work order and project list identify different pile items.",
+        "openGaps": "The controlling item or approved correction is unresolved.",
+        "actionAndApproval": "Record both identifiers and document versions. Send the mismatch to the foundation lead for an authorized decision."
+      },
+      {
+        "stage": "Close only after review",
+        "roleLabel": "Site and foundation leads",
+        "tone": "roleB",
+        "verifiedFacts": "The affected zone and work package can be traced to separate records.",
+        "openGaps": "Neither record independently clears the other requirement.",
+        "actionAndApproval": "The site lead records an area decision. The responsible foundation or engineering reviewer confirms the approved package and sends it to the authorized recipient."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Verify both documents before calling the handoff complete",
+    "recoveryAcceptanceCriteria": "Accept the area handoff only when a named reviewer records the relevant zone and decision. Accept the foundation item only when the responsible reviewer confirms the current package and resolves the recorded mismatch. Preserve a separate status and review date for each.",
+    "defenseLayerNote": "An area can have an accepted handoff while the assigned work item is still unclear. Keep the two records separate rather than using one update as clearance for both."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "Both BLS rows identify the detailed occupations. The difference between an annual estimate and a signed job agreement can be large when hours and project schedules vary.",
+    "salaryHeading": "What the U.S. wage figures measure",
+    "salaryBody": "May 2025 U.S. BLS OEWS annual p10, p25, p50, p75 and p90 for Operating Engineers and Other Construction Equipment Operators (47-2073) were $42,190, $48,680, $59,850, $77,170 and $101,090. Pile Driver Operators (47-2072) were at $48,790, $58,510, $73,300, $106,430 and $124,600. The ranges overlap, and the exact same-period annual employee rows differ by $13,450 at the median. Gross straight-time wages do not include overtime premiums or employer benefits. The gap does not account for experience, training time, job location or actual operating hours.\n\nJob offers can use an hourly rate and separate terms for scheduled hours, overtime, differentials or travel. An apprenticeship can set stepped wages and training obligations. Read which amounts are guaranteed and which depend on assignments, hours or other contract terms.\n\nFor the same city and comparable career stage, compare wages for guaranteed hours, then lay out variable hours, travel costs and unavailable workdays separately. Use a five-year sheet to time apprentice wages, program costs, paid training and the start of full rates. Include net education costs and lost income if one path requires unpaid classes or a delayed start.",
+    "certs": [
+      {
+        "name": "Construction crane and derrick scope",
+        "officialScope": "Federal OSHA’s construction scope lists dedicated pile drivers among covered equipment and has separate scope and exceptions. Its operator requirements distinguish training, certification or licensing, and employer evaluation where required.",
+        "workplaceBoundary": "The rule follows the assignment and equipment. A general equipment title by itself neither creates nor removes a crane certification requirement. Certification does not substitute for the employer’s required evaluation.",
+        "verificationTips": "Ask the employer to identify which federal and state rules apply to the actual assignment.",
+        "officialLinks": [
+          {
+            "label": "OSHA construction equipment scope",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1400"
+          },
+          {
+            "label": "Federal operator requirements",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/xhtml/CFR-2025-title29-vol8-sec1926-1427.html"
+          }
+        ]
+      },
+      {
+        "name": "Two state construction examples",
+        "officialScope": "Washington WAC and California Title 8 publish construction crane operator qualifications, training and evaluation rules for covered work.",
+        "workplaceBoundary": "Washington and California illustrate specific state paths. Check the sector, equipment and site rather than assuming those examples apply outside those states or to unrelated machinery.",
+        "verificationTips": "Read the applicable construction rule and ask what documentation the employer uses for a permitted assignment.",
+        "officialLinks": [
+          {
+            "label": "Washington construction qualification rules",
+            "href": "https://app.leg.wa.gov/wac/default.aspx?cite=296-155-53300"
+          },
+          {
+            "label": "California construction operator rules",
+            "href": "https://www.dir.ca.gov/Title8/5006_2.html"
+          }
+        ]
+      },
+      {
+        "name": "Registered apprenticeship",
+        "officialScope": "Apprenticeship.gov describes paid work and related instruction in registered apprenticeships. Programs define eligibility and progression.",
+        "workplaceBoundary": "Apprenticeship offers training for the trade. A program completion or broad certification does not automatically permit every specialty assignment.",
+        "verificationTips": "Check paid hours, progression, classes, travel and who performs the employer’s evaluation.",
+        "officialLinks": [
+          {
+            "label": "U.S. Registered Apprenticeship",
+            "href": "https://www.apprenticeship.gov/"
+          },
+          {
+            "label": "Operating engineer program example",
+            "href": "https://sccollege.edu/academics/areasofstudy/apprenticeships/apprenticeship-operating-engineers"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to check before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Dispatch and coverage",
+        "question": "Where am I expected to be when a project changes or a shift is canceled?"
+      },
+      {
+        "label": "Evaluation",
+        "question": "What work will I be qualified to take after training, and who documents the evaluation?"
+      },
+      {
+        "label": "Pay terms",
+        "question": "Which travel, training or shift payments are guaranteed, and which hours depend on project demand?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolio",
+    "title": "Four weeks of paper-only site records",
+    "summary": "Use public administrative documentation and synthetic plans. Each work sample should show date, scope and approval ownership. Keep the exercise entirely offsite.",
+    "tracks": [
+      {
+        "id": "plan-1",
+        "title": "General equipment track",
+        "badge": "Area handoffs",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Extract the location, date and reviewer fields from a public daily report and fill them with synthetic values."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Sketch an administrative readiness table for two mock zones. Label each confirmed state and owner without creating a site execution plan."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a handoff note for a delayed document approval. Give the recipient enough to identify the missing record and contact the assigned reviewer."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a revision history for a mock daily report. Show that the old state can still be found after the accepted correction."
+          }
+        ]
+      },
+      {
+        "id": "plan-2",
+        "title": "Pile driver track",
+        "badge": "Work package checks",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create a synthetic foundation package index with revision, item ID and reviewer for each entry."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Compare two mock ID lists and make an exception register. Record the type of mismatch and who should resolve it."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the public operator rule for responsibility categories and distinguish training documentation, certification and employer evaluation on a paper checklist."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a short acceptance summary for a resolved mock file. Make it possible to verify the responsible reviewer, date and controlling version."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Pick a skill you want to develop",
+    "summary": "Test whether the documentation and coordination work is interesting. Work schedules and travel need a separate check.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Describe an area status",
+        "summary": "Write what is complete and what remains unresolved using location and date.",
+        "interviewQuestions": [
+          "Which report shows the area status for another crew?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Spot a record mismatch",
+        "summary": "Compare an assigned item with the approved reference and explain the difference without guessing a replacement.",
+        "interviewQuestions": [
+          "Who verifies the controlling work package?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Preserve the handoff",
+        "summary": "Include reviewer, date and accepted disposition so someone can reproduce the change.",
+        "interviewQuestions": [
+          "How do afternoon and morning crews see the same status?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Job travel",
+        "summary": "Assignments may change by project and season.",
+        "interviewQuestions": [
+          "How far would I travel between the usual projects?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Start times and shifts",
+        "summary": "Weather and other crews can affect hours and waiting time.",
+        "interviewQuestions": [
+          "What schedule and paid minimum does the offer guarantee?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Training access",
+        "summary": "Employer evaluation and appropriate training depend on the assignment.",
+        "interviewQuestions": [
+          "What work will I get to learn after the first training period?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "How much of the role is moving among assignments or machines, and who checks the area before it changes hands?",
+      "Who verifies the work package and decides how an ID mismatch gets resolved when another crew is waiting?"
+    ],
+    "crossTrackNote": "Choose the conditions that fit your actual life even if both kinds of field work interest you.",
+    "offlinePrintHint": "Bring a mock completed report to ask which information a shift lead expects to see."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with two site records",
+    "summary": "Choose either track. Read for one minute, write a status note for three minutes, and check it for one. The public form illustrates administrative fields. All record facts and decisions below are simulated.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "The Tuesday daily report R3 says east-zone grading is complete and awaiting the site lead’s acceptance. West-zone survey is in progress and the area is unavailable. The site lead decides whether to accept a zone handoff."
+      },
+      {
+        "text": "Foundation work order F4 lists P2. The project list L5 lists P3 for the same assigned slot. Neither record includes an approved change or identifies a controlling revision for that slot. The foundation lead obtains the authorized engineering disposition before the assignment record is corrected. No equipment action is requested."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "WSDOT inspector daily report form",
+        "href": "https://wsdot.wa.gov/publications/fulltext/forms/422-004.pdf"
+      },
+      {
+        "label": "Wisconsin DOT daily work report reference",
+        "href": "https://awpkb.dot.wi.gov/Content/constr/LETContract/ContractProgress/DWRs.htm"
+      }
+    ],
+    "taskA": {
+      "title": "A. Write the area status",
+      "instruction": "List the two zones from R3, note which approval is missing and identify the person who can give it. Record the separate foundation paperwork conflict."
+    },
+    "taskB": {
+      "title": "B. Write the work package exception",
+      "instruction": "Trace both identifiers to their records and name the owner who obtains a decision. Preserve each zone’s current status and record no approved change."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass by meeting every Common check and every check for your selected track.",
+    "rubricItems": [
+      "Common: State east complete awaiting acceptance and west still unavailable.",
+      "Common: Preserve F4 P2 and L5 P3 without treating either as an approved correction.",
+      "Track A: Route the area handoff to the site lead.",
+      "Track A: State that a completed activity is still awaiting acceptance.",
+      "Track B: Route the conflict to the foundation lead for the specified disposition.",
+      "Track B: Keep the assigned item unresolved until the controlling record is confirmed."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Tuesday R3 shows east grading complete and awaiting the site lead’s acceptance. West is unavailable while surveying is in progress. I would send the site lead this status and keep east pending rather than call it accepted. F4 names P2 and L5 names P3 for the same slot, with no approved correction. I would preserve both references and record the foundation conflict separately from the area handoff.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "F4 names P2 and L5 names P3 for the same slot. No approved change identifies the controlling item, so I would keep the assignment unresolved and send both references to the foundation lead to obtain the engineering disposition. R3 has east complete and awaiting acceptance, and west remains unavailable during surveying. Preserve each status and both item references until the responsible reviewer documents the decision."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Pick the tool that helps you compare another trade, assess schedule needs or write down questions for a local training program.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Operating Engineers and Other Construction Equipment Operators",
+        "href": "/en/career/jobs/operating-engineers-and-other-construction-equipment-operators"
+      },
+      {
+        "label": "Pile Driver Operators",
+        "href": "/en/career/jobs/pile-driver-operators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "jobs",
+      "question": "Does a general equipment operator do the same work as a pile driver operator?",
+      "answer": "A general equipment operator handles assignments like site preparation across projects. A pile driver operator handles assigned foundation work. Employers can define overlap, but equipment and employer requirements follow the duty being assigned."
+    },
+    {
+      "id": "cards",
+      "question": "Does equipment certification cover every assignment?",
+      "answer": "Check what the certification covers, what the employer must evaluate and which state or federal rules apply to that equipment and setting. A credential is one piece of the authorization record."
+    },
+    {
+      "id": "pay",
+      "question": "Why compare the contract if the pile driver median is higher?",
+      "answer": "Compare hourly base, guaranteed hours, training steps and documented travel or overtime terms. Check whether each level expands your authorized assignments or only increases time on standby. Compare equivalent local offers using paid hours, start dates, expenses and benefits before relying on an annual national estimate."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "A digital daily report can organize time, area and review records. An approved drafting tool can format a handoff. The responsible people still need to verify records, reconcile revisions and authorize decisions. A generated status is insufficient proof of readiness."
+    },
+    {
+      "id": "use",
+      "question": "Does a complete site record resolve an item assignment?",
+      "answer": "It can document the area status. A foundation item mismatch still needs resolution through its own authoritative package and responsible reviewer. The next crew can see both statuses in a good handoff."
+    },
+    {
+      "id": "start",
+      "question": "How can I test interest before joining a crew?",
+      "answer": "Try preparing a synthetic daily note or discrepancy record from public form headings. Then ask a program about supervised training, certification expectations, schedule and the kinds of work new hires are authorized to do."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "U.S. occupations and wages",
+      "links": [
+        {
+          "label": "O*NET construction equipment operators",
+          "href": "https://www.onetonline.org/link/summary/47-2073.00#Tasks"
+        },
+        {
+          "label": "O*NET pile driver operators",
+          "href": "https://www.onetonline.org/link/summary/47-2072.00#Tasks"
+        },
+        {
+          "label": "O*NET equipment operator national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2073.00"
+        },
+        {
+          "label": "BLS construction equipment operators",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/construction-equipment-operators.htm"
+        },
+        {
+          "label": "BLS May 2025 OEWS",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "label": "BLS survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "BLS occupational pathways",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        }
+      ]
+    },
+    {
+      "id": "reg",
+      "title": "Rules for covered equipment and training",
+      "links": [
+        {
+          "label": "Federal scope",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1400"
+        },
+        {
+          "label": "Federal operator requirements",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/xhtml/CFR-2025-title29-vol8-sec1926-1427.html"
+        },
+        {
+          "label": "Washington construction crane rule",
+          "href": "https://app.leg.wa.gov/wac/default.aspx?cite=296-155-53300"
+        },
+        {
+          "label": "California construction crane rule",
+          "href": "https://www.dir.ca.gov/Title8/5006_2.html"
+        },
+        {
+          "label": "Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/"
+        },
+        {
+          "label": "Operating engineer apprenticeship example",
+          "href": "https://sccollege.edu/academics/areasofstudy/apprenticeships/apprenticeship-operating-engineers"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Public project documentation",
+      "links": [
+        {
+          "label": "WSDOT daily report form",
+          "href": "https://wsdot.wa.gov/publications/fulltext/forms/422-004.pdf"
+        },
+        {
+          "label": "FHWA construction inspection documents",
+          "href": "https://www.fhwa.dot.gov/construction/cpmi04d1.cfm"
+        },
+        {
+          "label": "Wisconsin DOT daily reports",
+          "href": "https://awpkb.dot.wi.gov/Content/constr/LETContract/ContractProgress/DWRs.htm"
+        }
+      ]
+    }
+  ]
+}

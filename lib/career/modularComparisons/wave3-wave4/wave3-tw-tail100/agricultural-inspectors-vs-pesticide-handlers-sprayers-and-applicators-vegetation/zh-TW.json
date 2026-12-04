@@ -1,0 +1,614 @@
+{
+  "pairId": "agricultural-inspectors-vs-pesticide-handlers-sprayers-and-applicators-vegetation",
+  "locale": "zh-TW",
+  "title": "農產品查驗與稽查人員 vs 植被農藥施用人員：農品批號能對上，就能證明技術人員有資格嗎？",
+  "shortTitle": "農產品查驗與稽查人員 vs 植被農藥施用人員",
+  "description": "從臺灣農品查驗與農藥代噴法定責任，核對批次、證書、登記和文件工作。附離線紙面試做。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "農場的批次清冊少一張佐證，另一份外包服務表有人填了姓名卻沒有相應證書。農產品查驗與稽查人員核批次、來源與抽驗證據。植被農藥施用人員職涯在臺灣若涉及依法登記的代噴業務，另看業者登記、技術人員證書和可負責的範圍。想查農產品及處置責任，先看查驗；想負責具資格的委託服務，先看正式訓練、個人領證、業者登記和紀錄責任。",
+    "roleA": {
+      "badgeTitle": "農產品查驗與稽查人員",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "查農產品驗證、產地抽驗、稽核與資料助理",
+      "keywords": "批次、來源、抽驗案、報告及收件"
+    },
+    "roleB": {
+      "badgeTitle": "植被農藥施用人員",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "查農藥代噴技術人員、場域植被維護相關職",
+      "keywords": "業者登記、技術人員、證書、服務紀錄"
+    },
+    "interviewBoundaryTitle": "問清楚雇主要求哪兩種證明",
+    "interviewBoundaryQuestions": [
+      "同批次的報告有缺件，你需要補哪一張，誰有權作產品判斷？",
+      "雇主登記、個人證書和服務紀錄如何分開管，誰能核人員資格？"
+    ],
+    "riasecBoundaryNote": "何倫碼只提示可能偏好的活動。學經歷、工作條件及職務授權仍須逐一核對。"
+  },
+  "topology": {
+    "title": "產品收件與服務資格用不同的表",
+    "summary": "農品查驗整理批次和報告，代噴類工作查業者、人員資格與委託紀錄。批次已收及人員有證兩種狀態各自覆核。",
+    "ariaLabel": "農產品查驗與稽查人員與植被農藥施用人員交件對照",
+    "leftZoneTitle": "農產品查驗與稽查人員",
+    "leftSteps": [
+      {
+        "title": "查案與批次",
+        "detail": "批號、來源與報告要對上"
+      },
+      {
+        "title": "留補件或待核",
+        "detail": "只有收件不先作合格判斷"
+      },
+      {
+        "title": "交查驗主管",
+        "detail": "核證後由批次承辦更新"
+      }
+    ],
+    "centerZoneTitle": "交接證據",
+    "upperBridge": {
+      "title": "農品批次書面資料",
+      "line1": "資料對照、缺件及收件",
+      "line2": "處置依有權機關"
+    },
+    "lowerBridge": {
+      "title": "委託資格清冊",
+      "line1": "業者、證書及服務案",
+      "line2": "不能替農品寫合格"
+    },
+    "rightZoneTitle": "植被農藥施用人員",
+    "rightSteps": [
+      {
+        "title": "查業者資料",
+        "detail": "區分已登記與準備申請"
+      },
+      {
+        "title": "查個人證書",
+        "detail": "從證明核適用範圍及時點"
+      },
+      {
+        "title": "交資格管理",
+        "detail": "未有相符證明，維持待確認"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "同一場域，兩種職務的八欄差異",
+    "summary": "農品、植物檢疫、有機或產銷履歷分不同制度。代噴業者的登記與技術人員證明是另一套規則。",
+    "roleAColumn": "農產品查驗與稽查人員",
+    "roleBColumn": "植被農藥施用人員",
+    "expandButtonLabel": "展開其餘 3 項",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "dimension": "主要交付",
+        "roleA": "抽驗或查驗案件目錄、批次與來源比對、報告索引和待補證據。依案件接續行政處理或驗證。",
+        "roleB": "能讓業者確認誰以何種資格負責受託服務，保留登記、證書適用及工作紀錄；內容依實際分工及規定。",
+        "id": "row-1",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "第一份憑證",
+        "roleA": "護住產品批號和有效報告是否一對一。收到但尚未核對，先留受理狀態及負責人。",
+        "roleB": "業者登記和人員證書各查原件。培訓報名、及格、取得證書及受雇是不同階段。",
+        "id": "row-2",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "學歷及用人",
+        "roleA": "農業藥物試驗所試驗分析員樣本列相關學士、科目學分及英文文獻閱讀能力；此職做評估支援，與機關查驗任用條件分開。",
+        "roleB": "代噴業者須設合格技術人員；訓練報名條件依當年度簡章及規定，錄訓與雇主聘任條件各查。人員應受共同及專業科目訓練並按規定申請證書。",
+        "id": "row-3",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "一線工具",
+        "roleA": "文件索引、批次清冊、公開查驗紀錄、報告收件單及試算表。用案號保留原始與更正版。",
+        "roleB": "業者登記資料、技術人員證書、委託服務與責任欄。用到期或適用範圍檢核表，不能由一張報名表補證書。",
+        "id": "row-4",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "誰作決定",
+        "roleA": "依權責確認檢驗、准予販售或其他處理，不以產品標示或代噴服務紀錄當正式決定。",
+        "roleB": "技術人員依證書及業者依法登記的工作責任；沒有權代查驗機關作判定，也不靠業者的登記取代個人資格。",
+        "id": "row-5",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "跨人工作",
+        "roleA": "要與經營者、受委託檢驗、主管機關及驗證組織對資料，再核相應程序。",
+        "roleB": "要對業者行政、人員資格及委託方釐清責任。關係人互稱已完成時，也要按紀錄可核程度標狀態。",
+        "id": "row-6",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "轉職補強",
+        "roleA": "有田間或接案經驗可帶實際批次與產品背景；補來源查核、行政證據及雇主需要的學歷或驗證訓練。",
+        "roleB": "有農品查驗背景可帶文件和追溯能力；欲受任為技術人員，仍按公開訓練、測驗、申請及業者登記條件。",
+        "id": "row-7",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "實際工作代價",
+        "roleA": "會遇批次多、行程散、對同一件反覆補證。想避外勤，先查工作偏市場抽驗、計畫助理還是資料管理。",
+        "roleB": "季節、天候、外出及排班依職缺而變，辦務同時也有文件待更正。問給付方式、保證時數、交通與資格維持。",
+        "id": "row-8",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "一個產品報告待收，一張人員證書待找",
+    "summary": "情境模擬。同據點這次只處理文件清冊。",
+    "triggerLabel": "十二月五日十一時，兩冊同時交核：",
+    "triggerBody": "農品 B5 五件，三件有同批次報告、一件未收到報告、一件批號不合。代噴資格 Q4 四筆，業者登記已確認；兩筆有相符人員證書，一筆證書範圍不符，一筆沒有證書原件。v1 及所有原件保留，v2 未核。",
+    "triggerCaveat": "全部案號、職權與數字為紙面自編，不涉及農藥用法或現場安排。",
+    "rows": [
+      {
+        "stage": "查驗收件",
+        "roleLabel": "農產品查驗與稽查人員",
+        "verifiedFacts": "五件有三件報告可對批次。",
+        "openGaps": "一件未收、一件批號不符。",
+        "actionAndApproval": "交查驗主管，再由批次承辦更版。",
+        "tone": "roleA"
+      },
+      {
+        "stage": "整理委託人員資格",
+        "roleLabel": "植被農藥施用人員",
+        "verifiedFacts": "業者已登記，兩人文件相符。",
+        "openGaps": "一不符、一未見證書。",
+        "actionAndApproval": "交業者資格管理人查證，服務紀錄承辦按確認更新。",
+        "tone": "roleB"
+      },
+      {
+        "stage": "留待證而不代決定",
+        "roleLabel": "文件承辦",
+        "verifiedFacts": "兩套原件與 v1 可讀。",
+        "openGaps": "v2 未核，未做產品或人員的正式判定。",
+        "actionAndApproval": "有相應證明和覆核才變動狀態。",
+        "tone": "roleA"
+      }
+    ],
+    "recoveryAcceptanceTitle": "什麼時候能從待補改成已確認？",
+    "recoveryAcceptanceCriteria": "報告缺收與批號不合先找相應原據；人員證書也逐份按適用範圍另核。不同受件人確認後，留下時間及有效版，仍按程序另核正式責任。",
+    "defenseLayerNote": "此處只檢文件與受權分工。收到報告、證書相符或業者登記各只支持自己的欄。"
+  },
+  "payAndCerts": {
+    "title": "臺灣農業廣組及兩職待遇怎麼比較",
+    "summary": "勞動部職類薪資以工業及服務業受僱員工為主，沒有農品查驗或植被農藥施用的個別列。",
+    "salaryHeading": "研究發展服務子欄可看，兩個精確職名無欄",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3 農業技術及農業推廣人員，114 年 7 月平均經常性薪資新臺幣 50,177 元，113 年全年均在職者平均薪資所得 77.8 萬元；表 15 研究發展服務業同列 37,605 元、49.4 萬元。這個列名含農業技術及推廣，僅供受僱產業背景；未單列農產品查驗，也找不到可核的代噴技術人員專欄，不能相減作為兩個單一職名的薪資差。\n\n查驗職可按機關職等、計畫聘期或個別公司月給；研究助理、第三方與機關查驗另算，先列保證給付、外勤與津貼。受僱服務可按月、按日或部分排班；若按承攬，款項是業務收入，要扣人力、交通、等待與空班，不能拿總款當個人薪資。\n\n同城同級列保證年額、工時、車程、空班與書面浮動。能主責文件覆核、受任為業者技術人員及管理責任須查是否對應職等；只做資料支援或派工協助按實際條件。先核低案量月份或看跨區費用領不領得到。",
+    "certs": [
+      {
+        "name": "農產品抽驗及資料查核",
+        "officialScope": "主管機關依農產品抽驗辦法及其他適用規定辦理。計畫、驗證或地方主管機關公告各列所需學經歷。",
+        "workplaceBoundary": "同批報告可用作查核證據，產品結果或主管機關處置需按實際授權。",
+        "verificationTips": "查雇主是否屬主管機關、受託檢驗或內部品質支援。",
+        "officialLinks": [
+          {
+            "label": "農藥使用及農產品農藥殘留抽驗辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0140018&flno=9"
+          },
+          {
+            "label": "農糧署｜書面查驗及紀錄",
+            "href": "https://www.afa.gov.tw/cht/index.php?act=download&ids=22120#page=8",
+            "note": "只看紀錄、簽認及文件移送欄。"
+          },
+          {
+            "label": "臺中市農業局｜作物生產科分工",
+            "href": "https://www.agriculture.taichung.gov.tw/12889/13054/13060/13063/312161"
+          },
+          {
+            "label": "農業藥物試驗所｜試驗分析員徵才",
+            "href": "https://www.acri.gov.tw/Uploads/Item/3844822f-6c78-4ffa-85bc-29c3f6b01d0b.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "name": "代噴業者登記與技術人員證書",
+        "officialScope": "農藥管理法規定代噴業者置技術人員，向當地直轄市或縣市主管機關辦登記。人員經兩類訓練及測驗後按規定申請證書。",
+        "workplaceBoundary": "一般須年滿十八，共同測驗及格後兩年內須通過專業測驗，各科六十分為及格；既有合格證明的例外依辦法。證書範圍與業者登記都需核；不可代替產品查驗。",
+        "verificationTips": "核年度訓練、地方登記及人員證書的實際資料。",
+        "officialLinks": [
+          {
+            "label": "農藥管理法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0140012"
+          },
+          {
+            "label": "農業部｜農藥代噴技術人員訓練辦法",
+            "href": "https://law.moa.gov.tw/LawContent.aspx?id=FL045981&media=print"
+          },
+          {
+            "label": "農業藥物試驗所｜115 年代噴技術人員訓練簡章",
+            "href": "https://www.acri.gov.tw/Uploads/Item/19e93d16-c1ab-425a-8e02-a275367d51a1.pdf#page=10",
+            "note": "只讀取得證明及資格事項。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿到聘用條件後逐項比",
+    "interviewChecklistQuestions": [
+      {
+        "label": "收入",
+        "question": "按月、按日、按案或承攬，保證多少？"
+      },
+      {
+        "label": "責任",
+        "question": "以何資格任職，職等與責任有書面對照嗎？"
+      },
+      {
+        "label": "工時",
+        "question": "外勤交通、等待、淡季及加班按什麼計？"
+      },
+      {
+        "label": "文件",
+        "question": "誰核批次報告或技術人員證書，誰更新？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你想負責產品證據還是服務資格？",
+    "summary": "一張是批次與報告，一張是人員與業者。先選想查的資料，再問職缺的責任和工作條件。",
+    "skillsHeading": "技能｜想負責的成果",
+    "conditionsHeading": "條件｜想維持的安排",
+    "skillsOptions": [
+      {
+        "id": "item-1",
+        "track": "roleA",
+        "label": "能把報告對回批號",
+        "summary": "不相符的資料留錯誤原因和來源。",
+        "interviewQuestions": [
+          "收件後誰覆核適用？"
+        ]
+      },
+      {
+        "id": "item-2",
+        "track": "roleA",
+        "label": "會留待收待核",
+        "summary": "能把收到和已核區隔。",
+        "interviewQuestions": [
+          "旁證能補哪一欄？"
+        ]
+      },
+      {
+        "id": "item-3",
+        "track": "roleB",
+        "label": "可核人員與業者",
+        "summary": "用紙面分技術人員證書與公司登記。",
+        "interviewQuestions": [
+          "何時回查官方證明？"
+        ]
+      },
+      {
+        "id": "item-4",
+        "track": "roleB",
+        "label": "會記委託責任",
+        "summary": "保留日期、服務證據與尚待補的欄。",
+        "interviewQuestions": [
+          "哪份紀錄可由你上簽？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "item-1",
+        "track": "roleA",
+        "label": "能持續追產品來源",
+        "summary": "批次會重複出現，要核版本及實際日期。",
+        "interviewQuestions": [
+          "缺少資料要找哪些單位？"
+        ]
+      },
+      {
+        "id": "item-2",
+        "track": "roleB",
+        "label": "可接受外勤及季節差",
+        "summary": "職務可能受時程影響，先查上下班及交通。",
+        "interviewQuestions": [
+          "等候和空班怎計？"
+        ]
+      },
+      {
+        "id": "item-3",
+        "track": "roleB",
+        "label": "願準備資格文件",
+        "summary": "不同年度、聘任條件及服務責任另核。",
+        "interviewQuestions": [
+          "訓練後如何由雇主確認資格？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "同批次的報告有缺件，你需要補哪一張，誰有權作產品判斷？",
+      "雇主登記、個人證書和服務紀錄如何分開管，誰能核人員資格？"
+    ],
+    "crossTrackNote": "可看產品品質、驗證支援及植被維護的雇主公告；三類職務的證明與受權分開問。",
+    "offlinePrintHint": "紙上各選一項技能和條件，拿實際職缺確認。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜農品五筆，資格四筆，哪欄還不能改？",
+    "summary": "五分鐘做一軌。農糧署書面查驗程序可看紀錄與簽認，農業部簡章可看共同科目與證書責任。以下只處理自編文件。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開工作材料：",
+    "publicLinks": [
+      {
+        "label": "農糧署｜書面查驗及紀錄",
+        "href": "https://www.afa.gov.tw/cht/index.php?act=download&ids=22120#page=8",
+        "note": "只看紀錄、簽認及文件移送欄。"
+      },
+      {
+        "label": "農業部｜農藥代噴技術人員訓練辦法",
+        "href": "https://law.moa.gov.tw/LawContent.aspx?id=FL045981&media=print"
+      },
+      {
+        "label": "農業藥物試驗所｜115 年代噴技術人員訓練簡章",
+        "href": "https://www.acri.gov.tw/Uploads/Item/19e93d16-c1ab-425a-8e02-a275367d51a1.pdf#page=10",
+        "note": "只讀取得證明及資格事項。"
+      }
+    ],
+    "factSummaryHeading": "離線資料：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：十二月五日十一時，B5 五筆：三筆同批報告、一筆未收報告、一筆批號不符。Q4 四筆：業者登記已確認，兩筆相符、一筆證書範圍不符、一筆未見證書。留原件及 v1，v2 未核。"
+      },
+      {
+        "text": "A 軌卡：以五筆為分母，算有同批報告比。未收和批號不符各保留，不能寫產品合格。交查驗主管覆核，批次承辦更新。"
+      },
+      {
+        "text": "B 軌卡：以四筆為分母，算相符證書比。範圍不符追適用證明、未見追原件，兩筆待核。交業者資格管理人，再由服務紀錄承辦更新。"
+      }
+    ],
+    "taskA": {
+      "title": "A軌｜批次報告收件表",
+      "instruction": "列時點、B5、Q4、兩套狀態、原件和版本。算同批報告比、兩種缺口與禁止推論，寫核／更新人。"
+    },
+    "taskB": {
+      "title": "B軌｜技術資格待證表",
+      "instruction": "列時點、B5、Q4、兩套狀態、原件和版本。算相符證書比，寫兩筆各查什麼及後續核／更新人。"
+    },
+    "rubricTitle": "展開評分與雙軌樣答",
+    "rubricHeading": "各軌四個核對點",
+    "rubricPassRule": "所選軌道同時符合共用兩點及該軌兩點即可。",
+    "rubricItems": [
+      "共用：十二月五日十一時，B5 三具證、一未收、一批號不符；Q4 兩相符、一範圍不符、一缺證書；業者登記已確認。",
+      "共用：原件及 v1 留，v2 未核。",
+      "A軌：3÷5＝60%；未收與不符另查，不填產品合格。",
+      "A軌：查驗主管核，批次承辦更新。",
+      "B軌：2÷4＝50%；不符查適用證明，未見追原件，兩筆待核。",
+      "B軌：業者資格管理人確認，服務紀錄承辦更新。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "十二月五日十一時，B5 五筆三同批報告、一未收、一批號不符。Q4 四筆兩相符、一範圍不符、一未見證書，業者已登記。留原件及 v1，v2 未核。3÷5＝60%，未收追報告，不符查批號原據，不能寫產品合格。查驗主管核，批次承辦更新。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "十二月五日十一時，B5 五筆、三同批報告、一未收、一批號不符；Q4 四筆，業者已登記，兩相符、一範圍不符、一未見證書。原件、v1 留，v2 未核。2÷4＝50%；查不符者的適用證明，未見者查原件，兩筆待核。業者資格管理人確認，服務紀錄承辦更新。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週做批次查驗或資格查核作品",
+    "summary": "可讀公開法規及訓練文件，離線全用模擬紀錄。兩軌只寫文件。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "農產品查驗與稽查人員",
+        "badge": "農產品查驗與稽查人員",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交查驗資料卡。看農糧署查驗紀錄及簽認，離線製批次、報告、收件、簽認及流向欄。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交新版批號範圍對照。另造四份清冊，含分批、重複檔及一筆日期已核改，讓另一人依原報告逐件找出應保留的原件。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交一份收件及更正備忘。依農糧署公開查驗文書另列四份文件的收件、改版、覆核及去向；同伴能回查經覆核的一筆，並指出未獲證明的狀態。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交批次原件索引及修訂紀錄。請同伴核每筆能否找到批號、日期、覆核、尚未合格的理由。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "植被農藥施用人員",
+        "badge": "植被農藥施用人員",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交法定資格卡。讀農藥管理法的業者登記及代噴技術人員，離線分業者、主管、個人證書三欄。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交訓練、測驗與發證路徑圖。照年度簡章列共同、專業、成績、申請及證書，不填技術內容。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交資格差異備忘。自編證書相符、不符、未見原件三類，保留可核依據及下一手。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交委託文件卷。讓同伴查一筆已確認、一筆仍待核，說誰可更新和需看何證明。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "把選擇落到下一步",
+    "summary": "試完先看喜歡哪份文件，再選其他工作、記問題或比工作條件。",
+    "cards": [
+      {
+        "id": "compare",
+        "href": "/zh-TW/career/compare",
+        "meta": "換職業",
+        "badge": "比較兩職",
+        "tone": "roleA",
+        "title": "比較工作方向",
+        "description": "換農品查驗、品質支援或植被維護找職務差異。",
+        "purposeHint": "換農品查驗、品質支援或植被維護找職務差異。",
+        "ctaLabel": "前往職業對比"
+      },
+      {
+        "id": "worksheet",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet",
+        "meta": "留證據",
+        "badge": "探索工作表",
+        "tone": "neutral",
+        "title": "把資格和書面責任寫下",
+        "description": "留查件、覆核人、外勤以及聘用條件。",
+        "purposeHint": "留查件、覆核人、外勤以及聘用條件。",
+        "ctaLabel": "填探索工作表"
+      },
+      {
+        "id": "holland",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "meta": "看興趣",
+        "badge": "何倫 60 題",
+        "tone": "accent",
+        "title": "看喜歡哪種證據工作",
+        "description": "用何倫 60 題看對資料、實務與協作的喜好。",
+        "purposeHint": "用何倫 60 題看對資料、實務與協作的喜好。",
+        "ctaLabel": "開始何倫 60 題"
+      },
+      {
+        "id": "career94",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "meta": "看條件",
+        "badge": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "比工作安排",
+        "description": "用職業測試看是否能接受外勤、固定班表或季節差。",
+        "purposeHint": "用職業測試看是否能接受外勤、固定班表或季節差。",
+        "ctaLabel": "前往職業測試"
+      }
+    ],
+    "profileLinksLabel": "分別查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "農產品查驗與稽查人員",
+        "href": "/zh-TW/career/jobs/agricultural-inspectors"
+      },
+      {
+        "label": "植被農藥施用人員",
+        "href": "/zh-TW/career/jobs/pesticide-handlers-sprayers-and-applicators-vegetation"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "要選農品查驗還是植被農藥相關職？",
+      "answer": "想核產品批次、報告及行政責任先找查驗；想以受任人員身分負責服務及證據，先看臺灣代噴相關登記和任用條件。"
+    },
+    {
+      "id": "entry",
+      "question": "只有完成共同科目，就能算代噴技術人員嗎？",
+      "answer": "一般須在共同科及格後兩年內完成專業測驗及格，再取得證書。既有合格者有免共同科的條件。業者另依法登記，雇用及責任回實際範圍。"
+    },
+    {
+      "id": "authority",
+      "question": "業者已登記，誰能寫產品合格？",
+      "answer": "查產品類型和主管程序。業者登記及人員證書不代替農品抽驗結果或相關決定。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "怎麼比月給、按案與承攬？",
+      "answer": "先分月給、日給、案費與保證工日，津貼、案獎及實報支出依書面聘用另列。核技術人員正式受任或成為查驗主責是否納入定級及調薪；若只登批號或轉發排班，問能否接觸批次差異或資格確認。同城同級折保證年額、工時、空班、車程與可核費用。"
+    },
+    {
+      "id": "workday",
+      "question": "兩邊都需要天天到田間嗎？",
+      "answer": "聘法、案種及季節不同。資料助理可能做案卷回讀；服務職要先問外出排班與實際責任。"
+    },
+    {
+      "id": "transition",
+      "question": "只做過產品品質文件，可以轉服務資格職嗎？",
+      "answer": "追溯、紀錄和溝通可帶走；欲任技術人員仍查當年訓練、測驗、證書及企業登記。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年工具能用表格代作資格審查嗎？",
+      "answer": "Power Query 可連案號，試算表可依日期及狀態找缺欄。證書真偽、適用範圍及法定責任仍須依原件核認。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "職類別薪資調查",
+      "links": [
+        {
+          "label": "勞動部發布及調查定義",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "表 3｜農業技術及推廣廣組",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=32"
+        },
+        {
+          "label": "表 15｜研究發展服務子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=144"
+        }
+      ]
+    },
+    {
+      "id": "ag",
+      "title": "農品查驗、用人及工具",
+      "links": [
+        {
+          "label": "農藥使用及農產品農藥殘留抽驗辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0140018&flno=9"
+        },
+        {
+          "label": "農糧署｜書面查驗及紀錄",
+          "href": "https://www.afa.gov.tw/cht/index.php?act=download&ids=22120#page=8",
+          "note": "只看紀錄、簽認及文件移送欄。"
+        },
+        {
+          "label": "臺中市農業局｜作物生產科分工",
+          "href": "https://www.agriculture.taichung.gov.tw/12889/13054/13060/13063/312161"
+        },
+        {
+          "label": "農業藥物試驗所｜試驗分析員徵才",
+          "href": "https://www.acri.gov.tw/Uploads/Item/3844822f-6c78-4ffa-85bc-29c3f6b01d0b.pdf#page=1"
+        },
+        {
+          "label": "Microsoft｜Power Query 合併查詢",
+          "href": "https://learn.microsoft.com/zh-tw/power-query/merge-queries-overview"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "代噴業者規範與訓練",
+      "links": [
+        {
+          "label": "農藥管理法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0140012",
+          "note": "第 34 條，設置代噴技術人員及向地方辦理登記。"
+        },
+        {
+          "label": "農業部｜農藥代噴技術人員訓練辦法",
+          "href": "https://law.moa.gov.tw/LawContent.aspx?id=FL045981&media=print",
+          "note": "第 4–7、11 條，訓練、成績、證書與適用類別。"
+        },
+        {
+          "label": "農業藥物試驗所｜115 年代噴技術人員訓練簡章",
+          "href": "https://www.acri.gov.tw/Uploads/Item/19e93d16-c1ab-425a-8e02-a275367d51a1.pdf#page=10",
+          "note": "只讀取得證明及資格事項。"
+        }
+      ]
+    }
+  ]
+}

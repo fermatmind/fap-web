@@ -1,0 +1,607 @@
+{
+  "pairId": "brickmasons-and-blockmasons-vs-carpet-installers",
+  "locale": "en",
+  "title": "Brickmasons and Blockmasons vs. Carpet Installers: Build the Wall or Finish the Floor?",
+  "shortTitle": "Masonry vs. Carpet Installation",
+  "description": "Compare masonry and carpet installation through daily work, physical demands, entry routes, wages and a real construction bid record.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Imagine a renovation where a new wall has to meet a finished floor. One worker lays out and builds the masonry; another plans how carpet will fit around the finished edges and openings. Choose masonry if you want to work with brick, block, mortar and the alignment of wall courses. Explore carpet installation if measuring rooms, planning seams and producing a fitted floor appeal more. Both involve physical work and precise measurements, but the materials, tools and visible mistakes are different.",
+    "roleA": {
+      "badgeTitle": "Brickmasons and Blockmasons",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Brickmason; blockmason",
+      "keywords": "Brick and block, mortar, courses, levels and corners"
+    },
+    "roleB": {
+      "badgeTitle": "Carpet Installers",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Carpet installer",
+      "keywords": "Floor measurement, carpet layout, seams, padding and edges"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the actual job",
+    "interviewBoundaryQuestions": [
+      "For masonry: will a new hire help lay out wall lines and check courses, or mainly move materials for another crew?",
+      "For carpet: will a new hire learn room measurement, seam placement and edge finishing, or mainly carry and remove material?"
+    ],
+    "riasecBoundaryNote": "Holland labels describe occupational interest patterns, not your competence, physical capacity or likelihood of success. The three letters shown here are the three highest values in FermatMind's release vector; each occupation also has the separate two-letter interest code RC."
+  },
+  "topology": {
+    "title": "Where the work starts and ends",
+    "summary": "These tracks can meet on one project, but a masonry wall and a fitted carpet are different deliverables. A real employer defines the scope, supervision and acceptance process.",
+    "ariaLabel": "Three steps for masonry, three for carpet installation, and the information exchanged between them",
+    "leftZoneTitle": "Masonry",
+    "leftSteps": [
+      {
+        "title": "Read the wall layout",
+        "detail": "Review the assigned drawing and reference points. Identify the wall line, corners and openings that must be checked with the supervisor before work proceeds."
+      },
+      {
+        "title": "Build and check courses",
+        "detail": "Work with brick or block and mortar, using a level, line or plumb reference to check alignment as the assembly takes shape."
+      },
+      {
+        "title": "Hand over the finished interface",
+        "detail": "Report the actual wall and opening conditions through the project's normal process. A worker's observation is not the same thing as design approval."
+      }
+    ],
+    "centerZoneTitle": "Shared interface",
+    "upperBridge": {
+      "title": "Dimensions",
+      "line1": "The floor layout depends on the space that will actually receive the finish.",
+      "line2": "Record a discrepancy rather than silently assuming which measurement is authoritative."
+    },
+    "lowerBridge": {
+      "title": "Decision and handoff",
+      "line1": "The designated project representative decides how a mismatch is resolved.",
+      "line2": "The next trade works from the confirmed information and its own scope."
+    },
+    "rightZoneTitle": "Carpet installation",
+    "rightSteps": [
+      {
+        "title": "Measure and plan",
+        "detail": "Review the room shape, openings and traffic paths. Plan cuts and seam placement for the specified material and site conditions."
+      },
+      {
+        "title": "Prepare and fit",
+        "detail": "Work with the specified padding and carpet, checking the layout against the actual area and the installation instructions."
+      },
+      {
+        "title": "Finish edges and seams",
+        "detail": "Complete the assigned fit at edges and openings, then raise any mismatch that affects the finish through the supervisor's process."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences that affect the choice",
+    "summary": "The first four rows cover output, tools, conditions and entry. Expand the remaining four for responsibility, employers, work pace and a practical interview check.",
+    "roleAColumn": "Brickmasons and Blockmasons",
+    "roleBColumn": "Carpet Installers",
+    "expandButtonLabel": "Show four more differences",
+    "collapseButtonLabel": "Hide four differences",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "A brick, block or structural-tile assembly laid out in courses, with corners and alignment checked against the assigned work.",
+        "roleB": "A carpet surface planned and fitted around room edges and openings, with seams and padding addressed for the specified installation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Brick or block, mortar, a mason's line, level and plumb references are concrete parts of the work. Ask which layout tools an apprentice actually handles.",
+        "roleB": "Carpet, padding, measuring tools, a wall trimmer and seam materials appear in the task record. Ask which methods and products the employer uses.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working conditions and trade-offs",
+        "roleA": "The work can mean handling heavy material, standing and repeated bending on a construction site. Site exposure and the physical effort may be a poor fit even if the finished wall is satisfying.",
+        "roleB": "Floor-level work can involve prolonged kneeling, bending, lifting and carrying material. Tight rooms, existing furnishings and rework at edges may make a seemingly simple finish demanding.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and entry",
+        "roleA": "BLS lists a high school diploma or equivalent and apprenticeship as the typical entry education and training for this occupation. An individual employer or program can set its own requirements.",
+        "roleB": "BLS lists no formal educational credential and short-term on-the-job training as the typical entry route. That classification does not guarantee an immediate offer or independent work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "responsibility",
+        "dimension": "Who decides?",
+        "roleA": "A mason checks assigned layout and workmanship, but design changes, inspection and acceptance belong to the people authorized on that project.",
+        "roleB": "An installer can identify a mismatch in a room or seam plan. The authority to change the specification or accept the finished work depends on the employer and contract.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and project scope",
+        "roleA": "Masonry contractors are a relevant employer type. A public college renovation bid record includes several masonry bidders; it establishes examples, not hiring frequency or a job offer.",
+        "roleB": "Floor-covering contractors are a relevant employer type. The same project records flooring bidders in a package that combines tile, carpet and resilient flooring.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-cycle",
+        "dimension": "Work pace and scheduling",
+        "roleA": "Your day depends on the crew's assigned wall work, material availability and other project activities. Ask how the employer schedules staff between projects and during interruptions.",
+        "roleB": "Your day depends on the rooms, material and access available for installation. Ask how travel, room readiness and gaps between jobs affect paid hours.",
+        "defaultVisible": false
+      },
+      {
+        "id": "friction",
+        "dimension": "A reason to reconsider",
+        "roleA": "If repeated lifting, worksite conditions or checking one course after another would quickly drain you, do not choose the trade solely for a national wage figure.",
+        "roleB": "If sustained floor-level work, moving material or carefully resolving seams and edges sounds frustrating, a clean finished room alone may not make the job attractive.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One renovation bid record, two trade handoffs",
+    "summary": "For this paper simulation, two trade representatives review the same 2022 Ghazvini Center bid tabulation. The simulated team and approvals do not describe a real award or site decision.",
+    "triggerLabel": "Public record: ",
+    "triggerBody": "The college’s bid tabulation lists 04A masonry base bids and a separate 09C package combining tile, carpet and resilient flooring.",
+    "triggerCaveat": "The document records bids received, not a pricing evaluation, award, completed work, individual wages or carpet-only costs.",
+    "rows": [
+      {
+        "stage": "Prepare the masonry note",
+        "roleLabel": "Masonry",
+        "tone": "roleA",
+        "verifiedFacts": "The 04A row lists GEM Masonry at $11,013 and R&R Masonry at $17,500.",
+        "openGaps": "The bid record does not establish an award, detailed scope comparison or actual site instruction.",
+        "actionAndApproval": "In the simulation, the masonry representative prepares a sourced note identifying the package and two bids and hands it to the flooring representative."
+      },
+      {
+        "stage": "Add the flooring note",
+        "roleLabel": "Carpet installation",
+        "tone": "roleB",
+        "verifiedFacts": "The 09C row lists Capital Flooring at $40,065 and National Flooring at $42,000 for a mixed tile, carpet and resilient flooring package.",
+        "openGaps": "The package does not isolate carpet costs, a selected bidder or completed work.",
+        "actionAndApproval": "In the simulation, the flooring representative checks the received package note, adds the mixed-flooring row and sends the combined paper record to the review lead."
+      },
+      {
+        "stage": "Review and release",
+        "roleLabel": "Simulated review lead",
+        "tone": "roleA",
+        "verifiedFacts": "Both trade entries belong to the same historical renovation bid tabulation but concern different packages.",
+        "openGaps": "The source does not name the simulated lead or give that person authority over the actual project.",
+        "actionAndApproval": "The simulated review lead approves or returns the paper note; a simulated records coordinator may send it only after approval. No real construction, contract award or design change is authorized."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Paper handoff complete",
+    "recoveryAcceptanceCriteria": "The note retains both package names, values, historical source and mixed-flooring boundary, identifies the simulated review lead and send-only records coordinator, and leaves real project approvals unknown.",
+    "defenseLayerNote": "The source supports bids received, not acceptance, completed work or actual authority."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry and contractor licensing",
+    "summary": "National employee wages are a starting point for comparison. The actual offer, paid hours, training costs and the state in which a business contracts determine the next questions.",
+    "salaryHeading": "Read the distribution before reading an offer",
+    "salaryBody": "The 2025 U.S. OEWS figures shown through O*NET are for two distinct occupations and the same national period and annual unit. At the 10th, 25th, 50th, 75th and 90th percentiles, brickmasons and blockmasons earned $44,820, $51,110, $62,120, $79,350 and $100,010; carpet installers earned $35,450, $41,970, $50,340, $66,320 and $82,140. The masonry median exceeds the carpet median by $11,780, but the distributions overlap: the carpet 75th percentile exceeds the masonry median. These are occupational employee wage estimates, not starting salaries or individual promises; OEWS wage definitions exclude overtime premium and benefits.\n\nAn employee offer may be expressed as an hourly rate and scheduled hours, while a contractor's project bid is business revenue before its costs and is not an individual worker's pay. Ask how travel time, interruptions, overtime, benefits and unpaid training are handled in the actual offer. Apprenticeship can combine work and instruction, but the supplied evidence does not establish a particular union scale, tuition, wage progression or guarantee of paid hours for either trade. Do not build a five-year earnings forecast until the specific program supplies those terms.\n\nCompare offers in the same city and at a similar experience level. Convert each stated rate using realistic paid hours, then consider benefits, travel, required tools, training fees and any gaps between jobs separately. A higher hourly rate with fewer paid hours can yield less cash over a year; a bid amount cannot be substituted for that calculation. Ask which skills the first year teaches and how documented responsibility or qualifications affect the employer's grading and raises. For each of the first five years, estimate written hourly pay times plausible paid hours, less tuition, fees, required tools and travel; add the five yearly net amounts and show each assumption. Registered apprenticeship combines paid work and instruction, but a particular opportunity requires admission and its own written terms. Neither national percentile predicts those five years.",
+    "certs": [
+      {
+        "name": "California C-29 Masonry Contractor",
+        "officialScope": "California's Contractors State License Board lists C-29 as a masonry contractor classification.",
+        "workplaceBoundary": "This is a contractor classification, not proof that every employee laying brick must hold an individual C-29 license. Applicability depends on the business, work and governing rules.",
+        "verificationTips": "Check the current classification and the proposed contractor's license with CSLB before accepting or offering contracted work.",
+        "officialLinks": [
+          {
+            "label": "California contractor classifications",
+            "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Default.aspx"
+          }
+        ]
+      },
+      {
+        "name": "California C-15 Flooring and Floor Covering Contractor",
+        "officialScope": "CSLB lists C-15 as a flooring and floor covering contractor classification.",
+        "workplaceBoundary": "A contractor classification is distinct from an employee's job title. The listing alone does not resolve every installation, exemption or employee question.",
+        "verificationTips": "Confirm the current scope and business license with CSLB for the specific work rather than inferring that a carpet installer must personally hold a contractor license.",
+        "officialLinks": [
+          {
+            "label": "California contractor classifications",
+            "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Default.aspx"
+          }
+        ]
+      },
+      {
+        "name": "Oregon Construction Contractors Board license",
+        "officialScope": "Oregon CCB publishes a contractor licensing process, including business, bonding and insurance requirements applicable to the license sought.",
+        "workplaceBoundary": "The CCB process concerns the contractor and its business obligations. The supplied page does not establish a blanket individual-license rule or exemption for all brickmasons or carpet employees.",
+        "verificationTips": "Before contracting in Oregon, check the current CCB requirements for the entity and the proposed work; distinguish an employee role from operating a contracting business.",
+        "officialLinks": [
+          {
+            "label": "Oregon CCB licensing",
+            "href": "https://www.oregon.gov/ccb/pages/ccb%20license.aspx"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check the offer and the route",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Cash flow",
+        "question": "What hours are paid, and what happens to pay when the jobsite or room is not ready?"
+      },
+      {
+        "label": "Training",
+        "question": "What instruction, fees, wage steps and expected paid work hours are written into this particular program?"
+      },
+      {
+        "label": "Core work",
+        "question": "When will a beginner be taught layout and quality checks instead of only moving materials?"
+      },
+      {
+        "label": "Business responsibility",
+        "question": "If the role is subcontracted, who holds the applicable contractor license, insurance and responsibility for the contract?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test the job description against your preferences",
+    "summary": "Choose any skill and condition statements that matter to you. These are prompts for investigation, not scores, diagnoses or eligibility requirements.",
+    "skillsHeading": "Skills to investigate",
+    "skillsOptions": [
+      {
+        "id": "masonry-layout",
+        "track": "roleA",
+        "label": "Masonry layout",
+        "summary": "You want to learn how reference points, corners and course alignment turn a drawing into a wall.",
+        "interviewQuestions": [
+          "How does a new hire learn to check a wall line and course alignment?",
+          "Who reviews a beginner's work?"
+        ]
+      },
+      {
+        "id": "carpet-layout",
+        "track": "roleB",
+        "label": "Carpet layout",
+        "summary": "You want to learn how room dimensions, traffic paths and openings influence a carpet plan.",
+        "interviewQuestions": [
+          "Who plans seams and cuts on a typical job?",
+          "When does a trainee get to help measure a room?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Clear handoffs",
+        "summary": "You can describe a discrepancy and distinguish an observation from a change that needs project approval.",
+        "interviewQuestions": [
+          "How are site conditions that differ from the drawing recorded?",
+          "Who gives the crew an updated instruction?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "physical-load",
+        "label": "Physical demands",
+        "summary": "Consider lifting, carrying, bending and floor-level work against your own abilities and the employer's actual tasks.",
+        "interviewQuestions": [
+          "What materials and loads does a new hire handle?",
+          "What equipment and support are provided?"
+        ]
+      },
+      {
+        "id": "location",
+        "label": "Travel and access",
+        "summary": "Find out where the crew starts and whether moving between sites changes paid time or personal costs.",
+        "interviewQuestions": [
+          "Where does the paid workday begin and end?",
+          "How are travel and parking handled?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Schedule and income",
+        "summary": "A quoted hourly rate is only one part of income. Project readiness and the number of paid hours also matter.",
+        "interviewQuestions": [
+          "What happens when a project is delayed?",
+          "How much notice does the crew receive about schedule changes?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does a new employee produce or check during the first month?",
+      "Which person reviews the work and explains corrections?"
+    ],
+    "crossTrackNote": "Measurement and communicating discrepancies are useful in both tracks, but they do not replace learning the materials, methods and supervision of the new trade.",
+    "offlinePrintHint": "Save or print your selected questions and take them to an employer or training-program conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: read one real bid record",
+    "summary": "Choose a paper-only track using the public 2022 college renovation bid tabulation.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Paper record: ",
+    "factSummary": "PDF page 90: 04A masonry base bids are GEM $11,013 and R&R $17,500. Page 97: 09C tile, carpet and resilient flooring base bids are Capital $40,065 and National $42,000. The form records bids, not awards, completed costs, wages or a carpet-only price. For a separate simulated paper scenario, Table 1 of the Brick Industry Association dimension reference lists three modular courses as eight inches. The Interface Open Air 441 product page lists carpet tile dimensions of 50 × 50 cm; a hypothetical rectangular room is 2 × 3 m. These dimensions are not from the bid record.",
+    "publicLinks": [
+      {
+        "label": "College board packet: bid tabulation",
+        "href": "https://www.tsc.fl.edu/media/divisions/board-of-trustees-documents/2022/march/District-Board-of-Trustees-Packet-Document.pdf",
+        "note": "Use PDF pages 90 and 97; both belong to the same renovation record. Read the note above each table."
+      },
+      {
+        "label": "Brick Industry Association dimension table",
+        "href": "https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf#page=4",
+        "note": "Table 1: modular dimensions and vertical coursing."
+      },
+      {
+        "label": "Interface Open Air 441 carpet tile",
+        "href": "https://shop.interface.com/US/en-US/open-air-441/1853S.html",
+        "note": "Product-specific tile dimensions for the hypothetical paper calculation."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: masonry",
+      "instruction": "Calculate R&R minus GEM. In the separate paper scenario, determine the nominal height of six modular courses, explain your calculation and identify a missing wall input."
+    },
+    "taskB": {
+      "title": "Track B: flooring",
+      "instruction": "Calculate National minus Capital and name the mixed package. For the separate paper scenario, calculate an area-only tile count before waste and identify a missing layout input."
+    },
+    "rubricTitle": "Check your answer",
+    "rubricHeading": "Paper checklist",
+    "rubricPassRule": "Choose one track. Check both shared items and both items for your track; there are four checks per track.",
+    "rubricItems": [
+      "Common: Use the named row and bidder columns from the same project.",
+      "Common: Describe the figures as bids, not awards, completed costs or individual pay.",
+      "Track A: Subtract $11,013 from $17,500 to obtain $6,487.",
+      "Track A: Use three courses per eight inches to determine six courses span 16 nominal inches; identify one missing wall input.",
+      "Track B: Subtract $40,065 from $42,000 to obtain $1,935.",
+      "Track B: Preserve mixed scope and calculate 6 ÷ 0.25 = 24 tiles as an area-only figure, not an order; identify one missing layout input."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "In 04A, R&R’s $17,500 minus GEM’s $11,013 is $6,487 between masonry base bids, not an award, cost or wage. Separately, six nominal courses span 16 inches because three span eight; wall length remains unknown. This is not an approved layout.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "In 09C, National’s $42,000 minus Capital’s $40,065 is $1,935 between tile, carpet and resilient base bids, not a carpet-only price, award, cost or wage. Separately, 6 m² ÷ 0.25 m² is 24 tiles by area before waste. Seams remain unknown; this is not an order."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use the tool that matches your current question. You do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "Interest",
+        "tone": "roleA",
+        "title": "Explore work interests",
+        "description": "Use the Holland interest test if you are still deciding which kinds of activities you want to investigate.",
+        "purposeHint": "Start here when the direction itself is unclear.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Reflect",
+        "meta": "Work style",
+        "tone": "roleB",
+        "title": "Consider work style",
+        "description": "Use the career planning and work style test to reflect on the conditions and ways of working you want to examine.",
+        "purposeHint": "Choose this if working conditions are your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Another pair",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put two other occupations side by side when neither of these tracks answers your question.",
+        "purposeHint": "Use it after identifying another realistic option.",
+        "ctaLabel": "Choose careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "Next actions",
+        "tone": "accent",
+        "title": "Record your questions",
+        "description": "Collect the questions and actions you want to take to a training provider or employer.",
+        "purposeHint": "Use it when you are ready to follow up.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Brickmasons and Blockmasons",
+        "href": "/en/career/jobs/brickmasons-and-blockmasons"
+      },
+      {
+        "label": "Carpet Installers",
+        "href": "/en/career/jobs/carpet-installers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the practical difference between the two jobs?",
+      "answer": "Masons build and check brick or block assemblies; carpet installers measure and fit a floor covering. The difference is visible in the tools and the output: mortar, courses and wall alignment on one side; padding, seams and finished edges on the other. A job title alone does not tell you which tasks a new employee will be taught."
+    },
+    {
+      "id": "entry",
+      "question": "Which is easier to enter without a degree?",
+      "answer": "BLS lists no formal educational credential and short-term on-the-job training as the typical entry route for carpet installers, while it lists high school or equivalent and apprenticeship for brickmasons and blockmasons. Neither route guarantees a vacancy. Compare the actual program's admission rules, training fees, supervision and expected paid hours before deciding."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare pay and progression?",
+      "answer": "Compare actual paid hours and benefits as well as the hourly rate. An employee wage, an apprentice's program rate and a contractor's project bid are different figures: a bid must cover business costs and is not take-home pay. Ask whether documented layout or finishing responsibilities and qualifications affect the employer's grading and raises. Avoid an entry role that promises progression but never teaches the core deliverable. For two offers in the same area and at the same experience level, estimate paid hours, travel, tools, fees and benefits separately; check the written offer rather than assuming a fixed pay mix."
+    },
+    {
+      "id": "license",
+      "question": "Do I need my own contractor license to work in either trade?",
+      "answer": "A contractor license and an employee's job are different questions. California lists C-29 for masonry contractors and C-15 for flooring and floor covering contractors; Oregon publishes its own contractor licensing process. These examples do not establish a universal personal-license rule or exemption. Check the state, the entity offering the work and the activity before contracting."
+    },
+    {
+      "id": "physical",
+      "question": "Which trade is less physically demanding?",
+      "answer": "The available sources do not support a universal ranking. Masonry involves handling brick or block and checking wall work; carpet installation involves fitting material at floor level and around edges. Ask each employer about actual loads, kneeling, lifting assistance, site access and daily schedules, then consider those conditions against your own needs."
+    },
+    {
+      "id": "ai",
+      "question": "Can AI replace these jobs in 2026?",
+      "answer": "A spreadsheet assistant can help analyze a structured table, but that is different from laying a wall or fitting a carpet. Microsoft describes Copilot in Excel as using Python-based analysis to answer questions about suitable workbook data. A person still needs to check source values, scope and the meaning of the output; the tool does not establish an award, approve a design change or inspect site workmanship. This source does not measure adoption or predict a percentage of either occupation replaced."
+    },
+    {
+      "id": "switch",
+      "question": "Can I move from one trade to the other?",
+      "answer": "Measurement, drawing awareness and clear communication can give you useful starting habits, but the materials and methods do not transfer automatically. A mason exploring flooring should ask about seam planning and edge finishing; an installer exploring masonry should ask about supervised wall layout, mortar and alignment. Confirm pay and supervision during the transition."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupational tasks and U.S. wages",
+      "links": [
+        {
+          "label": "O*NET: Brickmasons and Blockmasons",
+          "href": "https://www.onetonline.org/link/summary/47-2021.00",
+          "note": "Occupational tasks and scope; U.S. occupation 47-2021.00."
+        },
+        {
+          "label": "O*NET: Carpet Installers",
+          "href": "https://www.onetonline.org/link/summary/47-2041.00",
+          "note": "Occupational tasks and scope; U.S. occupation 47-2041.00."
+        },
+        {
+          "label": "O*NET: Masonry national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2021.00",
+          "note": "BLS 2025 national wage percentiles."
+        },
+        {
+          "label": "O*NET: Carpet installer national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2041.00",
+          "note": "BLS 2025 national wage percentiles."
+        },
+        {
+          "label": "BLS occupational projections and characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Typical entry education and training for the two occupational rows."
+        }
+      ]
+    },
+    {
+      "id": "licensing",
+      "title": "Contractor licensing examples",
+      "links": [
+        {
+          "label": "California CSLB classifications",
+          "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Default.aspx",
+          "note": "C-15 and C-29 classification names; check the full current rules for the specific work."
+        },
+        {
+          "label": "Oregon CCB license",
+          "href": "https://www.oregon.gov/ccb/pages/ccb%20license.aspx",
+          "note": "Oregon contractor licensing process; not a blanket determination for individual employees."
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Public project and software reference",
+      "links": [
+        {
+          "label": "College board packet: renovation bid tabulation",
+          "href": "https://www.tsc.fl.edu/media/divisions/board-of-trustees-documents/2022/march/District-Board-of-Trustees-Packet-Document.pdf",
+          "note": "PDF pages 90 and 97; February 2022 bids, not awards or completed costs."
+        },
+        {
+          "label": "Microsoft: direct answers to data analysis questions in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/get-direct-answers-to-your-data-analysis-questions",
+          "note": "Describes Copilot's structured workbook analysis; does not establish occupational adoption or replacement."
+        }
+      ]
+    },
+    {
+      "id": "portfolio-and-training",
+      "title": "Portfolio and paid training sources",
+      "links": [
+        {
+          "label": "Brick Industry Association: dimensions and estimating",
+          "href": "https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf#page=4",
+          "note": "Table 1 gives nominal and specified modular brick dimensions."
+        },
+        {
+          "label": "Interface: Open Air 441 product",
+          "href": "https://shop.interface.com/US/en-US/open-air-441/1853S.html",
+          "note": "Product-specific tile dimensions, not a universal carpet size."
+        },
+        {
+          "label": "U.S. Department of Labor: registered apprenticeship",
+          "href": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program",
+          "note": "Program model includes paid work and instruction; individual terms vary."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two paper trade-record portfolios",
+    "summary": "Choose one track. Use public materials on paper only; no tools, materials, site work, bids or contract decisions are required. These samples do not qualify or license anyone for trade work.",
+    "tracks": [
+      {
+        "id": "masonry",
+        "title": "Track A: masonry",
+        "badge": "Wall trade",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's masonry profile at https://www.onetonline.org/link/summary/47-2021.00. Make a one-page map of materials, tools and three named task types. Check: distinguish an occupational task description from an instruction to perform it."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read Brick Industry Association Technical Note 10, Table 1 on PDF page 4 at https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf#page=4. Make a paper comparison of nominal and specified dimensions for the modular brick example. Check: the nominal width, height and length are 4, 2⅔ and 8 inches; the cited specified example is 3⅝, 2¼ and 7⅝ inches. Label them as dimensions in the source, not a construction plan or site measurement."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California's contractor classifications at https://web.cslb.ca.gov/resources/guidesandpublications/descriptionofclassifications.pdf#page=11 and Oregon CCB at https://www.oregon.gov/ccb/pages/ccb%20license.aspx. Make a two-state question sheet. Check: distinguish a contracting business classification from an employee's job title and identify which authority to ask."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a one-page paper handoff using the masonry role map and dimension comparison from https://www.onetonline.org/link/summary/47-2021.00 and https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf#page=4. Separate the nominal dimensions from specified dimensions; list two missing wall and opening inputs and a question to a simulated reviewer. Check: do not treat the note as an approved design or instruction to build."
+          }
+        ]
+      },
+      {
+        "id": "carpet",
+        "title": "Track B: carpet installation",
+        "badge": "Floor covering",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's carpet installer profile at https://www.onetonline.org/link/summary/47-2041.00. Prepare a role map naming three work tasks and the related materials or tools. Check: keep the task descriptions distinct from a practical installation guide."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the Interface Open Air 441 product page at https://shop.interface.com/US/en-US/open-air-441/1853S.html. Create a product-specific paper data card recording the stated 50 by 50 centimeter tile size and distinguish it from any other carpet product. Check: one such tile covers 0.25 square meter; do not assume that this size applies to all carpet or use the calculation to order materials."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California's C-15 description at https://web.cslb.ca.gov/resources/guidesandpublications/descriptionofclassifications.pdf#page=9 and Oregon CCB at https://www.oregon.gov/ccb/pages/ccb%20license.aspx. Create an employer-versus-contractor question sheet. Check: a contractor classification is not proof every employee personally needs that license."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a paper layout-input memo using the product size at https://shop.interface.com/US/en-US/open-air-441/1853S.html and occupation tasks at https://www.onetonline.org/link/summary/47-2041.00. For a hypothetical 6 square meter rectangle, divide by 0.25 square meter to get 24 full tiles before waste; identify missing room shape, seams and edges. Check: this is an arithmetic illustration, not an order quantity, installation plan or authorization."
+          }
+        ]
+      }
+    ]
+  }
+}

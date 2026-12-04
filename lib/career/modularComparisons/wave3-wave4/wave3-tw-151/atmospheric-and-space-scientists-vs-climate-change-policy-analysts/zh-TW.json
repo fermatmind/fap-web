@@ -1,0 +1,649 @@
+{
+  "pairId": "atmospheric-and-space-scientists-vs-climate-change-policy-analysts",
+  "locale": "zh-TW",
+  "title": "大氣與太空科學研究人員 vs 氣候變遷政策分析人員：你想查清哪裡熱，還是決定涼適資源怎麼分？",
+  "description": "從臺灣高溫場景選職涯：大氣與太空科學查測站、雷達和模式；氣候變遷政策比較調適、預算與執行。另看薪資來源與雙軌試做。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "下午兩點，區公所看到一座測站升溫，另一座的數值卻掛著異常標記。有人要查清哪個溫度可信、能代表哪裡；有人要比較，有限預算開放涼適據點，或安排巡迴服務，哪種資源能抵達需要的人。前者可看臺灣的氣象觀測、預報或大氣研究，後者可看氣候風險、調適政策及能源減緩研究。兩邊都會讀圖與查資料，但簽核的是不同的成果。",
+    "roleA": {
+      "badgeTitle": "大氣與太空科學研究人員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "大氣科學研究員、氣象資料分析、監測工程師",
+      "keywords": "CODiS、地面測站、雷達、NetCDF、天氣模式"
+    },
+    "roleB": {
+      "badgeTitle": "氣候變遷政策分析人員",
+      "riasecLabel": "何倫 IEC",
+      "aliases": "氣候政策研究、調適分析、氣候風險研究",
+      "keywords": "TCCIP、危害度、暴露度、脆弱度、經費與成效"
+    },
+    "interviewBoundaryTitle": "問清楚你要交資料品質說明，還是方案比較表",
+    "interviewBoundaryQuestions": [
+      "觀測出現缺測或跳點時，誰可以改品質旗標，誰負責確認對外產品？",
+      "政策提案是讓我列選項、參與公聽與議題協調，還是監督已定案的進度？"
+    ],
+    "riasecBoundaryNote": "何倫代碼可幫你整理對觀測、探究、組織與溝通的興趣。資料判讀、政策和研究能力另由工作證據及適用資格核實。"
+  },
+  "topology": {
+    "title": "從量到的熱，到比得出哪種調適",
+    "summary": "測站和模式描述高溫可能出現的時地與可靠範圍。政策分析還得知道有人在什麼環境暴露，能不能到據點，及哪些機關有資源執行。",
+    "ariaLabel": "觀測與模式、調適方案和共同風險尺度",
+    "leftZoneTitle": "大氣與太空科學研究人員",
+    "leftSteps": [
+      {
+        "title": "確認觀測與時間尺度",
+        "detail": "從地面站、雷達、探空或衛星中挑符合問題的資料，核對日期、時區與品質。不同觀測方式能回答的量不一樣。"
+      },
+      {
+        "title": "比模式與觀測",
+        "detail": "用同時段的觀測校驗或分析模式，分辨缺測、地形與儀器差異。做氣候推估還要留情境、基準期與格距。"
+      },
+      {
+        "title": "交可重做的氣象證據",
+        "detail": "把有效測站、單位、限制與資料版本交一起。短期高溫資訊按發布與有效時間讀，長期資料另說範圍。"
+      }
+    ],
+    "centerZoneTitle": "共同對象：高溫風險",
+    "upperBridge": {
+      "title": "科學端能給",
+      "line1": "一張可核時間、空間與品質的氣象影響圖。",
+      "line2": "說明測站離開本地後的代表界線。"
+    },
+    "lowerBridge": {
+      "title": "政策端會回",
+      "line1": "需要比對的受影響對象、決策時間和量化指標。",
+      "line2": "留出待補的資料與核定流程。"
+    },
+    "rightZoneTitle": "氣候變遷政策分析人員",
+    "rightSteps": [
+      {
+        "title": "界定誰與哪裡需要支持",
+        "detail": "用 TCCIP 思路整理危害度、暴露度和脆弱度。對照戶外工作、通勤或照護環境，說清資料不足的族群。"
+      },
+      {
+        "title": "設計可比較的措施",
+        "detail": "把開放時段、交通可達性、經費和受益指標放一起。地方調適還要核權責及實際可用的場地。"
+      },
+      {
+        "title": "形成提案與追蹤方式",
+        "detail": "寫成選項表與簡報，清楚說明何人負責、什麼時候執行和何時用成果回頭修訂。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "觀測、預報、調適與減緩，四類工作怎麼辨認",
+    "summary": "用第一份具體成果、可決定的範圍及工作節奏找方向。科學端的短期業務與長期研究要分，政策端也要區分調適與減少排放。",
+    "roleAColumn": "大氣與太空科學研究人員",
+    "roleBColumn": "氣候變遷政策分析人員",
+    "expandButtonLabel": "展開 3 項",
+    "collapseButtonLabel": "收合進階對照",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "核心成果",
+        "roleA": "交測站品質表、模式評估或有時空限制的天氣及氣候說明。太空天氣路線可處理電離層與太陽活動，研究和業務產品另有資料源。",
+        "roleB": "交風險摘要、政策選項表、經費與成效指標。做減緩時可整理排放基準及措施成本，調適則看在特定風險下哪些人與設施需要改變。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具與資料",
+        "roleA": "CODiS 的逐時觀測有站號與時間。網格模式常採 NetCDF，能用 xarray 查看資料變數、維度、時間和缺值；雷達或衛星看的是不同觀測量。",
+        "roleB": "用 TCCIP 的風險架構、氣候科學報告、QGIS 疊合地理資料及預算試算。地圖要查可達性和未配對區塊，財務表分服務容量、實際觸及和成效。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "典型雇主與分工",
+        "roleA": "氣象署大氣觀測組有資料監測駐點樣本；學研團隊可做大氣或氣候模式，氣象署太空天氣辦公室另有資料與服務。看要交監測、業務或研究成果。",
+        "roleB": "中央與地方機關有減量與調適分工。研究院、顧問或學校團隊也可做法規分析、政策跨域協調、氣候風險或能源經濟專案。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "業務題目可能隨當日天氣和系統狀態調整，資料異常要回看站況或等待同仁確認。研究職則可能長時間整理版本，等觀測或模式結果。",
+        "roleB": "措施表經費再精算，仍要有可執行的場地、資料與局處協作。跨單位會議、報告改版、訪談與使用者可達性查證，也要排進分析和交付的時程。",
+        "defaultVisible": true
+      },
+      {
+        "id": "skill",
+        "dimension": "學歷及轉職分水嶺",
+        "roleA": "觀測和模式需大氣、物理、數學或資訊基礎。能解釋量測、時區與模式誤差，比交一張漂亮圖更接近研究工作；學位依職級核。",
+        "roleB": "政策職可從環境科學、經濟、公行、規劃或資料相關領域進入。拿研究成果展示如何從科學資料走到兩種選項，並把成本、權責和誰還沒被涵蓋寫清。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "簽核與發布界線",
+        "roleA": "科研成果按團隊程序審閱；全國氣象預報與警報遵循《氣象法》權責。個人或機構可在許可範圍發布特定預報，學位本身不等於發布權。",
+        "roleB": "分析師可比較與建議措施。地方調適方案有直轄市或縣市主管機關提出、推動會、中央核定等程序；會議發言或報告撰寫權不等於核准預算。",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "案期與發展方向",
+        "roleA": "業務監測會管即時品質，模式研究要顧年度與版本，太空天氣也有不同資料源。技能可移到氣候服務、觀測資訊與遙測資料研究。",
+        "roleB": "地方執行和中央方案有規劃、年度成果和續修；顧問或受託研究另看提案、期中期末及驗收。可向減緩、風險及公共治理發展。",
+        "defaultVisible": false
+      },
+      {
+        "id": "bridge",
+        "dimension": "同一職缺會要求兩種能力嗎？",
+        "roleA": "大氣研究者有時需要將圖轉成承辦單位懂的報告，對外說明仍要標方法、時效與資料限制。",
+        "roleB": "政策分析人員也要看懂測站品質及情境圖。碰到未解的地形、代表性與不確定度時，先向資料端查證，留明確版本再用。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "新高溫資訊出現後，會議要不要加開涼適據點？",
+    "summary": "以臺灣地方夏季高溫會議做情境模擬。氣象和政策端要把資料查核及實際執行放在同一張會議紀錄。",
+    "triggerLabel": "情境：",
+    "triggerBody": "原有試辦場地可以加開，但站網資料有一筆品質待查。業務承辦問，可否直接把兩站平均填進區域風險圖，附上新增支出。",
+    "triggerCaveat": "樣本只用於分工練習。既有官方高溫資訊照發布來源和有效時間引用；會議自行設定的示警值只用於內部比較。",
+    "rows": [
+      {
+        "stage": "釐清可靠規模",
+        "roleLabel": "大氣與太空科學研究人員",
+        "tone": "roleA",
+        "verifiedFacts": "一筆站資料可用，另一筆品質待查。",
+        "openGaps": "異常原因、同時維修或其他無偏測站，及是否能代表計畫區域。",
+        "actionAndApproval": "受權資料員核查站況，品質主管確認採計範圍和版本。先交不濫用平均值的表。"
+      },
+      {
+        "stage": "形成方案比較",
+        "roleLabel": "氣候變遷政策分析人員",
+        "tone": "roleB",
+        "verifiedFacts": "手上有開放條件和初步預算，會議期待比較兩種服務。",
+        "openGaps": "實際人流、可達性及平時未被服務的人群。",
+        "actionAndApproval": "受權分析人員用同單位算經費與可開放容量，將缺口交權責主管決定是否補查或試辦。"
+      },
+      {
+        "stage": "確認核定及追蹤",
+        "roleLabel": "氣候變遷政策分析人員",
+        "tone": "roleB",
+        "verifiedFacts": "資料可靠程度、成本、可預期容量和未知項已分列。",
+        "openGaps": "設備、預期觸及與實際使用之間可能有差異。",
+        "actionAndApproval": "主管核准後才由受權承辦安排。之後記樣本分母與時段，把使用資料帶回下次評估。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "進會議資料前的驗收",
+    "recoveryAcceptanceCriteria": "資料主管核可來源時間、合格覆蓋和區域限制；政策主管確認支出上限、時段及負責人，才讓受權承辦送案。核定前只寫候選方案。",
+    "defenseLayerNote": "若來源之後修正，保存原版本和變更欄，再更新會議資料。氣象端無法替行政端決定開放，政策端也不改原始觀測。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資、發布資格與政策權責",
+    "summary": "研究聘期、氣象駐點和政策顧問的收入來源不同，先辨識聘用及計價，再查法定程序。",
+    "salaryHeading": "官方有研究職群基準，缺精確政策職薪資",
+    "salaryBody": "勞動部 114 年職類別薪資調查完整表 3 的「數理工程及地球科學研究人員」合併群，114 年 7 月經常性月薪新臺幣 76,607 元、113 年全年平均薪資所得 111.6 萬元。表 15 同職群的研究發展服務業切片為 76,900 元及 111.9 萬元。整體與切片的統計月份、年度和單位一致，但自然科學合併群不是大氣研究的精確單職；兩表也找不到氣候政策分析人員的精確一列，不能相減。月薪取 114 年 7 月底在職者，年薪取 113 年全年均在職者，均限全時受僱員工。這份調查排除政府機關、小學以上的公私立學校及兼職、自營人員，不能拿作氣象職系公務人員的薪級，也無法推得氣候政策個人接案的酬勞。\n\n氣象資料與學研專案可以是定期月薪，按學位、經驗及聘任規則核敘；遇有輪值依書面區分津貼、加班及差旅。政策研究或顧問受僱的本薪、保證月數及績效也各自分列；若獨立承接專案，案價還要扣調查、會議、差旅和行政支出，依驗收進度付款。\n\n用同城同資歷聘用條件，先算本薪和各固定給付的保證發放次數，再另列值班、績效或分期付款。同時估案期中間的空窗、夜間或外勤調度、休假、交通及調查成本；計畫收入可能含其他人力和資料費，個人報酬要獨立計算。",
+    "certs": [
+      {
+        "name": "氣象或海象預報發布許可",
+        "officialScope": "《氣象法》由中央氣象主管機關統一發布全國預報及警報，有軍事、民航特定對象及許可等法定例外。機關、學校、團體或個人經許可才能在範圍內發布氣象或海象預報，仍不得發布警報、豪雨及颱風預報。",
+        "workplaceBoundary": "大氣或氣候研究的資料分析工作與對外發布的法定權限分開。依法許可發布者依相關標註及許可範圍執行。",
+        "verificationTips": "先區分原始資料處理、研究報告、引用官方資訊和對外預報，確認用人機關的授權及其範圍。",
+        "officialLinks": [
+          {
+            "label": "《氣象法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0100003"
+          },
+          {
+            "label": "中央氣象署處務規程",
+            "href": "https://www.cwa.gov.tw/Data/service/notice/download/Notice_catalog_20240416110435.pdf#page=3"
+          },
+          {
+            "label": "中央氣象署高溫資訊產品說明",
+            "href": "https://www.cwa.gov.tw/Data/data_catalog/6-3-8.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "name": "研究聘任與駐點",
+        "officialScope": "氣象署的監測駐點招募與國科會補助計畫研究人力約用，各按當期聘任制度。學位和資料處理能力是雇主可核的條件。",
+        "workplaceBoundary": "駐點分析、儀器校驗、系統監測及研究各有專責。專用觀測站的特定儀器須由中央氣象署、國家認證體系認證的實驗室，或與我國相互承認的認證許可國所認證許可的實驗室校驗合格後才可使用。",
+        "verificationTips": "看合約是否註明工作場域、值勤與資料修正權，科研職則查學歷、聘期和可接觸的資料。",
+        "officialLinks": [
+          {
+            "label": "中央氣象署大氣觀測組徵才樣本",
+            "href": "https://www.es.ntnu.edu.tw/index.php/2026/06/12/1150612/"
+          },
+          {
+            "label": "國科會補助專題研究計畫研究人力約用注意事項",
+            "href": "https://law.nstc.gov.tw/LawContent.aspx?id=FL028686"
+          },
+          {
+            "label": "《氣象法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0100003"
+          }
+        ]
+      },
+      {
+        "name": "氣候調適方案與政策分析的資格",
+        "officialScope": "《氣候變遷因應法》把中央、地方調適方案的擬訂與核定交權責機關；風險評估作業準則列各級政府應用的要素。",
+        "workplaceBoundary": "提案、資料分析和利害關係人溝通是工作產出；地方調適執行方案依法辦理意見、送會及核定程序，研究團隊提供證據。",
+        "verificationTips": "查雇主要求的學位、領域經驗與寫作樣本；有碳盤查或法定查驗工作時再按實際業務另核資格。",
+        "officialLinks": [
+          {
+            "label": "《氣候變遷因應法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=O0020098"
+          },
+          {
+            "label": "《氣候變遷風險評估作業準則》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0020143"
+          },
+          {
+            "label": "台灣綜合研究院政策研究徵才樣本",
+            "href": "https://www.bse.ntu.edu.tw/news/recruit/post/406"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "算清值班、案期與顧問計價",
+    "interviewChecklistQuestions": [
+      {
+        "label": "排班與待命",
+        "question": "監測或預報支援需在事件期間上班嗎？待命、補休與加班寫在什麼合約欄位？"
+      },
+      {
+        "label": "預算及驗收",
+        "question": "薪資是固定月數、案價拆分或驗收里程碑？協作與外勤成本由誰支出？"
+      },
+      {
+        "label": "升等",
+        "question": "測站品質責任、模式維護或主持政策報告，是否列入下次敘薪與評估？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週桌面作品",
+    "title": "四週做一份觀測報告或調適備忘錄",
+    "summary": "使用氣象署、TCCIP、行政院與環境部免登入的說明、公開圖表或文件。練習只在桌面，不發布天氣訊息或送補助。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "大氣與太空科學研究人員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀氣象署逐時資料說明，做一張站號、時區、品質及單位對照表。別人可以用表找到一個缺值與一個可用值。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用 CODiS 公開資料畫面或地面觀測圖讀兩站的同期間資料，備註來源日期。若圖像不便下載，以產品公開欄位做一頁示意，保留缺測與代表性。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀國家氣候變遷科學報告的高溫圖，做一張比較觀測與推估卡。逐欄標基準期、情境及空間尺度。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "做一頁天氣資訊與研究說明交接，留圖表、品質和有效範圍。請同學不用網路也能讀懂哪個數是實測，哪個僅推估。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "氣候變遷政策分析人員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀 TCCIP 調適架構，畫一張高溫下服務對象與權責分工圖。附危害、暴露、脆弱三欄與可補的來源。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "查環境部涼適地圖和高溫演練說明，做一張可達性盤點表。列兩種開放限制和不同對象的資訊需求。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "用氣候變遷署公開徵求文件的經費及效益欄位做預算與驗收表，讓同學重算一次名額單價並找未涵蓋的需求。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "讀行政院調適計畫與氣變法，交一頁政策備忘錄。含建議、兩個替代選項、主管與執行者、下次用什麼資料調整。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把技能、工作條件與決定權分開看",
+    "summary": "可用同一份徵才讀資料、會議和加班三類要求。想做哪類交付，和願意承擔哪種排程，分開想清楚。",
+    "skillsHeading": "可以先練的技能",
+    "skillsOptions": [
+      {
+        "id": "station",
+        "track": "roleA",
+        "label": "核資料的時空及品質",
+        "summary": "把站號、時間、單位、異常欄及可代表範圍列出，讓下一個人看懂數值能不能比較。",
+        "interviewQuestions": [
+          "哪種品質判讀交給資料員，作業主管如何批准更新產品？"
+        ]
+      },
+      {
+        "id": "options",
+        "track": "roleB",
+        "label": "把研究轉成有取捨的方案",
+        "summary": "編一頁可比較的據點與巡迴服務選項，列經費、可達性、分母和暫時未知之處。",
+        "interviewQuestions": [
+          "方案比較會不會只看期末指標，還有哪些局處需要同意？"
+        ]
+      },
+      {
+        "id": "replicate",
+        "label": "讓同事重做資料表或地圖",
+        "summary": "用相同圖例及時間重新匯出，另外保留原始表及版本。",
+        "interviewQuestions": [
+          "哪一份來源是目前可公開與可引用的權威？"
+        ]
+      }
+    ],
+    "conditionsHeading": "需要核實的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "operations",
+        "track": "roleA",
+        "label": "配合天氣和輪值",
+        "summary": "資料要在短時間檢查的工作可能與一般研究排程不同。看夜間或假日值班、分工和交班備援。",
+        "interviewQuestions": [
+          "測站斷訊時哪位人員可確認資料狀態，排程怎麼調？"
+        ]
+      },
+      {
+        "id": "government",
+        "track": "roleB",
+        "label": "接受跨單位協調與多版交付",
+        "summary": "有政策和議題表述要多輪討論，把聽證、議題調研、修改及實際計畫時鐘一起估。",
+        "interviewQuestions": [
+          "此職有多少時間要做行政與會議？第一份可被自己的名字署名的分析是什麼？"
+        ]
+      },
+      {
+        "id": "term",
+        "label": "工作和多年研究節點對齊",
+        "summary": "研究經費、政策周期與個人履歷的可交時間可能不同，先估續聘風險及可公開成果。",
+        "interviewQuestions": [
+          "案期結束後，哪些成果可展示與延續？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "觀測出現缺測或跳點時，誰可以改品質旗標，誰負責確認對外產品？",
+      "政策提案是讓我列選項、參與公聽與議題協調，還是監督已定案的進度？"
+    ],
+    "crossTrackNote": "如果同時想做兩路，可挑結合資料與調適的專案，面談確認手上的時間和審查權如何配置。",
+    "offlinePrintHint": "面試交一張能重算的圖或預算表，留來源、地域、基準日和待補項。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘：兩座測站與兩個調適選項",
+    "summary": "任選一軌，向模擬的會議留一張資料卡或選項卡。可離線手算，無須下載即時資料或執行方案。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "中央氣象署高溫資訊產品說明",
+        "href": "https://www.cwa.gov.tw/Data/data_catalog/6-3-8.pdf#page=1",
+        "note": "看資訊有效時段及發布來源。"
+      },
+      {
+        "label": "《氣候變遷風險評估作業準則》",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0020143",
+        "note": "看風險要素與評估範圍。"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummary": "公開資料摘要。官方高溫資訊有時間與區域。調適評估也看暴露與脆弱度，數值超過門檻只是危害線索。\n\n情境模擬。同日十四時甲站攝氏三十六點四度，品質有效；乙站三十五點八度，品質待查。本案內部採攝氏三十六度，自訂門檻只比有效站。兩站外無其他資料。\n\n預算新臺幣九萬元。據點方案九萬元開放一百八十名額，巡迴方案七萬二千元開放一百二十名額。名額是預估容量，未給實到、重複使用和可達性。各軌主管確認後，受權承辦依核可內容送出。",
+    "taskA": {
+      "title": "A 軌交測站卡",
+      "instruction": "用兩站算有效覆蓋，再用有效站算達門檻比例。寫一個未知項，標示時間、單位及交接權限。"
+    },
+    "taskB": {
+      "title": "B 軌交選項卡",
+      "instruction": "檢查兩案是否符合上限，以每個開放名額為分母算成本。寫在一種目標下可比較什麼、還缺什麼，以及誰能批准。"
+    },
+    "rubricTitle": "核對交付",
+    "rubricHeading": "共用與各軌檢核",
+    "rubricPassRule": "選一軌作答，通過共用及所選軌的所有評分條件。",
+    "rubricItems": [
+      "共用：標日期或題設時點及單位，不拿未知值當事實。",
+      "共用：各軌主管確認，受權承辦按核可內容送出。",
+      "A軌：算有效覆蓋與達內部門檻比例，保留乙站狀態及區域限制。",
+      "B軌：列兩案是否符合預算、單位成本及名額不等於成效。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "同日十四時，甲站攝氏三十六點四度有效。有效覆蓋一比二；自訂攝氏三十六度門檻達標一比一。乙站需要查品質，不能把低於門檻視作已確認，也不能由一站推全區。資料主管確認，受權承辦依核准來源與時間轉交。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "同日兩案都在新臺幣九萬元上限內。據點每個開放名額五百元，低於巡迴的六百元；若要降低每名額成本，可先考慮據點。實到人數、重複使用及可達性仍未知，名額不能當成效。政策主管核准送案，受權承辦依核可內容送出。"
+  },
+  "tools": {
+    "title": "先選一個能推動你投遞的工具",
+    "summary": "可用於選科系、看研究或政策職缺、試做後留下具體疑問。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "整理興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "accent",
+        "title": "整理喜歡看資料、做模型或談方案的程度",
+        "description": "用六向度整理哪些日常活動吸引你，之後可用職缺再核對。",
+        "purposeHint": "方向還沒定。",
+        "ctaLabel": "開始職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核對工作方式",
+        "meta": "費馬職業測驗 94 題",
+        "tone": "roleB",
+        "title": "拆開輪值、團隊和工作活動偏好",
+        "description": "前往職業測驗了解工作方式與環境題型。目前作答頁與完整興趣報告範例使用簡體中文。",
+        "purposeHint": "工作內容喜歡，想再核條件。",
+        "ctaLabel": "查看職業測驗入口",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "縮小比較名單",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "比較相鄰方向如遙測與政策",
+        "description": "可把兩個新職業放在一起，看看工作工具、場域與產出。",
+        "purposeHint": "打算比較其他相近職缺。",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下求職行動",
+        "meta": "職涯探索工作表",
+        "tone": "neutral",
+        "title": "記下想核的資料權限與預算責任",
+        "description": "把站資料覆核、政策相應責任和一個面訪問題放到工作表。",
+        "purposeHint": "要投遞或準備面談。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "大氣與太空科學研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/atmospheric-and-space-scientists"
+      },
+      {
+        "label": "氣候變遷政策分析人員職業檔案",
+        "href": "/zh-TW/career/jobs/climate-change-policy-analysts"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "天氣分析和氣候政策，哪種工作會碰到全球暖化資料？",
+      "answer": "兩邊都可能看見，但問法和交付不同。大氣研究看在什麼地點、時段、情境和模型下發生變化；政策研究要進一步說明誰暴露、什麼制度能調整、方案花多少和怎麼驗收。短期預報、長期趨勢與治理行動按各自來源使用。"
+    },
+    {
+      "id": "pay",
+      "question": "氣象署駐點、氣候研究助理與政策顧問，待遇怎麼看？",
+      "answer": "把固定本薪、保證月數、輪值與變動獎金逐欄列出，個人接案再看分期及淨價。升等時查是否把獨立維護品質、方法重跑或可交付的政策評估列入薪級。若新手只負責收表、改圖和排議程，確認何時能參與品質判讀或方案比較。同城同級邀約再比保證工時、待命、跨地交通、假期、績效條件及案期落差，固浮比循書面。"
+    },
+    {
+      "id": "publication",
+      "question": "念大氣可以自己發預報嗎？",
+      "answer": "研究、教學及引用官方資訊和公開發布預報分開看。《氣象法》的氣象、海象預報發布有主管機關許可範圍，民間即使獲許可也不能發布警報、豪雨和颱風預報。找職缺時可用第一份成果確認你做研究分析、預報業務還是監測支援。"
+    },
+    {
+      "id": "policy",
+      "question": "氣候政策分析都在算碳嗎？",
+      "answer": "減緩工作會看排放和政策工具。調適工作更重視氣候影響、暴露及脆弱度，例如哪個區域的戶外工作者可用哪種涼適服務，如何掌握容量與效果。選路線可先看職務要交清冊、減量工具分析、調適計畫還是行政協調。"
+    },
+    {
+      "id": "space",
+      "question": "大氣與太空科學只做地面氣象嗎？",
+      "answer": "還有太空天氣路線，可看太陽活動、電離層與福衛掩星等資料的研究或服務。找團隊時核主要資料與成果，地面站的溫度紀錄、太空環境與長期調適分析各有不同背景。"
+    },
+    {
+      "id": "degree",
+      "question": "非大氣系或非公行系，怎麼判斷先補什麼？",
+      "answer": "想做觀測或模式，先補物理、統計、時空資料和可重跑程式。想做政策，先把一份氣候證據改寫為兩個有成本、權責及限制的選項。各選一份公開職缺，對照學位、成果和經驗門檻。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年 AI 能自動發布氣象警報或挑調適方案嗎？",
+      "answer": "可用 xarray 讀資料變數和時間，QGIS 依欄位聯結圖層，AI 草擬摘要。仍須有人查氣象品質、版本、空間尺度及風險指標，確認誰被涵蓋和經費能否執行。公開產品依權責發布，調適方案及預算也依授權審查。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "weather",
+      "title": "臺灣氣象觀測、發布與研究分工",
+      "links": [
+        {
+          "label": "中央氣象署高溫資訊產品說明",
+          "href": "https://www.cwa.gov.tw/Data/data_catalog/6-3-8.pdf#page=1"
+        },
+        {
+          "label": "中央氣象署逐時氣象要素產品說明",
+          "href": "https://www.cwa.gov.tw/Data/data_catalog/2-3-2.pdf#page=4"
+        },
+        {
+          "label": "中央氣象署氣候服務：地面觀測資料",
+          "href": "https://climate.cwa.gov.tw/GroundObservation"
+        },
+        {
+          "label": "中央氣象署 CODiS",
+          "href": "https://codis.cwa.gov.tw/"
+        },
+        {
+          "label": "中央氣象署夏季高溫科普",
+          "href": "https://climate.cwa.gov.tw/ClimatePedia/detail_page/15"
+        },
+        {
+          "label": "氣象署太空天氣作業辦公室資料下載",
+          "href": "https://swoo.cwa.gov.tw/V2/page/Service/Download.html"
+        },
+        {
+          "label": "《氣象法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0100003"
+        },
+        {
+          "label": "中央氣象署處務規程",
+          "href": "https://www.cwa.gov.tw/Data/service/notice/download/Notice_catalog_20240416110435.pdf#page=3"
+        },
+        {
+          "label": "中央氣象署大氣觀測組徵才樣本",
+          "href": "https://www.es.ntnu.edu.tw/index.php/2026/06/12/1150612/"
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "title": "臺灣氣候風險、調適與政策實務",
+      "links": [
+        {
+          "label": "《氣候變遷因應法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=O0020098"
+        },
+        {
+          "label": "《氣候變遷風險評估作業準則》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0020143"
+        },
+        {
+          "label": "TCCIP 調適架構",
+          "href": "https://tccip.ncdr.nat.gov.tw/a4_2.aspx"
+        },
+        {
+          "label": "TCCIP 領域風險調適",
+          "href": "https://tccip.ncdr.nat.gov.tw/a4_1.aspx?D=UH"
+        },
+        {
+          "label": "《國家氣候變遷科學報告 2024》下載",
+          "href": "https://tccip.ncdr.nat.gov.tw/ScientificReport2024/dl_all.aspx"
+        },
+        {
+          "label": "環境部 115 年極端高溫演練",
+          "href": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14049"
+        },
+        {
+          "label": "環境部抗高溫涼適地圖",
+          "href": "https://www.moenv.gov.tw/information-service/thematic-website/33955.html"
+        },
+        {
+          "label": "氣候變遷署 116 年減緩與調適公開徵求",
+          "href": "https://www.cca.gov.tw/information-service/subsidy/36052.html"
+        },
+        {
+          "label": "台灣綜合研究院政策研究徵才樣本",
+          "href": "https://www.bse.ntu.edu.tw/news/recruit/post/406"
+        },
+        {
+          "label": "行政院《國家氣候變遷調適行動計畫》",
+          "href": "https://www.ey.gov.tw/File/39703D029FD3519F?A=C#page=1"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "臺灣薪資、聘用與軟體功能",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資統計方法",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部 PSDN 114 完整表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部 PSDN 114 表 15",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=142"
+        },
+        {
+          "label": "國科會補助專題研究計畫研究人力約用注意事項",
+          "href": "https://law.nstc.gov.tw/LawContent.aspx?id=FL028686"
+        },
+        {
+          "label": "xarray open_dataset 官方文件",
+          "href": "https://docs.xarray.dev/en/stable/generated/xarray.open_dataset.html"
+        },
+        {
+          "label": "QGIS 欄位聯結官方文件",
+          "href": "https://docs.qgis.org/3.44/en/docs/user_manual/processing_algs/qgis/vectorgeneral.html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,606 @@
+{
+  "pairId": "social-science-research-assistants-vs-sociologists",
+  "locale": "en",
+  "title": "Social Science Research Assistants vs. Sociologists: Would you verify the participation table or explain the pattern?",
+  "description": "Compare research assistant and sociologist duties, U.S. wages, education, and a hands-on choice between a checked table and a bounded interpretation.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At 10 a.m., two community sites each send 20 feedback forms. Four forms from the first site and five from the second leave the participation item blank. A social science research assistant traces those blanks to the source and delivers a table someone else can regenerate. A sociologist decides what the participation item can stand for, interprets differences in the context of how the two sites work, and brings a bounded interpretation to the research lead. If you want to catch precise errors without expanding the study on your own, start with assistant jobs. If you want to define the social question and defend what a table supports under scrutiny, look for sociologist roles with real research ownership.",
+    "roleA": {
+      "badgeTitle": "Social Science Research Assistants",
+      "riasecLabel": "Holland ICS",
+      "aliases": [
+        "Social Research Assistant"
+      ],
+      "keywords": [
+        "codebook",
+        "source log",
+        "data quality"
+      ]
+    },
+    "roleB": {
+      "badgeTitle": "Sociologists",
+      "riasecLabel": "Holland ISA",
+      "aliases": [
+        "Social Scientist",
+        "Medical Sociologist"
+      ],
+      "keywords": [
+        "operational definition",
+        "social participation",
+        "interpretation memo"
+      ]
+    },
+    "interviewBoundaryTitle": "Ask who owns the work",
+    "interviewBoundaryQuestions": [
+      "Can I see a de-identified example of the main deliverable I would own by the third month?",
+      "Who decides when a source discrepancy changes the project’s definition of participation?",
+      "Which reviewer can clear a result for release, and how does the team respond if that person is unavailable?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests in work activities. Use them to choose activities to explore. Qualifications and work performance depend on other evidence."
+  },
+  "topology": {
+    "title": "From source records to a qualified finding",
+    "summary": "A checked count can finish the assistant’s assignment while opening the sociologist’s next decision. A handoff works when the next reader can find both the result and the assumptions that allowed it.",
+    "ariaLabel": "From source records to a qualified finding",
+    "leftZoneTitle": "Social Science Research Assistants",
+    "leftSteps": [
+      {
+        "title": "Read the assigned rules",
+        "detail": "Identify the unit of analysis, fields, valid codes, and exceptions in the approved codebook. Record its revision so another assistant can tell what changed between runs."
+      },
+      {
+        "title": "Build the table and exception log",
+        "detail": "Carry the source reference, original value and reason for every decision. Keep an unresolved value visible so the analyst can assess its effect on the result."
+      },
+      {
+        "title": "Hand over a reproducible packet",
+        "detail": "Deliver a checked frequency table, short change log, and evidence the reviewer can use to reconcile the counts without asking you to reconstruct your memory."
+      }
+    ],
+    "centerZoneTitle": "A table with a known denominator",
+    "upperBridge": {
+      "title": "What goes to interpretation",
+      "line1": "Verified frequencies and source references travel together.",
+      "line2": "Attach the missing response count and the exact rule that defines the denominator."
+    },
+    "lowerBridge": {
+      "title": "What comes back for another pass",
+      "line1": "A request to change an operational definition names the required approval and its effect on prior tables.",
+      "line2": "The data owner records the revision before an assistant applies it."
+    },
+    "rightZoneTitle": "Sociologists",
+    "rightSteps": [
+      {
+        "title": "Define the social question",
+        "detail": "Decide whether participation means attending, returning, contributing or something else. Specify whose activity the study can observe and decide what counts as an alternative explanation."
+      },
+      {
+        "title": "Test the interpretation",
+        "detail": "Bring together a comparison table, relevant literature and institutional context. Check whether access to the sites or how the question was asked could explain what looks like a difference in behavior."
+      },
+      {
+        "title": "Defend a qualified claim",
+        "detail": "Write a memo that marks what the evidence shows, what needs another source and what should stay outside a public summary. The project’s designated lead clears release."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "Compare the artifact you would hand over, the judgment entrusted to you, and the recurring costs of making it dependable.",
+    "roleAColumn": "Social Science Research Assistants",
+    "roleBColumn": "Sociologists",
+    "expandButtonLabel": "Show Schedule and funding and What to show in an interview",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Main deliverable",
+        "roleA": "A reproducible data extract, source log and checked table with named unresolved values. A reviewer can re-create a disputed cell using the same inputs.",
+        "roleB": "A study plan or interpretation memo with a clear social question, defensible categories, relevant context and a qualified conclusion a reader can challenge.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Decision ownership",
+        "roleA": "Apply the approved data dictionary. Flag an ambiguity for the data owner and preserve the original entry while that question is open.",
+        "roleB": "Propose the definition, unit of analysis and interpretation. Obtain project approval before changing a shared definition, revising prior results or releasing language.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Tools on an ordinary day",
+        "roleA": "A spreadsheet or approved data system for checks, a codebook for legal values, and a versioned source log. A spreadsheet may refresh a count quickly and still leave a discrepancy requiring manual evidence.",
+        "roleB": "A literature database, a qualitative coding tool or statistical package, and a document for reviewing explanations. The useful tool is the one that makes the specific evidence behind a claim traceable.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Typical work cost",
+        "roleA": "On a campus research team, you may spend long stretches at a desk with an export and its source log. Repeated rows and deadlines can make it tempting to guess what a blank means. You may spend most of an afternoon tracing a small change and still have to wait for approval.",
+        "roleB": "Sociologists can alternate office analysis with interviews or observations. Meetings, revisions and disagreement over what a category means can take time away from analysis. Your most useful contribution may be removing a causal claim colleagues wanted to include.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Training and entry",
+        "roleA": "BLS Employment Projections lists a bachelor’s degree as typical for this occupation. If you are moving from office operations, bring a synthetic reconciliation sheet with a named codebook, before-and-after counts, one unresolved value, and an approval handoff.",
+        "roleB": "BLS lists a master’s degree as typical for sociologists. If you are moving from project support, bring a methods memo that defines participation, names a rival explanation, and shows how the evidence could change your conclusion. Check the actual credential a particular opening requires.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Schedule and funding",
+        "roleA": "In university research or professional research services, ask whether the appointment is project-funded and whether work drops between rounds. A new grant may change availability even if the task itself is routine.",
+        "roleB": "In a university lab or a research and development organization, ask how research time, deadlines, authorship and renewal depend on grants or contracts. Presentations and review rounds can cluster just as another project needs your attention.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "What to show in an interview",
+        "roleA": "Bring a small public or synthetic table with an audit trail, a discrepancy you caught and a note explaining where you escalated.",
+        "roleB": "Bring an interpretation memo with the operational definition, a serious rival explanation and a sentence you revised to match the evidence. Show how your conclusion would change with new information.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A blank reaches the draft as a no",
+    "summary": "A briefing draft says fewer people participate at one site. The wording started with a spreadsheet that converted blanks into no responses during export.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "On Wednesday at 10 a.m. Maya Chen, the methods reviewer, compares the exported table with the approved codebook. A yes and a no are valid answers. A blank is missing. The brief is scheduled for a Thursday noon decision.",
+    "triggerCaveat": "The issue is simulated and can be handled with the two sets of counts and the codebook rule. The records explain how the draft calculation went wrong. They leave the reason people skipped the item open.",
+    "rows": [
+      {
+        "stage": "Trace the recode",
+        "roleLabel": "Research assistant",
+        "tone": "roleA",
+        "verifiedFacts": "The source contains separate blank cells. The working export treated them as selected no responses, changing both denominators.",
+        "openGaps": "A blank could reflect an omitted item or another process. There is no evidence for choosing among those possibilities.",
+        "actionAndApproval": "Log the export rule, restore the approved mapping, and deliver revised counts to Maya by Thursday 11 a.m. Keep both snapshots so she can reconcile them."
+      },
+      {
+        "stage": "Reassess the wording",
+        "roleLabel": "Sociologist",
+        "tone": "roleB",
+        "verifiedFacts": "Each site returned 20 forms. The valid-response comparison changes when nine blanks are held out and shown separately.",
+        "openGaps": "The feedback forms cannot establish who had access, how the respondents compare with nonrespondents, or what caused a site difference.",
+        "actionAndApproval": "Give Jordan Ellis, the research lead, qualified wording by Thursday noon. Say whose answers the percentages describe and which additional evidence an explanation would require."
+      },
+      {
+        "stage": "Clear the corrected version",
+        "roleLabel": "Research lead",
+        "tone": "roleB",
+        "verifiedFacts": "Maya’s reconciliation can establish whether the chart, footnote and memo use the same approved definitions.",
+        "openGaps": "A separate review would be needed to broaden the population claim. The deadline alone cannot supply that evidence.",
+        "actionAndApproval": "Jordan clears the corrected wording or holds the brief Thursday at noon. Record the release decision, table revision and unresolved interpretation in the project log."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What counts as a repaired brief",
+    "recoveryAcceptanceCriteria": "A second reader reproduces both denominators, sees why the percentages differ from the first version, and can point to the approved sentence defining their scope.",
+    "defenseLayerNote": "Keep source, transformation and publication approval traceable. With those records the next project can distinguish a data error from a defensible change to the research question."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "One occupation’s lower range already overlaps the other’s midrange. The scale and timing of graduate training can matter as much as the published difference when you are choosing a first step.",
+    "salaryHeading": "What the U.S. wage figures measure",
+    "salaryBody": "The sociologist 10th percentile of $65,160 falls between the research assistant median of $61,990 and the assistant 75th percentile of $77,760. May 2025 U.S. BLS OEWS annual p10, p25, p50, p75 and p90 were $38,090, $48,620, $61,990, $77,760, and $102,070 for Social Science Research Assistants (19-4061), and $65,160, $82,300, $106,030, $137,420, and $172,550 for Sociologists (19-3041). Both are exact published occupations with same-period U.S. annual straight-time gross wages for covered employees. Overtime premiums and employer benefits are excluded. The national medians are $44,040 apart. They describe positions in their respective distributions.\n\nAsk whether each offer is salaried, hourly or tied to an academic appointment and how much time it actually buys. A twelve-month role, a nine-month appointment and an hourly research job may have different paid weeks even when their annualized figures look close. Record guaranteed hours, project end date, paid leave, benefits eligibility, and whether summer work would require a separate appointment. Confirm whether you are paid for review meetings and cleanup between deadlines. Keep a possible extension out of the guaranteed total until you have an offer in writing.\n\nCompare staying in paid assistant work with entering a graduate program over the same five calendar years. Record gross wages for each year, then list tuition, fees, stipends and coverage dates separately. A stipend may arrive on a different schedule from tuition or rent. Note which terms require unpaid work or a move and how often the funding is renewed. Value benefits separately and compare any later opportunity at the same work location and career stage. Ask the hiring team what kinds of project decisions an assistant can earn authority over before you price a degree as the only way to get them.",
+    "certs": [
+      {
+        "name": "Education and supervised responsibility",
+        "officialScope": "BLS lists a bachelor’s degree as typical for social science research assistants and a master’s degree for sociologists. A specific employer may ask for a narrower discipline, additional experience or a doctoral degree for particular work.",
+        "workplaceBoundary": "A degree gives evidence of training. The employer or project must still assign responsibility for a source, a method change or a public report.",
+        "verificationTips": "Compare two local postings for paid project time, who reviews early deliverables and what research decisions are within the role.",
+        "officialLinks": [
+          {
+            "label": "BLS typical education by occupation",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+          },
+          {
+            "label": "BLS sociologist entry and work",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/sociologists.htm"
+          }
+        ]
+      },
+      {
+        "name": "California and New York workplace examples",
+        "officialScope": "UCLA’s California Health Interview Survey publishes survey design materials and data access documentation. New York City’s health department publishes Community Health Survey methods and public-use documentation.",
+        "workplaceBoundary": "The specific programs show what a codebook and methods package can do in a real handoff. Their instructions apply to their products and are examples of workplace practice.",
+        "verificationTips": "Open the California methods and New York public-use pages. Find the guidance that explains how a user is supposed to interpret a coded variable or locate a relevant annual file.",
+        "officialLinks": [
+          {
+            "label": "California CHIS design",
+            "href": "https://healthpolicy.ucla.edu/our-work/california-health-interview-survey-chis/chis-design-and-methods"
+          },
+          {
+            "label": "California CHIS data access",
+            "href": "https://healthpolicy.ucla.edu/our-work/california-health-interview-survey-chis/access-chis-data"
+          },
+          {
+            "label": "New York City public-use documentation",
+            "href": "https://www.nyc.gov/site/doh/data/data-sets/community-health-survey-public-use-data.page"
+          },
+          {
+            "label": "New York City CHS methods",
+            "href": "https://www.nyc.gov/site/doh/data/data-sets/community-health-survey-methodology.page"
+          }
+        ]
+      },
+      {
+        "name": "Project review and release",
+        "officialScope": "Federal human-subject protections under 45 CFR 46 apply in covered research contexts. An institution can also have its own review and data-use requirements.",
+        "workplaceBoundary": "Study oversight rules and local responsibility assignments depend on the project. Practicing with public metadata or generated counts is an accessible way to learn the documented handoff.",
+        "verificationTips": "Ask where written project approvals are held and who reviews access, coding changes and language for publication. Confirm which person can approve each decision.",
+        "officialLinks": [
+          {
+            "label": "HHS human-subject regulations",
+            "href": "https://www.hhs.gov/ohrp/regulations-and-policy/regulations/45-cfr-46/index.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to check before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Who approves a change to the operational definition, and how do people learn a prior table needs another pass?"
+      },
+      {
+        "label": "Teaching and review",
+        "question": "In a typical month how much work is reviewed with feedback, and would I be able to observe a methods review?"
+      },
+      {
+        "label": "Pay",
+        "question": "Which weeks and hours are guaranteed, what costs fall to me, and how are renewal and summer funding decided?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolio",
+    "title": "A four-week evidence portfolio",
+    "summary": "Use paper, a spreadsheet or a plain text file. The public readings are documentation pages. The rest of the portfolio uses the small inputs stated here. Pick one track and build four distinct artifacts.",
+    "tracks": [
+      {
+        "id": "plan-1",
+        "title": "Build a data packet",
+        "badge": "Assistant track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a version ledger for inputs Codebook 1, Codebook 2 and Appendix A. Both codebooks permit yes/no. Only Codebook 2 and Appendix A specify separate blanks. Produce three rows and identify which documents agree about blanks."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Trace a join for table IDs X01, X02, X03 and source names from X01, X03, X04. Publish a four-key outer-join log, flag the two unmatched keys, and recheck that X03 appears only once."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draw a short data-use map from NYC’s public-use documentation and the CHIS data access page. For each, cite the page section you used, one available documentation item and what you would check before using its associated data."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Hand off a revised provenance packet. Sheet V1 has two checked and three unchecked rows. V2 has five checked and a note showing who approved three changes. Log what both snapshots establish. Have a reader reconcile the three changes using only the packet."
+          }
+        ]
+      },
+      {
+        "id": "plan-2",
+        "title": "Make an interpretation portfolio",
+        "badge": "Sociologist track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Write competing definitions of participation for four synthetic activities: attended a meeting, returned a feedback form, staffed a desk, recruited by a neighbor. Choose how each definition classifies every activity and explain one disagreement."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Code a three-line context memo using these site notices: A runs at noon, B opens at 8 p.m., and both have a printed invite. Produce two alternative explanations that each point to a specific notice and name one observation that would distinguish them."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the California design and New York City methods pages. Submit a one-page comparison of a documented choice from each and the kind of inference you would qualify because of it. Include two section references a second reader can find."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Redline two draft claims: ‘Feedback participation doubled’ and ‘A new opening time caused the change.’ Given only counts of 4 and 8 and no measured opening time, mark what survives, what needs denominators or comparable definitions, and who would have to approve publication."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Choose what to learn about the job",
+    "summary": "Select a skill and a working condition to investigate. A good question elicits an example from the team instead of an abstract description.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Trace a count",
+        "summary": "Follow a disputed value to the source and approved rule before changing a table.",
+        "interviewQuestions": [
+          "Could you show how a recent correction was documented?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Define participation",
+        "summary": "Explain how an operational definition changes which cases belong in a comparison.",
+        "interviewQuestions": [
+          "What concept have you had to redefine after seeing the data?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Write a bounded conclusion",
+        "summary": "Put the unit and limit of the evidence in the conclusion itself.",
+        "interviewQuestions": [
+          "What kind of result usually returns from review for narrowing?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Funding continuity",
+        "summary": "Check whether hours, coverage and mentoring continue into the next project period.",
+        "interviewQuestions": [
+          "When is the next written appointment decision ordinarily due?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Approval access",
+        "summary": "Check how easily junior staff can reach the person who resolves a blocked coding decision.",
+        "interviewQuestions": [
+          "What happens if the reviewer is away the week results are due?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Revision load",
+        "summary": "Find out how much time the role spends revising, presenting and waiting for decisions.",
+        "interviewQuestions": [
+          "What share of last month’s work was preparing results for review?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can I see a de-identified example of the main deliverable I would own by the third month?",
+      "Who decides when a source discrepancy changes the project’s definition of participation?",
+      "Which reviewer can clear a result for release, and how does the team respond if that person is unavailable?"
+    ],
+    "crossTrackNote": "A research assistant who enjoys defining questions may want supervised concept work. A sociologist who enjoys verification still needs to ask who will maintain the source packet after release.",
+    "offlinePrintHint": "Keep one question about the artifact and one about approval or working time. Bring both to the interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute trial: Repair the count or rewrite the claim",
+    "summary": "Pick a track and write a note of four to six lines. Use only the synthetic counts. The public documentation offers context for the kind of handoff. Neither track needs to collect anything.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "The codebook is C2. Each form is one unit. Site A returned 20 forms, with 12 yes, four no and four blanks. Site B returned 20 forms, with nine yes, six no and five blanks. C2 includes yes and no in the valid-answer denominator and shows blanks separately. The export changed blanks to no before the draft was written."
+      },
+      {
+        "text": "Maya Chen can reconcile a corrected table Thursday at 11 a.m. Jordan Ellis, the research lead, decides whether to clear revised wording Thursday at noon. No information identifies why people skipped the question or who would be represented beyond these forms."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "California CHIS methods",
+        "href": "https://healthpolicy.ucla.edu/our-work/california-health-interview-survey-chis/chis-design-and-methods"
+      },
+      {
+        "label": "New York City CHS public-use documentation",
+        "href": "https://www.nyc.gov/site/doh/data/data-sets/community-health-survey-public-use-data.page"
+      }
+    ],
+    "taskA": {
+      "title": "Build a correction note",
+      "instruction": "Give the valid denominator and yes share for each site, retain the blank totals, and report the difference in percentage points. Keep the earlier export traceable in your note. Say which change needs review, who checks the numbers and when, what the file cannot establish, and who controls release."
+    },
+    "taskB": {
+      "title": "Write an interpretation note",
+      "instruction": "Give the same two valid denominators and shares, calculate the percentage-point difference, then write one sentence for the brief. Name a plausible contextual explanation and the extra observation you would need. Give the check and release owners and deadlines."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass by meeting the two Common checks and the two checks for your selected track. The other track’s checks do not count toward your score.",
+    "rubricItems": [
+      "Common: Use C2 and keep blanks separate. State the two denominators and the correct 15-point difference.",
+      "Common: Name Maya at 11 a.m. and Jordan at noon Thursday. Identify a real limit on the evidence.",
+      "Track A: Name both blank totals and the original recoding mistake.",
+      "Track A: Preserve the source or earlier export in a correction note that another reader can trace.",
+      "Track B: Restrict the comparison to valid answers on returned forms.",
+      "Track B: Separate a testable possibility from a finding and name new evidence that would help."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "C2 yields Site A 12/16 or 75% with four blanks, and Site B 9/15 or 60% with five blanks. The difference is 15 percentage points. Log the export’s erroneous blank-to-no rule against the original and corrected snapshots. The records do not show why any form has a blank. Maya Chen reconciles the revision Thursday at 11 a.m. Jordan Ellis clears the brief or holds it Thursday at noon.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Among forms with valid participation answers, 12 of 16 at Site A said yes (75%) compared with 9 of 15 at Site B (60%), a 15-point difference. Four A forms and five B forms had blanks. Availability is one possible explanation, but we would need comparable schedules and coverage information to assess it. The records cannot establish causality or missing reasons. Maya Chen reconciles Thursday at 11 a.m. Jordan Ellis decides on release at noon."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Take your repaired table or interpretation memo to an interview. Ask the team which artifact the job owns and how that person gets feedback.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Social Science Research Assistants",
+        "href": "/en/career/jobs/social-science-research-assistants"
+      },
+      {
+        "label": "Sociologists",
+        "href": "/en/career/jobs/sociologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "Do sociologists, or social science research assistants, make more?",
+      "answer": "In the May 2025 national employee figures, sociologists have the higher median. Project hours, the appointment calendar and the employer pay band shape the actual check. The wage comparison uses straight-time gross employee pay and excludes shift premiums, overtime premiums and employer-paid benefits. In assistant jobs, ask how documenting corrections or owning a reproducible handoff can move you toward higher-responsibility work. In sociologist jobs, ask how study design and interpretation review affect advancement. Watch for a job that leaves you repeatedly patching tables or rewording summaries without the authority or feedback needed to grow. Compare guaranteed hours, funding, tuition and benefits at the same local career stage."
+    },
+    {
+      "id": "education",
+      "question": "Can assistant work lead to a sociologist role?",
+      "answer": "It can supply skills and examples. Document an exception you resolved and seek supervised experience defining a research question. Compare the formal education in actual job postings before making a tuition commitment. Some positions use broad titles, so look for responsibility for the research design or interpretation in the work itself."
+    },
+    {
+      "id": "title",
+      "question": "How do I recognize a research assistant job that will teach me those skills?",
+      "answer": "Look for named methods supervision, structured feedback on source documentation and periodic review of more difficult exceptions. Ask the team to describe a time when an assistant’s evidence caused a study or a table to change. If a supervisor can name the handoff, you can ask how often it happens."
+    },
+    {
+      "id": "context",
+      "question": "Why might two good researchers read the same participation table differently?",
+      "answer": "They may define participation differently or care about different units such as people, visits or groups. Ask for each definition and what evidence would distinguish them. A strong interpretation survives that comparison or states why the evidence cannot settle it."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI assist with in 2026, and who remains accountable?",
+      "answer": "Subject to employer policy, a drafting tool can help revise headings for a public or synthetic source log or flag inconsistent use of a term in a memo. A person must reconcile records, verify the mapping from concept to measure, choose the interpretation and approve release. Keep restricted records and unapproved project text out of tools. Check AI-assisted wording against the original artifact before using it."
+    },
+    {
+      "id": "fit",
+      "question": "Do the Holland codes separate the two careers?",
+      "answer": "Both emphasize Investigative work. The assistant’s ICS pattern is a cue to try orderly documentation and support tasks. The sociologist’s ISA pattern is a cue to try inquiry, explaining human relationships and developing interpretations. Use activity samples and role-specific work conditions to test the fit."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupational tasks and training",
+      "links": [
+        {
+          "label": "Social Science Research Assistants tasks",
+          "href": "https://www.onetonline.org/link/summary/19-4061.00#Tasks"
+        },
+        {
+          "label": "Sociologists tasks",
+          "href": "https://www.onetonline.org/link/summary/19-3041.00#Tasks"
+        },
+        {
+          "label": "BLS occupations and typical entry",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "BLS sociologist overview",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/sociologists.htm"
+        },
+        {
+          "label": "O*NET research assistants work context and industries",
+          "href": "https://www.onetonline.org/link/summary/19-4061.00#WorkContext"
+        },
+        {
+          "label": "BLS Sociologists work environment",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/sociologists.htm#tab-3"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "U.S. wage releases and methods",
+      "links": [
+        {
+          "label": "May 2025 BLS OEWS files",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "label": "BLS wage methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "Social Science Research Assistants wage detail",
+          "href": "https://www.onetonline.org/link/localwages/19-4061.00"
+        },
+        {
+          "label": "Sociologists wage detail",
+          "href": "https://www.onetonline.org/link/localwages/19-3041.00"
+        }
+      ]
+    },
+    {
+      "id": "places",
+      "title": "California and New York survey documentation",
+      "links": [
+        {
+          "label": "CHIS design",
+          "href": "https://healthpolicy.ucla.edu/our-work/california-health-interview-survey-chis/chis-design-and-methods"
+        },
+        {
+          "label": "CHIS data access",
+          "href": "https://healthpolicy.ucla.edu/our-work/california-health-interview-survey-chis/access-chis-data"
+        },
+        {
+          "label": "New York City CHS public-use files",
+          "href": "https://www.nyc.gov/site/doh/data/data-sets/community-health-survey-public-use-data.page"
+        },
+        {
+          "label": "New York City CHS methods",
+          "href": "https://www.nyc.gov/site/doh/data/data-sets/community-health-survey-methodology.page"
+        },
+        {
+          "label": "HHS research oversight",
+          "href": "https://www.hhs.gov/ohrp/regulations-and-policy/regulations/45-cfr-46/index.html"
+        }
+      ]
+    }
+  ]
+}

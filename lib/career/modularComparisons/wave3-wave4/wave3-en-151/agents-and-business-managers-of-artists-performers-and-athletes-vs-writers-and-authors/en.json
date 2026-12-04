@@ -1,0 +1,709 @@
+{
+  "pairId": "agents-and-business-managers-of-artists-performers-and-athletes-vs-writers-and-authors",
+  "locale": "en",
+  "title": "Literary Agents vs. Writers and Authors: Sell the Rights or Write the Work?",
+  "shortTitle": "Literary Agents vs. Writers and Authors",
+  "description": "Compare literary agency with writing and authorship in the U.S. See submissions, manuscript work, rights, wage scope and a five-minute reprint exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A festival wants an author to read on Saturday and reprint an essay. The agent separates the two requests; the author checks which version is ready and which facts need updating. Choose literary agency if you want to evaluate submissions, pitch work and negotiate what a publisher or organizer receives. Choose writing if you want to report, draft and revise the work itself. The fixed representation profile also covers agents and business managers outside books, including performers and athletes. Literary agency is the segment used here. Writers can also negotiate their own terms, and publishing staff may share several jobs. A useful distinction is which output someone expects you to deliver when a draft or deal is blocked.",
+    "roleA": {
+      "badgeTitle": "Literary Agents",
+      "riasecLabel": "Holland ESC",
+      "aliases": "Literary agent, author representative",
+      "keywords": "Query letters, submission list, rights record, advances, licenses"
+    },
+    "roleB": {
+      "badgeTitle": "Writers and Authors",
+      "riasecLabel": "Holland AEC",
+      "aliases": "Author, freelance writer, staff writer",
+      "keywords": "Reporting, manuscript, revisions, source notes, final copy"
+    },
+    "interviewBoundaryTitle": "Get the work sample before choosing",
+    "interviewBoundaryQuestions": [
+      "Who approves an author submission, what may I negotiate, and who gives authority for a license or a wider rights grant?",
+      "Which source notes, manuscript stages and editor reviews would I carry from the brief through publication?"
+    ],
+    "riasecBoundaryNote": "Each Holland badge ranks FermatMind’s six interest dimensions. The leading Enterprising and Artistic dimensions give two different activity prompts. Try evaluating someone else’s proposed book and revising a page of your own. Use each artifact to test what engages you. Bring a separate work sample when a hiring team asks what you can do."
+  },
+  "topology": {
+    "title": "The manuscript and its rights record travel together",
+    "summary": "A submission tracker tells you which editor saw which manuscript. A revision log tells you why the manuscript changed. The difference matters when an editor asks for a section from a draft the author has since corrected. Also separate rights to an excerpt from permission to adapt the whole work. A license for one channel or version does not by itself settle a different channel, and the editorial deadline does not establish what permissions the publication has.",
+    "ariaLabel": "The writer supplies a version and the agent returns a clear commercial proposal",
+    "leftZoneTitle": "Literary representation",
+    "rightZoneTitle": "Writing and editorial collaboration",
+    "centerZoneTitle": "One identifiable manuscript",
+    "upperBridge": {
+      "title": "Ask the writer",
+      "line1": "Editorial or rights request",
+      "line2": "Deadline and decision needed"
+    },
+    "lowerBridge": {
+      "title": "Answer the agent",
+      "line1": "Approved text version",
+      "line2": "Timing and limits"
+    },
+    "leftSteps": [
+      {
+        "title": "Test the proposal",
+        "detail": "Define audience, genre, deal and market."
+      },
+      {
+        "title": "Record submission",
+        "detail": "Track who received which version."
+      },
+      {
+        "title": "Review terms",
+        "detail": "Separate advance, territory and retained rights."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Develop material",
+        "detail": "Report, read and outline for the audience."
+      },
+      {
+        "title": "Write and revise",
+        "detail": "Keep source and version notes beside the copy."
+      },
+      {
+        "title": "Confirm delivery",
+        "detail": "Record the approved text and any remaining checks."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare each job where the written work goes next",
+    "summary": "A good agent deliverable makes a business decision reviewable. A good writer deliverable makes an editorial decision reviewable. On a book, reprint or commissioned piece, both roles benefit from seeing what has already been sent and what is still open.",
+    "roleAColumn": "Literary Agents",
+    "roleBColumn": "Writers and Authors",
+    "expandButtonLabel": "Show 3 more rows: Getting in, Decision rights, Pay and industry cycle",
+    "collapseButtonLabel": "Hide Getting in, Decision rights, Pay and industry cycle",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "Trade book route",
+        "roleA": "Read query letters and sample pages, identify where a project fits and prepare submission notes that distinguish facts about the manuscript from the agent’s market judgment. Keep track of versions, the editor’s interest and submissions that require the author’s answer.",
+        "roleB": "Draft a manuscript or proposal and revise it after feedback. A nonfiction sample should show source discipline and a fiction sample should show sustained control of voice and structure. Record how you resolved a comment rather than treating an edited document as the complete story of the work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Short commissioned writing",
+        "roleA": "Check the scope and terms if the author wants representation for this project. Track fee, requested uses, turnaround and revision rounds. A culture writer who has an agent for books may deal directly with a magazine or other client under a different agreement.",
+        "roleB": "Develop the brief into a reported or researched piece. Arrange attribution, validate quotations and make factual corrections through the agreed process. At delivery, identify open questions, source notes and which copy is ready for editing. A byline and a payment milestone answer different questions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Rights or excerpt request",
+        "roleA": "Identify rights previously granted and the rightsholder who can approve the requested use. In a larger deal, track subsidiary rights, such as audio or translation, apart from the print rights in the main agreement. Document any exclusivity by channel and territory.",
+        "roleB": "Provide a usable excerpt or explain why it needs context, a correction or a different cut. A chapter extract can read differently once it is out of sequence. Separate revised material from the version the publisher has on file so the permission record can name the intended text.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Tools on the first day",
+        "roleA": "Use a submissions tracker, query inbox, rights ledger, agreement file and royalty or advance statements when assigned. A clean tracker shows project, editor, version, rights question and next action. It should also be possible to trace a claimed agreement back to the actual approval.",
+        "roleB": "Use notes, source files, a style sheet and Word Track Changes or another agreed revision system. Before delivering a clean copy, reconcile the markup, check fact queries and preserve the approved revision. A searchable source note is especially valuable when a number or quote must be checked again.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Conditions and costs",
+        "roleA": "Reading and business administration can share the same day. An author waiting on submissions has a different sense of urgency from an editor evaluating a list. Decide whether you can keep several long, uncertain negotiations moving without committing the author to terms they have not approved.",
+        "roleB": "Long uninterrupted writing blocks can compete with interviews, feedback and close deadlines. Freelance proposals and revision time can reduce paid project time. A newsroom, a brand and a novelist’s independent work bring distinct deadlines and editorial demands, so ask for the workflow in the opening you are considering.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "Getting in",
+        "roleA": "Start with agency, publishing or rights support where someone can review your evaluation, pitch or rights entry. Build a reading memo and demonstrate tact with unsolicited work. A literature degree can supply practice reading and analyzing, but the submission and deal artifacts show the job skill more directly.",
+        "roleB": "Plan a portfolio matching the market. A staff job may screen for a degree or published experience. For an independent route, budget time for pitching and revision, and show finished pieces capable of surviving editorial checks. Choose a program for its feedback and opportunities instead of assuming the credential supplies clients.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Decision rights",
+        "roleA": "A client agreement can set what the agent may pitch, negotiate or approve. The publisher may already hold some rights. Trace a representation mandate and any previous grants before promising a publication or a new edition.",
+        "roleB": "Authorship and current copyright ownership can diverge. In staff writing and eligible work-made-for-hire arrangements, the commissioning relationship can affect ownership. Editorial authority to revise or publish text is a separate question from whether the writer can authorize a reprint elsewhere.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "Pay and industry cycle",
+        "roleA": "Understand the employer's pay period and which parts of an independent agreement count toward commission. Submission cycles, negotiation time and collections can fall in different months. A successful deal announcement does not tell you whose payment clears next or what happens if the book is delayed.",
+        "roleB": "Staff employment can have a payroll calendar. Book contracts can set advance milestones and royalties, while writing projects can pay by assignment or after acceptance. Plan the gaps between invoices and include the work of checking facts and making corrections when comparing quotes.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The invitation bundles appearance and reprint rights",
+    "summary": "A simulated publisher reads a short essay and wants its author at a panel. The organizer also wants the essay for a paid conference packet and asks to reuse the author's old manuscript. The author has privately corrected one fact since the initial publication.",
+    "triggerLabel": "Two asks arrive in the same email: ",
+    "triggerBody": "The panel time works for the author. The copy circulating in the organizer’s email differs from the current revision, and the prior publisher's agreement has yet to be checked.",
+    "triggerCaveat": "For this example the author confirms attendance, the relevant rightsholder authorizes reuse and the conference editor controls release of the accepted text. The representation agreement permits negotiation and leaves final approval to the rightsholder or client as appropriate.",
+    "rows": [
+      {
+        "stage": "Sort the requests",
+        "roleLabel": "Literary agent",
+        "tone": "roleA",
+        "verifiedFacts": "The event date, named channels and requested file can be listed separately.",
+        "openGaps": "Which prior rights still govern the conference packet and which payment covers attendance.",
+        "actionAndApproval": "Confirm with the author what can be offered, compare the rights record, and send only the authorized status to the organizer."
+      },
+      {
+        "stage": "Prepare the right version",
+        "roleLabel": "Writer",
+        "tone": "roleB",
+        "verifiedFacts": "The original version and the revised manuscript have different factual language.",
+        "openGaps": "Whether the revised excerpt needs a fresh editorial approval and whether reuse is allowed.",
+        "actionAndApproval": "Prepare a dated change note with the corrected source and refer rights decisions to the relevant holder. Preserve the published and revised copies."
+      },
+      {
+        "stage": "Release the agreed item",
+        "roleLabel": "Author, rightsholder and editor",
+        "tone": "roleB",
+        "verifiedFacts": "The organizer can match an approved excerpt, channel, term and event date.",
+        "openGaps": "Whether the invitation also permits online use or recording.",
+        "actionAndApproval": "The rightsholder reviews use, and the editor deploys only the version approved for that channel. Leave a new request with its own owner."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Keep attendance and publication separate",
+    "recoveryAcceptanceCriteria": "Close the invitations thread with an attendance decision and a separate permission decision; record compensation and timing on each as needed. A release-ready excerpt has a dated approved file, a matched rights record and an editor who can identify what readers will see. If the permission question stays open, leave the actual text unpublished.",
+    "defenseLayerNote": "Federal law distinguishes possession of a copy from copyright ownership and addresses contributions to collective works. A grant or work-made-for-hire relationship can change who actually controls reuse. State agency law is another question and depends on the services and people involved."
+  },
+  "payAndCerts": {
+    "title": "Books have rights, milestones and employee wages",
+    "summary": "A publishing contract can pay on a completely different schedule from an agency job or a staff writing role. Start with the evidence you can put in an annual comparison.",
+    "salaryHeading": "U.S. wages and offer terms",
+    "salaryBody": "The agents and business managers median exceeds the writers and authors median nationally, while the writers and authors 75th percentile exceeds the agents and business managers median. The May 2025 national BLS OEWS annual values, in order from the 10th, 25th and 50th to the 75th and 90th percentiles, were Agents and Business Managers of Artists, Performers, and Athletes (SOC 13-1011) at $48,010, $63,670, $82,890, $146,430, $284,570 and Writers and Authors (SOC 27-3043) at $44,310, $58,230, $76,910, $101,950, $139,870. Both are May 2025 U.S. detailed SOC rows, in annual USD. The broader agent series is only a reference for literary agents, not a separate pay distribution for the literary segment. A subtraction is descriptive for the underlying occupations. It cannot estimate a wage gap between literary agencies and writers in a local market. OEWS counts covered employee straight-time gross wages, including commissions within its wage definition, and excludes overtime premiums, employer benefits and self-employment.\n\nA staff agency offer can include base and incentives, while an independent agency agreement can charge a commission on payments it defines. A staff writer can have salary or hourly pay. A book author can have an advance paid in installments and contractually defined royalties; a freelancer can invoice by piece or negotiated milestone. Use the written contract to separate fixed cash from hoped-for royalties, remove reimbursed expenses from income comparisons and keep the payment date visible.\n\nPut like jobs in one market and compare guaranteed pay, paid hours, benefits and eligible contingent money before pricing independent income. For college, use net price after grants, show loan interest and include time out of paid work. A paid editorial or agency support job and an actual registered apprenticeship have income from a hire date if offered. Neither role generally requires an apprenticeship. At year five, compare cash retained after direct costs plus the actual experience gained, without projecting that an uncertain advance or sale will arrive on schedule.",
+    "certs": [
+      {
+        "name": "Talent agency licensing in covered settings",
+        "officialScope": "California names writers among artists in its talent agency statute and requires a license for covered procurement activity. New York defines employment agency activity and has a specific incidental theatrical management distinction.",
+        "workplaceBoundary": "Literary representation, managing an existing book right and procuring a paid engagement are different activities. The state and facts of the role determine the legal classification.",
+        "verificationTips": "Read the covered activity and issuing authority before treating a model literary agreement as an answer about licensing.",
+        "officialLinks": [
+          {
+            "label": "California Labor Commissioner talent agency license",
+            "href": "https://www.dir.ca.gov/dlse/Talent_Agency_License.html",
+            "note": "Definitions and license requirement, Labor Code 1700.4 and 1700.5."
+          },
+          {
+            "label": "California talent agency laws",
+            "href": "https://www.dir.ca.gov/dlse/talent/Talent_Laws_Relating_to_Talent_Agencies.pdf",
+            "note": "Labor Code 1700.4, 1700.5 and 1700.44(d)."
+          },
+          {
+            "label": "New York General Business Law 171",
+            "href": "https://www.nysenate.gov/legislation/laws/GBS/171",
+            "note": "Definitions and incidental theatrical-management boundary."
+          },
+          {
+            "label": "New York General Business Law 172",
+            "href": "https://www.nysenate.gov/legislation/laws/GBS/172",
+            "note": "License and issuing authority."
+          }
+        ]
+      },
+      {
+        "name": "Copyright ownership and permission",
+        "officialScope": "U.S. copyright law covers rights in contributions to collective works, transfer and the separate ownership of copies. Work made for hire depends on the actual employment or qualifying commissioned-work conditions.",
+        "workplaceBoundary": "A writer’s copy or byline does not establish the entire chain of title. An agent can act within express authority but cannot clear rights the client does not control.",
+        "verificationTips": "Check the owner, existing grant and version. Use a qualified reviewer if the actual grant or ownership is uncertain.",
+        "officialLinks": [
+          {
+            "label": "U.S. Copyright Office, Title 17 Chapter 2",
+            "href": "https://www.copyright.gov/title17/92chap2.html",
+            "note": "Sections 201, 202 and 204, including rights distinct from objects."
+          },
+          {
+            "label": "Copyright Office Circular 16A",
+            "href": "https://www.copyright.gov/circs/circ16a.pdf",
+            "note": "Identify the copyright owner and obtain permission for a particular use."
+          },
+          {
+            "label": "Copyright Office Circular 30",
+            "href": "https://www.copyright.gov/circs/circ30.pdf",
+            "note": "Works made for hire, employment and qualifying commissioned works."
+          }
+        ]
+      },
+      {
+        "name": "Publishing qualifications",
+        "officialScope": "BLS describes typical employment preparation. Employers use work samples or a hiring screen, and Authors Guild materials can help you learn standard topics in a contract.",
+        "workplaceBoundary": "A portfolio or professional membership can be a signal, while an employer or individual client decides who can edit, represent or approve the project.",
+        "verificationTips": "Compare public hiring criteria and distinguish the organization’s professional model from binding contract terms.",
+        "officialLinks": [
+          {
+            "label": "BLS Employment Projections Table 1.2",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+            "note": "Use the cited SOC rows for education and related experience categories."
+          },
+          {
+            "label": "BLS Writers and Authors handbook",
+            "href": "https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm",
+            "note": "Duties, independent work, experience and deadlines."
+          },
+          {
+            "label": "Authors Guild model trade book contract",
+            "href": "https://authorsguild.org/resource/model-trade-book-contract/",
+            "note": "Model and commentary for grant of rights, advance, royalties and other negotiated terms."
+          },
+          {
+            "label": "Authors Guild guide to choosing a literary agent",
+            "href": "https://authorsguild.org/resource/choosing-a-literary-agent/",
+            "note": "Agency qualifications and working relationship from the professional organization."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Find the cash date and reviewed work",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay clock",
+        "question": "What exactly triggers a commission, advance installment, project fee or payment from payroll?"
+      },
+      {
+        "label": "Rights scope",
+        "question": "Who owns or controls the text and which opportunities remain with the author?"
+      },
+      {
+        "label": "Responsibility",
+        "question": "What evaluated reading memo, approved revision or documented negotiation could I do during the first review cycle?"
+      },
+      {
+        "label": "Conditions",
+        "question": "Who pays for travel and reporting time, and when does the employer expect responses?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Pick the part of publishing you want to practice",
+    "summary": "Working toward an offer and turning a rough passage into finished copy both require patience. Compare the skills here separately from which job conditions suit you.",
+    "skillsHeading": "Skills to practice",
+    "conditionsHeading": "Conditions to verify",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "track": "roleA",
+        "label": "Write a pitch tied to the work",
+        "summary": "Connect genre, readership and project strengths without manufacturing demand.",
+        "interviewQuestions": [
+          "How does an editor or senior agent review a new pitch?"
+        ]
+      },
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Track uses and authority",
+        "summary": "Record the proposed channels, versions and rights owner.",
+        "interviewQuestions": [
+          "What is the smallest contract or permissions decision a new hire can own?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Show the traceable source",
+        "summary": "Bring a claim from a public source into prose and identify where a reviewer can check it.",
+        "interviewQuestions": [
+          "What source material must accompany delivery?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Resolve a revision",
+        "summary": "Show the before-and-after version and state which issue was addressed.",
+        "interviewQuestions": [
+          "How does the team separate factual corrections from style changes?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "condition-0",
+        "track": "roleA",
+        "label": "Consider the length of a deal cycle",
+        "summary": "Decide how much comfort you need with slow responses and no guaranteed sale.",
+        "interviewQuestions": [
+          "What keeps a quest for an offer from crowding out reading time?"
+        ]
+      },
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Compare client contact demands",
+        "summary": "Find out who covers sensitive author calls, publicity questions or deadline disputes.",
+        "interviewQuestions": [
+          "When does an assistant hand a decision back to the agent?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Protect drafting time",
+        "summary": "Find out whether the job allows concentrated work alongside research and meetings.",
+        "interviewQuestions": [
+          "How does the staff plan long work blocks in a short deadline week?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleB",
+        "label": "Plan unpaid time",
+        "summary": "For independent assignments, budget proposal, research, follow-up and revision.",
+        "interviewQuestions": [
+          "Which prep and extra revisions are covered by the agreed price?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who approves an author submission, what may I negotiate, and who gives authority for a license or a wider rights grant?",
+      "Which source notes, manuscript stages and editor reviews would I carry from the brief through publication?"
+    ],
+    "crossTrackNote": "A writer can become a stronger agency applicant by learning to evaluate and pitch manuscripts beyond their own. An agent moving into writing can use market knowledge to choose projects and still needs a portfolio of original, carefully revised work.",
+    "offlinePrintHint": "Print the questions or keep them beside the posting and your work sample."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try an excerpt and event handoff in five minutes",
+    "summary": "Choose the literary representation or writing track and make a short offline note. Use the Copyright Office’s permission guidance and the invented correspondence below. Perform no contact, submission or publishing.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "U.S. Copyright Office permissions guide: ",
+    "factSummaryHeading": "Offline published copy and rights card: ",
+    "publicLinks": [
+      {
+        "label": "Copyright Office Circular 16A",
+        "href": "https://www.copyright.gov/circs/circ16a.pdf",
+        "note": "Identify the copyright owner and obtain permission for a particular use."
+      }
+    ],
+    "showPublicLinkNotes": true,
+    "factSummary": "The federal permissions guide explains how to identify the copyright owner and describe the particular use. The simulated magazine agreement for essay E09 grants first print use only and says the author holds the remaining rights. Published file V1 contains an obsolete date. Revised file V2 corrects it with a cited source. The author approves using V2 for editorial review but has authorized no reprint.\n\nA festival asks for a Saturday reading and a 300-word excerpt for its website. The author confirms they can attend. The agent can send a negotiation note and the author can approve permission. The festival editor decides whether to publish an approved excerpt. The reading and site publication are separate decisions. The editor has not reviewed V2 and the parties have not agreed to a permission term.",
+    "taskA": {
+      "title": "Representation track",
+      "instruction": "Record confirmed availability and the unresolved request. Identify the owner and give the editor the version and intended use to review. Keep the proposed term open for the author's decision."
+    },
+    "taskB": {
+      "title": "Writing track",
+      "instruction": "Write a version handoff for the editor. Explain which copy to review, the status of its factual correction, and who may authorize its use before publication. Mention the reading separately."
+    },
+    "rubricTitle": "Check your handoff before reopening the email",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose one track and meet both common checks plus the two checks for your track.",
+    "rubricItems": [
+      "Common: Identify E09 and distinguish Saturday availability from web reprint permission.",
+      "Common: Identify V2 as the review version and preserve that there is no permission yet.",
+      "Track A: State the 300-word website scope and route its unsettled term to the author.",
+      "Track A: Explain why the existing first-print grant does not clear the requested site use.",
+      "Track B: Preserve V1 and identify the source-based date correction in V2.",
+      "Track B: Separate author permission from editorial review and release."
+    ],
+    "sampleAnswerALabel": "Track A sample permissions note: ",
+    "sampleAnswerBLabel": "Track B sample manuscript note: ",
+    "sampleAnswerA": "For E09, Saturday availability is confirmed. The festival is separately asking for a 300-word excerpt on its website, and V2 is the copy the author can share for editorial review. The magazine agreement covers first print use; it does not authorize the festival site. I can prepare the proposed use and term for the author, who still controls that right and has not granted permission. Review of the excerpt can proceed without any statement that web publication is cleared.",
+    "sampleAnswerB": "For E09, preserve V1 as the record of what was originally printed. Send V2 to the festival editor for review and point to the cited source for the date correction. V2 has review clearance only. The author must approve any web reuse before the editor decides to publish the excerpt. The author is available for the Saturday reading. Put that update in its own line so it cannot be read as permission for the website."
+  },
+  "tools": {
+    "title": "Decide what to investigate before applying",
+    "summary": "Pick the action matching the question you have about writing, representation or the working day.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Check whether someone else’s manuscripts, commercial negotiation or your own draft sound most absorbing.",
+        "purposeHint": "Choose an activity to try after seeing your interest pattern.",
+        "ctaLabel": "See my interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Compare long drafting blocks with frequent outreach, meetings and deadlines.",
+        "purposeHint": "Use one finding to check a condition in a particular opening.",
+        "ctaLabel": "Check work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare two roles",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Choose another career pair",
+        "description": "Compare editing, writing or another career on your publishing shortlist.",
+        "purposeHint": "Load the two profiles that would actually compete for your time.",
+        "ctaLabel": "Choose two career profiles",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record interview actions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Capture a question about versions, rights, cash timing or work samples.",
+        "purposeHint": "Use the record during an information interview.",
+        "ctaLabel": "Make an interview note",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Open each career profile",
+    "profileLinks": [
+      {
+        "label": "Literary Agents",
+        "href": "/en/career/jobs/agents-and-business-managers-of-artists-performers-and-athletes"
+      },
+      {
+        "label": "Writers and Authors",
+        "href": "/en/career/jobs/writers-and-authors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How can I compare a staff offer with project-based or book work?",
+      "answer": "Use one dependable baseline first. A staff wage is paid over the stated work calendar; commission, advances and royalties can arrive after eligibility or delivery milestones. Check what the next grade rewards, whether a reviewed acquisition, a defensible contract recommendation or an independently reported piece. Beware of a job made up of reading queue triage or copying approved text with no substantive review. For two local jobs at a similar level, match paid weeks and guaranteed hours, then list expected contingent receipts, costs, benefits and time to payment separately. A minimum-risk scenario values the first contract only on what it actually guarantees."
+    },
+    {
+      "id": "author",
+      "question": "Can a writer handle rights and negotiation without a literary agent?",
+      "answer": "Yes, if the writer controls the rights and is comfortable handling the negotiation. An agent can organize submissions, advise on terms or negotiate within a mandate. If an earlier agreement granted the specific right to someone else, the writer or agent needs to identify who now controls it. Choose help based on the work and authority you want to delegate."
+    },
+    {
+      "id": "query",
+      "question": "What is the difference between evaluating a query and editing the book?",
+      "answer": "A query review assesses whether a project is a fit to consider, usually with a sample and enough information to place the work. An editorial decision addresses the actual text, structure or evidence. An agent may give feedback, and an editor may evaluate the market, but a strong reading memo and a well-revised chapter demonstrate different skills."
+    },
+    {
+      "id": "rights",
+      "question": "Can a publication reprint an essay because it has a clean copy?",
+      "answer": "A clean copy may establish which text is available for review. The permission record still needs to identify the owner, requested use and scope. Existing agreements and ownership determine the answer. If your role is to edit, tell the rights owner exactly which form of the text you intend to publish."
+    },
+    {
+      "id": "portfolio",
+      "question": "What helps a writer get considered for a first staff role?",
+      "answer": "A sample should demonstrate the kind of writing the employer buys and show accurate research and responsive revision. For an interview, bring a short piece and a dated example of a hard factual or editorial change. For agency applications, make the work sample about evaluating somebody else's manuscript as well as demonstrating written communication."
+    },
+    {
+      "id": "automation",
+      "question": "What can editorial and AI tools assist with in 2026?",
+      "answer": "Track Changes can record edits for review, and a draft assistant can propose an alternate headline or summary. The writer or editor has to verify facts, quotations and the meaning of revisions against the sources. The agent or authorized rightsholder confirms what can be offered or published. For work involving generated material, U.S. Copyright Office guidance addresses human authorship. Keep tool contribution, editorial approval and permission in separate records."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "U.S. occupations and wage methodology",
+      "links": [
+        {
+          "label": "O*NET occupation tasks, 13-1011.00",
+          "href": "https://www.onetonline.org/link/summary/13-1011.00",
+          "note": "Tasks, reported titles, preparation and work setting."
+        },
+        {
+          "label": "BLS wage data in O*NET, 13-1011.00",
+          "href": "https://www.onetonline.org/link/localwages/13-1011.00",
+          "note": "Annual wage table, United States row, May 2025 national estimates, 10th through 90th percentiles."
+        },
+        {
+          "label": "O*NET occupation tasks, 27-3043.00",
+          "href": "https://www.onetonline.org/link/summary/27-3043.00",
+          "note": "Tasks, reported titles, preparation and work setting."
+        },
+        {
+          "label": "BLS wage data in O*NET, 27-3043.00",
+          "href": "https://www.onetonline.org/link/localwages/27-3043.00",
+          "note": "Annual wage table, United States row, May 2025 national estimates, 10th through 90th percentiles."
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Concepts and wage inclusions and exclusions."
+        },
+        {
+          "label": "BLS percentile wage guidance",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentile interpretation and annualization."
+        },
+        {
+          "label": "BLS Employment Projections Table 1.2",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Use the cited SOC rows for education and related experience categories."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Total costs, grants and scholarships, and the separate treatment of loans."
+        },
+        {
+          "label": "DOL Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program",
+          "note": "Paid job, training and progressive wages for actual registered programs."
+        },
+        {
+          "label": "DOL federal overtime guidance",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay",
+          "note": "Covered, nonexempt employee rules and regular rate."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Work settings, rules and original materials",
+      "links": [
+        {
+          "label": "BLS Writers and Authors handbook",
+          "href": "https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm",
+          "note": "Duties, independent work, experience and deadlines."
+        },
+        {
+          "label": "California Labor Commissioner talent agency license",
+          "href": "https://www.dir.ca.gov/dlse/Talent_Agency_License.html",
+          "note": "Definitions and license requirement, Labor Code 1700.4 and 1700.5."
+        },
+        {
+          "label": "California talent agency laws",
+          "href": "https://www.dir.ca.gov/dlse/talent/Talent_Laws_Relating_to_Talent_Agencies.pdf",
+          "note": "Labor Code 1700.4, 1700.5 and 1700.44(d)."
+        },
+        {
+          "label": "New York General Business Law 171",
+          "href": "https://www.nysenate.gov/legislation/laws/GBS/171",
+          "note": "Definitions and incidental theatrical-management boundary."
+        },
+        {
+          "label": "New York General Business Law 172",
+          "href": "https://www.nysenate.gov/legislation/laws/GBS/172",
+          "note": "License and issuing authority."
+        },
+        {
+          "label": "New York City DCWP employment agency guidance",
+          "href": "https://www.nyc.gov/site/dca/businesses/info-employment-agencies.page",
+          "note": "Agency compliance and statutory links."
+        },
+        {
+          "label": "U.S. Copyright Office, Title 17 Chapter 2",
+          "href": "https://www.copyright.gov/title17/92chap2.html",
+          "note": "Sections 201, 202 and 204, including rights distinct from objects."
+        },
+        {
+          "label": "Copyright Office Circular 16A",
+          "href": "https://www.copyright.gov/circs/circ16a.pdf",
+          "note": "Identify the copyright owner and obtain permission for a particular use."
+        },
+        {
+          "label": "Copyright Office Circular 30",
+          "href": "https://www.copyright.gov/circs/circ30.pdf",
+          "note": "Works made for hire, employment and qualifying commissioned works."
+        },
+        {
+          "label": "Copyright Office AI initiative",
+          "href": "https://www.copyright.gov/ai/",
+          "note": "Copyright and Artificial Intelligence, Part 2, Copyrightability."
+        },
+        {
+          "label": "Microsoft Word Track Changes",
+          "href": "https://support.microsoft.com/en-us/word/training/track-changes-in-word",
+          "note": "Track, accept or reject revisions."
+        },
+        {
+          "label": "Library of Congress primary source analysis guides",
+          "href": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/guides/",
+          "note": "Observation, reflection and questions for source work."
+        },
+        {
+          "label": "National Archives Declaration of Independence transcript",
+          "href": "https://www.archives.gov/founding-docs/declaration-transcript",
+          "note": "National Archives transcription; name the passage used and distinguish it from a modern paraphrase."
+        },
+        {
+          "label": "Project Gutenberg Australia, The Adventures of Sherlock Holmes",
+          "href": "https://www.gutenberg.net.au/ebooks/c00011.html",
+          "note": "Open copy of Arthur Conan Doyle’s 1892 work for private annotation; the site’s own terms govern this transcription."
+        },
+        {
+          "label": "Authors Guild model trade book contract",
+          "href": "https://authorsguild.org/resource/model-trade-book-contract/",
+          "note": "Model and commentary for grant of rights, advance, royalties and other negotiated terms."
+        },
+        {
+          "label": "Authors Guild guide to choosing a literary agent",
+          "href": "https://authorsguild.org/resource/choosing-a-literary-agent/",
+          "note": "Agency qualifications and working relationship from the professional organization."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolios",
+    "title": "Build an evaluation packet or a short writing portfolio",
+    "summary": "Use the open professional and library sources listed below. Choose public-domain or original material and keep the work local. Each week ends with a record that can be reviewed.",
+    "tracks": [
+      {
+        "id": "a",
+        "badge": "Track A",
+        "title": "Literary agency portfolio",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the Authors Guild's agency guide to extract four questions for an author–agent meeting. Explain how answers would change what the agent may pitch or negotiate."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Using the Authors Guild model, build a one-page sheet distinguishing grant, advance and royalties. Test the sheet on one invented book proposal without drafting a binding agreement."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Select a chapter from the publicly available transcription of The Adventures of Sherlock Holmes. Write a trade-style reading memo identifying readership, narrative tension and a citation to a specific passage."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Using the federal permissions guide, prepare a mock request to reprint a different text. State the version, amount, audience, duration and who would have to give consent."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "badge": "Track B",
+        "title": "Writer portfolio",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Apply the Library of Congress analysis prompts to a passage in the National Archives Declaration transcript. Make a source card listing observations, an inference and the evidence needed to confirm it."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a short original feature from two public records. Number the verifiable claims and attach a separate reference list that lets another reader locate each input."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Apply Track Changes to a different short original piece. Prepare a revision note showing two resolved editorial comments and one unresolved research question."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare two forms of an original text for distinct audiences. Make version and headline choices explicit and ask a reader to confirm which brief each meets."
+          }
+        ]
+      }
+    ]
+  }
+}

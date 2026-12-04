@@ -1,0 +1,673 @@
+{
+  "pairId": "clinical-data-managers-vs-statisticians",
+  "locale": "en",
+  "title": "Clinical Data Managers vs. Statisticians: Who Fixes the Record and Who Defines the Result?",
+  "shortTitle": "Clinical Data Managers vs. Statisticians",
+  "description": "Compare clinical data managers and statisticians in U.S. research, from source queries and follow-up records to analysis populations, pay and education.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A U.S. study dashboard says six of eight follow-ups came back. The team preparing a summary needs to know whether all eight belong in its denominator. The clinical data manager finds which records arrived and what can be verified about the two missing ones. The statistician decides which population and outcome answer the question and how missing data affects that answer. If you want to own the record trail, start with clinical data. If you want to own why a comparison or estimate is defensible, start with statistics. Both can use the same table, and both have work left when the export looks clean.",
+    "roleA": {
+      "badgeTitle": "Clinical Data Managers",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Clinical data manager",
+      "keywords": "Case report forms, query reconciliations, controlled data cuts"
+    },
+    "roleB": {
+      "badgeTitle": "Statisticians",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Statistician",
+      "keywords": "Study design, population definitions, modeling assumptions, uncertainty"
+    },
+    "interviewBoundaryTitle": "Ask what you will hand over",
+    "interviewBoundaryQuestions": [
+      "Would I own the query ledger for a follow-up extract or the statistical analysis plan that says who belongs in the denominator?",
+      "Show me a case where the export was technically ready and a result still required review. Who decided what happened next?"
+    ],
+    "riasecBoundaryNote": "The Holland code is CIE for clinical data managers and ICR for statisticians using the site's six-axis vector. Both draw on investigative and conventional activities. Ask which kind of uncertainty you want to spend your day resolving: what happened to the record, or what conclusions the available information allows. Assess data-management and statistical skills on work samples. The code only describes interests."
+  },
+  "topology": {
+    "title": "Where a recorded value becomes an analysis input",
+    "summary": "A follow-up record needs a source and a version. An analysis needs an explicit outcome, time window and population. The same handoff can serve trial teams, a university evaluation or an analyst estimating incomplete survey response.",
+    "ariaLabel": "Three steps for each role and a shared handoff",
+    "leftZoneTitle": "Clinical Data Managers",
+    "rightZoneTitle": "Statisticians",
+    "centerZoneTitle": "One dated study extract",
+    "upperBridge": {
+      "title": "Export to analysis",
+      "line1": "Records and definitions",
+      "line2": "Known gaps and cut date"
+    },
+    "lowerBridge": {
+      "title": "Analysis to collection",
+      "line1": "Required outcome fields",
+      "line2": "Questions about gaps"
+    },
+    "leftSteps": [
+      {
+        "title": "Inspect the eCRF",
+        "detail": "Match the field and its definition."
+      },
+      {
+        "title": "Resolve or document",
+        "detail": "Route the issue and log the reply."
+      },
+      {
+        "title": "Freeze the export",
+        "detail": "Preserve data cut and open items."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "State the estimand",
+        "detail": "Say what quantity answers the question."
+      },
+      {
+        "title": "Check the population",
+        "detail": "Reconcile missing and observed records."
+      },
+      {
+        "title": "Report uncertainty",
+        "detail": "Explain assumptions and sensitivity."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences from capture to inference",
+    "summary": "One role makes the source history legible and the other makes the inference legible. Some small teams assign both tasks to one person. Check whether the job provides independent review for the two different decisions.",
+    "roleAColumn": "Clinical Data Managers",
+    "roleBColumn": "Statisticians",
+    "expandButtonLabel": "Show 3 more: degrees and entry, expensive mistakes, transferable work",
+    "collapseButtonLabel": "Hide 3 rows",
+    "rows": [
+      {
+        "id": "work-1",
+        "dimension": "Deliverables",
+        "roleA": "A diagram of study data flow, a query ledger or a release record that says what traveled into the export. A reviewer can reconstruct what the EDC system displayed on a chosen date and what authorized source replies were available.",
+        "roleB": "An analysis definition, result table or methods note that says which population, quantity and uncertainty are represented. A reviewer should be able to reproduce a denominator and know how a different missingness assumption could affect the interpretation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-2",
+        "dimension": "Tools and work materials",
+        "roleA": "An eCRF, edit checks, field dictionary, EDC export and audit trail. A database lock controls permitted changes under the study's process. The lock status does not say what a missing observation means for inference.",
+        "roleB": "A statistical analysis plan, analysis dataset, R or SAS programs, and an output review checklist. The estimand defines the treatment-effect question in relevant trial work, including the population and outcome. Sensitivity analysis probes assumptions rather than rewriting the question.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-3",
+        "dimension": "Working conditions and costs",
+        "roleA": "Concentrated screen review and site follow-up can interrupt each other. Cutoffs compress work and a new data response can change a previously reconciled export. Check how open issues are assigned and whether the team protects time to verify source history.",
+        "roleB": "Long analysis and writing blocks are punctuated by review questions about assumptions and trade-offs. You may need to explain to a colleague why two technically valid statistics answer different questions. Check how much time is scheduled for independent reproduction or review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-4",
+        "dimension": "Employers and cycles",
+        "roleA": "A sponsor or CRO can organize work around multiple study milestones. An academic role can align to a specific study, grant or program. Check how exposure to data standards and form design changes from study setup through closeout.",
+        "roleB": "Trials, government surveys and research institutions pose different questions. A trial may use a prespecified outcome. A public program evaluation may require careful definitions of coverage, sampling and nonresponse. Ask which kinds of analysis and explanation the employer needs.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-5",
+        "dimension": "Review and authority",
+        "roleA": "Assigned site staff can verify source findings under approved study processes. The data team documents open queries and readiness. A delegated data lead decides how the export will be released and the project records that decision.",
+        "roleB": "A statistician can propose a denominator and evaluate its effect. The responsible statistical review process controls whether an analysis plan changes. For trial work, a released export and a new request to change a planned rule should have separate records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-6",
+        "dimension": "Degrees and entry",
+        "roleA": "Work on study coordination, quality checks or a first data pipeline can teach the field definitions and documentation that drive consistency. Look for a role with supervised opportunities to explain why two apparently equal values should be handled differently.",
+        "roleB": "BLS identifies a master's degree as typical for mathematicians and statisticians in its combined handbook profile, with some bachelor's-level entry. Federal or state classifications name their own degree, coursework and experience routes. Review the exact title instead of inferring a license.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-7",
+        "dimension": "Expensive mistakes",
+        "roleA": "A duplicate participant key, empty field or late correction can invalidate a version comparison. Keep the received record count and the value status apart. Otherwise an export can appear to contain information it never received.",
+        "roleB": "A complete-case result can look precise while describing a different group from the prespecified population. A populated dataset can still be a biased sample. Require a clear denominator, an uncertainty statement and enough methods detail for another analyst to audit the decision.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-8",
+        "dimension": "Transferable work",
+        "roleA": "Reconcile source records to a dated export, then write a clean handoff that includes an evidence locator. This transfers to project quality, data standards and study operations even where a different tool owns collection.",
+        "roleB": "Set up a reproducible comparison, check the scope of the dataset and communicate assumptions. This transfers to official statistics, program evaluation and other analysis roles. Study-specific work still requires understanding regulated evidence and definitions.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One export, two denominators",
+    "summary": "In a paper study example eight enrolled participants are in a simple tracking roster. The follow-up export has six records at the cutoff. One of those six is present with an empty activity field. The team asks for an observation count and an outcome summary before the next review.",
+    "triggerLabel": "A count labeled completion has been flagged: ",
+    "triggerBody": "The dataset has a record receipt indicator and a separate required field for the outcome. A count of received records can be correct as an intake metric while overstating the count with observed outcomes.",
+    "triggerCaveat": "The example tracks document decisions using invented counts. A study's real analysis protocol and assigned roles govern analysis and release.",
+    "rows": [
+      {
+        "stage": "Check the export",
+        "roleLabel": "Clinical Data Managers",
+        "tone": "roleA",
+        "verifiedFacts": "Six records are present for eight rostered IDs. Five records carry an observed activity value. Two records are absent and one received record has a blank value.",
+        "openGaps": "The reason for the two missing records and the empty field is unknown. The export does not establish whether the missing observations would have been positive or negative.",
+        "actionAndApproval": "The data manager records receipt and field completeness separately. Delegated site staff can answer source questions. The data lead records any hold or authorized correction at the cut."
+      },
+      {
+        "stage": "Define the result",
+        "roleLabel": "Statisticians",
+        "tone": "roleB",
+        "verifiedFacts": "A data receipt rate of six out of eight and an observed-outcome count of five out of eight answer different questions. The statistician can state both as data availability information.",
+        "openGaps": "The approved analysis definition must specify the outcome population and treatment of unavailable values. A different denominator selected after viewing results would need a traceable decision.",
+        "actionAndApproval": "The statistician labels the denominators and brings any proposed change to the designated analysis lead. The assigned analyst implements and documents the approved rule."
+      },
+      {
+        "stage": "Check the next version",
+        "roleLabel": "Clinical Data Managers",
+        "tone": "roleA",
+        "verifiedFacts": "When a source reply arrives, keep the received timestamp, issue ID and assigned record owner with the next export. Counts can change without changing the analysis definition.",
+        "openGaps": "Pending decisions include both unresolved source facts and the approved treatment of incomplete records in the result.",
+        "actionAndApproval": "Release owner checks the next export against the issue ledger. A statistician verifies whether the changes feed the intended selection rule before a result is circulated."
+      }
+    ],
+    "recoveryAcceptanceTitle": "How the reviewers know what happened",
+    "recoveryAcceptanceCriteria": "A reader can get from a roster count to an export count and from an observed value count to the stated analysis denominator, with each release or decision date recorded. Where resolution is impossible, the issue or statistical assumption remains explicit in the relevant document.",
+    "defenseLayerNote": "The useful handoff keeps uncertainty separate. The data manager can explain how a value arrived. The statistician can explain what using that value and omitting another does to a claim."
+  },
+  "payAndCerts": {
+    "title": "Plan for the degree and the work that follows",
+    "summary": "The decision is whether to invest sooner in supervised study-data responsibilities or in quantitative methods and design. Compare qualification notices and the extra experience needed to exercise real responsibility.",
+    "salaryHeading": "May 2025 pay and the cost of entering",
+    "salaryBody": "The national Statistician 75th percentile exceeds the Data Scientists median. National wage distributions overlap considerably even when the median rows differ. May 2025 BLS OEWS national annual wage estimates in dollars at the 10th, 25th, 50th, 75th and 90th percentiles were Data Scientists (15-2051) $67,240, $85,660, $120,230, $158,880, $199,130 and Statisticians (15-2041) $64,000, $82,220, $105,650, $141,490, $174,050. In California the medians were $141,590 and $135,960 respectively. In New York they were $130,460 and $136,020. These estimates cover straight-time gross pay of wage and salary employees and exclude self-employment, overtime premiums, shift differentials, nonproduction bonuses and employer benefits. The statistician row represents the detailed occupation. The Data Scientists row represents a broader group that O*NET uses for clinical data managers. The two share the month, geographies and annual-dollar unit. You can compare the published distributions but cannot isolate a national pay delta for the two titles.\n\nClinical data operations can pay salary or hourly wages on a funded assignment, with performance incentives depending on the offer. Statistics roles can use academic, public service or sponsor pay bands, with a paid research or analyst position sometimes available before graduate training. Estimate the net tuition and fees, loan costs, assistantship or hourly work, and whether the funding lasts for the entire degree. A formal paid apprenticeship should enter the budget only when you have a named relevant sponsor. Compare cumulative earnings and training outlays through year five, then list the remaining debt. A master's can open specific jobs while delaying full-time pay. Paid research experience can shorten the earnings gap.\n\nCompare offers in the same city, grade and work year. Translate a 10-month appointment into paid months and list summer funding separately. For salaried jobs, compare eligible bonus, employer contributions and expected paid work. For hourly jobs use guaranteed hours and record overtime terms. Include the costs of maintaining a commute and keeping enough time to take graduate coursework. Choose the growth evidence the job will create: independent data handoff ownership or design, methods and reproducible analysis review.",
+    "certs": [
+      {
+        "name": "Clinical data management and supervised entry",
+        "officialScope": "SCDM administers CCDM as a professional credential. Research organizations may hire for coordinator, data or quality support on their own education and experience terms.",
+        "workplaceBoundary": "Certification gives knowledge evidence. Who can access study records and accept a resolution still comes from the study's documentation and assigned permissions.",
+        "verificationTips": "Check the issuer rules alongside a named entry example. UC San Diego data coordination and Columbia research coordination illustrate supervised research routes with different adjacent responsibilities.",
+        "officialLinks": [
+          {
+            "href": "https://scdm.org/ccdm-certification/",
+            "label": "SCDM credential",
+            "note": "Eligibility and examination."
+          },
+          {
+            "href": "https://jobs.ucsd.edu/myjobs/ReqOverview.aspx?sid=105765",
+            "label": "UC San Diego Data Coordinator",
+            "note": "California employer responsibilities and minimum qualifications."
+          },
+          {
+            "href": "https://opportunities.columbia.edu/jobs/clinical-research-coordinator-cardiology-columbia-university-medical-center-new-york-united-states-ce3fe37f-11b4-4166-82fc-2c767472d5a7",
+            "label": "Columbia research coordination sample",
+            "note": "New York employer responsibilities and qualifications."
+          }
+        ]
+      },
+      {
+        "name": "Statistics degrees and public appointment",
+        "officialScope": "Both federal OPM series 1530 routes require specified coursework. One uses a qualifying degree. The other combines the coursework with related experience or additional education. California allocates research data roles by responsibility. New York’s Assistant Research Scientist classification, grade 14, lists a related bachelor’s or higher plus one year of professional research experience. An eligible 30 graduate credits can substitute for that experience.",
+        "workplaceBoundary": "A specific state class or vacancy establishes eligibility for that position, with no general license to approve statistical results. Employer peer review and the approved study plans establish authorship and acceptance.",
+        "verificationTips": "Compare transcript content, qualifying experience and actual method responsibility. California’s guide distinguishes research data levels. New York lists education and experience for the Grade 14 classification.",
+        "officialLinks": [
+          {
+            "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1500/statistics-series-1530/",
+            "label": "OPM Statistics Series 1530",
+            "note": "Basic requirements and coursework."
+          },
+          {
+            "href": "https://www.calhr.ca.gov/wp-content/uploads/sites/361/2025/06/research-data-series-allocation-guide.pdf",
+            "label": "California Research Data series allocation guide",
+            "note": "PDF p. 4, analyst/specialist allocation by level."
+          },
+          {
+            "href": "https://careermobilityoffice.cs.ny.gov/cmo/gotit/titleinfo.cfm?jobcode=6162000",
+            "label": "New York Assistant Research Scientist, grade 14",
+            "note": "Job Duties and Summary of Minimum Qualifications, standing state classification."
+          },
+          {
+            "href": "https://www.bls.gov/ooh/math/mathematicians-and-statisticians.htm",
+            "label": "BLS mathematicians and statisticians",
+            "note": "How to Become One."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare two actual offers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Appointment",
+        "question": "Is the role funded per project, academic year or ongoing staff position?"
+      },
+      {
+        "label": "Mentoring",
+        "question": "Who reviews my first data specification or statistical methods note?"
+      },
+      {
+        "label": "Progression",
+        "question": "How is reproducible work assessed for the next classification or pay band?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate analytical interest from work conditions",
+    "summary": "Imagine explaining a gap to a reviewer who sees only a final number. Then imagine doing the same work through an entire project. Record a concrete skill and a work condition separately.",
+    "skillsHeading": "Skills to test",
+    "conditionsHeading": "Working conditions to test",
+    "skillsOptions": [
+      {
+        "id": "source",
+        "label": "Make a missing item visible",
+        "summary": "From a paper roster and an export, reconcile missing rows and incomplete fields. Point to the authority needed to confirm a source answer.",
+        "interviewQuestions": [
+          "What does a junior hire show when a record cannot be verified?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "def",
+        "label": "Explain the denominator",
+        "summary": "Given the same data cut, compare two questions with different populations. Label what each result measures and which unknowns affect it.",
+        "interviewQuestions": [
+          "Who is expected to defend population and outcome choices in a review?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "repeat",
+        "label": "Make work reproducible",
+        "summary": "Hand someone your evidence notes and see where they cannot recreate the output. Document versions, assumptions and remaining questions.",
+        "interviewQuestions": [
+          "Does the team reproduce work before the report leaves the group?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "hours",
+        "label": "Evaluate preparation time",
+        "summary": "Set a calendar for a paid study support role and a relevant quantitative degree. Include evenings spent on training and periods of reduced paid work.",
+        "interviewQuestions": [
+          "Could this job provide supervised methods or data experience while I take a course?"
+        ]
+      },
+      {
+        "id": "cut",
+        "label": "Observe release cadence",
+        "summary": "Find out how cut days change the mix of focused review and follow-ups. Make a concrete limit on how many late deadlines you can handle.",
+        "interviewQuestions": [
+          "How do you cover a cutoff when answers from sites are late?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "reviews",
+        "label": "Find the review culture",
+        "summary": "Check whether your work gets tested against independent code, reviewed conceptually or handed straight to program leads. Decide how much disagreement and revision you want in a role.",
+        "interviewQuestions": [
+          "How often does someone else reproduce an analysis before publication?"
+        ],
+        "track": "roleB"
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Would I own the query ledger for a follow-up extract or the statistical analysis plan that says who belongs in the denominator?",
+      "Show me a case where the export was technically ready and a result still required review. Who decided what happened next?"
+    ],
+    "crossTrackNote": "Use each column on its own. Wanting an analytical career can coexist with preferring a role that has fewer competing delivery windows.",
+    "offlinePrintHint": "Bring a written population definition or field rule and a calendar concern to your next discussion."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute review of a follow-up export",
+    "summary": "Pick one role and spend five minutes writing a short paper note. The example uses invented tracking statuses and contains no care or assessment decisions. FDA's source pages explain electronic record evidence and analysis questions.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "href": "https://www.fda.gov/media/166215/download",
+        "label": "FDA electronic records guidance",
+        "note": "October 2024 final guidance. Q11 covers access and Q12–13 cover audit trails and data edits."
+      },
+      {
+        "href": "https://www.fda.gov/media/148473/download",
+        "label": "FDA E9(R1) guidance",
+        "note": "Sections on the estimand and sensitivity analysis."
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "Roster Q9 lists 8 IDs. By the cutoff, 6 records were received. Five have an outcome field: 3 show completion (yes) and 2 show no completion. The sixth received record, K6, is blank. There is no late list for the two absent IDs. The tracking rule requires the value to be present for the completion rate among observed records, and the exercise summary separately asks for the number with documented completion per rostered ID. The site delegate can confirm source.\n\nData lead approves export status and assigned data staff record it. Analysis lead approves changes to the reporting rule and the assigned analyst records and implements them.",
+    "taskA": {
+      "title": "Report availability as a data manager",
+      "instruction": "Reconcile the receipt and outcome counts. Write one issue for K6 and a separate note for the missing records. Name the person who can confirm the source and who approves and records the status."
+    },
+    "taskB": {
+      "title": "Report two rates as a statistician",
+      "instruction": "Reconcile counts and report both requested rates by their own definitions. Mark how many outcomes remain unknown. Say who would approve a rule change and who would implement it."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose either track. Meet both common checks and both checks for your selected track.",
+    "rubricItems": [
+      "Common: State 6 received out of 8 expected and 5 observed outcomes.",
+      "Common: Name the 3 unknowns: one blank received record and two absent records.",
+      "Track A: Keep K6 and absent receipts as separate issues and identify site confirmation.",
+      "Track A: Name the data lead and assigned data recorder.",
+      "Track B: Calculate observed completion and documented completion per rostered ID with separate denominators.",
+      "Track B: Name the analysis lead and assigned analyst and keep the missing outcomes unknown."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Q9 has 6 received records out of 8 expected and 5 observed outcomes. Three outcomes remain unknown: K6 is blank in a received record and two records are absent. I would open a K6 issue and separately check with the site about the two absent receipts. The site delegate can confirm their underlying information. I would send both issue descriptions and the count reconciliation to the data lead for export status. Assigned data staff log the decision and keep all three unknown outcomes visible until evidence supports a change.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Q9 has 6 of 8 expected records and 5 observed outcomes. The unknowns are two absent records and the blank received record K6. Observed completion is 3 of 5, or 60%. Documented completion per rostered ID is 3 of 8, or 37.5%. That second figure measures documentation of positive outcomes and leaves three outcomes unknown. I would keep both labels with their denominators. The analysis lead must approve a different reporting rule and the assigned analyst implements and records the approved change.",
+    "rubricHeading": "Common checks and role-specific checks"
+  },
+  "tools": {
+    "title": "Pick the next decision",
+    "summary": "Choose one tool by the question you still have. A methods issue needs a writing sample. A work rhythm issue needs notes on review time, paid training and calendar limits.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Use the interest dimensions to name which activities you would like to explore before choosing a role.",
+        "purposeHint": "When your job shortlist is still open",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Working preferences",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Compare a preference for exact source checks with a preference for prolonged reasoning and review over an uncertain result.",
+        "purposeHint": "When the work setting may decide for you",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two careers",
+        "meta": "Side by side",
+        "tone": "roleA",
+        "title": "Compare any two careers",
+        "description": "Keep one role from this page and put a different career in the other slot to check what actually changes.",
+        "purposeHint": "When another role enters the shortlist",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Action plan",
+        "meta": "Worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Capture your preferred scope, a concrete example of your work and the question you plan to ask an employer.",
+        "purposeHint": "When you have a specific conversation to prepare",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Clinical Data Managers",
+        "href": "/en/career/jobs/clinical-data-managers"
+      },
+      {
+        "label": "Statisticians",
+        "href": "/en/career/jobs/statisticians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "math",
+      "question": "How much math do I need to begin?",
+      "answer": "Clinical data work rewards logic, units, careful definitions and the ability to spot suspicious values. Statistical work adds probability, study design, modeling and inference. For an entry comparison, try explaining why a blank field could be expected under a form rule, then try explaining why a denominator should include people who lack that field."
+    },
+    {
+      "id": "money",
+      "question": "What determines whether two salaries are actually comparable?",
+      "answer": "Start with paid term and guaranteed hours, then add written target incentives, employer contributions or overtime if offered. Examine promotion standards for independent release management or research design and review, instead of assuming a methods degree buys a particular salary. Avoid work that only copies fields or reruns a fixed report without access to the reasoning. In the same city and grade, compare equivalent paid months, out-of-pocket training costs and actual writing or review responsibility."
+    },
+    {
+      "id": "rule",
+      "question": "Can a statistician decide what a missing field really was?",
+      "answer": "The statistician can specify what missing information means for the analysis and quantify uncertainty under stated assumptions. The study's assigned source staff confirm what was observed. A modeled quantity can serve a statistical analysis without becoming a verified clinical source value. Good reports make the distinction readable."
+    },
+    {
+      "id": "early",
+      "question": "Can I get into statistics with a bachelor's degree?",
+      "answer": "Yes. Some roles accept relevant bachelor’s preparation and experience. Federal series 1530 requires specified coursework in both routes. New York’s Grade 14 Assistant Research Scientist classification is a separate example with a related bachelor’s and a year of qualifying experience or the stated graduate-credit substitution. For a first role, look for work on design, data analysis and method review that you can document."
+    },
+    {
+      "id": "ai",
+      "question": "What can software and AI do in 2026?",
+      "answer": "Rule-based checks can count missing values or flag unusual records. R or similar tools can rerun a specified calculation. A generative system may draft a methods outline from approved material, but someone must reproduce the count and verify that the text describes the planned analysis. FDA's E9(R1) describes the job of clarifying the estimand and considering sensitivity. NIST's generative AI guidance describes cross-sector risks, including false outputs. Neither source measures the effect of AI on these jobs."
+    },
+    {
+      "id": "portfolio",
+      "question": "What should I bring to a research interview?",
+      "answer": "For data management, bring a small provenance example showing the exact point a value could not be confirmed. For statistics, bring a calculation that distinguishes a result for observed records from a result for a target population, with assumptions made explicit. Choose a sample the reviewer can reproduce directly from public or invented inputs."
+    },
+    {
+      "id": "move",
+      "question": "Is biostatistics a natural next step from clinical data management?",
+      "answer": "It is a possible direction if you enjoy the question behind the table and plan for the methods gap. Experience with study definitions helps you recognize why data look the way they do. Add coursework or supervised practice in inference, design and reproducible programming. If the evidence and operations work is what you value, a lead data management or data standards role is a separate way to grow."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles-pay",
+      "title": "Occupation definitions and May 2025 wages",
+      "links": [
+        {
+          "label": "Clinical Data Managers tasks and preparation",
+          "href": "https://www.onetonline.org/link/summary/15-2051.02",
+          "note": "O*NET Tasks and Job Zone; occupational reference 15-2051.02."
+        },
+        {
+          "label": "Data Scientists — United States wages",
+          "href": "https://www.onetonline.org/link/localwages/15-2051.02",
+          "note": "May 2025 OEWS, SOC 15-2051, annual wages table, Data Scientists broader group used as a proxy."
+        },
+        {
+          "label": "Data Scientists — California wages",
+          "href": "https://www.onetonline.org/link/localwages/15-2051.02?st=CA",
+          "note": "May 2025 OEWS, SOC 15-2051, annual wages table, Data Scientists broader group used as a proxy."
+        },
+        {
+          "label": "Data Scientists — New York wages",
+          "href": "https://www.onetonline.org/link/localwages/15-2051.02?st=NY",
+          "note": "May 2025 OEWS, SOC 15-2051, annual wages table, Data Scientists broader group used as a proxy."
+        },
+        {
+          "label": "Statisticians tasks and preparation",
+          "href": "https://www.onetonline.org/link/summary/15-2041.00",
+          "note": "O*NET Tasks and Job Zone; occupational reference 15-2041.00."
+        },
+        {
+          "label": "Statisticians — United States wages",
+          "href": "https://www.onetonline.org/link/localwages/15-2041.00",
+          "note": "May 2025 OEWS, SOC 15-2041, annual wages table, Statisticians detailed occupation."
+        },
+        {
+          "label": "Statisticians — California wages",
+          "href": "https://www.onetonline.org/link/localwages/15-2041.00?st=CA",
+          "note": "May 2025 OEWS, SOC 15-2041, annual wages table, Statisticians detailed occupation."
+        },
+        {
+          "label": "Statisticians — New York wages",
+          "href": "https://www.onetonline.org/link/localwages/15-2041.00?st=NY",
+          "note": "May 2025 OEWS, SOC 15-2041, annual wages table, Statisticians detailed occupation."
+        },
+        {
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "label": "BLS May 2025 OEWS Technical Notes",
+          "note": "Concepts section: survey employees, pay inclusions and exclusions and annualization."
+        },
+        {
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "label": "BLS wage percentile definitions",
+          "note": "Description of position within a wage distribution."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Official work materials, training and entry requirements",
+      "links": [
+        {
+          "href": "https://www.fda.gov/media/166215/download",
+          "label": "FDA electronic records final guidance",
+          "note": "October 2024 final guidance. Q11 covers access and Q12–13 cover audit trails and data edits."
+        },
+        {
+          "href": "https://www.fda.gov/media/153632/download",
+          "label": "FDA study data technical conformance",
+          "note": "October 2026; reviewer guide and data definitions."
+        },
+        {
+          "href": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e9r1-statistical-principles-clinical-trials-addendum-estimands-and-sensitivity-analysis-clinical",
+          "label": "FDA E9(R1) statistical principles addendum",
+          "note": "Final guidance; sections A.3–A.5."
+        },
+        {
+          "href": "https://www.calhr.ca.gov/wp-content/uploads/sites/361/2025/06/research-data-series-allocation-guide.pdf",
+          "label": "California research data allocation guide",
+          "note": "PDF p. 4, class allocation."
+        },
+        {
+          "href": "https://careermobilityoffice.cs.ny.gov/cmo/gotit/titleinfo.cfm?jobcode=6162000",
+          "label": "New York Assistant Research Scientist, grade 14",
+          "note": "Job Duties and Summary of Minimum Qualifications, standing state classification."
+        },
+        {
+          "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1500/statistics-series-1530/",
+          "label": "OPM Statistics Series 1530",
+          "note": "Education and experience requirements."
+        },
+        {
+          "href": "https://scdm.org/ccdm-certification/",
+          "label": "Society for Clinical Data Management CCDM",
+          "note": "Eligibility and exam."
+        },
+        {
+          "href": "https://jobs.ucsd.edu/myjobs/ReqOverview.aspx?sid=105765",
+          "label": "UC San Diego research data employer sample",
+          "note": "Qualifications and responsibilities."
+        },
+        {
+          "href": "https://opportunities.columbia.edu/jobs/clinical-research-coordinator-cardiology-columbia-university-medical-center-new-york-united-states-ce3fe37f-11b4-4166-82fc-2c767472d5a7",
+          "label": "Columbia clinical research coordination",
+          "note": "Academic employer sample."
+        },
+        {
+          "href": "https://www.bls.gov/ooh/math/mathematicians-and-statisticians.htm",
+          "label": "BLS occupational handbook, mathematicians and statisticians",
+          "note": "Education and workplace."
+        },
+        {
+          "href": "https://cran.r-project.org/doc/manuals/r-release/R-intro.html",
+          "label": "R project introduction",
+          "note": "Public reference for reproducible data analysis."
+        },
+        {
+          "href": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+          "label": "NIST generative AI risk profile",
+          "note": "Voluntary risk guidance, cross-sector."
+        },
+        {
+          "label": "FDA final E9(R1) guidance PDF",
+          "href": "https://www.fda.gov/media/148473/download",
+          "note": "May 2021. See A.3 on characteristics of the estimand and A.5 on sensitivity analysis."
+        },
+        {
+          "label": "NIST AI 600-1 generative AI risk profile",
+          "href": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=958388",
+          "note": "July 2024, §2.2 on confabulation and §2.4 on data privacy. Cross-sector voluntary framework."
+        }
+      ]
+    },
+    {
+      "id": "education-cash-flow",
+      "title": "Education and paid training resources",
+      "links": [
+        {
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "label": "Federal Student Aid: comparing aid offers",
+          "note": "Net costs and borrowing."
+        },
+        {
+          "href": "https://www.apprenticeship.gov/educators/apprenticeship-for-young-people",
+          "label": "Department of Labor Registered Apprenticeship",
+          "note": "Sponsor search and paid training structure."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "A four-week evidence and methods portfolio",
+    "summary": "Use public guides, public data without private records and invented administrative examples. Compare the clarity of your study record handoff with the reproducibility of your analysis.",
+    "tracks": [
+      {
+        "id": "week-track-0",
+        "title": "Clinical Data Managers",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a provenance map from FDA electronic records guidance. Label source, review copy and audit history, with one permission boundary a peer can identify."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the FDA reviewer guide section to prototype a field reference sheet for an invented administrative dataset. Include a defined unit, handwritten change reason and a data version."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write an exception prioritization sheet from a separate set of example records. Include two distinct missingness patterns and document how a reviewer would trace each."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Package a dry export handoff with a cover page, open-issue register and evidence index. A peer should reproduce the received and verified totals from the notes."
+          }
+        ]
+      },
+      {
+        "id": "week-track-1",
+        "title": "Statisticians",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use FDA E9(R1) to write a scope note that specifies a population, outcome and summary quantity for a published administrative question. A peer should be able to restate the target in one sentence."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use a public May 2025 OEWS wage table to produce a short percentiles comparison with an explicit scope and a caveat about occupation groups. A reviewer should be able to identify the applicable denominator."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the public R introduction and create a reproducible plot or table from public aggregate data. Write a plain-English explanation of every bound you display."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a two-page methods memo with a primary result, alternative assumption and reproduction instructions. Ask one reader to explain what would change the substantive conclusion."
+          }
+        ]
+      }
+    ]
+  }
+}

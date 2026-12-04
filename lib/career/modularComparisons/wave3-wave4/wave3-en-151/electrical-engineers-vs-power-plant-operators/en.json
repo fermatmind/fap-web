@@ -1,0 +1,576 @@
+{
+  "pairId": "electrical-engineers-vs-power-plant-operators",
+  "locale": "en",
+  "title": "Electrical Engineers vs. Power Plant Operators: Own the Design Change or the Shift Handoff",
+  "shortTitle": "Electrical Engineers vs. Power Plant Operators",
+  "description": "Compare U.S. electrical design work and nonnuclear plant operations by shift schedules, pay, training, and an evidence handoff you can try on paper.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "At a U.S. power station, the night crew leaves a note about an equipment report. At 9 a.m. a drawing reviewer has to decide whether that report belongs to the same revision. A power plant operator owns what the next shift needs to know about the plant. An electrical engineer owns the technical case for keeping or changing a design. If you want to explain a plant condition in time for a relief crew, look at generation operations. If you want to defend an engineering decision and carry it through a drawing or verification package, start with design roles. The same plant can hire both. This comparison covers the nonnuclear power plant operator occupation and keeps power distributors and dispatchers separate.",
+    "roleA": {
+      "badgeTitle": "Electrical Engineers",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Compare listings such as Electrical Design Engineer and Electrical Project Engineer by the asset and document each owns.",
+      "keywords": "Design baseline, equipment specifications, verification and engineering review"
+    },
+    "roleB": {
+      "badgeTitle": "Power Plant Operators",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Compare Power Plant Operator and Control Room Operator by the facility, employer qualification and shift assignment.",
+      "keywords": "Control room, shift log, plant qualification and status reporting"
+    },
+    "interviewBoundaryTitle": "Find out what you would own",
+    "interviewBoundaryQuestions": [
+      "For the electrical engineering opening, what drawing or equipment specification would a first-year hire own through review?",
+      "For the operator opening, who checks a trainee’s shift log and how long is the supervised qualification period?"
+    ],
+    "riasecBoundaryNote": "The Holland badges show the top three dimensions in FermatMind’s interest profiles. Use them to choose a work sample. Qualifications, technical ability, working hours and hiring eligibility have their own evidence."
+  },
+  "topology": {
+    "title": "How plant observations reach a design decision",
+    "summary": "For a plant project, engineering follows a revision across reviews. Operations follows the condition across shifts. An observation can start an engineering inquiry while remaining open on the next operations handoff.",
+    "ariaLabel": "Electrical Engineers and Power Plant Operators work and handoff",
+    "leftZoneTitle": "Engineering review",
+    "leftSteps": [
+      {
+        "title": "Identify the design baseline",
+        "detail": "Name the drawing revision and report scope the review actually covers."
+      },
+      {
+        "title": "Check the evidence",
+        "detail": "Compare the observation with the stated assumptions and capture any missing record."
+      },
+      {
+        "title": "Dispose the design question",
+        "detail": "Submit a written change recommendation or leave the design issue open for engineering review."
+      }
+    ],
+    "centerZoneTitle": "Record exchange",
+    "upperBridge": {
+      "title": "Operator to engineer",
+      "line1": "Time, source and equipment reference",
+      "line2": "Open discrepancy and its owner"
+    },
+    "lowerBridge": {
+      "title": "Engineer to operator",
+      "line1": "Design review status in plain language",
+      "line2": "Which question still needs an answer"
+    },
+    "rightZoneTitle": "Operations continuity",
+    "rightSteps": [
+      {
+        "title": "Identify the shift record",
+        "detail": "Carry the timestamp, source and exact status wording into the event note."
+      },
+      {
+        "title": "Separate what is known",
+        "detail": "Record which observation the crew confirmed and which description still needs checking."
+      },
+      {
+        "title": "Give the next shift an owner",
+        "detail": "Carry the open item forward with a named supervisor or document owner."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences that matter when applying",
+    "summary": "Read the first five rows to choose an employer and job shape. The last three help you decide whether the training and long-term responsibilities fit your life.",
+    "roleAColumn": "Electrical Engineers",
+    "roleBColumn": "Power Plant Operators",
+    "expandButtonLabel": "Show 3 more: Entry route, Advancement, Interview friction",
+    "collapseButtonLabel": "Hide Entry route, Advancement, Interview friction",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core delivery",
+        "roleA": "A design basis, specification, drawing or verification memo. In a plant project the engineer may have to carry a technical change across a supplier, maintenance and project review. In manufacturing the same skills support equipment requirements and test evidence.",
+        "roleB": "An accurate picture of plant status and an actionable shift handoff. The incoming crew needs to know what was observed, what remained open, and who holds each question after the outgoing shift leaves.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records",
+        "roleA": "Electrical CAD and a controlled drawing repository. AutoCAD Electrical can create a bill of materials report from a defined drawing set. The record still needs a revision, scope and reviewer.",
+        "roleB": "Control-room displays, a shift log and, where installed, a process historian such as AVEVA PI. A trend or time stamp can support an observation. The operator explains its provenance and carries uncertainty forward.",
+        "defaultVisible": true
+      },
+      {
+        "id": "ownership",
+        "dimension": "Authority",
+        "roleA": "An electrical engineer can prepare and substantiate a recommendation. Release authority depends on the document, organization and practice law. A plant engineering role may exercise a different review scope from a consulting engineer offering services to clients.",
+        "roleB": "Qualification and employer assignment define the job’s operating authority. A log entry and a training credential have different purposes. The shift supervisor is a useful starting point for asking who owns a cross-shift discrepancy.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work conditions and deal-breakers",
+        "roleA": "Long review loops can keep a drawing open across vendor calls and coordination meetings. A site assignment may interrupt desk time. If you dislike tracking a small decision across several documents for weeks, check what share of this job is project coordination.",
+        "roleB": "BLS documents rotating shifts in its combined occupations profile. Overnight work and schedule rotation can affect sleep and family routines. Confirm the target plant’s roster, relief policy and training shift separately from the schedule after qualification.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employer and staffing cycle",
+        "roleA": "Compare a manufacturer’s product cycle, an engineering firm’s projects and a utility’s capital program. A vacancy may open because a project needs a defined design owner. Ask whether the work continues into maintenance support after the project team moves on.",
+        "roleB": "A generation employer needs qualified crew coverage. Training slots, crew vacancies and local plant plans matter individually. A development project at a distant employer tells you little about the opening at the facility you can actually reach.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry route",
+        "roleA": "BLS identifies a bachelor’s degree as the typical entry education. An internship or co-op can expose you to design review before graduation. Ask which projects count as engineering experience if you plan to pursue a PE.",
+        "roleB": "BLS describes a high school diploma or equivalent and extensive employer training for the combined group. Find out whether local employers recruit trainees directly and what technical coursework or prior plant experience their own posting values.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Advancement",
+        "roleA": "Compare owning a package with owning design decisions across packages. In one opening the next grade might add vendor and client review. In another the value of licensure depends on whether the role expands into responsible charge.",
+        "roleB": "Progression can mean broader plant qualification, a lead assignment or shift supervision. Ask for the qualification and bid steps in writing so you can see how a trainee reaches the posted operator grade.",
+        "defaultVisible": false
+      },
+      {
+        "id": "friction",
+        "dimension": "Interview friction",
+        "roleA": "A prestigious design title can hide a full day of maintaining drawing indexes. Ask for a redacted example of a change the last junior hire analyzed, defended and carried through review.",
+        "roleB": "A stable-sounding shift may rely on coverage when someone is absent. Ask how employees are assigned nights, supervision time and relief coverage during their first year.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One open observation, two different records",
+    "summary": "At a daytime plant project review, a shift note cites R2 while the engineering index later shows R3 as current. The issue history is absent. Each team can move the document review forward without assuming which revision governed the earlier observation.",
+    "triggerLabel": "What lands on the desk: ",
+    "triggerBody": "The shift log cites revision 2. The design register shows revision 3 as current. The attachment says revision 2 and has no reviewer initials. The two records use the same equipment reference, which establishes a connection between the documents.",
+    "triggerCaveat": "This paper scenario assigns the document-control coordinator to supply the revision history, the engineering reviewer to approve the design finding, and the shift supervisor to approve the log disposition. Its endpoint is a clean record with an owner. Equipment status and plant work stay under the employer’s actual authority.",
+    "rows": [
+      {
+        "stage": "Design intake",
+        "roleLabel": "Electrical Engineers",
+        "tone": "roleA",
+        "verifiedFacts": "The shared equipment reference links the note and the register. The register identifies revision 3 as the current drawing.",
+        "openGaps": "The register does not say which revision covered the observation when it was recorded. Obtain the issue history before applying the observation to a specific design condition.",
+        "actionAndApproval": "Record the scope mismatch and request the issue history from the document-control coordinator. Hold the design finding in review so another engineer can see the reason."
+      },
+      {
+        "stage": "Relief handoff",
+        "roleLabel": "Power Plant Operators",
+        "tone": "roleB",
+        "verifiedFacts": "The log and attachment identify revision 2. The source wording and original date stay in the record.",
+        "openGaps": "The difference between the account used by the shift and the design register needs a named follow-up owner. The record gives no evidence of how the attachment was distributed.",
+        "actionAndApproval": "Record a linked clarification for the shift supervisor’s review. Once reviewed, the assigned operator records disposition and points the incoming crew to the named source for follow-up."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the document review",
+    "recoveryAcceptanceCriteria": "Retain the original observation and its R2 reference. The coordinator provides the verified issue history, which must establish which revision governed the observation before the engineering reviewer can close the design finding. The shift supervisor separately approves any clarification. The assigned operator records approved wording alongside the intact original.",
+    "defenseLayerNote": "The operator can hand off a faithful log with an unresolved distinction. The engineering reviewer can keep the design question open after the original entry and its pending status are clear to the next shift."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry costs, and credentials",
+    "summary": "The operator comparison is an occupation-specific wage row, even though the BLS career profile groups multiple plant and grid occupations together. Evaluate early earnings with the training schedule and later earnings with the actual grade and roster.",
+    "salaryHeading": "May 2025 wage distributions and two offer paths",
+    "salaryBody": "At the national 75th percentile, nonnuclear power plant operators are just under the electrical engineer median. At the 90th, operators are above it. The national medians still favor electrical engineers. May 2025 U.S. OEWS annual USD at the 10th, 25th, 50th, 75th and 90th percentiles: Electrical Engineers $76,550 / $92,830 / $120,630 / $152,950 / $184,300. Power Plant Operators $61,790 / $79,690 / $102,040 / $119,080 / $131,940. These are separate detailed occupations in the same national survey, so subtracting national medians gives a descriptive $18,590 gap across covered employees. These are straight-time gross wage estimates for covered employees. Overtime premiums, shift differentials and employer benefit costs are excluded. State medians illustrate the local spread: California $144,040 versus $105,210 and New York $119,010 versus $106,990, in electrical engineer and operator order. They remain statewide figures across experience levels.\n\nEngineering pay can include a salaried base, an employer bonus and, on assignments, written travel terms. A plant offer may instead specify an hourly trainee rate, qualification steps, premium windows and separate overtime terms. Those steps matter before you compare job titles. For an engineering degree, subtract grants from tuition and fees, add required living and transport costs, and price any borrowing. Subtract credible co-op earnings only for the months you will actually be paid. An operator trainee can begin paid work sooner when the employer offers a paid position. Compare the wage before qualification with the wage after qualification.\n\nPut base pay, guaranteed hours, differentials, overtime, employer retirement contribution and benefits on separate lines. Compare the same city and first full year, then extend that timeline to year five. Include unpaid school terms, loan payments and commute costs on the engineering route. Include training dates, credentials with fees and transfer or relief expectations on the operations route. Count guaranteed income first and model variable pay in a second scenario. Two offers can have similar annual totals and radically different sleep schedules or dependable time at home.",
+    "certs": [
+      {
+        "name": "Professional Engineer licensure",
+        "officialScope": "The national path described by NCEES combines qualifying education, experience and exams. A state board issues the practice license and determines the scope of work that requires it.",
+        "workplaceBoundary": "The PE pathway matters most when the role expects responsibility for engineering work that falls within state practice and sealing requirements. Plant operator qualification has a separate employer and job scope.",
+        "verificationTips": "In California, covered electrical plans for permit or construction and final engineering reports carry the signature, seal and date of the licensed electrical engineer responsible for the work. Texas can exempt regular full-time employees of certain privately owned public or cooperative utilities or affiliates working exclusively for that employer. They must lack final approval and ultimate responsibility for engineering documents for fixed works on others' property or for documents made available to the public. Compare those duties with the actual vacancy.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure path",
+            "href": "https://ncees.org/licensure/"
+          },
+          {
+            "label": "California Professional Engineers Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf"
+          },
+          {
+            "label": "Texas practice act and rules",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Facility operator qualification",
+        "officialScope": "Employers define training and qualification for the assigned nonnuclear facility and duties. The BLS profiles describe preparation, including employer training.",
+        "workplaceBoundary": "A prior plant credential or internal checkoff can support an application. A new employer determines the qualification it recognizes and who may carry a particular assignment.",
+        "verificationTips": "Ask for the job-level training outline, written qualifications and difference between being hired and independently covering the seat.",
+        "officialLinks": [
+          {
+            "label": "BLS operator education and training",
+            "href": "https://www.bls.gov/ooh/production/power-plant-operators-distributors-and-dispatchers.htm#tab-4"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Get the grade and the schedule on paper",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Qualification pay",
+        "question": "Which month or completed requirement changes the trainee rate, and how is a delay handled?"
+      },
+      {
+        "label": "Shift math",
+        "question": "Which hours receive premiums, which are guaranteed, and how far ahead does the roster come out?"
+      },
+      {
+        "label": "Design level",
+        "question": "Which released work product separates the junior and next engineering grade?"
+      },
+      {
+        "label": "Travel and relief",
+        "question": "What expenses and time does the offer cover for site work or coverage outside the regular schedule?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Try the work, then inspect the week",
+    "summary": "Writing a precise record is a skill you can build. Accepting rotating nights or a long design review is a separate choice about how you want your week to work.",
+    "skillsHeading": "Check the work you can practice",
+    "skillsOptions": [
+      {
+        "id": "revision",
+        "track": "roleA",
+        "label": "Follow a drawing through review",
+        "summary": "Pick two public or training documents and make a revision note that explains which one a reviewer can use and why.",
+        "interviewQuestions": [
+          "Who keeps the register, and what part of it would I own?"
+        ]
+      },
+      {
+        "id": "observation",
+        "track": "roleB",
+        "label": "Write a clean timeline",
+        "summary": "Practice grouping a fact, an uncertain interpretation and a named follow-up. Read the result aloud as if the next shift has one minute.",
+        "interviewQuestions": [
+          "How does the supervisor review a trainee’s handoff?"
+        ]
+      },
+      {
+        "id": "carry",
+        "track": "roleB",
+        "label": "Carry unresolved status",
+        "summary": "Write the same observation for two shifts while preserving its date. State what changed and what is still pending.",
+        "interviewQuestions": [
+          "Who takes responsibility for an item between shifts?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Check the conditions you can live with",
+    "conditionsOptions": [
+      {
+        "id": "workweek",
+        "track": "roleB",
+        "label": "Test rotation against your calendar",
+        "summary": "Map work, sleep, family commitments and transport against a sample schedule. Consider the return trip after a night shift.",
+        "interviewQuestions": [
+          "What schedule do trainees actually work?"
+        ]
+      },
+      {
+        "id": "review",
+        "track": "roleA",
+        "label": "Allow time for revisions",
+        "summary": "Decide how you feel when a finished analysis comes back for more evidence after a vendor reply changes the scope.",
+        "interviewQuestions": [
+          "Which reviews slow the team down the most?"
+        ]
+      },
+      {
+        "id": "in-person",
+        "track": "roleB",
+        "label": "Check the commute and facility dependence",
+        "summary": "Include travel time and whether a different plant would recognize your existing training when you plan for a move.",
+        "interviewQuestions": [
+          "Are seniority or qualifications transferable between locations?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does the first deliverable look like?",
+      "Which reviews define independence?"
+    ],
+    "crossTrackNote": "Someone can enjoy plant records and decline the rotation. Someone can prefer engineering analysis and search for a role with more manufacturing-floor contact. Carry both decisions into your shortlist.",
+    "offlinePrintHint": "Print the two lists or copy your chosen items into your interview notes. Leave the skill and working-condition decisions on separate lines."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute desk trial: write the right handoff",
+    "summary": "Choose a track. Keep J's initial shift note and the design index separate.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "O*NET operator task profile",
+        "href": "https://www.onetonline.org/link/summary/51-8013.00#Tasks",
+        "note": "Read the occupation’s documentation and plant observation context."
+      },
+      {
+        "label": "BLS engineering duties",
+        "href": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm#tab-2",
+        "note": "Use the role distinction for design requirements and technical records."
+      },
+      {
+        "label": "DOE handbook sample shift log",
+        "href": "https://www.energy.gov/documents/doe-hdbk-1226-2019pdf#page=89",
+        "note": "Chapter 12, Exhibit 12-1, printed p. 77. Use the correspondence between entry, timestamp and reviewer as a document example."
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "Simulated training desk. At 07:10 the outgoing crew’s log references attachment R2. The engineering index lists R3 as current at 08:00. Both entries identify Equipment Journal J. R2 is legible and lacks reviewer initials. No issue history is included. The record carries no conclusion about the equipment.\n\nThe document-control coordinator supplies verified issue history. The engineering reviewer disposes of the design question. The shift supervisor approves the shift entry clarification and the assigned operator records it. The exercise covers the document handoff alone. DOE's public handbook illustrates a dated shift log with a traceable review. The Equipment Journal J card supplies this exercise's entries and assigned roles.",
+    "taskA": {
+      "title": "A. Send a design inquiry",
+      "instruction": "Write four short points with the two times, the record conflict, the missing evidence and the next decision owner. Limit your recommendation to engineering review of the drawing reference."
+    },
+    "taskB": {
+      "title": "B. Leave a shift note",
+      "instruction": "Write four short points with the two times, the unresolved status, the supervisor’s review and who can post a corrected note. Preserve the original observation as a separate record."
+    },
+    "rubricTitle": "Check your memo",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Pass if you meet both common items and the two items for your chosen track. Use only one track to score your memo.",
+    "rubricItems": [
+      "Common: Preserve J, both timestamps and their corresponding revisions.",
+      "Common: State that issue history is missing and name the coordinator who can supply it.",
+      "Track A: Keep the design disposition open to the engineering reviewer.",
+      "Track A: State what evidence would let that reviewer resolve the drawing question.",
+      "Track B: Send the clarification to the shift supervisor.",
+      "Track B: Assign the approved clarification to the designated operator and retain the original note."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "J appears in the 07:10 shift log with R2. At 08:00 the engineering index shows R3 as current. The R2 attachment lacks initials and the issue history is absent. I would ask the document-control coordinator for the verified issue history linking these entries. I would leave the design disposition open for the engineering reviewer. That reviewer can resolve which revision the observation actually documents once the issue history confirms it. The current record supports an unresolved drawing reference.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "For J, the 07:10 observation cites R2. At 08:00 the engineering index identifies R3 as current. I would leave the observation intact and mark its relationship to the current issue as open. The issue history is missing, so I would ask the document-control coordinator to supply it. I would send the clarification to the shift supervisor for approval, with the designated operator assigned to post the approved clarification beside the original note. The incoming shift can then see the original source and pending status."
+  },
+  "tools": {
+    "title": "Choose your next career question",
+    "summary": "Choose an action that resolves your actual uncertainty. If you already have a plant opening, record its training question before doing broad career exploration.",
+    "cards": [
+      {
+        "id": "interest",
+        "badge": "Holland 60",
+        "meta": "Explore interests",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "When the two settings both sound plausible, use six interest dimensions to name the activities you want to sample.",
+        "purposeHint": "Choose this if you still need to put words to the work you enjoy.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Career 94",
+        "meta": "Compare working conditions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Use the work-style prompts if the schedule, environment or kind of handoff matters more than the title.",
+        "purposeHint": "Choose this when you want to investigate work activities, work style and conditions.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Change the pairing",
+        "tone": "neutral",
+        "title": "Career comparison tool",
+        "description": "Replace one role with an adjacent role on your job list to see which distinction is driving your decision.",
+        "purposeHint": "Choose this if a third title keeps turning up in job descriptions.",
+        "ctaLabel": "Compare another pair",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Worksheet",
+        "meta": "Prepare an interview",
+        "tone": "accent",
+        "title": "Career interest worksheet",
+        "description": "Record one work sample, an unresolved condition and a question for a recruiter or hiring manager.",
+        "purposeHint": "Choose this if you have a real posting or training route to investigate.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Electrical Engineers",
+        "href": "/en/career/jobs/electrical-engineers"
+      },
+      {
+        "label": "Power Plant Operators",
+        "href": "/en/career/jobs/power-plant-operators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How do electrical engineer and power plant operator offers build pay differently?",
+      "answer": "Start with the engineer’s salary and project incentives, and the operator’s rate, bid or qualification grade, and shift schedule. For future raises, find the engineering level that adds responsibility for an approved design package, and the operations level that adds an employer qualification or lead assignment. Ask for an example from the last promotion cycle. A junior job that only updates drawing references, or a trainee assignment that never progresses beyond copying a log, offers limited evidence of the next grade’s duties. Normalize both offers to the same city, expected paid hours, cash bonus conditions and retirement contribution. Add written premiums only where the roster or agreement supports them."
+    },
+    {
+      "id": "ai",
+      "question": "What can automation and AI assist with in 2026?",
+      "answer": "Document extraction and trend retrieval are concrete places to start. AutoCAD Electrical can generate a parts report from project drawings and AVEVA PI can collect and display historical operations data. A generated inventory still depends on the selected drawing set. A trend needs a known source and interval. A draft summary, whether generated by a template or an AI assistant, remains an editable record. An engineer determines whether an item belongs in the design basis. Qualified operations staff own the official account of observations and the supervisor approves its disposition under the local process."
+    },
+    {
+      "id": "degree",
+      "question": "Can I enter operations without an engineering degree?",
+      "answer": "A trainee opening may accept a high school diploma or equivalent alongside the employer’s aptitude or technical requirements. An electrical engineering design opening has a different entry baseline. College coursework can make an operations candidate more comfortable with technical documents, and plant experience can make an engineer better at asking for useful field evidence. Each route has its own screening questions. Before enrolling, compare three nearby employer descriptions for paid trainee status, corroborated qualifications and degree requirements. Learn which positions you could realistically apply for in your commuting area."
+    },
+    {
+      "id": "same",
+      "question": "Would an operations engineer vacancy lead to the same work?",
+      "answer": "Read the deliverable and coverage expectation. An operations-facing engineer may own technical reviews requested by a shift crew or maintenance group. A plant operator’s role is organized around qualified responsibility for assigned plant work and handover. Ask if the engineering hire joins a design review rotation, serves as on-call support, or is assigned to an operating crew. Those arrangements entail different kinds of responsibility even when both positions report within the same business unit."
+    },
+    {
+      "id": "grid",
+      "question": "What if the posting says dispatch or system operations?",
+      "answer": "Check whether the work concerns a generating facility or how power moves through the wider system. The BLS career page groups plant operators, distributors and dispatchers, and its duties section calls out different occupations. On an operator’s listing, verify which plant equipment and qualification are in scope. On a dispatch listing, verify the employer’s control-area or system role. This page’s wage row covers 51-8013 power plant operators. A similar shift pattern is insufficient evidence that the job belongs to the same wage occupation."
+    },
+    {
+      "id": "move",
+      "question": "How do I choose if I like both and want to stay in one city?",
+      "answer": "Start with the number of realistic entry points and the kind of employer that can train you. A plant trainee vacancy can be a strong opportunity when your local commute and shift options work. A manufacturer or design firm with a structured co-op may open multiple electrical design paths. Use location and earliest qualifying date as constraints on your list, then bring one sample of a change review or handoff memo to a conversation. You want evidence of paid learning and a work product you can become responsible for in both routes."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "tasks",
+      "title": "Occupation tasks and employer settings",
+      "links": [
+        {
+          "label": "BLS electrical and electronics engineers",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm",
+          "note": "Read the duties, entry and work environment sections with electrical engineering identified separately."
+        },
+        {
+          "label": "O*NET electrical engineer occupation",
+          "href": "https://www.onetonline.org/link/summary/17-2071.00#Tasks",
+          "note": "Electrical design, documentation and coordination."
+        },
+        {
+          "label": "O*NET Power Plant Operators",
+          "href": "https://www.onetonline.org/link/summary/51-8013.00#Tasks",
+          "note": "Tasks and reported example titles; operator occupation excludes the separately classified nuclear and dispatch roles."
+        },
+        {
+          "label": "BLS power plant operators, distributors and dispatchers",
+          "href": "https://www.bls.gov/ooh/production/power-plant-operators-distributors-and-dispatchers.htm",
+          "note": "Duties, work schedules, training and separate pay by occupation."
+        },
+        {
+          "label": "DOE handbook sample shift log",
+          "href": "https://www.energy.gov/documents/doe-hdbk-1226-2019pdf#page=89",
+          "note": "Chapter 12, Exhibit 12-1, printed p. 77. Use the correspondence between entry, timestamp and reviewer as a document example."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 wage rows and coverage",
+      "links": [
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Scope of survey and definition of straight-time gross wages."
+        },
+        {
+          "label": "Electrical engineers national wage row",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00",
+          "note": "United States annual five percentiles."
+        },
+        {
+          "label": "Power Plant Operators national wage view",
+          "href": "https://www.onetonline.org/link/localwages/51-8013.00",
+          "note": "Annual five percentiles, detailed 51-8013 Power Plant Operators row."
+        },
+        {
+          "label": "California electrical engineers wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00?st=CA",
+          "note": "Annual wages, California row."
+        },
+        {
+          "label": "California Power Plant Operators wage view",
+          "href": "https://www.onetonline.org/link/localwages/51-8013.00?st=CA",
+          "note": "Annual five percentiles, detailed 51-8013 Power Plant Operators row."
+        },
+        {
+          "label": "New York electrical engineers wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00?st=NY",
+          "note": "Annual wages, New York row."
+        },
+        {
+          "label": "New York Power Plant Operators wage view",
+          "href": "https://www.onetonline.org/link/localwages/51-8013.00?st=NY",
+          "note": "Annual five percentiles, detailed 51-8013 Power Plant Operators row."
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "Education, licensure and authority",
+      "links": [
+        {
+          "label": "NCEES education, experience and exam path",
+          "href": "https://ncees.org/licensure/"
+        },
+        {
+          "label": "ABET accredited program finder",
+          "href": "https://amspub.abet.org/aps/"
+        },
+        {
+          "label": "California engineering practice act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf",
+          "note": "California 2026 Professional Engineers Act §6735.3(a), printed p. 13. Scope of electrical plans and final calculations and reports."
+        },
+        {
+          "label": "Texas engineering practice act and rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf",
+          "note": "TBPELS Acts and Rules effective June 18, 2026. §1001.058(a)(1)–(2), printed p. 13."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net school cost, grants and loans."
+        },
+        {
+          "label": "Federal nuclear operator licensing scope",
+          "href": "https://www.ecfr.gov/current/title-10/chapter-I/part-55#p-55.2(a)",
+          "note": "10 CFR Part 55 scope, a separate federal licensing category."
+        },
+        {
+          "label": "GovInfo 2025 edition: nuclear operator licensing scope",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title10-vol2/pdf/CFR-2025-title10-vol2-sec55-2.pdf",
+          "note": "Public archival companion to current eCFR §55.2. Scope only; the exercise is nonnuclear."
+        }
+      ]
+    },
+    {
+      "id": "workflow",
+      "title": "Public work records and software references",
+      "links": [
+        {
+          "label": "AutoCAD Electrical 2026 reports",
+          "href": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Electrical/files/GUID-59638E32-5B69-487D-B162-09A479EE8349.htm",
+          "note": "Schematic report and bill of materials capability."
+        },
+        {
+          "label": "AVEVA PI Data Infrastructure",
+          "href": "https://www.aveva.com/en/products/pi-data-infrastructure/",
+          "note": "Real-time and historical information capabilities."
+        }
+      ]
+    }
+  ]
+}

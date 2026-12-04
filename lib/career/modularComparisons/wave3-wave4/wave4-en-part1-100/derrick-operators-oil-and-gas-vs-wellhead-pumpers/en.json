@@ -1,0 +1,590 @@
+{
+  "pairId": "derrick-operators-oil-and-gas-vs-wellhead-pumpers",
+  "locale": "en",
+  "title": "Derrick Operators vs. Wellhead Pumpers: Drilling Circulation or Producing Wells?",
+  "shortTitle": "Derrick Operators vs. Wellhead Pumpers",
+  "description": "Compare oil and gas rig circulation and producing-well work, pay, training and records.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A coordinator receives two records from an oilfield: a drilling-fluid log has an hour missing for well N2, while a production note reports oil and water rates for well P2. A third well, P3, has no current record in the packet. A derrick operator focuses on the rig and drilling-fluid system; a wellhead pumper monitors equipment and flow at producing wells. Similar words such as pump and pressure do not make their records interchangeable. Each missing source must go to the appropriate authorized lead.\n\nChoose derrick operations if you want to develop skills in drilling equipment, fluid circulation and coordinated rig shifts. Consider wellhead pumping if you are drawn to production equipment, monitoring and reporting conditions at wells. Both occupations require practical training and careful communication, and either can involve physical hazards and irregular schedules. Ask a prospective employer which equipment, travel and decisions belong to the actual job.\n",
+    "roleA": {
+      "badgeTitle": "Oil and gas derrick operator",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Derrick operator, derrick hand",
+      "keywords": "Drilling fluid, mud pump, rig, circulation"
+    },
+    "roleB": {
+      "badgeTitle": "Wellhead pumper",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Pumper, well tender, lease operator",
+      "keywords": "Production well, flow line, oil, water"
+    },
+    "interviewBoundaryTitle": "Which well and record?",
+    "interviewBoundaryQuestions": [
+      "Who verifies a missing drilling-fluid entry?",
+      "Who verifies a producing-well reading?"
+    ],
+    "riasecBoundaryNote": "Three-letter labels order six occupational scores; O*NET separately publishes the short code RC for each. Interest does not authorize equipment work."
+  },
+  "topology": {
+    "title": "Two wells, two record purposes",
+    "summary": "Texas W-10 supplies field examples; all practice records are invented.",
+    "ariaLabel": "Drilling and production records",
+    "leftZoneTitle": "Drilling",
+    "leftSteps": [
+      {
+        "title": "Identify",
+        "detail": "D-72 belongs to N2."
+      },
+      {
+        "title": "Flag",
+        "detail": "Its final hour is blank."
+      },
+      {
+        "title": "Ask",
+        "detail": "Request the hour from the authorized drilling lead."
+      }
+    ],
+    "centerZoneTitle": "Common source",
+    "upperBridge": {
+      "title": "P2 production",
+      "line1": "18 barrels/day oil plus 7 water.",
+      "line2": "25 barrels/day combined, not oil alone."
+    },
+    "lowerBridge": {
+      "title": "Missing",
+      "line1": "The requested P3 record is absent.",
+      "line2": "P2 values cannot fill P3 or N2."
+    },
+    "rightZoneTitle": "Production",
+    "rightSteps": [
+      {
+        "title": "Separate",
+        "detail": "Retain P2 oil and water rates."
+      },
+      {
+        "title": "Locate",
+        "detail": "P3 record is missing."
+      },
+      {
+        "title": "Ask",
+        "detail": "Request P3 from the authorized production lead."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare drilling and production",
+    "summary": "A pump can have a different function in each setting.",
+    "roleAColumn": "Derrick operator",
+    "roleBColumn": "Wellhead pumper",
+    "expandButtonLabel": "Show 3 more rows: real work cost, entry and boundary",
+    "collapseButtonLabel": "Hide 3 rows: real work cost, entry and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main assignment",
+        "roleA": "Rig equipment and drilling-fluid circulation.",
+        "roleB": "Power pumps and auxiliary equipment at producing wells.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "How do the assigned crew and fluid system support this drilling phase?",
+        "roleB": "Which producing wells, gauges and flow lines are assigned on the route?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools and output",
+        "roleA": "Mud pump, fluid-property measurements and circulation reports.",
+        "roleB": "Power pumps, flow lines, gauges and production records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Quality check",
+        "roleA": "Check mud properties and equipment condition under the rig program; communicate across shifts.",
+        "roleB": "Gauge production, monitor pumps and flow lines, and route discrepancies under employer procedures.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Employers and cycle",
+        "roleA": "Drilling contractors and rig crews; drilling and crew shifts.",
+        "roleB": "Oil and gas extraction operators; producing-well monitoring and assigned routes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Real work cost",
+        "roleA": "Long shifts, rig hazards and changing fluid conditions.",
+        "roleB": "Travel between assigned sites, outdoor exposure and equipment issues.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Entry and transfer",
+        "roleA": "BLS: no formal credential typical, under five years related experience and short-term training; learn rig-specific controls.",
+        "roleB": "BLS: high school or equivalent typical, under five years related experience and moderate-term training; learn production-well systems.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "Circulating drilling fluid is a rig assignment with employer-specific authority and procedures.",
+        "roleB": "Producing-well monitoring does not automatically authorize specialized servicing or repairs.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Keep N2, P2 and P3 separate",
+    "summary": "W-10 is a Texas oil well status form; the three-well packet is simulated.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "D-72/N2 has a blank final hour; P-72/P2 says 18 oil and 7 water barrels/day; the P3 record is absent.",
+    "triggerCaveat": "No actual filing, measurement or well action is authorized.",
+    "rows": [
+      {
+        "stage": "Drilling",
+        "roleLabel": "Derrick operator",
+        "tone": "roleA",
+        "verifiedFacts": "D-72 identifies N2 and a blank final hour.",
+        "openGaps": "The missing N2 value and the P3 record are unknown.",
+        "actionAndApproval": "Ask the authorized drilling lead for N2; P2 production cannot replace the value."
+      },
+      {
+        "stage": "Production",
+        "roleLabel": "Wellhead pumper",
+        "tone": "roleB",
+        "verifiedFacts": "P-72 identifies P2 with 18 oil and 7 water barrels/day.",
+        "openGaps": "The P3 record and N2 final hour are missing.",
+        "actionAndApproval": "Ask the authorized production lead for P3; do not transfer P2 values."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Separate source and destination",
+    "recoveryAcceptanceCriteria": "Both notes distinguish N2, P2 and P3, preserve unknowns and calculate 25 combined barrels/day without calling it oil only. Authorized leads decide real-site matters; this is paper only.",
+    "defenseLayerNote": "Avery approves the exercise and writers correct their own notes."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and site authority",
+    "summary": "Compare wage rates, actual paid training and assignment-specific requirements.",
+    "salaryHeading": "May 2025 national employee wages",
+    "salaryBody": "The May 2025 national OEWS wage-and-salary estimates for derrick operators at the 10th, 25th, 50th, 75th and 90th percentiles were $43,380, $49,880, $58,620, $71,610 and $81,800. The corresponding estimates for wellhead pumpers were $44,100, $52,330, $69,960, $82,200 and $98,170. The pumper median is $11,340 higher, but the derrick 75th percentile exceeds the pumper 25th percentile. Those distributions cover different employee groups, not the wage change a particular person will receive. Annualized hourly rates assume 2,080 hours. OEWS excludes overtime pay, shift differentials, employer benefits and self-employed earnings, although some production bonuses and commissions are included.\n\nPaid experience and travel can change the cash-flow comparison. A drilling employer might pay a worker during supervised training, while a wellhead employer may value previous field experience and provide instruction on its specific wells. A worker might also pay for a course or travel before starting. For a rig rotation compare the guaranteed hourly or daily base and paid shift hours; for a producing-well route ask whether travel between wells and after-hours calls are paid and who supplies the vehicle. These are conditional offer questions, not a claim that every company uses one pay structure. Ask whether onboarding, travel, standby and scheduled hours are paid; what tools or protective equipment the employer provides; and whether lodging or vehicle costs fall on the worker. No universal fee, duration or rotation is established by occupational wage data.\n\nFor a simulated five-year illustration, one worker earns $40,000 annually during paid training and employment: five years total $200,000 before tax. Another pays $5,000 for a first-year course, earns $25,000 in that year and $45,000 in each of the next four years: $205,000 wages minus $5,000 tuition also equals $200,000. Assume no debt, interest, wage growth, overtime or benefits. This illustrates timing rather than a predicted return. Compare same-area similar-level written offers using guaranteed hourly base times paid hours and weeks, or salary; list conditional bonuses, overtime, travel, lodging, equipment and training separately.",
+    "certs": [
+      {
+        "name": "OSHA Outreach 10- and 30-hour courses",
+        "officialScope": "OSHA describes general hazard-awareness courses and completion cards.",
+        "workplaceBoundary": "The courses are not certifications and do not themselves satisfy training required by specific OSHA standards.",
+        "verificationTips": "Ask the employer which course and additional task-specific training apply.",
+        "officialLinks": [
+          {
+            "label": "OSHA Outreach Training",
+            "href": "https://www.osha.gov/training/outreach"
+          }
+        ]
+      },
+      {
+        "name": "IADC WellSharp",
+        "officialScope": "IADC describes an accreditation program for well-control training with role-specific courses and assessments.",
+        "workplaceBoundary": "Not established as a universal personal license for both job titles or authorization to operate a rig.",
+        "verificationTips": "Check duties, employer acceptance, course level, cost and renewal before enrolling.",
+        "officialLinks": [
+          {
+            "label": "IADC WellSharp",
+            "href": "https://iadc.org/accreditation/wellsharp/"
+          }
+        ]
+      },
+      {
+        "name": "Texas and North Dakota operator rules",
+        "officialScope": "Texas requires an organization report for covered operations; North Dakota describes operator drilling permits.",
+        "workplaceBoundary": "These organization or well obligations do not establish identical personal licenses for both occupations.",
+        "verificationTips": "Verify actual employer, location, site and assigned task.",
+        "officialLinks": [
+          {
+            "label": "Texas Railroad Commission",
+            "href": "https://www.rrc.texas.gov/oil-and-gas/requirements-and-responsibilities/summary-of-requirements/"
+          },
+          {
+            "label": "North Dakota Well Permitting",
+            "href": "https://www.dmr.nd.gov/dmr/oilgas/wellpermitting"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask before joining",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Rig",
+        "question": "Who verifies a circulation record?"
+      },
+      {
+        "label": "Wells",
+        "question": "Who resolves a producing-well discrepancy?"
+      },
+      {
+        "label": "Pay",
+        "question": "Which training, travel and hours are paid?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore drilling and production records",
+    "summary": "Public sources and invented paper records only.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Derrick operator",
+        "badge": "Drilling",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET derrick tasks. Make a three-row map connecting pump monitoring, mud-property checking and inspection to their source-listed tasks and an employer question. Accept when each row is source-backed and no operating instruction is added. Public source: https://www.onetonline.org/link/details/47-5011.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read OSHA drilling-ahead guidance on drilling fluid. Draw a paper system diagram connecting a mud pump, fluid and drilling process; add a question about who checks a reported reading. Accept when the diagram cites OSHA and provides no operating setting. Public source: https://www.osha.gov/etools/oil-and-gas/drilling/drilling-ahead"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the same OSHA drilling-ahead discussion of fluid properties. Create a simulated two-shift record with separate fields for reported density, viscosity, time and an unresolved reading. Accept when it distinguishes report from verification and includes no operating limits. Public source: https://www.osha.gov/etools/oil-and-gas/drilling/drilling-ahead"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read O*NET tasks describing inspection or arranging inspection of derrick equipment and listening for pump problems. Create a paper shift worksheet with distinct source-backed fields and an authorized reviewer question. Accept when all conditions remain simulated or blank and no operational authorization is claimed. Public source: https://www.onetonline.org/link/details/47-5011.00"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Wellhead pumper",
+        "badge": "Production",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET wellhead-pumper tasks. Make a separate three-row map for production gauging, pump monitoring and flow-line observations with a question about the authorized recipient. Accept when each is tied to the source and no physical inspection is claimed. Public source: https://www.onetonline.org/link/details/53-7073.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the Texas W-10 original page 1. Create a simulated field dictionary for well number, test date, oil and water, with units. Accept when the field names and units match the source, a fictitious example is marked as such and no form is signed or filed. Public source: https://www.rrc.texas.gov/media/hynfvu2y/w-10p.pdf#page=1"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read OSHA's description of servicing producing wells. Make a paper servicing summary with three separate source-backed entries: when servicing occurs relative to initial production, why an existing well may need service, and which specialized crew or equipment question to ask. Accept when all three entries trace to that source and servicing is not presented as the pumper's automatic responsibility; no repair is performed. Public source: https://www.osha.gov/etools/oil-and-gas/servicing"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read O*NET tasks for gauging production and monitoring flow lines. Create a simulated route record with separate well identifiers, test dates, an oil/water field and a missing-source status. Accept when three wells cannot be confused, units are explicit and a missing value remains unresolved; do not visit or measure a well. Public source: https://www.onetonline.org/link/details/53-7073.00"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare equipment and records",
+    "summary": "A derrick operator works with a drilling crew. O*NET describes rigging derrick equipment, operating pumps that circulate drilling fluid, checking mud weight and viscosity, listening for pump problems and preparing mud reports. OSHA explains that drilling fluid carries cuttings and helps counterbalance formation pressure. A measurement becomes useful to the crew when the correct well, time and source are attached. The site program and assigned supervisors determine how readings are taken, verified and acted upon; a generic comparison cannot specify a safe limit or prescribe a response.\n\nA wellhead pumper operates power pumps and auxiliary equipment to produce oil or gas from wells. O*NET describes gauging production, monitoring pumps and flow lines for leaks and observing operating conditions. The exact route, equipment and balance of monitoring, documentation and maintenance vary with the employer and production operation. A pumper should know which well and instrument a record describes, where a reported discrepancy goes and who may authorize the next step.\n\nSome practical skills travel between the roles: tracing an equipment identifier, preserving an observation, following a reporting process and working with a crew. The systems do not transfer automatically. A mud pump circulates drilling fluid during drilling; a producing-well assignment concerns equipment and flow from a well after production starts. A worker moving between these settings needs the new employer's equipment-specific instruction and an understanding of who has operational authority.\n\nA derrick shift may stay with a drilling crew and include structured handovers over long hours. A wellhead role may cover one location or a route among wells; ask how much driving, outdoor work and lone work the actual job involves. A route can make travel time, communications and emergency procedures part of the decision. A rig rotation can mean time away from home or an overnight schedule. Neither arrangement should be inferred from the title alone.\n\nA drilling contractor may staff a rig for a specific project and hand work between shifts; a production operator may assign a pumper a route across producing wells. For the rig offer, ask whether the written base is hourly or daily, which rotation hours are guaranteed, and whether travel or waiting time is paid. For a wellhead route, ask whether driving between assigned wells is paid work time, who provides a vehicle and how after-hours calls are compensated. These are conditional contract questions, not a claim that every employer uses a particular pay method. Compare guaranteed base and actual paid hours before adding conditional overtime, bonuses or reimbursements. The same day rate can produce a different hourly equivalent when the number of paid hours changes; a higher gross figure can also coexist with higher unreimbursed travel costs.\n\nBLS classifies the typical entry education for derrick operators as no formal educational credential, with less than five years of related experience and short-term on-the-job training. For wellhead pumpers, BLS classifies typical entry education as a high school diploma or equivalent, with less than five years of related experience and moderate-term training. These occupational classifications are not legal minimums or a promise of a job; individual employers set their own qualifications and site training.\n\nBoth six-score interest vectors place Realistic, Conventional and Investigative first, shown as Holland RCI. O*NET separately gives each a short code RC. The order is a way to discuss broad activities, not a license, a prediction of performance or a substitute for understanding physical conditions. Compare your interest in a coordinated rig circulation process with your interest in a production route, then ask to learn about an actual workplace.\n\nA drilling-fluid record and an oil-well production record can both contain numbers, but their purposes are different. A missing hour in a drilling log cannot be filled from an oil-production rate at another well. A production record from P2 does not establish a reading at P3. The right response to a gap is to preserve the gap and ask the person authorized to verify the relevant source, not copy the nearest plausible number.\n\nThe Texas Railroad Commission's historical Form W-10 Oil Well Status Report, revision 7/95, page 1, illustrates a well number, date tested and separate oil and water production columns measured in barrels per day. It also contains a certification for an authorized reporter. This is a Texas regulatory form for oil-well status reporting, not a universal drilling log or a personal work authorization. The practice notes below are simulated and are not a completed W-10.\n\nIf a worker sees an inconsistent record at a real site, the employer's process governs the handoff and any physical response. The distinction between recording a discrepancy, verifying a measurement and authorizing a change matters. An accurate written note is valuable because it keeps the unresolved question visible; it does not by itself prove a leak, diagnose a pump or permit an isolation or restart.\n\nOSHA's Outreach 10-hour and 30-hour courses provide general safety awareness and completion cards. OSHA says those courses are not certifications and do not by themselves fulfill training required under specific OSHA standards. IADC describes WellSharp as an accreditation program for well-control training with role-specific courses and assessment. Neither source establishes a universal personal occupational license for these two job titles. Before buying a course, ask the employer which training corresponds to the assignment, who pays and whether instruction is paid.\n\nTexas requires covered oil and gas organizations to maintain a P-5 organization report; drilling permits are a separate operator process. North Dakota's Department of Mineral Resources describes permits to drill and the circumstances in which federal permission may also be needed. These are organization, operation or well requirements rather than proof that every worker personally holds the same license. Check the employer, location, actual operation and any task-specific training before relying on a credential claim.\n\nAsk a drilling employer how rig shifts are staffed, what prior field experience counts and how a new worker learns the mud system. Ask a production employer how many wells a pumper covers, whether a vehicle is supplied and who responds when a reading needs verification. The goal is to understand the actual division of work, not assume that one role is simply a better-paid version of the other.\n\nCompare work arrangements alongside rates: guaranteed hours, paid training, overtime eligibility, travel, meals, lodging, equipment and benefits. Ask how emergencies and after-hours calls affect a rotation. If an offer lists a daily rate rather than an hourly wage, request a written explanation of hours, overtime and conditions before comparing it to an annual national estimate.\n\nFinally ask how employees report uncertainty and how another shift learns that a record is incomplete. A paper portfolio can show how you keep identities and missing information clear. It cannot demonstrate field competence or grant permission to operate a pump. Employer instruction, supervision and the actual site procedures govern real work.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who verifies a missing or inconsistent reading?"
+    ],
+    "crossTrackNote": "The exercise does not authorize site work or a regulatory filing.",
+    "offlinePrintHint": "Bring questions to an employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Fluid record",
+        "summary": "Keep well and shift attached to a missing entry.",
+        "interviewQuestions": [
+          "Who checks the source?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Production record",
+        "summary": "Separate oil and water and identify the well.",
+        "interviewQuestions": [
+          "Who verifies a rate?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Equipment context",
+        "summary": "Distinguish circulation from production.",
+        "interviewQuestions": [
+          "Who directs the rig crew?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Route record",
+        "summary": "Do not move a value between wells.",
+        "interviewQuestions": [
+          "How are exceptions routed?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Rig rotation",
+        "summary": "Ask about shifts and travel.",
+        "interviewQuestions": [
+          "Which hours are paid?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Well routes",
+        "summary": "Ask about driving and outdoor work.",
+        "interviewQuestions": [
+          "Who supplies the vehicle?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask about prior experience and rig systems.",
+        "interviewQuestions": [
+          "Who evaluates readiness?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Training",
+        "summary": "Ask about production equipment and supervised learning.",
+        "interviewQuestions": [
+          "Who authorizes work?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a two-record handoff",
+    "summary": "Choose a track and write to Avery.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "Texas W-10 oil well status form",
+        "href": "https://www.rrc.texas.gov/media/hynfvu2y/w-10p.pdf#page=1",
+        "note": "Revision 7/95, page 1; oil and water fields and authorized-reporter certification."
+      },
+      {
+        "label": "Derrick operator tasks",
+        "href": "https://www.onetonline.org/link/details/47-5011.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Wellhead pumper tasks",
+        "href": "https://www.onetonline.org/link/details/53-7073.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "Drilling log D-72 identifies new well N2, with its final hour blank. Production note P-72 identifies producing well P2 and reports oil 18 barrels/day and water 7 barrels/day for a simulated test. The latest P3 record requested by the coordinator is missing. Training lead Avery approves this paper exercise and each writer corrects their own note. No site entry, measurement, regulatory filing, equipment operation, isolation or restart is authorized.",
+    "taskA": {
+      "title": "Track A · Drilling record",
+      "instruction": "Ask the authorized drilling lead for the missing N2 circulation hour. Explain why P2 production cannot fill that gap; do not infer circulation status or operate equipment."
+    },
+    "taskB": {
+      "title": "Track B · Producing well",
+      "instruction": "Preserve the P2 oil and water rates separately and ask the authorized production lead for the missing P3 record. Do not transfer P2 rates to P3 or authorize any well action."
+    },
+    "rubricTitle": "Review the paper handoff",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common and selected-track checks.",
+    "rubricItems": [
+      "Common: Address Avery; cite W-10 and selected O*NET task; distinguish D-72/N2 and P-72/P2; calculate 18 plus 7 as 25 combined barrels/day, not oil alone; identify the missing N2 hour and absent P3 record.",
+      "Common: Avery approves only the paper exercise and the writer corrects their note; no invented readings, signed form, site entry, measurement or equipment action is authorized.",
+      "Track A: Ask the authorized drilling lead for N2’s missing hour; do not use P2 production to fill it.",
+      "Track B: Preserve P2 oil and water separately and ask the authorized production lead for P3; do not transfer P2 values to P3."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Avery, W-10 shows well and separate oil and water fields; O*NET describes derrick operators monitoring drilling-fluid equipment. D-72 is the N2 drilling log with the last hour blank; P-72 is P2's simulated production note. Its 18 oil plus 7 water is 25 combined barrels/day, not oil alone. P3's latest record is absent. Please ask the authorized drilling lead for N2's missing hour; P2 production cannot fill it. You approve this paper exercise and I correct my note. I will not invent readings, file a form or operate equipment. No site entry, measurement, isolation or restart is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Avery, W-10 separates oil and water reporting and O*NET describes wellhead pumpers gauging production. P-72 is the simulated P2 note: 18 barrels/day oil and 7 water, or 25 combined barrels/day, not 25 oil. D-72 is N2's drilling log and its last hour is blank. The requested P3 record is absent; please ask the authorized production lead for it rather than using P2's values. You approve this paper exercise and I correct my note. No filing, measurement or well action is authorized. No site entry, measurement, isolation or restart is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Derrick Operators",
+        "href": "/en/career/jobs/derrick-operators-oil-and-gas"
+      },
+      {
+        "label": "Wellhead Pumpers",
+        "href": "/en/career/jobs/wellhead-pumpers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "May 2025 OEWS employee medians were $58,620 for derrick operators and $69,960 for wellhead pumpers, a difference of $11,340. Their distributions overlap and do not predict an individual offer."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting wages?",
+      "answer": "No. The percentiles cover national employee rates at different experience levels. Ask for the actual starting rate and paid hours."
+    },
+    {
+      "id": "3",
+      "question": "Do OEWS wages include overtime and benefits?",
+      "answer": "OEWS excludes overtime pay, shift differentials, employer benefits and self-employed earnings, although some commissions and production bonuses are included. Compare variable compensation separately."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare pay and progression?",
+      "answer": "Compare same-area similar-level offers by guaranteed hourly base times paid hours and weeks or written salary; separate overtime, conditional bonuses, travel, lodging, benefits and training costs. Ask how grade and experience affect pay and whether derrick work includes supervised circulation responsibilities or pumper work includes production-record review rather than only repetitive support tasks. Additional responsibility does not guarantee higher pay."
+    },
+    {
+      "id": "5",
+      "question": "Can a production record fill a drilling-log gap?",
+      "answer": "No. A P2 production figure does not establish the missing N2 drilling hour or a P3 reading. Ask the authorized lead for the relevant source rather than guessing."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace either occupation in 2026?",
+      "answer": "O*NET lists spreadsheet software for derrick operators and describes mud reports. If the employer permits, a worker can organize reported readings in a spreadsheet and an AI assistant might draft a summary; a person must compare it with the original source. AI cannot inspect missing well conditions or authorize equipment action; this hypothetical workflow does not establish universal adoption."
+    },
+    {
+      "id": "7",
+      "question": "Are Texas and North Dakota well permits worker licenses?",
+      "answer": "The cited Texas organization filing and North Dakota drilling permit concern covered organizations or well operations, not a universal personal license for these jobs. Verify the actual assignment and site."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "sources",
+      "title": "Occupational, regulatory and state sources",
+      "links": [
+        {
+          "label": "Derrick tasks",
+          "href": "https://www.onetonline.org/link/details/47-5011.00"
+        },
+        {
+          "label": "Wellhead pumper tasks",
+          "href": "https://www.onetonline.org/link/details/53-7073.00"
+        },
+        {
+          "label": "Texas W-10 oil well status form",
+          "href": "https://www.rrc.texas.gov/media/hynfvu2y/w-10p.pdf#page=1"
+        },
+        {
+          "label": "OSHA drilling fluid",
+          "href": "https://www.osha.gov/etools/oil-and-gas/drilling/drilling-ahead"
+        },
+        {
+          "label": "OSHA well servicing",
+          "href": "https://www.osha.gov/etools/oil-and-gas/servicing"
+        },
+        {
+          "label": "OSHA Outreach",
+          "href": "https://www.osha.gov/training/outreach"
+        },
+        {
+          "label": "IADC WellSharp",
+          "href": "https://iadc.org/accreditation/wellsharp/"
+        },
+        {
+          "label": "BLS oil and gas workers",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/oil-and-gas-workers.htm"
+        },
+        {
+          "label": "BLS occupational projections and characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "Texas organization report",
+          "href": "https://www.rrc.texas.gov/oil-and-gas/requirements-and-responsibilities/summary-of-requirements/"
+        },
+        {
+          "label": "North Dakota well permits",
+          "href": "https://www.dmr.nd.gov/dmr/oilgas/wellpermitting"
+        },
+        {
+          "label": "Derrick wages",
+          "href": "https://www.onetonline.org/link/localwages/47-5011.00"
+        },
+        {
+          "label": "Wellhead wages",
+          "href": "https://www.onetonline.org/link/localwages/53-7073.00"
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    }
+  ]
+}

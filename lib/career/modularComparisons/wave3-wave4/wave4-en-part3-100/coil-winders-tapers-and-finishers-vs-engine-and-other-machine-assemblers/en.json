@@ -1,0 +1,562 @@
+{
+  "pairId": "coil-winders-tapers-and-finishers-vs-engine-and-other-machine-assemblers",
+  "locale": "en",
+  "title": "Coil Winders, Tapers, and Finishers vs. Engine and Other Machine Assemblers: Which Production Work Fits You?",
+  "shortTitle": "Coil Winders vs. Machine Assemblers",
+  "description": "Compare coil production with engine and machine assembly: work products, tools, pay, training, and a safe paper-only exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Picture the wire coil inside a motor, then picture the larger machine that may depend on a finished component. A coil winder focuses on producing or finishing the coil; an engine or machine assembler works on fitting components into a machine or subassembly. Both read specifications and deal with quality, but the object on the bench and the decisions attached to it differ. Choose the coil route if careful work with wire, insulation, and component specifications appeals to you. Consider machine assembly if you want to follow parts and drawings across a larger mechanical product. Neither title guarantees one particular employer, shift, or level of authority.",
+    "roleA": {
+      "badgeTitle": "Coil winders, tapers, and finishers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Reported titles include coil winder, armature winder, motor winder, and coil finisher.",
+      "keywords": "Wire coils, insulation, winding records, component specifications"
+    },
+    "roleB": {
+      "badgeTitle": "Engine and other machine assemblers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Reported titles include engine assembler, machine assembler, mechanical assembler, and fitter.",
+      "keywords": "Assembly drawings, parts lists, clearances, machine components"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the actual job",
+    "interviewBoundaryQuestions": [
+      "For the coil role, which specifications and records will a new hire read, and who resolves a mismatch before the component moves on?",
+      "For the assembly role, which machine or subassembly will a new hire work on, and who decides whether a mismatched part can be used?"
+    ],
+    "riasecBoundaryNote": "The three-letter labels show the top three dimensions in the site's interest vectors. The separate interest code for each occupation is RC. Interest is a starting point for exploration, not evidence of skill, qualification, or hiring suitability."
+  },
+  "topology": {
+    "title": "From an order to a quality handoff",
+    "summary": "These are two ways to understand production work, not a claim that every employer assigns the same person every step.",
+    "ariaLabel": "Three stages for coil production and three stages for machine assembly, connected by specifications and a quality handoff.",
+    "leftZoneTitle": "Coil production",
+    "leftSteps": [
+      {
+        "title": "Read the component order",
+        "detail": "Identify the specified wire, insulation, and component. Clarify missing information before treating a record as complete."
+      },
+      {
+        "title": "Make or finish the coil",
+        "detail": "The job can involve winding equipment and hand tools. The actual method and training depend on the employer's product."
+      },
+      {
+        "title": "Document the component",
+        "detail": "Record the relevant work and send an unresolved specification question to the person responsible for review."
+      }
+    ],
+    "centerZoneTitle": "Shared information",
+    "upperBridge": {
+      "title": "Specification",
+      "line1": "A drawing or work order identifies the intended product.",
+      "line2": "A difference between documents is a question, not permission to improvise."
+    },
+    "lowerBridge": {
+      "title": "Quality handoff",
+      "line1": "The receiving team needs a traceable record.",
+      "line2": "The designated reviewer decides how a discrepancy is resolved."
+    },
+    "rightZoneTitle": "Machine assembly",
+    "rightSteps": [
+      {
+        "title": "Read the drawing and parts list",
+        "detail": "Identify the machine, components, and revision of the assembly instructions that apply to the work."
+      },
+      {
+        "title": "Fit the machine together",
+        "detail": "The occupation includes aligning parts, checking clearances, and using measurement tools as directed by the job."
+      },
+      {
+        "title": "Record and hand off",
+        "detail": "Document what is known, flag a missing or inconsistent part, and follow the employer's review and release process."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What changes between the two jobs?",
+    "summary": "The first five rows compare the work itself; expand three more for training, work conditions, and career tradeoffs.",
+    "roleAColumn": "Coil winders, tapers, and finishers",
+    "roleBColumn": "Engine and other machine assemblers",
+    "expandButtonLabel": "Show three more differences",
+    "collapseButtonLabel": "Hide three differences",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Work product",
+        "roleA": "A wound or finished coil for an electrical component or piece of equipment. The work order and coil specification define what the component is supposed to be.",
+        "roleB": "An assembled or rebuilt engine, machine, or subassembly. A drawing and parts list connect the individual components to the larger product.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tasks",
+        "dimension": "Task focus",
+        "roleA": "Read the order, identify materials, and perform the assigned winding or finishing work. A record may accompany the component through a quality handoff.",
+        "roleB": "Interpret assembly instructions, identify and check parts, align components, and verify clearances. The job may also include inspection of completed products.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Wire, insulation, coils, winding machines, pliers, and wire scrapers appear in O*NET's occupation description. Tool access and instruction belong to the employer.",
+        "roleB": "Drawings, stock lists, calipers, gauges, micrometers, hand tools, and lifting equipment can be relevant. The actual equipment depends on the machine and assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Products and employers",
+        "roleA": "Explore manufacturers of electrical components and equipment. A coil can serve products such as transformers, generators, motors, or control equipment.",
+        "roleB": "Explore employers building or rebuilding engines and machinery used in construction, extraction, textiles, or paper manufacturing. Product lines and customer demand differ.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Discrepancies and approval",
+        "roleA": "A worker can identify a conflict between a coil specification and a work order, record the discrepancy, and route it for a decision. The title alone does not grant authority to change the specification.",
+        "roleB": "A worker can flag a parts-list or drawing conflict and identify which assembly record is affected. A designated reviewer, not the job title by itself, decides the permitted disposition.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and entry",
+        "roleA": "Compare the posted education requirement with the employer's paid training, instruction on documentation, and progression from introductory work to independently assigned tasks.",
+        "roleB": "Compare the posted requirement with training in reading drawings, recognizing parts, and recording discrepancies. A degree is not a substitute for knowing what the specific opening requires.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and deal breakers",
+        "roleA": "Production work can involve repeated attention to small materials and a defined pace. Ask about standing or sitting, hand demands, protective equipment, shift schedules, and breaks before accepting.",
+        "roleB": "Machine assembly can involve larger components, alignment, lifting aids, and shop conditions. Ask about physical demands, noise, shift patterns, travel, and how work is divided across a crew.",
+        "defaultVisible": false
+      },
+      {
+        "id": "tradeoffs",
+        "dimension": "Growth and friction",
+        "roleA": "If repeated component work drains you, ask whether the role offers training in reading specifications, quality records, or other authorized tasks rather than promising a change later.",
+        "roleB": "If unclear instructions or coordinating around missing parts frustrates you, ask how the shop resolves discrepancies and whether a new hire can learn more than one assembly stage.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One paper record, two different handoffs",
+    "summary": "The following is a simulated document review involving a motor-related component and a machine assembly record. It is not a report of an actual factory event.",
+    "triggerLabel": "Paper discrepancy: ",
+    "triggerBody": "A coil specification lists component C-14, while a simulated machine parts list refers to C-41. The winding record identifies C-14. No document in the exercise establishes that the identifiers are interchangeable. Both roles can describe the conflict; neither may approve a substitution merely because the parts appear related.",
+    "triggerCaveat": "The U.S. Department of Energy's motor guidance discusses motor records in a repair context. It supplies background for recording motor information, not evidence that this simulated manufacturing event occurred or that a particular motor has a particular condition.",
+    "rows": [
+      {
+        "stage": "Component record",
+        "roleLabel": "Coil track",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated coil specification and winding record both say C-14.",
+        "openGaps": "The parts list says C-41; equivalence and the controlling revision are not established.",
+        "actionAndApproval": "Prepare a paper discrepancy note and send it to the designated simulated reviewer. Do not change the identifier or approve the component."
+      },
+      {
+        "stage": "Assembly record",
+        "roleLabel": "Machine assembly track",
+        "tone": "roleB",
+        "verifiedFacts": "The simulated parts list says C-41; the component record says C-14.",
+        "openGaps": "The record does not establish which document controls or whether either identifier is correct.",
+        "actionAndApproval": "Identify the affected assembly record and request a review of both document revisions. Do not accept a substitution on your own authority."
+      },
+      {
+        "stage": "Review and release",
+        "roleLabel": "Designated reviewer and coordinator",
+        "tone": "roleB",
+        "verifiedFacts": "The two identifiers disagree in the simulated documents.",
+        "openGaps": "A review decision and a traceable corrected record are missing.",
+        "actionAndApproval": "The simulated reviewer returns the record if the discrepancy remains unresolved, or approves a documented resolution after checking the controlling information. Only after simulated approval does an authorized coordinator send the updated record to the receiving team."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the paper handoff complete?",
+    "recoveryAcceptanceCriteria": "The reviewer identifies the controlling document and revision, records the disposition and approval, and confirms that the corrected identifier appears consistently in the documents being handed off. The coordinator sends that approved version and records the recipient. This is a document-release condition, not permission to operate or work on equipment.",
+    "defenseLayerNote": "In a real workplace, the applicable instructions and named authority determine who can review, approve, and release a record. The example assigns those roles only for the simulation."
+  },
+  "payAndCerts": {
+    "title": "Pay, credentials, and the offer",
+    "summary": "National wage distributions help frame a search; the written offer and the actual duties decide what a particular job pays and requires.",
+    "salaryHeading": "Read the wage numbers before comparing offers",
+    "salaryBody": "For 2025, U.S. Bureau of Labor Statistics Occupational Employment and Wage Statistics estimates reported by O*NET give annual wage percentiles at the 10th, 25th, 50th, 75th, and 90th percentiles of $37,540, $42,050, $48,220, $58,770, and $63,300 for coil winders, tapers, and finishers (SOC 51-2021), and $38,500, $45,230, $53,710, $74,920, and $77,750 for engine and other machine assemblers (SOC 51-2031). These are separate occupation categories, for the same national market and year, in annual U.S. dollars. The machine assembler median exceeds the coil median by $5,490, yet the coil 75th percentile ($58,770) is above that assembler median, so the groups overlap. Their medians differ by $5,490, but that difference is not a prediction for two local entry-level offers. The distributions include different employers and experience levels. OEWS measures wages for covered wage and salary employees, not the self-employed; annual estimates do not represent a complete benefits package or overtime premiums.\n\nAn offer may state an hourly base rate, with overtime, shift premiums, bonuses, or other payments described separately. The availability and calculation of those items depend on the written terms and applicable rules. For coil work, examine whether paid time includes learning the specification and record process. For machine assembly, examine whether training includes drawings, parts identification, and the employer's quality process. Neither the national percentile nor a job title establishes a guaranteed raise or a fixed ratio between base and variable pay.\n\nFor two offers in the same area and at a comparable level, compare guaranteed hours and base rate first, then calculate separately any conditional shift premium, overtime, bonus, paid training, and benefits. Check the schedule, commute, deductions, probation terms, and whether a premium applies to every hour or only a particular shift. Do not turn an optional overtime schedule into guaranteed annual earnings. Ask for the written rate, review dates, and conditions for any progression before deciding. For a five-year cash-flow comparison, estimate each year’s paid hours times the written or explicitly assumed rate, subtract personal tuition, fees, tools and commuting costs, and total the annual amounts; keep unknown raises or gaps visible rather than inventing them.",
+    "certs": [
+      {
+        "name": "Texas electrician licensing and the manufacturing exemption",
+        "officialScope": "Texas identifies a state electrician-license exemption for authorized employees of electrical equipment manufacturers who perform electrical work.",
+        "workplaceBoundary": "The exemption is tied to that employer and authorization; it is not a blanket exemption for all machine assemblers. Local requirements may also apply. A role involving non-exempt electrical work can require a license.",
+        "verificationTips": "Read the TDLR exemptions page and check the actual employer, work, authorization, and local requirements.",
+        "officialLinks": [
+          {
+            "label": "Texas TDLR: electrician licensing exemptions",
+            "href": "https://www.tdlr.texas.gov/electricians/exemptions.htm"
+          }
+        ]
+      },
+      {
+        "name": "California electronic and appliance repair dealer registration",
+        "officialScope": "California's Bureau of Household Goods and Services regulates covered electronic and appliance repair dealers, including specified equipment used for personal, family or home-office purposes.",
+        "workplaceBoundary": "This concerns specified consumer repair businesses; it does not automatically cover an industrial motor repair, a manufacturing plant or every employee.",
+        "verificationTips": "If considering a repair business, check the business activity and current registration requirements with BHGS.",
+        "officialLinks": [
+          {
+            "label": "California BHGS: electronic and appliance repair",
+            "href": "https://bhgs.dca.ca.gov/consumers/ear.shtml"
+          }
+        ]
+      },
+      {
+        "name": "Employer training and skill credentials",
+        "officialScope": "A training certificate or employer skills assessment can document learning; its value depends on the program and the hiring employer.",
+        "workplaceBoundary": "Do not treat a certificate of attendance as a state license, an employer appointment, or permission to approve a change.",
+        "verificationTips": "Ask who issues the credential, what was assessed, whether it expires, and whether the target employer recognizes it."
+      }
+    ],
+    "interviewChecklistTitle": "Before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay and schedule",
+        "question": "What are the guaranteed hours, base rate, shift premium, overtime rules, and paid training terms?"
+      },
+      {
+        "label": "Learning",
+        "question": "Which documents and product stages will I learn in the first few months, and how is progress reviewed?"
+      },
+      {
+        "label": "Responsibility",
+        "question": "Who resolves a specification or parts mismatch, and how does a new hire report it?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Optional paper-only portfolio",
+    "title": "Four weeks to explore each track",
+    "summary": "Both tracks have public occupation descriptions and document-based tasks that can be explored safely on paper, so this option is enabled. Choose either track or compare both. Use your own clearly labeled examples and public descriptions. Do not energize, wire, disassemble, assemble, operate, or test equipment. These exercises do not certify a skill or guarantee a job.",
+    "tracks": [
+      {
+        "id": "coil",
+        "title": "Coil production track",
+        "badge": "Four distinct paper deliverables",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read https://www.onetonline.org/link/summary/51-2021.00 and make a source-linked task map for three actual coil-occupation tasks, including wire, insulation and a production record. Check that each task is in the profile and identify the exact employer and specification as unknown. Do not perform any task."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the description and Figure 2 and the accompanying description in https://patents.google.com/patent/US20190006901A1/en. Create a component relationship card for the depicted coil 112, stator tooth 114 and motor housing 102. Include a cited source passage for each and distinguish the published design from the motor in the five-minute exercise. Write no manufacturing steps."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the abstract at https://patents.google.com/patent/US5209414A/en and coil tasks at https://www.onetonline.org/link/summary/51-2021.00. Prepare a paper component-order intake record: identify the source wire and winding spool, mark wire size and the real work-order revision unknown, and state which question needs review. Check that the record separates the published design from a simulated order and does not prescribe winding."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the production-record task in https://www.onetonline.org/link/summary/51-2021.00 and this simulated shift: 12 component records were assigned, 8 completed and 2 returned for correction. Produce a one-page shift reconciliation showing 2 still open (12 minus 8 minus 2), the three categories and a question for the next reviewer. Label the counts simulated; they are records, not evidence that physical coils were produced."
+          }
+        ]
+      },
+      {
+        "id": "machine",
+        "title": "Engine and machine assembly track",
+        "badge": "Four distinct paper deliverables",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read https://www.onetonline.org/link/summary/51-2031.00 and make a source-linked role map connecting three listed assembly tasks to drawings, parts and inspections. Check that every task appears in the profile and distinguish an occupational description from an instruction or workplace authorization."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the description and Figure 2 and the accompanying description in https://patents.google.com/patent/US20190006901A1/en. Create an assembly-context diagram identifying housing 102, stator assembly 104 and rotor assembly 108, citing the description. Mark the diagram as a historical design separate from the five-minute exercise and do not write assembly or operating steps."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read https://patents.google.com/patent/US5209414A/en and the machine assembler tasks at https://www.onetonline.org/link/summary/51-2031.00. Prepare a paper assembly-parts intake sheet identifying the source-described servo motor, spool and wire-feed mechanism; leave the actual drawing revision and acceptance status unknown. Cite each source and identify the reviewer question without giving assembly steps."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the drawing and parts-verification tasks in https://www.onetonline.org/link/summary/51-2031.00 and this simulated assembly record: 5 parts entries were assigned, 3 verified on paper and 1 returned for missing revision. Write a review-status summary showing 1 still open (5 minus 3 minus 1), identify the missing-revision question and name the simulated reviewer. Label all counts simulated; no part has been physically checked or accepted."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Select the questions you want to investigate. Skills and conditions are separate lists, not a score or a hiring prediction.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "coil-documents",
+        "track": "roleA",
+        "label": "Read a coil work order",
+        "summary": "Practice finding a component identifier, material, and revision in a paper example.",
+        "interviewQuestions": [
+          "What documents will a new coil worker be trained to read?"
+        ]
+      },
+      {
+        "id": "assembly-documents",
+        "track": "roleB",
+        "label": "Follow a parts list",
+        "summary": "Trace a part from a list to the relevant assembly record without assuming an undocumented substitution.",
+        "interviewQuestions": [
+          "How does a new assembler learn the drawing and parts-list system?"
+        ]
+      },
+      {
+        "id": "quality",
+        "label": "Write a clear discrepancy",
+        "summary": "Describe what disagrees, where it appears, and what remains undecided.",
+        "interviewQuestions": [
+          "Who reviews a discrepancy, and how is the decision recorded?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "physical",
+        "label": "Physical demands",
+        "summary": "Compare the stated standing, sitting, hand-use, lifting, and protective-equipment requirements with your needs.",
+        "interviewQuestions": [
+          "What are the physical requirements of this specific station?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Shift and travel",
+        "summary": "Check the actual schedule, overtime expectations, and any travel before relying on a job title.",
+        "interviewQuestions": [
+          "What shift is being offered, and how much notice is given for schedule changes?"
+        ]
+      },
+      {
+        "id": "training",
+        "label": "Paid learning and progression",
+        "summary": "Look for a named trainer, paid learning time, and a review process rather than an unspecified promise of advancement.",
+        "interviewQuestions": [
+          "What will I learn first, who trains me, and when is progress reviewed?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What product and station would this opening cover?",
+      "Who can clarify an instruction or approve a change?",
+      "Which parts of training are paid?"
+    ],
+    "crossTrackNote": "A person can enjoy both types of work. Compare the actual product, training, and conditions rather than using one checklist answer as a verdict.",
+    "offlinePrintHint": "Print or copy the questions you want to take to an interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: read an engine-generator parts list",
+    "summary": "Choose one track and analyze the public patent on paper; do not touch or operate equipment.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "U.S. patent US6230670B1: engine generator",
+        "href": "https://patents.google.com/patent/US6230670B1/en",
+        "note": "Figure 1 and the list beneath its description identify the illustrated parts and counts. This historical patent is a design, not a current work order."
+      },
+      {
+        "label": "DOE motor guide",
+        "href": "https://www.energy.gov/sites/default/files/2014/04/f15/amo_motors_handbook_web.pdf#page=57",
+        "note": "PDF page 57 describes motor history and winding information for repair, not this patent’s manufacturing specifications."
+      }
+    ],
+    "factSummaryHeading": "Paper record: ",
+    "factSummarySegments": [
+      {
+        "text": "Patent US6230670B1 Figure 1 and its parts list describe an engine generator. The list assigns C to one stationary generator coil, H to one engine rotor, I to six cylinders and K to six pistons. The patent does not supply a real employer’s work order or approval for this exercise."
+      },
+      {
+        "text": "DOE page 57 explains that, in motor repair, records can include winding turns, slot patterns and wire size. It does not establish those values for the patented coil. Simulated A passes a source note to B, who adds an assembly note; a reviewer may return or approve the request and a coordinator sends it only after approval."
+      }
+    ],
+    "taskA": {
+      "title": "Coil track",
+      "instruction": "Identify patent part C and its count. From DOE name two winding fields that remain unprovided for that part; hand the note to B without inventing values."
+    },
+    "taskB": {
+      "title": "Machine assembly track",
+      "instruction": "Receive A’s note. Compare the patent counts for I and K and identify H; send the combined note to the reviewer without assuming physical acceptance."
+    },
+    "rubricTitle": "Review your response",
+    "rubricHeading": "Paper checklist",
+    "rubricPassRule": "Check both common items and both items for your track.",
+    "rubricItems": [
+      "Common: Distinguish the patent design and DOE repair context from an actual work order or approval.",
+      "Common: Keep missing specifications unknown; reviewer returns or approves the paper request and coordinator sends only after approval.",
+      "Track A: Identify C as one stationary generator coil and name two DOE winding fields without inventing values for C.",
+      "Track A: Send the component note to B, without approving the coil.",
+      "Track B: Identify H as one rotor and compare I and K as six cylinders and six pistons.",
+      "Track B: Preserve A’s note and submit the combined paper request for review, without accepting the assembly."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "The patent’s Figure 1 list identifies C as one stationary generator coil. DOE discusses winding turns, slot patterns and wire size in motor repair, but supplies no such values for this patent part. I send that missing-information note to B without approving the coil. The historical design and repair guide are not a work order or actual approval; the reviewer may return or approve this paper request and the coordinator sends it only after approval.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "I retain A’s note identifying C as one stationary generator coil and the winding fields DOE describes for motor repair; those values remain unknown for the patent coil. The patent lists H as one engine rotor, I as six cylinders and K as six pistons: the two counts match. This is a historical design, not proof of an actual assembly or approval; the missing specifications remain unknown. I submit both notes to the reviewer, who may return or approve the paper request. The coordinator sends it only after approval."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use the tool that answers your current question; you do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Start with work interests",
+        "description": "Explore the activities that interest you before selecting a direction.",
+        "purposeHint": "Useful when you have not narrowed your options.",
+        "ctaLabel": "Explore Holland interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Consider work style and conditions",
+        "description": "Reflect on work activities, ways of working, and conditions.",
+        "purposeHint": "Useful when the daily conditions matter to your choice.",
+        "ctaLabel": "Explore career planning",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two careers",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put two other occupations side by side.",
+        "purposeHint": "Useful when you have another pair in mind.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Personal notes",
+        "tone": "accent",
+        "title": "Record your next questions",
+        "description": "Organize the questions and actions you want to take to an interview.",
+        "purposeHint": "Useful when you are ready to follow up.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Explore each occupation",
+    "profileLinks": [
+      {
+        "label": "Coil winders, tapers, and finishers",
+        "href": "/en/career/jobs/coil-winders-tapers-and-finishers"
+      },
+      {
+        "label": "Engine and other machine assemblers",
+        "href": "/en/career/jobs/engine-and-other-machine-assemblers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the practical difference between the two jobs?",
+      "answer": "Coil work centers on a wound electrical component; machine assembly centers on bringing parts together into an engine, machine, or subassembly. The distinction helps you compare the product and documents, but a posting may assign duties differently. Read the actual work order or job description and ask what a new hire will produce."
+    },
+    {
+      "id": "entry",
+      "question": "Can I enter either occupation without a college degree?",
+      "answer": "A particular opening may accept applicants without a college degree, but requirements belong to the employer and the actual work. Compare paid training, the ability to read instructions, the physical requirements, and the route to additional duties. A short paper portfolio can show how you think about records; it cannot demonstrate hands-on competence."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare pay and advancement?",
+      "answer": "Start with guaranteed hourly pay and hours, then separate any shift premium, overtime, bonus, and paid training; the written offer controls the terms. For progression, ask whether the employer includes coil specification and quality-record responsibilities or machine drawing and assembly responsibilities in its job levels and reviews. Avoid an opening that promises growth but cannot explain whether you will learn the core product and quality handoff. Compare offers in the same city and at a similar level using base pay, guaranteed hours, conditional premiums, benefits, schedule, and commute; do not count optional overtime as guaranteed income."
+    },
+    {
+      "id": "license",
+      "question": "Do I need an electrician license?",
+      "answer": "A coil or machine assembly title alone does not answer that question. In Texas, the state exemption described for manufacturing covers authorized employees of electrical equipment manufacturers performing electrical work; it does not cover every machine assembly job, and local rules may matter. California's electronic and appliance repair rules concern covered repair businesses, not a blanket personal credential for both occupations. Check the actual work and jurisdiction."
+    },
+    {
+      "id": "automation-2026",
+      "question": "What can automation or AI change in 2026?",
+      "answer": "A software tool can help organize a parts list or flag a difference between two identifiers, but a flagged match is not an approved engineering decision. A person must check the source documents, resolve missing context, and follow the employer's authorization for disposition and release. This example does not establish a replacement rate or predict staffing at a particular plant."
+    },
+    {
+      "id": "experience",
+      "question": "How can I compare the work before applying?",
+      "answer": "Use the paper exercise to compare the documents and handoffs, then use interviews to check the real station and training. The coil track emphasizes the component record; the assembly track emphasizes the parts list and larger assembly record. The exercise measures neither manual skill nor readiness to work on equipment."
+    },
+    {
+      "id": "switching",
+      "question": "Can experience in one role help me move to the other?",
+      "answer": "Document reading, identifying mismatches, and clear quality handoffs can be useful in both, but the products, tools, and employer training differ. Ask which prior experience the target employer accepts and which tasks require new instruction. Do not infer a license or approval authority from a previous job title."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "U.S. occupation tasks and wages",
+      "links": [
+        {
+          "label": "O*NET: Coil Winders, Tapers, and Finishers",
+          "href": "https://www.onetonline.org/link/summary/51-2021.00",
+          "note": "Occupation description, reported titles, and tasks."
+        },
+        {
+          "label": "O*NET: Engine and Other Machine Assemblers",
+          "href": "https://www.onetonline.org/link/summary/51-2031.00",
+          "note": "Occupation description, reported titles, and tasks."
+        },
+        {
+          "label": "O*NET: coil winder national wages",
+          "href": "https://www.onetonline.org/link/localwages/51-2021.00?st=US",
+          "note": "2025 BLS wage percentiles for SOC 51-2021."
+        },
+        {
+          "label": "O*NET: machine assembler national wages",
+          "href": "https://www.onetonline.org/link/localwages/51-2031.00?st=US",
+          "note": "2025 BLS wage percentiles for SOC 51-2031."
+        },
+        {
+          "label": "U.S. patent US6230670B1: engine generator",
+          "href": "https://patents.google.com/patent/US6230670B1/en",
+          "note": "Figure 1 and the nearby parts list identify a stationary coil, rotor, cylinders and pistons; historical design, not a job order."
+        },
+        {
+          "label": "DOE motor guide",
+          "href": "https://www.energy.gov/sites/default/files/2014/04/f15/amo_motors_handbook_web.pdf#page=57",
+          "note": "PDF page 57: motor repair history and winding records; not specifications for the patent design."
+        }
+      ]
+    },
+    {
+      "id": "state",
+      "title": "State-specific boundaries",
+      "links": [
+        {
+          "label": "Texas TDLR: exemptions to electrician licensing",
+          "href": "https://www.tdlr.texas.gov/electricians/exemptions.htm",
+          "note": "Manufacturing exemption for authorized employees of electrical equipment manufacturers."
+        },
+        {
+          "label": "California BHGS: electronic and appliance repair",
+          "href": "https://bhgs.dca.ca.gov/consumers/ear.shtml",
+          "note": "Covered repair dealer registration context."
+        }
+      ]
+    }
+  ]
+}

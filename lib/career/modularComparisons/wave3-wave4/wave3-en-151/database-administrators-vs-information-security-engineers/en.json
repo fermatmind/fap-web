@@ -1,0 +1,599 @@
+{
+  "pairId": "database-administrators-vs-information-security-engineers",
+  "locale": "en",
+  "title": "Database Administrators vs. Information Security Engineers: Is the Warehouse Ready to Come Back?",
+  "shortTitle": "Database Administrators vs. Information Security Engineers",
+  "description": "Compare database administrators and information security engineers in the United States, including daily decisions, wages, entry routes and a short paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A finance warehouse returns in time for the morning report. Its release packet still has one required assurance item from an older design. The database administrator explains whether the service met the documented recovery goals. The information security engineer checks whether the approved design has evidence good enough for the release decision. The first job can take you toward reliability, migrations and platform operations. The second can take you toward product security, enterprise design review or evaluating supplier controls. The work overlaps when a change has to be safe and recoverable. Decide which evidence you want to own when the release meeting starts.",
+    "roleA": {
+      "badgeTitle": "Database Administrators",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Database Administrator, Database Analyst",
+      "keywords": "Database recovery, change review, data integrity, capacity and performance"
+    },
+    "roleB": {
+      "badgeTitle": "Information Security Engineers",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Security Engineer, Infrastructure Security Engineer",
+      "keywords": "Control design, assurance evidence, risk exceptions, release review"
+    },
+    "interviewBoundaryTitle": "Two questions that expose the real assignment",
+    "interviewBoundaryQuestions": [
+      "Who owns the observation that the warehouse reconciles against its source, and what is outside the DBA’s responsibility?",
+      "What is one requirement I would have to defend to a release board, and who owns a decision about residual risk?"
+    ],
+    "riasecBoundaryNote": "The badges rank the first three activity interests in FermatMind’s occupational RIASEC vector. The separate occupational short codes are CI and CIR, respectively. Holland describes interests in activities. Aptitude, credentials and hiring decisions each need their own evidence."
+  },
+  "topology": {
+    "title": "How the work moves between teams",
+    "summary": "Start with a reporting warehouse release decision. Follow the evidence each team receives, what it checks and what it can hand over. Someone who likes the inputs to both jobs can use the final sign-off question to identify which responsibility they want.",
+    "ariaLabel": "Three work stages for each occupation and two directions of handoff",
+    "leftZoneTitle": "DBA",
+    "leftSteps": [
+      {
+        "title": "Read the recovery targets",
+        "detail": "Find the recovery time objective and the recovery point objective before reading the numbers. Each target has a business owner and a date."
+      },
+      {
+        "title": "Reconcile the service observations",
+        "detail": "Compare data freshness and application checks with the expected PostgreSQL state. Identify checks someone else supplies."
+      },
+      {
+        "title": "Submit the findings",
+        "detail": "State what passed as recorded and route the gap to the service owner. The change advisory board may need a separate report on design risks."
+      }
+    ],
+    "centerZoneTitle": "Shared case",
+    "upperBridge": {
+      "title": "Operations evidence",
+      "line1": "Observed recovery time and data point",
+      "line2": "Design reviewer evaluates coverage"
+    },
+    "lowerBridge": {
+      "title": "Design disposition",
+      "line1": "Approved evidence and open exceptions",
+      "line2": "Service owner considers them with the recovery facts"
+    },
+    "rightZoneTitle": "Security engineer",
+    "rightSteps": [
+      {
+        "title": "Read the approved requirement",
+        "detail": "Translate the business request into a line in a control matrix and make the evidence requirement explicit."
+      },
+      {
+        "title": "Review the assurance evidence",
+        "detail": "Check the evidence identity, revision, coverage and approval. Map the assurance question to the NIST Cybersecurity Framework where useful."
+      },
+      {
+        "title": "Describe the decision gap",
+        "detail": "Separate accepted evidence from an open exception. Hand a precise recommendation to the risk owner and release coordinator."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would take home",
+    "summary": "Compare the two roles by output, assessment and the work environment you would have to accept. An employer can put related tasks in one job description, so the specific duty matters more than the title alone.",
+    "roleAColumn": "Database Administrators",
+    "roleBColumn": "Information Security Engineers",
+    "expandButtonLabel": "Show 3 more rows: Entry route, Quality checks, and Review authority",
+    "collapseButtonLabel": "Hide entry route, quality checks, and review authority",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core deliverable",
+        "roleA": "A usable database and a recovery or change record that explains what data state was observed, when it became available and which checks still depend on the application owner.",
+        "roleB": "A control requirement with named evidence and unresolved exceptions. The engineer explains what the design demonstrates across the stated scope. The risk owner retains authority to accept gaps or defer a release.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "A PostgreSQL or SQL Server database, the database activity report, the recovery evidence sheet and the change ticket. SQL Server Management Studio is one example of a console for SQL Server work. A surface-level count and a business reconciliation answer separate questions.",
+        "roleB": "A control matrix, a design decision record, assurance evidence and the change advisory board packet. The NIST Cybersecurity Framework provides outcomes to map against. Teams may use different systems to track the same requirement and its acceptance evidence.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Work environment and costs",
+        "roleA": "The cost can be an after-hours maintenance window followed by a handoff the next morning. Work may also include quiet periods of checking small discrepancies. Find out whether storage, cloud support and application teams join after hours and how that time is paid or recorded.",
+        "roleB": "A release review can create pressure to accept a nearly complete evidence packet because a delivery date is close. Ask whether a named owner handles the dispute, whether evidence reviews occur after hours and whether the role alternates project work with support handoffs.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and project cycles",
+        "roleA": "Enterprise IT, public agencies and hosted application providers offer different versions of the work. In a migration the emphasis may be version and compatibility evidence. On a long-lived service it can be health, capacity and continuity. New York State’s database specialist series makes the separation between assisting and leading explicit.",
+        "roleB": "Product security, enterprise platforms and government IT provide different assignments. An engineering review could cover a purchased service or an internal product update. CalHR’s Information Technology Specialist exam bulletin recognizes Information Security Engineering among several domains in the same state classification.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry route",
+        "roleA": "BLS describes a bachelor’s route for database administrators and architects. A support or junior data operations job can let you earn while collecting supervised evidence in reconciliation and incident handoffs. Compare the actual entry duties and credit requirements before counting on a direct jump into administration.",
+        "roleB": "Check the actual vacancy for a degree, equivalent experience or security assurance background. A paid systems support or controls-assurance job can give an entrant supervised exposure to design documentation. Keep vendor product familiarity separate from evaluating whether the design satisfies a business requirement.",
+        "defaultVisible": false
+      },
+      {
+        "id": "quality",
+        "dimension": "Quality checks",
+        "roleA": "A report saying a task completed is a weak promotion example. An evidence sheet that separates elapsed time, recoverable data state, integrity and application acceptance makes your contribution visible.",
+        "roleB": "A checklist of certificates and tools is thin evidence of design skill. A decision record that separates the approved requirement, the observed result and the owner of any gap gives a manager something concrete to review.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Review authority",
+        "roleA": "The service owner signs the service disposition. The authorized operations coordinator records that decision in the release packet.",
+        "roleB": "The risk owner reviews whether evidence for the current release meets the documented requirement, and the authorized release coordinator records the result.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The service recovered, but the evidence packet has a gap",
+    "summary": "A commercial reporting team has a single release packet. Its morning reconciliation looks healthy. The design owner still needs to know whether the available assurance evidence supports the updated warehouse. A signed business tolerance and a signed design requirement represent different decisions.",
+    "triggerLabel": "What the team sees: ",
+    "triggerBody": "A reviewer finds one report linked to a previous release. Because the report is complete and has a credible source, somebody suggests counting it toward the current version’s evidence.",
+    "triggerCaveat": "This warehouse example does all evaluation on paper. The service owner and risk owner each approve a distinct disposition. No exception rule is supplied for the three-area assurance requirement.",
+    "rows": [
+      {
+        "stage": "First evidence",
+        "roleLabel": "DBA",
+        "tone": "roleA",
+        "verifiedFacts": "The observed data point and elapsed time can be evaluated as a pair. A database reconciliation adds application context to a reported time.",
+        "openGaps": "The data observations do not settle whether the change has assurance evidence for the current release.",
+        "actionAndApproval": "The service owner signs the service disposition. The authorized operations coordinator records that decision in the release packet."
+      },
+      {
+        "stage": "Second evidence",
+        "roleLabel": "Security engineer",
+        "tone": "roleB",
+        "verifiedFacts": "A control requirement is useful if its evidence names the scope, release and review owner. Older evidence can explain the history and expose a missing current observation.",
+        "openGaps": "The assurance requirement remains unmet while coverage evidence belongs to the previous release.",
+        "actionAndApproval": "The risk owner reviews whether evidence for the current release meets the documented requirement, and the authorized release coordinator records the result."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the handoff complete",
+    "recoveryAcceptanceCriteria": "The release packet needs a recoverability record with both measurements and a separate assurance record with all required evidence for the current release. If the service passes one set of checks, preserve that result while the other owner decides. Label the decision by release version so later maintainers can see exactly which change it covered.",
+    "defenseLayerNote": "The CSF distinguishes data backup outcomes, verification of restoration assets and assignment of responsibilities. A change advisory board is an organization-specific review mechanism. Its title alone does not establish who may accept residual risk."
+  },
+  "tools": {
+    "title": "Choose your next career step",
+    "summary": "Choose the next action that answers your remaining question. Use the occupation profiles to check the full roles and revisit the matrix with a specific job in mind.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Compare your interests across six activity dimensions and see your three-letter code.",
+        "purposeHint": "Start here if you want a shortlist of activities to try in different jobs.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on activities, work style and conditions such as the schedules and coordination demands discussed above.",
+        "purposeHint": "Use this when you have job options and need to clarify how you want to work.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two more occupations side by side",
+        "description": "Check how the adjacent role changes which work output, training and employer context you would look for.",
+        "purposeHint": "Open this when an additional career belongs on your shortlist.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Record an interview plan",
+        "description": "Put your case notes, open questions and evidence together. Copy, export or print your notes when finished.",
+        "purposeHint": "Use this if you already have a job description or interview to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Database Administrators",
+        "href": "/en/career/jobs/database-administrators"
+      },
+      {
+        "label": "Information Security Engineers",
+        "href": "/en/career/jobs/information-security-engineers"
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "Pay, hiring and credentials",
+    "summary": "Use OEWS to frame the labor market and use the actual job description and offer to price the responsibility, hours and route into the work.",
+    "salaryHeading": "May 2025 employee wages and what an offer includes",
+    "salaryBody": "The DBA 75th percentile exceeds the median of the broader computer occupations series, while the two groups are close at the 25th percentile. The overlap is observable; pay specifically for security engineers remains unresolved. At the 10th, 25th, 50th, 75th and 90th percentiles, annual U.S. wages are $60,230 / $79,610 / $104,620 / $135,460 / $163,320 for the detailed Database Administrators row and $55,940 / $79,370 / $116,580 / $157,500 / $188,470 for the residual Computer Occupations, All Other row used for this title. The May 2025 OEWS survey covers wage and salary employees and reports straight-time gross wages. Overtime premiums, shift differentials and employer-paid benefits are outside these figures. California statewide medians in that order are $113,060 and $134,440. New York statewide medians are $105,900 and $116,990. Figures on the residual side describe the broader statewide groups as well. A title-level gap cannot be obtained by subtraction.\n\nOperations may pay a salary and an on-call allowance or eligible overtime. Security engineering may be banded by the employer’s technical ladder and can include a bonus or equity whose value depends on written terms. Separate guaranteed earnings from compensation tied to a vesting date, rating or release milestone.\n\nA full-time technical degree can add tuition and defer full-time earnings. An employed support or assurance route can provide pay while learning, but supervised exposure varies and may leave a qualification gap. Compare five-year earned cash, the cost net of grants, loan payments and the earliest realistic move into the engineering or administrator band. For written offers, line up the same city, duty level and paid time. Put guaranteed pay, scheduled premiums, bonuses and benefits on separate lines. Base your budget on the terms you can confirm and keep contingent terms visible.",
+    "certs": [
+      {
+        "name": "Oracle database certification",
+        "officialScope": "Oracle’s issuer paths establish knowledge of specified Oracle technology and distinguish credential levels. Select the active administration credential and required exam version based on the target job.",
+        "workplaceBoundary": "This is a vendor qualification. A database team assigns production work and approval authority through its own role and change policy.",
+        "verificationTips": "Read the job’s database engine and vendor credential language before paying for an exam. Ask whether the employer evaluates a recovery memo or supervised experience alongside the credential.",
+        "officialLinks": [
+          {
+            "label": "Oracle: certification levels and database paths",
+            "href": "https://www.oracle.com/education/certification/",
+            "note": "Oracle vendor-level credential guide. Check the issuer’s current platform and credential scope."
+          }
+        ]
+      },
+      {
+        "name": "ISC2 CISSP",
+        "officialScope": "ISC2 sets qualifying experience in at least two CISSP domains, with the issuer’s rules for documented experience and limited credit. It is a professional security credential with its own prerequisites.",
+        "workplaceBoundary": "Eligibility for certification and a job’s decision authority are separate. A credential can be a hiring signal where the job values the relevant security domains.",
+        "verificationTips": "Read the employer’s required-versus-preferred language and compare your actual qualifying duties with the issuer’s experience rules.",
+        "officialLinks": [
+          {
+            "label": "ISC2: CISSP experience requirements",
+            "href": "https://www.isc2.org/certifications/cissp/cissp-experience-requirements",
+            "note": "Certification experience profile and credit rules."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check the written terms against the work",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Core responsibility",
+        "question": "Who owns the observation that the warehouse reconciles against its source, and what is outside the DBA’s responsibility?"
+      },
+      {
+        "label": "First paid milestone",
+        "question": "When does supervised work begin, and which specific duty or appointment requirement controls advancement to this job?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks of paper work",
+    "title": "Build two kinds of work samples in 30 days",
+    "summary": "Pick a track and use the official references in the source list and your own short, made-up paper inputs. Each week should produce something a colleague can validate. The four artifacts should make a different part of the job observable.",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "Database Administrators",
+        "badge": "DBA",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Service dependency memo. Use the NIST SP 800-34 business impact section and draw a finance warehouse with four consumers. Supply one impact statement per consumer and justify the order in which the business would want access restored."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Observation dictionary. Read PostgreSQL monitoring documentation. Pick three fields from descriptions of views on paper. Explain the question each field can answer and one business assumption that cannot be read from the field."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Warehouse report reconciliation. Draw two paper ledgers with five totals each and one deliberate discrepancy. Show how the discrepancy affects a month-end decision and the owner who needs to assess it."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Operational sign-off note. Use the New York class standard and the NIST role boundary. Create a signed-style decision template that splits technical evidence, owner acceptance and review by finance. Ask someone to find all three in under one minute."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "Information Security Engineers",
+        "badge": "Security engineer",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Control mapping memo. Read the CSF 2.0 governance and data security outcomes. Produce a one-page matrix linking three named outcomes to example assurance artifacts and specific ownership on paper."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Design rationale. Use CSF roles and oversight outcomes and a paper choice between two reporting service designs. Deliver a decision record naming the business goal, two criteria, and who owns a gap after review."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Supplier evidence assessment. Read CSF’s supply chain risk management categories. Compare two public product documentation claims with a hypothetical buyer requirement. Mark each as evidence, incomplete evidence or marketing language with a concrete reason."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Risk exception brief. Use the CSF roles guidance and two paper assurance summaries. Prepare a review memo that names affected scope, age of evidence, what the next review needs and which role can decide whether to accept the exception."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Decide what to practice and what to ask",
+    "summary": "Pick skills you want to practice and working conditions you need to verify. Consider each separately before you narrow the shortlist.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "s0",
+        "label": "Read a recovery evidence packet",
+        "summary": "Write one observation for time, another for the data point and a third for application integrity.",
+        "interviewQuestions": [
+          "Who owns the observation that the warehouse reconciles against its source, and what is outside the DBA’s responsibility?"
+        ]
+      },
+      {
+        "id": "s1",
+        "label": "Tie evidence to a control version",
+        "summary": "Explain why a complete report from an older release might fail to answer a current assurance question.",
+        "interviewQuestions": [
+          "What is one requirement I would have to defend to a release board, and who owns a decision about residual risk?"
+        ]
+      },
+      {
+        "id": "s2",
+        "label": "Write a review decision",
+        "summary": "Draft a short decision request that distinguishes who recommends a change, who accepts the risk and who records the outcome.",
+        "interviewQuestions": [
+          "What artifact from this assignment can a new hire produce under supervision?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "c0",
+        "label": "Release calendar",
+        "summary": "Ask when evidence review and maintenance windows are scheduled, and whether reviews stay open when other teams leave.",
+        "interviewQuestions": [
+          "Who owns the next handoff if the issue arrives at shift change?"
+        ]
+      },
+      {
+        "id": "c1",
+        "label": "Incomplete evidence",
+        "summary": "Ask how a risk owner handles a delivery date when a requested artifact is missing.",
+        "interviewQuestions": [
+          "Who decides which team acts when the evidence is disputed?"
+        ]
+      },
+      {
+        "id": "c2",
+        "label": "Staffing model",
+        "summary": "Compare platform maintenance, design reviews and ongoing supplier oversight across the actual assignments in your shortlist.",
+        "interviewQuestions": [
+          "Which parts of this work continue at the same pace after the next project closes?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who owns the observation that the warehouse reconciles against its source, and what is outside the DBA’s responsibility?",
+      "What is one requirement I would have to defend to a release board, and who owns a decision about residual risk?"
+    ],
+    "crossTrackNote": "Bring a skill example and one work condition you need to verify to the interview. A person can enjoy the evidence work and prefer an employer with a different schedule or review process.",
+    "offlinePrintHint": "Print or copy the case, your evidence notes and the interview questions you want to carry into a hiring conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read a warehouse release packet",
+    "summary": "Choose one track and use five minutes to write a short recommendation from the paper packet. The NIST recovery outcomes give the public industry reference. Release numbers, timestamps, approval terms and personnel below form a standalone exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public material: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "NIST CSF 2.0 core",
+        "href": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf#page=24",
+        "note": "Appendix A, printed pp. 19–23. Read Improvement, Data Security and Incident Recovery Plan Execution for the separation of recovery and supporting assurance."
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "taskA": {
+      "title": "Write the recoverability note",
+      "instruction": "Identify release 8 and T5, give the two elapsed and point results with their thresholds, and name the service decision owner and recorder. Summarize assurance coverage without endorsing it."
+    },
+    "taskB": {
+      "title": "Write the assurance note",
+      "instruction": "Identify C6 and the current evidence count, show which packet item belongs to the prior release, and name the risk approver and release recorder. Include the observed recovery results."
+    },
+    "rubricTitle": "Check four items per track",
+    "rubricPassRule": "Choose one track. Pass both shared checks and the two checks on your selected track.",
+    "rubricItems": [
+      "Common: Identify the current release, calculate the elapsed time and data gap, and keep those observations separate from assurance.",
+      "Common: Count supported areas for the current release and identify the item that refers to an older release.",
+      "Track A: Evaluate both numbers against T5 and state the service recommendation.",
+      "Track A: Name Dom and Mei and distinguish acceptance from recording.",
+      "Track B: Apply C6 to the release 8 evidence count and flag the unmet requirement.",
+      "Track B: Name Ali and Tess and clarify who decides and records the outcome."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "For release 8, T5 allows 35 minutes elapsed and a 15-minute data gap. The observed 32 and nine minutes fall within the two limits. I would submit those results for service acceptance by Dom and have operations coordinator Mei record the outcome. Provenance and ownership are supported for release 8, giving two of three current assurance areas. The coverage item names release 7, which leaves an assurance decision for the design review lane.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Release 8 has two current evidence areas, provenance and ownership. The coverage report identifies release 7, so release 8 falls short of C6’s three-area requirement. I would put the gap before risk owner Ali, with Tess recording Ali’s decision. The separate recovery observation was 32 minutes elapsed, with a nine-minute data gap. Those times describe the service and leave the coverage requirement open. Request release 8 coverage evidence and have Tess record Ali’s decision about the still-unmet requirement.",
+    "factSummary": "At 06:00 local time the reporting warehouse becomes unavailable. Approved service target T5 sets 35 minutes elapsed and a maximum 15-minute gap at disruption. The data state represents 05:51 and the completed service observation is at 06:32.\n\nDesign brief C6 requires current-release assurance evidence for all three areas: provenance, coverage and ownership. For release 8, provenance and ownership are documented, but coverage evidence names release 7. Service owner Dom approves service disposition, recorded by operations coordinator Mei. Risk owner Ali approves the assurance decision, recorded by release coordinator Tess."
+  },
+  "faqs": [
+    {
+      "id": "q1",
+      "question": "How should I compare pay for database reliability and security design work?",
+      "answer": "Build separate lines for base pay, on-call coverage and cash or equity linked to a bonus plan. For leveling, ask which grade takes ownership of evidence for service acceptance or writes the assurance requirement. Check whether the opening includes reviewing current-release evidence, beyond forwarding tickets. Put comparable city and grade offers on the same first-year schedule. Record equity vesting, standby commitments and restrictions on conditional payments separately."
+    },
+    {
+      "id": "q2",
+      "question": "What next-level responsibility should I look for?",
+      "answer": "In administration, check whether the employer distinguishes stable service evidence from responsibility for a database fleet or for difficult recoverability decisions. In engineering, check whether the written ladder credits authoring requirements, assurance depth and review of larger scopes. The risk owner may be a separate person at every level. Leveling criteria are useful when the company can show what a reviewer expects to see."
+    },
+    {
+      "id": "q3",
+      "question": "Will change tickets help me advance?",
+      "answer": "They can when you get to explain what the attached evidence means. If your part ends at checking boxes or sending reminders, seek a work example in which you independently find a version mismatch or identify a missing reconciliation. Ask whether a lead reviews your analysis and lets you see how it affected the final decision."
+    },
+    {
+      "id": "q4",
+      "question": "How do I compare a salaried offer with one that emphasizes equity or standby pay?",
+      "answer": "Hold city, scope and comparable actual hours constant first. In the same pay period compare guaranteed wages, likely scheduled premiums under the written policy, and employer benefit contributions. Show separate equity cases based on vesting and cash value assumptions. In a risk-sensitive comparison, price an operations week disrupted by standby as well as the hours paid when somebody acts on a call."
+    },
+    {
+      "id": "q5",
+      "question": "Who signs off when the warehouse is healthy but design evidence is stale?",
+      "answer": "Use the authority named for each decision. A service owner can accept an observed data and time recovery result while the security engineer escalates stale evidence to the risk owner. Recording both results separately makes it clear which reviewer can close which part of a shared release."
+    },
+    {
+      "id": "q6",
+      "question": "Could AI help assemble the release evidence in 2026?",
+      "answer": "Microsoft’s SSMS documentation describes GitHub Copilot’s ability to answer database questions. Microsoft also documents Security Copilot creating reports with material from Sentinel and Defender. A draft summary can help the reviewer locate candidate evidence. A database administrator checks the observed service record. An engineer verifies that each evidence artifact matches the approved requirement and current version before the risk owner makes a decision."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation-and-wages",
+      "title": "Occupations and May 2025 employee wage tables",
+      "links": [
+        {
+          "label": "O*NET: Database Administrators",
+          "href": "https://www.onetonline.org/link/summary/15-1242.00",
+          "note": "Summary, reported titles, tasks, tools and Job Zone for 15-1242.00."
+        },
+        {
+          "label": "United States wage table: Database Administrators",
+          "href": "https://www.onetonline.org/link/localwages/15-1242.00",
+          "note": "May 2025 BLS OEWS annual USD, the detailed Database Administrators row. See the United States row."
+        },
+        {
+          "label": "California wage table: Database Administrators",
+          "href": "https://www.onetonline.org/link/localwages/15-1242.00?st=CA",
+          "note": "May 2025 BLS OEWS annual USD, the detailed Database Administrators row. See the California row."
+        },
+        {
+          "label": "New York wage table: Database Administrators",
+          "href": "https://www.onetonline.org/link/localwages/15-1242.00?st=NY",
+          "note": "May 2025 BLS OEWS annual USD, the detailed Database Administrators row. See the New York row."
+        },
+        {
+          "label": "O*NET: Information Security Engineers",
+          "href": "https://www.onetonline.org/link/summary/15-1299.05",
+          "note": "Summary, reported titles, tasks, tools and Job Zone for 15-1299.05."
+        },
+        {
+          "label": "United States wage table: Information Security Engineers",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.05",
+          "note": "May 2025 BLS OEWS annual USD, the residual Computer Occupations, All Other row used for this title. See the United States row."
+        },
+        {
+          "label": "California wage table: Information Security Engineers",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.05?st=CA",
+          "note": "May 2025 BLS OEWS annual USD, the residual Computer Occupations, All Other row used for this title. See the California row."
+        },
+        {
+          "label": "New York wage table: Information Security Engineers",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.05?st=NY",
+          "note": "May 2025 BLS OEWS annual USD, the residual Computer Occupations, All Other row used for this title. See the New York row."
+        },
+        {
+          "label": "BLS May 2025 OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4",
+          "note": "Page 4, wage definition, straight-time gross pay, coverage and exclusions."
+        },
+        {
+          "label": "BLS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Wage percentile interpretation. A percentile is a point in a wage distribution."
+        }
+      ]
+    },
+    {
+      "id": "work-and-evidence",
+      "title": "Work settings, standards and tool documentation",
+      "links": [
+        {
+          "label": "NIST SP 800-34 Rev. 1: Contingency Planning Guide",
+          "href": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf#page=31",
+          "note": "§3.2.1, printed p. 17, compares RTO and RPO. Federal guidance, with exercise targets supplied separately."
+        },
+        {
+          "label": "NIST CSF 2.0 core",
+          "href": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+          "note": "February 2024, Appendix A, printed pp. 16–23. Governance, safeguards, adverse event analysis and recovery outcomes. Organizational assignments still govern."
+        },
+        {
+          "label": "New York State Civil Service database series",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=0815420F",
+          "note": "Database specialist grade 23 and grade 25. See Classification Criteria and Illustrative Activities and Tasks."
+        },
+        {
+          "label": "California Information Technology Specialist III exam bulletin",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=1752",
+          "note": "Position Description and Minimum Qualifications, including the Information Security Engineering domain."
+        },
+        {
+          "label": "BLS handbook: Database Administrators and Architects",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/database-administrators.htm",
+          "note": "Combined handbook profile, preparation and work environment. Wage data on this comparison use the separate DBA row."
+        },
+        {
+          "label": "PostgreSQL cumulative statistics documentation",
+          "href": "https://www.postgresql.org/docs/current/monitoring-stats.html",
+          "note": "Monitoring database activity. Observed service metrics alone do not establish business acceptance."
+        },
+        {
+          "label": "Microsoft Learn: GitHub Copilot in SSMS",
+          "href": "https://learn.microsoft.com/en-us/ssms/copilot/copilot-in-ssms-scenarios",
+          "note": "Scenarios overview. The feature answers database questions and supports review of output."
+        },
+        {
+          "label": "Microsoft 2026 SSMS release notes",
+          "href": "https://learn.microsoft.com/sql/ssms/release-notes-ssms",
+          "note": "2026 version entries document Copilot in SSMS. Feature notes do not establish workplace results."
+        },
+        {
+          "label": "Microsoft Learn: Security Copilot incident reports",
+          "href": "https://learn.microsoft.com/en-us/defender-xdr/security-copilot-m365d-create-incident-report",
+          "note": "Incident reports from Sentinel and Defender evidence. Documentation of a feature, with review remaining a workplace responsibility."
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "Education and credential authorities",
+      "links": [
+        {
+          "label": "Oracle: certification levels and database paths",
+          "href": "https://www.oracle.com/education/certification/",
+          "note": "Oracle vendor-level credential guide. Check the issuer’s current platform and credential scope."
+        },
+        {
+          "label": "ISC2: CISSP experience requirements",
+          "href": "https://www.isc2.org/certifications/cissp/cissp-experience-requirements",
+          "note": "Certification experience profile and credit rules."
+        },
+        {
+          "label": "Federal Student Aid: 2026–27 Handbook on comparing costs",
+          "href": "https://fsapartners.ed.gov/knowledge-center/fsa-handbook/2026-2027/vol2/ch6-consumer-information-and-school-reporting",
+          "note": "Consumer information and financial aid offers. Net costs and loan terms are separate inputs."
+        },
+        {
+          "label": "U.S. DOL Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/",
+          "note": "Paid employment model. Availability and entry terms vary by actual employer and program."
+        }
+      ]
+    }
+  ]
+}

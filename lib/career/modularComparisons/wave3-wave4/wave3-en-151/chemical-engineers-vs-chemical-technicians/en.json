@@ -1,0 +1,653 @@
+{
+  "pairId": "chemical-engineers-vs-chemical-technicians",
+  "locale": "en",
+  "title": "Chemical Engineer vs. Chemical Technician: Who Investigates a Failed Batch?",
+  "shortTitle": "Chemical Engineer vs. Chemical Technician",
+  "description": "Compare chemical engineers and chemical technicians in the U.S. by plant changes, lab records, education costs, pay, and who can act on a failed QC result.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A batch of plastic pellets comes back outside its size limit. One person checks whether the measurement can be trusted. Another checks what changed on the line. A chemical technician traces the sample and the reading, then gives the lab reviewer a record they can check. A chemical engineer links that evidence to the process history and builds the case for a change. If you want to work with instruments and make measurements repeatable, start with technician postings. If you want to explain how a production process behaves and propose how to change it, look at engineering programs and roles.",
+    "roleA": {
+      "badgeTitle": "Chemical Engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Process Engineer, Process Control Engineer, Development Engineer",
+      "keywords": "Process design, manufacturing, pilot work, process controls"
+    },
+    "roleB": {
+      "badgeTitle": "Chemical Technician",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Analytical Lab Technician, Laboratory Analyst, Quality Control Technician",
+      "keywords": "Laboratory testing, instrument records, production quality, sample traceability"
+    },
+    "interviewBoundaryTitle": "Find out which record you will own",
+    "interviewBoundaryQuestions": [
+      "Would I prepare the change notice, own a section of the design basis, or collect evidence for the engineer who does?",
+      "When a retained production sample falls outside specification, which records do I review and who decides whether it can be retested?"
+    ],
+    "riasecBoundaryNote": "The Holland badges summarize the three leading interests for each FermatMind occupation. Both include practical and investigative work. The order can help you choose a task to try. Check training, technical skill and employer requirements separately."
+  },
+  "topology": {
+    "title": "How a pellet measurement reaches the plant review",
+    "summary": "The lab delivers the original measurement, the sample identification and any limitations. Engineering adds the production history and returns a precise question about which evidence would distinguish a measurement problem from a process problem. Quality can make its own lot decision even if engineering keeps a design investigation open.",
+    "ariaLabel": "Chemical Engineer and Chemical Technician each follow three work stages. The exchange centers on a held production lot.",
+    "leftZoneTitle": "Chemical Engineer",
+    "leftSteps": [
+      {
+        "title": "Read the lot history",
+        "detail": "Match the result to the run, line, and revision."
+      },
+      {
+        "title": "Explain what changed",
+        "detail": "Compare equipment, material and time records."
+      },
+      {
+        "title": "Propose a documented decision",
+        "detail": "Route the design question through the plant review."
+      }
+    ],
+    "centerZoneTitle": "A held production lot",
+    "upperBridge": {
+      "title": "Lab evidence",
+      "line1": "Sample and results",
+      "line2": "Calibration status"
+    },
+    "lowerBridge": {
+      "title": "Production context",
+      "line1": "Batch record",
+      "line2": "Review question"
+    },
+    "rightZoneTitle": "Chemical Technician",
+    "rightSteps": [
+      {
+        "title": "Confirm sample identity",
+        "detail": "Link lot and sample to the instrument record."
+      },
+      {
+        "title": "Record what the gauge showed",
+        "detail": "Preserve units, original readings and limitations."
+      },
+      {
+        "title": "Escalate the discrepancy",
+        "detail": "Send the intact record to the lab reviewer."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "How the two jobs differ at a plant, a development lab, and a testing service",
+    "summary": "A production engineer can spend part of a week away from the line writing the rationale for a change. A chemical technician can spend part of a shift resolving an instrument record with a reviewer. Track what each assignment produces, who can sign it and where unfinished work goes.",
+    "roleAColumn": "Chemical Engineer",
+    "roleBColumn": "Chemical Technician",
+    "expandButtonLabel": "Show training, review authority, and career moves",
+    "collapseButtonLabel": "Hide training, review authority, and career moves",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "End-of-shift deliverable",
+        "roleA": "A manufacturing change record, material balance or process performance note makes assumptions explicit so another engineer can use the work. In development, the file may spell out which pilot observations can carry forward to a larger line and which still need evidence.",
+        "roleB": "A test or QC record links each reading to the original sample, method revision, instrument and time. In an environmental lab, the sample record also tells the reviewer which sample was actually tested and what gaps would weaken the reported result.",
+        "defaultVisible": true
+      },
+      {
+        "id": "sectors",
+        "dimension": "Employers and project rhythm",
+        "roleA": "Polymer and specialty manufacturing engineers support production and improvement projects. In engineering design services, a package can move through information requests, drawing reviews and customer acceptance. A plant assignment adds cases that arrive while production is running.",
+        "roleB": "Plant labs support current production. Contract testing labs work against sample receipt and reporting deadlines. Research and development technicians may set up or document approved laboratory work in support of scientists. Ask what changes when a client deadline and an unresolved exception coincide.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "Read a P&ID to identify the equipment represented in a design revision. A process simulator such as DWSIM can represent a proposed flow sheet. A spreadsheet material balance or trend export helps make discrepancies visible for the engineering reviewer.",
+        "roleB": "Read the calibration certificate and the sample log alongside the result. Calipers or balances can appear in physical testing. A LIMS can link a sample to stored test information, and a control chart makes a change in the measuring process easier to see.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working conditions and real costs",
+        "roleA": "The job can mix desk reviews, documented site visits and interruptions to resolve plant questions. Take the prospect of covering plant issues outside your preferred schedule seriously. Ask who fields the first call after hours and which investigations transfer to a different engineer.",
+        "roleB": "Bench work can include prolonged standing and repetitive record checks. In a production lab, a held lot can put a deadline on an investigation. Ask to see how the roster covers holidays and whether the person on shift has access to a reviewer for unusual results.",
+        "defaultVisible": true
+      },
+      {
+        "id": "skills",
+        "dimension": "What the employer can observe",
+        "roleA": "A useful sample is a short engineering memo that reconciles two data sources and identifies the source of each assumption. The skill is exposing unknowns another engineer must resolve before a design decision. A second page of calculations can help if it makes the decision easier to verify.",
+        "roleB": "Show how to trace a measurement from the reported value back to the original sample, device and method. A record that makes the anomaly visible while preserving the original value is stronger evidence of readiness than a polished report with a missing audit trail.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Training",
+        "roleA": "A bachelor’s degree in chemical engineering or a related engineering area is the BLS entry benchmark. Compare co-op time and design-course sequencing. An employer can require a complete engineering degree even where the day-to-day industrial work falls outside a licensure threshold.",
+        "roleB": "BLS describes an associate degree or two years of postsecondary training as the typical entry route, with employer-dependent alternatives and on-the-job training. Ask whether introductory lab, statistics and instrument courses meet the posting prerequisites and whether paid training covers the facility’s actual work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Review authority",
+        "roleA": "An engineer can be assigned to draft the technical basis for a management of change review. The site approves and assigns implementation under its controls. State rules and contract scope separately determine whether particular engineering documents need a licensed professional’s involvement.",
+        "roleB": "The lab assigns authority for the test record, retest and review. A technician owns the accuracy of their entry and flags gaps, while the lab reviewer decides how to handle the exception. The scope can expand with documented training and delegated responsibilities.",
+        "defaultVisible": false
+      },
+      {
+        "id": "move",
+        "dimension": "Career moves",
+        "roleA": "Manufacturing support can lead toward process design, projects or technical leadership. Look for a role where you can compare process evidence with a design assumption and explain the difference. A job limited to copying values between spreadsheets offers little practice with that step.",
+        "roleB": "Testing experience can build toward senior technician, instrument support or quality roles. A move into engineering may require a degree and prerequisites. Prior sample and instrument knowledge is useful evidence in a process team, especially when the team has to separate production variation from measurement variation.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When a failed reading arrives just before shipment",
+    "summary": "In this simulated polymer plant, the same finished lot has a low dimension reading and an unresolved instrument history. Operations wants a disposition before the next shift. The lab and engineering team start with separate questions. Combining their notes helps quality decide what the lot record actually supports.",
+    "triggerLabel": "What comes in: ",
+    "triggerBody": "Lot PL-7 has one low reading on an identified gauge. Its calibration renewal entry lacks a completed check, and a time marker on the line history has not yet been reconciled with the sample record.",
+    "triggerCaveat": "The roles below belong to this scenario. The plant uses separate signoffs for lab exceptions, lot disposition and physical plant changes.",
+    "rows": [
+      {
+        "stage": "Preserve the bench record",
+        "roleLabel": "Chemical Technician",
+        "tone": "roleB",
+        "verifiedFacts": "The original result is linked to PL-7 and the named gauge.",
+        "openGaps": "The lab has not verified the renewal record or matched the run time.",
+        "actionAndApproval": "The technician sends both gaps to the lab reviewer. Only a person assigned by the reviewer can enter a follow-up test or correction under the lab’s procedures."
+      },
+      {
+        "stage": "Check the line history",
+        "roleLabel": "Chemical Engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The engineering index identifies the revision expected for that run.",
+        "openGaps": "The record has not established that the sampled pellets came from the interval engineering is examining.",
+        "actionAndApproval": "The engineer asks production for the time and lot match, records the uncertainty, and submits a design concern only if the evidence supports one."
+      },
+      {
+        "stage": "Keep the lot decision separate",
+        "roleLabel": "Chemical Technician",
+        "tone": "roleB",
+        "verifiedFacts": "Quality has the test exception and the engineering note.",
+        "openGaps": "A usable test result and a confirmed process cause are separate milestones.",
+        "actionAndApproval": "The quality supervisor records the lot decision. The engineering manager and site approval process govern any later process change."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the handoff",
+    "recoveryAcceptanceCriteria": "The reviewer can open the original entry, see what happened to the calibration question, and follow the lot to the production interval. Unresolved items have an owner and a held or restricted status. Close the lot decision with the quality supervisor and document a separate engineering review for any proposed change.",
+    "defenseLayerNote": "OSHA requires written management of change procedures for certain changes affecting covered processes. The rule distinguishes the technical basis and authorization requirements. The paper handoff above also makes sense in an inert-material plant with its own quality controls."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay and routes into the work",
+    "summary": "A production lab can put pay on an hourly schedule, while a design role can put it into a salary and project grade. The dollars in the national series leave out parts of both offers.",
+    "salaryHeading": "Bench pay, plant engineering pay, and the years before graduation",
+    "salaryBody": "The chemical technician 90th percentile of $92,040 sits above the chemical engineer 10th percentile of $79,420 and below the engineer 25th percentile of $97,820. Job level matters even in a comparison with a wide median gap. May 2025 national Bureau of Labor Statistics Occupational Employment and Wage Statistics (OEWS) annual percentiles, from the 10th through the 90th in the order 10th, 25th, 50th, 75th and 90th, were $79,420 / $97,820 / $125,040 / $157,190 / $182,880 for the chemical engineer series (SOC 17-2041) and $41,740 / $48,530 / $60,390 / $75,900 / $92,040 for the chemical technician comparison series (SOC 19-4031), in U.S. dollars per year. Both BLS series describe detailed occupations. They pool employee jobs across employers, settings, and career levels. The estimates cover employee jobs and report gross straight-time wages. Overtime pay, shift differentials, nonproduction bonuses, and employer-paid benefits sit outside the measure. Self-employed workers fall outside the survey. The same-year national percentiles can be compared at the group level. Subtracting them does not give a same-city offer or a causal premium for changing careers.\n\nTechnician offers can separate an hourly rate from shift, weekend or overtime pay. A plant engineer’s pay can combine salary with plant or company incentives. A technical-services assignment may also have travel terms or an on-call expectation. Add guaranteed base or hours first. Price the extra hours and premium terms in a separate scenario so a busy month does not silently become the base case. The two states illustrate why local context matters. California separates Chemical Engineering title protection from practice-act branches. Texas has a private-entity exemption under specified conditions for certain internal business activities. Neither state rule by itself sets a pay grade.\n\nTrack the path through year five from the same starting month. Start with tuition, fees, commuting, and living costs and subtract grants. Add paid co-op time to the engineering route on the months it is available. Add technician wages from the first paid month after the relevant training period. Carry interest and loan repayments into the schedule and avoid counting loan proceeds as earned pay. For the offer line, compare the same metro and grade, using written guaranteed hours, overtime eligibility, fixed pay and probable premiums, retirement match and commute. Earlier paid months can put technician earnings ahead before graduation. Engineering pay later in year five depends on graduation timing and the offer someone can actually get.",
+    "certs": [
+      {
+        "name": "Engineering degree, FE and state PE",
+        "officialScope": "NCEES describes an education, experience and exam path to professional engineer licensure. ABET’s directory shows the accredited program itself.",
+        "workplaceBoundary": "Engineering hiring criteria and authority to offer regulated services are separate checks. A passed FE exam sits before state PE licensure.",
+        "verificationTips": "Verify the exact degree in ABET and the board’s intended branch and experience requirements.",
+        "officialLinks": [
+          {
+            "label": "NCEES engineering licensure",
+            "href": "https://ncees.org/licensure/",
+            "note": "Education, qualifying experience and examination pathway."
+          },
+          {
+            "label": "ABET accredited program search",
+            "href": "https://www.abet.org/accreditation/find-programs/",
+            "note": "Verify the individual program for the relevant period."
+          }
+        ]
+      },
+      {
+        "name": "California title protection and Texas industry scope",
+        "officialScope": "California places Chemical Engineering in the title-act group. Texas exempts certain internal activities of a private entity when its conditions are met.",
+        "workplaceBoundary": "An industrial employer can offer process work that does not involve sealing a client submission. State titles and public-facing work still need their own checks.",
+        "verificationTips": "Ask which deliverable would need a seal, who owns it, and under which state rule.",
+        "officialLinks": [
+          {
+            "label": "California engineering license categories",
+            "href": "https://bpelsg.ca.gov/applicants/appintrope.shtml",
+            "note": "Chemical, Metallurgical and Petroleum appear in the title-act list."
+          },
+          {
+            "label": "Texas engineering act and rules",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf#page=13",
+            "note": "Effective June 18, 2026. Section 1001.057 private-entity scope; §1001.059 qualified scientist research."
+          }
+        ]
+      },
+      {
+        "name": "Chemical technician training and bench authorization",
+        "officialScope": "BLS documents a postsecondary route and on-the-job training for this occupation. A California state employment exam describes standardized testing and referral of unusual results.",
+        "workplaceBoundary": "A hiring screen and assignment to an instrument are separate. A facility determines its signoff and training path for the bench.",
+        "verificationTips": "Check the syllabus, the employer’s training record requirements and the role’s escalation point.",
+        "officialLinks": [
+          {
+            "label": "California chemical analysis laboratory technician exam bulletin",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=5407",
+            "note": "Job description: standardized tests and escalation of unusual results. State employment example only."
+          },
+          {
+            "label": "NIST gauge R&R handbook",
+            "href": "https://www.itl.nist.gov/div898/handbook/mpc/section4/mpc4.htm",
+            "note": "Distinguishes repeatability, reproducibility, bias and stability."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms worth confirming in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Plant coverage",
+        "question": "How many paid standby hours and scheduled callouts appear in the offer?"
+      },
+      {
+        "label": "Technical grade",
+        "question": "Which written deliverables distinguish technician II or engineer II from the entry grade?"
+      },
+      {
+        "label": "Aid and training",
+        "question": "Which lab courses count, and can I keep paid work during the remaining required courses?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Which part would you volunteer to do?",
+    "summary": "Choose skills based on work you would practice. Choose conditions based on a week you could realistically live with. Both can change the value of the same offer.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "a-1",
+        "track": "roleA",
+        "label": "Connect the evidence to the line",
+        "summary": "Practice explaining why a disputed result warrants engineering attention and which document could change your mind.",
+        "interviewQuestions": [
+          "Could I see a redacted example of the assumptions an entry engineer can own?"
+        ]
+      },
+      {
+        "id": "a-2",
+        "track": "roleA",
+        "label": "Explain a design request",
+        "summary": "Write a short review note where quality disposition and plant modification are separate decisions.",
+        "interviewQuestions": [
+          "Which part of the management of change packet would I write?"
+        ]
+      },
+      {
+        "id": "b-3",
+        "track": "roleB",
+        "label": "Keep a traceable bench record",
+        "summary": "Rebuild the path from a released table back to instrument ID and original data.",
+        "interviewQuestions": [
+          "Who coaches me on voided or corrected entries?"
+        ]
+      },
+      {
+        "id": "b-4",
+        "track": "roleB",
+        "label": "Check a measuring process",
+        "summary": "Separate calibration status from variation between observations.",
+        "interviewQuestions": [
+          "Which instruments are in the first training rotation?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to weigh",
+    "conditionsOptions": [
+      {
+        "id": "a-1",
+        "track": "roleA",
+        "label": "Interruptions from the line",
+        "summary": "Choose a site role if review work can coexist with production interruptions.",
+        "interviewQuestions": [
+          "How is off-hours coverage handled?"
+        ]
+      },
+      {
+        "id": "b-2",
+        "track": "roleB",
+        "label": "A shift on your feet",
+        "summary": "Consider standing, repetitive checks and the rest of the roster when budgeting time and transport.",
+        "interviewQuestions": [
+          "Could I see a representative shift pattern and a sample handoff?"
+        ]
+      },
+      {
+        "id": "b-3",
+        "track": "roleB",
+        "label": "A late result against a shipment deadline",
+        "summary": "Decide whether you can hold a record open while other teams ask for a quick answer.",
+        "interviewQuestions": [
+          "Who owns the call when the reviewer is away?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Would I prepare the change notice, own a section of the design basis, or collect evidence for the engineer who does?",
+      "When a retained production sample falls outside specification, which records do I review and who decides whether it can be retested?"
+    ],
+    "crossTrackNote": "If both appeal, look at pilot development or plant quality openings with separate role descriptions. Ask where the job performs work and which reviewer owns the decision.",
+    "offlinePrintHint": "Print your choices or copy them into notes before a job shadow."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes to review a pellet lot",
+    "summary": "Pick a track. Read the record for one minute, write three to five sentences in three minutes, and use the last minute to check your note. This is a paper-only review of simulated dimensional records for inert plastic. The reference explains traceability, while the values and assignments below belong to the exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Offline record: ",
+    "factSummary": "At 09:10 on May 6, the log records 3.06 mm on gauge G-14 for sample S-1 from lot PL-7. Spec P3 allows 3.10–3.30 mm inclusive. Only one measurement is present. The calibration file carries a certificate for G-41, and G-14 coverage for May 6 is unknown. The sample label lacks a station ID.\n\nThe lab reviewer authorizes any follow-up measurement. A trained bench technician executes it. The process engineer can request the station and production-history match. The engineering manager approves any engineering change proposal. The quality supervisor controls the lot disposition and has left PL-7 on hold.",
+    "publicLinks": [
+      {
+        "label": "NIST metrological traceability policy",
+        "href": "https://www.nist.gov/metrology/metrological-traceability",
+        "note": "Definition, calibration chain, uncertainty and fit for purpose."
+      },
+      {
+        "label": "NIST gauge R&R handbook",
+        "href": "https://www.itl.nist.gov/div898/handbook/mpc/section4/mpc4.htm",
+        "note": "Distinguishes repeatability, reproducibility, bias and stability."
+      }
+    ],
+    "taskA": {
+      "title": "Engineering track",
+      "instruction": "Write the next evidence request for the production supervisor. Keep the bench uncertainty visible and assign the change approval to the right role."
+    },
+    "taskB": {
+      "title": "Technician track",
+      "instruction": "Write an exception for the lab reviewer. State the gauge mismatch and what the lab reviewer would need before authorizing a follow-up."
+    },
+    "rubricTitle": "Check your decision note",
+    "rubricPassRule": "Choose one track. Pass every common check plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Preserve the sample, timestamp, original value and unit.",
+      "Common: Check P3 and preserve the hold by quality.",
+      "Track A: Request the station and line-history match. Name the engineering manager for the change proposal.",
+      "Track B: Distinguish G-14 from G-41 and name the follow-up approver and executor."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "At 09:10 on May 6, S-1 from PL-7 was recorded at 3.06 mm, below P3’s 3.10 mm minimum. The G-41 certificate leaves G-14 coverage at that time unknown. I would ask production for the missing station ID and the matching production history before linking the reading to any part of the line. I can request the records and submit a supported proposal for engineering-manager approval. PL-7 remains on the quality supervisor’s hold.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "At 09:10 on May 6, S-1 from PL-7 was logged at 3.06 mm, below the P3 range of 3.10–3.30 mm. The log names G-14 and the certificate names G-41, so G-14’s calibration coverage is unknown. I would retain the original entry and request the G-14 certificate covering the measurement date. The lab reviewer can authorize a follow-up that a trained bench technician executes. The quality supervisor retains the hold and owns any lot disposition."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build two different paper portfolios from public quality references",
+    "summary": "Use the OSHA management of change rule and NIST measurement material linked below. The submissions stay on paper. Each week creates one work sample that another reader can check from the stated source or definitions.",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "Chemical Engineer",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a change-review index from OSHA paragraph (l). Include separate fields for technical basis, impact, time period and authorization. Mark a production-only example as a desk case and identify which claims need separate site evidence."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draw a process evidence map for a labeled box that receives and ships inert plastic pieces. Use 70 received, 60 shipped and 10 remaining, all in pieces for one day. Mark how reversing the reporting date would affect reconciliation."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write two competing explanations for a reported size shift using the NIST gauge chapter. List a different kind of record that could support or weaken each explanation, and carry the uncertainty into your conclusion."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble a two-page change brief with a decision, an open-items register, and a separate approvals list. Have the reader locate exactly which row would change the decision if new evidence arrives."
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "Chemical Technician",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the NIST traceability policy to annotate an instrument record. Use fields for instrument ID, certificate coverage and uncertainty. Include one explicitly missing field and an owner for checking it."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a two-sample receipt log with source, unit, receipt time and method version columns. Invent inert IDs T1 and T2 on paper and have a reader trace every table heading to a field on the record."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the NIST gauge section to label four review questions about repeatability, reproducibility, stability and bias. Link each to evidence that it would require, without treating a calibration certificate as the only record."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Produce a lab exception summary with a blank correction history table and a reviewer handoff footer. Verify that a reader can preserve both an original and a revised entry and identify who authorizes the change."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Pick your next step",
+    "summary": "If you liked tracing the original measurement, compare adjacent quality jobs. If the production record gave you the more interesting problem, compare another engineering specialty and keep the first interview question on your worksheet.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Compare the six RIASEC interest dimensions.",
+        "purposeHint": "Use this when you are deciding which work activities to try first.",
+        "ctaLabel": "Explore Holland interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check the work setting",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Review your preferences for work activities, work style and conditions.",
+        "purposeHint": "Use this when a work environment or schedule is driving your choice.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Widen the comparison",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two occupations",
+        "description": "Choose two occupations for another side-by-side look.",
+        "purposeHint": "Use this when you want to check a third role against one from this page.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record a next action",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Save the details you want to bring to a job shadow or interview.",
+        "purposeHint": "Use this after you have chosen a career question to investigate.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full career profiles",
+    "profileLinks": [
+      {
+        "label": "Chemical Engineer",
+        "href": "/en/career/jobs/chemical-engineers"
+      },
+      {
+        "label": "Chemical Technician",
+        "href": "/en/career/jobs/chemical-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "degree",
+      "question": "Is chemical technician experience a shortcut to becoming a chemical engineer?",
+      "answer": "It is a useful starting point for process work, but an engineering degree can still be a hiring requirement. A technician may already understand calibration status, sample history and when a reported value needs escalation. Engineering courses build a different set of skills around mass and energy balances, design constraints, controls and documented alternatives. Ask a target program to list credits that transfer before first-year tuition is due. Ask the employer which coursework and work they will consider for a student placement and which roles require the degree."
+    },
+    {
+      "id": "records",
+      "question": "Which job does more than follow a checklist?",
+      "answer": "Both can require judgment under incomplete evidence. A technician decides when an observation has crossed the lab’s escalation boundary and preserves enough information for the reviewer to investigate. An engineer makes assumptions visible and separates competing causes before requesting a change. An interview example is more revealing than a job title. If the hiring team can describe a disputed result or conflicting design input and a named reviewer, you have something concrete to judge."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare an hourly lab offer with a salary in engineering?",
+      "answer": "Compare guaranteed annual value first and add different kinds of variable pay in a separate column. For the lab, include rate, written regular hours and actual shift eligibility. For engineering, include salary, confirmed incentive rules and how employer policy treats site coverage. For progression, compare which grade evaluates independent instrument review or ownership of a documented engineering change. Ask for a work sample that shows how new staff get beyond copying results or updating drawing headers. Compare offers in the same commuting area and at comparable responsibility, using paid hours, insurance costs, retirement match, training or repayment terms and any scheduled weekends."
+    },
+    {
+      "id": "credentials",
+      "question": "Does a process engineer need a PE immediately?",
+      "answer": "An internal manufacturing assignment and an engagement offering engineering services to the public may have different requirements. Nationally, education, experience and the FE and PE exam route give a framework for state licensure. California places Chemical in its title-act branches. Texas has a defined exemption for particular private-entity activities. Check the job’s legal jurisdiction and actual client deliverable before treating the exam or seal as a day-one requirement. A lab’s authorization to record measurements is a different question."
+    },
+    {
+      "id": "paths",
+      "question": "Where could I work if I dislike a continuous production plant?",
+      "answer": "Consider testing services, an engineering consultancy or applied development, depending on which artifacts you want to own. A contract lab can organize work around sample receipts and client reports. An engineering consultancy may put more time into written designs and formal reviews. Development lab roles can include troubleshooting data and repeatability before production receives it. Confirm where the job is performed and how often deadlines shift. A different employer type may change the experience more than the title does."
+    },
+    {
+      "id": "automation",
+      "question": "What can lab and engineering software automate in 2026?",
+      "answer": "LIMS and spreadsheet rules can flag missing fields, group results and sort exceptions. Process simulation can recalculate outputs when assumptions change and surface inconsistencies for the engineer to check. A wrong lot label propagates through either kind of software, and a flagged result does not settle whether the instrument or the line explains it. People verify the source, select the evidence worth escalating, and carry the company’s documented review and authorization. Ask which system has the original result and which user action creates a controlled change."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "U.S. occupations and wage definitions",
+      "links": [
+        {
+          "label": "O*NET Chemical Engineer",
+          "href": "https://www.onetonline.org/link/summary/17-2041.00",
+          "note": "Occupational tasks, sample titles, tools and work activities."
+        },
+        {
+          "label": "BLS handbook: Chemical Engineer",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/chemical-engineers.htm",
+          "note": "U.S. duties, work setting and education."
+        },
+        {
+          "label": "May 2025 OEWS: Chemical Engineer",
+          "href": "https://www.onetonline.org/link/localwages/17-2041.00",
+          "note": "United States annual 10th, 25th, 50th, 75th and 90th percentiles."
+        },
+        {
+          "label": "O*NET Chemical Technician",
+          "href": "https://www.onetonline.org/link/summary/19-4031.00",
+          "note": "Occupational tasks, sample titles, tools and work activities."
+        },
+        {
+          "label": "BLS handbook: Chemical Technician",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/chemical-technicians.htm",
+          "note": "U.S. duties, work setting and education."
+        },
+        {
+          "label": "May 2025 OEWS: Chemical Technician",
+          "href": "https://www.onetonline.org/link/localwages/19-4031.00",
+          "note": "United States annual 10th, 25th, 50th, 75th and 90th percentiles."
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey concepts and exclusions, including treatment of premium pay."
+        },
+        {
+          "label": "BLS percentile wages guide",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentiles describe the distribution across sampled employee jobs."
+        },
+        {
+          "label": "BLS May 2025 occupation structure",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm",
+          "note": "Detailed wage rows and the 29-2010 combined clinical group."
+        },
+        {
+          "label": "Federal Student Aid net price guide",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Separate gift aid from loans and other financing."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice, state and work records",
+      "links": [
+        {
+          "label": "NCEES engineering licensure",
+          "href": "https://ncees.org/licensure/",
+          "note": "Education, qualifying experience and examination pathway."
+        },
+        {
+          "label": "ABET accredited program search",
+          "href": "https://www.abet.org/accreditation/find-programs/",
+          "note": "Verify the individual program for the relevant period."
+        },
+        {
+          "label": "California engineering license categories",
+          "href": "https://bpelsg.ca.gov/applicants/appintrope.shtml",
+          "note": "Chemical, Metallurgical and Petroleum appear in the title-act list."
+        },
+        {
+          "label": "Texas engineering act and rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf#page=13",
+          "note": "Effective June 18, 2026. Section 1001.057 private-entity scope; §1001.059 qualified scientist research."
+        },
+        {
+          "label": "OSHA process safety management",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119",
+          "note": "Covered processes, paragraph (d) information and paragraph (l) management of change."
+        },
+        {
+          "label": "NIST gauge R&R handbook",
+          "href": "https://www.itl.nist.gov/div898/handbook/mpc/section4/mpc4.htm",
+          "note": "Distinguishes repeatability, reproducibility, bias and stability."
+        },
+        {
+          "label": "NIST metrological traceability policy",
+          "href": "https://www.nist.gov/metrology/metrological-traceability",
+          "note": "Definition, calibration chain, uncertainty and fit for purpose."
+        },
+        {
+          "label": "DWSIM process modeling guide",
+          "href": "https://dwsim.org/help/main/03-introduction.html",
+          "note": "Process simulation capabilities and model scope."
+        },
+        {
+          "label": "California chemical analysis laboratory technician exam bulletin",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=5407",
+          "note": "Job description: standardized tests and escalation of unusual results. State employment example only."
+        },
+        {
+          "label": "New York laboratory technician class standard",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=6204200F",
+          "note": "Distinguishing characteristics and minimum qualifications by class."
+        },
+        {
+          "label": "California 2026 Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf",
+          "note": "Sections 6732 and 6747 distinguish protected titles and the defined industrial work exemption."
+        },
+        {
+          "label": "Thermo Fisher SampleManager LIMS documentation",
+          "href": "https://www.thermofisher.com/order/catalog/product/INF-11000/faqs",
+          "note": "Configured sample and results fields, workflow traceability, audit logs and status notifications."
+        }
+      ]
+    }
+  ]
+}

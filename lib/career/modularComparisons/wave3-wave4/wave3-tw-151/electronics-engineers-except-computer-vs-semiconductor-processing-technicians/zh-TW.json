@@ -1,0 +1,549 @@
+{
+  "pairId": "electronics-engineers-except-computer-vs-semiconductor-processing-technicians",
+  "locale": "zh-TW",
+  "title": "電子工程師 vs 半導體製程技術員：舊版電測不能結案，批次交班還要補什麼",
+  "description": "從交班異常單比較電子工程師與半導體製程技術員的電測版本、批次狀態、臺灣薪資和班表。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "交班異常單 W37 裡，樣品電測屬舊版，晶圓批次的下一站又只看到佇列標籤。電子工程師負責查樣品與電路設計版是否相符；半導體製程技術員負責把批號、站點和班別狀態交給下一班及領班。想長期追電路失效與設計證據，先看電子工程；想把產線流程做穩、將未交妥的批次守在待查，先看製程技術員。",
+    "roleA": {
+      "badgeTitle": "電子工程師",
+      "riasecLabel": "何倫 RIC",
+      "aliases": "電子工程師、電子硬體、電路研發、電子驗證",
+      "keywords": "板版、樣品序號、電測、設計審查"
+    },
+    "roleB": {
+      "badgeTitle": "半導體製程技術員",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "半導體製程技術員、晶圓產線技術員、製造技術員",
+      "keywords": "批號、在製、站點、輪值、簽收"
+    },
+    "interviewBoundaryTitle": "進廠前先問你要交哪張表",
+    "interviewBoundaryQuestions": [
+      "板件資料和量測摘要可否回到原始版本，誰核應補項？",
+      "交班時能核批號和站點，何種情況由領班接手？"
+    ],
+    "riasecBoundaryNote": "何倫反映偏好的活動。實際能否接受夜班、穿戴規範或連續驗證，要另看雇主。"
+  },
+  "topology": {
+    "title": "一張異常單帶兩端追證",
+    "summary": "產品樣品與產線批次各有識別。電子側查設計結果所屬版次，產線側交待查物件與實際進度。",
+    "ariaLabel": "電子電測對版本，技術員交批次與站點",
+    "leftZoneTitle": "先確定樣品電測屬於哪個設計",
+    "leftSteps": [
+      {
+        "title": "查核預定板版",
+        "detail": "將預定圖號、樣品序號、電測紀錄封面放到同一張索引，各自保留有效性及來源。"
+      },
+      {
+        "title": "列證據存在及範圍",
+        "detail": "電測摘要存在未必可用於新版。資料缺少時先問目前所下判定是否只指同版樣品。"
+      },
+      {
+        "title": "交硬體驗證主管",
+        "detail": "依設計權責說明報告缺口，交需要的新版或條件對照，不替產線結案。"
+      }
+    ],
+    "centerZoneTitle": "交班異常單 W37",
+    "upperBridge": {
+      "title": "工程交差異原因待釐清",
+      "line1": "寫下舊報告和預定版的關係。",
+      "line2": "不據紙面臆測變異原因。"
+    },
+    "lowerBridge": {
+      "title": "產線提供批次狀態摘要",
+      "line1": "用前站、後站及收件欄確認。",
+      "line2": "留原狀態，給具權責的領班。"
+    },
+    "rightZoneTitle": "把批次進出與接手寫清楚",
+    "rightSteps": [
+      {
+        "title": "對批次和站點索引",
+        "detail": "班交清冊可追批號、原件及每一站簽收，缺欄不代填。"
+      },
+      {
+        "title": "分離佇列和完成",
+        "detail": "只看佇列標籤不夠證明完成或下一班已接收。照真實記錄留待查。"
+      },
+      {
+        "title": "交值班領班",
+        "detail": "把前站證據、後站缺欄及下一個查核責任寫進交接摘要。轉往工程分析由公司流程決定。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "比較設計驗證與產線工作",
+    "summary": "兩職都會看缺件，但衡量成果和可接受的工作條件不同。",
+    "roleAColumn": "電子工程師",
+    "roleBColumn": "半導體製程技術員",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "可交付的成品",
+        "roleA": "電測摘要、板版對照、改版說明與待驗事項，供硬體驗證及設計覆核。",
+        "roleB": "在製品記錄、批次交班及當班異常摘要，給領班、工程師或下一班。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "常見證據差",
+        "roleA": "測試報告的樣品代碼對得上，但設計板版不同，無法直接支援新版。",
+        "roleB": "站點只留佇列或識別資料，不能認為已完工或接收。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "工作的工具",
+        "roleA": "ECAD、產品資料或版本系統、量測報告索引，追圖號、樣品和條件。",
+        "roleB": "製造執行系統、批次追蹤及班交表。欄位與讀權依廠內訓練。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "常合作的人",
+        "roleA": "與韌體、機構、供應商及品保一起找產品證據。",
+        "roleB": "與同班人員、帶班領班、製程工程及品質線確認真實進度。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "實際代價",
+        "roleA": "交期近時反覆比測試資料，工程改版須提早釐清責任，可能有產線支援。",
+        "roleB": "固定或輪調夜班、長時流程專注及工作區衣著規範，應核你是否能長期接受。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "入職準備",
+        "roleA": "看硬體電路及量測背景。可用合成測試摘要證明能抓版次及缺證。",
+        "roleB": "核求才學歷、班表、工作區及帶訓，準備兩筆清楚的缺件與交班時間線。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "升遷常問",
+        "roleA": "新手能否獨立讀報告、確認設計差異到提出變更建議？",
+        "roleB": "由排班協助到掌握交班資料、能覆核客觀狀態，還要公司授權。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "日薪與職等",
+        "roleA": "同名電子工程職可偏硬體、製造品質或顧客支援，查時間及任務。",
+        "roleB": "製程技術、製程副工程及設備維護是不同職缺。比如聯電另一則副工程師職缺要求大學相關科系，列依程序處理異常、提供資料給工程師、輪值依用人與訓練安排。這是在同一家公司的不同工作。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "交班先把兩種等待說清楚",
+    "summary": "電測缺新版，半導體批次缺後站紀錄。兩邊先各交證據，不猜設備或產品狀態。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "W37 十九時二十分受理，樣品電測及產線站點各有一份附件。",
+    "triggerCaveat": "合成紙卡，取共同封面及本軌一側；不接現場設備，也不碰實際生產資料。",
+    "rows": [
+      {
+        "stage": "電子受理",
+        "roleLabel": "電子工程師",
+        "tone": "roleA",
+        "verifiedFacts": "預定 D4，X2 電測摘要標 D3。",
+        "openGaps": "D4 電測與同條件對照未附。",
+        "actionAndApproval": "交硬體驗證主管，留正式驗收待核。"
+      },
+      {
+        "stage": "批次核對",
+        "roleLabel": "製程技術員",
+        "tone": "roleB",
+        "verifiedFacts": "L3 有 Q1 簽收，Q2 只有佇列標籤。",
+        "openGaps": "Q2 完工、下一班簽收都未見。",
+        "actionAndApproval": "交值班領班，原批次待查。"
+      },
+      {
+        "stage": "交接完畢前",
+        "roleLabel": "兩位主管",
+        "tone": "roleB",
+        "verifiedFacts": "各有原件路徑及當班摘要。",
+        "openGaps": "未提供補件時點。",
+        "actionAndApproval": "核實後再辦有授權的事項。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "可以交出的兩個結果",
+    "recoveryAcceptanceCriteria": "樣品及設計版本能回到原紀錄。站點完成和接手有不同欄位。主管收到該軌未證狀態。",
+    "defenseLayerNote": "避免從舊版電測或佇列標籤擅作現場決定，把待查原因留給下一位。"
+  },
+  "payAndCerts": {
+    "title": "臺灣電子研發與產線薪資是不同寬組",
+    "summary": "電子工程按設計及驗證責任選職缺，技術員先核全時雇用及班表。統計用相關原列。",
+    "salaryHeading": "全體及電子零組件製造業",
+    "salaryBody": "勞動部 114 年職類別薪資調查。表 3 工業及服務業全體的電機、電子工程師有 143,816 人，114 年 7 月平均經常性薪資 75,649 元，113 年全年平均薪資所得 140.6 萬元，均為新臺幣。同表半導體製品產線作業人員 106,376 人、42,532 元及 83.6 萬元。表 5 電子零組件製造業同期間的平均，電機、電子工程師 54,509 人、82,498 元及 184.1 萬元；半導體製品產線作業人員 105,307 人、42,624 元及 83.9 萬元。人數與月均是 114 年 7 月底在職的全時受僱員工，年均是 113 年全年均在職的全時受僱員工。全年薪資所得含本薪、符合口徑的績效、年終獎金及津貼，排除加班費與免稅額度內的伙食津貼。政府機關、小學以上各級公私校、兼職及自營不在調查內。電機、電子工種合列，產線欄也是寬組，無法推算同城固定兩職差額。\n\n設計職的分紅或專案獎金核書面。輪班職要先查基本月薪、班次與有條件獎金。聯電於 2026 年 12 月 1 日在 1111 刊登南科固定夜班職缺，四班二輪、做二休二。40,500 元是該案夜班平均月薪，待遇欄為面議。這和十月職缺是不同招募案。久任及夜班服務獎金是另列條件，固定底薪、班別津貼及實領要分開核。\n\n按同城、同職等、同雇用及同工時，固定月薪 × 保證發放月數＋全年固定津貼，先算保底年額再除以全年約定工時。連續夜班時段、交班延時、換裝與跨班代班另問計時與待遇。再核入職訓練是否有調薪、若想改班是否有可行途徑。把辦公室驗證、產線支援及固定夜班各自換成書面工作時段，再看晚班津貼是否在休假、受訓或調班時仍支付，避免把一則招募案的平均當成自己的保底。",
+    "certs": [
+      {
+        "name": "電子工程技師、執業與企業職務",
+        "officialScope": "考選部所列正式科別為電子工程技師。企業電子工程師依雇主的電路設計、硬體驗證或供應鏈任務任用。",
+        "workplaceBoundary": "依法執行電子工程技師業務，須領技師證書、具合規的二年以上專任服務年資、領有效執業執照並加入該科技師公會。依檢覈或全部、部分科目免試及格取得資格者，依原法免該年資門檻。法定圖樣及書表由本人簽署並蓋執業圖記，公司的產品審閱另按內部分工。",
+        "verificationTips": "帶去識別的設計版次與證據表，問雇主由誰核硬體及對外文件。",
+        "officialLinks": [
+          {
+            "label": "技師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=J0030022",
+            "note": "第 8 條為年資及例外、執業執照，第 16 條為本人簽署與執業圖記，第 24 條為加入該科技師公會。"
+          },
+          {
+            "label": "技師考試規則修正附件",
+            "href": "https://wwwc.moex.gov.tw/main/controls/wHandEditorExtend_File.ashx?Fun=Menu&file_id=1664&item_id=235&menu_id=235#page=11"
+          },
+          {
+            "label": "勤眾興業電子硬體工程師",
+            "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=364946&HIRE_ID=14774881&R2=11"
+          }
+        ]
+      },
+      {
+        "name": "半導體製程技術員的職務範圍",
+        "officialScope": "聯電 2026 年 12 月 1 日刊登的南科固定夜班技術員列做二休二、待遇面議。這是單一雇主的一次招募。台積電職種介紹分工程、產線管理與技術員。",
+        "workplaceBoundary": "同名職缺的班表、工作區及權限由雇主訂。聯電另一則製程副工程師歷史公告為四班二輪固定夜班，並另列學歷科系及輪值安排，設備工程也有工作能力基準，這些條件不能直接視作技術員任用資格。",
+        "verificationTips": "查職缺對現場規則、職場訓練、輪值與批次簽收權，作品使用合成紙卡。",
+        "officialLinks": [
+          {
+            "label": "聯電南科固定夜班技術員，2026-12-01 刊登",
+            "href": "https://www.1111.com.tw/job/132050765/",
+            "note": "聯華電子於 1111 刊登。四班二輪做二休二，夜班平均 40,500 元、待遇面議。是與十月不同的一次招募。"
+          },
+          {
+            "label": "台積電人才招募的職種介紹",
+            "href": "https://www.tsmc.com/static/chinese/careers/index.htm"
+          },
+          {
+            "label": "聯電南科製程副工程師",
+            "href": "https://careers.umc.com/jobin.php?mid=460",
+            "note": "2026-04-09 歷史職缺索引，製程副工程師為四班二輪固定夜班，與一般技術員分列。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談先問班交與決策",
+    "interviewChecklistQuestions": [
+      {
+        "label": "資料",
+        "question": "新人能看哪一種站點摘要，如何向領班回報缺證？"
+      },
+      {
+        "label": "班表",
+        "question": "固定夜班是否維持、遇代班和訓練有無其他條件？"
+      },
+      {
+        "label": "核可",
+        "question": "誰核電測能否覆蓋新版，哪些場合只能留待證？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "找能長期做到的技術工作",
+    "summary": "分成能力證據與工作條件，帶同一個交班問題去比。",
+    "skillsHeading": "可以先展示的技能",
+    "skillsOptions": [
+      {
+        "id": "sample",
+        "track": "roleA",
+        "label": "能查樣品和板版",
+        "summary": "先核原表版，能清楚描述為什麼某個樣品報告不能支援新版。",
+        "interviewQuestions": [
+          "能看到原摘要及樣品對照嗎？"
+        ]
+      },
+      {
+        "id": "trace",
+        "track": "roleA",
+        "label": "能把轉交寫得可覆核",
+        "summary": "以板版、原件及下一個問題三欄寫一張交件。",
+        "interviewQuestions": [
+          "新人是否可跟著工程師查電子證據？"
+        ]
+      },
+      {
+        "id": "batch",
+        "track": "roleB",
+        "label": "能追站點及接手",
+        "summary": "將批號、前後站與缺簽收各自留證。",
+        "interviewQuestions": [
+          "是否有完成及班別接手的定義？"
+        ]
+      },
+      {
+        "id": "shift",
+        "track": "roleB",
+        "label": "能把當班未知留給下一班",
+        "summary": "不把佇列或沉默當結案，交真實狀態及聯絡窗口。",
+        "interviewQuestions": [
+          "對方未簽收到什麼時間需要交領班？"
+        ]
+      }
+    ],
+    "conditionsHeading": "長期工時與環境",
+    "conditionsOptions": [
+      {
+        "id": "report",
+        "track": "roleA",
+        "label": "可以做重複版本核對",
+        "summary": "工程會有圖面、訊號或版次更新，查是否有新人指導。",
+        "interviewQuestions": [
+          "能讀版控或報告來源，有人覆核嗎？"
+        ]
+      },
+      {
+        "id": "customer",
+        "track": "roleA",
+        "label": "能接受支援產線與跨組",
+        "summary": "問是否需臨時外勤或夜間交件，是否有支援組。",
+        "interviewQuestions": [
+          "工作責任如何劃給設計、驗證和品保？"
+        ]
+      },
+      {
+        "id": "sleep",
+        "track": "roleB",
+        "label": "能接受輪值及日夜安排",
+        "summary": "先想固定夜班與輪調班別對生活的實際影響。",
+        "interviewQuestions": [
+          "夜班能否換班，交班與提前準備是否計薪？"
+        ]
+      },
+      {
+        "id": "zone",
+        "track": "roleB",
+        "label": "能遵守工作區與資料規範",
+        "summary": "產線的資料與行動按公司訓練。要能接受會有重複確認、站立等要求。",
+        "interviewQuestions": [
+          "有無空間或休息安排，工作區服裝須另準備嗎？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "電子端遇到電測錯版，誰核補件與驗收？",
+      "產線端遇到還沒接手，領班要下一班做什麼紀錄？"
+    ],
+    "crossTrackNote": "接到同職兼產線支援時，跟雇主核哪張表是主要成品、能否按同職級比較工時。",
+    "offlinePrintHint": "用 W37 的合成卡練一次當班說明，把原件位置、缺證和待核人寫在同頁。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜班交只寫已見與待查",
+    "summary": "任選一軌。只用 W37 共同封面與本軌附件。十九時二十分收件，現狀待查。各自留原件與責任人，不進設備或資料系統。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "勤眾興業電子硬體工程師",
+        "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=364946&HIRE_ID=14774881&R2=11"
+      },
+      {
+        "label": "台積電人才招募的職種介紹",
+        "href": "https://www.tsmc.com/static/chinese/careers/index.htm"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "臺灣就業通雇主原件列硬體設計和驗證，台積電職種頁列工程、產線管理及技術員。離線畫樣品、版本、批號、站點、已見與待核。\n\n電子附件：預定板版 D4；樣品 X2 電測摘要是 D3，未給 D4 量測或同條件對照。產線附件：L3 的 Q1 有簽收，Q2 只見佇列標籤。\n\n沒有 Q2 完工或下一班簽收。硬體驗證主管及值班領班各管本軌。兩軌只交紙面草稿，不互閱、不改批次或判定原因。",
+    "taskA": {
+      "title": "寫電測適用範圍",
+      "instruction": "列樣品、設計板版及摘要版，各留出處，請硬體驗證主管核新版證據。"
+    },
+    "taskB": {
+      "title": "寫當班批次交接",
+      "instruction": "分前站與後站、已知與未知；交領班，不填沒有看見的完工。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：列 W37、十九時二十分、只查本軌。",
+      "共用：維持原件及待查，不作批准。",
+      "A軌：預定 D4，X2 摘要是 D3。",
+      "A軌：D4 量測與同條件對照缺，交硬體驗證主管。",
+      "B軌：L3 的 Q1 已有簽收，Q2 僅有佇列。",
+      "B軌：Q2 完工和下一班簽收未見，交值班領班。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "W37 十九時二十分收件，只看電子附件。預定板版 D4，樣品 X2 的電測摘要屬 D3，沒有 D4 量測或同條件對照。我要留原摘要和目前能確認的版次，把新版證據缺口交硬體驗證主管核，仍待查。保留原件，不能據此說設計失敗、調整批次或批准驗收。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "W37 十九時二十分收件，我只讀產線交班附件。L3 前站 Q1 有簽收，後站 Q2 只看見佇列標籤，未見完工或下一班簽收，不能把它寫成已接手。註明原件位置、批號及兩個缺欄，交值班領班核實，先留待查。仍保留原狀態，未代填資料或完成驗收。"
+  },
+  "tools": {
+    "title": "試一下想做設計還是班交",
+    "summary": "帶合成差異表查下一種職缺。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "看實作、分析與分類興趣",
+        "description": "用何倫找願意長期做的任務。",
+        "purposeHint": "把興趣放回職缺環境。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "看自己想要的工作方式",
+        "description": "拿檯面驗證、輪值和領班節奏一起比。",
+        "purposeHint": "目前作答頁與完整興趣報告範例使用簡體中文。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換相鄰的工程或製造職",
+        "description": "可以再比較硬體驗證、測試或生產支援。",
+        "purposeHint": "用同工時和職責問各家雇主。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "保存交件問題",
+        "description": "做一張面試清單，標需核的板版和班表。",
+        "purposeHint": "只使用合成資料。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "電子工程師職業檔案",
+        "href": "/zh-TW/career/jobs/electronics-engineers-except-computer"
+      },
+      {
+        "label": "半導體製程技術員職業檔案",
+        "href": "/zh-TW/career/jobs/semiconductor-processing-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "一頁電測摘要可以判斷整批出問題嗎？",
+      "answer": "先看樣品、設計版、報告條件和適用範圍，再看批次連到哪些證據。失效原因或批次決定須由權責人覆核。"
+    },
+    {
+      "id": "faq-2",
+      "question": "站點有佇列標籤就算已交接嗎？",
+      "answer": "依公司狀態定義。若只有紙面佇列，保留站點、時間和缺證，等領班查正式完工或接手。沒有簽收時不補寫。"
+    },
+    {
+      "id": "faq-3",
+      "question": "2026 年 AI 能做晶圓交班嗎？",
+      "answer": "可用獲准欄位辨批號格式、比版次或提示未填欄；由人查原件和授權，核實物狀態、對外承諾及正式交班。"
+    },
+    {
+      "id": "faq-4",
+      "question": "面談如何比較薪資？",
+      "answer": "先問保底月薪、保證月數、固定津貼及達成條件才付的夜班或績效。查定級、換班和試用調薪。問是不是主要只抄批號、轉發報表而沒有核心交件。依同城、同雇用、同職等、同工時比較。"
+    },
+    {
+      "id": "faq-5",
+      "question": "怎麼分製程技術員與副工程師？",
+      "answer": "看雇主對站點記錄、工程分析、教育程度及輪值的具體分工。不能拿單一公司的任用範圍推為全部職稱。"
+    },
+    {
+      "id": "faq-6",
+      "question": "班別與計時要問到多細？",
+      "answer": "看兩個書面欄位：排班表的在場區間，以及聘書承認的計薪工時。問交班、休息與換裝怎樣列，臨時代班是否可拒絕、是否有補休。電子開發也可能有要求配合客戶與產線的時段，與固定夜班是不同的工時來源。"
+    },
+    {
+      "id": "faq-7",
+      "question": "不想輪班可選電子工程嗎？",
+      "answer": "電子工程也可能因產線、跨廠或驗收而需要支援。先核夜班當班、臨時待命、出差與表定日班四者各占多少，再看雇主書面條件。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "公開薪資原表",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部表3 工業及服務業全體",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部表3 半導體製品產線作業人員",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=35"
+        },
+        {
+          "label": "勞動部表5 電子零組件製造業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=65"
+        },
+        {
+          "label": "勞動部表5 電子零組件製造業產線",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=71"
+        }
+      ]
+    },
+    {
+      "id": "electronic",
+      "title": "電子工程雇主及技師規範",
+      "links": [
+        {
+          "label": "勤眾興業電子硬體工程師",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=364946&HIRE_ID=14774881&R2=11"
+        },
+        {
+          "label": "技師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=J0030022",
+          "note": "第 8 條為年資及例外、執業執照，第 16 條為本人簽署與執業圖記，第 24 條為加入該科技師公會。"
+        },
+        {
+          "label": "技師考試規則修正附件",
+          "href": "https://wwwc.moex.gov.tw/main/controls/wHandEditorExtend_File.ashx?Fun=Menu&file_id=1664&item_id=235&menu_id=235#page=11"
+        }
+      ]
+    },
+    {
+      "id": "line",
+      "title": "半導體技術員與副工程師公開徵才",
+      "links": [
+        {
+          "label": "聯電南科固定夜班技術員，2026 年 10 月歷史索引",
+          "href": "https://careers.umc.com/jobin.php?mid=576",
+          "note": "原雇主頁直取不穩，官方索引可核歷史案識別。正文薪資及班別使用 12 月另一次刊登。"
+        },
+        {
+          "label": "聯電南科製程副工程師",
+          "href": "https://careers.umc.com/jobin.php?mid=460",
+          "note": "2026-04-09 歷史職缺索引，製程副工程師為四班二輪固定夜班，與一般技術員分列。"
+        },
+        {
+          "label": "台積電人才招募的職種介紹",
+          "href": "https://www.tsmc.com/static/chinese/careers/index.htm"
+        },
+        {
+          "label": "聯電南科固定夜班技術員，2026-12-01 刊登",
+          "href": "https://www.1111.com.tw/job/132050765/",
+          "note": "聯華電子於 1111 刊登。四班二輪做二休二，夜班平均 40,500 元、待遇面議。是與十月不同的一次招募。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,582 @@
+{
+  "hero": {
+    "directAnswer": "A video game designer writes a tutorial change when players miss the action that finishes their first turn. A web developer checks whether the companion rules page identifies the correct edition and makes its download state understandable. The designer specifies a player decision, feedback and the observable next move. The developer owns how the browser experience behaves and supplies the versioned evidence for its review. Choose game design to define how the game teaches its rules. Choose web development to build or maintain an interface against a requirement. The title can overlap on a small team, so ask which artifact the position has to deliver.",
+    "roleA": {
+      "badgeTitle": "Video Game Designer",
+      "riasecLabel": "Holland AIE",
+      "aliases": "Game Designer, Level Designer",
+      "keywords": "Core loop, tutorial cue, playtest note"
+    },
+    "roleB": {
+      "badgeTitle": "Web Developer",
+      "riasecLabel": "Holland CIA",
+      "aliases": "Web Developer, Web Architect",
+      "keywords": "Page state, content version, acceptance record"
+    },
+    "interviewBoundaryTitle": "Discover the required outcome",
+    "interviewBoundaryQuestions": [
+      "Would I own a game rule or implement a specified experience in a browser?",
+      "Which feedback am I expected to interpret and what is accepted as finished work?"
+    ],
+    "riasecBoundaryNote": "Holland interests can inform what you sample. Look at the required roles and actual projects before choosing an entry path."
+  },
+  "topology": {
+    "title": "The tutorial and the rules page have two different jobs",
+    "summary": "The game teaches a player a turn. The companion page helps a visitor find the information that matches the edition they have.",
+    "ariaLabel": "Gameplay change and web content acceptance",
+    "leftZoneTitle": "Gameplay design",
+    "leftSteps": [
+      {
+        "title": "Name the player’s decision",
+        "detail": "Describe what the player is trying to do and what they need to notice. Make the turn objective smaller than the entire game."
+      },
+      {
+        "title": "Specify the rule and feedback",
+        "detail": "Write a short game design document with an input, outcome and visible confirmation. Consider what the player thinks when they choose before all conditions are met."
+      },
+      {
+        "title": "Prepare a bounded observation",
+        "detail": "Define what a later observer should record and which hesitation would send the design back for revision. Keep current observations separate from a prediction about the proposed cue."
+      }
+    ],
+    "centerZoneTitle": "Where the two specifications meet",
+    "upperBridge": {
+      "title": "Use the same edition",
+      "line1": "A rule can be correct for one version and misleading for another.",
+      "line2": "Record the source version on the page and in the design notes."
+    },
+    "lowerBridge": {
+      "title": "Keep acceptance visible",
+      "line1": "A rule proof and a web page acceptance record answer different questions.",
+      "line2": "Name the owner who can move each version forward."
+    },
+    "rightZoneTitle": "Web development",
+    "rightSteps": [
+      {
+        "title": "Read the page requirements",
+        "detail": "Identify the audience, edition and approved next action. A content state should explain what is available and how to tell a pending edition from a verified one."
+      },
+      {
+        "title": "Compare expected and recorded output",
+        "detail": "Use the candidate reference to evaluate the separate page states. Record what the available evidence does and does not cover, with the exact edition and version."
+      },
+      {
+        "title": "Hand over the decision record",
+        "detail": "Attach the observed and expected states to the proposed change. Give the designated reviewer the unresolved issues before requesting final approval."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight day-to-day differences in designing a game or developing a site",
+    "summary": "Five rows open by default. Expand 3 more: Typical employers and industries, Schedule, Progression.",
+    "roleAColumn": "Video Game Designer",
+    "roleBColumn": "Web Developer",
+    "expandButtonLabel": "Show 3 rows: Typical employers and industries, Schedule, Progression",
+    "collapseButtonLabel": "Hide 3 rows: Typical employers and industries, Schedule, Progression",
+    "rows": [
+      {
+        "id": "core-work-product",
+        "dimension": "Core work product",
+        "roleA": "A game design document, level brief or annotated tutorial specification describes one choice, the game’s reaction and what players need to learn next.",
+        "roleB": "An implemented site or interface change with versioned acceptance evidence. For a documentation page, the record also identifies the correct edition and expected content states.",
+        "defaultVisible": true
+      },
+      {
+        "id": "frontline-tools",
+        "dimension": "Frontline tools",
+        "roleA": "Game or level editors, spreadsheets, whiteboards and playtest notes. Designers often need to communicate a rule to artists, programmers and other designers.",
+        "roleB": "Code editor, version control, browser tools and issue tracker. The developer must be able to tell which change and environment a review is about.",
+        "defaultVisible": true
+      },
+      {
+        "id": "what-you-decide",
+        "dimension": "What you decide",
+        "roleA": "The designer may own mechanics or level flow and propose a tutorial cue. The producer or design lead can define scope and approve the next design version.",
+        "roleB": "A developer decides how to meet assigned requirements and presents evidence for review. Product and release staff can own content and final approval.",
+        "defaultVisible": true
+      },
+      {
+        "id": "working-conditions-and-friction",
+        "dimension": "Working conditions and friction",
+        "roleA": "An elegant rule may confuse first-time players. A prototype can return from review several times, and a milestone or budget may rule out the biggest change.",
+        "roleB": "One content or behavior change can affect many pages. You may spend a day clarifying expected states or revising an implementation that passed an initial review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "education-and-transition-sample",
+        "dimension": "Education and transition sample",
+        "roleA": "Ask whether the employer values design coursework, a degree or comparable project evidence. A one-page rule, paper prototype and anonymized observation record can show design reasoning.",
+        "roleB": "BLS notes varying education requirements. Bring an authorized work sample that shows scope, version and an accessibility or behavior decision, with the intended and observed result clearly marked.",
+        "defaultVisible": true
+      },
+      {
+        "id": "typical-employers-and-industries",
+        "dimension": "Typical employers and industries",
+        "roleA": "Game studios and independent projects may divide narrative, systems and level work differently. Ask which parts the designer actually owns on that team.",
+        "roleB": "Software teams, agencies and organizations maintaining public or commercial websites can have different review and customer needs. Ask which applications you would develop or maintain.",
+        "defaultVisible": false
+      },
+      {
+        "id": "schedule",
+        "dimension": "Schedule",
+        "roleA": "Project milestones can concentrate design reviews and work that depends on other departments. Ask about the regular cadence and the period before delivery.",
+        "roleB": "Feature deadlines, maintenance needs and release calendars can interrupt planned work. Ask whether the job includes regular or occasional after-hours coverage.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Progression",
+        "roleA": "Look for responsibility for a full mechanic, level or system and an opportunity to work with real review evidence. Increasing scope can mean reviewing other designers’ work.",
+        "roleB": "Look for larger component responsibility, better technical review access or the ability to maintain a feature after it ships. Ask how teams evaluate evidence quality.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The first move is unclear and the rules page labels a pending edition as current",
+    "summary": "Both observations belong in the project record. The notes are not enough to conclude that one caused the other.",
+    "triggerLabel": "Tutorial and edition mismatch: ",
+    "triggerBody": "Some players select the mail step before using the mark step. Separately, the web page record labels the wrong rules edition. The release owner needs both findings without a single speculative cause.",
+    "triggerCaveat": "The game and web record are original paper exercises. An observed cue, a page label and a release decision have separate evidence.",
+    "rows": [
+      {
+        "stage": "Read the player note",
+        "roleLabel": "Video Game Designer",
+        "tone": "roleA",
+        "verifiedFacts": "The note records which move players attempted first.",
+        "openGaps": "No observation exists for a different tutorial cue.",
+        "actionAndApproval": "Propose a specific response that shows the prerequisite at the moment it matters."
+      },
+      {
+        "stage": "Compare the edition labels",
+        "roleLabel": "Web Developer",
+        "tone": "roleB",
+        "verifiedFacts": "P4 identifies E2 as the approved edition and E3 as pending. W4 labels E3 as the displayed edition.",
+        "openGaps": "The page record does not show the fallback state or accessibility review.",
+        "actionAndApproval": "Log the mismatch. Propose a clear pending-edition label or a fallback to the approved E2 and send the proposal to Ren for review."
+      },
+      {
+        "stage": "Write a reviewable revision",
+        "roleLabel": "Video Game Designer",
+        "tone": "roleA",
+        "verifiedFacts": "The design handoff can define the action and the expected feedback without requiring art or implementation.",
+        "openGaps": "A proposal can still change after review and later observation.",
+        "actionAndApproval": "Name the appropriate approving person and keep the original playtest evidence separate."
+      },
+      {
+        "stage": "Leave the approval status explicit",
+        "roleLabel": "Web Developer",
+        "tone": "roleB",
+        "verifiedFacts": "A candidate can be identified and its text compared with official project content.",
+        "openGaps": "The final page release remains pending.",
+        "actionAndApproval": "Record what the page can show under approved content and what is still open."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What another teammate can verify",
+    "recoveryAcceptanceCriteria": [
+      "The player action and next expected response are described in the design handoff.",
+      "The page acceptance record contains edition, content source and unobserved state.",
+      "Each reviewer can see what is proposed, what was observed and which approval remains pending."
+    ],
+    "defenseLayerNote": "A clearer game cue changes the proposed experience inside a turn. A clearer page label helps a visitor find the right version of the rules."
+  },
+  "payAndCerts": {
+    "title": "Read the two wage categories before comparing offers",
+    "summary": "The design estimate covers a much broader group than video game designers. The web developer row names the published occupation.",
+    "salaryHeading": "May 2025 U.S. national annual wages",
+    "salaryBody": "The $126,230 75th percentile for Web Developers is $22,230 above the $104,000 median for the broader Web and Digital Interface Designers category. May 2025 national BLS OEWS lists $53,750, $73,290, $104,000, $158,820 and $201,550 for that broader category (15-1255) at P10, P25, median, P75 and P90. O*NET maps Video Game Designers to that row, which cannot isolate their pay. Web Developers (15-1254) reports $48,100, $64,230, $92,650, $126,230 and $162,290. The published group medians differ by $11,350. OEWS measures gross straight-time wages for covered employees, excluding overtime premiums, shift differentials, employer-paid benefits and self-employment earnings.\n\nGame design offers can differ in access to a full feature, expected revision work and pay around milestones. Web jobs can differ in how much of a site is owned by one developer, what support duties appear after delivery and who handles review. Ask whose feedback changes the assignment, which guarantees are written, and whether reviews, on-call coverage or shift differentials affect cash. Compare employment in the same market and at similar responsibility before inferring a pay advantage.\n\nMake a 90-day comparison with guaranteed pay, work hours and pay dates. List revision or support hours and any paid standby separately. Attach expected incentive timing, insurance deductions, equipment costs and travel. For contracts, ask which milestone earns payment and how many revisions are included. Compare annual numbers after the amount and timing make sense. Treat royalties, speculative bonuses and self-employment costs separately.",
+    "certs": [
+      {
+        "name": "Game-design and web-development assignment",
+        "officialScope": "O*NET describes defining game mechanics or features and communicating design to production teams. It describes web developers building or maintaining web products and documenting technical requirements and results.",
+        "workplaceBoundary": "A certificate or degree can document training. A real approval still comes from the organization and the role assigned in the project. A paper game specification and a web acceptance record do not carry the same approval.",
+        "verificationTips": "Ask what stage of a game or site you would own, and who can approve implementation, accessibility review and release.",
+        "officialLinks": [
+          {
+            "label": "O*NET Video Game Designers",
+            "href": "https://www.onetonline.org/link/summary/15-1255.01"
+          },
+          {
+            "label": "O*NET Web Developers",
+            "href": "https://www.onetonline.org/link/summary/15-1254.00"
+          }
+        ]
+      },
+      {
+        "name": "Public web accessibility examples",
+        "officialScope": "California’s state web policy describes AB 434’s requirement for departments to post accessibility certification for their state entity website. New York ITS policy §4.3 sets January 1, 2027 for state entity websites, including covered third-party sites, to conform to WCAG 2.2 Level AA or successor guidelines.",
+        "workplaceBoundary": "These examples apply to specified public websites and providers. They concern the web work at issue in each project. A heading or label review alone does not establish conformity.",
+        "verificationTips": "Ask who records review scope and evidence, and who signs or publishes required certification for the actual site.",
+        "officialLinks": [
+          {
+            "label": "California state web accessibility policy",
+            "href": "https://webstandards.ca.gov/web-policies/accessibility/"
+          },
+          {
+            "label": "New York ITS accessibility of information and communication technology",
+            "href": "https://its.ny.gov/system/files/documents/2026/11/nys-p08-005-accessibility-of-information-communication-technology-1.pdf"
+          },
+          {
+            "label": "W3C Understanding 2.4.6 Headings and Labels",
+            "href": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions about an ordinary project",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Design",
+        "question": "Would I write the game rule and see the next playtest or take revision notes only?"
+      },
+      {
+        "label": "Development",
+        "question": "Who approves web content and who owns its accepted page behavior?"
+      },
+      {
+        "label": "Cash",
+        "question": "Which milestone, support hours and benefits are in the written offer?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Try a game specification and a page-state record",
+    "summary": "Work from a small input you can explain in an interview. Keep game rules and web content easy to distinguish.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "specify-a-decision-and-feedback",
+        "track": "roleA",
+        "label": "Specify a decision and feedback",
+        "summary": "Write one player choice, a visible result and what the player can do next.",
+        "interviewQuestions": [
+          "Have you seen a short game design document that the team can use with no other context?"
+        ]
+      },
+      {
+        "id": "read-playtest-notes",
+        "track": "roleA",
+        "label": "Read playtest notes",
+        "summary": "Summarize observable actions across a tiny sample. Retain one uncertainty the designer still needs.",
+        "interviewQuestions": [
+          "How does a design revision move from a playtest to approval?"
+        ]
+      },
+      {
+        "id": "describe-supported-page-states",
+        "track": "roleB",
+        "label": "Describe supported page states",
+        "summary": "List what an edition page says when rules are available and when a new edition awaits approval.",
+        "interviewQuestions": [
+          "What page cases would I own before a reviewer looks at the work?"
+        ]
+      },
+      {
+        "id": "trace-a-requirements-record",
+        "track": "roleB",
+        "label": "Trace a requirements record",
+        "summary": "Pair expected contents with an observed version and identify what the evidence leaves open.",
+        "interviewQuestions": [
+          "What does the acceptance record need to make a change easy to review?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "check-design-autonomy",
+        "track": "roleA",
+        "label": "Check design autonomy",
+        "summary": "Find out whether the role defines mechanics, tunes a finished level or documents another person’s design.",
+        "interviewQuestions": [
+          "How often would I see actual playtest evidence?"
+        ]
+      },
+      {
+        "id": "check-delivery-and-maintenance-split",
+        "track": "roleB",
+        "label": "Check delivery and maintenance split",
+        "summary": "Ask how much work involves new behavior, review or supporting existing sites.",
+        "interviewQuestions": [
+          "Would after-hours work be expected or covered by another team?"
+        ]
+      },
+      {
+        "id": "check-cross-team-review",
+        "track": "roleB",
+        "label": "Check cross-team review",
+        "summary": "Find out who checks content facts and accessibility and who can accept a customer-facing change.",
+        "interviewQuestions": [
+          "Which reviewer needs to see my work before it becomes part of a release?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      {
+        "label": "Ask for a sample week",
+        "question": "What did someone in this role create and what part asked for revision?"
+      },
+      {
+        "label": "Bring a bounded work sample",
+        "question": "Which part of my original paper exercise best resembles your entry assignment?"
+      }
+    ],
+    "crossTrackNote": "If you mostly want to change the player decision, investigate gameplay design. If you mostly want to own the reliability of a browser experience, investigate development.",
+    "offlinePrintHint": "Save the employer, artifact, reviewer and work schedule beside each answer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with Moth Post and its rules page",
+    "summary": "Choose one track. Spend one minute reading, three drafting and one checking. The O*NET and W3C sources provide context. This is an original synthetic paper record.",
+    "publicLinks": [
+      {
+        "label": "O*NET Video Game Designers",
+        "href": "https://www.onetonline.org/link/summary/15-1255.01"
+      },
+      {
+        "label": "O*NET Web Developers",
+        "href": "https://www.onetonline.org/link/summary/15-1254.00"
+      },
+      {
+        "label": "W3C Understanding 2.4.6 Headings and Labels",
+        "href": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels.html"
+      }
+    ],
+    "factSummary": "Packet M92 is due 14:10. Original game Moth Post requires the player to choose Mark then Mail to finish a turn. Observation G2 shows three of five players try Mail first. No revised cue has been observed. Page note P4 says rules edition E2 is approved for the companion page and E3 is pending. Paper capture W4 labels the displayed version E3. No pending-state observation or page approval is supplied. Uma owns the design note, Wes owns the web acceptance record, and Ren approves either proposed revision. All outputs remain on paper.",
+    "taskA": {
+      "title": "Write a tutorial-change specification",
+      "instruction": "Cite the player order and observation, propose a cue and identify a repeatable observation. Include the edition mismatch, unknowns, cutoff and all three owners."
+    },
+    "taskB": {
+      "title": "Write a web content acceptance record",
+      "instruction": "Document E2, E3 and W4. Propose clear page wording for the pending edition, state the player observation and preserve unobserved states, approvals, cutoff and all owners."
+    },
+    "rubricTitle": "Check the observed records before proposing a change",
+    "rubricPassRule": "Score four Common items plus your chosen track, five total. A complete handoff earns five.",
+    "rubricItems": [
+      "Common: Identify M92 and 14:10.",
+      "Common: Note G2, Mark then Mail, and three of five who tried Mail first.",
+      "Common: Cite P4 and W4, E2 approved, E3 pending and displayed as E3. Keep revised observations and approval open.",
+      "Common: Assign Uma, Wes and Ren.",
+      "Track A: Provide a specific cue and success observation.",
+      "Track B: Provide an edition-state disposition and pending label."
+    ],
+    "sampleAnswerA": "M92 design note due 14:10. G2 saw three of five try Mail before Mark. Cue: show “Mark the letter first” when Mail is chosen early. Later record who chooses Mark then Mail. No revised cue result. P4 approves E2. E3 is pending and W4 labels E3. Pending-state evidence and approval are absent. Uma owns design, Wes owns web acceptance and Ren approves either revision. Leave the proposal in review.",
+    "sampleAnswerB": "M92 web handoff due 14:10. P4 approves E2. W4 shows E3 although E3 is pending. Proposed text: “Current rules: E2. E3 is under review.” No pending-state observation or approval is available. G2 found three of five tried Mail first. Mark then Mail is required and the revised cue has no result. Wes owns web acceptance, Uma owns the design note and Ren approves either proposed revision.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day paper portfolio",
+    "title": "Create a sequence of small, independent artifacts",
+    "summary": "Use the printed inputs or exact public source section. Keep the title and acceptance condition on each finished artifact.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Game design portfolio",
+        "badge": "Track A",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET Video Game Designers, Tasks. Write a core loop for original game Lantern Index: choose a shelf, reveal one color card, and score a point if it matches a printed color target. Accept if a reader can identify choice, feedback and scoring."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draft a difficulty note for original game Moss Count. A round has three attempts. First card asks for one token, second asks for two and third for three. Accept if the note explains what gets harder and predicts a clear observation without claiming results."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a playtest evidence table: four participants saw a gate cue, two used it without help and one needed the instruction repeated. No other action is recorded for the fourth. Accept if all four outcomes are accounted for and the missing outcome stays unknown."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a scope memo for an original board-game update. Team has one review slot. Option X clarifies the score text and can be judged on the printed card. Option Y adds a new map whose rules are unavailable. Accept if the recommended option and missing evidence are explicit."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Web development portfolio",
+        "badge": "Track B",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read W3C Understanding 2.4.6, Intent. Annotate three labels for a synthetic reading club page: Meeting date, Location, and Reserve a place. Accept when the reason for each label matches the actual information."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a requirements sheet for an archive page with approved issue 4, planned issue 5 and no publication date. Accept if the sheet defines one appropriate display for each edition without guessing a date."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a static acceptance comparison. R7 expects South Hall and Tuesday 9:00. Paper record P2 shows South Hall and Tuesday 10:00. No review is signed. Accept when the document shows a location match, time mismatch and approval gap."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build a supersession note for page copy P3. Version 4 says Add a reservation. Version 5 approved by Editor E says Change your existing reservation. Recipients are Designer A and Reviewer B. Accept if they can identify the exact change, owner and replacement."
+          }
+        ]
+      }
+    ]
+  },
+  "pairId": "video-game-designers-vs-web-developers",
+  "locale": "en",
+  "title": "Video Game Designer vs. Web Developer: Who Fixes the First Turn?",
+  "description": "Compare an original game tutorial specification and a companion website evidence handoff, with U.S. wage definitions and a five-minute paper exercise.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Start with the question that would affect your career choice.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore which activity holds your interest when the first design fails.",
+        "purposeHint": "Pick the actual artifact you would want to improve."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Check whether milestone reviews, revisions and maintenance fit your week.",
+        "purposeHint": "Use the result to ask about ordinary work conditions."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Compare a related game, design or development role.",
+        "purposeHint": "Hold the employer expectations or product scope steady."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Save the work sample and approval question.",
+        "purposeHint": "Bring a real criteria question to a hiring conversation."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Video Game Designer",
+        "href": "/en/career/jobs/video-game-designers"
+      },
+      {
+        "label": "Web Developer",
+        "href": "/en/career/jobs/web-developers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "how-should-i-compare-video-game-design-and-web-development-offers",
+      "question": "How should I compare video game design and web development offers?",
+      "answer": "Compare guaranteed cash, bonus terms, shift differentials if offered and paid review time. Ask who owns the tutorial and reads playtest notes, or who owns the interface change and acceptance evidence. Confirm whether those duties change the offered level. If the job mainly transfers notes or files tickets, request an anonymized work sample or a supervised shadow. Compare the same location, hours, benefits and project scope. The OEWS payroll series exclude self-employed people, including independent projects paid another way."
+    },
+    {
+      "id": "does-web-development-include-making-game-rules",
+      "question": "Does web development include making game rules?",
+      "answer": "Some small teams combine them. Ask what rule or implementation you would actually own and who approves the design. A job that implements gameplay still needs clarity about who chooses the intended game behavior."
+    },
+    {
+      "id": "how-can-i-show-game-design-skills-without-an-engine",
+      "question": "How can I show game design skills without an engine?",
+      "answer": "Use an original paper rule, name the action and feedback, and write down what someone actually did as they tried it. Tell a reviewer which decision you made based on the evidence."
+    },
+    {
+      "id": "what-work-sample-helps-a-web-developer-explain-quality",
+      "question": "What work sample helps a web developer explain quality?",
+      "answer": "Show a small, shareable change and its acceptance evidence. Include the relevant version, expected behavior, recorded observation and incomplete review if any."
+    },
+    {
+      "id": "what-can-ai-help-with-in-2026",
+      "question": "What can AI help with in 2026?",
+      "answer": "A tool can summarize playtest notes, suggest clearer labels or draft a comparison of expected states. People still check the original observations, authorship, accessibility scope and approval for the candidate they intend to use."
+    },
+    {
+      "id": "do-the-named-state-web-policies-govern-game-design-jobs",
+      "question": "Do the named state web policies govern game design jobs?",
+      "answer": "They describe public-site obligations in the situations covered. An employer may also apply accessibility criteria to a game, but you need to identify the project, contract and relevant standards."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-u-s-wage-scope",
+      "title": "Occupations and U.S. wage scope",
+      "links": [
+        {
+          "label": "O*NET Video Game Designers",
+          "href": "https://www.onetonline.org/link/summary/15-1255.01"
+        },
+        {
+          "label": "O*NET Web Developers",
+          "href": "https://www.onetonline.org/link/summary/15-1254.00"
+        },
+        {
+          "label": "O*NET wage classification for Video Game Designers",
+          "href": "https://www.onetonline.org/link/localwages/15-1255.01"
+        },
+        {
+          "label": "May 2025 OEWS Web and Digital Interface Designers",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=150000&measure=01&occupation=151255&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Web Developers",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=150000&measure=01&occupation=151254&year=2025"
+        },
+        {
+          "label": "BLS OEWS FAQ, benefits, employee scope and wage exclusions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        }
+      ]
+    },
+    {
+      "id": "public-website-and-accessibility-evidence",
+      "title": "Public website and accessibility evidence",
+      "links": [
+        {
+          "label": "California state web accessibility policy",
+          "href": "https://webstandards.ca.gov/web-policies/accessibility/"
+        },
+        {
+          "label": "New York ITS accessibility of information and communication technology",
+          "href": "https://its.ny.gov/system/files/documents/2026/11/nys-p08-005-accessibility-of-information-communication-technology-1.pdf"
+        },
+        {
+          "label": "W3C Understanding 2.4.6 Headings and Labels",
+          "href": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels.html"
+        }
+      ]
+    }
+  ]
+}

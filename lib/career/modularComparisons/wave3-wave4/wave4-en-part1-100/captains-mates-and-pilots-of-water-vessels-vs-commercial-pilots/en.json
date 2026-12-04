@@ -1,0 +1,598 @@
+{
+  "pairId": "captains-mates-and-pilots-of-water-vessels-vs-commercial-pilots",
+  "locale": "en",
+  "title": "Vessel Captains vs. Commercial Pilots: Navigate a Waterway or Fly a Mission?",
+  "shortTitle": "Vessel Captains vs. Commercial Pilots",
+  "description": "Compare vessel officer and commercial pilot work, pay, credentials and training.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A ferry is preparing for a passenger transfer while a charter flight is scheduled to connect with it. A vessel officer reviews the vessel, waterway and crew information; the commercial pilot reviews the aircraft, flight and weather information. Both must communicate changes, but a harbor report cannot establish an aircraft's current operating conditions, and an airport observation cannot establish a safe vessel speed. The shared passenger schedule is only one part of each professional's separate decision.\n\nCaptains, mates and pilots of water vessels direct or supervise vessels such as ferries and tugboats. Commercial pilots fly aircraft in roles that can include charter, air ambulance or aerial work; the commercial pilot occupational category is distinct from airline pilots. A vessel master, mate and state harbor pilot can have different duties and authority. Ask what the actual job operates, where it operates and what credential, experience and supervision the assignment requires.\n\nO*NET describes the water-vessel occupation as Holland RCE and the commercial pilot occupation as Holland CRE. These interest patterns describe preferred activities, not medical fitness, navigational skill, credentials or readiness to carry passengers. They do not authorize a person to operate an aircraft or vessel.\n",
+    "roleA": {
+      "badgeTitle": "Vessel captain or mate",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Ferry captain, mate, harbor pilot",
+      "keywords": "Waterway, vessel, watch, crew"
+    },
+    "roleB": {
+      "badgeTitle": "Commercial pilot",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Charter pilot, commercial helicopter pilot",
+      "keywords": "Aircraft, flight, weather, crew"
+    },
+    "interviewBoundaryTitle": "What is the assigned operation?",
+    "interviewBoundaryQuestions": [
+      "Which vessel and waterway or aircraft and mission does the job cover?",
+      "Who decides whether each operation can proceed?"
+    ],
+    "riasecBoundaryNote": "Interests describe preferences, not competence, medical eligibility, credentials or authorization."
+  },
+  "topology": {
+    "title": "One connection, two operations",
+    "summary": "Two professionals communicate a shared passenger connection while retaining separate operating responsibilities.",
+    "ariaLabel": "Vessel and aircraft coordination",
+    "leftZoneTitle": "Vessel operation",
+    "leftSteps": [
+      {
+        "title": "Identify",
+        "detail": "Record vessel and passenger connection."
+      },
+      {
+        "title": "Review",
+        "detail": "Assess the assigned watch and current waterway information."
+      },
+      {
+        "title": "Communicate",
+        "detail": "Send schedule questions to the coordination team."
+      }
+    ],
+    "centerZoneTitle": "Shared handoff",
+    "upperBridge": {
+      "title": "Request",
+      "line1": "Keep the same connection reference.",
+      "line2": "Record unresolved passenger or timing conflicts."
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "A coordinator approves only the paper handoff.",
+      "line2": "Vessel and flight decisions remain separate."
+    },
+    "rightZoneTitle": "Flight operation",
+    "rightSteps": [
+      {
+        "title": "Identify",
+        "detail": "Record aircraft and passenger connection."
+      },
+      {
+        "title": "Review",
+        "detail": "Assess the assigned flight and current aviation information."
+      },
+      {
+        "title": "Communicate",
+        "detail": "Return schedule changes or open questions."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Both roles use checklists, instruments and communication under changing conditions. The work setting and records differ: a ferry mate may prepare a vessel watch handoff; a charter pilot may prepare an aircraft and flight briefing. A state-licensed harbor pilot is a separate role with local pilotage authority, not a synonym for every ferry captain. Ask who makes and records each operational decision and what the employer pays for training and recurrent evaluation.",
+    "roleAColumn": "Vessel captain or mate",
+    "roleBColumn": "Commercial pilot",
+    "expandButtonLabel": "Show entry and training, working cost and credentials",
+    "collapseButtonLabel": "Hide entry and training, working cost and credentials",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main output",
+        "roleA": "A vessel movement, watch or crew operation within the assigned role and endorsement.",
+        "roleB": "A flight and related records within the certificate, ratings and operator's procedures.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Evidence",
+        "roleA": "Vessel characteristics, waterway, traffic, tides or currents, weather and crew information.",
+        "roleB": "Aircraft condition, planned route, weather, weight, fuel, airport information and flight requirements.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Nautical charts, radar, radio, depth information and vessel records.",
+        "roleB": "Flight instruments, aviation charts, weather reports, radio and aircraft records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "People",
+        "roleA": "Crew, shoreside staff, harbor services and, where used, a separate harbor pilot.",
+        "roleB": "Crew, operator, passengers, maintenance staff and air traffic services as appropriate.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Decision boundary",
+        "roleA": "The master, mate and local pilot have distinct roles; identify the assignment before assuming authority.",
+        "roleB": "A commercial certificate allows specified compensated operations, but ratings and operational rules still matter.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Entry and training",
+        "roleA": "Coast Guard-approved training and sea service depend on the role; some employers prefer a maritime-academy degree.",
+        "roleB": "Commercial pilots typically train to fly; some employers require or prefer a degree. Aircraft and route determine ratings and experience.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Working cost",
+        "roleA": "Watches, weather, time away from home and responsibility for a vessel and crew vary by employer.",
+        "roleB": "Irregular schedules, travel, recurrent checks, weather decisions and substantial training expense can matter.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Credentials",
+        "roleA": "A federal merchant mariner credential and a particular state's harbor-pilot license serve different scopes.",
+        "roleB": "FAA pilot certification is federal; a certificate alone does not establish authorization for every aircraft or mission.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One passenger connection, separate decisions",
+    "summary": "An invented transportation coordinator receives one passenger-transfer request involving a ferry and a charter aircraft. Vessel mate Ana records the passenger count and expected connection time from the request, and asks the flight side to confirm any schedule change. Pilot Ben checks the same request and returns the expected connection time or an unresolved schedule conflict. Both send the paper handoff to coordinator Morgan Lee. The exercise supplies no actual vessel, aircraft, route, weather or current operating authority.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "Lee may close the paper coordination note when it identifies the same request, records what Ana sent and Ben returned, identifies any unresolved conflict and names the next reviewer. Ana and Ben each correct their own notes; Lee approves only the paper handoff. Neither a schedule match nor the coordinator's approval authorizes sailing, flight, passenger boarding or dispatch. A conflicting count or time stays open for correction and escalation.",
+    "triggerCaveat": "This invented paper handoff does not authorize sailing, boarding or flight.",
+    "rows": [
+      {
+        "stage": "Vessel connection",
+        "roleLabel": "Vessel mate",
+        "tone": "roleA",
+        "verifiedFacts": "The shared request has a passenger count and expected connection time.",
+        "openGaps": "No actual vessel, waterway or current weather is supplied.",
+        "actionAndApproval": "Ana sends the same request and a schedule question to Ben."
+      },
+      {
+        "stage": "Flight connection",
+        "roleLabel": "Commercial pilot",
+        "tone": "roleB",
+        "verifiedFacts": "Ben receives the same passenger-transfer request.",
+        "openGaps": "No actual aircraft, route or current flight weather is supplied.",
+        "actionAndApproval": "Ben returns the expected time or a conflict to Ana and Lee."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Complete or escalate the paper handoff",
+    "recoveryAcceptanceCriteria": "Lee may close the paper coordination note when it identifies the same request, records what Ana sent and Ben returned, identifies any unresolved conflict and names the next reviewer. Ana and Ben each correct their own notes; Lee approves only the paper handoff. Neither a schedule match nor the coordinator's approval authorizes sailing, flight, passenger boarding or dispatch. A conflicting count or time stays open for correction and escalation.",
+    "defenseLayerNote": "For a real trip, the vessel and flight crews use their own current information, applicable rules and operator procedures. An airport METAR is a weather observation for that reporting location; it is not proof of current waterway conditions. A vessel's safe-speed assessment also depends on the prevailing situation. The public source exercise below illustrates how to read information and identify its limits, not how to conduct a voyage or flight."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and credential scope",
+    "summary": "Compare national employee wages and the actual operating assignment.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS annual 10th, 25th, median, 75th and 90th percentiles for captains, mates and pilots of water vessels are $47,420, $63,880, $92,460, $127,180 and $170,640. For commercial pilots the corresponding national figures are $58,850, $84,540, $123,220, $190,440 and $266,620. The vessel category's 75th percentile is above the commercial-pilot median, even though the latter median is higher. These distributions overlap across employers, experience and assignments; neither median predicts a trainee's first offer.\n\nOEWS reports gross straight-time wages for wage and salary workers, excluding self-employed people, overtime and shift differentials. Certain production bonuses and commissions are included, while nonproduction bonuses are excluded. Employer benefit costs are not the quoted wage. A vessel job may quote a schedule, day rate or salary and provide separate travel terms. An aviation employer may quote an annual or hourly base and separately specify duty, flight, reserve or training pay. These are offer questions, not guaranteed compensation structures or direct conversions to annual earnings.\n\nFor a five-year estimate, add paid months multiplied by assumed gross monthly pay and subtract net tuition, training fees and borrowing costs. Record medical examinations, required equipment and travel separately; compare taxes and benefits rather than calling the result take-home pay. A paid deck trainee and a student paying for flight time may begin earning on different dates. Use the actual training path, financing and paid schedule, and test a slower hiring scenario rather than inserting a national median as a starting wage.",
+    "certs": [
+      {
+        "name": "Coast Guard merchant mariner credentials",
+        "officialScope": "The Department of Transportation Maritime Administration describes Coast Guard merchant mariner credentials and endorsements. A credential's permitted work depends on its endorsements, and requirements vary with the role, vessel and route. Ask a prospective employer which endorsement, sea service, examinations and medical certificate the position requires. A deck-entry pathway can involve paid work while experience accumulates; a maritime academy can combine a bachelor’s degree with an officer credential, and some employers prefer academy graduates. The academy path may involve tuition and a different schedule; ask the school about its service obligations. Neither a job title nor a paper exercise establishes qualification to stand a watch.",
+        "workplaceBoundary": "Credentials and endorsements vary with the actual work.",
+        "verificationTips": "Ask NMC and the employer about the vessel, route and endorsement.",
+        "officialLinks": [
+          {
+            "label": "MARAD: Military to Mariner",
+            "href": "https://www.maritime.dot.gov/outreach/military-mariner"
+          }
+        ]
+      },
+      {
+        "name": "FAA commercial pilot certificate",
+        "officialScope": "FAA pilot certificates and ratings govern pilot privileges, while the aircraft and operation determine additional requirements. The FAA describes a commercial certificate as allowing specified compensated operations, not every possible flight for hire. Requirements depend on aircraft category and class, training and regulations; the often-quoted 250 hours is not a universal rule for every aircraft and training path. BLS says commercial pilots typically complete flight training and some employers require or prefer a degree, while airline pilots typically need a bachelor’s degree. Ask a school for the specific certificate, rating, estimated hours, full costs and financing, then ask employers what experience and recurrent training the actual job requires.",
+        "workplaceBoundary": "The certificate does not authorize every aircraft or operation.",
+        "verificationTips": "Ask the school and operator about the aircraft and training route.",
+        "officialLinks": [
+          {
+            "label": "FAA commercial pilot certificate",
+            "href": "https://www.faa.gov/faq/how-do-i-get-commercial-pilot-license-certificate"
+          }
+        ]
+      },
+      {
+        "name": "California and Washington harbor pilotage",
+        "officialScope": "California's Board of Pilot Commissioners licenses and regulates pilots for specified San Francisco-area and Monterey waters and describes an examination and trainee program requiring qualifying experience. Washington's Board of Pilotage Commissioners describes examination, training and licensing for its Puget Sound and Grays Harbor pilotage districts. These state examples concern particular harbor-pilot paths; they are not a claim that every ferry mate needs both licenses or that they apply to commercial aircraft pilots. Check the precise waterway, vessel and role with the relevant board and Coast Guard.",
+        "workplaceBoundary": "State pilotage is distinct from FAA aircraft pilot certification.",
+        "verificationTips": "Check the actual state, district and vessel assignment.",
+        "officialLinks": [
+          {
+            "label": "California Board of Pilot Commissioners",
+            "href": "https://bopc.ca.gov/become-a-pilot/"
+          },
+          {
+            "label": "Washington pilotage process",
+            "href": "https://pilotage.wa.gov/process-overview"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the assigned operation",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Which vessel, waterway, aircraft or mission does this role cover?"
+      },
+      {
+        "label": "Review",
+        "question": "Who reviews a schedule conflict and decides each operation?"
+      },
+      {
+        "label": "Training",
+        "question": "What paid instruction, medical checks and recurrent training are provided?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two paper portfolios",
+    "summary": "Use freely readable sources and invented records. The assignments are for comparing information and responsibilities; do not operate a vessel or aircraft, make a real movement decision, use private passenger data or imply that a paper portfolio provides a credential. Keep links and dates next to each note so a reviewer can locate the source.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Vessel officer",
+        "badge": "Water",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's water-vessel officer tasks. Map an invented watch handoff, a question for the master and a separate local-pilotage question. Cite two tasks and label the roles; do not assume every master is a state harbor pilot."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read Coast Guard Navigation Rules handbook Rules 5 and 6. Create a reference card identifying lookout and two safe-speed factors, then list two current inputs an actual vessel would need. Do not set a speed or plan a passage."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the California and Washington pilotage boards' training pages. Make a two-state question sheet showing which agency and district is involved, and ask how the relevant federal credential relates to the specific state path."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the Department of Transportation Maritime Administration’s Military to Mariner page. For an invented candidate, fill a source-cited checklist with the Coast Guard as credentialing authority, one licensed and one unlicensed endorsement category described there, and fields for the proposed vessel and route. Mark the individual endorsement, medical status and current eligibility as unknown; ask the Coast Guard and employer about them. This is not an eligibility determination."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Commercial pilot",
+        "badge": "Air",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's commercial pilot tasks. Map an invented flight briefing, operator handoff and a question for maintenance. Cite two tasks and distinguish this occupation from the airline-pilot category."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the NWS METAR example. Prepare a source note containing location, day and UTC time, wind units and the missing month and year. Explain why the example cannot replace current flight weather; do not make a flight decision."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read FAA information on commercial pilot certification. Make a question list for a school identifying aircraft category, rating, training route, estimated hours, full price and how longer training would affect the budget."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build an invented five-year training and earnings worksheet with explicitly assumed dates and figures. Separate paid months, tuition, financing, medical and equipment costs, taxes and benefits. Ask an employer which scheduled training time is paid; do not use it to promise employment."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions",
+    "summary": "Water-vessel jobs can range from a local ferry with scheduled passenger service to a tug, offshore vessel or larger ship with different watches and time away. A mate's responsibility may center on a watch, deck operation and reporting to the master. A state harbor pilot may bring local waterway expertise under a separate pilotage system. Ask about rotations, vessel type, crew size, accommodation, paid travel, credential renewal and who pays for required training. A local commute and a multiweek assignment can create very different household budgets even at similar quoted pay.\n\nCommercial pilot roles can include instructional flying, aerial work, charter and air ambulance operations, depending on the employer and the pilot's ratings and experience. Fixed-wing and helicopter jobs are not interchangeable. Ask about aircraft type, duty and reserve schedules, how flight and nonflight time are paid, overnight travel, medical requirements, recurrent checks and the operator's support for training. A commercial pilot certificate is a step in a career, not a promise of an airline seat or a particular starting salary.\n\nSkills such as weather awareness, communication and disciplined records can transfer between the water and air. The licensing, physical environment, equipment and operating rules do not transfer automatically. A mariner considering flight should budget for instruction and credentialing; a pilot considering maritime work should investigate sea service and the applicable endorsement. Talk to employers and schools before paying for a program, and ask for written costs, likely unpaid periods and a realistic plan if training takes longer than expected.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Vessel handoff",
+        "summary": "Identify the watch, vessel and unresolved questions.",
+        "interviewQuestions": [
+          "Who reviews the watch handoff?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Flight briefing",
+        "summary": "Identify the aircraft, flight and missing current inputs.",
+        "interviewQuestions": [
+          "Who reviews the flight briefing?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Waterway information",
+        "summary": "Distinguish local conditions and current records.",
+        "interviewQuestions": [
+          "How does the crew communicate changes?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Weather information",
+        "summary": "Check report location, time and units.",
+        "interviewQuestions": [
+          "How does the operator obtain current information?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Rotations",
+        "summary": "Ask about vessel type, watches and time away.",
+        "interviewQuestions": [
+          "Who pays for credential renewal?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Flight schedule",
+        "summary": "Ask about reserve, duty, travel and paid training.",
+        "interviewQuestions": [
+          "What time is paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Pilotage scope",
+        "summary": "Separate state harbor pilotage from a vessel mate role.",
+        "interviewQuestions": [
+          "Which district and endorsement matter?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Training cost",
+        "summary": "Compare aircraft category, ratings and financing.",
+        "interviewQuestions": [
+          "What happens if instruction takes longer?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who makes each operational decision and records a conflict?"
+    ],
+    "crossTrackNote": "A paper exercise does not authorize a flight or vessel movement.",
+    "offlinePrintHint": "Bring these questions to an employer or school."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read an instructional weather report",
+    "summary": "Choose one track and spend five minutes on a paper note. Read the two public references, keep the report location and date limitations visible, and identify the current information that is missing. The note cannot authorize a flight or vessel movement.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "NWS: What’s a METAR?",
+        "href": "https://www.weather.gov/asos/METAR.html",
+        "note": "Read the METAR Description and its example; the month and year are not specified."
+      },
+      {
+        "label": "Coast Guard navigation rules, printed pages 7–8",
+        "href": "https://navcen.uscg.gov/sites/default/files/pdf/navRules/Handbook/NOAANavigationRulesStandardSize.pdf#page=7",
+        "note": "Read Rules 5 and 6, including the safe-speed factors."
+      }
+    ],
+    "factSummary": "An invented training coordinator Morgan Lee requests separate paper notes from a vessel officer and a commercial pilot. Lee approves the notes; the assigned officer or pilot corrects their own note. The example does not authorize a voyage, flight, equipment operation or dispatch. No vessel, flight, local weather or current forecast is supplied.",
+    "taskA": {
+      "title": "Track A · Vessel note",
+      "instruction": "From the NWS example identify the observation location and the stated prevailing visibility in meters. Then identify two factors Rule 6 lists for all vessels when determining safe speed. Give two current vessel-specific or waterway inputs needed before an actual navigation decision, name Lee as recipient, and explain why the airport example does not establish present marine conditions or a safe speed."
+    },
+    "taskB": {
+      "title": "Track B · Flight note",
+      "instruction": "From the same NWS example identify the airport, observation time in UTC and reported wind direction and speed with units. Give two current flight-specific or weather inputs needed before a real flight decision. Explain the difference between Lee approving the paper note and the pilot correcting it, and why the instructional observation with no month or year cannot establish present flight conditions or authorize departure."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite the source agency and document, identify the airport and give two missing current inputs.",
+      "Common: Distinguish the incomplete-date teaching example from present conditions; escalate inconsistencies to Lee.",
+      "Track A: Cite Coast Guard Rule 6 and printed pages 7–8; give visibility, two factors and Lee as recipient.",
+      "Track A: Explain why the example does not establish current marine conditions or a safe speed.",
+      "Track B: Give observation time, wind direction and units; distinguish approval from correction and state the present-condition and departure limits."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: The National Weather Service's “What's a METAR?” example identifies LBBG, Burgas Airport in Bulgaria, and prevailing visibility of 1,400 meters. The Coast Guard's International & U.S. Inland Navigation Rules handbook, printed pages 7–8, lists visibility and traffic density among Rule 6 factors. Before an actual vessel decision, current waterway traffic and the vessel's maneuvering characteristics are missing. The incomplete-date airport example does not establish present marine conditions or a safe vessel speed. I would leave inconsistent information open and escalate it to Lee.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "The National Weather Service's “What's a METAR?” example identifies LBBG, Burgas Airport in Bulgaria. Its 041600Z observation means the fourth day of an unspecified month at 16:00 UTC; wind is from 120 degrees at 12 meters per second. Current departure-airport weather and the actual aircraft and flight details are missing. Lee approves the paper note; the assigned pilot corrects it. This incomplete-date teaching example cannot establish present conditions or authorize departure. Conflicting information stays open and goes to Lee."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Vessel Captains",
+        "href": "/en/career/jobs/captains-mates-and-pilots-of-water-vessels"
+      },
+      {
+        "label": "Commercial Pilots",
+        "href": "/en/career/jobs/commercial-pilots"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher national median?",
+      "answer": "May 2025 OEWS reports $92,460 for captains, mates and pilots of water vessels and $123,220 for commercial pilots. The groups include different jobs and experience levels; the commercial pilot category is separate from airline pilots. Neither figure is a starting offer."
+    },
+    {
+      "id": "2",
+      "question": "Do the wage distributions overlap?",
+      "answer": "Yes. The water-vessel category's 75th percentile is $127,180, above the commercial pilot median of $123,220. These are points in separate national employee distributions, not a prediction for a particular captain or pilot."
+    },
+    {
+      "id": "3",
+      "question": "Are overtime and bonuses included?",
+      "answer": "OEWS uses gross straight-time wages for employees and excludes overtime, shift differentials and self-employment. Certain production bonuses and commissions are included, while nonproduction bonuses are excluded. Request the employer's written terms for shifts, duty time, travel and incentives."
+    },
+    {
+      "id": "4",
+      "question": "How can I compare offers and advancement?",
+      "answer": "Compare jobs in the same market with similar experience, schedules and responsibility. Convert base pay using the paid hours or days specified in each offer and list reserve, travel, overtime, benefits and training costs separately. Ask how vessel type, route, aircraft rating, supervisory duties and recurrent checks affect grade, raises or incentives. Routine logs and handoffs matter; ask when trainees can take on supervised operational responsibilities instead of only administrative work. A credential or title does not guarantee a higher grade."
+    },
+    {
+      "id": "5",
+      "question": "How should I estimate training cash flow?",
+      "answer": "Sum assumed paid months times gross monthly pay for five years, then subtract tuition, required fees and borrowing costs. List medical, equipment and travel costs and compare taxes and benefits separately. Confirm the actual sea-service or flight-training route, paid periods and financing before comparing scenarios."
+    },
+    {
+      "id": "6",
+      "question": "Do the two state pilot boards license airline pilots?",
+      "answer": "No. The cited California and Washington boards regulate specified maritime pilotage, not FAA aircraft pilot certificates. Their paths apply to particular waters and roles; a ferry mate should not assume that every state harbor-pilot requirement applies to the job."
+    },
+    {
+      "id": "7",
+      "question": "Can AI do this work in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public document; this example does not establish that any employer uses the product. A summary may misread a report's time or location, invent a credential or confuse an airport observation with conditions on the water. Verify current official information and follow operator procedures; generated text cannot replace qualified crew judgment, establish present conditions or authorize movement."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET water vessel officers",
+          "href": "https://www.onetonline.org/link/details/53-5021.00"
+        },
+        {
+          "label": "Vessel officer wages",
+          "href": "https://www.onetonline.org/link/localwages/53-5021.00"
+        },
+        {
+          "label": "O*NET commercial pilots",
+          "href": "https://www.onetonline.org/link/details/53-2012.00"
+        },
+        {
+          "label": "Commercial pilot wages",
+          "href": "https://www.onetonline.org/link/localwages/53-2012.00"
+        },
+        {
+          "label": "BLS wage technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS water transportation careers",
+          "href": "https://www.bls.gov/ooh/transportation-and-material-moving/water-transportation-occupations.htm"
+        },
+        {
+          "label": "BLS airline and commercial pilot careers",
+          "href": "https://www.bls.gov/ooh/transportation-and-material-moving/airline-and-commercial-pilots.htm"
+        }
+      ]
+    },
+    {
+      "id": "regulation",
+      "title": "Federal and state sources",
+      "links": [
+        {
+          "label": "NWS METAR example",
+          "href": "https://www.weather.gov/asos/METAR.html"
+        },
+        {
+          "label": "Coast Guard navigation rules",
+          "href": "https://navcen.uscg.gov/sites/default/files/pdf/navRules/Handbook/NOAANavigationRulesStandardSize.pdf#page=7"
+        },
+        {
+          "label": "MARAD: Military to Mariner",
+          "href": "https://www.maritime.dot.gov/outreach/military-mariner"
+        },
+        {
+          "label": "FAA commercial pilot certificate",
+          "href": "https://www.faa.gov/faq/how-do-i-get-commercial-pilot-license-certificate"
+        },
+        {
+          "label": "California pilotage",
+          "href": "https://bopc.ca.gov/become-a-pilot/"
+        },
+        {
+          "label": "Washington pilotage",
+          "href": "https://pilotage.wa.gov/process-overview"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

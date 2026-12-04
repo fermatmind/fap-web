@@ -1,0 +1,596 @@
+{
+  "hero": {
+    "directAnswer": "A homepage photo works on desktop, but the phone crop cuts out the potter's hands. The photographer checks which part of the image can still tell the story. The web and digital interface designer decides how the export fits the screen, whether it needs alternative text and how people reach the adjacent action. Choose photography if you want to own what the image captures and conveys. Choose interface design if you want to own how people understand and use the screen that contains it.",
+    "roleA": {
+      "badgeTitle": "Photographer",
+      "riasecLabel": "Holland RAC",
+      "aliases": "Commercial Photographer, Editorial Photographer",
+      "keywords": "Contact sheet, crop, usage rights"
+    },
+    "roleB": {
+      "badgeTitle": "Web and Digital Interface Designer",
+      "riasecLabel": "Holland IAC",
+      "aliases": "Digital Interface Designer, Web Designer",
+      "keywords": "Responsive layout, alternative text, handoff"
+    },
+    "interviewBoundaryTitle": "Ask which approval follows your work",
+    "interviewBoundaryQuestions": [
+      "Which sizes and uses are included in the shoot and which require a separate agreement?",
+      "Who accepts the layout, accessibility checks and final handoff to the implementation team?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests. Review an assignment or portfolio against what the employer needs you to deliver."
+  },
+  "topology": {
+    "title": "An image needs to survive the trip to mobile",
+    "summary": "The photographer supplies the meaningful image. The interface designer specifies how people will encounter it on screen.",
+    "ariaLabel": "Photography and responsive interface roles",
+    "leftZoneTitle": "Photo asset preparation",
+    "leftSteps": [
+      {
+        "title": "Read the shot and usage brief",
+        "detail": "Identify the subject, framing and approved distribution. Confirm which applications of the image the rights record covers."
+      },
+      {
+        "title": "Select a workable crop",
+        "detail": "Use the contact sheet, original coordinates and mobile frame. Check whether all meaningful image features fit before creating an export request."
+      },
+      {
+        "title": "Send an asset handoff",
+        "detail": "List crop, format, use and version. Keep unconfirmed file size or rights separate, and give the asset owner the next review."
+      }
+    ],
+    "centerZoneTitle": "Shared homepage hero",
+    "upperBridge": {
+      "title": "Photography handoff",
+      "line1": "Usable crop and documented usage",
+      "line2": "Asset owner and page team"
+    },
+    "lowerBridge": {
+      "title": "Design handoff",
+      "line1": "Responsive spec and accessibility acceptance",
+      "line2": "Accessibility reviewer and release owner"
+    },
+    "rightZoneTitle": "Responsive design",
+    "rightSteps": [
+      {
+        "title": "Identify the purpose on the page",
+        "detail": "Find which information the image adds beyond the title and action. Decide what a person should still be able to understand when the image is unavailable."
+      },
+      {
+        "title": "Specify behavior across widths",
+        "detail": "Record the desktop and mobile image choices, minimum layout conditions and where the button and title are separate in the interface."
+      },
+      {
+        "title": "Request the implementation checks",
+        "detail": "Define the actual preview, load and keyboard review needed before the release owner can publish."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the image brief with the interface brief",
+    "summary": "The photographer makes an image usable for the intended use. A web designer has to make the page usable with the image in place.",
+    "roleAColumn": "Photographer",
+    "roleBColumn": "Web and Digital Interface Designer",
+    "expandButtonLabel": "Show 3 more rows: Entry preparation, Typical context and Next level",
+    "collapseButtonLabel": "Hide 3 rows",
+    "rows": [
+      {
+        "id": "primary-deliverable",
+        "dimension": "Primary deliverable",
+        "roleA": "A licensed set of photographic assets, edited selections, working crops or approved exports. The exact file count and allowed uses depend on the assignment.",
+        "roleB": "A layout or prototype and the specification for how content behaves across screens. An interface handoff can specify interaction, accessibility and implementation acceptance.",
+        "defaultVisible": true
+      },
+      {
+        "id": "frontline-tools",
+        "dimension": "Frontline tools",
+        "roleA": "Camera files, a contact sheet, image editing and export tools, file metadata and a rights register. A crop note helps avoid accidentally cutting the subject out later.",
+        "roleB": "Design files, component or design-system rules, a responsive image specification, browser previews and accessibility checks. An annotated issue report names the environment and state.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-pressure",
+        "dimension": "Work pressure",
+        "roleA": "Shoot dates depend on location, subject or client schedule. Retouching and asset administration can take substantial time after a shoot. Reuse and revisions can invite changes beyond the original scope.",
+        "roleB": "One static layout can look finished while keyboard or narrow-screen behavior remains broken. The job may include multiple review rounds, dependency on engineering and compromise with page performance.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Authority",
+        "roleA": "The photographer delivers and may recommend a crop or separate use. The contract identifies asset permissions, and a client or asset owner can control release decisions.",
+        "roleB": "The designer specifies presentation and review conditions. An accessibility reviewer may check the implementation, and the product or release owner decides when it goes live.",
+        "defaultVisible": true
+      },
+      {
+        "id": "completion-evidence",
+        "dimension": "Completion evidence",
+        "roleA": "The delivered file version, approved crop, image content and intended use can be traced to the brief. A reviewer can tell whether the actual export meets size and quality requirements.",
+        "roleB": "The reviewed build demonstrates expected behavior at relevant sizes. A meaningful alternative, readable real text and operable controls work when the image changes or fails.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry-preparation",
+        "dimension": "Entry preparation",
+        "roleA": "A portfolio can show original images, editing judgment and delivery to a client brief. Employers may value substantial gear or location experience depending on the work.",
+        "roleB": "An interface portfolio can show a layout, decisions and an implementation result. Study user needs, typography, interaction and basic web behavior in the setting you seek.",
+        "defaultVisible": false
+      },
+      {
+        "id": "typical-context",
+        "dimension": "Typical context",
+        "roleA": "Staff photography and commissioned work differ in scheduling, rights, who pays expenses and what a client can request. Ask how long a job takes from briefing through final export.",
+        "roleB": "Product teams, agencies and public institutions can differ in ownership of research, content and quality assurance. Find out who builds and tests the design after handoff.",
+        "defaultVisible": false
+      },
+      {
+        "id": "next-level",
+        "dimension": "Next level",
+        "roleA": "Show that a reliable set of assets can meet a larger brief without creating rights or revision surprises. Check which clients entrust you with more complex projects.",
+        "roleB": "Show that a design system, workflow or feature solves an audience problem across states. Ask what strong ownership means for the employer's next level.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The approved desktop frame works but mobile cuts off the action",
+    "summary": "A studio’s original demonstration image shows a potter's hands shaping a mug. A centered take from the wide image would lose part of the story on a narrow screen.",
+    "triggerLabel": "Preview issue: ",
+    "triggerBody": "The developer needs a mobile crop specification. The photographer's case card gives coordinates and web rights, while the working design still needs a usable preview and an authorized release.",
+    "triggerCaveat": "A crop can preserve the subject and still require export-size, keyboard and page checks. The source card does not approve social use.",
+    "rows": [
+      {
+        "stage": "Specify the asset",
+        "roleLabel": "Photographer",
+        "tone": "roleA",
+        "verifiedFacts": "The original holds the subject off center. The photographer can propose a box that captures both hands and the mug within the intended aspect ratio.",
+        "openGaps": "The actual compressed size and the finished preview still need review. Social use is undocumented.",
+        "actionAndApproval": "Send the proposed mobile file and rights note to the asset lead. Leave the usage extension and final weight unverified."
+      },
+      {
+        "stage": "Specify the page",
+        "roleLabel": "Web and Digital Interface Designer",
+        "tone": "roleB",
+        "verifiedFacts": "The approved desktop art and the alternate crop can be identified separately. The image adds an action the title does not explain.",
+        "openGaps": "The accessibility reviewer still needs the mobile preview and keyboard evidence. The publisher cannot infer permission for another channel.",
+        "actionAndApproval": "Send the annotated layout and acceptance checks to the reviewer. The product owner decides whether the checked version is ready to publish."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Keep the photo and the working page reviewable",
+    "recoveryAcceptanceCriteria": "The asset lead can locate the source and intended crop and confirm how the resulting file is used. The page team can reproduce the desktop and mobile layouts and check meaning, button operation and file size before release.",
+    "defenseLayerNote": "A page that passes one crop review does not automatically pass every accessibility check."
+  },
+  "payAndCerts": {
+    "title": "Compare employee wages with the economics of the job",
+    "summary": "Photography and interface design can both be employee or independent work. The national percentiles and the invoice describe different kinds of pay.",
+    "salaryHeading": "May 2025 U.S. employee annual wage percentiles",
+    "salaryBody": "In May 2025, photographers' national 90th-percentile employee wage of $91,810 was $12,190 below the $104,000 median for web and digital interface designers. BLS OEWS annual national P10, P25, P50, P75 and P90 for Photographers (27-4021) were $30,820, $36,050, $44,660, $62,740 and $91,810. Web and Digital Interface Designers (15-1255) were $53,750, $73,290, $104,000, $158,820 and $201,550. The measured national median difference was $59,340 in the same survey vintage and units. These rows describe employees, excluding self-employed income, employer benefits and overtime premiums. They do not give a portrait booking rate, owner earnings, or a separate figure for a narrower digital design specialty.\n\nFor a photo booking, write down guaranteed creative or delivery fees, permitted usage fees and booked gross. Subtract the costs you pay for such as transport, editing time, rentals and help. Separate reimbursed expenses and contingent work from personal cash. A design employee may have base salary, paid leave, variable pay and benefits. A design contract may offer fewer guarantees. Read actual pay and billable or paid time for both, including who pays for revisions and what happens in a quiet month.\n\nOver five years, compare net costs for education, systems and gear, foregone earnings and what experience builds the next level. Match market, client or employer type and scope. An assignment that does not allow you to show the work can affect what you can prove at the next interview. Ask what experience leads to better briefs or greater interface ownership. Use annual personal cash, hours and benefits to compare offers after separating speculative income.",
+    "certs": [
+      {
+        "name": "Copyright and photography use",
+        "officialScope": "The U.S. Copyright Office explains copyright and works made for hire in its photographer guide and Circular 30. A contract or license may specify media, territory, duration and editing.",
+        "workplaceBoundary": "A client's approval of an image does not by itself settle ownership or clearance for another use. A delivery and a publication decision can have different owners.",
+        "verificationTips": "Read the agreement and its allowed uses. Ask who can approve a crop, a new channel and any portfolio use.",
+        "officialLinks": [
+          {
+            "label": "U.S. Copyright Office photographers guide",
+            "href": "https://www.copyright.gov/engage/photographers/"
+          },
+          {
+            "label": "U.S. Copyright Office Circular 30",
+            "href": "https://www.copyright.gov/circs/circ30.pdf"
+          },
+          {
+            "label": "ASMP working with an assignment photographer",
+            "href": "https://www.asmp.org/wp-content/uploads/2016/04/assignment_photography_guide.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Public digital accessibility requirements",
+        "officialScope": "California CDT publishes Statewide Information Management Manual accessibility resources. The Governor’s site publishes its own SIMM 25B certificate. New York State ITS has an ICT accessibility policy for defined State Entities.",
+        "workplaceBoundary": "Each document has its own scope. W3C WCAG 2.2 is a technical standard. Applicable state policies and federal rules can refer to their own versions and coverage. These are project checks, not design licenses.",
+        "verificationTips": "Identify the actual client and applicable rule. Ask what the developer, independent reviewer and owner must each verify.",
+        "officialLinks": [
+          {
+            "label": "California Governor site SIMM 25B accessibility certificate",
+            "href": "https://www.gov.ca.gov/wp-content/uploads/2025/06/SIMM-25B-Web-Accessibility-Certificate_Gov.CA_.GOV-Signed.pdf"
+          },
+          {
+            "label": "New York State ITS accessibility policy",
+            "href": "https://its.ny.gov/accessibility-information-communication-technology"
+          },
+          {
+            "label": "New York State design system accessibility for content creators",
+            "href": "https://designsystem.ny.gov/foundations/accessibility/content/"
+          },
+          {
+            "label": "W3C Web Content Accessibility Guidelines 2.2",
+            "href": "https://www.w3.org/TR/WCAG22/"
+          },
+          {
+            "label": "U.S. DOJ Title II web rule fact sheet",
+            "href": "https://www.ada.gov/notices/2024/03/08/web-rule/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask who decides on usage and release",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid hours",
+        "question": "What does the agreement cover for travel, edits, research and revisions?"
+      },
+      {
+        "label": "File acceptance",
+        "question": "Who reviews the crop, dimensions and actual compressed weight?"
+      },
+      {
+        "label": "Page approval",
+        "question": "Who verifies the build behaves as specified and who can publish it?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Bring a sample that can be checked",
+    "summary": "Choose an original test photo and a paper interface specification. Show which evidence you would need before either reaches a customer.",
+    "skillsHeading": "Work sample questions",
+    "skillsOptions": [
+      {
+        "id": "make-a-contact-sheet",
+        "track": "roleA",
+        "label": "Make a contact sheet",
+        "summary": "Show variants and mark which hold the intended subject for the display size.",
+        "interviewQuestions": [
+          "What information do you need in the shot brief for a responsive layout?"
+        ]
+      },
+      {
+        "id": "explain-design-at-two-widths",
+        "track": "roleB",
+        "label": "Explain design at two widths",
+        "summary": "Show which image, text and action appear and when to switch art direction.",
+        "interviewQuestions": [
+          "Which devices or widths do you check before accepting the design?"
+        ]
+      },
+      {
+        "id": "write-a-rights-handoff",
+        "track": "roleA",
+        "label": "Write a rights handoff",
+        "summary": "List the stated scope, owner and what permissions are open.",
+        "interviewQuestions": [
+          "Who can clear a channel that the original brief did not cover?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "paid-production-support",
+        "track": "roleA",
+        "label": "Paid production support",
+        "summary": "Ask about scheduling, support and changes to the shot list.",
+        "interviewQuestions": [
+          "Which staff and expenses are included in the brief?"
+        ]
+      },
+      {
+        "id": "access-to-implementation",
+        "track": "roleB",
+        "label": "Access to implementation",
+        "summary": "Find out who checks code or a preview before deployment.",
+        "interviewQuestions": [
+          "Can the designer verify keyboard navigation in an actual build?"
+        ]
+      },
+      {
+        "id": "feedback-responsibility",
+        "track": "roleB",
+        "label": "Feedback responsibility",
+        "summary": "Ask which stakeholders can require a design revision.",
+        "interviewQuestions": [
+          "Who makes the decision when a performance or accessibility issue remains open?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which piece of evidence does your reviewer need before calling this release ready?"
+    ],
+    "crossTrackNote": "Use one real job listing and ask for an example of an ordinary working day.",
+    "offlinePrintHint": "Bring the selected image or layout and one reason why a revision improved it."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes to rescue the homepage image",
+    "summary": "Choose one track. Read for one minute, write for three and check for one. H49 is an original synthetic image card designed for paper. ASMP explains photo commissioning, and W3C and MDN cover interface choices.",
+    "publicLinks": [
+      {
+        "label": "ASMP working with an assignment photographer",
+        "href": "https://www.asmp.org/wp-content/uploads/2016/04/assignment_photography_guide.pdf"
+      },
+      {
+        "label": "W3C alternative text decision tree",
+        "href": "https://www.w3.org/WAI/tutorials/images/decision-tree/"
+      },
+      {
+        "label": "MDN responsive image and art direction guide",
+        "href": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images"
+      }
+    ],
+    "factSummary": "Hero H49 uses an original synthetic 1200 × 800 image card. Coordinates start from its upper left. A potter's hands and clay mug occupy x = 800 to 1000 and y = 250 to 650. The approved desktop version can stay. The mobile frame takes a 480 × 600 crop with a 180 KB file cap. Both alternatives use y = 100 to 700. Centered crop C1 uses x = 360 to 840. Right crop C2 uses x = 660 to 1140. No export weight is recorded.\n\nThe action in the image adds information that the title and “Browse classes” button do not provide. The image card's usage grant covers the website only. Social rights are undocumented. The 15:30 submission goes to the asset lead for the photo track and the accessibility reviewer for the layout track. The product owner alone approves page release and has given no approval.",
+    "taskA": {
+      "title": "Write the photo asset handoff",
+      "instruction": "Choose C1 or C2 using the coordinates. Say which dimensions and budget the export needs, name the allowed use and record what remains unknown."
+    },
+    "taskB": {
+      "title": "Write the design handoff",
+      "instruction": "Choose and justify the mobile crop, propose concise alternative text and specify a preview check for the button, keyboard and asset weight."
+    },
+    "rubricTitle": "Check whether the next reviewer can read the decision",
+    "rubricPassRule": "Use both Common items and both selected track items.",
+    "rubricItems": [
+      "Common: Name H49, C2 or C1 with evidence, and the 15:30 deadline.",
+      "Common: Preserve web-only use, unknown social rights and unverified file size, and name the product owner.",
+      "Track A: Check subject bounds and 480 × 600 and 180 KB requirements.",
+      "Track A: Send the chosen crop to the asset lead.",
+      "Track B: Include purposeful alt text, separate button text and keyboard check.",
+      "Track B: Send the layout and actual-weight check to the accessibility reviewer."
+    ],
+    "sampleAnswerA": "H49 to the asset lead by 15:30. C2 at x 660–1140 and y 100–700 holds the subject rectangle. C1 stops at x 840 and clips it. Export a 480 × 600 crop and check the actual file against 180 KB. Weight remains unverified. The grant covers the website only and social rights are unknown. The approved desktop treatment stays in the brief. This is the photo handoff. Only the product owner can approve release, which remains pending.",
+    "sampleAnswerB": "H49 to the accessibility reviewer by 15:30. Use C2 for mobile because it holds the hands and mug. Keep the desktop art. Use “Hands shaping a clay mug” as the alt text. Ask the accessibility reviewer to confirm in the preview that Browse classes remains real button text and can be activated from the keyboard with visible focus. Have them verify the actual file is at most 180 KB. Its weight is still unknown. Use is web only, with social rights unknown. The product owner has yet to approve release.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "thirtyDayPlugin": {
+    "badge": "Portfolio practice",
+    "title": "Build a photo delivery or responsive design case",
+    "summary": "Use your own images and a paper or local mock layout. Include the source use and the difference between a proposal and a checked build.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Photo campaign asset",
+        "badge": "Photography",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the ASMP commissioning guide to draft a brief for an original image you have the right to use. Mark aspect ratios and intended channels."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a contact sheet or paper sketch. Choose two suitable crops and record which subject details each preserves."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write an asset manifest with versions, sizes and rights terms. Ask a peer to find the correct mobile candidate from the record alone."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Deliver a short asset case that shows the selected crop, verified or pending size and who could expand usage."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Responsive page evidence",
+        "badge": "Interface design",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read MDN art direction guidance and the W3C alt decision tree. Sketch a desktop and mobile layout for an original image."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Specify an image purpose, crop and alternative. Put heading and action in separate interface elements."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a paper acceptance test for narrow width, keyboard use and unavailable images. If using a local mock, document actual checks separately."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Deliver a layout case with evidence, expected file size and remaining checks, and name the final decision owner."
+          }
+        ]
+      }
+    ]
+  },
+  "pairId": "photographers-vs-web-and-digital-interface-designers",
+  "locale": "en",
+  "title": "Photographer vs. Web and Digital Interface Designer: Who Fixes the Mobile Homepage Crop?",
+  "description": "Compare photo delivery and responsive interface design with U.S. pay, rights, accessibility and a five-minute paper exercise.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "tools": {
+    "title": "Choose the tool for your next decision",
+    "summary": "Pick the action that fits where you are in the search.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore artistic, practical and analytical interests.",
+        "purposeHint": "Use before choosing a project."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Compare freelance work, team feedback and schedule variation.",
+        "purposeHint": "Use with the employer's terms."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Read another design or creative comparison.",
+        "purposeHint": "Use to narrow the role shortlist."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Save questions on usage, cash and the final review.",
+        "purposeHint": "Use before your next interview."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Photographer",
+        "href": "/en/career/jobs/photographers"
+      },
+      {
+        "label": "Web and Digital Interface Designer",
+        "href": "/en/career/jobs/web-and-digital-interface-designers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "who-chooses-how-a-photo-is-cropped-on-a-phone",
+      "question": "Who chooses how a photo is cropped on a phone?",
+      "answer": "The photographer can provide a suitable crop and document where it may be used. The interface designer specifies how the responsive page uses it. A particular team may combine those responsibilities. Ask who validates the source, accepts the preview and can release the full page."
+    },
+    {
+      "id": "how-do-i-compare-a-booked-photo-job-with-salary",
+      "question": "How do I compare a booked photo job with salary?",
+      "answer": "Separate a photo assignment's guaranteed creation and usage fees from conditional reuse, gear and travel. For a designer, compare guaranteed pay and paid hours with bonus and benefits listed apart. Ask whether the next level requires owning creative selection or the acceptance criteria for a page. To screen out a role that only resizes exports, ask which live brief or usability finding you would be allowed to own. For similar markets and levels, subtract unreimbursed costs and divide by the total hours including preparation."
+    },
+    {
+      "id": "can-paying-for-the-photo-let-the-client-use-it-everywhere",
+      "question": "Can paying for the photo let the client use it everywhere?",
+      "answer": "The agreement and law determine what the client receives. A project can allow website use while another channel requires different permission. Check the license or transfer, the allowed edits, and whether rights for portfolio use, social media and future campaigns are documented."
+    },
+    {
+      "id": "does-an-image-need-alt-text-if-the-page-has-a-heading",
+      "question": "Does an image need alt text if the page has a heading?",
+      "answer": "It depends on purpose and surrounding content. A photograph that adds meaningful information can need a concise alternative. Some images are decorative or repeat surrounding text. Check the decision in the W3C guidance and test what the real page communicates without the picture."
+    },
+    {
+      "id": "what-can-ai-and-design-software-help-with-in-2026",
+      "question": "What can AI and design software help with in 2026?",
+      "answer": "A tool can propose crop regions, file variants or a first pass at alternative text. The photographer and designer verify subject coverage, omit unsupported details and confirm usage. The design reviewer checks the actual interface and the product owner controls release."
+    },
+    {
+      "id": "which-role-can-i-try-without-a-paid-client",
+      "question": "Which role can I try without a paid client?",
+      "answer": "Make one original image and document two crop choices, then sketch a page that uses it. Ask a peer to follow both handoffs and explain where the image rights, file behavior or alternative text still need a check."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-wages",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET Photographers",
+          "href": "https://www.onetonline.org/link/summary/27-4021.00"
+        },
+        {
+          "label": "O*NET Web and Digital Interface Designers",
+          "href": "https://www.onetonline.org/link/summary/15-1255.00"
+        },
+        {
+          "label": "May 2025 OEWS Photographers",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=270000&measure=01&occupation=274021&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Web and Digital Interface Designers",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=150000&measure=01&occupation=151255&year=2025"
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    },
+    {
+      "id": "photography-agreements-and-rights",
+      "title": "Photography agreements and rights",
+      "links": [
+        {
+          "label": "U.S. Copyright Office photographers guide",
+          "href": "https://www.copyright.gov/engage/photographers/"
+        },
+        {
+          "label": "U.S. Copyright Office Circular 30",
+          "href": "https://www.copyright.gov/circs/circ30.pdf"
+        },
+        {
+          "label": "U.S. Copyright Office AI reports",
+          "href": "https://www.copyright.gov/ai/"
+        },
+        {
+          "label": "ASMP working with an assignment photographer",
+          "href": "https://www.asmp.org/wp-content/uploads/2016/04/assignment_photography_guide.pdf"
+        }
+      ]
+    },
+    {
+      "id": "interface-and-state-accessibility-sources",
+      "title": "Interface and state accessibility sources",
+      "links": [
+        {
+          "label": "W3C Web Content Accessibility Guidelines 2.2",
+          "href": "https://www.w3.org/TR/WCAG22/"
+        },
+        {
+          "label": "W3C alternative text decision tree",
+          "href": "https://www.w3.org/WAI/tutorials/images/decision-tree/"
+        },
+        {
+          "label": "MDN responsive image and art direction guide",
+          "href": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images"
+        },
+        {
+          "label": "MDN img element documentation",
+          "href": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/img"
+        },
+        {
+          "label": "California Governor site SIMM 25B accessibility certificate",
+          "href": "https://www.gov.ca.gov/wp-content/uploads/2025/06/SIMM-25B-Web-Accessibility-Certificate_Gov.CA_.GOV-Signed.pdf"
+        },
+        {
+          "label": "New York State ITS accessibility policy",
+          "href": "https://its.ny.gov/accessibility-information-communication-technology"
+        },
+        {
+          "label": "New York State design system accessibility for content creators",
+          "href": "https://designsystem.ny.gov/foundations/accessibility/content/"
+        },
+        {
+          "label": "U.S. DOJ Title II web rule fact sheet",
+          "href": "https://www.ada.gov/notices/2024/03/08/web-rule/"
+        }
+      ]
+    }
+  ]
+}

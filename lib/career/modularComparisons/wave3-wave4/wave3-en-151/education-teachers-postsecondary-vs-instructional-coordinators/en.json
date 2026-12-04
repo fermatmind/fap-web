@@ -1,0 +1,644 @@
+{
+  "pairId": "education-teachers-postsecondary-vs-instructional-coordinators",
+  "locale": "en",
+  "title": "Postsecondary Education Teachers vs. Instructional Coordinators: Teach the Rubric or Roll It Out Across Schools?",
+  "shortTitle": "Postsecondary Education Teachers vs. Instructional Coordinators",
+  "description": "Compare U.S. teacher-education faculty and instructional coordinators by course design, district implementation, 2025 wages, and a calibration case.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Two schools use the same reading rubric and score the same example two levels apart. A college education instructor can teach future teachers to justify a score with evidence. A district instructional coordinator organizes a calibration check and takes a recommendation about the shared materials or rollout to the person authorized to approve it.",
+    "roleA": {
+      "badgeTitle": "Postsecondary Education Teachers",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Education faculty, education professor, teacher preparation instructor",
+      "keywords": "Adult instruction, syllabus, analytic rubric, candidate feedback"
+    },
+    "roleB": {
+      "badgeTitle": "Instructional Coordinators",
+      "riasecLabel": "Holland SEI",
+      "aliases": "Curriculum coordinator, curriculum specialist, instructional specialist",
+      "keywords": "Curriculum map, adoption review, scoring calibration, professional development"
+    },
+    "interviewBoundaryTitle": "Two questions to ask about the job",
+    "interviewBoundaryQuestions": [
+      "Who owns the adult candidate's rubric score, and who owns how a district tests whether teachers can apply a shared scoring rule?",
+      "Would this position teach or coach, recommend adopted materials, or supervise and evaluate staff under a separate administrative assignment?"
+    ],
+    "riasecBoundaryNote": "FermatMind’s SIC and SEI badges rank occupational interests. Both highlight Social activities such as teaching and supporting learning. Investigative interests can lead to testing why an assessment gives inconsistent results. Conventional interests include orderly grading and course records, and Enterprising interests include organizing a rollout. The codes point to activities to explore. Evidence from work and appointment rules determines competence and authority."
+  },
+  "topology": {
+    "title": "One rubric, two units of improvement",
+    "summary": "A faculty member works at the scale of an adult course and its learners. The coordinator works at the scale of a shared program, moving from observations and materials review to support for teachers and a recommendation about implementation. Each uses the same exemplar for a different purpose.",
+    "ariaLabel": "Education faculty evaluate candidate reasoning while the coordinator checks shared scoring and implementation.",
+    "leftZoneTitle": "Postsecondary Education Teachers",
+    "leftSteps": [
+      {
+        "title": "Specify the objective",
+        "detail": "Write what adult candidates should be able to justify."
+      },
+      {
+        "title": "Assess a sample",
+        "detail": "Use the analytic rubric and point to evidence in the work."
+      },
+      {
+        "title": "Assign a revision",
+        "detail": "Give individual feedback and check the next submission."
+      }
+    ],
+    "centerZoneTitle": "Shared reading exemplar",
+    "upperBridge": {
+      "title": "College to district",
+      "line1": "Example scoring rationale",
+      "line2": "Common evidence gaps"
+    },
+    "lowerBridge": {
+      "title": "District to college",
+      "line1": "Calibration finding",
+      "line2": "Questions for teacher preparation"
+    },
+    "rightZoneTitle": "Instructional Coordinators",
+    "rightSteps": [
+      {
+        "title": "Locate the variation",
+        "detail": "Collect scores under the same version and conditions."
+      },
+      {
+        "title": "Calibrate",
+        "detail": "Have staff apply the criterion independently and discuss the evidence."
+      },
+      {
+        "title": "Check the rollout",
+        "detail": "Recommend what to retain, revise or verify before publication."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Which assignment would you rather carry through a term?",
+    "summary": "A college role can combine teaching, fieldwork coordination, scholarship and service. District curriculum roles combine material, data and staff work in different proportions. The most useful interview shows what happens after a disagreement reaches someone’s desk.",
+    "roleAColumn": "Postsecondary Education Teachers",
+    "roleBColumn": "Instructional Coordinators",
+    "expandButtonLabel": "Show 3 more: Tools, Preparation, Pressure",
+    "collapseButtonLabel": "Hide 3: Tools, Preparation, Pressure",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Primary output",
+        "roleA": "A methods course or module with an observable learning outcome, adult candidate practice, an assessment and defensible feedback. The instructor can revise an assignment inside existing course policy and make feedback specific enough for the candidate to act on.",
+        "roleB": "A curriculum implementation plan, materials alignment review or staff development session with a follow-up check. A useful recommendation explains where people interpreted the evidence differently and how the organization can verify improvement.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Review an inconsistency",
+        "roleA": "Read an adult candidate's rationale sentence by sentence, identify the rubric criterion it addresses and ask for a better justification if the conclusion outruns its evidence. Keep the learning evidence distinct from institutional course approval.",
+        "roleB": "Look across classes that used the same materials. Check rubric edition, examples, scoring instructions and the context in which the observation was made. Different scores may reflect interpretation or a mismatch in what was compared.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Work with others",
+        "roleA": "Coordinate assignment timing with fieldwork sites, meet with adult learners and discuss course changes with faculty. A campus may have separate approval for an official catalog or program change. Teaching and program service draw on the same limited time.",
+        "roleB": "Work with teachers, school administrators and review committees. Lead a calibration meeting or plan professional development, then gather evidence about how teachers used it. In California, local adoption guidance includes teacher involvement and a role for community input.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Authority",
+        "roleA": "Faculty assess their own students under the institution’s appointment and policy. CUNY’s College of Staten Island advertised a part-time Learning and Development position with teacher-preparation fieldwork and a doctorate or ABD. One announcement has a narrower scope than the national occupation.",
+        "roleB": "A coordinator can evaluate curriculum evidence and recommend a change. A school administrator or board may own adoption or other decisions. Administrative credentials attach to actual duties, including specified personnel evaluation or supervision, in the jurisdiction and assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Tools",
+        "roleA": "An LMS such as Brightspace can hold a syllabus, assignment versions and criterion feedback. A rubric and exemplar make a score reproducible. A syllabus helps a placement coordinator understand what evidence the course asks learners to gather.",
+        "roleB": "Use a curriculum map, adopted standards, scoring exemplars and an implementation tracker. Compare which rubric version each reviewer used before attributing changes to professional development. Public NYSED scoring materials can provide practice inputs without district records.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Preparation",
+        "roleA": "Target education faculty postings by rank, teaching load and institution. Some community college assignments accept a master's in the discipline or equivalent. A research-oriented appointment may require a doctorate and evidence of scholarship or experience in teacher education.",
+        "roleB": "BLS describes a master’s degree and related work experience as typical for instructional coordinators. Check whether the actual assignment is coaching, curriculum work or regulated administration. A school teaching background is useful evidence when you can show implementation or training work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Pressure",
+        "roleA": "Grading and fieldwork can occupy evenings during peak weeks. A part-time teaching contract may depend on enrollment and may offer a limited window to design a course. Full-time faculty can also have research and committee obligations.",
+        "roleB": "Calendars can shift when a district changes materials, training dates or a school improvement deadline. Expect to address pushback and assemble evidence when established practices differ. Confirm travel among schools and how much control the role has over rollout dates.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two reviewers are two levels apart",
+    "summary": "A shared reading exemplar gets discordant ratings in a district calibration review. An adult teaching candidate presents a rationale with a claim but no textual citation. The faculty instructor can improve how the candidate justifies a score. The coordinator develops a process to verify that reviewers apply the district criterion the same way.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "Two sites return Level 1 and Level 3 under the same named rubric. The scores tell the coordinator there is a disagreement, but nobody has checked which criterion drove it. One adult candidate’s response illustrates the challenge: a conclusion without a supporting detail.",
+    "triggerCaveat": "The two scores and local roles are simulated. New York's public educator guide includes a scoring rubric and shows how textual evidence can support a constructed response. A state test example is a reference for learning. The local materials and their approval process are separate.",
+    "rows": [
+      {
+        "stage": "Improve the candidate's rationale",
+        "roleLabel": "College faculty member",
+        "tone": "roleA",
+        "verifiedFacts": "The rationale states a claim and omits the supporting evidence required by the adult-course rubric.",
+        "openGaps": "Which detail the candidate will cite to justify the score and how it supports the conclusion.",
+        "actionAndApproval": "Annotate where the rationale needs evidence. The faculty member approves the course feedback and the candidate submits a revision under the course procedure."
+      },
+      {
+        "stage": "Identify a reproducible check",
+        "roleLabel": "District curriculum coordinator",
+        "tone": "roleB",
+        "verifiedFacts": "Two reviewers give the same sample different levels. The input could support an exercise in calibration.",
+        "openGaps": "Whether they referred to the same instructions and what caused disagreement.",
+        "actionAndApproval": "Record the two initial scores and have reviewers score the same fresh example under one rubric version before they discuss it. Submit a calibration recommendation to the district curriculum director."
+      },
+      {
+        "stage": "Publish an approved decision",
+        "roleLabel": "Curriculum director and materials lead",
+        "tone": "roleB",
+        "verifiedFacts": "After the pilot, the coordinator can report the set of written rationales and any remaining difference across reviewers.",
+        "openGaps": "Whether the director approves an updated scoring note or wants another review.",
+        "actionAndApproval": "The director decides whether to release the revision. The materials lead distributes the approved version. Document what staff received and when to check use."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the case",
+    "recoveryAcceptanceCriteria": "The revised course rationale gives the requested evidence. A district correction has a versioned scoring note, the reviewers’ independent reasons and an approval decision. If a new pair of ratings still diverges, keep the disagreement visible and route the issue for another review before publication.",
+    "defenseLayerNote": "The district case involves a scoring note, not official adoption of new materials or evaluation of school personnel. Actual approval and administrative duties depend on local policy, state law and the position's assignment."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay and qualifications",
+    "summary": "A narrow median gap can hide bigger differences in calendar, appointment and career path. Start by matching the responsibilities and weeks in two offers.",
+    "salaryHeading": "Wage benchmarks and offer structure",
+    "salaryBody": "Instructional coordinators have the higher median, yet postsecondary education teachers have a lower 10th and a higher 90th percentile. May 2025 OEWS annual wages at P10/P25/P50/P75/P90 were $39,530, $53,770, $75,350, $97,590 and $126,860 for Education Teachers, Postsecondary (25-1081), and $47,980, $60,780, $77,440, $98,820 and $121,670 for Instructional Coordinators (25-9031). These are detailed occupation estimates, aggregating roles within each occupation and covering wage and salary jobs. Self-employment, overtime premiums and employer benefits are outside these wage figures. California’s medians were $111,850 and $97,010 for the two occupations, and New York’s were $82,020 and $80,560. A difference in medians describes the groups, not the pay change for a person switching tracks.\n\nA faculty offer may buy an academic year, a full year, or paid instruction by section or contact hour. A coordinator may be on a district salary schedule that pays for added workdays or a defined leadership project; confirm extra compensation and what the annual term covers. The California CTC uses actual duties when deciding whether an Administrative Services Credential is needed. New York’s School Building Leader guidance describes building-level duties and qualifying experience. These are assignment and credential rules, separate from faculty hiring and local pay classification.\n\nCompute two offers in the same metro over the same period. Count guaranteed courses, workload outside scheduled teaching, actual district workdays, summer obligations, premiums and benefits. Then compare five-year preparation paths. A funded doctorate can contribute a stipend and reduce tuition but delays some earnings. Paid K–12 teaching while completing leadership preparation may preserve salary, though coursework and an internship use time. Check tuition net of grants, program fees, borrowing and whether an employer-paid role is genuinely available. A paid work-based route only affects the estimate when you can enter it with a specified wage and timetable.",
+    "certs": [
+      {
+        "name": "Higher-education appointment",
+        "officialScope": "California community colleges list a master’s in Education or equivalent for the Education discipline. For a New York example, the College of Staten Island sought a doctorate or all but dissertation and demonstrated college teaching ability for an adjunct Learning and Development appointment.",
+        "workplaceBoundary": "Faculty qualifications concern an institution and assignment. They carry no automatic authority to evaluate district staff or adopt materials.",
+        "verificationTips": "Check the discipline and appointment type, then match the teaching and scholarship requirements to your evidence.",
+        "officialLinks": [
+          {
+            "label": "California CCC 20th edition handbook",
+            "href": "https://www.cccco.edu/wp-content/uploads/2026/11/20th-edition-minimum-qualifications-final-a11y.pdf"
+          },
+          {
+            "label": "College of Staten Island faculty sample",
+            "href": "https://www.csi.cuny.edu/sites/default/files/pdf/jobs/hcm_assistant_professor_learning_development.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Administrative assignments and state credentials",
+        "officialScope": "California flags school-site evaluation of instructional services and formal evaluation of certificated personnel as administrative credential duties. For New York’s School Building Leader certification, instructional-support teaching roles do not count as educational leadership experience. Assigned building-level administrative work can count under the state conditions.",
+        "workplaceBoundary": "Read the assignment duties. Coaching colleagues or proposing a rubric example has a different approval path from formally evaluating staff. A materials lead distributing a scoring note also has a different assignment from the body authorized to adopt a curriculum.",
+        "verificationTips": "Read the actual duties and contact the employer’s credentialing staff for the assigned authority and required documents.",
+        "officialLinks": [
+          {
+            "label": "California CTC assignment guidance",
+            "href": "https://www.ctc.ca.gov/employers/assignment-resources/services/admin-supervision/admin-services/"
+          },
+          {
+            "label": "California CTC Administrative Services requirements",
+            "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-574c/"
+          },
+          {
+            "label": "NYSED School Building Leader experience",
+            "href": "https://www.nysed.gov/teaching-initiatives/school-building-leader-certificate-experience-requirement"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Verify the terms of the offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid responsibilities",
+        "question": "Are preparation, grading, faculty service, site visits or coaching days within the quoted appointment or paid separately?"
+      },
+      {
+        "label": "Role steps",
+        "question": "How do written promotion or step criteria recognize prior classroom, faculty or administrative experience?"
+      },
+      {
+        "label": "Adoption and publication",
+        "question": "Who signs a materials recommendation, and what evidence does that reviewer expect?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Portfolio",
+    "title": "Create a teaching or curriculum portfolio in four weeks",
+    "summary": "Use approved public exemplars and simulated adult submissions or district scenarios. Keep all personal data out. Each product should be possible to review on paper.",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "Teacher-education faculty",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the City College fieldwork FAQ to create a one-page syllabus section that links an observation to an adult learning objective. Give a participation requirement and a rubric criterion; check that someone can tell what a student submits."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Choose one publicly released NYSED scoring criterion. Write two invented adult candidate rationales and annotate evidence for each. Verify both score decisions without relying on candidates' names or any classroom record."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the public College of Staten Island appointment description to design a short workshop in observation and feedback. Include a timing plan and a brief practice activity. Check that the task elicits the intended reasoning."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the California Education discipline qualification entry and City College’s public course catalog item EDSE 4100E, Curriculum and Assessment in Art Education. Draft a teaching statement and a sample assessment for a paper version of that class. Distinguish the published scope from your own choices."
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "Instructional coordination",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the California instructional materials guidance and make a role map from reviewer input to adoption. Distinguish teacher participation and approving authority. Verify each assigned role against the guidance or mark your assumption."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use a public NYSED released scoring sample to draft a moderation worksheet with an independent score, evidence locator and resolution record. Test it on two invented ratings. The original scores and resulting decision should remain visible."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use Chapter 12 of the California English Language Arts and English Language Development Framework. Read the assessment and universal access criteria on PDF page 7. Map those two categories to a pair of paper units. State which classroom artifact would show progress and what evidence is still missing."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the public California Department of Education evaluation map example on slide 83. Draft a review note with a criterion, source locator, two simulated classroom totals and a named decision owner. Include one limit on the comparison, and distinguish your note from a formal adoption decision."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check the job and the working conditions",
+    "summary": "Pick the evidence you want to show and the conditions you need to clarify. Use each set on its own.",
+    "skillsHeading": "Skills to demonstrate",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Defend a criterion",
+        "summary": "Show the evidence that supports a rating and describe the next revision.",
+        "interviewQuestions": [
+          "Would I develop graded adult assignments or lead common scoring for classroom teams?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Read implementation evidence",
+        "summary": "Distinguish intervention evidence from differences in dates, versions or groups.",
+        "interviewQuestions": [
+          "What evidence do site leaders use to decide that training changed practice?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Develop materials",
+        "summary": "Make a lesson prompt for an adult learner or a calibration exercise that staff can reproduce.",
+        "interviewQuestions": [
+          "Can I view one teaching or curriculum artifact this role will own this term?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Term deadlines",
+        "summary": "Courses, grading and fieldwork can peak during the same weeks.",
+        "interviewQuestions": [
+          "What is the busiest grading week and how many different preparations are expected?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Travel and meetings",
+        "summary": "District work may add time between schools and require staff coordination at constrained times.",
+        "interviewQuestions": [
+          "Which days and locations are fixed, and who sets the staff development calendar?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Decision authority",
+        "summary": "A support role can be accountable for coordinating decisions that it cannot approve.",
+        "interviewQuestions": [
+          "Which changes can I authorize, and where must I take a recommendation?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Would I develop graded adult assignments or lead common scoring for classroom teams?",
+      "What is the busiest grading week and how many different preparations are expected?"
+    ],
+    "crossTrackNote": "Evaluate evidence of your skills and the working conditions separately.",
+    "offlinePrintHint": "Keep a copy with the job listing and annotate the answers after an interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute calibration exercise",
+    "summary": "Choose either track and use the paper scenario for five minutes. Compare one course-level feedback decision with a district-level check. The public rubric reference supplies the idea of supporting a claim with textual evidence.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Paper case: ",
+    "factSummarySegments": [
+      {
+        "text": "NYSED’s guide describes short constructed responses that support a claim or conclusion with text details. California’s local adoption guidance describes participation and approval for materials decisions. The local ratings and authority below are invented.\n\nTwo reviewers score exemplar E under version 2 of a local three-level rubric. North reports Level 1 and South Level 3. Their written reasons are unavailable. The criterion calls for a claim and one matching text detail. An adult candidate’s rationale says only, ‘The response has a clear claim and deserves Level 3.’ The instructor can give course feedback. The coordinator can convene a fresh scoring check and send a recommendation. Only the curriculum director can authorize releasing a revised district scoring note, and the materials lead distributes it. The proposed note has no approval."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "NYSED 2025 English Language Arts educator guide, PDF page 19",
+        "href": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-educator-guide-ela-2025.pdf#page=19"
+      },
+      {
+        "label": "California local materials adoption guidance",
+        "href": "https://www.cde.ca.gov/ci/cr/cf/glima.asp"
+      }
+    ],
+    "taskA": {
+      "title": "Improve the rationale",
+      "instruction": "Write brief feedback. Name the missing evidence and one revision task. Show how Version 2 and the two scores relate to a training example."
+    },
+    "taskB": {
+      "title": "Design a calibration check",
+      "instruction": "Record the comparison and one step to test it. Identify a clear acceptance criterion and the district decision owner before publication."
+    },
+    "rubricTitle": "Check four items per track",
+    "rubricPassRule": "Choose either track. To pass, meet both Common items and both items for the track you chose.",
+    "rubricItems": [
+      "Common: Report North Level 1 and South Level 3 under rubric version 2.",
+      "Common: Keep the scoring note unapproved and name the curriculum director’s role.",
+      "Track A: Point to the adult candidate’s unsupported Level 3 judgment.",
+      "Track A: Demand a matching text detail and an explanation connecting it to the score.",
+      "Track B: Propose independent scoring under the same version and save the written reasons.",
+      "Track B: State what counts as success and who releases and distributes an approved change."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "North assigned Level 1 and South assigned Level 3 under local rubric version 2. That makes exemplar E a useful training discussion. Your rationale names a claim but does not cite a matching text detail. Revise it by identifying one precise detail and explaining how that detail supports your Level 3 judgment. If the evidence does not support that level, defend a different rating. As instructor I can give that feedback in the course. The new district scoring note awaits the curriculum director’s approval.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "North gave E Level 1 and South gave it Level 3 under version 2. Their reasons are missing, so the source of the difference remains open. Have both reviewers independently score the same new example using version 2 and save each written reason. Look for agreement in level and a defensible claim-to-detail match. Record remaining differences for review. Send the recommendation to the curriculum director and keep the note unapproved until the director decides. The materials lead distributes an approved version."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Pick the tool that helps with your next decision.",
+    "cards": [
+      {
+        "id": "holland-test",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland career interest test",
+        "description": "Explore which activities hold your attention before picking a job title.",
+        "purposeHint": "Use when the work is interesting but your direction is still open.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-test",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career planning and work style test",
+        "description": "Think through how you want work structured and what conditions matter.",
+        "purposeHint": "Use when you want to check your preferred way of working.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "career-compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "neutral",
+        "title": "Career comparison",
+        "description": "Put the next two jobs alongside each other and check the tasks each would give you.",
+        "purposeHint": "Use when a different pair is on your shortlist.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "interest-worksheet",
+        "badge": "Plan",
+        "meta": "Worksheet",
+        "tone": "accent",
+        "title": "Career interest worksheet",
+        "description": "Record one interview question and what would count as a useful answer.",
+        "purposeHint": "Use when you are ready to take an action and capture what you learn.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the two career profiles",
+    "profileLinks": [
+      {
+        "label": "Postsecondary Education Teachers",
+        "href": "/en/career/jobs/education-teachers-postsecondary"
+      },
+      {
+        "label": "Instructional Coordinators",
+        "href": "/en/career/jobs/instructional-coordinators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay-components",
+      "question": "How do I compare pay as a college education teacher or curriculum coordinator?",
+      "answer": "A college offer can use a section rate or salary by rank. A coordinator position may have a district band and paid training days. Verify how the employer recognizes course design, materials review or formally assigned leadership. Ask for one sample assignment beyond delivering a prewritten course or filling a training tracker. Match city and level, then price the year using paid workdays, preparation, travel and benefit terms."
+    },
+    {
+      "id": "pay-level",
+      "question": "What kind of responsibility can change compensation?",
+      "answer": "A faculty scale can recognize appointment title, rank, and qualifying experience under the institution's rules. A district may use a different classification for professional development, curriculum leadership or evaluation of staff. Look for an explicit link between those duties and classification. A credential that makes an applicant eligible for an assignment and the classification covering salary at that assignment are separate decisions."
+    },
+    {
+      "id": "pay-low-scope",
+      "question": "How do I spot coordination or teaching work with little development?",
+      "answer": "An adjunct course handed over at the last minute with no access to curriculum revision can teach execution without building course design. A coordinator who only maintains the training calendar may get little exposure to observation, material review or pilot evaluation. Ask for a recent work product the role can revise and submit, and find out who reviews it before the next cycle."
+    },
+    {
+      "id": "pay-compare",
+      "question": "What should two local offers include before I compare their totals?",
+      "answer": "Write a one-year estimate under the same local commute and realistic hours. Include guaranteed sections, prep and grading, training days, travel and school breaks. Check the terms for a cancelled class or an assignment outside the stated workdays. List benefits and retirement separately and mark any summer pay as guaranteed or contingent. Compare an extra duty payment only with the work it buys."
+    },
+    {
+      "id": "ai-in-2026",
+      "question": "Where can software or AI assist this work in 2026?",
+      "answer": "An LMS can distribute an assignment and retain rubric versions. A spreadsheet can display the spread of independent scores. An authorized authoring tool can propose generic training examples from public materials. The faculty member inspects learning evidence and applies the rubric. The coordinator checks comparability and presents the decision for review. District and campus data rules govern real submissions and assessment records."
+    },
+    {
+      "id": "transition",
+      "question": "Can I move from teaching into curriculum coordination?",
+      "answer": "Yes, with evidence at the appropriate scale. Bring a course or unit you designed and add a record of how another instructor used it, what changed in practice, and how you verified the change. Higher-education search committees may also want scholarship or adult teaching evidence from a coordinator. Review state requirements separately if the new work includes administrative responsibilities."
+    },
+    {
+      "id": "authority",
+      "question": "Does a coordinator choose the materials for all schools?",
+      "answer": "A coordinator can design a review, test alignment and submit a recommendation. Approval follows the materials governance and local board process in the jurisdiction. In California, local instructional materials guidance describes the participation and approval process. A hiring interview should distinguish recommendation, site implementation and formal adoption duties."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "wage-data",
+      "title": "May 2025 U.S. and state wage data",
+      "links": [
+        {
+          "label": "National wages, 25-1081.00",
+          "href": "https://www.onetonline.org/link/localwages/25-1081.00",
+          "note": "Annual wage table, 10th through 90th percentile. Read the reported BLS category in the attribution."
+        },
+        {
+          "label": "National wages, 25-9031.00",
+          "href": "https://www.onetonline.org/link/localwages/25-9031.00",
+          "note": "Annual wage table, 10th through 90th percentile. Read the reported BLS category in the attribution."
+        },
+        {
+          "label": "CA median, 25-1081.00",
+          "href": "https://www.onetonline.org/link/localwages/25-1081.00?st=CA",
+          "note": "State annual wage table, median column."
+        },
+        {
+          "label": "CA median, 25-9031.00",
+          "href": "https://www.onetonline.org/link/localwages/25-9031.00?st=CA",
+          "note": "State annual wage table, median column."
+        },
+        {
+          "label": "NY median, 25-1081.00",
+          "href": "https://www.onetonline.org/link/localwages/25-1081.00?st=NY",
+          "note": "State annual wage table, median column."
+        },
+        {
+          "label": "NY median, 25-9031.00",
+          "href": "https://www.onetonline.org/link/localwages/25-9031.00?st=NY",
+          "note": "State annual wage table, median column."
+        },
+        {
+          "label": "BLS survey technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "May 2025 survey definitions, straight-time wages and excluded workers or compensation."
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Faculty and instructional work",
+      "links": [
+        {
+          "label": "BLS Postsecondary Teachers",
+          "href": "https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm",
+          "note": "Appointment settings, workloads and typical preparation."
+        },
+        {
+          "label": "BLS Instructional Coordinators",
+          "href": "https://www.bls.gov/ooh/education-training-and-library/instructional-coordinators.htm",
+          "note": "Curriculum oversight, assessment, staff development and preparation."
+        },
+        {
+          "label": "City College fieldwork FAQ",
+          "href": "https://www.ccny.cuny.edu/education/ocp_faqs",
+          "note": "Course roles and fieldwork expectations."
+        },
+        {
+          "label": "Queensborough faculty handbook",
+          "href": "https://www.qcc.cuny.edu/governance/faculty/handbook/faculty-responsibilities.html",
+          "note": "Faculty responsibilities and department decisions."
+        },
+        {
+          "label": "CUNY adjunct faculty posting sample",
+          "href": "https://www.csi.cuny.edu/sites/default/files/pdf/jobs/hcm_assistant_professor_learning_development.pdf",
+          "note": "Fall 2026 Education appointment, page 1."
+        },
+        {
+          "label": "California CCC handbook",
+          "href": "https://www.cccco.edu/wp-content/uploads/2026/11/20th-edition-minimum-qualifications-final-a11y.pdf",
+          "note": "20th edition, printed page 27 Education."
+        }
+      ]
+    },
+    {
+      "id": "district",
+      "title": "Curriculum governance and tools",
+      "links": [
+        {
+          "label": "California local instructional materials adoption",
+          "href": "https://www.cde.ca.gov/ci/cr/cf/glima.asp",
+          "note": "Selection, community and teacher involvement, and implementation."
+        },
+        {
+          "label": "California CTC administrative assignments",
+          "href": "https://www.ctc.ca.gov/employers/assignment-resources/services/admin-supervision/admin-services/",
+          "note": "Tests assignment duties rather than job title."
+        },
+        {
+          "label": "California CTC administrative credential",
+          "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-574c/",
+          "note": "California-prepared preliminary and clear versions."
+        },
+        {
+          "label": "NYSED School Building Leader experience",
+          "href": "https://www.nysed.gov/teaching-initiatives/school-building-leader-certificate-experience-requirement",
+          "note": "Building-level duties and qualifying previous service."
+        },
+        {
+          "label": "NYSED 2025 ELA Educator Guide",
+          "href": "https://www.nysed.gov/sites/default/files/programs/state-assessment/3-8-educator-guide-ela-2025.pdf#page=19",
+          "note": "PDF page 19, scoring criteria and evidence."
+        },
+        {
+          "label": "NYSED 2025 released assessment report",
+          "href": "https://www.nysed.gov/news/2025/state-education-department-releases-75-percent-questions-and-instructional-reports-2025",
+          "note": "Item maps and scoring material scope."
+        },
+        {
+          "label": "IES district AI decision protocols",
+          "href": "https://nces.ed.gov/use-work/resource-library/resource/other-resource/helping-district-leaders-make-informed-decisions-about-ai",
+          "note": "Decision rights, classroom alignment and privacy."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net price and financing inputs."
+        }
+      ]
+    },
+    {
+      "id": "portfolio-primary",
+      "title": "Public course and curriculum materials",
+      "links": [
+        {
+          "label": "CCNY Teaching and Learning graduate courses",
+          "href": "https://ccny-graduate.catalog.cuny.edu/departments/TCHLR-CTY/courses",
+          "note": "EDSE 4100E, Curriculum and Assessment in Art Education."
+        },
+        {
+          "label": "California ELA/ELD framework Chapter 12",
+          "href": "https://www.cde.ca.gov/ci/rl/cf/documents/elaeldfwchapter12.pdf#page=7",
+          "note": "PDF p. 7, criteria summary, assessment and universal access categories."
+        },
+        {
+          "label": "CDE evaluation map example",
+          "href": "https://www.cde.ca.gov/Ci/rl/im/documents/elaelditspresention2026.pdf#page=83",
+          "note": "PDF p. 83, Evaluation Criteria Map with criteria, citations and reviewer comments."
+        }
+      ]
+    }
+  ]
+}

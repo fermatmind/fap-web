@@ -1,0 +1,637 @@
+{
+  "pairId": "career-technical-education-teachers-middle-school-vs-educational-guidance-and-career-counselors-and-advisors",
+  "locale": "en",
+  "title": "Middle School CTE Teachers vs. School and Career Counselors: Teach the First Skill or Help Choose the First Elective?",
+  "shortTitle": "Middle School CTE Teachers vs. School and Career Counselors",
+  "description": "Compare middle school CTE teaching with school and career counseling. See who assesses the first project, who helps choose an elective, and how each role pays.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A seventh grader likes building a cardboard phone stand but has room for only one elective next term. The CTE teacher can show how the student tested a design. The counselor can work through what fits the student's interests and timetable. Choose teaching if you want to put a task in front of a whole class and see how each student tackles it. Choose counseling if you want to turn scattered observations, family priorities and school rules into options a student can understand. The advising profile also includes jobs outside K–12. This comparison uses school counseling for the main handoff and calls out where that boundary matters.",
+    "roleA": {
+      "badgeTitle": "Middle School CTE Teachers",
+      "riasecLabel": "Holland SCA",
+      "aliases": "Career and Technical Education teacher. Technology education teacher is a title to check against the assignment.",
+      "keywords": "Introductory lab, design process, technical feedback, student demonstration."
+    },
+    "roleB": {
+      "badgeTitle": "School and Career Counselors",
+      "riasecLabel": "Holland SCE",
+      "aliases": "School counselor or guidance counselor in a K–12 setting. Academic advisor in some other settings.",
+      "keywords": "Student conferences, course planning, family follow-up, schedule review."
+    },
+    "interviewBoundaryTitle": "Ask for one example of the work you would own",
+    "interviewBoundaryQuestions": [
+      "Can I see a blank lab rubric and the schedule that determines how many groups I would teach?",
+      "Who explains elective choices to students, who enters requests, and who resolves a scheduling conflict?"
+    ],
+    "riasecBoundaryNote": "The Holland labels summarize the strongest interests in each occupation profile. They can suggest activities to try. Teaching skill, counseling preparation and state authorization need separate evidence."
+  },
+  "topology": {
+    "title": "How a work sample becomes an elective conversation",
+    "summary": "A performance rubric documents what happened at the workbench. A course catalog tells you what the school can offer. A good handoff preserves the difference, so a single strong project can inform a conversation without quietly turning into a placement decision.",
+    "ariaLabel": "Workflow handoff for Middle School CTE Teachers and School and Career Counselors",
+    "leftZoneTitle": "Middle School CTE Teachers",
+    "leftSteps": [
+      {
+        "title": "Choose a task students can finish",
+        "detail": "Start with a small material or design problem and demonstrate the constraints before groups begin."
+      },
+      {
+        "title": "Observe the process",
+        "detail": "Record which step the student completed independently and which required a cue or second attempt."
+      },
+      {
+        "title": "Return useful feedback",
+        "detail": "Describe one next move the student could try and identify which part of the project the evidence covers."
+      }
+    ],
+    "centerZoneTitle": "Elective planning record",
+    "upperBridge": {
+      "title": "Classroom evidence",
+      "line1": "One observed skill",
+      "line2": "Support and conditions travel with it"
+    },
+    "lowerBridge": {
+      "title": "Course decision inputs",
+      "line1": "Feasible options and student preference",
+      "line2": "Scheduling resolves placement"
+    },
+    "rightZoneTitle": "School and Career Counselors",
+    "rightSteps": [
+      {
+        "title": "Hear the student out",
+        "detail": "Ask which parts of the activity were enjoyable, and whether the next choice should expand or deepen that interest."
+      },
+      {
+        "title": "Check the available courses",
+        "detail": "Use the course catalog and student information system to confirm the timetable, repeat rules and any prerequisite."
+      },
+      {
+        "title": "Record the next move",
+        "detail": "Put the student's preference and an alternate in the planning record, with a named owner for the scheduling check."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What changes when you walk down the hall",
+    "summary": "Perkins V allows career exploration to begin in the middle grades. What a school offers can include design, family and consumer sciences or introductory technology. Counseling can include individual planning, class-wide guidance and referrals. Ask which activities are actually on the schedule and which stay with another team.",
+    "roleAColumn": "Middle School CTE Teachers",
+    "roleBColumn": "School and Career Counselors",
+    "expandButtonLabel": "Show Decision authority, When the calendar tightens, Evidence for a move",
+    "collapseButtonLabel": "Hide Decision authority, When the calendar tightens, Evidence for a move",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "What you hand over",
+        "roleA": "A lesson that a class can complete plus a work sample and criterion-based feedback. The same build can surface several ways of measuring, testing or explaining an idea.",
+        "roleB": "A short options record with constraints, the student's priorities and a follow-up date. A recommendation becomes useful when the next person knows what remains open.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Who hires you and for what",
+        "roleA": "Districts or schools may hire for a rotation, a subject course or a broader CTE program. A program's equipment and approved timetable shape which lessons can run.",
+        "roleB": "Districts employ school counselors for guidance. Colleges and workforce organizations can employ advisors under other rules. The job title alone tells you little about the mix of guidance, schedule support and referrals.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Tools and materials",
+        "roleA": "Use a performance rubric, a design sketch, a materials inventory and a learning management system. Track a design change separately from how neat the final product looks.",
+        "roleB": "A course catalog, student information system and Individual Plan of Study can hold different pieces of the decision. Record a timing constraint where the person handling scheduling will see it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Work setting and tradeoffs",
+        "roleA": "Demonstrations and material resets can fill the time between groups. Mixed skill levels mean you may need to repeat an instruction while tracking everyone else's progress. Ask what prep time survives a full rotation.",
+        "roleB": "A conversation can turn from interests to anxiety or a family concern. You may have to make meaningful space for that while keeping up with other appointments and time-sensitive requests. Check who takes urgent referrals.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "How you enter",
+        "roleA": "Relevant industry work can support a CTE credential path when it matches the teaching field. Before paying for classes, compare the course title, subject authorization and the employer's appointment conditions.",
+        "roleB": "BLS describes a master's degree as typical for school counselors. State school-service credentials belong to the K–12 route. College advising and career services have separate hiring criteria.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "Decision authority",
+        "roleA": "The teacher can score assigned coursework and share observations through school procedures. Assignment authorization comes from the state and school, and course placement is a separate decision.",
+        "roleB": "The counselor clarifies options and records the student's preference. Who changes the enrollment record depends on school procedure. A conversation about interests alone cannot change a prerequisite.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "When the calendar tightens",
+        "roleA": "A new rotation can bring a different group before there is time to rebuild kits or rewrite unclear instructions. Look for shared equipment responsibility and materials support.",
+        "roleB": "Registration deadlines turn open-ended conversations into sequencing work. Compare a planning-heavy week with a normal week to see how much student contact the calendar allows.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "Evidence for a move",
+        "roleA": "Bring a blank scaffold, paired student-free samples and a revision that changed how the next group could attempt the task.",
+        "roleB": "Bring a mock course planning record with two feasible options, a family question and a clean referral boundary. A course list by itself gives no picture of your advising judgment.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two electives, one available period",
+    "summary": "A school lets students rank electives before the scheduler builds sections. In this example, the teacher knows something important about the student's work and the counselor knows something important about the schedule.",
+    "triggerLabel": "What changed before registration: ",
+    "triggerBody": "The first-choice listing has an unresolved section conflict. The teacher observed careful testing, but the project score also covers a second criterion where the student needed a prompt.",
+    "triggerCaveat": "This is a simulated school with no student records. The department chair handles class planning, and the scheduler in this school confirms placements.",
+    "rows": [
+      {
+        "stage": "Capture the class evidence",
+        "roleLabel": "Middle School CTE Teachers",
+        "tone": "roleA",
+        "verifiedFacts": "The project shows deliberate testing and a reliable result with the stated setup.",
+        "openGaps": "One project says little about every activity the elective will include.",
+        "actionAndApproval": "Send the observed action and the cue that was needed. Keep unrelated classroom notes in the source record."
+      },
+      {
+        "stage": "Work through the options",
+        "roleLabel": "School and Career Counselors",
+        "tone": "roleB",
+        "verifiedFacts": "The conflict and a feasible alternate are visible in the catalog and planning record.",
+        "openGaps": "The student has yet to choose whether to wait for a possible section or request the alternate.",
+        "actionAndApproval": "Record the student's ranking and follow-up. The scheduler confirms final availability and carries out placement."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the student can move forward",
+    "recoveryAcceptanceCriteria": "The handoff is ready when the skill observation has a support condition, the preference and backup are in order, and the scheduler can see which section conflict still needs a decision. The student should be able to explain the next step in their own words.",
+    "defenseLayerNote": "Keep the technical observation in its instructional context. A student who likes the design part can also pick a different elective, and a backup can be a real option without displacing the original preference."
+  },
+  "payAndCerts": {
+    "title": "Pay and school authorization",
+    "summary": "The income decision starts before either job pays a full salary. Separate your existing trade experience or teaching credentials from the new preparation a school expects you to complete.",
+    "salaryHeading": "Annual wages and the cost of getting in",
+    "salaryBody": "Middle school CTE has a slightly higher national median, but the counselor and advisor category has higher 75th- and 90th-percentile thresholds. The national May 2025 BLS Occupational Employment and Wage Statistics estimates, displayed by O*NET, report the 10th, 25th, 50th, 75th and 90th annual wage percentiles in U.S. dollars as $49,200 / $58,690 / $65,030 / $79,990 / $101,890 for middle school cte teachers (SOC 25-2023) and $45,020 / $51,270 / $64,330 / $82,870 / $104,770 for school and career counselors (SOC 21-1012). These are separate occupational rows from the same market and period. Their median difference is $700 in favor of CTE teaching. The counselor row covers settings beyond middle schools, so the difference cannot isolate two jobs in a district. OEWS covers wage and salary employees and uses straight-time gross pay, excluding overtime premiums and employer-paid benefits.\n\nFor a district teaching position, start with the annual contract and see where your recognized occupational or teaching experience places you on the step schedule. A school counseling assignment can use a different calendar or salary schedule, while an advising role outside K–12 may be salaried or hourly under its own contract. Stipends, extra service days and summer work can change what a quoted base actually covers. Verify each item in the written offer and keep guaranteed pay and conditional pay separate.\n\nCompare five years on one calendar: add the earnings you can count on, subtract tuition and fees paid out of pocket and loan payments actually due in those years, and mark any months with a reduction in work hours. A trade professional may be able to enter a supported CTE pathway while earning a school salary. A school counseling program may entail graduate tuition and placement hours before paid work. Subtract grants from cost and track loans as financing, not a discount. Compare base pay after equalizing days worked, and show benefits and retirement contributions separately.",
+    "certs": [
+      {
+        "name": "Public-school CTE assignment",
+        "officialScope": "States set the relevant subject and assignment rules. California Designated Subjects CTE authorizes named subjects through grade 12, with the employer and candidate responsible for matching the authorization to the course.",
+        "workplaceBoundary": "New York’s middle-level CTE requirement covers grades 5–8. Transitional A covers the matching specialty in grades 7–8 of that span and in high school. An assignment in grades 5–6 needs a certificate covering its grades and subject.",
+        "verificationTips": "Have the school identify the subject, grade and approved entry route before you spend money on a preparation program.",
+        "officialLinks": [
+          {
+            "label": "California Designated Subjects CTE Credential",
+            "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-888/",
+            "note": "Authorization and Preliminary Requirements for named industry sectors."
+          },
+          {
+            "label": "New York Transitional Certificates",
+            "href": "https://www.nysed.gov/teaching-initiatives/transitional-certificates",
+            "note": "Transitional A description, employment condition and progression to Initial."
+          },
+          {
+            "label": "New York middle-level CTE requirements",
+            "href": "https://www.nysed.gov/career-technical-education/new-york-state-middle-level-cte-requirement-faq",
+            "note": "Middle-level CTE assignment and permitted teachers."
+          }
+        ]
+      },
+      {
+        "name": "School counseling authorization",
+        "officialScope": "California's Pupil Personnel Services credential has a School Counseling specialization. New York lists Initial and Professional School Counselor certificate titles and separate pathways.",
+        "workplaceBoundary": "A K–12 school counseling assignment differs from an academic advisor or career coach opening. A teaching authorization and a counseling authorization serve different assignments.",
+        "verificationTips": "Identify the population, school setting and certificate name and compare the supervised preparation requirements for your route.",
+        "officialLinks": [
+          {
+            "label": "California Pupil Personnel Services",
+            "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-606c/",
+            "note": "School Counseling specialization, authorization and California-prepared requirements."
+          },
+          {
+            "label": "New York School Counselor certificates",
+            "href": "https://www.nysed.gov/teaching-initiatives/school-counselor",
+            "note": "Initial and Professional certificates and links to title-specific requirements."
+          }
+        ]
+      },
+      {
+        "name": "Prior occupational credentials",
+        "officialScope": "New York's published Transitional A options vary with field experience, credentials and education.",
+        "workplaceBoundary": "An industry credential may support the application under an eligible option. It does not establish a teaching appointment or a counseling authorization.",
+        "verificationTips": "Verify which employer records show paid related work and which materials the certification office actually needs.",
+        "officialLinks": [
+          {
+            "label": "New York CTE Transitional A pathway options",
+            "href": "https://www.nysed.gov/teaching-initiatives/career-and-technical-education-transitional-pathway-options",
+            "note": "Table of education, credentials and occupational experience options."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Bring the contract and the school calendar together",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Recognized experience",
+        "question": "Which years count on the schedule, and what documentation is required for step placement?"
+      },
+      {
+        "label": "Summer and prep time",
+        "question": "Which duties appear in the stated work year, and what does the school pay separately?"
+      },
+      {
+        "label": "First-year support",
+        "question": "What mentoring, tuition assistance or placement time appears in writing?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolio",
+    "title": "Build a folder you can show a mentor",
+    "summary": "Use public CTE standards and the IES career-exploration tip sheet. All work samples and advising records can be made with invented entries. Finish with one piece of evidence you can discuss without sharing anyone’s education record.",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "Middle School CTE Teachers",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Pick one career-ready standard and draft a short paper design task. Put a constraint and one measurable performance statement beside the standard."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build two substitute work samples from paper sketches. Mark one observed revision on each and write feedback without guessing what the learner intended."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a materials-and-reset sheet for a session that repeats. Check that the listed supplies cover both groups and leave clear responsibility for missing items."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Package a class brief, rubric and a one-paragraph revision log. Ask a reader to identify the next design action from your feedback alone."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "School and Career Counselors",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the IES tip sheet and outline three exploration activities, with an artifact for each and one limitation of the observation."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a two-elective planning sheet using the structure of public course descriptions. Include all schedule and prerequisite fields and label the invented entries."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write two follow-up scripts, one for a student weighing electives and one for a family asking about future pathways. Include an unresolved question and an accountable handoff."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build a clean student-free portfolio: an interest-to-option note, an alternate, and a follow-up date. A reader should be able to identify what the student chose and what the school must confirm."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Practice separately from picking a workday",
+    "summary": "Treat what you can learn and what you can live with as separate lists. A preference for quiet work can matter even if you are good at leading a demonstration.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "option-1",
+        "label": "Write useful technical feedback",
+        "summary": "Pick an action the student can actually repeat, then say what to watch for the next time.",
+        "interviewQuestions": [
+          "What makes your performance feedback specific enough for a second attempt?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "label": "Compare elective constraints",
+        "summary": "Separate an interest, a hard schedule limit and a tentative preference before recording the next step.",
+        "interviewQuestions": [
+          "What is the first check you do before proposing an alternative course?"
+        ]
+      },
+      {
+        "id": "option-3",
+        "label": "Handle a bounded handoff",
+        "summary": "Pass along the evidence that serves the task and say who can act on it.",
+        "interviewQuestions": [
+          "Where does a course placement decision go when you cannot resolve a conflict?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to test",
+    "conditionsOptions": [
+      {
+        "id": "option-1",
+        "label": "Back-to-back groups",
+        "summary": "Picture a materials reset at the same time someone still needs help finishing a test.",
+        "interviewQuestions": [
+          "How much scheduled prep and equipment support is available between groups?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "label": "Interruptions and follow-up",
+        "summary": "Imagine several student check-ins landing on the afternoon a request window closes.",
+        "interviewQuestions": [
+          "How are appointment time, urgent referrals and registration work covered?"
+        ]
+      },
+      {
+        "id": "option-3",
+        "label": "Work-year variation",
+        "summary": "Compare the first week of a rotation with registration week and the last week of school.",
+        "interviewQuestions": [
+          "What extra service days or other calendar obligations would I sign for?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can I see a blank lab rubric and the schedule that determines how many groups I would teach?",
+      "Who explains elective choices to students, who enters requests, and who resolves a scheduling conflict?"
+    ],
+    "crossTrackNote": "The skills list identifies what to practice. The work-setting list identifies which facts you need to see at an employer. Choosing items from both lists gives you two kinds of interview questions.",
+    "offlinePrintHint": "On paper, place one classroom task and one schedule condition next to each role. Leave room to record what you actually observed."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute elective handoff",
+    "summary": "Pick either track and spend about five minutes. Use the tip sheet to recognize the link between a career exploration activity and the next planning step. Everything below is a synthetic paper case with no real student information.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Desk materials: ",
+    "factSummary": "A learner tests a cardboard stand three times. It supports the phone twice. Before the second trial, the teacher demonstrated how to align the base. One of the successes came on the third trial. The success check is “holds the phone without support.” Design Lab is the learner’s first choice but conflicts with a required reading period. Intro Media has an open section at a different time and no prerequisite. The learner wants to keep Design Lab first if its time changes.\n\nFor this exercise the classroom teacher gives feedback, the counselor records preferences, and only the school scheduler can confirm a section or change an enrollment. No one has verified a new Design Lab time.",
+    "publicLinks": [
+      {
+        "label": "IES Career Exploration Activities tip sheet",
+        "href": "https://ies.ed.gov/sites/default/files/rel-central/document/2025/11/RELCETipCareerExploration.pdf"
+      }
+    ],
+    "taskA": {
+      "title": "Write the performance note",
+      "instruction": "State the result and the support that matters, then give a next test that could show the learner can repeat the success. Hand along the learner’s stated course preference without treating the build as a placement decision."
+    },
+    "taskB": {
+      "title": "Write the elective follow-up",
+      "instruction": "Record a feasible alternate and the unresolved conflict. Include the classroom result with the support condition, and say who checks availability before any change."
+    },
+    "rubricTitle": "Check the decisions in your note",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Choose one track. Count the two common checks and the two checks for your track.",
+    "rubricItems": [
+      "Common: Keep the observed build result separate from the elective decision.",
+      "Common: Identify the scheduler as the person who can confirm a section.",
+      "Track A: Report two successes out of three and name the alignment demonstration.",
+      "Track A: Give a repeat test with a clear success condition.",
+      "Track B: Keep Design Lab first if the schedule permits and identify Intro Media as the feasible alternate.",
+      "Track B: Request confirmation of a conflict-free Design Lab section before recording confirmed placement."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "The stand supported the phone in two of three trials. The teacher demonstrated base alignment before the second trial. In the next attempt, ask the learner to align and test the stand without a fresh demonstration. Mark success if it holds the phone without outside support. This note describes the build. The learner still prefers Design Lab if the time changes, and the scheduler can confirm whether a section fits.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The stand held in two of three trials, and the alignment demonstration was part of the testing record. Keep Design Lab as preference one if the reading-period conflict can be resolved. Intro Media is the feasible alternate, with an open section at a different time and no prerequisite. Ask the scheduler to check a conflict-free Design Lab section. Record both preferences now and hold off on marking any placement confirmed until the scheduler responds."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Use one tool at the stage you are in. Your next step might be to try more activities, compare related jobs or take a sharper question into a school visit.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Map the activities you want to repeat, from hands-on problem solving to one-to-one planning.",
+        "purposeHint": "Use it when you are still sorting activities.",
+        "ctaLabel": "Explore career interests"
+      },
+      {
+        "id": "career",
+        "badge": "Compare work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Consider whether classroom rotations or individual appointments suit your working preferences.",
+        "purposeHint": "Use it when the workday itself is the sticking point.",
+        "ctaLabel": "Explore work style"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two career profiles",
+        "href": "/en/career/compare",
+        "description": "Compare CTE teaching with instructional coordination or another student support role.",
+        "purposeHint": "Use it when another job has made the shortlist.",
+        "ctaLabel": "Compare careers"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Keep your evidence",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Prepare an interview or job shadow",
+        "href": "/en/career/interest-worksheet#my-worksheet",
+        "description": "Keep a blank rubric observation, a scheduling question and a school contact together.",
+        "purposeHint": "Use it when you are ready for a conversation.",
+        "ctaLabel": "Open the worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the two career profiles",
+    "profileLinks": [
+      {
+        "label": "Middle School CTE Teachers",
+        "href": "/en/career/jobs/career-technical-education-teachers-middle-school"
+      },
+      {
+        "label": "School and Career Counselors",
+        "href": "/en/career/jobs/educational-guidance-and-career-counselors-and-advisors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "question-1",
+      "question": "Can a middle school CTE teacher recommend an elective?",
+      "answer": "Yes. A teacher can explain what a student tried, what worked and which activity they wanted to do again. The recommendation is stronger when it names a skill and the support the student used. A counselor can put that alongside schedule limits and the student's own priorities. The school then applies its enrollment rules to any request."
+    },
+    {
+      "id": "question-2",
+      "question": "Do all school and career advisors need a counseling credential?",
+      "answer": "Start with the setting. State school counseling titles cover a school service assignment, with separate California and New York pathways. A workforce agency advisor or college academic advisor can have a different job description and entry requirements. If a listing combines advising with school counseling duties, have HR identify the credential attached to the assignment."
+    },
+    {
+      "id": "question-3",
+      "question": "Should I go from industry straight into CTE teaching?",
+      "answer": "That can be a viable route if your documented work matches the subject and a state pathway is open. The teaching transition is substantial. In a classroom, you must explain a judgment that an experienced worker makes by habit, design a safe task and see how learners are progressing at different speeds. A supported entry route can let you practice those skills while earning."
+    },
+    {
+      "id": "question-4",
+      "question": "How should I price a teacher offer against an advising offer?",
+      "answer": "Compare guaranteed school-year base and any separate stipends with the advisor's annual or hourly base, paid summer commitments and written terms for extra duties. Check whether recognized industry years, graduate units or counseling responsibilities change placement on the published scale. An opening limited to resetting kits or entering schedule requests gives less practice in assessment or advising than a job with supervised ownership. In the same city, line up workload, paid days, insurance cost, retirement and commute before comparing totals."
+    },
+    {
+      "id": "question-5",
+      "question": "What can software automate in a school in 2026?",
+      "answer": "Canvas Gradebook can total entered scores, and spreadsheet rules can flag a date conflict for review. A teacher still decides whether the work meets the rubric and records observed support. A counselor still checks whether a flagged period blocks the student's request and explains the tradeoff in a conversation. The scheduler acts on confirmed information under school permissions. Use approved systems for student records and keep them out of unapproved tools."
+    },
+    {
+      "id": "question-6",
+      "question": "What should I look for in a school visit?",
+      "answer": "On the teaching side, notice who resets materials, whether there is a place to pause an unsafe or confusing demonstration, and what feedback students hear. On the counselor side, ask to see a blank planning form and learn where private conversations fit in the workday. A visit is useful when you leave with one example of real decision authority and one part of the workload you could not see."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "source-1",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET 25-2023.00 occupation profile",
+          "href": "https://www.onetonline.org/link/summary/25-2023.00",
+          "note": "Tasks, work activities, technologies and reported job titles."
+        },
+        {
+          "label": "O*NET 21-1012.00 occupation profile",
+          "href": "https://www.onetonline.org/link/summary/21-1012.00",
+          "note": "Tasks, work activities, technologies and reported job titles."
+        },
+        {
+          "label": "National Wages: 25-2023.00 - Career/Technical Education Teachers, Middle School (BLS May 2025)",
+          "href": "https://www.onetonline.org/link/localwages/25-2023.00",
+          "note": "Annual wages or Hourly wages table > United States. BLS 2025 wage data attribution."
+        },
+        {
+          "label": "National Wages: 21-1012.00 - Educational, Guidance, and Career Counselors and Advisors (BLS May 2025)",
+          "href": "https://www.onetonline.org/link/localwages/21-1012.00",
+          "note": "Annual wages or Hourly wages table > United States. BLS 2025 wage data attribution."
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey coverage, occupational classification and wage definition."
+        },
+        {
+          "label": "BLS occupational projection table",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Table 1.2, independent occupational title and annual wage cross-check."
+        }
+      ]
+    },
+    {
+      "id": "source-2",
+      "title": "Credentials, workplace practice and public examples",
+      "links": [
+        {
+          "label": "California Designated Subjects CTE Credential",
+          "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-888/",
+          "note": "Authorization and Preliminary Requirements for named industry sectors."
+        },
+        {
+          "label": "New York Transitional Certificates",
+          "href": "https://www.nysed.gov/teaching-initiatives/transitional-certificates",
+          "note": "Transitional A description, employment condition and progression to Initial."
+        },
+        {
+          "label": "New York CTE Transitional A pathway options",
+          "href": "https://www.nysed.gov/teaching-initiatives/career-and-technical-education-transitional-pathway-options",
+          "note": "Table of education, credentials and occupational experience options."
+        },
+        {
+          "label": "New York middle-level CTE requirements",
+          "href": "https://www.nysed.gov/career-technical-education/new-york-state-middle-level-cte-requirement-faq",
+          "note": "Middle-level CTE assignment and permitted teachers."
+        },
+        {
+          "label": "California Pupil Personnel Services",
+          "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-606c/",
+          "note": "School Counseling specialization, authorization and California-prepared requirements."
+        },
+        {
+          "label": "New York School Counselor certificates",
+          "href": "https://www.nysed.gov/teaching-initiatives/school-counselor",
+          "note": "Initial and Professional certificates and links to title-specific requirements."
+        },
+        {
+          "label": "California CTE Content Standards",
+          "href": "https://www.cde.ca.gov/ci/ct/sf/ctemcstandards.asp",
+          "note": "2013 adopted model standards overview and sector-by-sector links."
+        },
+        {
+          "label": "U.S. Department of Education Perkins V FAQ",
+          "href": "https://www.ed.gov/media/document/faqs-perkins-v-december-2024-109076.pdf",
+          "note": "December 2024, Middle Grades section on career exploration."
+        },
+        {
+          "label": "IES Career Exploration Activities tip sheet",
+          "href": "https://ies.ed.gov/sites/default/files/rel-central/document/2025/11/RELCETipCareerExploration.pdf",
+          "note": "Individual Plans of Study and student exploration activities."
+        },
+        {
+          "label": "BLS CTE teacher occupational profile",
+          "href": "https://www.bls.gov/ooh/education-training-and-library/career-and-technical-education-teachers.htm",
+          "note": "Duties, work environment and entry requirements."
+        },
+        {
+          "label": "BLS school and career counselor occupational profile",
+          "href": "https://www.bls.gov/ooh/community-and-social-service/school-and-career-counselors.htm",
+          "note": "Duties and entry by setting."
+        },
+        {
+          "label": "Federal Student Aid on evaluating aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net cost, grants and borrowed financing."
+        },
+        {
+          "label": "Google Sheets conditional formatting",
+          "href": "https://support.google.com/docs/answer/78413?hl=en",
+          "note": "Rules, conditions and visually flagged cells."
+        },
+        {
+          "label": "U.S. Department of Education FERPA school officials",
+          "href": "https://studentprivacy.ed.gov/faq/who-school-official-under-ferpa",
+          "note": "Legitimate educational interest and school responsibility."
+        },
+        {
+          "label": "O*NET NY wage display for 25-2023.00 (BLS May 2025)",
+          "href": "https://www.onetonline.org/link/localwages/25-2023.00?st=NY",
+          "note": "State OEWS annual payroll wages. Coverage and assignment differ from a specific offer."
+        },
+        {
+          "label": "O*NET NY wage display for 21-1012.00 (BLS May 2025)",
+          "href": "https://www.onetonline.org/link/localwages/21-1012.00?st=NY",
+          "note": "State OEWS annual payroll wages. Coverage and assignment differ from a specific offer."
+        },
+        {
+          "label": "Instructure Canvas Gradebook total column",
+          "href": "https://community.instructure.com/en/instructure/kb/articles/660832-how-do-i-use-the-total-column-in-the-gradebook",
+          "note": "Course total and grade aggregation settings."
+        },
+        {
+          "label": "New York School Counselor Individual Evaluation requirements",
+          "href": "https://www.nysed.gov/teaching-initiatives/school-counselor-certificate-and-content-specialty-test-cst-requirements",
+          "note": "Initial and Professional coursework, practicum and internship under this pathway."
+        }
+      ]
+    }
+  ]
+}

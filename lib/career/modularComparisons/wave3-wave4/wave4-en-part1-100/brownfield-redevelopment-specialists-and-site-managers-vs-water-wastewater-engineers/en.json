@@ -1,0 +1,618 @@
+{
+  "pairId": "brownfield-redevelopment-specialists-and-site-managers-vs-water-wastewater-engineers",
+  "locale": "en",
+  "title": "Brownfield Redevelopment Specialists vs. Water and Wastewater Engineers: Track the Site or Design the System?",
+  "shortTitle": "Brownfield Redevelopment Specialists vs. Water and Wastewater Engineers",
+  "description": "Compare brownfield site coordination and water/wastewater engineering, wages, training and authority.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A redevelopment team needs to route drainage across a former industrial property. The eastern area is still under assessment, while the alternative on the west has an unverified connection point. A brownfield specialist documents the investigation boundary and site work sequence. A water or wastewater engineer compares system options using the site constraints and required technical data. Neither route is ready for approval merely because it is drawn on a plan.\n\nBrownfield redevelopment specialists and site managers coordinate investigation, cleanup and reuse of potentially contaminated properties. Water and wastewater engineers analyze and design water, drainage and wastewater infrastructure. Both can review drawings, reports and project schedules, but the site coordinator tracks environmental conditions and handoffs while the engineer develops and reviews technical system work within professional authority. Ask an employer which duties are assigned and who supervises and approves them.\n\nFermatMind's six-axis interest rankings are Holland CER for brownfield specialists and Holland RIC for water and wastewater engineers. These patterns describe interests, not ability, competence, qualifications or hiring suitability. They do not authorize site access, engineering sign-off, plant operation or a discharge.\n",
+    "roleA": {
+      "badgeTitle": "Brownfield redevelopment specialist",
+      "riasecLabel": "Holland CER",
+      "aliases": "Brownfield site manager, redevelopment coordinator",
+      "keywords": "Site history, cleanup, reuse"
+    },
+    "roleB": {
+      "badgeTitle": "Water/wastewater engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Water engineer, wastewater engineer",
+      "keywords": "Treatment, drainage, design"
+    },
+    "interviewBoundaryTitle": "Who coordinates and designs?",
+    "interviewBoundaryQuestions": [
+      "Who verifies site restrictions and investigation status?",
+      "Who reviews system design and discharge conditions?"
+    ],
+    "riasecBoundaryNote": "Interests describe preferences, not competence, qualifications or hiring suitability; they do not authorize site work, engineering or discharge."
+  },
+  "topology": {
+    "title": "From site constraints to system review",
+    "summary": "Two teams use different evidence to assess a proposed connection.",
+    "ariaLabel": "Brownfield site and water engineering workflows",
+    "leftZoneTitle": "Site coordination",
+    "leftSteps": [
+      {
+        "title": "Collect",
+        "detail": "Assemble site history and investigation status."
+      },
+      {
+        "title": "Identify",
+        "detail": "Record restrictions and project dependencies."
+      },
+      {
+        "title": "Hand off",
+        "detail": "Send site information to qualified reviewers."
+      }
+    ],
+    "centerZoneTitle": "Shared controls",
+    "upperBridge": {
+      "title": "Evidence",
+      "line1": "Keep unrelated examples and current projects separate.",
+      "line2": "Record missing site and water data."
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "A director approves the paper note.",
+      "line2": "Engineering, permit and agency decisions remain separate."
+    },
+    "rightZoneTitle": "Engineering review",
+    "rightSteps": [
+      {
+        "title": "Gather",
+        "detail": "Identify current flow, quality and connection records."
+      },
+      {
+        "title": "Analyze",
+        "detail": "Review system options and design assumptions."
+      },
+      {
+        "title": "Review",
+        "detail": "Submit technical work to qualified reviewers."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "The site coordinator can identify an area awaiting investigation and share the latest authorized reports. The engineer can ask for flow, connection, treatment and regulatory information before comparing alternatives. A project director may coordinate the handoff, but technical review, a permit and authorization to build or operate are not interchangeable. Ask how the employer documents design assumptions, who owns the constraint register and who signs each deliverable.",
+    "roleAColumn": "Brownfield specialist",
+    "roleBColumn": "Water/wastewater engineer",
+    "expandButtonLabel": "Show entry and training, working cost and credentials",
+    "collapseButtonLabel": "Hide entry and training, working cost and credentials",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main output",
+        "roleA": "Site history, investigation status, cleanup coordination and redevelopment handoffs.",
+        "roleB": "Water, drainage or wastewater analyses, design documents and technical review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Evidence",
+        "roleA": "Prior uses, soil and groundwater reports, property access, cleanup plans and agency conditions.",
+        "roleB": "Flow data, system drawings, treatment requirements, receiving-system conditions and site constraints.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Site maps, sampling reports, remediation work plans and community air monitoring records.",
+        "roleB": "CAD, hydraulic models, process flow diagrams, water-quality data and engineering calculations.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "People",
+        "roleA": "Owners, environmental consultants, regulators, contractors and communities.",
+        "roleB": "Utilities, operators, engineers, regulators, contractors and site teams.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Authority",
+        "roleA": "Tracks site information and qualified review; a coordinator's title does not approve a remedy.",
+        "roleB": "Performs engineering within assigned competence and supervision; design, permit and operating decisions have separate authorities.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Entry and training",
+        "roleA": "O*NET Job Zone 4: a bachelor's degree is common; build related site-report and coordination experience.",
+        "roleB": "A related engineering bachelor's degree is typical preparation; ask about supervised experience and the state PE path.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Working cost",
+        "roleA": "Office coordination may alternate with site visits, walking and weather; investigation findings can change schedules.",
+        "roleB": "Desk-based modeling and drawings can alternate with site or plant visits, review deadlines and coordination with operators.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Credentials",
+        "roleA": "Specified cleanup documents can require a qualified professional and agency review.",
+        "roleB": "State rules govern professional engineering services and specified signed or sealed documents.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A drainage route with an open constraint",
+    "summary": "In an invented warehouse reuse project, the eastern area needs further environmental assessment. A proposed drainage route crosses that area; the west-side alternative has an unconfirmed connection point. The coordinator records the investigation boundary and asks the qualified site team for updated information. The engineer identifies missing geometry, flow and connection records before comparing the routes. A shorter line on the drawing cannot establish feasibility or environmental clearance.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "Director Morgan Lee approves a paper comparison and assigns a coordinator and engineer to prepare notes. Lee may close the invented note only when it labels the east investigation incomplete, the west connection unverified, the missing records and the next technical reviewers. Conflicting drawings or absent site information remain open for correction and escalation. No site access, sampling, plant design or operation, discharge, construction or spending is authorized by this exercise.",
+    "triggerCaveat": "This is an invented paper exercise, not a project authorization.",
+    "rows": [
+      {
+        "stage": "Site handoff",
+        "roleLabel": "Brownfield specialist",
+        "tone": "roleA",
+        "verifiedFacts": "The invented eastern area needs further investigation.",
+        "openGaps": "Current safety and access conditions are not established.",
+        "actionAndApproval": "Director Morgan Lee approves the paper comparison and assigns the coordinator."
+      },
+      {
+        "stage": "System review",
+        "roleLabel": "Water/wastewater engineer",
+        "tone": "roleB",
+        "verifiedFacts": "The invented west alternative has an unconfirmed connection.",
+        "openGaps": "Geometry, flow and connection records are incomplete.",
+        "actionAndApproval": "Lee approves the note; the assigned engineer identifies review inputs."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Complete or escalate the simulation",
+    "recoveryAcceptanceCriteria": "Director Morgan Lee approves a paper comparison and assigns a coordinator and engineer to prepare notes. Lee may close the invented note only when it labels the east investigation incomplete, the west connection unverified, the missing records and the next technical reviewers. Conflicting drawings or absent site information remain open for correction and escalation. No site access, sampling, plant design or operation, discharge, construction or spending is authorized by this exercise.",
+    "defenseLayerNote": "A real connection needs current site and survey information, anticipated flows, receiving-system capacity and quality data, and applicable agency and utility review. Qualified professionals must evaluate the actual project. The two public examples below are a historical New York brownfield plan and EPA's illustrative Bigtown treatment diagram; they are not connected to each other or to the invented drainage routes. Neither establishes a current facility's condition, capacity or permit."
+  },
+  "payAndCerts": {
+    "title": "Pay, licensure and project authority",
+    "summary": "Both wage series cover broader OEWS occupation categories.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "O*NET links brownfield specialists to the broader OEWS category Managers, All Other. Its May 2025 annual 10th, 25th, median, 75th and 90th percentiles are $74,300, $102,880, $141,900, $186,300 and $238,270. It links water and wastewater engineers to the broader Civil Engineers category: $68,240, $79,930, $100,840, $129,680 and $163,220. Neither wage series isolates the named specialty. The ranges overlap and include different employers and responsibility levels; their medians do not establish a matched local pay gap or an entry salary.\n\nOEWS reports straight-time gross employee wages and excludes self-employed workers, overtime, shift differentials and employer benefit costs. BLS includes certain production bonuses and commissions but excludes nonproduction bonuses. A site offer may specify an annual salary or hourly rate with site travel and eligible overtime stated separately. An engineering offer may use either base structure and separately describe field hours, on-call terms, exam support or a conditional bonus. These are elements to check in a written offer, not guaranteed arrangements or claims about how often they occur.\n\nFor a five-year estimate, sum paid months multiplied by assumed gross monthly pay for each period and subtract net tuition, required fees and borrowing costs. This pretax earnings-minus-training-cost estimate is not take-home pay. Compare taxes, benefits, paid training, commuting and examination costs separately. A paid site assistant and an engineering student may begin earning at different times. Use actual program costs, paid experience and local offers rather than treating a broad manager median as a trainee wage.",
+    "certs": [
+      {
+        "name": "US engineering licensure framework",
+        "officialScope": "NCEES describes a common US professional engineering licensure framework involving education, experience and examinations; candidates typically pass the Fundamentals of Engineering (FE) and Principles and Practice of Engineering (PE) exams. State boards set detailed requirements, supervision, timing and exceptions. A typical route includes qualifying education, progressive experience and the exams, but verify the relevant state's rules before planning the sequence.",
+        "workplaceBoundary": "State boards determine detailed requirements and exceptions.",
+        "verificationTips": "Check actual education, experience and exam rules in the relevant state.",
+        "officialLinks": [
+          {
+            "label": "NCEES engineering licensure",
+            "href": "https://ncees.org/licensure"
+          }
+        ]
+      },
+      {
+        "name": "New York and Florida engineering licensure",
+        "officialScope": "New York's Office of the Professions explains that use of the professional engineer title or provision of professional engineering services requires licensure except in certain exempt settings. Its practice guidance describes signed and sealed documents and work prepared under an engineer's supervision. Florida's Board of Professional Engineers describes its own education, FE and PE examinations, experience, references and laws-and-rules study guide for PE applicants. Licensure, supervision and a specific employer's assignment are distinct from an agency's permit decision.",
+        "workplaceBoundary": "A license and a project permit have different purposes.",
+        "verificationTips": "Ask the state board and employer about the actual role.",
+        "officialLinks": [
+          {
+            "label": "New York engineering license requirements",
+            "href": "https://www.op.nysed.gov/professions/engineering/license-requirements"
+          },
+          {
+            "label": "New York professional seals",
+            "href": "https://www.op.nysed.gov/professions/engineering/professional-practice/professional-seals-and-signatures"
+          },
+          {
+            "label": "Florida Board PE licensure",
+            "href": "https://fbpe.org/licensure/licensure-process/professional-engineers/"
+          }
+        ]
+      },
+      {
+        "name": "New York and Florida cleanup documents",
+        "officialScope": "New York DEC describes approvals and professional certification for specified Brownfield Cleanup Program documents. Florida DEP describes a separate closure situation: when engineering controls are needed, a PE certification statement is submitted after construction for DEP review, while the separate engineering control maintenance plan does not itself require that statement. These are document-specific examples, not a rule that every site coordinator needs a PE. Ask the state board, agency and employer who prepares, signs and approves the actual work.",
+        "workplaceBoundary": "A constructed-control statement and its maintenance plan are distinct.",
+        "verificationTips": "Ask each agency who prepares and certifies the specific document.",
+        "officialLinks": [
+          {
+            "label": "New York DEC Brownfield Cleanup Program",
+            "href": "https://dec.ny.gov/environmental-protection/site-cleanup/brownfield-and-state-superfund-programs/brownfield"
+          },
+          {
+            "label": "Florida DEP contaminated site documents",
+            "href": "https://floridadep.gov/waste/district-business-support/content/documents-and-reports-contaminated-sites"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare actual responsibilities",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Evidence",
+        "question": "Who owns site constraints and system data?"
+      },
+      {
+        "label": "Review",
+        "question": "Who signs technical documents and decides permits?"
+      },
+      {
+        "label": "Training",
+        "question": "What paid field, design and licensure training is available?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two paper portfolios",
+    "summary": "Use public materials and invented notes. Do not enter a site, collect samples, operate treatment, sign a design or present an exercise as a permit.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Brownfield site coordination",
+        "badge": "Site",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's brownfield redevelopment task list. Map site history, investigation, cleanup review and reuse handoffs; cite two tasks and identify an invented reviewer."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read EPA's Brownfields FAQ on assessment, cleanup and state oversight. Draw a handoff distinguishing federal funding support from a state or Tribal cleanup decision."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read New York DEC's Brownfield Cleanup Program reporting section and Florida DEP's engineering-control certification and maintenance-plan steps. Make one question for each state about a specific document and responsible professional."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the 2024 Consumers Park Brewery fact sheet. Create a historical document-control timeline for community monitoring, final report and agency review; cite page numbers and mark current status unverified. Do not repeat the exercise's soil quantity and groundwater location."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Water/wastewater engineering",
+        "badge": "System",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's water/wastewater engineer tasks. Map data, design and review steps; cite two tasks and identify an invented supervising engineer."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read EPA Form 2A instructions on flow diagrams and Exhibit 2A-3. Make a glossary for influent, treatment units, return flows and effluent, and label Bigtown as illustrative; do not infer a real connection."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read New York's engineering license requirements and Florida Board's professional engineer licensure page. Compare two questions about education, exams, experience and state supervision; check current requirements with each board."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read EPA's Data Considerations guidance for evaluating water-quality data. Draft an invented data request listing collection purpose, location, date, analytical method and quality controls; identify a qualified reviewer and leave the connection decision open."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions",
+    "summary": "Brownfield jobs can be public agency, consulting or owner-side. A city coordinator may track several site inventories, assessment grants and community updates. A consulting team may assemble environmental reports and agency submissions. A site manager may coordinate access, contractor milestones and a cleanup schedule. O*NET places this specialty in Job Zone 4, where a bachelor's degree is common but not universal and related experience matters. Ask how trainees learn site records, who manages field safety and which qualified professional reviews technical findings.\n\nWater and wastewater engineering also spans distinct assignments. A drinking-water team may evaluate treatment or distribution infrastructure. A wastewater team may review collection, treatment and discharge systems with utility operators and regulators. A stormwater or drainage team may analyze runoff, routing and site constraints. BLS describes a bachelor's degree in civil engineering or a related field as typical preparation for civil engineers. Ask about the actual technical discipline, supervised design experience, software, facility visits and state licensure path; a broad civil engineer wage series includes more than these specialties.\n\nAt a site such as the historical Consumers Park Brewery example, a coordinator may track sampling reports, groundwater remediation, a health and safety plan and a community air monitoring plan without personally conducting or approving the technical work. A water or wastewater engineer may use a process flow diagram, design calculations and verified flow and quality data to evaluate an infrastructure question under qualified review. A diagram's arrows show a proposed or illustrative process; they do not establish a permit, present operating condition or environmental clearance.\n\nIf you prefer tracing one property's investigation and reuse milestones, ask for a public site chronology and its dependencies. If you prefer analyzing how a treatment or drainage system fits together, ask for a public process diagram and the assumptions behind it. Both roles can combine office work, site visits and meetings. Compare the responsibility for budgets, people, technical review, site access, on-call expectations and public communication. Moving from site coordination toward engineering may require formal education and supervised experience; moving the other way requires learning cleanup records and agency handoffs.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Site records",
+        "summary": "Track site history and investigation gaps.",
+        "interviewQuestions": [
+          "Who validates the report?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Process diagrams",
+        "summary": "Trace units and flow assumptions.",
+        "interviewQuestions": [
+          "Who reviews the engineering analysis?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Constraint handoff",
+        "summary": "Record reviewers and site dependencies.",
+        "interviewQuestions": [
+          "Who owns the site register?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Water data",
+        "summary": "Document flow, quality and connection uncertainties.",
+        "interviewQuestions": [
+          "Who reviews the receiving-system data?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Site coordination",
+        "summary": "Ask about travel and paid safety training.",
+        "interviewQuestions": [
+          "How much field time is expected?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Facility visits",
+        "summary": "Ask about design review and field schedules.",
+        "interviewQuestions": [
+          "How are facility visits supervised?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Professional scope",
+        "summary": "Check which work requires certification.",
+        "interviewQuestions": [
+          "Who signs cleanup documents?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Engineering licensure",
+        "summary": "Check state requirements and supervised experience.",
+        "interviewQuestions": [
+          "Who signs the design?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews and approves this work?"
+    ],
+    "crossTrackNote": "A process diagram does not authorize a treatment connection or discharge.",
+    "offlinePrintHint": "Bring these questions to an employer conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read a site plan and treatment diagram",
+    "summary": "Choose one track and spend five minutes on this invented exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "NYSDEC 2024 Consumers Park Brewery fact sheet, pages 1–2",
+        "href": "https://extapps.dec.ny.gov/data/DecDocs/C224381/Fact%20Sheet.BCP.C224381.2024-11-04.Factsheet_RA_Start.pdf",
+        "note": "Read cleanup highlights and next steps; this is a historical site plan."
+      },
+      {
+        "label": "EPA Form 2A Exhibit 2A-3, PDF page 13",
+        "href": "https://www.epa.gov/system/files/documents/2024-10/epa_form_3510-2a_2023_07.pdf#page=13",
+        "note": "Read the illustrative Bigtown process diagram; it is not the New York site."
+      }
+    ],
+    "factSummary": "In invented training, director Morgan Lee approves the notes and assigned staff correct them. The historical site and illustrative plant are separate and authorize no real work.",
+    "taskA": {
+      "title": "Track A · Prepare a site handoff",
+      "instruction": "From the 2024 NYSDEC sheet, identify the approximate planned soil excavation quantity, the area of planned groundwater treatment and the next report described after cleanup. Name Lee as recipient. Give two current site inputs needed for a real handoff; explain why the historical plan does not prove completion or permission to connect to a treatment plant."
+    },
+    "taskB": {
+      "title": "Track B · Prepare a system note",
+      "instruction": "From EPA Exhibit 2A-3, identify the labeled influent and effluent-disposal daily flow rates and calculate influent minus effluent in MGD. Give two current project inputs needed to evaluate a treatment connection. Distinguish Lee's approval of the note from assigned staff correcting it. Explain why the illustrative rates and difference do not establish treatment performance, a loss or discharge authorization."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite the issuing agency, source title and date or version, relevant page and two current missing inputs.",
+      "Common: Preserve historical, separate-example and authorization limits.",
+      "Track A: State site ID, soil quantity and units, groundwater area, next report and Morgan Lee as recipient.",
+      "Track A: Explain why the plan does not prove completion or permission to connect.",
+      "Track B: State diagram labels, MGD values and difference, distinguish approval from correction, and state performance, loss and discharge limits."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "NYSDEC's November 2024 Consumers Park Brewery fact sheet for C224381, page 1, describes planned excavation of about 33,000 cubic yards of contaminated soil and groundwater remediation in the northern half. Page 2 says applicants will prepare a Final Engineering Report after cleanup. I would send the note to director Morgan Lee. Current site investigation results and the approved connection plan are missing. The historical New York plan and EPA’s Bigtown diagram are separate examples; the plan does not prove cleanup completion or permission to connect to a treatment plant.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "EPA's NPDES Form 2A instructions, revised July 31, 2023, Exhibit 2A-3, PDF page 13 and printed page 2A-11, show Bigtown influent at 0.90 MGD and effluent disposal to surface water at 0.89 MGD, a difference of 0.01 MGD. The historical New York site plan and Bigtown diagram are separate examples. A real connection needs current flow and water-quality data. Morgan Lee approves this note and assigned staff correct it. These illustrative values do not establish treatment performance, a loss or permission to discharge."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Brownfield Redevelopment Specialists",
+        "href": "/en/career/jobs/brownfield-redevelopment-specialists-and-site-managers"
+      },
+      {
+        "label": "Water and Wastewater Engineers",
+        "href": "/en/career/jobs/water-wastewater-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher national median?",
+      "answer": "May 2025 medians are $141,900 for Managers, All Other and $100,840 for Civil Engineers. O*NET links the specialties to these broader groups; neither figure isolates the named role or predicts a local entry offer."
+    },
+    {
+      "id": "2",
+      "question": "Do the distributions overlap?",
+      "answer": "Yes. The broad civil engineer 90th percentile is $163,220, above the broad manager 10th percentile of $74,300. Both groups include other work and levels of responsibility, so the overlap cannot predict an individual offer."
+    },
+    {
+      "id": "3",
+      "question": "Are overtime and bonuses included?",
+      "answer": "OEWS measures straight-time gross employee wages and excludes overtime, shift differentials, self-employed workers and employer benefit costs. Certain production bonuses are included; nonproduction bonuses are excluded. Ask about actual paid hours, travel, on-call terms and any conditional bonus in writing."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare offers and advancement?",
+      "answer": "Compare same-area jobs at similar experience and responsibility using hourly base times scheduled paid hours or written annual salary. A site role may specify travel and eligible overtime separately; an engineering role may separately describe field time or on-call terms. Verify these elements rather than assuming they are provided. Ask whether project size, technical review, licensure, site coordination or supervisory responsibility affects grade, raises or bonus review. Ask whether trainees can investigate supervised constraints or design assumptions instead of only copying fields. Routine documentation matters; titles do not guarantee advancement."
+    },
+    {
+      "id": "5",
+      "question": "How do education and training affect five-year cash flow?",
+      "answer": "Sum paid months times assumed gross monthly pay, then subtract net tuition, required fees and borrowing costs. Compare taxes, benefits and exam costs separately. Verify paid internships and program costs before comparing start dates."
+    },
+    {
+      "id": "6",
+      "question": "Does every brownfield specialist need a PE license?",
+      "answer": "No universal requirement follows from a site title. NCEES describes a common education, experience and FE/PE exam framework; New York and Florida set their own engineering rules. New York and Florida agencies also describe qualified professional roles for specified cleanup documents. Ask the relevant board and employer about the actual duties."
+    },
+    {
+      "id": "7",
+      "question": "Can AI do this work in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public document; this example does not establish that any employer uses the product. A summary may connect unrelated sites, mistake an illustrative flow for current capacity or overlook a permit condition. Verify source, date, units and professional review; generated text cannot certify cleanup, sign a design or authorize discharge."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET brownfield specialists",
+          "href": "https://www.onetonline.org/link/details/11-9199.11"
+        },
+        {
+          "label": "Broad manager wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.11"
+        },
+        {
+          "label": "O*NET water/wastewater engineers",
+          "href": "https://www.onetonline.org/link/details/17-2051.02"
+        },
+        {
+          "label": "Broad civil engineer wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2051.02"
+        },
+        {
+          "label": "BLS civil engineers handbook",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/civil-engineers.htm"
+        },
+        {
+          "label": "BLS wage technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "title": "Site, treatment and professional sources",
+      "links": [
+        {
+          "label": "NYSDEC 2024 Consumers Park Brewery fact sheet",
+          "href": "https://extapps.dec.ny.gov/data/DecDocs/C224381/Fact%20Sheet.BCP.C224381.2024-11-04.Factsheet_RA_Start.pdf"
+        },
+        {
+          "label": "EPA Form 2A Exhibit 2A-3",
+          "href": "https://www.epa.gov/system/files/documents/2024-10/epa_form_3510-2a_2023_07.pdf#page=13"
+        },
+        {
+          "label": "EPA Brownfields FAQ",
+          "href": "https://www.epa.gov/brownfields/frequently-asked-questions"
+        },
+        {
+          "label": "EPA water data considerations",
+          "href": "https://www.epa.gov/n-steps-online/data-considerations"
+        },
+        {
+          "label": "NCEES engineering licensure",
+          "href": "https://ncees.org/licensure"
+        },
+        {
+          "label": "New York engineering license requirements",
+          "href": "https://www.op.nysed.gov/professions/engineering/license-requirements"
+        },
+        {
+          "label": "New York professional seals",
+          "href": "https://www.op.nysed.gov/professions/engineering/professional-practice/professional-seals-and-signatures"
+        },
+        {
+          "label": "Florida Board PE licensure",
+          "href": "https://fbpe.org/licensure/licensure-process/professional-engineers/"
+        },
+        {
+          "label": "New York DEC Brownfield Cleanup Program",
+          "href": "https://dec.ny.gov/environmental-protection/site-cleanup/brownfield-and-state-superfund-programs/brownfield"
+        },
+        {
+          "label": "Florida DEP contaminated site documents",
+          "href": "https://floridadep.gov/waste/district-business-support/content/documents-and-reports-contaminated-sites"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

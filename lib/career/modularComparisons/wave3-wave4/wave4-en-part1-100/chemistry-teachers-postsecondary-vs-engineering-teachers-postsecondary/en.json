@@ -1,0 +1,605 @@
+{
+  "pairId": "chemistry-teachers-postsecondary-vs-engineering-teachers-postsecondary",
+  "locale": "en",
+  "title": "Postsecondary Chemistry Teachers vs. Engineering Teachers: Teach Molecular Evidence or Design Tradeoffs?",
+  "shortTitle": "Postsecondary Chemistry Teachers vs. Engineering Teachers",
+  "description": "Compare college chemistry and engineering teaching, academic appointments, preparation and a classroom-ready reasoning exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A college class is comparing two battery packages. One stores the same energy in less mass; the other takes less space. A chemistry instructor can use the comparison to teach what a measured quantity means and what it cannot reveal about composition. An engineering instructor can turn it into a design tradeoff, then ask what constraints and evidence are still missing. Both must make the student reasoning visible and decide what constitutes a good answer.\n\nPostsecondary chemistry teachers teach chemistry courses and may conduct research. Postsecondary engineering teachers teach engineering courses and may conduct research. The mix of teaching, advising, service, scholarship and laboratory supervision depends on the institution and appointment. A course title alone does not tell you how much time a faculty member spends in front of students or whether a position carries a research expectation.\n\nFermatMind ranks occupational interest vectors as Holland ISR for chemistry teachers and Holland SIR for engineering teachers. O*NET separately publishes IS and SIR, respectively. These patterns describe interests associated with work, not teaching competence or qualification for an appointment.\n",
+    "roleA": {
+      "badgeTitle": "Postsecondary chemistry teacher",
+      "riasecLabel": "Holland ISR",
+      "aliases": "Chemistry professor, college chemistry instructor",
+      "keywords": "Chemical evidence, teaching, assessment, units"
+    },
+    "roleB": {
+      "badgeTitle": "Postsecondary engineering teacher",
+      "riasecLabel": "Holland SIR",
+      "aliases": "Engineering professor, college engineering instructor",
+      "keywords": "Design, constraints, teaching, assessment"
+    },
+    "interviewBoundaryTitle": "What does the appointment involve?",
+    "interviewBoundaryQuestions": [
+      "How are teaching, research, advising and service divided?",
+      "What safety oversight applies to laboratory or design work?"
+    ],
+    "riasecBoundaryNote": "FermatMind vector rankings and O*NET interest codes describe interests, not professional qualifications."
+  },
+  "topology": {
+    "title": "One example, two teaching decisions",
+    "summary": "The same invented numbers support different questions about units and design constraints.",
+    "ariaLabel": "Chemistry and engineering teaching handoff",
+    "leftZoneTitle": "Chemistry teaching",
+    "leftSteps": [
+      {
+        "title": "Frame",
+        "detail": "Define the learning goal and misconception."
+      },
+      {
+        "title": "Explain",
+        "detail": "Distinguish energy per mass and per volume."
+      },
+      {
+        "title": "Assess",
+        "detail": "Score units, denominators and evidence limits."
+      }
+    ],
+    "centerZoneTitle": "Shared example",
+    "upperBridge": {
+      "title": "Input",
+      "line1": "Both simulated packages store 100 Wh.",
+      "line2": "The masses and volumes differ."
+    },
+    "lowerBridge": {
+      "title": "Boundary",
+      "line1": "Real specifications and safety evidence are absent.",
+      "line2": "Paper feedback does not approve an experiment."
+    },
+    "rightZoneTitle": "Engineering teaching",
+    "rightSteps": [
+      {
+        "title": "Compare",
+        "detail": "Identify the lighter and smaller package."
+      },
+      {
+        "title": "Constrain",
+        "detail": "Ask which requirements are missing."
+      },
+      {
+        "title": "Score",
+        "detail": "Evaluate assumptions and the stated comparison."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Both roles need instructors who can explain a difficult idea, notice a student's misconception and revise an assessment. The practical distinction lies in the kind of reasoning a particular lesson emphasizes, not in an exclusive ownership of science or design. Chemistry courses may involve models and engineering courses may require detailed chemical evidence. Read actual syllabi and faculty job descriptions to learn how a department divides these tasks.",
+    "roleAColumn": "Postsecondary chemistry teacher",
+    "roleBColumn": "Postsecondary engineering teacher",
+    "expandButtonLabel": "Show 3 more rows: work cost, entry and authority",
+    "collapseButtonLabel": "Hide 3 rows: work cost, entry and authority",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Student question",
+        "roleA": "What does the evidence say about matter, reactions or measurement?",
+        "roleB": "Which approach meets a defined need under stated constraints?",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Teaching artifact",
+        "roleA": "A worked explanation, assessment or laboratory lesson linked to chemical reasoning.",
+        "roleB": "A model, design exercise or assessment that makes tradeoffs and assumptions explicit.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Periodic tables, course materials, spreadsheets and, where assigned, laboratory instruments support instruction.",
+        "roleB": "Design briefs, spreadsheets, analytical models and, where relevant, laboratory or design software support instruction.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Feedback",
+        "roleA": "Check units, evidence, chemical concepts and the limits of a conclusion.",
+        "roleB": "Check the model, assumptions, constraints, calculations and justification.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Students, colleagues, laboratory staff and, in some appointments, research collaborators.",
+        "roleB": "Students, colleagues, technical staff and, in some appointments, research or industry collaborators.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Environment and work cost",
+        "roleA": "Classroom teaching is paired with preparation and grading; lab courses add coordination and safety oversight.",
+        "roleB": "Classroom and project teaching require preparation and detailed design feedback; schedules depend on the appointment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Entry",
+        "roleA": "Compare the required chemistry degree, teaching experience and appointment type.",
+        "roleB": "Compare the required engineering degree, teaching experience and appointment type.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Authority",
+        "roleA": "Institutional laboratory procedures govern actual experiments; a paper lesson is not permission to perform one.",
+        "roleB": "A classroom comparison is not approval of an actual engineering design or a professional license.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One battery comparison, two lessons",
+    "summary": "Imagine two packages at the same system level, each storing 100 watt-hours. Package A has a mass of 2 kg and volume of 1 L. Package B has a mass of 1 kg and volume of 2 L. Those are invented teaching values, not measurements of commercial batteries. The U.S. Department of Energy distinguishes specific energy per mass, in Wh/kg, from volumetric energy density, in Wh/L.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "A chemistry lesson might ask why A has 50 Wh/kg but 100 Wh/L, while B has 100 Wh/kg but 50 Wh/L. A sound explanation identifies the different denominators and does not infer composition from the numbers. An engineering lesson might ask which package is lighter and which is smaller in volume at the stated energy. B is lighter and A is smaller; neither is shown to satisfy an actual design requirement because no limits or safety evidence are supplied.",
+    "triggerCaveat": "These are simulated package values, not commercial battery specifications.",
+    "rows": [
+      {
+        "stage": "Chemical reasoning",
+        "roleLabel": "Chemistry teacher",
+        "tone": "roleA",
+        "verifiedFacts": "A and B both have 100 Wh but differ in mass and volume.",
+        "openGaps": "The course goal and real battery composition are not provided.",
+        "actionAndApproval": "Draft a question, answer and scoring criterion about the two units."
+      },
+      {
+        "stage": "Design reasoning",
+        "roleLabel": "Engineering teacher",
+        "tone": "roleB",
+        "verifiedFacts": "B has less mass and A has less volume for the stated energy.",
+        "openGaps": "Design constraints, safety and cost are not supplied.",
+        "actionAndApproval": "Ask for missing constraints and score a bounded comparison."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review the paper teaching notes",
+    "recoveryAcceptanceCriteria": "A good teaching handoff includes a question, expected answer and criterion for judging the student's reasoning. It also names missing inputs: student preparation, learning goals, measured package specifications and the intended constraints. A simulated lead can approve the clarity of a paper note, but an actual department's processes govern classroom use and any physical experiment. The exercise is about interpreting information, not testing batteries.",
+    "defenseLayerNote": "A chemistry lesson might ask why A has 50 Wh/kg but 100 Wh/L, while B has 100 Wh/kg but 50 Wh/L. A sound explanation identifies the different denominators and does not infer composition from the numbers. An engineering lesson might ask which package is lighter and which is smaller in volume at the stated energy. B is lighter and A is smaller; neither is shown to satisfy an actual design requirement because no limits or safety evidence are supplied."
+  },
+  "payAndCerts": {
+    "title": "Pay, appointments and qualifications",
+    "summary": "Compare employee wage distributions, paid contract periods and institutional rules.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual wages at the 10th, 25th, median, 75th and 90th percentiles are $57,870, $68,530, $93,250, $127,280 and $172,110 for postsecondary chemistry teachers. The corresponding engineering-teacher figures are $61,550, $81,570, $109,270, $150,860 and $210,370. The engineering median exceeds the chemistry median by $16,020, but chemistry's 75th percentile exceeds engineering's median. These distributions describe different employee groups, not the next offer for either person.\n\nOEWS measures employee wages, not self-employment income; it excludes overtime, shift differentials and nonproduction bonuses while including certain commissions and production bonuses. Appointment length matters when comparing academic offers. Ask whether the quoted salary covers an academic-year or a 12-month appointment, whether summer teaching is guaranteed, and which benefits and retirement contributions come with the appointment. A per-course adjunct rate cannot be treated as a full-time salary without knowing the number of paid courses and associated preparation time. Institutions may quote an academic-year salary, a twelve-month salary or a per-course amount. Research support, extra-course pay and benefits depend on the appointment; obtain written terms before comparing them.\n\nA training decision also changes cash flow. Build a five-year scenario with expected paid teaching or research work, tuition after funding, fees, living expenses and borrowing costs; keep assumptions visible. Compare a funded graduate position with a program requiring substantial borrowing and model a delayed faculty start. Degree funding, availability of appointments and institutional offers vary, and a national percentile does not guarantee a job, tenure or a salary path. For example, five paid years at $50,000 less $4,000 net tuition equals $246,000 gross wages less tuition. One unpaid year followed by four paid years at $65,000, less $15,000 net tuition, equals $245,000 on the same simplified basis. These invented amounts exclude taxes, living costs, benefits and borrowing and are not after-tax income or predictions.",
+    "certs": [
+      {
+        "name": "California community college qualifications",
+        "officialScope": "California’s 2026 community-college disciplines list gives chemistry qualifications including a master’s in chemistry, or a bachelor’s in chemistry or biochemistry plus a master’s in one of the listed related fields, or equivalent. For engineering it lists a master’s in an engineering field, an engineering bachelor’s plus a listed related master’s, or equivalent; an engineering bachelor’s plus a professional engineer license is another listed qualification. The district evaluates equivalence and can add hiring criteria.",
+        "workplaceBoundary": "This example is for California community college academic disciplines, not a universal faculty or K–12 license.",
+        "verificationTips": "Read the current disciplines list and ask the hiring district about equivalence and the specific course.",
+        "officialLinks": [
+          {
+            "label": "California community college minimum qualifications",
+            "href": "https://www.cccco.edu/About-Us/Chancellors-Office/Divisions/Educational-Services-and-Support/What-we-do/Educational-Programs-and-Professional-Development/Minimum-Qualifications/"
+          },
+          {
+            "label": "2026 California disciplines list",
+            "href": "https://www.cccco.edu/wp-content/uploads/2026/11/20th-edition-minimum-qualifications-final-a11y.pdf"
+          }
+        ]
+      },
+      {
+        "name": "New Jersey higher education institutional rules",
+        "officialScope": "New Jersey's Secretary of Higher Education publishes institutional licensure rules for degree and credit-bearing programs, with provisions concerning faculty and the level of instruction. The scope is the institution and its programs; it should not be presented as a universal personal license for every individual chemistry or engineering professor. Ask the institution which current standards, qualifications and credentials govern the particular appointment, and independently verify the current state rules. For an engineering faculty vacancy, ask whether a professional engineer license is required by the institution or for the work beyond teaching. For a chemistry position, ask which training and supervision apply to any laboratory duties. Neither the job title nor a career article authorizes independent professional practice or laboratory operations. Compare the written offer, job description and departmental procedures before making a decision.",
+        "workplaceBoundary": "Institutional licensure and faculty requirements are separate from an individual engineering license.",
+        "verificationTips": "Ask the institution which current rules govern its program and actual appointment.",
+        "officialLinks": [
+          {
+            "label": "New Jersey institutional regulations",
+            "href": "https://www.nj.gov/highereducation/licensure/regulations.shtml"
+          },
+          {
+            "label": "New Jersey historical adopted rule text",
+            "href": "https://www.nj.gov/highereducation/documents/pdf/licensure/licensureadoptionregulations.pdf#page=10"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the actual appointment",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Contract",
+        "question": "How many months and courses are guaranteed and paid?"
+      },
+      {
+        "label": "Workload",
+        "question": "How much preparation, grading, research and service is expected?"
+      },
+      {
+        "label": "Qualifications",
+        "question": "Which degrees, lab training or professional credentials does the institution require?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper teaching portfolio",
+    "summary": "Use public references and invented examples. This portfolio is paper practice; it does not authorize a course, experiment or design. Keep each source and limitation with the work so a reader can tell evidence from an assumption.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Chemistry teaching",
+        "badge": "Chemistry",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read NIST’s Atomic Weights and Isotopic Compositions overview. Write a paper lesson objective distinguishing an element from an isotope, cite the NIST table and draft one diagnostic question and correct answer. Check that the answer does not treat every isotope as a different element."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read NIST pH Metrology. Draft a short paper explanation of why a reference buffer matters to a measurement, plus one question and a scoring criterion. Cite the NIST page and state that a paper plan does not authorize calibration or handling chemicals."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read DOE Electric report page 11 Energy Density. Create a chemistry assessment distinguishing Wh/kg from Wh/L, a worked hypothetical example and a two-point rubric for units and denominators. Check each calculation and avoid drawing conclusions about chemical composition."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read NIST Chemical Metrology on validation reference materials. Prepare a one-page assessment of a simulated measurement claim: write a question, identify a suitable reference-material comparison, list two unknowns and draft a feedback sentence. Cite the source and do not perform laboratory work."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Engineering teaching",
+        "badge": "Engineering",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read NASA JPL’s Engineering Design Process flow chart. Draw a paper feedback loop identifying problem, selected design, evaluation and revision. Cite the source and check that a failed test returns to a design step; this is an educational model, not an approved project."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read DOE Electric report page 11 Energy Density. Write a paper comparison question with two hypothetical packages, one stated mass limit and one volume limit; provide calculations and a rubric that checks units and whether each limit is met. State that no real design or safety determination follows."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read NASA Systems Engineering Handbook section 4.0 on stakeholder expectations and design constraints. Draft a paper requirements table for a simulated water-delivery device with stakeholder, measurable criterion, constraint and one verification question. Check each requirement has a unit or a documented missing input."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read NASA JPL’s On Target lesson, explicitly designed for grades 6–12. Adapt its general criteria-and-constraints idea into a college-level paper design-review prompt for an imaginary delivery device; list two constraints, a candidate tradeoff, a scoring criterion and the evidence needed. Do not build, test or claim that NASA’s school lesson is itself a college curriculum."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the working week",
+    "summary": "A chemistry instructor preparing a unit on measurement may select source material, create a worked example and anticipate a common unit error. After class, they might read explanations to see whether students can distinguish a measurement from an inference. Laboratory courses can add preparation, coordination and supervision, but a lecture-only role has a different schedule. Ask about class sizes, teaching assistants, grading support, laboratory facilities and the time provided for course preparation.\n\nAn engineering instructor preparing a design problem may decide which constraints to disclose, what assumptions students may use and how to score competing solutions. Feedback can include correcting calculations and asking whether a proposed design meets its stated conditions. Group projects may need milestones and individual assessment. Ask how teams are supervised, whether industrial sponsors are involved and who controls project scope, student data and safety reviews.\n\nAppointments also differ in job security and scholarly expectations. A tenure-track posting, a renewable teaching-focused appointment and a course-by-course adjunct role can have very different review criteria, benefits and workload. Ask for the written workload policy, the number of distinct preparations, advising expectations and any research or service requirements. Job titles alone do not establish a path to renewal or promotion. Public and private universities and community colleges employ postsecondary teachers; institutional mission and appointment change the teaching, advising and research mix. Chemistry courses can use periodic tables, reference materials and measurement records to build evidence-based explanations. Engineering courses can use specifications, requirements and design-review rubrics to test decisions under constraints. Research-focused appointments may add grant, publication and student supervision responsibilities; teaching-focused or part-time appointments can have different preparation and grading demands. Ask for a written workload rather than assuming any single faculty career path.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Chemical reasoning",
+        "summary": "Explain different quantities and units.",
+        "interviewQuestions": [
+          "How are laboratory lessons reviewed?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Design tradeoffs",
+        "summary": "Make constraints and assumptions explicit.",
+        "interviewQuestions": [
+          "How are design projects assessed?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Feedback",
+        "summary": "Respond to a misconception with evidence.",
+        "interviewQuestions": [
+          "What grading support is available?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Scoring",
+        "summary": "Assess a decision against its constraints.",
+        "interviewQuestions": [
+          "How are group and individual work scored?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Laboratory work",
+        "summary": "Ask about safety and supervision.",
+        "interviewQuestions": [
+          "What training is paid?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Projects",
+        "summary": "Ask about project scope and facilities.",
+        "interviewQuestions": [
+          "Who reviews project safety?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Appointment",
+        "summary": "Ask about course load and contract.",
+        "interviewQuestions": [
+          "How many preparations are expected?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Research",
+        "summary": "Ask about research and service expectations.",
+        "interviewQuestions": [
+          "How are promotion criteria documented?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "How are preparation, grading, research and student supervision assigned?"
+    ],
+    "crossTrackNote": "A paper example does not authorize a laboratory experiment or engineering design.",
+    "offlinePrintHint": "Bring these questions to the hiring department."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a teaching note",
+    "summary": "Read DOE and your O*NET tasks; choose a teaching track.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "DOE Electric report, page 11",
+        "href": "https://www.energy.gov/sites/default/files/2022-10/Chapter_13-Electric.pdf#page=11",
+        "note": "Historical energy-density definitions."
+      },
+      {
+        "label": "Chemistry teacher tasks",
+        "href": "https://www.onetonline.org/link/details/25-1052.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Engineering teacher tasks",
+        "href": "https://www.onetonline.org/link/details/25-1032.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "An imagined college class considers two battery packages at the same stated system level. Package A stores 100 Wh, has mass 2 kg and volume 1 L. Package B stores 100 Wh, has mass 1 kg and volume 2 L. Consider only the stated energy, mass and volume; no real design limits, measured performance, cost, safety, cycle life, course requirements or student responses are supplied. Lead Morgan Lee approves paper teaching notes; each assigned writer corrects their own. No physical battery test, design approval or actual student assessment is authorized.",
+    "taskA": {
+      "title": "Track A · Chemistry note",
+      "instruction": "Write a chemistry teaching note to Lee citing DOE and giving both metrics for A and B with units. Create one question asking why Wh/kg and Wh/L are different quantities, a correct answer and a criterion for evaluating reasoning. Cite an O*NET chemistry-teacher task. Name two missing course or sample inputs and explain why the simulated data do not establish a real battery's composition or performance."
+    },
+    "taskB": {
+      "title": "Track B · Engineering note",
+      "instruction": "Write an engineering teaching note to Lee citing DOE and giving both metrics for A and B with units. Create a question asking which package is lighter and which occupies less volume at the same stated energy, with a correct answer and criterion. Cite an O*NET engineering-teacher task. Name two missing design or course inputs, distinguish Lee's approval from the writer's correction, and explain why the values cannot approve a design or establish safety."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Scoring checks",
+    "rubricPassRule": "Meet common checks and the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite DOE and your O*NET task; calculate A as 50 Wh/kg and 100 Wh/L and B as 100 Wh/kg and 50 Wh/L.",
+      "Common: Address Lee, provide a teaching question, answer and scoring criterion, name two missing inputs and escalate gaps. Lee approves the paper note; the writer corrects it. No physical test, design approval or actual student assessment is authorized.",
+      "Track A: Explain the denominators and the composition and performance limits.",
+      "Track B: Identify B as lighter and A as smaller in volume, and state design and safety limits."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: DOE distinguishes Wh/kg and Wh/L. A: 50 Wh/kg, 100 Wh/L; B: 100 Wh/kg, 50 Wh/L. Ask why: the denominators differ. Score units and denominators. O*NET lists chemistry lectures. Student preparation and learning goal are missing; composition and real performance remain unknown. Escalate gaps. Lee approves the paper note; its writer corrects it. No physical test, real design approval or student assessment is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "To Morgan Lee: DOE distinguishes Wh/kg and Wh/L. A: 50 Wh/kg, 100 Wh/L; B: 100 Wh/kg, 50 Wh/L. Ask which is lighter and smaller: B is lighter, A smaller. Score the stated comparison. O*NET lists engineering lectures. Design limits and safety requirements are missing; this cannot approve a safe design. Escalate gaps. Lee approves the paper note; its writer corrects it. No physical test, real design approval or student assessment is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Postsecondary Chemistry Teachers",
+        "href": "/en/career/jobs/chemistry-teachers-postsecondary"
+      },
+      {
+        "label": "Engineering Teachers",
+        "href": "/en/career/jobs/engineering-teachers-postsecondary"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher national median?",
+      "answer": "May 2025 OEWS reports $109,270 for postsecondary engineering teachers and $93,250 for postsecondary chemistry teachers, a difference of $16,020. These are national employee estimates for occupational groups, not offers or forecasts for a particular faculty member."
+    },
+    {
+      "id": "2",
+      "question": "Can their wage distributions overlap?",
+      "answer": "Yes. The chemistry 75th percentile of $127,280 is above the engineering median of $109,270. A percentile describes the distribution of a group; it is not a promise that an individual will reach that amount through promotion."
+    },
+    {
+      "id": "3",
+      "question": "Does OEWS include overtime or guarantee a full-year appointment?",
+      "answer": "It excludes overtime and shift differentials and does not guarantee a particular contract or schedule. Ask how many months and courses an offer covers, whether summer work is available, and how benefits and preparation time are handled."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare offers and advancement?",
+      "answer": "For offers in the same city and at the same career stage, compare guaranteed academic-year or twelve-month base salary, course load, paid preparation, benefits, research support and any additional-course pay separately. Convert an adjunct rate using the number of courses actually guaranteed and compare the paid months; do not assume summer work is available. Ask how teaching, disciplinary qualifications, research or industry experience enter the institution’s rank and promotion decisions. Request a sample assignment and ask whether a role limited to repetitive grading includes supervised course design, meaningful student feedback or assessment ownership. Written appointment terms and the actual job govern; the OEWS distribution does not promise promotion."
+    },
+    {
+      "id": "5",
+      "question": "Is a doctorate always required?",
+      "answer": "Requirements differ by institution and assignment. Some openings accept a master's degree while others require a doctorate and a record of research or teaching. Check the actual posting, discipline requirements and available graduate funding."
+    },
+    {
+      "id": "6",
+      "question": "Do I need a state teaching license?",
+      "answer": "The two state examples address different institutional systems. California community-college minimum qualifications and New Jersey institutional licensure rules do not imply one universal individual teaching license. Check the hiring institution and the authority governing any separate professional practice."
+    },
+    {
+      "id": "7",
+      "question": "Can I switch disciplines?",
+      "answer": "A chemistry-trained researcher may have relevant material for an engineering course and an engineer may bring useful applied examples to chemistry, but eligibility depends on the assignment, academic qualifications and employer criteria. Review current postings and ask departments how they evaluate related degrees and teaching experience."
+    },
+    {
+      "id": "8",
+      "question": "What can AI change in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A teacher could use it on an approved public document to prepare a paper discussion outline; this example does not establish that any institution uses the product. Review the source and check any generated explanation, calculation or teaching material before use. Follow the institution’s rules for protected student information and assessment; a generated draft does not replace an instructor’s judgment or authorize grading."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Official teaching, wage and energy sources",
+      "links": [
+        {
+          "label": "Chemistry teacher tasks",
+          "href": "https://www.onetonline.org/link/details/25-1052.00"
+        },
+        {
+          "label": "Engineering teacher tasks",
+          "href": "https://www.onetonline.org/link/details/25-1032.00"
+        },
+        {
+          "label": "Chemistry teacher wages",
+          "href": "https://www.onetonline.org/link/localwages/25-1052.00"
+        },
+        {
+          "label": "Engineering teacher wages",
+          "href": "https://www.onetonline.org/link/localwages/25-1032.00"
+        },
+        {
+          "label": "BLS wage technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS postsecondary teachers",
+          "href": "https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm"
+        },
+        {
+          "label": "DOE Electric report p.11",
+          "href": "https://www.energy.gov/sites/default/files/2022-10/Chapter_13-Electric.pdf#page=11"
+        },
+        {
+          "label": "California community college qualifications",
+          "href": "https://www.cccco.edu/About-Us/Chancellors-Office/Divisions/Educational-Services-and-Support/What-we-do/Educational-Programs-and-Professional-Development/Minimum-Qualifications/"
+        },
+        {
+          "label": "California 2026 disciplines list",
+          "href": "https://www.cccco.edu/wp-content/uploads/2026/11/20th-edition-minimum-qualifications-final-a11y.pdf"
+        },
+        {
+          "label": "New Jersey institutional rules",
+          "href": "https://www.nj.gov/highereducation/licensure/regulations.shtml"
+        },
+        {
+          "label": "NIST atomic weights and isotopes",
+          "href": "https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses"
+        },
+        {
+          "label": "NIST pH metrology",
+          "href": "https://www.nist.gov/programs-projects/ph-metrology"
+        },
+        {
+          "label": "NIST chemical metrology",
+          "href": "https://www.nist.gov/mml/csd/primary-focus-areas/chemical-metrology"
+        },
+        {
+          "label": "NASA JPL design process",
+          "href": "https://www.jpl.nasa.gov/edu/resources/image/engineering-design-process-flow-chart/"
+        },
+        {
+          "label": "NASA systems engineering design",
+          "href": "https://www.nasa.gov/reference/4-0-system-design-processes/"
+        },
+        {
+          "label": "NASA JPL On Target lesson",
+          "href": "https://www.jpl.nasa.gov/edu/resources/lesson-plan/on-target/"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

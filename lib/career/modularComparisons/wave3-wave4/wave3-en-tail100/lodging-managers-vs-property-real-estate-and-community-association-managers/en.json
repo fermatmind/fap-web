@@ -1,0 +1,601 @@
+{
+  "pairId": "lodging-managers-vs-property-real-estate-and-community-association-managers",
+  "locale": "en",
+  "title": "Lodging Managers vs. Property, Real Estate, and Community Association Managers: Who Owns the Garage Closure?",
+  "description": "Compare running overnight lodging with managing buildings and tenancies, including U.S. pay, licenses and a mixed-use property handoff.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A hotel guest needs somewhere to park tonight. In the same building, a tenant needs to know how long the garage repairs will disrupt their week. The lodging manager looks after tonight’s guests and room operations. The property manager coordinates the building, work order and changes affecting tenants or an association. Both need current information from other teams. Which relationship would you rather own: arrival, stay and departure across hundreds of bookings, or ongoing obligations to residents, contractors, owners and boards?\n\nProperty management includes residential, commercial and community association work. Lodging management can range from running a front desk to coordinating several departments. The employer’s model determines who can approve expenses, change a room assignment or issue a building notice.",
+    "roleA": {
+      "badgeTitle": "Lodging Managers",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Hotel manager, motel manager, front office manager where scope fits",
+      "keywords": "PMS, room inventory, arrival list, guest commitments"
+    },
+    "roleB": {
+      "badgeTitle": "Property, Real Estate, and Community Association Managers",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Property manager, community association manager, onsite manager where scope fits",
+      "keywords": "Lease, work order, owner authorization, board packet, CAM license"
+    },
+    "interviewBoundaryTitle": "Ask which promises you can make",
+    "interviewBoundaryQuestions": [
+      "Who updates arrival commitments when building capacity, staffing or access changes in the middle of a shift?",
+      "Which tenant notices, maintenance expenses and vendor decisions can I approve, and which need an owner or board?"
+    ],
+    "riasecBoundaryNote": "A shared Holland code describes interest patterns. It does not identify the authority or experience required by either job."
+  },
+  "topology": {
+    "title": "Two views of one property",
+    "summary": "The hotel runs a daily inventory and guest schedule. The property team manages commitments across leases, work orders and the owner’s reporting window.",
+    "ariaLabel": "Hotel room-and-arrival loop and property work-order-and-notice loop",
+    "leftZoneTitle": "Lodging operations",
+    "leftSteps": [
+      {
+        "title": "Check arrivals and rooms",
+        "detail": "Read the property management system, occupancy and pending guest commitments. Verify which amenities are available."
+      },
+      {
+        "title": "Assign the shift plan",
+        "detail": "Give the desk and housekeeping clear assignments. For external works, check what the property manager has confirmed."
+      },
+      {
+        "title": "Close guest follow-up",
+        "detail": "Update the record the next shift uses and document closures, compensation decisions and issues still waiting for the building team."
+      }
+    ],
+    "centerZoneTitle": "Shared garage or amenity",
+    "upperBridge": {
+      "title": "Building to hotel",
+      "line1": "Send the approved time window and capacity.",
+      "line2": "Keep estimates and approval status distinct."
+    },
+    "lowerBridge": {
+      "title": "Hotel to building",
+      "line1": "Share tenant-facing or guest-facing effects through the agreed channel.",
+      "line2": "The hotel can handle guest service issues within its own authority."
+    },
+    "rightZoneTitle": "Property and association operations",
+    "rightSteps": [
+      {
+        "title": "Read the underlying obligations",
+        "detail": "Identify affected tenants, agreements and owners. Separate the contractor’s estimate from an approved service window."
+      },
+      {
+        "title": "Authorize and communicate",
+        "detail": "Check who approves the scope, vendor expense and notice. With authorization, issue a timed work order and targeted communications."
+      },
+      {
+        "title": "Verify and report",
+        "detail": "Confirm completion against the order. Report unresolved issues and spending to the owner or board and log when the space can reopen."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Where the responsibilities diverge",
+    "summary": "Five opening rows cover operating scope. Three more cover entry, performance and crossovers.",
+    "roleAColumn": "Lodging Managers",
+    "roleBColumn": "Property, Real Estate, and Community Association Managers",
+    "expandButtonLabel": "Show 3 more: Entry and credential, Operating priorities and Shared Buildings",
+    "collapseButtonLabel": "Hide Entry and credential, Operating priorities and Shared Buildings",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Main deliverable",
+        "roleA": "An operating shift that can accommodate confirmed arrivals, occupied rooms and guest requests. A desk and housekeeping handoff preserves room readiness, authorizations and next actions. The plan changes when a room comes out of inventory or a group arrives early.",
+        "roleB": "An agreed building operation, such as a completed maintenance task, timely resident or tenant notice and a clear expense or decision record. Reports go to an owner, board or portfolio lead. When access disruption spans several days, the property team keeps the durable record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "scope",
+        "dimension": "Employers and asset types",
+        "roleA": "A hotel, motel or resort may assign a single manager broad authority or split front office, food service, revenue and housekeeping. Look at the property size, whether the role is onsite, and which departments report to it.",
+        "roleB": "Owners, management firms and associations can hire building operators. Rental management may involve leases or rent collection. Association management can involve governing documents, budgets and board meetings. A commercial portfolio job may have little connection to residential leasing.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "PMS reservation calendar, room inventory, occupancy and arrivals report, housekeeping board and property service logs. In the walkthrough, follow one room from departure through release and identify which status controls new reservations.",
+        "roleB": "Lease or governing documents, budget, work-order tracker, owner or resident portal, vendor bids and board materials. In the walkthrough, pick a repair and identify what documents the approval, what documents the work and what the owner can see.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Approval boundary",
+        "roleA": "A duty manager can make specified guest-service decisions and update the desk plan. Brand policies, ownership agreements or approvals can still govern spending and larger exceptions. A contractor’s draft estimate does not authorize the front desk to promise timing.",
+        "roleB": "Authority depends on the contract, owner, board and jurisdiction. A manager may prepare options and request approval. Contract, repair, notice and financial authority can be delegated to different people. A certification does not transfer the owner’s approval power.",
+        "defaultVisible": true
+      },
+      {
+        "id": "time",
+        "dimension": "Work environment and deal-breakers",
+        "roleA": "Weekend, holiday and overnight problems can reach management because lodging operates around the clock. Guest feedback is immediate. Check the actual on-call rota, the management layers between you and overnight desk staff, and how scheduled leave is covered.",
+        "roleB": "Evening board meetings, tenant concerns and after-hours emergencies can interrupt office work. Vendor and owner response can extend the work cycle. Ask how many sites one manager covers and who provides backup for an open repair or dispute.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and credential",
+        "roleA": "BLS describes industry experience and several education routes. A front-office supervisor can gain capacity and service experience before taking on an entire property. Ask which training covers budgeting and staffing in the first year.",
+        "roleB": "BLS describes experience and education criteria that vary by property type. Verify licensing by activity and state. Distinguish association-management credentials, leasing duties and the real authority of an onsite employee.",
+        "defaultVisible": false
+      },
+      {
+        "id": "money",
+        "dimension": "Operating priorities",
+        "roleA": "Review rooms sold, staffing and guest recovery events. A franchised or managed property may use brand performance and owner budget together. Find the metrics the position can control through its assigned duties.",
+        "roleB": "Portfolio or asset work can involve occupancy, collections, maintenance and budget variance. A board may value timely communication and completion of approved work. Clarify which measures belong to the role’s review.",
+        "defaultVisible": false
+      },
+      {
+        "id": "hybrid",
+        "dimension": "Shared Buildings",
+        "roleA": "A hotel in a mixed-use property can coordinate with an adjacent condo or retail property. The hotel can communicate guest options and assign its allocation when the larger building confirms capacity.",
+        "roleB": "The property team can coordinate shared parking or entrances with a hotel operator. It may establish the total allocation and approvals, while the hotel prepares individual guest communications.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A garage closes for scheduled work",
+    "summary": "In an illustrative mixed-use building, contractor work affects tenants, residents and hotel arrivals. The hotel wants an exact place to send guests before the desk changes arrival instructions.",
+    "triggerLabel": "What the teams need to establish: ",
+    "triggerBody": "The contractor submits a closure window. The property owner authorizes the affected zone and tenant notice. The site operations team confirms the hotel’s temporary allocation before the desk issues its own instructions.",
+    "triggerCaveat": "The approvals and dates are invented. The lease, governing documents and local requirements decide what a real manager can communicate or authorize.",
+    "rows": [
+      {
+        "stage": "Own the work order and building notice",
+        "roleLabel": "Property manager",
+        "tone": "roleB",
+        "verifiedFacts": "The approved window and affected level are recorded. The owner has authorized notice.",
+        "openGaps": "Actual completion and reopening still depend on the site’s acceptance.",
+        "actionAndApproval": "Issue the authorized notice and retain the work order, current allocation and named approver. The property owner handles deviations beyond delegation."
+      },
+      {
+        "stage": "Own guest arrival instructions",
+        "roleLabel": "Lodging manager",
+        "tone": "roleA",
+        "verifiedFacts": "The hotel knows the temporary allocation and affected arrival list.",
+        "openGaps": "One group has yet to confirm its count.",
+        "actionAndApproval": "Check available parking against arrivals and message only verified capacity. Escalate a shortage to the authorized lodging lead instead of assuming more stalls are available."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the two tasks",
+    "recoveryAcceptanceCriteria": "The property team verifies work completion and the approved reopening time. The desk updates the guest-facing directions and removes the temporary instructions after the property team confirms the change. Preserve the original notice and arrival update for the next shift.",
+    "defenseLayerNote": "Treat site authorization, notice, guest direction and reopening as distinct record events."
+  },
+  "payAndCerts": {
+    "title": "U.S. earnings, training and approval authority",
+    "summary": "Similar national medians can conceal different jobs and a different mix of pay.",
+    "salaryHeading": "Two exact BLS occupation rows",
+    "salaryBody": "National medians differ by $740 and the wage distributions overlap. At the 10th, 25th, 50th, 75th and 90th percentiles, May 2025 BLS OEWS annual employee wages are $40,070, $49,530, $69,250, $94,030 and $128,880 for Lodging Managers (11-9081). They are $41,010, $50,720, $69,990, $97,910 and $139,680 for Property, Real Estate, and Community Association Managers (11-9141). Both are exact national occupation rows for the same period in U.S. dollars per year. Their difference describes the survey categories. OEWS excludes self-employed workers, benefits and overtime premiums. A building, asset or market can pay very differently under its job contract.\n\nA lodging job can have salary and incentives tied to a defined property budget, service or operating performance. A property role can have salary plus portfolio- or performance-based compensation where documented. Management fees collected by a firm are different from the manager’s pay. Confirm whether the base covers resident or board meetings, travel and shared emergency coverage, and whether any lodging or housing benefit comes with additional responsibilities.\n\nNormalize same-city offers by hours, seniority, number of sites, base, formula for variable pay, coverage, retirement and any lodging benefit. Compare cash and in-kind benefits separately. Put education on a five-year calendar using net tuition, licensing or certificate costs, debt and confirmed paid entry dates. A hotel supervisor can accumulate earnings while learning the operation. A property support job can build experience before full authority, but the paid start and licensing cost depend on the relevant role.",
+    "certs": [
+      {
+        "name": "California real estate activity",
+        "officialScope": "California Business and Professions Code §10131(b) covers defined compensated activity for another, including leasing and collecting rent. §10131.01 exempts specified hotel and resident apartment managers from that clause.",
+        "workplaceBoundary": "The exemption concerns a defined activity clause. It does not grant general transaction authority. Verify the property and duties against the actual law and the employer’s delegation.",
+        "verificationTips": "Ask which leases, collections or negotiations the position handles and who supervises them.",
+        "officialLinks": [
+          {
+            "label": "California DRE §§10131(b) and 10131.01, pp. 12–13",
+            "href": "https://www.dre.ca.gov/files/pdf/relaw/relaw.pdf#page=12"
+          }
+        ]
+      },
+      {
+        "name": "Florida CAM licensing",
+        "officialScope": "Florida’s individual CAM rules cover compensated, specialized association management, such as handling funds or preparing budgets, when the associations served exceed 10 units or $100,000 in annual budget. The separate firm rule applies above 10 units or at a budget of $100,000 or more. Clerical or ministerial work is excluded when a licensed manager directly supervises and controls it. Maintenance-only work also falls outside individual licensure when the person takes on none of the covered management services.",
+        "workplaceBoundary": "An individual CAM license does not establish an association board’s decision authority or cover every property management assignment.",
+        "verificationTips": "Check DBPR’s definition and activity limits for the actual association.",
+        "officialLinks": [
+          {
+            "label": "Florida Statutes §468.431 individual activity and exclusions",
+            "href": "https://www.flsenate.gov/Laws/Statutes/2026/468.431"
+          },
+          {
+            "label": "Florida Statutes §468.432 individual and firm licensure",
+            "href": "https://www.flsenate.gov/Laws/Statutes/2026/468.432"
+          },
+          {
+            "label": "Florida DBPR community association manager licensing FAQs",
+            "href": "https://www2.myfloridalicense.com/community-association-managers-and-firms/faqs/"
+          }
+        ]
+      },
+      {
+        "name": "Professional certification and workplace scope",
+        "officialScope": "CAMICB’s Certified Manager of Community Associations (CMCA) is a professional certification with its own prerequisites and exam.",
+        "workplaceBoundary": "An employer may recognize it as a preparation signal. A state license, management agreement and board decisions remain separate.",
+        "verificationTips": "Ask which credentials are required on day one and which are supported after hiring.",
+        "officialLinks": [
+          {
+            "label": "CAMICB CMCA examination",
+            "href": "https://www.camicb.org/get-certified/cmca-examination/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare actual offer terms",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Coverage",
+        "question": "Which weekends, board meetings, overnight calls and travel are included?"
+      },
+      {
+        "label": "Approvals",
+        "question": "How does your pay grade reflect budget authority or portfolio scope?"
+      },
+      {
+        "label": "Entry",
+        "question": "What experience, education or licensing must I complete before I take on my first assignment?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Evaluate skills and conditions separately",
+    "summary": "Pick a skill to show and a condition to verify with an example.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Work conditions",
+    "skillsOptions": [
+      {
+        "id": "shift",
+        "track": "roleA",
+        "label": "Write a shift handoff",
+        "summary": "Use an arrivals report to find which commitments stand and which need approval.",
+        "interviewQuestions": [
+          "What goes in the handoff before the next desk shift?"
+        ]
+      },
+      {
+        "id": "notice",
+        "track": "roleB",
+        "label": "Trace a building notice to its owner",
+        "summary": "Start with an approved work order and identify recipients, dates and decision authority.",
+        "interviewQuestions": [
+          "Who approves resident communications and contractor changes?"
+        ]
+      },
+      {
+        "id": "numbers",
+        "label": "Compare committed and usable capacity",
+        "summary": "Record how an allocation changes for guests, tenants or other users.",
+        "interviewQuestions": [
+          "Where can both teams verify the current number?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "pace",
+        "track": "roleA",
+        "label": "Handle fast guest feedback",
+        "summary": "Identify how the role manages several service issues in one evening.",
+        "interviewQuestions": [
+          "What actually happened during a recent busy weekend?"
+        ]
+      },
+      {
+        "id": "continuity",
+        "track": "roleB",
+        "label": "Live with unresolved commitments",
+        "summary": "Decide how much work you want tied to multiple owners, board cycles or vendor timing.",
+        "interviewQuestions": [
+          "Who covers emergencies when the portfolio lead is away?"
+        ]
+      },
+      {
+        "id": "control",
+        "label": "Check clear delegated limits",
+        "summary": "Determine what you can authorize and whether the supervisor is available when you need approval.",
+        "interviewQuestions": [
+          "Can I see a redacted approval policy?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who owns follow-up when the same issue crosses two departments?"
+    ],
+    "crossTrackNote": "High service interest can fit both roles. Timing and the relationship you carry forward can still differ.",
+    "offlinePrintHint": "Save the date and employer with your notes."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes when the garage plan changes",
+    "summary": "Choose one track. Read the paper inputs, write a short desk or building note, and check your wording. All information necessary to decide is on this page. The exercise uses no real customer, owner or vehicle information.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "AppFolio Vendor Portal work orders",
+        "href": "https://www.appfolio.com/help/vendor-portal",
+        "note": "The Work Orders section separates orders by status and shows the order number. The case adds a separate owner notice and site sign-off."
+      },
+      {
+        "label": "Cloudbeds PMS daily operations guide",
+        "href": "https://myfrontdesk.cloudbeds.com/hc/en-us/articles/40771665486363-Your-Cloudbeds-PMS-Daily-Operations-Guide",
+        "note": "The start-of-day section shows arrivals and reservation notes. The parking allocations are paper inputs for the desk handoff."
+      }
+    ],
+    "factSummaryHeading": "Paper inputs: ",
+    "factSummary": "The garage’s lower level is approved closed from 14:00 to 18:00. Work order WO-18 lists the contractor’s confirmed window and completed work is still unverified. A separate record shows the property owner authorized the tenant notice. The property manager may issue that notice. Only the site lead can confirm reopening. Hotel staff may use five stalls on the upper level from 14:00. Four are already committed to arriving guests. Two more parking requests just arrived. The hotel duty manager can review an alternate option. No alternate stalls have been confirmed.",
+    "taskA": {
+      "title": "Track A — Prepare the front desk’s parking note",
+      "instruction": "Use one minute to read, three minutes to count capacity and write the handoff, and one minute to check. State the number of arrivals you can cover and the owner of the unresolved request."
+    },
+    "taskB": {
+      "title": "Track B — Prepare the building notice record",
+      "instruction": "Use one minute to read, three minutes to draft a notice record and one minute to check. State what is closed, the contractor’s status on WO-18, who authorized the notice and who confirms reopening."
+    },
+    "rubricTitle": "Review your record",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track and meet both common checks and both checks for your selected track.",
+    "rubricItems": [
+      "Common: Separate approved facts from open decisions.",
+      "Common: Keep each decision with its authority.",
+      "Track A: Use five less four to identify available stalls and the shortage.",
+      "Track A: Send the shortage to the duty manager without promising an alternate stall.",
+      "Track B: Record the lower level, 14:00–18:00, WO-18’s contractor status and the owner’s separate notice authorization.",
+      "Track B: Keep reopening pending with the site lead."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "From 14:00, the hotel has five upper-level stalls and four are already committed. One stall remains for the two new requests, so one request needs an alternate. The hotel duty manager will review the shortage, and the other request remains pending because no alternate has been confirmed. I would pass the count to the desk, preserve the current allocation and avoid promising when the lower level reopens.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Issue the tenant notice for the approved lower-garage closure from 14:00 through 18:00 under the property owner’s authorization. WO-18 shows contractor timing confirmed, with completion unverified. Record notice issuance separately from contractor status. The site lead confirms whether the lower level can reopen after the work. Mark reopening pending until that person confirms it. The hotel has an upper-level allocation handled by its own desk, so the tenant notice assumes no new guest parking."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks",
+    "title": "Four weeks of property operating records",
+    "summary": "Build a portfolio from public guides and imagined properties. Make each week's record independently useful without private resident, guest or contract information.",
+    "tracks": [
+      {
+        "id": "hotel",
+        "title": "Hotel desk and rooms",
+        "badge": "Lodging",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Build a thirteen-room PMS-style board with arrival, stay and departure labels. Give each room a current status and named source."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a handoff for a group arrival with three rooms still pending. Show which person owns readiness and what staff can promise."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Model two guest-service arrangements for an unavailable amenity. Estimate capacity, mark approvals and pick one reason to escalate."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a short weekly desk report and a flagged changes note. Have another person reproduce which commitments were confirmed using the records alone."
+          }
+        ]
+      },
+      {
+        "id": "property",
+        "title": "Building and association records",
+        "badge": "Property",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Using AppFolio’s work-order statuses as a reference, complete a mock WO-18. Record the lower garage, 14:00–18:00, and contractor time confirmed. Attach a separate owner-authorized notice entry and mark reopening pending site-lead confirmation."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a synthetic contractor comparison with owner limits and a recommendation. Keep line-item quantities, scope and any missing evidence visible."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Assemble a mock board packet with one decision, one notice and a budget excerpt. Distinguish reviewing a proposal from approving spend."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a handover and closure record for a separate hypothetical project. Name who accepts work, what proof was received and when to update stakeholders."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose your next career step",
+    "summary": "Use one step to resolve the choice you are making.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore your interest in coordinating teams, serving guests or maintaining ongoing records.",
+        "purposeHint": "Name an activity to explore.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Consider whether shift coverage or ongoing portfolio commitments fit the workday you want.",
+        "purposeHint": "Identify a work condition to verify.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Career Compare",
+        "description": "Try the comparer with a different hospitality or real estate role if your shortlist changes.",
+        "purposeHint": "Put a different pair side by side.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record an action",
+        "meta": "Career exploration worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Record one licensing, approval or schedule detail to verify.",
+        "purposeHint": "Record one observation and a follow-up.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the two occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Lodging Managers",
+        "href": "/en/career/jobs/lodging-managers"
+      },
+      {
+        "label": "Property, Real Estate, and Community Association Managers",
+        "href": "/en/career/jobs/property-real-estate-and-community-association-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "roles",
+      "question": "Is a hotel manager a property manager?",
+      "answer": "The jobs can share building, maintenance and budget duties. A hotel manager’s core commitments depend on guest and room operations. Property and community association work involves ongoing occupancy, vendor, owner or board obligations. A title alone does not establish what the person can authorize."
+    },
+    {
+      "id": "lic",
+      "question": "Does property management always require a broker license?",
+      "answer": "Some property management duties require a license. In California, compensated leasing or rent collection for someone else falls within a broker activity clause, with specified exceptions such as hotel and resident apartment managers. In Florida, paid work handling association funds or preparing budgets can require an individual CAM license when the association has more than 10 units or exceeds $100,000 in annual budget. Clerical duties under the direct supervision and control of a licensed manager fall outside that licensing requirement. The firm has a separate licensing test. Check the official rule for the duties and the property type when comparing a job or training program."
+    },
+    {
+      "id": "salary",
+      "question": "How should I compare pay if the medians are close?",
+      "answer": "List guaranteed cash, variable pay and benefits with payment dates. Verify whether larger portfolios, budget approval or supervision influence grading. Check whether junior work includes ownership of a shift, repair or tenant communication or largely repetitive entry. Compare local offers at similar responsibility, working hours and travel, taking account of on-call rules, any lodging benefit and approved incentive terms."
+    },
+    {
+      "id": "transfer",
+      "question": "What can I transfer from lodging into property management?",
+      "answer": "Guest communication, coordinating staff and triaging maintenance can transfer. Leases, owner reports, association governance or licensing may require new preparation. Try building a practice work order and board handoff to see whether the continuing relationship appeals."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI help with in 2026?",
+      "answer": "An approved spreadsheet assistant can suggest a formula for a capacity or cost table. Drafting tools can produce a first notice or guest update. Someone who can see the current record still verifies the date, approval, capacity and audience before sending it. The job’s designated person approves exceptional commitments."
+    },
+    {
+      "id": "mixed",
+      "question": "What changes when the property includes both hotel and housing?",
+      "answer": "Get separate owners for building capacity and guest or resident communications. Confirm whether the issue is governed by one agreement or multiple agreements. A parking or entrance change is easier to communicate if everyone sees the same approved window and knows which group needs a separate notice."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "jobs",
+      "title": "Occupations and national wage basis",
+      "links": [
+        {
+          "label": "BLS Lodging Managers",
+          "href": "https://www.bls.gov/ooh/management/lodging-managers.htm"
+        },
+        {
+          "label": "BLS Property, Real Estate, and Community Association Managers",
+          "href": "https://www.bls.gov/ooh/management/property-real-estate-and-community-association-managers.htm"
+        },
+        {
+          "label": "O*NET lodging",
+          "href": "https://www.onetonline.org/link/summary/11-9081.00#Tasks"
+        },
+        {
+          "label": "O*NET property management",
+          "href": "https://www.onetonline.org/link/summary/11-9141.00#Tasks"
+        },
+        {
+          "label": "BLS occupation index, May 2025",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm"
+        },
+        {
+          "label": "BLS wage coverage",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        },
+        {
+          "label": "BLS education and training assignments",
+          "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Licensing, education and intended authority",
+      "links": [
+        {
+          "label": "California DRE §§10131(b) and 10131.01, pp. 12–13",
+          "href": "https://www.dre.ca.gov/files/pdf/relaw/relaw.pdf#page=12"
+        },
+        {
+          "label": "Florida DBPR community association manager licensing FAQs",
+          "href": "https://www2.myfloridalicense.com/community-association-managers-and-firms/faqs/"
+        },
+        {
+          "label": "Florida Statutes §468.431 individual activity and exclusions",
+          "href": "https://www.flsenate.gov/Laws/Statutes/2026/468.431"
+        },
+        {
+          "label": "Florida Statutes §468.432 individual and firm licensure",
+          "href": "https://www.flsenate.gov/Laws/Statutes/2026/468.432"
+        },
+        {
+          "label": "CAMICB CMCA examination",
+          "href": "https://www.camicb.org/get-certified/cmca-examination/"
+        },
+        {
+          "label": "HUD Fair Housing Act overview",
+          "href": "https://www.hud.gov/program_offices/fair_housing_equal_opp/fair_housing_act_overview"
+        },
+        {
+          "label": "CAMICB prerequisite course",
+          "href": "https://www.camicb.org/get-certified/prerequisite-course-provider-overview/"
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    },
+    {
+      "id": "workflow",
+      "title": "Working records and technology",
+      "links": [
+        {
+          "label": "AppFolio Vendor Portal work orders",
+          "href": "https://www.appfolio.com/help/vendor-portal"
+        },
+        {
+          "label": "Cloudbeds PMS daily operations",
+          "href": "https://myfrontdesk.cloudbeds.com/hc/en-us/articles/40771665486363-Your-Cloudbeds-PMS-Daily-Operations-Guide"
+        },
+        {
+          "label": "Cloudbeds housekeeping",
+          "href": "https://myfrontdesk.cloudbeds.com/hc/en-us/articles/25695101078427-Manage-Housekeeping-in-Cloudbeds-PMS"
+        },
+        {
+          "label": "Cloudbeds policies overview",
+          "href": "https://myfrontdesk.cloudbeds.com/hc/en-us/articles/218513087-Policies-overview"
+        },
+        {
+          "label": "Microsoft Excel Copilot worksheet features",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel"
+        }
+      ]
+    }
+  ]
+}

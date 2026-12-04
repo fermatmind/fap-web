@@ -1,0 +1,561 @@
+{
+  "pairId": "search-marketing-strategists-vs-web-and-digital-interface-designers",
+  "locale": "zh-TW",
+  "title": "搜尋行銷與 SEO 策略人員 vs 數位介面設計師：找到預約頁之後，誰讓人能完成預約",
+  "description": "用市立藝文館紙面預約表單，比較搜尋行銷與數位介面設計的成果、工時、入行與薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "有人搜市立藝文館週末預約，有人已在表單上尋找日期和送出鍵。搜尋行銷與 SEO 策略人員釐清搜尋者想先確認時段還是直接登記，並提出頁面入口及摘要。數位介面設計師走一次填寫路徑，決定欄名、鍵盤焦點、錯誤文字和確認狀態如何呈現。找到正確頁面和用鍵盤完成預約是兩種成果。小團隊有人兼做，面談要看最後交的是需求架構、可用的介面樣張，還是兩者。",
+    "roleA": {
+      "badgeTitle": "搜尋行銷與 SEO 策略人員",
+      "aliases": "搜尋策略、自然搜尋行銷",
+      "keywords": "搜尋意圖、摘要、資訊架構、頁面",
+      "riasecLabel": "何倫 ECI"
+    },
+    "roleB": {
+      "badgeTitle": "數位介面設計師",
+      "aliases": "UI 設計、數位介面、UX 協作",
+      "keywords": "介面雛型、焦點、欄名、使用性",
+      "riasecLabel": "何倫 IAC"
+    },
+    "interviewBoundaryTitle": "面談拆開入口、操作和最後驗收",
+    "interviewBoundaryQuestions": [
+      "有權重新安排入口、訂摘要和查使用者實際需求的人是誰？",
+      "設計師是否能觀察長者及鍵盤使用者完成任務，並跟工程逐處核定？"
+    ],
+    "riasecBoundaryNote": "何倫碼可探索工作興趣。技能、聘任與發文或簽核權仍依工作內容與聘書查證。"
+  },
+  "topology": {
+    "title": "從搜尋入口到填完預約",
+    "summary": "找頁面是一段，填完到收到確認是另一段。兩種類型的工作共用同一個館方確認的預約承諾。",
+    "ariaLabel": "搜尋行銷與 SEO 策略人員與數位介面設計師的離線交接圖",
+    "leftZoneTitle": "搜尋行銷與 SEO 策略人員",
+    "leftSteps": [
+      {
+        "title": "找目標",
+        "detail": "讀已確認的活動日期、時段和入場條件，歸類使用者先查什麼。"
+      },
+      {
+        "title": "選入口",
+        "detail": "指定預約的著陸頁，讓時段、資格和預約入口有明確的關聯。"
+      },
+      {
+        "title": "查文字",
+        "detail": "以公開服務詞彙寫內容，和館方核規則，保留滿額等狀態另查。"
+      }
+    ],
+    "centerZoneTitle": "預約頁與表單規格",
+    "upperBridge": {
+      "title": "策略給設計",
+      "line1": "預約意圖、正式入口、館方核用語",
+      "line2": "保留未知狀態"
+    },
+    "lowerBridge": {
+      "title": "設計給策略與工程",
+      "line1": "雛型、焦點路徑、錯誤提示",
+      "line2": "館方核文字，工程實作後驗證"
+    },
+    "rightZoneTitle": "數位介面設計師",
+    "rightSteps": [
+      {
+        "title": "畫操作",
+        "detail": "逐一列日期、聯絡欄及送出，對照人能辨識的欄名和狀態。"
+      },
+      {
+        "title": "走焦點",
+        "detail": "使用離線樣張循跡，查取消與送出都是否能循順序觸及。"
+      },
+      {
+        "title": "交確認",
+        "detail": "將必填與錯誤、已送出和待處理分開表示，請工程、館方按職責驗收。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "入口策略與畫面操作的責任差",
+    "summary": "辦理公共服務更容易看出差異。即便讀者已入站，仍要把可理解、可操作及場館處理狀態核清楚。",
+    "roleAColumn": "搜尋行銷與 SEO 策略人員",
+    "roleBColumn": "數位介面設計師",
+    "expandButtonLabel": "展開3列對照",
+    "collapseButtonLabel": "收合進階對照",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "成果文件",
+        "roleA": "交搜尋需求、頁面架構、可讀摘要與內部連結順序。別人依一張對照能從查詢找到預約頁及應先讀的時段條件，仍待證的需求用假設標明。",
+        "roleB": "交介面草圖、可按的雛型、操作及錯誤狀態。把每個欄名和焦點位置記錄，註明設計決策對首次使用、只用鍵盤和手機使用者的差別。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "一線工具",
+        "roleA": "用內容清單、離線頁面與試算表。按已查需求優先順序編排文字和入口，寫哪些問題先交館舍確認，別把內部宣傳詞假設成訪客會用。",
+        "roleB": "用原型、版面格線、鍵盤循跡表及設計規範。原型的按鍵能模擬，但正式語意和工程狀態仍要另核，館方還需確認顯示規則。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "日常工作",
+        "roleA": "和場館營運、文案及開發協調改頁，核實預約截止、開放名額與時間。活動變更前後需重整說法，需預留與各方核對的工時。",
+        "roleB": "訪談、畫介面、看別人實際操作並修正文案。設計交工程後仍需問哪一項已落實，整合裝置、文字長度及館方提供的欄位。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "決策權限",
+        "roleA": "協調讀者能先知道的服務條件及入口優先。對外時段、名額、資訊公開與發布由館方權責確認，不能以預估取代已核資料。",
+        "roleB": "能提案欄名、焦點與錯誤狀態，實作由工程完成。政府網站的無障礙工作及查核需和責任單位確認，單張原型無法替整站作結論。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "容易耗掉時間",
+        "roleA": "若所有需求都導到首頁，使用者得逐一猜從哪進，之後又難知道是哪一層內容沒寫。容易得罪想把每次宣傳放首頁的利害關係人。",
+        "roleB": "設計量很大、沒機會看人怎麼用時，漂亮圖稿可能不易操作。狀態來回修改時得重新核鍵盤順序、表單提示和實作結果。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "學歷與跨行證據",
+        "roleA": "雇主可能看傳播、商管或資料訓練。有人從文案或企劃轉任。先拿兩個搜尋需求與兩個頁面承接方案，證明能用資料推進選擇。",
+        "roleB": "設計、互動、人因、資訊背景都可能遇到。用印刷或視覺作品轉職，還需要做能走完的介面、訪談及修訂，職能基準可當參照。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "平常坐哪裡",
+        "roleA": "代理商可同時服務不同客戶，甲方須和不同館務協作。問誰會提供使用需求、評估週期多久、每次改版要寫幾組摘要。",
+        "roleB": "內部產品組與接案型設計不同，面談問能否跟工程及內容討論。若只能出客戶指定圖稿，作品累積還得額外練使用性判讀。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "進階做什麼",
+        "roleA": "從單一預約頁擴到服務目錄、活動依季更新及讀者入口管理，證明狀態會跨頁一致，責任人可依說明重做判讀。",
+        "roleB": "從畫圖擴到可使用的元件、欄位設計和介面規範，在變更後留設計理由、用詞版本及實際驗收方法。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "訪客透過搜尋進站，但鍵盤略過送出",
+    "summary": "館方的離線預約卡確認週六十時場次，正式表單未核，另有「電話」輸入欄沒有可辨欄名。",
+    "triggerLabel": "情境起點：",
+    "triggerBody": "十四時查看原型二版。焦點先日期、再電話、接著跳到頁尾。頁上另有可用滑鼠點的送出按鈕。正式表單尚未核稿。",
+    "triggerCaveat": "紙面政府藝術服務例。只能診斷樣張可見問題，無全站符合或標章判定。",
+    "rows": [
+      {
+        "stage": "查入口承諾",
+        "roleLabel": "搜尋策略",
+        "tone": "roleA",
+        "verifiedFacts": "已核對是週六十時的導覽預約。",
+        "openGaps": "地點備註及核稿時間仍待查。",
+        "actionAndApproval": "出入口句和摘要，館方核文，另交介面缺失讓設計接。"
+      },
+      {
+        "stage": "查欄及鍵盤",
+        "roleLabel": "介面設計",
+        "tone": "roleB",
+        "verifiedFacts": "欄名缺，焦點繞過送出。",
+        "openGaps": "畫面上的修正尚未在正式服務查驗。",
+        "actionAndApproval": "補可辨欄名並畫焦點路徑，安排工程在實作版核對。"
+      },
+      {
+        "stage": "交館方驗收",
+        "roleLabel": "網站承辦",
+        "tone": "neutral",
+        "verifiedFacts": "入口已在合成樣張，尚未核對正式表單。",
+        "openGaps": "錯誤、滿額及名額等待的狀態尚未列。",
+        "actionAndApproval": "館方核服務用語，工程核操作，承辦記未決事項與導覽更新時點。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "確認交接完成的條件",
+    "recoveryAcceptanceCriteria": "共同查搜尋入口能否說明預約、欄位能否辨識及鍵盤能否到送出。舊版、缺失、正式版測試與核稿狀態各留紀錄。",
+    "defenseLayerNote": "2026 年 11 月 30 日生效的網站無障礙規範可作政府網站服務核對依據。查看特定頁面的一個行為，只能記在該版本的檢查結果。"
+  },
+  "payAndCerts": {
+    "title": "薪資、職能與網站設計要求",
+    "summary": "搜尋行銷和介面的受僱寬類各涵蓋其他職稱。公共服務網站的正式查核也有另定負責人。",
+    "salaryHeading": "臺灣受僱薪資原表怎麼讀",
+    "salaryBody": "勞動部正式原表中，「廣告及行銷專業人員（含企劃）」表 3 為 53,609 元與 81.5 萬元，表 15 的廣告業及市場研究業子欄為 48,580 元與 62.6 萬元。包含廣告與行銷專才，未拆搜尋行銷或 SEO。「平面及多媒體設計師」表 3 為 45,413 元與 61.2 萬元，表 15 的專門設計業子欄為 45,944 元與 60.7 萬元。平面及多媒體職務未拆 UX 或數位介面。前一數值是 114 年 7 月全時受僱經常性薪資平均（新臺幣元），後一數值是 113 年全年都在職者的平均薪資所得（新臺幣萬元，不含加班費）。各類受僱者和行業組成不同，無法換算這兩個職稱的實際薪差。\n\n搜尋策略可依職等和網站範圍核對固定薪或專案績效。介面設計看是否包含使用性、設計系統與工程驗收。接案問包含幾種畫面狀態、幾輪修改、是否訪談和何時可以展示作品。請主管說明臨時改稿會占用多少工時。\n\n同城可按相近團隊規模和資歷核固定年額、績效比例、展期應援、修改或測試工時。先看雇主是否接受非本科作品，確認專業訓練、規範理解與內部決策權能在試用期間具體見證。",
+    "certs": [
+      {
+        "name": "搜尋策略與分析訓練",
+        "officialScope": "一般搜尋行銷無通用法定個人執照。雇主看行銷、資料與內容能力，職能基準是詢問能力的參照。",
+        "workplaceBoundary": "政府網站政策、Google 說明、雇主管理層是不同依據，正式站權限另查。",
+        "verificationTips": "帶一組搜尋需求與頁面架構，能示範如何標待查與取得館方確認。"
+      },
+      {
+        "name": "介面設計與無障礙",
+        "officialScope": "一般介面設計無通用法定執照。勞發署 UX 職能包括使用需求、雛型和使用性。政府網站適用數位服務管理及無障礙規範。 數發部新附件涵蓋其所稱公眾網站；政府網站管理規範另依適用範圍。",
+        "workplaceBoundary": "個人作品、課程證明、機關網站標章及正式符合判定各自查證。",
+        "verificationTips": "面試問設計與工程怎樣驗收鍵盤及明確欄名，誰能核公共服務文字。"
+      }
+    ],
+    "interviewChecklistTitle": "從職缺和聘書核對",
+    "interviewChecklistQuestions": [
+      {
+        "label": "1",
+        "question": "成效責任會算進薪資嗎？"
+      },
+      {
+        "label": "2",
+        "question": "可做回訪和使用性驗證嗎？"
+      },
+      {
+        "label": "3",
+        "question": "內容、設計、工程如何一起核？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "挑一項服務比較查找和填寫",
+    "summary": "用下面的預約資料找一位同學，分別說出哪個入口清楚，哪個欄位看不懂。",
+    "skillsHeading": "可以練習的技能",
+    "skillsOptions": [
+      {
+        "label": "寫需求與入口",
+        "summary": "把日期詢問、資格與實際登記分開。",
+        "track": "roleA",
+        "id": "check-1",
+        "interviewQuestions": [
+          "需保留歷史活動和常設網站嗎？"
+        ]
+      },
+      {
+        "label": "給能核的用語",
+        "summary": "場館承辦先讀預約詞和日期。",
+        "track": "roleA",
+        "id": "check-2",
+        "interviewQuestions": [
+          "有人趕稿時誰查條件？"
+        ]
+      },
+      {
+        "label": "練焦點順序",
+        "summary": "畫四個可停的控制，再讓同學循跡。",
+        "track": "roleB",
+        "id": "check-3",
+        "interviewQuestions": [
+          "誰對照實作和原型？"
+        ]
+      },
+      {
+        "label": "寫錯誤提示",
+        "summary": "在欄位附近說要改什麼及下一步。",
+        "track": "roleB",
+        "id": "check-4",
+        "interviewQuestions": [
+          "檔期改了誰補未送出狀態？"
+        ]
+      }
+    ],
+    "conditionsHeading": "需要接受的工作條件",
+    "conditionsOptions": [
+      {
+        "label": "接受搜尋的不確定",
+        "summary": "先驗入口與內容，保留較長時間觀察。",
+        "track": "roleA",
+        "id": "check-5",
+        "interviewQuestions": [
+          "成效責任會算進薪資嗎？"
+        ]
+      },
+      {
+        "label": "接受反覆驗收",
+        "summary": "設計交件後有退改，優先處理阻礙。",
+        "track": "roleB",
+        "id": "check-6",
+        "interviewQuestions": [
+          "可做回訪和使用性驗證嗎？"
+        ]
+      },
+      {
+        "label": "管好發布權",
+        "summary": "場館有正式服務資訊與時程。",
+        "track": "common",
+        "id": "check-7",
+        "interviewQuestions": [
+          "內容、設計、工程如何一起核？"
+        ]
+      },
+      {
+        "label": "區分證據層級",
+        "summary": "原型可找操作障礙，保留正式檢查。",
+        "track": "common",
+        "id": "check-8",
+        "interviewQuestions": [
+          "以什麼結果作驗收？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "有權重新安排入口、訂摘要和查使用者實際需求的人是誰？",
+      "設計師是否能觀察長者及鍵盤使用者完成任務，並跟工程逐處核定？"
+    ],
+    "crossTrackNote": "如職缺同時有兩軌工作，逐項問出主要責任、交接對象及有權核定的人。",
+    "offlinePrintHint": "可把勾選結果、實際案例與未回答的面談題存成一張紙。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：館舍預約頁和鍵盤焦點",
+    "summary": "選一軌，在離線預約卡上寫四行。可讀公開指引，也可直接用資料摘要，不試用正式網站。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公開文件：",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "行政院公報｜網站無障礙規範修正",
+        "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/Eg.pdf",
+        "note": "民國 115 年 5 月 29 日發布，115 年 11 月 30 日生效。規範含鍵盤可操作、焦點順序、欄名及文字替代，正式定位另附。"
+      },
+      {
+        "label": "Google 搜尋中心｜SEO 入門指南",
+        "href": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=zh-tw",
+        "note": "對讀者有用的頁面內容與可清楚辨認的標題。查核文件未承諾收錄。"
+      }
+    ],
+    "factSummaryHeading": "題面與離線資料：",
+    "factSummary": "數發部新版規範說明功能須可用鍵盤，焦點順序要維持使用者所需含義，輸入應有欄名或說明。政府網站另有服務管理規範。查一張離線原型只能說明眼前問題。Google 以訪客能辨認的入口和內容為基礎，符合指引也無收錄保證。\n\n十四時，二版已核時段為週六十時，地點備註待查。內容入口寫「週六導覽」。畫面有日期、無欄名的電話欄與送出，鍵盤焦點走日期、電話、頁尾，滑鼠可點送出。正式表單未核稿，工程尚未查實作。館方承辦核文，工程核實作。十五時再查。",
+    "taskA": {
+      "title": "A 軌｜搜尋入口卡",
+      "instruction": "列十四時二版、時段和未核事項、焦點問題、十五時查核。寫可供核稿的入口句、交設計一處問題及館方權責，留收錄不明。"
+    },
+    "taskB": {
+      "title": "B 軌｜欄位焦點卡",
+      "instruction": "列十四時二版、時段和未核事項、焦點問題、十五時查核。寫補欄名與新焦點順序，並區分館方核文及工程核實作。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，共用兩項加上所選軌兩項都完成才算通過。",
+    "rubricItems": [
+      "共用：十四時二版，週六十時已核，地點待查，正式表單未核且實作待驗。",
+      "共用：電話無欄名，焦點由日期、電話跳至頁尾，十五時再查。",
+      "A軌：入口句含導覽和預約時段，交館方承辦核文，索引無保證。",
+      "A軌：將無欄名或焦點略過送出留給介面共查。",
+      "B軌：補電話欄名並畫日期、電話、送出、頁尾的循跡。",
+      "B軌：館方核文，工程核實作。只列樣張缺失。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "十四時二版，週六十時已核，地點與正式表單待核，實作未驗。擬「週六十時導覽預約」供館方承辦核文，無收錄保證。電話無欄名且焦點由日期、電話跳頁尾，請介面端核送出。十五時再查地點、文案與介面回覆。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "十四時二版，週六十時已核，地點及正式稿待查，尚未驗實作。現在電話欄沒欄名，焦點日期、電話、頁尾略過送出。改成「聯絡電話」，焦點走日期、電話、送出、頁尾。十五時回問館方承辦核文、工程核正式實作，現況只記樣張缺失。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 天作品",
+    "title": "四週把搜尋入口或可用表單做成作品",
+    "summary": "採政府公開規範與理想館舍的紙面資料，先驗提出的變更及可走完的路徑。",
+    "tracks": [
+      {
+        "id": "portfolio-1",
+        "title": "搜尋行銷與 SEO 策略人員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "交訪客需求清單，替同一藝文館分導覽預約、開館及入場。三種意圖要各有內容來源。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "畫含時段、資訊確認與表單的頁面分工圖，以一張實際館方公開頁示範如何回查服務承諾。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "寫兩條活動入口摘要，再做詞彙及正式規則表，請同學按自造資料辨認未證詞。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交一份紙面導覽改版驗收備忘，逐列入口、使用者任務、館方核稿與搜尋觀察，保留還要找哪項證據。"
+          }
+        ]
+      },
+      {
+        "id": "portfolio-2",
+        "title": "數位介面設計師",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "用紙或離線原型畫日期、電話與送出，測同學指出每欄目的是什麼，留至少一筆錯解。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "交焦點循跡圖，標起點、順序及頁尾，依新版公開規範的鍵盤原則驗一輪。保留漏停處。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "交滿額、錯誤及登記完成三張畫面草稿，用自造訪客選哪個能繼續，留下建議修訂。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "合併成設計交接說明與四個待驗場景，另一人能分清紙面驗完的項次及正式版待驗的項次。"
+          }
+        ]
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "一定要設計或行銷本科才能入行嗎？",
+      "answer": "沒有統一科系門檻。搜尋行銷的轉職作品應把需求、頁面及觀察寫成可交接規格，介面要能走完表單、解釋焦點與錯誤。雇主可能要求相關學歷、作品及溝通經驗。政府委外案另看人力要求。"
+    },
+    {
+      "id": "faq-2",
+      "question": "跨搜尋與介面兩份聘書，哪些條件要在同一張表比較？",
+      "answer": "正式聘書先列底薪、保證給付，活動成效獎金、找人測試或出勤另記。定級分能否決定入口、介面驗收標準，以及到底能不能拿實際成果。僅抄關鍵字或僅交無流程的靜態截圖，先按支援級看。拿同城同級保證年額和含改版、訪談、館舍支援的工時對讀，接案另記會議輪數和加做範圍。"
+    },
+    {
+      "id": "faq-3",
+      "question": "做久了是做更多頁還是開始管決策？",
+      "answer": "搜尋端可跨服務分配內容預算、核搜尋入口策略。介面端可定互動原則、維護元件與建立可用性驗收。談升級時查實際負責人、決策權以及團隊能否同時交網站內容和正式服務。"
+    },
+    {
+      "id": "faq-4",
+      "question": "什麼樣的差事很難累積作品？",
+      "answer": "只要關鍵字數量、沒有接到館務條件的策略職。只畫定稿、不容許理解使用者和互動狀態的設計案。面談看一項實際改版，追問哪份稿是提案、哪份經工程完成，以及有沒有人能回讀結果。"
+    },
+    {
+      "id": "faq-5",
+      "question": "如何在同城比較兩份聘書？",
+      "answer": "對齊職級、服務範圍、團隊人數及改稿輪數。把固定年薪、波動獎金、每週會議和預約尖峰自行記錄，另查可否留下去識別的作品。接案以整個工作週期和正式驗收範圍估算。"
+    },
+    {
+      "id": "faq-6",
+      "question": "2026 年 AI 工具能寫出可驗收的表單規格嗎？",
+      "answer": "AI 可先整理需求、生成文案草稿或草繪表單。設計師須依現行規範和使用情境查焦點與文字，工程驗實作，館方核發布。搜尋端驗入口、需求及素材，用工具不保證 Google 收錄或引用。"
+    }
+  ],
+  "tools": {
+    "title": "選下一個職涯探索工具",
+    "summary": "用下面的預約資料找一位同學，分別說出哪個入口清楚，哪個欄位看不懂。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "興趣｜60 題",
+        "meta": "興趣｜60 題",
+        "tone": "neutral",
+        "title": "何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "purposeHint": "想找到有興趣的活動",
+        "description": "先找想投時間的工作活動，縮窄方向。",
+        "ctaLabel": "查看工作興趣"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式｜94 題",
+        "meta": "工作方式｜94 題",
+        "tone": "accent",
+        "title": "職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "purposeHint": "在意環境與工時",
+        "description": "將工作方式和實際職缺條件並排。",
+        "ctaLabel": "對照工作方式"
+      },
+      {
+        "id": "compare",
+        "badge": "任選兩職業",
+        "meta": "任選兩職業",
+        "tone": "roleA",
+        "title": "職業對照工具",
+        "href": "/zh-TW/career/compare",
+        "purposeHint": "搜尋時看見另一種職務",
+        "description": "另選兩個職業查各自的工作產出。",
+        "ctaLabel": "另選兩職業"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談及作品",
+        "meta": "面談及作品",
+        "tone": "roleB",
+        "title": "職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet",
+        "purposeHint": "要帶問題去找雇主",
+        "description": "留下面談要問的技能、職缺和查證動作。",
+        "ctaLabel": "填職業探索工作表"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業的完整介紹",
+    "profileLinks": [
+      {
+        "label": "搜尋行銷與 SEO 策略人員",
+        "href": "/zh-TW/career/jobs/search-marketing-strategists"
+      },
+      {
+        "label": "數位介面設計師",
+        "href": "/zh-TW/career/jobs/web-and-digital-interface-designers"
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "臺灣薪資調查正式原件",
+      "links": [
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式全文",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30",
+          "note": "詳細表 3 位於印刷頁 6–11，薪資口徑及行業分欄可回讀同一正式報告。"
+        },
+        {
+          "label": "勞動部｜表 15 廣告業及市場研究業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435015.ods",
+          "note": "廣告及行銷專業人員（含企劃），表 3 原表列 71（74,743 人），表 15 原表列 46／試算表資料列 44（5,389 人）。工時與職業範圍以正式調查說明為準。"
+        },
+        {
+          "label": "勞動部｜表 15 專門設計業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435015.ods",
+          "note": "平面及多媒體設計師，表 3 原表列 34（23,143 人），表 15 原表列 33／試算表資料列 31（914 人）。工時與職業範圍以正式調查說明為準。"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "工作內容與制度原件",
+      "links": [
+        {
+          "label": "行政院公報｜網站無障礙規範修正",
+          "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/Eg.pdf",
+          "note": "民國 115 年 5 月 29 日發布，115 年 11 月 30 日生效。規範含鍵盤可操作、焦點順序、欄名及文字替代，正式定位另附。"
+        },
+        {
+          "label": "Google 搜尋中心｜SEO 入門指南",
+          "href": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=zh-tw",
+          "note": "對讀者有用的頁面內容與可清楚辨認的標題。查核文件未承諾收錄。"
+        },
+        {
+          "label": "數位發展部｜政府網站服務管理",
+          "href": "https://web.moda.gov.tw/digital-affairs/digital-service/guide/380",
+          "note": "政府網站服務管理規範與維運指引。適用範圍見原件。"
+        },
+        {
+          "label": "勞發署工作百科｜網頁設計師",
+          "href": "https://jobooks.taiwanjobs.gov.tw/News2_Content.aspx?Key=&n=351&s=1945",
+          "note": "工作描述包含使用者需求介面雛型、使用性評估與介面優化。"
+        },
+        {
+          "label": "勞發署 iCAP｜使用者經驗設計人員",
+          "href": "https://icap.wda.gov.tw/ap/resources_datum_list_detail.php?I=IDC2172-002v3",
+          "note": "現行公開職能基準 v3，包含使用者需求、雛型與使用性評估，供能力對照。"
+        },
+        {
+          "label": "勞發署 iCAP｜SEO 網站優化工程人員",
+          "href": "https://icap.wda.gov.tw/ap/resources_datum_list_detail.php?I=IDC3512-001v2",
+          "note": "臺灣職能參照，策略職與執行職的實際範圍依雇主。"
+        },
+        {
+          "label": "Google 搜尋中心｜AI 功能",
+          "href": "https://developers.google.com/search/docs/appearance/ai-features?hl=zh-tw",
+          "note": "依一般搜尋基礎，符合條件仍不保證檢索、收錄、呈現或引用。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,512 @@
+{
+  "pairId": "executive-secretaries-and-executive-administrative-assistants-vs-paralegals-and-legal-assistants",
+  "locale": "zh-TW",
+  "title": "主管祕書與行政助理 vs 法務助理與律師助理：合約草稿進了會議卷，誰送審、誰查差異",
+  "description": "從同一份合約卷辨別主管行政、法務助理及律師助理的資料範圍、送審與簽署責任。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "L42 的草稿 V2 正文十二頁、附表三頁，舊版 V1 仍在案，新版核定和外部分享均待證。祕書查主管要在哪一場會議看，以及可以給誰讀；法務助理做出頁段差異及待覆閱清冊。工作若在律師事務所，助理還要照當事人、案號與承辦律師的分工留卷。",
+    "roleA": {
+      "badgeTitle": "主管祕書與行政助理",
+      "riasecLabel": "何倫 CES",
+      "aliases": "主管祕書與行政助理",
+      "keywords": "會議材料、主管行程、限閱發行"
+    },
+    "roleB": {
+      "badgeTitle": "法務助理與律師助理",
+      "riasecLabel": "何倫 CIE",
+      "aliases": "法務助理與律師助理",
+      "keywords": "合約清冊、差異索引、法律覆閱"
+    },
+    "interviewBoundaryTitle": "先問你需要獨立交到哪一步",
+    "interviewBoundaryQuestions": [
+      "公司有合約與主管會議重疊時，是誰排議程、誰提出法律意見？",
+      "覆閱、用印及外部發行分別找什麼證據？",
+      "休假代理能否看到原版本和待處理時限？"
+    ],
+    "riasecBoundaryNote": "兩職都要注意文件與順序。祕書更常從人和時間切入，法務助理以卷宗、版本和適用規則切入。何倫前三碼作興趣觀察，先用試做確認想長期練的動作。"
+  },
+  "topology": {
+    "title": "合約卷有兩條內部路徑",
+    "summary": "同一份草稿走會議安排和法律覆閱時，收件時間、附件與送審目的各寫一格。",
+    "ariaLabel": "主管祕書與行政助理與法務助理與律師助理交接",
+    "leftZoneTitle": "主管祕書與行政助理",
+    "leftSteps": [
+      {
+        "title": "把草稿編入會議材料",
+        "detail": "主管要審的問題、必要與會者及最晚送件時段先列。見到 V2 不移除 V1，主管要決定的事另留一欄。"
+      },
+      {
+        "title": "查分享範圍",
+        "detail": "在議程旁把整份附件和可讀摘要分開。由行政主管核內閱對象，再安排承辦人執行。"
+      },
+      {
+        "title": "回報可排與待查",
+        "detail": "把獲准的取用方式交主管室。V2 已收時間已知，送閱與回件各依實際紀錄填報。若未核定，先留可改期的時段。"
+      }
+    ],
+    "rightZoneTitle": "法務助理與律師助理",
+    "rightSteps": [
+      {
+        "title": "建立版次和頁段清冊",
+        "detail": "V2 正文和附表分列，保留 V1。兩份看來只有一頁不同時要找原出具者，確認是否漏了一份附錄。"
+      },
+      {
+        "title": "留待法律覆閱的問題",
+        "detail": "只摘義務及版本差異對得上的資料，正式法律結論另由具資格和授權的人處理。"
+      },
+      {
+        "title": "整理回件和外發狀態",
+        "detail": "法務主管核差異清冊，承辦交覆閱窗口。回件入卷，要記原件所在、實際核定者與外部分享範圍。"
+      }
+    ],
+    "centerZoneTitle": "L42 同案覆閱卷",
+    "upperBridge": {
+      "title": "主管會議",
+      "line1": "先核誰可以內閱全卷",
+      "line2": "祕書承辦交主管室"
+    },
+    "lowerBridge": {
+      "title": "法律覆閱",
+      "line1": "先核差異清冊及原件",
+      "line2": "法務承辦交法律覆閱窗口"
+    }
+  },
+  "matrix": {
+    "title": "主管室需要能決定的資料，法務需要能回查的卷宗",
+    "summary": "前五列看日常交付，兩列展開看轉職與工作代價。",
+    "roleAColumn": "主管祕書與行政助理",
+    "roleBColumn": "法務助理與律師助理",
+    "expandButtonLabel": "展開其餘 2 列",
+    "collapseButtonLabel": "收起 2 列",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "交付物",
+        "roleA": "主管日曆、會議材料、要先確認的問題和發送軌跡。主管會議能否作決定，常取決於關鍵人及同一版本能不能同時到齊。",
+        "roleB": "正文與附表索引、變更問題清單、來源和待核紀錄。清冊須能幫主管或律師迅速回到原文字句和附件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "遇上多個版本",
+        "roleA": "分列已知的 V1、V2 及 V2 收件時間，查哪份可供誰閱。是否把草稿移出議題、何時補會，由有權的主管決定。",
+        "roleB": "比對標題、日期、版號、附件及更新段落。兩份稿子詞句不同時找原出具者核差異，再交適格覆閱。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "一線工具",
+        "roleA": "共用日曆、權限文件夾、用印流程及會議追蹤表。利害關係人多時，導引讀者看一段摘要而非把整份轉寄。",
+        "roleB": "比較文字的文書工具、合約資料庫、公開法規查詢及案件索引。知道能匯出或列印哪部分和清冊內容一樣重要。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "核准責任",
+        "roleA": "行政主管核可內閱範圍，承辦依範圍送達。締約及用印仍依正式授權，董事會議事另有法定責任人。",
+        "roleB": "法務主管核助理工作，適格且有權的人提出法律意見。若是事務所，承辦律師與案務助理處理的文件分工要在任用時說明。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "聘用場域",
+        "roleA": "企業主管辦公室、部門主管支援或跨單位共用行政。有些職缺會碰行政、法務和會議材料，先問三者各占多少。",
+        "roleB": "在公司可接合約、法遵或管理程序，在事務所也接案卷、函文、法律資料。看哪個專業會覆閱和提供回饋。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "轉職與工作樣本",
+        "roleA": "轉向法律支援可從合成合約做版次、頁段和覆閱記錄。法商背景或第二語言回實際雇主條件看。",
+        "roleB": "轉向主管行政可加入一頁會議時間、確認人、材料和下一次跟進。助理面試也可交一頁清楚的文件索引。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "真實工作代價",
+        "roleA": "主管行程常有短期異動。收到新郵件時得暫停深度整理，出差或晚間會議要問代理、加班費和計時。",
+        "roleB": "密集閱讀及同日急件會疊加專注負擔，急件也易打斷原排的審查。面試查時限碰撞時誰能重新分配。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "看到新草稿後，先查內閱和覆閱",
+    "summary": "L42 所有責任人共用同一卷，但收到資料、獲准送閱及正式核定各有留證。",
+    "triggerLabel": "觸發情況：",
+    "triggerBody": "10:20 已收 V2，正文 12 頁、附表 3 頁，V1 還在。沒見正式核定或外發批准。",
+    "triggerCaveat": "合成案只有版次、頁數和送審角色，沒有真當事人或合約內容。",
+    "rows": [
+      {
+        "stage": "留住會議閱讀範圍",
+        "roleLabel": "主管祕書與行政助理",
+        "tone": "roleA",
+        "verifiedFacts": "V2 收件可查，V1 保留。",
+        "openGaps": "正式核定與外部分享未知。",
+        "actionAndApproval": "10:40 祕書承辦問行政主管。行政主管核內閱範圍，祕書承辦照核定交主管室。"
+      },
+      {
+        "stage": "寫法律覆閱清冊",
+        "roleLabel": "法務助理與律師助理",
+        "tone": "roleB",
+        "verifiedFacts": "正文十二頁、附表三頁可分欄。",
+        "openGaps": "外部分享及正式核定均待證。",
+        "actionAndApproval": "10:40 法務承辦問合約原出具者，法務主管核差異清冊，承辦送法律覆閱窗口。"
+      },
+      {
+        "stage": "保留出具和回件原證",
+        "roleLabel": "法務助理與律師助理",
+        "tone": "roleB",
+        "verifiedFacts": "V1 仍在案，10:20 收到 V2 草稿。",
+        "openGaps": "實際送閱、覆閱回件、V2 正式核定及外部分享批准均待證。",
+        "actionAndApproval": "見到送閱或回件證據才記實際時間。正式核定或外發許可另照原證填，不從收件或覆閱推定。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交接驗收",
+    "recoveryAcceptanceCriteria": "保留 10:20 收件、兩版、十二加三為十五頁及未知。10:40 的問、核、交各能追回。收到覆閱件時不要代填正式核定或外發。",
+    "defenseLayerNote": "交卷者可能只是合約第一個接觸人。留版號、時間和有權回覆的窗口，讓下一位不用向所有人重問。"
+  },
+  "payAndCerts": {
+    "title": "企業行政與法務支援所得",
+    "summary": "先認出聘書指的是主管支援、企業合約管理或事務所案務，再討論工作難度及報酬。",
+    "salaryHeading": "臺灣全時受僱所得",
+    "salaryBody": "勞動部職類別薪資調查的月薪是 114 年 7 月底在職全時受僱者平均經常性月薪（元），年薪是 113 年全年均在職全時受僱者平均全年薪資所得（萬元）。所列人數為 114 年 7 月底全時在職受僱人數。年所得可含符合統計口徑的績效、年終等非固定收入，和聘書保證年額要分開。調查排除政府機關、國小以上公私立學校、兼職及自營。表 3 實體第 32 頁（ODS 169）專業秘書 21,797 人、月 55,679 元、年 85.9 萬元。第 33 頁（ODS 199）法務人員 8,425 人、月 58,312 元、年 94.2 萬元。表 15 專業、科學及技術服務業總計第 138 頁（ODS 102、104）兩列依序 2,297 人、月 57,459 元、年 86.5 萬元及 1,965 人、月 45,453 元、年 68.5 萬元。兩個寬組不能單拆助理、主管祕書或事務所行情。\n\n主管行政可有固定月薪、責任加給或雙語津貼。法務支援可有固定月薪、文件管理或案件獎金，依聘書而異。晚間收到急件是否要回覆、待命如何記錄，都會改變薪資之外的工作成本。\n\n對齊同城、同職級、同聘型，以聘書保底年薪除以合約全年工時。加班和下班後回覆另列，有條件的年終、季度或案件獎金看實際觸發條件。",
+    "certs": [
+      {
+        "name": "會議紀錄與行政內控",
+        "officialScope": "《公司法》要求董事會作成議事錄，準用同法股東會議事錄規定。公開發行公司董事會議事錄由會議主席及記錄人員簽名或蓋章。一般主管覆閱會依公司授權辦理。",
+        "workplaceBoundary": "祕書能彙整材料、通知及會議紀錄，哪些簽署人要負責和用印依公司身分與授權。",
+        "verificationTips": "查職缺是否兼董事會、用印、資料保管與晚間急件。",
+        "officialLinks": [
+          {
+            "label": "《公司法》董事會議事錄",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0080001&flno=207",
+            "note": "第 207 條董事會議事須作議事錄，準用第 183 條。一般活動行政或企業內部討論會依公司分工。"
+          },
+          {
+            "label": "《公開發行公司董事會議事辦法》議事錄",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0400127&flno=17",
+            "note": "第 17 條出席、報告、表決、董事異議等必載，主席及記錄人員簽名或蓋章，分送及保存適用公開發行公司。"
+          }
+        ]
+      },
+      {
+        "name": "法務助理與訴訟業務",
+        "officialScope": "律師法規範無律師證書而意圖營利辦理訴訟事件。依法令執行業務者除外。",
+        "workplaceBoundary": "企業法務或事務所可由助理協助案件材料、合約歸檔及草稿。獨立受任、法律意見以及正式對外回覆各核資格、權限與覆閱責任。",
+        "verificationTips": "問企業或事務所由誰履行法律覆閱、送件和簽章。",
+        "officialLinks": [
+          {
+            "label": "《律師法》無證辦理訴訟事件",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0020006&flno=127",
+            "note": "第 127 條限無律師證書、意圖營利而辦理訴訟事件，依法令執行業務者除外。頁首 116-01-01 是第 4 條施行日。"
+          },
+          {
+            "label": "台灣就業通｜永豐紙業法務專員",
+            "href": "https://job.taiwanjobs.gov.tw/internet/index/JobDetail.aspx?EMPLOYER_ID=93348&HIRE_ID=14790541&R2=11",
+            "note": "新北土城，永豐紙業法務專員（14790541），全職日班、不定期契約，月薪 33,000–38,000 元，安排協助審擬合約、合約資料庫與歸檔。是單一職缺，不代表助理或主管行情。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "資格與薪資面談",
+    "interviewChecklistQuestions": [
+      {
+        "label": "送審",
+        "question": "能用例子說哪一次草稿只能先內閱，以及由誰批准？"
+      },
+      {
+        "label": "值班",
+        "question": "若法院或客戶時限將到，夜間如何代理？"
+      },
+      {
+        "label": "定級",
+        "question": "能獨立對照合約後，按年資、卷宗責任或證明定級？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "從兩種文書中挑一份願意負責到底",
+    "summary": "問公司要你交到哪一站，以及錯了之後如何改。用合成案準備問題，讓對方可以解釋實際工作。",
+    "skillsHeading": "你想長期練的工作",
+    "skillsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "維護可供管理者讀的議程",
+        "summary": "把合約頁數、需要的回覆及合法的閱讀範圍寫上。",
+        "interviewQuestions": [
+          "主管改期時誰通知與會者及更新共享檔案？"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleA",
+        "label": "讓不同版的會議材料可追回",
+        "summary": "兩個附件同名時留原出具者和日期，找內閱授權。",
+        "interviewQuestions": [
+          "職缺能看正式會議核定，或只協助通知？"
+        ]
+      },
+      {
+        "id": "option-3",
+        "track": "roleB",
+        "label": "讓法律覆閱者能回到原文",
+        "summary": "先寫版本、段碼、差異及尚缺回覆，查主管指定的覆閱人。",
+        "interviewQuestions": [
+          "會議之外能接哪種原始合約及回件？"
+        ]
+      },
+      {
+        "id": "option-4",
+        "track": "roleB",
+        "label": "整理案卷與來源",
+        "summary": "保留原文位置、查詢日與資料來源，交適格人判斷。",
+        "interviewQuestions": [
+          "是否有人覆查你整理的公開法條？"
+        ]
+      }
+    ],
+    "conditionsHeading": "你能承擔的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "習慣多主管的到件順序",
+        "summary": "有會議材料同天要備齊時，找可以決定先後的人。",
+        "interviewQuestions": [
+          "是否需要同時支援出差、會議和用印？"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleA",
+        "label": "願意長期管限閱文件",
+        "summary": "可疑轉寄時向誰求證，代理人有哪些讀寫權限，事先問明。",
+        "interviewQuestions": [
+          "管理層文件是否有人能合法代接？"
+        ]
+      },
+      {
+        "id": "option-3",
+        "track": "roleB",
+        "label": "接受長時間讀條款",
+        "summary": "每輪改版保留一段專注時間，不能所有急件都擠同一時段。",
+        "interviewQuestions": [
+          "晚到的差異清單誰決定排到哪一天？"
+        ]
+      },
+      {
+        "id": "option-4",
+        "track": "roleB",
+        "label": "能追案卷回件",
+        "summary": "公司或事務所好幾個案件並行，時間壓力會來自正式時點及他人的回覆。",
+        "interviewQuestions": [
+          "怎麼把任務交接給具利害關係迴避資格的人員？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "曾遇過原件在外部、當日會議在內部嗎？",
+      "什麼是這份聘書允許由助理直接回覆的範圍？"
+    ],
+    "crossTrackNote": "兼主管祕書及法務支援時，要求面試者拆讀取、覆閱、簽署和發送所負的責任。",
+    "offlinePrintHint": "另畫一張版次與頁數表、一張時點與閱覽權表，避免一格既是收到又是核定。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘｜L42 合約卷交給誰",
+    "summary": "先遮住樣答，任選一軌。用紙面合計頁數，寫一張可讓下一位承辦依照查核的便條，不填姓名、文號或真條款。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "《律師法》無證辦理訴訟事件",
+        "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0020006&flno=127",
+        "note": "讀無律師證書而意圖營利辦理訴訟的範圍，以及依法執行業務例外。題內只練文件交接。"
+      },
+      {
+        "label": "《公開發行公司董事會議事辦法》議事錄",
+        "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0400127&flno=17",
+        "note": "讀議事錄的出席及簽署欄。L42 是合成的企業覆閱會，不套董事會規則。"
+      }
+    ],
+    "factSummaryHeading": "紙面題目：",
+    "factSummary": "10:20 L42 收到草稿 V2，正文 12 頁、附表 3 頁，舊版 V1 仍在。V2 正式核定及外部可分享範圍均待證。\n\n10:40 祕書承辦問行政主管，行政主管核內閱，祕書承辦交主管室。\n\n10:40 法務承辦問合約原出具者，法務主管核差異清冊，法務承辦交法律覆閱窗口。",
+    "taskA": {
+      "title": "A 軌寫會議限閱卡",
+      "instruction": "給主管室留版次、頁數及兩個未知，再列誰問、誰核、誰交及時點。"
+    },
+    "taskB": {
+      "title": "B 軌寫法律覆閱索引",
+      "instruction": "給覆閱窗口留版次、頁數及兩個未知，再列誰查、誰核、誰交及時點。"
+    },
+    "rubricTitle": "每軌檢查兩項",
+    "rubricHeading": "共用一項和本軌一項",
+    "rubricPassRule": "兩項完成後，再展開自己寫的那一軌樣答。",
+    "rubricItems": [
+      "共用：10:20 收 V2，保留 V1，正文十二加附表三得十五頁，正式核定、外部分享待證。",
+      "A軌：10:40 祕書承辦問行政主管，行政主管核內閱，祕書承辦交主管室。",
+      "B軌：10:40 法務承辦問原出具者，法務主管核清冊，法務承辦交法律覆閱窗口。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "L42 十點二十分收草稿 V2，仍留 V1。正文十二頁和附表三頁，共十五頁。正式核定與外部分享範圍都待證。十點四十分祕書承辦向行政主管確認，行政主管核內閱範圍，再由祕書承辦交主管室。先保留原版及收到時間，核定與外發許可分欄。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "L42 十點二十分收草稿 V2，舊版 V1 仍在。正文十二頁加附表三頁，共十五頁。正式核定及外部分享皆待證。十點四十分法務承辦向合約原出具者追證，法務主管核差異清冊，再讓法務承辦交法律覆閱窗口。保留 V1 原件及這次收到的 V2 草稿，實際送閱及覆閱回件須有證據才登時間。"
+  },
+  "tools": {
+    "title": "把試做轉成下一個選職行動",
+    "summary": "試做後用書面記下更想做日程和材料，還是版本及法律審查支援。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "興趣量表",
+        "meta": "工作活動",
+        "tone": "neutral",
+        "title": "何倫職業興趣測驗",
+        "ctaLabel": "前往何倫測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "description": "先確認你對人和時間的協調，或對追原文的工作更有興趣。",
+        "purposeHint": "未定方向先看對哪些工作動作有興趣。"
+      },
+      {
+        "id": "career94",
+        "badge": "職涯測驗",
+        "meta": "工作方式",
+        "tone": "accent",
+        "title": "費馬職涯測驗 94 題",
+        "ctaLabel": "查看測驗說明",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "description": "若在意被中斷或需要長時間讀稿，看看工作方式的題目。目前作答頁與完整興趣報告範例使用簡體中文。",
+        "purposeHint": "再核工作方式和現實條件。"
+      },
+      {
+        "id": "compare",
+        "badge": "職業對比",
+        "meta": "其他配對",
+        "tone": "roleA",
+        "title": "職業對比工具",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare",
+        "description": "換到另一組文書對比，找出相同的工作工具和不同的責任。",
+        "purposeHint": "換一組職業檢查是不是職務本身的差異。"
+      },
+      {
+        "id": "worksheet",
+        "badge": "探索紀錄",
+        "meta": "工作條件",
+        "tone": "roleB",
+        "title": "職業興趣工作表",
+        "ctaLabel": "開啟工作表",
+        "href": "/zh-TW/career/interest-worksheet",
+        "description": "把閱讀、覆閱、外發和加班寫成可當面問的條件。",
+        "purposeHint": "改寫成雇主能用匿名例子回答的面談問題。"
+      }
+    ],
+    "profileLinksLabel": "看兩份完整職業檔案",
+    "profileLinks": [
+      {
+        "label": "主管祕書與行政助理",
+        "href": "/zh-TW/career/jobs/executive-secretaries-and-executive-administrative-assistants"
+      },
+      {
+        "label": "法務助理與律師助理",
+        "href": "/zh-TW/career/jobs/paralegals-and-legal-assistants"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "salary",
+      "question": "同樣是助理，兩種待遇怎麼比？",
+      "answer": "對齊同城、同職級、同聘型，比固定薪、責任津貼及案件或個人獎金。問認列行政與法商年資、能獨立對照後如何調薪。看匿名卷分辨只歸檔轉寄，或能判別版次並送覆閱。保底年薪除以合約全年工時，待命及變動款項另列。"
+    },
+    {
+      "id": "job",
+      "question": "法務助理可以代當事人辦訴訟嗎？",
+      "answer": "先核工作範圍和資格。無律師證書、意圖營利而辦理訴訟事件受律師法規範，依法令執行業務者除外。助理可協助備卷，具體代理與法律意見回適格人。"
+    },
+    {
+      "id": "proof",
+      "question": "主管叫我轉寄 V2，可以立即外發嗎？",
+      "answer": "先確認有權出具者、正式核定和可發範圍。內部覆閱權只代表可讀相應內容，外發須看另外的批准。"
+    },
+    {
+      "id": "switch",
+      "question": "祕書轉法律助理，先練哪一個動作？",
+      "answer": "先做一頁條款差異，再放一行原件位置和需請誰覆閱。企業或事務所要哪一類背景，看實際職缺及可取得的實務指導。"
+    },
+    {
+      "id": "mixed",
+      "question": "企業法務與事務所助理工作相同嗎？",
+      "answer": "企業合約支援多與內部部門協作。事務所可接到當事人的案卷、研究和時限。面試用一個匿名案核對服務對象、審查人及外部聯繫權。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年可以用文字工具核合約嗎？",
+      "answer": "比對工具可找文字變動，授權的文字工具可編摘要。正式意見、對外提交與簽署適用資格及公司程序，真案上傳前要先查資料政策。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "會議程序、法律來源及雇主任用",
+      "links": [
+        {
+          "label": "《公司法》董事會議事錄",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0080001&flno=207",
+          "note": "第 207 條董事會議事須作議事錄，準用第 183 條。一般活動行政或企業內部討論會依公司分工。"
+        },
+        {
+          "label": "《公開發行公司董事會議事辦法》議事錄",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0400127&flno=17",
+          "note": "第 17 條出席、報告、表決、董事異議等必載，主席及記錄人員簽名或蓋章，分送及保存適用公開發行公司。"
+        },
+        {
+          "label": "《律師法》無證辦理訴訟事件",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0020006&flno=127",
+          "note": "第 127 條限無律師證書、意圖營利而辦理訴訟事件，依法令執行業務者除外。頁首 116-01-01 是第 4 條施行日。"
+        },
+        {
+          "label": "台灣就業通｜永豐紙業法務專員",
+          "href": "https://job.taiwanjobs.gov.tw/internet/index/JobDetail.aspx?EMPLOYER_ID=93348&HIRE_ID=14790541&R2=11",
+          "note": "新北土城，永豐紙業法務專員（14790541），全職日班、不定期契約，月薪 33,000–38,000 元，安排協助審擬合約、合約資料庫與歸檔。是單一職缺，不代表助理或主管行情。"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "全時職類與專業服務業薪資",
+      "links": [
+        {
+          "label": "勞動部職類別薪資摘要",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/114summary.pdf#page=6",
+          "note": "實體第 6 頁附錄。全時母群、月均與年均期間、產業排除。"
+        },
+        {
+          "label": "勞動部職類別薪資調查表 3｜實體第 32 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=32",
+          "note": "合本從封面起算。表 3 的人數、經常性月薪及全年薪資所得見正文所列原欄。"
+        },
+        {
+          "label": "勞動部職類別薪資調查表 3｜實體第 33 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=33",
+          "note": "合本從封面起算。表 3 的人數、經常性月薪及全年薪資所得見正文所列原欄。"
+        },
+        {
+          "label": "勞動部職類別薪資調查表 15｜實體第 138 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=138",
+          "note": "合本從封面起算。表 15 的人數、經常性月薪及全年薪資所得見正文所列原欄。"
+        }
+      ]
+    }
+  ]
+}

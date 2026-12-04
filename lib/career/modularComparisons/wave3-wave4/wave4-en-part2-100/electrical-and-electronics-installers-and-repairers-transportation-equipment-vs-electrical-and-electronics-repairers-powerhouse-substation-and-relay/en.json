@@ -1,0 +1,587 @@
+{
+  "pairId": "electrical-and-electronics-installers-and-repairers-transportation-equipment-vs-electrical-and-electronics-repairers-powerhouse-substation-and-relay",
+  "locale": "en",
+  "title": "Transportation Electrical Repairers vs. Substation and Relay Repairers: Vehicles or Power Assets?",
+  "description": "Compare electrical repair in transportation equipment and fixed power systems through records, working conditions, qualification and pay.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A transit vehicle returns with an electrical concern. Across town, a utility has a question about a protective relay at a substation. Both jobs involve electrical and electronic equipment, but their assets, work settings and authorization processes differ. Transportation equipment installers and repairers work on assigned vehicle or transport equipment systems. Powerhouse, substation and relay repairers work on assigned fixed power equipment and protection or control systems. Neither a record nor a job title grants permission to perform physical work, switch equipment or return an asset to service. A qualified fleet mechanic may troubleshoot vehicle electrical and electronic components using assigned diagrams and instruments; a qualified relay technician may maintain and document protection equipment and update settings as directed by engineering. These are professional duties, not steps for a reader to perform.",
+    "roleA": {
+      "badgeTitle": "Transportation Electrical Repairer",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Transit electrical mechanic, transportation electronics installer",
+      "keywords": "Transit vehicle, wiring diagram, maintenance record, equipment"
+    },
+    "roleB": {
+      "badgeTitle": "Powerhouse and Relay Repairer",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Substation technician, relay technician",
+      "keywords": "Substation, protective relay, asset tag, protection record"
+    },
+    "interviewBoundaryTitle": "Ask about the asset and authority",
+    "interviewBoundaryQuestions": [
+      "Which vehicle systems and shifts would I support, and who reviews a maintenance record?",
+      "Which fixed assets and protection records are assigned, and who controls work and switching authorization?"
+    ],
+    "riasecBoundaryNote": "These labels rank the top three scores in FermatMind’s six-axis occupation vectors. O*NET also publishes interest shorthand. Interests suggest activities to explore; they do not establish electrical competence, qualification or a license."
+  },
+  "topology": {
+    "title": "A vehicle record and a fixed-asset record",
+    "summary": "A fleet ticket and a protection record describe different equipment and require different reviewers. This is a paper handoff, not a work instruction.",
+    "ariaLabel": "Vehicle maintenance and fixed-power equipment records routed to separate leads",
+    "leftZoneTitle": "Transportation equipment",
+    "leftSteps": [
+      {
+        "title": "Identify the vehicle",
+        "detail": "Read the assigned vehicle maintenance record and the manufacturer information. The employer identifies the actual system and authorized work."
+      },
+      {
+        "title": "Separate report and finding",
+        "detail": "A recall report can describe a specific vehicle issue without establishing another vehicle’s condition. Keep missing vehicle-specific information open."
+      },
+      {
+        "title": "Send the fleet handoff",
+        "detail": "Route the record question to the designated fleet lead. A document does not authorize a repair or a vehicle release."
+      }
+    ],
+    "centerZoneTitle": "Separate assets",
+    "upperBridge": {
+      "title": "Vehicle information",
+      "line1": "A maintenance ticket and recall context",
+      "line2": "Vehicle-specific condition remains to be established"
+    },
+    "lowerBridge": {
+      "title": "Power equipment information",
+      "line1": "A fixed asset and protection record",
+      "line2": "A utility lead reviews the assigned record"
+    },
+    "rightZoneTitle": "Powerhouse, substation and relay",
+    "rightSteps": [
+      {
+        "title": "Identify the fixed asset",
+        "detail": "Read the assigned asset record and protection documentation. A vehicle recall does not establish the condition of a substation relay."
+      },
+      {
+        "title": "Identify the open question",
+        "detail": "A missing inspection result is an unresolved record item, not proof that a relay has passed, failed or can be operated."
+      },
+      {
+        "title": "Route to the utility lead",
+        "detail": "The authorized utility process determines review and any assigned work. Qualified and authorized personnel perform physical tasks under the employer’s procedures."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare fleet and fixed-power work",
+    "summary": "Both roles use electrical knowledge and maintenance records; their assets, employers and decision boundaries differ.",
+    "roleAColumn": "Transportation electrical repairer",
+    "roleBColumn": "Powerhouse and relay repairer",
+    "expandButtonLabel": "Show 4 more rows: conditions, entry, authority and fit",
+    "collapseButtonLabel": "Hide 4 rows: conditions, entry, authority and fit",
+    "rows": [
+      {
+        "id": "equipment",
+        "dimension": "Equipment",
+        "roleA": "Electrical and electronic assemblies on assigned transportation equipment, such as a transit vehicle, are the focus. The employer and fleet determine the systems covered.",
+        "roleB": "Fixed powerhouse or substation equipment and protection or control systems, including relays, are the focus. The utility and assigned asset determine the work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "output",
+        "dimension": "Work product",
+        "roleA": "A vehicle-specific maintenance record can identify the vehicle, reported issue, findings and handoff. A recall report may provide context but is not a finding for every vehicle. San Francisco’s transit mechanic classification describes troubleshooting and repairing electrical components on light-rail vehicles and trolley coaches, alongside maintenance records.",
+        "roleB": "An asset-specific maintenance or protection record can identify the equipment, documentation and outstanding review. A record does not grant switching authority. The College Station relay position describes maintenance, documentation and programming of substation protection equipment, including updates to settings specified by engineers.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and documents",
+        "roleA": "Vehicle wiring diagrams, manufacturer information and maintenance records help the qualified worker understand the assigned system. Actual use belongs to the employer’s procedures. A qualified mechanic may use meters and vehicle schematics in the assigned troubleshooting work; the actual safety method is the employer’s responsibility.",
+        "roleB": "Asset tags, controlled drawings, relay documents and maintenance records help identify the assigned fixed equipment. The actual work and authority belong to the utility’s procedures. The example relay position lists relay-testing software and protection documentation; using such tools requires the employer’s training and authorization.",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "Employers and setting",
+        "roleA": "Fleet operators, transit agencies and equipment maintenance facilities can assign vehicle work. Service schedules and vehicle availability can shape maintenance windows.",
+        "roleB": "Utilities and operators of fixed power equipment can assign work in powerhouses and substations. Assets may be spread across sites and maintenance windows may constrain schedules.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Work schedule and trade-offs",
+        "roleA": "Ask about shifts, physical demands, vehicle availability, road calls and how unfinished work is handed over. A fleet may need support outside standard office hours. San Francisco’s classification notes that some assignments involve effort around large vehicles, confined areas, adverse weather and varied shifts.",
+        "roleB": "Ask about site travel, on-call coverage, maintenance windows and coordination with operations. A fixed-site role may still require travel among assets. The College Station example lists outdoor weather, physical lifting, on-call and emergency response requirements; ask which conditions apply to the actual job.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Training and entry",
+        "roleA": "Electrical fundamentals and the employer’s vehicle systems, drawings and records matter. A worker moving from another field must learn the specific equipment and qualification requirements. The San Francisco classification asks for four years of qualifying journey-level experience, with a relevant trade school or degree able to substitute for up to two years, and a valid Class C driver license. This is one employer classification, not a national rule.",
+        "roleB": "Electrical fundamentals can transfer, but the worker must learn the assigned protection equipment, controlled records, utility procedures and qualification requirements. The College Station posting asks for a related two-year technical degree or high school/GED plus two years of relevant experience, a Texas driver license and on-call availability. This is one posting, not a universal entry rule.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Authorization and safety",
+        "roleA": "A person preparing a fleet record does not automatically approve a vehicle’s return to service. Identify the designated reviewer and qualified personnel.",
+        "roleB": "A record or drawing does not grant switching authority or permission to work. Identify the utility’s designated reviewer and qualified, authorized personnel.",
+        "defaultVisible": false
+      },
+      {
+        "id": "fit",
+        "dimension": "Work to explore",
+        "roleA": "A paper task can reveal whether following a vehicle-specific issue and its documentation interests you. It does not qualify you to inspect or repair equipment.",
+        "roleB": "A paper task can reveal whether fixed assets and protection documentation interest you. It does not qualify you to test a relay or operate a power system.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A recall report and a relay note",
+    "summary": "This fictional handoff separates a vehicle-specific question from a fixed-power asset.",
+    "triggerLabel": "In the records: ",
+    "triggerBody": "Vehicle ticket V-14 has a public recall report attached. Fixed-asset note S-08 names a protective relay but has no inspection result. In this practice case the fleet lead reviews the vehicle question and the utility lead reviews the fixed-asset note. The actual status of either asset and any physical-work authorization are unknown.",
+    "triggerCaveat": "The identifiers and assigned leads are editorial. The cited recall concerns a specific vehicle population and does not establish the condition of V-14 or S-08.",
+    "rows": [
+      {
+        "stage": "Review the fleet record",
+        "roleLabel": "Transportation electrical repairer",
+        "tone": "roleA",
+        "verifiedFacts": "V-14 has a recall report attached; the report describes a particular electric bus issue.",
+        "openGaps": "The card does not establish V-14’s condition, recall applicability or release decision.",
+        "actionAndApproval": "Send the vehicle-specific question and source report to the fleet lead. Do not claim the vehicle is unpowered, safe or approved for service."
+      },
+      {
+        "stage": "Review the fixed asset",
+        "roleLabel": "Powerhouse and relay repairer",
+        "tone": "roleB",
+        "verifiedFacts": "S-08’s note identifies a protective relay but no inspection result.",
+        "openGaps": "The relay’s condition and the missing result are unknown; the vehicle recall is not evidence about S-08.",
+        "actionAndApproval": "Send the fixed-asset record and missing-result question to the utility lead. Do not infer switching authorization or perform a physical task."
+      },
+      {
+        "stage": "Decide and assign",
+        "roleLabel": "Fleet and utility leads",
+        "tone": "roleB",
+        "verifiedFacts": "The two records refer to different fictional assets.",
+        "openGaps": "Both reviews and any later actions remain unassigned or pending.",
+        "actionAndApproval": "The fleet lead reviews the vehicle question and the utility lead reviews the fixed-asset question in this case. Each employer assigns qualified and authorized personnel for any actual work. Keep a missing decision or executor open."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A complete document handoff",
+    "recoveryAcceptanceCriteria": "Each lead receives the correct asset record and unresolved question; decisions and authorized next-action owners are recorded under the relevant employer’s procedures. An open decision, executor or equipment status is not treated as a release.",
+    "defenseLayerNote": "A switch position in a recall report is not proof that another vehicle is unpowered. A relay document is not switching authorization."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and work authorization",
+    "summary": "Compare national employee estimates with the specific fleet or utility appointment, including hours, training and work conditions.",
+    "salaryHeading": "May 2025 national annual wages",
+    "salaryBody": "The national wage distributions overlap: the transportation repairer 75th percentile exceeds the power-equipment repairer 25th percentile. Annual 10th, 25th, median, 75th and 90th percentiles were $50,750, $63,560, $84,890, $98,850 and $116,810 for transportation equipment electrical and electronics installers and repairers, and $65,730, $81,860, $103,020, $118,870 and $129,920 for powerhouse, substation and relay repairers. The second median is $18,130 higher, a descriptive group comparison that does not predict an individual offer. May 2025 OEWS measures straight-time gross wages for covered wage and salary employees; self-employed workers, overtime premiums, shift differentials and employer benefit costs are excluded.\n\nA San Francisco electrical transit system mechanic classification lists $63.825 per hour at step 5 effective July 2026 and says appointments enter at that step. A 2026 City of College Station electric relay technician posting lists a $33.32–$53.61 hourly range and a $33.32–$47.67 hiring range, with a skill-plan progression requirement. These different employers, locations and qualifications illustrate two pay structures; they are not matched offers or guaranteed earnings. For actual same-area, similar-level offers over the same 12 months, multiply the written base rate by guaranteed paid hours. List overtime premiums, shift terms, on-call pay, benefits, travel and uncertain hours separately.\n\nFor the first 60 months, build a month-by-month cash-flow table. Enter only actual or written guaranteed wages during paid training and work; enter zero wages for unpaid months. Subtract identifiable expenses such as tuition after aid, fees, commuting and borrowing interest, but do not subtract the unpaid gap again as a separate cost. San Francisco’s example allows a qualifying trade-school credential or degree to substitute for up to two years of its stated experience requirement; College Station lists a technical degree or a high school/GED plus relevant experience. Compare the time and actual cost of the routes without assuming admission, a future raise or a job is guaranteed. Do not count wages twice or treat a paper portfolio as qualification.",
+    "certs": [
+      {
+        "name": "Federal work-safety scope",
+        "officialScope": "OSHA 1910.269 covers specified operation and maintenance of power generation, control, transformation, transmission and distribution equipment; its scope identifies work and qualified-employee requirements.",
+        "workplaceBoundary": "A public document or job title does not establish task-specific qualification or grant switching authority. Vehicle and utility work may fall under different applicable rules.",
+        "verificationTips": "Ask the employer which standards, training and authorizations apply to the exact assignment. The exercise on this page is paper-only.",
+        "officialLinks": [
+          {
+            "label": "OSHA electric power standard",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.269"
+          }
+        ]
+      },
+      {
+        "name": "California workplace example",
+        "officialScope": "California’s electrical safety orders include requirements for qualified electrical workers in specified high-voltage work.",
+        "workplaceBoundary": "This is a work-safety rule, not a blanket statement that both job titles share one individual license or that a reader may perform energized work.",
+        "verificationTips": "Confirm the actual work, employer training and authority with the California regulator and employer.",
+        "officialLinks": [
+          {
+            "label": "California electrical safety general provisions",
+            "href": "https://dir.ca.gov/Title8/2940.html"
+          }
+        ]
+      },
+      {
+        "name": "Washington workplace example",
+        "officialScope": "Washington Labor & Industries publishes training requirements for qualified electrical employees in its electric-power generation, transmission and distribution rules.",
+        "workplaceBoundary": "The power-system rule’s scope should not be applied automatically to all vehicle repair or treated as a single national license.",
+        "verificationTips": "Check the precise equipment, work assignment and state requirements with the employer and Labor & Industries.",
+        "officialLinks": [
+          {
+            "label": "Washington electric power rules",
+            "href": "https://www.lni.wa.gov/safety-health/safety-rules/rules-by-chapter/WAC296-45PocketVersion.pdf"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about scope and training",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Fleet",
+        "question": "Which vehicle systems, shifts and qualification requirements are assigned, and who reviews maintenance records?"
+      },
+      {
+        "label": "Utility",
+        "question": "Which assets, training, on-call duties and authorization boundaries apply to this role?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Explore records and job conditions",
+    "summary": "Use public documents and fictional cases only. These activities do not qualify anyone to inspect, test, switch or repair equipment.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "vehicle",
+        "track": "roleA",
+        "label": "Read a vehicle-specific report",
+        "summary": "Identify the reported event, affected source and what remains unknown about a different vehicle. A recall chronology is not a physical-work instruction.",
+        "interviewQuestions": [
+          "How are vehicle-specific records and recall information reviewed?"
+        ]
+      },
+      {
+        "id": "relay",
+        "track": "roleB",
+        "label": "Describe a protection record",
+        "summary": "Use Reclamation’s public general description to explain why a protective relay matters, then identify what a fictional asset note does not establish.",
+        "interviewQuestions": [
+          "Which asset and protection records would I work with?"
+        ]
+      },
+      {
+        "id": "authority",
+        "track": "roleB",
+        "label": "Separate reviewer and executor",
+        "summary": "On paper, name the lead reviewing an open document and the employer’s responsibility to assign qualified, authorized personnel for any physical work.",
+        "interviewQuestions": [
+          "Who reviews a record and who controls work authorization?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "fleet",
+        "track": "roleA",
+        "label": "Fleet schedules and road calls",
+        "summary": "Ask about vehicle availability, shifts, physical demands, road calls and how incomplete records pass to the next team.",
+        "interviewQuestions": [
+          "How are night shifts and emergency road calls assigned?"
+        ]
+      },
+      {
+        "id": "utility",
+        "track": "roleB",
+        "label": "Sites and on-call coverage",
+        "summary": "Ask about travel between facilities, maintenance windows, on-call duties and coordination with operations.",
+        "interviewQuestions": [
+          "How are site travel and on-call periods scheduled and paid?"
+        ]
+      },
+      {
+        "id": "training",
+        "track": "roleB",
+        "label": "Paid training and qualifications",
+        "summary": "Review the written training schedule, paid hours, qualification process and the scope of any certificate or license.",
+        "interviewQuestions": [
+          "What training is paid, and which work is authorized after each qualification step?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which asset is assigned, who reviews the record and who authorizes any physical work?"
+    ],
+    "crossTrackNote": "Vehicle and fixed-power work may both involve electrical knowledge, but a fleet record is not a relay record and neither is a switching authorization.",
+    "offlinePrintHint": "Bring a fictional handoff and one question about the employer’s training or schedule."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Choose the question you want to investigate.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore interests in practical work and organized problem solving.",
+        "purposeHint": "Use it to identify activities to learn about.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, style and conditions.",
+        "purposeHint": "Use it when fleet shifts or utility on-call duties matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare two careers",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another occupation",
+        "description": "Compare another transportation or electrical occupation.",
+        "purposeHint": "Use it when another role is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare questions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Record your employer questions",
+        "description": "Record questions about equipment, supervision and paid training.",
+        "purposeHint": "Use it before discussing a specific job.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Electrical and Electronics Installers and Repairers, Transportation Equipment",
+        "href": "/en/career/jobs/electrical-and-electronics-installers-and-repairers-transportation-equipment"
+      },
+      {
+        "label": "Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",
+        "href": "/en/career/jobs/electrical-and-electronics-repairers-powerhouse-substation-and-relay"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare fleet and utility pay?",
+      "answer": "A public employer may assign a job-class step on appointment, while another publishes a hiring range within a wider range and requires progress through a skill plan. The San Francisco transit classification and College Station relay posting illustrate those distinct mechanisms; neither implies the other employer’s rates or a guaranteed raise. Ask how verified experience, training, assigned assets and supervisory duties affect grade or progression. Check whether an entry role offers substantive vehicle or protection work under appropriate supervision rather than only indefinite paperwork. Compare same-area, similar-level offers over the same period, separating guaranteed cash, overtime, on-call terms, benefits, travel and uncertain hours."
+    },
+    {
+      "id": "equipment",
+      "question": "Do both jobs work on the same equipment?",
+      "answer": "Not necessarily. The transportation role concerns electrical or electronic assemblies associated with vehicles or other transport equipment. The other occupation concerns assigned fixed powerhouse, substation and relay equipment. A specific employer defines the actual assets."
+    },
+    {
+      "id": "move",
+      "question": "Can experience in one role help with the other?",
+      "answer": "Drawing literacy and maintenance documentation may transfer. The worker still needs the new employer’s equipment-specific training, qualifications, procedures and authorization. A paper exercise does not establish trade competence."
+    },
+    {
+      "id": "credentials",
+      "question": "Do both roles require the same license or certificate?",
+      "answer": "Do not assume that. A state license, employer qualification, training certificate and authorization for a particular task are distinct. Check the actual work, employer, state authority and applicable safety rules; a job title alone does not determine the answer."
+    },
+    {
+      "id": "release",
+      "question": "Can a record or switch label establish that equipment is safe?",
+      "answer": "No. The NHTSA example describes a specific vehicle issue where a switch position did not establish the distribution module’s state. A record or label alone does not authorize work, switching or return to service. Qualified and authorized personnel follow the employer’s actual procedures."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A document tool can organize records or flag an apparent mismatch for review. It cannot establish equipment condition, grant authority or substitute for a qualified person’s judgment and the employer’s approval process. Do not treat a generated summary as permission for physical work."
+    },
+    {
+      "id": "try",
+      "question": "How can I explore either role safely at home?",
+      "answer": "Read the public vehicle recall chronology and the general description of protective relays, then write a fictional document handoff. Do not touch, inspect, test or operate equipment; the exercise is not a qualification or authorization."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build a paper fleet or utility portfolio",
+    "summary": "Choose a track using public O*NET profiles, federal vehicle and protection references, and safety sources linked below. All work is paper-only; do not touch, inspect, test, switch or operate equipment.",
+    "tracks": [
+      {
+        "id": "fleet",
+        "title": "Transportation equipment track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET transportation electrical repair task list. Create a source note distinguishing two vehicle-related duties from two questions an employer must answer about a specific fleet. Do not perform the tasks."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the public NHTSA recall report’s vehicle identification and chronology sections. Make a paper source map separating the reported population, observed event and the question a fleet must verify for a specific vehicle. Do not reproduce or perform the remedy."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a fictional vehicle maintenance handoff for a documentation discrepancy unrelated to the five-minute switch example. Identify the vehicle, reported concern, missing information and fleet reviewer without diagnosing or releasing the asset."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read San Francisco’s public electrical transit mechanic classification. Produce a one-page qualification and duty map listing two vehicle types, two named electrical responsibilities, the stated experience and substitution route, and one employer-specific unknown. Cite the classification and do not perform the tasks."
+          }
+        ]
+      },
+      {
+        "id": "utility",
+        "title": "Powerhouse and relay track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET powerhouse and relay repairer task list. Create a source note distinguishing two fixed-asset responsibilities and two questions about a utility’s specific authorization process. Do not perform the tasks."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read Reclamation FIST 4-1B section 26.1’s general discussion. Make a paper glossary distinguishing protective relay, protection circuit and maintenance record, citing the source without copying test steps."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a fictional fixed-asset handoff for a missing document revision distinct from the five-minute missing-result case. Identify the asset, known fact, reviewer and missing information; do not claim switching authority or a release."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the City of College Station relay technician posting. Produce a one-page asset and qualification map identifying two assigned protection responsibilities, the listed degree-or-experience alternatives, one on-call condition and one unresolved question. Cite the posting, keep it historical and do not operate equipment."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupation tasks and preparation",
+      "links": [
+        {
+          "label": "O*NET transportation electrical repairers",
+          "href": "https://www.onetonline.org/link/summary/49-2093.00"
+        },
+        {
+          "label": "O*NET powerhouse and relay repairers",
+          "href": "https://www.onetonline.org/link/summary/49-2095.00"
+        },
+        {
+          "label": "BLS electrical and electronics installers and repairers",
+          "href": "https://www.bls.gov/ooh/installation-maintenance-and-repair/electrical-and-electronics-installers-and-repairers.htm"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 national wages and public employer examples",
+      "links": [
+        {
+          "label": "Transportation electrical repair wages",
+          "href": "https://www.onetonline.org/link/localwages/49-2093.00"
+        },
+        {
+          "label": "Powerhouse and relay repair wages",
+          "href": "https://www.onetonline.org/link/localwages/49-2095.00"
+        },
+        {
+          "label": "OEWS methods, page 4",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        },
+        {
+          "label": "San Francisco transit mechanic classification",
+          "href": "https://careers.sf.gov/classifications/?classCode=7371&setId=SFMTA"
+        },
+        {
+          "label": "College Station relay technician posting",
+          "href": "https://www.governmentjobs.com/careers/cstx/jobs/newprint/4913541"
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "title": "Federal and state work-safety sources",
+      "links": [
+        {
+          "label": "OSHA electric power standard",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.269"
+        },
+        {
+          "label": "California electrical safety provisions",
+          "href": "https://dir.ca.gov/Title8/2940.html"
+        },
+        {
+          "label": "Washington electric power rules",
+          "href": "https://www.lni.wa.gov/safety-health/safety-rules/rules-by-chapter/WAC296-45PocketVersion.pdf"
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Vehicle and protective-relay references",
+      "links": [
+        {
+          "label": "NHTSA recall report 26V226, PDF page 4",
+          "href": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V226-7268.pdf#page=4"
+        },
+        {
+          "label": "Reclamation FIST 4-1B section 26.1, PDF page 99",
+          "href": "https://www.usbr.gov/power/data/fist/FIST_4-1B_%2801-2026%29.pdf#page=99"
+        }
+      ]
+    }
+  ],
+  "desktopExercise": {
+    "sectionTitle": "A vehicle recall and a protection-relay record",
+    "summary": "Choose one track. This is paper analysis only: do not touch, test, switch, inspect or operate equipment.",
+    "publicLinksHeading": "Public materials: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "NHTSA recall report 26V226, PDF page 4",
+        "href": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V226-7268.pdf#page=4",
+        "note": "Read the March 10 and March 18 chronology entries, not the physical remedy."
+      },
+      {
+        "label": "U.S. Bureau of Reclamation FIST 4-1B, section 26.1, PDF page 99",
+        "href": "https://www.usbr.gov/power/data/fist/FIST_4-1B_%2801-2026%29.pdf#page=99",
+        "note": "Read the general description of protective relays, not the test procedures."
+      }
+    ],
+    "factSummaryHeading": "Offline document card: ",
+    "factSummarySegments": [
+      {
+        "text": "The NHTSA report says an electric bus moved with its high-voltage disconnect switch “Off” on March 10, 2026. Its March 18 entry describes an unconnected disconnect that could leave the distribution module powered in that position. It does not establish another vehicle’s condition."
+      },
+      {
+        "text": "Reclamation’s section 26.1 describes protective relays as protecting power-generation and delivery equipment during abnormal conditions. Fictional vehicle ticket V-14 has the recall report attached; separate fixed-asset note S-08 names a protective relay but no inspection result. Fleet and utility leads review their own records. This card authorizes no physical work, switching or release."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Prepare a vehicle-record handoff",
+      "instruction": "Use the NHTSA chronology to explain why an “Off” position alone cannot establish the specific reported condition. Identify the vehicle ticket and what remains unknown, then send the question to the fleet lead."
+    },
+    "taskB": {
+      "title": "Track B: Prepare a fixed-asset handoff",
+      "instruction": "Use Reclamation’s general description to explain the protective relay’s role. Identify S-08 and its missing result, then send the question to the utility lead without treating the vehicle recall as evidence about S-08."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common items and both items for that track.",
+    "rubricItems": [
+      "Common: Keep the fictional vehicle V-14 and fixed asset S-08 separate; do not claim either is safe or approved.",
+      "Common: Send the open question to the appropriate lead; do not authorize physical work or switching.",
+      "Track A: Refer to the March 10 and March 18 recall chronology and distinguish the report from V-14’s unknown condition.",
+      "Track A: Explain why the switch position alone does not establish the reported distribution module is unpowered.",
+      "Track B: Describe the relay’s protective role using the Reclamation source.",
+      "Track B: Identify the missing S-08 result and avoid using the vehicle recall to establish the fixed asset’s condition."
+    ],
+    "sampleAnswerALabel": "Transportation sample: ",
+    "sampleAnswerA": "The recall chronology reports an electric bus moving with the switch “Off” on March 10, and on March 18 describes an unconnected disconnect that could leave its distribution module powered. Those entries do not establish V-14’s condition. Send the V-14 ticket and the unanswered vehicle-specific question to the fleet lead; do not infer that the switch position proves the reported module is unpowered. S-08 is a separate fixed asset. This paper note does not approve physical work, switching or vehicle release.",
+    "sampleAnswerBLabel": "Power-equipment sample: ",
+    "sampleAnswerB": "Reclamation describes protective relays as protecting power-generation and delivery equipment during abnormal conditions. S-08’s fictional note names a protective relay but gives no inspection result; send that missing information to the utility lead. The NHTSA recall concerns a particular vehicle issue and cannot establish S-08’s condition. V-14 is a separate vehicle ticket. Do not claim either asset is safe or approved, and do not authorize physical work or switching from this paper handoff."
+  }
+}

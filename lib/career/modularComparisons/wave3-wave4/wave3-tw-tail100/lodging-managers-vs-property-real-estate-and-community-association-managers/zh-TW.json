@@ -1,0 +1,632 @@
+{
+  "pairId": "lodging-managers-vs-property-real-estate-and-community-association-managers",
+  "locale": "zh-TW",
+  "title": "旅館營運主管 vs 社群與物業管理主管：願意接一批住客，還是長期把一棟樓管好？",
+  "shortTitle": "旅館營運主管 vs 社群與物業管理主管",
+  "description": "飯店客務主管、社區總幹事和商辦物業經理的差異，從臺灣房況、規約、公設、報修驗收與輪班做判斷。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "同一棟大樓的車場下午要停用地下二樓東側。旅館主管要讓今晚抵達的住客知道去哪停，物業主管要先確認哪些車位真的停用、廠商何時能把場地交回。前者每天把可用的房、櫃檯和住客服務接起來；後者要讓一棟樓的維護、公共空間和住戶需求都有可追查紀錄。想管理多次短期入住先看旅館。想追一件公共設施工單到驗收，或擅長回應住戶與委員會，再看社區總幹事、事務管理或商辦物業。",
+    "roleA": {
+      "badgeTitle": "旅館營運主管",
+      "riasecLabel": "何倫 ECS",
+      "aliases": "客務部主管、飯店值班經理、旅館營運、櫃檯主管",
+      "keywords": "房態、住客分流、PMS、夜班交接"
+    },
+    "roleB": {
+      "badgeTitle": "社群與物業管理主管",
+      "riasecLabel": "何倫 ECS",
+      "aliases": "社區總幹事、物業經理、事務管理人員、商辦樓管",
+      "keywords": "管理委員會、規約、共有部分、承商、工單"
+    },
+    "interviewBoundaryTitle": "查入住服務的責任，或跨月維護的責任",
+    "interviewBoundaryQuestions": [
+      "旅館工作只管前台，還是要接住房、房務、人力與客訴？",
+      "管理的是商辦、社區或複合大樓？哪些費用或工單須由誰核定？"
+    ],
+    "riasecBoundaryNote": "何倫碼取自本站職業興趣向量前三項。用它整理想嘗試的工作活動，應徵條件、任用資格和工作能力另行確認。"
+  },
+  "topology": {
+    "title": "從一張維修通知到兩份能用的交接",
+    "summary": "物業先寫能停哪裡、誰核可與何時再查；旅館依已確認資訊安排新抵住客。至於施工過程和旅客告知，各自按實際權限留下時點。",
+    "ariaLabel": "旅館營運主管和社群與物業管理主管的工作交接",
+    "leftZoneTitle": "旅館營運主管",
+    "leftSteps": [
+      {
+        "title": "列抵達車輛需求",
+        "detail": "按已有訂房及抵達區間"
+      },
+      {
+        "title": "用確認車位排流向",
+        "detail": "只用物業已核實的容量"
+      },
+      {
+        "title": "把新路徑交櫃檯",
+        "detail": "寫時段、回覆與尚待確認"
+      }
+    ],
+    "centerZoneTitle": "兩邊交接",
+    "upperBridge": {
+      "title": "物業給已確認的資訊",
+      "line1": "哪一區封閉",
+      "line2": "確認幾個備用車位"
+    },
+    "lowerBridge": {
+      "title": "旅館回報抵達需求",
+      "line1": "同時到幾車",
+      "line2": "還缺哪些去處"
+    },
+    "rightZoneTitle": "社群與物業管理主管",
+    "rightSteps": [
+      {
+        "title": "確認工單與分區",
+        "detail": "把承商作業、停用範圍和期限排出"
+      },
+      {
+        "title": "核管理與公告權責",
+        "detail": "依契約或管理委員會決定"
+      },
+      {
+        "title": "追可開放證據",
+        "detail": "保留完工、驗收和最後公告"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "入住服務和共有部分管理，成果怎麼分？",
+    "summary": "比較的是整體營運工作，不以單次停車情境綁住兩個職務。旅館內可分客務和全館管理，物業可在社區、商辦或複合大樓工作，各有不同的預算、收費與服務人。",
+    "roleAColumn": "旅館營運主管",
+    "roleBColumn": "社群與物業管理主管",
+    "expandButtonLabel": "展開三列",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "id": "row-0",
+        "dimension": "每天交什麼",
+        "roleA": "整理客房、櫃檯、房務與住客要求。新客到店前，要能看到房間是否可用、前一批是否退房及各班承諾。遇到突發狀況要交接客人仍有什麼期待。",
+        "roleB": "整理共有部分維護、工單、規約或商辦契約與費用。交給管委會或業主的紀錄要能看出哪件有預算、何人核可、承商負責什麼和結果。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-1",
+        "dimension": "商旅與社區",
+        "roleA": "商務旅館的重點包含分段抵達、房務清潔與快速服務回覆。不能只盯住房率；異動沒同步後台時，來接班的人也可能不知道今日可以提供幾間房。",
+        "roleB": "住宅社區會遇住戶反映、住戶大會或管理委員會決議、公設及公共基金。物業人員要分辨共有和專有，查管理組織的授權與跟進方式。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "度假與商辦複合物業",
+        "roleA": "旅館若有餐飲或客用設施，住房異動可能牽動行程、動線及額外費用。營運主管要知道誰能改承諾，某部門不可控時有沒有可行方案。",
+        "roleB": "商辦重租戶聯絡、服務契約、承商時段及場域安全。混合業態還要確認共用設施與各租戶權利，不把一份旅館通知當成整棟樓的規則。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "典型雇主與週期",
+        "roleA": "連鎖旅館、商務館及度假館可能有不同規模的客務、房務和現場主管。團體抵達和夜間窗口影響工時，看實際門市或館別的班表才有意義。",
+        "roleB": "物業管理公司、業主代表、管理組織或場域營運團隊都可分配相關工作。維修有年度預算及到期日，臨時故障還要處理誰通知、誰現場承接。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "授權和驗收",
+        "roleA": "旅館可按現場授權做客務補救、客房調整或折讓。事涉整修、共同區域與承商驗收時，向場域責任人拿有效資訊再回客人。",
+        "roleB": "管理委員會或管理負責人的法定與契約權責不能由總幹事頭銜替代；管理公司、受任人員和依法需專業許可業者各有認可或授權。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "一線工具",
+        "roleA": "用 PMS、房況表、訂房管道與交班單。系統的房態代表輸入狀態，還要知房務或設施確認何時回來，才能答覆住客。",
+        "roleB": "規約、會議紀錄、廠商契約、工單、點交及驗收清單。要讓前後版本能回查，方便知道該跟催誰、什麼時候可以對外更新。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-6",
+        "dimension": "學歷與轉向",
+        "roleA": "理想大地的大廳櫃檯徵才列高中以上並接受新手；JR 東日本大飯店台北的客務主任樣本列專科、五年以上櫃檯經驗，須帶訓與排班。由客務轉管理，帶一份可追查的分流或資源調度紀錄去核實職位層級。",
+        "roleB": "事務管理人員認可的學歷門檻是國中或相當以上，仍須符合講習測驗等條件。福爾摩沙太平區社區經理的聘用樣本另列高中以上、兩年以上經驗及兩項有效專業證明。由樓管或行政轉任時，先補會議、費用及工單追蹤經驗。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "工作在室內也可能長時間站、趕房況、應對客訴和半夜交接。旅客未見內部分工，會期待你直接回答，因此要耐心協調又不提前承諾。",
+        "roleB": "社區可能涉及住戶爭議、夜間會議、承商逾期和跨點。無法直接作決策時也要把待決事項清楚交代，接受維護週期可能跨數週。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "複合大樓車場停用，先對照兩份可用狀態",
+    "summary": "情境模擬：地下車場設備保養，物業核封閉範圍並交備用容量，旅館拿已確認的容量安排抵達。作業內容只到交接與驗收紀錄。",
+    "triggerLabel": "住客要到，停車工單還在作業中：",
+    "triggerBody": "有一區預計下午四點開始暫停使用，承商估計晚上七點完工。備用區有書面已確認的車位數；另外幾格還要看業主能否授權。旅館前台要在第一批住客到店前知道回覆。",
+    "triggerCaveat": "下列權限皆為本情境設定。實際應依管理組織、業主、租約及合格承商作業，旅館人員不代表大樓發驗收通知。",
+    "rows": [
+      {
+        "stage": "先排現有抵達",
+        "roleLabel": "旅館營運主管",
+        "tone": "roleA",
+        "verifiedFacts": "能從訂房附註找同時抵達車輛數與聯繫窗口。",
+        "openGaps": "未取得現場驗收紀錄，追加車位也待核。",
+        "actionAndApproval": "旅館值班主管按已確認備用容量排分流，無位置的先交後備安排或通知窗口。"
+      },
+      {
+        "stage": "掌握停用範圍",
+        "roleLabel": "社群與物業管理主管",
+        "tone": "roleB",
+        "verifiedFacts": "可看到工單內容、停用區域和備用車位書面確認。",
+        "openGaps": "還缺承商完工查核單及驗收紀錄，驗收執行人待確認。",
+        "actionAndApproval": "物業請承商補查核單，等驗收證據齊備並經業主指定人核准恢復，再交授權物業文件窗口更新公告。"
+      },
+      {
+        "stage": "兩套紀錄同時更新",
+        "roleLabel": "業主授權窗口與旅館值班主管",
+        "tone": "roleA",
+        "verifiedFacts": "開放核准後，可查物業提供的場地可用時間、範圍及旅館通知住客的紀錄。",
+        "openGaps": "公告若未核准，先維持原分流方案。",
+        "actionAndApproval": "業主指定人核准後，由授權物業文件窗口更新，櫃檯依最新資料回覆住客並保留版本。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎麼知道交接完成？",
+    "recoveryAcceptanceCriteria": "工單、停用區、備用容量及核准時間都能查；暫停和恢復於各自適用狀態各有一份可回查公告。前台交班能指出已處理和待聯繫住客，物業則能找到承商完工及驗收。預計結束與正式開放保留不同欄位。",
+    "defenseLayerNote": "物業承辦把可用容量寫清楚，旅館把已經承諾的安排寫清楚。發現超量時先回權責人，而不是在兩份通知中各改一個數字。"
+  },
+  "payAndCerts": {
+    "title": "臺灣旅館與物業主管怎麼看薪資、資格？",
+    "summary": "旅館的中階主管及不動產、支援服務業中階主管都是廣組。職缺要再分客務、全館、社區、多點和商辦責任。",
+    "salaryHeading": "兩端可能用廣組背景，沒有同級精確職名差",
+    "salaryBody": "勞動部表 3「中階主管（經理）」合併發布組為 114 年 7 月平均經常性薪資新臺幣 98,774 元及 113 年全年在職者平均薪資所得 162.5 萬元；這個全體廣組只能看一套數。表 11 住宿業同名廣組為 65,849 元及 87.5 萬元。表 14 不動產業總欄為 3,885 人、86,839 元及 139.1 萬元；較窄的不動產經營及相關服務業為 1,504 人、80,080 元及 142.9 萬元。若受僱於建築物及綠化服務業的委外廠商，可另看表 16 同一主管廣組的 1,864 人、59,144 元及 78.6 萬元。人數為 114 年 7 月底。這些欄反映不同雇主行業，不能從廣組算出兩個精確職名的同城薪資差。\n\n旅館薪酬可包括本薪、固定主管津貼、夜班或值勤給付及營運獎金；整館和單一櫃檯主管可負不同預算、人事和客務責任。社區或商辦物業受僱可另有固定案場津貼、跨點補助、值勤或考核，依派駐和契約。管理費、公共基金及承商費用各有用途，不能拿它們當成物業經理的收入。\n\n以同城、相近年資及同等場域責任的書面條件換算保證年額；特別列值勤需要到場還是接電話、住戶會議是否另計時間、跨點交通及駐館班表。績效等適用條件與發放時點另列，同一職稱若只是代班或只行政收表，也要按工作內容比較。",
+    "certs": [
+      {
+        "name": "旅館業登記與主管任用",
+        "officialScope": "一般旅館依法向所在地主管機關完成營業登記等程序，觀光旅館依另外規則。",
+        "workplaceBoundary": "旅館有合法營業資格與受聘當客務、房務及全館主管各是不同條件。",
+        "verificationTips": "查所屬業態，問值班主管可調度的實際範圍。",
+        "officialLinks": [
+          {
+            "label": "觀光署旅館業登記說明",
+            "href": "https://admin.taiwan.net.tw/BusinessInfo/Articles?a=251"
+          },
+          {
+            "label": "旅館業管理規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0110014"
+          }
+        ]
+      },
+      {
+        "name": "公寓大廈事務管理人員",
+        "officialScope": "依管理服務人管理辦法，需符合認可資格途徑，須有國中或相當以上畢業學歷，且三年內未曾因違反公寓大廈管理條例被中央主管機關廢止認可證；講習測驗合格取得結業證書後再申請認可證。有效五年，換發按規定確認五年內回訓至少十六小時。",
+        "workplaceBoundary": "管理維護公司的登記證和個人認可證各有範圍；涉及其他專業法規的管理維護業務，須依規定由有許可的業者辦理。",
+        "verificationTips": "查是否需事務管理人員認可，商辦一般樓管和管理組織授權另行確認。",
+        "officialLinks": [
+          {
+            "label": "公寓大廈管理條例",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070118"
+          },
+          {
+            "label": "公寓大廈管理服務人管理辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070132"
+          },
+          {
+            "label": "國土署公寓大廈管理服務人管理辦法",
+            "href": "https://www.nlma.gov.tw/ch/legislation/regsearch/182"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面試核場域大小、決定權與工時",
+    "interviewChecklistQuestions": [
+      {
+        "label": "場域",
+        "question": "館部門管理多少房、物業管多少棟？遇大型停用由誰統整？"
+      },
+      {
+        "label": "正式權責",
+        "question": "誰能批准新增支出、折讓、廠商驗收或公告？"
+      },
+      {
+        "label": "排班",
+        "question": "住宅晚間會議、商辦臨時叫修和旅館夜班如何安排？"
+      },
+      {
+        "label": "下一職級",
+        "question": "有沒有機會帶班、做工單覆核或參與預算，而不是只傳話？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "想學接客或管樓，先把工作拆成能想像的動作",
+    "summary": "技能欄挑會想磨的工作，條件欄挑你願意付的時間及協調代價。",
+    "skillsHeading": "技能｜選出你想練的交付",
+    "skillsOptions": [
+      {
+        "id": "skills0",
+        "track": "roleA",
+        "label": "算抵達和房態差",
+        "summary": "把房數、清潔狀態和入住時間連在一起。",
+        "interviewQuestions": [
+          "房況到哪個角色按下最後確認？"
+        ]
+      },
+      {
+        "id": "skills1",
+        "track": "roleA",
+        "label": "留下可接手的交班",
+        "summary": "把已承諾、待回覆和人員分工寫在同一份單。",
+        "interviewQuestions": [
+          "遇到房務未好怎麼給現場答覆？"
+        ]
+      },
+      {
+        "id": "skills2",
+        "track": "roleB",
+        "label": "追維護工單到驗收",
+        "summary": "知道何種證據才可以關單，誰簽署及回社區。",
+        "interviewQuestions": [
+          "從承商進場到付款如何記錄？"
+        ]
+      },
+      {
+        "id": "skills3",
+        "track": "roleB",
+        "label": "整理住戶或租戶資訊",
+        "summary": "依規約和契約辨共有部分及費用安排。",
+        "interviewQuestions": [
+          "誰處理爭議，物管能直接做什麼？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜標出可以持續接受的安排",
+    "conditionsOptions": [
+      {
+        "id": "conditions0",
+        "track": "roleA",
+        "label": "接受現場尖峰",
+        "summary": "有時多組客房交接要在同一時點完成。",
+        "interviewQuestions": [
+          "請談一個等待空屋時的分工。"
+        ]
+      },
+      {
+        "id": "conditions1",
+        "track": "roleA",
+        "label": "能接夜班交接",
+        "summary": "客務或館內待命可以占用晚間時段。",
+        "interviewQuestions": [
+          "遇夜間住客問題誰有權決定？"
+        ]
+      },
+      {
+        "id": "conditions2",
+        "track": "roleB",
+        "label": "接受跨組與跨點",
+        "summary": "管理範圍可能含多棟或不同租戶。",
+        "interviewQuestions": [
+          "班表、跨點和交接距離如何算？"
+        ]
+      },
+      {
+        "id": "conditions3",
+        "track": "roleB",
+        "label": "能等修繕走完",
+        "summary": "維修、契約、驗收及會議可能跨多天。",
+        "interviewQuestions": [
+          "工單逾期由誰協調，有無固定覆核節點？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "旅館工作只管前台，還是要接住房、房務、人力與客訴？",
+      "管理的是商辦、社區或複合大樓？哪些費用或工單須由誰核定？"
+    ],
+    "crossTrackNote": "若想做複合型商辦或飯店物業，先確認同一職可處理的場域，且懂得分開寫住客承諾及承商未確認的事項。",
+    "offlinePrintHint": "列印時圈出兩個最影響選擇的核對點。面試後記下答案、提供答案的角色和要再確認的事項。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜四台住客車，但只有三個確認車位",
+    "summary": "任選旅館或物業一軌。臺灣公寓大廈法規和旅館規則提供分工背景，容量、時段和核准人均為情境模擬。不去現場或操作設備。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開原件：",
+    "publicLinks": [
+      {
+        "label": "公寓大廈管理條例",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070118"
+      },
+      {
+        "label": "旅館業管理規則",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0110014"
+      }
+    ],
+    "factSummaryHeading": "可離線重做的題面：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：封閉區為地下二樓東側，預計下午四點到晚上七點檢修。七點只是預計完成，沒有驗收及開放通知。現已確認西側備用三格，東側不得分配。"
+      },
+      {
+        "text": "旅館卡：同一時段有四台住客車，櫃檯照值班主管核准後的分流表回覆。另有未核的合作停車場，不能先約定。"
+      },
+      {
+        "text": "物業卡：承商完工要交查核單，業主指定人核准恢復後，授權的物業文件窗口更新公告。你只備妥通知草稿。"
+      }
+    ],
+    "rubricTitle": "展開核對條件及雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌。兩個共用點加所選軌的兩點，四點都能回到便條即完成。",
+    "rubricItems": [
+      "共用：寫東側下午四點停用，晚七點預計完工。",
+      "共用：七點未驗收或公告，不保證開放。",
+      "A軌：西側三格給四台車，還差一格。",
+      "A軌：由值班主管核分流，合作場未核不承諾。",
+      "B軌：承商交查核單，驗收執行人待確認，業主指定人核准恢復。",
+      "B軌：授權物業窗口發布，現仍只能擬通知。"
+    ],
+    "taskA": {
+      "title": "A軌｜寫前台分流便條",
+      "instruction": "交代範圍及狀態，算同一時段缺幾格，寫誰確認及暫時不能承諾什麼。"
+    },
+    "sampleAnswerALabel": "A軌樣答：",
+    "sampleAnswerA": "地下二樓東側下午四點停用，晚七點是預計完工，尚無驗收與開放通知，不能承諾開放。西側確認三格，四台車還缺一格。請值班主管核分流，再由櫃檯按核定紀錄聯繫。合作場尚未確認，先留一台待安排，不向住客承諾車位。",
+    "taskB": {
+      "title": "B軌｜寫物業公告草稿",
+      "instruction": "列共同狀態、待交的文件、恢復核准人及公告更新窗口。保留草稿，說明停用與預估完工時間各代表什麼。驗收執行人未給，先留待確認。"
+    },
+    "sampleAnswerBLabel": "B軌樣答：",
+    "sampleAnswerB": "地下二樓東側下午四點停用，晚七點只是預計完工，尚無驗收及開放通知；西側三格為已確認備用。等承商交查核單，驗收執行人待確認；由業主指定人核准恢復，再由授權物業文件窗口更新公告。現在只留草稿，實際開放時點未定。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "30 天作品｜旅館交班或物業管理檔",
+    "summary": "從公開規範、報表和工具文件選公開段落。每週交一份紙面作品，須有資料日期、核准界線及別人如何重做。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "旅館營運主管",
+        "badge": "旅館營運主管",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "用觀光署月報做一頁住宿容量說明。分出可供住用數、客房住用數及住用率，並寫住用率的分子與分母。PDF 若暫時打不開，先按這三欄和統計期間起草，不以月表推當日房態。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "做一筆夜班交接。按旅館規則閱讀業態和登記，設失誤待聯繫、房務與客房三欄，各有對應角色。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "用 Oracle 房況文件做一張狀態圖。列打掃、停用及回到可售所需證據，並用三個假案例重放。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交一張複合大樓住客通知。按模板分車位、入住及客人聯繫資料，記有來源的限制與未核選項，請同學找資訊。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "社群與物業管理主管",
+        "badge": "社群與物業管理主管",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交一頁共有部分責任索引。用公寓大廈管理條例的共有和管理組織概念，各引一個可查的解釋。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交一張承商工單。依管理服務人管理辦法的維護與書面記錄，填虛擬停用範圍、期限、承商成果及驗收者。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "做一組管理角色對照。讀資格認可與管理公司登記，分公司、事務管理人員、其他專業服務三欄，寫各自可查憑證。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交會議決議追蹤頁。從條例的管理組織職掌挑不涉及實作的一項，做假決議、執行與回報，把未決和已關分列。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "給自己一個下一步",
+    "summary": "想看其他職業組合，可換一對；若已要面試，記下值勤和工單責任中最重要的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "探索工作興趣",
+        "meta": "何倫職業興趣測試 60 題",
+        "tone": "accent",
+        "title": "初步整理偏好活動",
+        "description": "先看自己偏好即時住客服務，或長期追設施維護。",
+        "purposeHint": "方向還在找時使用",
+        "ctaLabel": "開始興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核對工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "想清楚工作條件",
+        "description": "核多點、夜班和跨部門爭議的可接受度。",
+        "purposeHint": "對職業有興趣、仍想核對工作環境",
+        "ctaLabel": "開始職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "再比一對職業",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "比眼前的兩個候選",
+        "description": "改比房務主管和客務，或社區總幹事和設施管理。",
+        "purposeHint": "已有另一組候選職業",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試與探索",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "記下一個要驗證的問題",
+        "description": "記面試要看的交班表、工單或輪值規則。",
+        "purposeHint": "想留下具體面試核對點",
+        "ctaLabel": "打開探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "旅館營運主管職業檔案",
+        "href": "/zh-TW/career/jobs/lodging-managers"
+      },
+      {
+        "label": "社群與物業管理主管職業檔案",
+        "href": "/zh-TW/career/jobs/property-real-estate-and-community-association-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "飯店轉社區物業上手快嗎？",
+      "answer": "先看有無可轉移的交班、承商及客訴能力；社區還要讀共有部分、規約、費用與管理組織決定。做一份會議決議與工單追蹤作品，比只強調曾做櫃檯更能說明差異。"
+    },
+    {
+      "id": "qualification",
+      "question": "社區總幹事需要何種認可？",
+      "answer": "先查工作是否為公寓大廈管理服務及屬哪個業務類別。事務管理人員認可和管理維護公司登記各有規則；一般自聘商辦樓管的所有工作不能直接套同一結論。"
+    },
+    {
+      "id": "authority",
+      "question": "旅館經理能宣布大樓停車場恢復了嗎？",
+      "answer": "旅館先取得已核准的可用時段與區域，再更新住客通知。設備完工查核、現場驗收及場地開放核准是三個狀態，按合約核各自負責人。先取得驗收證據及開放核准，再由指定窗口公告。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "同城旅館主管和物業主管的收入如何比？",
+      "answer": "列保證月給、固定職務津貼、輪班值勤或跨點交通、營運績效，各以書面為準。核能否管房務或工單驗收、是否掌握費用責任，具名認可是否影響職級或津貼。若只值大廳或代收報修，先按支援責任核有無權管核心。拿相近年資、工作量和場域比較保證年額、值班到場、實際時數及額外獎金。"
+    },
+    {
+      "id": "workday",
+      "question": "物業是否一定比旅館早下班？",
+      "answer": "工時看館別及場域。旅館有櫃檯輪班，物業可能要配合會議、叫修或承商時段。查現場班表、夜間通知和責任範圍，可以比頭銜猜得準。"
+    },
+    {
+      "id": "transition",
+      "question": "物業和房屋仲介是一樣的工作嗎？",
+      "answer": "先看雇主把房屋交易與維護責任如何分開。管理服務追共有空間、費用、住戶需求和工單；仲介或代銷有自己的交易文件與資格。若兩者都涉及，應逐項核工作角色與授權。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年房態、工單工具或 AI 可以替主管核准嗎？",
+      "answer": "Oracle OPERA Cloud 支援房況與房務狀態，Power Query 可彙整工單及通知名冊。哪些房況已核、場地可否開放與誰通知，仍要根據實地證據、合約及核決人確認。工具可整理狀態及起草公告，但發布前要核區域、日期與責任。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "勞動部全時受僱薪資原表",
+      "links": [
+        {
+          "label": "勞動部 114 年正式報告詳細表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部 114 年正式報告詳細表 11",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=114"
+        },
+        {
+          "label": "勞動部 114 年正式報告詳細表 14",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=132"
+        },
+        {
+          "label": "勞動部表 16｜建築物及綠化服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=155",
+          "note": "受僱於另一行業的中階主管背景。"
+        },
+        {
+          "label": "勞動部表 14｜不動產經營及相關服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=133",
+          "note": "較窄行業的中階主管列。"
+        }
+      ]
+    },
+    {
+      "id": "lodging",
+      "title": "旅館營業、分工及營運資料",
+      "links": [
+        {
+          "label": "旅館業管理規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0110014"
+        },
+        {
+          "label": "觀光署旅館業登記說明",
+          "href": "https://admin.taiwan.net.tw/BusinessInfo/Articles?a=251"
+        },
+        {
+          "label": "觀光署觀光旅館營運月報",
+          "href": "https://admin.taiwan.net.tw/fapi/AttFile?id=43064&type=AttFile"
+        },
+        {
+          "label": "理想大地｜大廳櫃檯員徵才樣本",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=MTEyMDMyN%2BeQhuaDs%2BWWruS4gOW%2BteaJjS5wZGY%3D&u=LzAwMS9VcGxvYWQvMzA4L3JlbGZpbGUvOTE1Mi8xNTQ4OTUvNGE3NjY5NGEtODNiOS00MGQxLWJkNzAtMGVmYjQ1MGE1MGRiLnBkZg%3D%3D#page=1"
+        },
+        {
+          "label": "JR 東日本大飯店台北｜客務主任徵才樣本",
+          "href": "https://www.104.com.tw/company/1a2x6blaq9?page=1"
+        }
+      ]
+    },
+    {
+      "id": "property",
+      "title": "公寓大廈法規與認可",
+      "links": [
+        {
+          "label": "公寓大廈管理條例",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070118"
+        },
+        {
+          "label": "公寓大廈管理服務人管理辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070132"
+        },
+        {
+          "label": "國土署公寓大廈管理服務人管理辦法",
+          "href": "https://www.nlma.gov.tw/ch/legislation/regsearch/182"
+        },
+        {
+          "label": "福爾摩沙物業｜太平區社區經理徵才樣本",
+          "href": "https://www.104.com.tw/company/1a2x6bk6t1",
+          "note": "高中以上、兩年以上經驗，並列事務管理與防火管理證明。"
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "title": "管理工具原廠文件",
+      "links": [
+        {
+          "label": "Oracle OPERA Cloud 房間管理文件",
+          "href": "https://docs.oracle.com/en/industries/hospitality/opera-cloud/25.2/ocsuh/c_housekeeping_room_management.htm"
+        },
+        {
+          "label": "Microsoft Power Query 文件",
+          "href": "https://learn.microsoft.com/zh-tw/power-query/power-query-what-is-power-query"
+        }
+      ]
+    }
+  ]
+}

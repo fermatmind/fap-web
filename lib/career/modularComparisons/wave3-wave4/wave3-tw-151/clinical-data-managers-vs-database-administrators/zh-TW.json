@@ -1,0 +1,601 @@
+{
+  "pairId": "clinical-data-managers-vs-database-administrators",
+  "locale": "zh-TW",
+  "title": "臨床試驗資料管理師 vs 資料庫管理師：資料摘要未核，備份又只讀得舊版，你想解哪一道關？",
+  "description": "用同一份合成交件包，對照臺灣臨床試驗資料管理師與資料庫管理師的欄位凍結、讀回驗收、任用與薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "一個研究交件包的資料摘要有十二列、兩張查詢未回，維運端只驗過十列的舊版備份。臨床試驗資料管理師要核欄位、來源與可否凍結；資料庫管理師要核備份版本、可讀回及使用權責。想把研究資料整理到下一組能使用，先看資料管理。想讓系統在變更或中斷後能由別人驗收，先看資料庫管理。把兩份工作放在同一研究機構也不會合成同一項核可。",
+    "roleA": {
+      "badgeTitle": "臨床試驗資料管理師",
+      "riasecLabel": "何倫 CIE",
+      "aliases": "臨床資料管理師、臨床試驗資料管理、試驗資料品質人員。研究助理有時會承接部分工作。",
+      "keywords": "CRF、資料字典、查詢單、版本鎖定"
+    },
+    "roleB": {
+      "badgeTitle": "資料庫管理師",
+      "riasecLabel": "何倫 CIE",
+      "aliases": "資料庫管理師、DBA、資料庫維運工程師。須查是系統管理、開發或值班支援。",
+      "keywords": "備份、快照、讀回驗收、存取權限"
+    },
+    "interviewBoundaryTitle": "請雇主指出哪一張檢查表由誰交",
+    "interviewBoundaryQuestions": [
+      "研究的查詢修訂、資料字典、版本鎖定和交下游，哪些由新人負責，誰核？",
+      "還原測試的驗收對象和時間由誰定，異常時誰核開放，新人是否只轉工單？"
+    ],
+    "riasecBoundaryNote": "兩職的何倫同為 CIE，資料條理和研究興趣有交會。法規責任、技術及每天的工作材料仍有差異。"
+  },
+  "topology": {
+    "title": "同一個交件時點，分兩種核可",
+    "summary": "資料端把個案報告表（CRF）、來源和查詢整理成核准版本；維運端把同版本快照是否讀得回及環境權限交審核。形式相似但責任不同。",
+    "ariaLabel": "研究資料和維運附件分流至各自的負責人。",
+    "leftZoneTitle": "資料軌｜摘要、欄位和鎖定",
+    "leftSteps": [
+      {
+        "title": "收截止版",
+        "detail": "記資料字典、摘要版、來源日期和允許用途，確認組別與院所要求。"
+      },
+      {
+        "title": "追差異及未回查詢",
+        "detail": "將變更、新增列、欠缺與待核分開，不替原始來源猜測。"
+      },
+      {
+        "title": "交鎖定證據",
+        "detail": "附留存版本、查詢清單、未完成原因，資料負責人依計畫核可。"
+      }
+    ],
+    "centerZoneTitle": "研究交件包的兩份附件",
+    "upperBridge": {
+      "title": "先核讀到的版本",
+      "line1": "資料摘要可讀並不代表已核。",
+      "line2": "備份讀回需要指定版及驗收。"
+    },
+    "lowerBridge": {
+      "title": "核准人不同",
+      "line1": "研究資料負責人核交件。",
+      "line2": "維運主管核讀回及系統狀態。"
+    },
+    "rightZoneTitle": "維運軌｜隔離讀回與版本",
+    "rightSteps": [
+      {
+        "title": "辨認備份對象",
+        "detail": "備份紀錄留版本、時點、是否隔離及和原系統的關係。紙面只看欄位。"
+      },
+      {
+        "title": "核讀回範圍",
+        "detail": "指定版本有無讀回、可核查的列、缺失及驗收時間。與研究內容核定分欄。"
+      },
+      {
+        "title": "交權責與恢復狀態",
+        "detail": "由維運主管依規核系統，若使用者要改版或開放，確認其責任及權限。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "同樣要守資料完整性，最後交的證據不同",
+    "summary": "兩職都可能碰到資料表及權限。從第一手資料、例外和交付責任確認每天工作，而非只猜職缺頭銜。",
+    "roleAColumn": "臨床試驗資料管理師",
+    "roleBColumn": "資料庫管理師",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "核心交付",
+        "roleA": "資料字典、欄位檢查、查詢處理及版本鎖定記錄。以專案的收件、原始資料與核准摘要可追溯為準。",
+        "roleB": "資料庫可用性、維運變更紀錄、權限稽核、備份及復原證據。每次交付要能重讀環境、資料版本和可接受狀態。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "工作場域",
+        "roleA": "試驗機構、研究團隊、臨床試驗委託服務公司或研發單位。與場站、委託者及統計或資料平台協調。",
+        "roleB": "資訊服務、醫院 IT 或其他資訊團隊。資料庫可能支援多個服務，實際責任要問是否包含輪值與第三方回報。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一線工具",
+        "roleA": "電子 CRF、欄位規則、資料字典、查詢單及稽核軌跡。資料核對依人員授權及既定平台。",
+        "roleB": "資料庫管理工具、變更工單、備份清冊、監控和讀回驗收表。用既有規格、版本及時間核結果。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "真實環境與代價",
+        "roleA": "若不同場站提交節奏不一致，截止前要多輪追問。也要接受有些資料暫不能釋出，照計畫留缺口。",
+        "roleB": "若需夜間變更或值班，事故需和業務驗收人及資訊團隊溝通，不能僅看備份系統顯示成功。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "最後審查",
+        "roleA": "資料管理人員可整理並提鎖定。研究資料負責人依計畫及分工核定；主持人與試驗委託者的法定任務不由職名轉移。",
+        "roleB": "DBA 依授權辦維運、留測試和影響紀錄。系統驗收與服務開放依組織分工，無權自行決定研究資料可提供。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "訓練及任用",
+        "roleA": "從資料、統計、臨床研究或相關學歷入門可問實際工作。院方研究助理公示可見 CRF 工作的一部分，不代表所有職缺。",
+        "roleB": "從資料庫、系統維運、備份及權限管理入門。雇主指定的平台、證明及值班學習另核，原廠文件不是人事規則。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "時間點",
+        "roleA": "收件、查詢、資料凍結與統計交付有各自截止；每次切資料要核日期、版本和允用目的。",
+        "roleB": "備份完成、讀回開始、業務驗收與服務恢復是不同時間點。班表應反映所有有人負責的時段。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "相鄰工作",
+        "roleA": "有些職位轉資料品質、研究系統或臨床資料規格，確認有無參與字典和鎖定決定。",
+        "roleB": "可往雲端資料架構、平台維運或治理，也可能專注資料庫效能。核准和業務驗收經驗比工具清單更能說明責任。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "舊版驗收完成，新版摘要還不能交",
+    "summary": "同一 Q7 交件包有研究摘要與維運驗收兩張附件。前者待查，後者只透過既有驗收讀回紀錄證明舊版。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "十六時資料摘要為 V3 十二列、兩查詢未回。維運端 V2 十列於十五時五十分讀回成功，沒有 V3 讀回證據。",
+    "triggerCaveat": "兩份附件只在各自授權範圍內用。摘要列數差異的來源及最終核可均未給；不自行補改。",
+    "rows": [
+      {
+        "stage": "資料交件",
+        "roleLabel": "臨床試驗資料管理師",
+        "tone": "roleA",
+        "verifiedFacts": "V3 十二列有來源摘要。",
+        "openGaps": "兩張查詢未回，最終未核。",
+        "actionAndApproval": "保留原件和查詢，記未鎖定，請資料負責人核後才交。"
+      },
+      {
+        "stage": "維運交件",
+        "roleLabel": "資料庫管理師",
+        "tone": "roleB",
+        "verifiedFacts": "V2 十列讀回成功，有時點。",
+        "openGaps": "V3 讀回狀態未知。",
+        "actionAndApproval": "保留 V2 證據，補需查的新版測試，請維運主管核。"
+      },
+      {
+        "stage": "交付整理",
+        "roleLabel": "兩軌負責人",
+        "tone": "roleB",
+        "verifiedFacts": "可查附件及授權窗口。",
+        "openGaps": "資料釋出、已讀回和是否開放各待確認。",
+        "actionAndApproval": "各上報自己核可狀態，只交適用授權範圍，寫下回覆時點。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交件驗收的最低證據",
+    "recoveryAcceptanceCriteria": "版次、列數、待查、責任和時間都能由原件回讀。摘要有效和系統可用分列，無核可就保持待查。",
+    "defenseLayerNote": "紙面例未使用真實病例、試驗內容或系統，也無檢測和存取的演練。"
+  },
+  "payAndCerts": {
+    "title": "薪資和責任｜先把研究聘用與資訊維運放回產業",
+    "summary": "可以讀資訊寬組作維運背景。臨床試驗資料管理師未提供可核單列，受僱方式和責任要另外比較。",
+    "salaryHeading": "資訊及通訊專業寬組與研究職資料缺口",
+    "salaryBody": "勞動部 114 年調查表 3 工業及服務業全體「資訊及通訊專業人員（含系統分析、程式設計、資料庫及網路專業人員）」114 年 7 月經常性薪資新臺幣 75,442 元，113 年全年薪資所得 121.3 萬元。表 12 資訊服務業同組是 104,790 元、150.2 萬元，表 18 醫療保健及社會工作服務業總計為 57,750 元、82.8 萬元。月欄為 114 年 7 月底在職，年欄為 113 年全年均在職，皆全時受僱。排除政府機關、小學以上公私立學校、自營、兼職等；學校直接聘用、政府資訊職及臨時顧問另查。DBA 只是寬組的一部分，表中也沒有臨床試驗資料管理師單列，不可用數值估兩職薪差。\n\n研究資料職可按學位、聘期、里程碑或合約核給付。資料庫管理看系統責任、值班和可能的夜間支援，待命與實際出勤要分別問。維運代班成本、受訓時間及研究補件都可能不寫在月薪數字旁。\n\n同城同類雇用比較，先列固定給付與保證月數，條件獎金另欄，再按加班、值班、通勤和任務收尾折算。職級要看是否承擔查詢、版本核對或恢復驗收，而非只看有無研究或資料庫的職稱。",
+    "certs": [
+      {
+        "name": "臨床試驗資料職的任用與責任",
+        "officialScope": "試驗準則、適用的研究法規及各案分工決定資料可用和可交。院例可見 CRF、資料核對與統計協作。",
+        "workplaceBoundary": "資料管理職名不代替主持人、試驗委託者、醫師或倫理審查責任，權限及訓練按案。",
+        "verificationTips": "問要做建置、品質策略或查詢執行，誰授權及核鎖定。",
+        "officialLinks": [
+          {
+            "label": "藥品優良臨床試驗作業準則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030056"
+          },
+          {
+            "label": "人體研究法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020176"
+          },
+          {
+            "label": "臺大醫院統計諮詢工作流程",
+            "href": "https://www.ntuh.gov.tw/LARD-IMD/Fpage.action?fid=7835&muid=7324"
+          }
+        ]
+      },
+      {
+        "name": "資料庫維運的訓練與驗收",
+        "officialScope": "臺大歷史雇主職務列備份、復原等。原廠文件提供工具定義，雇主再定技能與證明。",
+        "workplaceBoundary": "資料庫權限不能代替研究資料授權，按組織核准處理系統，責任紀錄依機構。",
+        "verificationTips": "問產品、備份驗收及輪值影響到何職級，何時可以獨立交可驗的結果。",
+        "officialLinks": [
+          {
+            "label": "PostgreSQL 19 備份與還原",
+            "href": "https://www.postgresql.org/docs/19/backup.html"
+          },
+          {
+            "label": "資安署 115 年稽核原文",
+            "href": "https://moda.gov.tw/ACS/press/news/press/21692"
+          },
+          {
+            "label": "臺大職涯資料庫管理職公告",
+            "href": "https://career.ntu.edu.tw/board/download/sn/1042#page=9"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "用一份有日期的聘書來問",
+    "interviewChecklistQuestions": [
+      {
+        "label": "固定收入",
+        "question": "保證月數、本薪、合約及可變給付如何拆？"
+      },
+      {
+        "label": "責任定級",
+        "question": "資料鎖定或復原驗收會被認列多少？誰調級？"
+      },
+      {
+        "label": "工時",
+        "question": "待命、補件、跨站協作、交通如何計？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "桌面作品",
+    "title": "四週交出資料核備或讀回備忘",
+    "summary": "兩軌用公開定義和 Q7 離線題卡，四週都可手寫完成。沒有真實系統、受試資料或服務操作。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "摘要欄位與查詢檔",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "依政府開放資料品質指引表 8 的字典與空值，抄題卡 V3、十二列和雙查詢。交原始欄、版本及未核欄。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用題卡兩張查詢均未回做截止清單，列日期、待誰回和目前可用範圍。缺內容保持未知。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "合成補件「一張已收回，仍未核」；記舊新版本與查詢狀態，不把回覆當成核可。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "用前三週證據寫不超過一頁的凍結備忘，旁人可查十二列及待簽核範圍，保留原件。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "版本與讀回驗收檔",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀 PostgreSQL 第 25 章的備份分類。用題卡 V2、V3 與兩時點寫紙面驗收欄，不在系統做任何操作。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "從同一題卡抄 V2 十列、時間與 V3 空欄，做版本和驗收矩陣。列哪一版已有讀回成功證據、哪一版仍待維運主管驗收；缺值保留。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "合成回覆「V3 驗收排程未定」。標任務、可追版本及維運主管待核，不把排程寫成通過。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "用前三週紙表做交班摘要，包含兩版、原驗收、未知、責任和下一次查證。請同伴逐欄回讀。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "用哪一份作業來準備面談",
+    "summary": "先分責任、成果及條件，再看日常哪種問題願意多追一輪。",
+    "skillsHeading": "技能｜我會把哪類資料整理到可交",
+    "skillsOptions": [
+      {
+        "id": "data",
+        "track": "roleA",
+        "label": "追欄位與來源",
+        "summary": "同一欄可能有規格變更及未知，應清楚列出。",
+        "interviewQuestions": [
+          "會讀資料字典與收件記錄嗎？"
+        ]
+      },
+      {
+        "id": "query",
+        "track": "roleA",
+        "label": "維護未回查詢",
+        "summary": "知會負責人但不替他填結論。",
+        "interviewQuestions": [
+          "新人是否能參與結案與版本核對？"
+        ]
+      },
+      {
+        "id": "backup",
+        "track": "roleB",
+        "label": "對兩版讀回證據",
+        "summary": "有日期、版本、結果和未知能回到原件。",
+        "interviewQuestions": [
+          "職缺由誰核真正可用？"
+        ]
+      },
+      {
+        "id": "limits",
+        "track": "roleB",
+        "label": "維護系統權限",
+        "summary": "能說明哪次復原或資料交付不在自己的核可內。",
+        "interviewQuestions": [
+          "異常工單有沒有業務驗收人？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜一週願意承擔的工作",
+    "conditionsOptions": [
+      {
+        "id": "sites",
+        "track": "roleA",
+        "label": "多方收件",
+        "summary": "需要和來源或專門團隊追釋出條件。",
+        "interviewQuestions": [
+          "場站分工及結案期限如何排？"
+        ]
+      },
+      {
+        "id": "freeze",
+        "track": "roleA",
+        "label": "延後交付",
+        "summary": "資料未齊時可照證據暫緩並讓人知道為什麼。",
+        "interviewQuestions": [
+          "試驗末期是否有調度和覆核支持？"
+        ]
+      },
+      {
+        "id": "rotation",
+        "track": "roleB",
+        "label": "輪值與變更期",
+        "summary": "要問待命和夜間可取得的組織支援。",
+        "interviewQuestions": [
+          "值班次數和加班如何落書面？"
+        ]
+      },
+      {
+        "id": "test",
+        "track": "roleB",
+        "label": "反覆查驗",
+        "summary": "成功訊息和可由業務用是兩種證據。",
+        "interviewQuestions": [
+          "還原測試和業務驗收各有時段嗎？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請雇主用可分享的交班單解釋新手職責。",
+      "其他人未回覆時，誰核能否交下一組？"
+    ],
+    "crossTrackNote": "若想跨兩軌，可查研究系統的資料治理或技術維運職缺，但把用戶資料授權和維運能力分開。",
+    "offlinePrintHint": "把題卡的兩個核准人各圈一次。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜交一張凍結卡或讀回卡",
+    "summary": "任選一軌。使用同一 Q7 合成交件包的獨立紙面附件。各看獲准欄，寫下一班可重核的重要證據。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "政府開放資料品質指引表 8",
+        "href": "https://data.gov.tw/about/doc?chapter=65&doc=12"
+      },
+      {
+        "label": "PostgreSQL 19 備份與還原",
+        "href": "https://www.postgresql.org/docs/19/backup.html"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "政府資料品質表有字典與缺值欄；PostgreSQL 文件區分備份和還原。這是合成紙卡。\n\n截止十六時。資料附件 V3 十二列，兩張查詢未回且未核；維運附件 V2 十列，十五時五十分讀回成功。沒有 V3 讀回紀錄，列數差異原因未知。\n\n各軌只讀自己的附件。研究資料負責人核交件，維運主管核系統驗收；未核不變更狀態。",
+    "taskA": {
+      "title": "資料軌｜交凍結便條",
+      "instruction": "寫版本、列數、截止、未回及未知，說誰核可和目前能否交。"
+    },
+    "taskB": {
+      "title": "維運軌｜交讀回便條",
+      "instruction": "寫哪版何時通過、哪版沒有證據、誰核下一步與目前能否改狀態。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：標 Q7 十六時、留原件並只用獲准附件。",
+      "共用：不猜原因，未核不改狀態。",
+      "A軌：V3 十二列、兩查詢未回，先不鎖定或交付。",
+      "A軌：研究資料負責人核可。",
+      "B軌：V2 十列十五時五十分讀回，V3 沒有驗收紀錄。",
+      "B軌：維運主管核驗收，不以舊版替新版。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "Q7 在十六時截止。我只讀獲准的資料附件，保留 V3 十二列和兩張未回的查詢，不補猜差異原因。研究資料負責人未核，現階段不提已鎖定或正式交付。把原摘要、版本、時間及兩張查詢索引交該負責人，並記待補及負責人後續書面回覆狀態。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "Q7 十六時截止，我依授權留維運附件。V2 十列於十五時五十分讀回成功，V3 無讀回紀錄。不能用舊版驗收替代新版，不猜差異原因。先記不得改狀態與預計查證，交維運主管確認新版可驗收的範圍、回覆人及時間，再核其他範圍與後續交班狀態。"
+  },
+  "tools": {
+    "title": "把一次紙面交件轉成職涯問題",
+    "summary": "按職缺的資料、權限和輪值選下一步。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "看資料工作興趣",
+        "description": "用六向興趣比較整理、研究與維運。",
+        "purposeHint": "選方向。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核工作環境",
+        "description": "看試驗週期和待命是否相合。",
+        "purposeHint": "比較工作方式。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "再比一組職缺",
+        "description": "加入研究助理或資料工程，看責任。",
+        "purposeHint": "已有候選。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "寫一個交接問題",
+        "description": "記誰核凍結和誰核恢復。",
+        "purposeHint": "準備面試。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "臨床試驗資料管理師職業檔案",
+        "href": "/zh-TW/career/jobs/clinical-data-managers"
+      },
+      {
+        "label": "資料庫管理師職業檔案",
+        "href": "/zh-TW/career/jobs/database-administrators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "資料表可以開啟，研究摘要就是核可了嗎？",
+      "answer": "可讀只說明特定版本的檔案或系統結果。研究端還須按流程看資料字典、待回查詢及授權，兩種核可有各自負責人。"
+    },
+    {
+      "id": "faq-2",
+      "question": "醫院資料管理人員等於資料庫管理師嗎？",
+      "answer": "有些團隊會協作或兼任。看交付是查詢、欄位、資料釋出，或環境權限、效能和復原，並向雇主確認輪值。"
+    },
+    {
+      "id": "faq-3",
+      "question": "沒有醫療背景能不能做資料職？",
+      "answer": "雇主依職務要求。資料規格、品質和程式經驗可以是入口，臨床試驗專案額外看訓練、授權與職責，不把資料職視為臨床資格。"
+    },
+    {
+      "id": "faq-4",
+      "question": "兩份聘書怎麼核對錢、職級和工作份量？",
+      "answer": "先分保底本薪、保證月數、固定津貼及浮動獎金。問查詢結案、資料鎖定、待命與恢復驗收如何定級、誠實反映調薪條件。拿去識別交件範例辨只匯出或轉派工單，還是要核版本和結果。最後用同城同雇用型態的正常、待命、加班與交通有效工時比較。"
+    },
+    {
+      "id": "faq-5",
+      "question": "研究資料可請同事帶回家測嗎？",
+      "answer": "須依適用研究程序、機構核可的資料種類、工具及用途。面試與作品可使用本頁合成欄位，避免使用任何個案或研究內容。"
+    },
+    {
+      "id": "faq-6",
+      "question": "2026 年 AI 能做哪些維運或資料檢查？",
+      "answer": "在允許的合成或經核准資料上，可協助文件版型、欄位摘要和比對格式。資料管理師核原來源、查詢與授權；DBA 核版次、讀回證據及系統責任。未知欄與核可狀態不能由工具推測。"
+    },
+    {
+      "id": "faq-7",
+      "question": "要怎麼分辦值班與研究月底的工作？",
+      "answer": "帶當前職缺問待命回應、急件優先、資料截止和是否有同事覆核。研究或資料庫都可能需跨人交接，按公司實際班表、計畫需求和正式承諾核對。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "臺灣薪資全體與產業",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查定義",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部完整報告表 3 資通及心理職類",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=31"
+        },
+        {
+          "label": "勞動部完整報告表 12 資訊服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=122"
+        },
+        {
+          "label": "勞動部完整報告表 18 醫療及社會工作",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=164"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "title": "臺灣臨床試驗流程與角色",
+      "links": [
+        {
+          "label": "藥品優良臨床試驗作業準則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030056"
+        },
+        {
+          "label": "人體研究法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020176"
+        },
+        {
+          "label": "臺大醫院統計諮詢工作流程",
+          "href": "https://www.ntuh.gov.tw/LARD-IMD/Fpage.action?fid=7835&muid=7324"
+        },
+        {
+          "label": "臺中榮總臨床試驗中心分工",
+          "href": "https://ctc.vghtc.gov.tw/Front/Introduction/Introduction1/Page.aspx?id=uiHdRYIUPjE%3D"
+        },
+        {
+          "label": "臺大醫院臨床試驗研究助理公告",
+          "href": "https://www.ntuh.gov.tw/ckfinder_file/ntuh/files/20260211%E5%85%A7%E5%A4%96%E7%A7%91%E5%8A%A0%E8%AD%B7%E7%97%85%E6%88%BF_%E8%87%A8%E5%BA%8A%E8%A9%A6%E9%A9%97%E7%A0%94%E7%A9%B6%E5%8A%A9%E7%90%86.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "公開字典、備份與驗收證據",
+      "links": [
+        {
+          "label": "政府開放資料品質指引表 8",
+          "href": "https://data.gov.tw/about/doc?chapter=65&doc=12"
+        },
+        {
+          "label": "PostgreSQL 19 備份與還原",
+          "href": "https://www.postgresql.org/docs/19/backup.html"
+        },
+        {
+          "label": "資安署 115 年稽核原文",
+          "href": "https://moda.gov.tw/ACS/press/news/press/21692"
+        },
+        {
+          "label": "臺大職涯資料庫管理職公告",
+          "href": "https://career.ntu.edu.tw/board/download/sn/1042#page=9"
+        }
+      ]
+    }
+  ]
+}

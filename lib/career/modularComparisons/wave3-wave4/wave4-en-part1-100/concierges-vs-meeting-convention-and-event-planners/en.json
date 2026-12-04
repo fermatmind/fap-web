@@ -1,0 +1,589 @@
+{
+  "pairId": "concierges-vs-meeting-convention-and-event-planners",
+  "locale": "en",
+  "title": "Concierges vs. Meeting, Convention and Event Planners: Serve a Guest or Coordinate the Whole Event?",
+  "shortTitle": "Concierges vs. Event Planners",
+  "description": "Compare US guest service and event planning duties, pay, preparation and decision rights.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A hotel guest attending a 60-person forum asks about real-time captioning. The concierge can listen to the request and prepare a careful handoff; an event planner must also reconcile the room count, equipment and vendor approvals. A room's stated capacity does not establish its accessibility or confirm that a captioner is available. The strongest first step is to separate a person's request from what the event team has actually verified.\n\nConcierges coordinate individual services, information and local arrangements for guests or residents. Meeting, convention and event planners coordinate event requirements across venues, budgets, vendors and schedules. Both communicate with people and solve changing problems, but the scope of the work product and who can approve it often differ. An employer's actual job description determines the boundary.\n\nO*NET lists Holland SEC for concierges and Holland ECS for meeting, convention and event planners. These occupational interest patterns describe activities associated with roles. They are not measures of aptitude, personal worth or eligibility. Use them to ask which tasks you want to practice, not to rule out a career.\n",
+    "roleA": {
+      "badgeTitle": "Concierge",
+      "riasecLabel": "Holland SEC",
+      "aliases": "Hotel concierge, guest services concierge",
+      "keywords": "Guest, information, local arrangements"
+    },
+    "roleB": {
+      "badgeTitle": "Event planner",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Meeting planner, convention planner, event coordinator",
+      "keywords": "Venue, vendors, schedule, budget"
+    },
+    "interviewBoundaryTitle": "Who makes the decision?",
+    "interviewBoundaryQuestions": [
+      "Who confirms guest-service details?",
+      "Who approves event changes and vendor costs?"
+    ],
+    "riasecBoundaryNote": "Interest patterns describe work activities, not ability or eligibility."
+  },
+  "topology": {
+    "title": "A forum request crosses roles",
+    "summary": "A guest request and an event plan require different evidence.",
+    "ariaLabel": "Guest service and event planning handoff",
+    "leftZoneTitle": "Guest service",
+    "leftSteps": [
+      {
+        "title": "Listen",
+        "detail": "Record the requested support."
+      },
+      {
+        "title": "Clarify",
+        "detail": "Respectfully ask about preferences."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Identify what remains unconfirmed."
+      }
+    ],
+    "centerZoneTitle": "Shared facts",
+    "upperBridge": {
+      "title": "Capacity",
+      "line1": "Compare 70 and 50 with 60 expected.",
+      "line2": "Accessibility is unknown."
+    },
+    "lowerBridge": {
+      "title": "Approval",
+      "line1": "A draft is not a booking.",
+      "line2": "Verify vendors before an authorized decision."
+    },
+    "rightZoneTitle": "Event planning",
+    "rightSteps": [
+      {
+        "title": "Compare",
+        "detail": "Calculate both capacity differences."
+      },
+      {
+        "title": "Verify",
+        "detail": "Propose venue and vendor checks."
+      },
+      {
+        "title": "Approve",
+        "detail": "Identify the decision maker and next step."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "Some concierges arrange group activities, and some planners spend much of an event speaking with individual guests. Ask what decisions the job can make and whether responsibility ends with a handoff or continues through the event.",
+    "roleAColumn": "Concierge",
+    "roleBColumn": "Event planner",
+    "expandButtonLabel": "Show 3 more rows: Work cost, Preparation, Boundary",
+    "collapseButtonLabel": "Hide 3 rows: Work cost, Preparation, Boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main purpose",
+        "roleA": "Help individuals obtain information and arrange services.",
+        "roleB": "Coordinate an event's requirements, schedule, suppliers and budget.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Work product",
+        "roleA": "A guest itinerary, verified service detail or handoff.",
+        "roleB": "A venue plan, run of show, vendor brief or event budget.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Guest request, provider availability and actual confirmation.",
+        "roleB": "Attendance estimate, venue capacity, contracts and equipment requirements.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Guest-service systems, directories, calendars and messaging.",
+        "roleB": "Event timelines, spreadsheets, floor plans, contracts and vendor records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Guests, local providers, front desk and property teams.",
+        "roleB": "Clients, venue staff, suppliers, presenters and attendees.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Interruptions, variable requests, shifts and busy arrivals.",
+        "roleB": "Deadline pressure, changing counts, event-day troubleshooting and travel.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "Guest service, local knowledge and workplace training.",
+        "roleB": "BLS says a bachelor’s degree is typical; related planning experience may help.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A request is not a confirmed provider arrangement.",
+        "roleB": "A capacity calculation does not establish access or approve a vendor.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A forum and a communication request",
+    "summary": "A simulated forum expects 60 attendees. Room A has a stated capacity of 70, giving 10 nominal spare places against the estimate. Room B is stated to hold 50, a shortfall of 10. One attendee asks for real-time captioning. The actual attendance, room availability and accessibility, equipment, vendor confirmation and person's other preferences are unknown. The calculations say nothing about whether either room is accessible or whether a particular service will work.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "DOJ's effective communication guidance explains that covered entities may use aids and services such as real-time captioning, depending on the circumstances. The rules and selection process differ for different covered entities. Respecting a person's stated preference is important; this paper scenario does not establish a blanket right to a particular method or decide the obligations of a real organizer.",
+    "triggerCaveat": "Stated room capacity is not a finding about access or an available service.",
+    "rows": [
+      {
+        "stage": "Guest request",
+        "roleLabel": "Concierge",
+        "tone": "roleA",
+        "verifiedFacts": "In the mock case one attendee asks about real-time captioning.",
+        "openGaps": "Vendor confirmation and other preferences are unknown.",
+        "actionAndApproval": "Draft a respectful question and handoff."
+      },
+      {
+        "stage": "Event plan",
+        "roleLabel": "Event planner",
+        "tone": "roleB",
+        "verifiedFacts": "Against 60 expected, room A has 10 nominal spare places and B is 10 short.",
+        "openGaps": "Room access, equipment and actual attendance are unknown.",
+        "actionAndApproval": "Propose verification and an approval sequence on paper."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Separate a request, estimate and confirmation",
+    "recoveryAcceptanceCriteria": "Both notes cite role tasks and DOJ guidance, identify gaps and authorize no real event activity.",
+    "defenseLayerNote": "A concierge can draft a respectful question and propose a handoff to the designated planner without promising a room or captioning. A planner can draft an approval and verification sequence for venue and supplier details. Lead Morgan Lee approves paper drafts; each writer corrects their own work. No event change, reservation, communication, disclosure or service is authorized in this exercise."
+  },
+  "payAndCerts": {
+    "title": "Pay and preparation",
+    "summary": "Compare employee wages and the actual job responsibilities.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $31,620, $35,660, $38,950, $47,350 and $57,570 for concierges. For meeting, convention and event planners the corresponding figures were $36,830, $46,970, $61,160, $78,790 and $101,700. The planner median was $22,210 higher, but the concierge 90th percentile exceeded the planner 25th percentile. These distributions overlap and cannot predict a particular offer.\n\nOEWS describes employee wages, includes tips in its wage concept and excludes self-employed earnings, overtime pay and employer-provided benefits. Guest-service compensation may include variable gratuities; event jobs may have salary, travel reimbursement or event-related hours that vary by employer. Independent planners must separately account for business expenses and revenue. Ask whether travel, setup and event-day time are paid.\n\nCompare guaranteed local annual base pay using the stated rate and scheduled hours. List benefits, commuting, travel, required equipment and paid training separately, and treat tips, bonuses and overtime as scenarios rather than guaranteed income. Include education or course costs, borrowing and the time required to reach a desired role. Ask how experience, client responsibility and project ownership affect the employer's grade and raises. For a five-year illustration, one paid route at $40,000 each year with $4,000 net course cost yields $196,000 gross wages less course cost. Another route with one unpaid study year, four years at $55,000 and $15,000 net tuition yields $205,000 on the same limited basis. Both examples exclude taxes, benefits and borrowing costs; add those separately, and replace assumptions with actual offers. Paid training changes cash flow during preparation; a loan may add interest even if tuition is partly offset by grants.",
+    "certs": [
+      {
+        "name": "Concierge preparation",
+        "officialScope": "Concierges often learn local resources, guest communication and employer procedures through job training and related service experience. Ask who can confirm a provider's availability, what directory is maintained and what support a new employee receives. A hospitality course may help build knowledge; it does not itself authorize a reservation or verify a provider's accessibility information.",
+        "workplaceBoundary": "A certificate does not confirm a vendor service.",
+        "verificationTips": "Ask which skills and training the employer requires.",
+        "officialLinks": [
+          {
+            "label": "O*NET concierge",
+            "href": "https://www.onetonline.org/link/details/39-6012.00"
+          }
+        ]
+      },
+      {
+        "name": "Event planner preparation",
+        "officialScope": "BLS says event planners typically need a bachelor’s degree and that related planning experience may help; this occupational pattern is not a universal statutory requirement for every job. BLS describes available professional certifications as voluntary, not occupational licenses. Compare degree tuition and the time before paid planning work with concierge on-the-job training and the particular offer. Useful practice includes building a timeline, reading a contract, estimating attendance and tracking supplier decisions. Ask whether the role has authority over budgets or merely prepares recommendations, and whether a supervisor will review early event plans. A professional credential is not the same thing as event-specific approval.",
+        "workplaceBoundary": "Credentials do not confer authority to book an event.",
+        "verificationTips": "Ask about supervised budgets and vendor coordination.",
+        "officialLinks": [
+          {
+            "label": "O*NET event planner",
+            "href": "https://www.onetonline.org/link/details/13-1121.00"
+          }
+        ]
+      },
+      {
+        "name": "California and New York public accommodations",
+        "officialScope": "California’s Civil Rights Department describes disability access and reasonable accommodation in business establishments. New York Human Rights Law section 296 addresses discrimination and reasonable modifications in places of public accommodation. These are examples of rules relevant to organizations and services, not universal personal occupational licenses for either title. Actual coverage, contracts and local requirements must be checked for the event and entity involved.",
+        "workplaceBoundary": "These sources concern public accommodations, not universal personal licenses.",
+        "verificationTips": "Verify the event, entity and current rules.",
+        "officialLinks": [
+          {
+            "label": "California CRD business access",
+            "href": "https://calcivilrights.ca.gov/Unruh/"
+          },
+          {
+            "label": "New York Human Rights Law",
+            "href": "https://www.nysenate.gov/legislation/laws/EXC/296"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the work",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Guest",
+        "question": "Who confirms a requested service?"
+      },
+      {
+        "label": "Events",
+        "question": "Who approves vendor costs and venue changes?"
+      },
+      {
+        "label": "Pay",
+        "question": "How are travel and event-day hours paid?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore guest service and event planning",
+    "summary": "Map tasks, make a simulated itinerary or timeline, record a federal source boundary and prepare state-source employer questions.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Concierge",
+        "badge": "Guest service",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET concierge tasks (https://www.onetonline.org/link/details/39-6012.00). Map three concierge tasks to inputs, outputs and an uncertainty for each. Use simulated information and do not contact guests or vendors."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read O*NET concierge tasks (https://www.onetonline.org/link/details/39-6012.00). Create a simulated local itinerary with three provider facts marked unverified. Use simulated information and do not contact guests or vendors."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read DOJ effective communication (https://www.ada.gov/resources/effective-communication/). Create a source card naming two communication aids and one selection consideration, without judging a real event. Use simulated information and do not contact guests or vendors."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California CRD business access (https://calcivilrights.ca.gov/Unruh/). Write three employer questions about guest requests and escalation, citing the source. Use simulated information and do not contact guests or vendors."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Event planner",
+        "badge": "Event operations",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET event planner tasks (https://www.onetonline.org/link/details/13-1121.00). Map three planning tasks to inputs, outputs and an uncertainty for each. Use simulated information and do not contact guests or vendors."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read O*NET event planner tasks (https://www.onetonline.org/link/details/13-1121.00). Create a simulated event timeline showing four milestones and one approval owner. Use simulated information and do not contact guests or vendors."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read DOJ effective communication (https://www.ada.gov/resources/effective-communication/). Create a source card distinguishing a request, an aid and a decision, without judging a real event. Use simulated information and do not contact guests or vendors."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read New York Human Rights Law section 296 (https://www.nysenate.gov/legislation/laws/EXC/296). Write three employer questions about event approval and public accommodation, citing the source. Use simulated information and do not contact guests or vendors."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the working week",
+    "summary": "In guest services, a concierge might identify local transportation, dining or visitor information and coordinate with a provider. The useful record separates what the guest requested, what a supplier confirmed and what still needs checking. When a person asks about a communication service, the concierge can listen respectfully and route the request to the appropriate event team. Collect only information needed for the handoff and do not imply a service has been arranged.\n\nIn venue and vendor planning, an event planner might compare stated room capacities with an attendance forecast, prepare a schedule and ask suppliers about equipment and availability. Capacity is a planning input, not proof that a room meets every access need. Vendor confirmation and a decision by the person with budget authority are separate steps. A planner should record the source and date of each figure, the outstanding questions and the person responsible for the next review.\n\nDuring event delivery, both occupations can encounter last-minute changes. The concierge may help a guest understand verified options, while the planner may coordinate venue staff, presenters and suppliers against a run of show. A decision to change the venue or purchase a service depends on the organization's actual authority and agreements. A draft note is useful only if the recipient can distinguish facts, assumptions, decisions and pending approvals.\n\nA concierge may work at a hotel, residential building or other service setting, often during arrivals and busy visitor hours. Standing, evening and weekend shifts and interruptions can be part of the job. Ask about staffing levels, breaks, training, language resources, the handling of gratuities and who takes over an unfinished request when a shift ends.\n\nAn event planner may move between office planning, venue visits and event-day coordination. Deadlines can compress when a speaker, venue or supplier changes, and some roles involve travel or irregular hours. Ask how far in advance events are scheduled, how travel and setup time are treated, who covers simultaneous events and what budget decisions the planner can make without approval.\n\nThe handoff itself is a skill: a short note should identify the person's request, the status of each relevant provider or room, the missing evidence and the next proposed owner. Avoid unnecessary health or personal information. A planner must not convert a concierge's unverified question into a confirmed accommodation, and a concierge should not promise the outcome of a budget or vendor decision.\n\nFor a concierge role, ask whether the position primarily gives information, contacts providers, makes reservations or handles event-related requests. Is there a directory with verification dates? Who follows up if the provider cannot deliver? Are tips pooled or variable, and are orientation and local research paid? These answers show how much discretion and support come with the title.\n\nFor an event role, ask whether you will build budgets, negotiate with vendors, supervise on-site staff and close out expenses, or whether a senior planner performs those duties. Request an example of the event calendar, the approval chain and how unexpected costs are handled. A coordinator role can be a path toward planning, but a title alone does not guarantee project ownership.\n\nCompare the cost of a degree, certificate or short course with employer-provided training and the time to earn while learning. Ask what education is required versus preferred, whether there are paid assignments and how an employee progresses from scheduling to managing a full event. Record tuition, materials, travel and lost earnings separately from potential future salary.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Guest request",
+        "summary": "Record the guest’s preference.",
+        "interviewQuestions": [
+          "Who verifies the service?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Venue capacity",
+        "summary": "Compare estimates with stated limits.",
+        "interviewQuestions": [
+          "Who approves a venue change?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Provider handoff",
+        "summary": "Distinguish a request from confirmation.",
+        "interviewQuestions": [
+          "How are vendors contacted?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Supplier coordination",
+        "summary": "Record a vendor decision and approval owner.",
+        "interviewQuestions": [
+          "Who controls the budget?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Guest schedule",
+        "summary": "Ask about arrivals and weekends.",
+        "interviewQuestions": [
+          "What hours are guaranteed?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Event schedule",
+        "summary": "Ask about event-day and travel hours.",
+        "interviewQuestions": [
+          "How is travel time paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask how local details are verified.",
+        "interviewQuestions": [
+          "Is orientation paid?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Decision rights",
+        "summary": "Ask about budgets and approvals.",
+        "interviewQuestions": [
+          "Who can authorize an expense?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who confirms a service and who approves an event change?"
+    ],
+    "crossTrackNote": "A paper note does not confirm a vendor or establish a legal conclusion.",
+    "offlinePrintHint": "Bring these questions to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a forum handoff",
+    "summary": "Choose one track: five minutes.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "DOJ effective communication guidance",
+        "href": "https://www.ada.gov/resources/effective-communication/",
+        "note": "Covered entities and effective aids."
+      },
+      {
+        "label": "Concierge tasks",
+        "href": "https://www.onetonline.org/link/details/39-6012.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Event planner tasks",
+        "href": "https://www.onetonline.org/link/details/13-1121.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated forum expects 60 attendees. Mock Room A has a stated capacity of 70; Room B has a stated capacity of 50. One attendee requests real-time captioning. Room availability and accessibility, equipment, vendor confirmation, actual attendance, applicable coverage and the attendee's other preferences are unknown. Lead Morgan Lee approves paper drafts; each writer corrects their own. No room change, booking, communication, data disclosure or service is authorized.",
+    "taskA": {
+      "title": "Track A · Guest note",
+      "instruction": "Write Lee a concierge-oriented paper note citing a relevant O*NET task and the DOJ guidance. Ask a respectful question about the attendee's requested communication support, identify two missing facts and explain why neither room nor captioning service is confirmed. Propose a paper handoff to the designated planner without directing or contacting anyone."
+    },
+    "taskB": {
+      "title": "Track B · Event note",
+      "instruction": "Write Lee an event-planner paper note citing an O*NET task and the same DOJ guidance. Compare both stated capacities with 60, calculate each difference, identify two unknowns and propose a paper approval and vendor-verification sequence before a room change. Explain why arithmetic alone does not establish accessibility or an effective communication solution. Separate Lee's draft approval from your own correction."
+    },
+    "rubricTitle": "Check",
+    "rubricHeading": "Review",
+    "rubricPassRule": "Meet common and chosen-track checks.",
+    "rubricItems": [
+      "Common: Cite the role task and DOJ guidance, list two unknowns, respect the preference and authorize no real activity.",
+      "Track A: Ask respectfully, propose a paper handoff and do not promise a room or service.",
+      "Track B: Calculate both capacity differences, propose approval and verification, and separate approval from correction."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Morgan, O*NET describes a concierge assisting guests with special needs. DOJ's effective communication guidance identifies real-time captioning as one possible aid and explains that selection depends on circumstances. Could we respectfully ask the attendee what communication support they need for this forum and whether there are other preferences? Room availability and captioner confirmation are unknown, so neither a room nor a service is confirmed. I propose a paper handoff to the designated planner with the request and these gaps. You approve my draft and I correct it; this does not contact anyone, disclose data or arrange a service.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Morgan, O*NET lists coordinating event services and venues among planner tasks. DOJ's effective communication guidance identifies real-time captioning as a possible aid for covered entities; the appropriate selection depends on the facts. The attendee requested real-time captioning; preserve that preference in the paper plan for later verification without promising a service. Against 60 expected attendees, A's stated 70 places leave 10 nominal spaces and B's stated 50 leave a 10-place shortfall. Actual attendance and accessibility are unknown. I propose a paper sequence: obtain the designated decision maker's approval to investigate, verify room features and equipment, then seek vendor availability and price before any proposed change. These figures do not prove access or effective communication. You approve this draft; I correct my calculations. No contact, booking, disclosure or actual service is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Concierges",
+        "href": "/en/career/jobs/concierges"
+      },
+      {
+        "label": "Meeting, Convention and Event Planners",
+        "href": "/en/career/jobs/meeting-convention-and-event-planners"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "The May 2025 US employee median for event planners was $61,160 versus $38,950 for concierges, a $22,210 difference; distributions overlap. A concierge offer may combine base wages with variable tips, while an employee planner may receive a salary; independent event revenue must be reduced by business expenses and is outside OEWS. Ask how experience, budgets and event responsibility affect grade and raises. Compare same-city guaranteed base pay at similar levels using scheduled hours, then list benefits, tips, travel, bonuses and overtime separately. Ask whether the position provides supervised vendor negotiation and event ownership or remains limited to routine scheduling; that distinction helps assess development, not predict a raise."
+    },
+    {
+      "id": "2",
+      "question": "Are these entry-level salaries?",
+      "answer": "No. National percentile figures describe employees across experience levels and employers. Ask how the employer sets the position's grade and what experience changes a starting offer."
+    },
+    {
+      "id": "3",
+      "question": "Do the figures include freelance event income?",
+      "answer": "OEWS excludes self-employed earnings, overtime and employer benefits, although its wage concept includes tips. A freelance planner's revenue is not equivalent to employee wages after business expenses."
+    },
+    {
+      "id": "4",
+      "question": "How can I compare growth and training costs?",
+      "answer": "Calculate same-city guaranteed base pay at a similar level and list variable tips, bonuses, travel and overtime separately. Ask about raises, event ownership and supervised responsibility. Include tuition, borrowing, time away from paid work and any required materials."
+    },
+    {
+      "id": "5",
+      "question": "Can a concierge move into event planning?",
+      "answer": "Guest communication and provider coordination can transfer. A planner role may also require budgets, contracts, schedules and event-day coordination. Ask whether the next role provides supervised experience with those tasks."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these roles in 2026?",
+      "answer": "AI assistance does not establish that either role will be replaced in 2026. Oracle describes OPERA Cloud Assistant as answering hotel workflow questions and supporting room assignment recommendations for its customers. This hotel example does not establish that a particular employer uses it or that a room meets a guest’s needs. Staff must verify current information, protect guest data and retain authority over any reservation, event or response."
+    },
+    {
+      "id": "7",
+      "question": "Which role should I try first?",
+      "answer": "Compare the work you want to do every week: individual requests and local service, or event-wide schedules, suppliers and budgets. A realistic job preview and a discussion of authority and hours provide more information than a title alone."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "Concierge tasks",
+          "href": "https://www.onetonline.org/link/details/39-6012.00"
+        },
+        {
+          "label": "Concierge wages",
+          "href": "https://www.onetonline.org/link/localwages/39-6012.00"
+        },
+        {
+          "label": "Event planner tasks",
+          "href": "https://www.onetonline.org/link/details/13-1121.00"
+        },
+        {
+          "label": "Event planner wages",
+          "href": "https://www.onetonline.org/link/localwages/13-1121.00"
+        },
+        {
+          "label": "Social interests",
+          "href": "https://www.onetonline.org/explore/interests/Social"
+        },
+        {
+          "label": "Enterprising interests",
+          "href": "https://www.onetonline.org/explore/interests/Enterprising"
+        },
+        {
+          "label": "BLS event planners",
+          "href": "https://www.bls.gov/ooh/business-and-financial/meeting-convention-and-event-planners.htm"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Communication and public accommodation sources",
+      "links": [
+        {
+          "label": "DOJ effective communication",
+          "href": "https://www.ada.gov/resources/effective-communication/"
+        },
+        {
+          "label": "California CRD business access",
+          "href": "https://calcivilrights.ca.gov/Unruh/"
+        },
+        {
+          "label": "NY Human Rights Law",
+          "href": "https://www.nysenate.gov/legislation/laws/EXC/296"
+        }
+      ]
+    },
+    {
+      "id": "hotel-software",
+      "title": "Hotel software example",
+      "links": [
+        {
+          "label": "Oracle OPERA Cloud Assistant announcement",
+          "href": "https://www.oracle.com/news/announcement/new-ai-capabilities-in-oracle-opera-cloud-supercharge-hotel-operations-2026-06-16/"
+        }
+      ]
+    }
+  ]
+}

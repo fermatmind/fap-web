@@ -1,0 +1,634 @@
+{
+  "pairId": "acute-care-nurses-vs-clinical-neuropsychologists",
+  "locale": "en",
+  "title": "Acute Care Nurses vs. Clinical Neuropsychologists: Bedside Care or Cognitive Assessment?",
+  "shortTitle": "Acute Care Nurses vs. Clinical Neuropsychologists",
+  "description": "Compare acute care nursing and clinical neuropsychology in the U.S. See who owns bedside care, who signs a cognitive assessment, and how training and pay differ.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "At breakfast a hospital patient asks three times when the family is coming. By lunch they can read the schedule back to the nurse. The bedside nurse records what happened, checks what has changed, and passes on concerns during the shift. The clinical neuropsychologist uses those observations alongside other evidence to answer a referral about thinking and everyday function. If you want to act on changes as patients’ needs unfold, explore bedside nursing. If you would rather weigh conflicting evidence and explain what it can support, explore clinical neuropsychology. This comparison uses a bedside RN assignment on the nursing side. A posting for an acute care nurse practitioner calls for a separate advanced practice route.",
+    "roleA": {
+      "badgeTitle": "Acute Care Nurses",
+      "riasecLabel": "Holland SIR",
+      "aliases": "Acute care RN, acute care nurse",
+      "keywords": "Bedside assessment, EHR charting, SBAR, escalation"
+    },
+    "roleB": {
+      "badgeTitle": "Clinical Neuropsychologists",
+      "riasecLabel": "Holland ISC",
+      "aliases": "Clinical neuropsychologist, neuropsychologist",
+      "keywords": "Collateral history, standardized assessment, signed report"
+    },
+    "interviewBoundaryTitle": "Ask what leaves your desk or bedside",
+    "interviewBoundaryQuestions": [
+      "When a patient suddenly has trouble following a conversation, which observation and escalation would I document, and who responds during my shift?",
+      "On a complicated referral, how much time is allocated for scoring, record review, collateral calls, report writing, and feedback?"
+    ],
+    "riasecBoundaryNote": "The Holland badges give FermatMind’s three highest interest dimensions. The nursing badge leads with Social and the assessment badge with Investigative. Interest can guide exploration. Licensure, training, bedside skill, assessment skill and hiring are verified separately."
+  },
+  "topology": {
+    "title": "How a bedside observation enters an assessment",
+    "summary": "The bedside record carries timing and context. The assessment team brings that evidence together with the referral question, interview, collateral history and standardized assessment when appropriate. The resulting report gives the care team conclusions with limits it can use when discussing next steps.",
+    "ariaLabel": "The bedside team sends a contextualized observation and receives findings for care planning.",
+    "leftZoneTitle": "Bedside RN",
+    "leftSteps": [
+      {
+        "title": "Observe in context",
+        "detail": "Record behavior and conditions."
+      },
+      {
+        "title": "Escalate change",
+        "detail": "Route it to the care team."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Name open items and recipient."
+      }
+    ],
+    "centerZoneTitle": "Same patient",
+    "upperBridge": {
+      "title": "Ward to assessment",
+      "line1": "Timed observation",
+      "line2": "Referral question"
+    },
+    "lowerBridge": {
+      "title": "Assessment to team",
+      "line1": "Signed findings",
+      "line2": "Limits and recommendations"
+    },
+    "rightZoneTitle": "Clinical neuropsychology",
+    "rightSteps": [
+      {
+        "title": "Clarify referral",
+        "detail": "Identify the functional question."
+      },
+      {
+        "title": "Assess",
+        "detail": "Integrate records, history and test evidence."
+      },
+      {
+        "title": "Release report",
+        "detail": "Explain findings and limits."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What you would be evaluated on at work",
+    "summary": "The jobs meet in hospitals, but each also has its own service lines. Compare acute medical or surgical care, rehabilitation consults, and outpatient specialty assessment before committing to a degree path.",
+    "roleAColumn": "Acute Care Nurses",
+    "roleBColumn": "Clinical Neuropsychologists",
+    "expandButtonLabel": "Show 3 more rows: Who signs and acts, Education and a realistic switch, Where the workload comes from",
+    "collapseButtonLabel": "Hide 3 dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "The care record explains what was assessed, what was done within orders and policy, how the patient responded, and what the next shift needs to know. A useful entry anchors its observation to a time and setting. Separate what the patient said from what another person reported, and identify who acknowledged an open concern.",
+        "roleB": "The report brings evidence together around a referral question such as how a change in thinking relates to daily functioning. It should identify the information collected, limitations on interpretation, and the reason for recommendations. The reader needs to see how the clinician moved from conflicting material to a defensible conclusion.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Hospital and perioperative work",
+        "roleA": "An acute medical, surgical or perioperative assignment can involve direct care, repeated assessment and transitions. In an interview, ask what travels with a patient from one unit to another and which parts of the record the bedside nurse must complete under unit rules. These are different workflows even when the employer is the same hospital.",
+        "roleB": "A hospital consult can begin with a narrowly defined question and incomplete information. The clinician needs to decide what can be assessed now, what additional history is needed, and what the referral team needs back. In an interview, distinguish bedside consult time from protected report time.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Rehabilitation and outpatient work",
+        "roleA": "A ward-based nurse can contribute context that follows the patient into rehabilitation, including how the patient responded when a task was presented under particular conditions. The nurse still owns assigned care and communication during the shift. A job advertised for clinic follow-up could have different duties, hours and documentation.",
+        "roleB": "Rehabilitation work may center on function after injury or illness. An outpatient assessment can involve a referral, interviews, testing, interpretation and a feedback appointment. Find out whether you would receive referrals from neurology, rehabilitation, another specialty or several services, and how that mix changes the work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Tools and working materials",
+        "roleA": "The electronic health record, or EHR, holds nursing assessments, care entries and related documentation. SBAR names four parts of the update: situation, background, assessment and recommendation. Its structure helps the receiving team focus on the immediate question. The key skill is making a short handoff precise enough that another nurse can identify a changed condition and see the owner of the next action.",
+        "roleB": "Referral notes, collateral interviews, standardized assessments and scoring references serve different purposes. Keep raw observations and scored information traceable to their sources. A neatly formatted result takes judgment to interpret, especially when fatigue, hearing, language or a change in test conditions could affect what it means.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Costs you may feel by month six",
+        "roleA": "Hospital care can include night, weekend or holiday work and significant time on your feet. Breaks and documentation time can be affected by patient needs. Before choosing a unit, get concrete examples of lift assistance, break coverage, shift handoff time and access to a preceptor on a demanding shift.",
+        "roleB": "Assessment work can require extended focus during testing and report writing, followed by conversations with patients and families about distressing findings. A full testing calendar can squeeze the time available to reconcile records. Ask to see a sample appointment schedule including write-up, feedback and cancellation time.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Who signs and acts",
+        "roleA": "The nurse signs their own observation and intervention records. A clinical concern goes through the unit’s escalation process. Find out who covers when the assigned clinician is unavailable and who tracks a response. Documentation and a call for review are real responsibilities with their own follow-through.",
+        "roleB": "In a clinical service the authorized psychologist is responsible for the interpretation and report they release. A supervisor’s review can be part of a trainee’s workflow. When several people administer or score parts of an assessment, ask how contributors, verification and legal signing responsibility are recorded.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Education and a realistic switch",
+        "roleA": "Start with a state-approved RN route, then check BSN hiring requirements, the clinical placement schedule and unit orientation. Observation, privacy and communication can transfer from another care role. They do not replace clinical instruction or evidence that you can manage an assigned shift within scope.",
+        "roleB": "Graduate psychology education, supervised experience and specialty training are central to this route. Working around patients or helping with research can clarify your interest, but the road to independent assessment includes supervised interpretation and state licensure. Before enrolling, verify program placements and specialty supervision.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "Where the workload comes from",
+        "roleA": "Compare a hospital’s admission and discharge patterns, surgery schedule and unit staffing model. They shape the handoffs and interruptions you need to manage. An advertised title gives little information about whether your assignment includes floating to other units or the preceptor time you would receive.",
+        "roleB": "Ask which referral sources support the position and who absorbs scheduling gaps or an unexpectedly long report. A hospital salary, a clinic employee role and a self-employed practice expose you to different billing, cancellation and overhead arrangements. Follow the appointment from referral through signed report to understand expected work.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two observations under different conditions",
+    "summary": "In this paper simulation, a rehabilitation team is deciding what it can safely learn from two observations recorded during an inpatient stay. The goal of the referral is to understand how the patient manages a multistep routine.",
+    "triggerLabel": "What the team receives: ",
+    "triggerBody": "One nurse saw repeated requests for the schedule during a noisy group conversation. A later entry describes the patient repeating the time while consulting a written schedule in a quiet room.",
+    "triggerCaveat": "The local responsibilities below belong to the example. In a real hospital, use the clinical record and the assigned escalation and referral pathways.",
+    "rows": [
+      {
+        "stage": "Document the observation",
+        "roleLabel": "Bedside RN",
+        "tone": "roleA",
+        "verifiedFacts": "Both times, settings and cues are recorded, with an observable response for each.",
+        "openGaps": "Hearing conditions, medical changes, and performance on the actual target routine are unclear.",
+        "actionAndApproval": "The bedside RN signs their entries and routes the functional question to the named clinical team. The charge nurse arranges documentation follow-up under the example process."
+      },
+      {
+        "stage": "Frame the assessment",
+        "roleLabel": "Clinical neuropsychologist",
+        "tone": "roleB",
+        "verifiedFacts": "The referral needs an assessment of everyday function. The notes show behavior under different conditions.",
+        "openGaps": "Whether the difference reflects memory, cueing, noise, fatigue or another factor remains open.",
+        "actionAndApproval": "The psychologist defines what records and collateral will be reviewed, chooses the assessment method, and owns the clinical interpretation and signed report."
+      },
+      {
+        "stage": "Return a bounded answer",
+        "roleLabel": "Referring clinician and bedside team",
+        "tone": "roleA",
+        "verifiedFacts": "A signed report can be acknowledged and combined with observations from the rest of the team.",
+        "openGaps": "Further functional observation may be needed before the team finalizes its own plan.",
+        "actionAndApproval": "The referring clinician incorporates the findings into their decisions. The assigned nurse records receipt and the owner of any care follow-up."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A handoff the next clinician can use",
+    "recoveryAcceptanceCriteria": "Keep the original observed behaviors, note the conditions that changed, identify the remaining referral question, and record who received the signed report. Give any open item an owner. A more readable note is useful when it makes uncertainty easier to see.",
+    "defenseLayerNote": "Bedside observations describe performance in context. A neuropsychological conclusion requires an assessment that addresses the referral and accounts for conditions that could change the result."
+  },
+  "payAndCerts": {
+    "title": "U.S. wages, training cost and authority",
+    "summary": "The national distributions provide context for employed jobs. The nursing and psychology license routes begin with very different tuition, clinical training and income timelines.",
+    "salaryHeading": "The national distribution and what a real offer pays for",
+    "salaryBody": "The national Registered Nurses 75th percentile of $112,350 was above the Psychologists, All Other median of $110,840. These are broader employment groups, so that overlap gives no specialty pay ranking. In May 2025, BLS OEWS annual USD thresholds at the 10th, 25th, 50th, 75th and 90th percentiles were $68,940 / $80,330 / $97,550 / $112,350 / $137,470 for Registered Nurses (29-1141, 3,379,720 estimated covered positions) and $54,990 / $68,850 / $110,840 / $147,240 / $168,520 for Psychologists, All Other (19-3039, 18,820 positions). The latter is a residual group and the former includes multiple RN specialties. Both cover straight-time gross wages for covered employee jobs. Overtime premiums, benefits and self-employed practice are outside the measure. Subtracting specialty salaries from these rows would require separate specialty data.\n\nFor a bedside RN, start with the written hourly rate or salary and distinguish evening or weekend differentials, call, overtime and employer-paid benefits. For a neuropsychology employee, check salary, stipends and any extra pay tied to a clearly defined workload. Compare that with private practice only after working through billed versus collected fees, missed appointments, uncompensated review and business expenses. An associate-degree RN option can lower net tuition or start licensed earnings sooner if admission and clinical placement dates line up. A BSN takes its own schedule and may widen the employers you can consider. Compare grants against tuition and fees before counting loans as resources. Doctoral and specialty training have a separate stipend, debt and supervised practice timeline.\n\nBy year five from a shared starting point, one person may have earned RN wages across several schedules while another is still building supervised psychology experience or completing training. Build a year-by-year cash ledger with net tuition, books, fees, travel, loan payments, income and paid training months. A registered apprenticeship is paid employment with structured training where a qualifying sponsor offers it. Verify whether any nursing opportunity near you fits, how it counts toward approved education and when licensure can begin. On two offers in the same market, normalize equivalent paid hours and list retirement, insurance and paid leave separately. Include paid report time or paid end-of-shift charting before deciding which annual figure is usable.",
+    "certs": [
+      {
+        "name": "RN licensure and NCLEX-RN",
+        "officialScope": "A state nursing regulator verifies qualifying education and examination for the initial RN route. California and Washington set their own application procedures, including documentation for education completed elsewhere.",
+        "workplaceBoundary": "A state license or practice privilege and an employer’s unit assignment address different decisions. The hiring unit determines orientation and competency checks for its setting.",
+        "verificationTips": "Read the state’s exact route for your education and verify when you can accept an RN assignment.",
+        "officialLinks": [
+          {
+            "label": "California BRN exam route",
+            "href": "https://www.rn.ca.gov/applicants/lic-exam.shtml",
+            "note": "Licensure by Examination"
+          },
+          {
+            "label": "Washington Board of Nursing RN requirements",
+            "href": "https://nursing.wa.gov/licensing/licensure-requirements/rn-license",
+            "note": "RN application types and licensure"
+          },
+          {
+            "label": "NCSBN NCLEX",
+            "href": "https://www.nclex.com/",
+            "note": "RN licensure exam"
+          }
+        ]
+      },
+      {
+        "name": "Psychologist licensure and EPPP",
+        "officialScope": "Psychology licensure runs through the state board. California’s published route includes supervised experience, the EPPP and its state law and ethics exam. Texas BHEC sets its own requirements, including the EPPP and jurisprudence examination for its standard route.",
+        "workplaceBoundary": "Supervised training and independent practice permissions depend on the state and the employment arrangement. Ask who reviews and releases reports during training.",
+        "verificationTips": "Verify your doctoral program, internship, postdoctoral experience and examination route directly with the target board.",
+        "officialLinks": [
+          {
+            "label": "California Board of Psychology licensure",
+            "href": "https://www.psychology.ca.gov/applicants/instructions",
+            "note": "EPPP, CPLEE, supervised experience"
+          },
+          {
+            "label": "Texas BHEC psychologist licensure",
+            "href": "https://bhec.texas.gov/texas-state-board-of-examiners-of-psychologists/applying-for-a-psychology-license/how-to-become-a-licensed-psychologist/",
+            "note": "Licensed Psychologist requirements"
+          },
+          {
+            "label": "ASPPB EPPP",
+            "href": "https://asppb.net/exams/eppp/",
+            "note": "Psychology examination"
+          }
+        ]
+      },
+      {
+        "name": "ABPP clinical neuropsychology specialty",
+        "officialScope": "ABPP and its specialty board review specialty preparation and competency under their published certification process.",
+        "workplaceBoundary": "Specialty certification can inform hiring and credentialing. The state board still controls the legal route to practice as a psychologist.",
+        "verificationTips": "Compare a training program’s supervised assessment cases and postdoctoral support with the board’s current requirements.",
+        "officialLinks": [
+          {
+            "label": "ABPP clinical neuropsychology specialty requirements",
+            "href": "https://abpp.org/application-information/learn-about-specialty-boards/clinical-neuropsychology/specialty-specific/",
+            "note": "Education and Training Requirements"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Bring four questions to a pay or training conversation",
+    "interviewChecklistQuestions": [
+      {
+        "label": "RN differentials",
+        "question": "Which pay lines depend on actual weekend or night hours, and how much of my first year will I spend at the orientation rate?"
+      },
+      {
+        "label": "Time for reports",
+        "question": "How many hours of preparation, scoring, writing and feedback are budgeted per assessment, and does report time count toward productivity?"
+      },
+      {
+        "label": "Supervised work",
+        "question": "When can I move from following the preceptor’s assignment or preparing materials to owning a supervised deliverable?"
+      },
+      {
+        "label": "Year-five timing",
+        "question": "When do required placements, examination dates, license issuance and first independent work fit in my tuition and earnings plan?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check the work you want and the conditions you can take",
+    "summary": "Run the skills and conditions lists separately. A preference for talking with patients can coexist with a strong preference for predictable appointment times, and either one could change what you decide to explore.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Timed observation",
+        "summary": "Write the action a person took and one condition that would change how someone reads it. Compare that with a note that labels them forgetful.",
+        "interviewQuestions": [
+          "What goes into your chart when a patient’s performance changes from morning to evening?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Referral reasoning",
+        "summary": "Turn a broad concern about thinking into a question about a task such as keeping track of a schedule. Make a separate list of information missing from the record.",
+        "interviewQuestions": [
+          "Can I see how your team defines a referral question and decides what is out of scope?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Closed-loop handoff",
+        "summary": "Practice a short oral report and ask the listener to name their next action and who owns it. Choose an example where two people could reasonably assume the other will follow up.",
+        "interviewQuestions": [
+          "Which acknowledgment do you require when an issue crosses a shift?"
+        ]
+      },
+      {
+        "id": "skill-4",
+        "label": "Explain uncertainty",
+        "summary": "Practice telling a reader why two observations taken under different conditions can lead to different conclusions. Use language a family member can follow.",
+        "interviewQuestions": [
+          "Who reviews write-ups for clarity and what part does the trainee explain in feedback?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Physical and schedule load",
+        "summary": "Compare a realistic unit roster, start time, commute, weekend expectations and whether you can recover from interrupted sleep. Include time standing and handling movement assistance.",
+        "interviewQuestions": [
+          "What staffing support exists for repositioning, breaks and end-of-shift documentation?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Protected focus",
+        "summary": "Decide how you would handle a day with test administration, an urgent referral and an unfinished report. Ask where uninterrupted hours come from.",
+        "interviewQuestions": [
+          "How many half-days have no booked patients and what work is expected then?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Training runway",
+        "summary": "Make a personal budget for unpaid placements, grant aid, supervised earnings and time out of the labor market. A credential earned later changes the years available to pay back training costs.",
+        "interviewQuestions": [
+          "When would someone in this route first become eligible for a paid role?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What work can I observe without access to clinical records?",
+      "Who sets the expectations for a first-year hire?"
+    ],
+    "crossTrackNote": "Use your skill list to pick a practice task. Use your conditions list to reject a schedule, financing plan or supervision arrangement that would be hard to sustain.",
+    "offlinePrintHint": "On paper, mark a skill to try this week and a condition to verify before applying."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute practice: one patient, two observations",
+    "summary": "Pick the bedside RN or neuropsychology track. Work solely from the paper case. Use the public SBAR framework to organize observations, their context and the next question. The occupational task profiles describe the two roles’ records. Read the case and spend the rest of five minutes producing the note for your chosen recipient.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Case facts: ",
+    "factSummarySegments": [
+      {
+        "text": "Paper simulation, record R4. At 09:10 a patient asked twice for the next activity time when it was spoken in a noisy room. At 11:30 the patient repeated the time while reading a written schedule in a quiet room. The record has no hearing history and no observation of the patient following the schedule alone. The example nurse signs the shift record and sends a handoff to the consult team. The psychologist owns any assessment report. The unit charge nurse assigns follow-up observation."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "IHI SBAR tool",
+        "href": "https://www.ihi.org/library/tools/sbar-tool-situation-background-assessment-recommendation",
+        "note": "Situation, background, assessment and recommendation; includes worksheet"
+      },
+      {
+        "label": "O*NET Acute Care Nurses",
+        "href": "https://www.onetonline.org/link/summary/29-1141.01#Tasks",
+        "note": "Occupational tasks, reported titles and work context"
+      },
+      {
+        "label": "O*NET Clinical Neuropsychologists",
+        "href": "https://www.onetonline.org/link/summary/19-3039.03#Tasks",
+        "note": "Occupational tasks, reported titles and work context"
+      }
+    ],
+    "taskA": {
+      "title": "Track A — Write the nurse’s handoff",
+      "instruction": "Write a short update with both observations, one unanswered question and an explicit request to the charge nurse. Identify which record you own."
+    },
+    "taskB": {
+      "title": "Track B — Accept the referral",
+      "instruction": "Write an intake note with both observations, the comparison limit and one piece of collateral you would request. Identify who owns the formal assessment and who arranges bedside follow-up."
+    },
+    "rubricTitle": "Review your handoff",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track. Meet the two common checks and the two checks for your chosen track.",
+    "rubricItems": [
+      "Common: Include both times and distinguish the spoken noisy setting from the quiet written setting.",
+      "Common: Leave independent schedule use unresolved.",
+      "Track A: Attribute and sign the nursing record, and identify the consult team as recipient.",
+      "Track A: Give the charge nurse a follow-up request that links to an unanswered question.",
+      "Track B: Explain why the two observations cannot isolate a memory change and request missing collateral.",
+      "Track B: Identify the psychologist’s report responsibility and the charge nurse’s bedside responsibility."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "R4 shows two requests for the time at 09:10 when it was spoken in a noisy room, and the patient repeated the time at 11:30 while reading it in a quiet room. The record gives no evidence about independent schedule use. I would sign this as a nursing observation and send it to the consult team. I would ask the charge nurse to assign a follow-up observation of how the patient uses the schedule independently.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "At 09:10, in a noisy room, the patient asked twice after the time was spoken. At 11:30 the patient read the schedule in a quiet room and repeated the time. The setting and cue both changed, so the comparison cannot isolate a memory change. Independent schedule use remains unknown. I would request collateral on hearing history. The psychologist owns the assessment report, and the charge nurse assigns any further bedside observation."
+  },
+  "tools": {
+    "title": "Choose your next comparison or question",
+    "summary": "Use one tool for the decision you are working on. Return to the role profiles when you need a deeper look at qualifications and working conditions.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "60 questions",
+        "meta": "Interests",
+        "tone": "neutral",
+        "title": "Explore work interests",
+        "description": "Compare your interest in helping people directly with your interest in investigating evidence.",
+        "purposeHint": "Use when the activities still feel equally appealing.",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "ctaLabel": "Take the Holland test"
+      },
+      {
+        "id": "career",
+        "badge": "94 questions",
+        "meta": "Work style",
+        "tone": "accent",
+        "title": "Compare working conditions",
+        "description": "Explore how interruptions, prolonged concentration and responsibility affect your work preferences.",
+        "purposeHint": "Use when you already have a sense of which activities you like.",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "ctaLabel": "Open the career test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two roles",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Compare bedside nursing with rehabilitation nursing or another clinical role.",
+        "purposeHint": "Use to check whether the setting is driving your choice.",
+        "href": "/en/career/compare",
+        "ctaLabel": "Open the comparison tool"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Action notes",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Save your interview questions",
+        "description": "Write down one supervision question and the cost or schedule you need to verify.",
+        "purposeHint": "Take the notes to a program or hiring conversation.",
+        "href": "/en/career/interest-worksheet",
+        "ctaLabel": "Open the worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Acute Care Nurses",
+        "href": "/en/career/jobs/acute-care-nurses"
+      },
+      {
+        "label": "Clinical Neuropsychologists",
+        "href": "/en/career/jobs/clinical-neuropsychologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "Can an acute care nurse become a clinical neuropsychologist?",
+      "answer": "Yes, through psychology training, supervised experience and licensure. Bedside care can teach valuable habits such as observation, explaining uncertainty and communicating with families. An assessment role adds formal preparation in psychometrics, differential reasoning, interpretation and report writing. If you already have a nursing degree, start by verifying admission prerequisites, research expectations and specialty placements with the doctoral programs you are considering. Look at outcomes through internship and specialty supervision. Your prior clinical experience helps you evaluate the program; the program and state board determine what counts toward practice."
+    },
+    {
+      "id": "faq-2",
+      "question": "Does acute care mean acute care nurse practitioner?",
+      "answer": "Search results can show both. An acute care RN role centers on nursing care for an assigned patient group. A posting for an acute care nurse practitioner points to graduate preparation, advanced practice recognition and a population focus. Scan for the clinical duties and the required credential before counting it as a bedside opening. If the job requires independent provider work, examine those scope, certification and state rules as a separate career decision. This comparison uses the bedside RN track and a parent RN wage row."
+    },
+    {
+      "id": "faq-3",
+      "question": "Can bedside observations support a cognitive assessment?",
+      "answer": "Yes, particularly when the clinician can tell where and how the behavior happened. A time, a specific task, the type of cue, who observed it, and the conditions around it can all matter. Give the assessment team an account they can test against collateral and other evidence. If the patient’s response is inconsistent, each setting can add information. A single note such as confused is difficult to interpret without knowing what the patient was asked to do and what another observer actually saw."
+    },
+    {
+      "id": "faq-4",
+      "question": "Which offer is worth more after schedules and training are accounted for?",
+      "answer": "Start with guaranteed RN wages and written premiums, or psychologist base pay and any workload-based compensation. Check whether specialty orientation, preceptor responsibility, advanced assignments or report complexity move the grade in that employer’s pay plan. For nursing, avoid an orientation with no named preceptor or progress review. For assessment training, check whether you will see how supervised interpretations are revised and signed. Compare same-city, similar-level offers by annual guaranteed pay at equivalent paid hours, scheduled premiums, funded supervision, retirement, health costs, travel and separately priced unpaid tasks. Count likely training debt payments before committing."
+    },
+    {
+      "id": "faq-5",
+      "question": "How much patient contact can I expect?",
+      "answer": "In a bedside RN opening, the patient assignment determines the contact and handoff responsibilities for the shift. In neuropsychology, a referral can spread work across interviewing, testing, collateral, scoring, writing and feedback. A role with technicians still needs a clear answer about who gathers each piece of evidence and who interprets it. Ask to see an example of a full appointment and report schedule. If you prefer one kind of contact, verify the expected split before assuming all work inside the same health system feels similar."
+    },
+    {
+      "id": "faq-6",
+      "question": "What can automation or AI handle in 2026?",
+      "answer": "Clinical documentation software can organize established fields and, where employers enable tools such as Epic’s ambient documentation features, can produce draft notes for clinician review. A draft can miss a change in setting, attribute a comment to the wrong speaker or carry a fact forward without its original context. Nurses remain responsible for checking their own record and for escalating a clinical change. Clinical neuropsychologists verify source evidence, standardized assessment conditions and interpretations, and release the report under their own authority. Confirm local approval and patient information safeguards before using any tool with real records."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "source-1",
+      "title": "Occupational tasks and entry",
+      "links": [
+        {
+          "label": "O*NET Acute Care Nurses",
+          "href": "https://www.onetonline.org/link/summary/29-1141.01#Tasks",
+          "note": "Occupational tasks, reported titles and work context"
+        },
+        {
+          "label": "O*NET Clinical Neuropsychologists",
+          "href": "https://www.onetonline.org/link/summary/19-3039.03#Tasks",
+          "note": "Occupational tasks, reported titles and work context"
+        },
+        {
+          "label": "BLS Registered Nurses",
+          "href": "https://www.bls.gov/ooh/healthcare/registered-nurses.htm",
+          "note": "What They Do / Work Environment / How to Become One"
+        },
+        {
+          "label": "BLS Advanced Practice Registered Nurses",
+          "href": "https://www.bls.gov/ooh/healthcare/nurse-anesthetists-nurse-midwives-and-nurse-practitioners.htm",
+          "note": "How to Become One"
+        }
+      ]
+    },
+    {
+      "id": "source-2",
+      "title": "National wages and scope",
+      "links": [
+        {
+          "label": "May 2025 national wages for Acute Care Nurses",
+          "href": "https://www.onetonline.org/link/localwages/29-1141.01",
+          "note": "United States row; annual 10th / 25th / median / 75th / 90th percentile"
+        },
+        {
+          "label": "May 2025 national wages for Clinical Neuropsychologists",
+          "href": "https://www.onetonline.org/link/localwages/19-3039.03",
+          "note": "United States row; annual 10th / 25th / median / 75th / 90th percentile"
+        },
+        {
+          "label": "BLS May 2025 national OEWS employment",
+          "href": "https://www.bls.gov/news.release/ocwage.htm",
+          "note": "Table 1, detailed six-digit SOC rows"
+        },
+        {
+          "label": "May 2025 OEWS Survey Methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Concepts, pages 2–4"
+        },
+        {
+          "label": "BLS percentile wages",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentile definitions"
+        }
+      ]
+    },
+    {
+      "id": "source-3",
+      "title": "Nursing and psychology qualification",
+      "links": [
+        {
+          "label": "California BRN exam route",
+          "href": "https://www.rn.ca.gov/applicants/lic-exam.shtml",
+          "note": "Licensure by Examination"
+        },
+        {
+          "label": "Washington Board of Nursing RN requirements",
+          "href": "https://nursing.wa.gov/licensing/licensure-requirements/rn-license",
+          "note": "RN application types and licensure"
+        },
+        {
+          "label": "Texas Board of Nursing RN scope of practice",
+          "href": "https://www.bon.texas.gov/pdfs/practice_dept_pdfs/position_statements_pdfs/BON%20Position%20Statements%202025.pdf#page=75",
+          "note": "Position Statement 15.28"
+        },
+        {
+          "label": "NCSBN NCLEX",
+          "href": "https://www.nclex.com/",
+          "note": "RN licensure exam"
+        },
+        {
+          "label": "California Board of Psychology licensure",
+          "href": "https://www.psychology.ca.gov/applicants/instructions",
+          "note": "EPPP, CPLEE, supervised experience"
+        },
+        {
+          "label": "Texas BHEC psychologist licensure",
+          "href": "https://bhec.texas.gov/texas-state-board-of-examiners-of-psychologists/applying-for-a-psychology-license/how-to-become-a-licensed-psychologist/",
+          "note": "Licensed Psychologist requirements"
+        },
+        {
+          "label": "ASPPB EPPP",
+          "href": "https://asppb.net/exams/eppp/",
+          "note": "Psychology examination"
+        },
+        {
+          "label": "ABPP clinical neuropsychology specialty requirements",
+          "href": "https://abpp.org/application-information/learn-about-specialty-boards/clinical-neuropsychology/specialty-specific/",
+          "note": "Education and Training Requirements"
+        }
+      ]
+    },
+    {
+      "id": "source-4",
+      "title": "Documentation and decision tools",
+      "links": [
+        {
+          "label": "IHI SBAR tool",
+          "href": "https://www.ihi.org/library/tools/sbar-tool-situation-background-assessment-recommendation",
+          "note": "Situation, background, assessment and recommendation; includes worksheet"
+        },
+        {
+          "label": "AHA TeamSTEPPS Handoff toolkit",
+          "href": "https://www.aha.org/center/project-firstline/teamstepps-video-toolkit/handoff",
+          "note": "Handoff definition, ownership and acknowledgment sections"
+        },
+        {
+          "label": "Epic AI solutions",
+          "href": "https://www.epic.com/software/ai/",
+          "note": "Ambient documentation / AI workflow"
+        },
+        {
+          "label": "HHS HIPAA security",
+          "href": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+          "note": "Protecting electronic protected health information"
+        },
+        {
+          "label": "DOL overtime",
+          "href": "https://www.dol.gov/agencies/whd/overtime",
+          "note": "Covered nonexempt employees"
+        },
+        {
+          "label": "Federal Student Aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Compare aid offers and net price"
+        },
+        {
+          "label": "U.S. DOL Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/",
+          "note": "Paid jobs and indicated sponsor opportunities"
+        }
+      ]
+    }
+  ]
+}

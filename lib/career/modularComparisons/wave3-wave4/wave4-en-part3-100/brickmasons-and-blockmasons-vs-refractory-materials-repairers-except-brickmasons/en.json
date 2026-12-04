@@ -1,0 +1,597 @@
+{
+  "pairId": "brickmasons-and-blockmasons-vs-refractory-materials-repairers-except-brickmasons",
+  "locale": "en",
+  "title": "Brickmasons and Blockmasons vs. Refractory Materials Repairers: Build the Wall or Restore the Lining?",
+  "shortTitle": "Masonry vs. Refractory Repair",
+  "description": "Compare building masonry and industrial refractory repair through tools, working conditions, wages, entry routes, and a paper-only engineering exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Picture a building wall beside a furnace vessel: both may contain brick, but a straight wall and a heat-resistant lining answer different problems. Brickmasons and blockmasons build masonry assemblies using brick, block, and mortar. Refractory materials repairers in this comparison work on industrial equipment and linings; their occupational category explicitly excludes brickmasons. Choose the first path to investigate building layout and masonry courses; investigate the second if equipment condition, industrial linings, and maintenance records hold your attention. The O*NET masonry task list also includes certain furnace and refractory work, so the physical tasks can overlap; job classification and actual assignments require checking.",
+    "roleA": {
+      "badgeTitle": "Brickmasons and Blockmasons",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Brickmason; blockmason",
+      "keywords": "Brick, block, mortar, courses, lines, and levels"
+    },
+    "roleB": {
+      "badgeTitle": "Refractory Materials Repairers, Except Brickmasons",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Refractory materials repairer",
+      "keywords": "Furnaces, kilns, ladles, refractory linings, and repair records"
+    },
+    "interviewBoundaryTitle": "Two questions that expose the actual assignment",
+    "interviewBoundaryQuestions": [
+      "For masonry: when will a beginner learn wall layout, course alignment, and checks instead of only moving materials?",
+      "For refractory repair: which equipment and lining materials does this employer maintain, and who teaches a new employee the associated work and records?"
+    ],
+    "riasecBoundaryNote": "Holland labels describe interests, not competence, physical capacity, qualifications, or hiring outcomes. RCI reflects the three highest values in FermatMind's release vector; each occupation also has a separate RC interest code."
+  },
+  "topology": {
+    "title": "Two deliverables, one useful comparison",
+    "summary": "The tracks can be compared through an engineering record, but a public diagram does not assign its construction or repair to either occupation. Actual responsibilities depend on the employer and project. O*NET includes certain high-temperature and refractory-related tasks for brickmasons as well; an actual assignment determines how duties are divided.",
+    "ariaLabel": "Three masonry steps, three refractory-repair steps, and a shared paper-record interface",
+    "leftZoneTitle": "Building masonry",
+    "leftSteps": [
+      {
+        "title": "Understand the assembly",
+        "detail": "Read the assigned wall information and identify the location, openings, and alignment references that define the masonry work. A drawing is an input to be checked, not permission to change a design."
+      },
+      {
+        "title": "Make and check courses",
+        "detail": "In the occupation, brick, block, and mortar are used to form masonry. Lines and levels make alignment and course placement observable; the exact assignment and supervision are set by the employer."
+      },
+      {
+        "title": "Describe the result",
+        "detail": "Communicate the work location and any mismatch against the assigned information. A mason's observation and the project's final acceptance are separate responsibilities."
+      }
+    ],
+    "centerZoneTitle": "Shared paper record",
+    "upperBridge": {
+      "title": "Identify the object",
+      "line1": "A brick label in an industrial drawing does not by itself identify a building wall or the worker who made it.",
+      "line2": "Preserve the source, object, and labels before drawing a conclusion."
+    },
+    "lowerBridge": {
+      "title": "Keep unknowns visible",
+      "line1": "A paper note can list missing dimensions, condition records, and the question requiring review.",
+      "line2": "The public diagram does not identify a real approver or authorized executor."
+    },
+    "rightZoneTitle": "Refractory repair",
+    "rightSteps": [
+      {
+        "title": "Identify the equipment",
+        "detail": "Separate a furnace, kiln, or ladle and its lining from a building wall. An equipment identifier and an actual work order would be needed to associate a record with a particular asset."
+      },
+      {
+        "title": "Understand the lining",
+        "detail": "Refractory materials protect equipment exposed to demanding service conditions. A diagram may distinguish the hot-face layer, backup material, insulation, and shell without providing a repair instruction."
+      },
+      {
+        "title": "Record the boundary",
+        "detail": "A repair record and any inspection or acceptance decision have different purposes. The source used here does not name who may authorize work or return equipment to service."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences that affect the choice",
+    "summary": "The first four rows cover output, tools, conditions, and entry. Expand the remaining rows for employers, responsibility, schedules, and reasons to reconsider.",
+    "roleAColumn": "Brickmasons and Blockmasons",
+    "roleBColumn": "Refractory Materials Repairers",
+    "expandButtonLabel": "Show 4 more rows: employers, responsibility, schedules, and trade-offs",
+    "collapseButtonLabel": "Hide 4 rows: employers, responsibility, schedules, and trade-offs",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core deliverable",
+        "roleA": "A brick, block, or related masonry assembly made to the assigned layout. The visible result may be a wall, corner, or opening where alignment and dimensions matter. The O*NET task list also includes some high-temperature equipment and refractory-related work; wall work is one common context, not the occupation’s exclusive setting.",
+        "roleB": "Work on refractory material used in equipment such as furnaces, kilns, or ladles. The occupation covers building or repairing these linings while explicitly excluding brickmasons.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Brick, block, mortar, a mason's line, a level, and a trowel make the materials and alignment tangible. Ask which tools an apprentice is taught to use.",
+        "roleB": "Refractory material, equipment linings, and repair tools are the focus. The NETL diagram identifies hot-face brick, backup brick, heat isolation brick, ceramic fiber, and a steel shell; it is not a tool list or procedure.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment",
+        "roleA": "Construction work can involve lifting, carrying, bending, standing, and exposure to site conditions. A satisfying finished wall does not remove the physical cost of handling materials.",
+        "roleB": "Industrial equipment and refractory work can involve demanding environments and equipment-specific hazards. Ask about the actual location, access, physical demands, protective arrangements, and paid training for the job.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and training",
+        "roleA": "BLS lists a high school diploma or equivalent and apprenticeship as the typical entry education and training. A particular program has its own admission and paid-work terms.",
+        "roleB": "BLS lists a high school diploma or equivalent and moderate-term on-the-job training for this occupation. That category is not a guarantee of immediate independent work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Where the work fits",
+        "roleA": "Investigate masonry contractors and construction projects. Ask how the employer allocates crews between new building, repair, and other assigned work.",
+        "roleB": "Investigate employers responsible for industrial equipment or contracted maintenance. Ask which assets are in scope and whether the job is at one facility or requires travel.",
+        "defaultVisible": false
+      },
+      {
+        "id": "responsibility",
+        "dimension": "Checking and acceptance",
+        "roleA": "A worker may check assigned layout and workmanship. Authority to change a design or accept a finished assembly belongs to whoever the actual project designates.",
+        "roleB": "A worker's task or condition record is not itself authorization to start work, enter equipment, or return an asset to service. The real employer identifies the responsible people and procedures.",
+        "defaultVisible": false
+      },
+      {
+        "id": "schedule",
+        "dimension": "Scheduling and paid time",
+        "roleA": "Building work depends on project sequencing and site readiness. Ask how delays, travel, weather, and gaps between assignments affect paid hours.",
+        "roleB": "Equipment maintenance may be organized around a facility's needs. Ask about planned schedules, travel, shift expectations, and how interruptions affect pay; a job title alone does not establish their frequency.",
+        "defaultVisible": false
+      },
+      {
+        "id": "tradeoffs",
+        "dimension": "A reason to reconsider",
+        "roleA": "Repeated physical handling, outdoor conditions, and the patience to check one course after another may outweigh the appeal of seeing a wall take shape.",
+        "roleB": "Industrial conditions, equipment-specific rules, and the need to distinguish a lining observation from an authorized decision may be a poor fit even if the technology interests you.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One public lining diagram, two paper perspectives",
+    "summary": "The NETL diagram is the common industrial object for a paper-only simulation. Some tasks in the occupational sources overlap; the diagram does not identify actual workers or project authority.",
+    "triggerLabel": "Public source: ",
+    "triggerBody": "The DOE NETL slide labels hot-face, backup and heat-isolation brick, ceramic fiber and steel shell. Separately, imagine one equipment record E1 with an assigned masonry-brick work record and a separate lining-condition record. These assignments and records are hypothetical, not facts about the illustrated unit.",
+    "triggerCaveat": "The slide does not identify the people who constructed or repaired the depicted equipment, its present condition, a project approval, or permission to do work.",
+    "rows": [
+      {
+        "stage": "Document the assigned brick layer",
+        "roleLabel": "Simulated masonry worker",
+        "tone": "roleA",
+        "verifiedFacts": "The DOE diagram identifies brick layers. O*NET lists masonry work on some high-temperature equipment; the diagram names no actual worker.",
+        "openGaps": "The actual unit condition, completed work, project specifications and authority are unknown.",
+        "actionAndApproval": "In the simulation the masonry worker records the assigned brick-layer identifier, drawing reference and an unresolved interface question on E1, then sends the same paper record to the refractory representative. This is a record of a hypothetical assigned deliverable, not evidence of completed work."
+      },
+      {
+        "stage": "Review the lining interface",
+        "roleLabel": "Simulated refractory representative",
+        "tone": "roleB",
+        "verifiedFacts": "The same DOE illustration separately identifies brick, ceramic fiber and steel shell. The real status of each layer is not given.",
+        "openGaps": "The real asset condition and acceptance criteria are unavailable. The simulated E1 record needs the project’s specified interface and condition information.",
+        "actionAndApproval": "The refractory representative receives E1, identifies the ceramic-fiber interface and adds the missing condition-record question, then returns the combined record to the masonry representative and a simulated lead. This is a paper review, not a repair method or permission to enter equipment."
+      },
+      {
+        "stage": "Decide the paper handoff",
+        "roleLabel": "Simulated project lead",
+        "tone": "roleA",
+        "verifiedFacts": "E1 contains the hypothetical brick deliverable and the lining-interface question; the NETL image only supplies general layer labels.",
+        "openGaps": "The real project approver, authorized executor, acceptance criteria and equipment status are unknown.",
+        "actionAndApproval": "The simulated lead either returns the incomplete record or approves a paper disposition identifying the controlling project reference and assigned recipient. Only after simulated approval does a records coordinator distribute the note. Any real work or release requires the actual project’s own authorized decisions and conditions."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the paper handoff is complete",
+    "recoveryAcceptanceCriteria": "The paper record identifies the assigned brick layer and lining interface, preserves both unresolved condition and project-reference questions, and records a simulated return or approval and any subsequent transmission. It is not evidence of work completion or permission to operate equipment.",
+    "defenseLayerNote": "No start-up, shutdown, vessel entry, temperature control, material handling, or construction is part of this exercise."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry, and contractor licensing",
+    "summary": "Compare national employee wage distributions first, then turn a specific offer into an estimate of paid hours and training costs. A contractor's business revenue is not an employee wage.",
+    "salaryHeading": "The distributions overlap",
+    "salaryBody": "The 2025 U.S. OEWS annual wage estimates shown by O*NET cover two distinct occupations in the same market and period. At the 10th, 25th, 50th, 75th, and 90th percentiles, brickmasons and blockmasons are at $44,820, $51,110, $62,120, $79,350, and $100,010. Refractory materials repairers, except brickmasons, are at $40,590, $50,050, $61,290, $75,000, and $86,510. The medians differ by $830, but the distributions overlap substantially: the refractory 75th percentile exceeds the masonry median. These are employee wage estimates, not starting rates, guarantees, or evidence that one individual will earn more. OEWS wages exclude overtime premium and benefits.\n\nAn employee's cash pay depends on the offered rate and paid hours; a contracting business must also cover its own costs. Apprenticeship combines work and instruction, but admission, wages, instructional costs, and hours depend on the particular program. The refractory category's typical on-the-job training classification likewise does not specify an employer's wage progression or guarantee a vacancy. A higher hourly figure can produce less annual cash if fewer hours are paid. Shift premiums, travel treatment, benefits, and tool costs must be taken from the written terms of the actual opportunity.\n\nFor a five-year comparison, make one row per year for each route: expected paid hours multiplied by the written or explicitly assumed rate, less tuition, fees, required tools, and commuting or travel costs not reimbursed. Add the five annual results and show any borrowing separately; do not treat a national percentile as an apprentice rate or forecast. If either route requires unpaid time or an education expense, show that cash outflow in the year it occurs. Compare offers in the same locality and at a similar experience level, and keep health coverage and other benefits separate rather than silently converting them to wages.",
+    "certs": [
+      {
+        "name": "California C-29 masonry contractor classification",
+        "officialScope": "California's Contractors State License Board identifies C-29 as a masonry contractor classification.",
+        "workplaceBoundary": "A contractor classification concerns the contracting business and scope; it does not establish that every employee laying brick must personally hold a C-29 license. It also does not establish the right classification for every refractory project.",
+        "verificationTips": "Check the specific work and business with CSLB. For refractory work, ask CSLB which classification and requirements apply rather than assuming C-29 or a dedicated refractory license.",
+        "officialLinks": [
+          {
+            "label": "California contractor classifications",
+            "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Default.aspx"
+          }
+        ]
+      },
+      {
+        "name": "California C-61 limited specialty classification",
+        "officialScope": "CSLB describes a limited specialty contractor classification with separately identified specialty categories.",
+        "workplaceBoundary": "The existence of C-61 does not prove that a particular furnace, kiln, or lining job belongs in a given specialty. Scope and contractor status must be checked against the actual work.",
+        "verificationTips": "Use the CSLB classification information and ask the board about the proposed work before drawing a classification conclusion.",
+        "officialLinks": [
+          {
+            "label": "California C-61 limited specialty",
+            "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/C-61_Limited_Specialty/"
+          }
+        ]
+      },
+      {
+        "name": "Oregon Construction Contractors Board licensing",
+        "officialScope": "Oregon's Construction Contractors Board explains its contractor licensing process and associated business requirements.",
+        "workplaceBoundary": "The contractor's license and an employee's occupational title are different questions. This example does not establish a blanket individual-license rule or exemption for either occupation.",
+        "verificationTips": "Check the proposed work, business, and current requirements directly with Oregon CCB before offering contracting services.",
+        "officialLinks": [
+          {
+            "label": "Oregon CCB licensing",
+            "href": "https://www.oregon.gov/ccb/pages/ccb%20license.aspx"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions that make an offer comparable",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid hours",
+        "question": "What hours, travel, interruptions, and training time are paid, and which figures are estimates?"
+      },
+      {
+        "label": "Training costs",
+        "question": "What fees, required tools, wage steps, and instruction are stated for this specific opportunity?"
+      },
+      {
+        "label": "Core work",
+        "question": "When will a new employee learn layout and checking, or equipment and lining records, under supervision?"
+      },
+      {
+        "label": "Contracting",
+        "question": "If the offer involves subcontracting, which business holds the required license and insurance for this particular work?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Select the statements you want to investigate. The two lists are independent prompts, not a score or a hiring decision.",
+    "skillsHeading": "Skills to investigate",
+    "skillsOptions": [
+      {
+        "id": "wall-layout",
+        "track": "roleA",
+        "label": "Wall layout",
+        "summary": "You want to understand how a drawing, reference line, corner, and course relate to a finished masonry assembly.",
+        "interviewQuestions": [
+          "How does a beginner learn layout and alignment?",
+          "Who checks a trainee's work and explains a correction?"
+        ]
+      },
+      {
+        "id": "lining-record",
+        "track": "roleB",
+        "label": "Equipment and lining records",
+        "summary": "You want to distinguish an equipment identifier, a lining observation, and a repair record without treating them as interchangeable.",
+        "interviewQuestions": [
+          "Which equipment does this position cover?",
+          "What records and supervised training does a new hire learn?"
+        ]
+      },
+      {
+        "id": "source-reading",
+        "label": "Reading and communicating",
+        "summary": "You can identify what a drawing or work record actually says and separate it from assumptions and missing information.",
+        "interviewQuestions": [
+          "How are discrepancies reported?",
+          "Who decides whether a drawing or assignment changes?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "physical",
+        "label": "Physical demands",
+        "summary": "Compare actual lifting, bending, standing, access, and the support provided with your own needs.",
+        "interviewQuestions": [
+          "What physical tasks are assigned to a beginner?",
+          "What equipment and assistance are provided?"
+        ]
+      },
+      {
+        "id": "environment",
+        "label": "Work setting",
+        "summary": "A construction site and an industrial facility present different conditions. Find out where this specific position works and what training is provided.",
+        "interviewQuestions": [
+          "Where is the work performed?",
+          "How does the employer explain the site's hazards and responsibilities?"
+        ]
+      },
+      {
+        "id": "hours",
+        "label": "Schedule and travel",
+        "summary": "A published hourly rate is only one part of the offer. Paid hours, travel, interruptions, and shift expectations affect the practical choice.",
+        "interviewQuestions": [
+          "Where does paid time begin and end?",
+          "How much notice is given for changes in location or schedule?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What will a new employee learn and produce during the first month?",
+      "Who reviews the work and provides feedback?"
+    ],
+    "crossTrackNote": "Reading drawings and communicating observations can support both paths, but industrial lining knowledge does not automatically confer masonry skills, and masonry experience does not automatically confer equipment-specific authorization.",
+    "offlinePrintHint": "Print or save the questions that matter to you for a conversation with a training provider or employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: read the same lining diagram",
+    "summary": "Choose one paper-only track using page 8 of the public DOE NETL illustration.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public original: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Offline reading card: ",
+    "factSummary": "DOE NETL’s gasifier diagram labels hot-face brick, backup brick, heat isolation brick, ceramic fiber and steel shell; the slide describes high temperature, high pressure and lining stresses. It identifies no actual worker, damage record or approver. In this simulation one paper note passes from the masonry reader to the refractory reader, who adds a condition question and sends it to a simulated review lead.",
+    "publicLinks": [
+      {
+        "label": "DOE NETL presentation, page 8",
+        "href": "https://netl.doe.gov/projects/files/MicrostructureandChemicalCompositionofAl2O3Cr2O3andMgORichRefractoriesExposedtoPlasticAsh_030324.pdf#page=8",
+        "note": "Read the labels and slide text. The illustration is a public technical example, not a work order or an instruction."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: masonry reading",
+      "instruction": "Prepare the shared paper note: identify brick and non-brick labels, name a missing building-wall input and pass the record to the simulated refractory reader without attributing actual work to a brickmason."
+    },
+    "taskB": {
+      "title": "Track B: refractory reading",
+      "instruction": "Receive that same paper note. Distinguish the hot-face from the backup brick, add a missing asset-condition record and send it to the simulated review lead without making a repair decision."
+    },
+    "rubricTitle": "Check your paper answer",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track and meet both common checks plus both checks for that track.",
+    "rubricItems": [
+      "Common: Identify the DOE NETL diagram and correctly describe it as a gasifier-lining illustration.",
+      "Common: State that the source does not establish the worker's identity or actual approval; the note authorizes no physical work.",
+      "Track A: Identify hot-face brick, backup brick, and heat isolation brick as brick labels, and ceramic fiber and steel shell as separate non-brick labels.",
+      "Track A: Name a missing building-wall input and pass the paper note to the simulated refractory reader without claiming a brickmason made the lining.",
+      "Track B: Distinguish the separately labeled hot-face and backup brick without assigning a repair method.",
+      "Track B: Identify a missing asset-specific condition record and pass the updated paper note to a simulated reviewer; leave the real decision unknown."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "The DOE NETL gasifier-lining diagram labels hot-face, backup and heat isolation brick; ceramic fiber and steel shell are not brick labels. A building wall’s dimensions are absent. The image identifies no worker or actual approver and does not show a brickmason made the lining. To the simulated refractory reader: add the asset-condition question. This paper note authorizes no physical work.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "The DOE NETL gasifier-lining diagram separately labels hot-face brick and backup brick; it does not establish that either needs repair. An asset-specific condition record, worker identity and actual approval are unknown. After receiving the simulated shared note, I would add those missing fields and send it to the simulated review lead. This authorizes no physical work."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Choose the tool that answers your current question. You do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "Interest",
+        "tone": "roleA",
+        "title": "Explore work interests",
+        "description": "Use the Holland interest test if you are still deciding which kinds of activities to investigate.",
+        "purposeHint": "Use this when your direction is unclear.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Reflect",
+        "meta": "Work style",
+        "tone": "roleB",
+        "title": "Consider work style",
+        "description": "Reflect on activities and conditions you want to explore with the career planning and work style test.",
+        "purposeHint": "Use this when conditions and working style are your question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Another pair",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Place two other occupations side by side when another choice deserves closer examination.",
+        "purposeHint": "Use this after identifying another option.",
+        "ctaLabel": "Choose careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "Next actions",
+        "tone": "accent",
+        "title": "Record your questions",
+        "description": "Collect the questions and follow-up actions you want to discuss with employers or training providers.",
+        "purposeHint": "Use this when you are ready to follow up.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Brickmasons and Blockmasons",
+        "href": "/en/career/jobs/brickmasons-and-blockmasons"
+      },
+      {
+        "label": "Refractory Materials Repairers, Except Brickmasons",
+        "href": "/en/career/jobs/refractory-materials-repairers-except-brickmasons"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the practical difference between these jobs?",
+      "answer": "Brickmasons and blockmasons build masonry assemblies; refractory materials repairers in the named category work with refractory materials used in equipment and exclude brickmasons. A building wall's layout and an industrial lining's condition answer different questions. The presence of brick in a furnace diagram alone does not identify the person who installed it."
+    },
+    {
+      "id": "entry",
+      "question": "Can I enter either occupation without a college degree?",
+      "answer": "BLS lists high school or equivalent as the typical entry education for both categories, with apprenticeship for brickmasons and blockmasons and moderate-term on-the-job training for refractory materials repairers. A particular employer or program sets its own entry conditions. Compare its actual supervision, instruction, paid hours, and costs rather than assuming that a statistical category guarantees a job."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare pay and advancement?",
+      "answer": "Compare total paid hours and compensation, not just an hourly rate. A wage, shift payment, reimbursement, benefit, and contractor bid are different items, and the written offer determines their actual mix. Check whether the employer uses documented layout skills, equipment knowledge, or added responsibilities in grading and raises; those factors do not prove a specific income ceiling. Avoid a role that promises advancement but never teaches the core work. For same-area, similar-level offers, calculate annual paid hours times rate, subtract required personal costs, and compare benefits separately."
+    },
+    {
+      "id": "license",
+      "question": "Does either worker need a contractor license?",
+      "answer": "A person working as an employee and a business offering contracting services face different questions. California identifies C-29 as a masonry contractor classification, while Oregon has its own contractor licensing process. The right California classification for a particular refractory job is not established by the sources here; describe the proposed work to CSLB. Do not infer a universal personal-license requirement or exemption from a job title."
+    },
+    {
+      "id": "hazards",
+      "question": "Which job is safer or less physically demanding?",
+      "answer": "The available sources do not support a universal ranking. Masonry involves physical material handling, while industrial refractory work depends on the equipment and facility. Compare the actual task, work location, physical demands, training, protective arrangements, and supervision for each offer. The paper diagram in this comparison is not a safety assessment of an operating asset."
+    },
+    {
+      "id": "ai",
+      "question": "Can AI replace either job in 2026?",
+      "answer": "A software assistant can help summarize or analyze structured information, but that is not the same as laying masonry or evaluating an actual industrial lining. Microsoft describes Copilot features for questions about workbook data. A person must still check source values and context, and a software output does not grant authority to change a design or accept equipment. This source does not measure adoption in either occupation or predict a replacement percentage."
+    },
+    {
+      "id": "switch",
+      "question": "Can I move between masonry and refractory repair?",
+      "answer": "You can investigate a move, but a shared interest in materials does not make the jobs interchangeable. Someone moving toward masonry should examine supervised wall layout and course alignment; someone considering refractory work should investigate equipment-specific training and records. Ask how prior experience is assessed and what work and pay are offered during the transition."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupational tasks and national wages",
+      "links": [
+        {
+          "label": "O*NET: Brickmasons and Blockmasons",
+          "href": "https://www.onetonline.org/link/summary/47-2021.00",
+          "note": "Occupational tasks and identity, 47-2021.00."
+        },
+        {
+          "label": "O*NET: Refractory Materials Repairers, Except Brickmasons",
+          "href": "https://www.onetonline.org/link/summary/49-9045.00",
+          "note": "Occupational tasks and identity, 49-9045.00."
+        },
+        {
+          "label": "O*NET: Masonry national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2021.00",
+          "note": "2025 U.S. wage percentiles, BLS OEWS."
+        },
+        {
+          "label": "O*NET: Refractory repair national wages",
+          "href": "https://www.onetonline.org/link/localwages/49-9045.00",
+          "note": "2025 U.S. wage percentiles, BLS OEWS."
+        },
+        {
+          "label": "BLS occupational projections and characteristics",
+          "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm",
+          "note": "BLS rows 47-2021 and 49-9045: typical entry education and training; accessed through official browser."
+        }
+      ]
+    },
+    {
+      "id": "licensing",
+      "title": "State contractor licensing examples",
+      "links": [
+        {
+          "label": "California CSLB classifications",
+          "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Default.aspx",
+          "note": "C-29 is a masonry contractor classification; consult CSLB for the scope of an actual refractory job."
+        },
+        {
+          "label": "California CSLB C-61 limited specialty",
+          "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/C-61_Limited_Specialty/",
+          "note": "Limited specialty classification information; the listing alone does not resolve a particular lining project."
+        },
+        {
+          "label": "Oregon CCB licensing",
+          "href": "https://www.oregon.gov/ccb/pages/ccb%20license.aspx",
+          "note": "Contractor licensing process; distinguish business obligations from an employee's title."
+        }
+      ]
+    },
+    {
+      "id": "diagram-and-software",
+      "title": "Public technical illustration and software reference",
+      "links": [
+        {
+          "label": "DOE NETL refractory presentation",
+          "href": "https://netl.doe.gov/projects/files/MicrostructureandChemicalCompositionofAl2O3Cr2O3andMgORichRefractoriesExposedtoPlasticAsh_030324.pdf#page=8",
+          "note": "Page 8 labels the gasifier lining and describes service stresses. It does not identify workers or authorize actual work."
+        },
+        {
+          "label": "Microsoft: answers to data analysis questions in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/get-direct-answers-to-your-data-analysis-questions",
+          "note": "Describes a workbook-analysis feature; does not establish occupational adoption or replacement."
+        }
+      ]
+    },
+    {
+      "id": "paper-study",
+      "title": "Additional paper study references",
+      "links": [
+        {
+          "label": "Brick Industry Association dimension table",
+          "href": "https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf#page=4",
+          "note": "Table 1 modular brick dimensions."
+        },
+        {
+          "label": "OSHA heat exposure",
+          "href": "https://www.osha.gov/heat-exposure",
+          "note": "General heat hazards; not an assessment of a particular furnace."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day paper portfolio",
+    "title": "Build a portfolio without entering a worksite",
+    "summary": "Choose one track and make four separate paper documents using the free public sources. Each week has a distinct input and check. The portfolio is for exploration and does not qualify, license, or authorize anyone to perform trade work.",
+    "tracks": [
+      {
+        "id": "masonry",
+        "title": "Track A: masonry",
+        "badge": "Building masonry",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read https://www.onetonline.org/link/details/47-2021.00. Create a paper assignment map comparing a wall-related task and an O*NET-listed high-temperature equipment task. Check: cite the two task descriptions, identify the deliverable for each and do not instruct physical work."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf#page=4. Make a nominal-versus-specified modular-brick dimension card for width, height and length. Check: cite Table 1 and distinguish 4, 2⅔, 8 nominal inches from the source’s 3⅝, 2¼, 7⅝ specified example; it is not a wall design."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the DOE illustration at https://netl.doe.gov/projects/files/MicrostructureandChemicalCompositionofAl2O3Cr2O3andMgORichRefractoriesExposedtoPlasticAsh_030324.pdf#page=8. Prepare a paper interface list that pairs a labeled brick layer with its neighboring material and identifies two missing dimensions or assignment facts. Check: the image supplies no real work assignment, acceptance or equipment condition."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use https://www.onetonline.org/link/details/47-2021.00 and the DOE illustration at https://netl.doe.gov/projects/files/MicrostructureandChemicalCompositionofAl2O3Cr2O3andMgORichRefractoriesExposedtoPlasticAsh_030324.pdf#page=8 to draft a paper deliverable handoff. Include a source-referenced assigned layer, a missing drawing reference, a simulated receiving role and a reviewer question. Check: no real completion, approval or equipment operation is inferred."
+          }
+        ]
+      },
+      {
+        "id": "refractory",
+        "title": "Track B: refractory materials repair",
+        "badge": "Industrial lining",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read https://www.onetonline.org/link/summary/49-9045.00. Create a paper equipment-to-record map for three named equipment types, connecting each to a question about its own lining condition record. Check: retain the category’s exclusion of brickmasons and do not present the map as work instructions."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the DOE composition table at https://netl.doe.gov/projects/files/MicrostructureandChemicalCompositionofAl2O3Cr2O3andMgORichRefractoriesExposedtoPlasticAsh_030324.pdf#page=11. Make a paper comparison card for Aurex 30 SR and Aurex 75, listing their reported Cr₂O₃ and Al₂O₃ percentages. Check: 28.1/67.0 and 74.8/24.7 respectively; these laboratory material data do not select a lining for an asset."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read https://netl.doe.gov/projects/files/MicrostructureandChemicalCompositionofAl2O3Cr2O3andMgORichRefractoriesExposedtoPlasticAsh_030324.pdf#page=8 and prepare a paper stress-to-record matrix: list three reported lining stresses and the missing asset-specific condition data a reviewer would need. Check: separate general mechanisms from an actual diagnosis; do not prescribe operations."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use https://www.onetonline.org/link/summary/49-9045.00 and https://netl.doe.gov/projects/files/MicrostructureandChemicalCompositionofAl2O3Cr2O3andMgORichRefractoriesExposedtoPlasticAsh_030324.pdf#page=11 to create a paper condition-record template with equipment identity, material source, observation, unknowns and review status. Check: simulated fields are blank or explicitly assumed; no inspection, material handling or equipment release is performed."
+          }
+        ]
+      }
+    ]
+  }
+}

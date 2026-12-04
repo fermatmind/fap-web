@@ -1,0 +1,664 @@
+{
+  "pairId": "penetration-testers-vs-validation-engineers",
+  "locale": "zh-TW",
+  "title": "授權滲透測試工程師 vs 驗證與確效工程師：一份安全報告，能不能替新版完成驗收？",
+  "shortTitle": "授權滲透測試工程師 vs 驗證與確效工程師",
+  "description": "比較臺灣授權滲透測試工程師與驗證及確效工程師：書面範圍、風險報告和新版驗收的資格、薪資及工作代價。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "會議桌上擺著一份舊版安全報告，新版驗收卻還少一張附件。授權滲透測試工程師要先查誰同意、同意哪些範圍，報告能作證到什麼程度；驗證與確效工程師查新版有沒有符合預先定下的要求，把證據、偏差及允收分開。兩種工作都要追文件，專業目的不同。想做委外與內部安全評估，先問誰批准範圍。想把設備、製程或系統的要求變成可追溯的交付，先看確效文件及品質責任。這篇以授權、防禦報告與品質證據為例。",
+    "interviewBoundaryTitle": "面試時看這兩份工作成果",
+    "interviewBoundaryQuestions": [
+      "誰簽授權範圍，誰可以擴充？報告結論如何核定與交付？",
+      "職務以設備、製程、設計或系統為主？允收條件與最終放行由誰核定？"
+    ],
+    "riasecBoundaryNote": "何倫三碼取自本站興趣向量，供對照工作活動。能力、資格與任用條件各自查證。",
+    "roleA": {
+      "badgeTitle": "授權滲透測試工程師",
+      "riasecLabel": "何倫 ICR",
+      "aliases": "滲透測試工程師、資安滲透測試工程師",
+      "keywords": "書面授權、範圍清冊、證據索引、風險等級、改善追蹤"
+    },
+    "roleB": {
+      "badgeTitle": "驗證與確效工程師",
+      "riasecLabel": "何倫 ICR",
+      "aliases": "驗證工程、確效工程、設備或製程確效。按所屬製造或系統工作核對。",
+      "keywords": "需求追溯、允收基準、偏差、變更管制、驗證與確效"
+    }
+  },
+  "topology": {
+    "title": "讀得出報告覆蓋與驗收缺口",
+    "summary": "將版本、涵蓋的對象、待查與簽認點放入同一索引。不把收到一份報告當全部證據，也不把現場權責寫進未獲批准的欄。",
+    "ariaLabel": "授權滲透測試工程師及驗證與確效工程師的交接順序",
+    "leftZoneTitle": "授權滲透測試工程師",
+    "leftSteps": [
+      {
+        "title": "先讀授權來源",
+        "detail": "核批准人、工作範圍、適用版本與文件條件。"
+      },
+      {
+        "title": "核報告覆蓋",
+        "detail": "把報告能支持的主張和未涵蓋內容分欄。"
+      },
+      {
+        "title": "提交防禦評估摘要",
+        "detail": "由權責人核准傳閱及追蹤，變更內容需另取得同意。"
+      }
+    ],
+    "centerZoneTitle": "同一驗收識別",
+    "upperBridge": {
+      "title": "資安端交範圍與證明",
+      "line1": "授權對象、版本與責任人",
+      "line2": "新增或變更等委託方書面核"
+    },
+    "lowerBridge": {
+      "title": "確效端交驗收待辦",
+      "line1": "需求、允收與相符佐證",
+      "line2": "品質主管複核尚缺項"
+    },
+    "rightZoneTitle": "驗證與確效工程師",
+    "rightSteps": [
+      {
+        "title": "讀預定要求",
+        "detail": "從受控文件擷取適用版本、已批准允收及證據類型。"
+      },
+      {
+        "title": "對照證據",
+        "detail": "逐列核來源、版本、觀察與偏差，沒有資料就留待查。"
+      },
+      {
+        "title": "移交品質判定",
+        "detail": "保留補件人、複核者及決定期限，交有權者決定。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "八種日常工作差異",
+    "summary": "面試可請雇主說清會交哪一類報告、如何複核。跨製藥、醫材、設備、電子或資通服務時，適用規範和雇主的任用條件都要重查。",
+    "roleAColumn": "授權滲透測試工程師",
+    "roleBColumn": "驗證與確效工程師",
+    "expandButtonLabel": "展開其餘三個面向",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "id": "row-0",
+        "dimension": "交付物",
+        "defaultVisible": true,
+        "roleA": "交委託範圍內的滲透測試報告，標適用版本、風險等級、未涵蓋項及改善責任。若委託有約定，另請權責窗口以書面確認後續時點。",
+        "roleB": "交設備、製程、產品設計或系統的驗證及確效文件，讓需求、預先定下的允收、證據和偏差可以追溯。最終決定按所屬產業品質制度辦理。"
+      },
+      {
+        "id": "row-1",
+        "dimension": "一線工具和資料",
+        "defaultVisible": true,
+        "roleA": "讀書面委託、受測範圍清冊、證據索引與改善追蹤表。使用受控文件區，外部簡報先核報告字句可以交給誰。",
+        "roleB": "一線材料有需求表、驗證計畫、測試與簽收文件、設備和變更紀錄，以及偏差單。會用受控文件管理系統和表格把證據串到對應要求。"
+      },
+      {
+        "id": "row-2",
+        "dimension": "雇主與工作場域",
+        "defaultVisible": true,
+        "roleA": "公私部門可委託有明確範圍的滲透測試。資安院曾以滲透測試工程師名義招募；承辦單位、交證據的格式與揭露方式仍依組織。",
+        "roleB": "可能在製藥廠、醫材廠、設備與系統製造或其他工程服務。中化新豐有設備及製程確效樣本，永信有研發兼確效；任務廣於單一品保檢查。"
+      },
+      {
+        "id": "row-3",
+        "dimension": "日常代價",
+        "defaultVisible": true,
+        "roleA": "容易遇到交件期限、證據不能全數分享或客戶臨時要求擴充。問正式窗口、批准等待及報告退回由誰處理。若不喜歡反覆協調，索取可分享的交件時程。",
+        "roleB": "放行、設備改版或稽核前可能同時積欠證據，日常會在工程、製造和品質間追版次。若不想進現場或跨廠，先核職務的實驗、資料和會議比重。"
+      },
+      {
+        "id": "row-4",
+        "dimension": "授權與簽認",
+        "defaultVisible": true,
+        "roleA": "授權由適格的委託者批准，受託者交對應報告。資安能力鑑定可證明學習範圍，不能形成特定系統授權；納管機關的人力和監督另依規範。",
+        "roleB": "確效工程師按受控要求彙整證據和結論草案。品質與放行核准有各自的指定角色，個人任職或有專業訓練都不能代替品質制度。"
+      },
+      {
+        "id": "row-5",
+        "dimension": "學歷與作品",
+        "defaultVisible": false,
+        "roleA": "資訊、資工或相關經驗如何認列由雇主決定。紙面可展示授權清冊、報告的證據索引和缺項說明；雇主若要求證書，問其用途和級別。",
+        "roleB": "中化確效樣本列大學；永信相關醫材研發職另列碩士及指定科系。先核目的產業。可展示需求、允收欄與證據索引、偏差與複核角色。"
+      },
+      {
+        "id": "row-6",
+        "dimension": "專業發展",
+        "defaultVisible": false,
+        "roleA": "可從評估文件與專案協作，往安全治理、委外管理或產品安全統籌走。面試查是否能接更完整的授權、回報與採納責任。",
+        "roleB": "可走設備與系統、製程、設計查證或跨廠品質專案。若想由文件端進設計端，問能否參與制定要求及評估變更，不只代錄結果。"
+      },
+      {
+        "id": "row-7",
+        "dimension": "完工怎麼證明",
+        "defaultVisible": false,
+        "roleA": "每份報告有書面授權範圍、版本、來源、未涵蓋內容及交付對象。複查的結論依證明適用範圍核，不外推到增列模組。",
+        "roleB": "每個需求可找到預先批准的允收、同版證明、缺件或偏差與複核人。交件齊全之後，還須看是否由授權人作了放行決定。"
+      }
+    ]
+  },
+  "incident": {
+    "title": "同一交件單，有兩種不能代填的欄",
+    "summary": "情境模擬。週五上午 V45 的資安甲版只對 R1 查閱。確效乙版是 R2，查閱有簽收，匯出證據尚缺。",
+    "triggerLabel": "準備驗收：",
+    "triggerBody": "同一份交件索引出現兩版與兩件事情。要知道新範圍是否另有授權，也要知道新版的各項要求有沒有相符佐證。",
+    "triggerCaveat": "全程只查紙面與既有防禦性紀錄。實際受託範圍及品質制度按適用組織和合約確認。",
+    "recoveryAcceptanceTitle": "拿得出授權與相符的證明才算可判讀",
+    "recoveryAcceptanceCriteria": "資安側須能對到委託方批准版本及報告覆蓋；確效側逐列保留已有證據、缺件、補件者與複核結果。兩個簽認層次都保留，交有權者決定整體驗收。",
+    "defenseLayerNote": "核報告時以最少必要內容共享。報告摘要能支持的只有記載版本及範圍；別把缺件當失敗或把一個有簽收的欄外推成全體通過。",
+    "rows": [
+      {
+        "stage": "核範圍文件",
+        "roleLabel": "授權滲透測試工程師",
+        "tone": "roleA",
+        "verifiedFacts": "甲版摘要所列核准範圍 R1 只含查閱。",
+        "openGaps": "未見 R2 授權，匯出不在甲版。",
+        "actionAndApproval": "委託方資安窗口查是否有另行核准。"
+      },
+      {
+        "stage": "對照要求",
+        "roleLabel": "驗證與確效工程師",
+        "tone": "roleB",
+        "verifiedFacts": "乙版 R2 列查閱與匯出；查閱有同版簽收。",
+        "openGaps": "匯出缺同版附件。",
+        "actionAndApproval": "系統負責人補證，交品質主管。"
+      },
+      {
+        "stage": "保留報告覆蓋",
+        "roleLabel": "授權滲透測試工程師",
+        "tone": "roleA",
+        "verifiedFacts": "甲版可回查到已簽的委託範圍。",
+        "openGaps": "其與新版需求的關係待相關權責人確認。",
+        "actionAndApproval": "評估側說明文件邊界，提交已知及待查。"
+      },
+      {
+        "stage": "交品質追蹤",
+        "roleLabel": "驗證與確效工程師",
+        "tone": "roleB",
+        "verifiedFacts": "有一列同版簽收，另一列尚缺。",
+        "openGaps": "整體驗收決定沒有載明。",
+        "actionAndApproval": "確效側索引待補與來源，品質主管複核後按程序移交。"
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "比薪資，也核誰可以執行或確認",
+    "summary": "資安服務、設備確效和研發驗證的聘書應分開估。只有在同一職務內容、行業與期間都對得上時，才談充分的薪酬比較。",
+    "salaryHeading": "把計薪方式寫到兩張聘書",
+    "salaryBody": "勞動部詳細表 3 的資訊及通訊專業人員平均經常性月薪為新臺幣 75,442 元，表 12 電腦程式設計、諮詢及相關服務業同列 75,138 元；表 3 品管、工管及生管工程師為 60,621 元，表 5 藥品及醫用化學製品製造業同職類 77,809 元。均為 114 年 7 月全時受僱員工平均。前者是資安可能的鄰近寬組，後者只供部分製造任務的市場背景，兩職沒有精確對應且可能跨類，不能相減。\n\n資安評估受僱條件可分固定月薪、客戶現場及交件績效、差旅或待命；委外總額含公司費用。確效職另問是按廠區、製程導入或設備交付安排，有無輪班、外地支援或試產津貼。浮動給付依雇主書面，和工程合約金額分開看。\n\n按同城同級分固定保證年額、合約所列浮動與實際時間，把跨廠、下班審文件以及支援時數列入。定級要問資安評估範圍、證照、客戶複核或確效文件的獨立擬定、追偏差與主管簽認，各占多少考評比重。",
+    "certs": [
+      {
+        "name": "iPAS 資訊安全工程師初級／中級",
+        "officialScope": "官方分初、中級能力鑑定，簡章列建議對象及報名程序，可以依適合級等報考。",
+        "workplaceBoundary": "證明能力準備，實際委託書及授權另查；納管機關人員證照要求看適用責任規定。",
+        "verificationTips": "先核雇主是否採認，再詢問自身任用條件和報告審核流程。",
+        "officialLinks": [
+          {
+            "label": "iPAS 資訊安全工程師初、中級鑑定簡章",
+            "href": "https://www.ipas.org.tw/api/proxy/uploads/certification/ISE/115%E5%B9%B4%E5%BA%A6%E8%B3%87%E8%A8%8A%E5%AE%89%E5%85%A8%E5%B7%A5%E7%A8%8B%E5%B8%AB%E8%83%BD%E5%8A%9B%E9%91%91%E5%AE%9A%E7%B0%A1%E7%AB%A0%28%E5%88%9D%E3%80%81%E4%B8%AD%E7%B4%9A%29_1150129_20260129102918.pdf#page=7",
+            "note": "115 年 1 月 29 日版，第 7 頁建議報考者與報名程序。鑑定與授權分開。"
+          },
+          {
+            "label": "資安署｜資安專職人力及證照",
+            "href": "https://web.moda.gov.tw/ACS/laws/faq/03/636",
+            "note": "依法納管機關之配置、證照及職能訓練；不外推一般公司。"
+          },
+          {
+            "label": "資通安全管理法施行細則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030303",
+            "note": "第 6、7 條稽核改善文件、受託者選任及監督。只取防禦性文件責任。"
+          }
+        ]
+      },
+      {
+        "name": "醫療器材設計查證與確效文件",
+        "officialScope": "製造業者依規範就設計查證、確效及變更訂受控文件，依適用允收及結果留證。",
+        "workplaceBoundary": "屬製造與品質責任，不是個人通用執照。西藥、設備與其他產業依各自規範及雇主任用。",
+        "verificationTips": "帶一套合成需求與對應證據索引，問誰核偏差、變更及放行。",
+        "officialLinks": [
+          {
+            "label": "食藥署｜醫療器材品質管理系統準則",
+            "href": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f637552920197166929#page=7",
+            "note": "PDF 第 7–8 頁第 39–42 條，核醫療器材製造業的設計查證、確效、移轉及變更文件。"
+          },
+          {
+            "label": "食藥署｜醫材品質管理系統準則公告",
+            "href": "https://www.fda.gov.tw/Tc/newsContent.aspx?cid=3&id=26932",
+            "note": "法規及條文附件，定製造業者要求。"
+          },
+          {
+            "label": "食藥署｜西藥藥品優良製造規範",
+            "href": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f638285842403479777#page=406",
+            "note": "PE009-17，目錄與附則 15 的確效及文件原則；不延伸為操作或製程設定。"
+          },
+          {
+            "label": "台灣就業通｜中國化學製藥徵才",
+            "href": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/company_desc2.aspx?BRANCH_ID=&EMPLOYER_ID=34133",
+            "note": "2026 年 11 月 23 日新竹新豐，確效副工／工程師，載大學學歷及確效計畫、設備與製程工作，限該職缺。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "看聘書時多核三件事",
+    "interviewChecklistQuestions": [
+      {
+        "label": "委託範圍",
+        "question": "當客戶改口要加範圍時，哪份書面和哪位批准人是有效證明？"
+      },
+      {
+        "label": "驗收責任",
+        "question": "新人最先負責需求或哪一類確效附件，最終誰可以簽放行？"
+      },
+      {
+        "label": "工時分配",
+        "question": "從新版本、改版凍結到交件，多少時間在現場、遠端或跟不同組開會？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "用四週確認工作重心",
+    "summary": "用公開法規、範本與官方說明的欄位做合成紙面。材料無法讀取時，以週任務的欄位為替代；不碰正式環境和任何設備。",
+    "tracks": [
+      {
+        "id": "track-0",
+        "title": "授權資安軌｜看範圍和防禦證據",
+        "badge": "授權滲透測試工程師",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交授權範圍卡。讀資安法細則的委外段，把自造角色、批准來源、服務名稱與未涵蓋內容分四欄，請同伴指出一筆寫了內容但未有批准的欄。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交受控證據索引。用資安署維護計畫範本的系統清冊與分工，為兩份合成防禦性文件寫版本、查閱依據、保管窗口與適用層級，留一項尚無證明。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交改善追蹤紙。讀資安署稽核辦法及施行細則的改善欄，寫兩個假想的文件缺口、負責人、應回覆日期及複核形式，沒有技術設定或測試動作。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交受託交付說明。對照資安署專職問答與 iPAS 簡章，用聘用條件、能力證明、授權、交付相符性四欄列一筆自造工作，證明資格和授權各有來源。"
+          }
+        ]
+      },
+      {
+        "id": "track-1",
+        "title": "驗證與確效軌｜看需求與驗收文件",
+        "badge": "驗證與確效工程師",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交一張醫材需求追溯表。讀食藥署品質制度的設計查證與確效，為可回收收納袋的虛擬需求自設純文件允收欄、版本、批准人和佐證類型。請同伴核哪一條已有來源。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交驗證與確效名詞索引。用食藥署附則 15 的文件規劃與責任概念，各列設備、製程、系統一項抽象要求、結果來源及審閱角色，無任何參數。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交偏差報告封面。讀醫材準則變更管制，合成一份證據錯版的偏差，寫原要求、現在可證實的事、待補、負責人與應複核日期。刻意留一個尚未批准欄。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交職務與權責矩陣。核台灣就業通中化確效樣本與永信醫材研發職，逐列寫產業、學歷證明、交付文件及雇主未說明的核准角色，標明兩者描述不能延伸到所有確效職。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把喜歡的工作和能接受的條件分開勾",
+    "summary": "兩邊都要寫文件，差別在資安範圍與品質證明。把會議、現場、資料查閱及下班工時拿實際聘書核。",
+    "skillsHeading": "技能｜想練的成果",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "track": "roleA",
+        "label": "辨認有效授權",
+        "summary": "把批准角色、版本、未涵蓋範圍列出。",
+        "interviewQuestions": [
+          "委託文件有疑義時由哪個窗口改寫？"
+        ]
+      },
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "把結論對上已知證據",
+        "summary": "用報告索引連回受控文件，分開未核資訊。",
+        "interviewQuestions": [
+          "哪些附件須限制查閱、誰可解釋？"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "從要求找到允收證明",
+        "summary": "逐列連接需求、版本和已批准判據。",
+        "interviewQuestions": [
+          "缺件時誰能說明為何需要該項證明？"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "用偏差和改版資料追蹤",
+        "summary": "能分開從未給證據、已複核及待批准。",
+        "interviewQuestions": [
+          "工程與品質如何完成同版審查？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜能接受的日常",
+    "conditionsOptions": [
+      {
+        "id": "cond-0",
+        "track": "roleA",
+        "label": "能接受授權等待",
+        "summary": "客戶時程和書面確認不一定同時到位。",
+        "interviewQuestions": [
+          "權責人不在時由誰代理批准？"
+        ]
+      },
+      {
+        "id": "cond-1",
+        "track": "roleA",
+        "label": "願意就證據範圍反覆溝通",
+        "summary": "報告內容需視收件者權限留存。",
+        "interviewQuestions": [
+          "新進每天有多少時間寫和審報告？"
+        ]
+      },
+      {
+        "id": "cond-2",
+        "track": "roleB",
+        "label": "能接受跨部門與跨廠",
+        "summary": "製造、品質及設備交件的時程可能不同。",
+        "interviewQuestions": [
+          "你要等誰完成紀錄，能有多少現場支援？"
+        ]
+      },
+      {
+        "id": "cond-3",
+        "track": "roleB",
+        "label": "能在期限前把待查留白",
+        "summary": "放行與記錄的壓力並行，工作仍需可複核。",
+        "interviewQuestions": [
+          "遇未完成或證據不足，交誰重排？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "誰簽授權範圍，誰可以擴充？報告結論如何核定與交付？",
+      "職務以設備、製程、設計或系統為主？允收條件與最終放行由誰核定？"
+    ],
+    "crossTrackNote": "若你兩樣都想做，面試先問新人能獨立交哪份書面，接核人怎麼反饋，再比較投入與學歷。",
+    "offlinePrintHint": "列印後，每欄圈一條帶去問。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：有舊版資安報告，新版可以驗收嗎",
+    "summary": "用五分鐘只對照交件文件，寫一張待查便條，不連線、不執行工具或測任何真實對象。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開參考文件：",
+    "publicLinks": [
+      {
+        "label": "資安署資通安全維護計畫範本目錄",
+        "href": "https://moda.gov.tw/ACS/laws/documents/680",
+        "note": "2026 年 10 月 7 日範本及 2026 年 6 月 1 日附件，核分工、盤點與改善追蹤。"
+      },
+      {
+        "label": "食藥署｜醫療器材品質管理系統準則",
+        "href": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f637552920197166929#page=7",
+        "note": "PDF 第 7–8 頁第 39–42 條，核醫療器材製造業的設計查證、確效、移轉及變更文件。"
+      }
+    ],
+    "factSummaryHeading": "桌面題面：",
+    "factSummary": "官方文件用途：資安署範本分資通系統及維護責任，食藥署醫材準則以查證、允收與變更控制說明文件責任。這裡只做紙面核對。\n\n合成情境：交件單 V45，週五上午。資安摘要甲版對應核准範圍 R1，只有「查閱」模組，未納入「匯出」；未見 R2 書面授權。確效矩陣乙版要求 R2 的查閱與匯出兩項，只有查閱項有同版簽收證明，匯出欠附件。委託方資安窗口決定範圍；系統負責人補同版證據，品質主管複核確效。未給整體驗收決定。",
+    "taskA": {
+      "title": "A 軌｜交授權追蹤便條",
+      "instruction": "標 V45、時段與甲乙來源，分列 R1 授權、未涵蓋及須確認的文件。乙版缺件交品質主管，不能填整體通過。"
+    },
+    "taskB": {
+      "title": "B 軌｜交確效缺件便條",
+      "instruction": "標 V45、時段及甲乙來源，分列 R2 兩項證據、缺件與補件複核人。授權問題送委託方資安窗口，不填整體通過。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "共用兩項加本軌兩項，四項都到位即完成。",
+    "rubricItems": [
+      "共用：寫 V45、週五上午，資安甲版與確效乙版分列。",
+      "共用：寫出另一軌的待查與接手人，整體驗收未知。",
+      "A軌：R1 只涵蓋查閱，匯出不在內，R2 未見授權。",
+      "A軌：委託方資安窗口確認 R2 是否另有書面授權。",
+      "B軌：R2 查閱有簽收，匯出缺同版證據，分欄保留。",
+      "B軌：系統負責人補，品質主管複核確效。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "V45 週五上午，甲版 R1 授權只列查閱，沒有匯出，也未見 R2 書面授權，請委託方資安窗口查是否有另行核准。乙版 R2 查閱有同版簽收，匯出附件缺件，交品質主管續查。兩張單保留來源，目前不能填整體驗收通過。先標明尚待補書面授權，再用已批准範圍交現有報告。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "V45 週五上午，乙版 R2 兩項中，查閱有同版簽收，匯出缺件。請系統負責人補 R2 證明，品質主管複核。甲版 R1 只含查閱，匯出未涵蓋，未見 R2 書面授權，交委託方資安窗口查。整體驗收待決，兩份文件獨立保留。把待補附件與未批准範圍分欄登記，便於收件人各自覆核。"
+  },
+  "tools": {
+    "title": "決定下一步要證明什麼",
+    "summary": "按興趣、工作條件、相鄰職業或面試待查，各自選用工具。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "整理你想做的日常活動",
+        "description": "想知道偏向釐清權責、找可查證據還是辨認可用的測試證據，先整理興趣。",
+        "ctaLabel": "探索興趣",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "purposeHint": "還在找方向"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對喜歡的工作方式",
+        "description": "核對你可接受的客戶溝通、跨廠、排程與正式文件責任。",
+        "ctaLabel": "整理工作條件",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "purposeHint": "已知道自己在乎什麼"
+      },
+      {
+        "id": "compare",
+        "badge": "職業比較",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換一對職業比較",
+        "description": "也想看資安分析、製程工程或品質工程，換成兩個真正要投的方向。",
+        "ctaLabel": "比較其他工作",
+        "href": "/zh-TW/career/compare",
+        "purposeHint": "有另一個選項"
+      },
+      {
+        "id": "worksheet",
+        "badge": "下一個行動",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留下面試查證紀錄",
+        "description": "留好想查的授權入口、可追文件及職缺核准人。",
+        "ctaLabel": "使用探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet",
+        "purposeHint": "準備跟現職人員聊"
+      }
+    ],
+    "profileLinksLabel": "讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "授權滲透測試工程師職業檔案",
+        "href": "/zh-TW/career/jobs/penetration-testers"
+      },
+      {
+        "label": "驗證與確效工程師職業檔案",
+        "href": "/zh-TW/career/jobs/validation-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-0",
+      "question": "授權資安和確效都寫測試報告，要看哪個差異？",
+      "answer": "前者報告要對得上委託方允許的範圍和版本；後者交一條條要求如何以文件、證明或偏差支持允收。需求一改，要分開確認授權及品質要求。"
+    },
+    {
+      "id": "faq-1",
+      "question": "拿到兩個錄取條件，待遇應怎麼折算？",
+      "answer": "先分保證本薪、津貼、差旅、待命與浮動績效，依書面。定級問證照、可接案範圍、能否制定允收與追偏差。只代貼報告或轉交附件要問成長。同城同級比保證年額、浮動估算及實際工時。"
+    },
+    {
+      "id": "faq-2",
+      "question": "2026 年表格工具能把驗收表直接判成通過嗎？",
+      "answer": "Excel 條件式格式可標示版本差異或欄位沒填。是否已獲授權、該證明能否支持指定要求，需要有權人讀原件並作決定。自動顯示只用來找待審，紙面可替代。"
+    },
+    {
+      "id": "faq-3",
+      "question": "iPAS 能直接授權我替客戶做評估嗎？",
+      "answer": "鑑定提供能力線索，委託範圍由適格的委託者依書面批准。有些納管機關另查資安專業證照或職能訓練，不能用證書替代服務授權。"
+    },
+    {
+      "id": "faq-4",
+      "question": "驗證與確效職跟品管、品保完全一樣嗎？",
+      "answer": "先核必交結果。若要把要求轉成計畫和允收、統整設備或製程變更證據，偏確效；例行查驗、品質制度或出貨審查另有工作重點，兼任時問比重。"
+    },
+    {
+      "id": "faq-5",
+      "question": "已簽收一項要求，剩下能先視為完成嗎？",
+      "answer": "只登記有同版、可追及由有權者簽收的那一列。其餘保留缺件、待補和複核窗口，等整體決策有明確依據再回填。"
+    },
+    {
+      "id": "faq-6",
+      "question": "要在資訊與製造之間轉職，第一張作品怎麼選？",
+      "answer": "資訊方向可寫安全評估的授權及證據索引，製造方向寫預定允收、偏差和補件人。兩份都用合成資料，讓面試官能指出你如何分辨已知、未核和責任。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "source-0",
+      "title": "勞動部薪資原表",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/",
+          "note": "115 年 5 月發布。114 年 7 月全時受僱員工平均經常性月薪，與 113 年全年所得分開。"
+        },
+        {
+          "label": "勞動部詳細表 3｜資通訊專業人員",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=31",
+          "note": "PDF 第 31 頁，資訊及通訊專業人員 75,442 元。"
+        },
+        {
+          "label": "勞動部詳細表 12｜電腦程式業別",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=122",
+          "note": "PDF 第 122 頁，電腦程式設計、諮詢及相關服務業的資訊及通訊專業人員 75,138 元。"
+        },
+        {
+          "label": "勞動部詳細表 3｜專業人員",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30",
+          "note": "PDF 第 30 頁，物理治療師 46,928 元，專業人員 67,806 元，品管、工管及生管工程師 60,621 元。"
+        },
+        {
+          "label": "勞動部詳細表 5｜藥品及醫用化學製品製造業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=49",
+          "note": "PDF 第 49 頁，藥品及醫用化學製品製造業的品管、工管及生管工程師 77,809 元。此為相鄰產業職群，不能替代確效職。"
+        }
+      ]
+    },
+    {
+      "id": "source-1",
+      "title": "授權、稽核及人員",
+      "links": [
+        {
+          "label": "資通安全管理法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030297",
+          "note": "第 10 條納管機關委外管理，受託方資安責任依適用情形及契約確認。"
+        },
+        {
+          "label": "資通安全管理法施行細則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030303",
+          "note": "第 6、7 條稽核改善文件、受託者選任及監督。只取防禦性文件責任。"
+        },
+        {
+          "label": "資安署資通安全維護計畫範本目錄",
+          "href": "https://moda.gov.tw/ACS/laws/documents/680",
+          "note": "2026 年 10 月 7 日範本及 2026 年 6 月 1 日附件，核分工、盤點與改善追蹤。"
+        },
+        {
+          "label": "資通安全維護計畫實施情形稽核辦法",
+          "href": "https://moda.gov.tw/ACS/laws/regulations/9045",
+          "note": "115 年 1 月 5 日修正資料與正式法規入口。用稽核證明及改善追蹤權責。"
+        },
+        {
+          "label": "資安署｜資安專職人力及證照",
+          "href": "https://web.moda.gov.tw/ACS/laws/faq/03/636",
+          "note": "依法納管機關之配置、證照及職能訓練；不外推一般公司。"
+        },
+        {
+          "label": "iPAS 資訊安全工程師初、中級鑑定簡章",
+          "href": "https://www.ipas.org.tw/api/proxy/uploads/certification/ISE/115%E5%B9%B4%E5%BA%A6%E8%B3%87%E8%A8%8A%E5%AE%89%E5%85%A8%E5%B7%A5%E7%A8%8B%E5%B8%AB%E8%83%BD%E5%8A%9B%E9%91%91%E5%AE%9A%E7%B0%A1%E7%AB%A0%28%E5%88%9D%E3%80%81%E4%B8%AD%E7%B4%9A%29_1150129_20260129102918.pdf#page=7",
+          "note": "115 年 1 月 29 日版，第 7 頁建議報考者與報名程序。鑑定與授權分開。"
+        },
+        {
+          "label": "國家資通安全研究院｜滲透測試工程師用人樣本",
+          "href": "https://download.nics.nat.gov.tw/api/v4/file-service/UploadFile/attachfilenew/1130429_%E8%B3%87%E5%AE%89%E9%99%A2%E5%BE%B5%E6%89%8D%E5%85%AC%E5%91%8A_%E6%AA%A2%E6%B8%AC%E9%98%B2%E7%A6%A6%E4%B8%AD%E5%BF%83-%E6%BB%B2%E9%80%8F%E6%B8%AC%E8%A9%A6%E7%B5%84_%E6%BB%B2%E9%80%8F%E6%B8%AC%E8%A9%A6%E5%B7%A5%E7%A8%8B%E5%B8%AB%28%E5%8F%B0%E5%8C%97%29.pdf#page=1",
+          "note": "第 1 頁是具名實際用人案例；只有該次聘用條件，非全業界法定資格。"
+        }
+      ]
+    },
+    {
+      "id": "source-2",
+      "title": "跨產業驗證與確效",
+      "links": [
+        {
+          "label": "食藥署｜醫療器材品質管理系統準則",
+          "href": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f637552920197166929#page=7",
+          "note": "PDF 第 7–8 頁第 39–42 條，核醫療器材製造業的設計查證、確效、移轉及變更文件。"
+        },
+        {
+          "label": "食藥署｜醫材品質管理系統準則公告",
+          "href": "https://www.fda.gov.tw/Tc/newsContent.aspx?cid=3&id=26932",
+          "note": "法規及條文附件，定製造業者要求。"
+        },
+        {
+          "label": "食藥署｜西藥藥品優良製造規範",
+          "href": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f638285842403479777#page=406",
+          "note": "PE009-17，目錄與附則 15 的確效及文件原則；不延伸為操作或製程設定。"
+        },
+        {
+          "label": "美國 O*NET｜Validation Engineers",
+          "href": "https://www.onetonline.org/link/details/17-2112.02",
+          "note": "職務交付含確效計畫、設備、製程與系統，與臺灣資格和統計分開。"
+        },
+        {
+          "label": "台灣就業通｜中國化學製藥徵才",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/company_desc2.aspx?BRANCH_ID=&EMPLOYER_ID=34133",
+          "note": "2026 年 11 月 23 日新竹新豐，確效副工／工程師，載大學學歷及確效計畫、設備與製程工作，限該職缺。"
+        },
+        {
+          "label": "永信藥品｜醫療器材研發工程師徵才",
+          "href": "https://www.ysp.com.tw/tw/hr_recruit_detail/85/%E9%86%AB%E7%99%82%E5%99%A8%E6%9D%90%E7%A0%94%E7%99%BC%E5%B7%A5%E7%A8%8B%E5%B8%AB%28%E7%94%9F%E6%8A%80%E7%A0%94%E7%A9%B6%E8%99%95%29",
+          "note": "雇主原頁載醫材相關研發及確效交付、碩士及科系要求，限此職缺。"
+        },
+        {
+          "label": "Microsoft Support｜Excel 條件式格式",
+          "href": "https://support.microsoft.com/zh-tw/excel/use-conditional-formatting-to-highlight-information-in-excel",
+          "note": "醒目提示由輸入值及設定規則決定；可用紙面欄位代替。"
+        }
+      ]
+    }
+  ]
+}

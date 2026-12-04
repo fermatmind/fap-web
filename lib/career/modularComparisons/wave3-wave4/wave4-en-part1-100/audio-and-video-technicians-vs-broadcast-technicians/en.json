@@ -1,0 +1,562 @@
+{
+  "pairId": "audio-and-video-technicians-vs-broadcast-technicians",
+  "locale": "en",
+  "title": "Audio and Video Technicians vs. Broadcast Technicians: Who Checks the Feed?",
+  "shortTitle": "Audio and Video Technicians vs. Broadcast Technicians",
+  "description": "Compare US event audio and video work with broadcast monitoring, pay, training, credentials and signal handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A speaker begins a presentation. People in the room hear the microphone, but the remote audience reports silence. An audio and video technician can trace the microphone and production feed at the venue. A broadcast technician can check the program signal at the points assigned to the broadcast operation. They compare what each can actually observe before the person authorized by the production decides what to do next.\n\nThe work can overlap. Audio and video technicians set up, maintain and dismantle microphones, cables, mixing equipment, cameras, monitors and related gear for live or recorded events. Broadcast technicians set up, operate and maintain equipment used to acquire, edit and transmit audio and video for radio or television programming. A small team may assign one person work on both sides of that boundary. The job description and the actual signal path tell you more than the title alone.\n\nHolland RCA and Holland CRI are the top three interest dimensions in FermatMind's respective profiles. The labels suggest activities to explore, not a certification or proof that someone can safely connect equipment or run a live broadcast.\n",
+    "roleA": {
+      "badgeTitle": "Audio and video technician",
+      "riasecLabel": "Holland RCA",
+      "aliases": "AV technician, audio visual specialist",
+      "keywords": "Microphones, mixing consoles, venue feeds"
+    },
+    "roleB": {
+      "badgeTitle": "Broadcast technician",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Broadcast operations technician, control operator",
+      "keywords": "Program sources, monitoring, incident logs"
+    },
+    "interviewBoundaryTitle": "Where does my responsibility end?",
+    "interviewBoundaryQuestions": [
+      "Which sources and handoff points would I check?",
+      "Who authorizes and performs a backup switch?"
+    ],
+    "riasecBoundaryNote": "Interest codes suggest activities to explore; they do not establish competence or work authorization."
+  },
+  "topology": {
+    "title": "From microphone to viewer",
+    "summary": "Trace observations through a shared program feed.",
+    "ariaLabel": "Venue and broadcast signal checks",
+    "leftZoneTitle": "Venue A/V",
+    "leftSteps": [
+      {
+        "title": "Prepare",
+        "detail": "Identify sources and input channels."
+      },
+      {
+        "title": "Check",
+        "detail": "Observe the source meter and room output."
+      },
+      {
+        "title": "Hand over",
+        "detail": "Report source, time and last verified point."
+      }
+    ],
+    "centerZoneTitle": "Production feed",
+    "upperBridge": {
+      "title": "Feed to desk",
+      "line1": "Identify the source.",
+      "line2": "Describe the handoff point."
+    },
+    "lowerBridge": {
+      "title": "Status to venue",
+      "line1": "Record the next observation.",
+      "line2": "Keep unknowns open."
+    },
+    "rightZoneTitle": "Broadcast",
+    "rightSteps": [
+      {
+        "title": "Receive",
+        "detail": "Check the assigned incoming point."
+      },
+      {
+        "title": "Monitor",
+        "detail": "Compare the authorized program monitor."
+      },
+      {
+        "title": "Escalate",
+        "detail": "Log observations and follow the designated approval path."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Compare handoffs, work conditions and authority.",
+    "roleAColumn": "Audio and video technician",
+    "roleBColumn": "Broadcast technician",
+    "expandButtonLabel": "Show work conditions, entry route and authority",
+    "collapseButtonLabel": "Hide work conditions, entry route and authority",
+    "rows": [
+      {
+        "id": "r1",
+        "dimension": "Main output",
+        "roleA": "A prepared and checked collection of venue inputs, displays or recording feeds. For a conference or concert, the deliverable can be a checked microphone, speaker and display setup ready for rehearsal.",
+        "roleB": "Equipment and monitored program signals for acquiring, editing or transmitting programming. In a radio or television workflow, acquisition, editing and transmission can require distinct equipment checks and logs.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r2",
+        "dimension": "Tools",
+        "roleA": "Microphones, cables, speakers, mixing boards, cameras, monitors and recording software. A recording assignment may involve cameras, monitors, media servers and handling recorded audio or video.",
+        "roleB": "Program sources, broadcast control and monitoring equipment, logs and transmission systems. Broadcast equipment can include systems used to acquire and transmit programs; the role can also involve editing recorded material.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r3",
+        "dimension": "Working location",
+        "roleA": "A meeting room, venue or other production location depending on the assignment. Employers and assignments can include venues, educational institutions and organizations presenting events. Travel and teardown need to be checked in the actual offer.",
+        "roleB": "A broadcast facility or production location depending on the station and assignment. Broadcasting and other information-sector employers can organize coverage around program schedules. Confirm the rota and duties for the actual station.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r4",
+        "dimension": "First troubleshooting question",
+        "roleA": "At which input or production handoff is the signal last observed?",
+        "roleB": "What is present at the assigned incoming and outgoing monitoring points?",
+        "defaultVisible": true
+      },
+      {
+        "id": "r5",
+        "dimension": "Handoff",
+        "roleA": "Identify the source, channel, time and last verified observation.",
+        "roleB": "Log the incoming and output checks and pass unresolved findings to the designated lead.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r6",
+        "dimension": "Work conditions",
+        "roleA": "Setup and teardown can require moving equipment and working around an event schedule.",
+        "roleB": "Live programming may require shifts and prompt attention to signal faults; confirm the actual rota.",
+        "defaultVisible": false
+      },
+      {
+        "id": "r7",
+        "dimension": "Entry route",
+        "roleA": "Education can range from a high school diploma to college depending on the position, with practical training.",
+        "roleB": "BLS describes an associate degree as typical for broadcast technicians, with on-the-job training for the equipment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "r8",
+        "dimension": "Authority",
+        "roleA": "Follow the event's procedures and the scope of any installation work.",
+        "roleB": "Follow the station's assigned responsibilities and authorization for changes or transmitter work.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A silent remote feed",
+    "summary": "On the venue side, a technician can identify the microphone channel, check the console's assigned input and report whether an audio meter responds at the specified handoff point. On the broadcast side, a technician can compare the received feed and the authorized program monitor, then log the observation and time. A moving meter at one point confirms an observation at that point. It does not prove that the recording, outgoing program or remote viewer has usable sound.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "At 10:00 the microphone meter moves and the room speaker is audible. At 10:02 a viewer reports silent video.",
+    "triggerCaveat": "This is an invented production. Follow the actual production or station procedure.",
+    "rows": [
+      {
+        "stage": "Venue observation",
+        "roleLabel": "Audio and video technician",
+        "tone": "roleA",
+        "verifiedFacts": "The source meter moved and the room speaker was audible.",
+        "openGaps": "The production handoff remains unchecked.",
+        "actionAndApproval": "Report the source and last verified point to the designated recipient."
+      },
+      {
+        "stage": "Program monitoring",
+        "roleLabel": "Broadcast technician",
+        "tone": "roleB",
+        "verifiedFacts": "A viewer reported silence at 10:02.",
+        "openGaps": "Incoming and outgoing checks have not been documented.",
+        "actionAndApproval": "The producer approves a backup switch; the designated operator would execute it."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close the incident",
+    "recoveryAcceptanceCriteria": "Record the handoff, incoming and outgoing observations and confirm the approved recovery through the designated monitor.",
+    "defenseLayerNote": "A useful handoff names the source, observation point, time and person who will check the next point. If the source has signal but the receiving side has not yet checked its monitor, the gap stays open. A production director or another person designated by the station or event plan decides whether to switch to a backup. The technician assigned to execute that switch follows the actual local procedure. This is an editorial simulation, not a claim that every station uses one universal approval chain. When interviewing, ask an event employer whether the job includes load-in, rehearsal, live operation and teardown, and who reviews the patch plan. Ask a broadcast employer which sources and outputs are monitored, how incidents are logged and who can authorize a change during a live program. A “broadcast engineer” posting may include responsibilities beyond the technician tasks in the national occupational category."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "Read wage distributions and separate credentials from work authority.",
+    "salaryHeading": "US national pay",
+    "salaryBody": "The May 2025 national wage distributions overlap substantially. The median is $58,100 for audio and video technicians and $59,570 for broadcast technicians, while the broadcast category has both the lower 10th percentile and the higher 90th percentile. The five annual points from the 10th through the 90th percentile are $37,990, $46,390, $58,100, $77,560 and $100,650 for audio and video technicians. For broadcast technicians they are $31,390, $40,320, $59,570, $83,520 and $123,670. These are two separate national occupational categories, not starting salaries or a prediction of what a particular worker would earn by switching jobs.\n\nBLS OEWS measures employees' straight-time gross wages. It excludes self-employed people, overtime, shift differentials and employer benefit costs. A freelance event day rate and an employee's annual wage are therefore not directly interchangeable. A day rate must cover unpaid preparation, equipment, insurance, travel and gaps between bookings before it can be compared with an employee offer.\n\nFor each written offer, calculate guaranteed base hours and pay, then list overtime rules, shift premiums, benefits, travel and who supplies equipment separately. Compare the net cost of an associate program or other training after grants, borrowing costs, whether on-the-job training is paid, and the point at which earnings start. A five-year worksheet can display assumptions and cumulative cash flow, but neither national wage distribution tells you which individual route will earn more. For an event A/V route that hires after high school, a worker might begin paid setup work earlier while learning the equipment; any course or certificate still has its own net cost. A broadcast route built around an associate program may place tuition and borrowing before full-time earnings, although the actual offer and paid work during study vary. By the end of year five, compare each route’s five-year gross earnings (paid months multiplied by assumed monthly gross pay) less its net tuition, fees and borrowing costs in dollars. Use the same time window, state the hours and pay assumptions, and keep taxes and benefits separate unless calculated consistently for both. An earlier start is not a guaranteed financial advantage: hours, pay and debt differ by individual.",
+    "certs": [
+      {
+        "name": "SBE Certified Broadcast Technologist",
+        "officialScope": "The Society of Broadcast Engineers offers the Certified Broadcast Technologist credential. The exam route has no experience prerequisite according to SBE. Certification is evidence of knowledge under that program; it does not itself grant authority to make changes to a station's signal path or act as a state electrical contractor.",
+        "workplaceBoundary": "Certification does not itself authorize a station switch or state electrical work.",
+        "verificationTips": "Check the SBE certification page.",
+        "officialLinks": [
+          {
+            "label": "SBE CBT",
+            "href": "https://sbe.org/certification/certification-levels/certified-broadcast-technologist-cbt/"
+          }
+        ]
+      },
+      {
+        "name": "California C-7 contractor classification",
+        "officialScope": "An adjacent job installing permanent systems can have a different legal boundary from operating a temporary show setup. California's C-7 classification describes a contractor scope for energy-limited communication and low-voltage systems, including certain sound and closed-circuit video systems. The description excludes low-voltage fire alarm systems. It is a contractor classification, not a universal personal license for all venue or broadcast technicians.",
+        "workplaceBoundary": "A contractor classification applies to the work within its described scope.",
+        "verificationTips": "Check the California Contractors State License Board.",
+        "officialLinks": [
+          {
+            "label": "California C-7",
+            "href": "https://www.cslb.ca.gov/about_us/library/licensing_classifications/Licensing_Classifications_Detail.aspx?Class=C7"
+          }
+        ]
+      },
+      {
+        "name": "Washington limited energy 06",
+        "officialScope": "Washington's limited energy system specialty 06 covers specified low-voltage signaling and power-limited circuits, including commercial and residential amplified sound and public address systems. The scope and exceptions matter. Do not infer from either state example that simply monitoring a program requires that electrical credential, or that an event technician is authorized to install permanent building wiring. Ask the relevant state authority and the employer which work is actually assigned.",
+        "workplaceBoundary": "Check assigned installation work and exceptions rather than assuming a monitoring role requires it.",
+        "verificationTips": "Read the state scope and licensing guidance.",
+        "officialLinks": [
+          {
+            "label": "Washington 06 scope",
+            "href": "https://app.leg.wa.gov/wac/default.aspx?cite=296-46B-920"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare written offers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay",
+        "question": "What hours, premiums and benefits are guaranteed?"
+      },
+      {
+        "label": "Equipment",
+        "question": "Who supplies equipment and covers travel?"
+      },
+      {
+        "label": "Training",
+        "question": "Is training time paid and who approves work?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper portfolio",
+    "summary": "Use public sources and invented records; do not operate a real system.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Event audio and video",
+        "badge": "Event audio and video",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's audio and video technician task list and make a one-page diagram with microphone, mixing console, room speaker and a labeled handoff. Mark two points where an observation would be recorded. Add a separate recording path to the event diagram and identify which source is handed to an editor."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the OBS mixer guide and make a four-column inventory of source name, visible meter, mute state and unanswered question for three invented inputs. Do not infer an output result from a moving input meter."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the California C-7 classification and Washington 06 scope to make a two-state comparison with one example of covered installation work and one scope question for each state. Cite the exact page or section."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Review the three earlier artifacts and create a one-page event handoff checklist with five items, including observation time, source, next checker and the person designated to approve changes."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Broadcast operations",
+        "badge": "Broadcast operations",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET broadcast technician task list and diagram three stages—program source, monitoring point and outgoing program—with an unknown boundary clearly marked. Add one separate radio or television program acquisition step before the outgoing program; do not infer that every station uses the same equipment."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the OBS multiple-track guide and prepare an invented track assignment table for three sources, identifying which tracks must be enabled and which information remains unknown; do not claim that the OBS example represents a station standard."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "From the SBE CBT page, make a one-page credential map distinguishing the examination route, issuer and possible job value from state installation authority. Include two questions for an employer."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the earlier diagram and invented table to write a three-entry incident log with observation time, known fact, unresolved check and the designated approval role in each entry. Review that none of the entries claims a real event or completed switch."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions",
+    "summary": "Use these questions to guide an interview.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Source setup",
+        "summary": "Map a microphone and console handoff.",
+        "interviewQuestions": [
+          "Who reviews the patch plan?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Monitoring",
+        "summary": "Record known and unknown signal points.",
+        "interviewQuestions": [
+          "Which monitors are assigned to this role?"
+        ]
+      },
+      {
+        "id": "recording",
+        "track": "roleA",
+        "label": "Recorded media",
+        "summary": "Organize an invented recorded source and document its handoff for editing.",
+        "interviewQuestions": [
+          "Who checks recorded media before it is handed to an editor?"
+        ]
+      },
+      {
+        "id": "program",
+        "track": "roleB",
+        "label": "Program acquisition",
+        "summary": "Identify the equipment and observation points for an acquired program before transmission.",
+        "interviewQuestions": [
+          "Which acquisition and editing tasks are assigned to this shift?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Event schedule",
+        "summary": "Check load-in, rehearsal and teardown.",
+        "interviewQuestions": [
+          "How are long event days scheduled?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Shift schedule",
+        "summary": "Check live-program coverage.",
+        "interviewQuestions": [
+          "How are night and weekend shifts assigned?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Equipment and travel",
+        "summary": "Check transport and equipment responsibilities.",
+        "interviewQuestions": [
+          "Who covers travel and equipment?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Approval",
+        "summary": "Check backup-switch authority.",
+        "interviewQuestions": [
+          "Who approves and executes a switch?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews this work?"
+    ],
+    "crossTrackNote": "An interest code does not confer technical or electrical authority.",
+    "offlinePrintHint": "Write selected questions before an interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Where is the evidence?",
+    "summary": "Choose one track and spend five minutes on this invented paper case.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Case facts: ",
+    "publicLinks": [
+      {
+        "label": "OBS Audio Mixer Guide",
+        "href": "https://obsproject.com/kb/audio-mixer-guide",
+        "note": "General Overview and Reading the Volume Meter."
+      },
+      {
+        "label": "OBS Multiple Audio Track Recording Guide",
+        "href": "https://obsproject.com/kb/multiple-audio-track-recording-guide/",
+        "note": "Instructions distinguish source assignment and output track enabling."
+      }
+    ],
+    "factSummary": "At 10:00, a venue technician sees the microphone's source meter move while the presenter speaks. The in-room speaker is audible. The production feed handed to the broadcast desk has not been checked. At 10:02, a viewer reports silent video. The broadcast desk has not documented an incoming-feed check or an outgoing-program check. A producer is responsible for approving any backup switch, and a designated operator would carry it out after approval. No switch has been approved or performed.",
+    "taskA": {
+      "title": "Track A · Venue handoff",
+      "instruction": "Write the venue handoff. Identify the source and observed meter, say which handoff remains unchecked, and request the next observation. Do not claim that the outgoing feed is working."
+    },
+    "taskB": {
+      "title": "Track B · Incident log",
+      "instruction": "Write an incident log for the broadcast desk. Identify the report and the two unrecorded checks, state who approves a backup switch and who would execute it, and leave the fault location open."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Identify the microphone meter and 10:02 report.",
+      "Common: Keep the handoff and broadcast checks unverified.",
+      "Common: Do not claim a switch has occurred.",
+      "Track A: Provide a venue handoff and next observation.",
+      "Track A: Avoid claiming a verified outgoing signal.",
+      "Track B: Record incoming and outgoing checks as unknown.",
+      "Track B: Distinguish the approving producer from the designated operator."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "At 10:00 the microphone source meter moved while the presenter spoke, and the room speaker was audible. At 10:02 a viewer reported silent video. The production handoff and both broadcast checks are not documented, so I cannot say the outgoing program has sound or identify the failure point. Please check and report the production feed at the handoff. No backup switch has been approved or performed.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Incident log: 10:00 microphone source meter moved and the room speaker was audible; 10:02 viewer reported silent video. Incoming feed and outgoing program checks are both still undocumented, as is the production handoff. The fault location remains unknown in this record. The producer must approve a backup switch, and the designated operator would carry it out after approval. No switch has been approved or performed."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Audio and Video Technicians",
+        "href": "/en/career/jobs/audio-and-video-technicians"
+      },
+      {
+        "label": "Broadcast Technicians",
+        "href": "/en/career/jobs/broadcast-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "f1",
+      "question": "Which role has the higher pay?",
+      "answer": "National medians for May 2025 are close, but the broadcast distribution starts lower at its 10th percentile and extends higher at its 90th. Compare the same city's offers and their hours, benefits and pay structure rather than treating either national point as a personal forecast."
+    },
+    {
+      "id": "f2",
+      "question": "What should I compare in two offers?",
+      "answer": "Start with guaranteed hourly or annual pay, paid hours, overtime eligibility, shift premiums and benefits. For freelance work, deduct operating costs and allow for unpaid days. Ask whether the employer includes lead responsibilities, equipment specialization or documented troubleshooting in its job grades. A role involving only load-in or alarm forwarding may offer limited access to the core signal path, so ask what you can observe and practice. Compare offers of similar level and location on the same annual time basis."
+    },
+    {
+      "id": "f3",
+      "question": "Can one person hold both responsibilities?",
+      "answer": "An employer can assign venue input work and program monitoring to one person. Ask for the signal diagram, the monitoring points and the actual authority to switch a feed; the combined title does not supply those facts."
+    },
+    {
+      "id": "f4",
+      "question": "Is an SBE certificate a state license?",
+      "answer": "No. The Certified Broadcast Technologist credential is issued by SBE as a professional certification. State contractor or electrical rules apply to specified installation work and vary by jurisdiction. They should be checked against the work itself."
+    },
+    {
+      "id": "f5",
+      "question": "Will AI operate the show in 2026?",
+      "answer": "In 2026, OBS Studio’s Auto-Configuration Wizard can suggest settings based on the intended use and computer resources; it is an automated setup aid, not a decision about a live program. Its audio mixer shows source meters and mute controls, while recording tracks must be selected in settings. A person must inspect the selected source and track, verify the monitored result and follow the production’s authorization procedure. A moving meter at a source alone does not confirm the outgoing program. These documented functions do not establish an AI adoption or job replacement rate."
+    },
+    {
+      "id": "f6",
+      "question": "Can I practice without going live?",
+      "answer": "Yes. Draw an invented signal chain on paper, label what is observed and what is unknown, and write a handoff. Do not operate a real broadcast or perform electrical installation as part of a desk exercise."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupational tasks and wages",
+      "links": [
+        {
+          "label": "O*NET Audio and Video Technicians",
+          "href": "https://www.onetonline.org/link/details/27-4011.00"
+        },
+        {
+          "label": "O*NET Broadcast Technicians",
+          "href": "https://www.onetonline.org/link/details/27-4012.00"
+        },
+        {
+          "label": "Audio and video national wages",
+          "href": "https://www.onetonline.org/link/localwages/27-4011.00"
+        },
+        {
+          "label": "Broadcast national wages",
+          "href": "https://www.onetonline.org/link/localwages/27-4012.00"
+        },
+        {
+          "label": "BLS OEWS methods",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Public practice references",
+      "links": [
+        {
+          "label": "OBS Audio Mixer Guide",
+          "href": "https://obsproject.com/kb/audio-mixer-guide"
+        },
+        {
+          "label": "OBS Multiple Audio Track Recording Guide",
+          "href": "https://obsproject.com/kb/multiple-audio-track-recording-guide/"
+        },
+        {
+          "label": "OBS Quick Start Guide",
+          "href": "https://obsproject.com/kb/quick-start-guide",
+          "note": "Auto-Configuration Wizard and verification of audio meters."
+        }
+      ]
+    }
+  ]
+}

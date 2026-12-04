@@ -1,0 +1,658 @@
+{
+  "pairId": "electromechanical-equipment-assemblers-vs-robotics-technicians",
+  "locale": "en",
+  "title": "Electromechanical Equipment Assemblers vs. Robotics Technicians: Build the Unit or Service the Cell?",
+  "shortTitle": "Electromechanical Assemblers vs. Robotics Technicians",
+  "description": "Compare U.S. electromechanical assembly and robotics technician work, pay, training and licensing. Try a five-minute paper handoff.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A factory needs a new gripper for a robot. One worker fits and checks the electromechanical parts; another investigates why the installed cell does not show the expected feedback. Electromechanical equipment assemblers deliver a unit built and inspected to a released specification. Robotics technicians build, install, program, troubleshoot or maintain the larger automated system and record its condition. The work overlaps: a technician may assemble the tool, and an assembler may test the unit. Choose by the deliverable, the equipment scope and the authority attached to the particular job.",
+    "roleA": {
+      "badgeTitle": "Electromechanical Equipment Assemblers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Electromechanical assembler; electrical assembler",
+      "keywords": "Actuators, fit, wiring, inspection, drawing revision"
+    },
+    "roleB": {
+      "badgeTitle": "Robotics Technicians",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Automation technician; programmable logic controllers technician",
+      "keywords": "Robot controller, sensors, service tickets, diagnosis"
+    },
+    "interviewBoundaryTitle": "Ask what you will hand over",
+    "interviewBoundaryQuestions": [
+      "Will I deliver an inspected subassembly, diagnose a cell, or do both?",
+      "When the tool and controller records disagree, who can approve the next step and who documents it?"
+    ],
+    "riasecBoundaryNote": "Both badges show the top three dimensions of the FermatMind interest vector. The separate O*NET interest code is RCI for each role. Interests help exploration, not proof of competence, training or authorization."
+  },
+  "topology": {
+    "title": "One tool, two kinds of evidence",
+    "summary": "In this fictional handoff, a pneumatic end tool moves from a production bench to an automated cell. A completed assembly record helps the technician identify its configuration, but it does not establish that the robot, guarding or sensor feedback is ready. The site’s assigned decision makers control acceptance and return to service.",
+    "ariaLabel": "An assembly record and a service record move between the assembly and robotics roles.",
+    "leftZoneTitle": "Assembly record",
+    "leftSteps": [
+      {
+        "title": "Read the release",
+        "detail": "Match the drawing revision, part number and required inspection."
+      },
+      {
+        "title": "Build and check",
+        "detail": "Align the parts, connect specified components and record checks."
+      },
+      {
+        "title": "Hand over the unit",
+        "detail": "Identify the unit and report any discrepancy for disposition."
+      }
+    ],
+    "centerZoneTitle": "End tool T2",
+    "upperBridge": {
+      "title": "Assembly to service",
+      "line1": "Released configuration",
+      "line2": "Fit and inspection record"
+    },
+    "lowerBridge": {
+      "title": "Service to assembly",
+      "line1": "Observed discrepancy",
+      "line2": "Request for disposition"
+    },
+    "rightZoneTitle": "Cell service",
+    "rightSteps": [
+      {
+        "title": "Review cell status",
+        "detail": "Read the service ticket, robot and peripheral identifiers."
+      },
+      {
+        "title": "Isolate the question",
+        "detail": "Compare documented symptoms with the sensor and controller information."
+      },
+      {
+        "title": "Document and hand back",
+        "detail": "Record results and remaining gaps for the site’s authorized decision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before the title",
+    "summary": "The roles meet around physical equipment, but a unit acceptance and a cell service record answer different questions. Use the dimensions below to compare the actual offer and manager’s expectations.",
+    "roleAColumn": "Electromechanical Equipment Assemblers",
+    "roleBColumn": "Robotics Technicians",
+    "expandButtonLabel": "Show 3 more rows: Entry and transition, Employers and industry cycles, Evidence of readiness",
+    "collapseButtonLabel": "Hide the extra 3 dimensions",
+    "rows": [
+      {
+        "id": "row-0",
+        "dimension": "Primary deliverable",
+        "roleA": "A completed electromechanical unit or subassembly, identified to a released drawing and accompanied by an inspection record. A discrepancy is reported for disposition; the assembler does not independently authorize a changed design.",
+        "roleB": "A documented installation, service or troubleshooting result for a robot or automated system. The result can include replacement of a sensor, controller or servomotor, and a clear account of what remains unverified.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-1",
+        "dimension": "Work object and sequence",
+        "roleA": "Work moves from parts and a bill of materials to an aligned, connected unit. An actuator or control linkage has to fit the intended drawing and acceptance requirements.",
+        "roleB": "Work can begin with an operating cell, a new integration or an intermittent fault. The technician connects symptoms to a controller, sensor, end-of-arm tool or peripheral and records the evidence.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Decision and approval",
+        "roleA": "The role may inspect and adjust within the released instructions; deviations need the employer’s designated disposition. Completing a unit is not the same as approving a change to its design.",
+        "roleB": "A technician may program, assemble and repair within the job and authorization; the title alone does not grant permission to bypass guards or release a cell. The site assigns the approval and recovery roles.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "One frontline tool and material set",
+        "roleA": "Drawings, fasteners, hand and power tools, cables, tubes and inspection gauges support fit and assembly. The judgment is whether the identified unit meets the specified configuration, not merely whether parts physically connect.",
+        "roleB": "A teach pendant, programmable logic controller, sensors, electrical diagrams and diagnostic records make a system’s state visible. A service ticket should distinguish a confirmed observation from a suspected cause.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Work environment and friction",
+        "roleA": "A manufacturing station can involve sustained standing or sitting, repeated handling and production schedules. A careful fit check may need the same attention on the last unit as on the first; ask about ergonomic support, rotation and inspection time.",
+        "roleB": "Factory service and integration can involve access constraints, production pressure, moving equipment and maintenance windows. Some jobs travel or cover shifts; a fault can take patient communication with operations before it can be investigated safely.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Entry and transition",
+        "roleA": "A high school diploma and job training can open assembly paths, although more advanced electrical assembly may require postsecondary preparation or a specific credential. Keep a record that demonstrates drawing revision, measurements and a handled discrepancy.",
+        "roleB": "A postsecondary certificate or associate degree is a documented route into the broader mechatronics technician category. An assembler’s drawing and component knowledge transfers, but controls, feedback and systematic troubleshooting need additional practice and site training.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-6",
+        "dimension": "Employers and industry cycles",
+        "roleA": "Equipment manufacturers and assembly plants may make controls, appliances or other electromechanical products. Orders and product revisions can change the mix of units; an individual advertisement does not establish employment stability across the sector.",
+        "roleB": "Manufacturers, automation integrators and equipment-service organizations can employ technicians in building or maintaining systems. A new installation, a production changeover and a repair call have different deadlines and customer coordination requirements.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Evidence of readiness",
+        "roleA": "Show a redacted work sample: a parts list, drawing revision, measured acceptance results and a discrepancy log. Do not represent an invented practice record as an actual production release.",
+        "roleB": "Show a sanitized fault ticket with initial condition, observed input and output, possible causes, escalation and retest plan. Do not claim a simulated diagnostic result came from an energized machine.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A missing feedback signal changes the handoff",
+    "summary": "Imagine a new end tool T2 is recorded as assembled to drawing revision B. The service ticket has no verified feedback state. This is a paper scenario, not a diagnosis or operating instruction.",
+    "triggerLabel": "Pause point: ",
+    "triggerBody": "The assembly record shows fit but the cell record lacks a confirmed sensor state. A mechanical fit result cannot establish what the controller sees.",
+    "triggerCaveat": "Do not infer a broken sensor or permission to restart from a missing field.",
+    "rows": [
+      {
+        "stage": "Assembly handoff",
+        "roleLabel": "Assembler",
+        "tone": "roleA",
+        "verifiedFacts": "The fictional record identifies T2, revision B and the documented fit check.",
+        "openGaps": "The service ticket does not confirm feedback or the installed cell state.",
+        "actionAndApproval": "Provide the record and flag discrepancies; a designated quality or engineering person decides the disposition of a nonconforming assembly."
+      },
+      {
+        "stage": "Service follow-up",
+        "roleLabel": "Robotics technician",
+        "tone": "roleB",
+        "verifiedFacts": "The ticket lacks a verified feedback status; it does not establish the cause.",
+        "openGaps": "Actual sensor condition, controller input and authorization to test remain unknown.",
+        "actionAndApproval": "Record the gap and propose checks under site procedures. Trained, authorized personnel conduct any real work."
+      },
+      {
+        "stage": "Return decision",
+        "roleLabel": "Site decision maker",
+        "tone": "roleB",
+        "verifiedFacts": "An assembly record and a service ticket are available.",
+        "openGaps": "Site-specific acceptance, energy control and release requirements remain to be satisfied.",
+        "actionAndApproval": "The employer’s designated authority confirms documented checks and release conditions before authorized personnel restore service."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the scenario?",
+    "recoveryAcceptanceCriteria": "The relevant configuration and feedback checks are documented, unresolved discrepancies are dispositioned, and the site-designated authority has accepted the result under its actual procedures. The record identifies who performed and who accepted the work; this fictional exercise does not prescribe how to energize a cell.",
+    "defenseLayerNote": "OSHA distinguishes authorized and affected employees under its hazardous-energy standard. A job title, a successful calculation or a paper ticket alone is not authorization."
+  },
+  "payAndCerts": {
+    "title": "Pay, training cost and credentials",
+    "summary": "The national wage figures describe broader employee groups. Read them as context for a local offer, not a price tag on either exact occupation.",
+    "salaryHeading": "Read the overlap before the median",
+    "salaryBody": "The 90th percentile of the assembly wage group, $62,950, is above the 10th percentile of the technician group, $47,840: the distributions overlap. O*NET reproduces May 2025 BLS OEWS national annual percentiles for the broader 51-2028 group at $35,350, $38,380, $45,850, $51,670 and $62,950, and for the broader 17-3024 group at $47,840, $59,780, $73,900, $88,540 and $109,890, in 10th, 25th, 50th, 75th and 90th order. These are not separate estimates for the two precise O*NET occupations. BLS’s national news table also reports median hourly rates of $22.04 and $35.53 for those broader groups. OEWS estimates cover wage and salary employees; annual rates are generally based on 2,080 hours and exclude overtime premium and benefits. Subtracting the group medians does not isolate a return to switching jobs.\n\nA manufacturing offer may quote hourly base pay, a shift differential and overtime; a service offer can add travel, on-call arrangements or training reimbursement. These are possible components, not a statement that either role receives them. Employers may grade an assembler on inspection and setup responsibility, or a technician on diagnostic scope and equipment training; the actual pay plan decides how those duties affect a raise. Separate guaranteed amounts from conditional incentives and employer-paid benefits.\n\nCompare the same location, hours, level and pay period. Estimate year-one income after tuition, fees, transport and any loan costs; do not count loans as grants. A paid apprenticeship may provide earnings while learning, while a certificate or associate program can require tuition before or alongside work. For a five-year comparison, add the estimated take-home income for each year, then subtract education, transport and borrowing costs under explicit assumptions, including unpaid study time and wage progression. If you count loan repayments, do not subtract the financed tuition principal a second time; show interest and any balance still owed at the end of year five separately. Different starting dates can change the cumulative result; neither path has a guaranteed five-year advantage.",
+    "certs": [
+      {
+        "name": "Texas electrician licensing and defined exemptions",
+        "officialScope": "Texas licensing depends on the electrical work and circumstances. Its statute describes limited manufacturer work by authorized employees or representatives and maintenance work that is not for the public or new construction.",
+        "workplaceBoundary": "Neither job title automatically proves an exemption. A manufacturer representative is limited to the manufacturer’s product and the statutory work; local requirements may also matter.",
+        "verificationTips": "Read the job’s equipment, employer relationship, installation scope and location against TDLR and the statute.",
+        "officialLinks": [
+          {
+            "label": "TDLR exemptions",
+            "href": "https://www.tdlr.texas.gov/electricians/exemptions.htm"
+          },
+          {
+            "label": "Texas Occupations Code Chapter 1305",
+            "href": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1305.htm"
+          }
+        ]
+      },
+      {
+        "name": "California C-10 contractor and electrician certification",
+        "officialScope": "C-10 describes an electrical contractor’s installation and connection work. California separately addresses certification of electricians doing specified work for C-10 contractors, with exceptions and exclusions.",
+        "workplaceBoundary": "Contractor classification and individual certification are different questions. A plant employee’s title alone does not make every assembly or service activity C-10 work.",
+        "verificationTips": "Check the employer’s contractor status and exact work against CSLB and DIR, including the actual exceptions.",
+        "officialLinks": [
+          {
+            "label": "CSLB C-10",
+            "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C10"
+          },
+          {
+            "label": "California electrician certification FAQ",
+            "href": "https://dir.ca.gov/dlse/ecu/ecu_faq.htm"
+          }
+        ]
+      },
+      {
+        "name": "Employer-selected technical certification",
+        "officialScope": "An employer can require evidence of a soldering or equipment skill. The BLS assembly handbook describes certification as a competence signal and notes soldering requirements in some industries.",
+        "workplaceBoundary": "A skills credential is not a universal state electrical license or permission to work inside a live robot cell. A manufacturer course may be specific to its equipment.",
+        "verificationTips": "Obtain the exact credential name, issuer, practical assessment and renewal terms in the job posting; check whether the employer pays for training.",
+        "officialLinks": [
+          {
+            "label": "BLS assembly entry and certification",
+            "href": "https://www.bls.gov/ooh/production/assemblers-and-fabricators.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions that change the offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay",
+        "question": "Which hours, shift premiums and travel time are guaranteed, and how is overtime handled?"
+      },
+      {
+        "label": "Scope",
+        "question": "What inspection or diagnosis can a new hire perform, and who releases the final work?"
+      },
+      {
+        "label": "Training",
+        "question": "Which paid equipment courses or credentials are required, and is repayment required on departure?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day project",
+    "title": "Build a small evidence portfolio",
+    "summary": "Choose one track. Each weekly artifact uses public material and simulated facts, not powered equipment. Cite the source and mark any invented scenario. This is a way to test interest and explain reasoning, not an employment guarantee.",
+    "tracks": [
+      {
+        "id": "assembly",
+        "title": "Assembly evidence track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create a drawing-to-parts map for a fictional actuator assembly: list six components and map each to a labeled drawing feature; show revision and source."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a paper inspection sheet from a published catalog: record model, units, three specification fields and the source page; include one clearly marked unknown."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a nonconformance record for a simulated mismatched component: record observed versus specified identity, a hold, and the person designated by a fictional employer to decide disposition."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble a portfolio packet with the drawing map, inspection sheet, discrepancy and a one-page handoff; verify every conclusion traces to an input and mark all simulated data."
+          }
+        ]
+      },
+      {
+        "id": "robotics",
+        "title": "Robotics evidence track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Draw a paper robot-cell block diagram using OSHA’s component descriptions: identify controller, manipulator, end effector and two peripheral signals; label assumptions."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a simulated fault ticket with symptom, initial state, three possible explanations and the missing evidence needed to distinguish them; do not state a diagnosis as fact."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use a public equipment manual to make a source-linked comparison table for two sensor or actuator specifications, recording units, model and two limits; do not configure a device."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a service handoff packet with the diagram, ticket and comparison, a retest proposal and a separate authorization question; verify that no unknown measurement is recorded as observed."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Mark only the items you want to investigate. The two lists are independent: enjoying a skill does not mean accepting a schedule, and neither list scores your suitability.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "o0",
+        "track": "roleA",
+        "label": "Read a released drawing",
+        "summary": "Trace a dimension to a part and keep its revision attached to a measurement.",
+        "interviewQuestions": [
+          "Can a new assembler participate in inspection and document a drawing mismatch?"
+        ]
+      },
+      {
+        "id": "o1",
+        "track": "roleA",
+        "label": "Build a traceable record",
+        "summary": "Separate a measurement, tolerance and pass or hold decision.",
+        "interviewQuestions": [
+          "Who reviews a unit that misses its specification?"
+        ]
+      },
+      {
+        "id": "o2",
+        "track": "roleB",
+        "label": "Follow an input to an outcome",
+        "summary": "Use a diagram to describe how a sensor signal reaches a controller and what is still unknown.",
+        "interviewQuestions": [
+          "Which controller or peripheral skills will training cover?"
+        ]
+      },
+      {
+        "id": "o3",
+        "track": "roleB",
+        "label": "Write a service ticket",
+        "summary": "Record observations separately from hypotheses and show what would close the issue.",
+        "interviewQuestions": [
+          "Who reviews diagnosis and authorizes retesting?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "o0",
+        "track": "roleA",
+        "label": "Station rhythm",
+        "summary": "Consider repetitive assembly, sustained posture and quality checks during production.",
+        "interviewQuestions": [
+          "What are the shift, rotation and break arrangements?"
+        ]
+      },
+      {
+        "id": "o1",
+        "track": "roleB",
+        "label": "Interruption and downtime",
+        "summary": "Consider a job where a fault interrupts scheduled work and operations needs an update.",
+        "interviewQuestions": [
+          "How are after-hours calls and downtime communicated?"
+        ]
+      },
+      {
+        "id": "o2",
+        "track": "roleA",
+        "label": "Physical setup",
+        "summary": "Consider handling small parts or tools while meeting a drawing.",
+        "interviewQuestions": [
+          "What lifting aids, seating and ergonomic adjustments are available?"
+        ]
+      },
+      {
+        "id": "o3",
+        "track": "roleB",
+        "label": "Site and travel",
+        "summary": "Consider whether a role covers one plant, customer sites or commissioning windows.",
+        "interviewQuestions": [
+          "How much travel or shift coverage is actually in this job?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does a finished record look like here?",
+      "Who provides training and decides whether a new worker may perform each task?"
+    ],
+    "crossTrackNote": "A mixed role can include both tracks. Request examples of its actual deliverables and escalation path.",
+    "offlinePrintHint": "Print or copy your selected questions and take them to an informational interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute desk exercise: read the cylinder table",
+    "summary": "Choose one track. Use only the public catalog or the supplied offline values, paper and a calculator. The scenario and unit IDs are fictional. Do not touch hardware, apply air or power, change a program, or infer that a real machine is safe.",
+    "publicLinksHeading": "Public source: ",
+    "publicLinks": [
+      {
+        "label": "SMC MGQ catalog, PDF page 3",
+        "href": "https://ca01.smcworld.com/catalog/en/actuator/MGQ-E/7-4-2-p0647-0663-MGQ_en/data/7-4-2-p0647-0663-MGQ_en.pdf#page=3",
+        "note": "Printed page 649; theoretical output table."
+      }
+    ],
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "The MGQ table on PDF page 3, printed page 649, gives theoretical output for a 20 mm bore and 10 mm rod. At 0.5 MPa, OUT is 157 N and IN is 118 N. At 0.4 MPa, OUT is 126 N and IN is 94 N. These are catalog theory, not measured force or an approved load."
+      },
+      {
+        "text": "A fictional cell record says tool T2 uses this cylinder. The assembly record has a blank direction field. A separate service ticket says the pressure setting is being reviewed; it does not contain a measured pressure or verified sensor status. No one in this exercise is authorized to start the cell."
+      }
+    ],
+    "taskA": {
+      "title": "Prepare an assembly handoff",
+      "instruction": "At 0.5 MPa compare OUT and IN and calculate their difference in newtons. Write a short handoff identifying the table and the missing direction; state who must resolve that missing instruction before the unit can be accepted."
+    },
+    "taskB": {
+      "title": "Prepare a service follow-up",
+      "instruction": "Compare theoretical OUT at 0.5 and 0.4 MPa and calculate the reduction in newtons. Write a service note that distinguishes the catalog comparison from the absent measurement and identifies who makes the site’s return-to-service decision."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Two shared checks plus two track checks",
+    "rubricPassRule": "Complete both shared checks and two checks from your chosen track. Each track has four checks.",
+    "rubricItems": [
+      "Both: Identify the 20 mm bore, 10 mm rod and catalog as theoretical rather than a measurement.",
+      "Both: Keep hardware untouched and route unresolved approval to the site’s authorized person.",
+      "Track A: State 0.5 MPa OUT 157 N and IN 118 N and calculate the 39 N difference.",
+      "Track A: Flag the missing direction and request disposition before assembly acceptance.",
+      "Track B: Compare 157 N at 0.5 MPa with 126 N at 0.4 MPa and calculate a 31 N reduction.",
+      "Track B: Mark pressure and feedback as unmeasured or unverified and request authorized review before return."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "For T2, the MGQ catalog lists a 20 mm bore and 10 mm rod. At 0.5 MPa its theoretical OUT is 157 N and IN is 118 N, a 39 N difference. The record does not specify which direction the assembly requires. I would hold the paper handoff and ask the designated assembly or engineering approver to supply the released requirement before acceptance. These values are not test results. I would not touch the cylinder or power the cell.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "For T2, the 20 mm bore and 10 mm rod table gives theoretical OUT of 157 N at 0.5 MPa and 126 N at 0.4 MPa: a reduction of 31 N. The ticket does not establish actual pressure or sensor feedback, so the catalog cannot diagnose the cell. I would record both as unverified and refer the ticket to the site’s authorized service and release decision makers. This desk comparison does not authorize touching hardware or starting the cell."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Pick the tool that fits your current decision; you do not need to complete every assessment.",
+    "cards": [
+      {
+        "id": "interest",
+        "badge": "Interest",
+        "meta": "Not sure where to start?",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore which activities attract you before comparing job titles.",
+        "purposeHint": "Not sure where to start?",
+        "ctaLabel": "Holland career interest test",
+        "href": "/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "workstyle",
+        "badge": "Work style",
+        "meta": "You have a direction but need conditions",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Consider your work preferences and constraints with the career planning test.",
+        "purposeHint": "You have a direction but need conditions",
+        "ctaLabel": "Career planning test",
+        "href": "/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "You have another pair",
+        "tone": "neutral",
+        "title": "Compare careers",
+        "description": "Compare a different pair of occupations using their own duties and entry paths.",
+        "purposeHint": "You have another pair",
+        "ctaLabel": "Compare careers",
+        "href": "/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Action",
+        "meta": "You are preparing a conversation",
+        "tone": "neutral",
+        "title": "Open worksheet",
+        "description": "Record questions and next actions in a career interest worksheet.",
+        "purposeHint": "You are preparing a conversation",
+        "ctaLabel": "Open worksheet",
+        "href": "/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Electromechanical Equipment Assemblers",
+        "href": "/career/jobs/electromechanical-equipment-assemblers"
+      },
+      {
+        "label": "Robotics Technicians",
+        "href": "/career/jobs/robotics-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-0",
+      "question": "Which job should I choose if I enjoy building things?",
+      "answer": "Choose assembly when you want to deliver a unit that fits a released specification; choose robotics service when you want to investigate the behavior of the unit within a larger system. Both can involve hands-on building. Compare the artifacts you would own, not a title on its own."
+    },
+    {
+      "id": "faq-1",
+      "question": "Can an assembler move into robotics?",
+      "answer": "Yes, with additional learning and the employer’s authorization. Drawing reading, careful fit and component identification transfer to a robot cell. Add basic electrical and pneumatic concepts, controller input/output, sensor feedback and a disciplined service record. A paper portfolio demonstrates reasoning, not qualification for live work."
+    },
+    {
+      "id": "faq-2",
+      "question": "Is a college degree required?",
+      "answer": "Not for every opening. BLS describes high school and job training as routes into the broader assembler group, while some skilled electrical assembly requires postsecondary education. For the broader mechatronics technician group, BLS identifies an associate degree or postsecondary certificate as a typical route. Compare actual job requirements and training costs."
+    },
+    {
+      "id": "faq-3",
+      "question": "How should I compare pay and career progression?",
+      "answer": "Compare the whole written offer, including hourly or salary base, paid hours, overtime eligibility, shift differential, travel time, benefits and training repayment terms. For assembly, ask whether inspection, setup and documented discrepancy handling are included in progression. For robotics, check whether controller diagnosis, customer support and equipment-specific training affect the employer’s grading. A job limited to repetitive fastening or alarm acknowledgement may offer less access to the core evidence each role produces; ask how duties expand. Normalize two offers to the same city, experience level, guaranteed hours and annual out-of-pocket costs. National group percentiles are not a promise or a measured individual premium."
+    },
+    {
+      "id": "faq-4",
+      "question": "Does every technician need an electrician license?",
+      "answer": "No single answer follows from the title. Electrical work, employer, state and actual scope determine the rule. Texas describes specific manufacturer and maintenance exemptions; California distinguishes a C-10 contractor from individual electrician certification for specified work. Confirm the concrete assignment and local requirements with the relevant authority."
+    },
+    {
+      "id": "faq-5",
+      "question": "What can automation or AI help with in 2026?",
+      "answer": "Controllers can sequence equipment, process sensor signals and provide diagnostics; software may help organize readings or compare records. A suggestion is not proof of a sensor’s condition, correct configuration or safe movement. People must verify the actual evidence, follow site energy-control procedures and make decisions within their assigned authority. No replacement percentage or guaranteed AI performance follows from this comparison."
+    },
+    {
+      "id": "faq-6",
+      "question": "Can I learn safely without a robot?",
+      "answer": "Yes. Use public manufacturer tables, OSHA diagrams and simulated service tickets to practice reading and reasoning. Label your assumptions and show a source for each figure. Real wiring, pressure, movement and restarting require employer training, equipment-specific procedures and authorized personnel; the paper exercise is not a substitute."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "tasks",
+      "title": "Occupation and training",
+      "links": [
+        {
+          "label": "O*NET assembler tasks",
+          "href": "https://www.onetonline.org/link/summary/51-2023.00",
+          "note": "Exact O*NET occupation; tasks and titles."
+        },
+        {
+          "label": "O*NET robotics technician tasks",
+          "href": "https://www.onetonline.org/link/summary/17-3024.01",
+          "note": "Exact O*NET occupation; includes build, install, program, repair and records."
+        },
+        {
+          "label": "BLS assemblers and fabricators",
+          "href": "https://www.bls.gov/ooh/production/assemblers-and-fabricators.htm"
+        },
+        {
+          "label": "BLS mechatronics technicians",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/electro-mechanical-technicians.htm"
+        },
+        {
+          "label": "Registered apprenticeship",
+          "href": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program"
+        },
+        {
+          "label": "Federal Student Aid: compare aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Separate grants, costs and borrowing."
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "title": "Equipment and safety",
+      "links": [
+        {
+          "label": "SMC MGQ catalog, PDF page 3",
+          "href": "https://ca01.smcworld.com/catalog/en/actuator/MGQ-E/7-4-2-p0647-0663-MGQ_en/data/7-4-2-p0647-0663-MGQ_en.pdf#page=3",
+          "note": "Printed page 649; theoretical output table."
+        },
+        {
+          "label": "OSHA robot safety manual",
+          "href": "https://www.osha.gov/otm/section-4-safety-hazards/chapter-4",
+          "note": "Robot components, programming and hazards."
+        },
+        {
+          "label": "OSHA energy control",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147"
+        },
+        {
+          "label": "OSHA machine guarding",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.212",
+          "note": "General guarding requirements and limits."
+        },
+        {
+          "label": "OSHA electrical work practices",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.333",
+          "note": "Rules depend on electrical hazards and exceptions."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "National pay sources",
+      "links": [
+        {
+          "label": "O*NET assembler wage table",
+          "href": "https://www.onetonline.org/link/localwages/51-2023.00",
+          "note": "2025 BLS OEWS estimates for broader SOC 51-2028."
+        },
+        {
+          "label": "O*NET technician wage table",
+          "href": "https://www.onetonline.org/link/localwages/17-3024.01",
+          "note": "2025 BLS OEWS estimates for broader SOC 17-3024."
+        },
+        {
+          "label": "BLS national news table",
+          "href": "https://www.bls.gov/news.release/ocwage.t01.htm",
+          "note": "May 2025; median hourly rates, not five percentiles."
+        },
+        {
+          "label": "BLS OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "BLS percentile wage explanation",
+          "href": "https://www.bls.gov/oes/oes_perc.htm"
+        },
+        {
+          "label": "BLS occupational aggregation FAQ",
+          "href": "https://www.bls.gov/oes/oes_ques.htm",
+          "note": "51-2028 combines two occupations."
+        }
+      ]
+    },
+    {
+      "id": "license",
+      "title": "State work and licensing boundaries",
+      "links": [
+        {
+          "label": "Texas TDLR exemptions",
+          "href": "https://www.tdlr.texas.gov/electricians/exemptions.htm"
+        },
+        {
+          "label": "Texas Occupations Code Chapter 1305",
+          "href": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1305.htm"
+        },
+        {
+          "label": "California C-10",
+          "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C10"
+        },
+        {
+          "label": "California DIR certification",
+          "href": "https://dir.ca.gov/dlse/ecu/ecu_faq.htm"
+        }
+      ]
+    }
+  ]
+}

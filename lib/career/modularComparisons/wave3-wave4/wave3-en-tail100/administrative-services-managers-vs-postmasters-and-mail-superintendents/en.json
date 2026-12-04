@@ -1,0 +1,599 @@
+{
+  "pairId": "administrative-services-managers-vs-postmasters-and-mail-superintendents",
+  "locale": "en",
+  "title": "Administrative Services Managers vs. Postmasters and Mail Superintendents: Would you protect office services or keep a postal unit covered?",
+  "description": "Compare office services and postal management duties, U.S. wages, education and a five-minute exercise about two missing coverage blocks.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At 9 a.m., a vendor tells an office services manager it cannot cover one of six support blocks. A postal unit in the same area is also short one block of confirmed staffing. The administrative services manager puts an internal service bridge and its costs in front of the purchasing owner. The postmaster documents the coverage gap, the unit’s ability to meet its service commitments and the decision that belongs to postal management. Choose the first if you want to plan support across departments and contracts. Choose the second if you want direct responsibility for a postal unit’s service within USPS assignments and rules.",
+    "roleA": {
+      "badgeTitle": "Administrative Services Managers",
+      "riasecLabel": "Holland ECS",
+      "aliases": [
+        "Administrative Manager",
+        "Administrative Coordinator"
+      ],
+      "keywords": [
+        "vendor agreement",
+        "office services",
+        "authorization log"
+      ]
+    },
+    "roleB": {
+      "badgeTitle": "Postmasters and Mail Superintendents",
+      "riasecLabel": "Holland ECS",
+      "aliases": [
+        "Postmaster",
+        "Postal Supervisor"
+      ],
+      "keywords": [
+        "postal coverage",
+        "unit responsibility",
+        "staffing record"
+      ]
+    },
+    "interviewBoundaryTitle": "Ask who owns the work",
+    "interviewBoundaryQuestions": [
+      "Who can approve a service change or new expense when a deadline is close?",
+      "Can I see an example of the packet the role is expected to hand over at the end of a difficult day?",
+      "When would I be expected to carry responsibility for more than one staff team or site?"
+    ],
+    "riasecBoundaryNote": "Holland codes summarize interest patterns. Use them to choose activities to explore. Formal qualifications and job performance depend on other evidence."
+  },
+  "topology": {
+    "title": "Resolve the shortage where the decision belongs",
+    "summary": "Both jobs coordinate staff and keep records. Internal support and USPS service use different assignment and approval chains.",
+    "ariaLabel": "Resolve the shortage where the decision belongs",
+    "leftZoneTitle": "Administrative Services Managers",
+    "leftSteps": [
+      {
+        "title": "Check the office obligation",
+        "detail": "Read the relevant service agreement and work calendar. Identify what the vendor confirmed and what internal departments are still expecting."
+      },
+      {
+        "title": "Compare approved options",
+        "detail": "Write down any existing internal capacity, an estimated cost if supplied, and who has the right to change terms. Preserve uncertainty about unconfirmed coverage."
+      },
+      {
+        "title": "Route a decision packet",
+        "detail": "Give the buying owner the exact requested change and deadline. Update the internal service calendar after the owner approves it."
+      }
+    ],
+    "centerZoneTitle": "Documented coverage and a named decision owner",
+    "upperBridge": {
+      "title": "What the office team can share",
+      "line1": "Confirmed vendor time and an internal dependency belong in the support status.",
+      "line2": "A late vendor note does not itself authorize additional spending."
+    },
+    "lowerBridge": {
+      "title": "What belongs to postal management",
+      "line1": "The affected unit can document which assignments are confirmed and which are still open.",
+      "line2": "Postal service communications and assignments follow the applicable USPS chain."
+    },
+    "rightZoneTitle": "Postmasters and Mail Superintendents",
+    "rightSteps": [
+      {
+        "title": "Read the roster and scope",
+        "detail": "Identify the affected unit, confirmed staffing and any decisions delegated to another person. Check what coverage commitments are actually documented."
+      },
+      {
+        "title": "Keep service consequences visible",
+        "detail": "Note the unfilled block and the service functions it may affect. Track coverage and formal customer communications as separate decisions where the role calls for it."
+      },
+      {
+        "title": "Record the assignment decision",
+        "detail": "Bring the gap to the authorized postal decision maker. Keep the dated coverage record and flag any work left open after the decision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "The first five rows cover responsibility, everyday tools and entry. Open Work setting and Schedule and consequences to compare where the jobs sit and what a missed handoff costs.",
+    "roleAColumn": "Administrative Services Managers",
+    "roleBColumn": "Postmasters and Mail Superintendents",
+    "expandButtonLabel": "Show Work setting and Schedule and consequences",
+    "collapseButtonLabel": "Hide Work setting and Schedule and consequences",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Output",
+        "roleA": "An updated service calendar, vendor exception log and approval record that finance and the affected department can use. The artifact explains which obligations continue and which change is waiting for a decision.",
+        "roleB": "A unit staffing or coverage record and a service exception handoff. The handoff identifies which USPS decision remains open, which work is assigned and whether the unit has an approved message to share.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Authority",
+        "roleA": "Coordinate within agreed terms. Changes to budget, contract or service may require a designated purchasing or budget owner. Show who accepted the exception before representing it as settled.",
+        "roleB": "Direct a defined postal unit or assigned postal work. Under USPS ELM 113 a postmaster can manage more than one facility and designated employees can perform duties. Confirm delegation in the specific assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Tools",
+        "roleA": "Use approved vendor and purchasing records, calendars, a service request system and retention controls. Ask another manager to trace a change to the original agreement before closing it.",
+        "roleB": "Use assigned postal staffing schedules, service reports and a documented route for escalation. Sources should show who owned coverage and who could confirm a change.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Recurring burden",
+        "roleA": "Repeated requests from several departments can compete for one supplier or staff team. For some decisions you must keep a service running while waiting for approval, then revisit the record when terms change.",
+        "roleB": "Customer complaints and staffing shortfalls can converge around a service deadline. Responsibility can cover a second facility, and an adjustment requires an actual confirmation before it belongs on a roster.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Training and entry",
+        "roleA": "BLS describes a bachelor’s and relevant work experience as typical across the administrative services and facilities managers handbook profile. Bring a work sample showing the service terms, exception and purchasing decision you managed.",
+        "roleB": "BLS lists high school completion, related experience of less than five years and moderate-term on-the-job training as typical for 11-9131. Show a supervisory coverage log that traces one open assignment to an authorized decision. Check the specific EL-312 posting terms.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Work setting",
+        "roleA": "The BLS says administrative services managers spend much of the day in an office. Their major employer sectors include healthcare and social assistance, professional services, education, finance and state government.",
+        "roleB": "USPS Post Offices are customer service and local delivery units under ELM 113. A postmaster can oversee personnel and services at a local office or be responsible for several facilities.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Schedule and consequences",
+        "roleA": "Ask how support calls, contract review and year-end purchasing overlap. A missed change can leave a department without an agreed service or a budget owner with an unauthorized charge.",
+        "roleB": "Ask who covers escalations when the postmaster is responsible elsewhere. If the team assumes an unfilled block has coverage, the next shift inherits a commitment it may be unable to meet.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A shared demand spike exposes two separate coverage gaps",
+    "summary": "A building’s office support and the local postal unit both report an uncovered block. An email suggests moving help across teams and treating the gaps as closed.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "Tuesday at 9 a.m. Dana Kim puts the two written schedules side by side. There are six office support blocks and six postal service blocks. Each roster confirms five. The office request owner Rosa Bell reviews by Wednesday at 10 a.m. The postal decision owner Leo Santos checks coverage by Wednesday at noon.",
+    "triggerCaveat": "This is a synthetic management packet. The unfilled blocks have no confirmed substitute. Staff, money and announcements stay within the authority shown in the exercise.",
+    "rows": [
+      {
+        "stage": "Preserve both service commitments",
+        "roleLabel": "Administrative services manager",
+        "tone": "roleA",
+        "verifiedFacts": "One of six blocks on the office vendor schedule lacks confirmation. The contract owner has authority to decide on the requested office change.",
+        "openGaps": "The packet does not give a new cost or name substitute staff. The open block is the only recorded service gap.",
+        "actionAndApproval": "Record five confirmed blocks and route the proposed bridge to Rosa by Wednesday at 10 a.m. Retain the original schedule."
+      },
+      {
+        "stage": "Give postal management a coverage choice",
+        "roleLabel": "Postal supervisor",
+        "tone": "roleB",
+        "verifiedFacts": "One of six postal blocks lacks an assigned person. The service manager named on the roster owns the decision.",
+        "openGaps": "No record says another unit can spare an employee or that a service message has been approved.",
+        "actionAndApproval": "Send Leo the unresolved block and the recorded coverage by noon Wednesday. Keep any proposed change marked pending."
+      },
+      {
+        "stage": "Return separate decisions",
+        "roleLabel": "Office and postal approvers",
+        "tone": "roleA",
+        "verifiedFacts": "Rosa can accept or hold an internal bridge. Leo can approve or hold a postal roster revision in the exercise.",
+        "openGaps": "Neither can close the other team’s request. A deadline does not verify a transfer or approve a commitment.",
+        "actionAndApproval": "Record the decision individually and show which coverage gap, if any, is still open. Release any service notice through the appropriate channel."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Acceptance for the next shift",
+    "recoveryAcceptanceCriteria": "Both schedules reconcile to their own six blocks. The records identify confirmed coverage, pending requests, source versions, and who had the right to clear each action.",
+    "defenseLayerNote": "Use written assignment and purchasing authority before updating a service commitment. Preserve the original and the accepted version so the next shift can tell what actually changed."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "The national postal management range overlaps the administrative services range. The actual work schedule and compensation system determine how an offer pays.",
+    "salaryHeading": "What the U.S. wage figures measure",
+    "salaryBody": "The postmaster 90th percentile of $111,740 is below the administrative services manager median of $114,130. May 2025 U.S. Bureau of Labor Statistics OEWS annual 10th, 25th, 50th, 75th and 90th percentiles were $67,100, $86,460, $114,130, $157,420, $207,720 for Administrative Services Managers (SOC 11-3012), and $85,090, $90,650, $96,660, $102,960, $111,740 for Postmasters and Mail Superintendents (SOC 11-9131). Both are exact wage categories for the matched occupations. The figures represent straight-time gross employee pay and exclude shift differentials, overtime premiums and employer-paid benefits. The individual offers may sit at different levels of responsibility.\n\nAsk which salary band, pay system or appointment terms apply and how people advance. USPS EL-312 identifies employment and placement under systems including EAS, Management Pay Band and Technical Pay Band within its stated scope. Check the individual posting for grade, scheduled hours, guarantees, coverage and review terms. Request the same information for office services. Write the paid periods and guaranteed earnings on one calendar. Include a bonus or premium as a separate line if terms are documented.\n\nUse five calendar years to check whether a transfer meets your cash needs. Enter guaranteed pay first, then tuition, training time, relocation and possible benefit gaps on separate lines. Put any promotion or future postal assignment in a dated scenario with a delayed alternative. Compare role size, local living costs and travel between assigned sites. Look at how experience managing a team or a service agreement can build evidence while you continue earning, whether or not further education is part of the plan.",
+    "certs": [
+      {
+        "name": "USPS units and placement",
+        "officialScope": "The USPS ELM defines a Post Office as a unit under a postmaster’s management with customer service, local delivery and mail receipt and dispatch. April 2026 EL-312 sets employment and placement policy for covered positions.",
+        "workplaceBoundary": "A site or assignment establishes which responsibilities are delegated. Postal responsibilities belong to USPS positions and approved designees in that system.",
+        "verificationTips": "Read the duty station, placement terms and responsibility for other facilities in the actual posting.",
+        "officialLinks": [
+          {
+            "label": "USPS ELM 113 definitions",
+            "href": "https://about.usps.com/manuals/elm/html/elmc1_003.htm"
+          },
+          {
+            "label": "USPS Employment and Placement April 2026",
+            "href": "https://about.usps.com/handbooks/el312/el312tlr.htm"
+          }
+        ]
+      },
+      {
+        "name": "California public office management",
+        "officialScope": "California CalHR pay letter 26-02B reports that Staff Services Manager I was retitled Supervisor I and Staff Services Manager III was retitled Manager II effective January 1, 2026.",
+        "workplaceBoundary": "The earlier California class specification is useful as an example of office administration. Current title and hiring terms require the applicable state posting. This is a state occupation context.",
+        "verificationTips": "Use the CalHR pay letter to make sure the title in older class material matches the correct current hiring route.",
+        "officialLinks": [
+          {
+            "label": "CalHR 26-02B",
+            "href": "https://www.calhr.ca.gov/wp-content/uploads/sites/361/2026/02/pay-letter-26-02B.pdf#page=3"
+          },
+          {
+            "label": "Historical California class specification",
+            "href": "https://www.calhr.ca.gov/wp-content/uploads/sites/361/2026/02/staff-services-manager-series-classification-specification.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "name": "New York public office management",
+        "officialScope": "A 2026 OASAS Office Services Manager posting describes office operations, staff supervision, records, purchasing and mailroom responsibilities within the agency.",
+        "workplaceBoundary": "This Albany employer example concerns a state agency’s services. Its grade and assignment are evidence about the dated posting.",
+        "verificationTips": "Check the actual current job notice for eligibility, duties and assignment. Ask what kinds of arrangements a new manager can approve.",
+        "officialLinks": [
+          {
+            "label": "NYS OASAS Office Services Manager, vacancy 229063",
+            "href": "https://statejobs.ny.gov/employees/vacancyDetailsPrint.cfm?id=229063"
+          },
+          {
+            "label": "BLS office management career profile",
+            "href": "https://www.bls.gov/ooh/management/administrative-services-managers.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to check before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Decision limits",
+        "question": "Which decisions do I own about vendor changes, staffing and public communication?"
+      },
+      {
+        "label": "Time and locations",
+        "question": "How many work sites and coverage windows are part of this assignment?"
+      },
+      {
+        "label": "Cash and progression",
+        "question": "Which hours and salary terms are guaranteed and what evidence is considered for advancement?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolio",
+    "title": "Four weeks of coverage and approval records",
+    "summary": "Practice using synthetic service documents and two public pages. Each week uses its own inputs and has a check another person can do.",
+    "tracks": [
+      {
+        "id": "plan-1",
+        "title": "Office services portfolio",
+        "badge": "Administrative track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create a service calendar for Mon, Tue and Thu. The agreement confirms Mon and Thu, while the request asks for Tue as well. Mark two confirmed and one requested block and point back to each document."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Prepare a quote review for two declared add-ons priced at $75 and $125. The budget owner has authorized the first only. Give the approved total and distinguish it from the $200 combined quote."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Open the California CalHR letter and the NY OASAS notice. Extract one current California title mapping and one dated New York duty. Give the page location for each in a two-entry source register."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a closeout comparing three support tickets: A accepted, B awaiting cost approval, C rejected in writing. Give a status count that totals three and state who needs the follow-up."
+          }
+        ]
+      },
+      {
+        "id": "plan-2",
+        "title": "Postal oversight portfolio",
+        "badge": "Postal track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Draw an authority map from USPS ELM 113 using the entry for Post Office. Give the local management role, the service scope and the possibility of designation. Identify a sentence on the page for each."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a roster exception note for four synthetic blocks in which two have confirmed staff, one has a suggested substitute and one has no name. State two confirmed and list two separate pending reasons."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the EL-312 April 2026 transmittal. Create a scope note that identifies the handbook date, the employment decisions it covers and the three named pay systems. Have a reader find the passage that names each."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Reconcile a synthetic noon report with three complaints: U1 awaiting review, U2 answered, U3 transferred with no acceptance message. Deliver status counts adding to three and distinguish a transfer from a completed reply."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Find out how the role handles an interruption",
+    "summary": "Choose one skill to practice and one employment condition to verify in an interview. Ask for a recent example the team can explain without sharing confidential information.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Trace a service obligation",
+        "summary": "Show the difference between an agreed block and a requested change.",
+        "interviewQuestions": [
+          "How would I verify a disputed vendor commitment?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Verify coverage",
+        "summary": "Connect shift coverage to a documented assignment.",
+        "interviewQuestions": [
+          "Who signs the revised roster when coverage is uncertain?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Record a decision",
+        "summary": "Make a short handoff with the owner, time and a next check.",
+        "interviewQuestions": [
+          "What makes an exception ready to close?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Site responsibilities",
+        "summary": "Find out whether the job spans several sites and how those duties are assigned.",
+        "interviewQuestions": [
+          "Which sites would I cover personally?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Authority and review",
+        "summary": "Check access to a named owner when a decision is urgent.",
+        "interviewQuestions": [
+          "Who gets contacted when an assigned decision maker is out?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Schedule guarantees",
+        "summary": "Ask which review and support hours are part of paid work.",
+        "interviewQuestions": [
+          "How are off-calendar support requests handled?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who can approve a service change or new expense when a deadline is close?",
+      "Can I see an example of the packet the role is expected to hand over at the end of a difficult day?",
+      "When would I be expected to carry responsibility for more than one staff team or site?"
+    ],
+    "crossTrackNote": "The practical crossover is documented supervision. Ask what must be relearned when a vendor approval process or postal placement system changes.",
+    "offlinePrintHint": "Bring one calendar and one exception. Use both to ask what you would own in the job."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute trial: Put each coverage gap in the correct hands",
+    "summary": "Pick a track and write four to six lines. Treat each coverage block as one unit and use only the synthetic schedule and assignment note.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "The office schedule lists six required blocks O1 through O6. O1–O5 are confirmed and O6 has no confirmed vendor. The postal schedule lists six blocks P1 through P6. P1–P5 are confirmed and P6 has no assigned substitute. Dana Kim’s comparison note is dated Tuesday 9 a.m. A suggested transfer is mentioned but no approval accompanies it."
+      },
+      {
+        "text": "Rosa Bell can approve or hold the office bridge Wednesday at 10 a.m. Leo Santos can approve or hold the postal roster revision Wednesday at noon. No cost, substitute availability or written transfer is known. Keep coverage and final approval separate."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "USPS ELM 113",
+        "href": "https://about.usps.com/manuals/elm/html/elmc1_003.htm"
+      },
+      {
+        "label": "New York OASAS office services duties",
+        "href": "https://statejobs.ny.gov/employees/vacancyDetailsPrint.cfm?id=229063"
+      }
+    ],
+    "taskA": {
+      "title": "Write the office decision request",
+      "instruction": "Give the confirmed share on each schedule and specify which office block is open. Identify the evidence you would ask Rosa to check and say what remains outside her assignment. Use both named deadlines."
+    },
+    "taskB": {
+      "title": "Write the postal exception",
+      "instruction": "Give both confirmed shares and specify which postal block is open. Direct the roster decision to Leo with a clear condition for changing the status and keep the office bridge separate. Use both named deadlines."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass by meeting the two Common checks and the two checks for your selected track. The other track’s checks do not count toward your score.",
+    "rubricItems": [
+      "Common: Give five of six confirmed for each schedule and note an unresolved transfer or unknown.",
+      "Common: Name Rosa Wednesday at 10 a.m. and Leo Wednesday at noon.",
+      "Track A: Identify O6 and ask for approved office terms before changing its status.",
+      "Track A: State whose authority governs the postal roster.",
+      "Track B: Identify P6 and preserve its status pending authorized confirmation.",
+      "Track B: Keep a separate office decision record and name its owner."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Confirm O1–O5 on the office calendar and P1–P5 on the roster. Each is five of six, about 83.3%. O6 stays open pending an approved bridge, with the vendor change and any cost still unverified. Rosa Bell checks and decides Wednesday at 10 a.m. Keep the original calendar on file. P6 stays a separate postal decision for Leo Santos Wednesday at noon. A suggested transfer cannot close either gap.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Both schedules show five of six confirmed blocks, about 83.3%, and the unapproved transfer adds no coverage. P6 remains open because no substitute is recorded. Send that exception to Leo Santos for the Wednesday noon roster decision. Require written confirmation before recording a revised assignment, and keep both versions. O6 remains an office vendor matter. Rosa Bell approves or holds the bridge Wednesday at 10 a.m. No new vendor cost or substitute availability is known."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Take the coverage record or decision packet to an interview. Ask the hiring team which person can authorize an exception and what you would have to document first.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Administrative Services Managers",
+        "href": "/en/career/jobs/administrative-services-managers"
+      },
+      {
+        "label": "Postmasters and Mail Superintendents",
+        "href": "/en/career/jobs/postmasters-and-mail-superintendents"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "Do administrative services managers or postmasters earn more?",
+      "answer": "The administrative services manager national median is higher. Pay systems, salary grade, appointment terms and guaranteed hours matter to the actual offer. OEWS describes gross straight-time employee pay and excludes shift premiums, overtime premiums and employer-paid benefits. Advancement may add contract or budget ownership on the office side and larger postal responsibilities on the other. Repeatedly closing tickets without review or owning coverage without clear authority can limit development. Compare cash, coverage and travel in the same labor market at a similar level of responsibility."
+    },
+    {
+      "id": "entry",
+      "question": "Is office management an entry route to a postmaster position?",
+      "answer": "Managing services and teams can give you useful evidence of supervision and escalation. Check the posting and the current USPS selection context for eligibility. Office mailroom work by itself describes a different operating assignment."
+    },
+    {
+      "id": "work",
+      "question": "Would I do the same work in an agency mailroom and a Post Office?",
+      "answer": "An agency mailroom can operate inside a wider support remit like the New York OASAS example. A USPS postmaster manages an organizational unit whose duties are described by ELM 113. Ask how each employer delegates and documents the authority."
+    },
+    {
+      "id": "scale",
+      "question": "How does a second location change the job?",
+      "answer": "It can add scheduling, travel and follow-up between crews. Ask which decisions are delegated on site, which service metrics you are expected to review and when availability outside the usual schedule is part of the job."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI assist with in 2026?",
+      "answer": "An Excel PivotTable can count confirmed and pending rows in an approved coverage worksheet. In an office services change, group by the internal vendor schedule; in a postal unit, keep the USPS service roster separate. An approved writing assistant can draft a summary from those checked totals. Compare it with the original schedules. The office manager checks vendor authorization, and the assigned postal supervisor or postmaster decides postal coverage using USPS records."
+    },
+    {
+      "id": "fit",
+      "question": "Both profiles show Holland ECS. What should I compare next?",
+      "answer": "Try tasks that involve coordination, structured records and contact with colleagues or customers. Then compare the actual obligations and decision rights. A contract handoff and a staffing exception can reveal which combination of work you would prefer to repeat."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupational tasks and entry evidence",
+      "links": [
+        {
+          "label": "Administrative Services Managers tasks and reported titles",
+          "href": "https://www.onetonline.org/link/summary/11-3012.00"
+        },
+        {
+          "label": "Postmasters and Mail Superintendents tasks and reported titles",
+          "href": "https://www.onetonline.org/link/summary/11-9131.00"
+        },
+        {
+          "label": "BLS employment projections by occupation",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "Administrative Services Managers entry reference",
+          "href": "https://www.bls.gov/ooh/management/administrative-services-managers.htm"
+        },
+        {
+          "label": "Microsoft Excel PivotTable, worksheet summaries",
+          "href": "https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "May 2025 U.S. employee wages",
+      "links": [
+        {
+          "label": "OEWS May 2025 tables",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "label": "OEWS wage definition and exclusions",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "Administrative Services Managers wage reference",
+          "href": "https://www.onetonline.org/link/localwages/11-3012.00"
+        },
+        {
+          "label": "Postmasters and Mail Superintendents wage reference",
+          "href": "https://www.onetonline.org/link/localwages/11-9131.00"
+        }
+      ]
+    },
+    {
+      "id": "public",
+      "title": "Postal and state administrative service examples",
+      "links": [
+        {
+          "label": "USPS ELM 113",
+          "href": "https://about.usps.com/manuals/elm/html/elmc1_003.htm"
+        },
+        {
+          "label": "USPS EL-312 April 2026",
+          "href": "https://about.usps.com/handbooks/el312/el312tlr.htm"
+        },
+        {
+          "label": "California CalHR pay letter 26-02B",
+          "href": "https://www.calhr.ca.gov/wp-content/uploads/sites/361/2026/02/pay-letter-26-02B.pdf#page=3"
+        },
+        {
+          "label": "California historical class material",
+          "href": "https://www.calhr.ca.gov/wp-content/uploads/sites/361/2026/02/staff-services-manager-series-classification-specification.pdf#page=1"
+        },
+        {
+          "label": "New York OASAS Office Services Manager notice",
+          "href": "https://statejobs.ny.gov/employees/vacancyDetailsPrint.cfm?id=229063"
+        }
+      ]
+    }
+  ]
+}

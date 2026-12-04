@@ -1,0 +1,590 @@
+{
+  "pairId": "bus-and-truck-mechanics-and-diesel-engine-specialists-vs-tire-repairers-and-changers",
+  "locale": "en",
+  "title": "Diesel Mechanics vs. Tire Repairers: Diagnose the Truck or Track the Wheel?",
+  "shortTitle": "Diesel Mechanics vs. Tire Repairers",
+  "description": "Compare diesel mechanic and tire-service work, pay, training and shop responsibilities.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A fleet driver reports weak acceleration. A separate inspection note mentions wear at the right rear tire. A diesel mechanic starts with the vehicle complaint, service history and assigned diagnostic work. A tire-service technician verifies the wheel position and records the tire concern for the shop's review. Both items remain open until the authorized lead reviews the actual work; an old record for a different wheel position does not prove either concern is resolved.\n\nBus and truck mechanics and diesel engine specialists inspect, maintain and repair diesel vehicles and systems. Tire repairers and changers inspect, repair or replace tires and document their work. A shop may assign overlapping tasks, but a power complaint and a wheel-service record call for different evidence. Ask which vehicles, tools and duties a trainee is actually assigned, and who decides when a vehicle can return to service.\n\nFermatMind's six-axis interest ranking is Holland RCI for both occupations. O*NET's shorter RC code for tire repairers is a different shorthand. These patterns describe interests, not mechanical ability, safety competence, certification or hiring suitability. They do not authorize anyone to work on a vehicle or handle a wheel.\n",
+    "roleA": {
+      "badgeTitle": "Diesel mechanic",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Bus mechanic, heavy truck technician",
+      "keywords": "Diesel systems, diagnosis, fleet maintenance"
+    },
+    "roleB": {
+      "badgeTitle": "Tire repairer",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Tire technician, tire changer",
+      "keywords": "Tire service, wheel position, work order"
+    },
+    "interviewBoundaryTitle": "Who handles each concern?",
+    "interviewBoundaryQuestions": [
+      "Who diagnoses the reported vehicle symptom?",
+      "Who verifies and records the tire concern?"
+    ],
+    "riasecBoundaryNote": "Interests describe preferences, not competence, qualifications or hiring suitability; they do not authorize vehicle or wheel work."
+  },
+  "topology": {
+    "title": "From a fleet report to shop review",
+    "summary": "Two technicians document different concerns on a work order.",
+    "ariaLabel": "Diesel and tire service workflows",
+    "leftZoneTitle": "Diesel work",
+    "leftSteps": [
+      {
+        "title": "Identify",
+        "detail": "Confirm the vehicle and reported symptom."
+      },
+      {
+        "title": "Diagnose",
+        "detail": "Review assigned evidence and service records."
+      },
+      {
+        "title": "Report",
+        "detail": "Send findings to the authorized lead."
+      }
+    ],
+    "centerZoneTitle": "Shared controls",
+    "upperBridge": {
+      "title": "Records",
+      "line1": "Keep vehicle and wheel positions distinct.",
+      "line2": "Mark missing or conflicting information."
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "A lead approves the paper note.",
+      "line2": "Actual shop work and vehicle release remain separate."
+    },
+    "rightZoneTitle": "Tire service",
+    "rightSteps": [
+      {
+        "title": "Identify",
+        "detail": "Confirm assigned wheel and vehicle position."
+      },
+      {
+        "title": "Document",
+        "detail": "Record the reported condition and work scope."
+      },
+      {
+        "title": "Escalate",
+        "detail": "Send open questions for qualified review."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "The two technicians may share a work order without sharing every task. The mechanic can document a power-system finding and refer a tire concern. The tire technician can record a wheel position and condition and send unresolved questions to the lead. Neither should infer that a different tire was repaired from an unrelated old record. Ask how the shop identifies a vehicle, documents each wheel position and records who reviews the work.",
+    "roleAColumn": "Diesel mechanic",
+    "roleBColumn": "Tire repairer",
+    "expandButtonLabel": "Show entry and training, working cost and credentials",
+    "collapseButtonLabel": "Hide entry and training, working cost and credentials",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main output",
+        "roleA": "A diagnostic record and assigned repair or maintenance work for vehicle systems.",
+        "roleB": "A tire and wheel inspection, service record and documented wheel position.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Evidence",
+        "roleA": "Driver symptoms, diagnostic trouble codes, service history and verified test results.",
+        "roleB": "Work order, tire and wheel identification, condition and the vehicle's recorded position.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Diagnostic scan tools, service information, electrical meters, lifts and hand tools.",
+        "roleB": "Tire-service equipment, wheel identification charts, gauges, balancing equipment and shop records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "People",
+        "roleA": "Fleet dispatchers, shop leads, parts staff and other technicians.",
+        "roleB": "Service writers, shop leads, fleet staff and customers.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Authority",
+        "roleA": "Works within training and assignment; a completed note alone is not a release decision.",
+        "roleB": "Works within trained wheel type and shop procedure; a title alone does not establish competence.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Entry and training",
+        "roleA": "BLS describes high school and long-term on-the-job training, with some employers preferring diesel programs.",
+        "roleB": "O*NET describes little to some preparation for this occupation; ask about paid, supervised wheel-specific training.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Working cost",
+        "roleA": "Noisy repair bays, heavy components, awkward positions and occasional field assignments can be demanding.",
+        "roleB": "Physical handling, standing, noisy equipment and shift or roadside demands vary by shop and wheel type.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Credentials",
+        "roleA": "ASE truck tests and Michigan repair-category certification have different purposes and requirements.",
+        "roleB": "Employer training for covered rim-wheel service is separate from a state repair category or shop registration.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two concerns on one work order",
+    "summary": "In an invented fleet shop, Vehicle 28 has a reported acceleration concern. A current inspection note identifies right rear tire wear; an older work order describes a left front replacement. The mechanic records the power complaint for assigned diagnosis. The tire technician records the current wheel position and asks the lead to resolve any identification gap. The old left front work order is not evidence that the current right rear concern was corrected.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "Shift lead Morgan Lee approves a paper handoff and assigns a mechanic and tire technician to prepare their separate notes. Lee may close the simulated handoff only when it identifies the vehicle, keeps the acceleration and right rear tire concerns separate, labels the older left front work as historical and records the next reviewer for both open items. A conflicting vehicle or wheel record stays open for correction and escalation. No inspection, wheel handling, inflation, repair, test drive or vehicle release is authorized by this exercise.",
+    "triggerCaveat": "This is an invented paper exercise, not a shop authorization.",
+    "rows": [
+      {
+        "stage": "Vehicle complaint",
+        "roleLabel": "Diesel mechanic",
+        "tone": "roleA",
+        "verifiedFacts": "Vehicle 28 has a reported acceleration concern.",
+        "openGaps": "No diagnosis or completed repair is supplied.",
+        "actionAndApproval": "Lead Morgan Lee approves the paper handoff and assigns the mechanic."
+      },
+      {
+        "stage": "Tire concern",
+        "roleLabel": "Tire repairer",
+        "tone": "roleB",
+        "verifiedFacts": "The current note identifies right rear wear; older work concerns left front.",
+        "openGaps": "The old work does not establish the current concern is resolved.",
+        "actionAndApproval": "Lee approves the note; the assigned tire technician records the open question."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Complete or escalate the simulation",
+    "recoveryAcceptanceCriteria": "Shift lead Morgan Lee approves a paper handoff and assigns a mechanic and tire technician to prepare their separate notes. Lee may close the simulated handoff only when it identifies the vehicle, keeps the acceleration and right rear tire concerns separate, labels the older left front work as historical and records the next reviewer for both open items. A conflicting vehicle or wheel record stays open for correction and escalation. No inspection, wheel handling, inflation, repair, test drive or vehicle release is authorized by this exercise.",
+    "defenseLayerNote": "A real shop uses its own work orders, vehicle identification and safety procedures. For covered large-vehicle rim-wheel service, OSHA specifies employer training and other safeguards based on the wheel type. The historical Alaska investigation below is a separate incident, not evidence about Vehicle 28 or a substitute for supervised training. A paper note cannot certify that equipment, a person or a vehicle is safe."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and shop authority",
+    "summary": "Compare national employee wages and actual assigned work.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS annual 10th, 25th, median, 75th and 90th percentiles for bus and truck mechanics and diesel engine specialists are $44,530, $50,540, $61,770, $75,470 and $88,740. Tire repairers and changers have corresponding national figures of $30,010, $34,690, $37,710, $45,300 and $50,230. The tire 90th percentile is above the diesel 10th percentile, so the distributions overlap even though their medians differ. These are employee distributions across employers and experience levels, not a promise about a particular shop or starting offer.\n\nOEWS reports straight-time gross employee wages and excludes self-employed workers, overtime, shift differentials and employer benefit costs. BLS includes certain production bonuses and commissions but excludes nonproduction bonuses. A diesel shop may specify an hourly rate or annual salary and separately describe paid diagnostic time, eligible overtime and any tool allowance. A tire-service offer may specify an hourly rate with separate terms for roadside calls, shifts or a production incentive. These are possible offer elements to verify, not guaranteed or typical arrangements.\n\nFor a five-year estimate, sum paid months multiplied by assumed gross monthly earnings for each period and subtract net tuition, required fees and borrowing costs. This pretax earnings-minus-training-cost estimate is not take-home pay. Compare taxes, benefits, required personal tools and paid training separately. A paid tire trainee and a person attending a diesel program can begin earning at different times. Use actual wages, course costs and the shop's paid training schedule rather than treating a national percentile as a first-year rate.",
+    "certs": [
+      {
+        "name": "OSHA rim-wheel employer training",
+        "officialScope": "BLS says diesel technicians typically learn on the job after high school, while some employers prefer postsecondary diesel training. O*NET places tire repairers and changers in a preparation range that includes little to some preparation, but a short entry path does not replace training for the assigned equipment. For rim-wheel work covered by OSHA 1910.177, the employer must provide training for the type of wheel serviced, evaluate employees' ability and provide additional training as needed. The paper exercise on this page is not that training.",
+        "workplaceBoundary": "A paper exercise does not train or qualify a worker.",
+        "verificationTips": "Check the standard’s scope and wheel-specific employer program.",
+        "officialLinks": [
+          {
+            "label": "OSHA 1910.177",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.177"
+          }
+        ]
+      },
+      {
+        "name": "ASE and Michigan mechanic certification",
+        "officialScope": "ASE's Medium/Heavy Truck T-series tests are an industry credential path; ASE describes both a passing test and qualifying hands-on work experience or an accepted training and experience combination. ASE certification is not the same as a state mechanic credential. Michigan's Secretary of State describes certification by major repair category, including heavy-duty diesel engine repair, and a trainee permit route for covered work. The agency states that ASE certification alone does not make someone a Michigan state-certified mechanic. Check the actual repair category and employer before relying on a credential.",
+        "workplaceBoundary": "ASE and Michigan state certification are distinct.",
+        "verificationTips": "Ask the employer and Michigan SOS about the actual repair category.",
+        "officialLinks": [
+          {
+            "label": "ASE medium/heavy truck tests",
+            "href": "https://ase.com/tests/t1-t8/"
+          },
+          {
+            "label": "Michigan mechanic FAQ",
+            "href": "https://www.michigan.gov/sos/faqs/industry-services/mechanics"
+          }
+        ]
+      },
+      {
+        "name": "California automotive repair licensing",
+        "officialScope": "California's Bureau of Automotive Repair licenses automotive repair businesses and certain individual inspection or repair functions, but says a BAR license is not required for a general automotive repair mechanic. Its automotive repair dealer requirements include exceptions, such as businesses servicing only non-passenger vehicles and fleet owners repairing only their own vehicles. A California shop's registration and an individual worker's qualification are separate questions. Describe the actual business and service to BAR rather than assuming that a rule for passenger-car repair applies unchanged to every commercial fleet.",
+        "workplaceBoundary": "Business registration and individual qualifications are distinct.",
+        "verificationTips": "Describe the business and vehicle type to BAR.",
+        "officialLinks": [
+          {
+            "label": "California BAR licensing",
+            "href": "https://www.bar.ca.gov/apply"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare actual responsibilities",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Which vehicles and wheel types are assigned?"
+      },
+      {
+        "label": "Review",
+        "question": "Who evaluates training and releases a vehicle?"
+      },
+      {
+        "label": "Training",
+        "question": "What paid instruction and equipment are provided?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two paper portfolios",
+    "summary": "Use public sources and invented records. Do not inspect a real vehicle, handle or inflate a wheel, test-drive or claim that a paper exercise substitutes for training.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Diesel mechanics",
+        "badge": "Vehicle",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's diesel mechanic tasks. Map intake, diagnostic information, assigned repair and lead review; cite two tasks and identify an invented reviewer."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the BLS diesel technician handbook's duties and work environment. Compare a fleet maintenance role with a roadside assignment and list two questions about training, tools or paid travel."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read Michigan's mechanic certification FAQ and California BAR's licensing page. Make a state-by-state question sheet distinguishing Michigan repair-category credentials from California business registration and general mechanic scope."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read OSHA 1910.177(a) and (c). Draft an invented training-record request identifying wheel type, assigned duties, training and evaluation records; do not include a repair procedure or claim that the request proves compliance."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Tire service",
+        "badge": "Wheel",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's tire repairer tasks. Map work-order intake, wheel position, service documentation and lead review; cite two tasks without performing service."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read OSHA 1910.177(b) definitions. Make a glossary of rim wheel, trajectory and restraining device with citations; do not include operating steps or handle a wheel."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read Michigan's mechanic certification FAQ and California BAR's licensing page. Write two questions about assigned repair category and the business type; do not assume all tire work has the same state requirement."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read OSHA 1910.177(a) and (c). Design a blank invented handoff form with vehicle ID, wheel type, training record reference, unresolved question and supervisor; no real wheel or customer data is needed."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions",
+    "summary": "Diesel technicians work in several settings. A public transit or school-bus fleet may maintain its own vehicles on a schedule. A commercial truck dealer or independent repair shop may handle customer complaints, diagnostics and parts. A mobile or roadside assignment can add travel and exposure to weather. BLS describes repair shops as sometimes noisy and notes that some work occurs at roadsides or worksites. Ask what diagnostic equipment is available, how paid training is organized, whether the role includes test driving and what credentials or license the actual vehicle requires.\n\nTire service also varies. A retail shop may handle passenger-vehicle tires, customer intake and balancing. A commercial tire or fleet team may handle large-vehicle wheels and work at a shop or service location. The wheel type changes the equipment, training and applicable procedures; it is unsafe to treat every wheel as interchangeable. Ask who identifies the assembly, who trains and evaluates the worker, how the shop documents wheel position and how roadside calls are assigned. Do not use an online exercise to attempt wheel service.\n\nA diesel technician can bring inspection and recordkeeping skills into tire work, but must learn the specific wheel types, equipment and employer procedures. A tire technician moving toward diesel systems can bring service documentation and practical shop experience, then build supervised electrical, engine and diagnostic skills. More senior responsibility may include mentoring, difficult diagnosis or coordinating a fleet's work; ask how the employer evaluates that work rather than assuming that a job title determines pay or authority.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Vehicle diagnosis",
+        "summary": "Document symptoms and verified evidence.",
+        "interviewQuestions": [
+          "Who reviews diagnostic findings?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Wheel identification",
+        "summary": "Record assigned wheel type and position.",
+        "interviewQuestions": [
+          "Who verifies the assembly?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Fleet handoff",
+        "summary": "Keep vehicle ID and work status distinct.",
+        "interviewQuestions": [
+          "Who releases the vehicle?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Service record",
+        "summary": "Document open questions and assigned review.",
+        "interviewQuestions": [
+          "How does the shop track wheel positions?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Repair bays",
+        "summary": "Ask about tools, noise and paid training.",
+        "interviewQuestions": [
+          "Who supplies diagnostic equipment?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Physical service",
+        "summary": "Ask about wheel types, shifts and trained scope.",
+        "interviewQuestions": [
+          "How are roadside calls assigned?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "State repair category",
+        "summary": "Check assigned vehicle repairs and state certification.",
+        "interviewQuestions": [
+          "Which categories apply?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Employer training",
+        "summary": "Check wheel-specific training and evaluation.",
+        "interviewQuestions": [
+          "How is ability evaluated?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews and authorizes this work?"
+    ],
+    "crossTrackNote": "A paper record does not authorize vehicle or rim-wheel service.",
+    "offlinePrintHint": "Bring these questions to an employer conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read a historical wheel-service investigation",
+    "summary": "Choose one track and spend five minutes on this paper exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "Alaska FACE 03AK006, pages 1–2",
+        "href": "https://stacks.cdc.gov/view/cdc/169087/cdc_169087_DS1.pdf",
+        "note": "Read the Summary and employer recommendations; this is a historical incident."
+      },
+      {
+        "label": "OSHA 1910.177(a) and (c)",
+        "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.177",
+        "note": "Read the standard’s scope and Employee Training paragraph."
+      }
+    ],
+    "factSummary": "Invented lead Morgan Lee approves the paper notes; assigned staff correct them. No vehicle inspection, wheel handling, inflation, repair, test drive or release is authorized.",
+    "taskA": {
+      "title": "Track A · Prepare a fleet note",
+      "instruction": "Identify the vehicle type, who serviced the wheel the preceding day and what the mechanic was doing when the side ring released. Name Lee as recipient. Give two current fleet records needed before assessing a different vehicle's work order; explain why the historical case cannot diagnose that vehicle or authorize release."
+    },
+    "taskB": {
+      "title": "Track B · Prepare a training note",
+      "instruction": "Identify two employer-level recommendations in the FACE report and summarize OSHA's training and evaluation responsibility in paragraph (c), without an operational repair procedure. Give two current shop inputs needed to check support for assigned wheel work. Distinguish Lee's approval of the note from assigned staff correcting it; explain why reading the report does not train a worker or establish current compliance."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite the agency, report identifier and release date, PDF page and two missing current inputs.",
+      "Common: Distinguish the historical incident from a new vehicle and do not authorize work.",
+      "Track A: Identify vehicle, preceding worker and installation event, name Morgan Lee, and state diagnosis and release limits.",
+      "Track B: Cite OSHA paragraph (c), two employer recommendations, and employer training and evaluation responsibility.",
+      "Track B: Distinguish approval from correction and explain why reading cannot establish training or current compliance."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "The Alaska Department of Health & Social Services, Division of Public Health, FACE report 03AK006, released December 12, 2003, pages 1–2, describes a dump truck wheel serviced by a co-worker the previous day. The mechanic was installing the wheel when its side ring released. I would send the note to fleet supervisor Morgan Lee. A different vehicle requires its current identification and work order, plus its wheel identification and service history. This historical incident cannot diagnose that vehicle or authorize its release.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "The Alaska Department of Health & Social Services, Division of Public Health, FACE report 03AK006, released December 12, 2003, pages 1–2, recommends an employer inspection program for multi-piece rims and worker training. OSHA 1910.177(c) requires covered employers to train workers for the wheel type and evaluate and maintain their ability. Current training/evaluation records and the assigned wheel type's procedures are missing. Morgan Lee approves the paper note; assigned staff correct it. Reading this historical report is not training and cannot establish a new vehicle’s condition or current shop compliance."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Diesel Mechanics",
+        "href": "/en/career/jobs/bus-and-truck-mechanics-and-diesel-engine-specialists"
+      },
+      {
+        "label": "Tire Repairers",
+        "href": "/en/career/jobs/tire-repairers-and-changers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher national median?",
+      "answer": "May 2025 medians are $61,770 for diesel mechanics and $37,710 for tire repairers and changers. The figures cover wage and salary jobs across many employers; neither predicts a particular starting offer."
+    },
+    {
+      "id": "2",
+      "question": "Do the wage distributions overlap?",
+      "answer": "Yes. The tire 90th percentile is $50,230, above the diesel 10th percentile of $44,530. These are points in different employee distributions, not guaranteed rates for a particular career stage."
+    },
+    {
+      "id": "3",
+      "question": "Are overtime and bonuses included?",
+      "answer": "OEWS measures straight-time gross employee wages and excludes overtime, shift differentials, self-employed workers and employer benefit costs. Certain production bonuses are included; nonproduction bonuses are excluded. Ask how the offer handles paid diagnostic time, shifts, roadside calls and any incentive."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare offers and advancement?",
+      "answer": "Compare same-area jobs at similar experience and responsibility using hourly base times scheduled paid hours or written annual salary. List overtime, roadside call terms, benefits, tool costs and any bonus separately. Ask whether diagnostic complexity, wheel type, documented competence, customer contact or lead duties affects grade, raises or bonus review. Ask whether trainees can resolve supervised diagnostic questions rather than only transfer work orders. Routine service and records matter; a title does not guarantee advancement."
+    },
+    {
+      "id": "5",
+      "question": "How do training and tools affect five-year cash flow?",
+      "answer": "Sum paid months times assumed gross monthly pay, then subtract net tuition, required fees, borrowing costs and required personal tools. Compare taxes and benefits separately. Confirm paid training and whether the shop supplies equipment before comparing start dates."
+    },
+    {
+      "id": "6",
+      "question": "Does ASE certification replace state or employer requirements?",
+      "answer": "No. Michigan says ASE alone does not make a mechanic state certified; the relevant category and state process matter. California distinguishes business licensing from general mechanic work. OSHA's covered rim-wheel employer training and evaluation duties are separate from both."
+    },
+    {
+      "id": "7",
+      "question": "Can AI do this work in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public document; this example does not establish that any employer uses the product. A summary may confuse vehicle IDs or wheel positions or invent a diagnostic result. Verify the actual records and follow shop procedures; generated text cannot train a worker, inspect, authorize wheel service or release a vehicle."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET diesel mechanics",
+          "href": "https://www.onetonline.org/link/details/49-3031.00"
+        },
+        {
+          "label": "Diesel mechanic wages",
+          "href": "https://www.onetonline.org/link/localwages/49-3031.00"
+        },
+        {
+          "label": "O*NET tire repairers",
+          "href": "https://www.onetonline.org/link/details/49-3093.00"
+        },
+        {
+          "label": "Tire repairer wages",
+          "href": "https://www.onetonline.org/link/localwages/49-3093.00"
+        },
+        {
+          "label": "BLS diesel mechanic handbook",
+          "href": "https://www.bls.gov/ooh/installation-maintenance-and-repair/diesel-service-technicians-and-mechanics.htm"
+        },
+        {
+          "label": "BLS wage technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "service",
+      "title": "Wheel training and state rules",
+      "links": [
+        {
+          "label": "Alaska FACE 03AK006",
+          "href": "https://stacks.cdc.gov/view/cdc/169087/cdc_169087_DS1.pdf"
+        },
+        {
+          "label": "OSHA rim-wheel standard",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.177"
+        },
+        {
+          "label": "ASE medium/heavy truck tests",
+          "href": "https://ase.com/tests/t1-t8/"
+        },
+        {
+          "label": "Michigan mechanic FAQ",
+          "href": "https://www.michigan.gov/sos/faqs/industry-services/mechanics"
+        },
+        {
+          "label": "California BAR licensing",
+          "href": "https://www.bar.ca.gov/apply"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,623 @@
+{
+  "pairId": "brickmasons-and-blockmasons-vs-plasterers-and-stucco-masons",
+  "locale": "en",
+  "title": "Brickmasons and Blockmasons vs. Plasterers and Stucco Masons: Build the Wall or Finish Its Surface?",
+  "shortTitle": "Masonry vs. Plaster and Stucco",
+  "description": "Compare masonry and plaster or stucco work through materials, training, pay, working conditions and a paper exercise using a public facade bid.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A building facade needs a sound wall and a finished surface. One craftsperson works with brick or block laid in mortar; another works with plaster or stucco coatings and their supporting surfaces. Choose the first track if you want to understand wall layout, courses and joints. Explore the second if preparing a surface and producing a consistent coating and texture appeals to you. Both require physical effort and careful measurement, but they leave different evidence of a job well done.",
+    "roleA": {
+      "badgeTitle": "Brickmasons and Blockmasons",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Brickmason; blockmason",
+      "keywords": "Brick, concrete masonry units, mortar, courses and alignment"
+    },
+    "roleB": {
+      "badgeTitle": "Plasterers and Stucco Masons",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Plasterer; stucco mason",
+      "keywords": "Plaster, stucco, lath, substrate and surface finish"
+    },
+    "interviewBoundaryTitle": "Ask what the trainee will actually learn",
+    "interviewBoundaryQuestions": [
+      "For masonry: when will a beginner help check wall lines, corners and courses instead of only handling materials?",
+      "For plaster or stucco: when will a beginner learn to assess the base and produce the specified finish under supervision?"
+    ],
+    "riasecBoundaryNote": "Holland labels describe occupational interest patterns, not competence, physical capacity or a hiring outcome. The labels show the top three values in FermatMind's release vectors; the separate interest code for each occupation is RC."
+  },
+  "topology": {
+    "title": "Two ways to contribute to a building surface",
+    "summary": "The tracks can meet on one project, but a wall assembly and a surface coating are distinct deliverables. The actual project documents determine who performs each task and who may approve a change.",
+    "ariaLabel": "Three steps for masonry and three for plaster or stucco, with a shared handoff",
+    "leftZoneTitle": "Brick and block",
+    "leftSteps": [
+      {
+        "title": "Read the layout",
+        "detail": "Identify the assigned wall line, openings and reference points in the project information. A discrepancy between the documents and site conditions is a question for the responsible supervisor, not permission to redesign the wall."
+      },
+      {
+        "title": "Build in courses",
+        "detail": "Work with brick or concrete masonry units and mortar, using the assigned references to check alignment and joints. The appearance of a single unit matters less than the relationship of the units across the assembly."
+      },
+      {
+        "title": "Record the interface",
+        "detail": "Communicate the condition and dimensions of the completed assigned work. A mason's observation can inform the next trade without becoming an independent approval of the next trade's system."
+      }
+    ],
+    "centerZoneTitle": "Shared interface",
+    "upperBridge": {
+      "title": "Surface and dimensions",
+      "line1": "The receiving surface, openings and finish requirements need to be understood together.",
+      "line2": "A visible mismatch should be recorded rather than hidden by an assumption about another trade's work."
+    },
+    "lowerBridge": {
+      "title": "Review and handoff",
+      "line1": "The person designated in the actual project decides how a change or discrepancy is resolved.",
+      "line2": "Each trade works from the confirmed scope and its own assigned responsibilities."
+    },
+    "rightZoneTitle": "Plaster and stucco",
+    "rightSteps": [
+      {
+        "title": "Identify the base",
+        "detail": "Read the specified surface and coating system. Lath, masonry and other substrates are not interchangeable merely because they can all sit behind a finished surface."
+      },
+      {
+        "title": "Produce the coating",
+        "detail": "Work with the assigned plaster or stucco system and the tools for its finish. Thickness, coverage, texture and the condition of the base are different questions."
+      },
+      {
+        "title": "Present the finish",
+        "detail": "Check the assigned surface against the project's requirements and raise a discrepancy for review. A worker's note is not an owner acceptance or design approval."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences that can change your choice",
+    "summary": "Start with the deliverable, tools, conditions and entry route. Expand the remaining rows for responsibility, employers, the project cycle and reasons to reconsider.",
+    "roleAColumn": "Brickmasons and Blockmasons",
+    "roleBColumn": "Plasterers and Stucco Masons",
+    "expandButtonLabel": "Show four more differences",
+    "collapseButtonLabel": "Hide four differences",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "A brick or block assembly with courses, joints, corners and openings understood as parts of a wall or other masonry structure.",
+        "roleB": "An interior plaster or exterior stucco surface whose base, coating and finish meet the assigned specification.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Brick, concrete masonry units, mortar, a mason's line, level and trowel give the work its physical character. The reference line and the joint are as important to the finished assembly as the individual unit.",
+        "roleB": "A plasterer's trowel, lath, plaster or Portland cement stucco, basecoat and finish coat point to a different material system. Coverage and texture depend on the selected product and surface.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working conditions and trade-offs",
+        "roleA": "Lifting units, repeated bending and standing on a construction site can be demanding. Outdoor exposure and work at height may form part of a particular assignment; ask about the actual site and assistance provided. Cutting brick or block can create respirable silica dust; ask about the employer’s exposure program.",
+        "roleB": "Surface work can involve sustained arm movement, standing, bending, material handling and work above floor level. A finish that shows marks or inconsistent texture can require patient correction. Surface preparation or work near silica-generating construction may create dust exposure; ask about the actual materials and assigned work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and entry",
+        "roleA": "A construction employer or apprenticeship program can combine supervised work with instruction. Compare its admission conditions, paid hours, instruction and costs; a college degree is not the only route into the trade.",
+        "roleB": "A supervised job or training program can introduce the materials and finish system. Compare the chance to learn base preparation and finishing with a role limited to carrying material or cleanup.",
+        "defaultVisible": true
+      },
+      {
+        "id": "responsibility",
+        "dimension": "Who decides?",
+        "roleA": "A mason can identify an apparent layout or material mismatch. The project assigns who may approve a design change, inspection response or acceptance.",
+        "roleB": "A plasterer can report a base or finish concern. The project assigns who decides on a different system, repair or acceptance; a worker's observation alone does not change the specification.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and project scope",
+        "roleA": "Masonry contractors and construction employers can assign new walls or repair work. The mix of residential, commercial and restoration work depends on the employer's actual contracts.",
+        "roleB": "Plastering and stucco contractors and construction employers can work on interior finishes or exterior facades. Ask whether a position involves new construction, repair or a mixture.",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "Project cycle",
+        "roleA": "A crew's paid time can depend on project access, weather, material availability and the contract. Ask how the employer schedules employees when the next wall or site is not ready.",
+        "roleB": "The finish depends on a suitable receiving surface and the sequence of other work. Ask how interruptions, travel and rework affect the hours actually paid.",
+        "defaultVisible": false
+      },
+      {
+        "id": "friction",
+        "dimension": "A reason to reconsider",
+        "roleA": "If heavy handling or repeated checks of lines and joints are unacceptable, the satisfaction of a finished wall may not offset the daily demands.",
+        "roleB": "If sustained surface work, repetitive arm movement or revisiting an uneven finish sounds draining, a smooth facade alone is not a reason to choose the trade.",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": "A public facade bid combines masonry cleaning, window rehabilitation and stucco in one quoted package. That demonstrates a mixed contract scope; it does not establish that one employee performed every trade."
+  },
+  "incident": {
+    "title": "One facade record, two trade perspectives",
+    "summary": "A simulated shared facade-wall record passes from a masonry representative to a stucco representative. The historical bid only records a mixed package; the wall, mismatch and reviewers below are invented for this paper scenario.",
+    "triggerLabel": "Public record: ",
+    "triggerBody": "The public Alternate #2 lists masonry cleaning, window rehabilitation and stucco in a $154,208 mixed contractor bid. Separately, a simulated wall record identifies facade wall W1, a drawing revision and a reported opening dimension; the stucco representative has a different opening dimension on a separate finish reference.",
+    "triggerCaveat": "The table does not establish a real wall W1, any dimensions, award, completed work, trade-only price or employee wage. The roles and decision chain below are simulated; real project authority is unknown.",
+    "rows": [
+      {
+        "stage": "Prepare the masonry note",
+        "roleLabel": "Masonry track",
+        "tone": "roleA",
+        "verifiedFacts": "In the simulation, the masonry note identifies wall W1, a drawing revision and its reported opening dimension.",
+        "openGaps": "The paper exercise does not establish which drawing is current or whether the dimension has been accepted.",
+        "actionAndApproval": "The simulated masonry representative passes the same W1 record, drawing reference and reported dimension to the stucco representative; sending it does not approve a design or authorize work."
+      },
+      {
+        "stage": "Add the stucco note",
+        "roleLabel": "Plaster and stucco track",
+        "tone": "roleB",
+        "verifiedFacts": "The stucco representative receives the W1 record and compares its reported opening dimension with the separate finish reference; the two disagree in the simulation.",
+        "openGaps": "The correct dimension, approved finish reference and the actual decision maker are unknown.",
+        "actionAndApproval": "The simulated stucco representative adds the conflicting reference and finish-input question to the same W1 record, returns it to the masonry representative and sends it to a simulated review lead; neither trade resolves the conflict by assumption."
+      },
+      {
+        "stage": "Review the paper handoff",
+        "roleLabel": "Simulated review lead",
+        "tone": "roleA",
+        "verifiedFacts": "The shared W1 record identifies two conflicting dimension references and the mixed historical bid as separate facts.",
+        "openGaps": "The real reviewer, authorized executor, actual acceptance criteria and project instruction are unknown.",
+        "actionAndApproval": "The simulated review lead returns an incomplete record or approves a paper disposition naming the controlling reference. Only after that simulated approval does a records coordinator distribute the approved note to both simulated trades; no actual site action is authorized."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Paper review complete",
+    "recoveryAcceptanceCriteria": "For paper review to close, the W1 record identifies both references, the simulated reviewer’s disposition and the recipients; both simulated trades have the same approved note. Actual work can resume only under the real project’s own authorized decision, inspection and conditions, none of which are established here.",
+    "defenseLayerNote": "A paper exercise cannot authorize site work, a contract award or a change to an approved design."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and the contractor boundary",
+    "summary": "Compare national employee distributions first, then build a local estimate from paid hours and the written terms of the actual opportunity.",
+    "salaryHeading": "Read the whole wage distribution",
+    "salaryBody": "The May 2025 U.S. OEWS annual figures cover two distinct detailed occupations in the same national period and unit. At the 10th, 25th, 50th, 75th and 90th percentiles, brickmasons and blockmasons earned $44,820, $51,110, $62,120, $79,350 and $100,010; plasterers and stucco masons earned $39,560, $47,970, $57,660, $71,310 and $96,710. The median difference is $4,460, but the distributions overlap: the plaster and stucco 75th percentile is above the masonry median. These are estimates for covered employees, not starting salaries or individual promises; OEWS straight-time wages exclude overtime premiums and benefits.\n\nAn employee's offer can specify an hourly rate, scheduled hours and benefits. A contractor's quote is business revenue before labor, materials, overhead and other costs; it is not a worker's wage. A registered apprenticeship combines paid work and instruction, but a particular program's wage steps, hours, fees and admission terms need to be obtained from that program. Other training may have tuition or borrowing costs and a different time before paid work begins. Neither path's five-year result follows from a national median.\n\nFor each of years one through five, estimate the written hourly rate multiplied by realistic paid hours, then subtract training fees, required tools and travel; add the five annual amounts and record the assumptions. Compare any tuition and borrowing costs separately, including repayment terms, and do not treat an unpaid classroom hour as a paid work hour. For two offers in the same city and at a similar experience level, also compare benefits, overtime treatment, interruptions and the responsibilities the employer uses for grading and raises. The exercise estimates cash flow; it does not guarantee work or predict individual earnings.",
+    "certs": [
+      {
+        "name": "California C-29 Masonry Contractor",
+        "officialScope": "California's Contractors State License Board identifies C-29 as a masonry contractor classification.",
+        "workplaceBoundary": "A contractor classification concerns the contracting business and scope. It is not proof that every employee laying brick must personally hold a C-29 license.",
+        "verificationTips": "Check current CSLB rules and the relevant business license for the actual work before offering or accepting a contract.",
+        "officialLinks": [
+          {
+            "label": "California contractor classifications",
+            "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Default.aspx"
+          }
+        ]
+      },
+      {
+        "name": "California C-35 Lathing and Plastering Contractor",
+        "officialScope": "California describes C-35 as a contractor classification covering specified plaster coatings and supporting lath.",
+        "workplaceBoundary": "The classification is not an individual employee certificate or proof that every coating job has the same licensing treatment.",
+        "verificationTips": "Read the current classification and ask CSLB about the contracting entity and proposed scope.",
+        "officialLinks": [
+          {
+            "label": "California C-35 description",
+            "href": "https://cslb.ca.gov/about_us/library/licensing_classifications/Licensing_Classifications_Detail.aspx?Class=C35"
+          }
+        ]
+      },
+      {
+        "name": "Oregon Construction Contractors Board license",
+        "officialScope": "Oregon's CCB publishes a contractor licensing process for construction businesses, including the requirements for the license sought.",
+        "workplaceBoundary": "Contracting as a business is a different question from being an employee. This example does not establish a blanket individual-license rule or exemption for either occupation.",
+        "verificationTips": "Check the current Oregon requirements for the entity and actual scope with the CCB.",
+        "officialLinks": [
+          {
+            "label": "Oregon CCB licensing",
+            "href": "https://www.oregon.gov/ccb/pages/ccb%20license.aspx"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Make the offer comparable",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid time",
+        "question": "Which hours, travel and interruptions are paid, and what benefits accompany the rate?"
+      },
+      {
+        "label": "Training",
+        "question": "What wage steps, instruction, fees and expected paid hours are written into the specific program?"
+      },
+      {
+        "label": "Core work",
+        "question": "When will a beginner learn layout or finish checks, and who reviews the work?"
+      },
+      {
+        "label": "Contracting",
+        "question": "If this is subcontracted work, which entity holds the required license and insurance?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Select the questions that matter to you. The two groups are prompts for investigation, not a combined score or eligibility test.",
+    "skillsHeading": "Skills to investigate",
+    "skillsOptions": [
+      {
+        "id": "wall-layout",
+        "track": "roleA",
+        "label": "Wall layout",
+        "summary": "You want to understand how a wall line, openings, courses and joints fit together.",
+        "interviewQuestions": [
+          "How does a trainee learn to check courses and corners?",
+          "Who reviews the trainee's layout?"
+        ]
+      },
+      {
+        "id": "surface-finish",
+        "track": "roleB",
+        "label": "Surface and finish",
+        "summary": "You want to understand how a substrate, coating system and finish affect the visible result.",
+        "interviewQuestions": [
+          "Which plaster or stucco systems does the employer use?",
+          "When does a trainee learn to assess the base and finish?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Documenting a discrepancy",
+        "summary": "You can separate an observation from a change that needs a project decision.",
+        "interviewQuestions": [
+          "How is a mismatch recorded?",
+          "Who gives the crew an updated instruction?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "physical",
+        "label": "Physical effort",
+        "summary": "Consider material handling, bending, standing and sustained arm work against the actual assignment.",
+        "interviewQuestions": [
+          "What materials does a new hire handle?",
+          "What equipment and assistance are provided?"
+        ]
+      },
+      {
+        "id": "access",
+        "label": "Site access and travel",
+        "summary": "Ask where work takes place, what access equipment is used and when paid time starts.",
+        "interviewQuestions": [
+          "What kinds of sites does the crew serve?",
+          "How are travel and parking treated?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Paid hours",
+        "summary": "An attractive rate can produce less cash than expected if hours vary or required travel is unpaid.",
+        "interviewQuestions": [
+          "How are weather or site delays handled?",
+          "How much notice is given when the schedule changes?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What will a new employee produce or check in the first month?",
+      "Who reviews the work and explains corrections?"
+    ],
+    "crossTrackNote": "Measurement and clear handoffs help in both tracks, but they do not replace learning the materials and methods of the other trade.",
+    "offlinePrintHint": "Save or print the questions you want to take to a training provider or employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: read a facade bid",
+    "summary": "Choose one track. Use the public bid record and the separate product data below; the arithmetic is a simulation, not an instruction to work on a building.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Paper inputs: ",
+    "factSummary": "The city's 2023 bid tabulation, page 1, records Cornerstone's $154,208 quote for Alternate #2, a mixed package including project-numbered masonry cleaning, window rehabilitation and stucco. The prefixed numbers are labels in the table; the table does not establish quantities. The table does not establish an award, completed work, trade-only costs or wages.\n\nFor a separate paper calculation, the Brick Industry Association's dimension table gives eight nominal inches for three modular brick courses. QUIKRETE's finish-coat stucco specification says an 80-pound bag covers approximately 70 square feet at one-eighth inch, with coverage varying by texture. Assume a separate 140-square-foot area for the arithmetic; neither dimension nor product is established as part of the city's bid.",
+    "publicLinks": [
+      {
+        "label": "City facade bid tabulation",
+        "href": "https://www.marshalltown-ia.gov/DocumentCenter/View/8824/Marshalltown-Facades_Bid-tab_2023-0328_results?bidId=",
+        "note": "Page 1, Alternate #2 and Cornerstone's quote."
+      },
+      {
+        "label": "Brick Industry Association dimension table",
+        "href": "https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf#page=4",
+        "note": "Table 1 gives the modular course relationship."
+      },
+      {
+        "label": "QUIKRETE finish-coat stucco data",
+        "href": "https://www.quikrete.com/pdfs/spec_data-finishcoatstucco.pdf",
+        "note": "Product 1201 yield; coverage is approximate and varies with texture."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: masonry",
+      "instruction": "Identify the mixed bid and its boundary. Separately calculate the nominal height of six modular courses and name a wall input missing from the bid."
+    },
+    "taskB": {
+      "title": "Track B: stucco",
+      "instruction": "Identify the mixed bid and its boundary. Separately calculate the theoretical number of 80-pound bags for 140 square feet at the stated coverage and name a missing finish input."
+    },
+    "rubricTitle": "Check your paper answer",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track. Check both shared items and both items for your track; there are four checks per track.",
+    "rubricItems": [
+      "Common: Identify Cornerstone and the $154,208 mixed Alternate #2 quote.",
+      "Common: State that it is a bid, not an award, completed cost, wage or isolated trade price.",
+      "Track A: Calculate six modular courses as 16 nominal inches using three courses per eight inches.",
+      "Track A: Identify a missing wall dimension and distinguish the separate calculation from the bid.",
+      "Track B: Calculate 140 divided by approximately 70 as two theoretical 80-pound bags at one-eighth inch.",
+      "Track B: Identify a missing finish input and explain that texture and waste prevent treating the result as an order."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "Cornerstone quoted $154,208 for the mixed Alternate #2 package, which includes masonry cleaning and other facade work. This is a bid, not an award, completed cost, wage or masonry-only price. Separately, six modular courses are two sets of three, so their nominal height is 16 inches. The bid does not give the wall height. This calculation is not an approved layout or evidence of actual work.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "Cornerstone quoted $154,208 for the mixed Alternate #2 package; it is a bid, not an award, completed cost, wage or stucco-only price. Separately, 140 square feet divided by about 70 square feet per 80-pound bag gives two theoretical bags at one-eighth inch. The bid does not state the finish texture. Coverage varies with texture, and waste is unknown, so this is not an order."
+  },
+  "tools": {
+    "title": "Choose a useful next step",
+    "summary": "Use the tool that matches your question. You do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "Interest",
+        "tone": "roleA",
+        "title": "Explore work interests",
+        "description": "Use the Holland interest test when the direction itself is still unclear.",
+        "purposeHint": "Start with the kinds of activities you want to explore.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Reflect",
+        "meta": "Work style",
+        "tone": "roleB",
+        "title": "Consider work style",
+        "description": "Use the career planning and work style test to reflect on activities and conditions.",
+        "purposeHint": "Choose this when your preferred working conditions are the question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Another pair",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put two other occupations side by side when you want a different comparison.",
+        "purposeHint": "Use it after identifying another option.",
+        "ctaLabel": "Choose careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "Next actions",
+        "tone": "accent",
+        "title": "Record your questions",
+        "description": "Collect questions and next actions for a conversation with an employer or program.",
+        "purposeHint": "Use it when you are ready to follow up.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Brickmasons and Blockmasons",
+        "href": "/en/career/jobs/brickmasons-and-blockmasons"
+      },
+      {
+        "label": "Plasterers and Stucco Masons",
+        "href": "/en/career/jobs/plasterers-and-stucco-masons"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the practical difference between masonry and stucco work?",
+      "answer": "Brickmasons and blockmasons build assemblies from units and mortar; plasterers and stucco masons work with coating systems and surface finishes. A single facade project can include both scopes, but that does not make the materials, training or individual responsibilities interchangeable."
+    },
+    {
+      "id": "entry",
+      "question": "Can I enter either trade without a college degree?",
+      "answer": "A college degree is not the only route into either trade. A supervised job or apprenticeship can provide paid work and instruction, but a particular program may set admission requirements and fees. Check when a beginner will learn the core work and how paid hours are documented."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare pay and progression?",
+      "answer": "Compare paid hours and benefits alongside the hourly rate. An apprentice rate, employee wage and contractor bid are different figures: the bid must cover business costs and is not take-home pay. Ask whether layout, quality checks, finish work or qualifications enter the employer's grading and raise decisions. Avoid a role that promises progression but never teaches the core deliverable. For offers in the same city and at similar experience levels, compare paid hours, travel, tools, fees, benefits and interruptions using the written terms."
+    },
+    {
+      "id": "license",
+      "question": "Does every worker need a contractor license?",
+      "answer": "No universal individual-license rule follows from a contractor classification. California lists C-29 for masonry and C-35 for lathing and plastering contractors, while Oregon has its own CCB licensing process. Check the state, business entity and proposed activity before contracting; an employee's title alone does not answer the business-license question."
+    },
+    {
+      "id": "conditions",
+      "question": "Which trade is less physically demanding?",
+      "answer": "The available evidence does not establish a universal ranking. Brick and block work can involve heavy material handling, while plaster and stucco work can involve sustained surface work and arm movement. Ask about actual loads, site access, equipment and schedules, and compare them with your own needs. Cutting brick or block can create respirable silica dust; plaster and stucco assignments may also occur near dust-generating work. Ask how the employer identifies exposure for the actual assignment."
+    },
+    {
+      "id": "ai",
+      "question": "Can AI replace these jobs in 2026?",
+      "answer": "A spreadsheet assistant can help analyze a structured table, but it does not lay a wall or inspect a stucco finish. Microsoft describes an Excel feature that answers questions about suitable workbook data. A person must still check the source values and scope; the tool cannot turn a bid into an award or approve a design change. This source does not measure adoption or predict a replacement percentage for either occupation."
+    },
+    {
+      "id": "switch",
+      "question": "Can I move from one trade to the other?",
+      "answer": "Measurement and communicating discrepancies can help, but the materials and methods need separate supervised learning. A mason exploring plaster should ask about substrates, coatings and finish checks; a plasterer exploring masonry should ask about wall layout, mortar and course alignment. Confirm the transition's pay, instruction and supervision."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupational tasks and wages",
+      "links": [
+        {
+          "label": "O*NET: Brickmasons and Blockmasons",
+          "href": "https://www.onetonline.org/link/summary/47-2021.00",
+          "note": "Occupational tasks and scope."
+        },
+        {
+          "label": "O*NET: Plasterers and Stucco Masons",
+          "href": "https://www.onetonline.org/link/summary/47-2161.00",
+          "note": "Occupational tasks and scope."
+        },
+        {
+          "label": "O*NET: masonry national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2021.00",
+          "note": "BLS national wage percentiles."
+        },
+        {
+          "label": "O*NET: plaster and stucco national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2161.00",
+          "note": "BLS national wage percentiles."
+        },
+        {
+          "label": "BLS: OEWS percentile estimates",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Meaning of occupational wage percentiles."
+        }
+      ]
+    },
+    {
+      "id": "licensing",
+      "title": "Contractor licensing examples",
+      "links": [
+        {
+          "label": "California contractor classifications",
+          "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Default.aspx",
+          "note": "Lists C-29 and C-35."
+        },
+        {
+          "label": "California C-35 description",
+          "href": "https://cslb.ca.gov/about_us/library/licensing_classifications/Licensing_Classifications_Detail.aspx?Class=C35",
+          "note": "Describes the lathing and plastering contractor classification."
+        },
+        {
+          "label": "Oregon CCB license",
+          "href": "https://www.oregon.gov/ccb/pages/ccb%20license.aspx",
+          "note": "Oregon contractor licensing process."
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Public facade record and product data",
+      "links": [
+        {
+          "label": "Marshalltown facade bid tabulation",
+          "href": "https://www.marshalltown-ia.gov/DocumentCenter/View/8824/Marshalltown-Facades_Bid-tab_2023-0328_results?bidId=",
+          "note": "March 28, 2023, page 1, Alternate #2; bids received, not an award."
+        },
+        {
+          "label": "Brick Industry Association: dimensions and estimating",
+          "href": "https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf#page=4",
+          "note": "Table 1, modular brick dimensions and coursing."
+        },
+        {
+          "label": "QUIKRETE finish-coat stucco specification",
+          "href": "https://www.quikrete.com/pdfs/spec_data-finishcoatstucco.pdf",
+          "note": "Product 1201 approximate yield at the stated thickness."
+        },
+        {
+          "label": "Microsoft: answers to data analysis questions in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/get-direct-answers-to-your-data-analysis-questions",
+          "note": "Describes a workbook analysis feature, not trade adoption or replacement."
+        }
+      ]
+    },
+    {
+      "id": "training-safety",
+      "title": "Training and source materials",
+      "links": [
+        {
+          "label": "U.S. Department of Labor: registered apprenticeship",
+          "href": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program",
+          "note": "Paid work and instruction model; terms vary."
+        },
+        {
+          "label": "QUIKRETE: scratch and brown base coat",
+          "href": "https://www.quikrete.com/pdfs/data_sheet-scratch%20and%20brown%20base%20coat%20stucco%20%201139.pdf",
+          "note": "Product-specific approximate coverage ranges."
+        },
+        {
+          "label": "OSHA: silica in construction",
+          "href": "https://www.osha.gov/silica-crystalline/construction",
+          "note": "Construction silica exposures and source materials."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper portfolio for one trade",
+    "summary": "Choose one track and make four different paper artifacts from public sources. These are exploration exercises, not qualifications, site instructions or authorization to contract.",
+    "tracks": [
+      {
+        "id": "masonry",
+        "title": "Track A: brick and block",
+        "badge": "Wall assembly",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read https://www.onetonline.org/link/summary/47-2021.00 and make a one-page role map connecting three tasks to their materials or tools. Check that each task belongs to the masonry occupation and that the map is a description rather than a construction instruction."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the Brick Industry Association table at https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf#page=4. Produce a dimension card comparing nominal and specified modular-brick dimensions. Check that the two labels remain separate and identify the source table."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Default.aspx and https://www.oregon.gov/ccb/pages/ccb%20license.aspx. Make a two-state contracting question sheet. Check that C-29 is identified as a California contractor classification and that neither source is treated as a blanket personal-license determination for employees."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Using https://www.onetonline.org/link/summary/47-2021.00 and the dimension table at https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf#page=4, prepare a paper handoff memo naming the wall task, one nominal dimension and two missing project inputs. Check that it requests review rather than claiming an approved wall design."
+          }
+        ]
+      },
+      {
+        "id": "stucco",
+        "title": "Track B: plaster and stucco",
+        "badge": "Surface finish",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read https://www.onetonline.org/link/summary/47-2161.00 and draw a role map linking three occupational tasks to materials or tools. Check that the map describes plaster and stucco work rather than treating drywall installation as the same occupation."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read https://www.quikrete.com/pdfs/data_sheet-scratch%20and%20brown%20base%20coat%20stucco%20%201139.pdf and make a paper comparison of three product-specific base-coat coverage ranges for an 80-pound bag. Check: at 3/8 inch the source gives approximately 20–24 square feet, at 1/2 inch 15–18, and at 3/4 inch 10–12; these are not ordering quantities or instructions."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read https://www.osha.gov/silica-crystalline/construction and make a paper hazard-awareness card naming source-listed materials and questions to ask an employer about nearby dust-producing work. Check: distinguish a possible exposure from proof about a particular site; do not perform or prescribe field tasks."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read https://cslb.ca.gov/about_us/library/licensing_classifications/Licensing_Classifications_Detail.aspx?Class=C35 and https://www.oregon.gov/ccb/pages/ccb%20license.aspx. Produce a contractor-versus-employee question sheet with one question for each state. Check that the California classification is not presented as proof that every employee needs a personal contractor license."
+          }
+        ]
+      }
+    ]
+  }
+}

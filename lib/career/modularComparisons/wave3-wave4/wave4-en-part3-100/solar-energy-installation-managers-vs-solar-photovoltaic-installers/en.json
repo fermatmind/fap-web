@@ -1,0 +1,596 @@
+{
+  "pairId": "solar-energy-installation-managers-vs-solar-photovoltaic-installers",
+  "locale": "en",
+  "title": "Solar Energy Installation Managers vs. Solar Photovoltaic Installers: Coordinate the Project or Install the System?",
+  "description": "Compare solar installation management and photovoltaic installation through work, pay, licensing boundaries, and a paper-only exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A solar project has a schedule, materials and inspection dates to coordinate—and a photovoltaic array that must be installed according to the project’s drawings and instructions. The installation manager organizes the people and handoffs; the photovoltaic installer works on the physical system within the training, oversight and legal scope of the job. One title does not automatically confer electrical, structural or inspection authority.",
+    "roleA": {
+      "badgeTitle": "Solar Energy Installation Managers",
+      "riasecLabel": "Holland REC",
+      "aliases": "Solar installation management",
+      "keywords": "Crew coordination, materials, schedules, inspections"
+    },
+    "roleB": {
+      "badgeTitle": "Solar Photovoltaic Installers",
+      "riasecLabel": "Holland RCE",
+      "aliases": "PV installation",
+      "keywords": "Drawings, modules, mounting, installation records"
+    },
+    "interviewBoundaryTitle": "Ask about the actual assignment",
+    "interviewBoundaryQuestions": [
+      "For a manager: Who can change the crew schedule, and who decides whether the work is ready for inspection?",
+      "For an installer: Which tasks are assigned to this position, and which require another qualified person or supervisor?"
+    ],
+    "riasecBoundaryNote": "Holland labels describe interest patterns, not competence, credentials, hiring decisions or a guaranteed career fit."
+  },
+  "topology": {
+    "title": "One project, two different contributions",
+    "summary": "Follow a residential or commercial PV project from planning through handoff. The exact division of work depends on the employer, project and jurisdiction.",
+    "ariaLabel": "The manager coordinates a project while the installer works from project instructions and reports status.",
+    "leftZoneTitle": "Installation manager",
+    "leftSteps": [
+      {
+        "title": "Organize the job",
+        "detail": "Review the project scope, expected materials and people needed. A schedule is useful only when it reflects the information available to the people doing the work."
+      },
+      {
+        "title": "Coordinate changes",
+        "detail": "Compare progress and reported exceptions with the site schedule and inspection plan. Identify who must make the next decision instead of assuming that a manager can approve every technical change."
+      },
+      {
+        "title": "Prepare the handoff",
+        "detail": "Gather the records and open questions needed by the people responsible for inspection and project closeout. A coordinated handoff is not itself an inspection approval."
+      }
+    ],
+    "centerZoneTitle": "Shared project record",
+    "upperBridge": {
+      "title": "Plan to assignment",
+      "line1": "A current drawing and work assignment identify the intended work.",
+      "line2": "The employer determines who is authorized to perform and approve each task."
+    },
+    "lowerBridge": {
+      "title": "Status to decision",
+      "line1": "The installer reports the condition or missing information.",
+      "line2": "The manager coordinates the response and routes technical decisions to the appropriate person."
+    },
+    "rightZoneTitle": "Photovoltaic installer",
+    "rightSteps": [
+      {
+        "title": "Read the work package",
+        "detail": "Use the drawings, schematics and instructions provided for the assigned work. Check what is known about the photovoltaic array and which revision applies."
+      },
+      {
+        "title": "Carry out assigned work",
+        "detail": "Install or maintain components within the assigned scope and applicable training and oversight. Actual work can involve modules, supports, wiring and other system components."
+      },
+      {
+        "title": "Report and hand over",
+        "detail": "Record progress and exceptions for the project team. Completion of an assigned task does not by itself mean the system has passed inspection or is approved for connection."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before choosing a title",
+    "summary": "Four rows are visible first; expand the table for entry, work conditions, industry context and the cost of a poor fit.",
+    "roleAColumn": "Installation manager",
+    "roleBColumn": "PV installer",
+    "expandButtonLabel": "Show 4 more: entry, work conditions, employers and fit costs",
+    "collapseButtonLabel": "Show fewer dimensions",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "A coordinated plan connecting crew availability, module inventory, schedules, progress and inspection handoffs.",
+        "roleB": "Assigned installation work and a useful record of progress or exceptions against the project instructions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "decisions",
+        "dimension": "Responsibility and approval",
+        "roleA": "Coordinates people and information under the employer’s authority. A manager title alone does not establish who may approve electrical or structural work.",
+        "roleB": "Performs assigned work within the job’s training and authorization. An installer’s report informs decisions; it is not automatically an inspection sign-off.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Site schedule, material lists, roof plan, progress records and inspection paperwork are coordination inputs.",
+        "roleB": "Drawings and instructions connect the work to modules, mounting components, an inverter and other equipment. Actual tool use depends on the assigned task.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "When information is incomplete",
+        "roleA": "Identify the affected schedule and route the question to the person with the relevant authority. Communicate the resulting decision to the project team.",
+        "roleB": "Describe the affected component or work area and report the discrepancy through the assigned channel. Do not turn a missing fact into an assumed approval.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and education",
+        "roleA": "The role coordinates construction work and may draw on prior project or field experience. Check the actual vacancy for education, supervisory experience and responsibility.",
+        "roleB": "The installer path can involve job training and supervised experience. Check the vacancy and state rules for the specific duties rather than treating a short course as universal permission.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and friction",
+        "roleA": "Coordinating crews, changes and inspections can mean competing deadlines and difficult conversations. Ask how much travel, site presence and schedule control the position involves.",
+        "roleB": "Physical site work can involve outdoor conditions, heights and electrical hazards. If those conditions are unacceptable to you, a paper exercise alone will not make the role suitable.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and project cycles",
+        "roleA": "Solar contractors and other organizations delivering residential or commercial projects can need coordination. Ask what happens to the role when a project finishes.",
+        "roleB": "Installation employers can assign workers to different project sites. Ask about travel, continuity between projects, hours and the nature of the next assignment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "fit",
+        "dimension": "A reason to reconsider",
+        "roleA": "You may dislike the role if changing priorities, incomplete information and repeated coordination drain you more than completing a defined technical task.",
+        "roleB": "You may dislike the role if outdoor physical work or the possibility of height and electrical hazards is incompatible with your needs, even when you like renewable energy.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A paper handoff: an unresolved component record",
+    "summary": "This is an editorial simulation, not a description of the NREL project or an instruction to work on a system.",
+    "triggerLabel": "Scenario: ",
+    "triggerBody": "A simulated project record has a roof plan and a module inventory, but the team’s document does not identify which drawing revision governs one work area. The installer reports the missing revision. The manager can see an inspection date on the schedule but does not know whether that date remains appropriate.",
+    "triggerCaveat": "The source does not establish the simulated employer’s approval structure, the condition of a real site or permission to perform any work.",
+    "rows": [
+      {
+        "stage": "Report",
+        "roleLabel": "Installer",
+        "tone": "roleB",
+        "verifiedFacts": "The simulated record lacks an identified drawing revision for the affected area.",
+        "openGaps": "The current revision, actual site condition and assigned technical authority are unknown.",
+        "actionAndApproval": "Document the gap and send it through the assigned reporting channel. The simulation grants no permission to select a revision or perform installation."
+      },
+      {
+        "stage": "Coordinate",
+        "roleLabel": "Manager",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated schedule contains an inspection date and an unresolved document question.",
+        "openGaps": "The correct revision and the person authorized to determine technical readiness are unknown.",
+        "actionAndApproval": "Request the current document and identify the person authorized by the project to decide readiness. Communicate any authorized schedule decision to affected people."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What would close the paper handoff?",
+    "recoveryAcceptanceCriteria": "The record identifies the current document, the decision maker and the decision communicated to the affected team. Any real resumption or inspection depends on the actual project’s procedures, competent personnel and required approvals; this simulation cannot grant them.",
+    "defenseLayerNote": "A complete handoff makes an unknown visible. It does not replace a site assessment, electrical authorization, fall protection program or official inspection."
+  },
+  "payAndCerts": {
+    "title": "Pay and licensing: compare the right things",
+    "summary": "National wages give context, while an actual offer and the work’s jurisdiction determine the questions you must resolve.",
+    "salaryHeading": "Five points in two wage distributions",
+    "salaryBody": "For May 2025, national OEWS annual wages for the broad construction and extraction supervisor group used as the manager reference were $53,280, $63,400, $79,920, $101,460 and $128,260 at the 10th, 25th, median, 75th and 90th percentiles. The corresponding PV installer values were $41,600, $46,700, $53,140, $62,870 and $79,970: an installer at the 90th percentile is $50 above the broader supervisor median. These are distributions, not a solar-manager-specific comparison or a promise of personal pay. OEWS covers employees rather than self-employed income; its straight-time wages exclude overtime premiums and employer benefit costs.\n\nAs one employer example, AEC Solar lists an Albany solar installer at $18–$28 per hour plus a stated $1,000 sign-on bonus, and an operations manager at $70,000–$135,000 annually with at least three years of experience. Those distinct openings are not matched offers, and the bonus terms should be checked. A simulated $52,000 fixed salary equals $25 per hour over 2,080 hours, or about $22.22 over 2,340 hours, before benefits or expenses; this comparison is not a legal overtime calculation.\n\nEducation and training change cash flow as well as eligibility. In a simulated five-year comparison, four study years earning $15,000 each plus a $42,000 work year, less $40,000 net tuition, leave $62,000. Five paid-work years at $40,000, less $2,000 in fees, leave $198,000: a $136,000 difference under these assumptions. An apprenticeship may combine wages with training; confirm actual rates, paid hours and fees. Track borrowing and outstanding debt separately.",
+    "certs": [
+      {
+        "name": "California C-46 Solar Contractor",
+        "officialScope": "California describes C-46 as a solar contractor classification covering installation, modification, maintenance and repair of thermal and photovoltaic solar energy systems.",
+        "workplaceBoundary": "A contractor classification is not proof that every employee personally needs that classification. The role’s exact work and business arrangement matter.",
+        "verificationTips": "Check the contractor’s status and the assigned work against current California rules; do not infer another state’s rules from this example.",
+        "officialLinks": [
+          {
+            "label": "California C-46 Solar Contractor official source",
+            "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C46"
+          }
+        ]
+      },
+      {
+        "name": "Oregon Limited Renewable Energy Technician (LRT)",
+        "officialScope": "Oregon lists LRT as an individual technician license for renewable energy system installations and states an employment relationship with a limited renewable energy or electrical contractor.",
+        "workplaceBoundary": "An individual technician credential and an employer’s contractor license serve different functions. The listing alone does not authorize every possible electrical task.",
+        "verificationTips": "Confirm the current requirements and scope with Oregon’s licensing authority for the specific work and applicant.",
+        "officialLinks": [
+          {
+            "label": "Oregon Limited Renewable Energy Technician (LRT) official source",
+            "href": "https://apps.oregon.gov/SOS/LicenseDirectory/LicenseDetail/682"
+          }
+        ]
+      },
+      {
+        "name": "Oregon Limited Renewable Energy Contractor (CLR)",
+        "officialScope": "Oregon lists a limited renewable energy contractor classification among its contractor licenses.",
+        "workplaceBoundary": "The contractor classification is distinct from the LRT individual credential and should not be treated as an employee’s personal license.",
+        "verificationTips": "Check the contractor classification, business status and current rules before relying on a job title or a credential name.",
+        "officialLinks": [
+          {
+            "label": "Oregon BCD: CLR minor-label scope",
+            "href": "https://www.oregon.gov/bcd/minlab/Documents/ml-clr-scope.pdf"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Make an offer comparable",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Compensation",
+        "question": "What are the base rate, expected hours, overtime treatment, benefits and travel expenses?"
+      },
+      {
+        "label": "Grade",
+        "question": "Which documented responsibilities and experience determine the offered grade and the next pay review?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who holds the required contractor and individual credentials for the work I would actually be assigned?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper-only exploration",
+    "title": "Build two different 30-day portfolios",
+    "summary": "Choose one track. Use the public O*NET profiles, wage tables and historical NREL paper linked below. These are research and writing exercises: do not visit a site, climb, handle equipment, perform electrical work or install anything. They do not qualify you to do the jobs.",
+    "tracks": [
+      {
+        "id": "manager",
+        "title": "Track A: coordination portfolio",
+        "badge": "Manager",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "From the manager’s O*NET profile, make a one-page map of five distinct coordination tasks. For each, identify a possible input, output and person whose authority would need to be confirmed. Completion: the named artifact is legible, separates supplied facts from assumptions, and identifies any unresolved decision."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "In a simulated schedule, drawing review is due Monday, the material list Tuesday and delivery Wednesday; the vendor has not confirmed delivery. Make a dependency table and unknowns log. Completion: list all three dependencies, flag the unconfirmed delivery and name a simulated recipient for a review request; do not issue work instructions."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use both wage tables to draft an offer-comparison worksheet covering base pay, hours, travel and benefits. Include the broad manager wage-group limitation and all five percentile labels. Completion: the named artifact is legible, separates supplied facts from assumptions, and identifies any unresolved decision."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "A simulated delivery note lists six missing fasteners, while the project schedule shows a Friday review. Write a one-page handoff to a simulated coordinator and a separate decision maker. Completion: describe the discrepancy and its schedule question, identify both recipients, and state that an actual technical decision remains unknown; do not order equipment or change a real schedule."
+          }
+        ]
+      },
+      {
+        "id": "installer",
+        "title": "Track B: task and evidence portfolio",
+        "badge": "Installer",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "From the installer’s O*NET profile, group five documented tasks into reading instructions, physical installation and reporting. Mark where the actual employer must define the assignment. Completion: the named artifact is legible, separates supplied facts from assumptions, and identifies any unresolved decision."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a paper glossary of module, photovoltaic array and inverter using the historical NREL report. Distinguish the two house arrays from the two garage arrays without treating the report as installation instructions. Completion: the named artifact is legible, separates supplied facts from assumptions, and identifies any unresolved decision."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use a simulated exception in which a materials list names module M-2 but the drawing index lists M-1; neither version is confirmed current. Prepare an exception-report template with version, affected document, recipient and unknowns. Completion: both identifiers and the unresolved version are visible; request review without choosing equipment or asserting compliance."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Compare two simulated offers: A requires local travel on a regular shift, while B includes overnight travel with a travel allowance whose conditions are unknown. Produce a job-screening note. Completion: list two differences, one open compensation question and two training or authorization questions for an employer; do not infer actual duties or a real offer."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and work conditions separately",
+    "summary": "Select the statements you want to explore. These are prompts for reflection, not a score or a hiring prediction.",
+    "skillsHeading": "Tasks you want to practice on paper",
+    "skillsOptions": [
+      {
+        "id": "coordinate",
+        "track": "roleA",
+        "label": "Coordinate a changing plan",
+        "summary": "You want to connect people, a schedule and an unresolved material or document question.",
+        "interviewQuestions": [
+          "How are schedule changes recorded and communicated?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleA",
+        "label": "Prepare a decision handoff",
+        "summary": "You want to separate what a project record proves from what someone still needs to approve.",
+        "interviewQuestions": [
+          "Who decides whether an inspection should be requested or rescheduled?"
+        ]
+      },
+      {
+        "id": "drawings",
+        "track": "roleB",
+        "label": "Read a work package",
+        "summary": "You want to understand how drawings and instructions define an assigned installation task.",
+        "interviewQuestions": [
+          "How does a new installer learn which drawing revision applies?"
+        ]
+      },
+      {
+        "id": "report",
+        "track": "roleB",
+        "label": "Write a clear exception",
+        "summary": "You want to identify an affected component, record the missing fact and route it to the right person.",
+        "interviewQuestions": [
+          "How does an installer report a discrepancy without assuming authority to resolve it?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you need to accept",
+    "conditionsOptions": [
+      {
+        "id": "coordination-pressure",
+        "track": "roleA",
+        "label": "Changing priorities",
+        "summary": "Consider whether repeated coordination and unresolved dependencies are acceptable to you.",
+        "interviewQuestions": [
+          "How are competing project deadlines handled?"
+        ]
+      },
+      {
+        "id": "travel",
+        "track": "roleA",
+        "label": "Site and travel expectations",
+        "summary": "A management title alone does not tell you how much travel or site attendance the employer expects.",
+        "interviewQuestions": [
+          "What is the expected travel and site-presence arrangement?"
+        ]
+      },
+      {
+        "id": "physical",
+        "track": "roleB",
+        "label": "Physical and outdoor conditions",
+        "summary": "Consider the actual job’s physical demands, weather exposure and possible work at height.",
+        "interviewQuestions": [
+          "What physical conditions and travel are part of this assignment?"
+        ]
+      },
+      {
+        "id": "safety",
+        "track": "roleB",
+        "label": "Training and oversight",
+        "summary": "Ask how the employer defines assigned work, supervision and safety responsibilities.",
+        "interviewQuestions": [
+          "What training, supervision and fall protection arrangements apply before assigned work?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does a completed assignment look like, and who accepts it?",
+      "Which responsibilities are excluded from this position?"
+    ],
+    "crossTrackNote": "Interest in one set of tasks does not cancel a condition you cannot accept. Review the two lists separately.",
+    "offlinePrintHint": "Print or copy your selected questions and take them to a real employer; the page does not establish your qualifications."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper comparison",
+    "summary": "Use the historic NREL report and choose one simulated role. This is paper only: no site visit, climbing, equipment handling, electrical work or installation.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Offline data card: ",
+    "factSummary": "NREL’s 2012 report, PDF page 3, describes a Colorado residential system. The house has an east array of twelve 205-watt modules and a west array of twelve 210-watt modules. Both house arrays face south. The detached garage has two arrays, each with eighteen 130-watt modules. The report gives a total system size of 9.66 kW. PDF page 4 compares the garage front array’s historical annual average of 2,823 kWh with a modeled 3,400 kWh. These figures do not establish the condition of a present-day system.",
+    "publicLinks": [
+      {
+        "label": "NREL historical residential PV report, PDF pages 3–4",
+        "href": "https://digital.library.unt.edu/ark:/67531/metadc845348/m2/1/high_res_d/1051952.pdf",
+        "note": "Public mirror of the report; the exercise does not require visiting the historic site."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: manager",
+      "instruction": "Calculate the house and garage nameplate totals from the card. Draft a short handoff identifying the two structures, the combined total and one question about who can approve a project decision. Do not invent a real project schedule or approval."
+    },
+    "taskB": {
+      "title": "Track B: installer",
+      "instruction": "Calculate the two house-array nameplate totals and the difference between the garage front array’s historical average and modeled annual output. Write a short paper report that separates those values from an unknown cause or present-day condition."
+    },
+    "rubricTitle": "Check your response",
+    "rubricHeading": "Two shared items plus two track items",
+    "rubricPassRule": "Meet both common checks and the two checks for your selected track.",
+    "rubricItems": [
+      "Common: Identify the figures as historical report data, not a current site assessment.",
+      "Common: Keep approval authority and present conditions unknown.",
+      "Track A: Calculate the house total as 4,980 W and the garage total as 4,680 W.",
+      "Track A: State the combined 9,660 W or 9.66 kW and ask who has decision authority.",
+      "Track B: Calculate the east and west house arrays as 2,460 W and 2,520 W.",
+      "Track B: Calculate a 577 kWh annual difference and avoid diagnosing a defect."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "The historic report describes a house total of 4,980 W: 12 × 205 W plus 12 × 210 W. The garage total is 4,680 W: two arrays of 18 × 130 W. Together that is 9,660 W, or 9.66 kW. I would label those values as historical report data and identify the house and garage separately in the handoff. For any new project, I would ask who has authority to approve the relevant decision. The report does not establish current site conditions or that person’s identity.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "The historic house east array is 12 × 205 W, or 2,460 W; the west array is 12 × 210 W, or 2,520 W. Both are described as facing south. The garage front array’s historical annual average was 2,823 kWh compared with a modeled 3,400 kWh, a difference of 577 kWh per year. I would report the quantities and their source rather than diagnose a defect. Current conditions and the person authorized to decide any action are unknown."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Pick the tool that answers your current question; you do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Holland 60",
+        "tone": "neutral",
+        "title": "Start with work interests",
+        "description": "Explore the kinds of activities you may want to learn more about.",
+        "purposeHint": "Useful when you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "Career 94",
+        "tone": "accent",
+        "title": "Consider work-style conditions",
+        "description": "Explore work preferences and conditions alongside the actual requirements of a role.",
+        "purposeHint": "Useful when the working environment is your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Put another pair of occupations side by side to clarify their different outputs and responsibilities.",
+        "purposeHint": "Useful when you already have two alternatives.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Interest worksheet",
+        "tone": "roleB",
+        "title": "Record your next questions",
+        "description": "Turn what you learned into a short list of questions and actions.",
+        "purposeHint": "Useful before an interview or further research.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Explore the individual careers",
+    "profileLinks": [
+      {
+        "label": "Solar Energy Installation Managers",
+        "href": "/en/career/jobs/solar-energy-installation-managers"
+      },
+      {
+        "label": "Solar Photovoltaic Installers",
+        "href": "/en/career/jobs/solar-photovoltaic-installers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the practical difference between these jobs?",
+      "answer": "The manager coordinates the project’s people, schedule, materials and handoffs; the installer carries out assigned photovoltaic installation work. The exact boundary varies by employer, and neither title alone establishes authority to approve every technical decision."
+    },
+    {
+      "id": "salary",
+      "question": "Which job pays more, and what should I compare in an offer?",
+      "answer": "AEC Solar’s Albany listings illustrate the difference between hourly installer pay with a stated sign-on bonus and an annual operations manager salary. These are specific opportunities, not national norms or paired offers. Ask how experience and crew responsibility set the grade, how and when a bonus is earned, and whether travel, downtime and benefits are paid. Avoid a role that promises a path into technical work while offering only repetitive administrative follow-up; ask to see the actual assignments. On simulated figures, $52,000 over 2,080 hours is $25 per hour, versus about $22.22 over 2,340 hours, before benefits and expenses."
+    },
+    {
+      "id": "license",
+      "question": "Does every solar installer need a California C-46 license?",
+      "answer": "No: C-46 is a California solar contractor classification, not a blanket statement that every employee must hold that classification personally. Determine the work, business relationship and jurisdiction, then check the current rules with the relevant authority."
+    },
+    {
+      "id": "oregon",
+      "question": "Are Oregon LRT and CLR the same credential?",
+      "answer": "No. LRT is an individual technician classification, while CLR is a contractor classification. Their names do not establish the scope of every electrical task or the requirements in another state."
+    },
+    {
+      "id": "entry",
+      "question": "Can I move from installation into management?",
+      "answer": "It is a route worth investigating if you want to coordinate people and project information as well as understand installation work. Document relevant experience and ask the employer which supervisory responsibilities and qualifications the vacancy requires; a job title alone does not confer approval authority."
+    },
+    {
+      "id": "conditions",
+      "question": "Can a paper exercise tell me whether I will like installation work?",
+      "answer": "It can test whether you enjoy reading and reporting information, but it cannot reproduce outdoor physical work, height exposure or the conditions of a real job. Ask an employer about the actual assignment, training and working conditions before deciding."
+    },
+    {
+      "id": "automation",
+      "question": "What can automation or AI change in 2026?",
+      "answer": "Microsoft describes Copilot in Excel features that can summarize workbook data and suggest trends or formulas. An employer-approved tool may help organize non-sensitive project records, but a person must check the source, version, inputs and result. It cannot establish present site conditions, approve a design, authorize electrical work or replace an inspection. The vendor source does not measure outcomes for either occupation."
+    },
+    {
+      "id": "education-cost",
+      "question": "How could paid training change early cash flow?",
+      "answer": "Using the hypothetical assumptions in the pay section, four study years at $15,000 plus one work year at $42,000 total $102,000; subtracting $40,000 net tuition leaves $62,000. Five paid-work years at $40,000 less $2,000 fees leave $198,000, a $136,000 difference before taxes, living costs and debt payments. Actual training pay, course costs and employment can differ."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupational tasks and wage distributions",
+      "links": [
+        {
+          "label": "O*NET: Solar Energy Installation Managers",
+          "href": "https://www.onetonline.org/link/summary/47-1011.03",
+          "note": "Tasks and occupational identity; the linked wage series uses the broader construction-supervisor group."
+        },
+        {
+          "label": "O*NET: Solar Photovoltaic Installers",
+          "href": "https://www.onetonline.org/link/summary/47-2231.00",
+          "note": "Installer task profile."
+        },
+        {
+          "label": "O*NET: Manager reference wages",
+          "href": "https://www.onetonline.org/link/localwages/47-1011.03",
+          "note": "May 2025 U.S. annual wage percentiles for the broad supervisor group."
+        },
+        {
+          "label": "O*NET: Installer wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2231.00",
+          "note": "May 2025 U.S. annual wage percentiles for PV installers."
+        }
+      ]
+    },
+    {
+      "id": "historical-pv",
+      "title": "Historical source for the paper exercise",
+      "links": [
+        {
+          "label": "NREL: Output Performance and Payback Analysis of a Residential Photovoltaic System in Colorado",
+          "href": "https://digital.library.unt.edu/ark:/67531/metadc845348/m2/1/high_res_d/1051952.pdf",
+          "note": "2012 report, PDF pages 3–4; historical system description and annual comparison."
+        }
+      ]
+    },
+    {
+      "id": "state-licensing",
+      "title": "State licensing examples",
+      "links": [
+        {
+          "label": "California CSLB: C-46 solar contractor",
+          "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C46",
+          "note": "Contractor classification; individual job duties and other classifications may differ."
+        },
+        {
+          "label": "Oregon: LRT individual technician",
+          "href": "https://apps.oregon.gov/SOS/LicenseDirectory/LicenseDetail/682",
+          "note": "Scope and employment relationship for this technician classification."
+        },
+        {
+          "label": "Oregon BCD: CLR contractor classification",
+          "href": "https://www.oregon.gov/bcd/minlab/Documents/ml-clr-scope.pdf",
+          "note": "Official minor-label scope document names the CLR contractor and lists distinct individual credentials; it does not settle all work scopes."
+        }
+      ]
+    },
+    {
+      "id": "employer-and-software",
+      "title": "Employer and software examples",
+      "links": [
+        {
+          "label": "AEC Solar careers",
+          "href": "https://www.aecsun.com/careers",
+          "note": "Albany job listings are individual employer examples and can change."
+        },
+        {
+          "label": "Microsoft Copilot in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel",
+          "note": "Vendor description of workbook assistance; verify outputs and employer permission."
+        }
+      ]
+    }
+  ],
+  "shortTitle": "Solar Installation Manager vs. PV Installer"
+}

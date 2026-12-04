@@ -1,0 +1,584 @@
+{
+  "hero": {
+    "directAnswer": "A small pressure sensor works on the test bench, but a batch starts failing after packaging. The plant needs to know which units it can release. The device team needs to know whether the packaged sensor still meets its specification across temperature. Manufacturing engineers build and improve the process that makes units reliably. Microsystems engineers develop and characterize tiny devices and their packages. Choose the first path if you want to work on flow, consistency and repeatability across lots. Choose the second if you want to understand why the same small structure behaves differently under different conditions.",
+    "roleA": {
+      "badgeTitle": "Manufacturing Engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Manufacturing Engineer, Process Engineer",
+      "keywords": "Yield, control plan, production release"
+    },
+    "roleB": {
+      "badgeTitle": "Microsystems Engineer",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Microsystems Engineer, MEMS Integration Engineer",
+      "keywords": "Wafer, die, packaging, characterization"
+    },
+    "interviewBoundaryTitle": "Find the work product behind the title",
+    "interviewBoundaryQuestions": [
+      "Would I own the production control plan and the evidence a quality owner uses for lot disposition?",
+      "Would I design or characterize the sensor and document a trade-off between the die, package and test setup?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests. Verify readiness with technical work samples, supervised experience, and the hiring requirements for the actual role."
+  },
+  "topology": {
+    "title": "One sensor, two reasons to hold it",
+    "summary": "Both teams can put the same lot and package revision on their reports. The plant examines repeatability and disposition. The device team examines whether the failure travels with the device, package, or measurement condition.",
+    "ariaLabel": "Three manufacturing review steps and three microsystems characterization steps",
+    "leftZoneTitle": "Production evidence",
+    "leftSteps": [
+      {
+        "title": "Define yield",
+        "detail": "Identify which units entered the first test and keep reworked units separate from first-pass results."
+      },
+      {
+        "title": "Compare controlled groups",
+        "detail": "Line up product revision, test method, and lot history. Use a control plan to determine whether a measured difference requires review."
+      },
+      {
+        "title": "Take a disposition to quality",
+        "detail": "Show what passed, which quantity remains on hold, and which conditions the authorized quality owner must see before release."
+      }
+    ],
+    "centerZoneTitle": "Pressure sensor pilot",
+    "upperBridge": {
+      "title": "Plant handoff",
+      "line1": "Lot and test history",
+      "line2": "Hold or release recommendation"
+    },
+    "lowerBridge": {
+      "title": "Device handoff",
+      "line1": "Characterization conditions and result",
+      "line2": "Specification question for design authority"
+    },
+    "rightZoneTitle": "Device evidence",
+    "rightSteps": [
+      {
+        "title": "Map the measurement",
+        "detail": "Track wafer, die, package and test setup identifiers in the characterization report."
+      },
+      {
+        "title": "Check the condition change",
+        "detail": "Compare readings made at the same temperatures and reference conditions. A difference after packaging can justify an investigation of package stress."
+      },
+      {
+        "title": "Close the design review",
+        "detail": "Give the design authority the repeatability or drift evidence required to accept the configuration or request more work."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work and the worksite",
+    "summary": "Ask whether you want to own production performance over many units or product performance as its physical conditions change.",
+    "roleAColumn": "Manufacturing Engineer",
+    "roleBColumn": "Microsystems Engineer",
+    "expandButtonLabel": "Show work environment, entry route, and progression",
+    "collapseButtonLabel": "Hide work environment, entry route, and progression",
+    "rows": [
+      {
+        "id": "primary-output",
+        "dimension": "Primary output",
+        "roleA": "A controlled manufacturing process and documented handoff. The report covers throughput, yield, defects and disposition questions that could change the next production run.",
+        "roleB": "A device or packaging verification report. It connects observed performance to design revision, material or test conditions and states what the next study must distinguish.",
+        "defaultVisible": true
+      },
+      {
+        "id": "frontline-tools-and-materials",
+        "dimension": "Frontline tools and materials",
+        "roleA": "Control plan, first-pass yield report, work instructions and statistical process control charts. Software such as Minitab can chart results once you choose the correct unit, time order and subgroup.",
+        "roleB": "A wafer or die map, package drawing, calibration records and characterization tables. A MEMS reference structure illustrates why material or dimensional properties can need their own measurements.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers-and-project-cycle",
+        "dimension": "Employers and project cycle",
+        "roleA": "A factory or contract manufacturer may bring a new product from pilot to regular production. Improvements can also target scrap or instability in a running process.",
+        "roleB": "Semiconductor device companies and microsystems laboratories can work on fabrication, packaging or verification. An early prototype can need months of iteration before the device and manufacturing records are mature enough to transfer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval-boundary",
+        "dimension": "Approval boundary",
+        "roleA": "The engineer recommends process changes and evaluates evidence. A quality owner or authorized release role decides whether specific lots can move under the site's procedure.",
+        "roleB": "The engineer can recommend a design or test change. The designated design owner decides specification conformance. A supplier or lab may perform agreed work without taking responsibility for release.",
+        "defaultVisible": true
+      },
+      {
+        "id": "completion-evidence",
+        "dimension": "Completion evidence",
+        "roleA": "An independent reader can recover the numerator, denominator, test method and lot identity. A release record identifies the authority and evidence that cleared the hold.",
+        "roleB": "The characterization result identifies what was measured, the conditions, reference and revision. A later reviewer can separate a repeatable device response from an unresolved measurement question.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-environment",
+        "dimension": "Work environment",
+        "roleA": "Plant work can involve standing at the line, hearing protection and meetings with maintenance or quality around shifts. Check whether after-hours calls, shift overlap or travel between production sites reach your job.",
+        "roleB": "A fab-facing or lab-based role can involve cleanroom access rules and shared instrument time. Ask how much work is spent at the bench, coordinating with package suppliers, or running numerical reviews at a desk.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry-route",
+        "dimension": "Entry route",
+        "roleA": "An industrial, manufacturing or related engineering degree can support this path. Demonstrate that you can interpret defects, write verification criteria and explain a change to a production team.",
+        "roleB": "Mechanical, electrical or materials engineering can support a product, package or characterization path. Compare roles asking for design simulation or advanced study with roles requiring a clear measurement and data record.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Progression",
+        "roleA": "Growth may mean taking a process across several stations, coordinating a launch or controlling repeated yield losses. Check when the grade begins to own a process rather than maintain records.",
+        "roleB": "Progress may mean choosing an architecture, defining the test strategy or resolving a difficult device-to-package interface. Compare the team's design authority with work that mainly executes established characterization.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A sensor pilot clears one check and fails another",
+    "summary": "This synthetic plant and engineering handoff separates a manufacturing hold from a device verification decision.",
+    "triggerLabel": "Starting point: ",
+    "triggerBody": "A pressure-sensor pilot produced lower first-pass yield on one lot. A paired device report also shows a larger change in sensor offset after packaging at a higher temperature.",
+    "triggerCaveat": "The two records describe different outcomes. The yield pattern alone does not identify a defective device design, and a paired comparison does not establish why an entire lot failed.",
+    "rows": [
+      {
+        "stage": "Review the pilot lot",
+        "roleLabel": "Manufacturing Engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The two lots have counts and a shared test revision. Only one lot is below the agreed first-pass threshold.",
+        "openGaps": "The production record does not explain whether the difference reflects lot history, test conditions or other changes.",
+        "actionAndApproval": "Ask the quality owner to keep the below-threshold lot on hold. Have authorized quality staff reconcile the recorded test and lot history before the next decision."
+      },
+      {
+        "stage": "Review temperature response",
+        "roleLabel": "Microsystems Engineer",
+        "tone": "roleB",
+        "verifiedFacts": "The paired test reports one die and its assembled package at two temperatures. The observed shift is larger once packaged.",
+        "openGaps": "One pair cannot isolate package stress from a change in the measurement setup or support a population claim.",
+        "actionAndApproval": "Submit a matched-repeat recommendation to the design authority. Authorized lab staff perform approved characterization and return traceable results."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Require evidence from both owners",
+    "recoveryAcceptanceCriteria": "Quality can accept a lot only under the documented disposition criteria. Design can accept the product revision when repeat measurements under the agreed conditions meet the device limit or a formal exception is approved. If the two decisions arrive on different days, keep both visible in the release packet.",
+    "defenseLayerNote": "The same serial identifier helps teams reconcile records. It never substitutes for the acceptance condition or the person authorized to make that decision."
+  },
+  "payAndCerts": {
+    "title": "Compare industrial and specialty scope before comparing pay",
+    "summary": "The two BLS wage distributions describe broader groups. Use duties and written employment terms to compare the specific paths.",
+    "salaryHeading": "National annual wages and a first five-year forecast",
+    "salaryBody": "The Industrial Engineers 90th percentile is above the Engineers, All Other median. May 2025 U.S. BLS OEWS annual P10, P25, P50, P75, and P90 were $74,370, $83,600, $102,440, $129,250 and $159,860 for Industrial Engineers (17-2112), the parent of Manufacturing Engineers (17-2112.03). Engineers, All Other (17-2199), the residual parent of Microsystems Engineers (17-2199.06), was $66,810, $90,970, $122,930, $158,090 and $189,950. The U.S. market, period and annual units match. Both groups contain other occupations or specialties, so subtracting them cannot measure the title-to-title gap. OEWS covers employees' straight-time gross wages and excludes overtime premiums, shift differentials and employer benefits.\n\nA manufacturing offer may have base pay and separate plant coverage, travel or production incentive terms. A device role may offer base and documented annual incentives or equity, depending on employer. Responsibility for production launch or line scope can matter at one company, while ownership of characterization and device specification can matter at another. Read the actual grade and written guaranteed or variable components.\n\nFor the same city and grade, annualize base and guaranteed cash, then list the shift schedule, bonus terms, equity vesting, benefits and travel costs separately. A paid plant support role may yield earlier income. An engineering degree or research program may add tuition after grants, postponed earnings, or years of borrowing. Forecast five years of cash and debt with realistic training time, and credit a graduate stipend or employer tuition support only when known.",
+    "certs": [
+      {
+        "name": "Professional Engineer",
+        "officialScope": "State boards issue licenses. NCEES describes education, experience and examinations as the national pathway.",
+        "workplaceBoundary": "Texas has an exemption for specified in-house activities connected to products manufactured by the entity, with limits. California exempts specified industrial work in connection with the corporation's products, systems or services, with civil practice and engineering title provisions to consider.",
+        "verificationTips": "Ask whether the assignment involves internal sign-off or an engineering deliverable requiring a license. Check the state board for its particular scope.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure",
+            "href": "https://ncees.org/licensure/"
+          },
+          {
+            "label": "Texas board: Engineering practice exemptions",
+            "href": "https://pels.texas.gov/exemptions.html"
+          },
+          {
+            "label": "California Professional Engineers Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act_unannotated.pdf#page=19"
+          },
+          {
+            "label": "California professional engineer applications",
+            "href": "https://www.bpelsg.ca.gov/applicants/appintrope.shtml"
+          }
+        ]
+      },
+      {
+        "name": "ASQ Certified Quality Engineer",
+        "officialScope": "ASQ provides an experience-based credential around quality methods and engineering practices.",
+        "workplaceBoundary": "A hiring team can value it for a process or quality role. It neither authorizes release of a lot nor substitutes for device design experience.",
+        "verificationTips": "Use the eligibility and knowledge outline to decide whether a credential or a better work sample is the next step.",
+        "officialLinks": [
+          {
+            "label": "ASQ Certified Quality Engineer",
+            "href": "https://www.asq.org/cert/quality-engineer"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask how an offer assigns responsibility",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Which specification, line or device revision would I be expected to own by the end of my first year?"
+      },
+      {
+        "label": "Coverage",
+        "question": "Which hours and travel obligations are built into base compensation, and which are paid separately?"
+      },
+      {
+        "label": "Development",
+        "question": "Which work samples receive supervised feedback before I own a decision?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skill and the conditions separately",
+    "summary": "A strong statistical work sample does not make overnight coverage feasible. A comfortable desk schedule does not provide cleanroom or characterization access.",
+    "skillsHeading": "Work you can show",
+    "skillsOptions": [
+      {
+        "id": "compare-cohorts",
+        "track": "roleA",
+        "label": "Compare cohorts",
+        "summary": "Calculate first-pass yield from a documented denominator and explain one alternative cause before making a recommendation.",
+        "interviewQuestions": [
+          "May I see a sanitized yield record and its release checklist?"
+        ]
+      },
+      {
+        "id": "trace-revisions",
+        "track": "roleB",
+        "label": "Trace revisions",
+        "summary": "Tie a sensor result to the sample, package, temperature and instrument record.",
+        "interviewQuestions": [
+          "Who verifies the measurement record before the design review?"
+        ]
+      },
+      {
+        "id": "explain-a-design-question",
+        "track": "roleB",
+        "label": "Explain a design question",
+        "summary": "Describe one physical mechanism as a hypothesis and identify an observation that would distinguish it from a setup change.",
+        "interviewQuestions": [
+          "Does this grade own the test matrix or receive a fixed procedure?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can sustain",
+    "conditionsOptions": [
+      {
+        "id": "production-coverage",
+        "track": "roleA",
+        "label": "Production coverage",
+        "summary": "Compare regular hours with line support and travel.",
+        "interviewQuestions": [
+          "Who covers a pilot that runs outside the normal shift?"
+        ]
+      },
+      {
+        "id": "shared-lab-time",
+        "track": "roleB",
+        "label": "Shared lab time",
+        "summary": "Check how prototype access and long test queues affect a week.",
+        "interviewQuestions": [
+          "How are high-priority characterization requests scheduled?"
+        ]
+      },
+      {
+        "id": "on-site-collaboration",
+        "track": "roleA",
+        "label": "On-site collaboration",
+        "summary": "Find out whether supervisors, operators and process engineers can meet during the same shift.",
+        "interviewQuestions": [
+          "How often does the position rotate between lines?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which artifact can I build under supervision before I am assigned a release-critical task?"
+    ],
+    "crossTrackNote": "Bring one skill example and one practical condition to the interview.",
+    "offlinePrintHint": "Keep the two answers on separate lines."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a pressure-sensor record",
+    "summary": "Choose one paper track. Read for a minute, write for three and check for one. The evidence is synthetic. The public sources explain why process comparisons and microsystem measurements need clear conditions.",
+    "publicLinks": [
+      {
+        "label": "NIST/SEMATECH process capability",
+        "href": "https://itl.nist.gov/div898/handbook/ppc/section4/ppc46.htm"
+      },
+      {
+        "label": "NIST MEMS reference test chips 8096 and 8097",
+        "href": "https://www.nist.gov/publications/mems-5-1-test-chips-reference-materials-8096-and-8097"
+      }
+    ],
+    "factSummary": "Pilot S-08 uses the same first-test revision R2 for all units on the provided record. Reworked units are excluded from first-pass counts. The plant quality owner has set a 90% first-pass minimum before a lot becomes eligible for release consideration.\n\nLot record P1 shows 46 first-pass units from 50 tested in lot L1. P2 shows 42 from 50 in L2. The quality owner decides lot disposition and assigned quality staff reconcile the production record.\n\nDevice record D1 shows offset of 0.2 units at 25°C and 0.4 at 60°C on the unpackaged die. D2 measures the same die after packaging at 0.2 and 0.8 units, respectively. The design acceptance limit for the absolute change across these two temperatures is 0.5 units. The design authority decides disposition and authorized lab staff conduct any approved repeat. The sheet does not establish the cause of the shift.",
+    "taskA": {
+      "title": "Write the lot review",
+      "instruction": "Name S-08 and R2, report both numerators, denominators and percentages, give the decision recommendation and assign verification."
+    },
+    "taskB": {
+      "title": "Write the characterization note",
+      "instruction": "Name S-08 and both temperatures, compare each absolute offset change with the limit and separate the two role authorities. Give one concrete matched repeat."
+    },
+    "rubricTitle": "Score the track you chose",
+    "rubricPassRule": "Check both Common items and both items for your chosen track.",
+    "rubricItems": [
+      "Common: Name S-08 and keep plant and device outcomes separate.",
+      "Common: Give the reviewer a next evidence request without claiming a cause.",
+      "Track A: Cite P1/P2 and calculate both percentages from first-pass units.",
+      "Track A: Name the quality owner and assigned quality staff.",
+      "Track B: Cite D1/D2, give temperatures and changes and apply the limit.",
+      "Track B: Name the design authority and authorized lab staff."
+    ],
+    "sampleAnswerA": "S-08 first-pass review, R2. P1 is 46 of 50, or 92%, and P2 is 42 of 50, or 84%. Keep L2 on hold because its yield is below 90%. L1 is eligible for quality consideration. The quality owner decides disposition and assigned quality staff should reconcile the lot histories and R2 test records. The values describe first-pass yield and do not establish a cause or resolve the device offset decision.",
+    "sampleAnswerB": "S-08 characterization. Between 25°C and 60°C, D1 changes 0.2 units and D2 changes 0.6 units. D1 meets the 0.5-unit limit and D2 exceeds it. Send the finding to the design authority for disposition. Ask authorized lab staff to repeat the paired measurement with the same reference and documented setup at both temperatures. The evidence does not isolate packaging as the cause and gives no release decision for either production lot.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "thirtyDayPlugin": {
+    "badge": "Portfolio practice",
+    "title": "Build process or characterization evidence on paper",
+    "summary": "Use public guidance and synthetic records. Let an interviewer see what changes between an initial observation and an approved handoff.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Manufacturing process",
+        "badge": "Production evidence",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Draft a one-page flow with a first-pass check, rework loop, hold point and release owner. Label every denominator."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Using the NIST process capability section as a reference, outline which input fields you would need before comparing a process with a specification."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Provide a defect chart from invented counts on three lots. Show which subgroup cannot be compared because the inspection conditions differ."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a disposition request with evidence for one lot and separate investigation steps for an open item. Ask a peer to identify the approval owner."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Microsystems",
+        "badge": "Device verification",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the NIST reference chip description to distinguish material property, dimension and output readings in three made-up records."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draw a paper handoff map from wafer to die to packaged sensor. Label the record required to recognize the same device at each stage."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a synthetic paired measurement table under three conditions. State the limits, report one breach, and document how you would verify its repeatability."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a design review summary with one supported conclusion and one open mechanism. A reviewer should be able to match each to a source and decision."
+          }
+        ]
+      }
+    ]
+  },
+  "pairId": "manufacturing-engineers-vs-microsystems-engineers",
+  "locale": "en",
+  "title": "Manufacturing Engineers vs. Microsystems Engineers: Will You Own the Line or the Sensor?",
+  "description": "Compare manufacturing yield work with MEMS device verification, explore U.S. pay and credentials, and try a five-minute paper investigation.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "tools": {
+    "title": "Choose the tool for your next decision",
+    "summary": "Pick the action that fits where you are in the search.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore process and device interests.",
+        "purposeHint": "Use at the start of your search."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Compare plant and lab working conditions.",
+        "purposeHint": "Use when choosing a practical schedule."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Compare an adjacent plant or device role.",
+        "purposeHint": "Use when you have two titles to investigate."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Keep one question about process release and another about design review.",
+        "purposeHint": "Use before a hiring conversation."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Manufacturing Engineer",
+        "href": "/en/career/jobs/manufacturing-engineers"
+      },
+      {
+        "label": "Microsystems Engineer",
+        "href": "/en/career/jobs/microsystems-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "can-a-manufacturing-engineer-work-on-mems",
+      "question": "Can a manufacturing engineer work on MEMS?",
+      "answer": "Yes, a semiconductor manufacturer can assign engineers to stabilize a MEMS-related process. A device-facing microsystems role may instead own design, packaging experiments or performance characterization. Read the expected handoff. A yield report with a release criterion represents a different responsibility from a report that resolves device behavior."
+    },
+    {
+      "id": "how-should-i-compare-two-offers-with-different-bonuses",
+      "question": "How should I compare two offers with different bonuses?",
+      "answer": "Start with plant or lab base pay and guaranteed contractual amounts. List variable cash, equity and coverage terms separately. Check whether promotion evaluates launch ownership, yield responsibility, package validation or device specification. Avoid a role confined to copying defect counts or executing measurements if you want to own an engineering decision. Hold city and grade constant, then compare cash, hours, benefits, travel, and vesting using the written offer."
+    },
+    {
+      "id": "does-one-route-require-a-graduate-degree",
+      "question": "Does one route require a graduate degree?",
+      "answer": "A manufacturing engineering role may be accessible with an undergraduate engineering degree and relevant shop or quality experience. A microsystems R&D opening that owns device design or advanced modeling can seek deeper specialized training. A packaging or characterization role may value a strong measurement portfolio. Compare the vacancy with an example of the work before choosing a program."
+    },
+    {
+      "id": "do-you-need-a-pe-for-internal-process-or-device-work",
+      "question": "Do you need a PE for internal process or device work?",
+      "answer": "Some in-house work may qualify for an industrial exemption. Texas and California apply their own conditions, so read the statute for the actual assignment, particularly if the employer offers engineering services, asks you to use a protected title, or expects you to sign outside documents. Plant or design approval remains a separate question."
+    },
+    {
+      "id": "what-can-automation-or-ai-handle-in-2026",
+      "question": "What can automation or AI handle in 2026?",
+      "answer": "Statistical software such as Minitab can make charts or format collected observations. It still depends on what the engineer treats as a comparable lot. A device study also needs a person to verify that the measurements share the right sample and reference. A generated summary cannot establish which physical mechanism changed or authorize either release."
+    },
+    {
+      "id": "who-makes-a-good-transfer-into-the-other-role",
+      "question": "Who makes a good transfer into the other role?",
+      "answer": "A process engineer can use experience with measurement variation and controlled changes to move toward packaging or device integration. A microsystems engineer can move toward production when they can demonstrate a controlled handoff under plant constraints. Ask which decisions the target role would own and choose a work sample that makes that responsibility visible."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-pay",
+      "title": "Occupations and pay",
+      "links": [
+        {
+          "label": "O*NET Manufacturing Engineers",
+          "href": "https://www.onetonline.org/link/summary/17-2112.03"
+        },
+        {
+          "label": "O*NET Microsystems Engineers",
+          "href": "https://www.onetonline.org/link/summary/17-2199.06"
+        },
+        {
+          "label": "May 2025 OEWS: Industrial Engineers",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=170000&measure=01&occupation=172112&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS: Engineers, All Other",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=170000&measure=01&occupation=172199&year=2025"
+        },
+        {
+          "label": "Federal Student Aid: Comparing financial aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    },
+    {
+      "id": "yield-packaging-and-measurement",
+      "title": "Yield, packaging and measurement",
+      "links": [
+        {
+          "label": "NIST/SEMATECH process capability",
+          "href": "https://itl.nist.gov/div898/handbook/ppc/section4/ppc46.htm"
+        },
+        {
+          "label": "NIST/SEMATECH Engineering Statistics Handbook",
+          "href": "https://www.nist.gov/programs-projects/nistsematech-engineering-statistics-handbook"
+        },
+        {
+          "label": "NIST MEMS reference test chips 8096 and 8097",
+          "href": "https://www.nist.gov/publications/mems-5-1-test-chips-reference-materials-8096-and-8097"
+        },
+        {
+          "label": "Sandia MESA fabrication, packaging and characterization",
+          "href": "https://www.sandia.gov/mesa/fabrication-testing-and-validation-capabilities/"
+        },
+        {
+          "label": "Minitab statistical features",
+          "href": "https://www.minitab.com/en-us/products/minitab/features/"
+        },
+        {
+          "label": "Texas Instruments MEMS Device Engineer example",
+          "href": "https://careers.ti.com/en/sites/CX/job/25018636"
+        },
+        {
+          "label": "NIST statistical monitoring and control",
+          "href": "https://www.nist.gov/publications/nistsematech-engineering-statistics-handbook-chapter-6-process-or-product-monitoring"
+        }
+      ]
+    },
+    {
+      "id": "engineering-and-quality-credentials",
+      "title": "Engineering and quality credentials",
+      "links": [
+        {
+          "label": "ASQ Certified Quality Engineer",
+          "href": "https://www.asq.org/cert/quality-engineer"
+        },
+        {
+          "label": "NCEES licensure",
+          "href": "https://ncees.org/licensure/"
+        },
+        {
+          "label": "Texas board: Engineering practice exemptions",
+          "href": "https://pels.texas.gov/exemptions.html"
+        },
+        {
+          "label": "California Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act_unannotated.pdf#page=19"
+        },
+        {
+          "label": "California professional engineer applications",
+          "href": "https://www.bpelsg.ca.gov/applicants/appintrope.shtml"
+        },
+        {
+          "label": "Texas engineering statute",
+          "href": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1001.htm"
+        }
+      ]
+    }
+  ]
+}

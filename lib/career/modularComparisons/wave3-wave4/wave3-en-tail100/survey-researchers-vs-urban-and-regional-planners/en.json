@@ -1,0 +1,649 @@
+{
+  "pairId": "survey-researchers-vs-urban-and-regional-planners",
+  "locale": "en",
+  "title": "Survey Researchers vs. Urban and Regional Planners: How Much Should a Rider Survey Change a Service Plan?",
+  "description": "Compare checking who a questionnaire reached with deciding which alternatives a city should bring forward. Try both jobs on a synthetic planning file.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A service survey appears to favor the West alternative, but the team has no count for residents it could not reach. The other alignment looks promising and still needs an access check. A survey researcher explains how the questions, eligibility and recruitment shape what can be said about the responses. An urban and regional planner uses that evidence alongside service, access and policy constraints to prepare a recommendation for review. Interest in public input can lead to either career. Choose survey research if you want to own the instrument, recruitment record and quality of what was measured. Choose planning if you want to own the comparison that reaches decision-makers, including the trade-offs that a survey cannot settle. The job’s regular deliverable is a better clue than the number of public meetings in the posting.",
+    "roleA": {
+      "badgeTitle": "Survey Researchers",
+      "riasecLabel": "Holland ICE",
+      "aliases": "Survey researcher, survey methodologist",
+      "keywords": "Questionnaires, sampling, coverage, field quality and response"
+    },
+    "roleB": {
+      "badgeTitle": "Urban and Regional Planners",
+      "riasecLabel": "Holland IEC",
+      "aliases": "City planner, community planner, planning consultant",
+      "keywords": "Alternatives, land use, public staff reports and review"
+    },
+    "interviewBoundaryTitle": "Find out what you would own",
+    "interviewBoundaryQuestions": [
+      "Which questions would I design and test myself, and who signs off on how the response and missingness figures can be stated?",
+      "When participation and access evidence point in different directions, would I own the alternatives table, the recommendation and the conditions in the public packet?"
+    ],
+    "riasecBoundaryNote": "The Holland codes describe possible interests. They tell you which activities you may want to explore. Work samples, training and employer requirements establish readiness and eligibility."
+  },
+  "topology": {
+    "title": "From a resident response to a recommendation",
+    "summary": "The research team supplies a measure with known scope. The planning team identifies which parts of a public decision need that measure and which depend on other records.",
+    "ariaLabel": "Survey Researchers and Urban and Regional Planners handoff diagram",
+    "leftZoneTitle": "Survey Researchers",
+    "leftSteps": [
+      {
+        "title": "Specify what to measure",
+        "detail": "Write the question, target group, eligibility and collection mode. Decide how to label entries that do not answer the specific item."
+      },
+      {
+        "title": "Check how data were collected",
+        "detail": "Inspect questionnaire versions, valid answers and what evidence establishes the sampling frame. Document recruitment limits and test wording when needed."
+      },
+      {
+        "title": "Deliver a results file",
+        "detail": "Give the research lead the denominator, timing, exact measure and caveats. Publish only the approved description of the covered responses."
+      }
+    ],
+    "centerZoneTitle": "The survey evidence attachment",
+    "upperBridge": {
+      "title": "Planner’s request",
+      "line1": "Identify the alternatives and service choices stakeholders are considering.",
+      "line2": "Point to an assumption that would change the recommendation if new evidence arrived."
+    },
+    "lowerBridge": {
+      "title": "Researcher’s reply",
+      "line1": "Return counts and methods with a clear statement about coverage.",
+      "line2": "Keep an unanswered item separate from a preference for neither alternative."
+    },
+    "rightZoneTitle": "Urban and Regional Planners",
+    "rightSteps": [
+      {
+        "title": "Frame the pending action",
+        "detail": "Identify the proposed service change, geographic area, constraints and authority responsible for the public decision."
+      },
+      {
+        "title": "Compare what each option would do",
+        "detail": "Use a service table, GIS and public input alongside access and costs. Document where a recommendation depends on an unchecked constraint."
+      },
+      {
+        "title": "Prepare the staff recommendation",
+        "detail": "Give the planning lead a versioned packet with evidence and open items. Only the authorized decision body can adopt an option."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Where identical input can lead to different work",
+    "summary": "Both occupations can collect views and produce public-facing material. Compare what the job must prove before it can send the next document for approval.",
+    "roleAColumn": "Survey Researchers",
+    "roleBColumn": "Urban and Regional Planners",
+    "expandButtonLabel": "Show Errors that change the result, Employers and cycles, Changing tracks",
+    "collapseButtonLabel": "Hide additional work dimensions",
+    "rows": [
+      {
+        "id": "dimension-0",
+        "dimension": "Main deliverable",
+        "roleA": "A tested questionnaire, recruitment and disposition record, tabulation and methods note. The reviewer needs to know who could answer and exactly which records entered the result.",
+        "roleB": "A staff report or plan recommendation with alternatives, mapped changes, policy and access implications and a public decision route. The reviewer needs to see which conditions remain open.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-1",
+        "dimension": "Authority",
+        "roleA": "Make instrument and evidence recommendations. The research lead can accept a revision and approve published results within the project’s method rules.",
+        "roleB": "Prepare and defend a staff recommendation. The lead can approve its circulation. The agency or body with delegated authority decides. Regulated New Jersey professional planning has separate practice and signature requirements.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Tools and materials",
+        "roleA": "Questionnaire platform, sample list, version tests, response and coverage table, and analysis software. Know which events constitute an eligible invitation, item answer and partial submission.",
+        "roleB": "GIS, service change tables, staff report, adopted plans, public hearing record and environmental review when required. Use notes that tie comments to the relevant proposed change.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Work setting and cost",
+        "roleA": "Survey teams work in research firms, government or academic settings. A late form change can extend quality checks and collection. Public deadlines can outrun evidence about which people did not respond.",
+        "roleB": "Government and planning consultancies can involve public presentations, evening meetings and disagreement about whose needs get priority. An alternatives memo may need several revisions as consequences, costs or required approvals change.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Training and entry evidence",
+        "roleA": "BLS describes a master's as typical for survey researchers, with some entry positions open to bachelor's graduates. To switch into survey work, show an item test with explicit eligible cases, denominator and release caveat.",
+        "roleB": "BLS lists a master’s as typical for urban or regional planners. To switch from survey research, build a GIS-backed alternatives memo with an access condition and a named decision-maker.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Errors that change the result",
+        "roleA": "An item-level percentage can be true among people who answered while leaving participants who skipped it out. Always name the unit and denominator next to the figure.",
+        "roleB": "An option can lead on a survey item and still need a site, service feasibility or policy check. Keep the reason to advance or hold each alternative traceable.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Employers and cycles",
+        "roleA": "Look at survey vendors, evaluation programs, university research and public agencies. Ask when field periods start, what changes in multilingual collection and how a new round is budgeted.",
+        "roleB": "Look at municipal planning, transportation agencies, regional bodies and consultancies. Ask which plans are current, who sets public review schedules and what an employee writes between hearings.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Changing tracks",
+        "roleA": "Instrument work can help a planner recognize why feedback differs by channel. Build experience writing conditions, checking an adopted plan and comparing proposals that affect different groups.",
+        "roleB": "Planning experience can help frame the right questions. Moving to survey research adds control of question design, recruitment, field observation and result disclosures.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A hearing packet with an incomplete access check",
+    "summary": "An agency has two possible service alignments. One has more support among people who answered the preference item, the other has a pending access review.",
+    "triggerLabel": "The deadline problem: ",
+    "triggerBody": "A summary writer wants the leading survey response to appear as the decision recommendation before evidence review. The route comparison lacks a checked access record for one option.",
+    "triggerCaveat": "The scenario models paper review. Authorities are assigned for the example. The route, agency and survey records do not correspond to an active system.",
+    "rows": [
+      {
+        "stage": "Inspect the survey statement",
+        "roleLabel": "Survey Researchers",
+        "tone": "roleA",
+        "verifiedFacts": "Some survey submissions contain an answer to the specific preference item. The tabulation shows the direction among that set.",
+        "openGaps": "Coverage and nonresponse information are incomplete. Some submissions did not answer this item.",
+        "actionAndApproval": "The researcher drafts a scoped count and a missingness note. The research lead approves findings and any instrument change."
+      },
+      {
+        "stage": "Keep the service proposal reviewable",
+        "roleLabel": "Urban and Regional Planners",
+        "tone": "roleB",
+        "verifiedFacts": "The staff file has an access record for one alternative. Both alternatives and survey feedback can remain legible before all reviews close.",
+        "openGaps": "The corresponding access record for the other alignment is missing. A preference count alone cannot close that condition.",
+        "actionAndApproval": "The planner writes the staff options note and names the access check. The planning lead approves the hearing packet and the board decides any adoption."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When to revise the hearing packet",
+    "recoveryAcceptanceCriteria": "Keep the question result, access evidence and decisions separately versioned. Update methods wording only when the research lead accepts new evidence. Update the recommendation only when material constraints can be assessed on comparable records.",
+    "defenseLayerNote": "A packet can show an incomplete evidence base before a hearing. State precisely which further check the reviewer needs before deciding."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry and who can clear a public document",
+    "summary": "These two exact national wage categories are comparable as distributions. The real offer depends on the employer, paid term, scope of work and where you practice.",
+    "salaryHeading": "National pay and your five-year cash flow",
+    "salaryBody": "The May 2025 U.S. Survey Researchers P90 of $130,860 exceeds the Urban and Regional Planners P75 of $110,030, while the planner median of $89,320 exceeds the survey research median of $69,460. National BLS OEWS annual P10, P25, P50, P75 and P90 were $39,260, $51,270, $69,460, $99,760 and $130,860 for Survey Researchers (19-3022), and $60,010, $72,020, $89,320, $110,030 and $134,490 for Urban and Regional Planners (19-3051). Both are exact occupational series from the same national release in annual U.S. dollars. These figures cover employee gross straight-time wages. Self-employed workers are outside the survey and benefits, overtime premiums and shift differentials are excluded. The $19,860 median difference does not account for offer location, job scope or time on payroll.\n\nA survey institute can pay a fixed salary or fund work at an hourly or appointment rate through a study. A local planning office can offer a municipal band with documented steps, while a consultancy may quote salary and separate reimbursement or project terms. Look at what happens when work requires another collection round or an evening hearing, and whether employees can bill or be paid for that time. An employer can value ownership of questionnaire validation or responsibility for a signed staff product. Ask for the grade criteria so you can tell which applies, then verify any state or employer credential requirement independently.\n\nCompare five years with the same starting month and local prices. Record net tuition after grants, loan interest, fees and paid work during school. Estimate months of steady guaranteed income separately from projects that might not renew. For a study appointment, keep funding gaps visible. For city planning, include written step timing, retirement and travel or schedule costs. Decide how much living expense you can cover if a credential, degree or public hiring cycle delays the first month of full pay.",
+    "certs": [
+      {
+        "name": "Voluntary AICP certification",
+        "officialScope": "APA documents its AICP exam and experience assessment. The certification is an optional professional credential nationally, though an employer can adopt it as a hiring preference or requirement.",
+        "workplaceBoundary": "A planning department can recognize AICP for hiring or advancement. State licensing and decisions by an authorized agency or board remain separate.",
+        "verificationTips": "Read the national certification requirements and verify the posting and state for any additional responsibilities.",
+        "officialLinks": [
+          {
+            "label": "APA One Path to AICP",
+            "href": "https://www.planning.org/certification/"
+          }
+        ]
+      },
+      {
+        "name": "New Jersey Professional Planner licensure",
+        "officialScope": "New Jersey defines regulated professional planning around master plans and associated professional work guiding governmental policy. The law governs license use and requires licensed planning documents submitted to public authorities to be signed and sealed under its terms.",
+        "workplaceBoundary": "For a New Jersey firm offering regulated municipal master-plan work, identify which licensed planner takes responsible charge and which document must go to a public authority. Survey researchers can supply supporting methods and evidence. The statute defines exceptions and separately protects land surveying duties.",
+        "verificationTips": "Check the board’s license route, the assignment and the specific signature provision. AICP is a separate credential. Ask who signs the planning submission and who reviews the research appendix.",
+        "officialLinks": [
+          {
+            "label": "NJ Professional Planners Law, §§45:14A-1 and 45:14A-2",
+            "href": "https://www.njconsumeraffairs.gov/Statutes/professional-planners-law.pdf#page=3"
+          },
+          {
+            "label": "NJ Professional Planners Law, §§45:14A-11 and 45:14A-12",
+            "href": "https://www.njconsumeraffairs.gov/Statutes/professional-planners-law.pdf#page=10"
+          },
+          {
+            "label": "Business.NJ.gov Architecture and Urban Planning Starter Kit",
+            "href": "https://account.business.nj.gov/starter-kits/architecture"
+          }
+        ]
+      },
+      {
+        "name": "Two public review contexts",
+        "officialScope": "Massachusetts Cambridge describes its Planning Board’s recommendations and City Council adoption of zoning amendments. California’s AG explains general planning and environmental review responsibilities.",
+        "workplaceBoundary": "In a Massachusetts zoning amendment context, identify recommendation and adoption records. For a California general-plan update affecting access, identify plan elements and the environmental review owner. Neither example automatically defines a transit board’s authority.",
+        "verificationTips": "Read the specific process for the proposed action and ask how the employer files evidence alongside its recommendation.",
+        "officialLinks": [
+          {
+            "label": "Cambridge Massachusetts planning board information",
+            "href": "https://www.cambridgema.gov/cdd/zoninganddevelopment/planningboard/planningboardinformation"
+          },
+          {
+            "label": "California Attorney General, CEQA and General Planning",
+            "href": "https://oag.ca.gov/environment/ceqa/planning"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Bring concrete questions to the offer call",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Methods and policy",
+        "question": "Would I manage a sample and questionnaire or take responsibility for an alternatives comparison and public writing?"
+      },
+      {
+        "label": "Credentials and hours",
+        "question": "Which tasks require an active state credential, and which extra review sessions and field periods are already covered by the offer?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Find out whether you prefer measuring input or guiding the choice",
+    "summary": "Pick skills you want to exercise and then assess whether the proposed role comes with working conditions you can accept.",
+    "skillsHeading": "Skills you want to practice",
+    "skillsOptions": [
+      {
+        "id": "option-0",
+        "label": "Trace an item denominator",
+        "summary": "Look at complete records and count valid answers to one question. Keep partial and ineligible records distinct while describing the result.",
+        "interviewQuestions": [
+          "Who checks the eligible response denominator before it appears in a report?"
+        ]
+      },
+      {
+        "id": "option-1",
+        "label": "Write a decision condition",
+        "summary": "Identify an alternative, the evidence gap and what approved record would close it. State the implication for a recommendation.",
+        "interviewQuestions": [
+          "Could I see an alternatives packet with an option still open and the condition named?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "label": "Preserve a claim through handoff",
+        "summary": "Turn one methodological caveat into a short sentence a planner can quote with the statistic. Keep its source and version attached.",
+        "interviewQuestions": [
+          "Who is responsible for retaining survey scope in the public record?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you’re willing to accept",
+    "conditionsOptions": [
+      {
+        "id": "option-0",
+        "label": "Collection deadlines",
+        "summary": "Questionnaire testing and field quality reviews can concentrate around release deadlines. Learn who owns changes and how follow-up is staffed.",
+        "interviewQuestions": [
+          "When a questionnaire changes late, who has to retest it and update all affected records?"
+        ]
+      },
+      {
+        "id": "option-1",
+        "label": "Public sessions and revisions",
+        "summary": "Planning can bring evening meetings and tough conversations about local priorities. Learn how often the team revises recommendations after public input.",
+        "interviewQuestions": [
+          "Which hearings would I attend and who handles preparation and post-meeting notes?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "label": "Different approval calendars",
+        "summary": "Research review can take place before a public packet must go out. Consider whether you can write transparently about unresolved issues under a fixed deadline.",
+        "interviewQuestions": [
+          "Who can narrow an evidence claim or delay release when a material input is missing?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which questions would I design and test myself, and who signs off on how the response and missingness figures can be stated?",
+      "When participation and access evidence point in different directions, would I own the alternatives table, the recommendation and the conditions in the public packet?"
+    ],
+    "crossTrackNote": "A good match depends on which record you want to own when the survey and the proposal need different kinds of scrutiny.",
+    "offlinePrintHint": "Keep a paper copy of the questions you selected and add the answer or artifact you receive."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a service alternatives packet",
+    "summary": "Choose one five-minute paper track. The public example shows how engagement and service options enter one file. Use the synthetic packet for every local fact.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Massachusetts State Planning and Research, bus network work program",
+        "href": "https://www.mass.gov/doc/2023-spr-work-program-i-and-ii/download#page=108"
+      },
+      {
+        "label": "MBTA Bus Network Redesign project",
+        "href": "https://www.mbta.com/projects/bus-network-redesign"
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Packet R6. 3 p.m. hearing-packet review. The form received 30 submissions. Twenty-four answered the preferred-alignment item: 15 West and 9 East. Six skipped it. The sampling frame and coverage among riders unable to use the form are unknown. "
+      },
+      {
+        "text": "West has a documented access check. East’s is missing. Roles: survey researcher drafts findings and research lead approves them. Planner writes staff options, planning lead approves circulation, board decides adoption."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Prepare the results note",
+      "instruction": "Calculate West’s share among item respondents and the count outside that denominator. Identify one missing piece of evidence that would change the scope of the claim."
+    },
+    "taskB": {
+      "title": "Track B · Prepare the options note",
+      "instruction": "Record which option is missing an access check. Describe how the result enters the packet and the condition for a preferred option."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Record R6 and 3 p.m., six item skips, unknown frame and missing reach for riders unable to use the form.",
+      "Common: Identify both authors, their approvers and the board’s decision authority.",
+      "Track A: Compute 15/24 or 62.5% for West among item respondents. Six submissions sit outside the item denominator.",
+      "Track A: Require documented recruitment and coverage evidence before claiming a wider rider preference.",
+      "Track B: Retain both options and flag East’s missing access check while West’s is documented.",
+      "Track B: Treat the survey as bounded input and request a comparable access check before recommending a preferred option."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "R6, 3 p.m. hearing-packet review. West drew 15 of 24 item answers, or 62.5%. Six submissions skipped the item and are outside the denominator. The sampling frame and reach among riders unable to use the form are unknown. Before claiming a wider preference, obtain the recruitment and coverage evidence. The survey researcher drafts this finding, the research lead approves it, the planner drafts staff options, the planning lead approves circulation and the board decides adoption.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "R6, 3 p.m. hearing-packet review. Retain both alignments. West has an access check. East needs a comparable check before I name a preferred option. Carry the survey as input from item respondents, with six skips, unknown sampling frame and unknown reach among riders unable to use the form. The survey researcher drafts findings and the research lead approves them. The planner drafts these options, the planning lead approves circulation and the board decides adoption."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Choose one useful tool for the evidence work you prefer, the work conditions you need or the question you want to ask an employer.",
+    "profileLinksLabel": "Read the individual job profiles",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Use this if the two jobs both sound plausible and you want language for the activities you prefer. Focus on the kinds of work you would seek out without an assignment.",
+        "purposeHint": "Start with interests",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-test",
+        "badge": "Check work preferences",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Test",
+        "description": "Use this if the tasks appeal to you but the review cadence, schedule or work setting may change your decision. Identify the conditions you would need to do the work consistently.",
+        "purposeHint": "Check work conditions",
+        "ctaLabel": "Explore work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Career Comparison",
+        "description": "Use this if a different role came up in your search. Put that role next to your current favorite and compare the outputs you would be accountable for.",
+        "purposeHint": "Compare a different pair",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record an action",
+        "meta": "Exploration worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Use this if you already know which employer or job to investigate. Record the posting, one concrete question and the evidence that would help you decide.",
+        "purposeHint": "Record the next conversation",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinks": [
+      {
+        "label": "Survey Researchers",
+        "href": "/en/career/jobs/survey-researchers"
+      },
+      {
+        "label": "Urban and Regional Planners",
+        "href": "/en/career/jobs/urban-and-regional-planners"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "contrast",
+      "question": "Does leading a public survey make someone the planner?",
+      "answer": "Check which professional decision the person owns. A survey researcher may lead the questionnaire from design through fieldwork and disclosure without weighing policy trade-offs. A planner can commission that work and be responsible for the options it informs. If a job combines them, ask whether both work products go through separate review."
+    },
+    {
+      "id": "pay",
+      "question": "What offer details separate these careers at the same pay grade?",
+      "answer": "Separate fixed salary, fixed-term funding and performance or overtime terms first. Check whether questionnaire design, fieldwork quality or lead planning authorship counts for promotion. Ask for a redacted deliverable from the first few months and identify which part you’d own. A job that mainly rekeys responses or formats hearing packets gives little practice with major decisions. Compare same-city paid months, hours, tuition, benefits and review dates."
+    },
+    {
+      "id": "law",
+      "question": "Is AICP required to sign a planning report?",
+      "answer": "Across the U.S., urban and regional planners generally enter without a state planning license. BLS identifies New Jersey as an exception. AICP is an optional national professional certification. In New Jersey, a licensed Professional Planner signs and seals covered planning documents they issue to public authorities. Keep the research appendix with its methods owner, and confirm who can adopt the proposal for the public body."
+    },
+    {
+      "id": "numbers",
+      "question": "Can a preference count settle which option should go to a hearing?",
+      "answer": "Use the result within its question and recruitment scope. It can flag an available alternative or a concern worth exploring. A planning decision also weighs documented access, policy, funding and the authority’s own review requirements. Keeping the denominator visible helps hearing readers understand what the number actually measures."
+    },
+    {
+      "id": "switch",
+      "question": "What could a survey researcher show to get a planning interview?",
+      "answer": "Bring a short alternatives memo with policy, access evidence and a decision condition. Reuse your research strength by being precise about who the participants were and whose input is missing. An evidence table that points to an adopted policy and a specific next reviewer helps demonstrate the planning piece."
+    },
+    {
+      "id": "automation",
+      "question": "How can AI or software help with engagement and planning in 2026?",
+      "answer": "Use rules to check routing, tabulate item answers or map already defined alternatives. An approved drafting tool can summarize vetted comments with their source labels. A person still checks who the instrument reached, whether response counts have the right denominator, which option the evidence supports and who can clear the public document. A summary alone carries neither approval nor a broader sample."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Role definitions and national wages",
+      "links": [
+        {
+          "label": "O*NET Survey Researchers",
+          "href": "https://www.onetonline.org/link/summary/19-3022.00"
+        },
+        {
+          "label": "O*NET Urban and Regional Planners",
+          "href": "https://www.onetonline.org/link/summary/19-3051.00"
+        },
+        {
+          "label": "BLS Survey Researchers",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/survey-researchers.htm"
+        },
+        {
+          "label": "BLS Urban and Regional Planners",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/urban-and-regional-planners.htm"
+        },
+        {
+          "label": "Survey Researchers national wage table",
+          "href": "https://www.onetonline.org/link/localwages/19-3022.00"
+        },
+        {
+          "label": "O*NET Urban and Regional Planners national wages",
+          "href": "https://www.onetonline.org/link/localwages/19-3051.00"
+        },
+        {
+          "label": "BLS OEWS FAQ, wage and employee definitions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        },
+        {
+          "label": "BLS May 2025 OEWS Survey Methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "BLS Percentile Wages",
+          "href": "https://www.bls.gov/oes/oes_perc.htm"
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "title": "Research instruments and public alternatives",
+      "links": [
+        {
+          "label": "Census 2025 ACS English paper questionnaire",
+          "href": "https://www2.census.gov/programs-surveys/acs/methodology/questionnaires/2025/quest25.pdf"
+        },
+        {
+          "label": "Census Questionnaire Testing and Evaluation Methods",
+          "href": "https://www.census.gov/about/policies/quality/standards/appendixa2.html"
+        },
+        {
+          "label": "Census Statistical Quality Standard A2",
+          "href": "https://www.census.gov/about/policies/quality/standards/standarda2.html"
+        },
+        {
+          "label": "AAPOR Disclosure Standards",
+          "href": "https://aapor.org/standards-and-ethics/disclosure-standards/"
+        },
+        {
+          "label": "Massachusetts State Planning and Research, bus network work program",
+          "href": "https://www.mass.gov/doc/2023-spr-work-program-i-and-ii/download#page=108"
+        },
+        {
+          "label": "Cambridge Massachusetts planning board information",
+          "href": "https://www.cambridgema.gov/cdd/zoninganddevelopment/planningboard/planningboardinformation"
+        },
+        {
+          "label": "Cambridge Planning Board public recommendation record",
+          "href": "https://www.cambridgema.gov/-/media/files/cdd/zoningdevel/amendments/2026/activeusecambridgest/signed_pbreport_cambridgestactiveusepetition.pdf#page=1"
+        },
+        {
+          "label": "MBTA Bus Network Redesign project",
+          "href": "https://www.mbta.com/projects/bus-network-redesign"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Certification and state practice",
+      "links": [
+        {
+          "label": "APA One Path to AICP",
+          "href": "https://www.planning.org/certification/"
+        },
+        {
+          "label": "NJ Professional Planners Law, §§45:14A-1 and 45:14A-2",
+          "href": "https://www.njconsumeraffairs.gov/Statutes/professional-planners-law.pdf#page=3"
+        },
+        {
+          "label": "NJ Professional Planners Law, §§45:14A-11 and 45:14A-12",
+          "href": "https://www.njconsumeraffairs.gov/Statutes/professional-planners-law.pdf#page=10"
+        },
+        {
+          "label": "Business.NJ.gov Architecture and Urban Planning Starter Kit",
+          "href": "https://account.business.nj.gov/starter-kits/architecture"
+        },
+        {
+          "label": "California Attorney General, CEQA and General Planning",
+          "href": "https://oag.ca.gov/environment/ceqa/planning"
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Public portfolio originals",
+      "links": [
+        {
+          "label": "Census 2025 ACS English paper questionnaire",
+          "href": "https://www2.census.gov/programs-surveys/acs/methodology/questionnaires/2025/quest25.pdf"
+        },
+        {
+          "label": "Census Questionnaire Testing and Evaluation Methods",
+          "href": "https://www.census.gov/about/policies/quality/standards/appendixa2.html"
+        },
+        {
+          "label": "AAPOR Disclosure Standards",
+          "href": "https://aapor.org/standards-and-ethics/disclosure-standards/"
+        },
+        {
+          "label": "Massachusetts State Planning and Research, bus network work program",
+          "href": "https://www.mass.gov/doc/2023-spr-work-program-i-and-ii/download#page=108"
+        },
+        {
+          "label": "Cambridge Massachusetts planning board information",
+          "href": "https://www.cambridgema.gov/cdd/zoninganddevelopment/planningboard/planningboardinformation"
+        },
+        {
+          "label": "Cambridge Planning Board public recommendation record",
+          "href": "https://www.cambridgema.gov/-/media/files/cdd/zoningdevel/amendments/2026/activeusecambridgest/signed_pbreport_cambridgestactiveusepetition.pdf#page=1"
+        },
+        {
+          "label": "NJ Professional Planners Law, §§45:14A-1 and 45:14A-2",
+          "href": "https://www.njconsumeraffairs.gov/Statutes/professional-planners-law.pdf#page=3"
+        },
+        {
+          "label": "NJ Professional Planners Law, §§45:14A-11 and 45:14A-12",
+          "href": "https://www.njconsumeraffairs.gov/Statutes/professional-planners-law.pdf#page=10"
+        }
+      ],
+      "requiresPlugin": "thirtyDay"
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "A month of survey and planning work samples",
+    "summary": "Use anonymous public readings and the supplied synthetic records. Each artifact answers a separate job question.",
+    "tracks": [
+      {
+        "id": "portfolio-0",
+        "title": "Survey Researchers",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 · Specify a survey question",
+            "deliverable": "Read the 2025 ACS paper questionnaire page 1, Start Here. Compare its residence instructions with a synthetic prompt that asks who is ‘around here’. Rewrite the prompt with a named unit and a 30-day period. Pass if the new instructions let a reviewer identify which people count."
+          },
+          {
+            "weekLabel": "Week 2 · Test a questionnaire path",
+            "deliverable": "Read Census Appendix A2, Cognitive Interviews. Synthetic Q1 asks Day or Evening. Day routes to Q2 with East/West choices. Evening routes to Q3 with Earlier/Later choices. Write both expected paths and one neutral probe about Q1. Pass if the paths and a pretest criterion for revision are independently checkable."
+          },
+          {
+            "weekLabel": "Week 3 · Audit a disclosure",
+            "deliverable": "Read AAPOR Disclosure Standards, information on instruments, dates and sample. Given a result from 50 valid choices among 70 synthetic invitations, prepare a methods disclosure with numerator, denominator, a recorded month of May and unknown recruitment mode. Pass with known and absent items visible separately."
+          },
+          {
+            "weekLabel": "Week 4 · Compare outreach records",
+            "deliverable": "Use Massachusetts SPR Bus Network Redesign’s public feedback description. A March 5 synthetic intercept has 20 records and a March 12 QR survey has 30 submissions. Pass with both dates, distinct counts and an overlap question in place of a combined count of unique people."
+          }
+        ]
+      },
+      {
+        "id": "portfolio-1",
+        "title": "Urban and Regional Planners",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 · Write an alternatives scope",
+            "deliverable": "Use Massachusetts SPR, Bus Network Redesign task and network-level accessibility objectives. Synthetic Option U adds one stop and Option V keeps stop count fixed while improving two crossings. Deliver a comparison with one observable access measure and one unanswered cost question per option."
+          },
+          {
+            "weekLabel": "Week 2 · Trace a public decision",
+            "deliverable": "Use Cambridge Planning Board Information, Amendments to the Zoning Ordinance. Outline hearing, Planning Board recommendation and City Council adoption. Pass if the deliverable names both bodies and distinguishes comments or recommendation from the final legal act."
+          },
+          {
+            "weekLabel": "Week 3 · Read an actual board record",
+            "deliverable": "Use Cambridge Planning Board public recommendation record page 1, Recommendation. Annotate whether the board took a positive or negative position or provided comments. Pass if you preserve how the document labels its position and distinguish those comments from a final adopted amendment."
+          },
+          {
+            "weekLabel": "Week 4 · Build a signature routing note",
+            "deliverable": "Use this paper case. A New Jersey firm’s licensed Professional Planner is in responsible charge of a regulated master-plan report to a public authority. Under §§45:14A-2 and -12, that planner signs and seals the covered report. The survey researcher prepares a methods attachment, and the planning board makes the adoption decision. Draw a responsibility chart for preparation, professional submission and adoption. Pass when the three roles are distinct and AICP is shown as optional certification."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,536 @@
+{
+  "pairId": "construction-laborers-vs-pipelayers",
+  "locale": "en",
+  "title": "Construction Laborers vs. Pipelayers: Which Construction Role Fits You?",
+  "shortTitle": "Construction Laborers vs. Pipelayers",
+  "description": "Compare construction laborers and pipelayers by work, pay, entry routes and conditions, then try a paper-only exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A building crew needs materials moved and another craft worker assisted; a pipe crew needs pipe sections positioned and joined for a drainage line. A construction laborer performs physical work across assigned construction tasks, including handling materials and assisting trades. A pipelayer concentrates on pipe systems such as storm sewers, drains and water mains, including positioning pipe and connecting or sealing joints. Choose the broader role if varied physical assignments appeal to you; explore pipelaying if you want to work with pipe systems and their connections. Both can involve demanding outdoor conditions, and the employer determines the actual assignment and authority.",
+    "roleA": {
+      "badgeTitle": "Construction Laborers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Construction laborer; construction worker",
+      "keywords": "physical construction work, material handling, craft support"
+    },
+    "roleB": {
+      "badgeTitle": "Pipelayers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Pipelayer; pipe layer",
+      "keywords": "pipe positioning, connections, drainage"
+    },
+    "interviewBoundaryTitle": "Ask what the advertised job actually includes",
+    "interviewBoundaryQuestions": [
+      "For the laborer opening, which materials and craft workers would I work with, and how do assignments change across the project?",
+      "For the pipelayer opening, which pipe systems and connection tasks would I learn, and who resolves a discrepancy in project information?"
+    ],
+    "riasecBoundaryNote": "The Holland labels summarize interests, not demonstrated skill, physical capacity, safety clearance or a hiring decision. Two people can share an interest pattern and prefer different work conditions."
+  },
+  "topology": {
+    "title": "How the two jobs meet on a project",
+    "summary": "These paths describe occupational work and handoffs, not field instructions. Actual assignments, supervision and approval authority are set by the employer and project.",
+    "ariaLabel": "Three stages each for construction laborer and pipelayer work",
+    "leftZoneTitle": "Construction laborer",
+    "leftSteps": [
+      {
+        "title": "Receive the assignment",
+        "detail": "Understand the crew, work area and materials involved. Construction laborers perform physical work at construction sites and can assist craft workers across different tasks."
+      },
+      {
+        "title": "Carry out physical support work",
+        "detail": "Depending on the assignment, work can include loading, unloading or distributing building materials, preparing a site and assisting a carpenter, plasterer or mason. The physical tasks are part of the job, not merely preparation for a paper handoff."
+      },
+      {
+        "title": "Communicate the result",
+        "detail": "Tell the lead what was completed and report a missing material or unclear instruction. A worker can identify a discrepancy without approving a substitution or changing the project design."
+      }
+    ],
+    "centerZoneTitle": "A shared construction project",
+    "upperBridge": {
+      "title": "Materials and location",
+      "line1": "The work assignment identifies a crew, material and location.",
+      "line2": "The receiving crew needs those identifiers to understand the handoff."
+    },
+    "lowerBridge": {
+      "title": "Information and authority",
+      "line1": "A worker can report what they observed or what a record says.",
+      "line2": "The designated people decide changes and acceptance."
+    },
+    "rightZoneTitle": "Pipelayer",
+    "rightSteps": [
+      {
+        "title": "Understand the pipe assignment",
+        "detail": "Identify the pipe system and assigned work. Pipelayers work on storm or sanitary sewers, drains and water mains; the system and scope depend on the project."
+      },
+      {
+        "title": "Position and connect pipe",
+        "detail": "The occupation includes aligning and positioning pipe and connecting or sealing joints. O*NET also lists checking slopes and laying out routes with supervisors. These are descriptions of trained field work, not instructions for the paper exercises."
+      },
+      {
+        "title": "Communicate an exception",
+        "detail": "Identify the affected segment and unresolved information for the designated lead. Reporting a discrepancy does not itself approve a design change, substitute a component or accept a completed project."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before choosing a title",
+    "summary": "Four rows appear first. Expand four more for entry routes, authority, movement between jobs and project cycles.",
+    "roleAColumn": "Construction laborer",
+    "roleBColumn": "Pipelayer",
+    "expandButtonLabel": "Show 4 more: entry, authority, movement and project cycles",
+    "collapseButtonLabel": "Hide entry, authority, movement and project cycles",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Work and deliverable",
+        "roleA": "Physical construction support may include moving and distributing materials, preparing work areas and helping craft workers. The deliverable depends on the assigned crew and task.",
+        "roleB": "Pipe-system work includes positioning and aligning pipe and connecting or sealing joints. The assignment may concern a drainage, sewer or water line rather than broad support across several trades.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Depending on the assignment, laborers work with building materials and hand or power tools. O*NET lists tools and equipment as part of the occupation; the actual employer determines which a worker uses and how they are trained.",
+        "roleB": "Pipe, fittings and joint materials are central. O*NET lists instruments such as levels or lasers in some tasks, and cement, glue or welding equipment for connections. The task and training determine the equipment involved.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Environment and deal-breakers",
+        "roleA": "Physical labor, outdoor exposure, noise and changing locations can be part of construction work. A role may be a poor fit if the actual physical demands, travel or schedule do not fit your circumstances.",
+        "roleB": "Pipe crews can work outdoors with heavy materials and face trench hazards. Ask how the employer trains and supervises workers and how concerns are reported. Interest in pipe work does not remove the physical demands.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and settings",
+        "roleA": "Building, civil and specialty contractors can use laborers to support construction and craft workers. One opening’s task mix should not be assumed for every contractor.",
+        "roleB": "Civil, utility and pipeline contractors can employ pipe crews. Their work may involve drainage, water or sewer systems according to the employer’s projects.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and entry",
+        "roleA": "A four-year degree is not the only route. Compare direct entry and paid training by eligibility, expected hours, supervision and the physical tasks assigned to a new hire.",
+        "roleB": "Look for an entry route that explains how a beginner learns pipe-system tasks under supervision. A job title alone does not guarantee a specific training sequence.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Responsibility and approval",
+        "roleA": "A laborer performs assigned work and can report a material or instruction issue to the lead. Project changes and acceptance remain with the people assigned those responsibilities.",
+        "roleB": "A pipelayer performs assigned pipe work and can communicate a discrepancy. The title does not automatically confer design approval or authority to accept a completed installation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "movement",
+        "dimension": "Moving between roles",
+        "roleA": "Material-handling experience and crew communication can provide a starting point for applying to a pipe crew. The new employer still determines training and assignments.",
+        "roleB": "Experience working with pipe systems may be useful on a broader construction crew, but another trade or employer can have different tasks and expectations.",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycles",
+        "dimension": "Projects and work continuity",
+        "roleA": "Ask whether the offer identifies the next assignment, expected hours and travel when the present project ends.",
+        "roleB": "Ask about the current pipe project’s expected duration and how the contractor handles transfers or gaps between assignments.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A drainage handoff with two separate questions",
+    "summary": "This is a simulated paper exchange using fields named in Minnesota DOT’s culvert inspector guide: item, length, location and crew. It is not a field procedure or a substitute for the actual project’s rules.",
+    "triggerLabel": "Scenario: ",
+    "triggerBody": "A simulated materials request lists five pipe sections at 12 feet each for location D1. A receiving record accounts for four sections. A separate project note records 48 feet for D1, while the request totals 60 feet. The packet does not explain whether another delivery is expected or whether the records cover the same work.",
+    "triggerCaveat": "The quantities, people and approval sequence are created for this paper scenario. They do not establish a real project’s acceptance criteria or give a worker authority over construction.",
+    "rows": [
+      {
+        "stage": "Material count",
+        "roleLabel": "Construction laborer",
+        "tone": "roleA",
+        "verifiedFacts": "Five sections are requested and four are recorded as received, leaving a one-section difference in these two records.",
+        "openGaps": "The records do not establish why the fifth section is absent or whether a later delivery is expected.",
+        "actionAndApproval": "Prepare a materials note for the designated crew lead. Do not label the item lost or approve a replacement. A reviewer checks the draft; a returned draft must be corrected and reviewed again."
+      },
+      {
+        "stage": "Length and location",
+        "roleLabel": "Pipelayer",
+        "tone": "roleB",
+        "verifiedFacts": "The request totals 60 feet, while the project note records 48 feet at D1. The difference is 12 feet on paper.",
+        "openGaps": "The packet does not prove the two documents measure the same scope or whether 48 feet is an accepted project quantity.",
+        "actionAndApproval": "Identify D1 and both recorded amounts in a query to the designated lead. Do not approve a change or call the work complete. The designated reviewer examines the draft query."
+      },
+      {
+        "stage": "Review and distribution",
+        "roleLabel": "Reviewer and coordinator",
+        "tone": "neutral",
+        "verifiedFacts": "In this simulation, a reviewer examines the proposed note before a coordinator considers its distribution.",
+        "openGaps": "Neither a favorable review nor a numerical reconciliation proves that the underlying project issue has been resolved.",
+        "actionAndApproval": "If the reviewer returns the note, the author corrects it and obtains re-review. After reviewer approval, the coordinator separately decides whether to send it. Only the person authorized in the real project may resolve the underlying issue."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When is the simulated handoff ready to send?",
+    "recoveryAcceptanceCriteria": "The note must identify its source records, quantities, location and unresolved question. Any returned draft is corrected and reviewed again. Once the reviewer approves the draft, the coordinator makes a separate decision on sending it; the scenario does not assume that decision will be approval.",
+    "defenseLayerNote": "A document ready for distribution is not the same thing as a completed or accepted pipe installation. The actual project’s authorized personnel determine its field and acceptance decisions."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry and contractor licensing",
+    "summary": "National distributions help frame a comparison. A real offer depends on the local employer, hours, benefits, training costs and the work actually assigned.",
+    "salaryHeading": "Read the 2025 national figures with their limits",
+    "salaryBody": "The wage distributions overlap: the construction laborer 75th percentile exceeds the pipelayer median. O*NET reports BLS 2025 national annual 10th, 25th, 50th, 75th and 90th percentiles of $35,090, $38,620, $47,120, $59,740 and $78,090 for construction laborers. For pipelayers the corresponding figures are $37,730, $43,980, $49,000, $61,400 and $80,170. These are separate occupational groups, the same national market and year, and the same annual unit. Their median difference is $1,880; subtracting the two medians describes those estimates, not the raise a particular worker would receive by changing jobs. OEWS covers wage-and-salary employees and excludes overtime premium pay and benefits; percentiles are not job grades.\n\nAn offer may include an hourly base, overtime, travel allowances and benefits, depending on its written terms. Registered apprenticeship combines paid work and instruction under a program; its actual entry conditions, wage progression, expenses and schedule need to be checked. Direct employment may have a different training arrangement. A four-year degree is not the only route into either occupation. To compare the first five years, model paid hours and stated training costs for each route, then show your assumptions about raises, gaps and continued employment separately. None of those assumptions is a guaranteed outcome.\n\nFor offers in the same city and at a comparable starting level, calculate base pay using the same realistic number of paid hours. Then list any overtime, travel reimbursement, insurance, retirement contributions, fees and commuting costs separately. Ask whether time between projects is paid and whether the employer has a documented progression. The highest hourly rate need not produce the highest weekly base if it comes with fewer paid hours; the national annual figures are not a promise of full-year work.",
+    "certs": [
+      {
+        "name": "California C-34 Pipeline Contractor",
+        "officialScope": "California’s C-34 classification describes a contractor classification for pipeline work within the state’s defined scope.",
+        "workplaceBoundary": "The contractor classification applies to the business and its licensed contracting scope. It is not a claim that each employee on a pipe crew personally needs a C-34 license.",
+        "verificationTips": "Read the Contractors State License Board classification and verify the business license for the proposed work. Do not infer another state’s rules from California.",
+        "officialLinks": [
+          {
+            "label": "California CSLB: C-34 Pipeline Contractor",
+            "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/C-34_-_Pipeline_Contractor.aspx"
+          }
+        ]
+      },
+      {
+        "name": "Oregon Construction Contractors Board licensing",
+        "officialScope": "Oregon CCB guidance addresses licensing for construction contractors and the scope of the business’s work.",
+        "workplaceBoundary": "A contractor-business requirement does not automatically make the same credential an individual occupational license for every laborer or pipelayer.",
+        "verificationTips": "Check the CCB’s current guidance, the employer’s business record and the actual work. A business registration and a worker’s training record answer different questions.",
+        "officialLinks": [
+          {
+            "label": "Oregon CCB licensing",
+            "href": "https://www.oregon.gov/ccb/licensing/pages/default.aspx"
+          }
+        ]
+      },
+      {
+        "name": "Registered apprenticeship",
+        "officialScope": "Registered apprenticeship is a structured training route combining paid employment and instruction under a program’s standards.",
+        "workplaceBoundary": "Admission or completion is not the same as a contractor’s business license, project design approval or acceptance of a pipe installation.",
+        "verificationTips": "Read the specific program’s occupation, eligibility, pay progression, related instruction and costs. Ask which work a new apprentice is assigned.",
+        "officialLinks": [
+          {
+            "label": "U.S. Department of Labor: apprenticeship",
+            "href": "https://www.apprenticeship.gov/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Three questions before accepting an offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Hours",
+        "question": "What paid hours are expected on this project, and what happens when the assignment ends?"
+      },
+      {
+        "label": "Learning",
+        "question": "What will a new worker learn during the first months, who supervises that learning, and how is progress reviewed?"
+      },
+      {
+        "label": "Costs",
+        "question": "Which travel, training and other costs does the employer pay, and which remain the worker’s responsibility?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate your skills from your work conditions",
+    "summary": "Use these two lists independently. A task can interest you even if a particular employer’s schedule or location does not fit. Neither list produces a hiring score.",
+    "skillsHeading": "Skills and tasks to explore",
+    "skillsOptions": [
+      {
+        "id": "assignments",
+        "track": "roleA",
+        "label": "Follow changing assignments",
+        "summary": "Consider whether you enjoy tracking which crew needs which support as a project changes.",
+        "interviewQuestions": [
+          "How are daily assignments explained to new laborers, and who answers questions when two crews need help?"
+        ]
+      },
+      {
+        "id": "materials",
+        "track": "roleA",
+        "label": "Notice a materials difference",
+        "summary": "A clear report separates the number in a request from the number in a receipt and leaves the cause open.",
+        "interviewQuestions": [
+          "Who receives a report when a delivery record does not match the request?"
+        ]
+      },
+      {
+        "id": "pipe-documents",
+        "track": "roleB",
+        "label": "Follow pipe information",
+        "summary": "Look for the item, location and length in a paper record, and identify which details are missing.",
+        "interviewQuestions": [
+          "What project information does a new pipe-crew member learn to read, and who teaches it?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleB",
+        "label": "Communicate an exception",
+        "summary": "Practice describing a discrepancy without deciding a design change or claiming that work is complete.",
+        "interviewQuestions": [
+          "Who resolves a question about conflicting pipe information on this crew?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify separately",
+    "conditionsOptions": [
+      {
+        "id": "physical",
+        "label": "Physical demands",
+        "summary": "Ask for the actual physical requirements and support for this opening instead of assuming every job has identical demands.",
+        "interviewQuestions": [
+          "Which physical tasks are included in the position, and how are new workers trained?"
+        ]
+      },
+      {
+        "id": "weather",
+        "label": "Outdoor conditions",
+        "summary": "Check how weather and site location affect the work, the schedule and paid time.",
+        "interviewQuestions": [
+          "How are weather-related schedule changes communicated, and are affected hours paid?"
+        ]
+      },
+      {
+        "id": "travel",
+        "label": "Travel and continuity",
+        "summary": "Project location and gaps between assignments can change the value of an hourly offer.",
+        "interviewQuestions": [
+          "Where are the next projects, which travel expenses are covered and what happens after this assignment?"
+        ]
+      },
+      {
+        "id": "safety",
+        "label": "Safety communication",
+        "summary": "Know how a new worker can raise a concern and who has responsibility for responding.",
+        "interviewQuestions": [
+          "How does a new worker report a safety concern to the crew, and who follows up?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would a new hire be assigned during the first month?",
+      "Who provides supervision, answers questions and gives feedback?"
+    ],
+    "crossTrackNote": "A preference for pipe records or broader crew support does not answer whether the travel, schedule or physical conditions in an offer fit your circumstances.",
+    "offlinePrintHint": "Print or copy the questions you want to take to an interview. Add the employer’s answers alongside the written offer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: a culvert record",
+    "summary": "Choose one track and use the complete simulated packet below. Minnesota DOT’s public culvert inspector guide names pipe size, type and length and lists daily record fields including item, location and crew. The inspector guide supplies document fields, not occupational inspection authority. Paper only; no field or equipment activity.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Minnesota DOT: Culvert Pipe Installation",
+        "href": "https://www.dot.state.mn.us/inspectorsjobguide/culvert-pipe.html",
+        "note": "See the pipe size, type and length checks and the daily-record list. The quantities below are simulated, not figures from the guide."
+      }
+    ],
+    "factSummaryHeading": "Simulated packet: ",
+    "factSummarySegments": [
+      {
+        "text": "A materials request for location D1 lists five pipe sections, each 12 feet long. A receiving record lists four sections. A separate D1 note records 48 feet. The packet does not say why the records differ or whether the note covers the same scope as the request."
+      },
+      {
+        "text": "Review rule for this exercise: a reviewer examines each draft. If returned, the author corrects it and obtains re-review. After reviewer approval, a coordinator makes a separate decision on whether it may be sent.",
+        "tone": "strong"
+      }
+    ],
+    "taskA": {
+      "title": "Track A: materials handoff",
+      "instruction": "Write a short note to the crew lead comparing requested and received sections. Calculate the missing paper count, state what the records do not establish, and describe the sequence for a returned draft and a reviewed draft."
+    },
+    "taskB": {
+      "title": "Track B: pipe-length handoff",
+      "instruction": "Write a short note about D1. Calculate the requested total length and compare it with the separate note. Explain what remains unknown and describe the sequence for a returned draft and a reviewed draft."
+    },
+    "rubricTitle": "Check your selected track",
+    "rubricPassRule": "Pass both shared checks and both checks for the one track selected. A returned draft needs re-review. Reviewer approval is followed by a separate coordinator decision; it does not itself authorize sending.",
+    "rubricItems": [
+      "Common: State that the reason for the difference and whether the records cover the same scope are unknown.",
+      "Common: Correct and resubmit a returned draft; after reviewer approval, obtain the coordinator’s separate decision before sending.",
+      "Track A: Calculate 5 requested minus 4 recorded as received equals 1 section.",
+      "Track A: Address a materials question to the crew lead without asserting loss or approving a substitute.",
+      "Track B: Calculate 5 × 12 = 60 feet requested and compare it with the separate 48-foot note.",
+      "Track B: Identify D1 and the 12-foot paper difference without declaring an accepted or completed pipe run."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "To the crew lead: the D1 request lists five sections and the receiving record lists four, a difference of one section. I would ask whether another delivery or another explanation exists; the packet establishes neither the reason nor whether the records cover the same scope. I would not call the section lost or approve a substitute. If the reviewer returned this draft, I would correct it and obtain re-review. After approval, the coordinator must separately decide whether it may be sent.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "For D1, the request totals 5 × 12 = 60 feet. The separate note records 48 feet, a 12-foot difference on paper. The packet does not establish why the numbers differ or whether both documents cover the same scope. I would identify the two records in a question to the lead, without calling the run complete or accepted. A returned draft goes back for re-review; after reviewer approval, the coordinator separately decides whether to send it."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Each tool serves a different point in your decision. Choose the one that answers your current question; you do not need to take both assessments in sequence.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Explore your interests",
+        "description": "Use the Holland career interest test if you have not yet chosen a direction and want to consider activities that appeal to you.",
+        "purposeHint": "Identify activities worth exploring.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Consider work style and conditions",
+        "description": "Use the career test when your question concerns work activities, work style or the conditions you want to investigate.",
+        "purposeHint": "Reflect on how you prefer to work.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two careers",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put two other occupations side by side if a new job title belongs on your shortlist.",
+        "purposeHint": "Compare a different pair.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Worksheet",
+        "tone": "accent",
+        "title": "Record an interview action",
+        "description": "Capture the questions you want to ask and the next action you want to take with an employer or training program.",
+        "purposeHint": "Turn exploration into a concrete next step.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Construction laborers",
+        "href": "/en/career/jobs/construction-laborers"
+      },
+      {
+        "label": "Pipelayers",
+        "href": "/en/career/jobs/pipelayers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between these careers?",
+      "answer": "Construction laborers support a range of assigned construction activities; pipelayers focus on work involving pipe systems. The job description and employer determine the precise tasks. On a shared drainage project, one person’s assignment may concern materials for several crews while another’s concerns a particular pipe run; neither title alone grants design approval."
+    },
+    {
+      "id": "transition",
+      "question": "Can construction laborer experience lead to pipelaying?",
+      "answer": "Yes, it can provide useful context for applying to a pipe crew. Experience communicating with a lead and accounting for materials can transfer, but the new employer still needs to explain the specific pipe systems, training and supervised work in the opening. Ask for examples of what a beginner learns and how progress is assessed."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare pay and advancement in two offers?",
+      "answer": "Compare the written base rate and realistic paid hours first, then list overtime terms, travel allowances, benefits and worker-paid costs separately. An employer may use responsibilities, training or qualifications in its grading or bonus decisions; ask for the actual progression rather than assuming a credential causes a particular income ceiling. Check whether the position provides access to core crew or pipe-system work, instead of leaving a new hire indefinitely on repetitive tasks with no stated learning path. For same-city, same-level offers, calculate each base on equal hours and account for commuting and training costs before judging the package."
+    },
+    {
+      "id": "license",
+      "question": "Does every pipelayer need a contractor license?",
+      "answer": "No. A contractor’s business license and an individual employee’s qualifications are different questions. California’s C-34 classification and Oregon CCB rules address contractor scope or business licensing. Verify the business, location and actual work instead of assuming each crew member must personally hold the contractor credential."
+    },
+    {
+      "id": "education",
+      "question": "Do I need a four-year degree?",
+      "answer": "A four-year degree is not the only entry route for either occupation. Compare direct employment and registered apprenticeship by eligibility, expected paid hours, instruction, supervision and fees. Make a five-year estimate only with explicit assumptions about hours, wage changes and employment continuity; neither route guarantees a particular outcome."
+    },
+    {
+      "id": "conditions",
+      "question": "Which role is more physically demanding?",
+      "answer": "Neither title alone establishes the demands of a specific opening. Both can involve challenging construction conditions, and pipe work can be associated with trench hazards. Compare the actual tasks, outdoor exposure, travel, training and employer support described for each job rather than relying on the title."
+    },
+    {
+      "id": "automation",
+      "question": "Can software or AI replace these jobs in 2026?",
+      "answer": "A spreadsheet can help sort material counts or flag differences between paper records, while a person must check the source, scope and context. A generated note does not establish field conditions, approve a design change or accept completed work. Those decisions remain with people assigned responsibility under the real project’s procedures."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupational tasks and national wages",
+      "links": [
+        {
+          "label": "O*NET: Construction Laborers tasks",
+          "href": "https://www.onetonline.org/link/summary/47-2061.00",
+          "note": "Occupational task description; a particular employer’s assignment may differ."
+        },
+        {
+          "label": "O*NET: Pipelayers tasks",
+          "href": "https://www.onetonline.org/link/summary/47-2151.00",
+          "note": "Occupational task description for the pipelayer group."
+        },
+        {
+          "label": "O*NET: 2025 national wages for Construction Laborers",
+          "href": "https://www.onetonline.org/link/localwages/47-2061.00",
+          "note": "National BLS annual wage distribution, 10th through 90th percentiles."
+        },
+        {
+          "label": "O*NET: 2025 national wages for Pipelayers",
+          "href": "https://www.onetonline.org/link/localwages/47-2151.00",
+          "note": "National BLS annual wage distribution, 10th through 90th percentiles."
+        }
+      ]
+    },
+    {
+      "id": "documents-safety-training",
+      "title": "Public document, training and safety context",
+      "links": [
+        {
+          "label": "Minnesota DOT: Culvert Pipe Installation",
+          "href": "https://www.dot.state.mn.us/inspectorsjobguide/culvert-pipe.html",
+          "note": "Inspector guide: pipe characteristics and listed daily-record fields. The page’s practice figures are simulated."
+        },
+        {
+          "label": "OSHA: construction industry",
+          "href": "https://www.osha.gov/construction",
+          "note": "Construction hazard and safety resources."
+        },
+        {
+          "label": "U.S. Department of Labor: apprenticeship",
+          "href": "https://www.apprenticeship.gov/",
+          "note": "Registered apprenticeship information; verify the individual program."
+        }
+      ]
+    },
+    {
+      "id": "licensing",
+      "title": "State contractor licensing examples",
+      "links": [
+        {
+          "label": "California CSLB: C-34 Pipeline Contractor",
+          "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/C-34_-_Pipeline_Contractor.aspx",
+          "note": "California contractor classification and scope."
+        },
+        {
+          "label": "Oregon CCB: licensing",
+          "href": "https://www.oregon.gov/ccb/licensing/pages/default.aspx",
+          "note": "Oregon contractor-business licensing guidance."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "pairId": "derrick-operators-oil-and-gas-vs-first-line-supervisors-of-construction-trades-and-extraction-workers",
+  "locale": "en",
+  "title": "Derrick Operator vs. Construction and Extraction Supervisor: Which Work Fits You?",
+  "shortTitle": "Derrick Operator vs. Construction Supervisor",
+  "description": "Compare oil and gas derrick work with construction and extraction supervision, including duties, pay, working conditions, and a paper-only exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A drilling crew needs information about the mud system and the well it is working on. A construction or extraction supervisor needs to coordinate people, equipment, and information across an assignment. A derrick operator's work is tied to drilling equipment and fluid; the broader supervisor occupation centers on directing and coordinating workers. Some derrick operators also supervise or train crew members, so a job title alone does not settle the boundary.",
+    "roleA": {
+      "badgeTitle": "Derrick operator, oil and gas",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Look for the duties of a derrick operator in oil and gas, rather than assuming every job with a similar equipment title has the same assignment.",
+      "keywords": "Derrick · drilling mud · mud pump · drill pipe"
+    },
+    "roleB": {
+      "badgeTitle": "First-line supervisor, construction and extraction",
+      "riasecLabel": "Holland ECR",
+      "aliases": "A vacancy may use a supervisor or foreman title. Read its trade, industry, crew, and actual responsibilities before comparing it with the broad occupational category.",
+      "keywords": "Crew coordination · specifications · work assignments · handoff"
+    },
+    "interviewBoundaryTitle": "Two questions that separate the work",
+    "interviewBoundaryQuestions": [
+      "For the derrick position: what responsibility would I have for the mud system and mud reports, and who receives an unresolved equipment concern?",
+      "For the supervisory position: which crew and contractors would I coordinate, and which decisions would remain with the site manager or operator?"
+    ],
+    "riasecBoundaryNote": "Holland labels describe interests associated with the occupations in FermatMind's career data. Interests do not establish equipment skills, supervisory experience, physical readiness, or eligibility for a particular job."
+  },
+  "topology": {
+    "title": "One worksite, different immediate outputs",
+    "summary": "The diagram compares occupational tasks. A construction and extraction supervisor is a broad statistical occupation; the example does not assert that every oil rig uses this title or division of responsibility.",
+    "ariaLabel": "Three stages for derrick work and three stages for supervision, connected by records and review.",
+    "leftZoneTitle": "Derrick operator",
+    "leftSteps": [
+      {
+        "title": "Receive the assignment",
+        "detail": "Identify the well, the equipment and crew involved, and the information supplied for the assigned work. A job description should explain how a new worker learns the particular rig and its procedures."
+      },
+      {
+        "title": "Work with the mud system",
+        "detail": "O*NET describes work involving mud pumps, drilling fluid, and drill pipe. The operator's actual duties depend on the rig, employer, training, and assigned responsibility."
+      },
+      {
+        "title": "Pass on information",
+        "detail": "A mud report or equipment concern needs to reach the designated recipient. A missing report remains a missing report; a handoff cannot manufacture its contents."
+      }
+    ],
+    "centerZoneTitle": "Shared information",
+    "upperBridge": {
+      "title": "The same well and assignment",
+      "line1": "The crew needs to know which well and work package the record describes.",
+      "line2": "A record for one well must not be silently applied to another."
+    },
+    "lowerBridge": {
+      "title": "Review and authority",
+      "line1": "The recipient can identify gaps and route questions to the responsible people.",
+      "line2": "An internal document review does not create a state permit or authorize field work."
+    },
+    "rightZoneTitle": "Construction and extraction supervisor",
+    "rightSteps": [
+      {
+        "title": "Understand the work",
+        "detail": "The occupational profile includes reading specifications, checking progress, and understanding what personnel and materials the assignment needs."
+      },
+      {
+        "title": "Coordinate people",
+        "detail": "The supervisor occupation includes assigning and scheduling workers and coordinating with other activities. Actual authority depends on the employer and the project."
+      },
+      {
+        "title": "Resolve or route gaps",
+        "detail": "A supervisor can identify a missing document and direct the question to the responsible person. A title alone does not establish authority to approve a permit or decide that equipment is ready."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences that affect your choice",
+    "summary": "The first four rows cover the immediate work and its costs. Expand four more for responsibility, entry, employers, and progression.",
+    "roleAColumn": "Derrick operator, oil and gas",
+    "roleBColumn": "Construction and extraction supervisor",
+    "expandButtonLabel": "Show 4 more dimensions",
+    "collapseButtonLabel": "Hide responsibility, entry, employers, and progression",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Immediate output",
+        "roleA": "The role contributes to drilling through work with the derrick and drilling fluid system. O*NET also lists preparing mud reports. The valuable output is tied to the actual well and the information the receiving crew needs.",
+        "roleB": "The broad occupation organizes work by assigning people, coordinating activities, and checking progress against specifications. A useful output is a clear assignment and a record of questions that need a decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "Derricks, mud pumps, drilling fluid, mud tanks, and drill pipe are directly connected to the occupation. Their configuration and the operator's permitted tasks depend on the rig and employer.",
+        "roleB": "Specifications, drawings, schedules, equipment information, and crew records help the supervisor coordinate work. A supervisor on a construction project may use a different tool set from one coordinating extraction work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "Environment and the real cost",
+        "roleA": "The occupation involves physical work around large equipment and may include climbing, lifting, outdoor conditions, and schedules away from home. The consequences of an unsuitable schedule or physical environment matter alongside the advertised pay.",
+        "roleB": "A first-line supervisor may spend time on a construction or extraction site and must deal with interruptions, conflicting priorities, and the burden of communicating decisions to a crew. The emotional cost can include difficult conversations as well as exposure to site conditions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "Information the next person needs",
+        "roleA": "A well-specific handoff identifies the well and the information actually available about the mud system. If a mud report is missing, saying so is more useful than assuming it contains a normal result.",
+        "roleB": "A coordinating handoff identifies the work, responsible teams, and unresolved records. It distinguishes a missing document from a state decision and directs the question to the person who can supply or verify the answer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Responsibility and approval",
+        "roleA": "O*NET includes supervising crew members and helping train them among derrick operator tasks. That does not mean every derrick operator has the same formal authority over a project or a state filing.",
+        "roleB": "The supervisor occupation includes assigning and coordinating workers, but the title does not automatically confer authority to sign a permit application, approve drilling, or decide another employer's responsibilities.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and learning",
+        "roleA": "O*NET places derrick operators in Job Zone 1–2, very little to some preparation needed. That broad classification describes a range; an actual rig can require supervised, equipment-specific training and prior experience. It does not grant permission for hazardous work. O*NET’s general Zone 1–2 description usually mentions a high school diploma or GED but notes exceptions; its occupational education survey includes responses below high school. These are different evidence levels, not a universal hiring requirement.",
+        "roleB": "O*NET places the broad construction and extraction supervisor occupation in Job Zone 3, medium preparation needed, associated with vocational preparation, related experience or on-the-job training. Actual vacancies set their own trade and leadership prerequisites; Zone 3 is not a license or a guaranteed path.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and industry",
+        "roleA": "The occupation is specific to oil and gas drilling. A local search should distinguish the actual drilling assignment, travel location, contractor, and length of work from a generic equipment operator posting. Drilling is organized around wells and contractor projects; a particular rotation may continue, move or end as assignments change. Ask whether pay and travel continue between assignments rather than assuming year-round hours.",
+        "roleB": "The occupational category covers first-line supervisors in construction trades and extraction. A building contractor's vacancy and an extraction site's vacancy can have different equipment, schedules, and qualification requirements. Building construction, infrastructure and extraction involve different project schedules and employers; a transition can change crew size, work setting and continuity. Compare the actual backlog and promised employment period, not a national average as a local forecast.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Transfer and career direction",
+        "roleA": "Derrick work can provide relevant exposure to a crew and drilling equipment, but it does not automatically establish that someone meets a particular supervisor vacancy's experience or management requirements. Compare a move to supervision with the destination employer’s accepted experience and whether leadership training is paid.",
+        "roleB": "Supervisory experience may transfer as a way of coordinating people, but familiarity with construction supervision does not by itself qualify a person to operate a drilling system or take responsibility for a particular rig. A construction supervisor moving to extraction should confirm sector-specific requirements and the support provided for unfamiliar equipment and crews.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A missing mud report and an incomplete work packet",
+    "summary": "This simulated internal handoff uses a well-permit application as a document reference. It describes no field operation and does not determine whether drilling may begin or resume.",
+    "triggerLabel": "Scenario: ",
+    "triggerBody": "A draft packet identifies well 7 as horizontal and lists a new-drill purpose. A mud report is mentioned but is not in the packet. The packet does not establish whether the state has approved the permit. A draft handoff mentions the well but omits both missing items.",
+    "triggerCaveat": "The well number, packet, people, and review route are simulated. The W-1 form supplies field names; it supplies no facts about this simulated well or its approval status.",
+    "rows": [
+      {
+        "stage": "1. Well-specific note",
+        "roleLabel": "Derrick operator",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated packet states well 7, horizontal profile, and new-drill purpose. The referenced mud report is absent.",
+        "openGaps": "The mud report's contents are unknown. The packet does not establish a state permit decision.",
+        "actionAndApproval": "A prepares a paper note identifying the well and the missing report, then passes it to B. A does not fill in report results or describe the well as approved."
+      },
+      {
+        "stage": "2. Coordination note",
+        "roleLabel": "Construction and extraction supervisor",
+        "tone": "roleB",
+        "verifiedFacts": "B receives A's note and can see that the packet lacks the mud report and a recorded state decision.",
+        "openGaps": "The identity of the team that can supply the report and the permit decision must be confirmed in the simulated routing. Neither can be inferred from the well profile.",
+        "actionAndApproval": "B adds the responsible-team question and both gaps to the internal draft, then sends it to the designated reviewer. B does not declare that a permit has been granted."
+      },
+      {
+        "stage": "3. Review and separate decision",
+        "roleLabel": "Reviewer and coordinator",
+        "tone": "neutral",
+        "verifiedFacts": "The reviewer receives the combined internal draft and can return it when a gap or routing detail is missing.",
+        "openGaps": "A returned draft is not approved. Reviewer approval and the coordinator's decision to send are separate steps.",
+        "actionAndApproval": "A and B correct a returned draft and resubmit it. After reviewer approval, an independent coordinator decides whether to send the internal record to the designated recordkeeper."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When is the paper handoff complete?",
+    "recoveryAcceptanceCriteria": "The internal record identifies well 7, its horizontal profile and new-drill purpose, keeps the mud report and state decision unknown, and identifies the team-routing question. A returned draft has been corrected and reviewed again. Only after reviewer approval does the separate coordinator decide whether the record may be sent. This closes a simulated document process, not a permit or field authorization.",
+    "defenseLayerNote": "A document can be complete for an internal handoff while still reporting unresolved facts. A state permit, an equipment assessment, and a decision about field work remain separate matters."
+  },
+  "payAndCerts": {
+    "title": "Compare pay and understand what a permit covers",
+    "summary": "National wage distributions offer context for a search. The actual offer, industry, schedule, and entry requirements determine whether a particular opportunity works for you.",
+    "salaryHeading": "Five points in each national distribution",
+    "salaryBody": "For May 2025, U.S. annual wage estimates presented by O*NET show derrick operators at $43,380, $49,880, $58,620, $71,610, and $81,800 at the 10th, 25th, 50th, 75th, and 90th percentiles. The corresponding figures for first-line supervisors of construction trades and extraction workers are $53,280, $63,400, $79,920, $101,460, and $128,260. The supervisor median is higher, but the distributions overlap: the derrick operator's 90th percentile is above the supervisor median. These are national occupational distributions, not matched workers or a promise about a particular offer. The supervisor category includes construction and extraction and is not an oil-rig supervisor wage series. These OEWS estimates cover wage and salary employees, not self-employed revenue, and represent straight-time gross pay; overtime premiums and benefits are excluded. Annualized estimates do not guarantee the same number of paid hours.\n\nA derrick job may quote an hourly rate, a scheduled rotation, overtime, travel and lodging terms; a supervisor offer may use hourly or salary pay with a different schedule and accountability. The specific contract determines which amounts are guaranteed. Ask whether training is paid and who covers travel, tools or courses. Experience on a rig and an employer's leadership training are possible routes to supervision, but neither a job title nor this broad wage category guarantees a supervisory opening.\n\nFor actual offers, compare guaranteed base pay and guaranteed hours first. Then list overtime premiums, shift differentials, conditional bonuses, benefits, travel or accommodation, and employee-paid training separately. A supervisor offer may carry responsibility for scheduling or managing a crew, but its pay grade and raise criteria are determined by the employer, not by this chart. Over several years, paid training, periods between assignments, commuting, and advancement can change accumulated earnings. Compare two offers in the same market and at comparable levels before deciding which has the better financial terms.",
+    "certs": [
+      {
+        "name": "Texas well permit application",
+        "officialScope": "The Railroad Commission of Texas Form W-1 is an application for a permit to drill, recomplete, or re-enter. Its first page asks for the operator, lease, well number, purpose, profile, and location.",
+        "workplaceBoundary": "This is a well-project application, not a personal derrick operator or supervisor license. A completed draft is not evidence that the state has granted a permit.",
+        "verificationTips": "Identify the well, the operator responsible for the application, the proposed work, and the current state decision. Ask the employer which person or department handles the actual filing.",
+        "officialLinks": [
+          {
+            "label": "Texas Railroad Commission: Form W-1",
+            "href": "https://www.rrc.texas.gov/media/4hphrgp4/form-w-1.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Pennsylvania oil and gas well applications",
+        "officialScope": "Pennsylvania DEP lists separate application materials for conventional wells, unconventional wells, and wells to be drilled in coal areas.",
+        "workplaceBoundary": "The listed well applications concern the project and operator. They are not a general personal license for either occupation, and the relevant application depends on the well and proposed work.",
+        "verificationTips": "Check the actual well type and current DEP application materials with the responsible operator before treating one form as the right document for a project.",
+        "officialLinks": [
+          {
+            "label": "Pennsylvania DEP: Oil and Gas Forms",
+            "href": "https://www.pa.gov/agencies/dep/programs-and-services/oil-and-gas/forms"
+          }
+        ]
+      },
+      {
+        "name": "Employer training and assignment",
+        "officialScope": "The occupational task descriptions identify different equipment, coordination, and reporting duties. They do not establish a single nationwide personal credential that qualifies someone for every assignment.",
+        "workplaceBoundary": "An employer's training record, a project permit, and a person's authority to perform a particular task answer different questions.",
+        "verificationTips": "Request the written job duties, prerequisites, paid training arrangements, and the identity of the person who assigns work. Verify any stated credential against the issuing authority before paying for it.",
+        "officialLinks": [
+          {
+            "label": "O*NET: Derrick Operators, Oil and Gas",
+            "href": "https://www.onetonline.org/link/summary/47-5011.00"
+          },
+          {
+            "label": "O*NET: First-Line Supervisors of Construction Trades and Extraction Workers",
+            "href": "https://www.onetonline.org/link/summary/47-1011.00"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the work you want from the conditions you can accept",
+    "summary": "Use these questions to prepare for conversations. Skills and working conditions are separate decisions, not a combined score or a test of job readiness.",
+    "skillsHeading": "Which work would you like to learn?",
+    "skillsOptions": [
+      {
+        "id": "mud-system",
+        "track": "roleA",
+        "label": "Understand drilling equipment and fluid",
+        "summary": "You want to learn how the mud system, the rig, and well-specific records relate to one another.",
+        "interviewQuestions": [
+          "What mud-system and reporting responsibilities are assigned to this position, and how are new workers trained?"
+        ]
+      },
+      {
+        "id": "crew",
+        "track": "roleB",
+        "label": "Coordinate a crew",
+        "summary": "You want to organize assignments, communicate across teams, and work through conflicting requirements.",
+        "interviewQuestions": [
+          "How many people and which activities would this supervisor coordinate, and which decisions belong to the site manager?"
+        ]
+      },
+      {
+        "id": "records",
+        "label": "Keep a handoff accurate",
+        "summary": "You are willing to identify the right well or work package, preserve unknowns, and ask the responsible person for missing information.",
+        "interviewQuestions": [
+          "How are a missing report and an unresolved work-package question handed over between shifts?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Which conditions can you accept?",
+    "conditionsOptions": [
+      {
+        "id": "physical",
+        "label": "Site and physical environment",
+        "summary": "Consider outdoor exposure, physical demands, equipment hazards, and the specific site's working conditions before comparing titles.",
+        "interviewQuestions": [
+          "What physical demands and site conditions apply to this exact assignment, and how are new workers supported?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Hours, travel, and time away",
+        "summary": "A longer commute, time away from home, or a schedule that disrupts sleep can change the value of an attractive hourly rate.",
+        "interviewQuestions": [
+          "What hours and travel are guaranteed, and who pays for transport or accommodation when they are required?"
+        ]
+      },
+      {
+        "id": "responsibility",
+        "label": "Responsibility for other people",
+        "summary": "Supervision can include uncomfortable conversations, changing priorities, and accountability for coordinating work. Ask what support and authority accompany that responsibility.",
+        "interviewQuestions": [
+          "When priorities conflict or a record is missing, who can make the decision and who supports the supervisor?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which employer, site, crew, and specific assignment does this position cover?",
+      "What are the guaranteed hours and base pay, and which payments depend on overtime, travel, or a bonus condition?",
+      "Who provides training and receives questions that the person in this role cannot resolve?"
+    ],
+    "crossTrackNote": "Answer the two columns separately. Enjoying equipment work does not make an unacceptable schedule acceptable, and interest in leading a crew does not replace the experience required for a particular supervisory job.",
+    "offlinePrintHint": "Save or print your questions and use them when speaking with an employer or training provider."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: one well, two handoffs",
+    "summary": "Choose a track. Read only the simulated packet; do not visit a worksite, submit a form or operate equipment.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public original: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Simulated packet: ",
+    "publicLinks": [
+      {
+        "label": "Texas Railroad Commission Form W-1, page 1",
+        "href": "https://www.rrc.texas.gov/media/4hphrgp4/form-w-1.pdf",
+        "note": "Revision 12/20: operator, well, purpose, profile and county fields. An application is not approval."
+      },
+      {
+        "label": "Pennsylvania DEP oil and gas forms",
+        "href": "https://www.pa.gov/agencies/dep/programs-and-services/oil-and-gas/forms",
+        "note": "Pennsylvania lists well applications by type; this exercise selects no form for a real project."
+      }
+    ],
+    "factSummarySegments": [
+      {
+        "text": "Simulated Texas packet: operator Cedar Field LLC; lease North Ridge; well 7; purpose New Drill; profile Horizontal; county Midland. These names and values are exercise data, not a real application. A mud report is mentioned but absent. The packet does not record a state approval decision."
+      },
+      {
+        "text": "The initial handoff names well 7 but omits the missing mud report and unknown state decision. A prepares a well-specific note and passes it to B. B adds a question identifying which team can supply each missing item and sends the draft to a reviewer. The reviewer returns it if a gap is omitted; A and B correct and resubmit it. After reviewer approval, a separate coordinator decides whether to send the internal record to the designated recordkeeper."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: derrick operator note",
+      "instruction": "Identify the well, profile and purpose; retain the missing mud report and unknown state decision. State the paper route without authorizing work."
+    },
+    "taskB": {
+      "title": "Track B: supervisor coordination note",
+      "instruction": "Retain both gaps and ask which team can supply each item. State the well details and paper route without claiming a permit."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Paper checklist",
+    "rubricPassRule": "Meet both common items and both items for the chosen track.",
+    "rubricItems": [
+      "Common: Identify simulated well 7, horizontal profile, and new-drill purpose; do not present the exercise data as a real application.",
+      "Common: State A to B to reviewer; correct and resubmit a returned draft. After reviewer approval, a separate coordinator decides whether to send the record.",
+      "Track A: Identify the mud report as missing and do not invent its contents.",
+      "Track A: Keep the state decision unknown and do not authorize field work.",
+      "Track B: Correct the draft to retain both the missing mud report and the unknown state decision.",
+      "Track B: Ask which team can supply each missing item without asserting an answer or a permit approval."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "Simulated note: well 7 is listed as horizontal with a new-drill purpose. The referenced mud report is missing, so its contents are unknown. The packet also does not record a state permit decision. I pass this note to B for the combined draft. B sends it to the reviewer; if returned, we correct and resubmit it. Following reviewer approval, a separate coordinator decides whether to send the internal record. This note authorizes no field work.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "Simulated coordination note: well 7 is listed as horizontal with a new-drill purpose. The draft must state that the mud report is missing and the state decision is unknown. Which team can supply the report, and which can verify the decision? A's note goes to B and then the reviewer. If returned, A and B correct and resubmit it. After reviewer approval, a separate coordinator decides whether to send the internal record."
+  },
+  "tools": {
+    "title": "Choose the next step for your question",
+    "summary": "Choose the tool that fits your decision. You do not need to complete both assessments.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore activities that interest you before narrowing your occupational shortlist.",
+        "purposeHint": "Use this if you are still deciding what kinds of work to investigate.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Consider work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities and conditions that matter to your planning.",
+        "purposeHint": "Use this if the environment or the way work is organized is central to your decision.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of occupations side by side when your shortlist includes a different option.",
+        "purposeHint": "Use this when you want to investigate another pair.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record an action",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Organize your interview questions",
+        "description": "Record what you want to verify about pay, training, travel, equipment, and responsibility.",
+        "purposeHint": "Use this when you are ready to prepare for an employer conversation.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Derrick operators, oil and gas",
+        "href": "/en/career/jobs/derrick-operators-oil-and-gas"
+      },
+      {
+        "label": "First-line supervisors of construction trades and extraction workers",
+        "href": "/en/career/jobs/first-line-supervisors-of-construction-trades-and-extraction-workers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the practical difference between these jobs?",
+      "answer": "A derrick operator's work centers on equipment and drilling fluid in oil and gas; the broader supervisor occupation centers on directing and coordinating construction or extraction workers. The distinction is not absolute: O*NET also includes crew supervision and training assistance among derrick operator tasks. Compare the duties, crew, and authority in each actual vacancy instead of assuming that a title answers every question."
+    },
+    {
+      "id": "pay",
+      "question": "Which job pays more, and what should I compare in an offer?",
+      "answer": "The national 2025 median is higher for the broad supervisor category, but that category includes construction as well as extraction and does not isolate oil-rig supervisors. Compare guaranteed base pay and hours, then list overtime premiums, shift pay, conditional bonuses, benefits, travel, and training costs separately. Ask how the employer grades equipment responsibility or crew leadership and what evidence is needed for a raise. Avoid an offer that promises progression without explaining the duties and training needed to reach it. Compare opportunities in the same area and at similar experience levels. Ask whether a derrick trainee can learn mud-system records and assigned equipment work rather than only peripheral chores, and whether a supervisor can coordinate real crew schedules and specifications rather than merely copy reports."
+    },
+    {
+      "id": "entry",
+      "question": "Can I move directly from derrick work into supervision?",
+      "answer": "Possibly, if you meet the actual supervisory vacancy's experience and leadership requirements. Derrick work can include crew supervision and training assistance, but a supervisor may also coordinate other trades, schedules, specifications, and contractors. Ask which experience the employer accepts, how the transition is assessed, and whether the new role changes your schedule, travel, or responsibility for other people."
+    },
+    {
+      "id": "permits",
+      "question": "Does a well permit make me licensed to do either job?",
+      "answer": "No. A Texas W-1 concerns an application for work on a well, and Pennsylvania lists well application materials for different well types. These project documents are not personal licenses for a derrick operator or supervisor. Check the actual position's training and any credential requirements separately with the employer and the relevant issuing authority."
+    },
+    {
+      "id": "states",
+      "question": "Are Texas and Pennsylvania paperwork interchangeable?",
+      "answer": "No. Texas uses the Railroad Commission's W-1 application for the purposes stated on the form, while Pennsylvania DEP lists different application materials for conventional, unconventional, and coal-area wells. A project's operator must identify the relevant state and well type. A draft application or a record of its fields does not prove that a state has granted a permit."
+    },
+    {
+      "id": "automation",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "Microsoft Excel AutoFilter can show rows matching a selected criterion, such as a well number or a missing-document flag. Microsoft documents the capability; that does not establish adoption by either occupation. A generated summary can omit a gap or invent a conclusion. A person must check original records and route unresolved questions; neither a filter nor a summary verifies a permit decision, mud condition, equipment status or authority to work."
+    },
+    {
+      "id": "choice",
+      "question": "Which role should I investigate first?",
+      "answer": "Start with derrick work if you want to understand the rig, mud system, and well-specific equipment responsibilities. Start with the supervisor occupation if coordinating workers, specifications, and competing activities is more compelling. For either route, check the specific employer, working conditions, paid training, schedule, travel, and authority. The paper exercise tests how you communicate an incomplete record; it does not test whether you can safely perform the job."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation-pay",
+      "title": "U.S. occupational tasks and wages",
+      "links": [
+        {
+          "label": "O*NET: Derrick Operators, Oil and Gas",
+          "href": "https://www.onetonline.org/link/summary/47-5011.00",
+          "note": "Occupational tasks include mud systems, reports, crew supervision, and training assistance."
+        },
+        {
+          "label": "O*NET: First-Line Supervisors of Construction Trades and Extraction Workers",
+          "href": "https://www.onetonline.org/link/summary/47-1011.00",
+          "note": "Broad construction and extraction supervisory tasks; not limited to oil and gas."
+        },
+        {
+          "label": "O*NET: Derrick operator national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-5011.00",
+          "note": "2025 BLS wage data, U.S. annual and hourly percentile tables."
+        },
+        {
+          "label": "O*NET: Construction and extraction supervisor national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-1011.00",
+          "note": "2025 BLS wage data for the broad occupational category, not a rig-specific wage series."
+        },
+        {
+          "label": "BLS: Occupational Employment and Wage Statistics",
+          "href": "https://www.bls.gov/oes/",
+          "note": "National wage survey scope and wage concepts."
+        }
+      ]
+    },
+    {
+      "id": "state-applications",
+      "title": "Examples of state well applications",
+      "links": [
+        {
+          "label": "Texas Railroad Commission: Form W-1",
+          "href": "https://www.rrc.texas.gov/media/4hphrgp4/form-w-1.pdf",
+          "note": "Revision 12/20, page 1: application purpose, operator, well, profile, and location fields."
+        },
+        {
+          "label": "Pennsylvania DEP: Oil and Gas Forms",
+          "href": "https://www.pa.gov/agencies/dep/programs-and-services/oil-and-gas/forms",
+          "note": "Well-permitting and drilling applications, including separate conventional, unconventional, and coal-area materials."
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "title": "Spreadsheet filtering",
+      "links": [
+        {
+          "label": "Microsoft: Filter data in a range or table in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "note": "Filtering rows is a software capability; the feature does not verify the accuracy or approval status of records."
+        }
+      ]
+    }
+  ]
+}

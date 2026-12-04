@@ -1,0 +1,604 @@
+{
+  "pairId": "cartographers-and-photogrammetrists-vs-urban-and-regional-planners",
+  "locale": "en",
+  "title": "Cartographers vs. Urban Planners: Make the Map or Weigh the Land-Use Choice?",
+  "shortTitle": "Cartographers vs. Urban Planners",
+  "description": "Compare cartography and urban planning work, pay, education and land-use decisions.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A community workshop is considering where a new public facility might go. The map shows streets and district labels, but the team still needs to verify the current zoning text, the site boundary and residents' priorities. A cartographer can help people read the spatial evidence and its limitations. An urban planner can use that evidence alongside policy, feasibility and public input to prepare options. A readable map does not itself approve a site or settle a zoning question.\n\nCartographers and photogrammetrists research and prepare maps and other spatial data. Urban and regional planners develop plans and programs concerning land and physical facilities. A planner may make maps; a mapmaker may contribute to planning projects. Ask who owns the data, who evaluates alternatives and which public body or other authority makes the actual decision.\n\nO*NET lists the mapping occupation as Holland CIR and urban and regional planners as Holland IEC. These interest codes describe activities associated with an occupation, not a person's qualification, political judgment or professional authority. Use them to frame questions, then inspect the actual tasks, training and conditions in a job posting.\n",
+    "roleA": {
+      "badgeTitle": "Cartographer or photogrammetrist",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Cartographer, photogrammetrist, mapping specialist",
+      "keywords": "Map, source, scale, legend"
+    },
+    "roleB": {
+      "badgeTitle": "Urban or regional planner",
+      "riasecLabel": "Holland IEC",
+      "aliases": "Urban planner, regional planner, city planner",
+      "keywords": "Land use, policy, alternatives, community"
+    },
+    "interviewBoundaryTitle": "Who makes the decision?",
+    "interviewBoundaryQuestions": [
+      "Who reviews the spatial evidence and current sources?",
+      "Who evaluates options and has authority to decide?"
+    ],
+    "riasecBoundaryNote": "Interest codes describe work activities, not professional qualifications or decision authority."
+  },
+  "topology": {
+    "title": "One guide, two responsibilities",
+    "summary": "Spatial evidence and planning questions support a decision without replacing its authorized process.",
+    "ariaLabel": "Map and planning handoff",
+    "leftZoneTitle": "Cartography",
+    "leftSteps": [
+      {
+        "title": "Identify",
+        "detail": "Name the source, map extent and audience."
+      },
+      {
+        "title": "Check",
+        "detail": "Check current data, symbols and boundaries."
+      },
+      {
+        "title": "Explain",
+        "detail": "Prepare a clear caption and legend."
+      }
+    ],
+    "centerZoneTitle": "Shared evidence",
+    "upperBridge": {
+      "title": "Source",
+      "line1": "Use the same zoning guide as an example.",
+      "line2": "Distinguish historical examples from current records."
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "Keep missing facts and opinions open.",
+      "line2": "A paper note does not authorize zoning changes."
+    },
+    "rightZoneTitle": "Planning",
+    "rightSteps": [
+      {
+        "title": "Frame",
+        "detail": "Identify the planning question and scope."
+      },
+      {
+        "title": "Research",
+        "detail": "Check policy, alternatives and missing inputs."
+      },
+      {
+        "title": "Engage",
+        "detail": "Identify public questions and decision authority."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "The useful distinction is a deliverable, not ownership of a software package. A map can identify where a proposed site lies and disclose the source and age of its layers. A planner may compare alternative sites, describe policy questions and record what stakeholders say. Either role may do more in a particular organization. Ask for a representative project, its reviewers and the points where a recommendation goes to an authorized decision-maker.",
+    "roleAColumn": "Cartographer or photogrammetrist",
+    "roleBColumn": "Urban or regional planner",
+    "expandButtonLabel": "Show 3 more rows: employers and settings, work cost, entry and authority",
+    "collapseButtonLabel": "Hide 3 rows: employers and settings, work cost, entry and authority",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Primary output",
+        "roleA": "A map or spatial product for a defined audience and purpose.",
+        "roleB": "A planning analysis or recommendation, such as evaluating housing alternatives or transportation access, for an authorized decision-maker.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "Which spatial sources, scale and symbols will make the evidence understandable?",
+        "roleB": "What decision is being considered, under which policies and with whose input?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Overlapping aerial images, source dates, control and coordinate systems; check alignment and accuracy before delivering an orthomosaic or elevation model.",
+        "roleB": "Current plans and regulations, site facts, alternatives, costs and community input.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "GIS, aerial imagery, spatial databases and map-layout software.",
+        "roleB": "GIS, land-use datasets, meeting materials, policy documents and analytical tools.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Review",
+        "roleA": "Check alignment, labels, symbols and the limits of the mapped information.",
+        "roleB": "Test assumptions, document feedback and separate recommendations from approvals.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Employers and settings",
+        "roleA": "Government mapping offices, private firms and organizations producing spatial products.",
+        "roleB": "Local governments, consulting firms and other organizations engaged in planning.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Environment and cost",
+        "roleA": "Much work uses a computer; field assignments can extend the day and revisions follow data changes.",
+        "roleB": "Research and reports combine with meetings, deadlines and sometimes evening public sessions.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Entry and authority",
+        "roleA": "A relevant bachelor's degree is typical; some regulated survey work requires licensing.",
+        "roleB": "Degree and experience vary; New Jersey regulates professional planners within its defined scope.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A zoning guide, two notes",
+    "summary": "New York City Planning's public zoning-map guide shows three example designations and a commercial overlay pattern key. It is a teaching guide, not a current determination for a specific property. A mapmaker reviewing an exhibit could label the three examples and explain what the legend represents. A planner preparing a workshop might ask what local information or community views are needed before discussing an actual site.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "In an imagined team, a mapper and planner send separate paper notes to coordinator Morgan Lee. Lee approves the notes' clarity; the assigned writers correct their own notes. The team has not supplied a current official zoning map and text, an actual parcel boundary, project limits or community comments. If sources conflict, both notes stay open for Lee. A training exercise does not authorize public consultation, a zoning change, a permit or a real property decision.",
+    "triggerCaveat": "The guide does not establish current parcel zoning.",
+    "rows": [
+      {
+        "stage": "Map note",
+        "roleLabel": "Cartographer",
+        "tone": "roleA",
+        "verifiedFacts": "The guide displays example designations and an overlay key.",
+        "openGaps": "A current map and parcel boundary are not supplied.",
+        "actionAndApproval": "The mapper drafts an educational caption."
+      },
+      {
+        "stage": "Planning note",
+        "roleLabel": "Urban planner",
+        "tone": "roleB",
+        "verifiedFacts": "The team has the same guide as an educational example.",
+        "openGaps": "Current zoning text and community comments are absent.",
+        "actionAndApproval": "The planner drafts questions for a paper briefing."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review or escalate the notes",
+    "recoveryAcceptanceCriteria": "Each paper note cites its source, separates examples from current site facts and identifies unresolved inputs; conflicts remain open for Lee. No real zoning decision or public consultation is authorized.",
+    "defenseLayerNote": "The handoff is complete for this exercise when each note names its source, distinguishes examples from current site facts and identifies what must be verified. For an actual project, a planner cannot infer a community preference from a map alone, and a cartographer cannot infer a current parcel designation from an old teaching image. Obtain the relevant current sources and follow the decision process for that jurisdiction."
+  },
+  "payAndCerts": {
+    "title": "Pay, education and jurisdiction",
+    "summary": "Compare the actual work, employee wages and state scope.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS annual wage percentiles for cartographers and photogrammetrists are $53,740 at the 10th percentile, $65,670 at the 25th, $81,390 at the median, $101,960 at the 75th and $126,950 at the 90th. Urban and regional planners have corresponding national points of $60,010, $72,020, $89,320, $110,030 and $134,490. The planner median is $7,930 higher, but the distributions overlap: the cartographer 75th percentile exceeds the planner median. Neither median is a particular starting offer.\n\nOEWS measures gross straight-time wages for employees. It excludes self-employment, overtime, shift differentials and nonproduction bonuses, while certain production bonuses and commissions are included. A public agency, consulting firm or research organization may use a salary grade or hourly rate and offer different benefits. Ask for the written base, scheduled paid hours, any applicable overtime or bonuses, travel and benefits instead of assuming that a national category describes one offer.\n\nFor a five-year comparison, add assumed gross pay for expected paid months and subtract net tuition, required fees and borrowing costs. List taxes, health coverage, moving and equipment separately. A paid internship, part-time role or longer study period changes when cash arrives. Use real program costs and written offers, and model a delayed start; do not treat a national median as guaranteed entry pay or take-home income.",
+    "certs": [
+      {
+        "name": "Education and experience",
+        "officialScope": "BLS says cartographers and photogrammetrists typically need a bachelor's degree in cartography, geography, geomatics, surveying or a related field. For planners, the same BLS page's summary and entry section say a bachelor's or master's degree from an accredited planning program is typical, while its detailed education section says a master's in planning or a related field is typical. Those sections are not identical; individual employers and programs differ, so neither statement alone proves a master's is legally required. Internships can provide experience, but ask whether they are paid, what work a student actually performs and which degree or experience the specific posting accepts.",
+        "workplaceBoundary": "Degree requirements depend on the employer and program.",
+        "verificationTips": "Ask about paid internships, job requirements and study costs.",
+        "officialLinks": [
+          {
+            "label": "BLS cartographers",
+            "href": "https://www.bls.gov/ooh/architecture-and-engineering/cartographers-and-photogrammetrists.htm"
+          },
+          {
+            "label": "BLS urban planners",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/urban-and-regional-planners.htm"
+          }
+        ]
+      },
+      {
+        "name": "New Jersey planning and California photogrammetry",
+        "officialScope": "New Jersey law requires a license to practice or offer professional planning as defined in its law, subject to statutory exceptions. Its definition includes developing certain statutory master plans and related professional planning services intended primarily to guide governmental land-development policy. The exact assignment and exceptions matter; this is not a universal license for every planning-related job. California's Board for Professional Engineers, Land Surveyors, and Geologists publishes separate rules for specified photogrammetry titles and land-surveying work. California restricts the titles photogrammetrist and photogrammetric surveyor to a registered civil engineer, licensed land surveyor or licensed photogrammetric surveyor; the statute also assigns specific field-survey and boundary-map certification responsibilities within the photogrammetry article.",
+        "workplaceBoundary": "Planning and surveying rules concern different activities and jurisdictions.",
+        "verificationTips": "Describe the actual assignment and supervision to the relevant board. A historical New Jersey Attorney General opinion discusses the original statutory scope and exceptions; check current law and your assignment with the board rather than relying on that opinion alone.",
+        "officialLinks": [
+          {
+            "label": "New Jersey Local Planning Services",
+            "href": "https://www.nj.gov/dca/dlps/"
+          },
+          {
+            "label": "California surveyors’ act, page 26",
+            "href": "https://www.bpelsg.ca.gov/laws/pls_act.pdf#page=26"
+          },
+          {
+            "label": "New Jersey professional planners law",
+            "href": "https://www.njconsumeraffairs.gov/Statutes/professional-planners-law.pdf"
+          },
+          {
+            "label": "New Jersey Attorney General historical opinion on planners",
+            "href": "https://www.nj.gov/lps/oag/ag_opinions_1964-1973.pdf#page=31"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the work",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Sources",
+        "question": "Who checks the current map, zoning text and project boundary?"
+      },
+      {
+        "label": "Input",
+        "question": "How is community input gathered and documented?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who is authorized to approve the decision?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two educational portfolios",
+    "summary": "Use the public materials as educational examples. Do not determine a real parcel's zoning, contact residents, conduct a survey or represent a paper exercise as an approved planning decision. Record the source, date, limitations and unresolved questions with every artifact.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Cartography",
+        "badge": "Map",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET cartographer Tasks and page 1 of NYC Planning's “About Zoning Maps” guide. Draft a one-page audience brief explaining numbered map sections and lettered quarters, the intended reader and why the old guide cannot establish current zoning. Acceptance: identify source, page and two missing current inputs."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the guide’s page 1 description of numbered map sections and lettered quarters to sketch your own educational map-key layout, with a title, source credit and labels for an example section and its quarters. Acceptance: distinguish the map-sheet system from a property boundary, without claiming current zoning."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read USGS's “Topographic Map Symbols,” PDF page 1, Reading Topographic Maps section. Create a separate contour-legend card for an educational map: explain an index contour and the meaning of a contour interval, and mark the map's actual interval as unknown unless supplied. Acceptance: cite the USGS source and do not equate contours with parcel boundaries."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the same USGS guide's explanation of symbols and map margins and create a map-source quality sheet contrasting the NYC zoning-map example with a topographic map. Acceptance: list each source's purpose, one element a reader should check, and one missing current detail; show a before-and-after caption correction without implying either map grants approval."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Urban planning",
+        "badge": "Plan",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET planner Tasks and page 1 of NYC's guide. Prepare an issue brief for an imagined workshop describing the map-sheet system, one planning question and two missing current inputs. Acceptance: do not determine a parcel's zoning or hold a real meeting."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read EPA's Integrated Planning Technical Assistance page. Make a comparative table of Burlington, Vermont and Santa Maria, California: record each community's stated planning focus and one evidence question for each. Acceptance: cite EPA and do not claim its summary provides an approved ranking of your own alternatives."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read New Jersey DCA's Local Planning Services page and EPA's integrated-planning page. Prepare a stakeholder-and-authority matrix distinguishing municipal assistance, community-defined priorities, a planner's analysis and an unknown decision-maker. Acceptance: cite both agencies, identify uncollected public input and make no license eligibility determination."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use EPA's description of community-defined evaluation criteria to compare two simulated options: A has an existing site with unknown cost; B has a different site with unknown public support. Produce a two-option evidence matrix with social, economic and environmental criteria. Acceptance: distinguish given hypothetical facts from unknowns, request missing evidence and leave the preferred option undecided."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare skills and conditions",
+    "summary": "A cartographer may spend a morning reconciling data layers from different dates and an afternoon adjusting labels, scale and legend. The output can be digital or printed and may support many uses beyond planning. GIS helps organize spatial data, but someone must decide whether a symbol implies more precision than the source provides. Ask how sources are documented, who tests a map with users and what happens when a late revision changes the project area.\n\nA planner may review a site proposal, research an adopted plan, prepare a report and meet with the public or officials. Some jobs focus on transportation, housing, environmental questions or regional policy; others cover a wider range of local applications. Ask how public comments are collected, who responds to a conflict between policy goals and who actually decides. Evening meetings, contested choices and slow approval cycles may matter as much as time spent analyzing GIS layers.\n\nMoving between roles can build on shared spatial skills. A cartographer considering planning may need more experience comparing policy alternatives, costs and community input. A planner interested in map production may need deeper practice with source quality, spatial reference, layout and cartographic review. Ask about supervised opportunities and the required qualifications rather than assuming that a common GIS tool makes the transition automatic.\n\nIn photogrammetry, overlapping imagery can be aligned and measured to create a point cloud, surface model or orthomosaic. The team checks control, source quality and validation before treating the product as fit for its intended use. A planner may instead compare housing or transportation alternatives, document community input and present a recommendation; adoption remains with the authorized body.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Map design",
+        "summary": "Choose source, scale and legend for an audience.",
+        "interviewQuestions": [
+          "Who tests the map?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Policy analysis",
+        "summary": "Compare a question with current rules and evidence.",
+        "interviewQuestions": [
+          "Who reviews alternatives?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Spatial quality",
+        "summary": "Check source dates and alignment.",
+        "interviewQuestions": [
+          "How are source conflicts resolved?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Public input",
+        "summary": "Record a question and missing feedback.",
+        "interviewQuestions": [
+          "How are comments documented?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Revisions",
+        "summary": "Ask how map updates and fieldwork are scheduled.",
+        "interviewQuestions": [
+          "What travel is paid?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Meetings",
+        "summary": "Ask about public sessions and deadlines.",
+        "interviewQuestions": [
+          "Are evening hours paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Survey scope",
+        "summary": "Ask whether the deliverable involves regulated surveying.",
+        "interviewQuestions": [
+          "Who signs the work?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Decision process",
+        "summary": "Ask how recommendations reach an authorized body.",
+        "interviewQuestions": [
+          "Who makes the decision?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews evidence and makes the final decision?"
+    ],
+    "crossTrackNote": "A paper guide does not establish current parcel zoning or authorize a decision.",
+    "offlinePrintHint": "Bring these questions to an employer or school."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a zoning-map handoff",
+    "summary": "Choose one track: five minutes.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "NYC zoning map guide, page 2",
+        "href": "https://s-media.nyc.gov/agencies/dcp/assets/files/AE/about-zoning-maps.pdf#page=2",
+        "note": "Read page 2."
+      },
+      {
+        "label": "Cartographer tasks",
+        "href": "https://www.onetonline.org/link/details/17-1021.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Planner tasks",
+        "href": "https://www.onetonline.org/link/details/19-3051.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "An imagined community workshop is preparing an educational display. The team has not identified a parcel, checked a current official zoning map or text, established project boundaries, or collected community comments. Lead Morgan Lee approves the paper notes; each assigned writer corrects their own note. No land-use determination, legal advice, public consultation, permit or zoning change is authorized.",
+    "taskA": {
+      "title": "Track A · Map caption",
+      "instruction": "Write a caption note to Lee identifying the city agency, the guide and PDF page. List the three example designations visible at the top, identify the overlay pattern key and propose one legend or caption feature that distinguishes an example from a current parcel map. Cite one relevant O*NET cartographer task. Name two mapping inputs to verify before preparing an actual map, and explain why the guide cannot establish a property's current zoning."
+    },
+    "taskB": {
+      "title": "Track B · Planning brief",
+      "instruction": "Write a planning briefing note to Lee identifying the same guide and page, listing its three example designations and identifying what the overlay key illustrates. State one planning question that would need community input; cite one O*NET urban-planner task and name two current inputs to check before advising on an actual site. Distinguish Lee approving a paper note from the writer correcting it, and explain why the guide does not authorize a zoning decision."
+    },
+    "rubricTitle": "Check",
+    "rubricHeading": "Review",
+    "rubricPassRule": "Meet common and chosen-track checks.",
+    "rubricItems": [
+      "Common: Cite NYC Planning and PDF page 2; list R8, C4-3, M1-1 and identify the overlay key.",
+      "Common: Cite the corresponding O*NET task and give two missing current inputs.",
+      "Track A: Propose a caption or legend, name Lee and state the parcel-zoning limit.",
+      "Track B: Give a community question, distinguish approval from correction and state the decision limit."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: New York City Planning's “About Zoning Maps,” PDF page 2, shows examples labeled R8, C4-3 and M1-1, plus a commercial overlay pattern key. I would label the exhibit “Educational examples, not a current parcel map” and identify NYC Planning and the guide's date. O*NET lists determining map content and layout among cartographer tasks. Before a real map, verify the parcel boundary and the current official zoning map and its update status. The historical guide cannot establish a property's present zoning. Leave missing or conflicting evidence open for Lee.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "To Morgan Lee: New York City Planning's “About Zoning Maps,” PDF page 2, shows R8, C4-3 and M1-1 and a key of patterns for commercial overlays in residence districts. One workshop question is which housing or transportation needs residents want considered. O*NET lists public meetings about land-use or community plans among planner tasks. For a real site, verify the current official map and zoning text and the project's boundary. Lee approves this paper note; the assigned writer corrects it. The guide cannot authorize a zoning decision or public consultation. Escalate missing or conflicting evidence to Lee."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Cartographers",
+        "href": "/en/career/jobs/cartographers-and-photogrammetrists"
+      },
+      {
+        "label": "Urban Planners",
+        "href": "/en/career/jobs/urban-and-regional-planners"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which job has the higher national median?",
+      "answer": "May 2025 OEWS reports $81,390 for cartographers and photogrammetrists and $89,320 for urban and regional planners, a $7,930 difference. The figures describe national employee groups, not a guaranteed offer for a particular city or level of experience."
+    },
+    {
+      "id": "2",
+      "question": "Do their wage distributions overlap?",
+      "answer": "Yes. The cartographer 75th percentile is $101,960, above the planner median of $89,320. These points describe different workers and employers; they do not predict the salary of an individual moving between fields."
+    },
+    {
+      "id": "3",
+      "question": "Do these wages include overtime and bonuses?",
+      "answer": "OEWS measures gross straight-time employee wages and excludes overtime, shift differentials, self-employment and nonproduction bonuses. Certain production bonuses and commissions are included. Ask how the actual employer pays evening meetings, overtime, benefits and travel."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare offers and advancement?",
+      "answer": "Compare same-area jobs at similar experience and responsibility. Convert an hourly base rate using scheduled paid hours or compare written salaries, then list any actual overtime, bonuses, benefits and travel reimbursement separately. Ask how project review, public engagement or independent map production affects job grade, and whether a new hire can progress beyond repetitive map exports or meeting administration to supervised source review, design or policy analysis. Confirm pay ranges and bonus criteria in writing; a national upper percentile is not a promised promotion."
+    },
+    {
+      "id": "5",
+      "question": "What education should I budget for?",
+      "answer": "BLS describes a relevant bachelor's as typical for cartographers. For planners, the same BLS page's summary and entry section say an accredited planning bachelor's or master's is typical; its detailed education section says a master's in planning or a related field is typical. These sections differ, so check individual postings and programs. Employers and programs differ. Compare actual tuition, paid internships, work hours and borrowing costs, including a scenario with a later start."
+    },
+    {
+      "id": "6",
+      "question": "Does a planner or mapmaker need a state license?",
+      "answer": "New Jersey regulates professional planning as defined by its law, including certain master-plan development and related services primarily guiding governmental land-development policy, subject to statutory exceptions. California restricts specified photogrammetric titles and assigns requirements for certain field surveys and boundary maps. These rules do not establish a license requirement for every planning-related job or general map. Check the actual assignment and exceptions with the relevant board."
+    },
+    {
+      "id": "7",
+      "question": "Can AI do this work in 2026?",
+      "answer": "Esri documents an ArcGIS Pro feature-extraction workflow that uses pretrained AI models on imagery with an Image Analyst license. Such output can still misidentify a feature or be based on old imagery; it does not establish current zoning, public feedback or approval of a site. People must verify current sources, document uncertainty and follow the authorized public decision process; generated text cannot issue a permit or determine a property's zoning."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET cartographers",
+          "href": "https://www.onetonline.org/link/details/17-1021.00"
+        },
+        {
+          "label": "Cartographer wages",
+          "href": "https://www.onetonline.org/link/localwages/17-1021.00"
+        },
+        {
+          "label": "O*NET urban planners",
+          "href": "https://www.onetonline.org/link/details/19-3051.00"
+        },
+        {
+          "label": "Planner wages",
+          "href": "https://www.onetonline.org/link/localwages/19-3051.00"
+        },
+        {
+          "label": "BLS wage technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS cartographers",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/cartographers-and-photogrammetrists.htm"
+        },
+        {
+          "label": "BLS urban planners",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/urban-and-regional-planners.htm"
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Planning and state sources",
+      "links": [
+        {
+          "label": "NYC zoning map guide",
+          "href": "https://s-media.nyc.gov/agencies/dcp/assets/files/AE/about-zoning-maps.pdf"
+        },
+        {
+          "label": "USGS topographic map symbols, page 1",
+          "href": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf#page=1"
+        },
+        {
+          "label": "EPA integrated planning assistance",
+          "href": "https://www.epa.gov/npdes/integrated-planning-technical-assistance"
+        },
+        {
+          "label": "Esri AI feature extraction",
+          "href": "https://pro.arcgis.com/en/pro-app/3.4/help/analysis/image-analyst/feature-extraction.htm"
+        },
+        {
+          "label": "New Jersey Local Planning Services",
+          "href": "https://www.nj.gov/dca/dlps/"
+        },
+        {
+          "label": "California surveyors’ act, page 26",
+          "href": "https://www.bpelsg.ca.gov/laws/pls_act.pdf#page=26"
+        },
+        {
+          "label": "New Jersey professional planners law",
+          "href": "https://www.njconsumeraffairs.gov/Statutes/professional-planners-law.pdf"
+        },
+        {
+          "label": "USGS stereo photogrammetry workflow",
+          "href": "https://pubs.usgs.gov/publication/tm11C11/full"
+        },
+        {
+          "label": "New Jersey Attorney General historical opinion on planners",
+          "href": "https://www.nj.gov/lps/oag/ag_opinions_1964-1973.pdf#page=31"
+        }
+      ]
+    }
+  ]
+}

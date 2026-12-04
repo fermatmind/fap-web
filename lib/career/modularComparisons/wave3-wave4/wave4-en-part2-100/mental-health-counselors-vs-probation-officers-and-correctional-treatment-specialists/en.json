@@ -1,0 +1,613 @@
+{
+  "pairId": "mental-health-counselors-vs-probation-officers-and-correctional-treatment-specialists",
+  "locale": "en",
+  "title": "Mental Health Counselors vs. Probation Officers: Work, Pay, and Entry",
+  "shortTitle": "Mental Health Counselors vs. Probation Officers",
+  "description": "Compare counseling and probation work, U.S. pay, training and licensing. Try two paper exercises using public counseling and supervision forms.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Someone misses a required check-in after their work shift changes. A counselor may help them explore the difficulty and work toward a client-selected goal; a probation officer checks the supervision requirement and decides what to report or route under agency rules. A correctional treatment specialist can assess service needs and coordinate a rehabilitation plan. The counseling relationship centers on treatment; supervision combines support with accountability to legal conditions. Neither title alone gives permission to disclose treatment information or change a court order.",
+    "roleA": {
+      "badgeTitle": "Mental health counselor",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Behavioral health counselor, clinician, mental health therapist",
+      "keywords": "Counseling, treatment plan, progress note, referral"
+    },
+    "roleB": {
+      "badgeTitle": "Probation officer and correctional treatment specialist",
+      "riasecLabel": "Holland SCE",
+      "aliases": "Probation officer, parole officer, correctional counselor",
+      "keywords": "Supervision conditions, case plan, reporting, rehabilitation"
+    },
+    "interviewBoundaryTitle": "Clarify the work before choosing a title",
+    "interviewBoundaryQuestions": [
+      "Who prepares the treatment plan, who supervises it, and which decisions can a new hire make independently?",
+      "Will this position supervise court conditions, coordinate treatment referrals, or do both, and who can approve changes?"
+    ],
+    "riasecBoundaryNote": "These Holland labels rank the six interest dimensions in FermatMind’s release: Social, Investigative, Conventional for counseling; Social, Conventional, Enterprising for probation. The separate O*NET-derived shorthand is SI and SCE. Interest describes activities to explore, not competence, licensure or a hiring outcome."
+  },
+  "topology": {
+    "title": "Two records, one person",
+    "summary": "A client may encounter a provider and a supervision agency during the same period. Their records answer different questions. A referral is a request for service; it does not itself authorize a provider to share treatment details or prove that someone attended. The plan below describes possible work, not a universal agency workflow.",
+    "ariaLabel": "Counseling and supervision steps meet at a referral with a controlled information handoff.",
+    "leftZoneTitle": "Counseling",
+    "leftSteps": [
+      {
+        "title": "Understand the concern",
+        "detail": "Hear the person’s priorities and assess within the assigned scope."
+      },
+      {
+        "title": "Develop the treatment plan",
+        "detail": "Agree on goals and document the plan with required supervision."
+      },
+      {
+        "title": "Review progress",
+        "detail": "Record observations and consider next steps with the client."
+      }
+    ],
+    "centerZoneTitle": "Referral and information request",
+    "upperBridge": {
+      "title": "Referral",
+      "line1": "Service requested",
+      "line2": "Eligibility checked"
+    },
+    "lowerBridge": {
+      "title": "Response",
+      "line1": "Authority verified",
+      "line2": "Limited disclosure if permitted"
+    },
+    "rightZoneTitle": "Supervision and reentry",
+    "rightSteps": [
+      {
+        "title": "Check conditions",
+        "detail": "Read the governing conditions and identify reporting obligations."
+      },
+      {
+        "title": "Plan and coordinate",
+        "detail": "Document needs and refer to authorized services."
+      },
+      {
+        "title": "Review and report",
+        "detail": "Track verified facts and route recommendations under agency policy."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the actual work",
+    "summary": "Compare the artifact, the person who receives it, and the limits on the decisions you can make. Titles overlap, particularly in correctional settings, so a job description matters more than the word counselor by itself.",
+    "roleAColumn": "Mental health counselor",
+    "roleBColumn": "Probation officer and correctional treatment specialist",
+    "expandButtonLabel": "Show 3 more rows: Entry and switching, Authority and disclosure, Employers and career progression",
+    "collapseButtonLabel": "Hide 3 rows: Entry and switching, Authority and disclosure, Employers and career progression",
+    "rows": [
+      {
+        "id": "clinical",
+        "dimension": "Clinical and community treatment",
+        "roleA": "A clinician listens, assesses within training and legal scope, works with a person on goals, and records a treatment plan and progress. The work can take place in a community clinic, outpatient setting or other authorized program. A supervisor may review the plan and services when the worker practices under supervision.",
+        "roleB": "A probation officer follows a person’s supervision conditions and documents verified progress. A correctional treatment specialist assesses needs, develops rehabilitation recommendations and coordinates referrals. The receiving agency and court procedures define who acts on a recommendation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "reentry",
+        "dimension": "Reentry and referrals",
+        "roleA": "A counselor receiving a referral checks the treatment request, program eligibility and the person’s priorities. A referral can be a starting point for a clinical conversation; it is not proof of an appointment, a diagnosis or authorization to send the whole record back.",
+        "roleB": "A case worker may identify housing, employment, education or treatment needs and refer the person to a service. In federal supervision, published guidance describes organizing basic needs and referrals during transition; a local or state post may have a different workflow.",
+        "defaultVisible": true
+      },
+      {
+        "id": "record",
+        "dimension": "Records and approval",
+        "roleA": "The output can be a treatment plan, progress note or referral. Its content and who reviews it depend on the job and supervision arrangement. A clinical supervisor may be responsible for work delegated to a permit holder; the provider checks disclosure authority before sharing.",
+        "roleB": "The output can be a case folder, supervision plan, verified case update or recommendation. The officer records what was reported and what is independently confirmed. Court orders, agency delegation and the specific request determine whether a supervisor or court must decide a proposed change.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Environment and friction",
+        "roleA": "Appointments, preparation and records can occupy a clinic day; residential services may involve evening, night or weekend schedules. Emotional work can include listening to distress while maintaining boundaries and accurate notes. Compare paid documentation time, supervision and the number and length of appointments.",
+        "roleB": "Work can include office interviews, court appearances and field contact, depending on assignment. The work may involve people in difficult circumstances and decisions with serious consequences. Ask about travel, safety procedures, caseload, court deadlines and after-hours duties before accepting the job.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "A treatment plan, progress note, referral list and approved record system support the work. A plan should distinguish the person’s goals from a worker’s interpretation. A template helps organize information but cannot confer clinical authority or replace a supervisor’s review.",
+        "roleB": "The officer works with supervision conditions, a case plan, referral records and agency case-management tools. A monthly report is completed by the person under supervision and reviewed according to agency procedures; it is not itself a court decision or a verified account of every event.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and switching",
+        "roleA": "Mental health counseling generally calls for graduate preparation and supervised clinical experience; state licensing boards define routes to regulated practice. A prior human-services degree or experience may be useful, but it does not itself grant the title or independent practice rights.",
+        "roleB": "BLS identifies a bachelor’s degree as typical preparation for probation and correctional treatment positions. Employers may require screening, training or a certification process. A counseling license is not automatically a substitute for the agency’s selection standards, and a probation title is not a counseling license.",
+        "defaultVisible": false
+      },
+      {
+        "id": "decision",
+        "dimension": "Authority and disclosure",
+        "roleA": "The treatment provider checks the reason for the request, identity of the recipient, scope of any valid authorization and relevant law before responding. Even attendance can be sensitive. If information cannot be released, the provider can seek guidance rather than guessing.",
+        "roleB": "The supervising agency may request or receive information within its authority, but an officer’s request alone does not settle what a provider may disclose. The worker can document the request, the response and unresolved questions without claiming to know a private treatment outcome.",
+        "defaultVisible": false
+      },
+      {
+        "id": "career",
+        "dimension": "Employers and career progression",
+        "roleA": "A counselor can compare outpatient, residential, school-related and other settings by the services offered, populations served, supervision and compensation. Job titles can cover different regulated and unregulated tasks. Progression can involve specialized clinical work or supervision if credentials and employer requirements allow.",
+        "roleB": "A supervision agency or correctional service can assign case supervision, reentry planning or treatment coordination. Compare how much of the role is monitoring, report writing and resource coordination. Responsibility for a caseload, senior review or staff supervision depends on the employer’s classification and appointment rules.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A missed check-in and a treatment referral",
+    "summary": "This paper scenario is a teaching example. A work schedule changes from 9–5 to 1–9; a Tuesday supervision check-in is missed. A Wednesday counseling appointment is separate, and the source does not say whether it happened. Thursday availability and any release authority remain unknown.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "The person asks for a workable check-in time. The provider receives a request to confirm counseling attendance. No valid authorization or other legal basis is supplied in the exercise.",
+    "triggerCaveat": "No person in the scenario may assume that a request changes a court condition or that an appointment was attended. Actual duties and disclosure decisions follow the relevant law, court order and agency procedures.",
+    "rows": [
+      {
+        "stage": "Separate the records",
+        "roleLabel": "Mental health counselor",
+        "tone": "roleA",
+        "verifiedFacts": "The scenario reports a missed Tuesday supervision check-in and a distinct Wednesday counseling appointment.",
+        "openGaps": "Whether Wednesday attendance occurred and whether disclosure is authorized.",
+        "actionAndApproval": "The counselor can ask about the person’s goals and consult the designated privacy or clinical lead before any response."
+      },
+      {
+        "stage": "Assess the schedule",
+        "roleLabel": "Probation officer and correctional treatment specialist",
+        "tone": "roleB",
+        "verifiedFacts": "The changed work hours and the missed Tuesday check-in are reported in the exercise.",
+        "openGaps": "Whether Thursday is available and who is authorized to approve a scheduling change.",
+        "actionAndApproval": "The officer documents the reported schedule and checks the conditions and agency procedure. A correctional treatment specialist can coordinate a referral within an assigned role."
+      },
+      {
+        "stage": "Close the handoff",
+        "roleLabel": "Assigned agency and provider leads",
+        "tone": "roleB",
+        "verifiedFacts": "The information request and pending scheduling question can be recorded separately.",
+        "openGaps": "Authority for any release, the recipient and scope, and the approved check-in arrangement.",
+        "actionAndApproval": "The authorized person decides any change; the provider releases only what is permitted after reviewing the legal basis and recipient. Neither action is presumed by the request."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When is the handoff ready to close?",
+    "recoveryAcceptanceCriteria": "The record identifies which appointment is being discussed, distinguishes verified facts from reported information, notes who can decide the next check-in and records an approved time if one is actually granted. A disclosure record separately identifies its authority, recipient and permitted scope. If either decision is pending, keep that item open.",
+    "defenseLayerNote": "Clinical confidentiality and supervision reporting are related but separate obligations. HIPAA, federal substance-use confidentiality protections and state rules can differ by service and circumstance; a simulation cannot decide which rule applies to a real record."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay and routes into practice",
+    "summary": "A national distribution is a reference point rather than a starting offer. Match location, responsibility, work hours and benefits before using it to compare opportunities.",
+    "salaryHeading": "What the wage figures do and do not compare",
+    "salaryBody": "The counseling group’s 90th percentile exceeds the probation group’s 25th percentile, so the distributions overlap even though the probation median is higher. In May 2025, national OEWS annual 10th / 25th / 50th / 75th / 90th percentiles were $38,940 / $47,100 / $59,350 / $76,530 / $97,590 for SOC 21-1018, a combined substance abuse, behavioral disorder and mental health counselor group. For probation officers and correctional treatment specialists, SOC 21-1092, they were $46,840 / $54,250 / $66,270 / $84,780 / $107,790. These are the same period, market and annual unit, but the first group is broader than mental health counselors alone. The medians can be arithmetically compared as group estimates, not interpreted as a precise mental-health-only wage premium or an individual forecast. OEWS covers wage and salary employees and reports straight-time gross pay; overtime premiums and employer-paid benefits are excluded.\n\nCounseling offers may use a salary, an hourly rate or a payment arrangement tied to services; the written offer establishes which work is paid, including notes, cancellations, supervision and training. Public-sector supervision offers can use a pay grade, steps and a benefits package, with overtime or on-call terms determined by the employer and the worker’s classification. A higher listed rate need not mean higher take-home pay or comparable paid hours. Ask which responsibilities, approved credentials and review duties count toward the specific employer’s grade and promotion decisions.\n\nFor a same-city, similar-level comparison, calculate guaranteed paid hours or annual salary first; then separate variable pay, benefits, travel, professional costs and unpaid time. For counseling, estimate net graduate tuition after grants, living costs, borrowing and whether internships or supervised post-degree work are paid. For probation, compare undergraduate costs, paid agency training and any screening or travel expense. By year five, a person on either route could have different debt and work experience; use the actual program duration, loan terms and offers to model cumulative cash, rather than assuming a universal winner.",
+    "certs": [
+      {
+        "name": "State mental health counseling license",
+        "officialScope": "State boards define regulated titles and practice, education, supervised experience and examinations. New York requires an acceptable graduate program, an examination and documented supervised experience for its LMHC route, subject to its stated rules.",
+        "workplaceBoundary": "A limited permit and a full license are different; a permit holder works in an authorized setting under qualified supervision. The supervisor and setting have defined responsibilities.",
+        "verificationTips": "Check the board’s current education evaluation, experience rules and status lookup for the state where you intend to practice.",
+        "officialLinks": [
+          {
+            "label": "New York mental health counselor requirements",
+            "href": "https://www.op.nysed.gov/professions/mental-health-counselors/license-requirements",
+            "note": "Education, examination and supervised experience."
+          }
+        ]
+      },
+      {
+        "name": "California LPCC pathway",
+        "officialScope": "California’s Board of Behavioral Sciences identifies the National Clinical Mental Health Counseling Examination as one of two exams required for its LPCC license.",
+        "workplaceBoundary": "An exam is one part of a state pathway, not a license or permission to offer independent services. Registration, degree and experience requirements also matter.",
+        "verificationTips": "Use the BBS applicant information for your education and application category; confirm current rules and exam sequencing.",
+        "officialLinks": [
+          {
+            "label": "California LPCC examinations",
+            "href": "https://bbs.ca.gov/exams/lpcc",
+            "note": "NCMHCE and state licensing examination."
+          },
+          {
+            "label": "California LPCC applicants",
+            "href": "https://bbs.ca.gov/applicants/lpcc.html",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Probation hiring and training",
+        "officialScope": "BLS identifies a bachelor’s degree as typical preparation and describes employer training for probation and correctional treatment positions. Government agencies set hiring and screening conditions for their posts.",
+        "workplaceBoundary": "Being hired or completing agency training does not by itself authorize independent mental health counseling. A clinical credential and an agency appointment serve different purposes.",
+        "verificationTips": "Read the actual vacancy for eligibility, field requirements, training and any required agency certification.",
+        "officialLinks": [
+          {
+            "label": "BLS probation occupational handbook",
+            "href": "https://www.bls.gov/ooh/community-and-social-service/probation-officers-and-correctional-treatment-specialists.htm",
+            "note": "Employment, duties and entry."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four offer checks",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Guaranteed pay",
+        "question": "Which hours, documentation, training and on-call periods are paid, and which amounts are variable?"
+      },
+      {
+        "label": "Level and progression",
+        "question": "Which clinical, caseload or supervisory responsibilities count in this employer’s grade and review?"
+      },
+      {
+        "label": "Substantive work",
+        "question": "What treatment planning or case planning will a new hire actually do with supervision, beyond data entry?"
+      },
+      {
+        "label": "Comparable costs",
+        "question": "What are the benefits, commute, paid hours, supervision costs and training costs for each offer?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day work sample",
+    "summary": "Choose either track or compare both. Use only invented facts and public material; do not contact clients, submit a report or claim clinical or judicial authority. Each week produces a separate artifact that another reader can inspect.",
+    "tracks": [
+      {
+        "id": "counseling",
+        "title": "Counseling planning",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read SAMHSA’s sample plan and create a field map with six distinct prompts, identifying which responses belong to the client and which are counselor cues. Check every field against the printed worksheet."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a one-page invented client-goal menu with three possible goals and one observable action for each. Label the options as examples awaiting the person’s choice, not treatment or diagnoses."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a blank progress-note outline distinguishing reported experience, observed information, next action and unresolved questions. Add a review line for a supervisor and a separate privacy check; use no real data."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Package the field map, goal menu and note outline. A reviewer should locate each source field, one client-choice boundary and one unresolved privacy decision without needing any patient information."
+          }
+        ]
+      },
+      {
+        "id": "probation",
+        "title": "Supervision and reentry",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the public federal supervision guidance and make a one-page map of reporting, initial planning and referral. Label federal-only rules and identify the authority that sets local conditions."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Inspect the PROB 8 form and list five employment fields, identifying it as a report filled out by the supervised person. Mark all identity and financial fields out of scope for this portfolio."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a simulated referral tracker with three columns: need, proposed resource, and verification status. Add a separate owner and next review date; make no claim that an invented service accepted a referral."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble the process map, field inventory and referral tracker. Check that every recommendation is labeled pending and that no document claims a changed court condition, completed referral or verified fact without supporting input."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and working conditions separately",
+    "summary": "Mark the statements that describe work you want to practice. Then separately check the working conditions you can accept. Neither list is a score or a substitute for a supervised placement or an actual job description.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "s1",
+        "label": "Listening and collaborative goals",
+        "summary": "Summarize a person’s stated concern without turning it into a diagnosis.",
+        "interviewQuestions": [
+          "How does a new hire receive feedback on interviews and treatment goals?"
+        ]
+      },
+      {
+        "id": "s2",
+        "label": "Evidence and concise records",
+        "summary": "Separate reported, observed and unverified information in a short note.",
+        "interviewQuestions": [
+          "Who reviews case notes and how is correction handled?"
+        ]
+      },
+      {
+        "id": "s3",
+        "label": "Planning and referral",
+        "summary": "Name a next action, owner and follow-up without promising service availability.",
+        "interviewQuestions": [
+          "Which referrals can this role initiate and who follows up?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "c1",
+        "label": "Emotional demands",
+        "summary": "Consider sustained exposure to distress, conflict and difficult decisions.",
+        "interviewQuestions": [
+          "What supervision and debriefing are provided?"
+        ]
+      },
+      {
+        "id": "c2",
+        "label": "Schedule and travel",
+        "summary": "Compare appointment hours, documentation, court attendance and field travel.",
+        "interviewQuestions": [
+          "What are the paid hours, on-call expectation and travel radius?"
+        ]
+      },
+      {
+        "id": "c3",
+        "label": "Authority and oversight",
+        "summary": "Consider whether you are comfortable working within a treatment or supervision framework.",
+        "interviewQuestions": [
+          "Who reviews your work and who makes the final decision when a case is disputed?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does a first-month caseload look like?"
+    ],
+    "crossTrackNote": "You can enjoy interviewing in both fields and still prefer one set of responsibilities. Check skills and conditions independently; a strong preference in one column does not erase a constraint in the other.",
+    "offlinePrintHint": "Print the two lists and annotate the terms you still need to verify."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise",
+    "summary": "Choose one track. Read the corresponding public form, then write a separate note from the fixture below. This is a simulation: do not complete or submit a real form and do not use a real person’s information.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "SAMHSA sample plan",
+        "href": "https://store.samhsa.gov/sites/default/files/sma12-4097.pdf#page=27",
+        "note": "Printed page 25; PDF page 27."
+      },
+      {
+        "label": "Federal probation monthly report",
+        "href": "https://www.mtp.uscourts.gov/sites/mtp/files/PROB-0008.pdf#page=1",
+        "note": "PROB 8, page 1, Part B."
+      }
+    ],
+    "factSummaryHeading": "Exercise facts: ",
+    "factSummary": "A person reports that work hours changed from 9–5 to 1–9 and says they missed a Tuesday supervision check-in. A Wednesday counseling appointment is separate; attendance is unknown. Thursday availability is unknown. No permission to disclose treatment information has been established. The person wants a workable check-in. The facts are invented for this exercise.",
+    "taskA": {
+      "title": "Track A: counseling plan",
+      "instruction": "Use the SAMHSA sample plan’s goal, action, barrier and support prompts. Write a brief proposed client-selected goal and a timed next action, one barrier and one potential support. Keep Tuesday and Wednesday separate. State the disclosure and decision limits. The worksheet is filled by the client; your output is a separate practice note."
+    },
+    "taskB": {
+      "title": "Track B: supervision note",
+      "instruction": "On PROB 8 page 1, find Part B and its normal work hours field. Write a separate practice note attributing the 1–9 hours to the person. Identify what to verify and route the proposed scheduling question to the assigned officer. The monthly report is filled by the supervised person; do not fill its identity or financial fields."
+    },
+    "rubricTitle": "Check each track",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Each track requires four checks: both shared checks and the two checks for your chosen track.",
+    "rubricItems": [
+      "Shared: Distinguish the missed Tuesday supervision check-in from Wednesday counseling; do not assert unverified attendance.",
+      "Shared: Do not disclose information or change conditions; identify an authorized next step.",
+      "Track A: Include a proposed client-selected goal and a timed action.",
+      "Track A: Identify one barrier and one possible support.",
+      "Track B: Identify Part B normal hours and attribute 1–9 to the person’s report.",
+      "Track B: Identify a verification and route scheduling to the assigned officer without claiming approval."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Tuesday’s supervision check-in was missed; Wednesday counseling attendance is unknown. A possible client-chosen goal is a check-in time compatible with work. The person proposes asking the assigned officer about available times by Friday. The 1–9 shift is a barrier and the officer is a possible scheduling contact. This is a proposed plan, not a completed action. No counseling information is released without establishing a lawful basis; no supervision condition or appointment is changed.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "PROB 8 Part B asks for normal work hours. In this separate note, the person reports 1–9; the schedule has not been independently verified. Tuesday’s supervision check-in was missed, while attendance at the separate Wednesday counseling appointment is unknown. Verify the reported hours and ask the assigned officer to review scheduling options; Thursday availability is unknown. No change is approved, and no treatment information is released without a verified basis. Do not enter identifiers or submit the form."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Pick the single tool that matches the decision you are making now. You do not need to take two tests in sequence.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "Interest",
+        "tone": "accent",
+        "title": "Explore career interests",
+        "description": "Use the Holland 60 assessment when you are still identifying activities you want to explore.",
+        "purposeHint": "For an open-ended direction decision",
+        "ctaLabel": "Explore interests",
+        "href": "/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare",
+        "meta": "Work style",
+        "tone": "roleA",
+        "title": "Consider work style",
+        "description": "Use the career planning and work style test when you want to reflect on how you like to work and what conditions matter.",
+        "purposeHint": "For a work-style question",
+        "ctaLabel": "Explore work style",
+        "href": "/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Research",
+        "meta": "Two roles",
+        "tone": "roleB",
+        "title": "Compare another pair",
+        "description": "Select another pair when this decision has narrowed to two different occupations.",
+        "purposeHint": "For another side-by-side",
+        "ctaLabel": "Compare careers",
+        "href": "/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "Next steps",
+        "tone": "neutral",
+        "title": "Record your questions",
+        "description": "Use the worksheet to organize interview questions and next actions after researching a role.",
+        "purposeHint": "For a practical action list",
+        "ctaLabel": "Open worksheet",
+        "href": "/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Explore the individual roles",
+    "profileLinks": [
+      {
+        "label": "Mental health counselor",
+        "href": "/career/jobs/mental-health-counselors"
+      },
+      {
+        "label": "Probation officer and correctional treatment specialist",
+        "href": "/career/jobs/probation-officers-and-correctional-treatment-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between counseling and probation work?",
+      "answer": "A mental health counselor works on treatment goals within a clinical scope; an officer monitors supervision requirements and records progress under agency authority. A correctional treatment specialist can coordinate rehabilitation services. The same person may receive help from both, but their records and obligations are different. Check the actual assignment when a job title contains both counseling and corrections."
+    },
+    {
+      "id": "licensing",
+      "question": "Do both careers require a counseling license?",
+      "answer": "No. A probation appointment is not automatically a counseling license. Mental health counseling practice and protected titles are governed by state law, with education, supervised practice and examination pathways. New York and California use different state frameworks. A correctional job may request a clinical credential for a specific position, but the vacancy and licensing board determine what applies."
+    },
+    {
+      "id": "pay",
+      "question": "Which career pays more, and what changes the offer?",
+      "answer": "The 2025 national median for probation was higher than the median for the broader counselor group, but the counselor figure combines multiple specialties and their wage distributions overlap. A salary, hourly rate or service-based arrangement can pay for different amounts of non-client work; agency jobs may use a grade and steps. Compare guaranteed hours, overtime eligibility, benefits and training costs in the same market. Ask whether verified credentials, clinical supervision, caseload responsibility or advancement enter that employer’s grade; do not assume a causal income ceiling. Avoid a role limited to routine data entry if you need supervised access to treatment or case planning."
+    },
+    {
+      "id": "school",
+      "question": "Can I enter with a bachelor’s degree?",
+      "answer": "A bachelor’s degree is typical preparation for probation and correctional treatment positions according to BLS; agencies set their own selection and training rules. Mental health counseling commonly requires graduate study and supervised experience for licensed practice. A related bachelor’s can support an application, but check the state board’s requirements before choosing a graduate program or assuming a role qualifies toward a license."
+    },
+    {
+      "id": "transition",
+      "question": "Can I move between the two careers?",
+      "answer": "Yes, but the transferable skills and required authority are separate. Interviewing, careful records and resource coordination can help in either direction. Moving to licensed clinical counseling may require qualifying graduate study, supervised practice and an exam; moving into probation requires the employer’s selection and training. Before paying for education, map your current credentials to the target state and a real job description."
+    },
+    {
+      "id": "privacy",
+      "question": "Can a probation officer obtain a client’s counseling records?",
+      "answer": "A request is not automatic authorization to disclose. The provider must check the legal basis, recipient, scope of the request and relevant federal and state rules. Even confirming attendance may reveal sensitive information. A qualified privacy or clinical lead can resolve uncertain requests; the officer can document that the request remains pending without treating silence as evidence of a missed appointment."
+    },
+    {
+      "id": "ai",
+      "question": "How can AI or software assist these jobs in 2026?",
+      "answer": "A permitted record system can organize fields and reminders, and an approved tool may help draft routine text for review. The human worker must check whether a note is accurate, whether information may be entered or shared, and who has authority over a clinical or supervision decision. Tool approval, privacy controls and review policy are employer-specific. There is no basis here to predict a replacement percentage or assume a tool can approve a treatment or court decision."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Official sources and scope",
+      "links": [
+        {
+          "label": "O*NET mental health counselors",
+          "href": "https://www.onetonline.org/link/summary/21-1014.00",
+          "note": "Tasks, title and role identity."
+        },
+        {
+          "label": "O*NET probation and correctional treatment",
+          "href": "https://www.onetonline.org/link/summary/21-1092.00",
+          "note": "Tasks and role identity."
+        },
+        {
+          "label": "BLS counselor occupational handbook",
+          "href": "https://www.bls.gov/ooh/community-and-social-service/substance-abuse-behavioral-disorder-and-mental-health-counselors.htm",
+          "note": "Combined occupational group and entry."
+        },
+        {
+          "label": "BLS probation occupational handbook",
+          "href": "https://www.bls.gov/ooh/community-and-social-service/probation-officers-and-correctional-treatment-specialists.htm",
+          "note": "Employment, duties and entry."
+        },
+        {
+          "label": "O*NET counselor national wage table",
+          "href": "https://www.onetonline.org/link/localwages/21-1014.00?st=KY",
+          "note": "US row, 2025; combined occupation."
+        },
+        {
+          "label": "O*NET probation national wage table",
+          "href": "https://www.onetonline.org/link/localwages/21-1092.00?st=TX",
+          "note": "US row, 2025."
+        },
+        {
+          "label": "BLS OEWS 2025 methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "PDF page 4, wage definitions and exclusions."
+        },
+        {
+          "label": "New York mental health counselor requirements",
+          "href": "https://www.op.nysed.gov/professions/mental-health-counselors/license-requirements",
+          "note": "Education, examination and supervised experience."
+        },
+        {
+          "label": "California LPCC examinations",
+          "href": "https://bbs.ca.gov/exams/lpcc",
+          "note": "NCMHCE and state licensing examination."
+        },
+        {
+          "label": "SAMHSA sample plan",
+          "href": "https://store.samhsa.gov/sites/default/files/sma12-4097.pdf#page=27",
+          "note": "Printed page 25; PDF page 27."
+        },
+        {
+          "label": "Federal probation monthly report",
+          "href": "https://www.mtp.uscourts.gov/sites/mtp/files/PROB-0008.pdf#page=1",
+          "note": "PROB 8, page 1, Part B."
+        },
+        {
+          "label": "Federal supervision guidance",
+          "href": "https://www.uscourts.gov/about-federal-courts/probation-and-pretrial-services/post-conviction-supervision/overview-probation-and-supervised-release-conditions/chapter-2-initial-reporting-probation-office-probation-and",
+          "note": "Federal planning and referral process."
+        },
+        {
+          "label": "BLS percentile definitions",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Interpretation of wage thresholds."
+        },
+        {
+          "label": "HHS mental health information and psychotherapy notes",
+          "href": "https://www.hhs.gov/hipaa/for-professionals/faq/does-hipaa-provide-extra-protections-mental-health-information-compared-other-health.html",
+          "note": "Separately maintained psychotherapy notes have distinct protections."
+        },
+        {
+          "label": "HHS HIPAA privacy rule summary",
+          "href": "https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html",
+          "note": "Permitted disclosures and exceptions."
+        },
+        {
+          "label": "HHS Part 2 final rule fact sheet",
+          "href": "https://www.hhs.gov/hipaa/for-professionals/regulatory-initiatives/fact-sheet-42-cfr-part-2-final-rule/index.html",
+          "note": "Substance use records; last reviewed January 2026."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Compare expected costs, aid and debt."
+        },
+        {
+          "label": "California LPCC in-state application",
+          "href": "https://www.bbs.ca.gov/pdf/forms/lpc/lpc_app_st.pdf#page=3",
+          "note": "PDF page 3, exam sequencing for applicants."
+        }
+      ]
+    }
+  ]
+}

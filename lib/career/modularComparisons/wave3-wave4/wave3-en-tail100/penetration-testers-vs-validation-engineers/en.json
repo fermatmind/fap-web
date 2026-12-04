@@ -1,0 +1,526 @@
+{
+  "pairId": "penetration-testers-vs-validation-engineers",
+  "locale": "en",
+  "title": "Penetration Testers vs. Validation Engineers: Which Sign-Off Does the Record Support?",
+  "description": "Compare security assessment and validation careers by authorization, evidence ownership, U.S. wage scope and a five-minute paperwork exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A release reviewer has an accepted assessment summary for version R1. The quality packet asks for evidence covering version R2. The security assessor confirms what the signed summary covers. The validation engineer checks whether the R2 requirement still lacks acceptance evidence. Choose penetration testing if you want a career in authorized security assessment with a strong responsibility to communicate scope and limitations. Choose validation engineering if you want to connect written requirements to evidence and help a quality team decide whether the record supports an approval. The two roles can contribute to the same release, and the original summary can be accurate while the release requirement remains open.",
+    "roleA": {
+      "badgeTitle": "Penetration Testers",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Penetration Tester, Security Assessment Consultant",
+      "keywords": "Written authorization, scope statement, assessment report"
+    },
+    "roleB": {
+      "badgeTitle": "Validation Engineers",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Validation Engineer, Quality Validation Engineer",
+      "keywords": "Requirements traceability, acceptance evidence, deviation record"
+    },
+    "interviewBoundaryTitle": "Ask who owns the work",
+    "interviewBoundaryQuestions": [
+      "Who confirms authorization and report scope, and how does the team record a coverage limitation or disputed finding?",
+      "Who checks version-specific evidence against approved criteria, and who can accept or reject a deviation?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe work interests. Use them to choose activities to explore. Qualifications and job performance depend on other evidence."
+  },
+  "topology": {
+    "title": "Read the paperwork behind two different sign-offs",
+    "summary": "An assessment report has a particular authorized scope and period. A release review asks whether the evidence on file satisfies an approved requirement. Keep the two answers traceable.",
+    "ariaLabel": "Read the paperwork behind two different sign-offs",
+    "leftZoneTitle": "Penetration Testers",
+    "leftSteps": [
+      {
+        "title": "Read the written authorization record",
+        "detail": "Confirm the named owner, approved engagement label and relevant version in the governance packet."
+      },
+      {
+        "title": "Confirm what the report states",
+        "detail": "Read the assessment report and record its scope statement, qualifications and approval status."
+      },
+      {
+        "title": "Hand off the limits",
+        "detail": "Tell the authorized recipient what the accepted report covers. Any scope question goes back to its designated authority."
+      }
+    ],
+    "centerZoneTitle": "Versioned assessment evidence",
+    "upperBridge": {
+      "title": "From assessment to validation",
+      "line1": "Send the approved reference, version and documented limitations.",
+      "line2": "The receiving team still checks its own requirement."
+    },
+    "lowerBridge": {
+      "title": "From validation to assessment",
+      "line1": "Return a request that identifies the missing evidence record.",
+      "line2": "Keep responsibility with the assigned reviewer."
+    },
+    "rightZoneTitle": "Validation Engineers",
+    "rightSteps": [
+      {
+        "title": "Locate the acceptance criterion",
+        "detail": "Read the approved requirement and the release version to which it applies."
+      },
+      {
+        "title": "Check requirements traceability",
+        "detail": "Confirm that the evidence reference has the same scope, version and review status as the requirement. Record discrepancies as open."
+      },
+      {
+        "title": "Document the disposition",
+        "detail": "Provide the acceptance or deviation record to the assigned quality owner. The responsible release authority records its own decision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "Find out which decisions the job is expected to document. Organizations label both roles as assurance work, but their reports answer different questions and carry different obligations.",
+    "roleAColumn": "Penetration Testers",
+    "roleBColumn": "Validation Engineers",
+    "expandButtonLabel": "Show Where roles vary and Changing paths",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "An authorized security assessment report with the work period, approved scope, reviewed findings and limitations. The reader should be able to tell which claims received review and what remains unsettled.",
+        "roleB": "A requirements traceability record, protocol or acceptance package with reviewed evidence and any open deviation. A useful record links the requirement, version, evidence and reviewer to support a decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Documentation tools",
+        "roleA": "Written authorization, scope statement, approved document repository, assessment report and a record of review. In this comparison, the practical work samples use those administrative artifacts.",
+        "roleB": "Requirements list, evidence index, quality management records, audit trail and approval log. A document repository or change record can show what information a reviewer saw and when.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Authority and sign-off",
+        "roleA": "The organization assigns authority to approve the scope and determines who can receive the report. An assessor can describe what is documented. An approved assessment summary does not establish a general permission or a release decision.",
+        "roleB": "A validation engineer can prepare, review and recommend an evidentiary disposition within assigned responsibility. A designated quality or release authority may own acceptance or approval. The person maintaining the index may have a narrower role.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Work setting and trade-offs",
+        "roleA": "Consulting or dedicated assurance teams can work to engagement deadlines and handle sensitive records under client rules. You may need to defend a limitation to a reader who wants a simple answer. Ask about review time, confidentiality and travel.",
+        "roleB": "Manufacturing, product and regulated quality teams can review repeated releases, changes or audit evidence. A delayed document can hold the decision after other work ends. Ask how much time goes to review of requirements versus assembling records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Education and start",
+        "roleA": "Employers can ask for computer, security or related preparation, with expectations depending on the assignment. Review expectations for writing, responsible handling and supervision as well as technical background.",
+        "roleB": "Engineering and quality roles can expect technical preparation and employer-specific training. The industry matters. A regulated software assurance role may require knowledge of its quality system, while another job works with different products and evidence.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Where roles vary",
+        "roleA": "A consulting assignment may separate client communications, reviewers and report owners. An internal team may handle recurring assessment governance. Ask which written outputs an entry-level employee would be allowed to prepare.",
+        "roleB": "Medical-device production software and other industrial settings can use different governing frameworks. Check which standards apply and who controls deviations, approvals and changes after evidence is handed off.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Changing paths",
+        "roleA": "Scope clarification and careful evidence writing can transfer. Learn how to connect an organizational requirement, an accepted source document and the release version.",
+        "roleB": "Versioning, traceability and audit work can transfer. Build an understanding of formal authorization, obligations to report limitations and how an organization handles sensitive assessment records.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An R1 report reaches an R2 review",
+    "summary": "The same simulated release packet can look complete to the person who sees a signed summary and incomplete to the person tracing a particular requirement. The exercise is paper-only governance.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "The assessment register lists an accepted report for R1. The validation requirement applies to R2. The index contains no approved evidence that connects the R1 report to that requirement.",
+    "triggerCaveat": "The approval names and documents here belong to the simulation. The scenario has no real organization, environment, assessment activity or technical evidence.",
+    "rows": [
+      {
+        "stage": "State what is signed",
+        "roleLabel": "Assessment representative",
+        "tone": "roleA",
+        "verifiedFacts": "The signed summary is labeled R1 and identifies its approval.",
+        "openGaps": "There is no written record extending its coverage to R2.",
+        "actionAndApproval": "Record the limits in the handoff. Ask the authorized scope owner to review the discrepancy and preserve the R1 summary."
+      },
+      {
+        "stage": "Record what is missing",
+        "roleLabel": "Validation engineer",
+        "tone": "roleB",
+        "verifiedFacts": "The requirement and acceptance criterion are tied to R2.",
+        "openGaps": "There is no approved evidence for R2 and no accepted deviation.",
+        "actionAndApproval": "Leave the criterion open. Request the relevant documentation and assigned quality review through the established record channel."
+      },
+      {
+        "stage": "Verify distinct dispositions",
+        "roleLabel": "Scope owner and quality authority",
+        "tone": "roleB",
+        "verifiedFacts": "The two missing approvals can be identified separately.",
+        "openGaps": "Neither role has a signed basis to claim acceptance for R2 on the current record.",
+        "actionAndApproval": "The scope owner confirms the documented assessment boundary. The quality authority reviews the release evidence or records an authorized deviation. Preserve the two decisions separately."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close the review only on matching approved evidence",
+    "recoveryAcceptanceCriteria": "The record should show what R1 covers and which later documentation is accepted against the R2 criterion, or a valid documented deviation under the mock process. Confirm separate dates and approvers. An unsigned note or unchanged report label cannot close the open item.",
+    "defenseLayerNote": "The job is to make evidence limitations clear enough that a release reviewer sees the open decision. A complete assessment record and an accepted validation record are independent outcomes."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "Neither published category isolates the specialty title. Use the figures as broader labor-market references and compare actual offers directly.",
+    "salaryHeading": "What the U.S. wage figures measure",
+    "salaryBody": "The national parent-group distributions overlap. May 2025 U.S. BLS OEWS annual p10, p25, p50, p75 and p90 for Computer Occupations, All Other (15-1299) were $55,940, $79,370, $116,580, $157,500 and $188,470. O*NET maps Penetration Testers to that residual wage series. Industrial Engineers (17-2112), the broader wage series for Validation Engineers, were $74,370, $83,600, $102,440, $129,250 and $159,860. Both are U.S. annual straight-time gross wages for employees covered by the same May 2025 survey. Overtime premiums and benefits are excluded. The medians cannot be subtracted to isolate a specialty pay difference.\n\nSecurity assessment roles can offer salary, an hourly arrangement or a bonus plan with expectations for client work. Validation roles can be salaried or project-based, with separate compensation terms for travel or temporary assignment. Compare what is guaranteed and when contingent pay becomes payable.\n\nUse a five-year sheet to document net training costs after support, credentials, loan costs, paid training and regular earnings. Compare actual openings at similar levels in the same city on guaranteed cash, expected paid time, reimbursed expenses and any project gaps. Check a schedule with fewer billable or funded months rather than assuming every payment is assured.",
+    "certs": [
+      {
+        "name": "Authorization and professional preparation",
+        "officialScope": "The work requires employer or engagement authorization. NIST’s NICE Framework can help employers describe work and skills, and NIST’s CSF Govern function addresses assigned roles and authority.",
+        "workplaceBoundary": "Education or prior certificates do not convey authorization for any specific assignment. A public policy describes only the scope of that organization.",
+        "verificationTips": "Inspect the written authorization and reporting responsibilities for the role, then compare the employer’s actual preparation requirements.",
+        "officialLinks": [
+          {
+            "label": "NIST NICE Framework",
+            "href": "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center"
+          },
+          {
+            "label": "NIST Cybersecurity Framework",
+            "href": "https://www.nist.gov/cyberframework"
+          },
+          {
+            "label": "CISA federal reporting policy example",
+            "href": "https://www.cisa.gov/news-events/directives/bod-20-01-develop-and-publish-vulnerability-disclosure-policy"
+          }
+        ]
+      },
+      {
+        "name": "Validation and industry context",
+        "officialScope": "FDA computer software assurance guidance pertains to software used in medical-device production or quality management systems. Other settings may have different requirements for evidence and approvals.",
+        "workplaceBoundary": "A quality title does not itself grant acceptance or departure authority. The organization’s quality system identifies who handles decisions in its context.",
+        "verificationTips": "Check which regulator or customer rules apply, and who reviews acceptance evidence, changes and deviations.",
+        "officialLinks": [
+          {
+            "label": "FDA software assurance guidance",
+            "href": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/computer-software-assurance-production-and-quality-management-system-software"
+          },
+          {
+            "label": "FDA Quality Management System Regulation overview",
+            "href": "https://www.fda.gov/medical-devices/postmarket-requirements-devices/quality-management-system-regulation-qmsr"
+          }
+        ]
+      },
+      {
+        "name": "Project governance examples",
+        "officialScope": "California’s project management framework and Texas’s project delivery framework illustrate documented project governance in specific public contexts.",
+        "workplaceBoundary": "Neither framework is a personal credential or a universal obligation. An employer’s own policy may assign different roles.",
+        "verificationTips": "Check the actual project, applicable framework and named owner before assuming a written record will be accepted.",
+        "officialLinks": [
+          {
+            "label": "California Project Management Framework",
+            "href": "https://www.capmf.cdt.ca.gov/"
+          },
+          {
+            "label": "Texas Project Delivery Framework",
+            "href": "https://dir.texas.gov/technology-policy-and-planning/digital-project-services/project-delivery-framework"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to check before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Document ownership",
+        "question": "Which report or acceptance record would I be expected to prepare or review in my first six months?"
+      },
+      {
+        "label": "Review time",
+        "question": "How does the schedule account for controlled review, scope questions and revisions?"
+      },
+      {
+        "label": "Pay and expenses",
+        "question": "Which pay, expense reimbursement and project months are guaranteed in writing?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Which kind of evidence do you want to review?",
+    "summary": "Use the desk exercise to explore writing and governance. Check schedules, workplace restrictions and preparation separately.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Read an approval record",
+        "summary": "Find the named owner, date and version before using the approval.",
+        "interviewQuestions": [
+          "How does the team establish that an approval is current?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Link a claim to its evidence",
+        "summary": "Write a reference that ties a statement to the correct version and reviewer.",
+        "interviewQuestions": [
+          "What makes evidence acceptable for this job’s records?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Escalate a gap",
+        "summary": "Explain what is missing and why it matters to someone with authority.",
+        "interviewQuestions": [
+          "Who will review unresolved gaps and how is the answer recorded?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Controlled information",
+        "summary": "Some roles involve restrictions on document access and handling.",
+        "interviewQuestions": [
+          "Which materials can new staff read or share during training?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Deadlines and review",
+        "summary": "An engagement or release can have a deadline before all records are available.",
+        "interviewQuestions": [
+          "How does the team handle incomplete evidence when a deadline moves?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Contact and travel",
+        "summary": "Consulting, manufacturing and internal assurance can place different demands on time and location.",
+        "interviewQuestions": [
+          "Which travel or client meetings are part of this position?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who confirms authorization and report scope, and how does the team record a coverage limitation or disputed finding?",
+      "Who checks version-specific evidence against approved criteria, and who can accept or reject a deviation?"
+    ],
+    "crossTrackNote": "Decide whether you prefer responsibility for the assessment’s scope or the acceptance record, then compare the workplace you would join.",
+    "offlinePrintHint": "Use only synthetic material for a work sample. Ask permission before requesting an example from a real employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a signed summary and an open requirement",
+    "summary": "Choose either track. Read for one minute, draft a note for three minutes and check it for one. Both documents are synthetic. The references explain governance and evidence roles. No assessment activity, live system, or real release is involved.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "The assessment register contains accepted summary S1 for version R1 and a written approval naming R1. The summary has no coverage statement for R2. The designated assessment scope owner can confirm what the existing approval covers."
+      },
+      {
+        "text": "Validation requirement V2 specifies version R2 and calls for an accepted evidence reference for that version. The evidence field is blank and no deviation appears. The quality reviewer may accept the documented evidence or record an approved deviation. The person writing either note may record the gap but has no approval authority."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "NIST Cybersecurity Framework governance overview",
+        "href": "https://www.nist.gov/cyberframework"
+      },
+      {
+        "label": "FDA software assurance guidance overview",
+        "href": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/computer-software-assurance-production-and-quality-management-system-software"
+      }
+    ],
+    "taskA": {
+      "title": "A. Write the assessment handoff",
+      "instruction": "Identify the accepted record, its version and the missing coverage. Name the person who checks the boundary and preserve the validation status."
+    },
+    "taskB": {
+      "title": "B. Write the validation disposition note",
+      "instruction": "State what V2 requires, which evidence is present and which is missing. Name the quality reviewer and keep V2 open until the record changes."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass by meeting every Common check and every check for your selected track.",
+    "rubricItems": [
+      "Common: Identify S1 and its approved R1 scope and keep V2 open.",
+      "Common: Preserve the record gap and distinguish the two approval owners.",
+      "Track A: Route the coverage question to the assessment scope owner.",
+      "Track A: Do not extend S1 to R2 without an approved record.",
+      "Track B: Identify the missing accepted evidence or documented deviation for R2.",
+      "Track B: Route the open requirement to the quality reviewer."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "S1 is accepted for R1 under the written approval. No approved record extends that coverage to R2. I would log and route the coverage question to the assessment scope owner for confirmation. V2 remains open because it needs R2 evidence and currently has no recorded deviation. The quality reviewer owns that decision. I would preserve the signed summary and the gap without editing either approval record.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "V2 applies to R2 and needs an accepted evidence reference. S1 is already accepted for R1, and I cannot use it as R2 evidence on this record. V2 stays open with no documented deviation. I would send the evidence gap to the quality reviewer. The assessment scope owner separately verifies what S1 covers. Preserve both original records and do not mark the release criterion satisfied."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Choose one tool based on the decision you still need to make. Use the worksheet to keep your questions about scope ownership and evidence review separate.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Penetration Testers",
+        "href": "/en/career/jobs/penetration-testers"
+      },
+      {
+        "label": "Validation Engineers",
+        "href": "/en/career/jobs/validation-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "scope",
+      "question": "Does a signed assessment report approve a release?",
+      "answer": "It can provide evidence for a defined scope. The release authority still decides whether that evidence satisfies the requirement for the relevant version. A summary that describes one version does not automatically establish coverage for another."
+    },
+    {
+      "id": "credential",
+      "question": "Does a course or credential give someone authorization?",
+      "answer": "Education can prepare someone for professional work. The employer or engagement authority grants assignment-specific approval and defines the scope and reporting duties. Confirm the actual authorization and the employer’s conditions before taking responsibility."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare two job offers if neither wage series is exact?",
+      "answer": "Check salary, paid hours, bonuses, project duration and expenses in the offer. Ask whether higher levels take on responsibility for report review or acceptance, and watch for work that stays at copying records without learning evidence review. Compare same-city jobs at similar levels on guaranteed cash, funded months, benefits and travel."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "An approved document system can sort evidence references or show that a version field is empty. Approved drafting support can format a note. The designated people must verify scope, evidence and any acceptance or deviation. Formatting a status does not create authorization."
+    },
+    {
+      "id": "switch",
+      "question": "Which experience can move between the two roles?",
+      "answer": "Audit trails, clear limits and writing for a reviewer can transfer. The next job may still require different standards, evidence authority and domain knowledge. Ask which part of the record you would be trusted to review after onboarding."
+    },
+    {
+      "id": "work",
+      "question": "How can I explore the difference without using any real work records?",
+      "answer": "Use an invented document packet to separate an authorization gap from an acceptance gap. Then ask an employer what its entry-level staff may document, who signs off and how the team handles disagreements."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations and wage mapping",
+      "links": [
+        {
+          "label": "O*NET penetration testers overview",
+          "href": "https://www.onetonline.org/link/summary/15-1299.04"
+        },
+        {
+          "label": "O*NET validation engineers overview",
+          "href": "https://www.onetonline.org/link/summary/17-2112.02"
+        },
+        {
+          "label": "Assessment wage mapping",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.04"
+        },
+        {
+          "label": "Validation wage mapping",
+          "href": "https://www.onetonline.org/link/localwages/17-2112.02"
+        },
+        {
+          "label": "BLS Industrial Engineers",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/industrial-engineers.htm"
+        },
+        {
+          "label": "BLS May 2025 wage tables",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "label": "BLS May 2025 survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "govern",
+      "title": "Authorization and quality governance",
+      "links": [
+        {
+          "label": "CISA federal policy example",
+          "href": "https://www.cisa.gov/news-events/directives/bod-20-01-develop-and-publish-vulnerability-disclosure-policy"
+        },
+        {
+          "label": "NIST Cybersecurity Framework",
+          "href": "https://www.nist.gov/cyberframework"
+        },
+        {
+          "label": "NIST NICE Framework",
+          "href": "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center"
+        },
+        {
+          "label": "FDA computer software assurance guidance",
+          "href": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/computer-software-assurance-production-and-quality-management-system-software"
+        },
+        {
+          "label": "FDA Quality Management System Regulation overview",
+          "href": "https://www.fda.gov/medical-devices/postmarket-requirements-devices/quality-management-system-regulation-qmsr"
+        },
+        {
+          "label": "California Project Management Framework",
+          "href": "https://www.capmf.cdt.ca.gov/"
+        },
+        {
+          "label": "Texas Project Delivery Framework",
+          "href": "https://dir.texas.gov/technology-policy-and-planning/digital-project-services/project-delivery-framework"
+        }
+      ]
+    }
+  ]
+}

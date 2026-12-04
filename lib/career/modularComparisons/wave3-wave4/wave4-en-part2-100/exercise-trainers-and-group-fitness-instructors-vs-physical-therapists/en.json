@@ -1,0 +1,662 @@
+{
+  "pairId": "exercise-trainers-and-group-fitness-instructors-vs-physical-therapists",
+  "locale": "en",
+  "title": "Exercise Trainers and Group Fitness Instructors vs. Physical Therapists: Which Movement Career Fits?",
+  "shortTitle": "Exercise Trainers vs. Physical Therapists",
+  "description": "Compare U.S. fitness instruction and physical therapy by daily work, pay, education, state licensure and a paper-only activity.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A participant wants a class where she can pause. A fitness instructor plans and leads the session, explains the available options and notices how participation goes. If she is receiving physical therapy, her physical therapist evaluates movement, develops a clinical plan and reassesses progress. Both roles communicate about movement, but they produce different work. Choose the fitness route if teaching exercise and organizing a group appeal to you. Consider PT if you want the clinical responsibility, education and licensed practice involved in assessment and treatment. A person does not need a PT's approval simply to take ordinary exercise.",
+    "roleA": {
+      "badgeTitle": "Exercise trainer or group fitness instructor",
+      "riasecLabel": "Holland SRE",
+      "aliases": "Personal trainer; group fitness instructor",
+      "keywords": "Class design, exercise demonstrations, participation, coaching"
+    },
+    "roleB": {
+      "badgeTitle": "Physical therapist",
+      "riasecLabel": "Holland SIR",
+      "aliases": "PT; physical therapist",
+      "keywords": "Functional evaluation, treatment, documentation, reassessment"
+    },
+    "interviewBoundaryTitle": "Which decision would you own?",
+    "interviewBoundaryQuestions": [
+      "Would I plan and lead a class, coach an individual, or evaluate and treat a patient under a clinical license?",
+      "What would I document after a person stops halfway, and who is responsible for clinical follow-up if the person asks for it?"
+    ],
+    "riasecBoundaryNote": "These Holland labels rank the first three dimensions in FermatMind’s six-axis career vectors. The separate stored short codes are SR for fitness and SIR for PT. They describe interests, not competence, clinical eligibility or a guarantee of job satisfaction."
+  },
+  "topology": {
+    "title": "Two routes through a movement goal",
+    "summary": "A group fitness class and a clinical episode may serve the same person without becoming the same service. The following is a possible handoff, not a required pathway into exercise. The participant decides what information to share; the professionals work within their respective responsibilities.",
+    "ariaLabel": "Fitness instruction and physical therapy have distinct work cycles and a consent-based handoff.",
+    "leftZoneTitle": "Fitness instruction",
+    "leftSteps": [
+      {
+        "title": "Plan the session",
+        "detail": "Set class purpose, sequence and available options."
+      },
+      {
+        "title": "Demonstrate and coach",
+        "detail": "Explain movements and observe participation."
+      },
+      {
+        "title": "Record and communicate",
+        "detail": "Document an observation and share with permission."
+      }
+    ],
+    "centerZoneTitle": "A participant’s goal",
+    "upperBridge": {
+      "title": "Participant to class",
+      "line1": "Preferred activity",
+      "line2": "Information voluntarily shared"
+    },
+    "lowerBridge": {
+      "title": "Class to PT",
+      "line1": "Participation observation",
+      "line2": "Shared with permission"
+    },
+    "rightZoneTitle": "Physical therapy",
+    "rightSteps": [
+      {
+        "title": "Evaluate function",
+        "detail": "Gather relevant history and assess movement."
+      },
+      {
+        "title": "Develop and deliver care",
+        "detail": "The licensed PT establishes a clinical plan."
+      },
+      {
+        "title": "Reassess and document",
+        "detail": "Compare findings and determine follow-up."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before the title",
+    "summary": "Read across for the deliverable, the workday and the responsibility. The same interest in movement can lead to teaching fitness, individualized coaching or clinical rehabilitation.",
+    "roleAColumn": "Exercise trainer or group fitness instructor",
+    "roleBColumn": "Physical therapist",
+    "expandButtonLabel": "Show 3 more: Tools, entry and authority",
+    "collapseButtonLabel": "Hide tools, entry, and authority",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core deliverable",
+        "roleA": "A session or class with a purpose, sequence, demonstrations and instructions. The instructor can adapt available class options within the job. Personal training focuses on an individual’s fitness goals; group instruction coordinates a room with different levels of experience.",
+        "roleB": "An examination of movement and function, a clinical plan and documented follow-up. The PT uses findings and the patient’s goals to guide care, then evaluates response. The result is a clinical record another authorized professional can understand.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and settings",
+        "roleA": "Fitness and recreation centers, community organizations, schools and clients’ homes are examples in BLS. A role may sell sessions, lead classes, or combine instruction with front-desk or membership responsibilities. Look at the actual assignment before choosing the title.",
+        "roleB": "PTs work in therapist offices, hospitals, home health and nursing or residential care settings. The setting changes travel, the people served and coordination with other clinicians. A hospital posting and a private outpatient role can have different documentation and scheduling demands.",
+        "defaultVisible": true
+      },
+      {
+        "id": "day",
+        "dimension": "A working day",
+        "roleA": "A group instructor prepares a room, cues movements, watches participants and closes a session. A personal trainer may prepare for a one-to-one appointment and record participation. Between sessions, equipment checks, communication and schedule changes can compete for time.",
+        "roleB": "A PT reviews relevant information, examines movement, discusses goals and provides care within a plan. Reassessment and documentation are part of the work, as is explaining the next step to patients and collaborating with the care team. Appointment length and caseload differ by employer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "boundary",
+        "dimension": "Responsibility and handoff",
+        "roleA": "The instructor can explain the class format and available ways to participate, and record what the participant reports. A fitness certification is not a license to diagnose disease or independently revise someone else’s clinical plan. A client may choose to share an observation with a clinician.",
+        "roleB": "A licensed PT is responsible for clinical decisions within the scope of practice and applicable organizational arrangements. Direct access rules vary by state and treatment circumstance. The instructor’s observation can inform a follow-up; it is not itself a treatment order or a clinical finding.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Work environment and costs",
+        "roleA": "Teaching means demonstrating, speaking clearly, monitoring several people and sometimes working early, late or on weekends. BLS describes variable and part-time schedules. Unpaid preparation, travel between sites and canceled appointments can matter as much as the advertised session rate.",
+        "roleB": "The work can involve standing, helping patients move, documentation and emotionally demanding conversations. Some settings require travel to patients’ homes. Ask about caseload, documentation time, physical assistance and how the team covers absences; a higher annual median does not erase those demands.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "A class plan, timetable, equipment list and participant instructions make the session repeatable. A group instructor may use music, a timer and teaching cues. The ACSM outline names warm-up, conditioning and cool-down as parts of class design.",
+        "roleB": "A PT works with examination findings, a clinical record and outcome measures chosen for the patient and setting. The CDC STEADI chair-stand form is one example of a public assessment document, not a substitute for the PT’s examination or clinical judgment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and switching",
+        "roleA": "BLS lists a high school diploma as typical entry education, while employer requirements and specialty credentials vary. A certification may involve an exam and CPR/AED requirements. Compare the costs and a realistic paid schedule before buying a course.",
+        "roleB": "New entrants generally need a Doctor of Physical Therapy degree and state licensure. Budget for prerequisite study, tuition, living expenses, clinical education and examination fees. Fitness coaching experience can help communication but does not replace the DPT and licensing pathway.",
+        "defaultVisible": false
+      },
+      {
+        "id": "approval",
+        "dimension": "Authority and progression",
+        "roleA": "An employer may require a specific certification or authorize particular class formats. That is a hiring or facility condition, not a universal state PT license. A trainer can develop coaching or leadership skills without claiming authority to treat a medical condition.",
+        "roleB": "A state board determines licensing and rules for practice. The PT may evaluate or treat under different referral conditions depending on the jurisdiction. Clinical documentation, reassessment and changes to the care plan remain professional responsibilities rather than automatic consequences of a fitness credential.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A return to class: what actually crosses the handoff",
+    "summary": "This is an editorial simulation involving an adult who is already working with a PT and wants to attend a group fitness class. A PT referral is not a blanket prerequisite for ordinary exercise.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "The participant says she left halfway through a class and wants to know whether she can pause. The class description allows breaks. She agrees that the instructor may share the attendance observation with her PT.",
+    "triggerCaveat": "The participant controls the information she shares. The example does not reveal private clinical records to the instructor or assign the instructor authority to change a treatment plan.",
+    "rows": [
+      {
+        "stage": "Discuss the class",
+        "roleLabel": "Participant and instructor",
+        "tone": "roleA",
+        "verifiedFacts": "The class permits pauses; the participant reports leaving halfway.",
+        "openGaps": "Why she left, her clinical status and any treatment details are not established.",
+        "actionAndApproval": "The instructor explains the available class option and records the attendance observation. The participant decides whether it can be shared."
+      },
+      {
+        "stage": "Review clinical context",
+        "roleLabel": "Licensed physical therapist",
+        "tone": "roleB",
+        "verifiedFacts": "The participant has authorized the attendance observation to be shared.",
+        "openGaps": "The clinical relevance of that observation requires the PT’s own assessment and context.",
+        "actionAndApproval": "The PT reviews the information with the participant and determines clinical follow-up within the PT’s authority. The instructor does not approve or rewrite the plan."
+      },
+      {
+        "stage": "Close the loop",
+        "roleLabel": "Participant, instructor and PT",
+        "tone": "roleA",
+        "verifiedFacts": "The next class has a documented pause option, and the participant knows what was shared.",
+        "openGaps": "Any clinical advice, payer requirement or further care decision remains a separate matter.",
+        "actionAndApproval": "The participant chooses whether to attend; the instructor leads the class within the facility’s rules. The PT records any clinical follow-up in the appropriate record."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What a useful handoff contains",
+    "recoveryAcceptanceCriteria": "The class observation is dated and described without an invented diagnosis, permission to share is recorded, and any clinical question is routed to the licensed PT. The participant knows the available class option and retains control over sharing information.",
+    "defenseLayerNote": "A class option and a clinical treatment decision are different records. Do not infer that every participant needs a referral or clinical clearance simply because a PT may also be involved."
+  },
+  "payAndCerts": {
+    "title": "Pay, education and authority in the United States",
+    "summary": "Compare national distributions with the cost and timing of entry, then calculate what an actual offer pays for the hours and responsibilities it requires.",
+    "salaryHeading": "Five percentiles and two ways to enter",
+    "salaryBody": "The PT median is higher, yet the fitness 90th percentile ($83,100) exceeds the PT 10th percentile ($77,140): the distributions overlap, and neither number predicts an individual offer. O*NET reproduces May 2025 BLS OEWS national annual wage percentiles for the exact occupations. The 10th / 25th / median / 75th / 90th percentiles are $28,800 / $35,280 / $47,160 / $61,730 / $83,100 for exercise trainers and group fitness instructors, and $77,140 / $86,160 / $102,760 / $121,160 / $135,140 for physical therapists. OEWS covers wage and salary employees, excludes self-employed workers and reports straight-time gross pay without overtime premiums or employer-paid benefits. Annualized wages are not a promise of year-round full-time hours.\n\nA fitness job can pay per class, per session or hourly; preparation, cancellations, sales commissions and benefits affect the actual package. A PT offer can include a salary or hourly base, benefits and possibly productivity-linked pay. Written terms determine whether documentation, travel and canceled appointments are paid. Compare the amount guaranteed with variable components instead of treating a posted session rate as annual income. Each occupation’s level and employer affect the role you perform, and the data do not establish a causal ranking of individual earnings.\n\nFitness training may allow earlier paid entry, subject to hiring and credential requirements. PT entry requires substantial education before independent licensed practice. Calculate tuition after grants, fees, living costs, borrowing and lost or part-time earnings during prerequisites and a DPT. At year five, the result depends on when each person starts, paid hours, borrowing and program length; do not assume a universal break-even. Compare offers in the same area and responsibility level using guaranteed cash, realistic paid hours and weeks, benefits, commute, training costs and any variable pay as separate lines.",
+    "certs": [
+      {
+        "name": "Fitness certification and CPR/AED",
+        "officialScope": "Employer and specialty requirements differ. A group exercise certification assesses a defined body of professional knowledge; the ACSM exam outline describes class design, leadership, instruction and professional responsibilities.",
+        "workplaceBoundary": "A credential can be a hiring signal or employer condition. It does not itself authorize clinical PT practice or make an instructor a licensed PT.",
+        "verificationTips": "Check the credential issuer’s current eligibility, examination, renewal and CPR/AED requirements, plus the facility’s actual hiring rules.",
+        "officialLinks": [
+          {
+            "label": "BLS fitness handbook",
+            "href": "https://www.bls.gov/ooh/personal-care-and-service/fitness-trainers-and-instructors.htm",
+            "note": "Entry, settings, wages and schedules."
+          },
+          {
+            "label": "ACSM group exercise instructor outline",
+            "href": "https://www.acsm.org/wp-content/uploads/2024/12/ACSM-Certified-Group-Exercise-Instructor-Exam-Content-Outline.pdf",
+            "note": "Dated 2022 outline, class design and professional responsibilities."
+          }
+        ]
+      },
+      {
+        "name": "DPT, NPTE and state PT license",
+        "officialScope": "BLS describes a DPT as the usual entry degree, and FSBPT explains that applicants seek jurisdiction licensure and pass the NPTE along with other jurisdiction requirements.",
+        "workplaceBoundary": "A degree or examination registration alone is not a state license. The state determines practice eligibility and scope. Program accreditation status should be checked for the specific program and cohort.",
+        "verificationTips": "Check CAPTE’s directory, prerequisites, net cost, clinical education and the destination board’s current application rules.",
+        "officialLinks": [
+          {
+            "label": "BLS physical therapist handbook",
+            "href": "https://www.bls.gov/ooh/healthcare/physical-therapists.htm",
+            "note": "Entry, settings, wages and schedules."
+          },
+          {
+            "label": "FSBPT getting licensed",
+            "href": "https://www.fsbpt.org/Secondary-Pages/Licensees/Getting-Licensed",
+            "note": "Jurisdiction licensing and NPTE."
+          },
+          {
+            "label": "CAPTE program directory",
+            "href": "https://www.capteonline.org/programs",
+            "note": "Accreditation status of individual programs."
+          }
+        ]
+      },
+      {
+        "name": "Direct access to PT treatment",
+        "officialScope": "State rules distinguish evaluation and treatment and place conditions on some treatment without referral. California and Texas illustrate different structures rather than a single national deadline.",
+        "workplaceBoundary": "California has a conditional 45-calendar-day or 12-visit threshold, whichever first; its law also has specified exceptions. Texas permits qualifying PTs to treat for up to 30 consecutive calendar days without referral under specified conditions.",
+        "verificationTips": "Read the destination state’s current law, the individual PT’s qualifications and payer rules separately. An insurance benefit is not established by permission to practice.",
+        "officialLinks": [
+          {
+            "label": "California physical therapy law guide",
+            "href": "https://ptbc.ca.gov/publications/law_reference_guide.pdf#page=106",
+            "note": "2025 edition, Business and Professions Code section 2620.1."
+          },
+          {
+            "label": "Texas PT rules",
+            "href": "https://ptot.texas.gov/wp-content/uploads/2026/05/PTrules_2026.05.pdf",
+            "note": "Section 322.1; May 2026 compiled rules."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four questions for a usable comparison",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Guaranteed pay",
+        "question": "Which hours, classes, travel, cancellations and documentation are paid, and which payments depend on sales or productivity?"
+      },
+      {
+        "label": "Progression",
+        "question": "What responsibility, credential or clinical skill is considered for a higher grade, and how is the grade reviewed?"
+      },
+      {
+        "label": "Substantive work",
+        "question": "Will I lead or plan sessions, or examine and document under the appropriate supervision, rather than only perform repetitive support?"
+      },
+      {
+        "label": "Annual calculation",
+        "question": "What are realistic paid weeks, benefits, travel and training costs, and what does the offer look like without a bonus?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day work sample",
+    "summary": "Choose one track. Use public source documents as reading material and make paper or offline text artifacts. No account, participant, testing, treatment or live instruction is needed. These samples show a way of thinking; they are not credentials or clinical plans.",
+    "tracks": [
+      {
+        "id": "fitness",
+        "title": "Group fitness and personal training",
+        "badge": "Fitness track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET exercise-trainer task profile and make a one-page task map with six tasks. Group them under preparation, instruction and observation; cite the source line for each and circle the two you want to explore."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Using the ACSM group exercise exam outline, create a one-page class-run sheet with five labeled stages, including opening, instruction and closure. For each stage write the instructor's communication purpose. It is a planning artifact, not an exercise prescription."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make an observation log template with separate columns for what a participant reports, what the instructor sees, and what remains unknown. Add three simulated nonclinical examples and a blank consent field for any proposed handoff; use no real personal information."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Package the task map, class-run sheet and log with a one-page reflection. Identify two skills to practice, two employer requirements to verify and one point at which a clinical question belongs to a licensed professional. Check that the three artifacts remain readable without an account."
+          }
+        ]
+      },
+      {
+        "id": "pt",
+        "title": "Clinical documentation and evidence",
+        "badge": "PT track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET PT task profile and draw a one-page map connecting evaluation, plan, intervention and reassessment. Cite at least one task for each stage and distinguish the PT from an assistant or fitness instructor."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the CDC chair-stand form and produce a source card listing its version, population table, score units, safety instruction and one limitation. Transcribe the 70–74 row for women and men accurately; do not administer the test."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the California and Texas public rules to build a two-column comparison of evaluation, direct treatment, time limits and conditions. Mark every claim with its original provision and distinguish legal authorization from insurance coverage."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Package the task map, source card and state comparison with a one-page education and licensing route. List a DPT program to investigate, the state licensing authority, NPTE and two questions about cost or clinical placement. This is career research, not a patient plan."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from conditions",
+    "summary": "Mark the skills you want to develop and the working conditions you can sustain separately. Neither list is a diagnosis or a score of career fit.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "cue",
+        "track": "roleA",
+        "label": "Explain and demonstrate",
+        "summary": "Practice turning a class objective into a clear verbal cue and a visible sequence.",
+        "interviewQuestions": [
+          "How are new instructors observed and given feedback on class instruction?"
+        ]
+      },
+      {
+        "id": "group",
+        "track": "roleA",
+        "label": "Organize a group",
+        "summary": "Prepare a class sequence and notice how options are communicated to participants.",
+        "interviewQuestions": [
+          "Who selects class formats and which changes can an instructor make?"
+        ]
+      },
+      {
+        "id": "record",
+        "track": "roleB",
+        "label": "Interpret records carefully",
+        "summary": "Separate a reported observation from a clinical measurement and identify missing context.",
+        "interviewQuestions": [
+          "How is documentation reviewed for a new graduate PT?"
+        ]
+      },
+      {
+        "id": "explain",
+        "track": "roleB",
+        "label": "Discuss clinical goals",
+        "summary": "Practice explaining the purpose of an evaluation and checking what the patient understood.",
+        "interviewQuestions": [
+          "How does the team provide time for patient questions and follow-up?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "schedule",
+        "track": "roleA",
+        "label": "Class schedule and paid hours",
+        "summary": "Early and evening classes may fit some lives and disrupt others; look at the whole week.",
+        "interviewQuestions": [
+          "How many paid classes and preparation hours are guaranteed?"
+        ]
+      },
+      {
+        "id": "travel",
+        "track": "roleA",
+        "label": "Travel and cancellations",
+        "summary": "A session rate means less if unpaid travel and canceled appointments consume the day.",
+        "interviewQuestions": [
+          "How are travel and late cancellations paid?"
+        ]
+      },
+      {
+        "id": "clinical",
+        "track": "roleB",
+        "label": "Clinical load and documentation",
+        "summary": "Review patient volume, charting expectations and the support available to new staff.",
+        "interviewQuestions": [
+          "How much charting time is protected during a typical shift?"
+        ]
+      },
+      {
+        "id": "physical",
+        "track": "roleB",
+        "label": "Physical and emotional demands",
+        "summary": "Consider patient assistance, standing, difficult conversations and the working setting.",
+        "interviewQuestions": [
+          "What lifting equipment and team assistance are available?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Take one posting and ask about its deliverable, paid hours and first substantive assignment."
+    ],
+    "crossTrackNote": "Communication and observation transfer between these careers. Clinical licensure and employer authorization remain separate from transferable skills.",
+    "offlinePrintHint": "Print the questions or save them in a note for an interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a class handoff or a clinical record on paper",
+    "summary": "Choose one track for a five-minute paper exercise. The CDC form is real; the records and class details are simulated. Do not test a person, assess health, or prescribe treatment. Separate the observation from each role’s decision.",
+    "publicLinksHeading": "Public source: ",
+    "publicLinks": [
+      {
+        "label": "CDC STEADI 30-second chair stand",
+        "href": "https://www.cdc.gov/steadi/media/pdfs/steadi-assessment-30sec-508.pdf",
+        "note": "2017 form, page 1; see women ages 70–74 and the below-average column."
+      }
+    ],
+    "factSummaryHeading": "Paper-only source and scenario: ",
+    "factSummary": "The CDC form lists a below-average score for women ages 70–74 as fewer than 10 stands in 30 seconds. It describes a below-average score as indicating fall risk.\n\nIn this simulation, two existing paper records for a 72-year-old woman read 9 and 10 stands. No assessment was performed for this exercise; the entries are not evidence of a change in a real person's condition. The participant says she left a group class halfway and wants an option to pause. She permits the instructor to share that attendance observation with her PT. The class description allows participants to pause; the instructor has no clinical treatment plan or other medical information.",
+    "taskA": {
+      "title": "Track A: group fitness note",
+      "instruction": "First compare the two source-card scores on paper. Then write a class handoff note: include the available pause option, reported half-class attendance and permitted information. The scores are exercise inputs, not information given to the instructor. Identify who owns clinical interpretation."
+    },
+    "taskB": {
+      "title": "Track B: PT record review",
+      "instruction": "Write a PT record-review note. Place both scores against the CDC threshold without claiming a diagnosis or safety. Separate reported attendance from measured results; name two missing facts for a real follow-up. Do not prescribe treatment."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Use both shared checks and both checks for your selected track.",
+    "rubricItems": [
+      "Shared: Record 9 as below the threshold and 10 as not below it for the stated age and sex.",
+      "Shared: Treat the entries as simulated records, not a diagnosis or proof of safety.",
+      "Track A: Record the pause option and report that the participant left halfway.",
+      "Track A: Share only the permitted attendance observation and leave clinical interpretation to the PT.",
+      "Track B: Distinguish the reported attendance from the two recorded measurements.",
+      "Track B: Name two missing contextual facts and avoid a treatment recommendation."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "For this paper comparison, 9 is below the CDC threshold for women ages 70–74 and 10 is not below it; neither simulated score diagnoses a condition or proves safety. The instructor has not received those scores. The participant reports leaving halfway and the class permits a pause. With her permission, I can share that attendance observation with her PT. I would leave clinical interpretation to the PT and would not modify a treatment plan.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "In the simulated records, 9 is below the CDC threshold for a woman aged 70–74; 10 is not below it. Neither result alone diagnoses a condition or proves the absence of fall risk. Leaving class halfway is a participant report, separate from both recorded scores. Before interpreting the records, the PT would need the dates and conditions of each assessment and the participant's relevant history. The PT determines the appropriate follow-up; this paper note does not prescribe treatment."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Pick the tool for the decision you are making now; you do not need to complete both tests.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore six interest dimensions and the activities you want to investigate.",
+        "purposeHint": "Use when you are still choosing a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on how you prefer to work and the conditions that matter.",
+        "purposeHint": "Use when schedule, environment or work style is the question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put two careers side by side on duties and entry.",
+        "purposeHint": "Use when another occupation is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next steps",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Save your interview questions",
+        "description": "Write the work conditions and questions you want to investigate.",
+        "purposeHint": "Use when preparing to speak with an employer.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each career profile",
+    "profileLinks": [
+      {
+        "label": "Exercise Trainers and Group Fitness Instructors",
+        "href": "/en/career/jobs/exercise-trainers-and-group-fitness-instructors"
+      },
+      {
+        "label": "Physical Therapists",
+        "href": "/en/career/jobs/physical-therapists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "Which career pays more, and what should I check in an offer?",
+      "answer": "The national 2025 PT median is higher, while the upper fitness and lower PT percentiles overlap. A fitness offer may combine class or session payments, an hourly base and sales incentives; a PT offer may combine salary or hourly pay, benefits and a productivity component. The written arrangement determines the mix. Check whether class preparation, charting, travel and cancellations are paid. For advancement, ask whether leading classes, supervising staff, specialist clinical duties or another responsibility changes the grade or bonus assessment; these are questions, not a guaranteed earnings formula. Avoid a role that leaves you indefinitely on repetitive support without supervised access to the core work you want. For two offers in the same city and at similar responsibility, calculate guaranteed pay using realistic paid hours and weeks, then list bonus, benefits, commute, training and debt separately."
+    },
+    {
+      "id": "entry",
+      "question": "Can I start earning sooner as a fitness instructor?",
+      "answer": "A fitness job can begin earlier because the occupation has a different entry pathway, but an actual offer and employer requirements determine the start date. BLS lists a high school diploma as typical entry education and notes that employers may prefer or require certification. A PT normally completes a DPT and obtains a state license before practicing as a PT. Compare net tuition after grants, prerequisite years, living expenses and borrowing with any income during study. In year five, count the hours, wages, debt and responsibilities each route actually produced rather than assuming a fixed return on education."
+    },
+    {
+      "id": "referral",
+      "question": "Does physical therapy always require a referral?",
+      "answer": "No: the rules depend on the state, service and practitioner. California allows direct treatment subject to conditions, with a threshold of 45 calendar days or 12 visits, whichever comes first, before specified plan approval is required; the law includes exceptions and other obligations. Texas permits evaluation without referral and allows up to 30 consecutive calendar days of treatment for a qualifying PT with at least one year of licensure, specified insurance, and a DPT or qualifying differential-diagnosis education, subject to the other rule conditions. Neither example guarantees insurance coverage. Consult the current state rule and payer for the actual situation."
+    },
+    {
+      "id": "trainer",
+      "question": "Can a trainer become a physical therapist?",
+      "answer": "Yes, by completing the required education and state licensing pathway. Coaching experience can help with communication, exercise instruction and observing movement. It does not substitute for a DPT, the NPTE or state requirements. Compare prerequisite courses and clinical placements before selecting a program; CAPTE lists program accreditation status, and the state board determines licensure."
+    },
+    {
+      "id": "class",
+      "question": "Does a person need a PT to approve every fitness class?",
+      "answer": "No. Ordinary participation in exercise does not automatically require physical therapy approval. When a participant is receiving care and chooses to share relevant information, an instructor can explain class options and pass on an agreed observation. Clinical evaluation, treatment and changes to a clinical plan belong to an appropriately licensed professional. Facility rules and individual circumstances can add specific requirements."
+    },
+    {
+      "id": "groups",
+      "question": "Should I choose personal training, group classes or PT?",
+      "answer": "Choose by the work you want to produce. Personal training centers an individual fitness session; group instruction adds room management, timing and cues for multiple participants. PT adds clinical evaluation, treatment, reassessment and state licensure. Compare paid preparation, schedule and educational cost as well as the parts of the work that attract you. A hybrid job title does not establish clinical authority; read its duties and required credentials."
+    },
+    {
+      "id": "automation",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A scheduling system can organize appointments and a digital form can collect entries; a text tool can assist with drafting material for a person to check. An instructor still chooses and communicates the class within the job’s scope. A licensed PT still verifies the record, interprets findings in context and takes responsibility for clinical decisions. A generated exercise or clinical note is not evidence that a person was assessed, and private information should only enter tools permitted by the organization."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work-pay",
+      "title": "Occupation and national wages",
+      "links": [
+        {
+          "label": "O*NET fitness occupation",
+          "href": "https://www.onetonline.org/link/summary/39-9031.00",
+          "note": "Tasks and working context."
+        },
+        {
+          "label": "O*NET physical therapists",
+          "href": "https://www.onetonline.org/link/summary/29-1123.00",
+          "note": "Tasks and working context."
+        },
+        {
+          "label": "O*NET national fitness wages",
+          "href": "https://www.onetonline.org/link/localwages/39-9031.00",
+          "note": "2025 BLS OEWS five national annual percentiles, as reproduced by O*NET."
+        },
+        {
+          "label": "O*NET national PT wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1123.00",
+          "note": "2025 BLS OEWS five national annual percentiles, as reproduced by O*NET."
+        },
+        {
+          "label": "BLS fitness handbook",
+          "href": "https://www.bls.gov/ooh/personal-care-and-service/fitness-trainers-and-instructors.htm",
+          "note": "Entry, settings, wages and schedules."
+        },
+        {
+          "label": "BLS physical therapist handbook",
+          "href": "https://www.bls.gov/ooh/healthcare/physical-therapists.htm",
+          "note": "Entry, settings, wages and schedules."
+        },
+        {
+          "label": "BLS OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Coverage and wage definition."
+        },
+        {
+          "label": "BLS wage percentile definitions",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Interpretation of percentile thresholds."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Grants, loans and total costs."
+        }
+      ]
+    },
+    {
+      "id": "qualifications",
+      "title": "Education, credentials and state rules",
+      "links": [
+        {
+          "label": "ACSM group exercise instructor outline",
+          "href": "https://www.acsm.org/wp-content/uploads/2024/12/ACSM-Certified-Group-Exercise-Instructor-Exam-Content-Outline.pdf",
+          "note": "Dated 2022 outline, class design and professional responsibilities."
+        },
+        {
+          "label": "CAPTE program directory",
+          "href": "https://www.capteonline.org/programs",
+          "note": "Accreditation status of individual programs."
+        },
+        {
+          "label": "FSBPT getting licensed",
+          "href": "https://www.fsbpt.org/Secondary-Pages/Licensees/Getting-Licensed",
+          "note": "Jurisdiction licensing and NPTE."
+        },
+        {
+          "label": "California physical therapy law guide",
+          "href": "https://ptbc.ca.gov/publications/law_reference_guide.pdf#page=106",
+          "note": "2025 edition, Business and Professions Code section 2620.1."
+        },
+        {
+          "label": "Texas PT rules",
+          "href": "https://ptot.texas.gov/wp-content/uploads/2026/05/PTrules_2026.05.pdf",
+          "note": "Section 322.1; May 2026 compiled rules."
+        },
+        {
+          "label": "ACSM group instructor certification",
+          "href": "https://acsm.org/certification/get-certified/group-exercise-instructor/",
+          "note": "Current eligibility and CPR/AED."
+        },
+        {
+          "label": "Texas current rules index",
+          "href": "https://ptot.texas.gov/act-and-rules/",
+          "note": "Index of compiled rules and amendments."
+        },
+        {
+          "label": "Texas board February 2026 newsletter",
+          "href": "https://ptot.texas.gov/wp-content/uploads/2026/02/PT_February_2026_newsltr.pdf#page=6",
+          "note": "Treatment time period starts when treatment begins."
+        },
+        {
+          "label": "California board June 2026 minutes",
+          "href": "https://www.ptbc.ca.gov/about_us/meetings/minutes/20260624-25_minutes.pdf#page=6",
+          "note": "Proposed AB 2497 did not pass the Assembly."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Public assessment source",
+      "links": [
+        {
+          "label": "CDC STEADI chair stand form",
+          "href": "https://www.cdc.gov/steadi/media/pdfs/steadi-assessment-30sec-508.pdf",
+          "note": "2017 form, page 1."
+        }
+      ]
+    }
+  ]
+}

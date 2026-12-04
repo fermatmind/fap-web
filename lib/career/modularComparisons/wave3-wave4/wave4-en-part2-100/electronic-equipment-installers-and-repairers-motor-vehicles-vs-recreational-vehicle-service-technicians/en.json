@@ -1,0 +1,598 @@
+{
+  "pairId": "electronic-equipment-installers-and-repairers-motor-vehicles-vs-recreational-vehicle-service-technicians",
+  "locale": "en",
+  "title": "Vehicle Electronics Installers vs. RV Service Technicians: Device Depth or Living-System Breadth?",
+  "shortTitle": "Vehicle Electronics vs. RV Service Technicians",
+  "description": "Compare vehicle electronics and RV service work, U.S. pay, training and credentials. Try a five-minute paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A driver cannot hear navigation prompts, while a water fixture in the same RV is leaking. One repair focuses on the installed electronic device; the other involves the vehicle’s living systems. Motor vehicle electronics installers and repairers install or diagnose sound, navigation, communications and security devices. RV service technicians work across RV or trailer systems, including furnaces, air conditioning, water, propane and electrical components. Both may encounter electrical equipment, but their deliverables and training can differ. Compare the actual service order and the scope of the job before choosing.",
+    "roleA": {
+      "badgeTitle": "Electronic Equipment Installers and Repairers, Motor Vehicles",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Vehicle electronics installer; car stereo installer",
+      "keywords": "Stereo, navigation, security, voltmeter"
+    },
+    "roleB": {
+      "badgeTitle": "Recreational Vehicle Service Technicians",
+      "riasecLabel": "Holland RCI",
+      "aliases": "RV technician; recreational vehicle service technician",
+      "keywords": "Furnace, water, propane, inverter"
+    },
+    "interviewBoundaryTitle": "Ask what you will hand over",
+    "interviewBoundaryQuestions": [
+      "Which devices will I install or diagnose, and who checks the completed work?",
+      "Which RV systems will I learn, and who handles work outside my training?"
+    ],
+    "riasecBoundaryNote": "The badges are the top three dimensions of the FermatMind interest vectors. O*NET lists RCI for vehicle electronics and RC for RV service. Interests guide exploration; they do not establish skill or permission."
+  },
+  "topology": {
+    "title": "One RV, two service records",
+    "summary": "A fictional customer reports silent navigation prompts and a leaking water fixture. A device record and a living-system record describe different work; neither establishes that the entire vehicle is ready for handover.",
+    "ariaLabel": "Vehicle electronics and RV service records meet at a shop handoff.",
+    "leftZoneTitle": "Electronics order",
+    "leftSteps": [
+      {
+        "title": "Identify the device",
+        "detail": "Record the navigation unit and reported audio symptom."
+      },
+      {
+        "title": "Document the check",
+        "detail": "Separate the observed result from an unverified cause."
+      },
+      {
+        "title": "Hand off",
+        "detail": "Report what was checked and what remains open."
+      }
+    ],
+    "centerZoneTitle": "Customer RV",
+    "upperBridge": {
+      "title": "Device record",
+      "line1": "Device identification",
+      "line2": "Function and open gaps"
+    },
+    "lowerBridge": {
+      "title": "Vehicle record",
+      "line1": "Water-system status",
+      "line2": "Pending work and handoff"
+    },
+    "rightZoneTitle": "RV service order",
+    "rightSteps": [
+      {
+        "title": "Identify the system",
+        "detail": "Record the fixture and the customer’s report."
+      },
+      {
+        "title": "Document service",
+        "detail": "Record the water-system work and verification status."
+      },
+      {
+        "title": "Coordinate handoff",
+        "detail": "Collect outstanding device and living-system information."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before the title",
+    "summary": "The roles overlap on vehicle electrical equipment, but the device and the whole RV create different service questions.",
+    "roleAColumn": "Electronic Equipment Installers and Repairers, Motor Vehicles",
+    "roleBColumn": "Recreational Vehicle Service Technicians",
+    "expandButtonLabel": "Show 3 more rows: Entry and transition, Employers and industry cycles, Evidence of readiness",
+    "collapseButtonLabel": "Hide the extra 3 dimensions",
+    "rows": [
+      {
+        "id": "row-0",
+        "dimension": "Primary deliverable",
+        "roleA": "A device installation or diagnosis record tied to the correct vehicle and equipment. A completed audio check concerns the device and its connections; it does not certify unrelated vehicle systems.",
+        "roleB": "A service record for the assigned RV or trailer systems, with the complaint, work and verification status. An individual technician may specialize, so the job description decides which systems are actually assigned.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-1",
+        "dimension": "Work object and sequence",
+        "roleA": "Trace a customer’s report to a particular stereo, security, communication or navigation device. Identify the model, document the symptom and record the result of the assigned check.",
+        "roleB": "A single service order can cover a furnace, air conditioner, water fixture or electrical system. Identify which complaint belongs to which system and whether another specialist must be involved.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Decision and approval",
+        "roleA": "The installer can perform the tasks assigned by the employer and report an unresolved issue. A job title alone does not establish authority to approve extra repairs or return a vehicle.",
+        "roleB": "The technician records work and outstanding conditions within assigned scope. Customer authorization for additional work and the shop’s release process must be established from the real order and employer procedures.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "One frontline tool and material set",
+        "roleA": "O*NET lists testing instruments such as voltmeters and oscilloscopes. Vehicle-specific documentation, connectors and a device model identify what the worker is evaluating. A meter reading is evidence only when its context is recorded.",
+        "roleB": "A service technician works with system documentation, electrical test equipment, plumbing materials and components that may include propane lines. The specific tools and procedures depend on the assigned system and employer training.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Work environment and friction",
+        "roleA": "A shop job may involve reaching into a vehicle interior, repeated fitting and customer deadlines. Ask how the employer provides vehicle-specific information and what happens when an advertised device is incompatible or parts are delayed.",
+        "roleB": "RV work can involve confined compartments, awkward postures and multiple systems on one order. Some businesses provide mobile service. Ask about lifting, weather, travel, scheduling and how a technician escalates work beyond training.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Entry and transition",
+        "roleA": "A high school diploma or equivalent and moderate-term on-the-job training are BLS entry descriptors, not a promise of a specific vacancy. Device installation knowledge can transfer, but RV plumbing and living systems require additional training.",
+        "roleB": "BLS describes a high school diploma or equivalent and long-term on-the-job training for the RV occupation. An RV electrical background can support a move into device work, but equipment-specific fitment, audio and navigation diagnosis still need practice.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-6",
+        "dimension": "Employers and industry cycles",
+        "roleA": "Automotive electronics and vehicle service businesses can perform installation or repairs. Product revisions, vehicle compatibility and parts availability can affect individual orders; a single posting cannot establish sector-wide scheduling or demand.",
+        "roleB": "RV dealerships and service businesses handle service orders. Seasonality and travel arrangements should be checked with the actual employer rather than inferred from one job sample. Confirm whether the role covers trailers, motorhomes or both.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Evidence of readiness",
+        "roleA": "Bring a simulated, source-linked device record showing equipment identity, reported symptom, checked function and an unresolved question. Mark it as a desk exercise rather than a completed installation or measured result.",
+        "roleB": "Bring a simulated service order that separates water, propane and electrical complaints and identifies which checks remain open. A good handoff makes clear which work is within training and who must review an unresolved item.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A silent navigation prompt and a leaking fixture",
+    "summary": "In this fictional service order, the customer reports two separate symptoms. Neither is a confirmed diagnosis, and no actual vehicle is inspected in this exercise.",
+    "triggerLabel": "Pause point: ",
+    "triggerBody": "The navigation display works but audio remains unverified; the water fixture is reported to leak. A working display does not prove audio works, and a complaint alone does not identify the source of a leak.",
+    "triggerCaveat": "The service order must keep both open until their actual checks are documented.",
+    "rows": [
+      {
+        "stage": "Device record",
+        "roleLabel": "Electronics installer",
+        "tone": "roleA",
+        "verifiedFacts": "The fictional order records a display image and an unverified audio function.",
+        "openGaps": "The audio cause and completed functional check are unknown.",
+        "actionAndApproval": "Record the device ID and open audio check; follow the actual shop’s assignment and customer authorization process."
+      },
+      {
+        "stage": "Living-system record",
+        "roleLabel": "RV technician",
+        "tone": "roleB",
+        "verifiedFacts": "The customer reports a leaking fixture; no inspection result is supplied.",
+        "openGaps": "The leak source, repair and verification remain unknown.",
+        "actionAndApproval": "Record the complaint and refer any work outside training to the appropriate person under shop procedures."
+      },
+      {
+        "stage": "Handoff",
+        "roleLabel": "Shop-designated reviewer",
+        "tone": "roleB",
+        "verifiedFacts": "Both complaints remain in the order.",
+        "openGaps": "Actual inspection, repair results and any required customer authorization are absent.",
+        "actionAndApproval": "The shop identifies who may approve work and hand over the vehicle; a paper scenario cannot assign that authority."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the order?",
+    "recoveryAcceptanceCriteria": "The actual shop records the agreed work, relevant checks and any remaining defect, obtains the authorizations its process requires and communicates the result to the customer. A designated person handles handover under the shop’s procedures.",
+    "defenseLayerNote": "No meter reading, leak test, refrigerant handling or powered operation is performed in this fictional scenario."
+  },
+  "payAndCerts": {
+    "title": "Pay, training cost and credentials",
+    "summary": "National estimates give context; compare the same location, level and paid hours before deciding between offers.",
+    "salaryHeading": "Look at the overlap",
+    "salaryBody": "The vehicle-electronics 90th percentile, $70,170, exceeds the RV technician 10th percentile, $36,120: the distributions overlap. O*NET reproduces 2025 BLS OEWS national annual 10th, 25th, median, 75th and 90th percentiles of $35,590, $43,310, $48,420, $58,500 and $70,170 for SOC 49-2096, and $36,120, $44,920, $52,000, $63,890 and $77,960 for 49-3092. These are distinct national occupational categories in the same period and units. The $3,580 median difference is descriptive, not the payoff from changing jobs. The source is O*NET’s reproduction; the original BLS percentile table was not directly verified. OEWS covers wage and salary employees, excludes overtime premium and benefits, and annual values generally use 2,080 hours.\n\nAn offer can combine hourly or salary base, productivity or flat-rate arrangements, overtime, and other conditional compensation. RV mobile work may involve travel time or vehicle expenses; electronics installation may include a piece-rate or productivity element. These are possibilities, not universal rules. A written plan should explain paid time, warranty rework, tools and any bonus. Responsibilities and qualifications may enter an employer’s grade or pay decision, but these sources do not prove which factor sets an individual ceiling.\n\nCompare offers in the same city, at the same skill level and over the same paid hours. For year one subtract tuition, fees, tools, travel and borrowing costs from expected earnings; count a paid training period separately from unpaid study. Both occupational entry profiles describe high school and on-the-job training, while an optional certificate may add cost and time. For five years, add annual earnings under stated wage and employment assumptions, subtract education and loan costs, and adjust the start date. A higher median alone cannot determine either person’s cumulative result.",
+    "certs": [
+      {
+        "name": "EPA Section 609 motor vehicle air conditioning",
+        "officialScope": "EPA requires approved training and certification for paid service or repair of motor vehicle air conditioning and certification for technicians servicing MVAC-like appliances.",
+        "workplaceBoundary": "It is tied to the work and equipment, not every vehicle electronics or RV service job. Do not assume every RV air conditioner falls under this section.",
+        "verificationTips": "Identify the actual appliance and servicing assignment; verify the EPA-approved program and the rules that apply.",
+        "officialLinks": [
+          {
+            "label": "EPA Section 609",
+            "href": "https://www.epa.gov/mvac/section-609-technician-training-and-certification-programs"
+          }
+        ]
+      },
+      {
+        "name": "Michigan recreational trailer repair category",
+        "officialScope": "Michigan’s manual describes a defined recreational trailer towed by a car or light truck below 10,000 pounds gross towing weight. The specified mechanical, electrical and suspension work requires a mechanic certified in recreational trailer repair.",
+        "workplaceBoundary": "This category is not a blanket rule for all motorhomes or every living-system task. Michigan also has other repair categories and specific exceptions.",
+        "verificationTips": "Check the vehicle, exact repair category and mechanic certification with the Michigan Secretary of State.",
+        "officialLinks": [
+          {
+            "label": "Michigan repair manual, chapter 8 p.6",
+            "href": "https://www.michigan.gov/-/media/Project/Websites/sos/01preston/Repair_Manual_Chapter_8.pdf?rev=5e262aa795b845eeb76b08c6ef7cf1bc#page=6"
+          },
+          {
+            "label": "Michigan mechanic testing",
+            "href": "https://www.michigan.gov/sos/all-services/mechanic-testing"
+          }
+        ]
+      },
+      {
+        "name": "California business registration and individual licensing",
+        "officialScope": "BAR registers covered automotive repair dealers. Its separate individual licenses cover specified smog and safety-system work; BAR says a general automotive mechanic does not need an individual BAR license.",
+        "workplaceBoundary": "A business registration is distinct from an individual license. BAR lists business exceptions, so confirm the vehicle and compensated work rather than infer status from a job title.",
+        "verificationTips": "Read BAR’s current application page and verify the business registration and any specific individual license for the assigned work.",
+        "officialLinks": [
+          {
+            "label": "California BAR apply",
+            "href": "https://www.bar.ca.gov/apply"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions that change the offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay",
+        "question": "How are paid hours, rework, travel and any productivity incentive calculated?"
+      },
+      {
+        "label": "Scope",
+        "question": "Which devices or RV systems does a new hire handle, and who reviews open work?"
+      },
+      {
+        "label": "Training",
+        "question": "Which training and credentials are paid for, and who supplies tools?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day project",
+    "title": "Build a small evidence portfolio",
+    "summary": "Choose one track. Every weekly artifact uses free public sources and simulated facts, paper only, with no energized equipment. Cite each source and mark assumptions. The portfolio tests interest and reasoning, not job readiness or a job guarantee.",
+    "tracks": [
+      {
+        "id": "electronics",
+        "title": "Vehicle electronics track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Using O*NET’s vehicle electronics tasks, map four device categories to a fictional service order. Include a stereo, navigation, security and communications device and cite the source."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Using the CSW manual, create a model-identification card naming the manual, model family, version and three front-panel features; cite the page and mark the vehicle as fictional."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a paper diagnostic record for a silent navigation prompt: separate the reported symptom, two possible explanations, two missing observations and an escalation question. Do not invent measurements."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble a one-page device handoff with the complaint, model, documented facts, open checks and customer question. Cross-check each fact against the fictional input and mark assumptions."
+          }
+        ]
+      },
+      {
+        "id": "rv",
+        "title": "RV service track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Using O*NET’s RV tasks, draw a paper system map of furnace, water, propane and electrical equipment. Record one task and one boundary for each, with a source."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the CSW manual’s basic system diagram to label the battery, inverter, source and load on paper. Cite the figure and distinguish DC from AC; do not build the system."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Prepare a fictional two-complaint service order separating a water fixture report from an electrical complaint. List two missing facts for each and one question for the shop’s assigned reviewer."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Compile a service packet with the map, diagram and order, plus a one-page handoff. Mark simulated facts, unresolved work and the person whose authority must be confirmed before actual release."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Mark the skills you want to try and the working conditions you want to investigate. The lists are independent and do not score your suitability.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "o0",
+        "track": "roleA",
+        "label": "Identify a device",
+        "summary": "Match a vehicle and device model to the service order.",
+        "interviewQuestions": [
+          "How is fitment information supplied?"
+        ]
+      },
+      {
+        "id": "o1",
+        "track": "roleA",
+        "label": "Record a function",
+        "summary": "Separate a customer report from a documented result.",
+        "interviewQuestions": [
+          "Who reviews the completed device check?"
+        ]
+      },
+      {
+        "id": "o2",
+        "track": "roleB",
+        "label": "Map systems",
+        "summary": "Separate an RV water complaint from an electrical complaint.",
+        "interviewQuestions": [
+          "Which systems are taught first?"
+        ]
+      },
+      {
+        "id": "o3",
+        "track": "roleB",
+        "label": "Prepare a handoff",
+        "summary": "Record unfinished work and questions for the service team.",
+        "interviewQuestions": [
+          "Who reviews work outside the technician’s assigned scope?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "o0",
+        "track": "roleA",
+        "label": "Vehicle interiors",
+        "summary": "Consider reaching into confined areas and fitting components.",
+        "interviewQuestions": [
+          "What ergonomic support and time are available?"
+        ]
+      },
+      {
+        "id": "o1",
+        "track": "roleA",
+        "label": "Appointment pace",
+        "summary": "Consider customer deadlines and vehicle-specific parts.",
+        "interviewQuestions": [
+          "How are delays and rework scheduled?"
+        ]
+      },
+      {
+        "id": "o2",
+        "track": "roleB",
+        "label": "Compartments and lifting",
+        "summary": "Consider access to large vehicles and enclosed service spaces.",
+        "interviewQuestions": [
+          "What lifting equipment and support are provided?"
+        ]
+      },
+      {
+        "id": "o3",
+        "track": "roleB",
+        "label": "Mobile or shop work",
+        "summary": "Consider travel, weather and customer communication.",
+        "interviewQuestions": [
+          "Is travel paid and how often is it required?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does a complete service record look like here?",
+      "How are training, escalation and handoff authority assigned?"
+    ],
+    "crossTrackNote": "A mixed role may include both device work and RV service; request the actual job’s tasks and training.",
+    "offlinePrintHint": "Print or copy your selected questions for an informational interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute desk exercise: read an inverter table",
+    "summary": "Choose one track. Use the public manual or the offline values, paper and a calculator. The order and customer are fictional. Do not connect, power, repair or test equipment; the exercise does not authorize work.",
+    "publicLinksHeading": "Public source: ",
+    "publicLinks": [
+      {
+        "label": "CSW Series owner’s manual, printed p.17",
+        "href": "https://www.magnum-dimensions.com/sites/default/files/product/manual/64-0063%20F%20Owner%20Manual%2C%20CSW%2012V%20Series.pdf#page=22",
+        "note": "2017 Sensata manual, table 2-3; estimates for a 12 V, 120 Ah battery bank."
+      }
+    ],
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Table 2-3 gives estimated runtime for a table lamp as a single load: 40 W gives 27 hours and 60 W gives 18 hours, using a 12 V, 120 Ah battery bank. These are estimates, not measurements of a customer’s battery or proof of a safe installation."
+      },
+      {
+        "text": "A fictional RV order asks about a device and a lamp. The order does not record battery condition, other loads, wiring, or actual runtime. The shop has not identified who approves its final handoff. Treat each lamp case separately, not as simultaneous loads."
+      }
+    ],
+    "taskA": {
+      "title": "Write a device comparison note",
+      "instruction": "For the fictional electronics order, compare the two lamp estimates and calculate the difference in hours. Write the battery and load assumptions, and name one missing fact that prevents you from promising a customer a runtime."
+    },
+    "taskB": {
+      "title": "Write an RV service handoff",
+      "instruction": "For the fictional RV order, identify which lamp estimate lasts longer and calculate by how many hours. Record the source and conditions, one unverified vehicle fact, and what must be established about handoff authority."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Two shared checks plus two track checks",
+    "rubricPassRule": "Complete both shared checks and two checks from your chosen track. Each track has four checks.",
+    "rubricItems": [
+      "Both: Identify the source, 12 V and 120 Ah battery bank, and separate single-load estimates.",
+      "Both: Do not touch or energize equipment; identify at least one actual vehicle condition that is unknown.",
+      "Track A: State 27 hours at 40 W, 18 hours at 60 W, and a 9-hour difference.",
+      "Track A: Explain that the figures do not establish actual customer runtime.",
+      "Track B: Identify 40 W as the longer estimate and calculate 9 hours more than 60 W.",
+      "Track B: Identify handoff authority as unknown and request clarification under shop procedures."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "The 2017 CSW manual’s table 2-3 estimates 27 hours for one 40 W lamp and 18 hours for one 60 W lamp, a difference of 9 hours. Both use a 12 V, 120 Ah battery bank and are separate single-load estimates. The fictional order has no measured battery condition or actual runtime, so I cannot promise the customer either result. I would document the source and the missing information, without touching, connecting or energizing any equipment.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The 2017 CSW manual’s table 2-3 estimates a 40 W lamp at 27 hours and a 60 W lamp at 18 hours: the 40 W case lasts 9 hours longer. Each is a separate single load on a 12 V, 120 Ah battery bank. Actual battery condition and other loads are unknown, so these figures do not verify this RV. I would record the uncertainty and ask the shop who can approve handoff. This is paper work only; no equipment is touched or energized."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Pick the tool that fits your current decision; you do not need to complete every assessment.",
+    "cards": [
+      {
+        "id": "interest",
+        "badge": "Interest",
+        "meta": "Not sure where to start?",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore which activities attract you before comparing job titles.",
+        "purposeHint": "Not sure where to start?",
+        "ctaLabel": "Holland career interest test",
+        "href": "/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "workstyle",
+        "badge": "Work style",
+        "meta": "You have a direction but need conditions",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Consider your work preferences and constraints with the career planning test.",
+        "purposeHint": "You have a direction but need conditions",
+        "ctaLabel": "Career planning test",
+        "href": "/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "You have another pair",
+        "tone": "neutral",
+        "title": "Compare careers",
+        "description": "Compare a different pair of occupations using their own duties and entry paths.",
+        "purposeHint": "You have another pair",
+        "ctaLabel": "Compare careers",
+        "href": "/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Action",
+        "meta": "You are preparing a conversation",
+        "tone": "neutral",
+        "title": "Open worksheet",
+        "description": "Record questions and next actions in a career interest worksheet.",
+        "purposeHint": "You are preparing a conversation",
+        "ctaLabel": "Open worksheet",
+        "href": "/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Electronic Equipment Installers and Repairers, Motor Vehicles",
+        "href": "/career/jobs/electronic-equipment-installers-and-repairers-motor-vehicles"
+      },
+      {
+        "label": "Recreational Vehicle Service Technicians",
+        "href": "/career/jobs/recreational-vehicle-service-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-0",
+      "question": "Which role is more specialized?",
+      "answer": "Vehicle electronics focuses on installed sound, navigation, communications and security devices. RV service covers a wider set of vehicle and living systems, although an employer may hire a specialist in one area. Read the service orders and equipment list to learn the actual scope."
+    },
+    {
+      "id": "faq-1",
+      "question": "Can one technician do both jobs?",
+      "answer": "Yes, a job can combine device work with RV electrical service when the worker has the relevant training and authorization. The title alone does not establish competence in plumbing, propane, refrigerant or vehicle electronics. Ask what a new worker may do and how work outside that scope is referred."
+    },
+    {
+      "id": "faq-2",
+      "question": "How is pay structured and how can I compare offers?",
+      "answer": "Base hourly pay or salary can be supplemented by a productivity or flat-rate plan, overtime, travel pay or other conditions. Review the written plan for rework, paid hours and employee tool costs. Check whether the employer’s grade or bonus recognizes advanced diagnosis, device specialization, RV systems or required qualifications; their effect on pay is employer-specific. Avoid a role limited indefinitely to repetitive fitting or cleaning if your goal is diagnosis: ask when trainees receive supervised core work. Compare same-city, same-level offers using guaranteed hours, net tuition and tools, benefits, travel and borrowing costs."
+    },
+    {
+      "id": "faq-3",
+      "question": "Do I need a license?",
+      "answer": "It depends on the work and place. EPA Section 609 covers paid motor vehicle air-conditioning service and MVAC-like servicing as stated by EPA. Michigan identifies a specific recreational trailer repair category. California distinguishes business registration from its individual smog and safety licenses. None is a universal license for both titles; match the actual assignment to the relevant authority."
+    },
+    {
+      "id": "faq-4",
+      "question": "What can automation or AI help with in 2026?",
+      "answer": "Software can organize a service order or help locate a device’s documentation. It cannot establish a vehicle’s actual condition from a customer complaint or a table alone. A technician must verify the device, measurements and manufacturer procedures, and the shop assigns approval and handoff authority. No replacement rate or guaranteed diagnostic accuracy follows from this comparison."
+    },
+    {
+      "id": "faq-5",
+      "question": "Can I start without buying an RV?",
+      "answer": "Yes. O*NET’s public tasks and a manufacturer’s public manual support a paper portfolio of device identification, system maps and service records. Keep invented facts labeled and do not claim a paper exercise is a completed repair. Real electrical, gas and refrigerant work requires training and the applicable procedures."
+    },
+    {
+      "id": "faq-6",
+      "question": "How do I move from one track to the other?",
+      "answer": "Start with the skills that transfer: reading a service order, identifying equipment and recording an observed result. A vehicle electronics worker needs further training in the RV systems assigned; an RV worker moving into device installation needs vehicle-specific fitment and device training. Confirm the employer’s supervised training and credential requirements before accepting the work."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "tasks",
+      "title": "Occupation and training",
+      "links": [
+        {
+          "label": "O*NET vehicle electronics",
+          "href": "https://www.onetonline.org/link/summary/49-2096.00"
+        },
+        {
+          "label": "O*NET RV technicians",
+          "href": "https://www.onetonline.org/link/summary/49-3092.00"
+        },
+        {
+          "label": "BLS occupational characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        }
+      ]
+    },
+    {
+      "id": "equipment",
+      "title": "Equipment source",
+      "links": [
+        {
+          "label": "Sensata CSW manual, tables 2-2 and 2-3",
+          "href": "https://www.magnum-dimensions.com/sites/default/files/product/manual/64-0063%20F%20Owner%20Manual%2C%20CSW%2012V%20Series.pdf",
+          "note": "2017; printed pp.13 and 17."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "National pay sources",
+      "links": [
+        {
+          "label": "O*NET vehicle electronics wages",
+          "href": "https://www.onetonline.org/link/localwages/49-2096.00",
+          "note": "O*NET reproduction of 2025 BLS data."
+        },
+        {
+          "label": "O*NET RV technician wages",
+          "href": "https://www.onetonline.org/link/localwages/49-3092.00",
+          "note": "O*NET reproduction of 2025 BLS data."
+        }
+      ]
+    },
+    {
+      "id": "license",
+      "title": "Federal and state boundaries",
+      "links": [
+        {
+          "label": "EPA Section 609",
+          "href": "https://www.epa.gov/mvac/section-609-technician-training-and-certification-programs"
+        },
+        {
+          "label": "Michigan repair manual, chapter 8 p.6",
+          "href": "https://www.michigan.gov/-/media/Project/Websites/sos/01preston/Repair_Manual_Chapter_8.pdf?rev=5e262aa795b845eeb76b08c6ef7cf1bc#page=6"
+        },
+        {
+          "label": "California BAR applications",
+          "href": "https://www.bar.ca.gov/apply"
+        }
+      ]
+    }
+  ]
+}

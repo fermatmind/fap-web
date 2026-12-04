@@ -1,0 +1,597 @@
+{
+  "pairId": "chemical-engineers-vs-materials-scientists",
+  "locale": "zh-TW",
+  "title": "化學工程師 vs 材料科學研究員：透明片數字一樣，你要核下線條件，還是查兩片能否比較？",
+  "description": "以透明保護片的紙面導入，比較臺灣化學工程師與材料科學研究員的試量產和材料證據、資格及聘用。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "透明保護片 F1、F2 的摘要都寫霧度 4%，厚度卻不同。F2 另缺量測條件及試量產回覆。化學工程師交導入條件、設備與驗收清單；材料科學研究員先釐清樣本、量測和對照條件能否支持材料結論。偏好把試驗發現轉成穩定的交付與變更，先看化學工程；享受比較性質、追機理、解釋結果限制，先看材料研究。兩端同樣需要保存各版來源。",
+    "roleA": {
+      "badgeTitle": "化學工程師",
+      "riasecLabel": "何倫 RIC",
+      "aliases": "化工工程師、製程開發工程師、製程整合工程師，需按產業查系統及產品。",
+      "keywords": "試量產、導入、設備適配、良率"
+    },
+    "roleB": {
+      "badgeTitle": "材料科學研究員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "材料研究員、材料開發研究員、材料研發工程師；名稱接近但研究和導入比重可不同。",
+      "keywords": "霧度、試片厚度、界面、對照條件"
+    },
+    "interviewBoundaryTitle": "要扛哪個問題，面談時問清楚",
+    "interviewBoundaryQuestions": [
+      "新材料要通過哪些試量產、設備和良率驗收？誰設門檻、誰承擔生產變更？",
+      "有機會自己定研究問題、規劃對照並解釋資料嗎？誰核試片身分、量測差異與結論？"
+    ],
+    "riasecBoundaryNote": "何倫 RIC 與 IRC 可幫你比較實作、研究及資料活動；看研究或工程職時，先核核心交付與學位要求。"
+  },
+  "topology": {
+    "title": "從性質摘要到導入決定，中間有兩份不同證據",
+    "summary": "兩片即使霧度值相同，也要查厚度與量測條件；知道材料是否可比，仍要再查製程、設備及品質能否使用。",
+    "ariaLabel": "來料資料分成導入條件軌與材料證據軌，各保留核可人。",
+    "leftZoneTitle": "工程軌｜定義能採用的條件",
+    "leftSteps": [
+      {
+        "title": "看導入對象",
+        "detail": "找出產品用途、當前材料與現場指示，核新片是否有設備試用與製程所需證據。"
+      },
+      {
+        "title": "寫驗收需求",
+        "detail": "以設備相容、品質、試量產良率及尚欠文件列查證。讓生產和品保能照同一版覆核。"
+      },
+      {
+        "title": "送變更或待查",
+        "detail": "記核准人、待補件與風險，資料未齊時先標暫緩，再約回覆。"
+      }
+    ],
+    "centerZoneTitle": "同一對試片及兩種交付",
+    "upperBridge": {
+      "title": "同一數字需有背景",
+      "line1": "保留霧度、厚度和測試來源。",
+      "line2": "記研發摘要和現場試用證據的差別。"
+    },
+    "lowerBridge": {
+      "title": "審查分開走",
+      "line1": "研究結論由研究端複核。",
+      "line2": "導入條件依製程、品質和授權程序。"
+    },
+    "rightZoneTitle": "材料軌｜讓比較經得起追問",
+    "rightSteps": [
+      {
+        "title": "固定試片履歷",
+        "detail": "保留試片、批次、厚度、測試來源及方法條件，查差別是否一開始就存在。"
+      },
+      {
+        "title": "設可追的比較",
+        "detail": "把使用條件、表面及厚度等候選解釋分開。對照要能辨什麼變了，什麼維持相同。"
+      },
+      {
+        "title": "交證據與未知",
+        "detail": "把已觀察的性質及機理推測分欄。缺測試條件時暫不宣稱等效，提出資料需求。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "比較做研究與讓產品穩定下線的差異",
+    "summary": "材料研究也可能參與導入，工程師同樣會讀材料數據。看工作最終由誰驗收、出錯時需回到哪份文件。",
+    "roleAColumn": "化學工程師",
+    "roleBColumn": "材料科學研究員",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "交付成果",
+        "roleA": "製程流程與物料變更文件、設備適配、良率及試量產條件。在需要留備援時，還要能說明回退版本與誰能核。",
+        "roleB": "研究問題、材料物性及結構證據、對照與限制。研究紀錄需可追試片來源和測試設定，便於同儕重讀或安排下一個比較。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "工作所在",
+        "roleA": "製造、製程整合、廠內品質改善及新產品導入。需把研發樣片、設備使用與客戶規格的版本和時點對上。",
+        "roleB": "企業研發、工研院類研究機構、材料表徵核心設施與大學實驗室。量測、試片製備及機理研究可由不同人分工。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一線工具",
+        "roleA": "製程流程圖、變更紀錄、試量產結果表及良率趨勢圖。專案重點可能是設備適配、重工、外觀或品質。",
+        "roleB": "用霧度與膜厚紀錄、表面影像、界面或晶相資料。工具可有顯微鏡、膜厚量測與 X 光繞射，使用須受訓與授權。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "真實工作代價",
+        "roleA": "一種材料可能要跨設備、班別與多產品改版；在成品變化追不回來源時，需暫緩，並承受試量產窗口變動。",
+        "roleB": "對照做完才發現條件記不齊，可能整段比較需要重來。等待借儀器、取得合格對照或補原資料都會拉長研究週期。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "品質責任",
+        "roleA": "工程端負責講清楚導入證據及反饋，生效、產品出貨和品質放行依公司流程分別核可。研究部門的摘要只是其中一份輸入。",
+        "roleB": "研究端對假設、條件、分析及限制負責。材料在特定試片相似的觀察不替代其他測試或正式量產核准。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "入行路徑",
+        "roleA": "化工、化學或材料背景可查製程與導入職。若要承擔法定技師業務，另核類科和執業。",
+        "roleB": "材料、化學、物理等方向看開發與研究訓練。公開招募按職務列學歷和專長，不能視成人人同一門檻。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "時間安排",
+        "roleA": "一件案子的驗收可能跨會議、樣片到廠、測試、正式變更與追蹤。確認誰負責把未完案交下班。",
+        "roleB": "看得到的工作不只有測試。文件、整理影像、補對照、寫報告與研究討論同樣占時，問預計有多少。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "進階分工",
+        "roleA": "從工程協作者到能主責流程、跨設備導入、穩定量產及結果。職位是否承擔簽核按公司升等制度。",
+        "roleB": "從執行表徵走到規劃材料與測試、帶比較或驗證機理。部門看研究有效性、交付品質及合作，還是每次測試件數，先問清。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同為 4% 霧度，能否送新片替代？",
+    "summary": "兩張樣片摘要都寫相同霧度，F2 卻沒有完整條件或試量產回覆。研究與量產因此面對兩個不同待查問題。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "F1 厚一百微米，設備試用紀錄完整；F2 厚一百一十微米，只查到研發摘要。兩者霧度均寫百分之四。",
+    "triggerCaveat": "摘要上的數字只能當觀察。厚度不同，F2 的測試條件和設備試用等資料也沒到，不能藉相同數字判斷材料或製程等效。",
+    "rows": [
+      {
+        "stage": "導入審查",
+        "roleLabel": "化學工程師",
+        "tone": "roleA",
+        "verifiedFacts": "F1 有設備紀錄，F2 有摘要。",
+        "openGaps": "F2 缺試量產回覆與可核的導入證據。",
+        "actionAndApproval": "現行片別不變。提出設備、品質及試量產需要確認的欄，交製程主管核。"
+      },
+      {
+        "stage": "材料比較",
+        "roleLabel": "材料科學研究員",
+        "tone": "roleB",
+        "verifiedFacts": "霧度摘要相同，兩片厚度不同。",
+        "openGaps": "F2 未附量測條件，因素變異和差異原因未明。",
+        "actionAndApproval": "保留兩片履歷，向資料提供端要方法及條件，安排可比對照，由研究負責人複核。"
+      },
+      {
+        "stage": "項次跟催",
+        "roleLabel": "研究、製程及品保權責人",
+        "tone": "roleB",
+        "verifiedFacts": "兩份任務各有對應的缺件和權責。",
+        "openGaps": "哪些補件能證明對照與導入仍待各自判讀。",
+        "actionAndApproval": "研究負責人核性質比較。化學工程師提出試用或導入建議，製程主管核導入，品保核品質結果。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "讓下一位接手能定位未補處",
+    "recoveryAcceptanceCriteria": "兩片原始值和厚度都在，分得出量測條件與設備紀錄，待查附窗口和時間。研究結論與導入核可分頁留底。",
+    "defenseLayerNote": "透明片與數據均是紙面示例。使用真實設備或材料前需遵循場域訓練，這裡只練辨別證據。"
+  },
+  "payAndCerts": {
+    "title": "薪資與任用｜研究職沒有可核的單列平均",
+    "summary": "兩份工作可能分別在廠內和學研。薪資表可看化學工程師背景，材料研究仍用職缺實際聘用資料比較。",
+    "salaryHeading": "化學工程師薪資及材料資料缺口",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3 工業及服務業全體的化學工程師，7 月經常性薪資新臺幣 67,901 元、113 年全年薪資所得 119.2 萬元；表 5 製造業總計同職類為 69,725 元和 129.2 萬元。月欄為 114 年 7 月底在職，年欄為 113 年全年均在職，且皆限全時受僱。統計排除政府機關、小學以上各級公私立學校、兼職及自營等，大學材料實驗室聘任、政府機關研究員及自行接案另按自身所得。表 3 與表 5 沒有可核的材料科學研究員單獨列，亦不能用冶金工程或其他研究類薪資當成這個職名的平均。\n\n化工工程職看固定給付、變更或夜班工時及獎金。材料研究可能有計畫聘期、不同學位敘薪及資源使用安排，出差、設備等候或輪到週末工作先核工時。學術交流或研究經費若屬報支，按用途另列，別和可支配所得混算。\n\n同城同聘用形式的兩份工作，先列可確定年收入、保證時間和可影響職級的責任。工程案要不要支援量產，研究案是否有儀器排程與論文或報告時程，都會用到資源及工時。把班務和可安排的研究時間一起帶回比較。",
+    "certs": [
+      {
+        "name": "化學工程專技與廠內工程",
+        "officialScope": "化學工程為專技高考技師類科。技師法適用業務的簽署看類科、執業和受託範圍。",
+        "workplaceBoundary": "材料導入可屬公司職務，工程簽證按法律或案件另辦。是否參與驗收不由職名決定。",
+        "verificationTips": "問這份職務有無依法應由技師簽證的工作，製程變更及品質放行各要誰核。",
+        "officialLinks": [
+          {
+            "label": "專技高考技師考試規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=R0040049"
+          },
+          {
+            "label": "技師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022"
+          }
+        ]
+      },
+      {
+        "name": "材料研究的聘用與工具資格",
+        "officialScope": "研究或材料開發可看科系、學位及具體成果。公開服務與技術內容佐證實務途徑，雇主有各自聘任規定。",
+        "workplaceBoundary": "共用儀器按受訓與授權使用。若工作實為法定冶金工程業務，再按技師法及相符類科，不能以一般研究亦須簽證推論。",
+        "verificationTips": "請雇主說明研究端需交物性、影像、方法、技術報告或導入結果，如何認列經驗。",
+        "officialLinks": [
+          {
+            "label": "工研院晶圓厚度及薄膜量測技術",
+            "href": "https://aoiea.itri.org.tw/Home/TechDetail/2608"
+          },
+          {
+            "label": "工研院微結構檢測分析",
+            "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=1220237465553625031&MmmID=1220237422605107207&SiteID=1"
+          },
+          {
+            "label": "台灣就業通雇主研發職務樣本",
+            "href": "https://job.taiwanjobs.gov.tw/internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=70375"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "聘書核三個可核條款",
+    "interviewChecklistQuestions": [
+      {
+        "label": "定級",
+        "question": "多少職等，扛設備驗證或獨立研究會怎麼反映？"
+      },
+      {
+        "label": "現金",
+        "question": "本薪、福利和可計的變動給付如何拆？"
+      },
+      {
+        "label": "工作時段",
+        "question": "日夜間儀器或試產工作怎麼算，研究休班需不需要臨時支援？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "桌面作品",
+    "title": "四週練一份導入短件或一份材料判讀備忘",
+    "summary": "只用題面透明片和公開表徵欄位，沒有樣品處理或儀器操作。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "樣片導入清單",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "從題卡抄 F1、F2、厚度及試用紀錄；以工研院測試服務表的名稱與規格欄分出現有證據和空欄。交可追到試片的導入表。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "比較 F1 試用完整和 F2 未回的差異，列設備適配、良率和試量產三類待驗收。無數值的欄以待核列出。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "合成回覆「F2 設備部門已收件」。用前週表增一欄，記已收到與完成驗收的差別。不得把其餘待查補成通過。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "用題卡及第 3 週補件交一張書面備忘，指出哪個門檻未核、維持哪片、誰確認導入。驗收人應能找回每個欄位原件。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "透明片比較與研究備忘",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀工研院「晶圓厚度及薄膜量測技術」的厚度範圍、量測點大小與重複性三欄；離線可用題卡第一段。用第二段的 F1、F2 填厚度與霧度履歷，缺的條件留待查。儀器規格與試片測值分開記。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用題卡 F1 有完整設備紀錄與 F2 測試條件空做一張對照表。各列觀察、可能解釋及查證證據；同一數字的限制要有一句。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "合成補件只說「F2 試片已重新編號，方法仍待補」。記編號變更並保留舊代號，確認是否仍可追比較條件。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交一頁材料備忘，附兩片對照與未知。請另一人查出沒有證明等效的原因及誰核研究記錄。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "以一件樣片判斷你願意負多少責任",
+    "summary": "有些人喜歡維持流程，有些人願意回頭追材料現象。把技能和工作想像分開選，才知道下一份應問什麼。",
+    "skillsHeading": "技能｜你想完成的兩份檔案",
+    "skillsOptions": [
+      {
+        "id": "launch",
+        "track": "roleA",
+        "label": "交試量產前清單",
+        "summary": "確認設備、產品、材料及品質門檻有分責任和版本。",
+        "interviewQuestions": [
+          "誰定試量產允收條件？"
+        ]
+      },
+      {
+        "id": "handover",
+        "track": "roleA",
+        "label": "寫改版與回退依據",
+        "summary": "現版和新片明確，品保、工程、設備可各自核。",
+        "interviewQuestions": [
+          "我能否跟到下游試量產與回饋？"
+        ]
+      },
+      {
+        "id": "surface",
+        "track": "roleB",
+        "label": "看表面與厚度證據",
+        "summary": "相同測值應能說明樣本、方法與條件。",
+        "interviewQuestions": [
+          "能否看到原始表徵和試片履歷？"
+        ]
+      },
+      {
+        "id": "cause",
+        "track": "roleB",
+        "label": "提出替代解釋",
+        "summary": "方法或厚度不一致時可先列假設，讓同儕知道要查什麼。",
+        "interviewQuestions": [
+          "研究小組如何審查推論與對照？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜你願意投入的時間",
+    "conditionsOptions": [
+      {
+        "id": "windows",
+        "track": "roleA",
+        "label": "可配合導入窗口",
+        "summary": "計畫可能待設備停機、資料補交或多部門核准。",
+        "interviewQuestions": [
+          "晚上或假日試量產支援哪時能補休？"
+        ]
+      },
+      {
+        "id": "plant",
+        "track": "roleA",
+        "label": "可對應量產反饋",
+        "summary": "材料選擇和生產結果需追幾輪，哪一輪算個人績效應明示。",
+        "interviewQuestions": [
+          "要負責多少條線及尚未收尾的案？"
+        ]
+      },
+      {
+        "id": "instruments",
+        "track": "roleB",
+        "label": "願意等待並重核條件",
+        "summary": "設備排程或相同批次試片可能未能一次齊備。",
+        "interviewQuestions": [
+          "有共同實驗室和儀器管理者嗎？"
+        ]
+      },
+      {
+        "id": "research",
+        "track": "roleB",
+        "label": "要能容許尚未得出結論",
+        "summary": "一段時間可能只做了排除和缺口整理，研究也需寫清這些成果。",
+        "interviewQuestions": [
+          "試用期怎麼看研究過程而不只看有無新結果？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請說一例可公開的材料導入失敗或對照失效。",
+      "用一張可公開的工作物說明誰負責審查。"
+    ],
+    "crossTrackNote": "同一材料團隊可能需要兩職並行。想走跨域職，先問研究和現場各占多少時間。",
+    "offlinePrintHint": "選一格待查欄，寫出原資料來源與核可人。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜給片材做導入註記或材料判讀",
+    "summary": "任選一軌。用合成透明片手寫一張卡。工研院頁提供厚度類欄位，題卡獨立給試片數值。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "工研院晶圓厚度及薄膜量測技術",
+        "href": "https://aoiea.itri.org.tw/Home/TechDetail/2608"
+      },
+      {
+        "label": "工研院測試驗證服務",
+        "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=14&MmmID=1036233405457223112&SiteID=1"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "工研院公開的薄膜與晶圓厚度技術表列厚度範圍、量測點大小和重複性。這些是設備指標。以下厚度與霧度是合成試片讀值。\n\nF1 厚一百微米，霧度百分之四，設備試用紀錄齊。F2 厚一百一十微米，霧度也是百分之四，只有研發摘要，缺量測條件，試量產未回。\n\n現版採 F1。製程主管核導入，研究負責人核材料比較報告。暫無資料說明測值差異或材料等效。",
+    "taskA": {
+      "title": "工程軌｜交片材導入卡",
+      "instruction": "寫兩片已知和 F2 未回的事項，再寫目前能否改用與誰核。"
+    },
+    "taskB": {
+      "title": "材料軌｜交比較證據卡",
+      "instruction": "寫測值與厚度、資料缺口、能否下等效結論，以及要追何種資料。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：留兩片代號及同為百分之四原值。",
+      "共用：留一百和一百一十微米，未知保持未確認。",
+      "A軌：F1 試用齊，F2 缺試量產，先維持現版。",
+      "A軌：製程主管核；列設備或生產品質的後續確認。",
+      "B軌：F2 無量測條件，不能宣稱材料等效。",
+      "B軌：向原資料方補方法條件或對照，由研究負責人核。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "F1 厚一百微米，F2 厚一百一十微米，霧度都記百分之四，原摘要留存。F1 的設備試用紀錄齊，F2 只有研發摘要而無試量產回覆；量測條件和導入效果待查。先維持 F1。向設備和品質窗口補 F2 適配及試量產資料，再由製程主管核導入及確認下一次書面回覆。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "保留 F1 一百微米、F2 一百一十微米及兩片霧度均為百分之四的紀錄。F2 摘要未附量測方法條件，也沒有試量產回覆。兩片厚度不同，現有數據不能判等效。先問原資料方當時量測及試片來源，規劃同條件的對照再由研究負責人核對照與報告範圍。"
+  },
+  "tools": {
+    "title": "從興趣切到能問出具體證據",
+    "summary": "用自我探索入口輔助挑一項下一步，再讀實際招聘。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "查看哪類材料工作最吸引你",
+        "description": "比較研究、實作和規劃活動。",
+        "purposeHint": "想找方向。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "看看你願意怎樣安排工作",
+        "description": "將工作方式對照試量產與多輪研究。",
+        "purposeHint": "重視工作日節奏。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "比較其他材料或製程職",
+        "description": "選另一個職缺，核研究與工程責任。",
+        "purposeHint": "已有兩三個選項。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "寫下一個要追的證據",
+        "description": "記膜厚、方法、變更或待遇的面試問題。",
+        "purposeHint": "準備看職缺。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "化學工程師職業檔案",
+        "href": "/zh-TW/career/jobs/chemical-engineers"
+      },
+      {
+        "label": "材料科學研究員職業檔案",
+        "href": "/zh-TW/career/jobs/materials-scientists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "兩個職稱都寫材料開發，如何看工作說明？",
+      "answer": "先找驗收人和結案文件。設備、量產、良率與例外回退的交付指向製程；性質、表徵、對照與機理研究指向材料。再問是否需兼兩軌，工時及職級有無分列。"
+    },
+    {
+      "id": "faq-2",
+      "question": "材料研究員一定做半導體嗎？",
+      "answer": "薄膜與半導體是公開材料方法的應用例。聚合物、陶瓷、金屬及其他材料要看研究機構。用進用的物性、研究專長及要解的問題找對口的單位。"
+    },
+    {
+      "id": "faq-3",
+      "question": "同樣的霧度就能替代原件嗎？",
+      "answer": "先看厚度、表面、量測條件和批次，再看產品使用條件、設備和良率。缺乏可比證據時只能保留同值觀察，不足以替代材料研究或正式導入驗收。"
+    },
+    {
+      "id": "faq-4",
+      "question": "同城兩份聘書怎麼查錢、定級與成長？",
+      "answer": "保底本薪、固定津貼和保證月數先算，浮動獎金、專案支給另列。問雇主獨立驗收或研究主責如何定級、何時提調薪。用去識別實例查只量測抄表或只跟單，還是能規劃對照、解釋異常或提導入。再按同城、同雇用形式計正常、夜間支援、等儀器及交通的有效工時。"
+    },
+    {
+      "id": "faq-5",
+      "question": "工程或研究的法律資格如何判斷？",
+      "answer": "先查是否有法定受託和簽證義務，適用時查技師證書、類科和執業。一般製程和材料研究各按雇主要求，設備操作也須另看訓練與授權。"
+    },
+    {
+      "id": "faq-6",
+      "question": "2026 年 AI 可否幫忙解讀材料摘要？",
+      "answer": "可在允許的資料上彙整欄位、標批次或起草對照表。材料研究員仍核量測條件、可比性和解釋，工程師核試用、良率及允收。缺失的條件不可由工具猜，正式的研究和導入另依人員權責核定。"
+    },
+    {
+      "id": "faq-7",
+      "question": "剛入行該選表徵還是導入實習？",
+      "answer": "想練如何留證據，可先做材料資料履歷和簡單對照。想在廠內負責上線條件，可找能看到試量產和跨組回饋的實習，確認如何取得指導與適當授權。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "薪資定義、全體和製造業",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查定義",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部完整報告表 3 工程",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部完整報告表 5 工程",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=40"
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "表徵、研發與工作任用",
+      "links": [
+        {
+          "label": "工研院晶圓厚度及薄膜量測技術",
+          "href": "https://aoiea.itri.org.tw/Home/TechDetail/2608"
+        },
+        {
+          "label": "工研院材料影像分析技術",
+          "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=13_content&MmmID=1036233405427625204&SiteID=1&Trt_idx=4490"
+        },
+        {
+          "label": "工研院微結構檢測分析",
+          "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=1220237465553625031&MmmID=1220237422605107207&SiteID=1"
+        },
+        {
+          "label": "工研院測試驗證服務",
+          "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=14&MmmID=1036233405457223112&SiteID=1"
+        },
+        {
+          "label": "工研院材料與化工研究成果公開說明",
+          "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=1343661035030576660&MmmID=1036476327633432673&SiteID=1"
+        },
+        {
+          "label": "台灣就業通雇主研發職務樣本",
+          "href": "https://job.taiwanjobs.gov.tw/internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=70375"
+        },
+        {
+          "label": "工研院微結構與材料公開課程",
+          "href": "https://college.itri.org.tw/Info/InfoData/fc4eabc7-9a31-470b-a12b-76a823fe48d0"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "職務及法定簽證",
+      "links": [
+        {
+          "label": "技師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022"
+        },
+        {
+          "label": "專技高考技師考試規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=R0040049"
+        },
+        {
+          "label": "TAF ISO/IEC 17025 測試實驗室",
+          "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/"
+        }
+      ]
+    }
+  ]
+}

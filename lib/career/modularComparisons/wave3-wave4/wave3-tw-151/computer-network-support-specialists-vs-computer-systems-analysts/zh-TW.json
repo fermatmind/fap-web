@@ -1,0 +1,579 @@
+{
+  "pairId": "computer-network-support-specialists-vs-computer-systems-analysts",
+  "locale": "zh-TW",
+  "title": "網路技術支援專員 vs 系統分析師：首頁開得了，為何還不能說線上申請恢復",
+  "shortTitle": "網路技術支援專員 vs 系統分析師",
+  "description": "對照臺灣網路技術支援和系統分析的票單、需求與驗收責任，附試做和薪資統計口徑。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "網路技術支援把哪些人能進首頁、哪些人尚未回，以及何時再更新寫進報修紀錄。系統分析查申請從草稿到正式收件的規則，找出可審查的要求和驗收證明。題裡只有甲館在 14:10 回覆首頁可開，乙館與後續業務功能仍待確認。",
+    "roleA": {
+      "badgeTitle": "網路技術支援專員",
+      "riasecLabel": "何倫 CIR",
+      "aliases": "服務台網路支援、網路維運支援",
+      "keywords": "報修單、回覆時點、交班"
+    },
+    "roleB": {
+      "badgeTitle": "系統分析師",
+      "riasecLabel": "何倫 ICR",
+      "aliases": "資訊系統分析、需求分析",
+      "keywords": "流程、驗收、提交規則"
+    },
+    "interviewBoundaryTitle": "先問職缺交的是當班回報還是整段流程",
+    "interviewBoundaryQuestions": [
+      "我能核服務恢復的範圍或只有轉單？",
+      "誰決定正式收件的判準，我會寫驗收還是只整理會議？"
+    ],
+    "riasecBoundaryNote": "網路技術支援前三為事務、研究、實作，系統分析為研究、事務、實作。看你更想處理當班回報，或和業務確認可驗收的規則。"
+  },
+  "topology": {
+    "title": "當班報修如何餵給業務需求規格",
+    "summary": "把可進首頁、可完成正式提交、尚未確認分開記。服務台可維持訊息一致，系統分析才有足夠資料追查為何流程卡住。",
+    "ariaLabel": "左側是服務台狀態，右側是業務驗收，中間是來源與條件交接。",
+    "leftZoneTitle": "服務台留可驗的狀態",
+    "leftSteps": [
+      {
+        "title": "登記收到時間",
+        "detail": "用報修紀錄記受影響人群、看到的訊息和最近時點。誰已回覆、誰未回覆分欄。"
+      },
+      {
+        "title": "按對象追查",
+        "detail": "別把個別使用成功寫成全區恢復。若尚未看到重要對象的回報，先指定對口並保留票單。"
+      },
+      {
+        "title": "交班和更新訊息",
+        "detail": "送書面給當班主管。依分工更新內部紀錄，限制目前已驗的服務與時間；正式公告需依權限。"
+      }
+    ],
+    "centerZoneTitle": "回傳日期、案例狀態和剩餘問題",
+    "upperBridge": {
+      "title": "服務台交可重讀的票單",
+      "line1": "入口、分組、時間和未回證據",
+      "line2": "分析端可追哪一段最常受影響"
+    },
+    "lowerBridge": {
+      "title": "分析回報責任與判準",
+      "line1": "需求版本、狀態和覆核人",
+      "line2": "讓客服知道下一次能說到哪一步"
+    },
+    "rightZoneTitle": "系統分析補業務驗收",
+    "rightSteps": [
+      {
+        "title": "辨認業務斷點",
+        "detail": "表單開得了，可能只回到草稿；正式提交要有正式收件號及可再查的紀錄。"
+      },
+      {
+        "title": "轉成可審的規則",
+        "detail": "與業務方確認第一次申請、再次送同一案、缺資料等情境，寫預期狀態與使用者得到的資訊。"
+      },
+      {
+        "title": "交需求與驗收對口",
+        "detail": "協調需求、開發、測試和發布人員。列案例、版本與核准人，缺驗收證明就留待核。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列查網路支援和系統分析的真實工作",
+    "summary": "預設五列包含交付、工具、證據、工作負荷與權限；展開 2 列查入行及工作成長。",
+    "roleAColumn": "網路技術支援專員",
+    "roleBColumn": "系統分析師",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合入行及成長",
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "交付與效力",
+        "roleA": "交報修票單、通報對象、復原確認和交班；包括何時看到、受影響區域與尚待驗收部分。書面清楚，其他班才能接著查。",
+        "roleB": "交需求訪談、業務流程、規則差異、驗收案例與追蹤。需讓工程和使用單位能對同一條規則驗收，例如正式收件號何時才出現。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具",
+        "roleA": "服務台票單、可用性狀態頁、值班表、回報截圖及知識庫。畫面能開、對外公告與正式正常狀態用不同欄。",
+        "roleB": "用流程圖、需求規格、需求追蹤表、紙面原型及驗收表。驗收案例寫版本、輸入、期望和已觀察狀態，不能只打勾。",
+        "defaultVisible": true
+      },
+      {
+        "id": "proof",
+        "dimension": "確認的證據",
+        "roleA": "用同一時間點及已確認分組逐項報。只有一個人成功不能補成全部；無回報要標記，並註明誰有權確認及追問。",
+        "roleB": "畫面可到達只證明站點有回覆。要確認資料狀態、正式收件號及查詢，還得有適用案例與使用者或業務驗收。",
+        "defaultVisible": true
+      },
+      {
+        "id": "load",
+        "dimension": "排班與勸退代價",
+        "roleA": "工作可能輪班或外勤。遇催單和跨時區支援，交班要帶一頁完整的已知與待查；問夜班、通知及等支援如何計酬。",
+        "roleB": "評審、需求異動及跨系統協調都要花時間，驗收前可能集中重核。問誰喊停範圍變動，或是否由你承擔重作。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "授權與採用",
+        "roleA": "服務台經理可核回覆及交接，正式結案、變更及告知範圍依服務合約和負責人。受託支援先查可看哪些紀錄。",
+        "roleB": "可以提出流程及驗收判準。業務是否採用由當事單位或需求負責人決定，公家採購正式驗收照契約和主驗安排。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "雇主初篩與交件",
+        "roleA": "中嘉數位基隆網路技術工程師樣本列專科，經驗不拘，涉及日常維運及支援。可用匿名票單寫清範圍、不足和交班。",
+        "roleB": "中嘉數位客服中心系統分析師樣本列資工或資管大學、三年以上及特定領域經歷佳。可帶需求、狀態和驗收對照。",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "職涯可以拉到哪",
+        "roleA": "從受理追到服務協調，可開始統整重複狀況、定義交班要留下的證據與回覆時點。問能否看全段而非只依清單轉。",
+        "roleB": "從整理會議到統整多部門流程，差別是能否留下決策、維持規格並追驗收。問初階是否可旁聽業務接受或退回理由。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "市民服務網站入口有回，正式收件仍有空位",
+    "summary": "紙面案只判斷當班回覆及後續驗收。既有票單維持未結。",
+    "triggerLabel": "第六版報修與驗收卡：",
+    "triggerBody": "14:10 甲館首頁回覆可開；乙館尚未回覆，由乙館窗口補。業務案例甲只有草稿編號 T8；案例乙顯示正式收件 S9，沒有後續查詢證明，由收件組補。",
+    "triggerCaveat": "服務台主管與需求主管各自核書面；支援承辦與分析助理各依准登錄。公告、票單結案及正式驗收均未核。",
+    "rows": [
+      {
+        "stage": "支援更新當班證據",
+        "roleLabel": "網路技術支援專員",
+        "tone": "roleA",
+        "verifiedFacts": "甲館 14:10 回覆首頁可開。",
+        "openGaps": "乙館待確認，不能標兩館恢復。",
+        "actionAndApproval": "服務台主管核書面，支援承辦依准登錄，向乙館窗口追。"
+      },
+      {
+        "stage": "分析重整驗收證據",
+        "roleLabel": "系統分析師",
+        "tone": "roleB",
+        "verifiedFacts": "甲只見草稿號 T8，未見正式收件證據；乙已見正式收件號 S9。",
+        "openGaps": "乙後續查詢未證實，等收件組。",
+        "actionAndApproval": "需求主管核書面，分析助理依准登錄未驗。"
+      },
+      {
+        "stage": "寫下一班能接的內容",
+        "roleLabel": "網路技術支援專員",
+        "tone": "roleA",
+        "verifiedFacts": "均第六版，先送局部證據與缺口。",
+        "openGaps": "公告、結案與正式驗收未核。",
+        "actionAndApproval": "把下一個對口及需補證明放回紀錄。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "下一班各查可用證明和待補",
+    "recoveryAcceptanceCriteria": "交班讀者能定位 14:10 與 T8、S9 分表示什麼。留下何時重查線索，以及誰能核新的服務與驗收決定。",
+    "defenseLayerNote": "可讀範圍更新後仍須留原票號與申請版本。"
+  },
+  "payAndCerts": {
+    "title": "網路技術支援與系統分析薪資要看工作層級",
+    "summary": "比較派駐服務、電信營運、系統整合與企業內部分析。具體看是否輪值、是否主責需求、可否簽驗收。",
+    "salaryHeading": "勞動部 114 年寬職類及電信業對照",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本表 3，114 年 7 月底在職全時受僱員工的 7 月平均經常性薪資，資訊管理及維護技術員 47,234 元，資訊及通訊專業人員（包含系統分析、程式設計、資料庫及網路專業人員）75,442 元。表 12 電信業同兩列 66,044 與 73,516 元，均為新臺幣。這是技術員與專業人員寬群，無獨立列這兩職。調查排金門、連江、公共行政業、軍事機關工廠與部分免工商登記的學校實習場所、福利社等；員工口徑不含部分工時、未支薪雇主、自營及無酬家屬。\n\n技術支援問月薪、排班津貼、夜間回覆、假日待命是否另計。系統分析問固定薪、主責跨系統規格、帶案或驗收的職等，是否有階段獎金。企業日班、派駐或電信班務不同，遇先口頭改需求請問每次重作由誰承擔。\n\n同地、同職等與聘用型態，用書面可保證收入和實際輪值、跨組會議、外勤和驗收時數比較。官方 113 年全年薪資所得限 113 年全年均在職全時受僱員工，和 114 年 7 月底的調查人群不同。",
+    "certs": [
+      {
+        "name": "雇主學經歷與業務授權",
+        "officialScope": "中嘉數位職缺樣本分開網路技術工程及業務系統分析。",
+        "workplaceBoundary": "網路支援可列專科及無經驗；系統分析如該案例所列相關大學及三年以上，非通用執業證。",
+        "verificationTips": "查聘期、地區、真實需求驗收或輪班範圍。",
+        "officialLinks": [
+          {
+            "label": "中嘉數位網路技術職缺",
+            "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=1081888&HIRE_ID=14745037&R2=11",
+            "note": "歷史聘缺樣本。"
+          },
+          {
+            "label": "中嘉數位系統分析職缺",
+            "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=1081888&HIRE_ID=14745073&R2=11",
+            "note": "歷史聘缺樣本。"
+          }
+        ]
+      },
+      {
+        "name": "公家採購驗收分配權責",
+        "officialScope": "《政府採購法》及施行細則要求適用案件由機關按性質辦理驗收、製作紀錄並由參加人員會同簽認。",
+        "workplaceBoundary": "需求文件或服務台紀錄可供機關使用，負責這些文件的人未必為主驗人；企業依各自合約或授權。",
+        "verificationTips": "問年約範圍、適用版契約、負責主驗和資料交件。",
+        "officialLinks": [
+          {
+            "label": "政府採購法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0030057",
+            "note": "第 71–73 條。"
+          },
+          {
+            "label": "政府採購法施行細則",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=96&pcode=A0030058",
+            "note": "驗收準備及紀錄欄。"
+          }
+        ]
+      },
+      {
+        "name": "服務支援按現場規則",
+        "officialScope": "機關公開報修流程範例可查使用人及設備管理者間的通知。",
+        "workplaceBoundary": "在職前先問可接觸到的票單、是否為受託人員、誰核可停用或公告。",
+        "verificationTips": "可先展示一張清楚的紙面交班和日期，不用真實名單或客戶系統。",
+        "officialLinks": [
+          {
+            "label": "善化區公所資訊設備維修",
+            "href": "https://www.shanhua.gov.tw/News_Content.aspx?n=22534&s=7647524",
+            "note": "報修通報及紀錄。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談拆報修、需求、驗收",
+    "interviewChecklistQuestions": [
+      {
+        "label": "時段",
+        "question": "晚班和周末入場，如何計排班或另給？"
+      },
+      {
+        "label": "責任",
+        "question": "哪種異動可以自行提，是誰驗收？"
+      },
+      {
+        "label": "作品",
+        "question": "案例能否接觸原證與後續核決？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "用四週把報修紀錄或需求驗收做成一張可交接紙",
+    "summary": "借區公所、台灣就業通和政府採購法公示。紙卡直接提供兩館與兩案，不用進機關系統或登入。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "網路技術支援專員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀善化區公所公開說明的「使用人通知管理者」，用甲館與乙館各一列做收到時間、受影響及待追對口。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀區公所資訊設備報修頁的報修紀錄用途。為甲館 14:10 留觀察、來源及誰記，乙館保留空白待補。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀中嘉數位網路技術樣本的文件及支援責任。替紙卡寫一條不擴大範圍的當班書面，另列週末可再問誰。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "借《政府採購法施行細則》的案號、日期和結果欄，交一頁交班與未決表，寫出目前是否可報全部正常，請同學只看紙確認缺哪個回覆。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "系統分析師",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀中嘉數位系統分析樣本所列訪談、流程及驗收。僅用 T8 草稿及 S9 正式收件各寫一條規則及是否可查。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀政府採購法的驗收與紀錄要求，再借施行細則的案號、日期、驗收結果，用自訂案例編號、時間和紙面狀態寫一頁。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀工程會範本頁標示的 1131226 版與舊版，用同一張紙列所依版本與驗收欄。個案素材用題內，不需下載範本。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "依政府採購法及紙面授權把需求、可取得的證據與未核事項交同學核對，列誰可審書面、誰處理實際驗收。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "拿一頁證明去問能否做完整工作",
+    "summary": "找一個可量的差異和一位需要回覆的人，先不選工具。",
+    "skillsHeading": "適合練的材料",
+    "skillsOptions": [
+      {
+        "id": "service",
+        "track": "roleA",
+        "label": "寫分組回覆與待辦",
+        "summary": "做成主管能看懂範圍的票單。",
+        "interviewQuestions": [
+          "是否只轉單，還能追到使用者？"
+        ]
+      },
+      {
+        "id": "shift",
+        "track": "roleA",
+        "label": "讓下一班知道查哪裡",
+        "summary": "已確認、未知、返修都寫。",
+        "interviewQuestions": [
+          "交接或假日要多留多久？"
+        ]
+      },
+      {
+        "id": "require",
+        "track": "roleB",
+        "label": "會把受理條件寫成案例",
+        "summary": "寫成功、草稿及缺證三欄。",
+        "interviewQuestions": [
+          "誰負責確認規則的真實用法？"
+        ]
+      },
+      {
+        "id": "accept",
+        "track": "roleB",
+        "label": "能把驗收結果連回需求",
+        "summary": "規格版和執行版本在同一位置可查。",
+        "interviewQuestions": [
+          "遇畫面成功但沒有收件號，誰簽？"
+        ]
+      }
+    ],
+    "conditionsHeading": "要先問的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "access",
+        "track": "roleA",
+        "label": "願意處理當班緊急問題",
+        "summary": "需等待回覆，或去現場重問。",
+        "interviewQuestions": [
+          "主管何時願意放我核公告？"
+        ]
+      },
+      {
+        "id": "rework",
+        "track": "roleB",
+        "label": "接受跨組評審返工",
+        "summary": "需求落差、測試及改版一起算時數。",
+        "interviewQuestions": [
+          "誰決定同一需求要重做幾次？"
+        ]
+      },
+      {
+        "id": "user",
+        "track": "roleB",
+        "label": "願意實際訪談使用情境",
+        "summary": "有些規則主管與承辦認知不同。",
+        "interviewQuestions": [
+          "我可談到一線使用者還是僅看報告？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "舉一個被退回的改版，我能否看到原證、提出方向、讀到最後的採用原因？"
+    ],
+    "crossTrackNote": "會寫紀錄可跨職，但跨職前先核能否接近使用者及該職的採用或驗收決定。",
+    "offlinePrintHint": "記三欄：希望交件、工時代價、希望取得的證據。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：能開首頁與完成正式收件",
+    "summary": "選 A 或 B，從第六版紙卡寫出能確認的範圍、待補、核准及登錄角色。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開工作參照：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "區公所資訊設備報修說明",
+        "href": "https://www.shanhua.gov.tw/News_Content.aspx?n=22534&s=7647524",
+        "note": "材料已離線，外部頁只借報修分工。"
+      },
+      {
+        "label": "政府採購法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0030057",
+        "note": "機關驗收須留正式紀錄。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "第六版同一張改版卡。14:10 甲館回覆首頁可開；乙館尚未回覆，由乙館窗口補。案例甲只有草稿號 T8；案例乙顯示正式收件 S9，沒有後續查詢證明，由收件組補。服務台主管核 A 書面、支援承辦依准登錄；需求主管核 B 書面、分析助理依准登錄。公告、票單結案及正式驗收均未核。",
+    "taskA": {
+      "title": "A 軌｜交當班服務回覆",
+      "instruction": "依分館寫已知與未明，把需要回覆的人列出。"
+    },
+    "taskB": {
+      "title": "B 軌｜交驗收證據表",
+      "instruction": "分草稿與正式收件，指出還要證明什麼。"
+    },
+    "rubricTitle": "每軌核四點",
+    "rubricHeading": "各用共用兩點與所選兩點",
+    "rubricPassRule": "只有完成內部書面，不能代替公告、結案或正式驗收。",
+    "rubricItems": [
+      "共用：第六版內部書面，不公告、不結案、未正式驗收。",
+      "共用：各軌指定主管核，指定承辦依准登錄。",
+      "A軌：甲館 14:10 首頁可開，僅此一館和首頁。",
+      "A軌：乙館未回覆，找乙館窗口補，不推全館恢復。",
+      "B軌：T8 草稿、S9 已見正式收件，列不同狀態。",
+      "B軌：S9 後續查詢無證，請收件組補。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "第六版支援回覆只記十四時十分甲館回報首頁可開，不能沿用成全站或兩館恢復。乙館尚無回覆，請乙館窗口補，暫列未確認。送服務台主管核這份內部書面，支援承辦收到准許才登錄。在此之前和之後都不能從書面推公告、票單結案或正式驗收。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "第六版驗收紙把案例甲草稿號 T8 留在草稿。案例乙已顯示正式收件 S9，但後續查詢仍缺證，請收件組補，把收件與查詢分欄，維持未驗。先送需求主管核內部書面，分析助理依准登錄。我在交接欄留原狀，未准公告、未准票單結案，也尚未正式驗收。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "看你更想支援還是定規則",
+        "description": "比較回覆紀律及長段需求證據。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "拆真實工作節奏",
+        "description": "查輪值、跨組、交班與返工承受度。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "閱讀相鄰資訊職",
+        "description": "用交件與簽字對比其它工程或支援工作。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留一個能在面談用的例子",
+        "description": "記下你想負責的驗收與時段。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "網路技術支援專員職業檔案",
+        "href": "/zh-TW/career/jobs/computer-network-support-specialists"
+      },
+      {
+        "label": "系統分析師職業檔案",
+        "href": "/zh-TW/career/jobs/computer-systems-analysts"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "服務首頁可開時還要請系統分析嗎？",
+      "answer": "首頁可開只驗一個狀況。若申請停在草稿或無法查詢，交給系統分析定義業務行為與驗收證據。"
+    },
+    {
+      "id": "pay",
+      "question": "怎樣一起問兩職的薪酬、定級和工時？",
+      "answer": "先看薪資範圍、固定本薪、津貼、獎金、輪值或驗收額外給付。定級問相關年資、能否主責復原或需求簽認、可管理哪段。請雇主舉近期票單或驗收，問你能看原件、提做法及追決定到哪，辨認只轉單或排表的工作。同地、同聘別同等級算保底和有效工時。"
+    },
+    {
+      "id": "law",
+      "question": "想做系統分析一定要考照嗎？",
+      "answer": "查該雇主。中嘉客服中心樣本列資工或資管大學、年資及工作內容，證照欄為無。政府正式驗收另按採購法、實際契約與指定分工。"
+    },
+    {
+      "id": "privacy",
+      "question": "作品可以拿真的服務台截圖嗎？",
+      "answer": "先看授權、保密和資料保護。作品用合成票單即可顯示觀察、時間、跨組溝通、驗收與未知；不能揭露內部識別或客戶資料。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能宣布復原或替你驗收嗎？",
+      "answer": "可整理不涉機密的回報、找規格與驗收的文字差異。服務真實範圍、業務規則和合法簽認仍由有權人依原件確定。"
+    },
+    {
+      "id": "work",
+      "question": "支援的人能轉系統分析嗎？",
+      "answer": "可以從重複票單找到同一個業務斷點，再練訪談與驗收。面談問可否進評審、誰同意改規則及有無時間做回顧。"
+    },
+    {
+      "id": "scope",
+      "question": "社區服務或企業專線收入可互相比嗎？",
+      "answer": "先核聘用地、是否派駐、班表、實際責任，再比較同條件保證收入及工時。官方寬職類均值可作背景。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "employment",
+      "title": "臺灣雇主職務和入行樣本",
+      "links": [
+        {
+          "label": "中嘉數位網路技術工程師",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=1081888&HIRE_ID=14745037&R2=11",
+          "note": "基隆，職缺 14745037。"
+        },
+        {
+          "label": "中嘉數位系統分析師",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=1081888&HIRE_ID=14745073&R2=11",
+          "note": "職缺 14745073，客服中心系統。"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "報修與正式驗收原件",
+      "links": [
+        {
+          "label": "善化區公所資訊設備維修",
+          "href": "https://www.shanhua.gov.tw/News_Content.aspx?n=22534&s=7647524",
+          "note": "報修管理的公開程序摘要。"
+        },
+        {
+          "label": "工程會資訊服務採購契約範本",
+          "href": "https://www.pcc.gov.tw/content/index?eid=9819&type=C",
+          "note": "公開版本 1131226 及歷次。"
+        },
+        {
+          "label": "政府採購法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0030057",
+          "note": "第 71–73 條。"
+        },
+        {
+          "label": "政府採購法施行細則",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=96&pcode=A0030058",
+          "note": "第 96 條驗收紀錄。"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "臺灣職類薪資",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "第 3 和 12 表，兩職類及電信業。"
+        }
+      ]
+    }
+  ]
+}

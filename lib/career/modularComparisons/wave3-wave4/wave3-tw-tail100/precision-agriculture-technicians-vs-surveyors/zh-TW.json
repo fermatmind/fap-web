@@ -1,0 +1,618 @@
+{
+  "pairId": "precision-agriculture-technicians-vs-surveyors",
+  "locale": "zh-TW",
+  "title": "智慧農業技術人員 vs 測量專業人員：農場圖看得到邊線，正式界址就定了嗎？",
+  "shortTitle": "智慧農業技術人員 vs 測量專業人員",
+  "description": "拿農試所圖資、國土測繪法、臺中地政職缺及臺灣薪資口徑，分辨田區營運圖和測量專業的責任，試寫兩種便條。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "地圖上有兩條線，一條是農場每天用來區分工作區的線，另一條是從地籍圖層拉出的參考線。智慧農業技術人員要讓日常管理知道能用哪個版本；測量專業人員要查兩者怎麼取得、精度和用途是什麼，正式界址另走適用程序。做過 GIS 的人兩邊都能用投影與圖層，但田區可用的標記、地籍機關的複丈成果及依法簽證的測繪文件有各自責任。",
+    "roleA": {
+      "badgeTitle": "智慧農業技術人員",
+      "riasecLabel": "何倫 RIC",
+      "aliases": "職缺搜尋可從：農業圖資、農業 GIS、場域資料助理",
+      "keywords": "工作區、版本、底圖、問題區"
+    },
+    "roleB": {
+      "badgeTitle": "測量專業人員",
+      "riasecLabel": "何倫 CRI",
+      "aliases": "職缺搜尋可從：測量技佐、地籍測量、工程測量、測繪技術",
+      "keywords": "坐標系統、成果精度、複丈、簽證"
+    },
+    "interviewBoundaryTitle": "先問哪一條線要出現在什麼文件",
+    "interviewBoundaryQuestions": [
+      "田區圖的用途是內部分工、資產清冊或交給客戶？有誰核？",
+      "要辦地籍案件、工程測量，還是負責出圖及品質？哪種成果需簽證？"
+    ],
+    "riasecBoundaryNote": "何倫碼是本站依職業興趣向量取前三碼，可用來辨認想試的活動；能力、學歷及授權仍以工作證據判斷。"
+  },
+  "topology": {
+    "title": "工作區與地籍圖的責任如何接起來",
+    "summary": "技術端核田區圖的版本、來源和農場分區用途。測量端核底圖、坐標系與原件，寫圖層差異及可用範圍；需要正式界址時轉地政程序。營運圖的更新和界址的確認各走各的紀錄。",
+    "ariaLabel": "智慧農業技術人員與測量專業人員的交接",
+    "leftZoneTitle": "智慧農業技術人員",
+    "centerZoneTitle": "文件交接",
+    "rightZoneTitle": "測量專業人員",
+    "leftSteps": [
+      {
+        "title": "核工作需要",
+        "detail": "分派區、資料版本和用途"
+      },
+      {
+        "title": "寄回疑義",
+        "detail": "圈兩線不一致和原因未明的位置"
+      },
+      {
+        "title": "交內部版",
+        "detail": "保留疑義區，主管核用途後再發"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "追圖資來源",
+        "detail": "記圖名、版本、坐標系和用途"
+      },
+      {
+        "title": "寫差異清單",
+        "detail": "未納入正式成果的地方設待查"
+      },
+      {
+        "title": "找適用權責",
+        "detail": "依結果需求轉機關或合格測繪人員"
+      }
+    ],
+    "upperBridge": {
+      "title": "交田區原版",
+      "line1": "圖層用途及資料期",
+      "line2": "差異處先標示"
+    },
+    "lowerBridge": {
+      "title": "送回圖資界線",
+      "line1": "參考線與程序狀態",
+      "line2": "待查只留提示"
+    }
+  },
+  "matrix": {
+    "title": "比較八種工作差異",
+    "summary": "同樣開 QGIS 的兩份職缺，可以交內部管理區或依法承辦測量成果。從實際資料權限及成果驗收方式認出分工。",
+    "roleAColumn": "智慧農業技術人員",
+    "roleBColumn": "測量專業人員",
+    "expandButtonLabel": "展開其餘 3 項",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "主要交付",
+        "roleA": "維護田區底圖、內部分區、農場清單及更新日期，交農場或合作廠商讀。把圖層和工作單所用的區碼對上，別讓新的檔名把前次版覆蓋。",
+        "roleB": "依測量需求交資料來源、品質說明、成果與查核證據。地籍案件和工程工作各依適用制度，不能根據某一張網頁圖下正式的界址結論。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "對圖的誤差怎麼問",
+        "roleA": "先查工作區是否能支援派工、有沒有把參考層匯得太舊，版本不同先畫差異提示。工作區畫錯可能造成派工或跨區對照失準。",
+        "roleB": "先核坐標基準、原始資料、點線如何定義及成果精度。找不到法定依據時，文件層級留在參考，讓需要界址的當事人查正式程序。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "學歷與工作經驗",
+        "roleA": "農試所空間資訊約用樣本要求學士以上，並具農業空間資訊工作經驗和指定能力。職缺可用地圖及報告作品解釋對應經驗。",
+        "roleB": "雅潭地政技佐代理樣本接受相關專科以上，或高中職以上且具至少六個月地籍測量專業訓練或兩年相關經驗；公告並列外業。測量技師報考與執業各查相應制度。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "一線工具",
+        "roleA": "QGIS、工作區清冊、地圖圖例、資料取得與更新日。複製共享圖前問要保留哪些資訊、誰能查來源，內部版本記責任人。",
+        "roleB": "外業可用全測站經緯儀與控制點，回辦公室交觀測與精度紀錄。桌面另用地籍圖資、複丈案件和坐標參考說明，讓接手人辨認基準、適用區及來源。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "工作去向",
+        "roleA": "智慧農業技術可在農場、農業資料服務或研究機構分工；地圖可能只占週報一部分。問利益關係人會用農場圖做現場指派、報表或管理。",
+        "roleB": "測量可能進地政機關、測繪公司、工程顧問及營造，內外業配比不同。接工程案就要問放樣、成果整理及品質查核是哪一段。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "責任和用地",
+        "roleA": "當工作區和地籍線不一致，先立疑義單，供主管內部決定停用哪一區，不用地圖圖層幫所有人定地界。",
+        "roleB": "技術員可整理案件及協助品質核查。法定資格、承辦程序及應簽證文件仍由對應公司、測量技師與地政機關依其責任辦理。 工程技術顧問公司、技師事務所或營造業符合法定附屬測繪例外時，適用界線看《測量技師簽證規則》第 13 條。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "轉線可帶走",
+        "roleA": "已有資料治理作品可轉測繪資訊處理；要承辦法定地籍工作，另查制度、學經歷、外業與機關授權。",
+        "roleB": "測量品質訓練可用在農業圖層治理，再補農場管理需求、資料更新與排班情境，說明圖的使用者怎麼讀。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "實際代價",
+        "roleA": "即使地圖更新只改小段，很多舊派工表都要重查。若想只做地理分析，確認職缺有沒有長期做跨組行政或每期排現地資料。",
+        "roleB": "外業與內業可能在同一天交錯，遇行程或現場條件變更得保留可返查紀錄。害怕重核與更正的成本，先問一般案件與委辦的比例。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "兩條線不同，工作區先留白",
+    "summary": "情境模擬：新匯入的參考圖和兩區中的一區不對齊。農場需要內部分工，仍沒有可用的正式界址證明。",
+    "triggerLabel": "一區可作內勤備稿，另一區圖層待核：",
+    "triggerBody": "十二月二日九時，農場 v3 東、西兩區。東區和已核底圖甲一致，西區與參考 v4 不同；v4 無坐標系說明。內部圖未發布，沒有正式複丈結果。",
+    "triggerCaveat": "方位、版次及權責是紙面案例。「底圖甲」是內部檔名。",
+    "rows": [
+      {
+        "stage": "先保留內部版",
+        "roleLabel": "智慧農業技術人員",
+        "tone": "roleA",
+        "verifiedFacts": "東區可回查，西區和參考圖不一致。",
+        "openGaps": "西區線源待核及 v4 坐標系未知。",
+        "actionAndApproval": "內部草稿只留東區，西區標待查，交營運主管核。"
+      },
+      {
+        "stage": "查測繪證據",
+        "roleLabel": "測量專業人員",
+        "tone": "roleB",
+        "verifiedFacts": "v3 是營運圖，v4 附有參考線。",
+        "openGaps": "無 v4 坐標系說明或正式複丈。",
+        "actionAndApproval": "請圖資窗口補版本來源，正式界址需求轉地政機關。"
+      },
+      {
+        "stage": "管文件發布",
+        "roleLabel": "文件承辦",
+        "tone": "roleA",
+        "verifiedFacts": "兩版及差異整理可回查。",
+        "openGaps": "營運圖及界址結果均未發布。",
+        "actionAndApproval": "營運主管核東區用途，再由圖資維護人更新；地籍文件另按法定程序。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "哪份文件能解除哪個待查？",
+    "recoveryAcceptanceCriteria": "取得原圖系統、日期及核說明才能更正內部圖。涉及土地權利的正式界址，按地政機關的複丈或鑑界程序確認；其他測繪成果依用途判斷。內部草稿留東區和疑義註記，避免重匯後無法復原。",
+    "defenseLayerNote": "坐標系補齊才有合理比圖條件；內部分區的批准、地籍程序和成果核發各自查。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資與資格怎麼看？",
+    "summary": "農業技術廣組沒有專列精準農業技術，測量也包含製圖。進一步用臺灣行業內的有值列查適用範圍。",
+    "salaryHeading": "農業技術及測量廣組，各看相關服務子欄",
+    "salaryBody": "勞動部 114 年職類別薪資調查詳細表 3，農業技術及農業推廣人員 114 年 7 月平均經常性薪資為 50,177 元、113 年全年均在職者平均薪資所得 77.8 萬元；表 15 研究發展服務業子欄 37,605 元、49.4 萬元。表 3 測量師及製圖師為 51,257 元、72.5 萬元；同表 15 建築、工程服務及技術檢測、分析服務業子欄 48,576 元、69.5 萬元。這些是臺灣全時受僱廣組，並非各據點、案量和年資的精確職名價差。\n\n農業圖資問本薪、固定津貼、外出及駐點安排，資料工作按月和按案各算；測量受僱問外業日、差旅、待命、案件給付及簽證是否納入職級。測繪公司接案款要扣人工、交通、設備及保險等支出，不能當個人報酬。臨時地政約僱職務以實際公告和聘期為準。\n\n比較同城同級書面待遇時，把保證月薪乘契約月數，另列夜間、假日或出差給付；估兩份職缺是否都有現勘、坐標與品質判讀。若長期只有描線、匯檔或列印，先瞭解何時能接驗收與正式成果。案件簽證、派工核准與個人負責範圍按雇主和資格制度另核。",
+    "certs": [
+      {
+        "name": "測量技師與測繪業技師簽證",
+        "officialScope": "測量技師的考試、執業及測繪業使用依法辦理。測繪業受委託辦理測繪業務的成果，由測量技師依簽證規則簽證。",
+        "workplaceBoundary": "一般圖層維護、地政機關承辦與測繪業簽證角色不同，會操作 GIS 無法代替資格。",
+        "verificationTips": "看工作是協助、承辦還是辦理簽證，查技師執業及測繪業許可，另核案件適用規則。",
+        "officialLinks": [
+          {
+            "label": "國土測繪法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060090"
+          },
+          {
+            "label": "地政機關委託辦理地籍測量辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060097"
+          }
+        ]
+      },
+      {
+        "name": "地政機關委託地籍測量與職務代理",
+        "officialScope": "委託辦法規範地政機關可委託辦理的條件及責任；個別地政徵才也列實際學經歷路徑。",
+        "workplaceBoundary": "公開圖資和底圖可供查閱；地政案件走收件、測量及成果程序。個人不能憑徵才資格對外自行核定。",
+        "verificationTips": "查地政機關承辦性質與正式案卷，別從工作圖推、畫地界。",
+        "officialLinks": [
+          {
+            "label": "地政機關委託辦理地籍測量辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060097"
+          },
+          {
+            "label": "臺中市雅潭地政｜技佐代理徵才",
+            "href": "https://cdn.www.taichung.gov.tw/2029611/post"
+          },
+          {
+            "label": "國土測繪中心｜圖資供應及使用",
+            "href": "https://www.nlsc.gov.tw/cp.aspx?n=1547"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "到面談時核對書面條件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "內外業比例",
+        "question": "一天的圖層更新與外業跑點各占多少？移動時間怎麼算？"
+      },
+      {
+        "label": "成果責任",
+        "question": "哪種圖需要主管、技師或機關覆核？"
+      },
+      {
+        "label": "值勤條件",
+        "question": "案件跨區或延期，有差旅、加班或輪替辦法嗎？"
+      },
+      {
+        "label": "職級對讀",
+        "question": "到哪級能主責成果，證照是否計入敘薪？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "想做的事與能接受的條件分開選",
+    "summary": "圖層整理和走法定程序各有樂趣與代價，先圈想實際查的技能。",
+    "skillsHeading": "技能｜想交什麼成果",
+    "conditionsHeading": "條件｜可以維持的工作方式",
+    "skillsOptions": [
+      {
+        "id": "check-1",
+        "track": "roleA",
+        "label": "整理來源及版本",
+        "summary": "讓別人找得到工作圖是何時、依哪份來源做的。",
+        "interviewQuestions": [
+          "有沒有固定圖資字典？"
+        ]
+      },
+      {
+        "id": "check-2",
+        "track": "roleA",
+        "label": "辨認使用者需求",
+        "summary": "能解釋哪份工作圖只供派工或統計。",
+        "interviewQuestions": [
+          "有誰負責收內部意見？"
+        ]
+      },
+      {
+        "id": "check-3",
+        "track": "roleB",
+        "label": "能追坐標和圖資精度",
+        "summary": "指出資料來源差異及仍缺的坐標說明。",
+        "interviewQuestions": [
+          "業務預先告知哪些條件？"
+        ]
+      },
+      {
+        "id": "check-4",
+        "track": "roleB",
+        "label": "會留正式成果證據",
+        "summary": "能把內部備忘、外業資料和法定程序分清楚。",
+        "interviewQuestions": [
+          "哪個節點簽收或存案？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "check-1",
+        "track": "roleA",
+        "label": "願意維護並回查",
+        "summary": "同一張圖須隨期間及新紀錄重核。",
+        "interviewQuestions": [
+          "有多少工時用於維持資料？"
+        ]
+      },
+      {
+        "id": "check-2",
+        "track": "roleB",
+        "label": "接受現勘行程",
+        "summary": "部分職務需要外業和去機關，交通及時間各看。",
+        "interviewQuestions": [
+          "一週臨時變更幾次？"
+        ]
+      },
+      {
+        "id": "check-3",
+        "track": "roleB",
+        "label": "能等待案卷接手",
+        "summary": "等覆核、權責或補文件是工作的一環。",
+        "interviewQuestions": [
+          "缺資料如何往下追？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "田區圖的用途是內部分工、資產清冊或交給客戶？有誰核？",
+      "要辦地籍案件、工程測量，還是負責出圖及品質？哪種成果需簽證？"
+    ],
+    "crossTrackNote": "對空間資訊有興趣可先比農業圖資、測繪製圖和地政外業三個名稱，讀真實交付物，不用地圖共通能力代替職務門檻。",
+    "offlinePrintHint": "兩欄各圈一項，帶實際職缺來核對。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜版本 v4 沒坐標說明，先交哪張？",
+    "summary": "用五分鐘任選一軌寫四行。國土測繪中心資料說明把地籍圖供應定位為相對位置參考。以下為自編紙面地圖資訊，無真實地號、圖層或坐標。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開材料：",
+    "publicLinks": [
+      {
+        "label": "國土測繪中心｜圖資供應及使用",
+        "href": "https://www.nlsc.gov.tw/cp.aspx?n=1547"
+      },
+      {
+        "label": "地政機關委託辦理地籍測量辦法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060097"
+      },
+      {
+        "label": "QGIS 官方手冊｜座標參考系統",
+        "href": "https://docs.qgis.org/latest/en/docs/user_manual/working_with_projections/working_with_projections.html"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：十二月二日九時，農場 v3 東、西兩區，東區和已核底圖甲一致。西區與參考 v4 兩條線不一致，v4 未附坐標系。原件留存，內部圖尚未發布，也沒有正式複丈結果。"
+      },
+      {
+        "text": "農業卡：草稿只列東區，西區標待查。營運主管核後由圖資維護人更新。"
+      },
+      {
+        "text": "測量卡：請圖資窗口補 v4 的坐標系、日期和來源。暫不認界，需正式界址則轉地政機關，差異備忘交測量帶班。"
+      }
+    ],
+    "taskA": {
+      "title": "A軌｜內部工作圖便條",
+      "instruction": "寫時間、來源兩版及兩區狀態、原件和發布／複丈狀態；註明能交哪區、哪區標待查，以及主管和更新人。"
+    },
+    "taskB": {
+      "title": "B軌｜差異與轉介便條",
+      "instruction": "寫時間、兩版及兩區狀態、原件和發布／複丈狀態；列應補的三欄與窗口、是否能認界、誰收備忘，需正式結果找誰。"
+    },
+    "rubricTitle": "展開評分及雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌交便條。共用兩點和所選軌的兩點都找得到，即完成該軌。",
+    "rubricItems": [
+      "共用：十二月二日九時，v3 東區符合已核底圖，西區與 v4 不同，v4 缺坐標系。",
+      "共用：兩版原件仍在，內部未發布，無正式複丈。",
+      "A軌：只寫東區進草稿，西區待查。",
+      "A軌：營運主管核，圖資維護人照核定更新。",
+      "B軌：請圖資窗口補 v4 坐標系、日期及來源。",
+      "B軌：暫不認界，交測量帶班；正式界址轉地政機關。"
+    ],
+    "sampleAnswerALabel": "A軌樣答：",
+    "sampleAnswerA": "十二月二日九時，v3 東區符合已核底圖，西區與參考 v4 不同，且 v4 缺坐標系。留兩版原件，內部未發布、沒有複丈結果。草稿只列東區，西區標待查；營運主管核可後由圖資維護人依核定更新。",
+    "sampleAnswerBLabel": "B軌樣答：",
+    "sampleAnswerB": "十二月二日九時，v3 東區與已核底圖一致；西區和 v4 不同。兩版原件留存，內部未發布，無複丈。請圖資窗口補 v4 所缺坐標系，一併補日期與來源。暫不認界，差異交測量帶班；正式界址需求轉地政機關。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週做內部用圖或測繪品質卷",
+    "summary": "只使用公開底圖說明、自編區碼與紙面圖；每週有一份可由別人找回證據的交付。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "智慧農業技術人員",
+        "badge": "智慧農業技術人員",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交農場工作區用途卡。讀農試所公開土壤圖資，離線從來源、年份、圖層、版本和內部用途五欄寫一個例子。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交最簡單工作區草圖。依 QGIS 原廠手冊識別坐標系的標示位置，紙面用兩張格網圖寫來源、版次與疑義區，免裝軟體。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交跨團隊清冊。參考臺灣農試所的農業空間資訊任務，試建區碼、標示、責任人、最後更新和缺圖欄。用三筆例證核交接順序。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交更新公告的未發布草稿。讓同伴從圖名、版次和用途指出哪兩區能讀、哪一筆需向資料管理人追。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "測量專業人員",
+        "badge": "測量專業人員",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交圖資用途比較卡。讀國土測繪中心公開資料，離線分國土底圖、地籍參考、正式複丈三欄，各一可用及限制。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交一頁法定受理流程。以委託辦法和雅潭地政公告，提取機關、職務、業務、證據及分工，紙面做兩類案件標籤。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交差異和原件索引。用兩張編造圖，留坐標系、檔名、日期、相符與待查；缺坐標欄時只比可確認的元資料。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交覆核備忘。請同伴以公開圖資說明區分參考及正式成果，分別寫何時轉地政和誰核文件。沒有同伴就用兩版自測。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "把職業差異變成下一步",
+    "summary": "可把現場、圖資與正式文件的偏好轉進一個下一步。",
+    "cards": [
+      {
+        "id": "compare",
+        "badge": "另選職業",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換成眼前想投的兩個方向",
+        "description": "換成實際想投的農業圖資、測量內業、外業或地政職缺。",
+        "purposeHint": "已有兩個職缺，想放一起查。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談備忘",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留下要查的工作證據",
+        "description": "記要看的一份圖、要追的資料期及希望留下的外業條件。",
+        "purposeHint": "已有方向，想記下核對事項。",
+        "ctaLabel": "打開探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      },
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "挑想實際試的工作活動",
+        "description": "想試整理圖層或查正式成果，可以用六種興趣面向對照。",
+        "purposeHint": "想整理興趣。",
+        "ctaLabel": "開始何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對想保留的工作條件",
+        "description": "核你願意承擔多久外業、時程變動和逐一核對責任。",
+        "purposeHint": "有興趣，想核工作環境。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      }
+    ],
+    "profileLinksLabel": "分開讀職業檔案",
+    "profileLinks": [
+      {
+        "label": "智慧農業技術人員職業檔案",
+        "href": "/zh-TW/career/jobs/precision-agriculture-technicians"
+      },
+      {
+        "label": "測量專業人員職業檔案",
+        "href": "/zh-TW/career/jobs/surveyors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "我喜歡看地圖，怎麼分兩份工作？",
+      "answer": "看一張圖是供農場管理、地籍承辦或工程驗收。做日常工作區圖，先比較智慧農業圖資；喜歡查坐標、原件、誤差及成果責任，進一步看測量。"
+    },
+    {
+      "id": "entry",
+      "question": "高中職畢業就可做地政工作嗎？",
+      "answer": "以雅潭地政這筆代理公告為例，高中職以上路徑仍需六個月地籍訓練或兩年工作經驗。相關專科以上另一路，實際規定與期間回機關；不是測量技師資格。"
+    },
+    {
+      "id": "authority",
+      "question": "公開地籍圖上的線可以作為地界判斷嗎？",
+      "answer": "先看用途與供應說明。圖層可用來理解所在區域；有疑義照正式複丈及權責機關確認，先不要把分區或視覺套疊當法定成果。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "農業技術和外業測量一起比，要拆哪些費用？",
+      "answer": "以書面固定本薪與保證給付為第一欄，外業日、差旅、計件放另一欄，核交通是否核銷。問帶案、主管覆核、簽證與品質責任如何計職等。長期描線或追繪就按支援。用同城同級的保證年額除以實際工時，再檢查浮動及外出。"
+    },
+    {
+      "id": "workday",
+      "question": "測量職都要整天在外面嗎？",
+      "answer": "不一定。雅潭樣本明列外業，測繪公司也可能有整理、出圖與品質審查職。空間資訊與地政職缺用實際外出頻率和成品比。"
+    },
+    {
+      "id": "transition",
+      "question": "想從農業 GIS 跨到測繪，要先補什麼？",
+      "answer": "把熟悉的資料字典擴到坐標參考、精度、版本及來源問題，做一頁差異報告。想做法定職責則另查學歷、訓練與執業。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年套疊工具可幫我定界嗎？",
+      "answer": "QGIS 可顯示多圖層和坐標資訊，協助看到落差。資料是否具一致精度、是否須複丈及正式界址由權責程序確認。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "勞動部職類別薪資調查",
+      "links": [
+        {
+          "label": "114 年統計結果",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "表 3｜農業技術廣組",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=32"
+        },
+        {
+          "label": "表 3｜測量及製圖廣組",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "表 15｜建築及工程服務子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=142"
+        },
+        {
+          "label": "表 15｜研究發展服務業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=144"
+        }
+      ]
+    },
+    {
+      "id": "map",
+      "title": "圖資與測繪法規",
+      "links": [
+        {
+          "label": "國土測繪中心｜圖資供應及使用",
+          "href": "https://www.nlsc.gov.tw/cp.aspx?n=1547"
+        },
+        {
+          "label": "國土測繪圖資服務雲｜參考用途",
+          "href": "https://maps.nlsc.gov.tw/T09/mapshow.action"
+        },
+        {
+          "label": "國土測繪法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060090",
+          "note": "第 35、41 條，測繪業範圍與測量技師簽證。"
+        },
+        {
+          "label": "地政機關委託辦理地籍測量辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060097"
+        },
+        {
+          "label": "國土測繪中心｜地籍測量的演進",
+          "href": "https://www.nlsc.gov.tw/cp.aspx?n=1536",
+          "note": "「使用儀器」原表列全測站經緯儀，並分控制測量與戶地測量。"
+        }
+      ]
+    },
+    {
+      "id": "recruit",
+      "title": "農業圖資與地政徵才",
+      "links": [
+        {
+          "label": "農試所約用人員｜I-4201 空間資訊",
+          "href": "https://www.tari.gov.tw/df_ufiles/b/%E8%BE%B2%E6%A5%AD%E9%83%A8%E8%BE%B2%E6%A5%AD%E8%A9%A6%E9%A9%97%E6%89%80%E7%B4%84%E7%94%A8%E4%BA%BA%E5%93%A1%E9%80%B2%E7%94%A8%E4%B8%80%E8%A6%BD%E8%A1%A8%28114%E5%B9%B4%E7%AC%AC3%E5%AD%A3%29.pdf#page=3"
+        },
+        {
+          "label": "臺中市雅潭地政｜技佐代理徵才",
+          "href": "https://cdn.www.taichung.gov.tw/2029611/post"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "公開參考資料",
+      "links": [
+        {
+          "label": "農試所｜土壤圖資屬性欄與代碼",
+          "href": "https://tssurgo.tari.gov.tw/Tssurgo/Document/%E5%9C%9F%E5%A3%A4%E5%9C%96%E5%B1%AC%E6%80%A7%E8%B3%87%E6%96%99%E6%AC%84%E4%BD%8D%E8%AA%AA%E6%98%8E.pdf#page=1"
+        },
+        {
+          "label": "QGIS 官方手冊｜座標參考系統",
+          "href": "https://docs.qgis.org/latest/en/docs/user_manual/working_with_projections/working_with_projections.html"
+        }
+      ]
+    }
+  ]
+}

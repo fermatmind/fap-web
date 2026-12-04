@@ -1,0 +1,605 @@
+{
+  "pairId": "cartographers-and-photogrammetrists-vs-surveying-and-mapping-technicians",
+  "locale": "en",
+  "title": "Cartographers vs. Surveying Technicians: Design the Map or Check the Field Data?",
+  "shortTitle": "Cartographers vs. Surveying Technicians",
+  "description": "Compare mapmaking and surveying or mapping technician work, wages, entry and supervision.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A mapping team is updating a terrain display. One layer has a clear date, but another source record is incomplete. A cartographer may decide how to show the information and explain its limitations to users. A surveying or mapping technician may collect, calculate or check data and report the missing record to a lead. Neither should fill a gap from an old map merely to make the display look complete.\n\nCartographers and photogrammetrists research and prepare maps and spatial data. Surveying and mapping technicians perform survey or mapping duties, usually under an engineer, surveyor, cartographer or photogrammetrist. Some technicians work primarily in the field; others prepare map data. A particular team may divide responsibilities differently, so ask who collects observations, reviews source information and approves the final product.\n\nO*NET describes cartographers and photogrammetrists as Holland CIR and surveying and mapping technicians as Holland RCI. These are work-interest descriptions, not tests of competence or authority. Look at the employer's actual tasks, supervision and conditions before using them to guide exploration.\n",
+    "roleA": {
+      "badgeTitle": "Cartographer or photogrammetrist",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Cartographer, photogrammetrist, mapping specialist",
+      "keywords": "Map, source, legend, design"
+    },
+    "roleB": {
+      "badgeTitle": "Surveying or mapping technician",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Survey technician, mapping technician, field technician",
+      "keywords": "Field notes, data, points, supervision"
+    },
+    "interviewBoundaryTitle": "Who reviews the data?",
+    "interviewBoundaryQuestions": [
+      "Which field or mapping tasks are assigned?",
+      "Who reviews and approves the deliverable?"
+    ],
+    "riasecBoundaryNote": "Interest codes describe activities, not competence, credentials or survey authority."
+  },
+  "topology": {
+    "title": "One map collar, two notes",
+    "summary": "A map-production note and a data-check note use the same illustrative source.",
+    "ariaLabel": "Map and technician handoff",
+    "leftZoneTitle": "Cartography",
+    "leftSteps": [
+      {
+        "title": "Identify",
+        "detail": "Name the example, source and audience."
+      },
+      {
+        "title": "Check",
+        "detail": "Compare generation year and source dates."
+      },
+      {
+        "title": "Explain",
+        "detail": "Draft a caption with source limitations."
+      }
+    ],
+    "centerZoneTitle": "Shared example",
+    "upperBridge": {
+      "title": "Identity",
+      "line1": "Use the same illustrative USGS collar.",
+      "line2": "Distinguish style-sheet values from actual field data."
+    },
+    "lowerBridge": {
+      "title": "Limits",
+      "line1": "Keep current layers and control unknown.",
+      "line2": "A paper note cannot certify a survey."
+    },
+    "rightZoneTitle": "Technician",
+    "rightSteps": [
+      {
+        "title": "Record",
+        "detail": "Identify scale, interval and vertical datum."
+      },
+      {
+        "title": "Compare",
+        "detail": "Record example layers and their dates."
+      },
+      {
+        "title": "Escalate",
+        "detail": "Request current field and data inputs."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "These jobs meet at a data handoff. A technician can supply a checked record or flag a missing point; the cartographer can explain which map feature depends on the unresolved data and how the issue should be shown. A technician may also prepare map products, and a cartographer may help gather measurements. Ask for a representative assignment, who corrects a record and who can approve the deliverable.",
+    "roleAColumn": "Cartographer or photogrammetrist",
+    "roleBColumn": "Surveying or mapping technician",
+    "expandButtonLabel": "Show 3 more rows",
+    "collapseButtonLabel": "Hide 3 rows",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Primary output",
+        "roleA": "A map or spatial product for an identified audience and purpose.",
+        "roleB": "Field records, measurements, calculated map data or checks for an assigned project.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "Which sources, scale and design will convey the information accurately?",
+        "roleB": "Which point, instrument, source record or data check has the lead assigned?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Source dates, coordinate reference, layer alignment and map specifications.",
+        "roleB": "Point identifiers, field notes, observation details, reference system and data quality.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "GIS, imagery processing, map-layout software and spatial databases.",
+        "roleB": "GNSS equipment, survey instruments, field records, GIS or mapping software, depending on the job.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Review",
+        "roleA": "Check labels, legend, source limitations and the product's intended use.",
+        "roleB": "Check completeness and report missing or conflicting observations to the lead.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Employers and settings",
+        "roleA": "Government mapping offices, private firms and other organizations producing spatial products.",
+        "roleB": "Surveying firms, engineering services and public agencies using field or mapping data.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Environment and cost",
+        "roleA": "Computer-based production can involve revisions and occasional field assignments.",
+        "roleB": "Field work can involve travel, weather and uneven ground; mapping work can also be desk based.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Entry and authority",
+        "roleA": "A relevant bachelor's degree is typical; some work is regulated by state law.",
+        "roleB": "A diploma and job training may support entry; tasks and supervision depend on the employer.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An illustrative map collar",
+    "summary": "The USGS US Topo Product Standard uses a professional style sheet to illustrate map-collar fields. Its example includes Cordova B-4 NE, Alaska, a 2017 map-generation year, a 1:25,000 scale, a 40-foot contour interval and NAVD 88. The example credits include imagery from July 2011 and contours from 2013. These are style-sheet values; they do not prove that an actual map product or field measurements were produced with those exact values.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "An imagined team asks a mapper and technician to write paper notes about this example. The mapmaker explains that the example generation year need not be the date of every source layer. The technician records two example layers and their dates and identifies the current information still needed. Coordinator Morgan Lee approves the wording of the paper notes; the assigned writers correct their own notes. No current project, source layers or survey control have been supplied.",
+    "triggerCaveat": "Style-sheet values do not establish current terrain or a certified survey.",
+    "rows": [
+      {
+        "stage": "Map-production note",
+        "roleLabel": "Cartographer",
+        "tone": "roleA",
+        "verifiedFacts": "The example shows a 2017 generation year and different source-layer dates.",
+        "openGaps": "Current map layers and project area are not supplied.",
+        "actionAndApproval": "The mapper drafts a caption distinguishing the dates."
+      },
+      {
+        "stage": "Data-check note",
+        "roleLabel": "Surveying or mapping technician",
+        "tone": "roleB",
+        "verifiedFacts": "The sample collar lists scale, contour interval and vertical datum.",
+        "openGaps": "Current field control and layer status are absent.",
+        "actionAndApproval": "The technician records example credits and requests current inputs."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review or escalate the notes",
+    "recoveryAcceptanceCriteria": "Both notes identify the USGS style example, scale, contour interval and vertical datum. The map note distinguishes generation year from source dates; the technician note names two example layers and dates. Leave current control and conditions unknown; assigned writers correct their notes and Lee approves only the paper handoff.",
+    "defenseLayerNote": "A useful handoff keeps the title, scale, datum and source credits attached to the correct example. If a date is absent or two records disagree, the matter stays open for Lee and the appropriate project lead. A style sheet is not a current survey, a property boundary or permission to visit a site or operate an instrument."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and state scope",
+    "summary": "Compare employee wages, paid training and the actual assignment.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS annual wage percentiles for cartographers and photogrammetrists are $53,740 at the 10th percentile, $65,670 at the 25th, $81,390 at the median, $101,960 at the 75th and $126,950 at the 90th. Surveying and mapping technicians have corresponding national points of $37,520, $45,430, $54,240, $66,700 and $81,630. The medians differ by $27,150, but the technician 90th percentile is slightly above the cartographer median. These are separate national employee groups, not guaranteed starting wages.\n\nOEWS reports gross straight-time employee wages. It excludes self-employment, overtime, shift differentials, nonproduction bonuses and employer costs for supplementary benefits; certain production bonuses and commissions are included. A technician's paid field travel, a mapper's salary grade and each employer's benefits can change an offer's value. Request written pay, scheduled paid hours, travel and equipment terms before comparing jobs.\n\nFor a five-year cash-flow estimate, add assumed gross pay for the months worked and subtract net tuition, required fees and borrowing costs. List taxes, benefits, travel and equipment separately. A paid technician training period and a degree program with unpaid months have different timing. Use actual program prices and offer details, and model a delayed start; a national percentile is not a starting offer or take-home income.",
+    "certs": [
+      {
+        "name": "Education and supervised work",
+        "officialScope": "BLS says cartographers and photogrammetrists typically need a bachelor's degree in cartography, geography, geomatics, surveying or a related field. Surveying and mapping technicians typically enter with a high school diploma or equivalent and learn on the job; an employer may request additional education or technical experience. Ask what a trainee does, which instruction is paid, how long supervision lasts and whether the role focuses on field surveying or office mapping.",
+        "workplaceBoundary": "The actual role and employer determine training and duties.",
+        "verificationTips": "Ask which instruction, travel and supervision are paid.",
+        "officialLinks": [
+          {
+            "label": "BLS cartographers",
+            "href": "https://www.bls.gov/ooh/architecture-and-engineering/cartographers-and-photogrammetrists.htm"
+          },
+          {
+            "label": "BLS surveying and mapping technicians",
+            "href": "https://www.bls.gov/ooh/architecture-and-engineering/surveying-and-mapping-technicians.htm"
+          }
+        ]
+      },
+      {
+        "name": "California and Washington survey scope",
+        "officialScope": "California's Professional Land Surveyors' Act restricts the titles photogrammetrist and photogrammetric surveyor to a registered civil engineer, licensed land surveyor or licensed photogrammetric surveyor. For services under its photogrammetry article, field surveys are performed by registered civil engineers or licensed land surveyors, and certain maps delineating property corners or boundaries require certification or attestation by those professionals. This defined California rule does not establish a universal license for every technician. Washington RCW 58.09.030 reserves signing, stamping or sealing documents for filing under that chapter to a land surveyor; board rules address supervised surveying activity. Describe an actual assignment and its supervision to the state board and employer. A trainee's participation in collecting data, a professional license and authority to sign a filed survey document are different things. An educational exercise grants none of those permissions.",
+        "workplaceBoundary": "State rules apply to their defined activities and documents.",
+        "verificationTips": "Describe the actual project and supervision to the relevant board.",
+        "officialLinks": [
+          {
+            "label": "California surveyors’ act, page 26",
+            "href": "https://www.bpelsg.ca.gov/laws/pls_act.pdf#page=26"
+          },
+          {
+            "label": "Washington survey records",
+            "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=58.09.030"
+          },
+          {
+            "label": "Washington survey supervision",
+            "href": "https://app.leg.wa.gov/wac/default.aspx?cite=196-16&dispo=true&full=true"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the assignment",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Work",
+        "question": "Is the role field surveying, mapping or both?"
+      },
+      {
+        "label": "Training",
+        "question": "What supervision, instruction and field travel are paid?"
+      },
+      {
+        "label": "Review",
+        "question": "Who corrects records and approves the deliverable?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build source-cited paper portfolios",
+    "summary": "Use public materials and paper artifacts. Do not visit a site, operate instruments, determine a boundary or present a practice output as a certified survey. Record the source, date and questions requiring a lead's review.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Cartography",
+        "badge": "Map",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET cartographer Tasks and the USGS “Topographic Map Symbols” guide, PDF page 1. Make an audience brief for an educational terrain map that defines index contour and contour interval. Acceptance: cite the guide and identify two current inputs missing from a real project."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read USGS's “Processing Coastal Imagery With Agisoft Metashape,” PDF page 22. Draw a paper photogrammetry workflow from overlapping images through alignment, camera estimates and tie points to a point cloud and orthomosaic. Acceptance: cite the source, name one quality or control question and do not claim you processed imagery."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California's Professional Land Surveyors' Act Article 5.5 and Washington RCW 58.09.030. Create a map-production responsibility matrix distinguishing California's specified photogrammetric titles and boundary-map attestation from Washington's filing-related signature rule. Acceptance: identify each state and work scope without deciding anyone's eligibility."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read NOAA NGS's datasheet documentation, Data Item: Latitude and Longitude, PDF page 28, and the USGS symbols guide. Create a source-integration card separating a position and horizontal datum from a map contour and elevation reference. Acceptance: cite both sources, identify one question about each source's date or use and avoid a certified-boundary claim."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Surveying and mapping technician",
+        "badge": "Technician",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET technician Tasks and USGS “Topographic Map Symbols,” PDF page 1. Prepare a field-note question card distinguishing a contour depiction from a measured point. Acceptance: identify two unknowns to ask a project lead before actual fieldwork; do not visit a site."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read NOAA NGS's datasheet documentation, Data Item: Latitude and Longitude, PDF page 28. Make a data dictionary for PID, horizontal datum and coordinates using the public example and its labels. Acceptance: identify the source page and distinguish an old example from present control."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the NOAA latitude-and-longitude documentation and Washington RCW 58.09.030. Create a technician's data-handoff checklist with PID, datum, coordinate fields, missing current status and the separate signature responsibility for a document filed under that chapter. Acceptance: cite both sources and leave the actual project's authorized signer unknown."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read Figure 1 of the USGS US Topo Product Standard, PDF page 11, showing the Craig C-2 SW map example. Prepare a source-check card identifying the figure, map name and two questions about layer date or current control for a lead. Acceptance: distinguish the displayed map example from a current certified survey; do not choose a route or field point."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare skills and conditions",
+    "summary": "A cartographer may receive imagery, survey records and other spatial layers with different dates and quality. Before finishing a layout, the mapmaker checks alignment, labels and whether the stated scale and legend fit the user's purpose. Photogrammetric work can use overlapping aerial images: USGS documents alignment, camera estimates and tie points as steps toward point clouds, surface models and orthomosaics. The resulting data still need appropriate control and review; a finished-looking image is not proof that every measurement is suitable.\n\nA surveying technician may work outdoors with a crew, record points or help operate instruments under supervision. A mapping technician may spend more time entering, calculating or checking information at a computer. Ask which work the posting actually includes, how incomplete notes are returned, whether travel and field time are paid, and what happens when weather or access interrupts the plan. A job title alone does not establish permission to sign a survey.\n\nA technician considering cartography can build on source and coordinate knowledge while learning audience, map design and photogrammetric review. A cartographer interested in field work can seek supervised experience with observations and records. Ask how a new hire can progress beyond repetitive data entry or exports to reviewed core tasks. A shared GIS tool does not by itself transfer a license or make two jobs identical.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Map design",
+        "summary": "Explain source, scale and audience.",
+        "interviewQuestions": [
+          "Who tests the map?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Data record",
+        "summary": "Check identifiers, dates and missing observations.",
+        "interviewQuestions": [
+          "Who resolves a gap?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Imagery",
+        "summary": "Document alignment and control questions.",
+        "interviewQuestions": [
+          "Who checks the output?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Field notes",
+        "summary": "Record assigned observations and limitations.",
+        "interviewQuestions": [
+          "Who reviews the notes?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Production",
+        "summary": "Ask about layout, data review and fieldwork.",
+        "interviewQuestions": [
+          "How are revisions scheduled?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Field conditions",
+        "summary": "Ask about travel, weather and paid training.",
+        "interviewQuestions": [
+          "What travel is paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Regulated scope",
+        "summary": "Ask whether boundary work is included.",
+        "interviewQuestions": [
+          "Who signs the work?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Supervision",
+        "summary": "Ask who assigns and checks technician tasks.",
+        "interviewQuestions": [
+          "How do trainees progress?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews data and approves the final product?"
+    ],
+    "crossTrackNote": "A style example and paper notes do not certify a survey.",
+    "offlinePrintHint": "Bring these questions to an employer or state board."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a map-collar handoff",
+    "summary": "Choose one track: five minutes.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "USGS standard",
+        "href": "https://pubs.usgs.gov/tm/tm11b2/downloads/tm11b2_v2.pdf#page=18",
+        "note": "Pages 18–19."
+      },
+      {
+        "label": "USGS style sheet",
+        "href": "https://pubs.usgs.gov/tm/tm11b2/downloads/tm11b2-appendix03.pdf",
+        "note": "Style example."
+      },
+      {
+        "label": "Cartographer tasks",
+        "href": "https://www.onetonline.org/link/details/17-1021.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Technician tasks",
+        "href": "https://www.onetonline.org/link/details/17-3031.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "An imagined mapping team is preparing an educational handoff about the map collar. The team has not supplied the current project area, current source layers, survey control, map update or permission to work on site. Lead Morgan Lee approves paper notes; each assigned writer corrects their own note. No site visit, instrument operation, route selection, boundary determination or certified survey is authorized.",
+    "taskA": {
+      "title": "Track A · Map production",
+      "instruction": "Write a map-production note to Lee naming USGS, Table 2 and the PDF pages, the example Cordova quadrangle and state, its 2017 example map-generation year and the listed scale. Give the contour interval and vertical datum in the examples. Propose a caption explaining that map-generation year is not necessarily the source-layer date. Cite an O*NET cartographer task, give two current mapping inputs needed for an actual update and explain why the old collar does not establish present terrain or property boundaries."
+    },
+    "taskB": {
+      "title": "Track B · Data check",
+      "instruction": "Write a technician data-check note to Lee identifying the same source, pages, example quadrangle, state and map-generation year. Record the example scale, contour interval and vertical datum, and identify two differently dated source layers from the illustrative map credits. Cite an O*NET surveying-and-mapping technician task. Name two current data or field inputs needed before a real assignment, distinguish Lee approving a paper note from the assigned writer correcting it, and explain why example source credits do not certify current conditions or authorize a survey."
+    },
+    "rubricTitle": "Check",
+    "rubricHeading": "Review",
+    "rubricPassRule": "Meet common and chosen-track checks.",
+    "rubricItems": [
+      "Common: Cite USGS Table 2 pages 18–19; identify example Cordova B-4 NE, Alaska, 2017, 1:25,000, 40 feet and NAVD 88.",
+      "Common: Cite an O*NET task and give two missing current inputs.",
+      "Track A: Explain year versus source dates, name Lee and state terrain and boundary limits.",
+      "Track B: Give two example layers and dates, distinguish approval from correction and state condition and certification limits."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: USGS's US Topo Product Standard, Table 2, PDF pages 18–19, shows a style example for Cordova B-4 NE, Alaska. The example map-generation year is 2017, scale 1:25,000, contour interval 40 feet and vertical datum NAVD 88. My caption would say “Illustrative map collar: the generation year may differ from individual source-layer dates.” O*NET lists compiling survey records and imagery for map preparation as a cartographer task. Before an actual update, verify the current elevation layer and survey control. This example cannot establish present terrain or property boundaries. Escalate missing or conflicting evidence to Lee.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "To Morgan Lee: USGS's US Topo Product Standard, Table 2, PDF pages 18–19, shows a Cordova B-4 NE, Alaska, style example with generation year 2017, scale 1:25,000, 40-foot contour interval and NAVD 88. Its illustrative credits list SPOT imagery from July 2011 and National Elevation Dataset contours from 2013. O*NET lists calculating mapmaking information from survey records as a technician task. Verify current source layers and field control before a real assignment. Lee approves the paper note; the assigned writer corrects it. Example credits cannot certify current conditions or authorize a survey. Escalate conflicts to Lee."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Cartographers",
+        "href": "/en/career/jobs/cartographers-and-photogrammetrists"
+      },
+      {
+        "label": "Surveying Technicians",
+        "href": "/en/career/jobs/surveying-and-mapping-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher national median?",
+      "answer": "May 2025 OEWS reports $81,390 for cartographers and photogrammetrists and $54,240 for surveying and mapping technicians, a $27,150 difference. The categories cover different employees, employers and experience levels; neither median is a specific entry offer."
+    },
+    {
+      "id": "2",
+      "question": "Do the wage distributions overlap?",
+      "answer": "Yes. The technician 90th percentile is $81,630, slightly above the cartographer median of $81,390. These national points do not predict an individual career path or the pay of a particular local job."
+    },
+    {
+      "id": "3",
+      "question": "Are overtime and benefits included?",
+      "answer": "OEWS measures gross straight-time employee wages and excludes overtime, shift differentials, self-employment, nonproduction bonuses and employer costs for supplementary benefits. Certain production bonuses and commissions are included. Compare actual travel, overtime, equipment and benefits separately."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare offers and progression?",
+      "answer": "Compare same-area jobs at similar responsibility. Convert hourly base pay using scheduled paid hours or compare written salaries, then list any actual overtime, bonuses, benefits, field travel and equipment separately. Ask how job grades reflect supervised field data, source review or map design, and whether a new hire can move beyond repeated data entry or exports to reviewed core work. Confirm salary ranges and bonus criteria; a national upper percentile is not a promised promotion."
+    },
+    {
+      "id": "5",
+      "question": "Do I need a degree?",
+      "answer": "BLS describes a relevant bachelor's degree as typical for cartographers and photogrammetrists. Surveying and mapping technicians typically enter with a high school diploma or equivalent and learn on the job, although a specific employer may require more education or experience. Compare tuition, paid training, supervision and the actual posting before deciding."
+    },
+    {
+      "id": "6",
+      "question": "Does a technician need a survey license?",
+      "answer": "Requirements depend on the state, work and authority. California restricts specified photogrammetric titles and assigns conditions to certain field surveys and boundary maps. Washington reserves signing, stamping or sealing documents filed under RCW 58.09 to a land surveyor. These examples do not create a blanket personal license for every technician. Ask the responsible board and employer about the assigned work."
+    },
+    {
+      "id": "7",
+      "question": "Can AI do this work in 2026?",
+      "answer": "Esri documents an ArcGIS Pro workflow that applies pretrained AI models to imagery to extract features when the required Image Analyst license is available. An extracted feature can still be misplaced or based on outdated imagery. Check source data and follow the project's review process; AI output cannot certify a survey or decide a property boundary."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET cartographers",
+          "href": "https://www.onetonline.org/link/details/17-1021.00"
+        },
+        {
+          "label": "Cartographer wages",
+          "href": "https://www.onetonline.org/link/localwages/17-1021.00"
+        },
+        {
+          "label": "O*NET surveying and mapping technicians",
+          "href": "https://www.onetonline.org/link/details/17-3031.00"
+        },
+        {
+          "label": "Technician wages",
+          "href": "https://www.onetonline.org/link/localwages/17-3031.00"
+        },
+        {
+          "label": "BLS wage technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS cartographers",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/cartographers-and-photogrammetrists.htm"
+        },
+        {
+          "label": "BLS surveying and mapping technicians",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/surveying-and-mapping-technicians.htm"
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Map and state sources",
+      "links": [
+        {
+          "label": "USGS US Topo standard",
+          "href": "https://pubs.usgs.gov/tm/tm11b2/downloads/tm11b2_v2.pdf#page=18"
+        },
+        {
+          "label": "USGS style sheet",
+          "href": "https://pubs.usgs.gov/tm/tm11b2/downloads/tm11b2-appendix03.pdf"
+        },
+        {
+          "label": "USGS topographic symbols",
+          "href": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf#page=1"
+        },
+        {
+          "label": "USGS coastal photogrammetry workflow",
+          "href": "https://pubs.usgs.gov/of/2021/1039/ofr20211039.pdf#page=22"
+        },
+        {
+          "label": "NOAA datasheet field documentation",
+          "href": "https://www.ngs.noaa.gov/DATASHEET/dsdata.pdf#page=28"
+        },
+        {
+          "label": "Esri AI feature extraction",
+          "href": "https://pro.arcgis.com/en/pro-app/3.4/help/analysis/image-analyst/feature-extraction.htm"
+        },
+        {
+          "label": "California surveyors’ act",
+          "href": "https://www.bpelsg.ca.gov/laws/pls_act.pdf#page=26"
+        },
+        {
+          "label": "Washington survey records",
+          "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=58.09.030"
+        },
+        {
+          "label": "Washington survey supervision",
+          "href": "https://app.leg.wa.gov/wac/default.aspx?cite=196-16&dispo=true&full=true"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,641 @@
+{
+  "pairId": "nanotechnology-engineering-technologists-and-technicians-vs-semiconductor-processing-technicians",
+  "locale": "en",
+  "title": "Nanotechnology Engineering Technologists and Technicians vs. Semiconductor Processing Technicians: Sample or Wafer Lot?",
+  "shortTitle": "Nanotechnology Technicians vs. Semiconductor Technicians",
+  "description": "Compare US nanotechnology and semiconductor technician work, pay, training and cleanroom conditions. Try a paper sample-to-lot handoff.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A wafer lot is waiting while someone checks a tiny sample. One technician prepares a measurement record that tells a research or production team what the sample showed; another follows the work order and records the wafer lot’s inspection and processing status. Choose the first direction if tracing a measurement back to the sample and instrument appeals to you. Choose the second if following the sequence of a manufacturing lot and recording its inspection sounds more satisfying. These are task emphases, not exclusive job descriptions: both occupations can work with equipment, documentation and cleanroom requirements.",
+    "roleA": {
+      "badgeTitle": "Nanotechnology Engineering Technologists and Technicians",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Nanofabrication specialist; research technician; laboratory technician",
+      "keywords": "Microscopy, measurement, batch record, calibration"
+    },
+    "roleB": {
+      "badgeTitle": "Semiconductor Processing Technicians",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Wafer fabrication operator; process technician; wafer technician",
+      "keywords": "Wafer, work order, inspection, process record"
+    },
+    "interviewBoundaryTitle": "What record will I own?",
+    "interviewBoundaryQuestions": [
+      "Which sample measurements and instrument records would I prepare, and who reviews the interpretation?",
+      "Which lot steps and inspection records would I maintain, and who may release or hold the lot?"
+    ],
+    "riasecBoundaryNote": "These badges rank the top three dimensions of FermatMind’s interest vectors. The separate occupational interest codes are RIC for nanotechnology and RC for semiconductor processing. An interest pattern suggests activities to explore; it does not establish qualification, skill or permission to operate equipment."
+  },
+  "topology": {
+    "title": "A sample and a lot move together",
+    "summary": "Consider a simulated wafer sample requested by an engineering team. A sample record and a production record answer different questions: the former identifies the measurement, while the latter tracks the lot and its required operations. The employer determines actual roles, approval and release criteria.",
+    "ariaLabel": "Two records move between sample characterization and wafer production.",
+    "leftZoneTitle": "Sample and measurement",
+    "leftSteps": [
+      {
+        "title": "Identify sample",
+        "detail": "Match sample and request."
+      },
+      {
+        "title": "Measure and document",
+        "detail": "Record method and instrument status."
+      },
+      {
+        "title": "Send for review",
+        "detail": "Route result and limitations."
+      }
+    ],
+    "centerZoneTitle": "Same material",
+    "upperBridge": {
+      "title": "Sample request",
+      "line1": "Lot and sample IDs",
+      "line2": "Requested measurement"
+    },
+    "lowerBridge": {
+      "title": "Result handoff",
+      "line1": "Measurement record",
+      "line2": "Open questions"
+    },
+    "rightZoneTitle": "Wafer and lot",
+    "rightSteps": [
+      {
+        "title": "Read work order",
+        "detail": "Identify required sequence."
+      },
+      {
+        "title": "Record inspection",
+        "detail": "Retain observations and status."
+      },
+      {
+        "title": "Route disposition",
+        "detail": "An authorized reviewer decides."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before choosing a training route",
+    "summary": "Read across each setting, then expand the remaining dimensions for tools, preparation and industry context. The examples show possible duties rather than a guaranteed division at every employer.",
+    "roleAColumn": "Nanotechnology Engineering Technologists and Technicians",
+    "roleBColumn": "Semiconductor Processing Technicians",
+    "expandButtonLabel": "Show 3 more dimensions",
+    "collapseButtonLabel": "Hide 3 dimensions",
+    "rows": [
+      {
+        "id": "row0",
+        "dimension": "Research and characterization",
+        "roleA": "A laboratory or development group can request measurements or microscopy images. Identify the specimen, measurement method, instrument status and any limitation so another person can interpret the result. A clear record prevents a visually convincing image from becoming an unsupported conclusion.",
+        "roleB": "A manufacturing role can receive a sample result while maintaining the lot’s own process and inspection record. The measurement does not automatically establish that the rest of the lot met every work-order requirement. The site determines which results form part of acceptance.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row1",
+        "dimension": "Nanoproduction and transfer",
+        "roleA": "Batch documentation can connect materials, processing conditions and instrument records. A technician may help assemble the information a scientist or engineer needs to compare runs or transfer a process. The exact permitted adjustments and review responsibilities depend on the employer.",
+        "roleB": "A production technician follows an assigned operation sequence and records process and inspection information. When an instruction and observed condition conflict, preserve the observation and route the issue under the site procedure; a paper record is not permission to change a recipe.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row2",
+        "dimension": "Wafer fabrication and inspection",
+        "roleA": "A nano technician may inspect thin films or use microscopy to characterize materials. An image is tied to a particular sample, method and preparation. It cannot by itself prove that every wafer in a manufacturing lot has passed the required inspection.",
+        "roleB": "The occupation includes reading work orders, inspecting for surface defects and measuring circuitry with specified equipment and procedures. A microscope observation becomes useful to the next shift when the record identifies the lot, instruction, result and any unresolved discrepancy.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row3",
+        "dimension": "Responsibility and handoff",
+        "roleA": "O*NET describes work under nanoengineering staff supervision. Document the measurement and a question for the responsible scientific or engineering reviewer; do not assume a technician can independently approve a new process or interpret every result.",
+        "roleB": "A technician may document an observation and follow assigned procedures. Release, rework or recipe-change authority is determined by the organization and the actual procedure. Ask who can authorize a restart, and what recorded evidence is required first.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row4",
+        "dimension": "Work environment and costs",
+        "roleA": "Work may involve a laboratory or production environment, protected areas and careful documentation. A microscope or instrument schedule can determine when samples can be measured; examine the employer’s actual cleanroom requirements, standing time, supervision and sample volume.",
+        "roleB": "A manufacturing environment may include a cleanroom, protective clothing and scheduled production coverage. Ask for an actual shift rotation, break arrangements and standing or repetitive handling expectations. An individual posting cannot establish how many jobs in the entire occupation use night shifts.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row5",
+        "dimension": "Tools and materials",
+        "roleA": "Atomic force microscopy, scanning electron microscopy, optical microscopy and particle-size analysis appear in the occupational task description. The relevant tool depends on the material and question. Equipment training and authorization are separate from knowing a tool name.",
+        "roleB": "Wafer holders, vacuum wands, microscopes, precision measuring instruments, work orders and processing charts appear in occupational tasks. Chemical baths and furnaces introduce site-specific hazards. A public description is not an operating instruction or evidence that a given device is safe.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row6",
+        "dimension": "Entry and switching",
+        "roleA": "A laboratory program can teach measurement principles and documentation, but job requirements vary. Compare program net cost, equipment access, supervised practice and whether the employer recognizes the credential. Bring examples that trace a result back to a sample and method.",
+        "roleB": "BLS identifies a high school diploma or equivalent and moderate-term on-the-job training for the occupational group. Check the posting for additional education, cleanroom experience and training. A move from characterization can use documentation skills while adding work-order and production handoff knowledge.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row7",
+        "dimension": "Industry and review",
+        "roleA": "Research labs, development teams and production settings can ask different questions of the same material. Funding, product direction and equipment access can shape assignments; these possibilities do not prove a particular hiring trend or predict an individual opening.",
+        "roleB": "Semiconductor production includes substrate preparation, fabrication, metallization and testing. A vacancy can cover only part of that chain. Ask whether new workers can learn inspection and process records beyond repeated material movement, and who checks their first records.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When a sample report arrives before inspection",
+    "summary": "The following is a paper simulation, not a plant procedure. The distinction helps explain why a result and a release are different records. The assigned people and their authority exist only in this example.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "Sample S7 is linked to wafer lot W7. Its characterization report is complete, while work order WO7 requires a surface inspection and the inspection signature is blank. Neither the report nor the blank field tells us the actual condition of the whole lot.",
+    "triggerCaveat": "In this scenario the supervisor reviews the discrepancy, the quality lead decides disposition, and an assigned operator acts only after recorded authorization. Actual organizations define their own permissions and safety controls.",
+    "rows": [
+      {
+        "stage": "Match",
+        "roleLabel": "Sample technician",
+        "tone": "roleA",
+        "verifiedFacts": "S7 is linked to W7 and the sample report exists.",
+        "openGaps": "The report does not close the required lot inspection.",
+        "actionAndApproval": "Send the measurement and sample-to-lot link to the supervisor; do not claim lot approval."
+      },
+      {
+        "stage": "Hold for review",
+        "roleLabel": "Processing technician",
+        "tone": "roleB",
+        "verifiedFacts": "WO7 requires surface inspection and its signature is absent.",
+        "openGaps": "The completed inspection and disposition are unknown.",
+        "actionAndApproval": "Record the missing signature and route it; do not continue the simulated lot."
+      },
+      {
+        "stage": "Disposition",
+        "roleLabel": "Assigned quality lead",
+        "tone": "roleB",
+        "verifiedFacts": "The sample and process records are retained separately.",
+        "openGaps": "Inspection evidence and any further site-required checks.",
+        "actionAndApproval": "The simulated quality lead records the disposition after review; only an assigned operator may act on that authorization."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When can the simulated lot proceed?",
+    "recoveryAcceptanceCriteria": "The supervisor has reviewed the complete inspection evidence and the quality lead has recorded a disposition and any additional requirements. The assigned operator acts only within that recorded authorization. Actual site criteria may differ.",
+    "defenseLayerNote": "A characterization record, inspection record and disposition are distinct controls. A complete sample report is not approval for a production lot."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry costs and workplace authorization",
+    "summary": "Compare the statistical scope first, then the terms of a real job. A broad occupational distribution can provide context without pricing an individual specialty.",
+    "salaryHeading": "National wages and the offer behind them",
+    "salaryBody": "The 90th percentile for semiconductor processing technicians ($82,540) exceeds the 75th percentile of the broader industrial engineering technician group ($80,280), so these distributions overlap. O*NET reproduces May 2025 BLS OEWS national annual percentiles at the 10th / 25th / 50th / 75th / 90th: $47,300 / $55,760 / $66,120 / $80,280 / $99,150 for industrial engineering technologists and technicians, SOC 17-3026; and $37,690 / $45,640 / $51,430 / $65,010 / $82,540 for semiconductor processing technicians, SOC 51-9141. The first is the parent occupation used for the nano specialty, not a nano-only estimate. Both use the same national period and units, but subtracting them would not identify a wage difference between these two specific jobs. OEWS reports straight-time gross wages of covered employees, excluding overtime premiums and benefits.\n\nAn offer can combine base pay with a shift differential, overtime, a bonus or benefits; none is guaranteed merely because of the job title. For covered nonexempt employees, federal law generally requires at least one and a half times the regular rate for hours over 40 in a workweek. A laboratory or production employer may place different responsibilities in different grades. Check whether the written job and pay grade credit instrument qualification, inspection, troubleshooting, training others or a supervised engineering assignment; do not treat any one skill as a proven universal wage ceiling.\n\nCompare offers in the same location and at a similar level: guaranteed rate times realistic paid hours first, then list shift pay, overtime, bonuses, employer health and retirement contributions separately. Include commuting, unpaid study, tuition and fees. For a college or certificate path subtract grants from the full cost, distinguish loans from aid you do not repay, and count foregone earnings. A direct-hire training route can bring earnings sooner if an offer exists. At year five, compare cumulative earnings minus net education costs after grants and financing charges actually paid, such as interest and fees, plus the actual skills and assignments obtained. List the remaining loan balance separately for future repayment; do not subtract loan principal again after counting the education it financed. These timelines depend on admission, hiring and individual schedules.",
+    "certs": [
+      {
+        "name": "Education and employer training",
+        "officialScope": "BLS lists a high school diploma or equivalent and moderate-term on-the-job training for semiconductor processing technicians. Industrial engineering technician guidance describes associate-degree or certificate preparation; neither statement sets a universal requirement for every nanotechnology specialty.",
+        "workplaceBoundary": "A certificate demonstrates a course or assessment; the employer determines job requirements and task authorization. It is not a blanket license to use a tool or enter a cleanroom.",
+        "verificationTips": "Compare the exact program, net price, supervised lab access and the training expected after hire.",
+        "officialLinks": [
+          {
+            "label": "BLS projections table",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+            "note": ""
+          },
+          {
+            "label": "BLS industrial engineering technicians",
+            "href": "https://www.bls.gov/ooh/architecture-and-engineering/industrial-engineering-technicians.htm",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Hazard communication and site instruction",
+        "officialScope": "Federal and state workplace rules address hazardous-chemical information and training where their scope applies. California requires initial assignment and new-hazard instruction under its hazard communication rule; Oregon OSHA publishes general-industry guidance on labels, safety data sheets and training.",
+        "workplaceBoundary": "These are employer workplace duties, not an occupational license or an assurance that a person may operate equipment. Laboratory scope and exceptions must be checked for the actual workplace.",
+        "verificationTips": "Ask who provides site-specific training, which hazards and equipment are covered, and how qualification is recorded.",
+        "officialLinks": [
+          {
+            "label": "California hazard communication",
+            "href": "https://www.dir.ca.gov/title8/5194.html",
+            "note": ""
+          },
+          {
+            "label": "Oregon OSHA hazard communication",
+            "href": "https://osha.oregon.gov/pages/topics/hazard-communication.aspx",
+            "note": ""
+          },
+          {
+            "label": "Federal hazard communication",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Employer equipment qualification",
+        "officialScope": "Equipment and process rules vary with the material, instrument and facility. OSHA describes multiple semiconductor fabrication operations and says actual process hazards vary by facility.",
+        "workplaceBoundary": "A vendor course, degree or general safety class does not itself grant access or authority to alter a process. The assigned employer defines qualification and the relevant operating procedure.",
+        "verificationTips": "Ask how supervised practice, observed competence and requalification are recorded for the specific tool.",
+        "officialLinks": [
+          {
+            "label": "OSHA semiconductor processes",
+            "href": "https://www.osha.gov/semiconductors/silicon",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four written offer checks",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Guaranteed cash",
+        "question": "What is the base rate, paid schedule and written shift differential?"
+      },
+      {
+        "label": "Progression",
+        "question": "Which documented skills or responsibilities are considered in the next grade?"
+      },
+      {
+        "label": "Substantive work",
+        "question": "When can a new hire observe and then prepare a reviewed measurement or inspection record?"
+      },
+      {
+        "label": "Comparable cost",
+        "question": "Who pays for training, commuting and required work clothing?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day paper portfolio",
+    "summary": "Choose one track. Use the free O*NET task tables and OSHA semiconductor process and safety pages linked below. Each week makes a different artifact; nothing requires access to a laboratory, chemical, equipment or production system. These examples do not qualify you for a job or certify a process.",
+    "tracks": [
+      {
+        "id": "nano",
+        "title": "Characterization and sample records",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the nano O*NET task table to build a one-page task map. Record four core tasks, their importance fields and a source link; distinguish a measurement, an equipment action, a batch record and a work-area task. A reader can locate each row."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the same task table to draft a blank sample-measurement record with sample ID, requested property, method, instrument status, observation and reviewer. Mark all data as simulated. Verify that each required field has a distinct purpose and none claims a real result."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read OSHA’s semiconductor process overview and its safety fact sheet. Create a one-page hazard-information index listing two process stages, their cited source sections and the questions a site safety lead must answer. Do not specify controls for an unknown tool."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a review packet containing the task map, record template and hazard index. In its transmittal list three simulated unknowns: the sample material, the assigned instrument and the designated reviewer. Separate these unknowns from observations and identify the approval owner as unassigned until the organization names one. A reader should locate each source and all three unknowns within two minutes."
+          }
+        ]
+      },
+      {
+        "id": "process",
+        "title": "Wafer process and lot records",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "From the processing O*NET task table, extract four core rows covering work orders, inspection, cleaning and production records. Include each importance value and source link. Explain in one sentence why an occupational task score is not a site-specific permission."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the OSHA process overview and make a paper flow index for substrate preparation, device fabrication, metallization and non-fabrication processing. Give each stage one source-linked example and leave unknown local steps blank rather than inventing a recipe."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a blank lot handoff form with lot ID, work-order reference, required inspection, observation, unresolved item and assigned reviewer. Test it on a clearly simulated missing signature and check that the form does not authorize a restart."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Combine the flow index and lot form into a shift handoff packet. Add a source list and a short change log. Ask a reader to locate the missing evidence, the reviewer and the authority needed for disposition without using equipment."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Choose a skill to practice and separately decide what working conditions are sustainable. These lists do not calculate a combined fit score.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "sample",
+        "track": "roleA",
+        "label": "Trace a sample",
+        "summary": "Connect a sample identifier to the measurement request, method and record.",
+        "interviewQuestions": [
+          "What sample record would a beginner prepare and who reviews it?"
+        ]
+      },
+      {
+        "id": "measure",
+        "track": "roleA",
+        "label": "Explain a measurement",
+        "summary": "Separate the observation, uncertainty and interpretation.",
+        "interviewQuestions": [
+          "How does the team teach instrument documentation and review?"
+        ]
+      },
+      {
+        "id": "order",
+        "track": "roleB",
+        "label": "Read a work order",
+        "summary": "Identify the lot, sequence and required checks before summarizing a discrepancy.",
+        "interviewQuestions": [
+          "What does a new technician learn about inspection and handoff?"
+        ]
+      },
+      {
+        "id": "inspection",
+        "track": "roleB",
+        "label": "Document an inspection",
+        "summary": "Write down the observed result without assigning approval to yourself.",
+        "interviewQuestions": [
+          "Who reviews incomplete or conflicting inspection records?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to consider",
+    "conditionsOptions": [
+      {
+        "id": "cleanroom",
+        "track": "roleA",
+        "label": "Protected work areas",
+        "summary": "Ask about clothing, access, breaks and time in a cleanroom or laboratory.",
+        "interviewQuestions": [
+          "What would a full shift look like for this opening?"
+        ]
+      },
+      {
+        "id": "instrument",
+        "track": "roleA",
+        "label": "Instrument schedules",
+        "summary": "Ask how competing sample requests and equipment availability affect deadlines.",
+        "interviewQuestions": [
+          "How are instrument time and sample priorities assigned?"
+        ]
+      },
+      {
+        "id": "shift",
+        "track": "roleB",
+        "label": "Shift rotation",
+        "summary": "Compare actual nights, weekends, handoff time and the posted schedule.",
+        "interviewQuestions": [
+          "Can you show the recent rotation and explain its paid hours?"
+        ]
+      },
+      {
+        "id": "physical",
+        "track": "roleB",
+        "label": "Repetitive and standing work",
+        "summary": "Ask about standing, repetitive handling and breaks on the specific line.",
+        "interviewQuestions": [
+          "Which physical tasks occupy the shift, and what accommodations are available?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring a posting and compare one deliverable, one reviewer and one condition."
+    ],
+    "crossTrackNote": "Document discipline transfers across tracks; each employer still trains and authorizes its own tasks.",
+    "offlinePrintHint": "Save the questions for an interview or job shadow."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute sample and lot handoff",
+    "summary": "Choose track A or B. Read the two free public O*NET task tables and use the paper scenario below. The importance column is an occupational survey score, not a measure of your ability or a permission to operate. No equipment, chemicals or real production records are needed.",
+    "publicLinksHeading": "Public task tables: ",
+    "publicLinks": [
+      {
+        "label": "Nano O*NET tasks",
+        "href": "https://www.onetonline.org/link/details/17-3026.01#Tasks",
+        "note": ""
+      },
+      {
+        "label": "Semiconductor O*NET tasks",
+        "href": "https://www.onetonline.org/link/details/51-9141.00#Tasks",
+        "note": ""
+      }
+    ],
+    "factSummaryHeading": "Offline facts and simulated packet: ",
+    "factSummary": "The nano task table identifies image or measurement work as Core, importance 86, and nanoproduction batch documentation as Core, importance 84. The semiconductor table identifies surface inspection and circuitry measurement as Core, importance 90, and work-order study as Core, importance 88. These are task importance scores, not counts of events.\n\nIn the simulated packet, sample S7 belongs to wafer lot W7. The sample characterization record is complete. Work order WO7 requires a surface inspection, but the inspection signature is blank. The supervisor reviews discrepancies; the quality lead decides disposition; an assigned operator acts only after that lead records authorization. These roles are assumptions for this exercise, not claims about a real facility.",
+    "taskA": {
+      "title": "Track A: sample note",
+      "instruction": "Using the nano table, name the two listed Core tasks and their importance values. Link S7 to W7, note the unsigned inspection, and prepare a concise handoff for supervisor review. State why a completed characterization record is not a lot release."
+    },
+    "taskB": {
+      "title": "Track B: lot note",
+      "instruction": "Using the semiconductor table, name the two listed Core tasks and importance values. Link S7, W7 and WO7; identify the missing inspection signature and the person who decides disposition before an assigned operator acts."
+    },
+    "rubricTitle": "Check the selected track",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Pass both shared checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Both: Identify the correct occupation, both Core task names and their importance values.",
+      "Both: Preserve S7 to W7 and flag the missing WO7 inspection signature.",
+      "Track A: Route the measurement record and batch reference to the supervisor.",
+      "Track A: Distinguish completed characterization from lot release.",
+      "Track B: Record a hold note identifying WO7 and the missing inspection signature.",
+      "Track B: Name the quality lead as disposition authority and the assigned operator as the person who acts afterward."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "For the nano occupation, the Core image or measurement task is 86 and the Core batch-documentation task is 84. Sample S7 belongs to lot W7; WO7 requires a surface inspection whose signature is missing. I would send the measurement record and its batch reference to the supervisor, keeping the unsigned inspection visible. The characterization record is complete for this sample, but it does not establish that the lot was inspected or released. I would not authorize production or infer equipment readiness from this paper packet.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "For semiconductor processing, the Core inspection and circuitry measurement task is 90 and the Core work-order task is 88. Sample S7 links to lot W7 and work order WO7, whose required surface-inspection signature is missing. Record W7 as held for review and send the missing signature to the supervisor. In this simulation the quality lead records the disposition; an assigned operator acts only after that authorization. The sample report remains a separate record and does not prove that the required lot inspection occurred."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use the tool that answers your present question; there is no need to take both tests.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore which kinds of activities you want to investigate.",
+        "purposeHint": "Start here if you are unsure of a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work style and conditions.",
+        "purposeHint": "Use it when working conditions are your question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Place a different pair of occupations side by side.",
+        "purposeHint": "Use it if another occupation is on your shortlist.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record actions",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Prepare questions",
+        "description": "Record interview and work-sample questions.",
+        "purposeHint": "Use it when you are ready to investigate an opening.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Nanotechnology Engineering Technologists and Technicians",
+        "href": "/en/career/jobs/nanotechnology-engineering-technologists-and-technicians"
+      },
+      {
+        "label": "Semiconductor Processing Technicians",
+        "href": "/en/career/jobs/semiconductor-processing-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare compensation and progression?",
+      "answer": "Start with guaranteed pay and realistic paid hours, then separate shift premiums, conditional bonuses, overtime, health and retirement contributions. The two national OEWS distributions overlap, but the nano figure is a broader parent group and does not establish the nano specialty’s own pay or a gap between the jobs. In the same metro and level, compare take-home implications and costs after listing pre-tax cash, schedule, benefits and unpaid education separately. Ask how the employer grades documented measurement work, inspection, troubleshooting or supervised training. Avoid an opening where the only substantive duty is repetitive support with no documented path to learn the measurement or inspection record you want to own."
+    },
+    {
+      "id": "entry",
+      "question": "Which route could earn income sooner?",
+      "answer": "A direct-hire semiconductor role can start earning on the employer’s training schedule if you receive an offer. An associate degree or certificate can provide structured laboratory study but has tuition, fees and time costs; requirements depend on the posting. Compare grants, loans and living expenses with paid work and any tuition assistance in writing. By year five, compare accumulated earnings minus net education costs after grants and financing charges actually paid, such as interest and fees, alongside the supervised work you can demonstrate. List the remaining loan balance separately; do not subtract loan principal again after counting the education it financed. Neither route guarantees hiring or a specific wage."
+    },
+    {
+      "id": "license",
+      "question": "Do I need a license to work in either role?",
+      "answer": "The occupational descriptions do not establish a general license for the two job titles. Employers and facilities can require education, safety instruction and documented equipment qualification. California and Oregon provide examples of workplace hazard communication and training requirements for covered work; these rules are not personal licenses. Check the actual work, state rules, laboratory scope and employer authorization. A course completion card is not permission to operate an unfamiliar tool."
+    },
+    {
+      "id": "switch",
+      "question": "Can I move from one track to the other?",
+      "answer": "Yes, document control and attention to a material’s identity are useful in both directions. From characterization, learn how a lot work order governs sequence and inspection. From processing, build sample preparation, measurement and instrument-record skills under qualified supervision. The destination employer decides which training counts and what additional qualification is necessary."
+    },
+    {
+      "id": "environment",
+      "question": "Will every job require a cleanroom or night shifts?",
+      "answer": "No single occupational title establishes that schedule or environment for every vacancy. Both profiles contain cleanroom or process-related tasks, and the specific employer defines the actual setting. Review the written rotation, protective clothing, standing requirements, breaks and whether laboratory and production work share a schedule. Ask for the most recent rotation rather than assuming a frequency from one posting."
+    },
+    {
+      "id": "handoff",
+      "question": "Does a sample result release a whole wafer lot?",
+      "answer": "No. A characterization result concerns the identified sample and method; a lot may also have separate work-order and inspection requirements. In the paper exercise, the inspection signature is missing and the simulated quality lead decides disposition. Actual release criteria, reviewers and operating authority are determined by the facility’s procedures."
+    },
+    {
+      "id": "automation-2026",
+      "question": "What can tools automate in 2026?",
+      "answer": "Digital systems can organize records and support rule-based checks when configured for a workflow. A measurement or inspection result still needs the assigned person to verify the input, sample and lot identity, instrument status and unresolved discrepancies. A reviewer with the organization’s authority determines disposition. A public task list does not demonstrate that an AI system can independently approve a lot, nor does it support a replacement percentage."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "Nano O*NET details",
+          "href": "https://www.onetonline.org/link/details/17-3026.01",
+          "note": "Core tasks and occupational scope."
+        },
+        {
+          "label": "Semiconductor O*NET details",
+          "href": "https://www.onetonline.org/link/details/51-9141.00",
+          "note": "Core tasks and occupational scope."
+        },
+        {
+          "label": "Nano O*NET wage table",
+          "href": "https://www.onetonline.org/link/localwages/17-3026.01",
+          "note": "BLS OEWS 2025 parent group."
+        },
+        {
+          "label": "Semiconductor O*NET wage table",
+          "href": "https://www.onetonline.org/link/localwages/51-9141.00",
+          "note": "BLS OEWS 2025 exact group."
+        },
+        {
+          "label": "BLS OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": ""
+        },
+        {
+          "label": "BLS wage percentile guide",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": ""
+        },
+        {
+          "label": "BLS projections table",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": ""
+        },
+        {
+          "label": "BLS industrial engineering technicians",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/industrial-engineering-technicians.htm",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "title": "Processes, state rules and training",
+      "links": [
+        {
+          "label": "OSHA semiconductor processes",
+          "href": "https://www.osha.gov/semiconductors/silicon",
+          "note": ""
+        },
+        {
+          "label": "OSHA semiconductor safety fact sheet",
+          "href": "https://www.osha.gov/sites/default/files/publications/SEMICONDUCTORFS.pdf",
+          "note": ""
+        },
+        {
+          "label": "California hazard communication",
+          "href": "https://www.dir.ca.gov/title8/5194.html",
+          "note": ""
+        },
+        {
+          "label": "Oregon OSHA hazard communication",
+          "href": "https://osha.oregon.gov/pages/topics/hazard-communication.aspx",
+          "note": ""
+        },
+        {
+          "label": "Oregon OSHA training guide",
+          "href": "https://osha.oregon.gov/OSHAPubs/4960.pdf",
+          "note": ""
+        },
+        {
+          "label": "OSHA hazard communication",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200",
+          "note": ""
+        },
+        {
+          "label": "Federal student aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": ""
+        },
+        {
+          "label": "US DOL overtime",
+          "href": "https://www.dol.gov/agencies/whd/overtime",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

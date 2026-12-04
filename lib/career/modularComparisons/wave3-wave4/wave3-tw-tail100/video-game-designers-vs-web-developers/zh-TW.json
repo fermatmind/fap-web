@@ -1,0 +1,541 @@
+{
+  "pairId": "video-game-designers-vs-web-developers",
+  "locale": "zh-TW",
+  "title": "遊戲設計師 vs 網頁開發人員：誰定玩法，誰把玩法做成可操作的網頁",
+  "description": "用原創館舍光影卡與離線瀏覽器樣張，對照遊戲設計師和網頁開發人員的任務、薪資及作品。",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "館舍想做一個瀏覽器小遊戲，玩家用光影卡配對。遊戲設計師定什麼叫配對成功、什麼時候加分、重新開始後要保留什麼，交可供試玩的規則。網頁開發人員把同一份規格做成畫面和狀態，確認滑鼠與鍵盤都能使用，交可重開的版本與本機查驗。小團隊可能一人兼兩邊。作品仍能辨認你改的是玩法，或在不改規則的前提下修好網頁行為。",
+    "roleA": {
+      "badgeTitle": "遊戲設計師",
+      "aliases": "遊戲企劃、玩法設計、關卡設計",
+      "keywords": "玩法循環、計分、回合、玩家回饋",
+      "riasecLabel": "何倫 AIE"
+    },
+    "roleB": {
+      "badgeTitle": "網頁開發人員",
+      "aliases": "網頁工程、前端開發、網頁程式開發",
+      "keywords": "HTML、事件狀態、鍵盤、版本控制",
+      "riasecLabel": "何倫 CIA"
+    },
+    "interviewBoundaryTitle": "拿規格及瀏覽器樣張問兩件事",
+    "interviewBoundaryQuestions": [
+      "誰可以調計分、回合或玩家看到的提示？",
+      "誰交版本、可操作性和測試結果，誰核公開發布？"
+    ],
+    "riasecBoundaryNote": "何倫碼幫忙想會喜歡什麼工作。作品、僱用與網站權限要看自己的交件及雇主流程。"
+  },
+  "topology": {
+    "title": "重開一輪要重置哪些內容",
+    "summary": "先定玩家在一輪做什麼、收到什麼回饋，開發在本機逐一驗畫面與事件。以同一版有無落實規則來交接。",
+    "ariaLabel": "遊戲設計師與網頁開發人員交接圖",
+    "leftZoneTitle": "遊戲設計師",
+    "leftSteps": [
+      {
+        "title": "定可理解的目標",
+        "detail": "讓玩家知道要找同類牌，先用紙面試一輪。"
+      },
+      {
+        "title": "寫狀態規則",
+        "detail": "寫首次成功、已配對再選及重開各該顯示什麼。"
+      },
+      {
+        "title": "核試玩意見",
+        "detail": "以合成試玩卡找理解障礙，將希望調分和畫面不符分開。"
+      }
+    ],
+    "centerZoneTitle": "原型、狀態與核稿",
+    "upperBridge": {
+      "title": "玩法端交規格",
+      "line1": "原創卡片、得分、結束和重開",
+      "line2": "設計負責人核規則"
+    },
+    "lowerBridge": {
+      "title": "開發端交版本",
+      "line1": "可見控制、焦點與本機狀態",
+      "line2": "權責人核釋出"
+    },
+    "rightZoneTitle": "網頁開發人員",
+    "rightSteps": [
+      {
+        "title": "比對畫面及資料",
+        "detail": "確認計分、配對清單、畫面文字及控制是否讀同一狀態。"
+      },
+      {
+        "title": "查本機操作",
+        "detail": "從可辨入口試滑鼠及鍵盤，保留前後畫面和版本。"
+      },
+      {
+        "title": "送開發交件",
+        "detail": "寫修訂範圍及可重看的測例，發布由網站主管核定。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "遊戲玩法與網站開發的八個工作差異",
+    "summary": "兩邊都可以交原型。面談要看硬性規則由哪方寫定、與 HTML 及設計稿不一致時如何核。",
+    "roleAColumn": "遊戲設計師",
+    "roleBColumn": "網頁開發人員",
+    "expandButtonLabel": "展開3列對照",
+    "collapseButtonLabel": "收合進階對照",
+    "rows": [
+      {
+        "id": "m-1",
+        "dimension": "主要交件",
+        "roleA": "交玩法規格、卡片或關卡設計、計分表、玩家回饋及驗證目的。原型應能讓另一人試玩，知道某種回合是否算完成。",
+        "roleB": "交可重開的 HTML 或程式版本、狀態說明、差異及測例。其他開發者得看得出改了哪個元件以及需要在哪些頁面回查。",
+        "defaultVisible": true
+      },
+      {
+        "id": "m-2",
+        "dimension": "一線工具",
+        "roleA": "用流程圖、資料表、紙面卡、遊戲引擎或繪圖工具。記下觸發、狀態與預期，讓工程能判斷內容須改或程式跑錯。",
+        "roleB": "用程式編輯器、版本控制、HTML、樣式及本機測試。看按鈕能否辨識、字體放大後的版面、鍵盤焦點和版本是否一致。",
+        "defaultVisible": true
+      },
+      {
+        "id": "m-3",
+        "dimension": "重開出錯看什麼",
+        "roleA": "先判斷重開設計應留高分、清當輪或保留提示。若玩家期待與規格不同，要拿試玩的反應衡量是否改規則。",
+        "roleB": "查重開事件與狀態欄、畫面重新顯示和焦點。先作版內測試，保持正式規則，再由有權角色核何時合併。",
+        "defaultVisible": true
+      },
+      {
+        "id": "m-4",
+        "dimension": "協作角色",
+        "roleA": "可能和美術、企劃、測試或營運配合。劇情、節奏、難度與資產來源各有負責人。剛入行時要展示清楚的原創規格。",
+        "roleB": "可能和介面、內容、後端或維運配合。除了今次需求還要維護相容性，職缺有時也需和資料、部署、營運或外包接手。",
+        "defaultVisible": true
+      },
+      {
+        "id": "m-5",
+        "dimension": "學歷和作品",
+        "roleA": "數位內容、設計、互動媒體及資訊背景都可準備，受僱一般依能力與作品。自學可交規則、小範圍原型、版本和改稿理由。",
+        "roleB": "資訊、資管、設計轉前端或職訓皆可，雇主依工作要 HTML、程式、版本或其他工具能力。至少要交別人能重開和測試的小作品。",
+        "defaultVisible": true
+      },
+      {
+        "id": "m-6",
+        "dimension": "勸退代價",
+        "roleA": "試玩後可能需要丟掉喜歡的規則。受限於美術時間、研發成本、版權和活動期，得把有趣選擇清楚寫入版本，不是隨時能加功能。",
+        "roleB": "在一張圖上改一個按鈕看似簡單，可能波及多個版面或共用元件。支援舊資料、測相容性和重現使用者問題要留工時。",
+        "defaultVisible": false
+      },
+      {
+        "id": "m-7",
+        "dimension": "工作權限",
+        "roleA": "可提玩法以及如何判比賽、結束或重開。發行或素材授權看契約及製作流程，不能因參與設計就決定全部渠道。",
+        "roleB": "能依核可規格改離線版本。政府網站須另查無障礙及服務規範，作品在單一瀏覽器可走通仍需正式驗收。",
+        "defaultVisible": false
+      },
+      {
+        "id": "m-8",
+        "dimension": "職涯發展",
+        "roleA": "可由規則設計走關卡、系統、敘事協調或製作。將玩家觀察、工作量與版本管理結合，比只交點子更能看責任。",
+        "roleB": "可從單頁跨到共用元件、可及性、效能或工程帶領。若轉遊戲設計，要補如何改玩家動機與規則，以及如何用紙面驗想法。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "重開一輪，舊分數還留著",
+    "summary": "館舍紙面小遊戲「借光卡」規則是同符號首次配對得一分，不能從已配對卡再加分。頁面提供重開選項。",
+    "triggerLabel": "情境起點：",
+    "triggerBody": "十五時離線三版。這輪有 3 對，已成功 2 對得 2 分。紙面規格重開清當輪分數和已配對清單。滑鼠重開清清單，分數還是 2，鍵盤焦點跳過重開。",
+    "triggerCaveat": "個案及素材原創，僅對紙面與本機樣張查驗。新版本未核公開，不接觸正式網站。",
+    "rows": [
+      {
+        "stage": "核玩法",
+        "verifiedFacts": "規則已核 3 對、首次配對各一分。",
+        "openGaps": "雙重計分及重開前後要在新樣張核。",
+        "actionAndApproval": "設計交正反例，保留當輪從零開始的規格。",
+        "tone": "roleA",
+        "roleLabel": "遊戲設計師"
+      },
+      {
+        "stage": "核實作",
+        "verifiedFacts": "清單已空，但畫面分數仍 2，鍵盤跳過重開。",
+        "openGaps": "須回看本機重開更新與控制。",
+        "actionAndApproval": "開發交可重開版本、分數重置及焦點的測例。",
+        "tone": "roleB",
+        "roleLabel": "網頁開發人員"
+      },
+      {
+        "stage": "交前核對",
+        "verifiedFacts": "原規則未改，公開尚未核。",
+        "openGaps": "遊戲測試與網站驗收仍要分流。",
+        "actionAndApproval": "十六時對兩軌輸出，網站主管確認發布條件。",
+        "tone": "neutral",
+        "roleLabel": "原型、狀態與核稿"
+      }
+    ],
+    "recoveryAcceptanceTitle": "兩種驗收怎麼各自完成",
+    "recoveryAcceptanceCriteria": "玩法要能核首次配對、重複選與重開。網站要能對上畫面與狀態、鍵盤可到控制。都過後再照發行或網站授權辦理。",
+    "defenseLayerNote": "無障礙規範可用於查鍵盤及焦點，正式適用範圍和整站結果仍要回網站權責。"
+  },
+  "payAndCerts": {
+    "title": "遊戲設計與開發的報酬看遊戲類型和工作責任",
+    "summary": "公開調查兩條寬列都含其他職業。瀏覽器原型、商業遊戲和政府服務可有不同聘任分工。",
+    "salaryHeading": "臺灣受僱薪資雙表",
+    "salaryBody": "「平面及多媒體設計師」詳細表 3 為 45,413 元、61.2 萬元，表 12 的電腦程式設計、諮詢及相關服務業子欄為 50,809 元、71.4 萬元。「資訊及通訊專業人員」詳細表 3 為 75,442 元、121.3 萬元，表 12 的電腦程式設計、諮詢及相關服務業子欄為 75,138 元、112.0 萬元。前者為 114 年 7 月全時受僱平均經常性薪資（新臺幣元），後者為 113 年全年均在職全時者平均薪資所得（新臺幣萬元，不含加班費）。設計寬列未拆玩法企劃或遊戲設計。資通類也包含分析、程式、資料庫與網路等專業，無法分出網站開發。兩欄是產業受僱背景。 兩組平均數屬各自涵蓋的寬類與行業子欄，無法相減作為兩個單一職名的薪差。\n\n設計職看固定薪、專案績效、改動節奏和成果權利。網頁端看底薪、版本工時、正式發布支援及維護期。接案可先問驗收、素材、功能與維護各包哪些，再以固定總費與預估時數比。\n\n找同城及相近職級，列固定年額、交稿頻率、假日發版、加急與可另計的項次。比較玩法規格和介面程式是否兼做、要維護幾年及自用素材如何授權。",
+    "certs": [
+      {
+        "name": "遊戲企劃與設計能力",
+        "officialScope": "勞發署工作百科列遊戲企劃職名，UCAN 可查需求、設計及數位內容方向。一般遊戲設計職以聘用和作品為準，無通用執業照。",
+        "workplaceBoundary": "遊戲玩法、圖案、名稱與商標的使用授權按創作及契約決定。作品的實作與商業發行另有責任。",
+        "verificationTips": "交原創規則與兩輪調整，用試玩證據說明沒有保留哪個構想。"
+      },
+      {
+        "name": "網頁開發與雇主要求",
+        "officialScope": "一般網頁開發按雇主職務，資工、資管、設計跨入或職訓可準備。UCAN 列相關網頁設計技術士作為能力參照。",
+        "workplaceBoundary": "政府網站無障礙及服務規範按適用案件查，和個人是否錄取或可部署分開。",
+        "verificationTips": "準備離線版、版本差異及兩種操作測例，查合併、發布與維護誰負責。"
+      }
+    ],
+    "interviewChecklistTitle": "核對聘用前的條件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "1",
+        "question": "素材是自有還是外部授權？"
+      },
+      {
+        "label": "2",
+        "question": "需支援哪些版本和平台？"
+      },
+      {
+        "label": "3",
+        "question": "誰有合併與正式上線權？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "先用一張卡查想扛哪種責任",
+    "summary": "用自造紙牌與離線 HTML 試規格，讓同學閉上原規格書還能辨認操作。",
+    "skillsHeading": "可練習的技能",
+    "skillsOptions": [
+      {
+        "id": "check-1",
+        "track": "roleA",
+        "label": "交計分的正反例",
+        "summary": "首配得分，重複不能加分。",
+        "interviewQuestions": [
+          "是否有機會做玩法測試？"
+        ]
+      },
+      {
+        "id": "check-2",
+        "track": "roleA",
+        "label": "設計一次重開",
+        "summary": "分清當輪、累計和遊戲紀錄。",
+        "interviewQuestions": [
+          "誰核賽制及關卡優先？"
+        ]
+      },
+      {
+        "id": "check-3",
+        "track": "roleB",
+        "label": "查看樣張狀態",
+        "summary": "核畫面和資料有無一致。",
+        "interviewQuestions": [
+          "版本如何送審與備份？"
+        ]
+      },
+      {
+        "id": "check-4",
+        "track": "roleB",
+        "label": "走兩種操作",
+        "summary": "至少懂鍵盤及滑鼠的結果。",
+        "interviewQuestions": [
+          "可用的測試環境是什麼？"
+        ]
+      }
+    ],
+    "conditionsHeading": "需接受的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "check-5",
+        "track": "roleA",
+        "label": "接受改稿與放棄構想",
+        "summary": "用預算和玩家觀察評估。",
+        "interviewQuestions": [
+          "素材是自有還是外部授權？"
+        ]
+      },
+      {
+        "id": "check-6",
+        "track": "roleB",
+        "label": "接受跨裝置驗收",
+        "summary": "同功能常有不同畫面限制。",
+        "interviewQuestions": [
+          "需支援哪些版本和平台？"
+        ]
+      },
+      {
+        "id": "check-7",
+        "track": "common",
+        "label": "查發布責任",
+        "summary": "紙面作品與正式網站分開。",
+        "interviewQuestions": [
+          "誰有合併與正式上線權？"
+        ]
+      },
+      {
+        "id": "check-8",
+        "track": "common",
+        "label": "保留作品材料",
+        "summary": "可用原創圖案，列來源和版本。",
+        "interviewQuestions": [
+          "作品可放自己的求職頁嗎？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "誰可以調計分、回合或玩家看到的提示？",
+      "誰交版本、可操作性和測試結果，誰核公開發布？"
+    ],
+    "crossTrackNote": "兩職重疊時，標改玩法、改網頁或核發布分別找誰。",
+    "offlinePrintHint": "把遊戲狀態、來源與兩個核可問題寫進工作表。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：配對到一半重開",
+    "summary": "任選一軌。教育部職能頁可讀，題面是原創「借光卡」的離線驗收需求，不用執行正式網站。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公開文件：",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "教育部 UCAN｜數位內容與傳播",
+        "href": "https://ucan.moe.edu.tw/search/search_1_4.aspx?f1=ITC&f2=49",
+        "note": "就業途徑同列網頁與遊戲，職能分目標需求、設計及製作。網頁技術士是可參考的技能證明。"
+      }
+    ],
+    "factSummaryHeading": "題面與離線資料：",
+    "factSummary": "教育部 UCAN 數位內容途徑同列遊戲、網頁，分需求與數位成品的設計、製作。這裡的牌、圖形及規則自造，沒有真實遊戲資料。\n\n十五時本機三版，紙面規則有 3 對。同符號首次配對 +1，重複+0。當輪有 2 對、2 分。重開應清當輪分數和已配對清單，焦點回第一張卡。滑鼠重開後清單是空、畫面仍 2 分，鍵盤從第一張卡走到頁尾會跳過重開。十六時再查。設計負責人核規則，開發交本機驗收，網站主管未核公開。",
+    "taskA": {
+      "title": "A 軌｜玩法小規格",
+      "instruction": "寫時、版及現況，列首次、重複、重開預期。記十六時交誰、目前只限什麼。"
+    },
+    "taskB": {
+      "title": "B 軌｜本機測例",
+      "instruction": "寫時、版及現況，列滑鼠和鍵盤各怎麼驗、重開三個預期。記十六時交誰、公開狀態。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，共用兩項加上所選軌兩項都完成才算通過。",
+    "rubricItems": [
+      "共用：十五時三版，3 對的關卡中已 2 對 2 分，滑鼠重開清單空但仍 2。鍵盤跳過重開。",
+      "共用：十六時再查，網站主管未核公開，先留離線。",
+      "A軌：首配 +1、重複 +0，重開歸零、清配對、焦點回首卡。",
+      "A軌：十六時交設計負責人核規則，保留進開發的條件。",
+      "B軌：滑鼠重開應為零、清單空、焦點首卡。鍵盤應能到重開並生同結果。",
+      "B軌：十六時交開發本機驗收，網站主管核之前只供桌面。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "十五時三版，3 對裡已 2 對 2 分。滑鼠重開清單空仍 2，鍵盤跳過。首配一分、重複零分，重開清清單、當輪零分、焦點回首卡。十六時交設計負責人核規則後給開發仍照此驗，網站主管未核，只留離線。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "十五時三版，3 對中已 2 對 2 分。現滑鼠重開清單空、分數仍 2，鍵盤跳過重開。十六時交開發兩例：點重開與用鍵盤到重開再確認，皆應零分、空清單、焦點首卡。網站主管未核公開，只交本機驗收。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 天作品",
+    "title": "四週做原創玩法小冊或離線網頁樣品",
+    "summary": "公開職務及法規可讀，以自製圖案及 HTML 交件，不借用現成遊戲素材。",
+    "tracks": [
+      {
+        "id": "portfolio-1",
+        "title": "遊戲設計師",
+        "tone": "roleA",
+        "badge": "A 軌",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀教育部 UCAN 的需求和設計段，做一頁玩家目標及玩法地圖，交同學用紙面圖卡找首輪流程。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "交先後兩版的規則變更及平衡圖，改一種難度，讓同學按同一輪判結果。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "填一份自造紙面試玩的觀察回饋，分規則修訂或抓畫面錯誤，附決策理由。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交原創原型和授權來源清單，另寫遊戲結束、重開、重複選擇的三個場景。"
+          }
+        ]
+      },
+      {
+        "id": "portfolio-2",
+        "title": "網頁開發人員",
+        "tone": "roleB",
+        "badge": "B 軌",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "做單頁離線 HTML 原型和元件說明，從按鈕及狀態文字兩處交可閱讀的結構。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "交網站規範的鍵盤及焦點條目摘要和兩張樣張，讓錄取者能重走兩種操作。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "做一份本機測試報告和差異檔，列哪些狀態要重置及哪些保持，含版本與實際結果。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交可重新打開的網站作品、相容範圍及後續維護備忘，另一人能指到未測和已驗。"
+          }
+        ]
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "非本科能投遊戲或網頁職嗎？",
+      "answer": "依工作內容。遊戲可帶原創玩法、試玩及改版理由。網頁可帶可重開的小作品及測例。若雇主特別看資工、互動設計、藝術或研究所訓練，按該案條件逐件補作品。"
+    },
+    {
+      "id": "faq-2",
+      "question": "原創遊戲企劃和網頁開發，怎麼比固定與浮動給付？",
+      "answer": "請雇主先在聘書列清楚固定保障與變動給付的條件。遊戲職核績效、發行分紅、加急和設計稿使用權。開發核年終、值班、發布、測試與維護支援。實際有無給付回聘書或委託合約。\n\n從單關卡走到系統、原型帶領或製作，需問預算、排期及合作人數。從單頁走到共用元件、品質與維護，需問審核、正式版支援及班別責任。\n\n設計只想點子沒規格和試玩，開發只處理表面顏色、看不到狀態測試。找得到一份清楚的交付、修訂和授權說明，才利於下次求職。\n\n先找同城市、同職等或責任相當的兩份聘書。對齊職級、雇用與案約、專案類型。用保證年額及每週時數加上改稿、測試、上線和作品權利比較，接案還要估維護期與空檔。"
+    },
+    {
+      "id": "faq-3",
+      "question": "互動規格怎麼交才知道何時要歸零？",
+      "answer": "先逐項寫下計分事件、可再觸發的條件與重開始後的預期狀態。開發端才能用同一份規則比對狀態和鍵盤焦點。"
+    },
+    {
+      "id": "faq-4",
+      "question": "遊戲設計需要先有完整的網站嗎？",
+      "answer": "可用自創小題交清楚的規則、測試情形及修訂理由。若投網頁職，再補可操作的介面、鍵盤驗收和錯誤狀態。"
+    },
+    {
+      "id": "faq-5",
+      "question": "修好的畫面怎麼承接到下一版？",
+      "answer": "把按鈕功能和鍵盤操作的結果分欄，附測試版次、預期與實際。重新開啟後要能從紀錄回查分數和焦點。"
+    },
+    {
+      "id": "faq-6",
+      "question": "2026 年工具能代做規格及測試嗎？",
+      "answer": "工具可產生試玩表、樣張與本機測例初稿。設計師要用原創素材驗規則和玩家理解，開發要驗狀態、介面及版本。正式發布仍需分權核可。"
+    }
+  ],
+  "tools": {
+    "title": "選一個工具接下一步",
+    "summary": "用自造紙牌與離線 HTML 試規格，讓同學閉上原規格書還能辨認操作。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "興趣｜60 題",
+        "meta": "興趣｜60 題",
+        "tone": "neutral",
+        "title": "何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "ctaLabel": "查工作興趣",
+        "purposeHint": "想看偏好規則還是實作",
+        "description": "比起想玩法，你也可留意喜不喜歡測各種裝置。"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式｜94 題",
+        "meta": "工作方式｜94 題",
+        "tone": "accent",
+        "title": "職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "ctaLabel": "對照工作方式",
+        "purposeHint": "想辨工作方式",
+        "description": "對照長時間寫程式、發版或反覆試玩。"
+      },
+      {
+        "id": "compare",
+        "badge": "任選兩職業",
+        "meta": "任選兩職業",
+        "tone": "roleA",
+        "title": "職業對照工具",
+        "href": "/zh-TW/career/compare",
+        "ctaLabel": "改選兩職業",
+        "purposeHint": "想找其他數位創作角色",
+        "description": "可另外比較介面或互動企劃。"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談及作品",
+        "meta": "面談及作品",
+        "tone": "roleB",
+        "title": "職涯探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet",
+        "ctaLabel": "記下探索結果",
+        "purposeHint": "想記兩個原型任務",
+        "description": "用工作表存規格、測例和授權。"
+      }
+    ],
+    "profileLinksLabel": "兩個職業的完整介紹",
+    "profileLinks": [
+      {
+        "label": "遊戲設計師",
+        "href": "/zh-TW/career/jobs/video-game-designers"
+      },
+      {
+        "label": "網頁開發人員",
+        "href": "/zh-TW/career/jobs/web-developers"
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "臺灣受僱調查原表",
+      "links": [
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式全文",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30",
+          "note": "詳細表 3 印刷頁 6–11，PDF 第 30–35 頁。調查概況另列母體與期間。"
+        },
+        {
+          "label": "勞動部｜表 12 電腦程式設計、諮詢及相關服務業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435012.ods",
+          "note": "平面及多媒體設計師：表 3 ODS 34 列／PDF 30 頁，23,143 人。表 12 ODS 17 列／PDF 122 頁，3,731 人。"
+        },
+        {
+          "label": "勞動部｜表 12 電腦程式設計、諮詢及相關服務業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435012.ods",
+          "note": "資訊及通訊專業人員：表 3 ODS 86 列／PDF 31 頁，159,804 人。表 12 ODS 31 列／PDF 122 頁，49,205 人。"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "職務及制度原件",
+      "links": [
+        {
+          "label": "教育部 UCAN｜數位內容與傳播",
+          "href": "https://ucan.moe.edu.tw/search/search_1_4.aspx?f1=ITC&f2=49",
+          "note": "就業途徑同列網頁與遊戲，職能分目標需求、設計及製作。網頁技術士是可參考的技能證明。"
+        },
+        {
+          "label": "勞發署工作百科｜遊戲企劃人員",
+          "href": "https://jobooks.taiwanjobs.gov.tw/News2_Content.aspx?Key=&n=25&s=1545",
+          "note": "勞動部職業入口 210201，詳細職務內容為頁面載入後顯示。另讀教育部 UCAN 的匿名靜態職能。"
+        },
+        {
+          "label": "勞發署工作百科｜網頁設計師",
+          "href": "https://jobooks.taiwanjobs.gov.tw/News2_Content.aspx?Key=&n=351&s=1945",
+          "note": "查網頁規劃、製作、修改、測試和部分職稱重疊。"
+        },
+        {
+          "label": "行政院公報｜網站無障礙規範修正",
+          "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/Eg.pdf",
+          "note": "115 年 11 月 30 日生效。PDF 31、35 頁為鍵盤與焦點順序。個別頁面和全站符合分開。"
+        }
+      ]
+    }
+  ]
+}

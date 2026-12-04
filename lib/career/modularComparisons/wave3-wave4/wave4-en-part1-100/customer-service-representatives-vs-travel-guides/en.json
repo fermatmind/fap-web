@@ -1,0 +1,574 @@
+{
+  "pairId": "customer-service-representatives-vs-travel-guides",
+  "locale": "en",
+  "title": "Customer Service Representatives vs. Travel Guides: Resolve a Request or Lead the Journey?",
+  "shortTitle": "Customer Service Representatives vs. Travel Guides",
+  "description": "Compare US customer service and travel-guide work, wages, preparation and conditions.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Five people ask how to prepare for a national-park day hike. A customer service representative may clarify the question, point them toward the park's current public information and refer an issue outside their authority. A travel guide may prepare a group briefing that considers the itinerary, participant needs, conditions and a backup plan. If the park and date are unknown, neither role can declare the trail open or the hike safe.\n\nCustomer service representatives work across many industries, responding to inquiries, recording concerns and resolving or referring issues. Travel guides help coordinate and accompany travelers on trips, communicate information and manage parts of an itinerary. Both use listening, clear explanations and problem solving. The major difference is the work product: an accurate service response or case resolution versus a coordinated travel experience with a group and changing on-the-ground conditions. A travel company may employ service representatives too; the job description and authority matter more than the company's name.\n\nO*NET associates customer service representatives with Holland CES and travel guides with Holland SEC. These are occupational interest patterns, not measures of ability or eligibility. Use them to consider whether you prefer repeated service cases, accompanying groups through an itinerary, or a combination. Your own interests and the actual job may differ from a broad occupational profile.",
+    "roleA": {
+      "badgeTitle": "Customer service representative",
+      "riasecLabel": "Holland CES",
+      "aliases": "Customer service agent, client services representative",
+      "keywords": "Cases, inquiries, service"
+    },
+    "roleB": {
+      "badgeTitle": "Travel guide",
+      "riasecLabel": "Holland SEC",
+      "aliases": "Tour escort, travel director",
+      "keywords": "Itineraries, groups, travel"
+    },
+    "interviewBoundaryTitle": "Who resolves and who accompanies?",
+    "interviewBoundaryQuestions": [
+      "Who answers the request?",
+      "Who coordinates the group and confirms conditions?"
+    ],
+    "riasecBoundaryNote": "Interest patterns describe activities, not ability or permission."
+  },
+  "topology": {
+    "title": "One inquiry, two work paths",
+    "summary": "A service response and group briefing use different workflows.",
+    "ariaLabel": "Customer service and travel guide paths",
+    "leftZoneTitle": "Service",
+    "leftSteps": [
+      {
+        "title": "Listen",
+        "detail": "Clarify the inquiry."
+      },
+      {
+        "title": "Check",
+        "detail": "Find the current public source."
+      },
+      {
+        "title": "Refer",
+        "detail": "Propose a paper handoff."
+      }
+    ],
+    "centerZoneTitle": "Shared facts",
+    "upperBridge": {
+      "title": "Note",
+      "line1": "Activity and group size are recorded.",
+      "line2": "Conditions and backup are blank."
+    },
+    "lowerBridge": {
+      "title": "Unknowns",
+      "line1": "Park and date are unknown.",
+      "line2": "No real trip is authorized."
+    },
+    "rightZoneTitle": "Guiding",
+    "rightSteps": [
+      {
+        "title": "Brief",
+        "detail": "Outline group information."
+      },
+      {
+        "title": "Check",
+        "detail": "Identify current conditions."
+      },
+      {
+        "title": "Prepare",
+        "detail": "Include a backup question."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "A travel business may employ both roles; check the actual assignment.",
+    "roleAColumn": "Customer service representative",
+    "roleBColumn": "Travel guide",
+    "expandButtonLabel": "Show 3 more rows: Work cost, Preparation, Boundary",
+    "collapseButtonLabel": "Hide 3 rows: Work cost, Preparation, Boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Purpose",
+        "roleA": "Resolve or refer a customer issue.",
+        "roleB": "Coordinate and accompany travelers through a trip.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Output",
+        "roleA": "Service response, case note or referral.",
+        "roleB": "Briefing, itinerary update or trip handoff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Customer request, current policy and authorized account data.",
+        "roleB": "Itinerary, current conditions, supplier information and group needs.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "CRM such as Salesforce, telephone and knowledge base.",
+        "roleB": "Itinerary, calendar, map, communication and checklist.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Customers, supervisors and service teams.",
+        "roleB": "Travelers, operators, suppliers and destination staff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Contact queues, difficult calls and performance measures.",
+        "roleB": "Irregular travel, group coordination and changing conditions.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "Product, system and escalation training.",
+        "roleB": "Destination knowledge, group communication and employer procedures.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A referral does not guarantee park access.",
+        "roleB": "A briefing does not establish safe or open conditions.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A simulated group inquiry",
+    "summary": "The National Park Service's December 2022 Trip Planning Guide includes a visitor checklist on printed page 1 and arrival checks on page 5. It suggests checking current conditions, preparing a backup and sharing a trip plan with a trusted contact. The guide offers general visitor planning information; it is not an authorization to operate a commercial trip and does not provide current conditions for an unnamed park.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "In a simulated practice note, a group of five asks about a day hike. Four fields were planned: activity, group size, current park conditions and backup plan. Activity and group size are filled; conditions and backup are blank. Two of four fields are filled and two are blank. The park, date, trail, weather, visitor experience, access needs, permits and contact plan are unknown. The note cannot establish that a trail is open or the trip is safe. There is no actual group, reservation, contact or trip.",
+    "triggerCaveat": "Current conditions, authorization and safety are unknown.",
+    "rows": [
+      {
+        "stage": "Service",
+        "roleLabel": "Customer service representative",
+        "tone": "roleA",
+        "verifiedFacts": "A simulated group of five asks about a day hike.",
+        "openGaps": "Park, date and conditions are unknown.",
+        "actionAndApproval": "Point to current information and propose a paper referral."
+      },
+      {
+        "stage": "Guiding",
+        "roleLabel": "Travel guide",
+        "tone": "roleB",
+        "verifiedFacts": "Two of four fields are recorded.",
+        "openGaps": "Conditions and backup plan are blank.",
+        "actionAndApproval": "Outline current-conditions and backup checks on paper."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Separate information from clearance",
+    "recoveryAcceptanceCriteria": "Both tracks identify unknowns and authorize no real activity.",
+    "defenseLayerNote": "The NPS guide is general visitor information, not a commercial authorization or live park report."
+  },
+  "payAndCerts": {
+    "title": "Pay and preparation",
+    "summary": "Compare employee wages and the broader guide wage category.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $31,750, $36,870, $44,770, $51,780 and $63,590 for customer service representatives. O*NET reports travel-guide wages using the broader Tour and Travel Guides group, with corresponding figures of $28,520, $32,910, $38,120, $47,700 and $60,930. The median difference is $6,650, but the guide data are not specific to travel guides alone and the distributions overlap. A percentile is not a guaranteed starting wage.\n\nOEWS describes wages for employees and excludes self-employed workers, employer benefits and overtime premiums. A guide who works independently or for only part of a year may have a very different pattern of earnings. Compare written offers in the same market, guaranteed hours or trip days, paid preparation and travel, tips if the employer documents them, expenses and benefits. Do not treat a seasonal or per-trip quote as a full-year salary without checking how often work is guaranteed. For a purely invented comparison, a service offer of $20 per hour for 30 guaranteed hours over 48 weeks yields $28,800 before taxes. A guide offer of $180 per trip day for 100 guaranteed days yields $18,000; if that worker personally pays $2,000 in unreimbursed costs, $16,000 remains before taxes. These are arithmetic illustrations, not market rates or forecasts. Paid preparation, travel time, tips, cancellation terms and additional guaranteed days could change either total; do not treat an unconfirmed item as guaranteed.\n\nTraining varies by employer and type of trip. A service position may provide paid product and systems training, while a guide may need destination knowledge, group communication and employer-specific safety procedures. A driving or specialized activity may have separate requirements. Compare net course costs, equipment, travel expenses, borrowing and unpaid preparation with the first paid date. For a five-year scenario, calculate cash from stated rates and realistic guaranteed work, subtract costs and debt payments, and vary uncertain seasons; national medians cannot forecast an individual outcome.",
+    "certs": [
+      {
+        "name": "Customer service preparation",
+        "officialScope": "Product knowledge, systems and escalation training vary by employer.",
+        "workplaceBoundary": "A title does not authorize a refund or unlimited account access.",
+        "verificationTips": "Ask about training and actual duties.",
+        "officialLinks": [
+          {
+            "label": "O*NET customer service",
+            "href": "https://www.onetonline.org/link/details/43-4051.00"
+          }
+        ]
+      },
+      {
+        "name": "Travel guide preparation",
+        "officialScope": "Travel guide work and training depend on itinerary, employer and responsibilities.",
+        "workplaceBoundary": "A briefing is not a safety clearance.",
+        "verificationTips": "Ask about destination training and decision authority.",
+        "officialLinks": [
+          {
+            "label": "O*NET travel guides",
+            "href": "https://www.onetonline.org/link/details/39-7012.00"
+          }
+        ]
+      },
+      {
+        "name": "California and Florida travel sellers",
+        "officialScope": "California's Department of Justice describes a seller-of-travel registration program for covered sellers of travel. This is a business-registration framework, not a blanket professional guide license. An employee answering questions or accompanying travelers should ask the employer which entity is responsible for sales and what the actual duties are, then verify the current rules and any exemptions with the agency. Florida's Department of Agriculture and Consumer Services defines sellers of travel by covered travel-related sales and describes registration, exemptions and conditions for independent sales agents. An individual guide is not automatically a seller solely because of a job title. The organization and the person should check the facts of their arrangement and any separate destination rules before making claims about registration. The exercise below is simulated and involves no sale, reservation or park access.",
+        "workplaceBoundary": "Business registration depends on covered activities; it is not a universal guide license.",
+        "verificationTips": "Verify the entity, actual sales and current exemptions.",
+        "officialLinks": [
+          {
+            "label": "California seller of travel",
+            "href": "https://www.oag.ca.gov/travel/faqs"
+          },
+          {
+            "label": "Florida sellers of travel",
+            "href": "https://www.fdacs.gov/Business-Services/Sellers-of-Travel"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the role",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Service",
+        "question": "Who resolves an exception?"
+      },
+      {
+        "label": "Travel",
+        "question": "Who confirms current conditions?"
+      },
+      {
+        "label": "Pay",
+        "question": "Which hours and travel days are guaranteed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore service and travel work",
+    "summary": "Make distinct paper artifacts using public sources and invented data.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Customer service representative",
+        "badge": "Service",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET customer service tasks (https://www.onetonline.org/link/details/43-4051.00). Make a nine-cell map linking three tasks to an input, an output and an authority limit using invented cases."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the same O*NET task page to draft a simulated order-issue case note with five fields: request, source, action, owner and follow-up. Mark one unknown and write a two-sentence customer update without promising a remedy."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read O*NET customer service tasks (https://www.onetonline.org/link/details/43-4051.00). Invent six short customer requests in three categories and make a tally table showing each category and count. Check that counts total six, and mark which category needs employer guidance. Use no real customer data and do not contact anyone."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the California seller-of-travel FAQ (https://www.oag.ca.gov/travel/faqs) and O*NET customer service tasks (https://www.onetonline.org/link/details/43-4051.00). Prepare a simulated service handoff about a travel-sale question: record the customer request, source checked, uncertainty, responsible business and next review owner. Add two questions for an employer; do not claim an exemption or make a sale."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Travel guide",
+        "badge": "Travel",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET travel guide tasks (https://www.onetonline.org/link/details/39-7012.00). Map three tasks to an input, output and uncertainty in nine labeled cells. Use an invented itinerary and no traveler data."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the NPS Trip Planning Guide's visitor checklist (https://www.nps.gov/subjects/healthandsafety/upload/Trip-Planning-Guide-Package-508c.pdf). Create a simulated one-page briefing outline with an unfilled meeting-point field, two source checks and one unfilled backup-plan field. Mark all actual park conditions unknown."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use O*NET's travel-guide task list to write a simulated supplier coordination log with three items, one status question each and a review owner. Do not contact a supplier, make a booking or represent the log as a real itinerary."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read Florida FDACS's sellers-of-travel page (https://www.fdacs.gov/Business-Services/Sellers-of-Travel). Make a responsibility map separating the covered seller, a possible independent agent and an employee guide, and list two questions requiring an agency or employer answer. Do not apply or assert an exemption."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare a working week",
+    "summary": "A representative might receive a question about an order, billing error, reservation or product policy. They identify the concern, consult information available in the employer's system and explain the next step. Where the employer permits it, the representative may process an adjustment; otherwise they document the case and route it to someone who can decide. A useful case record identifies the customer's question, source checked, action, unresolved information and owner of the follow-up.\n\nIn a travel-related company, the representative may answer itinerary or policy questions without accompanying a group. An unclear cancellation policy or changed reservation calls for checking the current terms and the worker's authority rather than inventing an exception. Customer relationship management software, phone or messaging systems and a knowledge base can help keep the response consistent. O*NET lists Salesforce among examples of customer-service CRM software; an employer may use another system or a different workflow.\n\nThe hard part can be balancing a queue with careful verification. A short reply based on outdated information may create another complaint. Ask how the organization measures quality, whether staff have paid training and who handles an issue outside the frontline role. A service title does not itself authorize access to all personal information or a refund.\n\nTravel guides may escort individuals or groups, explain an itinerary, coordinate lodging or transportation and respond to questions during a trip, according to the actual assignment. O*NET describes accompanying travelers, managing logistics and addressing participant needs. Work can involve multi-day travel, contact with suppliers and changing schedules; a guide's tasks depend on the operator, destination and contract. Not every guide works in a national park, leads strenuous activities or has authority to alter a booked itinerary independently.\n\nImagine a group needs an updated meeting point after a route changes. A guide may need to confirm information with the responsible operator or venue, communicate the revised plan clearly and account for the group's needs. The output can be a briefing, itinerary update, handoff or report rather than a closed service ticket. If a decision concerns a park closure, medical issue or emergency, the guide follows the organization's procedures and the instructions of the responsible authorities; a paper plan does not confer authority or guarantee safety.\n\nA guide's work combines destination knowledge with practical coordination. A reliable briefing can include a meeting time and place, relevant current conditions, contact arrangements and a backup plan, but it should distinguish verified information from details still to check. Travelers' accessibility needs can be considered without casually collecting private medical information. Ask an employer about training, emergency procedures, language support, travel expenses and who is responsible for the final decision when conditions change.\n\nCustomer service jobs may be in a contact center, office, retail setting or another environment. Depending on the job, contacts can arrive by phone, message or in person. Some roles are remote or hybrid, but that varies by employer and should be confirmed in the offer. Repeated difficult conversations, performance metrics and fixed schedules can be demanding. Ask how breaks, coaching, escalation and data access are handled.\n\nTravel guiding may involve standing, walking, moving with groups, irregular schedules or time away from home. Work can be seasonal or project-based; an annualized rate does not establish how many weeks are guaranteed. A trip may be rewarding because it combines people, local knowledge and logistics, yet delays, changing weather and participant needs still need attention. Ask about paid preparation, travel days, meals, lodging, cancellation terms, group size and insurance or emergency support for the actual position.\n\nBoth jobs can use spreadsheets, messaging, calendars and checklists, but tools solve different problems. A service system tracks a request and its resolution. A travel itinerary or briefing organizes timing, location, participants and contingencies. A current source is essential in both settings: a guide should not treat an old itinerary as proof of today's conditions, just as a representative should not promise a refund from a superseded policy.\n\nFor customer service, ask which issues staff can resolve and which require escalation. What tools and current sources support a response? How are quality, speed and follow-up measured? Are product training and preparation paid, and who can access or amend a customer's account?\n\nFor travel guiding, ask what destinations and activities the position covers, who verifies current conditions and who may change an itinerary. Are preparation, travel days, cancellations, meals and lodging paid? What support is available for accessibility, emergencies or a supplier failure? Which business is responsible for selling the trip and verifying destination permissions?\n\nFor either job, ask how new workers progress from routine tasks to supervised core work. A representative might learn to resolve a complex case and document a handoff; a guide might learn to prepare and deliver a reviewed group briefing. Ask who provides feedback and what experience the employer expects before assigning independent responsibility. Neither title guarantees that progression.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Case resolution",
+        "summary": "Clarify a request and its owner.",
+        "interviewQuestions": [
+          "Who can resolve an exception?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Group briefing",
+        "summary": "Organize current information.",
+        "interviewQuestions": [
+          "Who confirms a change?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Recordkeeping",
+        "summary": "Document source and follow-up.",
+        "interviewQuestions": [
+          "Which system records the case?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Itinerary",
+        "summary": "Coordinate the sequence.",
+        "interviewQuestions": [
+          "Who approves the plan?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Contact queues",
+        "summary": "Ask about quality and support.",
+        "interviewQuestions": [
+          "How are cases assigned?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Travel time",
+        "summary": "Ask about paid travel and preparation.",
+        "interviewQuestions": [
+          "Which days are paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask about systems and product knowledge.",
+        "interviewQuestions": [
+          "Is training paid?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Changing conditions",
+        "summary": "Ask about backup procedures.",
+        "interviewQuestions": [
+          "Who decides whether to change plans?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who checks information and approves a change?"
+    ],
+    "crossTrackNote": "A paper response does not authorize a real trip.",
+    "offlinePrintHint": "Bring these questions to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a trip-planning handoff",
+    "summary": "Choose one track: five minutes.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "NPS Trip Planning Guide",
+        "href": "https://www.nps.gov/subjects/healthandsafety/upload/Trip-Planning-Guide-Package-508c.pdf",
+        "note": "Printed pages 1 and 5."
+      },
+      {
+        "label": "Customer service tasks",
+        "href": "https://www.onetonline.org/link/details/43-4051.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Travel guide tasks",
+        "href": "https://www.onetonline.org/link/details/39-7012.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated group of five asks about a day hike. Four practice fields record activity, group size, current conditions and backup plan: the first two are filled, the last two blank. Park, date, trail, weather, experience, access needs, permits and contact plan are unknown. NPS guidance is general and does not provide live conditions. Morgan Lee approves paper drafts; each writer corrects their own. No real trip, contact, reservation or safety decision is authorized.",
+    "taskA": {
+      "title": "Track A · Customer service",
+      "instruction": "Customer service representative. Draft a respectful two-sentence response directing the group to current park information and asking one clarifying question. Add a paper referral question for the appropriate park or travel team. Promise neither access nor safety clearance."
+    },
+    "taskB": {
+      "title": "Track B · Travel guide",
+      "instruction": "Travel guide. Draft a paper briefing outline with two checks from the NPS guide, including current conditions and a backup plan. Ask one question about participant needs without collecting health details. Explain that the actual decision-maker and their authority must be identified and current information reviewed."
+    },
+    "rubricTitle": "Check",
+    "rubricHeading": "Review",
+    "rubricPassRule": "Meet common and chosen-track checks.",
+    "rubricItems": [
+      "Common: Address Lee, cite NPS and the role task, report two of four fields filled and two blank, identify two additional unknowns, explain why safety or access is unknown, and distinguish approval and correction without real activity.",
+      "Track A: Give a respectful two-sentence response pointing to current park information, ask one clarifying question and one paper referral question, and promise no access or safety clearance.",
+      "Track B: Propose two NPS-grounded checks covering current conditions and backup, ask one participant-needs question without health details, and identify the decision authority as needing confirmation."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Morgan, O*NET lists responding to customer inquiries, and the NPS guide recommends checking current park conditions and making a backup plan. Two of four fields are filled and two are blank; the park and date are also unknown. “Please check the relevant park's current official information for conditions and closures. Which park and date are you considering?” For a paper referral, I would ask the responsible park or travel team which current source addresses the planned activity. This note cannot establish the trail is open or safe because the location and current conditions are unknown. You approve this draft and I correct it; no contact or booking is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Morgan, O*NET describes travel guides arranging travel and addressing travelers' needs. NPS recommends checking park conditions and having a backup plan. Two of four fields are filled and two blank; trail and weather are unknown. My paper briefing would include a check of the official current conditions and a backup activity if the plan cannot proceed. What accessibility or participation arrangements would the group like considered, without sharing health details here? The note cannot establish the hike is safe or open because the park and current conditions are unknown. Identify the authorized decision-maker and review current information before any real decision. You approve this draft and I correct it; no trip or contact is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Customer Service Representatives",
+        "href": "/en/career/jobs/customer-service-representatives"
+      },
+      {
+        "label": "Travel Guides",
+        "href": "/en/career/jobs/travel-guides"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "How should I compare the pay structure of these careers?",
+      "answer": "May 2025 employee medians were $44,770 for customer service representatives and $38,120 for the broader Tour and Travel Guides group, a $6,650 difference that is not travel-guide-specific. First, separate guaranteed hourly or salary pay from possible tips, overtime, benefits, allowances and paid travel for each offer; OEWS excludes employer benefits and overtime premiums. Second, ask whether case complexity, destination expertise, language skills or responsibility affect grade or bonus, and request the written criteria without assuming a raise. Third, compare same-market, similar-level offers using guaranteed hours or trip days, paid preparation, costs and gaps. Fourth, ask whether a new service worker can handle supervised complex cases and a new guide can develop a reviewed group briefing, with paid training and feedback. None of these questions guarantees promotion. To compare pricing mechanisms, turn a service shift rate into guaranteed paid hours and turn a guide day rate into guaranteed trip days plus any separately paid preparation. Then subtract only costs the worker must actually bear; a larger day rate can still produce less annual cash when trip days are limited."
+    },
+    {
+      "id": "2",
+      "question": "Is the 10th percentile an entry wage?",
+      "answer": "No. Percentiles describe employee wage distributions, not a starting salary scale. Ask for the actual initial rate, guaranteed hours and paid training. The guide figures represent the broader Tour and Travel Guides group, not travel guides alone."
+    },
+    {
+      "id": "3",
+      "question": "How do seasons and employers affect pay?",
+      "answer": "A guide may work seasonally or per trip, while service jobs can have variable hours or different shift terms. Compare actual local offers, paid travel, preparation, expenses and benefits. An annualized quote does not guarantee year-round work."
+    },
+    {
+      "id": "4",
+      "question": "How can I compare five-year cash flow?",
+      "answer": "Record net training and equipment costs, borrowing, the paid start date and realistic guaranteed work for each route. Calculate cash from stated rates and days, subtract costs and loan payments, and vary uncertain seasons. The result is a scenario, not a prediction from national medians."
+    },
+    {
+      "id": "5",
+      "question": "What can AI do in these careers in 2026?",
+      "answer": "Salesforce documents Einstein Service Replies for Email: a service representative selects a recommended knowledge article and the tool drafts a reply that the representative can review, edit and send when the employer has enabled the feature. This is one documented workflow, not evidence that all employers use AI. A human should check the source, policy and permissions before sending. For a travel briefing, any draft is only a starting point: verify current park conditions and the responsible decision-maker; AI does not establish safety or authorize a trip."
+    },
+    {
+      "id": "6",
+      "question": "Do travel guides need a state license?",
+      "answer": "The cited California and Florida seller-of-travel rules concern covered sales and business arrangements, with scope and exceptions; they do not establish a blanket license for every guide. Check actual duties, the responsible entity and destination requirements with the relevant authority."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "Customer service tasks",
+          "href": "https://www.onetonline.org/link/details/43-4051.00"
+        },
+        {
+          "label": "Travel guide tasks",
+          "href": "https://www.onetonline.org/link/details/39-7012.00"
+        },
+        {
+          "label": "Customer service wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4051.00"
+        },
+        {
+          "label": "Broader tour and travel guide wages",
+          "href": "https://www.onetonline.org/link/localwages/39-7012.00"
+        },
+        {
+          "label": "BLS customer service work schedules",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm"
+        },
+        {
+          "label": "BLS tour and travel guide work schedules",
+          "href": "https://www.bls.gov/ooh/personal-care-and-service/tour-and-travel-guides.htm"
+        },
+        {
+          "label": "Salesforce service replies for email",
+          "href": "https://help.salesforce.com/s/articleView?id=reply_recs_service_replies_email_intro.htm&language=en_US&type=5"
+        }
+      ]
+    },
+    {
+      "id": "planning",
+      "title": "Planning and state sources",
+      "links": [
+        {
+          "label": "NPS Trip Planning Guide",
+          "href": "https://www.nps.gov/subjects/healthandsafety/upload/Trip-Planning-Guide-Package-508c.pdf"
+        },
+        {
+          "label": "California sellers of travel",
+          "href": "https://www.oag.ca.gov/travel/faqs"
+        },
+        {
+          "label": "Florida sellers of travel",
+          "href": "https://www.fdacs.gov/Business-Services/Sellers-of-Travel"
+        }
+      ]
+    }
+  ]
+}

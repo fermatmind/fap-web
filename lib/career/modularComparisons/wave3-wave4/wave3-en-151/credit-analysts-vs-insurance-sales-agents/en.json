@@ -1,0 +1,597 @@
+{
+  "pairId": "credit-analysts-vs-insurance-sales-agents",
+  "locale": "en",
+  "title": "Credit Analyst vs. Insurance Sales Agent: Finance the Equipment or Document Its Coverage?",
+  "shortTitle": "Credit Analyst vs. Insurance Sales Agent",
+  "description": "See how credit analysts assess repayment and insurance agents handle coverage questions. Compare U.S. pay, licensing, entry costs and a paper handoff.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A business wants a new machine. Someone needs to show the lender whether the evidence supports repayment, and someone needs to find out what the insurer will put in writing. A credit analyst builds the internal case for a credit decision. A licensed insurance sales agent works with customers and carriers on insurance submissions and policy terms. If you want to trace a conclusion through financial evidence and defend it in review, look at credit. If you want to elicit what the customer needs, explain contract terms and follow a submission through a carrier, look at agency work. Both jobs require careful records, but the credit memo and the policy record answer different questions. A good portfolio makes the distinction visible even if the customer and equipment are the same.",
+    "roleA": {
+      "badgeTitle": "Credit analyst",
+      "riasecLabel": "Holland CEI",
+      "aliases": "Credit risk analyst and credit administrator appear in O*NET's reported job titles. Check whether the listing covers underwriting support, ongoing portfolio work or collections.",
+      "keywords": "Financial statement, cash-flow worksheet, credit memo, stipulation"
+    },
+    "roleB": {
+      "badgeTitle": "Insurance sales agent",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Producer is a licensing term in states including New York. Carrier agent and independent agency jobs may differ in carrier access and servicing duties.",
+      "keywords": "Submission, declarations, endorsement, carrier underwriting"
+    },
+    "interviewBoundaryTitle": "Find the decision owner",
+    "interviewBoundaryQuestions": [
+      "Can a junior analyst document an exception in the approval package, and who holds the authority to decide it?",
+      "Who has authority for this line and carrier, and who tells the client when a requested change becomes effective?"
+    ],
+    "riasecBoundaryNote": "Holland codes reflect activity interests. Hiring, licensing, skills and delegated authority depend on separate evidence and requirements."
+  },
+  "topology": {
+    "title": "One purchase, two document trails",
+    "summary": "Equipment can anchor both records. A lender needs support for a credit decision. A carrier or authorized representative needs information to assess a coverage request. Both benefit from a consistent equipment identifier and location, even when the rest of each file serves a different audience.",
+    "ariaLabel": "Three lender analytical steps and three producer steps joined by the equipment identifier and document status",
+    "leftZoneTitle": "Lender evidence",
+    "centerZoneTitle": "Equipment file",
+    "rightZoneTitle": "Agency submission",
+    "upperBridge": {
+      "title": "Lender to agency",
+      "line1": "Equipment identifier and location",
+      "line2": "Exact written evidence request"
+    },
+    "lowerBridge": {
+      "title": "Agency to lender",
+      "line1": "Carrier document and version",
+      "line2": "Effective status and unresolved wording"
+    },
+    "leftSteps": [
+      {
+        "title": "Reconcile the file",
+        "detail": "Link the financial statements and equipment description to the transaction. Flag unsupported assumptions by source, period and owner before a calculation enters the review packet."
+      },
+      {
+        "title": "Frame the decision",
+        "detail": "Describe what the documented evidence supports, what remains open and which credit stipulations need proof. An analyst may calculate or explain a ratio. A designated approver acts within delegated limits."
+      },
+      {
+        "title": "Record the handback",
+        "detail": "Preserve the source version and approval outcome. Reopen an unresolved item when evidence changes, sending the revised packet through the organization's named decision path."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Gather the facts",
+        "detail": "Confirm what equipment and location the request concerns and record the missing fields. Keep the client's request distinguishable from any underwriting response."
+      },
+      {
+        "title": "Route the submission",
+        "detail": "A producer with authority for the state and line can discuss and submit the relevant request. A carrier or separately authorized representative assesses and acts within its own authority."
+      },
+      {
+        "title": "Communicate the status",
+        "detail": "Explain whether you have a request, quote, issued declarations or endorsement. Link the authoritative document and effective information. Preserve a clear owner for any item the insurer has yet to resolve."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "The work behind the decision",
+    "summary": "Start with the artifact you would hand to someone else. The lender needs a reviewable opinion anchored in evidence. The agency needs a record of what was requested, communicated and returned. A commercial transaction can put those artifacts side by side. Other seats involve consumer lending, portfolio reviews, renewals or customer acquisition.",
+    "roleAColumn": "Credit analyst",
+    "roleBColumn": "Insurance sales agent",
+    "expandButtonLabel": "Show 3 more rows: education and entry, decision rights, and work cycles",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "artifact",
+        "dimension": "Core deliverable",
+        "roleA": "A credit memo explaining the requested exposure, relevant financial evidence, open items and a recommendation for the next decision owner. A senior reviewer must be able to trace dates and values back to the source instead of reconstructing the file from scattered notes.",
+        "roleB": "A submission record tied to the customer and the coverage question, then a clear handoff following the carrier response. The record distinguishes a requested change, a quote, issued policy text and any further question for underwriting.",
+        "defaultVisible": true
+      },
+      {
+        "id": "paths",
+        "dimension": "Employer and customer",
+        "roleA": "A bank or specialty lender can use analysts in new commercial lending or ongoing portfolio reviews. A trade-credit team may instead assess counterparties buying on account. The workflow can start with a transaction, a scheduled review or a change that triggers escalation.",
+        "roleB": "A carrier sales office or agency can put different weight on prospecting, renewal and account servicing. Commercial producers may work with the business details needed for submissions. Personal lines work can have a different set of products, customer contacts and renewal demands.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records",
+        "roleA": "A spreadsheet, statement-spreading system or lending workflow holds calculations and the credit memo. The work includes keeping the correct statement periods, units and sources attached, even when exported numbers look identical.",
+        "roleB": "An agency management system or customer relationship management tool can hold carrier submissions, renewal dates and correspondence. A declarations page gives policy information. An endorsement can change terms. Keep the full policy context available when explaining a specific question.",
+        "defaultVisible": true
+      },
+      {
+        "id": "inspection",
+        "dimension": "What gets checked",
+        "roleA": "Check what inputs support repayment, what remains outstanding and whether a calculation uses like periods. A credit memo should keep any separate insurance evidence condition visible. Lettered or numbered lender conditions help the next reviewer trace a document to the part it addresses.",
+        "roleB": "Check whether the described exposure matches the submission and identify which evidence the client has actually received. If a lender asks for loss-payee wording, carry forward the written request and confirm what the carrier has issued or still needs to review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "Work environment and costs",
+        "roleA": "Concentrated time at a screen can coexist with interruptions from deal teams and deadline-sensitive reviews. Reconciling mismatched records is part of the job. A late revision may require revisiting assumptions and explaining what it changes to someone expecting a quick answer.",
+        "roleB": "Calls, follow-ups and work around renewals or sales targets can interrupt other tasks. Your earnings and daily rhythm can depend on the written plan and lead source. Rejection and delayed carrier responses are possibilities even when the documentation is good.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and entry",
+        "roleA": "O*NET places the occupation in a preparation category associated with considerable preparation. An employer may look for accounting or finance background and evidence that you can write up a review. Ask whether your first assignments include complete files and feedback.",
+        "roleB": "BLS describes a high school diploma as typical entry education for the occupation and notes employer preferences can differ. Producer licensing is a separate state and line gate. Compare time allocated to training, examinations and supervised sales before planning income.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Decision rights",
+        "roleA": "Records risk and submits analysis for authorized review. If a particular role includes limited individual approval, the lender's delegation specifies the limits. An insurance file can satisfy a lender condition without giving the analyst authority over the policy.",
+        "roleB": "A state license determines which regulated activities a person may carry out. Any authority to bind for a carrier depends on the relevant appointment or delegation and its limits. A submission record alone leaves the coverage decision open.",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "Work cycles and progression",
+        "roleA": "New lending assignments and portfolio renewals can create clusters of review deadlines. Over time, a posting can move from statement spreading to exceptions, deal structuring support or portfolio review. Ask which types of cases a new analyst learns to own in the review process.",
+        "roleB": "Account renewal dates, carrier changes and prospecting can create distinct cycles. As scope grows, an agent may take on larger accounts or producers' responsibilities across authorized lines. Ask which work belongs to sales, underwriting support and licensed service.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The machine file names the wrong location",
+    "summary": "In this paper scenario a shop's planned machine will sit at Site B. The lender's file has a Site A reference in an existing policy document and an equipment quote for Site B. The two roles need to preserve the mismatch and route it without creating a promise about what will happen in either decision.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "The machine location on the latest purchase schedule differs from the location on the declarations extract. Financial statements and the equipment quote are present. Location-specific evidence remains open. The lender sends its written documentation request to the account team.",
+    "triggerCaveat": "This is a simulated equipment finance file. The authority named in each row belongs to the scenario. A real lender or insurer uses its own decision policy and documents.",
+    "rows": [
+      {
+        "stage": "Risk review",
+        "roleLabel": "Credit analyst",
+        "tone": "roleA",
+        "verifiedFacts": "The quote names Site B and the file contains the stated financial periods. The policy extract shows Site A.",
+        "openGaps": "Only the requested current location evidence can close the mismatch. Underwriting or claims outcomes are outside the review memo.",
+        "actionAndApproval": "Write a dated condition note with the conflicting sources and send it to the designated lender approver. That approver determines whether new evidence clears the condition."
+      },
+      {
+        "stage": "Coverage clarification",
+        "roleLabel": "Insurance sales agent",
+        "tone": "roleB",
+        "verifiedFacts": "The submitted request concerns Site B. The document currently available names Site A.",
+        "openGaps": "The file needs the carrier's status and actual written evidence for any change in terms or location.",
+        "actionAndApproval": "An appropriately authorized producer sends the carrier the corrected location and lender wording request. The carrier or representative acting within delegated authority provides the decision or issued document."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Evidence for each owner",
+    "recoveryAcceptanceCriteria": "The agency record carries the machine identifier, requested site, current source version and insurer response. The lender reviewer assesses the resulting written evidence against the recorded condition and documents the result under its approval workflow. If the insurer returns a request for more information, leave the condition open.",
+    "defenseLayerNote": "Keep both dated versions. If the request or location changes after either decision, route a new revision to its decision owner. This makes it possible to explain later which location and document were considered."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay, sales incentives and licensing",
+    "summary": "The national wage picture can coexist with a wide range of pay plans. Compare lender job grades and agency compensation on the same hours and location. Then check what each job does before and after qualifying for its core responsibilities.",
+    "salaryHeading": "May 2025 employee wages in the United States",
+    "salaryBody": "The national median for credit analysts exceeds the insurance sales agent median by $21,230, but insurance sales at the 90th percentile exceed credit analysts at the 75th percentile. The May 2025 U.S. OEWS 10th, 25th, 50th, 75th and 90th annual percentiles are $56,250, $65,210, $83,510, $122,460 and $169,230 for Credit Analysts, SOC 13-2041, and $37,330, $46,870, $62,280, $96,950 and $138,140 for Insurance Sales Agents, SOC 41-3021. Both are exact detailed occupations in the same year, market and unit. May 2025 state medians for the same occupations, in the same order, are $97,860 and $76,120 in California and $133,270 and $78,110 in New York. The subtraction describes those employee distributions. OEWS uses straight-time gross pay, including qualifying commissions, and excludes overtime premiums, benefits and self-employed earnings. Over five years compare net degree tuition, education financing and foregone analyst earnings against paid agency training hours, examination costs and the time from licensing to first commission. Confirm the paid path locally before assuming a formal apprenticeship exists.\n\nA credit analyst's employee package may include an hourly wage or salary, with a separate employer bonus plan. Review the job grade, how bonus eligibility is measured and when progression depends on handling full files or exceptions. For agency sales, BLS identifies salary, salary plus commission or bonus, and independent commission arrangements. The employer or agency contract sets what qualifies for new-business and renewal commissions, when variable pay becomes payable and whether reversals or chargebacks affect it. A quote volume figure and a commission statement measure different stages.\n\nConvert each offer to the same role level, city and twelve-month horizon. Separate guaranteed cash, variable cash under its written payment terms, paid training, usual hours, paid leave, benefits and required expenses. Identify nonrefundable licensing, commuting and lead costs separately. Model a low variable year to see whether you can accept the income timing. Compare employment with employment first. If one alternative is self-employed, account for its own operating costs and unpaid work before drawing a conclusion.",
+    "certs": [
+      {
+        "name": "Credit analyst training and employer delegation",
+        "officialScope": "O*NET records credit analysis and preparation of reports for review. Employer education and progression criteria are distinct from authority to approve a transaction.",
+        "workplaceBoundary": "Limits depend on the lender and assignment. Another function, such as insured product placement or regulated mortgage origination, can have a separate licensing gate.",
+        "verificationTips": "Read the actual job description and ask what portion of the review an entry analyst submits and who signs it."
+      },
+      {
+        "name": "California Fire and Casualty Broker-Agent",
+        "officialScope": "The Department of Insurance describes property and casualty scope and license requirements for the two lines.",
+        "workplaceBoundary": "A license gives the legal line authority described by the state. An insurer appointment or other recognized authority is a separate question when a candidate expects to act for the carrier.",
+        "verificationTips": "Use the CDI requirements and license record. Check the line and who authorizes the action for the target carrier."
+      },
+      {
+        "name": "New York producer licensing",
+        "officialScope": "New York defines producer activities such as selling, soliciting and negotiating. Those regulated acts require an active license in the relevant line, subject to statutory exceptions.",
+        "workplaceBoundary": "The activity and line determine whether the producer gate applies. A job title and a script alone confer no authorization to sell or bind.",
+        "verificationTips": "Check New York Insurance Law and DFS licensing, then read the carrier appointment or delegation for the exact account role."
+      }
+    ],
+    "interviewChecklistTitle": "Identify the missing line in the offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Analyst progression",
+        "question": "What is the first file I would own end to end, and who provides written review comments?"
+      },
+      {
+        "label": "Carrier authority",
+        "question": "Which states, lines and carriers can this position transact for after licensing, and how is that authorization recorded?"
+      },
+      {
+        "label": "Variable pay",
+        "question": "What event triggers commission eligibility, and where are renewals and reversals defined?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check your own evidence",
+    "summary": "Pick one skill you want to prove and one condition you need to understand before an offer. Evidence work and customer-facing work each have a pace that a job title can hide.",
+    "skillsHeading": "Skills to demonstrate",
+    "conditionsHeading": "Working conditions to verify",
+    "crossTrackNote": "Use a skill selection to choose an artifact to practice. Use the working-condition selection to decide which offer term needs further evidence.",
+    "offlinePrintHint": "Save your own notes before leaving or print the checklist.",
+    "skillsOptions": [
+      {
+        "id": "spread",
+        "track": "roleA",
+        "label": "Period alignment",
+        "summary": "Show how you would trace two numbers to a source and compare statements using the same period and units.",
+        "interviewQuestions": [
+          "Which workbook or source should a new analyst treat as the starting record?"
+        ]
+      },
+      {
+        "id": "credit-memo",
+        "track": "roleA",
+        "label": "Clear credit memo",
+        "summary": "Write one paragraph separating a finding, its evidence and a missing item.",
+        "interviewQuestions": [
+          "How does a reviewer return questions on a new analyst's memo?"
+        ]
+      },
+      {
+        "id": "route",
+        "track": "roleA",
+        "label": "Escalation",
+        "summary": "Show how your note changes when the next available document conflicts with the record.",
+        "interviewQuestions": [
+          "Who owns the approval queue when the initial reviewer is out?"
+        ]
+      },
+      {
+        "id": "intake",
+        "track": "roleB",
+        "label": "Coverage intake",
+        "summary": "Capture the specific location, asset identifier and document question without promising a decision.",
+        "interviewQuestions": [
+          "When should the intake go to carrier underwriting?"
+        ]
+      },
+      {
+        "id": "documents",
+        "track": "roleB",
+        "label": "Policy documentation",
+        "summary": "Compare the date and scope of a declarations extract and an endorsement and write what remains unknown.",
+        "interviewQuestions": [
+          "Which carrier document is treated as authoritative for this change?"
+        ]
+      },
+      {
+        "id": "explain",
+        "track": "roleB",
+        "label": "Status conversation",
+        "summary": "Describe a pending carrier response in language a client can repeat accurately.",
+        "interviewQuestions": [
+          "Who contacts the customer when underwriting asks for clarification?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "desk",
+        "track": "roleA",
+        "label": "Review concentration",
+        "summary": "Compare uninterrupted time for written work with the number of live files that can interrupt it.",
+        "interviewQuestions": [
+          "How do you triage conflicts during review deadlines?"
+        ]
+      },
+      {
+        "id": "feedback",
+        "track": "roleA",
+        "label": "Feedback and revision",
+        "summary": "A memo can return with several rounds of questions from reviewers, sometimes on a deadline.",
+        "interviewQuestions": [
+          "What is a typical review sequence for the team's own example file?"
+        ]
+      },
+      {
+        "id": "hours",
+        "track": "roleA",
+        "label": "Deadline pressure",
+        "summary": "The first conversation can be different from the quiet work of reconciling sources before a closing.",
+        "interviewQuestions": [
+          "Who covers the files when several closings overlap?"
+        ]
+      },
+      {
+        "id": "sales",
+        "track": "roleB",
+        "label": "Sales cadence",
+        "summary": "A lead list, renewal queue and a carrier's delayed reply can all compete for the same appointment slot.",
+        "interviewQuestions": [
+          "What share of my own schedule is renewal or prospecting work?"
+        ]
+      },
+      {
+        "id": "ramp",
+        "track": "roleB",
+        "label": "Licensing ramp",
+        "summary": "Training, exams and carrier authorization may take place on separate calendars.",
+        "interviewQuestions": [
+          "Which activities can trainees perform before each authority is live?"
+        ]
+      },
+      {
+        "id": "income",
+        "track": "roleB",
+        "label": "Income variability",
+        "summary": "Consider how commission payment and cancellation rules affect cash timing.",
+        "interviewQuestions": [
+          "When does earnings eligibility begin under the written plan?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which record do I own in the first assessment of my work?"
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Two handoff notes for the same machine",
+    "summary": "Choose a five-minute paper track. Use the public examples or the case card, then write a short handoff with a recipient and a status. The public documents explain real artifacts. The quantities and office assignments below belong to the simulation.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Case inputs: ",
+    "factSummary": "A practice machine file has four required evidence items. The two dated financial statements and supplier quote are present. The lender requires a written carrier document naming Site B. Only the older declarations extract naming Site A is available, so the location evidence is open. The asset identifier is M-7.\n\nA producer with authority for the state and line routes the request to carrier underwriting. In this exercise carrier underwriting owns any change in coverage. The lender's designated approver owns acceptance of the evidence condition. Neither the producer nor the analyst can close the other side's record.",
+    "factSummarySegments": [
+      {
+        "text": "A practice machine file has four required evidence items. The two dated financial statements and supplier quote are present. The lender requires a written carrier document naming Site B. Only the older declarations extract naming Site A is available, so the location evidence is open. The asset identifier is M-7.\n\nA producer with authority for the state and line routes the request to carrier underwriting. In this exercise carrier underwriting owns any change in coverage. The lender's designated approver owns acceptance of the evidence condition. Neither the producer nor the analyst can close the other side's record."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "SBA Form 1244, 2021 credit-memo example",
+        "href": "https://catweb2.sba.gov/library/pdf/Form_1244.pdf#page=15"
+      },
+      {
+        "label": "California commercial insurance guide, glossary",
+        "href": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm"
+      }
+    ],
+    "taskA": {
+      "title": "Credit-file note",
+      "instruction": "Give the complete count against the required count. State the conflicting evidence, one open credit condition and who can mark it satisfied after reviewing the replacement document."
+    },
+    "taskB": {
+      "title": "Carrier submission note",
+      "instruction": "Write a status note on asset M-7 that compares the two sites, identifies the document requested from underwriting and tells the lender who determines whether it meets the condition."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass by meeting both common checks and the two checks for your selected track.",
+    "rubricItems": [
+      "Common: Identify Site A on the available extract and Site B in the request for M-7.",
+      "Common: Name the lender's approver for the condition and carrier underwriting for a coverage change.",
+      "Track A: Count three of four evidence items and identify the missing location document.",
+      "Track A: Leave the condition open for the lender reviewer until evidence arrives.",
+      "Track B: Request the carrier's written response and document naming Site B, distinguishing it from the old extract.",
+      "Track B: Record pending and route any issued evidence to the lender for review."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "The evidence checklist has three of four items: two dated financial statements and the supplier quote. M-7's available extract names Site A, while the lender's written request calls for Site B. Leave the location condition open and attach the extract as the older version. Carrier underwriting owns any change in coverage. If the carrier returns a written Site B document, attach it to the credit file for the designated lender approver to review and decide whether it satisfies the condition.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Submission status for M-7 is pending. The available declarations extract names Site A. The written request concerns Site B. Send the location and the lender's exact document request to carrier underwriting for its written response. Underwriting owns the coverage change in this scenario. Keep the old extract marked as historical evidence. Send any issued Site B document back to the lender, where the designated approver determines whether it satisfies the evidence condition. Keep both owners and the document dates in the handoff."
+  },
+  "tools": {
+    "title": "Keep evaluating the right question",
+    "summary": "Use a test, a new comparison or a worksheet to answer one question that remains after comparing both jobs.",
+    "profileLinksLabel": "Explore the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Credit Analysts",
+        "href": "/en/career/jobs/credit-analysts"
+      },
+      {
+        "label": "Insurance Sales Agents",
+        "href": "/en/career/jobs/insurance-sales-agents"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Compare your favorite kinds of activity across the six Holland interest areas.",
+        "purposeHint": "Use it when choosing what to explore first.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career and Work Style Test",
+        "description": "Reflect on tasks, work habits and conditions that you would accept in a real role.",
+        "purposeHint": "Use it when working conditions are the sticking point.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two occupations",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Put two occupational profiles side by side when a third role enters your shortlist.",
+        "purposeHint": "Use it to make one more comparison.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Worksheet",
+        "meta": "Interview prep",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Record the evidence you still need and turn it into one question for an employer.",
+        "purposeHint": "Use it when you are ready to investigate a specific role.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "scope",
+      "question": "Can a credit analyst advise the business about what its insurance will cover?",
+      "answer": "The analyst can explain which proof the lender requires and record what the available evidence shows. Ask an authorized producer and carrier to address the policy question. The lender's condition, insurer underwriting response, written policy terms and claims determination each have their own decision owner."
+    },
+    {
+      "id": "pay-structure",
+      "question": "How do the two compensation plans work?",
+      "answer": "A lender's analyst offer may state its base and an annual bonus opportunity. An agency offer can include a different combination of salary, sales incentives and renewals. Compare what makes a dollar payable: signed employment terms, production credit for issued business or a renewal that remains on the account. Record the contract's actual formula and whether payments can reverse."
+    },
+    {
+      "id": "pay-level",
+      "question": "What should I verify about raises and job levels?",
+      "answer": "Ask for the written grade or compensation plan for the next step. Credit teams can distinguish responsibility for first-pass statements, full memo ownership and exception review. An agency can distinguish licensed lines, producer responsibility, account ownership and renewal credit. Look for which thresholds enter the pay plan in that employer's own documents."
+    },
+    {
+      "id": "pay-scope",
+      "question": "Which entry role gives me a better chance to learn the work behind the pay?",
+      "answer": "Choose an entry role with access to its core records and reviewed practice. An analyst job built around entering values may give little visibility into how a memo is evaluated. An agency job built around lead transfers may give little visibility into submissions and renewals. Ask to walk through one anonymized example from intake to review and identify which steps the position performs."
+    },
+    {
+      "id": "pay-offer",
+      "question": "How should I compare two written offers?",
+      "answer": "Use the same city, level and time period for both. Build three lines for guaranteed cash, written variable compensation and recurring benefits or expenses. Put exam costs, paid training dates and timing of commission eligibility on a calendar. For a tie, compare compensation across one full renewal cycle and match the job's expected paid and unpaid time to what you can sustain."
+    },
+    {
+      "id": "ai-2026",
+      "question": "Which parts of a credit or insurance file can AI help with in 2026?",
+      "answer": "In a setup approved by the employer, Word Copilot can summarize an authorized document and provide references for checking the summary. Use that draft to locate reporting periods and source passages in a credit memo or to organize the carrier questions in a submission note. Check the dates, figures and policy wording against the original. The lender’s approver and carrier underwriting keep their respective decisions. Insurers remain responsible for the decision systems they use. If a credit decision requires a statement of adverse-action reasons, the creditor must give specific principal reasons."
+    },
+    {
+      "id": "producer-gate",
+      "question": "Does the producer license cover every state and policy line?",
+      "answer": "Start with the state, line and actual activity. California describes property and casualty broker-agent scope by line. New York defines producer activities and requires in-force authority for the relevant acts. Confirm carrier appointment and binding limits separately. A nationwide employer name alone tells you little about the authority of a particular seat."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupations and workplace records",
+      "links": [
+        {
+          "label": "O*NET Credit Analysts, Tasks",
+          "href": "https://www.onetonline.org/link/summary/13-2041.00"
+        },
+        {
+          "label": "O*NET Insurance Sales Agents, Tasks",
+          "href": "https://www.onetonline.org/link/summary/41-3021.00"
+        },
+        {
+          "label": "BLS Insurance Sales Agents, Pay and Education",
+          "href": "https://www.bls.gov/ooh/sales/insurance-sales-agents.htm"
+        },
+        {
+          "label": "SBA Form 1244, December 2021 historical example",
+          "href": "https://catweb2.sba.gov/library/pdf/Form_1244.pdf#page=15",
+          "note": "PDF page 15, Exhibit 1 illustrates a credit memorandum for the SBA 504 process. The 2021 form is used here as a historical example. SBA lists a later form and updated program procedures."
+        },
+        {
+          "label": "California Commercial Insurance Guide, policy glossary",
+          "href": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Lender and insurance authority",
+      "links": [
+        {
+          "label": "CFPB Regulation B, definitions",
+          "href": "https://www.consumerfinance.gov/rules-policy/regulations/1002/2/"
+        },
+        {
+          "label": "CFPB Regulation B, Notifications and Specific Reasons",
+          "href": "https://www.consumerfinance.gov/rules-policy/regulations/1002/9/"
+        },
+        {
+          "label": "California DOI Fire and Casualty Broker-Agent, scope",
+          "href": "https://www.insurance.ca.gov/0200-industry/0050-renew-license/0200-requirements/property/fire-casualty.cfm"
+        },
+        {
+          "label": "New York Insurance Law, producer definitions",
+          "href": "https://www.nysenate.gov/legislation/laws/ISC/2101"
+        },
+        {
+          "label": "New York Insurance Law, acting without a license",
+          "href": "https://www.nysenate.gov/legislation/laws/ISC/2102"
+        },
+        {
+          "label": "New York DFS Circular Letter No. 7, scope and insurer governance",
+          "href": "https://www.dfs.ny.gov/industry-guidance/circular-letters/cl2024-07"
+        },
+        {
+          "label": "New York Insurance Law, insurer appointments",
+          "href": "https://www.nysenate.gov/legislation/laws/ISC/2112",
+          "note": "Section 2112, insurer appointment, separate from the active producer license."
+        },
+        {
+          "label": "Microsoft Word Copilot, document summary and references",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document",
+          "note": "Ask questions about this document, available summaries and paragraph references under relevant settings."
+        },
+        {
+          "label": "SBA Form 1244, current form listing",
+          "href": "https://legacy.sba.gov/document/sba-form-1244-sba-504-borrower-information-form",
+          "note": "March 27, 2025 effective date for listed form. Separate from the historical sample."
+        },
+        {
+          "label": "SBA 504 program procedures",
+          "href": "https://legacy.sba.gov/document/sop-50-10-lender-development-company-loan-programs",
+          "note": "SOP 50 10 gives current lender program instructions by effective date."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "OEWS May 2025 occupations and state rows",
+      "links": [
+        {
+          "label": "BLS OEWS technical notes, Concepts",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "Credit analysts, United States, five annual percentiles",
+          "href": "https://www.onetonline.org/link/localwages/13-2041.00"
+        },
+        {
+          "label": "Insurance sales agents, United States, five annual percentiles",
+          "href": "https://www.onetonline.org/link/localwages/41-3021.00"
+        },
+        {
+          "label": "California credit analysts, annual median column",
+          "href": "https://www.onetonline.org/link/localwages/13-2041.00?st=CA"
+        },
+        {
+          "label": "California insurance sales agents, annual median column",
+          "href": "https://www.onetonline.org/link/localwages/41-3021.00?st=CA"
+        },
+        {
+          "label": "New York credit analysts, annual median column",
+          "href": "https://www.onetonline.org/link/localwages/13-2041.00?st=NY"
+        },
+        {
+          "label": "New York insurance sales agents, annual median column",
+          "href": "https://www.onetonline.org/link/localwages/41-3021.00?st=NY"
+        }
+      ]
+    }
+  ]
+}

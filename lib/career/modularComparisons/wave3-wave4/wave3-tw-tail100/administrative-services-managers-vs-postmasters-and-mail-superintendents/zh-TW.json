@@ -1,0 +1,624 @@
+{
+  "pairId": "administrative-services-managers-vs-postmasters-and-mail-superintendents",
+  "locale": "zh-TW",
+  "title": "行政服務經理 vs 郵局主管：一批辦公寄件，誰核費用，誰核郵務交班？",
+  "shortTitle": "行政服務經理 vs 郵局主管",
+  "description": "從臺灣總務採購、郵政職階和局務交件，比較行政服務經理與郵局主管的權責、聘用、薪資及試做。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "外包寄件清單送到，財務要看服務驗收，郵局下一班則想知道哪件還沒回簽。行政服務經理主要看公司內部預算、庶務、供應商及核銷；郵局主管主要管局務、人力與郵件等營運紀錄。想整合不同部門的行政服務，先看行政管理。對服務據點、人員排班和郵務證據較有興趣，再看郵政職涯及後續派任。",
+    "roleA": {
+      "badgeTitle": "行政服務經理",
+      "riasecLabel": "何倫 ECS",
+      "aliases": "查行政服務主管、行政總務、總務採購主管",
+      "keywords": "供應商、採購、驗收、預算、核銷"
+    },
+    "roleB": {
+      "badgeTitle": "郵局主管",
+      "riasecLabel": "何倫 ECS",
+      "aliases": "查責任中心局、支局管理與郵務營運",
+      "keywords": "郵件、櫃台、職階、交班、回簽"
+    },
+    "interviewBoundaryTitle": "拿一張驗收單和一張班次表核工作",
+    "interviewBoundaryQuestions": [
+      "服務費用要誰核，你能驗收哪些廠商交付？",
+      "一筆郵件未有回簽時，哪一班負責、何時可寫結案？"
+    ],
+    "riasecBoundaryNote": "何倫碼只提示可能偏好的活動。學經歷、工作條件及職務授權仍須逐一核對。"
+  },
+  "topology": {
+    "title": "一份是採購驗收，一份是郵務交班",
+    "summary": "行政依約核供應商是否交付，郵局依交班和回簽查郵件狀態。核銷和確定交接由各自受權人核。",
+    "ariaLabel": "行政服務經理與郵局主管交件對照",
+    "leftZoneTitle": "行政服務經理",
+    "leftSteps": [
+      {
+        "title": "查工單和採購",
+        "detail": "日期、服務內容、驗收及誰簽"
+      },
+      {
+        "title": "彙整可核與待補",
+        "detail": "先分完成服務、待證及可請款"
+      },
+      {
+        "title": "交行政核定",
+        "detail": "依權限請款與留原憑證"
+      }
+    ],
+    "centerZoneTitle": "交接證據",
+    "upperBridge": {
+      "title": "行政服務驗收",
+      "line1": "採購約定、廠商與缺件",
+      "line2": "在公司授權內簽核"
+    },
+    "lowerBridge": {
+      "title": "郵務班次交接",
+      "line1": "清冊、通知及回簽",
+      "line2": "依郵件營運分工"
+    },
+    "rightZoneTitle": "郵局主管",
+    "rightSteps": [
+      {
+        "title": "查班次表",
+        "detail": "郵件代號、回簽、接手人"
+      },
+      {
+        "title": "保持可追的狀態",
+        "detail": "通知與實際回簽用不同欄"
+      },
+      {
+        "title": "交郵務帶班人",
+        "detail": "依回簽登錄，下一班接續"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "從採購和班次看八種差異",
+    "summary": "辦公室和郵局都會用工單及人員名冊。兩邊受到的考核分別是服務支出、交付品質，或網點及班次營運。",
+    "roleAColumn": "行政服務經理",
+    "roleBColumn": "郵局主管",
+    "expandButtonLabel": "展開其餘 3 項",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "dimension": "平常交件",
+        "roleA": "採購表、驗收、請款核對、資產及廠商履約摘要。新服務需要分需求、核預算、跟交付及補憑證。",
+        "roleB": "交班與櫃台紀錄、郵件待處理清冊、班表和例外說明；區分責任中心局、支局及相應單位。",
+        "id": "row-1",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "先查哪一份",
+        "roleA": "確認發票、採購約定、已驗收與差異。跨部門需求先定優先及範圍，勿把業務說做完當正式簽認。",
+        "roleB": "先看案或郵件號是否對、上一班是已受理、交接或回簽。外部通知不必然等於本人已接手。",
+        "id": "row-2",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "學歷與經驗",
+        "roleA": "聖東營造主管徵才涵蓋採購、總務和資產。歐萊德行政中心主管樣本列大學、至少六年行政或綜合管理經驗，當中至少兩年高階管理經驗。",
+        "roleB": "中華郵政 115 年這次公告列專業職㈠及㈡；㈡櫃台業務為高中職以上。通用資格表的營運職另有類科與學歷要求，和當次開缺不同。主管另依實際派任。",
+        "id": "row-3",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "一線工具",
+        "roleA": "採購台帳、請款系統、固定資產名冊與驗收表；可用試算表合併案號，逐筆保留服務月份及條件。",
+        "roleB": "班次清冊、郵務追蹤與例外紀錄；同一郵件要查該班實際受理和回簽。櫃台職務另核儲匯、郵務等權責。",
+        "id": "row-4",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "如何核定",
+        "roleA": "預算、驗收、付款按內部授權，部分經理只能驗收或核呈。有人交原件，也需財務或採購依分工核定。",
+        "roleB": "公司人事制度、營業規章及派任界定個人權責。責任中心局可督導支局；不同局或職階的授權範圍不能通推。",
+        "id": "row-5",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "公司化後身分",
+        "roleA": "民間行政服務以聘約、職稱和負責範圍看職務，不用郵政的職階套用。名為行政經理仍可能只管一個廠區。",
+        "roleB": "設置條例原則由公司人事規章處理副總經理以下；改制轉調人員保留原有權益；原具資位者仍適用交通事業人員任用條例，原不具資位者另依原規定，聘用人員另處理。新進按公司規章。",
+        "id": "row-6",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "互轉要補什麼",
+        "roleA": "有郵務帶班及客訴經驗可轉總務，另補採購比價、服務水準、核銷及設備與廠商協調。",
+        "roleB": "從企業總務到郵政，先核公開招募資格、服務地區及用人制度，再熟悉櫃台、郵務與本人授權。",
+        "id": "row-7",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "實際工作代價",
+        "roleA": "請款、搬遷或辦公服務缺件會同時找你，需跨部門重新對預算。若不願即時協調修繕與支援，問實際值勤。",
+        "roleB": "窗口服務、各班交接、客戶等待與例外紀錄會疊在一起。要問據點工時、假日、輪調及可取得的帶班歷練。",
+        "id": "row-8",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "寄件完成幾筆，跟可驗收幾筆是兩件事",
+    "summary": "情境模擬。總務月底核寄件外包的服務憑證，郵局窗口要交接當班未有回簽件。",
+    "triggerLabel": "十二月三日十六時，兩冊仍待核：",
+    "triggerBody": "行政 F1 有十二件，九件附有效驗收，三件缺簽認；郵務 P1 有八件，五件有回簽，一件僅發送通知，兩件的送達與回簽狀態未知。原件及 v1 保留，v2 未核。",
+    "triggerCaveat": "代號、統計、職權均自編，無真實郵件或收件資訊。",
+    "rows": [
+      {
+        "stage": "行政分可核與待補",
+        "roleLabel": "行政服務經理",
+        "verifiedFacts": "十二筆有九筆留驗收。",
+        "openGaps": "三筆缺簽認，付款仍待處理。",
+        "actionAndApproval": "行政主管確認，再由請款承辦登錄。",
+        "tone": "roleA"
+      },
+      {
+        "stage": "郵務分通知與回簽",
+        "roleLabel": "郵局主管",
+        "verifiedFacts": "八筆有五筆回簽，一筆僅通知。",
+        "openGaps": "另兩筆狀態未知。",
+        "actionAndApproval": "由郵務帶班覆核，再由交班承辦更新。",
+        "tone": "roleB"
+      },
+      {
+        "stage": "確認版次",
+        "roleLabel": "文件承辦",
+        "verifiedFacts": "原清冊及 v1 可查。",
+        "openGaps": "新版未核定。",
+        "actionAndApproval": "只改自己受權欄與已證狀態。",
+        "tone": "roleA"
+      }
+    ],
+    "recoveryAcceptanceTitle": "誰能把待查改成完成？",
+    "recoveryAcceptanceCriteria": "行政三筆等有效簽認，郵務三筆查通知或狀態來源。各自覆核後再登錄，保留舊版、確認人及時間。",
+    "defenseLayerNote": "一張廠商帳不能當成郵件已送達，交件時寫清楚各自拿到哪份原據。"
+  },
+  "payAndCerts": {
+    "title": "行政主管與郵局主管怎麼看收入",
+    "summary": "行政工作跨許多業別，郵政另有官方甄試待遇與派任制度。各列只能在明示範圍解讀。",
+    "salaryHeading": "勞動部郵政業主管的子欄未揭露",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3 中階主管（經理）114 年 7 月平均經常性薪資新臺幣 98,774 元，113 年全年均在職者平均薪資所得 162.5 萬元；表 15 企業總管理機構及管理顧問業同列 91,648 元、133.2 萬元。表 10 郵政業中階主管不揭露。同表的銀行、郵局櫃台及郵件處理投遞，郵政子欄也未揭露，職類廣組的其他數不能改當郵局主管薪資。因此不能從已公布數字相減，求出這兩個職名的待遇差。\n\n企業行政有本薪、職等、管理加給及年度浮動。113 年全年所得與 114 年月經常性口徑各自成立。郵政 115 年簡章列甄試職階待遇，並說正式派任主管依所任職責層次給職務待遇；先查自己身分、職階、班別、地區及考核，不能把公告起薪當郵局主管薪資。\n\n比同城同級的保證年額、實際加班、調動範圍與休息安排。行政能否管預算、各據點或帶隊，郵局有無派任、責任層次與可核業務，都可回書面職責。只管文件或窗口支援按尚無主管責任估；獎金及加給是否有條件另列。",
+    "certs": [
+      {
+        "name": "企業行政服務與用人授權",
+        "officialScope": "聖東營造曾用集團採購、總務營運及資產管理職責招募行政服務部主管。不同雇主另有學經歷及帶隊條件。",
+        "workplaceBoundary": "公司採購與付款授權各自寫在組織規則。進職後須核職責及可簽事項。",
+        "verificationTips": "問你負責主驗、採購審查、費用核定哪一層。",
+        "officialLinks": [
+          {
+            "label": "聖東營造｜行政服務部主管刊登",
+            "href": "https://www.104.com.tw/jobs/apply/analysis/97l56?jobsource=job_same_b"
+          },
+          {
+            "label": "台灣就業通｜歐萊德行政中心主管",
+            "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=881590&HIRE_ID=14727935&R2=11"
+          },
+          {
+            "label": "工程會｜驗收紀錄表",
+            "href": "https://www.pcc.gov.tw/downloadFile?fpath=VXBsb2FkLzI5Ny9yZWxmaWxlLzAvNTMxOC82YmI2NWZkMy1lZDMzLTQ0MGEtYTcxMC00MTFkN2E5MzNlMTgucGRm&sname=em27.pdf#page=1",
+            "note": "看日期、案號、標的名稱及數量摘要、驗收結果及簽章。"
+          }
+        ]
+      },
+      {
+        "name": "中華郵政職階甄試、改制前後任用與派任",
+        "officialScope": "公司公布應試資格，當次職缺以簡章為準。副總經理以下原則依公司人事規章；改制前移轉人員有原權益及適用資位等特別安排。",
+        "workplaceBoundary": "錄取職階、進用與派任主管各是一個階段，主管依所任職責層次核待遇。",
+        "verificationTips": "讀本次甄試、分發進用及報到後試用；另查實際職位和核簽權。",
+        "officialLinks": [
+          {
+            "label": "中華郵政｜115 年職階甄試公告",
+            "href": "https://csr.post.gov.tw/post/index.jsp?ID=101&news_no=749"
+          },
+          {
+            "label": "中華郵政｜職階人員應試資格表",
+            "href": "https://www.post.gov.tw/post/FileCenter/post_ww2/post_docdata_att/att_content/6D212032-6BD0-4074-B5B9-2E0F75D3F55A/A2DC3E18-2D28-47DE-8576-3A3D311B3BB6.pdf#page=1"
+          },
+          {
+            "label": "中央大學職涯中心留存｜郵政正式甄試簡章",
+            "href": "https://careercenter.ncu.edu.tw/storage/files/2026-06-05T10%3A12%3A47%2B08%3A00/%E4%B8%AD%E8%8F%AF%E9%83%B5%E6%94%BF115%E5%B9%B4%E8%81%B7%E9%9A%8E%E4%BA%BA%E5%93%A1%E7%94%84%E8%A9%A6%E7%B0%A1%E7%AB%A0.pdf#page=27"
+          },
+          {
+            "label": "中華郵政股份有限公司設置條例",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0000056"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿到聘用條件後逐項比",
+    "interviewChecklistQuestions": [
+      {
+        "label": "待遇",
+        "question": "哪些固定月給及月數有書面保證？"
+      },
+      {
+        "label": "工作地點",
+        "question": "是否需跨點、輪調或例假值勤？"
+      },
+      {
+        "label": "授權",
+        "question": "主管可核驗收或交接，還是僅主持追查？"
+      },
+      {
+        "label": "工時",
+        "question": "請款尖峰及班次延長如何計？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "想盯供應商，還是想接營運班次？",
+    "summary": "看同一件寄件的兩份紙，找出持有哪個資訊的人才能做下一步。",
+    "skillsHeading": "技能｜想負責的成果",
+    "conditionsHeading": "條件｜想維持的安排",
+    "skillsOptions": [
+      {
+        "id": "item-1",
+        "track": "roleA",
+        "label": "可追回採購及驗收",
+        "summary": "從服務單據找到契約、日期及核准。",
+        "interviewQuestions": [
+          "什麼事情須再回採購？"
+        ]
+      },
+      {
+        "id": "item-2",
+        "track": "roleA",
+        "label": "能把差異說清楚",
+        "summary": "列缺件、下一手及到期。",
+        "interviewQuestions": [
+          "可核付到哪個層級？"
+        ]
+      },
+      {
+        "id": "item-3",
+        "track": "roleB",
+        "label": "能維護郵務交接",
+        "summary": "有通知、回簽、未知逐筆分開。",
+        "interviewQuestions": [
+          "寄件人能看到哪個狀態？"
+        ]
+      },
+      {
+        "id": "item-4",
+        "track": "roleB",
+        "label": "能帶班查原件",
+        "summary": "接手者清楚何時能結案。",
+        "interviewQuestions": [
+          "交班如何追到責任班次？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "item-1",
+        "track": "roleA",
+        "label": "能接受跨部門催件",
+        "summary": "多據點行政服務多種時程，須追擔當人。",
+        "interviewQuestions": [
+          "臨時狀況是否需值勤？"
+        ]
+      },
+      {
+        "id": "item-2",
+        "track": "roleB",
+        "label": "能照規定接班",
+        "summary": "高峰期間顧客與交件同時發生。",
+        "interviewQuestions": [
+          "排班及替班怎麼安排？"
+        ]
+      },
+      {
+        "id": "item-3",
+        "track": "roleB",
+        "label": "能等權責人核",
+        "summary": "先留下原件與時點，壓力大仍不改錯狀態。",
+        "interviewQuestions": [
+          "不能當場結案要交誰？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "服務費用要誰核，你能驗收哪些廠商交付？",
+      "一筆郵件未有回簽時，哪一班負責、何時可寫結案？"
+    ],
+    "crossTrackNote": "也可看綜合行政、郵務內勤或網點營運。篩職缺時同時核工作範圍、派任責任與交通。",
+    "offlinePrintHint": "紙上各選一項技能和條件，拿實際職缺確認。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜九筆驗收完備、五筆郵件回簽",
+    "summary": "任選一軌。工程會驗收表供日期、案號、標的、結果及簽章參考。中華郵政營業規章的指定掛號回執條款提供收妥憑據例。題內冊別、分母、必須回簽的條件與權責全為自編。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開工作材料：",
+    "publicLinks": [
+      {
+        "label": "工程會｜驗收紀錄表",
+        "href": "https://www.pcc.gov.tw/downloadFile?fpath=VXBsb2FkLzI5Ny9yZWxmaWxlLzAvNTMxOC82YmI2NWZkMy1lZDMzLTQ0MGEtYTcxMC00MTFkN2E5MzNlMTgucGRm&sname=em27.pdf#page=1",
+        "note": "看日期、案號、標的名稱及數量摘要、驗收結果及簽章。"
+      },
+      {
+        "label": "中華郵政｜郵務營業規章第 140 條",
+        "href": "https://www.post.gov.tw/post/internet/Law/index.jsp?ID=1701&ch_class_id=27&law_ch_no=32&law_id=15",
+        "note": "符合條件的掛號加附回執可作收妥憑據。題面得知通知、送達及回簽各為獨立欄，僅為自編案例。"
+      }
+    ],
+    "factSummaryHeading": "離線資料：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：十二月三日十六時，F1 十二筆，九筆有效驗收、三筆缺簽認；P1 八筆中五回簽、一僅發送通知、兩筆送達與回簽狀態未知。原件及 v1 留，v2 未核。"
+      },
+      {
+        "text": "A 軌卡：以十二筆為分母，算有效驗收比例；三筆待核簽認，交行政主管，請款承辦按核定更新。"
+      },
+      {
+        "text": "B 軌卡：自編 P1 八筆的內部交班都要求回簽。用八為分母，算回簽比例。通知列未回簽，兩筆送達與回簽未知待查。郵務帶班核、交班承辦更新。"
+      }
+    ],
+    "taskA": {
+      "title": "A軌｜驗收差異便條",
+      "instruction": "列時間、F1、P1 與各狀態、原件和新版。算驗收比例，標缺件做法及核／更新人。"
+    },
+    "taskB": {
+      "title": "B軌｜郵務交接摘要",
+      "instruction": "列時間、F1、P1 與各狀態、原件和新版。算回簽比例，區分另三筆及核／更新人。"
+    },
+    "rubricTitle": "展開評分與雙軌樣答",
+    "rubricHeading": "各軌四個核對點",
+    "rubricPassRule": "所選軌道同時符合共用兩點及該軌兩點即可。",
+    "rubricItems": [
+      "共用：十二月三日十六時；F1 十二中九驗收三缺簽，P1 八中五回簽、一僅發送通知、兩筆送達與回簽未知。",
+      "共用：原件及 v1 保留，v2 未核。",
+      "A軌：9÷12＝75%，三筆待核簽認。",
+      "A軌：行政主管覆核，請款承辦依核准更新。",
+      "B軌：5÷8＝62.5%；僅通知待回簽、兩未知另查。",
+      "B軌：郵務帶班核，交班承辦更新。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "十二月三日十六時，F1 十二筆九筆有效驗收、三欠簽認；P1 八筆五回簽、一僅發送通知、兩筆送達與回簽未知。留原件及 v1，v2 未核。F1 驗收 9÷12＝75%，三筆待核簽認，行政主管核准後，再由請款承辦登錄。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "十二月三日十六時，F1 十二中九有效驗收、三缺簽；P1 八中五回簽、一僅發送通知、兩筆送達與回簽狀態未知。留原件與 v1，v2 未核。回簽 5÷8＝62.5%；一筆通知仍未回簽、兩筆未知另查。郵務帶班確認，交班承辦按確認更新。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週做行政採購或郵務交班作品",
+    "summary": "公開驗收表、郵政簡章與自編工作單可配合，無須登入或接觸真實郵件。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "行政服務經理",
+        "badge": "行政服務經理",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交行政驗收草表。讀工程會驗收紀錄 PDF 首頁，離線用日期、案號、結果、簽章先寫三筆。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交供應商計費核對。對兩張自編規格與交付表做一筆缺簽、一筆具證，記可核和待查。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交同區費用估算。用固定月額、服務月數、變動費用和交通欄，說明哪欄能核銷。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交清冊及一頁差異報告。讓同伴依品項查原件及受權核准者，核後寫更新時間。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "郵局主管",
+        "badge": "郵局主管",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交職階與派任小卡。簡章待遇及用人段落可查，紙上列職階、分發進用、報到後試用、主管派任四欄。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交一份班次證據登錄表。讀郵務營業規章第 140 條關於指定掛號回執。用五筆自編資料分列寄件通知、送達與回執日期，由同伴找到不同的原據，不用真實收件資料。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交跨班補件小結。以營業規章的收妥憑據為例，另造兩班七筆，區分有回執、只見通知及送達狀態待查。請另一人指出哪一筆應留待下一班。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交例外週報。請同伴找一筆已回簽與一筆未回簽的原據，能看出下一班做什麼及誰能核。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "把選擇落到下一步",
+    "summary": "拿一件行政服務、一件郵務交班，選合適的職缺與工作環境。",
+    "cards": [
+      {
+        "id": "compare",
+        "href": "/zh-TW/career/compare",
+        "meta": "換職業",
+        "badge": "比較兩職",
+        "tone": "roleA",
+        "title": "比較企業或郵政角色",
+        "description": "可換總務主管、採購或郵務營運一起比。",
+        "purposeHint": "可換總務主管、採購或郵務營運一起比。",
+        "ctaLabel": "前往職業對比"
+      },
+      {
+        "id": "worksheet",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet",
+        "meta": "留證據",
+        "badge": "探索工作表",
+        "tone": "neutral",
+        "title": "留下工時與責任分工",
+        "description": "記契約簽認、回簽及值勤時段。",
+        "purposeHint": "記契約簽認、回簽及值勤時段。",
+        "ctaLabel": "填探索工作表"
+      },
+      {
+        "id": "holland",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "meta": "看興趣",
+        "badge": "何倫 60 題",
+        "tone": "accent",
+        "title": "看喜歡哪一種協作",
+        "description": "用何倫 60 題整理服務、秩序與帶隊活動偏好。",
+        "purposeHint": "用何倫 60 題整理服務、秩序與帶隊活動偏好。",
+        "ctaLabel": "開始何倫 60 題"
+      },
+      {
+        "id": "career94",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "meta": "看條件",
+        "badge": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對據點與調動",
+        "description": "用職業測試看看場域、班次及跨機構協作。",
+        "purposeHint": "用職業測試看看場域、班次及跨機構協作。",
+        "ctaLabel": "前往職業測試"
+      }
+    ],
+    "profileLinksLabel": "分別查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "行政服務經理",
+        "href": "/zh-TW/career/jobs/administrative-services-managers"
+      },
+      {
+        "label": "郵局主管",
+        "href": "/zh-TW/career/jobs/postmasters-and-mail-superintendents"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "要做辦公後勤或經營一個郵局？",
+      "answer": "偏好合約、預算及總務服務先看企業行政。想接班、帶窗口、看規定下的郵務營運，先讀郵局職涯與內部分工。"
+    },
+    {
+      "id": "entry",
+      "question": "郵局職階考上就會分發做主管嗎？",
+      "answer": "錄取後依缺額分批分發進用，自報到日起試用六個月。主管須另經實際派任，待遇按職務責任；改制前移轉人員另按其適用規定。"
+    },
+    {
+      "id": "authority",
+      "question": "行政收了一張寄件通知，能幫郵局結案嗎？",
+      "answer": "可依手頭資料核對公司的外包驗收。郵局回簽、營運及正式結案要由受權人讀證據，通知只能標相應狀態。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "行政和郵局主管的收入如何比較？",
+      "answer": "私人行政主管多談固定月薪與績效，郵政另看職階、派任與主管加給。固浮金額按書面聘用；先核帶隊、預算及正式派任是否計入職級或調薪，如果工作只追單或櫃台補位，確認能否參與預算、驗收或局務覆核。同城同級列保證年額、責任加給、加班、輪調與交通成本。"
+    },
+    {
+      "id": "workday",
+      "question": "郵局主管跟總務都要每天處理櫃台嗎？",
+      "answer": "行政多按企業分工看後勤、採購或資產；郵局要看局務、窗口與班表。問該據點人員配置及代理分工。"
+    },
+    {
+      "id": "transition",
+      "question": "做過郵局窗口，轉企業行政要準備什麼？",
+      "answer": "把查狀態、解決差異及交接能力留下，去掉個資；再做一份採購驗收與款件核對作品。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年對帳工具能直接核付或結案嗎？",
+      "answer": "Power Query 可按案號合表，試算表可計缺欄。驗收有效、郵務回簽、核款及改版都須由受權人查原據。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "職類別薪資調查",
+      "links": [
+        {
+          "label": "勞動部發布及調查定義",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "表 3｜中階主管",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "表 15｜企業總管理機構及管理顧問業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=137"
+        },
+        {
+          "label": "表 10｜郵政業中階主管未揭露",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=112"
+        },
+        {
+          "label": "表 10｜郵政業櫃台及投遞",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=113"
+        }
+      ]
+    },
+    {
+      "id": "job",
+      "title": "行政及郵局用人",
+      "links": [
+        {
+          "label": "聖東營造｜行政服務部主管刊登",
+          "href": "https://www.104.com.tw/jobs/apply/analysis/97l56?jobsource=job_same_b"
+        },
+        {
+          "label": "台灣就業通｜歐萊德行政中心主管",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=881590&HIRE_ID=14727935&R2=11"
+        },
+        {
+          "label": "中華郵政｜公司組織與責任中心局",
+          "href": "https://www.post.gov.tw/post/internet/Group/index.jsp?ID=1610604598373"
+        },
+        {
+          "label": "中華郵政｜115 年職階甄試公告",
+          "href": "https://csr.post.gov.tw/post/index.jsp?ID=101&news_no=749"
+        },
+        {
+          "label": "中華郵政｜職階人員應試資格表",
+          "href": "https://www.post.gov.tw/post/FileCenter/post_ww2/post_docdata_att/att_content/6D212032-6BD0-4074-B5B9-2E0F75D3F55A/A2DC3E18-2D28-47DE-8576-3A3D311B3BB6.pdf#page=1"
+        },
+        {
+          "label": "中央大學職涯中心留存｜郵政正式甄試簡章",
+          "href": "https://careercenter.ncu.edu.tw/storage/files/2026-06-05T10%3A12%3A47%2B08%3A00/%E4%B8%AD%E8%8F%AF%E9%83%B5%E6%94%BF115%E5%B9%B4%E8%81%B7%E9%9A%8E%E4%BA%BA%E5%93%A1%E7%94%84%E8%A9%A6%E7%B0%A1%E7%AB%A0.pdf#page=27"
+        }
+      ]
+    },
+    {
+      "id": "law",
+      "title": "制度、書面交接與工具",
+      "links": [
+        {
+          "label": "中華郵政股份有限公司設置條例",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0000056",
+          "note": "第 10–12 條，新進、改制轉調與特別規定。"
+        },
+        {
+          "label": "工程會｜驗收紀錄表",
+          "href": "https://www.pcc.gov.tw/downloadFile?fpath=VXBsb2FkLzI5Ny9yZWxmaWxlLzAvNTMxOC82YmI2NWZkMy1lZDMzLTQ0MGEtYTcxMC00MTFkN2E5MzNlMTgucGRm&sname=em27.pdf#page=1",
+          "note": "看日期、案號、標的名稱及數量摘要、驗收結果及簽章。"
+        },
+        {
+          "label": "Microsoft｜Power Query 合併查詢",
+          "href": "https://learn.microsoft.com/zh-tw/power-query/merge-queries-overview"
+        },
+        {
+          "label": "中華郵政｜郵務營業規章第 140 條",
+          "href": "https://www.post.gov.tw/post/internet/Law/index.jsp?ID=1701&ch_class_id=27&law_ch_no=32&law_id=15",
+          "note": "符合條件的掛號加附回執可作收妥憑據。題面得知通知、送達及回簽各為獨立欄，僅為自編案例。"
+        }
+      ]
+    }
+  ]
+}

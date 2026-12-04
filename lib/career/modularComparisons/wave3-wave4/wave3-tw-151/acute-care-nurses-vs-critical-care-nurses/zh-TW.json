@@ -1,0 +1,579 @@
+{
+  "pairId": "acute-care-nurses-vs-critical-care-nurses",
+  "locale": "zh-TW",
+  "title": "急性照護護理師 vs 加護病房護理師：接多床住院照護，還是盯緊重症變化？",
+  "description": "想選一般急性病房還是加護病房？比較臺灣病房護理師的照護、轉床交班、輪班、重症帶訓與計薪，附可離線重做的五分鐘試做。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "一位剛離開加護病房的病人到了新床。送出端剛整理完密集監測的變化，接收端要在同一班把這位病人的照護接上，還有其他床的住院待辦。你若喜歡邊巡房邊安排入院、檢查、衛教和出院，先看一般急性病房；喜歡對照生理監視器與床邊狀態、追查介入前後的反應，可看加護病房。急性照護的廣義涵蓋加護，本頁用兩種住院環境來比較同屬護理工作的選擇。",
+    "roleA": {
+      "badgeTitle": "急性照護護理師",
+      "riasecLabel": "何倫 SIR",
+      "aliases": "一般病房護理師、內科病房護理師、外科病房護理師。",
+      "keywords": "入院評估、出院照護指導、轉入接班、跨床排程"
+    },
+    "roleB": {
+      "badgeTitle": "加護病房護理師",
+      "riasecLabel": "何倫 SIC",
+      "aliases": "加護護理師、重症加護病房護理師、ICU 護理師。內外科、兒科、新生兒分單位找。",
+      "keywords": "密集監測、呼吸器、處置與反應、轉出摘要"
+    },
+    "interviewBoundaryTitle": "確認職缺寫的病房是哪一種",
+    "interviewBoundaryQuestions": [
+      "一般病房新人的第一個完整班，要怎麼安排一位新入院與一位待出院病人的照護？何時請前輩協助？",
+      "加護病房新人怎麼證明能把生理趨勢、照護及醫療團隊資訊交接清楚？何時可獨立接病人？"
+    ],
+    "riasecBoundaryNote": "何倫碼只用來辨認工作興趣。可以同時喜歡助人和追查生理變化，輪班、責任與資格仍須另外核對。"
+  },
+  "topology": {
+    "title": "跨一次轉床，兩個病房各交一份成果",
+    "summary": "同一段住院歷程會經過不同照護密度。加護端追一段病況和處置的時間軸，一般病房接手後把待辦拆進班表和出院準備。在其他情況下，病人也可能由團隊評估轉向呼吸照護，工作責任隨接收單位改變。",
+    "ariaLabel": "加護團隊準備轉出摘要，跨單位交班，一般病房核對並接續照護。",
+    "leftZoneTitle": "一般急性病房｜安排接收與後續",
+    "leftSteps": [
+      {
+        "title": "先接到轉入通知",
+        "detail": "確認院內分工及接收資訊，準備病室並對接轉出端。"
+      },
+      {
+        "title": "接到人也接到紀錄",
+        "detail": "核對到床病況、帶來的資訊及待查事項，澄清不一致的記錄。"
+      },
+      {
+        "title": "把後續放進本班",
+        "detail": "把待辦排入當班安排，核實交班和次日處理人，延續既有照護。"
+      }
+    ],
+    "centerZoneTitle": "有醫師決定的轉床與雙向交班",
+    "upperBridge": {
+      "title": "加護端交資料",
+      "line1": "轉出摘要、最後監測和目前待辦。",
+      "line2": "轉入端核對最新版本。"
+    },
+    "lowerBridge": {
+      "title": "病房端回覆",
+      "line1": "確認接手與追蹤責任。",
+      "line2": "有疑義先向原單位核對。"
+    },
+    "rightZoneTitle": "加護病房｜從密集監測整理出脈絡",
+    "rightSteps": [
+      {
+        "title": "追一段病況變化",
+        "detail": "看時間、監測來源與實際反應，分清介入前後。"
+      },
+      {
+        "title": "整理可隨病人帶走的資訊",
+        "detail": "保存轉出摘要、當班處置及後續未完事項，標出最新來源。"
+      },
+      {
+        "title": "依分工交班與轉送",
+        "detail": "醫師作醫療決定，受指派的護理師把關鍵資訊交給接收端。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "職缺都寫護理師，差在哪裡？",
+    "summary": "兩邊都有床邊照護和護理紀錄。比較時把照護密度、多床的排程，以及升級或轉床時怎麼交班，放在同一張表。",
+    "roleAColumn": "急性照護護理師",
+    "roleBColumn": "加護病房護理師",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "work-product",
+        "dimension": "本班交付",
+        "roleA": "入院評估、護理計畫、電子紀錄與交班。內科可同時有新住院和候檢，外科可遇到術後返房與準備出院，當班要把不同人的待辦各自交到下一手。",
+        "roleB": "重症病人評估、密集監測資料、處置與反應的紀錄。準備轉出時，把時間點、轉床原因、病況和待接手的事項整理成轉出摘要。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "雇主與病房類型",
+        "roleA": "醫學中心與分院、區域及地區院所，可依綜合病房或內外科專科查職缺。想做術後照護就看手術類別和接收來源，想練出院衛教就看單位實際分工。",
+        "roleB": "查內科、外科、兒童或新生兒加護等明確單位。內外科或重大術後照護會牽涉不同病人與團隊，呼吸照護病房有自己的轉銜責任。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具與材料",
+        "roleA": "護理資訊系統用來調閱入院評估、生命徵象、用藥與檢查待辦，寫入每日評估、護理計畫和轉床紀錄。有未回的資料就寫查核窗口，別讓待辦只留在口頭。",
+        "roleB": "生理監視器、呼吸器、點滴幫浦與護理資訊系統可在同一床出現。紀錄要留下設備資料與床邊狀況的時間差，用 SBAR 或院內交班格式說清轉出時仍待跟進什麼。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "病房床邊與護理站來回，照護、移位、交班和家屬溝通可能在同一時段重疊。若討厭多工被打斷，面試可問實際多床安排、協助移位及緊急支援方式。",
+        "roleB": "同時承受監視器提示音、密集床邊紀錄與病情轉折的情緒負擔。病危家屬的疑問要交回團隊分工，不能靠獨自扛住。兩種病房都要算夜班與下班後恢復時間。",
+        "defaultVisible": true
+      },
+      {
+        "id": "responsibility",
+        "dimension": "分工與決策",
+        "roleA": "護理師接收、評估與據實記錄，將已授權的醫囑落入照護。在轉入問題需要醫療改判時，提出疑點給醫師或依院內路徑通報。",
+        "roleB": "護理師追密集監測、按醫師指示執行醫療輔助，危急時依法聯絡醫師。轉往何種照護層級由醫療團隊評估，護理師負責交接與院內受指派的轉送。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "養成與聘用條件",
+        "roleA": "以護理師證書、執業登記和院內帶訓開始。新人訓練可看入院評估、衛教和接班能否在前輩複核下完整做過。",
+        "roleB": "也先取得護理師證書並執登。公開徵才有接受應屆報名，也有偏好相關科別臨床經驗。比較帶訓、能力查核與超出新人權限時誰接手。",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "後續職務路徑",
+        "roleA": "可能從住院一般內外科轉向手術後照護、出院準備、臨床導師或主管分工。先看可否累積完整病例照護與帶訓所需證據。",
+        "roleB": "想往重症專長，先核院內急重症訓練和學會認證。專科護理師另有法定訓練甄審。若更喜歡長期呼吸照護和轉銜，另看接收層級的工作。",
+        "defaultVisible": false
+      },
+      {
+        "id": "cash-and-time",
+        "dimension": "班表與計薪",
+        "roleA": "把白、小夜、大夜實際起訖畫出來，另問補班、晚交班和需要臨時支援其他病房的情況。",
+        "roleB": "重症職缺可見另列單位特殊津貼，須看適用條件、訓練期是否起算及調到別單位是否保留。夜班和加班仍分開核。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "模擬轉床｜一張摘要裡的待辦怎麼接？",
+    "summary": "重大手術後的病人由加護病房轉至一般外科病房。醫師已在這個情境內做出轉出決定，兩端正在核轉出摘要。單據寫有待追檢驗，系統另一頁卻顯示尚無結果，這時就需要指名誰接手、去哪查。",
+    "triggerLabel": "轉床資訊：",
+    "triggerBody": "轉出摘要註記待追一件檢驗，交班時還讀不到結果。接收端已確認床位。兩端要核的是交接資料和原醫囑的進度。",
+    "triggerCaveat": "本段是模擬院內分工。是否符合轉床和後續醫療處置由照護團隊依實際病況決定；紙面案件只驗證資訊是否交到人。",
+    "rows": [
+      {
+        "stage": "加護端送出",
+        "roleLabel": "加護病房護理師",
+        "tone": "roleB",
+        "verifiedFacts": "轉出原因、目前病況與最後的觀察時點均有來源。",
+        "openGaps": "檢驗結果還未顯示，無法從摘要判定報告內容。",
+        "actionAndApproval": "由醫師決定轉出。加護端依院內權責整理轉出摘要、說出結果待追，交接收端複誦待辦與來源。"
+      },
+      {
+        "stage": "一般病房接收",
+        "roleLabel": "急性照護護理師",
+        "tone": "roleA",
+        "verifiedFacts": "已收到摘要和待追檢驗，床位也已在情境內確認。",
+        "openGaps": "到床情況與摘要是否一致、檢驗結果何時回覆，都需另核。",
+        "actionAndApproval": "接收護理師依分工完成到床核對。把檢驗待追列入本班或接班，查到結果由團隊依院內路徑回報。"
+      },
+      {
+        "stage": "差異回報",
+        "roleLabel": "兩端護理師與醫師",
+        "tone": "roleA",
+        "verifiedFacts": "待辦已能定位到同一筆檢驗及資料處。",
+        "openGaps": "凡牽涉醫療處置的改變仍待團隊判斷。",
+        "actionAndApproval": "如接收端發現文書版本不同，回查來源並通知原單位。需更改醫療安排時由醫師按分工決定，護理端留修訂紀錄。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "轉床交接的完成條件",
+    "recoveryAcceptanceCriteria": "接收者確認到床並核對原資料，說得出哪件檢驗未完成、原件在哪、責任落在哪一班或哪一位。待追結果沒有被轉述成已完成；若發現差異，回報對象及更正來源可追。",
+    "defenseLayerNote": "SBAR 讓兩端用同一個順序說清情況、背景、評估與建議。固定欄位能降低資訊漏接的機會，接收者還需要核對病人與原始資料。"
+  },
+  "payAndCerts": {
+    "title": "薪資與證照｜同一職類，聘用條件才分病房",
+    "summary": "兩種病房都用護理師法定資格。重症可能增加院內能力查核與專業認證，收入仍由本薪、津貼、實際班別與書面約定組成。",
+    "salaryHeading": "勞動部兩張表沒有兩套病房薪資",
+    "salaryBody": "勞動部 114 年職類別薪資調查的全體工業及服務業表，護理人員 114 年 7 月經常性薪資為新臺幣 53,166 元、113 年全年薪資所得 77.5 萬元。縮到醫療保健及社會工作服務業，同一職類是 53,265 元與 77.6 萬元。對應欄位同市場、同期、同單位，7 月月薪和前一年度全年薪資分屬不同資料期和在職條件。兩張表都沒有把一般急性病房和加護病房拆成兩套數；不能把全體與行業數相減推成 ICU 薪差，也不宜以月欄乘十二重算年欄。\n\n病房端先拆本薪、固定津貼、夜班費、加班和浮動醫勤獎助。加護職缺若另有特殊單位津貼，查是否要完成帶訓、符合班別或實際服務才領；提早報到或留任獎勵也有期間和資格。衛福部夜班直接獎勵另列，不替代院方原應核予的班費與薪資。\n\n同城同級的兩份聘用條件，先算全年保證款，將年終或考核獎金按書面保證與浮動規則拆分，再做白班比例較高和輪較多夜班兩版試算。地點、假日、待命、交班延長及必要訓練都用同一套實際工時與通勤估算；跨院比較時加上試用、聘期和住宿交通，才能看多出來的錢對應哪種安排。",
+    "certs": [
+      {
+        "name": "護理師證書與執業執照",
+        "officialScope": "國家考試及格並領有護理師證書，向執業所在地主管機關申請登記，領執業執照，並按規加入當地公會。",
+        "workplaceBoundary": "一般病房和加護病房都涉及護理評估、照護和紀錄。醫療輔助由醫師指示，醫院另核入職與獨立照護能力。",
+        "verificationTips": "讀徵才公告的科系、證書、經歷及帶訓；與院方辦理實際執業地點和資格文件。",
+        "officialLinks": [
+          {
+            "label": "護理人員法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020166"
+          }
+        ]
+      },
+      {
+        "name": "基礎急重症護理師證書",
+        "officialScope": "由中華民國急重症護理學會認證，依現行辦法須核護理師證書、會籍、課程與實習或經驗、救命術等合規證書和急診加護護理師能力鑑定考試（BCCRN）及格證明。",
+        "workplaceBoundary": "可證明特定急重症訓練與知能。院所可以有自己的任用與能力要求，執登和單位授權仍各自辦理。",
+        "verificationTips": "對照學會 BCCRN 招考與證書申請兩頁，問目標單位何時認列或配合訓練。",
+        "officialLinks": [
+          {
+            "label": "急重症護理學會基礎急重症護理師證書",
+            "href": "https://taccn.org.tw/license"
+          },
+          {
+            "label": "急重症護理學會 BCCRN",
+            "href": "https://www.taccn.org.tw/about/2"
+          }
+        ]
+      },
+      {
+        "name": "專科護理師證書",
+        "officialScope": "已具護理師證書者完成專科訓練並經甄審合格，依法申領。",
+        "workplaceBoundary": "加護護理師描述工作單位，專科護理師有法定訓練甄審和醫師監督下的業務。",
+        "verificationTips": "若職缺寫專科護理師或受訓職，核證書、實際分科及監督責任。",
+        "officialLinks": [
+          {
+            "label": "護理人員法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020166"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "聘用條件核對",
+    "interviewChecklistQuestions": [
+      {
+        "label": "津貼起算",
+        "question": "特殊單位津貼以到職、結訓或開始獨立接床起算？"
+      },
+      {
+        "label": "班表",
+        "question": "帶訓期白班和結訓後輪班各採哪套計薪？"
+      },
+      {
+        "label": "訓練與續留",
+        "question": "課程費用、受訓工時和調單位後津貼是否有書面條件？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "技能和工作條件，哪一欄先卡住你？",
+    "summary": "先用技能欄找一項想練的事，再挑一條現實班表或環境條件核實。兩欄各自判讀。",
+    "skillsHeading": "技能｜想累積的成果",
+    "skillsOptions": [
+      {
+        "id": "many-beds",
+        "track": "roleA",
+        "label": "把多床待辦排進同一班",
+        "summary": "三床分別要接收入院、核檢查時間與準備出院指導時，能留下明確的追蹤人。",
+        "interviewQuestions": [
+          "新人如何交待檢查與出院準備的交錯時段？"
+        ]
+      },
+      {
+        "id": "education",
+        "track": "roleA",
+        "label": "驗證衛教是否真的被接收",
+        "summary": "把院內已確認的照護重點整理成病人聽得懂的說法，並追能否複述。",
+        "interviewQuestions": [
+          "病房如何複核衛教的實際完成與紀錄？"
+        ]
+      },
+      {
+        "id": "trend",
+        "track": "roleB",
+        "label": "對上病況、監測和處置時間",
+        "summary": "逐筆標資料出處，讓接手者理解處置前後紀錄代表的狀態。",
+        "interviewQuestions": [
+          "重症帶訓怎麼練習辨認設備讀值與床邊狀態不一致？"
+        ]
+      },
+      {
+        "id": "transfer",
+        "track": "roleB",
+        "label": "寫出明確的轉出摘要",
+        "summary": "整理目前情況、接收端須知道的風險及仍待完成的事項。",
+        "interviewQuestions": [
+          "加護轉出時哪一欄一旦沒寫清楚，會請轉出端回查？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜生活能不能配合",
+    "conditionsOptions": [
+      {
+        "id": "same-shift",
+        "label": "班別與恢復時間可承受",
+        "summary": "把夜班、晚交班和通勤放進自己的實際睡眠安排。",
+        "interviewQuestions": [
+          "有連續大夜、臨時換班或假日支援時怎麼排？"
+        ]
+      },
+      {
+        "id": "interruption",
+        "track": "roleA",
+        "label": "能在多床待辦間反覆切換",
+        "summary": "用一個班的安排來看多次打斷、站走、回病房後補記與移位支援。",
+        "interviewQuestions": [
+          "哪時有病房服務員或同仁一起接待辦？"
+        ]
+      },
+      {
+        "id": "humid",
+        "track": "roleB",
+        "label": "能負擔密集監測和重症情境",
+        "summary": "在同一床持續核對狀態可能給你專注感，也可能消耗你處理不確定性的精力。",
+        "interviewQuestions": [
+          "病人危急、家屬反覆問消息時，如何找臨床和情緒支援？"
+        ]
+      },
+      {
+        "id": "mentor",
+        "label": "帶訓時間和收入可預期",
+        "summary": "新手是否先固定時段與導師同班，會影響能不能補齊訓練。",
+        "interviewQuestions": [
+          "帶訓有交接或考核安排嗎？不合適如何轉調？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "新人在獨立接病人前要交出哪份訓練證據？",
+      "實際班表與目前自覺可承受的差異是什麼？"
+    ],
+    "crossTrackNote": "對資訊密集和多工都能接受時，先問兩個單位的帶訓及支援。決定也可以從你最不能接受的班別、照護節奏或恢復時間開始。",
+    "offlinePrintHint": "圈一個想累積的技能和一條必須確認的工作條件。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜接一份加護轉出摘要",
+    "summary": "任選一軌，用共用紙面卡寫三行。只檢查交接資料的版次、來源與責任。這是模擬摘要，沒有真實病歷、設備操作或臨床判斷。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "臺中榮總｜轉出摘要與 SBAR",
+        "href": "https://www.vghtc.gov.tw/UploadFiles/WebFiles/WebPagesFiles/Files/f090932a-32df-42d7-8102-62b8a54014b0/112%E5%B9%B47%E6%9C%88%E7%97%85%E6%AD%B7%E6%9B%B8%E5%AF%AB%E8%A6%8F%E7%AF%84.pdf#page=21"
+      },
+      {
+        "label": "臺北榮總｜交班與疑義澄清",
+        "href": "https://wd.vghtpe.gov.tw/manage/upload/cabfile/f_20220712211113404.pdf#page=1"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "官方材料摘要。轉出摘要含轉床時間、原因、接收單位、病況與特殊事項；接收端如有疑義應澄清。\n\n模擬單一病人的轉床材料：十一點的第一版摘要，接收單位尚未確認、檢驗甲待追。十一點二十分第二版寫一般外科病房已確認、檢驗甲仍待追。第二版是加護端出具的最新摘要；檢驗系統尚無結果。\n\n情境內由醫師決定轉床。加護端確認送出版本並交班，一般病房護理師確認收到並接續追蹤。沒有任何資料要求新增或修改醫囑。",
+    "taskA": {
+      "title": "一般病房軌｜寫接收便條",
+      "instruction": "先列兩版時間、接收單位與待追內容。再說明要用哪一版、哪個結果未知。最後寫由誰追蹤、去哪查與怎麼留在下一班的待辦。"
+    },
+    "taskB": {
+      "title": "加護病房軌｜寫轉出便條",
+      "instruction": "先列兩版時間、接收單位與待追內容。再說明要用哪一版、哪個結果未知。最後寫醫師與轉出護理師各負責什麼，請接收端複誦一件關鍵待辦。"
+    },
+    "rubricTitle": "展開核對點與樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，共用點加所選軌的核對點，每軌四個核對點都能在便條上找到。",
+    "rubricItems": [
+      "共用：兩版的時間、接收單位狀態與檢驗甲都寫對。",
+      "共用：採第二版，檢驗甲仍待追，沒有擅自判讀結果。",
+      "A軌：指名一般病房護理師從檢驗系統追檢驗甲。",
+      "A軌：說明檢驗甲如何保留在接班待辦。",
+      "B軌：醫師決定轉床，加護護理師核送出版本並交班。",
+      "B軌：請一般病房端複誦檢驗甲待追。"
+    ],
+    "sampleAnswerALabel": "一般病房軌樣答：",
+    "sampleAnswerA": "十一點第一版接收單位未確認，十一點二十分第二版已確認一般外科病房，兩版檢驗甲都待追。採第二版，系統未見檢驗甲結果。由一般病房護理師從檢驗系統追檢驗甲，把原件位置、追蹤人與待追狀態留在下一班的交接便條。",
+    "sampleAnswerBLabel": "加護病房軌樣答：",
+    "sampleAnswerB": "十一點第一版接收單位未確認，十一點二十分第二版確認一般外科病房，兩版檢驗甲均待追。採第二版，檢驗甲尚無結果。醫師決定轉床，由加護護理師確認送出第二版並交班，請一般病房端複誦檢驗甲仍待追，並確認已收到第二版。"
+  },
+  "tools": {
+    "title": "把這次比較帶到下一步",
+    "summary": "圈一項最在意的內容，再選一個工具。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "先找願意反覆做的活動",
+        "description": "用六個興趣向度整理照護協作、研究或實作等活動偏好。",
+        "purposeHint": "方向還沒定。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對偏好的工作條件",
+        "description": "整理你對工作活動、工作方式與環境的偏好，再回來比兩種病房。",
+        "purposeHint": "正在比較工作環境。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "再比一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換成手上兩個職業",
+        "description": "把同時考慮的職業放進同一頁，查需要補的條件與技能。",
+        "purposeHint": "已有兩個候選。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "留紀錄",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "記一個下一步求職行動",
+        "description": "把理想班表、想問的帶訓證據和一個要比較的職缺寫下來。",
+        "purposeHint": "已有方向要推進。",
+        "ctaLabel": "打開工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "急性照護護理師職業檔案",
+        "href": "/zh-TW/career/jobs/acute-care-nurses"
+      },
+      {
+        "label": "加護病房護理師職業檔案",
+        "href": "/zh-TW/career/jobs/critical-care-nurses"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "first-job",
+      "question": "護理系應屆能直接應徵加護病房嗎？",
+      "answer": "可以查接受應屆報名的加護職缺，資格和帶訓要逐院核。公開徵才一邊有接受應屆的樣本，另一邊有偏好同科臨床經驗的樣本。若還在決定，挑兩個單位問帶訓是否固定前輩、多久核一項技能、出現不確定時誰支援，再和一般病房職缺比較。"
+    },
+    {
+      "id": "lighter-shift",
+      "question": "加護病房照顧的床數少，工作就比較輕嗎？",
+      "answer": "單看床數分不出工作輕重。一般病房的一個班可能有入院、檢查、出院與家屬溝通疊在一起；加護端需要追同一病例的病況、設備和處置前後反應，一次警報還要核實床邊狀態。看實際分床、支援人力、病人病況與工作節奏，才知道你較能承受哪一種負荷。"
+    },
+    {
+      "id": "certificate",
+      "question": "拿到 BCCRN 就能獨立照護加護病人嗎？",
+      "answer": "BCCRN 是學會鑑定的一部分，獨立照護還要經單位帶訓及能力確認。申請學會的基礎急重症護理師證書，還須按現行辦法附會籍、護理師證書、訓練及其他證明。法定專科護理師則走另一套訓練甄審。"
+    },
+    {
+      "id": "next-unit",
+      "question": "離開加護病房，病人都回一般病房嗎？",
+      "answer": "醫療團隊會依病情與需要的照護層級評估。病況改變後可以轉一般病房，有特定呼吸照護需求者也可能經評估轉介到其他照護層級。了解職缺時要看服務病人從哪個單位來、如何交接，以及排班上誰配合轉入。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "加護的津貼會不會讓年收入一定更高？",
+      "answer": "先比較保證款和浮動款，再看兩邊可持續的班表。同院徵才可見本薪、浮動醫勤獎助、夜班費與加班分列，加護津貼依單位與資格；給高一點的月薪若要多輪大夜或延長交班，換算後可能改變選擇。定級時要看雇主是否書面認列年資、急重症訓練、獨立接床或帶訓責任。職缺若長期只抄錄監視器讀值、只補文書，沒有在指導下實做觀察、照護和交接，就按實際工作評估成長。把同城市、同職等的聘書對齊保證月份、實際工時、休假、交通與住宿，再比較。"
+    },
+    {
+      "id": "advancement",
+      "question": "已在一般病房，怎麼知道要不要轉加護？",
+      "answer": "先查院內輪訓，以及你現在的紀錄與交班能力可否延用。一般病房轉加護，需要重學密集監測的資料串接、團隊處置與責任界面；加護轉回一般病房則要重新適應多床排程與轉入後照護。問兩地的前輩指導、考核、夜班與轉回機制，再用書面條件估算。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年，智慧監測和 AI 會接手護理紀錄嗎？",
+      "answer": "在已介接的院所，工具可把生命徵象和設備讀值帶到護理系統，做提示或起草。北醫附醫公開其加護端生理監視器和呼吸器資料可自動匯入院內資料庫，衛福部部立醫院驗證也有語音結構化紀錄。護理師仍要確認讀值與病人、時間及床邊狀況相符，核對交班原件與待辦；決定照護安排與醫療處置的人也要依分工留紀錄。自動提示無法說明每個訊號為什麼出現。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "勞動部統計與夜班直接獎勵",
+      "links": [
+        {
+          "label": "勞動部 114 職類別薪資正式全本表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30",
+          "note": "PDF 第 30 頁，護理人員列；第 8 頁交代調查定義"
+        },
+        {
+          "label": "勞動部 114 職類別薪資正式全本表 18",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=164",
+          "note": "醫療保健及社會工作服務業，PDF 第 164 頁"
+        },
+        {
+          "label": "衛福部輪值夜班直接獎勵",
+          "href": "https://www.nhi.gov.tw/ch/dl-96671-69cd026b502e400f91ff2d3cc82cd8ec-1.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "licensing",
+      "title": "法定資格及急重症訓練",
+      "links": [
+        {
+          "label": "護理人員法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020166"
+        },
+        {
+          "label": "急重症護理學會基礎急重症護理師證書",
+          "href": "https://taccn.org.tw/license"
+        },
+        {
+          "label": "急重症護理學會 BCCRN",
+          "href": "https://www.taccn.org.tw/about/2"
+        }
+      ]
+    },
+    {
+      "id": "handoff",
+      "title": "病房工作、紀錄與實際轉銜",
+      "links": [
+        {
+          "label": "臺中榮民總醫院病歷書寫規範",
+          "href": "https://www.vghtc.gov.tw/UploadFiles/WebFiles/WebPagesFiles/Files/f090932a-32df-42d7-8102-62b8a54014b0/112%E5%B9%B47%E6%9C%88%E7%97%85%E6%AD%B7%E6%9B%B8%E5%AF%AB%E8%A6%8F%E7%AF%84.pdf#page=21"
+        },
+        {
+          "label": "臺北榮總護理部住院常規",
+          "href": "https://wd.vghtpe.gov.tw/manage/upload/cabfile/f_20220712211223172.pdf#page=6"
+        },
+        {
+          "label": "臺北榮總醫療人員交班手冊",
+          "href": "https://wd.vghtpe.gov.tw/manage/upload/cabfile/f_20220712211113404.pdf#page=1"
+        },
+        {
+          "label": "臺北榮總護理部加護中心團隊",
+          "href": "https://ihealth.vghtpe.gov.tw/media/472"
+        },
+        {
+          "label": "臺北榮總護理部呼吸照護轉銜",
+          "href": "https://ihealth.vghtpe.gov.tw/media/378?key=0000000000000000000000000"
+        },
+        {
+          "label": "大林慈濟 115 年病人安全工作目標手冊",
+          "href": "https://dalin.tzuchi-healthcare.org.tw/images/39aaa/115%E5%B9%B4%E7%97%85%E5%AE%89%E7%9B%AE%E6%A8%99%E6%89%8B%E5%86%8A_7d341.pdf#page=26"
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "醫院徵才與聘用條件樣本",
+      "links": [
+        {
+          "label": "國軍高雄總醫院 115.11–12 月院刊徵才",
+          "href": "https://802.mnd.gov.tw/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MzYyNiwicHVyIjoiYmxvYl9pZCJ9fQ%3D%3D--1aca20153c967a81ba18cb243e8ea237a7eabd5f/115.11-12%E6%9C%88%E4%BB%BD%E9%96%80%E8%A8%BA%E9%86%AB%E8%A8%8A-%E7%B6%B2%E9%A0%81%E7%89%88-32%E9%A0%81.pdf?disposition=inline&locale=zh-TW#page=32"
+        },
+        {
+          "label": "新竹馬偕內科加護護理師",
+          "href": "https://www.hc.mmh.org.tw/news_view.php?id=157"
+        },
+        {
+          "label": "新北市立土城醫院急診與加護招募",
+          "href": "https://www.cgmh.org.tw/doctor/Systems/RecruitContent/2/202607270042"
+        },
+        {
+          "label": "花蓮慈濟護理招募",
+          "href": "https://www.twna.org.tw/WebUploadFiles/bbsFiles/2508_%E4%BD%9B%E6%95%99%E8%8A%B1%E8%93%AE%E6%85%88%E6%BF%9F%E9%86%AB%E9%99%A2%E6%8B%9B%E5%8B%9F%E8%A8%8A%E6%81%AF.pdf#page=1",
+          "note": "台灣護理學會轉載院方公告"
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "title": "智慧護理與監測資料介接",
+      "links": [
+        {
+          "label": "臺北醫學大學附設醫院 2024 永續報告",
+          "href": "https://www.tmuh.org.tw/UploadFile/files/2024%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A_0811%E6%95%B4%E5%90%88%281%29.pdf#page=124"
+        },
+        {
+          "label": "衛福部次世代數位醫療平台",
+          "href": "https://medstandard.mohw.gov.tw/dhp-project"
+        }
+      ]
+    }
+  ]
+}

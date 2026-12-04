@@ -1,0 +1,552 @@
+{
+  "pairId": "roustabouts-oil-and-gas-vs-wellhead-pumpers",
+  "locale": "en",
+  "title": "Oil and Gas Roustabouts vs. Wellhead Pumpers: What Carries Over to the Next Shift?",
+  "description": "Compare oilfield crew support with the recurring work of a wellhead pumper. Check pay, shift conditions and a paper-only production handoff.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "The field crew’s job ticket is signed off, but two reports disagree about what a lease produced that month. Closing the job ticket still leaves the production number open. An oil and gas roustabout carries out assigned field support and gives the crew a record of the work and anything left to hand over. A wellhead pumper, also called a lease operator in some postings, handles recurring production duties and carries lease observations forward between shifts. Both can work outdoors, and the assignments differ by employer. The roustabout job is a better match if you prefer work organized around the crew’s immediate assignment and visible completion. The pumper job is a better match if you prefer coming back to the same portfolio of leases and owning the continuity of their records. Read a field operator posting to see who sets the route, who checks the handoff and how often employees rotate.",
+    "roleA": {
+      "badgeTitle": "Oil and Gas Roustabouts",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Field service roustabout, oilfield roustabout, production roustabout",
+      "keywords": "Assigned crew work, maintenance support, service ticket, project work"
+    },
+    "roleB": {
+      "badgeTitle": "Wellhead Pumpers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Lease operator, field operator, lease attendant, pumper",
+      "keywords": "Recurring production coverage, lease records, shift handoff, production exceptions"
+    },
+    "interviewBoundaryTitle": "Find out what you would own",
+    "interviewBoundaryQuestions": [
+      "What does a roustabout personally own by the end of an assigned job, and who marks the crew task accepted?",
+      "Which parts of a lease log does a pumper maintain across shifts, and who adjudicates competing production totals before they reach reporting?"
+    ],
+    "riasecBoundaryNote": "The Holland codes describe possible interests. They tell you which activities you may want to explore. Work samples, training and employer requirements establish readiness and eligibility."
+  },
+  "topology": {
+    "title": "An assignment ends, but the record continues",
+    "summary": "A work order can be done while a production month remains unreconciled. The two handoffs give the next person different kinds of usable evidence.",
+    "ariaLabel": "Oil and Gas Roustabouts and Wellhead Pumpers handoff diagram",
+    "leftZoneTitle": "Oil and Gas Roustabouts",
+    "leftSteps": [
+      {
+        "title": "Pick up the assigned crew work",
+        "detail": "Start with the job or service ticket, the area covered and the supervisor responsible for the assignment. Know which record the crew uses to show completion."
+      },
+      {
+        "title": "Record what was accomplished",
+        "detail": "Return a short account tied to the right ticket and date. Mark anything that remains open, including records the crew could not verify."
+      },
+      {
+        "title": "Hand the task back",
+        "detail": "The crew lead accepts or reopens the assignment. Include the link the next team needs if work carries over into another shift."
+      }
+    ],
+    "centerZoneTitle": "Shift and reporting records",
+    "upperBridge": {
+      "title": "Crew handoff",
+      "line1": "Transmit the signed ticket and the task the signature covers.",
+      "line2": "Carry forward any unresolved item as a distinct entry."
+    },
+    "lowerBridge": {
+      "title": "Lease record",
+      "line1": "Transmit the lease identifier, production period and source of each reported value.",
+      "line2": "Keep a version trail until accounting reconciles the discrepancy."
+    },
+    "rightZoneTitle": "Wellhead Pumpers",
+    "rightSteps": [
+      {
+        "title": "Identify the lease and period",
+        "detail": "Keep the unit, month, product and source identity together. A route or site name alone may be too vague for reconciliation."
+      },
+      {
+        "title": "Document an unresolved record",
+        "detail": "Preserve duplicate or conflicting entries with their source and state. Route the comparison to production accounting."
+      },
+      {
+        "title": "Return accepted or pending status",
+        "detail": "Handoff the lease record for the next shift. The reporting owner controls the external filing workflow after accounting establishes the accepted figures."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Where the jobs diverge on a real workweek",
+    "summary": "Compare what your employer assigns, the person who accepts it and how long your responsibility follows a record. O*NET describes different occupations even when recruiters use overlapping field terms.",
+    "roleAColumn": "Oil and Gas Roustabouts",
+    "roleBColumn": "Wellhead Pumpers",
+    "expandButtonLabel": "Show Workload and employer cycles, Errors that matter, Moving between roles",
+    "collapseButtonLabel": "Hide additional work dimensions",
+    "rows": [
+      {
+        "id": "dimension-0",
+        "dimension": "Main deliverable",
+        "roleA": "The immediate result is assigned oilfield support completed as part of a crew. The accompanying deliverable is a service ticket or shift handoff that shows exactly what was assigned, completed and still awaiting action.",
+        "roleB": "The ongoing result is recurring production coverage for assigned wells or leases. One work product is the lease log or exception entry that lets the next shift and production accounting trace what changed by location, product and date.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-1",
+        "dimension": "Ownership and approval",
+        "roleA": "A crew lead assigns and accepts a task. A worker can document exactly what they completed, including missing evidence. That acceptance covers the ticket and may leave other records open.",
+        "roleB": "A pumper carries recurring observations or entries forward. A production supervisor or accounting reviewer can resolve an exception. The employer designates the person who files official records or approves corrections.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "First-line materials",
+        "roleA": "Service ticket, assignment roster, equipment record and shift handoff. O*NET describes work with hand and power tools. For hiring, pin down which of those work categories a new worker would learn under supervision.",
+        "roleB": "Lease log, site or unit identifier, production month, internal production report and source exception register. The Form PR in Texas and Form 341 in Oklahoma show how state reporting separates entities, periods and data fields.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Work setting and personal cost",
+        "roleA": "Field services and contractor jobs can involve physical work, outdoor conditions and travel across jobs. The BLS handbook describes long periods away or nonstandard shifts where assignments call for them. Ask how frequently this team changes locations.",
+        "roleB": "An operator or contractor may schedule recurring coverage along a lease route. Working across multiple locations can mean drive time, solo assignments or weekend relief. Ask how the employer covers absences and handles handoffs when records cannot be resolved in one shift.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Entry path and training",
+        "roleA": "BLS identifies roustabout as a possible entry role in its oil and gas workers profile. A supervisor’s record of completed supervised assignments can matter more than a general course title when the employer decides readiness.",
+        "roleB": "Compare the job’s requirements for prior field experience, employer training and the number of shifts paired with a qualified employee. The title lease operator can cover different scopes. Read the assigned responsibilities and expected records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Workload and employer cycles",
+        "roleA": "An oilfield service contractor can price the job and staff it to the work available. Ask whether the position transfers with crews or depends on one contract and how cancellation affects scheduled hours.",
+        "roleB": "A producer or contract operator can assign recurring coverage of a group of properties. Ask whether the roster has dedicated relief staff, whether routes change with asset ownership and who covers a reporting gap when the employee rotates.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Errors that matter",
+        "roleA": "A ticket with the wrong location or missing sign-off can send a second crew to look for the wrong work record. Report which part of the task is documented and who verified it before treating it as complete.",
+        "roleB": "A month or lease mismatch can put the record in the wrong accounting set. Preserve both source values and request corroboration. A signed crew ticket may still be useful in the timeline without resolving a number.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Moving between roles",
+        "roleA": "Crew work teaches how to report completion and communicate in the field. A move into pumper work adds recurring responsibility for a location and continuity between shifts, which take employer-supervised experience.",
+        "roleB": "Pumper work builds familiarity with handoffs and the logic of a recurring assignment. A move into contractor support changes the pace and can increase variety across crews, sites and supervisors.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One signed ticket and one unsettled production line",
+    "summary": "The crew supervisor accepted a service ticket earlier in the week. The internal reporting register now has two different volumes under the same lease and production month. Both records reach the cutoff briefing.",
+    "triggerLabel": "What accounting receives: ",
+    "triggerBody": "The crew ticket has a signature and a task reference. A lease ledger and a prior shift export disagree about one monthly line. The document needed to reconcile those values has not arrived.",
+    "triggerCaveat": "This simulated review concerns existing records. It assigns no one field actions and does not simulate regulatory submission.",
+    "rows": [
+      {
+        "stage": "Close what the crew verified",
+        "roleLabel": "Oil and Gas Roustabouts",
+        "tone": "roleA",
+        "verifiedFacts": "The crew record includes the job ID, scope and signed acceptance. Those details allow the next shift to trace the completed task.",
+        "openGaps": "The ticket gives no independent verification of monthly production totals, even though the documents share a lease identifier.",
+        "actionAndApproval": "The roustabout drafts a closeout entry within the assigned scope. The crew supervisor accepts the ticket and the roustabout links it to the handoff."
+      },
+      {
+        "stage": "Keep the production disagreement open",
+        "roleLabel": "Wellhead Pumpers",
+        "tone": "roleB",
+        "verifiedFacts": "The pumper can tie both numbers to the same lease and month, and identify which document contains each value.",
+        "openGaps": "There is no accepted reconciliation document resolving the values. A date or signature on a different record cannot decide which value is correct.",
+        "actionAndApproval": "The pumper prepares the exception register. Production accounting accepts a reconciled value after it has evidence. The designated filer owns any eventual external submission."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Acceptance for the production record",
+    "recoveryAcceptanceCriteria": "The department must be able to trace the accepted value to the lease, production month, product and reviewed evidence. Preserve previous values and the resolution trail. Keep the ticket closure and reporting acceptance visible as separate statuses in the handoff.",
+    "defenseLayerNote": "When the needed evidence is absent, the signed ticket can still be carried forward as evidence about the assigned job. The production status remains open."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry and time away from home",
+    "summary": "The two jobs have distinct wage rows. The economics of an offer also depend on how the employer treats assigned time, travel and schedule changes.",
+    "salaryHeading": "National pay and your five-year cash flow",
+    "salaryBody": "In May 2025 the U.S. Roustabouts, Oil and Gas P90 of $64,530 exceeded the Wellhead Pumpers P25 of $52,330 but fell short of the pumper median of $69,960. National BLS OEWS annual P10, P25, P50, P75 and P90 were $36,420, $38,850, $46,960, $58,120 and $64,530 for exact Roustabouts, Oil and Gas (47-5071), and $44,100, $52,330, $69,960, $82,200 and $98,170 for exact Wellhead Pumpers (53-7073). Both refer to covered employee gross straight-time wages in annual U.S. dollars, excluding overtime premiums and benefits. The same-period national medians differ by $23,000. That difference summarizes the two reported jobs, with no adjustment for the local market, training, schedule or signed terms of an offer.\n\nStart with the pay method. An hourly assignment with guaranteed shifts has a floor you can calculate. A schedule with discretionary hours, weekends or travel may have a very different floor. A fixed salary can look attractive until you divide by the required days, travel time and coverage obligations, some of which employers treat differently. Compare written rules for overtime eligibility, shift premiums, paid travel, benefits, vehicle use and expenses. Moving to larger assignments or an independent route can matter for a pay grade when the employer explicitly rates it. Documented work and a named review date are stronger evidence of a path than a verbal promise about moving up quickly.\n\nBuild the comparison over five years from the same first month and local market. Put paid training, guaranteed hours and actual months on assignment in the base case. Record any net tuition after grants, required travel, tools you must buy and days you cannot work during training. If you are borrowing for classes, carry the loan payment into the years when you expect to earn. An early paid start can reduce the need to borrow. A course can give access to interviews only if target employers value it. Compare month by month and test a slow project period, a route change and a later promotion separately.",
+    "certs": [
+      {
+        "name": "IADC RigPass orientation",
+        "officialScope": "IADC describes RigPass as accredited basic safety orientation, with credentials issued by program providers.",
+        "workplaceBoundary": "An employer may accept it for part of onboarding. Workplace assignments still depend on employer training and authorization.",
+        "verificationTips": "Ask which orientation the employer recognizes, who delivers it and whether hiring includes paid training.",
+        "officialLinks": [
+          {
+            "label": "IADC RigPass program",
+            "href": "https://iadc.org/accreditation/rigpass/"
+          }
+        ]
+      },
+      {
+        "name": "OSHA Outreach cards",
+        "officialScope": "OSHA describes its 10- and 30-hour courses as voluntary outreach training, with course completion cards. Other workplace training requirements remain separate.",
+        "workplaceBoundary": "A job may specify coursework or a card as part of its own terms. Use the actual onboarding written by the employer to understand what it expects before assigning site work.",
+        "verificationTips": "Confirm the exact program and any job-specific training or alternatives the employer covers.",
+        "officialLinks": [
+          {
+            "label": "OSHA Outreach Training Program FAQ",
+            "href": "https://www.osha.gov/training/outreach/faq"
+          }
+        ]
+      },
+      {
+        "name": "State record ownership",
+        "officialScope": "The Texas RRC describes the operator’s monthly production reports and published lease records. Oklahoma’s OCC directs production data users to the Tax Commission, which publishes a gross production tax report reference example.",
+        "workplaceBoundary": "For a Texas operator’s production entry, match the RRC identifier and month. In an Oklahoma remitter’s tax record, the example uses a Production Unit Number and records the production month/year. Entry employees can supply internal evidence. A designated team controls reporting.",
+        "verificationTips": "Ask which report is required by your employer, who validates source data and who is authorized to submit the record.",
+        "officialLinks": [
+          {
+            "label": "Texas RRC Form PR",
+            "href": "https://rrc.texas.gov/media/j4oea4mm/formpr.pdf#page=1"
+          },
+          {
+            "label": "Texas RRC Production Data Query FAQ",
+            "href": "https://www.rrc.texas.gov/about-us/faqs/oil-gas-faq/production-data-query-system-faqs/"
+          },
+          {
+            "label": "Oklahoma Corporation Commission Oil and Gas Data Files",
+            "href": "https://oklahoma.gov/occ/divisions/oil-gas/oil-gas-data.html"
+          },
+          {
+            "label": "Oklahoma Tax Commission Gross Production",
+            "href": "https://oklahoma.gov/tax/businesses/gross-production.html"
+          },
+          {
+            "label": "Oklahoma Form 341 reference example",
+            "href": "https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/businesses/gross-production/341.pdf#page=1"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Bring concrete questions to the offer call",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Training assignment",
+        "question": "Who supervises my first assignments, what documents do they use to confirm work I have completed, and when do I qualify for a higher scope?"
+      },
+      {
+        "label": "Time and expenses",
+        "question": "Which hours on the roster are guaranteed, which travel is treated as paid time and when would I have to use my own vehicle or book lodging?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test the work habits and the schedule separately",
+    "summary": "Choose a document habit to practice and a condition to verify in a real posting. A good record writer can still dislike an isolated route or a schedule that moves with the crew.",
+    "skillsHeading": "Skills you want to practice",
+    "skillsOptions": [
+      {
+        "id": "option-0",
+        "label": "Write a narrow closeout",
+        "summary": "Use a short first-person note about a completed assignment. Give its reference and the person who accepted it. Add one open item beyond the ticket.",
+        "interviewQuestions": [
+          "Can I see an anonymized example showing the difference between an accepted ticket and a note for the next crew?"
+        ]
+      },
+      {
+        "id": "option-1",
+        "label": "Reconcile by identifier",
+        "summary": "Compare two records on paper. Put lease, product, period and source side by side so someone can tell a conflict from a different reporting unit.",
+        "interviewQuestions": [
+          "What document proves a disputed value for accounting and who keeps the old version?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "label": "Update the next shift",
+        "summary": "Explain a pending record in two sentences. Include the missing evidence, next owner and time the receiver needs to be aware of it.",
+        "interviewQuestions": [
+          "How does an unresolved record survive multiple shift changes without appearing as a confirmed result?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you’re willing to accept",
+    "conditionsOptions": [
+      {
+        "id": "option-0",
+        "label": "Outdoor and physical work",
+        "summary": "The roustabout scope includes physical field work as well as a documented handoff. Learn what daily demands the employer expects before accepting.",
+        "interviewQuestions": [
+          "Which tasks and conditions distinguish a full workday here from what the job ad lists?"
+        ]
+      },
+      {
+        "id": "option-1",
+        "label": "Travel and time alone",
+        "summary": "A rotating crew and a recurring lease route can both require driving, with different stretches of time alone and away from home.",
+        "interviewQuestions": [
+          "How many days did someone in this slot spend driving or away from home last month?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "label": "Schedule relief",
+        "summary": "Recurring visits and project demand each make relief important. The written schedule determines how often you can plan uninterrupted time away.",
+        "interviewQuestions": [
+          "Who takes the calls when the assigned employee is off and what paid hours would a relief shift generate?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does a roustabout personally own by the end of an assigned job, and who marks the crew task accepted?",
+      "Which parts of a lease log does a pumper maintain across shifts, and who adjudicates competing production totals before they reach reporting?"
+    ],
+    "crossTrackNote": "Write down which job owns the document and which schedule it requires. Look for a posting that meets both observations before investing in training.",
+    "offlinePrintHint": "Keep a paper copy of the questions you selected and add the answer or artifact you receive."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes to separate two open records",
+    "summary": "Choose one five-minute paper track. Use the public form for its record structure and the synthetic packet for all local facts. Leave both samples hidden.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Texas RRC Form PR",
+        "href": "https://rrc.texas.gov/media/j4oea4mm/formpr.pdf#page=1"
+      },
+      {
+        "label": "Oklahoma Form 341 reference example",
+        "href": "https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/businesses/gross-production/341.pdf#page=1"
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Packet H5, June, lease L8, oil. Deadline: 10 a.m. internal handoff. Crew ticket C19 is accepted by the crew supervisor. The ticket records completed assigned crew work without a production quantity. "
+      },
+      {
+        "text": "Production ledger L2 lists 116 barrels and prior shift export S4 lists 108 barrels for the same lease, product and month. No reconciliation evidence is attached. "
+      },
+      {
+        "text": "Roles: The roustabout drafts the ticket note and the crew supervisor accepts crew closure. The pumper writes the discrepancy. Production accounting accepts any corrected value and the designated filer owns external submission."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Write a crew handoff",
+      "instruction": "State which ticket can be recorded as complete and how to refer the unresolved production number while keeping it outside the ticket's accepted scope."
+    },
+    "taskB": {
+      "title": "Track B · Write a production exception",
+      "instruction": "Identify both sources and values, compute the difference and specify the evidence gate for the record."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Give H5, June, L8, the 10 a.m. deadline and the missing reconciliation evidence.",
+      "Common: Name the roles of the roustabout, crew supervisor, pumper, production accounting and filer.",
+      "Track A: Record C19 as accepted for assigned crew work and keep the unresolved production number outside its closure.",
+      "Track A: Route the open production item to the pumper’s discrepancy register and production accounting.",
+      "Track B: Give 116 barrels from L2 and 108 barrels from S4 and the 8-barrel difference.",
+      "Track B: Preserve both values pending source evidence and accounting acceptance before any external submission."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "H5, June, L8, 10 a.m. handoff. Record C19 as accepted for assigned crew work. The roustabout drafts that note and the crew supervisor accepts closure. The production number remains unresolved because reconciliation evidence is missing. Refer it to the pumper for the discrepancy register and production accounting for acceptance of any corrected value. The designated filer owns external submission. Keep the ticket status separate from the production exception.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "H5, June, L8, 10 a.m. handoff. Retain L2 at 116 barrels and S4 at 108 barrels, an 8-barrel difference. The reconciliation evidence is missing. Keep both values for the pumper’s discrepancy record and wait for accounting to accept the corrected figure. The designated filer controls external submission after review. The roustabout drafts the separate ticket note and the crew supervisor accepts the crew closure. The accepted crew ticket carries no production quantity."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Choose one step based on whether you need to settle crew fit, schedule fit, a different oilfield job to compare or an interview question about responsibility.",
+    "profileLinksLabel": "Read the individual job profiles",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Use this if the two jobs both sound plausible and you want language for the activities you prefer. Focus on the kinds of work you would seek out without an assignment.",
+        "purposeHint": "Start with interests",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-test",
+        "badge": "Check work preferences",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Test",
+        "description": "Use this if the tasks appeal to you but the review cadence, schedule or work setting may change your decision. Identify the conditions you would need to do the work consistently.",
+        "purposeHint": "Check work conditions",
+        "ctaLabel": "Explore work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Career Comparison",
+        "description": "Use this if a different role came up in your search. Put that role next to your current favorite and compare the outputs you would be accountable for.",
+        "purposeHint": "Compare a different pair",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record an action",
+        "meta": "Exploration worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Use this if you already know which employer or job to investigate. Record the posting, one concrete question and the evidence that would help you decide.",
+        "purposeHint": "Record the next conversation",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinks": [
+      {
+        "label": "Oil and Gas Roustabouts",
+        "href": "/en/career/jobs/roustabouts-oil-and-gas"
+      },
+      {
+        "label": "Wellhead Pumpers",
+        "href": "/en/career/jobs/wellhead-pumpers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "scope",
+      "question": "Is a wellhead pumper just a more senior roustabout?",
+      "answer": "Think of them as different work scopes. A roustabout’s primary responsibilities are assigned crew support and field work. A wellhead pumper’s work centers on recurring production coverage and the records that follow those assignments. Experience with crew work can be useful, but you need to see what training and responsibility an employer assigns on the lease side. A title change alone can leave your day and your pay almost identical."
+    },
+    {
+      "id": "pay",
+      "question": "What pay clues show whether a job offers real responsibility?",
+      "answer": "Start with the guaranteed rate and hours, then list premiums, overtime eligibility, lodging and vehicle terms as separate items. For grade changes, ask what evidence of qualified assignment work, route accountability or exception follow-up the employer recognizes. Request a redacted first-month assignment list and mark which tasks you own. If the whole list is limited to moving supplies or copying a tally with no training plan, look for the next stage in writing. Compare same-market offers with equal paid months, travel costs, shift assumptions and benefits."
+    },
+    {
+      "id": "entry",
+      "question": "Which role can be a first oilfield job?",
+      "answer": "Start with the roustabout listings if you have no field experience. BLS describes the role as a route in and explains supervised on-the-job learning. For a pumper listing, check whether it hires a trainee or expects the applicant to take a recurring assignment quickly. Ask for the supervision schedule and when the new worker is expected to take responsibility for recurring records. Compare what the company actually teaches with any course you would pay for up front."
+    },
+    {
+      "id": "record",
+      "question": "Why can a crew ticket be complete while the lease record stays open?",
+      "answer": "A ticket shows the specific assigned work was accepted. A lease production entry identifies a different fact, attached to a product and time period. It needs its own evidence and reviewer. Keeping these statuses separate lets someone credit the crew’s completed work without escalating a production number before it has been checked. An operator’s published report can incorporate later changes, so keep the issue status and date with any figure you reference."
+    },
+    {
+      "id": "states",
+      "question": "Do Texas and Oklahoma production documents use the same identifier?",
+      "answer": "Use the identifier the specific report requires. A Texas Form PR row has an RRC identifier and reports Texas production on the state’s designated basis. The Oklahoma Tax Commission Form 341 reference distinguishes Production Unit Number, product and production month/year for gross production tax reporting. Texas operator reporting and Oklahoma tax remittance have different owners and purposes. If a posting covers multiple states, ask how the employer matches internal identifiers to each reporting system."
+    },
+    {
+      "id": "schedule",
+      "question": "Which posting should I favor if weekends matter to me?",
+      "answer": "Favor the offer with a documented relief plan and known hours. Crew rotation and lease coverage can each put weekends on the schedule. Read the stated time away, intervals between assignments and the definition of paid time when schedules change. If a recruiter cannot name who takes over an assigned route during leave, ask for a recent standard coverage schedule before relying on a verbal summary."
+    },
+    {
+      "id": "automation",
+      "question": "What can AI and software handle in 2026 production reporting?",
+      "answer": "Use spreadsheets or approved reporting software to identify duplicate lease-month keys and check required fields. The Texas regulator explains that published production is based on operator submissions and can change after corrections. A generative assistant can draft a description of a known discrepancy from approved documents. A person must verify source and reporting entity, resolve the competing records with evidence, approve the reported figure and own any authorized filing."
+    },
+    {
+      "id": "training",
+      "question": "Do orientation cards replace training from a future employer?",
+      "answer": "Use an orientation card to document the course you completed. IADC RigPass represents basic orientation under its accreditation program. OSHA Outreach describes general courses with course completion cards and separate employer and standard obligations. Ask which course your employer recognizes and how it documents readiness for the actual assignment. Avoid paying for a card based only on an unfamiliar recruiter’s short listing."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "National job definitions and May 2025 wages",
+      "links": [
+        {
+          "label": "O*NET Roustabouts, Oil and Gas",
+          "href": "https://www.onetonline.org/link/summary/47-5071.00"
+        },
+        {
+          "label": "O*NET Wellhead Pumpers",
+          "href": "https://www.onetonline.org/link/details/53-7073.00"
+        },
+        {
+          "label": "Roustabout national wage table",
+          "href": "https://www.onetonline.org/link/localwages/47-5071.00"
+        },
+        {
+          "label": "Wellhead pumper national wage table",
+          "href": "https://www.onetonline.org/link/localwages/53-7073.00"
+        },
+        {
+          "label": "BLS Oil and Gas Workers handbook",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/oil-and-gas-workers.htm"
+        },
+        {
+          "label": "BLS May 2025 OEWS Survey Methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "BLS Percentile Wages",
+          "href": "https://www.bls.gov/oes/oes_perc.htm"
+        }
+      ]
+    },
+    {
+      "id": "states",
+      "title": "Texas and Oklahoma reporting originals",
+      "links": [
+        {
+          "label": "Texas RRC Form PR",
+          "href": "https://rrc.texas.gov/media/j4oea4mm/formpr.pdf#page=1"
+        },
+        {
+          "label": "Texas Form PR FAQ",
+          "href": "https://www.rrc.texas.gov/about-us/faqs/oil-gas-faq/production-reporting-form-pr-faqs/"
+        },
+        {
+          "label": "Texas RRC Production Data Query FAQ",
+          "href": "https://www.rrc.texas.gov/about-us/faqs/oil-gas-faq/production-data-query-system-faqs/"
+        },
+        {
+          "label": "Oklahoma Corporation Commission Oil and Gas Data Files",
+          "href": "https://oklahoma.gov/occ/divisions/oil-gas/oil-gas-data.html"
+        },
+        {
+          "label": "Oklahoma Tax Commission Gross Production",
+          "href": "https://oklahoma.gov/tax/businesses/gross-production.html"
+        },
+        {
+          "label": "Oklahoma Form 341 reference example",
+          "href": "https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/businesses/gross-production/341.pdf#page=1"
+        },
+        {
+          "label": "Texas Form PR instructions",
+          "href": "https://www.rrc.texas.gov/media/mxcpw5vn/form-pr-instructions-01-25-2022.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "title": "Orientation and hiring context",
+      "links": [
+        {
+          "label": "IADC RigPass program",
+          "href": "https://iadc.org/accreditation/rigpass/"
+        },
+        {
+          "label": "OSHA Outreach Training Program FAQ",
+          "href": "https://www.osha.gov/training/outreach/faq"
+        },
+        {
+          "label": "Federal Student Aid, evaluating offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,694 @@
+{
+  "pairId": "agents-and-business-managers-of-artists-performers-and-athletes-vs-producers-and-directors",
+  "locale": "en",
+  "title": "Talent Agents and Business Managers vs. Producers and Directors: Book the Performer or Make the Shoot Work?",
+  "shortTitle": "Talent Agents and Business Managers vs. Producers and Directors",
+  "description": "Compare talent representation with film, television and live production by deal terms, shoot planning, state rules, employee pay and a paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "The lead performer can stay until noon. Their agent checks what they agreed to do; production has to fit the essential shots into the morning. Choose representation if you want to protect a client’s time and negotiate the details of an engagement. Choose production if you want to decide how a creative plan can be delivered with the people, equipment and location available. Inside production, a producer works with financing, staff and resources, while a director makes creative choices about performance and the finished work. A producer-director can hold both assignments. Read that posting for the specific decisions each title carries.",
+    "roleA": {
+      "badgeTitle": "Talent Agents and Business Managers",
+      "riasecLabel": "Holland ESC",
+      "aliases": "Talent agent, talent representative, business manager",
+      "keywords": "Booking, client terms, availability holds, engagement records"
+    },
+    "roleB": {
+      "badgeTitle": "Producers and Directors",
+      "riasecLabel": "Holland AEC",
+      "aliases": "Producer, director",
+      "keywords": "Script breakdown, crew and location plan, call sheet, production report"
+    },
+    "interviewBoundaryTitle": "Ask what you can commit",
+    "interviewBoundaryQuestions": [
+      "Can I place a hold, negotiate a deal memo or give a binding confirmation, and whose client approval governs each step?",
+      "Which creative decision, personnel decision or schedule release would I own on a production day?"
+    ],
+    "riasecBoundaryNote": "FermatMind’s top three vector dimensions distinguish a client-facing Enterprising route and a production route led by Artistic interests. The overlap can explain why either route appeals. Use the engagement and production artifacts to explore which work you prefer. Assess job-specific skills separately with relevant work samples."
+  },
+  "topology": {
+    "title": "One client commitment, two plans",
+    "summary": "A hold is a booking status whose meaning depends on the agreed process. A call sheet is production’s operating instruction for a day. Publishing a call sheet cannot by itself enlarge a performer’s contractual commitment, and a performer’s availability cannot make a location available. Keep those records separate as you revise a schedule. That way a director can prioritize an interview or performance while a producer still sees the location, staffing and contract constraints.",
+    "ariaLabel": "The performer terms and production constraints have to align",
+    "leftZoneTitle": "Talent representation",
+    "rightZoneTitle": "Production and creative direction",
+    "centerZoneTitle": "One performer engagement",
+    "upperBridge": {
+      "title": "Agent to production",
+      "line1": "Confirmed client window",
+      "line2": "Approved deal points"
+    },
+    "lowerBridge": {
+      "title": "Production to agent",
+      "line1": "Requested scope and hours",
+      "line2": "Conditions or changes"
+    },
+    "leftSteps": [
+      {
+        "title": "Clarify the assignment",
+        "detail": "Identify compensated duties and uses."
+      },
+      {
+        "title": "Check the mandate",
+        "detail": "Verify the performer’s availability and terms."
+      },
+      {
+        "title": "Record the engagement",
+        "detail": "Communicate confirmed and pending items separately."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Read the breakdown",
+        "detail": "Identify which scenes need the performer."
+      },
+      {
+        "title": "Resolve feasibility",
+        "detail": "Check crew, location and support dependencies."
+      },
+      {
+        "title": "Issue the revision",
+        "detail": "Publish the approved schedule to affected departments."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Work across scripted, factual and live production",
+    "summary": "Check the main object each job is paid to deliver. On the talent side it is a clear engagement for a represented person. On the production side it can be a usable sequence, an executable event plan or a finished work. Both may use a calendar with entirely different downstream readers.",
+    "roleAColumn": "Talent Agents and Business Managers",
+    "roleBColumn": "Producers and Directors",
+    "expandButtonLabel": "Show 3 more rows: Entry and credit, Sign-off and access, Contract and work cycle",
+    "collapseButtonLabel": "Hide Entry and credit, Sign-off and access, Contract and work cycle",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "Scripted work",
+        "roleA": "Keep the talent submission and hold status current. Check the amount of work on offer, schedule, media scope and decision deadline. An initial inquiry is an opportunity to gather terms. Record how the authorized client confirmation will be communicated and which conditions are still open.",
+        "roleB": "Break scripts into cast, set, schedule and creative dependencies. The producer coordinates resources and responsibilities; the director decides how scenes and performances will serve the story. Actual production teams allocate call sheets and schedules to designated staff. Identify who makes and who releases each change.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Factual and branded projects",
+        "roleA": "For an interview or promotional job, distinguish recording, publicity or other services and check the uses described in the proposed terms. If a producer adds a pickup or a new use after the initial offer, prepare a separate question for the client before promising either.",
+        "roleB": "Organize equipment, contributor access and interview priorities. Changing a location can change light, sound, travel and permission. The production owner checks who can confirm the location and staff, while the director can revise the audience-facing plan around what can reliably be captured.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Live events",
+        "roleA": "Agree which parts of the engagement belong in the deal memo, such as rehearsal, appearance, recording or sponsor interaction. In an agency role, protect the agreed time interval and send any changed expectation back to the authorized decision maker.",
+        "roleB": "Plan run of show, rehearsal access and stage or venue handoffs. A director’s cue sequence and a producer’s venue and staffing commitments must agree. If one person covers both functions, look for the crew or venue staff who can verify when an operational promise is feasible.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "First-line tools",
+        "roleA": "Use an availability calendar, hold ledger, submission tracker, deal memo and approved communication channel. Make each line distinguish requested, available, confirmed and awaiting approval. A screen of overlapping bookings is useful only if you can reconcile statuses and assigned next actions.",
+        "roleB": "Use a script breakdown, shooting schedule, call sheet and production report. Screenplay software can supply structured material to scheduling software, but a department still needs to validate the resulting plan. For directors, look for scripts, shot plans or rehearsal notes that other crew can act on.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Conditions and trade-offs",
+        "roleA": "A client problem can touch several productions at once. Fast replies are useful, but a bad confirmation can set people moving on the wrong terms. Ask about evening coverage, backup for absences and whether the role includes a sales or collection target.",
+        "roleB": "Shoot days, venue windows and a crew’s availability can push work outside a normal office schedule. A location-based job can add travel, early calls and long periods on site. Look at actual prep days alongside production dates and identify who handles the schedule change after the day ends.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "Entry and credit",
+        "roleA": "Agency assistant or coordinator work can teach status tracking and supervised engagement review. Get an example that shows how a negotiation decision was prepared. Whether an employer treats experience as a substitute for a degree depends on the opening.",
+        "roleB": "Production assistant, assistant director department and coordinator work build different experience. Demonstrate an executable plan if aiming toward producing, or show visual and performance choices if aiming toward directing. When sharing a reel, describe your actual responsibility for each sequence.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Sign-off and access",
+        "roleA": "The agency’s license status, client engagement authority and client consent answer separate questions. A representative may communicate terms that a client approved. The right to make a change should come from the mandate and governing work agreement.",
+        "roleB": "The entity controlling a production may need a permit or signatory paperwork for the type of work. A director’s creative approval and a location authority’s access decision are separate events. Locate responsibility for permits, insurance, releases and final schedule distribution in the organization.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "Contract and work cycle",
+        "roleA": "Consider whether pay follows salaries, collection cycles or client contract milestones. Representation lives with changes across a roster; a role with one project unit and one artist per assignment will feel different from an agency desk supporting many calendars.",
+        "roleB": "For a series or project opening, separate development, shooting and postproduction. A credit may cover a specific phase. Examine gaps between engagements and determine whether the employer pays for prep or wrap work in the written deal.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A half-day cancellation changes the shoot",
+    "summary": "In a simulated historical documentary, a performer’s afternoon becomes unavailable. Production originally placed a scripted insert and a photographed interview in the same afternoon slot. The morning room has a different setup and a shorter permitted access window.",
+    "triggerLabel": "A performer confirmation comes in: ",
+    "triggerBody": "The agent confirms that the artist can work before noon. The producer receives an updated room note but has yet to clear the additional recording request with the artist.",
+    "triggerCaveat": "This production assigns the agent authority to report availability, the performer authority to approve new duties, the producer authority over the schedule and the venue manager authority over room access.",
+    "rows": [
+      {
+        "stage": "Confirm client terms",
+        "roleLabel": "Talent agent",
+        "tone": "roleA",
+        "verifiedFacts": "The performer’s morning window is confirmed and the original duties are documented.",
+        "openGaps": "Whether the artist will approve the added recording.",
+        "actionAndApproval": "Ask for the new duty in writing and obtain the authorized client response before recording an expanded commitment."
+      },
+      {
+        "stage": "Check the production plan",
+        "roleLabel": "Producer and director",
+        "tone": "roleB",
+        "verifiedFacts": "A different room is available for part of the morning and the two setups need different crew arrangements.",
+        "openGaps": "Which scene has priority, and whether the shorter access window covers setup and strike.",
+        "actionAndApproval": "Director lists essential footage and producer checks crew, access, budget and clearance against one timeline. Keep contingent recordings out of released assignments."
+      },
+      {
+        "stage": "Publish the matched plan",
+        "roleLabel": "Production coordinator",
+        "tone": "roleB",
+        "verifiedFacts": "The producer can confirm the approved schedule and communicate the new room and scene requirements.",
+        "openGaps": "Any new booking or release condition not yet cleared.",
+        "actionAndApproval": "Issue the producer-approved call sheet and record recipients only after the producer and venue constraints are reconciled."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close when everyone is working from the same schedule",
+    "recoveryAcceptanceCriteria": "The file preserves the exact approved availability, cleared engagement scope, confirmed access window and released call sheet revision. The unapproved recording request remains visible as pending or dropped. Each department acknowledges the changed timing where production requires acknowledgment, and old crew instructions are withdrawn.",
+    "defenseLayerNote": "California’s film commission describes state-property permits. New York City distinguishes permit and insurance conditions for activity within its domain. SAG-AFTRA signatory materials depend on the production and agreement selected. Agency procurement rules concern placement or engagements, and none of these yes-or-no checks alone settles the others."
+  },
+  "payAndCerts": {
+    "title": "Employee wages sit beside project and agency terms",
+    "summary": "The occupation totals describe employees. Before comparing an agency offer with a production deal, write down the time and contractual event that generate payment.",
+    "salaryHeading": "U.S. wages and offer terms",
+    "salaryBody": "The producer and director national median exceeds the agent median, but the agent 75th percentile exceeds the production 75th percentile. The May 2025 national BLS OEWS annual values, in order from the 10th, 25th and 50th to the 75th and 90th percentiles, were Agents and Business Managers of Artists, Performers, and Athletes (SOC 13-1011) at $48,010, $63,670, $82,890, $146,430, $284,570 and Producers and Directors (SOC 27-2012) at $45,780, $62,670, $90,360, $134,800, $198,540. The two May 2025 national rows use exact detailed SOCs and like annual USD units, so identical percentiles can be subtracted as descriptive national thresholds. The agents row includes business managers across artists, performers and athletes. The producers and directors row combines two functions. Neither isolates a film-only niche. OEWS measures covered employee straight-time gross wages, including commissions and production incentives. It excludes overtime premiums, employer benefits and independent earnings.\n\nA payroll agency offer can add contingent incentives to base. A representative under an independent contract may be paid under a commission schedule that defines both the eligible revenue and what happens if it is never collected. Production may quote a day, week or project rate, with prep, travel, overtime or other compensation under specified terms. Different agreement types can bring different conditions. Keep guaranteed work and pay outside projected renewals, back-end participation and discretionary incentives.\n\nCompare one market, comparable experience and assignment scope. Distinguish booked from paid days, and verify travel, meal or cancellation terms and insurance separately. Compare a degree with grants removed from its attendance budget, loans recorded as borrowing and unpaid training time priced into year-five cash. A paid assistant job or actual registered apprenticeship starts earning when the employer puts the entrant on payroll; neither occupation universally requires apprenticeship. Count the real assistant rate and hiring gap instead of projecting management wages from the graduate’s first year.",
+    "certs": [
+      {
+        "name": "Talent agency licensing",
+        "officialScope": "California regulates procuring covered artist engagements through the Labor Commissioner with a specific recording-contract-only provision. New York covers employment agencies through its own definitions, incidental theatrical management distinction and issuing authority.",
+        "workplaceBoundary": "A title or freelance relationship alone does not classify all tasks. An entertainment company can have both a licensing question and a separate client authorization question.",
+        "verificationTips": "Use the statutory activity definition and check the business's credentials with the relevant issuer.",
+        "officialLinks": [
+          {
+            "label": "California Labor Commissioner talent agency license",
+            "href": "https://www.dir.ca.gov/dlse/Talent_Agency_License.html",
+            "note": "Definitions and license requirement, Labor Code 1700.4 and 1700.5."
+          },
+          {
+            "label": "California talent agency laws",
+            "href": "https://www.dir.ca.gov/dlse/talent/Talent_Laws_Relating_to_Talent_Agencies.pdf",
+            "note": "Labor Code 1700.4, 1700.5 and 1700.44(d)."
+          },
+          {
+            "label": "New York General Business Law 171",
+            "href": "https://www.nysenate.gov/legislation/laws/GBS/171",
+            "note": "Definitions and incidental theatrical-management boundary."
+          },
+          {
+            "label": "New York General Business Law 172",
+            "href": "https://www.nysenate.gov/legislation/laws/GBS/172",
+            "note": "License and issuing authority."
+          }
+        ]
+      },
+      {
+        "name": "Production permits",
+        "officialScope": "California’s film commission supplies rules for state property; New York City identifies categories of filming that require the city’s permit and insurance documentation.",
+        "workplaceBoundary": "A location permit applies to the project and activity, with conditions set by the issuing authority. It is not a personal qualification for directing.",
+        "verificationTips": "Locate and date the jurisdiction’s instructions and identify who files and checks the production documents.",
+        "officialLinks": [
+          {
+            "label": "California Film Commission state permits",
+            "href": "https://film.ca.gov/state-permits/",
+            "note": "State-owned or operated property and application timing."
+          },
+          {
+            "label": "New York City film permit requirements",
+            "href": "https://www.nyc.gov/site/mome/permits/when-permit-required.page",
+            "note": "Distinguishes cases that do and do not require a city permit."
+          },
+          {
+            "label": "New York City film insurance requirements",
+            "href": "https://www.nyc.gov/site/mome/permits/insurance.page",
+            "note": "Production insurance documentation for the city permit process."
+          }
+        ]
+      },
+      {
+        "name": "Union agreement and hiring",
+        "officialScope": "SAG-AFTRA describes signatory resources by production type. BLS describes typical education and experience for producers and directors.",
+        "workplaceBoundary": "A signatory commitment governs a production under an agreement. A degree, resume or reel helps an employer assess preparation and does not supply signatory status.",
+        "verificationTips": "Ask which agreement the production uses, who handles the forms and which personal credits or experience the employer screens.",
+        "officialLinks": [
+          {
+            "label": "SAG-AFTRA Production Center",
+            "href": "https://www.sagaftra.org/production-center",
+            "note": "Agreement types and production resources."
+          },
+          {
+            "label": "SAG-AFTRA sample production checklist",
+            "href": "https://www.sagaftra.org/sites/default/files/new_media_production_checklist_-_sample.pdf",
+            "note": "Checklist headings distinguish stages; sample scope is New Media under Television/Theatrical."
+          },
+          {
+            "label": "BLS Producers and Directors handbook",
+            "href": "https://www.bls.gov/ooh/entertainment-and-sports/producers-and-directors.htm",
+            "note": "Duties distinguish producers and directors; work schedules and experience."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the first approved work and its payment",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Units",
+        "question": "Which days or weeks are guaranteed, and what happens with prep, travel and cancellation?"
+      },
+      {
+        "label": "Agency terms",
+        "question": "What receipts count toward incentives, and when would a confirmed booking become collected pay?"
+      },
+      {
+        "label": "Level",
+        "question": "Does the pay grade distinguish roster responsibility, cost authority or a creative delivery credit?"
+      },
+      {
+        "label": "Supervised access",
+        "question": "Will I make a reviewed breakdown, handle a deal memo or mostly forward correspondence?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check production fit and conditions separately",
+    "summary": "Finding a good change to the plan and tolerating the hours required to make it work are separate decisions.",
+    "skillsHeading": "Skills to practice",
+    "conditionsHeading": "Conditions to verify",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "track": "roleA",
+        "label": "Track a hold clearly",
+        "summary": "Write a confirmed, pending or released status with an owner and date.",
+        "interviewQuestions": [
+          "What records show when an option became a commitment?"
+        ]
+      },
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Separate requests",
+        "summary": "Break a proposed engagement into compensated duties and open terms.",
+        "interviewQuestions": [
+          "How does a new assistant prepare deal points for review?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Do a useful breakdown",
+        "summary": "Extract cast, location and required setup for one scene.",
+        "interviewQuestions": [
+          "Who checks which element would move the schedule?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Trace a change downstream",
+        "summary": "Identify which crew offices need the same version after an update.",
+        "interviewQuestions": [
+          "Who distributes the production's renewed call sheet?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "condition-0",
+        "track": "roleA",
+        "label": "Map roster hours",
+        "summary": "Look at peak booking coverage, backup plans and the number of active clients.",
+        "interviewQuestions": [
+          "Who takes a new request when I am already in a negotiation?"
+        ]
+      },
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Tolerate unresolved terms",
+        "summary": "Consider whether working with ongoing option holds and withdrawals suits you.",
+        "interviewQuestions": [
+          "How does the office escalate a disagreement over client scope?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Map real shoot hours",
+        "summary": "Compare prep, travel, call time and wrap on an actual redacted schedule.",
+        "interviewQuestions": [
+          "Which travel and preparation periods are paid?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleB",
+        "label": "Balance priority conflicts",
+        "summary": "Test whether you want to resolve crew, creative and access pressures together.",
+        "interviewQuestions": [
+          "Who decides what gets cut if the location window changes?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can I place a hold, negotiate a deal memo or give a binding confirmation, and whose client approval governs each step?",
+      "Which creative decision, personnel decision or schedule release would I own on a production day?"
+    ],
+    "crossTrackNote": "An agency coordinator’s scheduling habit transfers to production when it includes capacity, dependencies and approved releases. A producer’s project experience transfers to representation when they learn to negotiate within a client-specific mandate.",
+    "offlinePrintHint": "Print the questions or keep them beside the posting and your work sample."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a half-day production call in five minutes",
+    "summary": "Choose one paper track. Check the California Film Commission’s lead-time and location scope and then use the complete simulated shoot packet. This is a desk exercise with no booking, filming or contact with a venue.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "California state location permit guide: ",
+    "factSummaryHeading": "Offline availability and scene card: ",
+    "publicLinks": [
+      {
+        "label": "California Film Commission state permits",
+        "href": "https://film.ca.gov/state-permits/",
+        "note": "State-owned or operated property and application timing."
+      }
+    ],
+    "showPublicLinkNotes": true,
+    "factSummary": "The public California guide covers filming on state property and tells applicants to plan ahead. The room and exterior below have separate simulated confirmations. Simulated breakdown version 3 has Scene 7, inside interview room during the day, and Scene 8, exterior pickup with the same performer. The signed engagement includes both scenes. An additional sponsor recording has been requested but is outside that scope.\n\nThe agent confirms the performer from 9 a.m. to noon. The venue confirms the interview room from 9 to 10:30 a.m. Scene 7 plus setup takes 75 minutes in that room. The exterior is unavailable in the morning. The director prioritizes Scene 7. The producer approves schedule changes, a coordinator may distribute the approved version and only the performer can approve added recording duties. Travel between locations is irrelevant if only Scene 7 proceeds.",
+    "taskA": {
+      "title": "Representation track",
+      "instruction": "Draft a narrow client update. State the confirmed time and contracted work, what the new request needs and which records production controls."
+    },
+    "taskB": {
+      "title": "Production track",
+      "instruction": "Draft an amended call plan. Determine whether setup and Scene 7 fit, assign the blocked items and name the approvals and release owner."
+    },
+    "rubricTitle": "Check the commitment and schedule",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose one track and meet both common checks plus the two checks for your track.",
+    "rubricItems": [
+      "Common: Refer to breakdown version 3 and the performer’s 9 a.m. to noon window.",
+      "Common: Keep the sponsor recording pending performer approval.",
+      "Track A: Distinguish the contracted two scenes from the proposed additional duty.",
+      "Track A: Confirm availability and route the schedule change to the producer.",
+      "Track B: Schedule Scene 7 from 9 to 10:15 with 15 minutes of room buffer and defer Scene 8.",
+      "Track B: Route producer approval to coordinator distribution and omit the pending recording from release."
+    ],
+    "sampleAnswerALabel": "Track A sample client update: ",
+    "sampleAnswerBLabel": "Track B sample production update: ",
+    "sampleAnswerA": "For breakdown version 3, I can confirm our performer from 9 a.m. to noon. Scenes 7 and 8 are within the engagement. The sponsor recording is a new request and stays open until the performer approves the added duty. I am reporting client availability and existing terms. The producer should determine whether and how to change the schedule, including the exterior that is not available this morning. Please route the requested recording terms separately so they can be reviewed.",
+    "sampleAnswerB": "For version 3, put Scene 7 and setup at 9 to 10:15 a.m. This fits the performer’s 9 a.m. to noon window and leaves 15 minutes before the room closes. Defer Scene 8 because the exterior has no morning access. Keep the sponsor recording out of issued work pending the performer’s approval. The producer can approve this change and the production coordinator can distribute the approved schedule to the affected crew while preserving the previous version."
+  },
+  "tools": {
+    "title": "Decide which production decision to explore",
+    "summary": "Pick a next step you can connect to a job description, a demonstration or an interview.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "See whether working toward deals or creative production feels engaging.",
+        "purposeHint": "Choose an interest-based activity you can try before paying for training.",
+        "ctaLabel": "Explore my activities",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Compare changing calendars, on-site days and client responsibility.",
+        "purposeHint": "Use the work-style prompts to name one condition you need to verify.",
+        "ctaLabel": "Check working preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare two roles",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Choose another career pair",
+        "description": "Compare a production coordinator, casting-related role or another occupation.",
+        "purposeHint": "Use two concrete job profiles when your question is about a neighboring track.",
+        "ctaLabel": "Choose another comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record interview actions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Capture evidence questions about authority, hours and the first reviewed project.",
+        "purposeHint": "Organize interview notes before accepting a booking or crew role.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Open each career profile",
+    "profileLinks": [
+      {
+        "label": "Talent Agents and Business Managers",
+        "href": "/en/career/jobs/agents-and-business-managers-of-artists-performers-and-athletes"
+      },
+      {
+        "label": "Producers and Directors",
+        "href": "/en/career/jobs/producers-and-directors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "Should I choose a higher day rate or a steadier agency salary?",
+      "answer": "Compare guaranteed periods first. An agency base may be paid across a regular salary calendar; an incentive can depend on eligible collection or engagement conditions. A production rate can look high until unpaid prep or project gaps are included. Find the next level’s actual requirements, such as client negotiations under review, budget tracking or coverage decisions. A message relay role may never give you a reviewed deal, while a scheduling entry role may never expose you to why a scene moved. In the same market and grade, build the offer totals from payable days and hours, add only documented expected extras and compare benefits or exclusions separately."
+    },
+    {
+      "id": "producer",
+      "question": "Is a producer the same as a director?",
+      "answer": "They can be the same person on a project. Producing centers on the resources, planning and coordination needed to complete the work. Directing centers on creative execution. Look for a description that names who checks the budget and who chooses the performance or coverage. Check both duties when the title combines them."
+    },
+    {
+      "id": "permit",
+      "question": "Does a production permit give someone permission to book talent?",
+      "answer": "A location permit regulates use of a site or activity within its issuing jurisdiction. A talent arrangement follows the representation rules and the actual engagement agreement. A production’s permission to film, the talent’s agreement to appear and contract conditions for distributing the result are separately documented."
+    },
+    {
+      "id": "entry",
+      "question": "Can agency experience help a first production application?",
+      "answer": "Yes if you can show how you worked through an engagement schedule, a dependency and a change agreed by the right person. A production hiring manager will still need evidence that you can work from a breakdown, connect crew needs with time and location, or deliver a creative result. Include a separate artifact for the production work you intend to do."
+    },
+    {
+      "id": "union",
+      "question": "Does a union production mean everyone has the same agreement?",
+      "answer": "First identify the work and the production type. SAG-AFTRA organizes resources by agreement, and staffing and contract coverage can depend on the project and role. The signatory record is a production matter. The performer’s individual deal and any approved additions still need their own status and owner."
+    },
+    {
+      "id": "automation",
+      "question": "What can scheduling and document tools do in 2026?",
+      "answer": "Final Draft can export script material for Movie Magic Scheduling, and a scheduling system can help organize keyed scenes and resources. An agency spreadsheet can flag overlapping availability entries. A person still validates the performer terms and which work is cleared. Production has to confirm the venue, crew and creative priorities before the approved schedule can circulate. An AI-generated summary should be checked against contracts and the current breakdown before any recipient relies on it."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "U.S. occupations and wage methodology",
+      "links": [
+        {
+          "label": "O*NET occupation tasks, 13-1011.00",
+          "href": "https://www.onetonline.org/link/summary/13-1011.00",
+          "note": "Tasks, reported titles, preparation and work setting."
+        },
+        {
+          "label": "BLS wage data in O*NET, 13-1011.00",
+          "href": "https://www.onetonline.org/link/localwages/13-1011.00",
+          "note": "Annual wage table, United States row, May 2025 national estimates, 10th through 90th percentiles."
+        },
+        {
+          "label": "O*NET occupation tasks, 27-2012.00",
+          "href": "https://www.onetonline.org/link/summary/27-2012.00",
+          "note": "Tasks, reported titles, preparation and work setting."
+        },
+        {
+          "label": "BLS wage data in O*NET, 27-2012.00",
+          "href": "https://www.onetonline.org/link/localwages/27-2012.00",
+          "note": "Annual wage table, United States row, May 2025 national estimates, 10th through 90th percentiles."
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Concepts and wage inclusions and exclusions."
+        },
+        {
+          "label": "BLS percentile wage guidance",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentile interpretation and annualization."
+        },
+        {
+          "label": "BLS Employment Projections Table 1.2",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Use the cited SOC rows for education and related experience categories."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Total costs, grants and scholarships, and the separate treatment of loans."
+        },
+        {
+          "label": "DOL Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program",
+          "note": "Paid job, training and progressive wages for actual registered programs."
+        },
+        {
+          "label": "DOL federal overtime guidance",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay",
+          "note": "Covered, nonexempt employee rules and regular rate."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Work settings, rules and original materials",
+      "links": [
+        {
+          "label": "BLS Producers and Directors handbook",
+          "href": "https://www.bls.gov/ooh/entertainment-and-sports/producers-and-directors.htm",
+          "note": "Duties distinguish producers and directors; work schedules and experience."
+        },
+        {
+          "label": "California Labor Commissioner talent agency license",
+          "href": "https://www.dir.ca.gov/dlse/Talent_Agency_License.html",
+          "note": "Definitions and license requirement, Labor Code 1700.4 and 1700.5."
+        },
+        {
+          "label": "California talent agency laws",
+          "href": "https://www.dir.ca.gov/dlse/talent/Talent_Laws_Relating_to_Talent_Agencies.pdf",
+          "note": "Labor Code 1700.4, 1700.5 and 1700.44(d)."
+        },
+        {
+          "label": "New York General Business Law 171",
+          "href": "https://www.nysenate.gov/legislation/laws/GBS/171",
+          "note": "Definitions and incidental theatrical-management boundary."
+        },
+        {
+          "label": "New York General Business Law 172",
+          "href": "https://www.nysenate.gov/legislation/laws/GBS/172",
+          "note": "License and issuing authority."
+        },
+        {
+          "label": "New York City DCWP employment agency guidance",
+          "href": "https://www.nyc.gov/site/dca/businesses/info-employment-agencies.page",
+          "note": "Agency compliance and statutory links."
+        },
+        {
+          "label": "SAG-AFTRA Production Center",
+          "href": "https://www.sagaftra.org/production-center",
+          "note": "Agreement types and production resources."
+        },
+        {
+          "label": "SAG-AFTRA sample production checklist",
+          "href": "https://www.sagaftra.org/sites/default/files/new_media_production_checklist_-_sample.pdf",
+          "note": "SAG-AFTRA New Media sample production checklist. Pages 1–2 cover pre-production, page 3 covers production records and page 4 covers post-production."
+        },
+        {
+          "label": "Academy Nicholl screenwriting resources",
+          "href": "https://www.oscars.org/nicholl/screenwriting-resources",
+          "note": "Screenplay formatting resources and specimen."
+        },
+        {
+          "label": "California Film Commission state permits",
+          "href": "https://cdn.film.ca.gov/state-permits/",
+          "note": "State-owned or operated property and application timing."
+        },
+        {
+          "label": "New York City film permit requirements",
+          "href": "https://www.nyc.gov/site/mome/permits/when-permit-required.page",
+          "note": "Distinguishes cases that do and do not require a city permit."
+        },
+        {
+          "label": "New York City film insurance requirements",
+          "href": "https://www.nyc.gov/site/mome/permits/insurance.page",
+          "note": "Production insurance documentation for the city permit process."
+        },
+        {
+          "label": "Final Draft export guide",
+          "href": "https://kb.finaldraft.com/hc/en-us/articles/15575252743316-Can-Final-Draft-export-to-Movie-Magic-Scheduling-and-Budgeting",
+          "note": "Exporting to a Movie Magic Scheduling-compatible format."
+        },
+        {
+          "label": "SAG-AFTRA official New Media signatory information",
+          "href": "https://servicesagaftra.custhelp.com/app/answers/detail/a_id/988/kw/New%20Media",
+          "note": "Public companion for the information requested during signatory intake."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolios",
+    "title": "Four weeks to a deal or production sample",
+    "summary": "Use the original screenwriting, permit and signatory materials below. Mark every proposed engagement and production action as a paper simulation.",
+    "tracks": [
+      {
+        "id": "a",
+        "badge": "Track A",
+        "title": "Talent representation",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the California and New York agency rules. Draft a role boundary map identifying which facts you would need in three hypothetical paid or unpaid engagement requests."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make two agency intake rows for the New Media Agreement and Student Film Agreement examples in SAG-AFTRA’s Production Center. For a New Media inquiry, record who will confirm coverage and request the project’s preliminary details. For a Student Film inquiry, ask who is preparing its pre-production cast list. Use the same rows if the union site is unavailable. Set an owner and record what would move each proposed hold to confirmation."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Prepare a two-offer agency intake checklist. For a New Media offer, request the proposed agreement and a script or treatment. For a Student Film offer, request its proposed agreement and the current cast-list information. These are examples from SAG-AFTRA’s public Production Center and New Media signatory guidance. Put the stage, missing documents and review owner on each intake row. Leave eligibility for the producer and union representative to verify."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a short redacted-style deal summary for a paper shoot that includes rehearsal and publicity. Mark separately the terms the performer approved, the two pending items and when each needs its answer."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "badge": "Track B",
+        "title": "Producing or directing",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Compare three activity types on the New York City permit page and use them to build a small scene-location breakdown. List the operational facts the permit screen needs for each activity."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use California Film Commission state-property guidance and New York City’s permit examples to create a two-column location planning brief. Include permissions to check and two lead-time risks."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build a handoff timeline with this digest of SAG-AFTRA’s public New Media sample checklist and signatory guide. Before filming, track the agreement, cast list and any necessary clearance from the union representative. During filming, record performer contracts and the daily time report, Exhibit G. After filming, reconcile the final cast list and flag post-production services that change it. Assign a record owner and a readiness check for each stage. The sample covers work under the New Media Agreement. Confirm terms for an actual project with its representative."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a rehearsal and shooting outline for two short original scenes. Show two creative priorities, a time contingency and a one-page change log explaining how crew gets an approved revision."
+          }
+        ]
+      }
+    ]
+  }
+}

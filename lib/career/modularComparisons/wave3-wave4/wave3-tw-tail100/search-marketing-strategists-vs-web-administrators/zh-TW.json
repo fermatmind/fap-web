@@ -1,0 +1,556 @@
+{
+  "pairId": "search-marketing-strategists-vs-web-administrators",
+  "locale": "zh-TW",
+  "title": "搜尋行銷與 SEO 策略人員 vs 網站維運管理員：兩頁同內容，誰選主網址、誰管理發布版本",
+  "description": "用兩份離線頁首與發布記錄，對照臺灣搜尋行銷策略和網站維運工作的日常、資格與薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "館舍的常設展有兩條路徑，展覽資訊相同，離線樣張卻各宣告自己為標準網址。搜尋行銷與 SEO 策略人員要說明哪條符合網站內容規劃，列建議變動和待觀察事項。網站維運管理員要確認是套版、內容設定或人工複製，保留版本與回復方法，再走正式授權。同一個人可以兼做兩份工作。網站提出的偏好是一個訊號，Google 自行選取標準網址，也無法保證收錄。",
+    "roleA": {
+      "badgeTitle": "搜尋行銷與 SEO 策略人員",
+      "aliases": "SEO 策略、自然搜尋行銷",
+      "keywords": "自然搜尋、標準網址、索引、內容決策",
+      "riasecLabel": "何倫 ECI"
+    },
+    "roleB": {
+      "badgeTitle": "網站維運管理員",
+      "aliases": "Web 維運、網站維護、網站管理",
+      "keywords": "內容管理系統、備份、回復、發布窗",
+      "riasecLabel": "何倫 CIE"
+    },
+    "interviewBoundaryTitle": "面談要一份修改單和回復紀錄",
+    "interviewBoundaryQuestions": [
+      "當頁首偏好與正式路徑衝突，誰決定哪條網址要保留？",
+      "誰保有回到上一版的能力，誰核網站變更？"
+    ],
+    "riasecBoundaryNote": "何倫碼可探索工作興趣。技能、聘任與發文或簽核權仍依工作內容與聘書查證。"
+  },
+  "topology": {
+    "title": "從內容網址偏好到維運放行",
+    "summary": "以館舍常設展雙頁為例，先釐清兩路徑的內容與規劃，再交設定和上架責任。",
+    "ariaLabel": "搜尋行銷與 SEO 策略人員與網站維運管理員的離線交接圖",
+    "leftZoneTitle": "搜尋行銷與 SEO 策略人員",
+    "leftSteps": [
+      {
+        "title": "盤點內容",
+        "detail": "確認正式導航想使用哪一條路徑，列頁面名稱、正文一致及仍需服務的舊入口。"
+      },
+      {
+        "title": "寫偏好",
+        "detail": "說明為何選現行常設展網址、哪些訊號互相衝突，以及哪些規格待設計或內容端核對。"
+      },
+      {
+        "title": "留觀察界線",
+        "detail": "在提案中分內部檢查和搜尋結果觀察，不憑樣張判定外界已收錄。"
+      }
+    ],
+    "centerZoneTitle": "內容路徑及頁首",
+    "upperBridge": {
+      "title": "偏好提案交維運",
+      "line1": "目標路徑、內容等價、例外",
+      "line2": "路徑所有人確認"
+    },
+    "lowerBridge": {
+      "title": "維運還原可驗",
+      "line1": "樣張、備份版號及回復門檻",
+      "line2": "主管核發布，另記索引待觀察"
+    },
+    "rightZoneTitle": "網站維運管理員",
+    "rightSteps": [
+      {
+        "title": "定位設定",
+        "detail": "用兩份離線頁首與設定版次對照，分清共用模板和單頁覆寫，不由路徑名稱推責任。"
+      },
+      {
+        "title": "留備份",
+        "detail": "登記可回復版本、驗收停止點、誰可核定及誰實際安排發布。"
+      },
+      {
+        "title": "封交接單",
+        "detail": "列變更前後、核准與未發布，另一班接手能知道下一個決策時點。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "日常到底在查搜尋效果，還是在守系統版本",
+    "summary": "同一間小館可能一人兼任，辨認兩種產出及可做的變更，再衡量自己想長期扛哪種責任。",
+    "roleAColumn": "搜尋行銷與 SEO 策略人員",
+    "roleBColumn": "網站維運管理員",
+    "expandButtonLabel": "展開3列對照",
+    "collapseButtonLabel": "收合進階對照",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "主要文件",
+        "roleA": "交頁面清單、搜尋目的、正式入口、重複內容及優先順序。提案可附假設順序和要找的證據，續辦者讀到就知道哪一類流量受到影響。",
+        "roleB": "交變更單、版本號、備份清單、維護時段及聯絡窗口。接手者要能知道是哪一處設定改的、出錯回到哪一版及誰通知館方。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "一線工具",
+        "roleA": "用試算表、離線 HTML、資料字典和內容優先表，對正式入口、頁首宣告及人能看見的內容。看不到的外部搜尋結果留待有授權後獨立觀察。",
+        "roleB": "用內容管理系統版本、備份紀錄、變更時程與本機預覽。遇到匯入後顯示兩種頁首，保留當時版號與覆寫差異並回查哪班有核權。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "授權與核可",
+        "roleA": "可以向內容負責人建議偏好網址，列證據及待觀察影響。跨部門決策要問保留哪些活動連結，舊網址還有讀者會不會失去入口。",
+        "roleB": "備份、套用、檢查或回復依維運職權。輸出雙頁版本及回復點，何時切換由當案管理者核准，別只在口頭交班聲稱已完成。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "異常與代價",
+        "roleA": "假如只看路徑長短便改偏好，仍須接住不一致的站內連結和不同讀者找舊頁的需要，且要花時間查網站訊號與 Google 判讀的差距。",
+        "roleB": "忘了記回復版次或把其他頁一併換了，可能造成館方誤用舊入口。維運要顧急件、回復與公告，也需要能影響發布安排。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "學歷與作品",
+        "roleA": "行銷、傳播、統計或資訊訓練有用，雇主可重視跨內容、資料與工程的作品。從寫稿轉入，重練把搜尋需求落到頁面及可追的成效假設。",
+        "roleB": "資訊、網路、資管訓練有助於讀系統與文書，企業亦可看實際維運紀錄。從內容上稿轉入前，練分辨內容設定與模板、保存變更紀錄。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "可能的輪班",
+        "roleA": "檔期和改版撞在同一週時，可能要向幾個單位解釋近期資料波動。只想交一份分析就結案的人，會遇到成效證據累積慢的成本。",
+        "roleB": "機關或委外服務有發布時段和應變需求。窗口追問誰可動版本時，你可能得找核准、重開紀錄並在下班前整理交接。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "何時拉另一個角色",
+        "roleA": "同一張頁面看起來正常、資料卻把它當兩條入口時，帶內容、頁首和導航證據找維運。若主辦活動跨年度，另請內容端辨識是否同案。",
+        "roleB": "同一模板波及很多頁時，先查變更影響與贊助或正式入口的例外。由策略端協調偏好，到維運再把適用範圍落回設定表。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "下一級工作",
+        "roleA": "跨站做規格、定優先，向各部門交哪些判讀會變和如何核對。作品要包含撤回方案和修復優先順序，能說清為何安排資源。",
+        "roleB": "從單頁管理轉到共用服務維護，可交承包廠商驗收表、排程與交班補強，負責多人一致執行及保管紀錄。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "展覽內容相同，兩份頁首宣告相反",
+    "summary": "市立館舍的常設展搬到正式路徑，庫存樣張裡保留舊展覽路徑。兩頁正文逐段相同。",
+    "triggerLabel": "情境起點：",
+    "triggerBody": "十時拿到樣張三版。舊 /exhibit 自指、新 /collection 自指，正式選單連新路徑。備份二版可取，尚未核發布。",
+    "triggerCaveat": "個案是合成離線文件。展覽在網路的檢索、索引與呈現均未取證。",
+    "rows": [
+      {
+        "stage": "核建議",
+        "roleLabel": "搜尋策略",
+        "tone": "roleA",
+        "verifiedFacts": "兩份正文相同，導航主入口是新路徑。",
+        "openGaps": "Google 選取哪條、是否收錄都未觀測。",
+        "actionAndApproval": "與內容權責確認偏好，寫出兩個頁首訊號相衝之處。"
+      },
+      {
+        "stage": "核設定",
+        "roleLabel": "網站維運",
+        "tone": "roleB",
+        "verifiedFacts": "三版顯示自指異常，另有二版備份。",
+        "openGaps": "共用模板或單頁欄位需再查。",
+        "actionAndApproval": "比較離線設定，撰驗收與回復點，呈主管核變更。"
+      },
+      {
+        "stage": "交發布班",
+        "roleLabel": "網站主管",
+        "tone": "neutral",
+        "verifiedFacts": "尚無變更核可，既有狀態僅見樣張。",
+        "openGaps": "可安排時段及正式查核人仍待定。",
+        "actionAndApproval": "由主管核後交接，發現正式選單或非目標頁偏移便停並核回復。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "確認交接完成的條件",
+    "recoveryAcceptanceCriteria": "逐筆對雙頁顯示和偏好、導航／正文、備份版號，確認主管核准前誰能做什麼。換班時另留外部搜尋判讀需要的觀察。",
+    "defenseLayerNote": "同一資產分兩種驗收：網站端看設定是否一致、異常有無回復點。搜尋端另查公開訊號，不能從樣張讀出收錄保證。"
+  },
+  "payAndCerts": {
+    "title": "搜尋策略、維運及網站職等如何算",
+    "summary": "廣告行銷與資通寬類僅能看市場背景。館舍、政府委外、資服公司與品牌內部的聘任層級可不同。",
+    "salaryHeading": "臺灣受僱薪資原表怎麼讀",
+    "salaryBody": "勞動部正式原表中，「廣告及行銷專業人員（含企劃）」表 3 為 53,609 元與 81.5 萬元，表 15 的廣告業及市場研究業子欄為 48,580 元與 62.6 萬元。包含廣告與行銷專才，未拆搜尋行銷或 SEO。「資訊及通訊專業人員」表 3 為 75,442 元與 121.3 萬元，表 12 的資訊服務業子欄為 104,790 元與 150.2 萬元。同列含系統分析、程式、資料庫及網路專業人員，未拆網站維運。前一數值是 114 年 7 月全時受僱經常性薪資平均（新臺幣元），後一數值是 113 年全年都在職者的平均薪資所得（新臺幣萬元，不含加班費）。各類受僱者和行業組成不同，無法換算這兩個職稱的實際薪差。\n\n策略職向雇主拆固定薪、自然搜尋範圍、內容責任、專案達標與年終。維運職拆底薪、夜間或例假出勤方式、值班津貼及備份演練。若本來只談上稿，後續要接 CMS 服務與假日事件，先請雇主重算每月承擔與代班。\n\n排同城、相近人數及服務範圍的職缺再比年額。將可預期的固定薪、可證績效、值班次數和通勤時間分欄。搜尋策略還要問報表、跨組會議與需要管理的代理商。維運問復原誰核及多久要回覆。",
+    "certs": [
+      {
+        "name": "搜尋行銷的訓練與職責",
+        "officialScope": "一般 SEO 策略工作無通用法定執照。臺灣 iCAP 的 SEO 網站優化職能可了解相關能力，雇主可重視商管、數位行銷或企劃專長。",
+        "workplaceBoundary": "課程結業與工作授權分開。接可以核網址、內容分工與評估預算的職位，需交實際提案和風險取捨。",
+        "verificationTips": "面談看受聘者是寫頁面、做營運判讀或管整體搜尋策略，請對方給一份已去識別的決策流程。"
+      },
+      {
+        "name": "網站管理與機關規範",
+        "officialScope": "讀維護職缺時，逐項確認資訊訓練、CMS 管理、備份與交班經驗。數位發展部政府網站服務管理規範另有適用範圍。",
+        "workplaceBoundary": "私人公司可擬類似內規，門檻由雇主及案約確定。接政府網站須檢查維運角色和案內交付。",
+        "verificationTips": "請主管說明發布、代班、回復及驗收時點，查看書面授權和版本管理規則。"
+      }
+    ],
+    "interviewChecklistTitle": "從職缺和聘書核對",
+    "interviewChecklistQuestions": [
+      {
+        "label": "1",
+        "question": "決策最後誰簽？"
+      },
+      {
+        "label": "2",
+        "question": "發布若延後，核定和待命怎麼算？"
+      },
+      {
+        "label": "3",
+        "question": "雇主接受怎樣的去識別作品？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "用一頁變更單判斷你更願意扛哪段",
+    "summary": "拿相同內容的兩張離線頁面。試寫偏好提案，再試替別人保存可以回到前版的線索。",
+    "skillsHeading": "可以練習的技能",
+    "skillsOptions": [
+      {
+        "label": "整理路徑衝突",
+        "summary": "比對正式選單、內容、舊連結和頁首。",
+        "track": "roleA",
+        "id": "check-1",
+        "interviewQuestions": [
+          "跨年活動哪些網址要保留？"
+        ]
+      },
+      {
+        "label": "寫可核的成效假設",
+        "summary": "把偏好是否一致和是否有流量分開。",
+        "track": "roleA",
+        "id": "check-2",
+        "interviewQuestions": [
+          "誰有權截取正式觀測資料？"
+        ]
+      },
+      {
+        "label": "辨識版本來源",
+        "summary": "把模板跟單頁覆寫分兩欄。",
+        "track": "roleB",
+        "id": "check-3",
+        "interviewQuestions": [
+          "不同單位如何知道同一改動？"
+        ]
+      },
+      {
+        "label": "建立回復條件",
+        "summary": "寫驗收失敗時的版本、核決與交接。",
+        "track": "roleB",
+        "id": "check-4",
+        "interviewQuestions": [
+          "發現別頁跑版找誰確認回復？"
+        ]
+      }
+    ],
+    "conditionsHeading": "需要接受的工作條件",
+    "conditionsOptions": [
+      {
+        "label": "接受需求互撞",
+        "summary": "活動小組與網站負責人可能認定不同入口。",
+        "track": "roleA",
+        "id": "check-5",
+        "interviewQuestions": [
+          "決策最後誰簽？"
+        ]
+      },
+      {
+        "label": "接受值班與時段",
+        "summary": "確認晚間、週末以及替班責任。",
+        "track": "roleB",
+        "id": "check-6",
+        "interviewQuestions": [
+          "發布若延後，核定和待命怎麼算？"
+        ]
+      },
+      {
+        "label": "舊內容交接",
+        "summary": "保留改前可重讀的離線資料。",
+        "track": "common",
+        "id": "check-7",
+        "interviewQuestions": [
+          "雇主接受怎樣的去識別作品？"
+        ]
+      },
+      {
+        "label": "等待觀察",
+        "summary": "樣張驗收和外部搜尋觀察各有時程。",
+        "track": "common",
+        "id": "check-8",
+        "interviewQuestions": [
+          "對方會因當日流量就把工作算失敗嗎？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "當頁首偏好與正式路徑衝突，誰決定哪條網址要保留？",
+      "誰保有回到上一版的能力，誰核網站變更？"
+    ],
+    "crossTrackNote": "如職缺同時有兩軌工作，逐項問出主要責任、交接對象及有權核定的人。",
+    "offlinePrintHint": "可把勾選結果、實際案例與未回答的面談題存成一張紙。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：展覽頁的雙自指",
+    "summary": "選一軌，讀公開文件或用下方離線摘要。用兩份自造頁首比對，無需登入、使用檢查工具或碰真正網址。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公開文件：",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "Google 搜尋中心｜標準網址",
+        "href": "https://developers.google.com/search/docs/crawling-indexing/canonicalization?hl=zh-tw",
+        "note": "標準網址選擇、重複頁面及網站偏好是不同層次。"
+      },
+      {
+        "label": "數位發展部｜政府網站服務管理",
+        "href": "https://web.moda.gov.tw/digital-affairs/digital-service/guide/380",
+        "note": "政府網站服務管理規範與維運指引。適用範圍見原件。"
+      }
+    ],
+    "factSummaryHeading": "題面與離線資料：",
+    "factSummary": "Google 官方說明標準網址是從重複頁中選出的代表。網站可用標記表達偏好，Google 可能選不同代表。政府網站管理原件列機關網站管理責任，實際核定依各機關。\n\n十時、館舍樣張三版。舊 /exhibit 的 canonical 是 /exhibit，新 /collection 的 canonical 是 /collection。正文逐段相同，正式選單已連 /collection。二版備份可取，發布尚未核准，索引結果無證據。十一時再查。內容負責人確認偏好，維運管設定及回復，網站主管核發布。",
+    "taskA": {
+      "title": "A 軌｜偏好備忘",
+      "instruction": "寫時點、版本、兩頁訊號和正式選單。解釋偏好、請誰確認，記發布與索引狀態及十一時查什麼。"
+    },
+    "taskB": {
+      "title": "B 軌｜版本單",
+      "instruction": "寫時點、兩版、兩頁訊號和正式選單，提出調整驗收和回復點。寫誰核發布、索引狀態及十一時查什麼。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，共用兩項加上所選軌兩項都完成才算通過。",
+    "rubricItems": [
+      "共用：十時三版、正文相同、兩路徑各自指，正式選單是新路徑。",
+      "共用：發布未核，索引無證，十一時再查。",
+      "A軌：以正式選單建議新路徑作偏好，交內容負責人確認。",
+      "A軌：查兩處標記是否同向。保留 Google 可自行選擇，索引無保證。",
+      "B軌：回復點二版。改前核設定，驗收兩頁頁首及正式選單是否相符。",
+      "B軌：交網站主管核發布，未核只做離線差異與回復計畫。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "十時三版，兩正文相同，舊展覽與新館藏路徑各自指，正式選單通往新館藏。請內容負責人確認新路徑為偏好，十一時拿離線頁首再查兩標記能否同向。網站主管尚未核發布，Google 可自行選代表，現在沒有收錄證據，也無收錄保證。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "十時三版，正文相同，舊展覽和新館藏各自指，正式選單連新館藏。二版存回復點。十一時比對哪些欄可離線調整及驗收兩頁頁首和正式選單，留設定差異。發布仍由網站主管核，未核只交離線版控與回復計畫。索引未觀測。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 天作品",
+    "title": "四週做搜尋判讀檔或維運交班包",
+    "summary": "素材可用下方 Google／數發部原件和全自造 HTML。找同學照單回讀，無需使用正式網站工具或帳戶。",
+    "tracks": [
+      {
+        "id": "portfolio-1",
+        "title": "搜尋行銷與 SEO 策略人員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "選市集、常設館藏、公共開放三個自編資訊需求，畫可查詢的導航圖，指定服務、受眾與分類。提交一張四頁導覽藍圖，不沿用題面的兩頁。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用四至六頁自造目錄做內容盤點。至少含一份重複的價目、一個必留的售票說明、另一個獨立報名，引用 Google 指定標準網址「最佳做法」決定要合併的證據、保留頁及審閱人。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "製作有先後順位的內容審查清單，提供兩個不同使用情境和判定取捨，讓同學依題件找消失資訊。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "做改版前後搜尋交接紀要，列設定已驗與索引待觀測欄，借助自造一週紀錄驗收有無混用狀態。"
+          }
+        ]
+      },
+      {
+        "id": "portfolio-2",
+        "title": "網站維運管理員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "交一份使用私人電腦建立的版號與備份清冊，讓同學從兩張樣本判斷當前版本和可回復版本。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "寫發布核決圖，分內容所有人、主管、維運及下一班，指定哪些動作必須有書面核可。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "依數發部網站管理文件，交一份自編市集活動的交班包。讓版 8 的固定開放資訊與版 9 臨時服務分開，附備份版本、兩欄前後變更、發布核准點與下一班查看方式。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "用同一自編市集交班包做回復演練。若版 9 缺核准而版 8 有完整原證，讓同伴找應恢復的版號、可核回復的人和告知時點。有新服務尚未承接時補一欄例外。"
+          }
+        ]
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "從內容編輯能直接轉 SEO，或從上稿轉維運嗎？",
+      "answer": "可從內容工作累積，但要看職缺的最低門檻。搜尋策略拿能交接的路徑、需求及證據框架。維運帶出備份、回復與授權流程。部分雇主偏好行銷、資訊相關科系或經驗，年資與實際可核技能要分開問。"
+    },
+    {
+      "id": "faq-2",
+      "question": "同城比較搜尋行銷和網站維運，薪水怎麼拆？",
+      "answer": "先看書面底薪、保證月數，再拆搜尋績效與維運夜間待命及加班給付。定級問是否有入口預算責任，或核發版、更版回復與交班。只有抄報表或裝外掛、拿不到舊版與核變更權的職缺按基礎支援估。同城同級用「保證年額 ÷ 含輪值、例會和異常處理的估計工時」，記替班與延期條款。"
+    },
+    {
+      "id": "faq-3",
+      "question": "責任加大後的職涯與價格差在哪？",
+      "answer": "搜尋可負責內容預算、跨站策略與排序，維運可管發布、委外服務及故障回復。責任提升時應問權限、輪值人數和主管核准如何變化，薪級與市面職稱需在同機構層級看。"
+    },
+    {
+      "id": "faq-4",
+      "question": "應避免哪一種職缺？",
+      "answer": "把裝一個外掛或回收單週流量當全站工作的唯一成績，忽略內容分工和搜尋限制。或掛維運名義、要求假日隨傳隨到卻無替班與回復權限。用一筆變更單請對方說完整流程。"
+    },
+    {
+      "id": "faq-5",
+      "question": "哪種聘書比較容易做同城比較？",
+      "answer": "找同城市、同網站規模、同聘任層級與相近工作週期。用保障年額與實際值班或報告工時相比，外包服務填案約期限、待命方式與費用，另外記還沒問到的條件。"
+    },
+    {
+      "id": "faq-6",
+      "question": "2026 年哪些工具能協助，最後由誰負責？",
+      "answer": "AI 能把離線頁首或維護紀錄整理成對照初稿。搜尋策略提出偏好與假設，維運查版本和回復，主管核可發布。Google 官方指出具備一般 SEO 條件仍無收錄或 AI 引用保證。"
+    }
+  ],
+  "tools": {
+    "title": "選下一個職涯探索工具",
+    "summary": "拿相同內容的兩張離線頁面。試寫偏好提案，再試替別人保存可以回到前版的線索。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "興趣｜60 題",
+        "meta": "興趣｜60 題",
+        "tone": "neutral",
+        "title": "何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "purposeHint": "想找到有興趣的活動",
+        "description": "先找想投時間的工作活動，縮窄方向。",
+        "ctaLabel": "查看工作興趣"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式｜94 題",
+        "meta": "工作方式｜94 題",
+        "tone": "accent",
+        "title": "職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "purposeHint": "在意環境與工時",
+        "description": "將工作方式和實際職缺條件並排。",
+        "ctaLabel": "對照工作方式"
+      },
+      {
+        "id": "compare",
+        "badge": "任選兩職業",
+        "meta": "任選兩職業",
+        "tone": "roleA",
+        "title": "職業對照工具",
+        "href": "/zh-TW/career/compare",
+        "purposeHint": "搜尋時看見另一種職務",
+        "description": "另選兩個職業查各自的工作產出。",
+        "ctaLabel": "另選兩職業"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談及作品",
+        "meta": "面談及作品",
+        "tone": "roleB",
+        "title": "職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet",
+        "purposeHint": "要帶問題去找雇主",
+        "description": "留下面談要問的技能、職缺和查證動作。",
+        "ctaLabel": "填職業探索工作表"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業的完整介紹",
+    "profileLinks": [
+      {
+        "label": "搜尋行銷與 SEO 策略人員",
+        "href": "/zh-TW/career/jobs/search-marketing-strategists"
+      },
+      {
+        "label": "網站維運管理員",
+        "href": "/zh-TW/career/jobs/web-administrators"
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "臺灣薪資調查正式原件",
+      "links": [
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式全文",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30",
+          "note": "詳細表 3 位於印刷頁 6–11，薪資口徑及行業分欄可回讀同一正式報告。"
+        },
+        {
+          "label": "勞動部｜表 15 廣告業及市場研究業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435015.ods",
+          "note": "廣告及行銷專業人員（含企劃），表 3 原表列 71（74,743 人），表 15 原表列 46／試算表資料列 44（5,389 人）。工時與職業範圍以正式調查說明為準。"
+        },
+        {
+          "label": "勞動部｜表 12 資訊服務業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435012.ods",
+          "note": "資訊及通訊專業人員，表 3 原表列 73（159,804 人），表 12 原表列 31／試算表資料列 29（13,638 人）。工時與職業範圍以正式調查說明為準。"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "工作內容與制度原件",
+      "links": [
+        {
+          "label": "Google 搜尋中心｜標準網址",
+          "href": "https://developers.google.com/search/docs/crawling-indexing/canonicalization?hl=zh-tw",
+          "note": "標準網址選擇、重複頁面及網站偏好是不同層次。"
+        },
+        {
+          "label": "數位發展部｜政府網站服務管理",
+          "href": "https://web.moda.gov.tw/digital-affairs/digital-service/guide/380",
+          "note": "政府網站服務管理規範與維運指引。適用範圍見原件。"
+        },
+        {
+          "label": "勞發署 iCAP｜網站管理維護人員",
+          "href": "https://icap.wda.gov.tw/File/datum/105032001v4.pdf#page=1",
+          "note": "首頁列維運責任，任務可作職涯能力對照。"
+        },
+        {
+          "label": "勞發署 iCAP｜SEO 網站優化工程人員",
+          "href": "https://icap.wda.gov.tw/ap/resources_datum_list_detail.php?I=IDC3512-001v2",
+          "note": "臺灣職能參照，策略職與執行職的實際範圍依雇主。"
+        },
+        {
+          "label": "Google 搜尋中心｜AI 功能",
+          "href": "https://developers.google.com/search/docs/appearance/ai-features?hl=zh-tw",
+          "note": "依一般搜尋基礎，符合條件仍不保證檢索、收錄、呈現或引用。"
+        },
+        {
+          "label": "Google｜指定標準網址的最佳做法",
+          "href": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls?hl=zh-tw#best-practices",
+          "note": "重複與相似網址的偏好及一致站內連結。"
+        }
+      ]
+    }
+  ]
+}

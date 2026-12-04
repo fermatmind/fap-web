@@ -1,0 +1,591 @@
+{
+  "pairId": "manicurists-and-pedicurists-vs-shampooers",
+  "locale": "en",
+  "title": "Manicurists and Pedicurists vs. Shampooers: Nail Finish or Hair Handoff?",
+  "shortTitle": "Manicurists and Pedicurists vs. Shampooers",
+  "description": "Compare nail services and shampoo work by daily tasks, US employee wages, state licenses and paper-only career exercises.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A guest wants a neat nail finish; another sits at a shampoo bowl before a haircut. One job centers on the nail service and its record, while the other centers on washing hair and handing the guest to the next step. Choose by the work you want to repeat, the conditions you can accept and the state rules that apply.",
+    "roleA": {
+      "badgeTitle": "Manicurists and Pedicurists",
+      "riasecLabel": "Holland RCS",
+      "aliases": "Nail technician",
+      "keywords": "Nail shape, polish, service record, sanitation"
+    },
+    "roleB": {
+      "badgeTitle": "Shampooers",
+      "riasecLabel": "Holland RSC",
+      "aliases": "Shampooer",
+      "keywords": "Shampoo bowl, conditioner, towels, handoff"
+    },
+    "interviewBoundaryTitle": "Ask about the actual appointment",
+    "interviewBoundaryQuestions": [
+      "Which nail services and station records would I own, and which credential is required?",
+      "What happens after the wash, and who approves an extra service or a schedule change?"
+    ],
+    "riasecBoundaryNote": "The badges rank the three largest FermatMind interest dimensions. Independent short codes are RC for nail work and RSC for shampoo work. Interests help exploration; they do not prove skill, licensure or authority."
+  },
+  "matrix": {
+    "title": "Compare the work behind each appointment",
+    "summary": "Seven dimensions cover the deliverable, tools, employers and handoffs, plus working conditions, entry and career movement.",
+    "roleAColumn": "Manicurists and Pedicurists",
+    "roleBColumn": "Shampooers",
+    "expandButtonLabel": "Show 3 more dimensions",
+    "collapseButtonLabel": "Hide working conditions, entry and career movement",
+    "rows": [
+      {
+        "id": "0",
+        "dimension": "Finished service",
+        "roleA": "A nail provider works toward the requested shape and finish, whether a manicure or pedicure. The tangible result includes the agreed appearance and a record of what was requested and used. The provider also resets the station according to the workplace process.",
+        "roleB": "A shampooer works at the wash station and hands the guest back into the hair appointment. The work is to confirm the booked service, prepare the station, wash and condition within assigned scope, and communicate what remains for the next provider.",
+        "defaultVisible": true
+      },
+      {
+        "id": "1",
+        "dimension": "Tools and materials",
+        "roleA": "Files and emery boards, polish and brushes, service records and station supplies help organize a detailed finish. Product choice and sanitation are part of the real work; this paper comparison is not a tutorial or a substitute for a licensed program.",
+        "roleB": "Shampoo bowls, shampoo, conditioner and towels organize the wash. A salon intake form can record previous wash frequency and product names, but a form does not authorize a worker to decide an additional service or resolve a medical question.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Employers and appointment mix",
+        "roleA": "A nail salon or spa may book standalone nail appointments; a mixed-service business can offer nail and hair services together. A particular opening may involve reception or inventory as well. Read the actual duties rather than assuming the whole shift consists of polishing.",
+        "roleB": "A hair salon or spa may assign the wash as one stage in a longer appointment. Some positions also list preparation, client communication or cleanup. Whether the same worker performs hair services beyond washing depends on the actual role and state rules.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Authority and handoff",
+        "roleA": "Record what the guest requested and the booked service. If an added service changes timing or scope, route it through the person authorized by the workplace. A training certificate or job title alone does not authorize practicing a regulated service.",
+        "roleB": "Communicate a request and the wash status to the designated provider or desk. Do not promise another person’s appointment time or assume that a service is authorized. A fictional handoff later on this page uses an imagined desk lead solely to illustrate the distinction.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Work setting and friction",
+        "roleA": "Close visual work, repetitive hand movements and product exposure can matter alongside customer-facing communication. Ask how the station is ventilated, how cleaning time is scheduled, and whether the appointment calendar leaves room to reset before the next guest.",
+        "roleB": "A wash station involves proximity to guests and standing; ask how shifts are staffed, whether scheduled breaks are possible and how towels and stations are replenished. Guest comfort, pace and coordination with the next provider are part of the work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "5",
+        "dimension": "Training and entry",
+        "roleA": "A state-regulated nail service may require training, an examination and an issued credential before independent paid practice. California and Texas examples below have different hours and exams. Compare net school cost and paid time, not simply the length printed on a brochure.",
+        "roleB": "Whether shampooing alone requires a credential changes by state. Texas says shampooing and conditioning alone are not licensed; California lists eligible licensees and apprentices. An employer may require additional training or assign duties beyond this narrow task.",
+        "defaultVisible": false
+      },
+      {
+        "id": "6",
+        "dimension": "Career movement and tradeoffs",
+        "roleA": "Moving into a specialty or a mixed service position can require further approved training or a different credential. Ask which core service a new hire will actually practice, how performance is reviewed, and what support exists for learning under the rules.",
+        "roleB": "A shampoo position can expose a person to the flow of a hair appointment. It does not by itself establish qualification to cut or color hair or perform nails. Explore the next role by checking its actual responsibilities, state eligibility, training cost and paid schedule.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "topology": {
+    "title": "How a shared appointment moves",
+    "summary": "In this imagined salon, the assigned provider and desk follow workplace procedures. A request is not an approved booking.",
+    "ariaLabel": "Two three-step paths show the handoff between hair and nail services.",
+    "leftZoneTitle": "Nail service",
+    "leftSteps": [
+      {
+        "title": "Review booking",
+        "detail": "Identify the booked nail service."
+      },
+      {
+        "title": "Check scope",
+        "detail": "Assigned provider checks the request and timing."
+      },
+      {
+        "title": "Record outcome",
+        "detail": "Document only an agreed and authorized change."
+      }
+    ],
+    "centerZoneTitle": "Guest appointment",
+    "upperBridge": {
+      "title": "Request",
+      "line1": "Guest asks for a change",
+      "line2": "Desk receives it"
+    },
+    "lowerBridge": {
+      "title": "Response",
+      "line1": "Provider checks capacity",
+      "line2": "Guest agrees before change"
+    },
+    "rightZoneTitle": "Hair wash",
+    "rightSteps": [
+      {
+        "title": "Check booking",
+        "detail": "Confirm the wash and time."
+      },
+      {
+        "title": "Prepare handoff",
+        "detail": "Record a request without approving it."
+      },
+      {
+        "title": "Return update",
+        "detail": "Pass the status to the assigned desk."
+      }
+    ]
+  },
+  "incident": {
+    "title": "A request at the wash station",
+    "summary": "This paper example is synthetic. The desk lead is an imagined role and its permission is an assumption for this exercise.",
+    "triggerLabel": "Request: ",
+    "triggerBody": "A guest asks to add 15 minutes of polish removal to a nail appointment. The shampooer records the request and routes it; the provider checks the schedule before the desk lead confirms anything.",
+    "triggerCaveat": "The job title does not establish a credential or authority to change a booking.",
+    "rows": [
+      {
+        "stage": "Receive",
+        "roleLabel": "Shampooer",
+        "tone": "roleB",
+        "verifiedFacts": "A wash is booked and an extra nail service is requested.",
+        "openGaps": "The nail provider has not checked capacity.",
+        "actionAndApproval": "Pass the request to the desk lead; do not promise the additional service."
+      },
+      {
+        "stage": "Review",
+        "roleLabel": "Nail provider",
+        "tone": "roleA",
+        "verifiedFacts": "The nail appointment and next booking have fixed starting times in the scenario.",
+        "openGaps": "A change has not been agreed.",
+        "actionAndApproval": "Check capacity and report the conflict to the desk; the guest must agree to a proposed change."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When can the schedule be updated?",
+    "recoveryAcceptanceCriteria": "Only when the assigned provider has checked capacity, the desk lead is authorized under the scenario and the guest agrees. Otherwise retain the original booking and mark the request pending.",
+    "defenseLayerNote": "Real workplaces determine their own procedures; verify service scope and establishment requirements independently."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry and the cost of getting started",
+    "summary": "Read wages as employee distributions, then compare the actual cost and duration of the route in your state.",
+    "salaryHeading": "What the wage data does and does not say",
+    "salaryBody": "May 2025 BLS OEWS wage-and-salary employee estimates for the two exact occupations overlap: the U.S. nail 25th percentile ($34,010) lies below the shampoo 75th ($35,550). For the 10th, 25th, median, 75th and 90th annual percentiles, nails are $28,920 / $34,010 / $35,760 / $41,650 / $50,140 and shampooers are $23,110 / $28,550 / $32,600 / $35,550 / $38,240. California gives nails $34,840 / $35,480 / $36,630 / $39,590 / $47,260 and shampooers $35,040 / $37,080 / $37,080 / $37,080 / $37,600. Texas gives nails $18,950 / $30,780 / $34,040 / $38,900 / $48,510 and shampooers $18,200 / $25,600 / $31,200 / $31,200 / $31,200. Same market, year and unit make distributions comparable, but subtracting medians is not a prediction of one person's pay. Annual figures generally assume 2,080 hours and do not promise actual hours. OEWS excludes self-employed people and unincorporated owners. Straight-time wages include reported tips and commissions but exclude overtime premium pay and benefits. O*NET reproduces BLS 2025; direct BLS detailed files were inaccessible in this session.\n\nA salon employee offer can combine an hourly rate or salary with tips and production incentives, depending on the actual written terms and law. A nail service includes a finish and client record; a wash appointment can form one part of a longer hair service. Neither job title establishes a particular tip share, commission, schedule or business ownership. For same-city offers, put paid hours, service and reset time, cancellation policy, tip distribution, deductions, benefits and commuting costs on the same weekly basis. Treat booth rental as a business-cost calculation rather than employee wage. Confirm whether the offer pays for training, downtime and sanitation as well as booked appointments.\n\nIllustrative five-year cash-flow model, not a wage forecast: assume a Texas nail-school route with $6,000 net school and exam cost paid in year 1, no borrowing, zero work income while learning for six months and $30,000 annual gross once employed. That is $15,000 gross in year 1 and $30,000 each in years 2–5, so five-year cumulative gross less cost is $15,000 + 4 × $30,000 − $6,000 = $129,000. The comparison shampoo route assumes immediate lawful shampoo-only employment, $0 training cost, $28,000 gross per year for all five years: 5 × $28,000 = $140,000, an $11,000 illustrative difference. The figures are assumptions rather than offers or estimates of specific school costs. Both exclude taxes, living expenses, benefits and raises. Change hours, paid training, borrowing, costs and wages before using; interest, delayed licensure and attrition can materially change the result. Texas scope and school route do not transfer automatically to California.",
+    "certs": [
+      {
+        "name": "California nail license",
+        "officialScope": "A board-approved nail school route requires at least 400 hours; the Board identifies other eligibility routes. Passing the written exam and receiving a license are separate from completing training.",
+        "workplaceBoundary": "A certificate of attendance does not itself authorize paid nail services. The Board also lists cosmetologists within nail scope.",
+        "verificationTips": "Use the Board license requirements and FAQ; verify individual and establishment status.",
+        "officialLinks": [
+          {
+            "label": "California Board requirements",
+            "href": "https://barbercosmo.ca.gov/applicants/license_requirements.shtml",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Texas manicurist",
+        "officialScope": "The Texas school route requires 600 hours and written and practical examinations. TDLR lists which licenses cover nail services.",
+        "workplaceBoundary": "Training eligibility and an issued license are distinct. Nail work and shampoo-only work have different state rules.",
+        "verificationTips": "Read TDLR scope and application guidance for the actual service.",
+        "officialLinks": [
+          {
+            "label": "Texas application",
+            "href": "https://www.tdlr.texas.gov/barbering-and-cosmetology/individuals/apply-manicurist.htm",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Hair washing scope",
+        "officialScope": "California lists licensed barbers, cosmetologists, hairstylists and specified apprentices for washing consumers’ hair. Texas says shampooing and conditioning alone do not require a license.",
+        "workplaceBoundary": "Additional duties and establishment rules may differ; a job title does not prove a person holds an eligible license.",
+        "verificationTips": "Check the current state Board and actual duties before accepting an offer.",
+        "officialLinks": [
+          {
+            "label": "California Board FAQ",
+            "href": "https://www.barbercosmo.ca.gov/forms_pubs/publications/faqs",
+            "note": ""
+          },
+          {
+            "label": "Texas regulated services",
+            "href": "https://www.tdlr.texas.gov/barbering-and-cosmetology/who-regulates-what.htm",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare written terms",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Time",
+        "question": "Are training, cleaning and waiting time paid, and how many hours are guaranteed?"
+      },
+      {
+        "label": "Pay",
+        "question": "How are tips and commissions distributed and what deductions apply?"
+      },
+      {
+        "label": "Entry",
+        "question": "What is the program net cost and when can I lawfully begin the assigned duties?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Make a paper portfolio in four weeks",
+    "summary": "Both tracks are enabled because public task descriptions and forms support safe paper artifacts. Use synthetic facts only: no real clients, personal information or physical services. At day 30, name a task you would repeat, one condition to verify, one license question and a lawful next learning step. This is exploration, not a credential.",
+    "tracks": [
+      {
+        "id": "nails",
+        "title": "Nail service track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Copy the public nail treatment record headings into a blank synthetic worksheet. Make three invented records without names, contact details or health information. Acceptance: each row has a date, requested service and unknown markers; none says a service was performed."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Invent opening counts and use of polish bottles and files for three appointments on paper. Deliver a stock ledger. Acceptance: opening stock minus simulated use equals closing stock for each item; leave missing quantities unknown."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a California and Texas school-route comparison using the state links. Acceptance: show the respective 400 and 600 school hours, distinguish exam requirements and show that course completion is not the same as license issuance."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a new three-appointment schedule and a pending-change note, distinct from the five-minute exercise. Acceptance: start and end times reconcile; the conflict and assumed decision-maker are explicit and no personal information is used."
+          }
+        ]
+      },
+      {
+        "id": "hair",
+        "title": "Hair wash track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Design a synthetic intake worksheet using Rasa’s combined shampoo-and-condition frequency question and separate shampoo and conditioner product names and brands. Acceptance: include each field with an unknown option; omit names and contact information."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "On paper create towel and shampoo opening counts and three simulated shifts. Acceptance: the opening, use and closing quantities reconcile and unknown quantities are not treated as zero. No physical service or cleaning is involved."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draw a California and Texas scope decision tree based on the official board pages. Acceptance: identify California eligible licenses and apprentices, the Texas shampoo-and-conditioning exemption and the need to check additional services separately."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make three invented booking cards with different wash durations and one request for a change. Acceptance: calculate every end time and keep the change pending until the scenario’s decision-maker checks capacity and guest agreement."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Use these lists independently. A skill gap can be learned; a work condition needs a separate decision about fit. Neither list assigns a score.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "s1",
+        "track": "roleA",
+        "label": "Detailed records",
+        "summary": "Practice recording a request and an unknown field.",
+        "interviewQuestions": [
+          "Which records does a new hire complete?"
+        ]
+      },
+      {
+        "id": "s2",
+        "track": "roleB",
+        "label": "Time and handoff",
+        "summary": "Practice calculating appointment ends and routing a request.",
+        "interviewQuestions": [
+          "Who approves a schedule change?"
+        ]
+      },
+      {
+        "id": "s3",
+        "track": "roleA",
+        "label": "Learning and scope",
+        "summary": "Compare the actual tasks with the state board description.",
+        "interviewQuestions": [
+          "Which tasks need a credential before the first shift?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to evaluate",
+    "conditionsOptions": [
+      {
+        "id": "c1",
+        "track": "roleB",
+        "label": "Work posture",
+        "summary": "Consider extended standing or detailed hand work.",
+        "interviewQuestions": [
+          "How are breaks and station assignments arranged?"
+        ]
+      },
+      {
+        "id": "c2",
+        "track": "roleA",
+        "label": "Service pace",
+        "summary": "Compare the appointment calendar and reset time.",
+        "interviewQuestions": [
+          "How much time is reserved between guests?"
+        ]
+      },
+      {
+        "id": "c3",
+        "track": "roleB",
+        "label": "Income and training",
+        "summary": "Compare paid hours, benefits and net training cost.",
+        "interviewQuestions": [
+          "Are training and cleanup hours paid?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What duties belong to this position?",
+      "How are additions and scheduling conflicts approved?"
+    ],
+    "crossTrackNote": "Interest and conditions are separate: a person can like one task but prefer the other schedule.",
+    "offlinePrintHint": "Save your own notes without names or guest information."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute paper handoff",
+    "summary": "Choose one track. Use the synthetic facts and source fields below; do not contact a salon, collect real information or perform a service.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Nail treatment record",
+        "href": "https://www.nailprofessional.com/sites/nailprofessional.com/files/members/client-intake-form.pdf",
+        "note": "Date, service, shape, products and notes."
+      },
+      {
+        "label": "Hair consultation form",
+        "href": "https://rasasalon.com/wp-content/uploads/2020/02/Rasa-Salon-Consultation-Form-2020.pdf",
+        "note": "Page 2: frequency, product brands and staff handoff."
+      }
+    ],
+    "factSummaryHeading": "Case facts: ",
+    "factSummarySegments": [
+      {
+        "text": "A wash is booked 2:00–2:20. A nail appointment starts 2:30 and lasts 35 minutes; the next begins at 3:05. The guest requests 15-minute polish removal. The imagined desk lead can confirm a change only after the assigned provider checks capacity and the guest agrees. The request is pending. No personal details, credentials, shape, products or frequency are supplied."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: nail record",
+      "instruction": "Use the nail form fields, calculate the booked and extended ends, identify any conflict and route the request. Mark missing details unknown; do not claim completion."
+    },
+    "taskB": {
+      "title": "Track B: hair handoff",
+      "instruction": "Use the hair form’s frequency and product-brand fields, calculate the wash end and route the nail request. Mark missing details unknown; do not change the booking."
+    },
+    "rubricTitle": "Check each track",
+    "rubricHeading": "Shared and track checks",
+    "rubricPassRule": "Choose one track: meet both shared checks and the two checks for your selected track.",
+    "rubricItems": [
+      "Both: Keep the request pending and name the desk lead and provider check before change.",
+      "Both: Do not invent personal details, completion, approval or credentials.",
+      "Track A: Show 2:30 plus 35 minutes ends 3:05; adding 15 ends 3:20 and overlaps the next booking.",
+      "Track A: Use the nail record fields and mark missing shape, product and technician unknown.",
+      "Track B: Show 2:00 plus 20 minutes ends 2:20.",
+      "Track B: Use hair frequency and product-brand fields and mark unspecified values unknown."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "The booked nail service is 2:30–3:05. The requested removal would extend it to 3:20, overlapping the next 3:05 booking. Record the date as unknown, service as the booked nail appointment, and shape, products and technician as unknown; do not mark treatment complete. The add-on remains pending. Send the request and time conflict to the desk lead, who can confirm a change only after the assigned provider checks availability and the guest agrees. No license or personal information is assumed.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The booked wash is 2:00–2:20, followed by the 2:30 nail booking. The combined shampoo-and-condition frequency and the shampoo and conditioner product names and brands are unknown; the form does not supply answers. Record the guest’s request for 15-minute polish removal as pending, without changing or completing the nail service. Route it to the desk lead for a provider capacity check and guest agreement before any schedule confirmation. Do not infer credentials or add personal information."
+  },
+  "tools": {
+    "title": "Choose the next tool for your decision",
+    "summary": "Pick the tool that addresses your current question. There is no need to take both tests in sequence.",
+    "cards": [
+      {
+        "id": "0",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "roleA",
+        "title": "Explore interests",
+        "description": "Use the Holland interest test if your direction is still open.",
+        "purposeHint": "Use the Holland interest test if your direction is still open.",
+        "ctaLabel": "Open",
+        "href": "/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "1",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "roleB",
+        "title": "Check work style",
+        "description": "Use the career work-style test when you want to think about work preferences and conditions.",
+        "purposeHint": "Use the career work-style test when you want to think about work preferences and conditions.",
+        "ctaLabel": "Open",
+        "href": "/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "2",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair when the decision involves different occupations.",
+        "purposeHint": "Choose another pair when the decision involves different occupations.",
+        "ctaLabel": "Open",
+        "href": "/career/compare"
+      },
+      {
+        "id": "3",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "accent",
+        "title": "Record your next steps",
+        "description": "Use the worksheet to capture questions and actions for interviews.",
+        "purposeHint": "Use the worksheet to capture questions and actions for interviews.",
+        "ctaLabel": "Open",
+        "href": "/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Manicurists and Pedicurists",
+        "href": "/career/jobs/manicurists-and-pedicurists"
+      },
+      {
+        "label": "Shampooers",
+        "href": "/career/jobs/shampooers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "0",
+      "question": "Does shampoo work qualify me to do nails?",
+      "answer": "No. Shampoo-only work does not itself establish nail licensure. Texas requires an eligible license for specified nail services, and California applies its own license rules. Check the specific credential and service before accepting a nail appointment."
+    },
+    {
+      "id": "1",
+      "question": "How should I compare two pay offers?",
+      "answer": "Put employee wages and costs on the same schedule first. A written offer may contain base pay, tips and incentives, with its own rules for paid time and benefits. Check whether the employer uses additional qualifications or service responsibilities in promotion reviews; that is a question about the offer, not proof of a causal income ceiling. Avoid a role that promises skill development but never gives access to its core service. Compare guaranteed hours, waiting and cleaning time, tip distribution, deductions, benefits and commuting costs in the same city and period."
+    },
+    {
+      "id": "2",
+      "question": "Can I start washing hair without a license?",
+      "answer": "It depends on the state and task. Texas exempts shampooing and conditioning alone. California requires one of the Board-listed licenses or apprentice statuses for washing a consumer’s hair. Added hair or nail services need their own scope check."
+    },
+    {
+      "id": "3",
+      "question": "Can software or AI handle these jobs in 2026?",
+      "answer": "Scheduling software can organize appointment times and a text tool can draft a record from synthetic inputs. A person must check the actual booking, avoid inventing missing facts and follow the salon’s authorized process. Neither software nor a generated answer grants a license or decides whether a guest receives a service. This page makes no claim about a replacement rate."
+    },
+    {
+      "id": "4",
+      "question": "Is training time the same as licensure?",
+      "answer": "No. State pathways include eligibility requirements and examinations, and a license must be issued before regulated paid practice. California and Texas have different school hours and examination rules. Check the route that matches your prior training."
+    },
+    {
+      "id": "5",
+      "question": "Which role is better for someone changing careers?",
+      "answer": "Choose by the actual work and conditions. A nail role focuses on a detailed service and record; a shampoo role focuses on the wash and handoff. Compare school cost, lawful start date, working posture and guaranteed paid hours alongside your interest."
+    },
+    {
+      "id": "6",
+      "question": "Can I test my interest without serving a guest?",
+      "answer": "Yes. The five-minute exercise and four-week portfolio use public form fields with invented facts. They can reveal how you approach records and handoffs, but cannot demonstrate practical skill or replace required training."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "tasks",
+      "title": "Occupational tasks and wage data",
+      "links": [
+        {
+          "label": "O*NET nail work",
+          "href": "https://www.onetonline.org/link/summary/39-5092.00",
+          "note": ""
+        },
+        {
+          "label": "O*NET shampoo work",
+          "href": "https://www.onetonline.org/link/summary/39-5093.00",
+          "note": ""
+        },
+        {
+          "label": "O*NET nail wages: California and US",
+          "href": "https://www.onetonline.org/link/localwages/39-5092.00?st=CA",
+          "note": "May 2025 BLS data"
+        },
+        {
+          "label": "O*NET hair wages: California and US",
+          "href": "https://www.onetonline.org/link/localwages/39-5093.00?st=CA",
+          "note": "May 2025 BLS data"
+        },
+        {
+          "label": "O*NET nail wages: Texas",
+          "href": "https://www.onetonline.org/link/localwages/39-5092.00?st=TX",
+          "note": ""
+        },
+        {
+          "label": "O*NET shampoo wages: Texas",
+          "href": "https://www.onetonline.org/link/localwages/39-5093.00?st=TX",
+          "note": ""
+        },
+        {
+          "label": "BLS wage definitions",
+          "href": "https://www.bls.gov/news.release/ocwage.htm",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "State rules and public forms",
+      "links": [
+        {
+          "label": "California Board FAQ",
+          "href": "https://www.barbercosmo.ca.gov/forms_pubs/publications/faqs",
+          "note": ""
+        },
+        {
+          "label": "California license requirements",
+          "href": "https://barbercosmo.ca.gov/applicants/license_requirements.shtml",
+          "note": ""
+        },
+        {
+          "label": "Texas manicurist scope",
+          "href": "https://www.tdlr.texas.gov/barbering-and-cosmetology/scope-of-practice/manicurist.htm",
+          "note": ""
+        },
+        {
+          "label": "Texas manicurist application",
+          "href": "https://www.tdlr.texas.gov/barbering-and-cosmetology/individuals/apply-manicurist.htm",
+          "note": ""
+        },
+        {
+          "label": "Texas regulated services",
+          "href": "https://www.tdlr.texas.gov/barbering-and-cosmetology/who-regulates-what.htm",
+          "note": ""
+        },
+        {
+          "label": "Nail record form",
+          "href": "https://www.nailprofessional.com/sites/nailprofessional.com/files/members/client-intake-form.pdf",
+          "note": ""
+        },
+        {
+          "label": "Rasa consultation form",
+          "href": "https://rasasalon.com/wp-content/uploads/2020/02/Rasa-Salon-Consultation-Form-2020.pdf",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

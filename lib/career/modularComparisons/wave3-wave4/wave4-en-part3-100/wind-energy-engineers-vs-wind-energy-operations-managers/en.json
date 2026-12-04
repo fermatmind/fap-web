@@ -1,0 +1,675 @@
+{
+  "pairId": "wind-energy-engineers-vs-wind-energy-operations-managers",
+  "locale": "en",
+  "title": "Wind Energy Engineer vs. Wind Operations Manager: Analyze Performance or Coordinate the Site?",
+  "shortTitle": "Wind Energy Engineer vs. Wind Operations Manager",
+  "description": "Compare wind engineering analysis with operations management, including working conditions, U.S. wage context and professional authority.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A wind portfolio produces less electricity than its long-term expectation. Would you rather examine what the figures can explain, or coordinate the people and records needed for a review? A wind energy engineer prepares technical analysis of design, infrastructure or performance. An operations manager coordinates site performance, maintenance resources, contractors and reporting. Duties can overlap, and the actual employer determines the assignment and decision authority.",
+    "roleA": {
+      "badgeTitle": "Wind energy engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Wind energy engineer; renewable energy engineer",
+      "keywords": "Performance analysis, design assumptions, energy production, technical review"
+    },
+    "roleB": {
+      "badgeTitle": "Wind energy operations manager",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Wind site manager; wind operations manager",
+      "keywords": "Site performance, maintenance planning, contractors, budget, SCADA reports"
+    },
+    "interviewBoundaryTitle": "Find the responsibility behind the title",
+    "interviewBoundaryQuestions": [
+      "Which technical analyses or operating plans would I own, and who supplies the underlying data?",
+      "Who reviews engineering work, manages the crew and makes the final operating decision?"
+    ],
+    "riasecBoundaryNote": "These labels describe occupational interests, not an individual's competence, licensure eligibility or likelihood of success."
+  },
+  "topology": {
+    "title": "One performance question, two connected contributions",
+    "summary": "Engineering review and operations coordination can use the same portfolio report while producing different handoffs. A role's title does not determine its approval authority.",
+    "ariaLabel": "Three engineering steps and three operations management steps connected by a shared performance record",
+    "leftZoneTitle": "Engineering analysis",
+    "leftSteps": [
+      {
+        "title": "Define the technical question",
+        "detail": "Identify the asset or portfolio, reporting period, metric and source before comparing performance. A question about a single turbine needs evidence at that level; an annual segment summary cannot supply it automatically."
+      },
+      {
+        "title": "Check the evidence",
+        "detail": "Reproduce the calculation, check units and denominators, and ask whether additions to the asset population affect a comparison. Record missing technical inputs without turning a gap into a diagnosis."
+      },
+      {
+        "title": "Present for review",
+        "detail": "Document assumptions, limits and the next technical question. Route a proposed design decision to the reviewer authorized for that assignment; additional evidence may be needed before a proposal is ready."
+      }
+    ],
+    "centerZoneTitle": "Shared performance record",
+    "upperBridge": {
+      "title": "Information passed",
+      "line1": "Reporting period, generation, availability and asset scope",
+      "line2": "An aggregate difference is not a turbine fault"
+    },
+    "lowerBridge": {
+      "title": "Questions returned",
+      "line1": "Missing technical inputs, record owners and review dates",
+      "line2": "Actual approval stays with the designated authority"
+    },
+    "rightZoneTitle": "Operations coordination",
+    "rightSteps": [
+      {
+        "title": "Frame the operating question",
+        "detail": "Identify the reporting deadline, affected scope and people responsible for the records. Distinguish a request for an explanation from an instruction to change equipment or operating status."
+      },
+      {
+        "title": "Coordinate the review",
+        "detail": "Bring together portfolio reporting, asset lists, maintenance information and available team resources. Identify who can interpret each record and which issues need specialist input."
+      },
+      {
+        "title": "Track the handoff",
+        "detail": "Record unresolved questions, the designated reviewer and follow-up date using the employer's process. A scheduled discussion does not establish a cause, release equipment or confer approval."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the titles",
+    "summary": "Both roles can use the same performance report, but their outputs, working conditions and authority differ. Employers can combine responsibilities.",
+    "roleAColumn": "Wind energy engineer",
+    "roleBColumn": "Operations manager",
+    "expandButtonLabel": "Show 4 more rows: entry, conditions, pay and handoff",
+    "collapseButtonLabel": "Hide 4 rows: entry, conditions, pay and handoff",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "A technical analysis, calculation or design record that identifies assumptions, data limits and review needs.",
+        "roleB": "An operating plan, maintenance schedule, performance report or coordination record for staff and contractors.",
+        "defaultVisible": true
+      },
+      {
+        "id": "question",
+        "dimension": "First question",
+        "roleA": "What is being measured, and do the available figures support the proposed technical conclusion?",
+        "roleB": "Which people, records and deadlines must be brought together before the operating issue can be reviewed?",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and working materials",
+        "roleA": "Generation data, engineering calculations, site layouts and technical review records provide an auditable basis for analysis. The software and access depend on the assignment.",
+        "roleB": "SCADA reports, maintenance schedules, work orders, asset records and budget information can help organize the site's response. The actual systems and permissions depend on the employer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Review and signoff",
+        "roleA": "Prepares or reviews work within assigned responsibility; state rules and the specific document determine whether a licensed engineer must sign or seal it.",
+        "roleB": "Coordinates decisions and resources within delegated authority; a management title alone does not confer engineering signoff or permission to restart equipment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and transition",
+        "roleA": "Compare the employer's engineering education and experience requirements, the costs of preparation, supervision and any state licensure relevant to the work.",
+        "roleB": "A wind-site manager listing asks for seven years in wind or power generation and three managing people, while preferring a four-year degree. Other employers set their own requirements.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Environment and tradeoffs",
+        "roleA": "Technical review can involve repeated revisions, incomplete datasets and site travel. Engineering education can require tuition and time before full-time earnings; ask about the actual location and travel expectation.",
+        "roleB": "Staffing gaps, contractor coordination and reporting deadlines can interrupt a plan. One site-manager posting includes climbing and 24/7 outage response; ask for the specific job's physical requirements and schedule.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "Pay context",
+        "roleA": "The 2025 national median of $122,930 belongs to the broader Engineers, All Other employee group, not wind energy engineers alone.",
+        "roleB": "The $141,900 median belongs to Managers, All Other, a broad group containing many jobs outside wind operations.",
+        "defaultVisible": false
+      },
+      {
+        "id": "handoff",
+        "dimension": "When evidence is missing",
+        "roleA": "State the technical question, assumptions and data gap; route any proposal to the person responsible for review.",
+        "roleB": "Identify the record owner and coordinate a review; a schedule is not an inspection result or authorization to operate.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and engineering authority",
+    "summary": "National wage distributions, individual offers and state rules answer different questions. Compare them before deciding which route fits your resources and work preferences.",
+    "salaryHeading": "Read pay distributions and offers in context",
+    "salaryBody": "In May 2025, the annual 10th, 25th, 50th, 75th and 90th percentile wages for Engineers, All Other were $66,810, $90,970, $122,930, $158,090 and $189,950. For Managers, All Other, they were $74,300, $102,880, $141,900, $186,300 and $238,270. The groups overlap: the engineering group's 75th percentile exceeds the management group's median, while the management group's 10th percentile exceeds the engineering group's 10th. O*NET uses these broad BLS groups for the two occupations; neither group is a wind-only pay series, and percentiles are not experience levels. OEWS covers wage-and-salary employees and excludes self-employment income, overtime premium and employer benefit costs.\n\nAn individual offer can look different from either distribution. Clearway advertises a wind-site manager position with a $120,000–$145,000 annual salary range and eligibility for a performance-based annual cash bonus. It requests at least seven years in wind or power generation and three years managing employees, contractors and projects. TKDA lists $103,400–$132,500 in annual base pay for a senior civil site-design position, reflecting candidates with 10–15 years of related experience; the work can include wind or solar projects as well as other sites. These are different senior positions, not a controlled comparison or a promise that an opening remains available.\n\nCompare offers in the same market and at similar responsibility levels. Record guaranteed base pay and expected hours, then separately list overtime or on-call terms, travel costs or allowances, bonus conditions and benefits. To compare education routes, add net tuition after grants, borrowing and interest, the duration of study, paid training and earnings forgone while preparing. A five-year comparison requires your own costs and credible offers for each year; an occupational median and two different job advertisements cannot tell you which path will leave you financially ahead.",
+    "certs": [
+      {
+        "name": "Engineering education and licensure",
+        "officialScope": "NCEES describes education, examinations and progressive experience as a common licensure pathway, while individual jurisdictions set their own requirements and exceptions.",
+        "workplaceBoundary": "An engineering degree or initial examination is not itself authority to sign and seal regulated engineering documents. The specific activity and jurisdiction matter.",
+        "verificationTips": "Ask the state board which education, experience and examination route applies to the work and whether the position requires a PE.",
+        "officialLinks": [
+          {
+            "label": "NCEES engineering licensure",
+            "href": "https://ncees.org/licensure/"
+          }
+        ]
+      },
+      {
+        "name": "California professional engineering and wind projects",
+        "officialScope": "California reserves professional-engineer seals to licensed engineers and regulates civil, electrical and mechanical engineering practice. Wind project approval can involve a city, county or federal lead agency; eligible renewable projects may use CEC opt-in certification.",
+        "workplaceBoundary": "Professional credentials, project approval and wildlife permissions answer different questions. A project permit does not grant the holder engineering signing authority, and a wind job title does not establish that every task requires a PE.",
+        "verificationTips": "Identify the discipline, document and project jurisdiction; check the lead agency and whether additional permissions apply.",
+        "officialLinks": [
+          {
+            "label": "California Professional Engineers Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf#page=9"
+          },
+          {
+            "label": "California wind development permitting FAQ",
+            "href": "https://www.energy.ca.gov/data-reports/reports/reducing-impacts-birds-bats-wind-energy/frequently-asked-questions-about"
+          },
+          {
+            "label": "California power plant licensing",
+            "href": "https://www.energy.ca.gov/programs-and-topics/topics/power-plants/power-plant-licensing"
+          }
+        ]
+      },
+      {
+        "name": "Texas engineering and interconnection",
+        "officialScope": "Texas rules address sealing covered engineering documents, with exemptions that depend on the activity and circumstances. ERCOT describes interconnection and resource registration for applicable resources.",
+        "workplaceBoundary": "An interconnection process is not proof of all project permits or engineering signoff. A manager's title does not grant authority to seal engineering work; not every wind role is automatically subject to the same licensing requirement.",
+        "verificationTips": "Check the responsible engineer, the specific document, applicable exemptions and whether the proposed connection is within ERCOT's process.",
+        "officialLinks": [
+          {
+            "label": "Texas engineering acts and rules",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf#page=26"
+          },
+          {
+            "label": "Texas board exemptions",
+            "href": "https://pels.texas.gov/exemptions.html"
+          },
+          {
+            "label": "ERCOT resource integration",
+            "href": "https://www.ercot.com/services/rq/integration/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions to take to an employer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay",
+        "question": "What are the guaranteed base pay, expected hours, bonus conditions, on-call terms and benefits?"
+      },
+      {
+        "label": "Scope",
+        "question": "Which technical analysis or operating plan would I own, and what records would I receive?"
+      },
+      {
+        "label": "Working conditions",
+        "question": "How often does this assignment require site travel, out-of-hours response or physical work?"
+      },
+      {
+        "label": "Review",
+        "question": "Who reviews technical findings and who has authority for engineering signoff or an operating decision?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: one report, two desks",
+    "summary": "Choose one track and use a historical public report on paper. Do not operate equipment, contact a facility, make an approval or infer a turbine fault.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public report: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "What the report says: ",
+    "factSummarySegments": [
+      {
+        "text": "TransAlta's 2024 Integrated Report, printed page M7 and PDF page 146, reports performance for a combined wind-and-solar segment. These are portfolio figures, not an individual turbine service record."
+      },
+      {
+        "text": "In 2024 actual production was 5,949 GWh, long-term average generation was 6,876 GWh, and reported availability was 93.4%. In 2023 the corresponding figures were 4,243 GWh, 5,127 GWh and 86.9%."
+      },
+      {
+        "text": "The company describes additions to the asset mix. The table does not identify a particular fault, a named approver or a decision to change equipment."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "TransAlta 2024 Integrated Report, operating performance",
+        "href": "https://www.energy.gov/documents/motion-intervene-motion-clarification-and-request-rehearing-and-stay-public-interest-7#page=146",
+        "note": "Historical combined wind-and-solar segment; printed page M7."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: engineering analysis",
+      "instruction": "Calculate the 2024 gap in GWh and actual production as a percentage of the long-term average. Give one question about comparability and identify one fact the figures cannot establish."
+    },
+    "taskB": {
+      "title": "Track B: operations coordination",
+      "instruction": "Calculate the change in reported availability in percentage points and the change in actual production in GWh from 2023 to 2024. Name two records or contacts to coordinate for a review and one decision the table cannot authorize."
+    },
+    "rubricTitle": "Check your selected track",
+    "rubricHeading": "Two common checks and two track checks",
+    "rubricPassRule": "Choose one track and meet both common checks plus both checks for that track.",
+    "rubricItems": [
+      "Common: use the correct years, units and denominators.",
+      "Common: identify a data limitation without inventing a cause.",
+      "Track A: calculate the 2024 gap and actual production as a percentage of the long-term average.",
+      "Track A: ask a comparability question and identify one conclusion the segment report cannot support.",
+      "Track B: calculate both the availability change in percentage points and production change in GWh.",
+      "Track B: name two records or contacts for a review and a decision that the table cannot authorize."
+    ],
+    "sampleAnswerALabel": "Engineering example: ",
+    "sampleAnswerA": "The gap is 6,876 − 5,949 = 927 GWh. Actual production divided by the long-term average is 5,949 ÷ 6,876 × 100 = 86.5%, or 87% rounded as in the report. Before comparing years, I would ask how newly added facilities affect the baseline and reporting period. This segment combines wind and solar, so it cannot identify a fault or lost output for one turbine. I would present the calculation and missing information for technical review, not recommend an operating change from this table alone.",
+    "sampleAnswerBLabel": "Operations example: ",
+    "sampleAnswerB": "Availability changed by 93.4 − 86.9 = 6.5 percentage points, while actual production changed by 5,949 − 4,243 = 1,706 GWh. I would coordinate the portfolio reporting team's asset list and the relevant maintenance records, then ask an authorized engineer to review comparability and missing data. The report includes wind and solar and a changing asset mix, so it does not demonstrate why production differed or identify a turbine's status. I cannot authorize a restart, equipment change or maintenance decision from this aggregate table."
+  },
+  "incident": {
+    "title": "A performance gap reaches a review",
+    "summary": "A published annual report supplies the figures. The assignments below illustrate how the two roles could contribute to a paper review; the report does not identify the people responsible for an actual decision.",
+    "triggerLabel": "Public report: ",
+    "triggerBody": "TransAlta reports 2024 wind-and-solar production of 5,949 GWh against 6,876 GWh of long-term average generation.",
+    "triggerCaveat": "The difference is an aggregate portfolio figure, not evidence that a particular turbine failed. The report describes changes to the asset mix.",
+    "rows": [
+      {
+        "stage": "Define the question",
+        "roleLabel": "Wind energy engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The difference between the reported figures is 927 GWh.",
+        "openGaps": "The table does not identify a single turbine's fault, service record or loss.",
+        "actionAndApproval": "For a paper review, define the metric and period, then identify the technical information a responsible reviewer would need."
+      },
+      {
+        "stage": "Coordinate the evidence",
+        "roleLabel": "Operations manager",
+        "tone": "roleB",
+        "verifiedFacts": "Reported segment availability was 93.4% in 2024 and 86.9% in 2023.",
+        "openGaps": "The table alone does not explain the change or establish how a particular site was managed.",
+        "actionAndApproval": "For a paper handoff, list the reporting owner, asset list and maintenance records to request. A review date is not an operating approval."
+      },
+      {
+        "stage": "Return the shared record",
+        "roleLabel": "Shared handoff",
+        "tone": "roleA",
+        "verifiedFacts": "The figures combine wind and solar and cover a changing portfolio.",
+        "openGaps": "The authorized reviewer and any project-specific decision criteria are not identified in this public table.",
+        "actionAndApproval": "Keep the calculations and unanswered questions together for the actual organization to route under its own authority."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Paper handoff complete",
+    "recoveryAcceptanceCriteria": "The handoff preserves the years, units and combined segment scope, distinguishes availability from generation, and leaves causes and approvals unknown.",
+    "defenseLayerNote": "The public report supports the figures, not the outcome of an actual investigation or operational decision."
+  },
+  "checklist": {
+    "title": "Compare the work and conditions separately",
+    "summary": "Use these prompts to prepare questions. They are not a score, qualification test or hiring recommendation.",
+    "skillsHeading": "Work to explore",
+    "skillsOptions": [
+      {
+        "id": "engineering-metric",
+        "track": "roleA",
+        "label": "Define a performance metric",
+        "summary": "You want to identify the source, unit, reporting period and asset population before interpreting a chart.",
+        "interviewQuestions": [
+          "Which performance or design questions would I analyze, and who maintains the underlying data?"
+        ]
+      },
+      {
+        "id": "engineering-review",
+        "track": "roleA",
+        "label": "Document an analysis",
+        "summary": "You are willing to check a calculation, explain assumptions and identify what the evidence cannot establish.",
+        "interviewQuestions": [
+          "Who reviews my work, and when does the assignment require a licensed engineer?"
+        ]
+      },
+      {
+        "id": "operations-records",
+        "track": "roleB",
+        "label": "Coordinate records",
+        "summary": "You want to bring performance reports, schedules and responsible people together without treating a summary as a completed work order.",
+        "interviewQuestions": [
+          "Which teams and records does this role coordinate when performance questions arise?"
+        ]
+      },
+      {
+        "id": "operations-handoff",
+        "track": "roleB",
+        "label": "Track a handoff",
+        "summary": "You want to record open questions, identify a reviewer and follow up without claiming someone else's technical authority.",
+        "interviewQuestions": [
+          "Which decisions belong to the manager and which require another person's approval?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to consider separately",
+    "conditionsOptions": [
+      {
+        "id": "engineering-revisions",
+        "label": "Technical revisions",
+        "summary": "An engineering analysis can require repeated review when its source data, assumptions or asset scope change.",
+        "interviewQuestions": [
+          "How does the team review incomplete data and document changes to an analysis?"
+        ]
+      },
+      {
+        "id": "operations-interruptions",
+        "label": "Competing commitments",
+        "summary": "An operations manager may have to coordinate staffing, contractor questions, budgets and reporting deadlines at the same time.",
+        "interviewQuestions": [
+          "How are competing priorities assigned, and what support does the manager receive?"
+        ]
+      },
+      {
+        "id": "location",
+        "label": "Location and physical demands",
+        "summary": "Travel, site work, climbing and out-of-hours coverage vary by position. A cited manager advertisement includes physical site duties and 24/7 outage response.",
+        "interviewQuestions": [
+          "What are the actual travel, physical and on-call requirements for this assignment?"
+        ]
+      },
+      {
+        "id": "preparation",
+        "label": "Education and experience",
+        "summary": "Compare net tuition, borrowing, paid work and employer-supported training over the same period.",
+        "interviewQuestions": [
+          "Which qualifications are required on entry, and which training costs does the employer cover?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would a successful first assignment produce, and who reviews it?",
+      "Which responsibilities can this role decide independently, and which must be referred?"
+    ],
+    "crossTrackNote": "Technical experience can contribute to operations management, and operational knowledge can inform engineering review. The target job's requirements and authority still need to be checked.",
+    "offlinePrintHint": "Save or print these questions and record the employer's answers beside the job description."
+  },
+  "tools": {
+    "title": "Choose the next tool for your question",
+    "summary": "Choose the entry that fits your decision. You do not need to complete two assessments in sequence.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Holland 60",
+        "tone": "neutral",
+        "title": "Start with work interests",
+        "description": "Explore the activities you may want to learn more about.",
+        "purposeHint": "Useful when you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "Career 94",
+        "tone": "accent",
+        "title": "Consider work-style conditions",
+        "description": "Explore work preferences alongside the actual conditions of a position.",
+        "purposeHint": "Useful when the working environment is your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Put another pair of occupations side by side to clarify their outputs and responsibilities.",
+        "purposeHint": "Useful when you already have two alternatives.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Interest worksheet",
+        "tone": "roleB",
+        "title": "Record your next questions",
+        "description": "Turn what you learned into a short list of questions and actions.",
+        "purposeHint": "Useful before an interview or further research.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Wind Energy Engineers",
+        "href": "/en/career/jobs/wind-energy-engineers"
+      },
+      {
+        "label": "Wind Energy Operations Managers",
+        "href": "/en/career/jobs/wind-energy-operations-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between these roles?",
+      "answer": "A wind energy engineer develops technical analysis or design work; a wind operations manager coordinates site performance, people, maintenance resources and reporting. Employers can combine duties. Ask what each position delivers and who reviews and approves the work."
+    },
+    {
+      "id": "pay-structure",
+      "question": "Which role pays more, and how should I compare offers?",
+      "answer": "The broad management group has a higher national median, but the distributions overlap and neither is wind-specific. Compare guaranteed base pay and expected hours, overtime or on-call terms, travel costs or allowances, bonus conditions and benefits in writing. Clearway's manager example lists $120,000–$145,000 plus potential bonus; TKDA's senior civil site-design example lists $103,400–$132,500 base and can include wind projects. Their responsibilities and experience requirements differ, so the examples do not establish a like-for-like ranking. Ask how the employer assigns grade using project scope, experience and review responsibility, and compare written offers in the same labor market at a comparable level and annual hours. If the job repeatedly asks you to copy figures without context, feedback or access to review, ask how it develops analytical or coordination skills before treating the title as advancement."
+    },
+    {
+      "id": "education-cost",
+      "question": "How do education costs affect the choice?",
+      "answer": "Compare net tuition after grants, borrowing and interest, paid training, time out of full-time work and actual offers over the same period. An engineering route may involve degree costs before full-time earnings; an operations-management route may require years of relevant work and leadership experience. The available wage estimates cannot establish which route leaves you ahead after five years without your own costs and pay assumptions."
+    },
+    {
+      "id": "licensing",
+      "question": "Does every wind energy engineer need a PE license?",
+      "answer": "No single requirement follows from the wind job title. California regulates specified engineering practice and reserves PE seals to licensees; Texas requirements and exemptions depend on the work and circumstances. Check the discipline, document, jurisdiction and responsible reviewer before deciding whether a particular assignment requires licensure."
+    },
+    {
+      "id": "conditions",
+      "question": "Are both roles office jobs?",
+      "answer": "Not necessarily. Engineering work can include site travel, while some manager positions combine coordination with physical site duties. The Clearway manager example lists climbing and 24/7 outage response. Ask for the actual travel, physical requirements and on-call schedule rather than inferring them from the title."
+    },
+    {
+      "id": "ai",
+      "question": "How can AI assist this work in 2026, and where is the boundary?",
+      "answer": "IBM describes Maximo Renewables as using asset data and models to help identify underperformance and suggest work; its June 2026 documentation describes comparing up to four wind turbines with wind-speed filtering and trend views. Microsoft describes Copilot in Excel as a way to analyze table data and advises users to verify AI output. These vendor descriptions do not prove an employer uses either product or that a suggested cause is correct. People must check the data, interpret context and route technical or operating decisions through the organization's actual authority."
+    },
+    {
+      "id": "transition",
+      "question": "Can I move from engineering into operations management?",
+      "answer": "Engineering experience can help you understand equipment and performance evidence, but a particular management job may also require operating and leadership experience. Clearway's example asks for seven years in wind or power generation and three managing people or projects. Ask how the target employer recognizes your experience and which responsibilities you would need to develop."
+    },
+    {
+      "id": "approval",
+      "question": "Does a scheduled review mean equipment can restart?",
+      "answer": "No. A scheduled review is a coordination step, not an inspection result or operating approval. The facility's actual criteria and designated decision-maker govern the next step; the public portfolio report does not identify either."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation-and-wages",
+      "title": "Occupation profiles and national wage data",
+      "links": [
+        {
+          "label": "O*NET: Wind Energy Engineers",
+          "href": "https://www.onetonline.org/link/summary/17-2199.10",
+          "note": "Occupational tasks and context; actual duties depend on the assignment."
+        },
+        {
+          "label": "O*NET: Wind Energy Operations Managers",
+          "href": "https://www.onetonline.org/link/summary/11-9199.09",
+          "note": "Occupational tasks and context; management and field duties can overlap."
+        },
+        {
+          "label": "O*NET: Wind energy engineer national wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.10",
+          "note": "May 2025 BLS percentiles for Engineers, All Other, a broader employee group."
+        },
+        {
+          "label": "O*NET: Wind operations manager national wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.09",
+          "note": "May 2025 BLS percentiles for Managers, All Other, a broader employee group."
+        },
+        {
+          "label": "BLS: OEWS frequently asked questions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm",
+          "note": "Occupational wage concepts and survey limitations."
+        }
+      ]
+    },
+    {
+      "id": "report-and-rules",
+      "title": "Performance report and state boundaries",
+      "links": [
+        {
+          "label": "TransAlta 2024 Integrated Report",
+          "href": "https://www.energy.gov/documents/motion-intervene-motion-clarification-and-request-rehearing-and-stay-public-interest-7#page=146",
+          "note": "Printed page M7: historical combined wind-and-solar production, long-term average and availability."
+        },
+        {
+          "label": "California Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf#page=9",
+          "note": "Professional engineering titles, practice and seal boundaries."
+        },
+        {
+          "label": "California wind development permitting FAQ",
+          "href": "https://www.energy.ca.gov/data-reports/reports/reducing-impacts-birds-bats-wind-energy/frequently-asked-questions-about",
+          "note": "Lead agencies and potential wildlife-permit considerations."
+        },
+        {
+          "label": "California power plant licensing",
+          "href": "https://www.energy.ca.gov/programs-and-topics/topics/power-plants/power-plant-licensing",
+          "note": "CEC licensing and eligible renewable-project opt-in certification."
+        },
+        {
+          "label": "Texas engineering acts and rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf#page=26",
+          "note": "Engineering seal requirements and specified exemptions."
+        },
+        {
+          "label": "Texas engineering board exemptions",
+          "href": "https://pels.texas.gov/exemptions.html",
+          "note": "Fact-specific exemptions; not a blanket exemption for wind facilities."
+        },
+        {
+          "label": "ERCOT resource integration",
+          "href": "https://www.ercot.com/services/rq/integration/",
+          "note": "Interconnection process and applicability for ERCOT resources."
+        },
+        {
+          "label": "NCEES engineering licensure",
+          "href": "https://ncees.org/licensure/",
+          "note": "General licensure pathway; jurisdiction requirements vary."
+        }
+      ]
+    },
+    {
+      "id": "employers",
+      "title": "Public employer examples",
+      "links": [
+        {
+          "label": "Clearway: Plant Manager",
+          "href": "https://job-boards.greenhouse.io/clearwayjobs/jobs/5259115007",
+          "note": "Langford wind-site manager duties, salary range and experience; posting status can change."
+        },
+        {
+          "label": "TKDA: Senior Professional Engineer, Civil — Site Design",
+          "href": "https://jobs.lever.co/tkda/127e6d90-cef7-4a82-a473-1ebb7594f159",
+          "note": "Senior civil site-design base-pay example covering multiple project types, including renewable sites."
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "title": "Software workflow references",
+      "links": [
+        {
+          "label": "IBM: Maximo Renewables updates",
+          "href": "https://www.ibm.com/docs/en/maximo-renewables?topic=whats-new",
+          "note": "June 2026 vendor documentation describes wind-turbine comparison and filtering."
+        },
+        {
+          "label": "IBM: Maximo Renewables",
+          "href": "https://www.ibm.com/products/maximo/renewables",
+          "note": "Vendor description of asset analytics and work suggestions; not evidence of adoption by a particular employer."
+        },
+        {
+          "label": "Microsoft: Get direct answers to data analysis questions",
+          "href": "https://support.microsoft.com/en-us/excel/get-direct-answers-to-your-data-analysis-questions",
+          "note": "Vendor description of Copilot in Excel analysis and its displayed code."
+        },
+        {
+          "label": "Microsoft: Get data insights with Copilot in Excel",
+          "href": "https://support.microsoft.com/en-gb/excel/copilot/data-insights-with-copilot-in-excel",
+          "note": "Vendor guidance to review and verify AI-generated content."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a safe portfolio from public wind data",
+    "summary": "Choose one track and work entirely on paper with public historical records. These are practice documents, not instructions to operate equipment, diagnose an asset, contact a site or authorize a restart. Each week has its own deliverable and a check you can perform without logging in.",
+    "tracks": [
+      {
+        "id": "engineer",
+        "title": "Track A: performance analysis",
+        "badge": "Engineering record",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create a source and units dictionary using the TransAlta 2024 Integrated Report at https://www.energy.gov/documents/motion-intervene-motion-clarification-and-request-rehearing-and-stay-public-interest-7#page=146. List wind-and-solar actual production, long-term average generation and availability for 2023 and 2024. Check: label GWh and percent separately, name the combined segment and include the reporting years; do not treat it as one wind turbine."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Using the public Border Wind Farm 2023 monthly table at https://puc.sd.gov/commission/dockets/electric/2024/EL24-029/Attach14A.pdf#page=2, create a two-row January–February comparison of gross energy, turbine use and net energy in kWh. Check: 36,049,000 minus 212,196 equals 35,836,804 for January, and 59,478,000 minus 596,781 equals 58,881,219 for February. Copy the original units and cite the page."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a one-page comparison of the measures named in the same Border table at https://puc.sd.gov/commission/dockets/electric/2024/EL24-029/Attach14A.pdf#page=2. List the two months’ average wind speed, capacity factor and EAF availability, and identify two reasons the figures alone cannot establish a cause of output differences. Check: distinguish wind speed from percentage measures and do not turn a correlation into a turbine fault."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare an evidence-limits memo using the two public records and NLR’s description of OpenOA at https://nrel.sitefinity.cloud/wind/openoa. Explain one question an analyst might investigate with additional data, list the missing asset-level inputs, and cite the actual sources. Check: the memo proposes a question for review, not a diagnosis, design change or operational approval."
+          }
+        ]
+      },
+      {
+        "id": "operations",
+        "title": "Track B: site coordination",
+        "badge": "Management handoff",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use DOE’s site/plant manager career description at https://www.energy.gov/cmei/systems/career-map-siteplant-manager to make a one-page role map with three separate areas: staff coordination, performance reporting and budget or contractor oversight. Check: identify the source and separate coordination from the authority of an actual employer or regulator."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a two-month performance briefing from Border Wind Farm’s historical table at https://puc.sd.gov/commission/dockets/electric/2024/EL24-029/Attach14A.pdf#page=2: report January and February net energy, capacity factor and EAF availability. Check: preserve the original kWh and percent units, identify both months and the named wind farm, and avoid presenting the table as a work order."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a simulated review agenda for the data in the Border report at https://puc.sd.gov/commission/dockets/electric/2024/EL24-029/Attach14A.pdf#page=2. List three information owners to identify, the records each might hold, and one unanswered question for each. Check: label the assignments simulated, leave actual names unknown and do not claim that any meeting or review occurred."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a one-page handoff combining the DOE role map at https://www.energy.gov/cmei/systems/career-map-siteplant-manager with the TransAlta segment report at https://www.energy.gov/documents/motion-intervene-motion-clarification-and-request-rehearing-and-stay-public-interest-7#page=146. Separate known figures, outstanding context and a proposed follow-up owner; note that the report combines wind and solar. Check: name a reporting date, flag unresolved authority as unknown, and make no claim that equipment is cleared or a plan approved."
+          }
+        ]
+      }
+    ]
+  }
+}

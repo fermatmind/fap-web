@@ -1,0 +1,551 @@
+{
+  "pairId": "clinical-neuropsychologists-vs-marriage-and-family-therapists",
+  "locale": "zh-TW",
+  "title": "神經心理專長臨床心理師 vs 婚姻家庭諮商相關人員：同一次轉介，你要追認知變化，還是釐清家庭參與與分工？",
+  "description": "同一份臺灣匿名轉介例，對照神經心理專長臨床心理師與婚姻家庭諮商相關人員的成果、執業區別及薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "同一份轉介交接裡，家屬提到當事人忘了一次約定，另一位家庭成員則說下週的照顧班表談不攏。神經心理專長臨床心理師要追認知觀察及衡鑑問題；婚姻家庭諮商相關人員要先弄清各方期待、誰要參與及同意範圍。想在臨床團隊釐清認知與行為線索，先看神經心理方向；想處理關係、分工及家庭溝通，先看婚姻家庭服務。後者是臺灣服務角色的對照名稱，依實際工作核專業資格。",
+    "roleA": {
+      "badgeTitle": "神經心理專長臨床心理師",
+      "riasecLabel": "何倫 ISC",
+      "aliases": "神經心理方向臨床心理師、臨床神經心理工作者、具神經心理專長的臨床心理師。法定類別為臨床心理師。",
+      "keywords": "神經心理衡鑑、執行功能、認知報告、轉介"
+    },
+    "roleB": {
+      "badgeTitle": "婚姻家庭諮商相關人員",
+      "riasecLabel": "何倫 SIA",
+      "aliases": "伴侶諮商、婚姻諮商、家庭或親子諮商相關工作。實施心理師業務時需核正式身分。",
+      "keywords": "家庭會談、家庭議題、同意、訊息保密"
+    },
+    "interviewBoundaryTitle": "把想做的服務與資格一起問",
+    "interviewBoundaryQuestions": [
+      "神經心理轉介主要來自哪個醫療團隊，是否有衡鑑撰寫、團隊討論與督導？",
+      "團隊做的是家庭教育、資源支援或正式心理諮商？誰收案、確認同意，誰可在合法場域執行？"
+    ],
+    "riasecBoundaryNote": "何倫 ISC 與 SIA 裡都可見對人與研究偏好。專業資格與訓練比興趣碼更能判斷是否具備任用條件。"
+  },
+  "topology": {
+    "title": "一件轉介分為認知與家庭兩份附件",
+    "summary": "醫療端要知道是哪個情境與功能；家庭端要了解誰提議、誰可參與、哪些內容能分享。兩種紀錄都要保留來源，而非以某一軌描述代替另一軌。",
+    "ariaLabel": "轉介團隊依授權分閱 C6 的認知及家庭附件。",
+    "leftZoneTitle": "認知軌｜觀察到衡鑑問題",
+    "leftSteps": [
+      {
+        "title": "釐清轉介目的",
+        "detail": "讀本人或家屬的原話、來源與發生時間，先確認這一筆能回答什麼。"
+      },
+      {
+        "title": "列出還差的證據",
+        "detail": "將日常提到的認知疑問與正式衡鑑分開，視責任請醫療端安排。"
+      },
+      {
+        "title": "交回醫療團隊",
+        "detail": "由合格臨床心理師及團隊按規做衡鑑、留報告與限制並作轉介。"
+      }
+    ],
+    "centerZoneTitle": "同一轉介 C6",
+    "upperBridge": {
+      "title": "資料只由獲准的人看",
+      "line1": "認知附件保留事件和觀察者。",
+      "line2": "家庭附件保留分工與會談範圍。"
+    },
+    "lowerBridge": {
+      "title": "兩種限制分開列",
+      "line1": "醫療端確認對應照會和轉介。",
+      "line2": "家庭端確認同意及合適服務。"
+    },
+    "rightZoneTitle": "家庭軌｜關係需求與參與邊界",
+    "rightSteps": [
+      {
+        "title": "寫明來談的主題",
+        "detail": "從家庭成員的原話標出關係或照顧分工。不要由認知紀錄代替關係議題。"
+      },
+      {
+        "title": "確認各方參與及同意",
+        "detail": "先釐清誰可參與、哪些話可在授權範圍內分享。未有同意時先不交換內容。"
+      },
+      {
+        "title": "交給適當服務窗口",
+        "detail": "視實際任務與法規安排家庭支持或合格心理服務，留交接與下一步。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "同樣聽家屬說話，報告的用途不同",
+    "summary": "兩軌都需要敏感地看觀察來源、保密和轉介。工作要求取決於機構的服務範圍和法律授權。",
+    "roleAColumn": "神經心理專長臨床心理師",
+    "roleBColumn": "婚姻家庭諮商相關人員",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "核心交付",
+        "roleA": "神經心理衡鑑的背景、專業結果、限制及團隊回覆。可包括注意、記憶、執行功能或其他受指派的認知問題。",
+        "roleB": "經同意的家庭或伴侶議題、會談紀錄、可分享範圍及轉介。正式心理諮商、治療與教育支持按資格和場域分工。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "主要場域",
+        "roleA": "神經部、復健或記憶門診及其他臨床場域。院方聘任以臨床心理師為法定職務，按需要求專長。",
+        "roleB": "心理諮商所、醫療機構、社區心理衛生及家庭服務等；家庭教育與社福職的規則不同，先核實際工作。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一線工具",
+        "roleA": "轉介或照會資料、病史摘要、合規衡鑑工具、行為觀察和正式報告。內容和結果留在授權流程。",
+        "roleB": "服務受理及同意說明、會談與轉介紀錄、家屬及關係脈絡。如果有正式心理業務，需用允許系統及保密程序。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "實際工作代價",
+        "roleA": "一份衡鑑要準備、確認背景、記影響解釋的條件和寫報告，不能只用單次談話。排案與寫報告時間同樣重要。",
+        "roleB": "會涉及多方不同期待，需要時間釐清參與和保密。若機構按會談計費或夜間安排，先問未出席、文書及督導工時。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "責任邊界",
+        "roleA": "神經心理是臨床專長。臨床心理師按法定業務與執業範圍工作，醫療判斷依專業分工。",
+        "roleB": "婚姻家庭是服務方向，無此同名獨立心理師證。若執行心理師業務，需有對應臨床或諮商心理師資格及合法場域。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "培訓路徑",
+        "roleA": "心理師專技考試有臨床及諮商不同類科。神經心理方向須有臨床訓練與機構要求的專業督導。",
+        "roleB": "家庭或伴侶工作可用研究所、實習、機構訓練和督導準備；如果工作屬心理師業務，就回法定證書與執登。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "每週節奏",
+        "roleA": "按門診、住院或跨科需求。撰寫及向團隊回饋需時間，可能有培訓與跨科預約。",
+        "roleB": "依案家能共同出席的時段、督導及文書。社區、院所和受託方案的服務週期不一樣。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "下一步",
+        "roleA": "可深耕認知、某年齡層或特定醫療團隊。問是否能受支持逐步負責衡鑑及回饋。",
+        "roleB": "可走家庭、伴侶、親職及醫療協作等方向。不同方向有不同聘用與專業要求，先看實際服務告知。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "家屬談的是忘約，還是照顧安排談不攏？",
+    "summary": "C6 同一轉介事項有認知和家庭分工兩份附件。兩筆由不同家屬在不同時間提供，尚無正式結論。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "星期三十時家屬說忘了一次約定；十六時另一位家庭成員說下週照顧輪班意見不一。兩軌各得獲准附件。",
+    "triggerCaveat": "正式衡鑑和同意範圍都待查。沒有診斷、會談或完整資料可用。只保留各自獲准的內容。",
+    "rows": [
+      {
+        "stage": "認知附件",
+        "roleLabel": "神經心理專長臨床心理師",
+        "tone": "roleA",
+        "verifiedFacts": "十時的家屬說法有來源及時間。",
+        "openGaps": "缺正式衡鑑和更完整情境。",
+        "actionAndApproval": "留原話，向認知轉介窗口核目的及可用範圍；執業者按程序決定是否安排。"
+      },
+      {
+        "stage": "家庭附件",
+        "roleLabel": "婚姻家庭諮商相關人員",
+        "tone": "roleB",
+        "verifiedFacts": "十六時另一位成員回報下週分工意見不同。",
+        "openGaps": "尚不清楚邀誰、同意或可分享範圍。",
+        "actionAndApproval": "保留家庭議題，不轉傳其他附件；交適合的合規諮商或轉介窗口。"
+      },
+      {
+        "stage": "交接",
+        "roleLabel": "兩軌授權承辦",
+        "tone": "roleB",
+        "verifiedFacts": "可追兩附件各自來源。",
+        "openGaps": "同意及正式結果還缺。",
+        "actionAndApproval": "兩軌各標原件、知悉和責任人，核可前不共享內容。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "讓下一位分得出哪一種資料",
+    "recoveryAcceptanceCriteria": "同一案家用兩份獨立授權附件，保留原話、時間和未知，確認何時及何人可取得哪個部分。",
+    "defenseLayerNote": "測試只交紙面便條。沒有真實受理、衡鑑或心理服務。"
+  },
+  "payAndCerts": {
+    "title": "市場薪資與心理師資格怎麼讀",
+    "summary": "兩種固定職名的薪資無法直接從表裡比較，社工師、心理專業寬組只說明市場背景。",
+    "salaryHeading": "全體與醫療、社會工作產業合組",
+    "salaryBody": "勞動部 114 年調查表 3 工業及服務業全體「社工師、心理專業人員」114 年 7 月經常性薪資新臺幣 45,737 元，113 年全年薪資所得 64.9 萬元。表 18 醫療保健及社會工作服務業總計同組為 45,716 元及 64.8 萬元。月欄為 114 年 7 月底在職，年欄對應 113 年全年均在職，皆限全時受僱者。政府機關、小學以上各級公私立學校、兼職與自營排除；校聘心理師、政府聘任及自營諮商、按次接案所得應另核。合組混多種職務，未分神經心理專長或婚姻家庭角色，不能推出個別待遇。\n\n醫院聘用可能依學歷、職級及受指派工作核給付，包括評估、報告、會診或支援。家庭服務可採正職、方案、時段或次數等雇用與合作安排。會談取消、督導、書寫及行政時間要問是否給付，基本薪與績效分開。\n\n拿同城同雇用形式的書面金額，先列固定保證月數及續聘條件，按一週會談、評估、報告、督導及交通估有效工時。別把未承諾的個案、補助或另案所得當成固定收入；若接案則需自己估空檔與投入。",
+    "certs": [
+      {
+        "name": "臨床心理師執業及神經心理專長",
+        "officialScope": "心理師法列臨床和諮商兩個法定類別。神經心理方向在合格臨床心理師及機構訓練中發展，非另一國家證照。",
+        "workplaceBoundary": "第 13 條第一項第六、七款的心理諮商或治療須依醫師開具之診斷及照會或醫囑。衡鑑依適用業務與院方轉介，並作紀錄及保密。",
+        "verificationTips": "核對考試、臨床心理師證書、所在地登記取得執照及當地臨床心理師公會會籍。再問機構訓練和實際執行的臨床工作。",
+        "officialLinks": [
+          {
+            "label": "心理師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020098"
+          },
+          {
+            "label": "心理師專技考試規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=R0040037"
+          },
+          {
+            "label": "醫事人員執業登記及繼續教育辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020181"
+          },
+          {
+            "label": "臺大神經心理專長臨床心理師院例",
+            "href": "https://www.ntuh.gov.tw/ccnb/Vcard.action?q_itemCode=1338&q_type=A08"
+          }
+        ]
+      },
+      {
+        "name": "家庭方向的資格與分工",
+        "officialScope": "臺灣已有伴侶、家庭諮商等服務，職責因機構而異。心理業務依臨床或諮商心理師法定資格辦理。",
+        "workplaceBoundary": "支持或家庭教育按服務分工。若由諮商心理師執行第 14 條第 1 項第 5 款業務，須依醫師診斷及照會或醫囑；第 19 條另要求取得當事人或法定代理人同意並告知權益。",
+        "verificationTips": "先問是家庭支持、個案協調或正式心理服務。核對承辦心理師的證書、所在地執業執照與相應公會會籍、同意及保密方式、服務地點與督導。",
+        "officialLinks": [
+          {
+            "label": "心理師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020098"
+          },
+          {
+            "label": "臺北市諮商心理師公會認識諮商心理師",
+            "href": "https://www.twtcpa.org.tw/page/41"
+          },
+          {
+            "label": "臺北市南港健康服務中心社區心理諮商",
+            "href": "https://www.nghc.gov.taipei/cp.aspx?n=CBF75E7AACE4240C"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "看自己要付出的每一小時",
+    "interviewChecklistQuestions": [
+      {
+        "label": "薪資保障",
+        "question": "保證給付、夜間服務和個案取消怎麼載明？"
+      },
+      {
+        "label": "定級",
+        "question": "報告與家庭會談主責如何認列職級和調薪？"
+      },
+      {
+        "label": "受理及交接",
+        "question": "資料整理、主管複核和督導列入給付工時嗎？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "看你比較願意追哪種線索",
+    "summary": "先選可負責的成果和可承受的日常。心理專長應查培訓與合法執業，別用職名代替。",
+    "skillsHeading": "技能｜要交付的成果",
+    "skillsOptions": [
+      {
+        "id": "observe",
+        "track": "roleA",
+        "label": "整理認知觀察來源",
+        "summary": "只描述家屬或本人原話與情境，標缺正式資料。",
+        "interviewQuestions": [
+          "工作中可核哪種原始觀察？"
+        ]
+      },
+      {
+        "id": "report",
+        "track": "roleA",
+        "label": "交一份有證據界線的報告",
+        "summary": "能查轉介問題、授權及解釋限度。",
+        "interviewQuestions": [
+          "誰核報告，何時可獨立承接？"
+        ]
+      },
+      {
+        "id": "voice",
+        "track": "roleB",
+        "label": "保留各方需求",
+        "summary": "聽到關係或家庭重點，寫各自所述。",
+        "interviewQuestions": [
+          "家庭成員是否需分別同意和受理？"
+        ]
+      },
+      {
+        "id": "consent",
+        "track": "roleB",
+        "label": "清楚交接同意及服務範圍",
+        "summary": "照資歷與服務場域核共享內容。",
+        "interviewQuestions": [
+          "誰確認轉介及工作可知範圍？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜想承擔的時間和保密責任",
+    "conditionsOptions": [
+      {
+        "id": "precision",
+        "track": "roleA",
+        "label": "可以花時間查來源",
+        "summary": "偶發事件未必能解釋多種認知情境。",
+        "interviewQuestions": [
+          "主管會保留多少寫報告與複核時間？"
+        ]
+      },
+      {
+        "id": "coord",
+        "track": "roleA",
+        "label": "要願意跨科工作",
+        "summary": "臨床端可能和醫師、護理、社工與其他團隊協作。",
+        "interviewQuestions": [
+          "研究、門診和報告比重怎麼分？"
+        ]
+      },
+      {
+        "id": "familytime",
+        "track": "roleB",
+        "label": "願意配合多人的約期",
+        "summary": "家庭成員有不同工作和照顧時段。",
+        "interviewQuestions": [
+          "夜間或週末、取消及臨時更換怎麼算？"
+        ]
+      },
+      {
+        "id": "focus",
+        "track": "roleB",
+        "label": "可保留相互衝突的說法",
+        "summary": "要守同意範圍，先弄清場域及權責。",
+        "interviewQuestions": [
+          "提供團體或個別督導嗎？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請以可公開的流程說明轉介到結案誰接手。",
+      "初期督導與後續報告怎麼給薪或核工作時段？"
+    ],
+    "crossTrackNote": "想兼兩種方向，先核研究所、訓練與執業，再問場域協作能否同時滿足兩份責任。",
+    "offlinePrintHint": "在兩個附件各選一個待查問題，不抄別軌的資料。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜寫認知轉介或家庭分流便條",
+    "summary": "任選一軌。以同一 C6 轉介包做紙面交接，每軌只讀相應授權附件。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "臺大神經心理專長臨床心理師院例",
+        "href": "https://www.ntuh.gov.tw/ccnb/Vcard.action?q_itemCode=1338&q_type=A08"
+      },
+      {
+        "label": "臺北市南港健康服務中心社區心理諮商",
+        "href": "https://www.nghc.gov.taipei/cp.aspx?n=CBF75E7AACE4240C"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "臺大院例有神經心理衡鑑，南港社區服務列家庭與伴侶議題。本題只有兩則合成回報。\n\n星期三，認知附件十時由家屬回報當事人忘了一次約定；家庭附件十六時由另一位成員回報下週照顧輪班意見不同。\n\n只讀獲准附件。正式衡鑑未附，同意範圍待確認。認知軌交醫療轉介窗口，家庭軌交合規的諮商窗口。",
+    "taskA": {
+      "title": "認知軌｜交轉介問題",
+      "instruction": "寫所聞、時間、未知，說誰核對，理由不推診斷。"
+    },
+    "taskB": {
+      "title": "家庭軌｜交參與與同意問題",
+      "instruction": "寫來源、原話與時間，確定要向誰查同意和資料分流。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：標 C6、星期三與本軌原始來源。",
+      "共用：只用獲准附件，不替他人下結論或交換內容。",
+      "A軌：十時家屬說忘一次約定，缺正式衡鑑。",
+      "A軌：交醫療轉介窗口查目的及使用範圍。",
+      "B軌：十六時另一家庭成員反映下週照顧輪班意見不同。",
+      "B軌：先釐清參與及同意，交合規諮商窗口。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "C6 星期三，獲准認知附件記十時家屬說當事人忘了一次約定。我保留原話與來源，不讀另一附件。正式衡鑑和其他情境仍缺，這一筆不能推診斷。將待確認的轉介目的和資料使用範圍交醫療轉介窗口，按確認結果記下回覆狀態與時間。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "C6 星期三，我只讀獲准的家庭附件。十六時另一位家庭成員說下週照顧輪班意見不同，保留原話與來源。參與意願和同意範圍仍待核，先不交換內容，不判責或推診斷。交合規諮商窗口確認可以邀誰和分享哪些材料，再記回覆人與時間。"
+  },
+  "tools": {
+    "title": "看喜歡哪種工作再核訓練",
+    "summary": "從研究、對人工作和職缺看到適用之處。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "找想投入的對人活動",
+        "description": "比較陪談、研究與有條理地寫紀錄。",
+        "purposeHint": "剛選方向。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "看不同工作時段",
+        "description": "以工作方式偏好核門診、社區與會談。",
+        "purposeHint": "已有兩選項。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "比另一個心理服務職",
+        "description": "把臨床、諮商或社福放在一起看。",
+        "purposeHint": "已整理候選。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "留下訓練與場域問題",
+        "description": "記要查哪個證書、服務內容或授權。",
+        "purposeHint": "準備下一步。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "神經心理專長臨床心理師職業檔案",
+        "href": "/zh-TW/career/jobs/clinical-neuropsychologists"
+      },
+      {
+        "label": "婚姻家庭諮商相關人員職業檔案",
+        "href": "/zh-TW/career/jobs/marriage-and-family-therapists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "神經心理師在臺灣有獨立執照嗎？",
+      "answer": "本文身分對應臨床心理師的神經心理專長。按心理師法，法定心理師資格分臨床及諮商；神經心理的臨床經驗和機構培訓另查。"
+    },
+    {
+      "id": "faq-2",
+      "question": "婚姻家庭諮商相關人員就是諮商心理師嗎？",
+      "answer": "婚姻與家庭是服務領域。諮商或臨床心理師可依資格、場域及適用業務提供服務；家庭支持或教育亦可有其他分工，不能把所有相關人員當同一證照。"
+    },
+    {
+      "id": "faq-3",
+      "question": "一次忘約可以用來判斷認知嗎？",
+      "answer": "原話只能支持有人在特定時間回報一次情況。缺更完整歷程、正式衡鑑與專業核定，先交適當窗口；家庭議題另按同意處理。"
+    },
+    {
+      "id": "faq-4",
+      "question": "兩份聘書怎麼問收入、調薪與工作內容？",
+      "answer": "先查保底本薪、固定津貼、保障月份與浮動獎金。追衡鑑報告、會談主責或督導如何定級、調薪。用去識別工作物辨只排案轉介或抄表，還是交正式成果。用同城同雇用型態的會談、報告、督導、夜班與交通有效工時計算。"
+    },
+    {
+      "id": "faq-5",
+      "question": "家庭成員在場，能直接分享另一份報告嗎？",
+      "answer": "依當事人同意、合法授權、機構規定及法定例外處理。到場或親屬關係不能直接代替資訊授權。題面兩附件只給對應獲准人。"
+    },
+    {
+      "id": "faq-6",
+      "question": "2026 年能請 AI 整理臨床或家庭紀錄嗎？",
+      "answer": "機構許可下，可用合成內容練版型或列欄；正式資料、衡鑑結果或會談應按核准系統及保密處理。臨床心理師仍核轉介及報告，家庭服務端仍核來源和同意，工具不能提供診斷或解釋私密互動。"
+    },
+    {
+      "id": "faq-7",
+      "question": "先去醫院或社區見習，問什麼？",
+      "answer": "先問職務準備、是否可看公開流程、受訓或督導條件。工作成果應由職員依專業與授權交付，不把個案紀錄用於私人作品。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "全體及醫療社會服務業勞動統計",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查定義",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部完整報告表 3 資通及心理職類",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=31"
+        },
+        {
+          "label": "勞動部完整報告表 18 醫療及社會工作",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=164"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "執業與專技考試",
+      "links": [
+        {
+          "label": "心理師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020098",
+          "note": "第 7 條執登領照，第 12 條公會，第 13、14 條分列兩類業務及醫師文件，第 19 條同意與權益。"
+        },
+        {
+          "label": "心理師專技考試規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=R0040037"
+        },
+        {
+          "label": "醫事人員執業登記及繼續教育辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020181"
+        },
+        {
+          "label": "衛福部二年期臨床心理師訓練指引",
+          "href": "https://www.mohw.gov.tw/dl-90091-77bbd861-3912-40c4-b6af-b32d34bcf80e.html#page=10"
+        },
+        {
+          "label": "心理師法施行細則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020101"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "臺灣臨床與家庭服務原證",
+      "links": [
+        {
+          "label": "臺大神經心理專長臨床心理師院例",
+          "href": "https://www.ntuh.gov.tw/ccnb/Vcard.action?q_itemCode=1338&q_type=A08"
+        },
+        {
+          "label": "臺大神經部記憶門診團隊",
+          "href": "https://www.ntuh.gov.tw/neur/Fpage.action?fid=4200"
+        },
+        {
+          "label": "臺北市南港健康服務中心社區心理諮商",
+          "href": "https://www.nghc.gov.taipei/cp.aspx?n=CBF75E7AACE4240C"
+        },
+        {
+          "label": "臺北市諮商心理師公會認識諮商心理師",
+          "href": "https://www.twtcpa.org.tw/page/41"
+        },
+        {
+          "label": "臺大臨床心理中心家庭溝通服務院例",
+          "href": "https://www.ntuh.gov.tw/CPC/Vcard.action?q_itemCode=280&q_type=-1"
+        }
+      ]
+    }
+  ]
+}

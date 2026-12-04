@@ -1,0 +1,609 @@
+{
+  "pairId": "clinical-data-managers-vs-regulatory-affairs-specialists",
+  "locale": "zh-TW",
+  "title": "臨床試驗資料管理師 vs 產品法規事務專員：同一改版要送哪個版本，你想守資料欄位還是申請證據？",
+  "description": "以臺灣臨床文件改版紙卡，比較臨床試驗資料管理師、產品法規事務專員的版本、送件、權責及薪資背景。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "接到新草稿，資料字典多了一欄，法規附件又少了變更原因。臨床試驗資料管理師查哪個欄位版本可用、還有幾張查詢未回；產品法規事務專員查前次版本、申請文件和主管機關狀態。想管來源資料的品質、變更和釋出，先看資料管理；想依產品分類準備文件、對照並回覆審查，先看法規事務。內部核可、機關收文和核准是不同狀態。",
+    "roleA": {
+      "badgeTitle": "臨床試驗資料管理師",
+      "riasecLabel": "何倫 CIE",
+      "aliases": "臨床資料管理師、試驗資料品質人員、臨床研究資料管理。院所或委託方可能用不同頭銜。",
+      "keywords": "電子個案報告表、資料字典、欄位查詢、版本控制"
+    },
+    "roleB": {
+      "badgeTitle": "產品法規事務專員",
+      "riasecLabel": "何倫 CEI",
+      "aliases": "法規事務專員、藥品法規專員、醫材法規專員。請先弄清楚國別、產品別及案件責任。",
+      "keywords": "變更對照、文件清單、申請、收文號"
+    },
+    "interviewBoundaryTitle": "用近期一件改版案辨職缺",
+    "interviewBoundaryQuestions": [
+      "新人會處理欄位定義與例外核對嗎？資料變更誰提出，誰確認後能用？",
+      "新人是編排附件、追核准條件，或負責法規適用與正式回覆？誰有對外授權？"
+    ],
+    "riasecBoundaryNote": "何倫 CIE 和 CEI 都可能喜歡有條理的文件工作。兩者接觸的審查責任不同，聘用和法定資格要按產品及機構核。"
+  },
+  "topology": {
+    "title": "同一版本差異，分開核欄位與申請",
+    "summary": "資料端要把 eCRF、字典及使用條件對上；法規端要把版本日期、變更原因和最後送件狀態對上。",
+    "ariaLabel": "同一份改版包內的資料和法規附件分由不同權責人核可。",
+    "leftZoneTitle": "資料軌｜欄位怎麼變",
+    "leftSteps": [
+      {
+        "title": "確認今舊狀態",
+        "detail": "列現行核准版、草稿版、字典和欄改動，寫明收到時間。"
+      },
+      {
+        "title": "追欄位和查詢",
+        "detail": "從原紀錄查變更來源，保留未回、未知及受影響的資料規格。"
+      },
+      {
+        "title": "交釋出清單",
+        "detail": "標批准狀態及可用版本，由研究資料負責人核後才釋出。"
+      }
+    ],
+    "centerZoneTitle": "改版交件包 F6",
+    "upperBridge": {
+      "title": "共用版號要讀回",
+      "line1": "資料支援只交授權摘要。",
+      "line2": "申請文件先核前次送件。"
+    },
+    "lowerBridge": {
+      "title": "把核可分欄",
+      "line1": "資料版釋出查內部流程。",
+      "line2": "對外收文與核准另列。"
+    },
+    "rightZoneTitle": "法規軌｜送審附件怎麼對",
+    "rightSteps": [
+      {
+        "title": "盤前後版本",
+        "detail": "查前次送交與新案附件；對應檔名、版本日期與對照表。"
+      },
+      {
+        "title": "註明變更與缺件",
+        "detail": "記變更內容、原因及待查，舊版收文號不代表新案狀態。"
+      },
+      {
+        "title": "交申請者確認",
+        "detail": "核補件與對外授權，主管機關依程序決定。保留回執日期和案件狀態。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "把資料規格和法規申請放到同一張表",
+    "summary": "資料職與法規職都需精讀文件、管理細節及提出缺件。用各自要交的東西判斷差異。",
+    "roleAColumn": "臨床試驗資料管理師",
+    "roleBColumn": "產品法規事務專員",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "核心交付",
+        "roleA": "可追的字典、欄位差異、未回查詢和凍結或釋出的內控。下一位可以查每個值在哪個版本。",
+        "roleB": "送件清單、法規適用判斷、變更對照、回覆及核准後條件。要能查檔案和收文、審查或核准分開。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "場域及合作",
+        "roleA": "醫院或研究團隊、藥品研究服務、委託者與資料服務員。程式、統計和臨床團隊依實派工。",
+        "roleB": "藥商、醫材商、臨床研究委託服務公司或合規團隊。協作可能包含研發、品質、法務或主管機關窗口。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一線工具",
+        "roleA": "eCRF、資料字典、欄位查詢單、版本對照及稽核紀錄。資料平台及可交欄位有權限界線。",
+        "roleB": "申請者的文控平台、清單、機關原公告、核准函和案件回覆，亦會使用對照表與案件追蹤。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "真實工作代價",
+        "roleA": "跨場站資料到齊時間不同；臨近截止時可能還有查詢、來源補件和後續核准。只能在內控下延後或改下一版。",
+        "roleB": "產品分類、變更送審、資料補件及對外函件同時管理。新的文件要求也可能讓已準備的內容重查。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "誰能給結論",
+        "roleA": "資料角色提變更與釋出準備；研究資料負責人、主持人及委託者按各自在計畫和法律的權責。",
+        "roleB": "法規專員提供適用判讀與缺件；依法申請者或授權人對外送件，受理和准駁由主管機關。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "入行條件",
+        "roleA": "研究、資料品質、統計或相關背景按雇主核；資料工具和臨床研究訓練的用途各自確認。",
+        "roleB": "產品風險、藥品或醫材背景按聘用。特定法定技術人員責任另查，與法規文控一般職不同。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "可見的日常節奏",
+        "roleA": "以截止、收件、查詢與凍結為節點，資料向下游釋出前先確認授權。面試可問哪段工時最集中。",
+        "roleB": "以內審、對外送件、回覆及後續管理為節點，不同組織的對外授權可能落在不同人。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "往上走的路徑",
+        "roleA": "可由欄位核對成長至資料品質、字典統籌、外部供應資料驗收相關職。面談查是否有責任遞增。",
+        "roleB": "可由案件整理走到法規適用、變更策略、區域產品或品質合作。是否能代表申請者另看書面。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同樣叫 V3，資料可以用、文件可以送嗎？",
+    "summary": "F6 的兩份獨立附件都在談 V3，資料端增加欄位，申請端缺變更原因。兩軌都需留 V2 原證。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "十七時截止。資料字典 V2 已核，V3 新增欄、兩張查詢未回。送審對照為 V2 至 V3，缺變更原因，只有 V2 收文。",
+    "triggerCaveat": "兩邊各按權限看附件。沒有 V3 資料釋出或機關核准證明，不能用一邊狀態替代另一邊。",
+    "rows": [
+      {
+        "stage": "資料差異",
+        "roleLabel": "臨床試驗資料管理師",
+        "tone": "roleA",
+        "verifiedFacts": "資料字典 V2 已核，V3 草稿新增一欄。",
+        "openGaps": "V3 兩查詢未回與釋出未核。",
+        "actionAndApproval": "留原版、草稿及查詢，請研究資料負責人確認再釋出。"
+      },
+      {
+        "stage": "對外文件",
+        "roleLabel": "產品法規事務專員",
+        "tone": "roleB",
+        "verifiedFacts": "對照有 V2 到 V3，只有 V2 收文。",
+        "openGaps": "不知變更原因，也無 V3 核准。",
+        "actionAndApproval": "請來源補原因，申請者核送件，主管機關依法決定。"
+      },
+      {
+        "stage": "狀態回覆",
+        "roleLabel": "兩軌負責人",
+        "tone": "roleB",
+        "verifiedFacts": "兩份附件可追來源和截止。",
+        "openGaps": "尚無對外核准及資料釋出。",
+        "actionAndApproval": "按權限留缺件、版本與核可，補件後各自更新。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "留一張可查責任與狀態的表",
+    "recoveryAcceptanceCriteria": "檔名、版本、日期和收到或核准各有欄。授權人會查缺件及能向哪個來源回補，別把兩軌互借。",
+    "defenseLayerNote": "只讀合成版本及公開表頭，不使用受試資料、藥品內容或真實案件。"
+  },
+  "payAndCerts": {
+    "title": "薪資資料缺口｜用實際聘書比較",
+    "summary": "兩個職名沒有可核專列。可閱讀臺灣研究產業中的相關寬職類背景，先理解排除和本職限制。",
+    "salaryHeading": "正式全體與產業表，可看的範圍",
+    "salaryBody": "勞動部 114 年職類別薪資調查正式表 3 未單列臨床試驗資料管理師或產品法規事務專員。全體「生命科學及生物科技專業人員（含生態環境）」114 年 7 月經常性薪資為新臺幣 62,095 元，113 年全年薪資所得 85.5 萬元；表 15 專業、科學及技術服務業總計同組為 66,213 元與 91.8 萬元。這是研究相關寬類數字，沒有證據可用來代替這兩職。月欄限 114 年 7 月底在職，年欄限 113 年全年均在職，均全時受僱；排除政府機關、小學以上各級公私立學校、兼職及自營。校聘資料專案、政府機關或接案法規顧問須另找聘用和工時依據。\n\n法規端可按產品別及案件責任給本薪或浮動，跨地區變更及送審時程需核加班。資料端可能有計畫聘期與任用年資規則，試驗截止前的查詢、重跑或補件也占用工作時段。公司或委託方未承諾的補助和獎金另列。\n\n拿同城同雇用形式的聘書比保證本薪和月數。將資料版本責任、對外審查、簽核與交接列入職級問題，再以有效工時折算可確定給付。跨國會議、夜間回覆及非工作日送件要核是否補時或補休。",
+    "certs": [
+      {
+        "name": "臨床試驗資料任用",
+        "officialScope": "試驗、人體研究等要求按實際法規適用。聘用可看資料品質、CRF、字典及培訓。",
+        "workplaceBoundary": "資料管理職名與試驗委託者、主持人、研究機構及審查責任分開，查看授權及正式紀錄。",
+        "verificationTips": "問資料職能否改欄位、結案、凍結，計畫和雇主各核哪些。",
+        "officialLinks": [
+          {
+            "label": "藥品優良臨床試驗作業準則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030056"
+          },
+          {
+            "label": "人體研究法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020176"
+          },
+          {
+            "label": "臺大醫院統計諮詢工作流程",
+            "href": "https://www.ntuh.gov.tw/LARD-IMD/Fpage.action?fid=7835&muid=7324"
+          }
+        ]
+      },
+      {
+        "name": "產品法規與醫材技術人員",
+        "officialScope": "產品法規職按雇主要的法域與品類。醫材法第 15 條和技術人員管理辦法另定適用業者、類別和資格。",
+        "workplaceBoundary": "準備法規文件、核公司送審、機關准駁與法定技術人員是不同責任。藥品、醫材各查規範。",
+        "verificationTips": "問職缺要文控、申請、產品判定或法定技術人員；附上由誰核準的書面分工。",
+        "officialLinks": [
+          {
+            "label": "食藥署臨床試驗公開表單索引",
+            "href": "https://www.fda.gov.tw/TC/siteContent.aspx?sid=9888"
+          },
+          {
+            "label": "醫療器材管理法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030106"
+          },
+          {
+            "label": "醫療器材技術人員管理辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030113"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把期望寫到能核的聘書",
+    "interviewChecklistQuestions": [
+      {
+        "label": "本薪與獎金",
+        "question": "何者保證，何者由專案或年度條件決定？"
+      },
+      {
+        "label": "責任",
+        "question": "新人是否有資料釋出或法規回覆責任，如何定級？"
+      },
+      {
+        "label": "時間",
+        "question": "研究截止及跨區送審是否加班、如何結算？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "桌面作品",
+    "title": "四週做出一份變更履歷或法規版本檢核",
+    "summary": "只用公開的檔名、版本、缺件概念和 F6 合成卡，每週有紙面讀回。沒有實際試驗、送件或使用受試者資料。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "資料字典前後版",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "用政府資料品質表 8 字典、型別、時間、缺值欄，照題面寫 V2、V3、新增欄及兩張未回查詢。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "以題面所列兩筆未回查詢，交版本與待查時間表。各筆缺內容留未知，已核版保留為原件。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "合成補件「一個查詢已回，仍未審」。寫回覆及核可分欄，記不影響另一張查詢。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "以前三週作資料釋出摘要，列現行、草稿、回覆與核可，另一人能依題面回讀。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "申請文件紙上檢核",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀食藥署同意文件檢核表第 1 頁的檔名和版本日期。照離線題卡留 V2、V3、收文及核准欄，不登入。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用題卡的前次收文與新草稿作變更對照。用公開 PDF 第一頁的理由概念，欠的原因保持待補。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "合成補件「新案附件寄達內部窗口，機關未回」。分內部收到、外部收文及核准，不替機關填狀態。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交一頁送審前缺件及權責表，附兩版原狀態、歷次變更、誰核對外送件。沒有核准就保留未知。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "用哪一類工作物讀法規或研究職缺",
+    "summary": "文件能力相近，適合的日常取決於你願意承擔哪個決定的資料責任。",
+    "skillsHeading": "技能｜先選要能交出的證據",
+    "skillsOptions": [
+      {
+        "id": "fields",
+        "track": "roleA",
+        "label": "管理欄位字典",
+        "summary": "資料來源、用途、版本和缺失落在可查欄。",
+        "interviewQuestions": [
+          "有沒有改字典與核 eCRF 的訓練？"
+        ]
+      },
+      {
+        "id": "trace",
+        "track": "roleA",
+        "label": "處理查詢單",
+        "summary": "回覆狀態、責任與確認件分開。",
+        "interviewQuestions": [
+          "臨近截止誰能核資料釋出？"
+        ]
+      },
+      {
+        "id": "change",
+        "track": "roleB",
+        "label": "讀版本對照",
+        "summary": "前次送件和現案有各自原件，變更理由另列。",
+        "interviewQuestions": [
+          "有機會整理對照或回覆審查嗎？"
+        ]
+      },
+      {
+        "id": "status",
+        "track": "roleB",
+        "label": "把申請狀態分開",
+        "summary": "知道誰是申請者、何時只是收文。",
+        "interviewQuestions": [
+          "哪個窗口有對外授權？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜每週接受哪種工作壓力",
+    "conditionsOptions": [
+      {
+        "id": "cutoff",
+        "track": "roleA",
+        "label": "能面對收件與截止",
+        "summary": "來源延遲時要按內控留缺口。",
+        "interviewQuestions": [
+          "查詢來不及回怎麼保留責任？"
+        ]
+      },
+      {
+        "id": "verify",
+        "track": "roleA",
+        "label": "能核細小的欄位差異",
+        "summary": "一個名稱或代碼改變就需看原件。",
+        "interviewQuestions": [
+          "字典版次、程式支援和查詢如何分工？"
+        ]
+      },
+      {
+        "id": "paperwork",
+        "track": "roleB",
+        "label": "願意查法規與附件",
+        "summary": "版本或產品路徑變動時，舊資料可能要重核。",
+        "interviewQuestions": [
+          "法規專員需要支援幾個市場？"
+        ]
+      },
+      {
+        "id": "stakeholder",
+        "track": "roleB",
+        "label": "能等內審及機關回覆",
+        "summary": "補件、准駁與新版本各有自己的日程。",
+        "interviewQuestions": [
+          "有無指定核對外說法的權責人？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "哪份曾公開的工作樣本能看出試用期要負責什麼？",
+      "組織是否留機會讓新手從讀文件走到提出核對意見？"
+    ],
+    "crossTrackNote": "若想同時學兩軌工作，先找可公開的格式寫出兩種交付，再問跨軌的權限和核決分工。",
+    "offlinePrintHint": "圈出手上兩份文件的版日和核可人。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜交版本差異卡或送審待補卡",
+    "summary": "任選一軌。使用同一 F6 改版包的獨立合成附件，寫三句可重查的交接。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "食藥署同意文件檢核表",
+        "href": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f638881977616602642#page=1"
+      },
+      {
+        "label": "政府開放資料品質指引表 8",
+        "href": "https://data.gov.tw/about/doc?chapter=65&doc=12"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "食藥署檢核表列檔名、版本日期及變更原因。品質指引有字典及缺值欄。\n\n十七時止，資料附件字典 V2 已核，V3 草稿新增欄，兩張查詢未回。法規附件列 V2 至 V3，缺變更原因；只有 V2 收文，沒有 V3 核准。\n\n只讀獲准附件，不猜原因。研究資料負責人核釋出；申請者核送件，主管機關決定核准。",
+    "taskA": {
+      "title": "資料軌｜交版次與未回",
+      "instruction": "列截止、已核、草稿、查詢及未核狀態。寫目前能否釋出與核可人。"
+    },
+    "taskB": {
+      "title": "法規軌｜交缺件與狀態",
+      "instruction": "列兩版、變更缺件及收文、核准的不同。寫誰有送件和法定核准責任。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：標 F6 十七時，保留原件並只讀獲准附件。",
+      "共用：未知不補猜，未核不更改狀態。",
+      "A軌：V2 已核、V3 草稿多一欄，兩查詢未回。",
+      "A軌：研究資料負責人核釋出，現不把 V3 當有效版。",
+      "B軌：變更原因缺，V2 僅收文、V3 未核准。",
+      "B軌：申請者核對外送件，主管機關核准。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "F6 十七時截止，只核獲准資料附件。字典 V2 已核照存，V3 草稿新增欄且兩查詢未回，原因先留未知。維持可用的 V2，V3 不先釋出。交研究資料負責人核欄位與查詢狀態，保留原件及後續回覆時間，在正式核可前維持這張待查紀錄，保留現行資料交付依據。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "F6 十七時截止，依授權留法規附件的 V2 至 V3 對照，變更原因未附，須找來源補。只見 V2 收文，不把 V3 寫成已核准，也不猜理由。請申請者核對外送件及應補材料，主管機關依法決定准駁。原版、草稿和已知狀態都列於交班便條，讓接手人能回查來源與狀態。"
+  },
+  "tools": {
+    "title": "把文件責任化成可問的一句",
+    "summary": "選一個和離線題相接的任務，再回兩個職缺。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "比較整理與協調興趣",
+        "description": "用六向活動看自己喜歡的是細欄還是跨組決策。",
+        "purposeHint": "先釐清偏好。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核工作的制度與時程",
+        "description": "拿工作方式對照截止、補件、跨團隊時差。",
+        "purposeHint": "想核每天節奏。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "加入醫材或品質職",
+        "description": "併排看法規、品質與資料管理的交付。",
+        "purposeHint": "已有職業候選。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "留一項要問的證據",
+        "description": "寫下一份想看且可公開的版本／回覆紀錄。",
+        "purposeHint": "準備投遞。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "臨床試驗資料管理師職業檔案",
+        "href": "/zh-TW/career/jobs/clinical-data-managers"
+      },
+      {
+        "label": "產品法規事務專員職業檔案",
+        "href": "/zh-TW/career/jobs/regulatory-affairs-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "臨床試驗資料管理會同時做法規嗎？",
+      "answer": "小型團隊可有協作，仍要分資料字典、查詢、釋出及申請文件、變更理由、送審授權。職缺如何分時與核可應問實際組織。"
+    },
+    {
+      "id": "faq-2",
+      "question": "拿到收文號代表核准了嗎？",
+      "answer": "收文只證已收到相應文件，與審查、補件及主管機關正式核准都是不同狀態。新版本應查相應的核准證明與條件。"
+    },
+    {
+      "id": "faq-3",
+      "question": "產品法規事務都是法定技術人員嗎？",
+      "answer": "先看工作內容和業者產品。《醫療器材管理法》及子法有適用技術人員的規定，普通產品文件及法規職不能由職稱單獨推知資格。"
+    },
+    {
+      "id": "faq-4",
+      "question": "怎麼問出薪資、調薪與實際工作責任？",
+      "answer": "先拆保底本薪、保證月數、固定津貼和浮動獎金。問資料釋出、產品適用判斷或審查回覆怎麼定級及調薪。請對方以去識別工作物分清只排版上傳、轉信，或可追查詢、寫版本及交覆核。最後用同城同雇用型態的加班、會議、待命及通勤有效工時折算。"
+    },
+    {
+      "id": "faq-5",
+      "question": "可以把資料從研究平台搬進作品集嗎？",
+      "answer": "應遵守計畫、機構許可及適用資料治理。面試可使用合成範例與公開欄位，避免實際受試資訊、未公開審查與企業文件。"
+    },
+    {
+      "id": "faq-6",
+      "question": "2026 年 AI 可以把核准和缺件整理起來嗎？",
+      "answer": "在允許材料上可以草擬對照表、摘要或檔案清單。資料管理核已核版本、來源與查詢；法規專員讀現行文件及正式回執。工具不決定核准或製作可交付的真實法規證據。"
+    },
+    {
+      "id": "faq-7",
+      "question": "要先從哪類實習看差異？",
+      "answer": "資料端可問是否讀到字典和結案，法規端問是否讀到對照與審查回覆。想進醫療相關產業，先確認公司實際分工及提供的培訓。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "市場數字及限制",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查定義",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部完整報告表 3 統計及生命科學",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部完整報告表 15 專業科學技術服務",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=136"
+        }
+      ]
+    },
+    {
+      "id": "reg",
+      "title": "臺灣申請與產品角色",
+      "links": [
+        {
+          "label": "食藥署臨床試驗公開表單索引",
+          "href": "https://www.fda.gov.tw/TC/siteContent.aspx?sid=9888"
+        },
+        {
+          "label": "食藥署同意文件檢核表",
+          "href": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f638881977616602642#page=1"
+        },
+        {
+          "label": "食藥署 114 年 12 月申請須知變更段",
+          "href": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639017353524863682#page=30"
+        },
+        {
+          "label": "食藥署 114 年 12 月修訂公告",
+          "href": "https://www.fda.gov.tw/TC/siteListContent.aspx?id=50052&sid=9354"
+        },
+        {
+          "label": "食藥署變更案件與試驗資訊 FAQ",
+          "href": "https://www.fda.gov.tw/tc/siteListContent.aspx?id=44347&sid=12727"
+        },
+        {
+          "label": "醫療器材管理法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030106"
+        },
+        {
+          "label": "醫療器材技術人員管理辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030113"
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "title": "資料管理工作證據",
+      "links": [
+        {
+          "label": "藥品優良臨床試驗作業準則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030056"
+        },
+        {
+          "label": "人體研究法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020176"
+        },
+        {
+          "label": "臺大醫院統計諮詢工作流程",
+          "href": "https://www.ntuh.gov.tw/LARD-IMD/Fpage.action?fid=7835&muid=7324"
+        },
+        {
+          "label": "臺中榮總臨床試驗中心分工",
+          "href": "https://ctc.vghtc.gov.tw/Front/Introduction/Introduction1/Page.aspx?id=uiHdRYIUPjE%3D"
+        },
+        {
+          "label": "政府開放資料品質指引表 8",
+          "href": "https://data.gov.tw/about/doc?chapter=65&doc=12"
+        }
+      ]
+    }
+  ]
+}

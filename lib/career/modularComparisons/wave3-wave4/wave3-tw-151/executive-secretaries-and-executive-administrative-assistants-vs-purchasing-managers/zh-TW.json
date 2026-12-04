@@ -1,0 +1,502 @@
+{
+  "pairId": "executive-secretaries-and-executive-administrative-assistants-vs-purchasing-managers",
+  "locale": "zh-TW",
+  "title": "主管祕書與行政助理 vs 採購經理：單價提議提高，誰排核決、誰核商務差額",
+  "description": "用臺灣企業採購合成核決包，比對主管行政、採購經理的會簽、商務核對、驗收與權限。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "P43 的採購單是四十件、每件五百元，新提案是每件五百三十元。主管祕書應保留原核決狀態及會簽路徑，採購經理應核算差額、追報價並確認驗收和付款條件。二者都能說明提案，正式改價與實際點收仍要看到原證。",
+    "roleA": {
+      "badgeTitle": "主管祕書與行政助理",
+      "riasecLabel": "何倫 CES",
+      "aliases": "主管祕書與行政助理",
+      "keywords": "會簽、議程、核決附件"
+    },
+    "roleB": {
+      "badgeTitle": "採購經理",
+      "riasecLabel": "何倫 ECS",
+      "aliases": "採購經理",
+      "keywords": "合約、報價、交期、驗收"
+    },
+    "interviewBoundaryTitle": "先核職缺負責哪個決定",
+    "interviewBoundaryQuestions": [
+      "主管會議要比較兩個報價時，誰準備議程、誰要說明商務條件？",
+      "會簽按金額與類別怎麼分，什麼要交品質、法務、財會？",
+      "採購經理帶人、議約和核價各有多少時間，祕書能否代理送閱？"
+    ],
+    "riasecBoundaryNote": "兩人的何倫前三都有事務、企業與社會。主管祕書做出可供判斷、可供回查的核決包；採購經理蒐集可比較條件，並在有限的預算與權限內提建議。"
+  },
+  "topology": {
+    "title": "讓同一份提案有核決頁，也有商務底稿",
+    "summary": "先把原單的合約條件及新的提議分成兩行。未核時，不更改採購單或請款條件。",
+    "ariaLabel": "主管祕書與行政助理與採購經理交接",
+    "leftZoneTitle": "主管祕書與行政助理",
+    "leftSteps": [
+      {
+        "title": "放入待決議程",
+        "detail": "記 11:10 查到的原單與提案，找要列席及有核決權的主管。查閱時點另列，送達時點依收件證據。"
+      },
+      {
+        "title": "核會簽資料",
+        "detail": "摘要問的是有無批准、會議期限和應附原件。行政主管核送閱範圍後再交簽核承辦回主管室。"
+      },
+      {
+        "title": "讓上一版可找",
+        "detail": "實際批准後由適當權責人在流程留痕，行政承辦保存版次和分發時間。提案仍待證時勿替財會改狀態。"
+      }
+    ],
+    "rightZoneTitle": "採購經理",
+    "rightSteps": [
+      {
+        "title": "核商務差異",
+        "detail": "用相同數量、幣別和單位算原價與提案價，確認提案沒把其他條件混成單價差。"
+      },
+      {
+        "title": "查供應及驗收",
+        "detail": "向報價出具人查有效條件，向點收窗口查原件。有點收紀錄後，還要按合約驗收、核對請款條件。"
+      },
+      {
+        "title": "按限額送審",
+        "detail": "採購主管在題設權限內核商務說明，經承辦交簽核窗口。超出授權按公司規則升級，取得正式批准才改資料。"
+      }
+    ],
+    "centerZoneTitle": "P43 採購核決包",
+    "upperBridge": {
+      "title": "送閱與議程",
+      "line1": "行政主管核會簽說明範圍",
+      "line2": "祕書承辦交主管室"
+    },
+    "lowerBridge": {
+      "title": "商務差額及點收",
+      "line1": "採購主管核商務說明",
+      "line2": "採購承辦回簽核窗口"
+    }
+  },
+  "matrix": {
+    "title": "同時要會簽及議價時，兩邊交出的成果不同",
+    "summary": "前五列用一份採購提案對照，後兩列補轉職、外勤與工作高峰。",
+    "roleAColumn": "主管祕書與行政助理",
+    "roleBColumn": "採購經理",
+    "expandButtonLabel": "展開其餘 2 列",
+    "collapseButtonLabel": "收起 2 列",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "主要交付",
+        "roleA": "核決單、主管時間與會簽附件。先把看原件的成員、是否要多方確認、議題何時可送分欄。",
+        "roleB": "報價差異、合約條件、供應商因應與驗收付款安排。用可比價的數據和履約責任支撐建議。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "遇到新報價",
+        "roleA": "留原採購單與新提案，確認要加進哪次核決或延到下次。只有草稿時不代改原單。",
+        "roleB": "查原單、報價與交期敘明有無有效性、幣別與稅的差別，並核點收或驗收相符。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "一線工具",
+        "roleA": "共用行事曆、簽核系統、附件索引和核決會議紀錄。若授權有門檻，清單上標需誰加簽。",
+        "roleB": "企業資源規劃系統、報價比較表、採購單、交期追蹤、驗收及請款。資料欄位分到哪個部門要問清。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "批准責任",
+        "roleA": "依主管授權整理會簽及用印材料。排到議程或標成已讀，沒有代表改價、付款或驗收同意。",
+        "roleB": "採購經理能談哪個條件、核到多少金額要看組織；品質、使用部門及財會有各自的核驗流程。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "聘用場域",
+        "roleA": "在總經理室、事業部或營運主管辦公室，採購是其中一種跨部門材料。查有無長期代理或混合財務行政。",
+        "roleB": "零售、製造、物流與服務業可有採購主管，按所管理品類及交期不同。問經理是管理策略或替單一部門處理請購。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "轉職與證明",
+        "roleA": "想轉採購可留一頁易讀的商務差異，再準備一份合約及驗收問題清單。先問相關品類經驗是否必要。",
+        "roleB": "面談前做一次同單位比價，補供貨承諾、驗收及付款三段。若是主管缺，以實際採購授權及人員督導舉例。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "真實工作代價",
+        "roleA": "假日前可能須處理多條會簽和追主管回簽，對不能批註的文件還要先找代理。問當日最晚收件與夜間訊息。",
+        "roleB": "交貨前後的催件、異地訪廠與議價會佔時間。供應商爭議要留下原文件，也要問一人管多少品類與是否跨時區。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "有新單價，先留差異及正式批准缺口",
+    "summary": "P43 是企業內部核決問題。議程、議價、驗收與付款四個狀態可以同時不同步。",
+    "triggerLabel": "觸發情況：",
+    "triggerBody": "11:10 見 P43 原合約四十件、每件五百元，提案每件五百三十元，幣別皆新臺幣，不計稅運。核改價及點收均無正式證據。",
+    "triggerCaveat": "題內只有合成價量及權責，不接觸真供應商、付款或採購系統。",
+    "rows": [
+      {
+        "stage": "把案子放進會簽",
+        "roleLabel": "主管祕書與行政助理",
+        "tone": "roleA",
+        "verifiedFacts": "11:10 查單，原價、提案價及合約數量可核。",
+        "openGaps": "是否改價與是否點收均未證。",
+        "actionAndApproval": "11:30 祕書承辦查核決窗口，行政主管核會簽說明範圍，祕書承辦交主管室。"
+      },
+      {
+        "stage": "把價差留成商務說明",
+        "roleLabel": "採購經理",
+        "tone": "roleB",
+        "verifiedFacts": "舊總價兩萬元、提案二萬一千二百元，增加一千二百元。",
+        "openGaps": "提案價格未獲證成為合約，點收也未證。",
+        "actionAndApproval": "11:30 採購承辦查原報價出具者，採購主管核差額說明範圍，採購承辦交簽核窗口。"
+      },
+      {
+        "stage": "等有權資料到齊",
+        "roleLabel": "採購經理",
+        "tone": "roleB",
+        "verifiedFacts": "新單價只留提案欄。",
+        "openGaps": "改價批准與實際點收均無正式證據。",
+        "actionAndApproval": "採購單取得正式核改才更新。點收、驗收及付款根據各環節紀錄，結案前分項查時間。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交接驗收",
+    "recoveryAcceptanceCriteria": "核文件要能找四十件乘五百與五百三十、新臺幣差額及未證，兩組承辦、核准、正確窗口在 11:30 可追回。",
+    "defenseLayerNote": "實際企業由合約與公司授權決定。政府採購的主驗、會驗與共同簽認可用來理解角色，不可直接套到這份核決包。"
+  },
+  "payAndCerts": {
+    "title": "主管行政、採購承辦與採購主管所得",
+    "summary": "職類調查能對照大類，採購經理在不同產業、品類與授權下有不同給付條件。",
+    "salaryHeading": "臺灣全時受僱所得",
+    "salaryBody": "勞動部職類別薪資調查的月薪是 114 年 7 月底在職全時受僱者平均經常性月薪（元），年薪是 113 年全年均在職全時受僱者平均全年薪資所得（萬元）。所列人數為 114 年 7 月底全時在職受僱人數。年所得可含符合統計口徑的績效、年終等非固定收入，和聘書保證年額要分開。調查排除政府機關、國小以上公私立學校、兼職及自營。表 3 實體第 32 頁，專業秘書（ODS 169）21,797 人、月 55,679 元、年 85.9 萬元。採購員（ODS 163）70,658 人、月 47,231 元、年 69.5 萬元。第 30 頁中階主管（經理）（ODS 8）268,963 人、月 98,774 元、年 162.5 萬元。表 10 運輸及倉儲業總計第 104 頁同主管寬組（ODS 9）8,171 人、月 95,355 元、年 157.6 萬元。採購員與跨部門管理組都不能當成採購經理單職薪資。\n\n祕書的固定薪可能搭配責任、雙語或主管差旅加給。採購經理可有職等月薪、品類或出差加給，獎金則可能按交付、合約成本或履約考核。考核定義及誰能批准支出比獎金名稱重要。\n\n比較同城、同職級與同聘型的聘書，用保底年薪除以合約全年工時。假日會議、到廠與供應商跨時區待命的工時另外比較，績效及有條件的週期給付保留原計薪條件。",
+    "certs": [
+      {
+        "name": "企業採購職能與簽核授權",
+        "officialScope": "採購人員職能基準有議約、驗收紀錄及請款、回報不符規格等工作。它可以作備考與學習目標。",
+        "workplaceBoundary": "企業採購經理的議價、限額、合約、核決與供應商責任依雇主授權。祕書管會簽資料，不因此能認列驗收。",
+        "verificationTips": "問核價和合約由哪層批准，誰能驗收或改付款條件。",
+        "officialLinks": [
+          {
+            "label": "iCAP 採購人員職能基準",
+            "href": "https://icap.wda.gov.tw/File/datum/104044001v4.pdf#page=3",
+            "note": "V4 PDF 實體第 3 頁 T2.1 採購驗收紀錄與請款、T2.2 報告不符規格。直連偶有逾時，案例內含原欄用途和合成輸入。"
+          }
+        ]
+      },
+      {
+        "name": "機關採購與驗收",
+        "officialScope": "機關首長或其授權人員指派主驗，並通知接管或使用單位會驗。機關承辦採購人員不得擔任所辦採購的主驗或樣品與材料檢驗人。參加人員會同簽認驗收紀錄。工程與財物驗收完畢後，由驗收及監驗人員分別簽認結算驗收證明書，勞務驗收準用。",
+        "workplaceBoundary": "私人企業題面由合約與公司負責人分工。官方財物契約範本只借欄位，公營或其他依法適用者需核機構身分。",
+        "verificationTips": "看職缺是企業內購或適用政府採購法，並核實主驗、承辦、接管及記錄分工。",
+        "officialLinks": [
+          {
+            "label": "《政府採購法》履約驗收",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0030057",
+            "note": "第 71 條由機關首長或其授權人員指派主驗，通知接管或使用單位會驗，並限制該案採購承辦人擔任主驗或樣品、材料檢驗。第 72 條驗收紀錄由參加人員會同簽認。第 73 條工程及財物驗收完畢，驗收與監驗人員各簽結算驗收證明書，勞務準用。企業題只對照欄位。"
+          },
+          {
+            "label": "工程會《財物採購契約範本》",
+            "href": "https://www.pcc.gov.tw/content/index?eid=9815&lang=1&type=C",
+            "note": "1141230 更新版。適用機關採購範本的契約價金、履約及驗收條款，企業題只比欄。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "資格與薪資面談",
+    "interviewChecklistQuestions": [
+      {
+        "label": "授權",
+        "question": "採購經理可以批准多少，超額何時要加簽？"
+      },
+      {
+        "label": "職務內容",
+        "question": "職缺是管理品類、替主管過目，還是做採購單與跟交期？"
+      },
+      {
+        "label": "工時",
+        "question": "訪廠、晚間追簽、跨區議價如何排與計時？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "先選一種你願意交到回件的成果",
+    "summary": "想像同一提案下午要送，先寫出你想掌握的部分，再拆你是否願意負責到正式核決。",
+    "skillsHeading": "你想長期練的工作",
+    "skillsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "把主管要決定的欄排在最前",
+        "summary": "原單與提案、回簽窗口、預計決定日各留一格。",
+        "interviewQuestions": [
+          "會議中需要追責任，祕書能否留下正式決議紀錄？"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleA",
+        "label": "查會簽對象和代理人",
+        "summary": "按本題需要先找能回答成本的人，行政核准範圍另留。",
+        "interviewQuestions": [
+          "誰核超過授權的送閱與用印？"
+        ]
+      },
+      {
+        "id": "option-3",
+        "track": "roleB",
+        "label": "做一張可以複算的報價表",
+        "summary": "拆數量、單價、總額和條件，寫哪一項還要向供應商追。",
+        "interviewQuestions": [
+          "需要能用哪套系統列報價與驗收？"
+        ]
+      },
+      {
+        "id": "option-4",
+        "track": "roleB",
+        "label": "比較合約與實際交付",
+        "summary": "同一批文件上留下合約約定、實際收到及待查。",
+        "interviewQuestions": [
+          "採購要聯繫品質、使用單位和財會到哪一步？"
+        ]
+      }
+    ],
+    "conditionsHeading": "你能承擔的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "能跟不同主管的回件",
+        "summary": "問一份會簽會經幾層審閱，以及因臨時急件改期時誰找收件人。",
+        "interviewQuestions": [
+          "主管出差誰代核，事前誰宣布代理？"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleA",
+        "label": "接受偶爾晚間追件",
+        "summary": "按需保留待命時數，確認訊息回覆及修改議程有無常態安排。",
+        "interviewQuestions": [
+          "每季最忙時，會議或簽核聚在什麼時間？"
+        ]
+      },
+      {
+        "id": "option-3",
+        "track": "roleB",
+        "label": "願扛交期與備選供應商",
+        "summary": "急單時受預算、交期和驗收規格約束，須有找替代方案的工作時間。",
+        "interviewQuestions": [
+          "請問短缺、瑕疵與改價分別找誰批准？"
+        ]
+      },
+      {
+        "id": "option-4",
+        "track": "roleB",
+        "label": "接受外勤與比價的高峰",
+        "summary": "問訪廠、現場驗收和遠距會議各占多少，能否由同事代理。",
+        "interviewQuestions": [
+          "有供應商爭議時，誰是法律與報價的對口？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "改價發生時，決策、商務與實際驗收由誰核？",
+      "主管支援及費用核決各寫在什麼工具？"
+    ],
+    "crossTrackNote": "混合工作要拆三種時間：等待批准、實際談判和外部驗收。不同工作責任先在聘書確認。",
+    "offlinePrintHint": "便條可設原單、提案、差額、批准及交付，依各軌加會簽或商務附件。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘｜P43 核決與報價差異",
+    "summary": "先遮樣答，任選一軌，用紙面留同一原單和提案的核對卡。官網可讀欄位，算式、核准與未知全部在題內。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "《政府採購法》履約驗收",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0030057",
+        "note": "查機關首長指派主驗、會同簽驗收紀錄及結算證明各自簽認。本題依企業授權。"
+      },
+      {
+        "label": "工程會《財物採購契約範本》",
+        "href": "https://www.pcc.gov.tw/content/index?eid=9815&lang=1&type=C",
+        "note": "範本只作價金及驗收欄的對照，不需下載也可重做。"
+      }
+    ],
+    "factSummaryHeading": "紙面題目：",
+    "factSummary": "11:10 查 P43，合約 40 件、每件 500 元，提案每件 530 元。均以新臺幣計、不算稅運。改價批准與實際點收無證。\n\n11:30 祕書承辦問核決窗口，行政主管核會簽說明範圍，祕書承辦交主管室。\n\n11:30 採購承辦問報價出具者，採購主管核差額說明範圍，採購承辦交簽核窗口。",
+    "taskA": {
+      "title": "A 軌寫會簽便條",
+      "instruction": "寫原價、提案價、總額差及金額口徑，列兩未知與查核分工。"
+    },
+    "taskB": {
+      "title": "B 軌寫報價差異卡",
+      "instruction": "寫同數量的新舊總額、差額及金額口徑，列兩未知與追件分工。"
+    },
+    "rubricTitle": "每軌檢查兩項",
+    "rubricHeading": "共用一項和本軌一項",
+    "rubricPassRule": "兩項完成後，再展開自己寫的那一軌樣答。",
+    "rubricItems": [
+      "共用：11:10 查單，40 件、原單價 500 元、提案 530 元，總額 20,000 元、21,200 元，差 1,200 元。三筆均為新臺幣、不計稅運。改價與點收待證。",
+      "A軌：11:30 祕書承辦問核決窗口，行政主管核說明範圍，承辦交主管室。",
+      "B軌：11:30 採購承辦問報價出具者，採購主管核差額範圍，承辦交簽核窗口。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "P43 十一點十分查四十件，每件五百元及提案五百三十元，新臺幣總額兩萬元與兩萬一千兩百元，增加一千兩百元，三筆均未含稅運。改價批准與實際點收待證。十一點半祕書承辦問核決窗口，行政主管核會簽說明範圍，祕書承辦交主管室，原單狀態保留。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "P43 十一點十分查四十件，合約每件五百元、提案五百三十元。新臺幣總額兩萬元及兩萬一千兩百元，差一千兩百元，三筆都未含稅運。改價與實際點收先留待證。十一點半採購承辦向報價出具者查，採購主管核差額說明範圍，採購承辦交簽核窗口。"
+  },
+  "tools": {
+    "title": "把試做轉成下一個選職行動",
+    "summary": "若在意價格算得準，也在意對外承諾，先分別檢查採購和主管行政責任。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "興趣量表",
+        "meta": "工作活動",
+        "tone": "neutral",
+        "title": "何倫職業興趣測驗",
+        "ctaLabel": "前往何倫測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "description": "先看你想組織材料，或核對並協調哪些商務條件。",
+        "purposeHint": "未定方向先看對哪些工作動作有興趣。"
+      },
+      {
+        "id": "career94",
+        "badge": "職涯測驗",
+        "meta": "工作方式",
+        "tone": "accent",
+        "title": "費馬職涯測驗 94 題",
+        "ctaLabel": "查看測驗說明",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "description": "若拿不準跨部門會簽或供應商談判，再看工作方式題。目前作答頁與完整興趣報告範例使用簡體中文。",
+        "purposeHint": "再核工作方式和現實條件。"
+      },
+      {
+        "id": "compare",
+        "badge": "職業對比",
+        "meta": "其他配對",
+        "tone": "roleA",
+        "title": "職業對比工具",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare",
+        "description": "可再比較採購經理和其他履約或管理職務。",
+        "purposeHint": "換一組職業檢查是不是職務本身的差異。"
+      },
+      {
+        "id": "worksheet",
+        "badge": "探索紀錄",
+        "meta": "工作條件",
+        "tone": "roleB",
+        "title": "職業興趣工作表",
+        "ctaLabel": "開啟工作表",
+        "href": "/zh-TW/career/interest-worksheet",
+        "description": "將限額、會簽流程及出差晚會分別寫成面談題。",
+        "purposeHint": "改寫成雇主能用匿名例子回答的面談問題。"
+      }
+    ],
+    "profileLinksLabel": "看兩份完整職業檔案",
+    "profileLinks": [
+      {
+        "label": "主管祕書與行政助理",
+        "href": "/zh-TW/career/jobs/executive-secretaries-and-executive-administrative-assistants"
+      },
+      {
+        "label": "採購經理",
+        "href": "/zh-TW/career/jobs/purchasing-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "salary",
+      "question": "主管祕書與採購經理怎樣比較薪資？",
+      "answer": "按同城、同職級、同聘型拆固定薪、責任與外勤津貼、交付或成本達標獎金。問認列哪些品類或行政年資及拿到獨立核決責任後的調薪。看匿名核決單分辨僅轉送或可查條件、議價與驗收。保底年薪除以合約全年工時，待命及浮動另列。"
+    },
+    {
+      "id": "job",
+      "question": "採購經理一定能核價或當主驗嗎？",
+      "answer": "企業按組織授權核價與驗收。機關採購依政府採購法安排主驗及會驗，承辦採購人員不得擔任所辦採購的主驗或樣品與材料檢驗人。先查雇主類別與實際任命。"
+    },
+    {
+      "id": "proof",
+      "question": "拿到較新的報價可改採購單嗎？",
+      "answer": "保留原合約與新提案。先查出具者、有效性、適用數量及正式核決，點收與驗收另查，採購系統只按適用同意修改。"
+    },
+    {
+      "id": "switch",
+      "question": "祕書轉採購要練哪些證據？",
+      "answer": "拿匿名交易做含數量、單位、報價、總額與驗收的表。寫上價格以外的履約差異及要找誰確認，再問職缺有沒有帶著練供應商協作。"
+    },
+    {
+      "id": "mixed",
+      "question": "職缺寫採購兼主管支援，面試查什麼？",
+      "answer": "找一份匿名核決案問資料審閱、商務評估、核價與驗收各是誰。再比較平時跟活動或催料、看採購單的時數，任用要以高峰所需責任衡量。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年可以讓自動化工具核價嗎？",
+      "answer": "試算表、企業資源規劃系統可比算、查欄或提示條件缺項。商務條件解讀、風險、正式核價及驗收照合約與授權，工具計出總額也要回原單。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "採購職能、財物範本、機關驗收",
+      "links": [
+        {
+          "label": "iCAP 採購人員職能基準",
+          "href": "https://icap.wda.gov.tw/File/datum/104044001v4.pdf#page=3",
+          "note": "V4 PDF 實體第 3 頁 T2.1 採購驗收紀錄與請款、T2.2 報告不符規格。直連偶有逾時，案例內含原欄用途和合成輸入。"
+        },
+        {
+          "label": "工程會《財物採購契約範本》",
+          "href": "https://www.pcc.gov.tw/content/index?eid=9815&lang=1&type=C",
+          "note": "1141230 更新版。適用機關採購範本的契約價金、履約及驗收條款，企業題只比欄。"
+        },
+        {
+          "label": "《政府採購法》履約驗收",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0030057",
+          "note": "第 71 條由機關首長或其授權人員指派主驗，通知接管或使用單位會驗，並限制該案採購承辦人擔任主驗或樣品、材料檢驗。第 72 條驗收紀錄由參加人員會同簽認。第 73 條工程及財物驗收完畢，驗收與監驗人員各簽結算驗收證明書，勞務準用。企業題只對照欄位。"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "勞動部專業秘書、採購及管理寬組",
+      "links": [
+        {
+          "label": "勞動部職類別薪資摘要",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/114summary.pdf#page=6",
+          "note": "實體第 6 頁附錄。全時母群、月均與年均期間、產業排除。"
+        },
+        {
+          "label": "勞動部職類別薪資調查表 3｜實體第 30 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30",
+          "note": "合本從封面起算。表 3 的人數、經常性月薪及全年薪資所得見正文所列原欄。"
+        },
+        {
+          "label": "勞動部職類別薪資調查表 3｜實體第 32 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=32",
+          "note": "合本從封面起算。表 3 的人數、經常性月薪及全年薪資所得見正文所列原欄。"
+        },
+        {
+          "label": "勞動部職類別薪資調查表 10｜實體第 104 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=104",
+          "note": "合本從封面起算。表 10 的人數、經常性月薪及全年薪資所得見正文所列原欄。"
+        }
+      ]
+    }
+  ]
+}

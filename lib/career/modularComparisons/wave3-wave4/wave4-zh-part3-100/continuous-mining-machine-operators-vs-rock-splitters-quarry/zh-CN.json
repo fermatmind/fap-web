@@ -1,0 +1,591 @@
+{
+  "pairId": "continuous-mining-machine-operators-vs-rock-splitters-quarry",
+  "locale": "zh-CN",
+  "title": "连续采矿机操作员 vs 采石工：井下计量吨数和露天荒料块号，怎样分别交货？",
+  "description": "井下煤矿的交班报上，连续采矿机操作员把工作面设备状态、当班吨数和未回计量凭证分别登记。露天饰面石材采场的采石工按块交荒料，规格和外观疑点挂在对应块号下。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "井下煤矿的交班报上，连续采矿机操作员把工作面设备状态、当班吨数和未回计量凭证分别登记。露天饰面石材采场的采石工按块交荒料，规格和外观疑点挂在对应块号下。选岗看你更愿长期跟设备和连续物料流，还是逐块交出能让下游加工复核的石料。",
+    "roleA": {
+      "badgeTitle": "连续采矿机操作员",
+      "riasecLabel": "霍兰德 RCI",
+      "aliases": "境内场景：煤矿连续采煤机参与掘进",
+      "keywords": "工作面、设备班报、吨位凭证"
+    },
+    "roleB": {
+      "badgeTitle": "采石工",
+      "riasecLabel": "霍兰德 RCI",
+      "aliases": "检索方向：露天饰面石材荒料生产",
+      "keywords": "荒料、块号、外观、产品交接"
+    },
+    "interviewBoundaryTitle": "面试看真实记录与分工",
+    "interviewBoundaryQuestions": [
+      "这个岗位在哪类矿、什么设备、何种实际任务，证件、培训和当班授权怎么核？",
+      "计量凭证和块号标签各由谁确认，缺报告时谁保管原件和跟到回证？",
+      "矿山现场是否获准、产品是否合格、能否安排运输搬运分别由谁批准？"
+    ],
+    "riasecBoundaryNote": "兴趣字母按职业档案的主向量排序，用于选试做；专业培训、项目发证和现场授权分别核。"
+  },
+  "topology": {
+    "title": "两岗怎样交接",
+    "summary": "同一集团可见井下的煤量和露天荒料件数。设备、批次和石材追踪方法不同，两个场点各对各自适用制度和有权岗位。",
+    "ariaLabel": "连续采矿机操作员和采石工的工作交接",
+    "leftZoneTitle": "连续采矿机操作员",
+    "rightZoneTitle": "采石工",
+    "centerZoneTitle": "双方交换的记录",
+    "leftSteps": [
+      {
+        "title": "报当班任务与设备",
+        "detail": "用设备号、区域及班次连接已经做过的任务与留项。"
+      },
+      {
+        "title": "跟吨数原凭证",
+        "detail": "区分计划、已计量和待计量，给下一班标原回单编号；作业和计量分开。"
+      },
+      {
+        "title": "核定后再交记录",
+        "detail": "计量岗核计量记录，值班有权人按现场流程批准交接，授权岗位更新记录。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "按块认订单",
+        "detail": "核荒料块号、订单要求、尺寸与外观记录，先把已见凭证落到具体块。"
+      },
+      {
+        "title": "把异常交质检",
+        "detail": "有表面缺陷、规格疑问或标签缺失时，写清原证与未决。实际采场是否允许作业另看授权。"
+      },
+      {
+        "title": "只交批准的货物",
+        "detail": "场内质检确认质量，指定交接人员按批准更新台账。装运和场地操作另按实际流程。"
+      }
+    ],
+    "upperBridge": {
+      "title": "汇总前先分开单位",
+      "line1": "井下按吨与计量单，露天按荒料块号和订单。",
+      "line2": "两个地点的量不能直接加到一栏。"
+    },
+    "lowerBridge": {
+      "title": "安全、质量与运输各有角色",
+      "line1": "安全条件按矿种和岗位，产品状态按计量或质检。",
+      "line2": "回执完整再更新纸面计划。"
+    }
+  },
+  "matrix": {
+    "title": "对照日常工作",
+    "summary": "先看主要交件、工具、数字与权限；展开后比较雇主、工作成本、返查以及转岗。",
+    "roleAColumn": "连续采矿机操作员",
+    "roleBColumn": "采石工",
+    "expandButtonLabel": "展开4行",
+    "collapseButtonLabel": "收起4行",
+    "rows": [
+      {
+        "id": "work-0",
+        "dimension": "主要交件",
+        "roleA": "固定职业用连续采矿设备完成受派任务；本文选井下煤矿交班，交班报、工作面和设备状态、已计重量与待核事件。不能把同样班报套在所有矿种。",
+        "roleB": "在露天饰面石材采场按任务参与分离荒料，并逐块留规格、可见缺陷和交货状态。荒料后续可能进入加工，别把本岗当石板成品检验。",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-1",
+        "dimension": "一线工具",
+        "roleA": "设备记录界面、调度台账和计量回执能核时间、设备和吨数。现场设备和其他工具只有培训及授权到位才可用，试做止于纸面。",
+        "roleB": "块号标签、订单、实际使用的尺具和石材外观记录帮助核具体一块。场内设备用途和是否允许接触随矿种、训练与分工。",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-2",
+        "dimension": "读数量",
+        "roleA": "同一时间分到计划和实计，不把估值、异常料、未计单元合并进已证。不能凭吨位判断实际生产、设备恢复或安全条件。",
+        "roleB": "成品端以块号和订单规格跟进。即使重量满足某个运输条件，缺块号或实际外观问题仍要留待；产品资料和场地许可分开。",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-3",
+        "dimension": "谁能批准",
+        "roleA": "操作员向班组、计量或调度提供信息，现场状态、计量确认和恢复权限按矿方制度。特种作业适用项目按实际任务核。",
+        "roleB": "质检决定荒料规格和质量能否接收，授权交接岗位据结果记录。运输、场地安全和任何另列特种任务另核人员及规定。",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-4",
+        "dimension": "求职入口",
+        "roleA": "可查煤矿生产区队或其他采用连续设备的矿山。井下煤矿岗位不得使用劳务派遣，先核实际矿种、设备、作业资格和用工关系。",
+        "roleB": "可看露天饰面石材矿、荒料生产或采场承包企业。区别从岩体分离、荒料整理、质检和后续石材加工，向用人方核岗位实际覆盖。",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-5",
+        "dimension": "现场代价",
+        "roleA": "井下会涉及轮班、往返和须持续保持的防护安排，设备或运输等候可能打断任务。看有无班组支援、不确定项目如何交。",
+        "roleB": "露天可能受天气、粉尘、噪声及大件搬运影响。荒料规格与外观差异会占用查验时间，拿具体班组分工和计时规则核。",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-6",
+        "dimension": "差错与返查",
+        "roleA": "漏一张原计量凭证会造成班报重做，标设备、时间和来源让计量人可以回查。承认未知比把预计量刷成已交更省后续返工。",
+        "roleB": "错标会让下游按错误石料排加工。留下原块号、记录时点与异常性质；经质检确认可转，情况变化时保留上一版。",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-7",
+        "dimension": "转岗准备",
+        "roleA": "已有的计量、异常和交班记录可用在采石岗位，另补荒料产品、块号和露天场地授权。井下经历不自动对应露天任务。",
+        "roleB": "以逐块记录证明你会追溯和留缺项，转连续采掘仍需重新学设备任务与矿种职责，适用持证和企业安排不能跳过。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "09:20两处场点传来进度，吨和块分开写",
+    "summary": "集团当天汇总两个场点的运输资料。井下计划交72吨，目前原票已核45吨，余27吨待计量；露天采场订单4块花岗石荒料，Q1和Q2规格记录齐。",
+    "triggerLabel": "现场交接发现：",
+    "triggerBody": "Q3外观待复核、Q4尺寸单未回；两块不能计入规格已核。两处运输安排都没有批准。",
+    "triggerCaveat": "纸面例只做统计和交接，不模拟采掘、劈裂、装载操作或运输线路。",
+    "rows": [
+      {
+        "stage": "井下计量凭证",
+        "roleLabel": "连续采矿机操作员",
+        "tone": "roleA",
+        "verifiedFacts": "09:20计划72吨，已核45吨。",
+        "openGaps": "余27吨待计量；设备和运输实际许可均未给。",
+        "actionAndApproval": "计量岗核原票，当班授权负责人确认后由交接人更新。"
+      },
+      {
+        "stage": "露天荒料交货",
+        "roleLabel": "采石工",
+        "tone": "roleB",
+        "verifiedFacts": "09:20，Q1和Q2已核规格，2/4块。",
+        "openGaps": "Q3外观待复核，Q4尺寸单待回。",
+        "actionAndApproval": "采场质检出结论后由授权交接人据实更新。"
+      },
+      {
+        "stage": "各自送运输协调",
+        "roleLabel": "采石工",
+        "tone": "roleB",
+        "verifiedFacts": "两处纸面状态已分开。",
+        "openGaps": "运输安排还未批准。",
+        "actionAndApproval": "不以计量或产品结论替代现场和运输授权。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "更新状态要看什么",
+    "recoveryAcceptanceCriteria": "已核计量后由井下当班有权人确认记录，授权交接人更新；荒料由采场质检核缺项并确认，授权交接人处理，运输仍由有职责人员另审。",
+    "defenseLayerNote": "吨数、块数和安全批准是不同栏目。按具体场点标来源、状态和责任。"
+  },
+  "payAndCerts": {
+    "title": "薪资口径与岗位准入",
+    "summary": "两边都在矿业生产时，先把井下班次、露天气候、实际签认产量和等待的条件分开。",
+    "salaryHeading": "先按同城同级和同工时约定比较",
+    "salaryBody": "国家统计局2025年表2，全国城镇非私营单位采矿业年平均工资143361元。两岗同属采矿业且符合该单位类型时只有一个行业背景数，不能据此算岗位价差。石材加工、外包或运输企业按实际门类另核。\n\n操作岗可按设备档、下井班次和实际计量条件约定；采石工可有日工、岗位津贴、规格签认量或团队奖金。分别核是按已核吨、合格荒料、工作时段还是其他工量付。\n\n同城同级税前月固定薪乘保证发薪月数，必要时按同工时窗实结日工或签认工量乘费率。待机、天气停工、返工和加班分别列；无可结量先标待核。",
+    "certs": [
+      {
+        "name": "煤矿设备和持证边界",
+        "officialScope": "新版《煤矿安全规程》含连续采煤机等设备的对应掘进条款；特种作业目录区分采煤机和掘进机操作。",
+        "workplaceBoundary": "固定职业名不足以确定证件，按具体矿种、设备和任务核。首次取证的地下矿山特种作业人员另按部令第19号核学历和相应条件。",
+        "verificationTips": "请矿方核真实工序、目录及培训，不从一台设备的岗位描述外推其他工作。",
+        "officialLinks": [
+          {
+            "label": "新版《煤矿安全规程》采掘机械条款",
+            "href": "https://www.chinamine-safety.gov.cn/zfxxgk/fdzdgknr/zcfg/bmgz_01/mkanj/202507/P020260203463354039564.pdf#page=54",
+            "note": "第142条位于物理第54—55页、印刷第54—55页，列连续采煤机等设备掘进；此处只取适用对象。"
+          },
+          {
+            "label": "国家矿山安监局贯彻《煤矿安全规程》的通知",
+            "href": "https://www.chinamine-safety.gov.cn/zfxxgk/fdzdgknr/tzgg/202508/t20250828_556380.shtml",
+            "note": "矿安〔2025〕101号，规程自2026-02-01施行。"
+          },
+          {
+            "label": "《特种作业目录》煤矿操作项目",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/W020260526532904903760.pdf#page=5",
+            "note": "附件物理第5页第5.7、5.8项，采煤机和掘进机操作分列。固定职业不自动匹配证件。"
+          },
+          {
+            "label": "应急管理部令第19号《特种作业人员安全技术培训考核管理规定》",
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml",
+            "note": "第6条首次取证的地下矿山特种作业学历要求，与普通岗位分开；本规章从2026-06-01施行。"
+          }
+        ]
+      },
+      {
+        "name": "露天非煤采石与荒料质量",
+        "officialScope": "GB 16423—2020有金属非金属矿山及排除边界，露天章节列边坡异常处理。JC/T 204—2011为相应花岗石荒料产品标准。",
+        "workplaceBoundary": "露天非煤采场不能套煤矿井下规则；产品标准也不授予设备、安全、装运或其他作业权限。",
+        "verificationTips": "先核实际石材、作业区和设备，以及谁签产品和实际现场审批。",
+        "officialLinks": [
+          {
+            "label": "国家矿山安监局《金属非金属矿山安全规程》范围",
+            "href": "https://www.chinamine-safety.gov.cn/zfxxgk/fdzdgknr/zcfg/hybz_01/fmks/202012/P020201223408397922917.pdf#page=5",
+            "note": "GB 16423—2020物理5页、印刷1页，第1节及排除范围。"
+          },
+          {
+            "label": "国家矿山安监局《金属非金属矿山安全规程》采场边坡",
+            "href": "https://www.chinamine-safety.gov.cn/zfxxgk/fdzdgknr/zcfg/hybz_01/fmks/202012/P020201223408397922917.pdf#page=12",
+            "note": "物理12页、印刷8页，第5.2.4.6边坡检查及异常时暂停受影响区域。仅作权限边界，不使用工艺参数。"
+          },
+          {
+            "label": "全国标准信息公共服务平台《天然花岗石荒料》",
+            "href": "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=8B1827F1DE1ABB19E05397BE0A0AB44A",
+            "note": "JC/T 204—2011现行推荐性行业标准，用于相应产品类别，不给矿山作业许可。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "三条面试核对",
+    "interviewChecklistQuestions": [
+      {
+        "label": "问设备或矿种",
+        "question": "这个岗位在哪类矿、什么设备、何种实际任务，证件、培训和当班授权怎么核？"
+      },
+      {
+        "label": "问交货物件",
+        "question": "计量凭证和块号标签各由谁确认，缺报告时谁保管原件和跟到回证？"
+      },
+      {
+        "label": "问安全责任",
+        "question": "矿山现场是否获准、产品是否合格、能否安排运输搬运分别由谁批准？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "纸面作品",
+    "title": "30天完成两类可复查的入门作品",
+    "summary": "长作品分别做指标口径对账与荒料产品、场地授权双索引，全部在纸面用公开原件和自编记录。",
+    "tracks": [
+      {
+        "id": "track-0",
+        "title": "A轨｜做煤矿班报指标版本对账",
+        "badge": "A轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "读煤矿条例与规程的设备所辖范围，画工作面资料归口图。自编两期班报、三条计量凭据和一条没有原凭据的估计。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "按首周文件分计划、实测和补票三种状态，编两张脱敏样式对账表，标哪些值可比较，哪里改过计量单位或时点。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "给上周待项加一张自行编写的复核回复，做更新前后两版与来源清单。让同伴看得出哪些仍要等真实授权与原证。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "交原卡、版本台账和两版对账。复核者任选两项能追单位、时点、原件、计量人，且不能据台账判真实允许作业。"
+          }
+        ]
+      },
+      {
+        "id": "track-1",
+        "title": "B轨｜做荒料质量及场地权限双索引",
+        "badge": "B轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "读GB 16423范围及露天边坡条文和《天然花岗石荒料》公开条目，摘出对象与责任方向。自建两份纸面石材订单、块号表与场地审批空栏。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "从首周块号写两个外观疑问、一个运输等待和一个场地条件未核的例，分别关联产品档和场地档；保留各自经办人。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "用已有卡自编一份质检复核和一份场地回执，做前后版本并保留欠证栏。试用不同索引找一件已核产品和一处仍未给的场地。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "交两版双索引和纸面原卡。复查人任选两个块号和一区能回质检、时点和场地授权；产品可交不得替代场地凭据。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "分开试技能和工作条件",
+    "summary": "先独立读吨数和块号，再用面试问雇主两类现场的授权与个人承担。",
+    "skillsHeading": "先试技能",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "track": "roleA",
+        "label": "班报计量",
+        "summary": "练按时点写计划、实计、待计三栏。",
+        "interviewQuestions": [
+          "谁给原票或计量回执？"
+        ]
+      },
+      {
+        "id": "skill-1",
+        "track": "roleB",
+        "label": "逐块关联",
+        "summary": "为三块纸面荒料设置不同标签、尺寸档和外观留项。",
+        "interviewQuestions": [
+          "质检员如何更新产品状态？"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "保留运输许可",
+        "summary": "给两边画不同验收边界再交汇总。",
+        "interviewQuestions": [
+          "谁确认装运及相关区域授权？"
+        ]
+      }
+    ],
+    "conditionsHeading": "了解工作条件",
+    "conditionsOptions": [
+      {
+        "id": "condition-0",
+        "track": "roleA",
+        "label": "矿山轮班",
+        "summary": "核职业防护、下井和等设备的时间怎么安排。",
+        "interviewQuestions": [
+          "换设备是否重核训练资格？"
+        ]
+      },
+      {
+        "id": "condition-1",
+        "track": "roleB",
+        "label": "露天条件与荒料查验",
+        "summary": "核天气、粉尘、体力与带教。",
+        "interviewQuestions": [
+          "该岗位直接接哪部分荒料？"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "计量结算",
+        "summary": "分别核两岗实际分母、待工、返工和发薪单位。",
+        "interviewQuestions": [
+          "似是同一薪资栏的值能否直接比？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "这个岗位在哪类矿、什么设备、何种实际任务，证件、培训和当班授权怎么核？",
+      "计量凭证和块号标签各由谁确认，缺报告时谁保管原件和跟到回证？",
+      "矿山现场是否获准、产品是否合格、能否安排运输搬运分别由谁批准？"
+    ],
+    "crossTrackNote": "设备岗重在持续追设备、吨数和班组，采石岗重在一块一号和实物状态。按同一时点做两张纸，能发现更愿意追哪类证据。",
+    "offlinePrintHint": "打印一个计量表和一个逐块卡，圈出原票、块号批复和运输批准的不同来源。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟写井下计量或花岗石荒料交件",
+    "summary": "五分钟任选一轨，根据自编卡片给两场点汇总留下资料，只练吨数、块号和授权。无真实采掘、装运或现场活动。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "factSummaryHeading": "桌面题面：",
+    "factSummary": "09:20地下煤矿交接，计划72吨，原票已核45吨，余27吨待计量。计量岗核原票，当班授权负责人确认汇总，获授权交接人更新。这里没有设备恢复与运输安排的授权。\n\n同一时点，露天花岗石荒料订单4块，Q1、Q2有已核规格记录，Q3外观待复核，Q4尺寸单未回。采场质检分别核证并确认，获授权交接人更新块号状态；运输安排仍由有职责人员另审。",
+    "publicLinks": [
+      {
+        "label": "新版《煤矿安全规程》采掘机械条款",
+        "href": "https://www.chinamine-safety.gov.cn/zfxxgk/fdzdgknr/zcfg/bmgz_01/mkanj/202507/P020260203463354039564.pdf#page=54",
+        "note": "第142条位于物理第54—55页、印刷第54—55页，列连续采煤机等设备掘进；此处只取适用对象。"
+      },
+      {
+        "label": "国家矿山安监局《金属非金属矿山安全规程》采场边坡",
+        "href": "https://www.chinamine-safety.gov.cn/zfxxgk/fdzdgknr/zcfg/hybz_01/fmks/202012/P020201223408397922917.pdf#page=12",
+        "note": "物理12页、印刷8页，第5.2.4.6边坡检查及异常时暂停受影响区域。仅作权限边界，不使用工艺参数。"
+      },
+      {
+        "label": "全国标准信息公共服务平台《天然花岗石荒料》",
+        "href": "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=8B1827F1DE1ABB19E05397BE0A0AB44A",
+        "note": "JC/T 204—2011现行推荐性行业标准，用于相应产品类别，不给矿山作业许可。"
+      }
+    ],
+    "taskA": {
+      "title": "A轨｜写井下计量汇总",
+      "instruction": "注明时点、已计与计划吨数以及未决量，写计量核证、当班确认与交接更新。"
+    },
+    "taskB": {
+      "title": "B轨｜写逐块交件状态",
+      "instruction": "注明时点、已核与订单块数，写两块的待核来源、谁批准更新及谁执行。"
+    },
+    "rubricTitle": "按所选轨核对",
+    "rubricPassRule": "每轨检查四项，两条共用加两条本轨。",
+    "rubricItems": [
+      "共用：写09:20及本轨单位与分母。",
+      "共用：待核保持独立，未获批准不填已装运或已作业。",
+      "A轨：已核45/72吨，余27吨待计量。",
+      "A轨：计量岗核原票、当班授权负责人确认，获授权交接人更新。",
+      "B轨：已核Q1和Q2，共2/4块；Q3外观待、Q4尺寸单待回。",
+      "B轨：采场质检确认，授权交接人更新；装运另审。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "09:20，井下交接计划72吨，原票已核45/72吨，余27吨待计量。给计量岗留待追的原票记录，取得并核齐后，由当班授权负责人确认汇总，再由获授权交接人据实更新。待计量不进已核栏；设备恢复和运输资料没有授权结论，交接卡留其自身状态。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "09:20，露天订单规格已核2/4块，分别是Q1与Q2。Q3的外观还等复核，Q4的尺寸单待回，按块号把两项交采场质检。质检确认后由获授权交接人更新相应块号，再给有职责人员另行审装运。未核块不计入已核数，已核的规格记录也不写成已装车。"
+  },
+  "tools": {
+    "title": "下一步验证一个岗位判断",
+    "summary": "体验过吨数证据和块号交件，再按自己的疑问选一个入口。",
+    "cards": [
+      {
+        "id": "tool-0",
+        "badge": "费马测评",
+        "meta": "60题",
+        "tone": "accent",
+        "title": "霍兰德职业兴趣测试",
+        "description": "比较实物、设备和反复检查的兴趣。",
+        "purposeHint": "挑一项愿做的工作。",
+        "ctaLabel": "开始霍兰德",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "tool-1",
+        "badge": "费马测评",
+        "meta": "94题",
+        "tone": "roleA",
+        "title": "职业测试",
+        "description": "看轮班、环境变化及追证的偏好。",
+        "purposeHint": "判断愿先去哪些岗位面试。",
+        "ctaLabel": "打开职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "tool-2",
+        "badge": "职业探索",
+        "meta": "双职业",
+        "tone": "roleB",
+        "title": "职业对比",
+        "description": "继续对照矿山质检、维护或石材加工。",
+        "purposeHint": "找你最感兴趣的交件。",
+        "ctaLabel": "换一组职业",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "tool-3",
+        "badge": "职业探索",
+        "meta": "工作表",
+        "tone": "neutral",
+        "title": "职业兴趣工作表",
+        "description": "记矿种和授权问题，保留工资口径。",
+        "purposeHint": "带去核同类雇主。",
+        "ctaLabel": "填写工作表",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "再看两份职业档案",
+    "profileLinks": [
+      {
+        "label": "连续采矿机操作员职业档案",
+        "href": "/zh/career/jobs/continuous-mining-machine-operators"
+      },
+      {
+        "label": "采石工职业档案",
+        "href": "/zh/career/jobs/rock-splitters-quarry"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-0",
+      "question": "采石工是不是另一种连续采掘机操作员？",
+      "answer": "职业对象不同。采石工的荒料生产和逐块交件与持续设备采掘任务不同。实际机械及用人方分工需再核。"
+    },
+    {
+      "id": "faq-1",
+      "question": "怎样比较两岗薪酬结构？",
+      "answer": "拆固定薪、下井或露天补贴、日工和质量或工量奖金，固浮按书面。独立负责某设备或某种荒料交件能否计级调薪可核；只抄吨数或搬标签要问带教。以同城同级月薪乘保证发薪月数，另在同工时窗核日工、签量乘费率及停工返修。"
+    },
+    {
+      "id": "faq-2",
+      "question": "计量核实就能安排运输吗？",
+      "answer": "已核吨数或块号只说明相应物料状态。按实际矿方记录还需查场地、运输与相关角色授权。"
+    },
+    {
+      "id": "faq-3",
+      "question": "花岗石荒料和建筑石板用同一标准吗？",
+      "answer": "先看产品阶段。荒料和加工后板材有不同产品标准，产品检查也不代替矿山现场要求。"
+    },
+    {
+      "id": "faq-4",
+      "question": "2026年非煤风险分级的新文件已经施行了吗？",
+      "answer": "国家矿山安监局11月25日发布的是征求意见通知，仍需查后续正式发布和施行时间；本页的露天边界取现行GB 16423。"
+    },
+    {
+      "id": "faq-5",
+      "question": "2026年AI能给吨数或石材质量签字吗？",
+      "answer": "电子计量和资料比对可整理已存在的称重与块号记录，视觉提示可标需要人员复查的地方。真实计量、质量边界与矿山现场授权各有岗位，公开材料没有给软件单独放行的证据。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "materials",
+      "title": "试做原件",
+      "links": [
+        {
+          "label": "新版《煤矿安全规程》采掘机械条款",
+          "href": "https://www.chinamine-safety.gov.cn/zfxxgk/fdzdgknr/zcfg/bmgz_01/mkanj/202507/P020260203463354039564.pdf#page=54",
+          "note": "第142条位于物理第54—55页、印刷第54—55页，列连续采煤机等设备掘进；此处只取适用对象。"
+        },
+        {
+          "label": "国家矿山安监局《金属非金属矿山安全规程》采场边坡",
+          "href": "https://www.chinamine-safety.gov.cn/zfxxgk/fdzdgknr/zcfg/hybz_01/fmks/202012/P020201223408397922917.pdf#page=12",
+          "note": "物理12页、印刷8页，第5.2.4.6边坡检查及异常时暂停受影响区域。仅作权限边界，不使用工艺参数。"
+        },
+        {
+          "label": "全国标准信息公共服务平台《天然花岗石荒料》",
+          "href": "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=8B1827F1DE1ABB19E05397BE0A0AB44A",
+          "note": "JC/T 204—2011现行推荐性行业标准，用于相应产品类别，不给矿山作业许可。"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "其他同法域原件",
+      "links": [
+        {
+          "label": "国家矿山安监局《金属非金属矿山安全规程》范围",
+          "href": "https://www.chinamine-safety.gov.cn/zfxxgk/fdzdgknr/zcfg/hybz_01/fmks/202012/P020201223408397922917.pdf#page=5",
+          "note": "GB 16423—2020物理5页、印刷1页，第1节及排除范围。"
+        },
+        {
+          "label": "湖南自然资源厅安化凤凰饰面用花岗岩矿成交公示",
+          "href": "https://zrzyt.hunan.gov.cn/zrzyt/xxgk/kyqcrzr/kyqcrjggs/202611/t20261117_34104105.html",
+          "note": "2026-11-17第4项，区分矿石资源量与荒料量，地方矿种样本，未用数值推日常产量。"
+        },
+        {
+          "label": "国家矿山安监局非煤矿山风险分级办法征求意见通知",
+          "href": "https://www.chinamine-safety.gov.cn/zfxxgk/fdzdgknr/zqyj_01/202611/t20261125_740617.shtml",
+          "note": "2026-11-25公开征求意见，到12-25截止；本文不作为现行规定使用。"
+        },
+        {
+          "label": "国家矿山安监局贯彻《煤矿安全规程》的通知",
+          "href": "https://www.chinamine-safety.gov.cn/zfxxgk/fdzdgknr/tzgg/202508/t20250828_556380.shtml",
+          "note": "矿安〔2025〕101号，规程自2026-02-01施行。"
+        },
+        {
+          "label": "国家矿山安监局公布《煤矿安全生产条例》",
+          "href": "https://www.chinamine-safety.gov.cn/zfxxgk/fdzdgknr/zcfg/xzfg/202602/t20260203_594029.shtml",
+          "note": "煤矿条例第20—21条岗位责任与培训，第24条井下不得用劳务派遣，第25条安全设备台账，第26条主要系统要求。"
+        },
+        {
+          "label": "《特种作业目录》煤矿操作项目",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/W020260526532904903760.pdf#page=5",
+          "note": "附件物理第5页第5.7、5.8项，采煤机和掘进机操作分列。固定职业不自动匹配证件。"
+        },
+        {
+          "label": "应急管理部令第19号《特种作业人员安全技术培训考核管理规定》",
+          "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml",
+          "note": "第6条首次取证的地下矿山特种作业学历要求，与普通岗位分开；本规章从2026-06-01施行。"
+        },
+        {
+          "label": "国家统计局2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表2，全国城镇非私营单位采矿业143361元/年。"
+        }
+      ]
+    }
+  ]
+}

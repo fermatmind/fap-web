@@ -1,0 +1,588 @@
+{
+  "pairId": "art-therapists-vs-marriage-and-family-therapists",
+  "locale": "en",
+  "title": "Art Therapists vs. Marriage and Family Therapists: Work Through Images or Change a Family Pattern?",
+  "shortTitle": "Art Therapists vs. Marriage and Family Therapists",
+  "description": "Compare art therapy and marriage and family therapy in the United States, including a day at work, supervised training, pay and a five-minute case.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A client draws an empty chair after an argument at dinner. In another room, a therapist asks two relatives what happens when somebody leaves that same table. Choose art therapy if designing a visual way to explore an experience is the work you want to learn. Choose marriage and family therapy if you want to understand and change how people respond to one another. Both can involve individual sessions. In a clinic that offers both, what separates the jobs is the skill you bring to the treatment plan and the kind of information you can responsibly carry into a case discussion.",
+    "roleA": {
+      "badgeTitle": "Art Therapists",
+      "riasecLabel": "Holland SAI",
+      "aliases": "Clinical art therapist and licensed creative arts therapist where that is the local title",
+      "keywords": "Visual materials, client account, treatment note"
+    },
+    "roleB": {
+      "badgeTitle": "Marriage and Family Therapists",
+      "riasecLabel": "Holland SIA",
+      "aliases": "Marriage and family therapist, LMFT when independently licensed under the state’s rules",
+      "keywords": "Family systems, relational interview, genogram"
+    },
+    "interviewBoundaryTitle": "Ask what you would own",
+    "interviewBoundaryQuestions": [
+      "For the art therapy opening, which activity choices and progress notes would I handle myself, and who approves retaining an image?",
+      "For the family therapy opening, who sets the unit of treatment and how is a disclosure from one participant handled before a joint appointment?"
+    ],
+    "riasecBoundaryNote": "Holland codes here reflect the strongest three interest dimensions in FermatMind’s occupational profile. Use them to explore activities. Qualifications, job performance and hiring require separate evidence."
+  },
+  "topology": {
+    "title": "From the first invitation to the next appointment",
+    "summary": "An image can help a person describe an experience. A family-systems formulation organizes what happens between people. The case team needs the same treatment goal and clarity about who can access each record.",
+    "ariaLabel": "Art Therapists and Marriage and Family Therapists workflows",
+    "leftZoneTitle": "Art Therapists",
+    "leftSteps": [
+      {
+        "title": "Choose a medium",
+        "detail": "Match a material to the agreed goal, access needs and room restrictions."
+      },
+      {
+        "title": "Observe the process",
+        "detail": "Ask what the work means to the client and document their account."
+      },
+      {
+        "title": "Review the plan",
+        "detail": "Bring a scoped progress note to supervision and agree on the next session."
+      }
+    ],
+    "centerZoneTitle": "What crosses the handoff",
+    "upperBridge": {
+      "title": "Share the goal",
+      "line1": "Use the minimum necessary detail for the handoff.",
+      "line2": "Control who may see each record."
+    },
+    "lowerBridge": {
+      "title": "Keep different evidence distinct",
+      "line1": "The client’s account and the clinician’s observation have different weight.",
+      "line2": "Treat a relationship hypothesis as provisional."
+    },
+    "rightZoneTitle": "Marriage and Family Therapists",
+    "rightSteps": [
+      {
+        "title": "Define participants",
+        "detail": "Establish who is receiving treatment and explain confidentiality."
+      },
+      {
+        "title": "Map a pattern",
+        "detail": "Use interviews or a genogram to organize relationships and competing accounts."
+      },
+      {
+        "title": "Track a change",
+        "detail": "Agree on a relationship goal and review whether a change in interaction occurred."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "How the two jobs feel after the first appointment",
+    "summary": "Look at what goes into the chart, which part of the week gets booked and how much supervision you can reach when a case becomes difficult.",
+    "roleAColumn": "Art Therapists",
+    "roleBColumn": "Marriage and Family Therapists",
+    "expandButtonLabel": "Show Graduate preparation, Changing tracks and Early work ownership",
+    "collapseButtonLabel": "Show key differences",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Deliverable",
+        "roleA": "An art therapy progress note links the material, the client’s own interpretation and an observed response to the treatment goal. In a rehabilitation group, the therapist may also need an activity adaptation that makes it possible for a person with limited hand movement to participate.",
+        "roleB": "An MFT formulation describes an interaction sequence and a concrete change the participants can review later. The chart should distinguish what each person reported from what the therapist observed, especially when participants disagree about whether an exchange was an interruption or a withdrawal.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Frontline tools",
+        "roleA": "Medium matters. Collage pieces can be moved without drawing skill, while a soft pencil or thicker handle can make the same task more accessible. Keep a supply list, a cleaning routine and a policy for original artwork. Use the EHR to record what was actually done.",
+        "roleB": "A genogram helps organize important relationship history and can flag gaps in what the clinician knows. Interview notes and a treatment plan capture the response pattern and how the participants will tell whether it changes. An EHR release of information workflow helps separate joint records from disclosures that need review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Settings and demand",
+        "roleA": "Look at hospital rehabilitation, inpatient behavioral health or a community program. One position might use art as part of direct treatment while another mainly runs a studio group. Ask whether hours and materials are funded as a dedicated service or drawn from a broader program budget.",
+        "roleB": "Behavioral health clinics and private practices offer different mixes of individual and relational work. A clinic can assign referrals through a program, while a group practice may fill slots through payer panels and direct referrals. Check which clients are actually referred for couple or family work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Work conditions and tradeoffs",
+        "roleA": "Session time also leaves setup, drying, storage and cleanup. A therapist can face difficult disclosures while keeping the activity accessible and the room orderly. In a shared facility, ask where the work stays and whether a short session requires transporting supplies between rooms.",
+        "roleB": "Some families need appointment times when multiple people can attend. Ask about early evening slots and backup coverage when conflict or a disclosure takes over the planned session. A full calendar may still leave unpaid or compressed time for charting, consultation and resolving scheduling changes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Responsibility for records",
+        "roleA": "Select and document an intervention within training and assigned role. Follow state and agency rules on what a trainee can do, what a supervisor reviews, and whether a photograph may exist at all. An exhibit, teaching file and treatment chart each have their own purpose.",
+        "roleB": "Confirm the participants and the limits of confidentiality before the team asks for records. A permission to treat several people cannot automatically be reused as an authorization to share one person’s private statement. When somebody requests a copy, identify whose consent or review is needed.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Graduate preparation",
+        "roleA": "Use state-board education rules to compare programs with the same attractive title. Find out who arranges the clinical placement, how faculty teach materials and adaptations, and whether the supervised cases you will see fit the role you want in a hospital or clinic.",
+        "roleB": "Read the approved curricula and ask for direct client hours by type. Couples and family experience is useful if your target job needs it. Supervision in a primarily individual intake setting may teach assessment and documentation well while offering less practice with multiple people present.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Changing tracks",
+        "roleA": "Keep treatment planning and interdisciplinary communication. To move toward MFT, develop a relational formulation and work with multiple participants under qualified supervision. An art therapy credential can demonstrate depth in one method but the prospective state board decides what coursework and hours count.",
+        "roleB": "An MFT may bring strong interviewing and shared goal setting to art therapy training. Look for material-specific instruction, client access adaptations and a supervisor able to review the use of art in treatment. Ask separately about practice authorization and whether an insurer or employer recognizes it.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "Early work ownership",
+        "roleA": "Find a role where you can see the entire chain from intake information to an art-based plan, then observe how a case reviewer uses your note. A job that mainly stocks supplies may be useful exposure to a setting but offers little evidence of clinical reasoning.",
+        "roleB": "Compare an entry role with training access and real case review against a high-volume role that leaves supervision until the end of the week. Ask whether you can follow the same family across appointments and whether the supervisor sees the reasoning that led to each goal.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One request to share an image with a family",
+    "summary": "In this simulated clinic handoff, a client has made a drawing during an individual session. A family meeting is on the schedule, and a clinician asks if the drawing can go into the meeting packet.",
+    "triggerLabel": "Request at the chart review: ",
+    "triggerBody": "The client agreed to discuss a goal for dinner conversations. The appointment note contains no authorization to photograph or distribute the drawing. The MFT has a separate private statement from a family member.",
+    "triggerCaveat": "This is a worked staffing scenario. Follow the actual clinic’s legal and supervision route for a real disclosure.",
+    "rows": [
+      {
+        "stage": "Prepare the minimum summary",
+        "roleLabel": "Art Therapists",
+        "tone": "roleA",
+        "verifiedFacts": "The client agreed to discuss the dinner conversation goal. The drawing has stayed with the client.",
+        "openGaps": "Whether the client wants any verbal description shared; whether material about one participant would disclose another person’s private information.",
+        "actionAndApproval": "The art therapist drafts a purpose-limited summary. The supervising clinician verifies what the authorization covers before an authorized team member sends anything."
+      },
+      {
+        "stage": "Plan the joint appointment",
+        "roleLabel": "Marriage and Family Therapists",
+        "tone": "roleB",
+        "verifiedFacts": "The meeting can begin with the shared goal and the participants’ own accounts.",
+        "openGaps": "Each person’s disclosure permission and whether the joint format still fits the treatment plan.",
+        "actionAndApproval": "The MFT or supervising clinician reviews the request, chooses the information the appointment needs and arranges a separate consent discussion when warranted."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Before the meeting packet is released",
+    "recoveryAcceptanceCriteria": "The packet contains only details authorized for that audience, the clinician can name who checked the permissions, and the record distinguishes a client statement from an observation. Keep the image and individual disclosure out of the packet until the review supports release.",
+    "defenseLayerNote": "A screenshot can reproduce the original artwork or an identifying detail even when a name has been removed. Use the clinical record pathway and evaluate the intended audience separately from the technology used to send it."
+  },
+  "payAndCerts": {
+    "title": "Pay, qualifications and the first five years",
+    "summary": "Independent clinical practice is a state matter. Qualifying education, degree placement, supervised hours and exams are separate milestones. A national credential or a workplace job title does not settle all four.",
+    "salaryHeading": "U.S. wages and offer comparison",
+    "salaryBody": "The national data show overlapping wage distributions, but only one wage line is specific to the role named here. For May 2025, BLS OEWS national annual P10/P25/P50/P75/P90 in USD were $46,540 / $58,850 / $77,930 / $105,760 / $152,530 for Therapists, All Other (SOC 29-1129) and $44,650 / $50,070 / $66,940 / $93,840 / $123,730 for Marriage and Family Therapists (21-1013). The first row is a residual group that includes art therapists. The two rows share year, national geography and units. Subtracting the medians would compare groups and cannot isolate an art therapy pay advantage. OEWS covers employees’ straight-time gross wages. Overtime premiums, employer benefits and self-employed income are outside this measure.\n\nA salaried employee may be paid for the full scheduled week, including care coordination, while a per-session agreement ties some earnings to appointments the contract defines as payable. An art therapy employer can budget time and materials for a group program. An MFT clinic may base a portion of pay on sessions or an assigned caseload. Read which tasks earn pay, including supervision, charting and no-shows, and whether the tier changes once you become independently licensed.\n\nCompare year five from the same starting date. Add estimated gross wages and any cash stipend that you can keep for living expenses. Subtract tuition after grants and other tuition credits, then subtract supervision fees, loan interest and travel to placements. A grant or stipend applied to tuition belongs in the net tuition figure. Both clinical pathways can require graduate school and time under supervision. A paid apprenticeship in an unrelated occupation may start a wage earlier, but the hours are not a substitute for a board-approved clinical placement. Compare same-city openings at the same license stage, note any unpaid weeks and annualize both using the real number of paid hours or sessions.",
+    "certs": [
+      {
+        "name": "ATR and ATR-BC",
+        "officialScope": "Art Therapy Credentials Board registration and board certification are professional credentials. Employers and state requirements may reference them. A credential is distinct from a state license.",
+        "workplaceBoundary": "A hospital can use the credential in hiring and still separately define which patients or groups you can see, how case notes are reviewed and whether clinical care is reimbursable.",
+        "verificationTips": "Check the credential category and whether the state uses an ATCB exam or credential as one condition of licensure.",
+        "officialLinks": [
+          {
+            "label": "AATA on credentials and state licensure",
+            "href": "https://arttherapy.org/credentials-and-licensure/",
+            "note": "Separate board credentials from state authorization."
+          },
+          {
+            "label": "Maryland clinical professional art therapist requirements",
+            "href": "https://health.maryland.gov/bopc/Pages/lcpat.aspx",
+            "note": "Education, supervision and ATCB and jurisprudence examinations."
+          }
+        ]
+      },
+      {
+        "name": "LCAT and state art therapy authorization",
+        "officialScope": "New York licenses Creative Arts Therapists. Maryland licenses Clinical Professional Art Therapists and lists its approved education, supervised experience and exams.",
+        "workplaceBoundary": "An independently licensed role and a training role in the same unit can have different permissions and documentation review. Creative arts therapy also covers more than visual art in New York.",
+        "verificationTips": "Ask the state board which title and practice category cover the services in the posting and whether a trainee permit or graduate license is needed.",
+        "officialLinks": [
+          {
+            "label": "New York creative arts therapist license requirements",
+            "href": "https://www.op.nysed.gov/professions/creative-arts-therapists/license-requirements",
+            "note": "General, education, experience and examination sections. Qualifying training and practice authority are separate."
+          },
+          {
+            "label": "Maryland clinical professional art therapist requirements",
+            "href": "https://health.maryland.gov/bopc/Pages/lcpat.aspx",
+            "note": "Education, supervision and ATCB and jurisprudence examinations."
+          }
+        ]
+      },
+      {
+        "name": "LMFT and practice with multiple participants",
+        "officialScope": "States set education, examination and experience requirements. New York lists the COAMFTE pathway among qualifying options. California publishes a separate associate-to-LMFT route.",
+        "workplaceBoundary": "Confirm the scope in the target state and whether the organization expects individual, couple or family work. A separate privilege can matter for diagnosis in New York.",
+        "verificationTips": "Verify your education and experience against the state page. Check the placement, supervisor eligibility and the organization’s role in credentialing before accepting.",
+        "officialLinks": [
+          {
+            "label": "New York marriage and family therapist license requirements",
+            "href": "https://www.op.nysed.gov/professions/marriage-and-family-therapists/license-requirements",
+            "note": "Lists COAMFTE among accepted master’s and doctoral pathways and sets clinical experience and exam requirements."
+          },
+          {
+            "label": "California Board of Behavioral Sciences LMFT pathway",
+            "href": "https://www.bbs.ca.gov/applicants/lmft.html",
+            "note": "Graduate education, AMFT provisions, experience and examinations."
+          },
+          {
+            "label": "New York diagnostic privilege",
+            "href": "https://www.op.nysed.gov/mental-health-practitioners/Diagnostic-Privilege-for-Certain-Mental-Health-Practitioners",
+            "note": "Additional privilege available to qualified licensed and registered MFTs, MHCs and psychoanalysts."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Get these answers before you commit",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Materials and preparation",
+        "question": "Which labor and supplies are built into a billable or salaried week, and where do image preparation and cleanup fall?"
+      },
+      {
+        "label": "Case development",
+        "question": "After onboarding, which treatment decisions will I practice under observation and how will the supervisor review them?"
+      },
+      {
+        "label": "Appointment model",
+        "question": "What happens to pay and available supervision when a family needs to reschedule or a group is canceled?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare what you can learn and what you can live with",
+    "summary": "Compare your ability to learn the clinical work with how much the setting asks of you every week. Keep two notes so that excitement about one method does not erase the conditions necessary to practice it.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Adapt a material",
+        "summary": "Translate the same goal into two media for people with different physical access needs.",
+        "interviewQuestions": [
+          "Could you describe a session where a change of medium improved access without changing the treatment goal?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Map an interaction",
+        "summary": "Draw a short turn-by-turn account from two reports and mark the points where they differ.",
+        "interviewQuestions": [
+          "Will I receive feedback on how a family sequence is framed or mainly on finishing notes?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleA",
+        "label": "Write about artwork",
+        "summary": "Practice separating what is visible from what a person says about it in a short, private record.",
+        "interviewQuestions": [
+          "What does a supervisor look for when a note describes artwork or a client’s response?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Workspace and supplies",
+        "summary": "Decide how much of your time you can devote to moving supplies, cleaning space and protecting originals.",
+        "interviewQuestions": [
+          "How long is the turnover between groups and who puts the room back in order?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Multiple calendars",
+        "summary": "Check whether regular evening appointments or last-minute changes fit your own commitments.",
+        "interviewQuestions": [
+          "What appointment blocks are fixed and how does the clinic handle more complex scheduling?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleB",
+        "label": "Emotional load",
+        "summary": "Look for a team that has time to consult when a conversation becomes unsafe or too difficult to continue.",
+        "interviewQuestions": [
+          "Which colleague is available during the appointment block and how do I get their help?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [],
+    "crossTrackNote": "Both professions use observation and documentation. Their overlap is a reason to compare actual case duties and training placements, not to treat the pathways as interchangeable.",
+    "offlinePrintHint": "Write one skill you want to test and one working condition you need to verify. Take both to a program or employer conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute desk exercise: prepare a consent handoff",
+    "summary": "Pick Track A or B. Use only the records below and write a short internal note. The public professional ethics documents give the structure. No contact with clients or sharing of records is part of this exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "AATA’s artwork provisions cover photographing work and obtaining written informed consent before photography. The 2026 AAMFT Code treats each participant’s confidences separately in couple or family work and distinguishes disclosures outside treatment from disclosures within the client system.\n\nSimulated chart. Two adults, Avery and Robin, are listed in a joint family therapy appointment. Avery has a separate art therapy visit. Avery says the drawing should stay on paper and declines any photograph. Avery agrees that the common goal of finishing a sentence at dinner may be discussed. Robin sends a private message and does not give written permission to disclose it to Avery. The receptionist requests both items for a packet. A clinical supervisor checks disclosure questions. The authorized records lead sends only the approved packet.",
+    "publicLinks": [
+      {
+        "label": "AATA ethical principles for art therapists",
+        "href": "https://arttherapy.org/wp-content/uploads/2017/06/Ethical-Principles-for-Art-Therapists.pdf#page=6",
+        "note": "PDF page 6, provisions 4.1–4.7 on artwork, photos, storage and disclosure."
+      },
+      {
+        "label": "AAMFT 2026 Code of Ethics",
+        "href": "https://aamft.org/common/Uploaded%20files/Legal%20Ethics/AAMFT%20Code%20of%20Ethics.pdf#page=5",
+        "note": "Standard II, especially 2.1 to 2.3 on confidentiality and disclosures for multi-person treatment."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Draft an artwork decision",
+      "instruction": "Write a permitted sentence about the joint goal and a separate decision about the image. Identify who reviews any later change and why the photo request cannot go through now."
+    },
+    "taskB": {
+      "title": "Track B · Draft the joint-session agenda",
+      "instruction": "Write a line for the shared goal, set aside the private message, and name the review and release roles. State how the appointment can proceed without exposing Robin’s private content."
+    },
+    "rubricTitle": "Check your work",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Pick one track. Pass by meeting both common checks and the two checks for your selected track.",
+    "rubricItems": [
+      "Common: Name a permitted use of the dinner goal.",
+      "Common: Name the review owner and who can release the approved packet.",
+      "Track A: Preserve the photo refusal and original medium.",
+      "Track A: Offer one next step within the stated permissions.",
+      "Track B: Keep Robin’s message out of the joint material.",
+      "Track B: Explain how to use both participants’ own accounts in the appointment."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Avery agreed to discuss how to finish a sentence at dinner. I would record that shared goal for the appointment without copying the drawing or taking a photo. The work remains on paper. I can ask Avery whether they want to describe it in their own words during the meeting. If permission changes, the clinical supervisor reviews what that change covers before the authorized records lead sends an approved packet. The discussion can start with the existing goal even if Avery keeps the artwork entirely private.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Open the meeting by asking each person what would help them finish a thought at dinner. Avery authorized discussion of that common goal. Robin’s private message stays out of the packet and the conversation because written permission was not given. I would give both people the chance to describe a recent exchange themselves, then document what they choose to share. The clinical supervisor reviews disclosure questions. The authorized records lead sends only a packet the supervisor has cleared."
+  },
+  "tools": {
+    "title": "Choose your next career tool",
+    "summary": "Pick the tool that answers the question you still have.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "accent",
+        "title": "Holland Career Interest Test",
+        "description": "Explore activity preferences before ruling out either path.",
+        "purposeHint": "Use this when you still need a vocabulary for the work that attracts you.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleA",
+        "title": "Career Planning and Work Style Test",
+        "description": "Check preferences for everyday work, pace and working conditions.",
+        "purposeHint": "Choose this step when the job environments matter more than the titles.",
+        "ctaLabel": "Explore work conditions",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "roleB",
+        "title": "Career Compare",
+        "description": "Put a different pair of careers side by side when your shortlist changes.",
+        "purposeHint": "Use it when you have a new comparison in mind.",
+        "ctaLabel": "Open Career Compare",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Worksheet",
+        "tone": "neutral",
+        "title": "Career Interest Worksheet",
+        "description": "Record the question you want to resolve and save your interview notes.",
+        "purposeHint": "Use this once you know what evidence you want to collect.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Art Therapists",
+        "href": "/en/career/jobs/art-therapists"
+      },
+      {
+        "label": "Marriage and Family Therapists",
+        "href": "/en/career/jobs/marriage-and-family-therapists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "credentials",
+      "question": "Can a marriage and family therapist offer art therapy?",
+      "answer": "Training in art therapy and authority to use that title are separate from an LMFT license. An MFT may be able to use a drawing as a clinical aid within scope and competence. Offering a distinct service or advertising under a protected title can trigger additional requirements. Start with the practice law in the state where services occur, then check the employer’s scope and the skills you have actually demonstrated under supervision."
+    },
+    {
+      "id": "path",
+      "question": "Which degree should I choose if I like both approaches?",
+      "answer": "Choose the program that prepares you for the license and the first job you most want. Art therapy training gives sustained practice in media, adaptation and artwork ethics. Marriage and family therapy gives structured experience with systems, relational assessment and multiple participants. Before comparing course lists, ask each program for a placement example and a written explanation of how its clinical hours satisfy the rules of the jurisdiction where you plan to work."
+    },
+    {
+      "id": "pay",
+      "question": "How do the two jobs actually pay, and what can change the offer?",
+      "answer": "An employee’s base rate, guaranteed hours and payment for indirect work determine the dependable portion of the offer. Keep session incentives, benefits and any paid leave separate until the written agreement specifies them. Ask whether demonstrated family case responsibility or art program design changes the salary band, and what a review requires after licensure. Look for supervised treatment planning rather than an art role limited to supplies or an MFT opening that gives only intake calls. Compare same-city, same-stage offers using the same amount of time for appointments, paperwork, supervision, leave and travel, including the effect of canceled sessions."
+    },
+    {
+      "id": "settings",
+      "question": "Can I work with one client at a time as a family therapist?",
+      "answer": "Yes. An MFT can work with one client while using a relational frame. In that setting, the client’s account of a family exchange helps develop a working hypothesis. It cannot verify what everyone else experienced. A job advertisement can say “family services” even when the actual appointment mix is largely individual. Check the unit of treatment and how the clinic supports joint appointments if that is the skill you want to build."
+    },
+    {
+      "id": "session",
+      "question": "Does artistic ability determine who makes a good art therapist?",
+      "answer": "Art media fluency helps a therapist adapt a task and notice what happens when a material presents a barrier. The clinical skill is also knowing how to connect a medium to a goal and document what the client says about their experience. A polished illustration alone tells a supervisor little about these skills. Try comparing two material choices that a client with limited movement or sensory tolerance could use and explain why each would make participation easier."
+    },
+    {
+      "id": "ai",
+      "question": "What could AI tools do in these clinics in 2026?",
+      "answer": "Tools such as Epic AI Charting can draft a visit note. In a clinic that approves such a workflow, use only material the organization has permission to process. The art therapist verifies whether a written description introduces an interpretation or reproduces identifying details. The MFT checks attribution and whether a sentence from an individual session appears in a joint record. A human clinician remains responsible for the note and the disclosure decision. HHS cloud guidance applies when covered entities or business associates use cloud services for protected information. An app setting itself cannot provide the client’s consent."
+    },
+    {
+      "id": "portability",
+      "question": "Can I keep the same services if I move to another state?",
+      "answer": "Check the destination board before offering services under your existing title. New York and Maryland illustrate different art therapy categories, and California has its own LMFT associate and licensure pathway. Make a short list of the actual services you intend to provide and how you plan to provide them. The destination agency can clarify examination, endorsement, graduate-level evidence and any supervision gaps. An accepted national credential may support one part of the application."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "u.s.-roles-and-wage-evidence",
+      "title": "U.S. roles and wage evidence",
+      "links": [
+        {
+          "label": "O*NET: Art Therapists",
+          "href": "https://www.onetonline.org/link/summary/29-1129.01",
+          "note": "Tasks, work activities and occupation identity."
+        },
+        {
+          "label": "O*NET: Marriage and Family Therapists",
+          "href": "https://www.onetonline.org/link/summary/21-1013.00",
+          "note": "Tasks, work activities and occupation identity."
+        },
+        {
+          "label": "O*NET national wages for Art Therapists",
+          "href": "https://www.onetonline.org/link/localwages/29-1129.01",
+          "note": "BLS May 2025 annual national 10th, 25th, 50th, 75th and 90th percentiles. See wage crosswalk and scope in the pay section."
+        },
+        {
+          "label": "O*NET national wages for Marriage and Family Therapists",
+          "href": "https://www.onetonline.org/link/localwages/21-1013.00",
+          "note": "BLS May 2025 annual national 10th, 25th, 50th, 75th and 90th percentiles. See wage crosswalk and scope in the pay section."
+        },
+        {
+          "label": "BLS May 2025 national release, Table 1",
+          "href": "https://www.bls.gov/news.release/ocwage.t01.htm",
+          "note": "Use the detailed six-digit SOC rows. The release gives the hourly median, employment and means; the linked O*NET wage view gives all five annual percentiles."
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Concepts: covered employees and straight-time wage inclusions and exclusions."
+        }
+      ]
+    },
+    {
+      "id": "clinical-scope-and-credentials",
+      "title": "Clinical scope and credentials",
+      "links": [
+        {
+          "label": "New York creative arts therapist license requirements",
+          "href": "https://www.op.nysed.gov/professions/creative-arts-therapists/license-requirements",
+          "note": "General, education, experience and examination sections. Qualifying training and practice authority are separate."
+        },
+        {
+          "label": "Maryland clinical professional art therapist requirements",
+          "href": "https://health.maryland.gov/bopc/Pages/lcpat.aspx",
+          "note": "Education, supervision and ATCB and jurisprudence examinations."
+        },
+        {
+          "label": "AATA on credentials and state licensure",
+          "href": "https://arttherapy.org/credentials-and-licensure/",
+          "note": "Separate board credentials from state authorization."
+        },
+        {
+          "label": "New York marriage and family therapist license requirements",
+          "href": "https://www.op.nysed.gov/professions/marriage-and-family-therapists/license-requirements",
+          "note": "Lists COAMFTE among accepted master’s and doctoral pathways and sets clinical experience and exam requirements."
+        },
+        {
+          "label": "California Board of Behavioral Sciences LMFT pathway",
+          "href": "https://www.bbs.ca.gov/applicants/lmft.html",
+          "note": "Graduate education, AMFT provisions, experience and examinations."
+        },
+        {
+          "label": "New York diagnostic privilege",
+          "href": "https://www.op.nysed.gov/mental-health-practitioners/Diagnostic-Privilege-for-Certain-Mental-Health-Practitioners",
+          "note": "Additional privilege available to qualified licensed and registered MFTs, MHCs and psychoanalysts."
+        },
+        {
+          "label": "BLS Occupational Outlook Handbook: MFTs",
+          "href": "https://www.bls.gov/ooh/community-and-social-service/marriage-and-family-therapists.htm",
+          "note": "Duties, work environment, training and May 2025 pay."
+        }
+      ]
+    },
+    {
+      "id": "records-and-professional-ethics",
+      "title": "Records and professional ethics",
+      "links": [
+        {
+          "label": "AATA ethical principles for art therapists",
+          "href": "https://arttherapy.org/wp-content/uploads/2017/06/Ethical-Principles-for-Art-Therapists.pdf#page=6",
+          "note": "PDF page 6, provisions 4.1–4.7 on artwork, photos, storage and disclosure."
+        },
+        {
+          "label": "AAMFT 2026 Code of Ethics",
+          "href": "https://aamft.org/common/Uploaded%20files/Legal%20Ethics/AAMFT%20Code%20of%20Ethics.pdf#page=5",
+          "note": "Standard II, especially 2.1 to 2.3 on confidentiality and disclosures for multi-person treatment."
+        },
+        {
+          "label": "HHS HIPAA guidance on cloud computing",
+          "href": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+          "note": "Business associate and safeguards guidance for covered data, not a certification for note software."
+        },
+        {
+          "label": "Epic 2026 AI Charting release",
+          "href": "https://www.epic.com/epic/post/epic-ai-charting-rolls-out-alongside-an-expanding-set-of-built-in-ai-capabilities/",
+          "note": "February 4, 2026 release documents draft-note capabilities. It does not establish use or outcomes in either role."
+        }
+      ]
+    },
+    {
+      "id": "training-costs",
+      "title": "Training costs",
+      "links": [
+        {
+          "label": "Federal Student Aid: evaluate offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Separate grant aid from loans and compare net price."
+        },
+        {
+          "label": "U.S. Department of Labor: Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/",
+          "note": "Shows the paid apprenticeship model used as a cash-flow comparison, not a qualifying graduate pathway."
+        }
+      ]
+    }
+  ]
+}

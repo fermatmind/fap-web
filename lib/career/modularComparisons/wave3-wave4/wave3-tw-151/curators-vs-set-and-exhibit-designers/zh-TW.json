@@ -1,0 +1,592 @@
+{
+  "pairId": "curators-vs-set-and-exhibit-designers",
+  "locale": "zh-TW",
+  "title": "博物館策展與典藏研究人員 vs 佈景與展場設計師：原件只能進遮光展櫃，入口要展什麼",
+  "description": "用同一展示替換提案，比較博物館策展與典藏研究人員和佈景與展場設計師的展品、敘事、空間與臺灣薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "策展小組想讓觀眾進門就看到文物紋樣，借方卻只准原件放進遮光展櫃；草圖的入口只有開放台。博物館策展與典藏研究人員要確認選件理由、文字與借展條件；佈景與展場設計師要提出能讓觀眾看懂、也能履行條件的空間。若想追作品出處與故事，先看策展典藏；若想把故事翻成展標、展櫃與參觀路線，先看展場。",
+    "roleA": {
+      "badgeTitle": "博物館策展與典藏研究人員",
+      "riasecLabel": "何倫 CES",
+      "aliases": "博物館策展、典藏研究、研究助理等館方用語，典藏與策展職掌依各館分工。",
+      "keywords": "選件、典藏研究、借展、展標"
+    },
+    "roleB": {
+      "badgeTitle": "佈景與展場設計師",
+      "riasecLabel": "何倫 AER",
+      "aliases": "佈景與展場設計、展示設計、展場設計。博物館、展演與活動專案的工作範圍各異。",
+      "keywords": "平面配置、展櫃、動線、展標"
+    },
+    "interviewBoundaryTitle": "問一個原件不能照原案展示的案例",
+    "interviewBoundaryQuestions": [
+      "館方收到保存或借展限制，由誰核改成複製件、如何保留出處？",
+      "一份配置提案中，誰標示場館設施與動線，誰現場覆核？"
+    ],
+    "riasecBoundaryNote": "何倫可對照你偏好的研究、整理、設計與協調。是否適合取決於你是否想核出處、看場地或長期承擔相應工作。"
+  },
+  "topology": {
+    "title": "同一件文物有內容與空間兩條證據",
+    "summary": "國立臺灣歷史博物館的公開職掌分研究、展示與典藏近用。材料受限時，要讓任何接手者都查得到選件理由、替換條件及場地。",
+    "ariaLabel": "左側核展品與文字，右側核位置與觀看情境",
+    "leftZoneTitle": "策展及典藏研究整理展品條件",
+    "leftSteps": [
+      {
+        "title": "先選觀眾需要看什麼",
+        "detail": "寫原件支持的敘事與關鍵細節，有無複製件、要怎麼標示。"
+      },
+      {
+        "title": "追原件限制和授權",
+        "detail": "核借方書面、物件版本與可用範圍。紙面尚無同意時不要推授權。"
+      },
+      {
+        "title": "寫替代提案給館方",
+        "detail": "若原位置不合，提改置或複製件選項；敘事及典藏都依館方權責審。"
+      }
+    ],
+    "centerZoneTitle": "文物展示替換提案 M4",
+    "upperBridge": {
+      "title": "條件下傳給設計",
+      "line1": "由展品註記及已核範圍起手。",
+      "line2": "原件和複製件要各有標籤，避免觀眾混淆。"
+    },
+    "lowerBridge": {
+      "title": "配置回到策展確認",
+      "line1": "展場提閱讀位置與動線，不從圖上自行增減借展權限。",
+      "line2": "任何替換與位置由館方相應責任人核後才有實行條件。"
+    },
+    "rightZoneTitle": "設計端處理展示點位",
+    "rightSteps": [
+      {
+        "title": "讀入口區草圖",
+        "detail": "確認只有開放台，先不把未知區域當成有合適展櫃。"
+      },
+      {
+        "title": "畫兩種呈現方向",
+        "detail": "用已知允許的複製件提入口展示，原件位置需要核展櫃。特別把文字、觀看順序和光線條件列清。"
+      },
+      {
+        "title": "跟現場權責人對點",
+        "detail": "草稿標哪些資訊要借方、保存人員或場地方核。若實際動線或展櫃不可用，改圖不改原限制。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "研究證據與空間表達，交的是不同成品",
+    "summary": "先讀五列主要工作。展開可比較典藏資料權限、入行作品及專業發展。",
+    "roleAColumn": "博物館策展與典藏研究人員",
+    "roleBColumn": "佈景與展場設計師",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "主交付",
+        "roleA": "主題說明、選件理由、原件限制、展標文字和可引用來源，交館方審。",
+        "roleB": "平面與比例配置、展台或展櫃條件、參觀動線及佈置點交資料，交館方或主辦審。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "雇主與場域",
+        "roleA": "公私立博物館、文化場館、地方館舍、研究或策展團隊。職能可分研究、典藏、外展。",
+        "roleB": "展覽設計與製作公司、博物館展示團隊、表演或商展專案。準備、佈置與調整的節點不同。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一線工具",
+        "roleA": "展品清單、典藏資料、借展條件表、敘事大綱、展標與來源紀錄。",
+        "roleB": "展櫃位置圖、平面圖、比例草模、標示、動線方案與點交清單。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "久坐找史料、校文字與協商選件，公開前要反覆核敘事和權限。想確認庫房、借展及在地訪查比重。",
+        "roleB": "圖面工作會遇到場地或材料限制，展前須協作。到場、改圖、撤展的時間及交通應提前問。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "最後負責哪件事",
+        "roleA": "提出可追的展品和研究理由，借展、保存及替換由館方或借方對應權責核。",
+        "roleB": "提出位置、展示及現場方案，場地與館方核落地。依法審查或簽章部分由具資格人員。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "讀到哪些資料",
+        "roleA": "只從授權藏品紀錄、館方或公開來源取得資料，標原件、複製件及使用範圍。",
+        "roleB": "用已核的保護需求、公開內容及設計資料，不需要取得私人借方資料或庫房位置。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "轉行怎麼做作品",
+        "roleA": "拿公開藏品做一張短展標，記出處、館方、圖像可用條件及沒有證據之處。",
+        "roleB": "同一題作紙上路線與位置圖，寫物件限制，以及已知與未知的場地條件。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "發展方向",
+        "roleA": "可深化特定館藏的研究與展示敘事、教育協作或典藏治理。問公開研究與館務各分多少。",
+        "roleB": "可深化空間、媒體、燈光協作或跨展場統籌。問工作是否能提出方案、到場覆核和點交。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "M4 入口敘事與借方展櫃限制",
+    "summary": "同一展示替換提案 M4 放兩份物件資料與入口平面。O4 正面有紋樣，F4 是已允許展示的複製件。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "借方只允許原件 O4 放在遮光展櫃。入口草圖只有開放台；是否另有可用展櫃未知。F4 展示須標示複製件。",
+    "triggerCaveat": "兩個位置都未批准。只有紙面授權，無接觸藏品、變更借展條件或直接布展。",
+    "rows": [
+      {
+        "stage": "敘事與選件",
+        "roleLabel": "博物館策展與典藏研究人員",
+        "tone": "roleA",
+        "verifiedFacts": "O4 有紋樣，F4 允許展示且要標複製件。",
+        "openGaps": "原件可放的館內位置和館方是否核替換未給。",
+        "actionAndApproval": "保留 O4 原限制，交有來源及複製件標示的替換提案給館方內容及典藏權責。"
+      },
+      {
+        "stage": "配置與動線",
+        "roleLabel": "佈景與展場設計師",
+        "tone": "roleB",
+        "verifiedFacts": "入口圖含開放台，沒有已知可用遮光展櫃。",
+        "openGaps": "其他展櫃、場地尺寸和實際動線未核。",
+        "actionAndApproval": "可提 F4 加清楚標示作入口方案，另列原件遮光展櫃待核，交展示與場地主管。"
+      },
+      {
+        "stage": "展前核對",
+        "roleLabel": "館方與場地權責",
+        "tone": "roleB",
+        "verifiedFacts": "原件、複製件及可接受的展示條件可回同一提案。",
+        "openGaps": "替換與位置都未核定。",
+        "actionAndApproval": "內容、典藏、展示及場地照各自分工核，按期限另作確認紀錄。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "沒定位置也要能交件",
+    "recoveryAcceptanceCriteria": "接手能查到為何提 F4、怎麼標示、O4 何時能被納入新配置，以及誰負責核准。",
+    "defenseLayerNote": "原件只允許在遮光展櫃是本題借方書面限制，不能當所有館藏一律需要同型展櫃。"
+  },
+  "payAndCerts": {
+    "title": "館方與展場公司的待遇怎麼對",
+    "summary": "有固定編制、契約聘用、外部委託等不同關係，先查作品及用人責任，再看全時受僱數字。",
+    "salaryHeading": "創作及藝術表演的鄰近職類資料",
+    "salaryBody": "勞動部 114 年調查沒找到可直接代表博物館策展與典藏研究或佈景與展場設計的單列。表 3 工業及服務業全體的平面及多媒體設計師，114 年 7 月平均經常性薪資新臺幣 45,413 元，113 年全年平均薪資所得 61.2 萬元。表 19 創作及藝術表演業同組為 39,173 元、52.8 萬元，兩項同期間同單位，僅鄰近職類背景。月欄取 114 年 7 月底在職，年欄取 113 年全年均在職，皆限全時受僱。政府機關、小學以上公私立學校、兼職和自營排除。公立館所依其機關身分、聘用或委外不能套用，兩職也無薪差可算。\n\n策展或研究職缺可問聘期、展覽或研究工作履歷如何認定，固定津貼與額外導覽是否另給。展場職缺問固定底薪、進撤展與差旅、驗收達成給付及重畫有否計時。館內與受託畫圖的責任不同，待遇由各聘用或委託條件決定。\n\n先在同城、同職等、同雇用型態、同工時下折成年保證待遇。把場勘、進撤展、訪查、往返交通、候場與重畫列到接手工時。待遇沒保證就分列條件及過去實際給付，案款和薪資不可用同一個底數。",
+    "certs": [
+      {
+        "name": "館方策展及典藏任用",
+        "officialScope": "國立臺灣歷史博物館的研究、展示和典藏近用分有職掌。不同館所會依身分、職缺與工作型態列學歷和作品。",
+        "workplaceBoundary": "有研究背景不等於取得典藏管理、借件或對外確認權。是否能核准須依機構授權。",
+        "verificationTips": "查指定職缺的學歷、作品方式及實務分工，準備有清楚引用與權限的公開物件說明。",
+        "officialLinks": [
+          {
+            "label": "國立臺灣歷史博物館處務規程",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170162"
+          },
+          {
+            "label": "國立臺灣博物館處務規程",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0010038"
+          },
+          {
+            "label": "臺史博典藏制度",
+            "href": "https://collections.nmth.gov.tw/CollectionInstitution.aspx?a=141"
+          }
+        ]
+      },
+      {
+        "name": "展示設計及建築物室內裝修",
+        "officialScope": "設計圖與展示文字本為展覽交付。碰到《建築物室內裝修管理辦法》適用的內容才另核法定資格與程序。",
+        "workplaceBoundary": "館方展場及借件同意各有範圍。展示設計角色不憑任職頭銜簽法定圖說。",
+        "verificationTips": "用草圖問招募者是做展場平面和展櫃，或需專業設計簽章、場勘與驗收。",
+        "officialLinks": [
+          {
+            "label": "建築物室內裝修管理辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0070148"
+          },
+          {
+            "label": "國立臺灣歷史博物館處務規程",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170162"
+          },
+          {
+            "label": "史前館臺灣史前史廳展示設定文章",
+            "href": "https://file.moc.gov.tw/001/Upload/497/relfile/11975/238138/34447a21-78a3-42d1-9ddb-365b3af301b5.pdf#page=3"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面試問實際發展的工作",
+    "interviewChecklistQuestions": [
+      {
+        "label": "典藏與研究",
+        "question": "能參與選件和展標，還是只查圖檔及改文字？"
+      },
+      {
+        "label": "展場責任",
+        "question": "是否會提出展櫃、位置和參觀路線，或只執行他人定圖？"
+      },
+      {
+        "label": "薪資與時間",
+        "question": "跨館借展、接廠商、夜間進撤展、差旅及改圖各怎麼算？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "桌面作品",
+    "title": "四週分別做展標冊與入口配置",
+    "summary": "實讀臺史博職掌和史前館文章，全部用本頁合成 M4 與 M4b。只做紙面標示與草圖。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "做選件與標示備忘",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀臺史博處務規程研究及典藏近用段，拿 M4 抄 O4 借方限制、F4 允許和仍待核。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "從入口觀看紋樣的目標寫兩句展標，分原件及複製件，縮成少量文字。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "加入 M4b 紙卡「現有另一個遮光展櫃的資料已到，位置與可用時段尚待館方核」。寫提案變更及仍不能定的位置。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交兩版選件與展標，請同伴驗原件限制、複製件標示、誰有核准權。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "做展示提案",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀史前館文章實體第 3 頁的動線和展櫃，以 M4 畫入口台和一處未核位置。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "在開放台提 F4 複製件，描出標示位置及觀看順序，O4 需求另列。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "用 M4b「有另一遮光展櫃資料，位置與可用時段未核」畫備案，入口仍無核准。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交兩張草圖及待核欄，讓讀者能指出哪條條件來自借方、哪條從場地回覆。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "比較你最想維護哪一個標準",
+    "summary": "用標示和配置各試一遍，按自己想看的任務及環境做選擇。",
+    "skillsHeading": "技能可試",
+    "skillsOptions": [
+      {
+        "id": "source",
+        "track": "roleA",
+        "label": "追得到出處",
+        "summary": "記出處、物件和字句，讓另一人可查同一份材料。",
+        "interviewQuestions": [
+          "新手能接公開展標及策展研究嗎？"
+        ]
+      },
+      {
+        "id": "rights",
+        "track": "roleA",
+        "label": "記錄借展和用途",
+        "summary": "標允許與不允許的放置條件，確認有無複製品。",
+        "interviewQuestions": [
+          "會跟典藏、保存人員或借方直接對談嗎？"
+        ]
+      },
+      {
+        "id": "layout",
+        "track": "roleB",
+        "label": "畫動線和展位",
+        "summary": "把閱讀位置和看見物件的順序畫出，知道要重核什麼。",
+        "interviewQuestions": [
+          "是固定場館還是每次換展場？"
+        ]
+      },
+      {
+        "id": "caption",
+        "track": "roleB",
+        "label": "安排標示",
+        "summary": "讓複製件一眼可以辨，不靠單張照片暗示。",
+        "interviewQuestions": [
+          "設計是否負責讓文字與視線相合？"
+        ]
+      }
+    ],
+    "conditionsHeading": "環境怎麼核",
+    "conditionsOptions": [
+      {
+        "id": "library",
+        "track": "roleA",
+        "label": "接受花時間找書與原件",
+        "summary": "同一條出處可能追很久，先想能否持續做細節。",
+        "interviewQuestions": [
+          "需有哪個研究領域的學歷或語文？"
+        ]
+      },
+      {
+        "id": "preserve",
+        "track": "roleA",
+        "label": "想跟典藏和保存合作",
+        "summary": "所需資料有限制，需要能體會借方與展示端的要求。",
+        "interviewQuestions": [
+          "是做借展分工、典藏研究或都要？"
+        ]
+      },
+      {
+        "id": "onSite",
+        "track": "roleB",
+        "label": "願意去不同場地",
+        "summary": "現場溝通和紙上配置有落差，工作可能分多次到場。",
+        "interviewQuestions": [
+          "布撤展工時與交通給付怎麼算？"
+        ]
+      },
+      {
+        "id": "trade",
+        "track": "roleB",
+        "label": "能接受最後一刻改圖",
+        "summary": "別人提出限制時要能出備案，不能把問題轉嫁給製作。",
+        "interviewQuestions": [
+          "現場覆核與施作圖說分幾人？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "對方可否用一則公開展覽，說研究、典藏、展示與場館如何分責？",
+      "空間與內容需變更時，如何核借方、預算與加班？"
+    ],
+    "crossTrackNote": "若職缺兩頭兼任，把一件作品的出處和配置的落地分開問，確定主管知道你需要哪種資料。",
+    "offlinePrintHint": "留一張展標和一張草圖，製作面試資料前核圖片來源與使用範圍。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜給一份入口替換留可核的提案",
+    "summary": "任選一軌。同一 M4 展示替換提案，選寫展標或畫展位。只讀紙面條件，標哪些已知、待核，保留原件和位置，先寫完再看樣答。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "國立臺灣歷史博物館處務規程",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170162"
+      },
+      {
+        "label": "史前館臺灣史前史廳展示設定文章",
+        "href": "https://file.moc.gov.tw/001/Upload/497/relfile/11975/238138/34447a21-78a3-42d1-9ddb-365b3af301b5.pdf#page=3"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "臺史博公開職掌有研究、展示和典藏；史前館文章第三頁談參觀動線和展櫃。離線紙面畫展品、展示限制、位置與核可人。\n\nO4 原件正面有紋樣，借方只准用遮光展櫃。入口草圖只有開放台，其他展櫃可用性未知。F4 已可展示，須標複製件。\n\n兩個位置都未批准，不得改成已上展或自行更動。內容、典藏與展場場地的核可分開。",
+    "taskA": {
+      "title": "寫選件與展標備忘",
+      "instruction": "寫原件限制、入口可提的替代及標示，交內容與典藏權責，留未知。"
+    },
+    "taskB": {
+      "title": "畫入口配置備忘",
+      "instruction": "提出入口位與展示方式，原件另列待核，寫出場地證據與主管。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：寫 M4、兩個物件編號和已核限制。",
+      "共用：不將草稿、位置或未知當核可，不碰原件。",
+      "A軌：O4 只能遮光展櫃；F4 可提入口，文字須標複製件。",
+      "A軌：提案交館方內容及典藏權責，保持未核。",
+      "B軌：入口僅開放台，F4 加複製件標示可提，原件不能先排。",
+      "B軌：其他遮光展櫃可用性未知，交展示及場地權責核。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "M4 先寫 O4 紋樣能支持展標的觀察，但借方只准原件放遮光展櫃。入口只有開放台，建議用已允許展示的 F4，文字標清複製件。其他展櫃能否使用未知。把選件理由和替代展標交館方內容與典藏權責核，位置待核，我不接觸原件或改狀態。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "M4 入口草圖只有開放台，先提將已允許展示的 F4 放在入口並附複製件標示，先留觀眾停看與閱讀標示的位置。O4 原件限遮光展櫃，其他可用櫃未知，位置先留待核。草圖與待查條件交展示及場地權責核，兩件位置均未批准，不移動或更動原件。"
+  },
+  "tools": {
+    "title": "從展示作品選一個下一步",
+    "summary": "用剛才最想多做的那一步決定入口。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "先辨興趣活動",
+        "description": "可用何倫探索資料、文化敘事或空間創作。",
+        "purposeHint": "適合還不知道往哪端。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對工作方式",
+        "description": "若喜歡文化但想少一點現場工時，讀工作方式評估。",
+        "purposeHint": "目前作答頁與完整興趣報告範例使用簡體中文。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換一對文化職務",
+        "description": "想做工藝製作、展示教育或場地工作，可再對照。",
+        "purposeHint": "以兩種實際成品比較。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "留下作品集計畫",
+        "description": "記一條合理展標、一條場地待核及授權問題。",
+        "purposeHint": "面試用公開材料準備。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "博物館策展與典藏研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/curators"
+      },
+      {
+        "label": "佈景與展場設計師職業檔案",
+        "href": "/zh-TW/career/jobs/set-and-exhibit-designers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "策展人會自己決定借來的原件能擺哪裡嗎？",
+      "answer": "要同時看借件條件、館方職掌和場地確認。策展人可提出選件故事和替代，展示及保存等權責依所屬館和展示條件審。"
+    },
+    {
+      "id": "faq-2",
+      "question": "展場設計會不會需要懂史料？",
+      "answer": "懂展品及出處有助於把故事翻成空間。設計交付按位置、觀看和展櫃安排，引用或替換仍需要館方確認，若想長期做這類案可練跟研究及典藏協作。"
+    },
+    {
+      "id": "faq-3",
+      "question": "2026 年工具能自動生成館藏展覽嗎？",
+      "answer": "工具可整理可用公開資料、產生草圖和展標版本。原件狀況、授權、場地與觀眾路線仍須回證，館方各角色對選件、內容及配置負責。不能因模型畫得像就判定可實施。"
+    },
+    {
+      "id": "faq-4",
+      "question": "談薪要比較策展案與展場職缺的哪些條件？",
+      "answer": "拆固定月薪、保底月數、固定津貼與有條件給付。問研究署名、典藏授權、展櫃設計與場地責任是否納定級調薪。查職缺是否只改字與翻版圖，是否有完整成品權限。同比同城、同職等、同雇用及同工時，計進撤展、假日與交通成本。"
+    },
+    {
+      "id": "faq-5",
+      "question": "用複製件是把敘事改掉嗎？",
+      "answer": "先核想讓觀眾知道什麼，然後標清複製件和原件來源，再評估新的位置是否能說同一件事。借方限制與館方是否採用仍要確認。"
+    },
+    {
+      "id": "faq-6",
+      "question": "只想做教育展示，不想做保管，可以怎麼挑？",
+      "answer": "職缺看展示組、教育組或委外團隊的實際職掌。問典藏工作和策展工作各占多少，以及是否有選件、標示還是僅執行活動。用公開展覽示例比成品最直接。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "表 3 全體與表 19 創作及藝術表演業",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部完整報告表 3 設計相關職類",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部完整報告表 19 創作及藝術表演業欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=169"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "臺灣館方職掌與展示文章",
+      "links": [
+        {
+          "label": "國立臺灣歷史博物館處務規程",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170162"
+        },
+        {
+          "label": "國立臺灣博物館處務規程",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0010038"
+        },
+        {
+          "label": "史前館臺灣史前史廳展示設定文章",
+          "href": "https://file.moc.gov.tw/001/Upload/497/relfile/11975/238138/34447a21-78a3-42d1-9ddb-365b3af301b5.pdf#page=3"
+        },
+        {
+          "label": "臺史博典藏制度",
+          "href": "https://collections.nmth.gov.tw/CollectionInstitution.aspx?a=141"
+        },
+        {
+          "label": "臺史博捐贈原頁",
+          "href": "https://collections.nmth.gov.tw/FAQ.aspx?a=119"
+        },
+        {
+          "label": "臺史博策展五把尺",
+          "href": "https://nmtheducation.nmth.gov.tw/storage/files/shares/ebook/%E7%AD%96%E5%B1%95%E5%B7%A5%E5%85%B7%E6%9B%B8_3%E7%AD%96%E5%B1%95%E4%BA%94%E6%8A%8A%E5%B0%BA.pdf#page=9"
+        },
+        {
+          "label": "史前館學生實習申請要點",
+          "href": "https://stsp.nmp.gov.tw/storage/fileUpload/20251222/UGmRhH7OxGAEhloj8Ib4mrKE7te6FF13z571fnIc.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "bounds",
+      "title": "館藏授權與室內裝修適用",
+      "links": [
+        {
+          "label": "建築物室內裝修管理辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0070148"
+        },
+        {
+          "label": "史前館跨組室策展和教育協作",
+          "href": "https://icloud.nmp.gov.tw/Library/EPaperContent?a=212&id=321&nid=1207"
+        }
+      ]
+    }
+  ]
+}

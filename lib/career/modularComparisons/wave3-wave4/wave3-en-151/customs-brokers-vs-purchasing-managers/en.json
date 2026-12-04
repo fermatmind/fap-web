@@ -1,0 +1,543 @@
+{
+  "pairId": "customs-brokers-vs-purchasing-managers",
+  "locale": "en",
+  "title": "Customs Broker vs. Purchasing Manager: Who Resolves a Supplier Mismatch?",
+  "shortTitle": "Customs Broker vs. Purchasing Manager",
+  "description": "Compare U.S. customs brokerage with purchasing management through entry evidence, supplier decisions, hiring paths, wage benchmarks, and a paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A supplier puts a different product description on the shipping papers than the one your company ordered. One person needs to establish what the goods actually are before the entry record can be reviewed. The other needs to determine whether the supplier met the purchase terms and what change the buyer can accept. Choose customs brokerage if you want to work with import evidence, regulations and supervised responsibility. Choose purchasing management if you want to own sourcing decisions, price and delivery trade-offs, and the work of a buying team. An employer might put the two groups in the same supply chain department while giving them different records and authority.",
+    "roleA": {
+      "badgeTitle": "Customs Broker",
+      "riasecLabel": "Holland CER",
+      "aliases": "Customs Broker or Licensed Customs Broker when the license is verified",
+      "keywords": "Commercial invoice, packing list, HTSUS, ACE, power of attorney"
+    },
+    "roleB": {
+      "badgeTitle": "Purchasing Manager",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Purchasing Manager or Procurement Manager",
+      "keywords": "Purchase order, specification revision, sourcing award, delegated purchasing authority"
+    },
+    "interviewBoundaryTitle": "Ask who owns each version of the truth",
+    "interviewBoundaryQuestions": [
+      "When an invoice and the goods description disagree, what evidence goes to the licensed supervisor and who can authorize work to proceed within the brokerage?",
+      "When a supplier proposes a replacement specification, who approves the technical change and who signs the purchase order amendment?"
+    ],
+    "riasecBoundaryNote": "Holland CER and ECS describe preferences for activities. Neither measures import competence, contract judgment, licensing eligibility, supervisory ability or hiring chances."
+  },
+  "topology": {
+    "title": "The contract and entry evidence answer different questions",
+    "summary": "Purchasing establishes the approved specification, supplier and terms. Brokerage evaluates evidence about the merchandise and the scope of authorized customs work. The buyer can recover an accurate document or confirm what the supplier agreed to supply. That recovery is input for the broker's review. It does not authorize the buyer to make an entry decision for a client.",
+    "ariaLabel": "Three brokerage evidence steps and three purchasing control steps linked by a corrected factual packet",
+    "leftZoneTitle": "Brokerage review",
+    "centerZoneTitle": "One purchase with conflicting descriptions",
+    "rightZoneTitle": "Purchasing control",
+    "upperBridge": {
+      "title": "Ask for the missing evidence",
+      "line1": "Brokerage identifies the exact field or revision that needs confirmation.",
+      "line2": "Purchasing obtains source records from the supplier and technical owner."
+    },
+    "lowerBridge": {
+      "title": "Send a traceable correction",
+      "line1": "Purchasing returns the approved and actual versions with their sources.",
+      "line2": "A licensed supervisor can review what changed and what remains uncertain."
+    },
+    "leftSteps": [
+      {
+        "title": "Separate agreed and actual goods",
+        "detail": "Compare the commercial invoice and packing list to available evidence about contents. A matching reference number helps join documents, but it does not establish material or use."
+      },
+      {
+        "title": "Check authority and readiness",
+        "detail": "Establish the client's authorization and the brokerage's assigned supervision. A licensed reviewer can evaluate the implications of the missing evidence for the intended work."
+      },
+      {
+        "title": "Record the exception status",
+        "detail": "Put the specific missing fact and its owner in the handoff. Mark the work as waiting where evidence or permissions are incomplete. Preserve the record of who reviewed and confirmed each change."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Find the controlling purchase record",
+        "detail": "Read the purchase order, specification revision, correspondence and change record to distinguish approved requirements from a supplier's proposed substitution."
+      },
+      {
+        "title": "Get a supported decision",
+        "detail": "Seek the factual answer from the supplier and technical reviewer. Compare the commercial options and present the change to the person authorized to approve or sign it."
+      },
+      {
+        "title": "Control the next version",
+        "detail": "Update the supplier and internal records under the delegated process. Communicate the revised version to receiving and brokerage with an explanation of what remains unverified."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare regulated evidence work with commercial ownership",
+    "summary": "Brokerage entry teams, brokerage units inside logistics firms and specialist import work can touch different commodities. Purchasing leadership spans manufacturers, wholesale or retail buyers and government contracting. Compare what the business needs from the role before assuming that a job called trade operations or procurement covers the whole supply chain.",
+    "roleAColumn": "Customs broker",
+    "roleBColumn": "Purchasing manager",
+    "expandButtonLabel": "Show 3 more rows: entry routes, quality evidence, advancement",
+    "collapseButtonLabel": "Hide 3 rows: entry routes, quality evidence, advancement",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "Produce a reviewed customs work record, exception notice or communication under the brokerage's authority. The evidence must describe actual goods, including the details on which classification, valuation or admissibility decisions depend. The useful output explains when a packet is ready for licensed review and when a documented gap prevents further work.",
+        "roleB": "Produce a supplier choice, approved purchase record or proposed contract change that a team can defend. Compare scope, cost and delivery, make trade-offs visible and maintain the evidence behind the award. A manager may lead several buyers and review their work as well as handle escalations when a material supplier misses a critical commitment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "Read a commercial invoice, packing list, specification evidence and client authorization. The HTSUS and Automated Commercial Environment, or ACE, belong to the actual customs workflow where the employer permits their use. A printed product name is the start of evidence gathering, especially if similar names cover materials or uses with different implications.",
+        "roleB": "Read the purchase order, quotes, specifications, supplier scorecards and contract amendments. A purchasing system or enterprise resource planning system can show approvals and current terms. Keep a change proposal separate from an approved revision so accounts payable and receiving can tell which record the company accepted.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Approval and responsibility",
+        "roleA": "A federal license and national permit have distinct functions. A power of attorney is relevant to representation and does not replace the regulatory or supervisory rules. Find out which licensed person supervises the actual work and whether the opening is for support, a licensed role or a permit qualifier.",
+        "roleB": "Company or agency delegation controls who can approve the supplier choice, purchase order or signature. A technical reviewer can approve a specification under the company's rules while an authorized officer controls the commercial amendment. A public buyer has additional procedures specific to that agency and procurement vehicle.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and work cycles",
+        "roleA": "A brokerage can receive work from importers or a logistics team. The files could concern one commodity or many. Shipment timing, record quality and corrections can shape the day. Ask whether the job is mainly entry preparation, document exceptions, client communication or responsible supervision.",
+        "roleB": "Private buyers may source production materials or resale stock. Public procurement may require a documented selection or specified purchasing vehicle. The California manual describes agency authority procedures, while New York's guidelines explain purchase orders and specifications for covered state purchasing. Neither source generalizes to a private manufacturer's contracting authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and reasons to walk away",
+        "roleA": "Brokerage work can require sustained desk review and attention to exact document fields while a time-sensitive file is waiting. A candidate who dislikes unresolved evidence or reading rules should examine this cost. Ask whether time-sensitive queues require coverage outside your regular hours and how incomplete packets are assigned across shifts.",
+        "roleB": "The purchasing schedule can include supplier negotiations, internal budget deadlines, escalations and vendor visits. There can be tension between cost, quality, lead time and supplier concentration. If you prefer mastering documents without prolonged meetings or negotiations, read the manager's actual week before pursuing the title.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry routes",
+        "roleA": "Separate supervised brokerage support from becoming an individually licensed broker. Ask whether the employer offers paid training, who checks the work and how you would gain evidence experience before seeking broader responsibility. The federal exam and licensing process is a specific credential route and a test result alone leaves other requirements open.",
+        "roleB": "BLS describes related work experience and generally bachelor's-level preparation for purchasing management. An entry buying role is a different level. Buyer, purchasing agent and assistant manager work can build sourcing experience before people or contract leadership. Compare a paid buyer path with an educational route based on realistic starting pay and time.",
+        "defaultVisible": false
+      },
+      {
+        "id": "quality",
+        "dimension": "Quality evidence",
+        "roleA": "Good evidence has a source, date and unit and can be traced to the actual consignment. Review how the team catches repeated description or quantity discrepancies. A high completed-file count says little about responsibility if an experienced reviewer repairs notes the employee never sees.",
+        "roleB": "A supplier scorecard and award rationale need to explain decision factors and trade-offs. Look for an employer that reviews incoming quality, lead time and contract performance alongside purchase cost. A lower quoted price can coexist with more rework or longer lead times, which belongs in the decision record.",
+        "defaultVisible": false
+      },
+      {
+        "id": "advancement",
+        "dimension": "Advancement",
+        "roleA": "A move from documentation to commodity analysis, client exceptions or supervision depends on actual experience, authorization and in some assignments licensure. Compare the expected output at each level. The employer's advertised title cannot prove a statutory qualification or the ability to qualify a permit.",
+        "roleB": "A move from buyer to category or purchasing manager can bring broader spend, negotiations, vendor oversight or staff leadership. A bigger purchase volume alone may add little if pricing and suppliers are settled elsewhere. Ask what decision you would own and how the scope is recognized in job leveling.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The invoice says revised and the purchase order still says original",
+    "summary": "In a mock component purchase, a supplier sends a commercial invoice using a revised materials description. Purchasing needs to decide whether a substitution is acceptable. Brokerage needs evidence about what actually shipped. The same supplier message can prompt both reviews without resolving either one.",
+    "triggerLabel": "On the document desk: ",
+    "triggerBody": "The approved purchase order points to revision A. The supplier's invoice says revision B and the packing list confirms quantity only. No amendment or technical confirmation accompanies the set.",
+    "triggerCaveat": "The roles below are assigned by the simulation. This is a documentation exercise and contains no filing, classification or actual procurement instructions.",
+    "rows": [
+      {
+        "stage": "Write an evidence exception",
+        "roleLabel": "Brokerage",
+        "tone": "roleA",
+        "verifiedFacts": "The invoice and approved order use different revisions. The packing list confirms a quantity and leaves the actual material unknown.",
+        "openGaps": "The actual goods and the technical basis for the change remain unconfirmed. A purchasing authorization alone cannot resolve the entry evidence.",
+        "actionAndApproval": "Record the gap without inventing a description. Request verified source evidence through purchasing and route the resulting record to the designated licensed reviewer. The mock analyst leaves the work pending."
+      },
+      {
+        "stage": "Verify the supplier and contract position",
+        "roleLabel": "Purchasing",
+        "tone": "roleB",
+        "verifiedFacts": "The signed order carries revision A. The supplier's revision B document does not show that the organization accepted a change.",
+        "openGaps": "The supplier needs to confirm what shipped. The relevant design or quality owner still has to evaluate the substitution, and the actual delegated commercial decision is open.",
+        "actionAndApproval": "Capture the approved baseline and the competing claim. Obtain supplier evidence and a technical disposition. Route a proposed order change to the authorized purchasing signer and communicate the approved or still-open status."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Resolve the evidence and the contract separately",
+    "recoveryAcceptanceCriteria": "The record identifies actual goods from a reliable factual source and the responsible licensed reviewer accepts the evidence for their assigned next decision. The order record separately identifies whether revision B was accepted, rejected or still pending with a named owner. Record both outcomes and their dates instead of closing them together.",
+    "defenseLayerNote": "A signed purchase order proves what the buyer authorized. A later source document can prove what shipped. The team needs to explain the difference when these statements describe different revisions."
+  },
+  "payAndCerts": {
+    "title": "Compare managed purchasing pay with brokerage job offers",
+    "summary": "The manager row and the brokerage proxy cover different groups. A direct sourcing manager offer also prices different authority from a paid brokerage support opening.",
+    "salaryHeading": "National percentiles, two states and entry costs",
+    "salaryBody": "The U.S. Compliance Officers 90th percentile of $133,720 exceeds the Purchasing Managers 25th percentile of $115,550, while it remains below the manager median of $148,080. The May 2025 BLS OEWS national annual 10th, 25th, 50th, 75th and 90th percentiles were $48,220, $61,280, $80,730, $109,010 and $133,720 for Compliance Officers (13-1041), and $92,490, $115,550, $148,080, $182,270 and $223,280 for Purchasing Managers (11-3061). California medians were $96,980 and $159,830 respectively. New York medians were $90,080 and $166,300. O*NET places Customs Brokers under the broader Compliance Officers wage series. The manager row is the detailed purchasing occupation. All figures share time and units, but subtracting them cannot estimate a broker-versus-manager pay gap. OEWS measures straight-time gross wages of covered employees, excluding overtime premiums and employer benefit costs. It does not supply broker-only pay or business-owner profit.\n\nAn employee brokerage offer may use hourly wages or a salary, with stated shift pay or incentives if the employer offers them. A purchasing manager offer may combine salary and a company or individual bonus. Read the plan before attributing pay to a license, spend level or number of suppliers. Compare whether the brokerage's grade formally recognizes licensed supervision or specialist responsibility. In purchasing, check whether the employer recognizes contract authority, category scope, supplier risk and people management in the grade or bonus plan.\n\nUse guaranteed pay for comparable city and seniority, then add a separate incentive scenario under the written formula. Include benefits, work travel, peak hours, paid study time and costs specific to the route. Brokerage support can pay while you learn. Model exam, application and any required education or renewal costs separately from the wages of a licensed job you have yet to secure. For purchasing, compare a paid buyer path with net tuition after grants, loan interest and time out of work. By year five, compare cash received minus these costs under each path. Put a promotion or greater licensed responsibility in a separate scenario instead of assuming it starts at graduation or on passing an exam.",
+    "certs": [
+      {
+        "name": "CBP personal broker license",
+        "officialScope": "CBP and 19 CFR Part 111 distinguish licensing eligibility, the examination and the application decision. A passing score is only one part of the licensing process.",
+        "workplaceBoundary": "Knowledge of entries or a job as brokerage support is a separate matter from individual licensure. Employees work within the licensed entity's applicable framework and supervision.",
+        "verificationTips": "Use CBP's licensing guidance and the current regulation. Confirm which assignments require an individual license and what the employer covers financially.",
+        "officialLinks": [
+          {
+            "label": "CBP Customs Broker Guidance, Chapter 2",
+            "href": "https://www.cbp.gov/sites/default/files/2025-08/Version%202.0%20-%20Customs%20Broker%20Guidance.pdf#page=15"
+          }
+        ]
+      },
+      {
+        "name": "National permit and responsible supervision",
+        "officialScope": "CBP describes the national permit for licensed brokers transacting customs business and the supervision plan for permitted work.",
+        "workplaceBoundary": "A broker entity, a permit qualifier and an employee can occupy different roles. A client power of attorney and the regulatory requirements are separate elements of authority.",
+        "verificationTips": "Verify the employer's licensed entity, the permit structure and whether the position includes responsible supervision.",
+        "officialLinks": [
+          {
+            "label": "CBP national permit requirements",
+            "href": "https://www.help.cbp.gov/s/article/Article-1063?language=en_US"
+          }
+        ]
+      },
+      {
+        "name": "Delegated purchasing authority",
+        "officialScope": "California's state manual specifies roles for purchasing authority. New York's procurement guidelines describe purchase orders and the state's purchasing vehicles.",
+        "workplaceBoundary": "These are examples of agency authority in public purchasing. A corporate buyer's approval and signature rights derive from its own delegation and do not confer a customs credential.",
+        "verificationTips": "Read the actual delegation, procurement policy and signature limits before counting an advertised title as decision authority.",
+        "officialLinks": [
+          {
+            "label": "California DGS purchasing authority roles",
+            "href": "https://www.dgs.ca.gov/PD/Resources/SCM/TOC/1/1-3"
+          },
+          {
+            "label": "New York State Procurement Guidelines, November 2026",
+            "href": "https://ogs.ny.gov/system/files/documents/2026/11/november-2026-nys-procurement-guidelines.pdf"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Test whether the posting names a real level of ownership",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Brokerage review",
+        "question": "Who is the licensed supervisor in your workflow, and can you describe an evidence exception this position will own until it is resolved?"
+      },
+      {
+        "label": "Purchasing decision",
+        "question": "What can the manager decide independently, and where do technical approval and commercial signature sit?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test evidence work and negotiation work against your preferences",
+    "summary": "Use the skill prompts to identify a sample you can show. Use the conditions prompts to compare the work week and longer training commitments.",
+    "skillsHeading": "Skills to practice",
+    "conditionsHeading": "Conditions to verify",
+    "crossTrackNote": "Both roles reward precise records. Review how you feel about incomplete documentary facts on one side and price, supplier or specification trade-offs on the other.",
+    "offlinePrintHint": "Keep a copy of your two strongest examples and the stated limits on your decision authority.",
+    "skillsOptions": [
+      {
+        "id": "evidence",
+        "track": "roleA",
+        "label": "Trace a discrepancy to a source",
+        "summary": "Read the source records and isolate the actual missing fact. Avoid copying the purchase description as evidence of the goods.",
+        "interviewQuestions": [
+          "What constitutes usable factual evidence for the reviewer here?"
+        ]
+      },
+      {
+        "id": "supplier",
+        "track": "roleB",
+        "label": "Write a defensible change request",
+        "summary": "Separate the baseline, proposed revision, commercial risk and approvals. Make it easy to see what is still open.",
+        "interviewQuestions": [
+          "How many people must approve a technical substitution and purchase change?"
+        ]
+      },
+      {
+        "id": "version",
+        "label": "Preserve a decision trail",
+        "summary": "Record what was approved, by whom, when it takes effect and what the record leaves undecided.",
+        "interviewQuestions": [
+          "How is a revised supplier packet communicated to teams that already hold a copy?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "deadline",
+        "track": "roleA",
+        "label": "Work with time-sensitive files",
+        "summary": "Ask whether the unit offers protected review time and who handles the handoff when a commercial deadline approaches.",
+        "interviewQuestions": [
+          "Who owns a file overnight when requested source evidence is still missing?"
+        ]
+      },
+      {
+        "id": "negotiation",
+        "track": "roleB",
+        "label": "Handle competing supplier needs",
+        "summary": "Consider negotiation load, internal escalation, supplier travel and who measures success.",
+        "interviewQuestions": [
+          "Which supplier decisions require in-person visits or work outside normal hours?"
+        ]
+      },
+      {
+        "id": "entry",
+        "label": "Match the learning route to your budget",
+        "summary": "Check how much training can occur in paid work and what examinations, schooling or job changes add costs.",
+        "interviewQuestions": [
+          "Which required costs and work time does the employer reimburse or cover?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What kind of reviewer feedback will I see during the first ninety days?",
+      "What decision would I own a year from now if I met the stated expectations?"
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a mismatched supplier packet",
+    "summary": "Choose one track. Write a short note on paper using the complete simulated packet below. The public documents explain the roles. The exercise contains no real goods, licenses, classifications, accounts or filings.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public evidence and purchasing references: ",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "CBP Customs Broker Guidance, Chapter 2, customs business",
+        "href": "https://www.cbp.gov/sites/default/files/2025-08/Version%202.0%20-%20Customs%20Broker%20Guidance.pdf#page=15"
+      },
+      {
+        "label": "New York State Procurement Guidelines, November 2026, purchase orders",
+        "href": "https://ogs.ny.gov/system/files/documents/2026/11/november-2026-nys-procurement-guidelines.pdf#page=18"
+      }
+    ],
+    "factSummaryHeading": "Offline supplier packet: ",
+    "factSummary": "Mock PO P27 approves revision A for 24 components. The commercial invoice I12 says revision B for 24. The packing list shows 3 cartons of 8 and no revision. No technical record verifies what actually shipped. No commercial amendment has been approved.\n\nIn this simulation, the brokerage support worker can record a discrepancy and request facts. The licensed reviewer controls the next brokerage decision after receiving source evidence. Purchasing can request supplier evidence and prepare a change record. The quality lead decides technical acceptance, the delegated signer decides any commercial amendment, and the buyer records the outcome after those decisions. Work is pending on both tracks until their respective approvals.",
+    "factSummarySegments": [
+      {
+        "text": "Mock PO P27 approves revision A for 24 components. The commercial invoice I12 says revision B for 24. The packing list shows 3 cartons of 8 and no revision. No technical record verifies what actually shipped. No commercial amendment has been approved.\n\nIn this simulation, the brokerage support worker can record a discrepancy and request facts. The licensed reviewer controls the next brokerage decision after receiving source evidence. Purchasing can request supplier evidence and prepare a change record. The quality lead decides technical acceptance, the delegated signer decides any commercial amendment, and the buyer records the outcome after those decisions. Work is pending on both tracks until their respective approvals."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Write the brokerage evidence note",
+      "instruction": "Reconcile the quantity and state what the matching count cannot prove. Identify the missing source fact, who requests it and which reviewer decides the next step."
+    },
+    "taskB": {
+      "title": "Track B · Write the purchase exception note",
+      "instruction": "Show the quantity reconciliation and the controlling purchase revision. List the missing evidence, the technical and commercial decision owners and the steps open to the buyer."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Pick one track and meet both common checks and both checks for that track.",
+    "rubricItems": [
+      "Common: Reconcile 3 cartons of 8 with 24 units and keep the actual revision unconfirmed.",
+      "Common: Separate the brokerage evidence decision from commercial change approval.",
+      "Track A: Name the source evidence needed to verify the actual revision.",
+      "Track A: Assign fact gathering to support and the next brokerage decision to the licensed reviewer, leaving the work pending.",
+      "Track B: Keep P27 at revision A while B is an unapproved claim.",
+      "Track B: Name the quality lead and delegated signer, and leave the buyer's update conditional on both decisions."
+    ],
+    "sampleAnswerALabel": "Brokerage sample: ",
+    "sampleAnswerA": "The packing list gives 3 cartons of 8, or 24 units. That matches I12 and P27 on quantity. The approved order says A, the invoice says B and the actual revision remains unconfirmed. I request a supplier source record tied to these units that confirms the revision and leave a discrepancy note. The licensed reviewer owns the next brokerage decision after that evidence arrives. Our review stays pending. A purchase amendment would be a separate decision for the purchasing side.",
+    "sampleAnswerBLabel": "Purchasing sample: ",
+    "sampleAnswerB": "P27 still authorizes revision A. I12 claims B, and the packing list gives 3 cartons of 8, or 24 units, without a revision. The matching total leaves actual revision unknown. I request linked supplier evidence and prepare a change record. The quality lead decides technical acceptance and the delegated signer decides the commercial amendment. I record the outcome only after those decisions. Until then the order remains at A. The licensed reviewer owns the separate brokerage evidence decision."
+  },
+  "tools": {
+    "title": "Choose your next decision tool",
+    "summary": "Explore broad interests, compare the work style, change the pair or prepare to speak to an employer, depending on what you need to learn next.",
+    "profileLinksLabel": "Open the complete career profiles",
+    "profileLinks": [
+      {
+        "label": "Customs Brokers",
+        "href": "/en/career/jobs/customs-brokers"
+      },
+      {
+        "label": "Purchasing Managers",
+        "href": "/en/career/jobs/purchasing-managers"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "See which kinds of activity you prefer across trade and supply roles.",
+        "purposeHint": "Use while your target occupation is still flexible.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Explore preferences for work activity, conditions and decision style.",
+        "purposeHint": "Use if you are comparing document review against supplier ownership.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Career Comparison",
+        "description": "Compare a different pair such as brokerage support and a buying role.",
+        "purposeHint": "Use after a neighboring role becomes a better candidate.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare",
+        "meta": "Action notes",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Record the credentials, coaching and authority questions you need answered.",
+        "purposeHint": "Use in preparation for an interview or an informational call.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay-structure",
+      "question": "How do brokerage and procurement offers break down?",
+      "answer": "For brokerage, find out whether the employee is paid hourly or salaried, and how the offer treats time-sensitive coverage, training and credential reimbursement. For purchasing management, separate base salary from a bonus and identify the period and measures that trigger it. Put guaranteed payments in your budget and test variable items separately."
+    },
+    {
+      "id": "pay-grade",
+      "question": "Which responsibilities should I match when checking role grades?",
+      "answer": "Match brokerage jobs by independent responsibility, supervision and the commodity or account scope. Match procurement jobs by delegated authority, category complexity and staff management. A job may recognize any of those in a documented band or promotion ladder. Ask for the level and what duties qualify for the next one."
+    },
+    {
+      "id": "pay-work",
+      "question": "Which offers are likely to leave me with more useful work examples?",
+      "answer": "Look for feedback on decision-ready work. A brokerage support job confined to copying descriptions may provide less evidence practice than supported discrepancy review. A buyer who only releases preapproved orders may learn less about sourcing than one who writes award comparisons and sees supplier performance. Confirm when that work becomes part of the job."
+    },
+    {
+      "id": "pay-normalize",
+      "question": "How do I compare a paid brokerage start with a degree and buying path?",
+      "answer": "Compare the timing of wages and costs. Record grants, loan interest, exam and application expenses, paid training and the weeks when earnings are reduced. For a same-city and similar-level offer comparison, add comparable hours, benefits and travel expectations. Keep the later manager wage and a prospective brokerage promotion out of guaranteed cash until you can support their timing."
+    },
+    {
+      "id": "license",
+      "question": "Does a customs broker exam result let someone act independently?",
+      "answer": "A passing exam is one requirement in the licensing process. A CBP license decision, any required permit and the authority to represent a client are separate from the test result. Ask whether a vacancy is supervised support, individual broker work or oversight tied to the permit. Those assignments can have different qualifications and responsibilities."
+    },
+    {
+      "id": "public",
+      "question": "Can a public procurement credential substitute for broker authority?",
+      "answer": "A public credential can be relevant to an agency's hiring or procurement procedures. The employer's delegated purchasing authority and the federal customs broker framework serve different purposes. A state purchase order or signature can establish a contractual commitment without settling questions about the actual imported goods."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can AI and automation assist with in 2026?",
+      "answer": "An approved document tool can extract purchase references or flag conflicting revisions. A procurement system can route a proposed amendment to the assigned signer. The buyer still checks the controlling record and the responsible broker checks whether the source evidence and authority support the proposed work. Extracted fields do not establish what shipped."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupational duties, entry and public procurement",
+      "links": [
+        {
+          "label": "O*NET customs broker tasks and titles",
+          "href": "https://www.onetonline.org/link/summary/13-1041.08"
+        },
+        {
+          "label": "O*NET purchasing manager tasks and titles",
+          "href": "https://www.onetonline.org/link/summary/11-3061.00"
+        },
+        {
+          "label": "BLS purchasing occupations and management entry route",
+          "href": "https://www.bls.gov/ooh/business-and-financial/purchasing-managers-buyers-and-purchasing-agents.htm"
+        },
+        {
+          "label": "California DGS purchasing authority roles and responsibilities",
+          "href": "https://www.dgs.ca.gov/PD/Resources/SCM/TOC/1/1-3"
+        },
+        {
+          "label": "New York November 2026 procurement guidelines, sections 2.4 and 4.2",
+          "href": "https://ogs.ny.gov/system/files/documents/2026/11/november-2026-nys-procurement-guidelines.pdf"
+        }
+      ]
+    },
+    {
+      "id": "brokers",
+      "title": "Federal brokerage authority and systems",
+      "links": [
+        {
+          "label": "CBP Customs Broker Guidance v2.0, Chapter 2",
+          "href": "https://www.cbp.gov/sites/default/files/2025-08/Version%202.0%20-%20Customs%20Broker%20Guidance.pdf#page=15"
+        },
+        {
+          "label": "CBP broker guidance, national permit and supervision",
+          "href": "https://www.cbp.gov/sites/default/files/2025-08/Version%202.0%20-%20Customs%20Broker%20Guidance.pdf#page=33"
+        },
+        {
+          "label": "19 CFR Part 111: customs brokers",
+          "href": "https://www.ecfr.gov/current/title-19/chapter-I/part-111"
+        },
+        {
+          "label": "CBP national permit requirements",
+          "href": "https://www.help.cbp.gov/s/article/Article-1063?language=en_US"
+        },
+        {
+          "label": "U.S. International Trade Commission tariff information",
+          "href": "https://www.usitc.gov/harmonized_tariff_information"
+        },
+        {
+          "label": "CBP Automated Commercial Environment overview",
+          "href": "https://www.help.cbp.gov/s/article/Article-1825"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 pay and the broader Compliance Officers proxy",
+      "links": [
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS wage percentile definitions",
+          "href": "https://www.bls.gov/oes/oes_perc.htm"
+        },
+        {
+          "label": "National Compliance Officers proxy",
+          "href": "https://www.onetonline.org/link/localwages/13-1041.08"
+        },
+        {
+          "label": "National Purchasing Managers wages",
+          "href": "https://www.onetonline.org/link/localwages/11-3061.00"
+        },
+        {
+          "label": "California Compliance Officers proxy",
+          "href": "https://www.onetonline.org/link/localwages/13-1041.08?st=CA"
+        },
+        {
+          "label": "California Purchasing Managers wages",
+          "href": "https://www.onetonline.org/link/localwages/11-3061.00?st=CA"
+        },
+        {
+          "label": "New York Compliance Officers proxy",
+          "href": "https://www.onetonline.org/link/localwages/13-1041.08?st=NY"
+        },
+        {
+          "label": "New York Purchasing Managers wages",
+          "href": "https://www.onetonline.org/link/localwages/11-3061.00?st=NY"
+        }
+      ]
+    }
+  ]
+}

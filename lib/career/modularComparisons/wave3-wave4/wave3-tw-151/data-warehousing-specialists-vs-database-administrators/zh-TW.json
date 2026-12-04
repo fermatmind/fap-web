@@ -1,0 +1,556 @@
+{
+  "pairId": "data-warehousing-specialists-vs-database-administrators",
+  "locale": "zh-TW",
+  "title": "資料倉儲工程師 vs 資料庫管理師：新來源晚到六分鐘，存檔有紀錄也能放行嗎",
+  "shortTitle": "資料倉儲工程師 vs 資料庫管理師",
+  "description": "用一張報表交接卡比較資料倉儲和資料庫管理。核工作產出、讀回證據、報表時窗、值班工時與官方薪資口徑。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "第六版報表交接單的 W2 在 10:11 才到，晚於 10:05 截止；D5 有存檔登記，仍未見讀回紀錄。資料倉儲工程師追來源、批次和報表欄位。資料庫管理師追備份及讀回證明，標能支持到哪個範圍。",
+    "roleA": {
+      "badgeTitle": "資料倉儲工程師",
+      "riasecLabel": "何倫 CIE",
+      "aliases": "資料倉儲、資料集成工程",
+      "keywords": "報表批次、來源、資料字典"
+    },
+    "roleB": {
+      "badgeTitle": "資料庫管理師",
+      "riasecLabel": "何倫 CIE",
+      "aliases": "DBA、資料庫管理",
+      "keywords": "備份紀錄、讀回、驗收"
+    },
+    "interviewBoundaryTitle": "先問你要為報表，還是讀回可證範圍負責",
+    "interviewBoundaryQuestions": [
+      "工作能主責來源定義、報表時窗和資料品質嗎？",
+      "備份與讀回驗收由誰負責，輪值涵蓋哪個時段？"
+    ],
+    "riasecBoundaryNote": "兩份職涯檔案的何倫前三均是事務、研究、企業，獨立簡碼也都是 CI。可以用同一張表試做，找自己想長期跟哪類人核什麼證據。"
+  },
+  "topology": {
+    "title": "每日報表要查進哪一輪，也要查存檔能證明什麼",
+    "summary": "當次交接給品管和報表使用者。資料倉儲端查來源與截止，資料庫端留資料保存及驗證。先把報表內容與保留證據分欄。",
+    "ariaLabel": "左為報表資料由來，右為讀回紀錄，中間共用批次和交接版次。",
+    "leftZoneTitle": "資料倉儲對來源及時間窗",
+    "leftSteps": [
+      {
+        "title": "先問欄位定義和單位",
+        "detail": "用資料字典標某欄來自哪個系統或公開資料、採哪個時間以及計數範圍。空值的意思也要註明。"
+      },
+      {
+        "title": "對報表的範圍",
+        "detail": "同次報表查截止、到件時間及資料日期。來源有晚到時保留先前版及待核原因，必要時由權責人重審。"
+      },
+      {
+        "title": "交下游列明適用",
+        "detail": "對報表使用者說哪一版、可看範圍及缺件，不承諾可用有問題的數字。"
+      }
+    ],
+    "centerZoneTitle": "一份表保留資料日期和證據日期",
+    "upperBridge": {
+      "title": "報表交件",
+      "line1": "來源、時間窗、欄位定義",
+      "line2": "報表的時間條件可重查"
+    },
+    "lowerBridge": {
+      "title": "備份紀錄",
+      "line1": "版本、驗證範圍、書面確認",
+      "line2": "讀回過哪一份一看就知"
+    },
+    "rightZoneTitle": "資料庫管理核可證的紀錄",
+    "rightSteps": [
+      {
+        "title": "讀檔案或交件紀錄",
+        "detail": "查備份版本、可讀回證明、取樣範圍及核可人。團隊有紀錄可按批准使用，題中只讀匿名紙卡。"
+      },
+      {
+        "title": "把存在、已讀及驗收分開",
+        "detail": "存檔登記可以證明有一筆記錄；特定樣本讀回結果只支持該樣本，環境恢復或報表發布各有驗收。"
+      },
+      {
+        "title": "交證據與判讀界線",
+        "detail": "保留原來狀態、現有證據與待查人。正式資料交付或公告依組織角色及授權。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列比較資料倉儲和資料庫管理",
+    "summary": "先看五列的資料、證明、工具、決策責任與對口。展開 2 列查看入行和工時。",
+    "roleAColumn": "資料倉儲工程師",
+    "roleBColumn": "資料庫管理師",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合入行與工作代價",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "日常交付物",
+        "roleA": "交來源規格、資料字典、批次到件及資料品質註記。資料使用者能重查報表的適用日期與內容。",
+        "roleB": "交資料庫服務資料的維護交接、備份與讀回佐證、影響範圍及待驗收。這些是不同證據。",
+        "defaultVisible": true
+      },
+      {
+        "id": "proof",
+        "dimension": "什麼算有證據",
+        "roleA": "原始資料介接規格、更新時間、資料日期、欄位定義以及該次品質結果。資料日期和到件時間分欄。",
+        "roleB": "看哪一版存檔、是否見讀回紀錄、取樣與該次審核。單一畫面只可佐證所示狀態，不足以推全部資料恢復。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "工作工具",
+        "roleA": "通常接資料目錄、批次看板、版本台帳與報表核對工具。用欄位說明與變更紀錄交接，沒有權限的資料先保護。",
+        "roleB": "通常接原廠文件、驗收工單、紀錄檢視器及版本管理。可讀資料按角色限定；演練與各環境作業另行授權。",
+        "defaultVisible": true
+      },
+      {
+        "id": "limits",
+        "dimension": "誰准用及簽署",
+        "roleA": "可提來源或時間範圍的品質問題、擬擋下外用。最終報表發布依資料負責人及品質核定。",
+        "roleB": "可提交保存與讀回的現有證明及故障解讀，正規環境的權限、作業及恢復批准依組織授權、主管或業務權責。",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "通常交給誰",
+        "roleA": "跟上游系統、週期資料提供者、分析人員和報表負責人核時間及定義。資料字典找資料持有人和改版日期。",
+        "roleB": "跟應用工程、平台值班、資料保護對口和驗收責任人合作。報表可讀與整個服務可用，各有工作分責。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行與作品",
+        "roleA": "作品可用政府資料欄對應自訂報表，附來源、時間窗、空值和差異說明。正式聘缺再核產業、資料整合經驗與責任範圍。",
+        "roleB": "可帶匿名的證據矩陣及變更待核表，問雇主究竟要維護、規劃或擔任值班。原廠訓練或雲端證明通常為企業評估條件。",
+        "defaultVisible": false
+      },
+      {
+        "id": "pressure",
+        "dimension": "工時與工作代價",
+        "roleA": "來源晚到、口徑修改或月報截止可能要追多組回件。日報與業務決策相連時，問資料不全要不要延後，以及時數如何分攤。",
+        "roleB": "維護或備援有值班和異常回顧。確認輪值頻率、夜間醒來、跨日補休、驗收交接及額外責任津貼。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "日報第六版等待的兩份證據不同",
+    "summary": "同一張報表要交兩頁內部說明。能確定的寫在當期，缺的原件列給不同責任人。",
+    "triggerLabel": "第六版報表交接：",
+    "triggerBody": "截止 10:05，W1 於 09:55 到，W2 於 10:11 到。D4 有兩列讀回紀錄，D5 只有存檔登記。",
+    "triggerCaveat": "資料品質主管核 A、倉儲承辦依核可登錄；資料庫主管核 B、驗收文管依核可登錄。只核內部說明；報表發布、變更服務和恢復均未准。",
+    "rows": [
+      {
+        "stage": "依截止看 W1 及 W2",
+        "roleLabel": "資料倉儲工程師",
+        "tone": "roleA",
+        "verifiedFacts": "W1 於 09:55 到可列當期。",
+        "openGaps": "W2 晚六分鐘，是否補入待資料提供人回覆。",
+        "actionAndApproval": "資料品質主管核內件，倉儲承辦依核可登錄。"
+      },
+      {
+        "stage": "讀回證據與存檔分列",
+        "roleLabel": "資料庫管理師",
+        "tone": "roleB",
+        "verifiedFacts": "D4 有兩列讀回紀錄。",
+        "openGaps": "D5 只有存檔登記，請讀回紀錄人補證。",
+        "actionAndApproval": "資料庫主管核內件，驗收文管依核可登錄。"
+      },
+      {
+        "stage": "報表用途審查",
+        "roleLabel": "報表對口",
+        "tone": "roleA",
+        "verifiedFacts": "第六版準備交內部。",
+        "openGaps": "發布、變更服務及恢復均未核。",
+        "actionAndApproval": "留原版待核，對公共來源也只抄欄位。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "兩種紀錄可以各自退回",
+    "recoveryAcceptanceCriteria": "把到件截止、可證版次、影響的資料範圍及補件人列明。只證明有的資料，實際發布與運轉服務依正式核可。",
+    "defenseLayerNote": "所有代號皆匿名紙面，不建立連線、作業或公開報表。"
+  },
+  "payAndCerts": {
+    "title": "倉儲與庫管都屬較廣的資通受僱樣本",
+    "summary": "工作是在軟體、製造、電信或其它內部資訊單位會影響薪資。報表品質、服務協作與值班責任也要分開談。",
+    "salaryHeading": "資通專業合組的全體、行業與分列",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本分兩種期間。各數依序為 114 年 7 月底在職全時受僱者的平均經常性月薪（新臺幣元），及 113 年全年均在職全時受僱者的平均全年薪資所得（新臺幣萬元）。表 3 資訊及通訊專業人員（含系統分析、程式設計、資料庫及網路專業人員）平均新臺幣 75,442 元／121.3 萬元。表 12 出版影音及資通訊業總計同列平均 80,088 元／119.3 萬元，電信業分列平均 73,516 元／136.8 萬元。調查未單列資料倉儲工程師或資料庫管理師；寬組平均不能相減當作同縣市兩個職名的薪差。調查排除金門、連江、公共行政業、國防部所屬軍事機關工廠、免辦工商登記的團體福利社或消費合作社、學校實習場所、救濟機關習藝所與監獄人犯作業場所等，也不含部分工時、無酬家屬、自營作業者及未支薪雇主。\n\n倉儲工程師問固定職等、本薪、資料品質或維運責任津貼，另列報表截止後的加班與績效。資料庫管理師看本薪、固定輪值津貼、夜間召回、異常後續驗收與專業津貼是否另列。兩軌都須問停等時數與代理制度。\n\n合訂本另外公布 113 年全年均在職的全時受僱員工平均全年薪資所得，是薪資扣繳憑單上的給付總額與法定不計入薪資課稅的退撫提撥金額之和；兩項統計的期間與在職條件不同。用同縣市、職級及聘別算書面年度保底與有效工時。固定津貼、季度獎金及特別輪值分欄，比較班表外異常、月結追件、跨部門會議時間。",
+    "certs": [
+      {
+        "name": "報表品質與表格權責",
+        "officialScope": "政府開放資料指引有資料集、欄位定義、來源和更新資訊，可練可回查的資料字典。",
+        "workplaceBoundary": "這些規範面向開放資料詮釋資料。公司內部資料映射與品質須按業務口徑和用權。作品用合成資料。",
+        "verificationTips": "問誰持有資料字典、准發布人及你能否提改欄。",
+        "officialLinks": [
+          {
+            "label": "政府資料開放平臺開放資料集指引",
+            "href": "https://data.gov.tw/about/doc?chapter=11&doc=4",
+            "note": "資料集欄位定義、主要欄位說明與資料資源描述。"
+          },
+          {
+            "label": "政府資料開放平臺資料集清單",
+            "href": "https://data.gov.tw/dataset/6564",
+            "note": "查看清單的欄位備註及更新頻率，公開頁能讀。"
+          },
+          {
+            "label": "資料集詮釋資料標準規範",
+            "href": "https://file.data.gov.tw/content/%E8%B3%87%E6%96%99%E9%9B%86%E8%A9%AE%E9%87%8B%E8%B3%87%E6%96%99%E6%A8%99%E6%BA%96%E8%A6%8F%E7%AF%84_%E6%A0%B8%E5%AE%9A%E7%89%88_.pdf#page=15",
+            "note": "PDF 第 15 頁；若連線失敗，公開指引有同類欄位定義、型態與選填。"
+          }
+        ]
+      },
+      {
+        "name": "資料庫證據與雇主授權",
+        "officialScope": "PostgreSQL 官方文檔區分備份與還原用途。職務依組織授權與服務責任分工。",
+        "workplaceBoundary": "有備份記錄、樣本讀回、完成驗收和正式恢復各有證明。原廠文件作技術用語參考，無通用許可。",
+        "verificationTips": "核雇主要求軟體經驗、值班和能否審閱證據；實務案流程以權限和主管核準為準。",
+        "officialLinks": [
+          {
+            "label": "PostgreSQL 19 備份與還原概念",
+            "href": "https://www.postgresql.org/docs/19/backup.html",
+            "note": "第 25 章區分備份跟還原的用途；練習只看紙本讀回證據。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談確認新增半夜工作的條件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "截止",
+        "question": "來源晚到時我能提出延報或留待下一版嗎？"
+      },
+      {
+        "label": "讀回",
+        "question": "樣本誰審、資料交接與驗收誰負責？"
+      },
+      {
+        "label": "值班",
+        "question": "待命、實作與事後證據整理算多少時間？"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜第六版報表交接卡",
+    "summary": "挑一軌，在紙上列可用證據、待查及權責。所有資料已在下面，無須開系統。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可讀的工作資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "政府資料開放平臺開放資料集指引",
+        "href": "https://data.gov.tw/about/doc?chapter=11&doc=4",
+        "note": "資料集欄位定義、主要欄位說明與資料資源描述。"
+      },
+      {
+        "label": "PostgreSQL 19 備份與還原概念",
+        "href": "https://www.postgresql.org/docs/19/backup.html",
+        "note": "第 25 章區分備份跟還原的用途；練習只看紙本讀回證據。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "第六版報表交接卡。截止 10:05，準時來源可列當期。W1 09:55 到，W2 10:11 到，是否補入由資料提供人回覆。D4 有兩列讀回紀錄；D5 只有存檔登記，讀回紀錄人可補。A 由資料品質主管核、倉儲承辦依核可登錄。B 由資料庫主管核、驗收文管依核可登錄。只核內部說明，報表發布、變更服務和恢復未准。",
+    "taskA": {
+      "title": "A 軌｜寫報表批次註記",
+      "instruction": "算 W2 晚幾分鐘，寫可列批次及向誰追。"
+    },
+    "taskB": {
+      "title": "B 軌｜寫讀回交接",
+      "instruction": "保留兩份證據的對照及補件人。"
+    },
+    "rubricTitle": "選一軌核四條",
+    "rubricHeading": "共用完再查本軌",
+    "rubricPassRule": "核共用兩條與自己選的軌道兩條。",
+    "rubricItems": [
+      "共用：第六版只交內部說明，發布報表、變更服務、恢復未准。",
+      "共用：本軌具名主管先核，由指定承辦依核可登錄。",
+      "A軌：W1 09:55 早於截止，可列當期。",
+      "A軌：W2 晚六分鐘，由資料提供人回覆是否補入。",
+      "B軌：D4 有兩列讀回紀錄，只作兩列的證據。",
+      "B軌：D5 只有存檔登記，請讀回紀錄人補。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "第六版的 W1 九點五十五到，早於十點零五截止，可列當期。W2 十點十一才到，比十點零五截止晚六分鐘，標記是否補入由資料提供人回覆。我把到件和採用欄分開，由資料品質主管核內件，倉儲承辦照核可登錄。只交內部說明，報表發布、變更服務和恢復都還沒准。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "第六版把 D4 的兩列讀回原件附上，這只支持兩列。D5 只有存檔登記，向讀回紀錄人補書面證明。我把可查到的範圍和待補分欄，讓接手人知道哪一版不能推定可讀回。資料庫主管核內件，驗收文管照核可登錄。這版只作內部，報表發布、變更服務及恢復均未准。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週做報表字典或證據交接",
+    "summary": "政府開放資料清單、詮釋資料規範與原廠文檔免登入。自訂紙上欄位及版本，不下載真實作業資料。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "資料倉儲工程師",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀政府資料開放平臺清單欄位。離線先造「資料集名、提供機關、更新頻率」三欄，編一個月報和一個週報。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀詮釋資料 PDF 第十五頁，或政府資料開放平臺指引的欄位定義及選填。離線給自訂報表加欄位名稱、資料型態、可空欄和更新時間，讓同學覆核。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀指引主要欄位說明。為自訂週報另設週一 11:00 與週二 09:00 兩個時間窗，引入兩筆異期資料，寫使用限制和原因未知。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交報表字典及可讀的來源版本表，另做一張漏更新時間的測試例。請同學指出哪一欄需要補證及誰核。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "資料庫管理師",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀 PostgreSQL 備份章的備份和還原的目的。離線列保存登記、讀回證明、覆核人及可證範圍，做兩筆新的合成檔。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用開放資料詮釋規範第十五頁或指引的型態及選填欄，畫一份證明清單。另設附兩列、附一列及無附件三種狀態。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "照原廠章首頁的區分，替自訂版次新增異地書面證明與內部查閱簽字，分能描述紀錄及待人批准的事。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交由朋友檢查三個匿名樣本的存在、可讀、待查範圍。在作品旁解釋只讀紙本時無法證明整體恢復及報表發布。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "作品先讓人看懂一個時窗或一筆證明",
+    "summary": "面談用近期案例確認你會直接持有證明，或多只是跑既有交接。問主管如何核、如果資料不齊能否先保留。",
+    "skillsHeading": "你能交的證據",
+    "skillsOptions": [
+      {
+        "id": "map",
+        "track": "roleA",
+        "label": "能寫來源欄及時間窗",
+        "summary": "欄位用法、更新頻率、對口和可用版能查。",
+        "interviewQuestions": [
+          "可以和資料提供人修欄位定義嗎？"
+        ]
+      },
+      {
+        "id": "fresh",
+        "track": "roleA",
+        "label": "會說清楚為什麼晚到",
+        "summary": "同一版保留來源、時刻及何時能補入。",
+        "interviewQuestions": [
+          "誰決定報表延後或留待下一版？"
+        ]
+      },
+      {
+        "id": "proof",
+        "track": "roleB",
+        "label": "能分存檔和讀回證明",
+        "summary": "用紙上代號核樣本範圍及待件。",
+        "interviewQuestions": [
+          "有權查看讀回驗收簽字嗎？"
+        ]
+      },
+      {
+        "id": "work",
+        "track": "roleB",
+        "label": "能說誰有資料及核准權",
+        "summary": "角色、版本和用途分欄。",
+        "interviewQuestions": [
+          "我會主責覆核、紀錄或只傳通知？"
+        ]
+      }
+    ],
+    "conditionsHeading": "聘用先問實際時間",
+    "conditionsOptions": [
+      {
+        "id": "cycle",
+        "track": "roleA",
+        "label": "願意配合報表的週期",
+        "summary": "把月結、季報及退件當工時問。",
+        "interviewQuestions": [
+          "月底班長時可以怎麼調整？"
+        ]
+      },
+      {
+        "id": "call",
+        "track": "roleB",
+        "label": "能輪值但要算時數",
+        "summary": "問整段待命和實際出勤。",
+        "interviewQuestions": [
+          "夜間召回有哪些固定補償或調休？"
+        ]
+      },
+      {
+        "id": "accept",
+        "track": "roleB",
+        "label": "可承擔證據覆核責任",
+        "summary": "核內部審查、正式驗收與系統負責人。",
+        "interviewQuestions": [
+          "復核未通過由誰跟進並決策？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請以最近一次缺資料的交接回放，我可以讀原件、提出保留以及跟到核決嗎？"
+    ],
+    "crossTrackNote": "日報時間窗和備份驗收都需要回查，日常服務責任是否適合自己要看雇主分工。",
+    "offlinePrintHint": "在紙上框一個覆核範圍、一個未知及一個時數問題。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "找你喜歡的資料工作",
+        "description": "比較到件辨識或核讀回證明。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "看你偏好的工作方式",
+        "description": "想想報表截止、待命及輪值。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "看相鄰的資料職務",
+        "description": "對照交接物和工作責任。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "把三個核實問題留下",
+        "description": "記來源、批准人與時間窗。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "資料倉儲工程師職業檔案",
+        "href": "/zh-TW/career/jobs/data-warehousing-specialists"
+      },
+      {
+        "label": "資料庫管理師職業檔案",
+        "href": "/zh-TW/career/jobs/database-administrators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "work",
+      "question": "資料倉儲工程師與資料庫管理師都會做備份嗎？",
+      "answer": "企業可以因職位而合併，日常主責不同。倉儲以資料來源、轉換與報表品質為主，庫管維護資料庫，核備份、讀回證據與服務責任。"
+    },
+    {
+      "id": "pay",
+      "question": "兩種資料職缺薪資怎麼比？",
+      "answer": "問本薪範圍、固定津貼、月結加班、輪值和績效。定級與調薪查相關年資、報表責任、主責驗收或值班。用上次缺資料問能看原件、提保留和追核決嗎，分出只轉單或抄月報的缺。同縣市、同職級及同聘別比保底和有效工時。"
+    },
+    {
+      "id": "wage",
+      "question": "資通專業平均就是資料庫或倉儲的行情嗎？",
+      "answer": "統計是全時受僱人員的經常性薪資平均，含系統分析、程式設計、資料庫與網路等職類。產業分列仍是合組，不能拆出兩職。"
+    },
+    {
+      "id": "time",
+      "question": "晚到的 W2 會改掉已出的報表嗎？",
+      "answer": "目前只知道到件超時，先保留這一版的使用界線及待補理由。何時補入、是否對外更動由資料負責人按情況核。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能接手報表驗收或備份讀回嗎？",
+      "answer": "可協助整理公開欄位、比較已授權的文字資料或提醒缺欄。生產資料、核可、實際驗證及服務可用仍要用原證由權責人確認。"
+    },
+    {
+      "id": "save",
+      "question": "這筆記錄寫已存，可以說已還原？",
+      "answer": "存檔證明存在紀錄，讀回證明其允許的資料範圍，服務恢復另有驗收和批准。缺原件就記待查。"
+    },
+    {
+      "id": "career",
+      "question": "想往資料職轉職，哪個作品比較容易起步？",
+      "answer": "用官方公開欄位寫資料字典和時間窗，或另做合成讀回證明表。加入一筆未知與指定權責，讓對方能重跑紙面邏輯。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "a",
+      "title": "A 軌職務與試做原證",
+      "links": [
+        {
+          "label": "政府資料開放平臺開放資料集指引",
+          "href": "https://data.gov.tw/about/doc?chapter=11&doc=4",
+          "note": "資料集欄位定義、主要欄位說明與資料資源描述。"
+        },
+        {
+          "label": "政府資料開放平臺資料集清單",
+          "href": "https://data.gov.tw/dataset/6564",
+          "note": "查看清單的欄位備註及更新頻率，公開頁能讀。"
+        },
+        {
+          "label": "資料集詮釋資料標準規範",
+          "href": "https://file.data.gov.tw/content/%E8%B3%87%E6%96%99%E9%9B%86%E8%A9%AE%E9%87%8B%E8%B3%87%E6%96%99%E6%A8%99%E6%BA%96%E8%A6%8F%E7%AF%84_%E6%A0%B8%E5%AE%9A%E7%89%88_.pdf#page=15",
+          "note": "PDF 第 15 頁；若連線失敗，公開指引有同類欄位定義、型態與選填。"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "title": "B 軌職務與試做原證",
+      "links": [
+        {
+          "label": "PostgreSQL 19 備份與還原概念",
+          "href": "https://www.postgresql.org/docs/19/backup.html",
+          "note": "第 25 章區分備份跟還原的用途；練習只看紙本讀回證據。"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "職類與行業薪資",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查合訂本",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "表 3 PDF 31、表 12 PDF 118–119，合組全時受僱平均。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,689 @@
+{
+  "pairId": "information-security-analysts-vs-web-administrators",
+  "locale": "zh-TW",
+  "title": "資安分析師 vs 網站維運管理員：首頁正常，申辦頁卻用不了，兩邊各查什麼？",
+  "shortTitle": "資安分析師 vs 網站維運管理員",
+  "description": "比較臺灣資安分析師、網站維運管理員。用告警留證、網站系統排查、服務復原與紙面驗收，看清工作分工、資格和計薪。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "報名頁開得起來，附件卻還是舊版。網站維運要確認是內容發布問題，還是系統或快取的狀態影響使用；資安分析師另查告警有沒有對應的業務影響。",
+    "roleA": {
+      "badgeTitle": "資安分析師",
+      "riasecLabel": "何倫 CIR",
+      "aliases": "資安事件分析工程師、SOC 監控。",
+      "keywords": "SIEM、告警整理、事件時間軸、班別交接"
+    },
+    "roleB": {
+      "badgeTitle": "網站維運管理員",
+      "riasecLabel": "何倫 CIE",
+      "aliases": "網站系統維護、網站管理、Web 維運。",
+      "keywords": "網站伺服器、CDN、服務監控、備份還原、發布驗收"
+    },
+    "interviewBoundaryTitle": "從面試問出你實際要交哪份成果",
+    "interviewBoundaryQuestions": [
+      "如果公告更新和資安警示同時出現，分析師要留哪些資料由下一班查證？",
+      "誰負責伺服器和正式環境；異常後要交什麼驗收證據？內容審稿及發布權限又由誰負責？"
+    ],
+    "riasecBoundaryNote": "何倫碼取本站六個興趣維度的前三項，拿來對照喜歡做的活動。技能、聘用資格及實際表現要另外驗證。"
+  },
+  "topology": {
+    "title": "以公告版次和服務時段對齊雙方",
+    "summary": "網站維運對照環境、服務狀態與發布版次，留下異常和驗收紀錄。資安側用同一服務名稱核警示可證明的範圍。",
+    "ariaLabel": "資安分析師與網站維運管理員的雙軌工作及交接",
+    "leftZoneTitle": "資安分析師",
+    "leftSteps": [
+      {
+        "title": "取得可讀摘要",
+        "detail": "從 SIEM 或事件單確認警示時間、類別、來源與對應服務。"
+      },
+      {
+        "title": "區分觀察和待查",
+        "detail": "查有無已確認發布與其適用時段，其他服務訊號依可查資料另列。"
+      },
+      {
+        "title": "交事件接手人",
+        "detail": "告警持續或資料缺件時，寫清下一步由哪個角色複核。"
+      }
+    ],
+    "centerZoneTitle": "同一發布識別",
+    "upperBridge": {
+      "title": "交出可查事實",
+      "line1": "事件時段與服務名稱",
+      "line2": "必要時請內容或維運窗口確認現象"
+    },
+    "lowerBridge": {
+      "title": "交換服務與變更紀錄",
+      "line1": "寫環境、版次、可用範圍",
+      "line2": "各自留待查訊號及窗口"
+    },
+    "rightZoneTitle": "網站維運管理員",
+    "rightSteps": [
+      {
+        "title": "辨環境與狀態",
+        "detail": "比對監控及變更紀錄，標記受影響的環境、路徑與版次。"
+      },
+      {
+        "title": "看復原與驗收",
+        "detail": "用維護或測試資料留存修正前後狀態，再核正式申辦路徑及裝置檢查。"
+      },
+      {
+        "title": "交可接手紀錄",
+        "detail": "列修復驗收、尚缺證據與復原條件，由權責人核准正式作業。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "選的是交付物、責任與工作日常",
+    "summary": "同一服務的資安和網站營運各有檢核點。頭五列先看最能直接影響求職決定的差別。",
+    "roleAColumn": "資安分析師",
+    "roleBColumn": "網站維運管理員",
+    "expandButtonLabel": "展開其餘 3 列",
+    "collapseButtonLabel": "收合延伸比較",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "主要交付",
+        "roleA": "用告警事件卡交代訊號、服務受影響狀態與旁證。日誌時段或來源不齊時，指定一個接手者繼續查，保留未知。",
+        "roleB": "以系統問題紀錄、服務狀態與修復驗收交代哪個環境異常、使用者哪一步受影響，以及哪一版已確認恢復。若兼內容管理，另留 CMS 版次與核稿紀錄。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "一線工具與材料",
+        "roleA": "在 SOC 內讀 SIEM 事件全覽、時間軸、資產清冊及系統維護單。標記事件時同時保留來源，比只轉貼告警摘要更容易被同行複核。",
+        "roleB": "值勤會讀伺服器或 CDN 監控、日誌與變更單，拿測試環境的紀錄同正式環境驗收對照。CMS 預覽則供頁面、附件與替代文字複核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "雇主與業務週期",
+        "roleA": "企業或資安委外中心焦點是事件監控、交接與服務成果。警示規模跟委託範圍或服務時段有關，稽核與業務改版是另一段工作。",
+        "roleB": "電商、出版及政府網站委外都有技術維護需求。政府網站共構有把平臺維護集中、讓業務單位負責內容的案例。服務改版、憑證更新或尖峰流量可能讓驗收和支援集中。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "環境與退場成本",
+        "roleA": "盯事件看板、夜間交班、在缺少旁證時仍要完整寫下已知。如果資訊不足就想立刻把事件歸類，這份工作須等可查回覆，也要能反覆修訂。",
+        "roleB": "重大改版或服務不穩時要配合維護時段、等權責人核准，並回覆使用者可確認的結果。先問清是否輪值及備援人力；職缺兼內容時還得催審及處理期限。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "審稿、通報及發布權",
+        "roleA": "從工具看到的警示資料依授權讀取並分享必要資訊；判定通報及變更的人由適用法規、契約和公司流程指定。",
+        "roleB": "維運人員依權限做系統排查、提交變更與驗收證據；正式發布或復原由指定人核准執行。業務單位核內容，網站標章另有適用範圍。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "學歷、作品與轉行",
+        "roleA": "找能清楚說明日誌時序、網路與權限基本知識的練法。從資訊客服、網站或系統維護入行，選一個早期發現資料和後續佐證不同的例子寫成紙面交班。",
+        "roleB": "用合成服務做一張環境與異常對照表，練狀態判讀、變更、備份還原紀錄和驗收。做過內容或客服的人，可從使用者路徑及問題描述轉入。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "下一步能累積什麼",
+        "roleA": "若一開始處理警示分流，爭取跟著資深同仁複核事件品質與跨服務影響。想寫安全控制的驗收或設計，再考慮資安工程方向。",
+        "roleB": "深化服務可用性、容量、備份還原與跨團隊變更管理。兼任內容時，另累積無障礙驗收及業務審稿協作。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "容易誤會的成效",
+        "roleA": "警示持續多久取決於觀測窗口，直接把警示量當風險或能力分數會失真。檢查報表能否回到時間、來源及狀態。",
+        "roleB": "首頁可載入只說明首頁的狀態。驗收要能讓另一人重查修正前後的環境、時間與版本，並確認申辦步驟和附件能正常使用；仍未驗證的裝置或路徑另列。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "公告更新遇到服務警示，怎麼接手",
+    "summary": "情境模擬。線上申辦站的業務承辦確認了新附件，桌機畫面還是舊版，另有一筆監控警示。這回只做發布與畫面的第一輪查核。",
+    "triggerLabel": "申請資訊切換時：",
+    "triggerBody": "新版附件與現有頁面畫面分兩份送來。在主管授權下，網站維運先核民眾閱讀路徑，資安值班另核收件時間與事件單。示範只處理提供的截圖、版次和佐證。",
+    "triggerCaveat": "場景角色為模擬分工。實際機關需核網站管理、內容審閱與資訊安全主管安排，檔案由擁有授權者處理。",
+    "rows": [
+      {
+        "stage": "保留警示狀態",
+        "roleLabel": "資安分析師",
+        "tone": "roleA",
+        "verifiedFacts": "資安工作臺有服務警示及時間。",
+        "openGaps": "尚無證據連結舊版畫面與服務警示，警示究竟涵蓋哪段時間也待查。",
+        "actionAndApproval": "分析師交事件卡，值班帶班人決定是否升級，請系統持有人補來源。"
+      },
+      {
+        "stage": "核發布內容",
+        "roleLabel": "網站維運管理員",
+        "tone": "roleB",
+        "verifiedFacts": "有業務確認的新版附件，舊畫面只代表某時點讀到的版本。",
+        "openGaps": "目前誰看到哪版、手機觸及哪一份附件與替代文字是否有意義。",
+        "actionAndApproval": "網站管理員做驗收底稿，請業務確認內容版本；發布主管核定，授權發布者執行。"
+      },
+      {
+        "stage": "重查服務影響",
+        "roleLabel": "資安分析師",
+        "tone": "roleA",
+        "verifiedFacts": "網站側能給出實際驗收畫面的時間與申辦入口。",
+        "openGaps": "請服務持有人補警示涵蓋時段的申辦失敗件數，依時段和申辦步驟彙整。現有畫面無法證明失敗範圍。",
+        "actionAndApproval": "分析師把版次差異和手機畫面缺件送網站主管，另將無個資的影響摘要交值班帶班人複核。"
+      },
+      {
+        "stage": "驗收並留回復基準",
+        "roleLabel": "網站維運管理員",
+        "tone": "roleB",
+        "verifiedFacts": "業務定稿和實際申辦入口可以對上時才有證據支持新版本可讀。",
+        "openGaps": "補手機及適用的無障礙檢核；若疑及系統，另請維運窗口補環境狀態和修復後驗收。",
+        "actionAndApproval": "網站管理員依批准範圍驗收；需回復舊版時由發布主管依內部安排核准，授權發布者處理。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "兩份紀錄都能重查，才完成交接",
+    "recoveryAcceptanceCriteria": "網站側留業務定稿、關鍵申辦路徑和必要的無障礙佐證，涉及系統異常則附復原後驗收。資安側留警示來源與影響查證結果；仍待補的範圍和接手人寫進事件卡。",
+    "defenseLayerNote": "事件查核使用有限的資訊，網站驗收也只記必要畫面。可共享的是發布紀錄與服務狀態，來自使用者的申請或身分資料按其權限保護。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資與入行門檻",
+    "summary": "找網站職缺先辨別內容型與技術型，才知道薪資參考能用到哪裡。",
+    "salaryHeading": "全體合併職類和資訊服務業切面，無法精算兩職差額",
+    "salaryBody": "勞動部 114 年職類別薪資調查詳細表 3，資訊及通訊專業人員平均經常性月薪為新臺幣 75,442 元，資訊管理及維護技術員 47,234 元。表 12 資訊服務業的同兩組為 104,790 元與 51,552 元。四筆都是 114 年 7 月全時受僱員工平均。網站職若主要維護伺服器與服務、交系統測試和復原紀錄，可拿後一職群當寬組參照。iCAP 的職能基準可核實工作內容，實際的調查歸類仍按職責而定；以 CMS 上稿或編輯為主的工作另找相應職群。\n\n資安值班職的本薪之外，可拆固定班津、依實際值勤的加班與績效；網站維運職依工作若有活動日值勤、改版支援或按期交付獎金，也要各列。不論由機關直接進用、網站公司承攬或電商自己營運，應確認誰是實際雇主，以及折算後哪部分是個人薪資。維護合約服務費不能整筆算入個人報酬。\n\n將同城同級兩份錄取條件年化：用書面保證月份乘本薪及每個固定給付，保十四個月可能只適用本薪，其餘按實際條件列。再留一欄記假日發布、夜間待命、跨點、遠距或通勤。即使數字相近，能說明獨立驗收或事件判讀如何定級的職缺，更好評估下一段工作內容。",
+    "certs": [
+      {
+        "name": "iPAS 資訊安全工程師初級／中級",
+        "officialScope": "115 年簡章列初級、中級鑑定；第 2.1 節是建議對象，可直接報考中級。",
+        "workplaceBoundary": "資安職可以用來補基礎證明；網站維運的內容管理或發布權限由雇主給予。",
+        "verificationTips": "先用一則職缺核對證照是否列必要、加分或沒有要求。",
+        "officialLinks": [
+          {
+            "label": "iPAS 資訊安全工程師 115 年鑑定簡章",
+            "href": "https://www.ipas.org.tw/api/proxy/uploads/certification/ISE/115%E5%B9%B4%E5%BA%A6%E8%B3%87%E8%A8%8A%E5%AE%89%E5%85%A8%E5%B7%A5%E7%A8%8B%E5%B8%AB%E8%83%BD%E5%8A%9B%E9%91%91%E5%AE%9A%E7%B0%A1%E7%AB%A0%28%E5%88%9D%E3%80%81%E4%B8%AD%E7%B4%9A%29_1150129_20260129102918.pdf#page=7",
+            "note": "115 年 1 月 29 日版，PDF 第 7 頁第 2.1 節是初級／中級的建議對象，可直接報考中級；第 2.2 節另列名額與報名程序。"
+          }
+        ]
+      },
+      {
+        "name": "資安專業證照或職能訓練證書",
+        "officialScope": "受資通安全管理法納管的機關，按責任等級、配置人員與相關證照規定。",
+        "workplaceBoundary": "只有涉及法定人力配置時才依等級及認可清單判別；一般網站職的技能和雇主偏好另看。",
+        "verificationTips": "釐清要報列的身份、維持效期和證照名稱，再談應徵有無資格。",
+        "officialLinks": [
+          {
+            "label": "資通安全管理法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030297",
+            "note": "受規範主體、機關維護計畫、責任等級、事件通報應變，不由個別職稱推定通報權限。"
+          },
+          {
+            "label": "資通安全責任等級分級辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030304",
+            "note": "115 年 1 月 7 日修正，等級附表與系統防護基準，依對象查義務。"
+          },
+          {
+            "label": "資安署資安專職人力及證照問答",
+            "href": "https://moda.gov.tw/ACS/laws/faq/03/636",
+            "note": "依現行分級辦法解釋專職核心工作、適當證照或職能訓練證書與維持效期。"
+          },
+          {
+            "label": "資安署證照清單",
+            "href": "https://ipfs.moda.gov.tw/ACS/laws/certificates/676.html",
+            "note": "認可清單適用對象限納管機關；核個別類目、版本與效期。"
+          }
+        ]
+      },
+      {
+        "name": "網站無障礙認證標章",
+        "officialScope": "第 52 條之 2 規定，各級政府及其附屬機關（構）、學校建置的網站須通過第一優先等級以上檢測並取得標章。新版規範自 115 年 11 月 30 日生效。",
+        "workplaceBoundary": "標章核的是受檢網站。政府標案依契約分工；一般私部門職缺所需的無障礙實務知識與聘用條件由雇主另訂。",
+        "verificationTips": "先查網站的建置主體與適用版本，再問職缺負責準備、驗收或改善哪一段，有無契約規定。",
+        "officialLinks": [
+          {
+            "label": "身心障礙者權益保障法第 52 條之 2",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050046#52-2",
+            "note": "各級政府及其附屬機關（構）、學校建置的網站，須通過第一優先等級以上檢測並取得標章。受託團隊另查契約分工。"
+          },
+          {
+            "label": "行政院公報：網站無障礙規範修正",
+            "href": "https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg032097%2Fch05%2Ftype2%2Fgov87%2Fnum11%2FEg.htm&metaid=165919",
+            "note": "115 年 5 月 29 日發布，自 115 年 11 月 30 日生效。"
+          },
+          {
+            "label": "政府網站無障礙標章檢測",
+            "href": "https://moda.gov.tw/digital-affairs/digital-service/operations/228",
+            "note": "網站標章制度與法源背景。日期與現行檢測版本回當期公告。"
+          },
+          {
+            "label": "政府網站無障礙規範 115 年實施公告",
+            "href": "https://accessibility.moda.gov.tw/News/Detail/5608?Category=43",
+            "note": "修正版認證標章檢測自 115 年 11 月 30 日實施，引導至最新函頒文件。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "核對聘書上會生效的條件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "本薪及保證發放",
+        "question": "保證月份是否只乘本薪？專案或活動檔期給付列在哪一欄？"
+      },
+      {
+        "label": "成長與工作界線",
+        "question": "職務可接觸發布驗收或事件佐證，還是只負責轉單、更新公告？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週各做一套網站或資安的作品",
+    "summary": "兩軌各用四份公開材料練不同輸出。把原始文件名稱、版次、日期和待核欄留下，內容均使用模擬頁面及合成紀錄。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "資安營運：留可複核的記錄",
+        "badge": "資安分析師",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交一頁核心網站服務清冊。用資安署維護計畫範本，在紙上寫兩種網站功能、服務擁有角色和影響範圍，附欄位出處。拿不到 PDF 時以功能、服務窗口、影響範圍三欄起草。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交一份告警時間軸。照 Microsoft Sentinel 官方事件檢視的用途，自造三筆時序資料，列出時區、來源、可證實事項和待查項；用紙筆畫表就能完成。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交稽核證明對照表。用資安署稽核辦法和參考附件作欄位依據，手寫兩件可分享證據和一件須縮減內容的示例。驗收者可說明省略資訊後還能判斷什麼。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交一頁紙面交接。讀資安院臺北資安事件分析工程師徵才第 2 項，從自作案例分出已證實觀察與待查事項，再寫兩個待補資料、各自窗口及一個複核條件。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "網站維運：交一份可重做的驗收材料",
+        "badge": "網站維運管理員",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交一頁服務狀態表。對照 iCAP 職能基準的系統測試紀錄，為合成網站列出兩種環境、申辦步驟、合成的可用訊號及一個待補來源。只讀原件，自製紀錄。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交內容驗收單。讀 WordPress 編輯器預覽說明，把桌機和手機是否能看到同一附件、正式稿版次以及業務審閱分開列，每項寫一個可觀察條件。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交一頁無障礙檢核筆記。用數位發展部 115 年修正版查一項非文字內容的文字替代要求，選自作活動海報寫兩種替代文字，說明哪個能讓沒看到圖的人完成任務。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交一張紙面復原驗收單。參照 iCAP 職能基準及 Cloudflare 快取說明，比對合成的新舊畫面和服務狀態，列正式環境驗收、回復條件和確認人，圈兩個尚未驗證的狀態。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "先比工作品質的要求，再比值勤與協調成本",
+    "summary": "各從技能與條件挑能驗證的一欄。不必因為會管理 CMS 就假設願意假日發布，或因為能讀日誌就一定想長期值班。",
+    "skillsHeading": "我想練的工作技能",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "label": "讀懂來源和已知事實",
+        "summary": "把警示、業務回報和維護時間窗分開寫。每個句子能追溯到一段來源。",
+        "interviewQuestions": [
+          "是否能看去識別的事件單與交班範例？"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "skill-1",
+        "label": "驗收一個網站任務",
+        "summary": "先選一項使用者要完成的事，核對頁面、附檔、可讀性和最新版本。",
+        "interviewQuestions": [
+          "哪一種任務上線前要完成手機或無障礙驗收？"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "skill-2",
+        "label": "寫成別人可照做的驗收紙",
+        "summary": "用可觀察的結果取代「正常」，把畫面證據和確認角色寫清楚。",
+        "interviewQuestions": [
+          "前臺驗收未通過時誰來判定重查範圍？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我願意接受的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "condition-0",
+        "label": "能接受值班或待命",
+        "summary": "資訊班有可能跨日。把原定班表、補休和臨時請人接班分開核。",
+        "interviewQuestions": [
+          "資安事件未結束時跨班怎麼交？"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "condition-1",
+        "label": "能接受活動與公告時點",
+        "summary": "有活動的網站在固定時程前等審稿和附件，也可能遇到突發修改。",
+        "interviewQuestions": [
+          "發布權和內容決策在誰手上，假日活動如何分工？"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "condition-2",
+        "label": "能接受反覆複核",
+        "summary": "不齊備的證據要請別人補，確認可以明確提缺件而不被要求先結案。",
+        "interviewQuestions": [
+          "哪一類案子需要兩組一起確認？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "如果公告更新和資安警示同時出現，分析師要留哪些資料由下一班查證？",
+      "誰負責伺服器和正式環境；異常後要交什麼驗收證據？內容審稿及發布權限又由誰負責？"
+    ],
+    "crossTrackNote": "同一份作品可以展示表達能力，工作日程和授權要依兩個方向分別確認。",
+    "offlinePrintHint": "沒有測驗結果也能使用。抄下最想驗證的一項技能和一項條件，面試後各記一筆具體證據。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：同一申辦頁出現兩種版本",
+    "summary": "任選一軌做五分鐘，交一張版次與待辦卡。從下方紙面條件作答，官方文件連結只供核欄位。全程不打開實際申辦頁或後臺。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開參考文件：",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "政府網站營運交流平臺指引",
+        "href": "https://www.webguide.nat.gov.tw/guidelines",
+        "note": "管理原則、參考指引與對公眾服務網站的適用範圍。"
+      },
+      {
+        "label": "資安署資通安全維護計畫範本",
+        "href": "https://www-api.moda.gov.tw/File/Get/acs/zh-tw/UgMyEVhZ1zgCZ9a",
+        "note": "115 年 10 月 7 日版，參、柒、捌、玖：核心資通系統清冊、復原時限、防護及控制措施。參考機關使用，並非所有企業的統一授權。"
+      }
+    ],
+    "factSummaryHeading": "桌面題面：",
+    "factSummary": "官方文件用途摘要：政府網站指引把服務易用性、內容維護和安全管理納入不同檢核。資安署維護計畫範本區分系統功能及資料佐證。\n\n情境模擬：入口叫「活動二」，截圖取自週二 10:20。公開畫面附件標甲版，業務已審的文件是乙版，只有一份桌機截圖，沒有手機畫面。資安告警單記 10:18 一筆服務警示，未確認哪些人受影響。網站主管核發布驗收，由授權發布人依決定處理；驗收同仁補手機畫面。服務持有人補影響證據，值班帶班人複核事件。",
+    "taskA": {
+      "title": "A 軌｜交監控待查卡",
+      "instruction": "寫活動二和兩個時間，將甲、乙版差異與手機畫面缺件交網站主管。另寫警示已見、影響待查，指名補件與複核人，並寫一個可用資料回答的問題。"
+    },
+    "taskB": {
+      "title": "B 軌｜交網站驗收卡",
+      "instruction": "寫活動二與兩個時間，保存甲、乙版和來源，列手機畫面缺件、驗收交付與發布權責。警示未確認影響，轉交帶班人追蹤。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，只核共用兩項及本軌兩項。四項都到位就算完成。",
+    "rubricItems": [
+      "共用：同時記活動二、10:20 畫面和 10:18 警示，並區分甲乙版來源。",
+      "共用：寫另一軌的接手角色與待查事項。A 軌將版次差異及手機畫面缺件交網站主管；B 軌將警示影響交值班帶班人。",
+      "A軌：警示有紀錄、影響未知。請服務持有人補警示涵蓋時段按時間與步驟彙整的申辦失敗件數。",
+      "A軌：服務持有人補證，值班帶班人複核。",
+      "B軌：公開畫面是甲版、乙版業務已審，手機畫面尚缺。",
+      "B軌：驗收同仁補手機畫面，網站主管核驗收，授權發布人處理。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "週二活動二，10:20 公開甲版，業務已審乙版；版次差異及手機畫面缺件交網站主管。10:18 有警示，影響待查。請服務持有人補警示涵蓋時段的申辦失敗件數，按時段、步驟彙整且不含個資，交值班帶班人複核。待查：哪一步有申辦失敗？",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "活動二，10:20 公開畫面甲版，業務審的是乙版。請驗收同仁補手機畫面，網站主管核發布驗收，授權發布人依決定處理。10:18 有一筆警示，影響還沒確認，交值班帶班人另追。兩個時間各記在各自證據欄。手機畫面尚未取得，因此這張驗收卡仍列待補。"
+  },
+  "tools": {
+    "title": "用一個工具接著驗證",
+    "summary": "依照目前手上的選項與問題，挑能完成下一步的工具。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "探索活動",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "先找自己想多做的活動",
+        "description": "方向還沒定時，先看自己喜歡的工作活動，再和資安分析師與網站維運管理員的交付物對照。",
+        "purposeHint": "還在找方向。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "想清楚自己在意的工作條件",
+        "description": "用題目整理工作活動、工作方式和工作條件，挑一項偏好回對照表確認。",
+        "purposeHint": "已看到有興趣的工作。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "再比兩個職業",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "把新看到的兩個職業放在一起看",
+        "description": "手上已有兩個不同方向時，到對比工具重新選兩個職業。",
+        "purposeHint": "已有兩個候選。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "帶去面試",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "記下面試時要驗證的事",
+        "description": "把一份想看的交付物和一個工作條件寫成具體問題，面試後補上對方提供的證據。",
+        "purposeHint": "已有下一個查證動作。",
+        "ctaLabel": "開啟職業興趣工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩份職業檔案",
+    "profileLinks": [
+      {
+        "label": "資安分析師職業檔案",
+        "href": "/zh-TW/career/jobs/information-security-analysts"
+      },
+      {
+        "label": "網站維運管理員職業檔案",
+        "href": "/zh-TW/career/jobs/web-administrators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "一份職缺同時寫資安分析與網站維運，怎麼看重心？",
+      "answer": "資安側交警示研判、事件通知與待查證據；技術維運側交系統問題紀錄、服務可用性、修復及變更驗收。若兼 CMS 內容，先問人力、服務時間和權限如何分配。"
+    },
+    {
+      "id": "salary",
+      "question": "網站管理員與 SOC 職的聘書要先看哪幾欄？",
+      "answer": "先拆固定月給、夜班給付、改版支援費或績效，核書面保證及計算基數。看工作能否碰到事件研判或發布驗收的核心、哪個技能或證照有明列定級作用。只有複製貼上、轉接訊息的職缺，確認會否逐步接手驗收或附具可查證明。同城同級以保證年額、浮動估算及含通勤的投入時間並列。"
+    },
+    {
+      "id": "automation",
+      "question": "2026 年 CMS 和資安工具能自動認定網站服務正常嗎？",
+      "answer": "可以減少整理，但驗收仍看完整路徑。WordPress 預覽可呈現不同裝置視圖，Sentinel 的事件摘要可組合相關警示。預覽看不到全部公開路徑或實際使用狀態；警示摘要也不會補齊業務回報，判斷仍需人翻看適用證據。"
+    },
+    {
+      "id": "a11y",
+      "question": "做政府網站維運是否要有無障礙個人證照？",
+      "answer": "第 52 條之 2 規範各級政府及其附屬機關（構）、學校建置的網站，依法須通過第一優先等級以上檢測並取得網站標章。承包案的人員條件另查契約，私部門職缺的訓練或實務要求依雇主。"
+    },
+    {
+      "id": "transfer",
+      "question": "我只會編網站內容，可以往資安分析走嗎？",
+      "answer": "編輯手上的發布紀錄可以練事件時間軸，再補網路、權限與日誌概念。往網站技術維運則準備環境對照、服務狀態、備份還原與修復驗收。用不同交件呈現各自的能力。"
+    },
+    {
+      "id": "ownership",
+      "question": "網站內容更新出現錯誤，誰可以重發？",
+      "answer": "內容版本由業務權責人確認，由有權限的發布者依流程更正。資安分析師可記錄其時間與影響，正式通報或事件結案依預案指定角色。面試可問你在三個位置中的哪一個。"
+    },
+    {
+      "id": "scope",
+      "question": "想做網站維運，但不喜歡長時間接客服，怎麼選？",
+      "answer": "先篩服務窗口職與技術維運職，有些團隊拆內容、客服、監控和發布責任。請職缺方說明活動上線日和意外回報的接手順序，確認你要直接受理多少問題、是否有人共同值班。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "全體薪資與資訊服務行業表",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查統計結果",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/",
+          "note": "115 年 5 月 29 日發布。方法段與附表註：114 年 7 月平均經常性薪資，113 年全年薪資所得另列；樣本為工業及服務業事業單位全時受僱員工。"
+        },
+        {
+          "label": "勞動部詳細報告表 3：全體按職類分",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=31",
+          "note": "PDF 第 31 頁，資訊及通訊專業人員 75,442 元。114 年 7 月平均經常性月薪。"
+        },
+        {
+          "label": "勞動部詳細表 3｜PDF 第 33 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=33",
+          "note": "PDF 第 33 頁，資訊管理及維護技術員 47,234 元。114 年 7 月平均經常性月薪。"
+        },
+        {
+          "label": "勞動部詳細表 12｜資訊及通訊專業人員",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=122",
+          "note": "PDF 第 122 頁，資訊服務業的資訊及通訊專業人員為 104,790 元。114 年 7 月平均經常性月薪。"
+        },
+        {
+          "label": "勞動部詳細表 12｜PDF 第 123 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=123",
+          "note": "資訊管理及維護技術員在資訊服務業為 51,552 元。114 年 7 月全時受僱員工平均經常性月薪。"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "title": "資安告警、維護與資格",
+      "links": [
+        {
+          "label": "資通安全管理法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030297",
+          "note": "受規範主體、機關維護計畫、責任等級、事件通報應變，不由個別職稱推定通報權限。"
+        },
+        {
+          "label": "資通安全責任等級分級辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030304",
+          "note": "115 年 1 月 7 日修正，等級附表與系統防護基準，依對象查義務。"
+        },
+        {
+          "label": "資安署資安專職人力及證照問答",
+          "href": "https://moda.gov.tw/ACS/laws/faq/03/636",
+          "note": "依現行分級辦法解釋專職核心工作、適當證照或職能訓練證書與維持效期。"
+        },
+        {
+          "label": "資安署資通安全維護計畫範本",
+          "href": "https://www-api.moda.gov.tw/File/Get/acs/zh-tw/UgMyEVhZ1zgCZ9a",
+          "note": "115 年 10 月 7 日版，參、柒、捌、玖：核心資通系統清冊、復原時限、防護及控制措施。參考機關使用，並非所有企業的統一授權。"
+        },
+        {
+          "label": "iPAS 資訊安全工程師 115 年鑑定簡章",
+          "href": "https://www.ipas.org.tw/api/proxy/uploads/certification/ISE/115%E5%B9%B4%E5%BA%A6%E8%B3%87%E8%A8%8A%E5%AE%89%E5%85%A8%E5%B7%A5%E7%A8%8B%E5%B8%AB%E8%83%BD%E5%8A%9B%E9%91%91%E5%AE%9A%E7%B0%A1%E7%AB%A0%28%E5%88%9D%E3%80%81%E4%B8%AD%E7%B4%9A%29_1150129_20260129102918.pdf#page=7",
+          "note": "115 年 1 月 29 日版，PDF 第 7 頁第 2.1 節是初級／中級的建議對象，可直接報考中級；第 2.2 節另列名額與報名程序。"
+        },
+        {
+          "label": "資安院臺北資安事件分析工程師徵才啟事",
+          "href": "https://download.nics.nat.gov.tw/api/v4/file-service/UploadFile/attachfilenew/1121227_%E8%B3%87%E5%AE%89%E9%99%A2%E5%BE%B5%E6%89%8D%E5%85%AC%E5%91%8A_%E9%80%9A%E5%A0%B1%E6%87%89%E8%AE%8A%E4%B8%AD%E5%BF%83-%E4%BA%8B%E4%BB%B6%E5%8D%94%E8%AA%BF%E7%B5%84-%E8%B3%87%E5%AE%89%E4%BA%8B%E4%BB%B6%E5%88%86%E6%9E%90%E5%B7%A5%E7%A8%8B%E5%B8%AB%28%E5%8F%B0%E5%8C%97%29.pdf#page=1",
+          "note": "第 1 頁工作內容第 2 點為協助企業分析事件及提供調查方向。工作時間列 08:30–17:30 彈性上下班；此徵才只用來定位工作內容。"
+        },
+        {
+          "label": "資安署維護計畫參考附件",
+          "href": "https://www-api.moda.gov.tw/File/Get/acs/zh-tw/R9Idrgg70aoMoMs",
+          "note": "115 年 6 月 1 日版，附表 1、4、6、7：分工、稽核紀錄、改善及追蹤。紙面作品取表單用途，機關應以其適用版本為準。"
+        },
+        {
+          "label": "資通安全維護計畫實施情形稽核辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030306",
+          "note": "稽核協力、文件證明、提出及追蹤改善報告。支持佐證與責任分流。"
+        },
+        {
+          "label": "資安署證照清單",
+          "href": "https://ipfs.moda.gov.tw/ACS/laws/certificates/676.html",
+          "note": "認可清單適用對象限納管機關；核個別類目、版本與效期。"
+        },
+        {
+          "label": "Microsoft Learn：Microsoft Sentinel 事件調查",
+          "href": "https://learn.microsoft.com/zh-tw/azure/sentinel/investigate-incidents",
+          "note": "讀取事件時間軸、關聯提示與來源摘要。功能與授權依環境。"
+        }
+      ]
+    },
+    {
+      "id": "website",
+      "title": "網站維運、預覽及檢測",
+      "links": [
+        {
+          "label": "數位發展部政府網站服務管理規範",
+          "href": "https://web.moda.gov.tw/digital-affairs/digital-service/guide/380",
+          "note": "網站生命週期、內容維護、易用性與相關法規。"
+        },
+        {
+          "label": "行政院公報：網站無障礙規範修正",
+          "href": "https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg032097%2Fch05%2Ftype2%2Fgov87%2Fnum11%2FEg.htm&metaid=165919",
+          "note": "115 年 5 月 29 日發布，自 115 年 11 月 30 日生效。"
+        },
+        {
+          "label": "政府網站營運交流平臺指引",
+          "href": "https://www.webguide.nat.gov.tw/guidelines",
+          "note": "管理原則、參考指引與對公眾服務網站的適用範圍。"
+        },
+        {
+          "label": "政府網站無障礙標章檢測",
+          "href": "https://moda.gov.tw/digital-affairs/digital-service/operations/228",
+          "note": "網站標章制度與法源背景。日期與現行檢測版本回當期公告。"
+        },
+        {
+          "label": "WordPress 官方說明：編輯器預覽",
+          "href": "https://wordpress.org/documentation/article/how-to-use-the-preview-function/",
+          "note": "預覽不同裝置視圖與草稿頁；不代表公開服務同步。"
+        },
+        {
+          "label": "Cloudflare 臺灣：快取的作用",
+          "href": "https://www.cloudflare.com/zh-tw/learning/cdn/what-is-caching/",
+          "note": "代理存放副本的概念與快取新舊差異；無操作步驟。"
+        },
+        {
+          "label": "政府網站無障礙規範 115 年實施公告",
+          "href": "https://accessibility.moda.gov.tw/News/Detail/5608?Category=43",
+          "note": "修正版認證標章檢測自 115 年 11 月 30 日實施，引導至最新函頒文件。"
+        },
+        {
+          "label": "農村水保署電子報：政府網站共構與維運實例",
+          "href": "https://tech.ardswc.gov.tw/EPaper/Home/EPaper?PaperID=f5f823e8-f064-4995-8412-9e1c49664393",
+          "note": "115 年公開實務經驗，花蓮縣網站共構之內容權責、網站維運及資訊安全分工；個案。"
+        },
+        {
+          "label": "身心障礙者權益保障法第 52 條之 2",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050046#52-2",
+          "note": "各級政府及其附屬機關（構）、學校建置的網站，須通過第一優先等級以上檢測並取得標章。受託團隊另查契約分工。"
+        },
+        {
+          "label": "勞動部 iCAP 網站管理維護人員職能基準",
+          "href": "https://icap.wda.gov.tw/File/datum/105032001v4.pdf#page=1",
+          "note": "IIS3513-001v4，2025 年 12 月 15 日更新。PDF 第 1–2 頁載伺服器維護和系統文件，第 3–4 頁 T2 列問題與測試紀錄，第 6–7 頁 T4.2、T5 列效能、備份還原和異常修正驗收。"
+        }
+      ]
+    }
+  ]
+}

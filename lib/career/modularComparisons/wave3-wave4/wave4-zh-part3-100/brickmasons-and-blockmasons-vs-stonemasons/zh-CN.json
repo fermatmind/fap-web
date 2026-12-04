@@ -1,0 +1,547 @@
+{
+  "pairId": "brickmasons-and-blockmasons-vs-stonemasons",
+  "locale": "zh-CN",
+  "title": "砖与砌块砌筑工 vs 石匠：砖墙与料石门边错了一道缝，谁核墙线谁核石件",
+  "shortTitle": "砖与砌块砌筑工 vs 石匠",
+  "description": "在中国大陆比较砖与砌块砌筑工和石匠的组砌、用材、自检、验收与工作条件，附公开砌体验收表纸面试做。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "门洞已经砌好，等着装料石门边。搬来的那排石件尺寸对得上洞口，最上面一道缝却和砖墙差了一截。\n\n砖与砌块砌筑工沿墙轴线做砖皮、灰缝与洞口，交砌体和自检记录。石匠可接毛石、料石的成段砌筑、修补或按图处理石件，交石材、组砌和接缝证据。两班要对同一基准，图纸变更与正式验收走项目相应职责。",
+    "roleA": {
+      "badgeTitle": "砖与砌块砌筑工",
+      "riasecLabel": "霍兰德 RCI",
+      "aliases": "房建砌筑班、砖砌或砌块班可按实际材料和墙段核",
+      "keywords": "皮数杆、灰缝、洞口、自检与留洞"
+    },
+    "roleB": {
+      "badgeTitle": "石匠",
+      "riasecLabel": "霍兰德 RCA",
+      "aliases": "砌石班、料石工与石作修缮是近邻；成品石材铺贴另核",
+      "keywords": "毛石、料石、咬合、轴线、标高"
+    },
+    "interviewBoundaryTitle": "各拿一张图和一页自检，问出工种分界",
+    "interviewBoundaryQuestions": [
+      "第一天做砖墙还是填充砌块？洞口和墙线谁复测，遇到有差异时哪个班组提交复核？",
+      "工作要修旧石墙、砌毛石还是做料石节点？你负责选材、修整和试排到哪一步，谁做正式验收？"
+    ],
+    "riasecBoundaryNote": "霍兰德前三项可用来探索喜欢的工作活动。岗位适任、技能、资格和授权各由相应材料确认。"
+  },
+  "topology": {
+    "title": "同一门洞要有共同坐标和两份不同的检查",
+    "summary": "开口既有墙体的位置，也有石件及缝位。现有图标高一致只是起点，砌体班和石作班分别记录本工序，再把交界的实测与设计意图交给技术和验收角色。",
+    "ariaLabel": "同一门洞要有共同坐标和两份不同的检查",
+    "leftZoneTitle": "砖与砌块",
+    "leftSteps": [
+      {
+        "title": "找墙线和皮数",
+        "detail": "从受控图读墙轴、洞口与基准标高，用皮数杆和现场自检记录对应墙段。"
+      },
+      {
+        "title": "核材料和开口",
+        "detail": "分别记录砖或砌块与砂浆的凭证、开口、灰缝和表面偏差。专用砌块按该项目实际材料核。"
+      },
+      {
+        "title": "交砌体检查",
+        "detail": "交墙号、砖皮和实测出处。接口没共同定值时，保留已核记录，提交疑点。"
+      }
+    ],
+    "centerZoneTitle": "门边同一基准",
+    "upperBridge": {
+      "title": "砖墙一侧",
+      "line1": "轴线、砖皮和洞口",
+      "line2": "基准及检查结果"
+    },
+    "lowerBridge": {
+      "title": "石作一侧",
+      "line1": "石件排布和接缝",
+      "line2": "石材证明及待验点"
+    },
+    "rightZoneTitle": "毛石与料石",
+    "rightSteps": [
+      {
+        "title": "辨石件与位置",
+        "detail": "毛石组砌和料石按尺寸成墙的要求不同；认材料编号、部位和是否有风化或破损。"
+      },
+      {
+        "title": "核咬合与缝",
+        "detail": "按图核料石基准、接缝与整体排布，涉及石作接口时两边找统一的参照点。"
+      },
+      {
+        "title": "交段落和材料",
+        "detail": "交完成区段、拟核点及凭证给质量人员。改变石件或已确认的界面，需先获相应批准。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "砌成一段砖墙，与砌成一段石墙每天交什么",
+    "summary": "住宅和公共建筑的砖砌或填充墙、毛料石砌筑及维修修缮可分别遇到。先确认是形成砌体，还是后来在面层贴石，材料和评验项目会改变第一份交件。",
+    "roleAColumn": "砖与砌块砌筑工",
+    "roleBColumn": "石匠",
+    "expandButtonLabel": "展开其余3项对照",
+    "collapseButtonLabel": "收起其余3项对照",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "独立交付",
+        "roleA": "交受控图上的砖或砌块墙段，记录轴线、砖皮和洞口。把预留、作业面和需要下一班确认的部位写在同一区段，下一道工序才找得到。",
+        "roleB": "交按材料和部位识别的石砌体、料石件及不同位置接缝。材料强度证明、砂浆和组砌资料归到墙段，修补会另外写原构件和已处理范围。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "一线工具",
+        "roleA": "用经项目确认的轴线图、皮数杆、线坠、靠尺、卷尺和记录表，配合灰缝、洞口与逐皮标识。检查用量具、墙位和版次先对，再比读数。",
+        "roleB": "用石件排版图、编号样、线绳、量尺和适合石件修整的工装。工作是毛石墙或料石时，要能从编号和石件辨出处，检查标高与接缝。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "真实环境与劝退代价",
+        "roleA": "搬砖砌块、反复弯腰和高低交界都吃体力；场地、运输、搁料和停等会改变同一班的实际进度。对腰背不适合的人先了解机械搬运与班组分工。",
+        "roleB": "石件重量、纹理与形状不同，试排、翻看、打磨与吊运协调会占时间。作业粉尘、噪声与天气看是否室外和工序，问防护、机具及搬运由谁负责。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "雇主与任务去向",
+        "roleA": "房建总包项目和砌筑劳务是入口；岗位可能接砖墙、砌块填充墙或修补。进项目先核墙段、计量、交付保护和水电预留谁管。",
+        "roleB": "石作施工、建筑修缮和园建项目里可发现石砌体、台基和边界。文化遗产或特殊结构修缮另核项目资质和实际方案，不能按工种名承接。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "批准与签审",
+        "roleA": "班组按已批准图完成自检与报验；现场不能自己移动墙体轴线、改洞口或掩盖记录。技术负责人按项目渠道处理变更，专业验收有规定的角色。",
+        "roleB": "石匠能标示料石顺序、缝对齐问题及改排建议。正式换图、替材与验收由相应责任人处理，装饰面的样板确认也不能替代结构记录。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-6",
+        "dimension": "学历及入行",
+        "roleA": "从识图、识材料和跟班读墙段记录进入，技能等级可证明受评项目。北京适用工程施工现场的砌筑工还须通过相应职业培训考核并取得培训合格证，独立作业安排和施工特种作业资格分别核。",
+        "roleB": "从辨毛石和料石、读外形、核标高与留接缝记录入手。修缮岗看带教工法和保护要求；技能熟练不等同施工负责人或石材替代签审。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "转岗后要补什么",
+        "roleA": "转料石先学按件找材料和同一排缝如何核依据。若现岗位长期只拌料递料，争取跟一个墙段做完整自检和移交，积累能看懂的交付。",
+        "roleB": "想转砖和砌块方向，补标准单元、砖皮与机电预留。若一直只运石，核能否依法进入专业带教，参与按图组砌和交接，而不从体力劳动误判技能增长。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "砖墙和石门边用两个标高，先在哪边留待核",
+    "summary": "演练里两班各自出数。设定为料石砌筑接口，借砖砌体和石砌体公开表区分记录；与装饰贴面不同。",
+    "triggerLabel": "纸面交接：",
+    "triggerBody": "大厅甲区 D2。现行图上第六皮砖的缝与石门边上缘缝同线。砖班已记洞口宽度符合图，石班试排图显示上缘高12毫米。两张记录没有共同标高复测单，料石上缘以图线为参照。",
+    "triggerCaveat": "项目技术负责人批准新界面，获授权班组按受控图复核并更新记录；施工质量人员留检查记录，正式验收由对应职责方承担。",
+    "rows": [
+      {
+        "stage": "砖砌交洞口资料",
+        "roleLabel": "砖与砌块砌筑工",
+        "tone": "roleA",
+        "verifiedFacts": "D2洞口宽度有记录，砖皮号和旧图在手。",
+        "openGaps": "共同标高仍没有复测，宽度通过不能代替缝高。",
+        "actionAndApproval": "保留原洞口资料和第六皮记录，报项目技术负责人，不自移墙位。"
+      },
+      {
+        "stage": "石匠交缝位差",
+        "roleLabel": "石匠",
+        "tone": "roleB",
+        "verifiedFacts": "试排显示上缘高12毫米，缝尚未合上。",
+        "openGaps": "差值不等于正式变更，要核同一标高以及石件排布。",
+        "actionAndApproval": "保留试排与石件号，获批并收到受控图后由授权石班更新。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "用哪份材料确认交界可以继续",
+    "recoveryAcceptanceCriteria": "在同一标高复测单中能找到两份原记录与新图。获授权施工班组回填，项目质量角色确认工序记录。尚未批准时标差异待核。",
+    "defenseLayerNote": "自检证明了哪一项，就只给哪一项状态。宽度、基准和验收是三项。"
+  },
+  "payAndCerts": {
+    "title": "砌砖与砌石谁的计价能落到账",
+    "summary": "报价可以来自班组、专业承包或直接用工。比较月薪与按量时，弄清哪段工作算完成、等料和返工如何结。",
+    "salaryHeading": "把两份书面待遇换成同一口径",
+    "salaryBody": "国家统计局表2列2025年全国城镇非私营单位建筑业税前年平均工资92,036元。两岗若同属这个范围，只共用一条人民币元/年行业代理，没有两套岗位数据，不能相减。劳务用工与零散项目按实际合同、行业和统计范围另看。\n\n砌筑计价可按固定、出勤、工程量或节点；石作还可能将试排、规格变更、运输和专门修整单列。谁签量、检查返工怎么算、缺材料时是否计等候，要按书面条件单列。\n\n将保证税前月薪乘书面保证发薪月数，加另外列明的合同保证项。日计或量计先换同一工作周期和可保证出勤，奖金、差旅、租住、粉尘装备与等项目的损失另列，再比同城同级。",
+    "certs": [
+      {
+        "name": "砌筑工国家职业技能标准",
+        "officialScope": "2023版砌筑工代码6-29-01-01，含相关砌筑工种与五个技能等级。",
+        "workplaceBoundary": "北京导则适用于本市房屋建筑和市政基础设施工程施工现场。砌筑工作为一般技术工人须通过相应职业培训考核，取得职业培训合格证。国家技能等级、实际建筑施工特种作业所需的操作资格证以及项目验收签审权限分别核。石砌工作可在砌筑技能评价范围内，具体按项目岗位确认。",
+        "verificationTips": "按材料、墙段与评价级别确认自己拟练的工作，再查当地技能等级实施机构。",
+        "officialLinks": [
+          {
+            "label": "人社部 · 砌筑工国家职业标准",
+            "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/zyyjnpj/202304/W020230414729511788159.pdf#page=5",
+            "note": "2023版物理第5页，职业定义、范围及五级至一级。"
+          },
+          {
+            "label": "北京住建委 · 建筑施工技能工人配备导则",
+            "href": "https://zjw.beijing.gov.cn/bjjs/xxgk/zcwj2024/qtzcwj/xxyx13/436470979/index.shtml",
+            "note": "§1.0.2北京市房建及市政基础设施工程施工现场，§3.0.3和§4.0.1砌筑工职业培训合格证；建筑施工特种作业另按§5.0.1。"
+          }
+        ]
+      },
+      {
+        "name": "施工自检与正式验收",
+        "officialScope": "建筑与市政工程质量控制通用规范为强制工程标准；浙江验收用表分别列砖砌、石砌体的检查与验收职责。",
+        "workplaceBoundary": "自检、监理或建设对应的验收和重新确认变更各有职权。浙江用表仅作为相应地区与项目原件。",
+        "verificationTips": "问合同图纸版本、拟做结构和班组自检与专业验收分别在哪一张表。",
+        "officialLinks": [
+          {
+            "label": "住建部 · GB 55032—2022 发布公告",
+            "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2024/art_17339_767714.html",
+            "note": "2023-03-01实施，全文强制；公告列明废止旧标准的有关强制性条文。"
+          },
+          {
+            "label": "浙江住建 · 砖砌体检验批表",
+            "href": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/ce650cb7f5db41ceadf49a8f43375c35.pdf#page=27",
+            "note": "DB33/T 1216—2020，表5.4.1，检验批部位、施工检查、验收依据等字段。"
+          },
+          {
+            "label": "浙江住建 · 石砌体检验批表",
+            "href": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/ce650cb7f5db41ceadf49a8f43375c35.pdf#page=35",
+            "note": "DB33/T 1216—2020 物理第35页表7.4.1，石材、砂浆、灰缝、轴线及标高。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把工作职责写成两句面试反问",
+    "interviewChecklistQuestions": [
+      {
+        "label": "砖与砌块砌筑工",
+        "question": "第一天做砖墙还是填充砌块？洞口和墙线谁复测，遇到有差异时哪个班组提交复核？"
+      },
+      {
+        "label": "石匠",
+        "question": "工作要修旧石墙、砌毛石还是做料石节点？你负责选材、修整和试排到哪一步，谁做正式验收？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "愿意反复核墙线，还是愿意逐件试排",
+    "summary": "同一种工作都要看材料和现场。拿两张验收表先练找佐证，再看自己更能接受哪类体力和项目等待。",
+    "skillsHeading": "技能准备",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "认同一个墙段",
+        "summary": "能用轴线、墙号、洞口和砖皮对应现场描述。",
+        "interviewQuestions": [
+          "新人第一次自检哪段墙，谁留存量测和图纸？"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "辨石材和其编号",
+        "summary": "看得出需核材料证明、规格和石件位置。",
+        "interviewQuestions": [
+          "哪几类毛石、料石或修缮部件会交给带教？"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "分检查项",
+        "summary": "知道组砌、标高、宽度和材料检查各需一条记录。",
+        "interviewQuestions": [
+          "一项不合时用哪个批准渠道，谁最后更新？"
+        ]
+      }
+    ],
+    "conditionsHeading": "工作条件",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "能接受材料重量",
+        "summary": "搬砖或翻石会影响体力；先查助搬设备和职责。",
+        "interviewQuestions": [
+          "哪类作业需要机械和另有资格的人员？"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "可接受临时停工",
+        "summary": "下雨、缺料或者上一班未交会换节奏。",
+        "interviewQuestions": [
+          "窝工怎么记录，带班如何联系替代安排？"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "能适应现场卫生条件",
+        "summary": "查粉尘、噪声、防护、交通和水电保障。",
+        "interviewQuestions": [
+          "试用期间工具、防护和耗材由谁提供？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "实际半年工作会固定一种材料，还是会在砌体、饰面、修缮之间调？"
+    ],
+    "crossTrackNote": "能识图是两岗的共同起点，墙段的材料与验收责任会决定后续练什么。",
+    "offlinePrintHint": "纸面按墙线、材料、实测和谁批准排成四栏。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟写一张门洞接口卡",
+    "summary": "五分钟任选一轨。只交一张纸面卡，判断各自可以确认哪一项，暂不提出施工做法。",
+    "publicLinksHeading": "可对照的公开原件：",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "可离线重做的题面：",
+    "factSummary": "浙江两张砌体验收表分列部位、验收依据、检查记录和结果；砖砌体记录按相应墙段，石砌体另列石材、砂浆、灰缝、轴线和标高。\n\n演练 D2门洞。图上第六皮砖缝与料石上缘同线。砖班洞口宽合图；石班试排上缘较图高12毫米。两单缺共同标高复测，原石件记录和图版仍在。项目技术负责人批界面变化，获授权班组据受控图更新。当前未批。",
+    "publicLinks": [
+      {
+        "label": "浙江住建 · 砖砌体检验批表",
+        "href": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/ce650cb7f5db41ceadf49a8f43375c35.pdf#page=27",
+        "note": "DB33/T 1216—2020，表5.4.1，检验批部位、施工检查、验收依据等字段。"
+      },
+      {
+        "label": "浙江住建 · 石砌体检验批表",
+        "href": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/ce650cb7f5db41ceadf49a8f43375c35.pdf#page=35",
+        "note": "DB33/T 1216—2020 物理第35页表7.4.1，石材、砂浆、灰缝、轴线及标高。"
+      }
+    ],
+    "taskA": {
+      "title": "A轨交砖砌体记录",
+      "instruction": "写门洞、已核项目和不能给出的结论，将基准问题交有权人。"
+    },
+    "taskB": {
+      "title": "B轨交料石试排差异",
+      "instruction": "写试排差异、基准缺项和拟批准路径，保留石件及旧图。"
+    },
+    "rubricTitle": "按所选轨道自检",
+    "rubricPassRule": "每轨检查四项，两条共用项加上所选轨的两条专属项。",
+    "rubricItems": [
+      "共用：D2洞口宽合图，料石试排上缘高12毫米。",
+      "共用：缺共同标高复测，未批改动。",
+      "A轨：保留砖墙第六皮、原洞口记录与图。",
+      "A轨：核共用基准并交项目技术负责人，不移动墙位。",
+      "B轨：记料石试排差值、石件与旧图，留缝位待核。",
+      "B轨：由技术负责人批，获授权石班按受控图更新。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "D2洞口宽合图，料石试排上缘高12毫米。两侧没有共同标高复测，变更还未批。留砖墙第六皮、原洞口读数和受控图，不移动墙位。我将两边基准问题提交项目技术负责人，等共用标高复核与正式批复回到原记录，洞口宽和接口结果分别登记。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "D2洞口宽合图，试排料石上缘高12毫米。共同标高还没复测，变更未批。保留对应石件、原试排差值和旧图，接缝留待核；把两份数据交项目技术负责人核界面。批准后仅由获授权石班按受控图更新，试排记录留原时点和状态。同时留墙轴线与石件号供下一班复核。",
+    "collapseAnswersInitially": true
+  },
+  "tools": {
+    "title": "选一个眼下需要的入口",
+    "summary": "拿到工种名称先问材料和第一张交件，再选一个探索动作。",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "探索兴趣",
+        "meta": "60题",
+        "tone": "roleB",
+        "title": "霍兰德职业兴趣测试",
+        "description": "看对器材、图纸检查、手作和施工协作的兴趣。",
+        "purposeHint": "还在找愿意接触的工作活动时使用。",
+        "ctaLabel": "测职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-assessment",
+        "badge": "核工作条件",
+        "meta": "94题",
+        "tone": "accent",
+        "title": "职业测试",
+        "description": "核对对搬运、粉尘、室外出勤和临时等料的接受度。",
+        "purposeHint": "对实际工作方式仍有疑问时使用。",
+        "ctaLabel": "打开职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare-careers",
+        "badge": "比较职业",
+        "meta": "简中",
+        "tone": "neutral",
+        "title": "把候选岗位并排比较",
+        "description": "并排看砌筑、石作修缮与装饰铺贴等候选。",
+        "purposeHint": "已有相邻职业候选时使用。",
+        "ctaLabel": "打开双岗对比",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "exploration-worksheet",
+        "badge": "记录行动",
+        "meta": "简中",
+        "tone": "roleA",
+        "title": "留下一次访谈准备",
+        "description": "记录你愿意追的材料证据和一条班组面试反问。",
+        "purposeHint": "已有岗位说明或纸面练习时使用。",
+        "ctaLabel": "打开探索工作表",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "继续读单岗职业档案",
+    "profileLinks": [
+      {
+        "label": "砖与砌块砌筑工职业档案",
+        "href": "/zh/career/jobs/brickmasons-and-blockmasons"
+      },
+      {
+        "label": "石匠职业档案",
+        "href": "/zh/career/jobs/stonemasons"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "石匠就是铺石板的师傅吗？",
+      "answer": "要看交件是石砌体还是基层上的面层。石匠可核毛石或料石组砌及修缮，铺板更关注基层、排版和饰面。招聘兼岗时要求说清第一份自检记录。"
+    },
+    {
+      "id": "faq-2",
+      "question": "砌筑工技能等级在两个方向都能用吗？",
+      "answer": "先看当地的评价工种和企业认可范围。中国职业标准含不同砌筑工种，固定对比按交付物区分；技能证与现场操作、项目签审分别确认。"
+    },
+    {
+      "id": "faq-3",
+      "question": "从石作修缮转砖墙，新人先补哪份记录？",
+      "answer": "先找一段墙的轴线、开口与机电留洞。选择可由师傅复核的纸面识图与量测记录，把砖皮的位置及待对齐基准说明白。"
+    },
+    {
+      "id": "faq-4",
+      "question": "一张洞口宽度合格表能让石匠就做了吗？",
+      "answer": "还要核共同基准、受控图、材料与接口班组。宽度合格只是一个检查项，试排发现缝线有差异时走项目复核。"
+    },
+    {
+      "id": "faq-5",
+      "question": "两份同城同级 Offer 怎么比较？",
+      "answer": "列固定、计量或工日、驻场和奖罚，对齐保证月数及工时。同城同级向雇主核砖砌独立完成和报验如何进档，石匠核石件试排及修缮职责如何进级和奖金。砖工若只递料，问能否接墙段；石匠若只搬运，问能否跟排石和验收。把等待、返工、差旅写进书面清单。"
+    },
+    {
+      "id": "faq-6",
+      "question": "2026年AI能代替砌筑或石作吗？",
+      "answer": "数字图纸可叠合线位，规则工具可提示缺哪些检查记录。石件实际状况、实测接缝与批准仍靠有权人员；工具不会检查真实砂浆和砌体。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "exercise",
+      "title": "试做原件",
+      "links": [
+        {
+          "label": "浙江住建 · 砖砌体检验批表",
+          "href": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/ce650cb7f5db41ceadf49a8f43375c35.pdf#page=27",
+          "note": "DB33/T 1216—2020，表5.4.1，检验批部位、施工检查、验收依据等字段。"
+        },
+        {
+          "label": "浙江住建 · 石砌体检验批表",
+          "href": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/ce650cb7f5db41ceadf49a8f43375c35.pdf#page=35",
+          "note": "DB33/T 1216—2020 物理第35页表7.4.1，石材、砂浆、灰缝、轴线及标高。"
+        }
+      ]
+    },
+    {
+      "id": "work-and-rules",
+      "title": "工作任务、资格及工资口径",
+      "links": [
+        {
+          "label": "人社部 · 砌筑工国家职业标准",
+          "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/zyyjnpj/202304/W020230414729511788159.pdf#page=5",
+          "note": "2023版物理第5页，职业定义、范围及五级至一级。"
+        },
+        {
+          "label": "住建部 · GB 55032—2022 发布公告",
+          "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2024/art_17339_767714.html",
+          "note": "2023-03-01实施，全文强制；公告列明废止旧标准的有关强制性条文。"
+        },
+        {
+          "label": "北京住建委 · 建筑施工技能工人配备导则",
+          "href": "https://zjw.beijing.gov.cn/bjjs/xxgk/zcwj2024/qtzcwj/xxyx13/436470979/index.shtml",
+          "note": "§1.0.2北京市房建及市政基础设施工程施工现场，§3.0.3和§4.0.1砌筑工职业培训合格证；建筑施工特种作业另按§5.0.1。"
+        },
+        {
+          "label": "浙江住建 · 砖砌体检验批表",
+          "href": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/ce650cb7f5db41ceadf49a8f43375c35.pdf#page=27",
+          "note": "DB33/T 1216—2020，表5.4.1，检验批部位、施工检查、验收依据等字段。"
+        },
+        {
+          "label": "浙江住建 · 石砌体检验批表",
+          "href": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/ce650cb7f5db41ceadf49a8f43375c35.pdf#page=35",
+          "note": "DB33/T 1216—2020 物理第35页表7.4.1，石材、砂浆、灰缝、轴线及标高。"
+        },
+        {
+          "label": "O*NET · 砖与砌块砌筑工",
+          "href": "https://www.onetonline.org/link/summary/47-2021.00#Tasks",
+          "note": "固定职业工作任务参照；大陆聘用与岗位权限另核。"
+        },
+        {
+          "label": "O*NET · 石匠",
+          "href": "https://www.onetonline.org/link/summary/47-2022.00#Tasks",
+          "note": "固定职业工作任务参照；大陆聘用与岗位权限另核。"
+        },
+        {
+          "label": "国家统计局 · 2025年城镇单位工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表2，全国城镇非私营单位分行业税前年平均工资。"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "纸面作品",
+    "title": "四周作品：为一份墙体抽检档案补齐记录",
+    "summary": "只用浙江公开砌体验收表、国家职业标准与自编图。每条证据可回查，没有实地施工。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "砖与砌块线",
+        "badge": "A轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "用浙江砖砌体表和人社定义，画两个不同用途的自编墙段，每段列材料、预留与三项可核记录。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "给两段墙配自编材料证明与班组日记，做两张检查记录。一条资料不足时加缺项和接手人。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "用第二周纸面记录做一张逐部位差异表；为一个部位配可查的模拟回复，另一个保留未确认。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "交墙段、来源和回执索引。同伴能从每个检查项追材料、时点、墙号，记录仍待补处。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "石匠线",
+        "badge": "B轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "用浙江石砌体验收表，画一张毛石和一张料石小样图。每图列两条材料证据、三个需复核字段。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "按第一周小样给四件料石设编号，做材料与图纸追溯表。模拟一条石件缺据和一条轴线差异。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "把两种差异送模拟质量复核，写一份有来源和一份仍待核的回复。保留最初的材料、缝和位置记录。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "汇成质量包。同伴任选两个编号追回材料与区段，若状态被更新须说出依据及审批。"
+          }
+        ]
+      }
+    ]
+  }
+}

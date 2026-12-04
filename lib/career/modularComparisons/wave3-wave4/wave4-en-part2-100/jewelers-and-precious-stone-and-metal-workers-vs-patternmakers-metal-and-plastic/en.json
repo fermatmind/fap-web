@@ -1,0 +1,676 @@
+{
+  "pairId": "jewelers-and-precious-stone-and-metal-workers-vs-patternmakers-metal-and-plastic",
+  "locale": "en",
+  "title": "Jewelers vs. Patternmakers: Repairing Jewelry or Building Foundry Tooling",
+  "shortTitle": "Jewelers vs. Patternmakers",
+  "description": "Compare U.S. jewelry work and metal and plastic patternmaking by work, wages, training and working conditions. Try a real document on paper.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A customer brings in a ring with a loose setting. A jeweler records the condition and requested repair, then works within the approved scope. A foundry needs a casting to fit an assembly: a metal and plastic patternmaker makes or repairs the tooling used to form that casting. Their customers, documents and decisions differ. Choose jewelry if you want to finish or restore a piece someone wears. Choose patternmaking if you want to build the tooling and dimensional records behind manufactured parts.",
+    "roleA": {
+      "badgeTitle": "Jeweler",
+      "riasecLabel": "Holland RAC",
+      "aliases": "Bench jeweler, goldsmith, stone setter",
+      "keywords": "Repair order, settings, fabrication, finish"
+    },
+    "roleB": {
+      "badgeTitle": "Metal and plastic patternmaker",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Metal patternmaker, mold maker, pattern repair person",
+      "keywords": "Foundry pattern, core box, match plate, dimensional check"
+    },
+    "interviewBoundaryTitle": "What would I actually deliver?",
+    "interviewBoundaryQuestions": [
+      "Would I document the condition and repair a customer’s piece, set stones, or mainly polish parts made by someone else?",
+      "Would I make or revise a pattern or core box, and who checks the drawing and accepts the tooling?"
+    ],
+    "riasecBoundaryNote": "The Holland labels rank FermatMind’s interest dimensions. Its independent occupation codes are RAC and RCA respectively. They describe interests, not skill, qualification or a guaranteed fit. Try the activities and check the working conditions separately."
+  },
+  "topology": {
+    "title": "From an object to an approved handoff",
+    "summary": "These are parallel examples, not a claim that every jewelry repair needs a foundry patternmaker. In an imagined cast-metal project, a jewelry team specifies a piece while a tooling team makes a pattern for a casting. The designated reviewers and actual contract decide the handoff.",
+    "ariaLabel": "Jewelry and tooling work have separate input, production and review steps.",
+    "leftZoneTitle": "Jewelry work",
+    "leftSteps": [
+      {
+        "title": "Document",
+        "detail": "Record the piece, condition and requested work."
+      },
+      {
+        "title": "Make or repair",
+        "detail": "Follow the authorized job scope and bench instructions."
+      },
+      {
+        "title": "Inspect and hand over",
+        "detail": "Record the completed work for the assigned reviewer."
+      }
+    ],
+    "centerZoneTitle": "A cast metal component",
+    "upperBridge": {
+      "title": "Inputs",
+      "line1": "Approved design or order",
+      "line2": "Specified dimensions"
+    },
+    "lowerBridge": {
+      "title": "Feedback",
+      "line1": "Observed discrepancy",
+      "line2": "Disposition and revised record"
+    },
+    "rightZoneTitle": "Foundry tooling",
+    "rightSteps": [
+      {
+        "title": "Read the drawing",
+        "detail": "Identify features, material and revision."
+      },
+      {
+        "title": "Make the tooling",
+        "detail": "Lay out, machine and fit components under shop procedures."
+      },
+      {
+        "title": "Check and hand over",
+        "detail": "Record dimensions and submit unresolved differences."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the actual work",
+    "summary": "The same interest in making can lead to a customer’s finished object or to production tooling. Compare the output, setting and review authority before choosing a title.",
+    "roleAColumn": "Jeweler",
+    "roleBColumn": "Metal and plastic patternmaker",
+    "expandButtonLabel": "Show 3 more dimensions",
+    "collapseButtonLabel": "Hide extra dimensions",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Deliverable and customer",
+        "roleA": "A bench jeweler can repair a customer’s ring, fabricate a setting or finish a piece from a design. The repair order records condition and requested work.",
+        "roleB": "A patternmaker produces or repairs the pattern, core box or match plate used to make a mold. The deliverable is tooling for repeated or project-specific casting, not the finished customer jewelry.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Where the work goes",
+        "roleA": "Retail repair, independent studios and jewelry manufacturing give the work different customers. A repair job adds a customer’s existing property and condition to the task; production work can center on a specified finish and repeatable dimensions.",
+        "roleB": "Foundry tooling and model shops connect pattern work to molds, castings and downstream machining. An opening in a mold shop can cover a wider mix of processes, so confirm whether foundry patterns are actually part of the job.",
+        "defaultVisible": true
+      },
+      {
+        "id": "decisions",
+        "dimension": "Decisions and review",
+        "roleA": "The jeweler records observed condition, separates requested work from work the customer declined, and identifies uncertain stone or metal information. The shop determines who may quote, obtain authorization and inspect the result.",
+        "roleB": "The patternmaker reads dimensions, features and revision from the supplied drawing, plans and checks the work, and records a mismatch. The shop determines who may revise tooling or accept it. A measured pattern allowance is evidence about a casting and pattern; it is not itself a drawing tolerance or permission to release.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Work environment and the tradeoffs",
+        "roleA": "Small parts and close visual work require sustained attention and careful handling. Bench work may be seated for long periods; customer repairs add interruptions, descriptions of pre-existing damage and potentially difficult conversations about scope and price.",
+        "roleB": "Tooling shops and foundries involve industrial equipment and handling larger objects in some assignments. Noise, dust, standing, lifting and shift arrangements depend on the workplace.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "A loupe or magnifier, measuring tools, files and a repair envelope serve different purposes: observing, sizing, shaping and recording. Heating, polishing and chemical processes require training, suitable controls and the employer’s authorization.",
+        "roleB": "A drawing, caliper or other measuring instrument, pattern, core box and match plate connect a dimension on paper to tooling. Metal or plastic components may be laid out, machined, fitted or assembled. Use the actual shop’s machine guarding, dust controls and training; a paper exercise does not qualify anyone to operate equipment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and training",
+        "roleA": "BLS describes high school preparation and training on the job; a jewelry school is one possible route, not a universal prerequisite. Compare net tuition after grants, practice time, access to supervision and whether the first role includes repair or setting rather than only repetitive polishing.",
+        "roleB": "A registered apprenticeship can combine paid work, a mentor and classroom instruction if an employer selects and hires you. California lists a 48-month patternmaker program as one example; it does not establish the length or entry requirements of every opening. Verify paid hours, wage progression and who records credited training.",
+        "defaultVisible": false
+      },
+      {
+        "id": "scope",
+        "dimension": "Credentials and business scope",
+        "roleA": "A JA bench credential assesses skills through a written and practical process; it is not a universal license to repair jewelry. A business that qualifies as a California secondhand dealer has a separate local licensing and reporting path. A jeweler who does not run that kind of business should not assume this condition applies.",
+        "roleB": "A training certificate or completed apprenticeship can document preparation. It is not automatically an engineering seal or the authority to approve a customer’s drawing. Texas registration for a crafted precious metals dealer concerns a defined kind of business; neither that registration nor California secondhand licensing is a blanket individual patternmaker credential.",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "Deadlines, errors and changes",
+        "roleA": "A repair backlog or special-order deadline can change priorities. A bench worker records changes and seeks direction when scope changes.",
+        "roleB": "A production schedule can put pressure on a tooling change or repair. A pattern record needs the feature, measurement, drawing revision and an owner for an unresolved difference so the next person can tell which issue was checked.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When a cast component does not match its record",
+    "summary": "In this simulated project, a jewelry manufacturer orders a cast component using a pattern shop’s tooling. Customer repair does not necessarily involve a patternmaker.",
+    "triggerLabel": "The discrepancy: ",
+    "triggerBody": "The component measurement differs from the order record, and the drawing tolerance and current revision are missing from the packet. Neither person has authority in this scenario to decide that the component is acceptable.",
+    "triggerCaveat": "The assigned jewelry lead and quality lead below are hypothetical roles. Their employers and contract establish the real approval path.",
+    "rows": [
+      {
+        "stage": "Describe the item",
+        "roleLabel": "Jeweler and jewelry lead",
+        "tone": "roleA",
+        "verifiedFacts": "The component, its identifying mark and the measurement in the packet.",
+        "openGaps": "Current drawing revision, tolerance and any customer-approved change.",
+        "actionAndApproval": "The jeweler records the measurement and sends it to the jewelry lead. The lead obtains the current order and decides whether to seek a documented disposition; the jeweler does not assume approval."
+      },
+      {
+        "stage": "Trace the tooling",
+        "roleLabel": "Patternmaker and quality lead",
+        "tone": "roleB",
+        "verifiedFacts": "The pattern identifier, recorded dimension and inspection method.",
+        "openGaps": "Whether the recorded tooling revision matches the order and whether the measurement is acceptable.",
+        "actionAndApproval": "The patternmaker preserves the measurement and sends the record to the quality lead. The lead obtains the drawing and determines the authorized review path."
+      },
+      {
+        "stage": "Close the record",
+        "roleLabel": "Assigned leads",
+        "tone": "roleB",
+        "verifiedFacts": "The matched drawing, record and written disposition when available.",
+        "openGaps": "Any separate customer approval or further inspection required by the contract.",
+        "actionAndApproval": "The assigned reviewer documents the decision; the person authorized by the shop distributes the revised record. Unresolved customer approval remains open."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A usable closeout record",
+    "recoveryAcceptanceCriteria": "Identify the component and tooling, current drawing and revision, measurement and units, the reviewer’s written disposition, and who received it. Keep any separate customer approval open until obtained. Only the authorized shop role can release work.",
+    "defenseLayerNote": "This exercise is paperwork only. Real machining, hot work, casting, polishing and chemical handling require site training, controls and authorization. OSHA’s silica guidance addresses exposure where the standard applies; it does not establish an individual’s actual exposure."
+  },
+  "payAndCerts": {
+    "title": "U.S. wages, training and credentials",
+    "summary": "Use the national employee distributions as a starting point, then compare the specific paid hours, work and training in two written offers.",
+    "salaryHeading": "National wage distributions and an offer’s components",
+    "salaryBody": "The national distributions overlap: the jeweler 90th-percentile threshold, $87,540, exceeds the patternmaker 90th-percentile threshold, $82,590, even though the patternmaker median is higher. In May 2025 BLS OEWS annual estimates, the 10th, 25th, 50th, 75th and 90th percentiles were $35,580 / $39,520 / $52,540 / $69,810 / $87,540 for jewelers and precious stone and metal workers, SOC 51-9071, and $42,460 / $49,070 / $58,000 / $69,960 / $82,590 for patternmakers, metal and plastic, SOC 51-4062. These are two detailed occupations, the same national period and annual unit. The medians differ by $5,460, but that is a difference between distributions, not a predicted raise for switching careers. OEWS covers wage and salary employees and reports straight-time gross pay; overtime premiums and employer-paid benefits are excluded. Comparable California and Texas patternmaker percentile tables could not be verified, so no same-state difference is stated.\n\nAn employee jewelry offer may specify an hourly rate or salary and may add an incentive under the employer’s written plan. A tooling offer may specify an hourly rate, paid shifts and overtime terms. Premiums, bonuses, paid time off and benefits must be read from each offer; a business owner’s sales revenue is not employee pay because materials, rent, insurance, taxes and other operating costs still come out. In jewelry, check whether repair, stone setting, fabrication or customer intake changes the grade or incentive. In tooling, check whether layout, dimensional inspection, making a pattern or supervising work changes classification or the wage step. Those are questions about the employer’s pay policy, not proven causes of an industry-wide earnings ceiling.\n\nFor same-city, comparable-level offers, calculate guaranteed base rate times realistically paid hours and weeks. Show overtime and variable pay separately, then compare health and retirement contributions, paid leave, travel and unpaid training costs. Ask to see a first-year assignment and its reviewer: a position limited to polishing without access to repair, or moving parts without supervised tooling work, may not build the deliverable you want. A paid apprenticeship has an earning timeline; a school route has a net tuition and borrowing timeline. The five-year illustration below shows how these inputs can change available cash without claiming that either route guarantees a job.",
+    "certs": [
+      {
+        "name": "JA bench certification",
+        "officialScope": "Jewelers of America offers voluntary levels of bench certification. Candidates complete a written test and practical tests, and the organization evaluates their skills. The designation is a skills signal, not a national license that every bench jeweler must hold.",
+        "workplaceBoundary": "An employer chooses whether this credential affects hiring or pay. It does not itself authorize a particular repair or establish that a business may buy used precious metals.",
+        "verificationTips": "Check the level, current examination and materials costs, practical arrangements and whether the employer recognizes it.",
+        "officialLinks": [
+          {
+            "label": "Jewelers of America bench certification",
+            "href": "https://www.jewelers.org/professional-resources/ja-certification/bench-certification/",
+            "note": "Voluntary written and practical skills assessment."
+          }
+        ]
+      },
+      {
+        "name": "Registered apprenticeship and school training",
+        "officialScope": "A registered apprenticeship combines paid work, mentoring, classroom instruction and progressive wages. California’s listed patternmaker program has a 48-month term; another sponsor can have different entry criteria and terms. A jewelry school’s diploma records a program of study, not a government license.",
+        "workplaceBoundary": "A sponsor controls selection and records; completing a program is distinct from a shop’s decision to assign work or a customer’s acceptance of the result.",
+        "verificationTips": "Ask for the program’s current status, hiring process, paid hours, wage steps, tuition and who records completion. Compare net school costs after grants before borrowing.",
+        "officialLinks": [
+          {
+            "label": "California patternmaker apprenticeship program",
+            "href": "https://www.dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=8675",
+            "note": "One listed program of 48 months, not a universal requirement."
+          },
+          {
+            "label": "Registered apprenticeship program",
+            "href": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program",
+            "note": "Paid work, mentoring, instruction and progressive wages."
+          },
+          {
+            "label": "GIA New York education catalog",
+            "href": "https://www.gia.edu/dam/jcr%3A291c82ab-ca8d-4d56-8c9c-6e7b662643d5/2027-Education-Catalog---New-York-Campus.pdf#page=21",
+            "note": "One school curriculum and hands-on skill examples."
+          }
+        ]
+      },
+      {
+        "name": "Secondhand and precious-metal business authorizations",
+        "officialScope": "Licenses and registrations can attach to a particular type of business transaction rather than to a craft title. California’s local licensing agencies handle secondhand dealer and pawnbroker licenses and the state reporting system. Texas requires registration for a person operating as a crafted precious metal dealer within its defined scope and exceptions.",
+        "workplaceBoundary": "Neither rule turns every employee jeweler or patternmaker into a regulated dealer. Identify the actual buying and selling activity, business entity and jurisdiction before applying these rules.",
+        "verificationTips": "Check the California local agency and statutory definition or Texas OCCC and its statutory exceptions for the proposed transaction.",
+        "officialLinks": [
+          {
+            "label": "California secondhand dealer and pawnbroker program",
+            "href": "https://oag.ca.gov/secondhand/",
+            "note": "Local license and reporting for covered dealers and pawnbrokers."
+          },
+          {
+            "label": "Texas crafted precious metals dealer registration",
+            "href": "https://occc.texas.gov/industry/cpmd/",
+            "note": "Registration for businesses meeting the statutory definition and exceptions."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare offers in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Base and variable pay",
+        "question": "Which hours, incentive, overtime, paid leave and employer benefit contributions are guaranteed?"
+      },
+      {
+        "label": "First meaningful assignment",
+        "question": "When can I work on a repair or a pattern under supervision, and who reviews it?"
+      },
+      {
+        "label": "Progression",
+        "question": "Which demonstrated setting, inspection, tooling or supervision responsibilities change the grade or wage step?"
+      },
+      {
+        "label": "Cost and time",
+        "question": "Who pays for training, equipment, travel and classroom time, and which hours are paid?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day work sample",
+    "summary": "Choose a track. For jewelry, use the accessible Asurion form linked under Public originals and JA guidance; for tooling, use the Iowa study. Make a distinct paper artifact each week. Do not handle jewelry or operate tools.",
+    "tracks": [
+      {
+        "id": "jewelry",
+        "title": "Jewelry intake and handoff",
+        "badge": "Jewelry track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Map the one-page Asurion jewelry/watch repair form: locate shipping item and quantity, the detailed repair request, desired size, return-or-reimbursement choice, and signature, printed name and date. Note that the signature confirms acceptance of the provider’s policies; the form does not reproduce those policies. Finish with five locations and do not infer coverage, consent to unlisted work or a stone’s identity."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draft three simulated intake descriptions: a marked yellow ring with a clear stone, a chain with a broken clasp, and an earring missing a back. For each, separate observed condition, proposed work and one unknown. Do not perform an identification test."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a scope worksheet with separate columns for requested, suggested and declined work and authorization status. Apply it to a size change when prong work is declined. A reader should see that the declined item was not silently authorized and know which shop role must review the estimate."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble an anonymized handoff packet with your three descriptions, scope worksheet, revision date and review checklist. A second reader should find the unresolved decision and responsible shop role without a customer account or a physical item."
+          }
+        ]
+      },
+      {
+        "id": "pattern",
+        "title": "Foundry pattern records",
+        "badge": "Tooling track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Index figure 3, the formula and table 1 of the Iowa study. Record its Canadian production casting, material and research purpose. Give the PDF page for each item so another reader can locate it and distinguish research from a customer specification."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a ten-row table of measured pattern dimensions, casting dimensions and allowances. Recompute features 1 and 9 using pattern dimension as denominator; show millimeters, signs and rounding. Check both results against the paper without treating them as tolerances."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a drawing-input checklist for an imaginary new casting: revision, feature identifiers, material, target dimensions, allowance, tolerance and reviewer. Mark each unavailable input unknown instead of importing the study’s numbers into an unrelated job."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a handoff memo comparing the two study features and explaining why measured allowance does not prove acceptance. Identify the quality reviewer, missing drawing tolerance and decision still open. Attach the table and checklist so a reader can trace every calculation."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Choose skills you want to practice, then assess the conditions independently. These lists do not produce a combined score or decide a career for you.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "intake",
+        "track": "roleA",
+        "label": "Describe an item precisely",
+        "summary": "Record what can be observed separately from what still needs identification or customer confirmation.",
+        "interviewQuestions": [
+          "Who checks the intake record before it reaches the bench?"
+        ]
+      },
+      {
+        "id": "setting",
+        "track": "roleA",
+        "label": "Study settings and repair scope",
+        "summary": "Distinguish a requested size change from a recommendation about worn prongs and a customer’s decision.",
+        "interviewQuestions": [
+          "When can a new bench worker learn setting and repair with supervision?"
+        ]
+      },
+      {
+        "id": "drawing",
+        "track": "roleB",
+        "label": "Read a tooling drawing",
+        "summary": "Match the feature, dimensions, units and revision before recording a discrepancy.",
+        "interviewQuestions": [
+          "Which drawing and measurement would a new patternmaker first be responsible for?"
+        ]
+      },
+      {
+        "id": "measure",
+        "track": "roleB",
+        "label": "Trace a dimension",
+        "summary": "Compare a measured pattern and casting dimension while keeping allowance and tolerance separate.",
+        "interviewQuestions": [
+          "Who checks the measurement and who can accept or revise the tooling?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to evaluate",
+    "conditionsOptions": [
+      {
+        "id": "bench",
+        "track": "roleA",
+        "label": "Close bench work",
+        "summary": "Consider sustained visual concentration, fine hand movements, seating and the lighting available at the bench.",
+        "interviewQuestions": [
+          "What does a complete shift at the bench look like, including breaks and inspection?"
+        ]
+      },
+      {
+        "id": "customers",
+        "track": "roleA",
+        "label": "Repair conversations",
+        "summary": "Consider deadlines and conversations about condition, price and work a customer declines.",
+        "interviewQuestions": [
+          "Who explains a new finding to the customer and updates authorization?"
+        ]
+      },
+      {
+        "id": "shop",
+        "track": "roleB",
+        "label": "Industrial work area",
+        "summary": "Check the actual assignment, guarding, noise and dust controls rather than treating the title as an exposure assessment.",
+        "interviewQuestions": [
+          "Which areas and machines would I enter, and what training is required first?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "track": "roleB",
+        "label": "Schedule and physical work",
+        "summary": "Ask about shifts, standing, lifting, travel and the mix of new tooling and repairs.",
+        "interviewQuestions": [
+          "What were the scheduled shifts and overtime expectations for this opening?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring the job description and ask for one deliverable, one reviewer and one working condition to verify."
+    ],
+    "crossTrackNote": "A skill can transfer without making the two jobs interchangeable. Keep the appeal of precision work separate from the conditions and training you are willing to accept.",
+    "offlinePrintHint": "Save these questions and compare the answers from two actual openings."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try one document in five minutes",
+    "summary": "Choose track A or B. Use paper only: do not repair, cast, heat, machine or test a real object. Your job is to write a decision record, not release an item.",
+    "publicLinksHeading": "Public originals: ",
+    "publicLinks": [
+      {
+        "label": "Impact sample envelope (may return 403; offline excerpt below)",
+        "href": "https://www.isiprint.com/downloads/custom_samples.pdf#page=2",
+        "note": "PDF page 2 was read previously; the source now returns HTTP 403 in this environment. The offline exercise excerpt preserves the fields used."
+      },
+      {
+        "label": "Iowa study of a production steel casting",
+        "href": "https://beckermann.lab.uiowa.edu/sites/beckermann.lab.uiowa.edu/files/2023-10/2015-3.7%20Distortions.pdf#page=5",
+        "note": "Figure 3 on PDF page 3, formula on page 4 and measured Table 1 on page 5; Canadian casting."
+      },
+      {
+        "label": "Asurion jewelry/watch repair form — 30-day track",
+        "href": "https://hub.asurion.com/content/dam/esc/common/docs/Jewelry%20Or%20Watch%20Repair%20Form.pdf",
+        "note": "One-page 2017 form, revision 0: item quantities, repair request, desired size, return or reimbursement choice, and signature accepting provider policies; those policies are not reproduced on the form."
+      }
+    ],
+    "factSummaryHeading": "Exercise material: ",
+    "factSummary": "The Impact PDF may return 403; this offline excerpt reproduces its blank page-2 fields. The repair envelope includes Description, Diagram, Condition, Instructions and estimated cost. Separately, the Iowa study reports feature 1 as 232.6 mm on the pattern and 226 mm on the casting, a 2.84% allowance. Feature 9 is 157.1 mm and 158.5 mm, or −0.89%. Allowance is (pattern − casting) / pattern × 100. The study used a Canadian production steel casting. Allowance is not an acceptance tolerance.\n\nSimulated intake: a yellow ring has a clear stone, thin prongs and a recorded size 6. The customer requests size 7, declines prong work and has not authorized an estimate. The assigned shop lead must resolve scope. Simulated foundry: the assigned quality lead has not supplied the drawing tolerance or accepted the casting. Neither completed record grants approval.",
+    "taskA": {
+      "title": "Track A: repair order",
+      "instruction": "Write an envelope entry using observed description, condition and instructions. Separate requested and declined work and route the estimate to the shop lead."
+    },
+    "taskB": {
+      "title": "Track B: tooling record",
+      "instruction": "Record both measured feature pairs, their signs and the formula. Explain what the quality lead must supply before an acceptance decision."
+    },
+    "rubricTitle": "Check your record",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Count both shared checks and both checks for your selected track.",
+    "rubricItems": [
+      "Both: Identify the relevant source field or feature and its recorded facts.",
+      "Both: Identify the outstanding decision and assigned lead; do not claim release.",
+      "Track A: Distinguish the requested size from declined prong work.",
+      "Track A: Record description and condition without asserting stone identity.",
+      "Track B: Preserve both feature pairs, signs and pattern denominator.",
+      "Track B: Distinguish measured allowance from drawing tolerance and acceptance."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Description: yellow ring with a clear stone; its identity is not established. Condition: thin prongs. Instructions: customer requests changing size 6 to 7 but declines prong work. Use the form’s description, condition and instructions fields, attaching a sketch if useful. The estimate has not been authorized, and the scope still needs a decision. Send the order to the assigned shop lead to discuss the proposed work and customer authorization. This entry records the request; it does not release the ring for repair.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Feature 1 records 232.6 mm pattern and 226 mm casting, a positive 2.84% allowance. Feature 9 records 157.1 mm pattern and 158.5 mm casting, a negative 0.89%. The calculation divides pattern minus casting by the pattern dimension, then multiplies by 100. These measured allowances from the study are not drawing tolerances. Ask the assigned quality lead for the applicable drawing and tolerance and an acceptance decision; the current record has neither. Do not release the casting merely because the arithmetic matches the table."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Choose the tool that answers your current question.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore your six interest dimensions and three-letter profile.",
+        "purposeHint": "Use this if you are still deciding which activities to try.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and conditions.",
+        "purposeHint": "Use this if working conditions or your preferred approach are the question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two other careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use this when another craft or manufacturing role is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Prepare your interview",
+        "description": "Record a deliverable, reviewer and conditions to check.",
+        "purposeHint": "Use this when you have a specific opening or job shadow to investigate.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each career profile",
+    "profileLinks": [
+      {
+        "label": "Jewelers and precious stone and metal workers",
+        "href": "/en/career/jobs/jewelers-and-precious-stone-and-metal-workers"
+      },
+      {
+        "label": "Patternmakers, metal and plastic",
+        "href": "/en/career/jobs/patternmakers-metal-and-plastic"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "Which job pays more, and what should I compare in an offer?",
+      "answer": "The national 2025 median was $58,000 for patternmakers and $52,540 for jewelers, but individuals in either distribution can earn more or less. First separate guaranteed hourly wages or salary from any production incentive, shift premium, overtime and employer benefits; an owner’s gross sales are not a wage. Next check whether repair, stone setting, dimensional inspection, tooling ownership or supervision enters the employer’s grade and raise policy. Avoid a role that promises craft development but limits you indefinitely to polishing or moving parts without supervised access to the core work. For offers in the same city and at a similar level, compare realistic paid hours and weeks, then list overtime, bonuses, insurance, retirement, training and travel separately."
+    },
+    {
+      "id": "cash",
+      "question": "How can training costs change the first five years?",
+      "answer": "A paid apprenticeship can provide wages while you learn if you are selected, while a school route may require tuition and borrowing before full-time work. Here is an illustrative cash-flow calculation, not a wage forecast or tax return. Assume no grants, interest, inflation, benefits or living costs, and a flat 15% combined tax deduction for both people. A jewelry student pays $12,000 net tuition and fees in year one, funded by $8,000 borrowed and $4,000 cash. Annual wages for years one through five are $0, $30,000, $36,000, $42,000 and $48,000; the person repays $1,000 of principal in each of years three through five. Cumulative cash from wages after the assumed tax, cash tuition and repayments is $156,000 × 0.85 − $4,000 − $3,000 = $125,600. The remaining $5,000 principal is a separate debt, not subtracted twice from cash. Assume the patternmaking apprentice earns $32,000, $36,000, $40,000, $44,000 and $48,000 and pays $3,000 total for books, tools and travel without a loan. Five-year cash is $200,000 × 0.85 − $3,000 = $167,000. The $41,400 difference comes from these assumptions, including paid work in year one. Real tax, interest, living costs, selection and wages will change the result. Replace each number with an actual offer and aid package."
+    },
+    {
+      "id": "entry",
+      "question": "Do I need a degree or apprenticeship to start?",
+      "answer": "Neither title alone establishes a universal degree requirement. BLS describes entry preparation and on-the-job training for jewelers, while a school can teach fabrication, repair and setting. Patternmaking can have an apprenticeship pathway: registered programs include paid work, mentoring and classroom instruction, and a California listing gives a 48-month example. That listing does not prove all employers require apprenticeship or accept the same prior hours. Before paying a school, compare the net cost after grants, equipment, schedule, hands-on practice and actual placement support."
+    },
+    {
+      "id": "credential",
+      "question": "Does a bench certificate or a dealer registration authorize the work?",
+      "answer": "A JA bench certificate demonstrates performance on its written and practical assessments; the employer decides how to use it. Separately, a shop assigns work and review responsibilities. A California secondhand dealer or pawnbroker must follow its own local licensing and reporting process when it meets the relevant definition. Texas requires registration for a defined crafted precious metal dealer, subject to the statutory scope and exceptions. These are business-activity requirements, not licenses imposed on every jeweler or patternmaker. Check the actual proposed transaction and jurisdiction before relying on a registration."
+    },
+    {
+      "id": "pattern",
+      "question": "Is a pattern allowance the same as a casting tolerance?",
+      "answer": "No. A pattern allowance describes the difference between a pattern feature and the resulting casting feature using the specified calculation. In the Iowa study of a Canadian steel casting, feature 1 measures 232.6 mm on the pattern and 226 mm on the casting, giving 2.84%; feature 9 measures 157.1 mm and 158.5 mm, giving −0.89%. The initial pattern dimension is the denominator. A drawing tolerance sets an acceptance limit; the research table does not authorize release. Ask the designated quality role for the current drawing and decision."
+    },
+    {
+      "id": "transition",
+      "question": "Can skills transfer between the two occupations?",
+      "answer": "Yes: careful measurement, drawings, material awareness and a clear handoff can support a transition. They do not replace training on the new tools, materials and review process. A jeweler moving toward patternmaking needs to learn the shop’s drawings, tooling and safe machine procedures. A patternmaker moving toward jewelry needs practice with small settings, customer property and repair documentation. Try the paper activities, then seek a supervised introduction."
+    },
+    {
+      "id": "automation",
+      "question": "What can digital tools or AI do in 2026?",
+      "answer": "A digital form can organize an intake record, and design or simulation software can assist with drawings or a predicted casting response when the relevant inputs are available. In the Iowa study, researchers used a thermal simulation and a stress model to compare predicted and measured pattern allowances; that is not evidence that a model can accept every casting. A person still checks the item and source data, identifies missing information, interprets the output and routes the decision to the authorized reviewer. A generated description cannot establish stone identity or customer consent."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-pay",
+      "title": "Occupations and U.S. wages",
+      "links": [
+        {
+          "label": "O*NET jewelers and precious stone and metal workers",
+          "href": "https://www.onetonline.org/link/summary/51-9071.00",
+          "note": "Tasks and reported job titles for SOC 51-9071.00."
+        },
+        {
+          "label": "O*NET patternmakers, metal and plastic",
+          "href": "https://www.onetonline.org/link/summary/51-4062.00",
+          "note": "Tasks and reported job titles for SOC 51-4062.00."
+        },
+        {
+          "label": "O*NET 2025 national jewelry wage distribution",
+          "href": "https://www.onetonline.org/link/localwages/51-9071.06",
+          "note": "The gem-worker page explicitly identifies the source as the broader jewelers occupation 51-9071."
+        },
+        {
+          "label": "O*NET 2025 national patternmaker wages",
+          "href": "https://www.onetonline.org/link/localwages/51-4062.00",
+          "note": "National annual distribution, SOC 51-4062."
+        },
+        {
+          "label": "BLS OEWS survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Straight-time wage and salary employees; exclusions and annualization."
+        },
+        {
+          "label": "BLS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm"
+        },
+        {
+          "label": "BLS jewelers occupational handbook",
+          "href": "https://www.bls.gov/ooh/production/jewelers-and-precious-stone-and-metal-workers.htm",
+          "note": "Preparation, pay, and work environment."
+        },
+        {
+          "label": "BLS national wage summary",
+          "href": "https://www.bls.gov/news.release/pdf/ocwage.pdf",
+          "note": "May 2025 national employment and hourly median by detailed occupation."
+        }
+      ]
+    },
+    {
+      "id": "training-regulation",
+      "title": "Training, business scope and safety",
+      "links": [
+        {
+          "label": "California patternmaker apprenticeship program",
+          "href": "https://www.dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=8675",
+          "note": "One listed program of 48 months, not a universal requirement."
+        },
+        {
+          "label": "Registered apprenticeship program",
+          "href": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program",
+          "note": "Paid work, mentoring, instruction and progressive wages."
+        },
+        {
+          "label": "Jewelers of America bench certification",
+          "href": "https://www.jewelers.org/professional-resources/ja-certification/bench-certification/",
+          "note": "Voluntary written and practical skills assessment."
+        },
+        {
+          "label": "GIA New York education catalog",
+          "href": "https://www.gia.edu/dam/jcr%3A291c82ab-ca8d-4d56-8c9c-6e7b662643d5/2027-Education-Catalog---New-York-Campus.pdf#page=21",
+          "note": "2027 catalog effective January 2027, page 21; one school curriculum and hands-on skill examples."
+        },
+        {
+          "label": "California secondhand dealer and pawnbroker program",
+          "href": "https://oag.ca.gov/secondhand/",
+          "note": "Local license and reporting for covered dealers and pawnbrokers."
+        },
+        {
+          "label": "Texas crafted precious metals dealer registration",
+          "href": "https://occc.texas.gov/industry/cpmd/",
+          "note": "Registration for businesses meeting the statutory definition and exceptions."
+        },
+        {
+          "label": "OSHA general industry silica information",
+          "href": "https://www.osha.gov/silica-crystalline/general-industry-info",
+          "note": "Task-specific exposure and controls; worksite assessment governs."
+        }
+      ]
+    },
+    {
+      "id": "originals",
+      "title": "Repair and foundry source documents",
+      "links": [
+        {
+          "label": "Impact sample envelope (may return 403; offline excerpt below)",
+          "href": "https://www.isiprint.com/downloads/custom_samples.pdf#page=2",
+          "note": "PDF page 2 was read previously; the source now returns HTTP 403 in this environment. The offline exercise excerpt preserves the fields used."
+        },
+        {
+          "label": "Asurion jewelry/watch repair form — 30-day track",
+          "href": "https://hub.asurion.com/content/dam/esc/common/docs/Jewelry%20Or%20Watch%20Repair%20Form.pdf",
+          "note": "One-page 2017 form, revision 0: item quantities, repair request, desired size, return or reimbursement choice, and signature accepting provider policies; those policies are not reproduced on the form."
+        },
+        {
+          "label": "Jewelers of America repair intake guidance",
+          "href": "https://www.jewelers.org/2020/07/02/tips-for-taking-in-repairs/",
+          "note": "2020 article, tips 5–7: document observed features, requests, declined work and ring sizes."
+        },
+        {
+          "label": "Iowa study of a production steel casting",
+          "href": "https://beckermann.lab.uiowa.edu/sites/beckermann.lab.uiowa.edu/files/2023-10/2015-3.7%20Distortions.pdf#page=5",
+          "note": "Figure 3 on PDF page 3, formula on page 4 and measured Table 1 on page 5; Canadian casting."
+        },
+        {
+          "label": "GIA quality assurance benchmarks",
+          "href": "https://www.gia.edu/quality-assurance-benchmark-intro",
+          "note": "Workmanship and condition; benchmarks do not authorize a particular repair."
+        },
+        {
+          "label": "Jewelers of America bench career guide",
+          "href": "https://www.jewelers.org/career-development/careers-guide/career-pathways/bench-jeweler/",
+          "note": "Bench skills and career pathway."
+        }
+      ]
+    }
+  ]
+}

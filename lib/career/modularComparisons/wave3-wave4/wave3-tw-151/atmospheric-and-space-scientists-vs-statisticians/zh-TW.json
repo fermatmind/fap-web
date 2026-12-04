@@ -1,0 +1,624 @@
+{
+  "pairId": "atmospheric-and-space-scientists-vs-statisticians",
+  "locale": "zh-TW",
+  "title": "大氣與太空科學研究人員 vs 統計師：想找預報偏差，還是查誰被平均值漏掉？",
+  "description": "臺灣大氣研究核模式與測站，統計師核樣本、權重與估計。用高溫檢討做兩種手算，再看職缺、訓練與薪資口徑。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "一張表說高溫預報平均誤差接近零，另一份問卷說四成受訪戶找不到陰涼處。你想先翻回各站看預報是否真的準，還是先查被問到的住戶能代表誰？在臺灣，大氣研究可做觀測、模式和太空天氣；統計師可設計抽樣、整理權重、估計和解釋不確定性。兩邊都能算平均值，但大氣端要交代時間、位置與機制，統計端要交代母體、分母及抽樣過程。",
+    "roleA": {
+      "badgeTitle": "大氣與太空科學研究人員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "大氣研究員、氣象資料分析、監測工程師",
+      "keywords": "CODiS、雷達回波、觀測與模式對時、平均絕對誤差"
+    },
+    "roleB": {
+      "badgeTitle": "統計師",
+      "riasecLabel": "何倫 ICR",
+      "aliases": "統計分析師、統計研究助理、統計方法研究",
+      "keywords": "分層抽樣、母體權重、未回覆偏差、R"
+    },
+    "interviewBoundaryTitle": "職缺真正驗收的是什麼？",
+    "interviewBoundaryQuestions": [
+      "我交測站與預報資料的誤差，還是負責觀測、維護模式或公開產品中的一段？",
+      "我可設計抽樣與檢查權重，還是接到既有資料只負責彙整？"
+    ],
+    "riasecBoundaryNote": "何倫前三碼用來辨認探究、資料整理與實作興趣。能否核對量測或設計估計仍靠訓練、專案與作品，政府發布另有權責。"
+  },
+  "topology": {
+    "title": "一個高溫問題，用兩種分母回答",
+    "summary": "大氣端需要同時空的預報與觀測配對；統計端先定研究要代表哪批住戶。有限樣本不能由一個百分比直接變成整個計畫區的訊息。",
+    "ariaLabel": "高溫模式查核和樣本推估流程",
+    "leftZoneTitle": "大氣與太空科學研究人員",
+    "leftSteps": [
+      {
+        "title": "把觀測和模式對時",
+        "detail": "另列預報起報時間、有效時刻、觀測站號和數值單位。確認其間沒有混進不同時間區間。"
+      },
+      {
+        "title": "看誤差和空間",
+        "detail": "成對計算有號及絕對誤差，分開對照地形或站點條件。缺資料要看覆蓋率，不能只看表面平均。"
+      },
+      {
+        "title": "提出下一個驗證",
+        "detail": "交模式誤差圖、站況與未知區域。模型改版要保留輸入與留出的時段供比對。"
+      }
+    ],
+    "centerZoneTitle": "共同目標：高溫檢討",
+    "upperBridge": {
+      "title": "大氣端的回報",
+      "line1": "有效配對、差異幅度與風險時間。",
+      "line2": "不能直接代替住戶感受。"
+    },
+    "lowerBridge": {
+      "title": "統計端的回報",
+      "line1": "回覆和母體各有分母。",
+      "line2": "未回覆偏差要再查。"
+    },
+    "rightZoneTitle": "統計師",
+    "rightSteps": [
+      {
+        "title": "定義母體與目標",
+        "detail": "清楚寫想估的是所有住戶、一個區域，還是有回覆的人。分清抽到、回答和有效填答。"
+      },
+      {
+        "title": "選抽樣和加權方法",
+        "detail": "比較樣本是否反映各區母體，檢查未回覆偏差。核定權重後可用 R 重算，並記推估適用的條件。"
+      },
+      {
+        "title": "交估計與限制",
+        "detail": "報告交原始分母、權重、可重跑方法及不確定性。若抽樣不足，縮限到能由資料支持的範圍。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "對照八類日常任務",
+    "summary": "比較的是誰為資料品質、估計方法和外部使用負責。「分析師」或「研究助理」也可能包含各自的工具與受限工時。",
+    "roleAColumn": "大氣與太空科學研究人員",
+    "roleBColumn": "統計師",
+    "expandButtonLabel": "展開 3 項",
+    "collapseButtonLabel": "收合進階對照",
+    "rows": [
+      {
+        "id": "result",
+        "dimension": "主要交付",
+        "roleA": "交觀測品質表、模式偏差說明與建議再驗的物理條件。氣象業務支援看資料綿密和時效，研究則可做長期偏差與可解釋機制。",
+        "roleB": "交抽樣方案、權重或模型、有效分母、估計及誤差說明。分析也可用在臨床研究方法或產業資料，需把目標與資料可得性綁在一起。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具與材料",
+        "roleA": "CODiS 可查測站資料，雷達回波提供另一類觀測。資料分析使用 NetCDF 或逐時表，計算平均絕對誤差之前先核對不同資料的時間基準。",
+        "roleB": "設計調查會用抽樣框、問卷、權重表和回覆狀態；以 R、SAS 或 Python 依方法整理。模型與加權輸出最好能從保留的欄位重做。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "典型雇主和合作",
+        "roleA": "氣象署駐點可做站網，學研機構可能做模式或福衛掩星；大氣科學和太空天氣端按各自需要使用觀測。先問研究資料和業務數值是否同一個產品。",
+        "roleB": "中研院統計所的合作樣本涵蓋諮詢、資料整理、建置和分析。公務統計可做政府調查及編製；產業可做品質、營運或試驗設計，查看核心責任。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "值勤角色可能要配合資料延誤或天氣更新，研究課題也會因模式版本、缺測和電腦運算重做。若無法接受變動，先找交付時限可預估的團隊。",
+        "roleB": "資料缺很多時，可能花整段聘期在追缺值、定義和重做樣本表。人能否做出可信結論不由程式快慢決定；要願意說明結果為何不能復現或推遠。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行及轉職差別",
+        "roleA": "學大氣、物理、數學或資工的人可看監測、前處理及科研助理。想做方法或主持專案要能讀觀測儀器、交代尺度和檢驗結果。",
+        "roleB": "可從統計、數學、資料科學或領域研究進場，職務要看有沒有統計推論與資料治理。研究所雇主樣本對助理和博士後分別列碩士、博士條件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "誰能審與發布",
+        "roleA": "學研團隊可完成研究、建議或內部支援，正式氣象預報和警報依《氣象法》由具權責的單位發布，法定例外與許可另定。",
+        "roleB": "政府調查計畫依適用門檻辦理核定，政府統計由權責機關發布。統計師可交方法與讀法，個別資料存取和提供依實際法規及授權。",
+        "defaultVisible": false
+      },
+      {
+        "id": "career",
+        "dimension": "案期與職涯走向",
+        "roleA": "觀測工作看設備與時效，模式研究看計畫年度、儀器或版本。可往氣候服務、氣象資料工程或同化研究，只要明確調整驗證與領域知識。",
+        "roleB": "調查可能跟發布期或專案執行走，研究可轉方法或跨域諮詢。選臨床或公務工作前需補情境術語、保密及各角色責任。",
+        "defaultVisible": false
+      },
+      {
+        "id": "mix",
+        "dimension": "兩種方法怎樣並用",
+        "roleA": "大氣資料仍需實驗設計、估計誤差與統計比較。先說研究是在驗一天的預報，還是在推論多年多站的模式品質。",
+        "roleB": "統計師合作時要問清楚資料是觀測、模式或內插；同一份圖中資料的時空相依與權重不能由一般分析套路推定。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "高溫會議發現兩張圖的平均不合",
+    "summary": "地方團隊情境模擬。空間與時間均為紙面限定，核對結果不做實際預警或住戶資料蒐集。",
+    "triggerLabel": "情境：",
+    "triggerBody": "簡報把小幅有號誤差寫成預報準確，又把受訪戶比例當所有住戶的需求；會議要由有權人員決定能否沿用。",
+    "triggerCaveat": "氣象卡與調查卡使用各自原資料、分母和單位。受權主管分別審查；承辦不得自行把缺值改為零。",
+    "rows": [
+      {
+        "stage": "找發布版本",
+        "roleLabel": "大氣與太空科學研究人員",
+        "tone": "roleA",
+        "verifiedFacts": "有一組預報值和實測值，部分站可以成對。",
+        "openGaps": "缺測站是否故障，預報是否與觀測完全對時。",
+        "actionAndApproval": "資料成員列有號及絕對誤差與有效站，由氣象端主管確認能否使用。"
+      },
+      {
+        "stage": "查調查分母",
+        "roleLabel": "統計師",
+        "tone": "roleB",
+        "verifiedFacts": "兩區都收到回覆，與母體分布不一致。",
+        "openGaps": "抽樣、未回覆情形及可代表對象未完整說明。",
+        "actionAndApproval": "受權統計師做口徑兩欄及限制說明，調查端主管確認後才交承辦。"
+      },
+      {
+        "stage": "提交可追查記錄",
+        "roleLabel": "統計師",
+        "tone": "roleB",
+        "verifiedFacts": "兩卡有版本、計算方式和未知條件。",
+        "openGaps": "是否能加查其他時段或補足調查設計資訊。",
+        "actionAndApproval": "以主管核可的範圍交簡報及原欄索引，保留作者、時間和版本欄。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎樣可以交回會議",
+    "recoveryAcceptanceCriteria": "兩張卡都要回到原分母並留已知與未知。氣象列成對資料與時刻；調查列樣本與母體設計、原比例與按題設加權的數字。各主管審議可用文字後再請受權承辦送交。",
+    "defenseLayerNote": "若要行動，另查場域與補樣本。初步估計和官方發布的流程各有權責，不以同一簡報將兩份證據混成一個結論。"
+  },
+  "payAndCerts": {
+    "title": "薪資與臺灣用人、發布資格",
+    "summary": "研究預算、資料服務聘用與公務人員各有不同薪酬規則。先查工作責任，再查這個樣本能代表的市場。",
+    "salaryHeading": "兩種合併職類的全體排序和行業切片不同",
+    "salaryBody": "勞動部 114 年職類別薪資調查完整表 3，「數理工程及地球科學研究人員」月薪新臺幣 76,607 元、年薪 111.6 萬元；「統計及精算專業人員」分別為 80,937 元、128.9 萬元。表 15 研究發展服務業相同職群分別為 76,900 元和 111.9 萬元、62,044 元和 73.8 萬元。月薪取 114 年 7 月底在職，年薪取 113 年全年均在職，均限全時受僱；不含政府機關、小學以上公私立學校、兼職及自營。兩表統計期與薪資單位相同，分組與涵蓋職務仍很廣，排序反轉也不能直接相減當成兩個精確職名的薪差；政府氣象及主計任用、學校聘書要另外查。\n\n學研或氣象駐點可按學位、年資、聘期及計畫敘薪，夜間值勤、外場和差旅另外核書面給付。企業統計職可用月薪、固定津貼和績效，研究諮詢可能按計畫或交報告契約結算。若自行接案，案價還須扣訪查、資料、會議及行政成本。\n\n拿同城、同層級邀約，先列本薪發放次數、固定給付與案期尾端的空窗。把夜間及外勤、補訪查、資料重整和週間工時一起放入分母；再分列獎金、預期續約與自付交通，讓兩種聘用可以用同口徑看。",
+    "certs": [
+      {
+        "name": "氣象及海象預報發布許可",
+        "officialScope": "依法由中央氣象主管機關統一發布全國預報及警報，有軍事、民航特定對象及許可例外。經許可的機關、學校、團體或個人仍不得發布警報、豪雨及颱風預報。",
+        "workplaceBoundary": "觀測資料品管、模式驗證、科研報告與對外預報的責任各異。",
+        "verificationTips": "先看雇主希望你作資料、內部預報支援或對外產品，再確認相應授權。",
+        "officialLinks": [
+          {
+            "label": "《氣象法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0100003"
+          },
+          {
+            "label": "中央氣象署季長期溫度與雨量預報說明",
+            "href": "https://www.cwa.gov.tw/Data/data_catalog/1-6-2.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "name": "公務人員統計類科與統計調查管理",
+        "officialScope": "公務人員統計類科走相應考試和任用。各機關舉辦一定規模的指定或一般調查，依《統計法》分別走核定及必要備查。",
+        "workplaceBoundary": "私人或學研統計工作由雇主核實能力；政府計畫核定或官方發布是機關權責。",
+        "verificationTips": "考公職查當次應考條件；投學研或產業要查估計、設計或諮詢能力的要求。",
+        "officialLinks": [
+          {
+            "label": "《統計法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=T0040001"
+          },
+          {
+            "label": "考選部 115 年高普考考畢試題",
+            "href": "https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx?e=115080&y=2026"
+          },
+          {
+            "label": "中央研究院統計科學研究所徵才",
+            "href": "https://www.stat.sinica.edu.tw/cht/index.php?act=announcement_recruit&code=view&dataid=13"
+          }
+        ]
+      },
+      {
+        "name": "學研的研究助理與博士後聘任",
+        "officialScope": "國科會補助計畫依研究人力約用制度。統計所的招募樣本也按助理與博士後分學歷。",
+        "workplaceBoundary": "聘任與資料權限一起核，學位本身不會打開全部研究資料。",
+        "verificationTips": "先查聘期、可接觸的資料與能獨立完成的輸出，再決定是否進一步念研究所。",
+        "officialLinks": [
+          {
+            "label": "國科會補助專題研究計畫研究人力約用注意事項",
+            "href": "https://law.nstc.gov.tw/LawContent.aspx?id=FL028686"
+          },
+          {
+            "label": "中央研究院統計科學研究所徵才",
+            "href": "https://www.stat.sinica.edu.tw/cht/index.php?act=announcement_recruit&code=view&dataid=13"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "比時段、定級和成果深度",
+    "interviewChecklistQuestions": [
+      {
+        "label": "定級",
+        "question": "此職聘入以學位、實驗或估計能力，還是以前的研究與資料交付定級？"
+      },
+      {
+        "label": "出勤",
+        "question": "外場、輪班、補資料及趕發布檔期，如何排班或計酬？"
+      },
+      {
+        "label": "研究責任",
+        "question": "未來能走到自己核模型誤差、寫抽樣方案或主持諮詢嗎？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週桌面作品",
+    "title": "四週做模式驗證或統計方法筆記",
+    "summary": "取免登入的臺灣觀測規格、公開研究摘要和調查方法，自編可交付的資料表，不收集住戶或作出任何公共預警。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "大氣與太空科學研究人員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀氣象署逐時產品文件，抄欄位名而非下載資料。寫出站號、單位、有效時刻和時區，再造六筆能手算的配對紀錄。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀公開地面預報偏差修正論文摘要，寫成比較偏差和絕對誤差的目的卡。加兩日示例，核平均偏差可被異號抵銷。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀氣象署季長期預報說明，做一頁讀圖差異。標哪個是與氣候平均相比的類別機率，哪個才是瞬時溫度。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交一張綜合圖和原始表，讓同學只憑單位、版本與欄位可重做一個平均絕對誤差，寫一項仍須補的觀測。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "統計師",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀主計總處人力運用調查摘要的標準週和分層抽樣，畫一張自己的抽樣流程圖。讓讀者分辨母體、抽到、答覆與有效。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用自己編的兩區住戶表測兩套權重，改一個假設重算一個比例。附上樣本量與母體量的差異，標誰目前沒被涵蓋。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀《統計法》公開調查與資料管理段，處理一份完全自編的公開表。列一欄避免誤讀的方法，隱去無需提供的細格。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交一頁估計報告，列分層、分母、算式及未回覆限制。讓同學能不下載資料重算兩個結果，並圈出一個不能外推的族群。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把方法興趣和工作生活拆開核",
+    "summary": "喜歡畫圖可能兩邊都適合。想看物理機制，或想確保資料能代表人，還要用小任務實際檢查。",
+    "skillsHeading": "喜歡並想練的技能",
+    "skillsOptions": [
+      {
+        "id": "paired",
+        "track": "roleA",
+        "label": "把模式結果和觀測配對",
+        "summary": "列原時刻與站號，再用有號和絕對誤差，找出平均值遮住的問題。",
+        "interviewQuestions": [
+          "真實職缺會用什麼驗證資料？誰標記站點的異常？"
+        ]
+      },
+      {
+        "id": "weights",
+        "track": "roleB",
+        "label": "檢查母體和樣本權重",
+        "summary": "在重算前說出目標對象、抽樣框、回覆及權重怎麼來。",
+        "interviewQuestions": [
+          "接到的資料已加權嗎？我會負責設計、重算或解讀哪一段？"
+        ]
+      },
+      {
+        "id": "repeat",
+        "label": "讓同事重做一張表",
+        "summary": "跟同事交換輸入、計算規則和原欄，查能否指出為何剔除一列。",
+        "interviewQuestions": [
+          "報告發現分母不合時，誰能在出刊前確認改法？"
+        ]
+      }
+    ],
+    "conditionsHeading": "可接受的工作節奏",
+    "conditionsOptions": [
+      {
+        "id": "calendar",
+        "track": "roleA",
+        "label": "觀測值勤或模式跑完才有結果",
+        "summary": "可以先找研究團隊看需不需要輪班與等算力，估整週作息與交通。",
+        "interviewQuestions": [
+          "夜間或外場時數怎麼記？有異常時有可接班的人嗎？"
+        ]
+      },
+      {
+        "id": "interviews",
+        "track": "roleB",
+        "label": "與詢問資料定義的人反覆討論",
+        "summary": "臨床、政府及企業資料使用者的名詞與要求不同，核實樣本與紀錄可能比寫程式久。",
+        "interviewQuestions": [
+          "會牽涉抽樣和樣本核對，還是只做最後整理與簡報？"
+        ]
+      },
+      {
+        "id": "deadline",
+        "label": "交付密集期如何安排",
+        "summary": "研究申請、官方發布或委託驗收的日期會改變時間分布，先問何時加量及如何調班。",
+        "interviewQuestions": [
+          "一個月的平時和尖峰期，研究、行政與會議分別怎麼排？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "我交測站與預報資料的誤差，還是負責觀測、維護模式或公開產品中的一段？",
+      "我可設計抽樣與檢查權重，還是接到既有資料只負責彙整？"
+    ],
+    "crossTrackNote": "如果兩邊都選，挑一個有跨域合作的職缺，問清你主責資料定義或估計哪一端。",
+    "offlinePrintHint": "準備一張空白資料版本表，讓面談雙方能確認日常交付。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘：兩張高溫表誰能代表誰？",
+    "summary": "任選一軌，紙上手算和寫兩句限制。下面的站值及問卷都是情境資料，不取用即時天氣或個別住戶紀錄。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "中央氣象署逐時氣象要素產品說明",
+        "href": "https://www.cwa.gov.tw/Data/data_catalog/2-3-2.pdf#page=4",
+        "note": "看觀測時間、場站與代表性。"
+      },
+      {
+        "label": "主計總處人力運用調查摘要表",
+        "href": "https://enterprise.dgbas.gov.tw/STATSVY/Set/STATSVY/brief/A0351114.pdf#page=1",
+        "note": "看調查標準週與抽樣設計。"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummary": "情境模擬。同日十四時，甲站預報與觀測各為攝氏三十四、三十六度，乙站各為三十六、三十四度，丙站無實測。誤差約定為預報減觀測。\n\n同一檢討的紙面住戶回覆中，北區十戶有六戶反映不易取得陰涼，南區十戶有兩戶反映。兩區母體分別為一百與三百戶，未給抽樣表和未回覆的分布。\n\n各軌受權主管核准文字，承辦按可用範圍提交，保留原表。",
+    "taskA": {
+      "title": "A 軌交驗證卡",
+      "instruction": "算有效配對比例及兩站平均有號、平均絕對誤差，說一個不能推出的結論。"
+    },
+    "taskB": {
+      "title": "B 軌交樣本卡",
+      "instruction": "算原回覆比例、按兩區母體占比加權的結果，保留未知條件。"
+    },
+    "rubricTitle": "核對交付",
+    "rubricHeading": "共用與各軌檢核",
+    "rubricPassRule": "選一軌作答，通過共用及所選軌的所有評分條件。",
+    "rubricItems": [
+      "共用：寫分母或單位、留原值及未知，不外推全區。",
+      "共用：各軌受權主管核准，承辦按核准範圍提交。",
+      "A軌：成對兩站、有號及絕對誤差均須交。",
+      "B軌：未加權及加權的分母清楚，人口數並不保證抽樣有效。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "同日十四時有兩比三站能配對。預報減觀測分別為負二及正二攝氏度，有號平均為零，平均絕對誤差為二攝氏度。丙站缺實測，分站保留誤差、原欄與未知；兩站結果不可外推至全區。受權氣象主管核准文字，承辦按核准範圍提交。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "二十戶回覆中八戶不易取得陰涼，原比例四成。母體共四百戶，北區權重 100／400，南區 300／400；北區六成與南區兩成依此加權得三成。保留原表及分母；抽樣設計與未回覆分布未知，不能當全區估計。受權統計主管核可後，承辦按核可範圍提交。"
+  },
+  "tools": {
+    "title": "按你現在想驗證的事挑工具",
+    "summary": "可先整理工作興趣，或直接核職缺重疊、時間和面談問題。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "整理興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "accent",
+        "title": "整理對物理研究、推論和資料整理的吸引力",
+        "description": "用六向度釐清想反覆做的活動，再拿工作材料比較。",
+        "purposeHint": "還在決定方向。",
+        "ctaLabel": "開始職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核對工作方式",
+        "meta": "費馬職業測驗 94 題",
+        "tone": "roleB",
+        "title": "先看值班、獨作和跨團隊合作",
+        "description": "用 94 題入口了解工作方式與條件題型。目前作答頁與完整興趣報告範例使用簡體中文。",
+        "purposeHint": "想確認能接受的作息。",
+        "ctaLabel": "查看職業測驗入口",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "繼續比較",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換一組相近的職業比較",
+        "description": "例如把遙測分析或數學研究放進對比，聚焦交付物。",
+        "purposeHint": "另一組也有興趣。",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下求職行動",
+        "meta": "職涯探索工作表",
+        "tone": "neutral",
+        "title": "記下第一個要查的分母或權限",
+        "description": "寫出面談時要問的觀測條件、資料取得和複核責任。",
+        "purposeHint": "已經開始投遞。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "大氣與太空科學研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/atmospheric-and-space-scientists"
+      },
+      {
+        "label": "統計師職業檔案",
+        "href": "/zh-TW/career/jobs/statisticians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "大氣研究也用統計，怎麼選兩個研究所或職缺？",
+      "answer": "想查觀測與物理機制，優先看大氣領域課程和資料。想釐清樣本、權重或方法是否可靠，優先看統計和估計；氣象組也可聘統計背景。拿一個職缺查它要求的第一份產出與方法責任，比只看系名有效。"
+    },
+    {
+      "id": "pay",
+      "question": "統計師數字看起來較高，氣象研究是不是比較難談薪？",
+      "answer": "先依用人場域比基本月薪、聘期和可變給付，公務任用、學研及企業薪酬分開看。定級時核獨立覆核模式、規劃抽樣或管理資料的經驗是否算職級。只做更新報表或拉檔的職缺，查有沒有接到品質或估計責任的安排。同城同級用實際時數、休假、輪值、交通、自付費及案期空窗核算，固浮比與給付按書面。"
+    },
+    {
+      "id": "survey",
+      "question": "有問卷回覆，可不可以先用 R 做正式估計？",
+      "answer": "可以先用紙面或獲准資料重算；能外推到哪要看抽樣框、回覆狀況和實際權重。輸出寫清母體與有效分母。政府統計資料使用或對外發布，依機關與調查程序。"
+    },
+    {
+      "id": "term",
+      "question": "會寫 Python，轉大氣或統計還缺什麼？",
+      "answer": "大氣端要能區分觀測、預報、內插與尺度，把異常來源講清楚。統計端需要解釋誰可被資料代表，以及改善的證據；先做能重算並交給同事複核的短報告。"
+    },
+    {
+      "id": "forecast",
+      "question": "平均預報誤差很小，還需要看什麼？",
+      "answer": "先查有號誤差是不是正負抵銷，另看絕對誤差、地點和有效資料覆蓋。這項檢查有助掌握哪裡需再驗；觀測之外的地點仍有資料限制。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年軟體或 AI 能替這兩種職缺做哪些工作？",
+      "answer": "R 的 weighted.mean 能用指定權重計算加權平均，程式也能按明確鍵值對時與畫圖。AI 可草擬分析說明，仍須由大氣研究者核觀測品質及沿用的預報版本，統計師查分母、權重與偏差。對外發布依相應團隊與機關權責。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "weather",
+      "title": "臺灣氣象模式、觀測與雇主",
+      "links": [
+        {
+          "label": "中央氣象署逐時氣象要素產品說明",
+          "href": "https://www.cwa.gov.tw/Data/data_catalog/2-3-2.pdf#page=4"
+        },
+        {
+          "label": "中央氣象署地面觀測資料",
+          "href": "https://climate.cwa.gov.tw/GroundObservation"
+        },
+        {
+          "label": "中央氣象署測站資料統計",
+          "href": "https://climate.cwa.gov.tw/MeasuringObservation"
+        },
+        {
+          "label": "中央氣象署氣候觀測溫度網格說明",
+          "href": "https://www.cwa.gov.tw/Data/data_catalog/2-3-7.pdf#page=3"
+        },
+        {
+          "label": "中央氣象署 TA HOPE 外場研究",
+          "href": "https://edu.cwa.gov.tw/PopularScience/wt/wt_32.html"
+        },
+        {
+          "label": "中央氣象署 CODiS",
+          "href": "https://codis.cwa.gov.tw/home"
+        },
+        {
+          "label": "《氣象法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0100003"
+        },
+        {
+          "label": "中央氣象署大氣觀測組駐點徵才",
+          "href": "https://www.es.ntnu.edu.tw/index.php/2026/06/12/1150612/"
+        },
+        {
+          "label": "中央大學全球大氣觀測與資料應用研究中心",
+          "href": "https://www.gaodarc.ncu.edu.tw/about"
+        },
+        {
+          "label": "中央氣象署季長期溫度與雨量預報說明",
+          "href": "https://www.cwa.gov.tw/Data/data_catalog/1-6-2.pdf#page=2"
+        },
+        {
+          "label": "大氣科學期刊：地面溫度預報偏差修正",
+          "href": "https://mopl.as.ntu.edu.tw/web/ASJ/45/45-1-2.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "statistics",
+      "title": "臺灣抽樣、統計與公務資料",
+      "links": [
+        {
+          "label": "主計總處人力運用調查摘要表",
+          "href": "https://enterprise.dgbas.gov.tw/STATSVY/Set/STATSVY/brief/A0351114.pdf#page=1"
+        },
+        {
+          "label": "《統計法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=T0040001"
+        },
+        {
+          "label": "主計總處工作內容介紹",
+          "href": "https://www.stat.gov.tw/public/data/dgbas03/bs1/%E5%AD%B8%E7%BF%92%E5%B0%88%E5%8D%80/%E7%B5%B1%E8%A8%88%E4%BA%BA%E5%93%A1%E5%B7%A5%E4%BD%9C%E5%85%A7%E5%AE%B9.pdf#page=2"
+        },
+        {
+          "label": "中央研究院統計科學研究所徵才",
+          "href": "https://www.stat.sinica.edu.tw/cht/index.php?act=announcement_recruit&code=view&dataid=13"
+        },
+        {
+          "label": "考選部 115 年高普考考畢試題",
+          "href": "https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx?e=115080&y=2026"
+        },
+        {
+          "label": "R stats 加權算術平均文件",
+          "href": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/weighted.mean.html"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "臺灣受僱薪資、口徑與研究聘任",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查統計方法",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部調查摘要",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/114summary.pdf#page=6"
+        },
+        {
+          "label": "勞動部 PSDN 114 完整表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部 PSDN 114 表 15",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=142"
+        },
+        {
+          "label": "國科會補助專題研究計畫研究人力約用注意事項",
+          "href": "https://law.nstc.gov.tw/LawContent.aspx?id=FL028686"
+        }
+      ]
+    }
+  ]
+}

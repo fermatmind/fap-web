@@ -1,0 +1,540 @@
+{
+  "pairId": "stone-cutters-and-carvers-manufacturing-vs-tile-and-stone-setters",
+  "locale": "zh",
+  "title": "石材切割与雕刻工 vs 瓷砖和石材铺设工：厂里交了合格板，为什么到了检修口还要等？",
+  "shortTitle": "石材切割与雕刻工 vs 瓷砖和石材铺设工",
+  "description": "比较石材制造的订单公差与地面饰面的净口、排版、进场质量和接缝，核车间与施工岗位的进入路径。",
+  "regionLabel": "中国大陆求职参照",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "一块带倒角的石板与订单图完全对得上，到了走廊却把检修口遮住一条。加工师傅手里的任务是把该款异形板做对、把实测与表面报告留齐；瓷砖和石材铺设工在交付地面时要看净口、基面、排版和相邻缝隙是否匹配。想在相对固定的车间围绕工单做出成品，先看制造；偏好多个专业交错的现场并愿为整片饰面收口负责，先看铺设。遇界面改图，找设计、生产和施工各自的有权角色确认。",
+    "roleA": {
+      "badgeTitle": "石材切割与雕刻工（制造类）",
+      "riasecLabel": "霍兰德 RAC",
+      "aliases": "石材加工工、异形件加工",
+      "keywords": "订单图、成品样板、尺量检验、量值"
+    },
+    "roleB": {
+      "badgeTitle": "瓷砖和石材铺设工",
+      "riasecLabel": "霍兰德 RCA",
+      "aliases": "铺贴工、陶瓷饰面装饰工",
+      "keywords": "排版图、检修口、完成面、接缝"
+    },
+    "interviewBoundaryTitle": "面试先问清两件事",
+    "interviewBoundaryQuestions": [
+      "有没有定制异形板，什么工序会决定可见面和可追溯的实测记录？",
+      "我负责地面砖、天然石材地面还是墙面？谁确认基面、净口与铺设界面？"
+    ],
+    "riasecBoundaryNote": "制造向量前三及简码 RAC；铺设向量前三 RCA、简码 RC。实物任务有交集，艺术型和常规型的先后只可用于自查喜好，不表示证书、现场判断或装饰能力。"
+  },
+  "topology": {
+    "title": "同一块板对两幅有不同用途的图",
+    "summary": "订单图回答这块板做没做成，现场图回答它能否对应预留空间。两个图都对到各自时点，才能判断要补哪边的资料。",
+    "ariaLabel": "石材切割与雕刻工（制造类）与瓷砖和石材铺设工的交接图",
+    "leftZoneTitle": "石材切割与雕刻工（制造类）",
+    "rightZoneTitle": "瓷砖和石材铺设工",
+    "centerZoneTitle": "走廊检修口被石板遮边",
+    "leftSteps": [
+      {
+        "title": "从订单识别可见面与外形",
+        "detail": "制造以工单和质量约定接单。料件图可以给转角、边部和表面要求，做定制时留客户审批及厂内接受的版本。"
+      },
+      {
+        "title": "按工件形成检验原值",
+        "detail": "加工岗位在真实工作中完成切割或造型并向质检交尺寸、表面和编号。一次量值达到图约值只能报告那一项。"
+      },
+      {
+        "title": "把差异交回订单协调",
+        "detail": "用户要变更应先确认设计输入、变更时点及新旧件，不能用一张现场照片直接代替生产新工单。未出具的厂检和发运另记。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "看到的不只是这块板",
+        "detail": "铺设工的产出是完成面，要接收地盘或工作面并核基面、边界、净口与当前排版。相邻地砖、设备和通道都影响界面。"
+      },
+      {
+        "title": "核材料进场与分区外观",
+        "detail": "按品类查进场验收资料及试排版本，位置、接缝与可见面条件按设计。现场质检报告不能回填生产尺寸。"
+      },
+      {
+        "title": "把工作面影响说清楚",
+        "detail": "发现遮挡时报告图号、区域和量值，明示哪项待设计协调，哪项仍由施工质量或监理签认。经办只按批准资料更新。"
+      }
+    ],
+    "upperBridge": {
+      "title": "单件合格有条件",
+      "line1": "量值对订单期望和工件号",
+      "line2": "铺设按空间、设计与检验批"
+    },
+    "lowerBridge": {
+      "title": "同一数字的用途",
+      "line1": "拟改尺寸交厂内核新单",
+      "line2": "净口冲突交项目设计复核"
+    }
+  },
+  "matrix": {
+    "title": "关键工作差异",
+    "summary": "车间寻找图样到工件的稳定反馈。铺设班组工作范围延伸到工区和别的专业，交接时要能说清同一块料还缺哪一项位置或材料凭据。",
+    "roleAColumn": "石材切割与雕刻工（制造类）",
+    "roleBColumn": "瓷砖和石材铺设工",
+    "expandButtonLabel": "展开其余3行",
+    "collapseButtonLabel": "收起扩展对照",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "可核交付",
+        "roleA": "符合订单的不同规格石件、成品实测、返件记录。",
+        "roleB": "砖或石材完成面、排版、接缝及报验材料。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "工作单位与节奏",
+        "roleA": "石材成品厂、装饰材料商的加工线或定制工房；按排产和到料。",
+        "roleB": "建筑装饰专业队、门店安装或项目班组；按工区移交和工期。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一线工具与材料",
+        "roleA": "从制造图与实物对照，工作对象包括锯切、研磨抛光设备、量具、首件及样板。工艺按实际岗位及授权。",
+        "roleB": "地面板块用靠尺、楔形塞尺等量检；玻化砖或石板的批次、排版和基层、接口材料对应到铺贴工区。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "决定谁签",
+        "roleA": "制造人员交真实产品，厂检与出货由工厂相应人员签；改图走变更。",
+        "roleB": "班组交实际完工和偏差，质量人员核、监理及建设方按权责签。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "环境与劝退代价",
+        "roleA": "设备声、站立、粉尘、紧急小单换班，问劳动防护与返修怎么算。",
+        "roleB": "重复搬料、室内装修交叉及低位姿势，等基层验收或别班交接时核工时。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "可见的入行材料",
+        "roleA": "能按图跟师做件或量检，通过岗位安全带教和质量培训，不套项目验收资质。",
+        "roleB": "先看做地砖、石材还是墙面。镶贴工技能评价和企业入场要求逐项查。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "薪档核查维度",
+        "roleA": "熟悉重复量产和定制异形件不同工作量，问哪种独立职责纳入工资。",
+        "roleB": "核工人可否承担一间房的排版、收口记录或带队，问结算按何项目。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "转岗再学什么",
+        "roleA": "转工地需学实际工作面、工序交接与净口限制。",
+        "roleB": "转工厂要补订单图、零件公差、批件及厂内质检。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "石板厂内有测量值，现场净口少了八毫米",
+    "summary": "模拟专项进场，厂里按现行订单留料长，走廊现场图在检修口写了另一组净宽。两组记录均为独立材料。",
+    "triggerLabel": "触发条件：",
+    "triggerBody": "会签前有人建议按厂检结果取消净口冲突，避免延期。",
+    "triggerCaveat": "纯纸面核尺寸与状态，无切片、安装、测量现场或修工艺。",
+    "rows": [
+      {
+        "stage": "订单图适用范围",
+        "roleLabel": "石材切割与雕刻工（制造类）",
+        "tone": "roleA",
+        "verifiedFacts": "N1 原长398毫米，N2 原长401毫米。订单验收区间395至400毫米。",
+        "openGaps": "厂检批准与实物流转未知，N2 待工厂质量复核。",
+        "actionAndApproval": "工厂质检主管复核，授权订单检验员记实测与判据。"
+      },
+      {
+        "stage": "检修口的净口复核",
+        "roleLabel": "瓷砖和石材铺设工",
+        "tone": "roleB",
+        "verifiedFacts": "P1 现场净宽390毫米对应N1长398毫米；P2净宽404毫米对应N2长401毫米。",
+        "openGaps": "P1 有尺寸冲突。两项实际安装和工作面放行均待有权确认。",
+        "actionAndApproval": "设计协调负责人核冲突，现场资料员依授权存两图和原量值。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "更新状态前核对的证据",
+    "recoveryAcceptanceCriteria": "由工厂核图与产品原值；项目核设计确认及现场界面，再判断是否提交审批。实际放行和安装没有对应凭据就保留未知。",
+    "defenseLayerNote": "在两份记录间用工件号关联并写各自适用范围，不抹掉版本差。"
+  },
+  "payAndCerts": {
+    "title": "高难异形件与现场排版怎样进入薪档",
+    "summary": "工厂可能按合格件，铺设可能按结算面积或班次。谈定级时问是否能独立负责厂内图样与客户质检，或到现场核净口与样板。",
+    "salaryHeading": "薪资口径与报价构成",
+    "salaryBody": "国统局2025年全国规上企业表7生产制造及有关人员，制造业79,182元/年、建筑业69,081元/年。是全国同期同单位的行业参考，不能给两个工种做同城差额。劳务外包的归口另看单位。\n\n车间拆底薪、首件设定、异形加价、晚班和返件；铺设拆日工、面积、边角或收口、样板、二次进场及未交面等待。问是否由同一主体签约和考核。\n\n把保证年现金和达到目标时的年现金统一到税前，给固定占比及浮动条件；另算一年实际的作业与等工时间、食宿及保险。",
+    "certs": [
+      {
+        "name": "制造产品与现场项目标准",
+        "officialScope": "GB/T 18601—2024为天然花岗石建筑板材产品的推荐性标准，2025年5月1日实施。建筑地面砖、大理石花岗石面层在 GB 50209 按不同条目处理。",
+        "workplaceBoundary": "现场项目冲突以2023年起的 GB 55032现行强制规范为准。不能用产品标准销掉现场界面复核或用工取证。",
+        "verificationTips": "面试时找实物产品范围和拟做部位，《职业分类大典》分类只用于辨工种。",
+        "officialLinks": [
+          {
+            "label": "职业分类大典 石材生产工",
+            "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=418",
+            "note": "2022版PDF第418页，6-15-02-03涵盖石材开采、加工等不同工种，本组只看工厂加工和雕刻环节。"
+          },
+          {
+            "label": "GB/T 18601—2024 天然花岗石建筑板材登记",
+            "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=5F17AA7ADC2D3B9F06B527174687E2AB",
+            "note": "现行推荐性国标，2025年5月1日实施。只引标准名称、适用产品和版本登记，无可直达全文时不引公差数。"
+          },
+          {
+            "label": "GB 50209—2010 地面砖面层与石材面层",
+            "href": "https://jncc.jinan.gov.cn/cms_files/jcms1/web19/site/attach/0/b0b0fb7faa5342c49061445cfae5da53.pdf?fileName=b0b0fb7faa5342c49061445cfae5da53.pdf#page=56",
+            "note": "PDF第56至59页第6.2及6.3节分别核砖面层和大理石花岗石地面面层的材料、外观及记录。仅取验收资料对象，日期与强制优先见现行规范。"
+          },
+          {
+            "label": "住建部发布 GB 55032—2022 建筑与市政工程施工质量控制通用规范",
+            "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2024/art_17339_767714.html",
+            "note": "公告号2022年第117号，2023年3月1日实施，全条文强制，覆盖冲突条款及公布废止清单。"
+          }
+        ]
+      },
+      {
+        "name": "铺设培训、技能评价及签认",
+        "officialScope": "大典装饰装修工列陶瓷饰面装饰工等任务。北京人社有镶贴工技能评价登记样本，实际用工及当前报名资格核属地。",
+        "workplaceBoundary": "技能评价说明业务能力，项目签字依施工质量流程。企业防护培训、另有特殊兼岗时的操作资格及等级评价分层。",
+        "verificationTips": "先问雇主要哪类培训、选什么等级，是否带协作班组，谁确认现场图和材料。",
+        "officialLinks": [
+          {
+            "label": "职业分类大典 装饰装修工",
+            "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=545",
+            "note": "2022版PDF第545页装饰装修工6-29-04-01，含陶瓷饰面装饰工、地坪铺装工，不能普遍等同任一种项目签审或国外固定职业。"
+          },
+          {
+            "label": "北京人社职业技能评价登记",
+            "href": "https://rsj.beijing.gov.cn/ywsite/zyjd/zyjd_jnrd/zyjd_djzc/zjba_yrdw/202103/t20210326_2323725.html",
+            "note": "装饰装修工、镶贴工条目，只证明当地存在评价实例，实际招生和受理状态另核。"
+          },
+          {
+            "label": "《建设工程质量管理条例》",
+            "href": "https://xzfg.moj.gov.cn/front/law/detail?LawID=537",
+            "note": "2019年二次修订，第16、28至33、37条分别核验收组织、材料与隐蔽检查、职工教育培训和监理签认。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "招聘与工作交接",
+    "interviewChecklistQuestions": [
+      {
+        "label": "产品与项目",
+        "question": "实际做重复规格还是现场收边，一批料从谁处领图，设计变更怎样回来？"
+      },
+      {
+        "label": "工资与工时",
+        "question": "边角、现场协调、重做及等基面是否计薪，折算面积按哪个书面量？"
+      },
+      {
+        "label": "负责哪张表",
+        "question": "工厂怎么定检验通过，现场谁核排版和填项目报验材料？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "分别读出工件宽度和通道净口",
+    "summary": "选另一份工单时不用先看职名，找一张成品检验和一张已确认的现场排版，写出任务不一样在哪里。",
+    "skillsHeading": "技能准备",
+    "skillsOptions": [
+      {
+        "id": "skills-1",
+        "track": "roleA",
+        "label": "订单图上读限值",
+        "summary": "明确边、方向和范围，量值与图版必须同一张。",
+        "interviewQuestions": [
+          "首件的尺寸和外观谁负责复核？"
+        ]
+      },
+      {
+        "id": "skills-2",
+        "track": "roleA",
+        "label": "移交出厂状态",
+        "summary": "知道生产完成、检验过和发运每一步各用什么记录。",
+        "interviewQuestions": [
+          "检验工作是本岗位任务还是质量部门接手？"
+        ]
+      },
+      {
+        "id": "skills-3",
+        "track": "roleB",
+        "label": "查净口与完成面",
+        "summary": "先对尺度和工件匹配，再把冲突给设计协调。",
+        "interviewQuestions": [
+          "会接到哪些工作面交接与净口图？"
+        ]
+      },
+      {
+        "id": "skills-4",
+        "track": "roleB",
+        "label": "说清没证的状态",
+        "summary": "写明放行、安装和验收待证，能为异常找归口。",
+        "interviewQuestions": [
+          "监理、设计和施工谁核不同表？"
+        ]
+      }
+    ],
+    "conditionsHeading": "工作条件",
+    "conditionsOptions": [
+      {
+        "id": "conditions-1",
+        "track": "roleA",
+        "label": "排产和异形单",
+        "summary": "比较量产、定制、小批换线和质量退回节奏。",
+        "interviewQuestions": [
+          "更换产品或返件时的工时如何记？"
+        ]
+      },
+      {
+        "id": "conditions-2",
+        "track": "roleB",
+        "label": "交叉施工",
+        "summary": "查看现场不同工序间的空档和走动范围。",
+        "interviewQuestions": [
+          "铺设迟于设备工班时多久通知和结算？"
+        ]
+      },
+      {
+        "id": "conditions-3",
+        "track": "roleB",
+        "label": "现场劳保",
+        "summary": "核实际材料重量、控制粉尘和防护培训。",
+        "interviewQuestions": [
+          "防护用品、通勤及安全培训由谁提供？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "有没有定制异形板，什么工序会决定可见面和可追溯的实测记录？",
+      "我负责地面砖、天然石材地面还是墙面？谁确认基面、净口与铺设界面？"
+    ],
+    "crossTrackNote": "车间转铺设先看他班交接和设计变更；铺设转制造先练原始量值和图号的可追性。",
+    "offlinePrintHint": "打印一张空白索引，分别置制造图、现场图及当前允许写入的状态。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "5 分钟算尺寸合格或净口冲突",
+    "summary": "任选一轨写纸面差异单。列行号、截点、版本、毫米和本轨分母，注明谁核、谁录、原件留在哪。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可对照的公开原件：",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "离线题面：",
+    "factSummarySegments": [
+      {
+        "text": "D6 周二 14:10，订单 F2、现场 G3。厂内两件，N1 长398毫米、N2长401毫米。订单区间395至400毫米，含端点。"
+      },
+      {
+        "text": "P1净宽390毫米对应N1，P2净宽404毫米对应N2；尺寸余量＝净宽减石板长度。材料未给厂检签发、发货，也未给实际安装或放行。"
+      },
+      {
+        "text": "工厂质检主管核A，授权订单检验员录。设计协调负责人核B，现场资料员依授权录。各留图及原量值。"
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "GB/T 18601—2024 天然花岗石建筑板材登记",
+        "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=5F17AA7ADC2D3B9F06B527174687E2AB",
+        "note": "现行推荐性国标，2025年5月1日实施。只引标准名称、适用产品和版本登记，无可直达全文时不引公差数。"
+      },
+      {
+        "label": "GB 50209—2010 地面砖面层与石材面层",
+        "href": "https://jncc.jinan.gov.cn/cms_files/jcms1/web19/site/attach/0/b0b0fb7faa5342c49061445cfae5da53.pdf?fileName=b0b0fb7faa5342c49061445cfae5da53.pdf#page=56",
+        "note": "PDF第56至59页第6.2及6.3节分别核砖面层和大理石花岗石地面面层的材料、外观及记录。仅取验收资料对象，日期与强制优先见现行规范。"
+      }
+    ],
+    "rubricTitle": "每轨检查四项",
+    "rubricHeading": "交卷核对",
+    "rubricPassRule": "任选一轨，完成共用两项与本轨两项即通过。",
+    "rubricItems": [
+      "共用：写 D6、周二14:10、本轨版次及本轨分母，毫米单位。",
+      "共用：复核和登记分别标人，保留图、原值和截点。",
+      "A轨：合格1/2件，N2超上限1毫米。",
+      "A轨：厂检签发、实际发货均未知。",
+      "B轨：P1负8、P2正3毫米，冲突1/2处。",
+      "B轨：实际安装、放行状态均未知。"
+    ],
+    "taskA": {
+      "title": "判订单两件长度",
+      "instruction": "写通过比例，N2超上限多少，列厂检签发和发货状态、责任。"
+    },
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "D6 周二14:10，按订单 F2，两件中 N1 长度合格，达 1/2 件；N2 超400毫米上限1毫米。实际厂检签发与发货均未知。工厂质检主管凭订单图和两份原值复核，授权订单检验员在该截点登记，保留工件号供下一轮复查。量值据工件分别存档，与工厂质量签发时间放在两个字段。 一并保留 F2 订单原图、两件原值和收件截点。",
+    "taskB": {
+      "title": "判两个净口是否冲突",
+      "instruction": "算余量与冲突比例，列实际安装和放行未知，写核录的角色。"
+    },
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "D6 周二14:10，按现场 G3，P1 净宽减板长为负8毫米，P2为正3毫米；冲突1/2处。实际安装及放行均未知。请设计协调负责人核G3与订单 F2 的影响，现场资料员按授权登记与保留两图、截点和量值，不从净口结果填工程批准。将两处标在各自区段的待核页，保留现场图的接收与生效痕迹。"
+  },
+  "tools": {
+    "title": "按下一步行动选工具",
+    "summary": "这次选岗资料是按单成件或按现场成面，选与下一个问题对应的工具。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "方向未定",
+        "meta": "60 题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "description": "查图样、成品和界面任务哪个更吸引你。",
+        "purposeHint": "60题用于兴趣未定。",
+        "ctaLabel": "看职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "条件核对",
+        "meta": "94 题",
+        "tone": "roleB",
+        "title": "职业测试",
+        "description": "比较车间批次及现场跨班组工作。",
+        "purposeHint": "94题帮助核对工作方式。",
+        "ctaLabel": "核对工作方式",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "继续比岗",
+        "meta": "两岗对照",
+        "tone": "neutral",
+        "title": "双岗对比",
+        "description": "再找现场材料、装修或石材质检方向。",
+        "purposeHint": "适合需要新岗位对照。",
+        "ctaLabel": "重选对比岗位",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "准备面试",
+        "meta": "探索工作表",
+        "tone": "accent",
+        "title": "职业探索工作表",
+        "description": "记实际岗位哪类图、谁签和什么计钱。",
+        "purposeHint": "谈工前确认实际条件。",
+        "ctaLabel": "记录面试问题",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "继续看两岗档案",
+    "profileLinks": [
+      {
+        "label": "石材切割与雕刻工（制造类）",
+        "href": "/zh/career/jobs/stone-cutters-and-carvers-manufacturing"
+      },
+      {
+        "label": "瓷砖和石材铺设工",
+        "href": "/zh/career/jobs/tile-and-stone-setters"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "天然花岗石板产品标准可以用来验整段地面吗？",
+      "answer": "产品合格只是地面验收的一类输入。还要看地面适用章节、设计、部位和项目质量记录。"
+    },
+    {
+      "id": "faq-2",
+      "question": "检修口冲突可由铺设工改工厂图吗？",
+      "answer": "交接冲突后先找有权设计协调和施工质量人员。工厂要收到有效新订单，不允许把现场意见当已批准改图。"
+    },
+    {
+      "id": "faq-3",
+      "question": "同是铺贴，墙面与走廊地面要求一致吗？",
+      "answer": "先分面层及评审对象；施工法规和标准可能不同。面试看班组负责哪一种部位、是否要同时维护两套资料。"
+    },
+    {
+      "id": "faq-4",
+      "question": "异形单和收口都加钱吗，怎么判断报价？",
+      "answer": "加工岗先划出每月保证额、异形合格计件和换单补偿。铺装岗另列固定工日、复杂收口或确认面积加价，明确返工由谁确认。问独立工单或工区接口如何纳入调档；长期只转板、递料且没有质检或交付反馈，要问是否有带教。把两份同城同级书面 Offer 换成同一周期税前保证/目标现金及同一有薪天数。"
+    },
+    {
+      "id": "faq-5",
+      "question": "2026 年能用工具找两张图的冲突吗？",
+      "answer": "可对授权图表找版次、尺寸和净空的字段差，不自动判定实际可用。设计修改、板材放行与完工验收各取有权签认。"
+    },
+    {
+      "id": "faq-6",
+      "question": "成品板被重新编号会影响求职吗？",
+      "answer": "发现错号就能追工件、图、量值和发运回执的人更容易讲清实际交付。职位是否按这个职责定级请对照书面招聘。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "cn-docs",
+      "title": "中国大陆原件与实务样本",
+      "links": [
+        {
+          "label": "职业分类大典 石材生产工",
+          "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=418",
+          "note": "2022版PDF第418页，6-15-02-03涵盖石材开采、加工等不同工种，本组只看工厂加工和雕刻环节。"
+        },
+        {
+          "label": "职业分类大典 装饰装修工",
+          "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=545",
+          "note": "2022版PDF第545页装饰装修工6-29-04-01，含陶瓷饰面装饰工、地坪铺装工，不能普遍等同任一种项目签审或国外固定职业。"
+        },
+        {
+          "label": "GB/T 18601—2024 天然花岗石建筑板材登记",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=5F17AA7ADC2D3B9F06B527174687E2AB",
+          "note": "现行推荐性国标，2025年5月1日实施。只引标准名称、适用产品和版本登记，无可直达全文时不引公差数。"
+        },
+        {
+          "label": "GB 50209—2010 地面砖面层与石材面层",
+          "href": "https://jncc.jinan.gov.cn/cms_files/jcms1/web19/site/attach/0/b0b0fb7faa5342c49061445cfae5da53.pdf?fileName=b0b0fb7faa5342c49061445cfae5da53.pdf#page=56",
+          "note": "PDF第56至59页第6.2及6.3节分别核砖面层和大理石花岗石地面面层的材料、外观及记录。仅取验收资料对象，日期与强制优先见现行规范。"
+        },
+        {
+          "label": "住建部发布 GB 55032—2022 建筑与市政工程施工质量控制通用规范",
+          "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2024/art_17339_767714.html",
+          "note": "公告号2022年第117号，2023年3月1日实施，全条文强制，覆盖冲突条款及公布废止清单。"
+        },
+        {
+          "label": "《建设工程质量管理条例》",
+          "href": "https://xzfg.moj.gov.cn/front/law/detail?LawID=537",
+          "note": "2019年二次修订，第16、28至33、37条分别核验收组织、材料与隐蔽检查、职工教育培训和监理签认。"
+        },
+        {
+          "label": "北京人社职业技能评价登记",
+          "href": "https://rsj.beijing.gov.cn/ywsite/zyjd/zyjd_jnrd/zyjd_djzc/zjba_yrdw/202103/t20210326_2323725.html",
+          "note": "装饰装修工、镶贴工条目，只证明当地存在评价实例，实际招生和受理状态另核。"
+        },
+        {
+          "label": "国家统计局2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "2026年5月15日公布。教育表2/5为所有岗位；表7生产制造及有关人员制造业79,182、建筑业69,081元/年；不可直接报具体工种价格。"
+        }
+      ]
+    },
+    {
+      "id": "identity-tasks",
+      "title": "固定职业境外任务参照",
+      "links": [
+        {
+          "label": "美国 O*NET 石材切割与雕刻工",
+          "href": "https://www.onetonline.org/link/summary/51-9195.03",
+          "note": "仅证制造端加工、成品尺寸和表面职责。"
+        },
+        {
+          "label": "美国 O*NET 瓷砖和石材铺设工",
+          "href": "https://www.onetonline.org/link/summary/47-2044.00",
+          "note": "不同铺设表面和现场对位的固定职业任务。"
+        }
+      ]
+    }
+  ]
+}

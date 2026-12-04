@@ -1,0 +1,592 @@
+{
+  "pairId": "photonics-engineers-vs-physicists",
+  "locale": "zh-TW",
+  "title": "光電研發工程師 vs 物理研究人員：規格能不能過，還是要改研究假設？",
+  "shortTitle": "光電研發工程師 vs 物理研究人員",
+  "description": "以工研院及中研院的臺灣用人證據、校正紀錄與勞動部薪資，對照工程驗收及物理研究，試做可重算的兩軌備忘。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "同一份觀察資料接近預期，光電研發工程師要查是否符合指定規格、能否簽到下一版；物理研究人員要追觀察和模型怎麼差、還有哪些解釋。前者交規格、版本及驗收證據，後者交假設、可重算結果和限制。工研院的光學工程樣本及中研院物理所的不同研究層級反映兩種用人方式，以實際招募需求確認學歷、是否帶案和發表責任。",
+    "roleA": {
+      "badgeTitle": "光電研發工程師",
+      "riasecLabel": "何倫 RIC",
+      "aliases": "職缺搜尋可從：光學工程師、光機研發、感測系統研發",
+      "keywords": "規格、版本、校正、驗收"
+    },
+    "roleB": {
+      "badgeTitle": "物理研究人員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "職缺搜尋可從：研究助理、研究技師、博士後、物理研究員",
+      "keywords": "假設、原始資料、差異、重算"
+    },
+    "interviewBoundaryTitle": "先查規格承辦與研究責任的層級",
+    "interviewBoundaryQuestions": [
+      "這份工作負責規格、實驗驗證還是量產移交？誰核哪個版本？",
+      "會管理資料、執行研究、還是獨立提問和申請計畫？發表由誰決定？"
+    ],
+    "riasecBoundaryNote": "何倫碼依本站職業興趣向量前三碼排列。可用來辨認感興趣的工作活動；學歷、聘任與授權另查實際條件。"
+  },
+  "topology": {
+    "title": "同一批量測紀錄走兩種查核",
+    "summary": "工程線比規格、版次及校正證據；研究線比模型、重算過程及條件。共用可追溯的資料時，工程主管核交件，研究主持人核解釋與後續研究，兩份結論的可採用範圍分記。",
+    "ariaLabel": "光電研發工程師與物理研究人員的文件交接",
+    "leftZoneTitle": "光電研發工程師",
+    "leftSteps": [
+      {
+        "title": "看規格與有效來源",
+        "detail": "確認版次和能用的量測紀錄"
+      },
+      {
+        "title": "比界線並揭露缺口",
+        "detail": "暫定結果和放行證據分開"
+      },
+      {
+        "title": "送工程主管",
+        "detail": "保留合格條件與當前版"
+      }
+    ],
+    "centerZoneTitle": "工作交接",
+    "upperBridge": {
+      "title": "交可追查數據",
+      "line1": "同筆來源、單位、版次",
+      "line2": "缺失紀錄須標待核"
+    },
+    "lowerBridge": {
+      "title": "回傳各自的結論",
+      "line1": "規格判讀與模型差異",
+      "line2": "註明各自核准者"
+    },
+    "rightZoneTitle": "物理研究人員",
+    "rightSteps": [
+      {
+        "title": "寫模型預期",
+        "detail": "鎖條件、單位與重算版本"
+      },
+      {
+        "title": "標差異與說法限制",
+        "detail": "辨認資料量及缺校正依據"
+      },
+      {
+        "title": "送研究主持人",
+        "detail": "討論後續工作，不先改模型"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "比較八種工作差異",
+    "summary": "兩邊都可能讀光學、分析數據和寫程式。用評估標準、證據與責任分線，比用「實驗室」一個地點辨職業清楚。",
+    "roleAColumn": "光電研發工程師",
+    "roleBColumn": "物理研究人員",
+    "expandButtonLabel": "展開其餘 3 項",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "主要產出",
+        "roleA": "做光學感測模組或光機設計，交設計版次、光路模型和感測模組的驗證報告。模組換代時寫可驗的條件、允收門檻和缺證狀態。",
+        "roleB": "把問題化成可重算的模型或觀察，交資料、圖表、假設和暫時說法。發現反例時保留原資料及推論形成之前的版本。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "看數字怎麼問",
+        "roleA": "先問哪一版有權使用，接著對規格、樣品、單位和校正。資料顯示暫符條件時，另查這次是否有足夠證據完成公司驗收。",
+        "roleB": "先寫預測，再比較資料與模型。別把曲線差異都歸成偏誤，也別為符合預期丟掉資料。說明資料量、選擇規則與有待確認的其他解釋。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "現場與對象",
+        "roleA": "和機構、電子、品保、其他研發及產品端對設計取捨。有製造轉接時還要談一致性、成本、測試工時與變更所需的文件。",
+        "roleB": "在學術或產業研究組和實驗、理論、計算人員協作；研究會議會問為什麼採這種模型。共同作者、資料管理和研究主持各有權責。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "學歷與年資",
+        "roleA": "工研院感測系統中心的光學工程師範例列碩士或博士、相關光電電機電子物理等背景，工作經驗不拘。應徵者仍要說清楚做過的設計及如何驗證。",
+        "roleB": "中研院物理所研究助理個別樣本接受相關學士、碩士；正式研究人員徵聘明列博士或相當學歷與適當博士後經歷。研究技師另依博士或相當學經歷與相關研究、技術專長查。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "工具與交件責任",
+        "roleA": "例如用 Zemax OpticStudio 核光學模型與斑點圖，並保留光機版本、預定條件及感測模組的測試報表。工具是例子，雇主指定的環境及核准程序另核。",
+        "roleB": "用 R 或同類程式工具保留載入資料、統計與作圖過程；記模型、參數來源及版本。維護計算環境以便同組成員重算，解釋仍需要研究脈絡。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "學會什麼才能換線",
+        "roleA": "工程轉研究可以帶系統知識、量測臨界和資料治理。另練獨立問題、文獻解釋與證據可重算，分清已複核與待驗證結論。",
+        "roleB": "物理轉工程可帶建模與不確定度概念，另補規格拆解、限制、品質管理，以及和製造交文件的實務，能從研究代表作中拆出一次落地驗收。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "權限與報告",
+        "roleA": "有設計建議或跑完試驗，仍未必能更改規格或決定對外交付。查測試、設計凍結、工程放行所需簽核；特殊設備依適用安全制度。",
+        "roleB": "助理可整理資料，研究主持及團隊需複核結果。做過重算不能自行變更原始資料、作者次序或承諾發布，依合作與資料規則辦理。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "工作代價",
+        "roleA": "有時大部分工期在比不同版、補測試和協調交貨。若只想專注理論，先問每天實際做設計、驗收或現場溝通的比重。",
+        "roleB": "成果在投稿及審查週期受到不確定性。聘任或計畫型工作須核聘期，以及續約和研究資源；不會每次多做一輪就得到同一答案。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "試算落在規格內，研究模型仍差兩點",
+    "summary": "編造案例：一份紙面報表含兩筆可回查觀察，另一份表多一筆但未核。工程和研究都不可把來歷不同的數字當同一批證據。",
+    "triggerLabel": "可用 vA，vB 有未核紀錄：",
+    "triggerBody": "可用報表 vA 有 41、43 兩筆無單位練習數；未核 vB 多出 44。工程暫看平均值 42±1，模型預測 40。這一批的校正證明未附，沒有正式放行或更新模型。",
+    "triggerCaveat": "以下值僅為演算用，完全不對應真實儀器、材料或設備設定。",
+    "rows": [
+      {
+        "stage": "先釐清來源",
+        "roleLabel": "工程文件承辦",
+        "tone": "roleA",
+        "verifiedFacts": "有效 vA 兩筆可回查，vB 在審。",
+        "openGaps": "新數字 44 無來源；未附這批對應的校正證明。",
+        "actionAndApproval": "暫保留 vB 供查，僅採 vA 算示意結果。"
+      },
+      {
+        "stage": "規格解讀",
+        "roleLabel": "光電研發工程師",
+        "tone": "roleA",
+        "verifiedFacts": "平均 42 在含端點的 41～43。",
+        "openGaps": "校正證明缺，不能形成正式驗收紀錄。",
+        "actionAndApproval": "把規格比較及缺件交工程主管；維持未放行。"
+      },
+      {
+        "stage": "研究判讀",
+        "roleLabel": "物理研究人員",
+        "tone": "roleB",
+        "verifiedFacts": "平均 42 比模型 40 高 2。",
+        "openGaps": "兩筆無法建立完整不確定度，差異原因及校正未知。",
+        "actionAndApproval": "交研究主持人看現有證據及下一步，不更新模型。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "誰能核哪份結論？",
+    "recoveryAcceptanceCriteria": "工程備忘列規格、版次、結果、校正證據缺口及覆核人。研究備忘記模型差異、重算來源與限制。補資料後再由負責人核採用範圍；工程放行和改研究模型各有版本。",
+    "defenseLayerNote": "平均值能重算，正式驗收或支撐模型修正還要有合適的來源、條件和複核。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資與資格怎麼看？",
+    "summary": "兩邊都可能進研究單位，但製造研發、企業制度、學術研究和專案聘期不同，要用相應產業及職類。",
+    "salaryHeading": "電機電子工程廣組及研究人員廣組的行業樣本",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3，電機、電子工程師的 114 年 7 月平均經常性薪資新臺幣 75,649 元，113 年全年均在職者平均薪資所得 140.6 萬元。表 5 電腦、電子產品及光學製品製造業子欄為 70,471 元及 135.4 萬元。數理工程及地球科學研究人員在表 3 為 76,607 元及 111.6 萬元，表 15 研究發展服務業子欄為 76,900 元及 111.9 萬元。含多種職業、產業及年資，光電研發、單一物理領域與研究助理聘期均無法從這些平均直接推；也不可換算成美國同名職業。\n\n工程職先拆本薪、職等、保障月數和變動績效，另查移交或出差安排。研究職問聘期、每次續聘如何、是否由計畫負擔及有無年終；論文、差旅或材料補助要照制度核，不自動累計成薪資。\n\n同城同年資比較要把保證所得和聘用期間對齊，分列需要承擔的額外工作。詢問能否由協助測試升到管規格、驗收，或由整理資料走到研究設計、著作與計畫。只有填表或代作圖的機會，不能推定長期會拿到設計、分析或發表責任。",
+    "certs": [
+      {
+        "name": "中研院物理所研究職與研究技師聘任",
+        "officialScope": "中研院物理所對研究人員及研究技師分列不同資格。助理另以計畫徵件條件為據。",
+        "workplaceBoundary": "符合學歷可申請指定職缺，獨立研究、主持計畫與發表依研究單位及進用層級負責。",
+        "verificationTips": "查職等、學經歷、相關著作、推薦信及甄選公告，問何種貢獻計入聘任或續聘。",
+        "officialLinks": [
+          {
+            "label": "中研院物理所｜研究人員與研究技師條件",
+            "href": "https://www.phys.sinica.edu.tw/brow.php?fid=9&id=72"
+          },
+          {
+            "label": "中研院物理所｜研究助理徵才",
+            "href": "https://www.phys.sinica.edu.tw/job_detail.php?id=773"
+          }
+        ]
+      },
+      {
+        "name": "校正服務與量測證明",
+        "officialScope": "國家度量衡標準實驗室認證證書續頁分列校正件、校正範圍、量測條件與最小不確定度等資料。",
+        "workplaceBoundary": "服務範圍屬機構和工作條件，與單一新人會作圖或新增表格無直接關係。一般職缺的專案分派另查雇主。",
+        "verificationTips": "核校正紀錄是否對應需要確認的儀器、日期、適用範圍及版次；驗收由適用的權責人決定。",
+        "officialLinks": [
+          {
+            "label": "國家度量衡標準實驗室｜校正認證範圍",
+            "href": "https://www.nml.org.tw/images/N0688-20250924C.pdf#page=45"
+          },
+          {
+            "label": "工研院｜感測系統中心光學工程師徵才",
+            "href": "https://www.1111.com.tw/job/98836939/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "對照書面聘用與工作指派",
+    "interviewChecklistQuestions": [
+      {
+        "label": "聘期和給付",
+        "question": "聘期有多久，固定與績效的書面條件分別是什麼？"
+      },
+      {
+        "label": "工程主責",
+        "question": "會設規格、文件移交還是只整理測試結果，誰簽放行？"
+      },
+      {
+        "label": "研究層級",
+        "question": "研究助理、研究技師及研究人員的成果各由誰評？"
+      },
+      {
+        "label": "量測文件",
+        "question": "如何確認資料及校正能用，何時回到原件再查？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "想做的技能、能接受的條件分開選",
+    "summary": "把想做的判斷和能接受的聘期、工期分開列，各找一項工作事實核對。",
+    "skillsHeading": "技能｜你想交出哪份成果",
+    "skillsOptions": [
+      {
+        "id": "check-1",
+        "track": "roleA",
+        "label": "把需求改寫為可驗收規格",
+        "summary": "把版次、界線與檔案配對，讓同事知道資料可否採用。",
+        "interviewQuestions": [
+          "工程師會拿到哪種規格與驗收紀錄？"
+        ]
+      },
+      {
+        "id": "check-2",
+        "track": "roleA",
+        "label": "能說明交件還缺什麼",
+        "summary": "將暫可據的資料與放行決定分開。",
+        "interviewQuestions": [
+          "規格、品質與工程各誰核？"
+        ]
+      },
+      {
+        "id": "check-3",
+        "track": "roleB",
+        "label": "能把模型差異重算",
+        "summary": "讓另一個人找資料重做圖表，仍知道你採用的條件。",
+        "interviewQuestions": [
+          "組內有共用資料規格或重算方式嗎？"
+        ]
+      },
+      {
+        "id": "check-4",
+        "track": "roleB",
+        "label": "能書面說明限制",
+        "summary": "寫觀察出了什麼、還有哪些可能解釋與未知。",
+        "interviewQuestions": [
+          "誰看研究備忘，如何討論後續？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜可以接受的工作安排",
+    "conditionsOptions": [
+      {
+        "id": "check-1",
+        "track": "roleA",
+        "label": "接受重測和製造限制",
+        "summary": "變更會經過多次規格與交付討論，節奏可能被產品排程驅動。",
+        "interviewQuestions": [
+          "距離預定移交還有多少驗收工時？"
+        ]
+      },
+      {
+        "id": "check-2",
+        "track": "roleB",
+        "label": "接受計畫和審稿週期",
+        "summary": "長期方向和資源會調整，先看聘期與成果要求。",
+        "interviewQuestions": [
+          "續聘有什麼可核的評估條件？"
+        ]
+      },
+      {
+        "id": "check-3",
+        "track": "roleB",
+        "label": "願意維護資料和版本",
+        "summary": "發表前常要整理分析過程，說明早期版及限制。",
+        "interviewQuestions": [
+          "學術資料、成果與程式可以留在作品集嗎？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "這份工作負責規格、實驗驗證還是量產移交？誰核哪個版本？",
+      "會管理資料、執行研究、還是獨立提問和申請計畫？發表由誰決定？"
+    ],
+    "crossTrackNote": "喜歡模型也喜歡驗收，可從應用物理、科研儀器或感測系統切入，先核實際結案是規格、交付或研究發表。",
+    "offlinePrintHint": "把兩欄各圈一個想核的條件，帶去看同城、同職責的職缺。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜平均 42，工程與研究各能寫什麼？",
+    "summary": "用五分鐘任選一軌，交四行。以下數字、條件、未核紀錄與人員均為編造題面，無單位、無真實儀器參數；可參考校正認證範圍的文件欄。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開資料：",
+    "publicLinks": [
+      {
+        "label": "國家度量衡標準實驗室｜校正認證範圍",
+        "href": "https://www.nml.org.tw/images/N0688-20250924C.pdf#page=45"
+      },
+      {
+        "label": "R Core Team｜R 使用手冊",
+        "href": "https://cran.r-project.org/doc/manuals/r-release/R-intro.html"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：可用報表 vA 只含 41 和 43；未核 vB 多出來源未知的 44。這批校正證明未附，尚未工程放行，也未更新研究模型。"
+      },
+      {
+        "text": "工程卡：只用 vA 平均值核規格 42±1，含兩端。即使平均暫符，也因校正證明缺少而維持未放行；送工程主管。"
+      },
+      {
+        "text": "研究卡：模型預測 40，只算 vA 平均減預測。兩筆資料不能建立完整不確定度。送研究主持人，暫不更新模型。"
+      }
+    ],
+    "taskA": {
+      "title": "A軌｜寫規格便條",
+      "instruction": "記兩版狀態、所用數及排除值，附平均的算式與含端點界線；說是否暫符和是否正式放行，註明證據缺口、模型狀態及覆核人。"
+    },
+    "taskB": {
+      "title": "B軌｜寫研究便條",
+      "instruction": "記兩版狀態、所用數及排除值，附平均與減預測的算式；說不確定度、校正限制與兩種核定狀態，註明交給誰。"
+    },
+    "rubricTitle": "展開評分與雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌交一份便條。共用兩點和所選軌兩點都找得到，即完成這一軌。",
+    "rubricItems": [
+      "共用：vA 只採 41、43，未核 vB 的 44 來源未知並排除。",
+      "共用：校正證明未附，工程未放行且模型未更新。",
+      "A軌：列（41＋43）÷2＝42，在含端點的 41～43，暫符合示意規格。",
+      "A軌：保留未放行和證據缺口，交工程主管。",
+      "B軌：平均 42 減模型 40，差為＋2；兩筆不能建立完整不確定度。",
+      "B軌：研究不更新模型，交研究主持人。"
+    ],
+    "sampleAnswerALabel": "A軌樣答：",
+    "sampleAnswerA": "vA 採 41、43，未核 vB 多出的 44 無來源先排除。（41＋43）÷2＝42，落在含端點 41～43，暫符示意規格。校正證明未附，工程維持未放行、研究模型未更新。附缺件交工程主管覆核。 交接列 vA 兩筆的來源索引，缺的校正附件單列待補。補件回來先比對是否屬同一批，此版不得當放行依據。",
+    "sampleAnswerBLabel": "B軌樣答：",
+    "sampleAnswerB": "可用 vA 採 41、43，未核 vB 多出的 44 來源不明先排除。（41＋43）÷2＝42，42－40＝＋2。僅兩筆不足建立完整不確定度，亦缺這批校正證明。尚未工程放行或更新研究模型，送研究主持人。 留兩筆資料與模型版本的對照，差值只供這次閱讀。請同伴依兩筆重新計算，再由研究主持人決定後續要補的來源。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週做一份規格證據或研究重算包",
+    "summary": "用自己的數字或可下載的公開資料。製作欄位須讓另一個人重算並辨認可以採用的結論，無須任何設備。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "光電研發工程師",
+        "badge": "光電研發工程師",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "依工研院公開職缺的光學感測模組與光機設計分工，交一張候選規格到驗證報表的對照表。標條件、來源和核准欄，讓同伴圈一欄缺證。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交自編規格檢查表。借工研院的設計與驗證分工，定紙面版次、上下界、可接受的原始資料和核准角色，保留一筆缺件。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "對照國家度量衡認證 PDF 第四十五頁，交校正證明適用性索引。分列校正件、適用範圍與簽署欄，另設一筆證明所載物件不符的紙面反例供同伴覆核。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交一頁驗收備忘。請同伴挑任意一筆找原件、重算、分清暫符與已放行；列工程覆核所需證據的哪幾欄。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "物理研究人員",
+        "badge": "物理研究人員",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交研究問題與資料字典。參照中研院物理所研究人員徵聘的研究成果與方向欄，以自己的紙面資料列來源、預測、觀察、單位和版次。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "從 NIST 公開氖譜線表擇三列，列來源與查閱日、原欄位和單位，按波長排序交表。保留真空與空氣資料的標頭差異，讓同伴用原頁逐列核重算。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交補證卡。借認證範圍表的校正範圍和不確定度欄，分成可以重算、知道不足與不宜採信，另寫何種資料才值得重讀結論。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交兩人重算筆記。讓同伴按來源、採用資料、算式、暫定說法再走一次，記哪個不能改與誰核。無同伴先隔天以另一種解法重查。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "把對照轉成下一步",
+    "summary": "從想追工程規格或研究問題出發，再核聘期、協作或作品形式。",
+    "cards": [
+      {
+        "id": "compare",
+        "badge": "另選職業",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換成眼前想投的兩個方向",
+        "description": "把想投的光學驗證或研究職拿來核可接手的交付層級。",
+        "purposeHint": "有兩個選擇，想對照。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談備忘",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留下要查的工作證據",
+        "description": "保留要面談核實的規格、驗證及研究設計問題。",
+        "purposeHint": "已有方向，想記下核對事項。",
+        "ctaLabel": "打開探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      },
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "先看哪些活動值得多試",
+        "description": "從何倫六個興趣面向整理偏好，回頭核喜不喜歡設規格、讀量測資料和寫可重算研究。",
+        "purposeHint": "還沒定方向。",
+        "ctaLabel": "開始何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對想保留的工作條件",
+        "description": "整理喜歡的工程排程、研究自主程度及跨組合作方式。",
+        "purposeHint": "有感興趣的工作，想核環境。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      }
+    ],
+    "profileLinksLabel": "分開讀職業檔案",
+    "profileLinks": [
+      {
+        "label": "光電研發工程師職業檔案",
+        "href": "/zh-TW/career/jobs/photonics-engineers"
+      },
+      {
+        "label": "物理研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/physicists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "物理背景投光電工程或物理研究，作品差在哪？",
+      "answer": "工程案看規格、版本、產品限制和驗收缺口；研究案看假設、可重算的推論和跟預期不同的理由。一份作品可擷取兩種證據，但交付格式與評估人不同。"
+    },
+    {
+      "id": "entry",
+      "question": "有學士可以入行嗎？",
+      "answer": "有些公開研究助理樣本接受相關學士，工研院這筆光學工程樣本列碩博士。中研院正式研究職另看博士或相當學歷與博士後經歷。看相應層級的原聘任條件。"
+    },
+    {
+      "id": "authority",
+      "question": "工程平均落在規格內，就算驗收通過嗎？",
+      "answer": "尚需比對適用版次、校正與其他證明，把暫符寫進備忘。正式放行照負責人的書面程序；同一個平均不能直接證明模型解釋。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "工程月薪和研究專案待遇怎麼比？",
+      "answer": "先列契約保證的本薪及給付，績效或計畫變動另記。查工程能否由執行變成規格及驗收主責，研究能否主責設計與發表。只會得到作圖或填單的職缺按支援層評估。同城同級照聘期和工時對齊，再計浮動款。"
+    },
+    {
+      "id": "workday",
+      "question": "進公司後還會做研究嗎？",
+      "answer": "製造端研發可能包含探索與建模，也會受交付時間和製造限制。先問工作成果用於新知、量產、客戶驗證或維護，每個部分誰做決定。"
+    },
+    {
+      "id": "transition",
+      "question": "有論文，應徵工程還需補什麼？",
+      "answer": "把一段分析改成規格、檢查表、來源與驗收備忘，留下確切版次。說明如何在缺證時停住，哪種資料能再次啟動確認。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年腳本和生成式工具可以替你核報告嗎？",
+      "answer": "R 可重算平均、模型差值及圖表，輔助工具可整理摘要。可採用的版次、量測條件、校正紀錄及審核權仍依原始文件和負責人確認。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "勞動部職類別薪資調查",
+      "links": [
+        {
+          "label": "勞動部｜114 年統計結果",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "表 3｜工程師與研究人員廣組",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "表 5｜光學製品製造子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=65"
+        },
+        {
+          "label": "表 15｜研究發展服務業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=142"
+        }
+      ]
+    },
+    {
+      "id": "hiring",
+      "title": "工程及物理研究用人樣本",
+      "links": [
+        {
+          "label": "工研院｜感測系統中心光學工程師徵才",
+          "href": "https://www.1111.com.tw/job/98836939/"
+        },
+        {
+          "label": "中研院物理所｜研究助理徵才",
+          "href": "https://www.phys.sinica.edu.tw/job_detail.php?id=773"
+        },
+        {
+          "label": "中研院物理所｜研究人員與研究技師條件",
+          "href": "https://www.phys.sinica.edu.tw/brow.php?fid=9&id=72"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "度量衡證據及統計工具",
+      "links": [
+        {
+          "label": "國家度量衡標準實驗室｜校正認證範圍",
+          "href": "https://www.nml.org.tw/images/N0688-20250924C.pdf#page=45"
+        },
+        {
+          "label": "R Core Team｜R 使用手冊",
+          "href": "https://cran.r-project.org/doc/manuals/r-release/R-intro.html"
+        },
+        {
+          "label": "Ansys｜Zemax OpticStudio 光學設計與分析",
+          "href": "https://ansys.synopsys.com/products/optics/ansys-zemax-opticstudio",
+          "note": "產品文件，例示視覺化光線追跡和光學分析能力，不等於臺灣雇主指定此版本。"
+        },
+        {
+          "label": "NIST｜氖的強譜線原始表",
+          "href": "https://physics.nist.gov/PhysRefData/Handbook/Tables/neontable2.htm",
+          "note": "分真空及空氣波長，表欄為強度、波長、光譜及來源。課題只做公開表轉錄和標籤核對。"
+        }
+      ]
+    }
+  ]
+}

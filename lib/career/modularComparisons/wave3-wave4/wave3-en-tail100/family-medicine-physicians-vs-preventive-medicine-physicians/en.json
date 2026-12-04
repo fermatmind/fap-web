@@ -1,0 +1,553 @@
+{
+  "pairId": "family-medicine-physicians-vs-preventive-medicine-physicians",
+  "locale": "en",
+  "title": "Family Medicine Physicians vs. Preventive Medicine Physicians: One Patient or the Whole Program?",
+  "description": "Compare patient-panel work with public health program decisions, including clinical overlap, U.S. residency routes, and how to read the wage data.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A clinic sees one follow-up still open. The county wants to know whether its outreach missed a whole neighborhood. A family physician works from the patient's needs, the chart and who owns the next step. A preventive medicine physician can start with how the program defines the people it serves, where the data stop and what should change. Both paths involve prevention, and preventive medicine can include direct patient care. Choose by the balance of clinical sessions, program decisions and follow-up you want to own.\n\nHere, family medicine means the U.S. occupation that diagnoses, treats and provides preventive care across the lifespan. Preventive medicine refers to the O*NET occupation that combines clinical and population-based work. Public Health and General Preventive Medicine is the credential route examined below.",
+    "roleA": {
+      "badgeTitle": "Family Medicine Physicians",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Family physician, family practice physician",
+      "keywords": "Longitudinal care, patient panel, primary care, EHR worklist, referrals"
+    },
+    "roleB": {
+      "badgeTitle": "Preventive Medicine Physicians",
+      "riasecLabel": "Holland ISC",
+      "aliases": "Preventive medicine physician, public health physician in a prevention-focused role",
+      "keywords": "Surveillance, epidemiology, program design, denominator, evaluation, clinical prevention"
+    },
+    "interviewBoundaryTitle": "Which obligations would be yours?",
+    "interviewBoundaryQuestions": [
+      "Which panel and inbox am I assigned, and who covers results, referral replies and messages between clinic sessions?",
+      "What share of the preventive medicine job is direct patient care, and who can approve program changes or external release?"
+    ],
+    "riasecBoundaryNote": "Holland letters describe interests. Training, demonstrated skill and the employer’s actual assignments determine the duties you can take on."
+  },
+  "topology": {
+    "title": "What the work returns to",
+    "summary": "Both roles return to new evidence. They can use the very same outreach service and answer different questions with different access to records.",
+    "ariaLabel": "Two three-step feedback loops connecting an individual patient panel to an aggregate outreach program",
+    "leftZoneTitle": "Patient care and follow-through",
+    "leftSteps": [
+      {
+        "title": "Read the patient timeline",
+        "detail": "Review earlier visits, the patient’s concern and follow-up plans. Identify the trusted clinical record and any result still waiting for review."
+      },
+      {
+        "title": "Make and record a plan",
+        "detail": "Discuss options, document clinical reasoning and name an owner on the EHR worklist. A referral should identify the question you need the next clinician to answer."
+      },
+      {
+        "title": "Follow up over time",
+        "detail": "Use subsequent visits or results to update the plan. Record what the patient agreed to and what remains open."
+      }
+    ],
+    "centerZoneTitle": "The same service at two levels",
+    "upperBridge": {
+      "title": "From clinic to program",
+      "line1": "Share approved aggregate counts through the agreed channel.",
+      "line2": "Keep eligibility, status categories and time window fixed in reports."
+    },
+    "lowerBridge": {
+      "title": "From program to clinic",
+      "line1": "Bring an approved workflow change back to the practice.",
+      "line2": "Clinical decisions stay with the clinician assigned to the patient."
+    },
+    "rightZoneTitle": "Program design and improvement",
+    "rightSteps": [
+      {
+        "title": "Define the risk and the population",
+        "detail": "Use the program question to specify who belongs in the denominator. Document what the data represent and whom they leave out."
+      },
+      {
+        "title": "Design or evaluate the response",
+        "detail": "Connect outreach activity to an outcome in a logic model. Check whether surveillance or program data support the comparison."
+      },
+      {
+        "title": "Share a supported recommendation",
+        "detail": "Explain the result, uncertainty and approval needed. Plan a follow-up review with the same definitions so the team can see what changed."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the two physician jobs before choosing a residency",
+    "summary": "The first five dimensions cover decisions and the workweek. The remaining three cover training, hybrid work and management.",
+    "roleAColumn": "Family Medicine Physicians",
+    "roleBColumn": "Preventive Medicine Physicians",
+    "expandButtonLabel": "Show 3 more: Specialty preparation, Hybrid work and Management responsibilities",
+    "collapseButtonLabel": "Hide Specialty preparation, Hybrid work and Management responsibilities",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "What you hand over",
+        "roleA": "An assessment and plan recording which test or referral will be reviewed, how the patient will hear about it and what remains open. Over time, those plans form a record another clinician can follow.",
+        "roleB": "A surveillance brief, program design or evaluation the sponsor can act on. Identify which group the measure represents and where missing records might affect the recommendation. Clinic sessions generate a separate clinical record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and teams",
+        "roleA": "Look at health centers, family practices and hospital-connected groups. A panel differs from a job that combines visits with hospital or leadership work. Check who shares results, referrals and coverage.",
+        "roleB": "Public health departments, health systems, academic settings and prevention-focused services can assign different mixes. A county program may require population oversight. A prevention clinic can assign direct patient care.",
+        "defaultVisible": true
+      },
+      {
+        "id": "materials",
+        "dimension": "Frontline tools and materials",
+        "roleA": "EHR worklists, visit templates, results, medication histories and referral records. Ask to trace a de-identified example from an outstanding result to documented patient follow-up.",
+        "roleB": "Surveillance summaries, data dictionaries, spreadsheets, analysis tools, logic models and indicator definitions. Find the numerator, denominator and reporting period in a public methods note. Ask who maintains the definitions when sites change.",
+        "defaultVisible": true
+      },
+      {
+        "id": "signoff",
+        "dimension": "Decision and approval",
+        "roleA": "The treating physician makes the assigned clinical decision within license and privileges. Chart routing can be delegated. The practice still needs a clinician who can revise the medical plan after the result or referral returns.",
+        "roleB": "A physician may review evidence and recommend a policy or change. The agency determines who can sign a public report, clear data release or commit funding. Clinical authority follows the assigned scope and credentialing.",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "Work environment and deal-breakers",
+        "roleA": "Back-to-back visits can leave an unfinished inbox. Consider short appointments, sensitive discussions and time to review results. Protected task time and coverage matter when an appointment runs long.",
+        "roleB": "Reconciling incomplete data can take longer than writing the recommendation. A change can need several partners and approval before implementation. Ask how urgent response assignments change an ordinary week.",
+        "defaultVisible": true
+      },
+      {
+        "id": "education",
+        "dimension": "Specialty preparation",
+        "roleA": "Medical school and family medicine residency prepare for broad clinical practice. Look at continuity clinic, supervision, trainee pay and moving costs alongside the services you want to provide.",
+        "roleB": "Public Health and General Preventive Medicine combines clinical preparation with graduate public health study and practice. Compare the experience programs offer in evaluation, community partnership and clinical prevention.",
+        "defaultVisible": false
+      },
+      {
+        "id": "hybrid",
+        "dimension": "Hybrid work",
+        "roleA": "A family physician with a population-health assignment can hold a panel and help redesign how the practice flags overdue follow-up. Look for protected time and a clear decision role.",
+        "roleB": "A preventive medicine physician can have clinic sessions and a program portfolio. Compare the weekly split, who covers the clinic if a deadline moves, and whether the work has a sponsor and usable data.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progress",
+        "dimension": "Management responsibilities",
+        "roleA": "A lead role can add staffing, supervision or quality decisions. Verify the clinical time left on the schedule, who reviews performance and how leadership time is funded.",
+        "roleB": "Program leadership can add budgets, partners, staff and publication. The person who owns the evaluation can still report to someone who approves spending or external communication.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One open follow-up and one incomplete outreach report",
+    "summary": "In an illustrative partnership between a family practice and a county outreach program, the clinic has an open screening follow-up. The county report has different completion shares across two sites. The clinicians decide which question can be answered with an individual chart and which needs verified aggregate data.",
+    "triggerLabel": "What brings the teams together: ",
+    "triggerBody": "The clinic’s workflow lead flags an open entry on its follow-up list. The program analyst notices the second site’s file ended early. The program physician sees the totals and needs to distinguish attendance, late uploads and differing reporting methods.",
+    "triggerCaveat": "The example concerns documentation and program evaluation. An assigned reviewer handles each release or program decision within the organization’s rules.",
+    "rows": [
+      {
+        "stage": "Start the clinical follow-up",
+        "roleLabel": "Family practice clinician",
+        "tone": "roleA",
+        "verifiedFacts": "A follow-up entry is open in the clinic list, and the clinic retains the source record.",
+        "openGaps": "The entry cannot establish whether the service took place elsewhere. The aggregate report does not resolve the individual chart.",
+        "actionAndApproval": "The office coordinator verifies the scheduling status through the approved workflow. The assigned clinician interprets care information and updates the plan."
+      },
+      {
+        "stage": "Pause the site comparison",
+        "roleLabel": "Preventive medicine physician",
+        "tone": "roleB",
+        "verifiedFacts": "The second site’s reporting period ends before the first site’s. The file dates establish a completeness issue.",
+        "openGaps": "Program staff need a common date cutoff, eligibility rules and definition of unknown status.",
+        "actionAndApproval": "The physician records the caveat and recommends reconciliation. The data team prepares the corrected output. The sponsor approves workflow changes, and an assigned release authority clears external reports."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close the tasks independently",
+    "recoveryAcceptanceCriteria": "The clinic records booking status, the named owner and the follow-up date. The clinician receives the necessary information. The program resumes the site comparison once both files share a cutoff and eligibility rules, the totals reconcile to the defined population and the reviewer approves the result. Pending data remain visible until the check is complete.",
+    "defenseLayerNote": "The clinical chart and program report have different readers, and care and evaluation may come up in the same meeting. Confirm what information is approved for use or release before sharing it across teams."
+  },
+  "payAndCerts": {
+    "title": "Two routes through medicine, with different job contracts",
+    "summary": "Identify job scope and funding before comparing salaries, trainee pay or debt.",
+    "salaryHeading": "Read the ranges in the right order",
+    "salaryBody": "The broader physician group’s 25th percentile is below the family medicine figure, while its median is above it. That crossing gives no preventive medicine specialty premium. BLS May 2025 national annual wages at the 10th, 25th, 50th, 75th and 90th percentiles were $76,830, $162,420, $244,180, $334,270 and $428,550 for Family Medicine Physicians (29-1215). Physicians, All Other (29-1229) recorded $69,170, $102,930, $265,930, $378,770 and $452,360. O*NET links Preventive Medicine Physicians to this residual group. The figures share a national market, period and annual U.S. dollar unit, with different occupational coverage. Subtracting the medians would compare the published categories without measuring the difference between the two careers. OEWS measures straight-time gross pay for covered employees and excludes self-employment earnings, benefits, overtime premiums and on-call pay.\n\nAn employed family physician can have a salary guarantee and an incentive based on work relative value units, quality measures or another contract formula. Protected time for the inbox, supervision and leadership affects the workload the offer covers. For a preventive medicine physician, distinguish an agency salary for program work, a health system’s physician compensation arrangement and a job with separately budgeted clinical time. Public jobs can specify salary by classification and hours. Clinical roles can track production separately. Find out how funding, leadership scope and performance measures affect the signed terms. A grant’s overall budget includes costs beyond compensation for the person who directs it.\n\nPut the training options on the same five-year calendar. Enter tuition and fees after grants, living costs, interest and paid training dates. Compare resident salary, graduate tuition coverage and time devoted to an MPH. California CDPH describes routes of different lengths. Texas DSHS is a program example with a PGY-2 start and MPH tuition support. Use your cohort’s dates and benefits. Compare same-city offers at similar hours and scope with base pay, clinical sessions, protected program time, call, paid leave, liability and training costs on separate lines. Put the threshold and first possible payment month beside each variable amount.",
+    "certs": [
+      {
+        "name": "State physician license or training authorization",
+        "officialScope": "States grant medical licenses. As residency examples, California’s medical board describes its Postgraduate Training License, and the Texas Medical Board describes its Physician-in-Training Permit. Each authorizes supervised work within a qualifying program subject to its own rules.",
+        "workplaceBoundary": "A training permit and independent practice are distinct. Program assignments and privileges have their own approval process.",
+        "verificationTips": "Compare the program’s checklist with the license pathway for your degree and training stage.",
+        "officialLinks": [
+          {
+            "label": "California CDPH Preventive Medicine Residency",
+            "href": "https://www.cdph.ca.gov/Programs/OPDE/Pages/Preventive-Medicine-Public-Health-Residency-Program.aspx"
+          },
+          {
+            "label": "Texas DSHS Preventive Medicine Residency",
+            "href": "https://www.dshs.texas.gov/preventive-medicine-residency/apply-preventive-medicine-residency"
+          },
+          {
+            "label": "Medical Board of California postgraduate training practice scope",
+            "href": "https://www.mbc.ca.gov/Licensing/Postgraduate-Training-Licensees/Practice-Information.aspx"
+          },
+          {
+            "label": "Texas Medical Board Physician-in-Training Permit",
+            "href": "https://www.tmb.texas.gov/apply-renew/physician/physician-apply/physician-in-training-permit-application"
+          }
+        ]
+      },
+      {
+        "name": "ABFM certification",
+        "officialScope": "The American Board of Family Medicine sets qualifying education, residency and certification requirements.",
+        "workplaceBoundary": "An employer can include board status in credentialing and assign a separate patient panel, service schedule and set of privileges.",
+        "verificationTips": "Compare the board pathway covering your residency with the offer’s eligibility timeline and scope.",
+        "officialLinks": [
+          {
+            "label": "ABFM initial training requirements",
+            "href": "https://www.theabfm.org/become-certified/initial-training-requirements/"
+          }
+        ]
+      },
+      {
+        "name": "ABPM Public Health and General Preventive Medicine certification",
+        "officialScope": "ABPM offers multiple pathways. The ACGME-accredited residency requires an MPH or equivalent by completion and includes work on relevant direct clinical issues.",
+        "workplaceBoundary": "The degree helps satisfy training requirements, while certification and a state license have separate criteria. A program delegates decisions such as release or funding to a named officer.",
+        "verificationTips": "Ask whether prior training earns advanced standing before using it to revise the cost or timeline.",
+        "officialLinks": [
+          {
+            "label": "ABPM Public Health and General Preventive Medicine",
+            "href": "https://www.theabpm.org/become-certified/specialties/public-health-general-preventive-medicine/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions that clarify what the position pays for",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Clinical sessions",
+        "question": "How many clinical sessions and inbox blocks are funded, and what counts for incentives when a session is reassigned?"
+      },
+      {
+        "label": "Program time",
+        "question": "What portion of my time is funded by the program, and who can reassign it if the budget changes?"
+      },
+      {
+        "label": "Credentialing",
+        "question": "Which training costs are reimbursed, and can paid work start while an approval is pending?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills you can build from conditions you will live with",
+    "summary": "Select one skill to show and one condition to verify. Keep the two lists separate when comparing jobs or training programs.",
+    "skillsHeading": "Skills to test",
+    "skillsOptions": [
+      {
+        "id": "chart",
+        "track": "roleA",
+        "label": "Distill an individual timeline",
+        "summary": "Turn several status changes into a follow-up entry. Name the gap and the person who can verify it.",
+        "interviewQuestions": [
+          "Who checks that referral advice became a dated task after the original visit?"
+        ]
+      },
+      {
+        "id": "denominator",
+        "track": "roleB",
+        "label": "Explain which people count",
+        "summary": "Use a public measure specification to identify who receives a service, when it is counted and how missing records affect interpretation.",
+        "interviewQuestions": [
+          "Who maintains the data dictionary when new sites join?"
+        ]
+      },
+      {
+        "id": "decision",
+        "label": "Write a reasoned recommendation",
+        "summary": "Record the event, then write your recommendation and identify the person who decides.",
+        "interviewQuestions": [
+          "Can you show a redacted example of a decision that changed after a data or chart gap came to light?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "pace",
+        "track": "roleA",
+        "label": "Continuous patient contact",
+        "summary": "Look beyond the session count and verify where the week leaves room for sensitive conversations and urgent results.",
+        "interviewQuestions": [
+          "Who covers patient tasks when the clinic schedule is full?"
+        ]
+      },
+      {
+        "id": "lag",
+        "track": "roleB",
+        "label": "Longer decision cycles",
+        "summary": "Approvals can involve multiple partners, followed by a wait for the next reporting cycle. Consider how you work when those timings are outside your control.",
+        "interviewQuestions": [
+          "Which program change took longer than expected, and what had to be resolved before acting?"
+        ]
+      },
+      {
+        "id": "dual",
+        "label": "Protected time for each assignment",
+        "summary": "Look for calendar time and cover arrangements for the individual duties of a mixed appointment.",
+        "interviewQuestions": [
+          "Who can reschedule my work if a clinic session and an agency deadline conflict?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "May I see a week organized by clinical, administrative and program duties?"
+    ],
+    "crossTrackNote": "If chart work appeals and the schedule gives you pause, look into protected follow-up time. If you want both program analysis and face-to-face work, look for explicit clinical sessions.",
+    "offlinePrintHint": "Bring one example of a task you can do and one working condition you want to verify."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a clinic task or a program count",
+    "summary": "Choose one track. Work from the supplied paper record, then check what your note authorizes. This is a scheduling and program-reporting exercise. It gives you all relevant information without access to an EHR, a real program or any patient identifiers.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "CDC Program Evaluation Framework 2024",
+        "href": "https://www.cdc.gov/mmwr/volumes/73/rr/rr7306a1.htm",
+        "note": "Step 4 covers indicators, credible sources and data quality. The exercise uses editorial values."
+      }
+    ],
+    "factSummaryHeading": "Paper inputs: ",
+    "factSummary": "Clinic card: L’s follow-up is still marked open. The scheduling desk confirmed a Thursday 11:00 callback for booking. No completed visit or clinical review is documented. The scheduling coordinator can make the callback. The family physician owns any clinical review.\n\nProgram card: the April report shows North with 18 of 30 eligible people recorded complete, and South with 12 of 30 recorded complete. South uploaded through April 24, while North uploaded through April 30. The analyst can obtain the remaining South records. The program sponsor approves release or a workflow change after the data review.",
+    "taskA": {
+      "title": "Track A — Own the follow-up task",
+      "instruction": "Spend one minute reading the clinic card, three minutes writing one short chart-worklist entry and one minute checking it. Include booking status, date, documentation gap and next owner. The program figures are irrelevant to L’s booking."
+    },
+    "taskB": {
+      "title": "Track B — Review the place-by-place comparison",
+      "instruction": "Spend one minute reading the program card, three minutes calculating the recorded completion shares and drafting a recommendation, and one minute checking its limits. Name the extract owner and the release authority."
+    },
+    "rubricTitle": "Check your work",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track and meet both common checks and both checks for your selected track.",
+    "rubricItems": [
+      "Common: State what the record confirms and what remains open.",
+      "Common: Assign the action to the authorized worker and keep approval separate.",
+      "Track A: Preserve the Thursday 11:00 booking callback with scheduling coordinator ownership.",
+      "Track A: Keep the clinical review open with the assigned physician.",
+      "Track B: Calculate both recorded percentages and describe the cutoff mismatch.",
+      "Track B: Assign reconciliation and wait for the sponsor before releasing a comparison."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "L’s follow-up entry remains open. The scheduling desk confirmed a Thursday 11:00 callback to arrange booking, and the scheduling coordinator owns that callback. The chart has yet to show a completed visit or a clinical review. Leave clinical review with the assigned family physician, and update the scheduling status once the coordinator can document it. The county program figures tell us nothing about L’s appointment.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "North has 18 of 30 recorded complete, or 60%. South has 12 of 30 recorded complete, or 40%. The South extract covers records uploaded through April 24 and the North extract through April 30. Later South uploads and completions are unknown. Keep the difference provisional. The analyst should obtain the remaining South records and recalculate against the shared cutoff and eligibility definition. The program sponsor approves release after review, and any proposed workflow change needs its own approval."
+  },
+  "tools": {
+    "title": "Move from a title to a decision you can verify",
+    "summary": "Choose a tool based on the question still open.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Name the activities you want to investigate, such as client contact or population analysis.",
+        "purposeHint": "Identify activities worth exploring.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Organize what you need to know about pace, collaboration and daily working conditions.",
+        "purposeHint": "Choose one work condition to verify.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two roles",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Career Compare",
+        "description": "Compare a different pair if the public health work appealed but physician training is still an open question.",
+        "purposeHint": "Put two different careers side by side.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan next steps",
+        "meta": "Career exploration worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Record clinical sessions, graduate funding and a question for the program director.",
+        "purposeHint": "Record a fact and assign a follow-up.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the two job profiles",
+    "profileLinks": [
+      {
+        "label": "Family Medicine Physicians",
+        "href": "/en/career/jobs/family-medicine-physicians"
+      },
+      {
+        "label": "Preventive Medicine Physicians",
+        "href": "/en/career/jobs/preventive-medicine-physicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "prevention",
+      "question": "Do family doctors practice prevention too?",
+      "answer": "Yes. Family physicians can deliver preventive services while following a patient across acute and chronic concerns. Preventive medicine physicians can provide clinical services, and they can use population analysis to organize, direct or evaluate a program. Decide whether you want the care relationship, the program responsibility or time reserved for both."
+    },
+    {
+      "id": "clinical",
+      "question": "Will a preventive medicine physician still see patients?",
+      "answer": "Yes, when the job includes a clinical service. Public Health and General Preventive Medicine training includes experience with relevant direct clinical issues. Compare an agency appointment with a health system’s combined assignment, and ask which services you would actually be credentialed and scheduled to provide."
+    },
+    {
+      "id": "switch",
+      "question": "Can a family physician move into preventive medicine?",
+      "answer": "Yes, if the target role and qualifying pathway match. A physician can bring clinical judgment and experience putting prevention policy into practice. ABPM publishes several routes, and each program can specify prior training and graduate study requirements. Confirm what transfers and what you still need to complete before setting a start date."
+    },
+    {
+      "id": "mph",
+      "question": "Does an MPH make me eligible to work as a preventive medicine physician?",
+      "answer": "An MPH can satisfy part of a qualifying training route. Physician licensure, specialty training and board requirements are separate. If your goal is program evaluation or policy development, identify whether the work that interests you requires physician authority or falls under a different public health role."
+    },
+    {
+      "id": "compensation",
+      "question": "What should I compare in two compensation offers?",
+      "answer": "Separate pay for time from pay for results. Write guaranteed cash, variable incentives and the conditions for payment. Check whether the next grade recognizes panel supervision, procedures, an MPH or program leadership and which of those duties you can gain in the first year. A job that clears a queue or repeats a report can leave little opportunity to own a patient plan or an evaluation. Hold city, hours and seniority constant. Put clinical sessions, program time, call, paid leave and liability costs on matching lines. Keep the timing and fixed-to-variable split from the written terms."
+    },
+    {
+      "id": "ai",
+      "question": "Where can AI assist in these jobs in 2026?",
+      "answer": "An approved system can draft an encounter note or suggest a formula. Microsoft documents clinical drafting and Excel suggestions. The clinician still checks that the note reflects the visit and names the follow-up owner. The program reviewer still verifies the denominator, missing data and output. Follow authorized access and disclosure procedures for sensitive information, and leave signing and release to the assigned decision makers."
+    },
+    {
+      "id": "hybrid",
+      "question": "How do I tell a genuine hybrid role from an unclear posting?",
+      "answer": "Ask for a representative week and trace one deliverable on each side. Follow a patient result through clinic coverage, then a program recommendation through data review and approval. A combined role should have calendar time, access and decision ownership for each responsibility. Check who covers the clinic when the program’s deadline moves."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation-data",
+      "title": "Roles and occupational wage coverage",
+      "links": [
+        {
+          "label": "O*NET Family Medicine Physicians",
+          "href": "https://www.onetonline.org/link/details/29-1215.00"
+        },
+        {
+          "label": "O*NET Preventive Medicine Physicians",
+          "href": "https://www.onetonline.org/link/details/29-1229.05"
+        },
+        {
+          "label": "ACPM preventive medicine overview",
+          "href": "https://acpm.org/about/what-is-preventive-medicine/"
+        },
+        {
+          "label": "BLS May 2025 occupation profiles",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm"
+        },
+        {
+          "label": "Family Medicine Physicians national wage table",
+          "href": "https://www.onetonline.org/link/localwages/29-1215.00"
+        },
+        {
+          "label": "Physicians, All Other national wage table",
+          "href": "https://www.onetonline.org/link/localwages/29-1229.00",
+          "note": "May 2025 residual group used as a proxy by O*NET."
+        },
+        {
+          "label": "OEWS wage coverage",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "title": "Medical training, funding and specialty credentials",
+      "links": [
+        {
+          "label": "ACGME family medicine requirements",
+          "href": "https://www.acgme.org/specialties/family-medicine/program-requirements-and-faqs-and-applications/"
+        },
+        {
+          "label": "ACGME preventive medicine program requirements",
+          "href": "https://www.acgme.org/specialties/preventive-medicine/program-requirements-and-faqs-and-applications/"
+        },
+        {
+          "label": "ABFM initial training requirements",
+          "href": "https://www.theabfm.org/become-certified/initial-training-requirements/"
+        },
+        {
+          "label": "ABPM Public Health and General Preventive Medicine",
+          "href": "https://www.theabpm.org/become-certified/specialties/public-health-general-preventive-medicine/"
+        },
+        {
+          "label": "California CDPH Preventive Medicine Residency",
+          "href": "https://www.cdph.ca.gov/Programs/OPDE/Pages/Preventive-Medicine-Public-Health-Residency-Program.aspx"
+        },
+        {
+          "label": "Texas DSHS Preventive Medicine Residency",
+          "href": "https://www.dshs.texas.gov/preventive-medicine-residency/apply-preventive-medicine-residency"
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        },
+        {
+          "label": "AAFP physician compensation",
+          "href": "https://www.aafp.org/life-and-career/salary-and-satisfaction/comparing-physician-compensation"
+        }
+      ]
+    },
+    {
+      "id": "evaluation",
+      "title": "Evaluation and documentation references",
+      "links": [
+        {
+          "label": "CDC Program Evaluation Framework 2024",
+          "href": "https://www.cdc.gov/mmwr/volumes/73/rr/rr7306a1.htm",
+          "note": "Step 4 covers indicators, credible sources and data quality. The exercise uses editorial values."
+        },
+        {
+          "label": "HRSA 2026 UDS Manual",
+          "href": "https://bphc.hrsa.gov/sites/default/files/bphc/compliance/2026-uds-manual.pdf",
+          "note": "Measure specifications and reporting."
+        },
+        {
+          "label": "HHS de-identification guidance",
+          "href": "https://www.hhs.gov/hipaa/for-professionals/special-topics/de-identification/index.html"
+        },
+        {
+          "label": "Microsoft Dragon Copilot draft capability",
+          "href": "https://learn.microsoft.com/en-us/industry/healthcare/dragon-copilot/about"
+        },
+        {
+          "label": "Microsoft Copilot Excel data insights",
+          "href": "https://support.microsoft.com/en-gb/excel/copilot/data-insights-with-copilot-in-excel"
+        }
+      ]
+    }
+  ]
+}

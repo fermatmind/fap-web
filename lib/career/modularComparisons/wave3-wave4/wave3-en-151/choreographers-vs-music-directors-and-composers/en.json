@@ -1,0 +1,626 @@
+{
+  "pairId": "choreographers-vs-music-directors-and-composers",
+  "locale": "en",
+  "title": "Choreographers vs. Music Directors and Composers: Who Fixes the Missed Cue?",
+  "description": "Compare choreography, live music direction and composition by actual rehearsal work, cue ownership, U.S. earnings and one five-minute paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "The band hits the ending, but the dancers are still crossing the stage. The choreographer can shorten the crossing, the music director can test a different cue, and the composer can revise the score when the assignment permits it. Choose choreography if you want to make movement readable from the audience. Choose the music route if you want to shape what the players play or what the score makes possible. A live music director and a composer can work on the same number and deliver different things.",
+    "roleA": {
+      "badgeTitle": "Choreographers",
+      "riasecLabel": "Holland ASE",
+      "aliases": "Choreographic lead or guest choreographer in a project brief",
+      "keywords": "Movement phrases, spacing, counts, staging"
+    },
+    "roleB": {
+      "badgeTitle": "Music Directors and Composers",
+      "riasecLabel": "Holland AES",
+      "aliases": "Music director on a live call or composer on a commission",
+      "keywords": "Score, ensemble, tempo, cues"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the actual assignment",
+    "interviewBoundaryQuestions": [
+      "Can I see a count sheet where the movement changed while the score stayed fixed?",
+      "Is the hire responsible for conducting the ensemble, writing original music, delivering parts, or some combination?"
+    ],
+    "riasecBoundaryNote": "The Holland labels summarize three interests from each occupation profile. They are prompts for exploration. Assess skill, working conditions and job requirements separately."
+  },
+  "topology": {
+    "title": "From the first count to a cue the whole room can repeat",
+    "summary": "A stage number can be built to an existing score or developed with original music. Concert dance gives the choreographer room to set the movement logic. A staged musical adds dialogue, entrances and live timing. Scored media can ask a composer to match picture time. In each setting the team needs a shared reference for where the next action starts and which department can change the input.",
+    "ariaLabel": "Choreographers and Music Directors and Composers, separate workflows connected by handoffs",
+    "leftZoneTitle": "Choreographers",
+    "rightZoneTitle": "Music Directors and Composers",
+    "centerZoneTitle": "Shared count and cue reference",
+    "leftSteps": [
+      {
+        "title": "Sketch the phrase",
+        "detail": "Map where the dancers begin, travel and land. Mark the beat where spacing or balance becomes a production constraint."
+      },
+      {
+        "title": "Test the transition",
+        "detail": "Use a count sheet and spacing map to separate the ending shape from the route that gets dancers there."
+      },
+      {
+        "title": "Hand off the revision",
+        "detail": "Record who needs the new count and what the rehearsal must show before stage management updates the cue sheet."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Read the assignment",
+        "detail": "Identify whether this call requires conducting fixed music or writing a new cue and delivering a score."
+      },
+      {
+        "title": "Prepare the cue",
+        "detail": "Have the ensemble read the entrance, or give the composer the timing and instrumentation constraints for the revised music."
+      },
+      {
+        "title": "Release the materials",
+        "detail": "Give the next user the score or part version, cue reference and remaining musical or contractual questions."
+      }
+    ],
+    "upperBridge": {
+      "title": "Movement to music",
+      "line1": "Count of arrival and protected accent",
+      "line2": "Specify where the performers need a cue."
+    },
+    "lowerBridge": {
+      "title": "Music to movement",
+      "line1": "Bar and beat with a version",
+      "line2": "Give the dancers a transition they can rehearse."
+    }
+  },
+  "matrix": {
+    "title": "Compare the work before you compare the job titles",
+    "summary": "Compare the work by naming the document, its next user and the trade-off you would defend when a rehearsal runs out of time.",
+    "roleAColumn": "Choreographers",
+    "roleBColumn": "Music Directors and Composers",
+    "expandButtonLabel": "Show 2 more rows: Who can clear a revision, Path after the first job",
+    "collapseButtonLabel": "Hide 2 rows",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "What you hand over",
+        "roleA": "Deliver a movement phrase a cast can repeat and a rehearsal lead can teach. The spacing map shows entrances, paths and ending marks. The count sheet adds the cue. Record why a formation changed so a later cast can recover the effect.",
+        "roleB": "A composer delivers a score and may supply parts or a demo. A music director interprets the score, checks entrances and keeps cues usable in rehearsal. A score can outlast the run. A cue sheet for one cast and accompaniment belongs to that production version.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Where the work is assigned",
+        "roleA": "Dance companies, theaters and performance producers can engage choreographers for original work, a restaging or a limited sequence. A revival can require a handoff to a new cast or venue after the original choreographer leaves.",
+        "roleB": "Performing arts groups can hire for a season, a rehearsal and performance call, or a composition commission. In a live show, an opening can lock ensemble cues. In a media commission, a changed picture edit can reopen timing.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Tools and materials on the job",
+        "roleA": "Use a count sheet for exact transitions, a spacing map for paths and a reference recording where permission allows. Start with a front-of-house view for the shape and an overhead sketch for traffic. A rehearsal log links feedback to a version. Changing a mark on a map has practical consequences if dancers already learned opposing paths.",
+        "roleB": "Work from the score, marked parts, a cue sheet or tempo map. MuseScore Studio can transpose a passage and show concert or written pitch for a transposing instrument. That makes a revision faster to lay out. The music lead still checks range, articulation and whether the cue can be found under pressure by the actual players.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Work setting and deal breakers",
+        "roleA": "Studio rehearsal and performance calls put feedback in front of other people. Demonstrating and repeating travel patterns can be physically demanding, especially when there are multiple revisions. A show can rehearse around performer availability. If an evening call or the expected amount of physical demonstration would make the job unsustainable, get the calendar and assistant coverage early.",
+        "roleB": "Conducting work can put you in a rehearsal room or pit with a fixed performance call. Scoring can require solitary revision against a deadline and repeated exchanges with a production team. When combining live and writing work, check how much of the call involves leading players, how many revisions are included and whether preparation hours are protected.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Entry evidence and education",
+        "roleA": "A history of dance practice and experience rehearsing performers can demonstrate movement knowledge. A portfolio is stronger when a second person can restage a short section with the notes. Studio training, a degree and an assistant contract have different costs and access. Check which route provides practice leading a group as well as practicing your own performance.",
+        "roleB": "Know whether the employer auditions a conductor, requests score samples or checks a specific teaching credential for a school assignment. Study in theory and composition can support writing and arranging. Ensemble experience helps demonstrate live listening. A polished demo is weak evidence for conducting if it gives the employer no view of how you handle part errors or cue a late entrance.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Who can clear a revision",
+        "roleA": "The choreographer can propose a shorter path and test it with the cast within the approved rehearsal brief. The person designated by the production clears a creative release. A venue or production manager still owns decisions about access and rehearsal conditions. Permission to document and permission to distribute footage depend on the engagement.",
+        "roleB": "A music director can try a tempo or cue inside the musical brief. A composer can draft a change if the client has authorized the revision. Stage management needs a confirmed shared cue before issuing a new run version. If using outside music, rights staff may need to trace both the musical composition and the sound recording.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Path after the first job",
+        "roleA": "Look for a progression from documenting one number to running its rehearsal and then staging a full section. An early job can reveal how you handle a spacing problem or a cast note.",
+        "roleB": "An assistant can prepare parts, then lead a sectional under supervision. For composition, look for a small project where you receive revision notes and see a cue delivered. Preparing PDFs alone offers a limited test.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When a live cue lands before the dancers",
+    "summary": "In this rehearsal simulation, a dance sequence for a theater number pairs a moving diagonal with a live musical accent. It tests how the two teams decide which variable to change before the next full run.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "The front pair reaches the final marks just after the ending accent. The remaining dancers are also crossing the center line. The prior cue sheet places the lighting change at that accent.",
+    "triggerCaveat": "No video recording permission, cue change or extra rehearsal time is assumed. The production has designated a movement lead, a music director and a stage manager for this rehearsal.",
+    "rows": [
+      {
+        "stage": "Movement check",
+        "roleLabel": "Choreographers",
+        "tone": "roleA",
+        "verifiedFacts": "The running track crosses the center after the old accent. The final shape is possible if the travel path can shorten without changing the next entrance.",
+        "openGaps": "The new crossing has not been run by both pairs together. The spacing map has no measured clearance for the new route.",
+        "actionAndApproval": "The choreographer draws the shorter path. The designated movement lead clears a rehearsal test and brings back a count record."
+      },
+      {
+        "stage": "Music and cue check",
+        "roleLabel": "Music Directors and Composers",
+        "tone": "roleB",
+        "verifiedFacts": "The band can locate the accent in the score. Lighting uses the cue sheet rather than reading the movement log.",
+        "openGaps": "It is unclear whether delaying the accent would be feasible for the players or whether it would conflict with the next musical entrance.",
+        "actionAndApproval": "The music director tests any musical change in the rehearsal agreement. The stage manager confirms and releases the resulting shared cue to the operator."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the handoff ready",
+    "recoveryAcceptanceCriteria": "Run the preceding entrance through the lighting change with both pairs using the same count version. Cast and players must land on the agreed accent, clear the crossing and begin the next passage on time. The stage manager updates and reads back the cue reference before the next complete run.",
+    "defenseLayerNote": "Moving a cue is an artistic and coordination decision. The agreed licensing scope, recording permissions and production budget still govern what may be recorded, distributed or paid."
+  },
+  "payAndCerts": {
+    "title": "Employee wages, commission terms and who can accept a project",
+    "summary": "A theater payroll call, a flat commission and a season contract pay for different amounts of preparation and control. Keep the employer, the booking, and any rights arrangement distinct before you compare compensation.",
+    "salaryHeading": "May 2025 U.S. wages and what a written offer buys",
+    "salaryBody": "The choreographer median is near the music directors and composers lower quartile, while the choreography upper quartile exceeds the music median. May 2025 national BLS OEWS, 10th / 25th / 50th / 75th / 90th percentiles. Choreographers: $34,090 / $41,600 / $55,310 / $75,710 / $138,630 per year and $16.39 / $20.00 / $26.59 / $36.40 / $66.65 per hour. Music Directors and Composers: $39,880 / $53,110 / $73,710 / $104,090 / $165,760 per year and $19.17 / $25.53 / $35.44 / $50.04 / $79.69 per hour. These are distinct detailed occupational rows in the same market, date and units. A difference between rates describes those employee distributions. It cannot price the gap between a single composer and a single choreographer. Choreography hourly rates annualized across 2,080 hours are a rate comparison, not actual yearly earnings for a seasonal booking. The other row combines music direction and composition assignments. OEWS measures straight-time gross wages of covered employees and excludes self-employment, overtime premiums and employer benefit costs. California median rates: Choreographers $36.06/hour ($75,000/year in the published annual column), Music Directors and Composers $44.76/hour ($93,090/year in the published annual column). New York median rates: Choreographers $83.22/hour ($173,100/year in the published annual column), Music Directors and Composers $39.87/hour ($82,930/year in the published annual column). These are state samples in the same release. Use the stated pay unit and local hiring terms when comparing a job.\n\nA theater may pay a choreographer for a rehearsal block, an original staging package or a later restaging. Separate compensable calls from a creative fee, rentals, documentation, paid assistants and reimbursement. In music, a director’s offer can include rehearsal and performance calls. A composer can quote an amount for creating, revising and delivering versions of music. The contract may separately address a license or usage. Self-employed receipts, residuals, rights income and unreimbursed expenses are outside these employee wage tables. A quoted project amount may have several costs inside it before any personal pay.\n\nCompare two engagements in the same city at the same level by first listing guaranteed calls, anticipated preparation, final delivery, revisions, travel, benefits and payment dates. A 140-hour commission and a short weekly rehearsal series can look very different after revision time and months away from work are visible. Compare tuition after grants with a paid assistant or apprenticeship only when there is a written offer. Add foregone income during study, tools, lessons, debt service and dependable paid weeks. At year five compare accumulated earnings minus training and loan costs. A job shadow or intermittent assisting is a different cash-flow input from a DOL Registered Apprenticeship with progressive wages.",
+    "certs": [
+      {
+        "name": "Choreography and music rights",
+        "officialScope": "U.S. Copyright Office materials describe eligible fixed choreography and distinguish the musical composition from a sound recording. Materials can have separate ownership and permission questions.",
+        "workplaceBoundary": "A booking or rehearsal role alone gives no basis to infer authority to record, publish, use outside music or restage commissioned movement. Separate the production release from any license decision.",
+        "verificationTips": "Identify the work, who controls the use and which written agreement covers this presentation or recording.",
+        "officialLinks": [
+          {
+            "label": "Copyright Office choreography",
+            "href": "https://www.copyright.gov/circs/circ52.pdf"
+          },
+          {
+            "label": "Copyright Office music and recordings",
+            "href": "https://www.copyright.gov/circs/circ56a.pdf"
+          }
+        ]
+      },
+      {
+        "name": "California fellowship administration",
+        "officialScope": "California Arts Council’s 2025 program used eligible administering organizations with California location, nonprofit standing and arts programming history. They screen artist applications and convene peer review.",
+        "workplaceBoundary": "The fellowship access route is administered by an organization. It establishes a grant process independent of a theater engagement or an individual credential.",
+        "verificationTips": "Use the relevant regional administrator for artist requirements and the engagement contract for hiring terms. The archived statewide guidelines identify the organizational role.",
+        "officialLinks": [
+          {
+            "label": "California Arts Council administering organization guidelines",
+            "href": "https://arts.ca.gov/wp-content/uploads/2025/04/2025_IAF_Guidelines.pdf#page=4"
+          }
+        ]
+      },
+      {
+        "name": "New York choreography and composition commissions",
+        "officialScope": "The closed FY2027 New York State Council on the Arts route used a nonprofit fiscal sponsor. Its dance and composition categories supported creative fees for eligible lead artists.",
+        "workplaceBoundary": "A sponsor submits and administers the grant. Performance, recording and production costs require their own terms. A live music director’s engagement may be a separate assignment.",
+        "verificationTips": "Check the discipline section and fiscal sponsor agreement. Keep creative fees and performance fees as separate lines in the budget.",
+        "officialLinks": [
+          {
+            "label": "NYSCA FY2027 support for artists guidelines",
+            "href": "https://itswebny.widen.net/content/dz6vu5bpaa/original/FY2027-Support-for-Artists-Guidelines-and-Manual.pdf?download=true&u=rv2zo7"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the terms in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Billable work",
+        "question": "Which rehearsals, score materials or movement revisions are included in the guaranteed amount?"
+      },
+      {
+        "label": "Later use",
+        "question": "Does a remount, recording or extended engagement trigger a separate agreement or payment?"
+      },
+      {
+        "label": "Version and approval",
+        "question": "Who approves the last included revision and when does payment become due?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks",
+    "title": "Build a dance packet or a score-and-cue packet",
+    "summary": "Use the public occupational descriptions and Copyright Office circulars below. Build every artifact with original music and movement on paper or in a local text file.",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "Choreographers",
+        "badge": "Paper portfolio",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use Circular 52’s choreography description and the BLS dance duties to make a one-page movement brief for an imaginary stage duet. Name the subject, which entrance leads the eye and which transition earns the strongest accent. A reader should find the beginning and end without watching a performance."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draw a spacing map for an unrelated four-person formation using the O*NET choreography tasks as your source. Keep the floor and viewing line on the page. Trace a slow and fast route on two versions and label a point where one route would require more space."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a rehearsal-note sheet for a short piece of your own. Give three actionable notes with counts and dancer marks. Include one note that requires permission to release a recording using Circular 52 to distinguish documentation of the work from the agreement to circulate the file."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Produce a restaging packet for a second reader with the diagram, a count sheet, an origin note and a dated change log. Run a tabletop check by tracing both performers. A review succeeds if the next rehearsal lead finds the new ending cue and requested room dimensions without asking you."
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "Music Directors and Composers",
+        "badge": "Paper portfolio",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the free MuseScore Studio handbook as a notation reference. Write an eight-bar melody and mark a clear entrance cue. Deliver a plain score on paper with time signature, tempo and a count-in. A reader should be able to point to the entrance and the first release beat."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the BLS music direction duties to write a rehearsal cue sheet for an invented three-player ensemble working from an original call. Include an entrance, a rest and a handoff between two instruments. Add a cue for the person who will coordinate the entrance on a second run."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compare two transpositions of your own short tune using the handbook section on written and concert pitch. Mark the interval and circle an unintended range problem in one version. Label the playable revision and describe one check the player would still need to do."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a composition delivery cover sheet for an imaginary production using Circular 56A. List score, playable parts and an optional original reference recording as distinct items. Give each a version and intended user. Demonstrate that a recording permission question can be traced separately from score approval."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and working conditions separately",
+    "summary": "Some of the same musical instincts lead to very different working days. Keep your ability to plan, cue or direct separate from whether the schedule and the rehearsal environment are workable.",
+    "skillsHeading": "Skills you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "skills-0",
+        "track": "roleA",
+        "label": "Mark a path someone can repeat",
+        "summary": "Explain one formation with starting marks and counts. A sketch plus spoken reasoning is enough to expose a bad crossing.",
+        "interviewQuestions": [
+          "Can a new assistant sit in on the revision and write the new count sheet?"
+        ]
+      },
+      {
+        "id": "skills-1",
+        "track": "roleA",
+        "label": "Give a usable correction",
+        "summary": "Translate a note about stage clarity into a count and direction a performer can try.",
+        "interviewQuestions": [
+          "How does this production hand rehearsal notes to cast replacements?"
+        ]
+      },
+      {
+        "id": "skills-2",
+        "track": "roleB",
+        "label": "Write or read a playable cue",
+        "summary": "Show how a score marker and cue sheet tell an actual player when to enter.",
+        "interviewQuestions": [
+          "Would this hire lead players or prepare the music from another director’s brief?"
+        ]
+      },
+      {
+        "id": "skills-3",
+        "track": "roleB",
+        "label": "Make a controlled music revision",
+        "summary": "Record the old and new entrances and why you moved one.",
+        "interviewQuestions": [
+          "Which parts does this role release, and who confirms that cast and crew have the same version?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions you can accept",
+    "conditionsOptions": [
+      {
+        "id": "conditions-0",
+        "track": "roleA",
+        "label": "Demonstration and rehearsal load",
+        "summary": "Consider physical demonstrations, standing time, floor access and what happens if you cannot repeat a phrase.",
+        "interviewQuestions": [
+          "How much movement must I demonstrate and who can cover if I need support?"
+        ]
+      },
+      {
+        "id": "conditions-1",
+        "track": "roleA",
+        "label": "Evening and call changes",
+        "summary": "Check the rehearsal calendar before accepting a second booking that shares your evenings.",
+        "interviewQuestions": [
+          "What is the notice policy for additional calls?"
+        ]
+      },
+      {
+        "id": "conditions-2",
+        "track": "roleB",
+        "label": "Solitary revisions or live direction",
+        "summary": "Consider how much time is spent writing alone versus giving feedback to players in the room.",
+        "interviewQuestions": [
+          "Can you share the split between prep, ensemble rehearsal and show calls for this contract?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can I see a count sheet where the movement changed while the score stayed fixed?",
+      "Is the hire responsible for conducting the ensemble, writing original music, delivering parts, or some combination?"
+    ],
+    "crossTrackNote": "A high skill match can coexist with a poor fit for a late-call schedule. Keep the reasons visible so a different employer or commission can change the decision.",
+    "offlinePrintHint": "Copy one skill item and one work condition into your interview notes along with the artifact you plan to discuss."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Paper rehearsal: clear a late entrance",
+    "summary": "Pick a track and take five minutes. Use the paper inputs to write a handoff, then check it against the rubric. The original documents show the real work behind the exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "factSummaryHeading": "Paper case inputs: ",
+    "factSummary": "Four performers mark a 16-count phrase. The lead pair arrives at center on 13 via the long crossing. The accent and lighting cue are on 12. The second pair keeps its lane, exits by 12 and clears the center before the lead pair can occupy it. An open upstage diagonal could bring the lead pair to its marks on 12. The count 14 entrance needs one marked count after arrival. There is one timed run. The movement lead approves the route and runs the clearance check. The music director proposes the accent. The stage manager releases any lighting change only if that run verifies clearance and arrival. Production owns unconfirmed recording and distribution permissions.",
+    "publicLinks": [
+      {
+        "label": "U.S. Copyright Office, Circular 52, pp. 1–3",
+        "href": "https://www.copyright.gov/circs/circ52.pdf"
+      },
+      {
+        "label": "MuseScore Studio, rehearsal marks",
+        "href": "https://handbook.musescore.org/text/rehearsal-marks"
+      },
+      {
+        "label": "Kent State live-production handbook, PDF pp. 9–10",
+        "href": "https://www-s3-live.kent.edu/s3fs-root/s3fs-public/Production%20Handbook10_11.pdf#page=10"
+      }
+    ],
+    "taskA": {
+      "title": "Write the movement note",
+      "instruction": "Mark the alternative crossing and count. Give the single-run acceptance check and its approver."
+    },
+    "taskB": {
+      "title": "Write the music note",
+      "instruction": "Choose an accent for the timed test, add a part marker, and identify the lighting-cue owner and open permission."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Pass when you meet both common checks and the two checks for your chosen track. Treat an unknown as an open item with an owner.",
+    "rubricItems": [
+      "Common: Mark arrival by 12, check at 13 and entry at 14, subject to the same run clearing both pairs.",
+      "Common: Keep the stage manager’s cue on hold if the run fails. Refer recording and distribution permissions to production.",
+      "Track A: Shorten or redirect the lead pair without assuming that the second pair can change its path.",
+      "Track A: Name the movement lead as approver and state how to verify lane clearance on the next run.",
+      "Track B: Keep the accent at 12 for this test, with a score or part marker.",
+      "Track B: Explain why a count 13 accent fails if the lead pair lands there. Keep the count 14 entrance."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Mark the lead pair on the open upstage diagonal for arrival at 12. Keep the second pair on its existing route. The movement lead approves the trial and checks in its sole timed run that the second pair clears by 12 before the lead pair takes center. That leaves count 13 marked before entry on 14. If either check fails, hold the cue change. The stage manager releases an accepted change. Production confirms recording and distribution permissions.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Keep the accent on count 12 and mark it in the score and linked parts. An accent on 13 would still leave no count between an unchanged arrival and the 14 entrance. In the single run, require the movement lead to verify both the second pair’s clearance before center is taken and arrival by 12. Keep count 13 marked. If either fails, leave the change on hold. The stage manager releases the lighting cue. Production checks recording and distribution permissions."
+  },
+  "tools": {
+    "title": "Choose one way to continue",
+    "summary": "Choose an entry based on the question you still have about scores, rehearsal or work conditions.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Undecided",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Compare the activities you want to explore across six RIASEC dimensions.",
+        "purposeHint": "Useful when both kinds of work still sound appealing.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work preferences",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, working style and conditions that shape your decision.",
+        "purposeHint": "Useful when the work appeals to you but the setting or schedule is in doubt.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Another shortlist",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two other careers",
+        "description": "Put two career profiles side by side when an adjacent position belongs on the shortlist.",
+        "purposeHint": "Useful when the job title in an actual posting describes different work.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview preparation",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Turn your observations into interview questions",
+        "description": "Write down the specific artifact, work condition and open question you want to check with an employer.",
+        "purposeHint": "Useful once you have a named team or project to investigate.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full career profiles",
+    "profileLinks": [
+      {
+        "label": "Choreographers",
+        "href": "/en/career/jobs/choreographers"
+      },
+      {
+        "label": "Music Directors and Composers",
+        "href": "/en/career/jobs/music-directors-and-composers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "fit",
+      "question": "How do I pick between staging and music if I grew up doing both?",
+      "answer": "Pick the task you would willingly revise at the end of a long rehearsal. A choreographer redraws where and when bodies travel. A director of music listens for timing and balance and can ask the players to try again. A composer can revise what they are being asked to play. Compare the actual outputs of the jobs you can get. A position asking you to conduct and compose should describe when each responsibility starts and what materials you deliver."
+    },
+    {
+      "id": "pay-structure",
+      "question": "How do I compare a choreography fee with pay for an ensemble call?",
+      "answer": "Start by splitting a stage project into creative work, paid calls and separately reimbursed costs. A music director’s calls and a score commission deserve different estimated hours. Include a discounted advance only when it is guaranteed and show contingent payments separately. A promised percentage without the revenue definition and payment date is not a reliable input to living expenses. Write down whether edits and follow-up rehearsals are inside the quoted amount."
+    },
+    {
+      "id": "pay-level",
+      "question": "What scope is useful when discussing a raise or a higher rate?",
+      "answer": "Use a concrete responsibility that the producer can see and price. On dance work that might be taking an additional cast through a remount. On a score commission it might be preparing player parts as well as the full score. On a live music call it might be conducting a second performance. Check whether the contract treats the extra responsibility as a new rate, add-on, progression review or an unchanged part of the role."
+    },
+    {
+      "id": "pay-scope",
+      "question": "How can I recognize an arts job with little chance to grow?",
+      "answer": "Look at who gets to revise the actual material. Logging attendance or tracking folder names can support a show but offers limited experience as a choreographer or music lead. Ask to see a safe, public example of a cue correction by a junior person and where it went for review. An assistant role has stronger learning value if the assignment connects a small edit with someone who can explain how it played in the room."
+    },
+    {
+      "id": "pay-offer",
+      "question": "What belongs in a same-city offer comparison?",
+      "answer": "Put each offer on one row with the guaranteed fee, paid calls, cost of tools or travel, cancellation payment and time you must keep available. For example, $900 for 15 hours of paid calls plus 15 hours of preparation is $30 per combined hour before expenses. Treat that calculation as a planning tool for the terms of that specific quote. Add benefit eligibility and repayment or equipment costs as separate lines so they stay visible."
+    },
+    {
+      "id": "automation",
+      "question": "What can rehearsal software and AI do with timing in 2026?",
+      "answer": "In Adobe Premiere, automatic transcription can timecode spoken notes in recorded material when you are authorized to use it. It does not resolve counts in music-only footage. MuseScore Studio’s transposition tool changes pitches by rule, and a reader still checks the resulting range and spelling. The choreographer and music lead decide whether the real entrance works. Stage management owns cue release in the simulation, and production permissions govern when rehearsal footage can be processed."
+    },
+    {
+      "id": "school",
+      "question": "Does a music or dance degree settle who can lead a production?",
+      "answer": "School teaching can have credential rules. For a production role, show how you handled a difficult musical entrance or left clean movement instructions another cast can follow. A degree can demonstrate structured preparation."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work-and-authority",
+      "title": "Occupational duties, tools and approvals",
+      "links": [
+        {
+          "label": "BLS dancers and choreographers",
+          "href": "https://www.bls.gov/ooh/entertainment-and-sports/dancers-and-choreographers.htm",
+          "note": "What They Do, Work Environment and How to Become."
+        },
+        {
+          "label": "BLS music directors and composers",
+          "href": "https://www.bls.gov/ooh/entertainment-and-sports/music-directors-and-composers.htm",
+          "note": "Music direction and original composition duties and entry paths."
+        },
+        {
+          "label": "O*NET choreographer tasks",
+          "href": "https://www.onetonline.org/link/summary/27-2032.00#Tasks"
+        },
+        {
+          "label": "O*NET music directors and composers tasks",
+          "href": "https://www.onetonline.org/link/summary/27-2041.00#Tasks"
+        },
+        {
+          "label": "Copyright Office choreography",
+          "href": "https://www.copyright.gov/circs/circ52.pdf",
+          "note": "Pages 1–3, eligible subject matter and fixation."
+        },
+        {
+          "label": "Copyright Office compositions and recordings",
+          "href": "https://www.copyright.gov/circs/circ56a.pdf",
+          "note": "Page 1, each type of work."
+        },
+        {
+          "label": "California Artists Fellowship administering organization guidelines",
+          "href": "https://arts.ca.gov/wp-content/uploads/2025/04/2025_IAF_Guidelines.pdf#page=4",
+          "note": "2025, pp. 4 and 6."
+        },
+        {
+          "label": "New York Support for Artists",
+          "href": "https://itswebny.widen.net/content/dz6vu5bpaa/original/FY2027-Support-for-Artists-Guidelines-and-Manual.pdf?download=true&u=rv2zo7",
+          "note": "FY2027 printed pp. 17–18. Application round closed."
+        },
+        {
+          "label": "New York opportunity status",
+          "href": "https://arts.ny.gov/OpportunityGuidelines"
+        },
+        {
+          "label": "MuseScore Studio transposition",
+          "href": "https://handbook.musescore.org/en_gb/notation/pitch/transposition"
+        },
+        {
+          "label": "Adobe Premiere text-based editing",
+          "href": "https://helpx.adobe.com/premiere/desktop/edit-projects/edit-video-using-text-based-editing/overview-of-text-based-editing.html"
+        },
+        {
+          "label": "Kent State production handbook",
+          "href": "https://www-s3-live.kent.edu/s3fs-root/s3fs-public/Production%20Handbook10_11.pdf#page=10",
+          "note": "PDF pp. 9–10. Named production example for choreography, music and rehearsal handoff."
+        }
+      ]
+    },
+    {
+      "id": "oews-wages",
+      "title": "Wages and education financing",
+      "links": [
+        {
+          "label": "Choreographers national wage series",
+          "href": "https://www.onetonline.org/link/localwages/27-2032.00",
+          "note": "May 2025 OEWS, national annual and hourly five percentiles."
+        },
+        {
+          "label": "Choreographers in California",
+          "href": "https://www.onetonline.org/link/localwages/27-2032.00?st=CA",
+          "note": "May 2025 OEWS California occupational median."
+        },
+        {
+          "label": "Choreographers in New York",
+          "href": "https://www.onetonline.org/link/localwages/27-2032.00?st=NY",
+          "note": "May 2025 OEWS New York occupational median."
+        },
+        {
+          "label": "Music Directors and Composers national wage series",
+          "href": "https://www.onetonline.org/link/localwages/27-2041.00",
+          "note": "May 2025 OEWS, national annual and hourly five percentiles."
+        },
+        {
+          "label": "Music Directors and Composers in California",
+          "href": "https://www.onetonline.org/link/localwages/27-2041.00?st=CA",
+          "note": "May 2025 OEWS California occupational median."
+        },
+        {
+          "label": "Music Directors and Composers in New York",
+          "href": "https://www.onetonline.org/link/localwages/27-2041.00?st=NY",
+          "note": "May 2025 OEWS New York occupational median."
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Wage definition and survey coverage."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net price, cost and borrowing."
+        },
+        {
+          "label": "U.S. Department of Labor Apprenticeship 101",
+          "href": "https://www.apprenticeship.gov/sites/default/files/Apprenticeship101-20260501.pdf",
+          "note": "Registered Apprenticeship program framework."
+        },
+        {
+          "label": "MuseScore Studio, rehearsal marks",
+          "href": "https://handbook.musescore.org/text/rehearsal-marks",
+          "note": "Rehearsal marks in the score and linked parts."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,659 @@
+{
+  "pairId": "blockchain-engineers-vs-information-security-analysts",
+  "locale": "zh-TW",
+  "title": "區塊鏈工程師 vs 資安分析師：交易有出入時，你要查帳還是判定事件範圍？",
+  "description": "比較區塊鏈工程師與資安分析師在臺灣的技術交付、值班與待遇，並用合成摘要試做對帳及防守交接。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "區塊鏈工程師要留下能對帳的交易狀態、版本與例外；資安分析師則要把告警轉成可核對的事件時間線、分級建議和通報交接。你若喜歡追查同一筆資料怎麼在各方看到，先看區塊鏈工程；若喜歡從不同訊號區分已知、未知及下一手的防守處置，先看資安分析。兩邊都接觸紀錄，帳務核准、事件指揮和對外通報仍由有權的單位分工。",
+    "roleA": {
+      "badgeTitle": "區塊鏈工程師",
+      "riasecLabel": "何倫 CIR",
+      "aliases": "分散式帳本工程師、區塊鏈應用工程師",
+      "keywords": "交易紀錄、鏈上狀態、權責交接"
+    },
+    "roleB": {
+      "badgeTitle": "資安分析師",
+      "riasecLabel": "何倫 CIR",
+      "aliases": "資通安全分析師、安全監控分析師",
+      "keywords": "告警分級、事件時間線、證據交接"
+    },
+    "interviewBoundaryTitle": "面談先問告警送到哪一張桌",
+    "interviewBoundaryQuestions": [
+      "哪一種狀態落差由工程師核對，何時轉給帳務或營運決定？",
+      "資安值班先判定哪些資訊，誰核分級、事件支援和正式通報？"
+    ],
+    "riasecBoundaryNote": "費馬現行何倫向量前三碼是 CIR 和 CIR。兩邊都可能喜歡規則明確及追查原委的工作，但實際工具與責任由職缺決定。若在職業檔案看到兩邊都寫 CI，那是獨立簡碼欄位。面談可用作品測試興趣，代替從碼序推斷能否接受值班或對外溝通。"
+  },
+  "topology": {
+    "title": "從異常摘要到兩條交接線",
+    "summary": "監控同時送來顯示不一致和安全告警，先保留已知來源與時間。鏈上技術人員核交易證據，資安分析人員核可見訊號及影響。",
+    "ariaLabel": "事件分流與交易對帳責任",
+    "leftZoneTitle": "區塊鏈工程師",
+    "leftSteps": [
+      {
+        "title": "保留兩側的關聯資料",
+        "detail": "核對交易識別碼、提供者與時區，分清鏈上狀態和業務表標示。第一次看到落差時先保留原值，避免把落後顯示當成實際交易完成。"
+      },
+      {
+        "title": "把異常層級及未知說清楚",
+        "detail": "給狀態差額、資料版本及對業務可能的關聯；留待查回執。事件與交易因果要有可驗證的來源，先找有權查證的人。"
+      },
+      {
+        "title": "送交易狀態及例外核可",
+        "detail": "交帳務主管核對帳單、可提供範圍及放行條件。若異常另由資安主管接手，工程仍保留合法可用的時間戳與版本紀錄。"
+      }
+    ],
+    "centerZoneTitle": "時間線和核決權",
+    "upperBridge": {
+      "title": "對準同一天的共用時鐘",
+      "line1": "有時間、來源及交易識別碼即可交接。資料版本、回報或監控時間該由原資料單位核對。",
+      "line2": "有共同識別碼仍不等於證實是同一事件。"
+    },
+    "lowerBridge": {
+      "title": "各司核決",
+      "line1": "鏈上側先查業務回執，資安側先查事件分級與影響。兩條路徑各有責任人。",
+      "line2": "機構內的對外窗口只傳依規准予提供的最少資訊。"
+    },
+    "rightZoneTitle": "資安分析師",
+    "rightSteps": [
+      {
+        "title": "區分單一訊號、疑似事件與已知影響",
+        "detail": "從已獲授權的日誌摘要及監控系統取時間、來源、工作識別碼和原始證據位置。相同識別碼是關聯線索，仍需看其他證據。"
+      },
+      {
+        "title": "寫分級建議與待確認範圍",
+        "detail": "分開監控首次可見、組織知悉及現象實際發生時點，依機構流程標未知、優先次序、下一個應核資訊。"
+      },
+      {
+        "title": "讓當班與事件主管接續",
+        "detail": "把已知、待查及核准人交清楚，若屬納管範圍由授權窗口依規定處理。讓負責人能做交班、管理措施及再評估。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "兩份異常卡比工作真相",
+    "summary": "從日常交件及代價選，看自己更想守交易可追溯性，還是願意排班調查尚未證實的訊號及其影響。",
+    "roleAColumn": "區塊鏈工程師",
+    "roleBColumn": "資安分析師",
+    "expandButtonLabel": "展開 3 項",
+    "collapseButtonLabel": "收合進階對照",
+    "rows": [
+      {
+        "id": "out",
+        "dimension": "交付物",
+        "roleA": "交易差異表、確認狀態、狀態版本與例外交接，能用一筆識別碼查回來源。",
+        "roleB": "事件時間線、已知與待查影響範圍、分級建議、證據位置及事件回報。",
+        "defaultVisible": true
+      },
+      {
+        "id": "scope",
+        "dimension": "異常由誰判定",
+        "roleA": "主持工程驗證有沒有一致，帳務與服務主管決定是否可解除暫緩。",
+        "roleB": "依核可規則形成初步分級，事件主管評估影響，獲授權窗口辦理正式通知。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具",
+        "roleA": "帳本事件摘要、回執、版本庫與差異表，先檢查是否拿相同時間與業務識別做比對。",
+        "roleB": "安全資訊與事件管理系統 SIEM、監控儀表板、案件單與日誌保全。留原始來源和交接經手紀錄供複核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作代價",
+        "roleA": "若外部回覆尚未取得或升版未同步，交班要列待確認交易、兩側原值、責任窗口及下次核對時點。",
+        "roleB": "警示量可能高且需輪班，短時間內要記清未知、回應及通報窗口，過度或過少警示都會消耗團隊時間。",
+        "defaultVisible": true
+      },
+      {
+        "id": "measure",
+        "dimension": "如何問成效",
+        "roleA": "主管看重對帳完整性、可追溯版本還是回覆時效？須說明可接受的待確認條件。",
+        "roleB": "主管怎麼衡量分級正確、案件標記、回報時程與交接完整？通知量少不等於防守做得好。",
+        "defaultVisible": true
+      },
+      {
+        "id": "path",
+        "dimension": "入行工作證明",
+        "roleA": "拿無機構資料的事件核對、版本註記與核決紀錄說明工作方法。",
+        "roleB": "拿合成日誌的時間線、分級與交接卡面談；說得出誰該在什麼時點加入。",
+        "defaultVisible": false
+      },
+      {
+        "id": "move",
+        "dimension": "轉職要補",
+        "roleA": "想轉資安分析，補監控告警分類、時間線、證據管理與事故指揮原則。",
+        "roleB": "想轉區塊鏈，補交易識別、業務對帳、帳本狀態和軟體變更協作。",
+        "defaultVisible": false
+      },
+      {
+        "id": "final",
+        "dimension": "結案條件",
+        "roleA": "業務能核回每筆來源、未知有責任人，核定證明可供授權人查驗。",
+        "roleB": "能交代已知、未知、分級及其依據。後班收到的摘要和原紀錄一一對應，跟催窗口和時點明確。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同一交易附近有兩種訊號",
+    "summary": "某跨機構測試之合成摘要出現一筆回執尚待確認，另有兩個監控來源對同一業務號提出提醒。分兩張卡交主管，再決定誰能繼續驗。",
+    "triggerLabel": "開始交接：",
+    "triggerBody": "帳務人員回報一筆在兩側狀態不同，資安收到手邊摘要。雙方先保留不同來源的時間。",
+    "triggerCaveat": "有共用識別碼只表示值得一起問。現象是否同源、交易是否受影響以及受影響範圍，都需補證。",
+    "rows": [
+      {
+        "stage": "先核交易狀態",
+        "roleLabel": "區塊鏈工程師",
+        "tone": "roleA",
+        "verifiedFacts": "二筆相符，一筆在摘要與業務表狀態不同。",
+        "openGaps": "機構回執未齊，無法核對到底是否完成，需保留兩側時間。",
+        "actionAndApproval": "帳務主管核卡與範圍，有授權才補查回執及交班。"
+      },
+      {
+        "stage": "彙整監控訊號",
+        "roleLabel": "資安分析師",
+        "tone": "roleB",
+        "verifiedFacts": "九時十分及十二分見兩個可對照訊號，後來收到摘要。",
+        "openGaps": "無第一發生時間、影響人數或歸因。",
+        "actionAndApproval": "資安主管核時間線及可提供範圍，事件窗口依機構流程確認後續分工。"
+      },
+      {
+        "stage": "同步證據與承辦",
+        "roleLabel": "區塊鏈工程師",
+        "tone": "roleA",
+        "verifiedFacts": "兩張卡使用同一時區與工作識別，來源原文仍各自保留。",
+        "openGaps": "是否需對外、是否可結案由當責主管再判。",
+        "actionAndApproval": "授權承辦送核可摘要。若仍待查請補負責人與回報時間，下一班不自行宣布已解決。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "下班前的驗收",
+    "recoveryAcceptanceCriteria": "帳務卡的相符與待查數有依據；資安卡的兩個訊號、知悉時刻及分級決定都能回查。",
+    "defenseLayerNote": "待確資訊保持原樣，合規或資安主管核機構應走的程序，技術人員在授權範圍提供摘要。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資、證照與值勤條件",
+    "summary": "相同城市也要分開底薪、班表與變動給付。監控中心輪班、企業日班與平台例外待命，能對比的是實際工作條件。",
+    "salaryHeading": "把廣職群數字讀成同口徑參考",
+    "salaryBody": "勞動部 114 年職類別薪資調查月薪取 114 年 7 月底在職、年薪取 113 年全年均在職，均限全時受僱；不含政府機關、小學以上公私立學校、兼職與自營。公開表 3 的「資訊及通訊專業人員」含系統分析、程式設計、資料庫及網路專業人員，合計 159,804 人、每月經常性薪資平均 75,442 元、全年薪資所得平均 121.3 萬元。表 12 同一職群於電腦程式設計、諮詢及相關服務業為 49,205 人、75,138 元、112.0 萬元，於資訊服務業為 13,638 人、104,790 元、150.2 萬元。表 13 銀行業同群為 9,296 人、72,092 元、128.3 萬元。人數是 7 月底；三張表沒有兩職專列。若職缺是公務編制、短期值班外包或自營顧問，表中薪資無法替代該聘用方式。\n\n平台工程聘書先問每年固定現金、專案給付及獎金或非現金安排。資安分析需多問是否是日班事件協調、輪值 SOC（安全監控中心）、委外駐點或短期專案，假日輪班和緊急待命的規定各不同。國家資通安全研究院直接公開之歷史徵才案例列全職與辦公時段，其餘資安職缺仍以單一契約為準。\n\n比較同城市兩份 offer，先列每年的保證月數、輪班津貼、實際出勤和有條件的獎金。每月估一般班、夜班、待命和必要到場，以同一期間做有效時薪。問清出勤費由誰計、補休期限及非現金給付的風險，未承諾的列待確認。",
+    "certs": [
+      {
+        "name": "區塊鏈職缺與虛擬資產業者規範",
+        "officialScope": "《虛擬資產服務法》於 115 年 7 月 22 日公布，第 56 條由行政院定施行日；截至本頁查核，金管會法規庫仍標示全部或部分尚未施行。洗錢防制登記辦法第 2、3 條以實際經營服務的業者及類型為界，金融機構另依主管規定。",
+        "workplaceBoundary": "要看聘用單位實際做跨行實證、資料存證或受規範服務。雇主的許可、登記或內控責任不能充作工程師個人證照。",
+        "verificationTips": "提問合規人員如何確認適用業務與生效日；向主管核對誰備妥版本資料，誰有放行權。",
+        "officialLinks": [
+          {
+            "label": "虛擬資產服務洗錢防制登記辦法",
+            "href": "https://law.fsc.gov.tw/LawContent.aspx?id=GL004000",
+            "note": "第 2、3 條定義與依經營業務類別登記；區分金融機構。"
+          },
+          {
+            "label": "《虛擬資產服務法》",
+            "href": "https://law.fsc.gov.tw/LawContent.aspx?id=GL004301",
+            "note": "115-07-22 公布；法規庫仍標全部或部分未施行，第 56 條由行政院定施行日。"
+          },
+          {
+            "label": "金管會主管法規最新訊息",
+            "href": "https://law.fsc.gov.tw/index.aspx?page=2&size=20",
+            "note": "115-11-06 公告管理等八草案，預告至 115-12-16。草案無現行規範效力，作截止日核對。"
+          }
+        ]
+      },
+      {
+        "name": "資安納管責任與人員能力",
+        "officialScope": "《資通安全管理法》第 17、24 條分別有公務機關及特定非公務機關的通報與應變；通報演練另有子法。有些納管機構依責任等級管理人員與資格。",
+        "workplaceBoundary": "一般資安分析工作由雇主定能力及個人證照條件。分析師提供證據與分級，受規範的組織依其機制處理通報。",
+        "verificationTips": "請對方說明納管身分、專職人力條件、雇主核可的證照及續證支援、誰是正式事件窗口。",
+        "officialLinks": [
+          {
+            "label": "《資通安全管理法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030297",
+            "note": "114-09-24 修正，公務機關第 17 條及特定非公務機關第 24 條，義務在受規範機關。"
+          },
+          {
+            "label": "資通安全事件通報應變及演練辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030305",
+            "note": "第 2–5 條分級、時間與描述、內部流程和紀錄保全；法定通報由受規範機關辦理。"
+          },
+          {
+            "label": "資安署事件通報應變說明",
+            "href": "https://moda.gov.tw/ACS/operations/notification-and-response/656",
+            "note": "「摘要」及「資通安全事件通報及應變」，SOC/CERT 角色、機關權責及跡證保存。"
+          },
+          {
+            "label": "資安院資安事件分析工程師職務",
+            "href": "https://download.nics.nat.gov.tw/api/v4/file-service/UploadFile/attachfilenew/1121227_%E8%B3%87%E5%AE%89%E9%99%A2%E5%BE%B5%E6%89%8D%E5%85%AC%E5%91%8A_%E9%80%9A%E5%A0%B1%E6%87%89%E8%AE%8A%E4%B8%AD%E5%BF%83-%E4%BA%8B%E4%BB%B6%E5%8D%94%E8%AA%BF%E7%B5%84-%E8%B3%87%E5%AE%89%E4%BA%8B%E4%BB%B6%E5%88%86%E6%9E%90%E5%B7%A5%E7%A8%8B%E5%B8%AB%28%E5%8F%B0%E5%8C%97%29.pdf#page=1",
+            "note": "PDF 1，取分析、事件協調與回報職責；不作招聘狀態或操作教材。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "三個應寫進聘書的條件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "班表及津貼",
+        "question": "晚上或假日輪值每月幾班，到場、交班及待命分開計嗎？"
+      },
+      {
+        "label": "回報責任",
+        "question": "這個職缺是找訊號、寫研判、授權後處置，還是也要核對外通報？"
+      },
+      {
+        "label": "保障期間",
+        "question": "年度固定給付、續約期限和輪班改動通知會寫在哪份文件？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週桌面作品",
+    "title": "四週紙面作品",
+    "summary": "取臺灣主管機關與參與機構的公開文件練習。所需紀錄全部自編，任何判定或通知都只在紙面上。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "區塊鏈工程師",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀臺灣銀行跨行貴金屬實證，畫機構與回執驗證分工。各自的可知欄位與核可責任分列。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "回到中央銀行 PDF 10 聯合帳本註釋，做四筆合成交易對帳表及摘要截止。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "用臺銀的臨櫃驗證分工例，補一張結案卡，列一筆交易回執未收與兩種後續安排。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "讀金管會立法院報告 PDF 9 的跨機構協作段，整理假想核准人、能提供的欄位與回報期限。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "資安分析師",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀資安署事件通報應變頁的 SOC 和 CERT 分工，畫監控、事件主管、通報窗口三個交接點。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "參考資安署 SOC/CERT 說明與通報應變辦法第 2–5 條。用試做第二段兩筆訊號做內部紀錄表，列來源、時刻、已知、待查範圍和交接責任，未確認的狀態保持待查。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀資安署 115 年 10 月月報實體第 4 頁「建議作為」第 4 點。用題面 A32 兩筆訊號畫紙面保全卡，列來源原頁、時間、保管人及下一班待查，同源與首發保留未知。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "依資安署業務頁及通報應變辦法第 4–5 條，整理試做摘要的內部班表、核准及覆核責任；區分分析師準備材料及機關正式通報。全程用紙面，不做正式通報。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "用工作反應決定下一步",
+    "summary": "想像你手上已有兩張只寫一半的卡。看自己先想核對哪個數字、會找哪位窗口，之後再確認職缺工作時段與責任。",
+    "skillsHeading": "你想在哪一側再練一次",
+    "skillsOptions": [
+      {
+        "id": "recon",
+        "track": "roleA",
+        "label": "想把交易來源逐筆重對",
+        "summary": "你喜歡比較識別、日期及版本，寫下一個最有價值的待查來源。",
+        "interviewQuestions": [
+          "誰能要求對外補一份資料？"
+        ]
+      },
+      {
+        "id": "timeline",
+        "track": "roleB",
+        "label": "想把訊號排成時間線",
+        "summary": "你願意分開相似警示及尚無證據的關聯，讓接班知道先補哪一格。",
+        "interviewQuestions": [
+          "當班如何核分級，誰可叫其他團隊支援？"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "能持續留下交接記錄",
+        "summary": "你會核來源、狀態與版本，不會先答完所有未知。",
+        "interviewQuestions": [
+          "結案後誰複核重點，能否回查前一班？"
+        ]
+      }
+    ],
+    "conditionsHeading": "要先問清的授權與工作安排",
+    "conditionsOptions": [
+      {
+        "id": "roles",
+        "track": "roleA",
+        "label": "交易核准與帳務",
+        "summary": "落差時要知道只能查證或可以操作，向雇主確認誰做決策。",
+        "interviewQuestions": [
+          "若需暫緩放行，誰可簽核？"
+        ]
+      },
+      {
+        "id": "shift",
+        "track": "roleB",
+        "label": "值班與通報",
+        "summary": "問出個人輪值、值班人數、班表更換頻率以及真正核通知的窗口。",
+        "interviewQuestions": [
+          "職務是否在事件應變小組，還是只在監控中心？"
+        ]
+      },
+      {
+        "id": "retention",
+        "label": "證據可提供範圍",
+        "summary": "查原始證據、授權及保存方式，面談使用自備合成記錄。",
+        "interviewQuestions": [
+          "什麼證據可給其他組，誰核流程與時效？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "哪一種狀態落差由工程師核對，何時轉給帳務或營運決定？",
+      "資安值班先判定哪些資訊，誰核分級、事件支援和正式通報？"
+    ],
+    "crossTrackNote": "會處理日誌不等於已知道帳務決定權，能對帳也不保證想輪班接警示。把你希望專注的工作帶去下一次面談。",
+    "offlinePrintHint": "印一張班表與授權表，空格寫核准人、要看的證據及目前未知。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘：一筆未核，兩種警示",
+    "summary": "讀公開案例的角色分工，再選交易卡或事件卡。所有輸入皆在離線題面，無公司資料、真實交易、憑證或連線。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "臺灣銀行跨行貴金屬代幣化實證",
+        "href": "https://wwwap.bot.com.tw/ESG/news/20251230.html",
+        "note": "2025-12-30 九家機構參與；技術可行性、鏈上作業與臨櫃驗證分開。"
+      },
+      {
+        "label": "資安署事件通報應變說明",
+        "href": "https://moda.gov.tw/ACS/operations/notification-and-response/656",
+        "note": "「摘要」及「資通安全事件通報及應變」，SOC/CERT 角色、機關權責及跡證保存。"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummary": "五月八日臺灣時間九時二十分收到紙面摘要，並以此為核對截止。業務號 A31、A33 的兩份交易表皆已確認。A32 在鏈上摘要列待確認，業務表列已確認。外部回執、差異原因與業務影響未知。\n\n合成監控表記九時十分顯示狀態差異，九時十二分有接收延後提醒；兩訊號都標 A32，尚不知是否同源、何時首發與影響範圍。保留三份原頁。帳務主管核 A 卡與提供範圍，資安主管核 B 卡及範圍，授權承辦才交。",
+    "taskA": {
+      "title": "A 軌交對帳卡",
+      "instruction": "標三筆及兩側狀態，算相符、待確認數，寫目前能用的回執與哪位主管核。"
+    },
+    "taskB": {
+      "title": "B 軌交分流卡",
+      "instruction": "寫兩訊號及知悉摘要時刻、未知範圍和應再問什麼。寫一條分級建議及由誰核。"
+    },
+    "rubricTitle": "核對交付",
+    "rubricHeading": "共用與各軌檢核",
+    "rubricPassRule": "選一軌作答，通過共用及所選軌的所有評分條件。",
+    "rubricItems": [
+      "共用：標五月八日臺灣時間及九時二十分截止，保留原頁，列未知與授權交件人。",
+      "A軌：二筆相符、一筆待查；列 A32 兩側原值，不補發，等外部回執，帳務主管核卡及範圍。",
+      "B軌：列兩訊號及 A32，九時二十分知悉與首發區分。建議列機構內部待查，找證據與範圍，資安主管核卡及可提供範圍。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "五月八日臺灣時間九時二十分截止，留三份原頁。A31、A33 兩表都已確認，共兩筆；A32 鏈上待確認、業務已確認，共一筆待查。回執、成因及影響未知，先等外部回執，不補發。帳務主管核卡及提供範圍，授權承辦再交。取得可驗外部回執後，以同一截點重核兩份交易表。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "五月八日臺灣時間九時二十分知悉摘要並截止，留三份原頁。A32 九時十分狀態差異、十二分接收延後。是否同源、首發及範圍未知，建議暫列內部待查，保留分級結論，先補來源時間與影響範圍。資安主管核卡及提供範圍，授權承辦交，並註明下一班待查事項。"
+  },
+  "tools": {
+    "title": "做完試做後怎麼繼續比較",
+    "summary": "比較兩張卡寫完後你的反應，再把理想班表、責任與可以發揮的工作列成下一步。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "整理興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "accent",
+        "title": "把興趣放回工作活動",
+        "description": "完成何倫職業興趣測驗後，回看你最喜歡核對資料、找原因還是把責任說清楚。",
+        "purposeHint": "以自己想再做的工作當下一個探索方向。",
+        "ctaLabel": "開始職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核對工作方式",
+        "meta": "費馬職業測驗 94 題",
+        "tone": "roleB",
+        "title": "核對適合的職務與工作方式",
+        "description": "把自己偏好的工作節奏、協作方式與擔責範圍記下，再回來對照兩邊的實際交付。目前作答頁與完整興趣報告範例使用簡體中文。",
+        "purposeHint": "列出入職前必須知道的條件。",
+        "ctaLabel": "查看職業測驗入口",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "繼續比較",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "把其他資訊職務放進同一份比較",
+        "description": "可一併看網路或資料庫相關工作，確認正常運作和異常判斷各占多少工時。",
+        "purposeHint": "找到值得用同一題去問主管的職務。",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下求職行動",
+        "meta": "職涯探索工作表",
+        "tone": "neutral",
+        "title": "保存兩個有答案的求職問題",
+        "description": "記下你如何核回執、如何寫時間線，再問兩位主管用什麼證據判斷合格。",
+        "purposeHint": "把答案記成書面條件或待確認欄。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "區塊鏈工程師職業檔案",
+        "href": "/zh-TW/career/jobs/blockchain-engineers"
+      },
+      {
+        "label": "資安分析師職業檔案",
+        "href": "/zh-TW/career/jobs/information-security-analysts"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay-level",
+      "question": "資安分析師與區塊鏈工程師的薪資誰比較高？",
+      "answer": "勞動部表 3 資訊及通訊專業人員的月平均 75,442 元屬全時受僱大類，並未各列薪資。表 12 的資訊服務、電腦程式設計及表 13 銀行可作產業背景，仍應先核實職缺雇主和班表。"
+    },
+    {
+      "id": "pay-different",
+      "question": "輪班資安和銀行或平台工程為什麼年薪差很多？",
+      "answer": "同一地點仍要看是否委外、工作年資、是否長期輪班或有獎金。統計月薪在 114 年 7 月月底，年薪在 113 年全年均在職，若兼職、接案或考進公部門，這些表有明確排除。"
+    },
+    {
+      "id": "pay-talk",
+      "question": "面談怎麼問值班及責任？",
+      "answer": "先比一年保證現金、班次津貼、獎金、通勤及待命工時。問雇主事故分級、對帳和輪班責任如何定級。請對方用去識別案例說明新人只轉派告警、貼回執，或會查原值、交分級及對帳證據；再核誰審、誰通知、如何認列定級和給付。"
+    },
+    {
+      "id": "pay-compare",
+      "question": "如何比較同一城市兩份 offer？",
+      "answer": "先比一年保證現金、正常工時與值班，再加班次費及可證明的績效。保留股權或尚未確定的補休安排，請雇主用書面說明。"
+    },
+    {
+      "id": "path",
+      "question": "資安分析師一定要證照嗎？",
+      "answer": "一般職缺按雇主要求。特定納管機關若有專職人員及資格規定，須確認責任等級及部署方式；分析工作仍需能把原證、分級及承辦交接清楚。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 可以替值班寫事件結論或決定放行嗎？",
+      "answer": "在核可環境可用自編資料整理時間線與差異欄初稿。分析師查時區、資料來源與未知範圍，工程師逐筆核回執。事件主管和帳務主管各依規核決；內部日誌、申請單及金鑰只依機構授權處理。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "職務、制度與一手工作文件",
+      "links": [
+        {
+          "label": "臺灣銀行跨行貴金屬代幣化實證",
+          "href": "https://wwwap.bot.com.tw/ESG/news/20251230.html",
+          "note": "2025-12-30 九家機構參與；技術可行性、鏈上作業與臨櫃驗證分開。"
+        },
+        {
+          "label": "中央銀行金融聯盟鏈試驗",
+          "href": "https://www.cbc.gov.tw/dl-227931-fef34d5d62594276a2528868ede538c7.html#page=10",
+          "note": "PDF 10 聯合帳本、金流試驗平台與治理；只供概念或角色圖。"
+        },
+        {
+          "label": "金管會開放銀行申請試辦存款代幣",
+          "href": "https://cpc.ey.gov.tw/Page/8AC028685E311A7/abe2a7f3-6481-4e85-a5f8-e57c9c7ace81",
+          "note": "行政院轉載主管機關訊息，銀行存款法律性質及試辦適用範圍。"
+        },
+        {
+          "label": "金管會向立法院工作報告",
+          "href": "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026042989/24065212000007086002.pdf#page=9",
+          "note": "PDF 9，實證階段、市場基礎設施與跨機構協作。"
+        },
+        {
+          "label": "虛擬資產服務洗錢防制登記辦法",
+          "href": "https://law.fsc.gov.tw/LawContent.aspx?id=GL004000",
+          "note": "第 2、3 條定義與依經營業務類別登記；區分金融機構。"
+        },
+        {
+          "label": "《虛擬資產服務法》",
+          "href": "https://law.fsc.gov.tw/LawContent.aspx?id=GL004301",
+          "note": "115-07-22 公布；法規庫仍標全部或部分未施行，第 56 條由行政院定施行日。"
+        },
+        {
+          "label": "金管會主管法規最新訊息",
+          "href": "https://law.fsc.gov.tw/index.aspx?page=2&size=20",
+          "note": "115-11-06 公告管理等八草案，預告至 115-12-16。草案無現行規範效力，作截止日核對。"
+        },
+        {
+          "label": "Hyperledger Fabric 帳本文件",
+          "href": "https://hyperledger-fabric.readthedocs.io/en/latest/ledger/ledger.html",
+          "note": "當前狀態及形成該狀態的交易紀錄；是工具文件，並非臺灣採用率。"
+        },
+        {
+          "label": "資安院資安事件分析工程師職務",
+          "href": "https://download.nics.nat.gov.tw/api/v4/file-service/UploadFile/attachfilenew/1121227_%E8%B3%87%E5%AE%89%E9%99%A2%E5%BE%B5%E6%89%8D%E5%85%AC%E5%91%8A_%E9%80%9A%E5%A0%B1%E6%87%89%E8%AE%8A%E4%B8%AD%E5%BF%83-%E4%BA%8B%E4%BB%B6%E5%8D%94%E8%AA%BF%E7%B5%84-%E8%B3%87%E5%AE%89%E4%BA%8B%E4%BB%B6%E5%88%86%E6%9E%90%E5%B7%A5%E7%A8%8B%E5%B8%AB%28%E5%8F%B0%E5%8C%97%29.pdf#page=1",
+          "note": "PDF 1，取分析、事件協調與回報職責；不作招聘狀態或操作教材。"
+        },
+        {
+          "label": "資安署事件通報應變說明",
+          "href": "https://moda.gov.tw/ACS/operations/notification-and-response/656",
+          "note": "「摘要」及「資通安全事件通報及應變」，SOC/CERT 角色、機關權責及跡證保存。"
+        },
+        {
+          "label": "《資通安全管理法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030297",
+          "note": "114-09-24 修正，公務機關第 17 條及特定非公務機關第 24 條，義務在受規範機關。"
+        },
+        {
+          "label": "資通安全事件通報應變及演練辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030305",
+          "note": "第 2–5 條分級、時間與描述、內部流程和紀錄保全；法定通報由受規範機關辦理。"
+        },
+        {
+          "label": "資安署 115 年 10 月網路月報",
+          "href": "https://www-api.moda.gov.tw/File/Get/acs/zh-tw/PzptA3KIuQpYxoD#page=4",
+          "note": "實體 PDF 第 4 頁「建議作為」第 4 點，監控、指定人員、日誌與證據保存，僅供紙面交班。"
+        },
+        {
+          "label": "資安署 115 年納管機關稽核說明",
+          "href": "https://moda.gov.tw/ACS/press/news/press/21692",
+          "note": "2026-12-01，營運持續演練、備份還原與業務角色；只示範可驗證的做法。"
+        }
+      ]
+    },
+    {
+      "id": "salary",
+      "title": "全時受僱薪資調查",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查統計方法",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/",
+          "note": "資料對象與兩個期間分列，排除政府、小學以上公私立學校、兼職、自營。"
+        },
+        {
+          "label": "勞動部調查摘要",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/114summary.pdf#page=6",
+          "note": "同年度調查範圍；不代表大專校院、所有公部門或獨立顧問。"
+        },
+        {
+          "label": "勞動部 114 年 PSDN 完整表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=31",
+          "note": "PDF 31，資訊及通訊專業人員 159,804 人／75,442 元／121.3 萬元。ODS 1435003 XML 實體第 73 列，TSV 展開後第 86 列。"
+        },
+        {
+          "label": "勞動部 114 年 PSDN 表 12",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=122",
+          "note": "PDF 122，電腦程式設計、諮詢及相關服務業 49,205／75,138／112.0；資訊服務業 13,638／104,790／150.2。ODS 1435012 第 31 列。"
+        },
+        {
+          "label": "勞動部 114 年 PSDN 表 13",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=124",
+          "note": "PDF 124，銀行業 9,296／72,092／128.3。ODS 1435013 第 29 列。"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "紙面試做與安全核對",
+      "links": [
+        {
+          "label": "臺灣銀行跨行貴金屬代幣化實證",
+          "href": "https://wwwap.bot.com.tw/ESG/news/20251230.html",
+          "note": "2025-12-30 九家機構參與；技術可行性、鏈上作業與臨櫃驗證分開。"
+        },
+        {
+          "label": "中央銀行金融聯盟鏈試驗",
+          "href": "https://www.cbc.gov.tw/dl-227931-fef34d5d62594276a2528868ede538c7.html#page=10",
+          "note": "PDF 10 聯合帳本、金流試驗平台與治理；只供概念或角色圖。"
+        },
+        {
+          "label": "資安署事件通報應變說明",
+          "href": "https://moda.gov.tw/ACS/operations/notification-and-response/656",
+          "note": "「摘要」及「資通安全事件通報及應變」，SOC/CERT 角色、機關權責及跡證保存。"
+        },
+        {
+          "label": "資安署 115 年 10 月網路月報",
+          "href": "https://www-api.moda.gov.tw/File/Get/acs/zh-tw/PzptA3KIuQpYxoD#page=4",
+          "note": "實體 PDF 第 4 頁「建議作為」第 4 點，監控、指定人員、日誌與證據保存，僅供紙面交班。"
+        },
+        {
+          "label": "資通安全事件通報應變及演練辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030305",
+          "note": "第 2–5 條分級、時間與描述、內部流程和紀錄保全；法定通報由受規範機關辦理。"
+        },
+        {
+          "label": "數位發展部安全使用生成式 AI 教材",
+          "href": "https://training.moda.gov.tw/File/Img/195/news639269070327611849.pdf#page=5",
+          "note": "PDF 5 課程概述，資料及輸出安全檢核。"
+        }
+      ]
+    }
+  ]
+}

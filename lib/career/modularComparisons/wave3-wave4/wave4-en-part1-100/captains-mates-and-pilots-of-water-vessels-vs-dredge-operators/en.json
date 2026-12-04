@@ -1,0 +1,597 @@
+{
+  "pairId": "captains-mates-and-pilots-of-water-vessels-vs-dredge-operators",
+  "locale": "en",
+  "title": "Vessel Captains vs. Dredge Operators: Guide the Vessel or Maintain the Channel?",
+  "shortTitle": "Vessel Captains vs. Dredge Operators",
+  "description": "Compare vessel officer and dredge operator work, pay, training and waterway responsibilities.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A working vessel is scheduled to pass a channel segment where dredge work is also planned. The vessel officer needs current waterway and vessel information; the dredge operator needs the site's work plan, equipment and assigned task. Their teams exchange timing and unresolved questions, but a schedule alone does not prove the channel is clear or authorize equipment movement. The decisions belong to the people and authorities responsible for the real site.\n\nCaptains, mates and pilots of water vessels command or supervise vessel operations. Dredge operators operate equipment that removes material to excavate or maintain waterways. A dredge may itself be a vessel, and an employer can have several roles aboard it, but the person directing navigation and the person operating excavation equipment are not interchangeable by title alone. Ask which duties, credentials, equipment and supervision the position actually includes.\n\nO*NET describes the vessel occupation as Holland RCE. The dredge occupation's official interest code is Holland RC; its source lists two letters rather than a third. Interest patterns describe activities to explore, not safety competence, qualification or hiring suitability. A short code is not permission to operate a vessel or dredge.\n",
+    "roleA": {
+      "badgeTitle": "Vessel captain or mate",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Ferry captain, mate, harbor pilot",
+      "keywords": "Vessel, waterway, watch, crew"
+    },
+    "roleB": {
+      "badgeTitle": "Dredge operator",
+      "riasecLabel": "Holland RC",
+      "aliases": "Dredger, dredge equipment operator",
+      "keywords": "Dredge plant, depth, channel, worksite"
+    },
+    "interviewBoundaryTitle": "What is the assigned operation?",
+    "interviewBoundaryQuestions": [
+      "Which vessel, waterway or dredge plant does the job cover?",
+      "Who decides when each operation can proceed?"
+    ],
+    "riasecBoundaryNote": "Interests describe preferences, not competence, credentials or permission to operate equipment."
+  },
+  "topology": {
+    "title": "One channel, two work plans",
+    "summary": "Two roles communicate the same channel reference while retaining separate responsibilities.",
+    "ariaLabel": "Vessel and dredge coordination",
+    "leftZoneTitle": "Vessel operation",
+    "leftSteps": [
+      {
+        "title": "Identify",
+        "detail": "Record the vessel and channel segment."
+      },
+      {
+        "title": "Review",
+        "detail": "Check assigned work and current waterway information."
+      },
+      {
+        "title": "Communicate",
+        "detail": "Send a proposed transit window and open question."
+      }
+    ],
+    "centerZoneTitle": "Shared handoff",
+    "upperBridge": {
+      "title": "Segment",
+      "line1": "Keep the same channel reference.",
+      "line2": "Mark unresolved schedule and site information."
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "A coordinator approves only a paper note.",
+      "line2": "Real movement and excavation need separate decisions."
+    },
+    "rightZoneTitle": "Dredge operation",
+    "rightSteps": [
+      {
+        "title": "Identify",
+        "detail": "Record the plant and channel segment."
+      },
+      {
+        "title": "Review",
+        "detail": "Check assigned work and equipment status."
+      },
+      {
+        "title": "Communicate",
+        "detail": "Return the work window and missing site information."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Both workers can use radios and depth information, but the question each must answer differs. A vessel officer may need to know what a current waterway restriction means for an assigned movement. A dredge operator may need to record the machine's status and refer a work-area question to the supervisor. Ask who issues a current site plan, communicates changes and decides when an operation can proceed.",
+    "roleAColumn": "Vessel captain or mate",
+    "roleBColumn": "Dredge operator",
+    "expandButtonLabel": "Show entry and training, working cost and credentials",
+    "collapseButtonLabel": "Hide entry and training, working cost and credentials",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main output",
+        "roleA": "A vessel movement, watch or crew operation within the assigned role.",
+        "roleB": "Excavation and equipment records for the assigned dredging activity.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Evidence",
+        "roleA": "Vessel characteristics, waterway, traffic, current information and crew handoff.",
+        "roleB": "Work area, survey or depth information, machine status and the assigned work plan.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Charts, radio, radar, depth information and vessel records.",
+        "roleB": "Dredge controls, pumps, depth gauges, winches and work records, according to equipment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "People",
+        "roleA": "Crew, vessel master, shoreside coordinators and, where assigned, local pilots.",
+        "roleB": "Dredge crew, supervisors, survey and maintenance staff and vessel personnel.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Decision boundary",
+        "roleA": "A master, mate and harbor pilot can hold distinct responsibilities.",
+        "roleB": "Dredge operation, site coordination and vessel navigation are different assignments.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Entry and training",
+        "roleA": "Sea service and a relevant Coast Guard endorsement vary by role; some employers prefer maritime-academy degrees.",
+        "roleB": "Ask about paid equipment training, prior experience and the qualifications for the actual plant and duties.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Working cost",
+        "roleA": "Watches, weather, time away and responsibility for crew and vessel vary by operation.",
+        "roleB": "Noise, machinery, repetitive controls, outdoor exposure and shifts vary by site.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Credentials",
+        "roleA": "Federal credential and local harbor-pilot license have separate scopes.",
+        "roleB": "Do not assume every dredge operator holds the same vessel-navigation credential.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One channel, separate work plans",
+    "summary": "An invented project coordinator has one channel segment C on a vessel transit schedule and a dredging work schedule. Vessel mate Ana sends the proposed transit window and an open question about current channel information to dredge operator Ben. Ben returns the proposed dredge work window and flags the missing current site status. Coordinator Morgan Lee reviews the same segment reference, both proposed windows and any unresolved conflict in a paper handoff.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "Lee may close the simulated coordination note only after Ana's request and Ben's reply are recorded against segment C, the two windows are distinguished, missing inputs remain visible and a next reviewer is named. Ana and Ben correct their own notes; Lee approves the paper handoff. A matching schedule or a gap between windows does not authorize transit, excavation or equipment operation. Conflicting times stay open for correction and escalation.",
+    "triggerCaveat": "This invented paper handoff does not authorize movement or excavation.",
+    "rows": [
+      {
+        "stage": "Vessel window",
+        "roleLabel": "Vessel mate",
+        "tone": "roleA",
+        "verifiedFacts": "The shared invented request identifies channel segment C.",
+        "openGaps": "Current vessel and waterway information is not supplied.",
+        "actionAndApproval": "Ana sends the proposed transit window and a question to Ben."
+      },
+      {
+        "stage": "Dredge window",
+        "roleLabel": "Dredge operator",
+        "tone": "roleB",
+        "verifiedFacts": "Ben receives the same segment reference.",
+        "openGaps": "Current dredge and site status is not supplied.",
+        "actionAndApproval": "Ben returns the proposed dredge window and missing status to Ana and Lee."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Complete or escalate the paper handoff",
+    "recoveryAcceptanceCriteria": "Lee may close the simulated coordination note only after Ana's request and Ben's reply are recorded against segment C, the two windows are distinguished, missing inputs remain visible and a next reviewer is named. Ana and Ben correct their own notes; Lee approves the paper handoff. A matching schedule or a gap between windows does not authorize transit, excavation or equipment operation. Conflicting times stay open for correction and escalation.",
+    "defenseLayerNote": "Real dredging and vessel movements require current site information, the applicable permits and operating procedures, and decisions by the responsible parties. This example provides no actual survey, vessel dimensions, water level, traffic control or dredge status. The O*NET tasks in the exercise below describe occupations; they do not grant clearance or prescribe a site procedure."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and credential scope",
+    "summary": "Compare national employee wages and the actual work assignment.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS annual 10th, 25th, median, 75th and 90th percentiles for captains, mates and pilots of water vessels are $47,420, $63,880, $92,460, $127,180 and $170,640. Dredge operators have corresponding national figures of $41,080, $46,430, $49,640, $62,070 and $74,140. The dredge 90th percentile is above the vessel category's 25th percentile, even though the vessel median is higher. These are distributions of employees in different occupations and settings, not promised starting wages or a guaranteed increase from switching.\n\nOEWS measures gross straight-time wages for employees and excludes self-employed workers, overtime and shift differentials. Certain production bonuses and commissions are included, while nonproduction bonuses are excluded. Benefits are not included in the quoted wage. A vessel employer may quote a salary, day rate or rotation; a dredge employer may quote hourly wages and separately specify travel or shift terms. Ask for paid hours, overtime rules and expenses in writing rather than assuming that two annual figures describe identical schedules.\n\nFor a five-year estimate, add assumed gross monthly pay for each paid period and subtract net tuition, required fees and borrowing costs. List medical checks, equipment and travel separately; compare taxes and benefits rather than calling the estimate take-home pay. A paid deckhand or dredge trainee and a student in a maritime academy can begin earning at different times. Use actual offers, training costs and scheduled paid months, and include a scenario in which training or hiring takes longer than expected.",
+    "certs": [
+      {
+        "name": "Merchant mariner credentials",
+        "officialScope": "The US Department of Transportation Maritime Administration describes Coast Guard merchant mariner credentials and the distinction between licensed and unlicensed endorsements. The endorsement and its requirements depend on the assignment. BLS describes Coast Guard-approved training for many water-transportation roles and notes that some employers prefer a maritime-academy bachelor's degree. A paid deck-entry route and an academy route have different cash-flow and experience timelines; neither makes an applicant automatically eligible for every vessel or route.",
+        "workplaceBoundary": "An endorsement depends on the actual role and vessel.",
+        "verificationTips": "Ask the Coast Guard and employer about the assignment.",
+        "officialLinks": [
+          {
+            "label": "MARAD: Military to Mariner",
+            "href": "https://www.maritime.dot.gov/outreach/military-mariner"
+          },
+          {
+            "label": "BLS water transportation",
+            "href": "https://www.bls.gov/ooh/transportation-and-material-moving/water-transportation-occupations.htm"
+          }
+        ]
+      },
+      {
+        "name": "Dredge operator preparation",
+        "officialScope": "Dredge-operator preparation depends on the plant and employer. O*NET describes tasks such as controlling machinery, checking excavation depth and coordinating workers, but its task list does not determine a particular site's training plan. Ask about paid instruction, equipment-specific supervision, the operator's responsibility for records and any credential required for the actual vessel or job. A course completion certificate and an employer's evaluation are distinct questions; a paper exercise does not qualify anyone to operate equipment.",
+        "workplaceBoundary": "A paper exercise does not qualify equipment operation.",
+        "verificationTips": "Ask about the plant, paid instruction and supervision.",
+        "officialLinks": [
+          {
+            "label": "O*NET dredge operators",
+            "href": "https://www.onetonline.org/link/details/53-7031.00"
+          }
+        ]
+      },
+      {
+        "name": "California and Washington pilotage",
+        "officialScope": "California's Board of Pilot Commissioners licenses pilots for specified California waters and describes a competitive trainee program. Washington's Board of Pilotage Commissioners describes its district-specific examination, training and licensing path. These are examples of state harbor pilotage, not universal requirements for dredge operators or every ferry mate. Ask the Coast Guard and the relevant state board about the actual vessel, route and role; a state harbor pilot and a dredge-machine operator are distinct assignments.",
+        "workplaceBoundary": "State harbor pilotage is distinct from dredge equipment operation.",
+        "verificationTips": "Check the specific district, vessel and role.",
+        "officialLinks": [
+          {
+            "label": "California Board of Pilot Commissioners",
+            "href": "https://bopc.ca.gov/become-a-pilot/"
+          },
+          {
+            "label": "Washington pilotage process",
+            "href": "https://pilotage.wa.gov/process-overview"
+          },
+          {
+            "label": "Washington pilotage districts",
+            "href": "https://pilotage.wa.gov/piloting-in-wa-state"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the assigned work",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Which vessel, waterway or dredge plant does the job cover?"
+      },
+      {
+        "label": "Review",
+        "question": "Who reviews conflicting work windows and current site status?"
+      },
+      {
+        "label": "Training",
+        "question": "What paid instruction, travel and recurrent training are provided?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two paper portfolios",
+    "summary": "Use public sources and invented records. Do not operate machinery, inspect a real worksite, decide on passage or use private project data. The portfolio demonstrates how you read and communicate information; it is not a credential or an employer's training evaluation. Cite each source and mark facts you cannot establish.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Vessel officer",
+        "badge": "Vessel",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's vessel-officer Tasks. Draw a paper flow from watch handoff to communication with a project coordinator. Cite two tasks and distinguish the mate's proposed note from a real operating decision."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the Coast Guard's Navigation Rules handbook Rule 6, printed pages 7–8. Make a reference card naming two listed safe-speed factors and two current waterway inputs that an invented note does not supply. Do not choose a speed or route."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the California board training page and Washington board process and district pages. Create a state-by-state question sheet naming the board and district, distinguishing a state harbor pilot from a vessel mate and noting which facts about the invented role remain unknown."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read DOT Maritime Administration's Military to Mariner page. For an invented applicant, prepare a source-cited checklist identifying the Coast Guard's credentialing role and the licensed and unlicensed endorsement categories described. Mark the individual's endorsement, vessel, route and eligibility unknown; ask the agency and employer rather than declaring a qualification."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Dredge operator",
+        "badge": "Dredge",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's Dredge Operators Tasks. Make a source-cited map of one depth-monitoring task, one equipment-control task, one coordination task and an open question to a supervisor; include no operating instructions."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read EPA’s Contaminated Sediment Remediation Guidance chapter 6, PDF page 1, including Highlight 6-1. Create a source-cited flow card naming sediment removal, transport and one later treatment or disposal stage shown there. Label it a general cleanup example, mark the actual material and site unknown, and do not choose equipment or perform a procedure."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the California and Washington pilotage board pages. Make a short note distinguishing state harbor pilotage from a dredge machinery role and list two questions about the actual job, vessel and waterway. Do not infer a state license from the title."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use O*NET's dredge Tasks and the BLS wage table to create a source-cited employer interview sheet about equipment training, shift pay, travel, a documented work record and supervision. Explain that a national percentile is not a starting offer, and leave the employer's terms unknown."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions",
+    "summary": "Water-vessel work can mean a passenger ferry, tug, offshore vessel or another operation with different routes, watches and crew size. A mate may report to a master, stand a watch or coordinate deck duties. A harbor pilot brings separate local expertise under a pilotage system. Ask whether the schedule is local or involves extended rotations, who pays for travel and credential renewal, and how the employer documents a change in channel conditions. The work can require sustained attention even when a passage is routine.\n\nDredge work can be organized around a project, plant and work area rather than a fixed passenger route. Equipment and duties differ by dredge type. Operators may monitor gauges, machinery and work records while coordinating with crew and supervisors; actual site and environmental procedures must come from the employer and responsible authorities. Ask about shifts, noise, weather, accommodation, paid mobilization time and who checks survey information. Do not infer that a national wage percentile includes a particular overtime or travel payment.\n\nA vessel officer may bring navigation communication and crew coordination into a dredging organization, then learn plant-specific processes under supervision. A dredge operator can bring equipment monitoring and site documentation into a maritime pathway, then build the sea service and credential needed for a particular deck role. Transferring records and teamwork is not the same as transferring a license. Ask a prospective employer for the next supervised assignment and a written explanation of the training, sea-service and pay timeline.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Vessel handoff",
+        "summary": "Identify the vessel, watch and unresolved questions.",
+        "interviewQuestions": [
+          "Who reviews the watch handoff?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Plant record",
+        "summary": "Identify the assigned equipment and current missing status.",
+        "interviewQuestions": [
+          "Who reviews the plant record?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Waterway information",
+        "summary": "Distinguish a planned window from current conditions.",
+        "interviewQuestions": [
+          "How are channel changes communicated?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Site communication",
+        "summary": "Record the segment and open work-area question.",
+        "interviewQuestions": [
+          "Who supplies current survey information?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Rotations",
+        "summary": "Ask about vessel, watches and time away.",
+        "interviewQuestions": [
+          "Who pays credential renewal?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Project schedule",
+        "summary": "Ask about plant, travel, noise and paid instruction.",
+        "interviewQuestions": [
+          "What time is paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Pilotage scope",
+        "summary": "Separate state harbor pilotage from a vessel mate role.",
+        "interviewQuestions": [
+          "Which district and endorsement matter?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Equipment training",
+        "summary": "Check plant-specific supervision and records.",
+        "interviewQuestions": [
+          "Who evaluates the assigned work?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews a conflict and decides each operation?"
+    ],
+    "crossTrackNote": "A paper note does not authorize navigation or excavation.",
+    "offlinePrintHint": "Bring these questions to an employer or school."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read an invented channel schedule",
+    "summary": "Choose one track and spend five minutes on a paper note. Read both public occupational task lists, preserve the invented segment and work windows, and identify current information that is missing. Write the note to the named coordinator and identify any conflicting or missing record for follow-up. The schedule is a coordination example; it does not establish safe separation or authorize any real movement or excavation.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "O*NET vessel officer tasks",
+        "href": "https://www.onetonline.org/link/details/53-5021.00",
+        "note": "Read Occupation-Specific Information and Tasks."
+      },
+      {
+        "label": "O*NET dredge operator tasks",
+        "href": "https://www.onetonline.org/link/details/53-7031.00",
+        "note": "Read Occupation-Specific Information and Tasks."
+      }
+    ],
+    "factSummary": "An invented project log identifies channel segment C and two separate proposed work blocks: 07:00–08:30 for a vessel transit and 09:15–11:00 for dredge work. The log is a paper scheduling example; these times do not establish safe separation or current site conditions. An invented coordinator Morgan Lee approves the two paper notes; the assigned vessel officer or dredge operator corrects their own note. No movement, excavation, equipment operation, navigational clearance or release is authorized.",
+    "taskA": {
+      "title": "Track A · Vessel note",
+      "instruction": "Identify the segment and the proposed vessel block; calculate its duration in minutes. Cite one relevant O*NET water-vessel task and name Lee as recipient. Identify two current vessel or waterway inputs needed before a real transit decision, and explain why the schedule alone does not establish safe transit or clearance."
+    },
+    "taskB": {
+      "title": "Track B · Dredge note",
+      "instruction": "Address the note to Morgan Lee. Identify the segment and proposed dredge block; calculate its duration in minutes. Cite one relevant O*NET dredge-operator task. Identify two current site or equipment inputs needed before actual dredging, distinguish Lee's approval from the assigned operator correcting the note, and explain why the schedule alone does not establish safe dredging or clearance."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Address Lee and cite the relevant O*NET occupation and task, segment C, the proposed block and duration in minutes.",
+      "Common: Give two missing current inputs; leave conflicts or missing records open and escalate to Lee.",
+      "Track A: Name Lee and state the safe-transit and clearance limits.",
+      "Track B: Separate approval from correction and state the safe-dredging and clearance limits."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: the invented segment is C and the proposed vessel block is 07:00–08:30, or 90 minutes. O*NET's Captains, Mates, and Pilots of Water Vessels task list includes directing courses and speeds using local conditions. Current water depth and current traffic information are missing. The schedule alone cannot establish safe transit or clearance. If records conflict or inputs are missing, leave the note open and escalate to Lee.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "To Morgan Lee: the invented segment is C and the proposed dredge block is 09:15–11:00, or 105 minutes. O*NET's Dredge Operators task list includes scanning depth gauges to determine excavation depth. Current excavation depth and the equipment's status are missing. Morgan Lee approves the paper note; the assigned operator corrects it. The schedule alone does not establish safe dredging or clearance. If records conflict or inputs are missing, leave the note open and escalate to Lee."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Vessel Captains",
+        "href": "/en/career/jobs/captains-mates-and-pilots-of-water-vessels"
+      },
+      {
+        "label": "Dredge Operators",
+        "href": "/en/career/jobs/dredge-operators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher national median?",
+      "answer": "May 2025 OEWS reports $92,460 for captains, mates and pilots of water vessels and $49,640 for dredge operators. Both are national employee estimates covering a range of work settings and experience, not specific entry offers."
+    },
+    {
+      "id": "2",
+      "question": "Do the wage distributions overlap?",
+      "answer": "The dredge-operator 90th percentile is $74,140, above the water-vessel category's 25th percentile of $63,880. These are points in separate distributions, not a forecast for a specific worker or evidence that all operators and mates work comparable schedules."
+    },
+    {
+      "id": "3",
+      "question": "Are overtime, shifts and bonuses included?",
+      "answer": "OEWS reports gross straight-time employee wages, excluding overtime, shift differentials and self-employment. Certain production bonuses and commissions are included; nonproduction bonuses are excluded. Ask the employer how overtime, travel and mobilization are paid."
+    },
+    {
+      "id": "4",
+      "question": "How can I compare offers and advancement?",
+      "answer": "Compare jobs in the same area with similar responsibility and paid hours or days. Separate base compensation from overtime, travel, accommodation, benefits and equipment costs. Ask how vessel endorsement, plant type, documented competence, supervisory responsibilities and project work affect grade, raise or bonus review. Records and routine checks matter; ask how a trainee progresses to supervised navigation or equipment work rather than spending an indefinite period only on handoffs."
+    },
+    {
+      "id": "5",
+      "question": "How should I estimate training cash flow?",
+      "answer": "Add assumed paid months times gross monthly pay over five years, then subtract net tuition, required fees and borrowing costs. Record medical, equipment and travel separately and compare taxes and benefits. Confirm whether sea-service time or plant instruction is paid and what happens if the training period takes longer."
+    },
+    {
+      "id": "6",
+      "question": "Do state harbor-pilot rules apply to every dredge operator?",
+      "answer": "The California and Washington examples concern state pilotage in specified waters. They do not establish a universal license for all dredge machinery operators. Check the vessel, waterway and assigned role with the employer, Coast Guard and state agency."
+    },
+    {
+      "id": "7",
+      "question": "Can AI do these jobs in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public document; this example does not establish that any employer uses the product. A summary may confuse a proposed schedule with current site status, invent a depth or overlook the responsible reviewer. Verify actual records and follow site rules; generated text cannot establish clearance, qualify a worker or authorize navigation or dredging."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET vessel officers",
+          "href": "https://www.onetonline.org/link/details/53-5021.00"
+        },
+        {
+          "label": "Vessel officer wages",
+          "href": "https://www.onetonline.org/link/localwages/53-5021.00"
+        },
+        {
+          "label": "O*NET dredge operators",
+          "href": "https://www.onetonline.org/link/details/53-7031.00"
+        },
+        {
+          "label": "Dredge operator wages",
+          "href": "https://www.onetonline.org/link/localwages/53-7031.00"
+        },
+        {
+          "label": "BLS wage technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS water transportation",
+          "href": "https://www.bls.gov/ooh/transportation-and-material-moving/water-transportation-occupations.htm"
+        }
+      ]
+    },
+    {
+      "id": "navigation",
+      "title": "Federal and state sources",
+      "links": [
+        {
+          "label": "Coast Guard navigation rules",
+          "href": "https://navcen.uscg.gov/sites/default/files/pdf/navRules/Handbook/NOAANavigationRulesStandardSize.pdf#page=7"
+        },
+        {
+          "label": "EPA sediment remediation guidance, chapter 6",
+          "href": "https://semspub.epa.gov/work/11/174460.pdf#page=1"
+        },
+        {
+          "label": "MARAD: Military to Mariner",
+          "href": "https://www.maritime.dot.gov/outreach/military-mariner"
+        },
+        {
+          "label": "California pilotage",
+          "href": "https://bopc.ca.gov/become-a-pilot/"
+        },
+        {
+          "label": "Washington pilotage",
+          "href": "https://pilotage.wa.gov/process-overview"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

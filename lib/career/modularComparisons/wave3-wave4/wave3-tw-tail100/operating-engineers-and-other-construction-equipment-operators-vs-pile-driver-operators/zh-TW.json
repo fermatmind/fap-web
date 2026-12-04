@@ -1,0 +1,674 @@
+{
+  "pairId": "operating-engineers-and-other-construction-equipment-operators-vs-pile-driver-operators",
+  "locale": "zh-TW",
+  "title": "營造重機械操作人員 vs 打樁機操作人員：整地完成，下一班能排打樁嗎？",
+  "shortTitle": "營造重機械操作人員 vs 打樁機操作人員",
+  "description": "臺灣營造重機械操作人員與打樁機操作人員怎麼分工？從土方、樁位、機具訓練到工區交接做紙面試做。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "土方班交班時說東段整理好了，基樁班在工單上卻只看到一支樁。重機械操作人員先交區段、機具和還有哪些工序沒完成；打樁機操作人員和班組核本班工單、樁位及專機紀錄。整地完成是區段狀態，能否安排基樁工作還要看圖說、監造和現場授權。若你想跨多種工地與機型，先了解重機械方向。若喜歡沿同一基礎工程追樁位、過程和交件結果，去問專機班組如何分工。",
+    "interviewBoundaryTitle": "面試時看這兩份工作成果",
+    "interviewBoundaryQuestions": [
+      "新進人員先接哪一類機具或工區？工區換班時哪種紀錄由主管簽認？",
+      "這個工班做哪一類基樁？圖說或樁號不同時由誰補文件，誰能決定下一步？"
+    ],
+    "riasecBoundaryNote": "何倫三碼取自本站興趣向量，供對照工作活動。能力、資格與任用條件各自查證。",
+    "roleA": {
+      "badgeTitle": "營造重機械操作人員",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "挖掘機操作、土方機具、營造機具操作。以機型和工作範圍核對。",
+      "keywords": "土方交班、圖說、機具清冊、工區狀態"
+    },
+    "roleB": {
+      "badgeTitle": "打樁機操作人員",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "打樁機操作、基樁工班機具操作。基樁承攬另有其他工序職。",
+      "keywords": "打樁機、樁位、施工日誌、監造、停留點"
+    }
+  },
+  "topology": {
+    "title": "從區段紀錄對到樁位來源",
+    "summary": "跨班用工區、班別、文號與時段比對。場地整理的紀錄與個別基樁的審查資料，各自留到能回查。",
+    "ariaLabel": "營造重機械操作人員及打樁機操作人員的交接順序",
+    "leftZoneTitle": "營造重機械操作人員",
+    "leftSteps": [
+      {
+        "title": "辨設備與區段",
+        "detail": "先核工單機型、當班負責範圍與交班時間。"
+      },
+      {
+        "title": "記工區狀態",
+        "detail": "列整地到哪、尚有哪些測量資料沒到。"
+      },
+      {
+        "title": "留收件窗口",
+        "detail": "未見工區批准，交工地主任查，送下一班查閱。"
+      }
+    ],
+    "centerZoneTitle": "同一橋台工區",
+    "upperBridge": {
+      "title": "土方送區段狀態",
+      "line1": "完成與待測量分欄",
+      "line2": "工區批准缺件留給主任"
+    },
+    "lowerBridge": {
+      "title": "基樁回報樁位",
+      "line1": "排程表與工單分開",
+      "line2": "差異轉給測量及監造"
+    },
+    "rightZoneTitle": "打樁機操作人員",
+    "rightSteps": [
+      {
+        "title": "對照已核圖說",
+        "detail": "依本班排程核對圖說版次、樁號及工作包。"
+      },
+      {
+        "title": "圈出紀錄差異",
+        "detail": "樁位表與工單不符時，保留兩份來源與待核樁號。"
+      },
+      {
+        "title": "交兩種複核",
+        "detail": "技術證明找測量及監造，職安條件由雇主指定人員核。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "八種日常工作差異",
+    "summary": "要不要做同一份重機械工作，從機型、工段、工班及不得越權的決策問清。即使在同一片場地，工區狀態和樁位查驗仍沿不同文書走。",
+    "roleAColumn": "營造重機械操作人員",
+    "roleBColumn": "打樁機操作人員",
+    "expandButtonLabel": "展開其餘三個面向",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "id": "row-0",
+        "dimension": "每天交什麼",
+        "defaultVisible": true,
+        "roleA": "按排班整理土方、整地及機具工作狀態，回報哪段完成、哪段還在等其他工種，把作業區與班別對起來。下一手要能看出機具及場地哪項仍待查。",
+        "roleB": "沿基礎圖說和樁位工單整理當班紀錄，區分已核樁號、欠缺的測量或監造資料、班組已交件的範圍。異常時交指定主管，保留來源。"
+      },
+      {
+        "id": "row-1",
+        "dimension": "一線工具與材料",
+        "defaultVisible": true,
+        "roleA": "一線會遇到現場平面圖、日報、車輛機具清冊及預檢表。工具要把設備識別、區段、班別與文件版次連起來，少掉一項可能就得找上一班補。",
+        "roleB": "樁位表、工單、工程圖說、機具檢點和監造紀錄都有不同欄位。施工日誌要找得到哪一支樁以及何班記錄；表頭、現場與核定版不一致先分開。"
+      },
+      {
+        "id": "row-2",
+        "dimension": "雇主與工期",
+        "defaultVisible": true,
+        "roleA": "土方承攬、道路工程與一般營造都可能用重機具。要問是否固定挖掘機或會在整地、裝載等工段調度，工期停等、雨天和派車如何計薪。",
+        "roleB": "橋梁、建築基礎及水利工程可能由基樁專業班組承作，案型的圖說和監造要求不同。臨時變更或停留點待核時，收入和作息看雇主及工地安排。"
+      },
+      {
+        "id": "row-3",
+        "dimension": "工作摩擦",
+        "defaultVisible": true,
+        "roleA": "工地粉塵、噪音、天候和等待別工種都要算。工作常要長時間保持警覺並協調人車動線；實際班表、休息與通勤補貼由面試問清。",
+        "roleB": "專機班對同一工區集中交件，要等測量、材料或監造，有時工期緊也得等批准。若在意跨縣市、戶外曝曬、久坐振動或排班，先問近三個案場如何安排。"
+      },
+      {
+        "id": "row-4",
+        "dimension": "授權與簽認",
+        "defaultVisible": true,
+        "roleA": "雇主按機型及容量核應有資格與教育訓練，另安排實際工區、指揮及工作權責。持一張重機械操作證由任用條件決定可用範圍，不能自行擴展。",
+        "roleB": "操作人員提交檢點、樁位與當班證明，不能自行變更圖說或宣告查驗通過。雇主負適用設備及安全管理責任，監造依契約查施工資料。"
+      },
+      {
+        "id": "row-5",
+        "dimension": "入行與學歷",
+        "defaultVisible": false,
+        "roleA": "學校科系或學歷依雇主；要做公告機型再核訓練和技能檢定。紙面作品先證明能讀工區圖、追工單版本、分辨缺件與接手人。",
+        "roleB": "可從基礎工程現場的正式訓練與授權範圍累積，問雇主如何看機型、工班交班能力和施作經歷。不要把挖掘機證直接當打樁授權。"
+      },
+      {
+        "id": "row-6",
+        "dimension": "往後能去哪裡",
+        "defaultVisible": false,
+        "roleA": "想留在同一工地，可問資深職是否負責機具、區段或領班交接；想換工種看有無受認可的訓練及新機型實作學習與授權。",
+        "roleB": "可往基樁工班的資深機具人員、資料協調或工班領班了解，看責任是多支樁的資料、交班還是工班協作。實際工程簽認另有資格與指派。"
+      },
+      {
+        "id": "row-7",
+        "dimension": "成果怎樣驗收",
+        "defaultVisible": false,
+        "roleA": "交班卡的區段和機具可回查、缺的批准仍列明、換班人找得到現場負責人。整地與移運完成的欄位不能代後續作業的核可。",
+        "roleB": "一支樁的紀錄能對回圖說、樁號、工單、班別及相符證據。已完成施工、檢驗結果、監造簽認及安全複核各留獨立狀態。"
+      }
+    ]
+  },
+  "incident": {
+    "title": "兩張工單都寫橋台，工作範圍卻不相同",
+    "summary": "情境模擬。週四日班，土方甲版已寫東段整地，西段仍等測量。基樁乙版有兩支樁，本班只列 P2；P3 缺監造核對。",
+    "triggerLabel": "跨班送件：",
+    "triggerBody": "東段整地與當班樁位都能定位，同一工區並不表示有相同批准。資料核對限於 K42、週四日班、兩份來源及欠缺佐證。",
+    "triggerCaveat": "只有紙面文件，沒有設備、上機、進入施工區與作業條件；核准和施工應依現場及契約授權。",
+    "recoveryAcceptanceTitle": "工區與樁位各查到足夠證明",
+    "recoveryAcceptanceCriteria": "工區交班可指出東西段、未完成事項及有權窗口。樁位便條列各樁號和工單對應，留下缺證與監造後續。安全條件、工區準備及工程驗收分別記錄。",
+    "defenseLayerNote": "現場複核以適用規範及權責安排為準。表單缺欄不是已完成，尤其不能把承攬商的自檢等同監造覆核。",
+    "rows": [
+      {
+        "stage": "交土方區段",
+        "roleLabel": "營造重機械操作人員",
+        "tone": "roleA",
+        "verifiedFacts": "甲版寫明東段已整地，西段等待測量。",
+        "openGaps": "工區批准缺件，哪段何時能交接待查。",
+        "actionAndApproval": "土方領班補交班證明，工地主任複核。"
+      },
+      {
+        "stage": "查樁號差異",
+        "roleLabel": "打樁機操作人員",
+        "tone": "roleB",
+        "verifiedFacts": "乙表列 P2、P3；工單只有 P2。",
+        "openGaps": "P3 監造核對未見，尚不能確認安排。",
+        "actionAndApproval": "測量窗口補樁位資料，交監造複核。"
+      },
+      {
+        "stage": "追西段狀態",
+        "roleLabel": "營造重機械操作人員",
+        "tone": "roleA",
+        "verifiedFacts": "西段只記待測量。",
+        "openGaps": "尚無可回查的完成及開工證明。",
+        "actionAndApproval": "土方側照原件保留待查，下一班依工地主任的結果更新。"
+      },
+      {
+        "stage": "留班組佐證",
+        "roleLabel": "打樁機操作人員",
+        "tone": "roleB",
+        "verifiedFacts": "樁位表和工單可各自留存。",
+        "openGaps": "仍缺相符的 P3 資料與對應批准。",
+        "actionAndApproval": "基樁班把缺件和收件角色標明，不自改樁號或放行。"
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "比薪資，也核誰可以執行或確認",
+    "summary": "先從機型及工地責任拆出聘用條件，再去估保障日數、待班和出差。薪資統計只到寬組，不以每案工程價推收入。",
+    "salaryHeading": "把計薪方式寫到兩張聘書",
+    "salaryBody": "勞動部詳細表 3「推土、吊車、起重機等移運設備操作人員」平均經常性月薪為新臺幣 45,189 元。詳細表 8 的土木工程業同列 49,212 元、其他專門營造業 47,457 元。這些是臺灣 114 年 7 月全時受僱平均經常性月薪；勞動部職業分類典把土方及打樁機具列在同一家族，發表薪資列還涵蓋其他機具。兩個精確職名沒有各一套，不能用兩個產業欄相減當成兩職的差額。\n\n同一機型也可能用月薪、日薪或工班計酬。先看聘用形式及誰負薪資，再問保證出勤、待班、夜間、跨縣市及交通住宿。實際出勤或計件怎麼認列，以書面約定為準；工程承包費包含設備與組織成本，不能當成人薪資。\n\n同城同級以保證月數或保證計薪日數算固定年額，雨停、外工地、夜班及加班另估。再查起訖地、交通時間和含工期等待的有效工時。若談升等，問雇主如何看機型資格、跨區交班、工班協作及可被查驗的班組成果。",
+    "certs": [
+      {
+        "name": "重機械操作－挖掘機技能證明",
+        "officialScope": "其他特定機械公告自 115 年 7 月 1 日生效，涵蓋符合公告規模的推土機、挖掘機、鏟裝機、裝載機。須按機型及容量核對。雇主須僱用經中央主管機關認可教育訓練或技能檢定合格的人員。",
+        "workplaceBoundary": "四類機具的過渡訓練作業規定自 116 年 1 月 1 日開始適用；符合職安署問答條件的原有技術士證或訓練證明仍有效。打樁及起重另按實際作業核資格。",
+        "verificationTips": "核職缺機型、容量、現有文件和訓練日期，再確認雇主安排。",
+        "officialLinks": [
+          {
+            "label": "職業安全衛生法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001",
+            "note": "核雇主保護義務與第 24 條特定機械操作人員資格。"
+          },
+          {
+            "label": "行政院公報｜其他特定機械公告",
+            "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032119/ch08/type1/gov82/num30/Eg.htm",
+            "note": "115 年 7 月 1 日生效，具體設備種類和容量看附件。"
+          },
+          {
+            "label": "職安署｜四類營建機械訓練過渡作業規定",
+            "href": "https://www.osha.gov.tw/48110/48417/48423/218016/post",
+            "note": "115 年 11 月 30 日發布，自 116 年 1 月 1 日依新規定辦理。"
+          },
+          {
+            "label": "職安署｜營建機械訓練常見問答",
+            "href": "https://www.osha.gov.tw/media/hvbh4154/%E5%B8%B8%E8%A6%8B%E5%95%8F%E7%AD%94%E9%9B%86.pdf?mediaDL=true#page=1",
+            "note": "第 1 題，既有技術士證或認可訓練證明與過渡訓練規定的關係。"
+          }
+        ]
+      },
+      {
+        "name": "基樁機具的現場指派與施工查驗",
+        "officialScope": "基樁施工設備由雇主按規範管理機具、安全及檢點，工程文件依設計和契約的監造條件。",
+        "workplaceBoundary": "一般挖掘機資格不能套到全部打樁機。若工作另含受規範起重機操作，另按該設備與職務核定。",
+        "verificationTips": "要求職缺寫出打樁設備類型、工班工作、需具資格與監造權責；有疑義到職安主管機關核。",
+        "officialLinks": [
+          {
+            "label": "營造安全衛生設施標準",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060014",
+            "note": "第八章、第 108 條以下是基樁施工設備的雇主義務。115 年增訂第 11-2 條另定施行日期。"
+          },
+          {
+            "label": "職業安全衛生管理辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027",
+            "note": "檢點及紀錄條款包括打樁設備。用於交班證明，不引用操作方法。"
+          },
+          {
+            "label": "職業安全衛生教育訓練規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060010",
+            "note": "第 14、17 條分查具危險性機械、各類作業的教育訓練要求及對象。"
+          },
+          {
+            "label": "水利署｜預力混凝土基樁施工規範",
+            "href": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10546&sms=9191",
+            "note": "第 3.2.1、3.2.7 節，查圖說、樁位紀錄及異常時的監造責任。僅限規範適用工程。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "看聘書時多核三件事",
+    "interviewChecklistQuestions": [
+      {
+        "label": "設備別",
+        "question": "職缺實際用哪一類設備，既有證書、訓練及雇主指派何時確認？"
+      },
+      {
+        "label": "工期工時",
+        "question": "遇天候停工、監造待查或跨縣市，保障日數、補貼與加班怎麼列？"
+      },
+      {
+        "label": "交件責任",
+        "question": "哪一張交班、檢點或監造文件最常被退回？由誰複查後算完成？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "用四週確認工作重心",
+    "summary": "四週只從公開法規和工程文件取欄位，自製資料用彩筆或試算表。各週可用括出的欄位離線成稿。",
+    "tracks": [
+      {
+        "id": "track-0",
+        "title": "重機具軌｜讀工區和資格文件",
+        "badge": "營造重機械操作人員",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交機具分類卡。讀設施規則的車輛系營建機械定義，把挖掘、裝載及基礎施工分欄。每欄設一項機具識別、工作範圍及責任角色；讓同伴能辨出不能互換的紀錄。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交受訓證明索引。用職安署公告及問答分開記公告機型、申請證明、適用起日與雇主待核事項。在紙上寫一個持有既有資格的人需問的問題。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交兩區交班表。按工程會自主查驗和監造停留點說明，為合成工區畫區段、班別、文件版次、未完成及收件者五欄，請同伴找出一個待查區。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交工期與計薪比較紙。參考勞動部表 8 的業別切片，將自設兩份職缺的保障日、待班、交通及津貼分欄；表尾說明原表誰被計入、你的資料中哪項不能估。"
+          }
+        ]
+      },
+      {
+        "id": "track-1",
+        "title": "基樁軌｜讀樁位與覆核資料",
+        "badge": "打樁機操作人員",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交樁位文書索引。用工程會表 7.3（PDF 第三十三頁）的檢查位置、日期與複查日期，配兩個自造樁號和兩個文件版次；請同伴圈出哪份缺監造簽認。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交紙面查驗責任圖。對照工程會停留點說明，畫施工紀錄、自主查驗、監造紀錄三種資料的來去，圈一個因缺件須留空的簽認欄。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "做工程會查核參考基準與表 7.3 的離線對照：前者在橋梁段要求基樁等查驗紀錄，後者表列檢查位置、日期、結果與缺失複查。共同狀態是能回查驗紀錄；監造複查欄只從後者抄欄名。交兩欄對照，另註實際案型依契約。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交下一班的缺件追蹤。用營造安全衛生設施標準及管理辦法辨雇主與當班分工，交三條純文書紀錄，每條有責任窗口及待覆核狀態，不填設備動作。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把喜歡的工作和能接受的條件分開勾",
+    "summary": "條件欄先核案場行程、等待和環境；能力欄看你能交哪張證明。要累積新機型，追問正式訓練及有權指派人。",
+    "skillsHeading": "技能｜想練的成果",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "track": "roleA",
+        "label": "先對區段和班別",
+        "summary": "把已交與待測量的部分分開標記，給接班者能查來源。",
+        "interviewQuestions": [
+          "換工區時那張單由誰核？"
+        ]
+      },
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "會辨機具與受訓資料",
+        "summary": "把機型及容量放到申請或訓練證明旁。",
+        "interviewQuestions": [
+          "雇主會如何複核證書及排班權限？"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "願意對樁號及圖說",
+        "summary": "把同區段不同樁的紀錄分開，發現缺件留原版本。",
+        "interviewQuestions": [
+          "樁位不同由哪個窗口先說明？"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "能整理停留點證據",
+        "summary": "看工班自檢、監造紀錄及職安查驗何時要交。",
+        "interviewQuestions": [
+          "退回時會看哪份檔案及簽認？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜能接受的日常",
+    "conditionsOptions": [
+      {
+        "id": "cond-0",
+        "track": "roleA",
+        "label": "接受戶外、久坐與場地調動",
+        "summary": "天候、通勤、移動案場及等待都影響一天時間。",
+        "interviewQuestions": [
+          "案場調度頻率與集合地如何安排？"
+        ]
+      },
+      {
+        "id": "cond-1",
+        "track": "roleA",
+        "label": "可適應工序等候",
+        "summary": "機具檔期與其他工班的進度可能牽動上班。",
+        "interviewQuestions": [
+          "資深與新進的機型調度有何差別？"
+        ]
+      },
+      {
+        "id": "cond-2",
+        "track": "roleB",
+        "label": "可接受基礎工程的工期波動",
+        "summary": "監造、土方與其他工班的時程都影響交件。",
+        "interviewQuestions": [
+          "工作量是單一案場還是數案並行？"
+        ]
+      },
+      {
+        "id": "cond-3",
+        "track": "roleB",
+        "label": "能遵守停留點的限制",
+        "summary": "壓力再大也要尊重未核資料狀態。",
+        "interviewQuestions": [
+          "當班趕工但文件缺件，誰協調通知？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "新進人員先接哪一類機具或工區？工區換班時哪種紀錄由主管簽認？",
+      "這個工班做哪一類基樁？圖說或樁號不同時由誰補文件，誰能決定下一步？"
+    ],
+    "crossTrackNote": "若兩種工作都想試，先問雇主讓新人在哪一種機型或工序留下可複核的成果，再決定實務入行方向。",
+    "offlinePrintHint": "列印後，每欄圈一條帶去問。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：整地交班之後，哪一段仍不能排工",
+    "summary": "用五分鐘留一張紙面便條；只核版本、收件與權責，不到現場、不試機。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開參考文件：",
+    "publicLinks": [
+      {
+        "label": "工程會｜監造檢驗停留點與施工查核",
+        "href": "https://www.pcc.gov.tw/content/cp.aspx?lang=1&n=B566B811EE0B42F6",
+        "note": "工程會函示第 4、7 點；把承攬商自主檢查、監造與職安欄分開。"
+      },
+      {
+        "label": "營造安全衛生設施標準",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060014",
+        "note": "第八章、第 108 條以下是基樁施工設備的雇主義務。115 年增訂第 11-2 條另定施行日期。"
+      }
+    ],
+    "factSummaryHeading": "桌面題面：",
+    "factSummary": "官方文件用途：工程會將自主檢查、監造停留點與職安查驗分列；營造標準另定基樁設備的雇主責任。本題不用讀技術設定。\n\n合成情境：橋台工區 K42，週四日班。土方交班甲版說東段已整地，西段仍等測量，缺工區批准紀錄。基樁清冊乙版列東段兩支 P2、P3；本班工單只載 P2，P3 未有監造核對紀錄。土方領班補交班件，工地主任複核工區；測量窗口補樁位資料，監造複核樁位。兩份紀錄皆未給開工批准。",
+    "taskA": {
+      "title": "A 軌｜寫工區交班卡",
+      "instruction": "寫 K42、班別、甲乙來源，區分東西段。說清缺什麼批准、誰補誰核，P3 問題送監造。"
+    },
+    "taskB": {
+      "title": "B 軌｜寫樁位待查卡",
+      "instruction": "寫 K42、班別及甲乙來源。保留 P2、P3 與工單差異，說需補哪張資料、誰核；工區缺件交工地主任。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "共用兩項加本軌兩項，四項都到位即完成。",
+    "rubricItems": [
+      "共用：記 K42、週四日班，土方甲版與基樁乙版分列。",
+      "共用：寫另一軌缺件及其權責人，兩份都不填已批准。",
+      "A軌：東段已整地、西段待測量，沒有工區批准。",
+      "A軌：土方領班補件、工地主任複核工區。",
+      "B軌：乙表列 P2 與 P3，工單只有 P2，P3 仍待核。",
+      "B軌：測量窗口補樁位資料，監造複核。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "K42 週四日班。土方甲版東段已整地、西段待測量，沒有工區批准。請土方領班補交班件，由工地主任複核工區。基樁乙版列 P2、P3，當班單只有 P2，P3 待監造核對。各留文書來源，未見兩邊的批准，不填可開工。當班紀錄以東西段分欄，後續更新以有權人留下的文書為準。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "K42 週四日班，基樁乙版有 P2 與 P3，工單只載 P2；請測量窗口補 P3 樁位資料，監造核對後才知道能否排入。土方甲版東段已整地，西段待測量，工區批准缺件交工地主任。兩邊都保留待查，未見開工批准。待補的工單保留原版，確認時請把樁位資料及簽認回填到各自欄。"
+  },
+  "tools": {
+    "title": "決定下一步要證明什麼",
+    "summary": "先想現在缺的是方向、工作條件還是交件證據，選一個入口。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "整理你想做的日常活動",
+        "description": "整理你較偏好現場機具、工班協作還是追查施工文件。",
+        "ctaLabel": "探索興趣",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "purposeHint": "還在找方向"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對喜歡的工作方式",
+        "description": "核可接受的工區調動、戶外條件、等待和當班責任。",
+        "ctaLabel": "整理工作條件",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "purposeHint": "已知道自己在乎什麼"
+      },
+      {
+        "id": "compare",
+        "badge": "職業比較",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換一對職業比較",
+        "description": "若考慮道路機具或設備保養，換一對實際想投的職涯比較。",
+        "ctaLabel": "比較其他工作",
+        "href": "/zh-TW/career/compare",
+        "purposeHint": "有另一個選項"
+      },
+      {
+        "id": "worksheet",
+        "badge": "下一個行動",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留下面試查證紀錄",
+        "description": "留下要問的機型、可核證明與一個想看工班交件的要求。",
+        "ctaLabel": "使用探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet",
+        "purposeHint": "準備跟現職人員聊"
+      }
+    ],
+    "profileLinksLabel": "讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "營造重機械操作人員職業檔案",
+        "href": "/zh-TW/career/jobs/operating-engineers-and-other-construction-equipment-operators"
+      },
+      {
+        "label": "打樁機操作人員職業檔案",
+        "href": "/zh-TW/career/jobs/pile-driver-operators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-0",
+      "question": "臺灣土方班和打樁班都坐機具，日常差在哪？",
+      "answer": "土方班先用區段交場地進度與機具狀態，基樁班沿樁位、圖說和同批資料查可留下哪份可驗收紀錄。兼任時先問機型、班別和權限，而不是只讀職稱。"
+    },
+    {
+      "id": "faq-1",
+      "question": "日薪看起來比較高，兩種工班怎麼折算？",
+      "answer": "把固定本薪或保證日數、外地津貼、加班與待班計法寫到同一張表，浮動照聘約。定級問機型、證明和是否負責交班。只登時數或陪車又不能學正式交件，就問培訓安排。按同城同級比較保證年額、浮動及通勤工時。"
+    },
+    {
+      "id": "faq-2",
+      "question": "2026 年圖面比對工具能批准工區或樁位嗎？",
+      "answer": "AutoCAD LT 2026 能標示圖形差異。圖上的變更需要有權人核定，工地狀態、監造簽認與安全查驗另查原始證明。可用紙面把版本與待核人放一起，避免看到差異就自行決定。"
+    },
+    {
+      "id": "faq-3",
+      "question": "台灣重機械證拿到後，可以直接輪到打樁班操作嗎？",
+      "answer": "先核證明涵蓋的機具和公告規模。特定機械自 115 年 7 月納管，過渡訓練自 116 年元旦按新規辦理；符合職安署所列條件的既有文件仍有效。打樁或另涉起重，雇主須另確認各自資格與作業安排。"
+    },
+    {
+      "id": "faq-4",
+      "question": "整地完成，基樁班為什麼還不能開工？",
+      "answer": "因為整地只是其中一份進度。對應樁位、圖說、監造停留點和工區批准都可能仍未核。請權責人說明哪份資料欠缺再決定後續。"
+    },
+    {
+      "id": "faq-5",
+      "question": "我沒有工地經歷，能先證明什麼？",
+      "answer": "拿合成工單練區段、版本、責任與缺件，先看讀紀錄和跨班協作合不合適。正式任用與機具操作須另外取得當期適用的訓練、資格及現場授權。"
+    },
+    {
+      "id": "faq-6",
+      "question": "想少跨縣市或短期調班，面試哪一句最有用？",
+      "answer": "問公司最常派這個職務去哪類案場，以及雨停、未批准和調度時如何安排出勤。拿一個實際月班表看集合地、交通與工時，才能比較工作方式。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "source-0",
+      "title": "勞動部全時薪資",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/",
+          "note": "115 年 5 月發布。114 年 7 月全時受僱員工平均經常性月薪，與 113 年全年所得分開。"
+        },
+        {
+          "label": "勞動部詳細表 3｜移運設備操作",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=35",
+          "note": "PDF 第 35 頁，推土、吊車、起重機等移運設備操作人員 45,189 元。"
+        },
+        {
+          "label": "勞動部詳細表 8｜營建工程業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=97",
+          "note": "PDF 第 97 頁，土木工程業 49,212 元，其他專門營造業 47,457 元，皆為同一移運設備寬組。"
+        }
+      ]
+    },
+    {
+      "id": "source-1",
+      "title": "機具與訓練",
+      "links": [
+        {
+          "label": "職業安全衛生法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001",
+          "note": "核雇主保護義務與第 24 條特定機械操作人員資格。"
+        },
+        {
+          "label": "行政院公報｜其他特定機械公告",
+          "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032119/ch08/type1/gov82/num30/Eg.htm",
+          "note": "115 年 7 月 1 日生效，具體設備種類和容量看附件。"
+        },
+        {
+          "label": "職安署｜四類營建機械訓練過渡作業規定",
+          "href": "https://www.osha.gov.tw/48110/48417/48423/218016/post",
+          "note": "115 年 11 月 30 日發布，自 116 年 1 月 1 日依新規定辦理。"
+        },
+        {
+          "label": "職安署｜營建機械訓練常見問答",
+          "href": "https://www.osha.gov.tw/media/hvbh4154/%E5%B8%B8%E8%A6%8B%E5%95%8F%E7%AD%94%E9%9B%86.pdf?mediaDL=true#page=1",
+          "note": "第 1 題，既有技術士證或認可訓練證明與過渡訓練規定的關係。"
+        },
+        {
+          "label": "職業安全衛生教育訓練規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060010",
+          "note": "第 14、17 條分查具危險性機械、各類作業的教育訓練要求及對象。"
+        },
+        {
+          "label": "職業安全衛生設施規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+          "note": "車輛系營建機械涵蓋掘削、搬運及基礎設備，應再按機型及作業查規範。"
+        },
+        {
+          "label": "主計總處｜職業標準分類的土方及基礎機械",
+          "href": "https://www.stat.gov.tw/StandardOccupationalClassificationContent.aspx?Level=4&PID=ODM0Mg%3D%3D&RID=6&n=3145&sms=11196",
+          "note": "該操作群列挖土機、打樁機等實際工作。分類只提供職務範圍，不等於勞動部薪資列完全一致。"
+        },
+        {
+          "label": "勞動部｜職業分類典 844、8441",
+          "href": "https://statdb.mol.gov.tw/html/svy12/%E7%AC%AC5%E6%AC%A1%E4%BF%AE%E8%A8%82.pdf#page=237",
+          "note": "PDF 第 236–237 頁，8441 參考子目分列打樁、挖掘、植樁等操作；寬組另含其他設備。"
+        }
+      ]
+    },
+    {
+      "id": "source-2",
+      "title": "基樁查驗與工具",
+      "links": [
+        {
+          "label": "營造安全衛生設施標準",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060014",
+          "note": "第八章、第 108 條以下是基樁施工設備的雇主義務。115 年增訂第 11-2 條另定施行日期。"
+        },
+        {
+          "label": "職業安全衛生管理辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027",
+          "note": "檢點及紀錄條款包括打樁設備。用於交班證明，不引用操作方法。"
+        },
+        {
+          "label": "水利署｜預力混凝土基樁施工規範",
+          "href": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10546&sms=9191",
+          "note": "第 3.2.1、3.2.7 節，查圖說、樁位紀錄及異常時的監造責任。僅限規範適用工程。"
+        },
+        {
+          "label": "水利署｜全套管式鑽掘混凝土基樁施工規範",
+          "href": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10374&sms=9191",
+          "note": "第 3.3.11 節施工紀錄；作為不同基樁案型的欄位差異參考。"
+        },
+        {
+          "label": "工程會｜監造檢驗停留點與施工查核",
+          "href": "https://www.pcc.gov.tw/content/cp.aspx?lang=1&n=B566B811EE0B42F6",
+          "note": "工程會函示第 4、7 點；把承攬商自主檢查、監造與職安欄分開。"
+        },
+        {
+          "label": "Autodesk｜AutoCAD LT 2026 圖面比對",
+          "href": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-LT-MAC/files/GUID-0E57ABE9-D22F-4CFD-A2CA-02499EBBAFC3.htm",
+          "note": "圖形差異提示，版本核定與工地現況另查。"
+        },
+        {
+          "label": "Microsoft Support｜Excel 條件式格式",
+          "href": "https://support.microsoft.com/zh-tw/excel/use-conditional-formatting-to-highlight-information-in-excel",
+          "note": "醒目提示由輸入值及設定規則決定；可用紙面欄位代替。"
+        },
+        {
+          "label": "工程會｜工地查核參考基準",
+          "href": "https://www.pcc.gov.tw/content/index?eid=2589&lang=1&type=C",
+          "note": "橋樑施工查核含基樁、施工及材料紀錄。查核責任按公共工程條件。"
+        },
+        {
+          "label": "工程會｜全套管基樁工程施工抽查紀錄表",
+          "href": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=56ys5LiA56ugLeebo%2BmAoOioiOeVq%2BiIh%2BWTgeizquioiOeVq%2BaMh%2BWwjl8xMDkwNi5wZGY%3D&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS9kYThjZWIwMy0xNWNjLTRmMDAtOTlhNC1iN2IzYmFiMjMwNmMucGRm#page=33",
+          "note": "PDF 第 33 頁表 7.3 核檢查位置、日期、結果、缺失複查及監造簽認。只讀表單欄位，不採施工規格。"
+        }
+      ]
+    }
+  ]
+}

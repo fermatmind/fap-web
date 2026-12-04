@@ -1,0 +1,533 @@
+{
+  "pairId": "psychiatric-technicians-vs-psychiatrists",
+  "locale": "en",
+  "title": "Psychiatric Technician vs. Psychiatrist: Direct Support or Medical Decisions?",
+  "description": "Compare psychiatric technicians and psychiatrists by care-team responsibilities, pay, education, supervision and licensure.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "At a simulated behavioral-health residence, staff have an approved group art time, but a draft activity calendar shows a different time. A technician-track learner can prepare a paper correction and a supervisor question. A psychiatrist-track learner reviews a separate simulated physician handoff checklist missing its responsible attending contact. Neither paper task authorizes a clinical decision.\n\nPsychiatric technicians provide assigned support, observations and documentation as members of a care team, within the requirements of their employer and jurisdiction. Psychiatrists are physicians who assess and treat patients within their professional scope. Their training, legal authority and accountability differ, although both work with other professionals. Exact assignments and supervision vary. This comparison and its paper exercise do not teach patient care, diagnosis, treatment, risk assessment or emergency response.",
+    "roleA": {
+      "badgeTitle": "Psychiatric Technicians",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Psychiatric technician, behavioral health technician",
+      "keywords": "Assigned support, observation, records, supervised teamwork"
+    },
+    "roleB": {
+      "badgeTitle": "Psychiatrists",
+      "riasecLabel": "Holland ISC",
+      "aliases": "Psychiatrist, physician specializing in psychiatry",
+      "keywords": "Medical education, physician practice, care team, clinical accountability"
+    },
+    "interviewBoundaryTitle": "Understand supervision and authority",
+    "interviewBoundaryQuestions": [
+      "Which duties and documentation are assigned to technicians, and who supervises them?",
+      "How does this physician position handle clinical responsibility, consultation and after-hours coverage?"
+    ],
+    "riasecBoundaryNote": "Holland SIC and ISC are the top three FermatMind occupational interest-vector dimensions; O*NET displays the shorter codes SI and IS. Interests do not establish a clinical skill, credential or authority to care for a patient."
+  },
+  "topology": {
+    "title": "A shared team with different scope",
+    "summary": "The illustration describes roles and communication, not clinical instructions.",
+    "ariaLabel": "Three technician work contexts and three psychiatrist work contexts connected by role-specific communication.",
+    "leftZoneTitle": "Psychiatric technician",
+    "leftSteps": [
+      {
+        "title": "Assignment",
+        "detail": "A technician works in a setting such as a hospital or residential facility under the applicable job and supervision structure."
+      },
+      {
+        "title": "Documentation",
+        "detail": "The role can include assigned observations and records, subject to facility rules and professional supervision."
+      },
+      {
+        "title": "Communication",
+        "detail": "Uncertainty is routed to the designated supervisor; a public example does not replace the facility’s own procedures."
+      }
+    ],
+    "centerZoneTitle": "Care team",
+    "upperBridge": {
+      "title": "Distinct records",
+      "line1": "Support-team documentation",
+      "line2": "Physician handoff review"
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "Assigned supervisor and scope",
+      "line2": "Licensed clinician and facility process"
+    },
+    "rightZoneTitle": "Psychiatrist",
+    "rightSteps": [
+      {
+        "title": "Preparation",
+        "detail": "A psychiatrist is a physician with medical education and psychiatry training."
+      },
+      {
+        "title": "Responsibility",
+        "detail": "A physician’s clinical responsibilities depend on licensure, credentialing and the actual role."
+      },
+      {
+        "title": "Communication",
+        "detail": "Physician handoffs identify the responsible clinicians under the organization’s process."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare scope, training and daily work",
+    "summary": "A shared care team does not make the roles interchangeable.",
+    "roleAColumn": "Psychiatric technician",
+    "roleBColumn": "Psychiatrist",
+    "expandButtonLabel": "Show 3 more rows: education, credentials and transition",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "purpose",
+        "dimension": "Primary work",
+        "roleA": "Psychiatric technicians provide assigned support and participate in observing and documenting changes within their job scope. Workplaces can include psychiatric or substance-use hospitals and residential settings. The tasks assigned to an individual depend on training, law, supervision and the facility’s procedures.",
+        "roleB": "Psychiatrists are physicians whose work can include evaluating patients, making medical decisions and providing treatment within their licensed and credentialed scope. They may practice in hospitals, outpatient settings or other organizations. The physician role has different responsibility and preparation from a technician position.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Records and tools",
+        "roleA": "A California public psychiatric-technician duty statement describes maintaining routine schedules and communicating with a care team under supervision. One employer’s duties are not a universal role definition. The exercise uses only an invented group-activity calendar and does not ask the reader to assist a patient or document clinical observations.",
+        "roleB": "Psychiatrists may use electronic records, clinical documentation and physician handoffs. A University of Tennessee Health Science Center training checklist includes identifying a responsible attending physician in a written handoff. It is an institutional example, not a national template or a substitute for clinical judgment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Scope and supervision",
+        "roleA": "California describes psychiatric technicians as practicing under the direction of specified professional personnel. That is one state’s legal framework; other states and employers can define duties differently. Do not infer that every behavioral-health job uses the same credential or that a job title independently conveys clinical authority.",
+        "roleB": "Physician practice is governed by state licensing, training, credentialing and the organization’s rules. A psychiatrist’s medical decision authority is distinct from a technician’s assigned support, but physicians also collaborate and consult within a team. A specialty credential and a state medical license are different things.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Workday and cost",
+        "roleA": "Facilities can operate around the clock, so shifts may include evenings, weekends or holidays. Direct support can involve prolonged interaction, documentation and demands that differ across settings. Ask about staffing, supervision, paid breaks, required training and how the organization supports staff after difficult work.",
+        "roleB": "A psychiatrist’s schedule depends on practice setting and contract. Hospital and other settings may involve call, documentation, interdisciplinary meetings and clinical responsibility beyond an appointment. Ask about patient load, administrative time, backup, coverage and how the employer pays for call or additional hours.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and timing",
+        "roleA": "BLS describes psychiatric technicians as typically needing a postsecondary certificate; requirements and available routes depend on the position and state. California has a psychiatric-technician licensing program. Ask what education qualifies, whether practical training is paid, and who covers examination and licensing fees.",
+        "roleB": "Becoming a psychiatrist requires medical education and postgraduate specialty training, as well as state physician licensure. A common pathway includes undergraduate education, medical school and residency, but timing and financing vary. Resident physicians are paid employees in their training roles; a national psychiatrist median is not a resident stipend.",
+        "defaultVisible": false
+      },
+      {
+        "id": "credentials",
+        "dimension": "State examples",
+        "roleA": "California’s Board of Vocational Nursing and Psychiatric Technicians identifies education or equivalent qualifying pathways, an examination and other requirements for its psychiatric-technician license. An application, training completion or scheduled examination is not itself an issued license.",
+        "roleB": "The New York State Education Department describes physician education, examination and experience requirements, with defined exceptions. California’s medical board describes its own physician-and-surgeon license. Verify the state and role; a physician license, residency status and specialty board certification are not interchangeable.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Moving between pathways",
+        "roleA": "A technician can learn about care-team communication and workplace conditions, but technician employment or licensure does not waive medical school, physician licensure or psychiatric residency requirements. Compare prerequisite coursework, time away from paid work, tuition, borrowing and the realities of a physician training schedule.",
+        "roleB": "A psychiatrist considering other roles should verify the position’s actual licensure, supervision, compensation and scope rather than assuming that a physician title determines a technician job’s duties. Across both careers, confidential records belong in approved systems; simulated paper exercises must never use real patient details.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A simulated unit packet with two different records",
+    "summary": "The example contains no real person, symptoms, treatment, clinical observation or care decision.",
+    "triggerLabel": "Simulated packet: ",
+    "triggerBody": "At invented Cedar Unit, the supervisor-approved activity plan lists a group art session at 2 p.m. on Thursday. A draft activity calendar instead says 3 p.m. A separate physician-handoff review for simulated Case A lacks the responsible attending contact. A coordinator routes a calendar correction to the unit supervisor and the missing attending question to a physician-records lead.",
+    "triggerCaveat": "The California technician duty statement and UTHSC physician checklist are different organizations’ examples, not Cedar Unit records or clinical authorization.",
+    "rows": [
+      {
+        "stage": "Unit activity calendar",
+        "roleLabel": "Psychiatric technician",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated approved plan states Thursday 2 p.m.; the calendar draft says 3 p.m.",
+        "openGaps": "The packet provides no attendance, real participant or instruction to conduct an activity. A calendar correction does not establish a clinical plan.",
+        "actionAndApproval": "Prepare a paper correction from 3 p.m. to 2 p.m. and route it through the coordinator to the simulated unit supervisor for review. Do not contact or assist any patient."
+      },
+      {
+        "stage": "Physician handoff review",
+        "roleLabel": "Psychiatrist",
+        "tone": "roleB",
+        "verifiedFacts": "The invented physician-handoff review lacks the responsible attending contact.",
+        "openGaps": "The activity calendar cannot identify the attending, and no clinical information is supplied.",
+        "actionAndApproval": "The coordinator routes the missing-contact question to the physician-records lead. Do not select a physician, make a clinical judgment or declare a clinical handoff complete."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Two bounded documentation handoffs",
+    "recoveryAcceptanceCriteria": "The technician-track paper shows the supported calendar-time correction and requests supervisor review; the physician-track paper flags the missing attending contact for the physician-records lead. No real person, clinical decision, event delivery or completed handoff is asserted.",
+    "defenseLayerNote": "An approved activity time, a draft calendar and a physician contact record are separate items."
+  },
+  "payAndCerts": {
+    "title": "Pay, schooling and state licensure",
+    "summary": "Compare employee estimates, then model the actual timeline and expenses of each path.",
+    "salaryHeading": "The selected national tails are far apart",
+    "salaryBody": "The psychiatrist 10th percentile exceeds the psychiatric-technician 90th percentile in the May 2025 national employee estimates; that comparison does not rule out all individual overlap. At the 10th, 25th, median, 75th and 90th percentiles, psychiatric technicians earned estimated annual wages of $35,090, $38,430, $45,130, $50,160 and $60,750, while psychiatrists had estimates of $84,060, $154,150, $281,870, $362,740 and $446,520. The median difference is $236,740. These OEWS figures describe wage-and-salary employees, exclude self-employed income and overtime premiums and do not include employer benefit costs. They are snapshots of groups, not starting offers, resident-physician pay or a forecast for any individual.\n\nThe two paths have different timing. A technician may enter through qualifying postsecondary preparation and an employer’s training process; a psychiatrist completes medical school and postgraduate training before independent specialist practice. For example, UTHSC Psychiatry lists a 2026–2027 PGY-1 annual base of $63,300 and PGY-4 base of $71,016, with certain benefits listed separately. These are one program’s published rates, not national averages or offers. Resident pay, benefits, hours and debt obligations vary by program; medical-school prices, scholarships and loan balances vary by applicant. Ask each institution about tuition and required fees, grants, paid training dates and obligations, rather than treating a future specialist median as income throughout schooling.\n\nPut employee offers on comparable guaranteed hours and weeks: multiply hourly base by paid hours or divide annual base by guaranteed paid hours. List conditional call, overtime, benefits, licensing fees and insurance separately. A private practice’s receipts are not employee wages; include business expenses and unpaid administrative time before comparing a contract. Ask how assigned responsibilities, supervised progression and experience affect grade, raises and incentives, and avoid an indefinite support role with no paid route to core responsibilities or feedback. Compare both paths over five years from one start date: add earned pay and loan proceeds, subtract tuition net of grants, living and travel costs and actual loan payments, and report remaining debt separately. State work-week, tax and interest assumptions; borrowed funds are not earnings.",
+    "certs": [
+      {
+        "name": "California psychiatric-technician license",
+        "officialScope": "California’s Board of Vocational Nursing and Psychiatric Technicians describes qualifying pathways, examination and other requirements for its psychiatric-technician license.",
+        "workplaceBoundary": "This is a California credential for a defined role, not a nationwide requirement for all behavioral-health support jobs. A course or application alone is not an active license.",
+        "verificationTips": "Check current eligibility, program approval, fees and license status with the California board and hiring facility.",
+        "officialLinks": [
+          {
+            "label": "California technician license requirements",
+            "href": "https://bvnpt.ca.gov/applicants/summary_pt.html",
+            "note": "Qualifying routes and examination."
+          },
+          {
+            "label": "California technician scope",
+            "href": "https://bvnpt.ca.gov/licensees/psychiatric_technician.html",
+            "note": "State scope and professional direction."
+          }
+        ]
+      },
+      {
+        "name": "New York physician license",
+        "officialScope": "The New York State Education Department outlines physician education, examination and experience requirements and notes specific legal exemptions.",
+        "workplaceBoundary": "This state medical license is not a psychiatric-technician credential; training status, scope and permitted practice depend on the actual route.",
+        "verificationTips": "Check the current physician licensing route with the state and ask the residency program about its own requirements.",
+        "officialLinks": [
+          {
+            "label": "New York physician licensing",
+            "href": "https://www.op.nysed.gov/professions/physicians/license-requirements",
+            "note": "State physician requirements and exceptions."
+          }
+        ]
+      },
+      {
+        "name": "California physician license",
+        "officialScope": "California’s Medical Board describes the physician-and-surgeon license and approved education, examination and postgraduate training requirements.",
+        "workplaceBoundary": "The physician license is separate from a technician license and from psychiatry specialty certification; individual training and institutional credentialing remain relevant.",
+        "verificationTips": "Check the applicable training and license route directly with the medical board and program.",
+        "officialLinks": [
+          {
+            "label": "California physician licensing",
+            "href": "https://www.mbc.ca.gov/Licensing/Physicians-and-Surgeons/Apply/Physicians-and-Surgeons-License/",
+            "note": "Physician and surgeon license."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for a program or employer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Which duties belong to this role and who provides supervision or consultation?"
+      },
+      {
+        "label": "Training",
+        "question": "What tuition, paid training, examinations and licensing fees are part of the route?"
+      },
+      {
+        "label": "Coverage",
+        "question": "What are the guaranteed hours, call expectations, staffing and backup?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Explore the role and the conditions",
+    "summary": "Care-team interest is only a starting point; the work, responsibility and preparation are different.",
+    "skillsHeading": "Activities to investigate",
+    "skillsOptions": [
+      {
+        "id": "support",
+        "label": "Assigned support work",
+        "summary": "Technician positions can involve direct interaction, observation and records within assigned responsibilities. The way work is divided depends on the unit and state. Ask a hiring manager what a new employee is actually trained and supervised to do; a profile cannot demonstrate readiness for care.",
+        "interviewQuestions": [
+          "Which duties does a new technician learn first, and who supervises the role?"
+        ]
+      },
+      {
+        "id": "medicine",
+        "label": "Medical decision-making",
+        "summary": "A psychiatrist’s physician pathway involves a long period of medical education and supervised specialty training before a later practice role. Explore what the responsibilities and educational timeline mean for you. Reading a career page is not medical training or permission to make a clinical judgment.",
+        "interviewQuestions": [
+          "How does the program structure supervision, feedback and physician development?"
+        ]
+      },
+      {
+        "id": "teamwork",
+        "label": "Communication across roles",
+        "summary": "Both careers work with other professionals. A well-organized administrative note can identify missing contact information, but it does not complete a clinical handoff or establish patient status. Real care teams use their own approved systems and privacy rules.",
+        "interviewQuestions": [
+          "How are questions routed, and who is available to supervise or consult?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "schedule",
+        "label": "Shift work and call",
+        "summary": "Hospitals and residential facilities can need coverage beyond business hours. A technician’s shift rotation and a physician’s call agreement are different arrangements. Ask for actual schedules, guaranteed hours, paid training and backup instead of comparing annual figures alone.",
+        "interviewQuestions": [
+          "What are the expected nights, weekends, call and backup arrangements?"
+        ]
+      },
+      {
+        "id": "exposure",
+        "label": "Workplace support",
+        "summary": "Behavioral-health settings can involve sustained interpersonal demands and documentation under time pressure. Roles and environments differ. Ask how the facility trains staff, supports supervision and responds to workload concerns; do not assume a single job posting describes every setting.",
+        "interviewQuestions": [
+          "How are staffing, supervision and support handled on an ordinary shift?"
+        ]
+      },
+      {
+        "id": "financial",
+        "label": "Education and debt",
+        "summary": "Compare when paid work begins, required program costs and how borrowed funds will be repaid. Medical education and residency extend the timeline; a paid residency is not the same as a later specialist offer. Obtain actual program figures before deciding whether to borrow.",
+        "interviewQuestions": [
+          "Which training is paid, and what costs or repayment obligations should I budget for?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does this specific position require and who supervises its work?"
+    ],
+    "crossTrackNote": "Team communication may inform a career transition, but clinical authority, physician licensure and specialty training do not transfer automatically.",
+    "offlinePrintHint": "Write down one question about paid training and one about supervision."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Compare two administrative handoff gaps",
+    "summary": "Choose one five-minute paper-only track. Use invented records only; do not assess, treat or give clinical instructions.",
+    "publicLinksHeading": "Public reference examples: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "California psychiatric-technician duty statement",
+        "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=34012347&name=PSYCHIATRICTECHNICIAN%28SAFETY%29%288253%29FINAL06-10-25.pdf#page=1",
+        "note": "PDF page 1 describes supporting daily routines under supervision; this is one employer’s role, not a Cedar Unit document."
+      },
+      {
+        "label": "UTHSC physician handoff evaluation",
+        "href": "https://www.uthsc.edu/graduate-medical-education/incoming-residents/documents/ipass.pdf#page=2",
+        "note": "PDF page 2, item 12 asks about responsible attending name and contact; a different institution."
+      }
+    ],
+    "factSummaryHeading": "Invented packet: ",
+    "factSummary": "At simulated Cedar Unit, an approved plan lists group art on Thursday at 2 p.m.; the calendar draft says 3 p.m. No attendance or real patient information is supplied. A separate simulated Case A physician-handoff review lacks the responsible attending contact. A coordinator sends the activity-calendar question to the unit supervisor and the physician-record question to the physician-records lead. Neither public example is a Cedar Unit record.",
+    "taskA": {
+      "title": "Track A: Activity-calendar correction",
+      "instruction": "Read the California duty statement’s routine-schedule context. Compare the simulated plan with the draft, mark the supported time correction and send it through the coordinator to the unit supervisor. Do not conduct an activity or add patient details."
+    },
+    "taskB": {
+      "title": "Track B: Physician handoff check",
+      "instruction": "Find UTHSC page 2 item 12. Identify the missing attending contact in the simulated physician review and route a question through the coordinator to the physician-records lead. Do not choose a physician or make a clinical judgment."
+    },
+    "rubricTitle": "Check common and selected-track items",
+    "rubricPassRule": "Choose one track and meet both common checks and both checks for that track.",
+    "rubricItems": [
+      "Common: Distinguish the public institutional examples from the simulated packet and add no patient data or clinical decision.",
+      "Common: Route the selected output through the coordinator to its designated simulated recipient without claiming approval or a completed handoff.",
+      "Track A: Identify Thursday 2 p.m. in the approved plan versus 3 p.m. in the draft and mark the supported correction.",
+      "Track A: Send the correction for unit-supervisor review without conducting an activity or recording attendance.",
+      "Track B: Identify the missing responsible attending contact using UTHSC item 12.",
+      "Track B: Send the gap to the physician-records lead without selecting an attending or declaring a clinical handoff complete."
+    ],
+    "sampleAnswerALabel": "Support record note: ",
+    "sampleAnswerA": "The California duty statement describes supporting daily routines under supervision; it is not a Cedar Unit record. The simulated approved plan says the group art session is Thursday at 2 p.m., while the draft says 3 p.m. I would mark 3 p.m. for correction to 2 p.m. and send the calendar note through the coordinator to the unit supervisor for review. I have not conducted an activity, recorded attendance, used patient information or made a clinical decision.",
+    "sampleAnswerBLabel": "Physician record note: ",
+    "sampleAnswerB": "UTHSC’s written-handoff evaluation asks whether the responsible attending physician’s name and contact are present; it is a different institution’s example. The simulated Case A physician review lacks that contact. Please send the missing-contact question through the coordinator to the physician-records lead. The activity calendar cannot supply the attending. I have not chosen a physician, included patient information, assessed anyone or claimed that a clinical handoff was completed."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use these resources to compare preferences and prepare source-based questions.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Psychiatric Technicians",
+        "href": "/en/career/jobs/psychiatric-technicians"
+      },
+      {
+        "label": "Psychiatrists",
+        "href": "/en/career/jobs/psychiatrists"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work conditions and preferences.",
+        "purposeHint": "Use when schedule and work structure matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore a different career comparison.",
+        "purposeHint": "Use when another occupation interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Save questions for an employer.",
+        "purposeHint": "Use before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the difference between a psychiatric technician and a psychiatrist?",
+      "answer": "A psychiatric technician provides assigned support and documentation within the role’s training, supervision and legal scope. A psychiatrist is a physician who practices medicine within state licensure and institutional credentialing. Both work with care teams, but their education and decision authority differ."
+    },
+    {
+      "id": "median",
+      "question": "Which role has the higher national median wage?",
+      "answer": "May 2025 OEWS national employee medians were $45,130 for psychiatric technicians and $281,870 for psychiatrists, a $236,740 difference. The psychiatrist estimate is not a residency salary; these national figures do not guarantee an individual offer."
+    },
+    {
+      "id": "range",
+      "question": "Do the selected national wage ranges overlap?",
+      "answer": "The psychiatrist 10th percentile was $84,060 and the technician 90th percentile was $60,750 in the May 2025 national employee estimates. These selected percentiles do not overlap, but they do not prove that no individual technician earns more than an individual psychiatrist."
+    },
+    {
+      "id": "offer",
+      "question": "How should I compare offers or contracts?",
+      "answer": "Put guaranteed employee base pay on equivalent paid hours and weeks. Separate call pay, overtime, benefits, insurance and licensing fees. A private-practice contract requires separate business expense and unpaid-time estimates. Ask how supervised responsibilities, experience and grade affect raises or incentives and whether training leads to core work instead of indefinite routine support."
+    },
+    {
+      "id": "cost",
+      "question": "How do I compare medical school with technician training?",
+      "answer": "Use one five-year start date, add earned pay and loan proceeds, subtract tuition net of grants, living and travel costs and actual loan payments, and report remaining debt. Include paid residency only during the years actually worked and state work-week, tax and interest assumptions. Borrowing is not earnings."
+    },
+    {
+      "id": "license",
+      "question": "Does a technician license make someone a psychiatrist?",
+      "answer": "No. California’s psychiatric-technician credential is separate from a physician license. A psychiatry career requires the applicable medical education, physician licensing and specialty training; check the state and program for the actual requirements."
+    },
+    {
+      "id": "training",
+      "question": "Are psychiatry residents paid?",
+      "answer": "Resident physicians work in postgraduate training positions and receive compensation that varies by program. Request the current stipend, benefits, schedule and employment terms from the program; do not substitute an experienced psychiatrist’s national median."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI assist with in 2026?",
+      "answer": "An approved tool may help organize public program information or a simulated administrative question. It cannot diagnose, prescribe, assess risk, decide treatment or replace a licensed clinician or facility process. Do not enter real patient information into an unapproved tool."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET psychiatric technicians",
+          "href": "https://www.onetonline.org/link/summary/29-2053.00",
+          "note": "Occupation and scope."
+        },
+        {
+          "label": "O*NET psychiatrists",
+          "href": "https://www.onetonline.org/link/summary/29-1223.00",
+          "note": "Physician occupation."
+        },
+        {
+          "label": "Technician national wages",
+          "href": "https://www.onetonline.org/link/localwages/29-2053.00",
+          "note": "May 2025 U.S. employee percentiles."
+        },
+        {
+          "label": "Psychiatrist national wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1223.00",
+          "note": "May 2025 U.S. employee percentiles."
+        },
+        {
+          "label": "BLS psychiatric technicians and aides",
+          "href": "https://www.bls.gov/ooh/healthcare/psychiatric-technicians-and-aides.htm",
+          "note": "Training and work setting."
+        },
+        {
+          "label": "UTHSC psychiatry resident compensation",
+          "href": "https://slagledentalmeeting.uthsc.edu/psychiatry/residency/salary-benefits.php",
+          "note": "2026–2027 program-specific base and benefits."
+        },
+        {
+          "label": "BLS physicians and surgeons",
+          "href": "https://www.bls.gov/ooh/healthcare/physicians-and-surgeons.htm",
+          "note": "Medical training and work."
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Employee wage definitions."
+        }
+      ]
+    },
+    {
+      "id": "licensing",
+      "title": "State regulator examples",
+      "links": [
+        {
+          "label": "California psychiatric technician requirements",
+          "href": "https://bvnpt.ca.gov/applicants/summary_pt.html",
+          "note": "Technician qualification."
+        },
+        {
+          "label": "California psychiatric technician scope",
+          "href": "https://bvnpt.ca.gov/licensees/psychiatric_technician.html",
+          "note": "Direction and scope."
+        },
+        {
+          "label": "New York physician licensing",
+          "href": "https://www.op.nysed.gov/professions/physicians/license-requirements",
+          "note": "Physician requirements and exceptions."
+        },
+        {
+          "label": "California physician licensing",
+          "href": "https://www.mbc.ca.gov/Licensing/Physicians-and-Surgeons/Apply/Physicians-and-Surgeons-License/",
+          "note": "Medical board requirements."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Public paper exercise references",
+      "links": [
+        {
+          "label": "California psychiatric-technician duty statement",
+          "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=34012347&name=PSYCHIATRICTECHNICIAN%28SAFETY%29%288253%29FINAL06-10-25.pdf#page=1",
+          "note": "PDF page 1, daily routine duties under supervision."
+        },
+        {
+          "label": "UTHSC physician handoff evaluation",
+          "href": "https://www.uthsc.edu/graduate-medical-education/incoming-residents/documents/ipass.pdf#page=2",
+          "note": "PDF page 2, item 12; separate physician example."
+        }
+      ]
+    }
+  ]
+}

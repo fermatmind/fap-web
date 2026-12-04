@@ -1,0 +1,531 @@
+{
+  "pairId": "continuous-mining-machine-operators-vs-first-line-supervisors-of-construction-trades-and-extraction-workers",
+  "locale": "en",
+  "title": "Continuous Mining Machine Operators vs. First-Line Supervisors: Machine Work or Crew Coordination?",
+  "shortTitle": "Mining Machine Operator vs. First-Line Supervisor",
+  "description": "Compare mining machine operation with construction and extraction supervision: daily work, pay, training, state credentials, and a paper-only exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "One person concentrates on an assigned machine and reports what happened during the shift. Another must connect several people's assignments, work progress, and unresolved issues. A continuous mining machine operator performs assigned extraction work with a mining machine; a first-line supervisor coordinates construction or extraction workers. The supervisor category includes both construction and extraction, so its national statistics are broader than mine-supervisor jobs.",
+    "roleA": {
+      "badgeTitle": "Continuous Mining Machine Operator",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Continuous miner operator; machine operator",
+      "keywords": "Machine assignment, extraction, equipment observations, shift handoff"
+    },
+    "roleB": {
+      "badgeTitle": "First-Line Supervisor",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Construction foreman; extraction supervisor",
+      "keywords": "Crew assignments, coordination, progress, escalation"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the actual job",
+    "interviewBoundaryQuestions": [
+      "For the operator: Which machine and work area are assigned, and how are equipment concerns communicated to the next shift?",
+      "For the supervisor: Is the crew in construction, surface extraction, or an underground mine, and which decisions require a separately certified official?"
+    ],
+    "riasecBoundaryNote": "Holland labels describe interest patterns, not physical ability, training completion, certification, or a hiring decision. The operator's separate source interest code is RC; RCI is the ordering of its three highest interest-vector dimensions."
+  },
+  "topology": {
+    "title": "From an assigned machine to a coordinated crew",
+    "summary": "The operator's immediate work centers on a machine and its assigned area. The supervisor's work connects people, assignments, progress, and handoffs. Both paths depend on the actual employer's procedures and the qualifications attached to a particular assignment.",
+    "ariaLabel": "Two three-step workflows for mining machine operation and first-line supervision",
+    "leftZoneTitle": "Operator: assigned machine work",
+    "leftSteps": [
+      {
+        "title": "Understand the assignment",
+        "detail": "Receive the work assignment, identify the machine and area, and understand the instructions and training attached to that task. A job title alone does not establish authorization to work on every machine."
+      },
+      {
+        "title": "Perform and observe",
+        "detail": "Operate the assigned continuous mining machine as trained and report equipment or work-area concerns through the mine's established channels. This page does not provide operating instructions."
+      },
+      {
+        "title": "Hand over the record",
+        "detail": "Describe the assignment, relevant observations, and unresolved equipment issue for the designated recipient. A clear handoff distinguishes what was observed from what another person must confirm."
+      }
+    ],
+    "centerZoneTitle": "Shared work",
+    "upperBridge": {
+      "title": "Information moves across the shift",
+      "line1": "The operator supplies an account of the assigned work.",
+      "line2": "The supervisor coordinates open items and identifies who must receive them."
+    },
+    "lowerBridge": {
+      "title": "Authority remains separate",
+      "line1": "A report of a problem does not itself establish that it has been resolved.",
+      "line2": "The authorized mine personnel and site procedures determine any operational decision."
+    },
+    "rightZoneTitle": "Supervisor: crew coordination",
+    "rightSteps": [
+      {
+        "title": "Organize the work",
+        "detail": "Translate the employer's plan into assignments for workers, taking account of the trade, work location, and available personnel. Construction and mining employers will use different procedures."
+      },
+      {
+        "title": "Check progress and dependencies",
+        "detail": "Compare reported progress with other assignments, identify conflicts or incomplete information, and communicate with the people responsible for the next decision."
+      },
+      {
+        "title": "Close or carry forward",
+        "detail": "Record what is known, who owns each unresolved item, and which decisions still require a qualified or authorized person. Supervisory job titles do not automatically confer a mine foreman's certification."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Seven differences that can change your choice",
+    "summary": "The first four rows compare the work itself. Expand the three hidden rows for entry paths, responsibility, and working conditions.",
+    "roleAColumn": "Continuous mining machine operator",
+    "roleBColumn": "Construction and extraction first-line supervisor",
+    "expandButtonLabel": "Show 3 more: entry paths, responsibility, and working conditions",
+    "collapseButtonLabel": "Hide 3: entry paths, responsibility, and working conditions",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Main work and deliverable",
+        "roleA": "Carry out assigned extraction work with a continuous mining machine and communicate the status of the assignment and relevant observations.",
+        "roleB": "Coordinate workers and their assignments, monitor progress, and communicate problems or dependencies. In construction, the work may involve trades; in extraction, it may involve a mine or quarry crew.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Front-line tools and materials",
+        "roleA": "A continuous mining machine, its controls and assigned work-area information are central to the job. Training, equipment instructions, and mine-specific procedures determine authorized use.",
+        "roleB": "Crew schedules, work plans, progress reports, and handoff notes support coordination. An extraction supervisor may also work with mine-specific records; a construction supervisor may coordinate trade drawings and schedules.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "Employers and work cycles",
+        "roleA": "Look at mine operators and the specific commodity and mine type. Employment and schedules depend on the site's operating plan; do not infer a guaranteed year-round schedule from the occupation name.",
+        "roleB": "The occupation spans construction contractors and extraction employers. A building project, quarry, and underground coal mine have different work cycles, customer demands, and qualifications.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "What travels to the next person",
+        "roleA": "A useful account identifies the machine or assignment, what was observed, and the status of any unresolved item. It does not claim that someone else has completed a repair.",
+        "roleB": "A useful crew handoff connects reported issues to people and assignments, identifies conflicts, and names the recipient for unresolved decisions. It does not turn an unverified report into permission to resume work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and entry path",
+        "roleA": "BLS lists no formal educational credential and moderate-term on-the-job training as typical for this occupation. A mine may also require training and state credentials for the particular setting and task.",
+        "roleB": "BLS lists a high school diploma or equivalent and five or more years of related work experience as typical. Those national characteristics are not a promise that every construction or extraction employer uses the same threshold.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Responsibility and approval",
+        "roleA": "The assigned operator carries out work within training and authorization and reports concerns. Equipment repair, mine examinations, and legal reporting may belong to other people.",
+        "roleB": "A supervisor's coordination authority is defined by the employer and, for specified mine functions, the law and credential. Being a construction foreman does not automatically qualify someone as an underground mine foreman.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Environment and reasons to reconsider",
+        "roleA": "The work can involve underground conditions, equipment, physical demands, and shift schedules. Consider whether the actual mine environment and its safety requirements fit your circumstances.",
+        "roleB": "The role adds responsibility for other people's work, changing assignments, and unresolved conflicts. Construction and extraction sites can require field presence and schedule changes; the exact travel and shift pattern must be checked with the employer.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A paper handoff: machine status and a crew conflict",
+    "summary": "A simulated shift note and quarterly working figures give the two roles different questions to resolve on paper. Neither note authorizes work, machine use, or an external report.",
+    "triggerLabel": "Scenario: ",
+    "triggerBody": "A simulated shift record says machine M2 was referred to maintenance, with no disposition recorded. A draft schedule lists operator Lee and maintenance worker Morgan in Area A at the same time. Separate simulated quarterly figures list code 01 at 12 average persons, 1,200 employee-hours, and 400 short tons of clean coal, and code 02 at 4 average persons and 300 employee-hours. Code 02 production and the reportable injury or illness count are not supplied.",
+    "triggerCaveat": "The people, machine status, schedule, quarterly figures, and internal review route are invented. The scenario provides no permission to enter an area, use equipment, resume work, or file an MSHA report.",
+    "rows": [
+      {
+        "stage": "1. Record the machine status",
+        "roleLabel": "Operator: Track A",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated shift record says M2 was referred to maintenance; it does not state that maintenance has completed its work.",
+        "openGaps": "The disposition and any authorization concerning M2 are unknown. The shift note does not establish the missing quarterly production or injury figures.",
+        "actionAndApproval": "A identifies the source and carries the unresolved machine status and supplied figures to B as an internal note. A does not declare the machine usable or file a report."
+      },
+      {
+        "stage": "2. Flag the crew conflict",
+        "roleLabel": "Supervisor: Track B",
+        "tone": "roleB",
+        "verifiedFacts": "The draft schedule places Lee and Morgan in Area A at the same time; the machine disposition is not recorded.",
+        "openGaps": "The scenario does not establish whether the assignments are compatible or who may authorize a schedule change.",
+        "actionAndApproval": "B flags the conflict for the designated scheduling decision-maker, identifies both people and their listed roles, and sends the internal draft to the reviewer. B does not assign either person to work or authorize machine use."
+      },
+      {
+        "stage": "3. Review the internal record",
+        "roleLabel": "Reviewer and coordinator",
+        "tone": "neutral",
+        "verifiedFacts": "The draft distinguishes the simulated shift note, schedule, quarterly figures, and missing information.",
+        "openGaps": "Neither reviewer approval nor the coordinator's separate approval follows automatically from preparation of the draft.",
+        "actionAndApproval": "If the reviewer returns the draft, revise it and resubmit for review. After reviewer approval, the coordinator independently decides whether to approve sending the internal record to the designated recordkeeper."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When is this paper handoff complete?",
+    "recoveryAcceptanceCriteria": "The internal record identifies the unresolved M2 status, routes the Lee–Morgan schedule conflict to the designated decision-maker, preserves the supplied units and unknown quarterly values, and records reviewer approval followed by separate coordinator approval before sending to the designated recordkeeper. No part of this paper chain is permission to resume work or file externally.",
+    "defenseLayerNote": "A shift observation, a proposed scheduling review, an internal approval, and a statutory filing have different sources and decision owners. The simulated record cannot supply authority that the scenario does not provide."
+  },
+  "payAndCerts": {
+    "title": "Pay, training, and credential boundaries",
+    "summary": "National wage distributions help locate the occupations, while the employer's offer and the state and mine type determine the conditions of a particular job.",
+    "salaryHeading": "Read the pay distributions before comparing offers",
+    "salaryBody": "May 2025 national OEWS estimates place continuous mining machine operators at $46,770, $51,610, $61,810, $77,570, and $86,210 at the 10th, 25th, 50th, 75th, and 90th percentiles. First-line supervisors of construction trades and extraction workers are at $53,280, $63,400, $79,920, $101,460, and $128,260. The distributions overlap: the operator 90th percentile of $86,210 exceeds the supervisor group's median of $79,920. These are two distinct occupational categories in the same national period and annual units, but the supervisor category includes construction as well as extraction; its median is not a mine-supervisor-only wage. The numerical median difference is $18,110, not a prediction of a particular person's raise. OEWS employee wage estimates exclude overtime premium pay and benefits.\n\nAn operator offer may quote an hourly rate, scheduled hours, shift premiums, and overtime terms. A supervisor offer may use hourly or salaried pay and may include a bonus or other compensation under the employer's plan. A higher stated annual amount can reflect different hours, work locations, responsibilities, or compensation terms. BLS describes the operator path as involving on-the-job training and the supervisor path as involving related experience; actual paid training, tuition, and progression depend on the employer and state program. Estimate earnings and costs over several years rather than assuming either path has a fixed fifth-year outcome.\n\nFor comparable offers, put the base rate and expected paid hours on the same annual basis, then list overtime rules, shift premiums, bonus conditions, benefits, travel costs, and unpaid training separately. Compare the same location, schedule, and responsibility level where possible. Ask whether the job provides access to the machine assignment or crew-planning work that develops the experience you want, rather than judging the title alone.",
+    "certs": [
+      {
+        "name": "Federal mine safety training",
+        "officialScope": "MSHA's underground training rules address training for covered miners and new task assignments under their stated conditions.",
+        "workplaceBoundary": "A training record is not a blanket state license or evidence that a person may perform every mine function. The mine and task determine the relevant training plan.",
+        "verificationTips": "Ask the employer which approved training applies to the mine and assignment, how prior training is evaluated, and who documents task training.",
+        "officialLinks": [
+          {
+            "label": "30 CFR 48.7: Training of miners assigned to a task",
+            "href": "https://www.ecfr.gov/current/title-30/chapter-I/subchapter-H/part-48/subpart-A/section-48.7"
+          }
+        ]
+      },
+      {
+        "name": "Pennsylvania bituminous mine qualifications",
+        "officialScope": "Pennsylvania provides separate certification information for bituminous miners and machine operators. Its mining-law FAQ discusses the experience and supervision rules for certified and noncertified miners.",
+        "workplaceBoundary": "The rules concern the specific Pennsylvania mine setting and function. The agency says a noncertified foreman trainee cannot direct the workforce in matters directly or indirectly involving safety; a broad construction-supervisor title does not replace mine-specific qualifications.",
+        "verificationTips": "Identify the mine type and exact job duties, then use the Department of Environmental Protection's certification and mining-law resources to check the credential and experience required.",
+        "officialLinks": [
+          {
+            "label": "Pennsylvania mine safety certification",
+            "href": "https://www.pa.gov/agencies/dep/programs-and-services/mining/bureau-of-mine-safety/certification"
+          },
+          {
+            "label": "Pennsylvania mining-law FAQs",
+            "href": "https://www.pa.gov/agencies/dep/programs-and-services/mining/bureau-of-mine-safety/services/mine-inspection/mining-law-faqs"
+          }
+        ]
+      },
+      {
+        "name": "West Virginia underground miner and foreman credentials",
+        "officialScope": "West Virginia's mine-safety agency lists distinct underground apprentice miner training and underground mine foreman certification resources.",
+        "workplaceBoundary": "The underground apprentice route and the mine foreman credential serve different functions. Neither a national occupational label nor a construction foreman title by itself establishes eligibility for the other.",
+        "verificationTips": "Check the agency's current applications, training, examinations, and experience requirements for the precise underground or surface role before paying for a course.",
+        "officialLinks": [
+          {
+            "label": "West Virginia miner applications",
+            "href": "https://minesafety.wv.gov/miner-applications/"
+          },
+          {
+            "label": "West Virginia mine training materials",
+            "href": "https://minesafety.wv.gov/training-material/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Before accepting an offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Assignment",
+        "question": "Which machine, trade, mine type, or crew would I work with, and what training is paid?"
+      },
+      {
+        "label": "Authority",
+        "question": "Which decisions are mine, and which require a certified mine official, maintenance, or another designated person?"
+      },
+      {
+        "label": "Schedule and pay",
+        "question": "What are the base rate, expected hours, shift premiums, overtime terms, and travel expectations in writing?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Use each list independently. A skill you want to develop does not make an unacceptable schedule or work environment acceptable.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "machine-observation",
+        "track": "roleA",
+        "label": "Machine and work-area observation",
+        "summary": "You want to learn to notice and communicate the status of an assigned machine and task.",
+        "interviewQuestions": [
+          "How is machine-specific task training documented?",
+          "How does an operator communicate an unresolved equipment issue?"
+        ]
+      },
+      {
+        "id": "crew-coordination",
+        "track": "roleB",
+        "label": "Crew coordination",
+        "summary": "You want to connect assignments, progress, and people without losing track of unresolved dependencies.",
+        "interviewQuestions": [
+          "How are crew assignments documented and changed?",
+          "Which decisions require approval from another role?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Clear handoffs",
+        "summary": "You are willing to separate an observation, an unanswered question, and a decision made by someone else.",
+        "interviewQuestions": [
+          "What information must be handed to the next shift?",
+          "Who receives an item that remains unresolved?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check separately",
+    "conditionsOptions": [
+      {
+        "id": "environment",
+        "label": "Work environment",
+        "summary": "Compare the actual underground, surface, quarry, or construction setting and its physical requirements.",
+        "interviewQuestions": [
+          "Where is the work performed, and what physical requirements are specified?",
+          "How is required protective equipment provided and maintained?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Shift and travel",
+        "summary": "An hourly rate or supervisor title does not tell you the shift rotation, commute, or travel burden.",
+        "interviewQuestions": [
+          "What is the expected shift pattern and how is overtime scheduled?",
+          "Are travel time and travel costs compensated?"
+        ]
+      },
+      {
+        "id": "responsibility",
+        "label": "Responsibility for other workers",
+        "summary": "Supervisory work can require handling competing priorities and communicating difficult changes across a crew.",
+        "interviewQuestions": [
+          "How many assignments does this position coordinate?",
+          "What support is available when the schedule and a reported issue conflict?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does a successful first month look like for this specific assignment?",
+      "Which training and credentials must be completed before particular duties begin?"
+    ],
+    "crossTrackNote": "Choosing an operator interest does not rule out later supervision. Moving between the two requires the experience, training, and credentials attached to the new job.",
+    "offlinePrintHint": "Write down your preferred tasks and non-negotiable conditions separately before comparing specific openings."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: machine note and crew handoff",
+    "summary": "Choose one track. Work on paper only: no mine entry, equipment use, work assignment, or report submission.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public original: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "MSHA Form 7000-2, page 1",
+        "href": "https://www.msha.gov/sites/default/files/Support_Resources/Forms/MSHA_7000-2.pdf",
+        "note": "September 2024 form: subunits, average persons, employee-hours, clean coal and injuries. No filing authority is granted."
+      }
+    ],
+    "factSummaryHeading": "Simulated records: ",
+    "factSummarySegments": [
+      {
+        "text": "Quarterly working figures: code 01, underground, has 12 average persons, 1,200 employee-hours, and 400 short tons of clean coal. Code 02, underground mine surface shops and yards, has 4 average persons and 300 employee-hours. Code 02 production and the injury or illness count are unknown. All figures are invented."
+      },
+      {
+        "text": "Separate simulated shift note: M2 was referred to maintenance; no disposition is recorded. A draft schedule lists operator Lee and maintenance worker Morgan in Area A at the same time. Internal route: A sends to B, then B sends to reviewer. If returned, revise and resubmit. After reviewer approval, a separate coordinator independently approves sending to the designated recordkeeper."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: operator's source note",
+      "instruction": "Report M2 status and unknowns to B; retain the quarterly figures. Do not declare M2 usable or file."
+    },
+    "taskB": {
+      "title": "Track B: supervisor's coordination note",
+      "instruction": "Flag the named schedule conflict for the decision-maker without assigning work or authorizing machine use. Preserve the quarterly figures."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Paper checklist",
+    "rubricPassRule": "Meet both common checks and both checks for your track.",
+    "rubricItems": [
+      "Common: Mark the figures as simulated; preserve both subunits and units, and leave code 02 production and the injury or illness count unknown.",
+      "Common: State A to B to reviewer; returned drafts are revised and resubmitted; after reviewer approval, a separate coordinator independently approves sending to the designated recordkeeper.",
+      "Track A: State that the shift note records an M2 maintenance referral but no disposition; do not infer that M2 is usable.",
+      "Track A: Identify the shift note as the source of machine status and distinguish the internal note from authority to file the statutory report.",
+      "Track B: Identify Lee as operator and Morgan as maintenance worker, both listed in Area A at the same time.",
+      "Track B: Flag the conflict for the designated scheduling decision-maker without assigning work or authorizing machine use."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "Simulated code 01: 12 average persons, 1,200 employee-hours, 400 short tons; code 02: 4 average persons, 300 employee-hours. Code 02 production and injuries are unknown. The shift note reports M2 referred to maintenance, with no disposition; it does not establish usability. A sends B, then B sends the reviewer. If returned, revise and resubmit; after reviewer approval, the coordinator separately approves sending to the recordkeeper. This internal note grants no filing authority.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "Simulated code 01: 12 average persons, 1,200 employee-hours, 400 short tons; code 02: 4 average persons, 300 employee-hours. Code 02 production and injuries are unknown. Operator Lee and maintenance worker Morgan are listed in Area A at the same time. Flag the conflict for the scheduling decision-maker without assigning work or authorizing machine use. A sends B, then B sends the reviewer. If returned, revise and resubmit; after reviewer approval, the coordinator separately approves sending to the recordkeeper."
+  },
+  "tools": {
+    "title": "Choose the next useful step",
+    "summary": "Use the tool that matches your current question; there is no need to take both assessments in sequence.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland career interest test",
+        "description": "Explore the activities you would like to investigate before choosing an occupation.",
+        "purposeHint": "Useful when your direction is still open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Consider work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career planning and work style test",
+        "description": "Consider work activities, work style, and conditions as inputs to your own career exploration.",
+        "purposeHint": "Useful when comparing the way you want to work.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two occupations",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Place two occupations side by side when a different combination better matches your choices.",
+        "purposeHint": "Useful when you have two specific alternatives.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Personal notes",
+        "tone": "accent",
+        "title": "Career interest worksheet",
+        "description": "Organize questions, preferences, and next actions for a conversation or interview.",
+        "purposeHint": "Useful when you are ready to record the next step.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Continuous mining machine operators",
+        "href": "/en/career/jobs/continuous-mining-machine-operators"
+      },
+      {
+        "label": "First-line supervisors of construction trades and extraction workers",
+        "href": "/en/career/jobs/first-line-supervisors-of-construction-trades-and-extraction-workers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between these jobs?",
+      "answer": "The operator works on an assigned continuous mining machine; the supervisor coordinates workers and assignments. The supervisor occupation also covers construction, so a construction crew leader and an underground mine foreman cannot be assumed to have the same credentials or duties."
+    },
+    {
+      "id": "experience",
+      "question": "Does machine experience automatically qualify me to supervise?",
+      "answer": "No. Machine experience can help you understand work reports, but the supervisor job may require additional experience, training, or a specific state mine credential. Ask which duties are assigned and whether a certified mine official must make safety-related decisions."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare an operator offer with a supervisor offer?",
+      "answer": "Start with the written base rate, expected hours, shift or site premiums, and any bonus conditions. Then check whether the employer uses equipment expertise, crew responsibility, or a specific credential in its grading or pay review; these are questions to verify, not a guaranteed formula for higher pay. Avoid a role that promises development but offers only repetitive paperwork if your goal is machine or crew responsibility. Convert same-city, comparable-level offers to annual base pay using expected paid hours, and list overtime, benefits, travel, and training costs separately."
+    },
+    {
+      "id": "credentials",
+      "question": "Is there one national license for both jobs?",
+      "answer": "No single occupation label establishes all mine qualifications. Federal training requirements and state credentials depend on the mine and assignment. Pennsylvania and West Virginia publish separate mine-safety resources; a construction-supervisor title does not automatically authorize an underground mine-foreman function."
+    },
+    {
+      "id": "entry",
+      "question": "Can I enter either job without a four-year degree?",
+      "answer": "A four-year degree is not the typical entry credential listed by BLS for either occupation. The operator occupation is associated with moderate-term on-the-job training; the supervisor occupation is associated with related work experience. Individual employers and mine rules can add training, certification, and other requirements."
+    },
+    {
+      "id": "automation",
+      "question": "What can software or AI change in these jobs in 2026?",
+      "answer": "Excel's documented filters can show rows meeting selected criteria or display blank cells in a column, helping a person find entries to check. Filtering hides other rows, so the reviewer must understand the filter and verify the complete source record, units, and missing values. An AI-generated summary would likewise need human verification. Neither tool determines whether equipment is safe, establishes a mine figure as correct, or replaces an authorized person's review and decision."
+    },
+    {
+      "id": "environment",
+      "question": "How do I decide whether the work environment fits?",
+      "answer": "Compare the actual worksite and schedule before choosing by title. An underground machine assignment and a construction crew assignment have different environments, physical demands, and credential rules. Ask about shifts, travel, training, and the precise duties in the offer."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupation duties and national wage distributions",
+      "links": [
+        {
+          "label": "O*NET: Continuous Mining Machine Operators",
+          "href": "https://www.onetonline.org/link/summary/47-5041.00",
+          "note": "Occupation tasks and May 2025 national wage estimates."
+        },
+        {
+          "label": "O*NET: First-Line Supervisors of Construction Trades and Extraction Workers",
+          "href": "https://www.onetonline.org/link/summary/47-1011.00",
+          "note": "The occupational group covers construction and extraction, not only mines."
+        },
+        {
+          "label": "BLS occupational projections and characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Education, related experience, and on-the-job training characteristics."
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "title": "Federal and state mine training and qualifications",
+      "links": [
+        {
+          "label": "Federal training for miners assigned to a task",
+          "href": "https://www.ecfr.gov/current/title-30/chapter-I/subchapter-H/part-48/subpart-A/section-48.7"
+        },
+        {
+          "label": "Pennsylvania mine certification",
+          "href": "https://www.pa.gov/agencies/dep/programs-and-services/mining/bureau-of-mine-safety/certification"
+        },
+        {
+          "label": "Pennsylvania mining-law FAQs",
+          "href": "https://www.pa.gov/agencies/dep/programs-and-services/mining/bureau-of-mine-safety/services/mine-inspection/mining-law-faqs"
+        },
+        {
+          "label": "West Virginia miner applications",
+          "href": "https://minesafety.wv.gov/miner-applications/"
+        },
+        {
+          "label": "West Virginia training materials",
+          "href": "https://minesafety.wv.gov/training-material/"
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Public form used in the paper exercise",
+      "links": [
+        {
+          "label": "MSHA Form 7000-2: Quarterly Mine Employment and Coal Production Report",
+          "href": "https://www.msha.gov/sites/default/files/Support_Resources/Forms/MSHA_7000-2.pdf",
+          "note": "Page 1, September 2024 revision; exercise values and approval route are simulated."
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "title": "Software workflow reference",
+      "links": [
+        {
+          "label": "Microsoft Support: Filter data in a range or table in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "note": "Explains filters, hidden rows, and filtering for blanks; it does not establish mine-specific automation or replacement outcomes."
+        }
+      ]
+    }
+  ]
+}

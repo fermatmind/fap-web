@@ -1,0 +1,546 @@
+{
+  "pairId": "wind-energy-engineers-vs-wind-turbine-service-technicians",
+  "locale": "zh-TW",
+  "title": "風力發電工程師 vs 風力發電機組維護技術員：同一機組兩版文件，誰查設計、誰交維護紀錄",
+  "description": "從離岸風力發電公開指引的文件欄，比較工程師與機組維護技術員的日常、授權、技能與薪資。",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "風場收到新版本設計說明，維護工單卻還引舊版，而且缺查驗附件。風力發電工程師要確認生效的設計基準、版本差異與工程審查，必要時向風場和原廠回查。風力發電機組維護技術員核工單、發現時間、設備代碼與附件狀態，把班後資料交給有權的人。工程與維護都可能看監測紀錄，查設計變更與確認一張工單的證據齊備，是兩種責任。",
+    "roleA": {
+      "badgeTitle": "風力發電工程師",
+      "aliases": "風電工程、風力發電工程",
+      "keywords": "設計基準、竣工資料、機組、技術審查",
+      "riasecLabel": "何倫 RIC"
+    },
+    "roleB": {
+      "badgeTitle": "風力發電機組維護技術員",
+      "aliases": "風場運維技術、機組維護",
+      "keywords": "工單、版本、交班、監測紀錄",
+      "riasecLabel": "何倫 RCI"
+    },
+    "interviewBoundaryTitle": "到面談要一張設計變更與工單責任圖",
+    "interviewBoundaryQuestions": [
+      "誰決定設計版次，哪個人核可新版或保留舊版？",
+      "工單缺附件時由誰查，怎麼分現場授權、結案與交班？"
+    ],
+    "riasecBoundaryNote": "何倫碼探索工作活動。兩職所需證照、訓練及現場資格由工作範圍和當案要求判定。"
+  },
+  "topology": {
+    "title": "設計基準進工單前，要查版本和附件",
+    "summary": "設計報告、運維計畫及實際紀錄要能對到同一台機組。看清哪些仍待附件、核定或下一次查證。",
+    "ariaLabel": "風力發電工程師與風力發電機組維護技術員交接圖",
+    "leftZoneTitle": "風力發電工程師",
+    "leftSteps": [
+      {
+        "title": "核基準",
+        "detail": "對機組及設計報告、竣工圖說和生效版次。"
+      },
+      {
+        "title": "定位變更",
+        "detail": "寫出差異、影響及疑問，必要時回原廠或專案權責。"
+      },
+      {
+        "title": "交審查",
+        "detail": "記文件責任、申請會審及版本分發時間。"
+      }
+    ],
+    "centerZoneTitle": "風場資料和工單狀態",
+    "upperBridge": {
+      "title": "設計文件交運維",
+      "line1": "竣工圖、基準及變更版次",
+      "line2": "工程權責人核生效"
+    },
+    "lowerBridge": {
+      "title": "運維證據回工程",
+      "line1": "工單、附件、記錄時間與缺口",
+      "line2": "運維主管核結案"
+    },
+    "rightZoneTitle": "風力發電機組維護技術員",
+    "rightSteps": [
+      {
+        "title": "核工單",
+        "detail": "對機組代碼、版本、作業紀錄和附件存在與否。"
+      },
+      {
+        "title": "留未完狀態",
+        "detail": "按紀錄事實交班，附需補的文件以及訊息窗口。"
+      },
+      {
+        "title": "交主管覆核",
+        "detail": "僅在授權範圍回報，結案和現場狀態依負責人確認。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "工程基準和維護事實的八個差異",
+    "summary": "以臺灣風場生命週期看設計工作、運轉維護及授權各自如何交接，不把一個案場的時段套其他工作。",
+    "roleAColumn": "風力發電工程師",
+    "roleBColumn": "風力發電機組維護技術員",
+    "expandButtonLabel": "展開3列對照",
+    "collapseButtonLabel": "收合進階對照",
+    "rows": [
+      {
+        "id": "m-1",
+        "dimension": "主要工作",
+        "roleA": "交設備設計、系統資料、工程變更、承包商或原廠的核對文件。設計、驗證、竣工與發包的版本需要能追溯。",
+        "roleB": "交工單、機組對應、附件、完成或待查狀態，以及輪班交接。看到監測摘錄時可記發現，需保留來源和時間給工程及主管。",
+        "defaultVisible": true
+      },
+      {
+        "id": "m-2",
+        "dimension": "一線工具",
+        "roleA": "用竣工圖說、版本系統、設計報告、工程計算及唯讀監測摘要查設計依據。受託範圍和核對權限各看案約。",
+        "roleB": "用資產管理或維護系統、工單、備品欄、交接日誌、既有監測摘要。哪些附件可查看或分享，要查風場權責。",
+        "defaultVisible": true
+      },
+      {
+        "id": "m-3",
+        "dimension": "責任與權限",
+        "roleA": "可研究風況與工程條件、核受委託部分和提變更。需要技師資格或第三方驗證的任務仍按制度，人員不可自行把設計改成正式生效。",
+        "roleB": "按雇主、案場與工作授權，紀錄現場的文件狀態和待查，補資料或請監督人核。正式關單或恢復需有相應權責。",
+        "defaultVisible": true
+      },
+      {
+        "id": "m-4",
+        "dimension": "可能的工作環境",
+        "roleA": "開發商、顧問、原廠與驗證分工各不同。設計端也可能要看會審、岸上支援與變更回覆，到點是否出海視職務。",
+        "roleB": "岸上與離岸的工作條件不同。要問風場、訓練、輪班、等候與急件，身體負荷和往返安排不能只看名目薪資。",
+        "defaultVisible": true
+      },
+      {
+        "id": "m-5",
+        "dimension": "真實勸退點",
+        "roleA": "不同承包商的資料格式與版本可能不一。設計到運維交接需保留多方來源，隨案等決策，不能只靠一份漂亮圖寫下結論。",
+        "roleB": "文件工作與班後交接都要做。等候海象、支援安排以及被退回的紀錄會拉長工時，想求固定作息要先查聘用。",
+        "defaultVisible": true
+      },
+      {
+        "id": "m-6",
+        "dimension": "學歷及基本訓練",
+        "roleA": "電機、機械、土木、材料、能源等工程可作準備。是否要求學士或碩士，依設計、專案及場址。簽證涉科別時另看法律。",
+        "roleB": "電機與機械職訓、專科或相關實務可作準備。離岸案場另有安全及依任務的技術能力要求，課程證明與正式工作授權不同。",
+        "defaultVisible": false
+      },
+      {
+        "id": "m-7",
+        "dimension": "如何轉職",
+        "roleA": "從機組維護轉工程，可帶真實問題與交接觀察，補工程類訓練、圖說讀法、變更規格與回驗設計。",
+        "roleB": "從工程轉維護，能帶設計理解，需補合格訓練、實際職務試作與工單品質。個人只能接自己受訓並獲授權的責任。",
+        "defaultVisible": false
+      },
+      {
+        "id": "m-8",
+        "dimension": "資深的角色",
+        "roleA": "從個別機組走向多系統協作、驗證及風場交接。作品要說明工程權責、相依文件及有何不足。",
+        "roleB": "從單張工單走向維護協調、紀錄品質或班組管理。要能清楚交承包商、風場主管與工程接手的紀錄。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "工單引二版，核准的工程文件是三版",
+    "summary": "合成風場同一機組的設計基準已更新，維護交班仍見引舊版的工單，完成欄也未附查驗紀錄。",
+    "triggerLabel": "情境起點：",
+    "triggerBody": "星期二 14 時讀交接四版。機組代碼 W07，設計基準三版已核。工單 M21 引二版，狀態「待覆核」，附件欄空白。",
+    "triggerCaveat": "純桌面核對，不提供設備操作、風機維修或復運決定。",
+    "rows": [
+      {
+        "stage": "比版本",
+        "verifiedFacts": "W07 基準三版核可，M21 仍引用二版。",
+        "openGaps": "工單引用是否適用及原廠回覆待查。",
+        "actionAndApproval": "工程端核適用版次和更正，留版本核可紀錄。",
+        "tone": "roleA",
+        "roleLabel": "風力發電工程師"
+      },
+      {
+        "stage": "查工單",
+        "verifiedFacts": "M21 待覆核、附件空。",
+        "openGaps": "尚無查驗紀錄可供結案。",
+        "actionAndApproval": "技術員回附件清冊與來源，交運維主管。",
+        "tone": "roleB",
+        "roleLabel": "風力發電機組維護技術員"
+      },
+      {
+        "stage": "留待查狀態",
+        "verifiedFacts": "工單未結，復運狀態不能由紙面判定。",
+        "openGaps": "沒有附件及有權核決。",
+        "actionAndApproval": "十五時各自查文件，主管決定工單結案的後續。",
+        "tone": "neutral",
+        "roleLabel": "風場資料和工單狀態"
+      }
+    ],
+    "recoveryAcceptanceTitle": "接手能看出未完成在哪裡",
+    "recoveryAcceptanceCriteria": "在同一機組和工單下保留四版、設計文件與引用差別、附件及未核責任。另一班能找到各文件管理者。",
+    "defenseLayerNote": "紙面資訊只能說文件不齊。是否可以進場或復運，以及現場條件，依當案合格人員和授權流程決定。"
+  },
+  "payAndCerts": {
+    "title": "風力工程及機組維護的入行與給付",
+    "summary": "電力供應業子欄仍涵蓋不同公司和電力類型，風場工作有岸上、離岸或承包責任各自明列。",
+    "salaryHeading": "臺灣受僱薪資雙表",
+    "salaryBody": "「電機、電子工程師」詳細表 3 為 75,649 元、140.6 萬元，表 6 的電力供應業子欄為 64,172 元、111.6 萬元。「電機、電子技術員」詳細表 3 為 46,379 元、81.6 萬元，表 6 的電力供應業子欄為 62,084 元、108.4 萬元。前者為 114 年 7 月全時受僱平均經常性薪資（新臺幣元），後者為 113 年全年均在職全時者平均薪資所得（新臺幣萬元，不含加班費）。電力供應業包含多種發電與供應機構。兩列都混合電機、電子職類，未分風力發電、離岸或當班身分，不能視作風場兩個職稱的薪資。\n\n工程師核底薪、專案津貼、差旅及待命，問是設計顧問、原廠技術或風場專責。技術員看本薪、輪班、出海、天候等待與交通、受訓是否計薪，實際簽於聘書。\n\n同城比較時再對齊岸上或離岸、承包／直聘、工作週期、加班與休假。工程另比變更及驗收的時數，維護另比輪值、待命、訓練更新與食宿。某場域排法不能當全產業規則。",
+    "certs": [
+      {
+        "name": "風電工程職與技師資格",
+        "officialScope": "一般風電工程工作依雇主所需工程專長聘用，可能分電機、機械、土木等。依法需技師執業時，按實際科別、服務年資二年以上及執業執照規定核對。",
+        "workplaceBoundary": "風電工程師職名不等於委託簽署、驗證或正式放行權。是否需風場安全訓練隨進場與責任。",
+        "verificationTips": "雇主要求的是設計、支援或法定技師簽證？查當案資格、書面責任和工作現場。"
+      },
+      {
+        "name": "風場維護訓練與案場授權",
+        "officialScope": "標檢局指引列離岸基礎安全訓練與依工作增加專業資格。全球風能組織基礎安全或基礎技術訓練可作個案參照。",
+        "workplaceBoundary": "這份技術指引是參考。契約要求、法定職安、機組原廠訓練與現場授權應分開核，沒有用一張證書涵蓋全職務。",
+        "verificationTips": "查公告接受哪些課程、證明效期、訓練成本與輪班，問進場前由誰確認。"
+      }
+    ],
+    "interviewChecklistTitle": "核對聘用前的條件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "1",
+        "question": "會審時數如何列？"
+      },
+      {
+        "label": "2",
+        "question": "雇主哪份資料有實際排班？"
+      },
+      {
+        "label": "3",
+        "question": "是否帶職培訓與待遇？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "拿一頁設計檔和交班表查工作方式",
+    "summary": "只用公開指引與自己編的機組、工單，不使用風場位置、控制或維護操作。",
+    "skillsHeading": "可練習的技能",
+    "skillsOptions": [
+      {
+        "id": "check-1",
+        "track": "roleA",
+        "label": "交版本差異",
+        "summary": "引用三版與二版、列核可人和時間。",
+        "interviewQuestions": [
+          "誰會參與設計核可？"
+        ]
+      },
+      {
+        "id": "check-2",
+        "track": "roleA",
+        "label": "查原廠與承包商",
+        "summary": "列哪份文件從哪取得。",
+        "interviewQuestions": [
+          "原件是否能回讀？"
+        ]
+      },
+      {
+        "id": "check-3",
+        "track": "roleB",
+        "label": "核工單附件",
+        "summary": "班後列機組、工單、狀態與缺件。",
+        "interviewQuestions": [
+          "附件何人核定？"
+        ]
+      },
+      {
+        "id": "check-4",
+        "track": "roleB",
+        "label": "寫交班記錄",
+        "summary": "不同欄位能回到各自負責人。",
+        "interviewQuestions": [
+          "哪些事件要升級送主管？"
+        ]
+      }
+    ],
+    "conditionsHeading": "需接受的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "check-5",
+        "track": "roleA",
+        "label": "能承擔跨方複查",
+        "summary": "工程變更多輪往返。",
+        "interviewQuestions": [
+          "會審時數如何列？"
+        ]
+      },
+      {
+        "id": "check-6",
+        "track": "roleB",
+        "label": "能承擔輪值",
+        "summary": "出海、等待、岸上及休息條件不同。",
+        "interviewQuestions": [
+          "雇主哪份資料有實際排班？"
+        ]
+      },
+      {
+        "id": "check-7",
+        "track": "common",
+        "label": "問訓練開支",
+        "summary": "安全、原廠、專業與雇主管理分欄。",
+        "interviewQuestions": [
+          "是否帶職培訓與待遇？"
+        ]
+      },
+      {
+        "id": "check-8",
+        "track": "common",
+        "label": "把去識別作品帶出",
+        "summary": "不公開現場實際位置與故障細節。",
+        "interviewQuestions": [
+          "作品可展示到哪？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "誰決定設計版次，哪個人核可新版或保留舊版？",
+      "工單缺附件時由誰查，怎麼分現場授權、結案與交班？"
+    ],
+    "crossTrackNote": "若兼任工程及維護協調，把誰負責版本、誰關單及何時能核現場分清。",
+    "offlinePrintHint": "可把版本、資料缺口與授權問題整理為面談紙本。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：工單還留舊版基準",
+    "summary": "任選一軌，從標檢局公開指引看文件種類。離線演練只讀合成紀錄，不安排進場、操作、關單或復運。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公開文件：",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "標準檢驗局｜離岸風力發電運轉及維護技術指引",
+        "href": "https://www.bsmi.gov.tw/wSite/public/Attachment/f1676518133394.pdf#page=24",
+        "note": "112 年 2 月版，PDF 24／印刷 13 頁 2.1 及 2.2，設計報告、維護計畫與組織紀錄。指引為行政指導。"
+      }
+    ],
+    "factSummaryHeading": "題面與離線資料：",
+    "factSummary": "標檢局離岸風力技術指引的風場基本資訊包含竣工資料、設計文件與運維計畫，另列管理角色。以下無真實機組。\n\n星期二 14 時讀四版，機組 W07，工程底稿第三版已核可生效。工單 M21 引第二版，狀態待覆核、查驗附件空。尚未核工單結案，復運狀態不可由資料判定。十五時再查。工程權責人核適用版本，維護技術員查附件，運維主管核結案。",
+    "taskA": {
+      "title": "A 軌｜基準差異卡",
+      "instruction": "寫時、版、機組、工單、兩種基準及缺件，說十五時找誰、可做的文件判定、不能斷言的狀態。"
+    },
+    "taskB": {
+      "title": "B 軌｜附件交班卡",
+      "instruction": "寫時、版、機組、工單、兩種基準及缺件，說十五時查什麼、交誰，以及結案與復運狀態。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，共用兩項加上所選軌兩項都完成才算通過。",
+    "rubricItems": [
+      "共用：星期二 14 時，四版、W07／M21，工程三版已核，工單引二版。工單待覆核。",
+      "共用：附件空、結案未核、復運不能從表推定，十五時再查。",
+      "A軌：列二、三版差異，工程權責人核適用版。",
+      "A軌：只給文件判定及更正建議，未定案不能說可結。",
+      "B軌：維護端查附件清冊、留時間及來源，缺件維持待覆核。",
+      "B軌：交運維主管核結案，不另判復運。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "星期二 14 時四版，W07 的 M21 引二版、工程三版已核生效。工單待覆核且無查驗附件。十五時交工程權責人核適用，擬標記引用待更正。結案未核，不能由表判復運，只交版本和缺件說明。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "星期二 14 時四版，W07 的 M21 仍引二版、工程三版已核。工單待覆核，附件空。十五時維護查附件清冊，記來源與時間，未補仍待覆核，再交運維主管核結案。目前未結案，也不能判復運。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 天作品",
+    "title": "四週做設計文件核對或維護交班作品",
+    "summary": "以標檢局公開指引和合成資產建四份成果，讓同學依證明和角色核對。",
+    "tracks": [
+      {
+        "id": "portfolio-1",
+        "title": "風力發電工程師",
+        "tone": "roleA",
+        "badge": "A 軌",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "依指引畫機組至場址文件的索引圖，標設計、竣工、運維各自位置。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "交變更前後差異清單，把未詢原廠、待確認和已核版次分列。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "交責任與訓練要求對照，分職安、雇主、工程權責及進場，不把課程當執業權。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交一張風場技術交接備忘，說明何時需驗證或簽證，以及依據可追至哪。"
+          }
+        ]
+      },
+      {
+        "id": "portfolio-2",
+        "title": "風力發電機組維護技術員",
+        "tone": "roleB",
+        "badge": "B 軌",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "照公開欄整理三張合成工單，分類來源、資產及現有狀態，由同學核其中兩項。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "做一份附件缺漏和權限矩陣，把原件、批次、技術附件與發出位置分開。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "寫班後異常彙總及可驗收的交班報告，列遇缺件如何回問文件而非處置設備。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交岸上文件室的模擬輪值清冊、備品資料及責任交接一覽，讓另一人定位待核。"
+          }
+        ]
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "風力工程師和技術員需要一樣的證照嗎？",
+      "answer": "依進場和實際工作。工程職的相關學科、需簽證的科別與技師資格分開。離岸風場會核安全及依任務的資格，原廠或雇主再查訓練與授權，兩職無同一張通用證照。"
+    },
+    {
+      "id": "faq-2",
+      "question": "風力工程與維護兩份聘書，怎麼比較全年待遇？",
+      "answer": "請雇主先在聘書列清楚固定保障與變動給付的條件。工程核專案、差旅及異常支援。技術員核出海、夜班、交通、待命和受訓或等待的報酬。薪資原列無法分場址，先要書面制度。\n\n工程可帶系統、變更、驗證和承包商審查。維護可帶紀錄品質、班組協調及技能認定。向雇主查授權規模、班別與實際職級。\n\n工程只能接陌生圖檔，沒機會對版本及工作需求。維護只交班次工時、看不到工單附件與核定。用公開指引與合成例問可以接觸哪些文件。\n\n先同城市職等並比較岸上／離岸及直聘／承包，列固定年額、輪值、備班、差旅與課程。加每月往返及等待工時，再看保險、食宿及續約。"
+    },
+    {
+      "id": "faq-3",
+      "question": "工程底稿已核了，工單會一起更新嗎？",
+      "answer": "依文件分別查版本、核定時間及附件。若只看到工程底稿生效，工單仍須由原權責人確認適用版本和更正紀錄。"
+    },
+    {
+      "id": "faq-4",
+      "question": "想讓用人主管看懂文件處理能力，要附什麼？",
+      "answer": "附合成的底稿與工單版次對照、附件清冊及待核狀態。可用公開指引建立欄位，保留誰核可與下次追件時點。"
+    },
+    {
+      "id": "faq-5",
+      "question": "工單寫了待覆核，面談可以問哪句？",
+      "answer": "可問一件已關閉的案例如何從附件追到核定人與時間。作品集只用已公開或自造資料，避免放入雇主未公開的工單。"
+    },
+    {
+      "id": "faq-6",
+      "question": "2026 年 AI 或資產管理工具能判維護結果嗎？",
+      "answer": "工具可整理唯讀紀錄、篩出版本不一致或遺漏附件。工程師要查設計與適用，技術員要查文件來源，主管與現場人員按權責核狀態。工具不作操作或復運判定。"
+    }
+  ],
+  "tools": {
+    "title": "選一個工具接下一步",
+    "summary": "只用公開指引與自己編的機組、工單，不使用風場位置、控制或維護操作。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "興趣｜60 題",
+        "meta": "興趣｜60 題",
+        "tone": "neutral",
+        "title": "何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "ctaLabel": "查工作興趣",
+        "purposeHint": "想比較工程和有形設備工作",
+        "description": "先測偏好設計、排查文件還是現場協作。"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式｜94 題",
+        "meta": "工作方式｜94 題",
+        "tone": "accent",
+        "title": "職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "ctaLabel": "對照工作方式",
+        "purposeHint": "想看工作方式",
+        "description": "對照輪值、差旅、長期案約和會審。"
+      },
+      {
+        "id": "compare",
+        "badge": "任選兩職業",
+        "meta": "任選兩職業",
+        "tone": "roleA",
+        "title": "職業對照工具",
+        "href": "/zh-TW/career/compare",
+        "ctaLabel": "改選兩職業",
+        "purposeHint": "想找近鄰工程職",
+        "description": "可再選電機、機械或其他能源類職務。"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談及作品",
+        "meta": "面談及作品",
+        "tone": "roleB",
+        "title": "職涯探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet",
+        "ctaLabel": "記下探索結果",
+        "purposeHint": "想留一份風場文件題",
+        "description": "記下訓練、版本、可查證據及工作條件。"
+      }
+    ],
+    "profileLinksLabel": "兩個職業的完整介紹",
+    "profileLinks": [
+      {
+        "label": "風力發電工程師",
+        "href": "/zh-TW/career/jobs/wind-energy-engineers"
+      },
+      {
+        "label": "風力發電機組維護技術員",
+        "href": "/zh-TW/career/jobs/wind-turbine-service-technicians"
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "臺灣受僱調查原表",
+      "links": [
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式全文",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30",
+          "note": "詳細表 3 印刷頁 6–11，PDF 第 30–35 頁。調查概況另列母體與期間。"
+        },
+        {
+          "label": "勞動部｜表 6 電力供應業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435006.ods",
+          "note": "電機、電子工程師：表 3 ODS 28 列／PDF 30 頁，143,816 人。表 6 ODS 17 列／PDF 85 頁，4,396 人。"
+        },
+        {
+          "label": "勞動部｜表 6 電力供應業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435006.ods",
+          "note": "電機、電子技術員：表 3 ODS 101 列／PDF 31 頁，126,013 人。表 6 ODS 32 列／PDF 85 頁，1,177 人。"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "職務及制度原件",
+      "links": [
+        {
+          "label": "標準檢驗局｜離岸風力發電運轉及維護技術指引",
+          "href": "https://www.bsmi.gov.tw/wSite/public/Attachment/f1676518133394.pdf#page=24",
+          "note": "112 年 2 月版，PDF 24／印刷 13 頁 2.1 及 2.2，設計報告、維護計畫與組織紀錄。指引為行政指導。"
+        },
+        {
+          "label": "經濟部｜台電離岸運維交接資料",
+          "href": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=115655",
+          "note": "台電個案的承攬、技術移轉及後續人才安排。"
+        },
+        {
+          "label": "經濟部｜115 年離岸風電人才培訓",
+          "href": "https://www.moea.gov.tw/MNS/populace/news/NewsActive.aspx?kind=4&menu_id=43&news_id=123590",
+          "note": "非破壞檢測進階班為特定培訓例。不得替代職務審核、法規或作業授權。"
+        },
+        {
+          "label": "全國法規資料庫｜技師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022",
+          "note": "第 5、8、13、16 條查證書、二年以上服務年資、執照、範圍及簽證責任。"
+        },
+        {
+          "label": "考選部｜技師考試規則及附表",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=R0040049",
+          "note": "第 2、5 條及附表一，須以當期版本的交通工程、水利工程、環境工程或相應科別查資格。"
+        }
+      ]
+    }
+  ]
+}

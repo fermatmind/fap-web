@@ -1,0 +1,572 @@
+{
+  "pairId": "executive-secretaries-and-executive-administrative-assistants-vs-facilities-managers",
+  "locale": "en",
+  "title": "Executive Assistants vs. Facilities Managers: Move the Meeting or Make the Room Ready?",
+  "description": "Compare executive support and building operations, with real U.S. wage benchmarks and a paper exercise in calendars and work order ownership.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A leadership meeting and a proposed maintenance window land at the same time. The alternate room is available for only 25 of the 30 minutes the executive needs. The building work still awaits vendor acceptance. Pick executive support if you'd rather protect leaders' decision time and keep invitations, briefings and follow-up coherent. Pick facilities management if you'd rather own building readiness, contractor coordination and the evidence that a work order can be closed. The wage comparison uses the executive-level secretaries and executive administrative assistants occupation. General office administration is a separate benchmark. Smaller workplaces can combine some duties, so check whether you're asked to assist with repair booking or own the service decision.",
+    "roleA": {
+      "badgeTitle": "Executive Assistants",
+      "riasecLabel": "Holland CES",
+      "aliases": "Search for executive assistant, executive administrative assistant and executive secretary. Check who owns the calendar and confidential materials.",
+      "keywords": "Calendar hold, decision brief, meeting packet, action log"
+    },
+    "roleB": {
+      "badgeTitle": "Facilities Managers",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Search for facilities manager, facility manager and facilities operations manager. Verify site and vendor authority.",
+      "keywords": "CMMS, preventive maintenance, work order, vendor scope"
+    },
+    "interviewBoundaryTitle": "Check which decision your work supports",
+    "interviewBoundaryQuestions": [
+      "Can I prepare the decision brief and follow the action log through completion, and what can I change under delegated calendar authority?",
+      "Who can approve a vendor scope or reopen a room, and what part of that decision will I be accountable for?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe patterns of interest. They cannot show experience handling confidential decisions, building operations or work that requires a regulated trade."
+  },
+  "topology": {
+    "title": "The meeting plan and the building status follow separate approvals",
+    "summary": "An executive assistant can provide usable scheduling options while the facilities team works on confirming access or availability. The executive office needs reliable promises about when the room is usable. The facilities team needs to know the occupant's deadline and who can accept a different time.",
+    "ariaLabel": "Three steps each for changing a meeting plan and documenting room readiness",
+    "leftZoneTitle": "Executive coordination",
+    "leftSteps": [
+      {
+        "title": "Protect the decision window",
+        "detail": "Identify the required participants and timing."
+      },
+      {
+        "title": "Prepare alternate options",
+        "detail": "Show the trade-off between rescheduling and changing location."
+      },
+      {
+        "title": "Send the authorized plan",
+        "detail": "Update the invitation, packet and action log together."
+      }
+    ],
+    "centerZoneTitle": "Shared room and date",
+    "upperBridge": {
+      "title": "The executive office sends",
+      "line1": "Required window and participants",
+      "line2": "Deadline for a decision"
+    },
+    "lowerBridge": {
+      "title": "Facilities sends back",
+      "line1": "Readiness status and conditions",
+      "line2": "Named owner and next update"
+    },
+    "rightZoneTitle": "Facilities work coordination",
+    "rightSteps": [
+      {
+        "title": "Identify the work order",
+        "detail": "Find the asset, work window and vendor scope."
+      },
+      {
+        "title": "Review prerequisites",
+        "detail": "Separate confirmed coverage from an outstanding approval."
+      },
+      {
+        "title": "Record the availability decision",
+        "detail": "Share the approved status and actual restriction."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare what belongs on your desk and what follows you home",
+    "summary": "Both jobs coordinate people. They differ in whose decision they support and what the record must establish. Open the final rows for employers, entry and change exposure.",
+    "roleAColumn": "Executive assistant",
+    "roleBColumn": "Facilities manager",
+    "expandButtonLabel": "Show employers, entry and change exposure",
+    "collapseButtonLabel": "Hide employers, entry and change exposure",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core deliverable",
+        "defaultVisible": true,
+        "roleA": "A viable calendar, a decision-ready briefing and a usable record of follow-up. The job can be measured by whether participants receive the right packet at the right time and whether a decision can be carried forward when the calendar changes.",
+        "roleB": "An operating site with documented maintenance priorities, vendor commitments and closure evidence. A building decision has consequences for occupants and the budget. The manager may need to document why a change is still pending or what information justified reopening."
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "defaultVisible": true,
+        "roleA": "A delegated calendar, briefing documents, contact lists, an action log and a system for travel or expense records. Read which tools the employer allows for confidential material and how a change is reflected across the meeting invite and decision packet.",
+        "roleB": "A computerized maintenance management system (CMMS), preventive maintenance schedule, asset register, work order and vendor scope. The CMMS shows a record's status. Confirm what evidence and who must approve it before that status can stand for actual availability."
+      },
+      {
+        "id": "authority",
+        "dimension": "Responsibility and approval",
+        "defaultVisible": true,
+        "roleA": "The executive or delegate owns the business decision and any policy limits. An assistant can prepare options or act within granted calendar authority. Find who can approve spending, release confidential information and confirm a change that affects other teams.",
+        "roleB": "The building owner and management contract determine which decisions the manager makes. The facilities manager can coordinate vendor access and verify the contract record. A qualified trade or licensed contractor remains responsible for the regulated work within its assignment."
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and reasons to walk away",
+        "defaultVisible": true,
+        "roleA": "Work can be concentrated at a desk, with bursts of interruption when leadership travels or priorities conflict. One friction point is being available for urgent changes while guarding uninterrupted time to read, prepare and follow up. Get concrete examples of off-hours expectations.",
+        "roleB": "An office and regular site rounds can share the same day. Contractor windows, building outages or occupant complaints can add evening calls or on-site time. Ask who responds when more than one location needs attention and whether the role includes backup and delegated purchasing."
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers",
+        "defaultVisible": false,
+        "roleA": "Compare an executive office at a company, public institution or nonprofit with an assistant role supporting several partners or leaders. Staffing, confidentiality and the decision calendar shape the work more than owning a calendar in a familiar application.",
+        "roleB": "Compare a building owner, a campus or hospital and an outsourced facilities service. An owner-side assignment may follow asset planning and annual budgets. A service provider may follow multiple client agreements and performance reviews. Determine how those cycles reach the job."
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry",
+        "defaultVisible": false,
+        "roleA": "Administrative experience can grow into executive-level responsibility if you can show scheduling judgment, writing, confidentiality and the ability to document follow-up. A carefully redacted or invented example can clarify which decisions and records you can handle.",
+        "roleB": "BLS describes a bachelor's degree and related experience as typical preparation, with some entry routes through substantial experience. Show the scope of a work order program, the part of the budget you helped own or an example of reconciling competing occupant needs."
+      },
+      {
+        "id": "change",
+        "dimension": "Change exposure",
+        "defaultVisible": false,
+        "roleA": "A leader's cancellation can force many inconsequential moves or one consequential decision about who needs to attend. A strong role gives you the judgment and context to distinguish those. Find out whether the employer trusts the assistant to propose changes.",
+        "roleB": "A change in a vendor window can affect room availability, downstream work and occupant operations. The manager needs an alternate plan without promising availability prematurely. Review how the team handles an overlapping deadline when the preferred vendor or room is unavailable."
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two teams hear that the room is unavailable",
+    "summary": "Imagine an office with a buyer meeting and a maintenance window on the same morning. The assistant has the schedule and the facilities manager has the work order. Neither record provides the complete decision.",
+    "triggerLabel": "Schedule trigger: ",
+    "triggerBody": "The alternate room is under a calendar hold, and a proposed work order still lacks its vendor acceptance. The executive office needs a definite answer before distributing a new invitation.",
+    "triggerCaveat": "The room, records and named roles are simulated. The example concerns calendar and work order paperwork only.",
+    "rows": [
+      {
+        "stage": "Prepare a meeting choice",
+        "roleLabel": "Executive assistant",
+        "tone": "roleA",
+        "verifiedFacts": "The calendar shows participants' minimum time and the end of the alternate hold.",
+        "openGaps": "The record does not yet show a usable agreed window that includes everyone needed for the decision.",
+        "actionAndApproval": "Prepare a choice for the executive delegate. Send the updated invitation only after the delegate approves the alternative."
+      },
+      {
+        "stage": "Prepare the work window",
+        "roleLabel": "Facilities manager",
+        "tone": "roleB",
+        "verifiedFacts": "The work order lists the site contact and planned work window.",
+        "openGaps": "Vendor acknowledgment of the proposed window remains absent.",
+        "actionAndApproval": "Give the building owner a readiness status with the evidence gap. The authorized dispatcher records the new window after approval."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What both teams can tell occupants",
+    "recoveryAcceptanceCriteria": "The meeting invitation and packet name an approved time and room. Any work order still awaiting one of its required confirmations stays pending. Availability communicates what the building owner has actually approved, and the meeting notice does not overpromise access.",
+    "defenseLayerNote": "A meeting and a building can share an urgency without sharing an approval. Decision support and building stewardship are different jobs even when one person helps with both."
+  },
+  "payAndCerts": {
+    "title": "Read the wage rows and verify the actual work assignment",
+    "summary": "A facilities job may carry budget or vendor authority and an executive support job may carry unusually broad delegated responsibility. Compare the assigned scope alongside the wage benchmarks.",
+    "salaryHeading": "May 2025 annual employee wage benchmarks",
+    "salaryBody": "The national facilities median falls just below the executive assistant 90th percentile. BLS May 2025 OEWS annual wages in USD at the 10th, 25th, 50th, 75th and 90th percentiles are $50,560 / $61,390 / $76,590 / $94,390 / $109,850 for Executive Secretaries and Executive Administrative Assistants (43-6011) and $64,480 / $82,020 / $106,660 / $138,870 / $176,120 for Facilities Managers (11-3013). California medians were $89,000 and $118,620, respectively. New York medians were $80,640 and $131,350. Both are exact occupation rows in the same wage period and unit. A difference describes the surveyed employee distributions. It cannot price two equivalent offers or hybrid jobs. OEWS measures straight-time gross employee wages, excluding overtime premium, benefits and the self-employed. These figures cannot identify today's local job, a contractor or a trainee's rate.\n\nExecutive support can be salaried or hourly. Separate base pay from bonuses and any pay for overtime or calendar coverage. Facilities management can include a base, incentive terms, an on-call arrangement or paid extra coverage, depending on the written offer. If you are comparing a vendor invoice or your own consulting fee, deduct business costs and account for work between contracts. Expenses reimbursed by an employer belong on a separate line from compensation. An assistant and a facilities manager may be waiting for messages at similar hours, with different employers' rules about how that time is paid.\n\nCompare local jobs at a similar responsibility level with annual guaranteed money and realistic hours on the same line. Compare leave, retirement, insurance, commuting and standby obligations. For a facilities path that requires coursework or several years as a coordinator, budget the next five years using wages actually available during those years, tuition after grants and the earliest time the job ladder could change. For executive support, map the route to a more senior position and find which learning time is paid on the job.",
+    "certs": [
+      {
+        "name": "Executive support and delegated authority",
+        "officialScope": "Experience with executive work, writing and coordination can support an application. An employer may assess software skills and discretion. Workplace delegation sets authority to send a notice, incur an expense or release a record.",
+        "workplaceBoundary": "The person who prepares the packet may be authorized to make specific scheduling changes. The executive or delegate retains decisions outside that authorization.",
+        "verificationTips": "Ask for the current team's approval and spending boundaries in an interview or onboarding conversation."
+      },
+      {
+        "name": "IFMA Certified Facility Manager",
+        "officialScope": "IFMA's 2026 candidate handbook allows an FM bachelor's or master's degree with three years of qualifying FM experience, or five years of qualifying FM experience with another education level. The credential involves an exam and ethics requirements.",
+        "workplaceBoundary": "CFM is an industry certification for facilities management. An employer may value it. A regulated electrical assignment has its own contractor or individual trade authority.",
+        "verificationTips": "Compare the experience requirement with the job posting and the responsibility an employer will delegate."
+      },
+      {
+        "name": "Licensed electrical trade on a facilities work order",
+        "officialScope": "California CSLB defines its C-10 Electrical Contractor classification for electrical installation work. Texas TDLR requires non-exempt electrical work through a licensed electrical contractor, and an electrical contractor license requires a licensed Master Electrician of record.",
+        "workplaceBoundary": "A facilities manager coordinates the contractor and can verify credentials. The regulated installation stays assigned to an authorized party. Calendar delegation covers a separate decision.",
+        "verificationTips": "For the specific site and scope, verify the contractor's current license and confirm who accepts the closeout for the building owner."
+      }
+    ],
+    "interviewChecklistTitle": "Ask for the decisions you can actually make",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Executive level",
+        "question": "What decisions can the assistant make independently, and what work is available beyond forwarding invitations?"
+      },
+      {
+        "label": "Building level",
+        "question": "How does the employer recognize a budget or vendor portfolio in grade and compensation?"
+      },
+      {
+        "label": "Coverage",
+        "question": "What changes in pay or staffing if someone covers a night outage or an urgent executive request?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes to separate a meeting window from a work window",
+    "summary": "Choose a track and write from the simulated Maple Room calendar or work order. All scoring facts are here. The references explain the fields in real appointment and work request records.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "publicLinks": [
+      {
+        "label": "Outlook scheduling and room availability",
+        "href": "https://support.microsoft.com/en-us/outlook/use-the-scheduling-assistant-and-room-finder-for-meetings-in-outlook",
+        "note": "Public help shows the meeting-time and room availability fields. No sign-in or calendar required."
+      },
+      {
+        "label": "UT Dallas Facilities Work Request",
+        "href": "https://facilities.utdallas.edu/request-services/make-a-work-request/",
+        "note": "Public Work Request form guidance lists location, timing, contact and signature authority. Read the documentation only."
+      }
+    ],
+    "factSummaryHeading": "Paper inputs: ",
+    "factSummary": "Calendar brief CB-16 version 5 for Maple Room says the alternate room is available from 09:35 to 10:00 local time. The executive delegate requires 30 uninterrupted minutes with the required participants. The delegate can approve a different window. The assistant sends the invitation after the approval.\n\nWork order WO-45 version 2 for Maple Room has three readiness entries: occupant notice, access contact and vendor lead acceptance. The first two are recorded. Vendor lead acceptance is blank. The building owner approves the revised window when all three are recorded, and the authorized dispatcher then updates the work order. Count entries separately from time.",
+    "taskA": {
+      "title": "Write the meeting decision brief",
+      "instruction": "Calculate available minutes and the difference from the requirement. State what the assistant can send now and identify the approver for a different window."
+    },
+    "taskB": {
+      "title": "Write the work order readiness note",
+      "instruction": "Calculate confirmed entries out of required entries and identify what's missing. Name the approver and who is authorized to record the revised window."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite Maple Room and the correct record version.",
+      "Common: Keep evidence separate from permission and name the approver and executor.",
+      "Track A: Give the correct available minutes and shortfall.",
+      "Track A: Produce a decision brief with its correct invitation status.",
+      "Track B: Count readiness entries and identify the missing item.",
+      "Track B: Produce a work order note with its correct status."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Meeting decision brief for Maple Room, CB-16 version 5. The alternate is available for 25 minutes from 09:35 to 10:00 local time. That's five minutes below the minimum of 30 uninterrupted minutes. Send this decision brief to the executive delegate now and request a different window. Keep the invitation unsent. The executive delegate can approve a different window that meets the requirement. The assistant sends an invitation only after that approval.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Work order readiness note for Maple Room, WO-45 version 2. Two of three prerequisites are recorded, about 66.7 percent. No vendor-lead acceptance is recorded, so the work window remains pending. A notice and an access contact cannot count as the third entry. The building owner approves the revised window when all three entries are recorded. The authorized dispatcher then updates the work order with the approved window."
+  },
+  "checklist": {
+    "title": "Decide whether you want the work and whether you can cover the hours",
+    "summary": "Treat the skill you want to build and the conditions you need from an employer as independent checks. A work sample helps answer the first question, while an actual coverage pattern helps answer the second.",
+    "skillsHeading": "Skills you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "brief",
+        "track": "roleA",
+        "label": "Build a decision-ready briefing",
+        "summary": "Use invented information to show a decision deadline, alternatives and an explicit next owner.",
+        "interviewQuestions": [
+          "Who uses the briefing and how can I verify the decision was carried forward?"
+        ]
+      },
+      {
+        "id": "readiness",
+        "track": "roleB",
+        "label": "Explain work order status",
+        "summary": "Write a service record that keeps confirmed prerequisites and open approvals visible.",
+        "interviewQuestions": [
+          "What work order or vendor decision does a manager own in the first quarter?"
+        ]
+      },
+      {
+        "id": "coord",
+        "label": "Preserve responsibility",
+        "summary": "Show how you communicate a change within the authority you have been given.",
+        "interviewQuestions": [
+          "Who needs notice and who had approval in the last example of a changed plan?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "availability",
+        "track": "roleA",
+        "label": "Executive availability",
+        "summary": "Find the response expectation for leadership travel, urgent changes and simultaneous requests.",
+        "interviewQuestions": [
+          "When is an assistant expected to answer an unscheduled request after hours?"
+        ]
+      },
+      {
+        "id": "vendors",
+        "track": "roleB",
+        "label": "Site travel and outage coverage",
+        "summary": "Compare the number and location of sites and whether another manager shares evening coverage.",
+        "interviewQuestions": [
+          "Who covers an outage or vendor delay when I am off duty?"
+        ]
+      },
+      {
+        "id": "scope",
+        "label": "Scope and delegated spending",
+        "summary": "Review which dollars or decisions the employer actually allows this role to control.",
+        "interviewQuestions": [
+          "What is a recent example of a decision from this role that did not need escalation?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What work can this job actually approve and what still has to go to a separate owner?"
+    ],
+    "crossTrackNote": "Keep the type of responsibility you enjoy separate from your tolerance for coverage hours.",
+    "offlinePrintHint": "Save a work sample and two questions about the real schedule."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Try a month of executive support or facilities planning",
+    "summary": "Read O*NET's public role descriptions and the UT Dallas work request and Microsoft scheduling examples. Make every invitation, brief and work order a simulated document.",
+    "tracks": [
+      {
+        "id": "executive",
+        "title": "Executive support portfolio",
+        "badge": "Decision support",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a one-page executive decision calendar. Include two conflicting requests, a priority rule and the person assuming approval."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Prepare a meeting briefing with a decision, alternatives and a deadline. Have a peer identify the decision and participants without reading the underlying notes."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create an action log with owners, due dates and evidence of completion. Add a planned absence and show exactly which work needs backup."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a delegation guide for one simulated office. Distinguish invitation changes, spending and release of confidential material. Record which of three test requests needs escalation."
+          }
+        ]
+      },
+      {
+        "id": "buildings",
+        "title": "Facilities coordination portfolio",
+        "badge": "Building operations",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Draw an inventory overview for three simulated spaces. Identify the responsible owner and reporting contact for each occupancy decision."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use UT Dallas's public Make a Work Request guidance on time, location, contact and signature fields to draft a maintenance calendar with two simultaneous commitments. Identify the alternate window and who accepts it. Check whether a second reader can separate a room hold from a maintenance authorization."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a vendor intake checklist with scope, an assigned contact and a readiness approval line. Use two invented responses to show which evidence is still missing."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write an owner-facing status summary with open work orders, an occupancy message and evidence of completed review. Ask a peer to find the exact source for each stated availability."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Take one next step toward better evidence",
+    "summary": "Choose among exploring your interests, comparing work conditions, revising your shortlist and preparing a real interview.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Find work activities you would like to try before choosing a direction.",
+        "purposeHint": "Use when interests are still open.",
+        "ctaLabel": "Explore work interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on working conditions such as interruptions and continuous site responsibility.",
+        "purposeHint": "Use when the schedule or context may decide.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "roleB",
+        "title": "Career Comparison",
+        "description": "Put two other careers side by side if office or workplace operations is on your shortlist.",
+        "purposeHint": "Use when considering a different pair.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare",
+        "meta": "Interview notes",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "description": "Record what approval or coverage condition you want to verify in an interview.",
+        "purposeHint": "Use after selecting one decision to investigate.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Executive Secretaries and Administrative Assistants",
+        "href": "/en/career/jobs/executive-secretaries-and-executive-administrative-assistants"
+      },
+      {
+        "label": "Facilities Managers",
+        "href": "/en/career/jobs/facilities-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "role",
+      "question": "How do I tell an executive assistant job from a facilities job if both coordinate vendors?",
+      "answer": "Check which decision the employee owns. An assistant can schedule vendor calls and inform attendees. The facilities responsibility is clearer when the employer assigns work readiness, service quality and building availability. Ask who signs the finished decision and what evidence that person needs. A role that owns an entire workplace operation should show corresponding scope, resources and accountability in the written description."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare compensation when the titles hide overtime or on-call time?",
+      "answer": "Separate an assistant's base, overtime terms and bonus from a facilities manager's base, on-call terms and performance incentives. Check how delegated executive responsibility, budgets or vendor scope show up in job grades and review criteria. Avoid a support job that consists only of pass-through scheduling or a facilities offer that gives you dispatch work with none of the authority implied by the title. Standardize same-city offers at the same level by paid annual hours, guaranteed money, expected incentive, benefits, night coverage and expenses you would actually incur."
+    },
+    {
+      "id": "credentials",
+      "question": "Do I need a certification to work in facilities management or executive support?",
+      "answer": "Start with the scope. A CFM can signal documented knowledge and experience, and a particular employer can request it. Executive support employers may evaluate scheduling, writing and confidentiality. The need for electrical contractor credentials depends on the actual regulated trade activity. Hiring into a coordination role and obtaining permission to perform trade work are separate decisions."
+    },
+    {
+      "id": "switch",
+      "question": "Can an executive assistant move into facilities management?",
+      "answer": "A move makes sense if you can turn some coordination experience into documented ownership of work orders, vendor follow-up or occupancy planning. An early facilities coordinator assignment may put you under an experienced manager and expose you to a budget and a vendor scope. Compare what authority each transition role provides and what additional education or experience it expects."
+    },
+    {
+      "id": "schedule",
+      "question": "Which job is easier to keep inside office hours?",
+      "answer": "Seek the specific team's evidence. Executive support can inherit urgent changes from leadership travel and multi-time-zone meetings. Facilities can inherit problems from buildings with occupants after hours. Compare an actual recent calendar, the named backup and how many sites or executives share the coverage. A backup process can matter more than the number of people listed on the department chart."
+    },
+    {
+      "id": "ai",
+      "question": "What can software and AI help with in 2026?",
+      "answer": "Calendar software can surface conflicts and a CMMS can group open tickets by owner or status. A permitted drafting tool can format a meeting brief or occupant update using approved facts. The assistant verifies audience, delegation and the binding calendar decision. The facilities manager verifies which work order has evidence and whose approval makes its status reliable. A draft cannot speak for the executive, building owner or qualified contractor."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Work and qualification evidence",
+      "links": [
+        {
+          "label": "O*NET executive administrative assistant tasks",
+          "href": "https://www.onetonline.org/link/summary/43-6011.00#Tasks"
+        },
+        {
+          "label": "O*NET facilities manager tasks",
+          "href": "https://www.onetonline.org/link/summary/11-3013.00#Tasks"
+        },
+        {
+          "label": "BLS administrative services and facilities managers",
+          "href": "https://www.bls.gov/ooh/management/administrative-services-managers.htm"
+        },
+        {
+          "label": "BLS secretaries and administrative assistants",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/secretaries-and-administrative-assistants.htm"
+        },
+        {
+          "label": "GSA PBS Safety and Health Management",
+          "href": "https://www.gsa.gov/directives-library/pbs-safety-and-health-management",
+          "note": "Federal building program responsibilities and maintenance management context."
+        },
+        {
+          "label": "UT Dallas Facilities Work Request",
+          "href": "https://facilities.utdallas.edu/request-services/make-a-work-request/",
+          "note": "Public Work Request form guidance lists location, timing, contact and signature authority. Read the documentation only."
+        },
+        {
+          "label": "Outlook scheduling and room availability",
+          "href": "https://support.microsoft.com/en-us/outlook/use-the-scheduling-assistant-and-room-finder-for-meetings-in-outlook",
+          "note": "Public help shows the meeting-time and room availability fields. No sign-in or calendar required."
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 OEWS annual wages",
+      "links": [
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS percentile explanation",
+          "href": "https://www.bls.gov/oes/oes_perc.htm"
+        },
+        {
+          "label": "Executive administrative assistants national wages",
+          "href": "https://www.onetonline.org/link/localwages/43-6011.00"
+        },
+        {
+          "label": "Facilities managers national wages",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.00"
+        },
+        {
+          "label": "California executive administrative assistants",
+          "href": "https://www.onetonline.org/link/localwages/43-6011.00?st=CA"
+        },
+        {
+          "label": "California facilities managers",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.00?st=CA"
+        },
+        {
+          "label": "New York executive administrative assistants",
+          "href": "https://www.onetonline.org/link/localwages/43-6011.00?st=NY"
+        },
+        {
+          "label": "New York facilities managers",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.00?st=NY"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Delegation, private certification and regulated trades",
+      "links": [
+        {
+          "label": "IFMA Candidate Handbook",
+          "href": "https://www.ifma.org/media/cp1jq2pm/cfm_handbook_rev-01-2026.pdf#page=5",
+          "note": "Revision 01-2026, eligibility requirements."
+        },
+        {
+          "label": "IFMA Certified Facility Manager",
+          "href": "https://www.ifma.org/credentials/certified-facility-manager-cfm/"
+        },
+        {
+          "label": "California C-10 contractor classification",
+          "href": "https://www.cslb.ca.gov/about_us/library/licensing_classifications/Licensing_Classifications_Detail.aspx?class=C10"
+        },
+        {
+          "label": "Texas electrical contractor license",
+          "href": "https://www.tdlr.texas.gov/electricians/apply/businesses/contractor-elec.htm",
+          "note": "Master Electrician of Record."
+        },
+        {
+          "label": "Texas electrical work license overview",
+          "href": "https://www.tdlr.texas.gov/electricians/index.htm",
+          "note": "Non-exempt electrical work."
+        }
+      ]
+    }
+  ]
+}

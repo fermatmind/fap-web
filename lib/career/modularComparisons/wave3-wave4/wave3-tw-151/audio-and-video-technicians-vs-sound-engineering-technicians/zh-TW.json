@@ -1,0 +1,628 @@
+{
+  "pairId": "audio-and-video-technicians-vs-sound-engineering-technicians",
+  "locale": "zh-TW",
+  "title": "視聽設備技術員 vs 音響技術人員：想追聲畫不同步，還是把人聲送得乾淨？",
+  "description": "從臺灣演出、直播和錄音比較視聽技術與音控。查訊號路由、影格同步、混音、分軌、薪資及入行作品。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "直播回看裡，主持人張嘴晚了三格，錄製的人聲還接近滿格。你想沿切換台找到聲畫從哪裡錯開，還是追麥克風、混音和送錄訊號，看看哪一段電平不對？臺灣的視聽設備技術員重視整套播放與輸出，音響技術人員則處理擴聲、監聽、混音或錄音。小型團隊的職缺可以同時列兩者，先看你要交付哪一種完整結果。",
+    "roleA": {
+      "badgeTitle": "視聽設備技術員",
+      "riasecLabel": "何倫 RCA",
+      "aliases": "劇場音響視訊執行、視聽設備、活動視訊",
+      "keywords": "SDI、Cue 表、影格率、切換台"
+    },
+    "roleB": {
+      "badgeTitle": "音響技術人員",
+      "riasecLabel": "何倫 RAC",
+      "aliases": "音控技術、音響工程師、錄音工程",
+      "keywords": "混音台、監聽、訊號路由、分軌、dBFS"
+    },
+    "interviewBoundaryTitle": "用一個輸出問題辨認責任",
+    "interviewBoundaryQuestions": [
+      "這份工要我顧所有畫面與聲道出口，還是主要負責音響與錄音？",
+      "帶進場內的混音、監聽、送錄和串流，是不是同一個版本與審查人？"
+    ],
+    "riasecBoundaryNote": "何倫前三碼可用來挑要試的技術和創作活動。可以選同產業，也仍要用作品區分想碰的訊號、器材和工作節奏。"
+  },
+  "topology": {
+    "title": "一場直播的聲畫和聲音各自走哪條線",
+    "summary": "畫面、音訊和素材有共同出口，但擴聲、舞臺監聽及錄音可能各有自己的需求。錯開時先定位在哪個階段發生。",
+    "ariaLabel": "視聽整合和聲音路由的共同出口",
+    "leftZoneTitle": "視聽設備技術員",
+    "leftSteps": [
+      {
+        "title": "整理入口與格式",
+        "detail": "列攝影機、電腦、播放素材和音訊回傳。先核 SDI 等連接格式、影格率、目的地和備援。"
+      },
+      {
+        "title": "做同時點比對",
+        "detail": "從現場切換、預覽、錄製或串流端挑同一事件，標音畫比較的參照時間與量測位置。"
+      },
+      {
+        "title": "交播放與切換品質",
+        "detail": "交 Cue 表、各段輸出、同步與失效狀態。用排練檢查哪個出口和待用素材真的能正常工作。"
+      }
+    ],
+    "centerZoneTitle": "共同對象：演出輸出",
+    "upperBridge": {
+      "title": "播前對齊",
+      "line1": "確認兩端的格式與版本。",
+      "line2": "共用一個測試時點。"
+    },
+    "lowerBridge": {
+      "title": "分開驗收",
+      "line1": "視聽看同步與目的地，音響查電平和音質。",
+      "line2": "紀錄哪個出口實際通過。"
+    },
+    "rightZoneTitle": "音響技術人員",
+    "rightSteps": [
+      {
+        "title": "列聲音去向",
+        "detail": "一支麥克風可送混音台，再分往場內擴聲、舞臺監聽與錄音；要記每一個輸出需要的聲音。"
+      },
+      {
+        "title": "檢查各段聲音品質",
+        "detail": "看增益、聲道電平與送出訊號，並靠監聽核查。數位峰值用 dBFS，場內聲壓是另一個測量。"
+      },
+      {
+        "title": "交混音或分軌成果",
+        "detail": "讓使用者分清場內表演、轉播與錄音版本，保留混音路由、各軌檔案與完成複核的紀錄。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "看第一個要你修的問題",
+    "summary": "兩種職務會共同看麥克風、媒體及顯示設備，日常會用到的工具範圍和最後要交的成果仍不同。",
+    "roleAColumn": "視聽設備技術員",
+    "roleBColumn": "音響技術人員",
+    "expandButtonLabel": "展開 3 項",
+    "collapseButtonLabel": "收合進階對照",
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "主要成果",
+        "roleA": "交舞臺和轉播的訊源、路徑、輸出、播放順序與備援。出現不同步時能沿端到端資料縮小問題位置，也能標目前只看了一個出口。",
+        "roleB": "交清楚的人聲、樂器、監聽或錄音結果。音控要能排出混音台訊號與分送路由；錄音端可交分軌、混音版本與素材索引。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具與設備",
+        "roleA": "SDI、視訊切換台、訊號轉換、播放軟體及錄製用的格式表。QLab 等工具可管理媒體 Cue；影格率與輸出畫面要在鏈路兩端確認。",
+        "roleB": "麥克風、混音台、監聽耳機、舞臺監聽與錄音軟體。增益、訊號路由、峰值表和分軌檔是判斷「哪一個出口」的材料。",
+        "defaultVisible": true
+      },
+      {
+        "id": "site",
+        "dimension": "典型雇主與場域",
+        "roleA": "劇場駐點、展演機構、會議活動或轉播團隊可有視訊、音響和設備管理的混合職。要看工作是固定場所、案場支援或製作。",
+        "roleB": "可選場內音控、直播音響或錄音室等一條路。世新大學用人樣本同時列轉播音響、設備維護和錄音場域支援，其他雇主制度各異。",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "體感及勸退代價",
+        "roleA": "裝台、拆台、接收媒體版本和更換輸出要跑不同位置。若案子臨時加場，發布時刻和場館時段會逼近，交班不能只靠口頭。",
+        "roleB": "持續監聽、分辨噪聲和追查問題讓注意力消耗很大；場內聲音、耳機和錄音的需求可能相互拉扯。深夜活動與重混次數宜及早核對。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "學歷及入行差異",
+        "roleA": "設備維護、活動場館與片場需要不同操作經驗。作品要展示一個訊號從入口到兩種輸出及故障應對，學位及帶訓按職缺。",
+        "roleB": "從收音助理、音控或錄音場域累積事例，可用職能基準辨認選設備、規劃錄音軌或混音。能架基本設備只是起點，還需知道為何選這個聲音做法。",
+        "defaultVisible": true
+      },
+      {
+        "id": "duty",
+        "dimension": "最終審查與執行",
+        "roleA": "多媒體導播、舞臺監督或技術主管依場景決定上線，視聽執行照核過的提示及路由，不把排練素材錯播給公開輸出。",
+        "roleB": "音響主管或製作方確認各路聲音的要求及成品，受權音控負責現場動作。錄製、另作素材與公開傳輸的權利應從契約查。",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "案期、轉向和責任延伸",
+        "roleA": "從播放或硬體維護可往技術統籌、錄製及直播方向。專案需求會改場地與設備，確認經驗能否跨素材與訊源保留。",
+        "roleB": "現場音響可累積調音與演出互動，錄音室可累積剪輯、混音及分軌管理。問是否能跟一個案子從收音走到交成品。",
+        "defaultVisible": false
+      },
+      {
+        "id": "overlap",
+        "dimension": "遇到兼兩職的招募",
+        "roleA": "視聽角色也會讀聲音路徑，因此要知道和音控分工在哪；先問誰交端到端同步紀錄及切換備援。",
+        "roleB": "音控若同時做串流混音，要和視聽同事約好交接點。不同出口可用不同音量或素材，還須各別核對。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "直播回看聲畫錯開，人聲峰值也超過測試門檻",
+    "summary": "場館直播的情境模擬。兩組從同一份回看資料分頭核對，不修改任何正在播出的設備。",
+    "triggerLabel": "情境：",
+    "triggerBody": "畫面拍點落在音訊後面，獨立送錄的數位峰值又高於題設限值。有人想把兩個異常都歸到同一台混音器。",
+    "triggerCaveat": "先把錄製和場內輸出分開，缺少分段量測就留未知。視聽主管核同步，音響主管核聲音，授權操作人照程序處理。",
+    "rows": [
+      {
+        "stage": "劃定音畫偏差",
+        "roleLabel": "視聽設備技術員",
+        "tone": "roleA",
+        "verifiedFacts": "同一錄製的聲音比畫面早，可數得出數個影格。",
+        "openGaps": "畫面來源、轉換或回看哪一段導致偏差。",
+        "actionAndApproval": "受權技術員先列目前輸出與缺的分段量測，影音主管核可補測路徑。"
+      },
+      {
+        "stage": "確認聲音路由",
+        "roleLabel": "音響技術人員",
+        "tone": "roleB",
+        "verifiedFacts": "送錄峰值高於紙面限值，場內與舞臺監聽未量。",
+        "openGaps": "是哪個聲道、混音匯流排或轉碼端需要查。",
+        "actionAndApproval": "音控先上交該輸出的量測紀錄，音響主管核查並要求獨立複核，不連帶切場內訊號。"
+      },
+      {
+        "stage": "分別驗收再使用",
+        "roleLabel": "視聽設備技術員",
+        "tone": "roleA",
+        "verifiedFacts": "已有兩種問題的測點、版本及採計方式。",
+        "openGaps": "不同使用者看到的直播與錄製狀態是否一致。",
+        "actionAndApproval": "經兩端主管批准，受權執行人記下換用版本，留未通過路徑待查。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "回看核可前的條件",
+    "recoveryAcceptanceCriteria": "從同一個記號點確認音畫的差距，錄製端獨立檢查峰值與重新輸出品質。各主管回填結果與可播版本，承辦才換到已核可路徑。",
+    "defenseLayerNote": "兩組共同保留來源、排練時間和輸出版本，單一音軌或單一串流結果不代替所有路徑。"
+  },
+  "payAndCerts": {
+    "title": "臺灣藝文與影音的薪資、資格",
+    "summary": "照聘用分專任、駐點、按場和錄音專案，再看報價是否涵蓋混音修改與素材整理。",
+    "salaryHeading": "勞動部只有共享的視聽合併群",
+    "salaryBody": "勞動部 114 年職類別薪資調查完整表 3，「廣播及視聽技術員（含放映員）」月薪平均新臺幣 40,690 元，全年平均薪資所得 50.9 萬元。表 12 同群的影片及電視節目業、聲音錄製及音樂發行業合併欄是 37,809 元及 46.3 萬元。表 19 藝術、娛樂及休閒服務業總計同群為 42,748 元及 54.4 萬元，創作及藝術表演業細欄未陳示。月薪取 114 年 7 月底在職，年薪取 113 年全年均在職，均限全時受僱；不含政府機關、小學以上公私立學校、兼職及自營。同期同單位仍是同一寬職類切片，沒有視聽和音控兩套精確數，不能在兩行相減。 學校用人樣本及按場外包應分開核對。\n\n駐點受僱可拆本薪、固定津貼、輪班與加班。按場音響或視聽看裝拆台、彩排、正式工作及超時如何分開計；錄音案則可按時段、軌數、後期或交驗版本定價，須核報價有無工作室、人力和器材。\n\n用同城同責任的邀約換成保證年額、款到時間及投入工時。把夜間交通、備料、反覆調檔、接案空窗、休假和器材費寫進表。有分軌或混音成果時，比較修改和成品保存是否另計價，合約列不明的費用不先估成保證薪。",
+    "certs": [
+      {
+        "name": "視聽電子乙級技術士",
+        "officialScope": "技能檢定中心有視聽電子乙級職類與術科應檢資料，報檢按適用版本。",
+        "workplaceBoundary": "技術士可供雇主看基礎技能；劇場與音響分工實際要求依設備、場館和工作範圍。",
+        "verificationTips": "讀公告的版本日期，再看職缺是否另需後台工作、混音器或設備保養經驗。",
+        "officialLinks": [
+          {
+            "label": "技能檢定中心視聽電子乙級術科公告",
+            "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&s=9331365C668BA840&sms=DD855C7DF840A224"
+          },
+          {
+            "label": "臺灣戲曲中心駐點劇場技術徵才",
+            "href": "https://www.tatt.org.tw/hiring/2063"
+          }
+        ]
+      },
+      {
+        "name": "錄音工程師職能基準",
+        "officialScope": "勞動力發展署錄音工程師職能基準 ATC3521-004v3 列唱片製作的規劃、錄音軌道配置、工作母帶及後期混音。",
+        "workplaceBoundary": "可拿來檢查錄音職需要哪種能力，場內音控或轉播混音的業務另依雇主要求。",
+        "verificationTips": "用職能標準對照自己的軌道清單、混音版本與可讀的監聽紀錄。",
+        "officialLinks": [
+          {
+            "label": "勞動力發展署錄音工程師職能基準 v3",
+            "href": "https://icap.wda.gov.tw/File/datum/107001001v3.pdf#page=2"
+          },
+          {
+            "label": "世新大學音響工程師用人公告",
+            "href": "https://po.web.shu.edu.tw/6859-2"
+          }
+        ]
+      },
+      {
+        "name": "場地與錄製使用權",
+        "officialScope": "場館操作與進出依當地規則，演出錄音、視訊或公開利用需要按契約及法律確認授權。",
+        "workplaceBoundary": "操作音響或負責錄製只涵蓋相應工作。無法確定素材可公開時，作品集用自己製作的示例。",
+        "verificationTips": "正式裝台及串流前查誰得給予設備、操作與節目素材權限。",
+        "officialLinks": [
+          {
+            "label": "國家兩廳院場地設備外租使用須知",
+            "href": "https://vfms.npac-ntch.org/files/official/941f2e9342df29bc7cf27056da6c50280b3d6939.pdf#page=80"
+          },
+          {
+            "label": "《著作權法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017"
+          },
+          {
+            "label": "智慧財產局著作授權管道",
+            "href": "https://www.tipo.gov.tw/tw/copyright/716.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "比薪資、權責與演出時段",
+    "interviewChecklistQuestions": [
+      {
+        "label": "拆台與超時",
+        "question": "趕下一場要搬線、維修或整理檔案時，是否另計時數？夜間交通與休息怎麼處理？"
+      },
+      {
+        "label": "混音修改",
+        "question": "分軌備份、授權交接、改兩版或修音軌，哪部分算進本薪及計件？"
+      },
+      {
+        "label": "定級",
+        "question": "初階開始可負責哪些輸出驗收？職級會不會按獨立照看多路音響或視聽評估？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週桌面作品",
+    "title": "四週做視聽交接或聲音路由作品",
+    "summary": "採臺灣場館技術與職能文件及自編紙面備援。無須進場、開聲或送任何直播。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "視聽設備技術員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀國家戲劇院公開圖及場館程序，畫一張假想從攝影機、播出、投影到錄製的端點圖，標出場館範例與自己假設。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀 Blackmagic 臺灣規格，列三個假想視訊模式的影格率。其中兩個可用相同拍點比對，寫出可換算的時間。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "用 QLab 公開文件設計四張紙面 Cue 卡。附路徑、素材版本、期待輸出及缺檔時的候選決定。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "把來源、倒數表和一項回看測量交同學重跑，留下誰有權核可、同時要保留哪些時碼及成品版本。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "音響技術人員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀錄音工程師職能基準 v3 第 2 頁 T3.1 的工作母帶與錄音軌道配置表，畫麥克風到混音台、監聽及錄音的紙面圖。若 PDF 逾時，用台灣山葉混音器入門及下列離線欄位：來源、錄音軌、監聽出口及工作母帶。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀台灣山葉混音器說明，以自編四個峰值畫檢查欄，讓同學可以算超限幅度並解釋不能推場內聲壓。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "依錄音工程師職能基準 v3 第 2 頁 T3.1 自編交件清單，分開錄音軌道配置與工作母帶。若 PDF 逾時，沿用離線欄位：軌道、來源、用途、版本及工作母帶。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交一份聲音版次和錄製驗收表，請同學核兩個輸出名字、計算和批准角色是否能從表找出。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你想追整條路徑，還是只想把聲音弄好？",
+    "summary": "把想練的技術和日常能付出的時間分開。兩欄各留一道問題，能在面談用真實工作回答。",
+    "skillsHeading": "技術技能",
+    "skillsOptions": [
+      {
+        "id": "sync",
+        "track": "roleA",
+        "label": "核同一事件在不同出口的位置",
+        "summary": "給一個紙面測點、影格率與時間，能算哪一路落後並說明為何目前只有終端證據。",
+        "interviewQuestions": [
+          "導播、現場螢幕、直播和存檔會怎麼驗同步？"
+        ]
+      },
+      {
+        "id": "mix",
+        "track": "roleB",
+        "label": "分清不同聲音出口",
+        "summary": "把場內、監聽與送錄分開畫，讓同事知道哪一個數值對哪條路、誰能複核。",
+        "interviewQuestions": [
+          "我能接觸分軌與混音，還是主要負責器材與活動支援？"
+        ]
+      },
+      {
+        "id": "tested",
+        "label": "留重做與備援紀錄",
+        "summary": "遇到表面正常或報錯，紀錄當時的來源、檔案及測點，讓下一位不重頭猜。",
+        "interviewQuestions": [
+          "發現輸出異常時，誰有權讓新版本進正式路徑？"
+        ]
+      }
+    ],
+    "conditionsHeading": "班表與負荷",
+    "conditionsOptions": [
+      {
+        "id": "carry",
+        "track": "roleA",
+        "label": "搬運、裝台和等切換",
+        "summary": "室內演出也可能跨工作點，停止使用哪條路需同時跟導播及台上確認。",
+        "interviewQuestions": [
+          "職缺是否綁跨點、晚間拆台或非演出的維護班？"
+        ]
+      },
+      {
+        "id": "listening",
+        "track": "roleB",
+        "label": "接受監聽疲勞與修改",
+        "summary": "活動與錄音的聲音情境不同，先查排班、隔音或休息和臨時改稿。",
+        "interviewQuestions": [
+          "監聽時段、休息、混音改稿與成品交驗怎麼安排？"
+        ]
+      },
+      {
+        "id": "terms",
+        "label": "比較按場與固定駐點",
+        "summary": "短時間大案的夜間交通、機材和下一場準備可能比表面天數更長。",
+        "interviewQuestions": [
+          "報價是否包括備料、交班、器材或等待時間？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "這份工要我顧所有畫面與聲道出口，還是主要負責音響與錄音？",
+      "帶進場內的混音、監聽、送錄和串流，是不是同一個版本與審查人？"
+    ],
+    "crossTrackNote": "若兩邊都喜歡，就問某一場活動的導播、視聽、音控和錄音如何安排，分清你要接哪個故障。",
+    "offlinePrintHint": "可帶自己編的訊號路由和驗收表，正式錄製資料另查公開權利。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘：口型和峰值各交哪張卡？",
+    "summary": "任選一軌，紙面計算與交接。完全不連線或開聲，採同一次模擬錄製及其獨立聲音路由。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Blackmagic Design 臺灣 ATEM SDI 技術規格",
+        "href": "https://www.blackmagicdesign.com/tw/products/atemsdi/techspecs",
+        "note": "看 SDI 及每秒二十五格的視訊格式。"
+      },
+      {
+        "label": "勞動力發展署錄音工程師職能基準 v3",
+        "href": "https://icap.wda.gov.tw/File/datum/107001001v3.pdf#page=2",
+        "note": "第 2 頁 T3.1。離線對照：工作母帶、軌道配置表與細節。"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummary": "模擬影像以每秒二十五影格記錄，畫面記號比同一錄製的音訊記號晚三格。未取到分段量測，無法指出是哪一台設備造成。\n\n模擬送錄路徑的數位峰值是負二 dBFS，紙面上限負六 dBFS。未測現場或舞臺監聽聲壓，也沒有其他分軌資料。\n\n影音主管核同步卡，音響主管核電平卡；受權承辦按核可範圍交，保留原值與測點。",
+    "taskA": {
+      "title": "A 軌交聲畫卡",
+      "instruction": "把三格換為毫秒，說哪一端落後、為什麼還不能指定故障點。列下一個要問的測點及核准人。"
+    },
+    "taskB": {
+      "title": "B 軌交錄製音訊卡",
+      "instruction": "算超出上限多少分貝；指出是何種輸出，以及不能從此得知的場內狀況，寫誰批准重驗。"
+    },
+    "rubricTitle": "核對交付",
+    "rubricHeading": "共用與各軌檢核",
+    "rubricPassRule": "選一軌作答，通過共用及所選軌的所有評分條件。",
+    "rubricItems": [
+      "共用：原值、單位和出問題的端點均留紀錄。",
+      "共用：各軌主管核可後才由受權人執行。",
+      "A軌：算出影格及時間，不憑整體回看指定設備。",
+      "B軌：算出超過的分貝，不以 dBFS 推場內聲壓。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "每秒二十五格，一格四十毫秒，三格共一百二十毫秒，錄製端畫面比聲音晚。保留原記號及測點，目前不能指定故障設備。下一步用同一記號比對視訊切換台輸入與節目輸出；由影音主管核同步卡，受權人員依核可範圍查驗、交件。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "送錄峰值 −2 dBFS，上限 −6 dBFS，超出四分貝。保留兩筆原值與送錄測點；只能確認這次送錄超限，無法指出是哪個聲道或設備造成。其他分軌未測，場內與舞臺監聽聲壓也未知，不能由數位峰值推算。音響主管核電平卡，受權人員按核可範圍補驗及交件。"
+  },
+  "tools": {
+    "title": "按技術任務找下一個實際行動",
+    "summary": "可以先比較喜歡的活動，或用一個工具確認真實職缺與條件。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "整理興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "accent",
+        "title": "先分自己喜歡影像、聲音和設備的部分",
+        "description": "用六個興趣向度查你願意多做監聽、運作或圖表中的哪種活動。",
+        "purposeHint": "剛開始想入行。",
+        "ctaLabel": "開始職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核對工作方式",
+        "meta": "費馬職業測驗 94 題",
+        "tone": "roleB",
+        "title": "核對夜晚、現場與跨組工作",
+        "description": "查看費馬職業測驗入口的工作方式、協作和時間問題。目前作答頁與完整興趣報告範例使用簡體中文。",
+        "purposeHint": "已有興趣，想核演出節奏。",
+        "ctaLabel": "查看職業測驗入口",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "繼續比較",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "繼續比較電影或其他技術方向",
+        "description": "選另一對視訊、錄音或製作職缺，關注日常產出與授權。",
+        "purposeHint": "有另一組相近職缺。",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下求職行動",
+        "meta": "職涯探索工作表",
+        "tone": "neutral",
+        "title": "記下第一個要查的交接點",
+        "description": "把擔心的同步、混音或班表問題放進求職清單。",
+        "purposeHint": "準備投遞與面談。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "視聽設備技術員職業檔案",
+        "href": "/zh-TW/career/jobs/audio-and-video-technicians"
+      },
+      {
+        "label": "音響技術人員職業檔案",
+        "href": "/zh-TW/career/jobs/sound-engineering-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "小型展演的視聽、音響和錄音可以由同一人做嗎？",
+      "answer": "可見混合職缺，但要把每種輸出的需求、負責人及合計工時拆開。若需要同時盯投影、直播與場內混音，讀工作內容有沒有技術支援人手，還有哪條路故障時誰接。"
+    },
+    {
+      "id": "pay",
+      "question": "視聽駐點和音控接案，收入怎麼換成同一個口徑？",
+      "answer": "先拆固定月薪、固定津貼、按場、超時與錄音後期，以書面價格核實固浮。查是否按能核完整影音輸出、獨立混音或交成品定級。如果長期只有搬線與點交，確認何時能做實際同步、訊號或聲音驗收。拿同城同責任邀約，對齊保證工時、休假、交通、彩排、等待、器材成本及可取消場次，再估保證收入。"
+    },
+    {
+      "id": "scope",
+      "question": "錄音工程師跟現場音控一樣嗎？",
+      "answer": "兩者都看訊號、設備和聲音品質。現場音控要在當場處理擴聲與監聽，錄音則可包含分軌、剪輯、混音與成品交付。錄音工程師職能基準 v3 列錄音軌道配置與工作母帶，可用來認識唱片錄音的交付；轉播及劇場另看各自分工。"
+    },
+    {
+      "id": "entry",
+      "question": "先學混音台還是視訊切換台？",
+      "answer": "想做活動訊號與轉播，從輸入輸出、影格與 Cue 表開始。想做音響及錄音，從不同聲音路徑和標準錄音格式進入，再看雇主會否安排設備帶訓與正式上場。"
+    },
+    {
+      "id": "meter",
+      "question": "數位音量表接近零，就是現場太大聲嗎？",
+      "answer": "先確認表記的單位。dBFS 是相對於數位滿刻度，不能換算場內聲壓。告訴對方是錄音、串流還是場內的哪一段，分開查相關量測才知道問題在哪。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年工具或 AI 能自動完成同步和混音嗎？",
+      "answer": "切換台可接指定影格格式，QLab 可依已配置的 Cue 目標及輸出放素材，混音台可保存或叫用已設好的配置。AI 可幫忙整理素材名或工作說明；技術人員仍須實測各出口、用監聽與電平表核對聲音，正式上線、動作和錄製權限由權責人員確認。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "studio",
+      "title": "臺灣場館、錄音與工作樣本",
+      "links": [
+        {
+          "label": "兩廳院國家戲劇院音響技術資料",
+          "href": "https://tech.npac-ntch.org/190410_NT_%E9%9F%B3%E9%9F%BF%E6%8A%80%E8%A1%93%E8%B3%87%E6%96%99.pdf#page=6"
+        },
+        {
+          "label": "國家兩廳院場地設備外租使用須知",
+          "href": "https://vfms.npac-ntch.org/files/official/941f2e9342df29bc7cf27056da6c50280b3d6939.pdf#page=80"
+        },
+        {
+          "label": "兩廳院演奏廳音響技術資料",
+          "href": "https://tech.npac-ntch.org/190410_RH_Sound_technical_information.pdf#page=1"
+        },
+        {
+          "label": "臺灣戲曲中心駐點劇場技術徵才",
+          "href": "https://www.tatt.org.tw/hiring/2063"
+        },
+        {
+          "label": "國藝會刊載戲曲中心劇場管理徵才",
+          "href": "https://www.ncafroc.org.tw/recruitment_detail.html?sid=10028"
+        },
+        {
+          "label": "世新大學音響工程師用人公告",
+          "href": "https://po.web.shu.edu.tw/6859-2"
+        },
+        {
+          "label": "臺東原住民文化聚落錄製及控制室",
+          "href": "https://tticc.taitung.gov.tw/zh-tw/settlement/detail/7?type=TTStudio"
+        },
+        {
+          "label": "勞動力發展署錄音工程師職能基準 v3",
+          "href": "https://icap.wda.gov.tw/File/datum/107001001v3.pdf#page=2"
+        },
+        {
+          "label": "衛武營技術人才培育工作坊簡章",
+          "href": "https://www.ncyu.edu.tw/ncyu/ServerFile/Get/1b99d0a9-d4e8-490b-8fbc-775078742627?nodeId=1276&sId=240273#page=14"
+        },
+        {
+          "label": "技能檢定中心視聽電子乙級術科公告",
+          "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&s=9331365C668BA840&sms=DD855C7DF840A224"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "視聽與聲音技術、素材授權",
+      "links": [
+        {
+          "label": "Blackmagic Design 臺灣 ATEM SDI 技術規格",
+          "href": "https://www.blackmagicdesign.com/tw/products/atemsdi/techspecs"
+        },
+        {
+          "label": "QLab 5 影像 Cue 文件",
+          "href": "https://qlab.app/docs/v5/video/video-cues/"
+        },
+        {
+          "label": "QLab 5 聲音 Cue 文件",
+          "href": "https://qlab.app/docs/v5/audio/audio-cues/"
+        },
+        {
+          "label": "台灣山葉混音器入門",
+          "href": "https://tw.yamaha.com/zh/audio/portable-pa/explore/pa-beginners-guide/equipments/mixer.html"
+        },
+        {
+          "label": "台灣山葉 TF 系列規格",
+          "href": "https://tw.yamaha.com/zh/business/audio/products/mixers/tf/specs.html"
+        },
+        {
+          "label": "台灣山葉 TF 快速指南",
+          "href": "https://tw.yamaha.com/files/download/other_assets/1/392831/tf5_zh_qg_e0.pdf#page=28"
+        },
+        {
+          "label": "《著作權法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017"
+        },
+        {
+          "label": "智慧財產局著作授權管道",
+          "href": "https://www.tipo.gov.tw/tw/copyright/716.html"
+        }
+      ]
+    },
+    {
+      "id": "statistics",
+      "title": "勞動部本地全時受僱資料",
+      "links": [
+        {
+          "label": "勞動部官方調查方法",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部 PSDN 114 調查摘要",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/114summary.pdf#page=6"
+        },
+        {
+          "label": "勞動部 PSDN 114 完整表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=33"
+        },
+        {
+          "label": "勞動部 PSDN 114 出版影音表 12",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=121"
+        },
+        {
+          "label": "勞動部 PSDN 114 藝術娛樂表 19",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=168"
+        }
+      ]
+    }
+  ]
+}

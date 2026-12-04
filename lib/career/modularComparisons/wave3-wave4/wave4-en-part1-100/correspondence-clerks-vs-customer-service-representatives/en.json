@@ -1,0 +1,586 @@
+{
+  "pairId": "correspondence-clerks-vs-customer-service-representatives",
+  "locale": "en",
+  "title": "Correspondence Clerks vs. Customer Service Representatives: Draft the Response or Own the Inquiry?",
+  "shortTitle": "Correspondence Clerks vs. Customer Service Representatives",
+  "description": "Compare correspondence and customer service, wages, training, workplace conditions and authority.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A simulated credit-card customer calls about two $85 entries and asks for a written explanation. The case screen does not say whether either entry posted, whether they share an order, or whether an adjustment exists. A customer service representative can record the customer's account of the issue and route missing facts for review. A correspondence clerk can assemble the supporting record and prepare a written response once the authorized reviewer has established what it can say. Two equal numbers alone do not prove a duplicate charge.\n\nCorrespondence clerks prepare written answers to inquiries, complaints and other requests using available records and employer procedures. Customer service representatives handle questions and complaints through the channels an employer assigns, document actions and follow up. Both can write, speak with colleagues and investigate an issue. Compare the actual channel, decision authority and output rather than assuming only one role communicates with customers.\n\nFermatMind ranks both occupational interest vectors as Holland CES. O*NET separately reports CE for correspondence clerks and CES for customer service representatives. These patterns describe interests, not communication skill, legal authority or a guarantee of job fit.\n",
+    "roleA": {
+      "badgeTitle": "Correspondence clerk",
+      "riasecLabel": "Holland CES",
+      "aliases": "Claims correspondence clerk, chargeback specialist",
+      "keywords": "Response, records, review, written communication"
+    },
+    "roleB": {
+      "badgeTitle": "Customer service representative",
+      "riasecLabel": "Holland CES",
+      "aliases": "Customer service agent, representative",
+      "keywords": "Inquiry, customer, intake, follow-up"
+    },
+    "interviewBoundaryTitle": "Who resolves the inquiry?",
+    "interviewBoundaryQuestions": [
+      "Who verifies transactions and approves a reply?",
+      "Who may authorize a correction or refund?"
+    ],
+    "riasecBoundaryNote": "Interest patterns do not establish qualifications or access to private information."
+  },
+  "topology": {
+    "title": "One reported issue, two handoffs",
+    "summary": "A simulated card inquiry moves from intake to written-response review.",
+    "ariaLabel": "Customer inquiry and correspondence handoff",
+    "leftZoneTitle": "Correspondence",
+    "leftSteps": [
+      {
+        "title": "Read",
+        "detail": "Identify the written explanation requested."
+      },
+      {
+        "title": "Check",
+        "detail": "Record missing dates and transaction status."
+      },
+      {
+        "title": "Draft",
+        "detail": "Request authorized review before any response."
+      }
+    ],
+    "centerZoneTitle": "Shared case",
+    "upperBridge": {
+      "title": "Entries",
+      "line1": "Two reported $85 entries total $170.",
+      "line2": "The amounts alone do not establish a duplicate charge."
+    },
+    "lowerBridge": {
+      "title": "Unknowns",
+      "line1": "Order identities, posting status and adjustment history are absent.",
+      "line2": "No actual account or refund is shown."
+    },
+    "rightZoneTitle": "Customer service",
+    "rightSteps": [
+      {
+        "title": "Listen",
+        "detail": "Record the customer’s reported concern."
+      },
+      {
+        "title": "Document",
+        "detail": "Separate reported amounts from verified facts."
+      },
+      {
+        "title": "Route",
+        "detail": "Ask an authorized team to review transaction details."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "A written reply and a verified field record are distinct outputs, even when the same source starts both.",
+    "roleAColumn": "Correspondence clerk",
+    "roleBColumn": "Customer service representative",
+    "expandButtonLabel": "Show 3 more rows: real work cost, preparation and boundary",
+    "collapseButtonLabel": "Hide 3 rows: real work cost, preparation and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main output",
+        "roleA": "A documented written response and follow-up record.",
+        "roleB": "An inquiry record, service action or status update.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "What did the writer request, and what records support an answer?",
+        "roleB": "What is the reported issue and which information is needed to route it?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Incoming correspondence, account records, template and review status.",
+        "roleB": "Customer description, case history, channel record and assigned procedure.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Document templates, email, case records and correspondence logs.",
+        "roleB": "Case-management screens, phones or chat, knowledge bases and service records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Employers and work cycle",
+        "roleA": "O*NET lists finance/insurance and professional services among the clerk's top industries; written queues and review deadlines vary.",
+        "roleB": "Customer representatives work across industries; contact queues, shifts and follow-up depend on the employer and service channel.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Real work cost",
+        "roleA": "Ambiguous letters, backlogs and explaining what is not yet known.",
+        "roleB": "High contact volume, interruptions, difficult conversations and follow-up.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "BLS assigns high school or equivalent and short-term on-the-job training.",
+        "roleB": "BLS assigns high school or equivalent and short-term on-the-job training.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A draft does not establish a billing error or authorize a refund.",
+        "roleB": "An intake record does not establish the outcome or authorize a reply beyond assigned procedures.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two reported card entries",
+    "summary": "The Federal Trade Commission publishes a sample letter for a consumer disputing a credit or debit card charge. The sample asks for the disputed amount and date and an explanation, and notes that credit and debit protections differ. It is a public consumer resource, not an employer's case-management procedure or a determination about the invented entries here.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "The synthetic report contains two entries of $85 each. The sum is $170 in entries, but the record does not identify the underlying orders, transaction status, first statement date, authorization status or whether any adjustment occurred. It cannot establish that both entries settled, that the customer was billed twice or that a refund is owed. A customer claim is a fact about what was reported; it is not automatically a verified account outcome.",
+    "triggerCaveat": "A simulated claim does not establish a billing error or authorize a refund.",
+    "rows": [
+      {
+        "stage": "Written response",
+        "roleLabel": "Correspondence clerk",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated customer requests an explanation of two reported $85 entries.",
+        "openGaps": "Transaction dates and whether either entry posted are unknown.",
+        "actionAndApproval": "Ask for authorized review before drafting a final response."
+      },
+      {
+        "stage": "Inquiry intake",
+        "roleLabel": "Customer service representative",
+        "tone": "roleB",
+        "verifiedFacts": "The customer reports two entries totaling $170.",
+        "openGaps": "Order identities and adjustment history are unknown.",
+        "actionAndApproval": "Route a paper request for transaction review without promising an outcome."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review the paper handoffs",
+    "recoveryAcceptanceCriteria": "An authorized reviewer checks source records and determines any actual response or action; the paper case establishes no duplicate charge.",
+    "defenseLayerNote": "A representative's paper intake can record the reported amounts and route questions about the transaction records. A clerk's paper draft can acknowledge the concern, identify missing transaction dates and evidence, and request authorized review before an actual response. Lead Morgan Lee approves paper drafts and each writer corrects their own. No login, customer contact, dispatch, refund, account change or dispute submission is authorized."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and activity-specific licensing",
+    "summary": "Compare employee wages, training and the actual employer and activity.",
+    "salaryHeading": "National employee wages",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $33,300, $38,610, $46,800, $56,090 and $64,510 for correspondence clerks. Customer service representatives had $31,750, $36,870, $44,770, $51,780 and $63,590. The medians differ by $2,030, but the distributions overlap: the customer-service 90th percentile exceeds the correspondence 75th percentile. These national occupation figures do not predict an individual offer or starting rate.\n\nOEWS measures employee wages, excludes self-employed earnings, overtime premiums, shift differentials, employer benefits and nonproduction bonuses, and includes certain production bonuses and commissions. Actual positions differ in fixed schedules, evening coverage, performance incentives and paid training. Compare written base pay, guaranteed hours, benefits, variable pay and the expected channel workload separately; a high national percentile is not a promised raise.\n\nBLS assigns a high school diploma or equivalent and short-term on-the-job training to both detailed occupations; a vacancy may have additional requirements. For illustration, one worker earns $36,000 each year for five paid years and pays $1,000 in training fees, leaving $179,000 gross wages less fees. Another spends one unpaid year studying, pays $4,000 and earns $45,000 in each of four years, leaving $176,000 on that limited basis. These invented schedules are not typical offers or after-tax income and omit taxes, benefits, living costs, borrowing and changes in pay. For same-city, similar-level offers, multiply guaranteed hourly base by paid hours per week and paid weeks, or use the written annual salary. List variable incentives, overtime, employer benefits and actual training or commuting costs separately rather than assuming them guaranteed.",
+    "certs": [
+      {
+        "name": "Typical entry preparation",
+        "officialScope": "BLS assigns high school or equivalent and short-term on-the-job training to correspondence clerks and customer service representatives. Actual positions vary.",
+        "workplaceBoundary": "Training does not authorize access to private accounts or customer contact.",
+        "verificationTips": "Ask about paid onboarding, channels and review.",
+        "officialLinks": [
+          {
+            "label": "BLS education and training assignments",
+            "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+          }
+        ]
+      },
+      {
+        "name": "California debt collection activity",
+        "officialScope": "California DFPI describes licensing for covered debt collectors and debt buyers operating in California.",
+        "workplaceBoundary": "This activity-specific business scope is not a universal personal license for either office occupation.",
+        "verificationTips": "Check the employer, actual collection activity and applicable exceptions.",
+        "officialLinks": [
+          {
+            "label": "California debt collectors",
+            "href": "https://dfpi.ca.gov/regulated-industries/debt-collection-licensee/"
+          },
+          {
+            "label": "California DFPI debt collection licensing notice",
+            "href": "https://dfpi.ca.gov/wp-content/uploads/sites/337/2021/04/DC-FINAL-Notice-Filed-with-OAL-04-08-2021.pdf"
+          }
+        ]
+      },
+      {
+        "name": "New York City debt collection agency",
+        "officialScope": "NYC DCWP describes a debt collection agency license for businesses whose principal purpose is regularly collecting covered personal or household debts from city residents.",
+        "workplaceBoundary": "This city business license is not a general New York State license for all office employees.",
+        "verificationTips": "Check the business activity, customers and jurisdiction.",
+        "officialLinks": [
+          {
+            "label": "NYC debt collection agency",
+            "href": "https://www.nyc.gov/site/dca/businesses/license-checklist-debt-collection-agency.page"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the role",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Reply",
+        "question": "Who approves a written answer?"
+      },
+      {
+        "label": "Inquiry",
+        "question": "Who may authorize an adjustment or refund?"
+      },
+      {
+        "label": "Training",
+        "question": "How are calls, records and escalations reviewed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build an inquiry and response portfolio",
+    "summary": "Use public sources and invented data; no customer, account or dispute contact.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Correspondence",
+        "badge": "Reply",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET correspondence clerk Tasks. Create a three-row map linking requests to sources and written outputs; cite each task and mark every example simulated."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read CFPB How to Fix Mistakes in Your Credit Card Bill. Draft a source-linked process map with the consumer notice, issuer acknowledgment and review stages, and one factual question at each stage. Clearly mark it as an educational outline for a credit-card context rather than a legal opinion or a real dispute. Source: https://www.consumerfinance.gov/consumer-tools/credit-cards/how-to-fix-mistakes-in-your-credit-card-bill/ ."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read O*NET correspondence tasks on reviewing incoming materials. Draft a simulated missing-document request with a neutral subject, two unknowns and a reviewer field; verify that it promises no refund."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the NYC DCWP debt collection agency page and CFPB credit-card billing guide. Create a paper referral memo naming one conditional business-license question and one credit-card inquiry question; cite both sources and do not assume a billing inquiry is debt collection. Sources: https://www.nyc.gov/site/dca/businesses/license-checklist-debt-collection-agency.page ; https://www.consumerfinance.gov/consumer-tools/credit-cards/how-to-fix-mistakes-in-your-credit-card-bill/ ."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Customer service",
+        "badge": "Inquiry",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET customer service representative Tasks. Create a three-row intake map with customer question, known fact, unknown and escalation owner. Cite each task and use no real customer data."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read O*NET customer service representative Tasks. Draft an escalation decision tree for three simulated service categories, identifying the inquiry channel, missing fact and reviewer for each. Check that no branch promises a refund, contacts a customer or accesses a system. Source: https://www.onetonline.org/link/details/43-4051.00 ."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read O*NET customer service Tasks. Draft a service-case quality checklist with source, status, escalation owner and follow-up fields. Check that a closed case is not assumed to prove a written response was sent."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the NYC DCWP debt collection agency page and CFPB credit-card billing guide. Create a two-column paper activity-scope chart with the agency, covered context and an employer question for each. Check that business licensing is not called a universal employee credential and a card inquiry is not called debt collection. Sources: https://www.nyc.gov/site/dca/businesses/license-checklist-debt-collection-agency.page ; https://www.consumerfinance.gov/consumer-tools/credit-cards/how-to-fix-mistakes-in-your-credit-card-bill/ ."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare inquiry and written work",
+    "summary": "A correspondence role may involve reading a complaint, gathering a case history, preparing an answer and maintaining a dispatch record. Ask whether staff can investigate or only use a fixed template, how an unresolved issue is marked and who approves communications. Accuracy includes describing uncertainty: a polished response that claims two posted charges without source evidence can mislead the customer.\n\nCustomer service representatives may learn an employer's products, call or chat systems, authentication requirements and escalation process. Ask how a new representative records a concern, what decisions they may make, and which issues must go to another team. A conversation can produce a useful case record without resolving the underlying transaction. Never include real account numbers or private customer information in a practice portfolio.\n\nCalifornia's Department of Financial Protection and Innovation describes licensing for covered debt collectors and debt buyers. New York City's Department of Consumer and Worker Protection describes a debt collection agency license for businesses whose principal purpose is regularly collecting covered personal or household debts from city residents. These examples concern particular businesses and activities; they are not universal licenses for correspondence clerks or customer service representatives. A card billing inquiry is not automatically debt collection. Check the actual employer, activity and jurisdiction.\n\nFor a real credit-card dispute, rules depend on the facts, timing and applicable law. The FTC sample is a consumer-facing reference, and the employer's authorized staff must determine the appropriate response. A paper exercise is not legal advice, a filed dispute, a contact or a decision on a refund. Ask what privacy rules and quality checks apply to the actual position.\n\nIn financial services, a representative may record an inquiry while a correspondence team prepares a written response after review. A case record might include the reported amount and the date a statement was sent; a written response must not turn an unverified report into a finding. The FTC sample asks for a disputed amount, charge date and explanation. Those fields help describe an issue but cannot prove how an account was processed.\n\nIn insurance or benefits administration, an incoming request may require gathering documents before any response is approved. A representative may record what the caller needs and request a review; a clerk may prepare a letter reflecting what the records actually support. The exact work and regulated duties vary by organization. Ask which source controls the answer and who may communicate a decision.\n\nIn retail or a service center, the representative may receive a delivery or billing complaint and create a case, while another worker writes a follow-up. Employers can combine those activities. A useful handoff names the question, document source, unresolved item and reviewer; it avoids reproducing unnecessary personal data. A case closed on a screen should not be assumed to have a sent written response unless the dispatch record confirms it.\n\nCorrespondence work can involve sustained reading, writing deadlines and revising drafts after review. Service work can involve continuous calls or chats, emotional conversations and switching between screens. Either job may require accuracy under time pressure. Ask about queue volume, schedule, accessibility, breaks, approved privacy practices, training and how a supervisor coaches mistakes rather than relying on a job title.\n\nFor a clerk opening, ask what portion of work is original investigation versus template editing and how complex correspondence is reviewed. For a representative opening, ask what proportion is live contact versus back-office follow-up, which issues can be resolved directly and who authorizes adjustments. Ask for a simulated or de-identified example of a case handoff; do not request private customer records.\n\nCompare same-area offers by guaranteed base, paid hours and weeks, and list incentives, overtime, benefits and equipment costs separately. Ask whether difficult cases, quality review and approved written work count toward the employer's grade or progression. If a new hire mostly follows scripts, ask what supervised core work and training can lead to additional responsibility; the answer is specific to the employer.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who verifies transactions and approves the written response?"
+    ],
+    "crossTrackNote": "A paper inquiry is not a filed dispute or account decision.",
+    "offlinePrintHint": "Bring these questions to an employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Written reply",
+        "summary": "Separate the reported concern from a verified outcome.",
+        "interviewQuestions": [
+          "Who approves a reply?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Intake",
+        "summary": "Record the customer’s reported issue and missing facts.",
+        "interviewQuestions": [
+          "Who verifies records?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Evidence",
+        "summary": "Collect the source and response history.",
+        "interviewQuestions": [
+          "Who reviews evidence?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Escalation",
+        "summary": "Route a question without promising an outcome.",
+        "interviewQuestions": [
+          "Who authorizes adjustments?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Writing",
+        "summary": "Ask about review and backlogs.",
+        "interviewQuestions": [
+          "How are deadlines set?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Live contact",
+        "summary": "Ask about calls and chats.",
+        "interviewQuestions": [
+          "What is the queue volume?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Privacy",
+        "summary": "Ask about written templates.",
+        "interviewQuestions": [
+          "Who accesses records?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Training",
+        "summary": "Ask about onboarding.",
+        "interviewQuestions": [
+          "How are escalations coached?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a billing inquiry handoff",
+    "summary": "Read the FTC sample dispute letter and the O*NET task page for your chosen role. Choose one track and spend about five minutes on paper. This example uses credit-card terminology, but no actual account or consumer exists.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "FTC sample dispute letter",
+        "href": "https://consumer.ftc.gov/articles/sample-letter-disputing-credit-and-debit-card-charges",
+        "note": "Amount, date and explanation; credit and debit protections differ."
+      },
+      {
+        "label": "Correspondence clerk tasks",
+        "href": "https://www.onetonline.org/link/details/43-4021.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Customer service representative tasks",
+        "href": "https://www.onetonline.org/link/details/43-4051.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated customer reports two entries of $85 and requests an explanation. The transaction dates, order identities, posting status, first statement date, adjustment history and actual authorization are unknown. Lee approves paper drafts and each writer corrects their own. No login, customer contact, dispatch, refund, account change or dispute submission is authorized.",
+    "taskA": {
+      "title": "Track A · Written response",
+      "instruction": "Write Lee a correspondence note citing the FTC and a role task. State the two reported entries and total, name two missing facts, and request review before any written response. Explain why equal values do not establish a duplicate charge."
+    },
+    "taskB": {
+      "title": "Track B · Inquiry intake",
+      "instruction": "Write Lee a customer-service intake note citing the FTC and a role task. State the reported entries and total, name two missing facts, and propose a paper handoff for transaction review. Explain why the report does not authorize a refund or establish two settled charges."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common and your chosen track checks.",
+    "rubricItems": [
+      "Common: Address Lee, cite FTC and the role task, state two $85 entries and their $170 total, and name two unknowns.",
+      "Common: Lee approves paper drafts and each writer corrects their own. No login, customer contact, dispatch, refund, account change or dispute submission is authorized.",
+      "Track A: Request review before any written response and explain why equal amounts do not establish a duplicate charge.",
+      "Track B: Route a paper transaction-review request and explain why the report establishes neither two settled charges nor a refund."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Lee, the FTC sample asks for the disputed amount, date and explanation; O*NET describes preparing correspondence. The customer reports two $85 entries, totaling $170 in listed entries. Their posting status and order identities are unknown, so equal figures do not establish a duplicate charge. Please request authorized review before a written answer. You approve this draft and I correct it. No login, customer contact, dispatch, refund, account change or dispute submission is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Lee, the FTC sample identifies amount, date and the reason for dispute; O*NET describes handling customer inquiries. The customer reports two $85 entries, or $170 in listed entries. The charge dates and adjustment history are unknown; this does not show both settled or authorize a refund. I would route a paper request for transaction review. You approve this draft and I correct it. No login, customer contact, dispatch, refund, account change or dispute submission is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Correspondence Clerks",
+        "href": "/en/career/jobs/correspondence-clerks"
+      },
+      {
+        "label": "Customer Service Representatives",
+        "href": "/en/career/jobs/customer-service-representatives"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which career pays more nationally?",
+      "answer": "May 2025 OEWS employee medians were $46,800 for correspondence clerks and $44,770 for customer service representatives, a $2,030 difference. Their distributions overlap and do not predict an individual offer."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting wages?",
+      "answer": "No. OEWS includes employees across experience and employers. Ask about the actual starting rate, guaranteed hours, paid training and benefits."
+    },
+    {
+      "id": "3",
+      "question": "Do the figures include overtime or benefits?",
+      "answer": "OEWS excludes overtime premiums, shift differentials, employer benefits, nonproduction bonuses and self-employed earnings; certain production bonuses and commissions are included. Compare actual hours, incentives and benefits separately."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare compensation and progression?",
+      "answer": "Compare same-area offers using guaranteed hourly base or salary and paid weeks. List variable incentives and overtime separately and ask whether they are guaranteed. Ask how complex written replies, inquiry resolution and quality-review responsibilities enter the employer’s grade and advancement process. If the role starts with scripts, ask how supervised core deliverables and paid training lead to more responsibility rather than assuming a wage ceiling. For an hourly offer, multiply guaranteed hourly base by guaranteed paid hours per week and paid weeks; compare with any written salary, and list employer benefits and variable premiums separately."
+    },
+    {
+      "id": "5",
+      "question": "Do customer service representatives write responses?",
+      "answer": "Some roles include written replies; others route cases to a correspondence team. Ask who verifies records, who approves a response and which channels the job covers."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these careers in 2026?",
+      "answer": "In 2026, Zendesk describes Auto assist generating suggested ticket replies, macros and actions. An agent can review and edit a suggested reply or dismiss it; Zendesk also notes that some pre-approved, low-risk actions can run automatically. Workers still need to verify the records, protect access and follow their organization’s approval rules. NIST cautions that generated content and citations can be wrong; a suggestion does not prove a charge or forecast either job’s disappearance."
+    },
+    {
+      "id": "7",
+      "question": "Which role fits me?",
+      "answer": "Compare sustained written investigation and review with live inquiries, rapid handoffs and follow-up. Ask about actual channels, queue sizes, supervision and work authority."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Occupational and consumer sources",
+      "links": [
+        {
+          "label": "Correspondence tasks",
+          "href": "https://www.onetonline.org/link/details/43-4021.00"
+        },
+        {
+          "label": "Customer service tasks",
+          "href": "https://www.onetonline.org/link/details/43-4051.00"
+        },
+        {
+          "label": "Correspondence wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4021.00"
+        },
+        {
+          "label": "Customer service wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4051.00"
+        },
+        {
+          "label": "FTC sample dispute letter",
+          "href": "https://consumer.ftc.gov/articles/sample-letter-disputing-credit-and-debit-card-charges"
+        },
+        {
+          "label": "California debt collectors",
+          "href": "https://dfpi.ca.gov/regulated-industries/debt-collection-licensee/"
+        },
+        {
+          "label": "NYC debt collection agencies",
+          "href": "https://www.nyc.gov/site/dca/businesses/license-checklist-debt-collection-agency.page"
+        },
+        {
+          "label": "BLS education assignments",
+          "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+        },
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "NIST generative AI profile",
+          "href": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+        },
+        {
+          "label": "CFPB credit-card billing guide",
+          "href": "https://www.consumerfinance.gov/consumer-tools/credit-cards/how-to-fix-mistakes-in-your-credit-card-bill/"
+        },
+        {
+          "label": "Zendesk Auto assist ticket workflow",
+          "href": "https://support.zendesk.com/hc/en-us/articles/7051314237466-Using-auto-assist-to-solve-tickets"
+        },
+        {
+          "label": "California DFPI debt collection licensing notice",
+          "href": "https://dfpi.ca.gov/wp-content/uploads/sites/337/2021/04/DC-FINAL-Notice-Filed-with-OAL-04-08-2021.pdf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,568 @@
+{
+  "pairId": "compliance-managers-vs-environmental-compliance-inspectors",
+  "locale": "en",
+  "title": "Compliance Managers vs. Environmental Compliance Inspectors: Close an Internal Action or Review the Evidence?",
+  "shortTitle": "Compliance Managers vs. Environmental Compliance Inspectors",
+  "description": "Compare compliance management and environmental inspection, grouped wages, preparation and evidence boundaries.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A facility's internal tracker marks a water-monitoring action complete, but the supporting record does not establish whether a regulator reviewed it. The compliance manager can coordinate the company's evidence and follow-up. An environmental compliance inspector can review conditions and records under the authority assigned to the inspection. An internal status label and an agency determination answer different questions.\n\nCompliance managers plan and coordinate an organization's work to meet ethical or regulatory standards. Environmental compliance inspectors examine activities and documentation against the requirements governing an assigned program. The two roles may interact during an inspection or corrective action, but the employer, regulatory authority and project determine who can request, approve or close a particular item.\n\nFermatMind ranks the occupational interest vectors as Holland CES for compliance managers and Holland CIR for environmental compliance inspectors. O*NET separately publishes CE and CIR, respectively. These patterns describe interests, not inspection authority or qualifications.\n",
+    "roleA": {
+      "badgeTitle": "Compliance manager",
+      "riasecLabel": "Holland CES",
+      "aliases": "Compliance manager, compliance director, regulatory manager",
+      "keywords": "Controls, records, corrective action, management"
+    },
+    "roleB": {
+      "badgeTitle": "Environmental compliance inspector",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Environmental inspector, compliance inspector, environmental investigator",
+      "keywords": "Permit, evidence, inspection, monitoring"
+    },
+    "interviewBoundaryTitle": "Who can close the issue?",
+    "interviewBoundaryQuestions": [
+      "Who approves internal corrective action?",
+      "Which agency or program has authority to make an inspection finding?"
+    ],
+    "riasecBoundaryNote": "FermatMind vector rankings and O*NET interest codes describe interests, not regulatory authority."
+  },
+  "topology": {
+    "title": "One monitoring record, two reviews",
+    "summary": "A simulated monitoring discrepancy is reviewed internally and by a designated inspection reviewer.",
+    "ariaLabel": "Internal compliance and environmental inspection handoff",
+    "leftZoneTitle": "Compliance manager",
+    "leftSteps": [
+      {
+        "title": "Identify",
+        "detail": "Record the simulated sample and asserted limit."
+      },
+      {
+        "title": "Request",
+        "detail": "Ask the internal owner for permit and lab support."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Preserve the company record and unresolved questions."
+      }
+    ],
+    "centerZoneTitle": "Shared record",
+    "upperBridge": {
+      "title": "Arithmetic",
+      "line1": "12 mg/L minus 10 mg/L is 2 mg/L.",
+      "line2": "Both values are simulated."
+    },
+    "lowerBridge": {
+      "title": "Unknowns",
+      "line1": "The real permit, sampling and averaging basis are missing.",
+      "line2": "An internal ticket does not prove regulator closure."
+    },
+    "rightZoneTitle": "Inspector",
+    "rightSteps": [
+      {
+        "title": "Receive",
+        "detail": "Review the same paper discrepancy."
+      },
+      {
+        "title": "Question",
+        "detail": "Request the permit and laboratory record."
+      },
+      {
+        "title": "Qualify",
+        "detail": "Do not infer an agency finding from the simulation."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "A compliance manager may work in many industries, not only environmental programs. Inspectors may focus on water, air, waste or another regulated area, and their employers and authority vary. Ask what the particular position can decide, who reviews the work and which records or training are available.",
+    "roleAColumn": "Compliance manager",
+    "roleBColumn": "Environmental compliance inspector",
+    "expandButtonLabel": "Show 3 more rows: work cost, preparation and authority",
+    "collapseButtonLabel": "Hide 3 rows: work cost, preparation and authority",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main purpose",
+        "roleA": "Coordinate internal controls, investigations and follow-up.",
+        "roleB": "Review environmental conditions and records within assigned authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Work product",
+        "roleA": "An internal corrective-action record, training plan or management report.",
+        "roleB": "An inspection record, evidence summary or agency follow-up.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Policies, control owners, operating records and prior actions.",
+        "roleB": "Current permit conditions, field observations, monitoring data and supporting records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Control registers, document systems, audit schedules and spreadsheets.",
+        "roleB": "Permit files, field checklists, monitoring reports and sampling records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Operations, legal, leadership, environmental staff and contractors.",
+        "roleB": "Facility representatives, agency supervisors, technical specialists and counsel.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Competing deadlines, incomplete records and coordination across departments.",
+        "roleB": "Travel, field conditions, documentation and disputed facts.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "Employer-specific industry, audit, policy and management experience.",
+        "roleB": "Program-specific science or regulatory preparation, field training and authorization.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "Closing an internal ticket does not itself establish agency closure.",
+        "roleB": "A job title or paper scenario does not authorize site entry or enforcement.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A monitoring record and a closed ticket",
+    "summary": "A simulated monitoring worksheet lists a sample maximum of 12 mg/L and an asserted permit maximum of 10 mg/L, an arithmetic difference of 2 mg/L. An internal company tracker says complete, but no agency review is supplied.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "The manager asks an internal environmental owner for the permit and laboratory support, then shares the unresolved paper record with a designated inspector-oriented reviewer. The actual permit, sample, units verification and averaging basis are unknown.",
+    "triggerCaveat": "No real sampling, filing, site contact, inspection, enforcement or regulatory closure is authorized.",
+    "rows": [
+      {
+        "stage": "Internal record",
+        "roleLabel": "Compliance manager",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated values differ by 2 mg/L and the company ticket says complete.",
+        "openGaps": "The permit, laboratory record and controlling averaging basis are missing.",
+        "actionAndApproval": "Ask the internal owner to locate source records without asserting closure."
+      },
+      {
+        "stage": "Inspection review",
+        "roleLabel": "Environmental compliance inspector",
+        "tone": "roleB",
+        "verifiedFacts": "The historical EPA form distinguishes sample measurement from permit requirements.",
+        "openGaps": "No actual permit, sample or agency decision is supplied.",
+        "actionAndApproval": "Pose a neutral request to the designated reviewer without issuing a finding."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Check the paper handoff",
+    "recoveryAcceptanceCriteria": "Both notes preserve units and unknowns, and the responsible reviewer obtains the governing permit and records before any actual determination. A paper ticket does not establish agency closure.",
+    "defenseLayerNote": "EPA Form 3320-1 Rev. 3/99 is a historical blank form and learning source, not a current permit or legal finding."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and public authority",
+    "summary": "Compare broader employee groups, program-specific qualifications and job duties.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $74,300, $102,880, $141,900, $186,300 and $238,270 for Managers, All Other, the broad group O*NET uses for compliance managers. For Compliance Officers, the broader group used for environmental compliance inspectors, the corresponding points were $48,220, $61,280, $80,730, $109,010 and $133,720. These are not distributions for only the two specialties. The compliance officer group's 90th percentile exceeds the manager group's 25th percentile even though the manager-group median is higher.\n\nOEWS describes wage and salary employees and excludes self-employed earnings and overtime pay. A private employer, government agency or contractor can offer different base pay, retirement, insurance, leave, travel reimbursement and training support. Ask about the actual role, grade, guaranteed hours, field travel and who pays for required training. A national median is not an entry wage or a promise that a manager title will pay more than every inspection role. OEWS excludes employer benefit costs, shift differentials and nonproduction bonuses while including certain production bonuses and commissions. A private compliance offer may specify annual salary or hourly base and employer-specific incentive pay; a public inspection vacancy may use a stated agency grade and salary range. Travel reimbursement, shift premiums, overtime, benefits and bonuses depend on employer rules and the written offer; list them separately rather than treating them as guaranteed.\n\nCompare same-city offers at a similar level by calculating guaranteed base pay for scheduled annual hours, then list benefits, commuting, travel and paid training separately. Treat overtime and variable bonuses as scenarios rather than guaranteed pay. Include education costs after grants, borrowing, earnings during preparation and a delayed-hiring scenario. Ask how the employer credits experience or credentials and what evidence is required for promotion. For illustration, five paid years at $65,000 less $4,000 net tuition equals $321,000 gross wages less tuition. One unpaid year followed by four paid years at $75,000 less $10,000 net tuition equals $290,000 on that limited basis. These invented examples omit taxes, benefits, living costs, borrowing and wage changes and are not predicted offers or after-tax income.",
+    "certs": [
+      {
+        "name": "California environmental scientist LEAP route",
+        "officialScope": "California's Environmental Scientist LEAP exam bulletin is an alternative examination and appointment route for people with disabilities who meet the bulletin’s criteria, including LEAP eligibility certification through the California Department of Rehabilitation and the stated education qualifications. It does not define every environmental compliance job or ordinary recruitment pathway. Some positions identified in the bulletin may require California Environmental Health Specialist registration. Read the relevant announcement and ask the hiring authority about your circumstances.",
+        "workplaceBoundary": "This specific LEAP bulletin does not define all environmental jobs or ordinary recruitment.",
+        "verificationTips": "Check eligibility, education and position-specific registration with the hiring agency.",
+        "officialLinks": [
+          {
+            "label": "California LEAP exam bulletin",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=3093"
+          }
+        ]
+      },
+      {
+        "name": "New York environmental trainee",
+        "officialScope": "New York's Environmental Program Specialist Trainee 1 title lists qualifying fields of study and training for that particular state position. Its responsibilities can include support for environmental programs and reviewing regulated activities. A state trainee title is an example of a pathway, not a nationwide job requirement. Compare actual vacancies, location, field duties and the process for gaining program-specific authority.",
+        "workplaceBoundary": "The named state trainee title is not a nationwide requirement.",
+        "verificationTips": "Ask the hiring agency about the actual title, qualifying degree and training.",
+        "officialLinks": [
+          {
+            "label": "New York environmental trainee title",
+            "href": "https://www.cs.ny.gov/pco/pco-title-details/title-info.cfm?jobcode=1631110&type=Select"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the assignment",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Authority",
+        "question": "Who reviews and signs a formal finding?"
+      },
+      {
+        "label": "Training",
+        "question": "Which program-specific field training and credentials are required?"
+      },
+      {
+        "label": "Workload",
+        "question": "How are travel, reporting and paid training handled?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper portfolio",
+    "summary": "Use historical public documents and simulated records; do not sample, inspect, contact or file.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Compliance management",
+        "badge": "Internal control",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET compliance-manager Tasks. Create a paper control register with one simulated issue, owner, evidence field and review question. Cite one task and mark the issue unresolved."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read historical EPA Form 3320-1 Rev. 3/99 instructions 5–9 and the blank form. Make a source card naming sample and permit rows, units and frequency; cite both pages and state that the form is not an actual permit."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read EPA’s NPDES inspection manual. Draft a paper document-request checklist for a simulated monitoring program with a permit, laboratory record, owner and two missing-information questions. Do not contact a facility or determine compliance."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California’s environmental scientist LEAP bulletin and New York’s Environmental Program Specialist Trainee 1 description. Make a comparison card with each specific title, one entry condition and one question for the hiring agency; do not infer a universal license. The LEAP example is an alternative route for people with disabilities meeting the bulletin’s eligibility conditions, including Department of Rehabilitation certification; compare it with the specific New York announcement, not with every ordinary recruitment path."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Environmental inspection",
+        "badge": "Inspection",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET environmental inspector Tasks. Create a paper role card with three tasks, one program-specific authority question and two training questions; do not claim inspection authority."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read EPA Form 3320-1 instructions 5–9 and the blank form. Label sample measurement, permit requirement, units and frequency in a paper source card; explain why an averaging period must come from the actual permit."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read EPA’s NPDES inspection manual. Create a simulated evidence handoff naming a permit, source record, designated reviewer and two missing items. Do not conduct an inspection, contact a facility or issue a finding."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the EPA RCRA compliance monitoring strategy’s inspector training discussion and the New York trainee title. Compare one program-specific training or credential requirement with one state hiring condition, cite both sources and state that neither is universal."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare working contexts",
+    "summary": "In a water-discharge stream, a compliance manager may coordinate an operating team, laboratory records and a reporting schedule. An inspector may compare an NPDES permit, Discharge Monitoring Report entries and supporting records. EPA's NPDES inspection manual describes documentation and includes sample report and chain-of-custody forms. The actual permit and current procedures define what must be collected and reviewed. A form's labels alone cannot decide whether a facility complied.\n\nIn a hazardous-waste stream, a company may track personnel training, waste identification, storage records and corrective actions. An EPA-authorized inspector may review relevant RCRA records and conditions within the assignment. The agency's program strategy discusses inspector credentials and training, while states can implement their own authorized programs. A career candidate should ask which waste activities the role covers, whether site work is expected and who evaluates or signs a finding.\n\nIn a general management stream, a compliance manager may maintain a control register, assign owners and follow up on overdue actions across departments. An effective record identifies the requirement, evidence, responsible person and review date. The manager's job may involve explaining uncertainty to leadership and testing whether a correction works, not just changing a ticket to “closed.” Ask how the organization escalates unresolved issues and whether the role has access to the relevant records.\n\nA compliance manager may spend time in meetings, analyzing records, interviewing staff and preparing management reports. Deadlines can collide when multiple sites or regulators need information. A role with a broad title may have little authority over budget or staff; another may supervise a team. Ask who owns corrective actions, how management responds to findings and whether the position has technical support.\n\nAn environmental inspector may prepare by reviewing prior reports, travel to a site, document observations, interview personnel and organize evidence. Some assignments involve sampling or safety training; others focus on records or a particular program. Field conditions, travel time and the need to distinguish an observation from an inference are part of the work. Ask how a new employee is supervised and how a disputed finding is reviewed.\n\nBoth roles need judgment and clear communication. A person can move between them, bringing knowledge of permits and records, but internal company authority is different from agency inspection authorization. Before changing roles, identify the training, credential or hiring requirements for the actual employer and practice explaining the limits of what your evidence supports.\n\nFor a compliance job, ask for an example of an issue that remained open after the initial fix. What evidence demonstrated the fix worked, who reviewed it and how was recurrence monitored? Find out whether the role can request records and has time to test corrective actions. A position that only enters closure dates may provide less exposure to investigation than its title suggests; ask for an explicit development plan if that experience matters to you.\n\nFor an inspection role, ask which environmental program applies, whether field visits and sampling are included and what the training sequence looks like. Who determines site access, how are safety concerns escalated and who reviews a report before it becomes an agency record? Check whether travel and training time are paid and whether the position requires a specific degree, license or appointment.\n\nA prospective student should ask a school about relevant coursework, supervised experience, total costs and how graduates qualify for the jobs they seek. A credential may demonstrate learning, but it does not automatically authorize a regulatory inspection or satisfy every employer's requirements. Confirm the actual pathway with the agency or employer before spending money.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Corrective action",
+        "summary": "Assign an internal owner and evidence.",
+        "interviewQuestions": [
+          "Who tests a correction?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Inspection records",
+        "summary": "Compare an actual permit and monitoring data.",
+        "interviewQuestions": [
+          "Who signs a finding?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Control register",
+        "summary": "Preserve follow-up and approval history.",
+        "interviewQuestions": [
+          "How are overdue issues escalated?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Field evidence",
+        "summary": "Distinguish observation from inference.",
+        "interviewQuestions": [
+          "What field training is provided?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Deadlines",
+        "summary": "Ask about competing reporting needs.",
+        "interviewQuestions": [
+          "Who prioritizes work?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Travel",
+        "summary": "Ask about field and site conditions.",
+        "interviewQuestions": [
+          "Is travel time paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Preparation",
+        "summary": "Ask about industry experience.",
+        "interviewQuestions": [
+          "Which credentials are required?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Authority",
+        "summary": "Ask about agency delegation.",
+        "interviewQuestions": [
+          "What program training is required?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews the evidence and determines the official case status?"
+    ],
+    "crossTrackNote": "A simulated form and internal ticket are not a legal or regulatory determination.",
+    "offlinePrintHint": "Bring these questions to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a monitoring-record review",
+    "summary": "Spend about five minutes on one track. Read EPA Form 3320-1 instructions 5–9 and blank form, and your O*NET tasks.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "EPA Form 3320-1 Rev. 3/99",
+        "href": "https://www.epa.gov/sites/default/files/2015-09/documents/dmr.pdf",
+        "note": "Instructions p.1 and blank form p.2."
+      },
+      {
+        "label": "Compliance manager tasks",
+        "href": "https://www.onetonline.org/link/details/11-9199.02",
+        "note": "Track A."
+      },
+      {
+        "label": "Environmental inspector tasks",
+        "href": "https://www.onetonline.org/link/details/13-1041.01",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated worksheet for one simulated monitoring period shows a sample maximum concentration of 12 mg/L and an asserted permit maximum of 10 mg/L. Both numbers are invented; the permit, laboratory record, sampling frequency, units verification and controlling averaging basis are not provided. A company ticket says “complete,” but no regulator review or approval is supplied. Lead Morgan Lee approves paper drafts; each writer corrects their own. No actual sample, filing, contact, permit interpretation, inspection, enforcement or closure is authorized.",
+    "taskA": {
+      "title": "Track A · Internal note",
+      "instruction": "Write Lee an internal compliance manager note citing the EPA form and an O*NET task. Calculate the arithmetic difference in mg/L, identify two missing records or facts, propose a paper follow-up with an internal owner and explain why a company ticket alone does not prove regulatory closure. Do not declare the actual discharge compliant or noncompliant."
+    },
+    "taskB": {
+      "title": "Track B · Inspector note",
+      "instruction": "Write Lee an inspector-oriented paper note citing the same form and an O*NET task. Compute the difference and list two missing records needed before interpreting the asserted limit. Formulate a neutral request for a designated reviewer; explain why the simulation and closed company ticket do not establish an agency finding. Distinguish Lee's paper approval from your correction."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common checks and your chosen track checks.",
+    "rubricItems": [
+      "Common: Address Lee, cite the EPA form and your O*NET task, calculate 2 mg/L, give two unknowns and preserve uncertainty.",
+      "Common: Lee approves the paper note and its writer corrects it. No actual sampling, filing, contact, permit interpretation, inspection, enforcement or closure is authorized.",
+      "Track A: Name an internal owner and follow-up; the company ticket does not prove regulatory closure.",
+      "Track B: Ask a neutral review question and do not claim an agency finding or legal compliance."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: Simulated 12 mg/L minus an asserted 10 mg/L is 2 mg/L. EPA Form 3320-1 separates sample measurement and permit requirement fields; O*NET includes identifying compliance issues. Ask the internal owner for the actual permit and laboratory support, including averaging period. The company ticket does not prove regulator closure. Escalate gaps. Lee approves this paper note; its writer corrects it. No actual sampling, filing, contact, permit interpretation, inspection, enforcement or closure is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "To Morgan Lee: The simulated values differ by 2 mg/L. EPA Form 3320-1 separates sample and permit fields, units and frequency; O*NET includes preparing inspection records. Can the reviewer obtain the permit and laboratory record, including averaging basis and unit verification? The company ticket does not establish an agency finding. Escalate gaps. Lee approves this paper note; its writer corrects it. No actual sampling, filing, contact, permit interpretation, inspection, enforcement or closure is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Compliance Managers",
+        "href": "/en/career/jobs/compliance-managers"
+      },
+      {
+        "label": "Environmental Compliance Inspectors",
+        "href": "/en/career/jobs/environmental-compliance-inspectors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which job pays more nationally?",
+      "answer": "The 2025 median for Managers, All Other was $141,900 and for Compliance Officers was $80,730. Each figure is for a broader employee category than the named specialty."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting salaries?",
+      "answer": "No. National medians include workers at different levels and locations. Ask about the actual grade, guaranteed hours, benefits and field travel."
+    },
+    {
+      "id": "3",
+      "question": "Are independent consulting earnings included?",
+      "answer": "No. OEWS excludes self-employed earnings; compare consulting revenue after costs separately from an employee offer."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare preparation costs?",
+      "answer": "Compare same-city, same-level offers by guaranteed annual salary or hourly base, actual paid hours, public grade where applicable, benefits and training. Calculate hourly base using guaranteed weekly hours and paid weeks. List overtime, shift premiums, travel reimbursement and bonuses separately and ask which are payable or guaranteed under each employer’s policy. Ask how the employer grades internal control ownership, inspection credentials and experience, and what qualifies for a raise. If a role only enters closure dates, ask whether supervised evidence review, control testing or field documentation is available. Written duties and progression matter more than a broad national percentile."
+    },
+    {
+      "id": "5",
+      "question": "Can a compliance manager become an inspector?",
+      "answer": "Related records and regulatory knowledge can help, but the hiring agency determines its education, training, credential and authorization requirements. A company title does not convey agency inspection authority."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace either job in 2026?",
+      "answer": "AI assistance does not establish that either job will be replaced in 2026. Copilot in Word can summarize an electronic document and answer questions about it when subscription and organization settings allow. A worker could use it on an approved public rule; this does not establish employer adoption. Verify the source and context, protect sensitive information and leave decisions to authorized people. A generated summary does not establish compliance or authorize an inspection."
+    },
+    {
+      "id": "7",
+      "question": "Which path fits me?",
+      "answer": "Compare whether you want to coordinate an organization's controls or document environmental conditions under an agency's program. Speak with practitioners and ask about their actual work, schedule and decision rights.\n\nSources: O*NET occupation and wage tables; EPA Form 3320-1, NPDES inspection manual and RCRA strategy; California and New York civil service materials."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Occupational, environmental and state sources",
+      "links": [
+        {
+          "label": "Compliance manager tasks",
+          "href": "https://www.onetonline.org/link/details/11-9199.02"
+        },
+        {
+          "label": "Environmental inspector tasks",
+          "href": "https://www.onetonline.org/link/details/13-1041.01"
+        },
+        {
+          "label": "Broad manager wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.02"
+        },
+        {
+          "label": "Broad compliance officer wages",
+          "href": "https://www.onetonline.org/link/localwages/13-1041.01"
+        },
+        {
+          "label": "BLS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "EPA historical DMR form",
+          "href": "https://www.epa.gov/sites/default/files/2015-09/documents/dmr.pdf"
+        },
+        {
+          "label": "EPA NPDES inspection manual",
+          "href": "https://www.epa.gov/compliance/compliance-inspection-manual-national-pollutant-discharge-elimination-system"
+        },
+        {
+          "label": "EPA RCRA monitoring strategy",
+          "href": "https://www.epa.gov/system/files/documents/2021-12/rcracms.pdf"
+        },
+        {
+          "label": "California LEAP bulletin",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=3093"
+        },
+        {
+          "label": "New York trainee title",
+          "href": "https://www.cs.ny.gov/pco/pco-title-details/title-info.cfm?jobcode=1631110&type=Select"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

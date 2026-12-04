@@ -1,0 +1,612 @@
+{
+  "pairId": "fashion-designers-vs-tailors-dressmakers-and-custom-sewers",
+  "locale": "en",
+  "title": "Fashion Designers vs. Tailors: Design a Range or Fit One Wearer?",
+  "description": "Compare fashion design and tailoring through garments, U.S. wages, training, fit decisions, and a practical paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A store needs a top that can be offered in several sizes. A customer brings in a top that pulls at the shoulder and asks for a better fit. A fashion designer develops a style and specifications for a product or costume; a tailor, dressmaker or custom sewer measures, makes or alters clothing to a wearer's requirements. These are overlapping occupations: a tailor can also design a custom garment, and a designer may make or fit samples. The question is which delivery you want to own and for whom.",
+    "roleA": {
+      "badgeTitle": "Fashion designer",
+      "riasecLabel": "Holland A · R · E",
+      "aliases": "Apparel designer, costume designer, product developer",
+      "keywords": "Silhouette · tech pack · sample"
+    },
+    "roleB": {
+      "badgeTitle": "Tailor, dressmaker or custom sewer",
+      "riasecLabel": "Holland R · A · C",
+      "aliases": "Tailor, dressmaker, custom sewer",
+      "keywords": "Measurement · pattern · fitting"
+    },
+    "interviewBoundaryTitle": "Ask who owns the garment decision",
+    "interviewBoundaryQuestions": [
+      "Will I develop a style and revise the sample, or primarily prepare artwork to another person’s specifications?",
+      "Will I meet the wearer and perform fittings, or receive alterations already marked by someone else?"
+    ],
+    "riasecBoundaryNote": "Holland labels describe occupational interests, not competence or a hiring decision. These three axes follow the six-axis release; they do not replace the separate short interest codes."
+  },
+  "topology": {
+    "title": "One top, two paths from idea to delivery",
+    "summary": "The shared object is a fitted top. A product team evaluates a style across a size range; an individual service starts with one wearer and their garment. The actual organization and agreement determine approval.",
+    "ariaLabel": "Design and tailoring pathways",
+    "leftZoneTitle": "Design for a range",
+    "leftSteps": [
+      {
+        "title": "Brief",
+        "detail": "Define intended wearer, function, silhouette and price constraints in a brief that another team member can read."
+      },
+      {
+        "title": "Specify",
+        "detail": "Translate the concept into a drawing and a measurement specification, with material and construction questions visible."
+      },
+      {
+        "title": "Review",
+        "detail": "Compare the sample against the brief and document revisions for the authorized product decision-maker."
+      }
+    ],
+    "centerZoneTitle": "Shared top and fit evidence",
+    "upperBridge": {
+      "title": "Send",
+      "line1": "Style and sample specification",
+      "line2": "Record the measurement point and version"
+    },
+    "lowerBridge": {
+      "title": "Return",
+      "line1": "Fitting observations and open questions",
+      "line2": "Route proposed changes to the assigned approver"
+    },
+    "rightZoneTitle": "Fit for a wearer",
+    "rightSteps": [
+      {
+        "title": "Consult",
+        "detail": "Clarify the wearer’s use, desired appearance, deadline and the boundaries of the requested service."
+      },
+      {
+        "title": "Measure",
+        "detail": "Record measurements and observations, inspect the garment and its construction, and distinguish a client preference from a measured fact."
+      },
+      {
+        "title": "Agree",
+        "detail": "Explain available options and uncertainty; agree on a fitting and scope before an authorized maker works on the garment."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the actual work",
+    "summary": "Use these eight dimensions to look beyond a job title. A hybrid position can include design, making and fitting; ask which output the employee actually owns.",
+    "roleAColumn": "Fashion designer",
+    "roleBColumn": "Tailor or custom sewer",
+    "expandButtonLabel": "Show 3 more rows: education, schedule and development",
+    "collapseButtonLabel": "Hide education, schedules and development",
+    "hybridRoleNote": "A custom dressmaker can design and construct an individual garment; the occupation descriptions overlap.",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Main output",
+        "roleA": "A style proposal, specification and sample comments communicate a repeatable product; a costume designer may instead support a particular production and character.",
+        "roleB": "A made, repaired or adjusted garment and an agreed fitting outcome serve a wearer or a production’s needs. A custom maker can contribute to the design as well.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "Employers and work streams",
+        "roleA": "Apparel and accessory businesses, design services and performing arts offer different routes. A collection is one possible workflow, while costume work follows a production brief.",
+        "roleB": "Alteration services, retail stores, custom studios and costume work connect sewing and fitting to different customers and deadlines. Self-employment changes the business responsibilities.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "Use a sketch, tech pack, measurement chart, fabric swatch and sample. Digital drawing and pattern software can support revisions; actual equipment depends on the employer.",
+        "roleB": "Use a measuring tape, pattern, shears, pins, thread and sewing machine to interpret a garment and carry out an authorized alteration or construction task.",
+        "defaultVisible": true
+      },
+      {
+        "id": "decisions",
+        "dimension": "Responsibility and review",
+        "roleA": "A designer translates an idea into details others can review. The sample review may involve technical design, production and a manager; the title alone does not confer final approval.",
+        "roleB": "The maker checks fit, condition and construction, explains options and obtains agreement on the job. A store or costume shop may place approval with a supervisor or customer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Environment and tradeoffs",
+        "roleA": "A studio or office can involve prolonged computer work, repeated reviews and deadline changes; a sample room or production visit adds hands-on coordination. Ask about the real balance.",
+        "roleB": "Fine sewing, repeated hand movements, close visual work and fittings can be physically demanding. Customer appointments and changing deadlines add communication pressure; ask how workstations and rework are managed.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and transition",
+        "roleA": "BLS identifies a bachelor’s degree as typical entry education. A portfolio must demonstrate decisions and iteration, not just attractive illustrations; a degree does not guarantee a job.",
+        "roleB": "BLS identifies no formal educational credential and moderate-term on-the-job training for this occupational group. An employer can still require a sewing test, experience or particular training.",
+        "defaultVisible": false
+      },
+      {
+        "id": "rhythm",
+        "dimension": "Schedule and delivery cycle",
+        "roleA": "A product calendar connects a brief, sample review and revisions. Different employers set their own collection or production schedules; ask what happens when a sample misses a deadline.",
+        "roleB": "A fitting may lead to a revised appointment or additional work. The shop’s booking policy, garment condition and customer approval shape the delivery date; do not promise a result before inspecting it.",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "Skill development",
+        "roleA": "Look for opportunities to explain material choice, measurement decisions and sample changes, then see the effect on production. Copying a drawing alone does not demonstrate this range.",
+        "roleB": "Look for supervised measuring, fitting, pattern and construction practice alongside repair or hems. A role confined indefinitely to one repetitive operation may give limited evidence for a broader custom-making goal.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A shared garment: decide what the evidence means",
+    "summary": "In this paper scenario, a fitted top feels restrictive when the wearer raises an arm. The observation may concern the individual garment or the style. Neither conclusion follows from a single measurement.",
+    "triggerLabel": "Fitting note: ",
+    "triggerBody": "A simulated wearer reports restricted movement; the garment’s bust circumference and shoulder construction are recorded for review. No production-wide defect has been established.",
+    "triggerCaveat": "The scenario illustrates a handoff rather than prescribing a cut, repair or universal studio approval process.",
+    "rows": [
+      {
+        "stage": "Observe",
+        "roleLabel": "Tailor",
+        "tone": "roleB",
+        "verifiedFacts": "The wearer describes restricted movement in one top.",
+        "openGaps": "The cause, desired adjustment and available seam allowance remain unknown.",
+        "actionAndApproval": "Record the wearer’s concern and inspect the garment. Discuss the proposed service before any work; the actual agreement determines approval."
+      },
+      {
+        "stage": "Review",
+        "roleLabel": "Fashion designer",
+        "tone": "roleA",
+        "verifiedFacts": "The team has one fitting observation and a versioned garment specification.",
+        "openGaps": "Other sizes and samples have not been compared.",
+        "actionAndApproval": "Bring the note to the designated sample reviewer and identify which additional sample or measurement would clarify whether a style change merits consideration."
+      },
+      {
+        "stage": "Confirm",
+        "roleLabel": "Both roles",
+        "tone": "neutral",
+        "verifiedFacts": "A fitting note and specification are available for the agreed review.",
+        "openGaps": "A successful fit or manufacturing change has not yet been demonstrated.",
+        "actionAndApproval": "The person authorized by the customer or organization decides the next step; the assigned maker or team performs only the agreed work."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When is the handoff complete?",
+    "recoveryAcceptanceCriteria": "The recipient, garment and specification version are identified; the observed issue and unknowns are recorded; and the person responsible for the next decision acknowledges them. An actual fitting and agreed review are needed to judge the result.",
+    "defenseLayerNote": "A customer approval for an individual service and a company’s product approval are different decisions. The situation does not establish who has authority in another workplace."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and practical entry",
+    "summary": "Read the national distributions, then compare written offers and the cost of preparing for each role.",
+    "salaryHeading": "What the U.S. wage distributions do and do not say",
+    "salaryBody": "The tailor 90th percentile ($63,670) is above the fashion designer 10th percentile ($39,490): the employee wage distributions overlap. May 2025 U.S. OEWS annual 10th / 25th / median / 75th / 90th percentiles are $39,490 / $51,940 / $80,960 / $106,470 / $146,870 for fashion designers (SOC 27-1022), and $29,920 / $35,230 / $41,640 / $50,200 / $63,670 for tailors, dressmakers and custom sewers (SOC 51-6052). Both are exact occupational categories, same year and country, in dollars per year. The $39,320 difference in medians is a group comparison, not a promised individual pay increase. OEWS covers employees and excludes self-employed workers; its straight-time gross wage excludes overtime premium pay and benefits.\n\nA design offer can specify salary or hourly pay, with any bonus or other compensation governed by the written terms. A shop may quote hourly wages; independent client work may instead be priced per job, from which business costs must be paid. California restricts piece-rate pay for covered garment-manufacturing employees, with a narrowly conditioned collective bargaining exception. Do not treat a customer’s bill as the maker’s take-home earnings. New York’s 2025 employee medians are $98,640 for designers and $60,210 for tailors; California’s tailor median is $44,360, while the O*NET table provides no California designer estimate.\n\nCompare same-city, same-level offers using guaranteed annual base at the same expected hours; list overtime, benefits, commuting, supplies and any variable compensation separately. A design degree can involve tuition and time outside paid work; subtract grants from total educational cost and keep borrowing and repayments visible. A paid training route may provide earlier earnings if you secure a position, but practice time and tools still cost money. For year five, compare cumulative after-tax cash under your own assumptions, including education, interest, wages and unpaid periods. Neither route guarantees a placement or a particular return.",
+    "certs": [
+      {
+        "name": "Training and portfolio",
+        "officialScope": "The BLS typical entry education classifications describe occupational patterns; they are not an individual license or a guarantee of employment.",
+        "workplaceBoundary": "An employer can set its own portfolio, sewing test or educational requirements for a particular opening.",
+        "verificationTips": "Ask to see the actual role requirements and the training or assessment arrangement.",
+        "officialLinks": [
+          {
+            "label": "BLS fashion designers",
+            "href": "https://www.bls.gov/ooh/arts-and-design/fashion-designers.htm",
+            "note": "Education and work."
+          }
+        ]
+      },
+      {
+        "name": "California garment business registration",
+        "officialScope": "California requires registration for covered garment manufacturing for sale or resale. The Labor Commissioner distinguishes a tailor or individual sewing or altering for the person who wears the garment.",
+        "workplaceBoundary": "The distinction concerns business activity and the customer; it is not a nationwide individual occupational license. Other business and tax rules may apply.",
+        "verificationTips": "Check the specific operations with the Labor Commissioner.",
+        "officialLinks": [
+          {
+            "label": "California study guide",
+            "href": "https://www.dir.ca.gov/dlse/Garment/DLSE-Garment-Study-Guide-English.pdf#page=4",
+            "note": "Registration scope and wearer example."
+          }
+        ]
+      },
+      {
+        "name": "New York apparel registration",
+        "officialScope": "New York describes annual registration for apparel manufacturers and contractors; a retailer working directly with a contractor to produce garments can be treated as a manufacturer.",
+        "workplaceBoundary": "The source addresses covered firms and does not establish a universal individual tailor license or resolve every alteration business.",
+        "verificationTips": "Describe the exact business and production arrangement to the state labor department.",
+        "officialLinks": [
+          {
+            "label": "New York apparel industry",
+            "href": "https://dol.ny.gov/apparel-industry",
+            "note": "Manufacturers and contractors."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Before accepting an offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay",
+        "question": "What are guaranteed hours, base pay, overtime rules and deductions?"
+      },
+      {
+        "label": "Skill",
+        "question": "Which fitting, specification or sample decisions will I practice and who reviews them?"
+      },
+      {
+        "label": "Workload",
+        "question": "Who handles client approval, rework and scheduling when a fitting changes the scope?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper-only plan",
+    "title": "Build a 30-day garment portfolio",
+    "summary": "Choose either track and use the public O*NET and NMSU sources linked below. Paper and a pencil are enough; no login, purchased software, customer data, garment or sewing equipment is needed. Each week produces a different page that a reader can check. These are learning samples, not proof of professional qualification.",
+    "tracks": [
+      {
+        "id": "design",
+        "title": "Design a small product range",
+        "badge": "Four weekly outputs",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET designer tasks and write a one-page brief for an imagined fitted top: wearer, use, silhouette, material questions and price constraint. Completion means another reader can identify the intended product and three choices still needing evidence. Cite the occupational source; do not use a real customer’s data."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draw front and back views on paper. Add a mini tech pack with a measurement point, proposed fabric characteristics and construction questions. Completion means both views, a labeled bust measurement point and at least three questions are visible. These are proposals, not a factory-ready pattern."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use NMSU C-228 Table 1 to develop a paper size review for hypothetical 34, 36 and 38-inch busts. Show each body measurement, the source ease range and arithmetic. Completion means an independent reader can reproduce all three ranges and distinguish source values from invented inputs."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a sample review record with a version number, two observations, a question for a technical maker and a decision field assigned to the actual organization’s authorized reviewer. Completion means all fields are present and you explain why a paper review is not evidence of actual fit. Assemble the brief, drawing, size table and review as a four-page learning portfolio."
+          }
+        ]
+      },
+      {
+        "id": "tailor",
+        "title": "Plan an individual garment service",
+        "badge": "Four weekly outputs",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET tailor tasks and NMSU C-220 worksheet. Create a blank intake form for an imagined wearer with purpose, fit preference, deadline, measurement point and garment condition. Completion means all five fields and a privacy-free sample record are present; do not collect real personal measurements."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Using NMSU C-228, draw a paper diagram identifying the bust measurement point and write out a hypothetical body measurement plus the guide’s fitted ease. Completion means units, source, arithmetic and one reason actual fit cannot be inferred are clearly shown. Do not cut a garment or prepare an alteration instruction."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a simulated consultation note for a garment with a stated measurement and an unknown construction. Include the wearer’s desired use, an arithmetic comparison and three checks for a future fitting. Completion means the note distinguishes measured input from assumptions and leaves seam allocation undecided."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a paper fitting and delivery checklist with inspection, client agreement, proposed scope, an open question and a follow-up review field. Completion means all five are present, the approver is identified as dependent on the real agreement, and no sewing or physical fitting is claimed. Assemble four dated pages and explain what hands-on instruction would still be needed."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Select the abilities you want to practice separately from conditions you can accept. These lists are conversation aids, not a combined score or a prediction of success.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "brief",
+        "label": "Explain a design choice",
+        "summary": "Turn a wearer and product brief into a drawing with measurable details.",
+        "interviewQuestions": [
+          "How does a junior designer participate in sample review?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "fit",
+        "label": "Describe a fitting",
+        "summary": "Record a wearer’s request and distinguish an observation from an assumption.",
+        "interviewQuestions": [
+          "Who teaches measuring and evaluates fittings?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "handoff",
+        "label": "Communicate revisions",
+        "summary": "Version a specification and explain the open question to another person.",
+        "interviewQuestions": [
+          "How are changes recorded and approved?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to evaluate",
+    "conditionsOptions": [
+      {
+        "id": "review",
+        "label": "Review cycles",
+        "summary": "Consider deadline changes and feedback on work you developed.",
+        "interviewQuestions": [
+          "Who makes the final sample decision?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "physical",
+        "label": "Fine physical work",
+        "summary": "Consider sustained close vision, repeated hand movements and a sewing workstation.",
+        "interviewQuestions": [
+          "How are workstation adjustments and breaks handled?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "schedule",
+        "label": "Schedule and service",
+        "summary": "Consider appointments, rework, quiet production time and delivery promises.",
+        "interviewQuestions": [
+          "How are urgent alterations assigned and paid?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would a successful first three months look like?"
+    ],
+    "crossTrackNote": "A preference for designing a style can coexist with a desire for hands-on sewing. Investigate the actual mix rather than forcing your answers into one label.",
+    "offlinePrintHint": "Print your selections and bring the unanswered questions to a conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: review one fitted top",
+    "summary": "Choose either track and use the same public measurement guide. The exercise is a simulation on paper; no garment is cut, sewn or fitted. Compare the numbers before considering where a change might go.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "NMSU Pattern Alteration, Guide C-228",
+        "href": "https://pubs.nmsu.edu/_c/C228/",
+        "note": "Table 1, also on page 2 of the linked PDF; the guide concerns women’s fashions."
+      }
+    ],
+    "factSummaryHeading": "Exercise material: ",
+    "factSummarySegments": [
+      {
+        "text": "NMSU’s fitted-garment bust ease is 3–4 inches, added to the body measurement. The imagined wearer has a 36-inch bust. For this simulated top, select a 39.5-inch target circumference; an existing top measures 41.5 inches at the matching point. These are exercise inputs, not measurements from the guide. A second hypothetical size has a 38-inch bust; its sample has not been measured. Construction, fabric behavior and wearer preferences are unknown. Ease is not a guarantee of comfort or fit."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: design specification",
+      "instruction": "Calculate the target range for both hypothetical body sizes. Check the 39.5-inch target and ask one concrete question about a multi-size sample. Identify who would decide the specification in the actual organization; do not invent a measurement for the second sample."
+    },
+    "taskB": {
+      "title": "Track B: individual service",
+      "instruction": "Calculate the difference between the 41.5-inch top and the selected 39.5-inch target. Write a client-facing note explaining what the comparison can and cannot establish. Name a missing fitting detail; do not assign the difference to seams or propose a cut."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Meet the two shared checks and both checks for your selected track. The six-item list contains two shared and two for each track.",
+    "rubricItems": [
+      "Both: Derive 39–40 inches for the 36-inch body and identify 39.5 as within that range.",
+      "Both: Separate the guide’s ease from simulated measurements and avoid claiming actual fit is established.",
+      "Track A: Derive 41–42 inches for the 38-inch body and flag the missing sample measurement.",
+      "Track A: Ask a sample-review question and identify the actual organization’s authorized specification decision-maker as unknown.",
+      "Track B: Calculate the 2-inch difference in the correct direction.",
+      "Track B: Explain the difference and its limits to the customer, ask a fitting question, and do not allocate removal or cut."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "The NMSU fitted range adds 3–4 inches to body bust. At 36 inches the range is 39–40, so the simulated 39.5-inch target lies inside it; at 38 inches it is 41–42. These body and target numbers are exercise inputs, not NMSU measurements. We have no sample measurement for the larger size. Does each sample meet its intended measured specification at the same point? The organization’s authorized decision-maker must review the specification. The calculation alone cannot establish fit or comfort.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "NMSU’s fitted range for a 36-inch bust is 39–40 inches, so the simulated 39.5-inch target lies within it. The existing 41.5-inch top is 2 inches larger than that target. The body, top and target are hypothetical; the guide supplies only the ease range. This difference alone cannot establish actual fit or where fabric could be changed. At a real fitting I would ask about movement and the wearer’s preference, then inspect construction and other dimensions before discussing an authorized alteration."
+  },
+  "tools": {
+    "title": "Choose one useful next step",
+    "summary": "Start with the question you have now; these are separate tools, not a required sequence.",
+    "cards": [
+      {
+        "id": "0",
+        "badge": "Interest",
+        "meta": "Explore",
+        "tone": "roleA",
+        "title": "Holland interest test",
+        "description": "Explore activities you may want to investigate.",
+        "purposeHint": "Use when you have not chosen a direction.",
+        "ctaLabel": "Open",
+        "href": "/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "1",
+        "badge": "Work style",
+        "meta": "Reflect",
+        "tone": "roleB",
+        "title": "Career planning test",
+        "description": "Consider work preferences and conditions.",
+        "purposeHint": "Use when the daily environment is your question.",
+        "ctaLabel": "Open",
+        "href": "/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "2",
+        "badge": "Compare",
+        "meta": "Contrast",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Choose another pair and inspect the tradeoffs.",
+        "purposeHint": "Use when two occupations are already on your list.",
+        "ctaLabel": "Open",
+        "href": "/career/compare"
+      },
+      {
+        "id": "3",
+        "badge": "Record",
+        "meta": "Plan",
+        "tone": "accent",
+        "title": "Interest worksheet",
+        "description": "Record questions and next actions.",
+        "purposeHint": "Use when preparing an interview or conversation.",
+        "ctaLabel": "Open",
+        "href": "/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Fashion designers",
+        "href": "/career/jobs/fashion-designers"
+      },
+      {
+        "label": "Tailors, dressmakers and custom sewers",
+        "href": "/career/jobs/tailors-dressmakers-and-custom-sewers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare compensation beyond the median?",
+      "answer": "Begin with guaranteed salary or hourly wages and expected paid hours; list any bonus separately because it may depend on conditions. Independent custom-work fees are gross business revenue, from which supplies, premises, insurance and unpaid time must be covered. Check whether a target employer considers sample ownership, technical specification, client fitting or construction depth when setting grade and reviewing pay; none proves a particular earnings ceiling. Avoid a position limited indefinitely to copying images or repetitive work if your goal is to develop a complete product or fitting practice. Convert same-city, comparable-level offers into annual guaranteed cash at the same hours, then separately compare overtime, benefits, transport, tools and training costs. Put variable pay and the conditions for earning it in writing."
+    },
+    {
+      "id": "entry",
+      "question": "Do I need a fashion degree to start?",
+      "answer": "A degree is the BLS typical entry education for fashion designers, but an individual employer sets its own hiring requirements. Compare accredited or other programs on net tuition after grants, borrowing, portfolio instruction and time available for paid work. A fashion portfolio can demonstrate a brief, sketch, material reasoning and sample revision. A tailoring role may provide paid on-the-job training, although a shop can require prior sewing ability. Neither the classification nor a credential guarantees a job."
+    },
+    {
+      "id": "design",
+      "question": "Can a tailor also design clothing?",
+      "answer": "Yes. O*NET includes design, making and alteration within the tailor, dressmaker and custom sewer occupational description. A custom dressmaker may discuss a wearer’s desired shape, develop or adapt a pattern and construct a garment. A fashion designer may also make or review samples. Ask what the employer expects rather than assuming that creativity belongs to only one title."
+    },
+    {
+      "id": "states",
+      "question": "Is a personal license required to make or alter garments?",
+      "answer": "The sources here establish business registration rules for covered garment manufacturing in two states, not a universal personal occupational license. California’s Labor Commissioner distinguishes work for sale or resale from a tailor or individual sewing or altering for the wearer. New York describes registration for covered apparel manufacturers and contractors; its apparel definition excludes cleaning or tailoring after retail sale. A person considering a business should describe the actual activity to the relevant state agency and check other business and tax duties separately."
+    },
+    {
+      "id": "ai",
+      "question": "What can digital tools and AI help with in 2026?",
+      "answer": "Digital drawing and pattern tools can support repeatable edits, measurement tables and the presentation of a style; an AI assistant could draft a specification from supplied notes. Verify the draft against the source because a generated number or label can be wrong. A person still needs to inspect the garment, understand the wearer’s feedback and route changes to the authorized decision-maker. These examples describe possible workflows, not a measured replacement rate or a prediction of employment."
+    },
+    {
+      "id": "fit",
+      "question": "Can one circumference measurement guarantee fit?",
+      "answer": "No. The NMSU ease table is a useful starting point for a fitted garment, but fit also depends on construction, other dimensions, material, movement and the wearer’s preference. A numerical difference does not say which seam can be changed or whether an alteration is feasible. Inspect and discuss the actual garment before agreeing on work."
+    },
+    {
+      "id": "move",
+      "question": "Can I move between design and tailoring?",
+      "answer": "Yes, with deliberate practice in the missing delivery. A tailor can document fit, construction and fabric behavior while building style briefs and sample specifications for a design portfolio. A designer can build supervised measuring, sewing and fitting skills and learn to discuss changes with a wearer. Review the target job’s real equipment, working hours and sample requirements rather than treating the move as automatic."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "primary",
+      "title": "Primary sources and scope",
+      "links": [
+        {
+          "label": "Designer tasks",
+          "href": "https://www.onetonline.org/link/summary/27-1022.00",
+          "note": "Occupation tasks and reported titles."
+        },
+        {
+          "label": "Tailor tasks",
+          "href": "https://www.onetonline.org/link/summary/51-6052.00",
+          "note": "Design, making and alteration tasks."
+        },
+        {
+          "label": "Designer wages New York",
+          "href": "https://www.onetonline.org/link/localwages/27-1022.00?st=NY",
+          "note": "2025 national and New York five percentiles."
+        },
+        {
+          "label": "Tailor wages New York",
+          "href": "https://www.onetonline.org/link/localwages/51-6052.00?st=NY",
+          "note": "2025 national and New York five percentiles."
+        },
+        {
+          "label": "Designer wages California",
+          "href": "https://www.onetonline.org/link/localwages/27-1022.00?st=CA",
+          "note": "2025 state data unavailable in this table."
+        },
+        {
+          "label": "Tailor wages California",
+          "href": "https://www.onetonline.org/link/localwages/51-6052.00?st=CA",
+          "note": "2025 state wage distribution."
+        },
+        {
+          "label": "NMSU pattern alteration",
+          "href": "https://pubs.nmsu.edu/_c/C228/",
+          "note": "Table 1, fitted garment ease."
+        },
+        {
+          "label": "NMSU pattern fitting worksheet",
+          "href": "https://pubs.nmsu.edu/_c/C220/index.html",
+          "note": "Body, ease and pattern measurements."
+        },
+        {
+          "label": "California registration guide",
+          "href": "https://www.dir.ca.gov/dlse/Garment/DLSE-Garment-Study-Guide-English.pdf#page=4",
+          "note": "Manufacturing and wearer distinction."
+        },
+        {
+          "label": "California garment worker FAQ",
+          "href": "https://dir.ca.gov/DLSE/GarmentFAQs/",
+          "note": "Covered piece rates and collective agreement exception."
+        },
+        {
+          "label": "New York apparel industry",
+          "href": "https://dol.ny.gov/apparel-industry",
+          "note": "Manufacturer and contractor registration."
+        },
+        {
+          "label": "BLS fashion designers",
+          "href": "https://www.bls.gov/ooh/arts-and-design/fashion-designers.htm",
+          "note": "Duties and typical entry education."
+        },
+        {
+          "label": "BLS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Interpretation of distributions."
+        },
+        {
+          "label": "BLS 2025 methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Wage coverage and methodology."
+        },
+        {
+          "label": "Federal Student Aid",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Compare education offers and costs."
+        },
+        {
+          "label": "NY Labor Law apparel definition",
+          "href": "https://www.nysenate.gov/legislation/laws/LAB/340",
+          "note": "Excludes cleaning or tailoring after retail sale."
+        },
+        {
+          "label": "OSHA sewing ergonomics",
+          "href": "https://www.osha.gov/etools/sewing",
+          "note": "Potential ergonomic risks and guidance."
+        },
+        {
+          "label": "U.S. garment workers rights",
+          "href": "https://www.dol.gov/agencies/whd/garment-workers-rights",
+          "note": "Federal employee pay and overtime."
+        },
+        {
+          "label": "BLS occupations not covered in detail",
+          "href": "https://www.bls.gov/ooh/about/data-for-occupations-not-covered-in-detail.htm",
+          "note": "Tailor occupational entry and training."
+        }
+      ]
+    }
+  ]
+}

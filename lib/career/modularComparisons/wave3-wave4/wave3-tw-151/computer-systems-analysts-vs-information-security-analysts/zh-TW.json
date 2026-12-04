@@ -1,0 +1,551 @@
+{
+  "pairId": "computer-systems-analysts-vs-information-security-analysts",
+  "locale": "zh-TW",
+  "title": "系統分析師 vs 資安分析師：報修顯示待接收，誰能判定是資安事件",
+  "description": "用同一匿名服務異常紙面報告比較臺灣系統分析師與資安分析師，分清驗收、事件受理和通報權責。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "早班人員說已送出報修，接班服務台卻看到待接收。資安窗口後來收到摘要，仍不知道有沒有資安影響。系統分析師找出可驗的送件、簽收和交班條件，資安分析師整理收件來源、影響缺口、進度與留存，讓事件負責人作分類。喜歡把跨班流程變得可重演，先看系統分析；想在事態未明時整理可信紀錄並交合適的人判斷，先看資安分析。",
+    "roleA": {
+      "badgeTitle": "系統分析師",
+      "riasecLabel": "何倫 ICR",
+      "aliases": "系統分析師、應用系統分析師、SA。依目標雇主看需求、驗收或客戶專案。",
+      "keywords": "跨班交接、服務需求、驗收回條、狀態"
+    },
+    "roleB": {
+      "badgeTitle": "資安分析師",
+      "riasecLabel": "何倫 CIR",
+      "aliases": "資安分析師、資安事件分析工程師、SOC 分析類工作。職缺可偏監控交接、事件協調或治理。",
+      "keywords": "事件報告、受理、證據保全、知悉、權限矩陣"
+    },
+    "interviewBoundaryTitle": "面試先問異常交件與確認者",
+    "interviewBoundaryQuestions": [
+      "誰把客服、維運及服務主管的狀態說法轉成驗收回條？",
+      "有哪些資料能交資安你才受理，誰負責分類與對外通報？"
+    ],
+    "riasecBoundaryNote": "何倫量偏好，不授權人員存取或操作。把興趣用在挑紙面試做，並問一週到底有多少會議、紀錄與輪值。"
+  },
+  "topology": {
+    "title": "同份報告的服務進度與受理時間",
+    "summary": "收到異常等於有人反映，是否通過流程驗收、是否進入資安事件處理，要各看自己的證據與授權。",
+    "ariaLabel": "左側驗收業務受理，右側留防禦事件紀錄",
+    "leftZoneTitle": "系統分析師看服務有沒有完成",
+    "leftSteps": [
+      {
+        "title": "核使用者發生什麼",
+        "detail": "摘錄送出人和接收人看到的狀態及時間，保留各自說法。"
+      },
+      {
+        "title": "生出一張重驗表",
+        "detail": "列交班簽收、應顯示的回條、未收到時給誰確認。先用既有畫面摘要，不動服務。"
+      },
+      {
+        "title": "交服務主管簽驗收",
+        "detail": "依當前業務規則重看送出、接收、承辦進度，主管可決定測試安排。"
+      }
+    ],
+    "centerZoneTitle": "匿名服務異常事件報告",
+    "upperBridge": {
+      "title": "傳入事件摘要",
+      "line1": "服務方只轉授權的去識別資訊、來源和時間。",
+      "line2": "未確認狀態不可蓋成資安事件已成立。"
+    },
+    "lowerBridge": {
+      "title": "保留進度與權限",
+      "line1": "窗口回覆受理及待核，在紀錄中另留影響與分類權。",
+      "line2": "事件原因及業務狀態各可回查，無須互相替代。"
+    },
+    "rightZoneTitle": "資安分析師看證據和協調",
+    "rightSteps": [
+      {
+        "title": "核可讀摘要與時點",
+        "detail": "確認紙面摘要的標記、受理時間、通知窗口及已知範圍。"
+      },
+      {
+        "title": "另留未知的影響",
+        "detail": "把有人通知、已受理及法定知悉分欄；如果影響不明，先寫尚待確認。"
+      },
+      {
+        "title": "報給具權責的事件負責人",
+        "detail": "交可讀來源、待補及下次確認窗口，是否分類或啟動正式通報依其授權。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "兩種「收到異常」要追的不同工作",
+    "summary": "前五列比較日常與責任。展開三列看訓練、輪值和後續方向。",
+    "roleAColumn": "系統分析師",
+    "roleBColumn": "資安分析師",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "主交付",
+        "roleA": "服務需要的狀態與角色、使用者流程、驗收回條及復驗案例。讓主管知道該處理誰的哪一步。",
+        "roleB": "受理、影響待查、證據保全及事件報告。讓主責人查通知是否完整與後續由誰處理。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "雇主與時點",
+        "roleA": "軟體商、服務台所屬資訊部門或系統整合團隊。換班規則調整、新服務推出及跨團隊移轉時要重新驗收。",
+        "roleB": "自建資安、受託監控或應變組織。有些工作是事件協調、接班和報告，而不是維護同一服務流程。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一線工具",
+        "roleA": "流程圖、需求追蹤、驗收表、工單、權限矩陣及測試用資料。",
+        "roleB": "已獲准的通知摘要、受理工單、證據索引、交接時序與事件報告。SOC 指資安監控中心。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "要久坐核文件，臨時會議打斷工作。前台和主管對狀態各有理解，必須把相反敘述放一張表。",
+        "roleB": "可能有分班、長時間看交接訊息與風險報告，以及事件時的密集協調。先查雇主的實際責任與班表。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "誰核狀態",
+        "roleA": "交驗收條件，服務主管核業務預期，由獲授權人復驗。自己不代替事件分類。",
+        "roleB": "交事件摘要和缺證，正式分類、報告、通報由責任制度決定，不靠一個工單狀態。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "練習分水嶺",
+        "roleA": "會把「送了但沒收到」變成同時保留兩份敘述的驗收稿，提出後續只要查哪一點。",
+        "roleB": "會把收到摘要、來源、目前受理和待核影響分開，事件級別無證就留白。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "值班涉及什麼",
+        "roleA": "配合變更或驗收需要額外工時時，核安排與批准。問是不是只要白天協調。",
+        "roleB": "需確認是否一線接收、支援分流、覆核或輪值主管；上下班的交接責任各有範圍。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "發展路徑",
+        "roleA": "延伸到服務管理、整合顧問或流程治理。可問有沒有機會主導跨部門的狀態規則。",
+        "roleB": "延伸到事件協調、監控運作治理、風險或合規。職缺是否同時承擔其他資安專業需按工作內容核。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "S2 報告中的兩次訊息與一次受理",
+    "summary": "同一份匿名服務異常事件報告。兩軌可讀紙卡，交分開的草稿及可追來源，保留既有狀態。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "九時零五分值班員說已送出報修，九時十二分服務台仍顯示待接收，九時二十分資安窗口收到摘要 E2。",
+    "triggerCaveat": "紙面為合成資料。沒有影響證據、級別或可確認的法定知悉時間，正式狀態維持原樣。權限只有讀卡和擬交接。",
+    "rows": [
+      {
+        "stage": "服務端差異",
+        "roleLabel": "系統分析師",
+        "tone": "roleA",
+        "verifiedFacts": "送出來自值班陳述，待接收是服務台畫面，兩者不一定同時代表真實承辦。",
+        "openGaps": "沒有簽收回條，實際是否接到未核。也無法推定有資安原因。",
+        "actionAndApproval": "保留兩則時點和預期，提出查是否簽收的紙面復驗，交服務主管。"
+      },
+      {
+        "stage": "事件受理",
+        "roleLabel": "資安分析師",
+        "tone": "roleB",
+        "verifiedFacts": "資安窗口九時二十分收到匿名摘要 E2，來源是已授權紙面。",
+        "openGaps": "影響、級別、法定知悉和對外報告需求均未核。",
+        "actionAndApproval": "留可見摘要、受理進度與下一位責任人，交事件負責人覆核，不替代通報。"
+      },
+      {
+        "stage": "主管核對",
+        "roleLabel": "服務與資安負責人",
+        "tone": "roleB",
+        "verifiedFacts": "文件上可回查兩個服務狀態及一個摘要時間。",
+        "openGaps": "無權限資料或影響判斷之前，不能把兩邊當成同一結果。",
+        "actionAndApproval": "服務主管核業務復驗，資安事件負責人核分類與通報需求。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "各自核可前，留下哪幾欄",
+    "recoveryAcceptanceCriteria": "服務復驗的最小依據是同一個申請及兩個畫面或來源、狀態與時間。資安摘要附受理、出處、留存索引及待查影響，按權責核。",
+    "defenseLayerNote": "資安署的知悉說明適用納管範圍及規定。公司收一封報修摘要，沒有足以判別的影響，仍屬知悉待核。"
+  },
+  "payAndCerts": {
+    "title": "把受理與工作待遇一起談清楚",
+    "summary": "工作條件比頭銜更能幫你選。聘用是否涵蓋受理、覆核或輪值，會影響可比工時。",
+    "salaryHeading": "同調查兩表提供全體與電信產業寬組",
+    "salaryBody": "勞動部 114 年調查表 3 工業及服務業全體資訊及通訊專業人員，114 年 7 月平均經常性薪資新臺幣 75,442 元，113 年全年平均薪資所得 121.3 萬元。表 12 電信業同組 73,516 元、136.8 萬元；來源期間與金額單位一致。月為 114 年 7 月底在職、年為 113 年全年均在職，皆限全時受僱。排除各級政府機關、小學以上各級公私立學校、兼職、自營等。校務、政府資安與自營顧問需另核。系統分析在寬組，資安沒有可用同名單列，不把電信欄說成特定資安職名的行情，也無從得兩職薪差。\n\n系統分析可能有駐點、施作驗收或需計入其他部門工作。資安則問輪值補助、假日交接、事件協調的額外工時，以及證照教育和續證費是否由雇主負擔。固定月薪、獎金與支援時段請列書面；確認制度認可哪些工作責任和發展階段。\n\n拿同城市、同雇用型態的月薪、商定的固定月數與固定津貼先折年。對跨班、假日、需臨時到場或出差的工作，先核實際時間、通勤與補休如何計算。再拿相同工時的保證條件作底，另寫非保證獎金、留任條件與調薪週期。",
+    "certs": [
+      {
+        "name": "系統分析與需求驗收授權",
+        "officialScope": "雇主可用有無規格、測試和跨單位協作經驗看適合度；政府資訊採購的契約範本另有驗收安排。",
+        "workplaceBoundary": "提出流程條件不等同依合約代表需求方簽認，也不用一般證書替代實際委任。",
+        "verificationTips": "想進受託團隊先核標案、驗收權、工作平台，帶去識別的流程例子。",
+        "officialLinks": [
+          {
+            "label": "臺灣就業通系統分析師樣本",
+            "href": "https://job.taiwanjobs.gov.tw/internet/index/JobDetail.aspx?EMPLOYER_ID=1081888&HIRE_ID=14745073&R2=11"
+          },
+          {
+            "label": "臺大職涯系統分析師樣本",
+            "href": "https://career.ntu.edu.tw/board/download/sn/1042#page=15"
+          },
+          {
+            "label": "工程會資訊服務採購契約範本",
+            "href": "https://www.pcc.gov.tw/content/index?eid=9819&type=C"
+          }
+        ]
+      },
+      {
+        "name": "iPAS 與納管機關資安專職條件",
+        "officialScope": "教育部證照目錄載明 iPAS 資訊安全工程師證照一般從業無須具備。《資通安全責任等級分級辦法》另規範納管機關的資安專職人員。",
+        "workplaceBoundary": "依法配置的公務機關資安專職人員須持資通安全專業證照和資通安全職能訓練證書各至少一張；特定非公務機關專職人員須持任一類至少一張。兩類機關皆須維持所持證照或證書有效。",
+        "verificationTips": "查職缺條款與當期清單是否對應，確認雇主是否補助訓練。輪值、報告與存取權分開問。",
+        "officialLinks": [
+          {
+            "label": "教育部資訊安全工程師證照目錄",
+            "href": "https://me.moe.edu.tw/license/view.php?frm=3&lid=400"
+          },
+          {
+            "label": "資安署認可人力與證照說明",
+            "href": "https://web.moda.gov.tw/ACS/laws/faq/03/636"
+          },
+          {
+            "label": "資通安全責任等級分級辦法",
+            "href": "https://law.moda.gov.tw/LawContent.aspx?id=FL089966"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面試從一個匿名報告切入",
+    "interviewChecklistQuestions": [
+      {
+        "label": "誰核驗收",
+        "question": "服務台要證明有人簽收，分析師從哪些紙面證據交給業務主管？"
+      },
+      {
+        "label": "誰可正式通報",
+        "question": "若資安受理尚無影響，哪個責任人核下一步，誰能收留存摘要？"
+      },
+      {
+        "label": "班表與資源",
+        "question": "請提一週交班及教育安排，有無獨立覆核人，是否必須假日回覆？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "先決定願意拿哪份報告回去",
+    "summary": "一邊拿回條和需求，一邊拿事件留存與進度。練習後可以同時保留兩種選項。",
+    "skillsHeading": "我想試這些技能",
+    "skillsOptions": [
+      {
+        "id": "handoff",
+        "track": "roleA",
+        "label": "搞清楚交班狀態",
+        "summary": "用兩個人的說法寫完驗收條件，證明何時才是已簽收。",
+        "interviewQuestions": [
+          "有哪種服務驗收會同時問服務台和第一線？"
+        ]
+      },
+      {
+        "id": "restore",
+        "track": "roleA",
+        "label": "保留不同版本說法",
+        "summary": "用原始紀錄、時間及權限區分預期和眼前狀態。",
+        "interviewQuestions": [
+          "流程設計者能看到受理者的畫面嗎？"
+        ]
+      },
+      {
+        "id": "notice",
+        "track": "roleB",
+        "label": "留下接案與未知",
+        "summary": "拿核准摘要、標記及時間做受理紀錄，把影響留待確認。",
+        "interviewQuestions": [
+          "接案摘要經誰確認可以分享？"
+        ]
+      },
+      {
+        "id": "record",
+        "track": "roleB",
+        "label": "寫可查的交接報告",
+        "summary": "讓下一班找得到 E2 和每個已知來源，進度有責任人。",
+        "interviewQuestions": [
+          "誰核事件正式報告和保存範圍？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我願意承擔的條件",
+    "conditionsOptions": [
+      {
+        "id": "repeat",
+        "track": "roleA",
+        "label": "反覆問狀態",
+        "summary": "要解開跨班的同義不同欄，可能需要重約會議。",
+        "interviewQuestions": [
+          "要參與多少面對面驗收？"
+        ]
+      },
+      {
+        "id": "business",
+        "track": "roleA",
+        "label": "讓需求露出責任",
+        "summary": "能忍受規格更動，但想清楚知道誰批准。",
+        "interviewQuestions": [
+          "時程壓力與驗收衝突怎麼退回？"
+        ]
+      },
+      {
+        "id": "shifts",
+        "track": "roleB",
+        "label": "有明確輪值界線",
+        "summary": "可接受接班，但需要清楚的主管、轉接和補休。",
+        "interviewQuestions": [
+          "假日、代理和備援時間怎麼排？"
+        ]
+      },
+      {
+        "id": "advice",
+        "track": "roleB",
+        "label": "偏好有足夠權限的協調",
+        "summary": "若窗口沒有完整證據，先列未知、保留通知及來源。",
+        "interviewQuestions": [
+          "哪些資料一定要先經授權才能看？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "工作會偏功能與客戶流程，或偏事件協調、受理及報告？能否以一個去識別範例說明？",
+      "若職缺同時要求兩邊，班表、主管、交接和實際可用的摘要能否逐項確認？"
+    ],
+    "crossTrackNote": "兩種工作都要能把時間寫對，但各自關心的結果不同。先選一條把本頁報告寫完，看你比較想繼續核哪個欄位。",
+    "offlinePrintHint": "在紙上留一個問題核服務簽收，一個問受理與正式事件分界，面試時按職務選。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜把送出與受理時間各寫一條",
+    "summary": "任選一軌。共用 S2 匿名紙面事件報告，只閱獲准資訊並寫交接草稿。保留紙卡狀態、時間與未知，不發任何通知。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "資安署事件通報及應變 FAQ",
+        "href": "https://moda.gov.tw/ACS/laws/faq/07/644"
+      },
+      {
+        "label": "資安署資安事件通報應變",
+        "href": "https://moda.gov.tw/ACS/operations/notification-and-response/656"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "資安署 FAQ 把具備條件的機關知悉和僅收消息分開。這張離線卡可用事件、來源、時點、進度、影響、覆核人六欄。\n\n九時零五分值班員說已送出報修，九時十二分服務台仍顯示待接收，九時二十分資安窗口收到摘要 E2。\n\n影響、級別及法定知悉未核。服務主管核流程復驗，資安事件負責人核分類和正式通報。所有活動限紙面。",
+    "taskA": {
+      "title": "交服務驗收回條",
+      "instruction": "並列兩項服務資訊的來源時點，寫預期要補查的簽收，交服務主管。"
+    },
+    "taskB": {
+      "title": "交資安受理摘要",
+      "instruction": "抄摘要編號、來源與接收時間，分開留進度、影響未知及報告責任。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：寫 S2，只用授權紙卡並標知悉來源。",
+      "共用：保留原始狀態，未核不寫事件確定或對外通報。",
+      "A軌：九時零五分值班、九時十二分服務台畫面，兩種狀態一併留。",
+      "A軌：擬查簽收、交服務主管覆核復驗。",
+      "B軌：九時二十分資安窗口收 E2，保留來源與證據標記。",
+      "B軌：法定知悉、級別及影響仍待核，交資安事件負責人。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "S2 依獲准紙卡交驗收回條。九時零五分值班員說已送出，九時十二分服務台仍顯示待接收。原狀態都留在草稿，無資料可確認資安影響。請服務主管核同次申請的簽收回條及跨班顯示，再決定復驗時間與窗口。無核准不改狀態，也不以送出代替接收。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "S2 只用授權的紙面受理摘要，九時二十分資安窗口收到 E2，留來源、標記與接收時點供覆核。進度為收到待核，沒有明確影響及級別；它也不是已認定的法定知悉時間。把未核事項交資安事件負責人決定分類與是否正式通報；現有紀錄保留不動，也不對外報。"
+  },
+  "tools": {
+    "title": "把時間線帶到下一次選職",
+    "summary": "找一個你正缺的決策，不用兩份測驗都做。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "先辨認偏好活動",
+        "description": "用何倫看看偏好研究、規則、追流程或協調。",
+        "purposeHint": "適合尚未決定從哪個角色觀察。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對輪值與協作偏好",
+        "description": "對跨班文件、會議和時間壓力猶豫時，檢查工作方式。",
+        "purposeHint": "目前作答頁與完整興趣報告範例使用簡體中文。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換一對資訊職缺",
+        "description": "若對名詞無感但喜歡證據，可以看資料維運或品質職務。",
+        "purposeHint": "以最想處理的工作物再選。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "留給面試的受理問題",
+        "description": "寫一條誰能核簽收，一條誰能核公司正式事件。",
+        "purposeHint": "可把輪值頻率和薪資一起記。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "系統分析師職業檔案",
+        "href": "/zh-TW/career/jobs/computer-systems-analysts"
+      },
+      {
+        "label": "資安分析師職業檔案",
+        "href": "/zh-TW/career/jobs/information-security-analysts"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "資安窗口收到訊息，就算公司知悉事件嗎？",
+      "answer": "單有收件時間不足。資安署說明在適用規定下要核機密性、完整性或可用性受影響且符合事件條件。未掌握對象、影響或事件條件，交責任人查，不把紙面時間套給其他公司。"
+    },
+    {
+      "id": "faq-2",
+      "question": "系統分析師為什麼要留「未確認」？",
+      "answer": "流程與技術原因可以隔天才知道。先用同一筆報修的來源、時點和狀態寫驗收，即使原因沒查出，業務主管仍能安排合適的重驗，不會因為猜測而改原始紀錄。"
+    },
+    {
+      "id": "faq-3",
+      "question": "2026 年工具能自動分流或定事件級別嗎？",
+      "answer": "系統可彙整時間、摘要與重複通知；生成式工具可在獲准時整理工單草稿。事件分類、證據留存及通報需看責任人掌握的權限、影響與原件，服務驗收同樣由使用方及主管核。先確認能不能向工具提供內容。"
+    },
+    {
+      "id": "faq-4",
+      "question": "待遇怎麼查班表之外的差異？",
+      "answer": "先拆固定月薪、保證月數、輪值補貼與不保證獎金。核是否按獨立驗收、事件報告、覆核權或跨班協調定級、何時調薪。問新人會只轉發通知或整理會議記錄，能否交受理與驗收成品。最後比同城、同職等、同雇用型態、同工時，把值班、通勤和額外簽收時間列出。"
+    },
+    {
+      "id": "faq-5",
+      "question": "要考資安證照才能先投職缺嗎？",
+      "answer": "一般職缺依招聘條件，iPAS 可作履歷訊號。納管機關須按《資通安全責任等級分級辦法》確認專職配置：公務機關專職人員須持資通安全專業證照與資通安全職能訓練證書各至少一張；特定非公務機關專職人員任一類至少一張，兩者都須維持有效。再查當期認可清單。"
+    },
+    {
+      "id": "faq-6",
+      "question": "資安分析師都做同一種工作嗎？",
+      "answer": "可先看職缺是受理交接、監控協作、治理或事件報告。問主管工作物如何留存、是否輪值、承辦和批准如何分，用公開雇主例了解可能分工。所有例子都依其雇主、合約與責任制度。"
+    },
+    {
+      "id": "faq-7",
+      "question": "以前做服務台，怎麼挑第一份資訊職缺？",
+      "answer": "若有核驗過跨班流程、能寫出使用者可驗收的條件，可試系統分析。若做過去識別的通知清冊、能清楚區分收到和已確認，可先看受理協調或資安治理工作。用合成範例，履歷勿附公司工單。"
+    },
+    {
+      "id": "faq-8",
+      "question": "這份報告能拿去當真正的通報文件嗎？",
+      "answer": "本頁只練同一張紙卡怎麼註記、發現缺口與交權責。最終報告、法定或契約的通報及收件渠道，依實際事件、適用規定與公司授權。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "臺灣職類全體與電信業寬組",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部完整報告表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=31"
+        },
+        {
+          "label": "勞動部表 12 電信業欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=119"
+        }
+      ]
+    },
+    {
+      "id": "job",
+      "title": "需求驗收及資安事件雇主樣本",
+      "links": [
+        {
+          "label": "臺灣就業通系統分析師樣本",
+          "href": "https://job.taiwanjobs.gov.tw/internet/index/JobDetail.aspx?EMPLOYER_ID=1081888&HIRE_ID=14745073&R2=11"
+        },
+        {
+          "label": "臺大職涯系統分析師樣本",
+          "href": "https://career.ntu.edu.tw/board/download/sn/1042#page=15"
+        },
+        {
+          "label": "國家資通安全研究院事件分析雇主例",
+          "href": "https://download.nics.nat.gov.tw/api/v4/file-service/UploadFile/attachfilenew/1121227_%E8%B3%87%E5%AE%89%E9%99%A2%E5%BE%B5%E6%89%8D%E5%85%AC%E5%91%8A_%E9%80%9A%E5%A0%B1%E6%87%89%E8%AE%8A%E4%B8%AD%E5%BF%83-%E4%BA%8B%E4%BB%B6%E5%8D%94%E8%AA%BF%E7%B5%84-%E8%B3%87%E5%AE%89%E4%BA%8B%E4%BB%B6%E5%88%86%E6%9E%90%E5%B7%A5%E7%A8%8B%E5%B8%AB%28%E5%8F%B0%E5%8C%97%29.pdf#page=1"
+        },
+        {
+          "label": "工程會資訊服務採購契約範本",
+          "href": "https://www.pcc.gov.tw/content/index?eid=9819&type=C"
+        }
+      ]
+    },
+    {
+      "id": "governance",
+      "title": "事件受理與聘任的原始權責",
+      "links": [
+        {
+          "label": "資安署事件通報及應變 FAQ",
+          "href": "https://moda.gov.tw/ACS/laws/faq/07/644"
+        },
+        {
+          "label": "資安署資安事件通報應變",
+          "href": "https://moda.gov.tw/ACS/operations/notification-and-response/656"
+        },
+        {
+          "label": "資安署認可人力與證照說明",
+          "href": "https://web.moda.gov.tw/ACS/laws/faq/03/636"
+        },
+        {
+          "label": "資通安全事件通報應變及演練辦法",
+          "href": "https://law.moda.gov.tw/LawContent.aspx?id=FL089967"
+        },
+        {
+          "label": "資通安全責任等級分級辦法",
+          "href": "https://law.moda.gov.tw/LawContent.aspx?id=FL089966"
+        },
+        {
+          "label": "教育部資訊安全工程師證照目錄",
+          "href": "https://me.moe.edu.tw/license/view.php?frm=3&lid=400"
+        }
+      ]
+    }
+  ]
+}

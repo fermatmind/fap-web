@@ -1,0 +1,560 @@
+{
+  "pairId": "stonemasons-vs-tile-and-stone-setters",
+  "locale": "zh",
+  "title": "石匠 vs 瓷砖和石材铺设工：石台阶能交，墙砖转角为什么要单独等？",
+  "shortTitle": "石匠 vs 瓷砖和石材铺设工",
+  "description": "比较石匠交石砌台阶本体及基准，与铺设工交内墙饰面砖的孔边、接缝和资料。",
+  "regionLabel": "中国大陆求职参照",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "一处展厅石台阶已交基线图，旁边的墙砖收口却没有对应的防水层隐蔽验收记录。负责台阶本体的石匠要按构件位置、石料与砌体质量交实物，铺设工要把墙砖、排版、门边和检修孔做成连续饰面并按其检验批交接。若更在意构筑物和石料配合，先看石匠；若喜欢从转角到孔边把一面墙的观感理顺，先看铺设。做台阶饰面与做台阶砌体可能听起来一样，先用工单上的产出来判断。",
+    "roleA": {
+      "badgeTitle": "石匠",
+      "riasecLabel": "霍兰德 RCA",
+      "aliases": "石工、现场石料砌筑",
+      "keywords": "轴线、石砌台阶、进场验收、检验批"
+    },
+    "roleB": {
+      "badgeTitle": "瓷砖和石材铺设工",
+      "riasecLabel": "霍兰德 RCA",
+      "aliases": "铺贴工、镶贴工",
+      "keywords": "内墙饰面砖、收口、隐蔽验收、接缝"
+    },
+    "interviewBoundaryTitle": "面试先问清两件事",
+    "interviewBoundaryQuestions": [
+      "我做台阶身体的石料与砌筑，还是只贴板？施工质量和材料到场谁复核？",
+      "岗位包括内墙还是地面饰面？孔边、阴阳角、接缝与设计变更各交给谁签？"
+    ],
+    "riasecBoundaryNote": "两岗向量前三均 RCA，石匠简码 R、铺设简码 RC。实际型偏好有交叠；常规工作兴趣与是否愿意记录基层、班组交接有关，不能直接换成铺装技能或验收权。"
+  },
+  "topology": {
+    "title": "台阶的边线与墙砖的边，把两班人拉到一起",
+    "summary": "石砌工作先从构件与部位出发，饰面从墙体基层和可见图案出发。界面动一处，要分别核原记录和验收流程。",
+    "ariaLabel": "石匠与瓷砖和石材铺设工的交接图",
+    "leftZoneTitle": "石匠",
+    "rightZoneTitle": "瓷砖和石材铺设工",
+    "centerZoneTitle": "展厅内墙与石台阶交界",
+    "leftSteps": [
+      {
+        "title": "识别石砌台阶的所属构件",
+        "detail": "在工地按施工图面做选料、砌筑或养护，记录轴线、台阶边与接口。施工对象应确实属于项目石砌体，饰面工单另看。"
+      },
+      {
+        "title": "提供施工与检验批资料",
+        "detail": "石砌成件后按施工分工交部位记录及材料票证，质量岗位确认当前有效图、轴线位置和是否存在待复核。"
+      },
+      {
+        "title": "追接口的证据生产人",
+        "detail": "台阶边线超出图纸或资料缺失时，通知班组及项目质量负责人。只有授权人员修改交接内容，给饰面班的接收也另有回执。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "承接墙面基层和材料",
+        "detail": "实际岗位以饰面砖或薄板安装、收口和表面检查为核心，进场时需查范围、墙面工作条件、关键设计及基面交接。"
+      },
+      {
+        "title": "把接缝与孔边结果记录",
+        "detail": "按已确认的墙面排版和样板交可见面、阴阳角、收口和接缝。隐蔽验收与完成面外观分开保留，不能由完整墙面照片补证。"
+      },
+      {
+        "title": "从同一区域回查验收材料",
+        "detail": "跟项目质量角色对墙面检验批、施工记录及变更。相邻石砌台阶交过的材料能提供界面和位置线索，不能替饰面审批。"
+      }
+    ],
+    "upperBridge": {
+      "title": "工作面接过来",
+      "line1": "石匠交石砌台阶基线与记录",
+      "line2": "铺设工核墙面基底和饰面版次"
+    },
+    "lowerBridge": {
+      "title": "需要批准的下一步",
+      "line1": "石砌偏差交施工质量归口",
+      "line2": "饰面范围和排版疑问交项目设计"
+    }
+  },
+  "matrix": {
+    "title": "关键工作差异",
+    "summary": "工作对象是构件还是完成面，会改变今天需要等的同事和下班前要交的东西。两岗都可能切石或调整配合，但承包合同中的验收对象不同。",
+    "roleAColumn": "石匠",
+    "roleBColumn": "瓷砖和石材铺设工",
+    "expandButtonLabel": "展开其余3行",
+    "collapseButtonLabel": "收起扩展对照",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "交到什么状态",
+        "roleA": "石砌体，包含台阶本体或其他石料构件、待验部位及施工自检。",
+        "roleB": "内墙饰面砖的孔边、接缝及排版，附材料和该墙面记录。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "雇主和任务节拍",
+        "roleA": "石砌班组、建筑维修及工地施工队，随结构部位和材料批次。",
+        "roleB": "装饰施工、贴面专业队和室内改造雇主，随工作面移交和交叉施工。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一线工具与材料",
+        "roleA": "经纬仪对应石砌体轴线位置，水准仪用于顶面标高，靠尺等量具用于相应平整检查。施工图、石件、砂浆材料及检验批随项目核。",
+        "roleB": "饰面检验可用垂直检测尺、靠尺及塞尺，材料和版次对照墙面样板；隐蔽文件与接缝质量资料分别收。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "签字分界",
+        "roleA": "班组交施工记录，项目施工质量、监理各按职责验，班组长不替整个工程签。",
+        "roleB": "经办留外观与处理记录，项目质量负责核证，设计变更及验收由有权人员确认。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "环境与劝退代价",
+        "roleA": "材料重量、现场冷热和跨工区，同一图不同部位反复对照，问天气等待有无工资。",
+        "roleB": "室内粉尘、多姿势和长期盯边线，与门窗等作业交叉，结尾可能多次返场核缝。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "入行能力",
+        "roleA": "师傅应让你能说明石料如何对应图、构件和质量记录，不能只按称呼配证。",
+        "roleB": "确认做内墙砖或其他饰面，企业培训与镶贴工评价可提高可验证性，现场准入另核。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "收入档从何查",
+        "roleA": "问独立石工作业、构件自查和带班是否进入薪级或工程量。",
+        "roleB": "问整面排版、样板和独立处理异常能否进入定级，说明返工怎么结。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "转岗优先练",
+        "roleA": "练按材料、图案及内墙构造关系读出饰面目标。",
+        "roleB": "练读砌体构件、认轴线、识材料及查施工与检验文书。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "台阶一处已核，内墙少一张隐蔽记录",
+    "summary": "模拟入口收口档案里，台阶有当期位置记录却一项待核。墙砖两区看似都完工，资料只有一区既有隐蔽验收又有接缝审阅。",
+    "triggerLabel": "触发条件：",
+    "triggerBody": "进度协调者想把施工照片贴到多缺项的台账，标两边可以统一交工。",
+    "triggerCaveat": "只演练匿名纸面，不测墙、不装砖、不拆任何构件，也不作真实验收。",
+    "rows": [
+      {
+        "stage": "查石砌台阶两项位置",
+        "roleLabel": "石匠",
+        "tone": "roleA",
+        "verifiedFacts": "S1本版轴线已复核，S2现场已报但没有当期位置复核。",
+        "openGaps": "S2是否满足当前构件位置未知，两项正式验收未证。",
+        "actionAndApproval": "石砌施工质量负责人核，授权台阶文书员登记，原呈报保留。"
+      },
+      {
+        "stage": "查饰面砖双项文件",
+        "roleLabel": "瓷砖和石材铺设工",
+        "tone": "roleB",
+        "verifiedFacts": "I1当期隐蔽和接缝审阅齐全，I2有接缝审阅但缺隐蔽验收。",
+        "openGaps": "I2缺相应隐蔽验收，两区实际完工和正式验收无凭据。",
+        "actionAndApproval": "饰面质量负责人复核，授权墙面记录员登并关联分区的原文书。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "更新状态前核对的证据",
+    "recoveryAcceptanceCriteria": "先核台阶构件原件与授权确认；饰面按当期材料、隐蔽和外观记录复核，后续正式验收须另取签认。",
+    "defenseLayerNote": "目录以构件或饰面分区追材料。原件日期、实际到件与允许写入的项目状态分开。"
+  },
+  "payAndCerts": {
+    "title": "用台阶施工与墙面收口的结算单问工资",
+    "summary": "同是现场，石砌本体也许按部位或体量计价，墙面也许按面积、接缝或转角包价。先看合同边界及工作量确认人。",
+    "salaryHeading": "薪资口径与报价构成",
+    "salaryBody": "国统局2025年规上企业建筑业生产制造及有关人员平均69,081元/年，是全国同一门类参考。两岗共享的是同一大类，不是两份薪资观测，不能相减给同城小班组或同一级工人报价。\n\n石砌拆基础现金、部位或体量、工程进度、天气停工；饰面拆底薪或面积、阴阳角、难铺部位、返验及协调工资。请说清独立试排、工程资料与带班如何定档。\n\n同城同级把书面保证现金与目标年总现金对到相同月数和税前，计算固定占比和浮动条件。社保、劳保、通勤及有薪复验单列。",
+    "certs": [
+      {
+        "name": "石工、砌筑与施工资料",
+        "officialScope": "大典6-29-01-02列石工采选、加工、砌筑与维护。6-29-01-01砌筑工的国家技能标准用在相应职业评价，不能仅靠别名推证书。",
+        "workplaceBoundary": "石砌体部位及尺寸资料查GB 50203第7.3节，按GB 55007及现行强制规范；旧第7.1.10和7.2.1条已经废止。工程验收由有权组织完成。",
+        "verificationTips": "问项目具体为石砌台阶本体、其他砌体或铺面，请雇主列真实工种、训练和兼岗所需资格。",
+        "officialLinks": [
+          {
+            "label": "职业分类大典 石工",
+            "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=535",
+            "note": "2022版PDF第535页印页528，6-29-01-02列天然石料选材、加工、砌筑、维修、养护，与邻栏砌筑工6-29-01-01有区别。"
+          },
+          {
+            "label": "砌筑工国家职业标准2023年版",
+            "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/zyyjnpj/202304/W020230414729511788159.pdf#page=5",
+            "note": "PDF第5至6页，6-29-01-01职业、五个等级和申报条件。按兼任砌筑工情况讨论，不把评价套成石工本身的执业资格。"
+          },
+          {
+            "label": "GB 50203—2011 砌体结构工程质量验收规范",
+            "href": "https://jncc.jinan.gov.cn/cms_files/jcms1/web19/site/attach/0/86c3edc22a0045f89f6b929ffc81bb94.pdf?fileName=86c3edc22a0045f89f6b929ffc81bb94.pdf#page=31",
+            "note": "PDF第30至32页石砌体第7章，7.1.1核砌体类型，7.3及表7.3.1定位石砌体尺寸、位置。7.1.10及7.2.1已由GB 55007公告附件废止。"
+          },
+          {
+            "label": "住建部发布 GB 55007—2021 砌体结构通用规范",
+            "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2021/art_17339_761188.html",
+            "note": "自2022年1月1日实施，全条文强制，不一致时按该规范。公告附件第2项列GB 50203的7.1.10、7.2.1等废止条款。"
+          },
+          {
+            "label": "《建设工程质量管理条例》",
+            "href": "https://xzfg.moj.gov.cn/front/law/detail?LawID=537",
+            "note": "2019年二次修订，第16、28至33、37条分别核验收组织、材料与隐蔽检查、职工教育培训和监理签认。"
+          }
+        ]
+      },
+      {
+        "name": "墙面饰面砖与技能评价",
+        "officialScope": "室内饰面查GB 50210第10章，列出设计、材料和隐蔽施工记录，有防水要求的部位按设计查隐蔽记录，内墙另核孔边、接缝与外观。冲突应按GB 55032通用规范。",
+        "workplaceBoundary": "大典装饰装修工与北京人社镶贴工评价实例可作技能核对，不授权用户在现场签认。雇主的带教与项目培训分开记录。",
+        "verificationTips": "先找内墙实际业务、拟做材料和样板的复核岗位，评价须查当地具体可办机构和规则。",
+        "officialLinks": [
+          {
+            "label": "GB 50210—2018 内墙饰面砖质量验收",
+            "href": "https://jncc.jinan.gov.cn/attach/0/9d0c7e1be25747879ba1fe1771616ebc.pdf#page=66",
+            "note": "PDF第66至68页，第10.1.2验收所需材料和记录，第10.2.5至10.2.8外观、孔边、接缝及偏差；不把墙面条目套地面。"
+          },
+          {
+            "label": "住建部发布 GB 55032—2022 建筑与市政工程施工质量控制通用规范",
+            "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2024/art_17339_767714.html",
+            "note": "公告号2022年第117号，2023年3月1日实施，全条文强制，覆盖冲突条款及公布废止清单。"
+          },
+          {
+            "label": "职业分类大典 装饰装修工",
+            "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=545",
+            "note": "2022版PDF第545页装饰装修工6-29-04-01，含陶瓷饰面装饰工、地坪铺装工，不能普遍等同任一种项目签审或国外固定职业。"
+          },
+          {
+            "label": "北京人社职业技能评价登记",
+            "href": "https://rsj.beijing.gov.cn/ywsite/zyjd/zyjd_jnrd/zyjd_djzc/zjba_yrdw/202103/t20210326_2323725.html",
+            "note": "装饰装修工、镶贴工条目，只证明当地存在评价实例，实际招生和受理状态另核。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "招聘与工作交接",
+    "interviewChecklistQuestions": [
+      {
+        "label": "给我哪个工区",
+        "question": "承包方交台阶本体还是相邻墙面？我能否看匿名版次、位置及检查记录？"
+      },
+      {
+        "label": "定到哪个档",
+        "question": "独立砌筑、收口能力、返验和带队是否影响工资，谁反馈？"
+      },
+      {
+        "label": "哪些活另付",
+        "question": "若需要多次返看接口、等隐蔽记录与交通食宿怎样计合同，谁批准额外工时？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把工作从名字换成验收对象",
+    "summary": "找一份石砌本体和一份饰面说明，先按材料、施工对象和允许填写的字段确认自己想学什么。",
+    "skillsHeading": "技能准备",
+    "skillsOptions": [
+      {
+        "id": "skills-1",
+        "track": "roleA",
+        "label": "按轴线与部位看记录",
+        "summary": "知道砌体资料应对到哪个台阶构件和批准图。",
+        "interviewQuestions": [
+          "班组怎样用复核结果检查构件属于本批？"
+        ]
+      },
+      {
+        "id": "skills-2",
+        "track": "roleA",
+        "label": "交接实物与接收状态",
+        "summary": "区分部位自查、另班收件及整体验收。",
+        "interviewQuestions": [
+          "台阶资料谁负责递交，项目谁有权验？"
+        ]
+      },
+      {
+        "id": "skills-3",
+        "track": "roleB",
+        "label": "看墙面分区证据",
+        "summary": "用样板、隐蔽验收和接缝记录找出不可自补的空栏。",
+        "interviewQuestions": [
+          "我的活会含哪些不同饰面和检查？"
+        ]
+      },
+      {
+        "id": "skills-4",
+        "track": "roleB",
+        "label": "说明界面待核",
+        "summary": "把与台阶接口的图版、孔边及范围交设计与质量。",
+        "interviewQuestions": [
+          "变更图由谁发，原记录怎样存？"
+        ]
+      }
+    ],
+    "conditionsHeading": "工作条件",
+    "conditionsOptions": [
+      {
+        "id": "conditions-1",
+        "track": "roleA",
+        "label": "多工地与施工面",
+        "summary": "比较出勤、石料重量、户外停等及佩戴防护的工时。",
+        "interviewQuestions": [
+          "换场交通谁安排和计费？"
+        ]
+      },
+      {
+        "id": "conditions-2",
+        "track": "roleB",
+        "label": "室内重复作业",
+        "summary": "核视线高度、体力、防护与返场代价。",
+        "interviewQuestions": [
+          "收边返复和基层等待属于哪个班组的工时？"
+        ]
+      },
+      {
+        "id": "conditions-3",
+        "track": "roleB",
+        "label": "培训与分工",
+        "summary": "查岗位课程、项目入场和班组质量反馈。",
+        "interviewQuestions": [
+          "试用期能否阅读设计及看到交验问题？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "我做台阶身体的石料与砌筑，还是只贴板？施工质量和材料到场谁复核？",
+      "岗位包括内墙还是地面饰面？孔边、阴阳角、接缝与设计变更各交给谁签？"
+    ],
+    "crossTrackNote": "两岗都是实物工作，若只看到切磨工具容易选错。用定位误差或接缝质量的工作反馈选方向。",
+    "offlinePrintHint": "打印构件、饰面工区、证据缺项和有权处理角色四栏，不纳入真实工地数据。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "5 分钟验一张台阶回执或一份墙面文件",
+    "summary": "任选一轨做交接便签，注明号、截点、版次、分母单位、谁核谁录，保留原文书。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可对照的公开原件：",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "离线题面：",
+    "factSummarySegments": [
+      {
+        "text": "入口 C5，周五15:40、V4。台阶 S1 有 V4 轴线位置复核；S2 有当期呈报，无位置复核。两处均无正式验收。"
+      },
+      {
+        "text": "墙面 I1 同时有V4隐蔽验收和接缝审阅；I2只有接缝审阅。两区实际完工与正式验收均无记录。"
+      },
+      {
+        "text": "石砌施工质量负责人核A，授权台阶文书员录；饰面质量负责人核B，授权墙面记录员录。保留原送件、分区及截点。"
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "GB 50203—2011 砌体结构工程质量验收规范",
+        "href": "https://jncc.jinan.gov.cn/cms_files/jcms1/web19/site/attach/0/86c3edc22a0045f89f6b929ffc81bb94.pdf?fileName=86c3edc22a0045f89f6b929ffc81bb94.pdf#page=31",
+        "note": "PDF第30至32页石砌体第7章，7.1.1核砌体类型，7.3及表7.3.1定位石砌体尺寸、位置。7.1.10及7.2.1已由GB 55007公告附件废止。"
+      },
+      {
+        "label": "GB 50210—2018 内墙饰面砖质量验收",
+        "href": "https://jncc.jinan.gov.cn/attach/0/9d0c7e1be25747879ba1fe1771616ebc.pdf#page=66",
+        "note": "PDF第66至68页，第10.1.2验收所需材料和记录，第10.2.5至10.2.8外观、孔边、接缝及偏差；不把墙面条目套地面。"
+      }
+    ],
+    "rubricTitle": "每轨检查四项",
+    "rubricHeading": "交卷核对",
+    "rubricPassRule": "任选一轨，完成共用两项与本轨两项即通过。",
+    "rubricItems": [
+      "共用：写 C5、周五15:40、V4、本轨分母及单位。",
+      "共用：写本轨复核和登记角色，留原文书、分区与截点。",
+      "A轨：复核1/2处；S2仅呈报，未获位置复核。",
+      "A轨：两处正式验收未知。",
+      "B轨：双证齐1/2区，I2缺隐蔽验收。",
+      "B轨：两区实际完工与正式验收未知。"
+    ],
+    "taskA": {
+      "title": "交两处石砌位置复核",
+      "instruction": "算位置复核比例，写 S2 状态及验收未知，把审核与记录写给不同人。"
+    },
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "C5 周五15:40、V4，两处有当前轴线复核的是 S1，覆盖 1/2 处。S2 有原呈报、无位置复核。由石砌施工质量负责人核位置材料，授权台阶文书员按截点保存两处原记录并登记。两处正式验收均未知，不能用呈报状态补签。下一班按当期部位编号找S2的位置凭据，别覆盖已有的原呈报。",
+    "taskB": {
+      "title": "交墙面隐蔽和接缝待补",
+      "instruction": "算当前隐蔽验收与接缝审阅双证齐备比例，指出 I2 缺什么，记录实际完工、验收及角色。"
+    },
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "C5 周五15:40、V4，I1 双证齐，I2 仅有接缝审阅，齐 1/2 区。要求饰面质量负责人查 I2 隐蔽验收，授权墙面记录员按截点登记并保留两区原资料。两区实际完工、正式验收未知，把需要补的隐蔽原件落实到对应分区。补件时同时看版次和两份记录的归口，保留现有接缝审阅件。"
+  },
+  "tools": {
+    "title": "按下一步行动选工具",
+    "summary": "把求职方向落到台阶本体或内墙饰面的一份交付，留下对下一家用人单位的实际问题。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "方向未定",
+        "meta": "60 题",
+        "tone": "roleA",
+        "title": "霍兰德职业兴趣测试",
+        "description": "对照构件、材料和观感检查的兴趣。",
+        "purposeHint": "若方向不明用60题。",
+        "ctaLabel": "看职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "条件核对",
+        "meta": "94 题",
+        "tone": "roleB",
+        "title": "职业测试",
+        "description": "看工区协作、体力和长期工作节奏。",
+        "purposeHint": "想比较条件用94题。",
+        "ctaLabel": "核对工作方式",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "继续比岗",
+        "meta": "两岗对照",
+        "tone": "neutral",
+        "title": "双岗对比",
+        "description": "另比地坪、建筑装饰或石料加工。",
+        "purposeHint": "需和第三岗继续对照。",
+        "ctaLabel": "重选对比岗位",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "准备面试",
+        "meta": "探索工作表",
+        "tone": "accent",
+        "title": "职业探索工作表",
+        "description": "记工程部位、真实工作量和签字人。",
+        "purposeHint": "希望向用人单位核实。",
+        "ctaLabel": "记录面试问题",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "继续看两岗档案",
+    "profileLinks": [
+      {
+        "label": "石匠",
+        "href": "/zh/career/jobs/stonemasons"
+      },
+      {
+        "label": "瓷砖和石材铺设工",
+        "href": "/zh/career/jobs/tile-and-stone-setters"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "石台阶和它旁边的墙砖都由石工验吗？",
+      "answer": "分部位和合同任务。台阶本体走砌体项目链；内墙饰面另核墙面、材料及隐蔽记录。经办不能替有权验收人。"
+    },
+    {
+      "id": "faq-2",
+      "question": "内墙饰面砖能沿用地面标准吗？",
+      "answer": "不能直接沿用。应先确认铺设部位、材料和现行设计，再找对应验收章节及共同上位强制规范。"
+    },
+    {
+      "id": "faq-3",
+      "question": "看到了接缝的成品照片，还要查隐蔽验收吗？",
+      "answer": "饰面砖工程须查基层和基体等适用隐蔽项目的原验收记录，有防水层时还需查该项。防水层的设置与范围依实际设计核。照片只能证明所拍时点的可见外观，隐蔽验收另查原记录。"
+    },
+    {
+      "id": "faq-4",
+      "question": "工头说日签或包平米，怎么判断值不值得接？",
+      "answer": "石匠拿日签先核一周保底工日和墙段、石件验收奖励；铺贴按月薪或工日保底与确认面积、异形收边计件分开。问会做砌体自检或能交整墙饰面是否算进内部等级，谁签反馈；若只搬切片和填表，确认何时参与完整交付。两份同城同级书面报价按同年税前保证额、目标金额和有薪时数折算。"
+    },
+    {
+      "id": "faq-5",
+      "question": "2026 年排版软件能直接判断墙砖合格吗？",
+      "answer": "可整理获授权的图号、孔边尺寸和状态字段。隐蔽检查、完成面质量及施工签认仍看现场和原件，软件不代签。"
+    },
+    {
+      "id": "faq-6",
+      "question": "转岗时怎样讲清做过的是本体还是饰面？",
+      "answer": "说清指定工区、交过的成件、两张原始记录和各自签人。用可核资料表达自己负过什么责任。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "cn-docs",
+      "title": "中国大陆原件与实务样本",
+      "links": [
+        {
+          "label": "职业分类大典 石工",
+          "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=535",
+          "note": "2022版PDF第535页印页528，6-29-01-02列天然石料选材、加工、砌筑、维修、养护，与邻栏砌筑工6-29-01-01有区别。"
+        },
+        {
+          "label": "职业分类大典 装饰装修工",
+          "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=545",
+          "note": "2022版PDF第545页装饰装修工6-29-04-01，含陶瓷饰面装饰工、地坪铺装工，不能普遍等同任一种项目签审或国外固定职业。"
+        },
+        {
+          "label": "GB 50203—2011 砌体结构工程质量验收规范",
+          "href": "https://jncc.jinan.gov.cn/cms_files/jcms1/web19/site/attach/0/86c3edc22a0045f89f6b929ffc81bb94.pdf?fileName=86c3edc22a0045f89f6b929ffc81bb94.pdf#page=31",
+          "note": "PDF第30至32页石砌体第7章，7.1.1核砌体类型，7.3及表7.3.1定位石砌体尺寸、位置。7.1.10及7.2.1已由GB 55007公告附件废止。"
+        },
+        {
+          "label": "住建部发布 GB 55007—2021 砌体结构通用规范",
+          "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2021/art_17339_761188.html",
+          "note": "自2022年1月1日实施，全条文强制，不一致时按该规范。公告附件第2项列GB 50203的7.1.10、7.2.1等废止条款。"
+        },
+        {
+          "label": "GB 50210—2018 内墙饰面砖质量验收",
+          "href": "https://jncc.jinan.gov.cn/attach/0/9d0c7e1be25747879ba1fe1771616ebc.pdf#page=66",
+          "note": "PDF第66至68页，第10.1.2验收所需材料和记录，第10.2.5至10.2.8外观、孔边、接缝及偏差；不把墙面条目套地面。"
+        },
+        {
+          "label": "住建部发布 GB 55032—2022 建筑与市政工程施工质量控制通用规范",
+          "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2024/art_17339_767714.html",
+          "note": "公告号2022年第117号，2023年3月1日实施，全条文强制，覆盖冲突条款及公布废止清单。"
+        },
+        {
+          "label": "《建设工程质量管理条例》",
+          "href": "https://xzfg.moj.gov.cn/front/law/detail?LawID=537",
+          "note": "2019年二次修订，第16、28至33、37条分别核验收组织、材料与隐蔽检查、职工教育培训和监理签认。"
+        },
+        {
+          "label": "砌筑工国家职业标准2023年版",
+          "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/zyyjnpj/202304/W020230414729511788159.pdf#page=5",
+          "note": "PDF第5至6页，6-29-01-01职业、五个等级和申报条件。按兼任砌筑工情况讨论，不把评价套成石工本身的执业资格。"
+        },
+        {
+          "label": "北京人社职业技能评价登记",
+          "href": "https://rsj.beijing.gov.cn/ywsite/zyjd/zyjd_jnrd/zyjd_djzc/zjba_yrdw/202103/t20210326_2323725.html",
+          "note": "装饰装修工、镶贴工条目，只证明当地存在评价实例，实际招生和受理状态另核。"
+        },
+        {
+          "label": "国家统计局2025年城镇单位就业人员年平均工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "2026年5月15日公布。教育表2/5为所有岗位；表7生产制造及有关人员制造业79,182、建筑业69,081元/年；不可直接报具体工种价格。"
+        }
+      ]
+    },
+    {
+      "id": "identity-tasks",
+      "title": "固定职业境外任务参照",
+      "links": [
+        {
+          "label": "美国 O*NET 石匠",
+          "href": "https://www.onetonline.org/link/summary/47-2022.00",
+          "note": "固定职业的石料砌筑、位置和构筑物任务。"
+        },
+        {
+          "label": "美国 O*NET 瓷砖和石材铺设工",
+          "href": "https://www.onetonline.org/link/summary/47-2044.00",
+          "note": "不同铺设表面和现场对位的固定职业任务。"
+        }
+      ]
+    }
+  ]
+}

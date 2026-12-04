@@ -1,0 +1,562 @@
+{
+  "pairId": "electronics-engineers-except-computer-vs-validation-engineers",
+  "locale": "en",
+  "title": "Electronics Engineers vs. Validation Engineers: Does a Passing Retest Close the Case?",
+  "description": "Compare board verification and system validation, which evidence can close a case, and what U.S. wage data can tell you about both jobs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A product team opens the release folder. One board report points to the old requirement, and a separate system condition has an unresolved deviation. Choose electronics engineering if you want to own a design decision about a circuit and the evidence supporting a specific board requirement. Choose validation engineering if you want to judge what a whole evidence package shows about intended use or repeatable performance across predefined conditions. Electronics here refers to the federal occupation that excludes computer hardware engineers. Validation spans several industries and can mean different objects, including systems, processes and equipment. Start by identifying what the team validates and what signature closes the record.",
+    "roleA": {
+      "badgeTitle": "Electronics Engineers",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Search for electronics design engineer or hardware design engineer; establish whether the position owns a circuit revision or only tests it.",
+      "keywords": "PCB, ECAD, component requirements, verification report"
+    },
+    "roleB": {
+      "badgeTitle": "Validation Engineers",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Search for validation engineer, qualification engineer and systems validation engineer. Compare intended use and approval scope.",
+      "keywords": "Validation plan, traceability matrix, protocol revision, deviation log"
+    },
+    "interviewBoundaryTitle": "Ask which claim belongs to you",
+    "interviewBoundaryQuestions": [
+      "Which board requirement will I own from the change through measurement review?",
+      "When a protocol condition is missing, who owns its disposition and what report will I be expected to write?"
+    ],
+    "riasecBoundaryNote": "The codes describe occupational interest profiles. Domain knowledge, education and an employer's approval assignment remain separate."
+  },
+  "topology": {
+    "title": "Component verification and validation coverage travel on different records",
+    "summary": "A hardware engineer can provide strong evidence that a stated requirement is met by an identified build. A validation engineer can use part of that record alongside other evidence for intended use or accepted conditions. Moving one attachment into the other packet does not expand what that evidence can show. Keep the scope, revision and open deviations visible on both sides.",
+    "ariaLabel": "Three stages for board verification and three for validation coverage",
+    "leftZoneTitle": "Electronics verification",
+    "leftSteps": [
+      {
+        "title": "Set the hardware baseline",
+        "detail": "Identify the board and requirement revision."
+      },
+      {
+        "title": "Trace the recorded result",
+        "detail": "Link each claimed finding to the proper source."
+      },
+      {
+        "title": "Submit a verification report",
+        "detail": "Put exceptions before the design reviewer."
+      }
+    ],
+    "centerZoneTitle": "Versioned evidence package",
+    "upperBridge": {
+      "title": "Hardware evidence moves forward",
+      "line1": "Requirement and revision",
+      "line2": "Result, scope and open issue"
+    },
+    "lowerBridge": {
+      "title": "Validation gaps come back",
+      "line1": "Coverage and deviations",
+      "line2": "Decision owner and disposition"
+    },
+    "rightZoneTitle": "Validation review",
+    "rightSteps": [
+      {
+        "title": "Identify intended scope",
+        "detail": "Read the approved plan and preset acceptance criteria."
+      },
+      {
+        "title": "Review the condition matrix",
+        "detail": "Record evidence alongside deviations and missing rows."
+      },
+      {
+        "title": "Submit for closure",
+        "detail": "Route unresolved items and attach the approved decision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What verification and validation jobs really ask you to own",
+    "summary": "The distinction is between evidence of a requirement and evidence of the stated scope. Open the final rows for employers, entry evidence and change control.",
+    "roleAColumn": "Electronics engineer",
+    "roleBColumn": "Validation engineer",
+    "expandButtonLabel": "Show employers, entry evidence and change control",
+    "collapseButtonLabel": "Hide employers, entry evidence and change control",
+    "rows": [
+      {
+        "id": "outputs",
+        "dimension": "Core deliverable",
+        "defaultVisible": true,
+        "roleA": "A verified hardware change or a reason one cannot yet be accepted, with drawings, requirement IDs, evidence and an explicit revision. The engineering decision can affect later production, failure investigation or which earlier results can be reused.",
+        "roleB": "An approved or openly incomplete validation package tying criteria, configurations, evidence and deviations together. In industrial work the subject could be a system or another defined process. The job owns the scope of the claim it proposes for approval."
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "defaultVisible": true,
+        "roleA": "ECAD files, PCB drawings and revision control, a requirements sheet, recorded instrument evidence and a verification report. Each has a distinct function even if a shared repository stores them together. Versions matter because the design claim can change between builds.",
+        "roleB": "A validation plan, traceability matrix, protocol revision, deviation log and controlled approval record. Read the protocol's scope and the handoff between the person supplying an observation and the person deciding whether the observation addresses the predefined condition."
+      },
+      {
+        "id": "owners",
+        "dimension": "Responsibility and signoff",
+        "defaultVisible": true,
+        "roleA": "The engineer prepares and defends the design evidence. The assigned design authority rules on the design claim. In state-regulated fixed electrical work, drawing or final report approval can require a separately qualified licensed engineer as described below.",
+        "roleB": "The validation engineer reviews coverage, flags exceptions and can draft a proposed disposition. The designated program approver or quality unit owns its assigned approval. Ask whether the position works for engineering, quality, a central validation team or an outside consultant."
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and reasons to walk away",
+        "defaultVisible": true,
+        "roleA": "Design review can alternate between long individual work and urgent decisions around a prototype or supplier change. If you dislike defending the details of an existing design under review, ask what share of the job supports old releases and whether interruptions are scheduled.",
+        "roleB": "Documentation can concentrate around a release or audit window and may require follow-up across teams. A job can involve a manufacturing site, office analysis or some travel. If having to stop a closeout over a weak attachment would be intolerable, see how the employer handles schedule pressure."
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers",
+        "defaultVisible": false,
+        "roleA": "Investigate device manufacturers, instrumentation firms and engineering services. The work calendar might follow new product release, supplier changes or an installed fleet, and each creates different evidence and interruption patterns.",
+        "roleB": "Explore equipment makers, manufacturing and quality organizations, and systems consulting. Product validation, qualification work and regulated process validation have different source requirements and approval owners. Ask the first question about the actual object and sector rather than treating the title as a standard scope."
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry evidence",
+        "defaultVisible": false,
+        "roleA": "BLS gives a bachelor's degree as the typical preparation. In a supervised project, show what revision you were responsible for, what evidence you read and what design decision followed. Give enough context that the reviewer knows what was yours.",
+        "roleB": "The employer may value engineering, manufacturing or quality education and a clear record of traceability work. A strong entry example shows that you know how to recognize a version mismatch, preserve a deviation, and explain the limits of a proposed validation conclusion."
+      },
+      {
+        "id": "change",
+        "dimension": "Change control",
+        "defaultVisible": false,
+        "roleA": "A hardware change can reopen one requirement without reopening the whole product. The engineer makes a reasoned proposal about which previous evidence is still usable. The design authority can require more evidence.",
+        "roleB": "A changed version can alter the scope of the approved protocol or which results can be carried into its closeout. A validation reviewer should be able to show which conditions still have support and which need an explicit decision."
+      }
+    ]
+  },
+  "incident": {
+    "title": "A report links to the old requirement and a different validation item remains open",
+    "summary": "In an invented equipment release, two reports link to the current design requirement revision. A third cites an earlier revision. Four conditions belong to a separate validation plan, where the last condition lacks an accepted deviation disposition.",
+    "triggerLabel": "Review trigger: ",
+    "triggerBody": "VR-31 revision D has two of three required links to the current revision. E3 links only to C. VP-09 revision 3 has supporting evidence for V1 to V3. V4 has an observation and an unresolved deviation.",
+    "triggerCaveat": "All assignments are for this document review scenario. Industry and employer rules govern actual approvals.",
+    "rows": [
+      {
+        "stage": "Review the design claim",
+        "roleLabel": "Electronics engineer",
+        "tone": "roleA",
+        "verifiedFacts": "E1 and E2 link to the current D requirement revision; E3 links only to C.",
+        "openGaps": "The verification record has no revision D evidence link for E3. The design lead owns disposition on that requirement.",
+        "actionAndApproval": "Submit a scoped verification report to the design lead. Document control records the approved claim in the board's packet."
+      },
+      {
+        "stage": "Review planned coverage",
+        "roleLabel": "Validation engineer",
+        "tone": "roleB",
+        "verifiedFacts": "V1 through V3 have supporting evidence. V4 has an observation.",
+        "openGaps": "V4 still has an open deviation and no reviewed disposition. The quality lead owns that decision.",
+        "actionAndApproval": "Prepare the validation coverage exception and send it to the designated quality lead. The coordinator records the decision after approval."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Two decisions a release reviewer can verify",
+    "recoveryAcceptanceCriteria": "The design packet ties each result to its requirement and revision. The validation report accounts for every condition, including any open deviations and their assigned authority. The reviewer can tell what is still open without reinterpreting raw records.",
+    "defenseLayerNote": "A checked-off requirement is a useful input. The responsibility for the full validation claim still rests in the authority named on the validation plan."
+  },
+  "payAndCerts": {
+    "title": "Read the pay benchmark and the approval assignment",
+    "summary": "One benchmark covers the electronics occupation directly. Validation uses a wider engineering series that includes workers who have very different tasks and regulatory responsibilities. Read the employer's industry and level alongside the public number.",
+    "salaryHeading": "May 2025 annual wages in the United States",
+    "salaryBody": "The national electronics median is slightly higher than even the 75th percentile of the validation wage proxy. May 2025 OEWS annual gross employee wages, in USD at the 10th / 25th / 50th / 75th / 90th percentiles, give Electronics Engineers, Except Computer (17-2072) $81,840 / $101,680 / $130,220 / $167,670 / $206,960. Validation Engineers (17-2112.02) displays Industrial Engineers (17-2112): $74,370 / $83,600 / $102,440 / $129,250 / $159,860. California medians were $160,520 for electronics and $124,600 for its comparison parent group. New York medians were $119,180 and $102,640. The numbers share a period, location definition and annual unit when matched within a market. Their difference cannot estimate a wage gap for the narrower validation specialty. The survey captures straight-time gross employee wages and excludes overtime premium, benefits and the self-employed. It cannot price a trainee, an independent project or a specific metro offer.\n\nHardware product offers can include base, a bonus target, equity or compensation for support coverage. In validation, compare salaried employee terms with hourly agency work or independent contracts separately. A contract rate looks different once you include paid versus unpaid gaps between projects, reimbursement, equipment or insurance costs and scope change terms. Compute what happens when review takes longer than expected. The written scope and contract decide which costs or hours are paid and which are yours.\n\nAt the same level and in the same city, put base or guaranteed hours, realistic variable pay, benefits and assignment length in the same annual view. If you are switching sectors, price any learning period using the offer you can earn during that time. If you are deciding between study paths, compare tuition after aid, time available for paid work and expected debt service against when a regular engineering salary could begin. A five-year view shows the cash effect of a degree, a lateral move or a contract ramp-up as separate cases.",
+    "certs": [
+      {
+        "name": "U.S. education and state PE pathway",
+        "officialScope": "ABET accredits programs and NCEES supplies national exams for the state-based PE pathway. State boards decide requirements, including education and experience.",
+        "workplaceBoundary": "For California electrical engineering documents prepared by or under a licensed electrical engineer's responsible charge, include the licensee's name and number. Electrical plans and specifications for permit or construction and final calculations and reports also need a dated signature and seal or stamp.",
+        "verificationTips": "Ask whether the electronics job has a regulated deliverable, who owns it and what experience the state board would accept."
+      },
+      {
+        "name": "Texas covered fixed-work designs",
+        "officialScope": "A licensed PE designing a fixed work or system on public or another owner's property can require signed and sealed manufacturer plans or specifications when the designer plans to incorporate that equipment.",
+        "workplaceBoundary": "A vendor validation report can support the review. Any document requirement the designer imposed still needs to be met, and the report does not carry the designer's license authority.",
+        "verificationTips": "Identify the fixed-work designer and confirm which manufacturer documents that designer requires for this job."
+      },
+      {
+        "name": "Employer authorization and regulated validation",
+        "officialScope": "There is no single approval path shared by all validation jobs. FDA's process validation guidance has a specific pharmaceutical manufacturing scope. In that scope, the guidance discusses review and approval signatures, including the quality unit, in the process qualification reporting discussion.",
+        "workplaceBoundary": "A regulated protocol may require employer-defined roles and a designated quality approval. In general equipment or product development, the named program authority and the approved plan can define a different chain. A private training certificate is evidence of coursework or assessment.",
+        "verificationTips": "Ask for the kind of protocol, the approving authority and whether the advertised credential is required for the job or merely preferred."
+      }
+    ],
+    "interviewChecklistTitle": "Find the role's financial and approval boundary",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "What is the first design requirement or validation closeout I can own?"
+      },
+      {
+        "label": "Contract overruns",
+        "question": "Who's responsible for the cost and hours if a release date slides or the evidence package must be extended?"
+      },
+      {
+        "label": "Signature",
+        "question": "Does this specialist draft recommendations, approve deviations or carry a different assigned signoff?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a verification report and a validation plan",
+    "summary": "Choose one document track for invented build M7. Work from the two paper inputs. They use the public carrier's distinction between evidence for a requirement and evidence across the intended scope. Finish with a brief record another person could review.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "publicLinks": [
+      {
+        "label": "NASA Systems Engineering Handbook, Appendices D and E",
+        "href": "https://www.nasa.gov/reference/system-engineering-handbook-appendix/"
+      }
+    ],
+    "factSummaryHeading": "Paper inputs: ",
+    "factSummary": "Verification register VR-31 revision D has three required electronics results for build M7. E1 and E2 link to requirements at revision D. E3 links only to requirement revision C. Count a result as linked only when the requirement version matches revision D. The design lead owns the verification disposition and document control files the approved record.\n\nValidation plan VP-09 revision 3 lists four planned conditions for M7. V1 through V3 have supporting evidence and no unresolved deviation. V4 has an observation and an open deviation with no reviewed disposition. For this case, a condition with an open deviation lacks accepted support. The quality lead owns the disposition and the validation coordinator records it. Each total is in evidence rows.",
+    "taskA": {
+      "title": "Write a verification exception",
+      "instruction": "State the correct revision, linked count and required count. Explain the issue in the older link and name who can decide its disposition and file the approved record."
+    },
+    "taskB": {
+      "title": "Write a validation coverage note",
+      "instruction": "State the plan and revision, report supported conditions out of the total, and name the still-open condition and its approval and recording roles."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Give the build, document ID and revision.",
+      "Common: Keep evidence status separate from authority and name the approver and recorder.",
+      "Track A: Compute correctly linked rows and identify the older requirement version.",
+      "Track A: Write a verification exception.",
+      "Track B: Compute supported condition rows and identify the unresolved deviation.",
+      "Track B: Write a validation coverage note with its status."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Verification exception for VR-31 revision D, build M7. Two of three required results link to requirements at revision D, about 66.7 percent linked coverage. E3 has a link but its requirement is at revision C, leaving the current claim unresolved. The older result cannot be counted for the current revision on this evidence. The design lead decides verification disposition and document control files the approved record after that decision.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Validation coverage note for VP-09 revision 3, build M7. Three of four planned rows have accepted support, or 75 percent. V4 shows an observation, but its deviation lacks a reviewed disposition and the report remains open. The observation stays in the evidence package without treating the condition as supported. The quality lead owns the disposition and the validation coordinator records it after approval. Retain the open exception for handoff."
+  },
+  "checklist": {
+    "title": "Check what you enjoy and what your employer expects",
+    "summary": "Pick an evidence skill to demonstrate and a work condition to verify separately. A well-run interview can use both as discussion starters.",
+    "skillsHeading": "Skills to demonstrate",
+    "skillsOptions": [
+      {
+        "id": "revision",
+        "track": "roleA",
+        "label": "Read a design revision",
+        "summary": "Prepare a short evidence note that makes a component requirement and its version findable.",
+        "interviewQuestions": [
+          "Which evidence can a new engineer prepare for their first design review?"
+        ]
+      },
+      {
+        "id": "coverage",
+        "track": "roleB",
+        "label": "Explain a validation gap",
+        "summary": "Build a coverage map that can show missing evidence and actual contradictory findings side by side.",
+        "interviewQuestions": [
+          "Who can designate an exception and who can approve its disposition?"
+        ]
+      },
+      {
+        "id": "memo",
+        "label": "Write a scoped decision",
+        "summary": "Separate what an attachment supports, what remains unclear and who should act next.",
+        "interviewQuestions": [
+          "Could I walk through a de-identified example of an accepted memo?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "lab",
+        "track": "roleA",
+        "label": "Access to supervised design and review",
+        "summary": "Ask how the team assigns lab time, paths to design ownership and mentoring when it has multiple prototypes.",
+        "interviewQuestions": [
+          "How does this job balance existing releases with new designs?"
+        ]
+      },
+      {
+        "id": "audit",
+        "track": "roleB",
+        "label": "Approval blocks and release calendars",
+        "summary": "Understand site time and the recovery plan for a late quality review or a slipped customer acceptance date.",
+        "interviewQuestions": [
+          "Who owns the document backlog when the release is delayed?"
+        ]
+      },
+      {
+        "id": "cost",
+        "label": "Contract length versus travel",
+        "summary": "Compare paid weeks and expenses along with the annual rate. Include the time you would be unavailable for a second employer.",
+        "interviewQuestions": [
+          "How would the last delayed release have affected my hours and expenses?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What document do I own, and which decision can it support?"
+    ],
+    "crossTrackNote": "Treat paper evidence skills and an acceptable work calendar as distinct decisions.",
+    "offlinePrintHint": "Take one versioning example and one question about ownership into the interview."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build a record that can survive a review",
+    "summary": "Use NASA's public verification and validation templates as references for a harmless invented item and a separate intended-use scenario. Choose a track and keep each week as a distinct artifact.",
+    "tracks": [
+      {
+        "id": "design",
+        "title": "Hardware verification portfolio",
+        "badge": "Design evidence",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use Appendix D to create five indexed requirements for an invented consumer accessory. Identify the source and owner of each one."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a design change memo with two retired claims and two retained claims. Give explicit document references to support retention."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Review made-up report abstracts. Write a discrepancy memo that lists the mismatched versions and the person responsible for deciding each one."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build a verification summary with a clear scope, exceptions and review signoff. Ask a peer to trace three entries to the original paper records."
+          }
+        ]
+      },
+      {
+        "id": "valid",
+        "title": "Validation portfolio",
+        "badge": "Scope and coverage",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use Appendix E to draw a boundary map for a separate intended-use scenario. Include a defined audience, expected behavior and an excluded use."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a coverage matrix linking user expectations to invented records. Make each criterion verifiable from the paper packet."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a deviation log with a version, owner and proposed disposition for each item. Mark any decision beyond your assigned role as awaiting approval."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a validation closeout memo distinguishing supported intended use from unresolved conditions. Ask a peer to name which reviews are still needed."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose the next way to test the decision",
+    "summary": "Pick a single action based on what remains unclear about design, validation or the jobs you want to compare.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore which categories of work attract you in the first place.",
+        "purposeHint": "Use before choosing a field.",
+        "ctaLabel": "Explore work interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work conditions and the kinds of responsibility to ask about in each role.",
+        "purposeHint": "Use if review cadence or a site assignment might decide.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "roleB",
+        "title": "Career Comparison",
+        "description": "Compare a different pair if quality engineering or industrial engineering would change the choice.",
+        "purposeHint": "Use when you have two different roles in mind.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare",
+        "meta": "Interview notes",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "description": "Record which requirement, protocol or approval boundary you want to understand in an interview.",
+        "purposeHint": "Use when one next question is enough.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the complete occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Electronics Engineers",
+        "href": "/en/career/jobs/electronics-engineers-except-computer"
+      },
+      {
+        "label": "Validation Engineers",
+        "href": "/en/career/jobs/validation-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "scope",
+      "question": "Can a hardware verification retest count as validation?",
+      "answer": "Use the retest only for the claim it actually supports. A result can be relevant to the intended use or approved condition if the validation plan makes that link and the scope and versions match. A validation engineer must also account for the other conditions and any gaps. That distinction applies whether the organization keeps the responsibilities in separate teams or gives one engineer a role in both."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare what these engineering jobs pay?",
+      "answer": "Break a hardware offer into base, equity and credible bonus terms. Break a validation offer into guarantee or booked hours, paid leave, assignment duration and travel. For an employee, the next grade may turn on who owns a revision or sponsors an approved closeout, so ask how that work is credited. Avoid a role where collecting screenshots never leads to evidence interpretation or review ownership. For same-city, same-level offers, annualize guaranteed hours, budget for unpaid gaps and put benefits and expenses beside the rate before comparing."
+    },
+    {
+      "id": "role",
+      "question": "Are all validation engineers in pharmaceuticals?",
+      "answer": "No. Determine the object and regulatory sector first. A product development group can validate an intended use, and a manufacturer may qualify a system or process. FDA's guidance gives a pharmaceutical-specific example of quality-unit involvement. It does not make the same approval rules apply to a general equipment development program. A role described as validation should give you enough information to identify both the document and the designated approver."
+    },
+    {
+      "id": "entry",
+      "question": "Can a test engineer move into validation or electronics design?",
+      "answer": "A test engineer can show how they link evidence to questions and handle exceptions. For validation, demonstrate a broader case with purpose, coverage, revisions and deviations. For circuit design, add supervised work showing ownership of a hardware requirement or revision. Titles and years of testing alone reveal less than a written artifact that shows which evidence you reviewed and what you did with it."
+    },
+    {
+      "id": "approval",
+      "question": "Who gets the last word when a release is due?",
+      "answer": "The approval chain depends on the defined product and regime. A design lead can decide whether a board requirement has been verified. A designated program authority or quality lead may own a separate validation decision. Start with the actual plan and delegated responsibilities. A model conclusion or a verbal deadline cannot replace an approved outcome tied to the correct version."
+    },
+    {
+      "id": "ai",
+      "question": "Where can software and AI assist verification or validation in 2026?",
+      "answer": "Configured document tools can flag an unmatched field or an outdated revision. A permitted assistant can help organize approved text. The responsible reviewer decides if the result can be carried forward, whether a deviation changes the claim and who has approval authority. Check the real evidence before relying on a generated summary, especially when two versions happen to use similar names."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Role and review context",
+      "links": [
+        {
+          "label": "O*NET electronics engineering tasks",
+          "href": "https://www.onetonline.org/link/summary/17-2072.00#Tasks"
+        },
+        {
+          "label": "O*NET validation engineering tasks",
+          "href": "https://www.onetonline.org/link/summary/17-2112.02#Tasks"
+        },
+        {
+          "label": "BLS electrical and electronics engineers",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm"
+        },
+        {
+          "label": "NASA verification and validation matrices",
+          "href": "https://www.nasa.gov/reference/system-engineering-handbook-appendix/",
+          "note": "Rev. 2, Appendices D and E."
+        },
+        {
+          "label": "NASA Systems Engineering Handbook verification reports",
+          "href": "https://science.nasa.gov/wp-content/uploads/2023/04/nasa_systems_engineering_handbook_0.pdf#page=107",
+          "note": "Rev. 2, printed page 97, section 5.3.1.2.3."
+        },
+        {
+          "label": "FDA Process Validation guidance",
+          "href": "https://www.fda.gov/media/71021/download#page=17",
+          "note": "January 2011 Revision 1, § IV.C.4, printed p. 14, PPQ report review and approvals, a drug manufacturing example."
+        },
+        {
+          "label": "FDA landing page for the 2011 process validation guidance",
+          "href": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/process-validation-general-principles-and-practices",
+          "note": "Companion access point. The January 2011 guidance, §IV.C.4 printed p.14, describes quality and department review of a report for its stated drug-manufacturing scope."
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 wage rows and methods",
+      "links": [
+        {
+          "label": "BLS OEWS survey notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "Electronics national annual wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2072.00"
+        },
+        {
+          "label": "Validation wage mapping to Industrial Engineers",
+          "href": "https://www.onetonline.org/link/localwages/17-2112.02"
+        },
+        {
+          "label": "California electronics wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2072.00?st=CA"
+        },
+        {
+          "label": "California industrial engineer wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2112.02?st=CA"
+        },
+        {
+          "label": "New York electronics wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2072.00?st=NY"
+        },
+        {
+          "label": "New York industrial engineer wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2112.02?st=NY"
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "title": "Education and state authority",
+      "links": [
+        {
+          "label": "ABET program finder",
+          "href": "https://www.abet.org/accreditation/find-programs/"
+        },
+        {
+          "label": "NCEES licensure",
+          "href": "https://ncees.org/licensure/"
+        },
+        {
+          "label": "California Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act_unannotated.pdf#page=13",
+          "note": "2026, section 6735.3(a)."
+        },
+        {
+          "label": "Texas Engineering Practice Act",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf#page=13",
+          "note": "TBPELS June 18, 2026, printed p. 13, §1001.057(c)(1). The licensed PE designing the fixed work may require the manufacturer's signed and sealed plans or specifications."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    }
+  ]
+}

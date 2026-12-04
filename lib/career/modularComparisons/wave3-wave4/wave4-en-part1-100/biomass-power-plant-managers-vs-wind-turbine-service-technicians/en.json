@@ -1,0 +1,585 @@
+{
+  "pairId": "biomass-power-plant-managers-vs-wind-turbine-service-technicians",
+  "locale": "en",
+  "title": "Biomass Power Plant Managers vs. Wind Turbine Service Technicians: Coordinate a Plant or Maintain a Turbine?",
+  "shortTitle": "Biomass Power Plant Managers vs. Wind Turbine Service Technicians",
+  "description": "Compare biomass plant management and wind turbine service work, training, pay and working conditions.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At a biomass power station, an equipment issue can change a manager's staffing, maintenance schedule and production plan. At a wind farm, a service technician may travel to a turbine to inspect an assigned fault and document what the crew finds. Both jobs involve generating equipment and communication, but they sit at different levels of responsibility: the manager coordinates a facility and its people; the technician applies technical skills to specific equipment under a service plan.\n\nA biomass power plant manager's O*NET profile includes directing operations and maintenance staff, monitoring plant performance and coordinating work. A wind turbine service technician inspects, diagnoses and maintains mechanical, electrical and hydraulic equipment. A manager may have substantial operating experience; a technician may progress into leadership. Neither title alone authorizes a person to energize equipment or approve someone else's work. Employers specify their own supervision, qualifications and site procedures.\n\nThe FermatMind biomass manager profile lists Holland CRE; the O*NET wind technician profile lists Holland RCI. These are interest patterns for exploration, not a certificate of management ability, fitness for heights or permission to perform electrical work.\n",
+    "roleA": {
+      "badgeTitle": "Biomass power plant manager",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Plant manager, operations manager",
+      "keywords": "Staffing, maintenance priorities, facility performance"
+    },
+    "roleB": {
+      "badgeTitle": "Wind turbine service technician",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Wind technician, wind turbine technician",
+      "keywords": "Turbine service, diagnostics, field maintenance"
+    },
+    "interviewBoundaryTitle": "Who owns the work?",
+    "interviewBoundaryQuestions": [
+      "Which staffing and maintenance decisions does the manager own?",
+      "What service tasks can a new technician perform under supervision?"
+    ],
+    "riasecBoundaryNote": "Interest patterns do not establish qualifications or grant equipment authorization."
+  },
+  "topology": {
+    "title": "From planning to service",
+    "summary": "Different responsibilities can contribute to reliable energy operations.",
+    "ariaLabel": "Biomass management and wind turbine service workflows",
+    "leftZoneTitle": "Plant coordination",
+    "leftSteps": [
+      {
+        "title": "Review",
+        "detail": "Examine operating and maintenance reports."
+      },
+      {
+        "title": "Coordinate",
+        "detail": "Align staff, resources and timing."
+      },
+      {
+        "title": "Follow up",
+        "detail": "Review results and unresolved issues."
+      }
+    ],
+    "centerZoneTitle": "Shared practices",
+    "upperBridge": {
+      "title": "Work record",
+      "line1": "Identify equipment and task.",
+      "line2": "Record the open question."
+    },
+    "lowerBridge": {
+      "title": "Authorization",
+      "line1": "The responsible lead reviews.",
+      "line2": "Assigned qualified staff perform approved work."
+    },
+    "rightZoneTitle": "Turbine service",
+    "rightSteps": [
+      {
+        "title": "Prepare",
+        "detail": "Review the assigned service plan."
+      },
+      {
+        "title": "Inspect",
+        "detail": "Observe and document within authorized scope."
+      },
+      {
+        "title": "Report",
+        "detail": "Communicate findings to the lead."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Compare scope, output, entry paths and work conditions.",
+    "roleAColumn": "Biomass plant manager",
+    "roleBColumn": "Wind turbine technician",
+    "expandButtonLabel": "Show entry route, working cost and credential question",
+    "collapseButtonLabel": "Hide entry route, working cost and credential question",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main responsibility",
+        "roleA": "Coordinate facility operations, staff and maintenance priorities.",
+        "roleB": "Inspect and service assigned wind turbine equipment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Deliverable",
+        "roleA": "Staffing decisions, operating plans, performance reviews and maintenance coordination.",
+        "roleB": "A documented inspection, fault finding or completed service record within assigned scope.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools and records",
+        "roleA": "Operating reports, work orders, maintenance schedules and budget information.",
+        "roleB": "Service procedures, diagnostic instruments, mechanical tools and inspection records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Working setting",
+        "roleA": "Plant floor and management work, with site-specific meetings and operational responsibility.",
+        "roleB": "Wind farms, tower access, confined nacelles and travel according to the employer's assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Decision boundary",
+        "roleA": "Coordinate qualified staff and approvals; do not assume a title grants every equipment or electrical credential.",
+        "roleB": "Follow the employer's work authorization and escalation procedure; report findings to the responsible lead.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Entry route",
+        "roleA": "Management usually builds on prior work experience; ask the employer about technical and leadership prerequisites.",
+        "roleB": "BLS identifies a postsecondary nondegree award and long-term on-the-job training as typical.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Working cost",
+        "roleA": "Staffing gaps, outages and competing production and maintenance priorities can affect schedules.",
+        "roleB": "Heights, confined spaces, weather, travel and on-call work can be part of the job.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Credential question",
+        "roleA": "Plant equipment, jurisdiction and assigned duties determine any required operating credential.",
+        "roleB": "Training, assigned electrical tasks and state rules determine which credentials matter; do not assume one nationwide wind license.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A planned outage and a separate service call",
+    "summary": "Imagine a biomass manager receives a maintenance request that conflicts with a planned production window. The manager gathers the work order, resource needs, expected duration and the relevant operations input before deciding how to coordinate the schedule. A designated technical authority reviews the work scope and the site applies its energy-control and work-authorization procedures. The manager should not infer that an open work order itself proves equipment is safe to service.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "In a separate invented wind service call, a technician is assigned to inspect an abnormal reading. The technician records the unit identifier, observed condition and time, checks the service plan and reports uncertainty to the responsible lead. The technician does not infer a diagnosis from one reading or bypass the site procedure to reach the equipment. A lead decides whether to authorize the next task; trained, assigned staff perform it. The biomass scenario and wind scenario are illustrative and describe different worksites, not a shared event.",
+    "triggerCaveat": "These are separate invented sites, not one incident.",
+    "rows": [
+      {
+        "stage": "Coordinate",
+        "roleLabel": "Biomass plant manager",
+        "tone": "roleA",
+        "verifiedFacts": "An invented maintenance request conflicts with a production window.",
+        "openGaps": "Staff availability, work scope and technical review are not established.",
+        "actionAndApproval": "Coordinate a proposal and obtain review by the responsible technical authority."
+      },
+      {
+        "stage": "Service handoff",
+        "roleLabel": "Wind turbine technician",
+        "tone": "roleB",
+        "verifiedFacts": "The invented assignment concerns an abnormal reading.",
+        "openGaps": "Cause, approved scope and follow-up are not established.",
+        "actionAndApproval": "Record and report findings; the lead approves any follow-up and assigned trained staff perform it."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review the work plan",
+    "recoveryAcceptanceCriteria": "The responsible lead checks the work package, training and site procedure before authorizing follow-up.",
+    "defenseLayerNote": "OSHA explains that hazardous energy may be electrical, mechanical or another form, and that employer procedures and training matter during servicing. This page does not prescribe a sequence of lockout steps or replace the site's procedure. In an interview, ask who prepares the work package, who has authority to release the equipment for service and how workers communicate changes in status. A sensible answer identifies a review path and named responsibility rather than relying on a job title."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and credentials",
+    "summary": "Compare different wage scopes and occupation-specific entry paths.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "The May 2025 annual 10th, 25th, median, 75th and 90th percentiles for Industrial Production Managers are $78,000, $98,160, $126,060, $161,880 and $205,520. O*NET maps biomass power plant managers to that broader group, which includes managers outside biomass. For wind turbine service technicians the corresponding national values are $49,230, $58,840, $64,120, $78,010 and $92,460. The broader manager group's 10th percentile is close to the wind technician 75th percentile. These are employee distributions for different occupational scopes and career stages, not a biomass-manager-only table or a prediction of two actual offers.\n\nOEWS measures straight-time gross employee wages. It excludes self-employed workers, overtime, shift differentials and employer benefit costs. Ask whether the manager offer includes salary and a bonus tied to documented conditions, and whether the technician offer includes hourly base pay, travel time, per diem, on-call or overtime terms. Do not assume any of those payments are guaranteed or already included in the national figure. Compare offers in the same area and at comparable responsibility levels whenever the roles make that comparison meaningful.\n\nFor a five-year estimate, sum each period's paid months multiplied by its assumed gross monthly pay, then subtract net tuition, required fees and borrowing costs. This is a limited pretax earnings-minus-education-cost calculation; taxes, living costs and benefits should be compared separately. A management path may require earlier paid operating experience, while a wind technician might incur certificate costs before paid training begins. Use actual program costs, grants, offer dates and any paid training rather than treating those examples as universal.",
+    "certs": [
+      {
+        "name": "Wind technician training",
+        "officialScope": "BLS reports that wind technicians typically complete a postsecondary nondegree program and receive long-term on-the-job training. Professional certifications may demonstrate knowledge, and employers can specify their own training or credentials; BLS does not describe a single mandatory nationwide wind technician license. Ask how training time is paid, what tower and rescue training is required for the assignment, and who supervises a new technician.",
+        "workplaceBoundary": "Employer training and a professional certificate do not automatically resolve state electrical rules.",
+        "verificationTips": "Ask which training is paid and who supervises new workers.",
+        "officialLinks": [
+          {
+            "label": "BLS wind technician outlook",
+            "href": "https://www.bls.gov/ooh/installation-maintenance-and-repair/wind-turbine-technicians.htm"
+          }
+        ]
+      },
+      {
+        "name": "California electrician certification",
+        "officialScope": "California's Division of Labor Standards Enforcement describes electrician certification for covered electricians working for C-10 electrical contractors. Texas's licensing agency lists specific exemptions, including a maintenance-person situation with conditions concerning public work and new construction. These are examples of state rules for particular electrical work, not a declaration that every plant manager or wind technician needs an electrician credential or qualifies for an exemption. Give the agency the employer type, state, work description and equipment before drawing a conclusion. Plant boiler operation can raise a separate state-specific issue that must be checked for the actual facility.",
+        "workplaceBoundary": "Certification depends on the employer relationship and actual electrical work.",
+        "verificationTips": "Ask the California agency about the precise assignment.",
+        "officialLinks": [
+          {
+            "label": "California electrician FAQ",
+            "href": "https://www.dir.ca.gov/dlse/ECU/ecu_faq.htm"
+          }
+        ]
+      },
+      {
+        "name": "Texas electrician exemptions",
+        "officialScope": "Texas lists conditional electrician-license exemptions, including a maintenance-person exception with specific restrictions on public work and new construction.",
+        "workplaceBoundary": "Do not assume the exception covers every wind or plant task.",
+        "verificationTips": "Confirm employer, work type and conditions with the Texas licensing agency.",
+        "officialLinks": [
+          {
+            "label": "Texas electrician exemptions",
+            "href": "https://www.tdlr.texas.gov/electricians/exemptions.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the actual positions",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Which duties and decisions does the job own?"
+      },
+      {
+        "label": "Training",
+        "question": "What prerequisites and paid supervision are provided?"
+      },
+      {
+        "label": "Schedule",
+        "question": "What travel, callouts and benefits are in the offer?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two desk portfolios",
+    "summary": "Use public sources and desk exercises only. The artifacts are evidence of thinking, not equipment qualifications, site access or approval to perform field work.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Biomass management",
+        "badge": "Plant coordination",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET biomass manager task list. Build a one-page map of staffing, production and maintenance responsibilities, citing two tasks. Mark any authority that depends on the employer as a question."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read EIA's 2020 capital-cost Case 13 and draw an illustrative wood-chip plant flow from fuel handling through steam generation to the turbine. Label at least three equipment stages and distinguish the model from a real facility."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read OSHA's hazardous-energy overview. Produce a manager's question list about procedures, training and responsibility for approving maintenance; cite the overview and avoid writing a device-specific lockout procedure."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the O*NET manager task list to prepare an invented one-page outage coordination brief with a work description, staffing questions, review owner and unresolved information. Check that the brief asks qualified staff to review, rather than authorizing a repair itself."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Wind turbine service",
+        "badge": "Turbine service",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET wind technician task list. Make a task map separating inspection, mechanical maintenance and documentation; cite two tasks and mark site-specific authorizations as questions."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the BLS wind technician occupational outlook. Write a comparison of school preparation, employer training, climbing and travel questions, with one question for a prospective supervisor about paid training."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California's electrician certification FAQ and Texas's electrician exemptions page. Make a two-state question sheet identifying employer type, work and exemption conditions; include links and do not declare that the rules apply to a particular job."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read OSHA's wind-energy lockout/tagout overview and the O*NET task list. Design a blank service handoff with unit identity, reported condition, time, lead and open question. Check that it makes no claim equipment is safe and gives no device-operating instructions."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare your conditions",
+    "summary": "For the biomass management route, ask how many workers and contractors the role supervises, whether the person owns budget or only recommends priorities, what happens when an outage overlaps a staffing shortage, and how after-hours calls are handled. A site can use wood, waste or another eligible fuel; its supply chain, equipment and permit obligations should be established from the actual facility. Ask for an example of a maintenance decision and how operations and safety staff review it.\n\nFor wind service, ask how frequently the role climbs, travels overnight or works on call, what equipment is covered and whether travel time is paid. BLS notes that wind technicians can work outdoors, at height and in confined nacelles. A candidate should ask for a realistic description of physical requirements, employer-provided training and the support available during supervised assignments. An interest code cannot determine physical readiness or substitute for the employer's training.\n\nLook for career growth that matches your priorities. A service technician might develop troubleshooting depth or move toward coordination; a plant manager might have reached leadership through operations, maintenance or a related degree. Neither progression is automatic. Compare actual job postings for prerequisite experience and ask what a person can reasonably learn during the first year. Review compensation, travel and schedule on the same time basis rather than assuming a higher national median makes the management role immediately available.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Coordination",
+        "summary": "Bring staffing and work-order information together.",
+        "interviewQuestions": [
+          "Who decides the outage priority?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Diagnostics",
+        "summary": "Record the fault, equipment and method.",
+        "interviewQuestions": [
+          "How does supervised troubleshooting progress?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "People leadership",
+        "summary": "Ask about staff and contractor responsibilities.",
+        "interviewQuestions": [
+          "How many people does the role supervise?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Service records",
+        "summary": "Document findings and unresolved questions.",
+        "interviewQuestions": [
+          "Who reviews a service handoff?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Accountability",
+        "summary": "Check budget, staffing and callout responsibility.",
+        "interviewQuestions": [
+          "Who owns the budget?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Travel and height",
+        "summary": "Check travel, climbing and physical conditions.",
+        "interviewQuestions": [
+          "How often are overnight trips required?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Experience",
+        "summary": "Compare prerequisites with your current experience.",
+        "interviewQuestions": [
+          "What experience is required for this opening?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Training",
+        "summary": "Check paid education and equipment-specific supervision.",
+        "interviewQuestions": [
+          "Which training hours are paid?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews and authorizes this work?"
+    ],
+    "crossTrackNote": "Interest does not establish qualifications or equipment authority.",
+    "offlinePrintHint": "Bring these questions to an employer conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read a national generation table",
+    "summary": "Choose one track and spend five minutes; the work scenarios are invented.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "EIA Electric Power Annual 2024, Table 3.1.B, PDF page 35",
+        "href": "https://www.eia.gov/electricity/annual/archive/2024/pdf/epa.pdf#page=35",
+        "note": "Read the annual rows and categories; selected columns are national utility-scale net generation in thousand megawatthours."
+      }
+    ],
+    "factSummary": "In this invented discussion, the manager sends the note to the plant lead. The national annual table is not a facility or turbine maintenance record. Wood and wood-derived fuels are one category, not all biomass. A plant or service lead approves a real follow-up; trained staff perform assigned work under site procedures. No work is approved in this exercise.",
+    "taskA": {
+      "title": "Track A · Prepare a plant note",
+      "instruction": "Copy the 2023 and 2024 annual values in the Wood and Wood-Derived Fuels column, calculate the 2024 minus 2023 difference, and state the direction and unit. Name two pieces of plant-specific information you would request before discussing an individual facility's performance. Identify the invented note recipient and explain why national data cannot establish a plant's maintenance problem."
+    },
+    "taskB": {
+      "title": "Track B · Prepare a turbine note",
+      "instruction": "Copy the 2023 and 2024 annual values in the Wind column, calculate the 2024 minus 2023 difference, and state the direction and unit. Name two records you would request before assessing a particular turbine's maintenance event. Identify the invented person who approves follow-up and the trained person who would perform an assigned task. Explain why the table cannot establish equipment availability."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite Table 3.1.B, national annual utility-scale scope, category and thousand megawatthours.",
+      "Common: Calculate the specified 2024 minus 2023 difference and its direction.",
+      "Common: Identify two facility- or turbine-specific information gaps.",
+      "Track A: Identify the recipient and a limit on diagnosing a plant.",
+      "Track B: Distinguish approval from execution and state an availability limit."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "EIA Table 3.1.B reports US annual utility-scale net generation from wood and wood-derived fuels of 31,615 thousand megawatthours in 2023 and 31,564 in 2024, a decrease of 51 thousand megawatthours. I would send this source and arithmetic to the plant lead. I would request the specific facility's operating log and maintenance work orders before discussing its performance. The national total does not identify this plant or establish a maintenance fault, and wood is not the whole biomass category.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "EIA Table 3.1.B reports US annual utility-scale wind net generation of 421,141 thousand megawatthours in 2023 and 451,904 in 2024, an increase of 30,763 thousand megawatthours. Before assessing one turbine I would request its time-stamped fault history and service work order. The national annual series does not provide this turbine's operating hours or availability. A service lead would approve a follow-up and an assigned, trained employee would perform it under the site procedure; no work is approved by the table."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Biomass Power Plant Managers",
+        "href": "/en/career/jobs/biomass-power-plant-managers"
+      },
+      {
+        "label": "Wind Turbine Service Technicians",
+        "href": "/en/career/jobs/wind-turbine-service-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher reported median?",
+      "answer": "The May 2025 Industrial Production Managers group has a $126,060 national median, compared with $64,120 for wind turbine service technicians. The first is a broad parent group, not a biomass-manager-only figure; the jobs also represent different levels of experience and responsibility."
+    },
+    {
+      "id": "2",
+      "question": "What is the range behind the medians?",
+      "answer": "The manager parent group spans $78,000 at the 10th percentile to $205,520 at the 90th; the wind technician group spans $49,230 to $92,460. These are points in employee wage distributions, not pay guarantees or a substitute for two written offers."
+    },
+    {
+      "id": "3",
+      "question": "Does the wage figure include overtime and travel?",
+      "answer": "OEWS excludes overtime, shift differentials, self-employed workers and employer benefit costs. Ask each employer separately about paid travel, overtime, per diem, bonuses, scheduled hours and benefits; the national table does not establish a particular offer's terms."
+    },
+    {
+      "id": "4",
+      "question": "How should I assess pay growth and offers?",
+      "answer": "Compare same-area roles at a similar level when possible. Multiply the hourly base by expected paid hours or use the written annual salary; list overtime, bonus conditions, paid travel and benefits separately. Ask how a manager is graded on staff, budget and operating responsibility and how a technician advances through supervised diagnostics and qualifications. Watch for a role that only transfers reports without access to decision review, or only copies fault codes without supervised troubleshooting, if developing those skills is your goal. Neither caution predicts an employer's pay ceiling."
+    },
+    {
+      "id": "5",
+      "question": "How do training and experience affect five-year cash flow?",
+      "answer": "Sum paid months times the assumed gross monthly amount for each period, then subtract net tuition, fees and borrowing costs. Compare taxes, living costs and benefits separately. Confirm when training is paid and include prior work needed to qualify for a management opening; do not assume both routes begin at the advertised senior pay."
+    },
+    {
+      "id": "6",
+      "question": "Do both roles require an electrician license?",
+      "answer": "There is no single answer from the job titles. California and Texas have different rules and exceptions for particular electrical work, employer relationships and activities. Ask the state agency about the actual duties; employer training and equipment authorization remain separate questions."
+    },
+    {
+      "id": "7",
+      "question": "Can AI replace this work in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public report, but this example does not establish that any employer uses the product. A summary can misread a value, miss a hazard or invent an approval. Check the original source, protect facility information and follow the employer's procedures. A generated suggestion does not replace a qualified technician, supervisory review or an authorized work plan."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET biomass manager",
+          "href": "https://www.onetonline.org/link/details/11-3051.04"
+        },
+        {
+          "label": "Manager parent-group wages",
+          "href": "https://www.onetonline.org/link/localwages/11-3051.04"
+        },
+        {
+          "label": "O*NET wind technician",
+          "href": "https://www.onetonline.org/link/details/49-9081.00"
+        },
+        {
+          "label": "Wind technician wages",
+          "href": "https://www.onetonline.org/link/localwages/49-9081.00"
+        },
+        {
+          "label": "BLS wage technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS wind technician outlook",
+          "href": "https://www.bls.gov/ooh/installation-maintenance-and-repair/wind-turbine-technicians.htm"
+        }
+      ]
+    },
+    {
+      "id": "primary",
+      "title": "Generation, safety and state sources",
+      "links": [
+        {
+          "label": "EIA Table 3.1.B",
+          "href": "https://www.eia.gov/electricity/annual/archive/2024/pdf/epa.pdf#page=35"
+        },
+        {
+          "label": "EIA biomass case 13",
+          "href": "https://www.eia.gov/analysis/studies/powerplants/capitalcost/pdf/capital_cost_aeo2020.pdf#page=113"
+        },
+        {
+          "label": "OSHA wind lockout and tagout",
+          "href": "https://www.osha.gov/green-jobs/wind-energy/lockout-tagout"
+        },
+        {
+          "label": "OSHA hazardous energy overview",
+          "href": "https://www.osha.gov/control-hazardous-energy"
+        },
+        {
+          "label": "California electrician FAQ",
+          "href": "https://www.dir.ca.gov/dlse/ECU/ecu_faq.htm"
+        },
+        {
+          "label": "Texas electrician exemptions",
+          "href": "https://www.tdlr.texas.gov/electricians/exemptions.htm"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

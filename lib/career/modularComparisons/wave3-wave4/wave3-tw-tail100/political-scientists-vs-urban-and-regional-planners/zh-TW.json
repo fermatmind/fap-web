@@ -1,0 +1,559 @@
+{
+  "pairId": "political-scientists-vs-urban-and-regional-planners",
+  "locale": "zh-TW",
+  "title": "政治學研究人員 vs 都市與區域規劃人員：居民意見進公展，誰做治理研究、誰改計畫書圖",
+  "description": "從公開展覽、綜理表及計畫書圖比較臺灣政治學研究與都市區域規劃。含技師、職缺分工與薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "公展說明會上，居民問原本的步道誰能用，牆上的圖卻改了一段路。政治學研究人員可研究誰有機會發聲、不同方案如何進入決策，交一份治理分析。都市與區域規劃人員要查土地使用、公共設施、替代方案和圖面，留下計畫書圖及人民意見的處理脈絡。政治研究發現可以供比較，規劃草案需要依法走公開展覽、審議與權責機關核定。工作像交文件，差別是你想證明參與門檻，還是讓一套可查的空間方案進入程序。",
+    "roleA": {
+      "badgeTitle": "政治學研究人員",
+      "aliases": "公共政策研究、政治制度研究",
+      "keywords": "治理、代表性、政策參與",
+      "riasecLabel": "何倫 IAE"
+    },
+    "roleB": {
+      "badgeTitle": "都市與區域規劃人員",
+      "aliases": "都市規劃、規劃師或助理規劃",
+      "keywords": "計畫書圖、土地使用、圖資及綜理表",
+      "riasecLabel": "何倫 IEC"
+    },
+    "interviewBoundaryTitle": "拿交件向雇主問兩句",
+    "interviewBoundaryQuestions": [
+      "政策分析與書圖由誰各自核、誰能對外？",
+      "入職主要會寫治理比較、備審文件還是改圖？"
+    ],
+    "riasecBoundaryNote": "何倫碼用於探索工作興趣。能力、學歷、聘任、授權與待遇需分別查證。"
+  },
+  "topology": {
+    "title": "意見如何走進書圖及審議",
+    "summary": "一側說明參與方式和資料局限，另一側保留地圖、方案及人民意見。審議與核定分別有法定權責。",
+    "ariaLabel": "兩種職務的工作及交接",
+    "leftZoneTitle": "政治學研究人員",
+    "leftSteps": [
+      {
+        "title": "列參與程序與資料",
+        "detail": "保留公告、說明會、書面意見與決定時間，分誰能提交、誰可出席及來源範圍。"
+      },
+      {
+        "title": "比較治理選擇",
+        "detail": "看居民、組織、行政端怎樣說明方案，可能漏掉哪些群體，以及這批材料能證明到哪裡。"
+      },
+      {
+        "title": "交政策或研究備忘",
+        "detail": "交來源、方法與能使用的摘要。研究意見可以供機關參考，對外報告另經權責人。"
+      }
+    ],
+    "centerZoneTitle": "交接與核可",
+    "upperBridge": {
+      "title": "政策研究交件",
+      "line1": "參與證據、機制和限制",
+      "line2": "研究結論供參考"
+    },
+    "lowerBridge": {
+      "title": "規劃交件",
+      "line1": "現況圖、草案和綜理表",
+      "line2": "公展、審議與核定分欄"
+    },
+    "rightZoneTitle": "都市與區域規劃人員",
+    "rightSteps": [
+      {
+        "title": "核現況圖與使用方案",
+        "detail": "分現況、主要計畫或細部計畫、土地使用及替代方案。標示圖層版本、涵蓋位置和適用日期。"
+      },
+      {
+        "title": "裝訂同版計畫書圖",
+        "detail": "製作計畫圖、說明及書面意見處理欄，確認採行或不採行理由由何單位核。"
+      },
+      {
+        "title": "依法提審與承接回覆",
+        "detail": "由權責單位送委員會審議，並依計畫種類與條件送核及公告。規劃人員回表及保留版本。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "用成品、工具和工時比較",
+    "summary": "公展同時需要程序讀法與圖面讀法。對照兩種每日行程和對外責任。",
+    "roleAColumn": "政治學研究人員",
+    "roleBColumn": "都市與區域規劃人員",
+    "expandButtonLabel": "展開2項對照",
+    "collapseButtonLabel": "收合補充對照",
+    "rows": [
+      {
+        "dimension": "主要交件",
+        "roleA": "公共參與、治理制度或政策執行的比較報告。交清研究問題、參與機會、案場背景、證據和限制。",
+        "roleB": "主要或細部計畫相關書圖、土地使用分析、設施方案、公民意見綜理、圖資及工務或法規附件。",
+        "id": "row-1",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "一線工具與材料",
+        "roleA": "公報、公開會議紀錄、書面意見摘要、研究訪談、文獻與比較表。不能把被記載的意見當作所有人的想法。",
+        "roleB": "地理資訊系統、計畫圖、土地使用分區資料、都市計畫法規、人口、道路與設施資料、人民意見綜理表。",
+        "id": "row-2",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "雇主與工作週期",
+        "roleA": "大學、研究所、政策組織和公共治理案件。查分析、訪談、資料整理和報告是不是同一份職務。",
+        "roleB": "政府都計單位、規劃顧問、技師事務所、學研或專案團隊。公展、修圖、說明會和審議回覆有不同峰值。",
+        "id": "row-3",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "簽審與責任",
+        "roleA": "研究員應說清資料、樣本及推論，不以研究報告替機關對個別意見承諾。公開用途由承辦組織核。",
+        "roleB": "規劃員擬書圖、比方案、記陳情。委員會審議與機關核定另行；依法屬技師作業才查科別、執業與簽章。",
+        "id": "row-4",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "工作環境與勸退代價",
+        "roleA": "研究會花時間翻會議和法規，再從不同說法找同一可比問題。公開議題有反覆核稿，問是否常有晚上會勘。",
+        "roleB": "需在圖、基礎資料、法規及意見之間重跑。現勘、說明會、晚間及時程變動難以全固定，回圖時要細核日期。",
+        "id": "row-5",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "學歷與轉職分水嶺",
+        "roleA": "學術職可能重博士與研究方法；地方或公共政策職可另看學歷和治理實務。想轉規劃要補圖資、土地及土地使用法規。",
+        "roleB": "都計、城鄉、地政、建築或相關背景依缺額；助理規劃、都市計畫公務職及技師資格須分開查現行規定。",
+        "id": "row-6",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "薪資與承擔",
+        "roleA": "看政策案聘期、主筆權、外勤、報告和研究管理，問月底還是每階段給付。",
+        "roleB": "看製圖、方案、駐點、會議與審議輪次。資格納入職級與否以雇主、法定任務或案件要求定。",
+        "id": "row-7",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "公展書圖補入一個版本，研究札記還沒更新",
+    "summary": "一則合成步道公展案例。規劃端手上有新版圖，政策研究分析及綜理表仍用舊圖的案號。",
+    "triggerLabel": "情境起點：",
+    "triggerBody": "公展圖二版已到，書面意見綜理一版，是否同範圍尚未核。還沒有委員會審議結果或核定。",
+    "triggerCaveat": "讀公開流程，只填合成意見、圖層、角色、時點。不提交陳情、接觸真人或宣稱個別案程序完成。",
+    "rows": [
+      {
+        "stage": "對意見做研究",
+        "roleLabel": "政策研究端",
+        "tone": "roleA",
+        "verifiedFacts": "有公開程序資料，綜理一版。",
+        "openGaps": "是否能沿用為新版圖的參與說明。",
+        "actionAndApproval": "研究員查意見範圍，研究主管核備忘。"
+      },
+      {
+        "stage": "對圖與綜理表",
+        "roleLabel": "規劃端",
+        "tone": "roleB",
+        "verifiedFacts": "公展圖二版已到，綜理尚用一版。",
+        "openGaps": "兩份是否同範圍及如何處理意見。",
+        "actionAndApproval": "規劃承辦查對照，專案主管核送審文件。"
+      },
+      {
+        "stage": "回正式程序狀態",
+        "roleLabel": "承辦機關",
+        "tone": "neutral",
+        "verifiedFacts": "尚無審議結果與核定。",
+        "openGaps": "書圖改版後下一步待權責單位。",
+        "actionAndApproval": "依計畫類型及實際案件程序保留發布紀錄。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎樣才算能交下去",
+    "recoveryAcceptanceCriteria": "研究端查意見來源和參與範圍，規劃端核圖版和綜理表是否對應；再由權責單位按法定程序辦理。",
+    "defenseLayerNote": "草案、綜理、審議及核定各有狀態。收到新圖只能先標到件，版次核對不能當成某一輪核定。"
+  },
+  "payAndCerts": {
+    "title": "薪資與資格：看清雇用與責任",
+    "summary": "兩套統計各含其他專業。用實際雇主和案責比較，再核技師資格用途。",
+    "salaryHeading": "這組臺灣數字可以怎麼用",
+    "salaryBody": "勞動部正式表 3「人文社會科學研究人員」為 65,108 元、95.2 萬元，表 15 研究發展服務業同列為 65,170 元、95.1 萬元。表 3「景觀設計師、都市及交通規劃師」為 51,464 元、69.8 萬元，表 15 建築、工程服務及技術檢測、分析服務業同列為 48,623 元、63.4 萬元。月是 114 年 7 月全時受僱平均經常性薪資新臺幣元，年是 113 年全年均在職平均所得新臺幣萬元，不含加班費等。兩邊均是寬類，產業不同，公務員與各種委託亦不能以相減估差。 該調查排除金門、連江及公共行政業，教育業不含小學以上各級公私立學校。\n\n政策研究看固定、計畫津貼、研究管理及是否需跟會議。規劃看受僱月薪、案場、外勤及技師執業責任是否有給付。若按案，主要計畫、細部計畫、附圖、會議與退修能否分段驗收會影響收入。可問版本增加是否支薪，並查是否須自行處理交通、圖資或製圖軟體。\n\n同城市同資歷拆保證年額、聘期和每週工時。把現勘、說明會、晚間意見整理、修圖、交通與補休納入，再看實際可承擔多久。接受協助事務所或政府專案，先辨約聘、委託和正式公職，確認各自工作範圍與升等方式。",
+    "certs": [
+      {
+        "name": "政治及公共政策研究聘任",
+        "officialScope": "學術用人按職級、研究專長及成果；政策議題與實作職各依應徵資格。",
+        "workplaceBoundary": "政策分析可供程序與方案參考，發表及引用依約。研究職不授予都市計畫核定。",
+        "verificationTips": "查學位、方法、報告和計畫角色，問主要是分析還是行政派駐。"
+      },
+      {
+        "name": "都市計畫技師及規劃職",
+        "officialScope": "依技師考試規則，符合規定的都市計畫相關科系畢業，或符合相關學歷及指定修課條件，可報考都市計畫技師。應考及格後請領技師證書；再具兩年以上服務年資才申領執業執照，檢覈或依法免試及格的年資例外依技師法。",
+        "workplaceBoundary": "規劃或製圖助理可做分析、圖稿及意見整理。依法應簽證者由具執業資格的對應科別技師本人簽署、蓋執業圖記。法定審議及核定仍由各自權責機關辦。",
+        "verificationTips": "對照考選規則、用人條件與案件規範，問是做書圖、督導圖資或依法簽署。"
+      }
+    ],
+    "interviewChecklistTitle": "面談前備妥待遇和資格問題",
+    "interviewChecklistQuestions": [
+      {
+        "label": "1",
+        "question": "有多少夜間會議及現勘？"
+      },
+      {
+        "label": "2",
+        "question": "規劃聘用需要技師嗎，哪一種文件才要依法簽？"
+      },
+      {
+        "label": "3",
+        "question": "某件案子延期，聘期與工時如何處理？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "分開衡量能力和工作條件",
+    "summary": "把能解釋制度、能讀土地圖、願意跑現勘分三題核。",
+    "skillsHeading": "技能與作品",
+    "skillsOptions": [
+      {
+        "track": "roleA",
+        "label": "找參與的程序證據",
+        "summary": "辨誰有管道發言，整理當日與該輪材料涵蓋範圍。",
+        "id": "check-1",
+        "interviewQuestions": [
+          "哪些群體的觀點要另從公開文件補？"
+        ]
+      },
+      {
+        "track": "roleA",
+        "label": "寫可用的政策備忘",
+        "summary": "把現有意見、可能缺口和制度建議分欄。",
+        "id": "check-2",
+        "interviewQuestions": [
+          "政策內容對外由誰核？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "標地圖年份和計畫層級",
+        "summary": "同一面積能拿不同資料來源，要保留圖層版本。",
+        "id": "check-3",
+        "interviewQuestions": [
+          "這案能不能接觸現況和提審稿？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "拆意見、回覆與核定",
+        "summary": "做一張綜理表和程序欄，讓讀者能回案。",
+        "id": "check-4",
+        "interviewQuestions": [
+          "有無公展、更正及審查歷程可學？"
+        ]
+      }
+    ],
+    "conditionsHeading": "實際工作條件",
+    "conditionsOptions": [
+      {
+        "track": "common",
+        "label": "接受會議及晚間工作",
+        "summary": "查公展說明會與讀卷，現勘後會有文書。",
+        "id": "check-5",
+        "interviewQuestions": [
+          "週末與夜間有多少外勤？"
+        ]
+      },
+      {
+        "track": "roleA",
+        "label": "接受跨群體溝通",
+        "summary": "研究時要聽懂不同解讀，未必很快取得共識。",
+        "id": "check-6",
+        "interviewQuestions": [
+          "跨專業分工如何交接？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "接受反覆核圖與資料",
+        "summary": "一句書面意見可能牽涉多張圖層，需處理版本和書圖一致。",
+        "id": "check-7",
+        "interviewQuestions": [
+          "誰負責審前最後查圖？"
+        ]
+      },
+      {
+        "track": "common",
+        "label": "接受專案時間的尖峰",
+        "summary": "交件前可能改文字圖書，問多少獨立工時。",
+        "id": "check-8",
+        "interviewQuestions": [
+          "要求支援臨時說明會嗎？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "政策分析與書圖由誰各自核、誰能對外？",
+      "入職主要會寫治理比較、備審文件還是改圖？"
+    ],
+    "crossTrackNote": "兩職可以互補；跨到規劃時把政策證據配上書圖工作，不把研究結論當核可。",
+    "offlinePrintHint": "抄一件成品與一項工時條件，下一次面談帶去核。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：新圖到件，還能用舊綜理嗎",
+    "summary": "任選一軌寫一張可交的紙面待查單。不提真實意見，不修改正式書圖或申辦程序。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公開文件：",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "全國法規資料庫｜都市計畫法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070001",
+        "note": "第 15–23、26、28 條，計畫書圖、公開展覽、審議及核定。"
+      },
+      {
+        "label": "臺北市都市發展局｜民眾參與流程",
+        "href": "https://udd.gov.taipei/PublicParticipation/flow",
+        "note": "臺北市參與流程可核公開展覽、審議與實施後救濟。主管機關核定分工查都市計畫法。"
+      }
+    ],
+    "factSummaryHeading": "題面與離線資料：",
+    "factSummary": "公開資料摘要：都市計畫法列主要計畫公開展覽、說明會、審議與核定。臺北市都發局公開流程分草案、公展與委員會。離線可寫圖版、綜理版、適用範圍、狀態及下一個責任人。\n\n九月十日十三時，公展圖二版到，意見綜理一版，兩者範圍是否相同未知；尚無審議結果或核定。研究員查意見來源，研究主管核備忘；規劃承辦查書圖與範圍，專案主管核送審文件。",
+    "taskA": {
+      "title": "A 軌｜交治理備忘",
+      "instruction": "寫時點、兩版、範圍和法定狀態；列查核、批准及下一次查核，說明可否當新版意見證據。"
+    },
+    "taskB": {
+      "title": "B 軌｜交書圖差異單",
+      "instruction": "寫時點、兩版、範圍及法定狀態；說明誰查誰核、再查時間和送件前須核哪份對照。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，共用兩項加上所選軌兩項都完成才算通過。",
+    "rubricItems": [
+      "共用：九月十日十三時，公展圖二版到，綜理一版。",
+      "共用：適用範圍未知，無審議結果或核定。",
+      "A軌：研究員查意見來源，研究主管核備忘。",
+      "A軌：留下一次查核，不能當新版圖的已核意見。",
+      "B軌：規劃承辦查書圖與範圍，專案主管核送審文件。",
+      "B軌：留下一次查核，先確認版次與範圍才送。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "九月十日十三時，公展圖二版已到，綜理一版，適用範圍未知，無審議結果或核定。研究員十四時查意見來源與適用範圍，研究主管核備忘。未核前只引用一版自己的範圍，不把它當新版圖的已核意見。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "九月十日十三時，公展圖二版、綜理一版。兩份範圍未知，無審議結果或核定。規劃承辦十五時查新版書圖與綜理列，先作範圍對照；專案主管核送審文件。對照未完成先不送，專案核文件也不代表機關核定。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 天作品",
+    "title": "四週交治理研究或計畫書圖樣張",
+    "summary": "所有素材為公開原件與自造資料，不用真實陳情資料。",
+    "tracks": [
+      {
+        "id": "portfolio-1",
+        "title": "政治學研究人員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "查臺北公展流程及都市計畫法，畫參與、研析及權限圖，有一個具體入口。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "找公開說明會和一則決定，做時間軸，區分能核事實與不能推論的參與情況。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "用離線合成意見做一頁研究備忘，列聲音來源、範圍和不能用作機關決定的部分。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交研究摘要與可公開的原證卡，讓另一人用兩個連結重走任一主張。"
+          }
+        ]
+      },
+      {
+        "id": "portfolio-2",
+        "title": "都市與區域規劃人員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "用公開都市計畫流程和書圖做結構圖，將草案、審議及核定列出三種權責。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用公開圖層或自造兩版圖畫一張書圖來源清單，另一人可查年份及圖種。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "用自造公民書面意見試做兩列綜理，區分意旨、查證、建議和送核。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "整理兩套計畫書圖清單和提審前欄位，請同學指出各版本和仍缺的兩個責任。 書圖封面標主要計畫或細部計畫，兼列相應權責來源，避免混用。"
+          }
+        ]
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "政策研究跟都市規劃是同一個專業嗎？",
+      "answer": "有公共參與與政策分析的交集。政治研究解釋治理，都市規劃要轉成空間及法定程序可用的計畫書圖與替代方案。",
+      "id": "faq-1"
+    },
+    {
+      "question": "研究和規劃薪酬怎麼談？",
+      "answer": "拆固定、專案、駐點或會議。問可否主筆、改正式書圖、帶案或執行技師作業會不會影響職級。只代畫或抄整理而不能接核心成果要核發展。同城同級比保證額、工時、外勤和續約，固浮依書面。",
+      "id": "faq-2"
+    },
+    {
+      "question": "都市規劃人員一定要先考技師嗎？",
+      "answer": "依職務而定。助理可做圖稿、分析和意見整理。需依法承擔技師業務時，報考、取得技師證書、申領執業執照及本人簽證各自核對；機關審議及核定按程序另外完成。",
+      "id": "faq-3"
+    },
+    {
+      "question": "公展後，規劃人員能直接決定土地使用嗎？",
+      "answer": "規劃及回覆角色可擬方案及說明。正式權責依都市計畫法、計畫類型及案況，由委員會審議、權責機關核定及依法發布。",
+      "id": "faq-4"
+    },
+    {
+      "question": "政治研究轉都市規劃要準備哪個成品？",
+      "answer": "用公開計畫書圖交一份替代方案比較、地圖與書面意見對照，再找雇主核地理資訊系統和法規要求。法定簽署另查。",
+      "id": "faq-5"
+    },
+    {
+      "question": "2026 年 GIS、工作流與 AI 能管哪一段？",
+      "answer": "可輔助比版本、製圖、整理公開意見及提醒欄位。人核地圖來源、採用與草案書圖一致，審議、簽證及核定由權責方完成。",
+      "id": "faq-6"
+    }
+  ],
+  "tools": {
+    "title": "照你目前的任務挑工具",
+    "summary": "想選政策、規劃或另一類圖資工作，可另開職業對照；面談先記一項自己與案場相合的條件。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "興趣｜60 題",
+        "meta": "興趣｜60 題",
+        "tone": "neutral",
+        "title": "何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "purposeHint": "職涯面向尚未縮小",
+        "description": "看自己願意反覆投入哪些工作活動。",
+        "ctaLabel": "查看工作興趣"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式｜94 題",
+        "meta": "工作方式｜94 題",
+        "tone": "accent",
+        "title": "職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "purposeHint": "想核自己對工作方式的偏好",
+        "description": "把環境、合作與工時拿到職缺核對。",
+        "ctaLabel": "對照工作方式"
+      },
+      {
+        "id": "compare",
+        "badge": "任選兩職業",
+        "meta": "任選兩職業",
+        "tone": "roleA",
+        "title": "職業對照工具",
+        "href": "/zh-TW/career/compare",
+        "purposeHint": "想拿不同職務再比一次",
+        "description": "另選兩個職業，比它們日常要交什麼。",
+        "ctaLabel": "另選兩職業"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談｜作品",
+        "meta": "面談｜作品",
+        "tone": "roleB",
+        "title": "職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet",
+        "purposeHint": "準備面談或整理成果",
+        "description": "記下技能、工作條件和要問的實例。",
+        "ctaLabel": "填職業探索工作表"
+      }
+    ],
+    "profileLinksLabel": "臺灣繁中職業檔案",
+    "profileLinks": [
+      {
+        "label": "政治學研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/political-scientists"
+      },
+      {
+        "label": "都市與區域規劃人員職業檔案",
+        "href": "/zh-TW/career/jobs/urban-and-regional-planners"
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "statistics",
+      "title": "臺灣勞動部原始統計",
+      "links": [
+        {
+          "label": "勞動部｜114 年職類別薪資調查報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "詳細統計表、調查範圍及名詞定義。"
+        },
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "詳細職類、全時受僱及兩種薪資口徑。"
+        },
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式表 15",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435015.ods",
+          "note": "研究發展服務、廣告及市場研究、建築工程技術服務等子欄。"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "場域、制度及試做原件",
+      "links": [
+        {
+          "label": "全國法規資料庫｜都市計畫法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070001",
+          "note": "第 15–23、26、28 條，計畫書圖、公開展覽、審議及核定。"
+        },
+        {
+          "label": "全國法規資料庫｜都市計畫定期通盤檢討實施辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070004",
+          "note": "通盤檢討作業和依據。"
+        },
+        {
+          "label": "臺北市都市發展局｜民眾參與流程",
+          "href": "https://udd.gov.taipei/PublicParticipation/flow",
+          "note": "臺北市流程含參與、公展、審議及實施後救濟；具體法定核定條件另查都市計畫法。"
+        },
+        {
+          "label": "新北市城鄉發展局｜汐止公設檢討再公展說明會簡報",
+          "href": "https://www.planning.ntpc.gov.tw/uploaddowndoc?dis=downloaddata&file=downloaddata%2F202604101428240.pdf&filedisplay=1150413-%E6%B1%90%E6%AD%A2%E5%85%AC%E8%A8%AD%E5%86%8D%E5%85%AC%E5%B1%95%E8%AA%AA%E6%98%8E%E6%9C%83%E7%B0%A1%E5%A0%B1-%E5%8A%A0%E6%B5%AE%E6%B0%B4%E5%8D%B0.pdf&flag=doc#page=3",
+          "note": "第 3 頁實際公展及審議階段，僅作單案。"
+        },
+        {
+          "label": "考試院｜技師考試規則",
+          "href": "https://law.exam.gov.tw/LawContent.aspx?id=FL016893",
+          "note": "都市計畫技師應考資格依現行規則附表檢視。"
+        },
+        {
+          "label": "全國法規資料庫｜技師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022",
+          "note": "考試、證書、執業及簽署依相關規定。"
+        },
+        {
+          "label": "中國文化大學都計系｜轉載國土管理署都計助理工程師",
+          "href": "https://updm.pccu.edu.tw/%E3%80%90%E5%85%A7%E6%94%BF%E9%83%A8%E5%9C%8B%E5%9C%9F%E7%AE%A1%E7%90%86%E7%BD%B2%E9%83%BD%E5%B8%82%E8%A8%88%E7%95%AB%E7%B5%84%E3%80%91%E5%BE%B5%E6%89%8D%E8%B3%87%E8%A8%8A-2/",
+          "note": "115 年 3 月代公告，職務與學歷另核。"
+        },
+        {
+          "label": "中央研究院政治學研究所｜專任研究人員徵才",
+          "href": "https://pa.ntpu.edu.tw/storage/app/media/uploaded-files/202207220852386595.pdf#page=1",
+          "note": "第 1 頁專任學術研究職、博士與研究計畫。歷史樣本。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,645 @@
+{
+  "pairId": "cartographers-and-photogrammetrists-vs-remote-sensing-technicians",
+  "locale": "en",
+  "title": "Cartographers and Photogrammetrists vs. Remote Sensing Technicians: Make the Map or Prepare Sensor Data?",
+  "shortTitle": "Cartographers and Photogrammetrists vs. Remote Sensing Technicians",
+  "description": "Compare mapmaking and remote sensing technician work, wage categories, training and lidar tasks.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A parks team wants an exhibit explaining a mountain landscape. Its source is a lidar illustration showing vegetation, snow and an elevation-colored surface. A cartographer may decide how to label the source, select a useful scale and explain the result to visitors. A remote sensing technician may help prepare, check and document the data behind an analysis. Both need to know what the source actually contains: removing vegetation from a snow-covered view does not turn the visible snow surface into a verified bare-ground model.\n\nCartographers and photogrammetrists research and prepare maps and other spatial products. Remote sensing technicians apply sensing technologies and work with the collection, processing, integration or verification of geographic data. These occupations overlap: a technician may participate in mapping projects, and a cartographer may process imagery. The employer's assignment, not the title alone, determines who handles a sensor, reviews a data set or signs a deliverable.\n\nO*NET describes the cartographer occupation as Holland CIR and remote sensing technicians as Holland CRI. These codes summarize interests associated with work activities; they do not establish a person's competence, professional license or permission to conduct a survey. Compare the tasks and work conditions that appeal to you with the actual posting.\n\nPhotogrammetry can turn overlapping stereo images into a three-dimensional surface model. The initial surface can include vegetation and buildings; creating a bare-earth terrain model requires further classification or filtering and an accuracy check against suitable reference data. A remote sensing technician may help prepare inputs or document quality, while the assigned photogrammetrist evaluates whether the resulting product fits its intended use. A picture alone does not prove its accuracy.\n",
+    "roleA": {
+      "badgeTitle": "Cartographer or photogrammetrist",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Cartographer, photogrammetrist, mapping specialist",
+      "keywords": "Map, audience, legend, spatial data"
+    },
+    "roleB": {
+      "badgeTitle": "Remote sensing technician",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Remote sensing technician, geospatial technician, image technician",
+      "keywords": "Sensor, data, processing, quality"
+    },
+    "interviewBoundaryTitle": "Who owns the work?",
+    "interviewBoundaryQuestions": [
+      "Which map or sensor-data tasks does the job include?",
+      "Who reviews data quality and signs the final product?"
+    ],
+    "riasecBoundaryNote": "Interest codes describe work activities, not training, credentials or surveying authority."
+  },
+  "topology": {
+    "title": "One lidar source, two notes",
+    "summary": "A map caption and a data note depend on the same image and distinct checks.",
+    "ariaLabel": "Mapping and lidar handoff",
+    "leftZoneTitle": "Cartography",
+    "leftSteps": [
+      {
+        "title": "Frame",
+        "detail": "Identify the exhibit reader and purpose."
+      },
+      {
+        "title": "Check",
+        "detail": "Check source, dates, scale and accuracy."
+      },
+      {
+        "title": "Explain",
+        "detail": "Draft a clear caption and legend."
+      }
+    ],
+    "centerZoneTitle": "Shared evidence",
+    "upperBridge": {
+      "title": "Source",
+      "line1": "Use the same USGS lidar illustration.",
+      "line2": "Keep snow, vegetation and bare terrain distinct."
+    },
+    "lowerBridge": {
+      "title": "Limits",
+      "line1": "Identify unknown data and quality.",
+      "line2": "Paper notes do not certify a survey."
+    },
+    "rightZoneTitle": "Remote sensing",
+    "rightSteps": [
+      {
+        "title": "Identify",
+        "detail": "Name the sensor and the source views."
+      },
+      {
+        "title": "Prepare",
+        "detail": "Document processing and missing point data."
+      },
+      {
+        "title": "Check",
+        "detail": "Ask how classifications are validated."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "The work can meet at a handoff. A technician may prepare a point cloud or identify an acquisition question; a mapmaker may turn a reviewed product into a visual explanation. Either person might perform additional tasks if trained and assigned. Ask for a representative deliverable, which data are supplied, how quality is checked and who has final responsibility. A tidy illustration does not by itself demonstrate that the underlying measurements are accurate enough for a particular purpose.",
+    "roleAColumn": "Cartographer or photogrammetrist",
+    "roleBColumn": "Remote sensing technician",
+    "expandButtonLabel": "Show 3 more rows",
+    "collapseButtonLabel": "Hide 3 rows",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Core output",
+        "roleA": "A map or spatial product suited to a purpose and audience.",
+        "roleB": "Collected, prepared, checked or documented sensing data for a project.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "What needs to be shown, at what scale, and for whom?",
+        "roleB": "What sensor, source data, quality checks and outputs does the project need?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "GIS, spatial databases, imagery processing and map-layout software.",
+        "roleB": "Sensors, image-processing tools, GIS, calibration and data-management software.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Evidence",
+        "roleA": "Spatial reference, source date, alignment, accuracy and map context.",
+        "roleB": "Raw data, acquisition details, quality indicators and processing history.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Review",
+        "roleA": "Check whether a legend and labels communicate the limits of the data.",
+        "roleB": "Check data integrity, collection conditions and unresolved anomalies.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Employers and settings",
+        "roleA": "Government mapping offices, private mapping firms and organizations producing spatial products.",
+        "roleB": "Research teams, government agencies and private firms using or collecting sensing data.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Environment and cost",
+        "roleA": "Screen-based mapping, sometimes with extended field days; conflicting layers can require revisions.",
+        "roleB": "Screen-based processing with project-specific fieldwork or travel; quality checks can require repeated processing.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Entry and authority",
+        "roleA": "A relevant bachelor's degree is typical; survey regulation depends on work and state.",
+        "roleB": "Education and training depend on the actual technical post and equipment.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One lidar image, two decisions",
+    "summary": "USGS presents lidar-derived examples from Colorado's Berthoud Pass. In its top-left image, vegetation is shown in orange and snow in gray. In the top-right image, the vegetation has been removed and the snow surface is colored by elevation. The source also explains that a digital terrain model represents bare ground without vegetation or human-made features, while a digital surface model includes terrain and features such as vegetation and buildings. The visible top-right example is an elevation-colored snow surface; do not automatically label it bare earth.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "In a simulated education project, a mapper prepares a caption that distinguishes a historical visualization from a current survey. A technician prepares a note about the source, visible processing and the information needed to assess data quality. Both give paper notes to lead Morgan Lee. Lee approves the notes' wording, while the assigned writers correct their own notes. The team has not supplied raw point clouds, acquisition dates, coordinate information, vertical accuracy or current conditions.",
+    "triggerCaveat": "The educational illustration is not a current certified survey.",
+    "rows": [
+      {
+        "stage": "Map caption",
+        "roleLabel": "Cartographer",
+        "tone": "roleA",
+        "verifiedFacts": "USGS describes orange vegetation and gray snow in the first view.",
+        "openGaps": "A current survey, map scale and accuracy are not supplied.",
+        "actionAndApproval": "The mapper prepares a source-labeled exhibit caption."
+      },
+      {
+        "stage": "Data note",
+        "roleLabel": "Remote sensing technician",
+        "tone": "roleB",
+        "verifiedFacts": "The second view removes vegetation and colors the snow surface by elevation.",
+        "openGaps": "Raw point data and classification validation are not supplied.",
+        "actionAndApproval": "The technician records the processing description and open quality questions."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review and correct the notes",
+    "recoveryAcceptanceCriteria": "In a simulated education project, a mapper prepares a caption that distinguishes a historical visualization from a current survey. A technician prepares a note about the source, visible processing and the information needed to assess data quality. Both give paper notes to lead Morgan Lee. Lee approves the notes' wording, while the assigned writers correct their own notes. The team has not supplied raw point clouds, acquisition dates, coordinate information, vertical accuracy or current conditions.",
+    "defenseLayerNote": "Before issuing a professional product, the team must define the purpose and find the necessary evidence. If a proposed caption calls the snow surface a bare-ground model, return it for correction. If a processing note assumes the point classification is accurate merely because a visual image looks clean, leave the conclusion open. A historical image can teach the distinction; it cannot authorize a survey or validate today's site."
+  },
+  "payAndCerts": {
+    "title": "Pay, education and regulated work",
+    "summary": "Compare wage scopes and the duties of the actual job.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS annual wages for cartographers and photogrammetrists are $53,740 at the 10th percentile, $65,670 at the 25th, $81,390 at the median, $101,960 at the 75th and $126,950 at the 90th. For remote sensing technicians, O*NET displays wages for the broader “Life, Physical, and Social Science Technicians, All Other” group: $39,000, $48,030, $62,280, $79,780 and $102,690 at the same five points. That second group includes other technicians. The broader technician group’s 90th percentile, $102,690, exceeds the cartographer median of $81,390. Its median is not a remote-sensing-only wage, and the difference between the medians is not a precise individual pay gap.\n\nOEWS measures gross straight-time wages of employees; it excludes self-employment earnings, overtime, shift differentials and nonproduction bonuses, while including certain production bonuses and commissions. A university project, mapping contractor and public agency may pay differently and offer different benefits. Check the written rate, paid hours, field travel, equipment and expected overtime. Do not treat a national percentile as a starting offer.\n\nFor five years, add gross pay for the months you expect to work and subtract net tuition, required fees and borrowing costs. List taxes, benefits, moving and equipment separately. Compare an internship or paid training period with a program that requires unpaid study, and run a second scenario with a later start. Actual offers and program prices are more useful to your budget than assuming either path earns the national median immediately.",
+    "certs": [
+      {
+        "name": "Education and training",
+        "officialScope": "BLS says cartographers and photogrammetrists typically need a bachelor's degree in cartography, geography, geomatics, surveying or a related field. GIS and remote sensing can be part of that education. Remote sensing technician requirements depend on the employer, sensor, software and tasks; ask whether the position expects a degree, prior data processing, field experience or paid equipment instruction. The word technician does not reveal the whole entry path or the level of independence.",
+        "workplaceBoundary": "Education and equipment training depend on the actual position.",
+        "verificationTips": "Ask about paid instruction, required education and supervised work.",
+        "officialLinks": [
+          {
+            "label": "BLS cartographers",
+            "href": "https://www.bls.gov/ooh/architecture-and-engineering/cartographers-and-photogrammetrists.htm"
+          },
+          {
+            "label": "O*NET remote sensing technicians",
+            "href": "https://www.onetonline.org/link/details/19-4099.03"
+          }
+        ]
+      },
+      {
+        "name": "California photogrammetry and Washington surveying",
+        "officialScope": "California's Board for Professional Engineers, Land Surveyors, and Geologists publishes the Professional Land Surveyors' Act. Section 8775 restricts use of the titles photogrammetrist and photogrammetric surveyor to a registered civil engineer, licensed land surveyor or licensed photogrammetric surveyor. For services under the photogrammetry article, section 8775.1 requires field surveys to be performed by registered civil engineers or licensed land surveyors, and a topographic map delineating property corners or boundaries must be certified or attested by one of those professionals. Washington RCW 58.09.030 reserves signing, stamping or sealing documents for filing under that chapter to a land surveyor; board rules address supervised surveying activity. These examples are tied to particular work and authority; they do not establish a blanket license for every image analyst or map user.",
+        "workplaceBoundary": "Regulated survey work is distinct from a general educational image.",
+        "verificationTips": "Describe the actual work and supervision to the responsible board.",
+        "officialLinks": [
+          {
+            "label": "California surveyors’ act, page 26",
+            "href": "https://www.bpelsg.ca.gov/laws/pls_act.pdf#page=26"
+          },
+          {
+            "label": "Washington survey records",
+            "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=58.09.030"
+          },
+          {
+            "label": "Washington survey rules",
+            "href": "https://app.leg.wa.gov/wac/default.aspx?cite=196-16&dispo=true&full=true"
+          }
+        ]
+      },
+      {
+        "name": "ASPRS Certified Photogrammetrist",
+        "officialScope": "The American Society for Photogrammetry and Remote Sensing offers Certified Photogrammetrist as a voluntary professional certification. Its program describes scientist-level credentials as recognizing work that calls for professional judgment; the program sets its own application and maintenance requirements.",
+        "workplaceBoundary": "An association certification does not itself confer a state surveying license or authority to sign a regulated survey.",
+        "verificationTips": "Check the current program requirements and verify a credential with ASPRS; separately ask the relevant state board about the actual scope of regulated work.",
+        "officialLinks": [
+          {
+            "label": "ASPRS certification program",
+            "href": "https://www.asprs.org/Main/Main/Certification/ASPRS-Certification-Program.aspx?hkey=693d2779-8f63-4364-9c8f-b9bbcd0bb2e3"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the work",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Output",
+        "question": "Who reviews the map, point data and source details?"
+      },
+      {
+        "label": "Training",
+        "question": "Which equipment and software instruction is paid?"
+      },
+      {
+        "label": "Authority",
+        "question": "Does the actual assignment involve regulated land surveying?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a source-cited portfolio",
+    "summary": "Choose one track and use the named public sources. The tasks produce educational notes and layouts; they do not authorize a survey, site visit, sensor operation or a claim that a current map is certified.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Cartography",
+        "badge": "Map",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's cartographer Tasks and open the linked USGS LNU Complex Fire images. The images identify Landsat 8 and their acquisition dates as August 9 and August 25, 2020. Write a brief for a community exhibit: identify a reader, a question, the historical source and two claims the imagery cannot support. Acceptance: distinguish each image date from current conditions and identify what the image does not establish."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the directly linked USGS LNU fire images to sketch an exhibit layout with a title, two image captions, source credit and a legend note identifying false color. Acceptance: the layout identifies the two image dates as displayed and does not depict a current fire boundary. Public image and text are available without a login."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California's Professional Land Surveyors' Act Article 5.5 and Washington RCW 58.09.030. Add a source-cited authority note to the layout explaining the defined protected titles or filed survey documents and a question for each board. Acceptance: distinguish the educational layout from a regulated property survey."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read USGS's LandsatLook publication and O*NET's cartographer wage table. Revise the source note to separate browse imagery from data for analysis and add an interview sheet about paid training, project review and job grade. Acceptance: cite both sources and label hypothetical pay as an assumption, not an offer."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Remote sensing technician",
+        "badge": "Sensor",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET technician Tasks and open the linked USGS LNU fire images. USGS identifies the Landsat 8 images as false color; their labels give August 9 and August 25, 2020. Create a data-handoff card identifying the Landsat 8 satellite, both image dates and two missing inputs. Acceptance: identify both image dates and avoid estimating acreage from the previews."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the linked USGS cloud-detection validation study abstract. Draw a source-cited workflow with image, manually derived cloud mask, comparison and an unresolved scene-selection step. Acceptance: explain the purpose of the mask and do not claim to have run a validation; no login or download is required."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read USGS's LandsatLook publication. Prepare a visual-quality note explaining why browse imagery is useful for selection but is not recommended for digital analysis; include questions about source data and methods. Acceptance: cite the publication and avoid representing a visual preview as a validated result."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use O*NET's technician wage page and Tasks list to make a project handoff and interview sheet about equipment training, data checks, review and salary. Acceptance: identify the national wage as the broader Life, Physical, and Social Science Technicians, All Other group, not a technician-specific median, and label any offer assumptions."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare skills and conditions",
+    "summary": "A cartographer may receive data from multiple dates and organizations. Before choosing colors and labels, the mapmaker needs to understand the intended audience, spatial reference and quality of each source. An attractive legend can still mislead if it calls a surface bare ground when the source describes snow. Ask how the team handles source conflicts, whether users test the map and who approves a correction. Some projects involve fieldwork; others focus on a screen and repeated revisions.\n\nA remote sensing technician may collect or prepare imagery, check its integrity, integrate it with other geographic information and document methods. O*NET also lists consulting cartographers and scientists about project needs. These responsibilities are not simply button pressing: a missing acquisition date or questionable classification can make an output unsuitable for its intended use. Ask which equipment is used, how new staff are trained, what quality checks are assigned and how errors are escalated.\n\nMoving between the roles may build on shared GIS and spatial-data knowledge. A technician interested in map design can practice audience, layout and legend decisions while learning the employer's review process. A cartographer interested in sensing can learn about acquisition, point classification and validation with supervision. Neither change automatically conveys authority to operate equipment, perform regulated surveying or certify an output.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Map design",
+        "summary": "Explain the audience and legend.",
+        "interviewQuestions": [
+          "Who tests the map?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Data integrity",
+        "summary": "Record source and quality questions.",
+        "interviewQuestions": [
+          "How are anomalies escalated?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Spatial sources",
+        "summary": "Check dates and coordinate information.",
+        "interviewQuestions": [
+          "Who resolves mismatches?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Processing",
+        "summary": "Document sensor and processing history.",
+        "interviewQuestions": [
+          "Who verifies classifications?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Revisions",
+        "summary": "Ask how source changes affect layout.",
+        "interviewQuestions": [
+          "How are revisions scheduled?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Data work",
+        "summary": "Ask about processing and field assignments.",
+        "interviewQuestions": [
+          "What training is paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Survey scope",
+        "summary": "Ask whether boundary work is regulated.",
+        "interviewQuestions": [
+          "Who signs the deliverable?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Equipment",
+        "summary": "Ask which sensor and software are used.",
+        "interviewQuestions": [
+          "Who supervises operation?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews the source and final output?"
+    ],
+    "crossTrackNote": "A paper note does not certify a survey or authorize equipment operation.",
+    "offlinePrintHint": "Bring these questions to an employer or school."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try the same lidar illustration",
+    "summary": "Choose one track: five minutes.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "USGS lidar image",
+        "href": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/uas-nusolidar.jpg",
+        "note": "Top two views."
+      },
+      {
+        "label": "USGS study",
+        "href": "https://pubs.usgs.gov/publication/70190090",
+        "note": "Read the abstract."
+      },
+      {
+        "label": "Cartographer tasks",
+        "href": "https://www.onetonline.org/link/details/17-1021.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Technician tasks",
+        "href": "https://www.onetonline.org/link/details/19-4099.03",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A DTM represents bare terrain. A simulated parks education team plans an explanatory exhibit. The historical USGS source describes vegetation in orange and snow in gray in the top-left image; vegetation is removed in the top-right image, with the snow surface colorized by elevation. The team has not provided the original point cloud, acquisition date, coordinate system, vertical accuracy or a verified current site condition. Lead Morgan Lee approves the paper notes; each assigned writer corrects their own note. No site visit, survey, equipment operation or public-safety decision is authorized.",
+    "taskA": {
+      "title": "Track A · Map caption",
+      "instruction": "Write a proposed caption to Lee naming USGS, Berthoud Pass and lidar, describing the difference between the two top images and identifying what a DTM represents. Propose a legend or caption feature to prevent readers confusing the historical visualization with current conditions. Cite one O*NET cartographer task. Name two missing mapping inputs needed for a real map and explain why the source does not establish a current certified survey."
+    },
+    "taskB": {
+      "title": "Track B · Data preparation",
+      "instruction": "Write a data-preparation note to Lee naming the same source and place, explaining the difference between the two top images, and identifying what a DSM includes that a DTM does not. Cite one O*NET remote-sensing technician task. Name two missing data-quality inputs needed before a real project, distinguish paper approval from correction, and explain why viewing an illustration does not establish current site conditions or validate the point classification."
+    },
+    "rubricTitle": "Check",
+    "rubricHeading": "Review",
+    "rubricPassRule": "Meet common and chosen-track checks.",
+    "rubricItems": [
+      "Common: Cite USGS, Berthoud Pass, lidar and an O*NET task; describe both views and give two missing inputs.",
+      "Common: State the current-condition limit; escalate conflicts to Lee.",
+      "Track A: Explain DTM, propose a caption, name Lee and state the survey limit.",
+      "Track B: Contrast DSM and DTM, approval and correction; state the validation limit."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: USGS's “3D models derived from lidar point cloud data” shows Berthoud Pass, Colorado. The top-left view shows orange vegetation and gray snow; the top-right removes vegetation and colors the snow surface by elevation. A digital terrain model represents bare ground without vegetation or human-made features. A caption should name USGS and label this as a historical snow-surface visualization, not automatically a bare-ground model. O*NET lists gathering and analyzing geographic information to prepare maps. Before making a real map, verify its coordinate system and vertical accuracy. The source does not establish a current certified survey. Escalate missing or conflicting evidence to Lee.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "To Morgan Lee: USGS's Berthoud Pass lidar example shows orange vegetation and gray snow in the top-left image; vegetation is removed and the snow surface is elevation-colored in the top-right. USGS explains that a digital surface model includes vegetation and buildings, while a digital terrain model represents bare ground. O*NET lists checking the integrity and accuracy of remote-sensing data as a technician task. Ask for the original point cloud and acquisition date before a real project. Viewing an illustration does not verify current conditions or validate its point classification. Lee approves this paper note; the assigned writer corrects it. Escalate unresolved evidence to Lee."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Cartographers",
+        "href": "/en/career/jobs/cartographers-and-photogrammetrists"
+      },
+      {
+        "label": "Remote Sensing Technicians",
+        "href": "/en/career/jobs/remote-sensing-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher published median?",
+      "answer": "May 2025 OEWS reports $81,390 for cartographers and photogrammetrists. O*NET displays $62,280 for the broader Life, Physical, and Social Science Technicians, All Other group alongside its remote sensing technician profile. The second figure is not a remote-sensing-only median; their difference is not a precise comparison of these two jobs."
+    },
+    {
+      "id": "2",
+      "question": "Do the published wage distributions overlap?",
+      "answer": "Yes. The broader technician group's 90th percentile is $102,690, above the cartographer median of $81,390. Because that technician group includes other occupations, it cannot establish a specific worker's prospects or a job's starting wage."
+    },
+    {
+      "id": "3",
+      "question": "Are overtime and bonuses included?",
+      "answer": "OEWS reports gross straight-time employee wages, excluding overtime, shift differentials, self-employment and nonproduction bonuses. Certain production bonuses and commissions are included. Ask for the offer's actual hours, benefits, travel and any premium or overtime terms."
+    },
+    {
+      "id": "4",
+      "question": "How can I compare offers and advancement?",
+      "answer": "Compare same-area jobs at similar experience and responsibility. Convert the stated hourly base using scheduled paid hours or use the written fixed salary, then list any actual overtime, shift premiums, production bonuses, benefits and travel reimbursement separately; these items depend on the offer. Ask how the employer grades independent map review, sensor responsibility, data checks and supervision, and whether a new hire can progress beyond repetitive exports or data cleaning to supervised map design or documented analysis. Confirm pay ranges and any bonus criteria in writing; a national upper percentile is not a guaranteed promotion."
+    },
+    {
+      "id": "5",
+      "question": "Do both jobs require a degree?",
+      "answer": "BLS says a related bachelor's degree is typical for cartographers and photogrammetrists. Technician requirements vary with the actual work and employer. Ask about required education, paid training, equipment experience and the time before independent assignments, then compare actual program costs."
+    },
+    {
+      "id": "6",
+      "question": "Does every map or lidar job require a survey license?",
+      "answer": "State requirements depend on the work. California restricts the titles photogrammetrist and photogrammetric surveyor to a registered civil engineer, licensed land surveyor or licensed photogrammetric surveyor; its law assigns specified boundary-map certification to an engineer or surveyor. Washington reserves signing, stamping or sealing a document for filing under RCW 58.09 to a land surveyor. Neither example creates a universal license for all image work. Check the actual assignment with the relevant board."
+    },
+    {
+      "id": "7",
+      "question": "Can AI do this work in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public document; this example does not establish that an employer uses the product. An approved tool can flag a missing metadata field or suggest a map caption. It may also treat snow as bare earth, invent a classification result or present historical imagery as current. A person must inspect the data, document the method and follow the project's review process; generated text does not certify a survey or establish a safe site condition."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET cartographers",
+          "href": "https://www.onetonline.org/link/details/17-1021.00"
+        },
+        {
+          "label": "Cartographer wages",
+          "href": "https://www.onetonline.org/link/localwages/17-1021.00"
+        },
+        {
+          "label": "O*NET remote sensing technicians",
+          "href": "https://www.onetonline.org/link/details/19-4099.03"
+        },
+        {
+          "label": "Broader science technician wages",
+          "href": "https://www.onetonline.org/link/localwages/19-4099.03"
+        },
+        {
+          "label": "BLS wage technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS cartographers",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/cartographers-and-photogrammetrists.htm"
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Imagery and state sources",
+      "links": [
+        {
+          "label": "USGS lidar original image",
+          "href": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/uas-nusolidar.jpg"
+        },
+        {
+          "label": "USGS original lidar description",
+          "href": "https://www.usgs.gov/media/images/3d-models-derived-lidar-point-cloud-data"
+        },
+        {
+          "label": "USGS bare-earth and surface models",
+          "href": "https://pubs.usgs.gov/publication/70190090"
+        },
+        {
+          "label": "USGS LNU before image",
+          "href": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/thumbnails/image/LNU%20Before_0.jpg?itok=yNa5U29Q"
+        },
+        {
+          "label": "USGS LNU after image",
+          "href": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/thumbnails/image/LNU%20After_0.jpg?itok=zgRCtC6w"
+        },
+        {
+          "label": "USGS LNU historical article",
+          "href": "https://www.usgs.gov/news/fire-footprints-stretch-across-california-colorado"
+        },
+        {
+          "label": "USGS cloud-mask validation study",
+          "href": "https://pubs.usgs.gov/publication/70186881"
+        },
+        {
+          "label": "USGS LandsatLook",
+          "href": "https://pubs.usgs.gov/publication/fs20113153"
+        },
+        {
+          "label": "California surveying law",
+          "href": "https://www.bpelsg.ca.gov/laws/pls_act.pdf#page=26"
+        },
+        {
+          "label": "Washington survey records",
+          "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=58.09.030"
+        },
+        {
+          "label": "Washington survey supervision",
+          "href": "https://app.leg.wa.gov/wac/default.aspx?cite=196-16&dispo=true&full=true"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    },
+    {
+      "id": "photogrammetry-certification",
+      "title": "Photogrammetry and professional certification",
+      "links": [
+        {
+          "label": "USGS stereo imagery and elevation models",
+          "href": "https://www.usgs.gov/publications/creating-high-resolution-bare-earth-digital-elevation-models-dems-stereo-imagery-area"
+        },
+        {
+          "label": "ASPRS certification program",
+          "href": "https://www.asprs.org/Main/Main/Certification/ASPRS-Certification-Program.aspx?hkey=693d2779-8f63-4364-9c8f-b9bbcd0bb2e3"
+        }
+      ]
+    }
+  ]
+}

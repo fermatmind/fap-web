@@ -1,0 +1,639 @@
+{
+  "pairId": "blockchain-engineers-vs-database-architects",
+  "locale": "zh-TW",
+  "title": "區塊鏈工程師 vs 資料庫架構師：要管鏈上狀態，還是讓兩版資料都讀得懂？",
+  "description": "用同一筆跨機構紀錄比較區塊鏈工程師與資料庫架構師，從事件去重與狀態到臺灣聘用、薪資及雙版驗收。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "區塊鏈工程師要能交代交易在哪個狀態、哪一方認可，以及事件再收到一次怎麼驗證。資料庫架構師要設計同一筆業務及其事件如何存放，讓舊讀者和新讀者都知道欄位意思與切換條件。若你想處理跨機構交易規則與狀態，先看前者；偏好畫清關聯、釐清業務用語、協調既有程式如何更新，先看後者。在臺灣的雇主，這些責任可能分在平台、開發、資料治理與業務線。",
+    "roleA": {
+      "badgeTitle": "區塊鏈工程師",
+      "riasecLabel": "何倫 CIR",
+      "aliases": "分散式帳本工程師、區塊鏈應用工程師",
+      "keywords": "交易紀錄、鏈上狀態、權責交接"
+    },
+    "roleB": {
+      "badgeTitle": "資料庫架構師",
+      "riasecLabel": "何倫 CIE",
+      "aliases": "資料模型架構師、Database Architect",
+      "keywords": "資料字典、主外鍵、版本遷移"
+    },
+    "interviewBoundaryTitle": "面談找出誰擁有狀態與欄位",
+    "interviewBoundaryQuestions": [
+      "哪一方能定義狀態已確認，重複回報怎麼識別，誰同意發布事件？",
+      "新欄位由誰定義，哪些下游仍吃舊版，切換前用什麼判定相容？"
+    ],
+    "riasecBoundaryNote": "費馬現行何倫向量前三碼是 CIR 和 CIE。兩邊都可能喜歡規則明確及追查原委的工作，但實際工具與責任由職缺決定。若在職業檔案看到兩邊都寫 CI，那是獨立簡碼欄位。面談可用作品測試興趣，代替從碼序推斷能否接受值班或對外溝通。"
+  },
+  "topology": {
+    "title": "從交易回報畫到雙版讀取",
+    "summary": "同一交易可能有數筆事件與不同表示版本。先定業務識別與事件識別，再處理查詢、匯出及舊報表依賴。",
+    "ariaLabel": "鏈上交易、欄位規格、版本遷移流程",
+    "leftZoneTitle": "區塊鏈工程師",
+    "leftSteps": [
+      {
+        "title": "定義交易與事件何時區分",
+        "detail": "交易識別碼和事件識別碼的含義先寫進事件規格。每次狀態更新保存來源和時間，重複收到同一事件則讓人可查回原始紀錄。"
+      },
+      {
+        "title": "對照兩側狀態與版本",
+        "detail": "用開發測試回執、帳本狀態和狀態對照表驗證各方讀法，區別事件是否被接收與業務是否完成。保留老版本的對應。"
+      },
+      {
+        "title": "把狀態發布條件交評審",
+        "detail": "在變更核可前附差異、事件範例與未知讀者。技術負責人先核狀態規則，業務人核可接受的解釋與外送欄位。"
+      }
+    ],
+    "centerZoneTitle": "跨方狀態和讀取契約",
+    "upperBridge": {
+      "title": "共同核對主體與版本",
+      "line1": "從上游狀態與時戳釐清來源；下游保留原事件及版本，不丟掉可查的資訊。",
+      "line2": "將單位、必填、讀者及所需權限寫進同一份規格。"
+    },
+    "lowerBridge": {
+      "title": "對舊讀者驗收",
+      "line1": "把舊表、舊回覆與新欄位的可用性分開比，未取得欄位的地方保留空值原因。",
+      "line2": "工程、資料與業務側各自確認對外顯示及切換時程。"
+    },
+    "rightZoneTitle": "資料庫架構師",
+    "rightSteps": [
+      {
+        "title": "建立邏輯關聯和資料字典",
+        "detail": "畫業務、事件、版本與讀者的關聯。定義主鍵、外鍵、欄位單位、必填與未知值，避免把事件層資料當主體欄位。"
+      },
+      {
+        "title": "核必要約束及查詢",
+        "detail": "用 PostgreSQL 約束或實體模型檢查資料能否符合原規格。條件先寫明何時不允許缺值，有需求的報表或程式再用案例驗證。"
+      },
+      {
+        "title": "安排相容性與退場",
+        "detail": "把舊讀者的欄位、空值行為與新讀者的驗證分別記錄。先走可回退的雙版方案，合格後依約定順序退掉原讀法。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "規格漏一格會怎樣",
+    "summary": "區塊鏈偏事件和交易規則；架構師偏資料模型及下游相容。兩邊有時會同見欄位和資料庫，真正分工看專案由誰簽規格和誰負責影響。",
+    "roleAColumn": "區塊鏈工程師",
+    "roleBColumn": "資料庫架構師",
+    "expandButtonLabel": "展開 3 項",
+    "collapseButtonLabel": "收合進階對照",
+    "rows": [
+      {
+        "id": "out",
+        "dimension": "主要交付物",
+        "roleA": "帳本交易規格、狀態和回執驗證、上下游事件對照及版本證據。",
+        "roleB": "實體關聯圖、主外鍵、資料字典、索引與遷移順序，交開發及報表團隊使用。",
+        "defaultVisible": true
+      },
+      {
+        "id": "signal",
+        "dimension": "一筆業務的單位",
+        "roleA": "同一筆業務可以對應多個狀態事件，各保留交易、事件、時間及狀態。",
+        "roleB": "在規格內定義是業務、事件或快照當一列。兩個事件不應被誤算為兩個業務主體。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具",
+        "roleA": "測試回執、帳本狀態、事件對照表及版本庫。Hyperledger Fabric 的帳本文件以當前狀態與交易歷史說明差異。",
+        "roleB": "實體關聯圖工具、PostgreSQL 約束、資料字典和相容性矩陣。用簡單資料模型讓產品與工程先說同樣的語言。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作代價",
+        "roleA": "外部成員升版可能不同步；在測試環境驗過一次後，仍得等共享規則與窗口確認。重大狀態問題可能要跨組重核。",
+        "roleB": "要長時間協調資料所有人、產品、工程、報表與稽核，遷移時可能要多維護一版，直到所有關鍵讀者實證改用新版。",
+        "defaultVisible": true
+      },
+      {
+        "id": "handover",
+        "dimension": "最值得問的交接",
+        "roleA": "哪一方擁有狀態定義和版本更新權？事件到兩次時，誰能核准去重且原值如何保留？",
+        "roleB": "欄位空值代表未知還是無需提供？誰登錄變更、誰驗新版及仍依賴舊版的使用人？",
+        "defaultVisible": true
+      },
+      {
+        "id": "access",
+        "dimension": "權限如何拆",
+        "roleA": "工程帳號只能使用權限內的測試資料和證據。實際交易核對、核可與對外通知按雇主規定分工。",
+        "roleB": "依欄位用途與讀者權限制定最少存取。跨系統交換資料需資料所有人核定，越權的欄位不能因遷移而多開。",
+        "defaultVisible": false
+      },
+      {
+        "id": "career",
+        "dimension": "轉職要補什麼",
+        "roleA": "若往資料庫架構走，補正規化、實體關聯、資料品質及多版遷移。移轉事件規格能力時仍要問應用側如何查。",
+        "roleB": "若改做區塊鏈，補交易狀態、確認和不同參與者的帳務驗證。熟悉模型有助於保留事件和業務識別的差別。",
+        "defaultVisible": false
+      },
+      {
+        "id": "pass",
+        "dimension": "交付何時算完成",
+        "roleA": "可以證明重複事件不重覆算、版本可回查、差異仍可逐筆驗證，由主管核對發布條件。",
+        "roleB": "每個活躍讀者通過其契約，欄位、關聯與使用限制完整，雙版退場時點由相依方認可。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "遷移途中收到三筆回報",
+    "summary": "版本更新期間，報表使用者發現交易筆數比昨天多，新的讀者也有一欄無從取得。先分清收到幾列、幾個事件、幾個業務，再改報表口徑。",
+    "triggerLabel": "通報起點：",
+    "triggerBody": "合作方回報同一狀態兩次。新版有來源欄，舊印表格式讀不到；統計報表把三列誤算成三個業務。",
+    "triggerCaveat": "離線摘要只反映紙面回報。沒有來源的欄先標未知，保留舊值，禁止拿預設零或既有平均補實際未知。",
+    "rows": [
+      {
+        "stage": "找出重複來源",
+        "roleLabel": "區塊鏈工程師",
+        "tone": "roleA",
+        "verifiedFacts": "兩筆已知事件都屬同一業務，收到第三列為其中一筆重送。",
+        "openGaps": "重送原因、舊版讀者名單未明，要找批次和接收端。",
+        "actionAndApproval": "工程師核狀態與保留原始證據給事件主管，不先要求帳務變更。"
+      },
+      {
+        "stage": "畫主外鍵與讀取相容",
+        "roleLabel": "資料庫架構師",
+        "tone": "roleB",
+        "verifiedFacts": "資料字典能區別業務識別、事件識別及新欄位。",
+        "openGaps": "部分讀者尚沒有新版欄位，不知道誰能先切換。",
+        "actionAndApproval": "資料所有人確認雙版卡與提供範圍，安排應用團隊驗收並讓授權承辦回覆。"
+      },
+      {
+        "stage": "重核報表及釋出",
+        "roleLabel": "區塊鏈工程師",
+        "tone": "roleA",
+        "verifiedFacts": "一個業務、兩個事件及一筆重送都有測試記錄；舊值保留。",
+        "openGaps": "作廢舊欄位的日期尚未核定。",
+        "actionAndApproval": "只將通過資料與狀態驗收的範圍送到指定窗口，其餘留在待確認欄。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "變更驗收",
+    "recoveryAcceptanceCriteria": "逐一核交易、事件、資料版本與舊讀者範圍。每份核准都有業務依據與可回退條件，新值不掩蓋來源舊值。",
+    "defenseLayerNote": "把對帳規格和資料模型分開回簽。事件主管核交易卡與提供範圍；資料所有人核雙版卡與範圍，授權承辦才交接。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資、證照與值勤條件",
+    "summary": "資料庫架構師薪資要與建模、治理及升版責任對照。平台工程的非現金報酬，另看能否兌現及適用期間。",
+    "salaryHeading": "把廣職群數字讀成同口徑參考",
+    "salaryBody": "勞動部 114 年職類別薪資調查月薪取 114 年 7 月底在職、年薪取 113 年全年均在職，均限全時受僱；不含政府機關、小學以上公私立學校、兼職與自營。公開表 3 的「資訊及通訊專業人員」含系統分析、程式設計、資料庫及網路專業人員，合計 159,804 人、每月經常性薪資平均 75,442 元、全年薪資所得平均 121.3 萬元。表 12 同一職群於電腦程式設計、諮詢及相關服務業為 49,205 人、75,138 元、112.0 萬元，於資訊服務業為 13,638 人、104,790 元、150.2 萬元。表 13 銀行業同群為 9,296 人、72,092 元、128.3 萬元。人數是 7 月底；三張表沒有兩職專列。公部門自聘架構人員、接案或短時顧問不在樣本，銀行與軟體公司就算職名相同也先核行業。\n\n區塊鏈職可問底薪、現金績效、專案獎與任何限制性報酬。架構工作可有一般正職與轉型案合約，後者應問聘期、里程碑、受遷移影響的組別與加班給付。資料架構工作若加上欄位規範、遷移驗收或上線後相容維護，請雇主說明如何認列職責與職級。架構職若同時要守輪值，要分列專業設計和營運支援時段。\n\n拿兩份同城市的 offer 並列月薪保證、期待值以外的給付、哪些動作須晚上或假日做、加班和補休如何計。把遷移窗口、節點跨方會議與協調的每月小時算進有效工時；如條件取決於案子核准，先把該段收入列未知，再問人資與聘用主管。",
+    "certs": [
+      {
+        "name": "區塊鏈職缺與虛擬資產業者規範",
+        "officialScope": "《虛擬資產服務法》於 115 年 7 月 22 日公布，第 56 條由行政院定施行日；截至本頁查核，金管會法規庫仍標示全部或部分尚未施行。洗錢防制登記辦法第 2、3 條以實際經營服務的業者及類型為界，金融機構另依主管規定。",
+        "workplaceBoundary": "要看聘用單位實際做跨行實證、資料存證或受規範服務。雇主的許可、登記或內控責任不能充作工程師個人證照。",
+        "verificationTips": "提問合規人員如何確認適用業務與生效日；向主管核對誰備妥版本資料，誰有放行權。",
+        "officialLinks": [
+          {
+            "label": "虛擬資產服務洗錢防制登記辦法",
+            "href": "https://law.fsc.gov.tw/LawContent.aspx?id=GL004000",
+            "note": "第 2、3 條定義與依經營業務類別登記；區分金融機構。"
+          },
+          {
+            "label": "《虛擬資產服務法》",
+            "href": "https://law.fsc.gov.tw/LawContent.aspx?id=GL004301",
+            "note": "115-07-22 公布；法規庫仍標全部或部分未施行，第 56 條由行政院定施行日。"
+          },
+          {
+            "label": "金管會主管法規最新訊息",
+            "href": "https://law.fsc.gov.tw/index.aspx?page=2&size=20",
+            "note": "115-11-06 公告管理等八草案，預告至 115-12-16。草案無現行規範效力，作截止日核對。"
+          }
+        ]
+      },
+      {
+        "name": "資料庫設計能力與用人條件",
+        "officialScope": "政府領域資料指引可查資料模型和服務對象，資料開放指引有資料字典與缺值，PostgreSQL 文件有主外鍵。雇主另訂學歷、作品與產品證照要求。",
+        "workplaceBoundary": "資深架構師的設計與模型核定範圍依機構分工。資料誰能看及何時可更改，由獲授權的資料所有人和治理程序核准。",
+        "verificationTips": "詢問看重產品版本證照、路徑規劃還是能說明資料變動影響的實例；帶不含公司資料的作品。",
+        "officialLinks": [
+          {
+            "label": "PostgreSQL 19 主鍵與外鍵文件",
+            "href": "https://www.postgresql.org/docs/19/ddl-constraints.html",
+            "note": "第 5.5.4–5 節，主鍵可由數欄組成，外鍵驗證參照關係。"
+          },
+          {
+            "label": "政府領域資料標準訂定流程參考指引",
+            "href": "https://schema.gov.tw/instruction.pdf#page=1",
+            "note": "PDF 1–2 跨機關使用情境、UML 與資料標準內涵；發布者原站公開。"
+          },
+          {
+            "label": "政府資料開放平臺資料品質指引",
+            "href": "https://data.gov.tw/about/doc?chapter=65&doc=12",
+            "note": "表 8 資料字典、型別、缺漏、語意及日期格式；開放免登入。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "三個應寫進聘書的條件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "固定與浮動",
+        "question": "現金保證多少，專案獎金是發放條件還是固定？"
+      },
+      {
+        "label": "遷移時程",
+        "question": "切換常在夜間嗎，有沒有交班，舊版要並存多久？"
+      },
+      {
+        "label": "責任可否收斂",
+        "question": "上游延誤或下游未改，誰有權調整計畫和告知業務？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週桌面作品",
+    "title": "用四週作品證明你能交接",
+    "summary": "用臺灣公開實證和欄位指引自行編造簡單紙面輸入。每週有一張交付，不需下載真實交易或建置資料庫。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "區塊鏈工程師",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀臺銀跨行實證，畫出證明、驗證及事後核對所需的角色。區別背景及自編欄位。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用央行金融聯盟鏈試驗 PDF 10 的聯合帳本概念，草擬一份業務與事件的兩層欄位。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "以臺銀公告提到的數位憑證與核對為題，編兩版、四個事件、一次繳交重複；驗出事件數與業務數。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "看金管會向立院報告 PDF 9 的跨機構工作背景，把紙面異動說明、證據給誰與退回條件寫一頁。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "資料庫架構師",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "以試做 P9、E1、E2 畫兩張表，用品質指引表 8 對照字典、型別及缺值；依 PostgreSQL 第 5.5.4–5 節標業務主鍵、事件複合鍵、所參照欄位。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀政府資料開放平臺品質建議表 8，寫欄位型別、時間、空值及資料治理窗口。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀領域資料標準參考指引 PDF 前兩頁，以合成欄位做新舊讀者相容表，註明每位驗收者。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "用試做兩版欄位和原列做相容驗收卡：記 v1 用 P9 讀原欄、v2 讀兩筆來源欄，列未知、失敗時保留舊版、由資料所有人核可後才提退場。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把欄位問題留給工作面談",
+    "summary": "想想更願意為共同事件定義負責，還是持續跟進所有受欄位牽連的程式。帶一份可公開的模型或核對表，問公司怎麼做相似決定。",
+    "skillsHeading": "你想多做什麼",
+    "skillsOptions": [
+      {
+        "id": "events",
+        "track": "roleA",
+        "label": "想釐清重複事件",
+        "summary": "看同一筆交易先後來了哪些事件，能從證據分辨重送。",
+        "interviewQuestions": [
+          "什麼情況要保留兩個有效狀態？"
+        ]
+      },
+      {
+        "id": "design",
+        "track": "roleB",
+        "label": "想整理讀者依賴",
+        "summary": "你會針對舊版與新版分開設驗收條件，先找懂資料含義的窗口。",
+        "interviewQuestions": [
+          "哪一份字典能查名稱、欄位允許值與負責人？"
+        ]
+      },
+      {
+        "id": "align",
+        "label": "願意確認語意",
+        "summary": "接到同一個字不同讀法時，想先請對方把例子放進規格。",
+        "interviewQuestions": [
+          "工時有多少花在和讀者或上下游釐清？"
+        ]
+      }
+    ],
+    "conditionsHeading": "入職前得確認什麼",
+    "conditionsOptions": [
+      {
+        "id": "approve",
+        "track": "roleA",
+        "label": "交易是否可變更",
+        "summary": "先確認工程師負責驗證、決定權由誰行使以及業務側可看的內容。",
+        "interviewQuestions": [
+          "平台工程要與多少外部窗口共同發版？"
+        ]
+      },
+      {
+        "id": "compat",
+        "track": "roleB",
+        "label": "相容與退場",
+        "summary": "看是否有讀者名冊、回退預案、資料所有人及舊欄位停止承諾。",
+        "interviewQuestions": [
+          "舊版在哪些條件通過後才移除？"
+        ]
+      },
+      {
+        "id": "team",
+        "label": "人力與期限",
+        "summary": "問清正職或專案、規格要誰維護及交接給什麼角色。",
+        "interviewQuestions": [
+          "設計規格過了而服務整合未過，能延長並存嗎？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "哪一方能定義狀態已確認，重複回報怎麼識別，誰同意發布事件？",
+      "新欄位由誰定義，哪些下游仍吃舊版，切換前用什麼判定相容？"
+    ],
+    "crossTrackNote": "能說清楚誰讀哪個版本的職位，也比較容易問到設計、實作及驗收各自佔的工時。",
+    "offlinePrintHint": "各畫一張責任及讀者表，留下對方的回覆、書面依據、仍待查的人及時間。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘：三列資料算幾個事件？",
+    "summary": "讀臺灣的官方欄位或技術設計指引，從合成摘要選一軌手算。可直接抄下方離線題面，任何欄位都只在紙上處理。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "政府資料開放平臺資料品質指引",
+        "href": "https://data.gov.tw/about/doc?chapter=65&doc=12",
+        "note": "表 8 資料字典、型別、缺漏、語意及日期格式；開放免登入。"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummary": "四月二十日臺灣時間十七時截止。紙面業務 P9 的回報依序是 E1、第一版、待確認；E2、第二版、已確認；又一次 E2、第二版、已確認。題面定義事件鍵為業務號加事件號，末列是重送，三列都保留。\n\n第一版讀者只有業務號與狀態；第二版加來源欄。E1 沒填來源，E2 來源寫甲方；重送成因及舊讀者名單未知。A 的事件主管核卡頁和可提供範圍；B 的資料所有人核雙版卡及範圍。授權承辦交卡。",
+    "taskA": {
+      "title": "A 軌核對事件與版本",
+      "instruction": "分開收到列數、去重事件數及業務數。列兩個版本與原狀態，留報告缺口及核准人。"
+    },
+    "taskB": {
+      "title": "B 軌畫鍵與雙版",
+      "instruction": "寫業務主鍵與事件複合鍵的對應，標舊讀者缺來源欄、兩筆的原值，註明驗收及何時退場。"
+    },
+    "rubricTitle": "核對交付",
+    "rubricHeading": "共用與各軌檢核",
+    "rubricPassRule": "選一軌作答，通過共用及所選軌的所有評分條件。",
+    "rubricItems": [
+      "共用：留原三列及臺灣時間、截止，保留未知，授權承辦交卡。",
+      "A軌：三列、兩事件、一業務；第一版待確認及第二版已確認，請事件主管核卡和範圍。",
+      "B軌：事件鍵連業務鍵；v1 用 P9 讀回原欄位，v2 回讀 E1 缺值及 E2 甲方；兩版驗收、資料所有人核卡及範圍後才提退場。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "留原三列，四月二十日臺灣時間十七時截止。P9 只有一個業務，E1、E2 是兩個事件；第一版待確認，第二版已確認，第三列是重送。原因與舊讀者仍未知。事件主管核卡和可提供範圍後，才由授權承辦交接。重送列原樣留存，另註不計入事件總數。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "留原三列，四月二十日臺灣時間十七時截止。業務主鍵 P9，事件鍵為業務號加事件號，再用業務號參照主表。v1 用 P9 讀回原有業務號與狀態；v2 讀回 E1 來源缺值及 E2 甲方。重送成因與舊讀者未知。兩版驗收且資料所有人核卡及範圍後才提退場，由授權承辦交卡。"
+  },
+  "tools": {
+    "title": "做完試做後怎麼繼續比較",
+    "summary": "把兩張模型和狀態卡放在一起，選擇願意維護的一張再追問雇主如何驗收。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "整理興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "accent",
+        "title": "把興趣放回工作活動",
+        "description": "完成何倫職業興趣測驗後，回看你最喜歡核對資料、找原因還是把責任說清楚。",
+        "purposeHint": "以自己想再做的工作當下一個探索方向。",
+        "ctaLabel": "開始職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核對工作方式",
+        "meta": "費馬職業測驗 94 題",
+        "tone": "roleB",
+        "title": "核對適合的職務與工作方式",
+        "description": "把自己偏好的工作節奏、協作方式與擔責範圍記下，再回來對照兩邊的實際交付。目前作答頁與完整興趣報告範例使用簡體中文。",
+        "purposeHint": "列出入職前必須知道的條件。",
+        "ctaLabel": "查看職業測驗入口",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "繼續比較",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "把其他資訊職務放進同一份比較",
+        "description": "把 DBA 或系統架構工作加進來，確認會不會同時負責復原、維運和模型決策。",
+        "purposeHint": "找到值得用同一題去問主管的職務。",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下求職行動",
+        "meta": "職涯探索工作表",
+        "tone": "neutral",
+        "title": "保存兩個有答案的求職問題",
+        "description": "將事件規格所有人、資料字典所有人和實際改動下游的人分列。",
+        "purposeHint": "把答案記成書面條件或待確認欄。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "區塊鏈工程師職業檔案",
+        "href": "/zh-TW/career/jobs/blockchain-engineers"
+      },
+      {
+        "label": "資料庫架構師職業檔案",
+        "href": "/zh-TW/career/jobs/database-architects"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay-level",
+      "question": "臺灣區塊鏈工程師和資料庫架構師的薪資怎麼看？",
+      "answer": "勞動部表 3 資訊及通訊專業人員月平均 75,442 元和年平均 121.3 萬元只代表全職調查的大類。表 12 的資訊服務、電腦程式設計及表 13 銀行切片也沒有足以拆出這兩個職名的資料。"
+    },
+    {
+      "id": "pay-different",
+      "question": "為什麼兩份架構或平台職的年薪差異明顯？",
+      "answer": "有的雇主以固定現金、績效或專案獎給付，有些設限制性股權。規模、年資、資料和升版責任、工時以及聘用者是否全年在職，也會影響數字。"
+    },
+    {
+      "id": "pay-talk",
+      "question": "面談要如何問設計核決與待遇？",
+      "answer": "並列一年保證收入、變動給付、夜間遷移、加班與交通。請雇主指出欄位定義、主外鍵及遷移驗收怎麼定級。看一份去識別的變更卡，查工作只搬表和跟單，還是能提出資料契約、核兩版讀取並交資料所有人複核。"
+    },
+    {
+      "id": "pay-compare",
+      "question": "把同城市兩份聘書放一起時先查什麼？",
+      "answer": "同表放一年保證收入、加班和交通、變動收入與預期人力。部署遷移有例外的，再確認需要到場、切換延期與事故責任怎麼算。"
+    },
+    {
+      "id": "career",
+      "question": "架構師和資料庫管理師最容易混淆什麼？",
+      "answer": "兩者都需要理解欄位、權限與效能。架構師主要定資料契約、關聯與遷移驗收，DBA 主要負責環境的可用性、變更及復原，實際職缺可能兼任，面談需確認。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能不能替我產出雙版遷移規格？",
+      "answer": "經核工具可拿合成欄位做資料字典初稿或比對待辦。工程師確認事件是否真的相同，架構師與資料所有人核型別、空值、依賴及權限，最後由有權人決定是否切換。內部資料與欄位若未放行，仍在受控範圍核對。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "職務、制度與一手工作文件",
+      "links": [
+        {
+          "label": "臺灣銀行跨行貴金屬代幣化實證",
+          "href": "https://wwwap.bot.com.tw/ESG/news/20251230.html",
+          "note": "2025-12-30 九家機構參與；技術可行性、鏈上作業與臨櫃驗證分開。"
+        },
+        {
+          "label": "中央銀行金融聯盟鏈試驗",
+          "href": "https://www.cbc.gov.tw/dl-227931-fef34d5d62594276a2528868ede538c7.html#page=10",
+          "note": "PDF 10 聯合帳本、金流試驗平台與治理；只供概念或角色圖。"
+        },
+        {
+          "label": "金管會開放銀行申請試辦存款代幣",
+          "href": "https://cpc.ey.gov.tw/Page/8AC028685E311A7/abe2a7f3-6481-4e85-a5f8-e57c9c7ace81",
+          "note": "行政院轉載主管機關訊息，銀行存款法律性質及試辦適用範圍。"
+        },
+        {
+          "label": "金管會向立法院工作報告",
+          "href": "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026042989/24065212000007086002.pdf#page=9",
+          "note": "PDF 9，實證階段、市場基礎設施與跨機構協作。"
+        },
+        {
+          "label": "虛擬資產服務洗錢防制登記辦法",
+          "href": "https://law.fsc.gov.tw/LawContent.aspx?id=GL004000",
+          "note": "第 2、3 條定義與依經營業務類別登記；區分金融機構。"
+        },
+        {
+          "label": "《虛擬資產服務法》",
+          "href": "https://law.fsc.gov.tw/LawContent.aspx?id=GL004301",
+          "note": "115-07-22 公布；法規庫仍標全部或部分未施行，第 56 條由行政院定施行日。"
+        },
+        {
+          "label": "金管會主管法規最新訊息",
+          "href": "https://law.fsc.gov.tw/index.aspx?page=2&size=20",
+          "note": "115-11-06 公告管理等八草案，預告至 115-12-16。草案無現行規範效力，作截止日核對。"
+        },
+        {
+          "label": "Hyperledger Fabric 帳本文件",
+          "href": "https://hyperledger-fabric.readthedocs.io/en/latest/ledger/ledger.html",
+          "note": "當前狀態及形成該狀態的交易紀錄；是工具文件，並非臺灣採用率。"
+        },
+        {
+          "label": "PostgreSQL 19 主鍵與外鍵文件",
+          "href": "https://www.postgresql.org/docs/19/ddl-constraints.html",
+          "note": "第 5.5.4–5 節，主鍵可由數欄組成，外鍵驗證參照關係。"
+        },
+        {
+          "label": "政府領域資料標準訂定流程參考指引",
+          "href": "https://schema.gov.tw/instruction.pdf#page=1",
+          "note": "PDF 1–2 跨機關使用情境、UML 與資料標準內涵；發布者原站公開。"
+        },
+        {
+          "label": "政府資料開放平臺資料品質指引",
+          "href": "https://data.gov.tw/about/doc?chapter=65&doc=12",
+          "note": "表 8 資料字典、型別、缺漏、語意及日期格式；開放免登入。"
+        },
+        {
+          "label": "資安署 115 年納管機關稽核說明",
+          "href": "https://moda.gov.tw/ACS/press/news/press/21692",
+          "note": "2026-12-01，營運持續演練、備份還原與業務角色；只示範可驗證的做法。"
+        }
+      ]
+    },
+    {
+      "id": "salary",
+      "title": "全時受僱薪資調查",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查統計方法",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/",
+          "note": "資料對象與兩個期間分列，排除政府、小學以上公私立學校、兼職、自營。"
+        },
+        {
+          "label": "勞動部調查摘要",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/114summary.pdf#page=6",
+          "note": "同年度調查範圍；不代表大專校院、所有公部門或獨立顧問。"
+        },
+        {
+          "label": "勞動部 114 年 PSDN 完整表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=31",
+          "note": "PDF 31，資訊及通訊專業人員 159,804 人／75,442 元／121.3 萬元。ODS 1435003 XML 實體第 73 列，TSV 展開後第 86 列。"
+        },
+        {
+          "label": "勞動部 114 年 PSDN 表 12",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=122",
+          "note": "PDF 122，電腦程式設計、諮詢及相關服務業 49,205／75,138／112.0；資訊服務業 13,638／104,790／150.2。ODS 1435012 第 31 列。"
+        },
+        {
+          "label": "勞動部 114 年 PSDN 表 13",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=124",
+          "note": "PDF 124，銀行業 9,296／72,092／128.3。ODS 1435013 第 29 列。"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "紙面試做與安全核對",
+      "links": [
+        {
+          "label": "臺灣銀行跨行貴金屬代幣化實證",
+          "href": "https://wwwap.bot.com.tw/ESG/news/20251230.html",
+          "note": "2025-12-30 九家機構參與；技術可行性、鏈上作業與臨櫃驗證分開。"
+        },
+        {
+          "label": "中央銀行金融聯盟鏈試驗",
+          "href": "https://www.cbc.gov.tw/dl-227931-fef34d5d62594276a2528868ede538c7.html#page=10",
+          "note": "PDF 10 聯合帳本、金流試驗平台與治理；只供概念或角色圖。"
+        },
+        {
+          "label": "PostgreSQL 19 主鍵與外鍵文件",
+          "href": "https://www.postgresql.org/docs/19/ddl-constraints.html",
+          "note": "第 5.5.4–5 節，主鍵可由數欄組成，外鍵驗證參照關係。"
+        },
+        {
+          "label": "政府領域資料標準訂定流程參考指引",
+          "href": "https://schema.gov.tw/instruction.pdf#page=1",
+          "note": "PDF 1–2 跨機關使用情境、UML 與資料標準內涵；發布者原站公開。"
+        },
+        {
+          "label": "政府資料開放平臺資料品質指引",
+          "href": "https://data.gov.tw/about/doc?chapter=65&doc=12",
+          "note": "表 8 資料字典、型別、缺漏、語意及日期格式；開放免登入。"
+        },
+        {
+          "label": "數位發展部安全使用生成式 AI 教材",
+          "href": "https://training.moda.gov.tw/File/Img/195/news639269070327611849.pdf#page=5",
+          "note": "PDF 5 課程概述，資料及輸出安全檢核。"
+        }
+      ]
+    }
+  ]
+}

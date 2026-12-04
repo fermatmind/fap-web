@@ -1,0 +1,586 @@
+{
+  "pairId": "shampooers-vs-spa-managers",
+  "locale": "en",
+  "title": "Shampooers vs. Spa Managers: Serving a Guest or Coordinating the Day?",
+  "description": "Compare shampoo service and spa management by daily duties, pay, licensing, working conditions, and a practical appointment-book exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At a salon, a guest is ready for a wash just as a shampoo bowl develops a leak. The shampooer notices the problem and communicates the service handoff; the spa manager coordinates the appointment, available staff, and equipment follow-up.\n\nShampooers focus on direct hair-washing and rinsing work, along with preparing supplies and assisting the service team. Spa managers coordinate a wider operation: staff schedules, guest appointments, equipment, inventory, and financial or administrative records. A manager may understand the service menu without personally holding every credential required to perform its services.\n\nTo choose between the paths, consider whether you prefer close, hands-on work with individual guests or responsibility for several moving parts across a shift. Then compare the actual hours, training, and state requirements. Holland interest labels describe occupational interests, not an individual’s competence or eligibility to practice.",
+    "roleA": {
+      "badgeTitle": "Shampooers",
+      "riasecLabel": "Holland RSC",
+      "aliases": "Shampoo assistant, shampoo technician, stylist assistant",
+      "keywords": "Shampoo bowl, conditioner, towels, station reset"
+    },
+    "roleB": {
+      "badgeTitle": "Spa Managers",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Spa supervisor, spa operations manager, spa director",
+      "keywords": "Appointment book, staff roster, service menu, inventory"
+    },
+    "interviewBoundaryTitle": "Ask what the position includes",
+    "interviewBoundaryQuestions": [
+      "Which services will I personally provide, and what credentials does the state require for them?",
+      "Which staffing, scheduling, financial, and equipment decisions belong to this management role?"
+    ],
+    "riasecBoundaryNote": "Occupational interest patterns do not establish a person’s skill, license, job performance, or hiring outcome."
+  },
+  "topology": {
+    "title": "A service and an operation meet at the appointment book",
+    "summary": "The two roles share information about a guest but produce different work.",
+    "ariaLabel": "Three shampoo service steps and three spa operations steps connected by an appointment handoff.",
+    "leftZoneTitle": "Shampooer",
+    "leftSteps": [
+      {
+        "title": "Prepare the station",
+        "detail": "Review the assigned service and prepare the bowl, towels, shampoo, conditioner, and other supplies."
+      },
+      {
+        "title": "Provide the assigned service",
+        "detail": "Wash and rinse within the worker’s qualifications, employer procedures, and state rules."
+      },
+      {
+        "title": "Pass on the status",
+        "detail": "Report an interruption or unresolved guest request to the person coordinating the work."
+      }
+    ],
+    "centerZoneTitle": "Shared appointment",
+    "upperBridge": {
+      "title": "Service information",
+      "line1": "Guest and station",
+      "line2": "Appointment book"
+    },
+    "lowerBridge": {
+      "title": "Open follow-up",
+      "line1": "Unavailable bowl",
+      "line2": "Guest and equipment contacts"
+    },
+    "rightZoneTitle": "Spa manager",
+    "rightSteps": [
+      {
+        "title": "Review capacity",
+        "detail": "Compare the service menu with available staff, space, and appointment times."
+      },
+      {
+        "title": "Coordinate a response",
+        "detail": "Make or route the schedule decision assigned to the manager and designate follow-up."
+      },
+      {
+        "title": "Record the handoff",
+        "detail": "Keep confirmed and pending items distinct for the next person responsible."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences that affect the workday",
+    "summary": "Start with the first five dimensions, then expand handoffs, entry, and credentials.",
+    "roleAColumn": "Shampooer",
+    "roleBColumn": "Spa manager",
+    "expandButtonLabel": "Show 3 more rows: handoffs, entry, and credentials",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "What the role produces",
+        "roleA": "The immediate result is a completed hair wash and rinse for an individual guest. O*NET also describes preparing and replenishing supplies. The work has a clear service boundary, but the exact mix of assistance and other duties depends on the position and the worker’s legal scope.",
+        "roleB": "The manager coordinates the facility’s activities so that services can be delivered. Outputs can include a staff roster, a revised appointment book, inventory orders, and daily financial records. The scope of authority may be a single shift, a department, or a whole establishment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Where the work can happen",
+        "roleA": "A hair-salon assistant or employee in a spa with hair services may work beside stylists and the front desk. The title alone does not establish which services the person performs. Read the service menu and posting together, then identify any tasks that require additional qualifications.",
+        "roleB": "A day spa, hotel spa, or other spa facility may need someone to coordinate its people and services. Compare the size and scope of each role: a spa supervisor may have a different reporting line from a facility manager. Ask who sets staffing levels and who resolves issues outside the manager’s authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "materials",
+        "dimension": "Frontline tools and materials",
+        "roleA": "A shampoo bowl, shampoo, conditioner, towels, and a supply station are tangible parts of the work. A station reset prepares the area for another guest under the establishment’s procedures. Ask which products and equipment the employer provides and how a worker reports a bowl that is not functioning.",
+        "roleB": "The appointment book, staff roster, service menu, stock record, and daily cash record help the manager connect demand to available resources. Some establishments use software; others may use paper for part of the workflow. Ask which system is used and who can make or approve changes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "Work environment and costs",
+        "roleA": "Direct service can mean standing, wet work, repeated hand movements, and continuous contact with guests. A person who enjoys beauty services may still find a particular schedule physically tiring. Ask about breaks, the pace of appointments, station-reset time, and paid training before accepting an offer.",
+        "roleB": "A manager may move between a guest complaint, staff coverage, a supply issue, and an equipment problem during the same shift. That coordination can be rewarding, but interruptions and responsibility for unresolved issues are real costs. Ask who provides backup and how evening or weekend coverage is assigned.",
+        "defaultVisible": true
+      },
+      {
+        "id": "judgment",
+        "dimension": "Judgment and limits",
+        "roleA": "A shampooer can communicate what happened at the station and what the guest needs next. The employer assigns the service and handoff process, while state rules govern regulated work. Do not assume a shampoo assistant title permits chemical services or a medical assessment.",
+        "roleB": "A manager may adjust a schedule, arrange staff coverage, and send an equipment problem for follow-up when those decisions fall within the job. The title does not itself grant a practitioner license or authority to perform a regulated treatment. Identify who can approve changes and who confirms equipment is ready.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "Information passed to the next person",
+        "roleA": "A useful handoff identifies the appointment, the service status, and the specific station issue. It can tell the manager that a bowl is unavailable without claiming why it failed or when it will be repaired. Record only the guest information needed for the assigned task.",
+        "roleB": "A useful management record links the original report to the decision, the person assigned to notify the guest, and any maintenance follow-up. A proposed appointment is different from one confirmed by the guest. At shift change, open items need an owner and a clear status.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and learning",
+        "roleA": "Some employers teach elements of the service workflow, but a national training description does not override state law. California and Texas treat shampooing differently. Before paying for a course, identify the services in the job and verify the credential required where those services will be performed.",
+        "roleB": "Experience at a front desk or service station can provide useful context for managing guest flow. Management also calls for coordinating staff, resolving customer concerns, and handling records. Ask how a prospective employer develops and evaluates those responsibilities rather than assuming that service tenure alone guarantees promotion.",
+        "defaultVisible": false
+      },
+      {
+        "id": "credentials",
+        "dimension": "Individual and business credentials",
+        "roleA": "California’s board names specific licensed practitioners and apprentices who may shampoo consumers; Texas says shampooing and conditioning do not require a license. Other services must be checked separately. The New York sources in this comparison do not establish a shampoo-only exception.",
+        "roleB": "New York distinguishes the license for an appearance enhancement business from the individual licenses needed to provide regulated services. A business license does not itself authorize its holder to perform customer services. A management title is therefore not a substitute for the practitioner license relevant to a treatment.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Follow one appointment from the bowl to the booking record",
+    "summary": "A service report becomes a documented scheduling decision and two separate follow-ups.",
+    "triggerLabel": "Simulated appointment packet: ",
+    "triggerBody": "A public blank daily appointment-book page has quarter-hour rows and the headings TIME, CLIENT, SERVICE, PHONE, and PAID. It contains no real customer records. For this scenario only, the editor supplies two invented clients: Alex is booked for a 30-minute shampoo service at 3:00 p.m. and needs to leave at 3:30; Blair accepts a 30-minute service at 3:30. Bowl B is leaking and unavailable. Bowl A and one appropriately qualified worker are available. The simulated manager may approve the revised schedule, the front desk confirms times with guests, and an equipment contact controls the release of bowl B.",
+    "triggerCaveat": "The appointment durations, availability, equipment condition, names, and authority are supplied by the exercise, not by the blank planner. No real guest is contacted and no service or repair is performed.",
+    "rows": [
+      {
+        "stage": "A: Report the affected appointment",
+        "roleLabel": "Shampooer",
+        "tone": "roleA",
+        "verifiedFacts": "Bowl B is leaking; Alex needs the 3:00–3:30 appointment and Blair accepts the 3:30 start.",
+        "openGaps": "Neither guest confirmation nor release of bowl B has been recorded.",
+        "actionAndApproval": "The shampooer hands these facts to the manager, identifying bowl B as unavailable. The shampooer does not approve a new schedule or say that the leak has been repaired."
+      },
+      {
+        "stage": "B: Approve and assign the response",
+        "roleLabel": "Spa manager",
+        "tone": "roleB",
+        "verifiedFacts": "Bowl A and one qualified worker can cover the two consecutive 30-minute appointments.",
+        "openGaps": "The front desk still needs to confirm the two times, and the equipment contact has not released bowl B.",
+        "actionAndApproval": "The simulated manager approves Alex at bowl A from 3:00 to 3:30 and Blair from 3:30 to 4:00. The front desk is assigned both guest confirmations; the equipment contact receives the bowl follow-up."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the paper handoff?",
+    "recoveryAcceptanceCriteria": "The record shows both non-overlapping appointments, the manager’s simulated approval, the front desk as the confirmation owner, and the equipment contact as the release owner. Both guest confirmations remain pending until recorded; bowl B remains unavailable until the equipment contact confirms its return.",
+    "defenseLayerNote": "The public planner supplies a real layout, while the people, service durations, authority, and equipment status are invented for this scenario."
+  },
+  "payAndCerts": {
+    "title": "Compare earnings and credentials in the right scope",
+    "summary": "The two national wage series do not describe equally specific occupations.",
+    "salaryHeading": "Read the five national percentiles",
+    "salaryBody": "The May 2025 national wage distributions show a substantial difference, but the spa manager figure is a wider-group reference rather than a spa-only salary. For shampooers, the 10th, 25th, median, 75th, and 90th percentile annual wages were $23,110, $28,550, $32,600, $35,550, and $38,240. For Personal Service Managers, All Other, the corresponding figures were $44,910, $54,130, $69,770, $94,440, and $118,710. O*NET includes spa managers within that broader 11-9179 wage group. A percentile is a point in a distribution, not a promise that a new worker starts there or reaches a particular amount after promotion. OEWS covers wage-and-salary employees rather than self-employment income, and its straight-time wage measure excludes overtime premiums and employer benefit costs.\n\nA named employer example makes the structures concrete without setting a national rule. Suede Salon in New Jersey describes its shampoo assistants as hourly plus tips, with benefits and continuing education; the amount from tips is not guaranteed by that wording. An Equinox New York spa-manager posting describes a $66,300 annual base, possible bonus and additional pay for treatments performed; that particular role also requires a New York massage therapy license. Its staffing, service revenue, retail goals and inventory duties illustrate the scope attached to that offer. These are separate employer examples, not comparable offers or proof of typical pay. Compare guaranteed hours, tips, bonus conditions, paid training, benefits and employee costs in the offer actually available to you.\n\nProgression is a separate question from the national table. Ask how the employer grades a service role and a management role, what responsibilities are reviewed, and when pay is reconsidered. A useful learning path should explain who teaches the work, whether training is paid, and whether the employee can gain reviewed experience in core tasks instead of repeating an unrelated low-value task indefinitely. Compare offers in the same location and on the same hours basis. Include tuition, fees, and paid or unpaid learning time when considering a credential route; the table cannot calculate those personal costs.",
+    "certs": [
+      {
+        "name": "California shampooing qualification",
+        "officialScope": "The California Board says a licensed barber, cosmetologist, hairstylist, cosmetologist apprentice, or barber apprentice may shampoo a consumer. The board does not have a separate shampooing license.",
+        "workplaceBoundary": "A job title, supervisor, or business license does not replace the credential required for the service. Additional services have their own scope.",
+        "verificationTips": "Read the current individual-license FAQ and check the qualifications and duties in the specific offer.",
+        "officialLinks": [
+          {
+            "label": "California Board licensing FAQ",
+            "href": "https://www.barbercosmo.ca.gov/forms_pubs/publications/faqs.shtml",
+            "note": "Individual license question 8."
+          }
+        ]
+      },
+      {
+        "name": "Texas shampooing and conditioning",
+        "officialScope": "Texas TDLR states that shampooing and conditioning are not regulated and do not require a license in Texas.",
+        "workplaceBoundary": "The stated exemption applies to those named services. It does not establish permission to perform every service in a salon or spa.",
+        "verificationTips": "List the services in the position and check TDLR’s separate scope guidance for each additional service.",
+        "officialLinks": [
+          {
+            "label": "Texas TDLR service guide",
+            "href": "https://www.tdlr.texas.gov/media/pdf/Medspas-at-a-Glance.pdf#page=4",
+            "note": "September 2025, shampooing and conditioning row."
+          }
+        ]
+      },
+      {
+        "name": "New York business and individual licenses",
+        "officialScope": "New York’s Department of State says an appearance enhancement business license is required to own, control, or operate the covered business. It does not itself authorize the holder to provide customer services.",
+        "workplaceBoundary": "A person providing a regulated service needs the appropriate individual license. The business-license source does not settle a separate shampoo-only exception.",
+        "verificationTips": "Identify the actual business and each service; verify the individual discipline and current requirements with the Department of State.",
+        "officialLinks": [
+          {
+            "label": "New York appearance enhancement business",
+            "href": "https://dos.ny.gov/become-appearance-enhancement-business",
+            "note": "Business license and individual service licensing."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Take these questions to the interview",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Service scope",
+        "question": "Which services will I personally provide, and which individual credentials do they require here?"
+      },
+      {
+        "label": "Compensation",
+        "question": "Which hours, training, benefits, and variable payments are included in the written offer?"
+      },
+      {
+        "label": "Decision rights",
+        "question": "Who approves appointment changes and who confirms that faulty equipment can be used again?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check activities and conditions separately",
+    "summary": "The two lists are prompts for investigation, not a combined score.",
+    "skillsHeading": "Activities you may want to explore",
+    "skillsOptions": [
+      {
+        "id": "service",
+        "label": "A focused guest service",
+        "summary": "A shampoo service has a defined beginning and end, while still requiring attention to the guest, supplies, and a clean handoff. Consider whether you enjoy close personal service and repeated preparation. Ask how instructions are passed between the shampooer and stylist and which tasks are included in the role.",
+        "interviewQuestions": [
+          "How does a new shampooer receive service instructions and hand off to the next team member?"
+        ]
+      },
+      {
+        "id": "coordination",
+        "label": "Coordinating several resources",
+        "summary": "The manager’s day can involve matching the service menu to staff availability, appointments, and working equipment. Consider whether you enjoy comparing constraints and communicating a decision to several people. Ask which changes the position can approve and which require an owner or supervisor.",
+        "interviewQuestions": [
+          "Which scheduling decisions can this manager approve?"
+        ]
+      },
+      {
+        "id": "information",
+        "label": "Making an open issue clear",
+        "summary": "Both roles need useful handoffs, although the information each owns differs. A station report can state what is unavailable; a manager’s note can connect it to a schedule and a follow-up owner. Good paper records distinguish a pending action from one that has been confirmed.",
+        "interviewQuestions": [
+          "How does the team record pending guest and equipment follow-up?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "physical",
+        "label": "Standing, water, and products",
+        "summary": "A guest-service role can include extended standing and repeated hand movements around water and hair products. Ask about the length and spacing of services, the station setup, and breaks. Interest in the service does not answer whether a particular work schedule is physically sustainable for you.",
+        "interviewQuestions": [
+          "How are services, station resets, and breaks arranged?"
+        ]
+      },
+      {
+        "id": "interruptions",
+        "label": "Competing requests",
+        "summary": "A manager may need to respond to a customer, employee, and equipment issue in the same shift. Consider whether you are comfortable changing priorities and documenting unfinished work. Ask who provides coverage and what decisions remain with the business owner.",
+        "interviewQuestions": [
+          "Who supports the manager when two urgent requests compete?"
+        ]
+      },
+      {
+        "id": "learning",
+        "label": "Paid time and progression",
+        "summary": "Look beyond a headline hourly rate or title. Compare paid hours, training, benefits, credential costs, and the review process. A role with an appealing title should still explain which duties you will learn and when a supervisor will assess your progress.",
+        "interviewQuestions": [
+          "What learning time is paid and how is readiness for additional duties reviewed?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What are the actual duties, paid hours, qualifications, and decision limits in this position?"
+    ],
+    "crossTrackNote": "Service experience can inform a management application, but it does not automatically confer management authority or another occupation’s license.",
+    "offlinePrintHint": "Write down one question about compensation and one about who owns an unresolved issue."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Use a real appointment-book layout",
+    "summary": "Choose one paper track. The public planner is blank; all appointments and permissions below are simulated.",
+    "publicLinksHeading": "Public planner: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Daily Appointments planner, US Letter, page 4",
+        "href": "https://folarrastudio.com/previews/appointment-book/appointment-book-daily-appointments.webp",
+        "note": "The blank page shows quarter-hour time rows and the headings TIME, CLIENT, SERVICE, PHONE, and PAID. It contains no clients or work instructions."
+      }
+    ],
+    "factSummaryHeading": "Simulated appointment packet: ",
+    "factSummary": "Bowl B leaks and is unavailable. At 3:00, simulated Alex needs a 30-minute shampoo and must leave at 3:30; simulated Blair accepts 3:30 for a 30-minute service. Bowl A and one qualified worker are available. The simulated manager approved the change; the front desk confirms guests and an equipment contact releases bowl B. Neither confirmation nor release is recorded. The planner supplies no appointments, equipment details or authority. Leave PHONE and PAID blank.",
+    "taskA": {
+      "title": "Track A: Prepare the service handoff",
+      "instruction": "Address the manager: report bowl B, both guest constraints, pending confirmations and the equipment contact. Do not invent details or claim to approve or repair."
+    },
+    "taskB": {
+      "title": "Track B: Prepare the appointment record",
+      "instruction": "Use the actual headings and grid for two non-overlapping rows at 3:00 and 3:30, each 30 minutes on bowl A. Address the front desk and equipment contact; leave PHONE and PAID blank."
+    },
+    "rubricTitle": "Check both common items and your chosen track",
+    "rubricPassRule": "Meet both common checks and both checks for the selected track.",
+    "rubricItems": [
+      "Common: Keep bowl B unavailable and identify the equipment contact as the person who can confirm its return.",
+      "Common: State that both client confirmations are pending; do not invent phone numbers or payment status.",
+      "Track A: Address the manager and report Alex’s 3:30 departure and Blair’s accepted 3:30 start.",
+      "Track A: Distinguish the blank public planner from the supplied simulated facts and do not claim to approve or repair anything.",
+      "Track B: Use TIME, CLIENT, SERVICE, PHONE, and PAID and schedule Alex at 3:00 and Blair at 3:30 without overlap.",
+      "Track B: Record the simulated manager’s approval and assign client confirmation to the front desk and equipment release to the equipment contact."
+    ],
+    "sampleAnswerALabel": "Service handoff: ",
+    "sampleAnswerA": "Manager: bowl B is leaking and remains unavailable. Alex’s 30-minute service must finish by 3:30, and Blair accepts a 3:30 start. The manager has approved the supplied plan, but both client confirmations are still pending. The equipment contact must confirm before bowl B returns to use. The public planner is blank; these names and conditions belong only to the exercise. I have not supplied phone or payment details, repaired the bowl, or approved a change myself.",
+    "sampleAnswerBLabel": "Appointment record: ",
+    "sampleAnswerB": "TIME 3:00; CLIENT Alex; SERVICE shampoo, 30 minutes, bowl A; PHONE blank; PAID blank. TIME 3:30; CLIENT Blair; SERVICE shampoo, 30 minutes, bowl A; PHONE blank; PAID blank. The simulated manager approved this plan. Front desk: both client confirmations remain pending. Equipment contact: bowl B remains unavailable until you confirm its return. The blank planner supplied the headings and grid; the appointments are invented for this exercise."
+  },
+  "tools": {
+    "title": "Continue with the question you have",
+    "summary": "Each tool serves a different stage of career exploration.",
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Shampooers",
+        "href": "/en/career/jobs/shampooers"
+      },
+      {
+        "label": "Spa Managers",
+        "href": "/en/career/jobs/spa-managers"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when you are still choosing a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Consider work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, styles, and conditions.",
+        "purposeHint": "Use when working conditions are central to your decision.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose two occupations for another comparison.",
+        "purposeHint": "Use when another pair better matches your options.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record actions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Organize interview questions and next steps.",
+        "purposeHint": "Use when you are ready to record your research.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "offer",
+      "question": "How should I compare pay and opportunities to progress?",
+      "answer": "Compare guaranteed base pay and paid hours, then separate tips, conditional bonuses, overtime, benefits, training and credential costs. For example, Suede Salon describes hourly plus tips for shampoo assistants; the cited Equinox New York manager role states a base salary, possible bonus and additional treatment pay for a position requiring a massage license. These are two specific postings, not occupation-wide promises. Ask how the employer grades staff, revenue or service responsibilities and whether paid training reaches core work. For illustration, $18 per hour for 2,000 hours is $36,000; $42,000 over the same hours is $21 per hour. These figures are hypothetical and exclude additional payments."
+    },
+    {
+      "id": "california",
+      "question": "Can a person shampoo consumers without a license in California?",
+      "answer": "California’s board says a person shampooing consumers must be an eligible licensed barber, cosmetologist, hairstylist, or specified barber or cosmetologist apprentice. The board does not issue a separate shampooing license. Confirm the current rule and any additional services in the position."
+    },
+    {
+      "id": "texas",
+      "question": "Does the Texas shampooing exemption cover every salon task?",
+      "answer": "No. Texas TDLR specifically says shampooing and conditioning do not require a license. Check separate state rules before treating cutting, chemical services, or another regulated service as included."
+    },
+    {
+      "id": "new-york",
+      "question": "Does a New York spa’s business license allow its manager to provide treatments?",
+      "answer": "The appearance enhancement business license does not itself authorize customer services. A person providing a regulated service needs the appropriate individual license. The cited business guidance does not resolve whether a separate shampoo-only exception exists."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "Microsoft describes Copilot in Excel as a way to help examine workbook data and surface insights. With employer approval, a person could use such a tool to review appropriate non-sensitive scheduling records, then check its output against the source and the actual appointment status. A tool cannot verify a practitioner’s license, confirm a guest’s response, or release a leaking bowl. Protect guest information and follow the employer’s approved process."
+    },
+    {
+      "id": "median",
+      "question": "Which national median wage is higher?",
+      "answer": "The May 2025 shampooer median was $32,600. The $69,770 figure covers Personal Service Managers, All Other, including occupations beyond spa management. It is not a spa-manager-only median and cannot establish a wage gap between these specific jobs."
+    },
+    {
+      "id": "distribution",
+      "question": "What do the wage percentiles show?",
+      "answer": "The shampooer 90th percentile was $38,240, below the broader manager group’s 10th percentile of $44,910. Because the manager group includes other occupations, the comparison does not prove every spa manager earns more than every shampooer or predict an offer."
+    },
+    {
+      "id": "education",
+      "question": "How could training affect five-year cash flow?",
+      "answer": "For illustration, four study years costing $10,000 net each followed by $102,000 in wages yield $62,000 before taxes and living costs. Five paid-work years at $40,000 less $2,000 in fees yield $198,000. The $136,000 difference depends on invented assumptions, not occupational forecasts. Track borrowing, payments and remaining debt separately."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupations and wage distributions",
+      "links": [
+        {
+          "label": "O*NET shampooers",
+          "href": "https://www.onetonline.org/link/summary/39-5093.00",
+          "note": "Occupational tasks and context, updated 2026."
+        },
+        {
+          "label": "O*NET spa managers",
+          "href": "https://www.onetonline.org/link/summary/11-9179.02",
+          "note": "Occupational tasks and broader manager wage-group disclosure, updated 2026."
+        },
+        {
+          "label": "Shampooer national wage distribution",
+          "href": "https://www.onetonline.org/link/localwages/39-5093.00",
+          "note": "May 2025 employee percentiles."
+        },
+        {
+          "label": "Spa manager wage reference",
+          "href": "https://www.onetonline.org/link/localwages/11-9179.02",
+          "note": "May 2025 percentiles for Personal Service Managers, All Other; not spa managers alone."
+        },
+        {
+          "label": "BLS guide to wage distributions",
+          "href": "https://www.bls.gov/oes/earnings.htm",
+          "note": "Percentile interpretation and wage comparisons."
+        }
+      ]
+    },
+    {
+      "id": "state",
+      "title": "State licensing and establishment guidance",
+      "links": [
+        {
+          "label": "California Board FAQ",
+          "href": "https://www.barbercosmo.ca.gov/forms_pubs/publications/faqs.shtml",
+          "note": "Individual license question 8 addresses shampooing."
+        },
+        {
+          "label": "Texas TDLR service guide",
+          "href": "https://www.tdlr.texas.gov/media/pdf/Medspas-at-a-Glance.pdf#page=4",
+          "note": "September 2025, shampooing and conditioning row."
+        },
+        {
+          "label": "New York appearance enhancement business",
+          "href": "https://dos.ny.gov/become-appearance-enhancement-business",
+          "note": "Business licensing and individual service licensing."
+        },
+        {
+          "label": "Texas establishment inspection guide",
+          "href": "https://www.tdlr.texas.gov/barbering-and-cosmetology/inspections-guide/",
+          "note": "Texas-specific establishment and sanitation requirements."
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "Paper and software references",
+      "links": [
+        {
+          "label": "Daily Appointments planner preview",
+          "href": "https://folarrastudio.com/previews/appointment-book/appointment-book-daily-appointments.webp",
+          "note": "Blank US Letter page 4; headings and quarter-hour grid."
+        },
+        {
+          "label": "Microsoft Copilot in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel",
+          "note": "Microsoft’s description of workbook insights; human verification remains necessary."
+        }
+      ]
+    },
+    {
+      "id": "pay-examples",
+      "title": "Employer compensation examples",
+      "links": [
+        {
+          "label": "Suede Salon shampoo assistant careers",
+          "href": "https://suedesalonspa.com/careers",
+          "note": "New Jersey employer example: hourly plus tips; conditions can change."
+        },
+        {
+          "label": "Equinox New York spa manager posting",
+          "href": "https://careers.equinox.com/job/new-york/spa-manager-new-york-city/433/53709931296",
+          "note": "Employer-specific base, bonus and licensed treatment duties; conditions can change."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build a four-week portfolio without real clients",
+    "summary": "Choose a track and create paper artifacts from the named public sources and separate invented inputs. Do not perform services, contact guests, operate equipment, or represent these exercises as professional experience.",
+    "tracks": [
+      {
+        "id": "service",
+        "title": "Hair-service documentation",
+        "badge": "Shampoo service",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the task list at https://www.onetonline.org/link/summary/39-5093.00. Create a one-page role map with two direct service tasks and two supply or support tasks. Completion: label the source and distinguish an occupational task list from the duties an employer actually assigns."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read California’s individual-license question 8 at https://www.barbercosmo.ca.gov/forms_pubs/publications/faqs.shtml and the shampooing row on page 4 of https://www.tdlr.texas.gov/media/pdf/Medspas-at-a-Glance.pdf. Create a two-state credential comparison. Completion: name California’s eligible credentials and Texas’s stated scope without applying either conclusion to another state or another service."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the sections on shampoo bowls and clean items at https://www.tdlr.texas.gov/barbering-and-cosmetology/inspections-guide/. Create a Texas-labeled reference card listing two source-supported station requirements and their source. Completion: separate official requirements from your own reminder and do not perform a service."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use two invented supply notes: the clean-towel shelf is empty, and the conditioner container needs replenishment. Prepare a paper supply handoff for a simulated supervisor. Completion: list each issue and the requested recipient separately, and do not claim either task has already been completed."
+          }
+        ]
+      },
+      {
+        "id": "operations",
+        "title": "Spa operations documentation",
+        "badge": "Spa management",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read https://www.onetonline.org/link/summary/11-9179.02. Build a role map with two people or scheduling tasks and two facility or financial tasks. Completion: cite the O*NET task list and distinguish its occupational examples from a specific employer’s authority."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read https://dos.ny.gov/become-appearance-enhancement-business. Draw a New York licensing map with separate boxes for operating the covered business and providing regulated customer services. Completion: explain the business license’s limitation without inferring the answer for a shampoo-only assignment."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use this invented stock record: opening stock is 12 bottles, six are issued for use, and three more are received. Prepare a one-page inventory calculation. Completion: show 12 minus 6 plus 3 equals nine bottles, identify the figures as invented, and mark any reorder threshold as unknown."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use O*NET's spa-manager customer-service duties and this simulated feedback: one guest says a service began late; the record does not state why. Draft a review note for a simulated owner. Completion: quote the complaint, label the cause unknown, propose a request for records and leave the outcome unconfirmed; do not contact a guest."
+          }
+        ]
+      }
+    ]
+  }
+}

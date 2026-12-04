@@ -1,0 +1,549 @@
+{
+  "pairId": "poets-lyricists-and-creative-writers-vs-proofreaders-and-copy-markers",
+  "locale": "zh-TW",
+  "title": "詩人、詞作者與創意寫作者 vs 校對與出版校稿人員：詩行斷在錯的位置，作者與校對怎樣分工",
+  "description": "比較臺灣詩人、詞作者、創意寫作者與校對和出版校稿人員。看詩行、校樣、作者確認、入行條件與報酬。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "紙本樣張多一個斷行，旁邊又有一個字與原稿不同。詩與詞的作者會判斷原句想留下什麼停頓、語感及用字，交出已確認的寫法。校對與出版校稿人員按作者定稿、體例與校樣逐項找差異，記頁碼、改法和覆核狀態。看到確定的排版走樣，可以根據定稿提改；若文字意圖有疑問，先留疑義給作者或編輯。面試時問出版社要你做純校對、文字編輯還是兼排版，因為從改一個字到改敘事角度，工時與權責很不同。",
+    "roleA": {
+      "badgeTitle": "詩人、詞作者與創意寫作者",
+      "aliases": "詩作作者、作詞人、創意文稿作者",
+      "keywords": "原創文字、斷行、修訂",
+      "riasecLabel": "何倫 AIE"
+    },
+    "roleB": {
+      "badgeTitle": "校對與出版校稿人員",
+      "aliases": "文字校對、校稿、編校",
+      "keywords": "校樣、勘誤、體例與驗收",
+      "riasecLabel": "何倫 CAI"
+    },
+    "interviewBoundaryTitle": "面談先拿工作成品問",
+    "interviewBoundaryQuestions": [
+      "新版文字與排版樣張不一致時，哪一份算基準？",
+      "異體字、斷行和真錯字分別由誰改及誰核？"
+    ],
+    "riasecBoundaryNote": "何倫碼用來探索興趣。適任、能力、資格或薪資須回工作與法規核對。"
+  },
+  "topology": {
+    "title": "看清原句，再走校樣覆核",
+    "summary": "作者確認原意和定稿；校對按版次寫頁行及建議。排版可按核准標記修復，作者的文字更動須回覆核權責人。",
+    "ariaLabel": "兩職業工作順序與交接",
+    "leftZoneTitle": "詩人、詞作者與創意寫作者",
+    "leftSteps": [
+      {
+        "title": "確認創作文字",
+        "detail": "留詩行、空白、字型或語言選擇的需要，將不同作品版與排版用稿分開。"
+      },
+      {
+        "title": "回答文字疑義",
+        "detail": "看斷行與用字是有意選擇、排版差異，或需作者再想。回答時點、用字和理由留在定稿旁。"
+      },
+      {
+        "title": "把定稿交給編務",
+        "detail": "將已確認的稿件版本及仍未確定的用字交給編輯，讓校對能從同一基準回查。"
+      }
+    ],
+    "centerZoneTitle": "交接與核可",
+    "upperBridge": {
+      "title": "創作確認",
+      "line1": "定稿、語意與斷行",
+      "line2": "疑義依作者及合約"
+    },
+    "lowerBridge": {
+      "title": "出版確認",
+      "line1": "校樣標記、排版與表單",
+      "line2": "依責任編輯核定"
+    },
+    "rightZoneTitle": "校對與出版校稿人員",
+    "rightSteps": [
+      {
+        "title": "收校樣並標差異",
+        "detail": "用頁碼、行次、部位與原稿逐項比對，把排版差異和文字疑義分欄。"
+      },
+      {
+        "title": "追覆核和排版",
+        "detail": "依權責把可修復處給排版，風格及文本意義的問題交責任編輯或作者。每筆列版次和期限。"
+      },
+      {
+        "title": "看下一校再結案",
+        "detail": "確認重排後已按核准文字修復，最後比對漏字、挪頁及改版帶來的頁碼變化。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "每天的交付、權限與成本",
+    "summary": "一行文字、版次及頁碼分開看。作者與校稿人都能保護可讀性，工作成果的買單人與核准責任有差異。",
+    "roleAColumn": "詩人、詞作者與創意寫作者",
+    "roleBColumn": "校對與出版校稿人員",
+    "expandButtonLabel": "展開2項對照",
+    "collapseButtonLabel": "收合補充對照",
+    "rows": [
+      {
+        "dimension": "主要交付",
+        "roleA": "詩、歌詞或創意短稿，可能另附願保留的語序、讀法及可用版本。收到疑義清單後以原意和讀者需求修稿。",
+        "roleB": "對照原文與已排檔，交頁行位置、修復建議、待問、校對輪次與驗收時間。要有人能從勘誤找到確切位置。",
+        "id": "row-1",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "一線工具與材料",
+        "roleA": "寫作稿、版本差異、口讀、用字或語言筆記、定稿及出處清單。一份原稿可有創作、排版與授權等用途。",
+        "roleB": "校樣 PDF 或紙本、原稿、清樣或體例表、PDF 標記、修訂記錄與字詞查詢工具。查已知字詞與稿件規定的寫法。",
+        "id": "row-2",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "典型場所和趕件週期",
+        "roleA": "文學刊物、出版、徵文或音樂文字委託；創作與修改可能隔很久，也可能跟著排印或錄音切換。",
+        "roleB": "出版社、期刊、數位編務與其他出版物承辦。回校與開印、上架或期刊出刊會影響時間。問紙本和網頁是否分別校。",
+        "id": "row-3",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "責任與簽核",
+        "roleA": "內容改到形式、語意或作者表述時，依權利及約定查誰核。原稿與排版建議不是一份內容，避免沒留變更就交檔。",
+        "roleB": "發現字、行或樣式差異時先辨適用體例，校稿者留建議與出處；由責任編輯及適用的作者核可，再讓排版依單執行。",
+        "id": "row-4",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "真實工作環境與勸退代價",
+        "roleA": "自行修稿時，要能獨立改句並等編輯回覆。趕出刊若收到最後一輪修改，須評估斷行和用字對整首詩語感的影響。",
+        "roleB": "近距離讀多頁、比對狹窄部位、盯印樣至截稿。最後一輪改字可能重新分頁，須接受返工與專注消耗。",
+        "id": "row-5",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "學歷與轉入分水嶺",
+        "roleA": "寫作可由作品、徵稿或合作累積。中文、語文或文藝訓練可培養寫作方法，正式作品與後續交稿才是可查證明。",
+        "roleB": "雇主會按出版語言、學術領域、文書與校改能力定條件。想從稿件輸入轉校對，準備一份可覆查的樣張。",
+        "id": "row-6",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "給付如何分段",
+        "roleA": "詩文可按篇、按字、版稅或委託階段，領獎或暢銷另依規章及合約。要問出書、影音和後續重製如何計。",
+        "roleB": "月薪、計時、計頁、計字或全案可並見。校改輪數、改稿範圍、排版及格式查核都要列入成本。",
+        "id": "row-7",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同一頁既有排版差異，也有一句文字待確認",
+    "summary": "合成詩刊第三頁以作者第二版排成。樣張多出一處斷行，另一句的用字仍要回問。",
+    "triggerLabel": "情境起點：",
+    "triggerBody": "校樣一版第三頁第八、九行把「雨就停在門前」在「停」後斷開，定稿二版不斷。同頁第十二行「走進舊巷」的「巷」是否改「弄」，待作者核。",
+    "triggerCaveat": "用自寫示例及空白校稿表；沒有真實投稿、個資或排印。",
+    "rows": [
+      {
+        "stage": "核詩行原意",
+        "roleLabel": "作者端",
+        "tone": "roleA",
+        "verifiedFacts": "定稿二版把短句列一行。",
+        "openGaps": "另一處字詞是否需改，仍待作者確認。",
+        "actionAndApproval": "文字承辦查定稿及時點，作者核文字意義。"
+      },
+      {
+        "stage": "標版面和疑問",
+        "roleLabel": "校對端",
+        "tone": "roleB",
+        "verifiedFacts": "校樣一版第三頁多斷行，另有一個用字問題。",
+        "openGaps": "排版能按定稿修復，文字意義須再問。",
+        "actionAndApproval": "校對承辦標成兩筆，責任編輯核校改單。"
+      },
+      {
+        "stage": "驗收下一版",
+        "roleLabel": "出版端",
+        "tone": "neutral",
+        "verifiedFacts": "原案與待查均有記錄。",
+        "openGaps": "改後版還沒驗收，能否交印未知。",
+        "actionAndApproval": "先核案後交排版更新，二校回看改處及頁碼。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "何時可以交下一站",
+    "recoveryAcceptanceCriteria": "把第三頁斷行提修至作者定稿原樣。另一行語意仍待確認，先留疑義及負責人。責任編輯核校改單後讓排版處理，二校核版面。",
+    "defenseLayerNote": "比稿記錄要有基準版、位置與症狀，不把文字建議混成排版指令。作品實際使用依權利及合約。"
+  },
+  "payAndCerts": {
+    "title": "薪資與資格：先查立約方式",
+    "summary": "出版業的寬分類包含寫作者與編務。個人創作與計頁加工無獨立統計，用實際校改輪次和權利談待遇。",
+    "salaryHeading": "能對照的數字與待遇",
+    "salaryBody": "勞動部正式表 3「編輯、作家及有關撰稿人員」是 44,430 元、58.2 萬元；表 12 出版業子欄同列是 44,496 元、57.8 萬元。前值為 114 年 7 月全時受僱平均經常性薪資新臺幣元，後值為 113 年全年均在職平均薪資所得新臺幣萬元，不含加班費等。這類可作編輯、作家及有關撰稿人員的受僱背景；原表沒有本頁詩詞創作或校樣核對的獨立列，兩邊不能各領一個數互相相減。詩作自行接案和出版社計頁校樣更不在同一換算條件。\n\n有固定雇主時，把月薪、樣張量、日班或臨時交件拆開。以作品計價則看定稿、刊載媒體和授權；校稿看頁數、輪次和格式，查違反體例的查證算工時還是無償附帶。遇約定整份成品收費，先問是否含人工重排、作者換稿及多版本對讀。\n\n用同城同資歷保證收入比較，核高峰期實際工時、加班、退稿、過稿、重排和印刷前查核。把可拿到的固定薪、改稿與校稿費分欄，著作對外利用另按權利條件談。若一職兼排版及編輯，需逐項查核責任和收入而非套同一價。",
+    "certs": [
+      {
+        "name": "創作與作品歸屬",
+        "officialScope": "詩文、歌詞的實際表達依法可能受保護；作者、受僱、委託和利用範圍有各自規定。",
+        "workplaceBoundary": "徵文或圖書獎的格式、作品和權利條款依各單位，不是寫作執照。雇主另用樣稿判斷。",
+        "verificationTips": "查當期徵稿原件與契約，確認原稿使用權、出書和署名。"
+      },
+      {
+        "name": "出版校稿與編務門檻",
+        "officialScope": "通用校樣核對沒有全國執照。出版品編輯職能基準列有校對、校樣及編務；台灣就業通另把文字編輯校對列作編碼、校對及有關事務類。",
+        "workplaceBoundary": "書刊、學術出版或多語雇主可另要求語言能力、學歷或特定領域。實際簽核依組織。",
+        "verificationTips": "用一頁原稿和校樣與對方約定改哪些、查規範與幾輪驗收。"
+      }
+    ],
+    "interviewChecklistTitle": "把聘任條件問到可比較",
+    "interviewChecklistQuestions": [
+      {
+        "label": "1",
+        "question": "校幾輪，漏改又重排是否另給時間？"
+      },
+      {
+        "label": "2",
+        "question": "稿件保密、署名、數位版和印製版要不要分開校？"
+      },
+      {
+        "label": "3",
+        "question": "是否可做專書、期刊或詩集的整份交件？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把能力與工作條件分別記下",
+    "summary": "用一張校樣試工作。再核連續看字、尾輪截稿、不能隨意改文和收入時間，分別記。",
+    "skillsHeading": "哪些技能想練",
+    "skillsOptions": [
+      {
+        "track": "roleA",
+        "label": "給出可讀定稿",
+        "summary": "保留行距和用字，至少讓同學不問作者也能分詩行和排版行。",
+        "id": "check-1",
+        "interviewQuestions": [
+          "交稿時會接收哪種檔、誰核詩行？"
+        ]
+      },
+      {
+        "track": "roleA",
+        "label": "說清更動理由",
+        "summary": "標出哪些是作者想保留、哪些只是可用替代句。",
+        "id": "check-2",
+        "interviewQuestions": [
+          "責任編輯怎樣整理意見回來？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "用頁行定位問題",
+        "summary": "寫校樣版、頁、行、原文及建議，讓排版部門不用猜。",
+        "id": "check-3",
+        "interviewQuestions": [
+          "校對要核來源資料還是只比字？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "留校改紀錄",
+        "summary": "分照稿修復、轉作者和已核修訂，二校才結案。",
+        "id": "check-4",
+        "interviewQuestions": [
+          "誰有權結案，要留哪些紀錄？"
+        ]
+      }
+    ],
+    "conditionsHeading": "哪些條件願意接受",
+    "conditionsOptions": [
+      {
+        "track": "common",
+        "label": "接受連續坐著核字",
+        "summary": "有限時間內需重看差異，問工作量及休息安排。",
+        "id": "check-5",
+        "interviewQuestions": [
+          "單週約有幾頁、幾輪和幾個專案？"
+        ]
+      },
+      {
+        "track": "roleA",
+        "label": "接受作品被提出疑問",
+        "summary": "文字有原意和可讀性要考慮，可能要多回郵件。",
+        "id": "check-6",
+        "interviewQuestions": [
+          "需要當天回嗎，延遲會怎樣安排？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "末輪返工",
+        "summary": "改一頁可能重新分頁、跨頁與頁碼要一起回查。",
+        "id": "check-7",
+        "interviewQuestions": [
+          "排版改後由誰負責回校？"
+        ]
+      },
+      {
+        "track": "common",
+        "label": "接受短期案件收入",
+        "summary": "問計頁、按稿、輪數、加急和稿費何時入帳。",
+        "id": "check-8",
+        "interviewQuestions": [
+          "未印製、換稿或延遲有對策嗎？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "新版文字與排版樣張不一致時，哪一份算基準？",
+      "異體字、斷行和真錯字分別由誰改及誰核？"
+    ],
+    "crossTrackNote": "想兼編輯和創作，可挑兩份作品展示截然不同的取捨與交件要求。出版工作或個人約定都要查權利。",
+    "offlinePrintHint": "抄下最想查的工作成品及條件，留著面談核對。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：校樣多斷一行，另一字還要問",
+    "summary": "在紙上交作者回覆或校對筆記。請用題面的自寫短句和離線欄位，不需任何排版或印表機。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公開文件：",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "臺灣大學社會工作學系｜學刊徵才",
+        "href": "https://ntusw.ntu.edu.tw/zh_tw/news/news2/-%E5%AD%B8%E5%88%8A%E5%BE%B5%E6%89%8D-%E8%87%BA%E5%A4%A7%E7%A4%BE%E6%9C%83%E5%B7%A5%E4%BD%9C%E5%AD%B8%E5%88%8A%C2%A0-115%E5%B9%B4%E5%BE%B5%E4%BA%BA%E5%95%9F%E4%BA%8B-14448523",
+        "note": "出刊前多輪校稿、對接作者及紀錄。單一雇主樣本。"
+      },
+      {
+        "label": "國立臺灣文學館｜臺灣文學獎作業要點",
+        "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg031062/ch05/type2/gov46/num7/Eg.htm",
+        "note": "第 2–4 點創作類、圖書類及參選作品條件。"
+      },
+      {
+        "label": "全國法規資料庫｜著作權法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017",
+        "note": "第 3、5–7、10–12、16、22、26-1、28、37 條，表達、歸屬、姓名表示及授權。"
+      }
+    ],
+    "factSummaryHeading": "題面與離線可用資料：",
+    "factSummary": "公開資料摘要：臺大學刊徵才例列出刊前排版潤稿及多輪校對；臺灣文學獎作業要點列新詩和散文等作品。離線可以寫版、頁、差異、動作、權責人與回覆時間。\n\n九月七日十時，校樣一版第三頁第八行「雨就停」、第九行「在門前」，定稿二版為同一行。第三頁第十二行「走進舊巷」，「巷」是否改「弄」待作者核。作者核文字，文字承辦查原稿；責任編輯核校改，校對承辦留原頁行。",
+    "taskA": {
+      "title": "A 軌｜回一張作者確認",
+      "instruction": "寫時點與版次、位置、斷行及待核字。列誰查誰核、何時再看與作者回覆的範圍。"
+    },
+    "taskB": {
+      "title": "B 軌｜交一張校改單",
+      "instruction": "寫時間、兩版。按校樣一版標兩筆原頁行，各留提修或待問、執行人、核可人及下次查核。寫明二校條件。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，共用兩項加上所選軌兩項都完成才算通過。",
+    "rubricItems": [
+      "共用：九月七日十時，定稿二版、校樣一版第三頁。",
+      "共用：「停」後誤斷，「巷」是否改「弄」待核。",
+      "A軌：文字承辦查原稿，作者核文字。",
+      "A軌：記下次查核，沿用原本詩行及保留字詞疑問。",
+      "B軌：標第三頁第八、九行及第十二行，責任編輯核校改。",
+      "B軌：留下一次查核，修後須按核可校改單做二校。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "九月七日十時，定稿二版對校樣一版第三頁。第八、九行應恢復成「雨就停在門前」一行；第十二行「巷」是否改「弄」留待作者。文字承辦十一時查原稿，由作者核文字。先回原定斷行和待核字詞，留修訂提問。核可前照作者定稿保留文字，不批准整份樣張。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "九月七日十時比較定稿二版與校樣一版。校改單第一筆，第三頁第八、九行「停」後誤斷，提恢復一行。第二筆，同頁第十二行「巷」是否改「弄」，留待作者核。校對承辦列原頁行，責任編輯核校改。十三時追核，排版按核准改完再做二校，對同頁和頁碼。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 天作品",
+    "title": "四週做一份詩稿或出版校對證據",
+    "summary": "全部可從自寫材料、公開職能基準與文學徵件格式開始，成品要能讓另一人確認版本和權責。",
+    "tracks": [
+      {
+        "id": "portfolio-1",
+        "title": "詩人、詞作者與創意寫作者",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀臺灣文學獎作業要點做作品形式卡，交一首自寫短詩和相同內容不同分行的草稿，請另一人說哪裡改變停頓。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "擬一份作者給編輯的定稿傳遞說明，附原稿、成稿、確認原則與必留用字，讓另一人定位改處。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "依著作權法與徵稿規則做兩張授權需求卡，分紙本及網站，請同學找兩者缺少的文字。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交一份作品及作者改稿回覆，明列何時交第幾版與可改權限，讓編輯判斷能不能排出校樣。"
+          }
+        ]
+      },
+      {
+        "id": "portfolio-2",
+        "title": "校對與出版校稿人員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀臺大學刊的公開編務與校對職掌，整理稿件、排版、校樣和交印，註明雇主樣本及基準原證。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用自寫材料做一份兩頁校樣，標固定格式錯誤和作者待問的寫法各兩筆；交親友用頁行檢查。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "寫一頁最短體例表，選定標點、異體字及行首規範；做一張較晚校樣讓人查一處未修及一處返工。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交兩份校樣差異與驗收狀態表，將責任編輯核可、排版調整和第二輪核對留分明。"
+          }
+        ]
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "校對能改作者的詩意和用字嗎？",
+      "answer": "按定稿修復排版差異可以提修改。語意、語言變體或作者決定的形式要列疑義，依工作約定找有權的人核。原稿未核清就直接改，後續會無法辨別是排版還是改寫。",
+      "id": "faq-1"
+    },
+    {
+      "question": "寫作與校稿報酬怎麼比較？",
+      "answer": "拆月薪、計字、計頁、授權、加急及重校。問會認獨立定稿、末輪校樣或新書體例為職級責任嗎；只有輸入、無法參與校改回查的職缺需核成長價值。算同城相近資歷保證額、頁量、輪數與時數，固浮依聘約。",
+      "id": "faq-2"
+    },
+    {
+      "question": "校對一定要有中文系學位或證書嗎？",
+      "answer": "看職缺。技術、法學或多語期刊會核相關背景和文字能力，文學出版社可能重視版面、語感及實際校樣。作品試做和雇主門檻分開查。",
+      "id": "faq-3"
+    },
+    {
+      "question": "校樣已經修掉錯字就可以交印嗎？",
+      "answer": "查本輪的明細有無全部閉合，作者待確認的字是否有回覆，最新排版會不會影響別頁。校對完成及正式印製是兩個可核對的狀態。",
+      "id": "faq-4"
+    },
+    {
+      "question": "作者可以先從校對開始嗎？",
+      "answer": "校對能練文字目光、檔案與截稿節奏。想投創作，還要交一篇作品及說明自己的形式、修訂與署名條件。若兩種工作都有，問聘約怎樣切割。",
+      "id": "faq-5"
+    },
+    {
+      "question": "2026 年 PDF、拼寫檢查和 AI 適合做什麼？",
+      "answer": "可找重複字、列類似標點、比對版本和整理疑問。仍由人查詩行、異體字、語意和作者允許範圍，並指定核准。合約未同意的未刊稿不要交給外部工具。",
+      "id": "faq-6"
+    }
+  ],
+  "tools": {
+    "title": "挑一個接得上的工具",
+    "summary": "需要面談準備的話，先用工作表記一個樣張、一個改稿和一個輪次問題。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "興趣｜60 題",
+        "meta": "興趣｜60 題",
+        "tone": "neutral",
+        "title": "何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "purposeHint": "對工作活動還沒方向",
+        "description": "先看願意投入或想再試的活動。",
+        "ctaLabel": "查看工作興趣"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式｜94 題",
+        "meta": "工作方式｜94 題",
+        "tone": "accent",
+        "title": "職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "purposeHint": "想核班表或工作方式",
+        "description": "拿工作方式與已知的職缺條件對照。",
+        "ctaLabel": "對照工作方式"
+      },
+      {
+        "id": "compare",
+        "badge": "任選兩職業",
+        "meta": "任選兩職業",
+        "tone": "roleA",
+        "title": "職業對照工具",
+        "href": "/zh-TW/career/compare",
+        "purposeHint": "選擇出現第三個職業",
+        "description": "換一組做並排，再核兩份工作成果。",
+        "ctaLabel": "另選兩職業"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談與作品筆記",
+        "meta": "面談與作品筆記",
+        "tone": "roleB",
+        "title": "職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet",
+        "purposeHint": "要準備面談、見習或作品",
+        "description": "著手記下技能、工時條件及想問的事。",
+        "ctaLabel": "填職業探索工作表"
+      }
+    ],
+    "profileLinksLabel": "臺灣繁中職業檔案",
+    "profileLinks": [
+      {
+        "label": "詩人、詞作者與創意寫作者職業檔案",
+        "href": "/zh-TW/career/jobs/poets-lyricists-and-creative-writers"
+      },
+      {
+        "label": "校對與出版校稿人員職業檔案",
+        "href": "/zh-TW/career/jobs/proofreaders-and-copy-markers"
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "statistics",
+      "title": "本頁採用的受僱原始統計",
+      "links": [
+        {
+          "label": "勞動部｜114 年職類別薪資調查報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "調查附錄與正式詳細表目錄。"
+        },
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "工業及服務業全時受僱，查正式詳細職類與單位。"
+        },
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式表 12",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435012.ods",
+          "note": "出版業、影片及電視節目業與聲音錄製及音樂發行業的合併子欄、廣播電視子欄。"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "臺灣法規與實務原件",
+      "links": [
+        {
+          "label": "全國法規資料庫｜著作權法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017",
+          "note": "第 3、5–7、10–12、16、22、26-1、28、37 條，表達、歸屬、姓名表示及授權。"
+        },
+        {
+          "label": "國立臺灣文學館｜臺灣文學獎作業要點",
+          "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg031062/ch05/type2/gov46/num7/Eg.htm",
+          "note": "第 2–4 點創作類、圖書類及參選作品條件。"
+        },
+        {
+          "label": "勞動力發展署｜出版品編輯人員職能基準",
+          "href": "https://icap.wda.gov.tw/File/datum/110074001v2.pdf#page=1",
+          "note": "第 1 頁職務內容，含校對、校樣及後續交件。"
+        },
+        {
+          "label": "臺灣大學社會工作學系｜學刊徵才",
+          "href": "https://ntusw.ntu.edu.tw/zh_tw/news/news2/-%E5%AD%B8%E5%88%8A%E5%BE%B5%E6%89%8D-%E8%87%BA%E5%A4%A7%E7%A4%BE%E6%9C%83%E5%B7%A5%E4%BD%9C%E5%AD%B8%E5%88%8A%C2%A0-115%E5%B9%B4%E5%BE%B5%E4%BA%BA%E5%95%9F%E4%BA%8B-14448523",
+          "note": "出刊前多輪校稿、對接作者及紀錄。單一雇主樣本。"
+        },
+        {
+          "label": "台灣就業通｜文字編輯校對人員",
+          "href": "https://jobooks.taiwanjobs.gov.tw/News2_Content.aspx?n=15&s=1716",
+          "note": "職業代碼 4993，角色分類，不是獨立薪資統計。"
+        }
+      ]
+    }
+  ]
+}

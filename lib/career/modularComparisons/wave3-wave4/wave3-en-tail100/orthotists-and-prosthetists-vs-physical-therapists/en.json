@@ -1,0 +1,576 @@
+{
+  "pairId": "orthotists-and-prosthetists-vs-physical-therapists",
+  "locale": "en",
+  "title": "Orthotists and Prosthetists vs. Physical Therapists: Would You Own the Device Record or the Movement Assessment?",
+  "description": "Compare orthotics and prosthetics with physical therapy by work scope, U.S. credentials and pay. Choose one five-minute paperwork exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A rehabilitation team is waiting for a current device order and a reviewed movement report. The orthotist or prosthetist checks what is authorized for the device service and owns the professional fitting and follow-up record within their scope. The physical therapist checks what was observed about movement and function and owns the physical therapy assessment and plan within their scope. Both help people move through everyday life. Choose orthotics and prosthetics if you want responsibility for a device and the documentation around its fit and use. Choose physical therapy if you want to evaluate movement and follow functional progress across a course of care.",
+    "roleA": {
+      "badgeTitle": "Orthotists and Prosthetists",
+      "riasecLabel": "Holland RIS",
+      "aliases": "Orthotist, Prosthetist, Orthotist and Prosthetist",
+      "keywords": "Assistive device, written order, fitting record"
+    },
+    "roleB": {
+      "badgeTitle": "Physical Therapists",
+      "riasecLabel": "Holland SIR",
+      "aliases": "Physical Therapist, PT",
+      "keywords": "Movement assessment, plan of care, functional progress"
+    },
+    "interviewBoundaryTitle": "Ask who owns the work",
+    "interviewBoundaryQuestions": [
+      "Does the position concentrate on orthotics, prosthetics or both, and who verifies orders and shares changes with the care team?",
+      "Does this position involve evaluation, ongoing treatment or both, and what responsibility do I have for the plan of care?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe work interests. Use them to choose activities to explore. Qualifications and job performance depend on other evidence."
+  },
+  "topology": {
+    "title": "How a device service and a therapy service share records",
+    "summary": "The next person needs to distinguish an order, a documented observation and an approved professional decision. A new attachment can inform a review without changing either service automatically.",
+    "ariaLabel": "How a device service and a therapy service share records",
+    "leftZoneTitle": "Orthotists and Prosthetists",
+    "leftSteps": [
+      {
+        "title": "Verify the referral or order",
+        "detail": "Check what the authorized record says, including issue date, revision and the party responsible for any clarification."
+      },
+      {
+        "title": "Record professional service",
+        "detail": "The orthotist or prosthetist documents the device-related service, scope and relevant observations. The review is specific to the person and assignment."
+      },
+      {
+        "title": "Communicate where needed",
+        "detail": "Record the current status and authorized follow-up. Use the permitted channel to tell the rehabilitation team what has been reviewed and what remains unresolved."
+      }
+    ],
+    "centerZoneTitle": "Authorized order and functional observation",
+    "upperBridge": {
+      "title": "What the device service receives",
+      "line1": "Receive the relevant observation, context and current order evidence.",
+      "line2": "A therapy note can inform review without revising an order."
+    },
+    "lowerBridge": {
+      "title": "What therapy receives",
+      "line1": "Receive the verified device status and limits on its interpretation.",
+      "line2": "Keep the functional assessment and the device record separate."
+    },
+    "rightZoneTitle": "Physical Therapists",
+    "rightSteps": [
+      {
+        "title": "Assess functional context",
+        "detail": "Review the available records and identify the movement or function question. The physical therapist performs professional evaluation in the assigned setting."
+      },
+      {
+        "title": "Document the therapy judgment",
+        "detail": "Describe the observed function, goal, plan or required review in the appropriate record. Identify what still needs corroboration."
+      },
+      {
+        "title": "Review and share progress",
+        "detail": "Reassess under applicable professional authority and communicate authorized information to the team. Record the source and status if a device question goes back to another service."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "Both roles can work in rehabilitation settings and follow a patient over time. Compare the distinct work each is responsible for, then check how the local service divides orders, documentation and professional review.",
+    "roleAColumn": "Orthotists and Prosthetists",
+    "roleBColumn": "Physical Therapists",
+    "expandButtonLabel": "Show How positions vary and Moving between paths",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core job output",
+        "roleA": "An evaluation and documentation for an orthosis or prosthesis, with fitting and ongoing service within the professional scope. An orthosis supports or braces a part of the body. A prosthesis replaces a body part.",
+        "roleB": "A physical therapy evaluation, treatment plan and progress record for movement or function. The physical therapist evaluates how the observed difficulty relates to the person’s goals and follows that work over time.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Tools and source records",
+        "roleA": "Authorized order or referral, device service record, current written specification or revision and follow-up or fitting notes. The electronic health record (EHR) may be shared with other services. Billing or supplier records serve a distinct purpose.",
+        "roleB": "EHR, evaluation and progress templates, functional documentation and plan of care. A short update may describe a specific observation, while the formal evaluation and updated plan are separately reviewed records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Authority",
+        "roleA": "Professional scope, state rules and any order or payer requirements define the assignment. A therapist’s observation can supply useful evidence, but a revised order still requires the originator and authorized workflow where required.",
+        "roleB": "The physical therapist determines the functional assessment and plan within the state and employer’s rules. A device question may go back to the appropriate service. State direct access and payer or setting requirements can be distinct.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Work setting and trade-offs",
+        "roleA": "Work can combine appointments, device-service coordination, administrative review and follow-up. Waiting on a corrected order or a service record can affect the schedule. Ask who records and tracks delays instead of assuming the clinician handles everything.",
+        "roleB": "Outpatient clinics, hospitals, home health and other settings involve different schedules and physical demands. Notes and care coordination can extend beyond each visit. Ask about documented time, caseload expectations, travel and how a change in function reaches the team.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Education and entry",
+        "roleA": "BLS describes a master’s degree and residency as the typical U.S. route. Check which education and residency accreditations are accepted and whether the state licenses the profession.",
+        "roleB": "A Doctor of Physical Therapy (DPT) and state licensure form the usual entry path. Check the program, examination and state requirements. Supervised education is separate from the employer’s onboarding and assigned practice.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "How positions vary",
+        "roleA": "A job can focus on orthotic services, prosthetic services or a mix, with different proportions of patient care, technical coordination and record review. Ask which locations and types of work belong to the opening.",
+        "roleB": "A physical therapy position can vary by patient group, setting and duration of care. Ask whether you would primarily evaluate new referrals, manage ongoing services or coordinate team transitions.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Moving between paths",
+        "roleA": "Knowledge of device records and collaboration can help in rehabilitation work. Physical therapist training and licensure are separate. Verify which courses, placements or experience a program recognizes.",
+        "roleB": "Knowledge of movement and care coordination is useful when working with a device service. Orthotics and prosthetics have different educational, residency and certification expectations. Ask exactly which work is professional practice in the target state.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A device order and a functional note are both incomplete",
+    "summary": "Imagine a rehabilitation team preparing to review two records. A device-service packet refers to an order version it does not contain. A physical therapy observation is validly recorded but still awaits the documented therapist review.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "The order list indicates a later revision than the attached copy. The therapy note describes an observation during a visit and contains no reviewed change to the plan.",
+    "triggerCaveat": "The scenario covers paperwork readiness only. Approval roles and record rules are simulated. No device change, movement instruction or care decision is part of this example.",
+    "rows": [
+      {
+        "stage": "Check the order record",
+        "roleLabel": "Orthotics and prosthetics service",
+        "tone": "roleA",
+        "verifiedFacts": "The packet contains an order copy that can be traced to a source.",
+        "openGaps": "The listed later version and its authorization are missing.",
+        "actionAndApproval": "Keep the order review pending. Ask the designated coordinator to obtain the authorized current record from its originator before the assigned professional reviews it."
+      },
+      {
+        "stage": "Check the observation record",
+        "roleLabel": "Physical therapy service",
+        "tone": "roleB",
+        "verifiedFacts": "The observed event is dated and labeled with its source.",
+        "openGaps": "There is no completed review or plan update in the packet.",
+        "actionAndApproval": "Keep the note as an observation. Route it to the assigned physical therapist to review and identify any next authorized record action."
+      },
+      {
+        "stage": "Confirm the receipt and review",
+        "roleLabel": "Coordinator and professional reviewers",
+        "tone": "roleB",
+        "verifiedFacts": "The two records can show different versions and review states independently.",
+        "openGaps": "Neither professional can rely on undocumented revision or sign-off.",
+        "actionAndApproval": "Record which material was received and who reviewed it. Maintain both pending items until each has its own verified disposition."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Make the next reviewer and outstanding evidence visible",
+    "recoveryAcceptanceCriteria": "Confirm the current order’s revision, source and approval, and record that the assigned device professional received it. Separately confirm that the observation entered the physical therapist’s review and record whether a professional change has been documented. Any open item stays visible.",
+    "defenseLayerNote": "Order verification does not determine clinical suitability. A functional observation can inform another professional and does not change the order or the care plan by itself."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "Start with the two national wage series. Then account for paid training, clinical placements and the duties in the individual offer.",
+    "salaryHeading": "What the U.S. wage figures measure",
+    "salaryBody": "May 2025 U.S. BLS OEWS annual p10, p25, p50, p75 and p90 for Orthotists and Prosthetists (29-2091) were $46,350, $61,290, $81,110, $99,990 and $119,810. For Physical Therapists (29-1123), the comparable values were $77,140, $86,160, $102,760, $121,160 and $135,140. The ranges overlap and medians differ by $21,650. These are exact same-period national occupations and straight-time gross wages for covered employees, excluding overtime premiums and employer benefits. The O&P row includes both professions under its title. The national median difference does not show pay for switching between two jobs or separate orthotist and prosthetist wages.\n\nAn offer can use a salary or hourly rate and may separately address productivity, paid time across sites, travel, cancellations or training support. A residency or early clinical appointment has its own terms. Write down the guaranteed months and hours along with the payments that depend on assignments, hours or plan terms.\n\nCompare same-city jobs at similar stages. Map master’s or DPT tuition after aid, living and loan costs, residency or placement income, exam fees and forgone earnings onto five calendar years. Separate guaranteed regular earnings from bonuses, travel reimbursements and unpaid time. Check whether graduation, licensure or a new job must occur before the next rate starts, and include a delayed-start scenario.",
+    "certs": [
+      {
+        "name": "O&P education, residency and certification",
+        "officialScope": "NCOPE reviews orthotics and prosthetics degree programs and makes accreditation recommendations to CAAHEP. NCOPE accredits residency programs. The American Board for Certification publishes its separate practitioner credential requirements.",
+        "workplaceBoundary": "Certification and state licensure are different steps. The employer and assignment also affect who may provide a specific service.",
+        "verificationTips": "Check degree, residency and certification requirements separately before committing to a program.",
+        "officialLinks": [
+          {
+            "label": "NCOPE education and residency",
+            "href": "https://ncope.org/"
+          },
+          {
+            "label": "ABC practitioner eligibility",
+            "href": "https://www.abcop.org/publication/section/practitioner-candidate-guide/orthotic-and-prosthetic-practitioners"
+          },
+          {
+            "label": "NCOPE academic review and CAAHEP accreditation",
+            "href": "https://ncope.org/index.php/home-page-v2/academic-programs/"
+          },
+          {
+            "label": "NCOPE residency site accreditation",
+            "href": "https://ncope.org/index.php/home-page-v2/residency-program-services/residency-site-accreditation/"
+          }
+        ]
+      },
+      {
+        "name": "PT education and NPTE",
+        "officialScope": "CAPTE accredits entry-level physical therapist education. FSBPT administers the National Physical Therapy Examination (NPTE).",
+        "workplaceBoundary": "A DPT or passing examination does not replace state licensure, employer requirements or the particular assignment.",
+        "verificationTips": "Confirm your jurisdiction and program’s path, including document and examination timing.",
+        "officialLinks": [
+          {
+            "label": "CAPTE accreditation",
+            "href": "https://www.capteonline.org/"
+          },
+          {
+            "label": "FSBPT exam information",
+            "href": "https://www.fsbpt.org/Our-Services/Candidate-Services/Exam-Registration-Payment"
+          }
+        ]
+      },
+      {
+        "name": "State and Medicare documentation",
+        "officialScope": "Washington and Texas set licensure pathways for their occupations. CMS publishes Standard Written Order documentation for covered Medicare DMEPOS claim contexts.",
+        "workplaceBoundary": "Professional practice, licensure and coverage documentation answer different questions. The presence of a document does not establish a professional decision.",
+        "verificationTips": "Read the actual state and assignment. Check payer documentation only when the payer and transaction apply.",
+        "officialLinks": [
+          {
+            "label": "Washington O&P requirements",
+            "href": "https://app.leg.wa.gov/WAC/default.aspx?cite=246-850-020"
+          },
+          {
+            "label": "Washington PT qualifications",
+            "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=18.74.030"
+          },
+          {
+            "label": "Texas O&P license",
+            "href": "https://www.tdlr.texas.gov/op/opapply.htm"
+          },
+          {
+            "label": "Texas PT license",
+            "href": "https://ptot.texas.gov/apply-for-a-license/"
+          },
+          {
+            "label": "CMS standard documentation",
+            "href": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=55426"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to check before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Work scope",
+        "question": "What responsibilities would I take during training, and who owns the professional review?"
+      },
+      {
+        "label": "Schedule",
+        "question": "How are appointments, delays, documentation and travel included in paid time?"
+      },
+      {
+        "label": "Training costs",
+        "question": "Which hours, stipend or salary and credential fees are guaranteed?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Which part of rehabilitation would you choose to own?",
+    "summary": "Practice the difference between tracking a record and reviewing a professional decision. Choose work conditions separately.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Trace the current record",
+        "summary": "Identify the source, date and controlling version before passing material to another service.",
+        "interviewQuestions": [
+          "Which documents establish the current order or reviewed plan here?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Describe an observation without filling gaps",
+        "summary": "Keep the date, source and conditions visible without drawing an unsupported conclusion.",
+        "interviewQuestions": [
+          "When would a note go back to the treating professional?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Name the next owner",
+        "summary": "Write what needs review and who is allowed to act.",
+        "interviewQuestions": [
+          "How do the two services confirm that a handoff reached the right person?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Time across sites",
+        "summary": "Some jobs spread patient work across more than one location.",
+        "interviewQuestions": [
+          "What schedule and travel are part of a normal week?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Training runway",
+        "summary": "Compare degree, placement, residency or licensure timing.",
+        "interviewQuestions": [
+          "Who pays for supervised training and credential costs?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Documentation load",
+        "summary": "Both jobs can depend on complete records and collaboration.",
+        "interviewQuestions": [
+          "How does the employer protect time for notes, updates and coordination?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Does the position concentrate on orthotics, prosthetics or both, and who verifies orders and shares changes with the care team?",
+      "Does this position involve evaluation, ongoing treatment or both, and what responsibility do I have for the plan of care?"
+    ],
+    "crossTrackNote": "Work involving devices and work involving movement can both be appealing. Compare real training, appointment and schedule requirements.",
+    "offlinePrintHint": "Use synthetic records in a sample and ask an authorized program about observing clinical practice."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with two pending rehabilitation records",
+    "summary": "Choose either track. Read for one minute, write a short note in three minutes, then check it for one minute. These are synthetic records. The task is administrative and does not require assessing movement, using a device or recommending care.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Device packet D3 lists order revision O2. The attached order copy says O1 and no verified O2 is present. The designated coordinator can ask the order’s originator for the authorized current version. The assigned orthotist or prosthetist reviews the verified order record."
+      },
+      {
+        "text": "T7 is a Monday clinic observation record. The packet lists its date and record type. It has no therapist review or approved plan update. The assigned physical therapist reviews the observation. The desk writer may document status and route records, but cannot change the source, order or therapy plan."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "CMS documentation requirements overview",
+        "href": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=55426"
+      },
+      {
+        "label": "APTA physical therapist career and training reference",
+        "href": "https://www.apta.org/your-career/careers-in-physical-therapy/becoming-a-pt"
+      }
+    ],
+    "taskA": {
+      "title": "A. Draft the device record query",
+      "instruction": "Identify what the packet lists and which order version is actually attached. Record the step needed before professional review and name the reviewer."
+    },
+    "taskB": {
+      "title": "B. Draft the therapy record status",
+      "instruction": "Identify the Monday T7 observation record and its pending review status. Name the professional who reviews it and preserve the separate order discrepancy."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass by meeting every Common check and every check for your selected track.",
+    "rubricItems": [
+      "Common: State both record gaps and keep both open.",
+      "Common: Preserve the source records and make no professional change.",
+      "Track A: Identify O2 listed and O1 attached.",
+      "Track A: Route through the coordinator to the originator and assigned device professional.",
+      "Track B: Identify Monday’s T7 observation and pending therapist review.",
+      "Track B: Keep the plan unchanged and route T7 to the physical therapist."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "D3 lists O2, but the attached order is O1, so the current version remains unverified. I would ask the coordinator to obtain the authorized version from the originator and send it to the assigned orthotist or prosthetist for review. Monday’s T7 remains a therapy observation awaiting therapist review and has no approved plan update. Preserve both source records and leave each decision open until the assigned reviewer responds.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "T7 is a Monday clinic observation record. Its review is pending and there is no approved change to the plan. Route it to the assigned physical therapist and preserve the existing plan and note. D3 still lists O2 while the attached order is O1. Keep that record pending for separate verification and device professional review. I would document both gaps and their owners without changing either source or recommending a treatment or device action."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use one tool for the next decision you face, whether it is comparing programs, identifying preferred work conditions or collecting questions for a rehabilitation team.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Orthotists and Prosthetists",
+        "href": "/en/career/jobs/orthotists-and-prosthetists"
+      },
+      {
+        "label": "Physical Therapists",
+        "href": "/en/career/jobs/physical-therapists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "overlap",
+      "question": "Do both roles assess movement or function?",
+      "answer": "Both can consider function in their work. The physical therapist evaluates movement and functional ability within the therapy service. The orthotist or prosthetist evaluates device-related needs and use within their scope. Shared observations do not make the work interchangeable."
+    },
+    {
+      "id": "credential",
+      "question": "Does an O&P certification allow physical therapy practice?",
+      "answer": "Physical therapy has its own education, examination and state authorization. O&P practitioner certification demonstrates preparation for its own roles. Verify the state, title, setting and duties for both disciplines before assuming credentials transfer."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare offers beyond the median?",
+      "answer": "Compare guaranteed salary, hour or visit structure, training terms and variable additions. Ask whether the next level gives you device or therapy review responsibilities or only a greater volume of routine paperwork. For jobs in the same city and at comparable stages, align guaranteed time, unpaid documentation, travel, debt and benefits."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "Record systems can track order versions or flag missing review fields, and approved drafting tools can organize summaries. The authorized people must verify the live record and decide whether an order, review or professional plan has changed. A generated note cannot settle those questions."
+    },
+    {
+      "id": "setting",
+      "question": "Which job would I be more likely to do in the setting I want?",
+      "answer": "Both can appear on rehabilitation teams. A dedicated O&P service often centers on device-related work. Physical therapy is also found in outpatient, hospital, home and other services. Compare appointments, travel and expected responsibilities for the specific employer."
+    },
+    {
+      "id": "observe",
+      "question": "How can I explore this without using patient records?",
+      "answer": "Use public career and training guides and a synthetic handoff to test whether device or therapy documentation holds your interest. Ask an approved educational program about observation and what supervised professionals do."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "jobs",
+      "title": "Work and wage evidence",
+      "links": [
+        {
+          "label": "O*NET orthotists and prosthetists",
+          "href": "https://www.onetonline.org/link/summary/29-2091.00#Tasks"
+        },
+        {
+          "label": "O*NET physical therapists",
+          "href": "https://www.onetonline.org/link/summary/29-1123.00#Tasks"
+        },
+        {
+          "label": "O&P national wage row",
+          "href": "https://www.onetonline.org/link/localwages/29-2091.00"
+        },
+        {
+          "label": "PT national wage row",
+          "href": "https://www.onetonline.org/link/localwages/29-1123.00"
+        },
+        {
+          "label": "BLS orthotists and prosthetists",
+          "href": "https://www.bls.gov/ooh/healthcare/orthotists-and-prosthetists.htm"
+        },
+        {
+          "label": "BLS physical therapists",
+          "href": "https://www.bls.gov/ooh/healthcare/physical-therapists.htm"
+        },
+        {
+          "label": "BLS May 2025 wage tables",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "label": "BLS wage survey methodology",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "reg",
+      "title": "Licensure, certification and training",
+      "links": [
+        {
+          "label": "WA O&P licensure",
+          "href": "https://app.leg.wa.gov/WAC/default.aspx?cite=246-850-020"
+        },
+        {
+          "label": "WA PT qualifications",
+          "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=18.74.030"
+        },
+        {
+          "label": "Texas O&P application",
+          "href": "https://www.tdlr.texas.gov/op/opapply.htm"
+        },
+        {
+          "label": "Texas O&P scope and exemptions",
+          "href": "https://tcss.legis.texas.gov/resources/OC/htm/OC.605.htm"
+        },
+        {
+          "label": "Texas PT license",
+          "href": "https://ptot.texas.gov/apply-for-a-license/"
+        },
+        {
+          "label": "ABC O&P practitioner information",
+          "href": "https://www.abcop.org/publication/section/practitioner-candidate-guide/orthotic-and-prosthetic-practitioners"
+        },
+        {
+          "label": "NCOPE accreditation and residency",
+          "href": "https://ncope.org/"
+        },
+        {
+          "label": "CAPTE accreditation",
+          "href": "https://www.capteonline.org/"
+        },
+        {
+          "label": "FSBPT NPTE information",
+          "href": "https://www.fsbpt.org/Our-Services/Candidate-Services/Exam-Registration-Payment"
+        },
+        {
+          "label": "NCOPE academic review and CAAHEP accreditation",
+          "href": "https://ncope.org/index.php/home-page-v2/academic-programs/"
+        },
+        {
+          "label": "NCOPE residency site accreditation",
+          "href": "https://ncope.org/index.php/home-page-v2/residency-program-services/residency-site-accreditation/"
+        }
+      ]
+    },
+    {
+      "id": "doc",
+      "title": "Career and record examples",
+      "links": [
+        {
+          "label": "CMS Standard Documentation Requirements",
+          "href": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=55426"
+        },
+        {
+          "label": "APTA career preparation",
+          "href": "https://www.apta.org/your-career/careers-in-physical-therapy/becoming-a-pt"
+        }
+      ]
+    }
+  ]
+}

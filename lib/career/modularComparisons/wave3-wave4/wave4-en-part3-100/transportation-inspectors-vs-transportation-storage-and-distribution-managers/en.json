@@ -1,0 +1,550 @@
+{
+  "pairId": "transportation-inspectors-vs-transportation-storage-and-distribution-managers",
+  "locale": "en",
+  "title": "Transportation Inspector vs. Distribution Manager: Check the Record or Coordinate the Movement?",
+  "shortTitle": "Transportation Inspector vs. Distribution Manager",
+  "description": "Compare transportation inspection, logistics management, employee wages, state program boundaries, entry preparation and working conditions.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A vehicle record lands on a desk. One person checks what the record actually says; another plans how people and resources will handle the next shipment. Transportation inspectors examine equipment, cargo or records within their assigned inspection scope. Transportation, storage and distribution managers coordinate movement, storage and staff. Their duties can overlap, but neither title alone grants authority to approve a vehicle or release a shipment.",
+    "roleA": {
+      "badgeTitle": "Transportation inspector",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Transportation inspector; freight inspector; rail inspector",
+      "keywords": "Inspection records, equipment, findings, rechecks"
+    },
+    "roleB": {
+      "badgeTitle": "Transportation, storage and distribution manager",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Transportation manager; distribution manager; warehouse manager",
+      "keywords": "Inventory, staffing, dispatch, delivery coordination"
+    },
+    "interviewBoundaryTitle": "Find the work behind the title",
+    "interviewBoundaryQuestions": [
+      "Which vehicles, goods, records or sites does this position cover, and what does it deliver?",
+      "Who reviews findings or approves operational decisions, and what training or authorization does this role require?"
+    ],
+    "riasecBoundaryNote": "These occupational interest labels describe activities to explore; they do not measure your competence or determine hiring or licensing."
+  },
+  "topology": {
+    "title": "One transport record, two contributions",
+    "summary": "Inspection and operations can exchange information about the same movement, while retaining different responsibilities.",
+    "ariaLabel": "Three inspection-record steps and three operations-planning steps connected by a shared record",
+    "leftZoneTitle": "Inspection",
+    "leftSteps": [
+      {
+        "title": "Identify the assignment",
+        "detail": "Establish which equipment, goods or records fall within the assigned inspection and which criteria apply."
+      },
+      {
+        "title": "Document the evidence",
+        "detail": "Record observations and relevant identifiers, distinguishing a reported condition from a verified finding."
+      },
+      {
+        "title": "Hand off the finding",
+        "detail": "Send the record and unresolved questions to the responsible person. A finding does not itself establish universal release authority."
+      }
+    ],
+    "centerZoneTitle": "Shared record",
+    "upperBridge": {
+      "title": "Information passed",
+      "line1": "Identifiers, reported condition and gaps",
+      "line2": "Keep the source and date attached"
+    },
+    "lowerBridge": {
+      "title": "Response returned",
+      "line1": "Review request and operational implications",
+      "line2": "Approval remains with the authorized person"
+    },
+    "rightZoneTitle": "Operations",
+    "rightSteps": [
+      {
+        "title": "Understand the constraint",
+        "detail": "Identify the shipment or resource affected and what information is still needed."
+      },
+      {
+        "title": "Coordinate the plan",
+        "detail": "Consider staff, inventory, storage and delivery commitments within the actual assignment."
+      },
+      {
+        "title": "Communicate the handoff",
+        "detail": "Document the proposed coordination and refer decisions to the people authorized by the organization."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the titles",
+    "summary": "The same employer may combine duties. Compare the actual assignment, working conditions and decision authority.",
+    "roleAColumn": "Transportation inspector",
+    "roleBColumn": "Transportation, storage and distribution manager",
+    "expandButtonLabel": "Show 4 more rows: entry, conditions, pay and handoff",
+    "collapseButtonLabel": "Hide 4 rows: entry, conditions, pay and handoff",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "An inspection record or documented finding tied to the assigned equipment, goods and criteria.",
+        "roleB": "A coordinated operating plan for movement, storage, staff or deliveries.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and settings",
+        "roleA": "Assignments can involve rail, freight or commercial vehicle inspection; the mode and authority vary.",
+        "roleB": "Transportation departments, warehouses and distribution operations need different combinations of fleet, inventory and staff oversight.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records",
+        "roleA": "Inspection checklists, vehicle inspection reports and record systems help preserve observations and follow-up.",
+        "roleB": "Inventory records, spreadsheets, warehouse systems and dispatch records help coordinate resources and track movement; the actual software varies.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Responsibility",
+        "roleA": "An inspector works within the inspection program and assigned authority; a driver's self-report is a different record.",
+        "roleB": "A manager coordinates the operation and may monitor compliance, but the title alone does not establish authority to certify an inspection.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and progression",
+        "roleA": "BLS lists high school or equivalent and moderate-term on-the-job training as typical preparation; individual programs can require additional credentials.",
+        "roleB": "BLS lists high school or equivalent and five or more years of related experience as typical; employers may require different education or experience.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work conditions and tradeoffs",
+        "roleA": "Some inspection jobs involve travel, outdoor work, irregular shifts and detailed regulatory records. The work mode depends on the assignment.",
+        "roleB": "Managers balance staffing, delivery commitments and disruptions; some work more than 40 hours a week, and responsibility can extend across teams or sites.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "National pay",
+        "roleA": "The May 2025 national employee median was $92,100 for the transportation inspectors group.",
+        "roleB": "The corresponding median was $107,230 for the broader transportation, storage and distribution managers group.",
+        "defaultVisible": false
+      },
+      {
+        "id": "handoff",
+        "dimension": "When information is incomplete",
+        "roleA": "Preserve the record's date and reported condition, then identify what the assigned reviewer needs to verify.",
+        "roleB": "Identify the affected resource and communicate planning implications without treating an old record as permission to dispatch.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "Pay and entry requirements",
+    "summary": "National wage distributions, individual job offers and state program requirements answer different questions.",
+    "salaryHeading": "Read the overlap before comparing offers",
+    "salaryBody": "The distributions overlap: the inspectors' 75th percentile exceeds the managers' 25th percentile. In May 2025, national annual wages at the 10th, 25th, 50th, 75th and 90th percentiles were $40,330, $58,780, $92,100, $108,890 and $138,670 for transportation inspectors; for transportation, storage and distribution managers they were $65,120, $82,440, $107,230, $146,770 and $194,900. These OEWS employee estimates exclude self-employed income, overtime premiums and benefits. They are not starting salaries or experience grades.\n\nAn offer may quote an hourly rate or an annual salary. Check guaranteed paid hours, shift schedule and overtime treatment separately from base pay, and list health coverage, retirement benefits and conditional payments rather than folding them into a wage estimate. An Alaska commercial-vehicle compliance inspector posting listed $25.74 per hour at level 1 and $29.36 at level 2; an Illinois Tollway warehouse-manager posting listed $117,000 annually. Both closed in 2026 and differ in responsibilities, location and qualifications.\n\nCompare offers in the same labor market and at similar responsibility levels by converting guaranteed pay and paid hours to a common annual basis. For example, $30 per hour for 2,080 paid hours is $62,400 before premiums, while 1,800 paid hours produces $54,000; neither is a typical offer. Then list benefits, shift premiums, overtime, travel, required training and unpaid periods separately. Compare paid training, course fees, borrowing and the time needed to gain related experience over the same timeline; national percentiles do not predict those early earnings.",
+    "certs": [
+      {
+        "name": "New York vehicle inspection program",
+        "officialScope": "New York requires a certified motor vehicle inspector to perform the program's inspection at a licensed inspection station.",
+        "workplaceBoundary": "This is a state vehicle inspection program requirement, not a universal credential for all transportation inspectors or warehouse managers.",
+        "verificationTips": "Check the vehicle group, certificate and station authorization for the actual assignment.",
+        "officialLinks": [
+          {
+            "label": "New York DMV inspection program",
+            "href": "https://dmv.ny.gov/new-york-state-vehicle-safetyemissions-inspection-program"
+          },
+          {
+            "label": "New York inspection regulations, section 79.17",
+            "href": "https://dmv.ny.gov/forms/cr79.pdf#page=36"
+          }
+        ]
+      },
+      {
+        "name": "Pennsylvania safety inspector mechanic",
+        "officialScope": "Pennsylvania's safety inspection program describes age, driver's license, approved course and testing requirements for its inspector mechanic.",
+        "workplaceBoundary": "The requirements apply to that Pennsylvania program and role; they do not establish a license requirement for every transport occupation.",
+        "verificationTips": "Check the current program requirements and the vehicle category before choosing training.",
+        "officialLinks": [
+          {
+            "label": "Pennsylvania safety inspection business FAQs",
+            "href": "https://www.pa.gov/agencies/dmv/faqs/motor-vehicle-faqs/safety-inspection-program-business-faqs"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for comparing offers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay",
+        "question": "What are the base pay, expected paid hours, overtime terms and benefits?"
+      },
+      {
+        "label": "Scope",
+        "question": "Which records, vehicles, facilities or teams are assigned to this position?"
+      },
+      {
+        "label": "Preparation",
+        "question": "Which training is paid, and which credentials or experience are required?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who reviews findings and who is authorized to make operational decisions?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: one record, two handoffs",
+    "summary": "Choose one track and use the historical record below. The assignment and recipients are simulated. Do not operate vehicles, equipment or facilities.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public record: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Record and assignment: ",
+    "factSummarySegments": [
+      {
+        "text": "On page 4 of the NTSB's redacted Driver's Vehicle Inspection Report, the date is June 3, 2021. The form identifies truck 57, trailer 457 and odometer reading 414821. The remarks area is blank."
+      },
+      {
+        "text": "The satisfactory-condition box is checked; the two statements about defects being corrected or not needing correction are unchecked. The driver's signature is redacted. This is a driver's historical report, not an inspector's certificate or evidence of current condition."
+      },
+      {
+        "text": "For this paper assignment only, a simulated team asks for a record-review note or an operations-coordination note. The real organization's current procedures, shipment and authorized decision-maker are not supplied."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "NTSB redacted vehicle inspection reports, PDF page 4",
+        "href": "https://data.ntsb.gov/Docket/Document/docBLOB?FileExtension=pdf&FileName=Vehicle+Factors+Attachment+-+Driver+Vehicle+Inspection+Reports_Redacted-Rel.pdf&ID=15041217#page=4",
+        "note": "Read the historical form; only the exercise assignment and recipients are simulated."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: inspection record review",
+      "instruction": "Write a note to a simulated inspection reviewer identifying the report and its recorded status. State one question the record leaves open and distinguish the driver's report from an inspector's finding."
+    },
+    "taskB": {
+      "title": "Track B: operations coordination",
+      "instruction": "Write a note to a simulated operations supervisor identifying the record and its limit. Name the information needed before planning around the vehicle, and identify who must determine the actual approval process."
+    },
+    "rubricTitle": "Check your selected track",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Choose one track and meet both common checks plus both checks for that track.",
+    "rubricItems": [
+      "Common: identify the 2021 record, truck 57 and trailer 457.",
+      "Common: describe the checked satisfactory box as a historical driver's report, not current clearance; direct no physical action.",
+      "Track A: record that remarks are blank and the two repair statements are unchecked.",
+      "Track A: ask a reviewer to clarify an open question without inventing a defect or inspector finding.",
+      "Track B: identify information needed for an operational plan, such as current status and the actual assignment.",
+      "Track B: refer the approval process to the responsible supervisor rather than authorizing dispatch."
+    ],
+    "sampleAnswerALabel": "Inspection review sample: ",
+    "sampleAnswerA": "Reviewer: The June 3, 2021 driver's report identifies truck 57 and trailer 457 and checks satisfactory condition. Its remarks are blank, and neither repair statement is checked. The form does not identify an inspector's finding. Please clarify what current records and assigned criteria are available for review; this historical report alone cannot establish today's condition or clearance. This is a paper note and directs no physical work.",
+    "sampleAnswerBLabel": "Operations coordination sample: ",
+    "sampleAnswerB": "Supervisor: The June 3, 2021 driver's report identifies truck 57 and trailer 457 and records a checked satisfactory-condition box. It is historical and does not establish current clearance. Before preparing an operational plan, please identify the current vehicle status and the actual assignment or delivery requirement. The responsible supervisor must determine the organization's approval process and authorized decision-maker. This paper note does not authorize dispatch or physical work."
+  },
+  "incident": {
+    "title": "One historical report, two paper handoffs",
+    "summary": "A simulated team reviews a real historical driver's vehicle inspection report. The assignment and recipients are simulated.",
+    "triggerLabel": "Historical record: ",
+    "triggerBody": "Page 4 of the NTSB's redacted report is dated June 3, 2021 and identifies truck 57, trailer 457 and odometer reading 414821. The satisfactory-condition box is checked, the remarks are blank and both repair statements are unchecked.",
+    "triggerCaveat": "This is a driver's report, not an inspector's certification. It does not establish current condition or permission to dispatch. The exercise involves paper review only.",
+    "rows": [
+      {
+        "stage": "Review the record",
+        "roleLabel": "Transportation inspector",
+        "tone": "roleA",
+        "verifiedFacts": "The form records the identifiers, date and driver's reported satisfactory condition. It contains no written remarks.",
+        "openGaps": "The historical form does not establish current condition, the inspection criteria for another assignment or an inspector's finding.",
+        "actionAndApproval": "Prepare a paper note identifying the source and ask the simulated reviewer what current evidence and criteria are needed. Do not certify the vehicle."
+      },
+      {
+        "stage": "Frame the operating question",
+        "roleLabel": "Transportation, storage and distribution manager",
+        "tone": "roleB",
+        "verifiedFacts": "The same historical driver report identifies truck 57 and trailer 457.",
+        "openGaps": "A current assignment, vehicle status, delivery commitment and actual approval process are not supplied.",
+        "actionAndApproval": "Prepare a paper coordination note requesting the missing planning information and identifying the need to confirm the responsible decision-maker."
+      },
+      {
+        "stage": "Return the handoff",
+        "roleLabel": "Shared handoff",
+        "tone": "roleA",
+        "verifiedFacts": "Both notes retain the report date and distinguish the driver's checked statement from an inspector's finding.",
+        "openGaps": "Current condition and the organization's authorized reviewer or decision-maker remain unknown.",
+        "actionAndApproval": "List the unresolved questions. Neither note authorizes an inspection, repair, vehicle movement or dispatch."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Paper handoff complete",
+    "recoveryAcceptanceCriteria": "The notes identify the historical report and its recorded status, separate the two occupational questions and leave current condition and approval unknown.",
+    "defenseLayerNote": "The historical driver report supports what is recorded on that form; it does not establish present safety or authority to release a vehicle."
+  },
+  "checklist": {
+    "title": "Compare the work and conditions separately",
+    "summary": "Use these prompts to prepare questions. They are not a score, qualification test or hiring recommendation.",
+    "skillsHeading": "Work to explore",
+    "skillsOptions": [
+      {
+        "id": "inspection-record",
+        "track": "roleA",
+        "label": "Review inspection records",
+        "summary": "You want to identify the source, date, equipment and recorded condition before reaching a conclusion.",
+        "interviewQuestions": [
+          "Which inspection records and criteria would this position use?"
+        ]
+      },
+      {
+        "id": "inspection-handoff",
+        "track": "roleA",
+        "label": "Document a finding",
+        "summary": "You want to make observations and unresolved questions traceable to an assigned review.",
+        "interviewQuestions": [
+          "Who reviews findings, and how are follow-up questions recorded?"
+        ]
+      },
+      {
+        "id": "operations-planning",
+        "track": "roleB",
+        "label": "Coordinate resources",
+        "summary": "You want to connect staffing, inventory and delivery needs in an operating plan.",
+        "interviewQuestions": [
+          "Which people, facilities and movements would this position coordinate?"
+        ]
+      },
+      {
+        "id": "operations-handoff",
+        "track": "roleB",
+        "label": "Communicate a constraint",
+        "summary": "You want to explain how missing information could affect a plan and who needs to respond.",
+        "interviewQuestions": [
+          "Who decides operational priorities and approves changes to the plan?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to consider separately",
+    "conditionsOptions": [
+      {
+        "id": "location",
+        "label": "Work location and travel",
+        "summary": "An inspection assignment may involve travel or outdoor work; a manager's time may be split among offices, sites and teams.",
+        "interviewQuestions": [
+          "Where would this position work, and how much travel is expected?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Hours and disruptions",
+        "summary": "Inspection shifts and operating deadlines vary by employer. Some managers work more than 40 hours a week.",
+        "interviewQuestions": [
+          "What are the expected hours, shift patterns and overtime terms?"
+        ]
+      },
+      {
+        "id": "training",
+        "label": "Training and experience",
+        "summary": "A specific inspection program may require credentials; a management opening may require years of related experience.",
+        "interviewQuestions": [
+          "Which training is paid, and what experience or credential is required for this opening?"
+        ]
+      },
+      {
+        "id": "authority",
+        "label": "Responsibility and review",
+        "summary": "Preparing a record, reviewing it and approving an operational decision can belong to different people.",
+        "interviewQuestions": [
+          "Who supervises the work and who makes the relevant approval decisions?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would a successful first assignment produce, and who would review it?",
+      "Which responsibilities belong to this position and which belong to another role?"
+    ],
+    "crossTrackNote": "Interest in checking evidence and interest in coordinating operations can coexist. Compare each actual job's duties and working conditions.",
+    "offlinePrintHint": "Save or print your questions and record the employer's answers alongside the job description."
+  },
+  "tools": {
+    "title": "Choose the next tool for your question",
+    "summary": "Choose the entry that fits your decision. You do not need to complete two assessments in sequence.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Holland 60",
+        "tone": "neutral",
+        "title": "Start with work interests",
+        "description": "Explore the kinds of activities you may want to learn more about.",
+        "purposeHint": "Useful when you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "Career 94",
+        "tone": "accent",
+        "title": "Consider work-style conditions",
+        "description": "Explore work preferences alongside the actual requirements of a role.",
+        "purposeHint": "Useful when the working environment is your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Put another pair of occupations side by side to clarify their outputs and responsibilities.",
+        "purposeHint": "Useful when you already have two alternatives.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Interest worksheet",
+        "tone": "roleB",
+        "title": "Record your next questions",
+        "description": "Turn what you learned into a short list of questions for further research.",
+        "purposeHint": "Useful before an interview or further research.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Transportation Inspectors",
+        "href": "/en/career/jobs/transportation-inspectors"
+      },
+      {
+        "label": "Transportation, Storage, and Distribution Managers",
+        "href": "/en/career/jobs/transportation-storage-and-distribution-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between the two roles?",
+      "answer": "Transportation inspectors examine equipment or goods and document findings within an assigned inspection scope. Transportation, storage and distribution managers plan or coordinate movement, storage and resources. A manager may also monitor compliance, and an inspector may communicate with operations; the actual assignment determines the handoff."
+    },
+    {
+      "id": "pay-structure",
+      "question": "Which role pays more, and what should I compare in an offer?",
+      "answer": "The May 2025 national median was $92,100 for transportation inspectors and $107,230 for transportation, storage and distribution managers. The distributions overlap, and these employee estimates are neither starting salaries nor experience grades. Compare guaranteed base pay, paid hours, overtime premiums, benefits, travel and training costs separately. Employers may set levels using experience, scope, credentials or supervisory responsibility; request the written promotion criteria. If a job offers only repetitive data entry without context or feedback, ask whether it includes supervised record review or broader coordination before assuming the title provides progression. To compare offers fairly, use the same labor market and similar responsibility level, convert guaranteed pay to the same annual paid-hour basis, and list benefits and conditional pay separately."
+    },
+    {
+      "id": "offer-comparison",
+      "question": "How can I put two offers on the same basis?",
+      "answer": "Compare roles in the same labor market and at similar responsibility levels. Multiply guaranteed hourly pay by expected paid hours, then list overtime premiums, benefits and costs separately. For illustration, $30 per hour for 2,080 paid hours is $62,400 before premiums; for 1,800 paid hours it is $54,000. These are arithmetic examples, not typical offers or schedules."
+    },
+    {
+      "id": "advancement",
+      "question": "What can affect level and advancement?",
+      "answer": "A position's level may reflect the inspection program, required credentials, related experience, size of the operation or supervisory responsibility. Ask for the employer's written classification, training and promotion criteria. Completing one task or holding a title does not guarantee promotion or a raise."
+    },
+    {
+      "id": "low-value-work",
+      "question": "How can I evaluate a job that seems limited to copying records?",
+      "answer": "Ask whether the position includes supervised opportunities to understand source records, check information, document gaps or coordinate a handoff. Repetitive entry without context or feedback may offer less exposure to those skills. Judge the actual duties, supervision and progression against your own goals."
+    },
+    {
+      "id": "licensing",
+      "question": "Does every transportation inspector need the same license?",
+      "answer": "No single requirement follows from the occupational title. New York's vehicle safety and emissions program requires a certified inspector at a licensed inspection station. Pennsylvania sets separate requirements for its safety inspector mechanic. These are specific state programs, not universal rules for all transportation inspectors or warehouse managers."
+    },
+    {
+      "id": "ai",
+      "question": "What is the boundary for AI assistance in 2026?",
+      "answer": "A generated draft may help organize a paper summary, but a person must check the source, date, identifiers and every stated condition. A historical driver's report cannot be converted into a current inspection finding or a dispatch approval by an AI tool. Follow the employer's rules before entering nonpublic information. This potential use does not establish an adoption rate or job-replacement percentage."
+    },
+    {
+      "id": "transition",
+      "question": "Can an inspector move into transportation or warehouse management?",
+      "answer": "Inspection experience can provide familiarity with records and compliance questions, while a management role may also require experience coordinating people, inventory or transport. Compare the target opening's responsibilities and related-experience requirements, and ask which supervised opportunities would help you build the missing experience."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation-and-wages",
+      "title": "Occupation profiles and national wage data",
+      "links": [
+        {
+          "label": "O*NET: Transportation Inspectors",
+          "href": "https://www.onetonline.org/link/summary/53-6051.00",
+          "note": "U.S. occupational definition and tasks; the title covers multiple transportation inspection settings."
+        },
+        {
+          "label": "O*NET: Transportation, Storage, and Distribution Managers",
+          "href": "https://www.onetonline.org/link/summary/11-3071.00",
+          "note": "U.S. occupational definition includes logistics managers; individual duties vary."
+        },
+        {
+          "label": "O*NET: Transportation Inspectors national wages",
+          "href": "https://www.onetonline.org/link/localwages/53-6051.00",
+          "note": "May 2025 BLS national employee wage percentiles for the transportation inspectors group."
+        },
+        {
+          "label": "O*NET: Transportation, Storage, and Distribution Managers national wages",
+          "href": "https://www.onetonline.org/link/localwages/11-3071.00",
+          "note": "May 2025 BLS national employee wage percentiles for the manager group."
+        },
+        {
+          "label": "BLS: Transportation, Storage, and Distribution Managers",
+          "href": "https://www.bls.gov/ooh/management/transportation-storage-and-distribution-managers.htm",
+          "note": "Occupational duties, typical preparation, work environment and pay."
+        }
+      ]
+    },
+    {
+      "id": "record-and-state-rules",
+      "title": "Historical record and state program boundaries",
+      "links": [
+        {
+          "label": "NTSB: Driver's vehicle inspection reports",
+          "href": "https://data.ntsb.gov/Docket/Document/docBLOB?FileExtension=pdf&FileName=Vehicle+Factors+Attachment+-+Driver+Vehicle+Inspection+Reports_Redacted-Rel.pdf&ID=15041217#page=4",
+          "note": "PDF page 4 is a redacted 2021 driver's report. The paper assignment and recipients are simulated."
+        },
+        {
+          "label": "New York DMV: Vehicle safety and emissions inspection program",
+          "href": "https://dmv.ny.gov/new-york-state-vehicle-safetyemissions-inspection-program",
+          "note": "Certified-inspector and licensed-station requirements for this New York program."
+        },
+        {
+          "label": "New York DMV: Motor vehicle inspection regulations",
+          "href": "https://dmv.ny.gov/forms/cr79.pdf#page=36",
+          "note": "Section 79.17 addresses qualifications and duties of certified motor vehicle inspectors in the state program."
+        },
+        {
+          "label": "Pennsylvania DMV: Safety inspection program business FAQs",
+          "href": "https://www.pa.gov/agencies/dmv/faqs/motor-vehicle-faqs/safety-inspection-program-business-faqs",
+          "note": "Pennsylvania safety inspector mechanic requirements; not a universal transportation-occupation license."
+        }
+      ]
+    },
+    {
+      "id": "employers",
+      "title": "Public employer examples",
+      "links": [
+        {
+          "label": "Alaska: Commercial Vehicle Compliance Inspector 1/2",
+          "href": "https://www.governmentjobs.com/careers/alaska/jobs/newprint/5248860",
+          "note": "Closed March 9, 2026; lists level-specific hourly pay and requirements for this Alaska position."
+        },
+        {
+          "label": "Illinois Tollway: Warehouse Manager",
+          "href": "https://www.governmentjobs.com/careers/illinoistollway/jobs/newprint/5383063",
+          "note": "Closed July 3, 2026; lists annual pay and responsibilities for this employer's warehouse manager position."
+        }
+      ]
+    }
+  ]
+}

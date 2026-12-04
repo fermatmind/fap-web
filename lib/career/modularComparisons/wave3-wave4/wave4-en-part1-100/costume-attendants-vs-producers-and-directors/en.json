@@ -1,0 +1,586 @@
+{
+  "pairId": "costume-attendants-vs-producers-and-directors",
+  "locale": "en",
+  "title": "Costume Attendants vs. Producers and Directors: Run the Wardrobe or Shape the Production?",
+  "shortTitle": "Costume Attendants vs. Producers and Directors",
+  "description": "Compare US wardrobe and production careers, wages, work and preparation.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A rehearsal packet lists a blue jacket for River in one scene and a red coat in the next. Another character's second-scene costume cell is blank. A costume attendant may ask which garments need preparation, how they are tracked and whether a change needs assistance. A producer or director may ask how the sequence fits the performance, who has the missing information and what the production can realistically coordinate. Neither can determine from the incomplete paper grid that a quick change or revised schedule is feasible.\n\nCostume attendants select, fit, maintain and organize costumes and may assist performers with changes. Producers and directors make creative and business decisions about productions, but their responsibilities differ: a director's interpretation and staging work is not identical to a producer's financing and organizational work. A single small production may combine functions that a larger one distributes across departments. The useful comparison is hands-on wardrobe execution versus production-wide creative or organizational decisions, not a claim that one job automatically leads to the other.\n\nO*NET associates costume attendants with Holland ACR and producers and directors with Holland AEC. These occupational interest patterns are prompts for trying activities, not measures of talent or hiring requirements. Someone may enjoy detailed garment work and collaboration without wanting responsibility for the entire production; another person may enjoy coordinating departments and making creative choices without personally maintaining costumes.",
+    "roleA": {
+      "badgeTitle": "Costume attendant",
+      "riasecLabel": "Holland ACR",
+      "aliases": "Wardrobe attendant, dresser",
+      "keywords": "Costume plots, fit, changes"
+    },
+    "roleB": {
+      "badgeTitle": "Producer or director",
+      "riasecLabel": "Holland AEC",
+      "aliases": "Stage director, producer",
+      "keywords": "Creative decisions, coordination, schedules"
+    },
+    "interviewBoundaryTitle": "Who decides and who prepares?",
+    "interviewBoundaryQuestions": [
+      "Who approves wardrobe changes?",
+      "Who coordinates the production?"
+    ],
+    "riasecBoundaryNote": "Interest patterns describe activities, not professional ability or authority."
+  },
+  "topology": {
+    "title": "A costume change raises two questions",
+    "summary": "Wardrobe execution and production coordination share information.",
+    "ariaLabel": "Wardrobe and production paths",
+    "leftZoneTitle": "Wardrobe",
+    "leftSteps": [
+      {
+        "title": "Identify",
+        "detail": "Check scene and garment entries."
+      },
+      {
+        "title": "Prepare",
+        "detail": "Ask about condition and sequence."
+      },
+      {
+        "title": "Report",
+        "detail": "Flag the missing entry."
+      }
+    ],
+    "centerZoneTitle": "Shared facts",
+    "upperBridge": {
+      "title": "Plot",
+      "line1": "Three of four cells contain entries.",
+      "line2": "One cell is blank."
+    },
+    "lowerBridge": {
+      "title": "Unknowns",
+      "line1": "Timing and cast availability are unknown.",
+      "line2": "The grid authorizes no action."
+    },
+    "rightZoneTitle": "Production",
+    "rightSteps": [
+      {
+        "title": "Interpret",
+        "detail": "Ask about continuity."
+      },
+      {
+        "title": "Coordinate",
+        "detail": "Request department information."
+      },
+      {
+        "title": "Review",
+        "detail": "Consider decisions with the team."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "Tasks overlap across productions; ask what the individual position owns.",
+    "roleAColumn": "Costume attendant",
+    "roleBColumn": "Producer or director",
+    "expandButtonLabel": "Show 3 more rows: Work cost, Preparation, Boundary",
+    "collapseButtonLabel": "Hide 3 rows: Work cost, Preparation, Boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Purpose",
+        "roleA": "Prepare and maintain costumes and support changes.",
+        "roleB": "Coordinate creative or business decisions across a production.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Output",
+        "roleA": "Dressing list, garment check or fit note.",
+        "roleB": "Scene notes, schedule or production proposal.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Costume plot, dressing list, garment tags and maintenance notes for the wardrobe department.",
+        "roleB": "Script, shooting or rehearsal schedule, department notes and budget proposal; exact authority depends on the production.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Costume plot, garment tags, sewing tools and maintenance log.",
+        "roleB": "Script notes, schedule, budget spreadsheet and communication tools.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Performers, wardrobe supervisors, designers and dressers.",
+        "roleB": "Performers, designers, technical crew and production team.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Standing, close assistance and time-sensitive changes.",
+        "roleB": "Deadlines, coordination conflicts and project responsibility.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "Supervised wardrobe practice, garment and safety skills.",
+        "roleB": "Relevant experience, collaboration and production knowledge.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A plot does not authorize an alteration or rehearsal.",
+        "roleB": "A title does not establish every creative or financial authority.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A simulated costume plot",
+    "summary": "Florida Atlantic University's Theatre Arts program provides a one-page blank Costume Plot form, COS-PLOT, with a character column and scene columns. The form is an example of production paperwork; it contains no data about this invented performance. In the practice grid, River has a blue jacket in Scene 1 and a red coat in Scene 2. Sage has a green scarf in Scene 1; the Scene 2 cell is blank. Three of four cells contain entries and one is blank. The blank means the record does not say; it does not prove whether Sage appears or needs a garment.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "A wardrobe worker might check that the scene entries refer to the correct items and ask who can clarify Sage's cell. A production leader might ask whether the change fits the intended sequence and request the missing information from the wardrobe or stage-management team. Transition time, entrances, cast availability, actual garments, budget and performance schedule are all unknown. Therefore the grid cannot establish a feasible quick change or production schedule. There is no real production, performer, fitting, purchase or schedule change in this exercise.",
+    "triggerCaveat": "The grid is simulated and does not authorize a production action.",
+    "rows": [
+      {
+        "stage": "Wardrobe",
+        "roleLabel": "Costume attendant",
+        "tone": "roleA",
+        "verifiedFacts": "River has a blue jacket in Scene 1 and red coat in Scene 2.",
+        "openGaps": "Sage’s second-scene entry and change timing are unknown.",
+        "actionAndApproval": "Propose paper checks and ask the supervisor."
+      },
+      {
+        "stage": "Production",
+        "roleLabel": "Producer or director",
+        "tone": "roleB",
+        "verifiedFacts": "Three of four grid cells have entries.",
+        "openGaps": "Availability, schedule and budget are unknown.",
+        "actionAndApproval": "Request information from the wardrobe team on paper."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Do not infer a missing garment",
+    "recoveryAcceptanceCriteria": "Both tracks identify unknowns and authorize no real activity.",
+    "defenseLayerNote": "A blank cell does not establish presence, absence or a missing garment."
+  },
+  "payAndCerts": {
+    "title": "Pay and preparation",
+    "summary": "Compare employee wage distributions and project conditions.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $32,150, $38,610, $50,400, $77,680 and $109,520 for costume attendants. For producers and directors the corresponding figures were $45,780, $62,670, $90,360, $134,800 and $198,540. The median gap is $39,960, while the distributions overlap. These are employee wage distributions, not guaranteed rates, career stages or predictions for a particular production.\n\nOEWS excludes self-employed workers, employer benefits and overtime premiums from the published wage measure. A production's day rate or annualized figure does not reveal how many days of work will be available. Compare guaranteed days or hours, preparation and wrap time, overtime terms, expenses, benefits and gaps between projects. A higher quoted rate for a short engagement can produce less annual cash than a lower rate with more guaranteed work; test the arithmetic using actual offers.\n\nThe BLS profile describes education and prior experience commonly associated with producer and director roles; routes differ by medium and employer. Costume work may be learned through education, supervised practical work or other routes depending on the vacancy. Model the net cost of tuition, materials, borrowing, transport and unpaid preparation, then record the first paid date and realistic work months. For a five-year comparison, calculate cumulative cash under stated assumptions and vary both the number of paid days and rate. Neither a degree nor a national median guarantees a future income.",
+    "certs": [
+      {
+        "name": "Costume attendant preparation",
+        "officialScope": "Preparation varies by employer, with supervised wardrobe practice and garment skills.",
+        "workplaceBoundary": "A paper exercise does not authorize equipment use or alterations.",
+        "verificationTips": "Ask about training and approval.",
+        "officialLinks": [
+          {
+            "label": "O*NET costume attendants",
+            "href": "https://www.onetonline.org/link/details/39-3092.00"
+          }
+        ]
+      },
+      {
+        "name": "Producer and director preparation",
+        "officialScope": "BLS discusses education and related experience; actual routes and job responsibilities vary.",
+        "workplaceBoundary": "A title does not confer every production decision.",
+        "verificationTips": "Ask about the role and resources.",
+        "officialLinks": [
+          {
+            "label": "BLS producers and directors",
+            "href": "https://www.bls.gov/ooh/Entertainment-and-sports/producers-and-directors.htm"
+          }
+        ]
+      },
+      {
+        "name": "California and New York production examples",
+        "officialScope": "California's Division of Labor Standards Enforcement states that an individual or business intending to employ an artist or performer under 18 in the state needs a permit to employ minors in entertainment. The agency separately explains entertainment work permits for minors and different application routes. Check the actual employer, performer, dates and current rules; the adult wardrobe worker's title does not substitute for the production's obligations. New York's Department of Labor describes employer certificates and child-performer permits for covered work, and its regulations identify an employer certificate of group eligibility for certain group performances with different conditions. A production should check the applicable category, notice and performer requirements with the agency. A wardrobe sheet does not establish that a child is employed, that a permit applies, or that any permission has been obtained. The following exercise uses adult characters in a simulated exercise and no actual production.",
+        "workplaceBoundary": "Minor-employment requirements are project obligations, not adult occupational licenses.",
+        "verificationTips": "Verify employer, performer and current project rules.",
+        "officialLinks": [
+          {
+            "label": "California employer permit",
+            "href": "https://www.dir.ca.gov/dlse/Entertainment-Permit-to-Employ-Minors.htm"
+          },
+          {
+            "label": "New York child performers",
+            "href": "https://dol.ny.gov/summary-child-performer-regulations"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Wardrobe",
+        "question": "Who supervises changes and repairs?"
+      },
+      {
+        "label": "Production",
+        "question": "Who approves budgets and schedules?"
+      },
+      {
+        "label": "Pay",
+        "question": "Which days and hours are guaranteed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore wardrobe and production",
+    "summary": "Build simulated plots and compare role decisions using public sources.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Costume attendant",
+        "badge": "Wardrobe",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's costume attendant task page. Make a nine-cell table connecting three tasks to an input, a practical output and a question for a supervisor. Use invented names and no performer measurements. Public source: https://www.onetonline.org/link/details/39-3092.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read FAU Costume Log, form COS-LOG (https://wise.fau.edu/~shorrock/k/cos-log.pdf). Make an invented three-item log recording each item and whether it is rented, bought, built or stock. Leave unknown source details blank; no acquisition is authorized."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read FAU Costume Construction Checklist, form COS-CSCK (https://wise.fau.edu/~shorrock/k/cos-csck.pdf). Build a simulated one-item status card with pattern, mock-up, fitting, sewing and finish stages; mark one completed, one pending and one unknown. No garment work or fitting is authorized."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read O*NET costume attendant tasks (https://www.onetonline.org/link/details/39-3092.00). Draft a simulated maintenance handoff for three items: describe an observed condition, a question for a supervisor and a proposed next check for each. Do not assert an actual defect or perform a repair."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Producer or director",
+        "badge": "Production",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's producer/director tasks. Make a nine-cell table mapping three activities to an input, a decision or proposed output, and a department to consult. Note that producer and director roles may divide these tasks differently. Public source: https://www.onetonline.org/link/details/27-2012.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read O*NET producer/director tasks (https://www.onetonline.org/link/details/27-2012.00). Write a one-page simulated scene brief identifying a creative objective, two movement or framing questions and two departments to consult. No performer or rehearsal is involved."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the BLS producer/director profile (https://www.bls.gov/ooh/Entertainment-and-sports/producers-and-directors.htm). Create a simulated budget note with three invented line items, calculate their sum, list two excluded costs and name one approval question. Do not spend money or present a funded budget."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read New York DOL child performer regulations (https://dol.ny.gov/summary-child-performer-regulations). Draft a paper production responsibility matrix for an invented proposed engagement: name the employer, a conditional group-performer question, two agency checks and a review owner; do not claim a permit or make an application."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the working week",
+    "summary": "A costume attendant may prepare a dressing list, arrange garments in order of use, check fit and condition, help a performer change, or document a repair. O*NET includes show notes and costume checks among the occupation's tasks. The work product is not only an attractive garment: it may be an accurate run sheet, a clearly identified rack, a fit note or a handoff that lets another worker find the right item at the right time.\n\nConsider a scene in which a performer wears a jacket before changing to a coat. The attendant first needs the approved costume plot and actual production instructions. They can check garment identity and condition, ask the wardrobe supervisor how the change will be supported, and flag missing information. The paper plot alone does not reveal the time available, whether the performer is offstage, where the garments are located or who has authorized a change. Safe and workable arrangements require the production team's review and rehearsal.\n\nThe job may involve sewing or arranging alterations, depending on the employer and the role, but costume attendant is not automatically the same as costume designer. Some attendants work under a designer or wardrobe supervisor and focus on daily maintenance and dressing. A small organization may combine duties. Ask who approves designs, who maintains garments, what equipment is used and whether the role involves close physical assistance to performers.\n\nA director may interpret a script, discuss character and movement with performers, review rehearsals and coordinate with design, sound and other departments. A producer may focus on financing, staffing, schedules and other production arrangements. O*NET's combined occupation includes both creative and management activities, but an individual position may emphasize one side. An executive producer, a television news producer and a stage director do not necessarily have interchangeable daily responsibilities.\n\nA production-level question about the same costume grid might be whether a change supports the intended sequence, what the wardrobe team needs to assess it and how missing cast or schedule information will be obtained. A director can request options from the relevant department rather than treating a sketch as an executable instruction. A producer can consider staffing and time alongside other production needs, within the role's actual authority. Nothing in the invented grid supplies a budget, a rehearsal schedule or permission to spend.\n\nThe employer and production format change the handoff. In live theater, a wardrobe team may use a dressing list and costume plot to prepare garments for repeated performances while a stage director reviews rehearsal notes and movement. In film or scripted television, an attendant can track garments and their condition across shooting days while the director and production team coordinate scenes, locations and schedule; the exact continuity responsibility belongs to the assigned department. In television news, a producer can coordinate the program sequence, staff and deadlines; a particular news production may have no dedicated costume attendant. These are examples of different outputs, not a guarantee that every employer splits duties the same way.\n\nThe outputs also differ. A director may produce notes on a rehearsal, scene staging or a creative decision. A producer may develop a schedule, budget proposal, financing plan or coordination record. The work is collaborative: department specialists provide technical knowledge, and authority depends on contracts, the organization and the specific production. One title does not mean a person personally makes every costume, operates every tool or controls every final decision.\n\nWardrobe work can use costume plots, garment tags, dressing lists, sewing tools, a steamer and a maintenance log. A plot connects characters and scenes; a garment log can make ownership, condition or storage easier to track. The value is practical: when a performer has little time between appearances, clear information and a rehearsed procedure support the team. Actual equipment, safe handling and quick-change procedures should be taught by the production; a paper exercise is not training or permission to operate equipment.\n\nProduction leadership may use scripts, shot or scene notes, schedules, budget spreadsheets and communication tools. O*NET lists coordinating crews, discussing production details and management activities such as scheduling and budgeting. A good schedule depends on cast availability, location, staffing, legal obligations and department input. A producer or director may spend considerable time resolving conflicts, reviewing versions and communicating a decision rather than exercising creative judgment in isolation.\n\nBoth roles can involve irregular hours, deadlines and project-based work. Wardrobe may involve standing, repetitive garment handling, close interaction with performers and concentrated work during changes. Production leadership can involve long preparation, difficult personnel decisions and responsibility for a project's resources. Actual hours, travel, rates, overtime terms, benefits and the amount of unpaid time between jobs vary. Ask for written terms and speak with the employer or relevant worker organization about the specific engagement.\n\nFor a wardrobe opportunity, ask whether the role prepares costumes, assists with changes, handles repairs or maintains inventories. Who trains new staff, who supervises fittings and who approves alterations? Ask how preparation, performances, laundry and wrap are scheduled and paid. A role that provides supervised experience with a wardrobe department may offer a different learning path from a short engagement with no training time.\n\nFor a producer or director opportunity, ask which decisions the position actually owns. Who sets the budget, hires the crew, approves the schedule and resolves creative disagreements? Is the work a staff position or a project contract? What experience, portfolio or references does the employer request, and what resources support the team? An impressive title may conceal a very narrow assignment; a smaller title may involve useful responsibility.\n\nFor both, compare actual paid days, location, benefits, overtime terms and preparation costs. Ask whether the schedule fits other commitments and whether the engagement offers clear supervision and safe working conditions. A realistic first step can be a paper portfolio, observation of a permitted activity or an employer-provided training opportunity; it does not require inventing credits or presenting an exercise as a real production.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Costume tracking",
+        "summary": "Check garments and scenes.",
+        "interviewQuestions": [
+          "Who approves the plot?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Production coordination",
+        "summary": "Connect departments and decisions.",
+        "interviewQuestions": [
+          "Who owns the schedule?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Dressing support",
+        "summary": "Prepare for authorized changes.",
+        "interviewQuestions": [
+          "Who supervises fittings?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Creative review",
+        "summary": "Discuss staging with the team.",
+        "interviewQuestions": [
+          "Who approves the final choice?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Physical work",
+        "summary": "Ask about standing and assistance.",
+        "interviewQuestions": [
+          "What are the duties?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Project deadlines",
+        "summary": "Ask about schedule and authority.",
+        "interviewQuestions": [
+          "Who manages conflicts?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask about paid preparation.",
+        "interviewQuestions": [
+          "Who teaches equipment use?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Employment",
+        "summary": "Ask about contract and staffing.",
+        "interviewQuestions": [
+          "Which days are guaranteed?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews the work and approves decisions?"
+    ],
+    "crossTrackNote": "A paper proposal does not authorize real production activity.",
+    "offlinePrintHint": "Bring these questions to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a costume plot handoff",
+    "summary": "Choose one track: five minutes.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "FAU blank costume plot",
+        "href": "https://wise.fau.edu/~shorrock/k/cos-plot.pdf",
+        "note": "One-page blank character and scene form."
+      },
+      {
+        "label": "Costume attendant tasks",
+        "href": "https://www.onetonline.org/link/details/39-3092.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Producer/director tasks",
+        "href": "https://www.onetonline.org/link/details/27-2012.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "FAU COS-PLOT is a blank character-by-scene form. In a simulated two-character, two-scene grid, River has a blue jacket in Scene 1 and a red coat in Scene 2; Sage has a green scarf in Scene 1 and a blank Scene 2 cell. Three cells contain entries and one is blank. Timing, entrances, cast availability, garments, budget and schedule are unknown. Morgan Lee approves paper drafts; each writer corrects their own. No real rehearsal, expense, alteration or schedule change is authorized.",
+    "taskA": {
+      "title": "Track A · Costume attendant",
+      "instruction": "Costume attendant. Identify River's blue jacket and red coat in their respective scenes. Propose one paper check or preparation question for each entry and one question about Sage's blank. Explain why quick-change feasibility is unknown, and identify who approves and who corrects the draft."
+    },
+    "taskB": {
+      "title": "Track B · Producer or director",
+      "instruction": "Producer or director. Ask one continuity or staging question about River and one coordination question about Sage. Request information on paper from a relevant department without inventing a time, budget or final decision. Explain why the grid alone cannot establish a workable schedule, and identify the approver and corrector."
+    },
+    "rubricTitle": "Check",
+    "rubricHeading": "Review",
+    "rubricPassRule": "Meet common and chosen-track checks.",
+    "rubricItems": [
+      "Common: Address Lee, cite FAU and role task, state three of four cells filled and one blank, name two unknowns, explain blank is not proof of a missing garment, and authorize no activity.",
+      "Track A: Identify River’s blue jacket and red coat by scene, give one check for each and one Sage question, explain why quick-change feasibility is unknown, and distinguish approval from correction.",
+      "Track B: Ask one River continuity or staging question and one Sage coordination question, request department information, explain why schedule feasibility is unknown, and distinguish approval from correction."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Morgan, FAU's costume plot uses character and scene columns; O*NET lists preparing dressing lists and costume checks. Three of four invented cells are filled and one is blank. For River's Scene 1 blue jacket, can wardrobe confirm the entry identifies the intended garment? For the Scene 2 red coat, can it confirm the correct item and condition? Does Sage appear in Scene 2, and if so what should be recorded? The blank does not prove a garment is missing. Transition time and entrances are unknown, so this grid cannot establish quick-change feasibility. You approve this paper draft and I correct it; no real fitting, alteration or rehearsal is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Morgan, the FAU form organizes characters by scene, and O*NET describes producers and directors discussing production details with crew. Three of four invented cells are filled and one is blank. How should River's change from the blue jacket to the red coat fit the scene's continuity or movement? Who can confirm Sage's Scene 2 appearance and any costume entry? I propose asking wardrobe for those details on paper. The blank does not prove a garment is missing; cast availability and the production schedule are unknown, so the grid cannot establish a workable schedule. You approve the paper draft and I correct it; it authorizes no real change or expenditure."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Costume Attendants",
+        "href": "/en/career/jobs/costume-attendants"
+      },
+      {
+        "label": "Producers and Directors",
+        "href": "/en/career/jobs/producers-and-directors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "How should I compare the pay structure of these careers?",
+      "answer": "May 2025 employee medians were $50,400 for costume attendants and $90,360 for producers and directors; the $39,960 difference is not an offer. First, separate guaranteed hourly or day rates from possible overtime, allowances, benefits and negotiated bonuses for each role; OEWS excludes employer benefits and overtime premiums and does not reveal a standard compensation mix. Second, ask how garment responsibility, supervised fitting or change coordination affect wardrobe rates, and how production scope, budget responsibility or experience affect a producer/director grade or bonus; confirm written criteria without assuming a raise. Third, compare same-city, similar-level offers using guaranteed paid days and hours, rate, training cost and expected gaps; annualized rates alone can mislead. Fourth, ask whether a new wardrobe worker can progress from routine errands to supervised costume checks and dressing lists, and whether a junior production worker can contribute reviewed scene notes or scheduling inputs; check paid training, feedback and who assigns those core deliverables. These are questions to investigate, not guarantees of promotion."
+    },
+    {
+      "id": "2",
+      "question": "Is the 10th percentile a starting wage?",
+      "answer": "No. Percentiles describe the distribution of employee wages across workers, not an entry-level salary scale. Ask for the actual starting rate, paid training, guaranteed days and overtime terms. A short project can leave unpaid gaps even when its quoted day rate seems high. Ask how garment maintenance, fitting responsibility and quick-change coordination affect wardrobe pay; ask separately how production scope, budget responsibility and experience affect a producer/director offer. Confirm whether the employer uses a grade, negotiated rate or bonus and its written criteria; greater responsibility does not guarantee an increase."
+    },
+    {
+      "id": "3",
+      "question": "How do employer and location change earnings?",
+      "answer": "Rates and available paid days vary by production, market, role and experience. Compare offers for similar duties, include travel and materials, and distinguish employee wages from independent work. National figures cannot establish a particular theater, film or television contract."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare five years of pay?",
+      "answer": "Write down each route’s net tuition, materials, borrowing costs, paid start date, guaranteed days and realistic gaps. Calculate annual cash using stated rates and days, subtract expenses and loan payments, and vary uncertain future work. The result is a scenario, not a forecast from occupational medians. For growth, ask whether a new wardrobe hire can observe an approved costume check and later produce a supervised dressing list, or whether a junior production worker can help prepare reviewed scene notes and scheduling inputs. Ask who provides feedback, when responsibilities expand and whether training is paid; a role limited indefinitely to repetitive errands may not build the desired portfolio."
+    },
+    {
+      "id": "5",
+      "question": "Can AI replace wardrobe or production judgment in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize a document in its chat pane, according to Microsoft; access depends on the license and organization settings. A production team could use a summary as an index to a written costume or scheduling note, then compare it with the original record. People must check performer permissions, garment needs, timing and the actual production plan. A generated summary neither approves a performance nor predicts either career’s disappearance."
+    },
+    {
+      "id": "6",
+      "question": "Do these jobs require a state license?",
+      "answer": "These sources do not establish a universal adult occupational license for either title. California and New York impose requirements on covered employers and minor performers in certain productions, with scope and exceptions; verify the actual project with the state authority."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "Costume attendant tasks",
+          "href": "https://www.onetonline.org/link/details/39-3092.00"
+        },
+        {
+          "label": "Producer and director tasks",
+          "href": "https://www.onetonline.org/link/details/27-2012.00"
+        },
+        {
+          "label": "Costume wages",
+          "href": "https://www.onetonline.org/link/localwages/39-3092.00"
+        },
+        {
+          "label": "Producer and director wages",
+          "href": "https://www.onetonline.org/link/localwages/27-2012.00"
+        },
+        {
+          "label": "BLS producers and directors",
+          "href": "https://www.bls.gov/ooh/Entertainment-and-sports/producers-and-directors.htm"
+        },
+        {
+          "label": "Microsoft: summarize a document with Copilot in Word",
+          "href": "https://support.microsoft.com/en-us/word/copilot/create-a-summary-of-your-document-with-copilot-in-word"
+        }
+      ]
+    },
+    {
+      "id": "production",
+      "title": "Production form and state sources",
+      "links": [
+        {
+          "label": "FAU costume plot",
+          "href": "https://wise.fau.edu/~shorrock/k/cos-plot.pdf"
+        },
+        {
+          "label": "California employer permit",
+          "href": "https://www.dir.ca.gov/dlse/Entertainment-Permit-to-Employ-Minors.htm"
+        },
+        {
+          "label": "California minor work permit",
+          "href": "https://dir.ca.gov/dlse/EWPRequirements.html"
+        },
+        {
+          "label": "New York employer responsibilities",
+          "href": "https://dol.ny.gov/employers-child-performers-responsibilities"
+        },
+        {
+          "label": "New York regulations summary",
+          "href": "https://dol.ny.gov/summary-child-performer-regulations"
+        },
+        {
+          "label": "FAU costume log",
+          "href": "https://wise.fau.edu/~shorrock/k/cos-log.pdf"
+        },
+        {
+          "label": "FAU construction checklist",
+          "href": "https://wise.fau.edu/~shorrock/k/cos-csck.pdf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,657 @@
+{
+  "pairId": "cartographers-and-photogrammetrists-vs-database-architects",
+  "locale": "zh-CN",
+  "title": "制图师与摄影测量师 vs 数据库架构师：两个同名公园，谁画清楚，谁保证不串数据",
+  "shortTitle": "制图师与摄影测量师 vs 数据库架构师",
+  "description": "通过同名公园的地图和空间数据库，比较中国大陆制图与数据库架构的工作成果、技术门槛、上线责任、薪酬和试做。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "两个区各有一个叫“人民公园”的地方。制图师要让人一眼看懂自己去哪一个，数据库架构师要让系统从存储到查询都不会把它们当成同一个。前者要交一份得体、可核的地图；后者要交一套经得住新增数据和系统变更的设计。",
+    "roleA": {
+      "badgeTitle": "制图师与摄影测量师",
+      "riasecLabel": "霍兰德 CIR",
+      "aliases": "招聘样本可见地图工程师与航测内外业工程师",
+      "keywords": "比例尺、坐标参考系、地图标注、正射影像、图签"
+    },
+    "roleB": {
+      "badgeTitle": "数据库架构师",
+      "riasecLabel": "霍兰德 CIE",
+      "aliases": "可按数据库架构、平台数据库设计等职责定位岗位",
+      "keywords": "主键与外键、事务、索引、模式变更、迁移回滚"
+    },
+    "interviewBoundaryTitle": "投递前先问这两件事",
+    "interviewBoundaryQuestions": [
+      "同名公园在手机图上挤在一起，是新人调整标注和比例尺，还是要画主键、空间索引和迁移方案？",
+      "如果地图和搜索服务都使用这个库，双系统兼容、变更风险和发版撤回分别谁批准，新人在什么步骤参与？"
+    ],
+    "riasecBoundaryNote": "费马兴趣向量前三轴描述活动偏好。整理资料与研究问题两边都用得上。制图多一层空间表达判断，架构多一层跨业务长期约束，不能从兴趣推出能力或岗位权限。"
+  },
+  "topology": {
+    "title": "同名公园从坐标条目走到一个可用的搜索结果",
+    "summary": "公园点位和名称都是资料的一部分，地图要让读者区分位置，数据库要在名称变化后依旧保留相同实体的历史。",
+    "ariaLabel": "制图师与摄影测量师和数据库架构师的交付流程",
+    "leftZoneTitle": "制图师与摄影测量师",
+    "leftSteps": [
+      {
+        "title": "核验地物身份",
+        "detail": "对照影像或测量成果、地图图层与管理资料，确认一个实体对应哪块地和哪个行政区。"
+      },
+      {
+        "title": "安排图面表达",
+        "detail": "选目的比例尺与标注层级，测试同名地物附近加区名会不会遮住重要路口。"
+      },
+      {
+        "title": "交地图和证据",
+        "detail": "附地物来源、图层版本、坐标参考和调整日志；无法确认的名称进入待核。"
+      }
+    ],
+    "centerZoneTitle": "稳定地物标识",
+    "upperBridge": {
+      "title": "地图提供错误样例",
+      "line1": "同名记录和水平特征",
+      "line2": "明确误合并在哪层出现"
+    },
+    "lowerBridge": {
+      "title": "架构反馈数据契约",
+      "line1": "稳定主键、参考系与索引",
+      "line2": "说明迁移窗口和异常去向"
+    },
+    "rightZoneTitle": "数据库架构师",
+    "rightSteps": [
+      {
+        "title": "建实体与约束",
+        "detail": "地物编号作为标识，名称可重复且可变化。道路、公园入口和关联关系分别建模。"
+      },
+      {
+        "title": "验证访问与更新",
+        "detail": "给名字搜索、限定片区和窗口查询分别提出候选索引策略，先用代表查询看计划并跟预期结果比较。"
+      },
+      {
+        "title": "评估迁移和回滚",
+        "detail": "确认旧客户端兼容、新旧读者验收、事务边界及旧版本恢复读写条件。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "一张表看懂两份工作的区别",
+    "summary": "地图一眼可区分，与数据库一条记录只对应一个实体，是两个验收目标。投递前先问第一份交付物由谁接手，工作偏项目出图或平台评审会更清楚。",
+    "roleAColumn": "制图师与摄影测量师",
+    "roleBColumn": "数据库架构师",
+    "expandButtonLabel": "展开其余 3 行",
+    "collapseButtonLabel": "收起补充对照",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "核心交付",
+        "roleA": "有用途、图层、比例尺、图例和质量记录的地图或空间产品，能看见图面和源地物数据的联系。",
+        "roleB": "一组业务实体及关系、数据库约束、索引选择与迁移设计，把更新、查询、兼容和恢复放在同一计划里。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "雇主与周期",
+        "roleA": "测绘单位、地图服务或规划设计项目。例如公开样本中，有地图工程师做航片和卫星图、矢量化以及成果验收。工作随项目生产检查和交图推进。",
+        "roleB": "平台软件、地理信息服务、政企应用或内部IT团队可有同类岗位。架构设计随业务扩展、基础设施容量和兼容迁移动，承担范围应看入职负责人。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一线工具与材料",
+        "roleA": "QGIS 用来叠加核对地物，打印布局试比例尺和标注。坐标参考系标注准确，才可判断地物图层位置能否同画。",
+        "roleB": "PostgreSQL、PostGIS 作为学习场景，主键和外键表达身份与关系，GiST 可支持特定空间查询。迁移评审还要有样本数据、兼容路径和回滚边界。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "签审范围",
+        "roleA": "地物编辑完成后由项目校审或项目负责人按程序确认，投向公开使用的地图按法规和例外判断是否送审。",
+        "roleB": "设计评审和变更批准可能由不同人负责。只有任务授权覆盖的人员执行数据库变更。地图发布资格由地图链另查，库结构的批准不代替它。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "环境与劝退代价",
+        "roleA": "细调标注、反复校对视觉遮挡、对照不同版次，交付期有返图。兼外业项目还需接受现场或驻地。",
+        "roleB": "改一个字段可能牵涉多个团队，评审卡住就要在容量、交付与恢复之间协调。遇迁移窗口及故障值班，跟一般写代码的日常完全不同。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "入行分水岭",
+        "roleA": "先做一张可追溯的多层图，说明你为何保留或隐藏某个同名标注。相关学历基础和项目工作经历以实际招聘为准。",
+        "roleB": "从开发、数据工程或数据库运维切入者，可拿历史事故复盘、空间查询设计和一次兼容变更做作品。纯画模型不足以展示受约束的权衡。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "变更怎么算完成",
+        "roleA": "名字和位置先逐个确认，地图在目标比例尺看得清，原地物版本依然能找到，输出格式满足验收方。",
+        "roleB": "用例须覆盖重名、改名和删除边界；验证老调用方结果、迁移前后记录一致性及授权操作记录，证明反向动作实际可执行。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "发展方向",
+        "roleA": "可深化摄影测量、专题地图与地理空间质量，也可往空间数据库开发走。补齐关键处在数据模型、查询与变更。",
+        "roleB": "可深化空间、多租户或跨业务数据库设计，以及架构评审。若只盯指标表历史和计算流程，另查岗位是否偏数据仓库。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "公园同名导致查询少了一条，怎样分别修图和修库",
+    "summary": "移动端地图漏了一项公园搜索结果。先用固定编号验证展示和存储，再决定如何恢复。同名这件事可以从地图和数据库两头留下不同的证据。",
+    "triggerLabel": "交接触发：",
+    "triggerBody": "模拟图层 V3 有公园 P17 位于东区、P42 位于西区，两者同名。新图拟用1∶10,000，变更草案却把名称作主键，地区空间坐标参考来源未知。图面负责人批改图、制图员执行；数据库变更负责人批准迁移、授权数据库工程师执行。",
+    "triggerCaveat": "以下为桌面模拟项目。角色分工只用于示范本次交接。",
+    "rows": [
+      {
+        "stage": "回查标注和边界",
+        "roleLabel": "制图师与摄影测量师",
+        "tone": "roleA",
+        "verifiedFacts": "图层V3确有两条同名记录，行政区不同，编号不同。",
+        "openGaps": "坐标来自何种参考系，同名在目标比例尺的标签是否遮挡。",
+        "actionAndApproval": "制图员交图例、标注和参考系补证单给图面负责人，负责人批改图，制图员执行。"
+      },
+      {
+        "stage": "回查数据身份",
+        "roleLabel": "数据库架构师",
+        "tone": "roleB",
+        "verifiedFacts": "名称作主键会冲突，P17与P42可分别识别。",
+        "openGaps": "现有引用还把名称当唯一条件吗，空间索引策略和旧查询如何验证。",
+        "actionAndApproval": "记录双记录用例、旧客户端和回退步骤交数据库变更负责人，审批后获授权工程师才执行迁移。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "什么条件下可以继续交付",
+    "recoveryAcceptanceCriteria": "图面恢复前，两处有可分辨标注且对应不同编号，附版号和源图，参考系核明后再交准确位置。库侧须稳定存两条，核同名合法、关联不丢；经兼容验证、基线保存与回滚演练才进入获批窗口。",
+    "defenseLayerNote": "事务回退能撤销该事务中的数据库更新。发送通知、地图缓存、导出文件等其他系统要各有补偿办法，不能借数据库术语许诺全部撤回。"
+  },
+  "payAndCerts": {
+    "title": "工资、入行和证照怎么比较",
+    "summary": "制作有使用场景的地图和设计长期可维护的数据库，计薪可参考不同的交付与责任，行业平均值只给背景。",
+    "salaryHeading": "先读统计口径，再看实际合同",
+    "salaryBody": "国家统计局2025年全国规上企业分行业分岗位年平均工资表，以就业人员工资总额除以平均人数，单位为税前人民币元／人年。科学研究和技术服务业专业技术人员为172,877元，信息传输、软件和信息技术服务业同列为275,504元。两个全国行业代理同期同单位，以雇主主营活动归类。同一个门类雇主下没有两套数。两组均值不能相减当两岗工资差。\n\n地图岗位可由固定月薪、项目质量奖励、外业或驻场津贴构成。明示奖励以交件、验收或回款哪个节点为准，把带校审或驻现场的工作责任列清。数据库岗位可由固定月薪、职级绩效、架构项目和待命补偿构成。是否认容量规划、变更评审或带团队要见实际定级规则。\n\n比较书面Offer时先对齐同城同级及雇佣方式，分开记录试用期、固定计薪月数和浮动绩效。制图侧把驻场、周末补测和差旅支出算进去；架构侧把夜间发布、故障待命和调休算进去。用能保证兑现的现金单列家庭支出预算。",
+    "certs": [
+      {
+        "name": "测绘资质与个人注册",
+        "officialScope": "地图编制、摄影测量与遥感、地理信息系统工程是测绘资质不同专业类别。注册测绘师的资格和注册另行核验。",
+        "workplaceBoundary": "单位承担具体受管业务看资质，个人按聘用、注册、项目文件和签审授权逐项核。平台岗位做数据库也应看工作是否落入测绘项目范围。",
+        "verificationTips": "给出目标单位业务类别和明确交付件，查许可范围、个人注册与文件签审人。",
+        "officialLinks": [
+          {
+            "label": "自然资源部测绘资质管理办法与分类分级标准",
+            "href": "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/202204/t20220407_2668845.html",
+            "note": "自然资办发〔2021〕43号，现行政府转载，专业类别与法人、人员、设备及质量条件。"
+          },
+          {
+            "label": "湖北自然资源厅2026年权责清单",
+            "href": "https://zrzyt.hubei.gov.cn/fbjd/xxgkml/qzqd/202606/t20260625_5964446.shtml",
+            "note": "注册测绘师注册审批条目。区分个人资格、聘用单位和注册审批。"
+          }
+        ]
+      },
+      {
+        "name": "公开地图审核",
+        "officialScope": "公开地图按规定报送有审核权主管部门，部分内容简单的地图依规定除外。",
+        "workplaceBoundary": "项目内部校审独立于法定地图审核。数据库迁移审批再完整，也不能为出版或公开地图提供审图号。",
+        "verificationTips": "说明成品是内部图、公开地图或其他成品，走官方办事指南看申报与例外。",
+        "officialLinks": [
+          {
+            "label": "自然资源部地图审核办事指南",
+            "href": "https://gjzwfw.www.gov.cn/fwmh/item/v3/item_11100000MB032716991000115035000.do",
+            "note": "设定依据及办事问答。公开地图及例外、试制样图、送审与主管部门决定。"
+          }
+        ]
+      },
+      {
+        "name": "城市 GIS 设计与数据库工具",
+        "officialScope": "GB/T 18578—2025是城市地理信息系统设计的推荐性现行标准。数据库约束及索引还取决于实际产品规范。",
+        "workplaceBoundary": "架构评审要交能复查的模型、迁移和恢复材料。知道产品术语可以展示技术理解，不等于获准操作生产数据库。",
+        "verificationTips": "问样例岗位真实生产权限和审批负责人，确认招聘的知识要求与入职授权如何衔接。",
+        "officialLinks": [
+          {
+            "label": "城市地理信息系统设计规范现行信息",
+            "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=667317F0FDC870DA0867645519129183",
+            "note": "GB/T 18578—2025，2025-09-01实施。推荐性。状态页不用于引述未读取条款。"
+          },
+          {
+            "label": "PostgreSQL 19 约束手册",
+            "href": "https://www.postgresql.org/docs/19/ddl-constraints.html",
+            "note": "主键唯一及非空、外键参照完整性，纸面设计载体。"
+          },
+          {
+            "label": "PostgreSQL 19 索引类型手册",
+            "href": "https://www.postgresql.org/docs/19/indexes-types.html",
+            "note": "B-tree、GiST等访问方法可用于不同数据和查询，不能仅凭索引名估计响应。"
+          },
+          {
+            "label": "PostgreSQL 19 事务手册",
+            "href": "https://www.postgresql.org/docs/19/tutorial-transactions.html",
+            "note": "事务边界、回滚及保存点。不能保证业务通知或文件导出随数据库事务撤销。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿一份脱敏交付件核对岗位",
+    "interviewChecklistQuestions": [
+      {
+        "label": "成果动作",
+        "question": "岗位写地图建库时，前两个月会主做图上表达、数据加载，还是有权拟数据库约束和变更方案？"
+      },
+      {
+        "label": "质量归属",
+        "question": "同名地图对象造成搜索遗漏时，哪位负责人拍板标注、标识和查询的各自修复？"
+      },
+      {
+        "label": "发布保障",
+        "question": "旧客户端仍用名称查单条时，架构岗位如何让业务确认变化，谁负责窗口和回退？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "技能和工作条件分开核对",
+    "summary": "想练读图和表达，还是想练模型和跨系统变更？用一次双方案讨论看你更想接哪一份任务。",
+    "skillsHeading": "技能是否想练",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "按比例尺读图",
+        "summary": "面对同名地物能给出图例和标签优先级，解释不同缩放层级下的取舍。",
+        "interviewQuestions": [
+          "实习时是否可参与地图样稿评审和修改？"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "设计独立标识",
+        "summary": "设计能保存同名实体的主键和关联方式，区分给人看的名称与系统识别键。",
+        "interviewQuestions": [
+          "项目如何处理历史上用名称连接的程序？"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleA",
+        "label": "追图层来源",
+        "summary": "能说明坐标参考系、来源日期、版次和输出用途，缺资料的格先标待核。",
+        "interviewQuestions": [
+          "坐标确认需联系项目方还是由质量岗复核？"
+        ]
+      },
+      {
+        "id": "skill-4",
+        "track": "roleB",
+        "label": "评审索引和回滚",
+        "summary": "给一个窗口查询写出可验证预期，迁移测试关注旧读者、新读者和撤回后结果。",
+        "interviewQuestions": [
+          "数据库变更有无并行读写、基线和撤回演练？"
+        ]
+      }
+    ],
+    "conditionsHeading": "工作条件是否能接受",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "细节返图",
+        "summary": "尺度、图例和标注密度每份图都要核。细碎返工是否能接受，练一张纸图就能看出一些。",
+        "interviewQuestions": [
+          "交图前需返几轮由什么人判断，是否有外业复核安排？"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "会议和协调",
+        "summary": "架构评审要让应用、运维和安全责任人同意能执行的方案，跨团队争议可能超出写代码时间。",
+        "interviewQuestions": [
+          "架构岗是提方案、审批，还是也承担最终执行？"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleA",
+        "label": "驻场与进度",
+        "summary": "兼内外业岗位可能需要到项目地确认资料和补测，出差报销也影响净收入。",
+        "interviewQuestions": [
+          "驻场安排和跨地成本怎样核算？"
+        ]
+      },
+      {
+        "id": "condition-4",
+        "track": "roleB",
+        "label": "夜间变更",
+        "summary": "系统只能在特定窗口改时，工作会和家庭安排冲突。提前了解值班、待命、升级机制与调休。",
+        "interviewQuestions": [
+          "变更负责人待命与现场执行如何轮转？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "同名公园在手机图上挤在一起，是新人调整标注和比例尺，还是要画主键、空间索引和迁移方案？",
+      "如果地图和搜索服务都使用这个库，双系统兼容、变更风险和发版撤回分别谁批准，新人在什么步骤参与？"
+    ],
+    "crossTrackNote": "空间数据库岗位可能跨到两边。分别核制图产量、变更义务和主要评价人，评估日常是否符合自己的取舍。",
+    "offlinePrintHint": "把两边最想看的评审材料写下来，一份地图质检件、一份迁移兼容说明即可。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟给两个同名公园一张交接单",
+    "summary": "任选一轨，五分钟完成。先用下面的离线卡，再用公开原件对照字段。只需纸笔。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公开原件：",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "桌面材料：",
+    "factSummarySegments": [
+      {
+        "text": "离线模拟卡同时参照主键约束和打印布局原件。图层V3截至6月1日有P17东区与P42西区两条同名“人民公园”。拟交图1∶10,000，坐标参考来源待核。在表样中，拟用名称作主键。图面负责人批准改图，制图员执行。数据库变更负责人批准迁移，授权数据库工程师执行。只做纸面提议，两条记录都要保留。"
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "PostgreSQL 19 约束手册",
+        "href": "https://www.postgresql.org/docs/19/ddl-constraints.html",
+        "note": "主键唯一及非空、外键参照完整性，纸面设计载体。"
+      },
+      {
+        "label": "QGIS 3.44 打印布局手册",
+        "href": "https://docs.qgis.org/3.44/en/docs/user_manual/print_layout/overview_layout.html",
+        "note": "打印布局可设置地图、图例、比例尺等组件，现场来源与地物表达仍须核验。"
+      }
+    ],
+    "taskA": {
+      "title": "写同名公园的地图标注条",
+      "instruction": "注明版次、时点、条数与图面尺度。各写一条带区名及稳定编号的标注，写参考系补证字段和谁接收、批改图、执行。"
+    },
+    "taskB": {
+      "title": "写实体约束和验收条",
+      "instruction": "注明版次、时点和条数，写名称限制、建议主键和一个验收用例。坐标状态单列，写变更批准人与执行人。"
+    },
+    "rubricTitle": "每轨检查四项",
+    "rubricHeading": "核对交件",
+    "rubricPassRule": "任选一轨，共用两项加所选轨两项全部满足即可。",
+    "rubricItems": [
+      "共用：图层V3截至6月1日，两条同名记录都保留。",
+      "共用：坐标参考来源未知，不能声称地物坐标或空间索引结果已验证。",
+      "A轨：注明1∶10,000和两个区名及编号，说明标注怎么区分。",
+      "A轨：来源、参考系和版本交图面负责人，获批后制图员执行。",
+      "B轨：保留同名，按编号设计主键；验收同名查询能返回两个不同编号。",
+      "B轨：变更负责人批准迁移，授权数据库工程师执行。"
+    ],
+    "sampleAnswerALabel": "甲线样答：",
+    "sampleAnswerA": "V3截至6月1日两条均保留。1∶10,000图上分别标人民公园·东区对应P17和人民公园·西区对应P42。坐标参考来源未核，将来源、参考系及图层版本交图面负责人审核并批准改图，制图员执行，补齐前位置不得写已验证。",
+    "sampleAnswerBLabel": "乙线样答：",
+    "sampleAnswerB": "V3截至6月1日保留两条，名称可重复，主键选P17、P42所用的稳定编号。验收查人民公园能返回两个不同编号。坐标参考来源仍待核，空间结果未验证。将方案交数据库变更负责人批准，授权数据库工程师执行迁移。"
+  },
+  "tools": {
+    "title": "按你现在卡住的问题选工具",
+    "summary": "看兴趣、核对工作方式、换一对职业、记面试行动，任选一个符合当前进度的入口。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "兴趣探索",
+        "meta": "60题",
+        "tone": "accent",
+        "title": "霍兰德职业兴趣测试",
+        "description": "探索对空间图形、数据组织和复杂问题各自的兴趣。",
+        "purposeHint": "方向未定时选这一项",
+        "ctaLabel": "看兴趣偏好",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "94题",
+        "tone": "roleA",
+        "title": "职业测试",
+        "description": "比较项目返图和架构评审两类工作方式能否接受。",
+        "purposeHint": "已有方向但工作方式拿不准",
+        "ctaLabel": "探索工作方式",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "候选对照",
+        "meta": "双岗",
+        "tone": "roleB",
+        "title": "比较另外两个岗位",
+        "description": "如果你已锁定GIS开发和数据库运维，换成实际在投的候选。",
+        "purposeHint": "已有两岗时用对比工具",
+        "ctaLabel": "打开职业对比",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "行动记录",
+        "meta": "工作表",
+        "tone": "neutral",
+        "title": "职业探索工作表",
+        "description": "记下重名用例、回滚条件和面试想看的质量记录。",
+        "purposeHint": "准备面试或作品验证时使用",
+        "ctaLabel": "记录验证问题",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "看两份职业档案",
+    "profileLinks": [
+      {
+        "label": "制图师与摄影测量师",
+        "href": "/zh/career/jobs/cartographers-and-photogrammetrists"
+      },
+      {
+        "label": "数据库架构师",
+        "href": "/zh/career/jobs/database-architects"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "role",
+      "question": "学了PostGIS，还需要学制图吗？",
+      "answer": "如果交付空间查询和数据库模型，先把坐标参考系、实体约束和索引弄清。如果要交给使用者可读地图，还要掌握比例尺、标注和图例。用一个同名对象测试你会负责的产出，就能判断培训重心；同一工程里两套技能可能都出现。"
+    },
+    {
+      "id": "salary",
+      "question": "地图岗位与数据库架构岗位的收入在面试时怎么查？",
+      "answer": "地图团队谈固定薪酬、验收奖金和外业条件，平台团队谈职级绩效、变更窗口及待命补偿，比例以书面Offer为准。问定级是否计入独立审图、容量评估或恢复演练，辨别纯抄图、纯配表且无评审参与的岗位。把同城同级保证收入、按期兑现的奖金、项目额外支出和实际工时并列比较。"
+    },
+    {
+      "id": "cert",
+      "question": "制图岗有个人证书，是否就能独自发布地图？",
+      "answer": "证书可用于核个人资历，发布须看单位受管范围、成品用途和审核流程。项目内部出一张图，也应读授权和资料使用条件；对外公开须逐项核适用审核和例外。用同一个实际项目问谁制作、谁校核、谁送审、主管部门如何确认。"
+    },
+    {
+      "id": "ai",
+      "question": "2026年，数据库和制图能自动完成哪些？",
+      "answer": "QGIS布局可以复用模板，PostgreSQL可以依据你设定的约束拦下一条冲突记录。约束会严格照定义处理，定义不贴合业务时甚至会拦错。去哪里核重名对象身份、什么索引能满足真实负载、是否发布迁移，仍要由相应负责人结合证据决定。"
+    },
+    {
+      "id": "career",
+      "question": "从地图数据处理转数据库架构要补哪三项？",
+      "answer": "优先补实体关系与约束、查询验收、兼容迁移。先为一张地图画对象与引用，再准备重名、改名和缺指向三个测试，最后写清旧调用方怎样不中断。能讲清回滚边界，比会更多格式转换命令更接近架构交付。"
+    },
+    {
+      "id": "gis",
+      "question": "GIS系统设计规范适用于所有数据库项目吗？",
+      "answer": "它适用于城市地理信息系统相应设计场景。若目标是通用业务数据库，仍需根据访问方式、数据库产品和组织变更规则设计。每次看见“GIS平台”先看交付是需求和设计、建库迁移、地图应用或全部，对应责任不会从标准标题自动生成。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "evidence-1",
+      "title": "制图场景、分工与审签",
+      "links": [
+        {
+          "label": "自然资源部测绘资质管理办法与分类分级标准",
+          "href": "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/202204/t20220407_2668845.html",
+          "note": "自然资办发〔2021〕43号，现行政府转载，专业类别与法人、人员、设备及质量条件。"
+        },
+        {
+          "label": "自然资源部地图审核办事指南",
+          "href": "https://gjzwfw.www.gov.cn/fwmh/item/v3/item_11100000MB032716991000115035000.do",
+          "note": "设定依据及办事问答。公开地图及例外、试制样图、送审与主管部门决定。"
+        },
+        {
+          "label": "湖北自然资源厅2026年权责清单",
+          "href": "https://zrzyt.hubei.gov.cn/fbjd/xxgkml/qzqd/202606/t20260625_5964446.shtml",
+          "note": "注册测绘师注册审批条目。区分个人资格、聘用单位和注册审批。"
+        },
+        {
+          "label": "QGIS 3.44 打印布局手册",
+          "href": "https://docs.qgis.org/3.44/en/docs/user_manual/print_layout/overview_layout.html",
+          "note": "打印布局可设置地图、图例、比例尺等组件，现场来源与地物表达仍须核验。"
+        },
+        {
+          "label": "武汉公开实习见习招聘样本",
+          "href": "https://rsj.wuhan.gov.cn/wechat/zpxx/sxjx/202401/t20240131_2353969.html",
+          "note": "2024-01-31，第44家单位的测绘内外业、航测、地图工程师岗位。用于工具、岗位名称、任务与外业要求的存在性证据。"
+        },
+        {
+          "label": "中国就业网关于职业分类大典数字职业的编号表",
+          "href": "https://chinajob.mohrss.gov.cn/h5/c/2022-10-28/363399.shtml",
+          "note": "表列摄影测量与遥感工程技术人员、地图制图工程技术人员和GIS工程技术人员。中国分类与固定slug不做一对一等同。"
+        },
+        {
+          "label": "2026年北京市测绘单位质量监督检查通知",
+          "href": "https://ghzrzyw.beijing.gov.cn/zhengwuxinxi/tzgg/sj/202607/t20260724_4783915.html",
+          "note": "检查范围、项目质检、实地核查与异议。地方行政质检和项目内部互检分开。"
+        },
+        {
+          "label": "武汉大学测绘学院简介",
+          "href": "https://www.sgg.whu.edu.cn/xygk/xyjj.htm",
+          "note": "学科与人才培养例证。摄影测量与遥感、地图制图学与地理信息工程。不用于判定统一学历门槛。"
+        },
+        {
+          "label": "人社部、自然资源部颁布摄影测量员等职业技能标准",
+          "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/202112/t20211227_431372.html",
+          "note": "职业编号4-08-03-02。确认标准对象，不能当地图审核或自动聘任。"
+        }
+      ]
+    },
+    {
+      "id": "evidence-2",
+      "title": "架构技术与标准",
+      "links": [
+        {
+          "label": "城市地理信息系统设计规范现行信息",
+          "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=667317F0FDC870DA0867645519129183",
+          "note": "GB/T 18578—2025，2025-09-01实施。推荐性。状态页不用于引述未读取条款。"
+        },
+        {
+          "label": "PostgreSQL 19 约束手册",
+          "href": "https://www.postgresql.org/docs/19/ddl-constraints.html",
+          "note": "主键唯一及非空、外键参照完整性，纸面设计载体。"
+        },
+        {
+          "label": "PostgreSQL 19 索引类型手册",
+          "href": "https://www.postgresql.org/docs/19/indexes-types.html",
+          "note": "B-tree、GiST等访问方法可用于不同数据和查询，不能仅凭索引名估计响应。"
+        },
+        {
+          "label": "PostGIS 数据管理手册",
+          "href": "https://www.postgis.net/docs/using_postgis_dbmanagement.html",
+          "note": "空间数据模型、SRID、几何验证与空间索引。说明空间建库机制。"
+        },
+        {
+          "label": "PostGIS ST_Transform 手册",
+          "href": "https://postgis.net/docs/ST_Transform.html",
+          "note": "描述坐标转换与仅设置空间参考标识的区分。用于数据定位审核。"
+        },
+        {
+          "label": "PostgreSQL 19 事务手册",
+          "href": "https://www.postgresql.org/docs/19/tutorial-transactions.html",
+          "note": "事务边界、回滚及保存点。不能保证业务通知或文件导出随数据库事务撤销。"
+        },
+        {
+          "label": "起草单位对地理信息建库规范的发布说明",
+          "href": "https://www.csms.org.cn/csms/mh/page/pageview.aspx?id=e7e27cfd-f7d1-4071-b2dc-0fd4e2f27d5d",
+          "note": "2025-06-16，范围段列数据内容、组织、设计、建库、验收与运维。不是分析仓库定义。"
+        },
+        {
+          "label": "PostgreSQL 19 查询计划手册",
+          "href": "https://www.postgresql.org/docs/19/using-explain.html",
+          "note": "14.1，用当前数据库估算和示例说明计划读法。不能用索引名或示例表现替代真实环境验证。"
+        },
+        {
+          "label": "O*NET 数据库架构师职业任务参照",
+          "href": "https://www.onetonline.org/link/details/15-1243.00",
+          "note": "美国职业资料，概要说明企业数据库、仓库、查询与安全标准，不能外推中国授权或薪资。"
+        }
+      ]
+    },
+    {
+      "id": "evidence-3",
+      "title": "工资背景",
+      "links": [
+        {
+          "label": "国家统计局2025年城镇单位工资公报",
+          "href": "https://www.stats.gov.cn/sj/zxfbhjd/202605/t20260515_1963707.html",
+          "note": "2026-05-15发布。第三部分表7和附注。税前工资总额除平均就业人数，元／人年。企业代理，按主营活动查门类。"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "四周桌面练习",
+    "title": "四周做两种能被同伴复核的作品",
+    "summary": "选一边，用QGIS和数据库官方手册里的结构。每轨自建以下练习图或记录，用纸面即可。不要接入业务库或公开发布。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "制图师与摄影测量师",
+        "badge": "制图作品",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "读QGIS布局手册。画五行五列格网，每格设为二百米；A11和A12分别落在左上和右下格，同名春园。画1∶5,000与1∶10,000两种标注版，两处分别标区名。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "为第1周两记录做源版本、参考系和变更栏。A11设为纸面格网甲版，A12标来源知、参考系待核，不能据此写精确位置。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "用第1周两版样图各加一条沿中线的路名。把三项检查写成图面质量单，分别核图例遮挡、同名歧义和位置来源，检查员两版都要能复现。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "整合前3周，做一页内部项目评审说明。逐项列两项能交用途和A12的待核事项，区分制图修改提议与评审批准。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "数据库架构师",
+        "badge": "对照岗位作品",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "读PostgreSQL约束手册。自制公园P1和P2，名称均为春园，入口E1指P1、E2指P2。为新增重名、P1改名和删除P2但保留E2写约束与预期结果。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "沿用P1、P2，各在纸面格网放一点，分别取(1,1)与(4,4)。读PostGIS索引节，设计两条候选查询路径，写坐标落在0至2的正方形预期只得P1。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "给两条园记录方案加可空开放时间字段；模拟老客户端只读取编号名称、新客户端还读取开放时间。列两项兼容验证和旧数据备存、失败时点及暂停条件。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "沿用第3周方案。纸面逐项标记新增字段、事务中更新P1、提交后导出两行文件，说明提交前出错与导出后出错各如何处理。请同伴定位每个待重验结果。"
+          }
+        ]
+      }
+    ]
+  }
+}

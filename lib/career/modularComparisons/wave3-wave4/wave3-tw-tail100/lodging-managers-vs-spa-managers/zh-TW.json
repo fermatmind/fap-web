@@ -1,0 +1,635 @@
+{
+  "pairId": "lodging-managers-vs-spa-managers",
+  "locale": "zh-TW",
+  "title": "旅館營運主管 vs 芳療與美容會館主管：想管整館住客行程，還是把會館的每一席服務排好？",
+  "shortTitle": "旅館營運主管 vs 芳療與美容會館主管",
+  "description": "臺灣旅館營運主管與 SPA 芳療、美容會館主管怎麼選？比較住宿套裝改期、服務容量、會員制度和薪酬，再做五分鐘試做。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "客人想把週六住宿改成週日，也想把套裝裡的芳療挪過去。旅館看週日能不能留房，會館同時要有人、有空間，還要留場地周轉時間。喜歡連起住房、房務、櫃檯與客訴，先看旅館營運。願意把一張預約拆成空間、人力、服務品質與會員關係，先看芳療與美容會館主管。旅館內可能同時設有兩部門，應徵要看你主要負責整館入住，還是只對會館服務結果負責。",
+    "roleA": {
+      "badgeTitle": "旅館營運主管",
+      "riasecLabel": "何倫 ECS",
+      "aliases": "旅館營運主管、客務經理、飯店值班主管、館總經理",
+      "keywords": "房態、套裝方案、房務、PMS"
+    },
+    "roleB": {
+      "badgeTitle": "芳療與美容會館主管",
+      "riasecLabel": "何倫 ECS",
+      "aliases": "SPA 部門主管、美容會館店長、芳療主管、SPA 營運",
+      "keywords": "預約、服務容量、周轉時間、會員、定型化契約"
+    },
+    "interviewBoundaryTitle": "先問你管理哪一個不可重複使用的時段",
+    "interviewBoundaryQuestions": [
+      "旅館要掌握全館房量與預算，還是以客務、訂房及日班調度為主？",
+      "會館主管要親自服務、帶訓和排班的比例怎麼分？同時遇到多筆改期誰核？"
+    ],
+    "riasecBoundaryNote": "何倫碼取自本站職業興趣向量前三項。用它整理想嘗試的工作活動，應徵條件、任用資格和工作能力另行確認。"
+  },
+  "topology": {
+    "title": "同一份套裝，按兩套資源更新",
+    "summary": "旅館看空房、房價和套裝條件；會館看服務人員、空間和緩衝。兩邊可以暫留選項，必須經有權責的人及住客確認才同步更新。",
+    "ariaLabel": "旅館營運主管和芳療與美容會館主管的工作交接",
+    "leftZoneTitle": "旅館營運主管",
+    "leftSteps": [
+      {
+        "title": "查住房與套裝",
+        "detail": "原日、房型、住房條件"
+      },
+      {
+        "title": "核意向日期的房態",
+        "detail": "可保留的量及須另批條件"
+      },
+      {
+        "title": "確認住客答覆",
+        "detail": "合成回覆，寫已改或暫留"
+      }
+    ],
+    "centerZoneTitle": "兩邊交接",
+    "upperBridge": {
+      "title": "旅館交改期需求",
+      "line1": "日期及可用資訊",
+      "line2": "套裝可重訂範圍"
+    },
+    "lowerBridge": {
+      "title": "會館回確認選項",
+      "line1": "人力及空間同時可用",
+      "line2": "待客人確認的時間"
+    },
+    "rightZoneTitle": "芳療與美容會館主管",
+    "rightSteps": [
+      {
+        "title": "查人力與空間",
+        "detail": "匹配服務人員、房間及預約"
+      },
+      {
+        "title": "另算周轉時間",
+        "detail": "包含進場和下段服務準備"
+      },
+      {
+        "title": "保留變更紀錄",
+        "detail": "會員條件、本人同意與下一手"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "住宿與會館都講服務，經營的容量不同",
+    "summary": "旅館可以只做客務或帶跨部門營運；芳療和美容會館可以是旅館內部、連鎖或獨立店。到了管理職，工作從親自服務延伸到人力、排程和價格例外。",
+    "roleAColumn": "旅館營運主管",
+    "roleBColumn": "芳療與美容會館主管",
+    "expandButtonLabel": "展開三列",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "id": "row-0",
+        "dimension": "每天交什麼",
+        "roleA": "讀抵離館、房態和房務交班，核住客要求、班次與是否能承諾。整館工作還可能看營收與成本，一條住宿改期會牽到房型和其他服務。",
+        "roleB": "用預約、人員能力、空間及耗材安排服務。交留存的預約、衛生分工、帶訓與會員服務紀錄；顧客改期時，要能分辨已付款、未使用與是否可退。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-1",
+        "dimension": "住宿部門與飯店 SPA",
+        "roleA": "住宿主管掌握前台、房務、旅館管理系統及客務回覆。旅館內部 SPA 有自己的服務與名額，訂房已改只代表住宿流程走了一步。",
+        "roleB": "飯店 SPA 需和訂房、櫃檯及其他部門交換獲准資訊。顧客可看到飯店公布的開放服務，實際仍要查適用項及人力，回報最終可確認的時點。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "獨立會館與度假旅館",
+        "roleA": "度假住宿可遇套裝方案、連住、延後或團體預訂；整館負責人若管收益，還要解釋房量、價格政策和服務問題的關係。",
+        "roleB": "獨立店可需要排班、會員回訪、處理未使用服務與教新人。雇主發布的管理職可同時包括現場與訓練，但要按目標店身分核查。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "誰能核准與覆核",
+        "roleA": "晚到保留、換房、折讓或套裝改期依旅館授權。前台按最後核定的狀態更新，廚房或會館未確認的事若先答應，後續很難補。",
+        "roleB": "改期、退款和例外價格由會館權責人按契約處理，排班確認仍要核服務及衛生安排。一般芳療或美容管理職不延伸為醫療資格。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "雇主與週期",
+        "roleA": "可在商旅、度假旅館和連鎖館；忙碌時點可能集中於抵離館、活動與團體。旅館營運主管也可能和收益、設施及人事分開。",
+        "roleB": "可在飯店服務部門、美容會館、SPA 或連鎖門市。商圈、會員預約、顧客活動及假日會改變時段需求；具體班表以團隊實際規模核對。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "一線工具",
+        "roleA": "PMS、訂房紀錄、房態、房務工作板和住客交班。Oracle 房間管理說明可查房況分類，判斷仍要回現場確認。",
+        "roleB": "預約日曆、人員班表、服務空間與會員資料。Fresha 可變更預約，紀錄是否有正確人員、服務內容、隱私和時間需實際複核。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-6",
+        "dimension": "入行與轉任",
+        "roleA": "以具名徵才作比較：理想大地大廳櫃檯員列高中以上、可無經驗；JR 東日本大飯店台北客務主任則列專科及五年以上櫃檯經驗，須能帶訓排班。從客務轉管理，面試查是否能接收益報表、折讓核准與跨部門調度。",
+        "roleB": "礁溪老爺芳療師樣本列高中職以上、一年以上經驗；台北萬豪芳療中心主任樣本列大學以上、五年以上經驗，負責排班與帶訓。這是兩則聘用條件；由服務轉帶班時另查能否調度人力、覆核預約與追會員紀錄。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "要面對多種部門時程、站櫃檯、夜間交接與旅客臨時抱怨。整館也要顧現場設備及人力，工作量可能不會照客房數等比例變。",
+        "roleB": "看似重預約，一有缺班或服務延遲就須一起處理時間、顧客及員工。有些職務要輪站或親做服務，較多近身勞務；想做純管理需先查帶班比例。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "套裝週六改週日，為什麼要重做兩筆確認？",
+    "summary": "情境模擬：旅客請把住宿及一場芳療改日。週日有房，但是會館受人員與房間雙重限制。保留原訂單，按有效資訊回客人。",
+    "triggerLabel": "同意先查不等於兩邊訂單都改完：",
+    "triggerBody": "旅館盤點到週日有一間相同房型可暫留；會館早段只看到房間，另一位同等服務人員要下午才能承作。客人尚未確認新時段。",
+    "triggerCaveat": "以下時段、保留及費用是情境設計。實際住宿、會館服務與退款須依各自約定、適用規範以及確認人員處理。",
+    "rows": [
+      {
+        "stage": "核房型與方案",
+        "roleLabel": "旅館營運主管",
+        "tone": "roleA",
+        "verifiedFacts": "可從訂房紀錄查原日、原房型和暫留截止。",
+        "openGaps": "是否可改價或把原套裝整套順延，須查條款及對方可用。",
+        "actionAndApproval": "由旅館主管依權限回可暫留的房型，櫃檯留下未改狀態及下一檢查點。"
+      },
+      {
+        "stage": "核人力和場地",
+        "roleLabel": "芳療與美容會館主管",
+        "tone": "roleB",
+        "verifiedFacts": "週日早段有空間；下午有適當人員及可用空間。",
+        "openGaps": "客人是否接受改到下午仍待確認；也要留周轉。",
+        "actionAndApproval": "會館主管交可行選項與最晚確認時間，櫃檯可轉達，但先不登為正式預約。"
+      },
+      {
+        "stage": "同意後各自登記",
+        "roleLabel": "旅館與會館授權主管",
+        "tone": "roleA",
+        "verifiedFacts": "兩份查核均有負責人和版本，可查實際改日條件。",
+        "openGaps": "有一邊不接受時要重新呈現方案或依契約處理。",
+        "actionAndApproval": "由各自授權主管核准，客人同意後各自承辦更新，留原版、時戳與收費變化。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "完成條件是旅客收到一致的安排",
+    "recoveryAcceptanceCriteria": "正式回覆有房型、入住日、會館日期和時間、使用的空間及相關費用。系統兩筆狀態一致，客人確認與各自覆核人可回查。如有未確認的服務，回覆言明未確認及期限，下一班不用重新猜。",
+    "defenseLayerNote": "旅館每天的容量是可交住客的房量。會館的容量要把人員、合適服務空間和周轉時間放到同一時段看。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資和條件：旅館管理、會館管理與親自服務",
+    "summary": "用正式統計辨發表範圍，再拆主管薪、輪值、親做服務、會員獎金和跨店責任。",
+    "salaryHeading": "同一個主管廣組有一套全體數，行業表各不是精確職名",
+    "salaryBody": "勞動部表 3「中階主管（經理）」平均經常性薪資為民國 114 年 7 月新臺幣 98,774 元，113 年全年在職者平均薪資所得 162.5 萬元，同一廣組沒有兩套職稱數。表 11 住宿業中階主管廣組為 65,849 元及 87.5 萬元，表 20 美髮及美容美體業同名廣組為 70,700 元及 96.1 萬元。各表時點、單位及全時受僱定義一致；兩行業欄含不同管理職，非單一館長或會館主管薪酬，不能相減當成兩崗同城差額。\n\n旅館受僱管理可拆底薪、職務津貼、夜班及營運績效；會館可拆主管本薪、團隊績效、個人服務或商品獎金及跨店支援。若碰會員預付服務，應查公司把獎金認列在收款、實際完成或另訂時點；退費或取消後有無調整。個人親做服務和管理團隊的工時及報酬分開算。\n\n拿同一城市、同年資和相近管理規模的書面條件換算。試算固定給付保障期數、低績效月份、超時及晚班；若會館主管跨點或同時自己接客，額外交通和服務時間列成本。旅館有住房尖峰和夜間客訴，也有可能需要兼晚班，從實際責任看年額。",
+    "certs": [
+      {
+        "name": "旅館業者的登記與主管任用",
+        "officialScope": "一般旅館業須依法辦妥所在地主管機關的登記及專用標識等營業程序，觀光旅館另有規則。",
+        "workplaceBoundary": "業者登記與任用營運主管、開立折讓或調整訂房各有界線。",
+        "verificationTips": "查業態、部門、值班及改套裝所需授權。",
+        "officialLinks": [
+          {
+            "label": "觀光署旅館業登記說明",
+            "href": "https://admin.taiwan.net.tw/BusinessInfo/Articles?a=251"
+          },
+          {
+            "label": "旅館業管理規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0110014"
+          }
+        ]
+      },
+      {
+        "name": "美容乙、丙級技術士及美容契約",
+        "officialScope": "美容技術士是技能檢定，按勞動部公告核當期級別與術科。符合範圍的美容契約依衛福部公告看必要內容和使用條件。",
+        "workplaceBoundary": "技能證明可按雇主採認；它未給任何醫療權限。契約是業者的服務和消費責任，不能把它當個人證照。",
+        "verificationTips": "確認是否要親做服務、店家採認及店內合約如何授權處理。",
+        "officialLinks": [
+          {
+            "label": "技能檢定中心美容乙、丙級術科公告",
+            "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&s=BE2C521646BB3753&sms=DD855C7DF840A224"
+          },
+          {
+            "label": "衛福部美容定型化契約行政院公報",
+            "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg029004/ch08/type1/gov70/num25/Eg.pdf#page=1"
+          },
+          {
+            "label": "美容定型化契約應記載及不得記載事項",
+            "href": "https://www.ey.gov.tw/File/3F8982FEDAE7E152?A=C#page=1"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "聘書以外，再核四種責任",
+    "interviewChecklistQuestions": [
+      {
+        "label": "房型對話",
+        "question": "住客談改套裝時，誰可調房型或價差？"
+      },
+      {
+        "label": "會館人力",
+        "question": "主管是否要帶訓或親做服務？班內工時如何記？"
+      },
+      {
+        "label": "業績",
+        "question": "會員付款、出席或履約哪一步才計業績？取消有無扣回？"
+      },
+      {
+        "label": "責任和支援",
+        "question": "誰可批折讓、退款或班表？忙碌時有哪些替代人力？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "職務選擇看你想管房量還是服務容量",
+    "summary": "技能與條件分開。主管工作的舒服程度，取決於你願意長期協調的責任和服務方式。",
+    "skillsHeading": "技能｜選出你想練的交付",
+    "skillsOptions": [
+      {
+        "id": "skills0",
+        "track": "roleA",
+        "label": "用資料看房量",
+        "summary": "把空房、待房務查核和入住需求分出來。",
+        "interviewQuestions": [
+          "怎麼核跨部門房態？"
+        ]
+      },
+      {
+        "id": "skills1",
+        "track": "roleA",
+        "label": "處理套裝選擇",
+        "summary": "分清房價、加購、保留和正式改訂。",
+        "interviewQuestions": [
+          "哪種人能批准改期？"
+        ]
+      },
+      {
+        "id": "skills2",
+        "track": "roleB",
+        "label": "排兩種資源",
+        "summary": "同時核服務人員、空間與開始結束時間。",
+        "interviewQuestions": [
+          "會館如何留周轉？"
+        ]
+      },
+      {
+        "id": "skills3",
+        "track": "roleB",
+        "label": "處理會員服務",
+        "summary": "寫確認、使用及未提供的服務狀態。",
+        "interviewQuestions": [
+          "服務爭議怎麼交班？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜標出可以持續接受的安排",
+    "conditionsOptions": [
+      {
+        "id": "conditions0",
+        "track": "roleA",
+        "label": "接受夜間或假日值班",
+        "summary": "旅館客務有早晚交班與尖峰。",
+        "interviewQuestions": [
+          "需幾位主管交替、誰接夜間？"
+        ]
+      },
+      {
+        "id": "conditions1",
+        "track": "roleA",
+        "label": "同時協調不同部門",
+        "summary": "同一人可能急著要一次解決。",
+        "interviewQuestions": [
+          "跨房務及餐飲異常怎麼升級？"
+        ]
+      },
+      {
+        "id": "conditions2",
+        "track": "roleB",
+        "label": "願意站場和帶訓",
+        "summary": "可能要跟到採備、清潔或人力協調。",
+        "interviewQuestions": [
+          "工作中要做多少現場服務？"
+        ]
+      },
+      {
+        "id": "conditions3",
+        "track": "roleB",
+        "label": "承受指標與關係壓力",
+        "summary": "會員採用、取消和服務申訴同時影響營運。",
+        "interviewQuestions": [
+          "有無團隊與個人獎金兩制？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "旅館要掌握全館房量與預算，還是以客務、訂房及日班調度為主？",
+      "會館主管要親自服務、帶訓和排班的比例怎麼分？同時遇到多筆改期誰核？"
+    ],
+    "crossTrackNote": "若有旅館和美業雙興趣，可比較飯店房務管理與旅館 SPA 部門，看職缺誰對兩段服務的安排或調價負責。",
+    "offlinePrintHint": "列印時圈出兩個最影響選擇的核對點。面試後記下答案、提供答案的角色和要再確認的事項。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜週日可以留房，芳療能一起改嗎？",
+    "summary": "任選旅館或會館一軌。公開營運與契約文件只提供欄位常識，以下日期、費用、時段、人力及核准角色為情境模擬。只用紙面回覆，不預約或提供療程。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開原件：",
+    "publicLinks": [
+      {
+        "label": "觀光署觀光旅館營運月報",
+        "href": "https://admin.taiwan.net.tw/fapi/AttFile?id=43064&type=AttFile"
+      },
+      {
+        "label": "美容定型化契約應記載及不得記載事項",
+        "href": "https://www.ey.gov.tw/File/3F8982FEDAE7E152?A=C#page=1"
+      }
+    ],
+    "factSummaryHeading": "可離線重做的題面：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：原訂週六住宿及一場芳療，客人問改週日，尚未同意時間與費用。旅館週日可暫留同房型一間，今天下午五點以前有效。原訂單仍留。"
+      },
+      {
+        "text": "旅館卡：暫留不等於完成。費用差額還要旅館值班主管核，確認後由訂房承辦回客人，等客人同意再更新。"
+      },
+      {
+        "text": "會館卡：週日上午沒有合適人員；下午二點人員與房間同時可用。服務五十分鐘，周轉十分鐘，三點以後才可安排下一位。會館主管確認時段，客人同意後由預約承辦登錄。"
+      }
+    ],
+    "rubricTitle": "展開核對條件及雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌。兩個共用點加所選軌的兩點，四點都能回到便條即完成。",
+    "rubricItems": [
+      "共用：原週六、提議週日，原訂單未更動。",
+      "共用：週日同房型一間只可暫留到今天下午五點，客人未同意。",
+      "A軌：加價或費用尚待核，不把暫留當成已改。",
+      "A軌：旅館值班主管核差額，訂房承辦回覆及更新。",
+      "B軌：上午無合適人員，下午二點開始，二點五十服務完，三點才可接下一筆。",
+      "B軌：等會館主管及客人確認，由預約承辦登錄。"
+    ],
+    "taskA": {
+      "title": "A軌｜寫住宿改期便條",
+      "instruction": "列原日、提議、期限、費用、核准及回覆狀態。把住宿的暫留與會館的排程分開。"
+    },
+    "sampleAnswerALabel": "A軌樣答：",
+    "sampleAnswerA": "原訂週六住宿與芳療，住客提出週日但還未同意，原訂單不用更動。同房型一間只能暫留到今天下午五點，費用差額待核。交旅館值班主管核差額，訂房承辦回覆房況與條件。旅客同意之後才更新住宿，會館上午無合適人員，下午二點人員和房間都可暫排，另待會館主管確認。",
+    "taskB": {
+      "title": "B軌｜寫會館容量便條",
+      "instruction": "列共同狀態，算下午的使用、完成與下筆時間，再把哪個人先確認寫清楚。"
+    },
+    "sampleAnswerBLabel": "B軌樣答：",
+    "sampleAnswerB": "原週六方案未改，客人只提週日。同房型一間暫留至今天下午五點，客人未同意。上午無合適人員，下午二點人和房間可用，二點五十結束，周轉後三點再接下一位。請會館主管確認時段，客人同意後由預約承辦登錄，確認前先留原預約。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週作品｜管理住宿承諾或會館容量",
+    "summary": "採用觀光營運公開資料、官方契約及原廠使用說明。試作只用去識別或假資料，著重核可、時間與容量，無真實消費及服務。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "旅館營運主管",
+        "badge": "旅館營運主管",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交一頁套裝欄位圖。從觀光署月報及旅館規則選可辨住房和其他收入的欄位，寫套裝方案要分記一般住宿和加購的原因。PDF 若暫時打不開，可先對照客房收入和總營業收入的欄位。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交一張房態轉換表。用 Oracle 公開房間管理說明做報修、待房務與可出售三格，另寫覆核時間與證據。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交分流情境卡。讀旅館管理的服務資訊，設兩種開房或候房安排，分別留下承諾與下一次回看。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交一份訪談提綱。用旅館登記和營運樣本整理固定主管責任、輪班、適用業態，找出面試可以核問的三條紀錄。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "芳療與美容會館主管",
+        "badge": "芳療與美容會館主管",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交一張美容契約欄位索引。讀衛福部公告的適用與消費須知，找服務、價款和終止或退費位置。不自行起草真實合約；文件無法開啟時，先按這三欄保留版次及待核位置。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交一份空間和人員雙資源排程。採 Fresha 官方預約欄位，設定兩種服務用時和一場帶訓，驗收能找出一次無法同時成立的配置。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交一頁資格及訓練圖。從美容乙、丙級公告和一則會館徵才說明，各標制度證明和雇主技能需求一項，保留核對方式。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交一份會員異動追蹤。用官方契約欄位和假資料整理改期、未提供服務與退款待核，交另一人重放是否能找出合約條件。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "給自己一個下一步",
+    "summary": "已有目標可以先看權限和輪班，還在探索則比較處理多部門與排密集服務的感受。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "探索工作興趣",
+        "meta": "何倫職業興趣測試 60 題",
+        "tone": "accent",
+        "title": "初步整理偏好活動",
+        "description": "找想做的排程、服務、解釋與協調活動。",
+        "purposeHint": "方向還在找時使用",
+        "ctaLabel": "開始興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核對工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "想清楚工作條件",
+        "description": "核能否接受輪班、貼身服務或會員績效。",
+        "purposeHint": "對職業有興趣、仍想核對工作環境",
+        "ctaLabel": "開始職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "再比一對職業",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "比眼前的兩個候選",
+        "description": "改比飯店房務和會館，或美容師和 SPA 店長。",
+        "purposeHint": "已有另一組候選職業",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試與探索",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "記下一個要驗證的問題",
+        "description": "記下可追查的預約欄、會員改期或班務決策。",
+        "purposeHint": "想留下具體面試核對點",
+        "ctaLabel": "打開探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "旅館營運主管職業檔案",
+        "href": "/zh-TW/career/jobs/lodging-managers"
+      },
+      {
+        "label": "芳療與美容會館主管職業檔案",
+        "href": "/zh-TW/career/jobs/spa-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "我想從櫃檯升主管，會館經驗算嗎？",
+      "answer": "對客溝通、排班和例外追蹤可轉移，接住房仍要學房態、房務及旅館分工。反向轉會館則補服務能力與會員制度。"
+    },
+    {
+      "id": "qualification",
+      "question": "芳療與美容會館主管需要美容證照嗎？",
+      "answer": "先看職缺要求及是否親做服務。美容技術士是官方技能檢定，有些雇主納入履歷或帶訓條件；實際管理、非醫療服務與場域法規各自查。"
+    },
+    {
+      "id": "authority",
+      "question": "房已改期，芳療可以自動一起改嗎？",
+      "answer": "先核兩份資源及契約。留房成功之後，仍要查人員、空間和服務時段，報給客人確認再更新。費用及退款依適用合約和權限。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "旅館和會館主管的收入怎麼比較？",
+      "answer": "先拆固定月薪、主管或夜班津貼、館內營運績效；會館另列團隊績效、個人服務或商品、取消回沖，固浮看書面。核是否有實際排班、容量、客訴或價格授權，技能證明是否計入職級。若只負責接電話或傳班表，查可否進到負責整段流程。以同城同年資和相近規模比保證年額，再列首年獎金、空檔、跨點交通及實際工時。"
+    },
+    {
+      "id": "workday",
+      "question": "主管的工作是不是都只看數字？",
+      "answer": "看館別和服務分工。有時旅館主管得直接處理旅客和夜班；會館可能要站場、帶訓或親自做服務。職缺的預算範圍、班表和服務比例比頭銜更好判斷。"
+    },
+    {
+      "id": "transition",
+      "question": "如果對 SPA 新人訓練感興趣，該準備什麼？",
+      "answer": "先用公開服務材料做分段排班、可回查的教學核對和顧客案件交接，讓主管看到你怎麼處理臨時換人或沒有可用空間。實際技術訓練按雇主及適用制度。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年預約工具和 AI 能否自動更新整個套裝？",
+      "answer": "OPERA 可顯示房況及房務，Fresha 可管預約變更。工具可以標出時段和整理草稿，套裝適用、改價、退款、人員能力及客人同意由權責人核。不同系統的暫留和已確認狀態要各查，不以生成回覆證明完成。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "勞動部全時受僱薪資原表",
+      "links": [
+        {
+          "label": "勞動部 114 年正式報告詳細表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部 114 年正式報告詳細表 11",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=114"
+        },
+        {
+          "label": "勞動部 114 年正式報告詳細表 20",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=173"
+        }
+      ]
+    },
+    {
+      "id": "hotel",
+      "title": "旅館業登記與營運",
+      "links": [
+        {
+          "label": "觀光署旅館業登記說明",
+          "href": "https://admin.taiwan.net.tw/BusinessInfo/Articles?a=251"
+        },
+        {
+          "label": "旅館業管理規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0110014"
+        },
+        {
+          "label": "觀光署觀光旅館營運月報",
+          "href": "https://admin.taiwan.net.tw/fapi/AttFile?id=43064&type=AttFile"
+        },
+        {
+          "label": "理想大地｜大廳櫃檯員徵才樣本",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=MTEyMDMyN%2BeQhuaDs%2BWWruS4gOW%2BteaJjS5wZGY%3D&u=LzAwMS9VcGxvYWQvMzA4L3JlbGZpbGUvOTE1Mi8xNTQ4OTUvNGE3NjY5NGEtODNiOS00MGQxLWJkNzAtMGVmYjQ1MGE1MGRiLnBkZg%3D%3D#page=1"
+        },
+        {
+          "label": "JR 東日本大飯店台北｜客務主任徵才樣本",
+          "href": "https://www.104.com.tw/company/1a2x6blaq9?page=1"
+        }
+      ]
+    },
+    {
+      "id": "spa",
+      "title": "美容契約、技能檢定與臺灣現場樣本",
+      "links": [
+        {
+          "label": "衛福部美容定型化契約行政院公報",
+          "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg029004/ch08/type1/gov70/num25/Eg.pdf#page=1"
+        },
+        {
+          "label": "美容定型化契約應記載及不得記載事項",
+          "href": "https://www.ey.gov.tw/File/3F8982FEDAE7E152?A=C#page=1"
+        },
+        {
+          "label": "技能檢定中心美容乙、丙級術科公告",
+          "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&s=BE2C521646BB3753&sms=DD855C7DF840A224"
+        },
+        {
+          "label": "W Taipei 服務資訊",
+          "href": "https://www.marriott.com/en-us/hotels/tpewh-w-taipei/experiences/"
+        },
+        {
+          "label": "美容與芳療會館公開徵才樣本",
+          "href": "https://www.104.com.tw/company/1a2x6bnmq7?jobsource=cs_similar"
+        },
+        {
+          "label": "礁溪老爺｜SPA 芳療師徵才樣本",
+          "href": "https://www.1111.com.tw/job/132521048/",
+          "note": "高中職以上、一年以上。"
+        },
+        {
+          "label": "台北萬豪｜芳療中心主任徵才樣本",
+          "href": "https://www.1111.com.tw/job/132147882/",
+          "note": "大學以上、五年以上，該職缺另有原住民族定額僱用提示。"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "房務和預約原廠文件",
+      "links": [
+        {
+          "label": "Oracle OPERA Cloud 房間管理文件",
+          "href": "https://docs.oracle.com/en/industries/hospitality/opera-cloud/25.2/ocsuh/c_housekeeping_room_management.htm"
+        },
+        {
+          "label": "Fresha 變更預約文件",
+          "href": "https://www.fresha.com/help-center/knowledge-base/calendar/102285-update-appointments"
+        }
+      ]
+    }
+  ]
+}

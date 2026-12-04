@@ -1,0 +1,584 @@
+{
+  "pairId": "art-therapists-vs-rehabilitation-counselors",
+  "locale": "en",
+  "title": "Art Therapists vs. Rehabilitation Counselors: Treatment Sessions or Work Goals?",
+  "shortTitle": "Art Therapists vs. Rehabilitation Counselors",
+  "description": "Compare US daily work, wages, licensing, and training in art therapy and rehabilitation counseling.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A client wants to return to creative work after an illness. In one room, an art therapist plans a therapeutic art-making session around the client's treatment goals. In another, a rehabilitation counselor works with the client on a goal for employment or independent living and coordinates the services needed to pursue it. Both may document progress, but their work is organized around different decisions.\n\nArt therapists use visual materials as part of a professional care relationship. They select media, plan sessions, observe how a client responds and document what happens in relation to the treatment plan. Rehabilitation counselors assess barriers and resources with a client, develop rehabilitation plans, and coordinate services that can include vocational counseling, training and job placement. An art workshop is not automatically therapy, and an employment referral is not a clinical treatment plan.\n\nHolland SAI describes the three highest FermatMind interest dimensions for the art therapist profile. Holland SEI describes those for the rehabilitation counselor profile. These are prompts for exploring activities, not proof of clinical skill or permission to practice.\n",
+    "roleA": {
+      "badgeTitle": "Art therapist",
+      "riasecLabel": "Holland SAI",
+      "aliases": "Art psychotherapist, creative arts therapist",
+      "keywords": "Art-making, treatment plans, progress notes"
+    },
+    "roleB": {
+      "badgeTitle": "Rehabilitation counselor",
+      "riasecLabel": "Holland SEI",
+      "aliases": "Vocational counselor, rehabilitation specialist",
+      "keywords": "Rehabilitation plans, referrals, job placement"
+    },
+    "interviewBoundaryTitle": "What would I hand over?",
+    "interviewBoundaryQuestions": [
+      "Who reviews session plans and treatment records?",
+      "Who approves the employment plan and confirms services?"
+    ],
+    "riasecBoundaryNote": "Interest codes suggest activities to explore; they do not establish competence or authorization."
+  },
+  "topology": {
+    "title": "Two routes around one client goal",
+    "summary": "Treatment and employment support have different outputs and approvals.",
+    "ariaLabel": "Two workflows around a client goal",
+    "leftZoneTitle": "Art therapy",
+    "leftSteps": [
+      {
+        "title": "Plan",
+        "detail": "Identify the treatment goal and client choice."
+      },
+      {
+        "title": "Session",
+        "detail": "Use selected materials within professional scope."
+      },
+      {
+        "title": "Document",
+        "detail": "Record observations and review progress."
+      }
+    ],
+    "centerZoneTitle": "Client goal",
+    "upperBridge": {
+      "title": "Client choice",
+      "line1": "The person states a goal.",
+      "line2": "Sharing follows permission."
+    },
+    "lowerBridge": {
+      "title": "Follow-up",
+      "line1": "Identify open questions.",
+      "line2": "Confirm responsibility."
+    },
+    "rightZoneTitle": "Rehabilitation counseling",
+    "rightSteps": [
+      {
+        "title": "Explore",
+        "detail": "Identify goals and barriers."
+      },
+      {
+        "title": "Plan",
+        "detail": "Describe services and responsibilities."
+      },
+      {
+        "title": "Follow up",
+        "detail": "Confirm services and review the plan."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare daily work",
+    "summary": "Compare outputs, preparation and conditions.",
+    "roleAColumn": "Art therapist",
+    "roleBColumn": "Rehabilitation counselor",
+    "expandButtonLabel": "Show work setting, difficult part and authority",
+    "collapseButtonLabel": "Hide work setting, difficult part and authority",
+    "rows": [
+      {
+        "id": "r1",
+        "dimension": "First question",
+        "roleA": "What therapeutic goal can the client explore through a planned art-making process?",
+        "roleB": "What participation or employment goal does the client want, and what barriers and resources need attention?",
+        "defaultVisible": true
+      },
+      {
+        "id": "r2",
+        "dimension": "Deliverable",
+        "roleA": "A session plan and progress note linked to a treatment goal and the clinician's observations.",
+        "roleB": "A rehabilitation plan with a goal, proposed services, responsibilities and review points.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r3",
+        "dimension": "Materials and tools",
+        "roleA": "Drawing, painting or other media chosen for a session; a record system for treatment documentation.",
+        "roleB": "Interview notes, a rehabilitation plan, referral information and follow-up records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r4",
+        "dimension": "Who participates",
+        "roleA": "The client and the art therapist, with other care-team members involved under the setting's rules.",
+        "roleB": "The client and counselor, with service providers or employers contacted when authorized.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r5",
+        "dimension": "Entry preparation",
+        "roleA": "Graduate preparation for clinical art therapy and a state-specific route where regulated.",
+        "roleB": "Preparation depends on the job; the BLS describes master's-level preparation as typical, while some positions have different requirements.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r6",
+        "dimension": "Work setting",
+        "roleA": "Treatment or community settings can organize sessions and records differently.",
+        "roleB": "Work may involve offices, service providers, clients and employers; confirm whether site visits are part of a specific job.",
+        "defaultVisible": false
+      },
+      {
+        "id": "r7",
+        "dimension": "Difficult part",
+        "roleA": "Preparing a session, being attentive to a client's response and documenting responsibly can be emotionally demanding.",
+        "roleB": "Following several service steps through delays requires accurate records and patient coordination; a referral is not a completed service.",
+        "defaultVisible": false
+      },
+      {
+        "id": "r8",
+        "dimension": "Authority",
+        "roleA": "The therapist works within credentials, supervision and the setting's permissions.",
+        "roleB": "A state VR plan has defined approval rules; the employer's workflow determines other responsibilities.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One client goal, two records",
+    "summary": "Imagine a client says they want to explore working at a community art studio. The client can attend on Tuesdays and agrees to share that scheduling preference with the studio. Nothing in that statement confirms a placement, transport, payment or permission to disclose treatment records.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "In an invented care team, the art therapist might document the client's stated preference and discuss it within the therapeutic work. The rehabilitation counselor could explore whether the studio offers a suitable opportunity and identify the services needed to reach it. Before a referral is sent, the client and responsible staff need to establish what information may be shared, who will contact the studio and how an unconfirmed answer will be recorded. If the plan is part of a state vocational rehabilitation program, the eligible person must agree to the individualized plan for employment and a qualified counselor employed by the state agency must approve and sign it. The roles and approvals in another setting can differ.",
+    "triggerCaveat": "This example is invented; actual team authority and consent depend on the setting.",
+    "rows": [
+      {
+        "stage": "Treatment record",
+        "roleLabel": "Art therapist",
+        "tone": "roleA",
+        "verifiedFacts": "The client stated a goal and a Tuesday preference.",
+        "openGaps": "The appointment and disclosure of treatment records are not confirmed.",
+        "actionAndApproval": "Follow the clinician’s supervision and consent process."
+      },
+      {
+        "stage": "Service plan",
+        "roleLabel": "Rehabilitation counselor",
+        "tone": "roleB",
+        "verifiedFacts": "The client wants to explore work at a studio.",
+        "openGaps": "Provider, transport and funding are unconfirmed.",
+        "actionAndApproval": "A state VR plan requires individual agreement and approval and signature by a qualified agency counselor."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close the loop",
+    "recoveryAcceptanceCriteria": "Record the provider response, agreed disclosure limit and person responsible for follow-up.",
+    "defenseLayerNote": "Do not present an unanswered referral as an approved service."
+  },
+  "payAndCerts": {
+    "title": "Pay, education and credentials",
+    "summary": "Read the wage category and the authority for each credential.",
+    "salaryHeading": "National wage distributions",
+    "salaryBody": "The May 2025 national wage tables contain two different levels of detail. Rehabilitation counselors have their own occupational category. Art therapists are included in the broader residual category “Therapists, All Other,” which also includes other specialties. Comparing those distributions does not produce a separate art therapist salary. For the residual therapist category, the 10th, 25th, median, 75th and 90th annual wage percentiles are $46,540, $58,850, $77,930, $105,760 and $152,530. For rehabilitation counselors, the corresponding values are $35,060, $38,770, $46,850, $59,260 and $77,170. The rehabilitation counselor 90th percentile is close to the residual therapist median, illustrating overlap between the published distributions. Neither point identifies the pay of a particular art therapist or a new graduate.\n\nOEWS describes employees' straight-time gross wages. It excludes self-employed workers, overtime pay, shift differentials and employer benefit costs. A salary offer and a private-practice fee schedule therefore need different calculations. When comparing the first five years of either path, record net tuition after grants, borrowing and interest, whether supervised work is paid, and the date at which full-time earnings begin. Those inputs depend on the actual program and offer, so the wage table cannot supply an individual five-year balance.\n\nFor an employee, compare guaranteed pay and scheduled hours with paid supervision and leave. A private-practice fee is revenue before supplies, rent, administration and unpaid cancellations. Compare net graduate tuition, borrowing, paid supervised time and the date full-time earnings begin to estimate cumulative cash flow over five years. The national wage table cannot provide an individual outcome.",
+    "certs": [
+      {
+        "name": "New York creative arts therapist",
+        "officialScope": "State license and protected title, subject to exemptions.",
+        "workplaceBoundary": "Check supervised experience and educational requirements.",
+        "verificationTips": "Check current requirements with the state board.",
+        "officialLinks": [
+          {
+            "label": "New York creative arts therapist",
+            "href": "https://www.op.nysed.gov/professions/creative-arts-therapists/license-requirements"
+          }
+        ]
+      },
+      {
+        "name": "Oregon art therapist",
+        "officialScope": "State licensure with education and credential eligibility criteria.",
+        "workplaceBoundary": "ATR and the state license have different issuers.",
+        "verificationTips": "Check current requirements with the state board.",
+        "officialLinks": [
+          {
+            "label": "Oregon art therapist",
+            "href": "https://www.oregon.gov/oha/PH/HLO/Pages/Board-Art-Therapy-Program-License.aspx"
+          }
+        ]
+      },
+      {
+        "name": "New York mental health counselor",
+        "officialScope": "Regulated counseling scope and protected titles, with exemptions.",
+        "workplaceBoundary": "Do not treat it as a requirement for every vocational rehabilitation job.",
+        "verificationTips": "Check current requirements with the state board.",
+        "officialLinks": [
+          {
+            "label": "New York mental health counselor",
+            "href": "https://www.op.nysed.gov/professions/mental-health-counselors/license-requirements"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare offers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay",
+        "question": "Which hours and benefits are guaranteed?"
+      },
+      {
+        "label": "Training",
+        "question": "Is supervised work paid and who covers fees?"
+      },
+      {
+        "label": "Scope",
+        "question": "Who reviews the work?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two invented portfolios",
+    "summary": "Choose a track and use public materials to explore its deliverables.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Art therapy",
+        "badge": "Art therapy",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET art therapist task list. Create a one-page map connecting one treatment goal, two session tasks, client choice and a documentation step. Mark at least two items needing a qualified supervisor or state-specific scope check."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Using the O*NET task list, create a table of four different session-related tasks. For each, name a possible record, its purpose and one question for a qualified supervisor. Mark editorial examples and use no client information."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build a two-column state checklist using these source notes, checked December 4, 2026: New York State Education Department requires an accepted master’s or doctoral degree and at least 1,500 post-degree supervised clock hours, including at least 1,000 hours of direct client contact; Oregon Health Licensing Office lists a qualifying master’s degree and official evidence of ATR qualifications for initial Art Therapist licensure. Name each authority and two requirements, then check its linked page for updates before relying on the list."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Using your four-task table and two-state checklist, write a one-page comparison with two examples distinguishing occupational tasks from state license requirements and three questions for a graduate program."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Rehabilitation counseling",
+        "badge": "Rehabilitation counseling",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET rehabilitation counselor task list. Make a one-page map with one invented employment goal and four labeled steps: assessment, proposed service, provider follow-up and review. Mark eligibility as a separate decision."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a blank field map from these headings on page 1 of Montana’s IPE example, edition 1 dated July 28, 2021: work goal, service, provider and start date. Label the source and page on your map. Enter no client details or example names; the linked original is optional for comparison."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Using your invented plan field map, draft a coordination log for three imaginary contacts. Give each a proposed service, date, status and next action; label provider confirmation as unknown when the fixture does not supply it. Do not contact anyone."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use your field map and 34 CFR §361.45(d)(3) to make a one-page diagram showing individual agreement, approval and signature by a qualified counselor employed by the state VR agency. Add three unresolved questions about an invented service."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions",
+    "summary": "Use these questions to guide an interview.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Session planning",
+        "summary": "Plan an invitation and neutral note.",
+        "interviewQuestions": [
+          "Who reviews a session plan?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Service coordination",
+        "summary": "Track proposed services and follow-up.",
+        "interviewQuestions": [
+          "Who owns each referral?"
+        ]
+      },
+      {
+        "id": "shared-records",
+        "label": "Documentation",
+        "summary": "Separate a person’s stated goal from a professional observation or unconfirmed referral.",
+        "interviewQuestions": [
+          "How are progress notes reviewed and corrected?"
+        ]
+      },
+      {
+        "id": "shared-communication",
+        "label": "Interdisciplinary communication",
+        "summary": "Identify what can be shared and who needs to receive it.",
+        "interviewQuestions": [
+          "How does the team document permission to share information?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Supervision",
+        "summary": "Check the authorized setting and supervisor.",
+        "interviewQuestions": [
+          "How is supervision paid and scheduled?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Coordination",
+        "summary": "Check caseload and travel.",
+        "interviewQuestions": [
+          "Who follows up with providers?"
+        ]
+      },
+      {
+        "id": "education-cost",
+        "label": "Education and paid experience",
+        "summary": "Compare net program cost, required training and when paid work begins.",
+        "interviewQuestions": [
+          "Which hours are paid and who pays for supervision and fees?"
+        ]
+      },
+      {
+        "id": "record-responsibility",
+        "label": "Records and privacy",
+        "summary": "Confirm how records and artwork are stored, reviewed and shared.",
+        "interviewQuestions": [
+          "Who manages access and corrections to client records?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews this work?"
+    ],
+    "crossTrackNote": "Interest does not determine professional qualification.",
+    "offlinePrintHint": "Write down your questions before an interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try the handoff on paper",
+    "summary": "Choose one track and spend five minutes on this invented case. Use no actual client record.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Case facts: ",
+    "publicLinks": [
+      {
+        "label": "Montana individualized plan for employment example",
+        "href": "https://dphhs.mt.gov/assets/detd/MVRProvidersForms/Individualized_Plan_For_Employment_Report_Example.pdf",
+        "note": "Example plan, edition 1 dated July 28, 2021, page 1. Use only its field headings; the case below is invented."
+      }
+    ],
+    "factSummary": "A client wants to explore work at a community art studio and can attend on Tuesdays. The client agrees that the Tuesday scheduling preference may be shared with the studio. No studio appointment, transport, funding or service has been confirmed. No one has authorized sharing therapy notes or artwork. Assume the individual is considering a state vocational rehabilitation plan.",
+    "taskA": {
+      "title": "Track A · Session invitation and note",
+      "instruction": "Write a short, nondiagnostic invitation to explore the client's preference through an invented art-making session. Add a neutral note that reports only what the client has said. Do not interpret imaginary artwork, prescribe treatment or disclose records."
+    },
+    "taskB": {
+      "title": "Track B · Proposed service and follow-up",
+      "instruction": "Draft a proposed service entry and a follow-up question using the goal, scheduling constraint and unconfirmed studio. State what needs to happen before a state VR plan is approved. Do not present the entry as an approved service."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Shared and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Include the goal and Tuesday constraint.",
+      "Common: Limit sharing to the stated scheduling preference.",
+      "Common: Keep the appointment and services unconfirmed.",
+      "Track A: Offer a nondiagnostic invitation.",
+      "Track A: Write a neutral note of the stated choice.",
+      "Track B: Identify a proposed service and unanswered provider question.",
+      "Track B: Identify the individual’s agreement and the qualified state VR counselor’s approval and signature."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "The client says they want to explore work at a community art studio and are available on Tuesdays. I would invite the client to choose materials and explore what they would like the work setting to feel like, without interpreting the result as a diagnosis. The appointment and service have not been confirmed. The client has agreed to share the Tuesday preference, and the case does not authorize sharing notes or artwork. I would record the client's own stated choice.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Proposed goal: explore work at a community art studio on a Tuesday. Proposed service: investigate whether a studio can provide an opportunity; provider, appointment and start date remain unconfirmed. The client permits sharing the Tuesday preference, but not therapy records or artwork. I would ask whether the studio offers a Tuesday opportunity and record its answer. Before an actual state VR plan takes effect, the eligible individual must agree and a qualified counselor employed by the state agency must approve and sign it."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Art Therapists",
+        "href": "/en/career/jobs/art-therapists"
+      },
+      {
+        "label": "Rehabilitation Counselors",
+        "href": "/en/career/jobs/rehabilitation-counselors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare pay and progression?",
+      "answer": "An employee offer may combine a fixed salary or hourly rate with employer benefits and conditions for paid leave. A contract or private-practice arrangement needs a separate calculation: fees collected are not take-home pay after rent, supplies, administration, insurance and unpaid cancellations. For a rehabilitation role, inspect the scheduled hours and any travel or case-management responsibilities alongside base pay. Do not assume that a title establishes a particular bonus, caseload or reimbursement rate.\n\nFor progression, ask whether the organization uses a clinical credential, supervision responsibility, specialty knowledge or a broader service-coordination remit in its formal grade and review process. Those are questions about the employer's system, not proven causes of a national earnings ceiling. A role limited to copying notes or forwarding referrals may give less opportunity to observe the central work of treatment planning or collaborative rehabilitation planning. Ask which work a new hire can perform, what remains supervised and how the assignment changes as their skills develop.\n\nTo compare two offers in the same city and at a similar level, put the annualized base, guaranteed hours, leave, health premium, required travel, paid supervision and any predictable education or licensing costs on one page. For graduate programs, compare tuition and fees after grants, expected borrowing and interest, living costs, and the time until paid work begins. A five-year worksheet can show cumulative cash flow under each stated assumption, but it cannot predict a raise, an offer or employment after graduation."
+    },
+    {
+      "id": "f1",
+      "question": "Can I carry skills from one role into the other?",
+      "answer": "Listening, documentation and interdisciplinary communication are useful starting points. A move into clinical art therapy also requires the destination's education, supervised experience and applicable state authorization. A move into rehabilitation counseling requires learning how to connect goals with services and follow-up, as well as meeting the employer's qualifications."
+    },
+    {
+      "id": "f2",
+      "question": "Does a rehabilitation counselor provide psychotherapy?",
+      "answer": "The term covers positions with different scopes. A job that includes regulated mental health counseling must meet the relevant state rules and permitted scope. A vocational rehabilitation plan, a counseling license and a private certification are separate questions."
+    },
+    {
+      "id": "f3",
+      "question": "Will AI make either role automatic in 2026?",
+      "answer": "In 2026, tools can assist with documentation, but they do not replace either professional’s judgment. For example, Microsoft Word Transcribe can turn an authorized recording into editable text, and Copilot in Word can summarize an electronic document when the required subscription and organization settings allow it. Use such tools only when the organization permits the recording, storage and processing of the information; do not upload client material merely to test a feature. A clinician must check that a note reflects the session, while a rehabilitation counselor must verify referral details and work with the person on decisions and permissions. These examples describe task boundaries, not a measured replacement rate or proof that a particular employer uses the products."
+    },
+    {
+      "id": "f4",
+      "question": "Can I start without treating a real client?",
+      "answer": "Yes. Use public materials and an invented case to practice separating a stated goal, an available service, an unanswered question and an approval. A portfolio exercise does not authorize diagnosis, treatment, contacting an employer on a real person's behalf or signing a state plan."
+    },
+    {
+      "id": "f5",
+      "question": "How do I know which credential to investigate?",
+      "answer": "Begin with the duties and state in a real job posting. Then compare that state's licensing board requirements with any voluntary credential or employer preference. New York's creative arts therapy license and Oregon's art therapy license are separate state processes. A private credential may form part of a state's criteria without becoming the state license itself."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Tasks and wages",
+      "links": [
+        {
+          "label": "O*NET art therapist",
+          "href": "https://www.onetonline.org/link/summary/29-1129.01"
+        },
+        {
+          "label": "O*NET rehabilitation counselor",
+          "href": "https://www.onetonline.org/link/summary/21-1015.00"
+        },
+        {
+          "label": "Therapists, all other wage table",
+          "href": "https://www.onetonline.org/link/localwages/29-1129.01"
+        },
+        {
+          "label": "Rehabilitation counselor wage table",
+          "href": "https://www.onetonline.org/link/localwages/21-1015.00"
+        },
+        {
+          "label": "BLS OEWS methods",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "vr",
+      "title": "Plan approval",
+      "links": [
+        {
+          "label": "34 CFR §361.45(d)(3), 2025 edition",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol2/xhtml/CFR-2025-title34-vol2-part361.html",
+          "note": "State VR plan agreement and approval."
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Public portfolio references",
+      "links": [
+        {
+          "label": "New York creative arts therapist requirements",
+          "href": "https://www.op.nysed.gov/professions/creative-arts-therapists/license-requirements"
+        },
+        {
+          "label": "Oregon art therapy license information",
+          "href": "https://www.oregon.gov/oha/PH/HLO/Pages/Board-Art-Therapy-Program-License.aspx"
+        }
+      ]
+    },
+    {
+      "id": "montana-plan",
+      "title": "Public plan example",
+      "links": [
+        {
+          "label": "Montana IPE Report Example, edition 1 dated July 28, 2021",
+          "href": "https://dphhs.mt.gov/assets/detd/MVRProvidersForms/Individualized_Plan_For_Employment_Report_Example.pdf",
+          "note": "Page 1 shows goal, service, provider and date headings; page 2 shows signature fields."
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software examples",
+      "links": [
+        {
+          "label": "Microsoft Word Transcribe",
+          "href": "https://support.microsoft.com/en-us/word/transcribe-your-recordings"
+        },
+        {
+          "label": "Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

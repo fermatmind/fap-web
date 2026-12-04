@@ -1,0 +1,625 @@
+{
+  "pairId": "bioinformatics-scientists-vs-biostatisticians",
+  "locale": "en",
+  "title": "Bioinformatics Scientists vs. Biostatisticians: Make the Dataset Trustworthy or Defend the Estimate?",
+  "shortTitle": "Bioinformatics Scientists vs. Biostatisticians",
+  "description": "Compare U.S. bioinformatics scientists and biostatisticians by what they own, how study designs and data pipelines meet, and how to read their wage groups.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A plot shows heavier plants in one group. Before anyone quotes the difference, one person checks whether the export repeated a record. Another asks whether a difference in the available rows answers the study question at all. Bioinformatics scientists connect biological observations to a documented, reproducible data product. Biostatisticians design comparisons and explain what a result estimates, with what uncertainty and under what assumptions. Work on a university core, a study team or a public-health analytics program can involve both. Choose by the first decision you want to own: whether the data can be reproduced from their provenance, or whether the design and analysis make the estimate interpretable.",
+    "roleA": {
+      "badgeTitle": "Bioinformatics Scientists",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Bioinformatics Scientist, Bioinformatics Programmer, Bioinformatics Research Associate",
+      "keywords": "Sample manifest, accession, validation, reference version and exceptions"
+    },
+    "roleB": {
+      "badgeTitle": "Biostatisticians",
+      "riasecLabel": "Holland ICS",
+      "aliases": "Biostatistician, Biostatistical Consultant",
+      "keywords": "Study design, estimand, sampling unit, confidence interval, statistical analysis plan"
+    },
+    "interviewBoundaryTitle": "Ask which decision you can make before the first report",
+    "interviewBoundaryQuestions": [
+      "Do I define how sample IDs and annotation releases are handled, or take a table from another team after its definitions are locked?",
+      "Can I help define the outcome, analysis population and missing data strategy, or will I receive an approved statistical analysis plan after those decisions?"
+    ],
+    "riasecBoundaryNote": "Holland interest patterns can help you pick an activity to try. They do not test whether you can design a study or maintain a reliable data pipeline. The work questions in these two tracks give a more direct comparison for this choice."
+  },
+  "topology": {
+    "title": "A dataset with lineage meets a question with a denominator",
+    "summary": "A data release needs a stable mapping from source observations to usable records. The statistical design needs a clearly defined outcome, comparison and sampling unit. The two decisions must connect before a group estimate becomes meaningful.",
+    "ariaLabel": "A data release needs a stable mapping from source observations to usable records. The statistical design needs a clearly defined outcome, comparison and sampling unit. The two decisions must connect before a group estimate becomes meaningful.",
+    "leftZoneTitle": "Bioinformatics Scientists",
+    "rightZoneTitle": "Biostatisticians",
+    "centerZoneTitle": "Versioned dataset and analysis plan",
+    "leftSteps": [
+      {
+        "title": "Map identity",
+        "detail": "Bind each record to an accession, source version or local sample manifest entry."
+      },
+      {
+        "title": "Audit transformation",
+        "detail": "Document unmatched and duplicated keys and reconcile the number of record units."
+      },
+      {
+        "title": "Publish internal handoff",
+        "detail": "Supply a dated dataset with definitions, provenance and open exceptions for review."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Define the estimand",
+        "detail": "Write the outcome, target group, intended comparison and population."
+      },
+      {
+        "title": "Align plan and records",
+        "detail": "Resolve whether the dataset reflects the intended inclusion and sampling units."
+      },
+      {
+        "title": "Report the result",
+        "detail": "Explain effect size and uncertainty within the approved statistical analysis plan."
+      }
+    ],
+    "upperBridge": {
+      "title": "Handoff to statistical review",
+      "line1": "Input counts and definitions under one version",
+      "line2": "Exceptions affecting inclusion or missingness"
+    },
+    "lowerBridge": {
+      "title": "Design request to bioinformatics",
+      "line1": "Expected sampling unit and outcome coding",
+      "line2": "Need for an auditable comparison dataset"
+    }
+  },
+  "matrix": {
+    "title": "Where either job can own the hard part",
+    "summary": "Both may use R and write research reports. Choose the job whose difficult decision you want to solve, then check which part of it you would be hired to own. A deliverable named analysis can mean everything from rerunning an export to designing the comparison.",
+    "roleAColumn": "Bioinformatics Scientists",
+    "roleBColumn": "Biostatisticians",
+    "expandButtonLabel": "Show 2 rows: education and transfer point, what to ask about advancement",
+    "collapseButtonLabel": "Hide 2 rows: education and transfer point, what to ask about advancement",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core output",
+        "roleA": "A repeatable dataset or analysis report with its sources, input counts and versions. A university core may resolve one identifier mismatch at intake and make the decision available to several projects. A research scientist may also adapt an analysis to fit the domain question.",
+        "roleB": "A statistical design, analysis plan and interpretable estimate. The report identifies the outcome, comparison, uncertainty and limitations. Before collecting data the statistician can help determine what needs to be measured. After data arrive the statistician can explain which comparisons the design supports.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and workstreams",
+        "roleA": "Academic cores, agricultural genomics groups and other research teams can assign roles around data stewardship, analysis service and method development. Public programs can use research classifications. The employer's users and deliverable calendar are better scope clues than a generic science job family.",
+        "roleB": "Academic research and public health use study design, outcome analysis and inference. Clinical research can involve a planned statistical analysis and formal review. Public agencies can include reporting decisions and quality measures. Those employers can use different appointments even when they advertise similar software skills.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "First-line tools and materials",
+        "roleA": "A GEO accession can anchor source provenance. Keep a sample manifest and annotation version with the data dictionary. R or Python can validate and transform inputs. A key lookup and row-count report show where a join increased the table unexpectedly.",
+        "roleB": "Use a statistical analysis plan, codebook and methods suited to the intended estimand. R or SAS can summarize data and compute a confidence interval under a documented method. Check whether the plan treats rows, participants or groups as the independent sampling units before estimating precision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "Work conditions and reasons to opt out",
+        "roleA": "Long screen sessions and inconsistent source files may crowd out the biological discussion you were expecting. Work can pause while a different team provides data definitions. Ask how many teams can interrupt the analysis queue and who has time to maintain the shared data product after a project ends.",
+        "roleB": "Expect work on unresolved study design questions, meetings across disciplines and review over how to communicate uncertainty. Project deadlines and publication plans can make scope discussions uncomfortable. If you want a single definitive number in every project, consider what it feels like to explain why the best supported answer is conditional.",
+        "defaultVisible": true
+      },
+      {
+        "id": "decision",
+        "dimension": "Who owns the decision",
+        "roleA": "Own the technical audit and recommend a release or hold for assigned data. The study team must be able to trace whether you recoded, excluded or added records. An approval to use one dataset version does not authorize a change to the approved analysis or external sharing.",
+        "roleB": "Own the statistical reasoning and report within your assigned role. A study lead or governance body can approve an alteration to the planned analysis or public claim under the team's process. Record departures transparently, including whether a comparison was exploratory or prespecified.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and transfer point",
+        "roleA": "A scientist role can ask for biology, applied computing and research experience. A bachelor's-level analytics or data role can provide paid experience while you build depth. A graduate program can help for independent methodology work. Compare job descriptions for the actual autonomy you would receive.",
+        "roleB": "Statistics training, regression and study design support method ownership. BLS lists a master's degree as the benchmark for statisticians. A state research position can specify degree-and-experience alternatives. Read the published criteria to see whether the role expects assistance with reporting or independent study analysis.",
+        "defaultVisible": false
+      },
+      {
+        "id": "ceiling",
+        "dimension": "What to ask about advancement",
+        "roleA": "Ask what changes from maintaining a validation report to owning version acceptance, method design or standards across studies. Compare a service position where you close input questions with a scientist appointment where you are accountable for defending the analysis.",
+        "roleB": "Ask which grade makes you responsible for choosing estimation methods, leading analysis review or mentoring others. A job that only repeats provided tables gives a different promotion case from one that assigns independent methodological review and gives credit for it.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The plot is due, and one row came through twice",
+    "summary": "A simulated research team is compiling a plant dry-weight story for a meeting. The exported file grows by one row after it is combined with notes. The bars in the draft compare a control and a treatment. Before the team delivers them, it needs both a reproducibility check and a clear statement of what can be inferred.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "The technical notes identify a repeated source row in the export. The statistical workbook has already used the longer table, and the slide calls its difference a result for all plants.",
+    "triggerCaveat": "An extra export row cannot create another independent plant. The illustrated subset is too narrow for the proposed claim.",
+    "rows": [
+      {
+        "stage": "Reconcile the evidence",
+        "roleLabel": "Bioinformatics Scientists",
+        "tone": "roleA",
+        "verifiedFacts": "A source revision and export log are present. They connect the duplicate export row to the same source position.",
+        "openGaps": "Confirm whether other transformations affected the grouping or any missing values. The route by which the repeated row entered needs a documented correction.",
+        "actionAndApproval": "The designated data lead checks key cardinality and counts, preserves the raw export and approves a corrected working version in this exercise. Send the statistical lead an exception note with the table and a count comparison."
+      },
+      {
+        "stage": "Recompute within scope",
+        "roleLabel": "Biostatisticians",
+        "tone": "roleB",
+        "verifiedFacts": "The working table has a version, group labels and traceable observation positions. It can support an illustration for the rows shown.",
+        "openGaps": "The slide has no full study population, model or sampling assumptions. The report does not establish the uncertainty for a broad estimate.",
+        "actionAndApproval": "The statistical lead recalculates the descriptive difference and records the limited estimand. The project lead reviews what the slide may claim before it is shared outside the team."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Evidence needed before sharing",
+    "recoveryAcceptanceCriteria": "Give the slide a version tied to the corrected count, state which observations form the comparison and remove conclusions that require missing study evidence. A second reader should be able to reproduce the illustrated discrepancy from the source and understand why replacing a table did not expand the scope of the claim.",
+    "defenseLayerNote": "A clean table can answer the wrong question. A well-designed comparison can still inherit a bad input. The two checks address different failures."
+  },
+  "payAndCerts": {
+    "title": "Research grades, wage groups and cost of entry",
+    "summary": "The labor data record a broad biological-scientist group and a broad statistician group. For students deciding how much graduate study to finance, what matters next is which roles become reachable, when they start to pay and how much time is available to own research methods.",
+    "salaryHeading": "Two parent groups, not two job-title salaries",
+    "salaryBody": "The Statisticians median is higher, while the residual biological scientists group's 75th percentile sits above the Statisticians median. Both distributions contain jobs besides the titles on this page. May 2025 BLS OEWS U.S. annual wages in USD, at the 10th, 25th, 50th, 75th and 90th percentiles: Residual biological scientists group (19-1029) $60,430, $76,800, $98,920, $127,670, $168,010. Statisticians (15-2041) $64,000, $82,220, $105,650, $141,490, $174,050. These national rows can be compared or subtracted at a matched percentile as a group-level contrast. They do not estimate a bioinformatics-versus-biostatistics wage gap. The two O*NET specialties are narrower than the federal codes shown. OEWS measures covered payroll employees’ gross straight-time wages. It excludes self-employment, overtime premiums and employer benefits. State medians were $113,530 and $135,960 in California and $104,120 and $136,020 in New York, with the biological group first in each pair. They are same-period state samples. Neither amounts to a local quote for either specialty.\n\nUniversity jobs can pay a salary under a staff series or a fixed-term grant appointment. Public jobs can use a grade and step. Private research employers may add an incentive or equity with their own vesting and risk. For five-year cash flow, compare a paid entry analyst route and a master's or doctoral pathway using actual tuition and fees net of aid, stipend duration, interest, health insurance and possible time to the first full salary. Biostatistics graduate coursework can add design and inference depth. Bioinformatics coursework can add biological domain depth and computational evidence. The program name alone does not set either salary.\n\nStart with offers in the same labor market at the same responsibility level. Record base cash for the committed term, contracted hours, variable cash separately, employer retirement and insurance costs. Use two scenarios for a grant renewal or a private incentive. Record the next title and what qualifies you for advancement, including whether the scope exposes you to study design or pipeline ownership. Model loan service and avoided tuition separately so an earlier start and a funded degree can be evaluated with the same time horizon.",
+    "certs": [
+      {
+        "name": "Public research classification",
+        "officialScope": "These research roles are generally hired through education and experience criteria for the work in scope. California's updated Research Scientist series illustrates how a state can consolidate specialty tracks under one title. A senior bioinformatics duty statement shows the reporting line and work allocation on one specific team.",
+        "workplaceBoundary": "Civil-service examination eligibility is not an occupational license or proof of statistical approval rights. A software certification or degree may help qualify someone to apply, while the actual job determines what they can deliver independently.",
+        "verificationTips": "Check current class and agency requirements separately from the duty statement. Ask how the team handles access to data and who reviews first analyses.",
+        "officialLinks": [
+          {
+            "label": "California Research Scientist classification consolidation",
+            "href": "https://hrnet.calhr.ca.gov/CalHRNet/Documents/PayLetters/pdf/pl2606.pdf?AspxAutoDetectCookieSupport=1",
+            "note": "Pay Letter 26-06, February 2, 2026; abolition and retitling actions effective January 30, 2026."
+          },
+          {
+            "label": "California CDPH senior bioinformatics duty statement",
+            "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=29135080&name=DA-BIU.530.RSIV%28Chem.Sci%29.909.SrBioinformatician-ResearchDataAnalyst.SEP25.pdf",
+            "note": "Senior Bioinformatician / Research Data Analyst, Research Scientist IV, supervisory reporting and role allocation; 2025 duty sample before California’s classification change."
+          }
+        ]
+      },
+      {
+        "name": "Biostatistics appointment and study responsibility",
+        "officialScope": "New York's public Research Scientist 2 posting illustrates a role explicitly using Biostatistics/Health Services Research. The job combines the work description and a degree/experience route with a grade.",
+        "workplaceBoundary": "A New York title and grade are examples from one employer. They do not transfer a clinical or regulatory signature authority to a statistician. The study team assigns technical and external release responsibility.",
+        "verificationTips": "Read the minimum qualification and work sections together. Check whether your prior study design, analytics or graduate work meets that exact route.",
+        "officialLinks": [
+          {
+            "label": "New York Research Scientist 2 posting",
+            "href": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=229777",
+            "note": "Biostatistics/Health Services Research duties, appointment grade and degree/experience alternatives; dated November 30, 2026."
+          },
+          {
+            "label": "O*NET Biostatisticians",
+            "href": "https://www.onetonline.org/link/summary/15-2041.01",
+            "note": "Study design, statistical analysis and reporting; narrower than the parent wage series."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Find the work you will be paid to learn",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Funded time",
+        "question": "Which projects fund the appointment and what time is protected to build methods or take required courses?"
+      },
+      {
+        "label": "Next grade",
+        "question": "Which work samples count toward the next level: a dependable data release, an analysis plan, the review of others' estimates, or a combination?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skill growth from team fit",
+    "summary": "Use a technical skill and a work condition to compare specific offers. A portfolio can start with plant records and still reveal whether you want to own a data release or work upstream on design.",
+    "skillsHeading": "Skills worth testing",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "State the unit before joining tables",
+        "summary": "Write a small public data dictionary and predict how a repeated key changes row count. Have a second reader find the original location of an example row.",
+        "interviewQuestions": [
+          "How does your team document a disagreement about identifier rules?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Specify an estimand in plain language",
+        "summary": "Name who or what the estimate describes, the described outcome, contrast and time frame. Show how one different inclusion rule would change the question.",
+        "interviewQuestions": [
+          "Would I have a role in choosing outcomes before data arrive?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Explain uncertainty to a decision-maker",
+        "summary": "Choose a public example and explain whether the reported interval depends on the sampling unit or analysis method. State what evidence a reader needs before acting on the estimate.",
+        "interviewQuestions": [
+          "Who reviews interpretation before a table goes into a public report?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Workday constraints worth verifying",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Intake and maintenance load",
+        "summary": "A support queue can dominate even when a posting mentions scientific research. Ask which parts of the calendar are for scheduled analyses and which are for support or data remediation.",
+        "interviewQuestions": [
+          "How many research groups submit requests and who controls priorities?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Revisions and decision meetings",
+        "summary": "The person interpreting a result may need to negotiate when another team requests a different denominator or presentation. Decide whether you enjoy explaining this sort of change under a deadline.",
+        "interviewQuestions": [
+          "Who decides which late changes can go into the analysis plan?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleA",
+        "label": "Funding and source access",
+        "summary": "Shared-source data work can stop while approvals, documentation or a revised table are outstanding. Find out what work continues during that period and how dependencies reach the people who can resolve them.",
+        "interviewQuestions": [
+          "What happens to project duties when an input is unavailable or a grant is between terms?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Do I define how sample IDs and annotation releases are handled, or take a table from another team after its definitions are locked?",
+      "Can I help define the outcome, analysis population and missing data strategy, or will I receive an approved statistical analysis plan after those decisions?"
+    ],
+    "crossTrackNote": "Both roles benefit from careful coding. For your next interview, compare whether the post asks you to establish data reliability, design an inference or independently lead both parts.",
+    "offlinePrintHint": "Save the work sample, its data source, the role that reviews it, and the question you want an employer to answer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes: repair the group comparison on paper",
+    "summary": "Choose one track. Use the offline extract to leave a review note for a teammate. No code or research-system access is required.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Case inputs: ",
+    "factSummary": "R PlantGrowth source. Weight is dry weight, without units stated in the help page. The excerpt uses 1-based source rows: 1 is ctrl with 4.17, 2 is ctrl with 5.58, 21 is trt2 with 6.31, and 22 is trt2 with 5.12.\n\nThe simulated export has five rows because row 21 appeared twice during a join. The four listed source rows are the intended subset. The designated data lead clears the corrected dataset, and the statistical lead reviews the descriptive result before the project owner shares it.",
+    "publicLinks": [
+      {
+        "label": "R datasets PlantGrowth documentation",
+        "href": "https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/PlantGrowth.html",
+        "note": "Dry weights and treatment/control grouping. Documentation does not specify units."
+      },
+      {
+        "label": "R project PlantGrowth source",
+        "href": "https://svn.r-project.org/R/trunk/src/library/datasets/data/PlantGrowth.R",
+        "note": "Ordered weight vector, group levels and labels; the exercise selects rows 1, 2, 21 and 22."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: write a data-review note",
+      "instruction": "Give pre- and post-correction totals and group counts. Identify the affected source row and what the review packet must preserve."
+    },
+    "taskB": {
+      "title": "Track B: write a statistical-review note",
+      "instruction": "Using the intended rows, give both descriptive means, their difference and scope. Explain why the duplicated record could not count as a new observation."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass the two Common checks and the two checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite PlantGrowth, identify the repeated source position and preserve unspecified units.",
+      "Common: Distinguish the technical review from the statistical review and release.",
+      "Track A: State export and retained totals, with correct group counts for each.",
+      "Track A: Preserve original export and source references.",
+      "Track B: State means with denominators and their difference.",
+      "Track B: Limit the difference to this subset and reject increased independence from the join."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "The PlantGrowth export repeats trt2 row 21, giving five export rows: two ctrl and three trt2. Keep four intended observations, two per group, in the corrected working table. Preserve the five-row export and the one-based source references with the exception for this extract. The dry-weight unit is unspecified. The data lead clears this version, the statistical lead reviews its descriptive calculation, and the project owner controls sharing.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Using the PlantGrowth subset after excluding the added copy of row 21, ctrl has two values with mean 4.875 and trt2 has two values with mean 5.715. The difference is 0.840 in the source's unspecified units. The copied record provides no extra independent evidence. I report this as a descriptive difference in the four selected rows. The data lead clears the input, the statistical lead reviews the estimate, and the project owner approves sharing."
+  },
+  "tools": {
+    "title": "Use the next tool that answers a real question",
+    "summary": "A research title can invite several paths. Keep a distinction between testing interest, looking at daily working conditions and learning exactly how an employer assigns study responsibilities.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Review six RIASEC interest dimensions and a three-letter interest code.",
+        "purposeHint": "Explore your interest in analysis, investigation and structured data work before choosing a research setting.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare work preferences",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style, and working conditions.",
+        "purposeHint": "Check whether independent analysis, client meetings or service interruptions fit how you want to work.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two job profiles side by side",
+        "description": "Check duties and fit signals for two careers you are considering.",
+        "purposeHint": "Try an adjacent pairing such as statistics and mathematics when your shortlist is still wider than these roles.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next steps",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Keep a record of your questions",
+        "description": "Collect questions and follow-up actions for a conversation or a job shadow.",
+        "purposeHint": "Capture which decision authority, training support and long-term project opportunities to ask an interviewer about.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Open the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Bioinformatics Scientists",
+        "href": "/en/career/jobs/bioinformatics-scientists"
+      },
+      {
+        "label": "Biostatisticians",
+        "href": "/en/career/jobs/biostatisticians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "What matters most when comparing bioinformatics and biostatistics compensation?",
+      "answer": "Fixed salary is the starting point. University staff, government grades and commercially funded positions can add different extras, including a written incentive or known retirement contribution. Inspect which level owns validation rules or independently designs statistical work, and whether assuming that responsibility qualifies you for the next grade. Avoid roles that offer only recurring exports or prewritten tables if you need to grow into study decisions. Compare same-city, same-level offers using reliable cash, contracted time, variable terms, benefit costs and the financial downside of an appointment ending."
+    },
+    {
+      "id": "auto",
+      "question": "Where does automation help in 2026?",
+      "answer": "R can join sources and aggregate a grouped table from rules the team supplies. Statistical software can fit a declared model and compute summaries. A data analyst still checks key and observation identity, and a biostatistician still decides whether the model corresponds to the plan and whether the estimate supports the claim. Generated code needs review of its data choices as well as whether it runs."
+    },
+    {
+      "id": "different",
+      "question": "Is the difference simply data cleaning versus modeling?",
+      "answer": "Both can model and both can check data. A bioinformatics deliverable can be accountable for trusting biological identifiers, references and repeatable outputs. A biostatistical deliverable can be accountable for the relationship between the study design and the estimate. Read the duties to see which decisions the employer actually allocates and where the roles overlap."
+    },
+    {
+      "id": "graduate",
+      "question": "Should I earn a master's before applying?",
+      "answer": "For structured data or research support work, compare bachelor's-level options that provide feedback and ownership. For statistical method work, a master's is the national benchmark and can supply design depth. Public appointments may specify experience substitutions. Look for paid routes with genuine research scope before assuming that any additional degree pays back within five years."
+    },
+    {
+      "id": "methods",
+      "question": "What should be in a portfolio if I'm switching from biology?",
+      "answer": "For bioinformatics, use a safe public dataset and show that another analyst can recreate the output from the stated source. For biostatistics, write a design decision, justify which units are independent and report uncertainty suitable to the design. A chart makes more sense when it is bundled with the question it answers and a readable version trail."
+    },
+    {
+      "id": "ownership",
+      "question": "Who decides whether to change a primary comparison?",
+      "answer": "The statistical lead should evaluate what a change would do to interpretation, and the study's designated approval process governs the decision. A data analyst can document why a source field or denominator changed. Record the reason, the approvals and whether the result is now exploratory before presenting it alongside prespecified results."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "wages",
+      "title": "U.S. occupational definitions and wages",
+      "links": [
+        {
+          "label": "May 2025 U.S. OEWS: Biological Scientists, All Other",
+          "href": "https://www.onetonline.org/link/localwages/19-1029.01",
+          "note": "Annual wages or Hourly wages table > United States; BLS 2025 wage data attribution; occupation 19-1029."
+        },
+        {
+          "label": "May 2025 California OEWS: Biological Scientists, All Other",
+          "href": "https://www.onetonline.org/link/localwages/19-1029.01?st=CA",
+          "note": "Annual wages or Hourly wages table > California; BLS 2025 wage data attribution; occupation 19-1029."
+        },
+        {
+          "label": "May 2025 New York OEWS: Biological Scientists, All Other",
+          "href": "https://www.onetonline.org/link/localwages/19-1029.01?st=NY",
+          "note": "Annual wages or Hourly wages table > New York; BLS 2025 wage data attribution; occupation 19-1029."
+        },
+        {
+          "label": "May 2025 U.S. OEWS: Statisticians",
+          "href": "https://www.onetonline.org/link/localwages/15-2041.01",
+          "note": "Annual wages or Hourly wages table > United States; BLS 2025 wage data attribution; occupation 15-2041."
+        },
+        {
+          "label": "May 2025 California OEWS: Statisticians",
+          "href": "https://www.onetonline.org/link/localwages/15-2041.01?st=CA",
+          "note": "Annual wages or Hourly wages table > California; BLS 2025 wage data attribution; occupation 15-2041."
+        },
+        {
+          "label": "May 2025 New York OEWS: Statisticians",
+          "href": "https://www.onetonline.org/link/localwages/15-2041.01?st=NY",
+          "note": "Annual wages or Hourly wages table > New York; BLS 2025 wage data attribution; occupation 15-2041."
+        },
+        {
+          "label": "O*NET Bioinformatics Scientists",
+          "href": "https://www.onetonline.org/link/summary/19-1029.01",
+          "note": "Public O*NET task profile, software skills and title examples; narrower than the parent wage series."
+        },
+        {
+          "label": "O*NET Biostatisticians",
+          "href": "https://www.onetonline.org/link/summary/15-2041.01",
+          "note": "Study design, statistical analysis and reporting; narrower than the parent wage series."
+        },
+        {
+          "label": "BLS Mathematicians and Statisticians handbook",
+          "href": "https://www.bls.gov/ooh/math/mathematicians-and-statisticians.htm",
+          "note": "Education and employment setting examples, with some bachelor's-level positions and some specialized graduate roles."
+        },
+        {
+          "label": "BLS 2018 Standard Occupational Classification",
+          "href": "https://www.bls.gov/soc/2018/major_groups.htm",
+          "note": "Detail codes 19-1029, 15-2041 and 15-2021 and the healthcare occupation codes."
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey scope, wage definition, straight-time wages, and exclusions."
+        },
+        {
+          "label": "BLS occupational wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentile definitions for reading distributions."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Professional standards and state examples",
+      "links": [
+        {
+          "label": "California CDPH senior bioinformatics duty statement",
+          "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=29135080&name=DA-BIU.530.RSIV%28Chem.Sci%29.909.SrBioinformatician-ResearchDataAnalyst.SEP25.pdf",
+          "note": "Senior Bioinformatician / Research Data Analyst, Research Scientist IV, supervisory reporting and role allocation; 2025 duty sample before California’s classification change."
+        },
+        {
+          "label": "California Research Scientist classification consolidation",
+          "href": "https://hrnet.calhr.ca.gov/CalHRNet/Documents/PayLetters/pdf/pl2606.pdf?AspxAutoDetectCookieSupport=1",
+          "note": "Pay Letter 26-06, February 2, 2026; abolition and retitling actions effective January 30, 2026."
+        },
+        {
+          "label": "New York Research Scientist 2 posting",
+          "href": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=229777",
+          "note": "Biostatistics/Health Services Research duties, appointment grade and degree/experience alternatives; dated November 30, 2026."
+        },
+        {
+          "label": "U.S. Department of Labor FLSA FAQ",
+          "href": "https://www.dol.gov/agencies/whd/flsa/faq",
+          "note": "Covered nonexempt overtime and federal rules."
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "Public exercise materials and tool documentation",
+      "links": [
+        {
+          "label": "NCBI Gene Expression Omnibus repository update",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10767856/",
+          "note": "Repository accession types and terminology; used for careers/portfolio scope, not clinical or wet-lab instructions."
+        },
+        {
+          "label": "R datasets PlantGrowth documentation",
+          "href": "https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/PlantGrowth.html",
+          "note": "Dry weights and treatment/control grouping. Documentation does not specify units."
+        },
+        {
+          "label": "R project PlantGrowth source",
+          "href": "https://svn.r-project.org/R/trunk/src/library/datasets/data/PlantGrowth.R",
+          "note": "Ordered weight vector, group levels and labels; the exercise selects rows 1, 2, 21 and 22."
+        },
+        {
+          "label": "UCI Iris dataset and data dictionary",
+          "href": "https://archive.ics.uci.edu/dataset/53/iris",
+          "note": "Variable units, class counts, and differing values documented in the Additional Information section."
+        },
+        {
+          "label": "UCI Iris data file",
+          "href": "https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.data",
+          "note": "Original archive plain text trait table, no header."
+        },
+        {
+          "label": "R base merge documentation",
+          "href": "https://stat.ethz.ch/R-manual/R-devel/library/base/html/merge.html",
+          "note": "Join keys, duplicate matches and unmatched row behavior."
+        },
+        {
+          "label": "R aggregate documentation",
+          "href": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/aggregate.html",
+          "note": "Grouped calculations contingent on specified grouping columns."
+        },
+        {
+          "label": "R lm documentation",
+          "href": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/lm.html",
+          "note": "Formula, input assumptions and fitted model outputs."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Four-week work sample",
+    "title": "Build a reproducible dataset or a clean analysis note",
+    "summary": "Work with public PlantGrowth and Iris records. Produce four separate artifacts that show data readiness in one track and complete reasoning about a comparison in the other. Neither track requires access to patients or an operational study.",
+    "tracks": [
+      {
+        "id": "A",
+        "title": "Data contracts and release checks",
+        "badge": "Bioinformatics track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use PlantGrowth help and source to create a provenance manifest, including the original row units and category labels. State explicitly where the documentation leaves a field unknown. Verify each source pointer by opening it without a login."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a local row-count audit on the full Iris trait table using the R merge help. Assign explicit row keys, create a small auxiliary table for a tabletop comparison and record how a deliberately repeated key changes the count."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the GEO repository update to diagram repository-level versus sample-level identifiers for a generic public plant study. Define three schema checks that require only metadata and say what action each violation triggers."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Produce a short reproducibility packet for the public 30-row PlantGrowth source. Include index order, group counts, version citation and an exception policy. Have someone verify a count and explain the policy using the packet."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "title": "Design and inference evidence",
+        "badge": "Biostatistics track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the published PlantGrowth description and define a descriptive estimand for the full table. State how the target and interpretation would change if you instead wanted a population treatment effect."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the full public dataset to compare three group distributions. Present one measure of central tendency and one measure of spread per group. Document the observations contributing to each number and check every denominator."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a one-page sensitivity plan for a simulated missing record and a change in the comparison group. State which changes alter the question and which make results less precise. Use the public codebook to ground your assumptions."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a decision memo with your full-table estimate, clearly stated assumptions, and one unresolved design question. Ask a reader to identify the estimand, source and unit from the memo without referring to the code."
+          }
+        ]
+      }
+    ]
+  }
+}

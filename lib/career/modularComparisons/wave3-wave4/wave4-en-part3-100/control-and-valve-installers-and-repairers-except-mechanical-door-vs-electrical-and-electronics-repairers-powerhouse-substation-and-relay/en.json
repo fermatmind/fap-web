@@ -1,0 +1,537 @@
+{
+  "pairId": "control-and-valve-installers-and-repairers-except-mechanical-door-vs-electrical-and-electronics-repairers-powerhouse-substation-and-relay",
+  "locale": "en",
+  "title": "Control and Valve Technicians vs. Powerhouse and Substation Repairers: Which Equipment Do You Want to Maintain?",
+  "shortTitle": "Valve Technicians vs. Substation Repairers",
+  "description": "Compare equipment, working conditions, US pay, entry routes, and a paper-only exercise for two maintenance careers.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "At a U.S. power plant, a planned outage can bring a steam-system valve team and an electrical maintenance team into the same scheduling meeting. One group works on regulating devices; the other maintains electrical equipment and protective relays. The valve record can describe its device and unresolved mechanical questions, while the electrical record addresses its own equipment and tests. Choose by the equipment, training and working conditions you want to learn, not by assuming the same technician owns both decisions.",
+    "roleA": {
+      "badgeTitle": "Control and valve technician",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Reported titles include control valve technician, instrument technician, and meter technician.",
+      "keywords": "Valves, regulators, meters, maintenance records"
+    },
+    "roleB": {
+      "badgeTitle": "Powerhouse and substation repairer",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Reported titles include relay technician, substation technician, and electrical technician.",
+      "keywords": "Relays, power equipment, wiring diagrams, test records"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the actual job",
+    "interviewBoundaryQuestions": [
+      "Which valves, regulators, meters, or instruments would a new hire document and maintain, and who reviews the work?",
+      "Which relays or electrical equipment would a new hire support, and how are qualifications and authorization assigned?"
+    ],
+    "riasecBoundaryNote": "An interest code describes interests to explore. It does not establish competence, licensing, authorization, or suitability for a particular employer."
+  },
+  "topology": {
+    "title": "Follow the work from equipment record to reviewed handoff",
+    "summary": "The two tracks can contribute to the same facility without owning the same equipment or approval. The steps below describe records and coordination, not instructions for operating equipment.",
+    "ariaLabel": "Three documentation steps for each occupation and two review bridges",
+    "leftZoneTitle": "Control and valve track",
+    "leftSteps": [
+      {
+        "title": "Identify the device",
+        "detail": "Associate a valve, regulator, or meter with the actual work order and equipment record. A product bulletin describes a family of products; it does not identify the installed configuration."
+      },
+      {
+        "title": "Document the finding",
+        "detail": "Control and valve workers install, repair and maintain mechanical regulating devices, including valves and regulators. Their assigned maintenance record can include actual tests, materials and repairs; the employer determines the device and task."
+      },
+      {
+        "title": "Submit the handoff",
+        "detail": "Send the record and any unresolved discrepancy to the designated maintenance reviewer. The recipient and any further work depend on the facility's assignment."
+      }
+    ],
+    "centerZoneTitle": "Shared boundary",
+    "upperBridge": {
+      "title": "Shared generating plant",
+      "line1": "Steam can drive a turbine connected to an electrical generator.",
+      "line2": "The coordinator matches the work to each asset and preserves unresolved dependencies."
+    },
+    "lowerBridge": {
+      "title": "Distinct work and decisions",
+      "line1": "Valve and electrical specialists return separate equipment findings.",
+      "line2": "The facility assigns reviewers and any subsequent work to authorized people."
+    },
+    "rightZoneTitle": "Powerhouse and substation track",
+    "rightSteps": [
+      {
+        "title": "Identify the equipment",
+        "detail": "Connect the relay or other electrical equipment to its actual asset record. Similar product names do not establish that two installed devices have the same ordered configuration."
+      },
+      {
+        "title": "Read the relevant documents",
+        "detail": "Powerhouse and substation repairers inspect, test, repair and maintain electrical equipment and in-service relays. They consult manuals and diagrams and keep records; the employer assigns the exact equipment and authorization."
+      },
+      {
+        "title": "Submit the handoff",
+        "detail": "Provide the relevant document reference and the known and missing facts to the designated electrical maintenance reviewer. Do not represent a documentation check as permission to operate equipment."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences that can change your decision",
+    "summary": "The first four rows are open. Expand the other four for entry, working conditions, responsibility, and career questions.",
+    "roleAColumn": "Control and valve",
+    "roleBColumn": "Powerhouse and substation",
+    "expandButtonLabel": "Show 4 more dimensions",
+    "collapseButtonLabel": "Hide four differences",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Equipment and work output",
+        "roleA": "Work concerns mechanical regulating and controlling devices, including valves, regulators, and meters. A maintenance record can include results, materials used, and repairs.",
+        "roleB": "Work concerns electrical equipment at generating stations and substations, including in-service relays. Test, repair, and maintenance records are part of the occupational task list.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and documents",
+        "roleA": "The occupational task list names hand tools, power tools, and precision testing equipment. A Fisher valve bulletin illustrates the kind of product information that must be matched to the actual device.",
+        "roleB": "The occupational task list names wiring diagrams, manuals, and instruments such as voltmeters and ohmmeters. A Multilin relay specification illustrates equipment-specific documentation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "Workplace and employer",
+        "roleA": "A job may involve plant maintenance, utility equipment, meters, or process-control devices. Read the posting to see which equipment and site are actually in scope.",
+        "roleB": "The occupational definition focuses on generating stations, substations, and relays. A specific role may belong to a utility, contractor, or other employer responsible for the equipment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "judgment",
+        "dimension": "What the record must distinguish",
+        "roleA": "A catalog value is not automatically the condition or configuration of an installed valve. A useful record keeps the device identity and the source of each fact together.",
+        "roleB": "A relay family specification is not automatically the ordered configuration of an installed relay. Keep the equipment identity, document revision, and unresolved configuration together.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Training and switching careers",
+        "roleA": "Mechanical aptitude and documented experience with the employer's equipment can be useful starting points. Ask what the training covers and when a trainee may take responsibility for records.",
+        "roleB": "Electrical theory and the ability to read equipment documentation are relevant to the occupational tasks. Ask how a new hire learns the employer's equipment and authorization process.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and real costs",
+        "roleA": "A role can involve physical equipment, travel between assets, or plant access requirements. The unattractive part may be documenting repetitive work in addition to handling equipment; the actual schedule and physical demands belong in the offer.",
+        "roleB": "A power facility can impose strict access, coordination, and documentation requirements. Electrical hazards and the consequences of incomplete records make this a poor fit for someone seeking independent hands-on work without structured supervision.",
+        "defaultVisible": false
+      },
+      {
+        "id": "approval",
+        "dimension": "Review and authorization",
+        "roleA": "Preparing a maintenance record does not make its author the person who approves the work or decides whether equipment can return to service.",
+        "roleB": "Preparing an electrical record does not grant switching authority or release authority. The actual facility must identify the reviewer, approver, and authorized personnel.",
+        "defaultVisible": false
+      },
+      {
+        "id": "direction",
+        "dimension": "Career direction and industry cycle",
+        "roleA": "Compare the employer's mix of installed devices, service work, and plant maintenance. A title shared by two postings can conceal very different equipment and travel requirements.",
+        "roleB": "Compare the employer's mix of generation, substation, and relay responsibilities. Ask how outages, project work, and routine maintenance affect this specific position rather than assuming a fixed schedule.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A planned steam-plant outage with two asset records",
+    "summary": "A simulated outage at one generating plant shows how a valve team and a relay team can coordinate through an assigned outage owner. It does not state how a real plant operates.",
+    "triggerLabel": "Record discrepancy: ",
+    "triggerBody": "In a simulated steam-driven generating plant, the outage coordinator receives a valve work order and a separate generator-protection record. The valve team needs the device identification and the relay team needs the installed relay order; both details are missing. A Department of Energy guide describes steam passing through a turbine to produce power, and GE describes directional-relay protection for turbine-driven generators. Neither document identifies the simulated plant or establishes an installed configuration.",
+    "triggerCaveat": "No equipment condition, measurement, fault, or authorization is supplied. Do not infer one from the catalog values.",
+    "rows": [
+      {
+        "stage": "1",
+        "roleLabel": "Control and valve record author",
+        "tone": "roleA",
+        "verifiedFacts": "The valve table provides values for specified size, orifice, travel, and plug-series combinations.",
+        "openGaps": "The installed valve's identifying and ordering information has not been supplied.",
+        "actionAndApproval": "The valve worker documents the specific device, reported issue and unresolved identification for the outage coordinator and designated reviewer. A valve record alone does not establish electrical protection status."
+      },
+      {
+        "stage": "2",
+        "roleLabel": "Electrical record author",
+        "tone": "roleB",
+        "verifiedFacts": "The relay document lists two possible CT secondary ratings, dependent on the relay order.",
+        "openGaps": "The specific relay order and installed configuration have not been supplied.",
+        "actionAndApproval": "The electrical worker documents the relay identity, available record and missing order for the same coordinator and designated electrical reviewer. A relay record alone does not establish valve condition."
+      },
+      {
+        "stage": "3",
+        "roleLabel": "Facility owner and authorized approver",
+        "tone": "neutral",
+        "verifiedFacts": "Both records identify a document and a configuration question.",
+        "openGaps": "The facility's actual reviewer, approver, acceptance criteria, and personnel authorization are not provided.",
+        "actionAndApproval": "The coordinator checks that the work orders identify their receiving reviewers and outstanding questions; each designated reviewer checks its own record. Any return to service remains a separate site decision by authorized personnel."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What completes this paper handoff?",
+    "recoveryAcceptanceCriteria": "Both records identify the correct assets or explicitly retain missing identifiers, their sources and receiving reviewers. The coordinator tracks open questions and returns. Completion of a paper record does not establish work completion or authorize restoration.",
+    "defenseLayerNote": "Technical review, approval, and authorized execution are separate responsibilities. The actual site determines the people and conditions for each."
+  },
+  "payAndCerts": {
+    "title": "Pay, training costs, and state boundaries",
+    "summary": "Use a national distribution to frame a search, then compare actual offers in the same location and at the same experience level.",
+    "salaryHeading": "Read the two 2025 wage distributions",
+    "salaryBody": "The distributions overlap even though the reported national median for powerhouse and substation repairers is higher. The archived O*NET wage tables report 2025 annual wages at the 10th, 25th, 50th, 75th, and 90th percentiles as $45,910, $54,950, $74,340, $97,120, and $112,500 for control and valve installers and repairers. For powerhouse, substation, and relay repairers, the corresponding figures are $65,730, $81,860, $103,020, $118,870, and $129,920. O*NET attributes the data to BLS. These national employee distributions are not entry salaries, individual guarantees, or measures of total benefits; overtime premiums are not included. The published thresholds describe covered wage and salary employment, not self-employed business revenue; annualized wages do not guarantee paid hours.\n\nA valve worker may enter through employer training focused on the actual mechanical controls; a powerhouse or relay position may require electrical preparation and employer-specific qualification. Registered apprenticeship combines paid work, mentoring and instruction when a relevant program is available; the federal overview does not establish that a particular employer offers either route. Ask for net tuition after grants, borrowing, when paid hours begin and the wage steps in writing. A course fee or a year outside paid work changes early cash flow.\n\nCompare offers in the same area and at a similar level using guaranteed hours. As a purely illustrative five-year calculation, 2,000 paid hours each year at $24 equals $240,000 in gross base pay before expenses; one unpaid study year followed by four years at $30 for 2,000 hours equals $240,000, or $230,000 after $10,000 net tuition. These invented assumptions are not predictions or actual occupation rates. Replace them with written pay, paid training, grants, debt, hours and costs; list premiums and benefits separately and do not assume raises.",
+    "certs": [
+      {
+        "name": "California C-10 electrical contractor classification",
+        "officialScope": "California's Contractors State License Board describes the C-10 electrical contractor classification and the electrical work within its scope.",
+        "workplaceBoundary": "This is a contractor classification. Its existence does not establish that every employee in either occupation must hold a C-10 license.",
+        "verificationTips": "Check the actual business arrangement, work scope, and current state and local requirements with the responsible authority.",
+        "officialLinks": [
+          {
+            "label": "California Contractors State License Board",
+            "href": "https://www2.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C10"
+          }
+        ]
+      },
+      {
+        "name": "Texas electrician licensing exemptions",
+        "officialScope": "Texas lists an exemption for work on equipment under the exclusive control of an electric utility, electric cooperative, or power generation company.",
+        "workplaceBoundary": "The equipment and exclusive-control conditions matter. The exemption cannot be generalized to every electrical role or every employer.",
+        "verificationTips": "Check the current TDLR exemption text against the employer, equipment, and actual work before drawing a conclusion.",
+        "officialLinks": [
+          {
+            "label": "Texas Department of Licensing and Regulation",
+            "href": "https://www.tdlr.texas.gov/electricians/exemptions.htm"
+          }
+        ]
+      },
+      {
+        "name": "Registered apprenticeship",
+        "officialScope": "Registered apprenticeship is a structured training route, not a universal occupational license.",
+        "workplaceBoundary": "A program's eligibility, pay, instruction, and credential depend on the specific program and employer.",
+        "verificationTips": "Read the program's actual terms and confirm whether its work and instruction match the equipment you want to learn.",
+        "officialLinks": [
+          {
+            "label": "Apprenticeship.gov",
+            "href": "https://www.apprenticeship.gov/"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare what you like with the conditions you accept",
+    "summary": "Consider skills and work conditions separately. A preference is a starting point for exploration, not a score or qualification.",
+    "skillsHeading": "Activities to explore",
+    "skillsOptions": [
+      {
+        "id": "valve-record",
+        "track": "roleA",
+        "label": "Device and maintenance records",
+        "summary": "You like connecting a device identity to a clear record of what was found and what remains unknown.",
+        "interviewQuestions": [
+          "Which valve or meter records would a trainee prepare, and who reviews them?"
+        ]
+      },
+      {
+        "id": "relay-documents",
+        "track": "roleB",
+        "label": "Electrical documents",
+        "summary": "You want to learn how a manual, schematic, or wiring diagram relates to the equipment record.",
+        "interviewQuestions": [
+          "Which drawings and manuals does a new hire learn to read first?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Clear handoffs",
+        "summary": "You can tolerate documenting missing facts and sending a question to the appropriate reviewer.",
+        "interviewQuestions": [
+          "How are unresolved discrepancies handed between maintenance and engineering?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to discuss",
+    "conditionsOptions": [
+      {
+        "id": "schedule",
+        "label": "Schedule and callouts",
+        "summary": "Decide what shift, outage, weekend, or callout arrangements you can accept.",
+        "interviewQuestions": [
+          "What does the written schedule say about shifts, overtime, and callouts?"
+        ]
+      },
+      {
+        "id": "location",
+        "label": "Site and travel",
+        "summary": "A plant, a substation, and a route between assets create different travel and access demands.",
+        "interviewQuestions": [
+          "Where are the assets, and how is travel time treated?"
+        ]
+      },
+      {
+        "id": "supervision",
+        "label": "Training and supervision",
+        "summary": "A strong starting arrangement identifies both instruction and the limits of a trainee's responsibility.",
+        "interviewQuestions": [
+          "Who supervises a new hire and how are responsibilities expanded?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which equipment and records will this position actually own?",
+      "What is the paid training period and what does the employee pay for?"
+    ],
+    "crossTrackNote": "A preference for one set of activities does not settle your preference for the other job's schedule or work environment.",
+    "offlinePrintHint": "Save your questions and compare answers from actual postings and interviews."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: read two equipment specifications",
+    "summary": "Choose a track. Read these sources and simulated notes only; do not operate equipment.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Simulated records: ",
+    "publicLinks": [
+      {
+        "label": "Emerson Fisher 24000 bulletin, Table 2, PDF page 5",
+        "href": "https://www.emerson.com/is/content/emerson/en/final-control/flow-controls/documents/d103327x012.pdf#page=5",
+        "note": "Flow coefficients at 100% opening; product family values do not establish installed configuration."
+      },
+      {
+        "label": "GE Multilin 850 specifications, PDF page 13",
+        "href": "https://www.gevernova.com/electrification/sites/default/files/resources/products/brochures/8series_a4_web.pdf#page=13",
+        "note": "CT secondary depends on relay ordering; specifications do not identify an installed device."
+      }
+    ],
+    "factSummarySegments": [
+      {
+        "text": "Fisher 24000 Table 2, PDF page 5: NPS 1/2, orifice 0.8125 inches, travel 0.50 inches, series 577 lists Cv 4 or 6 at 100% opening. The installed valve is unidentified."
+      },
+      {
+        "text": "GE Multilin 850 specifications, PDF page 13: CT secondary 1 A or 5 A depending on relay order; nominal DC voltage 125 to 250 V. The installed order is unknown."
+      },
+      {
+        "text": "Simulated paper route: A sends to B, then reviewer; correct and resubmit returns. After approval, a separate coordinator decides whether to approve sending to the designated custodian. No site work is authorized."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Valve table",
+      "instruction": "Identify the table row, both Cv values and missing installed configuration; state the paper route. Do not select a value or describe physical work."
+    },
+    "taskB": {
+      "title": "Track B: Relay specification",
+      "instruction": "Identify both CT ratings, their ordering condition, the DC voltage and missing order; state the paper route. Do not describe electrical work."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Paper checklist",
+    "rubricPassRule": "Meet both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Identify the record and its approval route as simulated; do not infer an installed condition or field authorization.",
+      "Common: Send A to B to reviewer; correct and resubmit returns. After reviewer approval, a separate coordinator decides whether to approve sending to the designated records custodian.",
+      "Track A: Identify NPS 1/2, 0.8125-inch orifice, 0.50-inch travel, series 577, and Cv 4 or 6 at 100% opening.",
+      "Track A: Preserve both alternatives and identify the missing installed configuration without selecting a value.",
+      "Track B: Identify CT secondary 1 A or 5 A depending on the order and nominal DC 125 to 250 V.",
+      "Track B: Identify the missing relay order and do not treat specifications as measurements or authorization."
+    ],
+    "sampleAnswerALabel": "Sample A: ",
+    "sampleAnswerA": "In this simulated record and approval route, Fisher 24000 Table 2, PDF page 5, gives Cv 4 or 6 at 100% opening for NPS 1/2, 0.8125-inch orifice, 0.50-inch travel and series 577. The installed configuration is unknown, so I do not choose a value. A sends to B and then reviewer; returned notes are corrected and resubmitted. After reviewer approval, a separate coordinator decides whether to approve sending to the designated custodian. This does not authorize equipment work.",
+    "sampleAnswerBLabel": "Sample B: ",
+    "sampleAnswerB": "In this simulated record and approval route, GE Multilin 850 PDF page 13 lists a CT secondary of 1 A or 5 A depending on the order and nominal DC voltage of 125 to 250 V. The installed relay order is unknown; these are not measurements. A sends to B and then reviewer; returned notes are corrected and resubmitted. After reviewer approval, a separate coordinator decides whether to approve sending to the designated custodian. This does not authorize equipment work."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Each tool serves a different decision. Start with the one that answers your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "Explore activities",
+        "tone": "roleA",
+        "title": "Explore your career interests",
+        "description": "Use the Holland interest test if you have not yet chosen a direction and want to explore activities that appeal to you.",
+        "purposeHint": "Interest is a starting point, not proof of ability.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "Consider conditions",
+        "tone": "roleB",
+        "title": "Explore work activities and conditions",
+        "description": "Use the career test when you want to consider work activities, ways of working, and conditions together.",
+        "purposeHint": "Choose this when work conditions are your current question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Choose two careers",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Place another two occupations side by side when you want a different comparison.",
+        "purposeHint": "Use it to widen or narrow your shortlist.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Record questions",
+        "tone": "accent",
+        "title": "Keep an exploration worksheet",
+        "description": "Record the equipment, training questions, and working conditions you want to check in interviews.",
+        "purposeHint": "Keep notes you can use in your next conversation.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Explore the individual careers",
+    "profileLinks": [
+      {
+        "label": "Control and valve installers and repairers",
+        "href": "/en/career/jobs/control-and-valve-installers-and-repairers-except-mechanical-door"
+      },
+      {
+        "label": "Powerhouse and substation repairers",
+        "href": "/en/career/jobs/electrical-and-electronics-repairers-powerhouse-substation-and-relay"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between these careers?",
+      "answer": "The control and valve occupation focuses on mechanical regulating and controlling devices; the powerhouse and substation occupation focuses on electrical equipment in power facilities and relays. A real posting determines which assets and responsibilities are assigned to the job."
+    },
+    {
+      "id": "pay",
+      "question": "Which offer may pay more in practice?",
+      "answer": "The 2025 national median in the archived tables is higher for powerhouse and substation repairers, but the distributions overlap and an individual offer can differ. Compare guaranteed base pay, shift or callout terms, overtime eligibility, benefits, and training costs. Ask which responsibilities or qualifications count in the employer's grade and pay review. A job limited to repetitive record copying may provide less exposure to the occupation's core equipment work; check what a trainee can learn under supervision. Compare offers in the same location and at a similar experience level. For a valve trainee, ask whether supervised assignments progress beyond stocking replacement parts to device records and diagnosis. For a relay trainee, ask whether the role progresses beyond routine logs to reading schematics and supporting equipment reviews; obtain the employer’s grade and supervision criteria."
+    },
+    {
+      "id": "license",
+      "question": "Do both careers require an electrician license?",
+      "answer": "Do not assume one rule covers every job. California's C-10 is an electrical contractor classification, while Texas lists a state electrician-licensing exemption for equipment under the exclusive control of specified utility or power-generation entities. Neither statement settles an individual job: check the employer, equipment, work scope, and current state and local rules."
+    },
+    {
+      "id": "entry",
+      "question": "Can a career changer enter without a four-year degree?",
+      "answer": "A four-year degree is not established here as a universal requirement for either occupation. A particular employer or training program can set its own entry conditions. Compare the actual prerequisites, paid training, tuition, supervision, and equipment exposure before choosing a route."
+    },
+    {
+      "id": "conditions",
+      "question": "Which job has the easier schedule?",
+      "answer": "The occupation titles do not establish a reliable schedule comparison. Ask each employer for the shift, outage, travel, weekend, and callout terms. Consider whether the physical setting and documentation responsibilities fit your life as well as whether the work itself interests you."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can software or AI change in these jobs in 2026?",
+      "answer": "Microsoft Excel AutoFilter can show rows meeting a selected column criterion, helping organize a work-order register. Its official documentation establishes the software feature, not its use by either occupation. A generative summary could omit an equipment identifier or confuse a product specification with a measurement. A person must check source documents, resolve discrepancies, and follow the facility's authority; software cannot establish a condition or authorize equipment work."
+    },
+    {
+      "id": "next",
+      "question": "How should I decide if both sound interesting?",
+      "answer": "Start with the equipment and records you want to understand, then compare the actual training and working conditions. Use the paper exercise to notice whether valve-table or relay-specification documentation holds your attention; it is not a skills certification or a substitute for supervised training."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupational tasks and wages",
+      "links": [
+        {
+          "label": "O*NET: Control and Valve Installers and Repairers",
+          "href": "https://www.onetonline.org/link/details/49-9012.00",
+          "note": "Tasks and occupational scope; archived page updated 2026."
+        },
+        {
+          "label": "O*NET: Powerhouse, Substation, and Relay Repairers",
+          "href": "https://www.onetonline.org/link/details/49-2095.00",
+          "note": "Tasks and occupational scope; archived page updated 2026."
+        },
+        {
+          "label": "O*NET wage table: control and valve",
+          "href": "https://www.onetonline.org/link/localwages/49-9012.00",
+          "note": "Archived 2025 national percentiles attributed to BLS; original OEWS table not independently checked."
+        },
+        {
+          "label": "O*NET wage table: powerhouse and substation",
+          "href": "https://www.onetonline.org/link/localwages/49-2095.00",
+          "note": "Archived 2025 national percentiles attributed to BLS; original OEWS table not independently checked."
+        }
+      ]
+    },
+    {
+      "id": "state-and-training",
+      "title": "State and training authorities",
+      "links": [
+        {
+          "label": "California Contractors State License Board",
+          "href": "https://www2.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C10",
+          "note": "The archived C-10 classification page supports the contractor scope; the exact page URL needs verification."
+        },
+        {
+          "label": "Texas Department of Licensing and Regulation",
+          "href": "https://www.tdlr.texas.gov/electricians/exemptions.htm",
+          "note": "The archived electrician exemptions page supports the specified utility-equipment condition; the exact page URL needs verification."
+        },
+        {
+          "label": "Registered apprenticeship",
+          "href": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program",
+          "note": "Program overview; individual program terms vary."
+        }
+      ]
+    },
+    {
+      "id": "paper-and-software",
+      "title": "Product and software originals",
+      "links": [
+        {
+          "label": "Emerson Fisher 24000 bulletin, Table 2, PDF page 5",
+          "href": "https://www.emerson.com/is/content/emerson/en/final-control/flow-controls/documents/d103327x012.pdf#page=5",
+          "note": "Flow coefficients at 100% opening; product family values do not establish installed configuration."
+        },
+        {
+          "label": "GE Multilin 850 specifications, PDF page 13",
+          "href": "https://www.gevernova.com/electrification/sites/default/files/resources/products/brochures/8series_a4_web.pdf#page=13",
+          "note": "CT secondary depends on relay ordering; specifications do not identify an installed device."
+        },
+        {
+          "label": "Microsoft Excel: filter data",
+          "href": "https://support.microsoft.com/en-us/office/filter-data-in-a-range-or-table-01832226-31b5-4568-8806-38c37dcc180e",
+          "note": "AutoFilter capability, not evidence of occupational adoption."
+        }
+      ]
+    },
+    {
+      "id": "shared-plant-and-training",
+      "title": "Shared facility and training",
+      "links": [
+        {
+          "label": "U.S. Department of Energy: Steam System Survey Guide",
+          "href": "https://www.energy.gov/sites/default/files/2014/04/f15/steam_survey_guide.pdf#page=43",
+          "note": "Steam through a turbine can produce power; not evidence of the simulated facility."
+        },
+        {
+          "label": "GE Vernova: GGP directional relay application",
+          "href": "https://www.gevernova.com/electrification/automation/protection-control-metering/single-function/ggp-power-directional-relays",
+          "note": "Describes directional protection for turbine-driven generators."
+        },
+        {
+          "label": "U.S. Department of Labor: career seekers and apprenticeship",
+          "href": "https://www.apprenticeship.gov/career-seekers",
+          "note": "General paid training model; no specific occupation or employer is promised."
+        }
+      ]
+    }
+  ]
+}

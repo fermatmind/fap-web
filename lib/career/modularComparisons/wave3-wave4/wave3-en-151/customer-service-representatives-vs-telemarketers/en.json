@@ -1,0 +1,554 @@
+{
+  "pairId": "customer-service-representatives-vs-telemarketers",
+  "locale": "en",
+  "title": "Customer Service Representative vs. Telemarketer: Is the Call for Help or for a Sale?",
+  "shortTitle": "Customer Service Representative vs. Telemarketer",
+  "description": "Compare U.S. support and telephone sales by purpose, contact records, Do Not Call boundaries, wage distributions, training costs, and working conditions.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A caller says their bill looks wrong and asks to stop getting sales calls. One record needs a billing investigation and a promised service update. The other needs an accurate stop-sales disposition. Choose customer service if you prefer resolving an existing problem across contacts. Choose telemarketing if you prefer clearly bounded telephone conversations about an offer and can tolerate repeated rejection and measured outcomes. On a blended team, a callback and a sales offer may land on the same screen, so ask how the employer identifies the purpose and assigns responsibility.",
+    "roleA": {
+      "badgeTitle": "Customer Service Representative",
+      "riasecLabel": "Holland CES",
+      "aliases": "Customer Service Agent or Customer Care Representative",
+      "keywords": "CRM case, billing history, service callback, escalation"
+    },
+    "roleB": {
+      "badgeTitle": "Telemarketer",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Telephone Sales Representative or Telemarketer",
+      "keywords": "Sales queue, approved script, disposition code, suppression flag"
+    },
+    "interviewBoundaryTitle": "Ask how the employer labels the work",
+    "interviewBoundaryQuestions": [
+      "Which billing cases can I resolve myself, and who follows up after I refer a case to the adjustments team?",
+      "Which screen records an entity-specific Do Not Call request, and who reviews a mismatch between the call record and the sales queue?"
+    ],
+    "riasecBoundaryNote": "The Holland CES and ECS labels describe interests. They do not measure sales ability, service judgment, legal knowledge, fit for a paced phone shift or authorization to contact anyone."
+  },
+  "topology": {
+    "title": "One person can have two different records with two owners",
+    "summary": "Service and sales can both use a telephone, a contact history and an employer system. The case belongs to the service issue. The sales record belongs to the offer or the contact outcome. A service team needs an approved route to flag a sales-related request and an answer about who owns the update.",
+    "ariaLabel": "Three steps for the billing case and three steps for sales disposition and suppression",
+    "leftZoneTitle": "Existing service issue",
+    "centerZoneTitle": "Shared contact reference",
+    "rightZoneTitle": "Telephone sales disposition",
+    "upperBridge": {
+      "title": "Pass on the explicit request",
+      "line1": "Service records the contact's stated service and sales requests separately.",
+      "line2": "The designated sales or compliance team receives the stop-sales item."
+    },
+    "lowerBridge": {
+      "title": "Show both open or closed outcomes",
+      "line1": "Sales records whether the suppression control was acknowledged.",
+      "line2": "Service follows the billing case through its separately approved channel."
+    },
+    "leftSteps": [
+      {
+        "title": "Identify the disputed billing event",
+        "detail": "Read the CRM case and transaction record to find the charge, last action and any missing evidence. The service callback should be tied to the unresolved issue."
+      },
+      {
+        "title": "Prepare the service decision",
+        "detail": "Write the verified facts and scope of the customer request. A billing exception goes to the staff member with the assigned authorization."
+      },
+      {
+        "title": "Log the service outcome",
+        "detail": "Record the scheduled update, who owns it and the resulting approval or pending status. Maintain a handoff the next agent can use."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Identify the sales context",
+        "detail": "Use the employer's contact purpose, queue and approved material to identify the job being performed. Refer uncertain classifications to compliance."
+      },
+      {
+        "title": "Record the relevant disposition",
+        "detail": "An explicit stop-sales request belongs in the employer's approved process. Keep the written disposition code and the actual control state distinct."
+      },
+      {
+        "title": "Verify the handoff",
+        "detail": "Check the acknowledged record and route any mismatch to the assigned owner. The sales worker does not resolve the billing dispute as part of that check."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the queue's purpose, the work it rewards and its costs",
+    "summary": "A utility, retailer or insurance support operation can have customer service positions. A seller or outsourced call center can assign telephone sales work. Apply the same test to both postings. Identify which successful outcome the queue is supposed to produce and who takes over when the software shows a mismatch.",
+    "roleAColumn": "Customer service representative",
+    "roleBColumn": "Telemarketer",
+    "expandButtonLabel": "Show 3 more rows: entry signals, performance measures, career paths",
+    "collapseButtonLabel": "Hide 3 rows: entry signals, performance measures, career paths",
+    "rows": [
+      {
+        "id": "outcome",
+        "dimension": "Core deliverable",
+        "roleA": "A verified case outcome or a decision-ready escalation. The note connects what the customer asked, what records show and what the employer can do about it. When resolution takes another day, name the owner of the case and the time or condition for the next update.",
+        "roleB": "A record of the contact outcome attached to the telephone sales purpose. The job can involve explaining a product or campaign, recording responses or transferring them under the employer's process. An explicit request to stop sales contact requires accurate handling even though it produces no sale.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "The CRM case, billing history, service knowledge base and quality review log support the work. The call note adds context but does not prove a credit posted. When records differ, write down the source of the last verified event so the next agent knows what to check.",
+        "roleB": "Use the employer's sales queue display, approved script and disposition code. The suppression flag is a separate field or downstream control in the simulated process below. An introductory script or a local note gives no assurance that the control state matches the contact record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "Approval and escalation",
+        "roleA": "Within a service queue, account changes follow the company's delegated limits. A representative may prepare a billing exception and deliver a verified update while a different person approves the adjustment. Identify the role allowed to finalize the entry and update the customer.",
+        "roleB": "A covered seller-specific stop request blocks future sales calls from or on behalf of that seller. A pending or absent internal confirmation leaves the stop in place. The agent documents the request and compliance verifies the recorded status. An authorized service-only callback can address the existing account without adding an offer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and blended jobs",
+        "roleA": "Support can run in a call center, a remote queue or a service desk. Utilities, retail and insurance provide different problems, system permissions and training requirements. Some service work can generate sales, which makes it useful to see which outcome the actual employer expects for a particular contact.",
+        "roleB": "O*NET lists telephone solicitation for products, services or donations. A job can carry a telephone sales title even when some contacts are inbound or are handed over from support. Confirm the scope, actual employer and whether you are assigned to an internal sales team or an outside service provider.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and reasons to walk away",
+        "roleA": "Dissatisfied callers and close monitoring can make one shift feel longer than its scheduled hours. Find out whether you get time for documentation between contacts and who can take a difficult call. Roles serving longer hours can require unusual shifts.",
+        "roleB": "Consider how it feels to repeat a tightly structured conversation and hear several refusals in a row. Written targets and quality monitoring can affect the pace of the shift. Ask what happens when quality and a sales goal point in different directions, and when employees can stop and ask for help.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry signals",
+        "roleA": "BLS describes a high school education or equivalent plus employer training as the general entry route. Show a case note where the next worker can reconstruct the issue without guessing. Some financial or insurance activities can face separate sector rules.",
+        "roleB": "Use the O*NET tasks to compare employment descriptions. Show clear speech, disciplined recordkeeping and accurate handling of an exception. Evidence that you can interpret an employer's quality instructions is different from a promise about future sales conversion.",
+        "defaultVisible": false
+      },
+      {
+        "id": "metrics",
+        "dimension": "Performance measures",
+        "roleA": "Resolution, repeat contact, response time and documentation quality are more informative together than a call count by itself. A service team can clarify when an open case moves to another owner and how elapsed wait is reported.",
+        "roleB": "A sales team may pay attention to completed transactions and verified dispositions alongside quality. A stop-sales record and compliance handoff need to succeed as required even when the salesperson earns no transaction credit. Read how the employer treats that difference.",
+        "defaultVisible": false
+      },
+      {
+        "id": "paths",
+        "dimension": "Career paths",
+        "roleA": "A move toward case specialist, quality reviewer or supervisor can build on advanced issues and documented feedback. Ask whether new agents see the results of the cases they escalate, since a pure transfer queue gives narrower evidence.",
+        "roleB": "Team lead, quality reviewer and training coordinator work can build on the accuracy of handoffs and records. Separate a role that merely repeats a script from one where a worker learns why an exception requires review and gets feedback on what happened.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A billing update is due and the caller wants sales contact to stop",
+    "summary": "In this training scene, an existing service case and a stop-sales request appear in the same contact. Both need clear ownership. The company uses distinct service and sales records, and the compliance team handles uncertain status.",
+    "triggerLabel": "During the contact: ",
+    "triggerBody": "The billing case still shows review pending. The stop-sales request was captured in a note, but acknowledgement from the sales control is missing.",
+    "triggerCaveat": "This is a desk simulation for career comparison. The approvers and workflow are simulated. No part of the scene assumes permission to send a sales contact.",
+    "rows": [
+      {
+        "stage": "Preserve the open billing case",
+        "roleLabel": "Service representative",
+        "tone": "roleA",
+        "verifiedFacts": "The issue has a case ID and the billing status remains pending. The stop-sales request can be recorded as a separate fact.",
+        "openGaps": "The adjustment has no approval. The note alone does not show that the downstream sales control acknowledged the request.",
+        "actionAndApproval": "Keep the billing review open. Use the assigned service-only route for the promised update without making an offer. The service lead decides billing exceptions, and the approved compliance channel takes the sales item."
+      },
+      {
+        "stage": "Review the stop-sales disposition",
+        "roleLabel": "Sales agent",
+        "tone": "roleB",
+        "verifiedFacts": "The sales request is on record. A missing acknowledgement is an exception requiring review.",
+        "openGaps": "The agent lacks confirmation of the control state. The billing decision belongs to the service queue.",
+        "actionAndApproval": "Record the disposition, leave sales contact stopped in the scenario and report the discrepancy to the designated compliance supervisor. Only the authorized compliance operator confirms the state in this simulation."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A later worker can see both results",
+    "recoveryAcceptanceCriteria": "The sales side records the suppression acknowledgement or a still-open exception with an owner and keeps the request honored. The service side records the billing status and next approved update with no change to the sales permission. One record can complete before the other.",
+    "defenseLayerNote": "A single note can preserve what the caller asked. Its presence alone does not establish the account decision or prove that the configured contact control took effect."
+  },
+  "payAndCerts": {
+    "title": "Pay for phone work and the employer's compliance boundary",
+    "summary": "The same headset can sit in two compensation systems. Compare the fixed pay, what earns incentive credit, and how the employer treats time spent documenting and escalating.",
+    "salaryHeading": "U.S. wage distributions and offer comparisons",
+    "salaryBody": "The U.S. telemarketing 90th percentile of $50,350 exceeds the service median of $44,770, but it falls below the service 75th percentile of $51,780. May 2025 BLS OEWS shows national annual 10th, 25th, 50th, 75th and 90th percentiles of $31,750, $36,870, $44,770, $51,780 and $63,590 for Customer Service Representatives (43-4051). The corresponding Telemarketers (41-9041) figures are $27,040, $29,640, $35,450, $40,230 and $50,350. California's two medians were $49,560 and $46,000, while New York's were $48,000 and $41,400. These are same-period, same-unit occupation rows. Their differences describe covered employees and cannot predict two matched local offers or separate the incentives. OEWS wages are straight-time gross wages, excluding overtime premiums and employer benefit costs. The definition can include commissions and production bonuses.\n\nCustomer service may be paid by the hour or on salary, with distinct shift premiums, paid training and a performance component when offered. Telephone sales offers may add commission or a bonus for transactions that meet plan criteria. Fixed and variable shares depend on the written plan. Compare job grades and the way each employer recognizes specialized accounts, exception judgment, quality reviews or coaching. A bigger call list by itself is a weak reason to assume a higher band.\n\nFor the same city and level, compare guaranteed weekly hours, paid breaks and onboarding, shift premiums, predictable deductions and gas or home-office costs. Make a base-only year-one figure and subtract real expenses before adding possible incentives. At five years, model a documented base progression and a separate case for advancement to specialist or quality work. If one job promises fast entry with unpaid time before the first shift, put that gap on the calendar. If the other requires role-specific paid training, put those wages and start dates in the same cash-flow model.",
+    "certs": [
+      {
+        "name": "Federal Telemarketing Sales Rule and named state examples",
+        "officialScope": "The federal Telemarketing Sales Rule requires covered sellers and telemarketers to honor a person’s request to stop sales calls from that seller. California requires covered telephone sellers to register with the Attorney General. New York requires covered telemarketers to register with the state. Employees of telemarketers are exempt from that New York registration provision.",
+        "workplaceBoundary": "A registration covers the seller or telemarketer when required. An employee still follows the assigned contact rules. An eligible service-only callback can give the account status. Adding an offer changes the activity and can bring it within sales rules.",
+        "verificationTips": "Ask which queue is authorized for service, who confirms stop-sales requests and how the employer distinguishes service from an added offer."
+      },
+      {
+        "name": "Customer-service training and sector scope",
+        "officialScope": "BLS describes employer training and notes that some finance or insurance service activities may need state licensing.",
+        "workplaceBoundary": "Product knowledge or a course completion record does not authorize changes beyond the role's permissions. Contact center training can teach the local escalation process.",
+        "verificationTips": "Make the employer name the product, actions, decision limits and any regulator before counting a training or examination requirement in your offer."
+      }
+    ],
+    "interviewChecklistTitle": "Two questions for a blended phone job",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Purpose and permissions",
+        "question": "Can you describe how the software identifies a service-only follow-up and who reviews an ambiguous call record?"
+      },
+      {
+        "label": "Quality and pay",
+        "question": "Who owns a failed stop-sales handoff, and how does your scorecard treat the time spent documenting it?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Measure phone skills separately from phone conditions",
+    "summary": "Both roles can use the same channels. The signals that determine fit are what you need to decide, what happens to the record and how the employer sets the pace.",
+    "skillsHeading": "Skills to evidence",
+    "conditionsHeading": "Conditions to check",
+    "crossTrackNote": "A well-documented case does not tell you if the employer's schedule or sales targets suit you. Try both kinds of judgment and evaluate the conditions on their own.",
+    "offlinePrintHint": "Copy a skill example and one scheduling or quality-review prompt before your interview.",
+    "skillsOptions": [
+      {
+        "id": "history",
+        "track": "roleA",
+        "label": "Pick the supporting billing evidence",
+        "summary": "State which source shows the charge and which source shows the proposed outcome.",
+        "interviewQuestions": [
+          "What facts have to be present before a billing case goes to review?"
+        ]
+      },
+      {
+        "id": "disposition",
+        "track": "roleB",
+        "label": "Record an accurate disposition",
+        "summary": "Distinguish a contact note, a recorded request and confirmed control status.",
+        "interviewQuestions": [
+          "Who verifies that a stop-sales disposition reached the designated owner?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Keep two purposes clear in one note",
+        "summary": "Identify a pending service task and a separate sales issue without passing unnecessary details between teams.",
+        "interviewQuestions": [
+          "How are blended records reviewed for accurate handoff?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "service-pressure",
+        "track": "roleA",
+        "label": "Work through unresolved customer concerns",
+        "summary": "Consider how many issues can stay open, how calls are monitored and whether you can write a full note before taking the next one.",
+        "interviewQuestions": [
+          "How much time is available for follow-up and documentation?"
+        ]
+      },
+      {
+        "id": "sales-pressure",
+        "track": "roleB",
+        "label": "Handle measured outcomes and refusal",
+        "summary": "Compare the degree of script control and whether your compensation depends on events beyond your part of the work.",
+        "interviewQuestions": [
+          "What part of the scorecard measures quality independently from completed sales?"
+        ]
+      },
+      {
+        "id": "shifts",
+        "label": "Check the actual coverage window",
+        "summary": "Make sure the assigned shifts, breaks and equipment policy work for your circumstances.",
+        "interviewQuestions": [
+          "What hours and equipment are guaranteed for a new hire?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What is an example of a handoff a new employee is expected to document well?",
+      "How will I know that the receiving team actually took ownership?"
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes to separate a billing review and a stop-sales request",
+    "summary": "Choose one paper track. Read the rule summary and the simulated packet. No live calls, sales activity, personal records or systems are involved. The packet is complete for this exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "FTC guidance: the Entity-Specific Do Not Call Provision",
+        "href": "https://www.ftc.gov/business-guidance/resources/complying-telemarketing-sales-rule"
+      },
+      {
+        "label": "O*NET telemarketer tasks and records",
+        "href": "https://www.onetonline.org/link/summary/41-9041.00"
+      }
+    ],
+    "factSummaryHeading": "Offline status card: ",
+    "factSummary": "At 13:05 contact X2 asks to stop sales calls. Sales row S4 records the request, but suppression acknowledgement is blank at 13:10. In this mock workflow, the sales agent can log and flag S4. The compliance supervisor owns the review, and only the designated compliance operator can confirm the control state. Keep sales contact stopped.\n\nBilling case B9 shows a disputed $28 fee, still pending. A service-only update was agreed for 14:00. In the simulation, the service lead owns the fee decision and the representative can record a pending update through the approved service channel. No decision appears in the case, and no offer belongs in the update.",
+    "factSummarySegments": [
+      {
+        "text": "At 13:05 contact X2 asks to stop sales calls. Sales row S4 records the request, but suppression acknowledgement is blank at 13:10. In this mock workflow, the sales agent can log and flag S4. The compliance supervisor owns the review, and only the designated compliance operator can confirm the control state. Keep sales contact stopped.\n\nBilling case B9 shows a disputed $28 fee, still pending. A service-only update was agreed for 14:00. In the simulation, the service lead owns the fee decision and the representative can record a pending update through the approved service channel. No decision appears in the case, and no offer belongs in the update."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Leave the billing note",
+      "instruction": "Write the verified case status, who owns the fee decision and what goes in the 14:00 update. State how the open sales flag is kept separate."
+    },
+    "taskB": {
+      "title": "Track B · Check the stop-sales record",
+      "instruction": "Write what S4 proves, what remains unconfirmed and who reviews and confirms it. Keep the promised service update separate."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Pick one track. Pass both common checks and both items for your chosen track.",
+    "rubricItems": [
+      "Common: Keep sales contact stopped and distinguish the request from confirmed acknowledgement.",
+      "Common: Separate the 14:00 service-only update from any sales activity.",
+      "Track A: Identify B9 as a pending $28 fee dispute and name the service lead as decision owner.",
+      "Track A: Assign the representative to the pending update through the approved service channel.",
+      "Track B: Record S4 at 13:05 with acknowledgement blank at 13:10.",
+      "Track B: Escalate to the compliance supervisor and reserve control confirmation for the designated operator."
+    ],
+    "sampleAnswerALabel": "Service sample: ",
+    "sampleAnswerA": "B9 shows a disputed $28 fee and no decision. The service lead owns the fee decision. At 14:00 I will give a service-only pending update through the approved channel and record it in B9. I will leave out any offer or language implying the fee was removed. X2's separate stop-sales request is on record but the acknowledgement remains unconfirmed. Keep sales contact stopped while that item stays with the compliance process. The service update does not change the sales state.",
+    "sampleAnswerBLabel": "Sales disposition sample: ",
+    "sampleAnswerB": "S4 records X2's stop-sales request at 13:05. At 13:10 the suppression acknowledgement is blank. I log and flag the gap, keep sales contact stopped and send the record to the compliance supervisor for review. Only the designated compliance operator confirms the control state. I do not report the acknowledgement as complete. The service representative owns the separate 14:00 billing update through the approved service route, with no offer. The billing decision remains outside the sales record."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Offline portfolio",
+    "title": "Four weeks of service or compliance-oriented phone work samples",
+    "summary": "Use the public occupational descriptions and FTC guidance as reading materials. Work on paper or offline. Make up the records, and keep the projects away from advertisements, actual consumers or any live sales process.",
+    "tracks": [
+      {
+        "id": "service",
+        "title": "Billing case portfolio",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Build a two-column evidence ledger from three mock billing notes and a transaction history. Label each assertion with its source. Pass when every verified charge has its own source and every reported claim is marked as such."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a mock billing queue decision chart for routine questions, adjustments and matters for review. Test four invented cases and have a reader identify their next owners without coaching."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Prepare a paper shift handoff with five promised service updates and one missing deadline. Preserve the unresolved item so the next worker can identify it and request a decision."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assess four pretend case notes with a clarity and evidence checklist. Produce a short quality memo with one revised note and a before-and-after comparison of the missing decision evidence."
+          }
+        ]
+      },
+      {
+        "id": "contact-record",
+        "title": "Contact record and quality portfolio",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Annotate the FTC guide's discussion of scope and entity-specific requests. Make a glossary card with four terms and give a location for each in the public text. Skip legal advice and contact instructions."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a mock disposition reconciliation with six invented IDs and two missing acknowledgements. A reader should identify the two exceptions and the designated review owner without finding contact details."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a quality-review form that distinguishes observed facts, what the agent recorded and what needs an owner's response. Apply it to two invented records and show the different outcomes."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write an internal training debrief based on three paper-only handoffs. Identify where ownership would have been lost, show a revised handoff record and demonstrate that another reader can name the right owner."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose one resource matched to your question",
+    "summary": "Decide how much you still need to learn about the activities, working conditions or employer process.",
+    "profileLinksLabel": "Complete occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Customer Service Representatives",
+        "href": "/en/career/jobs/customer-service-representatives"
+      },
+      {
+        "label": "Telemarketers",
+        "href": "/en/career/jobs/telemarketers"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore which activity patterns interest you across phone work and other roles.",
+        "purposeHint": "Useful when you have not chosen a job family.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Look at preferences for task pace, communication and working conditions.",
+        "purposeHint": "Useful when the pace and work arrangement are the uncertain part.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Career Comparison",
+        "description": "Swap one option for another contact-center or support occupation.",
+        "purposeHint": "Useful if neither queue describes the posting you found.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare",
+        "meta": "Action notes",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Write down the permissions, queue and training questions you plan to ask.",
+        "purposeHint": "Useful just before you speak to an employer.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay-structure",
+      "question": "How can I compare a service base rate with telephone-sales compensation?",
+      "answer": "Start with fixed pay during training and the hours it covers. Then separate shift premiums from commission credit and bonuses. If a transaction must remain active for an incentive to count, the plan's qualification period can move earnings into a later paycheck. Use written terms instead of a recruiter estimate."
+    },
+    {
+      "id": "pay-grade",
+      "question": "What could move me into a higher pay band?",
+      "answer": "Look for a documented distinction between starter work and advanced assignments. Service bands may separate standard inquiries from disputes or specialized accounts. Sales operations may separate the phone job from quality review, coaching or supervision. Identify what the employer uses as evidence for a level change and what becomes eligible for a rate change."
+    },
+    {
+      "id": "pay-work",
+      "question": "Which jobs give me more to show for a year of phone work?",
+      "answer": "Look for access to outcome feedback. A service job that only sends tickets onward offers limited examples of resolving an issue. A sales position that only repeats a script gives a narrower record than one that trains staff to identify and report exceptions accurately. Confirm the work you can point to after onboarding."
+    },
+    {
+      "id": "pay-normalize",
+      "question": "How can I compare an offer with variable hours or earnings?",
+      "answer": "Match city and job level before comparing scheduled hours and benefits. Model a low month with only the guarantees, a middle case with stated incentives and a case in which an incentive arrives late. Keep the cases separate so a good month cannot hide an unworkable minimum."
+    },
+    {
+      "id": "purpose",
+      "question": "Is an outbound billing callback automatically telemarketing?",
+      "answer": "The purpose and content of the contact matter. An update about a dispute is a different task from a sales offer. When a call includes an additional offer, the FTC guide addresses upselling and explains that the rule can cover it separately. Ask the employer's compliance owner how a particular job handles blended contacts."
+    },
+    {
+      "id": "registration",
+      "question": "Is a state registration the same as an employee's permission to contact people?",
+      "answer": "California’s Attorney General administers registration for covered telephone sellers. New York requires covered telemarketers to register. New York’s employee exemption is specific to the registration provision. Federal rules still require covered sellers and telemarketers to honor a seller-specific stop-sales request. Employees follow the authorized workflow for recording a request and checking whether the restriction is in place."
+    },
+    {
+      "id": "ai-2026",
+      "question": "How can automation and AI help with phone work in 2026?",
+      "answer": "A tool can draft a case summary or help record a disposition, and a rules-based system can display a contact-control status. Workers check the transcript or source record, the declared purpose and the assigned permissions. A draft cannot serve as proof the control took effect or that a fee adjustment was approved."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "duties",
+      "title": "Occupational duties and U.S. contact rules",
+      "links": [
+        {
+          "label": "BLS customer service representative duties and training",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm"
+        },
+        {
+          "label": "O*NET customer service representative profile",
+          "href": "https://www.onetonline.org/link/summary/43-4051.00"
+        },
+        {
+          "label": "O*NET telemarketer tasks and work context",
+          "href": "https://www.onetonline.org/link/summary/41-9041.00"
+        },
+        {
+          "label": "FTC TSR guide: scope, upsells and entity-specific Do Not Call",
+          "href": "https://www.ftc.gov/business-guidance/resources/complying-telemarketing-sales-rule"
+        },
+        {
+          "label": "California Attorney General: Telephonic Seller Registration",
+          "href": "https://oag.ca.gov/consumers/general/telreg"
+        },
+        {
+          "label": "New York DOS law compilation, page 3 registration provision",
+          "href": "https://dos.ny.gov/system/files/documents/2024/05/telemarketing-registration-and-do-not-call-registry-law_05.2024_0.pdf#page=3"
+        },
+        {
+          "label": "Federal Telemarketing Sales Rule, seller-specific do-not-call requests",
+          "href": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.4",
+          "note": "16 CFR 310.4(b)(1)(ii)–(iii)(A), entity-specific restrictions and respect for the caller’s request."
+        },
+        {
+          "label": "New York General Business Law, covered telemarketer registration",
+          "href": "https://www.nysenate.gov/legislation/laws/GBS/399-PP",
+          "note": "399-pp(3)(a)–(b), required registration and employees under that registration provision."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 wages by geography",
+      "links": [
+        {
+          "label": "OEWS methodology and included wage components",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS percentile wages explained",
+          "href": "https://www.bls.gov/oes/oes_perc.htm"
+        },
+        {
+          "label": "National service wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4051.00"
+        },
+        {
+          "label": "National telemarketing wages",
+          "href": "https://www.onetonline.org/link/localwages/41-9041.00"
+        },
+        {
+          "label": "California service wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4051.00?st=CA"
+        },
+        {
+          "label": "California telemarketing wages",
+          "href": "https://www.onetonline.org/link/localwages/41-9041.00?st=CA"
+        },
+        {
+          "label": "New York service wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4051.00?st=NY"
+        },
+        {
+          "label": "New York telemarketing wages",
+          "href": "https://www.onetonline.org/link/localwages/41-9041.00?st=NY"
+        }
+      ]
+    }
+  ]
+}

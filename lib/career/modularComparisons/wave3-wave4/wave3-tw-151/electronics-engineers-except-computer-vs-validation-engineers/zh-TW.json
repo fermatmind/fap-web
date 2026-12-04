@@ -1,0 +1,586 @@
+{
+  "pairId": "electronics-engineers-except-computer-vs-validation-engineers",
+  "locale": "zh-TW",
+  "title": "電子工程師 vs 驗證與確效工程師：有舊版覆測，三份同版證據還缺幾份",
+  "description": "用一張型式證據比對單看電子工程師與驗證與確效工程師的樣品、覆蓋及臺灣任用和薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "型式證據比對單 V38 內，新板版只附一份舊版覆測，而驗證清單的第三個同版樣品空著。電子工程師先追硬體修訂和報告對應；驗證與確效工程師核樣品覆蓋、偏差和預定驗收條件。喜歡從設計追到具體零件及證據，先看電子工程；喜歡找哪一段證據能支撐產品聲明，先看驗證。",
+    "roleA": {
+      "badgeTitle": "電子工程師",
+      "riasecLabel": "何倫 RIC",
+      "aliases": "電子工程師、電子硬體工程、電子電路研發",
+      "keywords": "設計版次、圖冊、樣品、覆測"
+    },
+    "roleB": {
+      "badgeTitle": "驗證與確效工程師",
+      "riasecLabel": "何倫 ICR",
+      "aliases": "驗證與確效工程師、產品驗證、設計驗證工程師",
+      "keywords": "型式、樣品覆蓋、偏差、符合性評鑑"
+    },
+    "interviewBoundaryTitle": "職缺要你交報告還是核範圍",
+    "interviewBoundaryQuestions": [
+      "新版驗收有結果頁嗎，誰核照片、板件和量測原表的對應？",
+      "驗證職能否訂判準與覆蓋，還是只代為整理送件？"
+    ],
+    "riasecBoundaryNote": "兩職都有實作、研究和追溯工作。何倫可探索興趣，最後要核產品範圍與用人權責。"
+  },
+  "topology": {
+    "title": "設計證據與驗證接受標準各有來源",
+    "summary": "硬體設計看版次與樣品。驗證還要查計畫覆蓋、偏差及聲明可成立的範圍。",
+    "ariaLabel": "硬體版次與驗證文件共用封面",
+    "leftZoneTitle": "設計交可追到圖冊的覆測",
+    "leftSteps": [
+      {
+        "title": "從核准板版查起",
+        "detail": "核圖冊與修訂、送驗樣品和測試報告所指的板版，保留各原件識別。"
+      },
+      {
+        "title": "寫出證據的對應",
+        "detail": "如果報告只標前一版，先向設計主管說哪類證據可參考、哪一份需要對新版覆核。"
+      },
+      {
+        "title": "分清變更和核可",
+        "detail": "電子工程師交設計與差異，正式變更或成品放行由授權人核。"
+      }
+    ],
+    "centerZoneTitle": "型式證據比對單 V38",
+    "upperBridge": {
+      "title": "送驗人說明樣品改動",
+      "line1": "標清修訂版與報告覆蓋。",
+      "line2": "讓驗證端另查適用標準。"
+    },
+    "lowerBridge": {
+      "title": "驗證回報缺哪一張證據",
+      "line1": "區分產品型式、樣品覆蓋和市場文件。",
+      "line2": "對外送件依公司與受理渠道。"
+    },
+    "rightZoneTitle": "驗證交計畫與樣品覆蓋",
+    "rightSteps": [
+      {
+        "title": "讀目標及文件種類",
+        "detail": "查核目標市場、型式及內部驗證計畫。依法規須登錄時，還要核對公告商品與適用程序。"
+      },
+      {
+        "title": "按樣品辨覆蓋",
+        "detail": "依內部計畫比較應有筆數與實有證據。同一版次、來源及日期要可追，空欄不能當作通過。"
+      },
+      {
+        "title": "留偏差和待批",
+        "detail": "驗證主管核覆蓋與待補，申請人和外部驗證機關依規則各有責任。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "想負責硬體設計或整份驗證",
+    "summary": "比較工作中實際排時間的事，以及哪一步由主管或外部機構決定。",
+    "roleAColumn": "電子工程師",
+    "roleBColumn": "驗證與確效工程師",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "交件",
+        "roleA": "電路圖、樣品及設計覆測、變更紀錄與問題摘要，向硬體主管說明。",
+        "roleB": "驗證計畫、樣品及條件覆蓋、偏差清冊、判準和送審證據範圍。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "工作日的缺口",
+        "roleA": "看板件的修訂與覆測版次能否對上，和機構或韌體討論資料來源。",
+        "roleB": "看報告是否覆蓋應驗的樣品、型式及流程，查責任人和待核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "日常工具",
+        "roleA": "ECAD、圖冊、BOM、報告及產品資料管理，各自保留板版和樣品。",
+        "roleB": "驗證矩陣、追溯表、報告索引與差異紀錄。第三方檢測先查適用範圍。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "合作",
+        "roleA": "硬體設計、試製、品保及供應商，以變更與樣品確認工作狀態。",
+        "roleB": "跨規格、品保、專業實驗室和對外文件承辦，需把各份證據的角色說清。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "取捨代價",
+        "roleA": "可能重做相似版次的設計或報告；若不愛精細對圖和介面，長期會累。",
+        "roleB": "同一型式能否送審可能等多份外部文件。希望每天都有新設計的人，先核行政時間。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "入門作品",
+        "roleA": "以合成板版做一張原件索引，解釋為何舊樣品不能證成新版。",
+        "roleB": "排同版樣品與缺證，附型式和適用標準索引。讀已公開的法規或手冊欄目。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "專業權限",
+        "roleA": "電子工程師是公司任用。依法執業的電子工程技師制度另核。",
+        "roleB": "產品驗證職和評鑑機構職責分開。特定行業的確效要求還須看公司和法規。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "跨職轉任",
+        "roleA": "若喜歡制定和覆核規格，設計經驗可轉為追溯證據。",
+        "roleB": "若想回到設計，先確認會不會只收外部資料、是否能看適用圖號與工程決策。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "先判證據是否適用，再討論驗收",
+    "summary": "V38 以同一比對單記兩份附件。這次只練證據索引及收到後的待核。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "十五時十分登記，核准板版與驗證方案各在自己的附件。",
+    "triggerCaveat": "合成紙卡，不接設備或真實資料。三份紀錄是題內計畫要求，不作為法規的通用樣品數。",
+    "rows": [
+      {
+        "stage": "硬體先讀",
+        "roleLabel": "電子工程師",
+        "tone": "roleA",
+        "verifiedFacts": "核准板 P5，樣品 A1 覆測紀錄是 P4。",
+        "openGaps": "未給 P5 對應證據。",
+        "actionAndApproval": "交硬體設計主管核板版與覆測。"
+      },
+      {
+        "stage": "驗證先讀",
+        "roleLabel": "驗證與確效工程師",
+        "tone": "roleB",
+        "verifiedFacts": "計畫需三份同版紀錄，V5 有 B1、B2。",
+        "openGaps": "B3 未附，核准人未知。",
+        "actionAndApproval": "交驗證主管核樣品、偏差及批准角色。"
+      },
+      {
+        "stage": "交件",
+        "roleLabel": "指定主管",
+        "tone": "roleB",
+        "verifiedFacts": "兩軌都列已知及待證。",
+        "openGaps": "完成、發證與放行時點未給。",
+        "actionAndApproval": "維持原件，各核本職所需文件。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "回件後應追到什麼",
+    "recoveryAcceptanceCriteria": "硬體報告及核准板版可對照。驗證缺證有樣品與型式。對外登錄和內部核定各有正式責任。",
+    "defenseLayerNote": "若只補封面，把封面記成已見，結果、簽認與驗收仍各有待核欄。"
+  },
+  "payAndCerts": {
+    "title": "臺灣驗證工程與電子工程的薪資",
+    "summary": "先分產品驗證、客戶送驗、實驗室與研發驗證。公開統計無法拆到每個專責職名。",
+    "salaryHeading": "全體、電子零組件及專業服務",
+    "salaryBody": "勞動部 114 年職類別薪資調查。表 3 工業及服務業全體的電機、電子工程師有 143,816 人，114 年 7 月平均經常性薪資 75,649 元，113 年全年平均薪資所得 140.6 萬元，均為新臺幣。表 5 電子零組件製造業同職類 54,509 人、82,498 元與 184.1 萬元；表 15 專業、科學及技術服務業總計 14,161 人、84,906 元與 126.4 萬元，兩個行業列使用相同期間與單位。人數與月均是 114 年 7 月底在職的全時受僱員工，年均是 113 年全年均在職的全時受僱員工。全年薪資所得含本薪、符合口徑的績效、年終獎金及津貼，排除加班費與免稅額度內的伙食津貼。政府機關、小學以上各級公私校、兼職及自營不在調查內。驗證與確效工程師無單列；電機、電子也不拆兩職，不能算同城薪差。\n\n電子設計是否兼專案、樣品與客戶覆核，會影響工時與書面職責。驗證可能要協調實驗室排程、外部報告及期限。用固定本薪、固定津貼和按交件或績效支領的金額分列，再查跨地點送件的處理方式。\n\n同城、同雇用、同職等及同工時，固定月薪 × 保證月數＋全年固定津貼算保底年額，再除以全年約定工時。把跨廠、夜間樣品與等候排程的時間另列。順帶確認新手只能登打報告，還是能定驗證覆蓋與參與審查。",
+    "certs": [
+      {
+        "name": "電子工程技師、執業與企業職務",
+        "officialScope": "考選部所列正式科別為電子工程技師。企業電子工程師依雇主的電路設計、硬體驗證或供應鏈任務任用。",
+        "workplaceBoundary": "依法執行電子工程技師業務，須領技師證書、具合規的二年以上專任服務年資、領有效執業執照並加入該科技師公會。依檢覈或全部、部分科目免試及格取得資格者，依原法免該年資門檻。法定圖樣及書表由本人簽署並蓋執業圖記，公司的產品審閱另按內部分工。",
+        "verificationTips": "帶去識別的設計版次與證據表，問雇主由誰核硬體及對外文件。",
+        "officialLinks": [
+          {
+            "label": "技師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=J0030022",
+            "note": "第 8 條為年資及例外、執業執照，第 16 條為本人簽署與執業圖記，第 24 條為加入該科技師公會。"
+          },
+          {
+            "label": "技師考試規則修正附件",
+            "href": "https://wwwc.moex.gov.tw/main/controls/wHandEditorExtend_File.ashx?Fun=Menu&file_id=1664&item_id=235&menu_id=235#page=11"
+          },
+          {
+            "label": "勤眾興業電子硬體工程師",
+            "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=364946&HIRE_ID=14774881&R2=11"
+          }
+        ]
+      },
+      {
+        "name": "產品驗證任用、認可與法定登錄",
+        "officialScope": "《商品驗證登錄辦法》依適用符合性評鑑文件辦理。TAF 說明測試實驗室認可有能力範圍。",
+        "workplaceBoundary": "內部驗證工程師可整理證據及評估缺口，商品適用須按公告和程序，由檢驗或受託商品驗證機構正式受理。",
+        "verificationTips": "看職缺負責判準、整理型式、實驗室協調或行政送件，並查對外簽章者。",
+        "officialLinks": [
+          {
+            "label": "商品驗證登錄辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0100039"
+          },
+          {
+            "label": "商品檢驗法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0100001"
+          },
+          {
+            "label": "TAF 測試實驗室認證",
+            "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "從面試查驗證工作的深度",
+    "interviewChecklistQuestions": [
+      {
+        "label": "樣品",
+        "question": "你能決定或建議覆蓋，還是只排樣品並催文件？"
+      },
+      {
+        "label": "報告",
+        "question": "第三方報告與內部驗收用不同標準時，由誰核？"
+      },
+      {
+        "label": "市場",
+        "question": "哪些產品須依法送驗，申請人或公司的對外窗口是誰？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "桌面作品",
+    "title": "四週做硬體證據及型式送審簿",
+    "summary": "用免費原頁的文件類型加合成新卡，讀者可獨立覆核。沒有實際設備或對外送驗。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "做硬體版本索引",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "列 V38 的 P5、A1、P4 原件與報告缺證。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀 TAF 測試實驗室公開正文，另做「測試領域、報告、認可範圍」卡。離線給「報告 T2，領域寫光學；合成委託問電性，認可範圍未附」，請同伴核可否對照。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "加 V38b 硬體卡「P5 對應 A1 的新封面到件，缺結果頁」。留舊版並畫待驗。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交兩輪版本對照及獨立範圍卡，說明何處要找主管。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "做型式覆蓋索引",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "由 V38 三份應有紀錄與現有 B1、B2 建樣品索引。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀商品驗證登錄辦法的申請文件和型式識別。離線給「型式 X2、聲明書 S、技術資料 T、型式試驗報告缺」，畫類別與需確認的程序。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "加 V38b 驗證卡「B3 報告到，但版本 V4」。保留三個樣品各自適用範圍。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交公開文件分類及兩輪差異，請同伴找標準、覆蓋和正式批准缺口。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "哪一種證據你願意做完整",
+    "summary": "先挑自己喜歡的工作，再核人員權責及現實工時。",
+    "skillsHeading": "應能展示的技能",
+    "skillsOptions": [
+      {
+        "id": "product",
+        "track": "roleA",
+        "label": "能連回板版及樣品",
+        "summary": "原件識別與修改記錄可讓同事重查報告。",
+        "interviewQuestions": [
+          "帶訓能看圖冊與溝通紀錄嗎？"
+        ]
+      },
+      {
+        "id": "review",
+        "track": "roleA",
+        "label": "能留硬體待驗",
+        "summary": "用一頁說明已知、未證和向誰要新版結果。",
+        "interviewQuestions": [
+          "原報告哪個環節常扣在外部？"
+        ]
+      },
+      {
+        "id": "coverage",
+        "track": "roleB",
+        "label": "能計對應版本的證據覆蓋",
+        "summary": "看試驗包時能分已到、未到與不能列有效證明。",
+        "interviewQuestions": [
+          "誰能改驗證方案，版本批准怎麼留？"
+        ]
+      },
+      {
+        "id": "scope",
+        "track": "roleB",
+        "label": "會核適用程序與權責",
+        "summary": "知道公司內部測試、第三方報告及正式受理是不同層級。",
+        "interviewQuestions": [
+          "可參與判定送驗或只整理附件？"
+        ]
+      }
+    ],
+    "conditionsHeading": "長期接受的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "iteration",
+        "track": "roleA",
+        "label": "能接受硬體反覆改版",
+        "summary": "工作可能多在核兩版之差與跨組查少一頁。",
+        "interviewQuestions": [
+          "能否先拿到明確的改版指示？"
+        ]
+      },
+      {
+        "id": "speed",
+        "track": "roleA",
+        "label": "能在期限前交可覆核摘要",
+        "summary": "期限前留報告原件、覆核人和待證時點。",
+        "interviewQuestions": [
+          "由誰承擔延期或補驗安排？"
+        ]
+      },
+      {
+        "id": "delay",
+        "track": "roleB",
+        "label": "遇稽核時能把證據維持可查",
+        "summary": "驗證工作有機會等外部報告或確認表，必須記清審核狀態。",
+        "interviewQuestions": [
+          "交件後多久回覆，需不需要晚班支援？"
+        ]
+      },
+      {
+        "id": "coord",
+        "track": "roleB",
+        "label": "會向不同部門說明缺口",
+        "summary": "適用市場、版次與證據的限制無法都用一張通過簡報帶過。",
+        "interviewQuestions": [
+          "客戶、品保及送件分別要看哪些資料？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "能否看一次合成或去識別驗證計畫與硬體覆測摘要？",
+      "定級按能否簽文件、能否核設計，還是按專案時數？"
+    ],
+    "crossTrackNote": "同職兼設計、驗證與對外合規時，先核對哪位有核准能力、工時與備援如何分。",
+    "offlinePrintHint": "把合成板版、型式和應有樣品數寫進自己的草稿，留可看範圍。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜覆測版本、樣品覆蓋和核准",
+    "summary": "任選一軌。使用 V38 共同封面及本軌獲准附件，十五時十分收件。交紙上差異草稿，保持原件及待核。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "商品驗證登錄辦法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0100039"
+      },
+      {
+        "label": "TAF 測試實驗室認證",
+        "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "商品驗證登錄原文分申請文件及型式，TAF 公開頁說明測試認可範圍。離線用版本、型式、樣品、所缺證據、下一位主管五欄。\n\nA 附件載已核板版 P5，樣品 A1 的覆測是 P4，未附新版覆測。B 附件寫目標市場內部計畫需同版樣品三份；V5 附 B1、B2，B3 欄空白。\n\nB 的核准人未知。A 交硬體設計主管，B 交驗證主管，各只讀准用附件，保留原狀，不正式驗收或發證。",
+    "taskA": {
+      "title": "寫硬體變更證據",
+      "instruction": "列核准 P5、樣品 A1 的 P4 證據及需要補的版次，交硬體設計主管。"
+    },
+    "taskB": {
+      "title": "寫驗證覆蓋摘要",
+      "instruction": "算同版已有及缺幾份，列 B3 和批准責任未知，交驗證主管。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：列 V38、十五時十分，只閱本軌。",
+      "共用：留原件與待核，不驗收發證。",
+      "A軌：P5 核准，A1 覆測屬 P4。",
+      "A軌：P5 對應的新版覆測未附，交硬體設計主管。",
+      "B軌：V5 已有 B1、B2，三份中缺一份 B3。",
+      "B軌：核准人未知交驗證主管。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "V38 十五時十分收件，我只查硬體附件。核准板為 P5，樣品 A1 交來的覆測是 P4，沒有 P5 佐證。記下已核圖、樣品、報告與原件位置，請硬體設計主管覆核要補新版哪份報告，不能用這份舊版作為同版結果。只交差異草稿，原件及待核不動，也不正式驗收。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "V38 十五時十分收件，只取驗證附件。內部計畫要求三份同版樣品證據，V5 已有 B1、B2 兩份，缺 B3。核准人沒有填，我把覆蓋、缺件與待核責任交驗證主管確認，保留原資料。有兩份只能列目前可追，未完成驗收，也沒有對任何市場放行或發證，並留下待補索引。"
+  },
+  "tools": {
+    "title": "用一張證據索引找下一步",
+    "summary": "先問自己更想追硬體、計畫規格還是對外法規。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "先看興趣",
+        "description": "用何倫思考喜歡設計、研究、規則及查錯的程度。",
+        "purposeHint": "以實際交件來對照測驗結果。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "再看工作方式",
+        "description": "把報告等待、跨組與大量核對列入考量。",
+        "purposeHint": "目前作答頁與完整興趣報告範例使用簡體中文。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換一對工程職",
+        "description": "可再比較材料、光電或產線驗證的職務。",
+        "purposeHint": "拿同一套認可及工時問題。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "保存紙面作品",
+        "description": "寫下型式、原件、版本和一條不能下的判斷。",
+        "purposeHint": "留給面試對方覆核。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "電子工程師職業檔案",
+        "href": "/zh-TW/career/jobs/electronics-engineers-except-computer"
+      },
+      {
+        "label": "驗證與確效工程師職業檔案",
+        "href": "/zh-TW/career/jobs/validation-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "覆測紀錄可以用在新版嗎？",
+      "answer": "只有確認版次、樣品及適用條件後，才能決定用於何種驗證。仍在舊版的報告可供追查，把新版驗收保留待核。"
+    },
+    {
+      "id": "faq-2",
+      "question": "所有產品都須商品驗證登錄嗎？",
+      "answer": "依主管機關公告商品、指定方式及適用程序而定。雇主的內部驗證計畫也能要求多種資料，但各有核決。"
+    },
+    {
+      "id": "faq-3",
+      "question": "2026 年 AI 能替驗證主管結案嗎？",
+      "answer": "工具可按獲准資料核版次、提取樣品編號、列缺失和草擬摘要。人員需查來源、偏差與條件，正式驗收與發證仍由具權責者處理。"
+    },
+    {
+      "id": "faq-4",
+      "question": "薪資要查哪些條件？",
+      "answer": "先問保底月薪、保證月份、固定津貼及條件獎金。再核定級、試用後調薪和報告覆核是否列責任。問日常是否主要只複製紀錄、登打數值或轉寄報告。以同城、同雇用、同職等及同工時的書面報酬比。"
+    },
+    {
+      "id": "faq-5",
+      "question": "三份是臺灣每個商品的法定數量嗎？",
+      "answer": "三份只屬 V38 合成內部計畫。讀真實送件要核商品類別、適用程序與申請所需資料。"
+    },
+    {
+      "id": "faq-6",
+      "question": "有實驗室認可就能發給產品證書嗎？",
+      "answer": "先查認可的測試範圍，再看有權受理及核定產品的機關或機構。個別測試報告和最終核定分開。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "薪資原表",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部表3 工業及服務業全體",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部表5 電子零組件製造業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=65"
+        },
+        {
+          "label": "勞動部表15 專業、科學及技術服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=136"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "title": "電子工程任用",
+      "links": [
+        {
+          "label": "勤眾興業電子硬體工程師",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=364946&HIRE_ID=14774881&R2=11"
+        },
+        {
+          "label": "技師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=J0030022",
+          "note": "第 8 條為年資及例外、執業執照，第 16 條為本人簽署與執業圖記，第 24 條為加入該科技師公會。"
+        },
+        {
+          "label": "技師考試規則修正附件",
+          "href": "https://wwwc.moex.gov.tw/main/controls/wHandEditorExtend_File.ashx?Fun=Menu&file_id=1664&item_id=235&menu_id=235#page=11"
+        }
+      ]
+    },
+    {
+      "id": "validation",
+      "title": "法定商品驗證與實驗室認可",
+      "links": [
+        {
+          "label": "商品驗證登錄辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0100039"
+        },
+        {
+          "label": "商品檢驗法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0100001"
+        },
+        {
+          "label": "TAF 測試實驗室認證",
+          "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/"
+        }
+      ]
+    }
+  ]
+}

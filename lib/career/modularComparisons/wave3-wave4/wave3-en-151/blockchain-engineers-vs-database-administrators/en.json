@@ -1,0 +1,658 @@
+{
+  "pairId": "blockchain-engineers-vs-database-administrators",
+  "locale": "en",
+  "title": "Blockchain Engineers vs. Database Administrators: Who Fixes a Report That Missed a Delivery?",
+  "shortTitle": "Blockchain Engineers vs. Database Administrators",
+  "description": "Compare ledger engineering and database administration in the U.S. See who validates a shared event, who recovers a database and what the pay data cover.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A shipment shows as delivered in the partner portal. Your own dispatch report still says it is in transit. A blockchain engineer can show whether the partners’ ledger accepted the event and which version of the event rules was in force. A database administrator, or DBA, traces the local report to the database snapshot it reads and checks what is recoverable. Choose ledger engineering if you want to build shared behavior across organizations. Choose database administration if you want to keep an organization’s data service available, current and recoverable. In a platform team that combines both, check whether you would carry the database pager, the partner release calendar or both.",
+    "roleA": {
+      "badgeTitle": "Blockchain Engineers",
+      "riasecLabel": "Holland CIR",
+      "aliases": "DLT software engineer, blockchain consultant",
+      "keywords": "Permissioned ledgers, event contracts, commit and integration evidence"
+    },
+    "roleB": {
+      "badgeTitle": "Database Administrators",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Database administrator, DBA",
+      "keywords": "Backups, restore drills, monitoring, availability, report freshness"
+    },
+    "interviewBoundaryTitle": "Find the two ownership lines",
+    "interviewBoundaryQuestions": [
+      "Which team checks commit validity and which team can verify or recover the database copy serving the report?",
+      "Does the job carry an on-call rotation, and who can approve recovery when the business must choose a point in time?"
+    ],
+    "riasecBoundaryNote": "The Holland badges show the three highest FermatMind interest dimensions for each role. They give you language for the activities that interest you. Use sample work and the employer’s documented criteria to establish skills and access."
+  },
+  "topology": {
+    "title": "Follow a delivery from agreement to report",
+    "summary": "A permissioned network and a downstream reporting database can both hold evidence about a delivery. In Hyperledger Fabric, a peer’s commit result can distinguish a valid transaction from one recorded as invalid. The downstream report has a separate freshness limit.",
+    "ariaLabel": "The ledger team supplies valid commit evidence. The database team returns the import checkpoint and what the report can verify.",
+    "leftZoneTitle": "Partner ledger",
+    "leftSteps": [
+      {
+        "title": "Define the event",
+        "detail": "Agree on identity and required evidence."
+      },
+      {
+        "title": "Verify the commit",
+        "detail": "Match event ID and validity."
+      },
+      {
+        "title": "Hand off the record",
+        "detail": "Supply the reference and timestamp."
+      }
+    ],
+    "centerZoneTitle": "One delivery",
+    "upperBridge": {
+      "title": "Ledger evidence",
+      "line1": "Commit status",
+      "line2": "Event ID and schema"
+    },
+    "lowerBridge": {
+      "title": "Report evidence",
+      "line1": "Import checkpoint",
+      "line2": "Reconciled data state"
+    },
+    "rightZoneTitle": "Local database",
+    "rightSteps": [
+      {
+        "title": "Check service and data",
+        "detail": "Read freshness and activity evidence."
+      },
+      {
+        "title": "Assess recoverability",
+        "detail": "Check backups, logs and the required point."
+      },
+      {
+        "title": "Verify the report",
+        "detail": "Reconcile the event and publish the cutoff."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Separate the two calendars",
+    "summary": "Use these rows to compare partner delivery work with the responsibilities of keeping an operating database available. The partner refresh and the database maintenance window can land on different schedules.",
+    "roleAColumn": "Blockchain Engineers",
+    "roleBColumn": "Database Administrators",
+    "expandButtonLabel": "Show 3 more dimensions: Entry, State Job Samples and Permissions",
+    "collapseButtonLabel": "Hide 3 additional dimensions",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "What you hand over",
+        "roleA": "Write a shared event contract, including the event ID, the meaning of a valid state transition and which organizations must endorse it. Deliver integration evidence for the assigned environment. Take a report mismatch back to the event’s identity, the commit status and version.",
+        "roleB": "Leave a service health record, maintenance or recovery plan, and evidence that the intended data and service came back. A recovered database must satisfy both a consistency check and the application’s operational acceptance. Compare the recovery point objective with the state you can actually recover.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Employer and project setting",
+        "roleA": "A consortium integration team can need several organizations to approve a change at different times. Product work can involve maintaining client integrations and helping a new member understand which event evidence is available to them. Clarify who owns the shared release calendar and compatibility commitments.",
+        "roleB": "A state agency, enterprise applications team or database service provider can need database monitoring, patch coordination, upgrades and recovery. On a managed database, the provider may supply automated snapshots, while the application team still sets retention and verifies recovery against its own service requirements.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Tools and working records",
+        "roleA": "Use Hyperledger Fabric documentation to distinguish transaction endorsement, ordering and commit status. A release record identifies the expected partner endorsements and the event ID. A reporting database can lag even after a valid ledger commit, so the integration also needs a traceable downstream handoff.",
+        "roleB": "PostgreSQL gives DBAs monitoring views and a write-ahead log. Point-in-time recovery depends on a usable backup and the needed archive sequence. A runbook can state the recovery point objective, service owner, validation records and separate report watermark. Treat a successful backup notice as one item in the evidence.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Working conditions and real costs",
+        "roleA": "One partner’s rollout may wait on another organization’s change window or tests. Plan for reviewing compatibility and revisiting a change that looks finished on your side. Ask whether partner support comes in scheduled handoffs or through an escalation rotation that crosses time zones.",
+        "roleB": "A health alarm or late maintenance can interrupt planned work. Diagnosis requires staying calm while business teams wait for a trustworthy answer about restore point and missing service. Ask about after-hours shifts, staffing for restore validation and recovery practice during paid work time.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Where work overlaps",
+        "roleA": "A ledger integration may feed a conventional reporting store. If the role also supports that store, ask who owns data refresh, alerting and recovery validation. Knowing how to investigate a mismatch is useful. Responsibility for restoring the store still comes from the team’s change process.",
+        "roleB": "A DBA can be responsible for storage used by a shared application. Follow which data are authoritative for the consumers you serve. If partners operate their own copies, publishing a local report or applying an authorized restore does not determine what the partners’ network considers a valid event.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "Entry",
+        "roleA": "A computing degree or adjacent software engineering experience can support the jump into distributed builds. An entry example can show how a request becomes a valid event and what happens when a version or partner approval is missing. Make the portfolio readable to a reviewer who did not build it.",
+        "roleB": "BLS describes a bachelor’s degree in a computing-related field as typical in the database occupations. A move from support, systems or data work can build toward operating responsibility through supervised tickets, backup checks and a witnessed restore. Document what you personally validated and name any tasks you performed under approval.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "State Job Samples",
+        "roleA": "California’s government operations report evaluated which public-sector use cases might have a sound reason to use blockchain. New York’s financial regulator distinguishes purely technical software development from activities that can trigger a business license. Neither example establishes the market frequency of ledger jobs or any particular schedule.",
+        "roleB": "California’s Legislative Counsel lists an IT Database Administrator under its infrastructure services organization. New York’s Information Technology Specialist (Database) series describes monitoring performance, maintaining databases and supporting recovery. Use the two examples to identify who owns operating and recovery records.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "Permissions",
+        "roleA": "A contributor can develop an approved integration or verify behavior in the assigned environment. A consortium’s release owner and member representatives decide whether the network will accept a change under their agreement. Ask how that authority is recorded and how evidence gets to each member.",
+        "roleB": "A DBA can write an impact and restore assessment. A service owner decides which disruption and recovery point the business accepts, and the authorized operator carries out the change under the runbook. Read and change access may differ even for the same person. Ask how the organization handles separation in a small team.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A valid ledger event never reached the report",
+    "summary": "In this simulated distribution team, the database hosting the dispatch report is online after an interruption. The report is older than the ledger event. A quick connection check will tell the team whether the database answers. It will not establish how much data the report includes.",
+    "triggerLabel": "The ticket shows: ",
+    "triggerBody": "Delivery D-17 has a valid ledger commit at 09:12 UTC. The last verified report cutoff is 09:00 UTC. A 09:25 connectivity check passed, and the team has yet to verify the database and import state after the interruption.",
+    "triggerCaveat": "The dispatch service owner must approve a recovery plan and a separate report release. An assigned database operator performs any approved database work, and dispatch publishes the cleared report.",
+    "rows": [
+      {
+        "stage": "Verify upstream",
+        "roleLabel": "Ledger integration engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The shared evidence identifies the delivery event, commit validity and UTC time.",
+        "openGaps": "Whether the exporter supplied the event and whether the local import picked it up.",
+        "actionAndApproval": "Hand over the commit reference and expected event schema. Ask the import owner for evidence and leave the report state open."
+      },
+      {
+        "stage": "Assess service and recovery",
+        "roleLabel": "Database administrator",
+        "tone": "roleB",
+        "verifiedFacts": "A connectivity check passed, and the report still shows its older verified cutoff.",
+        "openGaps": "Import completion, any lost change interval, and availability of the backup and log sequence if needed.",
+        "actionAndApproval": "Prepare an assessment with the release owner. Review recovery feasibility under the runbook. The named database operator carries out authorized work."
+      },
+      {
+        "stage": "Reconcile and publish",
+        "roleLabel": "Service owner and dispatch",
+        "tone": "roleB",
+        "verifiedFacts": "The business can reconcile the delivery ID against the refreshed report once validation is complete.",
+        "openGaps": "Whether totals and cutoff are current and whether any approved exception must be reported.",
+        "actionAndApproval": "The service owner records the release decision. Dispatch releases only the cleared report with its verified cutoff."
+      }
+    ],
+    "recoveryAcceptanceTitle": "How the team knows the report is ready",
+    "recoveryAcceptanceCriteria": "Verify a contiguous reporting period or explicitly account for any documented gap. Match the event ID to one expected row and reconcile the controls totals for the refreshed batch. Record UTC cutoff, view version and approval. Refer unresolved source or archive evidence to its owner.",
+    "defenseLayerNote": "A valid commit, a healthy database service and a current report each answer a separate question. A handoff should show which of the three the evidence actually establishes."
+  },
+  "payAndCerts": {
+    "title": "Pay and access to the job",
+    "summary": "Start with the paying entity, job level and after-hours responsibilities. Separate employment eligibility, access to a production system and any regulatory obligations the business has.",
+    "salaryHeading": "U.S. wage benchmarks and entry costs",
+    "salaryBody": "The DBA median is below the broader computer occupations median, while the DBA 25th percentile sits slightly above that broader group’s 25th percentile. In BLS May 2025 national OEWS, annual USD at the 10th, 25th, 50th, 75th and 90th percentiles in order: Computer Occupations, All Other (SOC 15-1299): $55,940, $79,370, $116,580, $157,500, $188,470. Database Administrators (SOC 15-1242): $60,230, $79,610, $104,620, $135,460, $163,320. The estimates share the same U.S. period and units. Database Administrators is a detailed OEWS row. Computer Occupations, All Other is a residual group that includes Blockchain Engineers. A subtraction describes those wage categories only. A blockchain-to-DBA pay gap cannot be isolated here. OEWS covers wage and salary employees and measures straight-time gross pay. Overtime premiums, shift differentials, employer-paid benefits and self-employment are outside that measure.\n\nA ledger developer can have base salary and incentives under a product company’s offer, or hourly contract work with variable billable hours. A DBA position can combine salary with documented maintenance or callout compensation depending on the employment terms. A computing degree can involve net tuition and borrowing before a full-time role. An already employed support worker might pay for a course while building supervised evidence during paid hours. Compare those routes on actual funding and paid months.\n\nUse annual guaranteed compensation and include the expected hours and employment term. Price high-deductible insurance or unpaid gaps separately if the two offers handle them differently. To compare education routes through year five, put tuition after grants, interest and exam fees against paid internships, employer reimbursement or wages from a support job. Record stock awards and overtime with their conditions in a separate column. Published percentiles supply context for those decisions.",
+    "certs": [
+      {
+        "name": "OPM 2210 federal IT hiring",
+        "officialScope": "OPM’s competency-based 2210 standard sets cross-cutting competencies and proficiency by grade. Agencies identify technical requirements for the role.",
+        "workplaceBoundary": "This is an appointment qualification. The organization determines system access and change authorization after hiring.",
+        "verificationTips": "Compare the level and required specialties in the posting with your most relevant support, integration or recovery work.",
+        "officialLinks": [
+          {
+            "label": "OPM 2210 competency-based qualification standard",
+            "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/competency-based-policy/general-schedule/2200/2210-competency-based-policy/competency-based-qualification-standard/",
+            "note": "Competencies by grade and agency-specific technical requirements."
+          }
+        ]
+      },
+      {
+        "name": "California and New York state IT classifications",
+        "officialScope": "California publishes civil-service Information Technology Specialist exam and qualification information. New York describes database duties within its specialist classification and in individual vacancies.",
+        "workplaceBoundary": "These classifications help identify duties and minimum hiring requirements. They confer no database or ledger release access.",
+        "verificationTips": "Compare civil-service eligibility and the individual position’s technical duties. Ask what the team requires before you lead a recovery.",
+        "officialLinks": [
+          {
+            "label": "California Information Technology Specialist I exam",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=5621",
+            "note": "CalCareers EX-5621, qualification routes and classification links."
+          },
+          {
+            "label": "New York civil-service database classification",
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=0815420F",
+            "note": "Illustrative tasks cover logical modeling, databases and operations."
+          }
+        ]
+      },
+      {
+        "name": "New York virtual currency business licensing",
+        "officialScope": "New York DFS distinguishes purely technical software development by itself from regulated virtual currency business activity.",
+        "workplaceBoundary": "An employer’s business license responsibilities are separate from a programmer’s technical role. The employer identifies the legal owner and authorized activities.",
+        "verificationTips": "If a job involves more than enterprise event integration, check the employer’s scope and have its compliance owner confirm the relevant obligations.",
+        "officialLinks": [
+          {
+            "label": "New York DFS virtual currency licensing FAQ",
+            "href": "https://www.dfs.ny.gov/apps_and_licensing/virtual_currency_businesses#frequently-asked-questions",
+            "note": "Separates regulated business activity from software development by itself."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for the offer sheet",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Coverage",
+        "question": "What are the callout and maintenance expectations, and how are they reflected in the written offer?"
+      },
+      {
+        "label": "Scope",
+        "question": "Would I own a restore drill, the report recovery criteria, a partner integration or just an assigned ticket queue?"
+      },
+      {
+        "label": "Access",
+        "question": "What milestones lead from supervised work to authorized production access?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Which work would you take on first?",
+    "summary": "Separate concrete skills from the working conditions you are agreeing to. Pager responsibility and cross-company approvals deserve their own line on the comparison.",
+    "skillsHeading": "Skills you can show",
+    "skillsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "Document a committed event",
+        "summary": "Draw the flow of a business event as it moves from request through validated commit evidence and into an application report.",
+        "interviewQuestions": [
+          "Can I see a redacted integration check that separates valid commit from downstream status?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleB",
+        "label": "Read a restore record",
+        "summary": "Explain the storage cutoff, what was recovered and what a service owner must accept.",
+        "interviewQuestions": [
+          "What evidence does this team keep from a witnessed recovery test?"
+        ]
+      },
+      {
+        "id": "option-3",
+        "track": "roleB",
+        "label": "Identify the report checkpoint",
+        "summary": "Compare a reporting watermark and an upstream UTC timestamp, then separate missing import evidence from an unavailable database.",
+        "interviewQuestions": [
+          "Who verifies freshness before a report is republished after a disruption?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can work with",
+    "conditionsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "Dependencies across employers",
+        "summary": "A partner’s requirements can change the scope of an integration without changing your title.",
+        "interviewQuestions": [
+          "Are partner reviews asynchronous or scheduled across time zones?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleB",
+        "label": "On-call ownership",
+        "summary": "An after-hours response can require notifying other teams and coordinating decisions under time pressure.",
+        "interviewQuestions": [
+          "Who is secondary on call and who handles reporting while the database operator focuses on recovery?"
+        ]
+      },
+      {
+        "id": "option-3",
+        "track": "roleB",
+        "label": "Repeatable operational work",
+        "summary": "Recurring recovery tests and monitoring reviews put similar questions in front of you. Decide if documenting the differences holds your interest.",
+        "interviewQuestions": [
+          "Does routine checking include diagnosing and improving the process or mostly forwarding alarms?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What was the role’s most recent handoff?",
+      "Who approved the resulting change or report release?"
+    ],
+    "crossTrackNote": "If both settings appeal, look for a platform role with explicit ownership of partner integration and local recovery. Check whether both sides have experienced support.",
+    "offlinePrintHint": "Print two lists and circle one ability to demonstrate and one scheduling issue you need to verify."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes to reconcile a delayed report",
+    "summary": "Choose either track and spend five minutes with the paper records below. Work from recorded status and UTC times. Open the sample answer after you write a handoff.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Official technical references: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Reconciliation packet: ",
+    "factSummary": "Case S3, same day UTC. A permitted Fabric test fixture marks event E41 valid at commit at 10:12. It has the same parcel ID as the dispatch report, which is current through 10:00. A 10:15 database connection check passed. The import completion time, recoverable point and status of the next report are unknown.\n\nThe service owner approves a restore or report release. The assigned DBA operates an approved restore. Dispatch publishes the approved report. No action has been approved.",
+    "publicLinks": [
+      {
+        "label": "Hyperledger Fabric peers and commit events",
+        "href": "https://hyperledger-fabric.readthedocs.io/en/latest/peers/peers.html",
+        "note": "Peers, ordering, transaction validation and commitment."
+      },
+      {
+        "label": "PostgreSQL 19 continuous archiving and PITR",
+        "href": "https://www.postgresql.org/docs/19/continuous-archiving.html",
+        "note": "Section 25.3 on base backups, WAL and point-in-time recovery."
+      }
+    ],
+    "taskA": {
+      "title": "Track A | Write the integration handoff",
+      "instruction": "Report what E41 proves. State whether it falls inside the report cutoff and what evidence would allow you to verify the downstream state. Name the relevant approval and execution roles."
+    },
+    "taskB": {
+      "title": "Track B | Write the DBA status",
+      "instruction": "State whether recovery can be justified and how you would distinguish service reachability, report freshness and recoverability in the next update. Name the release and execution roles."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricHeading": "Score your own handoff",
+    "rubricPassRule": "Choose one track. Pass all common checks and both checks for your track before opening its sample answer.",
+    "rubricItems": [
+      "Common: Record S3, valid E41 at 10:12 UTC and the 10:00 UTC cutoff.",
+      "Common: Preserve the unknowns and separate approval, restoration and publication.",
+      "Track A: State why the valid event falls outside the confirmed reporting window.",
+      "Track A: Ask for evidence that the import and report include the event.",
+      "Track B: State exactly what the 10:15 UTC test verifies.",
+      "Track B: Request import and recoverability evidence before recommending action."
+    ],
+    "sampleAnswerALabel": "Integration sample: ",
+    "sampleAnswerA": "S3 confirms E41 at 10:12 UTC, 12 minutes after the report’s 10:00 UTC cutoff. The event is valid in the test ledger and lies outside the confirmed reporting window. I need the import completion record and a reconciled report row for that ID. The 10:15 connection check does not resolve those questions, the recoverable point or the next report status. The service owner must approve any restore or publication. The assigned DBA restores and dispatch publishes only when authorized.",
+    "sampleAnswerBLabel": "Database status sample: ",
+    "sampleAnswerB": "S3 records a valid E41 at 10:12 UTC and report coverage through 10:00 UTC. At 10:15 UTC the database answered a connection check. The import run, recovery point and next report remain unknown. I would verify the import and request evidence for the backup and required log interval before proposing recovery. The service owner decides whether to restore or release. The assigned DBA executes an approved restore, and dispatch publishes a cleared report."
+  },
+  "tools": {
+    "title": "Choose your next career step",
+    "summary": "Use a career tool to record the work you want before deciding whether to take the partner or operations path.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Compare your interests across six types of work activity.",
+        "purposeHint": "Start here if a narrower technical label is getting in the way of identifying the activities you enjoy.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on the activities, work styles and conditions you want from your next role.",
+        "purposeHint": "Use this when maintenance, partner meetings or pace of interruptions could settle the choice.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two careers side by side",
+        "description": "Compare duties and work settings when another role belongs on your shortlist.",
+        "purposeHint": "Add platform engineering or systems administration if either is on your shortlist.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next steps",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Take a question into an interview",
+        "description": "Collect your work sample and the questions you want a team to answer.",
+        "purposeHint": "Save one report-freshness question and one after-hours condition you need in writing.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Blockchain Engineers",
+        "href": "/en/career/jobs/blockchain-engineers"
+      },
+      {
+        "label": "Database Administrators",
+        "href": "/en/career/jobs/database-administrators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "Can blockchain engineers earn more than database administrators?",
+      "answer": "They can in a particular offer. A ledger role may quote a base salary, project rate or variable incentive, while a DBA offer can include explicit pager and approved overtime terms. Check whether the level rewards design ownership or supervised operation, and whether the employer recognizes the responsibilities when it reviews compensation. Avoid a ledger title that is mainly integration ticket routing if you want to design contracts, and a database position that only acknowledges alerts if you want recovery work. Compare base and guaranteed hours in the same city and level. Add documented call pay and incentives under separate conditions."
+    },
+    {
+      "id": "backup",
+      "question": "Is a ledger a substitute for database backups?",
+      "answer": "Plan to recover each system serving a distinct job. A ledger may preserve an agreed transaction history while the reporting database contains local mappings, import state and query-ready data. Restore requirements depend on which data are needed and when. Some views can be rebuilt from source events and verified mapping versions. Others depend on a separate database or file history. Write down the recovery dependency so the DBA can demonstrate restoration with the correct inputs."
+    },
+    {
+      "id": "tools-2026",
+      "question": "What can software and AI help with in 2026?",
+      "answer": "Fabric can emit transaction status evidence. PostgreSQL can expose database activity and support recovery to a documented point when the prerequisites are available. A drafting tool can organize status notes under employer rules. People still have to reconcile the application’s data and decide whether the reported recovery point meets business needs. Read the actual timestamps and evidence against the approved scope before clearing a report. A generated summary cannot supply a missing archive segment."
+    },
+    {
+      "id": "move",
+      "question": "What would help me switch from DBA work into ledger engineering?",
+      "answer": "Bring monitoring and recovery habits with you, then show that you can work across independent parties. Document who owns an event and which organizations must agree before the rule changes. Use a small acceptance record with expected results for two schema versions. If you are switching toward database administration, learn to diagnose service state and demonstrate a recoverability decision with data evidence. Production access will come through the employer’s process."
+    },
+    {
+      "id": "managed",
+      "question": "Does a managed database remove the DBA responsibility?",
+      "answer": "It can change which team performs infrastructure tasks. Find out who configures retention, who checks the restore result, and who evaluates whether the application recovered the expected state. A managed snapshot feature can supply a mechanism. The service team still needs a target, a validation record, an escalation path and an owner for downstream reporting. In a small team someone with a platform title may carry these duties."
+    },
+    {
+      "id": "career",
+      "question": "Where should a new hire start?",
+      "answer": "Pick a role that includes supervision and a clear first work product. A ledger integration role can start with reconciling test event IDs and documenting approved schema behavior. A database operations role can start with observing a maintenance window, verifying a backup record and writing the status handoff. Look for an opportunity to review one end-to-end result. The position description or team should identify how to get support when evidence is incomplete."
+    },
+    {
+      "id": "access",
+      "question": "Will a certificate give me rights to operate production?",
+      "answer": "A course or certificate can demonstrate familiarity with a database or platform. The employer assigns access separately, based on your role and its controls. Ask which environments a new hire may use and how access to a production change is approved. An operations job and a development job can each have limited privileges even if they use the same software."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "U.S. occupation definitions and wage tables",
+      "links": [
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey scope, straight-time wages and exclusions."
+        },
+        {
+          "label": "BLS wage percentile definitions",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentiles describe the surveyed wage distribution."
+        },
+        {
+          "label": "Federal Standard Occupational Classification",
+          "href": "https://www.bls.gov/soc/2018/major_groups.htm",
+          "note": "SOC detailed occupations and residual groups."
+        },
+        {
+          "label": "Blockchain Engineers duties and preparation",
+          "href": "https://www.onetonline.org/link/summary/15-1299.07",
+          "note": "O*NET-SOC 15-1299.07, Tasks and Job Zone."
+        },
+        {
+          "label": "Computer Occupations, All Other national wages",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.07",
+          "note": "US BLS May 2025 annual percentiles as displayed for O*NET-SOC 15-1299.07. Published wage occupation: Computer Occupations, All Other."
+        },
+        {
+          "label": "Computer Occupations, All Other wages in California",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.07?st=CA",
+          "note": "California table, BLS May 2025. State benchmark for Computer Occupations, All Other."
+        },
+        {
+          "label": "Computer Occupations, All Other wages in New York",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.07?st=NY",
+          "note": "New York table, BLS May 2025. State benchmark for Computer Occupations, All Other."
+        },
+        {
+          "label": "Database Administrators duties and preparation",
+          "href": "https://www.onetonline.org/link/summary/15-1242.00",
+          "note": "O*NET-SOC 15-1242.00, Tasks and Job Zone."
+        },
+        {
+          "label": "Database Administrators national wages",
+          "href": "https://www.onetonline.org/link/localwages/15-1242.00",
+          "note": "US BLS May 2025 annual percentiles as displayed for O*NET-SOC 15-1242.00. Published wage occupation: Database Administrators."
+        },
+        {
+          "label": "Database Administrators wages in California",
+          "href": "https://www.onetonline.org/link/localwages/15-1242.00?st=CA",
+          "note": "California table, BLS May 2025. State benchmark for Database Administrators."
+        },
+        {
+          "label": "Database Administrators wages in New York",
+          "href": "https://www.onetonline.org/link/localwages/15-1242.00?st=NY",
+          "note": "New York table, BLS May 2025. State benchmark for Database Administrators."
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Ledger and database operating references",
+      "links": [
+        {
+          "label": "Hyperledger Fabric ledger and world state",
+          "href": "https://hyperledger-fabric.readthedocs.io/en/latest/ledger/ledger.html",
+          "note": "Ledger, world state and transaction log definitions."
+        },
+        {
+          "label": "Hyperledger Fabric peers and commit events",
+          "href": "https://hyperledger-fabric.readthedocs.io/en/latest/peers/peers.html",
+          "note": "Peers, ordering, transaction validation and commitment."
+        },
+        {
+          "label": "Hyperledger Fabric endorsement policies",
+          "href": "https://hyperledger-fabric.readthedocs.io/en/latest/endorsement-policies.html",
+          "note": "Organization endorsements and validation rules."
+        },
+        {
+          "label": "PostgreSQL 19 continuous archiving and PITR",
+          "href": "https://www.postgresql.org/docs/19/continuous-archiving.html",
+          "note": "Section 25.3 on base backups, WAL and point-in-time recovery."
+        },
+        {
+          "label": "PostgreSQL 19 database activity monitoring",
+          "href": "https://www.postgresql.org/docs/19/monitoring-stats.html",
+          "note": "Cumulative statistics and activity views."
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "U.S. hiring, work samples and business scope",
+      "links": [
+        {
+          "label": "BLS database administrator and architect handbook",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/database-administrators.htm",
+          "note": "U.S. duties, work environment and education."
+        },
+        {
+          "label": "California Legislative Counsel database operations duties",
+          "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=28435215&name=AISITSIIITDatabaseAdministratorDutyStatement.pdf",
+          "note": "IT Database Administrator, July 2025, duties in first two pages."
+        },
+        {
+          "label": "New York civil-service database classification",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=0815420F",
+          "note": "Illustrative tasks cover logical modeling, databases and operations."
+        },
+        {
+          "label": "California Information Technology Specialist I exam",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=5621",
+          "note": "CalCareers EX-5621, qualification routes and classification links."
+        },
+        {
+          "label": "OPM 2210 competency-based qualification standard",
+          "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/competency-based-policy/general-schedule/2200/2210-competency-based-policy/competency-based-qualification-standard/",
+          "note": "Competencies by grade and agency-specific technical requirements."
+        },
+        {
+          "label": "California Government Operations blockchain use-case report",
+          "href": "https://www.govops.ca.gov/wp-content/uploads/sites/11/2021/06/BWG-Final-Report-2020-July1.pdf",
+          "note": "2020 final report, executive summary and use-case decision matrix. Historical policy assessment."
+        },
+        {
+          "label": "New York DFS virtual currency licensing FAQ",
+          "href": "https://www.dfs.ny.gov/apps_and_licensing/virtual_currency_businesses#frequently-asked-questions",
+          "note": "Separates regulated business activity from software development by itself."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net cost and aid by type."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a month of release or recovery evidence",
+    "summary": "Work offline with synthetic rows and public engineering documentation. These projects give a reviewer a usable artifact. No partner network, production database, wallet or outside account is needed.",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "Shared event engineering",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read Fabric’s ledger and peers descriptions. Draw a one-page path from a business event to a valid commit and on to a report. Use parcel P8 with a valid commit at 08:40 and a report cutoff at 08:30. Accept the diagram when the reader can point to separate evidence for each layer."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a field contract for a non-financial parcel status: event ID, parcel ID, organization, UTC time and schema revision. Give two offline examples, one valid record P8 version 1 and one missing its revision. The reader must identify which record has insufficient evidence."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a compatibility note for adding one optional location class. Draw version-one and version-two records. Review how an older importer preserves the event ID and reports the new field as unmapped. Success depends on maintaining both the event meaning and the older report’s declared coverage."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Deliver a three-record partner handoff after a simulated delayed export. Use 08:40, 08:45 and 09:10 UTC events with a 09:00 report cutoff. Show the expected two in scope, the pending event, and the named owners of export and import evidence."
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "Database administration",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the PostgreSQL 19 continuous archiving guide as a reference. Draw a recovery evidence timeline with one base backup at 08:00 and archived coverage to 08:50. Keep a requested 09:00 recovery point open. The reader should be able to explain which interval is still unverified."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a service status card in plain English. On paper, use an available database, a last verified report time of 10:00 and an import job with a missing completion marker. Audit the card against all three records and show whom you would page for each unresolved question."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a recovery acceptance sheet with a desired UTC cutoff, control-total check, and application query. Use baseline parcel rows P8 and P9 with test totals of two expected records and one observed. Accept the sheet if it explains why a successful restore screen still leaves an open application check."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble the runbook and a witnessed tabletop record. Give a peer one request to restore and one request to republish. The peer should find the required prerequisites, the owner who decides and the person assigned to execute each action. Save the unresolved issue and the owner with the runbook."
+          }
+        ]
+      }
+    ]
+  }
+}

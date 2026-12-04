@@ -1,0 +1,595 @@
+{
+  "pairId": "political-scientists-vs-sociologists",
+  "locale": "en",
+  "title": "Political Scientists vs. Sociologists: Would You Explain the Decision or Explain Participation?",
+  "description": "Compare U.S. political science and sociology through institutions, participation, public library records, wage benchmarks and a five-minute desk task.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A library board is reviewing weekend hours. The meeting minutes show who could change the schedule. A separate summary shows how people submitted comments. The political scientist asks which institution had decision rights and what action it took. The sociologist asks what the comment records can show about participation and which people or experiences the records may miss. Both can use interviews, public records and quantitative data. Choose political science if you want to explain decision processes, policy and institutional behavior. Choose sociology if you want to explain how social relationships, institutions and conditions shape experiences across groups. Look at the question the employer wants you to answer before comparing methods.",
+    "roleA": {
+      "badgeTitle": "Political Scientists",
+      "riasecLabel": "Holland IAE",
+      "aliases": "Political Scientist, Policy Researcher",
+      "keywords": "Decision rights, public minutes, institutional process"
+    },
+    "roleB": {
+      "badgeTitle": "Sociologists",
+      "riasecLabel": "Holland ISA",
+      "aliases": "Sociologist, Social Researcher",
+      "keywords": "Participation, unit of analysis, coverage"
+    },
+    "interviewBoundaryTitle": "Ask who owns the work",
+    "interviewBoundaryQuestions": [
+      "Which decisions or policy changes would I explain, and who reviews what I conclude about them?",
+      "Which population, social process or organizational condition would I study, and who approves how it is measured?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests in work activities. Choose tasks to explore from them. Qualifications and work performance depend on other evidence."
+  },
+  "topology": {
+    "title": "Separate who decides from who appears in the evidence",
+    "summary": "A public decision record can establish authority and action. A participation record can show which observations entered the record. The research lead needs both statements to retain their scope.",
+    "ariaLabel": "Separate who decides from who appears in the evidence",
+    "leftZoneTitle": "Political Scientists",
+    "leftSteps": [
+      {
+        "title": "Identify the decision body",
+        "detail": "Read the oversight rule or public minutes to confirm which office can propose and which body can approve."
+      },
+      {
+        "title": "Trace the recorded stages",
+        "detail": "Distinguish proposal, recommendation, authorization and later implementation. Identify whether public input preceded or followed each recorded stage."
+      },
+      {
+        "title": "Explain the process",
+        "detail": "Write a memo about the actors and timing, with one clearly stated limit. Ask the project lead to review it."
+      }
+    ],
+    "centerZoneTitle": "Public process and participation records",
+    "upperBridge": {
+      "title": "What the process record proves",
+      "line1": "Identify the authorized decision body and actual recorded action.",
+      "line2": "Do not assume the people in a participation table made or controlled that decision."
+    },
+    "lowerBridge": {
+      "title": "What the evidence table proves",
+      "line1": "Identify its unit, coverage and denominator.",
+      "line2": "An observed channel mix does not establish community-wide participation."
+    },
+    "rightZoneTitle": "Sociologists",
+    "rightSteps": [
+      {
+        "title": "Define the social question",
+        "detail": "Decide whether the analysis is about participation among records, access across people or conditions affecting participation."
+      },
+      {
+        "title": "Check operational definitions",
+        "detail": "Review what a recorded submission or visit means. Separate the unit of analysis from the larger population the team hopes to understand."
+      },
+      {
+        "title": "Report coverage limits",
+        "detail": "Describe the result at the level observed. Explain which barriers or distribution questions require evidence outside the available records."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "Choose work by the intellectual problem you want to spend time on. A policy memo may study social relationships, and a sociology project can use official policy documents. The job’s outcome and responsibility distinguish them better than its software.",
+    "roleAColumn": "Political Scientists",
+    "roleBColumn": "Sociologists",
+    "expandButtonLabel": "Show Examples across institutions and Moving between careers",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Typical deliverable",
+        "roleA": "An account of how institutions adopted, interpreted or carried out a decision. A well-supported memo identifies the relevant body, sources, time sequence and what evidence would challenge the explanation.",
+        "roleB": "An account of how social groups or organizations participate, form relationships or encounter different conditions. The analysis identifies how concepts were operationalized and what population or records the evidence represents.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Documents and tools",
+        "roleA": "Public minutes, policy text, decision timelines, document versioning and quantitative or qualitative research tools. A timetable that distinguishes proposal and approval helps others verify institutional claims.",
+        "roleB": "A data dictionary, recorded observations, coding framework, descriptive tables or approved qualitative material. A comparison of participation can depend on whether the unit is a comment, account, person, organization or visit.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Approvals and research responsibility",
+        "roleA": "A political scientist can design the question and recommend an explanation. Project leads or institutions approve publication and decisions. The researcher’s analysis does not constitute action by the public body.",
+        "roleB": "A sociologist can define the research construct, recommend a method and communicate results. Project and research oversight rules determine access and approval. A finding does not itself confer authority to change services.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Setting and real trade-offs",
+        "roleA": "Research groups and agencies can work around decision calendars and formal reviews. A public memo can be requested before a policy process resolves. You may have to maintain a conclusion that stays narrower than the client would like.",
+        "roleB": "Universities, evaluation and research organizations can want explanations over long periods. Evidence may remain uneven or require several coding revisions before it supports a clear finding. Ask how the team funds analysis and review time.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Training and entry",
+        "roleA": "BLS lists master’s-level preparation as typical for political scientists. Policy writing and a traceable question help demonstrate readiness. Specific academic or government roles may use other requirements.",
+        "roleB": "BLS lists a master’s degree as typical for sociologists. A useful work sample shows theory, evidence and careful definition. A role labeled evaluation or social research may have distinct preparation requirements.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Examples across institutions",
+        "roleA": "A legislature, oversight agency or research center can commission policy analysis. Compare whether you would study formal authority, administrative implementation or political behavior in a given role.",
+        "roleB": "A team can study participation, organizations, community experience or differences in how services reach people. Ask whether you would define the concept, analyze existing records or write up an established measure.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Moving between careers",
+        "roleA": "Political science brings institutional context to sociology. Add explicit social concepts, evidence scope and methods for examining what different groups experience rather than using policy outcomes as proxies for them.",
+        "roleB": "Sociology can bring a strong sense of social context to political science. Learn to trace a decision through proposals, signatures and implementation and explain which authority matters to the claim.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A library work session and two comment channels",
+    "summary": "This desk case uses synthetic public minutes and a released aggregate. The library board is working on possible weekend hours.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "The board directed staff to prepare options. A comment summary lists submissions received in two channels. The packet gives no final vote and no information about individual participants.",
+    "triggerCaveat": "The example assigns review roles and records for the mock project only. It does not involve contacting people, inferring identities or setting a service schedule.",
+    "rows": [
+      {
+        "stage": "Read what the board did",
+        "roleLabel": "Political scientist",
+        "tone": "roleA",
+        "verifiedFacts": "The minutes document a direction to prepare options.",
+        "openGaps": "There is no recorded vote changing opening hours.",
+        "actionAndApproval": "Mark planning as underway and any final change as unknown. Send a versioned process note to the research lead."
+      },
+      {
+        "stage": "Read what the totals show",
+        "roleLabel": "Sociologist",
+        "tone": "roleB",
+        "verifiedFacts": "The published record counts web and paper submissions.",
+        "openGaps": "Unique participants and representativeness are unknown.",
+        "actionAndApproval": "Report the unit and denominator with the channel shares. Ask the methods reviewer to confirm that the counts are presented as submissions."
+      },
+      {
+        "stage": "Review before combining",
+        "roleLabel": "Methods reviewer and project lead",
+        "tone": "roleB",
+        "verifiedFacts": "The official action and the comment totals can each be cited.",
+        "openGaps": "The count cannot establish whether input changed the board’s decision.",
+        "actionAndApproval": "Check the minutes against the process note and verify the total. The project lead approves the combined paper with both limitations intact."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Make the unit and decision status impossible to miss",
+    "recoveryAcceptanceCriteria": "Use one stated source for the board action and another for the observed submissions. Keep their periods, units and unknowns visible. A later decision can be recorded only when the appropriate public record documents it.",
+    "defenseLayerNote": "Measures such as visits, service hours and comments can have different units. Reports from Humboldt County, California, and New York State illustrate why the published definition and reporting entity should travel with a figure."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "The two national wage rows cover the detailed employee occupations. Their position in the distributions is more informative than treating the median as a promise.",
+    "salaryHeading": "What the U.S. wage figures measure",
+    "salaryBody": "The political scientist 25th percentile of $114,030 falls between the sociologist median of $106,030 and 75th percentile of $137,420. May 2025 U.S. BLS OEWS annual p10, p25, p50, p75 and p90: Political Scientists (19-3094) $83,350, $114,030, $142,080, $174,180 and $195,190. Sociologists (19-3041) $65,160, $82,300, $106,030, $137,420 and $172,550. Both are exact occupation rows for straight-time gross employee wages, excluding overtime premiums and employer benefits. The $36,050 median difference describes the employee distributions without estimating the effect of changing jobs.\n\nGovernment appointments can use salary schedules and appointments, while a university or project may quote a funded period, stipend or contract. Think about whether extra teaching, project or consulting work is covered and whether start dates are contingent. The current employer’s terms determine the actual amounts.\n\nFor same-city roles at comparable stages, compare guaranteed paid time, take-home costs and any contingent work. Set a five-year sequence for net tuition after aid, assistantship pay, borrowing costs and foregone earnings from training. Confirm the start and renewal dates before counting income. Test the case where a research appointment ends before another begins.",
+    "certs": [
+      {
+        "name": "Graduate preparation",
+        "officialScope": "BLS lists master’s-level education as typical for both detailed occupations. Employers can require further or different preparation depending on research, teaching or service context.",
+        "workplaceBoundary": "A graduate degree does not determine the scope of your assignment or who approves publication. Look at which evidence the project asks you to produce.",
+        "verificationTips": "Ask for an example of academic, methods or policy preparation used in the first assignment.",
+        "officialLinks": [
+          {
+            "label": "BLS political scientist handbook",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/political-scientists.htm"
+          },
+          {
+            "label": "BLS sociologist handbook",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/sociologists.htm"
+          }
+        ]
+      },
+      {
+        "name": "California local reporting example",
+        "officialScope": "Humboldt County, California, releases library statistics that distinguish types of public service measures.",
+        "workplaceBoundary": "The county example illustrates local public records. It supplies a reporting unit and context rather than permission or licensure for either occupation.",
+        "verificationTips": "Check whether a file counts visits, activities or something else before comparing it with another report.",
+        "officialLinks": [
+          {
+            "label": "Humboldt County library statistics",
+            "href": "https://humboldtgov.org/2164/Library-Statistics"
+          }
+        ]
+      },
+      {
+        "name": "New York reporting example",
+        "officialScope": "The New York State Library maintains the Annual Report for Public and Association Libraries and guidance for their reporting.",
+        "workplaceBoundary": "An organization’s reporting duty or definition applies in that reporting context. It does not establish which respondents were reached or explain why a service changed.",
+        "verificationTips": "Read the indicated reporting year and entity. Compare definitions before combining state and local measures.",
+        "officialLinks": [
+          {
+            "label": "New York State Library annual reporting",
+            "href": "https://nysl.nysed.gov/libdev/pls/annualreport"
+          },
+          {
+            "label": "IMLS Public Libraries Survey",
+            "href": "https://www.imls.gov/research-evaluation/surveys/public-libraries-survey-pls"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to check before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Role boundary",
+        "question": "What portion of the job is interpretation rather than record management?"
+      },
+      {
+        "label": "Methods",
+        "question": "Who decides what counts and how the figures are released?"
+      },
+      {
+        "label": "Funding",
+        "question": "How much regular time, review time and appointment renewal are committed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolio",
+    "title": "Four weeks with public records and invented aggregates",
+    "summary": "Use published government reporting examples and synthetic information. Every week ends in a document a reader can check without seeing personal records.",
+    "tracks": [
+      {
+        "id": "plan-1",
+        "title": "Political science track",
+        "badge": "Public decision and implementation",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use item 2 of the May 15, 2025 SFPL Commission agenda (page 3) and approved minutes (page 2). Build a one-page authority map that labels the person making the motion, the person seconding it, and the decision body. Attach a source for all three fields."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the same May 15 agenda and approved minutes to make a two-item record timeline. For item 2, show the scheduled action and the recorded vote with an edit. For item 3, show the scheduled programming discussion and what the minutes record. Label any result that lacks a recorded action."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a comparison of how two public bodies document an issue. List three sources and one plausible alternative interpretation, each traceable to its origin."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a short decision-process memo and a review checklist. Have someone identify which claims establish an action and which are judgments about the institutional process."
+          }
+        ]
+      },
+      {
+        "id": "plan-2",
+        "title": "Sociology track",
+        "badge": "Concept and coverage",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the Humboldt and NY library sources to create a measurement card. Record the reporting entity, time frame and unit for one measure in each source. Flag any comparability gap."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a two-concept codebook from invented service examples. Give two sample records per concept and a distinction a reader can apply without being told the answer."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draw a small synthetic table of recorded events by source. State the numerator and denominator of two shares, and name a question the table cannot answer."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write an evidence-limit statement for the invented table. Attach the original labels and ask a reviewer to distinguish observed events from individuals and from community-wide estimates."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test a research question before choosing a program",
+    "summary": "Compare the evidence skills you want to develop and the schedules you are willing to accept independently.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Establish authority",
+        "summary": "Find the signed or published record that identifies the actor and decision.",
+        "interviewQuestions": [
+          "Which source do you use to confirm an adopted institutional action?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Define the unit",
+        "summary": "State what one observation means and how it differs from the population.",
+        "interviewQuestions": [
+          "What mistake would change the denominator?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Explain a limit",
+        "summary": "Describe what evidence can support without implying a broader finding.",
+        "interviewQuestions": [
+          "Who approves an interpretation reached from incomplete records?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Duration",
+        "summary": "Different research projects can follow different funding calendars.",
+        "interviewQuestions": [
+          "Which funded months and milestones are in the offer?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Work with unfinished evidence",
+        "summary": "Decide how much ambiguity and repeated review you want to handle.",
+        "interviewQuestions": [
+          "How do you review conclusions when two public sources conflict?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Teaching and writing",
+        "summary": "Check whether the job includes reports, academic work, advising or only project support.",
+        "interviewQuestions": [
+          "How is time assigned across the expected duties?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which decisions or policy changes would I explain, and who reviews what I conclude about them?",
+      "Which population, social process or organizational condition would I study, and who approves how it is measured?"
+    ],
+    "crossTrackNote": "Do not use the same checklist answer to settle fit and eligibility. Read the role in context.",
+    "offlinePrintHint": "Use a public or synthetic example to ask about the decisions you would own."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with library minutes and comment totals",
+    "summary": "Choose either track. Read for one minute, write for three, and verify your note in the final minute. The packet below is synthetic. The references show real public reporting contexts, while the exercise uses only the facts in the card.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "The library board minutes M1 from March 4 direct staff to draft weekend-hour options. The board must approve a change, and no later vote appears in this packet. A public summary S2 reports 18 web and 12 paper submissions for February 12–29, 2024. The summary does not identify unique people, whether people used both channels or what the broader community thought."
+      },
+      {
+        "text": "The methods reviewer checks the dates and descriptive counts. The project lead approves the combined memo by 4 p.m. March 8. The research staff have no authority to change the schedule or make decisions about the public."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "Humboldt County library statistics",
+        "href": "https://humboldtgov.org/2164/Library-Statistics"
+      },
+      {
+        "label": "New York annual library report",
+        "href": "https://nysl.nysed.gov/libdev/pls/annualreport"
+      }
+    ],
+    "taskA": {
+      "title": "A. Draft a process note",
+      "instruction": "Separate the direction to draft options from a final decision. Include what the submissions document and preserve the review and approval schedule."
+    },
+    "taskB": {
+      "title": "B. Draft a participation note",
+      "instruction": "State the unit and period, calculate proportions by channel, and describe why the report cannot establish who participated or how they represent the community. Preserve the board context and the approval schedule."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass by meeting every Common check and every check for your selected track.",
+    "rubricItems": [
+      "Common: State that March 4 directs preparation only and any final vote is unknown.",
+      "Common: Name methods review and project lead approval by 4 p.m. March 8.",
+      "Track A: Identify board authority and distinguish comments from evidence of causation.",
+      "Track A: Include the February 12–29 record and its coverage limits.",
+      "Track B: Compute 18 of 30 and 12 of 30 by channel with the correct unit.",
+      "Track B: Preserve all three unknowns about participation."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "M1 dated March 4 directs staff to prepare weekend-hour options. The board owns any final change, and no final vote is in the packet. S2 covers February 12–29, 2024, with 18 web and 12 paper submissions. It does not show unique people, overlap across channels or community views. The record also cannot establish that submissions caused board action. The methods reviewer checks dates and counts, and the project lead approves the memo by 4 p.m. March 8.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "S2 records submissions from February 12–29, 2024. Web accounts for 18/30 or 60% and paper 12/30 or 40%. Unique people, cross-channel overlap and wider community views are unknown. On March 4, the board directed staff to prepare options. The packet has no final vote and only the board can authorize a change. I would submit the period and calculations to the methods reviewer and ask the project lead to approve the memo by 4 p.m. March 8."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Choose a next step based on whether you want to study decision authority, evidence coverage or the conditions of a specific research job.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Political Scientists",
+        "href": "/en/career/jobs/political-scientists"
+      },
+      {
+        "label": "Sociologists",
+        "href": "/en/career/jobs/sociologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "overlap",
+      "question": "Do political scientists and sociologists study the same events?",
+      "answer": "They can. The political scientist may explain how a board or agency reached a decision. The sociologist may explain participation and how social conditions or institutions shape it. The task you are assigned can matter more than the field label."
+    },
+    {
+      "id": "quantity",
+      "question": "Does an increase in submissions show participation increased across a community?",
+      "answer": "It shows a change in recorded submissions under the stated definition. Before making a claim about people, check whether the denominator, people reached, repeated records and eligibility stayed comparable."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare actual pay at similar organizations?",
+      "answer": "Start with fixed salary, paid appointment term and benefits. Ask what promotion means for independent research, writing and review. A job with an analyst title may still spend most time maintaining tables. Compare equivalent-stage offers in the same city on regular pay, funding gaps and costs of additional training."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "Approved data tools can total public records and organize source labels. Drafting assistants can help structure a memo. Researchers must check the population, denominator and supported claim. An automatically generated summary does not establish representation."
+    },
+    {
+      "id": "move",
+      "question": "Which field is closer to program evaluation?",
+      "answer": "Both can contribute. Institutional decisions and implementation may call for political science. Differences in experience or service participation may call for sociology. Read the organization’s question, access rules and desired output."
+    },
+    {
+      "id": "scope",
+      "question": "Can I build a work sample without interviews?",
+      "answer": "Yes. Use a public report, released aggregate or invented table. State its observation unit and the claims you would keep open. Ask a reader to locate every source and reproduce any fraction."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "U.S. occupations and wage evidence",
+      "links": [
+        {
+          "label": "O*NET political scientists",
+          "href": "https://www.onetonline.org/link/summary/19-3094.00#Tasks"
+        },
+        {
+          "label": "O*NET sociologists",
+          "href": "https://www.onetonline.org/link/summary/19-3041.00#Tasks"
+        },
+        {
+          "label": "BLS political scientists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/political-scientists.htm"
+        },
+        {
+          "label": "BLS sociologists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/sociologists.htm"
+        },
+        {
+          "label": "Political scientist wages",
+          "href": "https://www.onetonline.org/link/localwages/19-3094.00"
+        },
+        {
+          "label": "Sociologist wages",
+          "href": "https://www.onetonline.org/link/localwages/19-3041.00"
+        },
+        {
+          "label": "May 2025 OEWS tables",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "label": "May 2025 survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "BLS occupations and entry",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        }
+      ]
+    },
+    {
+      "id": "states",
+      "title": "Public library records",
+      "links": [
+        {
+          "label": "Humboldt County, California, library statistics",
+          "href": "https://humboldtgov.org/2164/Library-Statistics"
+        },
+        {
+          "label": "New York State annual report for libraries",
+          "href": "https://nysl.nysed.gov/libdev/pls/annualreport"
+        },
+        {
+          "label": "IMLS Public Libraries Survey",
+          "href": "https://www.imls.gov/research-evaluation/surveys/public-libraries-survey-pls"
+        },
+        {
+          "label": "SFPL Commission May 15, 2025 agenda, page 3",
+          "href": "https://sfpl.org/sites/default/files/2025-05/MAY-15-2025-Library-Commission-Agenda-FINAL.pdf#page=3"
+        },
+        {
+          "label": "SFPL Commission May 15, 2025 approved minutes, page 2",
+          "href": "https://sfpl.org/sites/default/files/2025-08/approved-commission-minutes-2025-05-15.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "title": "Public survey and data documentation",
+      "links": [
+        {
+          "label": "U.S. Census ACS design",
+          "href": "https://www.census.gov/programs-surveys/acs/methodology/design-and-methodology.html"
+        },
+        {
+          "label": "ACS accuracy",
+          "href": "https://www2.census.gov/programs-surveys/acs/tech_docs/accuracy/ACS_Accuracy_of_Data_2024.pdf#page=23"
+        },
+        {
+          "label": "ACS data documentation",
+          "href": "https://www.census.gov/data/developers/data-sets/acs-5year.html"
+        },
+        {
+          "label": "Microsoft Power Query",
+          "href": "https://support.microsoft.com/en-us/excel/power-query-for-excel-help"
+        }
+      ]
+    }
+  ]
+}

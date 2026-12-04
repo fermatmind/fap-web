@@ -1,0 +1,582 @@
+{
+  "hero": {
+    "directAnswer": "A water resource specialist checks whether a planning report still counts the same neighborhoods after a service-area boundary changes. A water and wastewater engineer decides whether a proposed engineering package can rely on that report and writes a design-basis disposition for a water distribution or wastewater collection design package. The specialist owns the comparison of assumptions and coverage. The engineer keeps the approved basis and proposed revision clear until the responsible reviewer makes a decision. Choose water resource planning if you want to compare options, data coverage and uncertainty for a program. Choose engineering if you want to develop and defend the project documents that use those findings.",
+    "roleA": {
+      "badgeTitle": "Water Resource Specialist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Water Resources Planner",
+      "keywords": "Watershed plan, service area, assumptions"
+    },
+    "roleB": {
+      "badgeTitle": "Water/Wastewater Engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Consulting Engineer, Project Development Engineer",
+      "keywords": "Design basis, version register, responsible charge"
+    },
+    "interviewBoundaryTitle": "Ask what a reviewer accepts from each role",
+    "interviewBoundaryQuestions": [
+      "Would I own a watershed or service-area planning comparison?",
+      "Would I contribute to a design basis and which professional accepts the engineering documents?"
+    ],
+    "riasecBoundaryNote": "Holland interests describe the kind of work you may enjoy. Compare local requirements, supervision and work samples separately."
+  },
+  "topology": {
+    "title": "Two documents need an agreed service area",
+    "summary": "A planning table can change when the reporting boundary changes. A design package needs a clear source and disposition before it uses a revised total.",
+    "ariaLabel": "Planning boundaries and the engineering basis record",
+    "leftZoneTitle": "Water resource planning",
+    "leftSteps": [
+      {
+        "title": "Define the decision and geography",
+        "detail": "Record what the planning study should answer and which communities its data includes. Keep the boundary definition with the inventory."
+      },
+      {
+        "title": "Compare like-for-like records",
+        "detail": "Check periods, coverage and assumptions before interpreting a change. Write down which records were added, removed or remain incomplete."
+      },
+      {
+        "title": "Deliver a bounded scenario memo",
+        "detail": "State what the records support and which unknown could change the recommendation. Give the program owner a source list and a decision the team can review."
+      }
+    ],
+    "centerZoneTitle": "Shared evidence",
+    "upperBridge": {
+      "title": "A changed total",
+      "line1": "Different areas can generate different aggregate figures.",
+      "line2": "A change in scope is evidence about why the figures cannot answer the same question."
+    },
+    "lowerBridge": {
+      "title": "An engineering input",
+      "line1": "A well-framed planning number can still be preliminary.",
+      "line2": "A responsible reviewer decides whether it can enter the engineering basis."
+    },
+    "rightZoneTitle": "Water and wastewater design",
+    "rightSteps": [
+      {
+        "title": "Identify the current design basis",
+        "detail": "Find the referenced version, assumptions, service-area definition and intended use. Read who is responsible for a revision before replacing the input."
+      },
+      {
+        "title": "Write the disposition",
+        "detail": "Document what the version difference means to the review record. Preserve any missing source and indicate which intended uses remain pending."
+      },
+      {
+        "title": "Route for acceptance",
+        "detail": "Give the responsible reviewer the current version and proposed change with its provenance. Record approved decisions in the version register before distributing a replacement."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences between planning the scope and controlling its design use",
+    "summary": "Five rows open by default. Expand 3 more: Typical employers and industries, Schedule and travel, Progression.",
+    "roleAColumn": "Water Resource Specialist",
+    "roleBColumn": "Water/Wastewater Engineer",
+    "expandButtonLabel": "Show 3 rows: Typical employers and industries, Schedule and travel, Progression",
+    "collapseButtonLabel": "Hide 3 rows: Typical employers and industries, Schedule and travel, Progression",
+    "rows": [
+      {
+        "id": "core-work-product",
+        "dimension": "Core work product",
+        "roleA": "A watershed assessment, planning options memo or service-area data inventory. It explains assumptions, constraints and whether the comparison is usable.",
+        "roleB": "A water distribution drawing package, a wastewater collection design review or a basis-of-design memo. The deliverable identifies the scope, which model assumptions are supported and which comments still require engineering acceptance.",
+        "defaultVisible": true
+      },
+      {
+        "id": "frontline-tools",
+        "dimension": "Frontline tools",
+        "roleA": "GIS, maps, spreadsheets, scenario tables and a source or decision log. Good records name the unit, area and period.",
+        "roleB": "CAD drawings, a hydraulic-model assumptions register and a review comment log help the engineer connect a pipeline drawing or drainage-plan revision to its source and approval version.",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval-and-accountability",
+        "dimension": "Approval and accountability",
+        "roleA": "A program manager or agency lead may decide whether to accept a planning recommendation. Public or stakeholder review depends on the project.",
+        "roleB": "A licensed engineer with appropriate authority takes responsible charge when required. Project records identify who can accept inputs and who can issue a particular document.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-friction",
+        "dimension": "Work friction",
+        "roleA": "Missing records may come from an organization that works on a different timetable. Explaining why totals are incomparable can be harder than preparing another table.",
+        "roleB": "An input change can reopen multiple reviews. A drawing with a finished appearance can still have a provisional basis and require revision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "education-and-transition-sample",
+        "dimension": "Education and transition sample",
+        "roleA": "Requirements differ across planning, science and administrative jobs. A relevant science, planning or engineering background plus a transparent planning memo and map inventory can show fit.",
+        "roleB": "Civil engineering typically starts with relevant engineering education. A supervised design-review note or scope-to-source register can show readiness. State education, experience and exam rules apply for licensure.",
+        "defaultVisible": true
+      },
+      {
+        "id": "typical-employers-and-industries",
+        "dimension": "Typical employers and industries",
+        "roleA": "Watershed groups, municipal and regional agencies, resource consultancies and utilities can emphasize different combinations of data, planning and coordination.",
+        "roleB": "Utilities, engineering consultancies and public agencies can assign design, owner review or program work. Check whether the department is responsible for capital projects or reviews them for others.",
+        "defaultVisible": false
+      },
+      {
+        "id": "schedule-and-travel",
+        "dimension": "Schedule and travel",
+        "roleA": "A planning cycle can include public meetings, travel and time waiting for data. Confirm how much of the job involves field coordination versus analysis.",
+        "roleB": "Submission and permit cycles can compress review. Ask the mix of desk work, site meetings and urgent questions after regular hours.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Progression",
+        "roleA": "Advance by owning a broader planning question, public coordination or scope across datasets. Verify whether the role actually manages people or programs.",
+        "roleB": "Progression can involve larger project scope, review responsibility or a credential required for certain decisions. Ask what supervised work counts toward the next step.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A neighborhood disappears from the planning spreadsheet",
+    "summary": "An apparent reduction reaches the design brief before anyone checks whether the reports cover the same area.",
+    "triggerLabel": "Coverage discrepancy: ",
+    "triggerBody": "The first report includes two districts. The revised report covers one. A draft design-basis note treats the lower count as a confirmed decline.",
+    "triggerCaveat": "The example covers planning documents and sign-off only. No treatment, installation or facility work follows from the exercise.",
+    "rows": [
+      {
+        "stage": "Check the boundary legend",
+        "roleLabel": "Water Resource Specialist",
+        "tone": "roleA",
+        "verifiedFacts": "The original and revised planning leaves name their districts.",
+        "openGaps": "The omitted district’s latest count is not supplied.",
+        "actionAndApproval": "Describe the coverage change and tell the program owner why the totals cannot support a like-for-like comparison."
+      },
+      {
+        "stage": "Trace the proposed design input",
+        "roleLabel": "Water/Wastewater Engineer",
+        "tone": "roleB",
+        "verifiedFacts": "The design file names a current approved basis and a newer unsigned attachment.",
+        "openGaps": "The proposed numbers have no professional disposition.",
+        "actionAndApproval": "Keep the original basis visible and send a recorded question for review."
+      },
+      {
+        "stage": "Report the limited finding",
+        "roleLabel": "Water Resource Specialist",
+        "tone": "roleA",
+        "verifiedFacts": "The included population can be described with its period and bounds.",
+        "openGaps": "A complete new total, change over time and explanation still require evidence.",
+        "actionAndApproval": "Assign the gap to the data owner and keep the unverified trend out of the planning recommendation."
+      },
+      {
+        "stage": "Record the document decision",
+        "roleLabel": "Water/Wastewater Engineer",
+        "tone": "roleB",
+        "verifiedFacts": "A version register can identify the replacement awaiting review.",
+        "openGaps": "A proposed update is not approved merely because it reached a review package.",
+        "actionAndApproval": "Give the qualified reviewer the source notes and preserve the expected scope of any decision."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the package reviewable",
+    "recoveryAcceptanceCriteria": [
+      "Both versions show their coverage explicitly.",
+      "The finding distinguishes the observed arithmetic from a change in the same service area.",
+      "Every open decision has a reviewer and a named source owner."
+    ],
+    "defenseLayerNote": "An estimate can change with its coverage. A defensible design record still needs the version and evidence its reviewer accepted."
+  },
+  "payAndCerts": {
+    "title": "Two broader wage categories and two distinct career paths",
+    "summary": "Both specialties map to published categories that also contain other work. Compare the roles using job scope as well as the numbers.",
+    "salaryHeading": "May 2025 U.S. national annual wages",
+    "salaryBody": "The $129,680 75th percentile for the broader Civil Engineers group is $10,250 above the $119,430 25th percentile for the broader Natural Sciences Managers group. Water Resource Specialists map to Natural Sciences Managers (11-9121), with annual P10, P25, median, P75 and P90 of $79,710, $119,430, $167,220, $221,540 and $316,850. Water/Wastewater Engineers map to Civil Engineers (17-2051), with $68,240, $79,930, $100,840, $129,680 and $163,220. The published medians differ by $66,380. Neither estimates specialty-specific pay. May 2025 U.S. OEWS measures gross straight-time wages of covered employees, excluding self-employment earnings, employer-paid benefits, shift differentials and overtime premiums.\n\nA planning specialist can be a technical contributor while the source wage category contains managers. An engineering opening can be a supervised design position, a technical lead or an owner-side review job. For an offer, verify who owns the planning recommendation, scope of project papers and which review work counts toward grade progression. Compare employer, region and experience. A utility’s posted pay grade, consulting bonus or shift differential has its own written terms.\n\nMake a three-month cash comparison. Record base pay, guaranteed hours and dates, then add paid extra shifts, field travel, standby, per diem and benefits separately. Price personally paid training and exam fees. Note whether a grade or remote-site allowance changes after orientation and whether an engineering employer documents supervised experience. A self-employed quote needs a separate estimate of overhead, uncovered time and benefits before comparing it with payroll cash.",
+    "certs": [
+      {
+        "name": "Professional engineering scope",
+        "officialScope": "State boards regulate professional engineering. California Business and Professions Code §6735 requires covered civil engineering documents to be prepared by or under the responsible charge of a licensed civil engineer, with specified final documents signed and sealed. Texas Occupations Code §1001.401 requires a seal for covered plans and other specified work issued for projects used or built in Texas unless an applicable exception applies.",
+        "workplaceBoundary": "Ordinary watershed planning and policy analysis can have a different review owner from professional engineering. Read the assignment and intended use before assuming a role carries signing authority.",
+        "verificationTips": "Ask who has responsible charge, what qualifies as interim and which state board verifies the license.",
+        "officialLinks": [
+          {
+            "label": "California 2026 Professional Engineers Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf"
+          },
+          {
+            "label": "Texas Board engineering practice acts and rules",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Facility operator credentials",
+        "officialScope": "California State Water Board’s certification program concerns wastewater operators. Verify the facility-specific scope with the issuing agency before treating an operator credential as part of an engineering or planning offer.",
+        "workplaceBoundary": "Operator credentials apply to assigned facility duties. A planning title or professional engineering qualification alone does not establish operator certification or authorization.",
+        "verificationTips": "For a posting that combines duties, ask the employer and issuing agency to identify the specific job assignments, facility scope and credential level.",
+        "officialLinks": [
+          {
+            "label": "California State Water Board Wastewater Operator Certification",
+            "href": "https://www.waterboards.ca.gov/water_issues/programs/operator_certification/cert.html"
+          },
+          {
+            "label": "O*NET Water/Wastewater Engineers",
+            "href": "https://www.onetonline.org/link/summary/17-2051.02"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions to ask about compensation and scope",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Planning",
+        "question": "Would I evaluate a service-area change or compile records for another reviewer?"
+      },
+      {
+        "label": "Engineering",
+        "question": "Which draft or decision would I own and who submits final documents?"
+      },
+      {
+        "label": "Cash",
+        "question": "Does the written offer include benefits, travel pay and any shift differential?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Try an assumptions memo and a version disposition",
+    "summary": "Use anonymous source records and examine which type of decision you would like to explain to a reviewer.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "write-the-coverage-note",
+        "track": "roleA",
+        "label": "Write the coverage note",
+        "summary": "Name the geographic and time limits of each source and tell the reader what comparison is possible.",
+        "interviewQuestions": [
+          "Who reviews a service-area assumption before it enters a public plan?"
+        ]
+      },
+      {
+        "id": "identify-one-missing-input",
+        "track": "roleA",
+        "label": "Identify one missing input",
+        "summary": "Connect a missing record to the planning decision it limits and ask for that exact data.",
+        "interviewQuestions": [
+          "What does a good data inventory allow another analyst to reproduce?"
+        ]
+      },
+      {
+        "id": "build-a-design-basis-register",
+        "track": "roleB",
+        "label": "Build a design-basis register",
+        "summary": "Compare two document versions and show approved, pending and missing items.",
+        "interviewQuestions": [
+          "Which basis decisions reach a junior engineer first?"
+        ]
+      },
+      {
+        "id": "route-a-review-question",
+        "track": "roleB",
+        "label": "Route a review question",
+        "summary": "Give a professional a concise version and source mismatch with its intended scope.",
+        "interviewQuestions": [
+          "Who can change or confirm the accepted version?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "check-public-work-expectations",
+        "track": "roleA",
+        "label": "Check public work expectations",
+        "summary": "Ask how data collection, meetings and explanations to other groups divide the week.",
+        "interviewQuestions": [
+          "Who owns community or agency follow-up?"
+        ]
+      },
+      {
+        "id": "check-supervised-experience",
+        "track": "roleB",
+        "label": "Check supervised experience",
+        "summary": "Find out whether hours are documented and what decisions become part of your growth plan.",
+        "interviewQuestions": [
+          "Which assignment prepares me for deeper engineering responsibility?"
+        ]
+      },
+      {
+        "id": "check-site-and-deadline-demands",
+        "track": "roleB",
+        "label": "Check site and deadline demands",
+        "summary": "Ask about desk time, travel, submission periods and coverage when a reviewer is unavailable.",
+        "interviewQuestions": [
+          "How does the employer handle revision rounds after a submitted package comes back?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      {
+        "label": "Bring an anonymous artifact",
+        "question": "Could I see a planning brief or revision index I would own?"
+      },
+      {
+        "label": "Ask about real acceptance",
+        "question": "What makes a reviewer return that work product?"
+      }
+    ],
+    "crossTrackNote": "Try this comparison before you assess the formal entry requirements. A planning role can need substantial technical judgment. An engineer may spend considerable time clarifying a basis and documenting responsible review.",
+    "offlinePrintHint": "Save the deliverable, region, required credential and review owner in your notes."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a missing district",
+    "summary": "Choose one track. Read for one minute, write for three and check for one. The occupational and EPA sources explain planning and review. Use the printed administrative records only.",
+    "publicLinks": [
+      {
+        "label": "EPA Handbook for Developing Watershed Plans, chapter index",
+        "href": "https://www.epa.gov/nps/handbook-developing-watershed-plans-restore-and-protect-our-waters"
+      },
+      {
+        "label": "O*NET Water/Wastewater Engineers",
+        "href": "https://www.onetonline.org/link/summary/17-2051.02"
+      }
+    ],
+    "factSummary": "Packet W93 is due 11:50. Planning sheet P1 counts 70 North and 30 East service requests for the prior review period, total 100. Draft P2 counts 70 North in the new period and has no East row. Basis record B4 is approved and cites P1. Proposed attachment B5 cites P2, states requests fell 30% and has no engineering sign-off. Current East count and like-for-like trend are unknown. Bea owns the planning brief. Uma supplies the East count. Len owns draft engineering dispositions. Licensed reviewer Kai accepts any changed basis. This is a synthetic file review only.",
+    "taskA": {
+      "title": "Write the coverage and comparison memo",
+      "instruction": "Use the district counts and arithmetic, then explain what remains unknown. Cite the versions, cutoff and four owners. Keep B4 and B5 in their stated approval states."
+    },
+    "taskB": {
+      "title": "Write the design-basis disposition",
+      "instruction": "Identify which basis version is approved, what B5 asserts and why it stays pending. Include the two coverage groups, arithmetic, cutoff, unknowns and four responsible owners."
+    },
+    "rubricTitle": "Review the shared evidence and nominated artifact",
+    "rubricPassRule": "Four Common items plus the item for your chosen track give five possible points. Require all five.",
+    "rubricItems": [
+      "Common: Include W93, cutoff 11:50 and P1/P2 counts and coverage.",
+      "Common: Explain the apparent 30% drop and keep comparable trend and East open.",
+      "Common: Preserve approved B4 and unsigned B5.",
+      "Common: Name Bea, Uma, Len and Kai with their responsibilities.",
+      "Track A: Give a planning conclusion limited to comparable evidence.",
+      "Track B: Provide a disposition that retains accepted basis and pending review."
+    ],
+    "sampleAnswerA": "W93 brief due 11:50. P1 totals 100, North 70 and East 30. P2 shows North 70 and no East row. The apparent 30% decline compares different coverage. Current East and the like-for-like trend are unknown. Keep approved B4 citing P1 and unsigned B5 pending. Bea owns the brief, Uma supplies East, Len writes the engineering disposition and Kai accepts any revised basis. Report unchanged North counts in these records only.",
+    "sampleAnswerB": "W93 disposition due 11:50. Approved B4 cites P1, North 70 plus East 30. Unsigned B5 cites P2, North 70, with East missing. Its 30% claim is an arithmetic difference from two coverage scopes, and neither current East nor the comparable trend is known. Keep B4 and route B5 for review. Len owns the disposition, Kai accepts any changed basis, Bea owns the brief and Uma supplies East.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day paper portfolio",
+    "title": "Produce separate planning and document-control artifacts",
+    "summary": "Use the supplied anonymous records or the exact public sections. Retain the acceptance check with the output.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Water resource planning",
+        "badge": "Track A",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use EPA watershed handbook Chapter 4, Define Scope. Write a study question for an anonymous agency deciding whether to count two adjoining service areas, A and B, together. Accept if the geography, group and decision are explicit."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use EPA Chapter 5, Gather Existing Data and Create an Inventory. Build a three-row inventory for report R1 from May, map M2 from April and ward note W1 with no date. Accept if source, date and scope question are visible."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Design a decision table for anonymous meeting M8: one record owner can supply annual data now, the second can only give January, and the planned comparison is yearly. Accept if the table identifies the incomparable evidence and next request."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use EPA Chapter 6, Identify Data Gaps. Write an intake request from planning map T2 and register G5. T2 lists wards A, B and C, and G5 has no C entry. Accept if the source and question can be traced and missing C is kept open."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Engineering document review",
+        "badge": "Track B",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read California Professional Engineers Act §6735(a). Write a scope card for a draft report marked for review and a final civil report. Both are anonymous. Accept if the card differentiates interim purpose and signed final responsibilities with item citations."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a document register: basis file S1 is approved, appendix A2 awaits review and note N1 was withdrawn. B is the document owner. Accept if the version, status and owner of all three are readable."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Prepare a review question from R1 listing district A only and draft R2 listing A and B. No updated project scope is supplied. Reviewer C owns scope. Accept if the conflict and evidence request are precise."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a distribution advisory. Anonymous file T4 version 3 replaces T4 version 2 after approval by reviewer E. Recipients D and F have version 2. Accept if the replacement, approval status and expected receipt evidence are clear."
+          }
+        ]
+      }
+    ]
+  },
+  "pairId": "water-resource-specialists-vs-water-wastewater-engineers",
+  "locale": "en",
+  "title": "Water Resource Specialist vs. Water/Wastewater Engineer: Can the Design Use the New Numbers?",
+  "description": "Compare a water resource planning memo and a water or wastewater design-basis handoff when a service area changes.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Start with the question that would affect your career choice.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore your interest in evaluating a resource decision or developing its design basis.",
+        "purposeHint": "Choose the artifact you would want clarified by a practitioner."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Check the mix of analysis, reviews, field meetings and deadlines.",
+        "purposeHint": "Ask about the situation you are least sure about."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Compare related science, engineering or management roles.",
+        "purposeHint": "Keep the type of work and employer scope in view."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Write down the source, decision and responsible reviewer.",
+        "purposeHint": "Ask whether that assignment fits the role you are considering."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Water Resource Specialist",
+        "href": "/en/career/jobs/water-resource-specialists"
+      },
+      {
+        "label": "Water/Wastewater Engineer",
+        "href": "/en/career/jobs/water-wastewater-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "how-should-i-compare-water-resource-planning-and-water-wastewater-engineering-offers",
+      "question": "How should I compare water resource planning and water/wastewater engineering offers?",
+      "answer": "Start with base and ordinary hours, then note shift differential, bonus, travel and benefits on the written schedule. Ask who owns a like-for-like planning comparison or a design-basis review and whether those duties change the grade. If the work mainly imports tables or tracks drawing comments, request an anonymous review packet or shadow the design or planning meeting. Compare geography, seniority, benefits and availability. The two wage rows are broader employee groups and exclude the self-employed."
+    },
+    {
+      "id": "does-a-water-resource-specialist-need-a-professional-engineering-license",
+      "question": "Does a water resource specialist need a professional engineering license?",
+      "answer": "Look at the service and proposed deliverable. Planning or data review can have different requirements from taking responsibility for professional engineering. Verify the state scope and actual organization’s approval processes."
+    },
+    {
+      "id": "can-a-decline-in-a-planning-total-prove-demand-fell",
+      "question": "Can a decline in a planning total prove demand fell?",
+      "answer": "Check the time, service area, unit and source completeness. If a district drops out, report the observed arithmetic and wait for like-for-like evidence before interpreting the change."
+    },
+    {
+      "id": "can-a-design-engineer-work-as-a-wastewater-operator",
+      "question": "Can a design engineer work as a wastewater operator?",
+      "answer": "A person can have several qualifications, but the operator role has separate licensing and facility requirements. Ask the issuing agency and employer which duties are actually assigned."
+    },
+    {
+      "id": "what-can-ai-help-with-in-2026",
+      "question": "What can AI help with in 2026?",
+      "answer": "A drafting tool can compare headings, summarize review comments or list inconsistent references. People verify source coverage, advise on the real work and accept regulated engineering or operational responsibilities."
+    },
+    {
+      "id": "what-should-an-early-career-applicant-show",
+      "question": "What should an early-career applicant show?",
+      "answer": "Use an anonymous source inventory and bounded comparison for planning. For engineering, show an authorized review artifact with versions, assumptions and responsible sign-off. Check any employer data-sharing limits."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-united-states-wage-groups",
+      "title": "Occupations and United States wage groups",
+      "links": [
+        {
+          "label": "O*NET Water Resource Specialists",
+          "href": "https://www.onetonline.org/link/summary/11-9121.02"
+        },
+        {
+          "label": "O*NET Water/Wastewater Engineers",
+          "href": "https://www.onetonline.org/link/summary/17-2051.02"
+        },
+        {
+          "label": "O*NET wage classification for Water Resource Specialists",
+          "href": "https://www.onetonline.org/link/localwages/11-9121.02"
+        },
+        {
+          "label": "O*NET wage classification for Water/Wastewater Engineers",
+          "href": "https://www.onetonline.org/link/localwages/17-2051.02"
+        },
+        {
+          "label": "May 2025 OEWS Natural Sciences Managers",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=110000&measure=01&occupation=119121&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Civil Engineers",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=170000&measure=01&occupation=172051&year=2025"
+        },
+        {
+          "label": "BLS OEWS FAQ, benefits, employee scope and wage exclusions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        }
+      ]
+    },
+    {
+      "id": "watershed-planning-and-named-state-authorization",
+      "title": "Watershed planning and named-state authorization",
+      "links": [
+        {
+          "label": "EPA Handbook for Developing Watershed Plans, chapter index",
+          "href": "https://www.epa.gov/nps/handbook-developing-watershed-plans-restore-and-protect-our-waters"
+        },
+        {
+          "label": "California 2026 Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf"
+        },
+        {
+          "label": "Texas Board engineering practice acts and rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+        },
+        {
+          "label": "California State Water Board Wastewater Operator Certification",
+          "href": "https://www.waterboards.ca.gov/water_issues/programs/operator_certification/cert.html"
+        }
+      ]
+    }
+  ]
+}

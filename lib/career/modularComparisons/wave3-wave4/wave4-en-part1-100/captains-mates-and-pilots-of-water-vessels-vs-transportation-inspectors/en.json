@@ -1,0 +1,600 @@
+{
+  "pairId": "captains-mates-and-pilots-of-water-vessels-vs-transportation-inspectors",
+  "locale": "en",
+  "title": "Vessel Captains vs. Transportation Inspectors: Run the Voyage or Examine the Evidence?",
+  "shortTitle": "Vessel Captains vs. Transportation Inspectors",
+  "description": "Compare vessel officer and transportation inspector work, wages, training and authority.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A ferry operator reports a problem before its next scheduled trip. The vessel officer records the vessel, crew and operational status and communicates with the responsible shore team. A transportation inspector assigned to the case may examine relevant records or equipment and document findings within the inspection's scope. The two people can work from the same report without having the same authority: an inspection note, a repair record and a decision to move the vessel are different things.\n\nCaptains, mates and pilots of water vessels command or supervise vessels such as ferries and tugboats. Transportation inspectors examine equipment or goods connected with the safe movement of people or cargo. The inspector occupation covers several transportation modes, including rail and other vehicles; not every inspector works on vessels or investigates accidents. Ask an employer which vehicle, standards, evidence and authority belong to the actual position.\n\nFermatMind's occupational interest vectors rank the activities as Holland RCE for the first role and Holland CRI for the second. The separately published O*NET interest codes are RCE and CR; a shorter published code is not missing data to be filled in. Interest codes describe activities to explore, not an individual's qualifications, judgment or permission to inspect or operate a vessel.\n",
+    "roleA": {
+      "badgeTitle": "Vessel captain or mate",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Ferry captain, mate, harbor pilot",
+      "keywords": "Vessel, crew, waterway, watch"
+    },
+    "roleB": {
+      "badgeTitle": "Transportation inspector",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Marine surveyor, cargo surveyor, transportation inspector",
+      "keywords": "Inspection, evidence, findings, records"
+    },
+    "interviewBoundaryTitle": "What is the assigned operation?",
+    "interviewBoundaryQuestions": [
+      "Which vessel or transport mode does the job cover?",
+      "Who reviews a finding and decides whether work can proceed?"
+    ],
+    "riasecBoundaryNote": "These three-letter labels summarize the top three dimensions of FermatMind’s occupational vectors; the separately published O*NET codes may contain fewer letters. Interests do not establish competence, credentials or permission."
+  },
+  "topology": {
+    "title": "One service report, two responsibilities",
+    "summary": "Two roles document the same reported concern while preserving their distinct authority.",
+    "ariaLabel": "Vessel and inspection handoff",
+    "leftZoneTitle": "Vessel role",
+    "leftSteps": [
+      {
+        "title": "Identify",
+        "detail": "Record the vessel and reported concern."
+      },
+      {
+        "title": "Review",
+        "detail": "Identify missing vessel and operational records."
+      },
+      {
+        "title": "Communicate",
+        "detail": "Send the report and an evidence request."
+      }
+    ],
+    "centerZoneTitle": "Shared handoff",
+    "upperBridge": {
+      "title": "Identity",
+      "line1": "Keep the same vessel and report reference.",
+      "line2": "Distinguish a reported symptom from a finding."
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "A coordinator approves only the paper note.",
+      "line2": "Inspection and movement need separate decisions."
+    },
+    "rightZoneTitle": "Inspection role",
+    "rightSteps": [
+      {
+        "title": "Identify",
+        "detail": "Record the assigned asset and inspection scope."
+      },
+      {
+        "title": "Review",
+        "detail": "Identify missing criteria and maintenance records."
+      },
+      {
+        "title": "Communicate",
+        "detail": "Return the evidence request and open questions."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Both roles depend on clear evidence and communication, but their deliverables differ. A mate can hand over the vessel's reported status and the open operational question. An inspector may document what was checked, which criteria were used and what remains unresolved. An inspection title does not make the holder a vessel master, and a vessel credential does not automatically confer inspection authority. Ask who owns the finding, corrects a record and decides whether the actual operation can proceed.",
+    "roleAColumn": "Vessel captain or mate",
+    "roleBColumn": "Transportation inspector",
+    "expandButtonLabel": "Show entry and training, working cost and credentials",
+    "collapseButtonLabel": "Hide entry and training, working cost and credentials",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main output",
+        "roleA": "A vessel operation, watch or crew handoff within an assigned role.",
+        "roleB": "An inspection finding, evidence record or referral within the assigned inspection scope.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Evidence",
+        "roleA": "Vessel identity, operational status, crew, waterway and current conditions.",
+        "roleB": "The relevant asset, inspection criteria, records, observations and unresolved findings.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Nautical charts, radio, navigation instruments and vessel records.",
+        "roleB": "Inspection checklists, measurement or test equipment, records and reporting systems suited to the assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "People",
+        "roleA": "Master, mate, crew, shore staff and, where assigned, a harbor pilot.",
+        "roleB": "Operators, maintenance staff, supervisors, regulated organizations or customers, depending on the job.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Authority",
+        "roleA": "A master, mate and local harbor pilot have distinct assignments and credentials.",
+        "roleB": "An inspector's authority depends on the employer, transportation mode and task; a report alone does not grant every release power.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Entry and training",
+        "roleA": "Sea service and Coast Guard-approved training vary by role; some employers prefer maritime-academy degrees.",
+        "roleB": "Relevant experience and training depend on the transport mode and inspection work; ask which qualifications the employer requires.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Working cost",
+        "roleA": "Watches, weather, time away and responsibility for vessel and crew vary by operation.",
+        "roleB": "Travel, detailed records, difficult findings and exposure to worksites vary by employer and assignment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Credentials",
+        "roleA": "Federal endorsements and particular state harbor-pilot licenses have distinct scopes.",
+        "roleB": "Do not assume one national inspector license covers every transportation mode and inspection.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One report, two responsibilities",
+    "summary": "In an invented ferry organization, a single service report for vessel V-18 records a reported propulsion-control concern. Mate Ana sends transportation inspector Ben the vessel identifier, reported symptom and a request to identify the records needed for an assigned review. Ben returns a paper list of missing inspection criteria and current maintenance information to Ana and coordinator Morgan Lee. The request contains no actual test result, current vessel condition or inspection decision.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "Lee may close the simulated paper handoff when both notes identify V-18, the reported concern is distinct from any verified finding, Ben's missing-record request is returned to Ana and a next reviewer is named. Ana and Ben correct their own notes; Lee approves the paper handoff. Conflicting identifiers or missing records remain open for escalation. A completed note does not authorize an inspection, repair, voyage, clearance or release.",
+    "triggerCaveat": "This invented paper handoff does not authorize an inspection or vessel movement.",
+    "rows": [
+      {
+        "stage": "Vessel report",
+        "roleLabel": "Vessel mate",
+        "tone": "roleA",
+        "verifiedFacts": "The invented report names V-18 and a reported propulsion-control concern.",
+        "openGaps": "No current test result or vessel condition is supplied.",
+        "actionAndApproval": "Ana sends the same service report to Ben."
+      },
+      {
+        "stage": "Inspection evidence",
+        "roleLabel": "Transportation inspector",
+        "tone": "roleB",
+        "verifiedFacts": "Ben receives the same vessel and concern references.",
+        "openGaps": "Current criteria and maintenance records are missing.",
+        "actionAndApproval": "Ben returns the missing-record list to Ana and Lee."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Complete or escalate the paper handoff",
+    "recoveryAcceptanceCriteria": "Lee may close the simulated paper handoff when both notes identify V-18, the reported concern is distinct from any verified finding, Ben's missing-record request is returned to Ana and a next reviewer is named. Ana and Ben correct their own notes; Lee approves the paper handoff. Conflicting identifiers or missing records remain open for escalation. A completed note does not authorize an inspection, repair, voyage, clearance or release.",
+    "defenseLayerNote": "A real employer, regulator and vessel crew use their own current procedures and evidence. The historical NTSB report in the exercise below describes one ferry casualty, not V-18 or another present vessel. An NTSB investigation is not the same thing as a routine transportation-inspector assignment. Use the report to practice separating a historical fact from the current information needed for an actual decision."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and jurisdiction",
+    "summary": "Compare national employee wages and the actual assigned work.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS annual 10th, 25th, median, 75th and 90th percentiles for captains, mates and pilots of water vessels are $47,420, $63,880, $92,460, $127,180 and $170,640. Transportation inspectors have corresponding national figures of $40,330, $58,780, $92,100, $108,890 and $138,670. The medians differ by $360, but the five points show different distributions across employers, modes and experience. They do not establish the pay of a particular vessel officer or inspector, or the starting wage for a career change.\n\nOEWS estimates gross straight-time wages of wage and salary workers; self-employed people, overtime and shift differentials are excluded. Certain production bonuses and commissions are included, while nonproduction bonuses are excluded. Benefits are not included in the wage. A vessel employer might quote a rotation, day rate or salary; an inspection employer might specify travel, shifts or a salary grade separately. These are offer elements to verify rather than guaranteed compensation structures.\n\nFor a five-year estimate, add assumed gross monthly pay for each paid period and subtract net tuition, required fees and borrowing costs. List medical checks, required equipment and travel separately; compare taxes and benefits rather than calling the result take-home pay. A paid deck trainee and someone gaining inspection experience may start earning on different schedules. Use actual offers and program costs, and model a longer training or hiring period rather than treating a national percentile as an entry wage.",
+    "certs": [
+      {
+        "name": "Merchant mariner credentials",
+        "officialScope": "The US Department of Transportation Maritime Administration describes the Coast Guard's merchant mariner credential and licensed and unlicensed endorsements. The endorsement and related requirements depend on the work and route. BLS notes that some water-transportation employers prefer a maritime-academy bachelor's degree; a paid deck-entry path and an academy program can differ in cost, sea service and timing. Ask the Coast Guard, school and employer which credential applies to a particular vessel assignment.",
+        "workplaceBoundary": "An endorsement depends on the actual role and vessel.",
+        "verificationTips": "Ask the Coast Guard and employer about the assignment.",
+        "officialLinks": [
+          {
+            "label": "MARAD: Military to Mariner",
+            "href": "https://www.maritime.dot.gov/outreach/military-mariner"
+          },
+          {
+            "label": "BLS water transportation",
+            "href": "https://www.bls.gov/ooh/transportation-and-material-moving/water-transportation-occupations.htm"
+          }
+        ]
+      },
+      {
+        "name": "Transportation inspection preparation",
+        "officialScope": "Transportation-inspector preparation varies with the item being inspected and the employer's authority. O*NET's task list includes examining equipment, reviewing records and reporting findings, but does not establish one credential for every inspector in every mode. An employer may require related technical experience, a specific training program, a government appointment or another qualification for a particular post. Ask what education is preferred, how prior operational experience is evaluated, what training is paid and who can issue or close a finding.",
+        "workplaceBoundary": "Inspection authority depends on the job and organization.",
+        "verificationTips": "Ask about the transport mode, qualifications and training.",
+        "officialLinks": [
+          {
+            "label": "O*NET transportation inspectors",
+            "href": "https://www.onetonline.org/link/details/53-6051.00"
+          }
+        ]
+      },
+      {
+        "name": "California and Washington pilotage",
+        "officialScope": "California's Board of Pilot Commissioners licenses pilots for specified California waters and describes a trainee program. Washington's Board of Pilotage Commissioners describes a district-specific maritime-pilot process, including Puget Sound and Grays Harbor. These state examples concern particular harbor-pilot roles, not all captains, mates or transportation inspectors. Federal credentials, state pilotage and an inspector's employer-specific authority are separate questions. Check the actual vessel, waterway, mode and assignment with the responsible agency and employer.",
+        "workplaceBoundary": "State pilotage is distinct from a transportation inspector assignment.",
+        "verificationTips": "Check the actual district, vessel and role.",
+        "officialLinks": [
+          {
+            "label": "California Board of Pilot Commissioners",
+            "href": "https://bopc.ca.gov/become-a-pilot/"
+          },
+          {
+            "label": "Washington pilotage process",
+            "href": "https://pilotage.wa.gov/process-overview"
+          },
+          {
+            "label": "Washington pilotage districts",
+            "href": "https://pilotage.wa.gov/piloting-in-wa-state"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the assigned work",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Which vessel, transport mode or assets does the job cover?"
+      },
+      {
+        "label": "Review",
+        "question": "Who reviews a finding and decides whether work can proceed?"
+      },
+      {
+        "label": "Training",
+        "question": "What paid instruction, travel and qualification are required?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two paper portfolios",
+    "summary": "Use public sources and invented records. Do not inspect equipment, enter a restricted site, test a vessel or claim a qualification. Record sources and distinguish observed facts from unanswered questions. A paper portfolio is a way to practice communication, not permission to conduct an inspection or operation.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Vessel officer",
+        "badge": "Vessel",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's vessel-officer Tasks. Make a source-cited map of one navigation task, one crew-communication task and an invented handoff to shore staff. Mark vessel identity and current conditions unknown."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read NOAA Office of Coast Survey's “How accurate are nautical charts?” Make a reference card identifying two ways survey age or quality can affect chart information and two questions to ask about a real chart. Do not select a route or make a navigation decision."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California and Washington pilotage-board pages, including Washington's district page. Create a source-cited question sheet naming each board and district and separating a state harbor pilot from a vessel mate. Mark the invented applicant's vessel, route and credentials unknown."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read DOT Maritime Administration's Military to Mariner page. Prepare a source-cited checklist for an invented applicant identifying the Coast Guard's credentialing role and the licensed and unlicensed categories described; mark the person's actual eligibility and medical status unknown."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Transportation inspector",
+        "badge": "Inspection",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's Transportation Inspectors Tasks. Make a source-cited map with one equipment or cargo inspection task, one records task and one reporting or communication task. Add a question about the actual employer's authority; do not conduct an inspection."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read FMCSA's Inspection, Repair, and Maintenance for Motor Carriers of Passengers, Required Records §396.3(b). For an invented business passenger carrier's vehicle controlled for at least 30 consecutive days, make a source-cited record-review card with vehicle identification and inspection, repair and maintenance date/nature fields. Populate two invented fields, mark an unavailable repair date as unknown, and identify the source section. This paper exercise does not inspect a vehicle or decide compliance."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the California and Washington pilotage-board pages. Write two questions distinguishing a state harbor-pilot license from an inspector's employer-specific assignment, identify the relevant waters described by each board, and ask an employer which inspection criteria and authority the actual post uses. Do not infer an inspection credential from pilotage rules."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the O*NET transportation-inspector task list and May 2025 national wage table to prepare an employer-interview sheet about transport mode, paid training, travel, grade and authority to close findings. Explain why a national percentile is not a starting offer; leave actual terms unknown."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions",
+    "summary": "A water-vessel position can involve a local ferry, tug or vessel on longer rotations. A mate may stand a watch, coordinate crew work and report conditions to the master. A local harbor pilot has a separate role under a pilotage system. Ask about vessel type, watch schedule, time away, paid travel, credential renewal and the line of communication when a crew member reports an unresolved problem. An operational role may require decisions on a changing schedule while the vessel and crew are present.\n\nTransportation inspectors can work for government or private organizations and may focus on cargo, vehicles or equipment. A marine cargo surveyor, a railroad inspector and a vehicle inspector do not necessarily use the same criteria or hold the same powers. Ask whether the role involves field travel, physical access to equipment, document review, writing findings or follow-up. Find out whether the position has authority to issue a finding, recommend correction or make a release decision; these powers cannot be inferred from the title alone.\n\nA vessel officer may bring operational knowledge and disciplined handoffs to an inspection role, then learn the standards and documentation for a specific employer. An inspector may bring evidence review and technical familiarity to a maritime path, then build the sea service and endorsement for the assigned vessel role. Neither change is automatic. Ask for a supervised introduction, a written training plan and a realistic schedule for paid work, travel and qualification.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Vessel handoff",
+        "summary": "Identify the vessel, watch and reported concern.",
+        "interviewQuestions": [
+          "Who reviews the vessel record?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Inspection evidence",
+        "summary": "Identify the asset, criteria and missing records.",
+        "interviewQuestions": [
+          "Who reviews a finding?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Crew communication",
+        "summary": "Keep a symptom distinct from a verified condition.",
+        "interviewQuestions": [
+          "How are concerns escalated?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Finding record",
+        "summary": "Distinguish an observation from a recommendation.",
+        "interviewQuestions": [
+          "Who may close a finding?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Rotations",
+        "summary": "Ask about vessel, watches and time away.",
+        "interviewQuestions": [
+          "Who pays credential renewal?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Inspection travel",
+        "summary": "Ask about the transport mode, travel and paid training.",
+        "interviewQuestions": [
+          "What time is paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Credential scope",
+        "summary": "Identify the role, route and endorsement.",
+        "interviewQuestions": [
+          "Which endorsement matters?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Authority",
+        "summary": "Check employer, criteria and assigned powers.",
+        "interviewQuestions": [
+          "Who authorizes release?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who owns a finding and authorizes each operation?"
+    ],
+    "crossTrackNote": "A paper note does not authorize an inspection or vessel movement.",
+    "offlinePrintHint": "Bring these questions to an employer or school."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read a historical ferry casualty summary",
+    "summary": "Choose one track and spend five minutes on a paper note. Read both pages of the public report, identify missing current information and distinguish the historical casualty from any present vessel. Send the note for paper review and keep any missing or conflicting information open. A record of an old accident cannot authorize an inspection or a new voyage.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "NTSB MIR-25-34, PDF pages 1–2",
+        "href": "https://www.ntsb.gov/investigations/accidentreports/reports/mir2534.pdf#page=1",
+        "note": "Read the opening summary and casualty summary; this is a historical event."
+      }
+    ],
+    "factSummary": "An invented supervisor Morgan Lee asks a vessel officer and a transportation inspector for separate paper notes on this report. Lee approves the notes; assigned staff correct their own notes. No actual inspection, equipment test, voyage, clearance or release is authorized. A past report cannot establish a different vessel's condition or regulatory compliance.",
+    "taskA": {
+      "title": "Track A · Vessel note",
+      "instruction": "Identify the ferry, location, date and time of contact and the water depth where it grounded. Name Lee as recipient and give two current vessel or waterway inputs needed before assessing a different voyage. Explain why this historical event does not establish those current conditions or authorize movement."
+    },
+    "taskB": {
+      "title": "Track B · Inspector note",
+      "instruction": "Identify the number of crew and passengers, calculate their total, and report the estimated combined vessel and dock damage in the opening summary. Cite the casualty summary page that confirms the total persons aboard. Give two current vessel or inspection records needed before assessing a different vessel. Distinguish Lee approving the paper note from assigned staff correcting it; explain why the historical summary cannot establish current compliance or authorize release."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite NTSB, MIR-25-34 and the relevant PDF page, identify the ferry and give two missing current inputs.",
+      "Common: Keep historical facts separate from current conditions; escalate missing or conflicting information to Lee.",
+      "Track A: Name the location, date, time, grounding depth and Lee as recipient, and state current-condition and movement limits.",
+      "Track B: Give crew, passengers, total, estimated damage and page 2 confirmation; distinguish approval from correction and state compliance and release limits."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: NTSB report MIR-25-34, PDF page 1, identifies the ferry Ray Stoker, Jr. The contact occurred in Galveston Channel at Coast Guard Base Galveston, Texas, on September 10, 2024, about 18:23 central daylight time; the ferry grounded in about four feet of water. A different voyage needs its current vessel propulsion status and the latest waterway depth and tide information. This historical event cannot establish current conditions or authorize movement. Leave missing or conflicting records open and escalate them to Lee.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "NTSB report MIR-25-34, PDF page 1, identifies Ray Stoker, Jr. with six crewmembers and seven passengers, totaling 13 people; the casualty summary on page 2 confirms 13 aboard. Estimated combined vessel and dock damage was $373,800. A different vessel needs its current inspection certificate and recent defect or maintenance records. Morgan Lee approves the paper note; assigned staff correct it. The historical report cannot establish current compliance or authorize release. Leave missing or conflicting records open and escalate them to Lee."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Vessel Captains",
+        "href": "/en/career/jobs/captains-mates-and-pilots-of-water-vessels"
+      },
+      {
+        "label": "Transportation Inspectors",
+        "href": "/en/career/jobs/transportation-inspectors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher national median?",
+      "answer": "May 2025 OEWS reports $92,460 for captains, mates and pilots of water vessels and $92,100 for transportation inspectors, a difference of $360. The categories cover different work and employers; neither median is a particular starting offer."
+    },
+    {
+      "id": "2",
+      "question": "Do the wage distributions overlap?",
+      "answer": "Yes. The inspector 75th percentile is $108,890 and the vessel category's 25th percentile is $63,880. The two medians are close, but their 10th through 90th percentile points differ. These are national employee distributions, not an estimate for a specific person."
+    },
+    {
+      "id": "3",
+      "question": "Are overtime and bonuses included?",
+      "answer": "OEWS measures gross straight-time employee wages and excludes overtime, shift differentials and self-employment. Certain production bonuses and commissions are included; nonproduction bonuses are excluded. Ask how the actual offer pays travel, watches, overtime or inspection shifts."
+    },
+    {
+      "id": "4",
+      "question": "How can I compare offers and advancement?",
+      "answer": "Compare jobs in the same area at similar experience and responsibility. Use the written base salary or convert hourly or daily rates using scheduled paid hours or days, then list overtime, travel, accommodation, benefits and required equipment separately. Ask how a vessel endorsement, inspection scope, documented technical experience, supervisory responsibility or grade affects raises and bonuses. Routine records are valuable; ask when a trainee may progress to supervised technical checks rather than only transferring paperwork."
+    },
+    {
+      "id": "5",
+      "question": "How should I estimate training cash flow?",
+      "answer": "Add assumed paid months times gross monthly pay for five years and subtract net tuition, fees and borrowing costs. List medical, equipment and travel costs, and compare taxes and benefits separately. Confirm which sea-service or inspection training is paid and model a longer training period before accepting an offer."
+    },
+    {
+      "id": "6",
+      "question": "Does a state harbor-pilot license qualify a transportation inspector?",
+      "answer": "The cited California and Washington boards regulate specified maritime pilotage. Their programs do not establish a universal transportation-inspector qualification. Check the actual transport mode, organization and inspection authority with the employer and responsible agency."
+    },
+    {
+      "id": "7",
+      "question": "Can AI do this work in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public document; this example does not establish that any employer uses the product. A summary may confuse a historical finding with current status, invent an inspection result or misidentify the authority to release a vessel. Verify current records and follow employer procedures; generated text cannot inspect equipment, certify compliance or authorize movement."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET vessel officers",
+          "href": "https://www.onetonline.org/link/details/53-5021.00"
+        },
+        {
+          "label": "Vessel officer wages",
+          "href": "https://www.onetonline.org/link/localwages/53-5021.00"
+        },
+        {
+          "label": "O*NET transportation inspectors",
+          "href": "https://www.onetonline.org/link/details/53-6051.00"
+        },
+        {
+          "label": "Transportation inspector wages",
+          "href": "https://www.onetonline.org/link/localwages/53-6051.00"
+        },
+        {
+          "label": "BLS wage technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS water transportation",
+          "href": "https://www.bls.gov/ooh/transportation-and-material-moving/water-transportation-occupations.htm"
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Federal and state sources",
+      "links": [
+        {
+          "label": "NTSB MIR-25-34",
+          "href": "https://www.ntsb.gov/investigations/accidentreports/reports/mir2534.pdf#page=1"
+        },
+        {
+          "label": "FMCSA passenger-carrier maintenance records",
+          "href": "https://www.fmcsa.dot.gov/safety/passenger-safety/inspection-repair-and-maintenance-motor-carriers-passengers-part-396"
+        },
+        {
+          "label": "NOAA chart accuracy",
+          "href": "https://nauticalcharts.noaa.gov/updates/how-accurate-are-nautical-charts/"
+        },
+        {
+          "label": "MARAD: Military to Mariner",
+          "href": "https://www.maritime.dot.gov/outreach/military-mariner"
+        },
+        {
+          "label": "California pilotage",
+          "href": "https://bopc.ca.gov/become-a-pilot/"
+        },
+        {
+          "label": "Washington pilotage",
+          "href": "https://pilotage.wa.gov/process-overview"
+        },
+        {
+          "label": "Washington pilotage districts",
+          "href": "https://pilotage.wa.gov/piloting-in-wa-state"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

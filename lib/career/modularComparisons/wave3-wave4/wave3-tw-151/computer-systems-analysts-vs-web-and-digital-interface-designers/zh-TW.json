@@ -1,0 +1,647 @@
+{
+  "pairId": "computer-systems-analysts-vs-web-and-digital-interface-designers",
+  "locale": "zh-TW",
+  "title": "系統分析師 vs 數位介面設計師：申請要補件，誰定狀態規則，誰讓你一眼看到下一步？",
+  "description": "比較臺灣系統分析師和數位介面設計師的狀態規則、介面文案、原型、無障礙、任用和薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "申請頁顯示「待補件」，但使用者找不到要按哪裡。系統分析師要確認何種條件讓案件進入待補件、補交後去哪個狀態；數位介面設計師要讓人看懂缺什麼、怎麼繼續，以及失敗時如何返回。想跟業務釐清例外、資料及驗收，可看系統分析。想拿紙面原型、訊息和互動與使用者核對，可看數位介面設計。兩方都需要了解使用者，但一方交付可據以實作的狀態規則，另一方交付可操作的畫面和設計證據。",
+    "roleA": {
+      "badgeTitle": "系統分析師",
+      "riasecLabel": "何倫 ICR",
+      "aliases": "系統分析、SA",
+      "keywords": "狀態轉移、需求規格、使用者驗收"
+    },
+    "roleB": {
+      "badgeTitle": "數位介面設計師",
+      "riasecLabel": "何倫 IAC",
+      "aliases": "UI 設計、數位產品介面設計",
+      "keywords": "設計系統、元件變體、原型"
+    },
+    "interviewBoundaryTitle": "面談用補件畫面問狀態管理",
+    "interviewBoundaryQuestions": [
+      "補件逾期、資料未送達及重新提交，由誰決定改狀態？",
+      "設計師可看使用者測試、改元件及文案，還是交完視覺就結束？"
+    ],
+    "riasecBoundaryNote": "何倫向量前三碼依序為 ICR、IAC，職業檔案獨立簡碼為 IC、IAC。這對有共同的研究取向，但設計還牽涉表達與操作體驗。興趣結果可作探索，不代表已有技術、產品或無障礙驗收資格。"
+  },
+  "topology": {
+    "title": "同一個補件狀態怎麼從規則走到介面",
+    "summary": "用一張服務規則和一張畫面說明，讓系統、客服、設計與工程對同一條件作出一致反應。",
+    "ariaLabel": "系統分析師和數位介面設計師的工作交接",
+    "leftZoneTitle": "系統分析師",
+    "leftSteps": [
+      {
+        "title": "整理狀態與觸發條件",
+        "detail": "先寫誰可以把待審改為待補件、何時開始、收到補交資料後去哪個狀態。沒有獲核的期限要留未知。"
+      },
+      {
+        "title": "將事件對到資料欄",
+        "detail": "從文件及狀態主要來源對照通知，確保提交時間、受理和成功提示不互相衝突。用狀態轉移表與需求追溯說明。"
+      },
+      {
+        "title": "交業務驗收問題",
+        "detail": "交多個結果的驗收條件，業務主管查適用和例外。工程或業務能依同一情境復查，而非各自猜狀態。"
+      }
+    ],
+    "rightZoneTitle": "數位介面設計師",
+    "rightSteps": [
+      {
+        "title": "把狀態轉為看得懂的訊息",
+        "detail": "從服務名稱、狀態和使用者任務起筆。說清楚知道什麼、為何卡住、下一步在哪。重要狀態勿只靠顏色表示。"
+      },
+      {
+        "title": "把互動做到可操作",
+        "detail": "做低擬真原型、元件變體和焦點順序。紀錄鍵盤行進及錯誤提示，並安排用適合情境的人工方式核清。"
+      },
+      {
+        "title": "交付樣式和待驗事項",
+        "detail": "交設計系統規格、標記及回饋，尚未驗證的要另列，讓工程、產品和可及性責任人知道下一步。"
+      }
+    ],
+    "centerZoneTitle": "報名補件介面卡",
+    "upperBridge": {
+      "title": "A 狀態及事件",
+      "line1": "受理、待補、重新交付",
+      "line2": "業務及資料責任"
+    },
+    "lowerBridge": {
+      "title": "B 可用介面",
+      "line1": "狀態文案與錯誤提示",
+      "line2": "設計及人工檢核"
+    }
+  },
+  "matrix": {
+    "title": "七個差異：狀態規則與操作設計",
+    "summary": "先比較真實產物、工具、權責和工作負荷，再看入行與長期合作。",
+    "roleAColumn": "系統分析師",
+    "roleBColumn": "數位介面設計師",
+    "expandButtonLabel": "展開其餘 2 項對照",
+    "collapseButtonLabel": "收起後 2 項對照",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "主要交付",
+        "roleA": "狀態轉移、資料欄和使用者驗收案例。服務即使換介面，規則與資料仍得能協助不同通路說清案件結果。",
+        "roleB": "操作流程與線框、設計系統、元件變體、狀態文案和使用者回饋。讓人看得懂狀態、能完成任務並找得到失敗後的路。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "雇主和場域",
+        "roleA": "資訊部門、產品團隊、系統整合、受託數位服務。業務流程和責任可能來自客服、營運、審核部門或採購。",
+        "roleB": "產品公司、網站或應用程式設計公司、公共服務委外或數位策略團隊。職稱有時偏視覺、互動或研究，先看實際分工。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "一線工具與材料",
+        "roleA": "狀態轉移表、需求追溯表、資料字典、服務流程圖與 UAT 使用者驗收。適用版本及負責窗口比畫得漂亮重要。",
+        "roleB": "使用介面設計與互動原型工具，也用紙面流程、元件規格、訪談摘要、鍵盤及輔助工具檢核。可協助與前端共用規格。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "核可和驗收",
+        "roleA": "分析師提出狀態與例外；業務主管確認事件可否成案、是否會影響不同通路。使用者成功送出須有實際驗收證據。",
+        "roleB": "設計或產品主管覆核呈現與操作，實作和實際可及性由跨組核證。政府及學校網站認證另依制度向主管機關辦理。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "不同部門對流程有歧見時，要反覆開會、回讀規則與處理例外。偏好單人工作者，宜先核訪談與協調比重。",
+        "roleB": "需要多輪聽回饋、改稿及交工程。若無法接受方向被改或得處理相似元件的長時間細節，面談請看評審和協作節奏。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "進入條件",
+        "roleA": "資訊、資料和產業流程都可作起點。作品有可驗收的規格、資料命名和未知處理，比只貼工具截圖實在。",
+        "roleB": "應徵可呈現需求到原型、文案到實際回饋的過程。視覺能力之外，問職缺是否要研究、設計系統與無障礙檢核。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "後續發展",
+        "roleA": "可深入服務架構、資料治理、整合、產品營運或有責任的業務決策。看是否有機會參與優先順序及上線驗收。",
+        "roleB": "可往互動、設計系統、研究、可及性或服務設計深化。作品及定級顯示是否能從交圖進到治理、驗證和跨組改進。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "五月二十二日的一張報名補件介面卡",
+    "summary": "同一第三版卡附三種狀態，送出後待審、待補件兩種已核，補交後的去向未核。",
+    "triggerLabel": "交接起點：",
+    "triggerBody": "畫面用橘色標待補件，只看到『繼續』按鈕，未指缺件或鍵盤焦點先後；傳送失敗顯示『失敗』。",
+    "triggerCaveat": "合成紙面，沒有申請人或實際網站。保留案卡原狀，不改服務規則。",
+    "rows": [
+      {
+        "stage": "狀態缺口卡",
+        "roleLabel": "系統分析師",
+        "tone": "roleA",
+        "verifiedFacts": "第三版三種狀態中兩種已核，補交成功後尚無去向。",
+        "openGaps": "期限、補交的應到狀態、實際誰簽受理未核。",
+        "actionAndApproval": "業務主管核卡及提供範圍，授權承辦交服務規則窗口。"
+      },
+      {
+        "stage": "操作訊息卡",
+        "roleLabel": "數位介面設計師",
+        "tone": "roleB",
+        "verifiedFacts": "現稿繼續鈕、橘色狀態和失敗訊息可見，未有鍵盤順序紀錄。",
+        "openGaps": "哪些實際附件缺漏、按鈕焦點順序和人工驗收結果均未知。",
+        "actionAndApproval": "設計主管核卡與提供範圍，授權承辦交設計驗收窗口。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交接怎麼驗收",
+    "recoveryAcceptanceCriteria": "業務補出可核的狀態和期限，設計補清楚的下一步及可操作驗收證據。前者定規則，後者才把已核規則呈現成操作，合成卡維持待核。",
+    "defenseLayerNote": "有可讀文字或鍵盤路徑不等於符合全部規範、可申請標章或已發布。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資與任用條件",
+    "summary": "公開表格只能提供資訊與相鄰設計職類，準備求職需再核工作及實際任用型態。",
+    "salaryHeading": "三步核對薪資口徑和聘書",
+    "salaryBody": "勞動部 114 年職類別薪資調查列出 114 年 7 月底在職全時受僱者的平均經常性月薪（元），以及 113 年全年均在職全時受僱者的平均全年薪資所得（萬元）。全年所得納入符合口徑的績效獎金、年終獎金及津貼等，和聘書保證年額分開看。政府機關、小學以上公私校、自營與部分工時不在調查內。表 3 資訊及通訊專業人員月 75,442 元／年 121.3 萬元，平面及多媒體設計師 45,413 元／61.2 萬元。表 12 電腦程式設計、諮詢及相關服務業兩組依序 75,138 元／112.0 萬元及 50,809 元／71.4 萬元。前者為寬組，後者僅鄰近設計群。這些資料無法直接比較臺灣這兩個職名在同一城市的薪資。\n\n分析職可查固定月薪、專案或交付績效、上線支援；設計職查固定薪、作品改稿、使用者研究、設計系統及績效怎麼計。承接案子則核修改次數、排程、客戶協作、權利移轉或付款條件，從接案報價扣時間及工具。\n\n比較書面條件時，固定年額用同城、同級、同受僱型態換算。將流程會議、發布驗收、測試、改稿及設計交接算入投入時數。看保底、可能的績效、無法準時支付的部分，以及雇主認列訓練與舊年資的方式。",
+    "certs": [
+      {
+        "name": "系統分析的任用與驗收",
+        "officialScope": "系統分析以流程、資料、業務條件和驗收為核心。個別職位的產業經歷或專案能力，以契約、雇主與實際職責核對。",
+        "workplaceBoundary": "政府資訊服務採購可約定交付、驗收與文件，不等於每個產業都要求相同學歷或證書。",
+        "verificationTips": "在面談要求看一份去識別的狀態與驗收表，指出這職位能負責的部分。",
+        "officialLinks": [
+          {
+            "label": "工程會資訊服務採購契約範本（1131226）",
+            "href": "https://www.pcc.gov.tw/downloadFile?fpath=YXJ0aWNsZS8xNzM1MjY2NjQ0NDg1LnBkZg%3D%3D&sname=%E8%B3%87%E8%A8%8A%E6%9C%8D%E5%8B%99%E6%8E%A1%E8%B3%BC%E5%A5%91%E7%B4%84%E7%AF%84%E6%9C%AC%281131226%29.pdf#page=31",
+            "note": "實體 31–32 頁的驗收及紀錄；依實際採購契約選填與適用。題目借驗收和待補欄。"
+          },
+          {
+            "label": "政府數位服務指引",
+            "href": "https://moda.gov.tw/digital-affairs/digital-service/guide/382",
+            "note": "使用者為中心及生命週期，附件有自評表。自評作安排參考，不等於法定標章。"
+          }
+        ]
+      },
+      {
+        "name": "數位介面職能與網站認證",
+        "officialScope": "數位介面任用看職務研究、設計與交件。各級政府及其附屬機關（構）、學校所建置的網站，依身權法須通過第一優先等級以上無障礙檢測並取得認證標章。",
+        "workplaceBoundary": "網站標章以站點為單位。115 年 11 月 30 日起適用 115.11 版檢測；已核發舊版標章效期仍三年。受託作品依契約，內部原型與核發正式標章分開。",
+        "verificationTips": "請雇主釐清是否要做人工可及性驗收、誰可核發版，以及設計紀錄的權力。",
+        "officialLinks": [
+          {
+            "label": "《身心障礙者權益保障法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050046",
+            "note": "依第 52 條之 2，各級政府及其附屬機關（構）、學校所建置的網站須通過第一優先等級以上的無障礙檢測，並取得認證標章。"
+          },
+          {
+            "label": "各級機關機構學校網站無障礙標章核發辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0060095",
+            "note": "第 3–5 條區分站點檢測、自行檢測報告與主管機關發標章，有效期三年。 各級政府及其附屬機關（構）、學校所建置的網站，依身權法須通過第一優先等級以上無障礙檢測並取得認證標章。"
+          },
+          {
+            "label": "數位部網站無障礙規範新版生效令",
+            "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/Eg.pdf#page=1",
+            "note": "公報實體第 1 頁，數位政府字第 11540006711 號，自 115 年 11 月 30 日生效。已有標章依核發辦法第 5、7 條及服務網 6 月 8 日說明核原有效期。 各級政府及其附屬機關（構）、學校所建置的網站，依身權法須通過第一優先等級以上無障礙檢測並取得認證標章。"
+          },
+          {
+            "label": "數位發展部網站無障礙規範（115.11）",
+            "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/images/Eg01.pdf#page=5",
+            "note": "公報第 032 卷第 097 期附件 PDF 實體第 5 頁為規劃、替代文字、鍵盤與布局；第 6 頁區分工具、人工自評與標章。 各級政府及其附屬機關（構）、學校所建置的網站，依身權法須通過第一優先等級以上無障礙檢測並取得認證標章。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談用書面證據核對",
+    "interviewChecklistQuestions": [
+      {
+        "label": "改稿與驗收",
+        "question": "幾輪設計調整納入聘約，分析提出條件的主管是誰？"
+      },
+      {
+        "label": "職級與獎金",
+        "question": "可主導狀態規格、設計元件或證明可及性之後，職級怎麼認列？"
+      },
+      {
+        "label": "可取得的資料",
+        "question": "新人能否看匿名回饋，還是只接美術修稿或填需求清單？"
+      },
+      {
+        "label": "工時",
+        "question": "研究、跨部門會議、改稿及上線時段分別如何估和計薪？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你的耐心更適合追規則，還是反覆驗畫面？",
+    "summary": "技能看能不能學；工作條件看你願不願意接受。面談用真實版本證據確認。",
+    "skillsHeading": "想練的技能",
+    "skillsOptions": [
+      {
+        "id": "option-0",
+        "track": "roleA",
+        "label": "畫狀態轉移",
+        "summary": "把每個狀態、當事者、允許的行為和明確的未知條件列出，避免把操作失敗誤當流程變更。",
+        "interviewQuestions": [
+          "狀態規則由系統、客服還是營運主責？"
+        ]
+      },
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "保留需求到驗收的對照",
+        "summary": "每個情境的預期結果和回查證據由誰補，能否把異常和服務預期分開。",
+        "interviewQuestions": [
+          "哪一個進件情境真的會進入使用者驗收？"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleB",
+        "label": "設計可操作的介面",
+        "summary": "呈現容易辨識的狀態、下一步、焦點和回復指引。願意從紙面先找不合理處。",
+        "interviewQuestions": [
+          "會有鍵盤和輔助工具的人工驗證嗎？"
+        ]
+      },
+      {
+        "id": "option-3",
+        "track": "roleB",
+        "label": "將元件交工程與後續維護",
+        "summary": "設計系統的規格要說明狀態用途、版次與可變部分，避免每個畫面規則不同。",
+        "interviewQuestions": [
+          "若開發實作跟原型不同，怎樣留紀錄及覆核？"
+        ]
+      }
+    ],
+    "conditionsHeading": "能接受的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "option-0",
+        "track": "roleA",
+        "label": "有時間與跨組釐清",
+        "summary": "分析師可能遇到不同窗口各有詞彙；問是否可直接與權責確認，不只是被交代改文件。",
+        "interviewQuestions": [
+          "每週哪個時段能對照真實業務及接觸客服？"
+        ]
+      },
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "接受規則改版與報告",
+        "summary": "上線後的回饋會促成調整，難處在於反覆更新權限、驗收、說明與責任。",
+        "interviewQuestions": [
+          "規則改版可看誰提出、誰核和會影響哪幾個端點？"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleB",
+        "label": "接受反覆評圖與試用",
+        "summary": "做過一輪設計後，還是要聽使用者回饋、工程限制與營運需求。問團隊能用何種形式整理回饋。",
+        "interviewQuestions": [
+          "回饋以數字、對話或人工觀察回來，由誰協調變更？"
+        ]
+      },
+      {
+        "id": "option-3",
+        "track": "roleB",
+        "label": "喜歡在取捨中落地",
+        "summary": "時程和驗收不見得支持一次做完。看設計師是否能跟產品一起定優先，並記下未驗事項。",
+        "interviewQuestions": [
+          "例外畫面會有人一起處理，還是設計者必須獨自重畫？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "近期一次補件或申請畫面如何從狀態規則做到可用性測試？",
+      "誰核設計詞句、誰核業務資料與版本，這個職位本身核哪一段？"
+    ],
+    "crossTrackNote": "若一個職缺同時叫產品設計和系統分析，先找兩個交付物的核准人，才能看它是混合責任、還是單純轉交別人的決定。",
+    "offlinePrintHint": "把各欄選到的條件和具體提問寫進面談筆記。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘看一張補件介面卡",
+    "summary": "五分鐘任選一軌。只用下列紙面狀態和畫面描述。列出能證實的事和需要人工驗核的事，原卡不改，沒有真實使用者或站點。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可讀公開材料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "公報網站無障礙規範",
+        "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/images/Eg01.pdf#page=5",
+        "note": "實體第五頁有替代文字、鍵盤和布局，題面列明自己的狀態、按鈕與錯誤。 各級政府及其附屬機關（構）、學校所建置的網站，依身權法須通過第一優先等級以上無障礙檢測並取得認證標章。"
+      },
+      {
+        "label": "政府數位服務指引易用性",
+        "href": "https://www-api.moda.gov.tw/File/Get/moda/zh-tw/K3Ltu4yC051zsVr#page=27",
+        "note": "實體第二十七頁提到文字一致、用語簡明與使用者試用；紙面規則完整列在下方。"
+      },
+      {
+        "label": "規範第 26 頁｜色彩使用",
+        "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/images/Eg01.pdf#page=26",
+        "note": "成功準則 1.4.1，重要資訊須有顏色以外的辨識方式。"
+      },
+      {
+        "label": "規範第 30 頁｜鍵盤可操作",
+        "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/images/Eg01.pdf#page=30",
+        "note": "指引 2.1，功能要能透過鍵盤使用。"
+      },
+      {
+        "label": "規範第 34 頁｜焦點順序",
+        "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/images/Eg01.pdf#page=34",
+        "note": "成功準則 2.4.3，順序要保留操作意義。"
+      },
+      {
+        "label": "規範第 42 頁｜識別錯誤",
+        "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/images/Eg01.pdf#page=42",
+        "note": "成功準則 3.3.1，自動發現輸入錯誤時，以文字說明。"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummary": "五月二十二日第三版。狀態有三種：送出後待審、待補件兩種已核，補交成功後去哪裡未核，期限也空白。畫面用橘色標待補件，按鈕叫『繼續』，沒有缺件文字與鍵盤順序，傳送錯誤只寫『失敗』。原件留存，原狀不動。\n\n業務主管核 A 卡與分享範圍，授權承辦交服務規則窗口。設計主管核 B 卡與分享範圍，授權承辦交設計驗收窗口。",
+    "taskA": {
+      "title": "A 軌交狀態規則卡",
+      "instruction": "保留日期、版本及已核計數。標補交成功去向與期限未知，寫誰核、誰交。"
+    },
+    "taskB": {
+      "title": "B 軌交介面待驗卡",
+      "instruction": "保留日期、版本及已核計數。寫一條可見提示和失敗後返回提示，列鍵盤待驗與核卡交件。"
+    },
+    "rubricTitle": "每軌檢查兩項",
+    "rubricHeading": "共用一項和本軌一項",
+    "rubricPassRule": "兩項都做到再看本軌樣答。",
+    "rubricItems": [
+      "共用：五月二十二日第三版，三種已核兩種，補交去向與期限未知，留原狀。",
+      "A軌：業務主管核 A 卡及分享，由授權承辦交服務規則窗口查補交去向及期限。",
+      "B軌：補一條可見提示和失敗回復，鍵盤待驗；設計主管核分享，承辦交設計驗收。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "五月二十二日第三版有三種狀態，待審、待補兩種已核。補交成功的去向及期限未知，原卡留存、不改狀態。建議先補業務規則與受理責任，暫不寫成功去向。業務主管核 A 卡和分享範圍，由授權承辦交服務規則窗口補證，再按權責處理。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "五月二十二日第三版三種已核兩種，補交去向和期限未知，原狀留。可見文案建議『待補件，請查看需補的資料』；失敗時『傳送失敗，請返回補件頁』。鍵盤焦點順序待驗。設計主管核 B 卡及分享範圍，授權承辦交設計驗收窗口。返回路徑仍須辦理人工驗收。"
+  },
+  "tools": {
+    "title": "把試做發現帶去探職",
+    "summary": "從紙面狀態回到實際職涯選擇。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "摸索興趣",
+        "title": "何倫職業興趣測驗 60 題",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "accent",
+        "purposeHint": "把工作興趣落到一個能練的動作。",
+        "ctaLabel": "開始職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "description": "挑你願意持續做的分析規格、寫文案或調互動的活動。"
+      },
+      {
+        "id": "career94",
+        "badge": "整理工作方式",
+        "title": "費馬職涯測驗 94 題",
+        "meta": "費馬職涯測驗 94 題",
+        "tone": "roleB",
+        "purposeHint": "用工作方式或工作條件核對選擇。",
+        "ctaLabel": "查看職涯測驗入口",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "description": "把跨組確認、原型改稿和不確定的上線時程放進工作方式比較。目前作答頁與完整興趣報告範例使用簡體中文。"
+      },
+      {
+        "id": "compare",
+        "badge": "換一對職業",
+        "title": "雙職業對比",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "purposeHint": "按照同一職務條件比較下一對。",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare",
+        "description": "再看產品、網站管理或資料角色，用核准和設計責任作比較。"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下求職問題",
+        "title": "職涯探索工作表",
+        "meta": "職涯探索工作表",
+        "tone": "neutral",
+        "purposeHint": "記下要找的證據和窗口。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet",
+        "description": "記下你對使用者研究、改稿、驗收責任和工時的問題。"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "系統分析師職業檔案",
+        "href": "/zh-TW/career/jobs/computer-systems-analysts"
+      },
+      {
+        "label": "數位介面設計師職業檔案",
+        "href": "/zh-TW/career/jobs/web-and-digital-interface-designers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "job",
+      "question": "系統分析師也畫原型，跟數位介面設計差在哪裡？",
+      "answer": "分析畫原型主要服務規則與驗收，要找到資料和責任；介面設計的原型主要核操作、資訊理解、視覺和可及性。跨職能合作時各自留可驗的結果。"
+    },
+    {
+      "id": "access",
+      "question": "設計符合新版可及性就能拿標章嗎？",
+      "answer": "原型可以先核可讀與可操作，正式網站另依實際成品和適用規範檢測、人工自評、申請與核發。115.11 版已在 115 年 11 月 30 日實施，原有標章仍依原效期。"
+    },
+    {
+      "id": "pay",
+      "question": "為什麼兩個職缺的薪資與職等差異很大？",
+      "answer": "先分固定月薪、職務及專案加給、績效、上線或改稿工時。查是否認列狀態驗收、設計系統維護、帶訓或產業年資。面談用匿名範本判斷是否只抄訪談、只出圖，並問何時會接需求或使用者測試。比較同城同級同工時書面年保底，未保證款另外算。"
+    },
+    {
+      "id": "error",
+      "question": "缺件狀態只用顏色表示可以嗎？",
+      "answer": "缺件狀態不能只靠顏色，可加上清楚的文字。新版規範附件的實體第 26 頁可查色彩使用，第 30 頁查鍵盤操作，第 34 頁查焦點順序，第 42 頁查自動偵測後的錯誤識別。試做寫的「返回補件頁」是紙面回復設計，實際能否返回仍待驗。"
+    },
+    {
+      "id": "entry",
+      "question": "作品集要展示最後那張圖還是流程？",
+      "answer": "可放一個需求、一個狀態矩陣和一個紙面原型，展示怎麼由回饋改。說清改的是業務核定、操作呈現，或兩邊各有一件，並保留未驗。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 工具可自動完成狀態設計和可及性嗎？",
+      "answer": "工具可幫忙列文案例子、對照元件和找欄位遺漏，但正式順序、錯誤資訊是否可理解、人工鍵盤檢查和業務規則仍要人負責。輸入依組織授權，專案成效要由真實證據核。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "practice",
+      "title": "服務設計、無障礙與驗收",
+      "links": [
+        {
+          "label": "數位發展部網站無障礙規範（115.11）",
+          "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/images/Eg01.pdf#page=5",
+          "note": "公報第 032 卷第 097 期附件 PDF 實體第 5 頁為規劃、替代文字、鍵盤與布局；第 6 頁區分工具、人工自評與標章。 各級政府及其附屬機關（構）、學校所建置的網站，依身權法須通過第一優先等級以上無障礙檢測並取得認證標章。"
+        },
+        {
+          "label": "新版無障礙規範的檢測與認證",
+          "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/images/Eg01.pdf#page=6",
+          "note": "PDF 實體第 6 頁從檢測、人工自評到認證與稽核，是不同程序。 各級政府及其附屬機關（構）、學校所建置的網站，依身權法須通過第一優先等級以上無障礙檢測並取得認證標章。"
+        },
+        {
+          "label": "數位部網站無障礙規範新版生效令",
+          "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/Eg.pdf#page=1",
+          "note": "公報實體第 1 頁，數位政府字第 11540006711 號，自 115 年 11 月 30 日生效。已有標章依核發辦法第 5、7 條及服務網 6 月 8 日說明核原有效期。 各級政府及其附屬機關（構）、學校所建置的網站，依身權法須通過第一優先等級以上無障礙檢測並取得認證標章。"
+        },
+        {
+          "label": "《身心障礙者權益保障法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050046",
+          "note": "依第 52 條之 2，各級政府及其附屬機關（構）、學校所建置的網站須通過第一優先等級以上的無障礙檢測，並取得認證標章。"
+        },
+        {
+          "label": "各級機關機構學校網站無障礙標章核發辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0060095",
+          "note": "第 3–5 條區分站點檢測、自行檢測報告與主管機關發標章，有效期三年。 各級政府及其附屬機關（構）、學校所建置的網站，依身權法須通過第一優先等級以上無障礙檢測並取得認證標章。"
+        },
+        {
+          "label": "政府數位服務指引",
+          "href": "https://moda.gov.tw/digital-affairs/digital-service/guide/382",
+          "note": "使用者為中心及生命週期，附件有自評表。自評作安排參考，不等於法定標章。"
+        },
+        {
+          "label": "政府數位服務指引易用性段",
+          "href": "https://www-api.moda.gov.tw/File/Get/moda/zh-tw/K3Ltu4yC051zsVr#page=27",
+          "note": "PDF 實體第 27 頁易用性段，簡明一致內容、使用者測試與上線後回饋。"
+        },
+        {
+          "label": "數位服務指引與網站服務管理",
+          "href": "https://moda.gov.tw/digital-affairs/digital-service/guide/380",
+          "note": "政府網站服務管理原則 6–10，資料與服務延續、上線計畫、跨部門權責、衡量、備份可用；適用機關，私部門另核契約。"
+        },
+        {
+          "label": "政府資料開放平臺 AI-Ready 資料指引",
+          "href": "https://data.gov.tw/about/doc?chapter=65&doc=12",
+          "note": "表 8，欄位缺值、重複、時間、格式與資料字典。僅借紙面驗收欄位、人工判定與自動提示區別。"
+        },
+        {
+          "label": "工程會資訊服務採購契約範本（1131226）",
+          "href": "https://www.pcc.gov.tw/downloadFile?fpath=YXJ0aWNsZS8xNzM1MjY2NjQ0NDg1LnBkZg%3D%3D&sname=%E8%B3%87%E8%A8%8A%E6%9C%8D%E5%8B%99%E6%8E%A1%E8%B3%BC%E5%A5%91%E7%B4%84%E7%AF%84%E6%9C%AC%281131226%29.pdf#page=31",
+          "note": "實體 31–32 頁的驗收及紀錄；依實際採購契約選填與適用。題目借驗收和待補欄。"
+        },
+        {
+          "label": "工程會資訊服務採購契約版本頁",
+          "href": "https://www.pcc.gov.tw/content/index?eid=9819&type=C",
+          "note": "附件公開有 1131226 與先前版本。機關採購應回個案實際契約。"
+        },
+        {
+          "label": "規範第 26 頁｜色彩使用",
+          "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/images/Eg01.pdf#page=26",
+          "note": "成功準則 1.4.1，重要資訊須有顏色以外的辨識方式。 各級政府及其附屬機關（構）、學校所建置的網站，依身權法須通過第一優先等級以上無障礙檢測並取得認證標章。"
+        },
+        {
+          "label": "規範第 30 頁｜鍵盤可操作",
+          "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/images/Eg01.pdf#page=30",
+          "note": "指引 2.1，功能要能透過鍵盤使用。 各級政府及其附屬機關（構）、學校所建置的網站，依身權法須通過第一優先等級以上無障礙檢測並取得認證標章。"
+        },
+        {
+          "label": "規範第 34 頁｜焦點順序",
+          "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/images/Eg01.pdf#page=34",
+          "note": "成功準則 2.4.3，順序要保留操作意義。 各級政府及其附屬機關（構）、學校所建置的網站，依身權法須通過第一優先等級以上無障礙檢測並取得認證標章。"
+        },
+        {
+          "label": "規範第 42 頁｜識別錯誤",
+          "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032097/ch05/type2/gov87/num11/images/Eg01.pdf#page=42",
+          "note": "成功準則 3.3.1，自動發現輸入錯誤時，以文字說明。 各級政府及其附屬機關（構）、學校所建置的網站，依身權法須通過第一優先等級以上無障礙檢測並取得認證標章。"
+        }
+      ]
+    },
+    {
+      "id": "salary",
+      "title": "薪資全體及業別原表",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查方法",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/",
+          "note": "完整報告 PDF 8 調查方法。114 年 7 月底在職全時受僱者的平均經常性月薪（元），以及 113 年全年均在職全時受僱者的平均全年薪資所得（萬元）。全年所得依薪資扣繳憑單所列口徑，含符合口徑的非固定給付，和聘書保證年額不同。"
+        },
+        {
+          "label": "勞動部職類別薪資調查摘要",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/114summary.pdf#page=6",
+          "note": "PDF 實體第 6 頁調查範圍及定義。114 年 7 月底在職全時受僱者的平均經常性月薪（元），以及 113 年全年均在職全時受僱者的平均全年薪資所得（萬元）。政府機關、小學以上公私校、自營及部分工時排除；全年所得含符合口徑的績效獎金、年終獎金及津貼等。"
+        },
+        {
+          "label": "勞動部 PSDN 表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30",
+          "note": "PDF 30 ODS 29 電信 10,554／97,195／182.8，ODS 34 平面及多媒體 23,143／45,413／61.2；PDF 31 ODS 86 資訊及通訊專業 159,804／75,442／121.3。數值依序為受僱人數、114 年 7 月底在職全時受僱者的平均經常性月薪（元），以及 113 年全年均在職全時受僱者的平均全年薪資所得（萬元）。寬組資料不可直接比較兩個臺灣職名。"
+        },
+        {
+          "label": "勞動部 PSDN 表 12 資訊及通訊傳播業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=118",
+          "note": "PDF 118 總計 ODS 31 為 71,293／80,088／119.3。PDF 119 電信業 ODS 16 為 2,980／80,309／138.2、ODS 31 為 4,948／73,516／136.8；PDF 122 電腦程式設計、諮詢及相關服務業 ODS 31 為 49,205／75,138／112.0，ODS 17 為 3,731／50,809／71.4。數值依序為受僱人數、114 年 7 月底在職全時受僱者的平均經常性月薪（元），以及 113 年全年均在職全時受僱者的平均全年薪資所得（萬元）。寬組資料不可直接比較兩個臺灣職名。"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "桌面作品",
+    "title": "四週交一套臺灣數位服務紙面作品",
+    "summary": "用公開原件出每週作品，全部附離線資料。版型可手繪，不需登入、實際表單或個資。",
+    "tracks": [
+      {
+        "id": "role-a",
+        "title": "系統分析軌｜從業務規則到驗收",
+        "badge": "系統分析師",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀政府資料開放平臺表八的資料字典欄。離線給狀態碼甲待審、乙待補、丙說明未核。交三列資料字典，列碼、顯示文字、更新人和丙的待核語意。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀工程會資服契約 PDF 第三十一至三十二頁的驗收紀錄。離線業務甲已簽、乙空白、移轉日未知，做一張能指出下一個窗口、足夠的證據與仍缺附件的清單。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀政府數位服務指引易用性實體第二十七頁。離線補件者甲需要原詞、乙要由客服聯繫，實際客服可聯絡時點未知。交兩條驗收情境，明列紙面前提與不能判斷的狀態。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "讀政府網站管理原則六的延續性。離線舊碼一對到待審、舊碼二到待補、舊碼三未知，做三列版本對照和追溯欄，對應不明停待核。"
+          }
+        ]
+      },
+      {
+        "id": "role-b",
+        "title": "數位介面軌｜給得出、驗得了的交件",
+        "badge": "數位介面設計師",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀公報 PDF 第五頁替代文字。離線公告圖寫活動上午九點開始，另有純裝飾背景。交兩列內容卡，從圖中取出必要文字，標裝飾和資訊用途。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀公報 PDF 第五頁的鍵盤與簡單布局。離線表單有補件說明、檔案欄、送出鈕三元件，現行焦點未知。畫一張提案順序圖，寫驗收能看見的三步及人工待驗。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀政府數位服務指引易用性實體第二十七頁的一致文字。離線兩種錯誤為檔案遺漏、上傳未成功，實際能否重試未知。交兩列訊息草案，寫各狀態可行的下一步並留重試待核。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "讀公報 PDF 第六頁的自評與認證。離線工具只回報文字欄完整、鍵盤未驗且未申請標章。交一頁覆核計畫，列工具、人、正式申請各負責一欄，未核不填合格。"
+          }
+        ]
+      }
+    ]
+  }
+}

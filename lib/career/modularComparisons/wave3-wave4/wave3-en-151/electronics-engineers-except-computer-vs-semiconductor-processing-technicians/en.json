@@ -1,0 +1,571 @@
+{
+  "pairId": "electronics-engineers-except-computer-vs-semiconductor-processing-technicians",
+  "locale": "en",
+  "title": "Electronics Engineers vs. Semiconductor Processing Technicians: Own the Design or the Lot Record?",
+  "description": "Compare circuit design and cleanroom production, U.S. wages and training, and the two paper records that connect a specification to a wafer lot.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "An inspection report raises a question about a wafer lot. One person checks what the product was designed to meet, while another can tell you what was actually recorded for that lot. Choose electronics engineering to own a circuit or device requirement and the design evidence that supports it. Choose semiconductor processing if you want to work in fabrication and keep the record of a controlled lot accurate through shifts and changes. The engineering occupation here is the federal electronics series that excludes computer hardware engineers. The technician path is semiconductor processing. A hiring team can also have separate equipment, process engineering or quality jobs with similar words in the title and different assignments.",
+    "roleA": {
+      "badgeTitle": "Electronics Engineers",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Search for electronics design engineer, hardware design engineer and product electronics engineer. Check for circuit or device specification responsibilities.",
+      "keywords": "PCB, drawings, device specification revision, verification report"
+    },
+    "roleB": {
+      "badgeTitle": "Semiconductor Processing Technicians",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Search for semiconductor manufacturing technician and wafer fab technician. Check whether the work follows lots, equipment maintenance or both.",
+      "keywords": "Wafer lot, lot traveler, cleanroom, manufacturing execution system"
+    },
+    "interviewBoundaryTitle": "Ask each team what passes through your hands",
+    "interviewBoundaryQuestions": [
+      "Which device requirement or PCB revision could I own, and who will review the supporting evidence?",
+      "Will I track lot history and shift exceptions, and where does my responsibility end when a lot needs quality review?"
+    ],
+    "riasecBoundaryNote": "The codes point to related kinds of interest. They do not establish readiness for an engineering degree, a cleanroom schedule or the employer's qualification."
+  },
+  "topology": {
+    "title": "A device specification meets fabrication evidence",
+    "summary": "A device design group works with requirements and revisions. A fabrication group works with lots and authorized production assignments. The lot identifier and specification version connect the two. A product team reviewing a supplier report needs to know which lot and revision it describes. A fab team reviewing the traveler needs to know whose decision it is to close a pending entry.",
+    "ariaLabel": "Three steps each for product evidence and semiconductor lot documentation",
+    "leftZoneTitle": "Product engineering",
+    "leftSteps": [
+      {
+        "title": "Identify the design claim",
+        "detail": "Start from the approved specification revision."
+      },
+      {
+        "title": "Match supporting evidence",
+        "detail": "Look for a report that describes the same object and version."
+      },
+      {
+        "title": "Issue a design evidence note",
+        "detail": "Record claim status and submit it to the design owner."
+      }
+    ],
+    "centerZoneTitle": "Lot and specification identity",
+    "upperBridge": {
+      "title": "What design hands over",
+      "line1": "Product requirement and revision",
+      "line2": "Approved changes and stated limitations"
+    },
+    "lowerBridge": {
+      "title": "What the fab hands over",
+      "line1": "Lot identity and traveler status",
+      "line2": "Exceptions for the assigned owner"
+    },
+    "rightZoneTitle": "Fab shift documentation",
+    "rightSteps": [
+      {
+        "title": "Read the lot record",
+        "detail": "Locate the current traveler or authorized MES record."
+      },
+      {
+        "title": "Record the evidence gap",
+        "detail": "Keep missing acknowledgments visible at handoff."
+      },
+      {
+        "title": "Route to the assigned lead",
+        "detail": "Distinguish a shift entry from formal lot disposition."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "The work you can expect to be evaluated on",
+    "summary": "One role can be graded on the design argument for a product, the other on traceable work in production. Open the final rows for employers, training and career mobility.",
+    "roleAColumn": "Electronics engineer",
+    "roleBColumn": "Semiconductor processing technician",
+    "expandButtonLabel": "Show employers, training and career mobility",
+    "collapseButtonLabel": "Hide employers, training and career mobility",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core deliverable",
+        "defaultVisible": true,
+        "roleA": "A board or device design record tied to specific requirements, with reviewable evidence and a revision that manufacturing and quality can identify. A design role can include decisions about new products, sustaining changes or whether a supplier result can be used.",
+        "roleB": "An accurate lot record and a handoff that lets the next authorized person see what has been recorded. The lot may move among assigned stations and teams, while the record has to keep the exact material identity, previous assignment and outstanding exception available for review."
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "defaultVisible": true,
+        "roleA": "PCB layout and schematic files, a controlled specification, a design review checklist and verification reports. In a team with formal document control, a lab report and a disposition each have a different purpose. Ask which artifact you get to author.",
+        "roleB": "A lot traveler, a manufacturing execution system (MES), production records, and statistical process control (SPC) charts where required. Chart signals and record gaps have separate meanings. The site trains people on what evidence to record and what must go to a responsible owner."
+      },
+      {
+        "id": "approval",
+        "dimension": "Responsibility and approval",
+        "defaultVisible": true,
+        "roleA": "The assigned engineer investigates or drafts a design disposition and brings the measured evidence to the review. Design and release owners control formal changes. For a job with regulated fixed electrical work, there may also be a licensed engineer in responsible charge.",
+        "roleB": "Recording an exception and proposing a next owner can be part of the technician's job. Site authorization and the quality process determine who can disposition the lot. The person who notices a gap at shift handoff needs a named path for raising it."
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and reasons to walk away",
+        "defaultVisible": true,
+        "roleA": "An electronics design day can run between a computer, lab review and support for an earlier program. Revision ownership comes with scrutiny when changes reach another team. If you dislike writing about how you know something, the supporting record can feel like a large part of the job.",
+        "roleB": "A fab assignment can mean cleanroom clothing, standing, repeated records, scheduled breaks and shift handoffs. Depending on the plant, evening, weekend or overnight work may be involved. Compare the actual rotation and training schedule if sleep, caregiving or transportation is a constraint."
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers",
+        "defaultVisible": false,
+        "roleA": "Consider electronics OEMs, device product teams and engineering services. Ask whether development, supplier qualification or sustaining support sets the rhythm. A sustaining role may give substantial ownership of a difficult revision even when the employer seldom launches a brand-new board.",
+        "roleB": "Look at chip manufacturers and semiconductor production facilities. A posting can emphasize running assigned production work, documenting exceptions or cross-training across responsibilities. Read for the line and assignment rather than assuming a facilities or equipment technician has the same role."
+      },
+      {
+        "id": "training",
+        "dimension": "Training",
+        "defaultVisible": false,
+        "roleA": "BLS identifies a bachelor's degree as typical entry education. Use academic project work or an internship to practice explaining the difference between the design requirement, the supported claim and the approval. A technician credential does not automatically exchange for engineering degree credit.",
+        "roleB": "Compare a public certificate, a community college program and paid employer training where offered. Some programs teach SPC and cleanroom concepts. The employer's actual qualification describes the assignments you can take on and the pay progression during training."
+      },
+      {
+        "id": "mobility",
+        "dimension": "Career mobility",
+        "defaultVisible": false,
+        "roleA": "A designer moving closer to production can use revision history and supplier review to explain how their decisions affect manufacturability. A move toward a different engineering discipline still depends on evidence of that new work and the target team's educational expectations.",
+        "roleB": "Production evidence can lead toward shift leadership and can be relevant to quality or engineering support. A move to independent design ownership is a new decision involving education and portfolio depth. Compare actual transfers and paid training rather than counting on the job title alone."
+      }
+    ]
+  },
+  "incident": {
+    "title": "The wafer lot and the design file tell different stories",
+    "summary": "In this simulated handoff, the product team sees an older supplier test attachment under a current lot identifier. The traveler also has an entry without its shift acknowledgment. Both anomalies deserve a named owner because they affect different claims.",
+    "triggerLabel": "Review trigger: ",
+    "triggerBody": "The review packet combines a report written before a specification change with an open entry in the current lot record. The discrepancy could be a record problem, and the packet does not establish a product defect.",
+    "triggerCaveat": "The owners below are assigned for this paper scenario. Each organization uses its own approval chain.",
+    "rows": [
+      {
+        "stage": "Trace the design evidence",
+        "roleLabel": "Electronics engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The report records the older specification revision and names the shared lot.",
+        "openGaps": "The packet has no approved link showing why that report supports the revised design claim.",
+        "actionAndApproval": "Write a claim disposition note for the product design lead. Document control files the accepted note for the product team."
+      },
+      {
+        "stage": "Trace the lot evidence",
+        "roleLabel": "Processing technician",
+        "tone": "roleB",
+        "verifiedFacts": "The traveler identifies the lot and the unacknowledged entry.",
+        "openGaps": "No recorded acknowledgment connects the entry with its assigned shift owner.",
+        "actionAndApproval": "Prepare a shift handoff entry. The quality lead owns the lot disposition and the shift lead records it in the assigned system."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the two paper gaps",
+    "recoveryAcceptanceCriteria": "The design file has an approved disposition tied to the current specification. The traveler has a recorded owner and the approved quality status. A later reader can see both decisions and review the evidence without assuming one replaces the other.",
+    "defenseLayerNote": "A missing traveler acknowledgment is a record gap. A documented deviation has its own reference and disposition owner. The quality lead owns that disposition, while technicians preserve the observation and the shift handoff."
+  },
+  "payAndCerts": {
+    "title": "Compare wages, the first paid year and proof of readiness",
+    "summary": "Two engineering and production paths can share a semiconductor employer without sharing a grade structure. Keep the dates when each program begins charging tuition or the employer begins paying you visible in the same comparison.",
+    "salaryHeading": "May 2025 U.S. annual employee wages",
+    "salaryBody": "The national 90th percentile for semiconductor processing technicians is just above the 10th for electronics engineers. May 2025 OEWS national annual USD by percentile, 10th / 25th / 50th / 75th / 90th: Electronics Engineers, Except Computer (17-2072) $81,840 / $101,680 / $130,220 / $167,670 / $206,960. Semiconductor Processing Technicians (51-9141) $37,690 / $45,640 / $51,430 / $65,010 / $82,540. California medians were $160,520 and $48,030 respectively, while New York medians were $119,180 and $49,400. The occupation rows are exact, and the period and annual unit match. You can subtract published percentiles from the same market to describe these two groups. The difference cannot measure the result of choosing a certain school or the gap between competing local offers. OEWS is gross straight-time employee pay, excluding overtime premium, employer benefits and self-employment.\n\nElectronics employment can quote an annual base with a discretionary or target bonus and sometimes equity. An hourly technician contract can attach shift differentials, overtime and staged raises after qualification. A shift differential depends on the hours actually assigned. Keep premium pay and deductions separate from the base. If you enter either path through paid training, use the program's actual rate and hours for those months. A full employee occupation median cannot price the trainee period.\n\nCompare local offers by guaranteed annual pay, realistic hours, paid leave and shift or bonus terms, then account for commuting, education costs and employer benefits. Compare a degree after grants with the net cost of a certificate or associate route, then verify accepted transfer credit. For a paid employer pathway, mark the first paid week and when training pay can rise. At the fifth year, compare cash earned less direct education costs and loan payments and show remaining principal separately. Longer training can delay earnings while changing later assignments and pay.",
+    "certs": [
+      {
+        "name": "U.S. engineering degree, FE and PE",
+        "officialScope": "ABET accredits engineering programs. NCEES provides national exams and a framework for education and experience, while state boards issue licenses under their own rules.",
+        "workplaceBoundary": "In California, electrical engineering documents under a licensed electrical engineer's responsible charge carry the name and license number. Permit or construction plans and specifications and final calculations and reports require a dated signature and seal or stamp. The rule concerns those engineering documents.",
+        "verificationTips": "Identify the documents and the responsible engineer before assuming a degree or FE result covers a regulated assignment."
+      },
+      {
+        "name": "Texas fixed facility design responsibility",
+        "officialScope": "Under Texas §1001.057(c)(1), a licensed PE designing a fixed work on public or another owner's property may require sealed manufacturer plans or specifications for a product the designer plans to incorporate.",
+        "workplaceBoundary": "A facility design responsibility differs from an employer's assignment to keep a lot record. Product documentation can support the licensed designer's review.",
+        "verificationTips": "Ask whether the licensed designer exercised that authority for the specific work, and whether the job handles product records, facility design or shift documentation."
+      },
+      {
+        "name": "Semiconductor certificate and employer qualification",
+        "officialScope": "Arizona's Maricopa Community Colleges lists an 18–19 credit Semiconductor Manufacturing certificate for 2026–27. SUNY lists a stackable Cleanroom Technician microcredential in New York. These are educational pathways.",
+        "workplaceBoundary": "A college certificate can document study. Employer training and assessment determine the site assignments you can take on after hire.",
+        "verificationTips": "Request the written job and pay progression. Check net cost, transfer credit and the training schedule with the institution."
+      }
+    ],
+    "interviewChecklistTitle": "Find the actual training and pay sequence",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Circuit ownership",
+        "question": "What is the first requirement I would get to own and which release would it affect?"
+      },
+      {
+        "label": "Shift progression",
+        "question": "Which company signoff changes my assignments and which documented step changes pay?"
+      },
+      {
+        "label": "Education credit",
+        "question": "Can the receiving school provide a transfer evaluation for this certificate and catalog year?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with one lot and two documents",
+    "summary": "Pick one paper track. You have everything needed below for invented wafer lot W18. Each track writes one different record. The reference links explain requirements traceability and the production career context.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "publicLinks": [
+      {
+        "label": "NASA requirements verification matrix",
+        "href": "https://www.nasa.gov/reference/system-engineering-handbook-appendix/"
+      },
+      {
+        "label": "Semtech Corporate Quality Manual, §20",
+        "href": "https://www.semtech.com/uploads/quality/corporate_quality_manual.pdf#page=50",
+        "note": "Revision 29, PDF p. 50. Public example of the lot traveler as a document carrier; all case entries are supplied here."
+      }
+    ],
+    "factSummaryHeading": "Paper inputs: ",
+    "factSummary": "Lot W18 appears in product file DS-18 revision B. Its three required report slots are D1 through D3. D1 and D2 name both W18 and revision B. D3 names W18 under revision A. A report is linked for this review when both lot and revision match. The design lead owns claim disposition and document control publishes the approved record.\n\nLot traveler LT-52 revision 4 for W18 has four required acknowledgment signatures. Entries 1, 2 and 3 are signed; entry 4 lacks an acknowledgment. The quality lead owns lot disposition and the shift lead logs that decision. These are document entries. No equipment, process settings or physical test data are part of the case.",
+    "taskA": {
+      "title": "Write the product evidence disposition",
+      "instruction": "State which revision you reviewed, calculate matched reports over required slots and name the row that cannot support the current file. Identify the reviewer and publication owner."
+    },
+    "taskB": {
+      "title": "Write a shift handoff entry",
+      "instruction": "State the traveler revision and calculate acknowledged entries over all required entries. Name what remains open and who owns and records its disposition."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Identify the lot, document and revision.",
+      "Common: Preserve the evidence gap and identify the approver and recorder.",
+      "Track A: Count properly linked reports and flag the wrong version.",
+      "Track A: Produce a product evidence disposition.",
+      "Track B: Count signed traveler entries and flag the open row.",
+      "Track B: Produce a shift handoff entry."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Product evidence disposition for lot W18, DS-18 revision B. Two of three required reports match both the lot and revision, about 66.7 percent. D3 matches the lot but refers to revision A, so it does not support revision B in this packet. Keep it unlinked from the current design claim. The design lead approves the disposition and document control publishes the approved record. No physical defect is established.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Shift handoff entry for lot W18, LT-52 revision 4. Three of four required entries carry recorded signatures, yielding 75 percent acknowledged entries. Entry 4 remains open because its acknowledgment is missing. This describes the completeness of the traveler rather than a failure in the lot. Assign the question to the quality lead for lot disposition. The shift lead logs that decision when approved. Retain the open status in the handoff."
+  },
+  "checklist": {
+    "title": "Check tasks and conditions on separate lists",
+    "summary": "Before committing to training, identify an artifact you can practice and a condition you need to see in a schedule or program description.",
+    "skillsHeading": "Skills you can show",
+    "skillsOptions": [
+      {
+        "id": "design",
+        "track": "roleA",
+        "label": "Explain a claim and its proof",
+        "summary": "Create a paper design requirement and show which report supports which version.",
+        "interviewQuestions": [
+          "How are new engineers trained to defend a disposition?"
+        ]
+      },
+      {
+        "id": "trace",
+        "track": "roleB",
+        "label": "Keep a lot history traceable",
+        "summary": "Carry a lot ID and an unresolved entry from a mock traveler to a separate shift note.",
+        "interviewQuestions": [
+          "Which record should I be able to explain after training?"
+        ]
+      },
+      {
+        "id": "escalation",
+        "label": "Write a useful escalation",
+        "summary": "Separate an observation from an approved decision and name the owner of each.",
+        "interviewQuestions": [
+          "Who handles unresolved exceptions and how do I confirm where they went?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can verify",
+    "conditionsOptions": [
+      {
+        "id": "rev",
+        "track": "roleA",
+        "label": "Review cadence",
+        "summary": "Find out how much time the team spends supporting earlier revisions and when design review happens.",
+        "interviewQuestions": [
+          "How was the last supplier change split between design and production?"
+        ]
+      },
+      {
+        "id": "rot",
+        "track": "roleB",
+        "label": "Shift and cleanroom routine",
+        "summary": "Compare shift duration, entry and exit time, relief coverage and transportation with your other commitments.",
+        "interviewQuestions": [
+          "Which rotation and break schedule applies after training?"
+        ]
+      },
+      {
+        "id": "school",
+        "label": "Training and tuition time",
+        "summary": "Compare when instruction takes place, who pays tuition, and when production or design pay begins.",
+        "interviewQuestions": [
+          "What training hours are paid, and what schedule do I have during those weeks?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What evidence can a new hire own and who signs off on that work?"
+    ],
+    "crossTrackNote": "Skills describe practice and experience. Conditions describe the job and your available time.",
+    "offlinePrintHint": "Bring one question about tuition and one question about the first assigned deliverable."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Try product evidence and fab documentation as separate portfolios",
+    "summary": "Read the public occupation tasks, Semtech's lot-traveler context and NASA's traceability example. Keep every sample record or count simulated. Maricopa and SUNY program details are optional career research; the paper projects require neither program.",
+    "tracks": [
+      {
+        "id": "design",
+        "title": "Product engineering",
+        "badge": "Design track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Build a specification index for an invented product accessory. Give five plain-language claims a revision and explicit evidence type."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a comparison memo for two drawings without designing a circuit. Name two unchanged claims and one changed claim with an assigned reviewer."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build a supplier report checklist that can distinguish exact lot identity, report revision and claim scope. A peer should be able to explain why an older report belongs in history rather than a current claim."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a release briefing with a signed-off lane and an open lane. Show the proof for each cleared claim and list the owner for each open question."
+          }
+        ]
+      },
+      {
+        "id": "fab",
+        "title": "Production documentation",
+        "badge": "Fab track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the public O*NET tasks and Semtech quality manual §20 to draw a role map. Show production, maintenance and quality as separate assignments and write down the document that passes between them."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create an invented record dictionary explaining six field purposes and whether a value describes evidence, identity or responsibility."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Prepare two shift summaries and a handoff crosswalk. Verify every listed open record has a named owner and route before and after the change of shift."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the public education entries named in the certificate section (Maricopa academic plan 5276 and SUNY Cleanroom Technician), or the supplied credential facts if a catalog is unavailable. Record what each program teaches, what a hiring employer still assesses and which costs are unknown. Applying or enrolling is optional."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Pick one next step",
+    "summary": "Use the tool that answers what is still open, whether that is interest, schedule, the shortlist or the next interview.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore what activities you enjoy before narrowing a direction.",
+        "purposeHint": "For deciding what kind of work to explore.",
+        "ctaLabel": "Explore work interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on design reviews, work conditions and how you like to contribute.",
+        "purposeHint": "For identifying conditions to check in a lab or fab.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "roleB",
+        "title": "Career Comparison",
+        "description": "Compare another pair if equipment support or quality is closer to what you want.",
+        "purposeHint": "For a different shortlist.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare",
+        "meta": "Interview notes",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "description": "Write down one training milestone or shift condition to confirm in an interview.",
+        "purposeHint": "For putting one next conversation on paper.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Electronics Engineers",
+        "href": "/en/career/jobs/electronics-engineers-except-computer"
+      },
+      {
+        "label": "Semiconductor Processing Technicians",
+        "href": "/en/career/jobs/semiconductor-processing-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "role",
+      "question": "Are semiconductor processing technicians doing electronics engineering?",
+      "answer": "Processing is the better match if you want to work inside wafer production with an assigned lot history and a shift handoff. Design engineering is the better match if you want to own what a device is intended to do and the evidence for a change. Both teams can care about the same inspection report, for different reasons. A technician can show whether a lot's record is complete. An engineer can show whether the product claim is supported under the right revision."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare technician and engineer compensation while choosing school?",
+      "answer": "Price the engineering base, bonus and equity separately from the technician base, shift premiums and any paid qualification steps. Find whether becoming able to own a supplier claim or taking on an additional qualified shift assignment changes grade and under what written rule. Pass on a supposed engineering role that mainly transfers numbers into a tracker, and check that a production offer includes job training and evidence ownership rather than only repetitive entry. Compare same-metro offers at comparable responsibility by standardizing paid hours, incentives, benefits, transport, net tuition and when the first pay arrives."
+    },
+    {
+      "id": "degree",
+      "question": "Can I enter a semiconductor fab without a four-year engineering degree?",
+      "answer": "A technician path can start with a community college certificate, other relevant training or employer selection and qualification. A public certificate's actual catalog is stronger evidence than a flyer about chip investment. Look for the cost and schedule, ask about paid work during training, then verify the fab's written qualification and hiring terms. For a later move to circuit design, learn which courses count toward the target degree and what evidence of design ownership employers expect."
+    },
+    {
+      "id": "site",
+      "question": "What should I ask before taking a fab job with rotating shifts?",
+      "answer": "Check the full shift loop by using an example schedule for the exact position. Include handoff time, cleanroom entry and exit routines, nights, overtime and relief breaks. Compare it with public transportation and household needs. Also ask whether the rotation stays the same when you move out of training. A fast entry route loses some of its financial appeal if the real open shifts cannot fit your life."
+    },
+    {
+      "id": "license",
+      "question": "Does a semiconductor training certificate allow me to approve engineering or fab work?",
+      "answer": "The certificate documents study. A design program, a state engineering license and an employer's site qualification have separate uses. The actual assignment determines the authorization to record production evidence and who can disposition a lot. State rules can govern regulated electrical work on a fixed facility. Ask where each decision appears in the job description before assuming the qualification transfers across sites or across roles."
+    },
+    {
+      "id": "ai",
+      "question": "What tasks can software and AI assist in 2026?",
+      "answer": "An MES or spreadsheet can expose missing fields or group entries by a recorded lot. A permitted tool can organize approved design notes into a first draft. Reviewers still check the revision and underlying record, decide whether a gap is an actual discrepancy, and route any decision to the authorized person. Do not count a filled cell or an AI-generated sentence as a valid acknowledgment without checking the official record."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Role and education sources",
+      "links": [
+        {
+          "label": "O*NET electronics engineering tasks",
+          "href": "https://www.onetonline.org/link/summary/17-2072.00#Tasks"
+        },
+        {
+          "label": "O*NET semiconductor processing technician tasks",
+          "href": "https://www.onetonline.org/link/summary/51-9141.00#Tasks"
+        },
+        {
+          "label": "BLS electrical and electronics engineers",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm"
+        },
+        {
+          "label": "NIST CHIPS workforce development",
+          "href": "https://www.nist.gov/chips/implementation-strategies/workforce-development"
+        },
+        {
+          "label": "Maricopa Semiconductor Manufacturing certificate",
+          "href": "https://www.maricopa.edu/degrees-certificates/science-technology-engineering-mathematics/semiconductor-manufacturing-5276-ccl",
+          "note": "2026–27 plan 5276, 18–19 credits."
+        },
+        {
+          "label": "SUNY Cleanroom Technician microcredential",
+          "href": "https://www.suny.edu/attend/find-a-suny-program/tap-programs/1000000138/",
+          "note": "Stackable microcredential; check the institution for current entry terms."
+        },
+        {
+          "label": "NASA requirements verification matrix",
+          "href": "https://www.nasa.gov/reference/system-engineering-handbook-appendix/",
+          "note": "Rev. 2, Appendix D."
+        },
+        {
+          "label": "Semtech Corporate Quality Manual, §20",
+          "href": "https://www.semtech.com/uploads/quality/corporate_quality_manual.pdf#page=50",
+          "note": "Revision 29, PDF p. 50. Public example of the lot traveler as a document carrier; all case entries are supplied here."
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 wage evidence",
+      "links": [
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "Electronics annual national wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2072.00"
+        },
+        {
+          "label": "Semiconductor processing annual national wages",
+          "href": "https://www.onetonline.org/link/localwages/51-9141.00"
+        },
+        {
+          "label": "California electronics wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2072.00?st=CA"
+        },
+        {
+          "label": "California processing wages",
+          "href": "https://www.onetonline.org/link/localwages/51-9141.00?st=CA"
+        },
+        {
+          "label": "New York electronics wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2072.00?st=NY"
+        },
+        {
+          "label": "New York processing wages",
+          "href": "https://www.onetonline.org/link/localwages/51-9141.00?st=NY"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Training costs and regulated engineering work",
+      "links": [
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        },
+        {
+          "label": "ABET program finder",
+          "href": "https://www.abet.org/accreditation/find-programs/"
+        },
+        {
+          "label": "NCEES licensure",
+          "href": "https://ncees.org/licensure/"
+        },
+        {
+          "label": "California Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act_unannotated.pdf#page=13",
+          "note": "2026, section 6735.3(a)."
+        },
+        {
+          "label": "Texas Engineering Practice Act",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf#page=13",
+          "note": "TBPELS June 18, 2026, printed p. 13, §1001.057(c)(1). The licensed PE designing the fixed work may require the manufacturer's signed and sealed plans or specifications."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,640 @@
+{
+  "pairId": "brickmasons-and-blockmasons-vs-construction-laborers",
+  "locale": "en",
+  "title": "Brickmasons and Blockmasons vs. Construction Laborers: Build the Wall or Support the Site?",
+  "shortTitle": "Brickmasons and Blockmasons vs. Construction Laborers",
+  "description": "Compare masonry and construction labor work, U.S. wages, paid training, contractor licensing and two paper-only career exercises.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A renovation needs an opening cleared and a new masonry partition built. One worker may help prepare the area, move materials and coordinate equipment; another measures, lays and checks the brick or block work. Construction laborers perform a range of physical site tasks, while brickmasons and blockmasons specialize in building and repairing masonry. Job assignments overlap, so check what an employer expects you to produce and who reviews it.",
+    "roleA": {
+      "badgeTitle": "Brickmasons and blockmasons",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Brick mason; bricklayer; block mason",
+      "keywords": "Brick and concrete block, mortar, layout, levels, plumb bobs and trowels"
+    },
+    "roleB": {
+      "badgeTitle": "Construction laborers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Construction laborer",
+      "keywords": "Site preparation, materials, equipment support, plans and crew coordination"
+    },
+    "interviewBoundaryTitle": "Ask what the job actually delivers",
+    "interviewBoundaryQuestions": [
+      "Would I lay and check masonry courses, or prepare areas and support several parts of a construction project?",
+      "Who reviews my work, what training is paid, and which tasks would I be assigned during my first months?"
+    ],
+    "riasecBoundaryNote": "Holland labels describe occupational interests to explore. They do not establish a person's skill, physical ability, qualification or likelihood of being hired."
+  },
+  "topology": {
+    "title": "Two contributions to a construction project",
+    "summary": "A project can contain masonry, demolition and other work packages. The people assigned to each activity and the handoff between them depend on the actual contractor and project.",
+    "ariaLabel": "Three masonry steps and three construction labor steps connected by project information and review",
+    "leftZoneTitle": "Masonry work",
+    "leftSteps": [
+      {
+        "title": "Read and lay out",
+        "detail": "Read the drawing and identify dimensions, reference points and openings. A mason can use a level and plumb bob to mark and check the layout; an unclear drawing calls for a question, not an invented dimension."
+      },
+      {
+        "title": "Build the assembly",
+        "detail": "Lay brick or concrete block with mortar and check courses and alignment. The material, pattern and details come from the assigned work and project documents, not from a job title alone."
+      },
+      {
+        "title": "Return a work status",
+        "detail": "Report the completed or unresolved masonry work to the person responsible for the crew. A worker's status note does not by itself approve a design change or authorize work by another trade."
+      }
+    ],
+    "centerZoneTitle": "Shared project information",
+    "upperBridge": {
+      "title": "One project, separate scopes",
+      "line1": "A bid package can record a contractor's offer for a defined portion of a project.",
+      "line2": "A package price does not identify the workers who will perform the work or establish their wages."
+    },
+    "lowerBridge": {
+      "title": "A handoff needs a reviewer",
+      "line1": "A worker can pass along a documented question or work-area status.",
+      "line2": "The actual project must identify who may review, approve and carry out any action."
+    },
+    "rightZoneTitle": "Construction labor",
+    "rightSteps": [
+      {
+        "title": "Read the assignment",
+        "detail": "Use the available plans and instructions to understand the work area and assigned activity. Clarify which tasks are within the worker's training and the crew's direction before treating a general title as permission."
+      },
+      {
+        "title": "Support site work",
+        "detail": "An assignment may involve preparing an area, moving materials, tending equipment or signaling operators. The combination depends on the employer and project; a laborer is not limited to one trade."
+      },
+      {
+        "title": "Report and hand off",
+        "detail": "Describe an access or material issue to the person directing the work, including its location and what remains unknown. The receiving crew and its authorized supervisor decide the next project-specific step."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the titles",
+    "summary": "Both occupations can work on demanding construction sites. The key difference is the deliverable: a masonry assembly and its layout versus a wider set of assigned site and equipment-support tasks.",
+    "roleAColumn": "Brickmasons and blockmasons",
+    "roleBColumn": "Construction laborers",
+    "expandButtonLabel": "Show 4 more rows: training, conditions, authority and movement",
+    "collapseButtonLabel": "Hide 4 rows: training, conditions, authority and movement",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "Lay or repair brick and block work to the assigned dimensions and details. The result is a physical assembly whose courses, alignment and joints can be inspected.",
+        "roleB": "Complete the assigned site task, such as preparing a work area, supporting material movement or tending equipment. The result supports a project's work but is not automatically a finished wall.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Work with brick, concrete block and mortar; O*NET describes layout with levels and plumb bobs and use of a trowel and other hand tools. Knowing the material and checking the course are part of the trade.",
+        "roleB": "O*NET lists tasks involving pumps, compressors, generators and signals to equipment operators. The actual equipment and the training needed to use it depend on the assignment and employer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "workstreams",
+        "dimension": "Workstreams and employers",
+        "roleA": "A masonry contractor or construction employer can assign work on walls, partitions or repairs. A project may have a masonry package, but a package name alone does not establish who is hired or how the crew is organized.",
+        "roleB": "Construction employers can assign laborers to site preparation, demolition support, material movement or other work. A demolition package is an example of project scope, not a count of laborer positions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "coordination",
+        "dimension": "Plans and handoffs",
+        "roleA": "Interpret drawings, mark layout and raise a discrepancy when an opening or dimension is unclear. The person preparing a question is not necessarily the person who approves a change.",
+        "roleB": "Read instructions, report a site issue and coordinate with the assigned crew or equipment operator. A reported obstruction does not give the worker independent authority to alter a project's sequence.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and training",
+        "roleA": "BLS lists high school or equivalent and apprenticeship as the typical entry education and training for this occupation. Compare a sponsor's paid work hours, instruction and costs rather than assuming every program has identical terms.",
+        "roleB": "BLS lists no formal educational credential and short-term on-the-job training as typical entry requirements. An individual opening can still specify training, experience or conditions that affect your first assignment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Physical conditions and tradeoffs",
+        "roleA": "Consider lifting masonry units, repeated bending and sustained attention to alignment. An outdoor or active construction assignment can expose a worker to changing weather and site conditions; ask about the actual site's schedule and equipment.",
+        "roleB": "Consider physical movement, changing tasks and work around materials or equipment. Ask how the crew handles weather, travel between sites, training time and periods when an assignment is unavailable.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Contracting and approval",
+        "roleA": "A state masonry contractor classification concerns a contracting scope. It is not proof that every employee carrying a brick or checking a course holds an individual contractor license.",
+        "roleB": "Working for an employer and offering construction services as a business raise different questions. A laborer should not infer a personal contractor license requirement solely from the occupation title.",
+        "defaultVisible": false
+      },
+      {
+        "id": "movement",
+        "dimension": "Changing direction",
+        "roleA": "Masonry experience can contribute material and drawing knowledge to broader site work. It does not automatically establish training on every piece of equipment or authority for another trade's task.",
+        "roleB": "Site experience can provide useful context for a masonry apprenticeship. To change tracks, seek supervised opportunities to learn layout, mortar, courses and inspection rather than treating material handling alone as finished trade experience.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "Pay, training and contractor boundaries",
+    "summary": "National employee wages offer a starting comparison. A written offer, an apprenticeship agreement and a contractor license answer different questions.",
+    "salaryHeading": "Read the national figures before comparing offers",
+    "salaryBody": "The May 2025 U.S. employee wage estimates use the two specific occupational groups and the same national period and annual dollar unit. For brickmasons and blockmasons, the 10th, 25th, median, 75th and 90th percentiles were $44,820, $51,110, $62,120, $79,350 and $100,010. For construction laborers they were $35,090, $38,620, $47,120, $59,740 and $78,090. The medians differ by $15,000, but the distributions overlap: the laborer 75th percentile exceeds the mason 25th percentile. These are wage distributions across workers, not starting, experienced and senior pay grades. They are not a local offer, exclude self-employed earnings and do not represent benefits or overtime premium pay.\n\nAn employee offer may state an hourly base rate, paid hours, overtime terms and benefits; a contractor's bid is a business offer for a package of work, not a worker's pay. Ask whether travel, training and time between assignments are paid. A masonry apprenticeship may combine paid work with instruction, but the actual wage progression, classroom charges, tools, fees and paid hours must come from the sponsor's written terms. A laborer position with employer training can also have its own starting rate and schedule. Do not assume that either route provides a fixed number of paid hours or that every training expense is reimbursed.\n\nCompare two offers in the same area and at a similar entry level using guaranteed hourly pay, realistic paid hours, benefits, travel costs and written overtime rules separately. For the first five years, map paid work by year and subtract tuition, fees, tools, borrowing costs and unpaid training time; include time without an assignment only if supported by the actual offer or your own scenario. Then ask how the employer assesses layout, masonry quality, equipment responsibilities or crew coordination for progression. A role that only moves material may still provide an entry point, but ask when supervised work on the core tasks will become available. The national data cannot supply a personal five-year earnings forecast.",
+    "certs": [
+      {
+        "name": "California C-29 masonry contractor classification",
+        "officialScope": "California's Contractors State License Board describes C-29 masonry contracting work, including installation of masonry units and structural or non-load-bearing walls.",
+        "workplaceBoundary": "This classification describes a contractor's business scope. It does not by itself establish that every employee on a masonry crew needs an individual contractor license.",
+        "verificationTips": "If you plan to contract independently, check the actual business activity, current licensing requirements and any exceptions with CSLB. For an employee offer, ask what training and duties the employer requires.",
+        "officialLinks": [
+          {
+            "label": "California CSLB: contractor classifications",
+            "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/"
+          }
+        ]
+      },
+      {
+        "name": "California C-21 building moving and demolition contractor classification",
+        "officialScope": "California describes C-21 as a building moving and demolition contractor classification, including demolition and removal of structures within the stated scope.",
+        "workplaceBoundary": "A demolition bid package is not proof that a particular contractor holds this classification, that a laborer is independently licensed, or that every demolition task falls under the same facts.",
+        "verificationTips": "Identify the proposed business activity and check the current classification, license and exceptions with CSLB before offering services independently.",
+        "officialLinks": [
+          {
+            "label": "California CSLB: contractor classifications",
+            "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/"
+          }
+        ]
+      },
+      {
+        "name": "Oregon construction contractor license",
+        "officialScope": "Oregon's Construction Contractors Board explains its general licensing rule for compensated construction activity involving improvements to real property and describes license application requirements.",
+        "workplaceBoundary": "The CCB page concerns construction contracting requirements and exceptions. A worker's occupation title alone does not decide the status of an employee or establish that each employee must hold a contractor business license.",
+        "verificationTips": "For a proposed business, confirm the work, business relationship, current exceptions and license requirements with the CCB. An employee should also verify the employer's training and assigned responsibilities.",
+        "officialLinks": [
+          {
+            "label": "Oregon CCB: construction contractor license",
+            "href": "https://www.oregon.gov/ccb/pages/ccb%20license.aspx"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Put the offer and training agreement side by side",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid time",
+        "question": "What hourly rate and expected paid hours are written into the offer, and how are overtime, travel and instruction handled?"
+      },
+      {
+        "label": "Progression",
+        "question": "Which demonstrated skills or responsibilities are used to review pay, and when is that review scheduled?"
+      },
+      {
+        "label": "Training costs",
+        "question": "Who pays for classes, required equipment, fees and travel, and which training hours are paid?"
+      },
+      {
+        "label": "Assignment",
+        "question": "Will I have supervised access to layout and masonry work, or to the site and equipment tasks described in the posting?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: read two bids from one project",
+    "summary": "Choose one paper-only track from the historical college renovation bid tabulation.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public record: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Tallahassee Community College board packet, PDF pages 87–90",
+        "href": "https://www.tsc.fl.edu/media/divisions/board-of-trustees-documents/2022/march/District-Board-of-Trustees-Packet-Document.pdf#page=87",
+        "note": "The February 17, 2022 tabulation lists separate selective demolition and masonry offers for the same renovation."
+      },
+      {
+        "label": "Brick Industry Association: dimension table",
+        "href": "https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf#page=4",
+        "note": "Table 1: nominal modular dimensions and coursing."
+      },
+      {
+        "label": "OSHA: construction overview",
+        "href": "https://www.osha.gov/construction",
+        "note": "Separate paper scenario reference."
+      }
+    ],
+    "factSummaryHeading": "Offline record: ",
+    "factSummarySegments": [
+      {
+        "text": "Page 87 lists both packages. On page 88, two selective demolition base bids are $40,000 and $35,800. On page 90, two masonry base bids are $11,013 and $17,500. These selected amounts are contractor offers for different packages, not individual employee wages."
+      },
+      {
+        "text": "The record says the tabulation records bids received and is not a pricing evaluation. It does not establish an award, completed work, actual staffing or permission to perform a task. For this exercise, a simulated project reviewer receives both notes; the real reviewer and actual authority are unknown."
+      },
+      {
+        "text": "Separate simulation: The Brick Industry Association table gives three modular courses as eight nominal inches. A site-support note reports a moving truck and an obstructed view; OSHA identifies struck-by hazards involving vehicles. This is not a report about the historical project."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: masonry note",
+      "instruction": "Calculate the selected masonry bid difference. Separately determine the nominal height of six modular courses and identify a missing wall input."
+    },
+    "taskB": {
+      "title": "Track B: site-support note",
+      "instruction": "Calculate the selected demolition bid difference. In the separate site-support simulation, identify the OSHA hazard category and explain what in the note supports it."
+    },
+    "rubricTitle": "Check your selected track",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track and meet both common checks plus both checks for that track.",
+    "rubricItems": [
+      "Common: identify the same historical project and the correct package; call the amounts contractor base bids.",
+      "Common: state that award, staffing and real decision authority are unknown, and address the note to the simulated reviewer.",
+      "Track A: calculate $17,500 minus $11,013 as $6,487.",
+      "Track A: Determine six courses span 16 nominal inches from three courses per eight inches and name a missing wall input.",
+      "Track B: calculate $40,000 minus $35,800 as $4,200.",
+      "Track B: Identify a struck-by vehicle hazard from the moving truck and obstructed view, while leaving site conditions and real authority unknown."
+    ],
+    "sampleAnswerALabel": "Masonry example: ",
+    "sampleAnswerA": "In the 2022 Ghazvini Center renovation, selected 04A masonry base bids are $17,500 and $11,013, a $6,487 difference between contractor bids, not an award, completed cost or wage. Separately, six nominal courses span 16 inches because three span eight; wall length is unknown. Staffing and real authority are unknown. This note goes to a simulated reviewer.",
+    "sampleAnswerBLabel": "Construction labor example: ",
+    "sampleAnswerB": "In the same 2022 Ghazvini Center renovation, selected 02A selective demolition base bids are $40,000 and $35,800, a $4,200 difference between contractor offers, not wages, completed work or an award. Separately, a moving truck and blocked view suggest a struck-by vehicle hazard. Actual staffing and authority are unknown; this is a simulated reviewer note."
+  },
+  "incident": {
+    "title": "A masonry question reaches a site-support handoff",
+    "summary": "The historical bid record establishes that both packages were listed for one renovation. The following handoff is a paper simulation; the record does not establish that these workers actually performed or coordinated the work.",
+    "triggerLabel": "Project record: ",
+    "triggerBody": "The same February 2022 renovation tabulation lists selective demolition and masonry as separate packages. It records contractor bids received and says it is not a pricing evaluation.",
+    "triggerCaveat": "The packet does not establish an award, work completion, the individuals assigned, the condition of an opening or the people with decision authority. The opening described below is an exercise prompt, not a reported project fact.",
+    "rows": [
+      {
+        "stage": "Prepare the masonry note",
+        "roleLabel": "Brickmason or blockmason",
+        "tone": "roleA",
+        "verifiedFacts": "The packet includes a masonry bid package; it does not provide this exercise's wall dimensions or establish a completed masonry assembly.",
+        "openGaps": "In the simulated prompt, the drawing details for an opening are unclear. The actual drawing, site conditions and reviewer are not established by the tabulation.",
+        "actionAndApproval": "The mason prepares a paper note identifying the opening and the missing dimension, then passes that note to the simulated site-support worker and simulated reviewer. Sending the note does not approve a design or authorize construction."
+      },
+      {
+        "stage": "Pass on the site question",
+        "roleLabel": "Construction laborer",
+        "tone": "roleB",
+        "verifiedFacts": "The record separately lists a selective demolition package, but it does not identify its workforce or an actual sequence between packages.",
+        "openGaps": "The exercise does not establish whether access is clear, what demolition occurred, or whether the laborer has authority to change site conditions.",
+        "actionAndApproval": "The simulated laborer forwards the mason's note and adds an access question to the simulated reviewer. The laborer is a sender in this exercise, not the person approving the dimension or directing a crew."
+      },
+      {
+        "stage": "Review before any real action",
+        "roleLabel": "Simulated reviewer",
+        "tone": "roleA",
+        "verifiedFacts": "The two notes concern one simulated handoff and refer back to the same historical project record.",
+        "openGaps": "The real responsible reviewer, approved drawing, site conditions and authorized executor are unknown.",
+        "actionAndApproval": "For the paper exercise, the simulated reviewer records the missing information and identifies a question for the project team. A real project would need its own authorized reviewer and executor; this exercise assigns neither."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the paper handoff is complete",
+    "recoveryAcceptanceCriteria": "The note names the masonry question and site-coordination question, identifies their simulated sender and recipient, and leaves the real project decision and authority unknown. No site action or restart is authorized by the exercise.",
+    "defenseLayerNote": "A bid record can ground the existence of separate project packages. It cannot supply a missing drawing, job assignment, award or approval."
+  },
+  "checklist": {
+    "title": "Check your interests and work conditions separately",
+    "summary": "Use these prompts to prepare for a conversation or training search. They do not score your ability or decide whether an employer will hire you.",
+    "skillsHeading": "Work to explore",
+    "skillsOptions": [
+      {
+        "id": "masonry-layout",
+        "track": "roleA",
+        "label": "Read a layout",
+        "summary": "You want to follow a drawing, identify reference points and ask a precise question when a dimension or opening is unclear.",
+        "interviewQuestions": [
+          "How would a new worker learn layout and have their measurements reviewed?"
+        ]
+      },
+      {
+        "id": "masonry-materials",
+        "track": "roleA",
+        "label": "Learn the masonry assembly",
+        "summary": "You are interested in how brick, block, mortar, courses and joints make up a finished assembly.",
+        "interviewQuestions": [
+          "When could an apprentice practice core masonry tasks under supervision?"
+        ]
+      },
+      {
+        "id": "site-coordination",
+        "track": "roleB",
+        "label": "Keep a site task moving",
+        "summary": "You want to understand work-area preparation, material movement and the information a crew needs before its next task.",
+        "interviewQuestions": [
+          "Which site tasks would I perform, and who would direct and review them?"
+        ]
+      },
+      {
+        "id": "equipment-support",
+        "track": "roleB",
+        "label": "Learn equipment support",
+        "summary": "You want to understand an assigned pump, generator or equipment-support task without assuming that a job title grants permission to operate it.",
+        "interviewQuestions": [
+          "What equipment training is paid, and how is a new worker authorized for a task?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to consider separately",
+    "conditionsOptions": [
+      {
+        "id": "physical-work",
+        "label": "Physical demands",
+        "summary": "Both paths can involve physical work. The weight, repetition and conditions depend on the actual job and available equipment.",
+        "interviewQuestions": [
+          "What physical tasks are expected and what equipment or assistance is available?"
+        ]
+      },
+      {
+        "id": "weather",
+        "label": "Weather and work location",
+        "summary": "A construction assignment may take place outdoors or in an active building. Ask about weather interruptions and where the crew reports.",
+        "interviewQuestions": [
+          "How do weather and site changes affect my schedule and paid hours?"
+        ]
+      },
+      {
+        "id": "training-time",
+        "label": "Learning and cash flow",
+        "summary": "A paid apprenticeship and short-term employer training can have different schedules, expenses and progression rules.",
+        "interviewQuestions": [
+          "Which training hours are paid and what costs remain mine?"
+        ]
+      },
+      {
+        "id": "site-travel",
+        "label": "Travel and assignment changes",
+        "summary": "Compare the actual reporting location, travel arrangements and expected hours instead of assuming all construction jobs use the same schedule.",
+        "interviewQuestions": [
+          "How are site travel, a change of assignment and gaps between projects handled?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would a successful first assignment produce, and who would review it?",
+      "What training is paid and which duties require additional authorization?"
+    ],
+    "crossTrackNote": "A laborer can explore masonry without assuming that site experience alone substitutes for trade training. A mason considering broader site work can identify which equipment and coordination skills require new instruction.",
+    "offlinePrintHint": "Save your questions and write each employer's actual answer beside the offer or training agreement."
+  },
+  "tools": {
+    "title": "Choose the next tool for your question",
+    "summary": "Select the tool that fits your decision. You do not need to complete two assessments in sequence.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Holland 60",
+        "tone": "neutral",
+        "title": "Start with work interests",
+        "description": "Explore the activities you may want to learn more about.",
+        "purposeHint": "Useful when you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "Career 94",
+        "tone": "accent",
+        "title": "Consider work-style conditions",
+        "description": "Explore work preferences alongside the actual demands of an occupation.",
+        "purposeHint": "Useful when the working environment is your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Put two occupations side by side to clarify their work and responsibilities.",
+        "purposeHint": "Useful when you have two alternatives.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Interest worksheet",
+        "tone": "roleB",
+        "title": "Record your next questions",
+        "description": "Turn your research into questions for employers and training programs.",
+        "purposeHint": "Useful before an interview or further research.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Brickmasons and blockmasons",
+        "href": "/en/career/jobs/brickmasons-and-blockmasons"
+      },
+      {
+        "label": "Construction laborers",
+        "href": "/en/career/jobs/construction-laborers"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper portfolio for one construction track",
+    "summary": "Choose one track and make four short, checkable paper deliverables from public sources. All activities are reading and analysis only: do not enter a worksite, handle tools, perform demolition or build masonry. The portfolio is an exploration aid, not a qualification or a promise of employment.",
+    "tracks": [
+      {
+        "id": "masonry",
+        "title": "Brickmasons and blockmasons",
+        "badge": "Masonry track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's brickmason and blockmason task list at https://www.onetonline.org/link/details/47-2021.00#Tasks. Make a one-page map with three columns: layout, laying and finishing. Under each, name one task and the tool or material named in the source. Check: include a level or plumb bob, mortar and a trowel, and distinguish the worker's task from a project approval."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the May 2025 wage table at https://www.onetonline.org/link/localwages/47-2021.00. Make a five-row paper table for the 10th, 25th, 50th, 75th and 90th annual percentiles. Check: the middle value is $62,120 and the endpoints are $44,820 and $100,010; label all five as national employee wage estimates rather than apprenticeship pay."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the California contractor classification descriptions at https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/. Make a one-page note explaining the C-29 masonry business scope and listing two questions to resolve before someone offers contracting services. Check: identify brick or block and walls, and do not state that every employee must hold a contractor license."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read Brick Industry Association Technical Note 10 Table 1 on PDF page 4 at https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf#page=4. Create a paper comparison of nominal and specified modular brick dimensions. Check: the nominal width, height and length are 4, 2⅔ and 8 inches, while the specified example is 3⅝, 2¼ and 7⅝ inches. Label these as source dimensions, not a construction plan."
+          }
+        ]
+      },
+      {
+        "id": "labor",
+        "title": "Construction laborers",
+        "badge": "Site-support track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the construction laborer profile at https://www.onetonline.org/link/summary/47-2061.00. Make a one-page task map separating reading instructions, equipment support and coordination with operators. Check: name one source-backed task in each category and mark the worker's actual authorization and first assignment as questions for an employer."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the May 2025 national wage table at https://www.onetonline.org/link/localwages/47-2061.00. Make a five-row annual percentile table and a separate note about what it cannot tell you about one local offer. Check: the median is $47,120, the endpoints are $35,090 and $78,090, and none of the values is labeled a guaranteed starting wage."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read Oregon CCB's license page at https://www.oregon.gov/ccb/pages/ccb%20license.aspx. Write a two-column comparison of a person seeking an employee position and a person proposing to offer construction services as a business. Check: identify the board's general construction contracting rule, note that exceptions require checking, and do not conclude that every employee needs a personal contractor license."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read OSHA’s construction overview at https://www.osha.gov/construction. Make a paper hazard-recognition index with three source-named categories and one question an employee could ask about their assignment. Check: distinguish moving equipment, electrical exposure and falls; do not prescribe field actions, enter a site or operate equipment."
+          }
+        ]
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between a mason and a construction laborer?",
+      "answer": "A brickmason or blockmason specializes in laying and repairing masonry, including measuring and checking the work. A construction laborer performs assigned construction-site tasks that can include preparation, equipment support and coordination. Both can read instructions and handle materials, but a job title alone does not define every task or the worker's decision authority."
+    },
+    {
+      "id": "pay",
+      "question": "Which career pays more, and what should I check in an offer?",
+      "answer": "The 2025 U.S. median employee wage was higher for brickmasons and blockmasons, at $62,120, than for construction laborers, at $47,120; individual offers and wage distributions overlap. An offer can include hourly base pay, overtime terms, benefits and paid training, while a contractor's project bid is business revenue before its costs, not a worker's wage. For progression, check whether the employer evaluates masonry layout, trade skills, equipment responsibilities or crew coordination and when pay is reviewed. If the first assignment is mainly material movement, ask whether supervised access to core trade or site tasks is available. Compare same-area, similar-level offers using guaranteed pay, realistic paid hours, benefits, travel and training costs on the same time basis."
+    },
+    {
+      "id": "entry",
+      "question": "Can a construction laborer move into masonry?",
+      "answer": "Yes. Site experience can help you understand materials, drawings and crew coordination, while an apprenticeship or another employer-supported route can provide masonry-specific instruction. BLS lists apprenticeship as the typical training route for brickmasons and blockmasons; compare the actual sponsor's paid hours, instruction, fees and progression rather than assuming that site experience automatically completes the training."
+    },
+    {
+      "id": "license",
+      "question": "Does every mason or laborer need a contractor license?",
+      "answer": "A worker's title alone does not establish that requirement. California describes C-29 masonry and C-21 building moving and demolition contractor classifications, while Oregon explains its construction contractor licensing rules and exceptions. These are questions about the business, work and legal relationship; a person planning to contract independently should check the current state rules, while an employee should also confirm the employer's training and assigned duties."
+    },
+    {
+      "id": "cash-flow",
+      "question": "How can I compare paid training with a job that offers short-term training?",
+      "answer": "Compare the written pay and costs over the same period. List paid work hours, paid or unpaid classroom time, tuition, fees, tools, travel and any borrowing for each offer or program. Then extend your own assumptions through year five without treating national wage percentiles as a guaranteed raise. A program's sponsor and the employer can explain their actual schedule and progression."
+    },
+    {
+      "id": "conditions",
+      "question": "Which job is less physically demanding?",
+      "answer": "The title alone cannot answer that for a particular opening. Masonry can involve lifting units, bending and sustained work on alignment; labor assignments can involve movement, material handling and work around equipment. Ask about specific weights, repetition, weather, assistance and available equipment so you can compare the actual conditions."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can AI help with in these careers in 2026?",
+      "answer": "A spreadsheet assistant can help a person query a table, but it cannot determine a site's conditions or approve construction. Microsoft describes Copilot in Excel answering questions about structured workbook data and showing analysis that users can review. A worker using such a tool for a paper bid comparison should check each amount, package and source page; the output does not establish an award, wage, safe work method or authority. The vendor's description does not show that either occupation uses the tool at a particular rate."
+    },
+    {
+      "id": "try",
+      "question": "Can I explore both paths without doing construction?",
+      "answer": "Yes. Use the public renovation bid tabulation to compare two selected masonry offers or two selected selective demolition offers on paper, then write a scope or coordination question. The record is useful for practicing source reading, but it cannot prove who worked on the project or what any individual earned. The separate 30-day tracks add occupation tasks, wages and contractor-boundary reading."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-pay",
+      "title": "Occupations and national wages",
+      "links": [
+        {
+          "label": "O*NET: Brickmasons and Blockmasons",
+          "href": "https://www.onetonline.org/link/details/47-2021.00",
+          "note": "Occupation tasks, materials, tools and reported titles."
+        },
+        {
+          "label": "O*NET: Construction Laborers",
+          "href": "https://www.onetonline.org/link/summary/47-2061.00",
+          "note": "Occupation tasks and equipment-support activities."
+        },
+        {
+          "label": "O*NET: Brickmasons and Blockmasons national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2021.00",
+          "note": "BLS 2025 national employee wage percentiles for SOC 47-2021."
+        },
+        {
+          "label": "O*NET: Construction Laborers national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2061.00",
+          "note": "BLS 2025 national employee wage percentiles for SOC 47-2061."
+        },
+        {
+          "label": "BLS: Occupational projections and worker characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Rows for 47-2021 and 47-2061: typical entry education and training."
+        }
+      ]
+    },
+    {
+      "id": "project-record",
+      "title": "Historical project record",
+      "links": [
+        {
+          "label": "Tallahassee Community College: March 2022 board packet",
+          "href": "https://www.tsc.fl.edu/media/divisions/board-of-trustees-documents/2022/march/District-Board-of-Trustees-Packet-Document.pdf#page=87",
+          "note": "PDF page 87 lists the packages, page 88 records selective demolition bids and page 90 records masonry bids. The tabulation records offers and expressly is not a pricing evaluation."
+        }
+      ]
+    },
+    {
+      "id": "contractor-boundaries",
+      "title": "State contractor classifications and licensing",
+      "links": [
+        {
+          "label": "California CSLB: contractor classifications",
+          "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/",
+          "note": "C-29 masonry and C-21 building moving and demolition descriptions concern contractor classifications."
+        },
+        {
+          "label": "Oregon Construction Contractors Board: license",
+          "href": "https://www.oregon.gov/ccb/pages/ccb%20license.aspx",
+          "note": "General construction contractor licensing information, application requirements and related exceptions."
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "title": "Software workflow",
+      "links": [
+        {
+          "label": "Microsoft Support: Get direct answers to your data analysis questions",
+          "href": "https://support.microsoft.com/en-us/excel/get-direct-answers-to-your-data-analysis-questions",
+          "note": "Vendor description of Copilot in Excel for questions about structured workbook data; not evidence of occupational adoption or replacement."
+        }
+      ]
+    },
+    {
+      "id": "additional-training-materials",
+      "title": "Public learning references",
+      "links": [
+        {
+          "label": "Brick Industry Association: Technical Note 10, Table 1",
+          "href": "https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf#page=4",
+          "note": "Modular brick dimensions in a published table."
+        },
+        {
+          "label": "U.S. Department of Labor: Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program",
+          "note": "Paid-work and instruction program model; terms vary."
+        },
+        {
+          "label": "Additional public role reference",
+          "href": "https://www.osha.gov/construction",
+          "note": "Public occupational safety overview or product dimensions for a paper exercise."
+        }
+      ]
+    }
+  ]
+}

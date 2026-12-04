@@ -1,0 +1,606 @@
+{
+  "pairId": "facilities-managers-vs-property-real-estate-and-community-association-managers",
+  "locale": "zh-TW",
+  "title": "設施管理主管 vs 社群與物業管理主管：共有設備的工單已回，住戶何時能收到正式通知",
+  "shortTitle": "設施管理主管 vs 社群與物業管理主管",
+  "description": "P47 共有設備回報單已有廠商工單 W3，驗收回執未見，住戶通知 N2 也只留草稿。臺灣兩職的文件責任、薪資口徑、任用門檻與雙軌試做。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "P47 共有設備回報單已有廠商工單 W3，驗收回執未見，住戶通知 N2 也只留草稿。設施管理主管追回維護驗收、保養證明及使用條件；社群與物業管理主管追回管理委員會或管理負責人的委任及通知核可。前者著重設備與服務的可用證據，後者把決議、費用、住戶回應與履約承諾交代清楚。",
+    "roleA": {
+      "badgeTitle": "設施管理主管",
+      "riasecLabel": "何倫 ECR",
+      "aliases": "設施主管、設施營運主管",
+      "keywords": "保養工單、驗收回執、維護預算"
+    },
+    "roleB": {
+      "badgeTitle": "社群與物業管理主管",
+      "riasecLabel": "何倫 ECS",
+      "aliases": "物業主管、社區管理主管",
+      "keywords": "管理組織、住戶通知、書面委任"
+    },
+    "interviewBoundaryTitle": "你想核維護完成，還是替社區說清服務承諾",
+    "interviewBoundaryQuestions": [
+      "設施主管能如何參與保養預算、廠商進度和驗收？",
+      "社區管理角色可依哪份書面授權核回覆？哪個角色對住戶送出通知？"
+    ],
+    "riasecBoundaryNote": "何倫前三，設施管理主管為企業、事務、實作，獨立 ECR；社群與物業管理主管為企業、事務、社會，獨立 EC。兩職都要協調人和文件。設施工作偏看可驗收證據，社群物業可能較常花時間把決議及回應說成可核對的一頁。"
+  },
+  "topology": {
+    "title": "共有設備、社區決議與對外說法",
+    "summary": "住戶詢問與維護案件可用同一個代號。設備能否用、費用調整與通知，分別查實際回覆及批准。",
+    "ariaLabel": "設施管理主管與社群與物業管理主管的工作交接",
+    "leftZoneTitle": "設施先核維護證據",
+    "leftSteps": [
+      {
+        "title": "讀工單與維護承諾",
+        "detail": "先找廠商回報上的工單代號及涵蓋範圍，標記哪些工作有原件。下次再核回執和全部條件，留下一位接手的人。"
+      },
+      {
+        "title": "確認哪項需專業原件",
+        "detail": "遇建築物公共安全或消防安全設備檢修申報，辨識實際案型由誰委託、簽證、申報。內部工單只證明公司服務。"
+      },
+      {
+        "title": "交驗收備忘",
+        "detail": "寫清原使用範圍、未證項及驗收者，另把工單時間與收件時間分開，讓同事只更新已核材料。"
+      }
+    ],
+    "centerZoneTitle": "P47 共有設備回報單",
+    "upperBridge": {
+      "title": "維護索引",
+      "line1": "W3 已收",
+      "line2": "驗收回執待查"
+    },
+    "lowerBridge": {
+      "title": "社區通知",
+      "line1": "N2 草案",
+      "line2": "公告書面核可待證"
+    },
+    "rightZoneTitle": "物業先核對外委任",
+    "rightSteps": [
+      {
+        "title": "從委任或僱傭開始",
+        "detail": "社區管理看管理委員會、管理負責人或區分所有權人會議的責任。受任角色須核認可與契約範圍。"
+      },
+      {
+        "title": "留通知的批准及版本",
+        "detail": "將住戶公告的草案、批准稿和已發送時間分欄。設備檢查的進度可以寫已收到，但用途要照原權責。"
+      },
+      {
+        "title": "留費用和後續問答",
+        "detail": "社區費用、服務條件與管理組織決議另留證。接到回條表示收到哪一件，不能拿來改成同意或正式驗收。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列看設施和物業服務",
+    "summary": "先看產出、證據、工具、核可與合作人。展開 2 列看入行與工作代價。",
+    "roleAColumn": "設施管理主管",
+    "roleBColumn": "社群與物業管理主管",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合入行與工作代價",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "日常交付物",
+        "roleA": "規劃維護週期、工作預算，跟廠商回覆及可用條件。交給使用單位時需說明哪份工單或報告有效。",
+        "roleB": "排社區服務與住戶回應，跟管委會決議、費用及廠商服務。整理通知與契約的適用範圍。",
+        "defaultVisible": true
+      },
+      {
+        "id": "proof",
+        "dimension": "什麼算有證據",
+        "roleA": "廠商工單、保養原件、驗收回執。遇法定申報另有專業簽證及機關資料。",
+        "roleB": "管理組織決議、契約、認可與公布版本。通知只對核可的範圍及受眾生效。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "工作工具",
+        "roleA": "用工單台帳、資產清冊及維護預算，並核是否有原件而非只看客服摘要。",
+        "roleB": "用通知版控、管理委任、住戶詢問分類表及費用明細。依職務權限存取。",
+        "defaultVisible": true
+      },
+      {
+        "id": "limits",
+        "dimension": "誰准用及簽署",
+        "roleA": "公司的工單驗收可由適當負責人核。實際建築物公共安全或消防安全設備檢修專業責任要具名。",
+        "roleB": "若為公寓大廈管理服務，受委任與實際具名資格分開。社區決議、公司登記或事務人員認可證都各有用途。",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "通常交給誰",
+        "roleA": "與維護廠商、工程、財務、使用單位對齊回覆及預算。",
+        "roleB": "與管理委員會、社區行政、住戶及物業公司聯絡。會議結論和公告內容各自核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行與作品",
+        "roleA": "依場域及聘缺查維護、預算、承攬管理經驗。證明能追返工、管理延後及與專業人員交接。",
+        "roleB": "雇主可能要求社區服務、費用與溝通經驗；依法受任身分先查認可，是否兼技術服務另問。",
+        "defaultVisible": false
+      },
+      {
+        "id": "pressure",
+        "dimension": "工時與工作代價",
+        "roleA": "保養可能要避開使用時段，遇急件會擠壓常規工作。問晚間、假日待命及補位。",
+        "roleB": "會議與住戶回覆常在不同時段。個案未解、預算和住戶意見相反時，仍要能持續記錄證據。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "收到工單，仍有兩道書面核可",
+    "summary": "P47 讓值班看見哪一側能交接，避免在工單回覆中代寫決議。",
+    "triggerLabel": "交接時間：",
+    "triggerBody": "10:15，W3 廠商回報已收，N2 是住戶公告草稿。",
+    "triggerCaveat": "10:40兩軌各自查證，只交內部，正式驗收、公告發布及費用異動都未准。",
+    "rows": [
+      {
+        "stage": "回維護驗收窗口",
+        "roleLabel": "設施管理主管",
+        "tone": "roleA",
+        "verifiedFacts": "W3 可查到原廠商回報。",
+        "openGaps": "驗收回執未見，問維護驗收窗口。",
+        "actionAndApproval": "設施主管核，設施承辦依核可登錄。"
+      },
+      {
+        "stage": "回管委會通知原證",
+        "roleLabel": "社群與物業管理主管",
+        "tone": "roleB",
+        "verifiedFacts": "N2 只可供內部審閱。",
+        "openGaps": "管理委員會的公告書面核可未見，問管委會聯絡窗口。",
+        "actionAndApproval": "物業主管核，物業承辦依核可登錄。"
+      },
+      {
+        "stage": "接手別代填三欄",
+        "roleLabel": "交接窗口",
+        "tone": "roleA",
+        "verifiedFacts": "同一張紙保留已知與待證。",
+        "openGaps": "正式驗收、公告發布及費用異動都未准。",
+        "actionAndApproval": "只依原件與批准範圍更新。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "驗收和公告各有來源",
+    "recoveryAcceptanceCriteria": "下一位可檢查三個未准狀態、兩份文件及各軌核可人。待查資料找到時保留實際回覆日期。",
+    "defenseLayerNote": "合成社區只用匿名工作物，沒有住戶資料或現場操作。"
+  },
+  "payAndCerts": {
+    "title": "依物業服務公司或設施雇主各看薪",
+    "summary": "薪表中階主管及總務都很寬，物業可以由自有或外包機構聘用。先核工作職級與雇主。",
+    "salaryHeading": "不動產及設施行業各有寬組",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本。人數及月平均經常性薪資取 114 年 7 月底仍在職的全時受僱員工。月均算七月本薪、按月固定發放的津貼與獎金，排除加班費。平均全年薪資所得取 113 年全年均在職的全時受僱員工，以薪資扣繳憑單給付總額加法定免列薪資課稅的退撫提撥計算，含本薪、績效、年終獎金及口徑內津貼，排除加班費及免稅額度內的伙食津貼。表 3 中階主管（經理）268,963 人，月平均新臺幣 98,774 元、年平均 162.5 萬元；總務 80,294 人，月平均 39,862 元、年平均 55.5 萬元。表 14 不動產經營及相關服務業的中階主管 1,504 人，月平均 80,080 元、年平均 142.9 萬元；總務 1,957 人，月平均 39,599 元、年平均 56.4 萬元。表 16 建築物及綠化服務業的中階主管（經理）1,864 人，月平均 59,144 元、年平均 78.6 萬元。原調查無兩個確切職名的同縣市同期薪差，不能把不同產業寬組相減。調查排除金門、連江、公共行政業、國防部所屬軍事機關工廠、免辦工商登記的團體福利社或消費合作社、學校實習場所、救濟機關習藝所與監獄人犯作業場所等，也不含部分工時、無酬家屬、自營作業者及未支薪雇主。\n\n設施主管問本薪、固定管理給付、委外維護及跨點責任、待命與夜班。物業主管問管理戶數、服務場域、證書給付、夜間會議津貼、績效及承攬變動。先查哪筆無條件保證、哪筆要主管核。\n\n月均與年均的時間及在職條件不同。以同縣市、同職級、同聘任型態的書面保底年額除以全年約定工時，再列實際投入及浮動給付。例如保底 60 萬元、全年 2,000 小時，折每小時 300 元。會議、工單補件、臨時回覆與跨處支援先另列。",
+    "certs": [
+      {
+        "name": "設施管理及依法委託申報",
+        "officialScope": "設施主管可以負協調、預算與工單，依公司授權核內部證明。適用《建築法》的建築物公共安全檢查，由所有權人或使用人委託經內政部認可的專業機構或人員檢查簽證，向當地主管建築機關申報。公寓大廈符合條件可由管理委員會主任委員或管理負責人代申報。",
+        "workplaceBoundary": "適用《消防法》時，管理權人依法安排消防安全設備檢修及申報；高層、地下或公告場所委託許可的檢修專業機構；其他一定規模以上場所委託消防設備師或消防設備士；其餘僅配置法定非系統式設備者可依法自行或委託該等專業人員檢修。適用防火管理的場所另依法遴用受合格訓練的防火管理人。這些責任與公司設施主管的工單覆核各查具名者。",
+        "verificationTips": "問工作是排程、預算、公司工單驗收，或另需法定資格；看申報、簽證及管理角色是否分責。",
+        "officialLinks": [
+          {
+            "label": "全國法規資料庫《建築法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=77",
+            "note": "第 77 條適用建築物的所有權人或使用人、專業機構或人員檢查簽證、向建築主管機關申報。"
+          },
+          {
+            "label": "全國法規資料庫《消防法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120001",
+            "note": "第 6、9、13 條分設備設置維護、檢修申報及適用場所的防火管理。"
+          },
+          {
+            "label": "國土管理署 F1-1 建築物防火避難設施與設備安全檢查申報書",
+            "href": "https://www.nlma.gov.tw/uploads/files/cb7d868ab27b5e28de588a41d7de70e9.pdf#page=1",
+            "note": "實體第 1 頁，分申報人、符合適用的公寓大廈代申報人及專業檢查人。"
+          }
+        ]
+      },
+      {
+        "name": "公寓大廈事務與技術服務的認可",
+        "officialScope": "管理委員會、管理負責人或區分所有權人會議可依法委任或僱傭持有登記證的管理維護公司，或具認可證的管理服務人員。事務管理人員須國中或同等以上、近三年未遭廢止認可證，經講習測驗合格領結業證後再申請認可證。",
+        "workplaceBoundary": "技術服務分防火避難設施、設備安全兩類。兩類均須在三年內未因違反《公寓大廈管理條例》遭中央主管機關廢止認可證。各類按相關學歷經驗、資格證或公共安全專業檢查講習結業證分流。前三種資格途徑須參加技術服務講習並通過測驗；持公共安全專業檢查講習結業證可循該途徑申請。認可證五年，換證前五年至少回訓十六小時；公司另有許可及登記，登記證三年。",
+        "verificationTips": "面談核受委任的主體、書面授權範圍及實際出件身份。公寓大廈事務管理證明不由社區主管職稱產生。",
+        "officialLinks": [
+          {
+            "label": "全國法規資料庫《公寓大廈管理條例》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070118",
+            "note": "第 42 條可委任或僱傭者及管理服務受任者；第 46 條為授權。"
+          },
+          {
+            "label": "全國法規資料庫《公寓大廈管理服務人管理辦法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070132",
+            "note": "第 2 至 5 條人員分類與認可。第 4 條兩類技術服務共用近三年未遭廢認可證門檻。公司登記另見第 9、12 至 15 條。"
+          },
+          {
+            "label": "國土管理署公寓大廈管理服務人公開申請表單",
+            "href": "https://www.nlma.gov.tw/ch/singlewindow/contact/16",
+            "note": "讀 G1／G2／G4 公開申請種類與申請主體，資料以匿名欄位替代。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談把工作落在一張可核的交件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "交付",
+        "question": "設施主管能如何參與保養預算、廠商進度和驗收？"
+      },
+      {
+        "label": "權責",
+        "question": "社區管理角色可依哪份書面授權核回覆？哪個角色對住戶送出通知？"
+      },
+      {
+        "label": "工時",
+        "question": "社區會議、廠商補件和住戶臨時詢問如何認列？"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜P47 共有設備回報單",
+    "summary": "寫一段設施維護或社區公告待件。任選一軌，五分鐘交一小段紙面備忘。先遮樣答；公開原件只拿來對照欄位。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "全國法規資料庫《公寓大廈管理條例》",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070118",
+        "note": "第 42 條可委任或僱傭者及管理服務受任者；第 46 條為授權。"
+      },
+      {
+        "label": "國土管理署公寓大廈管理服務人公開申請表單",
+        "href": "https://www.nlma.gov.tw/ch/singlewindow/contact/16",
+        "note": "讀 G1／G2／G4 公開申請種類與申請主體，資料以匿名欄位替代。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "共用｜10:15，P47 共有設備回報單。W3 廠商回報已收，N2 是住戶公告草稿。本輪只供內部交接，正式驗收、公告發布及費用異動都未准。\n\nA 軌｜10:40由設施承辦向維護驗收窗口查證。W3 可查到原廠商回報。驗收回執未見。設施主管核內部交件，由設施承辦依核可登錄。\n\nB 軌｜10:40由物業承辦向管委會聯絡窗口查證。N2 只可供內部審閱。管理委員會的公告書面核可未見。物業主管核內部交件，由物業承辦依核可登錄。",
+    "taskA": {
+      "title": "A 軌｜寫工單回覆",
+      "instruction": "說明 W3 可查、驗收缺件與誰核。"
+    },
+    "taskB": {
+      "title": "B 軌｜寫公告待件",
+      "instruction": "查 N2 用途、管委會批准及何人登錄。"
+    },
+    "rubricTitle": "任選一軌核四格",
+    "rubricHeading": "兩份紙可以同時存在，適用證明各追一次",
+    "rubricPassRule": "先核兩個共用條件，再核本軌兩個條件。",
+    "rubricItems": [
+      "共用：只供內部交接，正式驗收、公告發布及費用異動都未准。",
+      "共用：10:40按本軌具名角色查證，主管核後由原承辦登錄。",
+      "A軌：W3 可查到原廠商回報。",
+      "A軌：驗收回執未見，問維護驗收窗口。",
+      "B軌：N2 只可供內部審閱。",
+      "B軌：管理委員會的公告書面核可未見，問管委會聯絡窗口。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "先把 W3 放在可查欄，讓接手者知道目前收件只及廠商回報。10:40由設施承辦向維護驗收窗口查證。W3 可查到原廠商回報。驗收回執未見。設施主管核內部交件，由設施承辦依核可登錄。保持上一輪正式狀態。P47 共有設備回報單本輪只供內部交接，正式驗收、公告發布及費用異動都未准。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "先把 N2 放在草案欄，待管理組織出書面批准才核公告用途。10:40由物業承辦向管委會聯絡窗口查證。N2 只可供內部審閱。管理委員會的公告書面核可未見。物業主管核內部交件，由物業承辦依核可登錄。保留尚未取得的書面證明。P47 共有設備回報單本輪只供內部交接，正式驗收、公告發布及費用異動都未准。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週做一組共有設備和住戶通知備忘",
+    "summary": "用現行建築法、消防法及國土署公開認可表單，工單和人員代碼由紙面提供。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "設施維護",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "借國土署 F1-1 申報人、代申報人、專業檢查人三欄。離線設申報人甲、符合條件的代申報人乙、內政部認可的檢查人丙。另設工單 A5 只內閱，寫申報原件待查。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "依消防法的管理權人、委託及申報分責，新增報告 F2 已收但無確認。把公司工單和申報分欄。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "加入 A6 廠商更正與回覆「只可內閱」，讓承辦寫比較與驗收回執仍待查。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交工單、原件範圍和三種責任，請同學回答哪張紙可以證明已收、哪項要請有權人。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "物業通知",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "從國土署 G1／G2／G4 表單借人員認可及公司登記區分。離線放人員代號 A、公司 B，身份和申請文件各留一列。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "借公寓大廈管理條例的委任主體。紙面由管委會甲核內部草稿 N7，再留公告待核，交短版紀錄。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "加入公告 N8 仍無對外核可，社區聯絡窗口乙與物業承辦丙各遞交一條證明，核書面批准。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交人員、公司、委任與公告的匿名清冊，請同學依文件回覆一題住戶詢問。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "用實際工單及公告讓面談更具體",
+    "summary": "先問平日顧設備、社區決議或其他對外承諾，各佔多少。",
+    "skillsHeading": "可用作品證明的能力",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "track": "roleA",
+        "label": "會追驗收",
+        "summary": "讀回執、工單及查期限。",
+        "interviewQuestions": [
+          "可否做正式驗收或只轉呈？"
+        ]
+      },
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "會核申報分責",
+        "summary": "寫專業與行政兩種證明。",
+        "interviewQuestions": [
+          "誰是委託、簽證及申報？"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "能查管理委任",
+        "summary": "分案主、委任相對人及權限。",
+        "interviewQuestions": [
+          "公司或個人持哪種證明？"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "能寫住戶回覆",
+        "summary": "標草案、核准與已通知。",
+        "interviewQuestions": [
+          "誰有最後發文權？"
+        ]
+      }
+    ],
+    "conditionsHeading": "可接受的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "condition-0",
+        "track": "roleA",
+        "label": "可承擔補件期",
+        "summary": "問稽核或延時回覆。",
+        "interviewQuestions": [
+          "備班及跨點如何計？"
+        ]
+      },
+      {
+        "id": "condition-1",
+        "track": "roleB",
+        "label": "可配合社區會議",
+        "summary": "查晚間工時與假日交班。",
+        "interviewQuestions": [
+          "住戶輪值如何補休？"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "可承擔預算溝通",
+        "summary": "懂固定與條件給付。",
+        "interviewQuestions": [
+          "是否需對費用結果負責？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請拿一次共有設備待件，說工單、通知及費用誰核，以及實際發出時間。"
+    ],
+    "crossTrackNote": "工作可同時兼任，仍需看每個具名權責與證據來源。",
+    "offlinePrintHint": "寫下各軌一個會核的原件與一項工時。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "先看喜歡哪件工作",
+        "description": "從維護證據與面對群體的工作選一項。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "再核一週的工作方式",
+        "description": "比較晚間會議、廠商回覆及跨組核決。目前作答頁及完整興趣報告範例使用簡體中文。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "接著比其他職業",
+        "description": "從交付和權責找你想多負責的一環。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留下可以問雇主的事",
+        "description": "寫哪份文件能代表你可對外回覆。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "設施管理主管職業檔案",
+        "href": "/zh-TW/career/jobs/facilities-managers"
+      },
+      {
+        "label": "社群與物業管理主管職業檔案",
+        "href": "/zh-TW/career/jobs/property-real-estate-and-community-association-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "role",
+      "question": "設施主管與物業主管會各看同一張工單嗎？",
+      "answer": "會，但使用不同證據。設施看設備回覆及驗收，物業看管理組織委任、公告與住戶服務，兩份批准各看書面。"
+    },
+    {
+      "id": "qual",
+      "question": "社區物業職名就能執行法定技術服務嗎？",
+      "answer": "先查是事務管理、防火避難設施或設備安全，再驗個人認可證與實際委任。兩類均須在三年內未因違反《公寓大廈管理條例》遭中央主管機關廢止認可證。事務管理另核學歷、講習測驗與認可，管理維護公司另核登記證。建物或消防專業申報另依其法規。"
+    },
+    {
+      "id": "term",
+      "question": "物業公司和管理員的證明有效期一樣嗎？",
+      "answer": "認可證有效五年，公司登記證有效三年。人員換證前五年內回訓至少十六小時，是否屆期要看原證。"
+    },
+    {
+      "id": "notice",
+      "question": "住戶回條能視為核可公告嗎？",
+      "answer": "回條只能證明相對應的通知或附件已收，公告/費用若需管理組織決議，仍查其原文件。換稿留前版並核何人批准。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能替設施或物業核通知嗎？",
+      "answer": "可在雇主允許的環境草擬匿名文書；設備狀態、委任、費用及住戶公告仍由具權人依回執核決。不得把真住戶資料交不明工具。"
+    },
+    {
+      "id": "portfolio",
+      "question": "物業或設施作品選哪個文件？",
+      "answer": "可以用內部備忘對一個設備異常，補上誰核驗收、誰核公告、何時查到。面談時具體說明你對哪一欄負責。"
+    },
+    {
+      "id": "pay",
+      "question": "設施設備與社區物業職怎麼比薪？",
+      "answer": "先問本薪範圍、固定津貼、夜間處理及績效。問按管理年資、維護簽核或社區費用責任怎樣定級與調薪。以匿名退件查可看原件、提方案和跟核決，辨認只轉派。以同城同職級同聘型的書面保底除全年約定工時。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "a",
+      "title": "A 軌職務與試做",
+      "links": [
+        {
+          "label": "全國法規資料庫《建築法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070109&flno=77",
+          "note": "第 77 條適用建築物的所有權人或使用人、專業機構或人員檢查簽證、向建築主管機關申報。"
+        },
+        {
+          "label": "全國法規資料庫《消防法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120001",
+          "note": "第 6、9、13 條分設備設置維護、檢修申報及適用場所的防火管理。"
+        },
+        {
+          "label": "國土管理署 F1-1 建築物防火避難設施與設備安全檢查申報書",
+          "href": "https://www.nlma.gov.tw/uploads/files/cb7d868ab27b5e28de588a41d7de70e9.pdf#page=1",
+          "note": "實體第 1 頁，分申報人、符合適用的公寓大廈代申報人及專業檢查人。"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "title": "B 軌職務與試做",
+      "links": [
+        {
+          "label": "全國法規資料庫《公寓大廈管理條例》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070118",
+          "note": "第 42 條可委任或僱傭者及管理服務受任者；第 46 條為授權。"
+        },
+        {
+          "label": "全國法規資料庫《公寓大廈管理服務人管理辦法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070132",
+          "note": "第 2 至 5 條人員分類與認可。第 4 條兩類技術服務共用近三年未遭廢認可證門檻。公司登記另見第 9、12 至 15 條。"
+        },
+        {
+          "label": "國土管理署公寓大廈管理服務人公開申請表單",
+          "href": "https://www.nlma.gov.tw/ch/singlewindow/contact/16",
+          "note": "讀 G1／G2／G4 公開申請種類與申請主體，資料以匿名欄位替代。"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "勞動部職類與行業薪資",
+      "links": [
+        {
+          "label": "勞動部調查摘要｜薪資定義",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/post",
+          "note": "附錄（二）月薪母群、按月固定給付；年薪母群、計入及排除。合訂本附表註另列加班排除。"
+        },
+        {
+          "label": "勞動部 114 職類別薪資調查｜合訂本實體第 8 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=8",
+          "note": "以下依該頁原職類、行業欄及月年不同母體，案內金額均新臺幣。"
+        },
+        {
+          "label": "勞動部 114 職類別薪資調查｜合訂本實體第 30 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30",
+          "note": "以下依該頁原職類、行業欄及月年不同母體，案內金額均新臺幣。"
+        },
+        {
+          "label": "勞動部 114 職類別薪資調查｜合訂本實體第 33 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=33",
+          "note": "以下依該頁原職類、行業欄及月年不同母體，案內金額均新臺幣。"
+        },
+        {
+          "label": "勞動部 114 職類別薪資調查｜合訂本實體第 133 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=133",
+          "note": "以下依該頁原職類、行業欄及月年不同母體，案內金額均新臺幣。"
+        },
+        {
+          "label": "勞動部 114 職類別薪資調查｜合訂本實體第 135 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=135",
+          "note": "以下依該頁原職類、行業欄及月年不同母體，案內金額均新臺幣。"
+        },
+        {
+          "label": "勞動部 114 職類別薪資調查｜合訂本實體第 155 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=155",
+          "note": "以下依該頁原職類、行業欄及月年不同母體，案內金額均新臺幣。"
+        }
+      ]
+    }
+  ]
+}

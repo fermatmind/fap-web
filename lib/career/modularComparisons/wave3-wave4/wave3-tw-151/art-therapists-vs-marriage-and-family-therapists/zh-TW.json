@@ -1,0 +1,562 @@
+{
+  "pairId": "art-therapists-vs-marriage-and-family-therapists",
+  "locale": "zh-TW",
+  "title": "藝術治療師 vs 婚姻與家族治療師：想陪人用媒材表達，還是帶一家人談分工？",
+  "description": "在臺灣，藝術治療走媒材與創作歷程，伴侶諮商及家族治療處理關係互動。比較病房和諮商所分工、TRAT 與心理師執業資格，以及排班、派案和薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "孩子只想揉黏土，兩位照顧者卻還在爭誰該留在病房。你想先陪孩子用黏土說出難開口的事，還是安排一場會談，讓兩位照顧者把各自的壓力說清楚？在臺灣，前者可看床邊藝術治療與社福團體的媒材工作，後者可看伴侶諮商、親子會談與家族治療。兩條路都要受督導、重視同意與保密，交付物和職缺所需資格各有差別。",
+    "roleA": {
+      "badgeTitle": "藝術治療師",
+      "riasecLabel": "何倫 SAI",
+      "aliases": "藝術治療工作者、藝術治療方案人員",
+      "keywords": "媒材選擇、作品權限、床邊藝術治療"
+    },
+    "roleB": {
+      "badgeTitle": "婚姻與家族治療師",
+      "riasecLabel": "何倫 SIA",
+      "aliases": "可用伴侶諮商、家族治療搜尋專長。也能從醫院精神科的家庭諮詢與專科社工師職務入手。",
+      "keywords": "家庭系統、多人會談、關係互動"
+    },
+    "interviewBoundaryTitle": "先看機構要你交哪份紀錄",
+    "interviewBoundaryQuestions": [
+      "床邊班的媒材適用限制由誰確認？作品去留和使用權由誰記錄？",
+      "多人會談由誰媒合？若只有一位家庭成員願意談，誰可評估改為個別初談？"
+    ],
+    "riasecBoundaryNote": "何倫前三碼可用來比較助人、創作與探究活動的吸引力。可承接的服務仍依專業訓練、證書、法定範圍及機構授權。"
+  },
+  "topology": {
+    "title": "從第一次接觸到下一次服務",
+    "summary": "起點同是希望支持孩子與家庭。藝術治療先看當事人用哪種方式表達，家族治療重點是不同成員怎麼回應彼此。",
+    "ariaLabel": "兩軌從個案入口經過服務與紀錄再到下一步",
+    "leftZoneTitle": "藝術治療師",
+    "leftSteps": [
+      {
+        "title": "整理床邊條件",
+        "detail": "確認場域、可用時間、媒材適用性及要和護理團隊協調的事項。孩子可以挑材料，也可以不想做。"
+      },
+      {
+        "title": "跟著創作歷程",
+        "detail": "看當事人何時停手、加材料或邀請協助，並請當事人自己說明或示意作品的意思。"
+      },
+      {
+        "title": "留存歷程紀錄",
+        "detail": "把觀察、當事人原話、可再嘗試的媒材及可否使用作品分開記，交由有權的人複核。"
+      }
+    ],
+    "centerZoneTitle": "共同條件",
+    "upperBridge": {
+      "title": "服務前",
+      "line1": "以同意與合宜性確認能接觸的範圍。",
+      "line2": "涉及醫療收案時依院方入口。"
+    },
+    "lowerBridge": {
+      "title": "服務後",
+      "line1": "向受權同事交接最少所需資訊。",
+      "line2": "原作品、照片與完整會談原文各按權限處理。"
+    },
+    "rightZoneTitle": "婚姻與家族治療師",
+    "rightSteps": [
+      {
+        "title": "釐清初談入口",
+        "detail": "先問是個別、伴侶或親子需求，誰願意到場、實際來談的人有哪些。"
+      },
+      {
+        "title": "整理互動脈絡",
+        "detail": "從一段生活對話找出彼此怎麼接話，必要時畫家族圖，把確認過的關係與待核資訊分開。"
+      },
+      {
+        "title": "確認會談安排",
+        "detail": "與當事人確認能共同處理的目標和可接受的參與方式，依場域完成紀錄及後續安排。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "用八件工作差異挑職缺",
+    "summary": "同一職缺可能列藝術、伴侶與家族服務。看它真正派哪一類案、以什麼成果評估，以及服務時段如何安排。",
+    "roleAColumn": "藝術治療師",
+    "roleBColumn": "婚姻與家族治療師",
+    "expandButtonLabel": "展開 3 項",
+    "collapseButtonLabel": "收合進階對照",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "主要交付",
+        "roleA": "交的是媒材活動計畫與歷程紀錄。手指容易累、會被叫去做檢查的孩子，記錄重點可能是這次能自行挑選哪種材料、何時想停。成品好看與否對交付沒有決定性。",
+        "roleB": "交的是家庭脈絡、會談目標和後續安排。兩位照顧者對分工有不同說法，可以分別記錄所述內容與未確認之處，先把下一次能一起處理的議題說清楚。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具與材料",
+        "roleA": "紙張、畫筆、黏土或拼貼材料是表達媒介。實務還要管理作品與影像的保存，寫清照片、觀察或公開展示各自有沒有書面授權。",
+        "roleB": "家族圖可把關係與共同生活的脈絡放在一張紙上。初談表、時段表和會談紀錄用來區分聯絡、媒合、待核同意與已討論的目標。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "雇主與服務場域",
+        "roleA": "高雄榮總兒醫部有基金會合作的床邊方案，服務接在病房節奏上。基金會與社福團體也可能有團體服務，投遞時核案期、續辦條件及有無正式督導時數。",
+        "roleB": "松德院區由社工科開設家庭／親子諮詢門診，院方列精神科專科社工師及共同出席條件。社區諮商所可提供伴侶或家庭預約。查職缺時先看由哪個專業接案、要哪些人到場。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "病房服務可能被檢查或身體狀況中斷，媒材需攜帶、整理及管理；團體結束仍要回頭處理作品存放和督導紀錄。若想把作品拍照當作自己的創作成果，會直接碰上授權限制。",
+        "roleB": "多人會談要同時追蹤幾個人的情緒、接話與界線，還要接受有人臨時缺席或沒準備好的情況。家庭要共同排時段，也使晚間、假日和改期的成本值得先核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "學歷與轉行分水嶺",
+        "roleA": "美術教學的材料準備與空間安排可以帶進來，須再補藝術治療訓練、受督導直接服務及倫理。打算走學會認證，先拿預計修課、實習場域和督導計畫核入口。",
+        "roleB": "家族及伴侶的課程可以深化專長。要以諮商心理師執業，先核相關研究所主修、實習與學位能否報考，再處理國考、領證和登記；單有助人經驗無法替代。",
+        "defaultVisible": true
+      },
+      {
+        "id": "signoff",
+        "dimension": "紀錄及專業責任",
+        "roleA": "藝術治療的同意範圍、實際觀察與家屬所述分開留痕。有心理師、社工師或醫療人員共同服務時，法定紀錄和相應決定由合格並獲授權的人員處理。",
+        "roleB": "心理師執行業務需記錄服務情形與日期並保密。嘉義長庚的公開門診由精神科醫師門診評估收案；其他場域依當地機構規則安排。",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "服務案期與轉向",
+        "roleA": "病房方案可能跟著計畫年度，轉場到社福團體時要重看媒材動線、紀錄流向、個別照顧及團體帶領的比例。把可攜的能力寫成備案和觀察方法。",
+        "roleB": "醫療門診、諮商所與家庭教育各用不同入口。轉到教育方案可做方案規劃、家庭教育活動或資源連結，應依該職務的資格及服務界面投遞。",
+        "defaultVisible": false
+      },
+      {
+        "id": "overlap",
+        "dimension": "混合職缺怎麼辨認",
+        "roleA": "徵才寫可提供藝術治療，可能同時列在合作心理師的多種服務中。先比當季接案內容、可用場地與跨治療形式的督導。",
+        "roleB": "徵才寫伴侶專長，也可能派個別案或請你協助心理衛生推廣。請看單次及多人服務量怎麼排、核心工作和其他任務各占多少時間。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "病房服務結束，照顧者想改做家庭會談",
+    "summary": "以下為臺灣醫療合作場域的情境模擬，用來辨認專業角色和資料權限。",
+    "triggerLabel": "情境：",
+    "triggerBody": "孩子完成一次住院期間的創作，願意留下作品。單位接到一位照顧者的電話，詢問能否把照片給校方，並替兩位家長排共同會談。",
+    "triggerCaveat": "創作去留、照片傳送和參與會談須分開確認。情境假設無急迫危險，醫療或法律例外另依實際規定。",
+    "rows": [
+      {
+        "stage": "接到照片要求",
+        "roleLabel": "藝術治療師",
+        "tone": "roleA",
+        "verifiedFacts": "孩子願意讓作品留在原場域；對外傳送由一位照顧者提出。",
+        "openGaps": "拍照、教育使用與轉傳是否分別獲准；提出要求者的權限。",
+        "actionAndApproval": "藝術治療工作者記清請求及既有紀錄，交受權督導審閱。沒有足夠授權時，保管人維持原保存方式。"
+      },
+      {
+        "stage": "確認誰要一起談",
+        "roleLabel": "婚姻與家族治療師",
+        "tone": "roleB",
+        "verifiedFacts": "一位照顧者表示想來談，家庭分工是他提出的議題。",
+        "openGaps": "另一位是否願意加入、可採取何種聯絡方式、兒少的同意如何依規定處理。",
+        "actionAndApproval": "由受權心理師評估入口與適合性，承辦依確認的邀請方式行事。若涉及此院醫療收案，按院方流程請門診評估。"
+      },
+      {
+        "stage": "回填下一步",
+        "roleLabel": "藝術治療師",
+        "tone": "roleA",
+        "verifiedFacts": "只要服務狀態可核，就能交接是否需要聯繫、由哪個窗口接手。",
+        "openGaps": "哪類資料在最少必要範圍內、誰可閱讀。",
+        "actionAndApproval": "受權督導確認紀錄存取權，執行人回填收件角色、用途及處理時間，讓下一班看見待辦。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "何時可以往下排",
+    "recoveryAcceptanceCriteria": "有權限的督導確認同意範圍和紀錄可用，承辦取得正式的聯繫授權才往下排。第一次僅有單方願意接觸時，可依機構程序請合格人員評估初談，而共同會談留待參與情形明確。",
+    "defenseLayerNote": "交接欄只留聯繫方式、已確認的請求及待補條件。若下一位同事用不到原作品，就先讓作品留在有權限的保管處。"
+  },
+  "payAndCerts": {
+    "title": "薪資從聘用方式看，服務資格分開看",
+    "summary": "醫院方案、諮商所合作與家庭教育服務有不同的付費和准入方式。先抓收入風險，再看證照能做什麼。",
+    "salaryHeading": "臺灣調查提供職群基準",
+    "salaryBody": "勞動部 114 年職類別薪資調查完整報告表 3，全體工業及服務業「社工師、心理專業人員」為 5,055 人，114 年 7 月平均經常性薪資新臺幣 45,737 元，113 年全年薪資所得平均 64.9 萬元。表 18 醫療保健及社會工作服務業同職群為 5,052 人、45,716 元、64.8 萬元。同期的欄位和單位都一致，但兩張表是全體與行業切片，只有合併職群參照，沒有兩套精確職名數字，不能相減求職業薪差。月薪取 114 年 7 月底在職者，年薪取 113 年全年均在職者，均限全時受僱員工。調查不含政府機關、小學以上的公私立學校及兼職、自營人員，這些數字不能拿來估藝術治療接案或自營心理所的拆帳。\n\n按聘用方式可拆成三類。受僱月薪先看本薪、固定津貼與書面保證月數；藝術治療方案若按場次或時數結算，另拆備料、移動、會後紀錄及督導是否計費。合作心理師若按完成節數拆帳，要把對外收費、機構扣除項與個人實得分開，取消費和最低派案則按合約。\n\n把同城、同職級聘用條件換成年度固定所得，再另列保守的計件情境。分母用實際占用工時，把夜間空檔、交通、未計費紀錄和督導也列進去。接案者再標出自行負擔的材料與保險費用；門診費只反映服務定價，受聘者可用書面條件確認何時真正領到多少。",
+    "certs": [
+      {
+        "name": "台灣藝術治療學會認證 TRAT",
+        "officialScope": "屬學會專業認證，可依該會不同資格途徑申請。實習、督導、直接服務與心理衛生實務的佐證依路徑核對。",
+        "workplaceBoundary": "方案雇主可用來審查藝術治療準備。要以心理師身分服務仍須具相應國家資格及執業條件。",
+        "verificationTips": "選系前拿成績單和預計督導計畫詢問學會，並確認實習場域、直服時數與換證條件。",
+        "officialLinks": [
+          {
+            "label": "台灣藝術治療學會專業認證會員",
+            "href": "https://www.arttherapy.org.tw/post/post/data/arttherapy/tw/mamber_benefits/"
+          },
+          {
+            "label": "藝術治療學會認證審查細則",
+            "href": "https://www.arttherapy.org.tw/posts/tw/review__rule/"
+          }
+        ]
+      },
+      {
+        "name": "諮商心理師、臨床心理師",
+        "officialScope": "依《心理師法》核學位、主修及實習以取得應考資格，考試及格領相應證書後還須辦理執業登記及符合法定執業條件。",
+        "workplaceBoundary": "以家庭為服務對象時仍依實際執行者的業務範圍、收案程序與同意辦理。諮商心理師涉及法定須依醫師診斷及照會或醫囑的業務，仍應依其條件；有疑似法定情形應轉診。",
+        "verificationTips": "看學程和細則支持哪一種應考資格，再核執業處所、公會入會與新手在指定機構接受臨床實務訓練的規定。",
+        "officialLinks": [
+          {
+            "label": "《心理師法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020098"
+          },
+          {
+            "label": "《心理師法施行細則》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020101"
+          }
+        ]
+      },
+      {
+        "name": "家族訓練與家庭教育資格",
+        "officialScope": "婚姻與家族治療是本文的配對職名。以心理師身分執行業務須符合《心理師法》，醫院的家庭服務也有精神科專科社工師入口。家族治療訓練可作專長資料；家庭教育專業人員另有資格制度。",
+        "workplaceBoundary": "對家庭做教育推廣和依法執行心理師業務是不同工作，實務上看目標機構究竟聘你做哪一項。",
+        "verificationTips": "查徵才要求能否承做伴侶／家族個案、需要什麼督導與可接受的訓練證明，再核實屬於哪個服務入口。",
+        "officialLinks": [
+          {
+            "label": "沐光心理諮商所合作心理師徵才",
+            "href": "https://www.tcpu.org.tw/psychologist-continuing-education/job-seeking-information/2026-03-13-07-37-31.html"
+          },
+          {
+            "label": "《家庭教育法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0080050"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "薪資、排班和督導怎麼確認",
+    "interviewChecklistQuestions": [
+      {
+        "label": "排班",
+        "question": "晚間或週末有共同會談的時段嗎？改期留下的時段如何處理？"
+      },
+      {
+        "label": "授權",
+        "question": "我何時可以擬定媒材活動或共同會談目標，哪份紀錄需督導複核？"
+      },
+      {
+        "label": "成本",
+        "question": "到不同據點的交通、服務前準備和作品管理，哪些時數可列入薪資？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把想做的專業工作和能負擔的生活分開",
+    "summary": "下面兩欄可各自選。對媒材流程有把握，仍可以因頻繁跨點而換職缺；想做關係會談，也可以先找有督導且能維持作息的雇主。",
+    "skillsHeading": "想練的技能",
+    "skillsOptions": [
+      {
+        "id": "medium",
+        "track": "roleA",
+        "label": "設計媒材替代方案",
+        "summary": "想從教小朋友畫畫轉向支持孩子表達，可先練把同一項活動做出不同的材料選擇與退出條件。",
+        "interviewQuestions": [
+          "若孩子手部活動受限，單位讓你如何調整材料並記下調整原因？"
+        ]
+      },
+      {
+        "id": "sequence",
+        "track": "roleB",
+        "label": "聽出互動的接續",
+        "summary": "練把誰說了什麼、誰怎麼回應分開，保留各方版本與未證實的線索。",
+        "interviewQuestions": [
+          "多人會談的紀錄會如何複核互動事實和暫時假設？"
+        ]
+      },
+      {
+        "id": "consent",
+        "label": "看懂紀錄和授權",
+        "summary": "可以把參與、拍照、留存、教學與公開做成分欄，確認哪些資料可在角色之間傳遞。",
+        "interviewQuestions": [
+          "團隊對作品及會談錄音各自採用什麼書面同意？"
+        ]
+      }
+    ],
+    "conditionsHeading": "能接受的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "transport",
+        "track": "roleA",
+        "label": "帶材料到不同服務點",
+        "summary": "病房、團體室或社福據點可能有不同的收納、清潔與準備條件，交通也占工作時間。",
+        "interviewQuestions": [
+          "媒材由哪方出、在哪裡鎖存、跨點是否列進排班？"
+        ]
+      },
+      {
+        "id": "multi",
+        "track": "roleB",
+        "label": "配合多人時段和情緒強度",
+        "summary": "想像週末安排只為讓一家人到齊，卻有人改期；再確認自己能接受的可用工時及空檔。",
+        "interviewQuestions": [
+          "督導有固定時段嗎？高衝突或合宜性存疑的案由誰協助接回？"
+        ]
+      },
+      {
+        "id": "paid",
+        "label": "把督導和行政工時列進來",
+        "summary": "初期派案較少時仍可能要繳督導費，受聘和合作的現金流會呈現不同風險。",
+        "interviewQuestions": [
+          "督導、備料、寫紀錄和未到場時間如何計入報酬或費用？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "床邊班的媒材適用限制由誰確認？作品去留和使用權由誰記錄？",
+      "多人會談由誰媒合？若只有一位家庭成員願意談，誰可評估改為個別初談？"
+    ],
+    "crossTrackNote": "用各自選到的題目核對讀到的職缺。若兩條路都想試，先各挑一份招募公告，看能否指出一項核心交付與一個正式複核角色。",
+    "offlinePrintHint": "帶走的求職筆記只寫任務、工作條件和要問的問題，保留範例時用公開材料和空白模板。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘分清作品用途和會談入口",
+    "summary": "用公開專業規範辨認兩種工作交付，任選一軌，五分鐘寫一張交接單。紙上作答即可，無須找個案或接觸病房。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "台灣藝術治療學會執業與倫理準則",
+        "href": "https://www.arttherapy.org.tw/posts/tw/ethical_rules",
+        "note": "參見個案作品及保密兩節。"
+      },
+      {
+        "label": "國泰綜合醫院家族治療衛教",
+        "href": "https://www.cth.org.tw/public/news/57/202e1383e86e18645ee50b00c68da696.pdf#page=1",
+        "note": "參見家人不願意共同來談的說明。"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummary": "公開資料摘要。學會把拍攝個案作品與公開展示列為個別的書面授權情境；家族治療衛教說明一人可先詢問會談，再正式邀請其他成員。\n\n同一晚的情境模擬。四件作品的作者皆同意參與，只有一件另有拍照書面授權，沒有作品有公開授權。另一端，預計來談的兩位家長只到一位，缺席家長未回覆，法定代理權待核。\n\n兩軌均由有資格且有閱覽權限的督導確認後續，承辦按核准範圍執行。電話來問、現場來談和可使用作品是三件事。",
+    "taskA": {
+      "title": "A 軌寫作品交接",
+      "instruction": "各算可拍與可展出件數，用總件數作分母。列兩種用途的處理方式，寫下誰確認哪一件能拍，並交代公開展示的下一步。"
+    },
+    "taskB": {
+      "title": "B 軌寫會談交接",
+      "instruction": "以預計人數計算實到比例，標出缺席者意願與法定代理權的已知程度。寫誰確認下一步、誰依確認結果聯繫，並區分初談和共同會談。"
+    },
+    "rubricTitle": "核對交付",
+    "rubricHeading": "共用與各軌檢核",
+    "rubricPassRule": "選一軌作答，通過共用及所選軌的所有評分條件。",
+    "rubricItems": [
+      "共用：要分清已確認事項、尚待查證的權限與適用的分母。",
+      "共用：由受權督導確認，承辦依核准範圍執行或暫緩。",
+      "A軌：算出可拍及可展示件數，說明公開展出條件。",
+      "B軌：算出實到人數，說明缺席者意願、法定代理權和兩種會談入口。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "確認四件作品只同意參與，其中一件已有拍照授權，可拍一件比四件；有公開授權零件比四件。作品留在本處。受權督導確認單件用途與保存方式後，承辦按授權只拍那件。公開展出暫緩，先核有權同意的人及個別的書面展出授權，留存查核結果。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "兩位預計到場中來了一位，實到一比二。缺席者意願和法定代理權仍未確認，保留為待查。受權督導核對可提供的初談方式，承辦按核准的方式回覆已來的人。共同會談先緩排，等參與者意願、聯繫方式及需查的同意條件明確再安排。"
+  },
+  "tools": {
+    "title": "依你現在卡住的決定，挑一個工具",
+    "summary": "從媒材創作或家庭會談的吸引力出發，也可以直接做職缺的下一步。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "整理興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "accent",
+        "title": "先釐清你願意多做的活動",
+        "description": "把探索媒材、陪伴、訪談和研究拆成不同興趣活動，用六向度整理優先順序。",
+        "purposeHint": "正在選系或第一次看到兩種工作。",
+        "ctaLabel": "開始職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核對工作方式",
+        "meta": "費馬職業測驗 94 題",
+        "tone": "roleB",
+        "title": "核對你在意的合作與時段",
+        "description": "先看職業測驗的工作方式與條件題型。目前作答頁與完整興趣報告範例使用簡體中文。",
+        "purposeHint": "已有興趣方向，想補核工作方式。",
+        "ctaLabel": "查看職業測驗入口",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "縮小比較名單",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "把兒童或家庭服務的相鄰職放在一起",
+        "description": "例如改看心理健康支持職與藝術治療工作，找出個別初談、媒材與轉介的差異。",
+        "purposeHint": "名單上還有一對容易混淆的職缺。",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下求職行動",
+        "meta": "職涯探索工作表",
+        "tone": "neutral",
+        "title": "留下一個能在面試核實的疑問",
+        "description": "把想看的紀錄、可接受的時段和要向誰確認，整理成求職行動。",
+        "purposeHint": "正在看機構或準備投遞。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "藝術治療工作者職業檔案",
+        "href": "/zh-TW/career/jobs/art-therapists"
+      },
+      {
+        "label": "婚姻家庭諮商相關人員職業檔案",
+        "href": "/zh-TW/career/jobs/marriage-and-family-therapists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "how-choose",
+      "question": "喜歡畫畫，也對伴侶諮商有興趣，應從哪種實習開始？",
+      "answer": "想看當事人怎麼藉材料表達，先找能觀察媒材選擇與歷程紀錄的受督導機會。想學多人如何一起談，找會講清家庭會談適合性及初談分工的學程。試讀兩份不同的公開招募，圈出每份由新人協助的第一個真實任務，可比用機構名稱猜工作更貼近職缺。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "藝術治療按場、心理師按節，受僱月薪怎麼一起比？",
+      "answer": "先把有保障的收入和有案才拿到的部分分表。方案可拆基本酬勞、實際場次、備料與移動費；合作心理師先扣場地或行政成分，再按可結算節數估收入。定級看單位是否把獨立規劃媒材、主持多人會談、受督導時數或相應執照列入調薪。若職缺只補備品或排班，檢查有沒有在受督導下接觸歷程紀錄或會談交接的安排。用同城同級的聘用條件對齊稅前口徑、保證量、不可收費工時、休假、通勤和自行負擔的督導費，再比較淡旺情境。"
+    },
+    {
+      "id": "license",
+      "question": "TRAT 和諮商心理師能用同一個碩士課程準備嗎？",
+      "answer": "要分開檢查課程和實習能否同時滿足兩條路。藝術治療認證由學會依不同資格途徑審查；諮商心理師的基本應考條件包含認可研究所的主修、碩士以上學位及符合規定的實習。選校前拿到兩邊書面的課程、督導和實習認列說明，避免修完才發現時數或實習內容只能算一邊。"
+    },
+    {
+      "id": "family-education",
+      "question": "家庭教育中心的工作和家族治療可以一起找嗎？",
+      "answer": "可以一起看招募，投遞前依交付物分流。做親職講座、家庭教育活動和資源轉介，可看教育推廣與社福方案。若職缺是要接多人會談並依法提供心理師業務，就核相應資格、登記及專業責任。混合職要把教育和專業服務的交付時間拆開看。"
+    },
+    {
+      "id": "portfolio",
+      "question": "面試能放過去做過的作品照或家族圖嗎？",
+      "answer": "優先用空白紀錄與自己寫的情境模擬。就算作品沒有姓名，圖像、家庭關係和服務背景仍可能讓人認得當事人。學會的作品準則分開處理拍照、教學和公開用途。若單位要求帶例子，可帶一份自己做的媒材替代設計或空白的家族會談交接欄位。"
+    },
+    {
+      "id": "transfer",
+      "question": "有美術、特教或社福經驗，轉職從哪裡補？",
+      "answer": "已有帶活動經驗，就先核實習是否能提供備料之外的歷程觀察、紀錄與專業督導。擅長陪家長討論教養，也可以先做家庭教育或社福支持；若決定以心理師執業，要把就學、實習、國考和執業登記列成時間表，連同轉職期間的可工作時段一起估算。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年，AI 和試算表能替兩種工作做什麼？",
+      "answer": "用核准流程，Excel 的 COUNTIF 可以先計算沒有個案識別資訊的耗材或時段欄位；文字工具也可從空白資料整理會議模板或欄位。作品影像和逐字稿有另外的同意與存取限制。媒材安全、作品使用同意、參與適合性、是否轉介與最後紀錄，都由有資格及權限的人核實。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "art",
+      "title": "藝術媒材、督導與作品權利",
+      "links": [
+        {
+          "label": "高雄榮總：兒童病房中的藝術治療",
+          "href": "https://wwwfs.vghks.gov.tw/001/VghksUploadFiles/273/relfile/13805/136793/17.%E7%95%AB%E8%A9%B1%E7%99%82%E5%BF%83%E2%80%94%E5%85%92%E7%AB%A5%E7%97%85%E6%88%BF%E4%B8%AD%E7%9A%84%E8%97%9D%E8%A1%93%E6%B2%BB%E7%99%82.pdf#page=1"
+        },
+        {
+          "label": "瑞信基金會創造性藝術治療",
+          "href": "https://www.raising.org.tw/OnePage.aspx?id=21&mid=42"
+        },
+        {
+          "label": "藝術治療學會：什麼是藝術治療",
+          "href": "https://www.arttherapy.org.tw/posts/tw/what_is_art_therapy/"
+        },
+        {
+          "label": "台灣藝術治療學會執業與倫理準則",
+          "href": "https://www.arttherapy.org.tw/posts/tw/ethical_rules"
+        },
+        {
+          "label": "台灣藝術治療學會專業認證會員",
+          "href": "https://www.arttherapy.org.tw/post/post/data/arttherapy/tw/mamber_benefits/"
+        },
+        {
+          "label": "藝術治療學會認證審查細則",
+          "href": "https://www.arttherapy.org.tw/posts/tw/review__rule/"
+        },
+        {
+          "label": "藝術治療認證督導辦法",
+          "href": "https://www.arttherapy.org.tw/posts/tw/supervisormethod/"
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "title": "臺灣家族服務、用人與專業資格",
+      "links": [
+        {
+          "label": "國泰綜合醫院家族治療衛教",
+          "href": "https://www.cth.org.tw/public/news/57/202e1383e86e18645ee50b00c68da696.pdf#page=1"
+        },
+        {
+          "label": "成大醫院精神部家族治療與家庭諮商",
+          "href": "https://psy.hosp.ncku.edu.tw/p/404-1098-259453.php"
+        },
+        {
+          "label": "臺北市立聯合醫院松德院區家族治療",
+          "href": "https://tpech.gov.taipei/mp109201/News_Content.aspx?n=86F3259FB2239188&s=071C8D5E33B11452&sms=F761433975E2FD9A"
+        },
+        {
+          "label": "嘉義長庚家族治療門診",
+          "href": "https://register.cgmh.org.tw/Department_WEEK/6/63600G"
+        },
+        {
+          "label": "旭立文教基金會諮商服務",
+          "href": "https://www.shiuhli.org.tw/counseling/service"
+        },
+        {
+          "label": "沐光心理諮商所合作心理師徵才",
+          "href": "https://www.tcpu.org.tw/psychologist-continuing-education/job-seeking-information/2026-03-13-07-37-31.html"
+        },
+        {
+          "label": "《心理師法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020098"
+        },
+        {
+          "label": "《心理師法施行細則》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020101"
+        },
+        {
+          "label": "《家庭教育法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0080050"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "臺灣薪資調查與軟體功能",
+      "links": [
+        {
+          "label": "勞動部調查口徑",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "114 年調查全體工業及服務業表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=31"
+        },
+        {
+          "label": "114 年調查醫療保健及社會工作服務業表 18",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=164"
+        },
+        {
+          "label": "Microsoft Excel COUNTIF",
+          "href": "https://support.microsoft.com/zh-tw/excel/get-started/use-the-countif-function-in-microsoft-excel"
+        }
+      ]
+    }
+  ]
+}

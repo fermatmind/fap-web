@@ -1,0 +1,611 @@
+{
+  "pairId": "electrical-engineers-vs-wind-turbine-service-technicians",
+  "locale": "zh-TW",
+  "title": "電機工程師 vs 風力發電機組維護技術員：維護工單已收，還缺哪些驗收證據",
+  "shortTitle": "電機工程師 vs 風力發電機組維護技術員",
+  "description": "用匿名維護交班的記錄、覆核和驗收比較電機工程師與風機維護技術員。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "M32 維護交班封面裡，工單 W6 和電氣介面表 J4 已收。J4 的適用覆核、正式驗收、結案及恢復均待查。電機工程師從版次、需求和書面證據判是否需補評估，風機維護技術員把現有工單、領料與待證狀態交下一班。偏設計可以看是否主責變更判讀；偏維護可問有多少班次在外、紀錄範圍以及誰可結案。",
+    "roleA": {
+      "badgeTitle": "電機工程師",
+      "riasecLabel": "何倫 RIC",
+      "aliases": "電氣設計、電機系統工程師",
+      "keywords": "電氣介面、設計覆核、驗收依據"
+    },
+    "roleB": {
+      "badgeTitle": "風力發電機組維護技術員",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "風機技術員、離岸運維技術員",
+      "keywords": "工單、領料、班次交接"
+    },
+    "interviewBoundaryTitle": "如果喜歡寫設計判斷，還是想把一班工作交清楚",
+    "interviewBoundaryQuestions": [
+      "會查到電氣介面的書面限制和原核可、能提出差異嗎？",
+      "實際輪班、在外住宿及訓練時間、結案證據各按哪份規定？"
+    ],
+    "riasecBoundaryNote": "何倫前三，電機工程師是實作、研究、事務，獨立 RIC；風機維護技術員是實作、事務、研究，獨立 RCI。實作興趣相近，可以用對設計證據或已做工作紀錄的偏好，分辨兩項責任。"
+  },
+  "topology": {
+    "title": "工單回報與設計覆核各有回執",
+    "summary": "先核什麼文件已存在、什麼已獲批准。工單上的一個已回報欄不能直接當全機組或電氣驗收。",
+    "ariaLabel": "電機工程師與風力發電機組維護技術員的工作交接",
+    "leftZoneTitle": "電機工程查適用版",
+    "leftSteps": [
+      {
+        "title": "找介面原件",
+        "detail": "從設計資料及更改記錄查工單對到的介面範圍。若要補驗收，先說缺哪份批准、適用哪一版。"
+      },
+      {
+        "title": "標工作分界",
+        "detail": "把是否需要補相依文件交主管看，電氣設計不從技術員的領料或工時欄推斷。"
+      },
+      {
+        "title": "交電機備忘",
+        "detail": "公司內部由有權對口核覆核範圍。依法屬設計及監造的事項，按適用科別、委託、人員資格留證。"
+      }
+    ],
+    "centerZoneTitle": "M32 維護交班封面",
+    "upperBridge": {
+      "title": "共同工單",
+      "line1": "各保留資料持有人",
+      "line2": "不能用一邊回文代填另一邊"
+    },
+    "lowerBridge": {
+      "title": "待查責任",
+      "line1": "先回報已知欄",
+      "line2": "正式驗收仍等原回執"
+    },
+    "rightZoneTitle": "維護技術員查當班紀錄",
+    "rightSteps": [
+      {
+        "title": "核工單是否齊全",
+        "detail": "辨識實際收到的工單、工時及已讀回的欄，附件未到寫待補。能否交班由值班主管依規則決定。"
+      },
+      {
+        "title": "找適用的核可",
+        "detail": "這班負責的交班和正式結案有不同資訊來源。把班務核可與驗收回執分欄，雇主規定的現場授權各自依書面。"
+      },
+      {
+        "title": "交給下一班窗口",
+        "detail": "只回覆能從原件查到的資訊，把缺件、查證對口、回覆時間標在同一頁，不補猜紀錄。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列比設計與風機維護",
+    "summary": "前五列看出件、證據、工具、放行、協作。展開 2 列看入行及輪班代價。",
+    "roleAColumn": "電機工程師",
+    "roleBColumn": "風力發電機組維護技術員",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合入行與工作代價",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "日常交付物",
+        "roleA": "交電氣介面表、設計變更說明與適用版證據。遇改版要追它到底影響哪個交件。",
+        "roleB": "交工作單、工時、耗材及待處理事項。從團隊分配負責定期維護或服務回報，典型雇主有各自訓練。",
+        "defaultVisible": true
+      },
+      {
+        "id": "proof",
+        "dimension": "什麼算有證據",
+        "roleA": "設計依據、有權主管書面覆核、適用圖號和可追的走查附件。紀錄應該能回來源而非只看摘要。",
+        "roleB": "工單、領料或附件都可各自證明一欄。結案及設備恢復另找回執與權責人，不從欄位已填外推。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "工作工具",
+        "roleA": "公司文件系統、電氣設計資料庫、變更單、介面責任表，需知道查閱權及原檔位置。",
+        "roleB": "維護管理系統、排班表、領料憑證與工單回報。不同雇主的代碼及授權可能不同，面談要求匿名示例。",
+        "defaultVisible": true
+      },
+      {
+        "id": "limits",
+        "dimension": "誰准用及簽署",
+        "roleA": "電機主管可核內部比對備忘。法定設計監造按《電業法》適用案型與有效技師資格，工作說明與驗收不是同一權限。",
+        "roleB": "依雇主工作授權記錄並交班，依法需發電業擬定及後續維護、修繕和報核的義務由適用業者負責。",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "通常交給誰",
+        "roleA": "同設備、系統、維護及專案窗口核驗。需要重開覆核時，交差異問題、依據頁及可回答的人。",
+        "roleB": "同班友、領料窗口、維運主管、案主或固定驗收窗口合作。接班人能否重開這張單是品質的一部分。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行與作品",
+        "roleA": "按電機相關學經歷及交件責任看聘缺。可帶一頁設計差異表，說明什麼要工程主管另核。執業另看法定資格。",
+        "roleB": "Vestas 臺中職缺列技術背景或相關兩年經驗、英文及有效駕照；該公司的招募條件供查面談。",
+        "defaultVisible": false
+      },
+      {
+        "id": "pressure",
+        "dimension": "工時與工作代價",
+        "roleA": "跨區案件及日夜時差可能使設計覆核碎片化，補報告要擠出時間。能否輪替和回補依團隊。",
+        "roleB": "工作紀錄、工具與備件管理牽動班交。依雇主問住宿、交通、候船及改期工時是否給付。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "W6 工單已收，正式驗收仍待證",
+    "summary": "同一封面要讓接手人看到不同證據能說到哪裡。缺的不得由另一張單代填。",
+    "triggerLabel": "交接時間：",
+    "triggerBody": "07:40 收到 M32。W6 有工單紀錄，領料附件未到。介面文件 J4 已收，沒看到適用覆核或正式驗收回執。",
+    "triggerCaveat": "08:05 為紙面追件；這班只有內部交接，正式驗收、結案及恢復狀態都未獲證。",
+    "rows": [
+      {
+        "stage": "版本與適用覆核",
+        "roleLabel": "電機工程師",
+        "tone": "roleA",
+        "verifiedFacts": "J4 有收件文號。",
+        "openGaps": "找電氣介面持有人問 J4 是否有適用覆核。",
+        "actionAndApproval": "電機主管核備忘並由電機承辦登錄。"
+      },
+      {
+        "stage": "工單與領料待證",
+        "roleLabel": "風力發電機組維護技術員",
+        "tone": "roleB",
+        "verifiedFacts": "W6 已有工單紀錄。",
+        "openGaps": "領料附件未到，找物料窗口。",
+        "actionAndApproval": "值班維運主管核回覆範圍，由維護技術員依核可回報。"
+      },
+      {
+        "stage": "各留未獲證狀態",
+        "roleLabel": "交接窗口",
+        "tone": "roleA",
+        "verifiedFacts": "M32 為同一班的內部交件。",
+        "openGaps": "驗收、結案、恢復無原件。",
+        "actionAndApproval": "收到下一份證明再記時間與批准。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "同一班核三個狀態",
+    "recoveryAcceptanceCriteria": "接手者能查工單原件、適用範圍、下一個持有人和正式驗收回執。交班時間不改成結案日。",
+    "defenseLayerNote": "全是匿名文書練習，不提供實機、海事、電網或高處工作的操作。"
+  },
+  "payAndCerts": {
+    "title": "風機維護的排班與工程職值班各怎樣計",
+    "summary": "表中統計的是寬職類，許多維護技術員由設備商或外包受僱，兩個公司樣本無職缺薪額。",
+    "salaryHeading": "對照全體及電力供應業同組",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本。人數與當月平均經常性薪資取 114 年 7 月底在職全時受僱者；平均全年薪資所得取 113 年全年均在職的全時受僱者，包括薪資扣繳憑單的給付總額及法定不列入薪資課稅的退撫提撥。表 3 電機、電子工程師 143,816 人，月平均新臺幣 75,649 元、年平均 140.6 萬元；電力、電子、資通訊設備裝修人員（含水電工）150,806 人，月平均 42,990 元、年平均 65.2 萬元。表 6 電力供應業子欄，同兩職類分別為 4,396 人、月平均 64,172 元、年平均 111.6 萬元，以及 10,751 人、月平均 60,107 元、年平均 104.8 萬元。電力供應業寬組不能換成單一離岸維護或電機設計行情，更無法由相減推算同縣市兩職薪差。調查排除金門、連江、公共行政業、國防部所屬軍事機關工廠、免辦工商登記的團體福利社或消費合作社、學校實習場所、救濟機關習藝所與監獄人犯作業場所等，也不含部分工時、無酬家屬、自營作業者及未支薪雇主。\n\n工程職問本薪、專案津貼、跨區覆核與簽證責任給付。維護職問基本薪、全時或班制，另問海勤、交通、夜班、延後返程和待命。Vestas 臺中離岸維護職缺列工作紀錄、材料和備件管理，當期公告未列具體薪額或排班。面談請核額外工時及條件津貼的書面規定。\n\n月年採不同統計期間及在職條件。對齊同縣市、同職級及同聘型，把書面保底年額除以全年約定工時。再把候船、必要訓練、夜班與備班列實際投入欄；費用報銷和非固定的出勤津貼分開。",
+    "certs": [
+      {
+        "name": "電機設計監造及技師資格",
+        "officialScope": "《電業法》所定範圍內，依法登記執業之電機技師或相關專業技師負責設計與監造；範圍外由電機技師或電器承裝業辦理。工程僅供該政府機關或公營事業機構自用時，可由該機關或機構內依法領有電機或相關專業技師證書的人員辦理設計及監造。",
+        "workplaceBoundary": "一般須領有技師證書，且具符合規定的二年以上專任服務年資，並領有效執業執照及加入該科技師公會。檢覈或全部、部分科目免試及格的法定例外只排除年資限制。",
+        "verificationTips": "問實際委託、科別及有效執照，技師簽署和手上工單的核對分開。",
+        "officialLinks": [
+          {
+            "label": "全國法規資料庫《技師法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=J0030022",
+            "note": "依第 5、7、8、13、16、24 條查技師證書、年資、執業方式、科別、簽署及公會。"
+          },
+          {
+            "label": "全國法規資料庫《電業法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0030011&flno=61",
+            "note": "第 61 條區分規定工程範圍內外；僅供政府機關或公營事業機構自用時，得由其內依法持相應技師證書的人員辦理設計及監造。"
+          },
+          {
+            "label": "電業設備及用戶用電設備工程設計及監造範圍認定標準",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=J0130020",
+            "note": "第 4 條將風力發電機組支撐結構工程列入適用範圍，第 5 條另定用戶用電設備工程。"
+          }
+        ]
+      },
+      {
+        "name": "發電業維護、場所專任及離岸聘用",
+        "officialScope": "《電業設備檢驗維護辦法》要求發電業及輸配電業在適用竣工查驗前擬定檢驗維護項次、數量、標準及週期送核，併網後定期維護紀錄至少保留至設備停止使用；結果不符核定標準應即修繕，逾一個月無法完成須提改善說明報中央主管機關核定。",
+        "workplaceBoundary": "裝有電力設備的受電場所，特高壓置高級電氣技術人員，高壓置中級。低壓契約容量達 50 瓩且裝有電力設備的工廠、礦場或供公眾使用建築物置初級。高級資格可用電機技師或規則列舉的甲級技術士，中級可用甲種電匠、指定乙級或高級資格。初級可用乙種電匠、指定丙級或上級資格。用電場所按規定置專任或委託合格檢驗維護業並辦登記。發電業檢驗維護另有規定。離岸技術員受僱由雇主查學經歷、訓練及授權。GWO 是產業訓練，不是臺灣各風電職通用執照。",
+        "verificationTips": "核用人單位屬發電業、設備商或外包，並詢問雇主採用的訓練、班務授權及有無另兼具名法定責任。",
+        "officialLinks": [
+          {
+            "label": "電業設備檢驗維護辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130083",
+            "note": "第 5 至 7 條查發電業及輸配電業送核的項次、數量、標準與週期，維護紀錄及不符標準後的改善責任。"
+          },
+          {
+            "label": "用電場所及專任電氣技術人員管理規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130071",
+            "note": "第 5 至 7 條屬用電場所的配置或委託、個人級別資格和登記。"
+          },
+          {
+            "label": "Vestas 臺中離岸維護職缺",
+            "href": "https://careers.vestas.com/job/Taichung-City-Offshore-Service-Technician-TPC2-Taiw/1460564933/",
+            "note": "臺中職缺 81094，2026-11-25 刊登。工作紀錄、材料和備件管理可對照。不公布具體薪額與排班。"
+          },
+          {
+            "label": "能源署高雄離岸風電訓練公告",
+            "href": "https://ea01.moeaea.gov.tw/e0408/page/news/show.aspx?num=76",
+            "note": "歷史公告用以確認產業訓練採用 GWO。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談先問具名責任和一個班次",
+    "interviewChecklistQuestions": [
+      {
+        "label": "工程",
+        "question": "介面適用覆核誰簽、實際上會查哪些依據？"
+      },
+      {
+        "label": "維護",
+        "question": "原工單範例可看哪些欄，誰能關閉一單？"
+      },
+      {
+        "label": "給付",
+        "question": "哪張聘書寫了班制、返程及待命工時？"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜M32 維護交班封面",
+    "summary": "任選一軌，寫能依封面查回原件的待證簡報。只需題面代號與角色，不接觸任何設備。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "電業設備檢驗維護辦法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130083",
+        "note": "第 5 至 7 條查發電業及輸配電業送核的項次、數量、標準與週期，維護紀錄及不符標準後的改善責任。"
+      },
+      {
+        "label": "Vestas 臺中離岸維護職缺",
+        "href": "https://careers.vestas.com/job/Taichung-City-Offshore-Service-Technician-TPC2-Taiw/1460564933/",
+        "note": "臺中職缺 81094，2026-11-25 刊登。工作紀錄、材料和備件管理可對照。不公布具體薪額與排班。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "共用｜07:40 的 M32 已收到 W6 工單和 J4 介面表。只准內部交班，正式驗收、結案及恢復均未獲證。\n\nA 軌｜08:05 電機承辦問電氣介面持有人，J4 適用覆核未見。電機主管核備忘，電機承辦依核可登錄。\n\nB 軌｜08:05 維護技術員向物料窗口追未到的領料附件。值班維運主管只核交班回覆範圍，維護技術員依核可回報。",
+    "taskA": {
+      "title": "A 軌寫介面備忘",
+      "instruction": "寫已收與適用待證，列原持有人及登錄權限。"
+    },
+    "taskB": {
+      "title": "B 軌寫當班回報",
+      "instruction": "寫工單、領料和本輪的回覆範圍。"
+    },
+    "rubricTitle": "任選一軌核四格",
+    "rubricHeading": "分清有工單、已交班及驗收",
+    "rubricPassRule": "先核兩個共用條件，再核本軌兩個條件。",
+    "rubricItems": [
+      "共用：M32 只內部交班，正式驗收、結案、恢復未獲證。",
+      "共用：08:05 載明選軌主管核、原指定承辦依核可回報或登錄。",
+      "A軌：已收 J4，適用覆核未見。",
+      "A軌：請電氣介面持有人查 J4 的覆核原件。",
+      "B軌：已收 W6，領料附件未到。",
+      "B軌：向物料窗口追附件，維運主管只核交班回覆範圍。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "M32 已收 J4 介面表，手上沒有適用覆核。八點零五分由電機承辦請電氣介面持有人查 J4 的原覆核，把可查文件和待證適用性分欄。電機主管核備忘後，電機承辦依核可登錄。這次只在內部交班，正式驗收、結案及恢復均未獲證，留待有權窗口回覆。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "M32 有 W6 工單，未收到領料附件。八點零五分由維護技術員向物料窗口追領料證明，工單收件時間照原件記。值班維運主管只核交班回覆範圍，維護技術員依核可回報。這份紙件只交內部，正式驗收、結案及恢復都未獲證，後一班應保留這三欄。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週完成匿名維護證明薄",
+    "summary": "讀發電設備維護辦法及兩家公開免登入原徵才的文件欄。紙面另外設工時、領料、回覆等值，不需實際設施。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "電機證據索引",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "借電業設備檢驗維護辦法的項次、數量、標準、週期。離線用紙面項次 J7 二筆、J8 一筆，標兩格標準待證及兩種資料來源。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀認定標準的責任分流。離線列「設計面核可待查」、「工單已收」，分配電機主管甲和維運主管乙，畫兩線證據。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "加第二份合成介面表 K5，只有內部覆核，正式回執未見。按電業設備檢驗維護辦法的證明欄，寫只內閱與待批准兩格。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交一頁比較 J7、J8 和 K5 的文件用途與各自核准，請同學指出哪份可供內閱及哪一欄還需對口。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "維護工單交班",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀 Vestas 臺中職缺 81094 的工作紀錄與材料、工具及備件管理。填兩班各 6 與 8 小時的合成紀錄，只有第二班有領料附件。標已收、待追和回報對口。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "借 Vestas 職缺的工作紀錄要求。離線工作卡 W9 註已收、物料窗口回覆未到，交版本與待補，不填項次已完成。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀《電業設備檢驗維護辦法》第 5 至 7 條的項次、數量、標準、週期；能源署 1-14 索引作延伸。離線用兩份匿名紙面項次，都沒有標準回覆，交接標目前只供內閱。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交兩班紀錄、材料附件及待證欄，給同學一張「已見紀錄但無正式驗收」的回覆。請他找每個可用欄與需誰核。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "用匿名工單問錄用條件",
+    "summary": "先查職缺想你判設計，還是值守後交一份能讓接班人重查的工單。",
+    "skillsHeading": "可用作品證明的能力",
+    "skillsOptions": [
+      {
+        "id": "input",
+        "track": "roleA",
+        "label": "能核介面與依據",
+        "summary": "用兩個版次寫可追的對照。",
+        "interviewQuestions": [
+          "實際職缺要提出設計評估嗎？"
+        ]
+      },
+      {
+        "id": "authority",
+        "track": "roleA",
+        "label": "能列批准權",
+        "summary": "查原簽署與適用範圍，而非口頭傳達。",
+        "interviewQuestions": [
+          "主管核內件、技師核法定件誰各自留證？"
+        ]
+      },
+      {
+        "id": "paper",
+        "track": "roleB",
+        "label": "能交維護工單",
+        "summary": "保留工時、領料、附件及回覆。",
+        "interviewQuestions": [
+          "能接觸到原工單還是只填摘要？"
+        ]
+      },
+      {
+        "id": "proof",
+        "track": "roleB",
+        "label": "能查正式結案",
+        "summary": "區分下班回覆與驗收回執。",
+        "interviewQuestions": [
+          "外部回覆未到可做哪些內部事？"
+        ]
+      }
+    ],
+    "conditionsHeading": "可接受的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "diff",
+        "track": "roleA",
+        "label": "可接受跨區設計覆核",
+        "summary": "問交件高峰與時差班。",
+        "interviewQuestions": [
+          "值班或設計外勤給付何時生效？"
+        ]
+      },
+      {
+        "id": "rotate",
+        "track": "roleB",
+        "label": "能配合班制及在外",
+        "summary": "問是否長駐、如何換班、何時輪休。",
+        "interviewQuestions": [
+          "候船、延遲及臨時補班怎麼計？"
+        ]
+      },
+      {
+        "id": "train",
+        "track": "roleB",
+        "label": "有訓練時間及計畫",
+        "summary": "核雇主採用訓練及維持條件。",
+        "interviewQuestions": [
+          "公司是否安排時間及費用？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請對方說明最近一次能給誰看的匿名工作紀錄、管理權限與收尾。"
+    ],
+    "crossTrackNote": "兩職持不同原件，正式放行依承辦窗口的證明。",
+    "offlinePrintHint": "圈工單欄、介面欄和一項加給。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "查實作及研究的偏好",
+        "description": "比較設計材料與維護文書的工作興趣。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "比較兩種工作節奏",
+        "description": "把設計時限、輪休和出差列成偏好。目前作答頁及完整興趣報告範例使用簡體中文。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "找其他工程職組合",
+        "description": "從工作責任接續探索。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留下費用和授權問題",
+        "description": "寫可用原件、誰核回覆及工時。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "電機工程師職業檔案",
+        "href": "/zh-TW/career/jobs/electrical-engineers"
+      },
+      {
+        "label": "風力發電機組維護技術員職業檔案",
+        "href": "/zh-TW/career/jobs/wind-turbine-service-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "role",
+      "question": "維護技術員和電機工程師會看同一張工單嗎？",
+      "answer": "會共用工單封面及交接欄，工程師追設計依據和介面適用，維護技術員保留已做紀錄、領料、工時及還需補的附件。不同公司角色可能由同一人兼，但批准依書面。"
+    },
+    {
+      "id": "pay",
+      "question": "風機維護的月薪怎麼和電機職比？",
+      "answer": "先問本薪範圍、固定津貼、海勤和輪班。問定級依維護職等、技能年資或可否獨立承擔設計責任，查調薪時間。拿一張匿名退回工單核可看原件、提出修正及跟到驗收，辨認只轉單職。對齊同縣市職級聘型，以保底年額除全年約定工時。"
+    },
+    {
+      "id": "qual",
+      "question": "有 GWO 就能作為法定技師簽署嗎？",
+      "answer": "GWO 是離岸風電常見的產業訓練類型，證明與適用項次由雇主查核。法定電機技師須另按證書、服務年資或例外、有效執照、業務科別及公會。用電場所有專任要求時再查任用及登記。"
+    },
+    {
+      "id": "proof",
+      "question": "工單回報後就可填驗收或恢復嗎？",
+      "answer": "工單是已收到的工作證據。正式驗收回執、結案同意及恢復有各自的權責和書面狀態。僅獲內部回覆批准時，這三欄還是待證。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能代看維護紀錄或核驗收嗎？",
+      "answer": "僅用獲允許的工具整理匿名、去設施細節的文件表頭。是否適用、正式驗收、結案或恢復由權責人依原件核。保留未證欄，不把系統產出的摘要當作證明。"
+    },
+    {
+      "id": "shift",
+      "question": "離岸風機維護的輪班和工時怎麼問？",
+      "answer": "Vestas 臺中原職缺可核工作紀錄與料件管理。班制回到聘書，向雇主查每班工作與休息時數、住宿、移動或候船時間、氣候改期和津貼。作品的 6 或 8 小時都是合成練習值。"
+    },
+    {
+      "id": "work",
+      "question": "轉風機維護，作品能先做什麼？",
+      "answer": "用匿名工單畫出已收、待補與核可三欄，再附工時、領料原件的代號。能說明如何交班和保留回覆界線即可，無需展示真實設備或現場資料。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "a",
+      "title": "A 軌職務與試做",
+      "links": [
+        {
+          "label": "全國法規資料庫《技師法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=J0030022",
+          "note": "依第 5、7、8、13、16、24 條查技師證書、年資、執業方式、科別、簽署及公會。"
+        },
+        {
+          "label": "全國法規資料庫《電業法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0030011&flno=61",
+          "note": "第 61 條區分規定工程範圍內外；僅供政府機關或公營事業機構自用時，得由其內依法持相應技師證書的人員辦理設計及監造。"
+        },
+        {
+          "label": "電業設備及用戶用電設備工程設計及監造範圍認定標準",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=J0130020",
+          "note": "第 4 條將風力發電機組支撐結構工程列入適用範圍，第 5 條另定用戶用電設備工程。"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "title": "B 軌職務與試做",
+      "links": [
+        {
+          "label": "電業設備檢驗維護辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130083",
+          "note": "第 5 至 7 條查發電業及輸配電業送核的項次、數量、標準與週期，維護紀錄及不符標準後的改善責任。"
+        },
+        {
+          "label": "用電場所及專任電氣技術人員管理規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130071",
+          "note": "第 5 至 7 條屬用電場所的配置或委託、個人級別資格和登記。"
+        },
+        {
+          "label": "經濟部能源署電業申請書表",
+          "href": "https://www.moeaea.gov.tw/ECW/populace/content/Content.aspx?menu_id=588",
+          "note": "發電業欄 1-2 為工程計畫書，1-11 為離岸風機支撐結構設計文件項次參考；1-14 為設備檢驗維護項次、數量、標準及週期。"
+        },
+        {
+          "label": "Vestas 臺中離岸維護職缺",
+          "href": "https://careers.vestas.com/job/Taichung-City-Offshore-Service-Technician-TPC2-Taiw/1460564933/",
+          "note": "臺中職缺 81094，2026-11-25 刊登。工作紀錄、材料和備件管理可對照。不公布具體薪額與排班。"
+        },
+        {
+          "label": "能源署高雄離岸風電訓練公告",
+          "href": "https://ea01.moeaea.gov.tw/e0408/page/news/show.aspx?num=76",
+          "note": "歷史公告用以確認產業訓練採用 GWO。"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "勞動部職類與行業薪資",
+      "links": [
+        {
+          "label": "勞動部 114 職類別薪資調查｜合訂本實體第 8 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=8",
+          "note": "以下依該頁原職類、行業欄及月年不同母體，案內金額均新臺幣。"
+        },
+        {
+          "label": "勞動部 114 職類別薪資調查｜合訂本實體第 30 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30",
+          "note": "以下依該頁原職類、行業欄及月年不同母體，案內金額均新臺幣。"
+        },
+        {
+          "label": "勞動部 114 職類別薪資調查｜合訂本實體第 35 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=35",
+          "note": "以下依該頁原職類、行業欄及月年不同母體，案內金額均新臺幣。"
+        },
+        {
+          "label": "勞動部 114 職類別薪資調查｜合訂本實體第 85 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=85",
+          "note": "以下依該頁原職類、行業欄及月年不同母體，案內金額均新臺幣。"
+        },
+        {
+          "label": "勞動部 114 職類別薪資調查｜合訂本實體第 87 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=87",
+          "note": "以下依該頁原職類、行業欄及月年不同母體，案內金額均新臺幣。"
+        }
+      ]
+    }
+  ]
+}

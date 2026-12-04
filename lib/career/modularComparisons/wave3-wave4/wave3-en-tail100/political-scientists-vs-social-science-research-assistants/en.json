@@ -1,0 +1,587 @@
+{
+  "pairId": "political-scientists-vs-social-science-research-assistants",
+  "locale": "en",
+  "title": "Political Scientists vs. Social Science Research Assistants: Would You Explain the Policy or Make Its Evidence Verifiable?",
+  "description": "Compare political science and research assistance through policy implementation, evidence ownership, U.S. wages and a five-minute desk exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A city authorizes a new application service in April. Its office does not actually start accepting applications until May. The political scientist decides which event belongs in an explanation of implementation. The social science research assistant makes the timeline and request counts reproducible, so a reviewer can tell which document and codes are behind the result. Choose political science if you want to explain how institutions reach and carry out policy decisions. Choose research assistance if you want to assemble, check and document the evidence that a team uses. An assistant can spot the problem that changes a project’s conclusion, and the two roles can share a research method without owning the same decision.",
+    "roleA": {
+      "badgeTitle": "Political Scientists",
+      "riasecLabel": "Holland IAE",
+      "aliases": "Political Scientist, Policy Researcher",
+      "keywords": "Institutional analysis, policy implementation, decision timeline"
+    },
+    "roleB": {
+      "badgeTitle": "Social Science Research Assistants",
+      "riasecLabel": "Holland ICS",
+      "aliases": "Research Assistant, Social Research Assistant",
+      "keywords": "Source register, codebook, observation unit"
+    },
+    "interviewBoundaryTitle": "Ask who owns the work",
+    "interviewBoundaryQuestions": [
+      "Would I define the policy question and write the interpretation, or mainly provide results to a lead researcher?",
+      "Would I verify sources, build data definitions and review tables, or mainly maintain schedules and enter records?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests in work activities. Choose tasks to explore from them. Qualifications and work performance depend on other evidence."
+  },
+  "topology": {
+    "title": "From an official record to a reviewed claim",
+    "summary": "Separate the event the policy team wants to explain from the observation that enters a table. The handoff is reliable when a reviewer can follow both.",
+    "ariaLabel": "From an official record to a reviewed claim",
+    "leftZoneTitle": "Political Scientists",
+    "leftSteps": [
+      {
+        "title": "Frame the comparison",
+        "detail": "State the policy question, institution and event. Distinguish formal authorization from the point at which a service actually began."
+      },
+      {
+        "title": "Read the decision timeline",
+        "detail": "Check the dates, actors and type of decision in public records. Identify where an alternate explanation remains plausible."
+      },
+      {
+        "title": "Narrow the finding",
+        "detail": "Write what the evidence supports and what additional information would be needed for a stronger claim. Submit to the research lead."
+      }
+    ],
+    "centerZoneTitle": "Verified timeline and table notes",
+    "upperBridge": {
+      "title": "From policy research",
+      "line1": "Share event dates and the proposed meaning of each event.",
+      "line2": "A date still needs a document and an accountable source."
+    },
+    "lowerBridge": {
+      "title": "From research assistance",
+      "line1": "Return the table, definitions and unresolved source gaps.",
+      "line2": "Explain how a row was counted and what changes between versions."
+    },
+    "rightZoneTitle": "Social Science Research Assistants",
+    "rightSteps": [
+      {
+        "title": "Locate the source records",
+        "detail": "Build a source register with publisher, record date, proposition and checked location. Record amendments as separate entries."
+      },
+      {
+        "title": "Check codes and counts",
+        "detail": "Use the codebook to tie each observation unit to its source. Track identifiers and distinguish counted records from people or events."
+      },
+      {
+        "title": "Deliver a reproducible handoff",
+        "detail": "Publish the approved internal version, observation definition and reconciliation record for the assigned reviewer."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "Look through the tasks in a specific posting. One opening might use an assistant in early methods work and a scientist in a narrow advisory role. The helpful distinction is which deliverable you would be accountable for.",
+    "roleAColumn": "Political Scientists",
+    "roleBColumn": "Social Science Research Assistants",
+    "expandButtonLabel": "Show Examples of assignments and Moving between roles",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "A policy study, explanatory memo or comparative analysis connecting decisions, actors and implementation. The reader needs to know how the chosen evidence supports the interpretation and which alternative explanations remain.",
+        "roleB": "A clean table, source register, coding record or analysis-ready extract. Another researcher should be able to reproduce the transcription, calculation or source decision and locate unresolved conflicts.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Tools and source material",
+        "roleA": "Legislative or agency records, document comparison, source timelines and analysis tools. A public decision record can establish when a rule was adopted. Implementation data are separate evidence.",
+        "roleB": "Codebook, spreadsheet or research repository, version history, extraction instructions and quality checks. A data provenance note should say which document or field supplied the value and how the assistant handled exceptions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Who decides",
+        "roleA": "A political scientist can develop a question, design the comparison and recommend an interpretation. Publication or organizational recommendations may be approved separately by an assigned research lead.",
+        "roleB": "An assistant can flag gaps, prepare tables and draft contributions. The researcher or methods lead approves changes to the study definition. A new codebook revision needs a traceable decision, even if an assistant found the issue.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Work setting and trade-offs",
+        "roleA": "Government, policy institutes and research organizations can have long reviews, short brief deadlines and competing interpretations. A decision record may be available while implementation or outcome evidence is hard to obtain.",
+        "roleB": "Universities and research groups can have fixed-term funding and repetitive document checks. A small error can affect a large table. Ask about time allocated to independent methods work and feedback rather than assuming it comes with the title.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Education and entry",
+        "roleA": "BLS lists a master’s degree as typical for political scientists. A writing sample with source-based reasoning can show more than an opinion summary. Compare credentials with the actual sector and work.",
+        "roleB": "BLS lists a bachelor’s degree as typical for social science research assistants. Courses in methods or experience with tables can help if the employer expects evidence checks. The specific program and portfolio requirements vary.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Examples of assignments",
+        "roleA": "Study service implementation, public decision processes or policy change across institutions. California legislative analysis and New York’s MTA records show two different kinds of public decision documentation.",
+        "roleB": "Track dates, extract source fields or check how a table was built. A research team can ask an assistant to document an inconsistency so another reviewer can test it. Prioritize openings whose work reaches the stage you want to learn.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Moving between roles",
+        "roleA": "A scientist who wants a stronger methods foundation can build reproducible tables and check individual source records. A smaller title may offer different responsibilities and funding terms.",
+        "roleB": "An assistant can move toward political science by defining a research question, comparing institutions and learning to defend a bounded interpretation. Check what graduate preparation the intended position expects.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The start date behind a public service count",
+    "summary": "This simulated office project uses published-style records only. The goal is to tell which event anchors a comparison and which records can be counted.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "A city approves a service on April 22. Its operations bulletin says applications started May 15. A draft uses the approval date to group service counts.",
+    "triggerCaveat": "The approval roles and dates here belong to the desk case. The source examples show real kinds of public records, not an endorsement of any policy.",
+    "rows": [
+      {
+        "stage": "Set the comparison date",
+        "roleLabel": "Political scientist",
+        "tone": "roleA",
+        "verifiedFacts": "Both authorization and operational start are documented.",
+        "openGaps": "The totals do not show why the counts changed or isolate a policy effect.",
+        "actionAndApproval": "Use May 15 for a descriptive before-and-after comparison. Keep April 22 as a separate decision milestone and send the dates and counts to the methods reviewer and request project lead approval of the memo by noon June 3."
+      },
+      {
+        "stage": "Check the unit and times",
+        "roleLabel": "Research assistant",
+        "tone": "roleB",
+        "verifiedFacts": "The tracker has dated submissions and a rule for repeated request IDs.",
+        "openGaps": "Records cannot establish the number of unique residents.",
+        "actionAndApproval": "Apply the approved codebook and retain the raw totals. Submit the reconciled request counts to the methods reviewer."
+      },
+      {
+        "stage": "Review the combined note",
+        "roleLabel": "Methods reviewer and project lead",
+        "tone": "roleB",
+        "verifiedFacts": "Source dates, definitions and counts can be verified independently.",
+        "openGaps": "A short memo still needs documented review before release.",
+        "actionAndApproval": "The methods reviewer checks counts and dates. The project lead approves the interpretation before the combined memo is released."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Leave a reader enough information to reproduce the comparison",
+    "recoveryAcceptanceCriteria": "The final memo identifies the source and meaning of each date. The reader can reproduce each raw total and unique request ID subtotal using the codebook. The record identifies the methods reviewer, approval by the project lead, and any open evidence limits.",
+    "defenseLayerNote": "One observed change in a public service’s records does not show how many people it reached or which decision produced the change."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "The national wage estimates are directly comparable by population and period. The education and paid-work timelines still matter to an individual decision.",
+    "salaryHeading": "What the U.S. wage figures measure",
+    "salaryBody": "The political scientist 10th percentile of $83,350 falls above the research assistant 75th percentile of $77,760 but below its 90th percentile of $102,070. May 2025 U.S. BLS OEWS annual p10, p25, p50, p75 and p90 were $83,350, $114,030, $142,080, $174,180 and $195,190 for Political Scientists (19-3094). For Social Science Research Assistants (19-4061), the values were $38,090, $48,620, $61,990, $77,760 and $102,070. Both are exact occupation rows for U.S. covered employees’ straight-time gross wages, excluding overtime premiums and benefits. The $80,090 median difference describes these distributions and does not determine what a person would gain by switching.\n\nGovernment and university openings can use salary grades or a funded appointment period. Project support may use an hourly or salaried appointment tied to project dates. Private research roles can set base and variable terms separately. Ask which hours, benefits, start dates and renewals the written offer actually supports.\n\nCompare offers in the same city and at comparable stages. Use a five-year sheet for net tuition after support, loan payments, paid work, stipend or assistantship periods and any forgone earnings. Write guaranteed hours or months and regular wages separately from potential extensions. Test a delayed degree or appointment start before relying on a first-year total.",
+    "certs": [
+      {
+        "name": "Education and relevant work samples",
+        "officialScope": "BLS identifies master’s-level education as typical for political scientists and bachelor’s-level education as typical for social science research assistants.",
+        "workplaceBoundary": "These are national occupation descriptions. Individual employers determine hiring, assignment and research review. Read evidence requirements before selecting a degree.",
+        "verificationTips": "Verify whether the role asks for a study rationale, a source audit or both.",
+        "officialLinks": [
+          {
+            "label": "BLS occupational projections and education",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+          },
+          {
+            "label": "BLS political scientist guide",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/political-scientists.htm"
+          }
+        ]
+      },
+      {
+        "name": "New York public decision records",
+        "officialScope": "New York’s Metropolitan Transportation Authority publishes decision and plan records that distinguish policy timing and operating context.",
+        "workplaceBoundary": "An agency’s public file provides a source for a specific decision. It does not by itself establish analysis ownership or the effect of a policy.",
+        "verificationTips": "Practice extracting dates and document purposes from the agency file before you summarize a timeline.",
+        "officialLinks": [
+          {
+            "label": "MTA pause record",
+            "href": "https://www.mta.info/document/146321"
+          },
+          {
+            "label": "MTA financial plan record",
+            "href": "https://www.mta.info/document/180056"
+          }
+        ]
+      },
+      {
+        "name": "California public implementation analysis",
+        "officialScope": "California’s Legislative Analyst’s Office published an analysis of broadband infrastructure at the 2024–25 budget May Revision.",
+        "workplaceBoundary": "A public budget analysis can distinguish a proposal, appropriations and implementation questions. The California report concerns a specific budget cycle.",
+        "verificationTips": "Trace whether your source reports proposed, enacted or operational status and keep the labels in the source register.",
+        "officialLinks": [
+          {
+            "label": "California LAO broadband budget analysis",
+            "href": "https://lao.ca.gov/Publications/Report/4906"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to check before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Which deliverable would I personally own and who approves it?"
+      },
+      {
+        "label": "Pay period",
+        "question": "Which months and hours are guaranteed in writing?"
+      },
+      {
+        "label": "Source access",
+        "question": "Can I see the official release, reference definition and version history for my assigned work?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolio",
+    "title": "Four weeks of publishable evidence work",
+    "summary": "Use public agency records or entirely synthetic data. Keep citations and definitions visible so another reader can reproduce each output.",
+    "tracks": [
+      {
+        "id": "plan-1",
+        "title": "Political science track",
+        "badge": "Institutions and interpretation",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the MTA and California LAO public records to build an event-type glossary. Give one sourced sample each of a proposal, authorization and operating action, and mark any category the sources do not establish."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draft a comparative question about implementation using two public agency pages. List the decision-makers, dates and two plausible reasons the cases could differ before you compare outcomes."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a one-page claim and evidence matrix about a public report. Mark three claims by evidence strength and name a public source that could challenge each one."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a 250-word review memo with a clear main observation. Ask a reader to trace each dated statement and find the limitation that matters most."
+          }
+        ]
+      },
+      {
+        "id": "plan-2",
+        "title": "Research assistant track",
+        "badge": "Reproducible sources and records",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Build a catalog of four publicly released documents. For each, store title, issuer, date and precise location. Have a reviewer locate each cited field without a search."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use a public data dictionary to draft a six-field synthetic codebook with value labels, units and missing states. Ask a reader to classify six invented entries."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a synthetic table containing eight rows and two repeated IDs. Submit a reconciliation showing input count, exclusions and final count. Keep the original table available."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a change log for two released synthetic versions and an audit note. A reader must be able to reproduce two changes and identify any remaining unknown status."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Pick the research work you want to own",
+    "summary": "Practice choosing a defensible statement, then check independently whether the actual schedule, research calendar and review responsibilities fit.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Trace a date",
+        "summary": "Tie a public event to a document, issuer and date.",
+        "interviewQuestions": [
+          "How does your team distinguish publication from implementation?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Check a count",
+        "summary": "Record which unit enters the table and how edits are tracked.",
+        "interviewQuestions": [
+          "What does a reviewer need to rerun my work?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Write a narrow finding",
+        "summary": "Describe what the observed records support and what evidence is missing.",
+        "interviewQuestions": [
+          "Who decides when a statement can be published?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Funding term",
+        "summary": "Look for the actual appointment period and guaranteed review dates.",
+        "interviewQuestions": [
+          "When does the current project or appointment end?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Independent work",
+        "summary": "Find out whether the role contributes to study design or mainly prepares existing outputs.",
+        "interviewQuestions": [
+          "What would I be able to propose or decide after onboarding?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Review culture",
+        "summary": "Briefs and data checks can go through several reviewers.",
+        "interviewQuestions": [
+          "What happens when two sources disagree close to a deadline?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Would I define the policy question and write the interpretation, or mainly provide results to a lead researcher?",
+      "Would I verify sources, build data definitions and review tables, or mainly maintain schedules and enter records?"
+    ],
+    "crossTrackNote": "Use the setting questions even if you prefer the work of one role. Two jobs with the same title can have different learning opportunities.",
+    "offlinePrintHint": "Bring a public case or synthetic table to an informational interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a policy timeline and a request log",
+    "summary": "Choose one track. Take one minute to read, three to draft, and one to check. All dates, records and people in the exercise are synthetic. Public references explain source provenance and public release methods.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Resolution A1 authorizes a city application service on April 22. Operations bulletin B2 verifies that it began May 15. Window W1 covers May 1–14 and W2 covers May 15–28. Neither record explains a change in the counts."
+      },
+      {
+        "text": "The log shows 24 entries in W1 and 30 in W2. The codebook identifies 4 and 6 repeat entries, respectively. Count distinct request IDs within a window. IDs are not resident identifiers. The methods reviewer checks dates and totals, and the project lead approves the memo by noon June 3."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "California LAO broadband budget analysis",
+        "href": "https://lao.ca.gov/Publications/Report/4906"
+      },
+      {
+        "label": "U.S. Census Bureau ACS methods overview",
+        "href": "https://www.census.gov/programs-surveys/acs/methodology/design-and-methodology.html"
+      }
+    ],
+    "taskA": {
+      "title": "A. Draft an implementation finding",
+      "instruction": "Name the documented start and authorization dates. Give the checked comparison and explain what it cannot show. Route the memo to the correct reviewers by the deadline."
+    },
+    "taskB": {
+      "title": "B. Write the count reconciliation",
+      "instruction": "State both windows, both raw totals and both distinct ID counts using the rule. Preserve the date distinction, identify the unanswered question and name the deadline and owners."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass by meeting every Common check and every check for your selected track.",
+    "rubricItems": [
+      "Common: Distinguish April 22 authorization from May 15 operation.",
+      "Common: Include methods review and project lead approval by noon June 3.",
+      "Track A: Use the actual time windows and the checked 20 and 24 request counts.",
+      "Track A: Avoid claims about residents reached or causes.",
+      "Track B: Show 24 minus 4 and 30 minus 6 with units.",
+      "Track B: Keep the distinct request ID counts separate from unique people."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "April 22 is authorization under A1, and B2 records operations from May 15. For May 1–14 and May 15–28, the checked totals are 20 and 24 distinct request IDs. The records cannot show how many residents used the service or what caused the difference. I would ask the methods reviewer to verify dates and totals and send the descriptive memo to the project lead for approval by noon June 3.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "A1 authorizes the service April 22 and B2 confirms its May 15 start. May 1–14 has 24 entries minus 4 repeats, or 20 distinct request IDs. May 15–28 has 30 minus 6, or 24. The counts do not identify people or a cause. I would send both records and calculations to the methods reviewer and preserve the raw totals. The project lead approves the memo by noon June 3."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Record the exact kind of question or source check you would like to own, then pick a comparison or career tool that helps you investigate it.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Political Scientists",
+        "href": "/en/career/jobs/political-scientists"
+      },
+      {
+        "label": "Social Science Research Assistants",
+        "href": "/en/career/jobs/social-science-research-assistants"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "tasks",
+      "question": "Does a research assistant get to interpret results?",
+      "answer": "An assistant can contribute to interpretation and writing within an assignment. Some roles build methods skills and others emphasize maintaining the research file. Ask who approves comparison rules, write-up and release."
+    },
+    {
+      "id": "policy",
+      "question": "How does a political scientist decide when a policy starts?",
+      "answer": "The question determines the event. A formal action may matter when tracing authority, while the operational start matters when comparing actual service. Look for separate public records that identify the dates and who is responsible."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare the offers rather than the national medians?",
+      "answer": "Break out base or hourly pay, guaranteed paid time, benefits and possible renewals. Ask whether higher levels own analysis or only process more records. Compare offers in the same city and stage using net training cost, funding period and actual start. Keep bonus or future funding separate from guaranteed compensation."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "Spreadsheet tools can reconcile typed identifiers and summarize counts. Approved drafting support can organize a memo. The researcher still checks provenance, date definitions, the counting unit and what claim the evidence supports. A fluent timeline does not resolve a missing implementation record."
+    },
+    {
+      "id": "degree",
+      "question": "Is an assistant job a useful step toward political science?",
+      "answer": "It can be if you learn how to verify sources and explain why a result depends on a comparison rule. Seek assignments with methods feedback. Read graduate program and employer requirements separately before committing to another degree."
+    },
+    {
+      "id": "scope",
+      "question": "Can I make a useful sample without private material?",
+      "answer": "Yes. Use openly released records or an invented log. Explain exactly where you found each entry and what its time and observation unit represent. A reviewer should be able to follow the record without inferring who it refers to."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occ",
+      "title": "Occupations and national wages",
+      "links": [
+        {
+          "label": "O*NET political scientists",
+          "href": "https://www.onetonline.org/link/summary/19-3094.00#Tasks"
+        },
+        {
+          "label": "O*NET research assistants",
+          "href": "https://www.onetonline.org/link/summary/19-4061.00#Tasks"
+        },
+        {
+          "label": "Political scientist wage row",
+          "href": "https://www.onetonline.org/link/localwages/19-3094.00"
+        },
+        {
+          "label": "Research assistant wage row",
+          "href": "https://www.onetonline.org/link/localwages/19-4061.00"
+        },
+        {
+          "label": "BLS political scientists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/political-scientists.htm"
+        },
+        {
+          "label": "BLS education and projections",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "BLS May 2025 tables",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "label": "BLS wage methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "state",
+      "title": "California and New York public research artifacts",
+      "links": [
+        {
+          "label": "California LAO broadband analysis",
+          "href": "https://lao.ca.gov/Publications/Report/4906"
+        },
+        {
+          "label": "New York MTA public action record",
+          "href": "https://www.mta.info/document/146321"
+        },
+        {
+          "label": "New York MTA public financial plan",
+          "href": "https://www.mta.info/document/180056"
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "title": "Evidence and research documentation",
+      "links": [
+        {
+          "label": "Census ACS design and methods",
+          "href": "https://www.census.gov/programs-surveys/acs/methodology/design-and-methodology.html"
+        },
+        {
+          "label": "Census ACS accuracy guidance",
+          "href": "https://www2.census.gov/programs-surveys/acs/tech_docs/accuracy/ACS_Accuracy_of_Data_2024.pdf#page=23"
+        },
+        {
+          "label": "Census ACS documentation",
+          "href": "https://www.census.gov/data/developers/data-sets/acs-5year.html"
+        },
+        {
+          "label": "Microsoft Power Query",
+          "href": "https://support.microsoft.com/en-us/excel/power-query-for-excel-help"
+        },
+        {
+          "label": "APSA applied career guide",
+          "href": "https://apsanet.org/careers/careers-for-political-scientists/applied-careers/"
+        }
+      ]
+    }
+  ]
+}

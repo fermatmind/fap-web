@@ -1,0 +1,643 @@
+{
+  "pairId": "electrical-engineers-vs-materials-scientists",
+  "locale": "en",
+  "title": "Electrical Engineer vs. Materials Scientist: Can This Material Go Into the Product?",
+  "description": "Compare U.S. electrical engineering and materials science through design releases, specimen evidence, wage distributions and a five-minute desk exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A supplier sends an insulation sample with a passing report. Would you rather find out where that sample result still holds, or decide whether the assembled product needs more evidence before it ships? The materials scientist establishes what the tested material did and how far that result can travel. The electrical engineer connects component fit and electrical performance to the design verification record for the product. There is a second fork in failure analysis. A scientist may explain why a specimen changed, while the engineer must decide whether the design can tolerate the variation or needs a controlled change. If the work interests you on both sides, look for a role that makes the primary deliverable clear and shows where the team's other specialist joins.",
+    "roleA": {
+      "badgeTitle": "Electrical Engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Electrical Design Engineer and Electrical Project Engineer are occupational examples.",
+      "keywords": "Equipment requirements, electrical CAD and verification."
+    },
+    "roleB": {
+      "badgeTitle": "Materials Scientist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Materials Scientist and Research Scientist are occupational examples. Read the actual assignment when the latter appears.",
+      "keywords": "Materials characterization, specimen lot and failure analysis."
+    },
+    "interviewBoundaryTitle": "Two questions that reveal who owns the work",
+    "interviewBoundaryQuestions": [
+      "Which electrical requirement would I turn into a verification task in my first quarter, and where would my conclusion appear in the release record?",
+      "Can you show me how a scientist's report keeps specimen identity and test conditions attached when someone uses the result to propose a new supplier?"
+    ],
+    "riasecBoundaryNote": "The Holland labels show the three strongest interest dimensions in the career profiles. Interest can guide exploration. It does not establish laboratory competence, design judgment or release authority."
+  },
+  "topology": {
+    "title": "Two decisions about one insulating component",
+    "summary": "In supplier qualification, the useful connection is the link between a specimen lot and a product requirement. During product changes, a materials report may support one property while design verification remains open. In failure analysis, recorded material differences can help the product team choose which assumptions to recheck.",
+    "ariaLabel": "Three design review steps and three materials evidence steps connected by the same component.",
+    "leftZoneTitle": "Equipment design review",
+    "leftSteps": [
+      {
+        "title": "Translate the product need",
+        "detail": "Identify the component's function, the applicable drawing revision and the piece of evidence the product requires."
+      },
+      {
+        "title": "Compare the evidence",
+        "detail": "Read fit and performance evidence against the drawing and the acceptance criteria. Keep requirements traceability when a supplier's report is incorporated."
+      },
+      {
+        "title": "Record a disposition",
+        "detail": "Prepare a traceable release recommendation, including each open item and the person authorized to approve the change."
+      }
+    ],
+    "centerZoneTitle": "Same component and revision",
+    "upperBridge": {
+      "title": "Design request",
+      "line1": "What conditions does the assembled part need to meet?",
+      "line2": "Which evidence can be reused for this design revision?"
+    },
+    "lowerBridge": {
+      "title": "Materials evidence",
+      "line1": "What was measured on the specific specimen lot?",
+      "line2": "Which transfers need a separate check?"
+    },
+    "rightZoneTitle": "Materials investigation",
+    "rightSteps": [
+      {
+        "title": "Identify the specimen",
+        "detail": "Record the sample's identity, condition and connection to the lot being discussed."
+      },
+      {
+        "title": "Interpret property evidence",
+        "detail": "Explain the conditions and measurement uncertainty for a result such as dielectric strength or thickness."
+      },
+      {
+        "title": "Report limits and next evidence",
+        "detail": "Document what applies to the proposed material and flag different lots or conditions for independent evaluation."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Where the daily work separates",
+    "summary": "Both roles use data and collaborate with manufacturing. The dividing line is what a reviewer can decide from your main deliverable. Examine that line alongside the work setting, because the same title may lead to a lab-heavy role at one employer and a supplier-facing role at another.",
+    "roleAColumn": "Electrical Engineer",
+    "roleBColumn": "Materials Scientist",
+    "expandButtonLabel": "Show 3 more: Employer and cycle, Authority and review, Transfer evidence",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Primary deliverable",
+        "roleA": "A specification, marked-up drawing or verification record explains how the assembled electrical equipment meets its requirements. The author reconciles design inputs, supplier information and test results so that another engineer can check the reasoning. Documenting a condition the team still needs to verify is part of completing the work.",
+        "roleB": "A characterization or failure analysis report identifies the specimen lot, describes the property and conditions, and makes the uncertainty and limits visible. It can support investigating a polymer substitution or narrowing why samples differed. The intended reader may be a scientist, supplier quality specialist or product design lead.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Day-to-day decisions",
+        "roleA": "On a cost-driven design change, the electrical engineer identifies which function would be lost if an assumption is wrong. In a corrective action review, the engineer checks whether the product issue maps to a requirement that was already verified, or whether verification missed an important use condition.",
+        "roleB": "For a supplier comparison, the scientist decides which results are comparable by specimen identity and measurement context. In a failure investigation, the scientist separates a difference in the sample from a difference in method or history. The deliverable should make a meaningful contrary result easy for a colleague to recognize.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Frontline tools and records",
+        "roleA": "Electrical CAD, drawing revisions, requirements traceability matrices and verification reports sit together. KiCad illustrates schematic and board records in equipment electronics. Facilities and utility teams use different design tools, so ask to see a sanitized example of the project record and find out which document holds the approved requirement.",
+        "roleB": "Specimen logs, microscopy records, property data and a spreadsheet or analysis notebook help connect structure and performance. NIST uses high-resolution measurement in materials reliability research. Training and instrument access matter, but a reviewer also needs the link between the report, the specimen and the method.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Work setting and trade-offs",
+        "roleA": "An engineering services assignment can mean design reviews and visits to observe an equipment issue. Manufacturing design teams can balance late supplier changes against release dates. Ask how much time is spent in the office, with suppliers and at sites, and what happens when two product groups need the same verification time.",
+        "roleB": "Research and production laboratories add specimen queue time, instrument schedules and repeat work when evidence is inconclusive. Some experiments call for protective equipment and scheduled access. Ask how much of a junior scientist's week goes to preparing samples, analyzing results, and arguing for a revision to the investigation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "First credible entry route",
+        "roleA": "A related engineering bachelor's degree is the typical route in BLS. An internship or co-op can show how you handled an open requirement, incorporated a review and made the final evidence easy to follow. A design portfolio is stronger if it shows a decision and its limits alongside the finished drawing.",
+        "roleB": "BLS describes bachelor's entry for the combined handbook topic and notes that some research jobs require a master's or Ph.D. Match program and role. For materials characterization or quality, show a concise report with identity and comparison limits. For research positions, demonstrate how you'd tell competing materials explanations apart.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Employer and cycle",
+        "roleA": "Engineering services, utilities and equipment makers can put the same electrical skills to work across different cycles. A consultancy may deliver against a customer milestone. A manufacturer may revisit a product through several revisions. Look for openings that specify which document the new hire will own.",
+        "roleB": "A materials supplier can work toward qualifying a product for a customer's use. A manufacturing lab may investigate repeat defects, and a university lab may work on a narrower question with a publication deadline. Each setting gives a different amount of room to choose the question and return to it across projects.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Authority and review",
+        "roleA": "A position may prepare a release recommendation under company design control. When state law requires a PE, the authorized license holder and scope must be identified separately. A team lead's approval in the company's tracker and a legally required professional seal address different responsibilities.",
+        "roleB": "A materials scientist can attest to what the laboratory report covers within the lab's procedures. Product engineering and quality use that evidence in a separate disposition. When a customer asks whether all lots qualify, the scientist's professional value is being able to point to the exact evidence and identify what remains unevaluated.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "Transfer evidence",
+        "roleA": "To pivot toward materials science, show that you can reason about the property, specimen and measurement before imposing a device requirement. Use chemistry, materials or lab coursework to demonstrate foundation. A controlled drawing is still a useful way to show how you communicate conditions.",
+        "roleB": "To pivot toward electrical engineering, add circuit or equipment requirements, interface reasoning and acceptance criteria to your test background. Start with a design change where another person can see which equipment decision follows from each piece of evidence and where authorization to release would sit.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The supplier's passing number arrives before the full record",
+    "summary": "In this training case, the equipment company is considering a second supplier for an insulating panel. Purchasing wants a decision before the next build, but the product drawing refers to an installed condition. The existing property report describes an unmounted specimen.",
+    "triggerLabel": "Change request: ",
+    "triggerBody": "A supplier offers a different lot for the same part number. Its submitted report covers a single specimen lot in a flat condition. Design records for the equipment refer to a mounted panel. They give the electrical engineer a reason to keep the installation evidence open.",
+    "triggerCaveat": "This paper scenario evaluates decisions about records and authority. The listed reviewers are assigned within the scenario.",
+    "rows": [
+      {
+        "stage": "Property review",
+        "roleLabel": "Materials Scientist",
+        "tone": "roleB",
+        "verifiedFacts": "The lab report belongs to the named supplier lot and describes one property in one documented condition.",
+        "openGaps": "Lot coverage for the proposed purchase and evidence for a different condition remain separate questions. A traceable measurement still needs a scope statement.",
+        "actionAndApproval": "The scientist signs the scope note under the team's assignment and requests the lot-to-report link from supplier quality."
+      },
+      {
+        "stage": "Equipment review",
+        "roleLabel": "Electrical Engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The assembly drawing identifies the design version in use and shows that the panel is mounted in the equipment.",
+        "openGaps": "The design verification record does not yet link the proposed panel to the mounted requirement. Buying the same part number would not fill that gap.",
+        "actionAndApproval": "The engineer prepares the requirement-to-evidence check and asks the product design authority to keep substitution open."
+      },
+      {
+        "stage": "Joint review",
+        "roleLabel": "Electrical Engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The reports can now be compared using separate identifiers for lot, component and assembly revision.",
+        "openGaps": "The team still needs evidence for the installed use and must resolve which incoming lots the supplier evidence covers.",
+        "actionAndApproval": "Supplier quality validates the lot records. The project design authority reviews the assembled-product evidence and authorizes the final disposition."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the change request",
+    "recoveryAcceptanceCriteria": "The review record must identify the proposed lot, the evidence supporting use in the current assembly, and the designated authority's disposition. An unresolved gap stays open or becomes an explicit condition on any limited decision, with scope and owner visible to the next reviewer.",
+    "defenseLayerNote": "Metrological traceability tells a reviewer how measurement relates to a reference. Fitness for use still depends on the link between what was measured and the product requirement."
+  },
+  "payAndCerts": {
+    "title": "Salary, training costs and release authority",
+    "summary": "Start with the market data for each occupation, then look at the type of work the company pays you to own. A scientist comparing two labs and an engineer considering two equipment teams may each see bigger differences between offers than the two national medians suggest.",
+    "salaryHeading": "May 2025 U.S. wages and what an offer adds",
+    "salaryBody": "Electrical engineering has the higher national median, while materials science has the higher 90th percentile. A single midpoint misses that reversal. At the 10th, 25th, 50th, 75th and 90th percentiles, Electrical Engineers earned $76,550, $92,830, $120,630, $152,950 and $184,300. The separate Materials Scientists SOC reported $66,820, $89,990, $117,790, $150,550 and $197,290. These are same-market, same-period annual estimates of gross straight-time wages for OEWS-covered employees. The measure excludes self-employed workers, overtime premiums, shift differentials and employer-paid benefits. Differences between these rows describe occupational distributions; they cannot price a same-level offer or starting salary.\n\nA product engineering offer may compensate ongoing design ownership through base salary and include a written bonus or equity plan. A materials scientist may compare a salaried industrial laboratory role with a fixed-term research appointment or a funded graduate offer. A graduate stipend has its own funding conditions and should be tracked separately from employee wage benchmarks. The same May 2025 state data show California medians of $144,040 for electrical engineers and $177,030 for materials scientists, versus $119,010 and $131,740 in New York. Those statewide patterns are useful context and combine employers, levels and locations. They give no direct estimate for two first jobs in one city.\n\nWrite five annual columns for each route. Include net school price after grants, loan interest, verified co-op or lab earnings, unpaid time and the first full employee offer. Add an extra degree year where required, as well as any guaranteed assistantship funding. For same-city, same-level employee offers, line up base, credible bonus or vested equity, hours, employer benefits and housing or commuting. Carry tuition support apart from annual salary to see which path leaves you with more room in year five.",
+    "certs": [
+      {
+        "name": "Professional Engineer",
+        "officialScope": "U.S. state boards issue the PE license. NCEES describes education, experience and exams. In California, electrical plans or specifications prepared under a licensed electrical engineer's responsible charge carry a signed, dated seal when permitted or released for construction.",
+        "workplaceBoundary": "Texas can exempt full-time employees and other personnel working under the entity's direct supervision and control on its own manufactured product. For a product built into a facility on another owner's property, the licensed PE designing that facility can still require sealed manufacturer plans. A lab's materials report and the facility design signature belong to different reviews.",
+        "verificationTips": "Identify who assumes responsible charge, the state where work is performed and any exemption the employer relies on. Check the board and its license lookup.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure",
+            "href": "https://ncees.org/licensure/"
+          },
+          {
+            "label": "California PE Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf"
+          },
+          {
+            "label": "Texas engineering law and rules",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Fundamentals of Engineering exam",
+        "officialScope": "NCEES administers the FE examination within the engineering licensure pathway. State boards decide certification and licensing procedures.",
+        "workplaceBoundary": "The exam is relevant if design practice leads to a PE path. Employers may use it as a recruiting signal when lawful and relevant. It does not award responsibility for approving a component.",
+        "verificationTips": "Check the state board's eligibility and any Engineer-in-Training process, alongside the published position requirements.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure steps",
+            "href": "https://ncees.org/licensure/"
+          }
+        ]
+      },
+      {
+        "name": "Materials lab qualifications",
+        "officialScope": "BLS distinguishes general degree preparation from graduate degrees required for some research jobs. Laboratory qualifications and permissions sit with the employer and the instrument or method.",
+        "workplaceBoundary": "A lab may authorize a new hire to review measurements only after supervised training. That authorization applies to the lab role and does not carry over to product release.",
+        "verificationTips": "Ask whether you will write findings, operate within method-specific training, or spend the first months preparing specimens under a senior reviewer.",
+        "officialLinks": [
+          {
+            "label": "BLS materials education",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/chemists-and-materials-scientists.htm#tab-4"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "What to pin down before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Decision ownership",
+        "question": "Which release or lab report will have my name on it, and what can I decide vs. recommend?"
+      },
+      {
+        "label": "Time allocation",
+        "question": "Can you describe the last project and how staff time moved between review, specimen preparation and analysis?"
+      },
+      {
+        "label": "Costs",
+        "question": "What are the written terms of any tuition support or loan assistance and what happens if I leave early?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two different records over four weeks",
+    "summary": "Choose one series. The public O*NET work descriptions and NIST measurement reference below are free to read without signing in. The portfolio is a set of documents about decisions. Use openly viewable evidence or your own paper records and mark their origin.",
+    "tracks": [
+      {
+        "id": "electrical",
+        "title": "Electrical design evidence",
+        "badge": "Electrical track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Requirement brief. Use the O*NET design and testing task to draft five product requirements for an ordinary desk lamp on paper. Label all five with an owner and a verification evidence type."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Drawing audit. Use the KiCad interface documentation for terminology and a printed drawing of your own. Mark two revision differences and trace each to a claim in your brief."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Supplier decision card. Read the NIST FAQ on use and traceability. Specify which two properties could enter a drawing note and which still need product-specific evidence."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Release review. Ask a peer to challenge one claimed pass from the card. Document the disagreement and define the exact condition the approving reviewer can close."
+          }
+        ]
+      },
+      {
+        "id": "specialty",
+        "title": "Materials measurement evidence",
+        "badge": "Specialty track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Property glossary. Based on O*NET property tasks, make a table of four distinct property claims for a benign material from a publicly viewable datasheet. Give each a reported condition."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Scope audit. Use the NIST policy and draft an annotated specimen report for an imaginary supplier. Show which part identifies the lot and which part describes the measurement result."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Failure hypothesis memo. Use the NIST reliability overview as context. Compare two possible explanations for a recorded property difference and state which evidence would distinguish them."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Peer handoff. Present a one-page findings report to a classmate. Have them underline the single strongest conclusion and circle one uncertainty that could affect a buyer's use."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Can you show the work and live with the conditions?",
+    "summary": "Evaluate evidence skills and work conditions separately. A person can like tracing a material property and still prefer a job with less time at a shared laboratory bench. Use specific recent examples rather than a total score.",
+    "skillsHeading": "Skills you can show",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Trace a requirement",
+        "summary": "Find the acceptance condition behind a row labeled pass and identify the drawing revision it covers.",
+        "interviewQuestions": [
+          "Where will I update the verification record, and who checks links to the release package?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleA",
+        "label": "Defend a change recommendation",
+        "summary": "Explain what evidence is sufficient for one engineering conclusion and which unresolved issues should stop the decision.",
+        "interviewQuestions": [
+          "May I observe a change review before taking ownership of one?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Evaluate a specimen claim",
+        "summary": "Identify the lot, the measured property and what changed between two reports before comparing values.",
+        "interviewQuestions": [
+          "How does the team keep incoming samples connected to supplier and test records?"
+        ]
+      },
+      {
+        "id": "skill-4",
+        "track": "roleB",
+        "label": "Explain uncertainty",
+        "summary": "Give one plain-language reason a property claim might transfer poorly even if the recorded result can be traced to a standard.",
+        "interviewQuestions": [
+          "Who reviews a methods appendix and who writes the short version for a nontechnical customer?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can choose",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Release deadlines",
+        "summary": "Decide how much cross-team schedule pressure you want when a supplier change threatens product delivery.",
+        "interviewQuestions": [
+          "How was the last verification bottleneck handled when production was waiting?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleA",
+        "label": "Site time",
+        "summary": "Ask how equipment site visits and manufacturing reviews are assigned among engineers.",
+        "interviewQuestions": [
+          "How far did a junior engineer travel on the last two assignments?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleB",
+        "label": "Bench and instrument access",
+        "summary": "Check whether access rules or instrument queues make work predictable for your life.",
+        "interviewQuestions": [
+          "Who controls the lab schedule and which training is completed during paid time?"
+        ]
+      },
+      {
+        "id": "condition-4",
+        "track": "roleB",
+        "label": "Inconclusive runs",
+        "summary": "Decide whether you want to revisit a property question when the first result offers only a narrow conclusion.",
+        "interviewQuestions": [
+          "Can scientists reopen a study when evidence conflicts with the expected result?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What is the first useful document a junior hire completes here?",
+      "Who reads it and is there a recent example I can see with project details removed?"
+    ],
+    "crossTrackNote": "Compare the work you want to produce before weighing the environment that allows you to produce it.",
+    "offlinePrintHint": "Print the skills and conditions questions for a conversation with a lab or design team."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with an insulation change slip",
+    "summary": "Pick one track. Use the two short paper records below and write one paragraph a teammate can act on. Split the time between reading, making your decision and checking that it stays within the assignment. The public references explain evidence roles. Every required detail is in the card.",
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "Equipment change slip DC-12 covers panel P in assembly R3. The R3 design file requires documented coverage of installed thickness of at least 0.80 mm. The file has no installed measurement for proposed lot K7. Internal role assignments name Maia as product design authority, Noah as incoming quality coordinator and Jules as laboratory report reviewer.\n\nReport MR-6 shows a flat coupon from lot K7 with measured thickness 0.92 mm. It names a calibrated instrument, but the excerpt gives no measurement uncertainty. Neither document links the coupon measurement to the installed R3 condition. These practice records authorize document review only.",
+    "publicLinks": [
+      {
+        "label": "O*NET Materials Scientists tasks",
+        "href": "https://www.onetonline.org/link/summary/19-2032.00#Tasks",
+        "note": "See materials properties and technical reporting."
+      },
+      {
+        "label": "NIST traceability policy",
+        "href": "https://www.nist.gov/metrology/metrological-traceability",
+        "note": "See the definition and fitness-for-purpose discussion."
+      }
+    ],
+    "taskA": {
+      "title": "Record the equipment decision",
+      "instruction": "State the R3 requirement and the item you would keep open. Show what the available report covers and what kind of evidence Maia needs before deciding on equipment use."
+    },
+    "taskB": {
+      "title": "Write the materials scope note",
+      "instruction": "State precisely what MR-6 supports. Identify the measurement information missing from the excerpt and the one comparison it cannot resolve. Give Jules's and Noah's roles in forwarding the evidence."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Keep K7, MR-6 and the R3 installed condition distinct.",
+      "Common: Preserve Maia as product decision authority and leave the equipment use decision open.",
+      "Track A: State the installed minimum with its unit and the missing installed evidence.",
+      "Track A: Describe the necessary verification record without equating the coupon and the assembled product.",
+      "Track B: Report the flat coupon result with its unit and the missing uncertainty.",
+      "Track B: Give a useful evidence handoff to Jules and Noah while keeping the conclusion limited to the record."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "I would mark the R3 installed thickness requirement open. It calls for at least 0.80 mm and there is no installed thickness measurement for K7. MR-6 covers a flat coupon from K7. I would enter it as supporting material information in DC-12 and request installed coverage linked back to the assembly revision and K7. The evidence goes to Maia for the product decision, with the substitution still pending until she can review the requirement against that record.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "MR-6 reports 0.92 mm on a flat coupon from K7. The excerpt names a calibrated instrument but has no measurement uncertainty. This supports a limited coupon statement. The installed R3 condition still needs its own evidence, and equipment use stays open until Maia decides. I would have Jules review the wording and ask Noah to keep the lot link attached in the incoming record, so the result travels with its identity and scope.",
+    "collapseAnswersInitially": true
+  },
+  "tools": {
+    "title": "Take one next step",
+    "summary": "Separate interest, work setting and the role you want to compare next.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "Holland 60",
+        "tone": "neutral",
+        "title": "Explore the work that interests you",
+        "description": "Use the interest assessment if you are deciding which types of activities to explore first.",
+        "purposeHint": "Compare attraction to physical design with the pull of material investigations.",
+        "ctaLabel": "Open Holland 60",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "Career 94",
+        "tone": "accent",
+        "title": "Compare the conditions you want",
+        "description": "Use the career assessment to reflect on your preferred work activities, style and conditions.",
+        "purposeHint": "Check preferences for scheduled lab time and product review meetings.",
+        "ctaLabel": "Open Career 94",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next comparison",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two more roles",
+        "description": "Add materials engineering or electrical engineering technology if you want to compare the design and production routes.",
+        "purposeHint": "Use this after you identify a specific adjacent job.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Interest worksheet",
+        "tone": "roleA",
+        "title": "Keep your questions in one place",
+        "description": "Record one drawing or lab report to ask about and the conditions it represents.",
+        "purposeHint": "Use the worksheet when you have an opening or a person to interview.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full job profiles",
+    "profileLinks": [
+      {
+        "label": "Electrical Engineers",
+        "href": "/en/career/jobs/electrical-engineers"
+      },
+      {
+        "label": "Materials Scientists",
+        "href": "/en/career/jobs/materials-scientists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "best-start",
+      "question": "Which degree fits if I like both circuits and materials?",
+      "answer": "Electrical engineering fits a first goal of owning device specifications or verification. A materials degree fits investigation of structure, property and failure. The choice can stay open when you select a joint capstone with both an electrical requirement and a defensible material comparison. Ask the program which of those pieces undergraduates actually own."
+    },
+    {
+      "id": "pay",
+      "question": "What should I compare beyond advertised salary?",
+      "answer": "Separate base and any contingent amounts such as a product bonus or a grant-funded renewal. Compare how each employer levels jobs that own a design change or defend a method, and which skills can change that level. Check that a junior opening goes beyond drawing cleanup or logging samples. For two jobs in the same city and level, compare scheduled hours, benefits vesting and the share of the first year actually under contract."
+    },
+    {
+      "id": "automation",
+      "question": "What can 2026 tools automate on either team?",
+      "answer": "Electrical CAD can compare net connectivity and flag rule violations. A spreadsheet can group specimens and report dispersion from the fields you give it. If an assistant drafts either summary, a reviewer still checks the drawing revision, specimen scope and absent records before accepting the conclusion. The product authority decides whether the engineering evidence supports a release."
+    },
+    {
+      "id": "research",
+      "question": "Does working in materials always require leaving industry for graduate school?",
+      "answer": "A bachelor's-level path can lead to characterization and technical work. Research posts may specify graduate training. Look for whether the role involves maintaining an established method, interpreting first-pass findings or being responsible for generating a new explanation. A project that demonstrates one of those responsibilities helps you target the matching openings."
+    },
+    {
+      "id": "scope",
+      "question": "Is dielectric strength enough to approve a material substitution?",
+      "answer": "It answers a property question for the tested sample and recorded conditions. Equipment decisions add the component thickness, installation and other verification requirements. Use the property report as an input and write down which product requirement the report has actually covered."
+    },
+    {
+      "id": "transition",
+      "question": "What should I show if all my coursework is on the other side?",
+      "answer": "Show a document that crosses the boundary in the direction you want to move. A materials student can trace an equipment requirement through approval and verification. An EE student can compare two measurements with different specimen histories and explain which parts of the comparison survive. A work sample makes that bridge easier to evaluate than a list of course names."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "U.S. tasks, education and work settings",
+      "links": [
+        {
+          "label": "Electrical Engineers tasks",
+          "href": "https://www.onetonline.org/link/summary/17-2071.00#Tasks"
+        },
+        {
+          "label": "Materials Scientists tasks and preparation",
+          "href": "https://www.onetonline.org/link/summary/19-2032.00#Tasks"
+        },
+        {
+          "label": "Electrical Engineers education and work settings",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm"
+        },
+        {
+          "label": "BLS chemists and materials scientists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/chemists-and-materials-scientists.htm",
+          "note": "Education and work environments, with Materials Scientists pay broken out."
+        },
+        {
+          "label": "UVA materials science career examples",
+          "href": "https://engineering.virginia.edu/department/materials-science-and-engineering/academics/undergraduate-programs/careers-materials-science-engineering",
+          "note": "Examples for degree holders, with no labor-market prevalence claim."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 OEWS wage tables",
+      "links": [
+        {
+          "label": "BLS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "See Concepts: gross straight-time employee wages, included and excluded elements."
+        },
+        {
+          "label": "Electrical Engineers U.S. percentiles",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00"
+        },
+        {
+          "label": "Materials Scientists wage mapping and U.S. percentiles",
+          "href": "https://www.onetonline.org/link/localwages/19-2032.00",
+          "note": "Exact detailed occupation."
+        },
+        {
+          "label": "Electrical Engineers in California",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00?st=CA"
+        },
+        {
+          "label": "Materials Scientists in California",
+          "href": "https://www.onetonline.org/link/localwages/19-2032.00?st=CA"
+        },
+        {
+          "label": "Electrical Engineers in New York",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00?st=NY"
+        },
+        {
+          "label": "Materials Scientists in New York",
+          "href": "https://www.onetonline.org/link/localwages/19-2032.00?st=NY",
+          "note": "New York Annual Median from the frozen May 2025 wage table. Some mirrors may show a different vintage."
+        },
+        {
+          "label": "Federal Student Aid net price guidance",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    },
+    {
+      "id": "licensure",
+      "title": "Education and authority",
+      "links": [
+        {
+          "label": "NCEES licensure overview",
+          "href": "https://ncees.org/licensure/"
+        },
+        {
+          "label": "ABET program accreditation",
+          "href": "https://www.abet.org/accreditation/what-is-accreditation/what-programs-does-abet-accredit/"
+        },
+        {
+          "label": "California Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf",
+          "note": "California Professional Engineers Act (2026), §6735.3(a), printed p. 13. Electrical documents and signing scope."
+        },
+        {
+          "label": "Texas engineering practice act and rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf",
+          "note": "TBPELS Acts and Rules, effective June 18, 2026, §1001.057(a)(2), (c)(1), printed p. 13. Conditions and limits of the cited exemption."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice, tools and evidence",
+      "links": [
+        {
+          "label": "NIST metrological traceability",
+          "href": "https://www.nist.gov/metrology/metrological-traceability"
+        },
+        {
+          "label": "KiCad PCB editor",
+          "href": "https://www.kicad.org/discover/pcb-design/"
+        },
+        {
+          "label": "NIST Nanoscale Reliability Group",
+          "href": "https://www.nist.gov/mml/acmd/nanoscale-reliability-group",
+          "note": "Public overview of materials characterization and reliability research."
+        }
+      ]
+    }
+  ]
+}

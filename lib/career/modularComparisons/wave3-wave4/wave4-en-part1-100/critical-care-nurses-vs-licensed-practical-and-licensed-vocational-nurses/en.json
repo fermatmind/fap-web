@@ -1,0 +1,595 @@
+{
+  "pairId": "critical-care-nurses-vs-licensed-practical-and-licensed-vocational-nurses",
+  "locale": "en",
+  "title": "Critical Care Nurses vs. Practical Nurses: Compare Care Responsibilities and Training Paths",
+  "shortTitle": "Critical Care Nurses vs. Practical Nurses",
+  "description": "Compare US critical care RN and practical nursing education, scope, pay and work.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "During a critical-care shift, an RN may review monitoring and assessment data while an LPN/LVN on an assigned team records observations and reports changes. One ICU team described by the American Association of Critical-Care Nurses has an RN perform the initial assessment and co-sign LPN documentation; that is one organization’s staffing model, not a national assignment rule. State scope, competence and unit policy determine the actual handoff.\n\nCritical care nurses are registered nurses who care for people with complex health needs in critical care settings. Licensed practical nurses and licensed vocational nurses provide nursing care within the scope of their license, state rules, supervision requirements and employer policies. Both roles involve communication and patient safety, but their education, assessment responsibilities and permitted duties differ. Job titles alone do not decide what an individual nurse may do in a particular setting.\n\nO*NET lists Holland SIC for critical care nurses and Holland SCR for practical and vocational nurses. These occupational interest patterns describe activities, not clinical competence or eligibility to practice. Use them to explore which responsibilities and work conditions interest you, then check the applicable nursing board and employer.\n",
+    "roleA": {
+      "badgeTitle": "Critical care nurse",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Critical care RN, intensive care nurse",
+      "keywords": "RN care, monitoring, handoff"
+    },
+    "roleB": {
+      "badgeTitle": "Practical or vocational nurse",
+      "riasecLabel": "Holland SCR",
+      "aliases": "Licensed practical nurse, licensed vocational nurse",
+      "keywords": "LPN, LVN, focused care, reporting"
+    },
+    "interviewBoundaryTitle": "What scope applies?",
+    "interviewBoundaryQuestions": [
+      "What RN orientation does this unit provide?",
+      "How are LPN/LVN assignments and supervision defined?"
+    ],
+    "riasecBoundaryNote": "Interest patterns do not establish clinical competence or authority."
+  },
+  "topology": {
+    "title": "A synthetic nursing training card",
+    "summary": "Two paper outputs organize an invented handoff without clinical action.",
+    "ariaLabel": "Critical care and practical nursing training handoff",
+    "leftZoneTitle": "Critical care RN training",
+    "leftSteps": [
+      {
+        "title": "Organize",
+        "detail": "Map the invented statements to SBAR."
+      },
+      {
+        "title": "Compare",
+        "detail": "Calculate the arithmetic change."
+      },
+      {
+        "title": "Ask",
+        "detail": "Propose a nonclinical instructor question."
+      }
+    ],
+    "centerZoneTitle": "Shared limits",
+    "upperBridge": {
+      "title": "Values",
+      "line1": "Invented 9:00/90 and 9:30/110 differ by 20.",
+      "line2": "No real patient or clinical conclusion."
+    },
+    "lowerBridge": {
+      "title": "Unknowns",
+      "line1": "Date and measurement source are unknown.",
+      "line2": "Recommendation is blank."
+    },
+    "rightZoneTitle": "LPN/LVN training",
+    "rightSteps": [
+      {
+        "title": "Record",
+        "detail": "Make a two-row paper record."
+      },
+      {
+        "title": "Flag",
+        "detail": "Mark date, source and Recommendation gaps."
+      },
+      {
+        "title": "Review",
+        "detail": "Propose instructor review without care."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "An LPN/LVN may work with an RN in some critical-care teams when the assignment and state rules permit. Neither the setting nor a job title removes the need to verify licensure, supervision and facility policy. A registered nurse is also accountable for practicing within the applicable scope and clinical procedures.",
+    "roleAColumn": "Critical care nurse",
+    "roleBColumn": "Practical or vocational nurse",
+    "expandButtonLabel": "Show 3 more rows: Work cost, Preparation, Boundary",
+    "collapseButtonLabel": "Hide 3 rows: Work cost, Preparation, Boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main purpose",
+        "roleA": "Provide and coordinate RN care for critically ill patients.",
+        "roleB": "Provide nursing care within the LPN/LVN scope and supervision rules.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Work product",
+        "roleA": "RN assessments, care coordination and documented communication.",
+        "roleB": "Focused observations, assigned care and documented reports.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Patient assessment, monitoring, clinical records and team information.",
+        "roleB": "Observations, assigned care information, records and supervisor direction.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Bedside monitoring, intake-and-output charts, clinical records and structured handoffs.",
+        "roleB": "Vital-sign records, clinical charts, observation tools and reporting workflows.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Patients, families, physicians, nurses and other care-team members.",
+        "roleB": "Patients, families, supervising clinicians and other care-team members.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "High-acuity work, shift coverage, emotional demands and documentation.",
+        "roleB": "Shift work, physical demands, changing assignments and documentation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "RN education, licensure and employer-specific critical-care training.",
+        "roleB": "Approved practical/vocational nursing education and LPN/LVN licensure.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A training arithmetic result is not a diagnosis or treatment plan.",
+        "roleB": "Scope and supervision depend on state law, assignment and employer policy.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A synthetic SBAR training card",
+    "summary": "AHRQ's SBAR resource for long-term-care communication describes Situation, Background, Assessment and Recommendation. It is a framework for communication, not an ICU protocol. In a simulated teaching card, Background lists a pulse of 90 at 9:00 and Assessment lists 110 at 9:30, with the source unverified. Situation says a training team asks for a handoff review; Recommendation is blank.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "In AACN’s published single-unit example, an RN and assigned LPN listen to report together; the RN completes the initial assessment, the LPN collects observations, and the RN co-signs LPN documentation. Other units and states may use different assignments. O*NET describes critical care RNs analyzing monitoring data and LPNs recording and reporting observations; neither source alone determines the scope of a particular assignment.",
+    "triggerCaveat": "The invented numbers do not establish a real patient condition or clinical response.",
+    "rows": [
+      {
+        "stage": "RN training review",
+        "roleLabel": "Critical care nurse",
+        "tone": "roleA",
+        "verifiedFacts": "O*NET describes RNs analyzing monitoring data and prioritizing care; AACN describes one RN/LPN ICU partnership.",
+        "openGaps": "Date, measurement method and source are unknown.",
+        "actionAndApproval": "Map SBAR and propose a nonclinical instructor question."
+      },
+      {
+        "stage": "LPN/LVN training record",
+        "roleLabel": "Practical or vocational nurse",
+        "tone": "roleB",
+        "verifiedFacts": "O*NET describes LPN/LVN vital-sign records and reporting; AACN describes one unit’s RN co-sign process.",
+        "openGaps": "Date, source and clinical context are unknown.",
+        "actionAndApproval": "Prepare a paper record and flag gaps for review."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Separate training arithmetic from clinical care",
+    "recoveryAcceptanceCriteria": "Both notes cite AHRQ and role tasks, identify unknowns and authorize no clinical activity.",
+    "defenseLayerNote": "One paper track organizes the stated values and SBAR headings for an instructor question; the other creates a two-row record and flags the missing date, unverified source and blank Recommendation. Lead Morgan Lee approves paper drafts and each writer corrects their own. No patient contact, assessment, monitoring, treatment, medication, clinical judgment, real handoff or system entry is authorized."
+  },
+  "payAndCerts": {
+    "title": "Pay and preparation",
+    "summary": "Compare the broad RN wage proxy, LPN/LVN wages and state licensure routes.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $68,940, $80,330, $97,550, $112,350 and $137,470 for registered nurses as a broad group. O*NET uses that group for critical care nurses; it is not a critical-care-only wage distribution. For licensed practical and vocational nurses the corresponding points were $49,740, $59,000, $64,400, $76,030 and $83,440. The broad RN median was $33,150 higher, while the LPN/LVN 90th percentile exceeded the RN 25th percentile. These distributions cannot predict an individual offer.\n\nOEWS covers wage and salary employees and excludes self-employed earnings, overtime pay, shift differentials and employer-provided benefits. Nursing offers may differ in guaranteed base hours, night or weekend premiums, benefits, paid education and staffing arrangements. Ask how overtime, orientation, call coverage and specialty training are paid. A broad RN median does not guarantee a critical-care premium or an entry-level salary.\n\nCompare local offers at similar levels using guaranteed base pay and scheduled hours. Model approved practical-nursing education and licensure against an RN pathway, including net tuition after grants, examination fees, borrowing and paid or unpaid clinical preparation. From the same career-decision date, compare the same 60 calendar months for both routes. Include guaranteed pay only during paid months, including any paid study work, and record unpaid preparation and delayed qualification. Subtract net tuition, fees and borrowing interest under stated assumptions; do not deduct both loan-funded tuition and repayment of the same principal. The outcome depends on actual programs, licenses and offers, not national medians. Ask how experience and responsibility affect grade and raises.",
+    "certs": [
+      {
+        "name": "Registered nurse licensure and critical-care preparation",
+        "officialScope": "A critical care nurse must first qualify and practice as a registered nurse; employers may provide critical-care orientation or require additional experience and training for a specific unit. BLS describes RN entry routes including a bachelor's degree, associate's degree or approved diploma program, followed by licensing. Ask what supervised orientation is provided, what support exists for new nurses and which specialty credentials are required or preferred. A voluntary specialty certificate does not replace RN licensure.",
+        "workplaceBoundary": "Specialty training or certification does not replace RN licensure.",
+        "verificationTips": "Confirm the state board, program and unit requirements.",
+        "officialLinks": [
+          {
+            "label": "California RN examination",
+            "href": "https://rn.ca.gov/applicants/lic-exam"
+          },
+          {
+            "label": "BLS registered nurses",
+            "href": "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+          }
+        ]
+      },
+      {
+        "name": "LPN/LVN licensure",
+        "officialScope": "Practical and vocational nurses generally complete an approved program and seek LPN/LVN licensure. BLS describes state licensure and the NCLEX-PN examination. Ask about program approval, clinical placements, examination eligibility, fees and an employer's supervised orientation. An LPN/LVN license is a nursing license, but it does not automatically provide RN scope or authorize every assignment in a critical care unit.",
+        "workplaceBoundary": "An LPN/LVN license does not automatically provide RN scope.",
+        "verificationTips": "Confirm state approval, examination and licensure requirements.",
+        "officialLinks": [
+          {
+            "label": "California vocational nurse licensing",
+            "href": "https://bvnpt.ca.gov/applicants/summary_vn.html"
+          },
+          {
+            "label": "BLS practical nurses",
+            "href": "https://www.bls.gov/ooh/healthcare/licensed-practical-and-licensed-vocational-nurses.htm"
+          }
+        ]
+      },
+      {
+        "name": "California licensure and Texas LVN scope",
+        "officialScope": "California's Board of Registered Nursing describes RN licensure by examination, including NCLEX-RN and board requirements; California's Board of Vocational Nursing and Psychiatric Technicians describes vocational nurse licensure and examination pathways. Texas's Board of Nursing describes LVN practice as a directed scope requiring appropriate supervision; it notes that direct on-site supervision is not necessarily required in every setting. These are state examples, and specific assignments depend on current rules, competence and facility policy.",
+        "workplaceBoundary": "Texas supervision details do not establish the rules of another state.",
+        "verificationTips": "Verify state rules, actual assignment and employer policy.",
+        "officialLinks": [
+          {
+            "label": "California RN board",
+            "href": "https://rn.ca.gov/applicants/lic-exam"
+          },
+          {
+            "label": "Texas nursing practice statements",
+            "href": "https://www.bon.texas.gov/practice_bon_position_statements_content.asp.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the role",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Orientation",
+        "question": "What supervised RN orientation is provided?"
+      },
+      {
+        "label": "Scope",
+        "question": "Who supervises LPN/LVN assignments?"
+      },
+      {
+        "label": "Pay",
+        "question": "What base hours and training are paid?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore nursing education and scope",
+    "summary": "Map role tasks, build paper communication tools, compare licensure routes and prepare state-specific employer questions.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Critical care nurse",
+        "badge": "RN training",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET critical care nurse tasks (https://www.onetonline.org/link/details/29-1141.03). Map three RN tasks to an input, output and authority question in nine labeled cells. Use public or invented information only; do not contact patients or perform clinical work."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read AHRQ SBAR tool (https://www.ahrq.gov/patient-safety/settings/long-term-care/resource/facilities/ltc/mod2ap.html). Make a paper communication-source checklist with four SBAR headings and two verification questions; use no patient data. Use public or invented information only; do not contact patients or perform clinical work."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California RN licensure (https://rn.ca.gov/applicants/lic-exam). Draw a licensure pathway with education, examination and board application, noting two items to confirm with the board. Use public or invented information only; do not contact patients or perform clinical work."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California RN board and Texas nursing scope (https://www.bon.texas.gov/practice_bon_position_statements_content.asp.html). Write three employer questions on orientation, assignment and escalation; identify Texas LVN scope as state-specific. Use public or invented information only; do not contact patients or perform clinical work. If the Texas page does not load, Texas BON Position Statement 15.27 states that LVN practice is directed and requires appropriate supervision; its guidance says direct on-site supervision may not be necessary in every setting or care situation. These are Texas-specific points, not a substitute for current rules or employer policy. The Board says supervisor proximity is determined for the specific situation considering patient conditions and the LVN’s skills, training and competence; supervision must be timely and readily available, and emergencies may require physical presence."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Practical or vocational nurse",
+        "badge": "LPN/LVN training",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET practical nurse tasks (https://www.onetonline.org/link/details/29-2061.00). Map three LPN/LVN tasks to an input, output and authority question in nine labeled cells. Use public or invented information only; do not contact patients or perform clinical work."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read AHRQ SBAR tool (https://www.ahrq.gov/patient-safety/settings/long-term-care/resource/facilities/ltc/mod2ap.html). Create a simulated record-quality checklist with three source or date fields and two instructor-review questions; no patient data. Use public or invented information only; do not contact patients or perform clinical work."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California vocational nurse licensure (https://bvnpt.ca.gov/applicants/summary_vn.html). Draw a vocational licensure pathway with program, examination and board application, noting two items to confirm. Use public or invented information only; do not contact patients or perform clinical work."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read Texas nursing scope (https://www.bon.texas.gov/practice_bon_position_statements_content.asp.html). Make a Texas-only supervision source card with two conditions and three employer questions; do not generalize to other states. Use public or invented information only; do not contact patients or perform clinical work. If the Texas page does not load, Texas BON Position Statement 15.27 states that LVN practice is directed and requires appropriate supervision; its guidance says direct on-site supervision may not be necessary in every setting or care situation. These are Texas-specific points, not a substitute for current rules or employer policy. The Board says supervisor proximity is determined for the specific situation considering patient conditions and the LVN’s skills, training and competence; supervision must be timely and readily available, and emergencies may require physical presence."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the working week",
+    "summary": "In critical care, O*NET describes an RN compiling and analyzing monitoring data, including fluid intake and output, and prioritizing assigned nursing care. An RN may review intake-and-output charts and document assessments while coordinating with the care team under the relevant scope and unit policy. Handoffs require clear identification of what was observed, what is known, what is uncertain and who must follow up. Actual care decisions depend on the patient's situation and qualified clinicians, not a practice worksheet. Ask how the unit supports new staff and handles escalation.\n\nIn practical or vocational nursing, O*NET describes measuring and recording vital signs and charting or reporting changes. In AACN’s one ICU example, an LPN collects observations and updates the partnered RN, who co-signs the LPN documentation; actual assignments depend on state rules, competence and local policy. The role and permitted tasks vary by jurisdiction and setting. Texas's Board of Nursing describes the LVN scope as directed and identifies supervision requirements; this should not be generalized as a complete rule for all states. A local employer's policies and the nurse's training also matter.\n\nIn care transitions and communication, the AHRQ SBAR framework organizes a situation, background, assessment and recommendation. Its cited page comes from long-term care and can help illustrate structured communication; it is not a substitute for an ICU protocol or a clinical handoff. A simulated training card can show how to label an unverified source, but no conclusion about a real patient follows from its numbers. Keep classroom examples free of real patient identifiers.\n\nCritical-care RN roles can involve complex situations, continuous attention, shift work, team coordination and emotionally demanding events. Actual schedules, patient assignments and staffing supports vary. Ask about orientation length, preceptor support, paid specialty education, night and weekend schedules and how the unit escalates concerns. A title does not tell you the staffing model or the support available on a particular shift.\n\nLPN/LVN work occurs in multiple settings and can involve direct care, documentation, physical demands and shifts. A hospital or other employer may assign duties differently based on state scope and patient needs. Ask who provides supervision, how assignments are made, what training is paid and how an LPN/LVN can report concerns. Avoid assuming that every practical nurse works in the same setting or that one state's supervisory rule applies everywhere.\n\nBoth roles need accurate communication and a clear distinction between information that is reported and information that has been verified. In the synthetic training card, the date and source are unknown; a reader can flag those gaps and ask an instructor a question. No one can infer a real patient condition or authorize care from the exercise. In practice, nurses follow their employer's current procedures and professional obligations.\n\nFor a critical care RN position, ask what RN education and license are required, how long orientation lasts and whether a preceptor is assigned. Which units and shifts are involved? Is specialty certification required immediately, preferred or supported later? Ask how staffing, continuing education and escalation are handled. A broad wage group does not answer these questions.\n\nFor an LPN/LVN position, ask which setting and duties are included, who supervises the work and how the employer supports scope questions. What orientation and continuing education are paid? If the position involves a critical-care team, request a clear description of the assignment and applicable state rules rather than assuming that the unit name determines permitted tasks.\n\nCompare the full route into paid work: approved program, clinical placements, examination, state license and employer orientation. Model net tuition after grants, fees, borrowing, work hours during study and potential delays. For both routes use the same decision date and 60 calendar months; count guaranteed pay in paid months, show unpaid preparation and delayed qualification, and subtract net education costs and borrowing interest without deducting the same loan principal twice. Ask how grade, experience and responsibilities affect raises and whether supervised learning is available.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "RN communication",
+        "summary": "Organize a training handoff.",
+        "interviewQuestions": [
+          "What orientation is provided?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "LPN/LVN reporting",
+        "summary": "Record and flag unknowns.",
+        "interviewQuestions": [
+          "How are concerns escalated?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Source verification",
+        "summary": "Separate reported and verified information.",
+        "interviewQuestions": [
+          "Who reviews the handoff?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Scope",
+        "summary": "Check state and employer requirements.",
+        "interviewQuestions": [
+          "Who supervises assignments?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Unit coverage",
+        "summary": "Ask about shifts and preceptors.",
+        "interviewQuestions": [
+          "How is orientation paid?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Assignment",
+        "summary": "Ask about setting and supervision.",
+        "interviewQuestions": [
+          "Who reviews scope questions?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Education",
+        "summary": "Ask about RN program and licensure.",
+        "interviewQuestions": [
+          "What costs are paid?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Licensure",
+        "summary": "Ask about approved practical programs.",
+        "interviewQuestions": [
+          "What continuing education is required?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What orientation, scope and supervision apply?"
+    ],
+    "crossTrackNote": "A paper exercise cannot authorize care or determine a patient condition.",
+    "offlinePrintHint": "Bring these questions to an approved program or employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a synthetic nursing handoff",
+    "summary": "Choose one track: five minutes.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "AHRQ SBAR tool",
+        "href": "https://www.ahrq.gov/patient-safety/settings/long-term-care/resource/facilities/ltc/mod2ap.html",
+        "note": "Long-term-care communication, not an ICU protocol."
+      },
+      {
+        "label": "Critical care nurse tasks",
+        "href": "https://www.onetonline.org/link/details/29-1141.03",
+        "note": "Track A."
+      },
+      {
+        "label": "LPN/LVN tasks",
+        "href": "https://www.onetonline.org/link/details/29-2061.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A synthetic teaching card contains no real patient. Situation says a training team asks for a handoff review; Background lists an invented pulse of 90 at 9:00; Assessment lists 110 at 9:30 and says the source is unverified; Recommendation is blank. Date, measurement method, accuracy, clinical context, assignment and facility policy are unknown. Lead Morgan Lee approves paper drafts; each writer corrects their own. No patient contact, assessment, monitoring, treatment, medication, clinical judgment, real handoff or system entry is authorized.",
+    "taskA": {
+      "title": "Track A · RN training review",
+      "instruction": "Write Lee a critical-care RN-oriented educational note citing a monitoring task and AHRQ. Calculate the difference, map the stated facts to SBAR sections and propose a paper instructor question about source verification and the blank Recommendation. Identify two unknowns and explain why the change cannot establish a patient condition or response."
+    },
+    "taskB": {
+      "title": "Track B · LPN/LVN training record",
+      "instruction": "Write Lee an LPN/LVN-oriented educational record citing a recording or reporting task and AHRQ. Make a two-row paper record with the stated times and invented values; flag the missing date, unverified source and blank Recommendation for instructor review. Explain why the card cannot establish nursing scope or authorize care. Separate Lee's approval from your correction."
+    },
+    "rubricTitle": "Check",
+    "rubricHeading": "Review",
+    "rubricPassRule": "Meet common and chosen-track checks.",
+    "rubricItems": [
+      "Common: Address Lee, cite the role and AHRQ, list two unknowns, label the card invented and authorize no clinical activity.",
+      "Track A: Calculate 20 beats per minute as arithmetic, map SBAR and ask a nonclinical instructor question.",
+      "Track B: Record both simulated times and values, flag date, source and Recommendation, and distinguish approval from correction."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Morgan, O*NET describes monitoring patients among critical-care nurse tasks. AHRQ's long-term-care SBAR tool organizes Situation, Background, Assessment and Recommendation. In this invented card, the training-review request is Situation, 9:00/90 is Background, 9:30/110 with unverified source is Assessment, and Recommendation is blank. The arithmetic difference is 20 beats per minute. Date and measurement method are unknown. Could an instructor explain what source verification and nonclinical information belong in the blank field? The invented change establishes no patient condition or response. You approve this paper draft and I correct it; no clinical activity is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Morgan, O*NET lists recording or reporting patient information among LPN/LVN tasks. AHRQ's long-term-care SBAR resource includes a Recommendation section. My invented paper record has two rows: 9:00 — 90; 9:30 — 110. The date is missing, the second source is unverified and Recommendation is blank; I flag these for instructor review. The clinical context and actual assignment are unknown. The card cannot establish nursing scope or authorize care. You approve the draft; I correct it. No patient contact, assessment, treatment or real handoff is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Critical Care Nurses",
+        "href": "/en/career/jobs/critical-care-nurses"
+      },
+      {
+        "label": "Practical Nurses",
+        "href": "/en/career/jobs/licensed-practical-and-licensed-vocational-nurses"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "May 2025 employee medians were $97,550 for the broad RN group used as a critical-care proxy and $64,400 for LPNs/LVNs, a $33,150 difference; the RN figure is not specialty-specific and distributions overlap. Ask about guaranteed base pay, shift premiums and benefits, which OEWS treats separately from excluded overtime and shift differentials. Compare same-city base pay and scheduled hours at similar levels, listing benefits, education costs and variable premiums separately. Ask how experience, unit responsibilities and grade affect raises. Check whether an RN position includes supervised monitoring and handoff development and whether an LPN/LVN position provides supervised observation, reporting and scope guidance rather than only repetitive tasks; no advancement is guaranteed."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting salaries?",
+      "answer": "No. The percentiles include employees across experience, settings and employers. Ask for the actual base rate, guaranteed hours, orientation pay and shift arrangements."
+    },
+    {
+      "id": "3",
+      "question": "Do these figures include all nursing compensation?",
+      "answer": "OEWS excludes overtime pay, shift differentials, employer benefits and self-employed earnings. Compare benefits, paid education and shift premiums separately from guaranteed base wages."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare education and growth?",
+      "answer": "From one common career-decision date, compare the same 60 calendar months for both routes. Count guaranteed earnings only in paid months, show unpaid clinical preparation and possible licensing delays, and subtract net tuition, exam fees and borrowing interest without deducting loan-funded tuition and the same principal repayment twice. Ask how experience, unit responsibilities and grade affect raises and whether the role offers supervised learning rather than only repetitive assignments. Results depend on actual programs and offers."
+    },
+    {
+      "id": "5",
+      "question": "Can an LPN/LVN become a critical care RN?",
+      "answer": "A practical nurse can explore an approved RN education and licensure pathway, including available bridge programs. Eligibility, credits and time vary by program and state; a critical care employer may require additional orientation or experience."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these roles in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize a document in its chat pane, according to Microsoft; access depends on licensing and organization settings. An educator could summarize a simulated training handoff and check it against the original. For this exercise, use simulated material only and do not enter any real patient information. Nurses and clinical teams remain responsible for verification, scope, facility policy and judgment: a summary is not a diagnosis, authorization to practice or prediction that a nursing role will disappear."
+    },
+    {
+      "id": "7",
+      "question": "Which path fits me?",
+      "answer": "Compare the education timeline, nursing scope, desired setting, physical demands, supervision and type of responsibility. Speak with approved programs and employers about actual pathways and support before deciding."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "Critical care nurse tasks",
+          "href": "https://www.onetonline.org/link/details/29-1141.03"
+        },
+        {
+          "label": "Broad RN wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1141.00"
+        },
+        {
+          "label": "LPN/LVN tasks",
+          "href": "https://www.onetonline.org/link/details/29-2061.00"
+        },
+        {
+          "label": "LPN/LVN wages",
+          "href": "https://www.onetonline.org/link/localwages/29-2061.00"
+        },
+        {
+          "label": "Social interests",
+          "href": "https://www.onetonline.org/explore/interests/Social"
+        },
+        {
+          "label": "Investigative interests",
+          "href": "https://www.onetonline.org/explore/interests/Investigative"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Communication and state nursing sources",
+      "links": [
+        {
+          "label": "AHRQ SBAR",
+          "href": "https://www.ahrq.gov/patient-safety/settings/long-term-care/resource/facilities/ltc/mod2ap.html"
+        },
+        {
+          "label": "AACN single ICU team example",
+          "href": "https://www.aacn.org/blog/adding-lpns-lvns-to-your-icu-team"
+        },
+        {
+          "label": "California RN examination",
+          "href": "https://rn.ca.gov/applicants/lic-exam"
+        },
+        {
+          "label": "California vocational nursing",
+          "href": "https://bvnpt.ca.gov/applicants/summary_vn.html"
+        },
+        {
+          "label": "Texas nursing practice statements",
+          "href": "https://www.bon.texas.gov/practice_bon_position_statements_content.asp.html"
+        },
+        {
+          "label": "Microsoft: summarize a document with Copilot in Word",
+          "href": "https://support.microsoft.com/en-us/word/copilot/create-a-summary-of-your-document-with-copilot-in-word"
+        }
+      ]
+    }
+  ]
+}

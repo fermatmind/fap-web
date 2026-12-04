@@ -1,0 +1,520 @@
+{
+  "pairId": "construction-laborers-vs-floor-layers-except-carpet-wood-and-hard-tiles",
+  "locale": "en",
+  "title": "Construction Laborers vs. Floor Layers: Broad Site Work or a Flooring Specialty?",
+  "shortTitle": "Construction Laborers vs. Floor Layers",
+  "description": "Compare construction labor and resilient floor installation by daily work, pay, training, physical demands, and a safe paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A renovation needs materials moved and several crews supported before its rooms can be finished. Someone also has to prepare a floor surface and install the specified covering. A construction laborer contributes to a range of site tasks; the floor layer covered here concentrates on coverings other than carpet, wood, and hard tile, including resilient flooring. Choose the first path if changing assignments across a project appeals to you; consider the second if you want to develop a more specific finishing skill and live with its close-up quality demands.",
+    "roleA": {
+      "badgeTitle": "Construction laborer",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Construction laborer; construction worker; site work laborer",
+      "keywords": "Site preparation, material handling, crew support, work orders"
+    },
+    "roleB": {
+      "badgeTitle": "Floor layer",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Floor layer; flooring installer; vinyl installer",
+      "keywords": "Resilient floor covering, substrate, layout, finishing"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the assignment",
+    "interviewBoundaryQuestions": [
+      "For the laborer position, which crews and phases would I support, and who assigns and checks my work?",
+      "For the floor position, which coverings and substrate preparations are actually part of the job, and who checks the finished installation?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests, not demonstrated skills, physical capacity, licensing, or a hiring outcome. Job titles overlap, so check the work itself."
+  },
+  "topology": {
+    "title": "Two routes through the same renovation",
+    "summary": "These are simplified work sequences, not a staffing plan for every project. Assignments and approvals belong to the employer and project.",
+    "ariaLabel": "Three construction labor steps and three floor laying steps connected by a crew handoff",
+    "leftZoneTitle": "Construction labor",
+    "leftSteps": [
+      {
+        "title": "Receive the assignment",
+        "detail": "Understand the work order, the area, the materials involved, and the supervisor's instructions. A laborer's actual scope depends on the crew and project."
+      },
+      {
+        "title": "Support site work",
+        "detail": "Contribute assigned physical labor, material movement, or preparation for the trades. Record an obstruction or missing detail rather than treating it as permission to change another crew's work."
+      },
+      {
+        "title": "Hand off the status",
+        "detail": "Tell the designated supervisor what was completed, what remains, and what could affect the next crew. A clear handoff helps the project coordinator decide what happens next."
+      }
+    ],
+    "centerZoneTitle": "Shared project",
+    "upperBridge": {
+      "title": "A room is ready for review",
+      "line1": "The labor crew reports its assigned work and unresolved conditions.",
+      "line2": "The coordinator decides whether the next assignment can be released."
+    },
+    "lowerBridge": {
+      "title": "A concern returns upstream",
+      "line1": "The flooring crew identifies a missing specification or questionable condition.",
+      "line2": "The responsible reviewer decides the disposition before further authorized work."
+    },
+    "rightZoneTitle": "Floor laying",
+    "rightSteps": [
+      {
+        "title": "Read the flooring scope",
+        "detail": "Identify the specified covering, the area, and the requirements supplied for the substrate. The public occupational category includes several coverings but excludes carpet, wood, and hard tile."
+      },
+      {
+        "title": "Prepare and install",
+        "detail": "Under the actual employer's instructions, floor layers prepare surfaces and install coverings using the relevant materials and equipment. The details depend on the product and project."
+      },
+      {
+        "title": "Review the finish",
+        "detail": "Check the assigned work against the project's instructions and communicate any unresolved condition. Acceptance authority belongs to the person identified by the contract or employer."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Where the jobs feel different",
+    "summary": "The first four rows show the core choice. Expand the remaining four for working conditions, entry, responsibility, and project cycles.",
+    "roleAColumn": "Construction laborer",
+    "roleBColumn": "Floor layer",
+    "expandButtonLabel": "Show 4 more differences",
+    "collapseButtonLabel": "Hide 4 differences",
+    "rows": [
+      {
+        "id": "outcome",
+        "dimension": "Main contribution",
+        "roleA": "A completed assigned piece of site preparation, material support, or another physical task that allows the crew to continue. The visible outcome may change as the project moves through phases.",
+        "roleB": "An assigned floor-covering installation, including the surface and finish work within the worker's instructions. The result is judged against the specified covering and project requirements.",
+        "defaultVisible": true
+      },
+      {
+        "id": "day",
+        "dimension": "Daily work",
+        "roleA": "The job can move among several tasks and trades. You may need to understand a new assignment quickly and explain what is ready for the next crew.",
+        "roleB": "The work centers on floor surfaces and coverings. Measuring, preparing, positioning, and finishing can make small discrepancies matter across a room.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "O*NET describes construction laborers using hand and power tools and handling construction materials. The exact tool and training depend on the assignment; a tool's presence in a description is not personal authorization to use it.",
+        "roleB": "O*NET describes cutting and fitting covering, preparing surfaces, and using tools such as a hand roller. Product instructions and the assigned material determine the actual method; a floor layer is not automatically assigned carpet, wood, or hard tile.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "Employer and team",
+        "roleA": "A construction contractor or crew may assign work across a building, civil, or specialty project. Ask which trade supervises the position and what happens when one phase ends.",
+        "roleB": "A flooring contractor or construction employer may assign a particular covering and finish scope. Ask whether the opening is for resilient flooring or a broader combination of flooring trades.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and deal breakers",
+        "roleA": "Physical work, changing sites, weather exposure on outdoor assignments, and early starts can be decisive drawbacks. Travel and scheduling are offer-specific, not guaranteed by the occupation title.",
+        "roleB": "Floor installation can involve prolonged kneeling, bending, moving materials, and finishing work. Indoor work is not necessarily easy on the body, and schedules can depend on when rooms become available.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and learning",
+        "roleA": "A degree is not the only route. Employer training or a registered apprenticeship may introduce the work, but admission, pay progression, and training hours belong to the actual program.",
+        "roleB": "A candidate can investigate employer training or apprenticeship for the specific covering. A broad flooring course does not by itself establish competence in every material or earn a contractor license.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Responsibility and sign-off",
+        "roleA": "Complete the assigned scope and report a problem to the supervisor. A laborer's report is not a project approval or permission to release a following trade.",
+        "roleB": "Report a questionable substrate or missing specification and follow the project's decision. Installing a covering does not automatically make the worker the contract approver or licensed contractor.",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "Project changes and trade-offs",
+        "roleA": "A broad assignment can expose you to different stages, but the next task, location, and hours may change with the project. Ask what continuity the employer offers between projects.",
+        "roleB": "A specific finishing skill provides a clearer work focus, but access to the room and the preceding trades can affect the schedule. Ask how waiting time, travel, and rework are handled.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A room-status handoff and a mixed flooring bid",
+    "summary": "A public bid table supplies the package context; room statuses, notes and approval roles are simulated.",
+    "triggerLabel": "Scenario: ",
+    "triggerBody": "The bid table records tile, carpet and resilient flooring together, with a lowest listed base bid of $33,332. A simulated sheet reports five of eight rooms ready for review, leaving three with no recorded status.",
+    "triggerCaveat": "The bid is not a resilient-only cost or award. Actual site conditions, product details and authority are unknown; no site work or inspection is requested.",
+    "rows": [
+      {
+        "stage": "Report",
+        "roleLabel": "Construction laborer",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated sheet lists five of eight rooms ready for review and three without status.",
+        "openGaps": "The actual room status, scope and authority remain unknown.",
+        "actionAndApproval": "A calculates the three missing statuses and sends a paper note to B without claiming acceptance."
+      },
+      {
+        "stage": "Review",
+        "roleLabel": "Floor layer",
+        "tone": "roleB",
+        "verifiedFacts": "The public table lists a mixed package and $33,332 as the lowest listed base bid.",
+        "openGaps": "Resilient product and room scope are not supplied; the bid does not establish an award.",
+        "actionAndApproval": "B retains A’s note, identifies the mixed-bid boundary, requests scope information and submits the notes for review."
+      },
+      {
+        "stage": "Decide",
+        "roleLabel": "Project coordinator",
+        "tone": "neutral",
+        "verifiedFacts": "The combined paper record distinguishes real bid figures from simulated room statuses.",
+        "openGaps": "Actual conditions, award, scope and authority remain unknown.",
+        "actionAndApproval": "The reviewer may return the notes for correction and re-review or approve them. After reviewer approval, the coordinator separately approves before sending."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What would make the handoff complete?",
+    "recoveryAcceptanceCriteria": "The paper record identifies the three missing room statuses, the lowest mixed-package bid and its limits, requests product and scope, and records reviewer approval followed by separate coordinator approval before sending.",
+    "defenseLayerNote": "A report, a technical decision, and permission to carry out work are separate actions. The public case does not identify the people who would hold those powers on another project."
+  },
+  "payAndCerts": {
+    "title": "Pay, training, and contractor boundaries",
+    "summary": "Compare employee wages on the same basis before considering an offer's hours, training costs, benefits, or business expenses.",
+    "salaryHeading": "What the figures do and do not show",
+    "salaryBody": "The 2025 U.S. OEWS employee estimates reported through O*NET show substantial overlap: the laborer 75th percentile of $59,740 exceeds the floor layer median of $56,460. For construction laborers, the 10th, 25th, 50th, 75th, and 90th annual percentiles are $35,090, $38,620, $47,120, $59,740, and $78,090. For the specified floor-layer occupation they are $37,600, $45,660, $56,460, $73,840, and $96,700. These are two distinct national occupation estimates for the same year, not individual career stages or guaranteed offers. OEWS wages cover employees and exclude overtime premiums and benefits; annual figures use the survey's annualization conventions. The median difference is $9,340, but it does not predict the difference between two particular offers.\n\nAn employee offer may specify an hourly base rate, scheduled hours, overtime terms, benefits, travel treatment, and any premiums. A floor installer paid by output or a contractor quoting a job needs a different calculation: revenue or a project bid is not an employee's wage, and expenses and unpaid time matter. Registered apprenticeships combine paid work with instruction, but the starting rate, progression, fees, and availability depend on the actual program. The public mixed-flooring bid used below cannot tell you an installer's pay or a single material's price.\n\nFor a transparent five-year illustration, assume 2,000 paid hours a year, constant pay, no overtime, taxes, benefits, raises, unemployment, or inflation. At the published median hourly rates, labor pays $22.66 × 2,000 × 5 = $226,600 gross; the floor role pays $27.15 × 2,000 × 5 = $271,500 gross. If each hypothetical training route has $3,000 in unreimbursed tuition and supplies, the simple balances are $223,600 and $268,500 before living costs and taxes. Separately, multiplying the published annual medians by five gives $235,600 and $282,300, or $232,600 and $279,300 after the same assumed $3,000. Do not add the hourly and annual totals: they use different annual-hour assumptions. A real comparison must replace the example with paid hours, net tuition after grants, borrowed amounts and interest, time in training, and the written offer.",
+    "certs": [
+      {
+        "name": "Registered apprenticeship",
+        "officialScope": "The U.S. Department of Labor describes registered apprenticeship as a paid work and training pathway. A particular program's eligibility, occupation, wage schedule, and classroom requirements must be checked with that program.",
+        "workplaceBoundary": "It is a training route, not a guarantee of employment, completion, or a state contractor license. Confirm that the actual program teaches the work you want.",
+        "verificationTips": "Check the program sponsor, location, entry requirements, pay progression, and any costs before enrolling.",
+        "officialLinks": [
+          {
+            "label": "Apprenticeship.gov: Explore apprenticeship",
+            "href": "https://www.apprenticeship.gov/apprenticeship-job-finder"
+          }
+        ]
+      },
+      {
+        "name": "California C-15 flooring contractor classification",
+        "officialScope": "California's Contractors State License Board describes C-15 as a flooring and floor covering contractor classification. It concerns the contractor's licensed business scope.",
+        "workplaceBoundary": "Do not treat C-15 as a personal license every employee must hold. Whether a business needs a license depends on its work and the state's rules.",
+        "verificationTips": "Check the classification and the actual contractor's license status with the state before accepting a claim about a business.",
+        "officialLinks": [
+          {
+            "label": "California contractor classifications",
+            "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/"
+          }
+        ]
+      },
+      {
+        "name": "Oregon Construction Contractors Board license",
+        "officialScope": "Oregon's CCB explains licensing for businesses that work for compensation in construction, subject to the state's rules and exceptions.",
+        "workplaceBoundary": "This is a business contractor requirement, not a claim that every construction laborer or floor-layer employee must hold an individual CCB contractor license.",
+        "verificationTips": "Check the CCB's current business requirements, exemptions, and license lookup for the actual employer or prospective business.",
+        "officialLinks": [
+          {
+            "label": "Oregon CCB licensing",
+            "href": "https://www.oregon.gov/ccb/licensing/pages/default.aspx"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Before accepting a written offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid time",
+        "question": "Which travel, waiting, training, and overtime hours are paid, and at what rate?"
+      },
+      {
+        "label": "Learning",
+        "question": "Which assigned tasks can a beginner learn, who supervises them, and how is progress assessed?"
+      },
+      {
+        "label": "Expenses",
+        "question": "Who pays for required training, protective equipment, tools, and transportation?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Use the two lists independently. A skill you can learn and a work condition you do not want to accept are different decisions; neither list predicts a hiring outcome.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "a-handoff",
+        "track": "A",
+        "label": "Describe a crew handoff",
+        "summary": "Can you turn an assignment into a short status report that separates completed work from an unresolved question?",
+        "interviewQuestions": [
+          "How does the crew report work that is incomplete or blocked?"
+        ]
+      },
+      {
+        "id": "a-sequence",
+        "track": "A",
+        "label": "Follow changing assignments",
+        "summary": "Can you identify the next assigned task without assuming authority over another trade?",
+        "interviewQuestions": [
+          "Which tasks would an entry-level laborer learn during the first few months?"
+        ]
+      },
+      {
+        "id": "b-scope",
+        "track": "B",
+        "label": "Read a covering scope",
+        "summary": "Can you distinguish a specified resilient covering from a mixed package that also includes other flooring trades?",
+        "interviewQuestions": [
+          "Which floor coverings does this opening actually involve?"
+        ]
+      },
+      {
+        "id": "b-detail",
+        "track": "B",
+        "label": "Keep evidence and assumptions separate",
+        "summary": "Can you identify a missing substrate requirement instead of treating a bid total as an installation instruction?",
+        "interviewQuestions": [
+          "Who checks the substrate and resolves a missing product requirement?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to consider separately",
+    "conditionsOptions": [
+      {
+        "id": "physical",
+        "label": "Physical demands",
+        "summary": "Compare the labor role's assigned lifting and site movement with the floor role's bending and kneeling. The exact duties need to be described by the employer.",
+        "interviewQuestions": [
+          "What are the physical demands of this specific position and what equipment or assistance is provided?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Hours and location",
+        "summary": "A project schedule can affect start time, location, and continuity. Decide what travel and schedule changes are workable for you.",
+        "interviewQuestions": [
+          "Where will I report, and how are travel and changes in scheduled hours handled?"
+        ]
+      },
+      {
+        "id": "instruction",
+        "label": "Supervision and safety",
+        "summary": "A beginner needs a clear assignment and someone responsible for training and checking the work. A job title alone does not establish the safety process.",
+        "interviewQuestions": [
+          "Who trains a new worker, and how can the worker report an unfamiliar or unsafe assignment?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would a successful first three months look like in this position?"
+    ],
+    "crossTrackNote": "Do not combine the two lists into a single score. You can be interested in a task and still decide that the schedule or physical conditions are unsuitable.",
+    "offlinePrintHint": "Write down the conditions you need and compare them with the written offer and the employer's answers."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: a mixed flooring bid",
+    "summary": "Choose one track. Read the public table or the same-source excerpt below, then write a short handoff. This is a paper-only simulation: do not visit a site, touch materials, operate equipment, or perform construction.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Offline source card: ",
+    "factSummary": "A Florida college’s February 17, 2022 bid tabulation lists package 09C as tile, carpet and resilient flooring. The five base bids are $42,215, $40,065, $42,000, $45,317 and $33,332. The document records bids received, not a pricing evaluation; review for completeness precedes subcontract awards. No award, flooring-product breakdown or room-level specification is supplied.\n\nFor this exercise only, a room-status sheet lists eight rooms: five reported ready for review and three without status. A writes a room-status handoff; B writes a flooring-scope note. No actual site condition, floor product or authority is established. The simulated reviewer may return notes for correction and re-review or approve them. After reviewer approval, the coordinator separately approves before onward sending.",
+    "publicLinks": [
+      {
+        "label": "College board packet, page 97",
+        "href": "https://www.tsc.fl.edu/media/divisions/board-of-trustees-documents/2022/march/District-Board-of-Trustees-Packet-Document.pdf#page=97",
+        "note": "The table covers a mixed package. Its numbers are bids, not the cost of resilient flooring alone."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: construction labor handoff",
+      "instruction": "Use the simulated room-status sheet to calculate how many rooms have no status. Send a paper handoff to B, without treating reported readiness as acceptance or claiming completed work."
+    },
+    "taskB": {
+      "title": "Track B: floor-layer handoff",
+      "instruction": "Retain A’s note. Identify the lowest listed base bid and explain why it does not establish a resilient-only price or award. Ask for the missing product and room scope; send both notes for review."
+    },
+    "rubricTitle": "Check your selected track",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet both common checks and both checks for your selected track.",
+    "rubricItems": [
+      "Common: Distinguish the public mixed flooring bid table from the simulated room-status sheet and leave real conditions and authority unknown.",
+      "Common: State that a returned draft is corrected and re-reviewed; after reviewer approval, the coordinator separately approves before sending.",
+      "Track A: Calculate 8 minus 5 equals 3 rooms with no recorded status.",
+      "Track A: Pass the status note to B without claiming room acceptance or completed work.",
+      "Track B: Identify $33,332 as the lowest listed base bid and retain A’s handoff.",
+      "Track B: Explain the mixed bid is neither a resilient-only price nor an award; request the missing product and room scope."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "The public table combines tile, carpet and resilient flooring; the eight-room status sheet is simulated. Five are reported ready for review, so 8 minus 5 leaves three rooms with no recorded status. I pass the status to B without claiming room acceptance or completed work. Real conditions and authority are unknown. A reviewer may return the notes for correction and re-review; after reviewer approval, the coordinator separately approves before sending.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "I retain A’s simulated note: five rooms are reported ready for review and three lack a recorded status; real conditions and authority remain unknown. The public table lists mixed tile, carpet and resilient flooring bids. The lowest listed base bid is $33,332; it is not a resilient-only price or proof of an award. I request the missing flooring product and room scope. The reviewer may return both notes for correction and re-review; after reviewer approval, the coordinator separately approves before sending."
+  },
+  "tools": {
+    "title": "Choose one useful next step",
+    "summary": "Start with the tool that answers your current question. You do not need to take two assessments in sequence.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "Interest",
+        "tone": "roleA",
+        "title": "Explore your work interests",
+        "description": "Use the 60-question Holland interest test if you have not yet settled on a direction.",
+        "purposeHint": "A starting point for exploration, not a qualification test.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Reflect",
+        "meta": "Work style",
+        "tone": "roleB",
+        "title": "Consider work style and conditions",
+        "description": "Use the 94-question career test when you want to reflect on activities, work style, and conditions.",
+        "purposeHint": "Use it to generate questions, not to replace an offer review.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two careers",
+        "tone": "roleB",
+        "title": "Compare another pair",
+        "description": "Choose two careers in the comparison tool when another occupation deserves a closer look.",
+        "purposeHint": "Use a different pair if neither role here fits.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "Next actions",
+        "tone": "accent",
+        "title": "Record your questions and actions",
+        "description": "Use the career interest worksheet to organize the questions you want to investigate.",
+        "purposeHint": "Copy or export your notes if you want to keep them.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Construction laborer profile",
+        "href": "/en/career/jobs/construction-laborers"
+      },
+      {
+        "label": "Floor layer profile",
+        "href": "/en/career/jobs/floor-layers-except-carpet-wood-and-hard-tiles"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "choose",
+      "question": "Which role should I explore first?",
+      "answer": "Start with construction labor if you want to investigate a broad range of assigned site tasks; start with this floor-layer role if the specific process and finish of resilient or other in-scope coverings interests you. Neither preference establishes ability or tells you what a particular employer will assign. Compare an actual job description with the physical conditions and supervision you need."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare pay and advancement?",
+      "answer": "Compare an employee's base rate, paid hours, overtime terms, benefits, travel treatment, and any written premium before comparing totals. For advancement, ask whether the employer recognizes broader crew responsibilities, verified flooring skills, training completion, or supervisory duties in its grading and review process; those are questions to verify, not proven causes of a higher ceiling. Avoid an opening that offers only repetitive support with no route to learn the core work if development is your goal. Convert two same-location, similar-level offers to annual paid hours, then deduct your own training and travel costs; keep contractor revenue and employee pay separate."
+    },
+    {
+      "id": "degree",
+      "question": "Do I need a four-year degree?",
+      "answer": "A four-year degree is not the only entry route for either role. Employer training and registered apprenticeship are routes to investigate, although individual programs can have admission requirements and costs. Compare the actual paid training schedule, instruction, supervision, and expenses instead of assuming that every opening offers the same pathway."
+    },
+    {
+      "id": "license",
+      "question": "Does a worker need a contractor license?",
+      "answer": "Do not assume that an employee needs to hold the contractor's business license personally. California's C-15 classification and Oregon's CCB rules concern contractor business activity; they do not make those licenses a universal requirement for every employee. A person starting a contracting business should check the current rules for the state, type of work, and business arrangement."
+    },
+    {
+      "id": "floor-scope",
+      "question": "Does this floor-layer category include every flooring trade?",
+      "answer": "No. The fixed occupation here excludes carpet, wood, and hard tile, while including other floor coverings such as resilient products. A real employer may advertise a broader mixed role, so identify the coverings and tasks in the opening rather than assigning the entire flooring industry to this occupation."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "A spreadsheet can sort a bid table or calculate differences between its recorded amounts, and a text tool can draft a question list from a supplied work order. A person still has to verify the source, distinguish a mixed package from a single material, and follow the project's actual review and authorization process. This observation does not establish a replacement rate or prove that a particular employer uses AI."
+    },
+    {
+      "id": "physical",
+      "question": "Which job is less physically demanding?",
+      "answer": "Neither title guarantees a lighter job. A laborer's specific tasks can involve physical site work, while flooring work can involve bending, kneeling, handling materials, and finishing. Ask for the actual duties, schedule, assistance, and equipment in the written opening before deciding whether the conditions are workable."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupational tasks and wages",
+      "links": [
+        {
+          "label": "O*NET: Construction laborers",
+          "href": "https://www.onetonline.org/link/details/47-2061.00",
+          "note": "Occupation 47-2061.00; task descriptions and occupational scope."
+        },
+        {
+          "label": "O*NET: Floor layers",
+          "href": "https://www.onetonline.org/link/details/47-2042.00",
+          "note": "Occupation 47-2042.00; excludes carpet, wood, and hard tiles."
+        },
+        {
+          "label": "O*NET: Construction laborer national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2061.00",
+          "note": "2025 BLS wage estimates; national employee percentiles."
+        },
+        {
+          "label": "O*NET: Floor-layer national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2042.00",
+          "note": "2025 BLS wage estimates; national employee percentiles."
+        },
+        {
+          "label": "BLS OEWS overview",
+          "href": "https://www.bls.gov/oes/",
+          "note": "Survey scope and wage methodology; occupational estimates do not predict individual offers."
+        }
+      ]
+    },
+    {
+      "id": "training-and-rules",
+      "title": "Training and business licensing",
+      "links": [
+        {
+          "label": "U.S. Department of Labor: Registered apprenticeship",
+          "href": "https://www.apprenticeship.gov/",
+          "note": "Paid work and instruction; individual program requirements vary."
+        },
+        {
+          "label": "California CSLB: Licensing classifications",
+          "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/",
+          "note": "C-15 is a contractor classification; check current rules for the business."
+        },
+        {
+          "label": "Oregon CCB: Licensing",
+          "href": "https://www.oregon.gov/ccb/licensing/pages/default.aspx",
+          "note": "Contractor business licensing and state-specific requirements."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Public exercise source",
+      "links": [
+        {
+          "label": "Tallahassee State College board packet, page 97",
+          "href": "https://www.tsc.fl.edu/media/divisions/board-of-trustees-documents/2022/march/District-Board-of-Trustees-Packet-Document.pdf#page=97",
+          "note": "February 17, 2022 bid tabulation, package 09C. The package combines tile, carpet, and resilient flooring; the table records bids and is not a pricing evaluation."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,576 @@
+{
+  "pairId": "document-management-specialists-vs-regulatory-affairs-specialists",
+  "locale": "zh-TW",
+  "title": "企業文件與知識管理專員 vs 產品法規事務專員：標籤草稿已歸檔，變更案還缺哪份附件",
+  "shortTitle": "企業文件與知識管理專員 vs 產品法規事務專員",
+  "description": "同一張標籤變更待件卡，分辨文管保存、新舊核定資料及法規補件。附臺灣薪資背景與案卷練習。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "第五版標籤待件卡還缺本案 L2 與 L3 的同款標籤對照。L2 仍是核定版，L3 草稿已歸檔，未見准用文件。文管確認收到什麼及哪一版可用。醫材法規專員核缺件及下一輪內部審閱。",
+    "roleA": {
+      "badgeTitle": "企業文件與知識管理專員",
+      "riasecLabel": "何倫 CIE",
+      "aliases": "文管、文件管制專員",
+      "keywords": "有效版、文件履歷、保存"
+    },
+    "roleB": {
+      "badgeTitle": "產品法規事務專員",
+      "riasecLabel": "何倫 CEI",
+      "aliases": "醫材法規事務、查驗登記專員",
+      "keywords": "核定標籤、變更附件、補件"
+    },
+    "interviewBoundaryTitle": "工作在維護文件，或把許可證案卷補齊",
+    "interviewBoundaryQuestions": [
+      "文管的成品是可以回查的有效清單，還是只做收檔？",
+      "法規職能辨識材料缺口，還是只能催原廠及轉寄？"
+    ],
+    "riasecBoundaryNote": "何倫前三，文管為事務、研究、企業，獨立 CI；產品法規事務專員為事務、企業、研究，簡碼 CEI。兩人都要讀證據，做的交件不同。"
+  },
+  "topology": {
+    "title": "從收到一份稿，到能交一個適用案卷",
+    "summary": "文管的版本台帳讓法規人員有核定資料。法規人員回覆本案缺口及後續權責，文管再依有效證明更新。",
+    "ariaLabel": "左為文件歸檔及使用，右為產品許可證變更證據。",
+    "leftZoneTitle": "文管把版本及狀態保住",
+    "leftSteps": [
+      {
+        "title": "留最新收檔與歷程",
+        "detail": "將本次收到的版本、日期、文件持有人和來源記入收檔表，順便核是否已有核定版及是否可抽調。"
+      },
+      {
+        "title": "審核准狀態",
+        "detail": "已收是存檔，最新稿和主管機關核定檔以原件分開。內閱或批准發布各需要自己的證明。"
+      },
+      {
+        "title": "交可查的版本",
+        "detail": "更新台帳時只用已知欄，保留歷程和待件。內容適用或是否需對外變更交法規或品質權責人。"
+      }
+    ],
+    "centerZoneTitle": "同一版次追兩種不同證明",
+    "upperBridge": {
+      "title": "收檔",
+      "line1": "索引、入檔、現行狀態",
+      "line2": "保留可查來源"
+    },
+    "lowerBridge": {
+      "title": "案卷",
+      "line1": "擬變更、對照、補件",
+      "line2": "留待審及核可人"
+    },
+    "rightZoneTitle": "法規專員做案卷比對",
+    "rightSteps": [
+      {
+        "title": "先讀適用公開類別",
+        "detail": "查這次的對象、現行核定內容和擬變更。標籤、說明書或包裝須按實際變更類別及主管規範。"
+      },
+      {
+        "title": "擬附件及缺件單",
+        "detail": "把核定版、擬版、差異證明及來源分列。送審前向文件持有人和法規主管核本案適用原件。"
+      },
+      {
+        "title": "區分收檔、審查和核准",
+        "detail": "整理案卷供公司審閱，由獲授權者送件。依法需要中央主管機關核准的變更，等機關核准才實施。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列比較文管與醫材法規專員",
+    "summary": "先看五列，從工作成品到權責。展開 2 列了解入行和實際工時。",
+    "roleAColumn": "企業文件與知識管理專員",
+    "roleBColumn": "產品法規事務專員",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合入行與工作代價",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "日常交付物",
+        "roleA": "交能追版次的文件台帳、保管及發布狀態，標現行、草稿、失效及用途。",
+        "roleB": "交查驗或變更案卷、附件界線和待件，給法規主管能判斷下一步審閱。",
+        "defaultVisible": true
+      },
+      {
+        "id": "proof",
+        "dimension": "什麼算有證據",
+        "roleA": "收件記錄、文控編號、核准頁及有效日。只看到新檔出現在資料夾，不足以證明已換版。",
+        "roleB": "許可證、該次核定標籤、擬稿和差異對照。比對何時及哪個類別適用，不能移用別案附件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "工作工具",
+        "roleA": "文件管理系統、電子簽核、搜尋與索引表、封存紀錄。文件調閱受內部權限。",
+        "roleB": "主管機關公開表、文件清單、許可及變更索引、附件追蹤和回文紀錄。內審與正式送件各留時間。",
+        "defaultVisible": true
+      },
+      {
+        "id": "limits",
+        "dimension": "誰准用及簽署",
+        "roleA": "負責版本執行及更新，發布前須依公司制度與適用製造業者程序核。保留舊版也需要既定規則。",
+        "roleB": "可擬案、辨識缺件及交對口，沒有被授權便不能代表申請人對外遞件。產品許可及相關變更由主管機關依法決定。",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "通常交給誰",
+        "roleA": "找研發、品質、法規和收發文件者核來源，需找舊檔時保留查閱權。",
+        "roleB": "經常與產品、原廠、品質和法規主管合作，問原件由哪一方提供、核可後誰收回文。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行與作品",
+        "roleA": "可用匿名案例證明能區分草稿和現行、可用範圍及誰批。雇主各自核品質、行政或文件系統經驗。",
+        "roleB": "可用模擬申請類別及附件差異作品。依雇主、產品或市場查學經歷。若是依法聘僱技術人員，再依身分核資格。",
+        "defaultVisible": false
+      },
+      {
+        "id": "pressure",
+        "dimension": "工時與工作代價",
+        "roleA": "收件量大、稽核查檔及催回簽核都可能延到下班。面談問文件種類、責任區及是否要跨場地支援。",
+        "roleB": "法規期限和原廠回覆常有先後差。問補件、翻譯、跨時區會議及換版驗收是否列工時。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "第五版標籤待件卡只有收檔與擬變更",
+    "summary": "檔案清單記了兩個版本，法規專員仍要查這回合的對照材料。",
+    "triggerLabel": "第五版待件卡：",
+    "triggerBody": "L2 是目前核定標籤，L3 草稿已入檔。此案需要同款標籤對照，仍未收到。",
+    "triggerCaveat": "A 文控主管核、檔案助理依核可登；B 法規覆核人核、法規承辦依核可登。只交內部，換標、對外送件及機關核准均未發生。",
+    "rows": [
+      {
+        "stage": "把核定版與收到草稿分欄",
+        "roleLabel": "企業文件與知識管理專員",
+        "tone": "roleA",
+        "verifiedFacts": "L2 核定，L3 已入檔但仍草稿。",
+        "openGaps": "未見 L3 准用文件，請產品文管對口補。",
+        "actionAndApproval": "文控主管核內件，檔案助理依核可登錄。"
+      },
+      {
+        "stage": "對照案卷附件",
+        "roleLabel": "產品法規事務專員",
+        "tone": "roleB",
+        "verifiedFacts": "本案要求同款標籤對照，準備比對 L2 和 L3。",
+        "openGaps": "對照未收到，請標籤原持有人補。",
+        "actionAndApproval": "法規覆核人核內件，法規承辦依核可登錄。"
+      },
+      {
+        "stage": "下手先查原件",
+        "roleLabel": "法規收件",
+        "tone": "roleB",
+        "verifiedFacts": "此輪只有內部交付。",
+        "openGaps": "換標、正式送件和核准均未發生。",
+        "actionAndApproval": "保留既有版本，另等補件和權責人。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "一頁要能回查版本和待辦",
+    "recoveryAcceptanceCriteria": "不同持有人會補不同證明，請寫清楚分工。夾有 L3 草稿時，仍須指出可用版本及實際用途。",
+    "defenseLayerNote": "這份紙卡沒有任何可辨識產品或申辦資訊。"
+  },
+  "payAndCerts": {
+    "title": "文管職與醫材法規專員用角色責任定薪",
+    "summary": "依雇主分文書專員、醫材文控、法規工作與法定技術人員。先核是否兼品質、文件、翻譯或申請責任。",
+    "salaryHeading": "製造業合組平均用作比較背景",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本。調查的 7 月人數與平均經常性薪資取 114 年 7 月底在職全時受僱者，全年平均薪資所得取 113 年全年均在職的全時受僱者，含薪資扣繳憑單給付總額及法定不列入薪資課稅的退撫提撥。表 3 辦公室綜合事務人員（含資料登錄、一般事務秘書）415,257 人，月平均新臺幣 39,102 元、年平均 54.4 萬元；法務人員 8,425 人，月平均 58,312 元、年平均 94.2 萬元。表 5 製造業總計的同兩組分別為 84,442 人、月平均 38,144 元、年平均 53.1 萬元，以及 979 人、月平均 62,854 元、年平均 100.2 萬元。寬職類和製造業旁參均未單列企業文管或醫材法規職，合組平均無法換算成同縣市兩個職名的薪差。調查排除金門、連江、公共行政業、國防部所屬軍事機關工廠、免辦工商登記的團體福利社或消費合作社、學校實習場所、救濟機關習藝所與監獄人犯作業場所等，也不含部分工時、無酬家屬、自營作業者及未支薪雇主。\n\n文管可問本薪、固定文控或品質責任津貼、稽核支援和異地送檔。法規專員看本薪、產品線或外文津貼、上市或補件獎金、夜間會議、跨部門時數及法定技術工作是否另給付。\n\n月平均與年平均的統計期間及在職條件不同。在同縣市、同職級及同聘別下，列固定本薪和固定津貼，將獎金與夜間給付分欄。先以保底年額除以全年約定工時，再計入交件等待、稽核、改稿與補件，核實際的有效工時。",
+    "certs": [
+      {
+        "name": "品質文件的管制、保存及管理代表",
+        "officialScope": "《醫療器材品質管理系統準則》要求製造業者書面文件管制、發布前核准及識別失效，管理代表另由最高管理階層指定。",
+        "workplaceBoundary": "文件收發和台帳可由文管辦理，能查最高管理階層指定與書面職權。管理代表的制度責任與技術人員聘僱各依法規。",
+        "verificationTips": "查文管是否兼品質、簽核或調閱，問能看到哪些原件。",
+        "officialLinks": [
+          {
+            "label": "醫療器材品質管理系統準則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030116",
+            "note": "第 12、13、19、20 條，文件與紀錄管制、權責及管理代表。"
+          },
+          {
+            "label": "食藥署醫療器材品質管理系統準則 PDF",
+            "href": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f637552920197166929#page=2",
+            "note": "實體第 2–4 頁，發布前核准、失效文件及書面分責。"
+          }
+        ]
+      },
+      {
+        "name": "醫材許可證變更及技術人員分責",
+        "officialScope": "食藥署許可證變更表列不同變更類別，依法公告須核准的產品許可證登記事項變更，經中央主管機關核准後才得實施。",
+        "workplaceBoundary": "法規承辦準備案卷或依授權送件。輸入醫材技術人員須具專科以上學歷，在醫療器材製造業或販賣業從事醫材製造，或查驗登記資料準備、程序管理及送件實務相關業務至少一年。最近五年須接受至少二十小時的規定課程。",
+        "verificationTips": "確認聘缺是否依法聘僱及登記為技術人員；一般法規資料準備依公司工作。",
+        "officialLinks": [
+          {
+            "label": "食藥署醫療器材許可證變更",
+            "href": "https://www.fda.gov.tw/TC/siteContent.aspx?sid=11643",
+            "note": "標籤、說明書或包裝變更和其他變更分類。"
+          },
+          {
+            "label": "醫療器材管理法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030106",
+            "note": "第 15、22、25、26 條等，技術人員、製造許可及產品許可證分開。"
+          },
+          {
+            "label": "醫療器材技術人員管理辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030113",
+            "note": "第 2 至 8 條按業者活動和類別規定資格。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談拿原件問題問職務",
+    "interviewChecklistQuestions": [
+      {
+        "label": "現行",
+        "question": "我是否可查核准與有效版，而非只收資料？"
+      },
+      {
+        "label": "附件",
+        "question": "我可判斷缺件或只追進度？"
+      },
+      {
+        "label": "給付",
+        "question": "稽核與補件高峰怎樣記時？"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜第五版標籤待件卡",
+    "summary": "選文管或法規一軌。以題面寫可核狀態、缺件人和批准，無需開站或接觸產品。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開文控及許可證資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "醫療器材品質管理系統準則",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030116",
+        "note": "第 12、13、19、20 條，文件與紀錄管制、權責及管理代表。"
+      },
+      {
+        "label": "食藥署醫療器材許可證變更",
+        "href": "https://www.fda.gov.tw/TC/siteContent.aspx?sid=11643",
+        "note": "標籤、說明書或包裝變更和其他變更分類。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "共用｜第五版標籤待件卡只交內部，換標、對外送件及機關核准都未發生。\n\nA 軌｜L2 是目前核定標籤，L3 已歸檔且仍是草稿，未見准用文件，問產品文管對口。文控主管先核，檔案助理依核可登錄。\n\nB 軌｜本案所需 L2 與 L3 的同款標籤對照尚未收到，問標籤原持有人。法規覆核人先核，法規承辦依核可登錄。",
+    "taskA": {
+      "title": "A 軌｜整理兩版索引",
+      "instruction": "列 L2、L3 的已知狀態與要找的人，寫誰能核這次內件。"
+    },
+    "taskB": {
+      "title": "B 軌｜做案卷待件單",
+      "instruction": "寫哪兩版需對照、對照缺在哪，及誰核內件。"
+    },
+    "rubricTitle": "各軌共用及兩件證據",
+    "rubricHeading": "先找版本再作判斷",
+    "rubricPassRule": "任一軌遇缺件留待辦。兩條共用加選軌兩條。",
+    "rubricItems": [
+      "共用：第五版只交內部，換標、對外送件及機關核准都未發生。",
+      "共用：具名核可角色先審，再由指定助理或承辦依核可登錄。",
+      "A軌：L2 核定，L3 雖入檔仍草稿。",
+      "A軌：L3 准用文件未見，問產品文管對口。",
+      "B軌：本案所需的 L2 與 L3 同款標籤對照未收到。",
+      "B軌：請標籤原持有人補對照，保留待件。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "第五版台帳先保留 L2 是核定版，L3 標記已入檔且仍草稿。我把准用文件未見寫進待件欄，請產品文管對口補。文控主管核內件後，檔案助理依核可登錄，並保留草稿的收檔記錄。這回合只交內部資料，換標、對外送件和機關核准皆未發生。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "第五版待件卡用 L2 與 L3 註明應有同款標籤對照，目前尚未收到，請標籤原持有人補齊。等回件前保留待件和原核定版。法規覆核人核內件，法規承辦依核可登錄，並保留哪一列欠對照。這輪只交內部，換標、對外送件及機關核准都未發生。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週做新紙面案卷及核准回查",
+    "summary": "取食藥署公開許可證表、製造品質準則與試行公告。題外再做說明書或包裝的自訂版本。四週均有離線欄。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "企業文件與知識管理專員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀食藥署準則 PDF 第二至三頁的文件控制，離線建版本、查閱、核准及失效欄，先用說明書 R5、R6 自訂日期。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "借準則紀錄管制欄，給 R5 與 R6 列兩個保存期限待確認的來源，做一張匿名的可查取與不可發布對照。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀食藥署電子核定本公告，另設一份有電子核定識別但沒有公司轉版核可的題卡，紙面留兩欄。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交有版本、原件位置、用途與保存界線的清冊，請同學圈出哪個原件支持現行或待發布。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "產品法規事務專員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀許可證變更頁的標籤、說明書或包裝分類與備註，離線做兩個自設案型，記原核定、擬改與缺件。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀 115 年試行公告，把第一至第三等級透過「醫療器材查驗登記電子化送件系統」的查驗、變更或展延另列審查欄。第二、三等級核准查驗或變更的標籤、說明書、包裝列核定本欄，標明不分紙本或電子收件。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "用製造許可及核定文件登錄事項的管理代表類別作對照，寫成兩張案型卡；空出需原件和公司授權的欄。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "選一張自擬包裝變更卡，列可證原件、未見核定、待補來源和只核內件，給同學核是否混了另一種許可。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把自己想做的證據工作帶去面談",
+    "summary": "先說明以原件、版號及下手能做什麼，問職缺實際要你分擔哪段。",
+    "skillsHeading": "作品能力",
+    "skillsOptions": [
+      {
+        "id": "file",
+        "track": "roleA",
+        "label": "能查版本及用途",
+        "summary": "寫草稿、核定與發布各一欄。",
+        "interviewQuestions": [
+          "我能檢視的是原件還是對口摘要？"
+        ]
+      },
+      {
+        "id": "index",
+        "track": "roleA",
+        "label": "能留保存與查證責任",
+        "summary": "加索引、版次、擁有人及可讀範圍。",
+        "interviewQuestions": [
+          "誰核調閱及作品能否對外？"
+        ]
+      },
+      {
+        "id": "class",
+        "track": "roleB",
+        "label": "懂得分申請對象",
+        "summary": "分類製造許可與產品許可。",
+        "interviewQuestions": [
+          "公司會讓我判法規範圍嗎？"
+        ]
+      },
+      {
+        "id": "follow",
+        "track": "roleB",
+        "label": "能提出補件而非只轉寄",
+        "summary": "寫哪個版、哪一件、找誰補。",
+        "interviewQuestions": [
+          "收到原廠資料有無覆核人？"
+        ]
+      }
+    ],
+    "conditionsHeading": "你想談的工作代價",
+    "conditionsOptions": [
+      {
+        "id": "closing",
+        "track": "roleA",
+        "label": "接受稽核前集中查件",
+        "summary": "問是否需跨廠支援、報酬及節奏。",
+        "interviewQuestions": [
+          "以往稽核期多加多少時數？"
+        ]
+      },
+      {
+        "id": "timezone",
+        "track": "roleB",
+        "label": "可配合原廠與核可時段",
+        "summary": "問怎麼計加班、等待及出差。",
+        "interviewQuestions": [
+          "補件要求若在非工作時間何人處理？"
+        ]
+      },
+      {
+        "id": "credential",
+        "track": "roleB",
+        "label": "能分專員及被依法聘用人",
+        "summary": "加問訓練、責任和代理。",
+        "interviewQuestions": [
+          "若需被指定為技術人員如何反映在薪資？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請回放最近的標籤退件，說明能看原件、提方案及追最後批准的是哪個職務。"
+    ],
+    "crossTrackNote": "文管把版本後續找得到；法規專員要讓法規主管知道應補何物與能否繼續審。",
+    "offlinePrintHint": "帶紙卡濃縮一項已知、一項待核和你想談的給付。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "探索文控與許可證工作的興趣",
+        "description": "看看你更喜歡管清冊或提法規待件。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "確認工作方式與協作",
+        "description": "比較稽核、補件和跨時區出勤。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "比較相鄰文件職與法規職",
+        "description": "看其他職位如何交件及覆核。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "寫要帶去面談的證據",
+        "description": "記一份文控原件與一份許可證附件。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "企業文件與知識管理專員職業檔案",
+        "href": "/zh-TW/career/jobs/document-management-specialists"
+      },
+      {
+        "label": "產品法規事務專員職業檔案",
+        "href": "/zh-TW/career/jobs/regulatory-affairs-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "role",
+      "question": "法規專員和文管都追版本，有何差異？",
+      "answer": "文管保管、辨識及控制版本的用途；法規專員判讀許可對象、附件和補證。工作可整合，但每類文件還要看誰核可。"
+    },
+    {
+      "id": "pay",
+      "question": "如何問醫材文管和法規專員薪酬？",
+      "answer": "問本薪範圍、固定職務津貼、稽核、換版與上市獎金。定級調薪查相關年資、能否獨立管版及法規補件責任。用近期退件核能否讀原件、提補件和追核決，辨識只抄清單或轉寄。按同縣市、同職級及聘別比保底與有效工時。"
+    },
+    {
+      "id": "tech",
+      "question": "法規專員一定是法定技術人員嗎？",
+      "answer": "一般聘缺依工作，適用製造、輸入或維修的業者依法聘用該類技術人員，資格按業者活動規定。文管與對外代理則要查實際授權。"
+    },
+    {
+      "id": "file",
+      "question": "新標籤草稿收進檔案，能先換標嗎？",
+      "answer": "看最新的實際核定或適用變更。公司收件和政府核准分開，依法公告須准的變更不能用草稿施行。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能幫文管核版或填法規資料嗎？",
+      "answer": "可在授權下檢查版次、命名和待件欄。真正核定、授權、標籤可用和送件由責任人核原件。"
+    },
+    {
+      "id": "career",
+      "question": "轉職醫材法規，可用什麼匿名作品？",
+      "answer": "挑一份公開變更欄做版本差異和待件表，標現行核定、擬稿、條件與核可責任。"
+    },
+    {
+      "id": "electronic",
+      "question": "有電子核定本，能不留有效版索引嗎？",
+      "answer": "自 115 年 10 月 1 日起，第一至第三等級醫材透過「醫療器材查驗登記電子化送件系統」提出查驗登記、許可證變更登記或展延，試行線上審查、正本備查。同日起，無論紙本或電子送件，第二、三等級醫材核准查驗登記或變更登記的標籤、說明書或包裝改發電子核定本。標籤、說明書或包裝變更登記獲准後，食藥署發布新電子核定本時，同時作廢舊核定本；公司仍要查實際轉版核可及紀錄。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "a",
+      "title": "A 軌職務與試做原證",
+      "links": [
+        {
+          "label": "醫療器材品質管理系統準則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030116",
+          "note": "第 12、13、19、20 條，文件與紀錄管制、權責及管理代表。"
+        },
+        {
+          "label": "食藥署醫療器材品質管理系統準則 PDF",
+          "href": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f637552920197166929#page=2",
+          "note": "實體第 2–4 頁，發布前核准、失效文件及書面分責。"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "title": "B 軌職務與試做原證",
+      "links": [
+        {
+          "label": "食藥署醫療器材許可證變更",
+          "href": "https://www.fda.gov.tw/TC/siteContent.aspx?sid=11643",
+          "note": "標籤、說明書或包裝變更和其他變更分類。"
+        },
+        {
+          "label": "食藥署製造許可及核定文件登錄事項變更",
+          "href": "https://www.fda.gov.tw/TC/siteContent.aspx?sid=11632",
+          "note": "國產醫療器材製造許可管理代表變更，見第（四）款。"
+        },
+        {
+          "label": "醫療器材管理法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030106",
+          "note": "第 15、22、25、26 條等，技術人員、製造許可及產品許可證分開。"
+        },
+        {
+          "label": "醫療器材技術人員管理辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030113",
+          "note": "第 2 至 8 條按業者活動和類別規定資格。"
+        },
+        {
+          "label": "食藥署 115 年 10 月電子審查公告",
+          "href": "https://www.fda.gov.tw/Tc/newsContent.aspx?cid=3&id=31708",
+          "note": "公告一（一）線上審查及正本備查，公告一（二）第 1、6 目，第二、三等級電子核定本及標籤、說明書或包裝的變更獲准、新電子核定本發布時舊件作廢。"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "職類與行業薪資",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查合訂本",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "表 3 PDF 33；表 5 PDF 44 製造業總計。"
+        }
+      ]
+    }
+  ]
+}

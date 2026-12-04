@@ -1,0 +1,601 @@
+{
+  "pairId": "fashion-designers-vs-set-and-exhibit-designers",
+  "locale": "en",
+  "title": "Fashion Designers vs. Set and Exhibit Designers: Design the Coat or the Room?",
+  "description": "Compare building a garment specification with designing the space people see it in, plus U.S. pay, job conditions, and two practical portfolio tracks.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A coat looks right on the fitting model. On display, visitors cannot see the seam that makes it distinctive. The fashion designer can change what the coat is and document how to make it. The set or exhibit designer can change what an audience sees, from the backdrop and viewing angle to the path through the room. Choose the first if you want to own the garment through sampling. Choose the second if you want to own the designed space through fabrication and installation.\n\nApparel brands and custom studios may approach garments differently. Set and exhibit designers can work on a theatrical scene, a museum show or a branded installation. In a costume or display project, the work can sit side by side. Ask which file, approval and physical object you will actually own.",
+    "roleA": {
+      "badgeTitle": "Fashion Designers",
+      "riasecLabel": "Holland ARE",
+      "aliases": "Apparel designer, clothing designer",
+      "keywords": "Tech pack, material selection, fitting, garment revisions"
+    },
+    "roleB": {
+      "badgeTitle": "Set and Exhibit Designers",
+      "riasecLabel": "Holland AER",
+      "aliases": "Scenic designer, set designer, exhibition designer",
+      "keywords": "Floor plan, elevation, sightline, fabrication, installation"
+    },
+    "interviewBoundaryTitle": "Test what the hiring manager means by design",
+    "interviewBoundaryQuestions": [
+      "Will I specify the garment and revise it after fittings, or does the team need me to carry forward someone else’s approved design?",
+      "Will I own the floor plan and elevations through fabrication, or is the role focused on presentation concepts before the shop takes over?"
+    ],
+    "riasecBoundaryNote": "Holland letters help describe interests. Samples, drawings, technical decisions and communication under constraints show what you can do on a project."
+  },
+  "topology": {
+    "title": "How the design becomes something physical",
+    "summary": "A dress form and a room model can look alike in a portfolio photo. Follow each one through review to see what changes hands.",
+    "ariaLabel": "Two workflows from garment specifications and spatial concepts to separate production handoffs",
+    "leftZoneTitle": "Garment workflow",
+    "leftSteps": [
+      {
+        "title": "Choose the garment direction",
+        "detail": "Respond to a product or costume brief with an intended silhouette, material and wearer use. Record which features are central and which can move."
+      },
+      {
+        "title": "Make sampling possible",
+        "detail": "Use flats, swatches and measurements to communicate with patternmaking and sample teams. Record which version of the proposed material and construction should be sampled."
+      },
+      {
+        "title": "Revise the spec at fit review",
+        "detail": "Compare the sample’s behavior and visual result with the brief. Write corrections that the next sample maker can reproduce, and route the version for approval."
+      }
+    ],
+    "centerZoneTitle": "Shared presentation brief",
+    "upperBridge": {
+      "title": "Garment to display",
+      "line1": "Send the approved shape, material appearance and details that must be visible.",
+      "line2": "Flag display requests that would affect the sample or its construction."
+    },
+    "lowerBridge": {
+      "title": "Display to garment",
+      "line1": "Send the planned viewpoint, background and illumination conditions.",
+      "line2": "Protect the design detail and raise conflicts before either side commits."
+    },
+    "rightZoneTitle": "Set and exhibit workflow",
+    "rightSteps": [
+      {
+        "title": "Read the story and venue",
+        "detail": "Identify what a visitor or audience should see first. Record the footprint, usable viewpoints, content and the production constraints before drawing the concept."
+      },
+      {
+        "title": "Test the space on paper",
+        "detail": "Use a floor plan, an elevation and a sightline check to test whether the display tells the intended story. Identify which features need review with accessibility, production or venue staff."
+      },
+      {
+        "title": "Hand the design to production",
+        "detail": "Issue the approved revision to fabrication and installation colleagues with dimensions, materials and the items that remain open. Reconcile any substitutions with the approving team."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "The two jobs compared at the point of delivery",
+    "summary": "Five rows cover the work itself and the disruption it can create. Three more cover entry, the production calendar and where teams overlap.",
+    "roleAColumn": "Fashion Designers",
+    "roleBColumn": "Set and Exhibit Designers",
+    "expandButtonLabel": "Show 3 more: Entry portfolio, Production calendar and Shared projects",
+    "collapseButtonLabel": "Hide Entry portfolio, Production calendar and Shared projects",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "Core deliverable",
+        "roleA": "A garment design that can be developed into an approved sample or production version. The tech pack brings the flat drawing, fabric and trim information, measurements and construction comments together. A fit revision has to show which part of the sample changed and what to check on the next one.",
+        "roleB": "A design package for a scene or exhibition. Think concept renderings, floor plan, elevations and materials coordinated with the fabrication team. The plan should explain how the audience encounters what matters and give the shop enough information to identify an unresolved dimension or material.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "Employers and markets",
+        "roleA": "Look at clothing brands, wholesale apparel suppliers, costume studios and independent lines. Wholesale products follow a collection calendar. A custom garment follows its own fitting and alteration dates.",
+        "roleB": "Look at theaters, film and television, museums, exhibition firms and trade shows. The schedule may revolve around curatorial reviews, rehearsals, lighting changes or a move between venues.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "Flat drawings show construction intent. Swatches, samples, measurements and fit comments show how the garment behaves. Find out who updates both sets of records after a change.",
+        "roleB": "Use script notes or a content brief, layout drawings, elevations, material samples and models or renderings. Ask which drawing goes to the shop to resolve a clearance or sightline problem.",
+        "defaultVisible": true
+      },
+      {
+        "id": "review",
+        "dimension": "Authority and sign-off",
+        "roleA": "The designer can propose revisions after a fitting and document the next sample. The brand or product lead can own the release decision. Covered apparel labeling responsibilities sit with the businesses identified by the rules. Ask who signs off each sample and who maintains the label evidence.",
+        "roleB": "The designer presents a spatial solution and revises it against budget or fabrication constraints. A producer or curator can approve the creative direction. Venue and production teams can have separate authority over installation, accessibility or approvals. Check which decision is recorded at each review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and deal-breakers",
+        "roleA": "An appealing concept can go through repeated fitting, cost revisions and supplier discussions. You may spend much of a critical week measuring changes and rechecking the same sample. Consider whether the design opportunity still interests you when fabric availability and production cost constrain the first idea.",
+        "roleB": "Office design can alternate with rehearsals, shop visits, installation or site coordination. A late site change can invalidate drawings when other teams are ready to build. If evenings, travel, load-in or fast redraws would make the job unsustainable, ask for the last project’s actual calendar.",
+        "defaultVisible": true
+      },
+      {
+        "id": "portfolio",
+        "dimension": "Entry portfolio",
+        "roleA": "Show a flat, wearer brief, swatch choice and before-and-after fit revision. Explain what changed for the next person handling the garment. Identify your own contribution.",
+        "roleB": "Show the audience brief, measured plan and elevation. Explain why a constraint changed the layout and identify what view or drawing demonstrates the correction.",
+        "defaultVisible": false
+      },
+      {
+        "id": "calendar",
+        "dimension": "Production calendar",
+        "roleA": "A collection can have separate concept, material, sampling and order deadlines. Check who accepts an alteration after sample approval when it affects price or delivery.",
+        "roleB": "A production can have design, fabrication, load-in and opening dates plus a touring changeover. Check who covers site obligations when the final drawing changes.",
+        "defaultVisible": false
+      },
+      {
+        "id": "intersection",
+        "dimension": "Shared projects",
+        "roleA": "At a garment exhibition, tell the display team which seam or material detail should stay visible. In a theater, clarify who owns the costume’s design.",
+        "roleB": "An exhibit plan places objects, labels and light in the visitor’s path. In theater, clarify the scenic, props and costume handoffs before scheduling fabrication.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A coat that reads on camera but disappears in the gallery",
+    "summary": "A brand lends an existing coat to a temporary exhibition. The label explains an unusual seam, but the first layout makes the seam hard to see from the intended viewing point. In this illustrative project, the garment is already approved and the spatial package still has room for revision.",
+    "triggerLabel": "Reason for review: ",
+    "triggerBody": "The fashion designer identifies the seam, material and silhouette that carry the design’s story. The exhibit designer compares a sketch of the sightline and the planned background with the approved object orientation. The initial view hides the seam behind the stand and puts the label on the opposite side.",
+    "triggerCaveat": "This is a paper design discussion. A curator, conservator, producer or venue can have separate project responsibilities. The display’s actual installation, access and safety requirements must be checked by the authorized team.",
+    "rows": [
+      {
+        "stage": "Protect what was approved",
+        "roleLabel": "Fashion designer",
+        "tone": "roleA",
+        "verifiedFacts": "The coat is approved with its existing material and construction. Its diagonal seam explains where one panel overlaps the other. The designer provides the approved reference image and notes which surface detail to preserve.",
+        "openGaps": "Changing the garment or its support would call for a new review. The garments team has no evidence that a different fabric is needed.",
+        "actionAndApproval": "The designer can propose an orientation showing the seam. The product lead remains responsible for approving any change to the garment. The team logs the proposal against the approved sample revision."
+      },
+      {
+        "stage": "Resolve visibility in the room",
+        "roleLabel": "Exhibit designer",
+        "tone": "roleB",
+        "verifiedFacts": "The first layout can obscure the seam from the intended viewing point and places the associated text on the other side. The plan revision can distinguish which change affects the stand, the background and the label.",
+        "openGaps": "The venue needs to review the changed path and installation footprint. The exhibition still needs approval of the revised visual relationship between the garment and the label.",
+        "actionAndApproval": "The designer revises the plan and elevation. In this case the curator accepts the presentation and the venue lead authorizes the layout before the fabrication team issues its revised documents."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What should be visible in the accepted revision",
+    "recoveryAcceptanceCriteria": "A reviewer can locate the seam from each agreed viewpoint on the updated elevation, find and associate the text with its coat, and identify the approved circulation path on the plan. The garment team and the exhibit team both use the same approved object reference. Shop and installation materials carry the current revision after the responsible leads sign off.",
+    "defenseLayerNote": "Design approval, permission to fabricate and readiness to open can happen at different times. Record each approval against the work it covers. If the layout changes again, use the approved garment reference and measure the impact on all drawings that depend on the old orientation."
+  },
+  "payAndCerts": {
+    "title": "Wages, credentials and how to budget a project",
+    "summary": "The two occupation rows share a survey basis. Employee pay, a design fee and total job cost are still different figures.",
+    "salaryHeading": "Compare matching May 2025 employee wage estimates",
+    "salaryBody": "Set and exhibit designers have higher published estimates at the 10th and 25th percentiles, while fashion designers have a higher median and higher published figures at the 75th and 90th. BLS May 2025 national annual employee wage percentiles, ordered 10th, 25th, 50th, 75th and 90th, are $39,490, $51,940, $80,960, $106,470 and $146,870 for Fashion Designers (27-1022) and $41,750, $52,830, $75,240, $104,030 and $135,410 for Set and Exhibit Designers (27-1027). These are separate national occupation rows in the same period and U.S. dollar unit. The median difference is $5,720 in the survey. It describes those rows, with overlap, and cannot predict a difference between offers. OEWS excludes self-employed workers, benefits and overtime pay.\n\nA staff apparel role may pay a salary for development work through multiple collection dates. A commission can pay for design, samples and revisions under separate terms. Confirm whether the fabric and sample-room spend is an employer cost or comes out of your fee. In scenic or exhibit work, a stated project budget can pay for fabrication, rentals, freight and installation in addition to a design fee. If your contract lists a design fee only, the dates and obligations it covers still matter: a drawing revision before approval and coordination at installation can occupy different weeks. Keep payments owed to a vendor separate from professional earnings.\n\nUse the same city, experience level and work scope when comparing offers. Enter guaranteed salary or minimum booked fees, costs you must carry, revision caps, paid site days, travel, benefits, and payment dates. For a freelancer, compare a year with gaps between jobs as well as a full calendar and deduct expenses before comparing to a salary. If you are choosing between a degree program and a lower-cost route, start a five-year sheet with tuition after aid, tools, commuting, borrowed costs, and the time available for paid work. Record the date each route can credibly provide the samples or drawing experience required for a paid role.",
+    "certs": [
+      {
+        "name": "Apparel education and portfolio",
+        "officialScope": "The BLS Occupational Outlook Handbook describes a bachelor’s degree as a typical education route for fashion designers. School projects and internships can give employers work to review.",
+        "workplaceBoundary": "A degree records training. The employer still decides who can approve samples and production changes, and a portfolio needs to show the candidate’s contribution and revision work.",
+        "verificationTips": "Compare the curriculum’s pattern, material and construction work to the actual junior design job. Ask whether class assignments produce technical records the sample team can read.",
+        "officialLinks": [
+          {
+            "label": "BLS Fashion Designers education section",
+            "href": "https://www.bls.gov/ooh/arts-and-design/fashion-designers.htm"
+          }
+        ]
+      },
+      {
+        "name": "Set and exhibit design education and project approval",
+        "officialScope": "BLS describes related bachelor’s-level preparation for set and exhibit designers. FIT’s Exhibition and Experience Design MFA is an example of further training, covering museums, brands and other environments.",
+        "workplaceBoundary": "A degree can help with portfolio or hiring criteria. Permit, venue and production authority comes from the project and jurisdiction. California’s film commission handles filming on state property, while New York City publishes when city permits apply.",
+        "verificationTips": "Verify conditions against the actual location and production activity. In an interview, ask which staff member approves creative intent and which submits permits or authorizes the venue plans.",
+        "officialLinks": [
+          {
+            "label": "FIT Exhibition and Experience Design curriculum",
+            "href": "https://catalog.fitnyc.edu/graduate/academic-programs/master-of-fine-arts/exhibition-design/"
+          },
+          {
+            "label": "California Film Commission state permits",
+            "href": "https://film.ca.gov/state-permits/"
+          },
+          {
+            "label": "NYC Film Office permit triggers",
+            "href": "https://www.nyc.gov/site/mome/permits/when-permit-required.page"
+          }
+        ]
+      },
+      {
+        "name": "Apparel care-label compliance",
+        "officialScope": "The FTC Care Labeling Rule sets duties for covered manufacturers and importers of textile apparel and certain piece goods. FTC guidance separately explains fiber, origin and responsible-business disclosures for covered goods.",
+        "workplaceBoundary": "A designer can specify material and relay test or supplier information. The employer assigns regulatory ownership and needs documented support for the label. A design drawing or showcase label serves a different purpose from required consumer care information.",
+        "verificationTips": "Look up the correct product category and ask which compliance team approves the label record before it goes to production.",
+        "officialLinks": [
+          {
+            "label": "FTC Care Labeling Rule",
+            "href": "https://www.ftc.gov/legal-library/browse/rules/care-labeling-textile-wearing-apparel-certain-piece-goods-text"
+          },
+          {
+            "label": "FTC clothing and textiles guidance",
+            "href": "https://www.ftc.gov/business-guidance/industry/clothing-and-textiles"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the project that defines your pay",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Design revisions",
+        "question": "How many fittings or approved drawing revisions are included, and at what point does a different person own the additional cost?"
+      },
+      {
+        "label": "Production expenses",
+        "question": "Who pays for sample materials, shop materials, travel, freight, site days and reshoots or reinstallation, and which costs require advance approval?"
+      },
+      {
+        "label": "Paid scope",
+        "question": "Which pieces of the work are guaranteed even if a collection is delayed or the exhibit opening moves?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check how you work and what schedule you can accept",
+    "summary": "Choose one skill and one work condition to investigate independently. The finished objects look different, but how you feel about repeated revision is useful evidence for both routes.",
+    "skillsHeading": "Skills to demonstrate",
+    "skillsOptions": [
+      {
+        "id": "fit-review",
+        "track": "roleA",
+        "label": "Translate a fit problem into a sample change",
+        "summary": "Describe the garment area, current behavior and requested revision in a way a patternmaker or sample maker could review.",
+        "interviewQuestions": [
+          "Which details in an entry portfolio convince you a designer can handle the next sample?"
+        ]
+      },
+      {
+        "id": "view-review",
+        "track": "roleB",
+        "label": "Show a layout consequence",
+        "summary": "Draw a before-and-after plan or elevation and label the person, camera or visitor viewpoint that changes the result.",
+        "interviewQuestions": [
+          "Can you show how your team records the reason a plan changed before passing it to fabrication?"
+        ]
+      },
+      {
+        "id": "version",
+        "label": "Keep one revision history",
+        "summary": "Keep the old and new drawing or spec together with a dated explanation and an owner who can approve what changed.",
+        "interviewQuestions": [
+          "What happens if the shop and product team are using different revisions on the same day?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "sample-calendar",
+        "track": "roleA",
+        "label": "Fit and supplier calendar",
+        "summary": "Identify when fittings, material confirmations and revisions peak across a collection. Determine who handles changes that arrive while another sample is due.",
+        "interviewQuestions": [
+          "Show me the final two weeks before a recent line review. Which tasks did the designer own?"
+        ]
+      },
+      {
+        "id": "site-days",
+        "track": "roleB",
+        "label": "Load-in and opening demands",
+        "summary": "Check how often a role attends a site, what travel is expected and which design questions stay with the designer after fabrication starts.",
+        "interviewQuestions": [
+          "What hours and duties did the latest installation add to the design schedule?"
+        ]
+      },
+      {
+        "id": "ownership",
+        "label": "Share of original design",
+        "summary": "Ask what a junior hire can propose, revise or issue. If most hours go to reformatting and assistance, check the path to owning one deliverable.",
+        "interviewQuestions": [
+          "Which approved change could a first-year designer own from suggestion to handoff?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Could I see a redacted example of the file this position issues and the review it passes through?"
+    ],
+    "crossTrackNote": "Enjoying the object gives you one signal. Enjoying the feedback and working schedule gives you another.",
+    "offlinePrintHint": "Save the job or program title next to your questions so you can compare the answers later."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes to make the seam visible",
+    "summary": "Choose one track and use only the paper brief. Use the sightline observations in the paper brief and read the roles before committing a change. You can do this as a sketch or in words. No garments, mounts, tools or venue access are needed.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Smithsonian Guidelines for Accessible Exhibition Design",
+        "href": "https://www.sifacilities.si.edu/sites/default/files/Files/Accessibility/accessible-exhibition-design1.pdf#page=14",
+        "note": "The sightline diagram shows why the same object can read differently from seated and standing viewpoints. The coat and layout below are illustrative."
+      }
+    ],
+    "factSummaryHeading": "Paper inputs: ",
+    "factSummary": "A midnight-blue coat has a diagonal front seam, visible in the approved front reference. The display brief permits two orientations. In layout F, the low display stand does not hide the seam from the marked seated or standing stops, and the side label can move next to it. In layout S, the stand hides part of the seam from the seated stop. Both layouts leave the marked path clear as drawn. The garment specification is approved and can only be changed by the product lead. The exhibit lead may recommend a layout, and the venue representative must authorize installation.",
+    "taskA": {
+      "title": "Track A — Send a garment handoff",
+      "instruction": "Spend one minute reading, three minutes drafting a three-sentence handoff and one minute checking. Identify the feature to show, the garment record the exhibit crew should use and the treatment of any garment change."
+    },
+    "taskB": {
+      "title": "Track B — Submit a display revision",
+      "instruction": "Spend one minute reading, three minutes choosing and annotating a layout, and one minute checking. State the view from both stops, the label position and the decision that still requires venue approval."
+    },
+    "rubricTitle": "Review your proposed handoff",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track and meet both common checks and both checks for your selected track.",
+    "rubricItems": [
+      "Common: Preserve the approved garment as described.",
+      "Common: Distinguish the recommendation from final approval.",
+      "Track A: Name the diagonal seam and approved front reference.",
+      "Track A: Send any construction change to the product lead.",
+      "Track B: Choose F and explain why S fails a viewing condition.",
+      "Track B: Move the label beside the coat and keep installation approval open."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Use the approved front reference of the midnight-blue coat so the diagonal front seam can be seen at both marked stops. Layout F supports the garment intent without changing the approved material or construction, and the note recommends that option for exhibit review. If anyone proposes altering the garment itself, send the change to the product lead for approval before a new garment revision is issued.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Recommend layout F. The low stand leaves the seam visible from both marked stops, while S hides part of it for the seated viewer. Place the side label beside the coat so people can connect the text with the feature it describes. Keep the existing garment specification and the marked path. Send the proposal to the venue representative because installation approval remains open even though the layout meets the paper brief."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks",
+    "title": "Build a small design portfolio in thirty days",
+    "summary": "Choose a track and use public reference materials with your own drawings and editorial assumptions. The portfolio should make your reasoning visible through decision records. It makes no claim that a garment is ready for manufacture or a venue drawing is safe to build.",
+    "tracks": [
+      {
+        "id": "garment",
+        "title": "Garment development",
+        "badge": "Fashion design",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Build a one-page outerwear brief for a defined wearer and occasion. Use the O*NET task list as a reminder of the decisions a designer documents. Include two silhouettes, three material requirements and one written selection linked to the intended use."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draw front and back flats and annotate proposed construction, measurements, trims and material choice. Use a printed or digital swatch board if physical swatches are unavailable. Make each material callout identifiable from both the flat and the swatch label."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a sample-revision memo from a paper mock-up or an existing garment you own. Give each issue a location, observation and proposed change. Label one unresolved material or care question and identify the evidence needed to answer it using FTC guidance."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Deliver a revised spec sheet and version log to someone willing to read the brief without context. Ask them to point to the intended seam, material and sample decision using the document alone. Repair ambiguous callouts and keep the previous version for comparison."
+          }
+        ]
+      },
+      {
+        "id": "exhibit",
+        "title": "Set or exhibit design",
+        "badge": "Spatial design",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Choose three public-domain objects or scripts from a credited source. Write an audience brief with an opening view, one planned transition and a final object or scene. Make a simple sequence that someone else can describe after reading it."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draw a measured floor plan and one elevation for a paper venue. Add object positions and at least two marked viewpoints. Using the Smithsonian accessibility guide as a design reference, label the unknown conditions that an actual venue would need to check."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a material and fabrication brief for one display element. State overall dimensions, material intent, visual finish and assumptions about transport. Ask a reader to identify unanswered production questions from the drawing and assign each one an owner for clarification."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Issue a second layout responding to a blocked view or changed footprint. Include the prior drawing, revised plan and an approval checklist with creative, venue and shop decisions on separate lines. An independent reader should be able to identify every change without comparing rendered images."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Use the tool that matches the choice in front of you",
+    "summary": "Pick one next step and take the result back to an actual brief, vacancy or course.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "If you are still open to many fields, use the six interest dimensions to name the kinds of making, problem solving or audience work you want to investigate.",
+        "purposeHint": "Explore broad career interests.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "If both design jobs appeal, use work-style and conditions prompts to consider whether deadlines, revision cycles or site commitments fit your preferences.",
+        "purposeHint": "Put a name to one work condition.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Career Compare",
+        "description": "When another career enters the picture, compare it with the design work you most want to do. Use a new pair if you are considering a different production discipline.",
+        "purposeHint": "Put two occupation profiles side by side.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record an action",
+        "meta": "Career exploration worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "If you are deciding after a studio interview or portfolio review, use the worksheet to capture the next question and the design record you could use to answer it.",
+        "purposeHint": "Record what you learned and what to check next.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the complete profiles",
+    "profileLinks": [
+      {
+        "label": "Fashion Designers",
+        "href": "/en/career/jobs/fashion-designers"
+      },
+      {
+        "label": "Set and Exhibit Designers",
+        "href": "/en/career/jobs/set-and-exhibit-designers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "different",
+      "question": "What is the clearest difference between fashion and exhibit design?",
+      "answer": "Start with what goes to the next team. An apparel design goes to a sample room, patternmaker or production partner as a set of decisions about the garment. An exhibit design goes to a shop or venue team as a set of decisions about the space and its objects. Both include design review and revisions. The next person needs a different set of evidence to make each proposal real."
+    },
+    {
+      "id": "set-or-exhibit",
+      "question": "Does a stage set designer do the same work as a museum exhibit designer?",
+      "answer": "They share spatial planning and production coordination, with different audiences and inputs. A stage scene responds to a script, actors and cues. A museum show can involve interpretation, object supports, circulation and accessibility. A strong portfolio shows which of these constraints shaped each drawing instead of presenting every project as a rendered room."
+    },
+    {
+      "id": "transition",
+      "question": "Can a fashion designer switch into set and exhibit design?",
+      "answer": "Yes, especially if you can show how work with materials, visual sequencing and production partners transfers to a spatial project. Add at least one measured plan, elevation, audience viewpoint and written revision based on a real constraint. Show why the change matters to a shop, venue team or visitor. A runway photo alone leaves those parts of the job untested."
+    },
+    {
+      "id": "compensation",
+      "question": "How should I compare compensation for these two careers?",
+      "answer": "Start by breaking a quote or offer into guaranteed cash, project or revision fees and reimbursements. Write down who pays outside suppliers and when the contract pays. Look for the features that enter the employer’s grade or fee, such as ownership of a product category, multiple fitting rounds, budget responsibility or installation coordination. Look closely at entry roles advertised as design if the real work is tracing flats or formatting renderings without access to fit, site or approval reviews. For two same-city offers at similar seniority, compare paid weeks or guaranteed hours, overtime terms, benefits, revision coverage, travel, equipment costs and payment timing. A freelance number can look generous until the forecast includes unpaid development and unbooked weeks."
+    },
+    {
+      "id": "permit",
+      "question": "Does either job require a design license?",
+      "answer": "The U.S. occupational profiles describe education and portfolios as routes into both fields. Work on an actual project can still require product compliance, an approved venue plan or a location permit. A clothing designer may supply materials information for a label, while the responsible manufacturer or importer handles the covered requirement. For an exhibit or set, get the real project location and activity before looking up permits or determining who can authorize installation."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI tools help with in design work in 2026?",
+      "answer": "Adobe documents generative shape fills and text-to-vector options in Illustrator. Those can provide early graphic variants, such as surface directions or a presentation graphic. The apparel team still verifies whether a fabric, construction and fit can produce the proposed effect. The set or exhibit team checks dimensions, sightlines, access, physical materials and approvals. Save the actual spec and plan as the records that go to production."
+    },
+    {
+      "id": "portfolio",
+      "question": "What should my first portfolio project prove?",
+      "answer": "Show one decision that survived a clear constraint and one revision you could hand to somebody else. On the apparel side, state how the drawing and fabric information changed after a sample check. On the set or exhibit side, show how a particular viewpoint, audience need or dimension changed the layout. Give the reviewer enough evidence to judge the reasoning even if they skip the polished cover image."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles-pay",
+      "title": "U.S. work and wages",
+      "links": [
+        {
+          "label": "O*NET Fashion Designers tasks",
+          "href": "https://www.onetonline.org/link/details/27-1022.00"
+        },
+        {
+          "label": "O*NET Set and Exhibit Designers tasks",
+          "href": "https://www.onetonline.org/link/details/27-1027.00"
+        },
+        {
+          "label": "BLS Fashion Designers",
+          "href": "https://www.bls.gov/ooh/arts-and-design/fashion-designers.htm"
+        },
+        {
+          "label": "BLS Set and Exhibit Designers",
+          "href": "https://www.bls.gov/ooh/arts-and-design/set-and-exhibit-designers.htm"
+        },
+        {
+          "label": "BLS May 2025 occupation profile index",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm"
+        },
+        {
+          "label": "Fashion Designers national wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/27-1022.00"
+        },
+        {
+          "label": "Set and Exhibit Designers national wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/27-1027.00"
+        },
+        {
+          "label": "BLS OEWS wage coverage",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Project approvals, education and industry material",
+      "links": [
+        {
+          "label": "FTC Care Labeling Rule",
+          "href": "https://www.ftc.gov/legal-library/browse/rules/care-labeling-textile-wearing-apparel-certain-piece-goods-text"
+        },
+        {
+          "label": "FTC textile disclosure guidance",
+          "href": "https://www.ftc.gov/business-guidance/industry/clothing-and-textiles"
+        },
+        {
+          "label": "NYC location permit triggers",
+          "href": "https://www.nyc.gov/site/mome/permits/when-permit-required.page"
+        },
+        {
+          "label": "California Film Commission state permits",
+          "href": "https://film.ca.gov/state-permits/"
+        },
+        {
+          "label": "Smithsonian accessible exhibition guide",
+          "href": "https://www.sifacilities.si.edu/sites/default/files/Files/Accessibility/accessible-exhibition-design1.pdf"
+        },
+        {
+          "label": "Smithsonian Affiliations edition of the exhibit guide",
+          "href": "https://affiliations.si.edu/wp-content/uploads/PDFs/Accessible-Exhibition-Design.pdf"
+        },
+        {
+          "label": "FIT Exhibition and Experience Design program",
+          "href": "https://catalog.fitnyc.edu/graduate/academic-programs/master-of-fine-arts/exhibition-design/"
+        },
+        {
+          "label": "FIT graduate exhibition design course descriptions",
+          "href": "https://catalog.fitnyc.edu/graduate/courses/ed/"
+        }
+      ]
+    },
+    {
+      "id": "cost-tools",
+      "title": "Training costs and digital concept tools",
+      "links": [
+        {
+          "label": "Federal Student Aid net cost and financing",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        },
+        {
+          "label": "Adobe Illustrator Generative Shape Fill",
+          "href": "https://helpx.adobe.com/illustrator/desktop/use-generative-ai/generate-shape-fills.html"
+        },
+        {
+          "label": "Adobe Illustrator generative AI feature documentation",
+          "href": "https://helpx.adobe.com/illustrator/desktop/use-generative-ai/generative-ai-faq-illustrator.html"
+        }
+      ]
+    }
+  ]
+}

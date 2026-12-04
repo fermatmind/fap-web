@@ -1,0 +1,544 @@
+{
+  "pairId": "control-and-valve-installers-and-repairers-except-mechanical-door-vs-electric-motor-power-tool-and-related-repairers",
+  "locale": "en",
+  "title": "Control and Valve Repairers vs. Electric Motor Repairers: Which Work Fits You?",
+  "shortTitle": "Control and Valve vs. Electric Motor Repair",
+  "description": "Compare valve and control work with motor and power-tool repair through real tasks, U.S. wages, training, and a paper-only exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A plant has a valve that regulates a process and a motor that powers equipment nearby. One repairer may work on the regulating device; another may inspect the motor, wiring, or powered tool. Control and valve work centers on mechanical regulating devices such as valves, regulators, and thermostats. Motor and power-tool work centers on electrical motors and related equipment, including mechanical parts inside those units. The fixed control-and-valve occupation excludes mechanical-door repair. These are occupational descriptions, not a promise that every employer splits work between two people.",
+    "roleA": {
+      "badgeTitle": "Control and valve repair",
+      "riasecLabel": "Holland RCI",
+      "aliases": "O*NET occupation: Control and Valve Installers and Repairers, Except Mechanical Door",
+      "keywords": "Valves, regulators, thermostats, maintenance records"
+    },
+    "roleB": {
+      "badgeTitle": "Motor and power-tool repair",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Reported titles include electric motor mechanic and power tool repair technician",
+      "keywords": "Motors, windings, meters, wiring diagrams"
+    },
+    "interviewBoundaryTitle": "Ask about the actual assignment",
+    "interviewBoundaryQuestions": [
+      "Which valves or regulators would I work with, and who reviews the maintenance record before it enters the equipment history?",
+      "Does this motor position cover bench repair, field removal, winding, power tools, or a combination, and who signs off the completed work?"
+    ],
+    "riasecBoundaryNote": "Holland labels describe occupational interest patterns. They do not establish your ability, safety qualification, or likelihood of being hired."
+  },
+  "topology": {
+    "title": "Follow the work from request to record",
+    "summary": "Both tracks use specifications and records, but the object under review changes the questions they ask. These stages describe possible work, not a sequence authorizing anyone to handle equipment.",
+    "ariaLabel": "Control and valve work and motor repair both move from assignment to documented handoff",
+    "leftZoneTitle": "Control and valve track",
+    "leftSteps": [
+      {
+        "title": "Identify the device",
+        "detail": "Read the work order and identify the valve, regulator, or other control device and its documented service history."
+      },
+      {
+        "title": "Establish the assigned scope",
+        "detail": "Compare the assignment with device information, manufacturer documentation, and the employer's procedures."
+      },
+      {
+        "title": "Record the result",
+        "detail": "Document the work and observations for the person responsible for reviewing the maintenance record."
+      }
+    ],
+    "centerZoneTitle": "Shared handoff",
+    "upperBridge": {
+      "title": "Identify the assembly",
+      "line1": "A shared asset ID joins the records.",
+      "line2": "A missing ID remains an open question."
+    },
+    "lowerBridge": {
+      "title": "Separate record approval",
+      "line1": "A reviewer checks the evidence.",
+      "line2": "A coordinator separately approves sending the record."
+    },
+    "rightZoneTitle": "Motor and power-tool track",
+    "rightSteps": [
+      {
+        "title": "Identify the unit",
+        "detail": "Read the work order and available nameplate, schematic, or service information."
+      },
+      {
+        "title": "Review the assigned work",
+        "detail": "Distinguish the motor or tool from the surrounding assembly and identify missing specifications."
+      },
+      {
+        "title": "Record the result",
+        "detail": "Document the unit, work, and any unresolved mismatch for review and handoff."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What changes when you choose a track?",
+    "summary": "Four rows are visible first; expand to compare four more dimensions, including pay, entry, handoff, and workplace friction.",
+    "roleAColumn": "Control and valve repair",
+    "roleBColumn": "Motor and power-tool repair",
+    "expandButtonLabel": "Show 4 more dimensions",
+    "collapseButtonLabel": "Show fewer dimensions",
+    "rows": [
+      {
+        "id": "object",
+        "dimension": "Work object and output",
+        "roleA": "A regulating device such as a valve, regulator, thermostat, or hydrant. The output can include a documented device repair and maintenance record.",
+        "roleB": "An electric motor, related wiring or switch, or power tool. The output can include a documented motor or tool repair and the parts and labor record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employer and demand",
+        "roleA": "A utility, industrial facility, or service contractor may need control-device work. The exact devices and assignments depend on the employer.",
+        "roleB": "A repair business or equipment-service organization may handle motors or tools. Ask whether the work is performed at a bench, customer site, or both.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Front-line tools and materials",
+        "roleA": "Work may involve hand tools, power tools, gauges, valve components, and manufacturer information. O*NET also identifies cutting torches in the occupational task description.",
+        "roleB": "Work may involve hand tools, electrical meters, wiring diagrams, replacement parts, and, for some work, coil-winding equipment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Environment and reasons to reconsider",
+        "roleA": "A role can involve industrial equipment, awkward access, and travel between locations. Pressure and other stored energy make supervised procedures and clear authorization essential; ask about callouts and physical demands.",
+        "roleB": "A role can involve heavy motors, repetitive bench work, or customer-site assignments. Electrical hazards and lifting demands matter; ask about equipment weight, assistance, production pace, and shifts.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and transition",
+        "roleA": "BLS identifies a high school diploma or equivalent and moderate-term on-the-job training as typical entry characteristics, with no related experience typically required in its classification.",
+        "roleB": "BLS identifies the same typical education and training categories but lists less than five years of related work experience. These are occupational categories, not universal hiring rules.",
+        "defaultVisible": false
+      },
+      {
+        "id": "review",
+        "dimension": "Record and approval",
+        "roleA": "Record the assigned device, work, and observations. The workplace determines who reviews the record and who may approve the next step.",
+        "roleB": "Record the motor or tool identity, work, parts, and outstanding questions. A motor record does not establish the condition of the valve.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "2025 U.S. annual median",
+        "roleA": "$74,340 for wage and salary workers in the corresponding national occupation.",
+        "roleB": "$56,210 for wage and salary workers in the corresponding national occupation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "Work cycle and interview check",
+        "roleA": "A service assignment can move from a device history to an on-site work order and documentation. Ask who handles unscheduled work and how travel time is paid.",
+        "roleB": "A repair assignment can move from intake and identification to a repair record and return to the customer or equipment owner. Ask how backlog, parts delays, and rework are assigned.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One assembly, two records, and a missing identity",
+    "summary": "This is a paper scenario about record handling. It does not describe an actual site's approval rules or give permission to operate equipment.",
+    "triggerLabel": "Scenario: ",
+    "triggerBody": "A coordinator receives two records for assembly P-18. The control-device record names P-18; the motor record has a result but no asset ID. The team needs a traceable record before sending it to the designated records custodian.",
+    "triggerCaveat": "No one can infer that either component is fit for service from this paperwork example.",
+    "rows": [
+      {
+        "stage": "1",
+        "roleLabel": "Control and valve repairer",
+        "tone": "roleA",
+        "verifiedFacts": "The control record identifies P-18 and its device scope.",
+        "openGaps": "The motor record cannot yet be linked to P-18.",
+        "actionAndApproval": "Send the identified control record and the open identity question internally to the motor-record owner."
+      },
+      {
+        "stage": "2",
+        "roleLabel": "Motor repairer",
+        "tone": "roleB",
+        "verifiedFacts": "The motor record contains a result but lacks an asset ID.",
+        "openGaps": "The original source of the motor result and the unit identity need confirmation.",
+        "actionAndApproval": "Return the incomplete record to its owner for clarification; forward the corrected record and unresolved issues to the reviewer."
+      },
+      {
+        "stage": "3",
+        "roleLabel": "Reviewer and coordinator",
+        "tone": "neutral",
+        "verifiedFacts": "The reviewer has both records and the identity trail.",
+        "openGaps": "A reviewer may return a mismatch for correction and another review.",
+        "actionAndApproval": "After reviewer approval, the coordinator makes a separate decision on sending the approved record to the designated records custodian."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What completes this paperwork example?",
+    "recoveryAcceptanceCriteria": "The identities and sources match, open questions are resolved or recorded, the reviewer approves the record, and the coordinator separately approves its delivery to the designated custodian. A returned record goes back through correction and review.",
+    "defenseLayerNote": "Record approval and permission to send a record are not authorization to operate, repair, energize, depressurize, or return any equipment to service. Actual work and service decisions follow the responsible site's procedures and authorized personnel."
+  },
+  "payAndCerts": {
+    "title": "Compare pay, training, and authority",
+    "summary": "National wages give a distribution for employees; your offer depends on its actual hours, duties, location, and compensation terms.",
+    "salaryHeading": "2025 national employee wages",
+    "salaryBody": "The 2025 U.S. annual 10th, 25th, 50th, 75th and 90th percentiles were $45,910, $54,950, $74,340, $97,120 and $112,500 for control and valve installers and repairers; the corresponding figures for electric motor and power-tool repairers were $37,100, $45,190, $56,210, $69,090 and $85,200. The distributions overlap despite a higher valve-work median: the motor 90th percentile exceeds the valve median. These OEWS estimates cover wage and salary employees, exclude self-employed revenue and describe straight-time pay; annual estimates generally assume 2,080 hours and do not guarantee an individual's paid year.\n\nAn offer can include an hourly base, paid hours, shift or callout premiums, overtime and benefits. Compare employer-paid training and any wage progression with tuition, tools, travel and unpaid gaps. A four-year degree is not the typical entry route described by BLS for either occupation; an apprenticeship combines paid work and instruction where a registered program exists. Ask the employer what the actual assignment and training offer include.\n\nFor offers in the same area and at similar experience levels, multiply the guaranteed base rate by expected paid hours on the same annual basis. List conditional overtime, benefits and premiums separately, and subtract employee-paid travel, tools and training. Over five years, cash flow depends on paid weeks, training costs and actual raises; the national percentiles do not determine your personal outcome.",
+    "certs": [
+      {
+        "name": "Registered apprenticeship or employer training",
+        "officialScope": "A registered apprenticeship combines paid work with related instruction under a registered program; it is a training pathway, not a blanket license for these two occupational titles.",
+        "workplaceBoundary": "Check the occupation, employer, paid progression, supervision, and any separate state requirements for the actual assignment.",
+        "verificationTips": "Ask for the program's occupation, registration, wage schedule, and training responsibilities.",
+        "officialLinks": [
+          {
+            "label": "U.S. Department of Labor: apprenticeship",
+            "href": "https://www.apprenticeship.gov/"
+          }
+        ]
+      },
+      {
+        "name": "California C-10 contractor and electrician certification",
+        "officialScope": "C-10 is a California electrical contractor classification. California's electrician certification rules address people performing electrician work for C-10 contractors, with stated scope and exceptions.",
+        "workplaceBoundary": "A business classification and an employee's individual certification are separate questions; neither title alone decides whether a particular motor or valve assignment is covered.",
+        "verificationTips": "Identify the contracting entity, employment relationship, actual electrical work, certification status, and relevant exceptions.",
+        "officialLinks": [
+          {
+            "label": "California C-10 classification",
+            "href": "https://www2.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C10"
+          },
+          {
+            "label": "California electrician certification FAQ",
+            "href": "https://dir.ca.gov/dlse/ecu/ecu_faq.htm"
+          }
+        ]
+      },
+      {
+        "name": "Texas electrical license and exemptions",
+        "officialScope": "Texas distinguishes electrical contractor licensing from individual electrician licensing and identifies specific exemptions.",
+        "workplaceBoundary": "The maintenance exemption described by TDLR has conditions, including no electrical work for the public and no installation of electrical equipment in new construction. Local rules may also matter.",
+        "verificationTips": "Check the work, employer, location, and complete exemption conditions with the appropriate authority; do not assume either occupation is universally exempt.",
+        "officialLinks": [
+          {
+            "label": "Texas electrician exemptions",
+            "href": "https://www.tdlr.texas.gov/electricians/exemptions.htm"
+          },
+          {
+            "label": "Texas electrical contractor application",
+            "href": "https://www.tdlr.texas.gov/electricians/apply/businesses/contractor-elec.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Put offers on the same footing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay",
+        "question": "What is the base hourly rate, guaranteed paid schedule, and overtime or callout rule?"
+      },
+      {
+        "label": "Costs",
+        "question": "Which tools, travel, training, and examination costs are paid by the employer?"
+      },
+      {
+        "label": "Progression",
+        "question": "Which documented skills and responsibilities determine the next pay review?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who verifies any required business license, individual certification, and site authorization for the actual work?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and working conditions separately",
+    "summary": "Choose the activities you would like to learn, then separately choose conditions you can accept. A mixed result is useful information, not a failed score.",
+    "skillsHeading": "Activities to explore",
+    "skillsOptions": [
+      {
+        "id": "valve-record",
+        "track": "roleA",
+        "label": "Read a valve specification",
+        "summary": "You want to compare device size, trim, and documentation.",
+        "interviewQuestions": [
+          "Which device documents does a new hire learn to use?"
+        ]
+      },
+      {
+        "id": "motor-record",
+        "track": "roleB",
+        "label": "Read a motor nameplate and schematic",
+        "summary": "You want to trace unit identity, ratings, and a work order.",
+        "interviewQuestions": [
+          "Which motor and tool types are in the repair queue?"
+        ]
+      },
+      {
+        "id": "shared-record",
+        "label": "Keep a traceable work record",
+        "summary": "You are willing to document what is known and what remains unresolved.",
+        "interviewQuestions": [
+          "Who reviews records and handles corrections?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "field",
+        "track": "roleA",
+        "label": "Travel or access to equipment",
+        "summary": "You can discuss travel, site access, and physical demands before accepting a role.",
+        "interviewQuestions": [
+          "How are travel time and unscheduled calls handled?"
+        ]
+      },
+      {
+        "id": "bench",
+        "track": "roleB",
+        "label": "Repair queue and lifting",
+        "summary": "You can discuss repetitive work, lifting assistance, and customer deadlines.",
+        "interviewQuestions": [
+          "What lifting equipment and staffing are available?"
+        ]
+      },
+      {
+        "id": "training",
+        "label": "Structured training",
+        "summary": "You want clear supervision and a route to demonstrate competence.",
+        "interviewQuestions": [
+          "What does paid training include, and who evaluates progress?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What equipment is actually in scope?",
+      "What training, supervision, and authorization apply?"
+    ],
+    "crossTrackNote": "An interest in one track and a preferred condition associated with the other can guide your search for a particular employer; it does not determine which job you should take.",
+    "offlinePrintHint": "Record your selected activities and conditions separately before discussing a specific opening."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: two specification records",
+    "summary": "Use only these public documents and the simulated notes below. Do not touch, connect, energize, depressurize, operate, or repair equipment. This is a record-reading exercise, not a maintenance instruction.",
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Emerson Fisher 24000 bulletin, June 2026, Table 2, PDF page 5",
+        "href": "https://www.emerson.com/is/content/emerson/en/final-control/flow-controls/documents/d103327x012.pdf#page=5",
+        "note": "The table reports Cv at 100% plug opening."
+      },
+      {
+        "label": "WEG stock catalog, PDF page 91, printed A-91",
+        "href": "https://static.weg.net/medias/downloadcenter/h06/hd8/US100-Standard-Stock-Catalog-Complete.pdf#page=91",
+        "note": "For model 00736EG3E213T-W22, use the row and the column labeled full-load amps at high voltage."
+      }
+    ],
+    "factSummaryHeading": "Simulated records: ",
+    "factSummary": "Simulated assembly P-18 has two separate records. V-18 names Fisher 24000, NPS 1/2, 0.8125-inch orifice, 0.50-inch travel, series 577; proposed Cv is 5. M-18 cites WEG catalog model 00736EG3E213T-W22 but omits its asset ID and records 8.94 A at high voltage. Both records are for internal review only. A sends to B, B to the reviewer; returned drafts are corrected and reviewed again. After reviewer approval, a separate coordinator decides whether to approve sending to the designated records custodian.",
+    "taskA": {
+      "title": "Track A: Control and valve record",
+      "instruction": "Compare V-18 with Table 2. Identify the matching row and series, state what the source actually lists, and identify the mismatch. Explain the internal handoff and what remains unknown."
+    },
+    "taskB": {
+      "title": "Track B: Motor record",
+      "instruction": "Compare the model and high-voltage current entry with the WEG catalog row. Identify the mismatch and missing asset identity; state what needs clarification and the internal route."
+    },
+    "rubricTitle": "Check your answer",
+    "rubricPassRule": "Each answer must satisfy both shared checks and both checks for its own track.",
+    "rubricItems": [
+      "Common: Identify the records and approval route as simulated; retain the missing motor asset identity as unresolved.",
+      "Common: Send A to B to reviewer; correct and resubmit returns. After reviewer approval, a separate coordinator decides whether to approve sending to the designated custodian.",
+      "Track A: Identify the NPS 1/2, 0.8125-inch orifice, 0.50-inch travel, series 577 row.",
+      "Track A: Report Cv 4 or 6 at 100% opening and flag the proposed 5 without selecting a replacement.",
+      "Track B: Identify the 7.5 hp, 3600 RPM catalog row and its 8.82 A at high voltage, with 230/460 V listed.",
+      "Track B: Flag the simulated 8.94 A mismatch and missing asset ID; do not infer equipment condition."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "In this simulated record and approval route, V-18 points to NPS 1/2, 0.8125-inch orifice, 0.50-inch travel and series 577. The table lists Cv 4 or 6 at 100% opening, not 5; I flag it without selecting a replacement. M-18 lacks an asset ID. A sends to B, then reviewer; correct and resubmit returns. After reviewer approval, a separate coordinator decides whether to approve sending to the custodian. No equipment condition is established.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "In this simulated record and approval route, the catalog row lists model 00736EG3E213T-W22 at 7.5 hp, 3600 RPM, 230/460 V and 8.82 A at high voltage. The 8.94 A entry differs and the asset ID is missing; neither should be guessed or treated as an equipment condition. A sends to B, then reviewer; correct and resubmit returns. After reviewer approval, a separate coordinator decides whether to approve sending to the custodian.",
+    "rubricHeading": "Paper checklist"
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use the tool that fits your present question; you do not need to complete both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Explore interests",
+        "description": "Start with the Holland interest test if you are still choosing a direction.",
+        "purposeHint": "Identify work activities to explore.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Consider work preferences",
+        "description": "Use the career test when you want to reflect on activities, work style, and conditions.",
+        "purposeHint": "Compare preferences with actual job conditions.",
+        "ctaLabel": "Explore work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two careers",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Change either occupation to explore a different decision.",
+        "purposeHint": "Review another pair side by side.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Record your questions",
+        "description": "Keep the interview questions and next actions that matter to you.",
+        "purposeHint": "Turn your comparison into an action list.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each career profile",
+    "profileLinks": [
+      {
+        "label": "Control and valve installers and repairers",
+        "href": "/en/career/jobs/control-and-valve-installers-and-repairers-except-mechanical-door"
+      },
+      {
+        "label": "Electric motor, power tool, and related repairers",
+        "href": "/en/career/jobs/electric-motor-power-tool-and-related-repairers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between the jobs?",
+      "answer": "Choose the control and valve track if you want to explore regulating devices; choose the motor track if motors, related wiring, switches, or power tools are the object that interests you. Both can include mechanical work and documentation, and a specific employer may combine duties."
+    },
+    {
+      "id": "education",
+      "question": "Do I need a four-year degree?",
+      "answer": "A four-year degree is not the typical entry education identified by BLS for either occupational category. BLS lists a high school diploma or equivalent and moderate-term on-the-job training for both; the motor category also lists less than five years of related experience. Actual employers and regulated assignments may set additional requirements."
+    },
+    {
+      "id": "pay",
+      "question": "Which offer could pay better in practice?",
+      "answer": "The 2025 national median is higher for the control and valve occupation, but an individual offer can differ. Compare base rate, paid hours, overtime or callout premiums, and benefits separately. Ask how experience, equipment scope, and responsibility are evaluated for pay reviews; the national data do not prove a particular skill causes higher pay. Watch for unpaid travel, self-funded tools or training, and variable hours that make an advertised annual amount look larger than dependable cash flow. Convert both offers using the same expected paid hours and add only documented premiums. Avoid judging by title alone: ask whether new valve staff learn device records and supervised diagnosis or merely repeat material handling, and whether motor trainees actually document motor repairs rather than only move parts. Ask when access to core work is reviewed."
+    },
+    {
+      "id": "license",
+      "question": "Does either job title automatically require an electrician license?",
+      "answer": "The title alone does not answer the question. California distinguishes a C-10 contractor classification from certification of people doing electrician work for a C-10 contractor, subject to the stated rules and exceptions. Texas has specific exemptions, including a conditional maintenance exemption. Check the employer, work, state, local rules, and individual status for the actual assignment."
+    },
+    {
+      "id": "switch",
+      "question": "Can experience transfer between the two?",
+      "answer": "Documentation, reading work orders, and recognizing when a record is incomplete can transfer. A move still requires training on the new equipment, its hazards, employer procedures, and any relevant authorization. Experience with a motor does not establish competence on a pressurized valve, or the reverse."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI change in 2026?",
+      "answer": "A documented spreadsheet workflow can help either team filter work-order rows to show missing IDs or a specific equipment type; Microsoft Excel's AutoFilter supports that rule-based task. A generative tool could draft a summary for human checking, but this example does not establish adoption, accuracy, or a replacement rate in either occupation. A person remains responsible for checking the source, identifying a mismatch, reviewing the record, and following the site's actual authority for equipment decisions."
+    },
+    {
+      "id": "fit",
+      "question": "Which role should I investigate first?",
+      "answer": "Start with valve and control work if device specifications and regulating equipment interest you; start with motor repair if nameplates, wiring diagrams, and motor or tool records hold your attention. Then compare the actual schedule, lifting, travel, training, and approval responsibilities of openings you can pursue."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupational tasks and wages",
+      "links": [
+        {
+          "label": "O*NET: control and valve installers and repairers",
+          "href": "https://www.onetonline.org/link/summary/49-9012.00",
+          "note": "U.S. occupational scope and task statements."
+        },
+        {
+          "label": "O*NET: electric motor, power tool, and related repairers",
+          "href": "https://www.onetonline.org/link/summary/49-2092.00",
+          "note": "U.S. occupational scope and task statements."
+        },
+        {
+          "label": "O*NET wage data: control and valve occupation",
+          "href": "https://www.onetonline.org/link/localwages/49-9012.00",
+          "note": "2025 national OEWS wage percentiles."
+        },
+        {
+          "label": "O*NET wage data: motor and power-tool occupation",
+          "href": "https://www.onetonline.org/link/localwages/49-2092.00",
+          "note": "2025 national OEWS wage percentiles."
+        },
+        {
+          "label": "BLS occupational projections and characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Education, related experience, training, and median wage categories."
+        }
+      ]
+    },
+    {
+      "id": "qualification",
+      "title": "Training and state authority",
+      "links": [
+        {
+          "label": "U.S. Department of Labor: apprenticeship",
+          "href": "https://www.apprenticeship.gov/"
+        },
+        {
+          "label": "California C-10 classification",
+          "href": "https://www2.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C10"
+        },
+        {
+          "label": "California electrician certification FAQ",
+          "href": "https://dir.ca.gov/dlse/ecu/ecu_faq.htm"
+        },
+        {
+          "label": "Texas electrical licensing exemptions",
+          "href": "https://www.tdlr.texas.gov/electricians/exemptions.htm"
+        },
+        {
+          "label": "Texas electrical contractor application",
+          "href": "https://www.tdlr.texas.gov/electricians/apply/businesses/contractor-elec.htm"
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Specifications and software",
+      "links": [
+        {
+          "label": "Emerson Fisher 24000 product bulletin",
+          "href": "https://www.emerson.com/is/content/emerson/en/final-control/flow-controls/documents/d103327x012.pdf#page=5",
+          "note": "June 2026, Table 2, PDF page 5; Cv at 100% opening."
+        },
+        {
+          "label": "WEG stock catalog, PDF page 91, printed A-91",
+          "href": "https://static.weg.net/medias/downloadcenter/h06/hd8/US100-Standard-Stock-Catalog-Complete.pdf#page=91",
+          "note": "Model 00736EG3E213T-W22 row, full-load amps at high voltage."
+        },
+        {
+          "label": "Microsoft: filter data in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "note": "AutoFilter capability, not evidence of adoption by these occupations."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,625 @@
+{
+  "pairId": "entertainment-and-recreation-managers-except-gambling-vs-lodging-managers",
+  "locale": "en",
+  "title": "Recreation vs. Lodging Manager: Programs or Guest Stays?",
+  "shortTitle": "Recreation vs. Lodging Manager",
+  "description": "Compare recreation programs and lodging operations through schedules, pay, qualifications, working conditions and paper exercises.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A public pool has to fit lap swimmers, a swim team and open recreation into the same Saturday. A hotel has arriving guests while housekeeping is still reporting which rooms are ready. A recreation manager coordinates programs, people and facilities; a lodging manager coordinates accommodation, room readiness, guest service and business operations. Both manage schedules and people, but the work they deliver is different. A city recreation center, a fitness venue and a hotel are separate settings; a resort is only one place where the two jobs can meet.",
+    "roleA": {
+      "badgeTitle": "Entertainment and recreation manager",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Recreation manager, recreation director, fitness manager",
+      "keywords": "Programs, instructors, facility schedules and capacity"
+    },
+    "roleB": {
+      "badgeTitle": "Lodging manager",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Hotel manager, general manager, lodging manager",
+      "keywords": "Reservations, room status, housekeeping and guest service"
+    },
+    "interviewBoundaryTitle": "Questions that expose the real assignment",
+    "interviewBoundaryQuestions": [
+      "Who approves program changes, and how are staffing and participant capacity checked?",
+      "Who confirms room readiness, and who can approve a room move or guest compensation?"
+    ],
+    "riasecBoundaryNote": "Both labels rank the three highest dimensions in FermatMind’s interest vectors. The separate interest codes are ECS for both. Interests suggest activities to explore; they do not establish competence, qualifications or hiring."
+  },
+  "topology": {
+    "title": "From available space to delivered service",
+    "summary": "Each role allocates people and space, but its work object differs. The steps show a possible operating cycle, not a standard approval chain for every employer.",
+    "ariaLabel": "Recreation and lodging operating cycles",
+    "leftZoneTitle": "Recreation programs",
+    "leftSteps": [
+      {
+        "title": "Identify the activity",
+        "detail": "Set the program, participants and required time."
+      },
+      {
+        "title": "Match space and staff",
+        "detail": "Review the facility schedule, instructor coverage, capacity and accessible route."
+      },
+      {
+        "title": "Approve and communicate",
+        "detail": "Submit the plan to the authorized decision-maker and communicate confirmed details."
+      }
+    ],
+    "centerZoneTitle": "Shared object: people and space",
+    "upperBridge": {
+      "title": "Verify resources",
+      "line1": "Confirm current space and staff.",
+      "line2": "Record gaps before promising service."
+    },
+    "lowerBridge": {
+      "title": "Review and update",
+      "line1": "Communicate authorized decisions.",
+      "line2": "Escalate unresolved conditions."
+    },
+    "rightZoneTitle": "Lodging operations",
+    "rightSteps": [
+      {
+        "title": "Review arrivals",
+        "detail": "Check reservations and expected arrival times."
+      },
+      {
+        "title": "Verify room status",
+        "detail": "Coordinate housekeeping and maintenance on rooms actually ready."
+      },
+      {
+        "title": "Serve and hand off",
+        "detail": "Assign confirmed rooms under policy and document unresolved guest needs."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work and the conditions",
+    "summary": "Four dimensions appear first. Expand the remaining four for working environment, preparation, progression and handoffs. Actual responsibilities depend on the employer and position.",
+    "roleAColumn": "Recreation management",
+    "roleBColumn": "Lodging management",
+    "expandButtonLabel": "Show 4 more rows: conditions, entry, progression and handoff",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Deliverable",
+        "roleA": "A workable program schedule, staff assignment and facility plan that accounts for available space and service conditions. A fitness venue, municipal recreation program and entertainment venue may have different users and operating constraints.",
+        "roleB": "A shift plan that links reservations, front desk, housekeeping and maintenance so that guest needs and room availability are coordinated. A single-property manager's remit differs from a department manager's.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and cycles",
+        "roleA": "Parks, recreation facilities, fitness operations, entertainment venues and cruise facilities are examples within the occupation. An activity calendar can change with venue, season and scheduled events; ask about the target employer's operating period and peak days.",
+        "roleB": "Hotels, motels, resorts and other lodging businesses offer different scopes. Compare a limited-service property with a full-service operation: staffing and services offered will change the handoff, irrespective of job title.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Decisions and approval",
+        "roleA": "Coordinate a program, roster, facilities and budget within delegated authority. A pool operator, health authority or employer may retain a separate decision about technical compliance or closure.",
+        "roleB": "Monitor reservations, room condition, guest service and staff coverage. The property's policy determines who may approve a room move, compensation, staffing change or rate adjustment. A proposed decision is not a confirmation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Activity calendar, lane allocation, registration counts, instructor roster, incident procedures and facility inspection records. These records show different things; a lane schedule alone does not establish safe headcount or staff coverage.",
+        "roleB": "Property management system, reservation and arrival list, housekeeping room-status report, maintenance log and occupancy/ADR/RevPAR report. An aggregate business metric cannot reveal whether one room has been cleaned.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Environment and friction",
+        "roleA": "A manager can work across offices, activity spaces and outdoor sites. Event timing, equipment checks and interaction with participants can mean walking, interruptions and schedule changes. Clarify evening, weekend and seasonal requirements.",
+        "roleB": "Lodging operates beyond a standard office day. Guest complaints, staff absences and a room-status mismatch can coincide. BLS notes evening, weekend and holiday schedules and on-call duties in some positions; check the specific rotation and backup.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and entry",
+        "roleA": "BLS identifies a bachelor's as the occupation's typical entry education category, with related experience below five years. The position may set its own degree and experience requirements. Entry-level recreation staff work is distinct from a manager role.",
+        "roleB": "BLS identifies high school or equivalent as the typical entry category, also with related experience below five years. The handbook describes routes through experience, associate preparation and bachelor's programs. A qualification category is not a guarantee of promotion.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Growth of responsibility",
+        "roleA": "Compare whether a job lets a new hire plan a program, observe budgets and coordinate with facilities, rather than only copying rosters. Verify how an approved activity is evaluated, cancelled and communicated.",
+        "roleB": "Compare whether a new hire can reconcile status with front desk and housekeeping, review service issues and observe operating measures, rather than merely transcribing data. Verify approval authority for refunds, rates and staffing.",
+        "defaultVisible": false
+      },
+      {
+        "id": "handoff",
+        "dimension": "Handoff and tradeoff",
+        "roleA": "The work can involve keeping a scheduled activity accessible while balancing space and staff. A plan must be checked against the real facility's conditions and approved by the appropriate operator before implementation.",
+        "roleB": "The work can involve balancing an arrival queue with confirmed available rooms and service recovery. A manager cannot make an unavailable room ready by changing its label; the authorized team must verify its actual condition.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A resort rain plan: one possible handoff",
+    "summary": "Imagine a resort cancels an outdoor activity because of rain while guests return to the hotel early. The recreation manager proposes an indoor program with a capacity, instructor roster and accessible route. The lodging manager reviews the arrival queue, available rooms and front-desk coverage; neither can assume staff may be borrowed from the other team. Each identifies an authorized decision-maker under the resort's actual plan. The named resort manager in this illustration reviews the proposed shared staffing and space; authorized staff carry it out only after the room's capacity, accessibility and both teams' minimum coverage are confirmed. If these checks fail, use the separately approved alternative and tell guests when the next update will be given. This example does not describe an actual property's emergency procedure.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "An outdoor activity is cancelled and guests return early. The recreation and lodging teams both need staff and indoor space.",
+    "triggerCaveat": "This is a simulated resort; it is not an actual emergency plan or a claim that these jobs share one facility.",
+    "rows": [
+      {
+        "stage": "Replan activity",
+        "roleLabel": "Recreation manager",
+        "tone": "roleA",
+        "verifiedFacts": "The outdoor activity is cancelled.",
+        "openGaps": "Indoor capacity, accessibility and instructor coverage require confirmation.",
+        "actionAndApproval": "Propose a replacement schedule and ask the designated resort manager to review it."
+      },
+      {
+        "stage": "Protect lodging coverage",
+        "roleLabel": "Lodging manager",
+        "tone": "roleB",
+        "verifiedFacts": "Guests return early.",
+        "openGaps": "Arrival volume, room readiness and desk coverage require verification.",
+        "actionAndApproval": "Check front desk and housekeeping coverage; submit any proposed shared staffing for review."
+      },
+      {
+        "stage": "Approve and communicate",
+        "roleLabel": "Designated resort manager",
+        "tone": "roleA",
+        "verifiedFacts": "Both teams have submitted their plans.",
+        "openGaps": "Capacity, accessible route and minimum coverage must be confirmed.",
+        "actionAndApproval": "Approve a feasible plan under the simulated procedure; authorized staff communicate and implement it."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Conditions before the revised plan starts",
+    "recoveryAcceptanceCriteria": "Confirm capacity, access, instructor and front-desk coverage and the designated approval. If any condition is unresolved, use an approved alternative and give guests the next update time.",
+    "defenseLayerNote": "A resort is an example of coordination, not a restriction on either career. Municipal recreation and stand-alone lodging operate independently."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and qualifications",
+    "summary": "Compare exact occupation distributions and the real terms of an offer. A facility obligation and an individual qualification have different effects.",
+    "salaryHeading": "Compare pay on the same basis",
+    "salaryBody": "The distributions overlap: the lodging 90th percentile exceeds the recreation 75th percentile. For May 2025, O*NET reproduces BLS annual OEWS 10th / 25th / median / 75th / 90th percentile figures for entertainment and recreation managers, except gambling (SOC 11-9072): $46,270 / $61,060 / $79,520 / $104,770 / $139,110. For lodging managers (11-9081), the equivalent figures are $40,070 / $49,530 / $69,250 / $94,030 / $128,880. These are distinct occupation rows, the same period, country and annual unit. Their median difference is $10,270, but the rows describe different workers and employers; subtracting the figures does not predict the difference in one person's offers. OEWS covers wage-and-salary workers; its straight-time pay measure excludes overtime premium and employer-paid benefits.\n\nA recreation offer can specify salary or hourly pay, shift terms and an incentive tied to the employer's objectives; a lodging offer can specify base pay and a property incentive. The presence, definition and attainability of any bonus must come from that offer. Neither role title determines exemption from overtime. BLS identifies a bachelor's degree as the typical entry-level education category for the recreation manager occupation and a high school diploma or equivalent for lodging managers, with less than five years of related experience in each row. These are statistical assignments, not legal hiring requirements or a promise of management work immediately after graduation. BLS describes lodging routes that include experience, an associate credential or a bachelor's degree. Compare the education program's total cost minus grants and scholarships, borrowing and interest with earnings while studying or gaining paid experience; at year five, add actual earnings and subtract net study and borrowing costs on a consistent timeline. Individual results will differ.\n\nFor a regional starting point, 2025 California medians were $79,550 for recreation and $76,950 for lodging; Florida medians were $83,520 and $69,120. Each state estimate aggregates its own mix of employers and positions. Compare offers in the same city and level using guaranteed annual pay, expected paid hours and overtime treatment, written bonus terms, health and retirement contributions, leave, commute, and any education costs. A higher published median does not settle the value of a specific position.",
+    "certs": [
+      {
+        "name": "National education and employer requirements",
+        "officialScope": "BLS assigns bachelor’s as typical entry for recreation management and high school or equivalent for lodging management; both rows list related experience. These statistical categories do not license an individual.",
+        "workplaceBoundary": "A position may require a degree, experience or a specific credential. An instructor qualification is not automatically a recreation-manager credential.",
+        "verificationTips": "Read the advertised duties, degree field and experience requirements before paying for a program.",
+        "officialLinks": [
+          {
+            "label": "BLS entry education and training",
+            "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+          },
+          {
+            "label": "BLS lodging manager handbook",
+            "href": "https://www.bls.gov/ooh/management/lodging-managers.htm"
+          }
+        ]
+      },
+      {
+        "name": "California public pool operations",
+        "officialScope": "California pool rules assign disinfectant and pH testing to the pool operator, subject to a statutory exception.",
+        "workplaceBoundary": "This concerns operation of a public pool, not a universal personal recreation-manager license. Confirm current consolidated requirements and local enforcement.",
+        "verificationTips": "Identify the facility operator and the actual job’s assigned duties.",
+        "officialLinks": [
+          {
+            "label": "California public pool regulation text",
+            "href": "https://www.cdph.ca.gov/Programs/OLS/CDPH%20Document%20Library/DPH-15-001-Text.pdf",
+            "note": "Pool operator testing provisions."
+          }
+        ]
+      },
+      {
+        "name": "Florida public lodging establishment license",
+        "officialScope": "Florida DBPR says owners of a new public lodging establishment and new owners of existing establishments must obtain a license before operating.",
+        "workplaceBoundary": "The establishment license is not an individual manager license; a separate food service operation can require its own license.",
+        "verificationTips": "Check business classification, ownership, inspection and local requirements for the particular facility.",
+        "officialLinks": [
+          {
+            "label": "Florida DBPR hotel licensing",
+            "href": "https://www.myfloridalicense.com/CheckListDetail.asp?SID=&XACT_DEFN_ID=7775&clientCode=2001&xactCode=1030"
+          },
+          {
+            "label": "DBPR licensing overview",
+            "href": "https://www2.myfloridalicense.com/hotels-restaurants/licensing/general/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four terms that change the offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Guaranteed pay",
+        "question": "What is the base pay and expected schedule, and what incentive terms are written?"
+      },
+      {
+        "label": "Overtime",
+        "question": "What is the role’s overtime status and how is it determined from actual duties?"
+      },
+      {
+        "label": "Progression",
+        "question": "Which responsibilities and review criteria count toward grading and promotion?"
+      },
+      {
+        "label": "Core work",
+        "question": "Can a new hire contribute to program planning or room-status resolution, and who approves the outcome?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day operations portfolio",
+    "summary": "Choose either track or try both separately. These are safe, offline practice pieces based on public sources. No actual participants, guests, employer system, application or permission to operate is implied. Make all assumptions visible and preserve source dates. A finished portfolio demonstrates reasoning, not a qualification or job offer.",
+    "tracks": [
+      {
+        "id": "recreation",
+        "title": "Recreation: program operations",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Activity inventory: Input: O*NET entertainment and recreation manager tasks and a saved Boulder Saturday schedule. Produce a one-page table identifying each period, public lanes, organized groups and the transition. Acceptance: every row includes a time, allocation and link; label missing capacity and staffing as unknown rather than inventing them."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Staffing and service plan: Input: your week-one inventory and explicitly invented staff availability. Produce a staff roster for a simulated two-hour program, with role, time, backup and escalation contact represented by roles rather than names. Acceptance: no person is double-booked; unresolved coverage is flagged; the roster requests approval rather than declaring an actual opening."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Facility risk note: Input: California CDPH public-pool operator testing text and a simulated out-of-range observation, without making a chemical calculation. Produce a one-page issue record describing observation, whom to alert, and a hold for authorized pool staff. Acceptance: distinguish the facility operator’s responsibilities from a recreation manager’s authority and never represent the document as legal clearance."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Program decision brief: Input: your three drafts and a made-up budget cap. Compare two possible activities in a short table with time, staffing, cost assumptions and unresolved access needs. Acceptance: name a recommended option, one tradeoff, reviewer and conditions for implementation; retain the other option and mark every invented figure."
+          }
+        ]
+      },
+      {
+        "id": "lodging",
+        "title": "Lodging: room and guest operations",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Portfolio metrics card: Input: the SEC quarterly hotel table. Copy Q1 and Q2 2025 occupancy, ADR, RevPAR and available room-nights with period and source. Acceptance: compute the 9.7 percentage-point occupancy change and check RevPAR within rounding; distinguish portfolio observations from a single property."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Room-status handoff: Input: a self-created 12-room simulated status list (clean, dirty, occupied, out of service) and invented arrival times. Prepare a front-desk-to-housekeeping handoff. Acceptance: every room has exactly one initial status; never allocate an occupied or out-of-service room; flag clean status as needing authorized confirmation. No personal details or real reservations."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Service recovery note: Input: your invented status list and a simulated early arrival. Draft a guest-facing explanation and staff escalation note. Acceptance: do not promise an unconfirmed room or compensation; identify the unknown, proposed update time and manager approval needed under policy."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Operating brief: Input: previous work plus Florida DBPR hotel licensing page. Create a one-page management brief distinguishing an owner’s establishment license from an individual manager’s role. Include a shift coverage assumption, one room-status risk and an approval request. Acceptance: an independent reader can trace the published legal claim and separate it from the invented operational data."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Select a skill to practice and a condition to investigate. They are independent choices; a schedule preference does not determine competence.",
+    "skillsHeading": "Skills I want to develop",
+    "skillsOptions": [
+      {
+        "id": "skill0",
+        "track": "roleA",
+        "label": "Recreation — schedule a program",
+        "summary": "identify a time window, an existing allocation, a staffing need and what still requires approval. A published timetable is a starting point, not a reservation.",
+        "interviewQuestions": [
+          "How does this apply to the actual position and its approval process?"
+        ]
+      },
+      {
+        "id": "skill1",
+        "track": "roleA",
+        "label": "Recreation — design an operational brief",
+        "summary": "explain how capacity, access, staff coverage and the alternative plan relate. Identify which data is missing rather than filling it with an optimistic assumption.",
+        "interviewQuestions": [
+          "How does this apply to the actual position and its approval process?"
+        ]
+      },
+      {
+        "id": "skill2",
+        "track": "roleB",
+        "label": "Lodging — reconcile a room status",
+        "summary": "separate occupied, dirty, clean and out-of-service rooms, and ask the responsible staff member to confirm a status before a guest is assigned.",
+        "interviewQuestions": [
+          "How does this apply to the actual position and its approval process?"
+        ]
+      },
+      {
+        "id": "skill3",
+        "track": "roleB",
+        "label": "Lodging — interpret a performance measure",
+        "summary": "distinguish occupancy, ADR and RevPAR, their period and denominator; portfolio averages do not describe a particular room or guest.",
+        "interviewQuestions": [
+          "How does this apply to the actual position and its approval process?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions I can work with",
+    "conditionsOptions": [
+      {
+        "id": "condition0",
+        "track": "roleA",
+        "label": "Program calendar",
+        "summary": "ask whether activity schedules include evenings, weekends, weather-dependent events and seasonal changes, and who covers a cancelled session.",
+        "interviewQuestions": [
+          "How does this apply to the actual position and its approval process?"
+        ]
+      },
+      {
+        "id": "condition1",
+        "track": "roleA",
+        "label": "Facility environment",
+        "summary": "ask how much time is spent in an office versus on site, whether outdoor activity or walking is part of the shift, and how an incident is escalated.",
+        "interviewQuestions": [
+          "How does this apply to the actual position and its approval process?"
+        ]
+      },
+      {
+        "id": "condition2",
+        "track": "roleB",
+        "label": "Hotel shifts",
+        "summary": "ask about overnight availability, weekends, holidays and on-call backup, including how many hours the salary is expected to cover.",
+        "interviewQuestions": [
+          "How does this apply to the actual position and its approval process?"
+        ]
+      },
+      {
+        "id": "condition3",
+        "track": "roleB",
+        "label": "Guest and staff pressure",
+        "summary": "ask who supports a manager handling an unresolved guest complaint, absent team member or inaccurate room-status record.",
+        "interviewQuestions": [
+          "How does this apply to the actual position and its approval process?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring the vacancy and its written schedule, responsibilities and pay terms."
+    ],
+    "crossTrackNote": "Scheduling and service skills transfer, while each setting requires its own evidence and operational knowledge.",
+    "offlinePrintHint": "Save or print the selected questions beside the vacancy."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Two public tables, two paper tracks",
+    "summary": "Use the frozen extracts below to prepare a short decision note. Both are real public tables, but they describe different organizations: Boulder’s public recreation center is not the hotel portfolio. This is an editorial exercise, not an instruction to change a real schedule or make a reservation. Work on paper; no sign-in, customer data, call, software account or live operation is needed.",
+    "publicLinksHeading": "Public originals: ",
+    "publicLinks": [
+      {
+        "label": "Boulder pool schedule",
+        "href": "https://bouldercolorado.gov/south-boulder-recreation-center-pool-schedule"
+      },
+      {
+        "label": "Hotel portfolio quarterly report",
+        "href": "https://www.sec.gov/Archives/edgar/data/1298946/000129894626000035/exhibit9912q2026.htm"
+      }
+    ],
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Offline table extracts: ",
+    "factSummary": "Saturday at Boulder: 9–10 a.m., lanes 1–6 available; 10–11:30, public lanes 1–2 and Riptide lanes 3–6; 11:30–12:50, lanes 1–6 available; at 12:50 patrons leave or sit at the side for transition; 1–3:30, lanes 5–6 lap swim and lanes 1–4 open swim/diving. No staffing, individual capacity or booking records are provided.\n\nThe hotel report gives Q1 2025: 846,540 available room-nights, occupancy 66.6%, ADR $278.85 and RevPAR $185.70. Q2 2025: 855,946 room-nights, 76.3%, $294.88 and $225.03. The published percentages and rates are rounded.",
+    "taskA": {
+      "title": "Track A: a recreation schedule",
+      "instruction": "A proposed Saturday lap session needs two lanes for 90 minutes. Select one published interval, identify the existing allocation and transition, and write what an authorized scheduler must verify before any actual change. Do not displace a scheduled group on your own."
+    },
+    "taskB": {
+      "title": "Track B: a lodging comparison",
+      "instruction": "Compare the two hotel quarters. Calculate occupancy change in percentage points and check Q2 RevPAR approximately using occupancy × ADR. State one operational question the aggregate cannot answer, and identify who must approve any actual change under property policy."
+    },
+    "rubricTitle": "Compare your response",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Meet both common checks and the two checks for your selected track.",
+    "rubricItems": [
+      "Both: Cite the correct source and period.",
+      "Both: Distinguish published facts from proposals and obtain authorization.",
+      "Track A: Select a 90-minute two-lane window without crossing the 12:50 transition.",
+      "Track A: Identify existing lane allocations and missing staff and capacity data.",
+      "Track B: Compute 9.7 percentage points and check approximately $225.03 RevPAR.",
+      "Track B: Distinguish portfolio results from a property room-status list and name an unknown."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "On the Boulder Saturday schedule, I would propose 10–11:30 a.m. for two lap lanes: lanes 1–2 are listed for the public while Riptide occupies 3–6. This is a proposal, not a new booking or proof of exclusive use. It ends before the 12:50 transition. I would ask the authorized scheduler to check current availability, staffing, participant capacity and whether an organized session can share those public lanes before approving any change. The published table does not supply those details.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "In the comparable-hotel portfolio, Q2 2025 occupancy rose from 66.6% to 76.3%, a gain of 9.7 percentage points. Multiplying $294.88 ADR by 0.763 gives $224.99344, or $224.99 rounded to cents; that is $0.04 below the reported $225.03 RevPAR because the published inputs are rounded. This is a portfolio comparison, not a current room-status list for a particular hotel. I cannot tell which rooms are clean or out of service. A property-authorized manager would approve any operational change under its policy."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Pick the tool that matches your current question; you do not need both tests.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "Start with interests",
+        "tone": "roleA",
+        "title": "Explore Holland interests",
+        "description": "If direction is unclear, use the 60-question interest test to identify activities to explore.",
+        "purposeHint": "Identify interests before choosing a pair.",
+        "ctaLabel": "Explore interests",
+        "href": "/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "Compare conditions",
+        "tone": "roleB",
+        "title": "Explore work style",
+        "description": "Explore work preferences and conditions if that is your present question.",
+        "purposeHint": "Examine work style and conditions.",
+        "ctaLabel": "Explore work style",
+        "href": "/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Change the pair",
+        "tone": "neutral",
+        "title": "Compare other careers",
+        "description": "Compare a different pair of occupations.",
+        "purposeHint": "Replace one or both occupations.",
+        "ctaLabel": "Open comparison",
+        "href": "/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "Plan next actions",
+        "tone": "accent",
+        "title": "Use the interest worksheet",
+        "description": "Record interview questions and your next action.",
+        "purposeHint": "Turn the comparison into an action.",
+        "ctaLabel": "Open worksheet",
+        "href": "/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupations",
+    "profileLinks": [
+      {
+        "label": "Entertainment and recreation managers, except gambling",
+        "href": "/career/jobs/entertainment-and-recreation-managers-except-gambling"
+      },
+      {
+        "label": "Lodging managers",
+        "href": "/career/jobs/lodging-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Which role suits someone who likes planning activities?",
+      "answer": "Recreation management is the closer trial if you want to plan programs, allocate space and coordinate instructors. Lodging may appeal more if you want to manage guest stays and coordinate room readiness, but job descriptions determine the actual mix. Try the two paper tracks before paying for a course."
+    },
+    {
+      "id": "switch",
+      "question": "Can I move from hotel operations to recreation management?",
+      "answer": "Staff scheduling, budgeting and service recovery can transfer. Build evidence of program planning, facility allocation and the rules for the chosen activity; an employer determines whether your experience meets its hiring criteria. The reverse move requires learning reservations, housekeeping handoffs and room-status controls."
+    },
+    {
+      "id": "degree",
+      "question": "Is a degree required for every opening?",
+      "answer": "No single BLS education classification decides every employer's requirement. Its typical-entry classification is a bachelor's for entertainment and recreation managers and high school or equivalent for lodging managers; both also list related work experience. Review the specific posting and calculate education costs before enrolling."
+    },
+    {
+      "id": "license",
+      "question": "Do these managers need a personal license everywhere?",
+      "answer": "Facility rules, individual certifications and employer requirements are different. California public-pool operator duties and Florida public-lodging establishment licensing are examples of separate obligations. Neither example establishes a universal individual management license; check the precise activity, jurisdiction and position."
+    },
+    {
+      "id": "service",
+      "question": "What happens when guests or participants cannot use a space?",
+      "answer": "Verify what is unavailable, communicate a realistic update and escalate under the organization's plan. A recreation manager may propose an alternative activity, while lodging staff reconcile room readiness and guest needs. Neither should promise an unapproved room, staffing change or compensation."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare pay and career progression?",
+      "answer": "Start with guaranteed base pay and the expected schedule; add incentives only when written terms say how they are earned and paid. For a recreation role, examine responsibility for program budgets, facility use, staffing and safety coordination. For lodging, examine rooms operations, guest escalation, department coverage and business results. These are useful details to check against the employer's grade and performance criteria, not proven causes of higher pay. Ask whether the role develops a complete schedule and budget or only copies another person's roster; in lodging, check whether the employee can investigate room-status discrepancies and contribute to a shift handoff rather than only transcribing data. For two comparable offers, calculate guaranteed annual cash and expected hours first, then list any conditional bonus, overtime eligibility, benefits, travel and education costs separately. A manager title alone does not establish exemption."
+    },
+    {
+      "id": "ai",
+      "question": "Can AI do this work in 2026?",
+      "answer": "A spreadsheet can flag overlapping lane assignments, and lodging systems can organize reservations, billing and housekeeping status. A drafting tool can help format an update, but the published schedule may change and a room record can be stale. Staff must verify current data, accessibility, staffing and authorized decisions before communicating or making changes. An AI draft cannot certify pool safety, grant a hotel license, establish a room is ready, or approve guest compensation. This is a workflow boundary, not a measured replacement rate."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "sources",
+      "title": "Sources and public practice materials",
+      "links": [
+        {
+          "label": "O*NET recreation manager",
+          "href": "https://www.onetonline.org/link/summary/11-9072.00"
+        },
+        {
+          "label": "O*NET lodging manager",
+          "href": "https://www.onetonline.org/link/summary/11-9081.00"
+        },
+        {
+          "label": "BLS detailed SOC definitions",
+          "href": "https://www.bls.gov/soc/2018/soc_2018_definitions_without_changes_tracked.pdf"
+        },
+        {
+          "label": "BLS lodging handbook",
+          "href": "https://www.bls.gov/ooh/management/lodging-managers.htm"
+        },
+        {
+          "label": "BLS entry education",
+          "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+        },
+        {
+          "label": "Recreation wages, Florida and national",
+          "href": "https://www.onetonline.org/link/localwages/11-9072.00?st=FL"
+        },
+        {
+          "label": "Lodging wages, Florida and national",
+          "href": "https://www.onetonline.org/link/localwages/11-9081.00?st=FL"
+        },
+        {
+          "label": "Lodging wages, California",
+          "href": "https://www.onetonline.org/link/localwages/11-9081.00?st=CA"
+        },
+        {
+          "label": "Recreation wages, California (official Spanish table)",
+          "href": "https://www.miproximopaso.org/profile/wages/11-9072.00?st=CA"
+        },
+        {
+          "label": "BLS percentile wages",
+          "href": "https://www.bls.gov/oes/oes_perc.htm"
+        },
+        {
+          "label": "BLS OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "Federal Student Aid: compare costs",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        },
+        {
+          "label": "DOL overtime exemptions",
+          "href": "https://webapps.dol.gov/elaws/whd/flsa/screen75.asp"
+        },
+        {
+          "label": "California pool regulation text",
+          "href": "https://www.cdph.ca.gov/Programs/OLS/CDPH%20Document%20Library/DPH-15-001-Text.pdf"
+        },
+        {
+          "label": "Florida DBPR hotel license",
+          "href": "https://www.myfloridalicense.com/CheckListDetail.asp?SID=&XACT_DEFN_ID=7775&clientCode=2001&xactCode=1030"
+        },
+        {
+          "label": "DBPR licensing overview",
+          "href": "https://www2.myfloridalicense.com/hotels-restaurants/licensing/general/"
+        },
+        {
+          "label": "CDC model aquatic code",
+          "href": "https://www.cdc.gov/model-aquatic-health-code/media/pdfs/2024/11/5th-Ed-MAHC-Code-508.pdf"
+        },
+        {
+          "label": "DOJ accessible pools guidance",
+          "href": "https://www.ada.gov/resources/q%26a-accessibility-requirements-pools-public/"
+        },
+        {
+          "label": "Boulder pool schedule",
+          "href": "https://bouldercolorado.gov/south-boulder-recreation-center-pool-schedule"
+        },
+        {
+          "label": "Hotel portfolio report",
+          "href": "https://www.sec.gov/Archives/edgar/data/1298946/000129894626000035/exhibit9912q2026.htm"
+        }
+      ]
+    }
+  ]
+}

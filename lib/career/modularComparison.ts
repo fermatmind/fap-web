@@ -208,7 +208,7 @@ export type ModularComparisonSpec = {
     expandButtonLabel?: string;
     collapseButtonLabel?: string;
     rows: readonly ModularMatrixRow[];
-    hybridRoleNote?: {
+    hybridRoleNote?: string | {
       prefix: string;
       linkLabel: string;
       href: string;
@@ -233,8 +233,8 @@ export type ModularComparisonSpec = {
     salaryHeading: string;
     salaryBody: string;
     certs: readonly ModularCertRow[];
-    interviewChecklistTitle: string;
-    interviewChecklistQuestions: readonly { label: string; question: string }[];
+    interviewChecklistTitle?: string;
+    interviewChecklistQuestions?: readonly { label: string; question: string }[];
   };
   thirtyDayPlugin?: ModularThirtyDayPluginSpec;
   checklist: {

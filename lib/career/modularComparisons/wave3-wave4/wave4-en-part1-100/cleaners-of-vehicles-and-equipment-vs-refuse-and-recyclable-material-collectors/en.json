@@ -1,0 +1,600 @@
+{
+  "pairId": "cleaners-of-vehicles-and-equipment-vs-refuse-and-recyclable-material-collectors",
+  "locale": "en",
+  "title": "Vehicle Cleaners vs. Refuse Collectors: Prepare a Truck or Work a Collection Route?",
+  "shortTitle": "Vehicle Cleaners vs. Refuse Collectors",
+  "description": "Compare vehicle cleaning and refuse collection, wages, work conditions and route handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A municipal truck is scheduled for an exterior wash; a separate collection route has eight containers expected but only six reported visible. The cleaner needs to know the wash area's process and who checks the finished vehicle. The collector needs a clear route handoff and a way to report an unsafe or incomplete stop. The two missing from the visible count are a difference, not proof that they were collected or lost.\n\nCleaners of vehicles and equipment wash vehicles, machinery and related items. Refuse and recyclable material collectors collect material from containers for transport or disposal. Some collection jobs include driving a truck; others focus on work alongside a driver. A collector may help keep equipment clean, but washing a truck and collecting a route have different work sequences, risks and qualifications.\n\nFermatMind ranks both occupational interest vectors as Holland RCI. O*NET separately publishes RC for both occupations. These patterns describe interests, not a driving credential or safety authorization.\n",
+    "roleA": {
+      "badgeTitle": "Vehicle and equipment cleaner",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Vehicle cleaner, fleet washer, detailer",
+      "keywords": "Vehicle, wash, surfaces, handoff"
+    },
+    "roleB": {
+      "badgeTitle": "Refuse and recyclable material collector",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Refuse collector, recycling collector, sanitation worker",
+      "keywords": "Route, containers, collection, crew"
+    },
+    "interviewBoundaryTitle": "What does this job require?",
+    "interviewBoundaryQuestions": [
+      "Who trains employees and checks the assigned work?",
+      "Does the collection position require driving a particular vehicle?"
+    ],
+    "riasecBoundaryNote": "FermatMind vector rankings and O*NET interest codes describe interests, not qualifications."
+  },
+  "topology": {
+    "title": "One collection truck, two handoffs",
+    "summary": "A simulated fleet truck needs an exterior status note and a separate route report.",
+    "ariaLabel": "Collection truck handoff",
+    "leftZoneTitle": "Vehicle cleaner",
+    "leftSteps": [
+      {
+        "title": "Receive",
+        "detail": "Identify the truck and exterior wash request."
+      },
+      {
+        "title": "Record",
+        "detail": "Report a drainage question to the wash lead."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Send truck status to the collection crew and lead."
+      }
+    ],
+    "centerZoneTitle": "Shared truck",
+    "upperBridge": {
+      "title": "Handoff",
+      "line1": "The crew receives the cleaner’s status for the same truck.",
+      "line2": "A paper note does not establish the truck’s readiness."
+    },
+    "lowerBridge": {
+      "title": "Acceptance",
+      "line1": "Responsible leads resolve open issues under site procedures.",
+      "line2": "The authorized operation decides return to service."
+    },
+    "rightZoneTitle": "Collection crew",
+    "rightSteps": [
+      {
+        "title": "Receive",
+        "detail": "Read the truck status and route assignment."
+      },
+      {
+        "title": "Report",
+        "detail": "Record unresolved container and visibility information."
+      },
+      {
+        "title": "Return",
+        "detail": "Give the route lead the status and missing facts."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the shift",
+    "summary": "Both occupations need workers who can follow a process, notice an unexpected condition and communicate with a team. A wash operation often focuses on a vehicle's assigned surfaces and a quality check. A route crew must coordinate containers, traffic and the collection vehicle. Ask how the employer defines completion, who resolves a discrepancy and what a new worker is trained and authorized to do.",
+    "roleAColumn": "Vehicle and equipment cleaner",
+    "roleBColumn": "Refuse and recyclable material collector",
+    "expandButtonLabel": "Show 3 more rows: work cost, entry and authority",
+    "collapseButtonLabel": "Hide 3 rows: work cost, entry and authority",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main output",
+        "roleA": "A vehicle or item cleaned according to an assigned process.",
+        "roleB": "Material collected or a route issue documented under the employer's process.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Starting question",
+        "roleA": "What vehicle, surfaces, approved products and wash area are assigned?",
+        "roleB": "Which route, containers, materials, vehicle and crew are assigned?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Brushes, cloths, hoses, vacuums or a wash system, depending on the site.",
+        "roleB": "Collection vehicles, containers and communication tools suited to the route.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Handoff",
+        "roleA": "Identify the item, the requested cleaning and anything left unfinished.",
+        "roleB": "Identify the stop, container discrepancy and information the driver or lead needs.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Typical employers",
+        "roleA": "Car-wash businesses, dealerships and fleet operations employ vehicle cleaners; the actual duties vary by site.",
+        "roleB": "Municipal services and private waste or recycling contractors employ collection crews; some roles include driving and others do not.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Repetition, bending, water and possibly outdoor weather.",
+        "roleB": "Early schedules, physical handling, weather, traffic and moving-vehicle exposure.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Entry",
+        "roleA": "O*NET groups this occupation in Job Zone 1–2, meaning little to some preparation; a high school diploma or GED is usually required in this broad zone but not for every occupation. Employers may teach products and equipment on the job; verify the posting.",
+        "roleB": "O*NET places collection in Job Zone 1–2, meaning little to some preparation; a high school diploma or GED is usually required in this broad zone but not for every occupation. Training varies by employer; driving credentials depend on the vehicle and role.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Authority",
+        "roleA": "A wash ticket does not prove a drain is authorized for washwater.",
+        "roleB": "A job title does not establish permission to drive, signal or operate a vehicle.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Preparing a collection truck",
+    "summary": "A simulated municipal fleet is preparing collection truck T-3. A vehicle cleaner receives an exterior wash request, and a collection crew is assigned a route using the same truck. Drain destination and site wash procedure are unknown; a separate route report has an unresolved container count and driver-spotter visibility concern.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "The cleaner sends a paper truck-status note to the collection crew through the wash lead. The crew reads that status and reports its own route uncertainties to the route lead. Neither team’s note establishes the other team’s work is complete or safe.",
+    "triggerCaveat": "No actual washing, collection, driving, signaling or traffic action is authorized.",
+    "rows": [
+      {
+        "stage": "Wash status",
+        "roleLabel": "Vehicle cleaner",
+        "tone": "roleA",
+        "verifiedFacts": "An exterior wash is requested for truck T-3.",
+        "openGaps": "Drain destination and approved wash procedure are unknown.",
+        "actionAndApproval": "Send status through the wash lead to the collection crew."
+      },
+      {
+        "stage": "Route status",
+        "roleLabel": "Refuse collector",
+        "tone": "roleB",
+        "verifiedFacts": "A route report lists eight expected and six visible containers, and reports lost visual contact.",
+        "openGaps": "Actual collection status, location and whether the truck stopped are unknown.",
+        "actionAndApproval": "Record the report and route the missing facts to the route lead."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Conditions before return to service",
+    "recoveryAcceptanceCriteria": "The responsible wash and route leads resolve open concerns under actual procedures and check their assigned work. The authorized operation determines whether the truck and route are ready; these paper notes prove neither compliance nor completed collection.",
+    "defenseLayerNote": "EPA discusses municipal washwater; NIOSH summarizes stopping a backing maneuver when visual contact with a spotter is lost. Neither source establishes what happened in this simulated report."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and state examples",
+    "summary": "Compare employee wages and the specific activity covered by each rule.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual wages at the 10th, 25th, median, 75th and 90th percentiles are $27,380, $30,420, $35,830, $41,040 and $47,610 for vehicle and equipment cleaners. For refuse and recyclable material collectors they are $33,590, $39,080, $49,690, $62,020 and $75,900. The collector median is $13,860 higher, while the cleaner 90th percentile exceeds the collector 25th percentile. These are different national employee groups, not promises to individual workers.\n\nOEWS includes tips and certain commissions and production bonuses in straight-time employee wages. It excludes self-employed earnings, overtime, shift differentials and nonproduction bonuses. Ask a wash employer about guaranteed hours and paid training; ask a collection employer about early starts, overtime, route completion rules, benefits and paid driving training. A national annual figure does not guarantee a particular schedule or starting rate.\n\nFor a five-year comparison, calculate gross pay using realistic paid hours and subtract any net tuition, fees and borrowing costs in your actual plan. List commuting, uniforms, taxes and insurance separately. If a collection job requires a commercial driver credential, ask whether the employer pays for training and how long that training takes. Model a later start or fewer hours separately; do not substitute an occupational median for a written offer. For illustration, five paid years at $32,000 less $1,000 in fees gives $159,000 gross wages less fees. Four paid years at $40,000 after one unpaid year, less $3,000 in fees, gives $157,000 on that limited basis. These invented examples exclude taxes, benefits, living costs and wage changes and do not predict an offer.",
+    "certs": [
+      {
+        "name": "California car-washing business registration",
+        "officialScope": "A cleaner may learn a site's products, surfaces, wash equipment, quality checks and reporting process through employer instruction. Ask who moves vehicles, whether the job is indoors or outdoors and how the team handles an unknown product or drain. California's Department of Industrial Relations describes registration for covered car-washing and polishing businesses and lists specific exceptions. That is a business-level example, not a universal personal license for each cleaning employee.",
+        "workplaceBoundary": "Registration concerns covered businesses and exceptions, not a universal individual employee license.",
+        "verificationTips": "Ask the state about the actual services.",
+        "officialLinks": [
+          {
+            "label": "California car wash registration",
+            "href": "https://dir.ca.gov/dlse/Car_Wash_Polishing.htm"
+          }
+        ]
+      },
+      {
+        "name": "Washington commercial driving",
+        "officialScope": "Washington's Department of Licensing explains that a commercial driver license depends on the type of vehicle driven and identifies exceptions. It also publishes training requirements for applicants. A collector who does not drive should not be assumed to need a CDL solely because of the job title. A driver should check the actual vehicle's rating, operation, class, endorsements and current state and federal rules with the licensing authority and employer. For federal context, FMCSA describes Class B as including a single vehicle with a gross vehicle weight rating or gross vehicle weight of 26,001 lb or more, subject to its classification rules. Other vehicle combinations or materials can require different qualifications. These examples do not decide the credential for a specific truck, and a paper portfolio does not authorize driving a vehicle, directing a backing maneuver or handling waste.",
+        "workplaceBoundary": "A collector does not automatically need a CDL merely because of the job title.",
+        "verificationTips": "Ask the licensing authority about the actual vehicle, duties and current requirements.",
+        "officialLinks": [
+          {
+            "label": "Washington CDL criteria",
+            "href": "https://dol.wa.gov/driver-licenses-and-permits/commercial-driver-licenses-cdl/do-i-need-cdl"
+          },
+          {
+            "label": "FMCSA license classes",
+            "href": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/drivers"
+          },
+          {
+            "label": "Washington commercial vehicle definitions",
+            "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=46.25.010"
+          },
+          {
+            "label": "Federal CDL classification",
+            "href": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-383/subpart-F/section-383.91"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the job",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Duties",
+        "question": "Is this a driver, collector or combined role?"
+      },
+      {
+        "label": "Training",
+        "question": "Which paid training and protective equipment are provided?"
+      },
+      {
+        "label": "Schedule",
+        "question": "How are early starts, weather and breaks handled?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper portfolio",
+    "summary": "Choose a track and save public source links with your notes. These simulated activities do not authorize entering a wash site, handling waste, driving or directing a vehicle.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Vehicle cleaning",
+        "badge": "Wash",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's vehicle-cleaner Tasks. Create a simulated truck ticket identifying requested surfaces, a cleanliness check and the lead to contact about an unexpected condition. Mark the work requested rather than completed. Completion check: identify the truck, three requested surfaces, quality reviewer and one unverified concern."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read EPA's municipal vehicle-washing fact sheet. Draw a paper wash-bay diagram with an unknown drain destination and write two questions about site instructions and washwater. Explain why general guidance cannot prove site compliance. Completion check: the diagram labels the unknown drain, cites EPA, contains two questions and states the compliance limit."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California's car-washing and polishing registration page. Summarize the distinction between a covered business registration and an employee's work assignment, and list two exceptions to verify with the state before starting a business. Completion check: cite the registration source, distinguish business and employee roles, and name two exclusions to verify."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use O*NET’s cleaner wage table as context, then compare two simulated written offers: A pays $18/hour for 40 guaranteed hours weekly; B pays $20/hour for 32 guaranteed hours weekly. Assume 50 paid weeks, no overtime or tips. Calculate annual gross base ($36,000 and $32,000), list two unpriced benefits or training questions, and label the offers invented. Check both calculations and do not treat them as actual vacancies."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Refuse collection",
+        "badge": "Route",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's refuse and recyclables collector Tasks. Make a simulated route note with expected and reported visible counts, an unexplained difference and the person to contact. Do not treat a count as proof of collection. Completion check: show expected and visible counts, their difference, the recipient and an explicit unconfirmed-collection limit."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read NIOSH 2024-123 printed page 2. Write a paper summary of its backing and spotter guidance and list missing site-specific information. The note does not direct a real driver or replace the employer's training. Completion check: cite NIOSH, summarize the lost-visual-contact recommendation and name two site-specific unknowns without directing a real maneuver."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read Washington RCW 46.25.010's commercial-vehicle definition and 49 CFR 383.91's CDL classes. Write questions about a simulated vehicle's rating and a role's driving duties; do not decide a person's eligibility or operate a vehicle. Completion check: cite both rules, list the vehicle’s missing rating and whether driving is assigned, and write one question for the licensing authority."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use O*NET’s collector wage table as context, then compare two simulated written offers: A pays $22/hour for 40 guaranteed hours weekly; B pays $25/hour for 32 guaranteed hours weekly. Assume 50 paid weeks, no overtime or premiums. Calculate annual gross base ($44,000 and $40,000), list two questions about training or benefits, and label the offers invented. Verify the arithmetic; neither figure establishes a job or a CDL qualification."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the working day",
+    "summary": "A wash team may receive a queue of fleet vehicles, check the requested surfaces, use approved equipment and report the result. Work can be repetitive and may involve bending, wet floors, chemicals and outdoor conditions. An unclear drain destination or missing product information should go to the lead under the site's procedure. Ask about paid breaks, protective equipment, how damaged property is reported and whether employees are expected to move vehicles.\n\nA collection crew may start early, follow a route, identify containers or material that need attention and communicate with dispatch. Some work occurs near a vehicle and passing traffic. NIOSH describes struck-by risks involving refuse trucks, truck components and other vehicles; the actual route, equipment and employer's safety system matter. Ask about crew size, training, supervision, protective equipment, traffic communication, physical demands and who can alter a route.\n\nSchedules also change the value of an offer. A wash business may be busiest when customers are available, while a collection route may begin before sunrise and finish after the assigned stops. Neither pattern is universal. Ask when the paid shift begins, whether preparation and travel are included, who decides when work is complete, and how weather or missed stops affect hours. Compare those answers with childcare, transportation and your own preference for predictable time off.\n\nThe route record should also say who supplied each count and when. A dispatcher looking at yesterday's list may need to distinguish an expected stop from what the crew actually saw today. A cleaner's ticket has a similar distinction between an assigned wash and a completed check. Ask how your employer records updates and corrects mistakes, and whether workers can report a discrepancy without being asked to guess a number.\n\nA move between the jobs can reuse habits such as checking an assignment, recording incomplete work and communicating with a lead. The new environment still requires training. A cleaner entering collection needs the employer's route and vehicle procedures; a collector entering a wash operation needs the site's product, water and customer-property instructions. Experience near one truck does not automatically qualify someone to drive, signal, repair or clean a different vehicle.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Surface check",
+        "summary": "Identify the requested vehicle surfaces.",
+        "interviewQuestions": [
+          "Who checks the finish?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Route records",
+        "summary": "Distinguish expected and reported containers.",
+        "interviewQuestions": [
+          "Who resolves a missing stop?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Washwater",
+        "summary": "Ask where a drain leads.",
+        "interviewQuestions": [
+          "Who provides the site procedure?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Crew handoff",
+        "summary": "Report missing visibility information.",
+        "interviewQuestions": [
+          "Who directs vehicle operations?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Wet work",
+        "summary": "Ask about weather and repetition.",
+        "interviewQuestions": [
+          "What gear is provided?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Traffic",
+        "summary": "Ask about route conditions.",
+        "interviewQuestions": [
+          "What training is paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Vehicle movement",
+        "summary": "Ask who moves fleet vehicles.",
+        "interviewQuestions": [
+          "Who authorizes movement?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Driving",
+        "summary": "Ask whether the position drives.",
+        "interviewQuestions": [
+          "Which vehicle and license are required?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who trains the crew and resolves a reported concern?"
+    ],
+    "crossTrackNote": "Paper notes do not authorize washing, driving or collection.",
+    "offlinePrintHint": "Bring these questions to the hiring team."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try two paper handoffs",
+    "summary": "Read EPA washwater guidance, NIOSH refuse-truck guidance and your O*NET tasks; choose a paper track.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "EPA municipal washing",
+        "href": "https://www.epa.gov/system/files/documents/2021-11/bmp-municipal-vehicle-and-equipment-washing.pdf",
+        "note": "Washwater and storm drains."
+      },
+      {
+        "label": "NIOSH refuse trucks, printed page 2",
+        "href": "https://stacks.cdc.gov/view/cdc/210271/cdc_210271_DS1.pdf#page=2",
+        "note": "Current Best Practices for Employees."
+      },
+      {
+        "label": "Vehicle cleaner tasks",
+        "href": "https://www.onetonline.org/link/details/53-7061.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Refuse collector tasks",
+        "href": "https://www.onetonline.org/link/details/53-7081.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "Two unrelated simulated tickets need notes. W-5 requests an exterior wash and visual cleanliness check for municipal truck T-3; muddy wheels are reported, but the drain destination and authorized wash procedure are unknown. Route ticket R-8 lists eight containers expected and six reported visible. A separate note reports lost visual contact between driver and spotter while backing, but not anyone's position or whether the truck stopped. Lead Morgan Lee approves paper notes; each writer corrects their own. No real washing, collection, driving, signaling or traffic action is authorized.",
+    "taskA": {
+      "title": "Track A · Wash note",
+      "instruction": "Write Lee a vehicle-cleaner W-5 handoff naming T-3, the requested wash, check and muddy wheels. Cite an EPA washwater concern and an O*NET cleaning task, give two missing site inputs and explain why the ticket proves neither completion nor a compliant drain destination."
+    },
+    "taskB": {
+      "title": "Track B · Route note",
+      "instruction": "Write Lee a collector's R-8 handoff with eight expected, six reported visible and the difference. Cite an O*NET collection task and NIOSH's lost-visual-contact guidance without claiming it was followed. Give two missing route or safety inputs, distinguish Lee's paper approval from writer correction and explain why the notes do not prove collection completed or the vehicle stopped."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common checks and your chosen track checks.",
+    "rubricItems": [
+      "Common: Address Lee, cite the relevant source and O*NET task, provide two missing inputs and escalate gaps.",
+      "Common: Lee approves the paper note and the writer corrects it. No actual washing, collection, driving, signaling or traffic action is authorized.",
+      "Track A: Identify W-5, T-3, exterior wash, check and muddy wheels; state completion, drain and compliance limits.",
+      "Track B: Calculate two, report lost visual contact and NIOSH guidance, and state collection and stopped-vehicle limits."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: W-5 requests an exterior wash and visual check for T-3; muddy wheels are reported. EPA says washwater can carry pollutants; O*NET includes cleaning vehicles. We need drain destination and the approved procedure. The request proves neither completion, drainage nor compliance. Escalate gaps. Lee approves this paper note; its writer corrects it. No washing, collection, driving, signaling or traffic action is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "To Morgan Lee: R-8 expects eight containers and reports six visible, a difference of two; collection is unconfirmed. Lost driver-spotter contact is reported. NIOSH summarizes stopping backing immediately when contact is lost; O*NET includes collecting refuse. We need current crew location and collection status. The note proves neither that the truck stopped nor that the route is complete. Escalate gaps. Lee approves this paper note; its writer corrects it. No washing, collection, driving, signaling or traffic action is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Vehicle Cleaners",
+        "href": "/en/career/jobs/cleaners-of-vehicles-and-equipment"
+      },
+      {
+        "label": "Refuse Collectors",
+        "href": "/en/career/jobs/refuse-and-recyclable-material-collectors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher national median?",
+      "answer": "May 2025 OEWS reports $49,690 for refuse and recyclable material collectors and $35,830 for vehicle and equipment cleaners, a difference of $13,860. The figures describe national employee groups rather than a particular opening."
+    },
+    {
+      "id": "2",
+      "question": "Do their wage distributions overlap?",
+      "answer": "Yes. The cleaner 90th percentile of $47,610 exceeds the collector 25th percentile of $39,080. These points are not a guaranteed entry rate or a promise of advancement."
+    },
+    {
+      "id": "3",
+      "question": "Does OEWS include overtime or tips?",
+      "answer": "The survey includes tips and certain commissions and production bonuses, but excludes overtime, shift differentials, self-employed earnings and nonproduction bonuses. Ask how an actual employer pays route hours, training, premiums and benefits."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare offers and advancement?",
+      "answer": "Compare same-city, same-level offers by guaranteed hourly or annual base, paid hours, overtime, benefits, training and premiums separately. Multiply hourly base by guaranteed weekly hours and paid weeks; do not treat variable premiums as guaranteed. Ask how cleaning quality, route duties, driving qualifications and lead responsibilities affect the employer’s grade and raises. If work mainly repeats one task, request a sample assignment and ask whether training includes quality checks, route reporting or supervised advancement. The actual duties and written terms matter more than a national percentile."
+    },
+    {
+      "id": "5",
+      "question": "Does every refuse collector need a CDL?",
+      "answer": "No. Whether a person drives and the type of vehicle and operation matter. Washington DOL and FMCSA provide vehicle-specific information; ask the employer and licensing authority about the actual truck and role."
+    },
+    {
+      "id": "6",
+      "question": "Does every vehicle cleaner need a car-wash license?",
+      "answer": "California's example concerns registration of covered car-washing businesses, with specified exceptions, not a universal individual employee license. Check the actual business and services with the state and local authorities."
+    },
+    {
+      "id": "7",
+      "question": "Which job has more moving-vehicle exposure?",
+      "answer": "A collection role can involve working near a truck and traffic, while a wash role may involve vehicles moving at a facility. The exposure depends on the actual job and site. Ask each employer about its equipment, training and procedures rather than assuming a title determines safety."
+    },
+    {
+      "id": "8",
+      "question": "What can AI change in 2026?",
+      "answer": "In 2026, Esri’s Waste Collection solver can assign stops to routes and produce a planned sequence from its network and input data. A generated plan is not a live safety assessment or proof that a container was collected: workers and dispatchers must check current conditions, report discrepancies and follow their employer’s procedures. An AI-generated note can also invent a stop or completion status. Neither software output establishes that a truck stopped, a route was collected or a washwater discharge complies with a permit."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Official occupational, safety and state sources",
+      "links": [
+        {
+          "label": "Vehicle cleaner tasks",
+          "href": "https://www.onetonline.org/link/details/53-7061.00"
+        },
+        {
+          "label": "Refuse collector tasks",
+          "href": "https://www.onetonline.org/link/details/53-7081.00"
+        },
+        {
+          "label": "Cleaner wages",
+          "href": "https://www.onetonline.org/link/localwages/53-7061.00"
+        },
+        {
+          "label": "Collector wages",
+          "href": "https://www.onetonline.org/link/localwages/53-7081.00"
+        },
+        {
+          "label": "BLS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "EPA municipal washing",
+          "href": "https://www.epa.gov/system/files/documents/2021-11/bmp-municipal-vehicle-and-equipment-washing.pdf"
+        },
+        {
+          "label": "NIOSH refuse trucks",
+          "href": "https://stacks.cdc.gov/view/cdc/210271/cdc_210271_DS1.pdf#page=2"
+        },
+        {
+          "label": "California car wash registration",
+          "href": "https://dir.ca.gov/dlse/Car_Wash_Polishing.htm"
+        },
+        {
+          "label": "Washington CDL criteria",
+          "href": "https://dol.wa.gov/driver-licenses-and-permits/commercial-driver-licenses-cdl/do-i-need-cdl"
+        },
+        {
+          "label": "FMCSA license classes",
+          "href": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/drivers"
+        },
+        {
+          "label": "Washington commercial vehicle definitions",
+          "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=46.25.010"
+        },
+        {
+          "label": "Federal CDL classification",
+          "href": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-383/subpart-F/section-383.91"
+        },
+        {
+          "label": "Esri waste collection solver documentation",
+          "href": "https://doc.esri.com/en/arcgis-pro/latest/help/analysis/networks/waste-collection-analysis-layer.html"
+        },
+        {
+          "label": "O*NET cleaner preparation",
+          "href": "https://www.onetonline.org/skills/zone/53-7061.00"
+        },
+        {
+          "label": "O*NET collector tasks and preparation",
+          "href": "https://www.onetonline.org/link/details/53-7081.00"
+        }
+      ]
+    }
+  ]
+}

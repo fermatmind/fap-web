@@ -1,0 +1,707 @@
+{
+  "pairId": "computer-systems-analysts-vs-document-management-specialists",
+  "locale": "en",
+  "title": "Computer Systems Analysts vs. Document Management Specialists: Fix the Workflow or Make the Official File Findable?",
+  "shortTitle": "Computer Systems Analysts vs. Document Management Specialists",
+  "description": "Compare systems analysis and document management through document retrieval, records retention, role-specific hiring, and a short paper trial.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A purchasing clerk searches for an approved contract and finds four near-identical files. One job makes the system show the right result at the right step. The other makes it possible to tell which copy is the record and how long the organization must keep it. A systems analyst works on application behavior, integration and user acceptance testing. A document management specialist works on classification, versioning, retrieval and records lifecycle. Choose systems analysis to improve how teams complete a process. Explore document management if building a durable file plan, tracking approval history and resolving ambiguous versions sound like satisfying work.",
+    "roleA": {
+      "badgeTitle": "Computer Systems Analysts",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Business Systems Analyst, Applications Analyst, IT Systems Analyst",
+      "keywords": "Business Systems Analyst · workflow and search acceptance · Azure DevOps"
+    },
+    "roleB": {
+      "badgeTitle": "Document Management Specialists",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Document Control Manager, Records Manager, Record Systems Analyst",
+      "keywords": "file plan · metadata · records retention schedule · legal hold"
+    },
+    "interviewBoundaryTitle": "Ask who owns the file decision",
+    "interviewBoundaryQuestions": [
+      "Which user groups and workflow steps does the analyst test when people search for approved files?",
+      "Who supplies the authoritative-copy decision and decides whether a legal hold blocks disposition?"
+    ],
+    "riasecBoundaryNote": "Holland ICR and CIE describe task interests. They give a starting point for exploration. Try a retrieval test and a classification decision before deciding how you feel about either job. The outcome of that trial can show current skill. A Holland code alone cannot."
+  },
+  "topology": {
+    "title": "Make an approved document findable and accountable",
+    "summary": "There are two tests. A user should be able to find the right file and tell its status. A records reviewer should be able to trace its capture, schedule, access conditions and exception handling.",
+    "ariaLabel": "Three steps for each job and two handoffs between them.",
+    "leftZoneTitle": "Computer Systems Analysts",
+    "leftSteps": [
+      {
+        "title": "Watch the search",
+        "detail": "Identify role, search term and expected result."
+      },
+      {
+        "title": "Specify behavior",
+        "detail": "Write successful, blocked and ambiguous cases."
+      },
+      {
+        "title": "Verify with users",
+        "detail": "Ask the process owner to accept the results."
+      }
+    ],
+    "centerZoneTitle": "Approved contract packet",
+    "upperBridge": {
+      "title": "System requirements",
+      "line1": "User roles and search results",
+      "line2": "Approval and retrieval tests"
+    },
+    "lowerBridge": {
+      "title": "Records requirements",
+      "line1": "Authoritative copy and metadata",
+      "line2": "Retention and hold decisions"
+    },
+    "rightZoneTitle": "Document Management Specialists",
+    "rightSteps": [
+      {
+        "title": "Inventory versions",
+        "detail": "Identify record series, status and owners."
+      },
+      {
+        "title": "Classify and retain",
+        "detail": "Map records to approved schedule and check holds."
+      },
+      {
+        "title": "Verify what survives",
+        "detail": "Reconcile what moved and what stayed held."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare application work with records work",
+    "summary": "Read the work assignments underneath titles like Records Manager or Business Systems Analyst. Repository administration, records compliance and business systems design can be split across three teams or placed together.",
+    "roleAColumn": "Computer Systems Analysts",
+    "roleBColumn": "Document Management Specialists",
+    "expandButtonLabel": "Show Approval boundaries, Credential depth, What comes after",
+    "collapseButtonLabel": "Hide Approval boundaries, Credential depth, What comes after",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "Deliverable",
+        "roleA": "A workflow and retrieval acceptance suite covering search, access behavior, status labels and failed transitions. The approved result lets a clerk complete a process without guessing which system or file to use.",
+        "roleB": "A file plan, classification and metadata rules, version histories and schedule mapping that explain which copy is authoritative. Reviewers can verify retention and why a record was transferred or held.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Markets and teams",
+        "roleA": "Government systems modernization, records-intensive operations and enterprise implementation work. During rollout there may be more emphasis on interviews and user acceptance. A mature service may have ongoing requests to change approvals and information exchange.",
+        "roleB": "Records and content teams in agencies and records-intensive businesses, including document control and governance. A technology migration creates inventory and metadata work. Routine records work can include search, schedules, exceptions and audits.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Tools and materials",
+        "roleA": "Azure DevOps, process maps and acceptance test data. Use named user roles and trace changes to approved workflow requirements. A search test needs a known record and a verified expected result.",
+        "roleB": "A repository, records inventory, metadata dictionary and approved retention schedule. Microsoft Purview can support retention labels and disposition review where configured. A legal hold is an independent consideration in deciding what can be disposed of.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Work environment and trade-offs",
+        "roleA": "You may spend days clearing contradictory language about approval and access. Migration or training can add meetings and support duties. A preference for uninterrupted individual work may conflict with repeated review cycles.",
+        "roleB": "Some assignments are desk-based and can still include file retrieval, archival work or older media inventories. Untangling inconsistent version histories can take time, and you may have to escalate even when people want a quick cleanup.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Entry routes",
+        "roleA": "Use QA, operations or implementation work to show that you can identify a failed process, draft a clearer requirement and write a test a colleague can reproduce.",
+        "roleB": "Use records coordination, content governance, library work or document control to demonstrate classification reasoning. Show how a schedule, hold or authoritative-copy decision changes what happens to a file.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "Approval boundaries",
+        "roleA": "The analyst presents how the workflow behaves and who can access each outcome. A process owner accepts user behavior, and access policy is decided by an authorized owner.",
+        "roleB": "The specialist explains how the record maps to schedule and how a hold affects the proposed decision. A designated records or legal owner may be required to approve action.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Credential depth",
+        "roleA": "Business analysis training can organize requirements and decisions, but an employer should see how you handle inherited policy and test an exception.",
+        "roleB": "An experienced records specialist can use a professional credential as an additional signal. Repositories vary, so a real file inventory and metadata example demonstrate transferable reasoning.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "What comes after",
+        "roleA": "Move toward systems ownership, workflow implementation or service design by proving how one process change improved a concrete user step.",
+        "roleB": "Move toward records program management, information governance or enterprise content management. Retain evidence that your classification and retention choices can be inspected over time.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Move a contract packet without losing its record status",
+    "summary": "In a simulated U.S. purchasing department, an approved packet moves from shared folders into a new repository. Staff are worried that an obsolete draft will be read as final. Records staff must protect a held attachment during the move.",
+    "triggerLabel": "Why the migration paused: ",
+    "triggerBody": "A search test finds a draft before it finds the signed copy. One attachment is listed as subject to an active hold. Reviewers have yet to confirm whether a second attachment belongs to the approved set.",
+    "triggerCaveat": "Use this organization’s simulated owners. Federal scheduling and California state agency procedures are examples of formal records programs with their own scope.",
+    "rows": [
+      {
+        "stage": "Verify what staff can retrieve",
+        "roleLabel": "Computer Systems Analysts",
+        "tone": "roleA",
+        "verifiedFacts": "The approver information and signed version are in the source metadata. The new search needs to show one recognizable signed packet to the intended users.",
+        "openGaps": "The analyst needs an owner to decide how staff see incomplete packets and to confirm which audience can retrieve a held attachment.",
+        "actionAndApproval": "The analyst submits retrieval and exception tests. The purchasing process owner signs the workflow result. The application administrator implements the approved change under the deployment owner."
+      },
+      {
+        "stage": "Verify the records trail",
+        "roleLabel": "Document Management Specialists",
+        "tone": "roleB",
+        "verifiedFacts": "The signed file and duplicate can be distinguished. The hold requires preservation regardless of an otherwise applicable disposition rule.",
+        "openGaps": "The records owner needs to resolve the attachment relationship. Legal determines whether a hold can be lifted.",
+        "actionAndApproval": "The specialist prepares a classification and hold-status crosswalk. The records officer signs the transfer decision after legal confirms the hold boundary. The assigned repository administrator carries out authorized transfers."
+      }
+    ],
+    "recoveryAcceptanceTitle": "How to validate the new repository",
+    "recoveryAcceptanceCriteria": "A buyer retrieves the signed packet with the expected permissions. The migration log accounts for every moved, retained or unresolved file and shows which status or metadata supports that treatment. Preserve evidence of hold handling. The service and records owners sign their own parts before the deployment owner clears the approved change.",
+    "defenseLayerNote": "Approving a file, setting retention and lifting a hold are separate decisions. Give each decision a named owner and a record someone else can retrieve."
+  },
+  "payAndCerts": {
+    "title": "Pay, records hiring and what to budget",
+    "summary": "Across the U.S., employers set job qualifications for these occupational titles. A nationwide occupational license is not the entry route for these roles. Relevant degrees, supervised experience and vendor or professional credentials can support an application. Authority to accept business behavior, approve a controlled change or execute it comes from the organization’s documented assignment. Public-service class eligibility has its own process. Public agency appointment and records authority are different questions. Federal records rules, California’s program and professional examinations each have a distinct scope.",
+    "salaryHeading": "May 2025 U.S. wage percentiles and two state examples",
+    "salaryBody": "The broad computer occupations group has a higher median than systems analysts, but its 10th percentile is lower by $11,400. That wider spread is a reason to check the actual posting rather than price a document management role from the parent group. For May 2025, the five annual USD points (10th, 25th, 50th, 75th and 90th) were $67,340, $82,860, $105,850, $134,110, $167,710 for computer systems analysts (15-1211) and $55,940, $79,370, $116,580, $157,500, $188,470 for the broader computer occupations category (15-1299). The systems analysts row is detailed. The other May 2025 row is the residual Computer Occupations, All Other group and does not isolate document management specialists. The units, geography and period match. An exact-role pay subtraction is unsupported. OEWS measures straight-time gross wages of covered employees. It leaves out self-employment, overtime premiums, shift differentials and employer benefit costs. It includes some forms of incentive pay under its wage definition. Percentiles describe a distribution, with no assignment to junior or senior levels.\n\nIn the same May 2025 state tables, California annual medians were $127,720 and $134,440 and New York medians were $109,610 and $116,990, in the same occupation order. The state figures still use the broad residual class on the document management side and cannot price a specific level or records job. California’s Department of Consumer Affairs advertised a Records Management Administrator in Analyst III at $6,623 to $8,290 per month. The bulletin identified records program responsibilities and noted a salary reduction under a state leave program. That classification and its starting conditions describe the vacancy. The New York State Insurance Fund advertised an Albany Business Systems Analyst 1/trainee opening at $56,183 to $88,970 annually. Its NY HELPS route verifies qualifying experience and permits degree substitutions for some of it. The bulletin lists the bottom of the range for new state hires. The public pay examples have different levels and appointment rules. An agency records assignment may be paid by posted class and step. A private document control role can bundle base pay with project or site requirements. A systems analyst may have release or training deadlines. Use the written job terms to isolate fixed pay, performance incentives and shifts or travel commitments.\n\nCompare a degree path for application analysis with a paid route through records coordination or document control plus part-time study. Add the cost of a credential and the time needed for qualifying experience. During the first five years, wages from a bridge role and time away from work can matter more than a broad national median. Calculate net education cost from tuition, required fees and materials minus grants and scholarships. Track loans and their interest separately, alongside hours that you can earn through study. By year five, total actual cash received, tuition paid and debt service using your own dates. A paid bridge can bring wages in earlier; a slower route can still be worth it when it leads to a better-matched role. Normalize written offers to the same full-time equivalent, then list overtime and standby terms, variable pay, insurance and commuting separately.",
+    "certs": [
+      {
+        "name": "IIBA Entry Certificate in Business Analysis",
+        "officialScope": "IIBA’s ECBA covers foundational business analysis. The issuer lists no specific prerequisites to sit for the exam, with agreement to its professional and certification terms required.",
+        "workplaceBoundary": "An optional application signal. A hiring team may prefer evidence that a user need changed an actual test and that you kept the decision trail.",
+        "verificationTips": "Compare the current exam scope with the level in the posting and measure the value against a short artifact review.",
+        "officialLinks": [
+          {
+            "label": "IIBA: ECBA examination and eligibility",
+            "href": "https://www.iiba.org/business-analysis-certifications/certification-faq/",
+            "note": "IIBA lists no specific eligibility prerequisites to sit for the exam and requires attesting to its terms."
+          }
+        ]
+      },
+      {
+        "name": "ICRM Certified Records Manager or Certified Records Analyst",
+        "officialScope": "ICRM accepts a four-year degree and one year of qualifying records and information management experience as its preferred preparation and offers defined alternative education and experience combinations.",
+        "workplaceBoundary": "A professional credential can support hiring. The organization still assigns authority for records schedules and disposition decisions.",
+        "verificationTips": "Check the issuer’s required proof of education and employer-verified experience before paying for an exam.",
+        "officialLinks": [
+          {
+            "label": "Institute of Certified Records Managers: applying for the examination",
+            "href": "https://www.icrm.org/node/9",
+            "note": "Qualification and documentation for the CRA and CRM examinations."
+          }
+        ]
+      },
+      {
+        "name": "Civil-service appointment and records authority",
+        "officialScope": "New York’s analyst posting uses explicit experience and degree substitution rules. California’s records posting requires the Analyst III class profile. CalRIM documents review and signatures for California state agency schedules. The California Analyst III class requires additional professional analytical or technical work including a year equivalent to Analyst II. The cited LEAP bulletin is an alternative exam route for eligible applicants.",
+        "workplaceBoundary": "A salary classification or certification does not grant power over disposition. Public and private employers use different records authorities.",
+        "verificationTips": "Read the exact posting and ask which designated owners clear a file’s schedule, hold and transfer status.",
+        "officialLinks": [
+          {
+            "label": "New York State Insurance Fund: Business Systems Analyst 1/Trainee 1/2",
+            "href": "https://yi.statejobs.ny.gov/employees/vacancyDetailsPrint.cfm?id=229581",
+            "note": "2026 Albany posting. See duties, NY HELPS qualifications, salary and starting step."
+          },
+          {
+            "label": "CalCareers: Analyst III qualification standard in the LEAP bulletin",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=4795",
+            "note": "See Minimum Qualifications and the route’s eligibility conditions."
+          },
+          {
+            "label": "California Department of Consumer Affairs: Records Management Administrator",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=513781",
+            "note": "Analyst III, filing closed April 16, 2026. See records program duties, pay range and Personal Leave Program."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions about actual records ownership",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Approval context",
+        "question": "Which owner signs the application workflow and which owner signs a retention schedule?"
+      },
+      {
+        "label": "Work mix",
+        "question": "How often will I create a classification or schedule proposal, versus repairing metadata or responding to retrieval requests?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper records and service portfolio",
+    "summary": "Use an invented city library’s procurement or facilities records. The public references guide the artifacts. The simulated project stays offline and contains no real account data or documents.",
+    "tracks": [
+      {
+        "id": "systems-analysis",
+        "title": "Computer Systems Analysts",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read Digital.gov on mapping journeys and create a service map for a staff request to retrieve a procurement record. Include two user roles and a delayed result. List which handoffs the user cannot see and which status message could help."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use U.S. Web Design System form guidance to sketch a document request with clear field names and an error message. Test it against three paper requests and note whether a reader can tell how to fix an incomplete one."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use Azure DevOps traceability guidance to write six requirements and their verification notes for a controlled search. Show how a new permission rule affects two cases and explain why one old test must be revised."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the Digital Services Playbook’s whole-experience and accountable-owner checklists to draft a repository rollout note. Include proof of a successful search, responsibility for failed retrieval, one pending decision and the date the decision is needed."
+          }
+        ]
+      },
+      {
+        "id": "document-management-specialists",
+        "title": "Document Management Specialists",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use California’s records inventory chapter to build a static inventory of six invented records from three series. Record the office owner, storage medium and record copy. Give a reviewer enough detail to distinguish a reference copy."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the National Archives Universal ERM Requirements v3 metadata and capture sections to design a metadata dictionary for a record series. Include each field’s purpose and expected values. Have a reviewer classify two incomplete samples and flag missing items."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the California Secretary of State’s retention schedule chapter to craft a draft STD 73-style mapping for invented records. Mark assumptions separately from approvals and show which owner and what authority are missing for one series."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use Microsoft’s disposition review documentation to diagram a staged paper review for six invented records with a separate hold check. Include pass, relabel, extend and escalate decisions, and show why an approval alone does not resolve an active hold."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check which problems and work conditions suit you",
+    "summary": "Do a skills check and a working-conditions check separately. Each gives you an interview question even when you have a clear preference.",
+    "skillsHeading": "Skills you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Specify a search test",
+        "summary": "Name the approval status, user, search term and exact version that should appear.",
+        "interviewQuestions": [
+          "How does an analyst identify representative users for testing?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "skill-2",
+        "label": "Classify near-duplicate records",
+        "summary": "Explain how metadata and purpose identify an authoritative copy and what you would leave uncertain.",
+        "interviewQuestions": [
+          "Who sets the standard for a record versus a convenience copy here?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "skill-3",
+        "label": "Write an exception log",
+        "summary": "Give each unresolved decision an owner and a condition for closing it.",
+        "interviewQuestions": [
+          "Which exceptions go to application support, the records team or legal?"
+        ],
+        "track": "roleB"
+      }
+    ],
+    "conditionsHeading": "Working conditions you must be able to take",
+    "conditionsOptions": [
+      {
+        "id": "setting-1",
+        "label": "Coordinate workshops across departments",
+        "summary": "The same search requirement may affect several users and business owners.",
+        "interviewQuestions": [
+          "Who has time to test an approval or search change with me?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "setting-2",
+        "label": "Work through old records and metadata",
+        "summary": "A paper or legacy repository review involves slow individual checks and can include physical files.",
+        "interviewQuestions": [
+          "Is the next quarter focused on current retrieval or older records inventory?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "setting-3",
+        "label": "Wait on an assigned decision",
+        "summary": "A records or access issue can outlast a release deadline and require an explicit hold on part of the rollout.",
+        "interviewQuestions": [
+          "What can the team release or transfer while a record status is unresolved?"
+        ],
+        "track": "roleB"
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who signs search behavior?",
+      "How does the records team identify the controlling schedule?"
+    ],
+    "crossTrackNote": "The same preference for order can point to different jobs. Notice whether you want to fix the user’s route or resolve the status of the record itself.",
+    "offlinePrintHint": "Save the acceptance or classification note with the uncertainties you want to discuss in an interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute exercise: find the signed packet",
+    "summary": "Choose one track and take five minutes to write a short paper decision. The files, schedule facts and approval assignments are synthetic. No file movement is required.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source documents: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "National Archives: Universal ERM Requirements v3",
+        "href": "https://www.archives.gov/records-mgmt/policy/universalermrequirements",
+        "note": "See capture and metadata."
+      },
+      {
+        "label": "California Secretary of State: retention schedules",
+        "href": "https://www.sos.ca.gov/archives/records-management-and-appraisal/records-management-handbook/chapter-6",
+        "note": "See schedule and signature roles in the California example."
+      }
+    ],
+    "factSummaryHeading": "Offline case inputs: ",
+    "factSummary": "Repository plan v2 at 11:00 Pacific. Four files: P1 signed contract (official record), P2 exact convenience duplicate, P3 draft, P4 attachment with an active legal hold and unknown schedule mapping. Route only P1 as the official search result for this test. Preserve P4 for review.\n\nThe purchasing process owner accepts search behavior. The records officer resolves schedule mapping and approves records routing. Legal decides any release of the hold. The assigned repository administrator carries out approved changes.",
+    "factSummarySegments": [
+      {
+        "text": "Repository plan v2 at 11:00 Pacific. Four files: P1 signed contract (official record), P2 exact convenience duplicate, P3 draft, P4 attachment with an active legal hold and unknown schedule mapping. Route only P1 as the official search result for this test. Preserve P4 for review."
+      },
+      {
+        "text": "\n\nThe purchasing process owner accepts search behavior. The records officer resolves schedule mapping and approves records routing. Legal decides any release of the hold. The assigned repository administrator carries out approved changes."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Test search behavior",
+      "instruction": "Write an observable buyer search test for the approved copy and specify what the search result does with the duplicate and draft. Identify the hold exception and owners."
+    },
+    "taskB": {
+      "title": "Track B · Write the records routing note",
+      "instruction": "Classify all four entries and explain the status of P4. Give the reviewer a traceable distinction between a schedule decision and a hold decision."
+    },
+    "rubricTitle": "Self-check your work",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track. Pass all four checks for that track, two common and two for your chosen track.",
+    "rubricItems": [
+      "Common: State plan v2, 11:00 Pacific, and one of four on hold.",
+      "Common: Route P4 schedule to the records officer, its hold to legal, and name the process owner and the repository administrator.",
+      "Track A: Return P1 as the only official search result.",
+      "Track A: Keep P2 and P3 out of the official result.",
+      "Track B: Classify P1, P2 and P3 and retain P4.",
+      "Track B: Keep the unknown schedule mapping separate from hold release."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "At 11:00 Pacific for plan v2, a buyer search for the approved contract should show only P1 as official. P2 and P3 stay out of that result. P4 is one of four files and is held. Send its unknown schedule mapping to the records officer and any hold release decision to legal. The purchasing process owner accepts the test. The records officer approves routing and the assigned repository administrator carries out approved changes.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "In plan v2 at 11:00 Pacific, classify P1 as the signed record, P2 as a convenience duplicate and P3 as a draft. Preserve P4, one of four files, under the active hold. The records officer resolves the unknown schedule mapping and approves routing. Legal alone decides a hold release under the scenario. The purchasing process owner accepts search behavior. The assigned repository administrator implements only approved changes."
+  },
+  "tools": {
+    "title": "Take one next step toward the right records job",
+    "summary": "Find a specific work condition or deliverable to check next. The roles can overlap without having the same authority or daily rhythm.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore interest in investigation, clear procedures and organizing information.",
+        "purposeHint": "Use this when you are still choosing which kinds of activities to explore.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Compare workshop time with sustained file and metadata work.",
+        "purposeHint": "Use this when the real choice comes down to the way you work.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two career profiles",
+        "description": "Include a neighboring records or application role in your shortlist.",
+        "purposeHint": "Use this when an adjacent title belongs on your shortlist.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Keep your next step",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Make an interview plan",
+        "description": "Capture the records scope and approval questions you need to resolve.",
+        "purposeHint": "Use this when you have a concrete claim or condition to verify.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read both career profiles",
+    "profileLinks": [
+      {
+        "label": "Computer Systems Analysts",
+        "href": "/en/career/jobs/computer-systems-analysts"
+      },
+      {
+        "label": "Document Management Specialists",
+        "href": "/en/career/jobs/document-management-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "filing",
+      "question": "Is document management mainly filing?",
+      "answer": "It can include routine file handling, but the specialist role can define how a document is captured, classified, found, retained and later disposed of. Ask who creates the file plan and what happens when two versions are both in circulation. A role limited to scanning and naming files may provide less exposure to policy decisions."
+    },
+    {
+      "id": "records",
+      "question": "How is a retention schedule different from a legal hold?",
+      "answer": "A schedule sets the retention and disposition rules for a record series. A hold identifies material to preserve because of a separate decision. A metadata field can record each status. In practice, ask who verifies the schedule and who confirms that held records are released before treating a record as eligible for disposal."
+    },
+    {
+      "id": "entry",
+      "question": "What skills carry across from systems analysis?",
+      "answer": "Process maps, field definitions and test design carry over into repository work. Add practice in authoritative-copy assessment, records inventories and schedule mapping. Going the other way, show that you can translate a records rule into a testable user action and evaluate exception behavior."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare a records role and a systems analyst offer?",
+      "answer": "Start with guaranteed base cash. Separate project, site, overtime and bonus terms. Investigate which grades or raise criteria recognize records program responsibility, repository migration or service acceptance. Avoid roles confined to scanning, renaming or ticket relaying if you need a portfolio that reaches the central work. For offers in the same city and at the same level, normalize hours, then compare leave, commute and realistic incentive timing."
+    },
+    {
+      "id": "automation",
+      "question": "What can Purview and Azure DevOps automate in 2026?",
+      "answer": "A configured Microsoft Purview retention label can queue an item for disposition review. Azure DevOps can connect workflow requirements and test evidence. A reviewer still has to determine which schedule and permissions apply and take account of legal holds and exceptions. Check whether the team actually uses the configured manual review controls it describes."
+    },
+    {
+      "id": "scope",
+      "question": "Do federal records rules cover every U.S. repository?",
+      "answer": "They apply to the federal records scope addressed by the National Archives. A California state agency follows its own procedures, and private employers have other controlling requirements. Use a public template to understand the work and go to the actual records owner for the authority and schedule in an unfamiliar program."
+    },
+    {
+      "id": "approval",
+      "question": "Who approves record access and process changes?",
+      "answer": "The employer assigns the authorities. The systems analyst can demonstrate how access and results behave, while the specialist can identify record status, retention and metadata conditions. A designated policy owner approves access; check for separately assigned authorities for exceptions, schedule changes and legal holds."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "tasks",
+      "title": "Occupation duties and preparation",
+      "links": [
+        {
+          "label": "Computer Systems Analysts O*NET tasks",
+          "href": "https://www.onetonline.org/link/summary/15-1211.00#Tasks",
+          "note": "Tasks, related titles, work context and preparation."
+        },
+        {
+          "label": "Document Management Specialists O*NET tasks",
+          "href": "https://www.onetonline.org/link/summary/15-1299.03#Tasks",
+          "note": "Tasks, related titles, work context and preparation."
+        },
+        {
+          "label": "BLS Occupational Outlook Handbook: computer systems analysts",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/computer-systems-analysts.htm",
+          "note": "Work, industries and typical education. Use OEWS separately for May 2025 wages."
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 wage distributions",
+      "links": [
+        {
+          "label": "BLS: May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "See wage definitions and survey scope for straight-time gross pay and excluded forms of compensation."
+        },
+        {
+          "label": "BLS: how to read wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentiles describe a wage distribution and should not be reinterpreted as career levels."
+        },
+        {
+          "label": "Computer Systems Analysts national percentiles",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00",
+          "note": "BLS May 2025, U.S. annual wages, detailed SOC 15-1211."
+        },
+        {
+          "label": "the broader computer occupations category national percentiles",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.03",
+          "note": "BLS May 2025, U.S. annual wages, residual SOC 15-1299, used as a proxy for document management specialists."
+        },
+        {
+          "label": "Computer Systems Analysts in California",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00?st=CA",
+          "note": "May 2025 annual state wages, detailed SOC."
+        },
+        {
+          "label": "the broader computer occupations category in California",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.03?st=CA",
+          "note": "May 2025 annual state wages, residual SOC 15-1299, used as a proxy for document management specialists."
+        },
+        {
+          "label": "Computer Systems Analysts in New York",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00?st=NY",
+          "note": "May 2025 annual state wages, detailed SOC."
+        },
+        {
+          "label": "the broader computer occupations category in New York",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.03?st=NY",
+          "note": "May 2025 annual state wages, residual SOC 15-1299, used as a proxy for document management specialists."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Hiring samples, credentials and costs",
+      "links": [
+        {
+          "label": "New York State Insurance Fund: Business Systems Analyst 1/Trainee 1/2",
+          "href": "https://yi.statejobs.ny.gov/employees/vacancyDetailsPrint.cfm?id=229581",
+          "note": "2026 Albany posting. See duties, NY HELPS qualifications, salary and starting step."
+        },
+        {
+          "label": "CalCareers: Analyst III qualification standard in the LEAP bulletin",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=4795",
+          "note": "See Minimum Qualifications and the route’s eligibility conditions."
+        },
+        {
+          "label": "California Department of Consumer Affairs: Records Management Administrator",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=513781",
+          "note": "Analyst III, filing closed April 16, 2026. See records program duties, pay range and Personal Leave Program."
+        },
+        {
+          "label": "IIBA: ECBA examination and eligibility",
+          "href": "https://www.iiba.org/business-analysis-certifications/certification-faq/",
+          "note": "IIBA lists no specific eligibility prerequisites to sit for the exam and requires attesting to its terms."
+        },
+        {
+          "label": "Institute of Certified Records Managers: applying for the examination",
+          "href": "https://www.icrm.org/node/9",
+          "note": "Qualification and documentation for the CRA and CRM examinations."
+        },
+        {
+          "label": "Federal Student Aid: evaluate financial aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Distinguish grants and scholarships from loans and work-study in the education budget."
+        },
+        {
+          "label": "U.S. Department of Labor: overtime pay",
+          "href": "https://www.dol.gov/agencies/whd/overtime",
+          "note": "FLSA threshold and regular-rate rule for covered nonexempt employees."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Public work references",
+      "links": [
+        {
+          "label": "Microsoft Learn: Azure DevOps requirements traceability",
+          "href": "https://learn.microsoft.com/en-us/azure/devops/pipelines/test/requirements-traceability?view=azure-devops",
+          "note": "Requirements can link to test cases, bugs and code changes."
+        },
+        {
+          "label": "National Archives: Universal ERM Requirements v3",
+          "href": "https://www.archives.gov/records-mgmt/policy/universalermrequirements",
+          "note": "Federal guidance on capture, disposal, metadata and other lifecycle requirements. June 2023, version 3."
+        },
+        {
+          "label": "National Archives: Scheduling Records",
+          "href": "https://www.archives.gov/records-mgmt/scheduling/sch-records",
+          "note": "Federal scheduling guidance. Use it to distinguish categories and disposition authority."
+        },
+        {
+          "label": "California Secretary of State: retention schedules",
+          "href": "https://www.sos.ca.gov/archives/records-management-and-appraisal/records-management-handbook/chapter-6",
+          "note": "California state agency STD 73 and review workflow."
+        },
+        {
+          "label": "Microsoft Learn: Purview disposition of content",
+          "href": "https://learn.microsoft.com/en-us/purview/disposition",
+          "note": "Review option on a retention label, configured reviewers and disposition outcomes."
+        },
+        {
+          "label": "NARA: holds on its operational records",
+          "href": "https://www.archives.gov/files/about/policies/nara0825.pdf#page=3",
+          "note": "Federal agency example of a hold temporarily suspending disposition. This policy covers NARA’s operational records."
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Sources for the 30-day portfolio",
+      "links": [
+        {
+          "label": "Digital.gov: map users’ and systems’ journeys",
+          "href": "https://digital.gov/guides/research-collaboration/user-needs/journeys",
+          "note": "Use the journey mapping assignments to capture user actions and service handoffs."
+        },
+        {
+          "label": "U.S. Web Design System: form guidance",
+          "href": "https://designsystem.digital.gov/components/form/",
+          "note": "Use the usability and accessibility guidance to design paper success and error cases."
+        },
+        {
+          "label": "U.S. Digital Services Playbook: thirteen plays",
+          "href": "https://playbook.usds.gov/",
+          "note": "Use the user needs, whole experience and accountable ownership checklists."
+        },
+        {
+          "label": "California Secretary of State: records inventory",
+          "href": "https://www.sos.ca.gov/archives/records-management-and-appraisal/records-management-handbook/chapter-4",
+          "note": "California state agency inventory and role assignments."
+        },
+        {
+          "label": "National Archives: Universal ERM Requirements v3",
+          "href": "https://www.archives.gov/records-mgmt/policy/universalermrequirements",
+          "note": "Federal guidance on capture, disposal, metadata and other lifecycle requirements. June 2023, version 3."
+        },
+        {
+          "label": "California Secretary of State: retention schedules",
+          "href": "https://www.sos.ca.gov/archives/records-management-and-appraisal/records-management-handbook/chapter-6",
+          "note": "California state agency STD 73 and review workflow."
+        },
+        {
+          "label": "Microsoft Learn: Purview disposition of content",
+          "href": "https://learn.microsoft.com/en-us/purview/disposition",
+          "note": "Review option on a retention label, configured reviewers and disposition outcomes."
+        }
+      ],
+      "requiresPlugin": "thirtyDay"
+    }
+  ]
+}

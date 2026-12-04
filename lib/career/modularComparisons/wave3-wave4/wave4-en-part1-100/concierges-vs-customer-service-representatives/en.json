@@ -1,0 +1,605 @@
+{
+  "pairId": "concierges-vs-customer-service-representatives",
+  "locale": "en",
+  "title": "Concierges vs. Customer Service Representatives: Arrange the Experience or Resolve the Case?",
+  "shortTitle": "Concierges vs. Customer Service Representatives",
+  "description": "Compare US guest-service and customer-support work, pay, training and respectful handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A guest asks whether a room has a roll-in shower before deciding whether to reserve it. The available listing says only “accessible room.” A concierge can coordinate a request for specific property details; a customer service representative can record the question and follow up through the reservations team. Neither should promise a feature that has not been verified or decide what the guest needs.\n\nConcierges help patrons arrange services and find information at hotels, residential buildings and other settings. Customer service representatives respond to questions, handle cases and communicate about products or services across many industries. Both need to listen and follow through, but a guest's itinerary and a service case may use different records, deadlines and approval processes.\n\nO*NET lists Holland SEC for concierges and Holland CES for customer service representatives. These codes describe occupational interest patterns, not a person's ability, personality or eligibility for a job. Compare the actual activities you enjoy and the conditions in which you would perform them.\n",
+    "roleA": {
+      "badgeTitle": "Concierge",
+      "riasecLabel": "Holland SEC",
+      "aliases": "Hotel concierge, guest services concierge",
+      "keywords": "Guests, reservations, providers, local information"
+    },
+    "roleB": {
+      "badgeTitle": "Customer service representative",
+      "riasecLabel": "Holland CES",
+      "aliases": "Customer support representative, service agent",
+      "keywords": "Customer, case, account, follow-up"
+    },
+    "interviewBoundaryTitle": "What can you confirm?",
+    "interviewBoundaryQuestions": [
+      "Who verifies the provider or property information?",
+      "Who owns a case after the shift ends?"
+    ],
+    "riasecBoundaryNote": "Interest codes describe work activities, not competence or eligibility."
+  },
+  "topology": {
+    "title": "One request, two service records",
+    "summary": "A guest request and a customer case can share facts while preserving separate confirmations.",
+    "ariaLabel": "Guest and customer service handoff",
+    "leftZoneTitle": "Guest services",
+    "leftSteps": [
+      {
+        "title": "Ask",
+        "detail": "Understand the guest’s own question."
+      },
+      {
+        "title": "Verify",
+        "detail": "Request specific provider details."
+      },
+      {
+        "title": "Coordinate",
+        "detail": "Distinguish a request from confirmation."
+      }
+    ],
+    "centerZoneTitle": "Shared handoff",
+    "upperBridge": {
+      "title": "Evidence",
+      "line1": "A generic label does not establish a specific feature.",
+      "line2": "Keep unverified information visible."
+    },
+    "lowerBridge": {
+      "title": "Choice",
+      "line1": "The guest decides what meets their needs.",
+      "line2": "A paper note is not a booking."
+    },
+    "rightZoneTitle": "Customer case",
+    "rightSteps": [
+      {
+        "title": "Record",
+        "detail": "Describe the inquiry accurately."
+      },
+      {
+        "title": "Route",
+        "detail": "Name the appropriate team."
+      },
+      {
+        "title": "Follow up",
+        "detail": "Identify the next question and owner."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "A concierge may answer complaints and a representative may coordinate with several teams. The actual job description matters more than the label. Ask how much authority the worker has to confirm a service, adjust a charge or escalate an issue, and how the next shift learns what remains open.",
+    "roleAColumn": "Concierge",
+    "roleBColumn": "Customer service representative",
+    "expandButtonLabel": "Show 3 more rows: Work cost, Preparation, Boundary",
+    "collapseButtonLabel": "Hide 3 rows: Work cost, Preparation, Boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main purpose",
+        "roleA": "Help guests or residents arrange information and services.",
+        "roleB": "Address inquiries, service issues and customer account questions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Work product",
+        "roleA": "An itinerary, reservation request or confirmed service detail.",
+        "roleB": "A case note, follow-up, account explanation or approved resolution.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Guest preferences, provider availability and reservation details.",
+        "roleB": "Customer history, order or account records and the relevant policy.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Reservation calendars, local directories, messaging and service contacts.",
+        "roleB": "Case queues, customer records, phone or chat tools and knowledge bases.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Guests, residents, local providers and property teams.",
+        "roleB": "Customers, supervisors, service teams and billing or technical specialists.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Arrivals, changing plans, evenings or weekends and provider uncertainty.",
+        "roleB": "Queues, measured response times, difficult conversations and repeated issues.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "Service skills, local knowledge and employer-specific training.",
+        "roleB": "Product knowledge, communication, case documentation and employer training.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A provider request is not a confirmed reservation.",
+        "roleB": "A case note is not a refund, booking or legal determination.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A room feature needs verification",
+    "summary": "Imagine a guest asks whether an available room has a roll-in shower and wants details before choosing. The mock listing says only “accessible room.” It does not identify the shower type or door dimensions, and availability after the note is written is not supplied. The guest's other needs are also unknown. A helpful response preserves the person's choice and asks for specific information rather than assuming that a label answers the question.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "Federal regulation 28 CFR 36.302(e)(1)(ii) requires a covered lodging public accommodation, with respect to its reservations service, to identify and describe accessible features in enough detail to reasonably allow people with disabilities to assess whether a hotel or room meets their needs. Other provisions and exceptions address particular reservation requirements. The rule does not make a paper exercise a legal finding about an unidentified property, and it does not tell a worker to invent a feature.",
+    "triggerCaveat": "The simulated listing does not establish a feature or legal violation.",
+    "rows": [
+      {
+        "stage": "Guest request",
+        "roleLabel": "Concierge",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated guest asks about a roll-in shower; the listing only says accessible.",
+        "openGaps": "Shower type and doorway dimensions are not supplied.",
+        "actionAndApproval": "Propose a paper request to verify details before the guest chooses."
+      },
+      {
+        "stage": "Case note",
+        "roleLabel": "Customer service representative",
+        "tone": "roleB",
+        "verifiedFacts": "The simulated inquiry and generic listing are known.",
+        "openGaps": "Shower type and later availability are unknown.",
+        "actionAndApproval": "Record a neutral follow-up question; do not book."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Preserve choice and uncertainty",
+    "recoveryAcceptanceCriteria": "Both notes cite the federal feature-description provision and role task, identify two unknowns, leave the choice to the guest and perform no real inquiry or booking.",
+    "defenseLayerNote": "A concierge-oriented paper note can ask what the guest wants to verify and propose that the property team check the shower type and another relevant detail. A customer-service note can record the request, identify the missing information and set out a neutral follow-up question. In the exercise, the guest, room and property are simulated and no booking, disclosure or contact is authorized. A manager's approval covers the draft, not a real reservation."
+  },
+  "payAndCerts": {
+    "title": "Pay and preparation",
+    "summary": "Compare national employee wages with the actual local offer.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $31,620, $35,660, $38,950, $47,350 and $57,570 for concierges. For customer service representatives, the corresponding points were $31,750, $36,870, $44,770, $51,780 and $63,590. The representative median was $5,820 higher, while the concierge 75th percentile exceeded the representative median. These are national employee distributions and do not predict a particular hospitality or support offer.\n\nOEWS measures straight-time employee wages, excludes self-employed earnings, overtime premiums and employer benefit costs, and includes tips. A concierge offer may involve variable tips, a hotel or building schedule and evening work; a support role may include different shifts, bonuses, benefits or remote-work costs. Ask what the employer guarantees, whether tips or incentives are pooled or variable, which hours are scheduled and what training is paid. An occupational median is not a starting rate.\n\nFor comparable offers in the same city, calculate guaranteed base pay from the stated rate and scheduled annual hours, then list documented benefits, commuting, shift premiums and expected expenses separately. Treat tips, overtime and performance bonuses as scenarios rather than guaranteed amounts. Include course fees, borrowing, unpaid training and a delayed-hiring scenario in the cash-flow comparison. Ask how the employer credits product knowledge or service experience when setting grade and raises.",
+    "certs": [
+      {
+        "name": "Concierge preparation",
+        "officialScope": "BLS describes on-the-job training for concierges. Experience in hospitality, local service, reception or another customer-facing role may help a candidate learn how to coordinate requests. Ask the employer whether a role involves reservations, vendor contacts, local knowledge, shift handoffs or account work. A private hospitality credential may be useful, but it does not guarantee authority to confirm a supplier or make an exception to a policy.",
+        "workplaceBoundary": "A private certificate does not confer reservation authority.",
+        "verificationTips": "Ask which training is paid and what the worker can confirm.",
+        "officialLinks": [
+          {
+            "label": "BLS concierge outlook",
+            "href": "https://www.bls.gov/ooh/personal-care-and-service/concierges.htm"
+          }
+        ]
+      },
+      {
+        "name": "Customer support preparation",
+        "officialScope": "Customer service representatives often learn an employer's products, systems, privacy procedures and escalation process on the job. A hiring organization may value prior service experience or a particular technical skill. Ask how training is paid, what decisions a representative can make independently and how the employer handles unresolved issues. Product or account access is granted by the organization, not by a generic job title.",
+        "workplaceBoundary": "Account access and approvals depend on the employer.",
+        "verificationTips": "Check the actual job and training requirements.",
+        "officialLinks": [
+          {
+            "label": "BLS customer service representatives",
+            "href": "https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm"
+          }
+        ]
+      },
+      {
+        "name": "California and New York public accommodations",
+        "officialScope": "California's Civil Rights Department describes equal access requirements for people with disabilities in businesses and services, including hotels. New York Human Rights Law section 296 addresses discrimination and reasonable modifications in public accommodations. These are examples of state public-accommodation sources, not a general individual license for either occupation. The actual establishment, facts and applicable requirements determine the obligations.",
+        "workplaceBoundary": "These are public-accommodation obligations, not individual occupational licenses.",
+        "verificationTips": "Verify the actual service and applicable requirements.",
+        "officialLinks": [
+          {
+            "label": "California disability rights",
+            "href": "https://calcivilrights.ca.gov/peoplewithdisabilities/"
+          },
+          {
+            "label": "New York Human Rights Law section 296",
+            "href": "https://www.nysenate.gov/legislation/laws/EXC/296"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the job",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Authority",
+        "question": "What can you confirm without approval?"
+      },
+      {
+        "label": "Handoff",
+        "question": "Who owns a request at shift change?"
+      },
+      {
+        "label": "Pay",
+        "question": "Which hours and training are guaranteed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore two service paths",
+    "summary": "Week 1 maps occupation tasks; week 2 builds a role-specific service artifact; week 3 records a federal source boundary; week 4 prepares a state-source employer question list. Use public sources and simulated information.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Concierge",
+        "badge": "Guest services",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET concierge tasks (https://www.onetonline.org/link/details/39-6012.00). Create a three-task map linking local information, reservations and guest requests to their sources. Label simulated information; do not make a reservation or contact a guest."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read O*NET concierge reservation tasks (https://www.onetonline.org/link/details/39-6012.00). Prepare a simulated itinerary planning checklist with three provider details to verify; do not book. Label simulated information; do not make a reservation or contact a guest."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read DOJ ADA guidance (https://www.ada.gov/law-and-regs/regulations/title-iii-regulations/). Create a source card distinguishing a guest feature question from an unverified claim; use no real guest data. Label simulated information; do not make a reservation or contact a guest."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California DOJ public-accommodation guide (https://oag.ca.gov/system/files/media/drb-access-businesses.pdf). Write a one-page employer question list on reliable service information and escalation, citing the guidance. Label simulated information; do not make a reservation or contact a guest."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Customer service representative",
+        "badge": "Case support",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET customer service tasks (https://www.onetonline.org/link/details/43-4051.00). Create a three-task map linking inquiry, documentation and follow-up to their sources. Label simulated information; do not make a reservation or contact a guest."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read O*NET customer service documentation tasks (https://www.onetonline.org/link/details/43-4051.00). Draft a simulated case queue with three statuses, a case owner and an unresolved follow-up; do not contact anyone. Label simulated information; do not make a reservation or contact a guest."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read DOJ ADA guidance (https://www.ada.gov/law-and-regs/regulations/title-iii-regulations/). Create a source card distinguishing a customer inquiry from a confirmed accessibility feature; use no real account. Label simulated information; do not make a reservation or contact a guest."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read New York Human Rights Law section 296 (https://www.nysenate.gov/legislation/laws/EXC/296). Write a one-page question list on case escalation and source verification; cite the law. Label simulated information; do not make a reservation or contact a guest."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Explore the actual service job",
+    "summary": "In hotel or residential guest services, a concierge may arrange transportation, share local information and coordinate a reservation request. Availability and provider confirmation can change between an inquiry and a booking. A clear note separates the guest's preference, a proposed option and what the provider has actually confirmed. Ask who contacts the provider, whether a deposit is required and what happens if the guest changes plans.\n\nIn a contact-center or written-support stream, a representative may handle a queue of inquiries, identify the account or order, explain a policy and follow a case to its next owner. A status update should distinguish an authorization hold, a posted charge and a completed refund when those records exist. The simulated accessible-room exercise provides no payment information, so it cannot establish a charge or refund. Ask how the employer measures quality as well as speed.\n\nIn a shared handoff stream, a concierge and a representative may need to coordinate a reservation or complaint with a property, vendor or billing team. An effective handoff records the customer's request, the verified facts, the unresolved question and the next contact point. It should avoid unnecessary personal information and avoid promising an action that another team has not approved. The customer should know which part is confirmed and which remains open.\n\nA concierge may stand at a desk, answer questions during busy arrival periods, contact providers and adjust plans when availability changes. Hotels and residential buildings can operate evenings, weekends and holidays. Local knowledge is valuable, but an employee still needs a reliable way to verify current hours, costs and accessibility information. Ask about staffing, breaks, tips, vendor relationships and who covers a request at shift change.\n\nA customer service representative may use a phone, chat, email or case system to handle one request after another. Some positions are remote; others are based at a service center or business location. The work can include difficult conversations and performance measures. Ask whether the employer allows time for research, how complex cases are escalated and who owns the follow-up when another department must act.\n\nBoth roles rely on listening and clear records. A guest may value an option that fits a particular schedule; a customer may value a realistic update rather than an immediate promise. Before choosing, consider whether you prefer coordinating place-specific services, managing a queue of issues or a mix of both. A job title does not determine the exact balance.\n\nFor concierge work, ask how the property verifies provider availability and whether employees can make reservations or only request them. Are tips, commissions or incentives variable? Does the employer provide a directory and paid orientation? Ask how a worker can check accessibility details and what happens if the property cannot immediately answer a guest's question.\n\nFor customer support, ask how cases arrive, how response time and quality are measured and whether a representative can issue a refund or must obtain approval. What information can the worker access, how are records protected and who takes an unresolved case after a shift? A role centered on repeated scripted responses can be useful entry experience; ask for a concrete development plan if you want to learn investigation or team leadership.\n\nCompare training costs and advancement prospects. An employer may provide product training, while a candidate may choose a course in communication, hospitality or a relevant system. Ask what the employer actually requires and whether the training is paid before purchasing a credential. A course does not automatically confer authority to make a booking or change an account.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Guest request",
+        "summary": "Clarify the guest’s question.",
+        "interviewQuestions": [
+          "Who verifies a provider detail?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Case record",
+        "summary": "Record known and unknown facts.",
+        "interviewQuestions": [
+          "Who owns follow-up?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Coordination",
+        "summary": "Separate a request from a confirmation.",
+        "interviewQuestions": [
+          "Who confirms availability?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Escalation",
+        "summary": "Route questions to an authorized team.",
+        "interviewQuestions": [
+          "Who can approve a resolution?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Guest schedule",
+        "summary": "Ask about arrivals and weekends.",
+        "interviewQuestions": [
+          "What hours are guaranteed?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Case queue",
+        "summary": "Ask about time and quality measures.",
+        "interviewQuestions": [
+          "How are complex cases handled?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Provider access",
+        "summary": "Ask how details are verified.",
+        "interviewQuestions": [
+          "Is orientation paid?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Account tools",
+        "summary": "Ask about systems and privacy.",
+        "interviewQuestions": [
+          "Who approves account changes?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who verifies details and owns an unresolved request?"
+    ],
+    "crossTrackNote": "A paper note is not a booking, refund or accessibility determination.",
+    "offlinePrintHint": "Bring these questions to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try an accessible-reservation handoff",
+    "summary": "Choose one track: five minutes.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "28 CFR 36.302(e)",
+        "href": "https://www.ecfr.gov/current/title-28/chapter-I/part-36/subpart-C/section-36.302",
+        "note": "Covered lodging reservations."
+      },
+      {
+        "label": "Concierge tasks",
+        "href": "https://www.onetonline.org/link/details/39-6012.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Customer service tasks",
+        "href": "https://www.onetonline.org/link/details/43-4051.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated guest asks whether an available room has a roll-in shower and requests a clear description before choosing. The mock inventory says only “accessible room”; it does not state shower type, door dimensions, later availability or the guest's other needs. No real person, property, room or reservation is involved. Lead Morgan Lee approves paper drafts; each writer corrects their own. No actual inquiry, disclosure, booking, refund, contact or change is authorized.",
+    "taskA": {
+      "title": "Track A · Guest request",
+      "instruction": "Write Lee a concierge paper note citing an O*NET task and the federal feature-description provision. Ask one respectful question about what the guest wants to verify, identify two missing facts and propose a paper request for a designated property team to verify specific features before the guest chooses. Do not promise that the room meets a need or make a booking."
+    },
+    "taskB": {
+      "title": "Track B · Case note",
+      "instruction": "Write Lee a customer-service paper case note citing an O*NET task and the same provision. Identify two missing facts, record the issue and a neutral verification or follow-up question, and explain why “accessible” alone does not establish the specific shower feature in this scenario. Distinguish Lee's draft approval from your own correction. Do not claim a legal violation or make a reservation."
+    },
+    "rubricTitle": "Check",
+    "rubricHeading": "Review",
+    "rubricPassRule": "Meet common and chosen-track checks.",
+    "rubricItems": [
+      "Common: Cite the federal provision and role task, give two unknowns, preserve guest choice and remain paper-only.",
+      "Track A: Ask a respectful question and propose verification without promising a feature.",
+      "Track B: Record a neutral follow-up, avoid a legal finding and distinguish approval from correction."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Morgan, what shower and doorway details would the guest like verified before deciding? The listing only says “accessible,” so the shower type and doorway dimensions are unknown. O*NET lists arranging services for patrons as a concierge task. The federal lodging-reservation provision calls for describing accessible features in enough detail for the guest's independent assessment. I would propose a paper request for the property team to verify those details; I cannot promise the room meets the guest's needs or make a booking. You approve this draft and I correct it; no contact is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Morgan, case note: the guest asks whether the room has a roll-in shower. The mock listing does not establish the shower type or later availability. O*NET includes responding to customer inquiries and documenting service issues. The federal provision calls for enough feature detail for the guest to assess the room independently. Could the designated team verify shower type and availability before a response is proposed? I do not infer a violation or make a reservation. You approve this paper draft and I correct it; no real communication is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Concierges",
+        "href": "/en/career/jobs/concierges"
+      },
+      {
+        "label": "Customer Service Representatives",
+        "href": "/en/career/jobs/customer-service-representatives"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "The May 2025 US employee median for customer service representatives was $44,770 versus $38,950 for concierges, a $5,820 difference; their distributions overlap and neither number is an individual offer. Compare guaranteed base pay, scheduled hours, benefits, paid training and commuting costs; OEWS includes tips but excludes overtime and self-employed earnings. Ask how experience and responsibilities affect grade and raises. For same-city jobs at comparable levels, calculate guaranteed annual base pay and list tips, bonuses and overtime as variable scenarios. Ask whether the role offers genuine service coordination, case ownership and a documented growth path before assuming repetitive scripted work will provide that experience."
+    },
+    {
+      "id": "2",
+      "question": "Are these entry wages?",
+      "answer": "No. The national figures describe employees at different experience levels and employers. Ask what base pay and hours are guaranteed and whether tips or incentives vary."
+    },
+    {
+      "id": "3",
+      "question": "Does the table include tips or independent income?",
+      "answer": "OEWS wage estimates include tips but exclude self-employed earnings and overtime pay. Compare independent service revenue after expenses separately from an employee offer."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare training and growth?",
+      "answer": "Include course fees, borrowing, paid or unpaid training and time to promotion. Ask how the employer sets grade and raises, and whether you will learn verification and case ownership rather than only a narrow script."
+    },
+    {
+      "id": "5",
+      "question": "Can a concierge become a customer service representative?",
+      "answer": "Guest communication and coordination can transfer, while a support role may require learning an account system, product and case process. The employer decides access and training for the role."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these roles in 2026?",
+      "answer": "AI assistance does not establish that either role will be replaced in 2026. Oracle describes OPERA Cloud Assistant as answering hotel workflow questions and supporting room assignment recommendations; availability depends on the product and customer arrangements. This vendor example does not establish that a particular employer uses it or that a room meets a guest’s needs. Staff must verify current room features, protect guest information and retain authority over any reservation or response."
+    },
+    {
+      "id": "7",
+      "question": "Which path fits me?",
+      "answer": "Compare local service coordination, direct guest contact and changing schedules with case queues, product questions and structured follow-up. Ask employers about their actual work and decision rights.\n\nSources: O*NET task, interest and wage pages; BLS concierge guidance; 28 CFR 36.302(e); California CRD and New York Human Rights Law section 296."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "Concierge tasks",
+          "href": "https://www.onetonline.org/link/details/39-6012.00"
+        },
+        {
+          "label": "Concierge wages",
+          "href": "https://www.onetonline.org/link/localwages/39-6012.00"
+        },
+        {
+          "label": "Customer service tasks",
+          "href": "https://www.onetonline.org/link/details/43-4051.00"
+        },
+        {
+          "label": "Customer service wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4051.00"
+        },
+        {
+          "label": "O*NET Social interests",
+          "href": "https://www.onetonline.org/explore/interests/Social"
+        },
+        {
+          "label": "O*NET Conventional interests",
+          "href": "https://www.onetonline.org/explore/interests/Conventional"
+        },
+        {
+          "label": "BLS concierge overview",
+          "href": "https://www.bls.gov/ooh/personal-care-and-service/concierges.htm"
+        },
+        {
+          "label": "BLS customer service overview",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Lodging and public accommodation sources",
+      "links": [
+        {
+          "label": "Federal lodging reservations",
+          "href": "https://www.ecfr.gov/current/title-28/chapter-I/part-36/subpart-C/section-36.302"
+        },
+        {
+          "label": "DOJ Title III regulations",
+          "href": "https://www.ada.gov/law-and-regs/regulations/title-iii-regulations/"
+        },
+        {
+          "label": "California disability rights",
+          "href": "https://calcivilrights.ca.gov/peoplewithdisabilities/"
+        },
+        {
+          "label": "New York Human Rights Law section 296",
+          "href": "https://www.nysenate.gov/legislation/laws/EXC/296"
+        },
+        {
+          "label": "California public accommodations",
+          "href": "https://calcivilrights.ca.gov/Unruh/"
+        },
+        {
+          "label": "US DOT airline refunds",
+          "href": "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds"
+        }
+      ]
+    },
+    {
+      "id": "hotel-software",
+      "title": "Hotel software example",
+      "links": [
+        {
+          "label": "Oracle OPERA Cloud Assistant announcement",
+          "href": "https://www.oracle.com/news/announcement/new-ai-capabilities-in-oracle-opera-cloud-supercharge-hotel-operations-2026-06-16/"
+        }
+      ]
+    }
+  ]
+}

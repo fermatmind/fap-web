@@ -1,0 +1,639 @@
+{
+  "pairId": "energy-engineers-except-wind-and-solar-vs-sustainability-specialists",
+  "locale": "en",
+  "title": "Energy Engineers vs. Sustainability Specialists: Systems or Reporting?",
+  "shortTitle": "Energy Engineers vs. Sustainability Specialists",
+  "description": "Compare energy engineering and sustainability work through facility data, responsibilities, pay, training, and a paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A building’s electricity use has changed, and its owner wants to know what happened. One person investigates equipment and operating conditions; another needs a clear record for the organization’s sustainability report. An energy engineer studies how energy systems perform and prepares technical calculations or options. A sustainability specialist defines and tracks indicators, connects data owners and prepares information for organizational review. The roles overlap on energy data, and one job can combine them. This page’s energy-engineering identity excludes the wind and solar specialties. Choose the questions and deliverables you want to own, then inspect the actual job rather than treating its title as a complete description.",
+    "roleA": {
+      "badgeTitle": "Energy engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Energy engineer; energy systems engineer",
+      "keywords": "HVAC, meters, load profile, baseline, verification"
+    },
+    "roleB": {
+      "badgeTitle": "Sustainability specialist",
+      "riasecLabel": "Holland IEC",
+      "aliases": "Sustainability specialist; sustainability analyst",
+      "keywords": "Indicators, reporting boundary, greenhouse gas inventory, data owners"
+    },
+    "interviewBoundaryTitle": "Which work would be mine?",
+    "interviewBoundaryQuestions": [
+      "Would I investigate equipment performance and develop calculations, or define and reconcile indicators across the organization?",
+      "Who checks the technical analysis, and who is designated to review or release the organizational report?"
+    ],
+    "riasecBoundaryNote": "Holland labels rank the top three interest dimensions in the FermatMind profile. Interests are prompts for exploration, not proof of competence, a credential or a hiring decision."
+  },
+  "topology": {
+    "title": "One facility, two connected records",
+    "summary": "Consider a campus examining its energy use. The engineer’s technical evidence and the specialist’s indicator record can inform the same decision, but they answer different questions. The example is illustrative, and the organization assigns the actual reviewers and decision-makers.",
+    "ariaLabel": "Technical energy analysis and sustainability reporting meet in a reviewed decision.",
+    "leftZoneTitle": "Energy system",
+    "leftSteps": [
+      {
+        "title": "Set the boundary",
+        "detail": "Identify the meter, system, period and service delivered; note whether HVAC and other loads are mixed."
+      },
+      {
+        "title": "Analyze conditions",
+        "detail": "Check utility records, operating schedules and equipment information; explain assumptions and calculate the relevant quantities."
+      },
+      {
+        "title": "Plan verification",
+        "detail": "State what a comparable baseline and follow-up would need, including conditions that can change consumption."
+      }
+    ],
+    "centerZoneTitle": "Decision and review",
+    "upperBridge": {
+      "title": "Share traceable evidence",
+      "line1": "Technical results include dates, units and assumptions.",
+      "line2": "The reporting record retains the source and scope."
+    },
+    "lowerBridge": {
+      "title": "Assign responsibility",
+      "line1": "The organization assigns technical and report reviewers.",
+      "line2": "Authorized people decide whether any project proceeds."
+    },
+    "rightZoneTitle": "Sustainability record",
+    "rightSteps": [
+      {
+        "title": "Define an indicator",
+        "detail": "Specify the metric, unit, reporting period and facilities or activities included."
+      },
+      {
+        "title": "Trace and reconcile",
+        "detail": "Link each entry to a source, identify missing data and seek clarification from the relevant owner."
+      },
+      {
+        "title": "Prepare for review",
+        "detail": "Describe the result and its limits, then route the draft through the organization’s review process."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the titles",
+    "summary": "Start with the question and output. The remaining rows show tools, work conditions, preparation, responsibility and trade-offs.",
+    "roleAColumn": "Energy engineer",
+    "roleBColumn": "Sustainability specialist",
+    "expandButtonLabel": "Show 3 more rows",
+    "collapseButtonLabel": "Hide training, accountability, and trade-offs",
+    "rows": [
+      {
+        "id": "0",
+        "dimension": "Core question",
+        "roleA": "Why does a system use this much energy under these operating conditions? The engineer connects electricity or fuel use to equipment and the service it provides.",
+        "roleB": "What does the organization’s indicator include, and can each value be traced? The specialist connects a definition, facilities, sources and reporting period.",
+        "defaultVisible": true
+      },
+      {
+        "id": "1",
+        "dimension": "Deliverable",
+        "roleA": "A calculation, model, feasibility note or measurement plan shows assumptions, options and the evidence needed to check a proposed improvement.",
+        "roleB": "An indicator dictionary, data register, progress report or coordination plan shows scope, source, gaps and review status.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Employers and markets",
+        "roleA": "Facilities owners, public utilities and engineering or energy services firms can engage engineers for buildings, industrial processes, pumps and HVAC systems. The balance of analysis and implementation depends on the assignment.",
+        "roleB": "Universities, utilities, public agencies and businesses can use specialists to coordinate energy, water, waste or greenhouse gas information. Projects can follow reporting cycles or operational priorities.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools and materials",
+        "roleA": "Utility bills, interval-meter data, load profiles, equipment specifications, spreadsheets and building models support different parts of an investigation. A meter can include multiple loads.",
+        "roleB": "ENERGY STAR Portfolio Manager, spreadsheets, source registers and greenhouse gas inventory methods help organize data. The specialist must understand which facilities and time periods a metric covers.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Working conditions",
+        "roleA": "Desk calculations can be combined with facility surveys, access rules and coordination with operators. Check travel, noise, protective requirements, deadlines and whether site work occurs outside normal hours.",
+        "roleB": "Reporting work can involve desk analysis, conversations across departments and follow-up on incomplete submissions. Check deadlines, the number of data owners and how disputes or missing records are resolved.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Training",
+        "roleA": "Mechanical and electrical systems, thermodynamics, units and data analysis are useful foundations. Check whether a role expects an engineering degree and what supervised calculation a new hire may perform.",
+        "roleB": "Training can include sustainability, environmental science, business or related fields, depending on the opening. Practice defining indicators, checking source data and explaining uncertainty to different audiences.",
+        "defaultVisible": false
+      },
+      {
+        "id": "6",
+        "dimension": "Accountability",
+        "roleA": "The assigned analyst prepares a reviewable calculation. State law, the task and the project determine whether licensed engineering responsibility or a seal is needed; a title alone does not grant authority.",
+        "roleB": "A specialist may assemble and recommend a report, but the organization assigns review and publication authority. Reporting an engineering calculation does not transfer the engineer’s professional responsibility.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Trade-offs",
+        "roleA": "A low energy estimate is not enough: an option must also meet service, reliability, cost and verification constraints. A changed bill may reflect conditions rather than a successful retrofit.",
+        "roleB": "A clean dashboard is not enough: an indicator must keep the same scope and explain missing or revised inputs. Coordinating a defensible result can take repeated conversations and careful version control.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A campus wants to report a changed energy bill",
+    "summary": "Imagine that a campus has upgraded equipment in one building and wants to discuss energy performance. A shared utility meter also covers other loads. This is an illustrative scenario, not a claim about the EPA sample used below. The upgrade and the reporting claim need separate checks.",
+    "triggerLabel": "Review trigger: ",
+    "triggerBody": "The latest bill is lower, but the meter includes more than the upgraded equipment and the operating schedule changed between periods.",
+    "triggerCaveat": "The scenario grants no permission to operate equipment or publish a result. Actual responsibilities follow the project and the organization’s procedures.",
+    "rows": [
+      {
+        "stage": "1. Establish technical evidence",
+        "roleLabel": "Energy engineer",
+        "tone": "roleA",
+        "verifiedFacts": "A lower bill alone does not isolate the upgrade’s effect when meter boundaries and schedules differ.",
+        "openGaps": "Tariff, equipment coverage, service delivered and comparison conditions need checking.",
+        "actionAndApproval": "Prepare technical analysis and a proposed verification approach for the designated reviewer; do not assert a measured saving."
+      },
+      {
+        "stage": "2. Prepare the indicator record",
+        "roleLabel": "Sustainability specialist",
+        "tone": "roleB",
+        "verifiedFacts": "A facility-specific source does not establish a campus-wide result.",
+        "openGaps": "Reporting scope, other facilities, missing periods and the status of the calculation need resolution.",
+        "actionAndApproval": "Document the metric definition, source and gaps, and route the draft to the assigned report reviewer."
+      },
+      {
+        "stage": "3. Review the decision",
+        "roleLabel": "Project lead",
+        "tone": "roleA",
+        "verifiedFacts": "Technical performance and organizational reporting require connected but distinct evidence.",
+        "openGaps": "The actual decision, acceptance criteria and approvals depend on the project.",
+        "actionAndApproval": "The designated decision-maker reviews the evidence; only authorized personnel carry out any approved change."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When is the record ready to use?",
+    "recoveryAcceptanceCriteria": "The relevant reviewer can trace the meter and dates, understand changes in operating conditions, inspect the calculation and see the limits of the report boundary. Any unverified saving remains an open question.",
+    "defenseLayerNote": "This is paper analysis, not an instruction to change a building system or sign engineering documents."
+  },
+  "payAndCerts": {
+    "title": "Pay, education costs and professional boundaries",
+    "summary": "Use broad wage groups as context, not as precise occupation-specific salary series. Compare a real offer and its entry costs on a consistent basis.",
+    "salaryHeading": "Read the wage distributions carefully",
+    "salaryBody": "The broad wage distributions overlap: the 75th percentile of Business Operations Specialists, All Other exceeds the 25th percentile of Engineers, All Other. O*NET reproduces May 2025 BLS annual estimates at the 10th, 25th, median, 75th and 90th percentiles as $66,810, $90,970, $122,930, $158,090 and $189,950 for Engineers, All Other, and $47,880, $62,640, $83,050, $114,010 and $150,010 for Business Operations Specialists, All Other. Both are national residual groups containing other occupations, not wages specific to these two jobs. They share period, country and annual-dollar units, but subtracting medians does not measure a career premium. OEWS covers wage and salary workers; benefits and overtime premium are excluded. California parent-group medians are $130,850 and $87,570; New York medians are $117,600 and $83,450. State figures retain the broad-group limitation.\n\nOffers can contain base salary, a target or guaranteed bonus, travel reimbursement, overtime arrangements and benefits. An energy role may define a technical analysis or project responsibility; a sustainability opening may include data management, reporting and coordination. Neither duty automatically establishes a bonus or a higher grade. Check whether the employer includes technical depth, reporting responsibility, a relevant credential or project scope in its grading and pay review, and whether a junior employee can do substantive analysis rather than only copy figures.\n\nCompare offers in the same metro and at the same level using annual base, guaranteed and target bonus, expected hours, overtime eligibility, travel expenses, health coverage and retirement contributions. Then model entry costs: compare tuition after grants, living expenses, loan interest and paid internships for the actual programs. Both paths can involve a degree, but requirements vary by job. Estimate earnings and remaining debt through year five instead of treating a national median as starting pay or assuming a degree immediately pays for itself.",
+    "certs": [
+      {
+        "name": "Professional Engineer license",
+        "officialScope": "NCEES describes an education, examination and experience pathway; each state sets requirements and controls regulated practice.",
+        "workplaceBoundary": "In New York, engineering practice and the PE title are restricted to those licensed or otherwise authorized, with specified exemptions. California regulates engineering practice by branch and restricts seals and titles.",
+        "verificationTips": "Check the state board, actual task, supervision and responsible professional before assuming a license or exemption applies.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure",
+            "href": "https://ncees.org/licensure/"
+          },
+          {
+            "label": "New York Article 145",
+            "href": "https://www.op.nysed.gov/professions/engineering/laws-rules-regulations/article-145"
+          },
+          {
+            "label": "California Professional Engineers Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Fundamentals of Engineering exam",
+        "officialScope": "The FE is a step on a state licensure pathway; eligibility is governed by the relevant state board.",
+        "workplaceBoundary": "Passing the FE alone is not a PE license and does not grant authority to seal a design. It may be a useful signal for a junior engineering opening.",
+        "verificationTips": "Check the NCEES exam and the state’s education and experience requirements.",
+        "officialLinks": [
+          {
+            "label": "NCEES FE exam",
+            "href": "https://ncees.org/exams/fe-exam/"
+          }
+        ]
+      },
+      {
+        "name": "ENERGY STAR Portfolio Manager",
+        "officialScope": "EPA provides a tool for tracking facility energy data and metrics; using it is not a professional license.",
+        "workplaceBoundary": "Tool familiarity can help with data management, but it does not establish engineering authority, guarantee a job or approve an organizational report.",
+        "verificationTips": "Inspect official documentation and ask which metrics and review procedures the target team uses.",
+        "officialLinks": [
+          {
+            "label": "EPA energy management guide",
+            "href": "https://19january2021snapshot.epa.gov/sites/static/files/documents/guidebook_si_energymanagement.pdf#page=24"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions to carry into a real offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Compensation",
+        "question": "Which payments are guaranteed, how are hours and travel treated, and what benefits are included?"
+      },
+      {
+        "label": "Substantive work",
+        "question": "What calculation or indicator record would a new hire prepare, and who checks it?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who is responsible for technical review, any required engineering seal and report release?"
+      },
+      {
+        "label": "Conditions",
+        "question": "What site visits, reporting deadlines and cross-team handoffs are expected?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper portfolio in 30 days",
+    "summary": "Choose either track. Use the public EPA guide, paper or an existing spreadsheet and a calculator; no account, site visit, equipment operation or engineering seal is needed. Keep sources and assumptions so a reader can check the result. These examples are learning artifacts, not professional engineering deliverables.",
+    "tracks": [
+      {
+        "id": "energy",
+        "title": "Energy systems",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Days 1–7",
+            "deliverable": "Meter boundary sketch. Input: EPA sample meter table and baseline discussion. Draw the facility, meter and an explicitly unknown equipment boundary. Include electricity unit, time period, two named missing facts and a source reference. Completion: a reader can distinguish the reported meter from a specific pump or HVAC circuit."
+          },
+          {
+            "weekLabel": "Days 8–14",
+            "deliverable": "Consumption and cost worksheet. Input: all nine monthly rows in the EPA sample, June 2006 through February 2007. Transcribe dates, kWh and dollars; calculate the nine-month totals and check each row against the source. Completion: every row and total is reproducible, and the worksheet says these are sample figures, not an annual baseline or a measured retrofit saving."
+          },
+          {
+            "weekLabel": "Days 15–21",
+            "deliverable": "System investigation plan. Input: EPA’s list of flow, load profile, operating schedule and design specifications. Choose a hypothetical wastewater pump question. Draw a table with four inputs, unit, potential source and reason for each input. Completion: distinguish observed readings from assumptions and flag that no proposed equipment change is approved."
+          },
+          {
+            "weekLabel": "Days 22–30",
+            "deliverable": "Verification memo. Input: your investigation plan and worksheet. Write one page naming a baseline, proposed follow-up boundary, operating conditions to compare, missing measurements and reviewer questions. Completion: another reader can identify what evidence would be needed before estimating a saving and who would review the work; no invented result or seal appears."
+          }
+        ]
+      },
+      {
+        "id": "sustainability",
+        "title": "Sustainability reporting",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Days 1–7",
+            "deliverable": "Indicator dictionary. Input: EPA’s sample data and O*NET sustainability tasks. Define electricity use, energy cost and a prospective treatment-intensity measure. For each, write the unit, numerator, denominator when relevant, period and source. Completion: identify treatment volume as missing and do not calculate an intensity."
+          },
+          {
+            "weekLabel": "Days 8–14",
+            "deliverable": "Data lineage register. Input: the EPA table. Make one record for each of the nine monthly entries with meter ID, start and end dates, kWh, cost and source page. Completion: a reader can trace every figure to a row, and the register marks the dataset as an example rather than organizational performance."
+          },
+          {
+            "weekLabel": "Days 15–21",
+            "deliverable": "Reporting boundary and gap log. Input: the register and a hypothetical organization with multiple facilities. Draw a table separating this single meter from the unverified organization-wide boundary. Add at least three missing inputs, an imagined data owner and a question for each. Completion: no missing facility or fuel is silently treated as zero."
+          },
+          {
+            "weekLabel": "Days 22–30",
+            "deliverable": "Review-ready one-page brief. Input: the dictionary and gap log. Prepare a short narrative with two source-linked observations, a scope statement, a table of outstanding questions and an explicitly proposed review sequence. Completion: the brief cannot be mistaken for an approved report; it identifies the designated organizational reviewer as a role to be assigned, not an authority inferred from a job title."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Use independent prompts to identify what to practice and what conditions to investigate. Selecting an item is not a score or a judgment of suitability; use the questions to inspect an actual opening.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "boundary",
+        "label": "Define an energy boundary",
+        "summary": "Identify the meter, equipment, dates and service in a comparison. A diagram exposes mixed loads and unavailable data.",
+        "interviewQuestions": [
+          "Could a new hire inspect a real meter boundary and receive feedback?"
+        ]
+      },
+      {
+        "id": "calculation",
+        "label": "Check quantities and assumptions",
+        "summary": "Keep units, formulas and the source beside each value. A reviewer should be able to reproduce the calculation and find uncertainty.",
+        "interviewQuestions": [
+          "How are calculations checked before they inform a decision?"
+        ]
+      },
+      {
+        "id": "indicator",
+        "label": "Define an indicator",
+        "summary": "Name the reporting period, unit, scope and source. Record revisions and show whether each value is ready for review.",
+        "interviewQuestions": [
+          "Who defines the metric and resolves differences between sources?"
+        ]
+      },
+      {
+        "id": "communication",
+        "label": "Explain uncertainty",
+        "summary": "Write a note separating observation, inference and missing evidence. Adapt the detail to a technical reviewer and a reporting audience.",
+        "interviewQuestions": [
+          "How does your team record unresolved data questions?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "site",
+        "label": "Site access",
+        "summary": "Facility work may include surveys, safety orientation and travel. An actual schedule depends on the employer and assignment.",
+        "interviewQuestions": [
+          "How are site visits scheduled and supervised?"
+        ]
+      },
+      {
+        "id": "deadlines",
+        "label": "Reporting deadlines",
+        "summary": "Closing an indicator requires data from owners who may have different priorities. A deadline can bring concentrated follow-up.",
+        "interviewQuestions": [
+          "How are missing submissions handled before a reporting deadline?"
+        ]
+      },
+      {
+        "id": "hours",
+        "label": "Hours and travel",
+        "summary": "Ask about on-site hours, overnight travel and coverage during an absence instead of assuming the title determines a schedule.",
+        "interviewQuestions": [
+          "What hours and travel are expected for this position?"
+        ]
+      },
+      {
+        "id": "development",
+        "label": "Learning and review",
+        "summary": "A new employee benefits from access to meaningful calculations or indicator decisions and feedback, not only formatting finished material.",
+        "interviewQuestions": [
+          "What core deliverable would I help prepare in my first six months?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which source data can I access?",
+      "Who checks the first deliverable?",
+      "What hours and travel does this role require?"
+    ],
+    "crossTrackNote": "Keep skills and working conditions separate. Neither list establishes competence or overrides the actual terms of an offer.",
+    "offlinePrintHint": "Copy or print the two lists, note one example for each selection, and take unanswered questions to an interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper comparison: one meter, two questions",
+    "summary": "Choose either track. Use the historical EPA sample table or the facts below; do not operate equipment or enter data online. A reviewer has requested a practice record, not an engineering design or official report.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Exercise material: ",
+    "factSummarySegments": [
+      {
+        "text": "The EPA sample Portfolio Manager upload template identifies a wastewater facility and electricity meter E223-455. January 1–31, 2007 shows 83,826 kWh and $3,580. February 1–28, 2007 shows 83,489 kWh and $3,520. These are different calendar months. The sample does not state treatment volume, the exact equipment covered by the meter, or the reasons for changes. No upgrade is specified."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "EPA guidebook, Session 2 Module 1, printed page 22, PDF page 24",
+        "href": "https://19january2021snapshot.epa.gov/sites/static/files/documents/guidebook_si_energymanagement.pdf#page=24"
+      }
+    ],
+    "taskA": {
+      "title": "Track A: energy",
+      "instruction": "Calculate the electricity and cost changes from January to February. Write a technical note identifying the meter and time boundaries, and request operating evidence needed before evaluating performance."
+    },
+    "taskB": {
+      "title": "Track B: sustainability",
+      "instruction": "Prepare an indicator record with the unit, source, facility and meter, monthly values and change. Identify missing information and the review status before using it in a wider report."
+    },
+    "rubricTitle": "Check each track",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose one track and meet both shared checks plus the two checks for your chosen track.",
+    "rubricItems": [
+      "Both: Identify EPA’s wastewater sample, meter and both 2007 periods.",
+      "Both: Give the 337 kWh decrease without calling it verified savings; identify one missing input.",
+      "Track A: Calculate the $60 decrease and distinguish cost change from energy performance.",
+      "Track A: Request operating evidence such as treated volume or meter coverage before comparing performance.",
+      "Track B: Specify the indicator and units and record both monthly values with their source.",
+      "Track B: Limit the record to this facility and meter; mark wider publication pending an assigned reviewer and scope check."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "EPA’s wastewater template shows meter E223-455 for January and February 2007. Electricity fell from 83,826 to 83,489 kWh, a 337 kWh decrease; cost fell from $3,580 to $3,520, or $60. This is an arithmetic comparison of unequal calendar months, not verified energy savings or evidence of an equipment improvement. I would request treatment volume and operating schedules, plus confirmation of meter coverage, before deciding whether a comparable performance measure can be calculated. A designated technical reviewer would check the assumptions; this note authorizes no equipment change.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Indicator: monthly electricity use in kWh for the EPA sample wastewater facility, meter E223-455. Source: EPA’s Portfolio Manager upload template. January 2007 is 83,826 kWh and February 2007 is 83,489 kWh, a decrease of 337 kWh. Treated volume and the complete meter boundary are missing, so the change is not verified savings. I would keep this as a facility-meter record, request boundary information, and mark any wider organizational report pending the assigned reviewer’s scope and data check. The source does not itself establish an organization-wide total or a cause."
+  },
+  "tools": {
+    "title": "Choose one useful next step",
+    "summary": "Pick the tool that matches your current question. You do not need to complete both assessments to use the comparison or worksheet.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "One next step",
+        "tone": "roleA",
+        "title": "Explore career interests",
+        "description": "If you have not settled on a direction, use the Holland 60 interest assessment to identify activities you want to investigate.",
+        "purposeHint": "Find activities to try",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "One next step",
+        "tone": "roleB",
+        "title": "Review work preferences",
+        "description": "If you want to examine working style and conditions, the career planning assessment offers a separate way to reflect.",
+        "purposeHint": "Check work-style preferences",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "One next step",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "If a third occupation attracts you, select another pair and compare its responsibilities and working conditions.",
+        "purposeHint": "Change the pair",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "One next step",
+        "tone": "accent",
+        "title": "Keep your questions",
+        "description": "If you are ready to act, record the evidence you want and the questions you will take to a mentor or interview.",
+        "purposeHint": "Plan your next conversation",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Energy engineers",
+        "href": "/en/career/jobs/energy-engineers-except-wind-and-solar"
+      },
+      {
+        "label": "Sustainability specialists",
+        "href": "/en/career/jobs/sustainability-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "choose",
+      "question": "Which role should I explore first?",
+      "answer": "Start with energy engineering if you enjoy working out how equipment and operating conditions affect energy use. Start with sustainability if you want to define indicators, connect source data and communicate organizational progress. Both require careful evidence and can overlap in a real job. Try the public-source paper exercise, then ask what the actual first deliverable is and how it is reviewed."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare compensation and career growth?",
+      "answer": "Compare written base pay, bonus eligibility, overtime treatment, travel costs and benefits on the same metro, level and expected hours. For an energy engineering offer, ask which calculations you will own, who reviews regulated work and what evidence moves you to the next grade; for a sustainability offer, ask whether you will define metrics, trace source data and manage reporting scope instead of only copying figures. As one senior example, a New York Power Authority sustainability manager posting lists a $153,000–$191,000 estimated range alongside team oversight, reporting and at least five years of direct experience; it is not an entry-level benchmark or a promise for specialists. Ask how that employer sets a starting point within its range. Finally compare actual education costs, paid training and debt rather than treating either broad-group median as a starting offer."
+    },
+    {
+      "id": "license",
+      "question": "Does either job require a PE license?",
+      "answer": "A job title does not settle the question. Engineering licensure depends on the state, actual work and any defined exemption or supervised arrangement. New York restricts engineering practice and the PE title to licensed or otherwise authorized people, with specified exemptions. California has branch-specific practice rules and restricts professional engineer seals and titles. Sustainability reporting is not itself a PE license, and neither a training certificate nor a job title gives authority to seal engineering documents. Check the relevant board and project."
+    },
+    {
+      "id": "ai",
+      "question": "What can software and AI help with in 2026?",
+      "answer": "A spreadsheet or reporting tool can organize meter records, apply formulas and display trends; an AI assistant can help draft a description for review. A person must check the source, unit, time period, reporting boundary and calculation, and decide whether the language is justified. A generated sentence cannot establish the cause of a change or authorize a facility modification. Technical and report reviewers retain responsibilities assigned by law and the organization. No job-replacement percentage follows from this example."
+    },
+    {
+      "id": "degree",
+      "question": "Do I need the same degree for both paths?",
+      "answer": "No single degree is established as mandatory for every opening. Energy engineering draws on system physics, quantitative analysis and engineering education; the regulated path depends on state rules. Sustainability roles may seek a range of related degrees and experience, depending on whether work centers on data, policy, implementation or reporting. Compare course content, employer requirements, net tuition and paid experience before enrolling. A portfolio can show a method but is not a license or guarantee of employment."
+    },
+    {
+      "id": "switch",
+      "question": "Can I move from one role to the other?",
+      "answer": "Shared facility data can provide a bridge. An engineer can practice defining organization-wide metrics, documenting scope and following a reporting review chain. A specialist can build quantitative system and energy-analysis skills and seek supervised feedback on technical calculations. The transition depends on the opening and preparation; a reporting background alone does not authorize regulated engineering practice. Bring a traceable work sample and ask what responsibilities a new hire can take on."
+    },
+    {
+      "id": "bill",
+      "question": "Does a lower bill prove a project saved energy?",
+      "answer": "No. A bill can change with consumption, tariffs, billing periods, weather or operating hours. Establish the meter boundary and service delivered, then compare suitable periods and conditions. A technical reviewer can decide what evidence and verification method the project needs. A specialist should preserve the calculation’s scope and uncertainty in the reporting record rather than extending a single-building figure to an entire organization."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "0",
+      "title": "Occupations",
+      "links": [
+        {
+          "label": "Energy engineering tasks",
+          "href": "https://www.onetonline.org/link/details/17-2199.03"
+        },
+        {
+          "label": "Sustainability specialist tasks",
+          "href": "https://www.onetonline.org/link/details/13-1199.05"
+        }
+      ]
+    },
+    {
+      "id": "1",
+      "title": "Pay",
+      "links": [
+        {
+          "label": "Energy parent-group national wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.03"
+        },
+        {
+          "label": "Sustainability parent-group national wages",
+          "href": "https://www.onetonline.org/link/localwages/13-1199.05"
+        },
+        {
+          "label": "California engineering group",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.03?st=CA"
+        },
+        {
+          "label": "California business operations group",
+          "href": "https://www.onetonline.org/link/localwages/13-1199.05?st=CA"
+        },
+        {
+          "label": "New York engineering group",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.03?st=NY"
+        },
+        {
+          "label": "New York business operations group",
+          "href": "https://www.onetonline.org/link/localwages/13-1199.05?st=NY"
+        },
+        {
+          "label": "OEWS May 2025 methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Practice",
+      "links": [
+        {
+          "label": "EPA energy management sample",
+          "href": "https://19january2021snapshot.epa.gov/sites/static/files/documents/guidebook_si_energymanagement.pdf#page=24"
+        },
+        {
+          "label": "ENERGY STAR benchmarking",
+          "href": "https://www.energystar.gov/buildings/benchmark"
+        },
+        {
+          "label": "EPA greenhouse gas equivalencies limits",
+          "href": "https://www.epa.gov/energy/greenhouse-gas-equivalencies-calculator"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Training and authority",
+      "links": [
+        {
+          "label": "NCEES licensure",
+          "href": "https://ncees.org/licensure/"
+        },
+        {
+          "label": "New York Article 145",
+          "href": "https://www.op.nysed.gov/professions/engineering/laws-rules-regulations/article-145"
+        },
+        {
+          "label": "California Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf"
+        },
+        {
+          "label": "NCEES FE examination",
+          "href": "https://ncees.org/exams/fe-exam/"
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Work samples",
+      "links": [
+        {
+          "label": "Johns Hopkins energy engineer",
+          "href": "https://hiring.jhu.edu/careers/job/1133916013010-energy-engineer-facilities-management--baltimore-md-united-states"
+        },
+        {
+          "label": "NYPA sustainability manager",
+          "href": "https://careers.nypa.gov/job/White-Plains-Manager%2C-Sustainability-NY-10601/1453603000/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,628 @@
+{
+  "pairId": "atmospheric-and-space-scientists-vs-remote-sensing-scientists-and-technologists",
+  "locale": "zh-TW",
+  "title": "大氣與太空科學研究人員 vs 遙測研究與分析人員：想說清楚哪一小時下雨，還是哪一塊地看得見？",
+  "description": "從山谷雨後的測站、雷達與衛星圖，辨認臺灣大氣研究和遙測分析的工具、工作責任、研究待遇與實作差異。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "山谷一場大雨剛過，你拿到兩座測站的雨量表，也拿到一張雲遮了三分之一的衛星圖。你會先追這三小時的雨是怎麼下的，還是把確實看得到的地表標出來？在臺灣，大氣與太空科學可做天氣觀測、模式及太空天氣；遙測研究與分析可交正射影像、可判讀範圍與應用圖層。福衛七號掩星讓兩者也會在大氣資料同化碰頭，找工作要看你負責哪一段。",
+    "roleA": {
+      "badgeTitle": "大氣與太空科學研究人員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "大氣研究員、氣象資料分析、監測工程師",
+      "keywords": "CODiS、雷達回波、模式比對、福衛七號掩星"
+    },
+    "roleB": {
+      "badgeTitle": "遙測研究與分析人員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "遙測研究員、衛星影像分析、航遙測圖資",
+      "keywords": "正射影像、雲遮罩、GeoTIFF、QGIS"
+    },
+    "interviewBoundaryTitle": "投遞前先問交付物和資料權限",
+    "interviewBoundaryQuestions": [
+      "這份工的主要輸出是逐時觀測品質、天氣產品支援，還是方法與模式報告？",
+      "圖層哪一步會由我處理？成果授權、座標及適用範圍由誰審查？"
+    ],
+    "riasecBoundaryNote": "同為何倫 IRC，兩種工作都可能用到探究、技術實作與整理。興趣可用來挑試做，軟體經驗、研究訓練和法定責任仍須分開核對。"
+  },
+  "topology": {
+    "title": "同一場雨，兩種交付不能互相代替",
+    "summary": "測站和雷達幫你整理雨下在何時何地。遙測圖層要把拍攝範圍、看不見的格子、地物候選證據和座標交代給下一位使用者。",
+    "ariaLabel": "大氣量測到判讀、遙測影像到可用圖層",
+    "leftZoneTitle": "大氣與太空科學研究人員",
+    "leftSteps": [
+      {
+        "title": "選量測與時間",
+        "detail": "先核站號、時區、時段及資料的品質。地面站是點測量，雷達回波擴大觀察範圍，物理意義要按所用產品讀。"
+      },
+      {
+        "title": "比對資料而非填空",
+        "detail": "逐時比較、檢查斷訊，遇到不齊的站保留缺測。用網格或模式時另記基準、內插與資料版本。"
+      },
+      {
+        "title": "交可追溯說明",
+        "detail": "交觀測品質表、合理比較的時段與未知區域。高空或太空資料另依儀器用哪種物理量註記。"
+      }
+    ],
+    "centerZoneTitle": "共同對象：雨後山谷",
+    "upperBridge": {
+      "title": "大氣端能提供",
+      "line1": "雨量與回波的時段和代表範圍。",
+      "line2": "影像端核有無對得上的時間窗。"
+    },
+    "lowerBridge": {
+      "title": "遙測端能提供",
+      "line1": "雲遮與可判讀範圍、疑似變化位置。",
+      "line2": "氣象資料可協助解釋，不補拍攝缺口。"
+    },
+    "rightZoneTitle": "遙測研究與分析人員",
+    "rightSteps": [
+      {
+        "title": "選能比較的影像",
+        "detail": "核拍攝日、波段、感測器、解析度、雲和共同覆蓋；對座標未核的圖不要直接疊上去。"
+      },
+      {
+        "title": "定位、遮罩與分類",
+        "detail": "用正射影像或校正資料建立可對照的底圖，區分影像不可判讀、可能積水與其他地物。"
+      },
+      {
+        "title": "交圖和方法",
+        "detail": "圖例標法、時間、座標與影像授權一起交。GeoTIFF 可以傳格網，另留來源與品管標記供使用者重做。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "這八個差別最能辨認職缺",
+    "summary": "重疊的簡歷詞像雷達、衛星、程式或圖資，須搭配工作時間、成果審查與實際要回答的問題讀。",
+    "roleAColumn": "大氣與太空科學研究人員",
+    "roleBColumn": "遙測研究與分析人員",
+    "expandButtonLabel": "展開 3 項",
+    "collapseButtonLabel": "收合進階對照",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "最先驗收的成果",
+        "roleA": "一張標時段的站網資料品質表、研究或預報支援簡報；使用模式時能說清和實測的差異，並保留時間解析度與未核區域。",
+        "roleB": "圖層有共同座標、覆蓋、可判讀範圍和品質標記。若做變遷比較，明列拍攝日期、解析度和歸類判準，讓同事能追查未知格。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具與材料",
+        "roleA": "CODiS 用於找觀測序列；雷達回波、探空或掩星提供不同觀測，網格或模式可配合 NetCDF 與資料分析工具。不能把格值當每一處地面實測。",
+        "roleB": "正射影像、衛星波段、雲遮罩及 GeoTIFF 都要放在資料處理流程中。GDAL 可重投影，QGIS 可做格網運算和查圖層，仍需驗對齊及面積。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "在地場域和雇主",
+        "roleA": "氣象署大氣觀測組有計畫駐點樣本。中央大學觀測中心有福衛掩星和反射資料的研究，學研的輸出也可側重模式或物理機制。",
+        "roleB": "中央大學太空及遙測研究中心有影像與應用的教學研究；航測及遙測分署處理航照、正射圖與災害圖資。工程或資料服務職也可處理交付圖層。",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "觀測可能配合天候改期、儀器異常或前後班；研究可長時間盯資料與算力等模式產出。若偏好固定排程，先查值班、外場與在室內分析的比例。",
+        "roleB": "不能把雲變少或重拍日期排進保證進度。座標移位、不同解析度或遮罩錯誤會讓整套圖重做；急案可能只留很短的判讀時間，還要能寫清限制。",
+        "defaultVisible": true
+      },
+      {
+        "id": "study",
+        "dimension": "學歷及轉行分水嶺",
+        "roleA": "大氣、物理、數學或資訊背景可留意監測分析職，研究職依題目看學位、數值方法與診斷能力。試做能說出雨量的時間窗，比只會畫線更有用。",
+        "roleB": "地理、測量、資工及遙測背景都能從不同位置做起。新手最能展示的是拿兩份圖驗座標、雲遮與像元，寫出一個可重現的地表變化口徑。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "發布、簽證及覆核",
+        "roleA": "科研人員可以準備資料與結論供團隊審閱。全國氣象預報和警報依法由主管機關發布，例外及民間許可有各自範圍。",
+        "roleB": "影像人員交處理和判讀成果；受委託作業若落在依法簽證的測繪事項，由應備資格的測量技師依法辦理。地籍測量另有專業資格規定。",
+        "defaultVisible": false
+      },
+      {
+        "id": "time",
+        "dimension": "案期與轉向",
+        "roleA": "資料工作可跟觀測計畫、連續監測或模式更新週期走。想轉氣候服務可加強不確定度與資料服務；做太空天氣可讀掩星及電離層資料。",
+        "roleB": "圖資專案可隨交付範圍、影像供應和事件更新而變。要轉環境監測或測繪，查新增的地面驗證、資料協定及法律要求。",
+        "defaultVisible": false
+      },
+      {
+        "id": "boundary",
+        "dimension": "兩者最接近的地方",
+        "roleA": "用衛星掩星取得大氣剖面的工作，是把遙測當成大氣研究方法之一；結果仍要回到氣象或太空物理問題。",
+        "roleB": "同樣可以交大氣遙測反演、校正或資料品質成果。判斷你招聘的是核心問題研究、儀器和影像流程，還是圖層應用。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "山谷雨後，要給防災會議什麼圖？",
+    "summary": "臺灣地方防災會議情境模擬。此處練交接資料與方法，不發布警報或判定實際災情。",
+    "triggerLabel": "情境：",
+    "triggerBody": "兩座站的雨量圖時間不完全一致，圖上有人用淺色當作無雨；同時一張雨後影像因雲遮失去部分地表訊號。",
+    "triggerCaveat": "兩條線各自整理受限範圍。設定受權資料主管批准內部輸出，承辦才將取證方法與圖表交會議。",
+    "rows": [
+      {
+        "stage": "查站網",
+        "roleLabel": "大氣與太空科學研究人員",
+        "tone": "roleA",
+        "verifiedFacts": "一站逐時齊全，另一站時段缺值，先保留所有原欄。",
+        "openGaps": "缺測原因，以及是否有相近站和相同時段可複核。",
+        "actionAndApproval": "受權資料研究人員整理逐時與累計表，品質主管核允可供內部判讀的區間。"
+      },
+      {
+        "stage": "查可見範圍",
+        "roleLabel": "遙測研究與分析人員",
+        "tone": "roleB",
+        "verifiedFacts": "雲遮能分出暫不可看格，圖上有數個疑似地表變化。",
+        "openGaps": "疑似變化是否真有積水，地面驗證與舊圖時間是否適切。",
+        "actionAndApproval": "分析人員按授權做雲遮圖層和候選格，圖資主管核可使用圖例及可及範圍。"
+      },
+      {
+        "stage": "交會議",
+        "roleLabel": "遙測研究與分析人員",
+        "tone": "roleB",
+        "verifiedFacts": "雨量與影像都能追到來源、版本和限制。",
+        "openGaps": "兩者是否採同一時間窗，需不需要別的資料或時間更新。",
+        "actionAndApproval": "兩端主管各自核准內容，再由授權承辦合併呈報並標出無法判定處。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "提供會議的驗收條件",
+    "recoveryAcceptanceCriteria": "能在交件上看見原始日期、時間、單位、影像或站網品質與空間範圍，確認圖例不把缺資料當成零風險，再由主管批准使用。",
+    "defenseLayerNote": "如果新增有效時次或取得少雲圖，做新版本並保留舊欄，按實際覆蓋修訂結論。"
+  },
+  "payAndCerts": {
+    "title": "研究、圖資與氣象工作的薪資和資格",
+    "summary": "區分編制研究、計畫約聘與圖資專案承攬，再算出工時、設備成本及固定薪資。",
+    "salaryHeading": "臺灣同一研究職群沒有兩套數字",
+    "salaryBody": "勞動部 114 年職類別薪資調查完整表 3 的「數理工程及地球科學研究人員」，114 年 7 月全時受僱員工經常性月薪平均新臺幣 76,607 元，113 年全年薪資所得平均 111.6 萬元。表 15 研究發展服務業同群為 76,900 元及 111.9 萬元。這兩列使用相同統計期和單位，分別是工業及服務業全體與行業切片，同為合併研究職類，沒有可相減的大氣與遙測兩套精確數字。 月薪取 114 年 7 月底在職，年薪取 113 年全年均在職，均限全時受僱。調查未涵蓋政府機關、小學以上公私立學校、兼職及自營，因此也不能拿這組數字推氣象公職、大學研究或獨立製圖收入。\n\n大氣研究、計畫駐點或遙測學研受聘，可由學歷、年資、聘期與預算敘薪；值班、外場或差旅須按書面規則另算。受僱做圖資可有底薪加固定津貼或績效，獨立承攬則可能按圖層交付與驗收付款，案價先扣影像取得、人力與資料處理費。\n\n用同城同資歷的聘用計算保證月數、本薪與津貼各發幾次，浮動、展延與續聘只列情境。將外場交通、夜間值勤、處理等待和成果修正工時攤回去，自己要負擔的影像、授權或通勤成本也分別列出。",
+    "certs": [
+      {
+        "name": "氣象及海象預報發布許可",
+        "officialScope": "依《氣象法》，全國預報和警報由中央氣象主管機關統一發布，有軍事、民航特定對象及許可例外。經許可的機關、學校、團體或個人可在範圍內發布，仍不得發布警報、豪雨及颱風預報。",
+        "workplaceBoundary": "研究、資料處理、轉述官方資料與發布預報的權限各異。新手交品質說明，外用由有相應責任的人確認。",
+        "verificationTips": "讀雇主的公開資料、工作內容與登載許可，確認你負責哪種資料和誰能發產品。",
+        "officialLinks": [
+          {
+            "label": "《氣象法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0100003"
+          },
+          {
+            "label": "中央氣象署大氣觀測組駐點徵才",
+            "href": "https://www.es.ntnu.edu.tw/index.php/2026/06/12/1150612/"
+          }
+        ]
+      },
+      {
+        "name": "測量技師及法定測繪簽證",
+        "officialScope": "測繪業受委託的業務若屬依法須簽證的種類，由經營或受聘於測繪業的測量技師辦理；地籍測量另須具地政機關認可的專業資格。",
+        "workplaceBoundary": "圖層或判讀報告可由技術團隊準備，簽證範圍另依適用種類、工作底稿及規範，不因接觸座標而推定。",
+        "verificationTips": "用案型核對簽證規則與附表，問是否只做內部圖資、做受託測繪，或要交簽證成果。",
+        "officialLinks": [
+          {
+            "label": "《國土測繪法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060090"
+          },
+          {
+            "label": "測繪業測量技師簽證規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060112"
+          }
+        ]
+      },
+      {
+        "name": "研究聘任與影像授權",
+        "officialScope": "科研聘任依計畫規範及雇主要求，原影像使用與轉傳有獨立的資料授權。開放目錄可提供範圍，正式使用需核資料集所載條件。",
+        "workplaceBoundary": "接過資料並完成處理，不代表可以轉交原影像或以個人名稱發布全案。",
+        "verificationTips": "核聘任期間、研究責任、公開範圍和交件後的圖資維護。",
+        "officialLinks": [
+          {
+            "label": "國科會補助專題研究計畫研究人力約用注意事項",
+            "href": "https://law.nstc.gov.tw/LawContent.aspx?id=FL028686"
+          },
+          {
+            "label": "政府開放資料臺灣福衛影像圖資",
+            "href": "https://data.gov.tw/dataset/146051"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "比聘期、輪值和工具支出",
+    "interviewChecklistQuestions": [
+      {
+        "label": "夜間時段",
+        "question": "值班、待命和外場支援如何計薪，因資料遲到延長工時怎麼處理？"
+      },
+      {
+        "label": "資料費",
+        "question": "若計畫需購圖、授權及付雲端運算，哪些費用雇主會負擔？"
+      },
+      {
+        "label": "定級",
+        "question": "能主責品質說明、標定成果或跨組資料流程時，怎麼反映在敘薪與職級？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週桌面作品",
+    "title": "四週作品：做一份觀測說明或圖層交接",
+    "summary": "用免登入的臺灣公開報告、影像說明與自編紙面材料。能重做、能指出未知，比負責對外發布更重要。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "大氣與太空科學研究人員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀氣象署逐時產品說明，做資料字典。列站號、時區、計量時間、雨量單位和品質欄，請同學據此分出零與缺測。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀 TA HOPE 外場說明，寫一張地面站、雷達和探空的來源卡，圈出它們各能回答的一種問題與查不到的量。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀氣象署溫度網格說明，做測站和網格兩張示意。標同版次的基準期、內插、格距及一處不可視為現地實測的位置。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "寫一頁可用的氣象摘要，帶著來源表找同學重做一個累計及一個品質判斷，留所有原值及改動原因。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "遙測研究與分析人員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀航測及遙測分署圖資種類，做影像選材表。用圖上看得到的欄位標日期、尺度、座標和資料權利。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀政府福衛目錄的年度及申請欄，以及中央大學遙測工作坊的影像應用題材。做一張素材索引，寫明自己選的問題、所需年份與哪欄只通往申請；無須取得原始影像。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀航測及遙測分署應變工作流程，在紙上作兩期對照圖與雲遮格。讓讀者用圖層判出哪些位置能比較、哪些資料待補。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交一頁圖層更新說明和圖例，留授權、可見範圍、製圖版次及待補的地面資料。找同學按同一分母完成重算。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "各選一個要練的技能與一個工作條件",
+    "summary": "擅長做圖，也可能不想追急案；想做氣象也可以先找資料研究。用下面問題拆開看。",
+    "skillsHeading": "技能",
+    "skillsOptions": [
+      {
+        "id": "station",
+        "track": "roleA",
+        "label": "核雨量的有效時段",
+        "summary": "把同站的時段、雨量單位與缺值放同一張表，畫圖時保留實測點與缺口。",
+        "interviewQuestions": [
+          "計畫會處理雷達、站網還是模式？允許修改品質旗標的人是誰？"
+        ]
+      },
+      {
+        "id": "cloud",
+        "track": "roleB",
+        "label": "標記看不見的影像格",
+        "summary": "先能說出影像時間、座標和解析度，再做雲遮與有效像元計數。",
+        "interviewQuestions": [
+          "雲遮數字、地面驗證與未知格由誰審查？"
+        ]
+      },
+      {
+        "id": "explain",
+        "label": "交可以重算的圖",
+        "summary": "讓對方用來源和欄位重做一個計算，並能看到修補和原始資料的區別。",
+        "interviewQuestions": [
+          "原圖若重新處理，下一個人會在哪裡看到新舊版差異？"
+        ]
+      }
+    ],
+    "conditionsHeading": "工作條件",
+    "conditionsOptions": [
+      {
+        "id": "shift",
+        "track": "roleA",
+        "label": "接受天候與觀測時段",
+        "summary": "一場事件可使行程改期，外場測站和室內研究的班表應分開衡量。",
+        "interviewQuestions": [
+          "工作需要配合事件輪值或多日外場嗎？時間及費用怎麼算？"
+        ]
+      },
+      {
+        "id": "turnaround",
+        "track": "roleB",
+        "label": "處理等圖與反覆製圖",
+        "summary": "素材無法即時重拍時，交件要留未知；解析度、座標和配準也可引發重工。",
+        "interviewQuestions": [
+          "有無快速應變案件？若圖資品質不足，截止日期由誰協調？"
+        ]
+      },
+      {
+        "id": "funding",
+        "label": "衡量合約空窗與學習時間",
+        "summary": "看計畫下一期是否已核定，以及空窗會不會壓縮求職與作品準備。",
+        "interviewQuestions": [
+          "下一次續聘看哪些可以實際提交的成果？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "這份工的主要輸出是逐時觀測品質、天氣產品支援，還是方法與模式報告？",
+      "圖層哪一步會由我處理？成果授權、座標及適用範圍由誰審查？"
+    ],
+    "crossTrackNote": "同一軟體在不同職缺的責任不同。說明你想主責的產出，請對方指出第一份可核交件及複核人。",
+    "offlinePrintHint": "面試帶公開方法和註明自編的示例，資料權利及圖資版次留一欄。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘：同一場雨的站網與影像交接",
+    "summary": "任選一軌，手算一張可交會議的紙面卡。用下面相同山谷的情境，不查實際災情或修改任何資料。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "中央氣象署逐時氣象要素產品說明",
+        "href": "https://www.cwa.gov.tw/Data/data_catalog/2-3-2.pdf#page=4",
+        "note": "第 4 頁看觀測的站號、時間與代表性。"
+      },
+      {
+        "label": "航測及遙測分署圖資種類",
+        "href": "https://www.asrs.gov.tw/0000298",
+        "note": "看正射圖資與影像處理說明。"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummary": "公開資料摘要。測站有觀測時間和代表範圍，正射影像以地理位置修正後供圖上比對；題目另用雲遮標可判讀範圍。\n\n情境模擬。同日中午十二時到十五時共三個完整一小時區間，甲站三段依序是零、八、十二毫米，乙站只有首尾兩段有效。全區共這兩站。\n\n同日下午十五時的紙面光學圖有九個等面積格，三格雲遮，六格可判讀，內有兩格疑似積水，沒有現地查證。兩端受權主管各核准卡片，授權承辦提供資料。",
+    "taskA": {
+      "title": "A 軌交雨量品質卡",
+      "instruction": "算甲站的三小時累計、全時段有效站比例；保留無法得知的事情，寫誰確認可使用。"
+    },
+    "taskB": {
+      "title": "B 軌交影像品質卡",
+      "instruction": "算可判讀覆蓋、可判讀格內疑似積水比例；指出雲遮與疑似格的限制，寫誰批准提供。"
+    },
+    "rubricTitle": "核對交付",
+    "rubricHeading": "共用與各軌檢核",
+    "rubricPassRule": "選一軌作答，通過共用及所選軌的所有評分條件。",
+    "rubricItems": [
+      "共用：標同日時間、單位或分母，保留未知與原欄。",
+      "共用：受權主管核准，授權承辦才提供資料。",
+      "A軌：甲站累計與有效站比例，不能把乙站缺測當零。",
+      "B軌：分開計可判讀覆蓋和疑似格，不能當全區積水。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "同日十二時到十五時，甲站三段相加為二十毫米；全時段有數值一站比兩站。乙站中段未知，不能加成零，也不能說全谷累計就是二十毫米。保留站點、時段及原欄，由受權主管確認雨量卡，授權承辦再提供註明限制的資料。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "同日十五時觀測，可判讀六比九格；在六個可見的等面積格中，疑似積水二比六格。雲遮三格保留未知，未做現地查證，不能判定全區積水。保存原格狀態與分母，受權圖資主管核可圖資卡及可提供範圍後，授權承辦才依核可範圍提供。"
+  },
+  "tools": {
+    "title": "按現在阻礙投遞的問題選一個工具",
+    "summary": "從興趣、工作節奏、不同職缺或面談準備挑一個適合你的下一步。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "整理興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "accent",
+        "title": "整理你對觀測、畫圖和資料整理的興趣",
+        "description": "用六個向度找出你會想長期投入的活動，再用兩軌交件確認。",
+        "purposeHint": "還沒選學程或方向。",
+        "ctaLabel": "開始職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核對工作方式",
+        "meta": "費馬職業測驗 94 題",
+        "tone": "roleB",
+        "title": "核對輪值、外場與工作環境",
+        "description": "用工作方式題型整理輪值、外場或長時間分析的取捨。目前作答頁與完整興趣報告範例使用簡體中文。",
+        "purposeHint": "已感興趣，想核作息。",
+        "ctaLabel": "查看職業測驗入口",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "繼續比較",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "比另一組地球科學職缺",
+        "description": "用雙職業對比選統計或環境研究等鄰近工作，查縮小範圍後的差異。",
+        "purposeHint": "投遞名單還有兩個方向。",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下求職行動",
+        "meta": "職涯探索工作表",
+        "tone": "neutral",
+        "title": "記下成果版次與權限問題",
+        "description": "寫出想承擔的資料、可接受的時段和會向雇主查的審查方式。",
+        "purposeHint": "準備面談或挑專案。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "大氣與太空科學研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/atmospheric-and-space-scientists"
+      },
+      {
+        "label": "遙測研究與分析人員職業檔案",
+        "href": "/zh-TW/career/jobs/remote-sensing-scientists-and-technologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "boundary",
+      "question": "會用衛星做天氣研究，到底算大氣還是遙測？",
+      "answer": "兩者可以在同一研究組。你若要用掩星資料解釋大氣變化或改善模式，先看大氣研究；交付是衛星反演流程、配準或影像品質時，先看遙測。注意遙測研究也能專門做氣象觀測，不只畫地表。"
+    },
+    {
+      "id": "pay",
+      "question": "氣象駐點和影像專案的保底與薪資怎麼核？",
+      "answer": "先拆月薪、保證月數與夜間值班，接案再拆交件節點、人工及授權費，固浮內容以書面聘用為準。談升等，問能負責觀測品質、影像圖層驗證或法定資格是否列入定級。若新手長期只抓檔、套色或傳圖，看有沒有進到品質審查和限制說明的機會。同城同級換算保證年收入、休假、交通、輪值和重做時間，再比可預期的現金流。"
+    },
+    {
+      "id": "terms",
+      "question": "會 QGIS 就可以接測繪簽證嗎？",
+      "answer": "可把 QGIS 用在圖層檢查和做圖。若業務落在法定簽證範圍，須核雇主與測量技師責任，且地籍測量另有規定。投遞前問成品是參考圖、分析工具還是正式測繪文件。"
+    },
+    {
+      "id": "cloud",
+      "question": "衛星圖雲洞旁看起來是水，能直接算淹水面積嗎？",
+      "answer": "先由圖資人員確認取圖時間、雲與雲影、解析度和共同覆蓋，才在可判讀區標疑似變化。區外仍未知，沒有現地或適切的獨立觀測就先交候選層。站網的雨量可協助挑補勘範圍。"
+    },
+    {
+      "id": "entry",
+      "question": "沒有氣象或地理本科，先補哪種作品？",
+      "answer": "有程式底子可先讀逐時資料，寫出一個缺值查核和可重做的累計；會地圖可先做兩期影像的座標與遮罩對照。再按要投的研究、業務支援或圖資職核學位與工作成果。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年軟體或 AI 可以處理到哪裡？",
+      "answer": "GDAL 可重投影或裁切，QGIS 可按明確規則對格網運算，AI 可輔助草擬文字或程式。人仍要核感測器、時段、座標和遮罩分母，確認是否能作研究結論與公告。法定發布、測量簽證及圖資授權各依原權責。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "weather",
+      "title": "臺灣觀測、大氣研究與業務",
+      "links": [
+        {
+          "label": "中央氣象署逐時氣象要素產品說明",
+          "href": "https://www.cwa.gov.tw/Data/data_catalog/2-3-2.pdf#page=4"
+        },
+        {
+          "label": "中央氣象署地面觀測資料",
+          "href": "https://climate.cwa.gov.tw/GroundObservation"
+        },
+        {
+          "label": "中央氣象署氣候觀測溫度網格說明",
+          "href": "https://www.cwa.gov.tw/Data/data_catalog/2-3-7.pdf#page=3"
+        },
+        {
+          "label": "中央氣象署雷達科普",
+          "href": "https://edu.cwa.gov.tw/PopularScience/wt/wt_29.html"
+        },
+        {
+          "label": "中央氣象署 TA HOPE 外場研究",
+          "href": "https://edu.cwa.gov.tw/PopularScience/wt/wt_32.html"
+        },
+        {
+          "label": "中央氣象署 CODiS",
+          "href": "https://codis.cwa.gov.tw/home"
+        },
+        {
+          "label": "《氣象法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0100003"
+        },
+        {
+          "label": "中央氣象署大氣觀測組駐點徵才",
+          "href": "https://www.es.ntnu.edu.tw/index.php/2026/06/12/1150612/"
+        },
+        {
+          "label": "中央大學全球大氣觀測與資料應用研究中心",
+          "href": "https://www.gaodarc.ncu.edu.tw/about"
+        },
+        {
+          "label": "中央氣象署太空天氣資料下載",
+          "href": "https://swoo.cwa.gov.tw/V2/page/Service/Download.html"
+        }
+      ]
+    },
+    {
+      "id": "raster",
+      "title": "遙測、圖資權責及軟體文件",
+      "links": [
+        {
+          "label": "政府開放資料臺灣福衛影像圖資",
+          "href": "https://data.gov.tw/dataset/146051"
+        },
+        {
+          "label": "中央大學太空及遙測研究中心工作坊",
+          "href": "https://www.csrsr.ncu.edu.tw/rsrs/workshop.php"
+        },
+        {
+          "label": "航測及遙測分署災害圖資處理",
+          "href": "https://www.asrs.gov.tw/0000313"
+        },
+        {
+          "label": "航測及遙測分署圖資種類",
+          "href": "https://www.asrs.gov.tw/0000298"
+        },
+        {
+          "label": "《國土測繪法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060090"
+        },
+        {
+          "label": "測繪業測量技師簽證規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060112"
+        },
+        {
+          "label": "QGIS Raster analysis 文件",
+          "href": "https://doc.qgis.org/3.44/en/docs/user_manual/working_with_raster/raster_analysis.html"
+        },
+        {
+          "label": "GDAL 重投影與裁切文件",
+          "href": "https://gdal.org/en/stable/programs/gdalwarp.html"
+        },
+        {
+          "label": "USGS Landsat Collection 2 QA 波段",
+          "href": "https://www.usgs.gov/landsat-missions/landsat-collection-2-quality-assessment-bands"
+        }
+      ]
+    },
+    {
+      "id": "stats",
+      "title": "臺灣薪資與學研聘任",
+      "links": [
+        {
+          "label": "國科會補助專題研究計畫研究人力約用注意事項",
+          "href": "https://law.nstc.gov.tw/LawContent.aspx?id=FL028686"
+        },
+        {
+          "label": "勞動部 114 年職類別薪資口徑",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部 PSDN 114 完整表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部 PSDN 114 表 15",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=142"
+        },
+        {
+          "label": "勞動部調查摘要與調查範圍",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/114summary.pdf#page=6"
+        }
+      ]
+    }
+  ]
+}

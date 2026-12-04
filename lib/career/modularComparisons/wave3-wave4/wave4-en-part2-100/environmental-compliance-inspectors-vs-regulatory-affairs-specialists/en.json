@@ -1,0 +1,600 @@
+{
+  "pairId": "environmental-compliance-inspectors-vs-regulatory-affairs-specialists",
+  "locale": "en",
+  "title": "Environmental Compliance Inspectors vs. Regulatory Affairs Specialists: Field Evidence or Submission Strategy?",
+  "shortTitle": "Environmental Compliance Inspectors vs. Regulatory Affairs Specialists",
+  "description": "Compare environmental inspection and regulatory affairs by field evidence, submissions, pay scope and authority. Try a paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A wastewater facility records an unexpected sample result. One person checks the current permit against the site record; another organizes evidence and tracks which submission is ready for review. Both need to spot missing information, but their next handoffs differ. Choose environmental inspection if you want to connect requirements with physical facilities, observations and monitoring records. Choose regulatory affairs if you want to build and maintain evidence for a product or facility submission across reviews and changes. An environmental compliance inspector may inspect facilities, collect information, compare observations with requirements and write a report for a responsible authority or employer. A regulatory affairs specialist identifies requirements, coordinates technical evidence, prepares or reviews packages and follows questions through a regulatory process. The actual employer and delegation determine who signs, submits or makes a formal determination. A title alone supplies none of those powers.",
+    "roleA": {
+      "badgeTitle": "Environmental compliance inspector",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Environmental inspector, environmental investigator",
+      "keywords": "Permits, site evidence, DMR, sampling, observations"
+    },
+    "roleB": {
+      "badgeTitle": "Regulatory affairs specialist",
+      "riasecLabel": "Holland CEI",
+      "aliases": "Regulatory affairs specialist",
+      "keywords": "Submission, labeling, evidence, version control"
+    },
+    "interviewBoundaryTitle": "What would I hand over?",
+    "interviewBoundaryQuestions": [
+      "Ask a hiring manager: “Will I compare a facility’s conditions to its active permit and write findings, or coordinate a submission and its supporting documents?” Then ask, “When evidence conflicts with a claim or condition, who may decide the response and who signs the final record?” A job combining both functions can be attractive, but clarify which deliverable takes priority when a field visit and a filing deadline collide."
+    ],
+    "riasecBoundaryNote": "The roles overlap in environmental permits, but regulatory affairs also reaches medical devices and other regulated products. For a device, the central object might be a claim, labeling and test evidence in a 510(k), not a wastewater outlet. O*NET identifies these roles as 13-1041.01 and 13-1041.07. FermatMind’s six-dimension ordering is Holland CIR for the inspector and Holland CEI for the specialist. These are interest prompts, not a measure of competence or qualification."
+  },
+  "topology": {
+    "title": "From field evidence to regulatory record",
+    "summary": "Both roles connect a requirement to evidence, but assigned owners make the formal decisions.",
+    "ariaLabel": "Inspection and submission records move between assigned owners",
+    "leftZoneTitle": "Inspection",
+    "leftSteps": [
+      {
+        "title": "Read the permit",
+        "detail": "Identify effective terms."
+      },
+      {
+        "title": "Collect evidence",
+        "detail": "Record observations and sources."
+      },
+      {
+        "title": "Report gaps",
+        "detail": "Route findings to assigned reviewer."
+      }
+    ],
+    "centerZoneTitle": "Shared requirement and evidence",
+    "upperBridge": {
+      "title": "Evidence",
+      "line1": "Sampling record",
+      "line2": "Dated observation"
+    },
+    "lowerBridge": {
+      "title": "Status",
+      "line1": "Submission register",
+      "line2": "Decision and effective date"
+    },
+    "rightZoneTitle": "Regulatory affairs",
+    "rightSteps": [
+      {
+        "title": "Identify requirements",
+        "detail": "Define scope and version."
+      },
+      {
+        "title": "Build evidence index",
+        "detail": "Link claims and documents."
+      },
+      {
+        "title": "Track review",
+        "detail": "Route unresolved questions."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Compare deliverables and conditions before choosing a title.",
+    "roleAColumn": "Environmental compliance inspector",
+    "roleBColumn": "Regulatory affairs specialist",
+    "expandButtonLabel": "Show 3 more: Tools, entry and authority",
+    "collapseButtonLabel": "Hide tools, entry and authority",
+    "rows": [
+      {
+        "id": "row-0",
+        "dimension": "Primary output",
+        "roleA": "A dated inspection record connecting observed conditions, records and the relevant requirement, with evidence gaps identified for follow-up.",
+        "roleB": "A version-controlled submission package, claim-to-evidence table and response register. The package makes review possible; it does not itself confer approval.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-1",
+        "dimension": "Wastewater and permits",
+        "roleA": "Compare a facility’s permit terms with sample results, monitoring logs and observed operations. Check the actual permit and sampling period before making any finding.",
+        "roleB": "Track permit applications or change requests, document what was sent and maintain the operative version with the team. A receipt for a proposed change is not evidence that the agency changed the permit.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Medical devices and product work",
+        "roleA": "A device manufacturing site may have environmental obligations, but site inspection and product clearance are separate questions. Verify the actual assignment.",
+        "roleB": "For a 510(k), align intended use, indications, proposed labeling, device comparison and supporting performance evidence. FDA determines substantial equivalence; the sponsor’s preparation is not clearance.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Employers and deadlines",
+        "roleA": "Public agencies, local government and private employers can assign inspection or internal compliance work. Travel, access, samples and report deadlines depend on the posting and program.",
+        "roleB": "Manufacturers, regulated businesses and consulting teams may organize submissions, labeling or changes. Ask whether the role covers one product family, several jurisdictions or environmental permits.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Working conditions and friction",
+        "roleA": "Field work can mean walking facilities, protective equipment, travel and difficult conversations about incomplete records. Office analysis and follow-up are still part of the deliverable. Ask how often visits and overnight travel actually occur.",
+        "roleB": "Document work can mean concentrated screen time, multiple reviewers and pressure to resolve inconsistent evidence before a deadline. Ask who owns a late technical answer and whether the specialist can escalate an unresolved claim.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Tools and material",
+        "roleA": "Permit conditions, a sampling plan, chain-of-custody records, field notes, a discharge monitoring report (DMR) and a spreadsheet help connect an observation to its source. A calculation is only as reliable as the samples and reporting period.",
+        "roleB": "FDA guidance, device descriptions, labeling, a comparison table, a document register and tracked changes help locate evidence. A document system can record versions, while a reviewer still checks the substance.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-6",
+        "dimension": "Entry and switching",
+        "roleA": "A science background can help interpret sampling and facility processes. One California environmental scientist LEAP examination requiring California Department of Rehabilitation LEAP certification lists qualifying scientific degrees or postgraduate admission and permits qualifying final-year students to take the exam, with degree evidence required before appointment. This specific hiring route is not a national license.",
+        "roleB": "A science, engineering, quality or writing background can support a specialist role. Product knowledge matters: ask whether the employer trains newcomers in device classification, evidence and the actual filing process. An experienced inspector can add submission structure; an experienced specialist can learn site methods under supervision.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Authority and sign-off",
+        "roleA": "An agency employee may act under a defined statutory delegation. In Texas, the water code specifies entry authority for commission members, employees and agents and conditions for credentials and site safety. A private employee does not acquire government entry authority from a job title.",
+        "roleB": "The sponsor determines authorized internal review and submission roles; FDA decides a 510(k). California board authority to investigate and require reports is separate from an employee’s job title. Verify the jurisdiction, instrument and delegation.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A shared case: an unapproved permit change",
+    "summary": "Imagine a wastewater operator proposes a revised monitoring arrangement. The agency has acknowledged receipt, but the packet does not contain a decision. The existing permit remains the starting point unless an effective instrument shows otherwise. The regulatory specialist indexes the original permit, proposed change and acknowledgement, records the question and sends it to the assigned owner. The inspector records the sampling and site evidence against the identified current terms, while noting the pending submission and any missing records. Neither person treats a receipt as an approval.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "A proposed change has been acknowledged but no agency decision appears in the packet.",
+    "triggerCaveat": "This is a simulated handoff with assigned roles.",
+    "rows": [
+      {
+        "stage": "Index",
+        "roleLabel": "Regulatory affairs specialist",
+        "tone": "roleB",
+        "verifiedFacts": "Original permit and acknowledgment.",
+        "openGaps": "A decision and effective date.",
+        "actionAndApproval": "Record the status and route the question to the assigned owner."
+      },
+      {
+        "stage": "Compare",
+        "roleLabel": "Inspector",
+        "tone": "roleA",
+        "verifiedFacts": "Site record and the identified current permit.",
+        "openGaps": "Any missing evidence.",
+        "actionAndApproval": "Document observations and send unresolved issues to the reviewer."
+      },
+      {
+        "stage": "Close",
+        "roleLabel": "Permit owner and authority",
+        "tone": "roleB",
+        "verifiedFacts": "Decision and effective date once received.",
+        "openGaps": "Distribution and acknowledgments.",
+        "actionAndApproval": "The regulator decides; the authorized document owner updates and distributes the record."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the document handoff",
+    "recoveryAcceptanceCriteria": "In the example, the site’s designated permit owner asks the regulator how the proposed change is to be resolved. The regulator decides whether and when any change becomes effective. Once an effective decision exists, the authorized document owner updates the register, identifies the effective date, distributes the correct version and records who received it. A complete handoff contains the old and new identifiers, the decision, effective date and acknowledgement. Any implementation or sampling still follows the site’s own authorized procedure. This scenario describes a document handoff, not a real permit decision.",
+    "defenseLayerNote": "The permit and jurisdiction control the actual process."
+  },
+  "payAndCerts": {
+    "title": "How pay and qualifications work",
+    "summary": "Compare the same market, level and paid hours.",
+    "salaryHeading": "A single broad wage distribution",
+    "salaryBody": "The 2025 national wage reference is one distribution, not two role-specific salaries. O*NET maps both specialties to BLS Compliance Officers, SOC 13-1041. The 10th, 25th, 50th, 75th and 90th percentiles are $48,220, $61,280, $80,730, $109,010 and $133,720 a year. The span is within a broad group that includes other compliance jobs. It cannot tell you the pay difference between these two specialties. The OEWS estimate covers wage and salary employees’ straight-time gross pay; overtime premiums and employer-paid benefits are excluded.\n\nA government inspection offer may specify a salary range, step and benefits, while a private role can specify base salary, bonus or other compensation. A specialist offer may add a target bonus or pay for responsibility across product lines, but that is a contract question, not a proven occupational premium. For California and Texas respectively, the same broad group’s 2025 medians are $96,980 and $75,370; those are different state labor markets, not a comparison of the two jobs. Compare the same metropolitan market, seniority and hours before using either number to frame an offer.\n\nTo calculate an offer, put guaranteed annual cash first, then list non-guaranteed bonus, expected overtime where eligible, retirement and health contributions, travel reimbursement, training and commuting costs. Compare a no-bonus case as well as the employer’s stated target. If one route requires a degree, compare net tuition after grants, borrowing and paid work while studying. At year five, compare debt and earnings as well as work samples and responsibility; neither a credential nor a job title guarantees a particular outcome.",
+    "certs": [
+      {
+        "name": "California Environmental Scientist employment",
+        "officialScope": "California’s Environmental Scientist exam describes science education and an entry range working under close supervision. A CalRecycle position uses scientific skills for technical-record review and inspection. These are state employment examples rather than universal rules for environmental inspectors. Texas’s TCEQ has advertised an Environmental Investigator II role involving air, water or waste inspections and reports; that historical posting accepted a bachelor’s degree or four years of directly related full-time environmental experience; the listed science major was preferred rather than mandatory. It describes one job, not a national license. For any actual opening, check the current minimum qualifications and whether training or a driver’s license is required.",
+        "workplaceBoundary": "A hiring classification is not a universal inspector license.",
+        "verificationTips": "Check the current opening and examination.",
+        "officialLinks": [
+          {
+            "label": "California Environmental Scientist examination",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=3093",
+            "note": "State classification and eligibility, not a universal license."
+          }
+        ]
+      },
+      {
+        "name": "State inspection authority",
+        "officialScope": "California’s Water Code gives the regional board investigation and report powers and provides a consent-or-warrant procedure for facility inspection under its stated section, with an exception for a public health or safety emergency. Texas’s water code specifies commission entry powers, including credentials and site safety requirements. Neither rule gives every compliance worker independent enforcement authority. Separate the eligibility to be hired, employer training, authority to enter, and authority to issue a formal decision.",
+        "workplaceBoundary": "Employment, entry and enforcement are separate.",
+        "verificationTips": "Check the jurisdiction and delegation.",
+        "officialLinks": [
+          {
+            "label": "Texas Water Code 26.014",
+            "href": "https://statutes.capitol.texas.gov/GetStatute.aspx?Code=WA&Value=26.014",
+            "note": "Commission entry power and conditions."
+          },
+          {
+            "label": "California Water Code 13267",
+            "href": "https://waterboards.ca.gov/laws_regulations/docs/portercologne.pdf#page=114",
+            "note": "California water board January 2026 compilation, section 13267; verify later amendments."
+          }
+        ]
+      },
+      {
+        "name": "Medical-device submission responsibility",
+        "officialScope": "For medical devices, the FDA’s 510(k) process has its own submission and review requirements. There is no basis here to describe a private professional certificate as an automatic permission to certify a submission or obtain FDA clearance. If a posting requests one, verify the issuer’s eligibility and whether it is required for the job or preferred. Review the exact product and role before paying for training.",
+        "workplaceBoundary": "A credential does not itself confer FDA clearance.",
+        "verificationTips": "Check the actual device and employer requirements.",
+        "officialLinks": [
+          {
+            "label": "FDA Content of a 510(k)",
+            "href": "https://www.fda.gov/medical-devices/premarket-notification-510k/content-510k",
+            "note": "Indications, labeling, substantial equivalence and performance."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four terms to pin down",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Components",
+        "question": "Which pay and benefits are guaranteed?"
+      },
+      {
+        "label": "Grade",
+        "question": "Which reviewed work or added responsibility changes grade?"
+      },
+      {
+        "label": "Substantive work",
+        "question": "Will I practice investigation or evidence review with supervision?"
+      },
+      {
+        "label": "Comparison",
+        "question": "What paid hours, travel and training costs apply?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day work sample",
+    "summary": "Choose one track and use the public sources on paper. The examples are simulated; make no real submission.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Environmental inspection",
+        "badge": "Environmental inspection track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a one-page map of the EPA 2009 DMR example: identify the nine BOD5 samples, their units, the month and the calendar-week rule. Completion: a reader can find each input in Chapter 3 and distinguish month from week."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a calculation sheet for the three different fields: monthly mean, highest reported weekly mean, and daily maximum. Include formulas, units, unrounded values, reported figures and the cross-month week. Completion: another person can reproduce each number without consulting you."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft an inspection evidence log for a simulated review. Include the current requirement as “not supplied,” the source table, the calculated values, and an open question about the permit. Completion: observation, calculation and unknown requirement occupy separate columns; there is no violation finding."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a one-page handoff to an assigned supervisor: source version, calculations, unresolved permit scope and the next evidence requested. Completion: a reviewer can trace each number to the EPA example and see who would decide the next action. No real inspection or enforcement action is represented."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Regulatory affairs",
+        "badge": "Regulatory affairs track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "From FDA's [Content of a 510(k)](https://www.fda.gov/medical-devices/premarket-notification-510k/content-510k), make a source-indexed outline with indications for use, labeling, comparison and performance sections. Completion: each row gives the FDA section title and purpose, without asserting that every listed document applies to a particular device."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Invent a clearly marked device and a narrow intended use. Prepare a two-column claim-to-evidence matrix for two draft claims. Leave unsupported performance evidence marked missing. Completion: the indications, draft label and evidence status can be compared row by row."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a version and issue register. Record a changed label, the affected claim, the missing evidence and the assigned internal reviewer. Completion: the original and revised versions remain distinguishable and the open issue has an owner and next action."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble an indexed mock handoff with the outline, matrix and register. Add a status line that distinguishes draft preparation, submission, FDA acceptance for substantive review and an FDA substantial-equivalence decision. Completion: another person can trace both claims and identify the unresolved evidence without treating preparation as clearance. No filing is made."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Pick what you want to practice and separately check conditions.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "sampling",
+        "track": "roleA",
+        "label": "Recalculate evidence",
+        "summary": "Match a sample, unit and period to a DMR field.",
+        "interviewQuestions": [
+          "Who reviews a new inspector’s calculations?"
+        ]
+      },
+      {
+        "id": "field",
+        "track": "roleA",
+        "label": "Write observations",
+        "summary": "Separate what you saw from what remains unknown.",
+        "interviewQuestions": [
+          "What is the first supervised field report?"
+        ]
+      },
+      {
+        "id": "trace",
+        "track": "roleB",
+        "label": "Trace a claim",
+        "summary": "Link an indication to labeling and evidence.",
+        "interviewQuestions": [
+          "Which submission section would a newcomer own?"
+        ]
+      },
+      {
+        "id": "version",
+        "track": "roleB",
+        "label": "Track changes",
+        "summary": "Keep a version and issue register.",
+        "interviewQuestions": [
+          "Who decides a disputed claim?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "travel",
+        "track": "roleA",
+        "label": "Travel and site work",
+        "summary": "Check real visits, protective equipment and overnight travel.",
+        "interviewQuestions": [
+          "What did the last travel schedule look like?"
+        ]
+      },
+      {
+        "id": "dialogue",
+        "track": "roleA",
+        "label": "Difficult conversations",
+        "summary": "Discuss incomplete records with site contacts.",
+        "interviewQuestions": [
+          "Who supports a disagreement at a facility?"
+        ]
+      },
+      {
+        "id": "reviews",
+        "track": "roleB",
+        "label": "Review deadlines",
+        "summary": "Coordinate people who own different evidence.",
+        "interviewQuestions": [
+          "Who escalates a late response?"
+        ]
+      },
+      {
+        "id": "desk",
+        "track": "roleB",
+        "label": "Sustained document review",
+        "summary": "Compare time at a screen with meetings or site work.",
+        "interviewQuestions": [
+          "What did the last project’s review cycle involve?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring a posting and ask about one deliverable, one reviewer and one working condition."
+    ],
+    "crossTrackNote": "Do not combine skills and conditions into a single score.",
+    "offlinePrintHint": "Print these questions for an interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try the real DMR in five minutes",
+    "summary": "Pick one track and work on paper. These roles are simulated; no site work or submission is needed.",
+    "publicLinksHeading": "Public source: ",
+    "publicLinks": [
+      {
+        "label": "EPA 2009 DMR instructions",
+        "href": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1003N3V.TXT",
+        "note": "Region 1 report-year 2009, chapter 3 pages 1–2."
+      }
+    ],
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Offline facts: ",
+    "factSummary": "Nine January effluent BOD5 concentrations in mg/L are 40.6, 57.1, 46.2, 50.3, 10.2, 12.0, 7.1, 10.1, and 45.6. The first two belong to the January 1–7 completed calendar week. Subsequent completed weeks have averages 48.25, 11.1 and 8.6 mg/L. The week starting January 29 ends in February. For this historical example, monthly values use January samples; weekly results for a cross-month week are reported in the month when that week ends. A draft DMR lists 31.0 monthly, 48.9 weekly and 57.1 daily maximum, all mg/L. A submission register identifies the source and marks the package “draft”; no certification or agency decision exists. An assigned reviewer checks calculations; an authorized signatory decides whether to certify and submit.",
+    "taskA": {
+      "title": "Track A: inspect the calculations",
+      "instruction": "Recalculate the January monthly mean, highest completed weekly mean, and daily maximum. Identify the cross-month reporting boundary and write one observation for the reviewer; do not conclude whether a permit limit was met."
+    },
+    "taskB": {
+      "title": "Track B: trace the evidence",
+      "instruction": "Create a three-row index linking each draft field to the source values and period, mark its status, and identify the evidence and assigned owner required before certification. Explain why the January 29 week is not the January weekly result."
+    },
+    "rubricTitle": "Check your work",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Count both shared checks and both checks for your selected track.",
+    "rubricItems": [
+      "Both: Preserve units and distinguish monthly sampling from the week-ending reporting rule.",
+      "Both: Treat the record as draft and leave certification with the authorized signatory.",
+      "Track A: Show 279.2 ÷ 9 = 31.022… → 31.0 and 57.1 as the daily maximum.",
+      "Track A: Show (40.6 + 57.1) ÷ 2 = 48.85 → 48.9 for the highest completed January week.",
+      "Track B: Trace all three draft fields to their values and reporting periods.",
+      "Track B: Route the source-linked record to the reviewer and the certification decision to the authorized signatory."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "The nine January values total 279.2 mg/L; dividing by nine gives 31.022…, reported as 31.0 mg/L. The highest completed January week is January 1–7: (40.6 + 57.1) / 2 = 48.85, reported as 48.9 mg/L. The daily maximum is 57.1 mg/L. The week beginning January 29 ends in February, so its weekly result belongs to February, even though January samples remain in January monthly statistics. This is a draft calculation for the assigned reviewer; only the authorized signatory decides certification, and no permit-compliance conclusion follows from these figures alone.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Index the draft monthly field, 31.0 mg/L, to the nine January samples and their calculation; index the weekly field, 48.9 mg/L, to the January 1–7 pair and completed-week calculation; index the daily maximum, 57.1 mg/L, to the January daily record. The January 29 week ends in February and its weekly result belongs there, while January samples still enter January monthly statistics. Mark all three rows draft, retain the source and send the trace to the assigned reviewer. The authorized signatory makes the certification decision; no agency decision is recorded."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use the tool that answers your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore the six interest dimensions and decide which activities to try.",
+        "purposeHint": "Use if your direction is undecided.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work style and conditions.",
+        "purposeHint": "Use if working conditions are the decision.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put another two occupations side by side.",
+        "purposeHint": "Use if an adjacent career is on your shortlist.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save questions",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Record your next actions",
+        "description": "Keep interview questions and work-sample notes.",
+        "purposeHint": "Use before an interview or job shadow.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Environmental Compliance Inspectors",
+        "href": "/en/career/jobs/environmental-compliance-inspectors"
+      },
+      {
+        "label": "Regulatory Affairs Specialists",
+        "href": "/en/career/jobs/regulatory-affairs-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-0",
+      "question": "Which job pays more, and how should I compare offers?",
+      "answer": "The published national figures do not separate the two roles. Start with guaranteed salary or hourly base and expected paid hours; add bonuses, overtime eligibility, benefits and travel reimbursement as separate lines. Inspectors can compare field travel and public-sector pay steps; regulatory specialists can compare product ownership, filing responsibilities and bonus terms. Ask how technical depth, independent review or supervisory responsibility enters the employer’s grading and raise process. Avoid a role limited to copying numbers or chasing documents with no path to supervised investigation or evidence review. For two offers in the same metro and at a similar level, calculate guaranteed cash, a no-bonus scenario, employer benefits and out-of-pocket travel or training costs. The figures tell you what each offer contains, not which specialty has a higher national wage."
+    },
+    {
+      "id": "faq-1",
+      "question": "Is the inspector always a government official?",
+      "answer": "No. Public agencies have defined regulatory roles, and private organizations also employ people to inspect their own compliance. The authority to enter a facility, request records or issue an enforcement decision depends on the law and delegation, not the title. Ask whether the opening is an agency enforcement role, an internal audit or a consultant assignment, and who receives the resulting report."
+    },
+    {
+      "id": "faq-2",
+      "question": "Does submitting a 510(k) mean a device is cleared?",
+      "answer": "No. Preparation, submission, acceptance for substantive review and FDA’s substantial-equivalence decision are separate stages. FDA’s content guidance calls for a coherent indications statement, labeling, device comparison and supporting information. A sponsor can identify a missing test and assign its owner, but only the FDA makes the relevant decision. Product classification and exemptions must be checked for the specific device."
+    },
+    {
+      "id": "faq-3",
+      "question": "Do I need a license before starting?",
+      "answer": "A named job title alone does not establish one universal national license for these roles. Public employment may require a particular degree, examination or other qualifications; a specific activity may have separate legal or employer authorization. The California state scientist classification and historical Texas investigator posting are examples of employer requirements, not a substitute for the rules governing a target assignment. Check the official job announcement and relevant state authority."
+    },
+    {
+      "id": "faq-4",
+      "question": "Can I move between the roles?",
+      "answer": "Yes, with deliberate practice in the missing deliverable. An inspector can translate a field report into a submission evidence index and learn product or permit filing requirements. A specialist can practice matching source observations to requirements and learn sampling, site safety and field procedures under supervision. Neither transfer automatically creates agency inspection powers or signing authority. Bring a short work sample and ask who will review your early work."
+    },
+    {
+      "id": "faq-5",
+      "question": "What can AI and software do in 2026?",
+      "answer": "A spreadsheet can recalculate a sample mean, and document tools can compare versions or help sort source references. An AI assistant can suggest a draft index, but its output must be checked against the actual permit, source data and FDA guidance. A person still verifies sample dates and units, decides how a discrepancy is escalated, and signs or decides only within assigned authority. There is no role-specific replacement percentage established by these sources."
+    },
+    {
+      "id": "faq-6",
+      "question": "What if the permit and filing disagree?",
+      "answer": "Find the actual effective instrument and its dates first. Preserve the proposed change and acknowledgement in the submission register, record the unresolved issue and route it to the assigned permit owner. A draft or receipt does not itself change a permit. The responsible authority’s decision and effective date determine the next document update in the simulated handoff above."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official-sources",
+      "title": "Official work, wages, law and public examples",
+      "links": [
+        {
+          "label": "EPA 2009 DMR instructions",
+          "href": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1003N3V.TXT",
+          "note": "Region 1 report-year 2009, chapter 3 pages 1–2."
+        },
+        {
+          "label": "FDA Content of a 510(k)",
+          "href": "https://www.fda.gov/medical-devices/premarket-notification-510k/content-510k",
+          "note": "Indications, labeling, substantial equivalence and performance."
+        },
+        {
+          "label": "O*NET Environmental Compliance Inspectors",
+          "href": "https://www.onetonline.org/link/summary/13-1041.01",
+          "note": "Occupation tasks and broad wage group."
+        },
+        {
+          "label": "O*NET Regulatory Affairs Specialists",
+          "href": "https://www.onetonline.org/link/summary/13-1041.07",
+          "note": "Occupation tasks and broad wage group."
+        },
+        {
+          "label": "O*NET national wages",
+          "href": "https://www.onetonline.org/link/localwages/13-1041.00?g=Go&st=",
+          "note": "2025 BLS Compliance Officers distribution."
+        },
+        {
+          "label": "California wage data",
+          "href": "https://www.onetonline.org/link/localwages/13-1041.01?st=CA",
+          "note": "2025 Compliance Officers, all specialties."
+        },
+        {
+          "label": "Texas wage data",
+          "href": "https://www.onetonline.org/link/localwages/13-1041.07?st=TX",
+          "note": "2025 Compliance Officers, all specialties."
+        },
+        {
+          "label": "California Environmental Scientist examination",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=3093",
+          "note": "State classification and eligibility, not a universal license."
+        },
+        {
+          "label": "Texas Environmental Investigator II",
+          "href": "https://www.tceq.texas.gov/downloads/jobs/docs/tceq-express-hiring-event",
+          "note": "Historical job sample."
+        },
+        {
+          "label": "Texas Water Code 26.014",
+          "href": "https://statutes.capitol.texas.gov/GetStatute.aspx?Code=WA&Value=26.014",
+          "note": "Commission entry power and conditions."
+        },
+        {
+          "label": "California Water Code 13267",
+          "href": "https://waterboards.ca.gov/laws_regulations/docs/portercologne.pdf#page=114",
+          "note": "California water board January 2026 compilation, section 13267; verify later amendments."
+        },
+        {
+          "label": "FDA 510(k) submission process",
+          "href": "https://www.fda.gov/medical-devices/premarket-notification-510k/510k-submission-process",
+          "note": "Distinguishes acceptance and decision."
+        }
+      ]
+    }
+  ]
+}

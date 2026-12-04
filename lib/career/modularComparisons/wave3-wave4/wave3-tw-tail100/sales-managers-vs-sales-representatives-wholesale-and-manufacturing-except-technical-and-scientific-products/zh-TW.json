@@ -1,0 +1,627 @@
+{
+  "pairId": "sales-managers-vs-sales-representatives-wholesale-and-manufacturing-except-technical-and-scientific-products",
+  "locale": "zh-TW",
+  "title": "銷售主管 vs 一般商品批發業務：遇到折讓，誰能核價與寄新版？",
+  "shortTitle": "銷售主管 vs 一般商品批發業務",
+  "description": "比較臺灣銷售主管與一般商品業務的折讓、信用及報價工作，涵蓋批發商與非技術商品製造商通路。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "客戶想要折扣，銷售主管先看毛利與授權，決定提例外或走可行方案；一般商品批發業務先核商品與數量，記報價版次、跟客戶對接及追信用確認。兩人都要熟悉商品。想負責區域目標、人員與取捨，先看主管；願意一戶戶核交期、報價和訂單，先看業務。先分清誰審、誰發、誰承諾。 這類業務也可在食品、家庭用品等一般商品製造商服務，例如要和量販門市追庫存、出貨及退貨條件；技術或科學產品的業務另有工作內容。",
+    "roleA": {
+      "badgeTitle": "銷售主管",
+      "riasecLabel": "何倫 ECS",
+      "aliases": "職缺搜尋可從：區域業務主管、銷售主管、通路主管",
+      "keywords": "區域目標、團隊、毛利、價格核准"
+    },
+    "roleB": {
+      "badgeTitle": "一般商品批發業務",
+      "riasecLabel": "何倫 ECS",
+      "aliases": "職缺搜尋可從：批發業務、食品原料業務、一般商品業務、食品製造商量販業務",
+      "keywords": "報價版、客戶、庫存、訂單、應收"
+    },
+    "interviewBoundaryTitle": "帶一張報價底稿和一張核准表去面談",
+    "interviewBoundaryQuestions": [
+      "折讓、信用及交期各由誰核？這職缺是否真有指派及覆核權？",
+      "報價待核時怎樣回客戶？訂單、出貨和收款怎麼交給下一手？"
+    ],
+    "riasecBoundaryNote": "何倫碼依本站職業興趣向量排列前三。可用來挑有興趣的活動，學經歷、能力及工作授權另核。"
+  },
+  "topology": {
+    "title": "一個人核條件，一個人管對外版次",
+    "summary": "區域主管看營收、成本、毛利與授權，一般商品批發業務保留發出的報價往來。兩人都要看信用審查；收到折讓要求只代表已收件，現行報價未成交，新版在核准前暫不發送。",
+    "ariaLabel": "銷售主管與一般商品批發業務的交接",
+    "leftZoneTitle": "銷售主管",
+    "leftSteps": [
+      {
+        "title": "讀原報價",
+        "detail": "對數量、單價與成本"
+      },
+      {
+        "title": "核毛利與權限",
+        "detail": "分一般折讓、例外與信用"
+      },
+      {
+        "title": "交價格審核",
+        "detail": "寫建議與核准人，不代替財務"
+      }
+    ],
+    "centerZoneTitle": "交接證據",
+    "upperBridge": {
+      "title": "銷售主管交審核意見",
+      "line1": "毛利、例外、價格權限",
+      "line2": "問誰核信用與差額"
+    },
+    "lowerBridge": {
+      "title": "批發業務交報價與往來",
+      "line1": "版次、數量、送出紀錄",
+      "line2": "問哪一份顧客看得到"
+    },
+    "rightZoneTitle": "一般商品批發業務",
+    "rightSteps": [
+      {
+        "title": "登客戶需求",
+        "detail": "保留已寄版及數量"
+      },
+      {
+        "title": "回覆已收",
+        "detail": "先確認價格、信用及付款"
+      },
+      {
+        "title": "待核發新版",
+        "detail": "依核准結果寄送並記錄"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "比較八種工作差異",
+    "summary": "通路主管不一定兼任批發業務。談區域、門市或客戶組合時，請雇主拿出分工和一個價格例外讓你看。",
+    "roleAColumn": "銷售主管",
+    "roleBColumn": "一般商品批發業務",
+    "expandButtonLabel": "展開其餘 3 項",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "每天交件",
+        "roleA": "區域銷售計畫、業績進度、各人客戶分工、價格例外或培訓紀錄。週會可追到哪個人要處理哪一區。",
+        "roleB": "報價單、客戶跟進及訂單紀錄；重要欄有品名規格、數量、單價、版次、有效日與交收承辦。 製造商端另核能否按促銷檔期出貨；批發商端查手上庫存與上游書面到貨。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "遇到折讓",
+        "roleA": "核成本、毛利、客戶及通路條件，再依權限決定可核、需呈核或不採用。要能說明下修後少掉多少。",
+        "roleB": "確認客戶要多少及哪一版，登折讓要求。若未核，先回已收；保留日期、已寄版與跟進人。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "學歷與經驗",
+        "roleA": "台灣愛仕達北一區區域業務主管列高中、三年以上經驗，量販實務佳，涉及招募、指導及目標。這是雇主樣本，別當全產業學歷線。",
+        "roleB": "iCAP 批發業務職能基準建議高中職以上及一年相關經驗。阿波羅餐飲及烘焙食品原料職缺列學歷不拘、接受無食品相關經驗培訓，應徵時核雇主當次資格。 食品製造商的通路業務例可看宜蘭食品量販業務代表。該公告列門市商品維護、庫存管控和促銷洽談。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "誰負責核可",
+        "roleA": "主管能否審折讓、預算及客戶額度看公司授權表。區域營收由主管追，信用額度若歸財務就由財務核。",
+        "roleB": "業務在授權內提出報價、登記異議、安排後續；遇未核價格或付款條件先確認，不以對話替代正式核准。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "一線工具",
+        "roleA": "用銷售週報、利潤試算與區域目標表。以品號合併資料時先核日期版本，免用其他品項的成本算毛利。",
+        "roleB": "用客戶關係管理系統、報價單、品號庫存、應收及寄件紀錄。熟悉產品、付款方式與折讓，送出前能還原一版。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "怎麼從業務跨過去",
+        "roleA": "提升要展示能分配客戶、給同事回饋、處理價格例外，能把自己成交方法交給別人並追結果。",
+        "roleB": "商品說明、拜訪、解答和訂單進展是底。資深業務也能走大客戶或採購協作，不一定要帶人。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "如何被考核",
+        "roleA": "先問區域總業績、毛利、應收及人員養成各佔多少；市場變了還須處理欠額、跨區協調與上層報告。",
+        "roleB": "先問客戶數、收款、退貨、打樣、成交或拜訪如何計。固定月底追帳可能與新客開發同時撞期。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "真正難處",
+        "roleA": "對業績負責，又要拒絕某些會增加營收的低毛利單。若只想自己成交、不想做績效面談，先問該職帶隊比重。",
+        "roleB": "零碎客服、路途、改單與退貨會拖住開發；若不喜歡重跑資料、等回覆和承受被拒，看同產業內勤支援。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "一張折讓請求，接下來誰回？",
+    "summary": "情境模擬。客戶已收到原價報價 v1，要求折讓 10%；客戶信用仍待財務審查。",
+    "triggerLabel": "舊版已寄未成交，新版仍待審：",
+    "triggerBody": "十二月二日上午十一時，一百個保溫瓶，原報價一個 500 元，單位成本 360 元。按價折讓後毛利率至少要 25%；業務主管能核最高 4%，超過要商務主管核。財務尚未核信用，v2 尚未寄。",
+    "triggerCaveat": "商品、金額、毛利門檻和各人授權皆為自編個案。",
+    "rows": [
+      {
+        "stage": "主管試算",
+        "roleLabel": "銷售主管",
+        "verifiedFacts": "10% 折讓後每個 450 元，毛利率 20%。",
+        "openGaps": "低於本案 25% 下限且超業務主管上限。",
+        "actionAndApproval": "先不核 10%，可提 4% 作為內部備案，待價格與信用核定。",
+        "tone": "roleA"
+      },
+      {
+        "stage": "業務記口徑",
+        "roleLabel": "一般商品批發業務",
+        "verifiedFacts": "v1 已寄未成交，客戶要求 10%。",
+        "openGaps": "v2 未發，財務未核信用。",
+        "actionAndApproval": "先回覆已收，保留現行報價及內部備案，等待權責人確認。",
+        "tone": "roleB"
+      },
+      {
+        "stage": "對外發布",
+        "roleLabel": "報價業務",
+        "verifiedFacts": "兩項核定後才依核准版發送。",
+        "openGaps": "是否獲准及日期仍未定。",
+        "actionAndApproval": "用核准後版本更新報價紀錄。",
+        "tone": "roleA"
+      }
+    ],
+    "recoveryAcceptanceTitle": "什麼能先回給客戶？",
+    "recoveryAcceptanceCriteria": "先確認收到折讓要求，可以回答正在確認價格與付款。不要在內部同意價格前承諾折讓，也不要替財務保證信用條件。",
+    "defenseLayerNote": "舊版已寄、客戶已回、內部核准與訂單成立分欄保留。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資與資格怎麼看？",
+    "summary": "主管與業務都可能有獎金。勞動部批發欄可看兩種廣組，逐一對照聘書與目標。",
+    "salaryHeading": "批發業的中階主管與工商業銷售代表給付看哪欄",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3，「中階主管（經理）」114 年 7 月平均經常性薪資 98,774 元、113 年全年均在職者平均薪資所得 162.5 萬元；表 9 批發業同列 98,315 元、148.9 萬元。「工商業銷售代表（含業務員）」表 3 為 51,515 元、77.0 萬元，表 9 批發同列 50,219 元、71.4 萬元。表 5 食品及飼品製造業的同一銷售廣類為 46,877 元、65.8 萬元，並未拆量販通路。批發欄縮小批發產業範圍，主管廣組含其他主管，銷售代表廣組也沒有切出一般商品和技術商品，不算兩個固定職名的個人行情。\n\n做主管先問保證月給、管理津貼、團隊季獎與毛利／應收決定的浮動。一般商品業務問底薪、抽成怎麼認列，是開單、出貨還是完成收款，訂單退回如何扣計。交通、通訊與樣品核銷另列，業績獎金先看書面條件和近幾期達成率再估。\n\n用同一地區、同一職級的書面條件比保證年額、負責區域、走訪工時和浮動入帳時間。主管實際有帶人、價格審核或區域責任時，問是否對應職等；業務可再看客戶組合與收款週期。已有高獎金的人未必能代表新區域或新產品的收入，先算沒有達標那一年的金額。",
+    "certs": [
+      {
+        "name": "iCAP 批發業務人員職能基準",
+        "officialScope": "有客戶管理、銷售及商品相關任務。可以用來辨識一線工作產出。",
+        "workplaceBoundary": "職能基準用於了解工作及訓練，雇主的實際聘法、分區與授權看當次公開條件。",
+        "verificationTips": "問能否附報價修訂、跟進或客戶需求歸納作工作樣本。",
+        "officialLinks": [
+          {
+            "label": "勞動部 iCAP｜批發業務人員職能基準",
+            "href": "https://icap.wda.gov.tw/File/datum/105008001v4.pdf#page=3",
+            "note": "報價議價與締約：查工作產出的報價單與合約。"
+          },
+          {
+            "label": "阿波羅｜餐飲及烘焙食品原料業務",
+            "href": "https://www.1111.com.tw/job/132828067/?mid=searchlist"
+          }
+        ]
+      },
+      {
+        "name": "商業營運主管職能基準與雇主授權",
+        "officialScope": "iCAP 商業營運主管工作描述聚焦品牌銷售及零售通路，屬鄰近職能參考，愛仕達區主管的公開條件另讀。",
+        "workplaceBoundary": "折讓、信用、雇用及客戶配額的決定權依公司書面授權。",
+        "verificationTips": "問代理核准範圍、誰能核特價及本區毛利目標。",
+        "officialLinks": [
+          {
+            "label": "勞動部 iCAP｜商業營運主管職能基準",
+            "href": "https://icap.wda.gov.tw/File/datum/106017001v4.pdf#page=1"
+          },
+          {
+            "label": "台灣愛仕達｜北一區區域業務主管",
+            "href": "https://www.104.com.tw/company/cnuxko8"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談核對書面條件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "誰核價",
+        "question": "業務、主管和財務，各能確認哪一個條件？"
+      },
+      {
+        "label": "新舊客戶",
+        "question": "固定客戶及開發新通路，各自佔每週多少時間？"
+      },
+      {
+        "label": "收入怎算",
+        "question": "保證底薪與浮動怎麼拆，退貨如何影響獎金？"
+      },
+      {
+        "label": "帶隊嗎",
+        "question": "是否負責人員或區域總目標，跨區怎樣協調？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "想做的技能、能接受的工作條件分開",
+    "summary": "找兩份同城職缺，把應收、跟進、價格及人員帶訓畫到不同欄。",
+    "skillsHeading": "技能｜想完成哪種交件",
+    "conditionsHeading": "條件｜想保留怎樣的工作安排",
+    "skillsOptions": [
+      {
+        "id": "check-1",
+        "track": "roleA",
+        "label": "把業績拆成可追指標",
+        "summary": "能說明區域有幾個客群、收款及毛利門檻，對齊每人任務。",
+        "interviewQuestions": [
+          "業績檢討有人能提供完整成本嗎？"
+        ]
+      },
+      {
+        "id": "check-2",
+        "track": "roleA",
+        "label": "會處理價格例外",
+        "summary": "把毛利、例外與核准一頁寫清楚。",
+        "interviewQuestions": [
+          "哪些條件一定交財務？"
+        ]
+      },
+      {
+        "id": "check-3",
+        "track": "roleB",
+        "label": "交一份現行報價",
+        "summary": "能查上一版、目前有效條款、誰按了寄送。",
+        "interviewQuestions": [
+          "報價遇延遲如何通知承辦？"
+        ]
+      },
+      {
+        "id": "check-4",
+        "track": "roleB",
+        "label": "保存客戶需求",
+        "summary": "能把一句折扣要求查成數量、規格與時點。",
+        "interviewQuestions": [
+          "客戶改數量最遲何時可改？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "check-1",
+        "track": "roleA",
+        "label": "願帶人及做要求",
+        "summary": "目標下修前先查例外及影響，能把困難回報上級。",
+        "interviewQuestions": [
+          "考核會含新人培育嗎？"
+        ]
+      },
+      {
+        "id": "check-2",
+        "track": "roleB",
+        "label": "能跑客戶及追單",
+        "summary": "時程常被改價、缺貨與收款推動，能留清楚的下一手。",
+        "interviewQuestions": [
+          "交通、試用品和加班如何算？"
+        ]
+      },
+      {
+        "id": "check-3",
+        "track": "roleB",
+        "label": "接受等待與退單",
+        "summary": "在未核的時段回覆處理中，客訴時能還原哪版已寄。",
+        "interviewQuestions": [
+          "哪類錯單需立刻上報？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "折讓、信用及交期各由誰核？這職缺是否真有指派及覆核權？",
+      "報價待核時怎樣回客戶？訂單、出貨和收款怎麼交給下一手？"
+    ],
+    "crossTrackNote": "喜歡商品和客戶但希望少跑點，可讀內勤業務、區域營運或業務協調，再用報價與核准界線校對職名。",
+    "offlinePrintHint": "技能和條件各選一項，帶同城實際職缺核對。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜保溫瓶折讓未核，怎麼留一份可追的報價",
+    "summary": "用五分鐘任選一軌。勞動部 iCAP 批發業務職能基準的報價單、合約是工作產出，可當本題參照；以下數字、權限及客戶都是自編。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可直接對照的公開材料：",
+    "publicLinks": [
+      {
+        "label": "公開資訊觀測站｜毛利率定義",
+        "href": "https://mopsfin.twse.com.tw/terms"
+      },
+      {
+        "label": "全國法規資料庫｜銷貨折讓與毛利欄",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340004"
+      },
+      {
+        "label": "工程會｜財物採購標價清單 PDF 第 1 頁",
+        "href": "https://www.pcc.gov.tw/DL.aspx?icon=.pdf&n=5YWs6ZaL5Y%2BW5b6X6Zu75a2Q5aCx5YO55Zau5oqV5qiZ5qiZ5YO55riF5Zau56%2BE5pysKOiyoeeJqeaOoeizvCkucGRm&nodeid=2712&sitessn=297&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS8wZjkxZWMyMC1lODVlLTQ5MzctYmNjZi05ZmU3ZmFlNmQyMzQucGRm#page=1"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：十二月二日上午十一時，一百個保溫瓶，每個報價 500 元、成本 360 元。v1 已寄未成交，客戶想折讓 10%，v2 未寄，信用待財務審查。內部方案毛利率底線 25%。"
+      },
+      {
+        "text": "主管卡：毛利率以折後單價為分母。業務主管最高可核 4%；超過要商務主管核。先算兩種折讓，各記單價和毛利率，再決定 10% 是否成立及 4% 用途。"
+      },
+      {
+        "text": "業務卡：先寫已收到需求，只確認會回查價格及付款條件，暫不承諾折扣、信用或成交。業務主管核權限內價格、超出則由商務主管核，財務另核信用；待兩項核定後由業務寄新版。"
+      }
+    ],
+    "taskA": {
+      "title": "A軌｜折讓審核便條",
+      "instruction": "列時間、數量、原單價、成本、客戶請求、兩版及信用狀態。算 10% 與 4% 的折後單價及毛利率，依底線說明可行性和兩項核准權。"
+    },
+    "taskB": {
+      "title": "B軌｜客戶回覆及留檔",
+      "instruction": "列時間、數量、原單價、成本、客戶請求、兩版及信用狀態。寫可寄的短回覆，交代誰審兩種價格門檻與信用、誰何時寄新版。"
+    },
+    "rubricTitle": "展開評分及雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌交便條；共用兩點和該軌兩點都寫到，即完成。",
+    "rubricItems": [
+      "共用：十二月二日上午十一時，一百個，原單價 500 元、成本 360 元，客戶請求折讓 10%。",
+      "共用：v1 已寄未成交，v2 未寄，信用待審。",
+      "A軌：10% 後 450 元，毛利率 20%，低於 25%；4% 為 480 元、25%，可作內部備案。",
+      "A軌：4% 內業務主管審，超過找商務主管。信用由財務審。",
+      "B軌：回覆已收及將確認價格、付款，不承諾。",
+      "B軌：4% 以內由業務主管審價，逾 4% 由商務主管審價，信用由財務審。兩項核定後由業務寄正式新版。"
+    ],
+    "sampleAnswerALabel": "A軌樣答：",
+    "sampleAnswerA": "十二月二日上午十一時，一百個，單價 500、成本 360 元，客戶要求折讓 10%。v1 已寄未成交，v2 未寄，信用待財務。10% 後 450 元，毛利率 90÷450＝20%，低於 25%，不採；4% 後 480 元，120÷480＝25%，可作內部備案。4% 內業務主管核，超出由商務主管核，信用由財務核。",
+    "sampleAnswerBLabel": "B軌樣答：",
+    "sampleAnswerB": "十二月二日上午十一時，一百個，原單價 500、成本 360 元，客戶要求折讓 10%。v1 已寄未成交，v2 未寄，信用待財務。給客戶：「已收到折讓需求。我先確認價格和付款條件，核後再回覆。」價格 4% 內由業務主管審，超出由商務主管審，信用由財務審。兩項核定後由業務寄新版。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週留下主管審核或批發業務的作品",
+    "summary": "只採公開職能資料和自編商品，改名與清除識別資訊。兩軌皆可離線完成。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "銷售主管",
+        "badge": "銷售主管",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "讀台灣就業通業務主管學習地圖的目標、預算及銷售計畫。交一張目標、帶訓、價格及信用四欄授權圖，另填自編單據，讓同伴用原頁分清公開職能、自設核定人與門檻。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交兩案折讓表。回讀公開資訊觀測站毛利率的收入分母。針對自選品項設定兩組不同折讓或單位成本，至少一案過自己訂的毛利線、一案沒過。紙筆寫折後單價、單位成本、毛利額、毛利率及回核人。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交一份區域簡報初稿。自編三個客戶，列成交、可追、仍等收款的客戶數，再交一項要處理的問題。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交一頁價格例外備忘。請同伴按品號、日期與成本找原表，驗證核價者、信用審查與版本沒有混。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "一般商品批發業務",
+        "badge": "一般商品批發業務",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "讀勞動部 Jobooks 批發業段落的中盤、零售通路分類，再看宜蘭食品量販業務例。自編食品製造商與兩家通路，離線做代號、品類、活動、待確認量及回覆時間卡。原件沒列的欄位由你設定。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "讀工程會標價清單的品名、數量、單價及合計，另用自編的文具組作兩版民間報價。各列已寄狀態、改價原因、回覆日期及保留到何時，讓同伴找到仍待核的優惠。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交三筆客戶與應收交接便條。依自行設定的送件、等確認、等付款三個狀態，逐筆附原表欄、承辦與預計回查日期。不要附真實公司或客戶識別資料。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交精簡價格回覆與寄送紀錄，請同伴指出哪版曾寄、哪句可能變成承諾，交修後的流程與對照表。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "把工作差異變成下一步",
+    "summary": "用實際目標、核價與報價責任再做比較。",
+    "cards": [
+      {
+        "id": "compare",
+        "badge": "另選職業",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換成眼前想投的兩個方向",
+        "description": "把批發業務、區域營運或通路助理一起比。",
+        "purposeHint": "已看中兩份工作。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談備忘",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留下要查的職務證據",
+        "description": "寫下能接受拜訪或帶隊的週節奏，以及試算結果。",
+        "purposeHint": "已有方向，想記下核對。",
+        "ctaLabel": "打開探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      },
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "挑想實際試的工作活動",
+        "description": "看看你偏好主導協商、人員管理或長期跟進。",
+        "purposeHint": "想整理偏好的工作活動。",
+        "ctaLabel": "開始何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對想保留的工作方式",
+        "description": "核對你願做拜訪、跑流程及團隊協調的頻率。",
+        "purposeHint": "想核對工作環境。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      }
+    ],
+    "profileLinksLabel": "分開讀職業檔案",
+    "profileLinks": [
+      {
+        "label": "銷售主管職業檔案",
+        "href": "/zh-TW/career/jobs/sales-managers"
+      },
+      {
+        "label": "一般商品批發業務職業檔案",
+        "href": "/zh-TW/career/jobs/sales-representatives-wholesale-and-manufacturing-except-technical-and-scientific-products"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "銷售主管與一般商品批發業務哪個更常跑客戶？",
+      "answer": "先問職缺各有幾個客群、區域與通路。批發業務可直接維護及開發客戶，區主管也可能陪訪或洽門店，重點看最後交帳是個別客戶進度或整區結果。"
+    },
+    {
+      "id": "entry",
+      "question": "高中或沒有食品業經驗，可以應徵哪一種？",
+      "answer": "愛仕達北一區主管列高中及三年以上經驗，阿波羅食品原料業務列學歷不拘、可培訓無相關經驗者。把學歷、需要的經驗和加分條件逐項讀完。"
+    },
+    {
+      "id": "authority",
+      "question": "業務報價低了，就找銷售主管簽嗎？",
+      "answer": "先查公司的價格授權、毛利與信用分工；主管核價權有上限，財務可另掌信用。收到客戶訊息與正式寄新版分欄。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "主管的獎金和業務抽成要怎麼算？",
+      "answer": "先列固定薪、保證月數和浮動，問主管實際要承擔的區域、人員和毛利，問業務退貨或收款會扣多少。只有跟單支援按初階看，同城同級合計保證年額、拜訪工時與可合理期待的浮動。"
+    },
+    {
+      "id": "workday",
+      "question": "一般商品業務只要一直開發新客戶嗎？",
+      "answer": "阿波羅的樣本有既有客戶及新客開發，也有後勤配送；實際職缺要問追報價、客服、收款和外訪的週比例。"
+    },
+    {
+      "id": "transition",
+      "question": "從批發業務到主管可以先練什麼？",
+      "answer": "做一份客戶分配、區域目標與落後處理的紀錄。說清能力來自自己成交、帶同事成交或處理價格例外，帶可查版本。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年的 CRM 或試算表工具能直接代核折讓嗎？",
+      "answer": "CRM 可找已寄版本，Power Query 可按品號合併價目與成本後查空欄；毛利口徑、價格與客戶信用仍由授權者判斷。擬好的待核報價須再查送件紀錄。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "勞動部職類別薪資調查",
+      "links": [
+        {
+          "label": "114 年職類別調查發布",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "表 3｜中階主管廣組",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "表 3｜工商業銷售代表廣組",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=32"
+        },
+        {
+          "label": "表 9｜批發中階主管子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=99"
+        },
+        {
+          "label": "表 9｜批發工商業銷售代表子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=101"
+        },
+        {
+          "label": "勞動部｜詳細表 5 製造業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods",
+          "note": "ODS 實體第 107 列 E–G 欄（第 5–7 欄）為食品及飼品製造業的工商業銷售代表。"
+        }
+      ]
+    },
+    {
+      "id": "hiring",
+      "title": "臺灣徵才條件及實際交件",
+      "links": [
+        {
+          "label": "台灣愛仕達｜北一區區域業務主管",
+          "href": "https://www.104.com.tw/company/cnuxko8"
+        },
+        {
+          "label": "阿波羅｜餐飲及烘焙食品原料業務",
+          "href": "https://www.1111.com.tw/job/132828067/?mid=searchlist"
+        },
+        {
+          "label": "宜蘭食品｜量販業務代表雇主原件",
+          "href": "https://www.1111.com.tw/job/132772569/?mid=searchlist",
+          "note": "2026 年 12 月 1 日，食品製造及加工，商品維護、門市庫存及促銷洽談。"
+        },
+        {
+          "label": "公開資訊觀測站｜毛利率定義",
+          "href": "https://mopsfin.twse.com.tw/terms",
+          "note": "術語毛利率以營業收入為分母，試題的單價及成本為合成。"
+        },
+        {
+          "label": "全國法規資料庫｜所得稅法施行細則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340004",
+          "note": "第 31 條買賣業銷貨折讓、銷貨淨額及銷貨毛利欄。"
+        },
+        {
+          "label": "工程會｜財物採購標價清單 PDF 第 1 頁",
+          "href": "https://www.pcc.gov.tw/DL.aspx?icon=.pdf&n=5YWs6ZaL5Y%2BW5b6X6Zu75a2Q5aCx5YO55Zau5oqV5qiZ5qiZ5YO55riF5Zau56%2BE5pysKOiyoeeJqeaOoeizvCkucGRm&nodeid=2712&sitessn=297&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS8wZjkxZWMyMC1lODVlLTQ5MzctYmNjZi05ZmU3ZmFlNmQyMzQucGRm#page=1",
+          "note": "需求標的、規格、數量、單價及總價。公開表件只借欄。"
+        },
+        {
+          "label": "台灣就業通｜業務主管職涯學習地圖",
+          "href": "https://course.taiwanjobs.gov.tw/learningMap/jobCategoryDetail?id=04970256-a680-4473-b37d-40b3b8999343",
+          "note": "業務主管職能列目標、預算及銷售計畫，實際核價和信用看公司權限。"
+        },
+        {
+          "label": "勞動部 Jobooks｜批發及零售業",
+          "href": "https://jobooks.taiwanjobs.gov.tw/Newcp.aspx?n=96",
+          "note": "批發業段落列中盤商、零售商、工廠等機構通路買方。"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "公開職能基準與資料核對",
+      "links": [
+        {
+          "label": "勞動部 iCAP｜商業營運主管職能基準",
+          "href": "https://icap.wda.gov.tw/File/datum/106017001v4.pdf#page=1"
+        },
+        {
+          "label": "勞動部 iCAP｜批發業務人員職能基準",
+          "href": "https://icap.wda.gov.tw/File/datum/105008001v4.pdf#page=3",
+          "note": "報價議價與締約：查工作產出的報價單與合約。"
+        },
+        {
+          "label": "Microsoft｜Power Query 合併查詢",
+          "href": "https://learn.microsoft.com/zh-tw/power-query/merge-queries-overview"
+        }
+      ]
+    }
+  ]
+}

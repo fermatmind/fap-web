@@ -1,0 +1,558 @@
+{
+  "pairId": "family-medicine-physicians-vs-midwives",
+  "locale": "en",
+  "title": "Family Medicine Physicians vs. Midwives: Who Owns the Next Visit?",
+  "description": "Compare a family physician’s patient panel with direct-entry midwifery, including birth call, transfer of care, U.S. training and what wage data can show.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "One caller needs the clinic that has managed her health for years. Another needs to know who has the birth record and who will see her after delivery. Family medicine physicians diagnose, treat and provide preventive care across ages through an ongoing patient relationship. Direct-entry midwives focus on pregnancy, birth and postpartum continuity within state-authorized scope. Family physicians can provide maternity care when their training, competence and workplace privileges support it. Read a job description for which appointments, records and decisions it actually assigns to you.\n\nThe Midwives profile here follows O*NET 29-9099.01, which includes Licensed Midwife and Certified Professional Midwife among reported job titles. Certified Nurse-Midwife belongs to the separate Nurse Midwives profile. That distinction changes the education to shop for, the regulator to check and the wage series you can use.",
+    "roleA": {
+      "badgeTitle": "Family Medicine Physicians",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Family physician, family practice physician",
+      "keywords": "Patient panel, diagnosis, prevention, chronic care, results follow-up, referrals"
+    },
+    "roleB": {
+      "badgeTitle": "Midwives",
+      "riasecLabel": "Holland SRI",
+      "aliases": "Licensed Midwife, Certified Professional Midwife, birth center midwife",
+      "keywords": "Prenatal record, birth attendance, postpartum follow-up, transfer of care"
+    },
+    "interviewBoundaryTitle": "Two interview questions that reveal the actual role",
+    "interviewBoundaryQuestions": [
+      "Family practice: Which tests, referral responses and patient messages come to my EHR inbox, and who covers that inbox when I am away?",
+      "Midwifery practice: Which birth settings, call windows and postpartum visits are mine, and who receives the records during a transfer of care?"
+    ],
+    "riasecBoundaryNote": "Holland letters describe task interests. Training, demonstrated competence, legal authorization and workplace privileges determine which clinical duties you can perform."
+  },
+  "topology": {
+    "title": "Two kinds of continuity",
+    "summary": "The family physician’s loop can continue over years and across different health problems. The midwife’s loop follows a pregnancy and birth episode through its authorized postpartum care and handoffs. At a workplace that offers both, the patient can have active plans in both loops at once.",
+    "ariaLabel": "Two three-step care loops connected by separate transfer and follow-up records",
+    "leftZoneTitle": "Family practice",
+    "leftSteps": [
+      {
+        "title": "Review the history over time",
+        "detail": "Start with today’s concern, the patient’s prior decisions and what is still open from earlier visits. Check which team member has the latest relevant result."
+      },
+      {
+        "title": "Document the care plan",
+        "detail": "Record the assessment and the next step. If another clinician is receiving a referral, send the question the consultant is being asked to answer."
+      },
+      {
+        "title": "Follow the result back",
+        "detail": "Give the follow-up a named owner. Revisit the plan when new information arrives or the patient returns, and document what remains due."
+      }
+    ],
+    "centerZoneTitle": "Records cross, ownership stays explicit",
+    "upperBridge": {
+      "title": "Transfer packet",
+      "line1": "Send relevant records and identify the receiving service.",
+      "line2": "Record dispatch, acknowledgment and clinical ownership separately."
+    },
+    "lowerBridge": {
+      "title": "Primary care follow-up",
+      "line1": "Return outstanding longitudinal items to the named practice team.",
+      "line2": "Keep the reason and confirmed timing visible to the next clinician."
+    },
+    "rightZoneTitle": "Direct-entry midwifery",
+    "rightSteps": [
+      {
+        "title": "Build the prenatal record",
+        "detail": "Record the history, observations and discussion. Clarify the authorized setting and how consultation and transfer work before they are needed."
+      },
+      {
+        "title": "Attend and document the birth",
+        "detail": "Keep the clinical record current and communicate to the receiving team when transfer is indicated under the applicable rules and practice arrangements."
+      },
+      {
+        "title": "Close the postpartum loop",
+        "detail": "Record the care provided within scope, outstanding follow-up and any records routed onward. Keep responsibility for a referred issue explicit."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before comparing the job titles",
+    "summary": "Start with the five rows on what you deliver, where you work, what you use, who can approve decisions and what the schedule can cost you. Open the three remaining rows for entry route, maternity overlap and how the work is organized.",
+    "roleAColumn": "Family Medicine Physicians",
+    "roleBColumn": "Midwives",
+    "expandButtonLabel": "Show 3 more: Entry route, Maternity overlap and Practice organization",
+    "collapseButtonLabel": "Hide Entry route, Maternity overlap and Practice organization",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core deliverable",
+        "roleA": "An assessment and plan tied to a patient who may have several issues in motion. The written visit plan needs enough context for the covering clinician to see which result, referral or prevention item still needs a decision. A busy schedule changes how many plans are in motion together.",
+        "roleB": "A prenatal and birth record plus a postpartum or transfer record for the episode. A receiving clinician needs to tell what was observed firsthand, which records were sent and which part of the care has been handed over. The episode ends with identifiable outstanding items and responsibility for them.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and settings",
+        "roleA": "Consider a community health center, a family practice or a hospital-connected primary care group. Compare an outpatient panel opening with an opening that includes hospital or maternity duties. The same family medicine title can sit over different schedules and responsibilities.",
+        "roleB": "Compare a position in an authorized birth center with a practice built around authorized out-of-hospital births. Check who arranges coverage and who employs or pays each person. A hospital job labeled Nurse Midwife points to a separate credential and labor category.",
+        "defaultVisible": true
+      },
+      {
+        "id": "materials",
+        "dimension": "Frontline tools and materials",
+        "roleA": "Electronic health record (EHR) visit notes, inbox queues, test-result tabs and referral tracking. In a job walkthrough, follow a result from receipt to documented ownership. Ask which tasks return to the clinician when routing fails or a covering team changes.",
+        "roleB": "Prenatal history, birth or labor record, postpartum documentation and the records sent during transfer. Ask to see an empty transfer packet and where the time of verbal handoff and the recipient are recorded. The record has to make sense to clinicians outside the birth practice.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Decisions and sign-off",
+        "roleA": "The licensed physician owns clinical decisions within the assigned role. An employer’s patient-panel arrangement determines who follows up, and hospital privileges determine which in-hospital duties are actually assigned. A job offer can make starting conditional on licensing and credentialing.",
+        "roleB": "The licensed midwife holds responsibility within state scope. In the California example, a hospital transfer includes records and verbal communication with the receiving physician. The receiving service owns its evaluation. A national credential and authority to perform a role in a specific setting are two separate checks.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and deal-breakers",
+        "roleA": "In outpatient work, visit blocks can leave a second workload of results, messages and forms. A panel role can be hard to sustain if coverage is thin and the job protects little time for follow-through. Family medicine with maternity or hospital duties adds a separate question about overnight coverage and recovery time.",
+        "roleB": "Birth attendance can extend beyond expected hours. If the job includes birth call, look at overnight availability, travel between sites, who relieves you and who sees postpartum patients after a long birth. Transfers also carry emotional work: you may need to communicate clearly while leaving the next clinical decision with another team.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry route",
+        "roleA": "Medical school and family medicine residency shape when you can earn a resident salary, pursue independent licensure and qualify for specialty certification. Look at continuity clinic and credentialing opportunities. Entry into a desired maternity position also depends on the training and experience that position recognizes.",
+        "roleB": "Compare state-recognized education, supervised clinical experience and examinations against the credential and state where you plan to work. Confirm that a program’s supervised placements and timeline support both requirements before paying tuition. Being eligible to apply for a credential is an earlier step than lawful paid practice.",
+        "defaultVisible": false
+      },
+      {
+        "id": "overlap",
+        "dimension": "Maternity overlap",
+        "roleA": "A family physician may see a patient before pregnancy, during pregnancy and after delivery. Some roles include labor and delivery when training, privileges and staffing support it. Keep the patient-panel duties and the maternity service duties distinct when evaluating the opening.",
+        "roleB": "Direct-entry midwifery work centers on the pregnancy-to-postpartum episode within the authorized setting. Ask which cases are accepted, who receives a referral and what the role can still do after a transfer. Follow-up may continue in the areas for which the practice is authorized and responsible.",
+        "defaultVisible": false
+      },
+      {
+        "id": "organization",
+        "dimension": "Practice organization",
+        "roleA": "Check how many sites, appointment blocks and inbox sessions the contract allocates. An employed clinic role and a practice with collections or ownership exposure create different incentives and obligations. Determine when an introductory base guarantee ends and how staffing affects the work that qualifies for incentives.",
+        "roleB": "Separate paid shifts or salary from birth-call commitments and fees earned through a practice. Ask who owns billing, collections, cover arrangements and insurance. A published payer schedule describes a payer’s reimbursement rules. The money a clinician can take home depends on the separate practice or employment agreement.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When a transfer and a routine visit are both open",
+    "summary": "In this illustrative California birth-center case, a licensed midwife has arranged a transfer during labor. The family practice already has a later visit on its schedule for an existing issue. Three teams have records, and a single status like ‘follow-up arranged’ would hide which team has accepted which responsibility.",
+    "triggerLabel": "What starts the handoff: ",
+    "triggerBody": "The midwife speaks with a receiving physician and sends the prenatal and labor records. The receiving service confirms its physician will evaluate the transferred concern. The family practice later receives a separate notice that its existing appointment is still on the schedule. A request to share the eventual hospital summary is open.",
+    "triggerCaveat": "This is an illustration of paperwork and assigned responsibility. The California Medical Board describes the records and verbal communication required for a hospital transfer. The licensed team uses its practice policies and legal requirements to make clinical and transportation decisions.",
+    "rows": [
+      {
+        "stage": "Build the transfer record",
+        "roleLabel": "Licensed midwife",
+        "tone": "roleB",
+        "verifiedFacts": "The receiving physician has been reached, and the prenatal and labor records have been sent. The sender can document the destination and when the handoff occurred.",
+        "openGaps": "The birth center still needs to know whether the complete packet was received. The later discharge record does not yet exist.",
+        "actionAndApproval": "The midwife documents what happened and supplies the required records. The receiving physician is responsible for evaluation at the receiving service. The center keeps its transmission status open until someone confirms receipt."
+      },
+      {
+        "stage": "Carry the longitudinal item forward",
+        "roleLabel": "Family practice team",
+        "tone": "roleA",
+        "verifiedFacts": "The previously scheduled visit is still confirmed for the existing issue. That appointment and the hospital’s evaluation serve separate needs.",
+        "openGaps": "The hospital summary has yet to arrive. The family practice has yet to review any new recommendations and assign the ones it will own.",
+        "actionAndApproval": "The assigned family practice clinician carries the existing issue forward and reviews any new information when it arrives. The team documents who will check for the summary and who can update the care plan."
+      }
+    ],
+    "recoveryAcceptanceTitle": "How to tell the records handoff is complete",
+    "recoveryAcceptanceCriteria": "The receiving service confirms that the relevant packet arrived and identifies the clinician or service responsible for the transferred concern. The family practice records its own appointment, the purpose and the person who will check the outstanding summary. When a document remains missing, the tracker keeps the item open and shows who will recheck it.",
+    "defenseLayerNote": "A sent time, an acknowledgment and clinical acceptance are different events. Record all three if they occur. For a real handoff, follow the organization’s privacy, consent and records policies when sending any documents."
+  },
+  "payAndCerts": {
+    "title": "Pay, credentials and the cost of getting started",
+    "summary": "Compare the status of the wage source before comparing the amounts. Then calculate the time to independent practice and the work an offer actually pays for.",
+    "salaryHeading": "What a wage percentile can tell you",
+    "salaryBody": "The lower end of the family physician distribution overlaps the upper end of a much broader occupation group used as a midwifery proxy. That overlap cannot establish direct-entry midwife pay. May 2025 BLS OEWS national annual wages at the 10th, 25th, 50th, 75th and 90th percentiles were $76,830, $162,420, $244,180, $334,270 and $428,550 for Family Medicine Physicians (29-1215). O*NET displays BLS wages of $38,660, $47,750, $65,790, $97,000 and $129,830 for Healthcare Practitioners and Technical Workers, All Other (29-9099), a residual group that covers more than the Midwives profile. Both series describe U.S. annual wages for the same period, with different occupational scopes. The nurse-midwife series covers a separate occupation. No defensible title-to-title subtraction follows from either comparison. OEWS estimates straight-time gross employee wages, excludes the self-employed and leaves out benefits, overtime premiums and on-call pay.\n\nFamily medicine employment agreements can combine a base guarantee with productivity or quality incentives. A work relative value unit (wRVU) arrangement ties part of compensation to a defined measure of work and the employer’s threshold and conversion terms. The amount paid for a given schedule can depend on the end of the guarantee, the volume actually supported by staffing and any call agreement. For direct-entry midwifery, separate a written salary or shift rate, paid call and professional fees when they exist. In an independent practice, collected fees are revenue, with costs for coverage, liability insurance, billing and other overhead still to deduct. Washington’s Apple Health billing guide separates professional and approved facility fees. The offer or practice agreement determines your earnings and who carries collection risk.\n\nModel two offers in the same metro and at comparable hours and responsibility. Put guaranteed cash, incentive rules, paid and unpaid call, liability coverage, time off and employer benefits on separate lines. For training, start the five-year cash-flow clock at the same date. Add net tuition after grants, living costs, financing, relocation, exam fees and the unpaid hours or paid training accepted by the specific program. A learner starting a medical degree could be drawing a resident salary at year five. A midwifery learner could be practicing by then or still arranging supervised experiences, completing other requirements or waiting for licensure. Let the actual dates and verified pay status drive the comparison. Track loan balance separately so borrowed living expenses and tuition paid with borrowed funds enter the model only once.",
+    "certs": [
+      {
+        "name": "State physician license",
+        "officialScope": "The relevant state medical board licenses medical practice. California publishes routes for physicians and has separate boards for allopathic and osteopathic physicians.",
+        "workplaceBoundary": "Graduation and licensure are separate steps. An employer can require credentialing and privileges for a given hospital role. Check the state license for the location and the hospital’s approved list of duties for inpatient or maternity work.",
+        "verificationTips": "Read the regulator’s applicant route for your degree and present training stage. Obtain the workplace’s privilege criteria for the exact service you intend to offer.",
+        "officialLinks": [
+          {
+            "label": "Medical Board of California physician licensing",
+            "href": "https://www.mbc.ca.gov/Licensing/Physicians-and-Surgeons/"
+          }
+        ]
+      },
+      {
+        "name": "Family medicine board certification",
+        "officialScope": "The American Board of Family Medicine publishes its initial education, residency and certification requirements. Its resident pathway describes eligibility, certification activities and the examination.",
+        "workplaceBoundary": "Specialty certification and state permission to practice answer different questions. A hospital still evaluates a physician’s training, experience and competence before granting specialty-specific privileges, including any requested maternity duties.",
+        "verificationTips": "Check initial eligibility, then get the employer’s deadlines for board status and the scope of privileges in writing.",
+        "officialLinks": [
+          {
+            "label": "ABFM initial training requirements",
+            "href": "https://www.theabfm.org/become-certified/initial-training-requirements/"
+          },
+          {
+            "label": "AAFP pregnancy, perinatal and newborn care policy",
+            "href": "https://www.aafp.org/about/policies/maternal-child-care"
+          }
+        ]
+      },
+      {
+        "name": "Licensed Midwife and Certified Professional Midwife",
+        "officialScope": "Licensed Midwife is a state status. Certified Professional Midwife is a national credential issued by NARM. California publishes education and licensing routes. Washington publishes a route for CPM holders with additional documentation and competency requirements.",
+        "workplaceBoundary": "Before taking a job, verify the state’s requirements, approved practice scope, setting and required consultation or transfer arrangements. A birth center or payer can also have separate enrollment or facility requirements.",
+        "verificationTips": "Ask the program for written confirmation that your start date, route and placements support the state application. Read NARM’s active MEAC transition for the affected certification pathway, especially if your eligibility depends on a current or future enrollment date.",
+        "officialLinks": [
+          {
+            "label": "California Licensed Midwife applications",
+            "href": "https://www.mbc.ca.gov/Licensing/Licensed-Midwives/apply/"
+          },
+          {
+            "label": "Washington CPM licensure route",
+            "href": "https://app.leg.wa.gov/wac/default.aspx?cite=246-834-066"
+          },
+          {
+            "label": "NARM provisional transition FAQ",
+            "href": "https://info.narm.org/article/88-meac-transition-public-faq"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "What to bring to an offer discussion",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Family practice guarantee",
+        "question": "What changes when the introductory guarantee ends, and which visits, procedures, quality targets or additional duties count toward the next pay period?"
+      },
+      {
+        "label": "Birth call and collected fees",
+        "question": "Who earns the professional fee, when is it paid, and how do transfer, on-call coverage, a second attendant or slow collections affect the written terms?"
+      },
+      {
+        "label": "Credentialing delay",
+        "question": "Which license, payer or workplace approvals have to be complete before paid work starts, and what is the plan if the start date moves?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and working conditions separately",
+    "summary": "Pick a skill to investigate and a condition to verify. You can enjoy the work itself and still prefer a different practice arrangement. The lists help you identify different questions.",
+    "skillsHeading": "Tasks to try on paper",
+    "skillsOptions": [
+      {
+        "id": "timeline",
+        "track": "roleA",
+        "label": "Reconstruct the longitudinal record",
+        "summary": "Summarize what was known before today and which results still need acknowledgment. Preserve other open issues without making a visit note too long to read.",
+        "interviewQuestions": [
+          "Can someone show how a team covers the inbox when a physician is away and how unresolved entries return to a named owner?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleB",
+        "label": "Write a compact transfer record",
+        "summary": "Organize a prenatal and labor timeline around the handoff. Label the source, who received it and which confirmations are still missing.",
+        "interviewQuestions": [
+          "What does the practice use to record the verbal handoff and to confirm receipt of the record packet?"
+        ]
+      },
+      {
+        "id": "authority",
+        "label": "Keep roles and authorizations legible",
+        "summary": "Distinguish writing a note, routing a record, assigning follow-up and making a clinical decision. Each statement should travel accurately when another team reads it.",
+        "interviewQuestions": [
+          "Which communication disappears when the team is busy, and where do staff record that it still needs follow-up?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify in the work setting",
+    "conditionsOptions": [
+      {
+        "id": "coverage",
+        "track": "roleA",
+        "label": "Time to close the inbox",
+        "summary": "Look at the scheduled patient sessions and the time reserved for new results, messages and referrals. Identify whose queue you cover and how handback works.",
+        "interviewQuestions": [
+          "Walk me through the week after I return from leave. Who handles urgent items while I am away, and which items are waiting when I return?"
+        ]
+      },
+      {
+        "id": "birthcall",
+        "track": "roleB",
+        "label": "Call and backup you can live with",
+        "summary": "If the job includes births, check when call starts and ends, the expected response geography, backup coverage and obligations after an overnight birth.",
+        "interviewQuestions": [
+          "Who takes over if a birth spans coverage windows, and who sees the next morning’s postpartum appointments?"
+        ]
+      },
+      {
+        "id": "closures",
+        "label": "Support when a case changes hands",
+        "summary": "Consider whether you have the support to document and debrief a stressful handoff without leaving the rest of your work unattended.",
+        "interviewQuestions": [
+          "After a transfer, what work stays with the original team and who checks staffing if more than one team member is occupied?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can I see a sample weekly schedule and an empty handoff form to verify the role’s workload?"
+    ],
+    "crossTrackNote": "A panel role tests persistence across many visits. Birth-centered care tests sustained attention to one episode under a different schedule. Use your selections to choose which trade-off to verify first.",
+    "offlinePrintHint": "Save the questions with the name of the specific workplace or program you want to ask."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with two follow-up records",
+    "summary": "Choose one track and use the entire five minutes for it. You are sorting records and assigning a documentation follow-up. The exercise contains every fact needed, including the status of each message. No clinical judgment, medical recommendation or real patient information is needed.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "AIM Postpartum Discharge Transition bundle",
+        "href": "https://saferbirth.org/psbs/postpartum-discharge-transition/",
+        "note": "The Readiness section explains standardized discharge records and referral communication. The small tracker below is an editorial exercise, with all inputs supplied offline."
+      }
+    ],
+    "factSummaryHeading": "Paper inputs: ",
+    "factSummary": "At 10:00 Monday, a birth center sent the patient’s birth record to the designated hospital records desk. The birth center has the sending receipt. The hospital has yet to confirm receipt.\n\nThe family practice has a Thursday 14:00 appointment already booked for an existing primary care issue. Its office coordinator can confirm the booking and check for an expected hospital summary Friday. The hospital summary is pending. The birth center coordinator may request acknowledgment, and the designated hospital records desk may confirm packet receipt. Neither coordinator is assigned a clinical decision.",
+    "taskA": {
+      "title": "Track A — Family practice continuity",
+      "instruction": "Read the inputs for one minute. Use three minutes to write a two-entry family practice tracker with status, owner and next action. Use the last minute to verify that your appointment entry and summary entry serve different purposes."
+    },
+    "taskB": {
+      "title": "Track B — Birth center record handoff",
+      "instruction": "Read the inputs for one minute. Use three minutes to write a three-sentence handoff record naming destination, delivery status and the colleague who will close the acknowledgment. Use the last minute to make sure the booked primary care visit does not close your transfer record."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track. Pass when the note meets both common checks and both checks for your selected track.",
+    "rubricItems": [
+      "Common: Keep confirmed facts distinct from pending information.",
+      "Common: Restrict each coordinator’s action to documentation and follow-up.",
+      "Track A: Preserve the Thursday time and the existing primary care purpose.",
+      "Track A: Assign the pending hospital summary check to the family practice coordinator on Friday.",
+      "Track B: Record the 10:00 Monday send and the designated destination.",
+      "Track B: Leave receipt pending and name the owner and acknowledgment criterion."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Entry one: Thursday 14:00 is confirmed for the existing primary care issue. The family practice coordinator confirms the booking in the appointment record. Entry two: the hospital summary is pending. The family practice coordinator will check for the summary on Friday and keep the entry open if it has yet to arrive. Any subsequent clinical review belongs in a separate record by the assigned clinician. The sending receipt establishes dispatch only.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "At 10:00 Monday the birth center sent the birth record to the designated hospital records desk and retained the sending receipt. Hospital receipt is still pending, so the birth center coordinator requests acknowledgment and keeps the entry open until the hospital records desk confirms receipt of the packet. The Thursday family practice booking concerns a separate primary care item, and this note records transmission status only, leaving clinical evaluation with the assigned clinician."
+  },
+  "tools": {
+    "title": "Choose the next step that matches your question",
+    "summary": "An interest question, a work-conditions question and an offer question need different tools. Use the card that fits the decision still open for you.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Use it when you are still exploring different kinds of work. The six dimensions can help you put words to what you liked about long-term follow-up, interpersonal care or hands-on work.",
+        "purposeHint": "Identify activities you want to explore.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-test",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Use it if both roles interest you and you want vocabulary for the working conditions that matter to you. Bring one concrete condition, such as protected time to close records, to a conversation with someone working in the setting.",
+        "purposeHint": "Investigate work activities, styles and conditions.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Career Compare",
+        "description": "Use it if your alternative has changed. For example, if a hospital opening asks for a nursing credential, put Nurse Midwives alongside the career you are considering.",
+        "purposeHint": "Put a different pair side by side.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record a decision",
+        "meta": "Career exploration worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Use it after a program call or job conversation. Record the exact scope, training cost or coverage detail you verified and the one question you still need answered.",
+        "purposeHint": "Turn an open question into a follow-up action.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the two job profiles",
+    "profileLinks": [
+      {
+        "label": "Family Medicine Physicians",
+        "href": "/en/career/jobs/family-medicine-physicians"
+      },
+      {
+        "label": "Midwives",
+        "href": "/en/career/jobs/midwives"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "weekly",
+      "question": "Which role gives me more continuity with patients?",
+      "answer": "Choose family medicine if you want continuity across ages, conditions and repeated visits. Investigate direct-entry midwifery if you want continuity through prenatal care, birth and postpartum work. In a family practice job, check that you would have a defined panel and access to its prior records. In a birth center, find out who sees prenatal visits, who actually attends a given birth and who owns postpartum follow-up when call is shared."
+    },
+    {
+      "id": "identity",
+      "question": "Does Midwives here mean Certified Nurse-Midwives?",
+      "answer": "The Midwives profile refers to the O*NET occupation that includes Licensed Midwife, Certified Professional Midwife and other reported direct-entry titles. O*NET has a separate Nurse Midwives occupation for roles such as Certified Nurse-Midwife. If a hospital job asks for a CNM, investigate the graduate nursing route and the relevant state authorization before using this page’s training comparison. The job’s named credential is a better starting point than a search result containing the word midwife."
+    },
+    {
+      "id": "privileges",
+      "question": "Can I attend births as a family physician?",
+      "answer": "Yes, where your training, documented competence and workplace privileges authorize it. A family medicine opening can also have a primary care panel with no labor and delivery assignment. Ask for the privilege list and the planned work schedule together. If you want to keep using maternity skills, check which services you would actually provide, which team handles backup and how covered cases reach your schedule."
+    },
+    {
+      "id": "switch",
+      "question": "Can I carry experience from one route into the other?",
+      "answer": "Yes, as evidence of communication, documentation or continuity skills. Credential eligibility still follows the receiving route. A midwife considering family medicine should map admissions, medical school, residency and physician licensing as distinct steps. A physician considering direct-entry midwifery should ask the state and the certifier which supervised experience and education they recognize. Get any promised credit in writing before enrolling or assuming it changes the date you can work."
+    },
+    {
+      "id": "offers",
+      "question": "How should I compare two compensation offers?",
+      "answer": "Start with compensation you would receive under the slowest realistic first year. Separate guaranteed pay from productivity, quality, fee collections and call. Use the written terms to calculate the share of each. For advancement, check whether the employer recognizes panel complexity, procedures or maternity privileges in grading a physician position, and whether authorized scope, birth coverage or supervision appear in the midwifery contract. Find out whether junior staff will own visits, records or follow-up within their credentialed role or spend the scheduled time on routing and clerical support. For two same-city positions at comparable scope and hours, write out guaranteed cash, variable rules and payment dates, protected time, call, liability coverage, benefits and unpaid costs. Compare first-year downside and later steady-state terms separately."
+    },
+    {
+      "id": "tools-2026",
+      "question": "What can AI documentation tools do in these jobs in 2026?",
+      "answer": "An approved documentation tool can help draft a note or referral letter from encounter information, and the responsible clinician reviews it before filing or sending it. Microsoft’s Dragon Copilot documentation describes draft creation and review controls. In family practice, check the draft against the patient’s timeline and the actual follow-up owner. In midwifery, confirm the prenatal or labor chronology, who said what and whether a handoff was sent or acknowledged. Scope decisions, acceptance of a transfer and clinical sign-off stay with the assigned professionals. Software availability and use of patient information depend on the practice’s approved workflow."
+    },
+    {
+      "id": "choose-program",
+      "question": "What should I verify before paying a program deposit?",
+      "answer": "Verify your intended state, your credential route and the specific program’s ability to provide recognized experience. For family medicine, work back from the training and license requirements and find the point where paid residency begins. For direct-entry midwifery, confirm the program’s supervised placements, who signs those experiences and whether NARM’s MEAC transition affects your cohort. If relocating matters to you, repeat the licensing check for the second state before treating an initial license as portable."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work-and-pay",
+      "title": "Occupations and employee wage tables",
+      "links": [
+        {
+          "label": "O*NET family medicine tasks",
+          "href": "https://www.onetonline.org/link/details/29-1215.00"
+        },
+        {
+          "label": "O*NET Midwives tasks and aliases",
+          "href": "https://www.onetonline.org/link/details/29-9099.01"
+        },
+        {
+          "label": "O*NET Nurse Midwives classification",
+          "href": "https://www.onetonline.org/link/summary/29-1161.00"
+        },
+        {
+          "label": "BLS May 2025 occupation profiles",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm",
+          "note": "Indexed occupations 29-1215 and 29-9099."
+        },
+        {
+          "label": "Family medicine national wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/29-1215.00",
+          "note": "United States, May 2025 BLS data, full annual table."
+        },
+        {
+          "label": "Residual wage percentiles displayed for Midwives",
+          "href": "https://www.onetonline.org/link/localwages/29-9099.01",
+          "note": "Healthcare Practitioners and Technical Workers, All Other."
+        },
+        {
+          "label": "BLS OEWS FAQ on wage inclusions and exclusions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "title": "Training, regulatory scope and credentialing",
+      "links": [
+        {
+          "label": "BLS physician training and work setting",
+          "href": "https://www.bls.gov/ooh/healthcare/physicians-and-surgeons.htm"
+        },
+        {
+          "label": "ACGME family medicine program requirements",
+          "href": "https://www.acgme.org/specialties/family-medicine/program-requirements-and-faqs-and-applications/"
+        },
+        {
+          "label": "ABFM initial training requirements",
+          "href": "https://www.theabfm.org/become-certified/initial-training-requirements/"
+        },
+        {
+          "label": "AAFP pregnancy, perinatal and newborn care policy",
+          "href": "https://www.aafp.org/about/policies/maternal-child-care"
+        },
+        {
+          "label": "California Licensed Midwife practice and transfer requirements",
+          "href": "https://www.mbc.ca.gov/Licensing/Licensed-Midwives/Practice-Information/default.aspx"
+        },
+        {
+          "label": "California Licensed Midwife applications",
+          "href": "https://www.mbc.ca.gov/Licensing/Licensed-Midwives/apply/"
+        },
+        {
+          "label": "Washington CPM state licensure route",
+          "href": "https://app.leg.wa.gov/wac/default.aspx?cite=246-834-066"
+        },
+        {
+          "label": "NARM MEAC transition information",
+          "href": "https://info.narm.org/article/88-meac-transition-public-faq"
+        }
+      ]
+    },
+    {
+      "id": "workflow-and-offers",
+      "title": "Handoffs, reimbursement and offer review",
+      "links": [
+        {
+          "label": "AIM Postpartum Discharge Transition bundle",
+          "href": "https://saferbirth.org/psbs/postpartum-discharge-transition/"
+        },
+        {
+          "label": "AAFP physician compensation terms",
+          "href": "https://www.aafp.org/life-and-career/salary-and-satisfaction/comparing-physician-compensation"
+        },
+        {
+          "label": "Washington Apple Health birth billing guide",
+          "href": "https://www.hca.wa.gov/assets/billers-and-providers/planned-home-births-bg-20261001.pdf",
+          "note": "October 2026, definitions and facility fee guidance."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        },
+        {
+          "label": "Microsoft Dragon Copilot draft clinical documentation",
+          "href": "https://learn.microsoft.com/en-us/industry/healthcare/dragon-copilot/about"
+        },
+        {
+          "label": "Microsoft Dragon Copilot clinical document editing and review",
+          "href": "https://support.microsoft.com/en-gb/dragon-copilot/physicians/create-clinical-documents"
+        }
+      ]
+    }
+  ]
+}

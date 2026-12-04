@@ -1,0 +1,589 @@
+{
+  "pairId": "agents-and-business-managers-of-artists-performers-and-athletes-vs-fine-artists-including-painters-sculptors-and-illustrators",
+  "locale": "zh-TW",
+  "title": "藝術經紀人 vs 視覺藝術家與插畫創作者：談展售條件，還是做出作品",
+  "shortTitle": "藝術經紀人 vs 視覺藝術家與插畫創作者",
+  "description": "畫廊想同時寄售原作、把圖印成商品，你會先談授權和分帳，還是先確認圖怎麼交？比較臺灣藝術經紀人、藝術家與插畫創作者的工作、收入與合作權限。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "畫廊看上一張畫，說想掛著賣，也想印到提袋上。你比較想算展售及商品各怎麼談，還是會拿起紙筆想構圖、用色和交給印刷的圖檔？藝術經紀人把機會整理成權利人能決定的條件；視覺藝術家與插畫創作者做出可交付的造形、圖稿或原作。兩邊都要看合約，經紀靠談判及追約，創作者靠作品及交付品質。",
+    "roleA": {
+      "badgeTitle": "藝術經紀人",
+      "riasecLabel": "何倫 ESC",
+      "aliases": "藝術經紀人、畫廊經紀、表演藝術經紀；運動經紀另有場域規則",
+      "keywords": "展覽洽談、檔期、著作利用、佣金結算"
+    },
+    "roleB": {
+      "badgeTitle": "視覺藝術家與插畫創作者",
+      "riasecLabel": "何倫 ARI",
+      "aliases": "藝術家、畫家、雕塑創作者、插畫家",
+      "keywords": "媒材、作品圖檔、展售及委託完稿"
+    },
+    "interviewBoundaryTitle": "給合作方問一個能看到證據的問題",
+    "interviewBoundaryQuestions": [
+      "經紀工作遇延長展期或另做商品時，誰有權談折扣、同意授權或代收款？",
+      "創作遇到完稿後再加社群版或包裝檔時，原委託如何定稿，到哪一步要重新報價？"
+    ],
+    "riasecBoundaryNote": "經紀向量前三為企業、社會、事務，視覺創作為藝術、實作、研究。相似興趣可以在兩邊發揮；能否獨立做構圖或取得合法授權，仍看具體作品與實務。"
+  },
+  "topology": {
+    "title": "作品從工作室到牆上，兩邊各交三份東西",
+    "summary": "原作展出、委託新圖及圖像後續利用，可拆成三件合作。畫廊要知道可以承諾什麼，創作者要知道各交哪個版本。演出與職業球員經紀也談權限與排程，但不能沿用視覺作品的寄售條件。",
+    "ariaLabel": "左由經紀查授權、提出條件、結算，右由創作者試作、完稿、交接，中間往返合作規格和作品清單。",
+    "leftZoneTitle": "經紀把合作與收益談清楚",
+    "leftSteps": [
+      {
+        "title": "查可談的範圍",
+        "detail": "先看專屬或非專屬授權、期間及地區，列既有合作、哪些作品可展，誰可代簽或代收。"
+      },
+      {
+        "title": "把條件寫進比較",
+        "detail": "整理展期、寄售價、佣金、費用分攤與收款節點。對方加印提袋時把新媒介列出，再送權利人確認。"
+      },
+      {
+        "title": "追展售到結算",
+        "detail": "對照寄售清冊、作品狀況報告和結算單。留賣出、未售退還與需追付款三種狀態。"
+      }
+    ],
+    "centerZoneTitle": "經紀約與創作規格一起對",
+    "upperBridge": {
+      "title": "經紀交給創作者",
+      "line1": "把活動簡報、尺寸、媒介與期限列清",
+      "line2": "標出要由權利人核准的新增使用"
+    },
+    "lowerBridge": {
+      "title": "創作者交給經紀",
+      "line1": "作品圖檔、版號與授權指示一起交",
+      "line2": "可公開檔和保留的工作檔分開"
+    },
+    "rightZoneTitle": "創作者把點子做成可交付的作品",
+    "rightSteps": [
+      {
+        "title": "確認題目",
+        "detail": "畫家或雕塑家先定媒材、展牆或底座限制；委託插畫先確認畫面範圍和使用情境。"
+      },
+      {
+        "title": "版本逐步定稿",
+        "detail": "從草圖、色稿或小模型確認方向，把回饋對回版本與核對點，再做正式作品或完稿。"
+      },
+      {
+        "title": "交件與留底",
+        "detail": "整理原作尺寸、正背面或多角度圖，核姓名標示；要給印刷或網頁時分不同檔案規格。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七個差異，從交什麼看到怎麼被考核",
+    "summary": "先看五列判斷要不要做談判和作品交接，展開其餘 2 列查看入行作品與收款週期。",
+    "roleAColumn": "藝術經紀人",
+    "roleBColumn": "視覺藝術家與插畫創作者",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合入行作品與收款週期",
+    "rows": [
+      {
+        "id": "outputs",
+        "dimension": "核心交付物",
+        "roleA": "展售提案、檔期與合作條件、寄售清冊及結算單。開展有曝光並不等於帳結完，還要能查每件作品的交件、退還和買家款項狀態。",
+        "roleB": "繪畫、雕塑原作或插畫完稿，附尺寸、材料、版號及作品圖檔。委託工作可交草圖選案和修改過程；自主創作則用系列作品與創作說明交代脈絡。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "工作場域與合作方",
+        "roleA": "經紀畫廊對接藝術家與藏家，表演經紀對接活動主辦與演出者；運動經紀牽涉球團與商業合作。談約時核心是代表誰，該職缺做不到場代辦也要明說。",
+        "roleB": "獨立工作室可展售或承接委託，插畫可受聘於品牌與設計工作室，也可按案交稿。雕塑比平面圖多一層實物搬運與現場尺寸，應看支援人力和驗收安排。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具與材料",
+        "roleA": "用行事曆規劃展期、試算表對佣金、寄售清冊定位每件原作、作品狀況報告記裝裱和交接。發版前還須能對出談判紀要、合約及各組修改。",
+        "roleB": "用畫材、數位筆、Illustrator 或 Photoshop 視案製作，整理圖層、畫板及交付檔。立體作品要拍不同角度，命名能對上尺寸或版本，完稿前別省掉實際使用尺寸的確認。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "真實工作環境與勸退代價",
+        "roleA": "展前追裝裱、運送和行程，開幕還要與畫廊、媒體或買方說明。最耗心力的是把折扣、延遲與未收款說清楚而不破壞關係。面談可查夜間或週末活動由誰輪值。",
+        "roleB": "出圖與修稿要能長時間專注，畫作裝裱、雕塑移動與布展還會有搬運和站立的成本。接案空檔須安排自我推廣，碰到修改沒有收斂時，時間可能多耗在界定哪一版算定稿。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "核准與著作使用",
+        "roleA": "能先詢問、談候選條件，也可能被書面授權代簽或代收；須按有效期間、對象、金額及媒介核授權。展售亦須分原作轉手、圖像宣傳及商品複製的權利。",
+        "roleB": "可確認作品內容、版本與技術限制。原作交件、交圖供展期宣傳及同意下游商用，需要按各自的權利和約定判斷；創作者若為受僱，還要先確認權利歸屬。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行作品",
+        "roleA": "展務、經紀助理或藝文企劃可先展示一份展售流程及對帳表。寫出怎樣將創作者的條件放進合約提案，比只有一張活動照片更能看出合作能力。",
+        "roleB": "用完整系列或委託作品集展示題意、技法、修改與輸出。可以拿同一幅自製圖做螢幕版及印刷版，解釋為什麼兩種檔案規格不同。",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "工作與收款週期",
+        "roleA": "先拿到可洽談授權，到簽約、展出、收款與分帳可能分幾個月。若收入跟實際收款連動，還要知道逾期、退件或折扣時，誰能重談條件。",
+        "roleB": "自主創作可能先付材質、印製或工作室費，售出後才有回收；委託可分草稿、完稿和驗收收款。更改需求時，加入一個查核點比提早交可編輯檔更能控制返工。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "原作可以寄售，畫廊又來問能不能印提袋",
+    "summary": "情境模擬裡有兩份交付，同一件原作交畫廊寄售，另將縮圖用於展期官網。商品用途來得晚，經紀先盤點條件，藝術家檢查要交的檔案與權利是否吻合。",
+    "triggerLabel": "畫廊新增需求：",
+    "triggerBody": "第二版報價的原作售價新臺幣 12,000 元，成交且實收才按售價收 25% 佣金。已同意展期官網標姓名用縮圖。畫廊再問能否印提袋，要含可編輯圖層的檔案，藝術家尚未同意。",
+    "triggerCaveat": "本案約定藝術家是權利人且核准新增使用，經紀人僅可依書面確認回覆畫廊。佣金數字為紙上設定。",
+    "rows": [
+      {
+        "stage": "分開展售與使用範圍",
+        "roleLabel": "藝術經紀人",
+        "tone": "roleA",
+        "verifiedFacts": "第二版已列原作及官網縮圖；商品、數量和供貨期尚未納入。",
+        "openGaps": "提袋印量、通路、使用期與額外費用尚待詢問。",
+        "actionAndApproval": "經紀先彙整新條件，藝術家核准後才由經紀回覆。保留原展售版本。"
+      },
+      {
+        "stage": "確認哪一份檔可交",
+        "roleLabel": "視覺藝術家與插畫創作者",
+        "tone": "roleB",
+        "verifiedFacts": "只有展期官網縮圖和姓名標示已同意。可用較小尺寸輸出，原畫與圖層原檔另留存。",
+        "openGaps": "提袋圖面是否需要重新完稿，待用途及印刷需求確認。",
+        "actionAndApproval": "藝術家核對獲准的縮圖版，依通知交付。要加印時另看圖樣、版次與媒介。"
+      },
+      {
+        "stage": "付款與宣傳各自對帳",
+        "roleLabel": "藝術經紀人",
+        "tone": "roleA",
+        "verifiedFacts": "原作若按第二版全額成交實收，佣金為 3,000 元，藝術家款為 9,000 元。",
+        "openGaps": "尚未成交，沒有可入帳的分帳款。",
+        "actionAndApproval": "經紀依合約追查實收後，才確認結算單。宣傳照的期限與姓名標示另核。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "原展如期進行，新增使用另有確認才交",
+    "recoveryAcceptanceCriteria": "經紀留存寄售與原授權版本，畫廊可依核准程序接收原作及展期官網縮圖。提袋待權利人書面確認媒介、數量、地區、期間與交付檔後才交。成交另按入帳憑證結算。",
+    "defenseLayerNote": "原作的實物、官網的縮圖、商品的圖像授權可有不同條件。同一份清單把三者分列，讓進場及交檔不被新需求全部卡住。"
+  },
+  "payAndCerts": {
+    "title": "問收入要分三種錢，再看哪一類資格有用",
+    "summary": "經紀可以受僱、委任或按案計酬。視覺創作者也可能領固定月薪、收一筆委託稿費、或等作品售出再分。先確認合約，再談錢怎麼進來。",
+    "salaryHeading": "勞動部調查資料能讀到哪一層",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本表 3 列全時受僱員工，表 19 分藝術、娛樂及休閒服務業及其子業，另查表 12 出版影音及資通訊業。三表同採 114 年 7 月新臺幣經常性薪資，未各自發布藝術經紀人和狹義視覺藝術家或插畫家的專列。表中的演員與配音員是表演職；設計大類或行業彙總也無法當這兩個單一職名數值。兩者在這組公開表沒有兩套可比數，不能算同地同級差額。自營創作與委任分帳亦不在該全時受僱分母。\n\n經紀受僱可拆本薪、固定給付與抽成；委任可約定月費或依實收結算。佣金要先釐清折扣、稅費、運輸及退件是否先扣。藝術家可收件價、委託製作費或授權費，三筆可能分開，也可能在書面談成包案；材料、工作室、裝裱及運送由誰出會影響實收。受僱固浮比與承攬給付條件都以手上的書面約定為準。\n\n比較同城同級受僱職缺，先列保證年額、職務津貼、達標獎金和固定支出。比較接案則用預估實收減自付媒材、製作和行政成本，再除投入時數；把預付款、驗收、售後分帳和收不到款的月份列明。還在談的展售價不是到帳，也別用業別七月薪資推估一整年的作品收入。",
+    "certs": [
+      {
+        "name": "著作權歸屬與新增授權",
+        "officialScope": "著作權法分受僱職務著作、出資委託及授權。委託可約定著作人與著作財產權歸屬；授權約定不明處依法推定未授權。",
+        "workplaceBoundary": "創作者先確認享有哪一權利；經紀若被授權對外處理，仍須照媒介、地域及期間。單次展出與長期商品印製可各自簽。",
+        "verificationTips": "看誰有權簽、能不能再授權、交原始檔是否為契約義務，以及作品集可怎麼用。",
+        "officialLinks": [
+          {
+            "label": "著作權法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017",
+            "note": "受僱、委託及授權規定"
+          }
+        ]
+      },
+      {
+        "name": "視覺藝術經紀的契約授權",
+        "officialScope": "文化部承攬暨委任指導原則提供經紀授權與藝術創作的簽約提醒。委任或承攬依實際工作關係認定，不能只看契約標題。",
+        "workplaceBoundary": "經紀人有無代簽、可否收款、以及能否答應獨家展售，都由當事人約定及適用規則決定。藝術家投徵件則看主辦當次資格及作品規格。",
+        "verificationTips": "索閱已同意的授權版本；把可談、可簽和可收款的界線分列。",
+        "officialLinks": [
+          {
+            "label": "文化部文化藝術工作者承攬暨委任指導原則",
+            "href": "https://file.moc.gov.tw/Download.ashx?n=5paH5YyW6Jed6KGT5bel5L2c6ICF5om%2F5pSs5pqo5aeU5Lu75aWR57SE5LmL5oyH5bCO5Y6f5YmHLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDg5L3JlbGZpbGUvMTE0NzUvMTYzMzAzLzI1ZjkyODk1LWEyZWEtNDUyZC05OTAwLTk0MmExMzk5OTUzNi5wZGY%3D",
+            "note": "指導原則及附件"
+          }
+        ]
+      },
+      {
+        "name": "中華職棒球員經紀認證",
+        "officialScope": "中華職棒球員工會與聯盟建立經紀認證制度，主管機制及年度認證由工會官方資料核對。",
+        "workplaceBoundary": "對象是該職棒制度下的經紀服務。求職時如果實際要代理球員，就要進一步核當期適用的身分或單位認證；藝人或藝術展售的授權另看各自契約。",
+        "verificationTips": "核對當期經紀人或公司名單、業務範圍和球員委任書。",
+        "officialLinks": [
+          {
+            "label": "中華職棒球員工會認證制度",
+            "href": "https://tpbpa.org/%E7%90%83%E5%93%A1%E5%B7%A5%E6%9C%83%E6%A5%AD%E5%8B%99/%E7%B6%93%E7%B4%80%E4%BA%BA%E8%AA%8D%E8%AD%89%E5%88%B6%E5%BA%A6/",
+            "note": "職棒經紀規章及認證資訊"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "先問收款表上有哪三種必填欄",
+    "interviewChecklistQuestions": [
+      {
+        "label": "佣金基礎",
+        "question": "佣金按簽約價、實收款或扣除支出後的金額，哪一種？若折扣或退款如何更正？"
+      },
+      {
+        "label": "成本歸屬",
+        "question": "框裝、作品運輸、網站素材與撤展，哪些由我支出，哪些可申請核銷？"
+      },
+      {
+        "label": "付款條件",
+        "question": "啟動、定稿、驗收或銷售後何時付款？新增用途和稿件修改各按什麼條件收費？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "公開文件可練習",
+    "title": "四週做出經紀與創作各自能展示的作品",
+    "summary": "閱讀文化部和國美館的公開 PDF 即可準備。使用自訂資料和你能合法處理的作品，不提交徵件、不聯絡畫廊；四週完成可交換檢視的桌面作品。",
+    "tracks": [
+      {
+        "id": "operations",
+        "tone": "roleA",
+        "title": "藝術經紀人",
+        "badge": "藝術經紀",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "看文化部經紀授權檢核表，為一位自訂藝術家寫一頁授權地圖。至少具體寫出兩種可談的利用、一道簽核和一項保留給作者的權利。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀國美館公開徵件簡章，做三件作品的寄售清冊。欄位包括媒材、尺寸、版號、包裝狀況和展後去向，找同學任取一筆查得回作品圖。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "按藝創工會公開的藝術經紀合約範本說明，自製一頁分帳表。列原價、折扣、費用與佣金算法，讓別人重算一件售出和一件退回。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "用文化部指導原則的經紀授權欄，寫一頁新增利用協商。指出兩項待釐清、兩項已定、誰核准和有效期限。附一張模擬結算與版本紀錄。"
+          }
+        ]
+      },
+      {
+        "id": "sourcing",
+        "tone": "roleB",
+        "title": "視覺藝術家與插畫創作者",
+        "badge": "視覺創作",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "看國美館同屆簡章的作品檔案和類別規格，從自製草圖選一件，做一頁尺寸、媒材、技法及三張流程照的作品說明，圖號可逐一對照。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀藝術創作契約的交件與修改，為一幅新插畫做兩張構圖和一張定色試樣。寫出委託版本、兩次修改的效果及一項沒有採納的理由。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "用 Illustrator 公開匯出指南或紙上格式對照表練交付，同件作品分展示預覽及印刷用途，記版號、用途、作者姓名與可編輯原檔保管人。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "用文化部契約檢核表做個人作品授權說明。給同學看後，請他指出自介、預覽圖、原作價與商用權限各在哪裡；找不到的欄位補上。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你願意反覆做的是哪一類工作",
+    "summary": "先挑能交出的能力，再選可接受的工作條件。向合作方核實至少一件作品或合約，不僅用社交或審美偏好猜。",
+    "skillsHeading": "我手上有的工作證據",
+    "skillsOptions": [
+      {
+        "id": "terms",
+        "track": "roleA",
+        "label": "能把合作邀請拆成可談條件",
+        "summary": "分清原作寄售、縮圖宣傳及印製，寫明每件事需核准的理由。",
+        "interviewQuestions": [
+          "實務上誰審一次跨媒介授權？"
+        ]
+      },
+      {
+        "id": "ledger",
+        "track": "roleA",
+        "label": "能照合約算分帳與時點",
+        "summary": "用同一筆交易寫收款、佣金、費用及匯給藝術家的金額。",
+        "interviewQuestions": [
+          "合作取消或尚未收款時，結算如何處理？"
+        ]
+      },
+      {
+        "id": "finish",
+        "track": "roleB",
+        "label": "能用可核對版本交作品",
+        "summary": "作品編號、尺寸、圖檔、色稿和定稿可互相對回。",
+        "interviewQuestions": [
+          "版面比例及交稿格式由誰確認？"
+        ]
+      },
+      {
+        "id": "materials",
+        "track": "roleB",
+        "label": "能說明為什麼選這份材料",
+        "summary": "示範造形原理或畫稿流程，讓他人了解工時和裝裱限制。",
+        "interviewQuestions": [
+          "稿件定稿後的改動如何重訂時程？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我接受的工時、回款與工作地點",
+    "conditionsOptions": [
+      {
+        "id": "opening",
+        "track": "roleA",
+        "label": "能接受開展、對外協調與追款",
+        "summary": "如果週末開幕、搬運到場和多方臨時變更同時發生，要有權責和備援。",
+        "interviewQuestions": [
+          "工作週期何時需要週末出席，是否有代理？"
+        ]
+      },
+      {
+        "id": "repeat",
+        "track": "roleB",
+        "label": "能接受多輪修改與獨立工作",
+        "summary": "有時要自行打底並與客戶多次確認，設好上限與交付節點。",
+        "interviewQuestions": [
+          "多一次改稿如何核價與延期？"
+        ]
+      },
+      {
+        "id": "space",
+        "track": "roleB",
+        "label": "材料、工作室與物流可負擔",
+        "summary": "紙上創作、室內繪畫和大型作品的設備和運輸負擔不同。",
+        "interviewQuestions": [
+          "作品運送、倉放及退回由哪方負責？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請拿一件近期合作說明核准、開展或驗收、收款三個時間點。"
+    ],
+    "crossTrackNote": "創作者自行談合作時，也在做一部分經紀工作。比較兩條路時，把創作或客戶管理各類工作真正占用的時間記下。",
+    "offlinePrintHint": "作品和條件各圈一條，面談時帶一個可展示的檔案或清單。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：一幅畫能掛、能放網站，也能印提袋嗎？",
+    "summary": "任選一軌。先依離線卡寫下你會確認的版本、誰答覆及接下來交什麼。用紙筆，不對外聯絡；完成後才展開樣答。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開契約欄位：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "文化部指導原則與經紀授權檢核表",
+        "href": "https://file.moc.gov.tw/Download.ashx?n=5paH5YyW6Jed6KGT5bel5L2c6ICF5om%2F5pSs5pqo5aeU5Lu75aWR57SE5LmL5oyH5bCO5Y6f5YmHLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDg5L3JlbGZpbGUvMTE0NzUvMTYzMzAzLzI1ZjkyODk1LWEyZWEtNDUyZC05OTAwLTk0MmExMzk5OTUzNi5wZGY%3D#page=15",
+        "note": "可看經紀授權欄。下列金額、報價條件和角色權限為情境模擬。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "第二版報價寫一件原作寄售價新臺幣一萬二千元，若按價成交且實收，以實收售價四分之一計佣金。現在未成交。另一欄寫展期官網可放標示姓名的縮圖。畫廊另問能否印提袋，並索取含可編輯圖層的檔案，藝術家尚未同意。\n\n藝術家是權利人，核可新增利用後，經紀人才可書面回覆。藝術家可依進件通知交已同意的官網縮圖，原檔自行留存。把原作、縮圖、商品和可編輯原檔分開定位。",
+    "taskA": {
+      "title": "A 軌｜經紀人寫報價與轉呈",
+      "instruction": "重算按價成交且實收時的佣金和藝術家款；保留尚未成交，寫給畫廊的待確認問題，不先答應提袋。"
+    },
+    "taskB": {
+      "title": "B 軌｜藝術家寫交件清單",
+      "instruction": "寫哪份圖可交、要保留哪個檔案，並列商品案待確認的兩個使用條件。用一行說明誰確認後才回覆。"
+    },
+    "rubricTitle": "用版本、權限與交付逐一核對",
+    "rubricHeading": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，共用兩項加本軌兩項，四項符合即可。交件前先確認用途與版本。",
+    "rubricItems": [
+      "共用：寫出第二版；官網縮圖附姓名，印提袋尚未同意。",
+      "共用：藝術家核准新增授權，經紀依書面確認後回覆畫廊。",
+      "A軌：佣金三千元、藝術家款九千元，金額仍是未成交前的試算。",
+      "A軌：為提袋新增用途留一項待問條件，未給同意。",
+      "B軌：可交展期官網的縮圖，保留有圖層原檔。",
+      "B軌：商品印製至少兩項待確認條件，分列並待核。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "第二版原作售價一萬二千元若全數實收，四分之一佣金三千元，藝術家款九千元。目前未成交，只能試算。展期官網照約用具姓名標示的縮圖；提袋尚未同意，我會先向畫廊確認印製數量。新增使用由藝術家書面核准，經紀確認後才對畫廊回覆。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "依第二版交付一份適用展期官網、附姓名的縮圖，自己保留含可編輯圖層的原檔。寄售原作與商品圖分列。提袋尚未授權，請先補印製數量和銷售地區，確認是否需要另做圖樣。由我這位藝術家書面確認新的使用條件，再由經紀依核准範圍回覆畫廊。"
+  },
+  "tools": {
+    "title": "依你要確認的下一件事選工具",
+    "summary": "作品、合作條件和工作環境各有可用入口，先挑最不確定的一條。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "想探索",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "先辨識你願意長做的活動",
+        "description": "在創作、表達、協商與市場整理中選出吸引你的活動，再檢視一份實際工作。",
+        "purposeHint": "還沒決定要找哪類職務。",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核條件",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "檢查合作及獨立作業的偏好",
+        "description": "整理想要的工作方式，再回到活動尖峰、接案空檔和獨立修稿的限制。",
+        "purposeHint": "有方向，想比實際條件。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "手上有兩案",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "換成你要投的兩份職務",
+        "description": "例如比較視覺藝術和其他創意方向，打開並各選一個職業。",
+        "purposeHint": "想換一對並列。",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "帶入面談",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "把授權或作品集變成面談題",
+        "description": "記下想看的一份合約或完稿、可接受的工時，再保留下一個詢問。",
+        "purposeHint": "已有對象，想留行動。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "看兩份固定職業檔案",
+    "profileLinks": [
+      {
+        "label": "藝人、表演者與運動員經紀人職業檔案",
+        "href": "/zh-TW/career/jobs/agents-and-business-managers-of-artists-performers-and-athletes"
+      },
+      {
+        "label": "視覺藝術家與插畫創作者職業檔案",
+        "href": "/zh-TW/career/jobs/fine-artists-including-painters-sculptors-and-illustrators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "core",
+      "question": "藝術經紀人一定要會畫畫或做雕塑嗎？",
+      "answer": "應徵藝術經紀先要能說懂作品、辨認適合的合作和釐清契約，而作品技法可由藝術家說明。會辨媒材、尺寸和運送風險能幫你把展售條件談妥。創作者走另一種專業，應把原作、完稿或製作方法整理成可查的成果。"
+    },
+    {
+      "id": "pay",
+      "question": "藝術家和經紀人怎麼核聘書或分帳條件？",
+      "answer": "先確定每筆錢何時可請領。經紀側列固定月薪或月費、成交佣金與是否等收款；創作者列製作費、授權費與作品分成，比例以書面條件為準。受僱定級可查是否能負責完整展售、授權或從草稿到正式完稿；避開只做社群轉貼卻碰不到談判、或一直重畫卻得不到驗收的職缺。比較同城同級時對齊保障年額、分帳基礎、非給薪時數及工作室和展售支出。"
+    },
+    {
+      "id": "commission",
+      "question": "給畫廊展售原作，對方就能用圖販售商品嗎？",
+      "answer": "先查雙方的書面授權。實物寄售可只允許展出和出售原作，網站縮圖、目錄、商品印製可以各有用途和期間。著作權約定不明的授權範圍依法推定未授權；新增用途由有權同意者核定，經紀按代理權限回覆。"
+    },
+    {
+      "id": "entry",
+      "question": "作品集需要同時有畫作、雕塑和插畫嗎？",
+      "answer": "可先選一種想接的合作做作品集。找畫廊可交同系列的原作圖與尺寸，想做委託插畫則寫清簡報、草圖、回饋、完稿和對應用途。雕塑要看不同角度和擺放後尺寸，避免只用一張正面照讓對方猜展場條件。"
+    },
+    {
+      "id": "sports",
+      "question": "接過畫廊的經紀案，就能直接代理職棒球員嗎？",
+      "answer": "先看對方是不是該職棒經紀認證制度適用的球員。職棒工會官方資料有認證制度，當期的資格及授權需另核；藝術家展售契約和演出授權仍各有自己的工作內容。視覺藝術案子的交付履歷只能證明藝術經紀的經驗。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年經紀和插畫可以把哪些工作交給自動化或 AI？",
+      "answer": "可先加速版本整理和早期色彩變化。Illustrator 的生成式重新上色適用於選定的彩色向量圖稿，輸出仍要由創作者驗色、核風格及追查素材權利；交付前可用工作區域匯出分出所需格式。經紀可用試算表重算佣金，授權保留與折扣承諾由有權的人決定，保留已核對的契約和原始款項紀錄。"
+    },
+    {
+      "id": "license",
+      "question": "需要某張證照才能應徵視覺藝術家或插畫工作嗎？",
+      "answer": "先看作品要求及這次合作的資格條件。公開徵件依簡章判讀參加條件與交件規格；插畫職缺看作品集、使用軟體與完稿經驗。與他人聯名、委託或受僱時查著作權及交付範圍，這些比把任何單一證明當全業門檻更貼近實際。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "實際展售與創作",
+      "links": [
+        {
+          "label": "台北畫廊給藝術家的合作說明",
+          "href": "https://www.neverland.gallery/pages/for-artists",
+          "note": "Neverland Gallery 公開條件；只支持單一畫廊安排。"
+        },
+        {
+          "label": "現代畫廊藝術家徵件辦法",
+          "href": "https://smagtw.org/documents/ArtistApplication.pdf",
+          "note": "作品和展歷欄位；該畫廊徵件條件。"
+        },
+        {
+          "label": "微光群島插畫與商品徵才",
+          "href": "https://www.104.com.tw/company/1a2x6bnisc?jobsource=apply_analyze",
+          "note": "Procreate、Photoshop、印刷完稿與作品集樣本。"
+        },
+        {
+          "label": "國立臺灣美術館全國美術展徵件簡章",
+          "href": "https://event.culture.tw/userFiles/NTMOFA/DownloadFile/01/55053/01/55053_00_303790.pdf",
+          "note": "115 年版，作品檔和送件規格。"
+        },
+        {
+          "label": "藝術銀行常設徵件與購藏",
+          "href": "https://artbank.tfaf.org.tw/acquisition",
+          "note": "文化部計畫執行方的徵件與購藏說明。"
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "合約、授權與工作制度",
+      "links": [
+        {
+          "label": "文化部承攬暨委任契約指導原則",
+          "href": "https://file.moc.gov.tw/Download.ashx?n=5paH5YyW6Jed6KGT5bel5L2c6ICF5om%2F5pSs5pqo5aeU5Lu75aWR57SE5LmL5oyH5bCO5Y6f5YmHLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDg5L3JlbGZpbGUvMTE0NzUvMTYzMzAzLzI1ZjkyODk1LWEyZWEtNDUyZC05OTAwLTk0MmExMzk5OTUzNi5wZGY%3D",
+          "note": "經紀及創作的適用範圍、契約性質、公開附件。"
+        },
+        {
+          "label": "藝創工會藝術經紀合約範本",
+          "href": "https://artcreator.tw/?page_id=10034",
+          "note": "114年2月4日版本說明。"
+        },
+        {
+          "label": "著作權法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017",
+          "note": "著作人、委託、權利讓與及著作授權。"
+        },
+        {
+          "label": "中華職棒球員工會經紀認證制度",
+          "href": "https://tpbpa.org/%E7%90%83%E5%93%A1%E5%B7%A5%E6%9C%83%E6%A5%AD%E5%8B%99/%E7%B6%93%E7%B4%80%E4%BA%BA%E8%AA%8D%E8%AD%89%E5%88%B6%E5%BA%A6/",
+          "note": "限該職棒制度，查當期名單及規章。"
+        }
+      ]
+    },
+    {
+      "id": "pay-and-tools",
+      "title": "薪調及工具能力",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查合訂本",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "114年資料，表3、12、19；兩職均沒有精確列。"
+        },
+        {
+          "label": "Adobe Illustrator 生成式重新上色",
+          "href": "https://helpx.adobe.com/tw/illustrator/desktop/use-generative-ai/recolor-artwork-with-generative-recolor.html",
+          "note": "彩色向量圖稿的重新上色功能。"
+        },
+        {
+          "label": "Adobe Illustrator 螢幕工作區域匯出",
+          "href": "https://helpx.adobe.com/tw/illustrator/desktop/save-and-export/export-files-to-different-formats/export-artboards-and-assets-for-screens.html",
+          "note": "畫板／圖形的多格式、比例匯出。"
+        }
+      ]
+    }
+  ]
+}

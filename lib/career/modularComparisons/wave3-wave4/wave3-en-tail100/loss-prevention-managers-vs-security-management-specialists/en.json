@@ -1,0 +1,605 @@
+{
+  "pairId": "loss-prevention-managers-vs-security-management-specialists",
+  "locale": "en",
+  "title": "Loss Prevention Managers vs. Security Management Specialists: When Is the Returns Counter Ready?",
+  "description": "Compare reconciling retail losses with reviewing physical security and site procedures, including U.S. wage limits, credentials and paper exercises.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A store is preparing to open a temporary returns counter. The stock records disagree by one unit, and the site review has yet to confirm the new layout. The loss prevention manager wants a reliable count, a documented reason for the variance and a named owner for correction. The security management specialist wants a physical site review with the relevant procedures and approvals documented. Both can work on the same opening, but the operations leader still needs two different pieces of evidence before approving it.\n\nCompare the inventory and retail control responsibilities with site and program governance across the employers you are considering.",
+    "roleA": {
+      "badgeTitle": "Loss Prevention Managers",
+      "riasecLabel": "Holland CEI",
+      "aliases": "Loss prevention manager, retail asset protection manager where assigned",
+      "keywords": "Cycle count, point-of-sale return record, inventory variance, adjustment authority"
+    },
+    "roleB": {
+      "badgeTitle": "Security Management Specialists",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Security management specialist, physical security specialist where assigned",
+      "keywords": "Risk register, site review, corrective action, approval record"
+    },
+    "interviewBoundaryTitle": "Ask which record you would own",
+    "interviewBoundaryQuestions": [
+      "Which role verifies stock counts, can post adjustments and follows recurring discrepancies across stores?",
+      "Who approves a site safeguard or procedure, and whose evidence closes the review?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe work interests. Job authority, licensing and suitability for a specific duty require independent checks."
+  },
+  "topology": {
+    "title": "Two reviews can share a deadline",
+    "summary": "The stock discrepancy and the site review each need a confirmed source and a named decision owner.",
+    "ariaLabel": "Three-step inventory and site governance loops joined by an opening review",
+    "leftZoneTitle": "Inventory control",
+    "leftSteps": [
+      {
+        "title": "Check the discrepancy",
+        "detail": "Read the cycle count, approved point-of-sale return record and stock ledger. Preserve source versions and separate a discrepancy from its possible cause."
+      },
+      {
+        "title": "Assign verification",
+        "detail": "Ask the assigned inventory team to verify the count. Record who can approve a correction and who can make a change to the ledger."
+      },
+      {
+        "title": "Follow the corrective action",
+        "detail": "Review the revised record under the same rules. Log what changed, who completed it and who will review whether the issue returns."
+      }
+    ],
+    "centerZoneTitle": "Operating approval",
+    "upperBridge": {
+      "title": "Inventory to site",
+      "line1": "Share verified operational impact.",
+      "line2": "Keep any outstanding count issue explicit."
+    },
+    "lowerBridge": {
+      "title": "Site to inventory",
+      "line1": "Share review status and next decision owner.",
+      "line2": "Opening approval remains with the authorized operations lead."
+    },
+    "rightZoneTitle": "Physical security governance",
+    "rightSteps": [
+      {
+        "title": "Review the requirement",
+        "detail": "Read the approved site plan, procedure or risk register. Identify which part of a proposed change has yet to be reviewed."
+      },
+      {
+        "title": "Document a recommendation",
+        "detail": "State the supporting evidence, unresolved constraints and approval needed. Assign each requirement to a person who can close it."
+      },
+      {
+        "title": "Verify and report",
+        "detail": "Check whether the approved change was recorded and reviewed. Submit evidence and limits before the sponsor accepts or closes the review."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind two prevention titles",
+    "summary": "The first five rows cover the job, its materials and work conditions. The remaining three cover entry, metrics and crossover.",
+    "roleAColumn": "Loss Prevention Managers",
+    "roleBColumn": "Security Management Specialists",
+    "expandButtonLabel": "Show 3 more: Entry routes, How performance is reviewed and Shared projects",
+    "collapseButtonLabel": "Hide Entry routes, How performance is reviewed and Shared projects",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Main deliverable",
+        "roleA": "A reconciled or explicitly unresolved stock exception, approved adjustment record if needed, and corrective action that store or distribution teams can follow. The role can also own training and audit follow-up. Clear records prevent a mismatch from turning into an unsupported allegation.",
+        "roleB": "A site risk review, recommendation, and documented verification of an approved procedure or safeguard. A sponsor needs enough information to decide whether remediation is complete, further action is needed or the concern must stay open.",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "Employers and settings",
+        "roleA": "Retail chains, individual stores and distribution operations can organize loss prevention differently. A larger role may span several stores and report to regional operations. Compare which sites, budgets and staff the role can affect.",
+        "roleB": "Look for site, campus, corporate or contract program roles. An internal specialist can advise a facility owner. External work may need separate approval under the contract, a state-defined assignment and a named internal sponsor.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "Cycle counts, point-of-sale (POS) return records, adjustments and exception reports in the inventory system. A reconciliation record ties the case to a dated count and a source document so the next owner can retrace it.",
+        "roleB": "A site review checklist, procedure versions, risk register, action tracker and sign-off history. The file should preserve the recommendation, assigned owner and verification condition. Ask what counts as evidence that a review can close.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Who can approve action",
+        "roleA": "A loss prevention manager can document an issue and request verification. The inventory owner or delegated person approves stock adjustments. Operations, HR or another responsible team has authority over the decisions its policies assign.",
+        "roleB": "Physical security specialists can assess and recommend. The policy owner or facility sponsor decides which changes to authorize and who verifies completion. A professional credential or site review does not automatically confer authority to perform a regulated service.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and deal-breakers",
+        "roleA": "Retail and distribution deadlines can cause interruptions and repeated verification across sites. Consider how you handle disputed counts and the pressure to explain a loss before the record is ready. Ask about travel, peak-season coverage and whether the role can reserve time to follow up.",
+        "roleB": "Site reviews can combine time at facilities and report writing, with approval delays between them. Managers may disagree about priority, resources or scope. Verify travel and after-hours expectations and ask who supports action when a recommendation is inconvenient.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry routes",
+        "roleA": "Experience with store operations, inventory audit or supervisory work can help demonstrate readiness. Bring a reconciliation example that preserves sources and shows who signed off. Verify the job’s assigned duties before selecting credentials.",
+        "roleB": "Facility operations, policy review or audit support can create evidence of experience. Ask whether an employer values a physical security professional certification and which specific activity may require a registration or license.",
+        "defaultVisible": false
+      },
+      {
+        "id": "metrics",
+        "dimension": "How performance is reviewed",
+        "roleA": "The employer may track variance, training completion or overdue corrective actions. Check which outcomes reflect the worker’s authority and confirm the comparison period and what counts as loss before using a dashboard.",
+        "roleB": "The employer may track open findings, elapsed time to verified closure or procedure coverage. A completed checklist is weaker evidence if it cannot show who reviewed the actual change and accepted it.",
+        "defaultVisible": false
+      },
+      {
+        "id": "overlap",
+        "dimension": "Shared projects",
+        "roleA": "The role can ask a facility specialist to review the operating implications of a store process change. It still owns the stock record and should refer site or policy approvals to the responsible manager.",
+        "roleB": "The specialist can receive a stock or process finding and assess related safeguards. If the facility work helps resolve an issue, preserve the separate decision records and share only approved information.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A temporary returns counter has two open items",
+    "summary": "An illustrative retailer wants an operations lead to approve a temporary returns service. An inventory record and a facility review both need attention.",
+    "triggerLabel": "Why the opening is pending: ",
+    "triggerBody": "The shift note and the count sheet disagree by one unit. The draft site review does not record an authorized sign-off on the public circulation condition. Each team has a different gap to resolve.",
+    "triggerCaveat": "The exercise addresses preventive reporting and approval only. It uses invented work records and no interaction with real customers, systems or security equipment.",
+    "rows": [
+      {
+        "stage": "Resolve the record discrepancy",
+        "roleLabel": "Loss prevention manager",
+        "tone": "roleA",
+        "verifiedFacts": "The POS return report and initial physical count disagree.",
+        "openGaps": "An assigned recount and any approved stock change remain open.",
+        "actionAndApproval": "Preserve the report and count. Ask the designated inventory staff to reconcile the discrepancy. The inventory owner alone decides whether an adjustment is authorized."
+      },
+      {
+        "stage": "Resolve the site record gap",
+        "roleLabel": "Security management specialist",
+        "tone": "roleB",
+        "verifiedFacts": "The site review contains a public route requirement but lacks approval.",
+        "openGaps": "There is no recorded reviewer acceptance for the revised set-up.",
+        "actionAndApproval": "Record the missing approval and take it to the facility reviewer. The specialist reports the findings. Operations owns the opening decision after the required verification."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the lead can make the decision",
+    "recoveryAcceptanceCriteria": "Bring a reconciled or explicitly escalated stock record, the review evidence and the facility approval to the operations lead. Where an issue remains open, identify its owner and disclose the limitation. No individual report should imply the other team signed off.",
+    "defenseLayerNote": "An issue flagged in one record may matter to several teams. Keep the audience, corrective action and authority for each record visible."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay and authorization",
+    "summary": "The source provides two different residual occupation rows. Read them as context for the wider categories.",
+    "salaryHeading": "Broader groups cannot establish role pay",
+    "salaryBody": "The five published wage points describe two broad occupational groups, with substantial overlap. BLS May 2025 OEWS national annual employee amounts at the 10th, 25th, 50th, 75th and 90th percentiles were $74,300, $102,880, $141,900, $186,300 and $238,270 for Managers, All Other (11-9199), which O*NET displays for Loss Prevention Managers. For Business Operations Specialists, All Other (13-1199), which O*NET displays for Security Management Specialists, they were $47,880, $62,640, $83,050, $114,010 and $150,010. These are both residual proxies, with the same geography, year and dollar-per-year unit but different mixtures of occupations. Subtracting the medians cannot establish a pay gap between these titles. OEWS excludes self-employed earnings, benefits and overtime premiums.\n\nA retail or distribution employer may offer a salary plus an incentive under documented performance targets, coverage or region scope. A facility security program might pay a salary for administration, or fee-based internal or contract compensation for an approved project. A contract’s price can include travel or third-party services and differs from personal earnings. Ask how the employer treats after-hours response, overnight travel and time spent writing or reviewing audit records.\n\nNormalize two offers at comparable responsibility in the same city. List base, variable terms, paid coverage, travel, benefits, training funds and payment timing. Compare five-year entry cash flows using actual training expense, exam costs, loans and confirmed paid experience, whether that begins in a store or a facility operations role. The salary for a new hire depends on the scope, jurisdiction and employer. Ask for a written compensation plan before relying on a bonus or reimbursement.",
+    "certs": [
+      {
+        "name": "ASIS professional certification",
+        "officialScope": "ASIS publishes eligibility and experience standards for professional credentials, including the Physical Security Professional and Certified Protection Professional.",
+        "workplaceBoundary": "These credentials can provide a hiring or advancement signal. They leave regulated service authorization and facility policy with the appropriate regulator and employer.",
+        "verificationTips": "Read the current eligibility route and compare it to the actual duties before paying for preparation.",
+        "officialLinks": [
+          {
+            "label": "ASIS security certification information",
+            "href": "https://www.asisonline.org/certification/why-get-certified/"
+          },
+          {
+            "label": "ASIS board handbook, CPP eligibility",
+            "href": "https://www.asisonline.org/globalassets/certification/documents/certification-handbook_final.pdf#page=18"
+          },
+          {
+            "label": "ASIS board handbook, PSP eligibility",
+            "href": "https://www.asisonline.org/globalassets/certification/documents/certification-handbook_final.pdf#page=30"
+          }
+        ]
+      },
+      {
+        "name": "California proprietary private security officer",
+        "officialScope": "BSIS describes registration for a defined proprietary private security officer role with facts about employment setting and duties.",
+        "workplaceBoundary": "The rule applies to the defined duties and worker, not every loss prevention manager or security specialist job. Review your real assignment, even if the employer uses a broad title.",
+        "verificationTips": "Check the regulator’s scope definition and any employer-specific documentation.",
+        "officialLinks": [
+          {
+            "label": "California BSIS proprietary officer registration fact sheet",
+            "href": "https://www.bsis.ca.gov/forms_pubs/ppso_fact"
+          }
+        ]
+      },
+      {
+        "name": "Texas private security scope",
+        "officialScope": "Texas DPS distinguishes company licensing and authority to personally perform regulated private security services.",
+        "workplaceBoundary": "A company relationship and individual authorization are different. A site review or retailer management title does not establish which licensed duties are assigned.",
+        "verificationTips": "Confirm who is registered, what the employer provides, and what duties remain administrative.",
+        "officialLinks": [
+          {
+            "label": "Texas DPS company and individual scope FAQs",
+            "href": "https://www.dps.texas.gov/section/private-security/faq/company-questions"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask what the employer measures",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Stock and corrective actions",
+        "question": "Which inventory or training decisions do I own through closure, and what measures enter my review?"
+      },
+      {
+        "label": "Program scope",
+        "question": "How do site count, travel and final authority affect grade and coverage terms?"
+      },
+      {
+        "label": "Credentials",
+        "question": "Which job requirements need a particular state approval and who pays for training?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills apart from the working conditions",
+    "summary": "Use a small paper example and choose which condition to verify with an actual employer.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Working conditions",
+    "skillsOptions": [
+      {
+        "id": "count",
+        "track": "roleA",
+        "label": "Reconcile two count records",
+        "summary": "Trace an item to its source and write a neutral discrepancy note with a named next owner.",
+        "interviewQuestions": [
+          "Who records the count and who can approve a change?"
+        ]
+      },
+      {
+        "id": "safety",
+        "track": "roleB",
+        "label": "Document a site requirement",
+        "summary": "Use a simulated policy and record which evidence satisfies it, plus the assigned approver.",
+        "interviewQuestions": [
+          "What evidence closes an issue after the policy owner approves a change?"
+        ]
+      },
+      {
+        "id": "neutral",
+        "label": "Write an evidence-based note",
+        "summary": "Keep disputed facts and conclusions distinct and use names only where authorized.",
+        "interviewQuestions": [
+          "Which reviewers need the full record and which receive a summary?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "season",
+        "track": "roleA",
+        "label": "Work under retail or distribution deadlines",
+        "summary": "Ask how coverage changes during holidays or busy inventory cycles.",
+        "interviewQuestions": [
+          "Where do open counts go when the team cannot verify them in one shift?"
+        ]
+      },
+      {
+        "id": "site",
+        "track": "roleB",
+        "label": "Travel and manage different site priorities",
+        "summary": "Check how many facilities the role covers and who resolves scope conflicts.",
+        "interviewQuestions": [
+          "Whose decision matters when two stakeholders disagree about timing?"
+        ]
+      },
+      {
+        "id": "support",
+        "label": "Handle unresolved issues without rushing",
+        "summary": "See what support you have for documenting a disagreement and protecting sensitive records.",
+        "interviewQuestions": [
+          "When can an employee pause a report to ask for more evidence?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Show me one redacted issue that stayed open and why."
+    ],
+    "crossTrackNote": "Follow approval, verification and closure as separate records in your next role conversation.",
+    "offlinePrintHint": "Keep examples generic and avoid copying private logs."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes to read two approval records",
+    "summary": "Choose one track. Use the toy records below to write a short issue or handoff note. The source text and arithmetic are fully supplied. You will review documentation only. You do not need real stock, location information or system access.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "SAP Physical Inventory Analysis",
+        "href": "https://help.sap.com/docs/SAP_ERP/96bf9ad642cf4b26a29595e3d573fb8c/3061bd534f22b44ce10000000a44147b.html?locale=en-US",
+        "note": "Inventory documents distinguish counted, recounted and posted differences. The case below supplies its own counts and authority."
+      },
+      {
+        "label": "Interagency Security Committee decision documentation",
+        "href": "https://www.cisa.gov/sites/default/files/2025-07/The_Risk_Management_Process_2024_Edition.pdf",
+        "note": "Appendix D, section D.3.5, shows decision minutes at U.S. federal facilities. Use the record format as a reference. The store case assigns its own reviewers."
+      }
+    ],
+    "factSummaryHeading": "Paper inputs: ",
+    "factSummary": "Return register R-7 expects 24 units. The inventory document records 23 on the dated first count. Counted is complete, recounted is open and the difference has yet to be posted. No reason has been verified. The loss prevention lead may request a recount. Only the inventory owner can approve adjustment. The review is Friday at 10:00.\n\nThe federal reference illustrates a review record with a decision item and an outcome in the minutes. Store record S-2 lists a circulation condition. A draft is marked reviewed, with the facility signature blank. The specialist reports the gap. The assigned facility approver verifies the condition and signs. The operations lead records receipt separately and makes the opening decision only after reviewing both the inventory and facility records.",
+    "taskA": {
+      "title": "Track A — Write the stock discrepancy note",
+      "instruction": "Spend one minute reading, three minutes calculating the variance and drafting a note, and one minute checking. Keep the observed result, possible cause and authority separate."
+    },
+    "taskB": {
+      "title": "Track B — Write the site review note",
+      "instruction": "Spend one minute reading, three minutes writing what you can confirm and what evidence is missing, and one minute checking. Assign the reviewer and name who can approve opening."
+    },
+    "rubricTitle": "Review your record",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track and meet both common checks and both checks for your selected track.",
+    "rubricItems": [
+      "Common: Distinguish recorded facts from unanswered questions.",
+      "Common: Keep corrections or release with the assigned decision maker.",
+      "Track A: Record a one-unit shortage against the expected count without assigning cause.",
+      "Track A: Request a recount, retain the original and leave adjustment with the owner.",
+      "Track B: Name the missing facility approval and preserve the pending status.",
+      "Track B: Require operations to review both records before deciding to open. Keep facility verification and signature separate."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "R-7 expects 24 units, and the first count records 23, a one-unit shortage against the register. Retain both records. The loss prevention lead can request a recount for the Friday 10:00 review and keep the cause open. The discrepancy does not identify a responsible person or justify a stock change. Only the inventory owner can approve an adjustment after reviewing the evidence under the store’s rules.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "S-2 lists the counter and a circulation condition. Its draft says reviewed, but the facility approver’s signature is blank. Record the condition as pending approval and refer it to the assigned facility approver for verification and signature. The security specialist reports the gap. Receiving both records only completes the handoff. The operations lead must review the inventory and facility records before deciding whether to open. Facility verification and signature remain a separate prerequisite."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks",
+    "title": "Four weeks of preventive governance work",
+    "summary": "Use only invented records and public references. Build documents demonstrating careful report ownership and neutral review.",
+    "tracks": [
+      {
+        "id": "retail",
+        "title": "Store loss controls",
+        "badge": "Loss prevention",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create a mock POS return and cycle count register from invented items. Record expected, observed and review status for each."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the SAP inventory document example to develop a one-page reconciliation note. Include source dates and a role authorized to correct the records."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write one approved corrective action and one open issue from separate synthetic counts. Give both a verifiable status and a review deadline."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build an anonymized training memo for store teams on preserving the difference between a discrepancy and a confirmed cause. Ask a reader to trace both statements to the register."
+          }
+        ]
+      },
+      {
+        "id": "site",
+        "title": "Site policy and review",
+        "badge": "Security management",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the federal decision-minutes example and the paper inputs above. Complete a mock record for S-2 with an item, reviewer, approver, recorded outcome and date. Keep receipt and review on separate lines."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Produce a practice site document checklist. Include last revision, policy owner and evidence still missing for three contents."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a corrective action brief with one supported finding and one uncertainty. Ask someone to name which items require facility approval."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a closure memo from a second simulated site record. Give the acceptance criteria, decision maker and version, then verify that a reader can identify exactly which decision remains open."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose your next career step",
+    "summary": "Choose one tool for the open question you have.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore whether you prefer checking records, coordinating people or reviewing operating requirements.",
+        "purposeHint": "Name an activity to explore.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Check schedule, travel or other work conditions before narrowing your next search.",
+        "purposeHint": "Identify a work condition to verify.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Career Compare",
+        "description": "Compare a different role if you find that retail operations or audit work fits better.",
+        "purposeHint": "Put a different pair side by side.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record an action",
+        "meta": "Career exploration worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Record an approval, license or working-condition question for your next conversation.",
+        "purposeHint": "Record one observation and a follow-up.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the two occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Loss Prevention Managers",
+        "href": "/en/career/jobs/loss-prevention-managers"
+      },
+      {
+        "label": "Security Management Specialists",
+        "href": "/en/career/jobs/security-management-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What distinguishes the two types of prevention work?",
+      "answer": "Loss prevention managers work with inventory and store processes and need to track corrective actions across staff or sites. Security management specialists review physical security programs or procedures and prepare verification for the site or program owner. In mixed roles, ask which record you will be accountable for."
+    },
+    {
+      "id": "records",
+      "question": "Does an inventory variance establish why a loss occurred?",
+      "answer": "A variance tells you two records are inconsistent. A dated recount, reliable source records and the organization’s review process can establish whether the issue needs correction or another kind of follow-up. Keep any missing evidence or disagreement visible until the assigned reviewer decides."
+    },
+    {
+      "id": "license",
+      "question": "Do I need a security license for either title?",
+      "answer": "Check the actual activities and state requirements. Some duties can be administrative, while some regulated private security work requires an individual or company authorization. California’s proprietary officer category and Texas’s company requirements illustrate distinct questions. Check the assigned role and the provider’s status before assuming coverage."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare actual security and loss prevention offers?",
+      "answer": "List guaranteed base, variable incentives, reimbursements and expenses. Check what the employer includes in higher grades, such as inventory accountability, leading reviews or overseeing several sites. Find out whether a new hire owns follow-up or spends most of the time copying existing checklists. Compare two similar local offers by authority, paid hours, on-call and travel, health benefits, training charges and when incentives pay."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI help with in 2026?",
+      "answer": "An approved spreadsheet assistant can propose a count formula or summarize a permitted status sheet. Verify the source period, figures and version before relying on those outputs. A human still reviews unexplained discrepancies, access to evidence, approval and whether corrective action was completed. A summary cannot prove who owned or caused an issue."
+    },
+    {
+      "id": "transfer",
+      "question": "Can store operations experience help me enter either role?",
+      "answer": "Yes. Experience with inventory checks, training records, work orders or process handoffs can show you understand the operating context. Show a clear, neutral written record and explain where you stayed within authority. For a facility-focused role, build experience reading procedures and checking what evidence can support closure."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wage limits",
+      "links": [
+        {
+          "label": "O*NET Loss Prevention Managers",
+          "href": "https://www.onetonline.org/link/details/11-9199.08"
+        },
+        {
+          "label": "O*NET Security Management Specialists",
+          "href": "https://www.onetonline.org/link/details/13-1199.07"
+        },
+        {
+          "label": "BLS May 2025 occupations",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm"
+        },
+        {
+          "label": "BLS wage definitions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        },
+        {
+          "label": "National Retail Federation loss prevention career profile",
+          "href": "https://nrf.com/blog/what-it-means-work-retail-loss-prevention"
+        },
+        {
+          "label": "Swatch regional loss prevention role example",
+          "href": "https://www.swatchgroup.com/en/job/33579"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "State scope, credential and preventive governance",
+      "links": [
+        {
+          "label": "California BSIS proprietary officer registration fact sheet",
+          "href": "https://www.bsis.ca.gov/forms_pubs/ppso_fact"
+        },
+        {
+          "label": "Texas DPS company and individual scope FAQs",
+          "href": "https://www.dps.texas.gov/section/private-security/faq/company-questions"
+        },
+        {
+          "label": "California proprietary employer FAQ",
+          "href": "https://www.bsis.ca.gov/consumers/faqs/ppse.shtml"
+        },
+        {
+          "label": "Texas DPS Private Security program",
+          "href": "https://www.dps.texas.gov/section/private-security/private-security"
+        },
+        {
+          "label": "ASIS security certification information",
+          "href": "https://www.asisonline.org/certification/why-get-certified/"
+        },
+        {
+          "label": "OSHA management leadership",
+          "href": "https://www.osha.gov/safety-management/management-leadership"
+        },
+        {
+          "label": "OSHA Safety Management program evaluation",
+          "href": "https://www.osha.gov/safety-management/program-evaluation"
+        },
+        {
+          "label": "Interagency Security Committee decision documentation, Appendix D",
+          "href": "https://www.cisa.gov/sites/default/files/2025-07/The_Risk_Management_Process_2024_Edition.pdf"
+        },
+        {
+          "label": "ASIS board handbook, CPP eligibility",
+          "href": "https://www.asisonline.org/globalassets/certification/documents/certification-handbook_final.pdf#page=18"
+        },
+        {
+          "label": "ASIS board handbook, PSP eligibility",
+          "href": "https://www.asisonline.org/globalassets/certification/documents/certification-handbook_final.pdf#page=30"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Inventory records, training costs and software",
+      "links": [
+        {
+          "label": "SAP Physical Inventory Analysis",
+          "href": "https://help.sap.com/docs/SAP_ERP/96bf9ad642cf4b26a29595e3d573fb8c/3061bd534f22b44ce10000000a44147b.html?locale=en-US"
+        },
+        {
+          "label": "SAP physical inventory documents",
+          "href": "https://help.sap.com/docs/SAP_S4HANA_CLOUD/32da8359c8ee4e8b8e8c5e15cacba5aa/24177b5796d40322e10000000a44147b.html"
+        },
+        {
+          "label": "SAP physical inventory process",
+          "href": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/91b21005dded4984bcccf4a69ae1300c/2761bd534f22b44ce10000000a174cb4.html"
+        },
+        {
+          "label": "Federal Student Aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        },
+        {
+          "label": "Microsoft Copilot in Excel data insights",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel"
+        }
+      ]
+    }
+  ]
+}

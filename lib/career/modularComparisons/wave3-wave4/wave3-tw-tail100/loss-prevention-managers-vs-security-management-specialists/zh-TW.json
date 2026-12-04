@@ -1,0 +1,609 @@
+{
+  "pairId": "loss-prevention-managers-vs-security-management-specialists",
+  "locale": "zh-TW",
+  "title": "零售防損主管 vs 企業安全管理專員：要追少掉的商品，還是讓場地流程可以放心使用？",
+  "shortTitle": "零售防損主管 vs 企業安全管理專員",
+  "description": "從零售帳實差異、POS 例外報表到企業門禁、委外與稽核，比較臺灣防損和安全管理的交付、待遇、責任與五分鐘試做。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "門市臨時開了一處退貨點：帳上比箱內多一件，等交接的推車又擋到走道。防損主管要找出少一件是怎麼記的；企業安全管理專員要留下通行與交接可核驗的證據。前者適合喜歡對數、找流程漏處並跟進改善的人；後者適合願意為門禁、委外和共用空間追到責任明確的人。兩邊都會查紀錄，決定工作的差異是要交存貨例外，還是要交場域控制改善。",
+    "roleA": {
+      "badgeTitle": "零售防損主管",
+      "riasecLabel": "何倫 CEI",
+      "aliases": "零售防損、門市稽核、商品防損、存貨差異管理",
+      "keywords": "POS、庫存台帳、例外報表、復點"
+    },
+    "roleB": {
+      "badgeTitle": "企業安全管理專員",
+      "riasecLabel": "何倫 CIR",
+      "aliases": "企業安全管理、廠區安全管理、門禁管理、委外保全管理",
+      "keywords": "門禁、廠區通行、委外、稽核與核驗"
+    },
+    "interviewBoundaryTitle": "面試用一份去識別紀錄問清工作權責",
+    "interviewBoundaryQuestions": [
+      "防損要自己核多少門市，復點之後哪位主管決定調帳？",
+      "安全管理要管哪一種場域？定期稽核或事故記錄最後交誰覆核？"
+    ],
+    "riasecBoundaryNote": "何倫碼取自本站職業興趣向量前三項。用它整理想嘗試的工作活動，應徵條件、任用資格和工作能力另行確認。"
+  },
+  "topology": {
+    "title": "一次退貨作業，分開查存貨與通行",
+    "summary": "先保留原單及通行狀態，由兩邊各自查找缺口。門市恢復服務和庫存調整是兩個決定，必須能回原紀錄和授權人。",
+    "ariaLabel": "零售防損主管和企業安全管理專員的工作交接",
+    "leftZoneTitle": "零售防損主管",
+    "leftSteps": [
+      {
+        "title": "釘住原始單據",
+        "detail": "退貨單、POS 與實收"
+      },
+      {
+        "title": "核對數量和時間",
+        "detail": "比較帳實差異與復點"
+      },
+      {
+        "title": "交給庫存權責人",
+        "detail": "調整條件與覆核證據"
+      }
+    ],
+    "centerZoneTitle": "兩邊交接",
+    "upperBridge": {
+      "title": "共享作業識別碼",
+      "line1": "同一退貨批次",
+      "line2": "原始時間和地點"
+    },
+    "lowerBridge": {
+      "title": "兩個核准各留紀錄",
+      "line1": "帳務調整與場地開放分開",
+      "line2": "未完成欄待查"
+    },
+    "rightZoneTitle": "企業安全管理專員",
+    "rightSteps": [
+      {
+        "title": "查通行和交接",
+        "detail": "場地、暫存、班組"
+      },
+      {
+        "title": "列改善及委外責任",
+        "detail": "記誰執行、什麼時候可查"
+      },
+      {
+        "title": "用通行與交接證據複核",
+        "detail": "留核驗紀錄和開放決定"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "內控、存貨與場域安全，各看八項差異",
+    "summary": "防損可以服務門市、配送或倉儲，安全管理可以是企業場域、委外保全管理與治理支援。職缺名字都可能有「稽核」，要問核的是哪類資產和證據。",
+    "roleAColumn": "零售防損主管",
+    "roleBColumn": "企業安全管理專員",
+    "expandButtonLabel": "展開三列",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "id": "row-0",
+        "dimension": "每天交什麼",
+        "roleA": "把退貨、盤點、POS 或收款例外和原始紀錄連起來，列出差異、可能原因及待複核資料。也要追門市改善後有沒有重新對帳。",
+        "roleB": "把場域通行、門禁、廠商通知、現場缺失和驗收放進紀錄。給主管看的文件要讓人知道誰接到問題、怎樣算改善完成。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-1",
+        "dimension": "門市零售與商辦",
+        "roleA": "看零售退換貨、促銷折抵、分店調撥或現金交接。某筆不一致時，先核版本、時段和是否重複計數，差異本身不能判定責任人。",
+        "roleB": "商辦可查訪客流程、通行、保全委外及樓層責任。要分辨是日常問題請場域負責，還是需由主管在承商契約或作業方式作決定。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "配送倉與廠區",
+        "roleA": "倉庫會核進出、調撥、退貨與留庫。防損追一筆差異時要連到單據，區分等待入帳、同址不同批或確實短少；有假設就標仍待核。",
+        "roleB": "企業廠區可需巡查、委外和場域例會。若同一團隊也負責資訊治理，維護計畫、訓練與改善須按適用制度另記，不把資安治理當成守門工作。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "雇主與週期",
+        "roleA": "零售、連鎖藥妝、物流或倉儲可分防損、稽核與門市管理。月盤、促銷、退貨或新店可能改變核對重點；是否大量跨店要看真實班表。",
+        "roleB": "園區、企業總務或安全部、商辦和委外公司各有權責。承商更換或工作安排改變時要重做交接，現場排查與文件覆核時點不一定相同。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "誰有權核定",
+        "roleA": "防損先做例外複核，授權員工復點，庫存或財務權責人按內規決定帳務。遇人員責任問題除內規外亦需制度證據，不能以這張差異表判定個人。",
+        "roleB": "專員可發現、紀錄和送改善。開放、變更場域或委外條件由責任人確認；依法從事保全業務的受託服務、人員與訓練另有制度。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "一線工具",
+        "roleA": "POS、退貨單、例外報表、盤點表及庫存系統。要先知道單據時間、件數單位和合併方式，才能把重覆入帳與實收差異分開。",
+        "roleB": "門禁紀錄、委外契約、動線草圖、缺失與改善台帳。授權可使用的資料才拿來檢視，現場實際交接、覆核人與結案時間都要能查。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-6",
+        "dimension": "入行與轉任",
+        "roleA": "可由門市、倉儲或稽核助理累積盤點、對帳與退貨經驗。屈臣氏稽核管理部的防損人員徵才樣本要求大專以上、三年以上經歷，門市管理經驗佳。轉任時用去識別案例呈現怎麼覆核數量及留改善紀錄。",
+        "roleB": "企業實體安全可從總務、場域協作及委外管理累積。Pinkerton 台北場域安全經理的招聘樣本偏好大學學位，並列五年以上企業安全營運經驗。這是管理職用人條件；受僱於保全業或機關資通安全職務，各核其適用法規。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "現場跨店、久站復點或在表格前找錯誤，還會遇到門市對改善的反對。期末或促銷可能有不同班次，要先核交通與現場時間。",
+        "roleB": "可能需跨點、看承商交班或依值勤接通知，跟進安全改善也會遇到台帳與現場不一樣。夜間出勤和可決定事項看正式班表與權限。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "臨時退貨點一件帳實差，還擋住通道",
+    "summary": "情境模擬：門市要讓退貨作業繼續，某箱實收與原單不一致，推車又暫放在通行線。兩種查核分開交，工作只到紙面保留證據。",
+    "triggerLabel": "先留原單和現場回報：",
+    "triggerBody": "原退貨單有八件，第一遍實收七件；有一車待交接在入口旁。門市沒有完成復點、沒有調帳權責人的書面決定，也沒有動線開放確認。",
+    "triggerCaveat": "只描述模擬台帳及場地權責。實際證據查閱、現場控制與對外通報另按授權，不公開個資、真實影像或門禁細節。",
+    "rows": [
+      {
+        "stage": "把帳實落差留給復點",
+        "roleLabel": "零售防損主管",
+        "tone": "roleA",
+        "verifiedFacts": "原單計件八、初點七。",
+        "openGaps": "品項、交班及重複登錄是否影響仍須用原單核查。",
+        "actionAndApproval": "防損提出復點和紀錄，交獲授權員工計數，調帳等庫存權責人核決。"
+      },
+      {
+        "stage": "查通行和暫存區",
+        "roleLabel": "企業安全管理專員",
+        "tone": "roleB",
+        "verifiedFacts": "推車妨礙模擬通行線，尚無新安排的核驗。",
+        "openGaps": "暫存位置和交接責任要獲指定主管確認。",
+        "actionAndApproval": "專員提出待核的空間及交接責任，場地主管核准，指定員工執行及記錄。"
+      },
+      {
+        "stage": "用兩份證據更新狀態",
+        "roleLabel": "庫存權責人與場地主管",
+        "tone": "roleA",
+        "verifiedFacts": "收齊復點與場地結果，證據可回原時間。",
+        "openGaps": "符合場地要求也不證明帳目已修正，反過來也一樣。",
+        "actionAndApproval": "庫存權責人決定是否調帳；場地主管依核驗決定開放，分別記結果及剩餘事項。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "如何驗收兩條改善線？",
+    "recoveryAcceptanceCriteria": "庫存首點、復點、單據及核決有日期、有差異、有負責人。場地則看到有臨時暫存區、通行已核、交接有人，並由有權人核准可使用。兩個狀態應分別更新，保留原記錄及未完成項。",
+    "defenseLayerNote": "帳實差異要看單據與實收，場地風險要核動線與責任。兩邊各自留能驗證結論的證據。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資與用人：零售防損與場域安全的職責價值",
+    "summary": "主管或稽核名稱可用於不同工作，保全、警衛及勞安統計無法替代企業安全管理；零售中階主管也不等於防損專職。",
+    "salaryHeading": "單一廣組最多當背景，兩個精確職名沒有薪資序列差",
+    "salaryBody": "勞動部 114 年正式報告表 3 的「中階主管（經理）」為民國 114 年 7 月全時受僱平均經常性薪資新臺幣 98,774 元，113 年全年在職者所得平均 162.5 萬元；這是一套廣組資料。表 9 零售業同一廣組 83,363 元及 121.1 萬元，與防損主管工作相關，但不能當成職稱數。表 16 支援服務業有建築物管理員、保全及警衛人員等發布列，不等於企業安全管理。各表同月、同所得期，同以新臺幣計，沒有兩個精確職類可相減。\n\n零售防損受僱先區分本薪、職務與跨店交通、盤點加班及績效。若考核存貨差異或改善完成，核定義、可控制範圍和考核週期。企業安全管理看本薪、固定職務津貼、駐點／跨點及夜間值勤，有專案或加班分開列。外包承商的服務價也不直接等於駐點員工收入。\n\n同城市、同資歷、同場域責任的任用條件，先算保證年額，再分書面獎金主管是否可核、什麼時候才確定。看實際工時時，把復點、跨店、夜間處理、臨時到場和電聯待命區分，提出比較用的運輸成本及週末時間。",
+    "certs": [
+      {
+        "name": "零售防損與內部控制",
+        "officialScope": "公開發行公司內控準則列銷售及收款、採購、生產等循環與控制。零售防損職的具體授權依目標公司，內控規範用於法定涵蓋企業。",
+        "workplaceBoundary": "門市稽核、庫存核對或改善職責不能由頭銜推定有調帳或個人調查權。",
+        "verificationTips": "用徵才內容及受僱職掌核權限，查誰負責完成復點。",
+        "officialLinks": [
+          {
+            "label": "公開發行公司建立內部控制制度處理準則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0400045"
+          },
+          {
+            "label": "屈臣氏公開防損人員徵才",
+            "href": "https://www.1111.com.tw/job/132841098/"
+          }
+        ]
+      },
+      {
+        "name": "保全業保全人員",
+        "officialScope": "保全業依法僱用人員時有資格與訓練要求。企業內部門禁及委外管理另依組織、契約及適用法規；受法規規範的機關資通安全專職又有另行要求。",
+        "workplaceBoundary": "保全、企業安全治理、依法資通安全配置三者不互相替代，也不能從職缺文字推出額外公權力。",
+        "verificationTips": "確認雇用主體、派駐、受託業務及適用資格。",
+        "officialLinks": [
+          {
+            "label": "保全業法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080081"
+          },
+          {
+            "label": "資安署專職人力及證照說明",
+            "href": "https://moda.gov.tw/ACS/laws/faq/03/636"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面試核實會走進核心工作的機會",
+    "interviewChecklistQuestions": [
+      {
+        "label": "庫存",
+        "question": "從做差異表到查根因，哪份成果會有人複核？"
+      },
+      {
+        "label": "場地",
+        "question": "職缺要跨幾個點、值勤是接電話或要到場？"
+      },
+      {
+        "label": "權限",
+        "question": "誰能查閱證據、核結案，誰可以調帳或更新場地政策？"
+      },
+      {
+        "label": "考核",
+        "question": "考核看缺失量、結案證據、通行品質或其他指標？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "喜歡拆數字，還是喜歡把場地問題追完？",
+    "summary": "把想做的能力和能接受的環境各選一項，能用面試時看的真實紀錄驗證。",
+    "skillsHeading": "技能｜選出你想練的交付",
+    "skillsOptions": [
+      {
+        "id": "skills0",
+        "track": "roleA",
+        "label": "用單據定位差異",
+        "summary": "按退貨批次比 POS、簽收和數量。",
+        "interviewQuestions": [
+          "怎麼記誤登或延後入帳？"
+        ]
+      },
+      {
+        "id": "skills1",
+        "track": "roleA",
+        "label": "寫復點交接",
+        "summary": "原值、複核值、日期與調帳負責人分開。",
+        "interviewQuestions": [
+          "新人能不能跟到最後核決？"
+        ]
+      },
+      {
+        "id": "skills2",
+        "track": "roleB",
+        "label": "寫委外改善單",
+        "summary": "把缺口、交辦、回報和核驗條件列一頁。",
+        "interviewQuestions": [
+          "誰查承商的交接是否完成？"
+        ]
+      },
+      {
+        "id": "skills3",
+        "track": "roleB",
+        "label": "核場地使用紀錄",
+        "summary": "知道何時停用、誰授權、所需證據。",
+        "interviewQuestions": [
+          "哪些動線或門禁狀態需覆核？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜標出可以持續接受的安排",
+    "conditionsOptions": [
+      {
+        "id": "conditions0",
+        "track": "roleA",
+        "label": "接受跨店及庫存週期",
+        "summary": "月盤、促銷後或新店可需現場跟進。",
+        "interviewQuestions": [
+          "一個月跨幾個點，復點到幾點？"
+        ]
+      },
+      {
+        "id": "conditions1",
+        "track": "roleA",
+        "label": "願意長時間核資料",
+        "summary": "錯誤可能要追幾個系統及不同班別。",
+        "interviewQuestions": [
+          "報表的錯值由誰追到原資料？"
+        ]
+      },
+      {
+        "id": "conditions2",
+        "track": "roleB",
+        "label": "能協調不同承商",
+        "summary": "各單位習慣不同，需固定跟進。",
+        "interviewQuestions": [
+          "是否需要夜間電話或現場覆核？"
+        ]
+      },
+      {
+        "id": "conditions3",
+        "track": "roleB",
+        "label": "能面對異常溝通",
+        "summary": "開放或結案未核，需清楚對使用者回覆。",
+        "interviewQuestions": [
+          "有問題由誰承擔正式決定？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "防損要自己核多少門市，復點之後哪位主管決定調帳？",
+      "安全管理要管哪一種場域？定期稽核或事故記錄最後交誰覆核？"
+    ],
+    "crossTrackNote": "都想試時，拿同一個匿名工作情境，一邊寫差異卡、一邊寫驗收卡。看看你願意持續追哪種證據。",
+    "offlinePrintHint": "列印時圈出兩個最影響選擇的核對點。面試後記下答案、提供答案的角色和要再確認的事項。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜退貨少一件、走道也還沒通",
+    "summary": "任選防損或安全管理一軌，寫四行交接。公開內控及受託安全文件只供職責對照。下列地點、時間、數量和核准人為情境模擬，不進場、不查個人或使用任何工具測試。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開原件：",
+    "publicLinks": [
+      {
+        "label": "公開發行公司建立內部控制制度處理準則",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0400045"
+      },
+      {
+        "label": "保全業法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080081"
+      }
+    ],
+    "factSummaryHeading": "可離線重做的題面：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：門市下午三點臨時退貨點收到甲批，單據八件，初次實收七件。一輛待交接推車擋到通行線，原單與初點紀錄留存。庫存未調整，也未宣布退貨點恢復。"
+      },
+      {
+        "text": "防損卡：由指定庫存員復點，商品調整須有庫存主管核准。尚無證據證明是缺貨、誤登或交接延遲，差異先留待查。"
+      },
+      {
+        "text": "安全卡：場地主管核准暫存位置後，由指定門市人員移交推車及留下紀錄。專員核驗通行及交接；由場地主管決定是否恢復。"
+      }
+    ],
+    "rubricTitle": "展開核對條件及雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌。兩個共用點加所選軌的兩點，四點都能回到便條即完成。",
+    "rubricItems": [
+      "共用：下午三點甲批，原單八件、初收七件，保存兩份紀錄。",
+      "共用：庫存未調整、場地未宣布恢復。",
+      "A軌：初點少一件，原因未定，請指定庫存員復點。",
+      "A軌：庫存主管核准後才可調帳。",
+      "B軌：場地主管先核暫存位置，指定門市人員移交並留紀錄。",
+      "B軌：專員查通行及交接證據，由場地主管決定恢復。"
+    ],
+    "taskA": {
+      "title": "A軌｜寫存貨例外",
+      "instruction": "寫原始情況、差幾件、未知原因及處理權限，保留場地未恢復的狀態。"
+    },
+    "sampleAnswerALabel": "A軌樣答：",
+    "sampleAnswerA": "下午三點甲批原單八件，初收七件，兩份紀錄保留，一輛待交接推車占到通行線。庫存未調整，退貨點也未宣布恢復。初點少一件，尚分不出缺貨、誤登或交接延遲，交指定庫存員依原單復點。寫下復點結果後，待庫存主管核准，再按核定結果處理調帳。",
+    "taskB": {
+      "title": "B軌｜寫動線改善",
+      "instruction": "列共同事件及狀態，再寫誰核暫存、誰移交、誰核驗和誰決定是否恢復。"
+    },
+    "sampleAnswerBLabel": "B軌樣答：",
+    "sampleAnswerB": "下午三點甲批原單八件、初收七件，保留兩份紀錄；一輛待交接推車占到通行線。庫存未調，尚未宣布退貨點恢復。場地主管先核暫存位置，指定門市人員移交推車並留紀錄。專員查通行與交接證據，再由場地主管決定可否恢復；開放前沿用原紀錄。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週作品｜存貨差異與場地改善各交一條線",
+    "summary": "材料只來自公開職能、法規及示例。整月使用假資料做書面核驗，不調帳、不接觸門禁及個人紀錄。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "零售防損主管",
+        "badge": "零售防損主管",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交一張銷售與退貨文件地圖。讀公開發行公司內控準則的銷售及收款循環，將證據、流程責任和一個待確認分欄。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交一組紙面盤點與退貨核對表。參照相鄰職類的 iCAP 綜合零售業門市主管 V4 第 5 頁 T3.4。離線用原件的貨品盤點表、退貨清單兩個產出，另設自編品名、帳面及實點數、退貨量、日期和單號。填三筆紙面紀錄，各列回查來源與時點，做一筆差異及待覆核欄。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交一份復點夾具。從公開防損職缺列的工作內容挑一種門市情況，做兩種可重算的差異並說哪些不能歸因。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交改善複查頁。用 Power Query 公開文件範例做兩份假表或紙面同欄比對，列出合併鍵及不匹配記錄，留下一次覆核日期。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "企業安全管理專員",
+        "badge": "企業安全管理專員",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交一份場域責任草圖。讀保全業法的事業及受僱人員工作定位，以文字框列進出、委外與管理窗口；不可畫現有場地。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交兩張實體場域委外文件缺口卡。參照企業場域安全職缺的風險評估與委外覆核，以及保全業法第 4 條的受託業務範圍。離線可用兩個自編事實：交接單缺指定覆核人、服務紀錄缺完成日期。兩張都填事實、交辦及完成證據，不查真實場地、不操作設備。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交一張合規資料清單。依個資法的蒐集與利用範圍區分一般公告、去識別紀錄和受限欄位，提出兩種最少必要用途。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交一張紙面驗收單。用自己設的場地紀錄及保全職責作證據框，列核准人、執行、查驗與未完成情況，同學可逐欄重做。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "給自己一個下一步",
+    "summary": "想找方向可先比較哪類日常活動有吸引力，若已要應徵，把跨點、值勤與資料權限寫成問題。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "探索工作興趣",
+        "meta": "何倫職業興趣測試 60 題",
+        "tone": "accent",
+        "title": "初步整理偏好活動",
+        "description": "整理偏好查數字、制度、現場溝通或協調。",
+        "purposeHint": "方向還在找時使用",
+        "ctaLabel": "開始興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核對工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "想清楚工作條件",
+        "description": "核班表、跨點、現地環境和資料責任。",
+        "purposeHint": "對職業有興趣、仍想核對工作環境",
+        "ctaLabel": "開始職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "再比一對職業",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "比眼前的兩個候選",
+        "description": "改比門市稽核和倉儲，或總務和安全管理。",
+        "purposeHint": "已有另一組候選職業",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試與探索",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "記下一個要驗證的問題",
+        "description": "記下一個能請對方示範的稽核或改善欄位。",
+        "purposeHint": "想留下具體面試核對點",
+        "ctaLabel": "打開探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "零售防損主管職業檔案",
+        "href": "/zh-TW/career/jobs/loss-prevention-managers"
+      },
+      {
+        "label": "企業安全管理專員職業檔案",
+        "href": "/zh-TW/career/jobs/security-management-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "防損是不是專門抓小偷？",
+      "answer": "工作可以有稽核、訓練、對帳或流程改善。單據和實收不符要查來源、時點及可用證據，不能直接推成個人責任；具體職缺按合法授權處理。"
+    },
+    {
+      "id": "qualification",
+      "question": "企業安全管理和保全相同嗎？",
+      "answer": "先看聘用主體及工作內容。保全業執行受託業務及所僱保全人員有條件；內部安全管理可能在委外、制度、場地與改善證據。各自按契約及法規。"
+    },
+    {
+      "id": "authority",
+      "question": "可否直接用防損的退貨紀錄決定場地恢復？",
+      "answer": "先走場地驗收。帳實差異由庫存權責人核，通行及交接的驗收由場地流程核准。兩份工作各留誰核過、何時可使用的紀錄。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "零售防損和企業安全的薪酬如何比？",
+      "answer": "拆本薪、跨店或駐點津貼、夜班、加班及績效，固浮按書面。核複雜盤點和差異分析、委外改善或有用的具名資格是否納入職級。若只登錄表格或代守場地，問何時能接根因或驗收，按實際責任評估。用同城同年資及相近規模算保證年額，另列輪值、交通、真正到場時間和獎金條件。"
+    },
+    {
+      "id": "workday",
+      "question": "何者較適合從門市轉職？",
+      "answer": "有對帳、退貨和庫存經驗可先看防損，擅長承商交接與場地服務可看企業安全管理。帶去識別樣稿或自訂案例，具體說工作做完的證據。"
+    },
+    {
+      "id": "transition",
+      "question": "零售防損需要監控所有人嗎？",
+      "answer": "先核具體目的、最少必要性、資料範圍與權限。職涯練習用匿名和紙面欄位；個人影像、訪客及門禁紀錄應由組織依適用規則處理。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年報表工具或 AI 可否自動判定損失？",
+      "answer": "Power Query 可按規則合併 POS 與盤點摘要、標出不同。人要核原單、日期、數量和授權；例外標記只是一筆待查，不代替復點、個人責任判斷或場地結案。AI 摘要不得加入原資料沒有的事實，個資不可任意上傳。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "勞動部臺灣薪資原表",
+      "links": [
+        {
+          "label": "勞動部 114 年正式報告詳細表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部 114 年正式報告詳細表 9",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=99"
+        },
+        {
+          "label": "勞動部 114 年正式報告詳細表 16",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=148"
+        }
+      ]
+    },
+    {
+      "id": "retail",
+      "title": "臺灣防損工作及內控制度",
+      "links": [
+        {
+          "label": "公開發行公司建立內部控制制度處理準則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0400045"
+        },
+        {
+          "label": "iCAP｜綜合零售業門市主管職能基準 V4",
+          "href": "https://icap.wda.gov.tw/File/datum/104004001v4.pdf#page=5",
+          "note": "KRM1420-001v4，2024 年 11 月 26 日，T3.4 盤點作業。"
+        },
+        {
+          "label": "屈臣氏｜稽核管理部防損人員徵才樣本",
+          "href": "https://www.1111.com.tw/job/132841098/",
+          "note": "該職缺另有原住民族定額僱用提示。"
+        }
+      ]
+    },
+    {
+      "id": "site",
+      "title": "保全、資料與安全治理權責",
+      "links": [
+        {
+          "label": "保全業法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080081"
+        },
+        {
+          "label": "個人資料保護法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?Pcode=I0050021"
+        },
+        {
+          "label": "教育部 UCAN｜公共安全與保全職涯",
+          "href": "https://ucan.moe.edu.tw/search/search_1_4.aspx?f1=LWC&f2=53",
+          "note": "提供實體場域分工背景。"
+        },
+        {
+          "label": "Pinkerton 台北｜實體場域安全管理工作樣本",
+          "href": "https://careers-pinkerton.icims.com/jobs/3148/site-security-manager/job?in_iframe=1",
+          "note": "場域評估及委外服務覆核。"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "表格原廠文件",
+      "links": [
+        {
+          "label": "Microsoft Power Query 文件",
+          "href": "https://learn.microsoft.com/zh-tw/power-query/power-query-what-is-power-query"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,633 @@
+{
+  "pairId": "entertainment-and-recreation-managers-except-gambling-vs-tour-guides-and-escorts",
+  "locale": "en",
+  "title": "Recreation Managers vs. Tour Guides: Plan the Venue or Lead the Group?",
+  "shortTitle": "Recreation Managers vs. Tour Guides",
+  "description": "Compare U.S. recreation managers and tour guides by daily work, pay, city licenses and a practical paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A museum gallery opens late, and a group is already at the door. The manager coordinates the spaces and staff; the guide gives that group a clear route and an engaging explanation while the plan changes. Choose management if you want to make a program work across people, budgets and time slots. Choose guiding if you want to research a place and help visitors experience it directly. These are different scopes, even when one small employer combines them. The manager category here excludes gambling; the guide occupation is tour guides and escorts, not all travel guides.",
+    "roleA": {
+      "badgeTitle": "Entertainment and recreation manager",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Recreation manager, park manager, events manager",
+      "keywords": "Operating plans, staffing, budgets, visitor experience"
+    },
+    "roleB": {
+      "badgeTitle": "Tour guide and escort",
+      "riasecLabel": "Holland SEA",
+      "aliases": "Tour guide, docent, sightseeing guide",
+      "keywords": "Research, route briefing, interpretation, group handoff"
+    },
+    "interviewBoundaryTitle": "Find the actual handoff",
+    "interviewBoundaryQuestions": [
+      "Which schedule, staffing decision or budget would I prepare, and who has final approval?",
+      "Which route and interpretation would I own, and who decides whether a location opens or closes?"
+    ],
+    "riasecBoundaryNote": "Badges rank the three strongest dimensions of FermatMind’s six-axis interest vectors. The separate shorthand is ECS for managers and SE for guides. Interest is a starting point for exploration, not a measure of competence, qualification or permission."
+  },
+  "topology": {
+    "title": "From a program plan to a visitor experience",
+    "summary": "A recreation venue, historic site or outdoor attraction can use both kinds of work. This diagram assigns roles for illustration; actual staffing and decision rights depend on the employer and site. A guide can report a problem without having authority to change the operating plan.",
+    "ariaLabel": "Manager and guide exchange operating information about a visitor experience.",
+    "leftZoneTitle": "Manager: operating plan",
+    "leftSteps": [
+      {
+        "title": "Plan the program",
+        "detail": "Set proposed times, spaces, staffing and resources."
+      },
+      {
+        "title": "Confirm constraints",
+        "detail": "Seek the responsible person’s decisions on access and capacity."
+      },
+      {
+        "title": "Update the plan",
+        "detail": "Document the approved change and tell affected staff."
+      }
+    ],
+    "centerZoneTitle": "Shared visitor experience",
+    "upperBridge": {
+      "title": "Plan to guide",
+      "line1": "Confirmed route and time",
+      "line2": "Access and contact details"
+    },
+    "lowerBridge": {
+      "title": "Guide to manager",
+      "line1": "Group needs and delay",
+      "line2": "Issue requiring a decision"
+    },
+    "rightZoneTitle": "Guide: group experience",
+    "rightSteps": [
+      {
+        "title": "Research and prepare",
+        "detail": "Select accurate stories and verify the route."
+      },
+      {
+        "title": "Brief and lead",
+        "detail": "Set meeting points and adjust commentary within the plan."
+      },
+      {
+        "title": "Report and hand off",
+        "detail": "Record the issue and pass it to the responsible contact."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before choosing a title",
+    "summary": "The same visitors can encounter both jobs, but the work product, working conditions and entry route differ. Five dimensions are visible first; expand for tools, entry and decision authority.",
+    "roleAColumn": "Entertainment and recreation manager",
+    "roleBColumn": "Tour guide and escort",
+    "expandButtonLabel": "Show 3 more: Tools, education and approval",
+    "collapseButtonLabel": "Hide tools, education and approval",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "What you deliver",
+        "roleA": "A workable program and operating plan connects the timetable, staff assignments, space and budget. A manager follows up when resources or opening conditions change, and documents the decision for the people who will execute it.",
+        "roleB": "A researched and paced visit connects a particular group with a place. A guide prepares talking points, meeting locations and a route, answers questions and passes unresolved access or timing problems to the site contact.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Where the work happens",
+        "roleA": "A recreation center, park, fitness facility or entertainment venue can have programs, facilities and customer services to coordinate. A public agency and a private attraction can distribute management and purchasing authority differently.",
+        "roleB": "Museums, historic sites, cities and outdoor attractions offer different routes and stories. A guide may be employed by an operator or work independently; a museum interpreter and a multiday travel guide do not necessarily have the same duties.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cycle",
+        "dimension": "Program and visitor cycles",
+        "roleA": "A manager can coordinate a recurring program, a seasonal operation or a single event. The useful question is how a proposed change affects other slots, staff coverage, accessible space and the approved budget.",
+        "roleB": "A guide prepares for each assigned departure and adjusts the delivery to the visitors and site conditions. Seasonal or part-time work is possible; actual paid departures, preparation time and cancellation rules matter to annual earnings.",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "Environment and trade-offs",
+        "roleA": "Expect a mix of desk planning, site checks and conversations about staffing or customer problems. Some jobs include evenings, weekends or events. Competing requests and a limited budget can make a schedule hard to satisfy for everyone.",
+        "roleB": "Walking, standing, outdoor weather and speaking to groups can be part of a route; other roles are indoors. Repeating a tour while responding patiently to unfamiliar questions can be rewarding or tiring. Check route length, breaks and accessibility.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "When the plan changes",
+        "roleA": "The person designated by the organization confirms what can change. A manager may coordinate an alternate room, but a manager title alone does not grant permission to override capacity, contracts or site rules.",
+        "roleB": "The guide keeps the group informed, works within the confirmed plan and reports constraints. Changing an explanation is different from promising entry or moving a group into an unapproved space.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "A staff roster, calendar, budget worksheet, incident log and venue capacity plan turn a program into assignments. The important skill is reconciling conflicts and recording a decision, not merely filling cells.",
+        "roleB": "A route map, source notes, accessibility information, timetable and group briefing support interpretation. A guide needs to know where a fact came from and which details are current before presenting them.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and transition",
+        "roleA": "BLS lists a bachelor’s degree and related experience as typical entry preparation for the manager group. A degree is not a promise of a management appointment: compare net cost, relevant supervised work and the actual job specification.",
+        "roleB": "BLS identifies a high school diploma or equivalent as typical entry education for the broader guide group. Employers and local governments can add training, knowledge tests or licenses. Paid guiding hours, preparation time and seasonal gaps shape the first year.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Approval and responsibility",
+        "roleA": "The employer assigns hiring, purchasing, safety and schedule authority. A draft roster demonstrates planning; it does not itself authorize a shift, a purchase or admission to a site. Ask who signs off and who is accountable for an exception.",
+        "roleB": "A city credential, employer appointment and site access are different things. A sightseeing guide license can authorize activity within its legal scope; it is not a blanket permission to change a venue’s admission rules or lead at every site.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A gallery opens twenty minutes late",
+    "summary": "This is a paper simulation of a venue and group, not a real operating instruction. It illustrates an information handoff in a museum; the people assigned below have no actual authority.",
+    "triggerLabel": "Situation: ",
+    "triggerBody": "A gallery expected at 10:00 will open no earlier than 10:20. A group of eighteen has arrived. A waiting room with twenty seats is available from 10:00 for a fifteen-minute introduction; an outdoor loop takes at least twenty-five minutes.",
+    "triggerCaveat": "The venue lead in this exercise decides the space and revised entry. The guide can change the introduction but cannot promise admission before the venue confirms it. Neither role can infer actual capacity or access from this example.",
+    "rows": [
+      {
+        "stage": "Identify the constraint",
+        "roleLabel": "Guide",
+        "tone": "roleB",
+        "verifiedFacts": "Eighteen visitors; the announced opening is no earlier than 10:20.",
+        "openGaps": "Whether the room and a revised admission time are approved; individual access needs.",
+        "actionAndApproval": "Tell the assigned venue lead the group size and needs. Keep the group together without promising that the gallery will open at 10:20."
+      },
+      {
+        "stage": "Confirm the operating change",
+        "roleLabel": "Venue lead in the simulation",
+        "tone": "roleA",
+        "verifiedFacts": "The waiting room seats twenty and a fifteen-minute introduction fits before 10:20.",
+        "openGaps": "Final opening confirmation and permission for the room.",
+        "actionAndApproval": "If the designated venue lead approves the room, communicate the waiting location, time to recheck and a contact. The outdoor loop cannot finish by 10:20."
+      },
+      {
+        "stage": "Brief and report",
+        "roleLabel": "Guide",
+        "tone": "roleB",
+        "verifiedFacts": "The approved waiting location and next check time, once communicated.",
+        "openGaps": "The final release to enter and any unresolved visitor needs.",
+        "actionAndApproval": "Deliver the introduction in the confirmed room, count the group and await the lead’s entry decision. If opening remains unconfirmed, explain the next update rather than inventing a time."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close the handoff",
+    "recoveryAcceptanceCriteria": "A usable record names the approved waiting place, group size, next update time, responsible contact and actual admission decision. The guide repeats the meeting point and checks that the group is ready before moving. An unconfirmed opening stays open in the record.",
+    "defenseLayerNote": "This simulated handoff is not a venue safety plan. Real accessibility, capacity, emergency and admission procedures belong to the organization and its designated authority."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and local permissions",
+    "summary": "Start with the statistical group, then work out the real paid time and entry costs in an offer. A city license and an employer’s training requirement answer different questions.",
+    "salaryHeading": "What the wage numbers can and cannot say",
+    "salaryBody": "The 90th percentile of the broad guide group ($60,930) sits just below the manager 25th percentile ($61,060): the thresholds nearly meet, but they do not describe a particular applicant. In May 2025 national OEWS estimates, the 10th, 25th, 50th, 75th and 90th annual percentiles were $46,270 / $61,060 / $79,520 / $104,770 / $139,110 for managers, SOC 11-9072, and $28,520 / $32,910 / $38,120 / $47,700 / $60,930 for tour and travel guides, SOC 39-7010. The latter combines occupations and is not an exact tour-guide-only wage. Both series are for the same national period and annual unit, so their reported medians can be subtracted ($41,400); the difference is between unequal occupational scopes, not a causal premium or an offer prediction. OEWS covers wage and salary employees and excludes overtime premiums and employer-paid benefits; BLS says tips are included in the guide wage data.\n\nA management offer may specify a salary, paid time off and a conditional bonus; guiding can be hourly, per departure or self-employed, with tips and unpaid gaps governed by the actual arrangement. OEWS annualizes most hourly estimates at 2,080 hours; it does not promise that many paid hours. A seasonal guide’s actual annual cash depends on paid preparation, departures and weeks. The Florida manager median was $83,520; the broad guide median was $44,450 in New York and $32,060 in Louisiana. These are state examples, not same-city matched offers, and independent contractor revenue is not employee wage.\n\nFor two offers in the same city and level, put guaranteed cash, expected paid hours and weeks, benefits, travel and training costs on separate lines. Calculate a no-bonus, no-overtime case before adding conditional amounts. Check whether paid preparation and cancellations are included, and compare the value of health and retirement contributions separately. If a degree is contemplated, subtract grants from tuition and fees, add living costs, identify borrowing and compare the date paid work begins with the guide route. By year five, compare accumulated earnings and debt alongside the actual portfolio of supervised operations or interpretation; neither route guarantees a particular promotion or income.",
+    "certs": [
+      {
+        "name": "City sightseeing guide license: New York City",
+        "officialScope": "NYC requires a sightseeing guide license for described sightseeing guiding activities within the city. The city checklist sets an age minimum of 18 and application requirements.",
+        "workplaceBoundary": "This is a city requirement for the defined activity, not a New York State or nationwide license for all guides. An employer or site can impose separate conditions.",
+        "verificationTips": "Read the current DCWP checklist and verify the activity and location before accepting work.",
+        "officialLinks": [
+          {
+            "label": "NYC sightseeing guide license checklist",
+            "href": "https://www.nyc.gov/assets/dca/downloads/pdf/businesses/LicensingChecklist-SightseeingGuide-English.pdf",
+            "note": "City activities and application requirements; May 2025."
+          }
+        ]
+      },
+      {
+        "name": "City tour guide permit: New Orleans",
+        "officialScope": "New Orleans describes a city tour guide permit and requires an initial history and culture test, among other application conditions.",
+        "workplaceBoundary": "The city permit is not a general Louisiana or U.S. requirement. It does not grant access to an individual museum or park.",
+        "verificationTips": "Check the city’s current permit page and the employer’s site authorization separately.",
+        "officialLinks": [
+          {
+            "label": "New Orleans tour guide permit",
+            "href": "https://nola.gov/tour-guide-permit/",
+            "note": "City permit and initial test requirements."
+          }
+        ]
+      },
+      {
+        "name": "Employer training and education",
+        "officialScope": "BLS describes typical entry education for each occupational group; that statistical description is not a universal legal license.",
+        "workplaceBoundary": "A degree, certificate, venue training and a city license each serve different purposes. Hiring and delegation remain the employer’s decisions.",
+        "verificationTips": "Check the actual job description, training cost, paid practice and who reviews your work.",
+        "officialLinks": [
+          {
+            "label": "BLS: Entertainment and recreation managers",
+            "href": "https://www.bls.gov/ooh/management/entertainment-and-recreation-managers.htm",
+            "note": "Work, education and pay."
+          },
+          {
+            "label": "BLS: Tour and travel guides",
+            "href": "https://www.bls.gov/ooh/personal-care-and-service/tour-and-travel-guides.htm",
+            "note": "Broader occupation: work, pay and work schedules."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four offer details worth recording",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Guaranteed pay",
+        "question": "Which hours, departures or salary are guaranteed, and how are preparation and cancellation paid?"
+      },
+      {
+        "label": "Level and progression",
+        "question": "Which budget, staffing, interpretation or supervisory duties count toward the next grade?"
+      },
+      {
+        "label": "Core work",
+        "question": "When will a new hire prepare a real program plan or researched route with feedback?"
+      },
+      {
+        "label": "Compare cash and costs",
+        "question": "What paid weeks, benefits, travel, training costs and conditional bonuses belong in the same-city calculation?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day work sample",
+    "summary": "Choose one or try both tracks. Print or save the public O*NET descriptions and NPS table before starting; every task is offline, on paper, requires no login and creates no authority to act at a site. Each week ends with a distinct artifact another reader can check.",
+    "tracks": [
+      {
+        "id": "manager",
+        "title": "Operations portfolio",
+        "badge": "Manager track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the O*NET manager tasks to build a one-page task map with five duties, one proposed output for each and a source reference. Mark each approval owner as an assumption until an employer confirms it."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the NPS monthly average table to make a two-column seasonality note. Record four named months with values and period, and list three additional inputs needed before proposing staffing; never convert visits directly into shifts."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "On paper, design a hypothetical one-day program with three time slots, two rooms and staff coverage assumptions. Mark one conflict and draft two alternatives for the designated lead to evaluate."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Package a one-page operating handoff, a cost worksheet with labeled assumptions and a revision log. Check that every proposed decision has an owner, that no invented cost is presented as fact, and that another reader can trace all inputs."
+          }
+        ]
+      },
+      {
+        "id": "guide",
+        "title": "Interpretation portfolio",
+        "badge": "Guide track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET guide tasks and draft a one-page route preparation checklist. Include five tasks, three visitor questions and a space for verifying site permissions."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Using the NPS public visitation table, write a 100-word interpretation of what the monthly averages do and do not measure. Identify two numerical values, the five-year period and one unanswered visitor question."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a paper route card for a hypothetical museum: three stops, an accessible alternative marked for verification, a meeting point and an update contact. Write a 90-second introduction without claiming a real site has approved the route."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble a source list, a group briefing and a delay handoff. Have another reader identify the meeting point, the person who decides access and two claims that still need verification; revise any ambiguity."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Neither list is a score. Pick one skill to practice and independently decide which working conditions you can accept.",
+    "skillsHeading": "Skills to build",
+    "skillsOptions": [
+      {
+        "id": "schedule",
+        "track": "roleA",
+        "label": "Build a program schedule",
+        "summary": "Put times, staff and spaces on one page and mark conflicts.",
+        "interviewQuestions": [
+          "Who reviews the first schedule I prepare?"
+        ]
+      },
+      {
+        "id": "budget",
+        "track": "roleA",
+        "label": "Explain a resource trade-off",
+        "summary": "Connect a proposed activity to a cost and an approval owner.",
+        "interviewQuestions": [
+          "Which budget decisions can this role recommend or approve?"
+        ]
+      },
+      {
+        "id": "research",
+        "track": "roleB",
+        "label": "Research and explain a place",
+        "summary": "Trace a short interpretation to a source and distinguish uncertainty.",
+        "interviewQuestions": [
+          "Who checks a new guide’s factual material?"
+        ]
+      },
+      {
+        "id": "group",
+        "track": "roleB",
+        "label": "Give a useful group briefing",
+        "summary": "Name the route, meeting point and contact in plain language.",
+        "interviewQuestions": [
+          "How does a new guide practice and receive feedback?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to evaluate",
+    "conditionsOptions": [
+      {
+        "id": "interruptions",
+        "track": "roleA",
+        "label": "Competing requests",
+        "summary": "Compare the number of programs, coverage gaps and escalation path.",
+        "interviewQuestions": [
+          "What happens when two events need the same room?"
+        ]
+      },
+      {
+        "id": "hours",
+        "track": "roleA",
+        "label": "Events and irregular hours",
+        "summary": "Check weekend and evening expectations and time off.",
+        "interviewQuestions": [
+          "What did the last event schedule require?"
+        ]
+      },
+      {
+        "id": "walking",
+        "track": "roleB",
+        "label": "Walking and weather",
+        "summary": "Compare route length, standing time and indoor alternatives.",
+        "interviewQuestions": [
+          "What are the route and break arrangements?"
+        ]
+      },
+      {
+        "id": "season",
+        "track": "roleB",
+        "label": "Variable paid hours",
+        "summary": "Separate paid preparation from departures and seasonal gaps.",
+        "interviewQuestions": [
+          "How many hours and weeks are guaranteed?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring a specific posting and mark the deliverable, its reviewer and one working condition to verify."
+    ],
+    "crossTrackNote": "Keep interest in an activity separate from the conditions under which you can do it sustainably. A strong speaker may prefer planning; an experienced manager may enjoy guiding.",
+    "offlinePrintHint": "Print this list and compare two real openings without adding the skills and conditions together."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a real visitation table in five minutes",
+    "summary": "Choose one track and work on paper. The public NPS table is the shared input; the site and assignments below are an editorial simulation. No login, booking, contact, site visit or actual schedule change is needed.",
+    "publicLinksHeading": "Official table: ",
+    "publicLinks": [
+      {
+        "label": "NPS Rocky Mountain visitation table",
+        "href": "https://www.nps.gov/subjects/concessions/upload/04-CC-ROMO004-26-Business-Opportunity.pdf#page=6",
+        "note": "Printed page 4, Figure 3, 2020–2024 five-year monthly averages."
+      }
+    ],
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Offline facts and simulation: ",
+    "factSummary": "NPS Rocky Mountain National Park Figure 3 reports five-year average monthly recreation visitation for 2020–2024: June 601,606 (14.8% of the annual average) and July 786,590 (19.4%). July exceeds June by 184,984, about 30.75% of June. These are visit estimates, not distinct people, reservations, guided departures or required staff.\n\nSimulation: A recreation venue is drafting a paper summer program. Its designated lead can approve any schedule; a guide can draft an explanation but cannot approve admission. No visitor count, site capacity, reservation or staff availability is supplied. Neither track may claim the NPS park has adopted this plan.",
+    "taskA": {
+      "title": "Manager track: write a planning note",
+      "instruction": "Compare the two source values and identify the period. Propose one information request before drafting a staffing plan, name the designated lead as decision owner, and record why the table alone cannot determine a shift count."
+    },
+    "taskB": {
+      "title": "Guide track: write a visitor briefing",
+      "instruction": "Explain the two numbers and their period without turning visits into people or bookings. Write a short visitor-facing interpretation, then identify the question you would send to the designated lead before promising a departure or access."
+    },
+    "rubricTitle": "Check your answer",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Use both shared checks and the two checks for your selected track.",
+    "rubricItems": [
+      "Both: State June and July values, their 2020–2024 five-year monthly average period and the higher month.",
+      "Both: Distinguish recreation visits from unique people, bookings and actual staffing requirements.",
+      "Track A: Request a concrete missing operational input and avoid calculating a shift count.",
+      "Track A: Send the proposed schedule to the designated lead for a decision.",
+      "Track B: Give visitors a clear, faithful interpretation of the comparison.",
+      "Track B: Ask the designated lead about permission or departure before promising either."
+    ],
+    "sampleAnswerALabel": "Sample manager note: ",
+    "sampleAnswerA": "The NPS table gives June 601,606 and July 786,590 as five-year average monthly recreation visits for 2020–2024. July is higher by 184,984. These are visits, not unique people or bookings, and they do not determine a shift count. Before proposing a schedule, I need the venue’s actual reservations, capacity and staff availability. I would put those inputs and two coverage options in a draft for the designated lead to decide. This is a paper planning exercise, not an instruction to the park.",
+    "sampleAnswerBLabel": "Sample guide briefing: ",
+    "sampleAnswerB": "The NPS table shows an average of 601,606 June recreation visits and 786,590 July recreation visits over 2020–2024. July’s average was higher by 184,984; these visits are not a count of different people or bookings. The table also cannot tell us how many staff or departures are needed. For this simulated visit, I would ask the designated lead whether the proposed route and departure have permission before telling the group they are available. I would describe the figures as historical averages, not a promise about today."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use the one tool that answers your current question; there is no need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Explore activities you may want to try.",
+        "purposeHint": "Choose this when you are still exploring directions.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Consider work style",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work style and conditions.",
+        "purposeHint": "Choose this when working conditions are your question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Place another two occupations side by side.",
+        "purposeHint": "Choose this when another role is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record actions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Prepare questions",
+        "description": "Keep questions and next actions in one place.",
+        "purposeHint": "Choose this when you have a role or interview to investigate.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each career profile",
+    "profileLinks": [
+      {
+        "label": "Entertainment and recreation manager",
+        "href": "/en/career/jobs/entertainment-and-recreation-managers-except-gambling"
+      },
+      {
+        "label": "Tour guide and escort",
+        "href": "/en/career/jobs/tour-guides-and-escorts"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare pay and progression?",
+      "answer": "Compare guaranteed annual cash first, then conditional payments and benefits. A manager’s offer can combine base salary with a performance bonus; a guide’s can specify hourly or per-tour pay, paid preparation and tips. For an employee, identify which hours are paid and whether overtime rules apply; for an independent contractor, subtract business costs before comparing revenue with wages. Ask whether responsibility for staffing, a program budget, route development or specialist interpretation affects the employer’s grade and review criteria. Avoid a role limited indefinitely to copying schedules or repeating a script without feedback: ask when you can contribute to a real plan or develop an interpretation. Put two same-city, same-level offers on the same paid-week and hour basis, then list benefits, travel, training, unpaid gaps and uncertain bonuses separately. The BLS figures describe populations, not your guaranteed pay."
+    },
+    {
+      "id": "entry",
+      "question": "Which job can I enter sooner?",
+      "answer": "A guiding role may have a shorter formal education route, while a manager opening can require both a degree and related experience. BLS describes a high school diploma as typical entry education for the broad guide group and a bachelor’s degree plus related experience for recreation managers. Compare actual hiring requirements, license processing and paid training before assuming a start date. A degree’s net tuition, living costs and loans matter alongside any wages earned during study. Five years later, compare debt and accumulated earnings as well as whether you have supervised operational work or a researched interpretation portfolio. Neither route guarantees a job."
+    },
+    {
+      "id": "license",
+      "question": "Do tour guides need a license everywhere in the United States?",
+      "answer": "No single city example establishes a national rule. New York City requires a sightseeing guide license for its described sightseeing activities in the city, and New Orleans has its own tour guide permit and initial test. The jurisdiction, activity and current municipal rules determine the question. A site can also require its own access or training, and a local permit does not authorize a guide to revise a venue’s admission policy. Check the official city page and employer before accepting the assignment."
+    },
+    {
+      "id": "switch",
+      "question": "Can a guide move into recreation management?",
+      "answer": "Yes, a guide can use route planning, visitor communication and incident handoffs as evidence of relevant work. To demonstrate a management transition, add a supervised program schedule, staffing plan and budget worksheet, and identify the person who approved each real decision. The new employer decides whether the experience and education meet its requirements. A manager moving toward guiding can practice research, concise interpretation and group briefings, then check local permit and site requirements."
+    },
+    {
+      "id": "difference",
+      "question": "Who controls a delayed tour?",
+      "answer": "The organization’s designated authority decides access and any change outside the guide’s delegated scope. A manager can coordinate staff, room availability and the revised program if assigned that responsibility; a guide can explain the situation, lead an authorized alternative and report group needs. A manager title or guide license alone does not prove permission to reopen a gallery. Confirm the next update time and decision owner before promising visitors an entry time."
+    },
+    {
+      "id": "seasons",
+      "question": "What should I know about seasonal work?",
+      "answer": "Compare paid weeks and preparation time as well as the posted hourly rate. BLS notes that the broader guide group includes part-time and seasonal work, with weekends, evenings and holidays possible. A recreation program can also have changing schedules and event periods. Ask how cancellations, travel between sites and training are paid, and whether there is work between seasons. Visitation figures can inform questions about timing; they do not establish staffing levels or a guaranteed number of paid departures."
+    },
+    {
+      "id": "automation",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A calendar or spreadsheet can organize a draft roster, and a text tool can help outline a briefing from material a person supplies. A draft is only useful after the responsible person checks source accuracy, opening times, accessibility, staffing constraints and permission. The manager or designated lead still makes authorized operating decisions; the guide still responds to the group and reports a changing situation. Do not present generated local history as verified or treat a suggested route as site approval. These workflow boundaries do not imply a measured replacement rate."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupational tasks and U.S. pay",
+      "links": [
+        {
+          "label": "O*NET: Entertainment and recreation managers",
+          "href": "https://www.onetonline.org/link/details/11-9072.00",
+          "note": "Tasks and occupational identity 11-9072.00."
+        },
+        {
+          "label": "O*NET: Tour guides and escorts",
+          "href": "https://www.onetonline.org/link/summary/39-7011.00",
+          "note": "Tasks and occupational identity 39-7011.00."
+        },
+        {
+          "label": "BLS: Entertainment and recreation managers",
+          "href": "https://www.bls.gov/ooh/management/entertainment-and-recreation-managers.htm",
+          "note": "Work, education and pay."
+        },
+        {
+          "label": "BLS: Tour and travel guides",
+          "href": "https://www.bls.gov/ooh/personal-care-and-service/tour-and-travel-guides.htm",
+          "note": "Broader occupation: work, pay and work schedules."
+        },
+        {
+          "label": "O*NET manager wage table",
+          "href": "https://www.onetonline.org/link/localwages/11-9072.00?st=FL",
+          "note": "May 2025 national and Florida OEWS estimates."
+        },
+        {
+          "label": "O*NET guide wage table: New York",
+          "href": "https://www.onetonline.org/link/localwages/39-7011.00?st=NY",
+          "note": "May 2025; wages are for the broader tour and travel guides group."
+        },
+        {
+          "label": "O*NET guide wage table: Louisiana",
+          "href": "https://www.onetonline.org/link/localwages/39-7011.00?st=LA",
+          "note": "May 2025; wages are for the broader tour and travel guides group."
+        },
+        {
+          "label": "BLS: OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Covered employee pay and exclusions."
+        },
+        {
+          "label": "BLS: OEWS calculation",
+          "href": "https://www.bls.gov/opub/hom/oews/calculation.htm",
+          "note": "Annual wage estimates and 2,080-hour convention."
+        }
+      ]
+    },
+    {
+      "id": "permissions",
+      "title": "Local permissions and pay conditions",
+      "links": [
+        {
+          "label": "NYC sightseeing guide license checklist",
+          "href": "https://www.nyc.gov/assets/dca/downloads/pdf/businesses/LicensingChecklist-SightseeingGuide-English.pdf",
+          "note": "City activities and application requirements; May 2025."
+        },
+        {
+          "label": "New Orleans tour guide permit",
+          "href": "https://nola.gov/tour-guide-permit/",
+          "note": "City permit and initial test requirements."
+        },
+        {
+          "label": "U.S. Department of Labor: overtime FAQ",
+          "href": "https://www.dol.gov/agencies/whd/flsa/faq",
+          "note": "Federal overtime and coverage."
+        },
+        {
+          "label": "Federal Student Aid: compare aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net price and borrowing."
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Public visitor data and definitions",
+      "links": [
+        {
+          "label": "NPS Rocky Mountain visitation table",
+          "href": "https://www.nps.gov/subjects/concessions/upload/04-CC-ROMO004-26-Business-Opportunity.pdf#page=6",
+          "note": "Printed page 4, Figure 3, 2020–2024 five-year monthly averages."
+        },
+        {
+          "label": "NPS visitor statistics FAQ",
+          "href": "https://home.nps.gov/subjects/socialscience/statistics-faq.htm",
+          "note": "Definitions and limits of visitation statistics."
+        },
+        {
+          "label": "NPS visitor use data",
+          "href": "https://www.nps.gov/subjects/socialscience/visitor-use-statistics-dashboard.htm",
+          "note": "Reporting and data limitations."
+        }
+      ]
+    }
+  ]
+}

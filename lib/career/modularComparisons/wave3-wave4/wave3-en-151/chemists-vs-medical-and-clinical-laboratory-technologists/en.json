@@ -1,0 +1,660 @@
+{
+  "pairId": "chemists-vs-medical-and-clinical-laboratory-technologists",
+  "locale": "en",
+  "title": "Chemists vs. Clinical Laboratory Technologists: Develop an Analytical Finding or Review a Clinical Report?",
+  "description": "Compare chemists and clinical laboratory technologists by report ownership, U.S. licensing and wage scope, and a synthetic records-only desk exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "Two printouts show the same number and look almost interchangeable. One belongs to a chemist's research memo; the other sits in a clinical report queue with an unresolved quality flag. The chemist asks what the analytical method establishes for the named nonclinical sample or project. The clinical laboratory technologist checks whether the report record satisfies the requirements and permission that govern the assigned clinical work. If you would rather investigate why a method produced a surprising result, start with analytical chemistry. If you prefer structured review of consequential records and can handle the pace of a healthcare setting, study the clinical laboratory route and its gatekeeping requirements.",
+    "roleA": {
+      "badgeTitle": "Chemists",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Analytical chemist; Research Scientist I, Chemical Sciences",
+      "keywords": "Nonclinical analytical methods, chemical measurement and quality assurance"
+    },
+    "roleB": {
+      "badgeTitle": "Clinical Laboratory Technologists",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Clinical Laboratory Scientist in California; Medical Laboratory Scientist credential",
+      "keywords": "Clinical laboratory result records, personnel authorization and quality documentation"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the assignment",
+    "interviewBoundaryQuestions": [
+      "As a new chemist, would I write the method scope and discuss the exceptions, or only assemble data from an existing workflow?",
+      "Which license, assigned duties and shift responsibilities attach to this clinical position, and who approves a report exception?"
+    ],
+    "riasecBoundaryNote": "The published Holland codes coincide. That overlap is consistent with both jobs involving evidence and careful records, but neither expresses your licensing eligibility, accuracy on the job or schedule preferences."
+  },
+  "topology": {
+    "title": "A method finding and a report record follow different routes",
+    "summary": "Both sides need traceable evidence. The organizational context determines the document to produce and which person can authorize its use.",
+    "ariaLabel": "Three steps each for Chemists and Clinical Laboratory Technologists",
+    "leftZoneTitle": "Chemists",
+    "leftSteps": [
+      {
+        "title": "Identify intended use",
+        "detail": "Specify the nonclinical question and where the analytical findings will go."
+      },
+      {
+        "title": "Record the measurement basis",
+        "detail": "Link the conclusion to the analytical method, quality evidence and reference material. Preserve a limit the reviewer can see."
+      },
+      {
+        "title": "Send for scoped review",
+        "detail": "Deliver a written conclusion and exceptions for the chemistry project or quality team’s decision."
+      }
+    ],
+    "centerZoneTitle": "A result and its documentation",
+    "upperBridge": {
+      "title": "Share approved context",
+      "line1": "A method memo can inform a discussion.",
+      "line2": "It carries only its named scope."
+    },
+    "lowerBridge": {
+      "title": "Keep authority with the lab",
+      "line1": "Confirm the record category and controls.",
+      "line2": "Refer unresolved questions within the assigned chain."
+    },
+    "rightZoneTitle": "Clinical Laboratory Technologists",
+    "rightSteps": [
+      {
+        "title": "Confirm the record context",
+        "detail": "Recognize when a report entry belongs to an assigned clinical workflow and has its required version and review status."
+      },
+      {
+        "title": "Document the exception",
+        "detail": "Use the laboratory information system and audit trail as assigned. Record what is missing and refer decisions outside your authorization."
+      },
+      {
+        "title": "Close the authorized handoff",
+        "detail": "The lab’s approved review and execution roles document what changed and preserve the prior identity where the report is corrected."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before you compare the titles",
+    "summary": "The comparison turns on intended use, individual qualifications and the institution's review chain. A similar instrument or numerical field can be part of very different work.",
+    "roleAColumn": "Chemists",
+    "roleBColumn": "Clinical Laboratory Technologists",
+    "expandButtonLabel": "Show Approval and responsibility and Advancement and mobility",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "dimension": "Core delivery",
+        "roleA": "An analytical finding, method evaluation or quality assurance memo tied to a nonclinical question. A project team needs to understand what the method covers and which uncertainty or exception matters.",
+        "roleB": "A reportable record or documented review exception within the clinical laboratory's assignment. The work product fits a reporting chain accountable for its use, and the person working on the record has defined qualifications and duties.",
+        "id": "dimension-1",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "Tools and evidence",
+        "roleA": "A method record, reference material certificate, analytical data export, sample identification and documented version history. A spreadsheet can surface a mismatched field, and the original record supports the signed claim.",
+        "roleB": "A laboratory information system, report history, audit trail and assigned quality documentation. The authorization attached to a named role matters as much as the ability to find the information quickly.",
+        "id": "dimension-2",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "Work conditions and costs",
+        "roleA": "Work varies between project analysis, testing and quality review. A deadline can add hours; an unresolved issue can send you back to a record long after the first draft. A job with repetitive report queues can feel different from an R&D project.",
+        "roleB": "Hospital and other always-open operations may include nights, weekends or holidays. Repeated documentary review, interruptions and responsibility for routing exceptions add strain. Ask for the actual rotation and escalation coverage before pricing a premium.",
+        "id": "dimension-3",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "Entry and changing careers",
+        "roleA": "A chemistry or closely related bachelor's can fit some entry jobs. Public-sector research titles may specify years of relevant research or a substitution. R&D progression can reward deeper scientific study or method responsibility.",
+        "roleB": "A technologist path generally starts with bachelor's-level preparation and recognized routes to certification or licensure where required. A technician role may have an associate-level entry route. It is a different title, and moving up depends on the regulator and accepted evidence.",
+        "id": "dimension-4",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "Employers and cycles",
+        "roleA": "Manufacturing, testing services, government and research employ chemists. Client delivery, release decisions and research deadlines create different priorities. Check whether the advertised work is funded to investigate methods or to support a regular testing queue.",
+        "roleB": "Hospitals and medical or diagnostic laboratories can staff different service hours. A hospital shift rotation and a single department assignment can differ in frequency and escalation. Ask who covers holidays and whether the position trains across sections.",
+        "id": "dimension-5",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "Approval and responsibility",
+        "roleA": "Writing the finding makes the chemist accountable for its evidence. Quality or project approval decides its external use; formal delegation determines who maintains the controlled record.",
+        "roleB": "A state credential, federal qualification and the lab’s assignment answer distinct questions. Check the local role for who verifies information, who authorizes an exception and who records the disposition.",
+        "id": "dimension-6",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "Advancement and mobility",
+        "roleA": "Method development, investigation writing and review authority can broaden a chemistry career. A move into clinical work requires separately mapping your transcript, accepted experience and credential route.",
+        "roleB": "Specialty, education or lead duties may change the scope and timing demands. When thinking about a move to another state, compare its actual qualification routes before paying for training or counting on mobility.",
+        "id": "dimension-7",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A research number appears in the wrong review packet",
+    "summary": "A nonclinical project memo is sent in an internal packet alongside a paper mock-up of a clinical reporting record. Both have an identifier ending in 24. One co-worker asks whether the duplicate makes the two records interchangeable.",
+    "triggerLabel": "Two identifiers collide: ",
+    "triggerBody": "The project file has a method revision with a clear nonclinical intended use. The report mock-up has a different namespace and an unresolved reviewer flag. The two full identifiers are distinct.",
+    "triggerCaveat": "The packet, identifiers, numbers and assigned roles are synthetic. This comparison stays on paper and contains no real individual, sample, clinical result or system operation.",
+    "rows": [
+      {
+        "stage": "Scope the chemistry memo",
+        "roleLabel": "Chemists",
+        "tone": "roleA",
+        "verifiedFacts": "The method version and full nonclinical identifier can be matched in the paper packet.",
+        "openGaps": "There is no evidence that the finding was made for clinical reporting.",
+        "actionAndApproval": "The chemist drafts the limited memo; a quality lead approves any amendment; the project custodian updates the approved packet."
+      },
+      {
+        "stage": "Escalate the report discrepancy",
+        "roleLabel": "Clinical Laboratory Technologists",
+        "tone": "roleB",
+        "verifiedFacts": "The clinical mock-up uses a different namespace and still bears an unresolved flag.",
+        "openGaps": "The filing disposition is unknown until the designated reviewer resolves the flag in the approved exercise chain.",
+        "actionAndApproval": "The technologist drafts an exception handoff. The designated lab reviewer approves its disposition. The records operator records that decision."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes this review?",
+    "recoveryAcceptanceCriteria": "The chemistry review closes when the quality reviewer accepts a revised packet that names the full identifier and contains the stated method scope. The clinical exercise closes only after the designated lab reviewer resolves the recorded exception and authorizes the disposition within the paper scenario. The assigned file custodian and records operator execute their respective documented changes.",
+    "defenseLayerNote": "A scientific result can be good evidence for its intended use and unsuitable as a substitute for another reporting record. Keeping both complete identifiers prevents someone from mistaking a common suffix for proof of a common origin."
+  },
+  "payAndCerts": {
+    "title": "Pay, credentials and entry routes",
+    "summary": "One occupation-specific chemistry estimate and one combined clinical estimate give context. An offer still needs the title, setting, hours, premiums, entry costs and authority you would actually carry.",
+    "salaryHeading": "Compare the wage distributions and the contracts",
+    "salaryBody": "May 2025 national BLS OEWS puts the chemist median above the combined clinical laboratory median, but the clinical group’s P90 exceeds the chemist median. The chemistry row is occupation-specific; the clinical BLS row, SOC 29-2010, pools technologists and technicians at all five points. A subtraction compares the rows, not the two exact job titles. At P10, P25, P50, P75 and P90, respectively, Chemists were at $58,460, $69,460, $91,240, $125,550, $160,830 per year. Clinical Laboratory Technologists and Technicians (combined) were at $38,910, $47,650, $62,930, $81,450, $100,990 per year. State medians for chemists and the combined clinical group, respectively, were $97,860 a year and $76,010 a year in California, and $90,600 a year and $97,280 a year in New York. These statewide estimates pool different employers and are neither city quotes nor starting rates. OEWS measures straight-time gross wages for covered wage-and-salary employees, excluding the self-employed, overtime premiums, shift differentials and employer-paid benefits.\n\nA chemistry employer may buy work on a salary grade or an hourly schedule with separate terms for overtime or an incentive. A clinical employer may quote an hourly base or salary, then specify evening, night, weekend or holiday differentials and any call obligations in writing. Published wage distributions omit shift differentials, so ask for the scheduled hours to which the premium actually attaches. Grade progression can depend on distinct responsibilities: chemistry method ownership on one side, documented scope, lead duties or specialty qualifications on the other. Use the written pay rules to see which assignments are compensated.\n\nIn the same metro match grade, full-time equivalent, start date and benefits. Convert guaranteed hours at base pay, then add a separate line for documented premium hours. Compare five cash-flow years from your current degree. On the clinical route price net qualifying tuition, recognized training, time awaiting credentials, borrowing and accepted paid work during study. On the chemistry route price the earliest actual bachelor’s-level hire, or the cost and funding of an advanced degree if the work requires it. An associate track may reach paid technician work sooner; enter technologist pay only at the separately confirmed qualifying date.",
+    "certs": [
+      {
+        "name": "CLIA and state licensure",
+        "officialScope": "Federal CLIA sets testing-personnel qualifications by complexity and, for high-complexity testing, requires a current state license where the state requires it. One California Clinical Laboratory Scientist Generalist route uses a qualifying bachelor’s degree and a year of acceptable trainee work or an approved equivalent, plus the required examinations. The coursework for that route includes 16 semester credits each in chemistry and biological science and 3 in physics, math or statistics, or their quarter equivalents. New York’s Clinical Laboratory Technologist route accepts specific documented education or other approved routes, including certain credentials.",
+        "workplaceBoundary": "A state's licensing decision is separate from the laboratory's federal responsibilities and from assigning an employee to a specific reporting role. A permitted route in one jurisdiction does not automatically settle requirements in another. New York’s current supervised Limited Permit is for an applicant who meets the other license requirements and still needs the exam. Its separate Provisional Permit is a supervised option for eligible applicants completing education or exam requirements. The former Limited License expired in 2018.",
+        "verificationTips": "Line up the relevant route, education, exam evidence and employer responsibilities before paying for a program. Read the California and New York documents for the exact license type.",
+        "officialLinks": [
+          {
+            "label": "Federal CLIA high-complexity personnel qualifications",
+            "href": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-493/subpart-M/section-493.1489",
+            "note": "Qualifications by testing complexity; state rules are separate."
+          },
+          {
+            "label": "California CDPH final clinical personnel rule text",
+            "href": "https://www.cdph.ca.gov/Programs/OLS/CDPH%20Document%20Library/DPH-20-007_Final_Text_ADA.pdf#page=30",
+            "note": "Printed pp. 30–31, generalist examination and degree route, pp. 32 onward for MLT transition."
+          },
+          {
+            "label": "NYSED Clinical Laboratory Technologist Form 2",
+            "href": "https://www.op.nysed.gov/sites/op/files/2023-03/clt2.pdf#page=1",
+            "note": "Page 1 identifies education and alternative documentary routes."
+          },
+          {
+            "label": "NYSED clinical laboratory professions advisory",
+            "href": "https://www.op.nysed.gov/releases/advisory-notices/clinical-laboratory-professions",
+            "note": "Alternative credentials and accepted qualifying jurisdictions."
+          },
+          {
+            "label": "NYSED Clinical Laboratory Technologist full license requirements",
+            "href": "https://www.op.nysed.gov/professions/clinical-laboratory-technologists/full-license-requirements",
+            "note": "Limited Permits and Provisional Permits describe separate supervised routes."
+          },
+          {
+            "label": "NYSED Clinical Laboratory Technologist license options",
+            "href": "https://www.op.nysed.gov/professions/clinical-laboratory-technologists/license-options",
+            "note": "Full and restricted licenses and the expiration of the former Limited License."
+          }
+        ]
+      },
+      {
+        "name": "ASCP Medical Laboratory Scientist certification",
+        "officialScope": "ASCP Board of Certification sets its MLS exam eligibility routes. New York lists accepted national credentials in an alternate qualification route.",
+        "workplaceBoundary": "The credential can be evidence for one state’s decision or a hiring qualification. You still need the state license if required, and the laboratory must assign duties and assess competency.",
+        "verificationTips": "Confirm your eligibility route with ASCP, then verify how the state uses that credential. Keep it separate from the Medical Laboratory Technician credential.",
+        "officialLinks": [
+          {
+            "label": "ASCP Board of Certification eligibility pathways",
+            "href": "https://www.ascp.org/boc/explore-credentials/eligibility-pathways",
+            "note": "Choose the issuer's distinct Medical Laboratory Scientist or Medical Laboratory Technician route."
+          },
+          {
+            "label": "NYSED clinical laboratory professions advisory",
+            "href": "https://www.op.nysed.gov/releases/advisory-notices/clinical-laboratory-professions",
+            "note": "Alternative credentials and accepted qualifying jurisdictions."
+          },
+          {
+            "label": "CMS laboratory personnel report",
+            "href": "https://www.cms.gov/Medicare/CMS-Forms/CMS-Forms/Downloads/CMS209.pdf#page=1",
+            "note": "Personnel roles and qualifications under CLIA, separate from an individual's state credential."
+          }
+        ]
+      },
+      {
+        "name": "Chemistry public-sector eligibility",
+        "officialScope": "California’s Chemical Sciences Research Scientist I exam lists related bachelor's study and relevant research experience, with an advanced-study substitution as specified. In New York, the Environmental Chemist 2 promotion notice requires prior service in the named state titles.",
+        "workplaceBoundary": "The exam and service list concern appointment eligibility. A nonclinical chemistry appointment does not grant permission to do regulated clinical work.",
+        "verificationTips": "Check your posting's class, minimum qualifications and decision authority before borrowing credential language from a neighboring lab field.",
+        "officialLinks": [
+          {
+            "label": "California Research Scientist I, Chemical Sciences",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=2991",
+            "note": "Civil-service examination and minimum qualifications."
+          },
+          {
+            "label": "New York Environmental Chemist 2",
+            "href": "https://www.cs.ny.gov/examannouncements/announcements/prom/31-559020.cfm",
+            "note": "Minimum Qualifications and eligible-list appointment conditions."
+          },
+          {
+            "label": "California DTSC Research Scientist I job sample",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=426819",
+            "note": "Archived position includes method development, quality assurance and interpretation in the environmental chemistry laboratory."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Three items to check in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Rate by assignment",
+        "question": "Which hours or assignments receive a documented differential, and what base applies to the rest?"
+      },
+      {
+        "label": "Title and grade",
+        "question": "Which technologist or technician title and responsibility does the offer pay for?"
+      },
+      {
+        "label": "Training cash gap",
+        "question": "Which credits can transfer, and when can I start a paid assignment after required training?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Separate record skills from conditions specific to your chosen environment. You can like quality review and want nothing to do with rotating schedules. Check pay and licensure on their own terms.",
+    "skillsHeading": "Skills I want to develop",
+    "skillsOptions": [
+      {
+        "id": "skills-1",
+        "label": "Write the scope of a finding",
+        "summary": "Name the intended use, record version and statement the source cannot establish.",
+        "interviewQuestions": [
+          "What analytical report can a first-year chemist help draft, and who returns its review comments?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "skills-2",
+        "label": "Distinguish exceptions from corrections",
+        "summary": "Record the different identifiers, authority and unresolved ticket without treating a draft as final.",
+        "interviewQuestions": [
+          "Is there a de-identified or synthetic training example of an exception the first-year role would escalate?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "skills-3",
+        "label": "Read an authorization boundary",
+        "summary": "Explain which person prepares, which approves and which executes a change.",
+        "interviewQuestions": [
+          "Which part of a report revision is reviewed separately from data entry?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions I can accept",
+    "conditionsOptions": [
+      {
+        "id": "conditions-1",
+        "label": "Choose project work or a testing queue",
+        "summary": "Compare fixed deadlines, repetition and uninterrupted blocks before taking a chemistry opening.",
+        "interviewQuestions": [
+          "What is the first assignment that gets me from compiling values to reviewing analytical evidence?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "conditions-2",
+        "label": "Price the actual schedule",
+        "summary": "Think through travel, holidays, day-to-night rotation and availability in the staffed unit.",
+        "interviewQuestions": [
+          "How many evenings or weekends are in the written schedule, and who covers exceptions overnight?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "conditions-3",
+        "label": "Set the training budget",
+        "summary": "Count additional term costs, waiting time and maximum borrowing before paying for a credential.",
+        "interviewQuestions": [
+          "Does the confirmed qualifying route permit paid work alongside the required education?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "As a new chemist, would I write the method scope and discuss the exceptions, or only assemble data from an existing workflow?",
+      "Which license, assigned duties and shift responsibilities attach to this clinical position, and who approves a report exception?"
+    ],
+    "crossTrackNote": "A capability check tells you what to practice. A working-condition check tells you which offer to walk away from or negotiate. Keep those decisions separate.",
+    "offlinePrintHint": "Print or copy these questions and add the evidence you want an interviewer to show you."
+  },
+  "desktopExercise": {
+    "sectionTitle": "One shared suffix, two paper records",
+    "summary": "Give one track five minutes. Use the mock text below. The public sources explain traceability and report documentation. All identifiers and numbers are synthetic, with no people, samples, test protocol or real reporting system.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "Desk packet CL-4 revision 2, complete two-row packet. Row one is R-24, revision 2, nonclinical research use only, index value 14, review status approved for its stated scope. Row two is C-24, revision 1, demo report queue, index value 14, review status unresolved flag Q. An index value is an arbitrary document field with no clinical meaning. The case rule requires a full ID match and approved status before a row is tagged eligible for its named use.\n\nThe research quality reviewer can approve memo wording, and the project custodian files it. The designated lab reviewer can approve the paper exception’s disposition, and the records operator records it.",
+    "publicLinks": [
+      {
+        "label": "NIST metrological traceability FAQ",
+        "href": "https://www.nist.gov/metrology/metrological-traceability",
+        "note": "See §5.4.4, which distinguishes buying an SRM from establishing traceability."
+      },
+      {
+        "label": "CMS laboratory personnel report",
+        "href": "https://www.cms.gov/Medicare/CMS-Forms/CMS-Forms/Downloads/CMS209.pdf#page=1",
+        "note": "Personnel roles and qualifications under CLIA, separate from an individual's state credential."
+      }
+    ],
+    "taskA": {
+      "title": "Write the analytical routing note",
+      "instruction": "Draft a routing note that names the two complete IDs, their revision and status. State what the research approval covers and where the clinical exception goes. Name the two research-side roles."
+    },
+    "taskB": {
+      "title": "Draft the clinical records exception",
+      "instruction": "Write a mock exception memo identifying the two records, their revision and status. Preserve the unresolved disposition and say what documentary evidence would let an assigned person record closure. Name the two clinical-side roles."
+    },
+    "rubricTitle": "Check your work",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass when both common checks and both checks for your selected track are met.",
+    "rubricItems": [
+      "Common: Distinguish R-24 revision 2 from C-24 revision 1 despite equal index values.",
+      "Common: Confine R-24 to nonclinical use and keep Q open on C-24.",
+      "Track A: Deliver a routing note limiting research approval and directing the unresolved item to its reviewer.",
+      "Track A: Separate research quality reviewer approval from project custodian filing.",
+      "Track B: Deliver an exception note requiring documented authorization tied to C-24 revision 1 before recording closure.",
+      "Track B: Separate designated lab reviewer approval from records operator recording."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "R-24 revision 2 and C-24 revision 1 both have index 14 but are different records. Route R-24 only as approved nonclinical research evidence. C-24 is an unrelated demo report row with flag Q unresolved; refer that item to the designated lab reviewer without carrying the research approval over. The research quality reviewer approves the wording of the routing memo and the project custodian files the approved copy.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "C-24 revision 1 has index 14 and unresolved flag Q. R-24 revision 2 shares that number but carries only nonclinical research approval. Hold the demo disposition open. A closure entry needs the designated lab reviewer’s documented decision tied to C-24 revision 1. The designated lab reviewer can approve that disposition; the records operator records the approved decision. The equal index leaves both scopes and approval states exactly as supplied."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "A science background can point you toward both occupations. Use your notes about schedule and credential timing to narrow the next step before applying.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Read your six RIASEC interest dimensions and a three-letter code.",
+        "purposeHint": "Use it when you want activities to try before narrowing your shortlist.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Explore work activities, work style and working conditions.",
+        "purposeHint": "Use it when the daily setup is the main decision.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two other careers side by side",
+        "description": "Choose two occupation profiles and compare the work.",
+        "purposeHint": "Use it when an adjacent role might fit the evidence you want to work with.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next actions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Prepare for an interview",
+        "description": "Record the evidence you want to see, the condition you want to verify and your next action.",
+        "purposeHint": "Use it once you have a posting or a person to interview.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read both occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Chemists",
+        "href": "/en/career/jobs/chemists"
+      },
+      {
+        "label": "Clinical Laboratory Technologists",
+        "href": "/en/career/jobs/medical-and-clinical-laboratory-technologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "Can a chemistry degree qualify me for a clinical laboratory technologist job?",
+      "answer": "A qualifying chemistry degree may satisfy part of a state route. California’s CLS Generalist pathway specifies education, approved training or experience and an exam. In New York, the degree can fit a route that still requires accepted clinical education. Its supervised Limited Permit covers applicants who have met the other requirements and still need the exam. The separate Provisional Permit lets qualified applicants complete education or exam requirements under supervision. New York’s former Limited License expired in 2018. Confirm the training and permit route before enrolling."
+    },
+    {
+      "id": "faq-2",
+      "question": "Why are the published wage figures poor substitutes for an offer?",
+      "answer": "The two rows answer a labor-market question, and the clinical row deliberately aggregates technologists and technicians. A hospital job with a specific shift pattern and a chemistry job with standard hours can have distinctly different paid time. You cannot infer a particular credential premium, the size of the paid night rotation or whether an annual bonus will land. Even if two headlines match, one pay rate may cover more hours or different workload responsibilities. Build the decision from written guarantees before adding uncertain offsets."
+    },
+    {
+      "id": "faq-3",
+      "question": "How should I compare the pay structures of two job offers?",
+      "answer": "Start with guaranteed chemistry salary or hourly earnings and guaranteed clinical hours. Put shift differentials, conditional bonuses, call, paid time off and benefits on their own lines. For advancement, find how each employer rewards a specific responsibility, such as owning method discrepancies or serving as shift lead. Check that the role grows past exporting tables or copying records after orientation. At the same level and in the same city, compare a baseline on paid hours and a second case where the premium or bonus falls away. Subtract licensing fees, parking and unreimbursed commuting separately."
+    },
+    {
+      "id": "faq-4",
+      "question": "Will a clinical technician role get me to technologist work faster?",
+      "answer": "It can provide relevant experience, but the next step depends on recognized training and state pathways. BLS describes associate-level routes for technicians, while some technologist routes require a bachelor's and more evidence. New York’s form names particular routes involving both education and documented technician experience. Compare a direct qualifying degree or approved program with any staged path. Count time on payroll, credits that actually transfer and the date you would become eligible to apply for the technologist title. Treat both paths as options with distinct evidence, costs and waiting periods."
+    },
+    {
+      "id": "faq-5",
+      "question": "How can I tell if I would rather work in laboratory research or clinical operations?",
+      "answer": "Look at the role that spends time on the decision you want. In research, the satisfaction may come from establishing a narrower claim after several inconclusive reviews. In a clinical setting, it may come from making a reliable, traceable handoff at the end of a busy shift within a defined reporting chain. Ask for a description of a resolved problem at each employer. Find out whether they emphasize the measured claim, timely reporting, the reviewer’s handoff or a mix. Treat the examples as assignment evidence, and check how your actual shift would be staffed."
+    },
+    {
+      "id": "faq-6",
+      "question": "What do automation and AI change in 2026?",
+      "answer": "A spreadsheet can flag a mismatched value by an explicit rule. Clinical reporting regulations recognize both electronically transmitted and manually transcribed information. A tool can help surface a discrepancy or draft a nonclinical summary from authorized synthetic material. NIST describes plausible false output as a risk for generative AI, so a person checks the original identifiers, versions and stated scope before relying on any suggestion. Clinical report governance and assigned human responsibilities still apply. A tool’s generated explanation does not resolve an exception or confer the authority to enter a disposition."
+    },
+    {
+      "id": "faq-7",
+      "question": "Is an approved chemistry result adequate for a clinical report?",
+      "answer": "A project’s approval only applies to the work that approval covered. An analytical method memo may contribute to a discussion, while the clinical laboratory has separate oversight, documentation and qualified staff obligations. Ask which record governs the next intended use, and preserve the original identifiers so a later reviewer can see the difference. In a job interview, that distinction is a concrete way to show you can read accountability without asking for private records."
+    },
+    {
+      "id": "faq-8",
+      "question": "How can I sample the work without a lab placement?",
+      "answer": "A short paper review is useful if it mirrors one small decision. In chemistry, annotate a public measurement reference and make a scope note for a synthetic result. For clinical work, use a mock records discrepancy and state which facts can be verified from the page and which disposition needs a designated reviewer. Each artifact shows how you reason from evidence. Laboratory work and the required preparation for licensed roles are separate from a desk exercise; verify the accepted training routes with the actual program and regulator."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "wages",
+      "title": "May 2025 wage tables and coverage",
+      "links": [
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "May 2025 survey coverage and straight-time wage definitions."
+        },
+        {
+          "label": "BLS May 2025 OEWS release, Table 1",
+          "href": "https://www.bls.gov/news.release/archives/ocwage_05152026.pdf",
+          "note": "National occupational wage rows and the annualization footnote."
+        },
+        {
+          "label": "US wage table: Chemists",
+          "href": "https://www.onetonline.org/link/localwages/19-2031.00",
+          "note": "Annual wages or Hourly wages table > United States; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "US wage table: Clinical lab technologists and technicians",
+          "href": "https://www.onetonline.org/link/localwages/29-2011.00",
+          "note": "Annual wages or Hourly wages table > United States; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "CA wage table: Chemists",
+          "href": "https://www.onetonline.org/link/localwages/19-2031.00?st=CA",
+          "note": "Annual wages or Hourly wages table > California; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "CA wage table: Clinical lab technologists and technicians",
+          "href": "https://www.onetonline.org/link/localwages/29-2011.00?st=CA",
+          "note": "Annual wages or Hourly wages table > California; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "NY wage table: Chemists",
+          "href": "https://www.onetonline.org/link/localwages/19-2031.00?st=NY",
+          "note": "Annual wages or Hourly wages table > New York; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "NY wage table: Clinical lab technologists and technicians",
+          "href": "https://www.onetonline.org/link/localwages/29-2011.00?st=NY",
+          "note": "Annual wages or Hourly wages table > New York; BLS 2025 wage data attribution"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Occupation, appointment and work evidence",
+      "links": [
+        {
+          "label": "BLS chemists and materials scientists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/chemists-and-materials-scientists.htm",
+          "note": "Duties, education, settings and separate wage rows."
+        },
+        {
+          "label": "O*NET chemist tasks",
+          "href": "https://www.onetonline.org/link/summary/19-2031.00#Tasks",
+          "note": "Analytical methods, records and reports."
+        },
+        {
+          "label": "California Research Scientist I, Chemical Sciences",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=2991",
+          "note": "Civil-service examination and minimum qualifications."
+        },
+        {
+          "label": "New York Environmental Chemist 2",
+          "href": "https://www.cs.ny.gov/examannouncements/announcements/prom/31-559020.cfm",
+          "note": "Minimum Qualifications and eligible-list appointment conditions."
+        },
+        {
+          "label": "NIST Chemistry WebBook guide",
+          "href": "https://webbook.nist.gov/chemistry/guide/",
+          "note": "See Spectrum Displays and Gas Phase IR Spectra."
+        },
+        {
+          "label": "NIST metrological traceability FAQ",
+          "href": "https://www.nist.gov/metrology/metrological-traceability",
+          "note": "See §5.4.4, which distinguishes buying an SRM from establishing traceability."
+        },
+        {
+          "label": "NIST SRM 350c certificate",
+          "href": "https://tsapps.nist.gov/srmext/certificates/350c.pdf#page=1",
+          "note": "Page 1 has intended use, assigned value, uncertainty and certification terms."
+        },
+        {
+          "label": "Microsoft Excel conditional formatting",
+          "href": "https://support.microsoft.com/en-us/excel/use-conditional-formatting-to-highlight-information-in-excel?ns=EXCEL&version=90",
+          "note": "Rules display provided values; the user defines the formula and range."
+        },
+        {
+          "label": "BLS clinical laboratory technologists and technicians",
+          "href": "https://www.bls.gov/ooh/healthcare/clinical-laboratory-technologists-and-technicians.htm",
+          "note": "Work setting, education and combined pay."
+        },
+        {
+          "label": "O*NET clinical laboratory technologist tasks",
+          "href": "https://www.onetonline.org/link/summary/29-2011.00#Tasks",
+          "note": "Recordkeeping, quality review and reporting duties."
+        },
+        {
+          "label": "California CDPH final clinical personnel rule text",
+          "href": "https://www.cdph.ca.gov/Programs/OLS/CDPH%20Document%20Library/DPH-20-007_Final_Text_ADA.pdf#page=30",
+          "note": "Printed pp. 30–31, generalist examination and degree route, pp. 32 onward for MLT transition."
+        },
+        {
+          "label": "NYSED Clinical Laboratory Technologist Form 2",
+          "href": "https://www.op.nysed.gov/sites/op/files/2023-03/clt2.pdf#page=1",
+          "note": "Page 1 identifies education and alternative documentary routes."
+        },
+        {
+          "label": "NYSED clinical laboratory professions advisory",
+          "href": "https://www.op.nysed.gov/releases/advisory-notices/clinical-laboratory-professions",
+          "note": "Alternative credentials and accepted qualifying jurisdictions."
+        },
+        {
+          "label": "Federal CLIA test report standard",
+          "href": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-493/subpart-K/subject-group-ECFR9482366886d579f/section-493.1291",
+          "note": "Review reporting and corrected-report language. The paper exercise supplies its own staff roles."
+        },
+        {
+          "label": "Federal CLIA high-complexity personnel qualifications",
+          "href": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-493/subpart-M/section-493.1489",
+          "note": "Qualifications by testing complexity; state rules are separate."
+        },
+        {
+          "label": "NYSED Clinical Laboratory Technologist full license requirements",
+          "href": "https://www.op.nysed.gov/professions/clinical-laboratory-technologists/full-license-requirements",
+          "note": "Limited Permits and Provisional Permits describe separate supervised routes."
+        },
+        {
+          "label": "NYSED Clinical Laboratory Technologist license options",
+          "href": "https://www.op.nysed.gov/professions/clinical-laboratory-technologists/license-options",
+          "note": "Full and restricted licenses and the expiration of the former Limited License."
+        }
+      ]
+    },
+    {
+      "id": "artifacts",
+      "title": "Tools, reference records and career cost",
+      "links": [
+        {
+          "label": "ASCP Board of Certification eligibility pathways",
+          "href": "https://www.ascp.org/boc/explore-credentials/eligibility-pathways",
+          "note": "Choose the issuer's distinct Medical Laboratory Scientist or Medical Laboratory Technician route."
+        },
+        {
+          "label": "California DTSC Research Scientist I job sample",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=426819",
+          "note": "Archived position includes method development, quality assurance and interpretation in the environmental chemistry laboratory."
+        },
+        {
+          "label": "CMS laboratory personnel report",
+          "href": "https://www.cms.gov/Medicare/CMS-Forms/CMS-Forms/Downloads/CMS209.pdf#page=1",
+          "note": "Personnel roles and qualifications under CLIA, separate from an individual's state credential."
+        },
+        {
+          "label": "NIST AI 600-1: Generative AI Profile",
+          "href": "https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf#page=10",
+          "note": "Confabulation risk; not an occupation-specific adoption or performance study."
+        },
+        {
+          "label": "Federal Student Aid: compare financial aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net price, gift aid, work-study and loans."
+        }
+      ]
+    }
+  ]
+}

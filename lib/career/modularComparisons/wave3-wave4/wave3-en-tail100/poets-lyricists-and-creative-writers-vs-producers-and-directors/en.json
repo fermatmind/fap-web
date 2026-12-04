@@ -1,0 +1,610 @@
+{
+  "pairId": "poets-lyricists-and-creative-writers-vs-producers-and-directors",
+  "locale": "en",
+  "title": "Poets, Lyricists, and Creative Writers vs. Producers and Directors: Who Revises the Line and Who Approves the Cut?",
+  "description": "Compare original writing and production decisions through a timed paper scene, real approval boundaries, freelance terms and U.S. wage data.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A writer likes the last line of a short voiceover. The producer sees that it leaves no room for the closing card, and the director needs a narrator to make the words sound natural. The writer revises the text. The production team decides which version can be made and delivered within the brief.\n\nChoose the responsibility you want when schedules tighten. A poet, lyricist or creative writer develops an original work and records meaningful revisions. A producer arranges what a project needs to happen, while a director guides its creative execution. A small commission can combine these responsibilities in one person. A larger production can split them among separate jobs. An apparently small line change may affect the script, a recording slot and the permissions that accompany the project.\n\nPublishing, songwriting and scripted work let you develop language in different ways. Stage, screen and short commissioned videos make those words part of a coordinated delivery. Compare how the work is approved, how long you have to revise and whether your billable assignment ends at submission or runs through rehearsal and release.",
+    "roleA": {
+      "badgeTitle": "Poets, Lyricists, and Creative Writers",
+      "riasecLabel": "Holland AIE",
+      "aliases": "Poet, lyricist, creative writer",
+      "keywords": "Original draft, lineation, revision log, rights queries"
+    },
+    "roleB": {
+      "badgeTitle": "Producers and Directors",
+      "riasecLabel": "Holland AEC",
+      "aliases": "Producer, director, creative producer where assigned",
+      "keywords": "Cue sheet, timecode, rough cut, budget, approvals"
+    },
+    "interviewBoundaryTitle": "Verify your first real assignment",
+    "interviewBoundaryQuestions": [
+      "Who can change words once a version is timed, and who approves a new cut or rehearsal requirement?",
+      "When a project changes after acceptance, which revisions and rights are included in the existing agreement?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe work interests. Training, permissions and performance require separate evidence."
+  },
+  "topology": {
+    "title": "How original words become part of a production",
+    "summary": "Trace a line through creative review, timed production and final owner approval.",
+    "ariaLabel": "An original-writing workflow and a production workflow, connected by approved text and timing notes.",
+    "leftZoneTitle": "Poets, Lyricists, and Creative Writers",
+    "leftSteps": [
+      {
+        "title": "Read the brief",
+        "detail": "Identify audience, format, tone and what the assignment pays for."
+      },
+      {
+        "title": "Draft and revise",
+        "detail": "Make deliberate choices about language, rhythm and meaning. Preserve the prior version."
+      },
+      {
+        "title": "Submit the text",
+        "detail": "Send the identified version and questions about anything still open."
+      }
+    ],
+    "centerZoneTitle": "Work moving toward release",
+    "upperBridge": {
+      "title": "Writer to production",
+      "line1": "Draft version and timing estimate",
+      "line2": "The production team checks fit, cost and approval."
+    },
+    "lowerBridge": {
+      "title": "Production to writer",
+      "line1": "Time window and request",
+      "line2": "The writer can respond without losing the original."
+    },
+    "rightZoneTitle": "Producers and Directors",
+    "rightSteps": [
+      {
+        "title": "Define the production window",
+        "detail": "Set the intended format, people and available duration."
+      },
+      {
+        "title": "Guide the version in progress",
+        "detail": "Use notes, cue locations and the rough cut to identify needed changes."
+      },
+      {
+        "title": "Confirm delivery status",
+        "detail": "Check creative acceptance and rights or release evidence with the assigned owners."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "A writing assignment and a production assignment",
+    "summary": "Compare the intended deliverables, tools, contracts and tradeoffs in the settings that interest you.",
+    "roleAColumn": "Poets, Lyricists, and Creative Writers",
+    "roleBColumn": "Producers and Directors",
+    "expandButtonLabel": "Show What proves readiness, Where experience transfers",
+    "collapseButtonLabel": "Hide What proves readiness, Where experience transfers",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "What you deliver",
+        "roleA": "A poem, lyric, story or spoken script, plus versions or revision notes if commissioned. The writing record explains which text was submitted and what remains a proposal. A lyric partnership can also require documentation of contributor roles.",
+        "roleB": "A producer can deliver a budget, calendar, staffing plan and approved assets. A director can deliver performance or staging choices and notes tied to a scene or cut. Employers can combine those jobs, so check actual authority over each deliverable.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Use a manuscript, reading copy, meter or lineation notes, and a document with revisions. A recording brief can turn a text draft into a timing question. Keep the creative draft identifiable when a production team receives it.",
+        "roleB": "Use a script breakdown, cue sheet, rehearsal or shoot schedule, timecode and an editing timeline. A rough cut can collect revisions for a voiceover, title card or transition. A rights clearance record follows a different review from a timeline note.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Where the work goes",
+        "roleA": "Literary magazines and publishers can take original creative manuscripts. Songwriting partnerships may mix revisions and shared authorship. A commissioned script may be written to performance, format and scheduling constraints the writer did not choose.",
+        "roleB": "Film, television, live production and short commercial projects can distribute roles differently. A producer may focus on funding or schedule while a director works closely with performers and editors. Ask who leads each phase and controls the last release decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "rights",
+        "dimension": "Attribution and approval",
+        "roleA": "Authorship, payment terms and authority to approve a performance are separate. A draft can be accepted for editing while its use remains subject to a license, release or other agreement. Agree on how authorized changes and different uses are recorded.",
+        "roleB": "A production decision may use a signed contribution, clearances and approval of the timeline. Making a cut or paying a writer does not by itself resolve credit, rights, final acceptance or the ability to reuse material elsewhere.",
+        "defaultVisible": true
+      },
+      {
+        "id": "hard",
+        "dimension": "Where the work gets wearing",
+        "roleA": "Rejection, unpaid pitches, irregular commissions and detailed revisions can consume time. A long period of solitary writing can end in compressed edit rounds dictated by an outside schedule. Compare how much reuse or self-directed work the agreement allows.",
+        "roleB": "Rehearsal, shoot and delivery schedules can involve long or irregular hours and constraints that shift across people. A last-minute decision can require checking several dependencies. Compare actual coverage, travel, communication and ownership before accepting.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "What proves readiness",
+        "roleA": "A body of original work and the ability to revise for a brief are strong evidence. BLS describes degree expectations for many salaried writer roles, while independent work can follow another route. Compare the cost of training with time and opportunity to produce samples.",
+        "roleB": "BLS describes degree and related experience paths for producers and directors. A portfolio can show the role the candidate actually held and their contribution to budgeting, rehearsal, capture or delivery. Clarify who was authorized to accept work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "Where experience transfers",
+        "roleA": "A writer can learn timing, performance and coordination through commissioned work. Progress toward production requires knowing how to plan people, resources and approvals, even if you began by writing the script.",
+        "roleB": "Producers and directors can strengthen script evaluation and collaboration. An original writing role still needs examples of voice and revision. A final production credit alone may not show who authored the material.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A final card consumes time the script was using",
+    "summary": "A mock team is preparing a small narrated recording. The creative draft and the timecoded review have two problems that need named reviewers before the team can act.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "The writer’s draft includes a final extra sentence. The producer’s review notes say the final slate duration is fixed. The director has left a performance note, and the permissions record has one missing sign-off.",
+    "triggerCaveat": "The exercise describes a mock schedule and no real assets. The writer proposes changes, the director evaluates delivery, and the producer owns the cut release after assigned rights review.",
+    "rows": [
+      {
+        "stage": "Preserve the original and offer an option",
+        "roleLabel": "Creative writer",
+        "tone": "roleA",
+        "verifiedFacts": "The draft is a separate revision and the performance note applies to the current script.",
+        "openGaps": "Whether a shorter line reads clearly at the planned pace.",
+        "actionAndApproval": "Write a complete alternative in your own words, note which idea it preserves and send it to the director to check against the cue."
+      },
+      {
+        "stage": "Reconcile the duration",
+        "roleLabel": "Director and producer",
+        "tone": "roleB",
+        "verifiedFacts": "The runtime and mandatory final slate are in the production brief.",
+        "openGaps": "Whether the shorter option fits after an actual read and whether the release documents are complete.",
+        "actionAndApproval": "The director reviews the performance and timing. The producer checks that the version and duration can be approved, with rights still tracked separately."
+      },
+      {
+        "stage": "Confirm the next release",
+        "roleLabel": "Rights reviewer and producer",
+        "tone": "roleB",
+        "verifiedFacts": "The production log can preserve a provisional timing choice and an open rights item.",
+        "openGaps": "Written permissions clearance and formal producer release.",
+        "actionAndApproval": "The assigned rights reviewer records clearance when available. The producer checks the selected version and approval record before authorizing the mock release."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What the team needs before delivery",
+    "recoveryAcceptanceCriteria": "The review packet identifies the script version, start and end of the voiceover, its recorded duration and the fixed slate. Attach the director’s timing decision and the rights reviewer’s disposition to the production record. Producer acceptance concerns the authorized cut, with unresolved items still visible.",
+    "defenseLayerNote": "Copyright ownership, contract treatment and permission are distinct from a production status. The U.S. Copyright Office gives specific tests for works made for hire. This example uses its own sign-off assignments."
+  },
+  "payAndCerts": {
+    "title": "U.S. employee wages, creative fees and agreements",
+    "summary": "The publishing and production rows differ in scope. Project terms can matter more than the apparent difference between medians.",
+    "salaryHeading": "May 2025 national annual wages",
+    "salaryBody": "The 90th percentile of the broader writing wage group exceeds the producers and directors group’s 75th percentile. In May 2025, BLS OEWS national employee annual wages at the 10th, 25th, 50th, 75th and 90th percentiles were $44,310, $58,230, $76,910, $101,950 and $139,870 for Writers and Authors (27-3043), the wider occupation used for the O*NET poets and lyricists profile. Producers and Directors (27-2012) had an exact row of $45,780, $62,670, $90,360, $134,800 and $198,540. Both series are U.S. annual dollars in the same period. Subtraction cannot isolate a creative-writing pay gap. OEWS reports employee gross straight-time wages and excludes self-employment, benefits and overtime premiums.\n\nAn employee may be paid a salary or by hours. A commissioned writer can work for a flat fee or milestone payments and may negotiate terms about reuse, credit and additional revisions. Production can use staff compensation or project terms with separate preparation, rehearsal, coverage and delivery responsibilities. A project budget pays many expenses. Use your contract to isolate what the project actually pays you.\n\nCompare first five years from the same date. Enter training and net tuition, portfolio costs, any borrowing, days spent developing unpaid samples and when paid work actually starts. Compare two local offers with identical time assumptions. Include draft rounds, rehearsal, equipment or travel, benefits, cash due dates and any costs for gaps between contracts. A fee for limited use can carry different value from one that includes additional deliverables or rights.",
+    "certs": [
+      {
+        "name": "Federal authorship scope",
+        "officialScope": "The U.S. Copyright Office distinguishes work by an employee within the scope of employment from eligible specially ordered or commissioned work with a signed agreement and a statutory category.",
+        "workplaceBoundary": "Work made for hire addresses legal authorship. Credit placement, production approval and permission for specific media can require separate records.",
+        "verificationTips": "Read the agreement and compare the creative and business terms with the statutory categories.",
+        "officialLinks": [
+          {
+            "label": "U.S. Copyright Office Circular 30",
+            "href": "https://www.copyright.gov/circs/circ30.pdf"
+          },
+          {
+            "label": "17 U.S.C. §101 definitions",
+            "href": "https://www.govinfo.gov/content/pkg/USCODE-2024-title17/pdf/USCODE-2024-title17-chap1-sec101.pdf#page=4"
+          }
+        ]
+      },
+      {
+        "name": "California freelance contract example",
+        "officialScope": "California’s Freelance Worker Protection Act governs qualifying engagements and includes written contract and payment provisions.",
+        "workplaceBoundary": "Coverage depends on the engagement and statutory definitions. It does not establish copyright, creative status or permission to release a project.",
+        "verificationTips": "Use the chaptered text to check covered terms before treating an agreement as within scope.",
+        "officialLinks": [
+          {
+            "label": "California SB 988 chaptered text",
+            "href": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB988"
+          },
+          {
+            "label": "California Senate enacted bill announcement",
+            "href": "https://sd11.senate.ca.gov/news/governor-newsom-signs-senator-wieners-freelance-worker-bill-law"
+          }
+        ]
+      },
+      {
+        "name": "New York freelance contract example",
+        "officialScope": "New York’s Department of Labor publishes a state model agreement for covered freelance engagements.",
+        "workplaceBoundary": "A model helps document money and work scope. It does not allocate creative approval for every brief.",
+        "verificationTips": "Identify the itemized services, expected delivery and date or basis for payment in the actual agreement.",
+        "officialLinks": [
+          {
+            "label": "New York DOL Freelance Isn’t Free Act",
+            "href": "https://dol.ny.gov/freelance-isnt-free-act"
+          },
+          {
+            "label": "New York DOL model agreement",
+            "href": "https://dol.ny.gov/system/files/documents/2024/08/freelance-worker-agreement.pdf#page=1"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check the offer terms",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Fee",
+        "question": "Which revisions and rehearsals does the offer pay for?"
+      },
+      {
+        "label": "Rights",
+        "question": "Which use, territory, media and term are included in the agreement?"
+      },
+      {
+        "label": "Schedule",
+        "question": "Who can approve changes after the script or build is accepted?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Choose a skill and a work condition",
+    "summary": "Use a short artifact to check what you like to do. Look at actual commitments before judging work fit.",
+    "skillsHeading": "Skills I want to practice",
+    "skillsOptions": [
+      {
+        "id": "language",
+        "track": "roleA",
+        "label": "Shorten a line without losing its job",
+        "summary": "Write two original versions and say how each preserves the intended image or change of mood.",
+        "interviewQuestions": [
+          "Can I see the kind of brief against which new writers revise?"
+        ]
+      },
+      {
+        "id": "draft",
+        "track": "roleA",
+        "label": "Keep deliberate changes visible",
+        "summary": "Write a sentence explaining one revision and log the prior wording separately from the new option.",
+        "interviewQuestions": [
+          "Who reviews a line or wording change after recording starts?"
+        ]
+      },
+      {
+        "id": "duration",
+        "track": "roleB",
+        "label": "Build a usable timing record",
+        "summary": "Write a simple timecode or duration log with an owner for each open item.",
+        "interviewQuestions": [
+          "What timing checks would I own before the first production review?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "track": "roleB",
+        "label": "Explain a schedule choice",
+        "summary": "Describe which production dependency moves if a pick-up recording is needed and how the crew learns the change.",
+        "interviewQuestions": [
+          "Who can approve a revised delivery date or additional cost?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions I can work with",
+    "conditionsOptions": [
+      {
+        "id": "isolation",
+        "track": "roleA",
+        "label": "Handle long drafting blocks",
+        "summary": "Decide how much uninterrupted work you need and whether revisions are timed in a way you can sustain.",
+        "interviewQuestions": [
+          "Which written rounds are included and what did a recent assignment require?"
+        ]
+      },
+      {
+        "id": "market",
+        "track": "roleA",
+        "label": "Manage unpaid development",
+        "summary": "Check how many samples or rounds the job expects before a decision and what later use is allowed.",
+        "interviewQuestions": [
+          "Which materials are paid and do I keep the right to reuse the others?"
+        ]
+      },
+      {
+        "id": "irregular",
+        "track": "roleB",
+        "label": "Check rehearsals and late reviews",
+        "summary": "Compare regular planning hours with evening collaboration and time-sensitive handoffs.",
+        "interviewQuestions": [
+          "Which team members are expected to attend outside regular hours?"
+        ]
+      },
+      {
+        "id": "tradeoffs",
+        "track": "roleB",
+        "label": "Own a decision others depend on",
+        "summary": "Check how the team handles disagreements about budget, performance and deadline.",
+        "interviewQuestions": [
+          "Which approval is mine and which goes back to a client or rights reviewer?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Ask for a first assignment and a record showing where acceptance is handled."
+    ],
+    "crossTrackNote": "Creative interest can explain what you want to practice. Verify obligations and rights through the draft agreement.",
+    "offlinePrintHint": "Keep a copy of your questions for two real training or job conversations."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes to fit an original line into a short cut",
+    "summary": "Choose one track. The references show a real annotation or craft technique. Use the mock timing values and original words below. No media software is needed.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Adobe Premiere metadata overlays",
+        "href": "https://helpx.adobe.com/premiere/desktop/organize-media/edit-metadata/display-metadata-as-overlays.html",
+        "note": "The reference identifies sequence timecode and marker comments as different fields."
+      },
+      {
+        "label": "Poetry Foundation lineation practice",
+        "href": "https://www.poetryfoundation.org/articles/70144/learning-the-poetic-line",
+        "note": "The author describes testing how a break changes emphasis. Here the supplied words are original."
+      }
+    ],
+    "factSummaryHeading": "Paper inputs: ",
+    "factSummary": "Cut C-8 lasts 14 seconds, including a 3-second closing card during which there is no voiceover. The measured read of draft v3 lasts 13 seconds. The original line reads, “Rain fills the dent in the brass key, and the hall holds its breath.” Keep the brass key image. Producer priority is to protect the closing card. Send both notes to the production coordinator by 17:00. The director approves performance and timing after a new read. Rights clearance in the packet is unsigned. The rights reviewer signs it and the producer approves release after both approvals.",
+    "taskA": {
+      "title": "Track A — Propose a shorter line",
+      "instruction": "Read for one minute, write for three and check for one. Write a shortened original alternative keeping the key. Show the timing gap and name who checks the read, clears rights and approves release."
+    },
+    "taskB": {
+      "title": "Track B — Draft the timing memo",
+      "instruction": "Read for one minute, write for three and check for one. Record the voiceover budget and gap. Preserve v3 and route its revision, read, rights and release to the correct owners."
+    },
+    "rubricTitle": "Review your note",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track and meet both common checks and both checks for your track.",
+    "rubricItems": [
+      "Common: Send a pending C-8 note to the coordinator by 17:00 and identify the unsigned rights clearance.",
+      "Common: Name the director for the timed read, rights reviewer for clearance and producer for release after both.",
+      "Track A: Propose a shorter original line that keeps the brass key.",
+      "Track A: Use the 11-second allowance and show that v3 is two seconds over. Leave the rewrite unmeasured.",
+      "Track B: Protect the 3-second card and report the 11-second allowance and 2-second overrun.",
+      "Track B: Preserve v3 and route the rewrite to the writer for a new candidate."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Send C-8 pending to the production coordinator by 17:00. A 14-second cut minus the 3-second card gives 11 seconds for voiceover. V3 reads in 13, two seconds over. My shorter option is “Rain pools in the brass key’s dent.” Its duration is unmeasured. The director approves performance and timing after a new read. Clearance is unsigned and goes to the rights reviewer. The producer approves release after both approvals.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Send C-8 pending to the production coordinator by 17:00. Keep the 3-second card in the 14-second cut. That leaves 11 seconds. The 13-second read exceeds it by two. Preserve v3 and ask the writer for an alternative. The director approves performance and timing after a new read. The rights reviewer must sign the separate unsigned clearance. The producer approves final release after both approvals. A time calculation alone closes neither item."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Four weeks from idea to review packet",
+    "summary": "Work with your own original words and empty paper timelines. Give each output a version and use the named source only for its method or structure.",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "Creative writer track",
+        "badge": "Original text and delivery",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the Poetry Foundation’s draft line-break exercise to write two versions of a four-line scene about an empty coat pocket. Mark two changes and explain what each emphasizes."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use O*NET’s creative writing tasks to draft an original short lyric or spoken text about a delayed bus. Label two distinct revisions and the creative aim for each."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the New York model agreement’s services and payment fields to draft a mock commission for a short piece. List one deliverable, a due date, two rounds and a payment trigger."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use Copyright Office Circular 30’s two scenarios to prepare a rights-question sheet for two mock writing jobs. Identify the facts known and one unresolved fact for each."
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "Producer and director track",
+        "badge": "Timing, reviewers and cost",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read Adobe’s overlay field table. Create a paper cue sheet for a 20-second scene with three time locations, a source versus sequence label and one review note per location."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use BLS Producers and Directors Duties to prepare a resource and decision sheet for a mock studio read. Include three roles, one dependency each and who approves a schedule change."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use Adobe’s Export Settings Reference, Metadata and Include Markers sections. Make a paper acceptance checklist for two mock versions and record which version carries three review markers."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use California SB 988’s contract provisions and New York’s model agreement as references. Create a cost and approval register for two mock commissioned contributors, with dates and one missing signature flagged."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Choose the tool that supports your next real decision, from kinds of creative work to the commitments you could meet.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Review six RIASEC work interests and the three-letter code.",
+        "purposeHint": "Use this to decide which work activities to sample.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and conditions.",
+        "purposeHint": "Use this when deciding what work setting or arrangement fits.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two job profiles side by side",
+        "description": "Compare career duties and work preferences.",
+        "purposeHint": "Use this when another job is on your shortlist.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Prepare for a job or training conversation",
+        "description": "Record the responsibilities and working conditions you want to check.",
+        "purposeHint": "Use this when you have a placement, school or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the career profiles",
+    "profileLinks": [
+      {
+        "label": "Poets, Lyricists, and Creative Writers",
+        "href": "/en/career/jobs/poets-lyricists-and-creative-writers"
+      },
+      {
+        "label": "Producers and Directors",
+        "href": "/en/career/jobs/producers-and-directors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "role",
+      "question": "What separates a writer from a producer or director?",
+      "answer": "The writer develops original language. A producer coordinates the business and material conditions for a project. A director shapes its creative execution. A small job can combine tasks. Verify who actually signs off the words, time, budget and final release."
+    },
+    {
+      "id": "rights",
+      "question": "Does paying for a draft automatically make it work made for hire?",
+      "answer": "No. The U.S. Copyright Office describes an employment route and a limited commissioned-work route with statutory conditions. A payment, credit, permission and assignment can be separate. Identify which document handles each issue."
+    },
+    {
+      "id": "versions",
+      "question": "When does a revised line become final?",
+      "answer": "A revised line is ready for use when the right people have accepted it under the production process. That can include script approval, performance fit and separate rights clearance. Keep the version and pending reviews attached until those facts are known."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare a writing fee with a production offer?",
+      "answer": "List salary, project fee, advances or milestones and separately paid overtime or expenses where offered. Verify whether owning rewrites, talent review or release affects pay grade or fee. Ask for the first assignment and approval list to spot copy-only or administrative scheduling work when the description promises authorship or production decisions. Compare city, hours, benefits, rights, cancellations, travel and payment timing."
+    },
+    {
+      "id": "ai",
+      "question": "What can creative software or AI assist with in 2026?",
+      "answer": "Tools can store comments at timecodes or summarize an approved document. Adobe documents timecodes and markers, and Microsoft documents summaries in Word. The writer checks wording and original contributions. The production lead verifies the version, duration and right to use it before release."
+    },
+    {
+      "id": "portfolio",
+      "question": "Can the same project support applications to both roles?",
+      "answer": "Yes, if your contributions are identifiable. A writing sample can show an original draft and approved changes. A production sample can show the schedule or notes you owned and how you handled approvals. State what you personally did and include only records you may share."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations and wage coverage",
+      "links": [
+        {
+          "label": "O*NET creative writing",
+          "href": "https://www.onetonline.org/link/details/27-3043.05"
+        },
+        {
+          "label": "O*NET producers and directors",
+          "href": "https://www.onetonline.org/link/details/27-2012.00"
+        },
+        {
+          "label": "BLS Writers and Authors",
+          "href": "https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm"
+        },
+        {
+          "label": "BLS Producers and Directors",
+          "href": "https://www.bls.gov/ooh/entertainment-and-sports/producers-and-directors.htm"
+        },
+        {
+          "label": "May 2025 OEWS",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm"
+        },
+        {
+          "label": "OEWS wage definitions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        }
+      ]
+    },
+    {
+      "id": "rights",
+      "title": "Copyright and state freelance contracting",
+      "links": [
+        {
+          "label": "Copyright Office Circular 30",
+          "href": "https://www.copyright.gov/circs/circ30.pdf"
+        },
+        {
+          "label": "17 U.S.C. §101",
+          "href": "https://www.govinfo.gov/content/pkg/USCODE-2024-title17/pdf/USCODE-2024-title17-chap1-sec101.pdf#page=4"
+        },
+        {
+          "label": "California Freelance Worker Protection Act",
+          "href": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB988"
+        },
+        {
+          "label": "New York DOL Freelance Isn’t Free Act",
+          "href": "https://dol.ny.gov/freelance-isnt-free-act"
+        },
+        {
+          "label": "New York DOL model agreement",
+          "href": "https://dol.ny.gov/system/files/documents/2024/08/freelance-worker-agreement.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Original-writing and production references",
+      "links": [
+        {
+          "label": "Poetry Foundation lineation",
+          "href": "https://www.poetryfoundation.org/articles/70144/learning-the-poetic-line"
+        },
+        {
+          "label": "Adobe Premiere metadata overlays",
+          "href": "https://helpx.adobe.com/premiere/desktop/organize-media/edit-metadata/display-metadata-as-overlays.html"
+        },
+        {
+          "label": "Adobe export settings and markers",
+          "href": "https://helpx.adobe.com/premiere/desktop/render-and-export/export-files/overview-of-export-settings.html"
+        },
+        {
+          "label": "Microsoft Word document summaries",
+          "href": "https://support.microsoft.com/en-us/word/copilot/create-a-summary-of-your-document-with-copilot-in-word"
+        },
+        {
+          "label": "Federal Student Aid offer evaluation",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    }
+  ]
+}

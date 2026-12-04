@@ -1,0 +1,649 @@
+{
+  "pairId": "electronics-engineers-except-computer-vs-materials-scientists",
+  "locale": "en",
+  "title": "Electronics Engineers vs. Materials Scientists: Fix the Board or Explain the Material?",
+  "shortTitle": "Electronics Engineers vs. Materials Scientists",
+  "description": "Compare board design with materials characterization, from U.S. pay and education to a five-minute evidence review for a connector problem.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A connector on one released board misses its resistance limit just as a supplier proposes a contact-lot change. The electronics engineer records which build the result covers. The materials scientist checks whether the lab specimens can be linked to the proposed lot.\n\nChoose electronics engineering if you want to own a circuit revision and show that the assembled board performs as intended. Choose materials science if you want to relate a physical observation to composition, structure or properties and explain where the evidence stops. In manufacturing, those jobs can meet in the same investigation. Outside it, their careers can lead toward product development on one side and materials research or measurement science on the other. Here Electronics Engineers refers to the U.S. occupational category that excludes computer hardware engineers.",
+    "roleA": {
+      "badgeTitle": "Electronics Engineers",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Electronics Design Engineer and engineering roles in circuits, devices and instrumentation are useful search terms. Read the actual electronics scope.",
+      "keywords": "PCB, schematic, BOM, board verification, KiCad"
+    },
+    "roleB": {
+      "badgeTitle": "Materials Scientists",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Materials Scientist and Research Scientist can describe characterization or research roles. Materials Reliability Engineer is an adjacent product title, with a different scope in individual ads.",
+      "keywords": "Contact resistance, lot traceability, characterization, measurement uncertainty"
+    },
+    "interviewBoundaryTitle": "Ask what document proves you did the job",
+    "interviewBoundaryQuestions": [
+      "Would I own the schematic revision and board verification decision, or review measurements for an engineer who owns the board?",
+      "Would I define the characterization question and defend the interpretation, or mostly prepare records for someone else's investigation?"
+    ],
+    "riasecBoundaryNote": "Holland letters summarize the highest three work-interest dimensions in each FermatMind profile. Consider them a clue to which activities you may enjoy. Education, practice, measured performance and workplace authorization are separate."
+  },
+  "topology": {
+    "title": "Follow the lot change from the board to the materials lab",
+    "summary": "The board defines where performance missed a criterion. A lab observation describes a specimen in its own conditions. Lot and revision identifiers make it possible to determine which findings can be read together.",
+    "ariaLabel": "Electronics Engineers and Materials Scientists work and handoff responsibilities",
+    "leftZoneTitle": "Electronics Engineers",
+    "leftSteps": [
+      {
+        "title": "Pin down the board scope",
+        "detail": "Identify the schematic and bill-of-materials revisions, the applicable requirement and the affected board observations."
+      },
+      {
+        "title": "Trace the failure evidence",
+        "detail": "Compare the observed contact resistance against the criterion and record alternative circuit, assembly and component explanations."
+      },
+      {
+        "title": "Submit board disposition",
+        "detail": "Tell the product reviewer which tested condition missed the criterion and what evidence is still needed before the design or supplier change moves forward."
+      }
+    ],
+    "centerZoneTitle": "Board revision and contact lot",
+    "upperBridge": {
+      "title": "Board to materials",
+      "line1": "Failure record and lot association",
+      "line2": "Question about contact material behavior"
+    },
+    "lowerBridge": {
+      "title": "Materials to board",
+      "line1": "Characterization record and uncertainty",
+      "line2": "Limits on attribution and sample coverage"
+    },
+    "rightZoneTitle": "Materials Scientists",
+    "rightSteps": [
+      {
+        "title": "Identify the specimens",
+        "detail": "Link the material or component specimens to lot, provenance, report date and measurement context."
+      },
+      {
+        "title": "Interpret characterization",
+        "detail": "Describe whether the physical observations distinguish the lots within the evidence and uncertainty. Keep hypotheses distinct from confirmed findings."
+      },
+      {
+        "title": "Return a bounded finding",
+        "detail": "State what the measured specimens support and tell the product team which attribution needs more evidence."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare circuit design, failure analysis and research",
+    "summary": "An instrumentation firm may pair a board designer with a lab scientist. A product manufacturer may organize reliability specialists across suppliers and design teams. A research lab may investigate new materials without any responsibility for releasing a product. Compare where the team spends its time and the sort of claim you will be expected to support.",
+    "roleAColumn": "Electronics Engineers",
+    "roleBColumn": "Materials Scientists",
+    "expandButtonLabel": "Show 2 more rows: Education and entry proof, Switching tracks",
+    "collapseButtonLabel": "Hide 2 rows",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "A PCB schematic and validation record describe what the circuit is designed to do and whether the product evidence matches. The engineer may also prepare a revised bill of materials (BOM) or explain why it remains pending. The team's next decision can be to revise, investigate or send the evidence for release review.",
+        "roleB": "A characterization report relates a defined set of specimens to observations such as composition, surface structure or measured properties. It records the provenance and uncertainty needed for another scientist to interpret the claim. The finding may support a supplier inquiry, a materials selection decision or a paper.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "First-line tools and documents",
+        "roleA": "Schematic and board tools such as KiCad connect a circuit representation, BOM and PCB layout. A design team pairs the corresponding revision with a verification report. A passing electrical rules check has a defined scope. It does not show that a supplier change preserves contact resistance in the assembled board.",
+        "roleB": "Materials teams may work with microscopy, spectroscopy or other characterization records and statistical data tools. The choice depends on the physical question. A scientist tracks which lot and specimen produced each observation and distinguishes a physical measurement from a proposed cause.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work conditions and friction",
+        "roleA": "Design can alternate between desk reviews and lab or manufacturing conversations. A product deadline can leave little time to read separate piece-part, system and supplier evidence. If you dislike revising an almost-complete design after a late parts change, the release calendar can be hard to sustain.",
+        "roleB": "Lab work adds access to instruments, sample queues and the need to explain uncertainty when others want a quick conclusion. An investigation can spend days on traceability and still end with competing explanations. A research team can also spend considerable time writing or defending what a dataset supports.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and project cycles",
+        "roleA": "The BLS category includes electronics roles in manufacturing, engineering services and other sectors. Consumer and industrial electronics may follow prototype and production gates. An instrumentation firm may have long validation cycles and departures from the approved BOM that have to be considered carefully.",
+        "roleB": "Materials scientists can work in research and development, manufacturing and laboratories. Product reliability work may answer a supplier or manufacturing question. Research work can focus on defining the measurements needed to understand an entire class of materials. Those are different uses of the same scientific basics.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Review authority",
+        "roleA": "The engineer can present a board performance finding and recommend a circuit or component change. Product engineering or quality approves disposition under the employer's delegation. A board failure against a requirement does not establish a material cause.",
+        "roleB": "The scientist can defend a claim about the measured material and ask for missing records. A material finding may change the confidence in the board investigation. Decisions to release the assembled product or accept a vendor lot remain with the designated owners.",
+        "defaultVisible": true
+      },
+      {
+        "id": "education",
+        "dimension": "Education and entry proof",
+        "roleA": "BLS lists a related engineering bachelor's degree as the typical starting point. A portfolio can show one requirement, the schematic revision that addresses it and the verification evidence. Practical experience in a co-op can make those relationships concrete.",
+        "roleB": "BLS lists a related bachelor's, with master's or Ph.D. preparation needed for certain research jobs. A useful project shows a material question, specimen identification, uncertainty and a bounded interpretation. Compare the preparation for industrial testing with what a research lab expects from a new scientist.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "Switching tracks",
+        "roleA": "An electronics engineer can develop adjacent experience in device reliability or supplier investigations. A move to independent materials research requires more than running board tests. Show experience connecting material structure and properties to the specific question under review.",
+        "roleB": "A materials scientist can contribute to hardware reliability, product development or testing. To own a board design, bring circuit analysis, reading of engineering drawings and revision-level verification evidence. Some reliability positions value both, while delegating schematic and release authority separately.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One resistance failure and a proposed lot change reach the same review",
+    "summary": "In this simulated product-team review, a contact resistance failure and a proposed supplier-lot change reach quality at the same time. The board and lab leads need to agree on the scope of their evidence before quality decides the product disposition.",
+    "triggerLabel": "What the records show: ",
+    "triggerBody": "The current file is PCB B with BOM 4. Report V-3 covers one assembly in condition C. The supplier proposes BOM 5 with lot L2. Lab note M-7 lists specimen X against L2 and has no lot linkage for specimen Y. No change has been approved.",
+    "triggerCaveat": "The titles in the handoff denote responsibilities in this simulated product team. All work here is limited to document and evidence review.",
+    "rows": [
+      {
+        "stage": "Establish the affected build",
+        "roleLabel": "Electronics Engineers",
+        "tone": "roleA",
+        "verifiedFacts": "V-3 records a resistance exception on one assembly for the stated board revision and condition.",
+        "openGaps": "One assembly gives no batch failure rate. The report does not establish a material cause or an effect of the unapproved change.",
+        "actionAndApproval": "The electronics engineer gives the board lead the build reference, report, condition and requirement for review."
+      },
+      {
+        "stage": "Review specimen provenance",
+        "roleLabel": "Materials Scientists",
+        "tone": "roleB",
+        "verifiedFacts": "M-7 reports two specimen observations. Only specimen X is linked to the proposed L2 contact lot.",
+        "openGaps": "Specimen Y is unassigned. The available records do not support a lot-to-lot conclusion.",
+        "actionAndApproval": "The materials scientist reports the incomplete link and the lab lead decides what can be accepted as a laboratory finding."
+      },
+      {
+        "stage": "Resolve the product record",
+        "roleLabel": "Electronics Engineers",
+        "tone": "roleA",
+        "verifiedFacts": "Both discipline findings can be placed in the same issue record.",
+        "openGaps": "A requested cause finding can still be pending when the symptom is already verified.",
+        "actionAndApproval": "The electronics engineer prepares the board disposition. The quality approver decides whether the evidence permits a change, and the document coordinator records that decision."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the cross-team record ready for disposition",
+    "recoveryAcceptanceCriteria": "The board lead affirms the test conditions and the revision to which the requirement applies. The lab lead reviews specimen and report traceability and signs the scope of any conclusion. The quality approver needs both linked records and a clear statement of what remains unknown. The document coordinator then publishes the accepted disposition.",
+    "defenseLayerNote": "Document a verified board symptom even when its cause is open. Reclassifying material evidence requires its own provenance check, separate from tracking the board requirement."
+  },
+  "payAndCerts": {
+    "title": "Pay, education and credential decisions",
+    "summary": "Compare the exact occupation distributions and then price the kind of qualification and work scope you actually plan to pursue.",
+    "salaryHeading": "May 2025 U.S. wage distributions and your cash timeline",
+    "salaryBody": "The U.S. Electronics Engineers, Except Computer distribution is higher at all five shown percentiles, but its national midpoint is only one part of the comparison. In both named state examples the Materials Scientists median is higher. May 2025 OEWS U.S. annual wage estimates in USD at the 10th, 25th, 50th, 75th and 90th percentiles, respectively: Electronics Engineers, Except Computer (SOC 17-2072, exact occupation category) $81,840 / $101,680 / $130,220 / $167,670 / $206,960. Materials Scientists (SOC 19-2032, exact occupation category) $66,820 / $89,990 / $117,790 / $150,550 / $197,290. State medians in the same period and units were $160,520 and $177,030 in California, and $119,180 and $131,740 in New York, in the same role or category order. OEWS measures gross straight-time wages for covered employees. It excludes overtime pay, shift differentials and employer-paid supplementary benefits. Differences between matching estimates describe aggregate wage distributions. Job level, local market, schedule and offer terms still determine what a particular worker receives.\n\nCircuit and board design positions can offer salary, annual incentive and equity with a separate vesting schedule. Industrial materials roles can also use salary and performance compensation. A university research offer or graduate assistantship can have a stipend, a tuition waiver and a funding term. It serves a different economic purpose than a full-time product salary. The level can depend on the institution's job ladder and the documented contribution, such as owning a board revision or defining an investigation that supports a program decision.\n\nCompare written offers within one metro and relevant experience band. Track base, bonus or stipend amounts, vesting, hours, benefits, travel costs and how many months are guaranteed. Model the first five years with net tuition and fees, grants or tuition waivers, living costs beyond your baseline and interest if you borrow. Add confirmed co-op, research assistantship or paid internship wages in the year received. A funded research route can reduce tuition and still postpone a move to full-time industry pay. Compare both the five-year cash balance and the experience you will have acquired.",
+    "certs": [
+      {
+        "name": "IPC Certified Interconnect Designer (CID / CID+)",
+        "officialScope": "The Global Electronics Association's designer program assesses PCB design knowledge at basic and advanced levels. Its coverage includes design decisions relevant to manufacturing, assembly and test.",
+        "workplaceBoundary": "A PCB employer can value the credential when the job includes layout and manufacturing handoff. Its value is narrower in a materials, MEMS or optical role focused on observation or circuit-independent evidence. The employer assigns product approval separately.",
+        "verificationTips": "Use the official program page to check scope and provider. If you have a limited training budget, ask whether the job owns PCB design, requires a layout handoff, or only receives the released board package.",
+        "officialLinks": [
+          {
+            "label": "IPC Designer Certification Program",
+            "href": "https://www.electronics.org/ipc-designer-certification-program"
+          }
+        ]
+      },
+      {
+        "name": "Professional Engineer (PE)",
+        "officialScope": "The state board issues a practice license. NCEES describes the general education, qualifying experience and exam route. State scope, exemptions and rules for plans or seals determine how a license is used.",
+        "workplaceBoundary": "For covered electrical documents under a licensed electrical engineer's responsible charge, California requires the licensee's name and number. Permit or construction plans and specifications and final calculations and reports also carry the licensee's signature, seal or stamp, and date.",
+        "verificationTips": "Texas can exempt qualified scientists performing physical or natural science research. Separately, specified in-house work solely on the employer's own manufactured products can qualify for an exemption. A characterization memo, a manufacturer's internal design and a client's licensed engineering package call for separate scope checks.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure",
+            "href": "https://ncees.org/licensure/"
+          },
+          {
+            "label": "California Professional Engineers Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf"
+          },
+          {
+            "label": "Texas Engineering Practice Act and rules",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Verify the terms before you accept",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Board design scope",
+        "question": "Which schematic, requirements or verification evidence can I own at the level you are hiring?"
+      },
+      {
+        "label": "Scientific interpretation",
+        "question": "Does the lab grade independent interpretation or only delivery of instrument reports at this level?"
+      },
+      {
+        "label": "Funding horizon",
+        "question": "Which stipend or bonus amounts are guaranteed, and what happens when the funding term or product milestone ends?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper-only portfolio",
+    "title": "Build two paper portfolios from public documentation",
+    "summary": "Use the KiCad manual and the NIST documents in the source list. Keep all work in a text editor or spreadsheet and put public provenance on each page. The deliverables use simulated product decisions and no samples.",
+    "tracks": [
+      {
+        "id": "role-a",
+        "title": "Electronics Engineers",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 · Schematic documentation outline",
+            "deliverable": "Read the KiCad schematic intro. Draft a one-page document map linking four invented requirements to revision-controlled schematic or verification records."
+          },
+          {
+            "weekLabel": "Week 2 · BOM reconciliation",
+            "deliverable": "Compare two simulated BOM exports. List three differences, their source revision and one item that cannot be decided from the export."
+          },
+          {
+            "weekLabel": "Week 3 · Rule and behavior boundary",
+            "deliverable": "Use the KiCad rule-checking section to separate three software checks from three claims needing board evidence. Explain each claim in one line."
+          },
+          {
+            "weekLabel": "Week 4 · Design review memo",
+            "deliverable": "Assemble a one-page review package. Include a requirement, evidence version, disposition owner and an explicit unresolved issue. Have someone trace one sentence to its source."
+          }
+        ]
+      },
+      {
+        "id": "role-b",
+        "title": "Materials Scientists",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 · Property-to-question map",
+            "deliverable": "Read the NIST Nanoscale Reliability Group overview. Map structure, chemistry and physical properties to three different research questions, without specifying how to use lab equipment."
+          },
+          {
+            "weekLabel": "Week 2 · Sample provenance ledger",
+            "deliverable": "Read NIST's traceability policy. Create three simulated ledger entries. Use one column to show whether a specimen label and local record establish its lot. Use another to show whether a measurement result has a documented calibration chain and uncertainty. Mark missing evidence separately. A second reader should be able to tell which claim each source supports."
+          },
+          {
+            "weekLabel": "Week 3 · Uncertainty comparison",
+            "deliverable": "Prepare two fictitious results with a common unit. Write a paragraph distinguishing the reported values, stated uncertainty and relevance to the product."
+          },
+          {
+            "weekLabel": "Week 4 · Interpretation abstract",
+            "deliverable": "Write a one-page materials finding with a claim, evidence boundary and a competing explanation. A reader should be able to identify the exact specimens it covers."
+          }
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute review of a contact resistance finding",
+    "summary": "Choose one track and spend five minutes writing one short note. Read the public references for the document conventions, then use the offline facts. All records and numbers below are simulated. This is a desk review with paper or a text editor only.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Offline case record: ",
+    "factSummary": "In the mock product file, PCB revision B and BOM revision 4 are current. BOM revision 5 is proposed for contact lot L2 and lacks a quality approval reference. Only the quality lead authorizes the change. A coordinator issues any accepted revision.\n\nReport V-3 for PCB B lists condition C and an acceptance maximum of 40 milliohms. One measured assembly is recorded at 46 milliohms. Materials note M-7 compares two specimen observations but links only specimen X to L2. Specimen Y has no lot identifier. The board lead reviews the criterion finding. The lab lead reviews the materials claim.",
+    "publicLinks": [
+      {
+        "label": "KiCad 10 schematic documentation",
+        "href": "https://docs.kicad.org/10.0/en/eeschema/eeschema.html#electrical-rules-checking",
+        "note": "Read what electrical rules checking evaluates. The board acceptance criterion comes from the invented record below."
+      },
+      {
+        "label": "NIST traceability policy",
+        "href": "https://www.nist.gov/calibrations/traceability",
+        "note": "Find the definition of the relationship between a measurement result and its reference."
+      },
+      {
+        "label": "Harwin Kontrol connector specification",
+        "href": "https://www.harwin.com/api/download/?document=https%3A%2F%2Fcontent.harwin.com%2Fm%2Fae47ab66e02c4384%2Foriginal%2FC047-C047XX-Component-Specification-Kontrol-M55-Series-1-27mm-Pitch-Industrial-connectors.pdf#page=3",
+        "note": "Read the contact-resistance units and the distinction between initial and after-conditioning limits. Use the simulated threshold below."
+      }
+    ],
+    "taskA": {
+      "title": "Draft the board finding",
+      "instruction": "Write a short note with current and proposed records, the difference from the maximum, and the owner of the board and quality decisions."
+    },
+    "taskB": {
+      "title": "Draft the materials finding",
+      "instruction": "Write a short note with current and proposed records. Name and explain the missing lot linkage, then route the claim to the designated reviewers."
+    },
+    "rubricTitle": "Four checks for either track",
+    "rubricPassRule": "Pass by satisfying both common checks and both checks for the one track you chose.",
+    "rubricItems": [
+      "Common: Keep BOM 4 current and BOM 5 proposed.",
+      "Common: State that the approval reference is missing and name the quality lead and coordinator.",
+      "Track A: Report 46 minus 40 equals 6 milliohms over the condition C maximum for the measured assembly.",
+      "Track A: Name the board lead and leave the material cause unresolved.",
+      "Track B: Name X as tied to L2 and Y as missing a lot ID. Do not infer a lot-to-lot difference.",
+      "Track B: Send the provenance question to the lab lead."
+    ],
+    "sampleAnswerALabel": "Electronics Engineers sample: ",
+    "sampleAnswerA": "PCB B and BOM 4 remain current. BOM 5 for L2 is proposed and carries no quality approval reference. In V-3, 46 milliohms is 6 milliohms above the condition C maximum for the one measured assembly. I would send a board criterion finding to the board lead and keep the material cause open. The quality lead authorizes any change, then the coordinator issues the accepted revision.",
+    "sampleAnswerBLabel": "Materials Scientists sample: ",
+    "sampleAnswerB": "BOM 4 remains current on PCB B. BOM 5 is proposed and has no approval reference. M-7 ties specimen X to L2, but gives specimen Y no lot identifier. I cannot use the two observations to assert a lot difference. I would send the provenance question to the lab lead, record the comparison as pending, and leave authorization to the quality lead and issuance to the coordinator."
+  },
+  "faqs": [
+    {
+      "id": "scope",
+      "question": "Can a materials scientist work in the electronics industry?",
+      "answer": "Yes. Characterization and reliability teams can address the materials used in electronics. The Michigan Tech materials program describes property, structure and application relationships, while the NIST materials group describes high-resolution measurements of structure, chemistry and physical properties. Owning the PCB schematic and its verification remains a separate career decision. Read a reliability ad for the claim you would defend: a board requirement, a material hypothesis or a supplier decision that brings both together."
+    },
+    {
+      "id": "school",
+      "question": "Which schooling gives me a direct path to these roles?",
+      "answer": "Choose an engineering program with circuits and hardware projects for board design. Choose materials science, physical science or a relevant engineering program with experimental and data interpretation opportunities for materials work. BLS describes graduate education for some research positions, so compare actual openings before assuming you need it. A lab project with a supported conclusion can help you test that interest. An internship that puts you in the design review can do the same on the board side."
+    },
+    {
+      "id": "pay",
+      "question": "What makes compensation in two hardware offers meaningfully different?",
+      "answer": "A board posting may price salary, a company bonus and equity on distinct schedules. An industrial materials role may have a salaried band, while a research-track position may specify a fixed grant-funded term. Compare these in one metro at a similar level with the same cash horizon, and list benefits and unvested compensation separately. Find out whether advancement uses ownership of a board release, an independently designed investigation or a reviewed characterization method. A job that mainly transcribes BOMs or enters lab values gives you fewer opportunities to demonstrate those deliverables, even when the title sounds senior."
+    },
+    {
+      "id": "credential",
+      "question": "Does an electronics or materials role require licensing?",
+      "answer": "Start with the work the employer assigns. A PCB team can value CID as evidence of design knowledge. In California, covered electrical permit or construction plans and final calculations and reports have licensed signing and sealing requirements. Texas exempts qualified scientists doing physical or natural science research, within the scope of its statute. Product release and laboratory report review have their own internal authority. Verify whether the job expects a licensed engineering deliverable or a materials research finding."
+    },
+    {
+      "id": "automation",
+      "question": "What can 2026 tools check for me?",
+      "answer": "KiCad 10 can flag certain schematic rule violations and generate a BOM from design information. NIST Dataplot can calculate summary statistics from selected observations. Those results do not establish that the specimens belong to the affected lot, that the uncertainty is suitable or that the board meets its product requirement. Engineers and scientists determine scope from the verifiable source records and decide whether the claim is ready for review."
+    },
+    {
+      "id": "mobility",
+      "question": "Can I try both without paying for two qualifications?",
+      "answer": "Yes, if you choose work that exposes you to an interface between fields. A co-op in hardware development or reliability can reveal how a PCB revision and a materials finding reach the same review. An undergraduate materials laboratory can help you learn whether uncertainty and sample history interest you. Choose an example you can explain without proprietary files. A useful portfolio can show the requirement or research question, the evidence and the limit on your claim. Decide what kind of conclusion you want to own before committing to a second degree."
+    }
+  ],
+  "checklist": {
+    "title": "Check what kind of evidence you want to chase",
+    "summary": "Choose skills and conditions separately. A good circuit review and a convincing materials finding ask for different training even when both lead to the same decision.",
+    "skillsHeading": "Skills you can show",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Trace a board result",
+        "summary": "Tie a verification report to the correct PCB and BOM.",
+        "interviewQuestions": [
+          "Who controls a revision after an unexpected result?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Explain a materials claim",
+        "summary": "Separate which specimens the report covers from which lot or product the buyer wants to judge.",
+        "interviewQuestions": [
+          "Would I own provenance and interpretation or hand raw results to a scientist?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Compare competing explanations",
+        "summary": "Outline what observation could distinguish a circuit issue from a materials effect.",
+        "interviewQuestions": [
+          "Which role determines who needs to supply additional evidence?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions you can test",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Release cadence",
+        "summary": "Decide how comfortable you are with design review and manufacturing deadlines.",
+        "interviewQuestions": [
+          "How much of a week changes when the BOM changes late?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Lab access and uncertainty",
+        "summary": "Check how long samples and measurement time can be pending.",
+        "interviewQuestions": [
+          "What type of delays most often interrupt a lab assignment?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Writing expectations",
+        "summary": "Decide whether you want to maintain a product record or prepare research findings.",
+        "interviewQuestions": [
+          "Would I present findings to quality reviewers, customers or scientific peers?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Would I own the schematic revision and board verification decision, or review measurements for an engineer who owns the board?",
+      "Would I define the characterization question and defend the interpretation, or mostly prepare records for someone else's investigation?"
+    ],
+    "crossTrackNote": "If you like both, investigate an industrial hardware reliability role. Check whether you would own board verification, materials characterization or the link between the two.",
+    "offlinePrintHint": "Print a question about evidence ownership and one about when you get access to the lab or product records."
+  },
+  "tools": {
+    "title": "Choose the next form of evidence to explore",
+    "summary": "Use a career tool to narrow the fork between board design, materials characterization and other reliability work.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Map the activities you want to spend more time doing.",
+        "purposeHint": "Start here when you are still exploring which work to sample.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work style and what you need from your working environment.",
+        "purposeHint": "Use this if the nature of the week, team or work setting is the main decision.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the shortlist",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two occupations",
+        "description": "Choose two occupations and review their public profiles side by side.",
+        "purposeHint": "Open this when you have a new alternative you want to put beside one of these roles.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next actions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career interest worksheet",
+        "description": "Record an interview question and export the evidence you want to see from a target role.",
+        "purposeHint": "Use this just before a conversation with an employer, alumnus or program adviser.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Electronics Engineers, Except Computer",
+        "href": "/en/career/jobs/electronics-engineers-except-computer"
+      },
+      {
+        "label": "Materials Scientists",
+        "href": "/en/career/jobs/materials-scientists"
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "U.S. definitions and career paths",
+      "links": [
+        {
+          "label": "BLS Electrical and Electronics Engineers",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm",
+          "note": "What They Do, Work Environment, How to Become One and Pay. May 2025 medians are occupation-specific."
+        },
+        {
+          "label": "Electronics Engineers occupational tasks",
+          "href": "https://www.onetonline.org/link/summary/17-2072.00",
+          "note": "O*NET-SOC 17-2072.00, Tasks and Sample of reported job titles."
+        },
+        {
+          "label": "Materials Scientists occupational tasks",
+          "href": "https://www.onetonline.org/link/summary/19-2032.00",
+          "note": "O*NET-SOC 19-2032.00, Tasks and Sample of reported job titles."
+        }
+      ]
+    },
+    {
+      "id": "employee-wages",
+      "title": "U.S. and state employee wage estimates",
+      "links": [
+        {
+          "label": "Electronics Engineers national wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2072.00",
+          "note": "May 2025 OEWS, United States, annual wages, P10/P25/P50/P75/P90. Exact SOC 17-2072."
+        },
+        {
+          "label": "Electronics Engineers wage table, California",
+          "href": "https://www.onetonline.org/link/localwages/17-2072.00?st=CA",
+          "note": "May 2025 annual P50, California, $160,520. Exact SOC 17-2072."
+        },
+        {
+          "label": "Electronics Engineers wage table, New York",
+          "href": "https://www.onetonline.org/link/localwages/17-2072.00?st=NY",
+          "note": "May 2025 annual P50, New York, $119,180. Exact SOC 17-2072."
+        },
+        {
+          "label": "Materials Scientists national wages",
+          "href": "https://www.onetonline.org/link/localwages/19-2032.00",
+          "note": "May 2025 OEWS, United States, annual wages, P10/P25/P50/P75/P90. Exact SOC 19-2032."
+        },
+        {
+          "label": "Materials Scientists wage table, California",
+          "href": "https://www.onetonline.org/link/localwages/19-2032.00?st=CA",
+          "note": "May 2025 annual P50, California, $177,030. Exact SOC 19-2032."
+        },
+        {
+          "label": "Materials Scientists wage table, New York",
+          "href": "https://www.onetonline.org/link/localwages/19-2032.00?st=NY",
+          "note": "May 2025 annual P50, New York, $131,740. Exact SOC 19-2032."
+        }
+      ]
+    },
+    {
+      "id": "original-documents",
+      "title": "Industry documents, training and methods",
+      "links": [
+        {
+          "label": "BLS Chemists and Materials Scientists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/chemists-and-materials-scientists.htm",
+          "note": "How to Become One and Pay; Materials Scientists separate median and some graduate research roles."
+        },
+        {
+          "label": "NIST Nanoscale Reliability Group",
+          "href": "https://www.nist.gov/mml/acmd/nanoscale-reliability-group",
+          "note": "Introduction; scope of structure, chemistry, properties and characterization."
+        },
+        {
+          "label": "NIST Materials Structure and Data Group",
+          "href": "https://www.nist.gov/mml/mmsd/materials-structure-and-data-group",
+          "note": "Scope of materials structure and performance measurements."
+        },
+        {
+          "label": "NIST policy on metrological traceability",
+          "href": "https://www.nist.gov/calibrations/traceability",
+          "note": "Definition, measurement chain, user and provider responsibilities."
+        },
+        {
+          "label": "KiCad 10 Schematic Editor",
+          "href": "https://docs.kicad.org/10.0/en/eeschema/eeschema.html#electrical-rules-checking",
+          "note": "Introduction, BOM and electrical rules checking."
+        },
+        {
+          "label": "Apple hardware materials engineering samples",
+          "href": "https://jobs.apple.com/en-us/search?location=united-states-USA&team=materials-engineering-HRDWR-MAE",
+          "note": "U.S. materials engineering listing, including the Austin characterization role. Employment scope example only."
+        },
+        {
+          "label": "Apple PCB Designer",
+          "href": "https://jobs.apple.com/en-us/details/200671562",
+          "note": "July 2026; PCB Services and electrical engineering team handoff; example of adjacent design work."
+        },
+        {
+          "label": "Michigan Tech: What Is Materials Science and Engineering?",
+          "href": "https://www.mtu.edu/materials/what/index.html",
+          "note": "Materials behavior and example industry routes."
+        },
+        {
+          "label": "Michigan Tech electronic materials minor",
+          "href": "https://www.mtu.edu/registrar/students/major-degree/minors/audit/engineering/202608/minor-in-electronic-materials-msem.pdf#page=1",
+          "note": "2026–2027 curriculum example, electronics and materials characterization."
+        },
+        {
+          "label": "IPC Designer Certification Program",
+          "href": "https://www.electronics.org/ipc-designer-certification-program"
+        },
+        {
+          "label": "NCEES licensure",
+          "href": "https://ncees.org/licensure/"
+        },
+        {
+          "label": "California Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf",
+          "note": "Professional Engineers Act (2026), printed p. 13 / PDF page 13, § 6735.3(a): responsible-charge identification and signing, sealing and dating rules for covered electrical documents."
+        },
+        {
+          "label": "Texas Engineering Practice Act and rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf",
+          "note": "TBPELS Acts and Rules, effective June 18, 2026, printed/PDF page 13, §§ 1001.057–.059: scope of private-entity, utility-employee and scientist exemptions."
+        },
+        {
+          "label": "Federal Student Aid: evaluate aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Cost of attendance, grants, work-study and loan comparisons."
+        },
+        {
+          "label": "May 2025 OEWS tables",
+          "href": "https://www.bls.gov/oes/tables.htm",
+          "note": "May 2025 National and State tables; SOC 17-2072 and 19-2032."
+        },
+        {
+          "label": "May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey coverage and definition of wages, including exclusions."
+        },
+        {
+          "label": "Harwin Kontrol connector specification",
+          "href": "https://www.harwin.com/api/download/?document=https%3A%2F%2Fcontent.harwin.com%2Fm%2Fae47ab66e02c4384%2Foriginal%2FC047-C047XX-Component-Specification-Kontrol-M55-Series-1-27mm-Pitch-Industrial-connectors.pdf#page=3",
+          "note": "Harwin C04711, Issue 12, Feb. 14, 2025, PDF page 3, Electrical Characteristics, Contact Resistance. Industry artifact for units and conditional limit only."
+        },
+        {
+          "label": "NIST Dataplot analysis commands",
+          "href": "https://www.itl.nist.gov/div898/software/dataplot/refman1/ch3/intro.htm",
+          "note": "Vol. 1, Ch. 3, SUMMARY entry for tabulating summary statistics."
+        }
+      ]
+    }
+  ]
+}

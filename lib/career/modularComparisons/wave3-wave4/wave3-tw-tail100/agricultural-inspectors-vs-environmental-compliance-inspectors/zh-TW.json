@@ -1,0 +1,619 @@
+{
+  "pairId": "agricultural-inspectors-vs-environmental-compliance-inspectors",
+  "locale": "zh-TW",
+  "title": "農產品查驗與稽查人員 vs 環境合規檢查員：同一個集貨場，農品與環境各查什麼？",
+  "shortTitle": "農產品查驗與稽查人員 vs 環境合規檢查員",
+  "description": "用臺灣農產品抽驗、環境稽查證與樣品監管規範比較批次文件、證物紀錄、授權和待遇。試做只比紙面證據。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "集貨場同一天交出兩本清冊。農產品查驗與稽查人員要對農品批次、來源、抽驗結果與有權機關的處理；環境合規檢查員要確認環境事項、稽查權限和樣品監管紀錄。喜歡追一箱農品從哪來、哪份文件對得起來，先看農品查驗。更想依環境事項整理現場紀錄與後續查核，先看環境稽查或受僱法遵。",
+    "roleA": {
+      "badgeTitle": "農產品查驗與稽查人員",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "查農糧抽驗、殘留監測、產品驗證稽核或資料助理",
+      "keywords": "農產品、批次、來源、抽驗報告、紀錄"
+    },
+    "roleB": {
+      "badgeTitle": "環境合規檢查員",
+      "riasecLabel": "何倫 CIR",
+      "aliases": "查環境稽查員、環保稽查約僱或企業環境法遵",
+      "keywords": "稽查證、環境事項、樣品監管、移交"
+    },
+    "interviewBoundaryTitle": "請雇主拿一份批次清冊和一份交接記錄",
+    "interviewBoundaryQuestions": [
+      "遇批次來源和報告不合時，你是辦抽驗紀錄、審查資料，還是受權承辦處置？",
+      "你是否要隨隊、協辦或辦獨立稽查？誰核證物缺口與後續行政狀態？"
+    ],
+    "riasecBoundaryNote": "何倫碼只提示可能偏好的活動。學經歷、工作條件及職務授權仍須逐一核對。"
+  },
+  "topology": {
+    "title": "農品批次與環境證物不能共用一個結案欄",
+    "summary": "農品要能對批次、來源及報告，環境要核樣品監管交接。紀錄齊全只表示該份證據可交覆核，尚待權責判斷。",
+    "ariaLabel": "農產品查驗與稽查人員與環境合規檢查員交件對照",
+    "leftZoneTitle": "農產品查驗與稽查人員",
+    "leftSteps": [
+      {
+        "title": "找同一批次",
+        "detail": "來源、批號及報告能回原件"
+      },
+      {
+        "title": "標資料缺口",
+        "detail": "先區分缺來源與批號未配"
+      },
+      {
+        "title": "交農品主責",
+        "detail": "覆核前不填合格或准予販售"
+      }
+    ],
+    "centerZoneTitle": "交接證據",
+    "upperBridge": {
+      "title": "農品抽驗資料",
+      "line1": "批次、來源與缺欄",
+      "line2": "結果及處置另核"
+    },
+    "lowerBridge": {
+      "title": "環境監管資料",
+      "line1": "流向、時間與簽認",
+      "line2": "覆核前不寫結案"
+    },
+    "rightZoneTitle": "環境合規檢查員",
+    "rightSteps": [
+      {
+        "title": "核稽查身分",
+        "detail": "公機關稽查證與企業自查分開"
+      },
+      {
+        "title": "查樣品監管",
+        "detail": "分移交紀錄完整、欠簽及時間衝突"
+      },
+      {
+        "title": "交有權覆核",
+        "detail": "後續行政處理回機關分工"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "日常證據、職務資格與環境八項對照",
+    "summary": "同樣叫稽核，可能是主管機關稽查、驗證機構查驗、研究支援或企業自查。先核雇主、任用及權責，才能理解工作強度。",
+    "roleAColumn": "農產品查驗與稽查人員",
+    "roleBColumn": "環境合規檢查員",
+    "expandButtonLabel": "展開其餘 3 項",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "dimension": "主要交件",
+        "roleA": "農產品的批次或來源、標示、報告與補件清冊，依案種準備紀錄或移送資料。產地、販售與邊境植物檢疫回各自制度。",
+        "roleB": "通知、稽查紀錄、環境樣品監管表、缺口及回覆。企業側可能只整理自家證據，機關稽查另有證件與職務範圍。",
+        "id": "row-1",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "第一步查什麼",
+        "roleA": "找來源、批號、報告是否屬同一案。有缺欄時留下已收、待確認及相應人員；不能把別批報告移用。",
+        "roleB": "按案核稽查身分、接手人、日期與原件。就算有報表，一段缺失或時間矛盾仍要先列待補。",
+        "id": "row-2",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "學歷與經驗",
+        "roleA": "農業藥物試驗所試驗分析員甄選列相關學士及統計、植物學或作物課程學分證明。工作是評估文件支援，查英文報告與來源，不主責抽驗或檢驗。",
+        "roleB": "臺中環境稽查大隊 115 年 9 月約僱公告列大學、科系及經驗不拘、普通小型車駕照與臺語普通。受僱後的職務授權與稽查證仍要另核。",
+        "id": "row-3",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "一線工具",
+        "roleA": "批次清冊、產品查驗紀錄、來源證明、收件索引及件號。Power Query 可輔助核批號，重複或未配先另表。",
+        "roleB": "稽查證、稽查報告、樣品監管紀錄及交接紀要。日期及接手確認同時在場，修改保留原因。",
+        "id": "row-4",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "核定邊界",
+        "roleA": "依農業主管機關或受委託的範圍承辦。產銷履歷驗證與主管機關抽驗各有職責；內部審過資料未等於主管機關准予販售。",
+        "roleB": "環境部規範區分機關依法稽查人員的第一類證，及受行政委託辦理稽查人員的第二類證；企業內部證書不等同政府稽查證，稽查紀錄與後續處分各有權責。",
+        "id": "row-5",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "日常合作",
+        "roleA": "農業局、驗證單位、受託機構、經營者或實驗室，按案拿到該用的結果。遇資料有衝突，核哪個環節可以更正。",
+        "roleB": "與稽查同仁、樣品管理、案件承辦及受檢單位確認文件流向；同一場所範圍可能跨數種環境事項。",
+        "id": "row-6",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "轉職先補哪件能力",
+        "roleA": "環境稽查記錄能力可帶進批次查驗，補產品標示、追溯與農業委託或驗證的責任。",
+        "roleB": "農品的來源與案件索引可帶進環境法遵，再補環保案件分類、樣品監管及不同行政權限。",
+        "id": "row-7",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "實際工作代價",
+        "roleA": "外勤和案量隨職缺，供應鏈追溯有時需多次找同批證明。若不愛核重複文件，先問外場與內勤比例。",
+        "roleB": "環境事件容易碰上跨單位和民眾通報，紀錄及複核有時集中。先確認是否須輪值、外出、帶證和出席說明。",
+        "id": "row-8",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同一集貨點，六筆農品、五筆環境紀錄",
+    "summary": "情境模擬。兩份冊交到同一人，先個別列有證與待補。",
+    "triggerLabel": "十二月四日九時，v2 候選：",
+    "triggerBody": "農品 A6 六件，四件來源與批號相符，一件缺來源，一件批號對不上。環境 E5 五件，三件交接欄齊，一件缺接收簽認，一件時間前後矛盾。v1 現行，v2 待核；所有原件保留。",
+    "triggerCaveat": "案號與筆數皆自編，並無真實樣品、結果值與採樣方法。",
+    "rows": [
+      {
+        "stage": "檢件號及來源",
+        "roleLabel": "農產品查驗與稽查人員",
+        "verifiedFacts": "四筆來源及批號對得上。",
+        "openGaps": "另兩筆須查來源與批號。",
+        "actionAndApproval": "農品查驗主責覆核後由清冊承辦更新。",
+        "tone": "roleA"
+      },
+      {
+        "stage": "稽查監管查缺件",
+        "roleLabel": "環境合規檢查員",
+        "verifiedFacts": "三筆可追回完整交接。",
+        "openGaps": "一欠接收簽認、一段時間矛盾。",
+        "actionAndApproval": "環境稽查主責覆核，紀錄承辦再更正。",
+        "tone": "roleB"
+      },
+      {
+        "stage": "保留案件界線",
+        "roleLabel": "案件承辦",
+        "verifiedFacts": "原件與 v1 持續可查。",
+        "openGaps": "v2 未有核可。",
+        "actionAndApproval": "資料補正紀錄不代檢驗、處分或結案。",
+        "tone": "roleA"
+      }
+    ],
+    "recoveryAcceptanceTitle": "兩份紀錄能同時更新嗎？",
+    "recoveryAcceptanceCriteria": "先各自追缺件，再由有權人對原據。確認比對結果、日期和版次才改對應欄，無法關閉的案保留等待狀態。",
+    "defenseLayerNote": "清冊齊不等於產品可放行，也不表示環境狀況已合規。"
+  },
+  "payAndCerts": {
+    "title": "市場薪資只比實際工作口徑",
+    "summary": "臺灣官方廣組可說明產業背景。農產品與環境主管機關任用、委託及企業職缺給付不同。",
+    "salaryHeading": "研究發展及廢水處理的相關廣組",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3 農業技術及農業推廣人員，114 年 7 月平均經常性薪資新臺幣 50,177 元，113 年全年均在職者平均薪資所得 77.8 萬元；表 15 研究發展服務業同列 37,605 元、49.4 萬元。表 3 環境工程技術員為 39,802 元、55.0 萬元，表 7 廢水及污水處理業同列 35,584 元、44.1 萬元，表 7 用水供應業同列未揭露。這些是鄰近受僱廣組，無法定錨單一農品查驗或公權力環境稽查的薪資。不能把兩列相減為農品查驗與環境稽查的職名薪差。\n\n農業職缺可能採計畫、職等或受僱月薪，依聘期、證照或出差給付分列。環境職另核值勤、外勤、加班、固定職等與考核；工作費、差旅與外包金額另算。公部門的公告給付和企業技術員廣組不可直接互換。\n\n看同城同年資的保證年額及值勤、車程和可領津貼。能獨立辦責任案、覆核證據或帶隊是否有對應職等須查正式條件，只做登錄或聯繫按支援情境估。有浮動才按書面條件列高低情境，不預先視為固定。",
+    "certs": [
+      {
+        "name": "農產品查驗、檢驗與受託責任",
+        "officialScope": "農產品抽驗與查驗依案種、主管機關及相應法規。驗證工作或試驗分析員各有學經歷及工作界線。",
+        "workplaceBoundary": "完成紙面紀錄不等於可核發產品驗證、准予販售或作其他主管決定。",
+        "verificationTips": "逐條查適用位置、案種、資料和核定責任。",
+        "officialLinks": [
+          {
+            "label": "農藥使用及農產品農藥殘留抽驗辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0140018&flno=9"
+          },
+          {
+            "label": "農業部｜農產品檢查及檢驗辦法",
+            "href": "https://law.moa.gov.tw/LawContent.aspx?id=FL043514&media=print"
+          },
+          {
+            "label": "農業藥物試驗所｜試驗分析員徵才",
+            "href": "https://www.acri.gov.tw/Uploads/Item/3844822f-6c78-4ffa-85bc-29c3f6b01d0b.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "name": "環境保護機關稽查證",
+        "officialScope": "環境部規範依第一、第二類稽查證及任務區分。樣品監管另有書面流向紀錄。",
+        "workplaceBoundary": "企業環境自檢、機關指派、稽查證核發及後續處分是不同層。",
+        "verificationTips": "確認你的工作是行政支援、執行稽查或案件覆核，何人持何類證。",
+        "officialLinks": [
+          {
+            "label": "環境部｜稽查行為及稽查證管理",
+            "href": "https://oaout.moenv.gov.tw/law/LawContent.aspx?id=GL007529"
+          },
+          {
+            "label": "環境部｜環境稽查樣品監管規範與附件",
+            "href": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL004693"
+          },
+          {
+            "label": "臺中市環保局｜環境稽查大隊約僱",
+            "href": "https://www.epb.taichung.gov.tw/3360569/post"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿到聘用條件後逐項比",
+    "interviewChecklistQuestions": [
+      {
+        "label": "報酬",
+        "question": "固定薪資、聘期、值勤、交通及加班如何列？"
+      },
+      {
+        "label": "文件權",
+        "question": "能查哪些原件，誰負最終簽認？"
+      },
+      {
+        "label": "外勤",
+        "question": "每次外出是支援、隨隊還是法定任務？"
+      },
+      {
+        "label": "職等",
+        "question": "能不能從登錄升到案件覆核，條件怎麼算？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你更想追產品，還是追環境紀錄？",
+    "summary": "拿兩份清冊，分別圈可解的缺件和必須等核的責任。",
+    "skillsHeading": "技能｜想負責的成果",
+    "conditionsHeading": "條件｜想維持的安排",
+    "skillsOptions": [
+      {
+        "id": "item-1",
+        "track": "roleA",
+        "label": "能核對來源批次",
+        "summary": "把標示、報告與批號各自掛原件。",
+        "interviewQuestions": [
+          "遇缺批次由誰追？"
+        ]
+      },
+      {
+        "id": "item-2",
+        "track": "roleA",
+        "label": "會說不符的理由",
+        "summary": "不寫一個通用缺件，讓人可追相應欄。",
+        "interviewQuestions": [
+          "哪些初查由你寫？"
+        ]
+      },
+      {
+        "id": "item-3",
+        "track": "roleB",
+        "label": "能追回監管流向",
+        "summary": "看時間與雙方紀錄並留聯絡範圍。",
+        "interviewQuestions": [
+          "現場移交如何回原件？"
+        ]
+      },
+      {
+        "id": "item-4",
+        "track": "roleB",
+        "label": "會查稽查任務",
+        "summary": "知道哪些由機關稽查、哪些只做自查。",
+        "interviewQuestions": [
+          "人員證件由哪單位核？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "item-1",
+        "track": "roleA",
+        "label": "接受外勤或季節性文件",
+        "summary": "來源及批次可能要分頭查。",
+        "interviewQuestions": [
+          "實際點位和交通怎樣安排？"
+        ]
+      },
+      {
+        "id": "item-2",
+        "track": "roleB",
+        "label": "能因應稽查尖峰",
+        "summary": "發生臨時案件仍需如實留紀錄。",
+        "interviewQuestions": [
+          "夜間或臨時出勤怎麼計？"
+        ]
+      },
+      {
+        "id": "item-3",
+        "track": "roleB",
+        "label": "願在紙上追到最後",
+        "summary": "即使對方說已好，沒有證明也分開留。",
+        "interviewQuestions": [
+          "要等誰書面確認？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "遇批次來源和報告不合時，你是辦抽驗紀錄、審查資料，還是受權承辦處置？",
+      "你是否要隨隊、協辦或辦獨立稽查？誰核證物缺口與後續行政狀態？"
+    ],
+    "crossTrackNote": "可再看農品品質、驗證與企業環境法遵，面談時拿同類案種和簽核人分清。",
+    "offlinePrintHint": "紙上各選一項技能和條件，拿實際職缺確認。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜批號有一筆對不上，環境冊有一筆欠簽",
+    "summary": "五分鐘任選一軌。環境部公開樣品監管規範和農糧署公開程序提供書面欄位參考。以下只核紙面，不涉及實作或真實樣品數據。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開工作材料：",
+    "publicLinks": [
+      {
+        "label": "農糧署｜產銷履歷查驗作業程序",
+        "href": "https://www.afa.gov.tw/cht/index.php?act=download&ids=22120#page=8",
+        "note": "查看檢查與檢驗紀錄的簽認、彙報與違規移送。"
+      },
+      {
+        "label": "環境部｜環境稽查樣品監管規範與附件",
+        "href": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL004693"
+      },
+      {
+        "label": "環境部｜稽查行為及稽查證管理",
+        "href": "https://oaout.moenv.gov.tw/law/LawContent.aspx?id=GL007529"
+      }
+    ],
+    "factSummaryHeading": "離線資料：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：十二月四日九時，A6 農品六件，四件具來源且批號相符，一件缺來源、一件批號不符。E5 環境五件，三件交接完整、一件欠接收簽認、一件時點矛盾。v1 有效，v2 未核；原件全留。"
+      },
+      {
+        "text": "A 軌卡：農品以六件為分母，四具證。兩缺口分查來源與批號，不填合格；農品查驗主責核，清冊承辦更新。"
+      },
+      {
+        "text": "B 軌卡：環境以五件為分母，三筆具交接紀錄。欠簽找接收原據，時間矛盾用前後原單核；交環境稽查主責，紀錄承辦再更正。"
+      }
+    ],
+    "taskA": {
+      "title": "A軌｜農品資料待補單",
+      "instruction": "列時間、兩冊筆數與各狀態、有效版及原件。算農品具證比，說兩件各補什麼、不得寫什麼及核／更新人。"
+    },
+    "taskB": {
+      "title": "B軌｜環境交接查核單",
+      "instruction": "列時間、兩冊筆數與各狀態、有效版及原件。算環境交接完整比，寫兩件補證、核／更新人和行政界線。"
+    },
+    "rubricTitle": "展開評分與雙軌樣答",
+    "rubricHeading": "各軌四個核對點",
+    "rubricPassRule": "所選軌道同時符合共用兩點及該軌兩點即可。",
+    "rubricItems": [
+      "共用：十二月四日九時，A6 六件四齊、一缺來源、一批號不符；E5 五件三齊、一欠簽、一時點矛盾。",
+      "共用：v1 有效，v2 未核，全留原件。",
+      "A軌：4÷6 約 66.7%；分查來源與批號，不能寫合格。",
+      "A軌：農品查驗主責核，清冊承辦更新。",
+      "B軌：3÷5＝60%，欠簽查接收原據，時點衝突核前後原單。",
+      "B軌：環境稽查主責核、紀錄承辦更正；不能寫已合規或結案。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "十二月四日九時，A6 六件四件來源及批號相符、一缺來源、一批號不符；E5 五件三件交接完整、一欠接收簽認、一時點衝突。留原件，v1 有效，v2 未核。農品具證 4÷6 約 66.7%，分追回來源及批號，不能寫產品合格。農品查驗主責核，再由清冊承辦更新。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "十二月四日九時，A6 六件四件來源及批號相符、一缺來源、一批號不符；E5 五件三件交接完整、一欠接收簽認、一時點衝突。留原件，v1 有效，v2 未核。環境交接 3÷5＝60%，欠簽找接收證據，時間查前後原單。環境稽查主責核，紀錄承辦更正；尚不能寫合規或結案。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週交一份批次或監管紀錄作品",
+    "summary": "練習只看公共要求與自編案號。保存原件索引、待補及責任即可。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "農產品查驗與稽查人員",
+        "badge": "農產品查驗與稽查人員",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交查驗欄位卡。農糧署書面程序有紀錄、簽認與移送，離線列案號、來源、批次、報告、確認與去向。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交批次與報告對照表。自編三批，其中一筆批號兩次、一筆缺來源。留未配對和要查原件。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交一份錯版調閱函和補件欄位。另設兩個月的報告，其中同案號的一頁引用舊版。依農糧署附件紀錄欄回查附件、簽認、版本與去向，由同伴確認舊版仍能找到。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交農品查驗紙卷。請同伴從件號追資料、有效版、核可欄，能把一筆完整和一筆待補說明白。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "環境合規檢查員",
+        "badge": "環境合規檢查員",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交監管與權責索引。讀環境部規範第二點附件入口，離線記案號、移交日、移交與接收簽欄。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交紙面流向表。自編同一案三個交接節點，留一個待簽與一個日期衝突。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交環境差異備忘。參考稽查證規範的角色，分機關稽查、協辦與企業自查，寫誰可更正。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交監管複閱卷。請同伴追時間與接收憑據，列哪筆可交、哪筆待覆核，附補前後版。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "把選擇落到下一步",
+    "summary": "拿兩件有興趣的工作證據，再核能否接受外勤、追件及最終職責。",
+    "cards": [
+      {
+        "id": "compare",
+        "href": "/zh-TW/career/compare",
+        "meta": "換職業",
+        "badge": "比較兩職",
+        "tone": "roleA",
+        "title": "交替看驗證與法遵",
+        "description": "可把農品品質、環境自查或稽查助理與本頁對照。",
+        "purposeHint": "可把農品品質、環境自查或稽查助理與本頁對照。",
+        "ctaLabel": "前往職業對比"
+      },
+      {
+        "id": "worksheet",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet",
+        "meta": "留證據",
+        "badge": "探索工作表",
+        "tone": "neutral",
+        "title": "記錄資料與權責",
+        "description": "寫哪種缺件會遇到、誰能核、面談要找的原證。",
+        "purposeHint": "寫哪種缺件會遇到、誰能核、面談要找的原證。",
+        "ctaLabel": "打開探索工作表"
+      },
+      {
+        "id": "holland",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "meta": "看興趣",
+        "badge": "何倫 60 題",
+        "tone": "accent",
+        "title": "核想做哪些查驗活動",
+        "description": "用何倫 60 題看對查資料、外出與整理的興趣。",
+        "purposeHint": "用何倫 60 題看對查資料、外出與整理的興趣。",
+        "ctaLabel": "開始何倫 60 題"
+      },
+      {
+        "id": "career94",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "meta": "看條件",
+        "badge": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "看看工作條件是否可配合",
+        "description": "用職業測試對照值勤、外勤及跨機關協調。",
+        "purposeHint": "用職業測試對照值勤、外勤及跨機關協調。",
+        "ctaLabel": "前往職業測試"
+      }
+    ],
+    "profileLinksLabel": "分別查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "農產品查驗與稽查人員",
+        "href": "/zh-TW/career/jobs/agricultural-inspectors"
+      },
+      {
+        "label": "環境合規檢查員",
+        "href": "/zh-TW/career/jobs/environmental-compliance-inspectors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "農品查驗與環境稽查同樣做表，怎麼選？",
+      "answer": "想追貨源、批次和產品證明，先看農品。想看環境證據、稽查授權和案件補正，先看環境。"
+    },
+    {
+      "id": "entry",
+      "question": "有農產品驗證訓練能當環境稽查員嗎？",
+      "answer": "查驗訓練可作履歷資料；環境稽查仍依用人、機關授權及稽查證規定。企業法遵和機關稽查分開查。"
+    },
+    {
+      "id": "authority",
+      "question": "兩份表都簽了就能寫通過嗎？",
+      "answer": "簽記錄只說明某段交接或資料狀態。農品合格與環境合規需要實際證據及權責人，從案型查相應處理。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "農品與環境工作的收入怎麼比？",
+      "answer": "用月給或計畫聘期估保證收入，外勤津貼、加班及獎金依書面聘用拆。先看獨立承辦與覆核是否列在職務及調薪條件；若職缺只催補表或抄送件，問何時能負責批次核證或流向登錄。同城同級換算保證年額、值勤時數、外勤交通、續聘及浮動。"
+    },
+    {
+      "id": "workday",
+      "question": "農品查驗和環境稽查都常出外嗎？",
+      "answer": "按雇主及實際職務查。地方機關、第三方或研究計畫的外勤和文件量不同，問平時與尖峰各要做什麼。"
+    },
+    {
+      "id": "transition",
+      "question": "農品資料經驗可以轉環境職嗎？",
+      "answer": "可帶原件索引、追批次與缺件態度；再補環境規範、樣品監管責任與證件條件。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年試算表工具能自動判合規嗎？",
+      "answer": "Power Query 可用批號合併表格，協助找重複與空欄。來源真假、監管簽認、放行與處分仍須看原件及合法授權。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "職類別薪資調查",
+      "links": [
+        {
+          "label": "勞動部發布及調查定義",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "表 3｜農業及環境技術廣組",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=32"
+        },
+        {
+          "label": "表 15｜研究發展農業廣組",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=144"
+        },
+        {
+          "label": "表 7｜用水供應業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=88"
+        },
+        {
+          "label": "表 7｜廢水及污水處理業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=89"
+        }
+      ]
+    },
+    {
+      "id": "ag",
+      "title": "農品用人與查驗文件",
+      "links": [
+        {
+          "label": "臺中市農業局｜作物生產科職掌",
+          "href": "https://www.agriculture.taichung.gov.tw/12889/13054/13060/13063/312161"
+        },
+        {
+          "label": "農業藥物試驗所｜試驗分析員徵才",
+          "href": "https://www.acri.gov.tw/Uploads/Item/3844822f-6c78-4ffa-85bc-29c3f6b01d0b.pdf#page=1"
+        },
+        {
+          "label": "農業部｜農產品檢查及檢驗辦法",
+          "href": "https://law.moa.gov.tw/LawContent.aspx?id=FL043514&media=print"
+        },
+        {
+          "label": "農糧署｜產銷履歷查驗作業程序",
+          "href": "https://www.afa.gov.tw/cht/index.php?act=download&ids=22120#page=8",
+          "note": "查看檢查與檢驗紀錄的簽認、彙報與違規移送。"
+        },
+        {
+          "label": "農藥使用及農產品農藥殘留抽驗辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0140018&flno=9",
+          "note": "115 年 7 月修正，第 9 條定位主管機關處置。"
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "環境資格、監管及工具",
+      "links": [
+        {
+          "label": "臺中市環保局｜環境稽查大隊約僱",
+          "href": "https://www.epb.taichung.gov.tw/3360569/post"
+        },
+        {
+          "label": "環境部｜稽查行為及稽查證管理",
+          "href": "https://oaout.moenv.gov.tw/law/LawContent.aspx?id=GL007529",
+          "note": "第 2–4 點，稽查行為、第一與第二類稽查證。"
+        },
+        {
+          "label": "環境部｜環境稽查樣品監管規範與附件",
+          "href": "https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL004693",
+          "note": "第 2、4 點及附件，樣品監管表、移轉與流向。"
+        },
+        {
+          "label": "Microsoft｜Power Query 合併查詢",
+          "href": "https://learn.microsoft.com/zh-tw/power-query/merge-queries-overview"
+        }
+      ]
+    }
+  ]
+}

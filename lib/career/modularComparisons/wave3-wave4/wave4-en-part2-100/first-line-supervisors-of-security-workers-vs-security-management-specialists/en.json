@@ -1,0 +1,632 @@
+{
+  "pairId": "first-line-supervisors-of-security-workers-vs-security-management-specialists",
+  "locale": "en",
+  "title": "First-Line Supervisors of Security Workers vs. Security Management Specialists: Shift Leadership or Risk Review?",
+  "shortTitle": "Security Supervisors vs. Security Management Specialists",
+  "description": "Compare shift supervision with security assessment, pay evidence and state credentials; try two safe paper exercises.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A guard calls out before the next shift, and an open question about an emergency handoff still needs an owner. The security supervisor assigns available people and passes the unresolved item to the incoming lead; the security management specialist examines the recurring gap and prepares a recommendation for the person authorized to approve a change. Choose the first path if coordinating people through a live shift appeals to you. Choose the second if you want to examine evidence, compare procedures and explain a proposed change. Some jobs combine responsibilities, so judge the actual deliverable and delegated authority.",
+    "roleA": {
+      "badgeTitle": "First-Line Supervisors of Security Workers",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Security shift supervisor, security guard supervisor",
+      "keywords": "Post assignments, shift briefing, incident records, coaching"
+    },
+    "roleB": {
+      "badgeTitle": "Security Management Specialists",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Physical security specialist, security analyst, security advisor",
+      "keywords": "Risk analysis, security assessment, procedure review, recommendations"
+    },
+    "interviewBoundaryTitle": "Which deliverable would belong to me?",
+    "interviewBoundaryQuestions": [
+      "Would I own the daily roster and handoff, or an assessment and recommendation for a decision maker?",
+      "Who may authorize a change to the written procedure, and who implements and checks it after approval?"
+    ],
+    "riasecBoundaryNote": "These Holland badges rank the top three dimensions in FermatMind’s six-axis occupational vectors. They describe interests to explore, not a hiring result, demonstrated skill or permission to perform regulated work."
+  },
+  "topology": {
+    "title": "How an open issue travels between shifts and management",
+    "summary": "Consider an imagined office campus with an approved emergency action plan. The organization assigns the roles in this illustration; a real employer’s plan controls reporting, approval and implementation.",
+    "ariaLabel": "A shift report moves from a supervisor to a security specialist and an authorized decision maker.",
+    "leftZoneTitle": "Shift supervision",
+    "leftSteps": [
+      {
+        "title": "Check coverage",
+        "detail": "Assign available, qualified officers within the approved plan."
+      },
+      {
+        "title": "Record the issue",
+        "detail": "Separate the observation from what remains unconfirmed."
+      },
+      {
+        "title": "Handoff and follow up",
+        "detail": "Obtain receipt and keep an unresolved item visible."
+      }
+    ],
+    "centerZoneTitle": "Shared issue",
+    "upperBridge": {
+      "title": "Operations to review",
+      "line1": "Shift record",
+      "line2": "Open question"
+    },
+    "lowerBridge": {
+      "title": "Review to operations",
+      "line1": "Approved change",
+      "line2": "Briefing and feedback"
+    },
+    "rightZoneTitle": "Security management",
+    "rightSteps": [
+      {
+        "title": "Review evidence",
+        "detail": "Compare reports with the approved procedure."
+      },
+      {
+        "title": "Recommend a change",
+        "detail": "Identify the owner, evidence and unresolved choices."
+      },
+      {
+        "title": "Check implementation",
+        "detail": "After approval, verify distribution and follow-up."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What changes when you own a shift or a security review",
+    "summary": "Both careers protect people and property, yet their immediate products and time horizons differ. Actual authority, the mix of desk and site work, and regulated duties must be checked against the opening.",
+    "roleAColumn": "First-Line Supervisors of Security Workers",
+    "roleBColumn": "Security Management Specialists",
+    "expandButtonLabel": "Show 3 more: Tools, entry and authority",
+    "collapseButtonLabel": "Hide tools, entry and authority",
+    "rows": [
+      {
+        "id": "shift",
+        "dimension": "Shift and daily deliverable",
+        "roleA": "Create or adjust post assignments, brief the team and carry unresolved incidents into a handoff. The immediate product is an operational record that a specific incoming person can use. The employer’s orders determine what can be reassigned and when the supervisor must escalate.",
+        "roleB": "Build an assessment, identify a procedure or control needing review, and explain the evidence and proposed action to a decision maker. A useful report identifies an owner and separates verified observations from assumptions, rather than promising a solution before it is authorized.",
+        "defaultVisible": true
+      },
+      {
+        "id": "site",
+        "dimension": "Corporate facilities and contracted services",
+        "roleA": "In a facility or contracted guard team, the supervisor coordinates staff who monitor access, report observations and respond within assigned duties. A vacancy can make a roster unusable; the supervisor needs an escalation route instead of silently leaving a required post uncovered.",
+        "roleB": "A corporate security specialist may examine access-card procedures, visitor records or a vendor’s service scope. The work can include a site assessment and cross-team consultation, followed by a documented recommendation. The specialist is not automatically the manager who accepts risk or approves spending.",
+        "defaultVisible": true
+      },
+      {
+        "id": "preparedness",
+        "dimension": "Emergency planning and handoff",
+        "roleA": "During a drill or a reported issue, the lead records who received the instruction and which question remains open. Supervisors train and communicate procedures within their delegated duties; an actual emergency follows the employer’s plan and emergency services instructions.",
+        "roleB": "Compare an emergency action plan with its stated requirements and the organization’s assigned responsibilities. Identify missing information, propose a revision and arrange a review. OSHA 1910.38 applies to plans required by another standard in its part; do not assume every workplace or event falls under that provision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "responsibility",
+        "dimension": "Responsibility and review",
+        "roleA": "A supervisor may coach, schedule and document staff performance. O*NET also lists security procedure development among tasks; an individual position may have a wider or narrower mandate. Ask who approves exceptions and who receives a report after the shift ends.",
+        "roleB": "The specialist may assess threats, inspect programs, recommend systems and prepare security documentation. Those tasks do not alone prove signing, legal compliance certification or an unrestricted right to inspect any facility. A manager or other designated authority decides whether the proposal is accepted.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Environment and trade-offs",
+        "roleA": "This route can involve a site presence, walking, interruptions and responding to people under stress. Posts can operate on shifts; ask for the actual rotation, relief coverage and paid handover time. The pressure of staffing an absence is different from the satisfaction of ending a shift with a clear record.",
+        "roleB": "Reviews can involve desk analysis, meetings and site visits. A report may wait through several rounds of feedback, and sensitive material must be handled under employer rules. Ask about travel, on-call expectations and how often a draft returns for changes; a polished document is not itself proof that a control works.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records",
+        "roleA": "Use a roster, shift log, incident-report form, radio and the approved post orders. A CCTV or access-control system may be part of the employer’s environment. The record needs time, ownership, observable facts and a clear next handoff, not sensitive details copied into a public portfolio.",
+        "roleB": "Use an assessment worksheet, document version register, interview notes and a recommendation memo. Depending on the assignment, access-card records or CCTV policy may be evidence. Spreadsheet sorting can organize an inventory, but the specialist still checks the source, scope and meaning of each record.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and development",
+        "roleA": "A move into supervision can build on security or team-lead experience. A sample roster and handoff show coordination; the employer must verify eligibility for regulated guard duties.",
+        "roleB": "Operations, safety or analytical experience can support a scoped assessment. Degree and experience requirements belong to the opening. Use a simulated sample to show how you justified a recommendation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Credential and authority",
+        "roleA": "A supervisor who performs regulated guard work may need a state credential. California’s BSIS registration concerns defined security guard duties, while Texas regulates specified private security roles and employers. The title does not settle whether a specific individual or business is covered.",
+        "roleB": "Security management is not a single nationwide license category established by these sources. If the actual assignment includes regulated guard, investigation, alarm or other activities, check the relevant state authority and employer scope. A professional certificate can signal knowledge without granting a legal license.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One unresolved question, two different outputs",
+    "summary": "A simulated office uses a written emergency action plan. A shift report says the recipient of the employee accountability report has not been confirmed. The example tests document ownership, not a real incident or a direction to perform security work.",
+    "triggerLabel": "Open issue: ",
+    "triggerBody": "The outgoing team has a shift record and the incoming lead is due to take over. The plan version in the exercise has no confirmed recipient for the accountability report. The designated manager alone may approve a procedure change.",
+    "triggerCaveat": "This illustration does not replace an actual emergency plan or its designated authority.",
+    "rows": [
+      {
+        "stage": "Shift handoff",
+        "roleLabel": "Security supervisor",
+        "tone": "roleA",
+        "verifiedFacts": "The report recipient is not confirmed in the supplied record, and the incoming shift needs the open item.",
+        "openGaps": "Who receives the report, and whether the incoming lead has acknowledged the handoff.",
+        "actionAndApproval": "The supervisor records the question, seeks acknowledgment and escalates it to the manager. They do not declare a new procedure approved."
+      },
+      {
+        "stage": "Process review",
+        "roleLabel": "Security management specialist",
+        "tone": "roleB",
+        "verifiedFacts": "The records show an unresolved assignment in the exercise; they do not prove an actual breach.",
+        "openGaps": "The organization’s designated recipient and whether the plan needs a change.",
+        "actionAndApproval": "The specialist drafts a recommendation and identifies the decision needed. The designated manager reviews and approves or rejects the proposed change."
+      },
+      {
+        "stage": "Implementation and follow-up",
+        "roleLabel": "Manager and authorized team",
+        "tone": "roleA",
+        "verifiedFacts": "A recommendation and the manager’s recorded decision are separate documents.",
+        "openGaps": "Whether the approved wording reached both shifts and questions were answered.",
+        "actionAndApproval": "The authorized person distributes an approved revision. The supervisor briefs the shift; the specialist can check evidence of distribution and report gaps to the manager."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A useful closing record",
+    "recoveryAcceptanceCriteria": "The simulated item can close when the manager has recorded the decision, the approved plan identifies the relevant role, the incoming lead has acknowledged the current instructions, and remaining questions have an owner. A paper record does not end a real emergency.",
+    "defenseLayerNote": "OSHA requires specified elements in an emergency action plan when another standard in the relevant part requires the plan. It also addresses designated and trained evacuation assistants and review with employees. The employer identifies the people and procedures for its own covered plan."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry costs and the limits of credentials",
+    "summary": "The national numbers describe different statistical categories, not a clean pay contest. Start with the available distribution, then compare the written terms and the duties you would actually perform.",
+    "salaryHeading": "National wages and offer terms",
+    "salaryBody": "The May 2025 BLS OEWS distribution for first-line security supervisors, SOC 33-1091, is $37,300 / $45,030 / $55,940 / $71,950 / $92,260 at the 10th / 25th / 50th / 75th / 90th annual percentiles. The same occupation’s state medians are $53,960 in California and $46,740 in Texas. State markets differ; these are not offers. For the specialist, O*NET maps wages to Business Operations Specialists, All Other, SOC 13-1199, with national 10th, 25th, median, 75th and 90th percentiles of $47,880 / $62,640 / $83,050 / $114,010 / $150,010. The supervisor 90th percentile exceeds this broader group’s 25th percentile; these are population distributions, not individual offers. That residual group contains other occupations and is not a specialist-only estimate. Although the year, country and annual unit match, the occupational scopes do not; subtracting these medians would not produce a defensible two-job pay gap. OEWS covers wage and salary workers in its survey scope and reports straight-time gross wages, excluding overtime premiums and employer-paid benefits.\n\nA security supervisor’s offer may specify an hourly rate or salary, shift differentials, overtime terms, benefits and paid training. A specialist offer may specify base salary, a bonus and travel or on-call arrangements. These components are possibilities, not guaranteed benefits or fixed proportions. For a covered nonexempt worker, federal law generally requires at least one and one-half times the regular rate for hours over 40 in a workweek; job title alone does not decide exemption. A degree route can involve tuition, fees, living costs and borrowing before or during paid work. Compare grants and net cost with a paid entry route, the cost of required training and the actual start date; neither route guarantees a job or a particular fifth-year balance.\n\nFor two offers in the same city and at similar responsibility levels, calculate guaranteed cash using the stated base and realistic paid hours. Show overtime, differentials and contingent bonuses separately; list health and retirement contributions, paid leave, commute, travel and training costs. Check whether the target employer includes staff supervision, assessment ownership, approved credentials or budget responsibility in its pay grade and review process. A low-value entry role that only copies logs or reformats reports may build less evidence than one offering supervised responsibility for a real handoff or review. Ask what substantive work you can demonstrate after the first review period.",
+    "certs": [
+      {
+        "name": "California security guard registration",
+        "officialScope": "BSIS describes registration for covered security guards working for licensed private patrol operators or private security employers. Eligibility includes age 18, DOJ and FBI criminal-history checks and required Power to Arrest training before issuance.",
+        "workplaceBoundary": "A supervisor or specialist title alone does not determine whether the person performs covered guard duties. The bureau also describes additional security officer skills training after registration and separate permits for certain equipment.",
+        "verificationTips": "Match the actual duties and employer to the BSIS definition, then verify the current application and registration status with the bureau.",
+        "officialLinks": [
+          {
+            "label": "California BSIS guard registration",
+            "href": "https://bsis.ca.gov/forms_pubs/guard_fact",
+            "note": "Covered guard registration, eligibility and training."
+          }
+        ]
+      },
+      {
+        "name": "Texas private security officer licensing",
+        "officialScope": "Texas DPS identifies separate noncommissioned and commissioned officer categories. Its individual licensing FAQ identifies Level II training for noncommissioned applicants and Levels II and III plus the specified declaration for commissioned applicants.",
+        "workplaceBoundary": "The regulated activity and employer matter. DPS separately describes registration of a private business’s internal security department under specified conditions; that business registry is not an individual officer license and does not authorize third-party security services.",
+        "verificationTips": "Confirm the exact duties, employer status, license category, training and current status with Texas DPS before relying on a title.",
+        "officialLinks": [
+          {
+            "label": "Texas DPS individual license questions",
+            "href": "https://www.dps.texas.gov/section/private-security/faq/individual-license-questions",
+            "note": "Officer license and training categories."
+          },
+          {
+            "label": "Texas DPS internal security registration",
+            "href": "https://www.dps.texas.gov/section/private-security/private-business-internal-security-registration-requirement",
+            "note": "Business registry and conditions for certain in-house officers."
+          }
+        ]
+      },
+      {
+        "name": "Professional development certificates",
+        "officialScope": "An employer may value security, emergency planning or management education as evidence of knowledge. The occupation descriptions do not establish one universal certificate as the legal entry requirement for both careers.",
+        "workplaceBoundary": "An education certificate or voluntary professional credential does not replace a state registration, employer authorization or a permit required for a regulated activity.",
+        "verificationTips": "Ask the issuer what experience, exam and renewal rules apply, and ask the employer whether the credential changes eligibility, grade or reimbursement.",
+        "officialLinks": [
+          {
+            "label": "O*NET: First-Line Supervisors of Security Workers",
+            "href": "https://www.onetonline.org/link/summary/33-1091.00",
+            "note": "2026 occupational overview and tasks."
+          },
+          {
+            "label": "O*NET: Security Management Specialists",
+            "href": "https://www.onetonline.org/link/summary/13-1199.07",
+            "note": "2026 occupational overview and tasks."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four terms to get in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Guaranteed cash",
+        "question": "What is the base rate, paid schedule and any guaranteed shift differential?"
+      },
+      {
+        "label": "Level and review",
+        "question": "Which staff, site or assessment responsibilities change the grade or merit review?"
+      },
+      {
+        "label": "Useful first work",
+        "question": "Will I own a supervised handoff, assessment or recommendation rather than only copying records?"
+      },
+      {
+        "label": "Real annual comparison",
+        "question": "Which hours, travel, leave, benefits and training costs belong in the comparison?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day work sample without a login",
+    "summary": "Choose one track, use the freely accessible official materials linked below and work entirely on paper or in a local text file. All records are invented; do not inspect, test or disclose the security arrangements of a real place. A portfolio shows reasoning and communication, not professional authorization.",
+    "tracks": [
+      {
+        "id": "supervisor",
+        "title": "Shift leadership portfolio",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Input: O*NET’s security supervisor task list. Create a one-page task map with at least six listed activities, grouping each under staffing, observation or communication. Add one line explaining which tasks need an employer’s specific authorization. Acceptance: every entry points to a task on the linked occupational page, and the groupings can be explained without implying every supervisor performs every task."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Input: the synthetic three-post scenario in the five-minute exercise. Make a fresh shift roster and handoff sheet with three filled post assignments, the absent officer, one unresolved question, its recipient and an acknowledgment box. Acceptance: the roster uses exactly three available people and the handoff remains open until receipt is recorded. This is a sample, not an operating instruction."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Input: OSHA 1910.38 paragraphs (c), (e) and (f), with its paragraph (a) scope. Build a paper briefing checklist for a plan that the scenario assumes is required. Include reporting, evacuation and employee accounting, the designated information contact and when the plan is reviewed. Acceptance: cite the specific paragraph for each of five checklist items, and state that a real employer determines its own plan, assignments and training."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Input: OSHA 1910.38 and the California BSIS guard fact sheet. Prepare a one-page supervisor handoff and a separate eligibility question list for a hypothetical California role. Identify an open item, incoming recipient, acknowledgment and escalation owner; list age, background check and initial training as BSIS eligibility checks without asserting the role is covered. Acceptance: another reader can trace each legal check to the fact sheet and distinguish handoff status from credential issuance."
+          }
+        ]
+      },
+      {
+        "id": "specialist",
+        "title": "Assessment and procedure portfolio",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Input: O*NET’s security management specialist task list. Draft an assessment scope with an objective, at least four evidence types, two exclusions and a decision owner. Acceptance: relate three proposed activities to listed occupational tasks, distinguish information collection from approval, and use a synthetic organization rather than real sensitive information."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Input: the simulated open accountability-report question in the exercise. Create an evidence register with four columns: source, observation, uncertainty and owner. Add a one-page recommendation that identifies an approval decision and an alternative if the missing recipient cannot yet be established. Acceptance: nothing presents the unknown recipient as a verified fact, and the recommendation is labeled pending."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Input: OSHA 1910.38 paragraphs (a), (c) and (f). Make a crosswalk with five rows linking plan elements or review events to their source paragraphs. Add a proposed information request for each row and mark the assessment as applying only to the assumed covered plan. Acceptance: the cited requirements can be independently checked in the public text, and a missing document is labeled unknown rather than a violation."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Input: your crosswalk, OSHA 1910.38 and Texas DPS internal security guidance. Prepare a two-page management memo: recommendation, approval owner, implementation evidence and a separate jurisdiction-scope question. Acceptance: identify two observations and two unknowns, cite the relevant public material, distinguish business registration from individual licensing, and set a follow-up check without declaring legal compliance or making a facility vulnerability map."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Skills and conditions are separate decisions",
+    "summary": "Choose a skill to practice, then independently consider the conditions you can accept. Do not treat either list as a score or as a prediction of hiring.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "roster",
+        "track": "roleA",
+        "label": "Assign and explain coverage",
+        "summary": "Use a short roster to make available staff and unfilled needs visible.",
+        "interviewQuestions": [
+          "What real assignment does a new supervisor make, and who checks it?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleA",
+        "label": "Write a usable handoff",
+        "summary": "Separate observation, open item, recipient and acknowledgment.",
+        "interviewQuestions": [
+          "What information must the next lead receive before the handoff is closed?"
+        ]
+      },
+      {
+        "id": "assessment",
+        "track": "roleB",
+        "label": "Define a review scope",
+        "summary": "Describe an objective, evidence source, excluded area and decision owner.",
+        "interviewQuestions": [
+          "Which assessment would I own and who reviews the evidence?"
+        ]
+      },
+      {
+        "id": "recommend",
+        "track": "roleB",
+        "label": "Explain a recommendation",
+        "summary": "Connect the evidence to a proposed decision and name what is still unknown.",
+        "interviewQuestions": [
+          "Can a new specialist follow a recommendation through approval and implementation?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "shift",
+        "track": "roleA",
+        "label": "Shift and relief coverage",
+        "summary": "Compare night or weekend assignments and whether handover time is paid.",
+        "interviewQuestions": [
+          "What was the last published rotation, including relief and paid handover?"
+        ]
+      },
+      {
+        "id": "onsite",
+        "track": "roleA",
+        "label": "Site presence and interruptions",
+        "summary": "Consider walking, site attendance and conversations with people under stress.",
+        "interviewQuestions": [
+          "What does a full shift look like, and who takes over when staffing is short?"
+        ]
+      },
+      {
+        "id": "desk",
+        "track": "roleB",
+        "label": "Review cycles",
+        "summary": "Consider time at a desk, meetings and revisions before a decision.",
+        "interviewQuestions": [
+          "Who reviews a draft, and how are competing deadlines resolved?"
+        ]
+      },
+      {
+        "id": "travel",
+        "track": "roleB",
+        "label": "Travel and availability",
+        "summary": "Ask about site visits, on-call expectations and time away from home.",
+        "interviewQuestions": [
+          "How were travel and call coverage scheduled and paid on the last assignment?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring one job description and identify a deliverable, decision owner and working condition to check."
+    ],
+    "crossTrackNote": "Experience from shift work can help a specialist understand operational evidence; an assessment background can improve a supervisor’s documentation. Neither automatically grants authority in the other role.",
+    "offlinePrintHint": "Save these questions and write the answers beside each offer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a shift or process decision in five minutes",
+    "summary": "Choose one track and use paper or a local note. Read the public OSHA plan requirements and the complete synthetic case below. This is a document exercise: do not visit a site, test a control or reveal a real facility’s vulnerabilities.",
+    "publicLinksHeading": "Public source: ",
+    "publicLinks": [
+      {
+        "label": "OSHA emergency action plans",
+        "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.38",
+        "note": "Scope, required plan elements, training and plan review."
+      }
+    ],
+    "factSummaryHeading": "Exercise facts: ",
+    "factSummary": "OSHA 1910.38 applies when another standard in its part requires an emergency action plan. Its elements include emergency reporting, evacuation, employee accounting and a contact for plan questions.\n\nIn an imagined office, an approved plan assigns the outgoing supervisor to record open matters and the incoming lead to acknowledge receipt. Three posts each need one person. Three trained officers are available; a fourth is absent. The recipient of the employee accountability report after evacuation is unconfirmed. Only the designated manager may approve a plan change. The supervisor may assign the available officers and escalate a question. Neither track may alter the plan or declare an emergency resolved.",
+    "taskA": {
+      "title": "Track A: shift handoff",
+      "instruction": "Make a three-line roster and a short handoff. Record the absence, unconfirmed question, recipient and next step if receipt is not confirmed. Use no extra officer."
+    },
+    "taskB": {
+      "title": "Track B: risk and procedure note",
+      "instruction": "Write a finding and a proposed clarification for the manager. Separate evidence from unknowns; name the decision owner and a practical check after approval. Do not claim a real breach."
+    },
+    "rubricTitle": "Compare your note",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Meet both shared checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Both: Distinguish known facts from the unconfirmed report recipient.",
+      "Both: Preserve the manager’s approval authority and identify an escalation or review recipient.",
+      "Track A: Assign exactly three available officers to three posts and record the absence.",
+      "Track A: Leave the handoff open until the incoming lead acknowledges receipt.",
+      "Track B: Propose a recipient or method for choosing one without asserting approval.",
+      "Track B: Specify how to check that the approved clarification was communicated and understood."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Assign Officer 1 to Post 1, Officer 2 to Post 2 and Officer 3 to Post 3. The fourth officer is absent. The recipient of the post-evacuation accountability report remains unconfirmed; I am escalating the question to the manager and recording it as open. Incoming lead, please acknowledge receipt of this handoff. If there is no acknowledgment, keep the item open and contact the lead again through the approved channel. Only the manager can approve a plan change.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "The approved plan’s report recipient is unknown from the available record; that is a documentation question, not proof of a breach. I recommend that the manager designate the role that receives the accountability report and add a clear handoff to the plan after review. Until the manager approves, the current plan remains in force. After approval, check that each shift receives the revised plan and can identify the designated role; record any unanswered question for follow-up."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Choose the tool that answers your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore your six interest dimensions and activities you might want to try.",
+        "purposeHint": "Start here if your direction is still open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on activities, working style and conditions.",
+        "purposeHint": "Use this when work conditions are your question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put a different pair of career profiles side by side.",
+        "purposeHint": "Use this when an adjacent role is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record actions",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Keep interview questions",
+        "description": "Record the duties, conditions and evidence you want to check.",
+        "purposeHint": "Use this when you are ready to follow up.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "First-Line Supervisors of Security Workers",
+        "href": "/en/career/jobs/first-line-supervisors-of-security-workers"
+      },
+      {
+        "label": "Security Management Specialists",
+        "href": "/en/career/jobs/security-management-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How do I compare pay when the specialist has no separate national wage?",
+      "answer": "Compare the offer structure and responsibility before ranking jobs. A supervisor offer can combine base hourly or salaried pay with paid shift premiums and, where due, overtime; a specialist offer can combine base pay, a target bonus and travel or on-call terms. Ask whether the employer’s grade recognizes staff leadership, a documented assessment, a relevant credential or responsibility for a budget, and how advancement is reviewed. Avoid an entry job that only copies logs or reformats reports without a route to supervised substantive work. For same-city, same-level offers, calculate guaranteed base cash at realistic paid hours, then list overtime and contingent bonus separately. Add employer benefits, paid leave, travel and training expenses; compare the package again without assumed overtime. The BLS residual-group median cannot establish a specialist-only premium or be subtracted from the supervisor median."
+    },
+    {
+      "id": "entry",
+      "question": "Can I move from a guard shift into security management?",
+      "answer": "Yes, if you build and demonstrate the analytical work the target opening requires. Use a sanitized or entirely simulated recurring handoff problem to show how you defined a question, checked sources, named uncertainty and wrote a recommendation. Keep evidence of team coordination and regulated training separate from a claim of management authority. A degree or credential may be requested by an employer, but the occupation title alone does not establish a universal degree or legal license. Compare the time, tuition after grants, borrowing and paid work available on each route; ask which experience the employer counts."
+    },
+    {
+      "id": "titles",
+      "question": "Does a security supervisor always approve the procedure?",
+      "answer": "No. O*NET lists developing security procedures among supervisor tasks and reviewing or designing procedures among specialist tasks, but a job’s delegated authority determines who approves a particular change. In the simulated case on this page, the supervisor records and escalates, the specialist recommends, and a designated manager approves. In an interview ask to see the responsibility for preparing, reviewing, approving and distributing a change expressed as separate steps."
+    },
+    {
+      "id": "states",
+      "question": "Does a title require a security license in every state?",
+      "answer": "No. Match the actual work and employer to the state rules. California BSIS describes security guard registration for covered guard work, including eligibility and training. Texas DPS identifies different individual private-security licenses and separately describes registration for certain internal security departments. An employer’s designation as a supervisor or specialist does not by itself establish the answer. Check the current regulator’s definition, the role’s duties and any additional permit before accepting regulated work."
+    },
+    {
+      "id": "conditions",
+      "question": "Which work schedule should I expect?",
+      "answer": "The schedule belongs to the actual opening. Shift supervision can include night or weekend coverage and the need to hand over unfinished matters; a specialist role can involve deadlines, travel or on-call work. Neither pattern is guaranteed by the occupational title. Request a recent rotation or project schedule, and identify paid handover, travel and call time. Compare those conditions separately from your interest in staffing or risk analysis."
+    },
+    {
+      "id": "automation",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "A spreadsheet can sort a roster or an evidence register, and a text tool can draft a meeting summary from material it is authorized to receive. A person still checks the original source, missing context, staffing qualifications and confidentiality rules; the designated manager makes the decision and authorizes any procedure change. An automated draft does not prove a control works, confer legal authority or replace an emergency plan. Do not paste real facility vulnerabilities or confidential incident records into an unapproved tool."
+    },
+    {
+      "id": "exercise",
+      "question": "What does the five-minute exercise prove?",
+      "answer": "It lets you compare two styles of reasoning on the same paper scenario. The roster track makes available people and an open handoff visible; the review track identifies an uncertainty and proposes a decision. Neither sample measures professional competence, verifies legal eligibility or authorizes you to operate at a real site. Use the result to choose a more detailed work sample and questions for an employer."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupational tasks and wage scope",
+      "links": [
+        {
+          "label": "O*NET: First-Line Supervisors of Security Workers",
+          "href": "https://www.onetonline.org/link/summary/33-1091.00",
+          "note": "2026 occupational overview and tasks."
+        },
+        {
+          "label": "O*NET: Security Management Specialists",
+          "href": "https://www.onetonline.org/link/summary/13-1199.07",
+          "note": "2026 occupational overview and tasks."
+        },
+        {
+          "label": "O*NET national wages: security supervisors",
+          "href": "https://www.onetonline.org/link/localwages/33-1091.00",
+          "note": "BLS May 2025, SOC 33-1091, national annual percentiles."
+        },
+        {
+          "label": "O*NET California wages: security supervisors",
+          "href": "https://www.onetonline.org/link/localwages/33-1091.00?st=CA",
+          "note": "BLS May 2025, California, SOC 33-1091."
+        },
+        {
+          "label": "O*NET Texas wages: security supervisors",
+          "href": "https://www.onetonline.org/link/localwages/33-1091.00?st=TX",
+          "note": "BLS May 2025, Texas, SOC 33-1091."
+        },
+        {
+          "label": "O*NET wages: security management specialists",
+          "href": "https://www.onetonline.org/link/localwages/13-1199.07?st=TX",
+          "note": "BLS wages are for the residual Business Operations Specialists, All Other group, not this specialty."
+        },
+        {
+          "label": "BLS OEWS May 2025 survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Definitions, population, pay inclusions and exclusions."
+        },
+        {
+          "label": "BLS percentile wages",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "How to read percentile estimates."
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "State credential examples and federal pay rules",
+      "links": [
+        {
+          "label": "California BSIS guard registration",
+          "href": "https://bsis.ca.gov/forms_pubs/guard_fact",
+          "note": "Covered guard registration, eligibility and training."
+        },
+        {
+          "label": "Texas DPS individual license questions",
+          "href": "https://www.dps.texas.gov/section/private-security/faq/individual-license-questions",
+          "note": "Officer license and training categories."
+        },
+        {
+          "label": "Texas DPS internal security registration",
+          "href": "https://www.dps.texas.gov/section/private-security/private-business-internal-security-registration-requirement",
+          "note": "Business registry and conditions for certain in-house officers."
+        },
+        {
+          "label": "U.S. Department of Labor overtime FAQ",
+          "href": "https://www.dol.gov/agencies/whd/flsa/faq",
+          "note": "Federal overtime rules depend on coverage and exemption."
+        },
+        {
+          "label": "Federal Student Aid: evaluating aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net price, costs, grants, borrowing and aid comparison."
+        }
+      ]
+    },
+    {
+      "id": "exercise-source",
+      "title": "Public emergency planning standard",
+      "links": [
+        {
+          "label": "OSHA emergency action plans",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.38",
+          "note": "Scope, required plan elements, training and plan review."
+        },
+        {
+          "label": "OSHA evacuation planning eTool",
+          "href": "https://www.osha.gov/etools/evacuation-plans-procedures",
+          "note": "Public guidance for emergency action planning, with its stated scope."
+        }
+      ]
+    }
+  ]
+}

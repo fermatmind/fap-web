@@ -1,0 +1,600 @@
+{
+  "pairId": "database-administrators-vs-information-security-engineers",
+  "locale": "zh-TW",
+  "title": "資料庫管理師 vs 資安工程師：變更已交件，舊版回復證明能算驗收嗎",
+  "description": "以防護變更驗收夾比較資料庫管理師與資安工程師，整理回復證據、受託授權、驗收角色與臺灣薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "防護變更驗收夾 V8 的交件標 V2，維運拿到的回復證明卻只對 V1；委外報告雖已交，允許範圍也還沒有簽認。資料庫管理師要把維護、回復證明與版次對到同一案，交維運主管。資安工程師要整理防護控制的驗收責任、准用範圍和例外，交控制所有人核。想負責服務在移交時可回復，先看資料庫管理；想把防禦設計變成能查責任、能驗收的交件，先看資安工程。",
+    "roleA": {
+      "badgeTitle": "資料庫管理師",
+      "riasecLabel": "何倫 CIE",
+      "aliases": "資料庫管理師、資料庫維運工程師、DBA。依雇主查維護、可用性及支援範圍。",
+      "keywords": "變更單、維護時段、回復證明、交接"
+    },
+    "roleB": {
+      "badgeTitle": "資安工程師",
+      "riasecLabel": "何倫 CIR",
+      "aliases": "資安工程師、資通安全工程師、防護建置或資安維運工程相關職務。",
+      "keywords": "控制所有人、防護變更、驗收、委外例外"
+    },
+    "interviewBoundaryTitle": "面試問權限和技術責任怎麼分",
+    "interviewBoundaryQuestions": [
+      "服務維護若跨版本，今天的回復證明由誰核？",
+      "防護交件誰能確定允許範圍、驗收人及例外，不完整要找誰？"
+    ],
+    "riasecBoundaryNote": "何倫可看對系統、研究與秩序的興趣差。職務可能兼任，請看是否要扛服務可靠性或防禦責任，以及實際支援條件。"
+  },
+  "topology": {
+    "title": "先驗文件能不能支持這一版",
+    "summary": "工程會契約範本另列驗收紀錄，資安署也把受託責任與書面條件說清楚。紙卡可看出哪份證明可用、哪項仍沒核。",
+    "ariaLabel": "左側查回復對應，右側查委外控制的書面責任",
+    "leftZoneTitle": "維運端拿回復證據說明",
+    "leftSteps": [
+      {
+        "title": "先留版本及期望時間",
+        "detail": "拿維護交件抄擬用時段、版本與交接人。如尚未核，紀錄只顯示擬用。"
+      },
+      {
+        "title": "對照回復證明識別",
+        "detail": "確認那張證明支持的是 V1 或 V2，另留證明來源及有無核准。"
+      },
+      {
+        "title": "交維運主管核交件",
+        "detail": "交現有證明和缺口；正式維護及執行另由獲准人員處理。"
+      }
+    ],
+    "centerZoneTitle": "防護變更驗收夾 V8",
+    "upperBridge": {
+      "title": "通知資料庫維護的前提",
+      "line1": "先說哪一版、缺哪份紙面證明。",
+      "line2": "不把委外報告已交等同原件已驗。"
+    },
+    "lowerBridge": {
+      "title": "看控制責任是否有落點",
+      "line1": "需要有允許範圍、負責驗收及例外回報。",
+      "line2": "等權責者核准，再由合約內的承辦做對應工作。"
+    },
+    "rightZoneTitle": "資安工程端查控制與授權",
+    "rightSteps": [
+      {
+        "title": "讀委外報告封面",
+        "detail": "找交件識別、實際適用版本與提交人，留已收到狀態。"
+      },
+      {
+        "title": "讀驗收與責任欄",
+        "detail": "若允許範圍及驗收責任人空白，視為尚未終結的治理交件。"
+      },
+      {
+        "title": "送控制所有人覆核",
+        "detail": "請核書面範圍、驗收人與接手條件，不以角色名當批准。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "接到一張變更單，兩人要追的證明",
+    "summary": "前五列比較實物、工作環境與簽核。展開後看初次入行、協作和往後職責。",
+    "roleAColumn": "資料庫管理師",
+    "roleBColumn": "資安工程師",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "主要責任",
+        "roleA": "資料服務維運、回復證據及維護時間窗。服務交接時說明既有狀態與未證。",
+        "roleB": "防禦控制的設計、維護及驗收任務按雇主分工。需知道控制規則、範圍及交付誰核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "常見雇主場域",
+        "roleA": "企業資訊部門、服務託管商、資料平台與系統整合。新的資料服務或版本會牽動維護。",
+        "roleB": "企業資安、防護服務、受託技術或組織治理團隊。需求可偏內部控制、驗收、維運交付。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一線工具",
+        "roleA": "資料庫維運工具、變更單、維護時段、備份與回復證據及交接紀錄。",
+        "roleB": "控制責任矩陣、變更單、授權文件、驗收紀錄及例外清單。實際工具依雇主。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "久坐核紀錄與依賴，有維護時段可能需夜間或假日，先問代班、支援與通勤。",
+        "roleB": "需跨平台、內控、委外廠商協調及重複覆核。交付忙時會有短期限及跨組影響。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "核可與執行",
+        "roleA": "維運主管核新版回復證據及交件，維護承辦依書面程序和實際授權。",
+        "roleB": "控制所有人核範圍、驗收和例外。授權執行的人仍看合約與角色，不拿報告封面代簽。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "入門分水嶺",
+        "roleA": "從維運、資料平台或軟體服務累積能力，可先練讀維護附件與版本證據。",
+        "roleB": "從企業資訊、安全支援或工程背景練控制需求與驗收，另核正式任用及資格。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "合作中的壓力",
+        "roleA": "資料服務的維護時間可能和使用需求衝突，須把同版證據傳給驗收人。",
+        "roleB": "合約或現場條件不足時要能提出待核，面對「已交報告為何還不通過」的疑問。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "可持續發展",
+        "roleA": "深化資料庫可靠性、監督或值班治理。問有沒有獨立核服務交件的機會。",
+        "roleB": "可深化防禦工程、授權治理、控制維運或受託協調，問是否能參與驗收與例外決策。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "V8 夾內只有舊版回復證明",
+    "summary": "同一個匿名防護變更驗收夾分兩份 V2 附件，依角色核紙面交件。擬用時段仍是提案。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "維運交件有擬用維護時段、回復證明 R1，但 R1 對應舊版 V1。委外報告 V2 已交，允許範圍簽認空白，驗收責任人未填。",
+    "triggerCaveat": "尚無正式批准或執行，不代表回復不可行。每軌只看自己的附件和共同封面，不操作系統。",
+    "rows": [
+      {
+        "stage": "回復證明對照",
+        "roleLabel": "資料庫管理師",
+        "tone": "roleA",
+        "verifiedFacts": "R1 只證 V1，V2 交件另有擬用時段。",
+        "openGaps": "新版的回復證明及實際核准時段沒有。",
+        "actionAndApproval": "將舊版及待補新版分列，交維運主管核交件。"
+      },
+      {
+        "stage": "控制驗收欄",
+        "roleLabel": "資安工程師",
+        "tone": "roleB",
+        "verifiedFacts": "委外交 V2 報告，尚有欄位為空。",
+        "openGaps": "允許範圍未簽認、驗收責任未填；不能判已驗收。",
+        "actionAndApproval": "列兩個缺口，請控制所有人核範圍和指派驗收人。"
+      },
+      {
+        "stage": "分線覆核",
+        "roleLabel": "兩位主管",
+        "tone": "roleB",
+        "verifiedFacts": "都有同版本標頭可向上查本案。",
+        "openGaps": "資料不全及是否批准未證。",
+        "actionAndApproval": "維運與控制責任各核一線，授權執行另依正式交件。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "驗收可以接受哪種證據",
+    "recoveryAcceptanceCriteria": "新版回復證明、範圍簽認、驗收責任和可以追原件的交接。報告已交是真實狀態，是否達成條件另待確認。",
+    "defenseLayerNote": "政府委外範本與監督 FAQ 供比對。題目用虛擬公司，不以一張內部卡取代法規或契約要求。"
+  },
+  "payAndCerts": {
+    "title": "要談的是維運和防護工程各扛多少",
+    "summary": "相似的工具不保證待遇一樣。用同期間產業寬類，以及自己可核的輪值和交件責任。",
+    "salaryHeading": "臺灣全體與電信業的資通職類資料",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3 工業及服務業全體，資訊及通訊專業人員 114 年 7 月平均經常性薪資新臺幣 75,442 元，113 年全年平均薪資所得 121.3 萬元。表 12 電信業同組為 73,516 元、136.8 萬元，期間與單位一致。月取 114 年 7 月底在職者，年取 113 年全年均在職者，皆全時受僱；各級政府機關、小學以上公私立學校、兼職與自營不在調查範圍。公部門資安或承攬另核。寬類沒有這兩個各自職名數，更不能相減成同城差距。\n\n維運要求固定薪、夜間維護與有無輪班或待命費。防護工程問受託客戶、到場與驗收，是否有專業津貼、教育費及非固定獎金。先要書面寫清楚哪些固定、哪些需達條件、什麼時候評職級。\n\n以同城、同職等、同雇用、同工時比保底年收入，加入交件、夜班、客戶通勤及補休。津貼與實際支出用不同欄。有條件給付先記給付門檻及需要的工時，確定另一份工作的比較口徑一致。",
+    "certs": [
+      {
+        "name": "資料庫維運的任用與回復權責",
+        "officialScope": "歷史資料庫管理職缺包含備份、還原與維護。工程會公開範本提供依契約驗收的段落。",
+        "workplaceBoundary": "原廠能力或維運經驗不是組織允許執行的憑據；受理與實際執行各由內部規則。",
+        "verificationTips": "查目標平台、合約及輪值，拿同一版本的回復證據與待核欄說明交接。",
+        "officialLinks": [
+          {
+            "label": "臺大職涯資料庫管理師樣本",
+            "href": "https://career.ntu.edu.tw/board/download/sn/1042#page=9"
+          },
+          {
+            "label": "資安署115年稽核成果",
+            "href": "https://moda.gov.tw/ACS/press/news/press/21692"
+          },
+          {
+            "label": "工程會資訊服務採購契約範本驗收段",
+            "href": "https://www.pcc.gov.tw/downloadFile?fpath=YXJ0aWNsZS8xNzM1MjY2NjQ0NDg1LnBkZg%3D%3D&sname=%E8%B3%87%E8%A8%8A%E6%9C%8D%E5%8B%99%E6%8E%A1%E8%B3%BC%E5%A5%91%E7%B4%84%E7%AF%84%E6%9C%AC%281131226%29.pdf#page=32"
+          }
+        ]
+      },
+      {
+        "name": "資安工程的證照與專職條件",
+        "officialScope": "iPAS 資訊安全工程師是能力訊號，該證照一般從業無須具備。納管專職另依《資通安全責任等級分級辦法》。",
+        "workplaceBoundary": "依法配置之公務機關資安專職須持資通安全專業證照及資通安全職能訓練證書各至少一張；特定非公務機關專職任一類至少一張。證照或證書須持續有效。",
+        "verificationTips": "查機關類型、責任等級與當期認可清單。普通職缺問所需技能與履歷偏好，委外權責查書面。",
+        "officialLinks": [
+          {
+            "label": "教育部資訊安全工程師證照目錄",
+            "href": "https://me.moe.edu.tw/license/view.php?frm=3&lid=400"
+          },
+          {
+            "label": "資安署專職人力與證照 FAQ",
+            "href": "https://moda.gov.tw/ACS/laws/faq/03/636"
+          },
+          {
+            "label": "資通安全責任等級分級辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030304"
+          },
+          {
+            "label": "資安署資通安全專業證照清單",
+            "href": "https://moda.gov.tw/ACS/laws/certificates/676"
+          },
+          {
+            "label": "資安署受託者選任及監督 FAQ",
+            "href": "https://moda.gov.tw/ACS/laws/faq/06/642"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "到面試問三個落地問題",
+    "interviewChecklistQuestions": [
+      {
+        "label": "交件權限",
+        "question": "誰能確認這次維護的回復證明支持新版，核可有無第二線？"
+      },
+      {
+        "label": "驗收窗口",
+        "question": "管授權、驗收和委外的人是誰，發現空欄如何退件？"
+      },
+      {
+        "label": "定級與工時",
+        "question": "控制設計、批准以外的協調及夜間維護如何列工時或津貼？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "桌面作品",
+    "title": "四週做可覆核的兩套交件",
+    "summary": "公開原件及合成 V8、V8b。讀題只查版次、責任、範圍與回條。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "做維運證據索引",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "閱讀工程會契約範本的驗收段實體第 32 頁；先把 V8 維護時段、R1 及 V1／V2 寫一張原始索引。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "由前一週原件另做欄位照表。離線用「送達或完成／應驗條件／驗收紀錄」三欄，譬如紙卡「材料已交、正式驗收未排」。明辨交件與驗收。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "新增 V8b 紙卡「維運主管確認收新版回復證明 R2，證明標 V2，時段仍未核」。原 R1 保留，分新舊證據及核准欄。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交證明檢查及兩版表，請同伴核出 R1 不能成為 V2 證明，且回復與維護時段各待何人。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "做控制責任覆核",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "閱讀資安署受託者選任及監督 FAQ 6.1 的契約治理說明，用 V8 寫交件已收、授權和驗收人未核。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "做一張另案的委外治理參考卡。離線用「委託者書面要求／受託者應交資料／委託者監督窗口」，各一欄；以合成「報告到件、查核責任待核」練獨立填寫。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀 V8b「V2 允許範圍已由控制所有人簽認，驗收責任人仍未填」，僅查本軌已簽與未填兩欄，尚無驗收完成紀錄。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交公開參考與控制覆核兩版，讓同伴核是已收、准用或驗收哪個狀態；成果不涉及實機。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "哪些工作你想做兩遍還願意仔細核",
+    "summary": "分開想練的技能和可接受的工作環境，並用同一張交件問主管。",
+    "skillsHeading": "工作實物",
+    "skillsOptions": [
+      {
+        "id": "version",
+        "track": "roleA",
+        "label": "核版本一致",
+        "summary": "維護交件要能連到同版回復證明。",
+        "interviewQuestions": [
+          "雇主定義可接受版本與回復證明嗎？"
+        ]
+      },
+      {
+        "id": "recovery",
+        "track": "roleA",
+        "label": "留回復條件",
+        "summary": "辨紙面擬用與真正批准，誰能解決待核。",
+        "interviewQuestions": [
+          "下班時遇缺證據交哪位？"
+        ]
+      },
+      {
+        "id": "scope",
+        "track": "roleB",
+        "label": "限定受託範圍",
+        "summary": "只核授權、範圍及其來源，不自行增加。",
+        "interviewQuestions": [
+          "工程師是否能參與控制文件設計？"
+        ]
+      },
+      {
+        "id": "control",
+        "track": "roleB",
+        "label": "交可驗的責任清單",
+        "summary": "查驗收責任人、例外和文件去向。",
+        "interviewQuestions": [
+          "誰確認委外成果，誰出正式紀錄？"
+        ]
+      }
+    ],
+    "conditionsHeading": "日常環境",
+    "conditionsOptions": [
+      {
+        "id": "downtime",
+        "track": "roleA",
+        "label": "可接受維護時段",
+        "summary": "先核是否假日、夜間討論或到場。",
+        "interviewQuestions": [
+          "輪值與補休有無實際規則？"
+        ]
+      },
+      {
+        "id": "owner",
+        "track": "roleA",
+        "label": "接受維運證據覆核",
+        "summary": "做得對也要寫得可查，問值班支援。",
+        "interviewQuestions": [
+          "同組有人可一同驗收嗎？"
+        ]
+      },
+      {
+        "id": "vendor",
+        "track": "roleB",
+        "label": "會追合作廠商交件",
+        "summary": "出現版本差或欄空白要找承擔者回覆。",
+        "interviewQuestions": [
+          "哪些工作是公司授權，哪些委外？"
+        ]
+      },
+      {
+        "id": "audit",
+        "track": "roleB",
+        "label": "能應付多位主管核查",
+        "summary": "控制有跨組協調，先查職級與覆核分工。",
+        "interviewQuestions": [
+          "新人能做受理及交件，還是只轉通知？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "和主管定同一變更時，會看到哪兩份證明和核准？",
+      "各有一個主責人時，週末或交件期限近了誰代理？"
+    ],
+    "crossTrackNote": "混合雇用也要維持回復證據與防護驗收兩份成品，職級和時數請一起談。",
+    "offlinePrintHint": "列一張想交的文件及兩個未核權限，不帶原公司資料。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜防護變更交件能不能據此驗收",
+    "summary": "任選一軌。共用 V8 變更驗收夾，各用自己的 V2 附件及封面。只寫草稿、保留兩份原狀態，不做任何技術操作。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "工程會資訊服務採購契約範本驗收段",
+        "href": "https://www.pcc.gov.tw/downloadFile?fpath=YXJ0aWNsZS8xNzM1MjY2NjQ0NDg1LnBkZg%3D%3D&sname=%E8%B3%87%E8%A8%8A%E6%9C%8D%E5%8B%99%E6%8E%A1%E8%B3%BC%E5%A5%91%E7%B4%84%E7%AF%84%E6%9C%AC%281131226%29.pdf#page=32"
+      },
+      {
+        "label": "資安署受託者選任及監督 FAQ",
+        "href": "https://moda.gov.tw/ACS/laws/faq/06/642"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "工程會驗收段分交件和驗收紀錄，資安署委外 FAQ 6.1 查契約治理。離線畫版本、證明、範圍、驗收及主責。\n\n維運附件 V2 有擬用時段，回復證明 R1 對 V1。防護附件的委外報告 V2 已交，允許範圍未簽，驗收責任人未填。\n\n兩軌只有讀紙卡授權。維運主管核新版回復；控制所有人核書面範圍及驗收人，沒有正式核可。",
+    "taskA": {
+      "title": "核新版回復證據",
+      "instruction": "寫擬用時段、R1 與版本，無新版證明時標待補，交維運主管。"
+    },
+    "taskB": {
+      "title": "核委外驗收和授權",
+      "instruction": "寫報告到件與兩個空欄，找控制所有人，保留未核狀態。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：寫 V8 和自己的 V2 附件，不跨用。",
+      "共用：只交紙面、不作批准、執行或改狀態。",
+      "A軌：R1 對 V1，V2 尚未見相應回復證明。",
+      "A軌：時段仍擬用，交維運主管核新版證據。",
+      "B軌：委外報告 V2 到件，允許範圍未簽、驗收責任未填。",
+      "B軌：交控制所有人核，不以到件代驗收。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "V8 只用維運 V2 附件。時段只是擬用；回復證明 R1 的標籤是 V1，看不出 V2 能否回復，先列新版證明待補，不判確定失敗。把原件版次、擬用時段及保留的缺口交維運主管核。未准不改交件狀態、不安排執行，也不調用防護附件。交件摘要只記已見的這份證明。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "V8 只看防護 V2 附件。委外報告已到件，但允許範圍未簽認，驗收責任人未填。交控制所有人核可准的範圍、驗收角色及所需紀錄，先保留待核。到件並未證明驗收完成。只報紙面事實和缺口，不跨用維運附件，不批准或執行改動。驗收紀錄仍列待補。"
+  },
+  "tools": {
+    "title": "從交件責任再挑職涯",
+    "summary": "先問你更想交回復證明或防護責任，再選下一步。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "探索興趣活動",
+        "description": "用何倫找對分析、規則及實務工作的偏好。",
+        "purposeHint": "適合還沒決定職名。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "測工作方式",
+        "description": "想了解如何處理值班、跨部門追查與覆核。",
+        "purposeHint": "目前作答頁與完整興趣報告範例使用簡體中文。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "另比兩份資訊職缺",
+        "description": "喜歡資料但不想輪維護，可找資料治理。",
+        "purposeHint": "用可承受的時段帶入。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "留委外與核准的問法",
+        "description": "把版本、准用及驗收人寫到作品，存面試問題。",
+        "purposeHint": "也記下何種工作是簽證或部門權限。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "資料庫管理師職業檔案",
+        "href": "/zh-TW/career/jobs/database-administrators"
+      },
+      {
+        "label": "資安工程師職業檔案",
+        "href": "/zh-TW/career/jobs/information-security-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "防護變更時，驗收人一定是資安工程師嗎？",
+      "answer": "依控制所有人、合約與組織授權。工程師可交技術及防禦治理成品，但驗收簽認可能由內部主管或其他獲授權人。"
+    },
+    {
+      "id": "faq-2",
+      "question": "證照與書面授權是同一回事嗎？",
+      "answer": "一般職缺由雇主查能力。依法配置的納管公務機關資安專職須持資通安全專業證照和資通安全職能訓練證書各至少一張，特定非公務機關的資安專職任一類至少一張，皆維持有效。個案範圍、驗收及執行另核委託。"
+    },
+    {
+      "id": "faq-3",
+      "question": "2026 年工具能自動判定變更合格嗎？",
+      "answer": "可核交件欄是否空、摘要 R1 與版本或整理到件時間。主管要回原件核哪版、書面範圍及驗收責任；正式控管不得交無授權的工具或人代簽。"
+    },
+    {
+      "id": "faq-4",
+      "question": "談薪要把授權和工時怎麼放一起？",
+      "answer": "先拆固定月薪、保證月數、固定津貼與條件給付。問服務驗收、控制治理或委外責任怎麼定級及調薪。查日常是否只搬報表或只催廠商，能否出核心交件。同比同城、同職等、同雇用型態及同工時，再算待命、出差和夜間時段。"
+    },
+    {
+      "id": "faq-5",
+      "question": "新版回復證明找不到，能說新版不能回復嗎？",
+      "answer": "先說未見相應證據。到件、回復確信、維護時段及已核准是不同狀態，需等原件及主管確認。用一張維運摘要把缺件留清楚。"
+    },
+    {
+      "id": "faq-6",
+      "question": "哪邊需要理解對方的工作？",
+      "answer": "兩邊都要理解交接。資料庫管理師會受到授權與維護範圍影響；資安工程師要理解服務回復證據對實際驗收有什麼用。各自仍按工作權責決定。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "臺灣全體及電信業的資通職類",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部完整報告表 3 資訊及通訊專業人員",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=31"
+        },
+        {
+          "label": "勞動部完整報告表 12 電信業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=119"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "維運雇主與政府採購、委外治理",
+      "links": [
+        {
+          "label": "臺大職涯資料庫管理師樣本",
+          "href": "https://career.ntu.edu.tw/board/download/sn/1042#page=9"
+        },
+        {
+          "label": "資安署115年稽核成果",
+          "href": "https://moda.gov.tw/ACS/press/news/press/21692"
+        },
+        {
+          "label": "工程會資訊服務採購契約範本驗收段",
+          "href": "https://www.pcc.gov.tw/downloadFile?fpath=YXJ0aWNsZS8xNzM1MjY2NjQ0NDg1LnBkZg%3D%3D&sname=%E8%B3%87%E8%A8%8A%E6%9C%8D%E5%8B%99%E6%8E%A1%E8%B3%BC%E5%A5%91%E7%B4%84%E7%AF%84%E6%9C%AC%281131226%29.pdf#page=32"
+        },
+        {
+          "label": "資安署受託者選任及監督 FAQ",
+          "href": "https://moda.gov.tw/ACS/laws/faq/06/642"
+        },
+        {
+          "label": "國家資通安全研究院組織章程",
+          "href": "https://download.nics.nat.gov.tw/api/v4/file-service/UploadFile/attachfilenew/%E5%9C%8B%E5%AE%B6%E8%B3%87%E9%80%9A%E5%AE%89%E5%85%A8%E7%A0%94%E7%A9%B6%E9%99%A2%E7%B5%84%E7%B9%94%E7%AB%A0%E7%A8%8B%28V2.0%29.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "cert",
+      "title": "納管人力、認可資格及一般證照",
+      "links": [
+        {
+          "label": "資安署專職人力與證照 FAQ",
+          "href": "https://moda.gov.tw/ACS/laws/faq/03/636"
+        },
+        {
+          "label": "資通安全責任等級分級辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030304"
+        },
+        {
+          "label": "資安署資通安全專業證照清單",
+          "href": "https://moda.gov.tw/ACS/laws/certificates/676"
+        },
+        {
+          "label": "教育部資訊安全工程師證照目錄",
+          "href": "https://me.moe.edu.tw/license/view.php?frm=3&lid=400"
+        }
+      ]
+    }
+  ]
+}

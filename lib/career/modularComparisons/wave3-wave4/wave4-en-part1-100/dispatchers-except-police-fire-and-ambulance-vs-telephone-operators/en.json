@@ -1,0 +1,566 @@
+{
+  "pairId": "dispatchers-except-police-fire-and-ambulance-vs-telephone-operators",
+  "locale": "en",
+  "title": "Dispatchers vs. Telephone Operators: Assign a Crew or Connect a Call?",
+  "shortTitle": "Dispatchers vs. Telephone Operators",
+  "description": "Compare field-resource dispatch and telephone operations, pay, training and caller handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At a facilities desk, a caller asks for a repair visit. A telephone operator can listen, look up the right connection and record what remains unresolved. A service dispatcher can review a request against worker availability and seek an approved assignment. Connecting the call does not book a visit. If you enjoy organizing workers, equipment and a changing schedule, explore dispatch. If you prefer helping callers find information and complete connections, investigate telephone operations.\n",
+    "roleA": {
+      "badgeTitle": "Dispatcher excluding police, fire and ambulance",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Service dispatcher, fleet dispatcher",
+      "keywords": "Requests, workers, schedule, handoff"
+    },
+    "roleB": {
+      "badgeTitle": "Telephone operator",
+      "riasecLabel": "Holland CSE",
+      "aliases": "Directory assistance operator, telephone operator",
+      "keywords": "Callers, directories, connections, messages"
+    },
+    "interviewBoundaryTitle": "What is confirmed?",
+    "interviewBoundaryQuestions": [
+      "Who verifies the address and worker availability?",
+      "Who can confirm an appointment or callback?"
+    ],
+    "riasecBoundaryNote": "Three-letter labels order six occupational scores; O*NET separately publishes short code CR for dispatch. Interests do not authorize disclosure or an assignment."
+  },
+  "topology": {
+    "title": "A call, a message and a possible worker",
+    "summary": "This is a paper example, not a real service request.",
+    "ariaLabel": "Dispatch and telephone handoffs",
+    "leftZoneTitle": "Service desk",
+    "leftSteps": [
+      {
+        "title": "Record",
+        "detail": "A repair request arrives at 9:00."
+      },
+      {
+        "title": "Compare",
+        "detail": "A worker is reported free at 9:30."
+      },
+      {
+        "title": "Verify",
+        "detail": "Ask the authorized coordinator about the worker, address and time."
+      }
+    ],
+    "centerZoneTitle": "Unresolved",
+    "upperBridge": {
+      "title": "Timing",
+      "line1": "The 9:10 message follows the request by ten minutes.",
+      "line2": "The 9:30 availability is thirty minutes after the request."
+    },
+    "lowerBridge": {
+      "title": "Boundary",
+      "line1": "Address, callback method and visit approval are unknown.",
+      "line2": "A connection does not confirm a visit."
+    },
+    "rightZoneTitle": "Telephone desk",
+    "rightSteps": [
+      {
+        "title": "Listen",
+        "detail": "Separate the caller’s request from a verified listing."
+      },
+      {
+        "title": "Record",
+        "detail": "Prepare a message with unknowns clearly marked."
+      },
+      {
+        "title": "Refer",
+        "detail": "Ask the appropriate recipient to confirm the next step."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work and handoffs",
+    "summary": "One role coordinates resources; the other helps callers obtain information or connections.",
+    "roleAColumn": "Service dispatcher",
+    "roleBColumn": "Telephone operator",
+    "expandButtonLabel": "Show 3 more rows: real work cost, entry and boundary",
+    "collapseButtonLabel": "Hide 3 rows: real work cost, entry and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Primary output",
+        "roleA": "Resource assignment, status and work handoff.",
+        "roleB": "Information, call connection and telephone message.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "What service, location, resource and time are confirmed?",
+        "roleB": "What does the caller request and which listing or recipient is verified?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools and work",
+        "roleA": "Daily run schedule, phone or radio and work-progress records.",
+        "roleB": "Telephone system, directories and call or message records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Quality check",
+        "roleA": "Separate reported availability from an approved assignment.",
+        "roleB": "Check listing details and distinguish a connection from a completed request.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Employers and cycle",
+        "roleA": "Fleet, repair and service operations; request queue and handoff.",
+        "roleB": "Telephone or information services; caller request, lookup, connection and record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Real work cost",
+        "roleA": "Time pressure, repetitive desk work and difficult conversations; hours vary.",
+        "roleB": "Handling unclear requests and difficult callers; schedules vary.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Entry and transfer",
+        "roleA": "BLS typical high school or equivalent and moderate-term on-the-job training; field coordination skills can transfer.",
+        "roleB": "BLS typical high school or equivalent and short-term on-the-job training; verify employer systems and privacy rules.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A reported free worker is not an approved appointment.",
+        "roleB": "A connected call does not confirm a service visit.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A repair request reaches a telephone desk",
+    "summary": "The case is invented; the historical form illustrates historical message fields.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "A request arrives at 9:00, a message at 9:10 and reported worker availability at 9:30.",
+    "triggerCaveat": "Address, preferred callback method and visit approval are unknown.",
+    "rows": [
+      {
+        "stage": "Service",
+        "roleLabel": "Dispatcher",
+        "tone": "roleA",
+        "verifiedFacts": "The message follows the request by ten minutes; reported availability is thirty minutes after it.",
+        "openGaps": "Address, actual availability and approval remain unconfirmed.",
+        "actionAndApproval": "Draft a provisional request and ask an authorized coordinator to verify."
+      },
+      {
+        "stage": "Telephone",
+        "roleLabel": "Telephone operator",
+        "tone": "roleB",
+        "verifiedFacts": "The message arrives at 9:10; a worker is reported free at 9:30.",
+        "openGaps": "The address and preferred callback method are unknown.",
+        "actionAndApproval": "Draft a message for the appropriate recipient without promising a visit."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A connection is not an appointment",
+    "recoveryAcceptanceCriteria": "Both paper notes preserve ten and thirty minutes, identify unknowns and avoid a promise, call or assignment.",
+    "defenseLayerNote": "Taylor approves the paper exercise; each writer corrects the note."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and state service scope",
+    "summary": "Compare employee wages and the actual employer’s paid training.",
+    "salaryHeading": "May 2025 national employee wages",
+    "salaryBody": "May 2025 national OEWS annual employee wage estimates in US dollars for dispatchers excluding police, fire and ambulance were $36,030 at the 10th percentile, $42,750 at the 25th, $50,340 at the median, $62,450 at the 75th and $78,140 at the 90th. The corresponding telephone-operator estimates were $31,510, $36,920, $41,740, $51,510 and $62,950. The telephone 75th percentile exceeds the dispatch median, while the national medians differ by $8,600 per year. Estimates span experience levels and do not predict a starting offer.\n\nOEWS excludes self-employed income, overtime pay, shift differentials and employer benefits, though some commissions and production bonuses are included. Ask about guaranteed hours, paid training and actual benefits separately from conditional payments. Compare similar levels in the same local labor market. A national annual estimate does not describe every part-time schedule or a self-employed person's expenses.\n\nConsider an illustrative five-year calculation. One route pays $35,000 annually for five years, or $175,000 before tax. A second pays $20,000 in year one, $42,500 in each of the next four years and requires $10,000 in preparation costs, leaving $180,000 before tax: $5,000 more. There is no further wage increase after year two. These numbers are invented and are not an offer, tuition quote or forecast; benefits, financing, time out of work and other costs can change the result.",
+    "certs": [
+      {
+        "name": "Employer training",
+        "officialScope": "Occupational task lists describe work, while employers set training and access procedures for their actual systems.",
+        "workplaceBoundary": "A directory listing does not authorize disclosure or a service assignment.",
+        "verificationTips": "Ask how privacy, escalation, scheduling and call systems are taught.",
+        "officialLinks": [
+          {
+            "label": "Dispatcher tasks",
+            "href": "https://www.onetonline.org/link/details/43-5032.00"
+          },
+          {
+            "label": "Telephone operator tasks",
+            "href": "https://www.onetonline.org/link/details/43-2021.00"
+          }
+        ]
+      },
+      {
+        "name": "California and New York service examples",
+        "officialScope": "California CPUC describes directory assistance; a New York DPS-hosted carrier guide describes that company’s service terms.",
+        "workplaceBoundary": "These service descriptions are not universal individual occupational licenses.",
+        "verificationTips": "Check the specific employer, service and jurisdiction.",
+        "officialLinks": [
+          {
+            "label": "California numbering",
+            "href": "https://www.cpuc.ca.gov/industries-and-topics/internet-and-phone/area-codes-and-numbering"
+          },
+          {
+            "label": "New York carrier guide",
+            "href": "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B10D60F9C-0000-C469-AF61-AE81DA831178%7D#page=191"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Dispatch",
+        "question": "Who verifies the worker and approves a visit?"
+      },
+      {
+        "label": "Telephone",
+        "question": "How are listings, disclosure and unresolved calls handled?"
+      },
+      {
+        "label": "Pay",
+        "question": "Which training and scheduled hours are paid?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore service and telephone handoffs",
+    "summary": "Use public sources and invented paper cases only.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Dispatcher excluding police, fire and ambulance",
+        "badge": "Service",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use O*NET's dispatch task list to design an invented four-request work queue with request source, resource, time and confirmation status. Acceptance: show two unresolved entries and distinguish a proposed worker from an authorized assignment. Public source: https://www.onetonline.org/link/details/43-5032.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use only the printed fields on the ERIC historical message form, PDF page 90, to design a service request note. Add proposed worker, destination and approval status. Acceptance: identify two differences from the historical slip, leave unknowns blank and do not copy historical personal information. Public source: https://files.eric.ed.gov/fulltext/ED276466.pdf#page=90"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a handoff for three invented service requests, including one where worker availability is reported but the address is unconfirmed. Acceptance: separate claims, unknowns and the next authorized decision; name a recipient role and do not promise an appointment. Public source: https://www.onetonline.org/link/details/43-5032.00"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the BLS occupational characteristics table and prepare five interview questions about paid training, shift handoffs, scheduling authority and supervision. Acceptance: explain what each answer would change about your decision, without inventing employer responses. Public source: https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Telephone operator",
+        "badge": "Telephone",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's telephone-operator task list and make a six-item duty map distinguishing directory lookup, connecting calls and call records. Acceptance: cite the source and mark which duties require employer-specific procedures. Public source: https://www.onetonline.org/link/details/43-2021.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a blank message template based on the printed TO, DATE, TIME, M, OF, PHONE and MESSAGE fields in the historical form. Acceptance: cite the page and label the template a historical field exercise, not a current required form; do not copy personal information. Public source: https://files.eric.ed.gov/fulltext/ED276466.pdf#page=90"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a directory-search decision note using O*NET's task of checking alternate spellings and locations. Acceptance: show two possible listing matches without using real personal data, identify what needs verification and do not disclose or call either number. Public source: https://www.onetonline.org/link/details/43-2021.00"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Compare the California CPUC numbering page with the New York DPS-hosted carrier directory-assistance guide. Acceptance: name each source, distinguish California's description from one New York carrier's terms, and explain why neither document is an individual occupational license. Public source: https://www.cpuc.ca.gov/industries-and-topics/internet-and-phone/area-codes-and-numbering and https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B10D60F9C-0000-C469-AF61-AE81DA831178%7D&DocTitle=Annual%20Customer%20Service%20Guide%202026#page=191"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare work and training",
+    "summary": "Dispatchers excluding police, fire and ambulance schedule and dispatch workers, crews, equipment or service vehicles. O*NET describes preparing daily work or run schedules and communicating by telephone or radio. The occupation includes varied settings and excludes police, fire and ambulance dispatch. Ask a prospective employer what the desk handles, what the employee can approve and whether the work involves customers, field crews, vehicles or all three.\n\nTelephone operators assist callers by using directories, making connections and handling other communication requests. O*NET includes checking alternate spellings or locations, operating telephone systems and keeping call records among the tasks. Individual jobs vary; a telephone operator is not automatically the same as a worker in the separate switchboard-operator occupation, even though O*NET lists some switchboard tasks for telephone operators. Ask the employer which service, system and customer needs the job actually covers.\n\nThe records tell different stories. A dispatch queue might show a work request, location, proposed worker, schedule and acknowledgement. A telephone message might show the intended recipient, caller's request, time, callback details and whether a connection was completed. A correct directory lookup can help reach the right destination, but it does not establish that a field worker is free or that a visit is approved. An operator should communicate the status accurately instead of turning a transfer into a promise.\n\nHolland CRE describes the order of the six occupational interest scores for dispatch in the FermatMind profile; O*NET separately publishes its shorter CR code. Telephone operators are described as Holland CSE. These labels are prompts for exploration, not hiring decisions or proof that someone can handle a particular call. Compare the work itself, the employer's training and the support available when information is missing.\n\nConsider an invented facilities request. At 9:00 a caller asks for a repair. A message is received at 9:10. A worker is reported free at 9:30, but the address, preferred callback method and visit approval are unknown. The message was received ten minutes after the request; reported availability is thirty minutes after it. These intervals are arithmetic, not proof that the worker can travel, that the caller can be reached or that the appointment has been confirmed.\n\nThe service dispatcher can prepare a provisional request note and ask an authorized coordinator to verify the address, worker and proposed time. The telephone operator can draft a connection or callback note, clearly identify that the address and preferred callback are unverified, and ask the appropriate recipient to confirm the next step. Neither track makes a call, assigns a worker or promises a visit in this paper exercise.\n\nA public historical telephone message slip published by ERIC has printed fields TO, DATE, TIME, M, OF, PHONE, MESSAGE and Message Taken By. Its field layout illustrates what a handoff might distinguish. It is a historical example, not a required current form or evidence about an employer's workflow. Use only the printed field names, not the information entered on the historical forms; use invented information for practice.\n\nIn real work, employers determine how requests are verified, what information may be collected, how messages are retained and who can commit resources. Ask about those procedures and how unresolved calls are escalated. An attentive worker can say “the request has been passed on” when that is all the available information supports. A connection, an acknowledgement and a confirmed appointment are three different statuses.\n\nCalifornia's Public Utilities Commission describes 411 as local directory assistance provided by telecommunications or independent providers. Its numbering page also lists 711 relay service separately. The listing is an example of a state agency's explanation of services, not proof that every telephone operator performs both jobs or that every employer provides the same service.\n\nA New York Department of Public Service document contains one carrier's customer service guide. Its directory-assistance section describes that carrier's terms and conditions. Those details belong to the named carrier and its service; they are not a general price rule or a personal occupational license. Compare an employer's actual service with its current documentation and the relevant state authority.\n\nFor either occupation, ask about selection, training and how the role handles confidential information. The sources above describe work or telephone services, not a universal state license for individual dispatchers or operators. A job serving a specialized industry can have additional requirements; check the actual employer and jurisdiction before buying a credential or assuming that a broad occupational description determines eligibility.\n\nA dispatcher should ask how the queue is prioritized, how worker availability is verified, who authorizes commitments and how the next shift learns about open requests. O*NET describes coordinating a range of crews and equipment, so a repair-service schedule may look different from a passenger-transport schedule. Ask what happens when the destination, resource or requested time is incomplete, and how the employer supports staff in resolving the uncertainty.\n\nA telephone operator should ask what systems are used, whether the work involves directory assistance, connection services, call records or other tasks, and how the employer trains workers to verify a listing. Ask how the organization supports callers who need assistance and how an unresolved request is transferred. Do not assume every operator provides relay service or has authority to disclose a number. The nature of the information and the employer's policies matter.\n\nBLS assigns both occupations a typical entry education of high school or equivalent; its occupation table assigns moderate-term on-the-job training to the broad dispatcher group and short-term training to telephone operators. These are national occupational assignments, not a guarantee for a particular vacancy. Communication and recordkeeping may transfer between paths, but moving into field dispatch also calls for learning resource allocation and an employer’s scheduling process; a telephone role calls for learning its directory, system and disclosure procedures.\n\nO*NET work-context responses indicate that both jobs can involve difficult interactions and deadlines. Among surveyed dispatch respondents, 69% reported dealing with unpleasant or discourteous people every day and 75% reported a typical work week over 40 hours; among telephone operator respondents, 40% reported difficult interactions every day. These are survey responses, not a promise about an individual workplace. Ask about shifts, breaks, support and the actual duties.\n\nFor both paths, compare the paid schedule, training, benefits, advancement and the actual work environment. Some positions emphasize a sequence of customer contacts; others involve coordinating several open service requests. Listen for how a supervisor defines a successful handoff and identifies responsibility for the next action. A paper practice note can help you ask better questions, but it cannot demonstrate an employer's system or confer authority.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who verifies a request and who can confirm the next step?"
+    ],
+    "crossTrackNote": "A paper exercise does not authorize a real call, disclosure or assignment.",
+    "offlinePrintHint": "Bring questions to an employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Resource queue",
+        "summary": "Track requests and tentative availability.",
+        "interviewQuestions": [
+          "Who approves assignments?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Directory search",
+        "summary": "Check spelling and location before a connection.",
+        "interviewQuestions": [
+          "How are uncertain matches handled?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Escalation",
+        "summary": "Identify missing address and approval.",
+        "interviewQuestions": [
+          "Who verifies details?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Message record",
+        "summary": "Record request, recipient and unresolved status.",
+        "interviewQuestions": [
+          "Who receives unresolved calls?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Competing requests",
+        "summary": "Ask how requests are prioritized.",
+        "interviewQuestions": [
+          "How is the queue handed over?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Caller needs",
+        "summary": "Ask about training and assistance.",
+        "interviewQuestions": [
+          "How are unusual requests escalated?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Systems",
+        "summary": "Ask how scheduling tools are taught.",
+        "interviewQuestions": [
+          "Who supports trainees?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Information",
+        "summary": "Ask about privacy and disclosure rules.",
+        "interviewQuestions": [
+          "How are messages retained?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a call and service handoff",
+    "summary": "Spend five minutes on one track and write to Taylor.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "ERIC historical telephone message form",
+        "href": "https://files.eric.ed.gov/fulltext/ED276466.pdf#page=90",
+        "note": "PDF page 90, printed fields only; historical example, not a current required form."
+      },
+      {
+        "label": "Service dispatcher tasks",
+        "href": "https://www.onetonline.org/link/details/43-5032.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Telephone operator tasks",
+        "href": "https://www.onetonline.org/link/details/43-2021.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "At 9:00 a caller requests a repair; a message arrives at 9:10 and a worker is reported free at 9:30. The address, preferred callback method and visit approval are unknown. The ERIC historical telephone message form, PDF page 90, has printed TO, TIME, PHONE and MESSAGE fields. Use field names only, not the historical entries. Choose one track and write to Taylor. This paper exercise authorizes no call, disclosure, assignment or visit.",
+    "taskA": {
+      "title": "Track A · Service dispatch",
+      "instruction": "Draft a provisional service request note. Calculate the two intervals from 9:00, list two unknowns and ask an authorized coordinator to verify address, worker and time. Cite the historical form's time and message fields and one O*NET dispatch duty. Explain why a connection does not confirm a visit. Taylor approves the paper exercise and you correct the note."
+    },
+    "taskB": {
+      "title": "Track B · Telephone operation",
+      "instruction": "Draft a connection or callback note. Calculate the same intervals, list two unknowns and ask the appropriate recipient to verify the address and preferred callback method. Cite the historical form's time and message fields and one O*NET telephone-operator duty. Explain why a connection does not confirm a visit. Taylor approves the paper exercise and you correct the note."
+    },
+    "rubricTitle": "Review the paper handoff",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common and selected-track checks.",
+    "rubricItems": [
+      "Common: Address Taylor, cite the historical form time and message fields and selected O*NET duty, calculate 10 and 30 minutes, and identify two unknowns.",
+      "Common: Explain that a connection does not confirm a visit; Taylor approves paper and the writer corrects. No call, disclosure or assignment is authorized.",
+      "Track A: Draft a provisional request and ask an authorized coordinator to verify address, worker and time.",
+      "Track B: Draft a connection or callback note and ask the appropriate recipient to verify address and preferred callback method."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Taylor, the caller requested a repair. The message arrived ten minutes after the 9:00 request; the worker is reported free thirty minutes after it. The historical form has time and message fields; O*NET describes scheduling workers. Address and visit approval are unknown. Please ask the authorized coordinator to verify the address, worker and time. A connection does not confirm a visit. You approve this paper exercise and I correct my note; no call, disclosure or assignment is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Taylor, the caller requested a repair. The message arrived ten minutes after the 9:00 request; the worker is reported free thirty minutes after it. The historical form has time and message fields; O*NET describes using directories to answer callers. Address and preferred callback method are unknown. Please ask the appropriate recipient to verify both. A connection does not confirm a visit. You approve this paper exercise and I correct my note; no call, disclosure or assignment is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Dispatchers",
+        "href": "/en/career/jobs/dispatchers-except-police-fire-and-ambulance"
+      },
+      {
+        "label": "Telephone Operators",
+        "href": "/en/career/jobs/telephone-operators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "May 2025 national OEWS employee median annual wages were $50,340 for the broad dispatcher category excluding police, fire and ambulance and $41,740 for telephone operators, an $8,600 per year difference. Distributions overlap and do not predict an individual offer."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting wages?",
+      "answer": "No. National annual percentiles cover employees across experience levels. Ask about entry pay, paid training and guaranteed hours."
+    },
+    {
+      "id": "3",
+      "question": "Do OEWS wages include overtime and self-employment?",
+      "answer": "OEWS excludes self-employed earnings, overtime pay, shift differentials and employer benefits, though some commissions and production bonuses are included. Compare self-employed revenue after business costs."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare pay and progression?",
+      "answer": "Compare similar local offers by fixed hourly base times guaranteed paid hours and weeks or stated salary. Separate conditional premiums, bonuses, benefits and preparation costs. Ask how grade and experience affect pay. For dispatch, ask about supported scheduling and exception handling rather than only copying messages. For telephone work, ask about paid system training, resolving uncertain listings and escalation rather than only transferring calls. More responsibility does not guarantee higher pay."
+    },
+    {
+      "id": "5",
+      "question": "Does connecting a caller confirm a service visit?",
+      "answer": "No. A connection, an acknowledgement and an authorized appointment are separate statuses. The employer determines who verifies details and commits resources."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace either role in 2026?",
+      "answer": "O*NET lists software used for dispatch and telephone work. An approved assistant could organize a paper message, but a person must verify the listing, source and authority before any disclosure or assignment. This hypothetical workflow does not establish universal adoption."
+    },
+    {
+      "id": "7",
+      "question": "Does every telephone operator provide relay service?",
+      "answer": "No blanket conclusion follows from the title. O*NET lists a range of tasks, while California describes directory assistance and relay as separate services. Check the actual employer and service."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "sources",
+      "title": "Occupational, telephone and state sources",
+      "links": [
+        {
+          "label": "Dispatcher tasks",
+          "href": "https://www.onetonline.org/link/details/43-5032.00"
+        },
+        {
+          "label": "Telephone operator tasks",
+          "href": "https://www.onetonline.org/link/details/43-2021.00"
+        },
+        {
+          "label": "ERIC historical message form",
+          "href": "https://files.eric.ed.gov/fulltext/ED276466.pdf#page=90"
+        },
+        {
+          "label": "California numbering",
+          "href": "https://www.cpuc.ca.gov/industries-and-topics/internet-and-phone/area-codes-and-numbering"
+        },
+        {
+          "label": "New York carrier guide",
+          "href": "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B10D60F9C-0000-C469-AF61-AE81DA831178%7D#page=191"
+        },
+        {
+          "label": "BLS occupational characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "BLS education and training",
+          "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "O*NET: BLS 2025 dispatcher wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/43-5032.00"
+        },
+        {
+          "label": "O*NET: BLS 2025 telephone operator wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/43-2021.00"
+        }
+      ]
+    }
+  ]
+}

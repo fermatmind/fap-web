@@ -1,0 +1,542 @@
+{
+  "pairId": "construction-laborers-vs-roofers",
+  "locale": "en",
+  "title": "Construction Laborers vs. Roofers: General Site Work or a Roofing Trade?",
+  "shortTitle": "Construction Laborers vs. Roofers",
+  "description": "Compare site support and roofing work, training, physical demands, employee pay and contractor licensing in the United States.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A delivery arrives while several crews need the same access route: a construction laborer may help prepare the site and coordinate materials. A roof leaks after rain: a roofer works on the roofing system itself, from investigating the problem to preparing and installing the specified materials. Choose general construction labor if you want to explore different site activities; consider roofing if you want to develop a trade around keeping a building weather-tight. Neither choice removes physical work or the need for training.",
+    "roleA": {
+      "badgeTitle": "Construction Laborers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Construction laborer, construction worker, site laborer",
+      "keywords": "Site preparation, materials, equipment support and crew handoffs"
+    },
+    "roleB": {
+      "badgeTitle": "Roofers",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Roofer, roofing worker, roofing mechanic",
+      "keywords": "Roof inspection, surface preparation, shingles, membranes and waterproofing"
+    },
+    "interviewBoundaryTitle": "Start with the actual job, not the title",
+    "interviewBoundaryQuestions": [
+      "Which activities would I perform myself, and which belong to another trade?",
+      "Who trains new employees and checks their work?",
+      "What does the employer do when weather or site conditions interrupt work?"
+    ],
+    "riasecBoundaryNote": "The labels show the first three dimensions in each occupation’s interest vector. Both occupations have the separate O*NET interest code RC. Interests are prompts for exploration, not proof of ability, safety readiness, qualification or hiring suitability."
+  },
+  "topology": {
+    "title": "Where the work separates",
+    "summary": "A building project can need both occupations, but their records answer different questions. A site-support note can identify a delivery discrepancy; a roofing work note can distinguish material delivered from work reported. The USACE checklist below supplies the public document structure; the membrane records are simulated.",
+    "ariaLabel": "Three steps for general construction work and three steps for roofing work, connected by a site handoff",
+    "leftZoneTitle": "Construction laborer: support the site",
+    "leftSteps": [
+      {
+        "title": "Read and prepare",
+        "detail": "Review the assigned instructions and identify the location and materials involved. A laborer may prepare a work area or help a crew get ready; the supervisor defines the assignment."
+      },
+      {
+        "title": "Support the work",
+        "detail": "Depending on the job, tasks can include moving materials, tending equipment or signaling equipment operators. Work can change as different trades and stages of construction arrive."
+      },
+      {
+        "title": "Pass on what changed",
+        "detail": "Pass the delivery discrepancy and its source to the roofing worker. Keep the reported quantities separate from any unverified material acceptance."
+      }
+    ],
+    "centerZoneTitle": "Shared object: a roofing material handoff",
+    "upperBridge": {
+      "title": "Delivery and specification",
+      "line1": "The site-support worker compares the simulated delivery note with the approved project list and records the discrepancy.",
+      "line2": "A delivery note is not a physical inspection or quality-control acceptance."
+    },
+    "lowerBridge": {
+      "title": "Roofing work record",
+      "line1": "The roofing worker separates the quantity reported installed from the quantity reported delivered.",
+      "line2": "Unknown product approval or material use cannot be treated as a completed or compliant roof."
+    },
+    "rightZoneTitle": "Roofer: work on the roofing system",
+    "rightSteps": [
+      {
+        "title": "Investigate the assignment",
+        "detail": "A roofer may inspect a problem roof and review the work description. The task is to establish what requires attention, not assume that an interior stain identifies the source."
+      },
+      {
+        "title": "Prepare and install",
+        "detail": "Depending on the system and assigned work, a roofer prepares surfaces and installs or repairs shingles, roofing sheets, membranes or other weatherproofing materials."
+      },
+      {
+        "title": "Record and hand off",
+        "detail": "Add what the roofing record actually reports and identify unresolved quantities. Forward the combined draft for the designated reviewer’s review; do not treat that review as approval of physical work."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the everyday trade-offs",
+    "summary": "Four dimensions appear first; expand the remaining four for training, progression, responsibility and the costs that can make a job unsuitable.",
+    "roleAColumn": "Construction Laborers",
+    "roleBColumn": "Roofers",
+    "expandButtonLabel": "Show 4 dimensions: training, progression, responsibility and work conditions",
+    "collapseButtonLabel": "Hide 4 dimensions: training, progression, responsibility and work conditions",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Main deliverable",
+        "roleA": "A prepared work area and support for the assigned construction activity. The exact result changes with the crew and project stage.",
+        "roleB": "Assigned roofing installation, repair or weatherproofing work on a particular roof system. Quality depends on the whole system and the specified work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and project cycle",
+        "roleA": "Construction contractors and other employers may use laborers across building, road or other construction projects. Work follows the projects an employer wins and schedules.",
+        "roleB": "Roofing contractors and construction employers work on new roofs, replacement and repairs. A project can depend on access, weather and the condition found on site.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Plans, hand tools, pumps, compressors and generators can be part of the work. The actual equipment and tasks depend on training and the assignment.",
+        "roleB": "Roofing materials can include shingles, membranes, metal roofing and roofing cement. A worker learns the system and the employer’s methods rather than treating one product as suitable for every roof.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "How work meets",
+        "roleA": "Communicate site locations, material movements and unresolved instructions to the assigned lead or crew.",
+        "roleB": "Assess the assigned roofing question and communicate findings to the person responsible for coordinating the work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and initial training",
+        "roleA": "BLS lists no formal educational credential as typical for entry and short-term on-the-job training. Employers can still set their own hiring and training requirements.",
+        "roleB": "BLS lists no formal educational credential as typical for entry and moderate-term on-the-job training. A paid apprenticeship is another route where one is available.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Moving on",
+        "roleA": "Broad exposure can help you identify a trade you want to learn. Ask whether the job offers supervised skill development or only repetitive support tasks.",
+        "roleB": "A roofing employee can deepen knowledge of roofing systems or pursue other responsibilities. Becoming a contractor is a separate business and licensing decision.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Responsibility and approval",
+        "roleA": "The worker carries out assigned duties and reports problems; a job title alone does not establish authority to approve another trade’s work.",
+        "roleB": "The roofer’s assigned inspection or repair duties do not automatically make that person the project’s final approver. Confirm who accepts work and communicates changes.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Real conditions and reasons to rule it out",
+        "roleA": "Physical work, changing sites, noise and weather exposure can be difficult. If you need predictable indoor work or cannot accommodate the physical requirements, examine the actual position carefully.",
+        "roleB": "Roof work can involve outdoor heat, weather changes and work at height. If working at height or exposure to outdoor conditions is unacceptable to you, the central work may not be a good match.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A membrane delivery becomes a roofing handoff",
+    "summary": "The public USACE preparatory checklist asks whether materials are on hand and whether delivered material matches approved submittals. The quantities, products and handoff roles below are simulated. The checklist does not assign its quality-control authority to these workers.",
+    "triggerLabel": "Simulation: ",
+    "triggerBody": "The approved project list specifies 12 rolls of membrane M-1. A delivery note lists 9 M-1 rolls and 3 M-2 rolls; M-2 approval is unknown. A separate roofing record reports 6 M-1 rolls installed in R1. It does not account for the other 3 M-1 rolls or establish whether M-2 was used.",
+    "triggerCaveat": "This is a paper exercise only. No physical inspection, material acceptance, roof access or repair is authorized. The handoff sequence and named roles are exercise rules, not a statement of USACE requirements.",
+    "rows": [
+      {
+        "stage": "1",
+        "roleLabel": "A: construction laborer",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated approved list specifies 12 M-1 rolls; the delivery note lists 9 M-1 and 3 M-2.",
+        "openGaps": "The delivery note is short by 3 against the specified M-1 quantity. Approval of M-2 and physical acceptance of the delivery are unknown.",
+        "actionAndApproval": "Prepare a site-support discrepancy note and send it internally to B. Request verification without accepting or rejecting material on behalf of quality control."
+      },
+      {
+        "stage": "2",
+        "roleLabel": "B: roofer",
+        "tone": "roleB",
+        "verifiedFacts": "The simulated roofing record reports 6 M-1 rolls installed in R1; the delivery note reports 9 M-1 rolls delivered.",
+        "openGaps": "The status of the other 3 M-1 rolls and whether M-2 was approved or used are unknown. The record does not establish completion or compliance.",
+        "actionAndApproval": "Add the roofing work-record distinction to A’s note and send the combined draft internally to R. Do not approve a repair, material substitution or physical work."
+      },
+      {
+        "stage": "3",
+        "roleLabel": "R: reviewer; C: coordinator",
+        "tone": "neutral",
+        "verifiedFacts": "The draft must preserve the delivery discrepancy, the reported installation quantity and the unresolved questions.",
+        "openGaps": "Any omitted or unsupported statement needs correction before the record is approved for the next handoff.",
+        "actionAndApproval": "R returns an incomplete draft for correction and reviews the resubmission. Only after R approves the revised record does C separately decide whether to approve sending it to D, the designated recordkeeper."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the paper record is ready to forward",
+    "recoveryAcceptanceCriteria": "The revised record keeps 12 M-1 specified, 9 M-1 and 3 M-2 reported delivered, and 6 M-1 reported installed in R1 as separate facts. It leaves the M-2 approval and use, and the status of the remaining 3 M-1 rolls, unresolved. R reviews and approves the corrected record; C then separately approves sending it to D.",
+    "defenseLayerNote": "Approval to forward this simulated record does not establish material acceptance, contract compliance or permission to perform physical work."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and contractor licensing",
+    "summary": "Use national wages to understand the range, then compare actual offers on the same hours and benefits. Employee entry and running a contracting business are different decisions.",
+    "salaryHeading": "What the 2025 national wage distribution says",
+    "salaryBody": "The May 2025 U.S. Occupational Employment and Wage Statistics estimates cover wage and salary employees, not unincorporated self-employed contractors’ business revenue. Annual figures at the 10th, 25th, 50th, 75th and 90th percentiles are $35,090, $38,620, $47,120, $59,740 and $78,090 for construction laborers; the corresponding roofer figures are $37,460, $46,260, $55,440, $65,390 and $81,720. Roofing has the higher national median in this snapshot, but the distributions overlap substantially: a median does not rank two individual offers or promise a starting wage. These estimates use straight-time gross pay, exclude overtime premiums and benefits, and generally annualize hourly rates at 2,080 hours; they do not guarantee those paid hours.\n\nA written offer may specify an hourly base, scheduled hours, shift or overtime premiums, and benefits. Both routes can start without a four-year degree; a registered apprenticeship combines paid work and instruction after admission. Ask whether training hours are paid, when wage steps take effect, and who pays for tools, travel, books and training. Weather interruptions or variable schedules can reduce paid weeks.\n\nFor offers in the same location and at a comparable experience level, multiply each guaranteed hourly base by its expected paid hours on the same annual basis. Show conditional overtime, shift premiums and benefits separately; subtract employee-paid commuting, tools and training. Compare the written start date and actual paid weeks. Over five years, accumulated cash flow depends on paid training, hours and actual raises, not the national percentile alone.",
+    "certs": [
+      {
+        "name": "Employer training and apprenticeship",
+        "officialScope": "BLS identifies on-the-job training as typical for both occupations. Registered apprenticeship combines paid work with structured instruction when a suitable program is available.",
+        "workplaceBoundary": "A program or training opportunity is not a universal license requirement, a guaranteed placement or proof that a worker may perform every task independently.",
+        "verificationTips": "Check the occupation, location, pay progression, entry requirements and sponsoring employer or program before applying.",
+        "officialLinks": [
+          {
+            "label": "U.S. Department of Labor: apprenticeship",
+            "href": "https://www.apprenticeship.gov/"
+          },
+          {
+            "label": "BLS occupational projections and characteristics",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+          }
+        ]
+      },
+      {
+        "name": "California C-39 roofing contractor classification",
+        "officialScope": "California’s Contractors State License Board describes C-39 as the roofing contractor classification for specified weatherproofing and roofing work.",
+        "workplaceBoundary": "This concerns contracting and the business’s licensed scope; it should not be presented as a personal C-39 credential that every employee must hold.",
+        "verificationTips": "If you intend to contract for roofing work in California, consult CSLB on the current licensing requirements, exemptions, qualification and insurance for the proposed business.",
+        "officialLinks": [
+          {
+            "label": "California CSLB: C-39 classification",
+            "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C39"
+          }
+        ]
+      },
+      {
+        "name": "Oregon construction contractor licensing",
+        "officialScope": "Oregon’s Construction Contractors Board describes licensing for compensated construction activities involving improvements to real property and lists roofing among examples.",
+        "workplaceBoundary": "Business licensing, the responsible managing individual and an employee’s assigned work are distinct matters. The state also lists some activities that do not require a CCB license.",
+        "verificationTips": "For an independent business, check the CCB’s current requirements, exemptions and endorsement for the actual work; do not assume California’s C-39 classification applies in Oregon.",
+        "officialLinks": [
+          {
+            "label": "Oregon CCB: license information",
+            "href": "https://www.oregon.gov/ccb/pages/ccb%20license.aspx"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions that make an offer comparable",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay",
+        "question": "What is the hourly rate, what hours are paid, and how are overtime and travel handled?"
+      },
+      {
+        "label": "Training",
+        "question": "Who teaches a new hire, which training is paid, and when is progress reviewed?"
+      },
+      {
+        "label": "Weather",
+        "question": "What happens to scheduled hours and pay when outdoor work is interrupted?"
+      },
+      {
+        "label": "Scope",
+        "question": "Am I being hired as an employee, or expected to contract independently and provide my own business coverage?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions separately",
+    "summary": "Select the descriptions you want to investigate. These are discussion prompts, not a score, a medical assessment or a prediction of performance.",
+    "skillsHeading": "Tasks you want to learn",
+    "skillsOptions": [
+      {
+        "id": "instructions",
+        "label": "Turn instructions into a clear handoff",
+        "summary": "You want to learn how a crew identifies locations, materials and unresolved questions.",
+        "interviewQuestions": [
+          "How do new hires learn the site’s instructions and reporting process?"
+        ]
+      },
+      {
+        "id": "equipment",
+        "track": "roleA",
+        "label": "Support changing site activities",
+        "summary": "You are interested in learning how materials, site preparation and assigned equipment support fit into a wider project.",
+        "interviewQuestions": [
+          "Which activities will a new laborer actually be trained to perform?"
+        ]
+      },
+      {
+        "id": "roofing",
+        "track": "roleB",
+        "label": "Learn a roofing system",
+        "summary": "You want to understand how a roof is assessed and how different materials form part of a weatherproofing system.",
+        "interviewQuestions": [
+          "Which roofing systems does the crew work on, and how is a beginner supervised?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you need to evaluate",
+    "conditionsOptions": [
+      {
+        "id": "physical",
+        "label": "Physical requirements",
+        "summary": "Review the actual lifting, movement and workday requirements rather than guessing from the title.",
+        "interviewQuestions": [
+          "What physical tasks are involved and what equipment or assistance is provided?"
+        ]
+      },
+      {
+        "id": "height",
+        "track": "roleB",
+        "label": "Work at height and outdoors",
+        "summary": "Roofing can involve heights and weather exposure. Decide whether those conditions are acceptable before pursuing a particular job.",
+        "interviewQuestions": [
+          "How does the employer train workers and provide fall protection for the assigned work?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Hours and interruptions",
+        "summary": "Consider travel, changing locations, outdoor conditions and how much income you need when scheduled work changes.",
+        "interviewQuestions": [
+          "How are travel, weather interruptions and changes to the weekly schedule handled?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would I do in the first month, and who would supervise me?",
+      "What training is paid and how is readiness for a new task assessed?",
+      "What written pay, benefits and schedule terms apply to this position?"
+    ],
+    "crossTrackNote": "A broad site role may help you discover a trade, while roofing experience may transfer to other construction settings. Neither path automatically supplies the training or authorization required for a different assignment.",
+    "offlinePrintHint": "Keep the task interests and working conditions in separate lists when you prepare for an interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute construction handoff",
+    "summary": "Choose one track and make a paper decision using the public checklist and simulation. Do not visit a roof, use tools or handle materials.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public industry form: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "USACE Construction Quality Management study guide: Sample Preparatory Phase Checklist",
+        "href": "https://www.swg.usace.army.mil/Portals/26/2020%20CQM%20Student%20Study%20Guide.pdf#page=121",
+        "note": "Printed page 121, Submittals: material on hand, missing material and comparison with approved submittals. This is not approval of the simulated record."
+      }
+    ],
+    "factSummaryHeading": "Simulation card: ",
+    "factSummary": "USACE’s 2020 CQM Study Guide, Appendix B, printed page 121, asks whether materials are on hand, which are missing, and whether delivered materials match approved submittals. This source card summarizes its public checklist; it does not establish approval or physical conditions.\n\nSimulated records: 12 M-1 membrane rolls are specified; delivery lists 9 M-1 and 3 M-2, with M-2 approval unknown. A roofing record reports 6 M-1 installed in R1; the other 3 M-1 and any M-2 use are unaccounted for. No physical inspection occurred. A sends a site note to B, who adds a roofing note and sends both to reviewer R. A returned draft needs correction and re-review; after R approves, coordinator C separately approves sending to recordkeeper D. This workflow is simulated, not a USACE rule.",
+    "taskA": {
+      "title": "Track A: delivery handoff",
+      "instruction": "Compare the delivery with the approved list using the checklist; request verification without accepting or rejecting the material."
+    },
+    "taskB": {
+      "title": "Track B: roofing work record",
+      "instruction": "Separate the reported installed quantity from delivery and identify unresolved quantities and approval. Do not assert completion or compliance."
+    },
+    "rubricTitle": "Check your answer",
+    "rubricHeading": "Paper checklist",
+    "rubricPassRule": "Meet both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Record 12 M-1 specified, 9 M-1 and 3 M-2 reported delivered, with M-2 approval unknown.",
+      "Common: A sends to B and B to R; a return requires correction and re-review. After R approves, C separately approves sending to D.",
+      "Track A: Identify the shortfall of 3 specified M-1 rolls and request verification.",
+      "Track A: Distinguish the delivery note from physical inspection or acceptance.",
+      "Track B: Record 6 M-1 reported installed in R1 versus 9 M-1 delivered.",
+      "Track B: Leave the other 3 M-1 rolls and M-2 use or approval unknown; do not claim compliance."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "For B: the list specifies 12 M-1; the delivery note lists 9 M-1 and 3 M-2, leaving a shortfall of 3 M-1. M-2 approval is unknown. Request verification; this is not a physical inspection or acceptance. A sends to B, then B to R. If returned, correct and resubmit. After R approves, C separately approves sending the record to D.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "For R: 12 M-1 were specified; the delivery note lists 9 M-1 and 3 M-2, with M-2 approval unknown. The roofing record reports 6 M-1 installed in R1. The status of the other 3 M-1 and any M-2 use remain unknown; I cannot claim compliance. A sends to B, then B to R. If returned, correct and resubmit. After R approves, C separately approves sending to D."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Pick the tool that matches your current question; there is no need to take both assessments in sequence.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Holland 60",
+        "tone": "roleA",
+        "title": "Start with work interests",
+        "description": "Explore activities you may want to investigate before choosing an occupation.",
+        "purposeHint": "Useful when you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Compare conditions",
+        "meta": "Career test 94",
+        "tone": "roleB",
+        "title": "Consider work style and conditions",
+        "description": "Explore work activities, working style and conditions that matter to you.",
+        "purposeHint": "Useful when you want to think beyond a job title.",
+        "ctaLabel": "Explore the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose two occupations you want to examine side by side.",
+        "purposeHint": "Useful when you already have another candidate.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "Interest worksheet",
+        "tone": "accent",
+        "title": "Record your next questions",
+        "description": "Organize your observations and interview questions in a worksheet.",
+        "purposeHint": "Useful when you are ready to investigate an actual opening.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Construction Laborers",
+        "href": "/en/career/jobs/construction-laborers"
+      },
+      {
+        "label": "Roofers",
+        "href": "/en/career/jobs/roofers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between a construction laborer and a roofer?",
+      "answer": "A construction laborer supports a range of site activities, while a roofer works on roofing and weatherproofing systems. Their assignments can meet on the same project, but a site observation does not by itself establish the cause of a roof leak or authorize a repair."
+    },
+    {
+      "id": "pay",
+      "question": "Which career pays more, and how should I compare offers?",
+      "answer": "The 2025 national employee median is higher for roofers, but actual offers can overlap and national percentiles do not determine your individual pay. Compare base rate, expected paid hours, overtime, travel, benefits, paid training and weather interruptions on the same basis. Ask how the starting rate and raises are determined, and whether the role provides supervised access to core work: site preparation and crew support for a laborer, or roofing-system assessment and installation for a roofer. A job that promises progression but offers only indefinite unrelated cleanup, with no training path into those duties, deserves closer scrutiny. For independent contracting, account for business expenses before comparing revenue with an employee wage."
+    },
+    {
+      "id": "education",
+      "question": "Do I need a degree to enter either occupation?",
+      "answer": "BLS lists no formal educational credential as the typical entry requirement for either occupation. It lists short-term on-the-job training for construction laborers and moderate-term training for roofers. An individual employer or apprenticeship can have additional entry requirements, so check the actual program."
+    },
+    {
+      "id": "licensing",
+      "question": "Does every roofer need a California C-39 license?",
+      "answer": "No: C-39 is a California contractor classification, not a label to assume every roofing employee must hold personally. If you intend to offer contracting services, check the current business requirements and any exemptions with CSLB. Oregon uses its own CCB system and lists roofing among the work for which licensing generally applies."
+    },
+    {
+      "id": "height",
+      "question": "Can I choose roofing if I do not want to work at height?",
+      "answer": "Treat that as a serious mismatch to investigate because roofing work can involve heights. Ask about the actual duties and employer-provided training and protection. A desk exercise cannot establish that you are prepared or authorized for a real roof assignment."
+    },
+    {
+      "id": "ai",
+      "question": "What can digital tools or AI change about these jobs in 2026?",
+      "answer": "Microsoft Excel’s documented AutoFilter can narrow a register to rows matching a selected value, such as a document type or a missing entry. A team could use that rule-based feature to organize a project record; the official documentation does not establish adoption in these occupations. A generative summary may omit a revision or confuse a record with an approved decision. A person must inspect the source, resolve discrepancies and follow the project’s approval route; software does not establish a site condition or authorize work."
+    },
+    {
+      "id": "transition",
+      "question": "Can a construction laborer move into roofing?",
+      "answer": "Yes, a laborer can seek a roofing position or apprenticeship, but the transition requires the new employer’s training and the ability to meet the actual working conditions. General site experience can help with handoffs and construction context; it does not by itself establish roofing competence or contractor licensure."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "tasks",
+      "title": "U.S. occupational duties",
+      "links": [
+        {
+          "label": "O*NET: Construction Laborers, tasks",
+          "href": "https://www.onetonline.org/link/details/47-2061.00#Tasks"
+        },
+        {
+          "label": "O*NET: Roofers, tasks",
+          "href": "https://www.onetonline.org/link/details/47-2181.00#Tasks"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "Pay and entry",
+      "links": [
+        {
+          "label": "O*NET: 2025 national wages for Construction Laborers",
+          "href": "https://www.onetonline.org/link/localwages/47-2061.00"
+        },
+        {
+          "label": "O*NET: 2025 national wages for Roofers",
+          "href": "https://www.onetonline.org/link/localwages/47-2181.00"
+        },
+        {
+          "label": "BLS: occupational projections and worker characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "BLS: May 2025 OEWS survey methods, wage definitions",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "BLS: OEWS calculation methods",
+          "href": "https://www.bls.gov/opub/hom/oews/calculation.htm"
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "title": "Safety and training references",
+      "links": [
+        {
+          "label": "OSHA: construction fall protection",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.501"
+        },
+        {
+          "label": "USACE: 2020 CQM Student Study Guide, preparatory checklist, page 121",
+          "href": "https://www.swg.usace.army.mil/Portals/26/2020%20CQM%20Student%20Study%20Guide.pdf#page=121"
+        },
+        {
+          "label": "U.S. Department of Labor: apprenticeship",
+          "href": "https://www.apprenticeship.gov/"
+        }
+      ]
+    },
+    {
+      "id": "licensing",
+      "title": "State contractor licensing",
+      "links": [
+        {
+          "label": "California CSLB: C-39 roofing classification",
+          "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C39"
+        },
+        {
+          "label": "Oregon CCB: license information",
+          "href": "https://www.oregon.gov/ccb/pages/ccb%20license.aspx"
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "title": "Software capability",
+      "links": [
+        {
+          "label": "Microsoft: Filter data in a range or table in Excel",
+          "href": "https://support.microsoft.com/en-us/office/filter-data-in-a-range-or-table-01832226-31b5-4568-8806-38c37dcc180e",
+          "note": "AutoFilter selects records matching column criteria; this does not establish site adoption or authorize field decisions."
+        }
+      ]
+    }
+  ]
+}

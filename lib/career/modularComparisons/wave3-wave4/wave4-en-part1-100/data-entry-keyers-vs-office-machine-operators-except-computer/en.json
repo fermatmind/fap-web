@@ -1,0 +1,586 @@
+{
+  "pairId": "data-entry-keyers-vs-office-machine-operators-except-computer",
+  "locale": "en",
+  "title": "Data Entry Keyers vs. Office Machine Operators: Verify Records or Produce Copies?",
+  "shortTitle": "Data Entry Keyers vs. Office Machine Operators",
+  "description": "Compare US data entry and office machine work, wages, training and quality checks.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A community office needs handouts for a workshop. One draft request says twelve sets, while a summary says twenty-one. A data entry keyer may record and check information against its source, flagging the discrepancy before a record is finalized. An office machine operator may prepare a copy or duplication job, but needs the approved version, quantity and production specifications before running equipment. Both work with information; one emphasizes the accuracy of a record, the other the quality and delivery of a physical output.\n\nChoose data entry if you prefer structured fields, careful comparison and correcting records through a defined process. Consider office machine operation if you like coordinating print or copy requests, checking finished output and working with equipment under an employer's procedures. Some jobs combine clerical and production duties. Ask what proportion of the actual shift goes to each task and which problems a new employee is expected to escalate.\n",
+    "roleA": {
+      "badgeTitle": "Data entry keyer",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Data entry clerk, data entry operator",
+      "keywords": "Fields, source, verification, exception"
+    },
+    "roleB": {
+      "badgeTitle": "Office machine operator",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Copy machine operator, duplicating machine operator",
+      "keywords": "Job ticket, copy, stock, proof"
+    },
+    "interviewBoundaryTitle": "What must be approved?",
+    "interviewBoundaryQuestions": [
+      "Who verifies a conflicting field?",
+      "Who approves a version and copy quantity?"
+    ],
+    "riasecBoundaryNote": "Three-letter labels order six occupational scores; O*NET separately publishes the short codes CR. Interest is not authorization."
+  },
+  "topology": {
+    "title": "One print request, two decisions",
+    "summary": "A federal requisition supplies field examples; the workshop packet is invented.",
+    "ariaLabel": "Record and copy production",
+    "leftZoneTitle": "Data entry",
+    "leftSteps": [
+      {
+        "title": "Capture",
+        "detail": "Retain the ID, title and two quantities."
+      },
+      {
+        "title": "Flag",
+        "detail": "Do not overwrite a conflict."
+      },
+      {
+        "title": "Verify",
+        "detail": "Ask an authorized reviewer."
+      }
+    ],
+    "centerZoneTitle": "Paper request",
+    "upperBridge": {
+      "title": "Draft",
+      "line1": "12 sets × 4 single-sided sheets = 48 sheets.",
+      "line2": "A separate summary says 21 sets."
+    },
+    "lowerBridge": {
+      "title": "Unknown",
+      "line1": "Stock and approved version are missing.",
+      "line2": "The exercise does not authorize production."
+    },
+    "rightZoneTitle": "Machine work",
+    "rightSteps": [
+      {
+        "title": "Read",
+        "detail": "Identify the version and specifications."
+      },
+      {
+        "title": "Ask",
+        "detail": "Request stock and approval."
+      },
+      {
+        "title": "Hold",
+        "detail": "A draft cannot authorize a print run."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the working day",
+    "summary": "Both check information, but their outputs and approval questions differ.",
+    "roleAColumn": "Data entry",
+    "roleBColumn": "Office machine work",
+    "expandButtonLabel": "Show 3 more rows: real work cost, entry and boundary",
+    "collapseButtonLabel": "Hide 3 rows: real work cost, entry and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main output",
+        "roleA": "A checked structured record.",
+        "roleB": "Copies or other output matching an approved request.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "What does the source say and what needs verification?",
+        "roleB": "Which version, quantity, paper and finishing are approved?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Keyboard, data application, source and exception queue.",
+        "roleB": "Photocopier, duplicator, job ticket and finishing supplies.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Quality check",
+        "roleA": "Compare source fields and flag conflicting values.",
+        "roleB": "Check approved version, count, order and specifications.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Employers and workflow",
+        "roleA": "Professional and technical services and administrative support appear among O*NET top industries; work follows records and verification cycles.",
+        "roleB": "Administrative support and finance/insurance appear among O*NET top industries; work follows approved copy requests and deadlines.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Real work cost",
+        "roleA": "Sustained screen work and repetitive input demand attention.",
+        "roleB": "Interruptions, physical handling and faults can affect a deadline.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Entry and transferable skills",
+        "roleA": "BLS classifies typical entry education as high-school diploma or equivalent, with short-term on-the-job training; the actual employer decides qualifications. Office accuracy can transfer; learn its field-verification and source rules.",
+        "roleB": "BLS classifies typical entry education as high-school diploma or equivalent, with short-term on-the-job training; the actual employer decides qualifications. Office organization can transfer; learn equipment safety and authorization from the employer.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A practice record is not an official requisition.",
+        "roleB": "A paper calculation does not authorize a print run.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A conflicting paper request",
+    "summary": "GPO Standard Form 1 is a federal printing and binding requisition with fields for requisition number, title, finished quantity and paper specifications.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "A simulated workshop draft P-042 says 12 sets of four single-sided sheets; a separate summary says 21 sets. The first scenario yields 48 sheets, but the approved quantity and version are unknown.",
+    "triggerCaveat": "The federal source is a learning example, not an actual requisition.",
+    "rows": [
+      {
+        "stage": "Records",
+        "roleLabel": "Data entry keyer",
+        "tone": "roleA",
+        "verifiedFacts": "The invented draft and summary contain 12 and 21 sets.",
+        "openGaps": "The authorized quantity is unknown.",
+        "actionAndApproval": "Ask the requester authorized to confirm source quantity; Alex approves only this paper exercise. Do not finalize a real record until the authorized source confirms the quantity."
+      },
+      {
+        "stage": "Production",
+        "roleLabel": "Office machine operator",
+        "tone": "roleB",
+        "verifiedFacts": "12 sets of four sheets would require 48 sheets.",
+        "openGaps": "Stock and approved version are unknown.",
+        "actionAndApproval": "Ask an authorized requester to confirm quantity, stock and version. Only a person authorized by the real employer may approve and execute an actual run; this exercise permits no production."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Keep source and approval visible",
+    "recoveryAcceptanceCriteria": "In a real workflow, an authorized requester verifies the quantity and approves the version and stock; only then may an authorized operator follow employer procedures. Here no actual order or production is authorized; Alex approves only the paper exercise.",
+    "defenseLayerNote": "No actual order, copying, machine use, purchase or submission is authorized."
+  },
+  "payAndCerts": {
+    "title": "Pay, learning and business scope",
+    "summary": "Compare employee wage rates and actual paid time.",
+    "salaryHeading": "May 2025 national employee wages",
+    "salaryBody": "The office-machine 25th percentile ($36,090) exceeds the data-entry 25th percentile ($35,760), while the data-entry median ($41,340) exceeds the office-machine median ($40,960). These are different employee groups, not a forecast of one person changing jobs. The 2025 wage distributions overlap. O*NET presents BLS OEWS estimates for data entry employees of $31,200, $35,760, $41,340, $48,410 and $58,790 at the 10th, 25th, 50th, 75th and 90th percentiles. For office machine operators the figures are $31,750, $36,090, $40,960, $47,910 and $57,960. These are national wage-and-salary employee snapshots, not matched offers or promises. Annual amounts based on hourly wages assume 2,080 hours; actual earnings depend on hours worked. OEWS excludes self-employed workers, overtime pay, shift differentials and employer benefits; certain bonuses and commissions can be included.\n\nAn employer may train a new data entry worker on its software and verification process, while a copy center may train a new operator on its equipment and job tickets. Some applicants buy a short course or certificate, but cost and employer requirements vary. Before paying for training, ask a prospective employer whether it requires the credential, whether learning time is paid and what supervised work is included. A course fee is not the only cost: travel, equipment, childcare and time before paid work can change the comparison.\n\nFor illustration only, assume one worker earns $34,000 a year for five years while training on the job: $170,000 before tax. Another earns $25,000 in year one, pays $2,000 from savings for training and earns $37,000 per year for the next four years: $173,000 in wages minus $2,000 equals $171,000 before tax. There is no loan, interest, overtime, wage growth or benefit valuation in this example. It shows how timing and out-of-pocket cost matter; it does not predict either career’s pay. For similar-level offers in the same city, multiply guaranteed hourly base by paid hours and weeks or compare written salary, listing benefits, overtime, tools and course costs separately.",
+    "certs": [
+      {
+        "name": "Microsoft Office Specialist: Excel Associate",
+        "officialScope": "Microsoft describes a product-specific exam credential in Excel worksheets and workbooks. It can be relevant to spreadsheet-heavy data roles.",
+        "workplaceBoundary": "Not an occupational license or proof of machine-operation authorization; an employer decides whether it values the credential.",
+        "verificationTips": "Compare the exam skills and cost with the actual data-entry job before paying.",
+        "officialLinks": [
+          {
+            "label": "Microsoft Excel Associate",
+            "href": "https://learn.microsoft.com/en-us/credentials/certifications/mos-excel-associate-m365-apps/"
+          }
+        ]
+      },
+      {
+        "name": "Microsoft Office Specialist: Word Associate",
+        "officialScope": "Microsoft describes a product-specific credential in creating and editing Word documents; it can support document preparation adjacent to copy production.",
+        "workplaceBoundary": "Not an occupational license, not proof of equipment operation and not universally required; a copy employer may instead train on its own machines.",
+        "verificationTips": "Ask which software and qualifications the specific employer uses before purchasing an exam.",
+        "officialLinks": [
+          {
+            "label": "Microsoft Word Associate",
+            "href": "https://learn.microsoft.com/en-us/credentials/certifications/mos-word-associate-m365-apps/"
+          }
+        ]
+      },
+      {
+        "name": "California and New York business examples",
+        "officialScope": "California describes seller registration for specified taxable tangible sales; a 1996 New York memorandum described qualifying data-entry services as nontaxable.",
+        "workplaceBoundary": "Business tax treatment is not a personal occupational credential and depends on current law and transaction.",
+        "verificationTips": "Check current rules and actual business facts.",
+        "officialLinks": [
+          {
+            "label": "California seller permit",
+            "href": "https://www.ca.gov/departments/287/services/26/"
+          },
+          {
+            "label": "New York 1996 memorandum",
+            "href": "https://www.tax.ny.gov/pdf/memos/sales/m96_8s.pdf"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask before joining",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Records",
+        "question": "Who resolves conflicting source fields?"
+      },
+      {
+        "label": "Production",
+        "question": "Who approves the version and maintains equipment?"
+      },
+      {
+        "label": "Pay",
+        "question": "Which hours and training are guaranteed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore records and copy production",
+    "summary": "Use public documents and invented requests on paper only.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Data entry keyer",
+        "badge": "Records",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Study O*NET's tasks and make a blank record template with fields for source, ID, value, verification status and reviewer. Use SF-1 only as a source of example field names. Public source: https://www.onetonline.org/link/details/43-9021.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create five invented requests, then flag one deliberately conflicting value without deleting either source. Write down the question you would send to a supervisor. Public source: https://www.gpo.gov/docs/default-source/forms-standards-pdf-files/formsf1-rev.pdf#page=1"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Produce a change log for a simulated correction after an imaginary authorized reviewer confirms a value. Keep the old value, new value and reason clearly separated in the exercise. Public source: https://www.onetonline.org/link/details/43-9021.00"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read OSHA computer-workstation work-process guidance. Create a paper exception-workflow checklist for a simulated records desk: mark two source-backed task-variation or work-organization questions and one route for reporting a concern. Accept when each question is linked to the guidance, the reporting route is explicitly hypothetical, and no personal record or medical diagnosis appears. Public source: https://www.osha.gov/etools/computer-workstations/work-process"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Office machine operator",
+        "badge": "Production",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the office machine task description and make a separate blank production handoff with fields for version, quantity, stock, approval and completion check. Mark the form as a simulated learning aid. Public source: https://www.onetonline.org/link/details/43-9071.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a paper request for a four-page handout and list two missing production specifications. Calculate an assumed sheet count, label the assumption and state that no run is authorized. Public source: https://www.gpo.gov/docs/default-source/forms-standards-pdf-files/formsf1-rev.pdf#page=1"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a paper quality checklist comparing a simulated sample to an approved version and quantity. Include an escalation question for a mismatch; do not write repair or operating instructions. Public source: https://www.onetonline.org/link/details/43-9071.00"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read OSHA computer-workstation work-process guidance. Draft a paper handoff schedule for an invented copy center, showing two points to alternate compatible work and a question for a supervisor about physical handling. Accept when the schedule labels its assumptions, cites work-process guidance and does not claim OSHA approves a particular machine or handling practice. Public source: https://www.osha.gov/etools/computer-workstations/work-process"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the correction process",
+    "summary": "| Decision | Data entry keyer | Office machine operator |\n| --- | --- | --- |\n| Main output | An accurate, checked record in the required system | Copies or other office-machine output that match an approved request |\n| First question | What does the source actually say, and which fields need verification? | Which version, quantity, paper and finishing have been approved? |\n| Frequent tools | Keyboard, data-entry application, source documents and error queue | Photocopiers, duplicating equipment, job tickets and finishing supplies |\n| Quality check | Compare fields to sources, flag missing or conflicting values | Check the approved output, count, order and stated specifications |\n| Partners | Records staff, requesters, quality reviewers or a supervisor | Requesters, copy-center staff, supervisors and equipment support |\n| Real cost | Sustained screen work and repetitive input can demand concentration and ergonomic care | Interruptions, physical handling and equipment problems can disrupt a deadline |\n| Mistake to avoid | Quietly choosing one of two conflicting values | Running an unapproved or outdated document |\n| Transferable skill | Consistent records, source checks and issue tracking | Reading specifications, checking output and communicating production delays |\n\nO*NET describes data entry work as entering data and verifying it against source documents. The office machine occupation covers operating equipment such as photocopying and duplicating machines; its title excludes computer operators as a separate occupational category. That distinction does not mean a copy-center worker never uses a computer or a data entry worker never handles paper. Actual responsibilities depend on the employer.\n\n**Record-work strengths:** notice an incomplete field, preserve what the source actually contains and ask the authorized person to resolve a conflict. **Record-work tradeoffs:** repeating similar tasks for long periods can strain attention; speed loses value if the record cannot be trusted. Privacy and access rules also depend on the organization and the type of information handled.\n\n**Machine-work strengths:** read a request, prepare the correct output under approved procedures, check a sample and communicate a production issue. **Machine-work tradeoffs:** a missing specification or a machine fault can delay the order, and standing or moving materials may be part of the day. A quality check cannot repair a job that began with the wrong approved version.\n\nThe FermatMind six-score occupational vectors rank Conventional, Realistic and Investigative first for both roles (Holland CRI). O*NET separately publishes the shorter CR codes. These score-order labels can help describe structured records and equipment work. A code does not measure typing accuracy, establish qualifications or determine your career fit. Compare the actual routine, the work environment and how mistakes are corrected.\n\nFor a record, preserve the source and the conflict: the draft says twelve sets and the summary says twenty-one. Do not silently overwrite one number with the other simply because a system requires a value. Ask the person authorized to resolve the request, document the response under the employer's process and update the record only when it is appropriate to do so.\n\nFor production, ask which version and quantity are approved, what paper and finishing are required and who can authorize a change. The number of sheets in an exercise can be calculated under stated assumptions, but that calculation does not grant permission to copy. A machine operator's actual setup and maintenance procedures depend on the device and employer; a paper comparison cannot replace training.\n\nA California seller's permit can apply to a business selling or leasing taxable tangible personal property under the state's conditions. It is a business tax registration, not an individual occupational credential for every copy-center worker. In a 1996 memorandum, New York’s Department of Taxation described qualifying data entry services as nontaxable; its age and the actual transaction require checking current guidance before drawing a conclusion about a business. An employee's job, a company's tax treatment and a personal license are separate questions.\n\nOSHA's computer-workstation resources address how workstation arrangement, task variation and breaks can reduce repetitive strain. A machine operator may encounter different physical demands, including handling supplies or standing, depending on the job. Ask each employer how workstations and equipment are set up, how a worker reports discomfort or a fault and what training occurs before independent operation.\n\nA record may be accurate when entered and become outdated when a requester changes the order. The useful habit is to make the source and timing clear. In the simulated workshop example, an entry worker could retain both stated quantities as unresolved information and ask the designated reviewer which is correct. After a real correction is authorized, the employer's system and retention rules determine how the record is updated. A private practice spreadsheet does not establish those rules.\n\nA production correction has a different consequence. If the approved version changes after a copy job is queued, the operator must know whom to contact, whether any finished sets are affected and how the workplace records the change. The right answer may involve stopping and asking for a decision rather than improvising. A copy that looks neat but contains the wrong version is still the wrong deliverable.\n\nWhen you interview, ask how a new worker receives feedback on an error. A record team might use a verification queue or a second review for selected fields. A copy center might check a sample against a job ticket before a full run. These are examples of possible practices, not claims that every employer uses them. Listen for a clear process and a person who can answer questions when the source is unclear.\n\nAlso ask what happens when demand spikes. A records backlog may reward careful prioritization and accurate escalation; a print deadline may require coordinating materials and a new delivery time. Neither role can eliminate all repetition or interruptions. The decision is which problems you prefer to notice, document and resolve with a team.\n\n**Which occupation pays more?** The national medians are close and the five-point distributions overlap. Compare current offers in the same area and at the same level. Ask whether pay is hourly or salary, expected hours and overtime eligibility, bonuses and benefits; how the employer sets the grade or recognizes experience; and which record-quality or production responsibilities support progression. Compare predictable hours and paid training as well as the stated rate. National employee figures do not describe every contractor's net income.\n\n**Can I start without a degree?** Requirements vary by posting. Employers may provide paid training on their systems or equipment, but some ask for previous experience, accuracy testing or a specific schedule. Ask what is required at application, what is taught after hire and how a supervisor checks early work. Do not assume a paid course guarantees a job.\n\n**Is an office machine operator a computer repairer?** The O*NET occupation discussed here centers on operating office machines such as copiers and duplicators. Equipment repair is a separate occupational area, although a job may include basic tasks under employer instructions. Ask who is authorized to service a fault; do not assume an operator should open or repair equipment.\n\n**Can I work remotely?** Some data entry assignments may be remote, while equipment production generally requires access to the machine and materials. The actual arrangement depends on the employer, privacy rules and task. Check the specific posting rather than treating the occupation title as a remote-work guarantee.\n\n**What can AI change in 2026?** Microsoft documents Copilot in Excel sorting and filtering workbook data from a request, subject to license and settings. In a permitted simulated workbook a worker could inspect a filtered set of rows, then compare it with the source. AI can make mistakes; the employer decides which data may be entered, and an authorized person verifies results. It does not approve an order or establish that a record is correct.\n\n**How can I move between the roles?** Both benefit from reading instructions, checking quantities and recording an issue. A data entry worker moving into a copy center would still need equipment and safety training. A machine operator moving into data entry would need to learn the system, field rules and privacy requirements. A sample paper workflow can start a conversation, but it does not substitute for supervised practice.\n\n**What should I ask an employer?** Ask how quality is measured, who resolves conflicting requests, how work is prioritized and whether training is paid. Find out about screen time, physical handling, schedule, breaks and the tools used. A specific description of a typical day will tell you more than a title alone.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who authorizes a correction or production run?"
+    ],
+    "crossTrackNote": "A paper exercise does not authorize a government request or machine use.",
+    "offlinePrintHint": "Bring questions to an employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Source verification",
+        "summary": "Preserve conflicting fields.",
+        "interviewQuestions": [
+          "Who confirms the value?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Production setup",
+        "summary": "Check version, count and stock.",
+        "interviewQuestions": [
+          "Who approves the job?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Correction log",
+        "summary": "Record a source and reviewer.",
+        "interviewQuestions": [
+          "How is a correction tracked?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Output review",
+        "summary": "Compare a sample with the approved request.",
+        "interviewQuestions": [
+          "Who handles a mismatch?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Screen work",
+        "summary": "Ask about posture and task variation.",
+        "interviewQuestions": [
+          "How is discomfort reported?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Physical handling",
+        "summary": "Ask about equipment and supplies.",
+        "interviewQuestions": [
+          "Who trains operators?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Privacy",
+        "summary": "Ask about access and records.",
+        "interviewQuestions": [
+          "Who may view the source?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Deadlines",
+        "summary": "Ask about interruptions and review.",
+        "interviewQuestions": [
+          "How are changes approved?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a record and print handoff",
+    "summary": "Choose a track and write to Alex.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "GPO SF-1 requisition",
+        "href": "https://www.gpo.gov/docs/default-source/forms-standards-pdf-files/formsf1-rev.pdf#page=1",
+        "note": "Page 1, quantity, title and paper fields; federal form, not a universal ticket."
+      },
+      {
+        "label": "Data entry tasks",
+        "href": "https://www.onetonline.org/link/details/43-9021.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Office machine tasks",
+        "href": "https://www.onetonline.org/link/details/43-9071.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated community-event draft has ID P-042, title Spring Workshop and twelve finished sets. Each set contains four single-sided sheets. A separate summary says twenty-one sets. Paper stock, the final approved version and requester authorization are unknown. Alex approves the paper exercise; each writer corrects their own note. There is no authorization to order, copy, operate a machine, buy supplies or submit a request.",
+    "taskA": {
+      "title": "Track A · Records",
+      "instruction": "Show how you would record the simulated ID, title and quantity without overwriting either conflicting value. Ask who can verify the correct number before a record is finalized."
+    },
+    "taskB": {
+      "title": "Track B · Production",
+      "instruction": "Ask two paper production questions covering stock and either the final approved version or authorization. Explain why an unapproved draft cannot start a print run. Do not provide equipment instructions."
+    },
+    "rubricTitle": "Review your note",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common and chosen-track checks.",
+    "rubricItems": [
+      "Common: Address Alex, cite SF-1 and the selected O*NET task, calculate 48 single-sided sheets, report the 12-versus-21 conflict and two unknowns.",
+      "Common: Alex approves the paper exercise; the writer corrects it. No real order, copying, machine use, purchase or submission is authorized.",
+      "Track A: Preserve P-042, Spring Workshop and both source quantities, then ask who verifies.",
+      "Track B: Ask about stock and approved version or authorization, and explain the draft does not authorize a run."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Alex, SF-1 includes an ID, title and finished-product quantity; O*NET describes entering and verifying data. For twelve sets at four single-sided sheets each, the hypothetical total is 48 sheets. The draft says twelve but the summary says twenty-one; stock and the approved version are unknown. I would retain P-042, Spring Workshop and both values with their sources. Who is authorized to verify the quantity before the record is finalized? You approved this paper exercise; I correct my own note. No production is authorized. No real order, copying, machine use, purchase or submission is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Alex, SF-1 asks for quantity and paper information; O*NET describes operating and checking office-machine work. Twelve sets of four single-sided sheets would use 48 sheets, but the summary says twenty-one sets. Which stock is approved, and which document version and quantity has the requester authorized? The stock and final version are unknown. You approved the paper exercise, not an actual order; I correct my own note. The unapproved draft cannot start a print run. No real order, copying, machine use, purchase or submission is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Data Entry Keyers",
+        "href": "/en/career/jobs/data-entry-keyers"
+      },
+      {
+        "label": "Office Machine Operators",
+        "href": "/en/career/jobs/office-machine-operators-except-computer"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "May 2025 OEWS employee medians were $41,340 for data entry and $40,960 for office machine operators, a $380 difference. Distributions overlap; neither median predicts an individual offer."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting wages?",
+      "answer": "No. Percentiles describe employee rates, not a guaranteed starting rate. Ask about paid training, guaranteed hours and actual entry pay."
+    },
+    {
+      "id": "3",
+      "question": "Are overtime and benefits included?",
+      "answer": "OEWS excludes overtime pay, shift differentials, employer benefits and self-employed earnings, though some commissions and production bonuses are included. Compare actual variable pay separately."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare pay and progression?",
+      "answer": "Compare same-city similar-level offers by guaranteed hourly base times paid hours and weeks or written salary; list overtime, benefits, training and tools separately. Ask how grade and experience affect pay, when a data-entry trainee may verify and resolve records with supervision rather than only copy fields, and when a machine trainee may review approved jobs and outputs rather than only transfer requests."
+    },
+    {
+      "id": "5",
+      "question": "Is an operator a machine repairer?",
+      "answer": "Not automatically. The occupation concerns operating office machines; repair and service authorization depend on the employer and role. Ask who handles a fault."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace either role in 2026?",
+      "answer": "Microsoft says Copilot in Excel can sort and filter workbook data or suggest formulas from a written request; access depends on license and settings. In a permitted simulated workbook, a worker could use a filter to inspect rows, then compare the result with the source. The tool can make mistakes and does not approve a print job or establish that a record is correct. Follow employer privacy rules and have an authorized person verify results."
+    },
+    {
+      "id": "7",
+      "question": "Do these jobs require the same state license?",
+      "answer": "These sources do not establish a universal personal license for both jobs. California seller registration and historical New York tax guidance concern specified business activity and must be checked against current facts."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "sources",
+      "title": "Occupational, GPO and state sources",
+      "links": [
+        {
+          "label": "Data entry tasks",
+          "href": "https://www.onetonline.org/link/details/43-9021.00"
+        },
+        {
+          "label": "Office machine tasks",
+          "href": "https://www.onetonline.org/link/details/43-9071.00"
+        },
+        {
+          "label": "GPO SF-1 requisition",
+          "href": "https://www.gpo.gov/docs/default-source/forms-standards-pdf-files/formsf1-rev.pdf#page=1"
+        },
+        {
+          "label": "California seller permit",
+          "href": "https://www.ca.gov/departments/287/services/26/"
+        },
+        {
+          "label": "New York 1996 memorandum",
+          "href": "https://www.tax.ny.gov/pdf/memos/sales/m96_8s.pdf"
+        },
+        {
+          "label": "OSHA work process",
+          "href": "https://www.osha.gov/etools/computer-workstations/work-process"
+        },
+        {
+          "label": "Data entry wages",
+          "href": "https://www.onetonline.org/link/localwages/43-9021.00"
+        },
+        {
+          "label": "Office machine wages",
+          "href": "https://www.onetonline.org/link/localwages/43-9071.00"
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "Microsoft Excel Associate",
+          "href": "https://learn.microsoft.com/en-us/credentials/certifications/mos-excel-associate-m365-apps/"
+        },
+        {
+          "label": "Microsoft Word Associate",
+          "href": "https://learn.microsoft.com/en-us/credentials/certifications/mos-word-associate-m365-apps/"
+        },
+        {
+          "label": "BLS typical education and training",
+          "href": "https://www.bls.gov/ooh/about/data-for-occupations-not-covered-in-detail.htm"
+        },
+        {
+          "label": "Microsoft Copilot in Excel FAQ",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/frequently-asked-questions-about-copilot-in-excel"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,582 @@
+{
+  "pairId": "electrical-engineers-vs-energy-engineers-except-wind-and-solar",
+  "locale": "en",
+  "title": "Electrical Engineers vs. Energy Engineers: Capacity or Energy Use?",
+  "description": "Compare electrical design and energy engineering by deliverables, work conditions, pay and a practical building retrofit handoff.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A building plans new equipment while its electricity bill is climbing. One question is whether its distribution system can serve the proposed load; another is how the building uses energy and what a credible efficiency comparison would require. An electrical engineer can prepare load calculations, a single-line diagram and specifications for review. An energy engineer can analyze consumption, operating conditions and potential efficiency measures across electrical, HVAC or industrial systems. These are overlapping assignments, not mutually exclusive job titles. The fixed energy occupation excludes wind and solar specializations, not every project with renewable equipment.",
+    "roleA": {
+      "badgeTitle": "Electrical Engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Electrical design engineer, electrical controls engineer",
+      "keywords": "Load schedule, single-line diagram, distribution, controls"
+    },
+    "roleB": {
+      "badgeTitle": "Energy Engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Energy efficiency engineer, industrial energy engineer",
+      "keywords": "Energy audit, baseline, HVAC, submetering, measurement and verification"
+    },
+    "interviewBoundaryTitle": "Ask what you will deliver",
+    "interviewBoundaryQuestions": [
+      "Will I prepare load calculations and distribution drawings, review equipment, or work on controls? Who checks and signs the deliverables?",
+      "Will I analyze building or industrial energy data, develop a measurement plan, or also design equipment? Who approves assumptions and field work?"
+    ],
+    "riasecBoundaryNote": "Both labels rank the top three scores in FermatMind’s six-axis occupation vectors; the separate O*NET interest code is RIC for each. Interests suggest activities to explore, not competence, licensure or hiring outcomes."
+  },
+  "topology": {
+    "title": "One retrofit, two engineering questions",
+    "summary": "In this fictional building project the project lead coordinates the energy baseline and the electrical distribution review. Neither analysis alone authorizes physical work.",
+    "ariaLabel": "Electrical and energy analysis converge on an approved building retrofit",
+    "leftZoneTitle": "Electrical engineering",
+    "leftSteps": [
+      {
+        "title": "Define proposed loads",
+        "detail": "List the equipment, electrical ratings, operating assumptions and unknown demand. A load schedule is an input to review, not a field measurement."
+      },
+      {
+        "title": "Review distribution",
+        "detail": "Compare available records and the proposed load with the distribution arrangement. Identify missing interval demand, equipment ratings and necessary qualified review."
+      },
+      {
+        "title": "Send the design questions",
+        "detail": "Provide calculations, a single-line diagram and unresolved capacity questions to the project lead and qualified reviewer. Do not declare capacity from average energy use."
+      }
+    ],
+    "centerZoneTitle": "Project lead and reviewer",
+    "upperBridge": {
+      "title": "Capacity handoff",
+      "line1": "Equipment loads and distribution records",
+      "line2": "Unknown peak and review limits stay visible"
+    },
+    "lowerBridge": {
+      "title": "Energy handoff",
+      "line1": "Baseline, operating conditions and M&V plan",
+      "line2": "Savings remain an estimate until verified"
+    },
+    "rightZoneTitle": "Energy engineering",
+    "rightSteps": [
+      {
+        "title": "Define the baseline",
+        "detail": "Identify the building boundary, energy data, operating hours and factors such as weather or occupancy. Specify the comparison period rather than treating a bill as a complete explanation."
+      },
+      {
+        "title": "Evaluate an opportunity",
+        "detail": "Document the proposed HVAC or controls measure, assumptions and expected effect. A modeled estimate needs a defensible measurement and verification plan."
+      },
+      {
+        "title": "Send assumptions and open items",
+        "detail": "Give the lead the baseline, adjustment inputs and proposed verification method. Coordinate any changed electrical load with the electrical engineer before a decision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the engineering work",
+    "summary": "The same building can require both disciplines. Four rows are shown first; open the rest for working conditions, entry, review and transfer.",
+    "roleAColumn": "Electrical engineer",
+    "roleBColumn": "Energy engineer",
+    "expandButtonLabel": "Show 4 more rows: conditions, entry, authority and transfer",
+    "collapseButtonLabel": "Hide 4 rows: conditions, entry, authority and transfer",
+    "rows": [
+      {
+        "id": "object",
+        "dimension": "Work object",
+        "roleA": "A distribution system, control circuit or electrical component must satisfy stated requirements. Building design is one track; utilities, manufacturing and product engineering are other possible settings.",
+        "roleB": "A building or industrial process is examined as an energy system: HVAC, lighting, electric loads or other uses. The task may include evaluating a proposed measure or a program, not only designing circuits.",
+        "defaultVisible": true
+      },
+      {
+        "id": "output",
+        "dimension": "Deliverable",
+        "roleA": "A load schedule, calculation, single-line diagram or equipment specification explains assumptions and outstanding design questions. A reviewer needs the design basis, not just a software result.",
+        "roleB": "An energy analysis identifies a boundary, baseline, operating conditions and proposed measure. A measurement and verification plan explains how performance would be compared and which adjustments need evidence.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Drawings, equipment specifications, load schedules and calculation or computer-aided design tools support a distribution review. Exact software and procedures depend on the employer and system.",
+        "roleB": "Utility bills, interval data, submetering records, operating schedules and energy-modeling tools can support an audit. The data source, units and gaps must travel with the estimate.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "Employers and project cycle",
+        "roleA": "Design firms, manufacturers, utilities and public agencies offer different work. A design project may move from requirements to drawings, procurement, installation review and commissioning; ask which stage the opening owns.",
+        "roleB": "Facilities, energy-service organizations, public agencies and industrial employers may need audits, project analysis or performance review. An assignment can extend from initial baseline through post-installation verification.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and trade-offs",
+        "roleA": "Drawing review and calculations can mean sustained desk time and detailed coordination; a project may also require site visits around construction or equipment access. Field work depends on the employer’s safety procedures. Design changes and deadlines can require repeated revisions.",
+        "roleB": "Analyzing incomplete bills or trend data can mean time at a screen; site observations can involve walking facilities and coordinating access with operators. Weather, occupancy and schedules complicate comparisons, and a missing baseline can make an attractive savings claim hard to defend.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and switching",
+        "roleA": "BLS identifies a bachelor’s degree as typical entry education for electrical engineers. Compare an accredited program’s circuits and power curriculum, its net cost, paid experience and the support available for supervised design work.",
+        "roleB": "O*NET education responses include bachelor’s preparation, while an individual employer sets the required degree and experience. A transition from electrical work can build on metering and controls, but needs practice with baselines, HVAC and measurement plans.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Review and responsibility",
+        "roleA": "Calculations and drawings are prepared and checked within the employer’s process. Whether licensed professional engineering and a seal are required depends on the jurisdiction, work and legal exceptions, not the title alone.",
+        "roleB": "An energy recommendation is not automatic authority to change controls or conduct energized work. The project owner must decide, and an appropriately qualified reviewer must assess the design and verification requirements.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "Transfer and progression",
+        "roleA": "Electrical design knowledge can help evaluate the effect of a retrofit on distribution. To move toward energy analysis, learn how operating hours, weather, metering boundaries and baseline adjustments affect a savings claim.",
+        "roleB": "Energy analysis can reveal which equipment drives consumption. To move toward electrical design, develop distribution, protection and drawing skills under appropriate supervision; an audit alone does not establish design or signing authority.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A proposed HVAC retrofit needs two reviews",
+    "summary": "This fictional handoff illustrates a shared building project, not a site procedure or an approved engineering design.",
+    "triggerLabel": "The proposed change: ",
+    "triggerBody": "A facility project lead receives a proposal to replace HVAC equipment and alter its operating schedule. The energy engineer has preliminary consumption records; the electrical engineer has a proposed equipment list. Neither the baseline adjustments nor the actual peak demand are established. The facility owner has designated the project lead as the approval role for this simulated project.",
+    "triggerCaveat": "Actual authority, qualified reviewers, isolation procedures and acceptance criteria come from the real organization and jurisdiction.",
+    "rows": [
+      {
+        "stage": "Establish energy basis",
+        "roleLabel": "Energy engineer",
+        "tone": "roleB",
+        "verifiedFacts": "The proposal concerns a building HVAC system and a possible schedule change.",
+        "openGaps": "The baseline boundary, weather and operating conditions, meter coverage and adjustment method remain open.",
+        "actionAndApproval": "Document the assumptions, identify data needed and propose an M&V plan; send it to the project lead. Do not claim verified savings."
+      },
+      {
+        "stage": "Assess electrical implications",
+        "roleLabel": "Electrical engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The proposed equipment has an electrical connection and may change the load.",
+        "openGaps": "Equipment ratings, interval demand, distribution records and the final operating sequence require review.",
+        "actionAndApproval": "Prepare the load and single-line review with open questions. Submit the design for qualified review; average kW alone does not establish peak or available capacity."
+      },
+      {
+        "stage": "Approve, execute and verify",
+        "roleLabel": "Project lead and qualified reviewer",
+        "tone": "roleB",
+        "verifiedFacts": "Both reviews and their open items are available to the lead.",
+        "openGaps": "A decision, authorized executor and approved acceptance criteria are needed before work.",
+        "actionAndApproval": "The designated project lead approves the scope and preapproved acceptance criteria; an authorized qualified executor performs the work under the facility procedure. A qualified reviewer compares results with those criteria and records acceptance or unresolved exceptions."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Conditions for restoring service",
+    "recoveryAcceptanceCriteria": "In this simulation the designated lead may authorize restoration only after the authorized executor completes the approved work and a qualified reviewer confirms the results meet the preapproved acceptance criteria, or that each exception has been resolved and documented under the approved process. The scenario supplies no numerical threshold. An unresolved exception or missing approval keeps the handoff open.",
+    "defenseLayerNote": "A paper assessment is not a permit, a field isolation plan or evidence that equipment is safe to energize."
+  },
+  "payAndCerts": {
+    "title": "Pay, education and professional authority",
+    "summary": "National estimates describe covered employee groups; actual offers and legally regulated responsibilities require separate review.",
+    "salaryHeading": "May 2025 national employee wages",
+    "salaryBody": "The distributions overlap substantially: the electrical engineer 75th percentile sits below the 90th percentile of the broader Engineers, All Other group, while the latter’s 25th percentile is below the electrical median. In order from 10th, 25th, median, 75th to 90th percentile, electrical engineers earned $76,550, $92,830, $120,630, $152,950 and $184,300. Engineers, All Other earned $66,810, $90,970, $122,930, $158,090 and $189,950. Both are May 2025 national annual OEWS employee estimates, but the second is a residual group containing many specialties, not energy engineers alone. Their $2,300 median difference cannot establish a wage gap between these two occupations. OEWS excludes self-employed workers, overtime premiums and benefits.\n\nAn engineering offer can combine base salary with a bonus or other compensation if the employer offers it. A public salary range may reflect a grade; consulting and project organizations can use different job levels and bonus plans. Pennsylvania’s electrical engineer posting listed $80,646–$104,959, while a Washington energy engineer posting listed $111,730.53–$141,624.70. These are unmatched employer samples in different states and levels, not a market gap or guaranteed offer. Check the actual written salary, hours, bonus eligibility, travel reimbursement, benefits and whether professional licensure or project responsibility affects the grade.\n\nFor comparable local offers, calculate guaranteed pay over the same 12 months and list uncertain bonuses, overtime, benefits and required travel separately. For the first five years, build a month-by-month cash-flow estimate from written pay and paid training; subtract tuition net of grants, fees, commuting and borrowing interest. Both paths can involve a degree, but program length, aid, prior credits and paid work differ. Count unpaid study months once, avoid assuming a future raise, and compare the qualifications and supervision each offer actually provides.",
+    "certs": [
+      {
+        "name": "FE, PE and engineering education",
+        "officialScope": "NCEES describes education, examinations and qualifying experience as parts of professional engineering licensure; state boards establish their own requirements. The FE is an early step, not a PE license.",
+        "workplaceBoundary": "A degree, passing the FE, an employer title and authority to offer or seal regulated engineering services are different things. A PE is not a universal requirement for every position.",
+        "verificationTips": "Check the state board’s education, experience, examination and scope rules before choosing a program or accepting signing responsibility.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure",
+            "href": "https://ncees.org/licensure/"
+          }
+        ]
+      },
+      {
+        "name": "California professional engineering",
+        "officialScope": "California’s Professional Engineers Act regulates professional engineering practice and identifies specific exemptions. Its scope and exceptions must be read with the proposed work.",
+        "workplaceBoundary": "An employer’s internal assignment does not by itself settle whether a particular design, offering of services or signature falls within an exemption.",
+        "verificationTips": "Consult the California board and current Act for the engineering branch, project and requested signature.",
+        "officialLinks": [
+          {
+            "label": "California Professional Engineers Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf"
+          }
+        ]
+      },
+      {
+        "name": "New York professional engineering",
+        "officialScope": "New York’s education department publishes professional engineer licensing requirements covering education, experience and examination.",
+        "workplaceBoundary": "A New York license, employer qualification and permission to perform an assigned analysis are distinct questions; do not transfer another state’s rules automatically.",
+        "verificationTips": "Check New York’s board and the work’s scope, including any relevant statutory exception, before accepting regulated responsibility.",
+        "officialLinks": [
+          {
+            "label": "New York PE license requirements",
+            "href": "https://www.op.nysed.gov/professions/engineering/license-requirements"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the engineering assignment",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Electrical",
+        "question": "Which calculations and drawings would I prepare, who reviews them, and how is licensure used in grading?"
+      },
+      {
+        "label": "Energy",
+        "question": "Who owns baseline adjustments and M&V, and how are travel, supervision and any bonus calculated?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test the work and the conditions separately",
+    "summary": "Use paper records to explore the thinking, then investigate the actual position. Neither checklist establishes a qualification.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "load",
+        "track": "roleA",
+        "label": "Trace a load question",
+        "summary": "List equipment, ratings, demand data and missing distribution records before attempting a capacity conclusion.",
+        "interviewQuestions": [
+          "How are load assumptions and drawings reviewed?"
+        ]
+      },
+      {
+        "id": "baseline",
+        "track": "roleB",
+        "label": "Define an energy baseline",
+        "summary": "Describe a system boundary, operating period, meter and adjustment inputs before comparing use.",
+        "interviewQuestions": [
+          "Who approves baseline assumptions and the M&V plan?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleA",
+        "label": "Explain an open item",
+        "summary": "Write one question that identifies the evidence, missing fact and designated reviewer.",
+        "interviewQuestions": [
+          "How are unresolved electrical and energy questions tracked?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "field",
+        "track": "roleA",
+        "label": "Site access and travel",
+        "summary": "Ask how site visits, protective requirements, travel time and field supervision are arranged.",
+        "interviewQuestions": [
+          "How much of this assignment is office work versus site work?"
+        ]
+      },
+      {
+        "id": "data",
+        "track": "roleB",
+        "label": "Incomplete operating data",
+        "summary": "Consider whether you enjoy resolving missing meters, schedules and weather information before presenting an estimate.",
+        "interviewQuestions": [
+          "What happens when baseline data are incomplete?"
+        ]
+      },
+      {
+        "id": "cycle",
+        "track": "roleB",
+        "label": "Project schedule and review",
+        "summary": "Ask about deadlines, changes, stakeholder meetings and whether the role remains involved after installation.",
+        "interviewQuestions": [
+          "Who owns verification after a project is installed?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What will I deliver, who reviews it, and what training and authority does the position provide?"
+    ],
+    "crossTrackNote": "An electrical engineer can work on efficiency, and an energy engineer can specialize in electrical systems. The actual assignment and legal scope decide the boundary.",
+    "offlinePrintHint": "Bring a paper handoff and a question about the proposed employer’s work and review process."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Choose the question you want to investigate.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore the activities that attract you before choosing a direction.",
+        "purposeHint": "Use it when your direction is still open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work style and conditions such as field visits and sustained analysis.",
+        "purposeHint": "Use it to examine your work preferences.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare two careers",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another occupation",
+        "description": "Compare a different engineering or technical occupation.",
+        "purposeHint": "Use it when another role is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare questions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Record your employer questions",
+        "description": "Record the evidence and interview questions you want to follow up.",
+        "purposeHint": "Use it to organize an interview or action.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Electrical Engineers",
+        "href": "/en/career/jobs/electrical-engineers"
+      },
+      {
+        "label": "Energy Engineers, Except Wind and Solar",
+        "href": "/en/career/jobs/energy-engineers-except-wind-and-solar"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare engineering offers?",
+      "answer": "Compare the guaranteed base and the actual pay plan first. An employer may add a discretionary or formula bonus, travel reimbursement or other benefits; the written terms determine what is guaranteed. Check whether technical depth, licensed responsibility, project scope and review duties are used for grade or compensation decisions. Avoid an entry role limited indefinitely to copying drawings or transferring utility bills without learning the calculations or baseline behind them. For same-city, similar-level offers, compare annual guaranteed cash, hours, benefits, travel, tuition and uncertain bonuses separately. The broad residual wage group does not identify an energy engineer’s pay distribution."
+    },
+    {
+      "id": "difference",
+      "question": "Is energy engineering the same as electrical engineering?",
+      "answer": "They overlap but answer different questions. Electrical design examines equipment and system requirements; energy analysis considers how a defined system consumes energy and whether a proposed measure can be evaluated. The actual position may include both."
+    },
+    {
+      "id": "peak",
+      "question": "Does higher energy use prove that electrical capacity is inadequate?",
+      "answer": "No. Energy in kWh measures use over time; capacity review also needs demand, equipment and distribution information. A monthly bill or period average alone cannot establish peak demand or capacity."
+    },
+    {
+      "id": "license",
+      "question": "Do both roles always require a PE?",
+      "answer": "No single title answers that question. State law, the specific work and any applicable exception matter. FE examination, a PE license and an employer’s preference are different; check the responsible state board and the actual signature or service."
+    },
+    {
+      "id": "transfer",
+      "question": "Can an electrical engineer move into energy engineering?",
+      "answer": "Yes, where the employer accepts the background. Electrical metering and controls provide a starting point; add baseline definition, operating conditions, HVAC fundamentals and measurement and verification. A paper exercise does not replace supervised project experience."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "Calculation tools can organize a load schedule or analyze recorded energy data, and an authorized document tool can draft a summary. An engineer must check inputs, units, assumptions and the source data; a qualified reviewer retains the assigned design and acceptance responsibilities. A generated answer cannot establish peak load or verified savings."
+    },
+    {
+      "id": "trial",
+      "question": "How can I explore without working on equipment?",
+      "answer": "Choose one of the paper tracks below. Calculate the average and identify the missing evidence for either load or baseline review. Do not operate equipment or treat the exercise as approval for a project."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build an engineering paper portfolio",
+    "summary": "Choose one four-week track using the free public O*NET and DOE resources linked below. Use fictional data and paper analysis only. Neither track authorizes design, field work or a claim of verified savings.",
+    "tracks": [
+      {
+        "id": "electrical",
+        "title": "Electrical engineering track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET electrical engineer task list. Produce a one-page map of three task categories and two deliverables, citing the profile; distinguish an employer assignment from signing authority."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the DOE M&V guide’s energy and demand explanation to make a one-page units guide with kW, kWh, hours and two fictional examples. Label average and peak separately and state which information is missing."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a fictional load schedule and conceptual single-line sketch, marking source, destination and three unknown ratings or demand inputs. Deliver a reviewer question list; do not size equipment or claim a design is safe."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read NCEES licensure and the California board’s public Act. Prepare a one-page education, FE, experience and PE pathway map with two state-specific questions and a distinction between review and authorized signing."
+          }
+        ]
+      },
+      {
+        "id": "energy",
+        "title": "Energy engineering track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET’s energy engineer tasks. Map three activities to an energy audit, an efficiency recommendation and a measurement plan, citing the profile and identifying one employer-specific question."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the DOE M&V guide’s baseline and adjustment discussion. Create a baseline boundary card with a fictional period, meter, operating schedule and two missing adjustment inputs; do not claim savings."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use DOE’s public M&V options page to compare two options in a table with measurement boundary, data needed and an open limitation for each. Explain why selecting a method requires project context."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble an editorial HVAC retrofit brief with a proposed measure, fictional baseline, assumptions, data gap, verification question and electrical handoff. Make a six-item completeness checklist and mark every unknown; do not call it a completed audit."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupation tasks and state employer examples",
+      "links": [
+        {
+          "label": "O*NET electrical engineers",
+          "href": "https://www.onetonline.org/link/details/17-2071.00"
+        },
+        {
+          "label": "O*NET energy engineers",
+          "href": "https://www.onetonline.org/link/details/17-2199.03"
+        },
+        {
+          "label": "BLS electrical engineer outlook",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm"
+        },
+        {
+          "label": "Pennsylvania electrical engineer posting",
+          "href": "https://www.governmentjobs.com/careers/pabureau/jobs/newprint/5519669"
+        },
+        {
+          "label": "Washington energy engineer posting",
+          "href": "https://www.governmentjobs.com/careers/kingcounty/jobs/newprint/5473590"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 OEWS wages and methods",
+      "links": [
+        {
+          "label": "Electrical engineers wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00"
+        },
+        {
+          "label": "Engineers, All Other wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.03"
+        },
+        {
+          "label": "OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "Professional engineering authority",
+      "links": [
+        {
+          "label": "NCEES licensure",
+          "href": "https://ncees.org/licensure/"
+        },
+        {
+          "label": "California PE Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf"
+        },
+        {
+          "label": "New York license requirements",
+          "href": "https://www.op.nysed.gov/professions/engineering/license-requirements"
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Energy analysis and verification",
+      "links": [
+        {
+          "label": "DOE FEMP M&V Guidelines 5.0",
+          "href": "https://www.energy.gov/sites/default/files/2024-10/mv_guide_5_0.pdf"
+        },
+        {
+          "label": "DOE M&V options",
+          "href": "https://www.energy.gov/cmei/femp/measurement-and-verification-options-federal-energy-and-water-saving-projects"
+        }
+      ]
+    }
+  ],
+  "desktopExercise": {
+    "sectionTitle": "A building retrofit with two different electrical questions",
+    "summary": "Choose one paper-only track. These invented records are not a design, audit or permission to work on equipment.",
+    "publicLinksHeading": "Public material: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "DOE FEMP M&V Guidelines 5.0, Figure 2-1, printed page 5 (PDF page 16)",
+        "href": "https://www.energy.gov/sites/default/files/2024-10/mv_guide_5_0.pdf#page=16",
+        "note": "Read the distinction between the rate of energy use and operating hours, plus the baseline discussion."
+      }
+    ],
+    "factSummaryHeading": "Fictional record card: ",
+    "factSummarySegments": [
+      {
+        "text": "For the same fictional building system, period A records 1,200 kWh over 120 operating hours; period B records 1,000 kWh over 100 operating hours. Divide each period’s energy by its hours to obtain average kW. No interval demand, peak, weather, occupancy, equipment changes or adjustment data are supplied."
+      },
+      {
+        "text": "DOE’s Figure 2-1 explains how rate of use and operating hours affect total energy. It does not turn the invented numbers into measurements of a real building. In this case the project lead asks an electrical engineer for a load-data question and an energy engineer for a baseline question. The lead receives the paper notes; neither note approves a design, proves savings or authorizes electrical work."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Electrical load question",
+      "instruction": "Calculate each period’s average kW. Explain why these averages do not determine peak demand or confirm panel capacity. Identify one missing input and send the question to the project lead."
+    },
+    "taskB": {
+      "title": "Track B: Energy baseline question",
+      "instruction": "Calculate each period’s average kW. Explain why the 200 kWh difference alone does not prove an efficiency improvement and name one adjustment or baseline input to obtain. Send the question to the project lead."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Pass both common checks and both checks for the track you choose.",
+    "rubricItems": [
+      "Common: Calculate 1,200 ÷ 120 and 1,000 ÷ 100 as 10 kW average for each period.",
+      "Common: Identify the record as fictional and route the question to the project lead without approving design or work.",
+      "Track A: Distinguish period average from peak demand and do not declare capacity sufficient.",
+      "Track A: Identify a missing load or interval-demand input for the electrical review.",
+      "Track B: Do not call the raw 200 kWh difference proven energy savings or efficiency improvement.",
+      "Track B: Name one missing operating condition or adjustment input relevant to comparing periods."
+    ],
+    "sampleAnswerALabel": "Electrical note: ",
+    "sampleAnswerA": "Period A averages 1,200 ÷ 120 = 10 kW and period B averages 1,000 ÷ 100 = 10 kW. Those are period averages, not peak demands; a panel could face a higher short-lived load. I would ask the project lead for interval demand and the proposed equipment load before an electrical review. The numbers are fictional, and this paper note neither establishes panel capacity nor approves a design or electrical work.",
+    "sampleAnswerBLabel": "Energy note: ",
+    "sampleAnswerB": "Period A averages 1,200 ÷ 120 = 10 kW and period B averages 1,000 ÷ 100 = 10 kW. The 200 kWh raw difference alone does not establish improved efficiency or verified savings: the periods have different operating hours. I would ask the project lead for weather or occupancy data and the intended baseline adjustment before comparing performance. The figures are fictional, and this note does not approve a design or authorize work."
+  }
+}

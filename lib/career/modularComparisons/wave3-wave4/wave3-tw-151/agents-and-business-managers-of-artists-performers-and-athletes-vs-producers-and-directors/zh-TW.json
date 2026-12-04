@@ -1,0 +1,599 @@
+{
+  "pairId": "agents-and-business-managers-of-artists-performers-and-athletes-vs-producers-and-directors",
+  "locale": "zh-TW",
+  "title": "藝人經紀人 vs 製作人與導演：演員只剩兩小時，誰改通告",
+  "shortTitle": "藝人經紀人 vs 製作人與導演",
+  "description": "臺灣片場遇到演員遲到，經紀要確認檔期和肖像用法，製片要重排資源，導演要保住關鍵場次。比較三種分工、計酬和入行作品。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "攝影器材架好了，演員卻說只能晚兩小時到。藝人經紀人先查藝人能答應的檔期及使用條件；製作人評估場地、劇組及成本怎麼重排，導演決定剩下的時間要先拍哪場。喜歡站在演出者一側談合作，和喜歡把整部片做完，是不同的日常。",
+    "roleA": {
+      "badgeTitle": "藝人經紀人",
+      "riasecLabel": "何倫 ESC",
+      "aliases": "演藝經紀人、執行經紀、經紀助理；另有藝術與運動經紀分支",
+      "keywords": "試鏡、檔期表、通告、演出條件及肖像使用約定"
+    },
+    "roleB": {
+      "badgeTitle": "製作人與導演",
+      "riasecLabel": "何倫 AEC",
+      "aliases": "製片人、製作人、監製、導演",
+      "keywords": "預算表、分鏡、拍攝通告單、粗剪與成片"
+    },
+    "interviewBoundaryTitle": "三方都在片場時，請對方指給你看哪份表",
+    "interviewBoundaryQuestions": [
+      "經紀職缺只跟通告，還是能參與試鏡提案、演出費與肖像用途談判？",
+      "這份製作職缺要負責預算、創作或兩者？最近一次拍攝改期要由哪些人確認？"
+    ],
+    "riasecBoundaryNote": "何倫碼的前三反映較有吸引力的活動。經紀偏對外協商，製作及導演含藝術與管理；拍攝協調、預算控制及創作成績要用各自的工作成果證明。"
+  },
+  "topology": {
+    "title": "從選角到成片，一起把承諾接起來",
+    "summary": "影視、商業短片和舞臺的成品形式不同，仍有演出條件、現場製作與對外利用的交接。看片或舞臺彩排都不能代替一份有權人已確認的合作版本。",
+    "ariaLabel": "左側經紀整理人選、檔期和條件，右側劇組規劃、拍攝並驗收；中間交換約定和通告。",
+    "leftZoneTitle": "經紀把演出變成可確認的承諾",
+    "leftSteps": [
+      {
+        "title": "看人選及利益",
+        "detail": "從角色方向、可合作的品牌和既有工作查適配，準備試鏡資料及聯繫流程。"
+      },
+      {
+        "title": "鎖時間和用途",
+        "detail": "確認日期、演出費、改期費責任；演出本身與加做花絮、肖像廣告分開問。"
+      },
+      {
+        "title": "保留對外確認",
+        "detail": "交一份可查的檔期表。未回簽的條件維持待定；拍完再按約追款或確認素材利用。"
+      }
+    ],
+    "centerZoneTitle": "聯絡進度與正式通知分開",
+    "upperBridge": {
+      "title": "經紀交給劇組",
+      "line1": "演員已確認的檔期與演出條件",
+      "line2": "寫清現有授權及待查用途"
+    },
+    "lowerBridge": {
+      "title": "劇組回覆經紀",
+      "line1": "核准的拍攝通告單及變更版本",
+      "line2": "發給對口並確認收到"
+    },
+    "rightZoneTitle": "製作與導演把片拍到可交",
+    "rightSteps": [
+      {
+        "title": "算資源",
+        "detail": "製作人列場地、工時、預算和合約；導演整理分鏡與優先鏡頭。"
+      },
+      {
+        "title": "做協同取捨",
+        "detail": "先析場地時段及演員可到時間；導演提備案，製作人核新成本和對外約定。"
+      },
+      {
+        "title": "完成驗收",
+        "detail": "按通告拍完。導演在粗剪檢查表演、敘事和畫面，製作方再追版本、交付日期及用途。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七個差異，看作品以外你願意扛什麼",
+    "summary": "先看五列判斷對外協商與作品執行。展開其餘 2 列查新人路線和專案節奏。",
+    "roleAColumn": "藝人經紀人",
+    "roleBColumn": "製作人與導演",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合新人路線與工作週期",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "核心交付",
+        "roleA": "可使用的人選與檔期表、藝人條件及授權記錄。現場支援之後仍須跟對方確認款項或後續曝光。試鏡「已拍」與「劇組已選角」要分別追。",
+        "roleB": "製作側交預算表、合作意向書、拍攝通告單與交片紀錄。導演側交分鏡、演出指導與剪輯回饋；遇版本取捨，片子要能按核准規格交付。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "雇主與工作場景",
+        "roleA": "藝人工作室、經紀公司可處理選角、宣傳或演出。有的職務以經紀執行為主，有的要拓商案。工作地點有變動時，仍要分清代表藝人還是受邀替製作方選角。",
+        "roleB": "影視公司、紀錄片專案、商業廣告團隊及表演製作。長片可能有輔導金資料；品牌片依客戶交片與素材審核，舞臺製作則以排練、場次和現場演出執行為主。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具與材料",
+        "roleA": "用行事曆、通訊群組、試算表及案源條件表管檔期；對照肖像使用約定、演出條件與報酬基礎。口頭通知後要能查書面回覆及版本。",
+        "roleB": "製片可用 Excel 或 Movie Magic 排期與預算，導演用分鏡、劇本、場記和粗剪回饋表。短片可以是一頁鏡頭清單，長片要能把人力、場景及交件版本綁起來。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "真實工作環境與勸退代價",
+        "roleA": "有工作出現在夜間、週末與外景。藝人臨時不克出席，合作方仍想拿到成果；得在連絡頻繁時維持信任並清楚留下書面狀態。先看是否需陪同通告、交通及機動代理。",
+        "roleB": "外景受場地時間、交通和演員限制，值勤可長時間移動或候場；製作人要承受成本和人員衝突，導演也要不停回答創作取捨。查拍攝尖峰、休息間隔及誰簽延時。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "權限與簽核",
+        "roleA": "藝人保留的決定要等本人同意，代理人只能依授權承諾。可談也未必可代簽，拍攝演出也未必有額外肖像或宣傳使用，先對約。",
+        "roleB": "導演可提表演和鏡頭方案，製作方按權限核班表與成本。涉及既有音樂、劇本改編或演出素材使用，須確認有權人同意；出片方也要核各渠道及版本。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "新人路線",
+        "roleA": "可從經紀助理、通告執行或宣傳切入。拿半頁紀錄說出誰確認、待誰回覆、衝突怎麼改。若只會貼文，爭取跟完一次合作條件與演出結案。",
+        "roleB": "從製片助理、執行製片、場記或導演組累積不同能力。想偏製片就看預算和一日通告能否被劇組執行；偏導演就做分鏡與演出決策的對照。",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "工作週期",
+        "roleA": "人選洽談與有條件保留檔期在前，正式通告、執行、問使用和款項在後。案子告一段落，還須保留履歷、關係及後續窗口。",
+        "roleB": "電影分前製、拍攝和後製，商業案另有客戶審稿和改版。開拍前就要寫出何時能改、誰批准、延期如何影響片場和交件。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "演員週三晚到，兩小時要留給哪組鏡頭",
+    "summary": "情境模擬把台前合約和幕後通告放在同一張桌。經紀先決定能回覆什麼，導演、製作方再拿可用的兩小時重排。",
+    "triggerLabel": "週三通告變動：",
+    "triggerBody": "拍攝通告單第二版使用時段十四點至十八點。演員目前只書面確認十六點至十八點；場地十八點關。必拍對話與特寫各一組，商業花絮權尚未確認。",
+    "triggerCaveat": "時段、核准、發單與素材權限均是題內設定。實際製片、導演與經紀職權須回該案合約與劇組。",
+    "rows": [
+      {
+        "stage": "確認可出演與待核用途",
+        "roleLabel": "藝人經紀人",
+        "tone": "roleA",
+        "verifiedFacts": "演員已書面確認十六點至十八點。原表前兩小時失去演員，後兩小時仍可用。",
+        "openGaps": "錄不錄商業花絮，另等藝人授權；原回函沒有允許。",
+        "actionAndApproval": "經紀依藝人書面授權回劇組，檔期與利用分欄。未決的花絮不排進本次通告。"
+      },
+      {
+        "stage": "提出改拍順序",
+        "roleLabel": "製作人與導演",
+        "tone": "roleB",
+        "verifiedFacts": "場地關閉時間不變，演員在場上限兩小時。必拍為對話及特寫。",
+        "openGaps": "拍攝備案需要核同時可到的其他人員、實際器材和收工條件。",
+        "actionAndApproval": "導演擬鏡頭優先，製作人核人力、場地與變更。核可後執行製片發第三版，逐方確認。"
+      },
+      {
+        "stage": "確認收尾資料",
+        "roleLabel": "製作人與導演",
+        "tone": "roleB",
+        "verifiedFacts": "把舊版和核准新版留存，演員時段不動；片場用同一版核對。",
+        "openGaps": "若拍到補充素材，是否可商用另待明確書面利用同意。",
+        "actionAndApproval": "執行製片記錄各組收到新版，導演確認必拍完成或提出補拍；未核的額外用途留待權利人。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "新版能執行的判準",
+    "recoveryAcceptanceCriteria": "製作人核准場地、劇組與時間，執行製片發第三版並有到達確認。十四至十六點安排無該演員的拍攝或準備，十六至十八點安排兩組必要鏡頭；是否能全拍仍到現場核實。花絮商業利用待書面同意後才進入交付規格。",
+    "defenseLayerNote": "一份藝人檔期回覆證明何時能到，劇組通告單寫現場要怎麼拍，肖像使用約定另決定素材能用在哪。"
+  },
+  "payAndCerts": {
+    "title": "片酬和薪水先分開，資格看你要承接什麼",
+    "summary": "製作側可能領月薪或專案製作費，導演可能依創作交件，經紀則可能另有分帳。不把全片製作費誤當個人酬勞。",
+    "salaryHeading": "臺灣的受僱薪資與按案報酬",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本表 3，全時受僱「電影、舞台及有關導演與製作人」114 年 7 月平均經常性薪資為新臺幣 48,741 元。表 12 出版影音及資通訊業同一合併列總計為 47,750 元，其中廣播、電視節目編排及傳播業子欄為 51,386 元，影片及電視節目業合併聲音錄製與音樂發行的該列是樣本少未公布。同期同幣同定義，不能以寬組數字拆出導演或製作人個別行情。兩表沒有藝人經紀人專列，無法算兩職的同城同級差額；自營接案不在全時受僱分母。\n\n經紀受僱可拆底薪、固定津貼及案源或實收抽成；代收藝人報酬要對出屬於藝人的金額。製作與導演可有固定月薪、按案製作／導演費及各里程碑的款項；長案要查等開拍、粗剪到驗收的無收入間隔，並把遠地交通、住宿和補拍費另列。固浮比與分期條件以書面合約或聘書為準。\n\n比同城同級的聘書，先對齊保障年額、津貼、拍攝值勤及夜間工時，再估達標的浮動收入。比接案時，從可請領的款項扣自付必要費，再除包含前製、待命、後製和改版的總時數。查看預付款、延拍取消和過幾天付款，能避開看似大筆但必須自己墊支的案子。",
+    "certs": [
+      {
+        "name": "影視製作業申請與電影分級",
+        "officialScope": "電影法區分製作、發行、映演及其角色，依法適用的公開映演須依規定完成分級等程序。影視局輔導金另有製作業申請者及申請單位要件。",
+        "workplaceBoundary": "補助申請、影片分級與公司實務授權各有負責人。製片或導演應按案提供製作與作品紀錄，欄位及資格依該年度及組別。",
+        "verificationTips": "查看本案是否涉及電影公開映演、誰提出分級、誰有權送件，和你的個人角色分開。",
+        "officialLinks": [
+          {
+            "label": "電影法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=P0040002",
+            "note": "電影業與分級規定"
+          },
+          {
+            "label": "影視局當期輔導金參考格式",
+            "href": "https://www.bamid.gov.tw/News_Content.aspx?n=3483&s=252638",
+            "note": "115 年公告"
+          }
+        ]
+      },
+      {
+        "name": "演藝經紀的契約及授權",
+        "officialScope": "文化部承攬暨委任指導原則附件二有表演藝術經紀契約安排，區分可代理的演出、其他用途、報酬與收款。",
+        "workplaceBoundary": "當事人的授權決定誰可代談、代簽及代收；公司的經紀助理或執行經紀也須依角色分工。藝人到場是否包含其他素材使用，回契約確認。",
+        "verificationTips": "查經紀約的對象、時效、區域與追加用途；看哪份書面同意適用。",
+        "officialLinks": [
+          {
+            "label": "文化部表演藝術經紀契約指導原則",
+            "href": "https://file.moc.gov.tw/Download.ashx?n=5paH5YyW6Jed6KGT5bel5L2c6ICF5om%2F5pSs5pqo5aeU5Lu75aWR57SE5LmL5oyH5bCO5Y6f5YmHLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDg5L3JlbGZpbGUvMTE0NzUvMTYzMzAzLzI1ZjkyODk1LWEyZWEtNDUyZC05OTAwLTk0MmExMzk5OTUzNi5wZGY%3D#page=26",
+            "note": "附件二"
+          }
+        ]
+      },
+      {
+        "name": "中華職棒球員經紀認證",
+        "officialScope": "中華職棒球員工會與聯盟合作建立職棒經紀認證。應回工會查當期規章、身分與認證資訊。",
+        "workplaceBoundary": "這是固定職業檔案中的運動分支，限特定職棒服務，不移用到演員選角或影視製片。",
+        "verificationTips": "真要接職棒案時核認證範圍和代理委任，拍片案另核製作契約。",
+        "officialLinks": [
+          {
+            "label": "中華職棒球員工會認證",
+            "href": "https://tpbpa.org/%E7%90%83%E5%93%A1%E5%B7%A5%E6%9C%83%E6%A5%AD%E5%8B%99/%E7%B6%93%E7%B4%80%E4%BA%BA%E8%AA%8D%E8%AD%89%E5%88%B6%E5%BA%A6/",
+            "note": "職棒經紀制度"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿實際拍攝案核三個條件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "工時",
+        "question": "出班、候場和夜間異動如何記錄，有補休或加班嗎？"
+      },
+      {
+        "label": "保障與變動",
+        "question": "固定給付何時入帳，抽成或專案費按成交、實收還是各期驗收？"
+      },
+      {
+        "label": "責任",
+        "question": "預算與用途追加由哪一位簽？製作人的決策範圍與導演怎麼切？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "用公開文件就能起筆",
+    "title": "三十天做出經紀、製作及導演的入行證據",
+    "summary": "從公開 iCAP、文化部契約附件與影視局製作企畫格式選材料。以自訂檔期與劇本做紙面交付，無須實地拍攝、不提交補助申請。",
+    "tracks": [
+      {
+        "id": "operations",
+        "tone": "roleA",
+        "title": "藝人經紀人",
+        "badge": "藝人經紀",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀 iCAP 流行音樂演藝執行經紀的行程規劃，做一頁三種通告的檔期總表。每列可查當事人、確認渠道與到場期限。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "參考文化部表演藝術經紀附件，做一份授權卡，將錄影、片花、廣告及現場演出分成四個欄位並附各自確認人。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "模擬三個合作邀請，替一位自訂藝人做演出費和其他利用對照；每份區分一次報價、修改中和最終同意版本。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "做一次通告取消的桌上結案。從合約條件回填費用是否成立與誰通知，記初次告知、下一步及收款憑證。"
+          }
+        ]
+      },
+      {
+        "id": "sourcing",
+        "tone": "roleB",
+        "title": "製作人與導演",
+        "badge": "製作導演",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀影視局企畫格式的劇本與製作團隊段，完成一頁三場劇情摘要與主要人員表。讓他人看得出哪些角色還待確認。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "從同一企畫格式取場地、人員、器材、保險等成本概念，做一份一日拍攝的預算與時程表。逐列可追到誰需要到場和費用基礎。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "借用行政院公報長片輔導金動畫組的分鏡腳本當紙上參考，畫六格分鏡，標出主要敘事資訊、演員必到鏡頭和一個替代畫面。分鏡在此用於練習，實拍另依各案規定。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "整合修改前後劇組安排與一頁後製交件檢核，列粗剪、聲音檢、最終版分工和收件方。請別人能從變更記錄復述一處取捨。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "能力與生活條件各看一欄",
+    "summary": "先看有沒有能演示的交付，再問是否接受片場、檔期和回款的代價。兩欄不用合計。",
+    "skillsHeading": "我已能展示的工作",
+    "skillsOptions": [
+      {
+        "id": "availability",
+        "track": "roleA",
+        "label": "能對出檔期與正式確認",
+        "summary": "同一藝人的暫保、已確認和需改期有不同欄位。",
+        "interviewQuestions": [
+          "試鏡與定角是誰對外確認？"
+        ]
+      },
+      {
+        "id": "rights",
+        "track": "roleA",
+        "label": "能把肖像用途拆開",
+        "summary": "能在約定內指出可用期間及指定媒介。",
+        "interviewQuestions": [
+          "品牌要追加一條素材時怎麼計價？"
+        ]
+      },
+      {
+        "id": "story",
+        "track": "roleB",
+        "label": "能排出拍攝先後",
+        "summary": "把必拍資訊及可以換拍的畫面分成兩層，說明如何決定。",
+        "interviewQuestions": [
+          "短了兩小時，導演決定由誰記錄？"
+        ]
+      },
+      {
+        "id": "cost",
+        "track": "roleB",
+        "label": "能把變更回寫預算表",
+        "summary": "能從地點、車輛和人員安排核出多出成本。",
+        "interviewQuestions": [
+          "追加時間和場地的最終核准是誰？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我願意承接的條件",
+    "conditionsOptions": [
+      {
+        "id": "public",
+        "track": "roleA",
+        "label": "能接受活動尖峰與臨時改約",
+        "summary": "角色需要多方回覆、確保合作可履行，班外跟進先查輪值。",
+        "interviewQuestions": [
+          "你們上一場通告超時由誰處理？"
+        ]
+      },
+      {
+        "id": "location",
+        "track": "roleB",
+        "label": "可接受外景與分段拍攝",
+        "summary": "長時間走動、候場、交通及臨時替代都是工作條件。",
+        "interviewQuestions": [
+          "外景交通和等候時間如何安排？"
+        ]
+      },
+      {
+        "id": "review",
+        "track": "roleB",
+        "label": "能承受交片前多次意見",
+        "summary": "拍完仍可能為客戶、發行或技術問題改剪。",
+        "interviewQuestions": [
+          "聲音、敘事或品牌調整最後由誰核可？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請說明最近一次通告改版，你預期這個角色完成哪些確認。"
+    ],
+    "crossTrackNote": "走小型劇組會看到一人兼幾種任務。履歷對著最後交出的預算、分鏡或經紀條件寫，內文附你做的部分。",
+    "offlinePrintHint": "兩欄各留一項，帶進一次面談。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：演員的兩小時放在哪裡",
+    "summary": "任選一軌，只看離線卡和欄位格式。先在紙上圈舊版和已確認時段，寫下一句能寄給下一手的訊息，再查看樣答。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的官方格式：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "影視局長片輔導金參考格式",
+        "href": "https://www.bamid.gov.tw/News_Content.aspx?n=3483&s=252638",
+        "note": "看製作團隊、企畫書與時程欄，下面為桌面情境。"
+      },
+      {
+        "label": "文化部表演藝術經紀契約附件",
+        "href": "https://file.moc.gov.tw/Download.ashx?n=5paH5YyW6Jed6KGT5bel5L2c6ICF5om%2F5pSs5pqo5aeU5Lu75aWR57SE5LmL5oyH5bCO5Y6f5YmHLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDg5L3JlbGZpbGUvMTE0NzUvMTYzMzAzLzI1ZjkyODk1LWEyZWEtNDUyZC05OTAwLTk0MmExMzk5OTUzNi5wZGY%3D#page=26",
+        "note": "看代理範圍與表演活動條件。"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummary": "週三拍攝通告單第二版載十四點至十八點。演員只書面確認十六點至十八點，場地十八點關。必拍對話與特寫各一組；商業花絮的使用權尚待演員同意，沒有補約。\n\n經紀依藝人書面同意才可確認新時段及用途。導演建議鏡頭順序，製作人核場地、人力與新版通告；核准後由執行製片發第三版。不假設能延長場租或另加演員。",
+    "taskA": {
+      "title": "A 軌｜回一張檔期與用途確認卡",
+      "instruction": "對照原通告和演員回覆，指出哪兩個小時有空與須避開的時段。寫明哪些內容可確認、擬由誰核追加肖像用途。"
+    },
+    "taskB": {
+      "title": "B 軌｜重排兩段拍攝通告",
+      "instruction": "先寫前後兩段可以排什麼，再列出題內兩組必要鏡頭。說清楚誰提議、誰核准、由誰發新通告。"
+    },
+    "rubricTitle": "用下一手能否採用來檢查",
+    "rubricHeading": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，共用兩項加本軌兩項。四項都有即可，保留仍要查證的使用與時間條件。",
+    "rubricItems": [
+      "共用：寫週三第二版、可重疊的兩小時與十八點關場。",
+      "共用：商業花絮待演員書面同意，說明經紀依書面範圍回覆。",
+      "A軌：十四至十六點不能安排其演出，十六至十八點為已確認。",
+      "A軌：把檔期與花絮分開回劇組，保留後者待確認。",
+      "B軌：前段排無該演員的工作，後段排對話及特寫。",
+      "B軌：導演提建議、製作人核准、執行製片發第三版。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "週三第二版原訂十四至十八點，演員書面已確認十六至十八點，四小時中可重疊兩小時，場地十八點關，請勿把演員排在十四至十六點。此回覆只確認檔期，商業花絮另列待核；等演員書面同意後，經紀依確定的媒介和用途對劇組回覆。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "依週三第二版，十四至十六點先做不用該演員的準備。十六至十八點只重疊兩小時，排對話、特寫各一組。十八點關場，能否全拍仍待核。導演提鏡頭順序、製作人核准，再由執行製片發第三版。商業花絮待演員書面同意，經紀依同意範圍回覆。"
+  },
+  "tools": {
+    "title": "把今天的選擇落成下一個行動",
+    "summary": "四張卡分別對應興趣、工作環境、換職涯比較與整理面談材料。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "興趣未定",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "找你願意做久的工作活動",
+        "description": "例如協商、安排人力或創作取捨，先辨識有哪些活動吸引你。",
+        "purposeHint": "還沒有鎖定職務。",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "比工作條件",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "整理你對外景和不定時溝通的偏好",
+        "description": "先把日常合作、決策與工作的時間條件一起列出來。",
+        "purposeHint": "要確認工作方式。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "已有替代選項",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "換成手上的兩個方向",
+        "description": "例如經紀助理和執行製片，各選一份職業看工作內容。",
+        "purposeHint": "有一組新職務想並列。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "記下最近一次改通告要問的事",
+        "description": "把想看的交件、可接受的工時和核准問題帶去請對方舉例。",
+        "purposeHint": "想留一份行動草稿。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "看兩份固定職業檔案",
+    "profileLinks": [
+      {
+        "label": "藝人、表演者與運動員經紀人職業檔案",
+        "href": "/zh-TW/career/jobs/agents-and-business-managers-of-artists-performers-and-athletes"
+      },
+      {
+        "label": "製作人與導演職業檔案",
+        "href": "/zh-TW/career/jobs/producers-and-directors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "one",
+      "question": "片場上經紀人、製作人和導演究竟聽誰的？",
+      "answer": "以事情種類分權。經紀回演員檔期與合作條件，製作人負責資源、編列與對外履約，導演負責如何呈現表演與畫面。若要改成週末拍，已確認的時段、場地與人員變更分別確認。小案有兼任時，把每項最後核准人記在文件上。"
+    },
+    {
+      "id": "pay",
+      "question": "同一城市比較經紀、製作或導演聘書，怎麼避免總額誤導？",
+      "answer": "把能保證入帳的和要達成條件的分開。經紀列底薪、通告或業績分帳；製作與導演列固定月薪、專案費、分期及補拍。固浮以書面為準。職級看經紀是否能參與授權和議價，製作能否管理預算與跨組交件，導演能否作主要創作決策。避開只轉發通告或只消化無限改版而接不到核心交付的職缺。再用同城同級的保障年額、需待命時數、自付支出及最晚付款日比較。"
+    },
+    {
+      "id": "entry",
+      "question": "入行要讀影視科系還是做作品？",
+      "answer": "先做出能對到一個職務的文件。經紀可帶檔期衝突和書面確認案例；製作可帶一份可執行一日通告及預算；導演可帶能說清畫面、表演與剪輯選擇的短片或分鏡。雇主若要求特定經歷，再核你缺的是片場時數、專案類型還是雙語合作。"
+    },
+    {
+      "id": "rights",
+      "question": "演員同意拍攝就能把花絮給品牌投廣告嗎？",
+      "answer": "先核合約的媒介、目的和期限。演出檔期及主要影片的使用可以和花絮投廣告分別約定，經紀可代談或代答的範圍也要由有權人確認。跨用途前先取得必要書面許可，再把可用素材發給投放方。"
+    },
+    {
+      "id": "credential",
+      "question": "製作人或導演一定要有電影相關證照嗎？",
+      "answer": "先分個人工作、電影事業的登記和公開映演的程序。製作人或導演的履歷與作品可支援雇用及特定輔導金資格，另有片子及申請者需要遵照的條件。以當次計畫或映演類型核實，別把特定補助當全產業資格。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能代替經紀排檔或導演看粗剪嗎？",
+      "answer": "可先輔助轉錄和查表。Adobe Premiere 可用逐字稿對照素材並做文字型粗剪，仍要由剪輯或導演核對語意、表演及敘事；經紀可用規則表先抓檔期重疊，還是要本人或有權人確認。素材是否能送去處理、發給合作方或作商業使用，同樣須按約和權限。"
+    },
+    {
+      "id": "scope",
+      "question": "走演藝經紀和運動經紀，能用同一份授權嗎？",
+      "answer": "先核代表的對象和場域。演出要查錄製、檔期等授權，職棒另有工會與聯盟合作的經紀認證制度，製片或導演則有自己對團隊與作品的權責。轉換場域可沿用管理檔期的能力，合約及准入仍須各自查。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "臺灣演藝及影視文件",
+      "links": [
+        {
+          "label": "iCAP 演藝執行經紀職能",
+          "href": "https://icap.wda.gov.tw/File/datum/105006001v3.pdf",
+          "note": "行程規劃、定位與通告紀錄。"
+        },
+        {
+          "label": "藝人經紀徵才樣本",
+          "href": "https://www.104.com.tw/company/1a2x6bnwhs?jobsource=joblist_list",
+          "note": "音波國際娛樂經紀執行。"
+        },
+        {
+          "label": "製片經理徵才樣本",
+          "href": "https://www.104.com.tw/company/1a2x6bndu5?jobsource=joblist_r_list",
+          "note": "豐臺新媒體紀錄片、預算與工具。"
+        },
+        {
+          "label": "影視局 115 年國產電影長片輔導金",
+          "href": "https://www.bamid.gov.tw/News_Content.aspx?n=3483&s=252638",
+          "note": "當期辦理要點與公開文件格式。"
+        },
+        {
+          "label": "行政院公報 114 年長片輔導金參考",
+          "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg031096/ch05/type2/gov46/num16/Eg.pdf#page=10",
+          "note": "114 年長片輔導金製作企畫。此處僅借動畫組分鏡腳本練紙上分鏡。"
+        }
+      ]
+    },
+    {
+      "id": "law",
+      "title": "權利與程序",
+      "links": [
+        {
+          "label": "文化部表演藝術經紀契約附件",
+          "href": "https://file.moc.gov.tw/Download.ashx?n=5paH5YyW6Jed6KGT5bel5L2c6ICF5om%2F5pSs5pqo5aeU5Lu75aWR57SE5LmL5oyH5bCO5Y6f5YmHLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDg5L3JlbGZpbGUvMTE0NzUvMTYzMzAzLzI1ZjkyODk1LWEyZWEtNDUyZC05OTAwLTk0MmExMzk5OTUzNi5wZGY%3D#page=26",
+          "note": "表演藝術經紀、授權及報酬。"
+        },
+        {
+          "label": "著作權法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017",
+          "note": "著作歸屬與利用範圍。"
+        },
+        {
+          "label": "電影法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=P0040002",
+          "note": "事業、映演、分級。"
+        },
+        {
+          "label": "電影片分級及廣告辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=P0040007",
+          "note": "適用範圍及文件。"
+        },
+        {
+          "label": "中華職棒球員工會經紀認證",
+          "href": "https://tpbpa.org/%E7%90%83%E5%93%A1%E5%B7%A5%E6%9C%83%E6%A5%AD%E5%8B%99/%E7%B6%93%E7%B4%80%E4%BA%BA%E8%AA%8D%E8%AD%89%E5%88%B6%E5%BA%A6/",
+          "note": "特定職棒制度。"
+        }
+      ]
+    },
+    {
+      "id": "pay-tech",
+      "title": "計薪與剪輯工具",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查 114 合訂本",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "表 3 及表 12。"
+        },
+        {
+          "label": "Adobe Premiere 文字型編輯",
+          "href": "https://helpx.adobe.com/tw/premiere/desktop/edit-projects/edit-video-using-text-based-editing/edit-sequences-using-text-based-editing.html",
+          "note": "依逐字稿找素材及做粗剪。"
+        }
+      ]
+    }
+  ]
+}

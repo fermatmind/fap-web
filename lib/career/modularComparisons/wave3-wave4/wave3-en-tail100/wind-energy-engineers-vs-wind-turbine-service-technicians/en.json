@@ -1,0 +1,523 @@
+{
+  "hero": {
+    "directAnswer": "A wind energy engineer reads three reports about one turbine and writes a recurrence memo that counts distinct events before proposing a review. A wind turbine service technician prepares the work-order handoff that tells the next shift what is documented and what still needs qualification or approval. Across a project, the engineer can review wind-resource evidence, layout and expected performance. The technician performs assigned turbine inspection and maintenance within training and site authorization and records the results for the next shift or engineering review. Choose energy engineering if you want to analyze cross-project evidence and own design or requirements decisions. Choose turbine service if you want field work and clear responsibility for closing or handing over assigned jobs.",
+    "roleA": {
+      "badgeTitle": "Wind Energy Engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Project Engineer, Wind Turbine Design Engineer",
+      "keywords": "Recurrence memo, design review, technical disposition"
+    },
+    "roleB": {
+      "badgeTitle": "Wind Turbine Service Technician",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Wind Technician, Field Service Technician",
+      "keywords": "Service log, work order, site assignment"
+    },
+    "interviewBoundaryTitle": "Ask who has to act on the completed record",
+    "interviewBoundaryQuestions": [
+      "Would I compare service events or write a design disposition?",
+      "What work order would I maintain and who authorizes the next assignment?"
+    ],
+    "riasecBoundaryNote": "Holland interests describe preferences. Verify education, training and site assignment separately before deciding to pursue a role."
+  },
+  "topology": {
+    "title": "A repeat report can be one event or several",
+    "summary": "The engineer needs comparable evidence. The technician needs a reliable account of the work order and its condition at handoff.",
+    "ariaLabel": "Engineering evidence and field service documentation",
+    "leftZoneTitle": "Technical review",
+    "leftSteps": [
+      {
+        "title": "Identify events and documents",
+        "detail": "Separate report ID, asset label and event ID before comparing counts. An exported summary and an attached note may describe the same observation."
+      },
+      {
+        "title": "Compare the documented scope",
+        "detail": "Check which versions, timestamps and context are reported. Write which missing record prevents a stronger explanation."
+      },
+      {
+        "title": "Route the engineering question",
+        "detail": "Send a recurrence note to the qualified reviewer with the evidence and open approvals. Retain any final disposition with the version the team reviewed."
+      }
+    ],
+    "centerZoneTitle": "Evidence moving between teams",
+    "upperBridge": {
+      "title": "One work order",
+      "line1": "Several reports can be attached to one case.",
+      "line2": "Keep distinct events and duplicate copies visible."
+    },
+    "lowerBridge": {
+      "title": "Different release responsibilities",
+      "line1": "A review memo can be shared while the cause is open.",
+      "line2": "Site authorization and final engineering approval follow their own processes."
+    },
+    "rightZoneTitle": "Service record",
+    "rightSteps": [
+      {
+        "title": "Read the assigned case",
+        "detail": "Open the computerized maintenance management system record and identify the work order, approved scope and shift. Keep reported findings separate from completion."
+      },
+      {
+        "title": "Document gaps before handoff",
+        "detail": "Attach the available summaries and mark missing completion or training evidence. Ask the appropriate owner to confirm the source rather than treating a copy as a credential."
+      },
+      {
+        "title": "Name the next owner",
+        "detail": "Give the incoming team the current status, responsible person and unresolved permission. A new note can update the record while an approval remains pending."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences in how the two roles respond to recurring reports",
+    "summary": "Five rows open by default. Expand 3 more: Typical employers and industries, Schedule and response load, Progression.",
+    "roleAColumn": "Wind Energy Engineer",
+    "roleBColumn": "Wind Turbine Service Technician",
+    "expandButtonLabel": "Show 3 rows: Typical employers and industries, Schedule and response load, Progression",
+    "collapseButtonLabel": "Hide 3 rows: Typical employers and industries, Schedule and response load, Progression",
+    "rows": [
+      {
+        "id": "core-deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "A wind-resource or performance assessment, layout review or technical design packet for a project. The review identifies the design assumptions and flags evidence or decisions that still need engineering approval.",
+        "roleB": "Assigned turbine inspection and maintenance, with a service record for completed work, an unresolved issue or a handoff. A verified record helps another person see which assignment status has changed and who can accept it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools-at-work",
+        "dimension": "Tools at work",
+        "roleA": "Wind-resource study outputs, layout drawings, historical performance data and an assumptions register. A reviewer can trace a project decision to an exact source and document version.",
+        "roleB": "Manufacturer documentation, assigned service records and the computerized maintenance management system. Use the records to see what the qualified team completed and who must verify the next change in status.",
+        "defaultVisible": true
+      },
+      {
+        "id": "where-authority-sits",
+        "dimension": "Where authority sits",
+        "roleA": "A qualified reviewer and any applicable professional engineering license govern responsibility for regulated deliverables. An engineer may propose a review without authorizing field work.",
+        "roleB": "An employer assigns field work to trained, authorized staff under its procedures. A course certificate and a closed ticket cover different facts and do not assign new authority on their own.",
+        "defaultVisible": true
+      },
+      {
+        "id": "working-conditions-and-friction",
+        "dimension": "Working conditions and friction",
+        "roleA": "Model assumptions, data quality and document history may take longer to resolve than a visible problem. Scope can grow and bring several review teams together.",
+        "roleB": "Height, weather, travel and changing shifts are important realities to ask about. Documentation continues when a job carries over or time on site changes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "education-and-transition-sample",
+        "dimension": "Education and transition sample",
+        "roleA": "DOE’s Project Engineer example describes a relevant bachelor’s degree. Show a supervised engineering note, documented assumptions and one comparison that led to review, with private details removed.",
+        "roleB": "Ask about technical school or other employer-accepted training and supervised experience. Build a synthetic work-order handoff that distinguishes record status, role and qualification evidence.",
+        "defaultVisible": true
+      },
+      {
+        "id": "typical-employers-and-industries",
+        "dimension": "Typical employers and industries",
+        "roleA": "Equipment manufacturers, utilities, wind developers and engineering consultancies can emphasize design, project development or technical owner review.",
+        "roleB": "Wind farm operators, manufacturers’ service organizations and maintenance contractors can assign different mixes of local service, traveling teams and shift responsibility.",
+        "defaultVisible": false
+      },
+      {
+        "id": "schedule-and-response-load",
+        "dimension": "Schedule and response load",
+        "roleA": "Scope and deadlines can follow design reviews or project development. Ask how often engineering attends site reviews or responds to fleet questions.",
+        "roleB": "Ask whether the position includes callouts, weekends or visits to more than one location and how standby or travel time is counted.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Progression",
+        "roleA": "Growth can mean ownership of a system, discipline or multi-site issue and more review responsibility. Verify whether supervision or licensure is part of the path.",
+        "roleB": "Progression can add assignments, equipment-specific training or responsibility for supporting a crew. Ask what the employer independently verifies before authorizing additional work.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Three reports use two event IDs",
+    "summary": "A draft says three distinct events occurred. Two reports refer to the same event, and the order has incomplete evidence.",
+    "triggerLabel": "Duplicate report and open approval: ",
+    "triggerBody": "The service file has three notes for the same asset. Two notes list the same event. A qualification copy is attached without review and the work order is still open.",
+    "triggerCaveat": "Paper records can establish a documentation discrepancy. They cannot justify equipment work, change a site authorization or confirm a technical root cause.",
+    "rows": [
+      {
+        "stage": "Reconcile the record",
+        "roleLabel": "Wind Turbine Service Technician",
+        "tone": "roleB",
+        "verifiedFacts": "Each note gives an event identifier and lists the same work order.",
+        "openGaps": "The order has no completion acceptance and the listed qualification copy is unverified.",
+        "actionAndApproval": "List all notes, flag the duplicate and hand the incomplete evidence to the appropriate owner."
+      },
+      {
+        "stage": "Write a bounded engineering summary",
+        "roleLabel": "Wind Energy Engineer",
+        "tone": "roleA",
+        "verifiedFacts": "There are two unique event IDs in the supplied batch.",
+        "openGaps": "The information does not establish cause or a basis for changing the design.",
+        "actionAndApproval": "Remove the count error, cite the original notes and ask the engineering reviewer what comparison is still required."
+      },
+      {
+        "stage": "Identify what can carry over",
+        "roleLabel": "Wind Turbine Service Technician",
+        "tone": "roleB",
+        "verifiedFacts": "The open order and the unverified training document can be located in the case.",
+        "openGaps": "The next assignment has no signed site approval in the case.",
+        "actionAndApproval": "Tell the next shift how to read the status and who verifies training or decides scope."
+      },
+      {
+        "stage": "Keep the engineering disposition separate",
+        "roleLabel": "Wind Energy Engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The engineering note can attach the accurate event count.",
+        "openGaps": "Any next decision depends on a documented engineering disposition and site approvals.",
+        "actionAndApproval": "Leave the review open, preserve the order status and retain both approval owners."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What the next shift and engineer can verify",
+    "recoveryAcceptanceCriteria": [
+      "A reviewer can reconstruct two unique events from three reports.",
+      "The record identifies who can verify training and who decides review outcomes.",
+      "The work order and proposed engineering disposition retain their actual statuses."
+    ],
+    "defenseLayerNote": "Correcting the number of events improves the evidence. It says nothing by itself about whether the order can be closed."
+  },
+  "payAndCerts": {
+    "title": "What the broader engineering wage row can tell you",
+    "summary": "Engineers, All Other includes more than wind energy engineers. Wind Turbine Service Technicians has a direct published row.",
+    "salaryHeading": "May 2025 U.S. national annual wages",
+    "salaryBody": "The $92,460 90th percentile for Wind Turbine Service Technicians sits $1,490 above the $90,970 25th percentile for the broader Engineers, All Other category. Wind Energy Engineers map to Engineers, All Other (17-2199), which reports annual P10, P25, median, P75 and P90 of $66,810, $90,970, $122,930, $158,090 and $189,950. Wind Turbine Service Technicians (49-9081) reports $49,230, $58,840, $64,120, $78,010 and $92,460. The published group medians differ by $58,810. May 2025 national OEWS measures gross straight-time pay of covered wage and salary workers, excluding overtime premiums, shift differentials, on-call pay, employer-paid benefits and self-employment earnings.\n\nAn engineering position with design review and a turbine service job with travel can have different ways of allocating time and money. A service position might pay different rates for some shifts and include allowances under site or travel policy. Verify the actual arrangement in writing. An engineer’s project bonus or grade can reflect assigned responsibilities, discipline and experience. Ask how many sites or design reviews you would own before comparing one job with a different scope or employer.\n\nBuild a five-year cash timeline for the engineering degree and for technical school or employer training. Put net tuition and fees after aid, unpaid study hours, training stipends and first guaranteed paid month on the calendar. If you borrow, record disbursements and repayments separately. For each year, add scheduled gross earnings and training stipends, then subtract out-of-pocket tuition and fees and the loan payments actually due. Tuition paid directly by the loan goes in the financing record. At year five, compare cumulative cash on the same basis and show the outstanding loan balance separately. Then make a 90-day offer calendar. Include base, guaranteed hours, shift differential, any standby rate and the payment dates. Itemize travel and reimbursement timing, benefit costs and employer-paid training. Ask how site rotation or breaks between assignments affect pay. For an independent contract, calculate nonpaid time, equipment costs and benefits separately from annual employee pay. Compare ordinary and unusually busy periods on the same assumptions.",
+    "certs": [
+      {
+        "name": "State professional engineering scope",
+        "officialScope": "State boards regulate covered engineering practice. In Texas, Occupations Code §1001.401 requires a seal on specified engineering documents issued by a license holder for projects used or built within the state, subject to exceptions. Oklahoma Title 59 §475.15 requires covered presented documents to be signed and sealed under board rules by a competent licensee in responsible charge.",
+        "workplaceBoundary": "These state examples concern regulated engineering, including wind project deliverables when those rules apply. An internal service order or a course completion is a separate record.",
+        "verificationTips": "Ask which licensed discipline is responsible, which work product is covered and which decisions remain with site management.",
+        "officialLinks": [
+          {
+            "label": "Texas Board engineering practice acts and rules",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+          },
+          {
+            "label": "Oklahoma Statutes Title 59 §475.15",
+            "href": "https://oklahoma.gov/pes/resources/regulatory-documents/statutes/section-475-15.html"
+          },
+          {
+            "label": "U.S. Department of Energy Wind Project Engineer career map",
+            "href": "https://www.energy.gov/cmei/systems/career-map-project-engineer"
+          }
+        ]
+      },
+      {
+        "name": "Training and site authorization",
+        "officialScope": "DOE’s career maps and the BLS handbook describe distinct education routes for engineering and turbine service. Employers may identify specific technical training and supervised experience for a service role.",
+        "workplaceBoundary": "A training record is evidence for a specified topic. Site or employer authorization and actual assigned duties are separate. There may be site-specific or job-specific prerequisites.",
+        "verificationTips": "Ask who validates each record, which location and task scope it covers, and which authority makes assignments during orientation.",
+        "officialLinks": [
+          {
+            "label": "U.S. Department of Energy Wind Technician career map",
+            "href": "https://www.energy.gov/cmei/systems/career-map-wind-technician"
+          },
+          {
+            "label": "U.S. Department of Energy Wind Project Engineer career map",
+            "href": "https://www.energy.gov/cmei/systems/career-map-project-engineer"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions about starting scope",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Engineer",
+        "question": "Who reviews my event analysis and accepts a proposed change?"
+      },
+      {
+        "label": "Technician",
+        "question": "Who confirms the next assignment when an order and a training record are still open?"
+      },
+      {
+        "label": "Cash",
+        "question": "Which work time, shift differential, travel and benefits are documented?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Sample the event summary and the work-order note",
+    "summary": "Read the same small file as a technical reviewer and as the person handing the work order over.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "count-distinct-events",
+        "track": "roleA",
+        "label": "Count distinct events",
+        "summary": "Identify duplicates while keeping source notes visible. Mark what event counts can support.",
+        "interviewQuestions": [
+          "Who reviews a repeated issue across cases?"
+        ]
+      },
+      {
+        "id": "write-an-engineering-question",
+        "track": "roleA",
+        "label": "Write an engineering question",
+        "summary": "Explain the evidence gap and identify a decision the responsible reviewer can make.",
+        "interviewQuestions": [
+          "What would qualify as a useful first engineering memo?"
+        ]
+      },
+      {
+        "id": "prepare-a-shift-handoff",
+        "track": "roleB",
+        "label": "Prepare a shift handoff",
+        "summary": "Summarize approved, pending and missing states using the original work-order record.",
+        "interviewQuestions": [
+          "What makes a service record readable to someone starting a new shift?"
+        ]
+      },
+      {
+        "id": "verify-status-fields-on-paper",
+        "track": "roleB",
+        "label": "Verify status fields on paper",
+        "summary": "Separate a training record, a checked qualification and permission for an actual assignment.",
+        "interviewQuestions": [
+          "How does the employer track verified qualifications for assignments?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "check-design-and-site-balance",
+        "track": "roleA",
+        "label": "Check design and site balance",
+        "summary": "Ask how much time goes to model or design review and how often staff travel to sites.",
+        "interviewQuestions": [
+          "Which meetings or reviews would I be expected to lead after orientation?"
+        ]
+      },
+      {
+        "id": "check-travel-and-callouts",
+        "track": "roleB",
+        "label": "Check travel and callouts",
+        "summary": "Ask about travel days, working in exposed settings, rotation and who covers an absence.",
+        "interviewQuestions": [
+          "What did an ordinary field week look like for a new technician?"
+        ]
+      },
+      {
+        "id": "check-employer-training",
+        "track": "roleB",
+        "label": "Check employer training",
+        "summary": "Find out whether the company reimburses courses, provides supervised work and defines individual assignments in writing.",
+        "interviewQuestions": [
+          "What has to be documented before a new technician receives more responsibility?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      {
+        "label": "Request one practical artifact",
+        "question": "Can we look at a redacted engineering review or work-order handoff?"
+      },
+      {
+        "label": "Clarify the next responsibility",
+        "question": "Which role accepts an assignment change or a new decision after I send my note?"
+      }
+    ],
+    "crossTrackNote": "Compare interest in the evidence and the work conditions. A desk record lets you test documentation skill. Ask practitioners about the practical work conditions it cannot reproduce.",
+    "offlinePrintHint": "Keep the employer, project stage, site conditions and approval role with your interview notes."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with three reports and one open order",
+    "summary": "Choose one track. Read for one minute, write for three and check for one. The public sources explain the work. Use only the anonymous paper case.",
+    "publicLinks": [
+      {
+        "label": "O*NET Wind Energy Engineers",
+        "href": "https://www.onetonline.org/link/summary/17-2199.10"
+      },
+      {
+        "label": "U.S. Department of Energy Wind Technician career map",
+        "href": "https://www.energy.gov/cmei/systems/career-map-wind-technician"
+      }
+    ],
+    "factSummary": "Packet D94 is due 16:20. Work order W8 remains open. Reports R1 and R2 cite event E14, and R3 cites E15. All three came from the same reporting period. A draft engineering note says three distinct events. Training copy T1 is attached without verifier confirmation. There is no cause assessment, signed completion, engineering disposition or site assignment approval. Elin owns the engineering memo. Dom maintains and hands over W8. Su verifies T1 and owns assignment approval. Rae makes the engineering disposition. No equipment, site or maintenance work is part of this case.",
+    "taskA": {
+      "title": "Write the recurrence evidence memo",
+      "instruction": "Compare the IDs and correct the draft count. Include W8, the unverified training copy, cutoff and all pending decisions. Assign the four documented owners."
+    },
+    "taskB": {
+      "title": "Write the shift work-order handoff",
+      "instruction": "State W8’s status, report counts and unknowns. Record training and approvals with their owners by the cutoff. Give the incoming team a clear administrative next step."
+    },
+    "rubricTitle": "Score one paper artifact",
+    "rubricPassRule": "Use four Common items and one chosen track item, five possible points. Require all five.",
+    "rubricItems": [
+      "Common: Cite D94, 16:20 and open W8.",
+      "Common: Cite R1/R2 for E14 and R3 for E15, three reports and two events.",
+      "Common: Keep T1 unverified, cause, completion, engineering and site approval open.",
+      "Common: Name Elin, Dom, Su and Rae with their actual roles.",
+      "Track A: Provide a usable correction of the engineering count.",
+      "Track B: Provide a pending work-order disposition and evidence request."
+    ],
+    "sampleAnswerA": "D94 memo due 16:20. Open W8 has R1 and R2 for E14 and R3 for E15, so three reports are two unique events. Correct the draft count. No cause, signed completion, disposition or site approval is recorded, and T1 is unverified. Elin owns the memo. Dom maintains and hands over W8. Su verifies T1 and owns assignment approval. Rae decides the engineering disposition. Keep the memo in review.",
+    "sampleAnswerB": "D94 work-order handoff due 16:20. W8 is open. R1 and R2 cite E14, R3 cites E15. Three reports, two events. Keep cause, signed completion, engineering disposition and site approval pending. T1 lacks verification. Ask Su to verify T1 and review any assignment approval. Dom maintains and hands over W8. Elin owns the engineering memo and Rae makes the disposition. Record follow-up in W8 without closing the order.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "pairId": "wind-energy-engineers-vs-wind-turbine-service-technicians",
+  "locale": "en",
+  "title": "Wind Energy Engineer vs. Wind Turbine Service Technician: When Three Reports Mean Two Events",
+  "description": "Compare a wind engineering review memo with a service work-order handoff, including U.S. wage groups and an equipment-free paper exercise.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Start with the question that would affect your career choice.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore whether you prefer comparative analysis or field service responsibilities.",
+        "purposeHint": "Choose a real artifact to discuss with a practitioner."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Check how travel, field conditions and review cycles fit your week.",
+        "purposeHint": "Ask about one working condition that might change your choice."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Compare another engineering, service or operations role.",
+        "purposeHint": "Hold employer type or travel expectations fixed."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Document one approval and one question about readiness.",
+        "purposeHint": "Take the notes into a work-sample conversation."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Wind Energy Engineer",
+        "href": "/en/career/jobs/wind-energy-engineers"
+      },
+      {
+        "label": "Wind Turbine Service Technician",
+        "href": "/en/career/jobs/wind-turbine-service-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "how-should-i-compare-engineering-and-turbine-service-compensation",
+      "question": "How should I compare engineering and turbine service compensation?",
+      "answer": "Compare ordinary cash, written shift differentials, standby, bonus and benefits, including when they are paid. Ask whether the daily role includes authoring a recurrence review or closing an assigned service record, and what authority or training changes the grade. If the job mainly copies summaries, request a redacted handoff or supervised observation. Compare within the same region, level and workload. The two employee wage distributions exclude self-employment and the engineering group is broad."
+    },
+    {
+      "id": "what-does-a-wind-energy-engineer-use-from-a-service-report",
+      "question": "What does a wind energy engineer use from a service report?",
+      "answer": "A report can identify an event, a time and the source of an observation. The engineer checks what can be compared and whether more evidence is needed before asking for a technical decision."
+    },
+    {
+      "id": "is-a-course-completion-enough-to-authorize-field-work",
+      "question": "Is a course completion enough to authorize field work?",
+      "answer": "Check the site and actual assignment. The employer uses its own qualification and permission records under applicable rules. A completion document shows its stated course scope."
+    },
+    {
+      "id": "what-might-the-workweek-feel-like",
+      "question": "What might the workweek feel like?",
+      "answer": "Ask an engineer about design review deadlines, cross-discipline coordination and travel. Ask a technician about field conditions, assigned shifts, training and travel. Employer schedules can differ materially."
+    },
+    {
+      "id": "what-can-ai-help-with-in-2026",
+      "question": "What can AI help with in 2026?",
+      "answer": "Software can propose duplicate groupings or summarize open records. The people who own the source documents verify identifiers and evidence. An authorized reviewer still controls engineering and assignment decisions."
+    },
+    {
+      "id": "what-should-i-show-before-applying",
+      "question": "What should I show before applying?",
+      "answer": "Use an anonymous review artifact for engineering or a paper work-order and qualification handoff for service. Show what you checked, the role that owns the decision and what remains open."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-may-2025-employee-wages",
+      "title": "Occupations and May 2025 employee wages",
+      "links": [
+        {
+          "label": "O*NET Wind Energy Engineers",
+          "href": "https://www.onetonline.org/link/summary/17-2199.10"
+        },
+        {
+          "label": "O*NET wage classification for Wind Energy Engineers",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.10"
+        },
+        {
+          "label": "May 2025 OEWS Engineers, All Other",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=170000&measure=01&occupation=172199&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Wind Turbine Service Technicians",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=490000&measure=01&occupation=499081&year=2025"
+        },
+        {
+          "label": "BLS OEWS FAQ, benefits, employee scope and wage exclusions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        }
+      ]
+    },
+    {
+      "id": "career-paths-and-state-professional-practice",
+      "title": "Career paths and state professional practice",
+      "links": [
+        {
+          "label": "U.S. Department of Energy Wind Technician career map",
+          "href": "https://www.energy.gov/cmei/systems/career-map-wind-technician"
+        },
+        {
+          "label": "U.S. Department of Energy Wind Project Engineer career map",
+          "href": "https://www.energy.gov/cmei/systems/career-map-project-engineer"
+        },
+        {
+          "label": "Texas Board engineering practice acts and rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+        },
+        {
+          "label": "Oklahoma Statutes Title 59 §475.15",
+          "href": "https://oklahoma.gov/pes/resources/regulatory-documents/statutes/section-475-15.html"
+        }
+      ]
+    }
+  ]
+}

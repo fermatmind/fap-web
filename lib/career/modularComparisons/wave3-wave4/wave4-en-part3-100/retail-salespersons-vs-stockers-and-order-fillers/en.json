@@ -1,0 +1,567 @@
+{
+  "pairId": "retail-salespersons-vs-stockers-and-order-fillers",
+  "locale": "en",
+  "title": "Retail Salesperson vs. Stocker: Customer Advice or Order Accuracy?",
+  "description": "Compare retail salespersons and stockers and order fillers by daily work, pay, training and scheduling.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A shopper needs a laptop sleeve for at least 17 inches and can spend up to $40. A simulated store card lists a 16-inch sleeve at $26 and an 18-inch sleeve at $38; the latter’s warranty and availability are unknown. A separate practice order for that item shows nine units ordered and six recorded shipped. A salesperson can compare the product facts; a stocker or order filler can document the three-unit difference. Neither record proves current stock or a completed sale.\n\nRetail salespersons help customers understand merchandise and may complete transactions under store policy. Stockers and order fillers receive, organize or prepare goods and can document order information. An employer may combine these duties, so ask which work fills a typical shift, who resolves price questions and who can amend an inventory record.",
+    "roleA": {
+      "badgeTitle": "Retail Salespersons",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Sales associate, retail salesperson",
+      "keywords": "Product information, shelf label, customer service"
+    },
+    "roleB": {
+      "badgeTitle": "Stockers and Order Fillers",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Stock associate, order filler, replenishment associate",
+      "keywords": "Receiving note, inventory record, order fulfillment"
+    },
+    "interviewBoundaryTitle": "Ask about the handoff",
+    "interviewBoundaryQuestions": [
+      "Who can resolve a customer’s warranty or price question?",
+      "Who investigates an order difference and may correct the record?"
+    ],
+    "riasecBoundaryNote": "Holland labels summarize work interests and do not establish competence, equipment authority or a hiring outcome."
+  },
+  "topology": {
+    "title": "One item, two work products",
+    "summary": "A recommendation and an order note answer different questions.",
+    "ariaLabel": "Three sales and three inventory responsibilities connected by a simulated item.",
+    "leftZoneTitle": "Retail sales",
+    "leftSteps": [
+      {
+        "title": "Listen",
+        "detail": "Identify the customer’s stated needs."
+      },
+      {
+        "title": "Compare",
+        "detail": "Check product information against those needs."
+      },
+      {
+        "title": "Refer",
+        "detail": "Route an unanswered term to the sales lead."
+      }
+    ],
+    "centerZoneTitle": "Simulated sleeve",
+    "upperBridge": {
+      "title": "Separate records",
+      "line1": "Product card",
+      "line2": "Order and shipment"
+    },
+    "lowerBridge": {
+      "title": "Different questions",
+      "line1": "Fit and budget",
+      "line2": "Quantity difference"
+    },
+    "rightZoneTitle": "Stocking and order filling",
+    "rightSteps": [
+      {
+        "title": "Read",
+        "detail": "Identify the item and quantities in the assigned records."
+      },
+      {
+        "title": "Compare",
+        "detail": "Preserve the difference without inventing its cause."
+      },
+      {
+        "title": "Hand off",
+        "detail": "Send the record question to the inventory lead."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare customer and merchandise work",
+    "summary": "The same item can create different work products.",
+    "roleAColumn": "Retail salesperson",
+    "roleBColumn": "Stocker or order filler",
+    "expandButtonLabel": "Show 3 more rows: conditions, entry and rules",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "result",
+        "dimension": "Main result",
+        "roleA": "A salesperson can listen to a customer, compare product information and complete an authorized transaction. A product that fits a budget may still fail a size requirement. Ask what the store expects associates to explain, who resolves an uncertain warranty and whether a position includes product advice as well as a point-of-sale system.",
+        "roleB": "A stocker or order filler can receive, organize, replenish or prepare goods and maintain an assigned record. The exact balance differs between a sales floor, stockroom and warehouse. Ask which tasks and records belong to the job and how a discrepancy is transferred to the person who can investigate it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "Employers and settings",
+        "roleA": "Retail sales work can occur in specialty stores, department stores and other merchandise settings. An electronics counter and a furniture department can require different product knowledge and customer conversations. Ask how the employer measures service, what products the worker learns and how complaints are supported.",
+        "roleB": "Stocking and order fulfillment can occur in retail stores, wholesale settings and distribution facilities. One position may focus on replenishing shelves while another works from an order list. Ask whether a shift includes customer questions, receiving, picking or recordkeeping, and what physical conditions apply.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and records",
+        "roleA": "A salesperson may use a shelf label, product information, a point-of-sale system and transaction records. A label does not establish warranty terms or physical availability. NIST’s price-verification information distinguishes an observed price issue from the applicable local rules. Ask what information the associate can verify and who may decide a disputed term.",
+        "roleB": "An inventory record, receiving note, packing slip and order list can show different stages of goods movement. The public GPO packing-slip example has ordered and shipped fields; the example is not the simulated store’s order. A difference between those fields does not tell a worker where the remaining units are. Ask who can inspect the source and update a record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "People and authority",
+        "roleA": "A customer may want an immediate answer, but an unknown warranty or stock status needs confirmation. A concise note to a sales lead can preserve the customer’s requirements without promising a sale. Ask which adjustments the worker may make and when a supervisor decides. An occupational title does not establish a universal store policy.",
+        "roleB": "An order filler may need to tell an inventory lead that quantities do not match. The note should preserve the item, numbers and unknown status rather than calling units lost or available. Ask how a discrepancy is reviewed and who can correct a record. A paper handoff is not an instruction to access inventory or release goods.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Workday and real cost",
+        "roleA": "Customer-facing work can involve standing, repeated questions, difficult interactions and sales goals. Weekend or evening coverage may be part of a position. Ask about the shift schedule, breaks, customer-service support and how targets affect pay. A potential commission is not the same as guaranteed cash.",
+        "roleB": "Stocking can involve standing, walking, repetitive movement, lifting and shifts outside the hours a worker prefers. Actual loads, pace and tools vary by employer. Ask what physical requirements and breaks apply, how schedules change and what paid equipment training is provided. Do not infer permission to use equipment from a job title.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Training and progression",
+        "roleA": "A retailer may teach product knowledge and its transaction system, while another employer may request experience. Ask whether paid training includes supervised product advice and feedback rather than only an indefinite repetitive task. A course completion does not automatically give authority to alter a price, promise a warranty or approve a transaction.",
+        "roleB": "A worker may learn item identification, order records and the employer’s processes through supervised training. Ask how paid instruction progresses from routine entries to reviewed order or receiving work, and which equipment assignments require separate training. Prior customer-facing experience can help with communication but does not establish warehouse competence.",
+        "defaultVisible": false
+      },
+      {
+        "id": "rules",
+        "dimension": "Pay terms and state examples",
+        "roleA": "California DLSE describes wage notices for covered employees, including rates and pay basis; exceptions exist. New York DOL describes written agreements for covered commission salespersons. These are examples of pay rules in defined circumstances, not occupational licenses or a guarantee that every retail role has commission. Verify the actual agreement.",
+        "roleB": "A stocker may receive hourly pay and, where offered, specified shift payments. California and New York pay guidance still depends on the worker and arrangement; it does not create a universal bonus or a personal occupational credential. Compare written base, paid hours and any conditional amounts, then ask the relevant agency about the actual arrangement.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One sleeve and two separate questions",
+    "summary": "Product selection and an order discrepancy require different evidence.",
+    "triggerLabel": "Simulated store packet: ",
+    "triggerBody": "A shopper needs at least 17 inches and can spend up to $40. Sleeve A is 16 inches/$26; B is 18 inches/$38. B’s warranty and availability are unknown. A separate B order lists nine units ordered and six recorded as shipped; the remaining three have no stated status or date. A simulated manager asks a sales associate and order filler to prepare and exchange paper notes for review.",
+    "triggerCaveat": "The GPO packing-slip example is a historical public document, not this store’s record. No actual customer, order, stock, sale or approved change is established.",
+    "rows": [
+      {
+        "stage": "Product comparison",
+        "roleLabel": "Retail salesperson",
+        "tone": "roleA",
+        "verifiedFacts": "A is 16 inches and $26; B is 18 inches and $38, against minimum 17 inches and maximum $40.",
+        "openGaps": "B’s warranty and actual availability are unknown.",
+        "actionAndApproval": "A simulated associate prepares a note for the sales lead and order filler. The manager reviews paper notes; no sale or price change is authorized."
+      },
+      {
+        "stage": "Order record",
+        "roleLabel": "Stocker or order filler",
+        "tone": "roleB",
+        "verifiedFacts": "The invented order records nine ordered and six shipped, leaving a difference of three.",
+        "openGaps": "The status, location and expected date of those three are unknown.",
+        "actionAndApproval": "A simulated order filler prepares a note for the inventory lead and sales associate. No record change, stock access or fulfillment is authorized."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Paper handoffs for review",
+    "recoveryAcceptanceCriteria": "The sales lead can review B’s fit and unknown terms; the inventory lead can review the three-unit difference. Neither note claims a real sale, stock count or shipment.",
+    "defenseLayerNote": "A product recommendation is not proof of stock, and a shipment record is not proof of current availability."
+  },
+  "payAndCerts": {
+    "title": "Wages and state pay examples",
+    "summary": "Compare guaranteed cash and the same paid hours before variable pay.",
+    "salaryHeading": "National distributions overlap",
+    "salaryBody": "The May 2025 retail salesperson 90th percentile of $47,890 exceeds the stocker and order filler median of $37,330, although the latter median is higher than the sales median. In 10th, 25th, median, 75th and 90th percentile order, annual OEWS estimates are $27,210, $29,900, $35,410, $38,670 and $47,890 for retail salespersons, and $30,110, $34,450, $37,330, $44,650 and $49,260 for stockers and order fillers. The $1,920 median difference describes national employee groups, not an individual raise. OEWS covers wage-and-salary employees and excludes self-employed income, overtime premiums and employer benefit costs.\n\nA sales offer may combine a base with commission or another contingent payment; a stocking offer may state an hourly rate and, if offered, a shift premium. Neither component is guaranteed by an occupational title. Ask when commission is earned, how returns or draws affect payment, which hours and training are paid and what benefits apply. Check whether product advice, inventory review or greater responsibility enters the employer’s grade and raise review; the national table does not establish that a particular skill produces a raise.\n\nCompare same-city offers using guaranteed base times expected paid hours, then list variable pay, benefits, travel and personal costs separately. Ask whether paid training leads beyond repetitive entries to reviewed customer advice or order work. In a hypothetical five-year degree route, four study years at $15,000 wages and a fifth at $42,000 yield $102,000; subtract $40,000 net tuition to leave $62,000. A paid-training route at $40,000 for five years less $2,000 fees yields $198,000, or $136,000 more under these invented assumptions. Both assume no borrowing, taxes, wage changes or unequal living costs and do not predict an offer. If borrowing is used, list proceeds separately from wages, subtract payments and show remaining debt.",
+    "certs": [
+      {
+        "name": "California wage notice",
+        "officialScope": "California DLSE describes a wage notice for covered employees, including rates and the basis for earning pay, with stated exceptions.",
+        "workplaceBoundary": "The notice is not an occupational license or a promise of future commission.",
+        "verificationTips": "Review the written terms and the agency’s coverage rules for the actual position.",
+        "officialLinks": [
+          {
+            "label": "California DLSE notice FAQ",
+            "href": "https://www.dir.ca.gov/dlse/faqs-noticetoemployee.html",
+            "note": "Pay-rate notice and coverage."
+          }
+        ]
+      },
+      {
+        "name": "New York commission agreement",
+        "officialScope": "New York DOL describes written, signed agreements and payment terms for covered commission salespersons.",
+        "workplaceBoundary": "The defined commission-salesperson rules do not mean every stocker or sales employee is paid commission.",
+        "verificationTips": "Check the actual agreement and current DOL guidance for the arrangement.",
+        "officialLinks": [
+          {
+            "label": "New York DOL commission FAQ",
+            "href": "https://dol.ny.gov/system/files/documents/2021/03/microsoft-word-commissions-faq.doc.pdf",
+            "note": "Covered commission salesperson agreements."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay",
+        "question": "Which base, hours and commission terms are guaranteed?"
+      },
+      {
+        "label": "Work",
+        "question": "What customer, stocking and order work fills a typical shift?"
+      },
+      {
+        "label": "Review",
+        "question": "Who can resolve a price or inventory discrepancy?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate work interests from conditions",
+    "summary": "A checklist is an exploration prompt, not a score.",
+    "skillsHeading": "Activities to investigate",
+    "skillsOptions": [
+      {
+        "id": "products",
+        "label": "Compare product information",
+        "summary": "A salesperson can compare a customer’s stated need with product features and acknowledge an unknown warranty or price. A useful answer does not claim that an item is physically available without evidence. Ask what product training is paid, whether associates receive feedback and who handles questions outside their authority.",
+        "interviewQuestions": [
+          "What product advice does a new associate learn to provide?"
+        ]
+      },
+      {
+        "id": "orders",
+        "label": "Understand order records",
+        "summary": "An order or packing slip can show an item and quantities at different stages. A mismatch is a question for a reviewer; it does not establish where merchandise is or whether a customer will receive it. Ask how the employer teaches record review and who may correct an inventory entry. The exercise below requires no stockroom access.",
+        "interviewQuestions": [
+          "Who reviews a difference between ordered and shipped quantities?"
+        ]
+      },
+      {
+        "id": "handoffs",
+        "label": "Write an open question",
+        "summary": "Both roles can send a useful note without pretending to settle another person’s decision. A sales note and an inventory note need different recipients and unknowns. Ask how store teams hand off problems across shifts, what information is approved for use and how customers receive a verified answer.",
+        "interviewQuestions": [
+          "How is an unresolved question passed between sales and inventory teams?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "hours",
+        "label": "Shifts and paid time",
+        "summary": "Retail or warehouse work may include evenings, weekends or changing shifts. Ask how far ahead schedules are provided, how many paid hours are guaranteed and whether training time is paid. Compare the same weeks and hours when reading two offers. A national annual figure does not establish a specific store’s schedule.",
+        "interviewQuestions": [
+          "How many paid hours and which shifts are guaranteed?"
+        ]
+      },
+      {
+        "id": "physical",
+        "label": "Physical demands and support",
+        "summary": "Standing, walking, repetitive work and lifting can matter in both settings, though the mix varies. Ask about the job’s actual demands, available breaks and the support given to new workers. Customer conflict and order deadlines can create different pressures. The right match depends on both the activity and the conditions you can accept.",
+        "interviewQuestions": [
+          "What physical demands, breaks and supervisor support are typical?"
+        ]
+      },
+      {
+        "id": "progress",
+        "label": "Pay and learning",
+        "summary": "A base rate, commission and shift premium are different terms. Ask for the written plan and compare only guaranteed amounts as guaranteed. A useful progression path also gives a worker feedback on product advice or order accuracy instead of indefinitely restricting the role to mechanical entries. Ask who evaluates that work and how advancement is decided.",
+        "interviewQuestions": [
+          "How do paid learning and job responsibilities affect advancement?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does a typical shift produce and who resolves an exception?"
+    ],
+    "crossTrackNote": "Product knowledge and clear handoffs can transfer; authority and equipment qualifications are specific to the employer.",
+    "offlinePrintHint": "Write one question about guaranteed pay and one about a record discrepancy."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Compare a product or an order record",
+    "summary": "Choose one five-minute paper-only track. Do not contact a customer, access stock, change a record or place an order.",
+    "publicLinksHeading": "Public example: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "GPO packing-slip example",
+        "href": "https://www.gpo.gov/docs/default-source/one-time-bid-pricing/705016.pdf#page=12",
+        "note": "Historical Exhibit 2, PDF p.12 / printed p.11; six boxes ordered and six shipped."
+      }
+    ],
+    "factSummaryHeading": "Simulated item packet: ",
+    "factSummary": "A shopper needs at least 17 inches and can spend up to $40. Sleeve A is 16 inches/$26; sleeve B is 18 inches/$38. B’s warranty and availability are unknown. A separate practice order for B lists nine units ordered and six recorded shipped; the status and date for the remaining three are unknown. A simulated manager asks a sales associate and order filler to prepare and exchange paper notes for review. The GPO example is not this store’s order; its historical card shows six boxes ordered and six shipped.",
+    "taskA": {
+      "title": "Track A: Customer-information note",
+      "instruction": "Compare A and B with both stated limits. Prepare a simulated note to the sales lead and order filler, stating the unknowns. Do not promise a sale or infer that the order record proves availability."
+    },
+    "taskB": {
+      "title": "Track B: Order discrepancy note",
+      "instruction": "Use the GPO public example’s ordered and shipped fields, then compare the separate simulated order quantities. Prepare a simulated note to the inventory lead and sales associate; do not identify the units’ status or change a record."
+    },
+    "rubricTitle": "Check both common items and your track",
+    "rubricPassRule": "Meet both common checks and both checks for the selected track.",
+    "rubricItems": [
+      "Common: Distinguish the GPO example from the simulated store order and preserve the item’s unknown availability.",
+      "Common: Address both named recipients without claiming a sale, physical count or record change.",
+      "Track A: Identify A as too small and B as meeting the stated size and budget.",
+      "Track A: State B’s warranty and availability are unknown; request review rather than promising a sale.",
+      "Track B: State nine ordered, six recorded shipped and a difference of three.",
+      "Track B: Ask the inventory lead and sales associate to review without calling the three lost, available or scheduled."
+    ],
+    "sampleAnswerALabel": "Customer-information note: ",
+    "sampleAnswerA": "The GPO form is a historical example, not this store’s order. Sales lead and order filler: A is $26 but only 16 inches, below the 17-inch need. B is 18 inches and $38, within the $40 limit, but its warranty and availability are unknown. Please review those terms. The separate order record does not prove stock. This simulated note claims no sale, physical count or record change.",
+    "sampleAnswerBLabel": "Order note: ",
+    "sampleAnswerB": "The GPO example records six boxes ordered and six shipped; it is not this store’s order. Inventory lead and sales associate: the invented B order lists nine ordered and six recorded shipped, a difference of three. Please review their status; the record does not establish where they are, when they will ship or whether B is available. This simulated note claims no sale, physical count or record change."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use these resources to compare preferences and prepare source-based questions.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Retail Salespersons",
+        "href": "/en/career/jobs/retail-salespersons"
+      },
+      {
+        "label": "Stockers and Order Fillers",
+        "href": "/en/career/jobs/stockers-and-order-fillers"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work conditions and preferences.",
+        "purposeHint": "Use when schedule and work structure matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore a different career comparison.",
+        "purposeHint": "Use when another occupation interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Save questions for an employer.",
+        "purposeHint": "Use before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "How do these jobs differ?",
+      "answer": "A retail salesperson helps customers compare merchandise and may complete transactions. A stocker or order filler receives, organizes or prepares goods and can document an order. The employer determines the actual combination of duties."
+    },
+    {
+      "id": "median",
+      "question": "Which occupation has the higher national median wage?",
+      "answer": "May 2025 OEWS medians were $35,410 for retail salespersons and $37,330 for stockers and order fillers. The $1,920 difference describes national employee groups, not a predicted individual raise."
+    },
+    {
+      "id": "overlap",
+      "question": "Do the wage distributions overlap?",
+      "answer": "Yes. The sales 90th percentile was $47,890, above the stocker median of $37,330. These employee estimates do not predict a particular local offer or establish a worker’s experience level."
+    },
+    {
+      "id": "offer",
+      "question": "How should I compare actual offers and progression?",
+      "answer": "Compare guaranteed base and paid hours, then separate commission, premiums and benefits. Ask how product advice or order accuracy affects the employer’s grade and review, and whether paid training leads to reviewed core work rather than indefinite data entry. For illustration, $40,000 divided by 2,080 hours is about $19.23 per hour, while the same base over 2,340 hours is about $17.09. These hypothetical figures exclude premiums and do not determine overtime eligibility; compare same-city costs and benefits separately."
+    },
+    {
+      "id": "education",
+      "question": "How do a degree and paid training compare over five years?",
+      "answer": "Under the salary example’s invented assumptions, four study years and one work year yield $102,000 wages less $40,000 net tuition, or $62,000. Five $40,000 paid-training years less $2,000 fees yield $198,000, a $136,000 difference. Both assume no borrowing, taxes, wage changes or unequal living costs and predict no actual offer. Separate loan proceeds from wages, subtract actual payments and show remaining debt when financing is used."
+    },
+    {
+      "id": "commission",
+      "question": "What should I ask about commission?",
+      "answer": "Ask when it is earned and paid, how returns, cancellations and draws affect it, and what terms are written. California and New York guidance applies to defined workers and arrangements; neither means every employee earns a commission."
+    },
+    {
+      "id": "stock",
+      "question": "Does a shipment record prove current stock?",
+      "answer": "No. A record may show an ordered or shipped quantity for a particular transaction. It does not by itself establish current physical availability or the status of an unshipped difference."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI assist with in 2026?",
+      "answer": "Microsoft’s Copilot in Excel documentation describes summaries, trends and formulas from workbook data. If an employer approves the tool and data use, it could assist with a permitted spreadsheet; a person must check the source, item and quantities. AI cannot establish physical stock, promise a sale or authorize a record change. Do not upload customer or business information to an unapproved service."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET retail sales",
+          "href": "https://www.onetonline.org/link/details/41-2031.00",
+          "note": "Sales duties."
+        },
+        {
+          "label": "O*NET stockers",
+          "href": "https://www.onetonline.org/link/details/53-7065.00",
+          "note": "Receiving, stocking and customer questions."
+        },
+        {
+          "label": "Sales national wages",
+          "href": "https://www.onetonline.org/link/localwages/41-2031.00",
+          "note": "May 2025 employee percentiles."
+        },
+        {
+          "label": "Stocker national wages",
+          "href": "https://www.onetonline.org/link/localwages/53-7065.00",
+          "note": "May 2025 employee percentiles."
+        },
+        {
+          "label": "BLS retail sales workers",
+          "href": "https://www.bls.gov/ooh/sales/retail-sales-workers.htm",
+          "note": "Training and compensation."
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Employee wage scope."
+        },
+        {
+          "label": "OSHA grocery ergonomics",
+          "href": "https://www.osha.gov/sites/default/files/publications/OSHA3192.pdf",
+          "note": "2004 grocery work and ergonomics."
+        },
+        {
+          "label": "Microsoft Copilot in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel",
+          "note": "Vendor description; verify AI output."
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "State pay examples",
+      "links": [
+        {
+          "label": "California DLSE notice FAQ",
+          "href": "https://www.dir.ca.gov/dlse/faqs-noticetoemployee.html",
+          "note": "Covered wage notice."
+        },
+        {
+          "label": "New York DOL commission FAQ",
+          "href": "https://dol.ny.gov/system/files/documents/2021/03/microsoft-word-commissions-faq.doc.pdf",
+          "note": "Defined commission-salesperson agreement."
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "title": "Public examples",
+      "links": [
+        {
+          "label": "GPO packing-slip example",
+          "href": "https://www.gpo.gov/docs/default-source/one-time-bid-pricing/705016.pdf#page=12",
+          "note": "Exhibit 2, PDF p.12 / printed p.11; example ordered and shipped columns."
+        },
+        {
+          "label": "O*NET stockers and order fillers",
+          "href": "https://www.onetonline.org/link/details/53-7065.00",
+          "note": "Occupational tasks in stock and orders."
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Public portfolio reference",
+      "links": [
+        {
+          "label": "National Park Service historical packing record",
+          "href": "https://irma.nps.gov/DataStore/FileSource/Get/2287227?filename=maintenance_records_2019.pdf#page=11",
+          "note": "Page 11 field headings; historical example, no claim about present inventory."
+        }
+      ],
+      "requiresPlugin": "thirtyDay"
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build a four-week retail portfolio",
+    "summary": "Choose one track and create simulated documents. Use the public references and supplied figures; do not contact customers, alter inventory, or submit orders.",
+    "tracks": [
+      {
+        "id": "sales",
+        "title": "Retail sales track",
+        "badge": "Sales",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the public O*NET retail salesperson profile at https://www.onetonline.org/link/summary/41-2031.00. Write a one-page question map for a simulated shopper seeking a desk lamp. Completion: list three information needs, identify a sales task from the profile, and mark warranty terms unknown."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Review NIST price verification information at https://www.nist.gov/pml/owm/faqs/price-verification-faqs. For a simulated shelf label of $24 and checkout display of $27, prepare an escalation note. Completion: record both amounts and the $3 difference, avoid promising a refund, and ask an authorized supervisor how to resolve it."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compare two simulated desk lamps: A costs $22 and has an adjustable arm; B costs $30 and has a fixed arm. A shopper wants an adjustable arm and a price below $25. Completion: identify A as meeting both stated constraints, list the unspecified bulb and warranty as questions, and avoid claiming either product is in stock."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a simulated retail handoff combining your lamp comparison and price discrepancy. Completion: summarize the shopper constraints, distinguish the two different simulated cases, identify one unresolved price question and one missing product detail, and address the note to a simulated supervisor."
+          }
+        ]
+      },
+      {
+        "id": "stock",
+        "title": "Stock and order-filling track",
+        "badge": "Stock",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the public O*NET stocker and order filler profile at https://www.onetonline.org/link/summary/53-7065.00. Create a two-column task map for receiving and order fulfillment. Completion: identify one task in each column and label any overlap; do not access a real workplace or inventory."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read page 11 of the public National Park Service historical records example at https://irma.nps.gov/DataStore/FileSource/Get/2287227?filename=maintenance_records_2019.pdf#page=11. Make a blank three-column transcription of QTY ORDERED, QTY SHIPPED and BACK ORDERED. Completion: preserve the headings and identify the source as a historical example, without inventing its quantities."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a simulated document exception: an order requests item A17, while its accompanying packing document identifies B17. Write a review query to a simulated receiving lead. Completion: quote both identifiers, state that the correct item is unknown, and request clarification without recording a receipt or changing inventory."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a simulated order handoff for item P, ordered 4 and shipped 4, and item Q, ordered 7 and shipped 5. Completion: calculate differences of 0 and 2 separately, flag the two units as unresolved rather than lost, and include the Week 3 identifier query as a separate open issue. Do not submit or fulfill an order."
+          }
+        ]
+      }
+    ]
+  }
+}

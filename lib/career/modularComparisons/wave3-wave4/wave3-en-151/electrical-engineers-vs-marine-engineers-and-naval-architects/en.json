@@ -1,0 +1,665 @@
+{
+  "pairId": "electrical-engineers-vs-marine-engineers-and-naval-architects",
+  "locale": "en",
+  "title": "Electrical Engineers vs. Marine Engineers and Naval Architects: Own the Load or the Vessel Design?",
+  "shortTitle": "Electrical Engineers vs. Marine Engineers and Naval Architects",
+  "description": "Compare electrical design with marine engineering and naval architecture through equipment changes, ship design records, credentials and U.S. pay.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A workboat builder wants a new piece of equipment. One engineer wants the updated load record. Another wants to know where the weight appears in the vessel’s records. Electrical engineers design and evaluate electrical systems, including supply and distribution. Marine engineers and naval architects work on ship design: machinery and propulsion on one side, hull, arrangement and stability on the other. Some roles meet at shipboard power and machinery integration. Look at what you would submit for review. An electrical assignment asks you to defend the electrical inputs and interfaces. A vessel-design assignment asks how several systems and constraints fit the same vessel. A marine design office job can involve shipyard visits. Shipboard engine department employment is a different credential question.",
+    "roleA": {
+      "badgeTitle": "Electrical Engineers",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Electrical Design Engineer, Electrical Project Engineer",
+      "keywords": "Single-line diagram, load schedule, distribution, verification scope"
+    },
+    "roleB": {
+      "badgeTitle": "Marine Engineers and Naval Architects",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Marine Design Engineer, Naval Architect",
+      "keywords": "General arrangement, weight register, machinery integration, hydrostatics"
+    },
+    "interviewBoundaryTitle": "Find the discipline that owns the record",
+    "interviewBoundaryQuestions": [
+      "For an electrical opening, show me a load schedule or single-line review. Who owns the inputs and who authorizes its use in the next issue?",
+      "For a vessel-design opening, is the first assignment machinery integration, general arrangement or a weight record, and who checks it?"
+    ],
+    "riasecBoundaryNote": "Both vectors favor practical and investigative activity. Try tracing the inputs to one model or calculation before drawing a conclusion about what kind of engineering you want. The Holland letters identify the three highest dimensions in FermatMind’s occupational interest vector. Use them to compare what sounds engaging. Judge skill, training, eligibility and employer selection separately."
+  },
+  "topology": {
+    "title": "A change enters two discipline reviews",
+    "summary": "Vessel integration can move only after the disciplines know which equipment revision they are evaluating. Electrical and naval or marine reviews can start in parallel; they report different evidence to the project.",
+    "ariaLabel": "A change enters two discipline reviews",
+    "leftZoneTitle": "Electrical scope",
+    "leftSteps": [
+      {
+        "title": "Read the supply requirement",
+        "detail": "Check the equipment specification against the current single-line diagram and load schedule. Record which inputs and revision define the scope."
+      },
+      {
+        "title": "Review electrical impact",
+        "detail": "Identify whether the existing evidence covers the change. Separate a missing supplier declaration from a confirmed requirement."
+      },
+      {
+        "title": "Submit the discipline review",
+        "detail": "Prepare a disposition tied to the equipment revision. The named electrical reviewer can resolve or keep open the relevant items before the packet goes to integration."
+      }
+    ],
+    "centerZoneTitle": "Equipment interface change",
+    "upperBridge": {
+      "title": "Electrical to integration",
+      "line1": "Load evidence, source revision and follow-up",
+      "line2": "State which electrical entry was reviewed"
+    },
+    "lowerBridge": {
+      "title": "Vessel to integration",
+      "line1": "Arrangement and weight records by revision",
+      "line2": "Separate review findings from project approval"
+    },
+    "rightZoneTitle": "Vessel scope",
+    "rightSteps": [
+      {
+        "title": "Read vessel constraints",
+        "detail": "Reference the general arrangement, equipment weight register and relevant machinery interface. Check which baseline contains the equipment."
+      },
+      {
+        "title": "Review the vessel evidence",
+        "detail": "Identify what the new weight or changed envelope means for the vessel review. Record the evidence each discipline still needs as the design changes."
+      },
+      {
+        "title": "Submit the vessel contribution",
+        "detail": "Send a clear statement of reviewed layout, machinery or weight evidence to the designated project reviewer. Make any missing item visible."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare what is being designed",
+    "summary": "Electrical engineers work across power, products and infrastructure. Vessel design can mean machinery systems or hull and arrangement work. The overlap makes the review question more important than the title.",
+    "roleAColumn": "Electrical Engineers",
+    "roleBColumn": "Marine Engineers and Naval Architects",
+    "expandButtonLabel": "Show 3 more rows: Employers and cycles, What gets reworked, Transferable experience",
+    "collapseButtonLabel": "Hide the 3 extra rows",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "An electrical design, source schedule and decision or verification record. For an equipment change, the useful output gives the receiving team the load evidence, affected requirement and revision used. A project with no vessel may still have the same discipline structure.",
+        "roleB": "The combined occupation spans marine machinery or propulsion and naval architecture. A machinery integration role can own interface documentation. A naval architecture role can own general arrangement or weight review. Check which deliverable a junior would build first.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "First-line tools",
+        "roleA": "Single-line diagrams, load schedules, supplier records and the design or document-control platform. A load record should make its source and revision visible. Review can involve analysis tools, but its output still needs an engineering basis the next reader can reproduce.",
+        "roleB": "General arrangement, weight register, machinery data and computer-aided vessel models. Rhino 8’s Hydrostatics function can report outputs such as volume displacement and waterplane properties from the model. An analyst still needs to justify the model and the assumptions used.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Approval and signatures",
+        "roleA": "Engineering review, package release and legal signing authority can belong to distinct people. Verify the person in responsible charge, the organization’s status and the governing rules if a seal is required. An internal drawing release does not settle all of those checks.",
+        "roleB": "A design team may prepare and submit calculations or records. A project or regulatory review follows the governing scheme. A naval architect’s title does not automatically confer vessel approval authority. Working in a listed shipboard capacity can trigger separate mariner credential rules.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Work setting and trade-offs",
+        "roleA": "A utility or engineering office may offer long blocks of design review with field or supplier meetings. Marine electrical work can bring shipyard coordination sessions and shifting input availability. Find out how often the engineer joins integration and who covers changes after an issue.",
+        "roleB": "Vessel design can be office based with yard visits, shipyard support or project trials as assigned. Physical access and travel requirements depend on the job. A late weight or arrangement change can force rework across several drawings and reviews. Ask what happens during the last months before delivery.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Entry and career changes",
+        "roleA": "BLS lists a bachelor’s degree as typical. Look for internships that connect requirements, calculations and controlled documentation. If moving toward a vessel role, develop experience reconciling weight, arrangement or machinery interfaces alongside the electrical design.",
+        "roleB": "BLS lists a bachelor’s degree as typical for this combined group. Compare internships in machinery and design integration with naval architecture work in hull and weight records. Ask what supervised artifact the organization accepts as evidence of readiness.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Employers and cycles",
+        "roleA": "Examples include electrical equipment manufacturers, utilities and engineering service providers. Project work can move with upgrades, manufacturing work with product releases. Marine supply work can bring calendar dependencies on the owner, yard and other discipline reviews.",
+        "roleB": "Examples include shipbuilders and marine engineering service firms. Work can follow bids, design stages, construction changes and fleet modernization. Ask what projects the team has after the current build and which groups continue supporting the vessel.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "What gets reworked",
+        "roleA": "The electrical assumption may become stale when a supplier document is updated. A useful review identifies the specific load, interface or verification record affected and names which other readers must see the revised source.",
+        "roleB": "A weight register can go out of sync with arrangement or equipment records. A reviewer needs to know whether the geometry, machinery data or accounting reference changed. Review of one item cannot establish the full vessel design basis.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "Transferable experience",
+        "roleA": "Electrical evidence and requirements work can carry into other power or integration roles. To move into marine design, show a supervised assignment across disciplines and learn which vessel evidence the design team uses.",
+        "roleB": "Coordination across machinery, arrangement and weight records can transfer into shipyard engineering and technical project work. Moving into electrical design still calls for training in electrical analysis and the jurisdictional scope of the target assignment.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One equipment replacement has two baselines",
+    "summary": "A simulated vessel design office receives a supplier revision for an equipment item. The load record references the new supplier document, but the general arrangement package still cites the old weight record.",
+    "triggerLabel": "The revised submittal: ",
+    "triggerBody": "The project’s equipment register shows a proposed revision. Electrical has a source for its revised load figure. The vessel weight register has yet to be checked against the same revision.",
+    "triggerCaveat": "The approvals described here belong to the simulated design-office workflow. The exercise uses records only. Statutory or class review and shipboard responsibilities would follow their own rules.",
+    "rows": [
+      {
+        "stage": "Prepare the load disposition",
+        "roleLabel": "Electrical engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The revised load figure names the proposed equipment revision.",
+        "openGaps": "Whether the assigned electrical reviewer accepts the update.",
+        "actionAndApproval": "Document the source and scope. Send the record to the electrical lead for this discipline decision."
+      },
+      {
+        "stage": "Review the vessel record",
+        "roleLabel": "Marine design engineer or naval architect",
+        "tone": "roleB",
+        "verifiedFacts": "The general arrangement package exists and points to an older weight register.",
+        "openGaps": "The proposed weight and the effect on the vessel review remain open.",
+        "actionAndApproval": "Prepare a documented review item for the named vessel design lead. Keep the open item visible in the shared list."
+      },
+      {
+        "stage": "Control issue",
+        "roleLabel": "Integration and document control",
+        "tone": "roleA",
+        "verifiedFacts": "A completed packet will carry both reviews and the same equipment revision reference.",
+        "openGaps": "A missing discipline acceptance keeps the overall paper disposition pending.",
+        "actionAndApproval": "The integration lead approves the combined paperwork in the example. The document coordinator issues the updated revision after that approval."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When document release can proceed",
+    "recoveryAcceptanceCriteria": "Both evidence packets cite the same approved equipment configuration. The lead can locate the electrical and vessel decisions separately, and the issue coordinator can trace them before publishing the updated record.",
+    "defenseLayerNote": "A load schedule, weight register and sign-off each answer a different question. Keep the link to the underlying equipment record so the team can tell which decision changes if the supplier revises it again."
+  },
+  "payAndCerts": {
+    "title": "Compare the discipline and the work calendar",
+    "summary": "National percentiles capture the wage occupation. They cannot tell you whether a specific opening is a shore design post, an engineering services role with travel or part of a shipyard project team.",
+    "salaryHeading": "May 2025 annual wage percentiles and offer math",
+    "salaryBody": "Electrical engineering has the higher national median, while the marine and naval architecture 10th percentile, $83,010, exceeds the electrical engineering 10th percentile, $76,550. The two wage distributions overlap substantially. May 2025 BLS OEWS shows the annual 10th, 25th, 50th, 75th and 90th percentiles, in that order. Electrical Engineers (17-2071): $76,550 / $92,830 / $120,630 / $152,950 / $184,300. Marine Engineers and Naval Architects (17-2121): $83,010 / $99,250 / $112,230 / $137,690 / $173,330. These are separate detailed occupation rows from the same U.S. release, in annual dollars. California medians were $144,040 and $110,700 respectively, versus $119,010 and $112,230 in New York. The same-period, same-market rows can be subtracted as descriptive wage comparisons. A city, starter job or individual requires its own evidence. The survey covers wage and salary employees. Straight-time wages exclude overtime premiums and employer benefits, and the survey excludes self-employment.\n\nEngineering offers can combine salary with bonus eligibility and project travel. A consulting or supplier role may set job grades by technical review responsibility and client scope. A shipyard offer may separate core engineering time, site coverage, a travel allowance or any compensation for additional hours. For either track, compare whether written progression recognizes discipline-specific ownership of a deliverable and access to supervised review. A shore design offer and a credentialed shipboard job need separate work calendars and pay evidence.\n\nBoth design paths typically involve a bachelor’s degree. Over five years, compare each school’s cost after grants, debt trajectory, co-op earnings and first full-time start date. A potentially paid pre-degree technician or apprenticeship path belongs in a separate row with its own hours and offer. It does not automatically replace the design degree. For same-city engineering offers, compare guaranteed salary and paid weeks first. Then account for travel and relocation, reimbursed expenses, leave and variable pay. An extra semester or an unpaid relocation month changes the cumulative balance even if the annual salaries look similar.",
+    "certs": [
+      {
+        "name": "Professional Engineer and responsible charge",
+        "officialScope": "In the United States the state board determines who can offer regulated engineering services, with education, exam and experience rules. California identifies Electrical as a practice-act branch and identifies covered final documents that require the responsible licensee’s signature and seal.",
+        "workplaceBoundary": "A team may divide drafting, design, checking and document-control release. The licensee's legal signature has its own scope. Texas recognizes bounded private-entity activities, including certain product work by personnel under the entity’s direct supervision and control.",
+        "verificationTips": "Verify the state, exact project and client, who has responsible charge, which documents actually carry a seal and any required firm status. A job title or passage of an exam alone does not convey signing authority.",
+        "officialLinks": [
+          {
+            "label": "NCEES engineering licensure",
+            "href": "https://ncees.org/licensure",
+            "note": "Education, experience and examinations; state boards determine the exact route."
+          },
+          {
+            "label": "California 2026 Professional Engineers Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf",
+            "note": "Sections 6730, 6735.3 and 6737.3: electrical practice, document signing and sealing, and limited contractor provisions."
+          },
+          {
+            "label": "Texas Engineering Practice Act and Rules, June 18, 2026",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf",
+            "note": "Occupations Code §1001.057, rule §137.33: limits of private-entity exemption and sealing responsibilities."
+          }
+        ]
+      },
+      {
+        "name": "Merchant Mariner Credential and vessel service",
+        "officialScope": "The U.S. Coast Guard’s National Maritime Center describes MMCs and endorsements for service. Vessel, capacity and route determine which STCW requirements may apply.",
+        "workplaceBoundary": "Marine engineering and naval architecture include shore design jobs. A design position’s review authority and an engine department role’s credentialed privileges come from different sources.",
+        "verificationTips": "Verify whether the offer assigns you to a covered shipboard capacity. If so, check the endorsement and service details with the National Maritime Center. For shore work, verify the design review scope with the employer.",
+        "officialLinks": [
+          {
+            "label": "GovInfo shipboard manning and credential rules",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol1/xhtml/CFR-2025-title46-vol1-part15.html",
+            "note": "Sections 15.401(a) and 15.1101, with 15.1103 for covered officer service. Credential requirements depend on the exact shipboard position."
+          },
+          {
+            "label": "BLS Occupational Outlook Handbook, Marine Engineers and Naval Architects",
+            "href": "https://www.bls.gov/ooh/architecture-and-engineering/marine-engineers-and-naval-architects.htm",
+            "note": "Separate marine machinery and naval architecture duties in the combined wage category."
+          }
+        ]
+      },
+      {
+        "name": "Vessel design submission and approval",
+        "officialScope": "For vessels within its scope, the federal stability framework requires specified calculations to accompany submitted plans and account for loads.",
+        "workplaceBoundary": "Preparing documentation, taking responsibility for it and accepting a submission can belong to different people or organizations. The project identifies which rules and authorities govern the job.",
+        "verificationTips": "Ask which plans and calculations you would prepare, who checks or signs, and whether the reviewer is the project, a regulator or another designated body.",
+        "officialLinks": [
+          {
+            "label": "U.S. vessel stability calculation requirements",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol7/pdf/CFR-2025-title46-vol7-part170.pdf#page=6",
+            "note": "46 CFR 170.090(a)–(b): covered calculations, loads and associated submitted plans."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask how the employer values your assignment",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Shipyard coverage",
+        "question": "Does site support change the paid hours, travel budget or assignment duration?"
+      },
+      {
+        "label": "Grade criteria",
+        "question": "Which discipline deliverables distinguish the first engineering grade from the next?"
+      },
+      {
+        "label": "School or co-op",
+        "question": "What work can a student actually see, and when does paid experience count toward company or licensing progression?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Make a paper portfolio for a chosen design discipline",
+    "summary": "Use the public references below and invented source records. Keep these items to evidence mapping, written reviews and school decisions. Each result should fit on one page.",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "Electrical design evidence",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET Electrical Engineers duties and NASA’s baseline inputs. Design a source inventory for an invented upgrade. Give every requirement and existing load document a stable ID and owner, and show which two records are traceable to a requirement."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read Microsoft’s criteria-sum example and prepare a spreadsheet or paper reconciliation of simulated loads already stated in watts. Document row filters, the time of the record and one missing source. The reader should be able to repeat the subtotal without designing anything."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the California board’s electrical document signing provisions and Texas’s practice rules. Create a two-column intake for two mock clients. Record the scope question, responsible person, firm question and the evidence you would need before making any regulatory conclusion."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the NASA change-control process to create a one-page electrical disposition memo for an imagined supplier revision. Identify confirmed evidence and two open items, and show who reviews the memo and who controls final release."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "Vessel design evidence",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the BLS and O*NET marine occupation descriptions to choose two design outputs from different subfields. Make a deliverables map for machinery integration and naval architecture, with three inputs for each and a review owner named."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the USCG’s public stability calculations provision. Build a paper index connecting three simulated weight records and two plan IDs. Name the unsupported link and identify the exact original clause that your evidence index illustrates."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read Rhino 8’s Hydrostatics documentation. Write an evidence-limit note with three outputs and two input dependencies. For each output describe what design reviewer still has to establish before citing it. Use the official page only, with no model or vessel operation."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the linked GovInfo shipboard credential scope and the limits on serving in a credentialed capacity. Make a hiring comparison for two paper roles: a shore-based vessel design reviewer and an onboard officer role stated to require an MMC endorsement. Name the evidence the hiring team needs before accepting either applicant."
+          }
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a documentary vessel change",
+    "summary": "Choose one desk role and write a review note. The public stability rule explains why a weight entry needs a source. The numbers are invented summary figures and role names for this exercise. Use them as records only.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Desk materials: ",
+    "factSummary": "Change M-8 proposes unit revision D. The issued records are load schedule L-3 revision C listing 500 W for the unit and weight register W-6 revision C listing 40 kg. A draft supplier sheet for revision D states 650 W and 46 kg.\n\nThe draft supplier sheet has no approval reference. Neither discipline reviewer has accepted M-8. The listed numbers describe this one unit. No total vessel load or weight data are supplied.\n\nUnder the paper workflow the electrical lead accepts the electrical review and the vessel design lead accepts the weight review. The integration lead approves the combined record. The document coordinator releases after that approval is logged.",
+    "publicLinks": [
+      {
+        "label": "U.S. vessel stability calculation requirements",
+        "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol7/pdf/CFR-2025-title46-vol7-part170.pdf#page=6",
+        "note": "46 CFR 170.090(a)–(b): covered calculations, loads and associated submitted plans."
+      },
+      {
+        "label": "NASA Systems Engineering Handbook, Configuration Management",
+        "href": "https://www.nasa.gov/reference/6-5-configuration-management/",
+        "note": "Sections 6.5.1.1 and 6.5.1.2.2–3: inputs, baseline IDs, approvals and change-control roles. Cross-industry concept reference; exercise data and permissions are simulated."
+      }
+    ],
+    "taskA": {
+      "title": "Track A — reconcile the electrical record",
+      "instruction": "Write a note giving the arithmetic change in the listed equipment watts, the source revision needed and the status. Name the person who accepts your note and who publishes an approved update."
+    },
+    "taskB": {
+      "title": "Track B — reconcile the vessel weight record",
+      "instruction": "Write a note giving the arithmetic difference between the two listed equipment weights. Identify the currently issued record, the missing revision evidence and the person who accepts the vessel review."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your selected track.",
+    "rubricItems": [
+      "Common: Keep revision C issued and M-8 revision D pending.",
+      "Common: State that the revision D supplier sheet lacks an approval reference.",
+      "Track A: Report 150 W additional for the single listed unit and tie it to L-3 C.",
+      "Track A: Name electrical lead, integration lead and coordinator in the correct sequence.",
+      "Track B: Report 6 kg additional for the single listed unit and tie it to weight register W-6 C.",
+      "Track B: Name the vessel design lead and keep the full-vessel finding outside the note."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "M-8 is a proposal for revision D and L-3 C remains the issued electrical record. The draft supplier sheet gives 650 W versus 500 W, a 150 W increase for this one unit. The draft has no approval reference. Keep the proposed update pending and request confirmed D evidence. The electrical lead accepts the discipline review. The integration lead approves the combined record once reviews are complete, and the document coordinator releases it after that approval.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Weight register W-6 C remains issued. M-8 proposes revision D, with 46 kg from the draft supplier sheet versus 40 kg in revision C. That is a 6 kg increase for the one unit. Revision D lacks an approval reference and remains pending. I would request approved supplier evidence and route the weight note to the vessel design lead. The exercise has no whole-vessel weight or stability figures, so keep the note at the unit level."
+  },
+  "checklist": {
+    "title": "Find evidence of fit in one design cycle",
+    "summary": "Check which task you want to master and which setting you could sustain. Avoid collapsing general engineering interest into a specific vessel or utility assignment.",
+    "skillsHeading": "Skills to demonstrate",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Reconcile load evidence",
+        "summary": "Tie a stated load to its source revision and record what remains unknown.",
+        "interviewQuestions": [
+          "Who checks each supplier input against the load register?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Read a vessel record",
+        "summary": "Find a weight or layout entry and check whether it belongs to the designated revision.",
+        "interviewQuestions": [
+          "Would a junior start with arrangement, weight records or machinery interfaces?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Document a review decision",
+        "summary": "Name the evidence, the responsible reviewer and the open condition.",
+        "interviewQuestions": [
+          "What does the integration lead expect to see in a completed package?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Field presence",
+        "summary": "Decide how much time you can work off site and how much travel you can commit to.",
+        "interviewQuestions": [
+          "How many days were at supplier or customer sites in the last design cycle?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Shipyard support",
+        "summary": "Check timing, possible site visits and the expected duration of a build assignment.",
+        "interviewQuestions": [
+          "What does support look like when a vessel project moves from office design to yard work?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Supervisor access",
+        "summary": "Decide how much feedback you need early in your career.",
+        "interviewQuestions": [
+          "When does the new hire first meet the person who reviews their discipline’s records?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "For an electrical opening, show me a load schedule or single-line review. Who owns the inputs and who authorizes its use in the next issue?"
+    ],
+    "crossTrackNote": "You can enjoy electrical design and still prefer a shipyard’s project cycle. You can enjoy design coordination and need to limit travel. Discuss those choices individually.",
+    "offlinePrintHint": "Print or copy the selected questions before your conversation."
+  },
+  "tools": {
+    "title": "Choose the next kind of project to investigate",
+    "summary": "Look for the work artifact that made you curious. If you can name it and its reviewer, you have something concrete to check with a school, employer or practicing engineer.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Map which kinds of work activities hold your attention.",
+        "purposeHint": "Use it while your career direction is still open.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and job conditions.",
+        "purposeHint": "Use it when the work environment or weekly schedule is the sticking point.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the shortlist",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two occupations",
+        "description": "Put another occupation next to one of these roles and compare their public profiles.",
+        "purposeHint": "Use it once you have two plausible alternatives.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next actions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Organize your interview questions",
+        "description": "Capture one example of a role’s work and the questions you still need answered.",
+        "purposeHint": "Use it before your next interview or informational conversation.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read both full job profiles",
+    "profileLinks": [
+      {
+        "label": "Electrical Engineers",
+        "href": "/en/career/jobs/electrical-engineers"
+      },
+      {
+        "label": "Marine Engineers and Naval Architects",
+        "href": "/en/career/jobs/marine-engineers-and-naval-architects"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "marine",
+      "question": "Is a marine engineer the same as a naval architect?",
+      "answer": "They are grouped in the U.S. detailed wage occupation, but their work can differ. A marine engineer can work on machinery, power or propulsion integration, while a naval architect can work on hull form, arrangement, weight or stability. Some teams share project reviews. Ask what the first deliverable is and who checks it. The combined wage row does not separate those specialties."
+    },
+    {
+      "id": "pay",
+      "question": "What makes a shipyard or electrical engineering offer stronger?",
+      "answer": "Start with the money and time tied to the assignment. 1. Identify base salary, site coverage, overtime or paid travel, and guaranteed versus discretionary awards. 2. Look for grade criteria tied to authored discipline reviews, responsibility for models or recognized licensure where relevant. 3. Avoid a role that leaves you doing transmittals or model cleanup with no supervised access to the evidence. 4. Compare same-city cash with the same year and paid travel assumptions, including relocation, reimbursed costs and paid leave. For shipboard jobs account for the actual rotation under that separate offer."
+    },
+    {
+      "id": "automation",
+      "question": "What can vessel or electrical tools automate in 2026?",
+      "answer": "Rhino 8 Hydrostatics can report hydrostatic quantities from the supplied geometry and water-plane assumptions. Microsoft’s Excel SUMIFS can total recorded load rows against stated criteria. People check that the model and the records match the current revision and that inputs are valid for the decision. The engineer or designated reviewer remains responsible for the discipline conclusion and the project follows its authorized acceptance path."
+    },
+    {
+      "id": "credential",
+      "question": "Will I need a Merchant Mariner Credential to work in marine design?",
+      "answer": "Start with the assignment. Shore design and credentialed shipboard service have different duties. The Coast Guard’s National Maritime Center ties endorsements and certain requirements to vessel, capacity and route. If the offer includes assigned shipboard service, request the actual capacity before choosing a credential route. State engineering licensure or a project sign-off question remains separate."
+    },
+    {
+      "id": "school",
+      "question": "How can an electrical student try marine design?",
+      "answer": "Choose a co-op or school project that gives you access to machinery integration, layout or weight records. Bring your ability to trace the load evidence, and practice identifying which other discipline uses it. If your degree already fits electrical employers, compare the benefit of a supervised multidisciplinary assignment with the cost and time of another program."
+    },
+    {
+      "id": "area",
+      "question": "Where should I look for a first job?",
+      "answer": "Choose the employer around the deliverable. A utility or engineering consultant can show the electrical record across planning and issue. A shipbuilder or marine consultant can show how machinery, hull or arrangement work reaches a vessel review. Ask the team to identify a recent first-year assignment and where the current program is in its cycle."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupation and entry evidence",
+      "links": [
+        {
+          "label": "BLS Occupational Outlook Handbook, Electrical and Electronics Engineers",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm",
+          "note": "Duties, employers, degree and licensing sections; OEWS comparison uses separate detailed wage rows."
+        },
+        {
+          "label": "BLS Occupational Outlook Handbook, Marine Engineers and Naval Architects",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/marine-engineers-and-naval-architects.htm",
+          "note": "Separate marine machinery and naval architecture duties in the combined wage category."
+        },
+        {
+          "label": "BLS Employment Projections, Table 1.2",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Detailed SOC typical entry education and on-the-job training; no site-specific hiring inference."
+        },
+        {
+          "label": "2018 Standard Occupational Classification Manual",
+          "href": "https://www.bls.gov/soc/2018/soc_2018_manual.pdf",
+          "note": "Detailed occupation definitions and excluded occupations; use the individual SOC code printed above."
+        },
+        {
+          "label": "Electrical Engineers — O*NET 17-2071.00",
+          "href": "https://www.onetonline.org/link/summary/17-2071.00#Tasks",
+          "note": "Tasks, alternate job titles, software and work context for this occupation."
+        },
+        {
+          "label": "Marine Engineers and Naval Architects — O*NET 17-2121.00",
+          "href": "https://www.onetonline.org/link/summary/17-2121.00#Tasks",
+          "note": "Tasks, alternate job titles, software and work context for this occupation."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 OEWS pay sources",
+      "links": [
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Scope of survey; wage and salary employees, straight-time wage definition and exclusions."
+        },
+        {
+          "label": "Electrical Engineers — National wage row",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 17-2071.00 for National."
+        },
+        {
+          "label": "Electrical Engineers — California wage row",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00?st=CA",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 17-2071.00 for California."
+        },
+        {
+          "label": "Electrical Engineers — New York wage row",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00?st=NY",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 17-2071.00 for New York."
+        },
+        {
+          "label": "Marine Engineers and Naval Architects — National wage row",
+          "href": "https://www.onetonline.org/link/localwages/17-2121.00",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 17-2121.00 for National."
+        },
+        {
+          "label": "Marine Engineers and Naval Architects — California wage row",
+          "href": "https://www.onetonline.org/link/localwages/17-2121.00?st=CA",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 17-2121.00 for California."
+        },
+        {
+          "label": "Marine Engineers and Naval Architects — New York wage row",
+          "href": "https://www.onetonline.org/link/localwages/17-2121.00?st=NY",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 17-2121.00 for New York."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice, hiring and education references",
+      "links": [
+        {
+          "label": "NASA Systems Engineering Handbook, Configuration Management",
+          "href": "https://www.nasa.gov/reference/6-5-configuration-management/",
+          "note": "Sections 6.5.1.1 and 6.5.1.2.2–3: inputs, baseline IDs, approvals and change-control roles. Cross-industry concept reference; exercise data and permissions are simulated."
+        },
+        {
+          "label": "U.S. vessel stability calculation requirements",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol7/pdf/CFR-2025-title46-vol7-part170.pdf#page=6",
+          "note": "46 CFR 170.090(a)–(b): covered calculations, loads and associated submitted plans."
+        },
+        {
+          "label": "Rhino 8 Hydrostatics documentation",
+          "href": "https://docs.mcneel.com/rhino/8/help/en-us/commands/hydrostatics.htm",
+          "note": "Hydrostatics output and model assumptions; checked in 2026."
+        },
+        {
+          "label": "Microsoft Excel SUMIFS",
+          "href": "https://support.microsoft.com/en-us/excel/sum-values-based-on-multiple-conditions",
+          "note": "Excel for Microsoft 365 and Excel 2024 syntax and criteria-based sums. Documentation checked in 2026."
+        },
+        {
+          "label": "NCEES engineering licensure",
+          "href": "https://ncees.org/licensure",
+          "note": "Education, experience and examinations; state boards determine the exact route."
+        },
+        {
+          "label": "California 2026 Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf",
+          "note": "Sections 6730, 6735.3 and 6737.3: electrical practice, document signing and sealing, and limited contractor provisions."
+        },
+        {
+          "label": "Texas Engineering Practice Act and Rules, June 18, 2026",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf",
+          "note": "Occupations Code §1001.057, rule §137.33: limits of private-entity exemption and sealing responsibilities."
+        },
+        {
+          "label": "Federal Student Aid financial aid dictionary",
+          "href": "https://studentaid.gov/articles/financial-aid-dictionary/",
+          "note": "Net price, grants, scholarships and loans."
+        },
+        {
+          "label": "U.S. Department of Labor Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/about-us",
+          "note": "Registered Apprenticeship and paid pathways with work-based learning."
+        }
+      ]
+    },
+    {
+      "id": "reference-versions",
+      "title": "Companion regulation sources",
+      "links": [
+        {
+          "label": "Current Coast Guard plan calculations rule",
+          "href": "https://www.ecfr.gov/current/title-46/chapter-I/subchapter-S/part-170/subpart-C/section-170.090",
+          "note": "Current rule. The separately linked GovInfo edition supports the scoped paper exercise."
+        },
+        {
+          "label": "GovInfo Part 15, shipboard credential scope",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol1/xhtml/CFR-2025-title46-vol1-part15.html",
+          "note": "Sections 15.401 and 15.1101, credential restrictions and covered positions."
+        }
+      ]
+    }
+  ]
+}

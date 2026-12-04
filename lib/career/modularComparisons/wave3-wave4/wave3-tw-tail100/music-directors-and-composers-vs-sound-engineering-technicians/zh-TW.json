@@ -1,0 +1,597 @@
+{
+  "pairId": "music-directors-and-composers-vs-sound-engineering-technicians",
+  "locale": "zh-TW",
+  "title": "音樂總監與作曲家 vs 音響技術人員：弱奏聽不清，先讀總譜還是先查監聽",
+  "description": "臺灣音樂總監、作曲家與音響技術人員的分工。從弱奏排練、監聽與母帶比較工具、工作條件及薪酬。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "排練中，指揮想聽到輕聲的那段弦樂，監聽裡卻只清楚聽見人聲。音樂總監或作曲端先說清楚譜面上誰應該被聽到、哪個弱奏是創作決定；音響技術人員先查可供比較的監聽、音軌與錄音版本，交能在現場或後製重放的結果。舞台音響、錄音室及配樂後製的技術成品有差異，求職不要只看「音樂製作」四個字。想改一段音樂的角色關係，先試譜面；想找到同一段聲音在哪個版本失去細節，先試技術交接。",
+    "roleA": {
+      "badgeTitle": "音樂總監與作曲家",
+      "aliases": "音樂總監、作曲、指揮或配樂",
+      "keywords": "總譜、弱奏、排練及音樂意圖",
+      "riasecLabel": "何倫 AES"
+    },
+    "roleB": {
+      "badgeTitle": "音響技術人員",
+      "aliases": "音響技術人員、錄音師、混音助理",
+      "keywords": "監聽、音軌、混音、母帶",
+      "riasecLabel": "何倫 RAC"
+    },
+    "interviewBoundaryTitle": "面談先看這兩項交付",
+    "interviewBoundaryQuestions": [
+      "會議、排練或錄音前，哪份譜和藝術決定由誰核？",
+      "工作要交現場聲音、混音還是正式母帶，報告與驗收誰收？"
+    ],
+    "riasecBoundaryNote": "何倫碼可描述工作興趣。技能、證照、工時和實際聘任條件另行核對。"
+  },
+  "topology": {
+    "title": "聲部意圖與實際聲音怎樣交接",
+    "summary": "譜面要被聽見，技術材料要能被重放。先把工作地點和交付版本分開，再判斷你想在作品哪一端負責。",
+    "ariaLabel": "雙軌工作流程與交接",
+    "leftZoneTitle": "音樂總監與作曲家",
+    "leftSteps": [
+      {
+        "title": "讀出演出及音樂的意思",
+        "detail": "由樂譜、試聽和演出條件找出可動的節奏、音量及人聲樂器的關係。"
+      },
+      {
+        "title": "交清楚的排練方向",
+        "detail": "把段落、主從聲部和要聽到的細節標好，讓樂手能用同段回頭比較。"
+      },
+      {
+        "title": "核藝術版本",
+        "detail": "由有權的音樂或製作負責人確認哪版符合意圖，再交技術同仁及驗收窗口。"
+      }
+    ],
+    "centerZoneTitle": "交接要有可核版本",
+    "upperBridge": {
+      "title": "藝術端交期望聲部",
+      "line1": "總譜起迄、意圖與版本",
+      "line2": "按同段回試"
+    },
+    "lowerBridge": {
+      "title": "技術端交聲音待辦",
+      "line1": "留監聽、音軌及正式檔",
+      "line2": "製作方核用途及版本"
+    },
+    "rightZoneTitle": "音響技術人員",
+    "rightSteps": [
+      {
+        "title": "先定實際用途與版本",
+        "detail": "查表演、錄音或後製用途，辨認可用音軌和監聽版本，按場館及製作權責安排。"
+      },
+      {
+        "title": "留可比較的聲音檢核",
+        "detail": "對同一段、同一監聽條件記可辨識變化，另標還沒有證明的原因。"
+      },
+      {
+        "title": "交檔及技術紀錄",
+        "detail": "交音軌、混音或母帶，附規格、版本、聲音處理範圍和回覆狀態，由製作方驗收。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "一天要交什麼、為何有人做不久",
+    "summary": "先比實際交件與工具，再看台前台後的環境、進撤場、入行和報價。用同段聲音作檢核，比稱呼更能辨認分工。",
+    "roleAColumn": "音樂總監與作曲家",
+    "roleBColumn": "音響技術人員",
+    "expandButtonLabel": "展開3項對照",
+    "collapseButtonLabel": "收合補充對照",
+    "rows": [
+      {
+        "dimension": "主要成品",
+        "roleA": "音樂總監交風格和排練要求，作曲家交樂譜、分譜或配樂音檔。不同場合需要把同一段讓演奏者讀懂，並讓製作方查演出長度和進點。",
+        "roleB": "場館音響交音效場景變化表、監聽工作日誌或現場聲音紀錄；錄音及後製交選定音軌、混音與經核的母帶。各成品要有人查路由、檔案與可接受範圍。",
+        "id": "row-1",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "一線工具與材料",
+        "roleA": "總譜、分譜、MIDI、節拍與數位音訊工作站，可連接作曲、編曲和排練。先確定聲部與故事目的，再決定哪一小節需要重新試奏。",
+        "roleB": "數位音訊工作站、監聽、混音台、音軌標籤及檔案規格。錄音案用音訊工作檔和 WAV 交件，場館另要看設備清單和工作責任。",
+        "id": "row-2",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "典型工作地點",
+        "roleA": "可看樂團排練室、劇場或影像製作。音樂總監隨不同人排練，之後有人驗收當天演出；配樂與作曲可能等畫面定剪或作曲委託。",
+        "roleB": "可看劇場、會展、錄音室、獨立製作和影音後製。現場音響先處理合作方、流程與聆聽；錄音室音響有更多出檔、版本與修正交接。",
+        "id": "row-3",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "審查與批准",
+        "roleA": "作曲端能提譜面與聲部修改，音樂總監在受託範圍內帶方向。製作方驗收投入用途；著作、表演及錄音的使用另依權利方。",
+        "roleB": "技術端按場館與製作分工準備及核技術狀態，有權主管批准技術作業。母帶或正式輸出由製作方核，技術文件不授予發行權。",
+        "id": "row-4",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "環境和勸退代價",
+        "roleA": "排練時間受人員、場地、畫面與演期影響。可能要在團隊疲憊時簡短說明取捨，並在下一個檔期前維護所有譜面。",
+        "roleB": "搬運、站立、聲音環境、進撤場及夜間結束要看實際工作。後製也可能長時間坐在監聽前，緊迫交期需在聽覺疲勞前留覆核時間。",
+        "id": "row-5",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "學習與轉職",
+        "roleA": "樂理、編制、指揮／排練與讀譜有不同訓練。談製作職時拿一段實際音樂過程說明誰做什麼，查學歷只是起點或明確聘任條件。",
+        "roleB": "可由影音、現場技術或工作室助理切入，練音軌識別、檔案收件和多場合聽感。職缺若要求兼備專業操作，需看現場帶訓及設備授權。",
+        "id": "row-6",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "薪酬與工作路線",
+        "roleA": "受僱音樂團體按聘任條件，接案拆作曲費、排練、配樂精修及各用途權利。兼任指揮或製作要確認加入的是另一份責任或原合約內。",
+        "roleB": "受僱薪、夜間、撤場，以及接案按場、按時或整案的費用都要拆。錄音、混音、母帶、資料備份及超出回合是否另計影響結算。",
+        "id": "row-7",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "跨人的驗收",
+        "roleA": "把同段譜面、期望聽見的聲部與可接受的改動交技術端。先對齊藝術版本再讓聲音同仁查實際交件。",
+        "roleB": "每段音軌要可回到檔名、版本與用途。分別確認現場監聽、供樂手參考的檔和正式出檔，可交給下一位而無須猜改了哪裡。",
+        "id": "row-8",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同一段弱奏的兩張問題單",
+    "summary": "模擬一場排練不確定為何弱奏聽不清。先由藝術與技術各說清已知，再排下一次同段覆聽。",
+    "triggerLabel": "情境起點：",
+    "triggerBody": "總譜第三版第 12 小節標弦樂弱奏，曲目順序已由主辦確認。監聽只聽見人聲，錄音草案甲已標該段，原因、正式母帶與聲道狀態待查。",
+    "triggerCaveat": "情境只演練聲音工作單與紙面版本。不操作場館設備，音量與場地責任依實際團隊。",
+    "rows": [
+      {
+        "stage": "標定弱奏意圖",
+        "roleLabel": "音樂端",
+        "tone": "roleA",
+        "verifiedFacts": "總譜第三版第 12 小節標弦樂弱奏，場內曲目順序已更新。",
+        "openGaps": "弦樂弱奏在同一小節的監聽是否可辨，仍待覆核。",
+        "actionAndApproval": "音樂總監核排練提示，作曲端記不應更動的聲部，交技術查同一段。"
+      },
+      {
+        "stage": "交聲音工作單",
+        "roleLabel": "音響技術",
+        "tone": "roleB",
+        "verifiedFacts": "監聽回報只聽見人聲，錄音草案甲已標第 12 小節。",
+        "openGaps": "原因、聲道狀態及正式母帶待核。",
+        "actionAndApproval": "技術主管安排覆核，技術員整理段落、聆聽條件及檔案版次。"
+      },
+      {
+        "stage": "保留驗收狀態",
+        "roleLabel": "製作端",
+        "tone": "roleA",
+        "verifiedFacts": "兩邊有段落位置及下一次查核。",
+        "openGaps": "錄音正式檔與使用條件仍待核。",
+        "actionAndApproval": "製作方用同段驗收，另查正式檔與對外權利。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "如何確認交接完成",
+    "recoveryAcceptanceCriteria": "先確認指揮／音樂總監同意藝術標註，技術人員把監聽與音檔狀態記好。由製作方指定人查同段與同條件，發現未解便維持待辦及責任人。",
+    "defenseLayerNote": "排練使用的參考檔、錄音工作檔及對外母帶分開，對外用途與授權要另核。留原測點，才不會用後一段更大聲的結果誤判。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資口徑與入行條件",
+    "summary": "勞動部合併行業可看不同工作背景；獨立音樂、專業現場及承攬，要同時看有沒有暗藏排練、撤場或輸出工時。",
+    "salaryHeading": "官方數字能查到哪裡",
+    "salaryBody": "正式報告表 3「廣播及視聽技術員（含放映員）」114 年 7 月經常性月薪 40,690 元，113 年全年薪資所得 50.9 萬元。表 12「影片及電視節目業；聲音錄製及音樂發行業」合併欄的同職類為 37,809 元、46.3 萬元，限該影音與聲音錄製行業範圍。看現場演出可另查表 19。創作及藝術表演業子欄的同職類，受僱人數、月薪、全年所得均標「---」，樣本少而未公布。該子欄「專業人員」平均月薪 41,105 元、全年所得 54.4 萬元，只供行業背景。月、年分別為 114 年 7 月底在職全時受僱者的新臺幣元和 113 年全年均在職全時受僱者的新臺幣萬元。表內視聽合併列含多種技術職，音樂總監或作曲未單列，兩個精確職名的同城同級薪差未知。\n\n音樂端先拆固定聘任、作曲案、排練指揮、編配及授權；音響端拆受僱固定薪、輪值、進撤場、夜間和技術製作費。按案的報價包括多少錄音時段、剪輯混音及幾個版本，另計場租與設備，有重作要查是否要再報價。兩邊若從一筆製作費分支出，要留到可核對每個人的實收。\n\n同城市、同職級比較保證年額和每週或每案實際投入，另列交通、設備費、空檔和補休。工作時段應含彩排、檢音、等待、拆場及出檔。接案先估扣除自付支出與重作後的餘額，未核定的授權收入、獎金和額外出勤不認定為保證。",
+    "certs": [
+      {
+        "name": "作曲與音樂總監聘任條件",
+        "officialScope": "院團、場館或製作的音樂聘任看作品、樂理、演出、排練和學歷證明，依各案要求。",
+        "workplaceBoundary": "能作曲、讀譜與能統籌排練各有不同作品可驗證；藝術採用與對外使用須依契約。",
+        "verificationTips": "問清職缺要的是總譜、帶演出、配樂還是共同製作。"
+      },
+      {
+        "name": "音響技術的場館工作權責",
+        "officialScope": "公開場地管理資料可看到技術文件、使用單位與場地責任。操作、使用條件和核准人須回實際場館。",
+        "workplaceBoundary": "有作品紀錄或軟體證明不等同取得現場設備權限。若雇主要求專項資格或帶訓，看真實職責。",
+        "verificationTips": "核進場日期、可作業範圍、現場主管、交件格式及場館所需確認。"
+      },
+      {
+        "name": "母帶與音樂著作權利",
+        "officialScope": "依著作權法及智財局指引，錄音及音樂著作要按實際用途確認。",
+        "workplaceBoundary": "音響人員可提供文件或音檔，不因交檔就決定可以讓所有平台使用。",
+        "verificationTips": "向製作方查持有人、版次、音樂及錄音處理方式、發布權和署名。"
+      }
+    ],
+    "interviewChecklistTitle": "面談時把文字落在聘書",
+    "interviewChecklistQuestions": [
+      {
+        "label": "1",
+        "question": "費用包含檢音、配件、錄音、混音還是母帶輸出？"
+      },
+      {
+        "label": "2",
+        "question": "晚上撤場、排練變更及第二輪改檔如何算？"
+      },
+      {
+        "label": "3",
+        "question": "音樂與錄音誰核採用、誰批准新的媒體用途？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 天作品",
+    "title": "四週做排練交件或聲音版本包",
+    "summary": "兩條路用公開場地、工具和臺灣徵件材料做自製作品。可以只交紙面，收到面談再依有權單位安排現場。",
+    "tracks": [
+      {
+        "id": "portfolio-1",
+        "title": "音樂總監與作曲家",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "用臺中國家歌劇院場地技術頁與一份自造節目單，做演出意圖與場地資源清單。區分譜面、場地與音訊需求。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "做一段自有樂句或紙上總譜，以二種聲部安排並列，指定一處弱奏仍須可辨。請人依同段找出取捨。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "參考原創大獎公開交件，做試聽、可選曲譜、署名和用途表；紙面先標不使用第三方內容。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交一份模擬演出版本包，附排練提示、參考檔和藝術驗收條件，讓技術同仁依版本提出一題。"
+          }
+        ]
+      },
+      {
+        "id": "portfolio-2",
+        "title": "音響技術人員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "瀏覽歌劇院公開技術資料，做技術文件索引，標設備資料僅為閱讀及交接背景，現場權限另查。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用自製聲音或紙面代碼設計四軌清單和兩個輸出版本。另一人能從檔名找到段落、日期和是否為正式檔。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀 Apple 臺灣 Logic Pro 技術規格與影視局 WAV 交件欄，做一份離線輸出檢核卡。記版本、規格與誰驗收。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "做聲音交付小包，分工作檔、檢視檔和正式版，附權利待確認清單；用一個不同媒體用途測試誰需核准。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把能力與工作條件分開",
+    "summary": "要一起工作的能力很多，分清自己能做的是樂句設計、技術交檔，或時間條件允許的實際角色。",
+    "skillsHeading": "我想練哪件交付",
+    "skillsOptions": [
+      {
+        "track": "roleA",
+        "label": "讀總譜和試聽",
+        "summary": "標可以發現弱奏的小節及語意。",
+        "id": "option-1",
+        "interviewQuestions": [
+          "聽不見某段時，誰決定保留還是改配器？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "能追音軌和母帶版次",
+        "summary": "找到段落、音軌、規格與採用狀態。",
+        "id": "option-2",
+        "interviewQuestions": [
+          "錄音與展演檔案有沒有兩份交付清單？"
+        ]
+      },
+      {
+        "track": "roleA",
+        "label": "讓排練目標可驗收",
+        "summary": "寫清楚期待聽到的聲部以及可接受的條件。",
+        "id": "option-3",
+        "interviewQuestions": [
+          "誰把藝術版本交給現場和錄音端？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "分清監聽與發布用途",
+        "summary": "用相同版本和時點回查差異。",
+        "id": "option-4",
+        "interviewQuestions": [
+          "正式檔要誰驗收，場內檢核記哪張表？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我接受哪種節奏",
+    "conditionsOptions": [
+      {
+        "track": "roleA",
+        "label": "接受反覆通知演出者",
+        "summary": "想能不能接受檔期變更與多人不同版本。",
+        "id": "option-5",
+        "interviewQuestions": [
+          "改稿後誰負責通知各聲部和製作方？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "接受夜場或長期覆聽",
+        "summary": "核交通、聲音環境及工作休息。",
+        "id": "option-6",
+        "interviewQuestions": [
+          "進撤場、音響及檔案後製會跨到晚上嗎？"
+        ]
+      },
+      {
+        "track": "roleA",
+        "label": "接受畫面或排練不確定",
+        "summary": "核急修安排、額外稿及採用狀態。",
+        "id": "option-7",
+        "interviewQuestions": [
+          "定剪與錄音兩邊錯開，追加如何算？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "接受技術分工和資料留存",
+        "summary": "查有無帶訓、資料權限、備份與還原條件。",
+        "id": "option-8",
+        "interviewQuestions": [
+          "主技師和助理怎樣交班、音檔保留多久？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "會議、排練或錄音前，哪份譜和藝術決定由誰核？",
+      "工作要交現場聲音、混音還是正式母帶，報告與驗收誰收？"
+    ],
+    "crossTrackNote": "如果擅長音樂又喜歡設備，瞭解實際職缺是兩條責任兼做，還是只支援其中一段。",
+    "offlinePrintHint": "可把一項技能、一項條件和一個想核實的職缺抄下來，面談時逐項核。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：弱奏要怎麼交接",
+    "summary": "任選一軌，只用紙筆看段落和版本，不播放、不接設備。抓出尚未知原因與下一次核對，再用四項檢查。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公開文件：",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "臺中國家歌劇院｜場地技術資料",
+        "href": "https://www.npac-ntt.org/venuehire/technical",
+        "note": "場地技術手冊、座位圖及展示廳平面圖。"
+      },
+      {
+        "label": "Apple 臺灣｜Logic Pro 技術規格",
+        "href": "https://support.apple.com/zh-tw/111899",
+        "note": "音訊、MIDI、記譜、音軌及輸出能力。"
+      },
+      {
+        "label": "影視及流行音樂產業局｜115 年臺灣原創流行音樂大獎公告",
+        "href": "https://file.moc.gov.tw/Download.ashx?n=5YWs5ZGKKOWgseWQjeacn%2BmWk%2BWPiuaWueW8jykucGRm&u=LzAwMS9VcGxvYWQvNTEwL3JlbGZpbGUvMTI5NDkvMjUxMjU0L2VhOGJiYTFiLTZlZGUtNGMyMy04ZTZlLWNlMGVmMzIzMWVjNi5wZGY%3D#page=1",
+        "note": "報名附件第 1 頁，WAV、歌詞、可選曲譜及引用授權。作業僅用公開規格，不報名。"
+      }
+    ],
+    "factSummaryHeading": "桌面題設與離線資料：",
+    "factSummary": "官方資料摘要：臺中國家歌劇院公開座位圖與技術手冊，Apple 臺灣的 Logic Pro 技術規格列音軌與輸出能力；影視局公開徵選公告把 WAV 與歌詞、可選曲譜分開交。以下使用合成段落、時刻及紙面文件。\n\n九月二日十五時，總譜第三版第 12 小節寫弦樂弱奏，監聽回報只聽見人聲。錄音草案甲已標該段，原因、正式母帶及聲道狀態未知。題設音樂總監核藝術提示，作曲者提交譜面說明；技術主管核覆聽規劃，音響人員整理版本及回報；製作方驗收正式檔。",
+    "taskA": {
+      "title": "A 軌｜交譜面提示",
+      "instruction": "寫時間、段落、要保留的聲部與音量意圖，以及下一次查核點。留母帶和原因未知，說明誰提交及批准。"
+    },
+    "taskB": {
+      "title": "B 軌｜交技術工作單",
+      "instruction": "記時間、譜面與回報，指出草案不等於正式檔。安排同段覆聽及下一查核點，寫明主管、執行與正式驗收角色。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，共用兩項加上所選軌兩項都完成才算通過。",
+    "rubricItems": [
+      "共用：九月二日十五時，第三版第 12 小節弦樂弱奏，監聽只聽見人聲。",
+      "共用：原因與正式母帶未知，錄音草案甲已標段落。",
+      "A軌：保留弦樂弱奏意圖，作曲者交、音樂總監核。",
+      "A軌：說明下一次同段查核點。",
+      "B軌：技術主管核覆聽，音響人員整理草案、時點與錄音狀態。",
+      "B軌：留同段查核，正式檔由製作方驗收。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "九月二日十五時，總譜第三版第 12 小節標弦樂弱奏，監聽只聽見人聲。錄音草案甲已標該段，原因、正式母帶與聲道狀態待核。作曲者提交保留弦樂弱奏、仍須可辨的譜面提示，音樂總監核。擬十五時十五分查同一小節的弦樂是否可辨，把結果記回對應版次。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "九月二日十五時，總譜第三版第 12 小節標弦樂弱奏，監聽只聽見人聲。錄音草案甲已標該段，原因、正式母帶與聲道狀態待核。擬十五時十五分覆聽同一小節，技術主管核規劃，音響人員整理段落、時點、錄音版本和監聽回報；正式檔交製作方驗收。"
+  },
+  "tools": {
+    "title": "依你目前的問題選一項工具",
+    "summary": "已選作品方向時，可把哪一種檔、哪一段流程和哪種工時寫進工作表，再看實際職缺。",
+    "cards": [
+      {
+        "id": "interest",
+        "badge": "60 題｜興趣",
+        "meta": "60 題｜興趣",
+        "tone": "neutral",
+        "title": "何倫職業興趣測驗",
+        "description": "先找讓自己想投入的活動，再回職業成品核實。",
+        "purposeHint": "還沒找到願意多做幾次的活動",
+        "ctaLabel": "探索興趣",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "workstyle",
+        "badge": "94 題｜工作方式",
+        "meta": "94 題｜工作方式",
+        "tone": "accent",
+        "title": "職業測試",
+        "description": "看工作活動、方式與條件，選出一項要向雇主確認的差異。",
+        "purposeHint": "兩種成品都感興趣而需要比較工作條件",
+        "ctaLabel": "比較工作方式",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "任選兩職業",
+        "meta": "任選兩職業",
+        "tone": "roleA",
+        "title": "職業對照工具",
+        "description": "重新挑兩個職業並排，保留想查的主要差異。",
+        "purposeHint": "想把第三種工作放進同一張表",
+        "ctaLabel": "另做一組對照",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記錄與面談",
+        "meta": "記錄與面談",
+        "tone": "roleB",
+        "title": "職業探索工作表",
+        "description": "把技能樣本、工作條件和問題記下，收到回覆後再回看。",
+        "purposeHint": "近期有作品集、面談或見習安排",
+        "ctaLabel": "打開工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "完整臺灣繁中職業檔案",
+    "profileLinks": [
+      {
+        "label": "音樂總監與作曲家職業檔案",
+        "href": "/zh-TW/career/jobs/music-directors-and-composers"
+      },
+      {
+        "label": "音響技術人員職業檔案",
+        "href": "/zh-TW/career/jobs/sound-engineering-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "音樂總監和音響技術都要聽聲音，差在哪？",
+      "answer": "音樂端先說要聽見什麼、從哪一小節進來、能否改段。音響端先看目前聽到的來源與版本，記證據並把聲音文件交好。兩者在同段驗收，誰能改譜或核技術仍依正式分工。",
+      "id": "faq-1"
+    },
+    {
+      "question": "作曲案和音響場次要怎麼談報酬？",
+      "answer": "先拆固定月薪、排練或作曲、聲音出勤、設備、混音與額外修改。獨立帶排練、核完整音軌或對接母帶可以是定級或調薪的核對點，是否列入以書面為準。工作若只換檔名或反覆搬運而無核心成品，就查有無機會參與。最後同城同級比保證年額、實際全部工時、交通、材料與追加責任，浮動按約定。",
+      "id": "faq-2"
+    },
+    {
+      "question": "會作曲就能進錄音室做音響嗎？",
+      "answer": "讀譜與聽感能帶過去。還要補音軌、監聽、錄音交接、聲音文件與現場責任分工，查雇主給見習與覆核的安排。",
+      "id": "faq-3"
+    },
+    {
+      "question": "音響與混音是不是同一份工作？",
+      "answer": "先看是場館現場、錄音室或後製。在現場要把現有空間和演出做順；混音重在安排已錄製音軌及交版本；母帶、輸出與發行還有別的驗收。職缺能兼任幾種，以交件定義和實際工時比較。",
+      "id": "faq-4"
+    },
+    {
+      "question": "音樂檔交給主辦就可以作宣傳嗎？",
+      "answer": "先查這份檔的用途及實際權利來源。譜、排練參考檔、正式錄音可有不同條件；影音宣傳還要查音樂與錄音的重製、公開傳輸等用途，再由權利方和製作窗口確認。",
+      "id": "faq-5"
+    },
+    {
+      "question": "2026 年 DAW 和 AI 能替哪一段做初稿？",
+      "answer": "數位音訊工作站可標音軌、輸出版本，工具可先做文字標記或自動化候選。人要覆聽聲部、意圖和監聽條件，核對輸出規格、適用版及使用權，最後依責任人完成驗收。",
+      "id": "faq-6"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "薪資調查及主要口徑",
+      "links": [
+        {
+          "label": "勞動部｜114 年職類別薪資調查統計說明",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/",
+          "note": "附錄看適用行業、全時在職與經常性月薪、全年所得定義。"
+        },
+        {
+          "label": "勞動部｜職類別薪資調查正式表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "全體工業及服務業全時受僱員工；114 年 7 月月薪與 113 年全年薪資所得。"
+        },
+        {
+          "label": "勞動部｜職類別薪資調查正式表 12",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435012.ods",
+          "note": "37,809 元及 46.3 萬元落在「影片及電視節目業；聲音錄製及音樂發行業」合併欄，同列含放映員。"
+        },
+        {
+          "label": "勞動部｜職類別薪資調查正式表 19",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435019.ods",
+          "note": "創作及藝術表演業子欄同職類三格皆「---」，樣本少未公布。該行業「專業人員」合列只作行業背景。"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "臺灣一手職涯資料和練習材料",
+      "links": [
+        {
+          "label": "全國法規資料庫｜著作權法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017",
+          "note": "分音樂、錄音、語文著作，查委託與重製、公開演出及公開傳輸。"
+        },
+        {
+          "label": "智慧財產局｜詞曲與錄音製作怎樣分",
+          "href": "https://www.tipo.gov.tw/tw/copyright/767-4897.html",
+          "note": "詞曲經紀、唱片製作與音樂、錄音的權利差異；若官網暫拒連，可對照同組著作權法。"
+        },
+        {
+          "label": "智慧財產局｜影音配樂的音樂及錄音授權",
+          "href": "https://www.tipo.gov.tw/tw/tipo1/424-86855.html",
+          "note": "案例分重製及公開傳輸兩類用途；若官網暫拒連，另見同組著作權法。"
+        },
+        {
+          "label": "智慧財產局｜電子郵件 1120105",
+          "href": "https://www.tipo.gov.tw/tw/copyright/692-16854.html",
+          "note": "短片清唱與使用原聲帶的不同重製授權；具體用途依實際權利核。"
+        },
+        {
+          "label": "影視及流行音樂產業局｜115 年臺灣原創流行音樂大獎公告",
+          "href": "https://file.moc.gov.tw/Download.ashx?n=5YWs5ZGKKOWgseWQjeacn%2BmWk%2BWPiuaWueW8jykucGRm&u=LzAwMS9VcGxvYWQvNTEwL3JlbGZpbGUvMTI5NDkvMjUxMjU0L2VhOGJiYTFiLTZlZGUtNGMyMy04ZTZlLWNlMGVmMzIzMWVjNi5wZGY%3D#page=1",
+          "note": "報名附件第 1 頁，WAV、歌詞、可選曲譜及引用授權。作業僅用公開規格，不報名。"
+        },
+        {
+          "label": "臺中國家歌劇院｜場地技術資料",
+          "href": "https://www.npac-ntt.org/venuehire/technical",
+          "note": "場地技術手冊、座位圖及展示廳平面圖。"
+        },
+        {
+          "label": "臺中國家歌劇院｜演出場地管理要點",
+          "href": "https://www.npac-ntt.org/dispUploadBox/PJ-/Ckeditor/20250910110010214.pdf#page=11",
+          "note": "114 年 9 月 5 日版第十九條，凸凸廳出入口及場地配置圖面。"
+        },
+        {
+          "label": "Apple 臺灣｜Logic Pro 技術規格",
+          "href": "https://support.apple.com/zh-tw/111899",
+          "note": "音訊、MIDI、記譜、音軌及輸出能力。"
+        },
+        {
+          "label": "勞動力發展署｜流行音樂音響專業人員職能基準",
+          "href": "https://icap.wda.gov.tw/File/datum/103013001v4.pdf#page=5",
+          "note": "APA3521-001v4，第 5–6 頁的排練、音效場景變化表、工作日誌與監聽；PDF 偶有連線逾時。"
+        },
+        {
+          "label": "勞動力發展署｜錄音工程師職能基準",
+          "href": "https://icap.wda.gov.tw/File/datum/107001001v3.pdf#page=1",
+          "note": "第 1 頁工作描述；錄音、混音與母帶職能，ATC3521-004v3。PDF 偶有連線逾時。"
+        },
+        {
+          "label": "智慧財產局｜錄音著作權利歸屬函釋",
+          "href": "https://www.tipo.gov.tw/tw/copyright/692-15110.html",
+          "note": "智著字第 10500002480 號，錄音著作實際創作者及聘任契約。"
+        }
+      ]
+    }
+  ]
+}

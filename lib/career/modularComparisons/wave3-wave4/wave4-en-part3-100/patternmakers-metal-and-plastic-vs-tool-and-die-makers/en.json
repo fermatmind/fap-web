@@ -1,0 +1,525 @@
+{
+  "pairId": "patternmakers-metal-and-plastic-vs-tool-and-die-makers",
+  "locale": "en",
+  "title": "Patternmakers vs. Tool and Die Makers: Shape the Mold or Maintain the Tool?",
+  "description": "Compare patternmaking and tool-and-die work through deliverables, inspection records, US training and a paper-only tolerance exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A shop is preparing a trial casting. One inspection record describes the pattern that will help form the mold; another describes the clearance of a separate trim die. A patternmaker builds or modifies the pattern and carries its documented dimensions to the molding team. A tool and die maker makes or repairs tooling such as dies, fixtures and gauges, then communicates its condition for review. Choose the pattern route if the form used to make a casting interests you. Choose tool and die if you want to work with a wider range of production tools and their fit. A single project can need both deliverables without making the two records interchangeable. In the pattern shop, sections of a foundry pattern or corebox may need to be laid out and assembled as a coherent mold-making form. In the toolroom, a jig, gauge or cutting tool has a different function: holding, checking or shaping work. The shop’s drawings and review process determine what must fit and what the next team receives.",
+    "roleA": {
+      "badgeTitle": "Patternmakers, Metal and Plastic",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Metal patternmaker, plastic patternmaker, pattern shop worker",
+      "keywords": "Pattern, mold, casting, dimensions"
+    },
+    "roleB": {
+      "badgeTitle": "Tool and Die Makers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Toolmaker, die maker, fixture specialist, trim die maker",
+      "keywords": "Die, fixture, gauge, inspection record"
+    },
+    "interviewBoundaryTitle": "Ask about the actual workpiece",
+    "interviewBoundaryQuestions": [
+      "Does the pattern shop support foundry molds, plastic tooling patterns or another product, and who reviews a revision?",
+      "Does the toolroom make new dies, support production with existing tools, or do both, and who accepts a repair record?"
+    ],
+    "riasecBoundaryNote": "Holland labels are the top three FermatMind interest dimensions. They describe interests rather than machining skill, workplace authorization or readiness to work on equipment."
+  },
+  "topology": {
+    "title": "Follow the casting and its tooling separately",
+    "summary": "A pattern and a trim die can support the same project at different stages. Each has its own drawing, inspection evidence and release decision.",
+    "ariaLabel": "Three pattern steps and three tool-and-die steps connect through a trial project.",
+    "leftZoneTitle": "Pattern and molding",
+    "leftSteps": [
+      {
+        "title": "Read the pattern assignment",
+        "detail": "Identify the pattern version, material and the drawing or model that defines the required features. A measurement from a different revision cannot establish the current requirement."
+      },
+      {
+        "title": "Prepare the pattern record",
+        "detail": "The assigned worker builds or modifies the pattern under shop procedures and records dimensions or other assigned checks for review. The record should identify the feature and its units."
+      },
+      {
+        "title": "Hand off to molding",
+        "detail": "The reviewer decides whether the pattern record supports the next step. A foundry question can return to the pattern shop with a specific feature, revision and observation."
+      }
+    ],
+    "centerZoneTitle": "Shared project",
+    "upperBridge": {
+      "title": "Trial casting",
+      "line1": "Pattern forms the mold",
+      "line2": "A separate tool may trim the result"
+    },
+    "lowerBridge": {
+      "title": "Two review records",
+      "line1": "Pattern inspection",
+      "line2": "Trim-die inspection"
+    },
+    "rightZoneTitle": "Toolroom and production",
+    "rightSteps": [
+      {
+        "title": "Identify the tool",
+        "detail": "Read the die, jig or fixture assignment and its applicable drawing. Identify whether the work concerns a new tool, a documented repair or production support."
+      },
+      {
+        "title": "Document the assigned check",
+        "detail": "Record the measurement, feature, units and drawing revision. A single clearance reading can identify a question without establishing the condition of every tool feature."
+      },
+      {
+        "title": "Send the tool record for review",
+        "detail": "The authorized lead decides whether the evidence supports the next status. Missing checks and unresolved deviations remain visible in the handoff."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the records and the work around them",
+    "summary": "Use the workpiece, reviewer and working conditions to separate two occupations that both require attention to dimensions.",
+    "roleAColumn": "Patternmaker",
+    "roleBColumn": "Tool and die maker",
+    "expandButtonLabel": "Show 3 more rows: inspection and release, training and entry, and employers and cycles",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core deliverable",
+        "roleA": "A pattern or model and a record of the features reviewed for its intended molding application. The object used to make a mold is not itself the final casting. A returned trial note can identify which pattern feature the team needs to investigate. A corebox is a separate mold-related output named in the occupational tasks; its work-order and assembly evidence must identify what was actually requested.",
+        "roleB": "A die, jig, fixture, gauge or tool and a record of its condition or inspection for the assigned work. A trim die can act on a casting after it is made. A repair note should identify the tool and revision rather than merely say that it is ready. A holding fixture and a checking gauge serve different functions. Record which tool is being reviewed and which feature or alignment the specification addresses.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Patterns can involve metal or plastic materials, drawings or models and dimensional inspection records. The actual equipment and materials vary by employer. Ask which pattern types and document systems the shop uses before assuming a particular machine or process. O*NET describes patternmakers checking dimensions with calipers, scales and micrometers, assembling pattern sections and making coreboxes to a work order. Milling machines and lathes appear in the occupation’s task descriptions; the exact setup and authorized operator remain site-specific.",
+        "roleB": "Toolroom work can involve machine tools, dies, fixtures and gauges, along with drawings and inspection records. O*NET lists CAD and CAM tools among possible software. A trainee should learn how the employer documents the assigned work and its review. O*NET describes using calipers, gauge blocks, micrometers and dial indicators to check dimensions, alignment or clearance. Conventional or CNC machine tools can produce parts for dies and fixtures, while the documented assembly and fit are reviewed against the assigned specification.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Work environment and trade-offs",
+        "roleA": "A pattern shop can involve standing, detailed work and coordination with a molding or foundry team. A trial can send a question back to the shop after a record was prepared. Ask about lifting, protective equipment and how rework is scheduled.",
+        "roleB": "Tool-and-die work may require close attention to tolerances, standing at equipment and responding to production deadlines. A repair assignment can interrupt a planned tool build. Ask how the shop assigns work and who handles urgent production requests.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "Shared project",
+        "roleA": "The patternmaker provides a pattern and its inspection evidence for the assigned mold-related work. The downstream team needs the correct feature and revision, not a measurement copied from an unrelated trim die.",
+        "roleB": "The tool-and-die maker supplies a separate tool record. If a clearance falls outside its stated range, the lead needs the reported value and missing checks before deciding the status. That result does not establish that the pattern is wrong.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Inspection and release",
+        "roleA": "The worker records the assigned observation. The shop’s designated reviewer decides whether the evidence is sufficient for the next stage. Ask whether a trainee can sign a measurement record and who approves a revision.",
+        "roleB": "The worker records the assigned tooling observation, but an individual reading is not approval of the entire tool. Ask who can accept an inspection record, authorize a repair plan and release the tool under the employer’s system.",
+        "defaultVisible": false
+      },
+      {
+        "id": "training",
+        "dimension": "Training and entry",
+        "roleA": "BLS identifies high school or equivalent and moderate-term on-the-job training as typical for metal and plastic patternmakers. Compare a paid shop training route, the kinds of patterns in the program and who checks work as responsibility increases.",
+        "roleB": "BLS identifies a postsecondary nondegree award and long-term on-the-job training as typical for tool and die makers. A paid apprenticeship is a possible route. Ask for the actual wage progression, instruction schedule and any program fees.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and cycles",
+        "roleA": "A patternmaker can support mold and model work in manufacturing. Ask which customers, materials and casting or molding processes the employer serves. The available sources do not establish how a particular foundry’s order cycle affects its staffing.",
+        "roleB": "A tool-and-die maker can work on new tools or support existing production equipment. Compare a toolroom’s mix of build and repair work, shift coverage and documented apprenticeship structure. The available evidence does not predict a specific employer’s order cycle.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two records arrive for one trial",
+    "summary": "In this desk-only simulation, a pattern record and a separate trim-die record carry different measurements and different limits. The assigned trial lead decides the next status for each.",
+    "triggerLabel": "What needs review: ",
+    "triggerBody": "The pattern length is inside its stated interval, while the trim-die clearance is above its stated upper limit. Other inspection evidence is missing from both records.",
+    "triggerCaveat": "The drawing values and work assignments in this case are simulated. No equipment is touched, measured, adjusted or energized. The designated trial lead is the simulated approver.",
+    "rows": [
+      {
+        "stage": "Pattern record",
+        "roleLabel": "Patternmaker",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated length reading is within the stated interval for the pattern record.",
+        "openGaps": "Calibration, geometric results and material condition are not included. A single reading cannot establish acceptance of the full pattern.",
+        "actionAndApproval": "The assigned patternmaker prepares an observation and identifies the missing checks. The trial lead decides the next record status; no approval has occurred."
+      },
+      {
+        "stage": "Tool record",
+        "roleLabel": "Tool and die maker",
+        "tone": "roleB",
+        "verifiedFacts": "The simulated die clearance is greater than the upper limit stated in the separate record.",
+        "openGaps": "The card does not provide a cause, calibration evidence, geometric results or material condition. It does not authorize a physical intervention.",
+        "actionAndApproval": "The assigned tool-and-die maker records the numerical deviation and keeps the record open for the trial lead. The lead decides the next status; no approval has occurred."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A complete paper handoff",
+    "recoveryAcceptanceCriteria": "The reviewer can identify the correct record, unit, reading and limit, locate the missing inspection evidence and document a decision for each workpiece. The simulation ends with that paper decision; it does not authorize any real operation.",
+    "defenseLayerNote": "Keep pattern and tool identifiers distinct. A passing result for one feature should not silently become acceptance of the entire part or the other record."
+  },
+  "payAndCerts": {
+    "title": "Wages, training and workplace safety",
+    "summary": "Use national employee distributions to orient your search, then compare paid training and the responsibilities in each written offer.",
+    "salaryHeading": "What the five wage points show",
+    "salaryBody": "The tool-and-die 10th percentile is above the patternmaker 10th percentile, but the two distributions overlap substantially: the patternmaker 90th percentile is above the tool-and-die 75th percentile. May 2025 national annual OEWS estimates for SOC 51-4062 are $42,460, $49,070, $58,000, $69,960 and $82,590 at the 10th, 25th, 50th, 75th and 90th percentiles. SOC 51-4111 estimates at the same points are $44,680, $51,490, $64,050, $78,770 and $92,680. The medians differ by $6,050. These distributions cover wage and salary employees, not self-employed earnings or a career path for one person. They exclude overtime premiums and employer benefits.\n\nA shop may offer hourly base pay, different rates during paid training and additional compensation under its written shift or overtime arrangements. Ask which hours are guaranteed, whether time in instruction is paid, and how a documented training progression relates to assignments. A pattern shop and a toolroom may value different product experience. Neither an occupation title nor one percentile establishes how a particular employer sets raises. If a school program or tools cost money, compare tuition after grants, fees, borrowing and unpaid time with the wages and schedule of a paid trainee or apprentice route.\n\nEstimate five years with the offers you can actually compare. For each route list the paid start date, first-year training pay, expected paid hours, benefits contributions and travel costs. Add the net cost of instruction or equipment, and treat a future raise or premium as a separate scenario unless it is guaranteed in writing. Compare positions in the same area and at a similar level; a paid apprenticeship can combine work and instruction while a school route can have a different timing of cash outflow. Check whether the training leads to reviewed work on patterns, dies, gauges or fixtures rather than only an indefinite support assignment.",
+    "certs": [
+      {
+        "name": "Education and paid training",
+        "officialScope": "BLS publishes typical entry education and on-the-job training for these detailed occupations. Those statistical benchmarks are not a universal license requirement.",
+        "workplaceBoundary": "A school credential, employer training or registered apprenticeship can document different learning routes. The employer defines assigned work and review responsibilities.",
+        "verificationTips": "Ask for tuition and fees, paid hours, wage progression, instruction schedule and the actual workpieces used in training."
+      },
+      {
+        "name": "California hazardous-energy control",
+        "officialScope": "California’s workplace rule addresses control of hazardous energy for specified cleaning, repair, servicing, setup and adjustment operations, subject to its conditions.",
+        "workplaceBoundary": "This is a workplace safety obligation, not a personal patternmaker or toolmaker license. The paper exercise does not authorize work on equipment.",
+        "verificationTips": "Ask the employer how it trains and assigns workers under its written program; follow the actual worksite rules.",
+        "officialLinks": [
+          {
+            "label": "California title 8 section 3314",
+            "href": "https://www.dir.ca.gov/title8/3314.html",
+            "note": "Control of hazardous energy and scope."
+          }
+        ]
+      },
+      {
+        "name": "Washington hazardous-energy control",
+        "officialScope": "Washington L&I describes a hazardous-energy control program under WAC 296-803, with specified scope and exceptions.",
+        "workplaceBoundary": "The workplace program and assigned training apply to covered work. They should not be described as a blanket occupational credential.",
+        "verificationTips": "Check the actual employer’s energy-control program and the work assignment with the responsible supervisor.",
+        "officialLinks": [
+          {
+            "label": "Washington L&I lockout/tagout",
+            "href": "https://lni.wa.gov/safety-health/safety-topics/topics/lock-out-tag-out",
+            "note": "State guidance on hazardous-energy control."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for a shop visit",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Workpieces",
+        "question": "Which patterns, dies or fixtures does a new hire encounter in the first months?"
+      },
+      {
+        "label": "Training",
+        "question": "Which instruction is paid, how is progression recorded and who reviews a trainee’s work?"
+      },
+      {
+        "label": "Review",
+        "question": "Who accepts an inspection record and what happens when required evidence is missing?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Assess the work and the conditions separately",
+    "summary": "Use the paper exercise to test the appeal of an inspection handoff. Then check the physical and schedule conditions at the actual employer.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "drawing",
+        "label": "Read a drawing reference",
+        "summary": "Identify a dimension, unit and revision in an illustrative drawing. Keep a simulated record tied to its own limits.",
+        "interviewQuestions": [
+          "How do trainees learn to identify the drawing revision for an assigned workpiece?"
+        ]
+      },
+      {
+        "id": "inspection",
+        "label": "Record an observation",
+        "summary": "Write the measurement and allowable range with units, then note what else is missing before a reviewer can decide.",
+        "interviewQuestions": [
+          "Who checks a trainee’s inspection record and how is a correction recorded?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Explain a discrepancy",
+        "summary": "Separate an observed value from a cause. Name the person who decides the next status rather than prescribing an unverified fix.",
+        "interviewQuestions": [
+          "How does a toolroom or pattern shop route a discrepancy from a trial?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "physical",
+        "label": "Physical work",
+        "summary": "Ask about standing, lifting and protective equipment for the actual role. The amount and support depend on the shop and assignment.",
+        "interviewQuestions": [
+          "What physical tasks are assigned to trainees and what assistance is available?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Production interruptions",
+        "summary": "A production question may change the order of a planned job. Compare how the team schedules urgent work and preserves an unfinished record.",
+        "interviewQuestions": [
+          "How are urgent repair requests assigned across shifts?"
+        ]
+      },
+      {
+        "id": "environment",
+        "label": "Shop environment",
+        "summary": "Visit the workplace if offered and learn how its safety program and training apply to assigned equipment. Do not infer safe conditions from a job title.",
+        "interviewQuestions": [
+          "What safety instruction precedes a trainee’s first equipment assignment?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which person reviews a trainee’s first inspection record?"
+    ],
+    "crossTrackNote": "Both roles can appeal to a reader who enjoys precise records. The workpiece and downstream decision are different.",
+    "offlinePrintHint": "Record a question about the workpiece and a separate question about the working conditions."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read two inspection notes without touching a machine",
+    "summary": "Choose one track. This five-minute exercise is a paper comparison of simulated inspection records. The public NIST drawing illustrates dimension-and-tolerance notation; it is not the drawing for either simulated part.",
+    "publicLinksHeading": "Public drawing: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "NIST GD&T illustrative drawing, PDF page 18",
+        "href": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=936463#page=18",
+        "note": "The example contains dimensional callouts and states units in millimeters. The tolerances below belong only to the simulated records."
+      }
+    ],
+    "factSummaryHeading": "Inspection card: ",
+    "factSummary": "A simulated pattern record specifies a reference length of 100.00 mm with an allowed range of 99.00–101.00 mm. Its recorded measurement is 100.00 mm. A separate trim-die inspection record specifies reference-face clearance of 0.20–0.30 mm; its recorded measurement is 0.35 mm. Neither record includes instrument calibration, geometric tolerance results, material condition or a completed review. The patternmaker is assigned the first note and the tool-and-die maker the second. In this simulation the trial lead alone approves each record’s next status. No approval has occurred.",
+    "taskA": {
+      "title": "Track A: Write the pattern note",
+      "instruction": "Compare the recorded length with its own limits. Name the missing evidence and the person who decides the next status."
+    },
+    "taskB": {
+      "title": "Track B: Write the tool note",
+      "instruction": "Compare the clearance with its own limits. State the excess above the upper limit, the open checks and who decides the next status."
+    },
+    "rubricTitle": "Check your paper handoff",
+    "rubricPassRule": "Choose one track. Meet both common checks and both checks for the selected track.",
+    "rubricItems": [
+      "Common: Separate the simulated measurements from the public drawing.",
+      "Common: Identify missing review evidence and leave approval open.",
+      "Track A: Compare 100.00 mm against 99.00–101.00 mm.",
+      "Track A: Submit the pattern note to the trial lead without declaring the whole part acceptable.",
+      "Track B: Compare 0.35 mm against 0.20–0.30 mm and calculate the excess.",
+      "Track B: Hold the die record for trial-lead review without prescribing a physical adjustment."
+    ],
+    "sampleAnswerALabel": "Pattern note: ",
+    "sampleAnswerA": "The simulated pattern length is 100.00 mm, inside its stated 99.00–101.00 mm interval. This single result does not establish that the complete pattern is acceptable: the card omits calibration, geometric results and material condition. The dimensions belong to the simulated record, not the NIST drawing. I would submit this observation and the missing-check list to the trial lead, who decides the next record status. The lead has not approved anything in the scenario.",
+    "sampleAnswerBLabel": "Tool note: ",
+    "sampleAnswerB": "The simulated clearance is 0.35 mm against an allowed 0.20–0.30 mm, exceeding the upper limit by 0.05 mm. Hold the record for the trial lead’s decision. Calibration, geometric results and material condition are not included, so this comparison does not diagnose a cause. The numbers are from the simulated record rather than the NIST drawing. No approval has occurred. The exercise is paper only; I would not prescribe an adjustment or operate equipment."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Portfolio exercise",
+    "title": "Build a paper inspection portfolio",
+    "summary": "Choose one track. Use the public NIST illustrated drawing and O*NET occupation task lists with invented records. All work is paper or screen analysis. No measuring, machining, setup, equipment operation or physical trial is needed.",
+    "tracks": [
+      {
+        "id": "pattern",
+        "title": "Create a pattern handoff packet",
+        "badge": "Pattern work",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the NIST illustrative drawing and O*NET patternmaker task list. Create a paper glossary explaining a pattern, corebox and dimensional callout, with each definition tied to its source."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Sketch a clearly labeled conceptual handoff diagram showing a simulated pattern, mold cavity and resulting casting. Label it as a nontechnical illustration, not a construction drawing or machine instruction."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a mock work-order interpretation sheet that distinguishes an assigned pattern section, its source revision and a separate corebox question. Mark every unstated detail as unknown."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a reviewer-facing comparison of two hypothetical pattern records: one with an identified revision and one missing it. Include a source reference, missing-evidence note and the person who must decide next status."
+          }
+        ]
+      },
+      {
+        "id": "tool",
+        "title": "Create a tool-record review packet",
+        "badge": "Toolroom",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET tool-and-die tasks and the NIST illustration. Build a paper glossary distinguishing a die, holding fixture, checking gauge and a dimensional callout, with links back to the source."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draw a conceptual information-flow map for an invented fixture project from work order to review. Use labels only; do not design, build or operate a fixture."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Produce a mock inspection planning table matching three invented features to the kind of evidence a reviewer would request, such as dimension, alignment or clearance. Leave measurement values and methods unspecified."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a separate reviewer-facing status comparison for two invented tool records: one has a drawing revision but lacks the review decision; one lacks both. Identify what the lead must receive before deciding."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose a useful next step",
+    "summary": "Pick the tool that answers the question you still have.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Patternmakers, Metal and Plastic",
+        "href": "/en/career/jobs/patternmakers-metal-and-plastic"
+      },
+      {
+        "label": "Tool and Die Makers",
+        "href": "/en/career/jobs/tool-and-die-makers"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore activities you want to try.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on preferred work conditions.",
+        "purposeHint": "Use when the work environment matters.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Compare an adjacent occupation.",
+        "purposeHint": "Use when another workpiece interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Save questions for a shop conversation.",
+        "purposeHint": "Use before an interview or visit.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between patternmaking and tool and die work?",
+      "answer": "A patternmaker’s output can help form a mold for a casting. A tool and die maker works on production tooling such as dies, fixtures and gauges. A project can use both at different stages, so ask which workpiece and review record belong to the job."
+    },
+    {
+      "id": "switch",
+      "question": "Can a patternmaker move into tool and die work?",
+      "answer": "Dimensional records and drawing familiarity can transfer. A transition also requires learning the receiving shop’s tooling, inspection and training process. Bring a simulated source-linked record and ask how the employer reviews new work."
+    },
+    {
+      "id": "pay",
+      "question": "How can I compare pay across two shop offers?",
+      "answer": "Separate guaranteed base pay, paid training and hours from potential overtime or premiums. Ask which reviewed duties lead to the next grade and how wage progression is documented. Avoid treating indefinite material handling as proof of a path into pattern or tool work; ask to see the actual training assignments. Compare offers in the same area and at a similar level, including benefits, fees, commute and schedule."
+    },
+    {
+      "id": "credential",
+      "question": "Does either job require a state safety license?",
+      "answer": "Workplace energy-control rules and an individual occupational credential are different things. California and Washington regulate covered workplace activities and training through their safety rules. Ask the actual employer what training and assignment controls apply instead of inferring a universal license from these examples."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "CAD or CAM software can support drawing and manufacturing documentation, and a document tool can flag differences between revisions. A suggested change or extracted dimension can still be wrong. The assigned worker and authorized reviewer must check the correct drawing, evidence and shop process; the tool does not approve a record."
+    },
+    {
+      "id": "sample",
+      "question": "What is a safe interview sample?",
+      "answer": "Bring a paper-only simulated inspection note showing a unit, range, reading, unknowns and reviewer. Keep it separate from any actual shop record. Be ready to explain why one in-range dimension does not establish that every required check passed."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET patternmaker",
+          "href": "https://www.onetonline.org/link/details/51-4062.00",
+          "note": "Tasks and occupation scope."
+        },
+        {
+          "label": "O*NET tool and die maker",
+          "href": "https://www.onetonline.org/link/details/51-4111.00",
+          "note": "Tasks and occupation scope."
+        },
+        {
+          "label": "Patternmaker national wages",
+          "href": "https://www.onetonline.org/link/localwages/51-4062.00",
+          "note": "BLS 2025 national percentiles."
+        },
+        {
+          "label": "Tool and die national wages",
+          "href": "https://www.onetonline.org/link/localwages/51-4111.00",
+          "note": "BLS 2025 national percentiles."
+        },
+        {
+          "label": "BLS training table",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Entry education and training."
+        }
+      ]
+    },
+    {
+      "id": "references",
+      "title": "Public drawing and state guidance",
+      "links": [
+        {
+          "label": "NIST GD&T illustrative drawing",
+          "href": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=936463#page=18",
+          "note": "PDF page 18, illustrative drawing."
+        },
+        {
+          "label": "California section 3314",
+          "href": "https://www.dir.ca.gov/title8/3314.html",
+          "note": "Hazardous-energy control scope."
+        },
+        {
+          "label": "Washington lockout/tagout",
+          "href": "https://lni.wa.gov/safety-health/safety-topics/topics/lock-out-tag-out",
+          "note": "WAC 296-803 guidance."
+        }
+      ]
+    }
+  ]
+}

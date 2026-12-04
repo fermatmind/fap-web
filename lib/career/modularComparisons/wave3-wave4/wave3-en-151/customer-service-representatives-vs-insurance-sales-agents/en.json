@@ -1,0 +1,580 @@
+{
+  "pairId": "customer-service-representatives-vs-insurance-sales-agents",
+  "locale": "en",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "title": "Customer Service Representative vs. Insurance Sales Agent: Update the Account or Handle Coverage?",
+  "shortTitle": "Customer Service Representative vs. Insurance Sales Agent",
+  "description": "Compare customer service and insurance sales. Learn how account updates and coverage requests differ, then check U.S. pay, licensing and work conditions.",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A caller wants mail sent to a new address. Then they ask if that means their new home is covered. A customer service representative can document and complete the permitted account change. An insurance sales agent with the relevant authority can handle the insurance question and route a policy change where needed. The difference matters even in the same contact center. Service work rewards accurate records, useful explanations and reliable escalation. Insurance sales adds regulated conversations, product and carrier knowledge, and the responsibility to follow submissions through their actual status. If you are deciding between the jobs, pay attention to what the employer asks you to own after the first call. A resolved billing ticket, a new insurance submission and a change the carrier has issued are three different outcomes.",
+    "roleA": {
+      "badgeTitle": "Customer service representative",
+      "riasecLabel": "Holland CES",
+      "aliases": "Customer care representative and customer service specialist can describe service or support seats. Look for an explicit list of permitted account actions.",
+      "keywords": "CRM case, identity verification, mail contact, escalation queue"
+    },
+    "roleB": {
+      "badgeTitle": "Insurance sales agent",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Producer is a defined licensing term in New York. Agent and broker can have different recognized roles, and a local job may include account service.",
+      "keywords": "Risk location, declarations page, endorsement, producer license"
+    },
+    "interviewBoundaryTitle": "Ask what is yours to resolve",
+    "interviewBoundaryQuestions": [
+      "Which address, refund or billing actions can I complete under the script, and when does my supervisor have to approve the change?",
+      "Which lines or carriers are part of this role, and who can confirm in writing that a requested policy change has taken effect?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe the activities that may interest you. They cannot establish skill, licensing or authority to make a change for a customer."
+  },
+  "topology": {
+    "title": "One call, two separate records",
+    "summary": "The customer may see one request. An employer can use a customer record for communications and a distinct policy record for insured interests. The people who own each step need enough context to act within their roles and report a status the next person can verify.",
+    "ariaLabel": "Three service steps and three insurance steps joined by the contact update and coverage request",
+    "leftZoneTitle": "Customer account service",
+    "leftSteps": [
+      {
+        "title": "Identify the request",
+        "detail": "Follow the employer's identity verification procedure. Clarify whether contact details, billing or the insured property is changing and record the caller's words without treating an assumption as a fact."
+      },
+      {
+        "title": "Complete what you own",
+        "detail": "Update the permitted contact field within the account workflow. Record which field changed and preserve the existing policy reference if the coverage question requires separate review."
+      },
+      {
+        "title": "Hand off the second request",
+        "detail": "Pass the coverage question to the assigned licensed queue. Tell the customer what verifiable action is complete and where to expect confirmation about the open matter."
+      }
+    ],
+    "centerZoneTitle": "The customer's two requests",
+    "upperBridge": {
+      "title": "Service to licensed queue",
+      "line1": "Verified account action and time",
+      "line2": "Open coverage question and current policy reference"
+    },
+    "lowerBridge": {
+      "title": "Licensed queue to service",
+      "line1": "Carrier status and source document",
+      "line2": "Approved language or next responsible contact"
+    },
+    "rightZoneTitle": "Licensed insurance activity",
+    "rightSteps": [
+      {
+        "title": "Read the policy context",
+        "detail": "Verify which policy and location the customer means. Keep existing declarations and endorsements distinct from a quote or a requested change."
+      },
+      {
+        "title": "Use the authorized route",
+        "detail": "Discuss or submit the request within the producer's line, state and employer scope. Follow the insurer's intake and underwriting path for changes requiring action by the carrier."
+      },
+      {
+        "title": "Explain the outcome",
+        "detail": "Refer to the written confirmation or current policy document for effective information. Carry a missing item or unanswered underwriting question forward with a named owner."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What the job actually asks you to do",
+    "summary": "Compare general customer service, specialized insurance service and licensed agency sales. A shared desk or shared job title can hide different authority. Identify the facts one person verifies, which records they can change and which changes must be approved elsewhere.",
+    "roleAColumn": "Customer service representative",
+    "roleBColumn": "Insurance sales agent",
+    "expandButtonLabel": "Show 3 more rows: training and entry, decision authority, and yearly work cycles",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "artifact",
+        "dimension": "Core deliverable",
+        "roleA": "A CRM case with the request, verification status, account action and resolution or escalation. A colleague starting the next shift can see what has happened and which question the customer still needs answered.",
+        "roleB": "A documented insurance conversation or submission, plus follow-up on the carrier response. The record distinguishes requested changes, explanations, quotes, policy terms and the written outcome used to confirm an effective change.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "Where you work",
+        "roleA": "General contact centers may handle account access, orders, complaints and billing. An insurance service desk can have specialized tasks and limits. Compare the requests your assigned queue receives and the decisions the role can finish.",
+        "roleB": "An insurance carrier office, independent agency or other licensed business may assign sales and service separately or put both tasks in the same position. The products authorized, the states served and the carrier relationships shape the work you can take on.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records",
+        "roleA": "A CRM case, account form, verification procedure, knowledge base and escalation queue help turn a conversation into documented action. A useful case note distinguishes text the customer said, fields the employee verified and changes the system confirmed.",
+        "roleB": "The agency system can hold quote or application details and carrier correspondence. The work uses declarations and policy endorsements as well as a calendar for renewals. Know which document is authoritative and where its date or version is shown.",
+        "defaultVisible": true
+      },
+      {
+        "id": "quality",
+        "dimension": "What counts as complete",
+        "roleA": "The authorized change is recorded in the correct field and a next owner is identified for any open issue. A customer can be told what changed without implying that every question raised on the call was resolved.",
+        "roleB": "The customer knows whether the insurer has received the request, asked for more evidence, quoted a change or issued it. A written policy record and effective information are important when explaining what has been completed.",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "Work environment and costs",
+        "roleA": "Calls or chats can arrive back to back. A representative may face unhappy customers, variable shifts or queue targets while keeping records accurate. Ask what happens to your time measure when a specialist has to take over an unresolved case.",
+        "roleB": "Customer conversations, documentation, training and carrier follow-up can compete with prospecting and renewals. Sales outcomes and timing of payment can affect cash flow. Identify how leads are assigned and what service work remains yours after a new policy is issued.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Training and entry",
+        "roleA": "BLS lists high school education or equivalent and on-the-job training as typical. Employer training can cover support systems, policies and escalation. Insurance account duties may trigger additional requirements for that specific role.",
+        "roleB": "BLS describes high school as typical entry education and notes that employer preferences can vary. State and line authority, examinations or other licensing and carrier onboarding are separate from the education on a résumé.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Decision authority",
+        "roleA": "Work within the changes the employer authorizes and the law permits. A service workflow can permit a contact update and require transfer of a question about selling, solicitation or negotiation. Confirm the boundary of the actual role and employer.",
+        "roleB": "A producer's scope depends on current state or line licensing and, where required, appointment or authority to act for the carrier. Changing coverage and handling claims may have other decision owners. An insurance sales title alone confers no binding authority.",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "What changes over a year",
+        "roleA": "Volumes can follow billing cycles, seasonal demand or a product event. Career progression can go into a specialized queue, quality review, training or supervision. Ask which work gives a new employee exposure to a complete case.",
+        "roleB": "Customer acquisition, new business and renewals give the agency distinct work cycles. Progression can change the size of the book of business, licensed lines or responsibility for retention or servicing. Confirm which of those duties the job actually pays you to own.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An address update and a question that stays open",
+    "summary": "A caller asks for mail to be sent to a different location and asks whether the policy now includes a different property. The contact and policy records do not match. In this simulated workflow the employer assigns different people and permissions to those actions.",
+    "triggerLabel": "What the caller asks: ",
+    "triggerBody": "The account record has one mailing address, and the declarations page lists the current insured location. The caller requests a new mailing address and asks about what happens to the policy if the location also changes. The service system can record the contact request separately from the insurance question.",
+    "triggerCaveat": "This example uses practice fields and assigned roles. A real employer's identity verification and account permissions determine how staff act. Policy changes follow the insurer's own delegated authority and documents.",
+    "rows": [
+      {
+        "stage": "Service record",
+        "roleLabel": "Customer service representative",
+        "tone": "roleA",
+        "verifiedFacts": "The caller passes the prescribed check in the scenario. The employer authorizes the representative to update the mail contact field.",
+        "openGaps": "The account record does not answer whether another property is insured or when a policy change could take effect.",
+        "actionAndApproval": "Complete the permitted contact update and log its field and time. Send the location question and policy reference to the licensed queue and keep the insurance status open."
+      },
+      {
+        "stage": "Policy clarification",
+        "roleLabel": "Insurance sales agent",
+        "tone": "roleB",
+        "verifiedFacts": "The declarations page and current case show different purposes for the two address fields. The new location was requested but no issued change has been supplied.",
+        "openGaps": "The carrier needs to respond to the policy request. The available account update does not establish an effective date for coverage.",
+        "actionAndApproval": "The agent authorized for the assignment routes the request. The insurer or designated delegate acts under its own authority and can provide the recorded outcome or ask for more information."
+      }
+    ],
+    "recoveryAcceptanceTitle": "How the two records close",
+    "recoveryAcceptanceCriteria": "The CRM shows the mailing field was updated and identifies the outstanding insurance request. The assigned insurer workflow records any written coverage action and date. The licensed recipient communicates only the confirmed status and records where the approved evidence can be found. A requested policy action awaiting carrier response stays open even if the mailing ticket is complete.",
+    "defenseLayerNote": "Keep the displayed mailing information separate from the insured location in the current policy documents. If a carrier changes its answer or asks for different information, reopen the appropriate insurance record and preserve the earlier status."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay and who needs a producer license",
+    "summary": "Employee wage distributions compare the broad occupations. Actual offers can pay for different workloads, schedules, sales outcomes and training periods. Check the activity and authority in the posting before using a wage row as evidence for one specific employer.",
+    "salaryHeading": "May 2025 national employee wages",
+    "salaryBody": "The national 90th percentile for customer service representatives is slightly higher than the median for insurance sales agents, even though the service median is lower. U.S. May 2025 OEWS annual percentiles (10th, 25th, 50th, 75th, 90th) were $31,750, $36,870, $44,770, $51,780 and $63,590 for Customer Service Representatives, SOC 43-4051, and $37,330, $46,870, $62,280, $96,950 and $138,140 for Insurance Sales Agents, SOC 41-3021. These are exact detailed occupations in the same market, period and dollars per year. The median difference is $17,510 nationally. The same detailed-occupation median order is $49,560 and $76,120 in California and $48,000 and $78,110 in New York. OEWS covers straight-time gross wages of employees, includes qualifying sales commissions and excludes overtime premiums, employer benefits and self-employment earnings. Neither federal occupation profile makes a degree the typical entry credential. Over five years weigh net tuition and foregone earnings if you consider one anyway, versus paid entry training, licensing costs and how long it takes to reach the next paid milestone.\n\nA service role can use an hourly wage or salary. Employer scheduling, overtime and any performance pay can change take-home income from the nominal wage. BLS identifies salary or commission arrangements, including base plus commission or bonus, in insurance sales. The agency agreement determines renewal credit, any commission reversals and how milestones are measured. If an offer contains both service and sales expectations, identify whether it pays for the service hours separate from the sales result.\n\nBring both offers to one market, level and twelve-month time basis. Compare cash guarantees, written variable pay, scheduled work, paid onboarding, leave, benefits and reimbursable expenses on separate lines. Put licensing costs, lead costs or schedule premiums in their own column. Check how commissions are paid and what happens if a policy cancels. For a role with paid onboarding, put the licensing and carrier authorization dates on the calendar alongside expected first earnings. Compare an ordinary year and a low-variable year.",
+    "certs": [
+      {
+        "name": "General service and insurance transactions",
+        "officialScope": "General customer service covers multiple industries, and its title does not establish an insurance license requirement or authority. Regulated activities are determined from state law, line and function.",
+        "workplaceBoundary": "A contact update can be separate from handling a request to buy or change an insurance product. Insurance-desk license requirements must be checked for the specific duties.",
+        "verificationTips": "Ask which tasks are covered by scripts and permissions, who receives escalations and what state regulator resource the employer uses."
+      },
+      {
+        "name": "California Fire and Casualty Broker-Agent",
+        "officialScope": "California specifies what its property and casualty broker-agent authorities allow and how an individual qualifies for them.",
+        "workplaceBoundary": "Look separately at line, state authority and the carrier's own appointments or delegation. Terms discussions and binding authority can involve distinct requirements.",
+        "verificationTips": "Check the California Department of Insurance line description and license status, then ask which carriers and activities the position actually covers."
+      },
+      {
+        "name": "New York producer licensing",
+        "officialScope": "New York's Insurance Law defines producer activities and requires authority by an in-force license when acting in that capacity, subject to defined exceptions.",
+        "workplaceBoundary": "Staff taking factual service requests can have a different scope from a person selling, soliciting or negotiating insurance. The insurance context and the activity determine which rule applies.",
+        "verificationTips": "Review New York producer definitions and license rule and confirm employer-specific scope before treating a service or agent title as evidence of authority."
+      }
+    ],
+    "interviewChecklistTitle": "Ask what counts in your first review",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Service handoff",
+        "question": "Which case fields do I own and which questions go to a licensed or supervisor queue?"
+      },
+      {
+        "label": "Insurance authority",
+        "question": "Which states, lines and carriers will the employer authorize me to work with after credentials are active?"
+      },
+      {
+        "label": "Earnings terms",
+        "question": "Can I see which hours are guaranteed and which new business, renewals or cancellations change what is paid?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "One address call in five minutes",
+    "summary": "Choose Track A or Track B. Use the public reference links or the desk card to write a brief case note. Separate the two requested changes, name the owner and keep the paper record honest about what has happened so far.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "publicLinks": [
+      {
+        "label": "California DOI residential insurance guide, declarations and endorsements",
+        "href": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/03-res/res-ins-guide.cfm"
+      },
+      {
+        "label": "New York insurance producer definitions",
+        "href": "https://www.nysenate.gov/legislation/laws/ISC/2101"
+      }
+    ],
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Case inputs: ",
+    "factSummary": "Practice case C-12 has two requests: change the mailing field from M1 to M2, and ask whether location R2 is insured. The caller passes the employer's prescribed identity check. The current declarations list R1. The file has no issued document naming R2. The service representative has permission to update the mailing field and escalate. For Track B, the service team has already recorded its completed mailing update to M2.\n\nA licensed producer on the assigned line can route the unconfirmed location request. In this practice case only the carrier's designated underwriter can authorize a change. Its confirmed effective status must come from written evidence. There are two requested actions and no real names, addresses or policy numbers.",
+    "factSummarySegments": [
+      {
+        "text": "Practice case C-12 has two requests: change the mailing field from M1 to M2, and ask whether location R2 is insured. The caller passes the employer's prescribed identity check. The current declarations list R1. The file has no issued document naming R2. The service representative has permission to update the mailing field and escalate. For Track B, the service team has already recorded its completed mailing update to M2.\n\nA licensed producer on the assigned line can route the unconfirmed location request. In this practice case only the carrier's designated underwriter can authorize a change. Its confirmed effective status must come from written evidence. There are two requested actions and no real names, addresses or policy numbers."
+      }
+    ],
+    "taskA": {
+      "title": "Write the service case note",
+      "instruction": "Record the outcome of the authorized address update and the open coverage request. Give the next queue, the name of the approval role and the evidence needed to report a confirmed insurance change."
+    },
+    "taskB": {
+      "title": "Write the producer status note",
+      "instruction": "Describe the current declarations, route the R2 question to the named decision owner and explain what you can report about the mailing status. Record which action is pending and what evidence would close it."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass by meeting both common checks and the two checks for your selected track.",
+    "rubricItems": [
+      "Common: Keep M2 as a mailing field and R2 as an unresolved insured-location request.",
+      "Common: Name the carrier's designated underwriter and require written effective evidence.",
+      "Track A: Record that verification passed and the permitted mailing update is complete.",
+      "Track A: Route the coverage question to the licensed queue without asserting a policy outcome.",
+      "Track B: Record R1 as the location on the current declarations and no issued R2 document.",
+      "Track B: Route the R2 question to the carrier and record pending status after the mailing update."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Case C-12 passed the employer's identity check. The authorized mailing update is complete: use M2 in the mailing field. The R2 insured-location question remains open. The current declarations still list R1, and there is no issued document naming R2. Route the question to the licensed queue and record the existing policy reference there. The carrier's designated underwriter owns approval in this practice case. Communicate an effective change only once written evidence confirms it.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The service note records a completed mailing update to M2. The current declarations still list R1, and no issued document names R2. Record the R2 request as pending and send the question to the carrier's designated underwriter. That underwriter decides whether to authorize a change in this case. Hold any effective-date answer until the carrier returns written evidence that confirms it. In the meantime, tell the service team which owner has the request so it can report an accurate status."
+  },
+  "checklist": {
+    "title": "Can you handle the work after the first call?",
+    "summary": "Assess what you can already demonstrate and what working conditions you need to check. A strengths list helps you choose a practice task. It gives limited information about what a late shift or a variable pay month is like.",
+    "skillsHeading": "Skills to demonstrate",
+    "skillsOptions": [
+      {
+        "id": "capture",
+        "track": "roleA",
+        "label": "Record the right facts",
+        "summary": "Use the case note to distinguish the caller's request from the employer's authorized action and the recorded outcome.",
+        "interviewQuestions": [
+          "Which case fields must I finish before an escalation?"
+        ]
+      },
+      {
+        "id": "service-explain",
+        "track": "roleA",
+        "label": "Communicate a partial resolution",
+        "summary": "Tell a caller which action is complete and what remains open using language they can repeat accurately.",
+        "interviewQuestions": [
+          "What can I tell the customer if a specialist has to respond later?"
+        ]
+      },
+      {
+        "id": "escalate",
+        "track": "roleA",
+        "label": "Send a usable handoff",
+        "summary": "Include the relevant record, open issue and expected next owner without duplicating sensitive details unnecessarily.",
+        "interviewQuestions": [
+          "What information does the next queue need before it will accept the case?"
+        ]
+      },
+      {
+        "id": "documents",
+        "track": "roleB",
+        "label": "Identify the authoritative document",
+        "summary": "Differentiate a declarations page, a quote and an issued endorsement, then name the document you still need.",
+        "interviewQuestions": [
+          "Where do I check when an issued change takes effect?"
+        ]
+      },
+      {
+        "id": "producer-explain",
+        "track": "roleB",
+        "label": "Discuss the exact request",
+        "summary": "Ask which location or insured property is at issue and record what the transaction actually calls for in a way underwriting can verify.",
+        "interviewQuestions": [
+          "Which questions need a carrier decision before someone can respond?"
+        ]
+      },
+      {
+        "id": "follow-up",
+        "track": "roleB",
+        "label": "Track from submission to decision",
+        "summary": "Keep a dated trail of requests, responses, policy documents and the assigned next step.",
+        "interviewQuestions": [
+          "What status is recorded after an insurer asks for another document?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "queues",
+        "track": "roleA",
+        "label": "Calls and queue expectations",
+        "summary": "See how the employer handles a run of long customer calls, partial resolutions and late handoffs.",
+        "interviewQuestions": [
+          "How do you evaluate cases that must go to a different team?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "track": "roleA",
+        "label": "Shift predictability",
+        "summary": "Compare how far in advance hours are set, what shifts new employees cover and whether support is available after hours.",
+        "interviewQuestions": [
+          "What would my actual shift rotation and escalation coverage look like?"
+        ]
+      },
+      {
+        "id": "emotions",
+        "track": "roleA",
+        "label": "Customer tension",
+        "summary": "Consider how often the actual queue handles refunds, repeat contacts and uncertain outcomes. Check the support available for difficult cases.",
+        "interviewQuestions": [
+          "What can I do when policy or product limits frustrate a caller?"
+        ]
+      },
+      {
+        "id": "licensing",
+        "track": "roleB",
+        "label": "Time and expense before production",
+        "summary": "Clarify who pays for exam preparation, when paid work starts and which activities are permitted at each stage.",
+        "interviewQuestions": [
+          "Which tasks can I do after onboarding but before carrier authorization?"
+        ]
+      },
+      {
+        "id": "variable",
+        "track": "roleB",
+        "label": "Variable cash flow",
+        "summary": "Read the terms that govern sales and renewal income, and see which parts change if production is low.",
+        "interviewQuestions": [
+          "Where are renewal and chargeback rules written?"
+        ]
+      },
+      {
+        "id": "account-load",
+        "track": "roleB",
+        "label": "Sales and service split",
+        "summary": "A slower carrier response can compete with lead work and renewals. Understand which part of the account you own after the sale.",
+        "interviewQuestions": [
+          "Who handles existing policy requests during an acquisition push?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which request can I close myself, and who owns a question that stays open?"
+    ],
+    "crossTrackNote": "Choose a skill as a work sample. Use a separate list for schedule, authority and compensation questions for the employer.",
+    "offlinePrintHint": "Save your own notes before leaving or print this checklist."
+  },
+  "tools": {
+    "title": "Choose the tool for an open decision",
+    "summary": "Explore interest, test your work-style preferences, compare another position or record a specific interview question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Compare your favorite kinds of activity across the six Holland interest areas.",
+        "purposeHint": "Use it when choosing what to explore first.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career and Work Style Test",
+        "description": "Reflect on tasks, work habits and conditions you would accept in a real role.",
+        "purposeHint": "Use it when work conditions are the sticking point.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two occupations",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Put two occupation profiles side by side when a third role enters your shortlist.",
+        "purposeHint": "Use it for one more comparison.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Worksheet",
+        "meta": "Interview prep",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Record which evidence you still need and turn it into one question for an employer.",
+        "purposeHint": "Use it to investigate a specific role.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Explore the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Customer Service Representatives",
+        "href": "/en/career/jobs/customer-service-representatives"
+      },
+      {
+        "label": "Insurance Sales Agents",
+        "href": "/en/career/jobs/insurance-sales-agents"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "license",
+      "question": "Does a customer service representative need an insurance license?",
+      "answer": "The actual duties determine the answer. General customer service spans many industries. Work at an insurance desk can involve clerical service, authorized policy support or licensed producer activity. Check the duties against the state's rules, including which actions count as sale, solicitation or negotiation. Ask who owns each activity instead of inferring authorization from the title on a vacancy."
+    },
+    {
+      "id": "pay-structure",
+      "question": "What part of the pay is guaranteed in each job?",
+      "answer": "Read the written guarantee first. A service offer may pay by scheduled hour or salary. An insurance sales offer may include salary, production pay, renewal commissions or a bonus, depending on the agreement. Record when the cash is payable and what can change after cancellation. The BLS employee wage row summarizes pay outcomes and cannot reveal the guarantee in a specific plan."
+    },
+    {
+      "id": "pay-level",
+      "question": "What changes when I qualify for a higher level?",
+      "answer": "Look for duties the employer's own job levels or pay plan actually recognize. A service team might pay differently for more complex queues, supervision or quality work. An agency might set different terms for authorized products, account ownership or renewal responsibilities. Check the next role's scope and compensation together."
+    },
+    {
+      "id": "pay-scope",
+      "question": "How can an entry posting teach me more than routing calls or forwarding leads?",
+      "answer": "Find out whether you get to see a full case or submission. A service seat should give you enough supervised practice to document, resolve or escalate a meaningful request. An agency seat should say whether you will learn the product and carrier workflow after authorization or mainly transfer prospects. Identify what training and feedback accompany the advertised work."
+    },
+    {
+      "id": "pay-offer",
+      "question": "How should I compare an hourly service offer with an agency offer?",
+      "answer": "Use one city, seniority level and full year. Compare guaranteed pay, paid hours, leave, benefits, licensing costs and lead expenses on separate lines. Add variable pay only with the written payment and cancellation terms visible. Test how the agency offer looks if commission starts later than planned or fewer policies remain active."
+    },
+    {
+      "id": "ai-2026",
+      "question": "Can AI close a service or insurance request in 2026?",
+      "answer": "Microsoft Dynamics 365 Customer Service can generate a summary of case context under the organization's configuration. A representative should check the summary against the underlying case, particularly which field changed and whether the second request remains open. In insurance, New York DFS addresses insurer governance for AI in underwriting and pricing. A generated account summary leaves policy authority, current contract terms and any carrier confirmation to the appropriate workflow."
+    },
+    {
+      "id": "mailing",
+      "question": "Will updating my mail contact also update the insured location?",
+      "answer": "Those actions can use different records and review paths. A completed contact update tells you where communications go under that employer's workflow. The applicable policy evidence and authorized insurer response address whether an insured location changed and when. A useful representative or producer can tell you which status is confirmed and which owner has the remaining question."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "tasks",
+      "title": "U.S. roles and customer records",
+      "links": [
+        {
+          "label": "O*NET Customer Service Representatives, Tasks and change of address records",
+          "href": "https://www.onetonline.org/link/summary/43-4051.00"
+        },
+        {
+          "label": "O*NET Insurance Sales Agents, Tasks and policy explanations",
+          "href": "https://www.onetonline.org/link/summary/41-3021.00"
+        },
+        {
+          "label": "BLS Customer Service Representatives, duties, training and work environment",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm"
+        },
+        {
+          "label": "BLS Insurance Sales Agents, pay and entry education",
+          "href": "https://www.bls.gov/ooh/sales/insurance-sales-agents.htm"
+        },
+        {
+          "label": "Microsoft Learn, Dynamics Copilot case summaries",
+          "href": "https://learn.microsoft.com/en-us/dynamics365/customer-service/use/copilot-use-summary"
+        },
+        {
+          "label": "Microsoft Learn, Customer Service responsible AI FAQ",
+          "href": "https://learn.microsoft.com/en-us/dynamics365/customer-service/faq-copilot-for-customer-service"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Insurance authority and policy artifacts",
+      "links": [
+        {
+          "label": "California residential insurance guide, glossary entries for declarations and endorsement",
+          "href": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/03-res/res-ins-guide.cfm"
+        },
+        {
+          "label": "California Fire and Casualty Broker-Agent license requirements",
+          "href": "https://www.insurance.ca.gov/0200-industry/0050-renew-license/0200-requirements/property/fire-casualty.cfm"
+        },
+        {
+          "label": "California DOI lines of insurance",
+          "href": "https://www.insurance.ca.gov/0200-industry/0050-renew-license/0200-requirements/property/lines-of-ins.cfm"
+        },
+        {
+          "label": "New York Insurance Law, producer definitions",
+          "href": "https://www.nysenate.gov/legislation/laws/ISC/2101"
+        },
+        {
+          "label": "New York Insurance Law, in-force license requirement",
+          "href": "https://www.nysenate.gov/legislation/laws/ISC/2102"
+        },
+        {
+          "label": "New York DFS Circular Letter No. 7, insurer AI underwriting and pricing governance",
+          "href": "https://www.dfs.ny.gov/industry-guidance/circular-letters/cl2024-07"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 employee annual wages",
+      "links": [
+        {
+          "label": "BLS OEWS technical notes, Concepts",
+          "href": "https://www.bls.gov/oes/current/oes_tec.htm"
+        },
+        {
+          "label": "Customer service representatives, U.S. annual percentiles",
+          "href": "https://www.onetonline.org/link/localwages/43-4051.00"
+        },
+        {
+          "label": "Insurance sales agents, U.S. annual percentiles",
+          "href": "https://www.onetonline.org/link/localwages/41-3021.00"
+        },
+        {
+          "label": "California customer service representatives, annual median",
+          "href": "https://www.onetonline.org/link/localwages/43-4051.00?st=CA"
+        },
+        {
+          "label": "California insurance sales agents, annual median",
+          "href": "https://www.onetonline.org/link/localwages/41-3021.00?st=CA"
+        },
+        {
+          "label": "New York customer service representatives, annual median",
+          "href": "https://www.onetonline.org/link/localwages/43-4051.00?st=NY"
+        },
+        {
+          "label": "New York insurance sales agents, annual median",
+          "href": "https://www.onetonline.org/link/localwages/41-3021.00?st=NY"
+        }
+      ]
+    }
+  ]
+}

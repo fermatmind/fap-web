@@ -1,0 +1,611 @@
+{
+  "pairId": "farmworkers-farm-ranch-and-aquacultural-animals-vs-veterinary-technologists-and-technicians",
+  "locale": "en",
+  "title": "Farm Animal Workers vs. Veterinary Technicians: Daily Care or Clinical Support?",
+  "description": "Compare farm animal care and veterinary technician work, U.S. pay, training, supervision, and a safe paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A farm shift may begin with feed, water and a check of a group of animals. A veterinary team may begin with a patient history, specimen and a veterinarian’s care plan. Choose farm animal work for husbandry and production routines; choose veterinary technology for clinical support, laboratory work and supervised patient care. Both require precise observations, but the work product and the person responsible for medical decisions differ.",
+    "roleA": {
+      "badgeTitle": "Farm animal worker",
+      "riasecLabel": "Holland R · C · I",
+      "aliases": "Farm hand, livestock handler, milking worker",
+      "keywords": "Herd records · feed · animal ID"
+    },
+    "roleB": {
+      "badgeTitle": "Veterinary technologist or technician",
+      "riasecLabel": "Holland R · I · C",
+      "aliases": "Veterinary technician, veterinary technologist",
+      "keywords": "Specimens · clinical record · supervision"
+    },
+    "interviewBoundaryTitle": "Ask about the real handoff",
+    "interviewBoundaryQuestions": [
+      "Who receives a change in an animal’s feed or movement, and how is the next shift told?",
+      "Which clinical tasks will I perform, who gives the order, and what supervision is present?"
+    ],
+    "riasecBoundaryNote": "Holland interests describe preferences, not demonstrated skill, safety, or eligibility. The top three axes here come from the six-axis release; they do not replace the separate short interest codes."
+  },
+  "topology": {
+    "title": "From daily care to clinical support",
+    "summary": "The same animal can move between two records. An operation owns its husbandry handoff; a veterinary practice owns its clinical record and the veterinarian directs the care plan. The two pathways meet only when the actual employer and practice arrange a handoff.",
+    "ariaLabel": "Farm and veterinary record pathways",
+    "leftZoneTitle": "Farm or ranch",
+    "leftSteps": [
+      {
+        "title": "Care",
+        "detail": "Carry out the assigned feeding, watering or housing routine and record completion for the next shift."
+      },
+      {
+        "title": "Observe",
+        "detail": "Describe a change with the animal ID, location and observation time; avoid converting an observation into a diagnosis."
+      },
+      {
+        "title": "Hand off",
+        "detail": "Give the herd lead a clear record, including missing or conflicting information, and follow the operation’s escalation procedure."
+      }
+    ],
+    "centerZoneTitle": "Shared animal and record",
+    "upperBridge": {
+      "title": "Send",
+      "line1": "Animal ID and observed change",
+      "line2": "Herd lead contacts the practice as arranged"
+    },
+    "lowerBridge": {
+      "title": "Return",
+      "line1": "Verified instructions and responsible person",
+      "line2": "Next shift acknowledges the handoff"
+    },
+    "rightZoneTitle": "Veterinary practice",
+    "rightSteps": [
+      {
+        "title": "Receive",
+        "detail": "Check the patient identity and reconcile the farm report against the clinical record before associating it with a specimen."
+      },
+      {
+        "title": "Support",
+        "detail": "Assist with authorized clinical and laboratory tasks under the supervision required for the task and jurisdiction."
+      },
+      {
+        "title": "Record",
+        "detail": "Document results and completed assigned tasks for the veterinarian, who determines clinical decisions and subsequent directions."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before the title",
+    "summary": "Use the rows to compare the output, tools, responsibility and working conditions. The same title can cover different species and tasks; verify the actual position.",
+    "roleAColumn": "Farm animal worker",
+    "roleBColumn": "Veterinary technologist or technician",
+    "expandButtonLabel": "Show 3 more: Education, schedules and development",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Main output",
+        "roleA": "Completed feeding and care records connect the incoming shift to the operation’s animal groups and production goals.",
+        "roleB": "Patient history, specimen information and nursing records support a veterinarian’s evaluation and follow-up.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "Employer and setting",
+        "roleA": "Dairy, livestock, poultry, ranch and aquaculture operations differ in species, facilities and production schedules.",
+        "roleB": "Veterinary practices, animal hospitals and research settings differ in species, services and clinical procedures.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "A herd record, feed and water equipment, scales and identification tags connect a physical animal to a routine.",
+        "roleB": "A clinical record, specimen containers, microscope and radiograph equipment support assigned tests and patient documentation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "boundary",
+        "dimension": "Decisions and authorization",
+        "roleA": "Report what was observed and carry out work within the operation’s instructions, product labels and law. Farm workers may administer medicines or vaccines where authorized.",
+        "roleB": "A veterinarian directs clinical work. State rules determine which tasks a technician may perform and how close supervision must be.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and tradeoffs",
+        "roleA": "Animal handling, lifting, weather, smells and early or weekend coverage can shape a shift. Ask how the facility manages equipment and animal movement safely.",
+        "roleB": "Animal restraint, exposure to bites or scratches, clinical cleaning, client distress and emotionally difficult outcomes can be part of patient care.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and transition",
+        "roleA": "Employers can teach routines on the job. Experience with cattle does not itself confer a veterinary credential; transferable work includes accurate observation and handoffs.",
+        "roleB": "Technician education generally follows a two-year veterinary technology program; technologist preparation generally takes four years. State credentials and title rules vary.",
+        "defaultVisible": false
+      },
+      {
+        "id": "rhythm",
+        "dimension": "Schedule and continuity",
+        "roleA": "Ask who covers feeding, births and handoffs on weekends and what happens when a group needs extra attention.",
+        "roleB": "Ask whether the practice schedules emergency, overnight or weekend care, who reviews results and how an on-call veterinarian is reached.",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "Development and evidence",
+        "roleA": "A useful portfolio shows a reliable feeding record, inventory reconciliation and escalation note without identifying a real farm or animal.",
+        "roleB": "A useful supervised training record shows specimen identity checks, accurate documentation and understanding of the limits of a delegated task.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A practical handoff: a change in movement",
+    "summary": "This is a paper scenario, not a clinical instruction. A farm worker notices a change and records it; a veterinary team receives the information if the operation requests help. Neither record creates a diagnosis.",
+    "triggerLabel": "Observation: ",
+    "triggerBody": "At a simulated morning check, an animal identified as 24 moves differently from the previous shift. The next shift needs to know the observation, location, time and whom the herd lead contacted.",
+    "triggerCaveat": "The record contains no examination result or treatment order. Do not infer an injury, administer a drug or make a clinical decision from this example.",
+    "rows": [
+      {
+        "stage": "Record",
+        "roleLabel": "Farm animal worker",
+        "tone": "roleA",
+        "verifiedFacts": "Animal 24, location and time come from the farm observation.",
+        "openGaps": "Cause and medical significance are unknown.",
+        "actionAndApproval": "Send the observation to the designated herd lead under the operation’s procedure."
+      },
+      {
+        "stage": "Reconcile",
+        "roleLabel": "Veterinary technologist or technician",
+        "tone": "roleB",
+        "verifiedFacts": "The practice has received a report, not a diagnosis.",
+        "openGaps": "If the animal ID conflicts with the patient record, the match is unresolved.",
+        "actionAndApproval": "Hold the association and ask the practice and herd lead to verify identity; route the report to the veterinarian."
+      },
+      {
+        "stage": "Close the loop",
+        "roleLabel": "Farm animal worker",
+        "tone": "roleA",
+        "verifiedFacts": "A verified return handoff can identify who received the veterinarian’s instructions.",
+        "openGaps": "No treatment or timing can be assumed.",
+        "actionAndApproval": "The designated lead ensures the next shift receives the actual authorized directions, with unresolved questions returned to the veterinarian."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When is the handoff complete?",
+    "recoveryAcceptanceCriteria": "The correct animal identity and recipient are confirmed, outstanding discrepancies are visible, and the next shift acknowledges the authorized instructions. The veterinarian determines clinical care; a paper record alone does not establish that an animal is well.",
+    "defenseLayerNote": "This example describes a communication chain, not a universal farm protocol. Follow the actual operation’s safety and escalation rules."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and authority",
+    "summary": "A national wage distribution helps frame a decision; a specific job offer, training cost and legal scope determine the practical comparison.",
+    "salaryHeading": "Read the five wage points before comparing offers",
+    "salaryBody": "At the 75th percentile, farm animal worker pay ($45,700) is above the veterinary technician 25th percentile ($38,910): the distributions overlap even though the medians differ. May 2025 U.S. OEWS annual 10th / 25th / median / 75th / 90th percentiles are $27,360 / $31,020 / $36,670 / $45,700 / $54,080 for SOC 45-2093, and $35,710 / $38,910 / $47,380 / $57,650 / $63,180 for SOC 29-2056. These are same-year, national wage estimates in dollars per year for covered employees, not guaranteed starting salaries. OEWS excludes most of agriculture and the self-employed: the farm animal worker row represents covered nonfarm establishments and cannot stand for all farm employees. OEWS straight-time gross wages exclude overtime premiums and benefits. The $10,710 median difference compares groups, not an individual’s raise from changing jobs.\n\nA farm job may quote an hourly rate, scheduled hours and a housing or other benefit arrangement; a clinical employer may quote hourly or salary pay, shift differentials and benefits. These elements vary by offer, and a listed benefit is not automatically cash. Separate guaranteed compensation from discretionary bonuses, and check actual overtime eligibility and state rules instead of assuming that every extra hour earns the same premium.\n\nCompare same-area offers at the same expected hours: annual base cash, premiums actually earned, health and retirement contributions, commuting and training costs. For the education route, subtract grants from tuition and fees, show loans separately, and include foregone earnings while studying. The farm route may start paid work earlier if hired, while a technician program may require tuition, clinical placements and examination fees. At year five, compare cumulative take-home cash after education costs and loan payments under your own schedules, as well as the actual responsibilities and credential achieved; neither pathway guarantees the outcome.",
+    "certs": [
+      {
+        "name": "Veterinary technology education and VTNE",
+        "officialScope": "Education and examination are elements of state credential pathways; a program or exam alone is not a license.",
+        "workplaceBoundary": "Confirm whether the intended state recognizes the program and how its licensing board evaluates the application.",
+        "verificationTips": "Check the state board and the exact program before paying tuition.",
+        "officialLinks": [
+          {
+            "label": "New York licensing",
+            "href": "https://www.op.nysed.gov/professions/veterinary-technician/license-requirements",
+            "note": "Title, education and examination requirements."
+          }
+        ]
+      },
+      {
+        "name": "California RVT",
+        "officialScope": "California registration establishes the RVT credential; the board lists application routes.",
+        "workplaceBoundary": "The task rules distinguish direct and indirect supervision. Inducing anesthesia requires direct supervision; diagnosis and prescription remain outside RVT authority.",
+        "verificationTips": "Read the board’s task and registration pages together.",
+        "officialLinks": [
+          {
+            "label": "California RVT task rules",
+            "href": "https://www.vmb.ca.gov/laws_regs/rvttasks.shtml",
+            "note": "Rules 2034–2036 distinguish actions and supervision."
+          },
+          {
+            "label": "California RVT application",
+            "href": "https://www.vmb.ca.gov/applicants/rvt_forms.shtml",
+            "note": "Registration applications and routes."
+          }
+        ]
+      },
+      {
+        "name": "New York veterinary technician license",
+        "officialScope": "New York requires licensure to use the veterinary technician title and specifies education and examination requirements.",
+        "workplaceBoundary": "The veterinarian directs and generally supervises functions; anesthesia requires onsite supervision and surgical assistance the veterinarian’s physical presence.",
+        "verificationTips": "Check education equivalency and the current law with the Office of the Professions.",
+        "officialLinks": [
+          {
+            "label": "New York Part 62",
+            "href": "https://www.op.nysed.gov/professions/veterinary-technician/laws-rules-regulations/subpart-62",
+            "note": "Section 62.7 functions and supervision."
+          },
+          {
+            "label": "New York licensing",
+            "href": "https://www.op.nysed.gov/professions/veterinary-technician/license-requirements",
+            "note": "Title, education and examination requirements."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Before accepting an offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Schedule",
+        "question": "What are paid hours, weekend coverage and the actual rate for additional hours?"
+      },
+      {
+        "label": "Training",
+        "question": "Who checks competency and which core tasks can a new hire learn?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who gives clinical instructions and how are changes communicated across shifts?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper-only plan",
+    "title": "Build a 30-day evidence portfolio",
+    "summary": "Choose either track. No login, animal contact, treatment or clinical procedure is needed. Use the linked public NASS, FDA and California sources as inputs; date each page of your work and keep it as a learning sample, not evidence of professional qualification.",
+    "tracks": [
+      {
+        "id": "farm",
+        "title": "Farm operations track",
+        "badge": "Four weekly outputs",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the NASS cattle table and make a one-page data dictionary: define the animal class, state, two dates and unit. Include two state rows and cite the report page. Completion: all four fields and both state values are traceable."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read FDA’s VFD explanation. Draw a paper flow from veterinarian to client and feed distributor; label the written authorization and separate it from an ordinary feed inventory. Completion: the three participants and the document purpose are visible."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the California task rules as a boundary reference and draft a blank, simulated shift handoff with time, animal ID, observation, recipient and unknowns. Completion: five fields plus an explicit veterinarian escalation box are present; no treatment is proposed."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Revisit the NASS table and prepare a two-state summary with the two differences, units and one limitation. Place it beside your shift handoff and add a short reflection on why state estimates cannot identify one animal. Completion: an independent reader can recompute both changes."
+          }
+        ]
+      },
+      {
+        "id": "vet",
+        "title": "Veterinary support track",
+        "badge": "Four weekly outputs",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read California’s RVT rules and make a two-column table comparing direct and indirect supervision. Include the board’s requirement concerning the veterinarian’s examination and identify one action reserved to the veterinarian. Completion: cite the rule and identify the supervisor."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the FDA VFD source and draw a document map showing veterinarian, client and feed distributor. Add one sentence distinguishing a written VFD from a prescription category. Completion: every arrow has a labeled document or role."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Using the NASS state rows, prepare a clinical-team briefing that explicitly marks the figures as aggregate inventory, not patient history. Include the two year-to-year changes and a question requesting the real patient identity. Completion: both calculations and the unknown are visible."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California’s task rules again and create a paper discrepancy checklist for a specimen label and patient record. Include matching identity, missing information, who receives the discrepancy and a stop before attaching an unverified result. Completion: four checkable fields and a citation appear on one page."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and working conditions separately",
+    "summary": "A preference for animal care is useful, but it does not answer whether the physical work, training commitment or shift pattern fits your life. Select items in each column separately; no combined score decides your career.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "observation",
+        "track": "roleA",
+        "label": "Describe observations",
+        "summary": "Record what changed, when and where without converting it into a diagnosis.",
+        "interviewQuestions": [
+          "How is an observation recorded and reviewed?"
+        ]
+      },
+      {
+        "id": "records",
+        "track": "roleB",
+        "label": "Protect record identity",
+        "summary": "Match the animal and specimen before attaching information to a clinical record.",
+        "interviewQuestions": [
+          "How are mismatched labels escalated?"
+        ]
+      },
+      {
+        "id": "communication",
+        "label": "Close a handoff",
+        "summary": "Name the recipient, pending question and next action so another shift can continue.",
+        "interviewQuestions": [
+          "How does the next shift acknowledge a handoff?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to evaluate",
+    "conditionsOptions": [
+      {
+        "id": "physical",
+        "track": "roleA",
+        "label": "Physical setting",
+        "summary": "Consider weather, lifting and movement around animals and equipment.",
+        "interviewQuestions": [
+          "What safety training and protective equipment are provided?"
+        ]
+      },
+      {
+        "id": "emotion",
+        "track": "roleB",
+        "label": "Clinical pressure",
+        "summary": "Consider distressed owners, animal suffering and demanding clinical work.",
+        "interviewQuestions": [
+          "How are difficult cases supported and debriefed?"
+        ]
+      },
+      {
+        "id": "time",
+        "label": "Schedule",
+        "summary": "Clarify weekends, nights, travel and flexibility before comparing the advertised rate.",
+        "interviewQuestions": [
+          "How far in advance is the rota published?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "How does a new employee learn the central tasks?"
+    ],
+    "crossTrackNote": "Your answers can favor a skill on one track and a work condition on the other. Treat that tension as a reason to investigate a specific workplace, not as a failed test.",
+    "offlinePrintHint": "Print the two lists and bring your own questions to an informational conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: make the inventory handoff",
+    "summary": "Choose either track. Use the same actual USDA table for a state-level briefing; no animal contact, treatment or diagnosis is involved. First calculate each change, then write the record requested for your selected role.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "USDA NASS Cattle, January 2026",
+        "href": "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.pdf#page=6",
+        "note": "Page 6, milk cows that have calved, 1,000 head."
+      }
+    ],
+    "factSummaryHeading": "Exercise material: ",
+    "factSummarySegments": [
+      {
+        "text": "USDA NASS Cattle, January 30, 2026, page 6: milk cows that have calved, January 1, in thousands of head. Arizona: 2025 = 189.0; 2026 = 195.0. California: 2025 = 1,710.0; 2026 = 1,710.0. These are statewide inventory estimates. They are not a specific farm, patient, case count or disease measure."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: farm operations handoff",
+      "instruction": "Write a short shift briefing using both states and their changes. Identify what the table can and cannot tell the next shift. Add one missing farm-specific detail and route the unknown to a named role; do not invent an animal observation."
+    },
+    "taskB": {
+      "title": "Track B: veterinary team note",
+      "instruction": "Write a short practice intake note using both state changes. Mark the table as background only, list a missing patient-specific fact, and say who must verify it before linking the report to a clinical record. Do not diagnose or propose treatment."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Meet the two shared checks and both checks for your selected track. The six-item list contains two shared and two for each track.",
+    "rubricItems": [
+      "Both: Calculate Arizona +6.0 thousand and California 0 thousand head using 2026 minus 2025.",
+      "Both: Identify the dates, state-level milk-cow class and limitation; do not present estimates as individual patient data.",
+      "Track A: Produce a shift briefing naming a recipient and a missing operation-specific fact.",
+      "Track A: Leave the unknown open without inventing an observation, diagnosis or treatment.",
+      "Track B: Produce a practice note and request patient identity verification before matching records.",
+      "Track B: Route the unresolved question to the veterinarian or designated practice recipient without making a diagnosis or treatment plan."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Shift briefing to the herd lead: USDA estimates milk cows that have calved on January 1, 2025 and 2026 in thousands of head. Arizona rose from 189.0 to 195.0, a change of +6.0; California remained at 1,710.0, a change of 0. These statewide figures do not describe our farm or an individual animal. Our current herd count is missing; please verify it from the operation’s own record before the next shift uses a local figure. No animal observation or treatment is inferred.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Practice intake note for the veterinarian: NASS estimates milk cows that have calved on January 1, 2025 and 2026 in thousands of head. Arizona changed from 189.0 to 195.0, or +6.0; California stayed at 1,710.0, or 0. The figures describe state inventory, not this patient or a clinical case. The patient’s animal ID is missing. Ask the practice recipient to verify that ID with the source before linking a report or specimen to the clinical record; leave diagnosis and treatment to the veterinarian."
+  },
+  "tools": {
+    "title": "Choose one useful next step",
+    "summary": "Start with the question you have now; these are separate tools, not a required sequence.",
+    "cards": [
+      {
+        "id": "0",
+        "badge": "Interest",
+        "meta": "Explore",
+        "tone": "roleA",
+        "title": "Holland interest test",
+        "description": "Explore activities you may want to investigate.",
+        "purposeHint": "Use when you have not chosen a direction.",
+        "ctaLabel": "Open",
+        "href": "/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "1",
+        "badge": "Work style",
+        "meta": "Reflect",
+        "tone": "roleB",
+        "title": "Career planning test",
+        "description": "Consider work preferences and conditions.",
+        "purposeHint": "Use when the daily environment is your question.",
+        "ctaLabel": "Open",
+        "href": "/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "2",
+        "badge": "Compare",
+        "meta": "Contrast",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Choose another pair and inspect the tradeoffs.",
+        "purposeHint": "Use when two occupations are already on your list.",
+        "ctaLabel": "Open",
+        "href": "/career/compare"
+      },
+      {
+        "id": "3",
+        "badge": "Record",
+        "meta": "Plan",
+        "tone": "accent",
+        "title": "Interest worksheet",
+        "description": "Record questions and next actions.",
+        "purposeHint": "Use when preparing an interview or conversation.",
+        "ctaLabel": "Open",
+        "href": "/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Farm animal worker",
+        "href": "/career/jobs/farmworkers-farm-ranch-and-aquacultural-animals"
+      },
+      {
+        "label": "Veterinary technologist or technician",
+        "href": "/career/jobs/veterinary-technologists-and-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "What should I compare besides the wage median?",
+      "answer": "Compare guaranteed base pay and expected paid hours first. A farm offer may include housing or a shift arrangement, while a veterinary practice may offer differentials or benefits; assign cash value only when the terms and your actual use support it. Check whether a higher grade recognizes responsibility for herd records or supervised clinical skills, and how it is evaluated. Avoid a role limited indefinitely to copying records without access to its core work. Convert same-city, same-level offers to annual base cash at the same hours, then list premiums, insurance, retirement, transport and training costs separately. Ask for written terms; the OEWS distributions do not establish an individual’s earnings ceiling. The farm-worker wage row excludes most agricultural establishments, so it is a limited benchmark for a farm offer."
+    },
+    {
+      "id": "entry",
+      "question": "Can farm experience replace veterinary technician training?",
+      "answer": "It can be valuable preparation, but it does not automatically replace a state credential. Animal observation, handling and herd records can make the clinical context easier to understand. Check the target state’s education and examination pathways before enrolling, and ask a program how it evaluates prior experience. In New York, use of the veterinary technician title requires licensure."
+    },
+    {
+      "id": "medication",
+      "question": "Can a farm worker give an animal medicine?",
+      "answer": "Some animal workers administer medication or vaccines as part of authorized duties. The correct boundary depends on the product, label, veterinary instructions and law; FDA distinguishes over-the-counter, prescription and VFD categories. A VFD authorizes specified medicated feed under veterinary oversight. Do not infer authority for a particular drug or procedure from a job title."
+    },
+    {
+      "id": "credential",
+      "question": "Do all veterinary technicians have the same scope nationwide?",
+      "answer": "No. State rules determine titles, credentials, tasks and supervision. California specifies direct supervision for RVTs inducing anesthesia and reserves diagnosis and prescribing; New York directs veterinary technician work under veterinary supervision, with onsite supervision for anesthesia and physical presence for surgical assistance. Check the exact action and state rather than transferring one state’s terminology to another."
+    },
+    {
+      "id": "transition",
+      "question": "Can a veterinary technician move into livestock operations?",
+      "answer": "Yes, but the job changes from clinical support to the operation’s daily care and production workflow. Clinical documentation and observation can transfer; feeding systems, species-specific handling, facilities and farm handoffs still need to be learned. Review the actual schedule and training plan rather than assuming clinical experience covers every task."
+    },
+    {
+      "id": "ai",
+      "question": "What can digital tools and AI help with in 2026?",
+      "answer": "A spreadsheet can sort a herd log and flag missing fields; a digital clinical record can organize patient and specimen information. An AI assistant could draft a summary from supplied text, but its output must be checked against the source and may confuse animal IDs or invent a conclusion. A person must verify identity and observations, follow the actual authorization and escalate clinical questions to the veterinarian. These workflow examples do not establish an automation rate or a forecast of job replacement."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "primary",
+      "title": "Primary sources and scope",
+      "links": [
+        {
+          "label": "Farm animal worker tasks",
+          "href": "https://www.onetonline.org/link/summary/45-2093.00",
+          "note": "2026 occupational profile, duties and examples."
+        },
+        {
+          "label": "Veterinary technician tasks",
+          "href": "https://www.onetonline.org/link/summary/29-2056.00",
+          "note": "2026 occupational profile, supervised clinical work."
+        },
+        {
+          "label": "Farm animal worker wages",
+          "href": "https://www.onetonline.org/link/localwages/45-2093.00",
+          "note": "May 2025 OEWS employee wages, five percentiles."
+        },
+        {
+          "label": "Veterinary technician wages",
+          "href": "https://www.onetonline.org/link/localwages/29-2056.00",
+          "note": "May 2025 OEWS employee wages, five percentiles."
+        },
+        {
+          "label": "Agricultural workers",
+          "href": "https://www.bls.gov/ooh/farming-fishing-and-forestry/agricultural-workers.htm",
+          "note": "Work, conditions and entry."
+        },
+        {
+          "label": "Veterinary technologists and technicians",
+          "href": "https://www.bls.gov/ooh/healthcare/veterinary-technologists-and-technicians.htm",
+          "note": "Work, education and settings."
+        },
+        {
+          "label": "USDA NASS Cattle, January 2026",
+          "href": "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.pdf#page=6",
+          "note": "Page 6, milk cows that have calved, 1,000 head."
+        },
+        {
+          "label": "California RVT task rules",
+          "href": "https://www.vmb.ca.gov/laws_regs/rvttasks.shtml",
+          "note": "Rules 2034–2036 distinguish actions and supervision."
+        },
+        {
+          "label": "California RVT application",
+          "href": "https://www.vmb.ca.gov/applicants/rvt_forms.shtml",
+          "note": "Registration applications and routes."
+        },
+        {
+          "label": "New York Part 62",
+          "href": "https://www.op.nysed.gov/professions/veterinary-technician/laws-rules-regulations/subpart-62",
+          "note": "Section 62.7 functions and supervision."
+        },
+        {
+          "label": "New York licensing",
+          "href": "https://www.op.nysed.gov/professions/veterinary-technician/license-requirements",
+          "note": "Title, education and examination requirements."
+        },
+        {
+          "label": "FDA veterinary feed directive",
+          "href": "https://www.fda.gov/animal-veterinary/development-approval-process/veterinary-feed-directive-requirements-veterinarians",
+          "note": "VFD written order and supervision."
+        },
+        {
+          "label": "FDA animal drug categories",
+          "href": "https://www.fda.gov/animal-veterinary/resources-you/fda-regulation-animal-drugs",
+          "note": "Distinguishes OTC, prescription and VFD drugs."
+        },
+        {
+          "label": "BLS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "How to read percentiles."
+        },
+        {
+          "label": "BLS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Coverage and wage definition."
+        },
+        {
+          "label": "Federal Student Aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Compare grants, loans and net costs."
+        },
+        {
+          "label": "AAVSB Veterinary Technician National Exam",
+          "href": "https://www.aavsb.org/students-exams/veterinary-technician-national-exam/",
+          "note": "Exam purpose and state credential authority."
+        },
+        {
+          "label": "FDA regulation of medicated feed",
+          "href": "https://www.fda.gov/animal-veterinary/resources-you/fda-regulation-medicated-feed",
+          "note": "VFD feed and veterinary oversight."
+        }
+      ]
+    }
+  ]
+}

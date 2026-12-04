@@ -1,0 +1,673 @@
+{
+  "pairId": "mental-health-counselors-vs-rehabilitation-counselors",
+  "locale": "en",
+  "title": "Mental Health Counselors vs. Rehabilitation Counselors: Which Work Fits You?",
+  "shortTitle": "Mental Health Counselors vs. Rehabilitation Counselors",
+  "description": "Compare counseling and rehabilitation work, pay, training and a five-minute employment planning exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A person is worried about a return-to-work meeting and wants an agenda in advance. One counselor can focus on the person’s counseling goals; the other can help plan the employment support and coordinate the agreed request. Mental health counseling centers on counseling and treatment within authorized scope. Rehabilitation counseling centers on disability-related participation, employment or independent-living goals and services. The same person can choose both kinds of support, but a shared goal does not make their records interchangeable. Some rehabilitation counselors also provide clinical counseling when qualified and authorized; the exact assignment and state rules determine scope.",
+    "roleA": {
+      "badgeTitle": "Mental health counselor",
+      "riasecLabel": "Holland S · I · C",
+      "aliases": "Mental health counselor",
+      "keywords": "Counseling, treatment planning, follow-up"
+    },
+    "roleB": {
+      "badgeTitle": "Rehabilitation counselor",
+      "riasecLabel": "Holland S · E · I",
+      "aliases": "Rehabilitation counselor",
+      "keywords": "Vocational rehabilitation, employment planning, service coordination"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the job",
+    "interviewBoundaryQuestions": [
+      "Which counseling decisions and records would I handle under supervision, and who reviews the plan?",
+      "Which employment plans and service follow-ups would I prepare, and who approves agency services?"
+    ],
+    "riasecBoundaryNote": "Holland interest ordering describes task interests, not competence, licensure or a prediction of success. Interest codes in the occupation record are SI and S respectively; the six-axis ranking is a separate product view."
+  },
+  "topology": {
+    "title": "Two ways to move from a conversation to a next step",
+    "summary": "Both roles start with the person’s goals. Their outputs differ: one follows a counseling plan, while the other links a participation goal to resources and service coordination.",
+    "ariaLabel": "Three-step counseling and rehabilitation workflows",
+    "leftZoneTitle": "Mental health counseling",
+    "leftSteps": [
+      {
+        "title": "Listen and clarify",
+        "detail": "Discuss what the client wants help with and how the concern affects daily life. Ask what the person wants to work on; do not infer a diagnosis from a job goal."
+      },
+      {
+        "title": "Agree a counseling plan",
+        "detail": "Within the practitioner’s authority, identify a counseling goal and a way to review it. A supervisor or other professional may have a separate role under the law and agency policy."
+      },
+      {
+        "title": "Review and record",
+        "detail": "Follow up on the agreed goal and document the work in the approved record. Keep disclosure and care decisions separate from an employer’s administrative request."
+      }
+    ],
+    "centerZoneTitle": "Person and chosen goals",
+    "upperBridge": {
+      "title": "Permission to share",
+      "line1": "The client decides whether to share a specific request.",
+      "line2": "Clinical details stay out of the employer message unless properly authorized."
+    },
+    "lowerBridge": {
+      "title": "Coordinated follow-up",
+      "line1": "Each role records its own next step.",
+      "line2": "The client can review whether the response met the request."
+    },
+    "rightZoneTitle": "Rehabilitation counseling",
+    "rightSteps": [
+      {
+        "title": "Identify the goal",
+        "detail": "Discuss employment or participation goals, strengths and barriers. The individual’s informed choice matters; the counselor does not select a job for the person."
+      },
+      {
+        "title": "Map needed services",
+        "detail": "Identify resources, service providers and steps with the client. A Washington worksheet supports preparation; an agency IPE requires the relevant approval and signatures."
+      },
+      {
+        "title": "Coordinate and review",
+        "detail": "Follow up on agreed contacts and whether the services support the goal. Record what is known and what remains open, and keep eligibility or funding decisions with the authorized agency."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the daily work",
+    "summary": "Start with the first five dimensions, then expand training, progression and boundaries. The differences describe duties rather than a ranking of who helps more.",
+    "roleAColumn": "Mental health counselor",
+    "roleBColumn": "Rehabilitation counselor",
+    "expandButtonLabel": "Show 3 more rows",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "Core delivery",
+        "roleA": "A counseling conversation leads to agreed goals, a treatment plan within the practitioner’s authority, and a record of follow-up. The question is what the client wants to address and how progress will be reviewed. Counseling settings and legal scope vary.",
+        "roleB": "An employment or independent-living goal leads to coordinated services and a way to review progress. In a state VR program, an individualized plan for employment records the chosen outcome and necessary services. A worksheet can help prepare it but is not the approved plan.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and routes",
+        "roleA": "Community mental health organizations, outpatient settings and other employers provide roles with different client populations. A clinical role can be organized around scheduled sessions, documentation and supervision, depending on the position. Ask how appointments, missed visits and administrative time are handled.",
+        "roleB": "State vocational rehabilitation agencies, community organizations and other service providers support employment or independent living. The role can involve clients, training providers and employers. Ask what proportion of the actual position is direct service and how cases are distributed.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "A treatment plan, client-approved goals, confidential notes and an agency record system organize work. Templates may prompt a review, but the practitioner must verify the content and follow the organization’s privacy rules. A form does not confer authority to diagnose or treat.",
+        "roleB": "An IPE worksheet, service plan, resource directory and employment information organize a different handoff. The Washington worksheet asks about an employment goal, reasons, barriers and steps. State forms and approval requirements differ; an information-gathering draft is not a benefit authorization.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Approval and handoff",
+        "roleA": "A practitioner provides services within their license, supervision and employer rules. The client’s agreement to a goal is different from permission to share information. Clinical records should not be sent to an employer simply because both counselors are involved.",
+        "roleB": "The client chooses an employment outcome and services through informed choice. For a federal-state VR IPE, the eligible individual or representative signs and a qualified state-unit VR counselor approves and signs. The employer does not approve the client’s IPE merely by receiving a request.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and friction",
+        "roleA": "A day can include difficult conversations, privacy-sensitive documentation and emotionally demanding decisions. Case load, crisis escalation, supervision and whether notes fit within paid time should be checked for the specific job. Telehealth and office expectations are employer-specific.",
+        "roleB": "A day can combine interviews, documentation and coordination across multiple organizations. Following up on a delayed service or transportation question takes persistence, and external decisions can be outside the counselor’s control. Check travel, caseload, accessibility of meetings and paid documentation time.",
+        "defaultVisible": true
+      },
+      {
+        "id": "education",
+        "dimension": "Training and entry",
+        "roleA": "For mental health counselor roles, BLS describes a master’s degree and internship and state licensure. The route involves selecting a qualifying program, paying for training and obtaining supervised experience. A degree by itself does not grant independent practice; state rules determine the next step.",
+        "roleB": "BLS describes a master’s degree in rehabilitation counseling or a related field as a typical route, while some positions accept a bachelor’s degree and certain positions require a license or certification. Compare the particular role’s required degree, supervised experience and actual scope before enrolling.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Progression and review",
+        "roleA": "Ask whether a new employee receives supervised client work, time for case consultation and feedback on records. More responsibility can mean reviewing plans, supervising others or specialized work, but titles alone do not establish authority. Determine what the organization actually authorizes.",
+        "roleB": "Ask whether a new employee participates in goal setting, resource research and follow-up instead of only transferring information into a system. A role may progress into complex coordination or leadership under agency rules. Decision authority and pay grades are matters for the specific employer.",
+        "defaultVisible": false
+      },
+      {
+        "id": "boundaries",
+        "dimension": "Change and limits",
+        "roleA": "Experience with listening and goal setting transfers, but moving into a licensed clinical role can require a qualifying graduate curriculum, examinations and supervised experience. Training from another field is not automatically accepted. Confirm credit and internship recognition with the licensing board.",
+        "roleB": "Clinical knowledge can help with collaboration, but rehabilitation work adds disability, vocational resources and employment planning. A counseling license or certification does not by itself make an agency employee the designated IPE approver; the agency and governing rules control that assignment. In a clinical rehabilitation position, counseling and mental health work may overlap with vocational work when training, credentials and legal scope permit it.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One return-to-work meeting, two distinct records",
+    "summary": "This is a simulated handoff, not an actual client or clinical recommendation. The person wants a library assistant job and asks for a written meeting agenda. The timing of a bus is still unknown.",
+    "triggerLabel": "What is known: ",
+    "triggerBody": "The person has agreed to share only the request for a written agenda. The schedule, service eligibility and employer response have not been established. No diagnosis or clinical information is supplied.",
+    "triggerCaveat": "The client chooses what to share. A meeting agenda is not a treatment plan, an accommodation approval or an authorized vocational rehabilitation service.",
+    "rows": [
+      {
+        "stage": "Discuss counseling goal",
+        "roleLabel": "Mental health counselor",
+        "tone": "roleA",
+        "verifiedFacts": "The client wants a written agenda and the bus schedule is unknown.",
+        "openGaps": "The client has not described what they want to discuss in counseling.",
+        "actionAndApproval": "Ask an open question and agree whether to revisit it. The counselor works under the applicable license and supervision; the client does not have to provide clinical details to the employer."
+      },
+      {
+        "stage": "Prepare the employment discussion",
+        "roleLabel": "Rehabilitation counselor",
+        "tone": "roleB",
+        "verifiedFacts": "The library assistant goal and narrow permission to request an agenda are stated.",
+        "openGaps": "Transport, any service provider and the employer’s response are not yet verified.",
+        "actionAndApproval": "Record the chosen goal and check the timetable with the person. With the stated permission, request only the agenda; a qualified state-unit counselor approves an actual public VR IPE."
+      },
+      {
+        "stage": "Review response",
+        "roleLabel": "Client and authorized staff",
+        "tone": "roleB",
+        "verifiedFacts": "An agenda was requested; receipt has not been established.",
+        "openGaps": "Whether the agenda arrives and whether it is usable for the person.",
+        "actionAndApproval": "The client checks the response and decides the next discussion. The staff member records the response or absence of one; any further sharing or service decision needs its own authority."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the handoff is complete",
+    "recoveryAcceptanceCriteria": "Record the agenda request, response status, follow-up owner and timing, along with an owner for checking the outstanding timetable. If the agenda arrives, offer it to the person for review and record the outcome. If it has not arrived, record that it remains unanswered and follow up; do not claim the person reviewed it. An approved service plan is a separate record with its own signatures.",
+    "defenseLayerNote": "An IPE worksheet is a planning aid. Federal public VR law calls for the eligible individual or representative to agree and sign and a qualified state-unit VR counselor to approve and sign the plan. A narrow permission to send an agenda request is not permission to send counseling records."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and professional authority",
+    "summary": "The pay data describe two different statistical categories. Credentials, paid hours and supervision are separate decisions to check in a real offer.",
+    "salaryHeading": "National wage distributions and the cost of getting there",
+    "salaryBody": "The distributions overlap: the rehabilitation counselor 90th percentile, $77,170, exceeds the combined mental health, substance abuse and behavioral disorder counselor median of $59,350. National May 2025 OEWS annual estimates at the 10th / 25th / 50th / 75th / 90th percentiles were $38,940 / $47,100 / $59,350 / $76,530 / $97,590 for SOC 21-1018 and $35,060 / $38,770 / $46,850 / $59,260 / $77,170 for rehabilitation counselors, SOC 21-1015. The first is a combined parent group, not mental health counselors alone; the second is the separate occupation. They use the same U.S. period and dollars, so their thresholds can be compared, but the $12,500 median difference cannot establish an individual mental health counselor premium. OEWS covers wage and salary employees, not self-employed practitioners. It measures straight-time gross wages and excludes overtime premiums and employer-paid benefits.\n\nBoth employee offers may specify a salary or hourly rate; a clinical offer can also set productivity or billable-service expectations and a rehabilitation role can set service coordination targets. A variable payment, differential, supervision fee, travel reimbursement or benefit is only part of an actual offer when its written terms provide it. An hourly rate is not a guarantee of a full workweek. A per-session contractor amount is business revenue before expenses and unpaid time, not equivalent to employee wages. Compare employee status, cancellations, documentation time and who pays supervision. Funding arrangements and actual roles vary; neither role's higher percentile proves the reason for an individual's pay.\n\nCompare offers in the same location and at similar experience and responsibility levels. Multiply guaranteed paid hours and weeks by the rate, and list benefits, variable compensation, travel, unpaid documentation and required supervision separately. Both routes can require graduate training: compare net tuition after grants, borrowing costs, internship pay and the length and pay of supervised work. Five-year cumulative cash flow depends on the actual program, paid placements and start date; neither national wage row determines it. A bachelor's-level rehabilitation opening may offer earlier pay, but it is a different job and may not qualify for a clinical license. Ask whether the role leads to supervised counseling or an employment plan rather than only scheduling and data entry.",
+    "certs": [
+      {
+        "name": "State mental health counseling license",
+        "officialScope": "Licensure requirements vary by state. New York requires a qualifying graduate education, examination and 3,000 hours of acceptable post-degree supervised experience; a limited permit authorizes supervised practice only after issuance and under its terms.",
+        "workplaceBoundary": "In California the LPCC pathway includes the California Law and Ethics examination and the clinical examination; the board determines eligibility. A credential or degree earned elsewhere does not automatically confer a New York or California license.",
+        "verificationTips": "Check the target board’s current program, supervised-hour and examination rules before committing to a program. Confirm whether your specific employment setting is authorized and who supervises it.",
+        "officialLinks": [
+          {
+            "label": "New York LMHC requirements",
+            "href": "https://www.op.nysed.gov/professions/mental-health-counselors/license-requirements",
+            "note": ""
+          },
+          {
+            "label": "California LPCC clinical examination",
+            "href": "https://bbs.ca.gov/exams/lpcc",
+            "note": ""
+          },
+          {
+            "label": "California BBS LPCC pathway handbook",
+            "href": "https://www.bbs.ca.gov/pdf/publications/lpcc_handbook.pdf",
+            "note": "Pages 3–4: associate registration, supervised work and examinations."
+          }
+        ]
+      },
+      {
+        "name": "Rehabilitation counseling education and certification",
+        "officialScope": "BLS identifies a master’s degree in rehabilitation counseling or a related field as typical, while some positions accept a bachelor’s and some require a license or certification. The employer’s criteria, state rules and actual duties determine the threshold for a given opening. The Commission on Rehabilitation Counselor Certification offers the CRC credential; its eligibility categories include specified graduate rehabilitation programs and qualifying related-field graduates. An examination is part of certification.",
+        "workplaceBoundary": "Certification and licensure are different things. Neither a certification label nor a job title automatically authorizes clinical practice or makes a person the designated state VR plan approver.",
+        "verificationTips": "Read the job’s eligibility criteria, confirm whether a credential is required or preferred, and verify which work and supervision the employer permits.",
+        "officialLinks": [
+          {
+            "label": "BLS rehabilitation counseling handbook",
+            "href": "https://www.bls.gov/ooh/community-and-social-service/rehabilitation-counselors.htm",
+            "note": ""
+          },
+          {
+            "label": "CRCC CRC certification requirements",
+            "href": "https://crccertification.com/get-certified/",
+            "note": "Eligibility categories and exam; certification is separate from state licensure."
+          }
+        ]
+      },
+      {
+        "name": "State VR plan approval",
+        "officialScope": "For the federal-state vocational rehabilitation program, the eligible individual or representative agrees to and signs the IPE, and a qualified vocational rehabilitation counselor employed by the designated state unit approves and signs it.",
+        "workplaceBoundary": "A worksheet or draft facilitates discussion. It is not the approved IPE and does not itself authorize the purchase or delivery of services. Other programs and organizations can use different plans.",
+        "verificationTips": "Find out which agency employs the approving counselor and how the person receives a copy of the final plan.",
+        "officialLinks": [
+          {
+            "label": "Rehabilitation Act, IPE provisions",
+            "href": "https://www.ed.gov/media/document/rehabilitation-act-of-1973-amended-wioa-103644.pdf",
+            "note": "Page 60: informed choice and signatures."
+          },
+          {
+            "label": "Washington DSHS IPE worksheet",
+            "href": "https://www.dshs.wa.gov/media/17305/download?inline=",
+            "note": "DSHS 11-118 Rev. 06/2026, pages 1–2."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four offer details to verify",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Guaranteed pay",
+        "question": "How are paid hours, appointment cancellations, paperwork and travel treated?"
+      },
+      {
+        "label": "Level and development",
+        "question": "Which supervised counseling or plan-coordination responsibilities count toward advancement?"
+      },
+      {
+        "label": "Meaningful first work",
+        "question": "Will a new hire help prepare goals and receive feedback, or primarily schedule and enter records?"
+      },
+      {
+        "label": "Total cost",
+        "question": "Who pays graduate tuition, exams, supervision, benefits and professional fees, and which costs remain mine?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolios",
+    "title": "Build a 30-day work sample",
+    "summary": "Choose one track and make four different artifacts from public materials. These exercises do not involve real clients, clinical practice, submissions or a promise of employment. A reviewer can check each output against the cited source.",
+    "tracks": [
+      {
+        "id": "counseling",
+        "title": "Counseling documentation track",
+        "badge": "Four weekly artifacts",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET mental health task list and make a one-page map of three tasks, their possible outputs and the question of who may perform each task in your state. Cite the source and mark authority you have not verified."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the California BBS LPCC handbook and Southern Illinois University 2026–2027 counseling catalog. Compare California’s degree and supervised experience pathway with the catalog’s two clinical concentrations and shared coursework. Cite each source and distinguish a curriculum from a state licensing decision."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the O*NET mental health counselor task list to make a three-row documentation map. For each task, name a possible record, its purpose and a supervisor review question. Use no client data; label examples illustrative."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble the task map, training comparison and documentation map. Check each claim against its public source and label your invented record examples. List two board or supervisor questions; this does not authorize practice."
+          }
+        ]
+      },
+      {
+        "id": "rehabilitation",
+        "title": "Employment planning track",
+        "badge": "Four weekly artifacts",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET rehabilitation tasks and list three distinct deliverables with a client, employer or provider. Mark which actions require an agency decision or permission and which you can practice only on paper."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read 29 U.S.C. 723 in the 2024 U.S. Code edition. Map three service categories: counseling and guidance, job-related services, and training. Cite each paragraph and distinguish a listed possible service from a service approved for an individual."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read Indiana’s Employment Services manual, version 8.0, April 2025, printed pages 3–4. Make a discovery handoff: list three kinds of information, the participant’s role in choosing a goal, and when a provider might assist. Note that an authorization request form is optional. Cite the page; this paper summary is not a service authorization."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Compare Alaska DVR’s Your Plan to Get Work with Indiana’s Employment Services manual version 8.0, page 4. Make a two-column card showing Alaska’s plan-signing step and Indiana’s possible ways to request authorization. Cite both sources and note that state processes differ."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Pick an item to practice and a separate condition to investigate. These lists do not score your personality or determine which profession you should enter.",
+    "skillsHeading": "Skills to build",
+    "skillsOptions": [
+      {
+        "id": "listening",
+        "track": "roleA",
+        "label": "Clarify a goal",
+        "summary": "Practice asking a neutral question and recording a person’s stated goal without introducing an interpretation.",
+        "interviewQuestions": [
+          "What feedback does a new counselor get on goal setting and documentation?"
+        ]
+      },
+      {
+        "id": "review",
+        "track": "roleA",
+        "label": "Review a plan",
+        "summary": "Trace a counseling objective to its next review and mark what needs a supervisor’s decision.",
+        "interviewQuestions": [
+          "Who checks a new employee’s notes and how much supervision time is paid?"
+        ]
+      },
+      {
+        "id": "resources",
+        "track": "roleB",
+        "label": "Compare service information",
+        "summary": "List two sources for an employment or transportation question and record which fact each can verify.",
+        "interviewQuestions": [
+          "What resource research and client follow-up would I own?"
+        ]
+      },
+      {
+        "id": "coordination",
+        "track": "roleB",
+        "label": "Track a handoff",
+        "summary": "Record the agreed contact, response and next owner without adding confidential details.",
+        "interviewQuestions": [
+          "How does the team handle an unanswered provider or employer request?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "caseload",
+        "track": "roleA",
+        "label": "Time for records",
+        "summary": "Compare the expected number of visits with protected time for documentation and consultation. A large caseload may leave less room for reflection if no time is allocated.",
+        "interviewQuestions": [
+          "How are case load and note time set in this team?"
+        ]
+      },
+      {
+        "id": "emotional",
+        "track": "roleA",
+        "label": "Emotional demands",
+        "summary": "Ask about support when a conversation becomes difficult and the route for escalation. Consider what supervision and recovery time you need.",
+        "interviewQuestions": [
+          "What consultation is available when a case exceeds my scope?"
+        ]
+      },
+      {
+        "id": "travel",
+        "track": "roleB",
+        "label": "Travel and accessibility",
+        "summary": "Check whether meetings happen in an office, remotely or at partner sites and whether travel time is paid. The actual mix depends on the position.",
+        "interviewQuestions": [
+          "What did the last month’s site visits and mileage look like?"
+        ]
+      },
+      {
+        "id": "followup",
+        "track": "roleB",
+        "label": "External coordination",
+        "summary": "Consider whether following up with several providers and waiting for their decisions suits you. Check caseload and what happens when a service is delayed.",
+        "interviewQuestions": [
+          "Who takes over a case when a provider does not respond?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring a position description and ask for one example of a first assignment and its review."
+    ],
+    "crossTrackNote": "Both roles use listening and clear records, but their authority and daily deliverables differ. A preference for helping people alone will not tell you whether you want clinical counseling or service coordination.",
+    "offlinePrintHint": "Save the questions for a conversation with a program or employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute planning handoff",
+    "summary": "Choose track A or B. Use paper and the public Washington worksheet, with the complete invented facts below. This is a shortened field exercise, not clinical care, an application or an approved plan. Do not enter real personal information, contact anyone or submit a form.",
+    "publicLinksHeading": "Public worksheet: ",
+    "publicLinks": [
+      {
+        "label": "Washington DSHS IPE worksheet",
+        "href": "https://www.dshs.wa.gov/media/17305/download?inline=",
+        "note": "DSHS 11-118 Rev. 06/2026, pages 1–2."
+      }
+    ],
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Offline field card and simulated facts: ",
+    "factSummary": "DSHS 11-118, Rev. 06/2026: page 1 asks for the employment goal, item 1 reasons for choosing it, and item 3 other barriers. Page 2 item 5 asks for steps or services needed. The full form asks for more detail; use only these fields for this exercise.\n\nInvented case: the chosen goal is library assistant because the person likes organizing books. The bus timetable is unknown. The person permits sharing only a request for a written meeting agenda. The agenda has not arrived. No clinical facts, service approvals or diagnosis are supplied.",
+    "taskA": {
+      "title": "Track A: counseling conversation",
+      "instruction": "Write an open question about the upcoming meeting and a follow-up note. Preserve the worksheet goal and unknown barrier; respect the narrow sharing permission. Do not diagnose or propose treatment."
+    },
+    "taskB": {
+      "title": "Track B: employment planning",
+      "instruction": "Record the goal and reason in the corresponding worksheet fields, then propose one item 5 step to check the timetable. Describe the permitted agenda request and distinguish this worksheet from an approved agency IPE."
+    },
+    "rubricTitle": "Compare your note with the sample",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Choose one track. Meet both shared checks and both checks for the chosen track.",
+    "rubricItems": [
+      "Shared: Identify the library assistant goal and its location on page 1.",
+      "Shared: Mark the bus timetable unknown and limit external sharing to the agenda request.",
+      "Track A: Ask a non-diagnostic open question about the meeting.",
+      "Track A: Record a future counseling review without adding clinical facts or sending the worksheet.",
+      "Track B: Use item 5 on page 2 for a timetable-checking step.",
+      "Track B: Identify the narrow agenda request and state that the worksheet is not an approved IPE."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "Page 1 records the chosen library assistant goal. The bus timetable remains unknown, and only the request for a written agenda may be shared. Ask: “What would you like to discuss about the upcoming meeting?” Agree with the person whether to revisit that question at the next counseling meeting. Record that planned follow-up without inventing an answer, diagnosis or treatment. Keep this worksheet and any counseling information out of the employer request. The person can decide whether to discuss another concern later.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "On page 1, the goal is library assistant and the reason is enjoying the organization of books. The bus timetable is unknown; item 5 on page 2 can list checking the timetable with the person as a next step. With the stated permission, ask only for a written meeting agenda and record whether it arrives. This worksheet prepares a discussion and is not an approved IPE. For an actual public VR IPE, the individual or representative signs and the qualified state-unit counselor approves and signs."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Pick the tool that answers your present question; you do not need to complete every test.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Holland 60",
+        "tone": "accent",
+        "title": "Find tasks you want to explore",
+        "description": "Use the interest test when your direction is still open.",
+        "purposeHint": "Interest is a starting point, not a license or ability score.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare work style",
+        "meta": "Career test",
+        "tone": "roleA",
+        "title": "Explore work preferences",
+        "description": "Use the career test to consider working preferences and conditions.",
+        "purposeHint": "Choose this when you want to reflect on work style.",
+        "ctaLabel": "Open career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put another pair side by side",
+        "description": "Compare roles with different tasks and preparation.",
+        "purposeHint": "Use this when another occupation is on your shortlist.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next steps",
+        "meta": "Interest worksheet",
+        "tone": "roleB",
+        "title": "Keep questions for an interview",
+        "description": "Capture questions about supervision, workload and training costs.",
+        "purposeHint": "Use this when you are ready to investigate a specific opening.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each career profile",
+    "profileLinks": [
+      {
+        "label": "Mental health counselor",
+        "href": "/en/career/jobs/mental-health-counselors"
+      },
+      {
+        "label": "Rehabilitation counselor",
+        "href": "/en/career/jobs/rehabilitation-counselors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between the two careers?",
+      "answer": "Mental health counselors focus on counseling and treatment within their scope; rehabilitation counselors help people with disabilities pursue employment or independent-living goals and coordinate related services. Both listen, set goals and document work. Their outputs and approval paths differ, and one person may choose to work with both. Clinical rehabilitation counseling can include mental health counseling when the practitioner has the required qualifications and authorization, so review the actual assignment rather than treating the specialties as mutually exclusive."
+    },
+    {
+      "id": "degree",
+      "question": "Do I need a master’s degree for either role?",
+      "answer": "A mental health counselor path generally requires graduate education and supervised training, while rehabilitation counseling often calls for a master’s and some openings accept a bachelor’s. Check the specific role and jurisdiction. An early job in a related service setting can provide experience but does not automatically count toward a future license or replace a qualifying graduate program."
+    },
+    {
+      "id": "license",
+      "question": "Can I use one credential in every state?",
+      "answer": "No. States determine counseling licensure, and program, supervised experience and examination requirements must be verified with the destination board. New York describes a limited permit and supervised experience; California lists its law and ethics and clinical examinations. Rehabilitation job requirements vary by duties and employer, and a professional certification is distinct from a state license."
+    },
+    {
+      "id": "salary",
+      "question": "How should I compare two offers and future pay?",
+      "answer": "Compare guaranteed pay first: an employee salary, hourly rate, or any conditional per-session or productivity payment may have different unpaid time and benefits. Check whether advanced clinical responsibility, supervised plan work or a credential enters the employer’s grade and review process; do not assume it automatically raises pay. Avoid openings where the promised training consists entirely of scheduling or data entry by asking to see a supervised substantive assignment. For same-city, similar-level offers, calculate paid hours and weeks, then separately add benefits and subtract training, supervision, travel and unpaid paperwork. Contract revenue must first cover business expenses; it is not an employee salary."
+    },
+    {
+      "id": "careerchange",
+      "question": "Can I move from one career to the other?",
+      "answer": "Yes, but transferable interviewing and documentation skills do not replace the destination’s education, supervised practice or legal requirements. Before changing programs, ask the state board whether prior coursework and practicum count. For a rehabilitation job, compare its disability, employment-services and agency-plan duties with your experience and check the employer’s required credentials."
+    },
+    {
+      "id": "ai",
+      "question": "What can tools or AI help with in 2026?",
+      "answer": "A scheduling tool can organize appointments and a document template can prompt required fields. A tool-generated draft still needs a qualified person to verify accuracy, protect confidential information and decide whether it belongs in the authorized record. Tools cannot independently grant a license, consent to disclosure or approve an agency IPE. Do not put real client information into an unapproved system; follow the organization’s privacy rules."
+    },
+    {
+      "id": "client",
+      "question": "Does the client have a say in the employment plan?",
+      "answer": "Yes. The federal VR IPE framework provides for informed choice in the employment outcome, services and provider. The individual or representative agrees and signs, while a qualified counselor employed by the state unit approves and signs. A draft or worksheet supports that process but does not itself authorize services."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET mental health counselor",
+          "href": "https://www.onetonline.org/link/summary/21-1014.00",
+          "note": "Occupational tasks and work setting."
+        },
+        {
+          "label": "O*NET rehabilitation counselor",
+          "href": "https://www.onetonline.org/link/summary/21-1015.00",
+          "note": "Occupational tasks and work setting."
+        },
+        {
+          "label": "BLS counseling handbook",
+          "href": "https://www.bls.gov/ooh/community-and-social-service/substance-abuse-behavioral-disorder-and-mental-health-counselors.htm",
+          "note": ""
+        },
+        {
+          "label": "BLS rehabilitation counseling handbook",
+          "href": "https://www.bls.gov/ooh/community-and-social-service/rehabilitation-counselors.htm",
+          "note": ""
+        },
+        {
+          "label": "O*NET: BLS mental health parent group wages",
+          "href": "https://www.onetonline.org/link/localwages/21-1014.00?st=ME",
+          "note": "U.S. national row, May 2025, combined SOC 21-1018."
+        },
+        {
+          "label": "O*NET: BLS rehabilitation counselor wages",
+          "href": "https://www.onetonline.org/link/localwages/21-1015.00?st=ME",
+          "note": "U.S. national row, May 2025, SOC 21-1015."
+        },
+        {
+          "label": "BLS wage methodology",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Licensure and vocational rehabilitation planning",
+      "links": [
+        {
+          "label": "New York LMHC requirements",
+          "href": "https://www.op.nysed.gov/professions/mental-health-counselors/license-requirements",
+          "note": ""
+        },
+        {
+          "label": "California LPCC clinical examination",
+          "href": "https://bbs.ca.gov/exams/lpcc",
+          "note": ""
+        },
+        {
+          "label": "Rehabilitation Act, IPE provisions",
+          "href": "https://www.ed.gov/media/document/rehabilitation-act-of-1973-amended-wioa-103644.pdf",
+          "note": "Page 60: informed choice and signatures."
+        },
+        {
+          "label": "Washington DSHS IPE worksheet",
+          "href": "https://www.dshs.wa.gov/media/17305/download?inline=",
+          "note": "DSHS 11-118 Rev. 06/2026, pages 1–2."
+        },
+        {
+          "label": "Wisconsin VR plan description",
+          "href": "https://dwd.wisconsin.gov/dwd/forms/dvr/dvr-12726-e.htm",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "additional",
+      "title": "Training, certification and service planning",
+      "links": [
+        {
+          "label": "California BBS LPCC pathway handbook",
+          "href": "https://www.bbs.ca.gov/pdf/publications/lpcc_handbook.pdf",
+          "note": "Pages 3–4: associate registration, supervised work and examinations."
+        },
+        {
+          "label": "New York ACCES-VR IPE consumer brochure",
+          "href": "https://www.acces.nysed.gov/sites/acces/files/vr/ipebrochure.pdf",
+          "note": "Page 2: goals, services and counselor approval."
+        },
+        {
+          "label": "Alaska DVR: your plan to get work",
+          "href": "https://dol.alaska.gov/dvr/getting-work.htm",
+          "note": "Individual choice, plan items and signatures."
+        },
+        {
+          "label": "BLS percentile wages",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "How to interpret wage percentiles."
+        },
+        {
+          "label": "HHS HIPAA Privacy Rule summary",
+          "href": "https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html",
+          "note": "Privacy obligations for covered entities."
+        },
+        {
+          "label": "CRCC CRC certification requirements",
+          "href": "https://crccertification.com/get-certified/",
+          "note": "Eligibility categories and exam; certification is separate from state licensure."
+        },
+        {
+          "label": "Southern Illinois University 2026–2027 counseling graduate catalog",
+          "href": "https://gradcatalog.siu.edu/programs/care/",
+          "note": "Two clinical concentrations share required counseling coursework; professional authorization remains state-specific."
+        },
+        {
+          "label": "Indiana vocational rehabilitation employment services manual",
+          "href": "https://www.in.gov/fssa/ddars/files/VR-Manual-of-Employment-Services.pdf",
+          "note": "Version 8.0, April 2025, printed pages 3–4: discovery, provider and counselor roles."
+        },
+        {
+          "label": "U.S. Code: vocational rehabilitation services",
+          "href": "https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap16-subchapI-partA-sec723.htm",
+          "note": "2024 U.S. Code edition, section 723: categories of eligible services; rules and approval govern actual provision."
+        }
+      ]
+    }
+  ]
+}

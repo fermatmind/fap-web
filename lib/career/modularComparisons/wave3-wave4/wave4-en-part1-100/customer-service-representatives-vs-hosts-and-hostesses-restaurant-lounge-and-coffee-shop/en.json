@@ -1,0 +1,584 @@
+{
+  "pairId": "customer-service-representatives-vs-hosts-and-hostesses-restaurant-lounge-and-coffee-shop",
+  "locale": "en",
+  "title": "Customer Service Representatives vs. Restaurant Hosts: Resolve a Request or Coordinate the Dining Room?",
+  "shortTitle": "Customer Service Representatives vs. Restaurant Hosts",
+  "description": "Compare US customer service and restaurant host duties, pay, training and working conditions.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A guest asks about seating at a hotel restaurant. The party size and requested time are known, but lighting preference and table availability are not. A customer service representative may record the question, offer a respectful response and refer it to the restaurant team. A restaurant host may coordinate with that team about availability and ask the guest's preference before proposing a table. Neither worker can confirm a table or waiting time from an incomplete note.\n\nCustomer service representatives work across industries, responding to inquiries, recording interactions and resolving or referring issues. Restaurant hosts greet guests, handle reservations or waitlists and coordinate seating with dining-room staff. Both jobs use listening, clear communication and problem solving. The practical difference is the work product: a resolved case or documented handoff versus an organized arrival and seating flow. A restaurant can also employ customer service staff whose job is not the host stand; compare the actual assignment.\n\nO*NET associates customer service representatives with Holland CES and restaurant hosts with Holland SEC. These occupational interest patterns suggest activities to explore; they are not measures of ability or hiring requirements. You may prefer a series of varied service cases, the rhythm of a busy dining room, or a combination. A short paper exercise can inform that choice but cannot predict job performance.",
+    "roleA": {
+      "badgeTitle": "Customer service representative",
+      "riasecLabel": "Holland CES",
+      "aliases": "Customer service agent, client services representative",
+      "keywords": "Inquiries, cases, referrals"
+    },
+    "roleB": {
+      "badgeTitle": "Restaurant host",
+      "riasecLabel": "Holland SEC",
+      "aliases": "Restaurant hostess, dining room host",
+      "keywords": "Guests, waitlists, seating"
+    },
+    "interviewBoundaryTitle": "Who handles the request and seating?",
+    "interviewBoundaryQuestions": [
+      "Who answers the service inquiry?",
+      "Who confirms table availability?"
+    ],
+    "riasecBoundaryNote": "Occupational interests are prompts, not evidence of ability or authority."
+  },
+  "topology": {
+    "title": "One inquiry, two work paths",
+    "summary": "Service handoff and dining-room coordination use different checks.",
+    "ariaLabel": "Service and restaurant host paths",
+    "leftZoneTitle": "Service",
+    "leftSteps": [
+      {
+        "title": "Listen",
+        "detail": "Clarify the inquiry."
+      },
+      {
+        "title": "Record",
+        "detail": "Separate known and unknown facts."
+      },
+      {
+        "title": "Refer",
+        "detail": "Propose a paper handoff."
+      }
+    ],
+    "centerZoneTitle": "Shared note",
+    "upperBridge": {
+      "title": "Known",
+      "line1": "Party size and time are recorded.",
+      "line2": "Preference and availability are blank."
+    },
+    "lowerBridge": {
+      "title": "Unknown",
+      "line1": "Layout and wait time are unknown.",
+      "line2": "No guest contact is authorized."
+    },
+    "rightZoneTitle": "Hosting",
+    "rightSteps": [
+      {
+        "title": "Welcome",
+        "detail": "Ask a neutral preference question."
+      },
+      {
+        "title": "Check",
+        "detail": "Ask the restaurant team about availability."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Record the unresolved information."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "A restaurant can employ both roles; check the actual assignment.",
+    "roleAColumn": "Customer service representative",
+    "roleBColumn": "Restaurant host",
+    "expandButtonLabel": "Show 3 more rows: Work cost, Preparation, Boundary",
+    "collapseButtonLabel": "Hide 3 rows: Work cost, Preparation, Boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Purpose",
+        "roleA": "Resolve or refer a customer issue.",
+        "roleB": "Coordinate guest arrival, waitlist and seating.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Output",
+        "roleA": "Service response, case note or referral.",
+        "roleB": "Reservation entry, waitlist or seating handoff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Customer request, current policy and authorized records.",
+        "roleB": "Party size, requested time, preferences and current table status.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "CRM such as Salesforce, phone and knowledge base.",
+        "roleB": "Reservation book or system, floor plan and waitlist.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Customers, supervisors and service teams.",
+        "roleB": "Guests, servers, managers and dining-room staff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Contact queues, difficult calls and performance measures.",
+        "roleB": "Standing, peak arrivals and uncertain waits.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "Product, systems and escalation training.",
+        "roleB": "Reservation, seating and employer procedures.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A referral does not confirm a table.",
+        "roleB": "An incomplete note does not establish preference or availability.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A simulated hotel restaurant inquiry",
+    "summary": "The DOJ guide for places of lodging discusses restaurant and lounge service for guests who are blind or have low vision. It suggests asking about preferences such as lighting and offering assistance. This is a guide to a particular service context, not proof of a simulated guest's visual status or a complete legal assessment of any restaurant.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "A simulated guest asks about seating at a hotel restaurant. Four fields were planned: party size, requested time, lighting preference and table availability. The party size is two and the requested time is 6 p.m.; preference and availability are blank. Two of four fields are filled and two blank. Guest identity, visual status, layout, wait time and reservation policy are unknown. The note does not say the guest has a disability or requests assistance. It cannot establish a table, wait or preference, and no real guest, contact, reservation or seating is authorized.",
+    "triggerCaveat": "The simulated guest’s identity, visual status and actual table availability are unknown.",
+    "rows": [
+      {
+        "stage": "Service",
+        "roleLabel": "Customer service representative",
+        "tone": "roleA",
+        "verifiedFacts": "The note records two guests and a requested time of 6 p.m.",
+        "openGaps": "Preference and table availability are blank.",
+        "actionAndApproval": "Propose a neutral reply and paper referral."
+      },
+      {
+        "stage": "Hosting",
+        "roleLabel": "Restaurant host",
+        "tone": "roleB",
+        "verifiedFacts": "Two of four fields are filled.",
+        "openGaps": "Layout and wait time are unknown.",
+        "actionAndApproval": "Propose checking preference and availability on paper."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Do not infer preference",
+    "recoveryAcceptanceCriteria": "Both tracks identify unknowns and authorize no real activity.",
+    "defenseLayerNote": "The DOJ source concerns service in lodging facilities and does not establish this guest’s status."
+  },
+  "payAndCerts": {
+    "title": "Pay and preparation",
+    "summary": "Compare employee wages and duties-based food rules.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annualized employee wage estimates at the 10th, 25th, median, 75th and 90th percentiles were $31,750, $36,870, $44,770, $51,780 and $63,590 for customer service representatives. Restaurant hosts' corresponding figures were $22,340, $27,570, $31,200, $36,250 and $43,990. The medians differ by $13,570, but the distributions overlap. These annualized estimates use a standard 2,080-hour year to convert hourly wages; they do not equal the actual annual earnings of a part-time worker. A percentile describes an employee wage distribution, not a guaranteed starting wage or an experience level.\n\nOEWS excludes self-employed workers, employer benefits and premium pay such as overtime and shift differentials. Wages can include tips and certain bonuses, but an occupational median does not reveal whether a particular host receives tips or how an employer distributes them. Compare guaranteed base rate and hours, written tip or bonus terms, paid training, benefits, commute and schedule. A simulated service offer of $20 per hour for 30 guaranteed hours over 48 weeks yields $28,800 before tax. A simulated host offer of $16 per hour for 35 hours over 48 weeks yields $26,880 before tax, before any unguaranteed tips. These are calculations, not typical rates.\n\nTraining and paid start dates affect the comparison. For a hypothetical five-year window, Route A begins paid service work immediately at $30,000 each year with no training cost or borrowing, producing $150,000 before tax. Route B has an unpaid first year, $5,000 net training cost funded by $2,000 own cash and a $3,000 zero-interest loan, followed by four years at $32,000 with $750 principal repaid each year. Route B leaves $128,000 − $2,000 − $3,000 = $123,000, or $27,000 less under these invented assumptions. Borrowed tuition is counted through repayment, not deducted twice. Real training, wages, interest and paid hours differ.",
+    "certs": [
+      {
+        "name": "Customer service preparation",
+        "officialScope": "Product, systems and escalation training vary by employer.",
+        "workplaceBoundary": "A service title does not confirm a restaurant table.",
+        "verificationTips": "Ask about paid training and duties.",
+        "officialLinks": [
+          {
+            "label": "O*NET customer service",
+            "href": "https://www.onetonline.org/link/details/43-4051.00"
+          }
+        ]
+      },
+      {
+        "name": "Restaurant host preparation",
+        "officialScope": "Reservation, seating and guest-service training depend on the establishment.",
+        "workplaceBoundary": "An incomplete note cannot confirm a table or wait.",
+        "verificationTips": "Ask about waitlist systems and accessible service training.",
+        "officialLinks": [
+          {
+            "label": "O*NET restaurant hosts",
+            "href": "https://www.onetonline.org/link/details/35-9031.00"
+          }
+        ]
+      },
+      {
+        "name": "California and New York City examples",
+        "officialScope": "A Butte County, California food-handler guide includes hosts or hostesses who handle food among examples of food handlers, subject to its stated scope and exceptions. Ask the employer and local authority how the actual duties and location are classified. Do not assume that the guide imposes the same credential on every person called a host. New York City's food-protection information says a food establishment must have a supervisor with a Food Protection Certificate and the required permit. This is a city-specific establishment and supervisor requirement, not a statewide individual credential for every host. Check the business, assigned duties and current local rules. The paper exercise below involves no food handling or actual restaurant operation.",
+        "workplaceBoundary": "Food credentials attach to actual duties and local rules, not every host title.",
+        "verificationTips": "Verify actual food handling and the local authority.",
+        "officialLinks": [
+          {
+            "label": "Butte County food handler guide",
+            "href": "https://www.buttecounty.net/DocumentCenter/View/3751/Food-Handler-Card-Certification-PDF?bidId="
+          },
+          {
+            "label": "NYC food protection certificate",
+            "href": "https://nyc-business.nyc.gov/nycbusiness/description/food-protection-certificate"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the role",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Service",
+        "question": "Who resolves an exception?"
+      },
+      {
+        "label": "Hosting",
+        "question": "Who confirms table status?"
+      },
+      {
+        "label": "Pay",
+        "question": "Which hours and tips are guaranteed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore service and hosting",
+    "summary": "Build distinct paper artifacts using public sources and invented information.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Customer service representative",
+        "badge": "Service",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET customer service tasks (https://www.onetonline.org/link/details/43-4051.00). Map three tasks to an input, output and authority limit in nine cells using invented cases."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the O*NET task page to write a simulated order-issue note with five fields: request, source, action, owner and follow-up. Mark one policy detail unknown and do not promise a refund. Public source: https://www.onetonline.org/link/details/43-4051.00"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the DOJ lodging guide (https://www.ada.gov/resources/lodging-guide/). Draft a simulated service handoff with a neutral question, a source-scope note, an unresolved preference and a receiving team. Do not record real guest or health information."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California Butte County's food-handler guide (https://www.buttecounty.net/DocumentCenter/View/3751/Food-Handler-Card-Certification-PDF?bidId=). Write three employer questions about actual duties, training and which local rules apply; do not assert every service worker handles food. If the PDF does not load, Butte County describes a food handler as someone preparing, storing or serving food in a food facility; its examples include hosts who handle food. The county guide says covered employees have 30 days after hire to obtain the card. Ask which duties and exceptions apply to the actual job."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Restaurant host",
+        "badge": "Hosting",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET restaurant host tasks (https://www.onetonline.org/link/details/35-9031.00). Map three tasks to an input, output and uncertainty in nine cells using invented information."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the same task page to create a simulated three-party waitlist with party sizes, requested times and one table-status field marked unknown. Write two handoff questions for a supervisor; do not assign actual tables. Public source: https://www.onetonline.org/link/details/35-9031.00"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the DOJ lodging guide (https://www.ada.gov/resources/lodging-guide/). Write a one-page simulated shift briefing with two neutral preference questions, a source-scope note and a reminder not to assume disability. No guest contact is authorized."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read New York City's food-protection certificate page (https://nyc-business.nyc.gov/nycbusiness/description/food-protection-certificate). Draw a responsibility map distinguishing a food establishment, a certified supervisor and a host; add two questions about actual duties. Do not apply for a permit or claim the city rule applies statewide."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare a working shift",
+    "summary": "A representative might answer a question about an order, an account, a policy or an appointment. The worker clarifies the request, checks an authorized and current source and explains what happens next. If the decision is outside their authority, they record the issue and route it to the appropriate team. A useful case note separates the customer's statement, the information checked, the action taken and the person responsible for follow-up.\n\nIf an inquiry involves a restaurant, a representative may provide general information or transfer a question without working the dining room. A service employee should not promise an available table or a policy exception unless the employer's process authorizes that decision and current information supports it. A CRM, telephone system and knowledge base can preserve a handoff; O*NET lists Salesforce among examples of customer-service CRM software. The employer may use other tools.\n\nService work can involve several channels, difficult conversations and a monitored queue. A fast answer based on an outdated policy may create another complaint. Ask how the employer trains staff, how breaks and quality measures work, who may approve exceptions and how an unresolved case is handed to the next team. A respectful response does not require collecting unnecessary personal information.\n\nA host may greet guests, record a reservation or waitlist entry, check table status, communicate with servers and guide a party to a table. A busy shift can require attention to the number of guests, the status of tables and the capacity of the dining-room team. O*NET describes greeting and seating guests and coordinating with staff. Actual duties vary: a small restaurant may combine hosting with other tasks, while a larger one may have a separate reservation desk.\n\nThe output is an organized arrival and handoff, not merely a friendly greeting. A clear note can tell the team the party size, requested time, relevant preference and what remains to be confirmed. A host might use a reservation book or system, a floor plan and a waitlist. The host should not invent a wait time or assign a table from stale information. Ask who updates table status and how the team communicates when a table is delayed.\n\nThe Department of Justice's guide for lodging facilities discusses serving guests who are blind or have low vision in restaurant and lounge settings, including asking about lighting preferences and offering assistance. The source has that specific context; it does not establish that the simulated guest has a disability or that every preference question is a universal legal formula. Ask a guest what they need without making assumptions, and follow the establishment's accessible service procedures.\n\nCustomer service can take place in contact centers, offices, stores or other settings, with phone, chat or in-person work depending on the role. Remote or hybrid work is possible in some positions but must be verified in an offer. A representative may move among different policies and systems throughout a shift. Performance measures, repetitive contacts and emotionally difficult calls can matter as much as the job title.\n\nRestaurant hosts commonly work in a guest-facing environment where arrivals and departures change the workload. Standing, moving through the dining room, evenings, weekends and busy meal periods may be relevant to a particular position. The host coordinates with servers and managers while responding to guests who may be frustrated by a wait. Ask about breaks, staffing at peak times, accessibility training and how the team handles a conflict or an unavailable table.\n\nBoth jobs require a reliable handoff. A service note helps another team understand a question without requiring the guest to repeat it. A host's waitlist or seating record helps the dining-room team know what is confirmed and what remains open. Tools do not replace judgment: a reservation system can be out of date, and a case note can omit a policy condition. Workers should verify the current information within their assigned authority.\n\nFor service, ask which inquiries staff can resolve directly, what systems they use and who may approve an exception. How are response quality and queue times measured? Is training paid, and how does the team hand off a case without collecting unnecessary personal information?\n\nFor hosting, ask who updates table status, how the waitlist is managed and who can approve a reservation exception. What are the hours, physical duties and peak-period staffing? Does the role handle food, and what local training applies to the actual duties? Ask how tips, if any, are allocated and documented rather than assuming a tip pool.\n\nFor either job, ask whether a new worker can move from routine tasks into supervised core work. A service worker might prepare a reviewed case handoff; a host might learn a supervised waitlist and shift handoff. Ask who gives feedback and when responsibility is revisited. A title or interest code does not guarantee advancement.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Case handling",
+        "summary": "Clarify a request and owner.",
+        "interviewQuestions": [
+          "Who resolves an exception?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Waitlist",
+        "summary": "Track arrivals and table status.",
+        "interviewQuestions": [
+          "Who updates availability?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Recordkeeping",
+        "summary": "Document source and follow-up.",
+        "interviewQuestions": [
+          "Which system records a case?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Guest preference",
+        "summary": "Ask neutrally and coordinate.",
+        "interviewQuestions": [
+          "Who confirms a table?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Contact queues",
+        "summary": "Ask about quality and breaks.",
+        "interviewQuestions": [
+          "How are cases assigned?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Peak arrivals",
+        "summary": "Ask about staffing and support.",
+        "interviewQuestions": [
+          "How are waits handled?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask about paid systems training.",
+        "interviewQuestions": [
+          "Who handles escalation?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Food duties",
+        "summary": "Ask about actual food handling.",
+        "interviewQuestions": [
+          "Which local training applies?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who verifies information and approves a decision?"
+    ],
+    "crossTrackNote": "A paper handoff does not authorize a real reservation or seating.",
+    "offlinePrintHint": "Bring these questions to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a waitlist handoff",
+    "summary": "Choose one track; allow five minutes.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "OpenTable reservation and waitlist workflow",
+        "href": "https://support.opentable.com/s/article/Manage-reservations-on-OpenTable?language=en_US",
+        "note": "Official guide: Waitlist can be sorted by Added Time, Estimated Seat Time or Table; adding a party uses party size, wait time and name, with phone optional."
+      },
+      {
+        "label": "DOJ lodging guide",
+        "href": "https://www.ada.gov/resources/lodging-guide/",
+        "note": "Restaurant and lounge guidance in lodging context."
+      },
+      {
+        "label": "Customer service tasks",
+        "href": "https://www.onetonline.org/link/details/43-4051.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Restaurant host tasks",
+        "href": "https://www.onetonline.org/link/details/35-9031.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "OpenTable separates Waitlist, Reservations, Seated and Finished lists; Waitlist sorts by Added Time, Estimated Seat Time or Table. In a paper simulation, both parties arrive at 6:00 p.m.: A has two people and a 15-minute estimated wait; B has four people and a 10-minute estimate. Names, phone numbers, table availability, preferences and layout are unknown. Lee approves drafts; each author corrects their own. No login, contact, real-system entry, reservation or seating is authorized.",
+    "taskA": {
+      "title": "Track A · Customer service",
+      "instruction": "Cite OpenTable, DOJ and an O*NET task. Draft Lee two respectful sentences for Party A, including a neutral preference question, and a paper availability referral. State two unknowns; do not promise seating, assume disability or contact anyone."
+    },
+    "taskB": {
+      "title": "Track B · Restaurant host",
+      "instruction": "Cite OpenTable, DOJ and an O*NET task. Calculate estimated seating times, list parties in ascending Estimated Seat Time and ask about preference and availability. State two unknowns and explain why order guarantees no table. Do not log in or seat anyone."
+    },
+    "rubricTitle": "Check",
+    "rubricHeading": "Review",
+    "rubricPassRule": "Meet common and chosen-track checks.",
+    "rubricItems": [
+      "Common: Address Lee, cite OpenTable, DOJ and the role task; give two unknowns, distinguish an estimate from a confirmed table, and keep the handoff paper-only.",
+      "Common: Lee approves the paper draft and each writer corrects their own; no login, contact, real-system entry, reservation or seating is authorized.",
+      "Track A: Provide two respectful sentences and a neutral preference question, plus an availability referral; do not assume disability or promise seating.",
+      "Track B: Calculate Party B 6:10 and Party A 6:15, list B then A by ascending estimated seat time, ask about preference and availability, and do not claim a table or wait is guaranteed."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Lee, OpenTable lists estimated seat times; O*NET lists responding to inquiries, and DOJ discusses lighting preferences. A’s 15-minute estimate is not a confirmed table. “Thank you for your inquiry. Is there a lighting preference you would like us to note?” On paper, can the team check availability for two? Layout and availability are unknown; disability is not established. You approve my draft and I correct it; no login, contact, system entry, reservation or seating is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Lee, OpenTable lists Estimated Seat Time sorting; O*NET describes hosts coordinating seating, and DOJ discusses preferences. From 6:00, B’s 10-minute estimate is 6:10 and A’s 15-minute estimate is 6:15: ascending order is B, then A. Ask the team to check availability and each party’s lighting preference without assuming disability. Layout and availability are unknown; order guarantees neither a table nor a wait. You approve my draft and I correct it; no login, contact, system entry, reservation or seating is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Customer Service Representatives",
+        "href": "/en/career/jobs/customer-service-representatives"
+      },
+      {
+        "label": "Restaurant Hosts",
+        "href": "/en/career/jobs/hosts-and-hostesses-restaurant-lounge-and-coffee-shop"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "How should I compare the pay structure of these careers?",
+      "answer": "May 2025 annualized employee wage medians were $44,770 for customer service representatives and $31,200 for restaurant hosts, a $13,570 difference based on a standard 2,080-hour year, not actual annual income or an offer; actual hours matter. First, separate guaranteed hourly or salary pay from documented tips, bonuses, benefits and overtime premiums; OEWS can include tips but excludes premium pay and employer benefits. Second, ask whether case complexity, waitlist responsibility or supervision affects a grade or bonus and request written criteria, without assuming a raise. Third, compare same-market, similar-level offers using guaranteed hours, paid training, commute and only documented variable pay. Fourth, ask whether a new service worker can prepare a reviewed case handoff and a new host can learn a supervised waitlist and shift handoff, with paid training and feedback. None guarantees promotion."
+    },
+    {
+      "id": "2",
+      "question": "Is the 10th percentile an entry wage?",
+      "answer": "No. Percentiles describe employee wage distributions, not a starting salary scale. Ask for the initial base rate, guaranteed hours and paid training; do not assume that every host receives tips."
+    },
+    {
+      "id": "3",
+      "question": "How do employer and schedule affect pay?",
+      "answer": "Contact centers, stores and restaurants can offer different hours, base rates and variable compensation. Compare actual local offers and written tip terms; overtime and shift premiums and employer benefits are outside the OEWS wage measure."
+    },
+    {
+      "id": "4",
+      "question": "How can I compare five-year cash flow?",
+      "answer": "In the simulated example above, five years at $30,000 with no tuition yields $150,000 before taxes; one unpaid year, $2,000 own training cash, $3,000 zero-interest loan repayment and four $32,000 wage years leave $123,000. The $27,000 difference depends on invented assumptions. Do not count borrowed tuition twice; add actual interest and vary hours, costs and start dates for your offers."
+    },
+    {
+      "id": "5",
+      "question": "What can AI do in these careers in 2026?",
+      "answer": "Salesforce documents Einstein Service Replies for Email: a representative selects a recommended knowledge article and the tool drafts a reply for human review, editing and sending when enabled by the employer. This is one workflow, not proof of universal use. A person must verify policies, guest preferences and table availability; generated text does not authorize a reservation or seating."
+    },
+    {
+      "id": "6",
+      "question": "Does every host need a food certificate?",
+      "answer": "The California county guide addresses covered food-handling duties and exceptions, while the cited New York City page addresses a food-establishment supervisor. Neither establishes a universal credential for every host. Check the actual duties and local authority."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "Customer service tasks",
+          "href": "https://www.onetonline.org/link/details/43-4051.00"
+        },
+        {
+          "label": "Restaurant host tasks",
+          "href": "https://www.onetonline.org/link/details/35-9031.00"
+        },
+        {
+          "label": "Customer service wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4051.00"
+        },
+        {
+          "label": "Restaurant host wages",
+          "href": "https://www.onetonline.org/link/localwages/35-9031.00"
+        },
+        {
+          "label": "BLS OEWS news release",
+          "href": "https://www.bls.gov/news.release/pdf/ocwage.pdf#page=15"
+        },
+        {
+          "label": "Salesforce service replies",
+          "href": "https://help.salesforce.com/s/articleView?id=reply_recs_service_replies_email_intro.htm&language=en_US&type=5"
+        },
+        {
+          "label": "BLS OEWS methods, May 2025",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "OpenTable waitlist and reservation workflow",
+          "href": "https://support.opentable.com/s/article/Manage-reservations-on-OpenTable?language=en_US"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Guest service and local sources",
+      "links": [
+        {
+          "label": "DOJ lodging guide",
+          "href": "https://www.ada.gov/resources/lodging-guide/"
+        },
+        {
+          "label": "Butte County food handler guide",
+          "href": "https://www.buttecounty.net/DocumentCenter/View/3751/Food-Handler-Card-Certification-PDF?bidId="
+        },
+        {
+          "label": "NYC food protection certificate",
+          "href": "https://nyc-business.nyc.gov/nycbusiness/description/food-protection-certificate"
+        }
+      ]
+    }
+  ]
+}

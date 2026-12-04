@@ -1,0 +1,626 @@
+{
+  "pairId": "climate-change-policy-analysts-vs-environmental-compliance-inspectors",
+  "locale": "en",
+  "title": "Climate Change Policy Analysts vs. Environmental Compliance Inspectors: Evaluate a Rule or Document a Site?",
+  "shortTitle": "Climate Change Policy Analysts vs. Environmental Compliance Inspectors",
+  "description": "Compare US climate policy analysis and environmental inspection work, authority, pay and entry.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A regional team is considering a climate reporting change while an inspector prepares to visit a facility under a current permit. The analyst needs a defensible baseline and a comparison of options. The inspector needs to know the current conditions, the available evidence and the limits of access. A proposed rule is not automatically an existing permit requirement, and a missing record is not by itself proof of a violation.\n\nClimate change policy analysts research policy developments and their consequences. Environmental compliance inspectors examine activities and records against relevant requirements and document findings. Both may read regulations and work with emissions information, but the analyst's central deliverable is often an options analysis while the inspector's is a documented assessment within delegated authority.\n\nO*NET lists Holland IEC for climate change policy analysts and Holland CIR for environmental compliance inspectors. These codes describe work interests rather than a person’s ability or eligibility.\n",
+    "roleA": {
+      "badgeTitle": "Climate policy analyst",
+      "riasecLabel": "Holland IEC",
+      "aliases": "Climate analyst, environmental policy analyst",
+      "keywords": "Climate, policy, scenario, evidence"
+    },
+    "roleB": {
+      "badgeTitle": "Environmental compliance inspector",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Environmental inspector, compliance inspector",
+      "keywords": "Permit, inspection, access, evidence"
+    },
+    "interviewBoundaryTitle": "What is the decision?",
+    "interviewBoundaryQuestions": [
+      "Who evaluates policy options?",
+      "Who determines inspection authority and reviews findings?"
+    ],
+    "riasecBoundaryNote": "Interest codes describe activities, not legal authority or ability."
+  },
+  "topology": {
+    "title": "One issue, two evidence paths",
+    "summary": "Policy options and current inspection requirements use distinct records and authority.",
+    "ariaLabel": "Policy and inspection evidence",
+    "leftZoneTitle": "Policy analysis",
+    "leftSteps": [
+      {
+        "title": "Define",
+        "detail": "Record the baseline and assumptions."
+      },
+      {
+        "title": "Compare",
+        "detail": "Describe options and limitations."
+      },
+      {
+        "title": "Brief",
+        "detail": "Present evidence to decision makers."
+      }
+    ],
+    "centerZoneTitle": "Shared evidence",
+    "upperBridge": {
+      "title": "Source",
+      "line1": "Separate estimates from verified facts.",
+      "line2": "Keep units and dates."
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "A memo does not enact a rule.",
+      "line2": "A paper note does not authorize entry."
+    },
+    "rightZoneTitle": "Inspection",
+    "rightSteps": [
+      {
+        "title": "Prepare",
+        "detail": "Review permit and access authority."
+      },
+      {
+        "title": "Document",
+        "detail": "Record observations and unknowns."
+      },
+      {
+        "title": "Escalate",
+        "detail": "Consult the designated agency channel."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "An employer may combine tasks: an analyst can assess compliance implications and an inspector can help identify practical policy problems. Ask which law or program governs the work, who reviews findings and who can make a final decision. The most revealing difference is often what happens after the evidence is gathered: options are compared for a decision maker, or facts are documented against a specific current requirement.",
+    "roleAColumn": "Climate policy analyst",
+    "roleBColumn": "Environmental compliance inspector",
+    "expandButtonLabel": "Show 3 more rows: work cost, preparation and authority",
+    "collapseButtonLabel": "Hide 3 rows: work cost, preparation and authority",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main question",
+        "roleA": "How might a policy option affect emissions, cost or implementation?",
+        "roleB": "What do the current requirements and available evidence show?",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Typical output",
+        "roleA": "A briefing, scenario comparison or public policy analysis.",
+        "roleB": "An inspection record, evidence summary or follow-up request.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Inventories, research, comments, policy text and assumptions.",
+        "roleB": "Permit conditions, site observations, records and sampling information.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "EPA GHGRP, e-GGRT and FLIGHT data; spreadsheets and scenario assumptions.",
+        "roleB": "NPDES permits, Discharge Monitoring Reports, inspection checklists and chain-of-custody records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Researchers, agencies, stakeholders and decision makers.",
+        "roleB": "Facility contacts, agency staff, technical experts and counsel.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Public agencies, research organizations and consulting employers may work around policy decisions and project deadlines; uncertainty and public scrutiny add revision work.",
+        "roleB": "Government agencies and private compliance employers may schedule site visits and follow-up around permits or projects; travel and difficult access add work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "O*NET places the specialty in a job zone generally requiring extensive preparation, often graduate study; science, policy and research experience may transfer, depending on the posting.",
+        "roleB": "O*NET places this specialty in a job zone where a bachelor’s degree is common but not universal; regulatory, field and documentation experience may transfer subject to hiring and authority.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Authority",
+        "roleA": "An analysis informs a decision; it does not enact a rule.",
+        "roleB": "A job title alone does not establish a right to enter or issue a sanction.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An estimate and an access question",
+    "summary": "Consider a simulated team given two annual greenhouse gas estimates, 18,000 and 9,000 metric tons of carbon dioxide equivalent. Their arithmetic sum is 27,000 metric tons CO2e. The two figures are not necessarily a facility total: the sources covered, possible overlap, methods and completeness are unknown. A policy analyst can mark those assumptions and compare hypothetical reporting or reduction options without claiming a legal reporting obligation.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "The EPA Greenhouse Gas Reporting Program describes reporting for certain facilities emitting greenhouse gases, certain suppliers and facilities that inject carbon dioxide. Its source categories and rule conditions matter. A threshold on a general information page cannot determine whether the simulated site must report, especially without its category, boundaries, calculation method and reporting history. In real work the analyst would review the governing provisions and ask the responsible program for clarification.",
+    "triggerCaveat": "No facility applicability decision or real entry is authorized.",
+    "rows": [
+      {
+        "stage": "Policy estimate",
+        "roleLabel": "Climate policy analyst",
+        "tone": "roleA",
+        "verifiedFacts": "Two simulated estimates add to 27,000 metric tons CO2e.",
+        "openGaps": "Facility category, source coverage and calculation methods are unknown.",
+        "actionAndApproval": "Present a limited paper options note without determining reporting obligation."
+      },
+      {
+        "stage": "Site access",
+        "roleLabel": "Environmental compliance inspector",
+        "tone": "roleB",
+        "verifiedFacts": "A simulated NY DEC routine inspection is denied entry.",
+        "openGaps": "Permit terms and program-specific authority are not supplied.",
+        "actionAndApproval": "Describe agency guidance and consult the designated channel on paper."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Separate the decisions",
+    "recoveryAcceptanceCriteria": "The estimates are not a verified facility total; no legal applicability or violation is established. The NY policy applies to agency staff and the relevant program, and no entry is approved.",
+    "defenseLayerNote": "Separately, imagine a New York DEC staff member conducting a routine inspection under a permit is denied access, even after explaining possible consequences. DEC's OGC 7 guidance tells staff to avoid confrontation and contact central or regional counsel for advice when access continues to be denied. It addresses agency staff and program-specific authority; it is not a universal instruction for every inspector or jurisdiction. A paper note can describe the access issue, the missing permit terms and the need for advice without ordering entry or finding a violation.\n\nThe distinction between the two records protects the work. A scenario estimate may inform a policy conversation after its limitations are stated. An inspection note preserves what was observed, the relevant requirement and what still must be checked. Neither document should turn an assumption into an established fact. A formal finding or enforcement response depends on the applicable agency procedures and decision authority."
+  },
+  "payAndCerts": {
+    "title": "Pay and preparation",
+    "summary": "Both wage series cover broader employee occupations.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS annual wages at the 10th, 25th, median, 75th and 90th percentiles were $52,520, $64,490, $82,220, $107,970 and $140,010 for environmental scientists and specialists, including health. O*NET uses that broader category for climate change policy analysts. For the broader compliance officer group used for environmental compliance inspectors, the points were $48,220, $61,280, $80,730, $109,010 and $133,720. The first group's median is $1,490 higher, but its 75th percentile is below the compliance officer group's. Neither distribution is a pay survey of only these two specialties. OEWS measures straight-time employee pay, excluding overtime premiums and employer-provided benefits.\n\nOEWS describes wage and salary employees and excludes self-employed earnings. National figures combine locations, sectors and levels of experience. For either role, an hourly offer must be multiplied by guaranteed paid hours, while a salaried offer specifies an annual base. A federal position paid under the General Schedule uses a grade, step and applicable locality table; a state or consulting offer can use a different structure. For an inspection post, separately check travel time and any eligible overtime; for an analysis post, check project hours and whether extra work is paid. None of these terms is guaranteed by the job title. Compare an offer's base rate, retirement and health benefits, paid travel, overtime rules, field equipment and expected on-call work. Consulting revenue should be compared after expenses and separately from employee wages.\n\nCompare same-city offers at the same role level and guaranteed annual hours: multiply base hourly pay by guaranteed hours, then list documented benefits, travel and paid training separately. Treat variable overtime as a separate scenario. Model tuition after grants, loan costs and unpaid experience alongside realistic earnings, and test a delayed-hiring scenario. Ask how the employer sets grade and promotion criteria; a national median is not a starting offer.",
+    "certs": [
+      {
+        "name": "California Environmental Scientist LEAP entry",
+        "officialScope": "This California Environmental Scientist bulletin is a Limited Examination and Appointment Program (LEAP) pathway: applicants must satisfy LEAP disability-related eligibility and obtain California Department of Rehabilitation LEAP certification before taking that examination, as well as meet the listed educational qualifications. Some Department of Health Services positions may additionally require California Environmental Health Specialist registration. This is a specific pathway, not a universal role requirement.",
+        "workplaceBoundary": "The hiring classification and actual assignment determine requirements.",
+        "verificationTips": "Read the LEAP eligibility details and the actual position announcement; check separate ordinary pathways if relevant.",
+        "officialLinks": [
+          {
+            "label": "California exam bulletin",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=3093"
+          }
+        ]
+      },
+      {
+        "name": "New York environmental trainee entry",
+        "officialScope": "New York Civil Service lists qualifying degree fields and structured or on-the-job training for Environmental Program Specialist Trainee 1, a specific title whose work can include program support and regulated-activity review.",
+        "workplaceBoundary": "This title does not define every New York policy or inspection vacancy.",
+        "verificationTips": "Check the actual announcement and hiring authority.",
+        "officialLinks": [
+          {
+            "label": "New York title requirements",
+            "href": "https://www.cs.ny.gov/pco/pco-title-details/title-info.cfm?jobcode=1631110&type=Select"
+          }
+        ]
+      },
+      {
+        "name": "EPA federal inspection credentials",
+        "officialScope": "EPA’s RCRA compliance monitoring strategy describes federal inspector credentials and basic, health and safety, program-specific and refresher training for persons conducting inspections on EPA’s behalf.",
+        "workplaceBoundary": "This is program-specific federal authorization, not a universal private certificate or a substitute for state authority.",
+        "verificationTips": "Ask the responsible agency which training and authorization the assignment requires.",
+        "officialLinks": [
+          {
+            "label": "EPA RCRA monitoring strategy",
+            "href": "https://www.epa.gov/system/files/documents/2021-12/rcracms.pdf"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the job",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Policy",
+        "question": "Who reviews a baseline and makes decisions?"
+      },
+      {
+        "label": "Inspection",
+        "question": "Which agency program and access rules apply?"
+      },
+      {
+        "label": "Training",
+        "question": "What field or analysis training is paid?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore policy and inspection",
+    "summary": "Week 1 maps occupation tasks; week 2 builds a source-based artifact; week 3 compares public evidence; week 4 examines agency authority. Use only public sources and simulated information.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Climate policy analyst",
+        "badge": "Policy",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET analyst tasks (https://www.onetonline.org/link/details/19-2041.01). Make a task-to-evidence table with three activities and sources. Cite the source and label simulated facts; no site access or filing."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read EPA reporter categories (https://www.epa.gov/ghgreporting/ghg-reporters). Draft a one-page category map with at least two applicability questions. Cite the source and label simulated facts; no site access or filing."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read EPA GHGRP inventory comparison (https://www.epa.gov/ghgreporting/ghgrp-and-us-inventory-greenhouse-gas-emissions-and-sinks). Draw a comparison of facility and inventory coverage, with one limitation for each. Cite the source and label simulated facts; no site access or filing."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read NY DEC access policy (https://dec.ny.gov/regulatory/guidance-and-policy-documents/ogc-7-staff-access-to-property-or-premises). Write a policy memo explaining one implementation question and the agency authority boundary. Cite the source and label simulated facts; no site access or filing."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Environmental compliance inspector",
+        "badge": "Inspection",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET inspector tasks (https://www.onetonline.org/link/details/13-1041.01). Make a task-to-evidence table with three activities and sources. Cite the source and label simulated facts; no site access or filing."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read NY DEC access policy (https://dec.ny.gov/regulatory/guidance-and-policy-documents/ogc-7-staff-access-to-property-or-premises). Create a paper checklist listing authority, scope and a question for counsel. Cite the source and label simulated facts; no site access or filing."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read EPA reporter categories (https://www.epa.gov/ghgreporting/ghg-reporters). Build a fact-versus-unknown table with two category and data questions. Cite the source and label simulated facts; no site access or filing."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California Cal/OSHA inspection guide (https://www.dir.ca.gov/dosh/dosh_publications/What-to-expect-from-inspection.pdf). Compare California workplace safety inspection scope with the New York environmental access policy and identify one question for each agency. Cite the source and label simulated facts; no site access or filing."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Explore the actual assignment",
+    "summary": "A policy job can involve legislation, agency rules, organizational planning or public outreach. Ask for an example of a decision the team recently supported and what information was available at the time. Who chose the baseline? Who reviewed the model? Was the analyst asked to recommend one option or present several with their uncertainties? The answers help distinguish research responsibility from a role that mainly coordinates other people's work.\n\nFor an inspection position, ask which programs the employer enforces and what a new hire may do independently after training. A hazardous-waste inspection, a water permit review and an air program visit can involve different rules and tools. Ask what documents are reviewed before travel, how field observations are stored and how technical questions reach a supervisor. If site access is disputed, the governing authority and agency process matter more than a generic checklist.\n\nBoth paths involve communication with people who may disagree with the analysis. Ask how the employer responds to corrections and how it keeps a record of changed assumptions. A strong evidence trail lets a later reader distinguish an initial estimate, a verified observation and a final agency decision. That distinction can also protect the worker from pressure to give an answer before the necessary facts are available.\n\nA policy analyst may read research, assemble an inventory, examine a proposed rule and prepare a memo for colleagues or officials. The difficult part may be explaining why a comparison is uncertain rather than producing a single attractive number. Data can have different boundaries or collection periods. Meetings and public comments add competing perspectives, and a decision may change after new information or a revised mandate.\n\nAn inspector may prepare by reviewing permits and prior records, travel to a site, document observations and follow up on missing information. A complete record should show what was seen, when and under what authority, while separating observations from conclusions and unresolved questions. Site access and sampling procedures depend on the agency and program. Not every inspection results in a violation or an enforcement action.\n\nBefore accepting an offer, ask what proportion of the week is fieldwork, how reports are reviewed and how technical or legal questions are escalated. Ask a policy employer whether the job creates original analysis or coordinates reviews, and ask an inspection employer who signs notices and how safety and travel are managed. Both roles require clear writing, but they place that writing at different points in the decision process.\n\nThree work streams reveal different decisions. In greenhouse gas reporting, an analyst may compare GHGRP facility data with a broader emissions inventory, documenting coverage and assumptions. EPA uses e-GGRT to receive reporting and FLIGHT to display facility information; neither tool by itself proves the scope of every source or an individual facility's legal status. Ask who checks the baseline and how the team handles missing data.\n\nIn water permitting, an inspector may review an NPDES permit, Discharge Monitoring Reports and supporting laboratory records. EPA's inspection manual discusses tracing a report entry back to underlying records and includes example chain-of-custody materials. The relevant permit, sample method and program procedures determine what to check; a blank form alone cannot establish a violation. Ask which evidence can be collected, who handles sampling and how records are preserved.\n\nIn hazardous waste compliance, RCRA Subtitle C inspection work may involve generators, treatment, storage or disposal facilities. EPA's compliance monitoring strategy describes training and federal credentials for people conducting inspections on EPA's behalf. State roles and authorizations can differ. A policy analyst may evaluate an option's effects across programs; an inspector documents conditions in a particular authorized assignment. Ask which stream the job actually covers and who can make a formal finding.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Policy evidence",
+        "summary": "Separate assumptions and estimates.",
+        "interviewQuestions": [
+          "Who reviews the baseline?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Inspection record",
+        "summary": "Separate observation from conclusion.",
+        "interviewQuestions": [
+          "Who reviews the record?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Options",
+        "summary": "Compare alternatives and limitations.",
+        "interviewQuestions": [
+          "Who decides between options?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Permit scope",
+        "summary": "Identify the current requirements.",
+        "interviewQuestions": [
+          "Who clarifies authority?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Deadlines",
+        "summary": "Ask about review and consultation.",
+        "interviewQuestions": [
+          "How are assumptions revised?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Fieldwork",
+        "summary": "Ask about travel and safety.",
+        "interviewQuestions": [
+          "Which training is paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Collaboration",
+        "summary": "Ask about stakeholder input.",
+        "interviewQuestions": [
+          "Who approves the briefing?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Access",
+        "summary": "Ask about disputed entry.",
+        "interviewQuestions": [
+          "When is counsel consulted?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews findings and resolves uncertainty?"
+    ],
+    "crossTrackNote": "A paper memo does not enact a rule or authorize a site visit.",
+    "offlinePrintHint": "Bring your questions to an employer or agency."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try an estimate and an access note",
+    "summary": "Choose one track: five minutes.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "EPA GHG reporters",
+        "href": "https://www.epa.gov/ghgreporting/ghg-reporters",
+        "note": "Reporter categories."
+      },
+      {
+        "label": "NY DEC access policy",
+        "href": "https://dec.ny.gov/regulatory/guidance-and-policy-documents/ogc-7-staff-access-to-property-or-premises",
+        "note": "Routine inspection."
+      },
+      {
+        "label": "Policy analyst tasks",
+        "href": "https://www.onetonline.org/link/details/19-2041.01",
+        "note": "Track A."
+      },
+      {
+        "label": "Inspector tasks",
+        "href": "https://www.onetonline.org/link/details/13-1041.01",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated policy team receives two estimated annual source figures from a simulated site: 18,000 and 9,000 metric tons CO2e. Their coverage, calculation methods, facility category, historical reporting status and completeness are unknown. Separately, simulated NY DEC staff have a routine permitted inspection planned, but are denied entry after explaining possible consequences. There is no emergency and no further authority or legal facts are supplied. Lead Dana Lee approves paper drafts; each writer corrects their own. No real entry, inspection, filing, enforcement decision, communication or disclosure is authorized.",
+    "taskA": {
+      "title": "Track A · Policy note",
+      "instruction": "Write Lee a climate policy note with the arithmetic sum and two missing facts needed to assess how the estimate relates to EPA's reporting categories. Cite a relevant O*NET task, distinguish a simulated estimate from a legal applicability determination, and name one option for comparing policy impacts without inventing facility facts."
+    },
+    "taskB": {
+      "title": "Track B · Inspection note",
+      "instruction": "Write Lee an inspection note citing an O*NET inspector task and relevant NY DEC guidance for continued denial of entry in a routine permitted inspection. Identify two missing facts or documents needed to understand authority; distinguish agency guidance from a universal rule; do not authorize forced entry or make a finding of noncompliance. Separate Lee's paper approval from your own correction."
+    },
+    "rubricTitle": "Check",
+    "rubricHeading": "Review",
+    "rubricPassRule": "Meet common and chosen-track checks.",
+    "rubricItems": [
+      "Common: Cite an occupation task, give two unknowns and authorize no real activity.",
+      "Track A: Sum the two estimates, preserve applicability uncertainty and name a policy comparison.",
+      "Track B: Describe NY DEC guidance, preserve scope and distinguish approval from correction."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Dana, the two estimates total 27,000 metric tons CO2e per year, but their coverage and calculation methods are unknown. I would also check facility category and prior reporting status before assessing the rule. O*NET lists analyzing climate policy developments among the analyst's tasks. A policy comparison could examine estimated costs and emissions under two hypothetical reporting options once consistent data are available; it cannot decide this site's legal obligations from these numbers. Your approval covers this paper draft, which I will correct if its assumptions change.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Dana, documenting inspection findings is an O*NET inspector task. For this NY DEC scenario, the OGC 7 routine-inspection guidance directs staff to avoid confrontation and consult central or regional counsel if access remains denied; the policy also describes leaving and documenting the refusal. I would verify the permit's access provisions and the program-specific authority. This is agency-specific guidance, not a universal entry rule. Your approval is for the paper note; I will correct it if the relevant documents differ. I do not authorize entry or conclude a violation occurred."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Climate Change Policy Analysts",
+        "href": "/en/career/jobs/climate-change-policy-analysts"
+      },
+      {
+        "label": "Environmental Compliance Inspectors",
+        "href": "/en/career/jobs/environmental-compliance-inspectors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "What makes up the pay offer?",
+      "answer": "Compare base pay, guaranteed hours, leave, health and retirement benefits, travel and paid training; OEWS excludes overtime and independent earnings. Ask how duties, experience and qualifications affect the employer grade and promotion schedule. For comparable same-city roles, multiply guaranteed hourly pay by guaranteed hours, list benefits and costs separately, and model overtime as uncertain. Ask for concrete supervised learning and advancement criteria before assuming a repetitive or low-responsibility role will lead to promotion; include education costs and delayed hiring in the decision."
+    },
+    {
+      "id": "2",
+      "question": "How do I check grade and raises?",
+      "answer": "Ask the employer how experience, technical qualifications, duties and geographic location affect the actual grade. Request the pay range, promotion process, evaluation schedule and any public pay scale. A job title does not guarantee a grade or raise."
+    },
+    {
+      "id": "3",
+      "question": "How can I compare local offers?",
+      "answer": "For comparable levels and scheduled hours, calculate guaranteed base pay and list documented benefits, travel costs and paid training separately. Add variable overtime only as a separate scenario, not guaranteed salary. Compare the actual scope and work setting."
+    },
+    {
+      "id": "4",
+      "question": "What training and growth questions prevent a poor fit?",
+      "answer": "Ask whether the role offers supervised analysis or inspection experience, paid training and a clear path to greater responsibility. Repetitive documentation can be valuable; request concrete examples of feedback and progression before assuming a title will lead to promotion. Model tuition, loans and delayed hiring."
+    },
+    {
+      "id": "5",
+      "question": "Can an analyst become an inspector?",
+      "answer": "Related science and regulatory skills can transfer, but the hiring agency sets the education, experience, training and authority for the position. Field practice and permit documentation may require additional preparation."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these jobs in 2026?",
+      "answer": "AI assistance does not establish that either role will be replaced in 2026. Copilot in Word can summarize an electronic document and answer questions about it when subscription and organization settings allow. A worker could use it on an approved public document; this does not establish employer adoption. Check the source and context with a qualified person, follow confidentiality rules and keep professional decisions with authorized people. A generated summary does not establish compliance or authorize an inspection."
+    },
+    {
+      "id": "7",
+      "question": "Which path fits me?",
+      "answer": "Compare whether you prefer studying alternatives and communicating assumptions or documenting current conditions and following a defined inspection process. Speak to people in the relevant agency or industry before assuming every role has the same balance.\n\nSources: O*NET occupation tasks and wage pages; EPA Greenhouse Gas Reporting Program; California Cal/OSHA inspection guide; NY DEC OGC 7 access guidance."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "Policy tasks",
+          "href": "https://www.onetonline.org/link/details/19-2041.01"
+        },
+        {
+          "label": "Environmental scientist wages",
+          "href": "https://www.onetonline.org/link/localwages/19-2041.01"
+        },
+        {
+          "label": "Inspector tasks",
+          "href": "https://www.onetonline.org/link/details/13-1041.01"
+        },
+        {
+          "label": "Compliance officer wages",
+          "href": "https://www.onetonline.org/link/localwages/13-1041.01"
+        },
+        {
+          "label": "O*NET interest IEC",
+          "href": "https://www.onetonline.org/explore/interests/Investigative"
+        },
+        {
+          "label": "O*NET interest CIR",
+          "href": "https://www.onetonline.org/explore/interests/Conventional"
+        },
+        {
+          "label": "OPM 2026 General Schedule pay tables",
+          "href": "https://www.opm.gov/policy-data-oversight/pay-leave/salaries-wages/2026/general-schedule/"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Environmental programs",
+      "links": [
+        {
+          "label": "EPA GHG reporters",
+          "href": "https://www.epa.gov/ghgreporting/ghg-reporters"
+        },
+        {
+          "label": "EPA program overview",
+          "href": "https://www.epa.gov/ghgreporting/what-ghgrp"
+        },
+        {
+          "label": "EPA inventory comparison",
+          "href": "https://www.epa.gov/ghgreporting/ghgrp-and-us-inventory-greenhouse-gas-emissions-and-sinks"
+        },
+        {
+          "label": "40 CFR 98.2",
+          "href": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-98/subpart-A/section-98.2"
+        },
+        {
+          "label": "NY DEC access policy",
+          "href": "https://dec.ny.gov/regulatory/guidance-and-policy-documents/ogc-7-staff-access-to-property-or-premises"
+        },
+        {
+          "label": "NY DEC site review",
+          "href": "https://dec.ny.gov/get-involved/environmental-justice/operation-eco-quality"
+        },
+        {
+          "label": "CA Cal/OSHA inspection guide",
+          "href": "https://www.dir.ca.gov/dosh/dosh_publications/What-to-expect-from-inspection.pdf"
+        },
+        {
+          "label": "California environmental scientist bulletin",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=3093"
+        },
+        {
+          "label": "New York environmental trainee title",
+          "href": "https://www.cs.ny.gov/pco/pco-title-details/title-info.cfm?jobcode=1631110&type=Select"
+        },
+        {
+          "label": "EPA RCRA compliance monitoring strategy",
+          "href": "https://www.epa.gov/system/files/documents/2021-12/rcracms.pdf"
+        },
+        {
+          "label": "EPA NPDES inspection manual",
+          "href": "https://www.epa.gov/compliance/compliance-inspection-manual-national-pollutant-discharge-elimination-system"
+        },
+        {
+          "label": "EPA ECHO about data",
+          "href": "https://echo.epa.gov/resources/echo-data/about-the-data"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

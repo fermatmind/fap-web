@@ -1,0 +1,658 @@
+{
+  "pairId": "licensed-practical-and-licensed-vocational-nurses-vs-phlebotomists",
+  "locale": "en",
+  "title": "LPN or LVN vs. Phlebotomist: Patient Care or Specimen Collection?",
+  "shortTitle": "LPN or LVN vs. Phlebotomist",
+  "description": "Compare U.S. practical nursing and phlebotomy work, training, state credentials, wages and five-year cash flow. Try a safe specimen handoff on paper.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A patient says they feel unwell as a blood sample is being prepared. The practical nurse records and reports the patient’s concern; the phlebotomist checks the collection request, specimen identity and handoff. Choose nursing if you want a broader assigned care role over a shift. Choose phlebotomy if you want a focused collection and specimen-tracking role with short patient encounters. Both require careful communication, and their legal permissions are different.",
+    "roleA": {
+      "badgeTitle": "LPN or LVN",
+      "riasecLabel": "Holland SCR",
+      "aliases": "Licensed practical nurse; licensed vocational nurse",
+      "keywords": "Patient observation, nursing care, supervised practice, handoff"
+    },
+    "roleB": {
+      "badgeTitle": "Phlebotomist",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Phlebotomy technician; specimen collector",
+      "keywords": "Identity verification, specimen collection, labeling, laboratory handoff"
+    },
+    "interviewBoundaryTitle": "What would I actually hand over?",
+    "interviewBoundaryQuestions": [
+      "What patient observations and care records does a new LPN or LVN prepare, and who follows up?",
+      "Who verifies collection identifiers, resolves a mismatch and determines whether a specimen can be processed?"
+    ],
+    "riasecBoundaryNote": "These labels rank the FermatMind interest vectors, not ability or authorization. For nursing, Social is first and Conventional and Realistic tie exactly. For phlebotomy, Realistic 5.44 and Conventional 5.42 are nearly tied, followed by Investigative 4.69. Use interests as prompts to explore tasks, not proof of competence."
+  },
+  "matrix": {
+    "title": "Compare the work before choosing a program",
+    "summary": "Start with the care or collection outcome, then compare where the work happens and what the job costs you in time and energy.",
+    "roleAColumn": "LPN or LVN",
+    "roleBColumn": "Phlebotomist",
+    "expandButtonLabel": "Show 3 more dimensions: tools, permission and pay",
+    "collapseButtonLabel": "Hide extra 3 dimensions",
+    "rows": [
+      {
+        "id": "care",
+        "dimension": "Patient care and clinical record",
+        "roleA": "An LPN or LVN follows an assigned nursing plan, records observations and patient responses, and communicates changes to the supervising clinician. Depending on state authority and the workplace, the assignment may include medications or treatments. The handoff joins what the patient says with what the nurse observed and what remains to be followed up.",
+        "roleB": "A phlebotomist concentrates on collection and traceability: confirm the patient or donor identity, match the request, collect within the assigned authorization, label the sample, and hand it onward. Patient comfort and reactions matter, but a collection record does not replace the nursing care record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Where the work happens",
+        "roleA": "Compare long-term care, hospitals, home health and clinics by patient assignment, supervisor access and continuity of care. In a residential setting, one assignment can involve several needs across a shift. A clinic may organize work around visits and scheduled treatments; the actual assignment is set by the facility.",
+        "roleB": "Hospitals and diagnostic laboratories may receive requests from several services; outpatient collection sites work with scheduled visits and walk-ins. Donation and research settings have different purposes and procedures. Ask how requests reach the collection team, where samples go, and which staff own difficult handoffs.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "A patient and a specimen",
+        "roleA": "A patient says they feel unwell while a specimen request is being checked. The nursing track records the statement as reported and alerts the designated clinician. It does not turn the patient’s words into a diagnosis or decide whether a laboratory accepts a specimen.",
+        "roleB": "The collection track identifies a discrepancy between a request and the specimen identifier, preserves the source records, and tells the laboratory lead that the collection time is unknown. The laboratory’s authorized process determines what happens next; the collector does not invent a time or unilaterally resolve the mismatch.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and entry",
+        "roleA": "A state-approved practical nursing program and the licensing exam are the ordinary U.S. route described by BLS. A state nursing board issues the license and sets scope. Check the program’s approval, total net cost and clinical placement schedule before assuming the completion date.",
+        "roleB": "Postsecondary phlebotomy certificate programs can take less than a year; BLS also describes employer training for some entrants. State rules differ, and a national credential, employer hiring condition and state authorization are separate questions. Check local requirements before paying for a course.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Environment and tradeoffs",
+        "roleA": "Patient care can involve standing, lifting or assisting people, physical contact, body fluids and emotionally difficult conversations. Evening, weekend or holiday coverage may be required in a facility that operates continuously. Ask about staffing, support for transfers and the access to an appropriate supervisor.",
+        "roleB": "Collection work can involve repeated patient encounters, standing, exposure to blood and anxious or distressed patients. Some hospitals and labs schedule nights, weekends or holidays. Ask whether the job rotates between sites, who handles difficult collections and how breaks fit the collection schedule.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "A nursing record or electronic health record, care plan and vital-sign record organize observations and communication. The actual list of equipment and interventions depends on the assignment, training and setting. A useful note separates what the patient reported from what the nurse observed.",
+        "roleB": "A specimen request, identifier labels, collection supplies and handoff record connect the patient to the ordered work. An electronic laboratory workflow may display fields, but a readable screen does not prove identity or make a missing collection time known. Use the employer’s system and policy.",
+        "defaultVisible": false
+      },
+      {
+        "id": "scope",
+        "dimension": "Permission and supervision",
+        "roleA": "Nursing licenses and permitted tasks are state-specific. Texas describes LVN practice as directed and requires an appropriately licensed supervisor. California BVNPT identifies blood withdrawal as a separate post-licensure certification. A nursing license does not automatically establish every additional procedure skill.",
+        "roleB": "California CDPH distinguishes limited phlebotomy technician, certified phlebotomy technician I and II by the types of collection allowed. An employer may add its own training or hiring requirements. A national credential is not automatically a substitute for a state credential, and Texas collection requirements must be checked for the actual setting.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "Pay and progression",
+        "roleA": "Offers may use hourly base pay, shift differentials, overtime and benefits. Ask which nursing duties and credentials are recognized at each grade, what supervised patient care a new hire performs, and whether tuition assistance has conditions. A higher national percentile is not a guaranteed starting wage.",
+        "roleB": "Compare hourly rate, paid hours, shift differential and benefits on the same basis. A collection role can provide a shorter entry route, but total cost and timing depend on the program and the local job. Check whether the position includes identity verification and specimen handoff rather than limiting a new hire to clerical support.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One encounter, two different handoffs",
+    "summary": "This is a paper scenario, not a clinical protocol. The people responsible for a decision and the records needed to make it must be identified by the actual facility.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "A simulated patient, P-17, says “I feel unwell.” The request bears X-12 while the sample record bears X-21; collection time is unknown. There is no basis to decide which identifier is correct or infer the time.",
+    "triggerCaveat": "No actual patient or sample is involved. The nursing and laboratory leads below are assigned for this exercise only.",
+    "rows": [
+      {
+        "stage": "Record patient concern",
+        "roleLabel": "LPN or LVN",
+        "tone": "roleA",
+        "verifiedFacts": "The patient’s reported words and the source of the statement.",
+        "openGaps": "Clinical assessment and any response by the designated clinician.",
+        "actionAndApproval": "Report to the nursing supervisor; the designated clinician determines the clinical response under the facility process."
+      },
+      {
+        "stage": "Report record discrepancy",
+        "roleLabel": "Phlebotomist",
+        "tone": "roleB",
+        "verifiedFacts": "Request X-12, sample record X-21 and unknown collection time.",
+        "openGaps": "Which identifier is correct and whether the missing time can be established.",
+        "actionAndApproval": "Preserve both references and notify the laboratory supervisor. Do not change or reject the record independently."
+      },
+      {
+        "stage": "Resolve through authorized process",
+        "roleLabel": "Designated nursing and laboratory leads",
+        "tone": "roleB",
+        "verifiedFacts": "Both issues have distinct owners and remain open in this simulated handoff.",
+        "openGaps": "A documented verification and a clinical response.",
+        "actionAndApproval": "Each designated lead records the decision within the actual facility policy; the next worker receives the disposition and outstanding items."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When is the handoff complete?",
+    "recoveryAcceptanceCriteria": "The receiving clinical and laboratory leads have each recorded their response or an open next step, with the original identifiers and unknown time preserved. Whether any specimen can be processed is determined by the authorized laboratory process.",
+    "defenseLayerNote": "The patient concern and specimen discrepancy are separate questions. Neither a notification nor a paper record itself establishes a diagnosis or specimen acceptance."
+  },
+  "payAndCerts": {
+    "title": "Pay, training costs and credentials",
+    "salaryHeading": "Five percentiles and a five-year illustration",
+    "salaryBody": "Nationally, the phlebotomist 90th percentile of $58,780 is close to the nursing 25th percentile of $59,000; distributions overlap rather than ranking every worker. The 2025 BLS OEWS 10th, 25th, median, 75th and 90th annual figures are $49,740 / $59,000 / $64,400 / $76,030 / $83,440 for LPNs and LVNs, versus $35,780 / $38,190 / $45,230 / $48,930 / $58,780 for phlebotomists. California figures are $64,390 / $74,840 / $79,750 / $93,720 / $100,450 versus $45,490 / $47,800 / $56,040 / $62,790 / $74,340. Texas figures are $48,910 / $57,110 / $62,240 / $68,410 / $76,140 versus $32,570 / $36,560 / $40,450 / $47,690 / $53,560. These are exact occupational categories in the same year and geography, not entry salaries. Median differences can be subtracted descriptively; they do not predict the difference between two personal offers. OEWS covers wage and salary employees; annualized straight-time wages exclude overtime premiums and benefits.\n\nA job offer can combine hourly base pay, paid hours, shift differentials, overtime, benefits and education assistance. A covered nonexempt employee’s federal overtime baseline is at least 1.5 times the regular rate after 40 hours in a workweek; exemptions and state rules need separate checking. A nursing employer may attach a grade to assignment and credentials; a collection employer may differentiate locations, shift or duties. These are points to check in the actual pay scale, not proven universal causes of wage differences.\n\nFor a transparent illustration, assume a 12-month nursing program costs $12,000 after grants, then four years at $60,000: $240,000 gross pay less $12,000 education cost = $228,000. Assume six months in phlebotomy training costing $4,000 after grants, then 4.5 years at $42,000: $189,000 gross less $4,000 = $185,000. The five-year difference is $43,000 in this model. Both start at the same date, find work immediately and work full time at unchanged rates. This is not a forecast: taxes, living costs, unpaid time, benefits, raises and loan interest are excluded. A loan finances a cost rather than removing it; add its interest separately. Replace dates, net costs, paid hours and local offers to recalculate.",
+    "certs": [
+      {
+        "name": "State practical nursing license and NCLEX-PN",
+        "officialScope": "BLS describes an approved practical nursing program, licensing exam and state license. The state board determines eligibility, scope and supervision.",
+        "workplaceBoundary": "The license is an entry credential; a facility assignment and competency requirements determine what a particular nurse may do.",
+        "verificationTips": "Check school approval, examination eligibility, clinical placement and license status with the state board.",
+        "officialLinks": [
+          {
+            "label": "BLS nursing occupational handbook",
+            "href": "https://www.bls.gov/ooh/healthcare/licensed-practical-and-licensed-vocational-nurses.htm",
+            "note": "Education, duties and settings."
+          },
+          {
+            "label": "Texas Board of Nursing LVN scope",
+            "href": "https://www.bon.texas.gov/practice_scope_of_practice_lvn.asp.html",
+            "note": "Directed practice and authorized supervisors."
+          }
+        ]
+      },
+      {
+        "name": "California LVN blood withdrawal certification",
+        "officialScope": "California BVNPT states that an LVN must be certified by the Board for blood withdrawal. The Board distinguishes blood withdrawal, IV therapy and combined certification.",
+        "workplaceBoundary": "The extra certification does not independently authorize every task or replace workplace training and direction.",
+        "verificationTips": "Check the individual license record and the Board’s current post-licensure requirements.",
+        "officialLinks": [
+          {
+            "label": "California BVNPT FAQ",
+            "href": "https://www.bvnpt.ca.gov/about_us/faq.html",
+            "note": "Blood withdrawal certification."
+          }
+        ]
+      },
+      {
+        "name": "California phlebotomy certification levels",
+        "officialScope": "CDPH identifies LPT for skin puncture, CPT I for skin puncture and venipuncture, and CPT II for those methods plus arterial puncture.",
+        "workplaceBoundary": "Certification requirements and exceptions depend on the practitioner, setting and work. A national credential and a state certificate are distinct.",
+        "verificationTips": "Use CDPH requirements for the intended certificate, experience route and workplace. In Texas verify the specific role and setting with appropriate authorities and employer.",
+        "officialLinks": [
+          {
+            "label": "California phlebotomy certification",
+            "href": "https://www.cdph.ca.gov/Programs/OSPHLD/LFS/Pages/Phlebotomist.aspx",
+            "note": "Scope of LPT, CPT I and CPT II."
+          },
+          {
+            "label": "California phlebotomy FAQ",
+            "href": "https://www.cdph.ca.gov/programs/osphld/lfs/pages/phlebotomy-certificate-faq.aspx",
+            "note": "Settings, qualifications and exceptions."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four details to put in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Guaranteed pay",
+        "question": "What base rate, paid hours and shift premiums are guaranteed?"
+      },
+      {
+        "label": "Training and pay grade",
+        "question": "Which credentials and responsibilities change the grade, and who pays for training?"
+      },
+      {
+        "label": "Substantive work",
+        "question": "What supervised patient care or specimen handoffs will I perform as a new hire?"
+      },
+      {
+        "label": "Full offer",
+        "question": "What are the benefits, paid leave, commuting time and repayment obligations?"
+      }
+    ],
+    "summary": "Compare wages at the same time and place, then price the training route and the actual offer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute record handoff",
+    "summary": "Choose either track and write a short paper note. The CDC historical training guide supplies field names; this exercise is synthetic and does not test clinical skill or current laboratory acceptance rules. No real patient information, blood collection or diagnosis is involved.",
+    "publicLinksHeading": "Historical form guide: ",
+    "publicLinks": [
+      {
+        "label": "CDC specimen submission form training guide",
+        "href": "https://www.cdc.gov/infectious-diseases-labs/pdf/femb-50-34-specimen-submission-form-training-guide.pdf",
+        "note": "Historical version 2.0: PDF pages 16–18 and 27; not current submission instructions."
+      }
+    ],
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Offline fields and scenario: ",
+    "factSummary": "In the CDC version 2.0 training guide, page 16 identifies test order name and code. Pages 17–18 introduce specimen information, including collection date and time, material submitted and specimen source; page 27 identifies specimen IDs carried between pages. This historical guide is a field reference, not current acceptance policy.\n\nPaper scenario: the synthetic patient is P-17 and says “I feel unwell.” A request lists specimen ID X-12; a sample record lists X-21. The test name is “example test” and its code is T-01. Material is blood and source is venous blood as recorded in the scenario. The collection date is 10/02/2026; collection time is unknown. The designated nursing supervisor handles the patient concern and the laboratory supervisor receives the record discrepancy. No identity or time has been verified.",
+    "taskA": {
+      "title": "Track A: nursing handoff",
+      "instruction": "Write a short note recording the patient’s statement and the unresolved identifiers and time. Identify the nursing supervisor as recipient. Do not diagnose, supply missing facts or decide whether a specimen is accepted."
+    },
+    "taskB": {
+      "title": "Track B: laboratory handoff",
+      "instruction": "Write a short record identifying the request and sample IDs, date, unknown time and relevant test and material fields. Send the discrepancy to the laboratory supervisor, without changing a source record or deciding acceptance."
+    },
+    "rubricTitle": "Check your handoff",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Meet both shared checks plus both checks for your selected track.",
+    "rubricItems": [
+      "Both: Preserve P-17 and the request X-12 versus sample record X-21 without resolving the difference.",
+      "Both: State that collection time is unknown, and do not invent a time or decide specimen acceptance.",
+      "Track A: Record the patient’s own statement without a diagnosis.",
+      "Track A: Send the concern to the designated nursing supervisor.",
+      "Track B: Include test name and code, collection date, material and specimen source.",
+      "Track B: Send the discrepancy and missing time to the laboratory supervisor without changing either source record."
+    ],
+    "sampleAnswerALabel": "Sample A note: ",
+    "sampleAnswerA": "P-17 says, “I feel unwell.” I would document that statement as reported and notify the designated nursing supervisor for follow-up. The request identifies the specimen as X-12, while the sample record says X-21; I cannot determine which is correct from this packet. The collection time is unknown. I would preserve the records and communicate the open discrepancy rather than supply a time or decide whether the specimen will be accepted. This is a paper handoff, not a diagnosis.",
+    "sampleAnswerBLabel": "Sample B note: ",
+    "sampleAnswerB": "For synthetic patient P-17, the request lists X-12 and the sample record lists X-21. Example test, code T-01, has a recorded collection date of 10/02/2026; the collection time is unknown. The scenario lists blood as material and venous blood as source. I would send both identifier references and the missing time to the laboratory supervisor, keeping both source records unchanged. I would not invent a time, choose which ID is correct, or decide whether the laboratory accepts the specimen."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "A 30-day work sample, with a decision at the end",
+    "summary": "Choose one or try both tracks. Use synthetic information and public materials only. These are career exploration exercises, not clinical training or credentials.",
+    "tracks": [
+      {
+        "id": "nursing",
+        "title": "Nursing communication track",
+        "badge": "Care track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the BLS nursing duties and make a one-page map of four activities: observation, assigned care, documentation and escalation. Under each, identify one question about the supervising clinician. Check that every activity has a source and that no entry claims independent diagnosis."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a two-column simulated care record with three patient statements and three observations. Label the origin of every line. Ask a peer to identify which sentences are reported statements without seeing your labels; correct any ambiguity."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compare California and Texas nursing scope using the two board pages. Create a table with the license, supervisor and blood withdrawal question. Give each cell a source link, and mark any unanswered detail as a question rather than a conclusion."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a one-page shift handoff from invented notes, including one open question and a named recipient. Check it against the source notes for omissions and invented facts. Record a decision: do you want to investigate the nursing program and its clinical requirements further, and why?"
+          }
+        ]
+      },
+      {
+        "id": "collection",
+        "title": "Specimen documentation track",
+        "badge": "Collection track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the BLS phlebotomy duties and draw a six-step paper map from request through identity, collection, labeling and laboratory handoff. Mark where the assigned worker must consult local procedures. Confirm that each step is traceable to a source."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Using the historical CDC guide, build a blank field dictionary with test order name and code, date, time, material, source and specimen identifiers. Cite the PDF page for each group. Keep it as a historic learning example, not a current submission form."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make three synthetic records: one complete, one with a missing time and one with differing identifiers. Write a discrepancy note for each incomplete record, preserving original values and naming the laboratory supervisor. A peer should be able to locate both gaps without guessing."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a California credential comparison for LPT, CPT I and CPT II using CDPH’s own scope descriptions. Add a separate column for the employer’s requirements and leave unknown entries open. Decide whether to investigate an approved program and how the collection setting affects your choice."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Select the skills you want to develop and separately check the conditions you can sustain. Neither list is a qualification or a diagnosis.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "observation",
+        "track": "roleA",
+        "label": "Record a patient observation",
+        "summary": "Separate a patient statement from an observed fact.",
+        "interviewQuestions": [
+          "How does a new nurse document and report a change?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleA",
+        "label": "Hand over a care concern",
+        "summary": "Write what is known, who was told and what remains open.",
+        "interviewQuestions": [
+          "Who receives a nursing handoff on this shift?"
+        ]
+      },
+      {
+        "id": "identity",
+        "track": "roleB",
+        "label": "Compare identifiers",
+        "summary": "Find an inconsistency without altering either record.",
+        "interviewQuestions": [
+          "Who resolves a request and label mismatch?"
+        ]
+      },
+      {
+        "id": "trace",
+        "track": "roleB",
+        "label": "Trace a specimen record",
+        "summary": "Follow the request, collection information and laboratory handoff.",
+        "interviewQuestions": [
+          "Which collection records does the new hire complete?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "care",
+        "track": "roleA",
+        "label": "Ongoing care",
+        "summary": "Consider the physical and emotional demands of supporting patients over a shift.",
+        "interviewQuestions": [
+          "What support is available for patient transfers?"
+        ]
+      },
+      {
+        "id": "supervision",
+        "track": "roleA",
+        "label": "Supervision and shift coverage",
+        "summary": "Check how the supervising clinician is reached and when support is on site.",
+        "interviewQuestions": [
+          "How is supervision arranged for this shift?"
+        ]
+      },
+      {
+        "id": "contact",
+        "track": "roleB",
+        "label": "Repeated patient encounters",
+        "summary": "Consider standing, time pressure and helping anxious patients.",
+        "interviewQuestions": [
+          "What does a full collection shift look like?"
+        ]
+      },
+      {
+        "id": "sites",
+        "track": "roleB",
+        "label": "Work sites and hours",
+        "summary": "Compare travel, start times, nights and weekends.",
+        "interviewQuestions": [
+          "Does this role rotate between collection sites?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring one program and one job posting to your next discussion."
+    ],
+    "crossTrackNote": "Skills and conditions are separate decisions. A preference for one task does not erase a schedule or physical constraint.",
+    "offlinePrintHint": "Save the questions and compare two actual openings."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Pick the tool that answers your current question; you do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore activities across six interest dimensions.",
+        "purposeHint": "Use it when you are still choosing a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on working style and conditions.",
+        "purposeHint": "Use it to consider how you want to work.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two occupations",
+        "description": "Place another pair side by side.",
+        "purposeHint": "Use it when an adjacent role is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Prepare an action plan",
+        "description": "Record your program and interview questions.",
+        "purposeHint": "Use it when you are ready to investigate a specific opening.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Licensed Practical and Licensed Vocational Nurses",
+        "href": "/en/career/jobs/licensed-practical-and-licensed-vocational-nurses"
+      },
+      {
+        "label": "Phlebotomists",
+        "href": "/en/career/jobs/phlebotomists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "Which job pays more, and what should I compare in an offer?",
+      "answer": "The national 2025 median is $64,400 for LPNs and LVNs and $45,230 for phlebotomists, but the distributions overlap and a local offer may differ. Compare guaranteed hourly pay times realistic paid hours first; add shift premiums, overtime and bonuses separately, then list health and retirement benefits. For a covered nonexempt employee, federal overtime generally starts after 40 hours in a workweek at 1.5 times the regular rate. Check whether the employer’s pay grade recognizes credentials, patient-care responsibility or collection assignments, without assuming those factors guarantee a raise. Ask what substantive supervised care or specimen handoff a new hire will learn, not just whether the title sounds clinical. Compare offers in the same location and at similar experience levels, accounting for paid leave, commuting and training costs."
+    },
+    {
+      "id": "entry",
+      "question": "Which route can get me into a healthcare job sooner?",
+      "answer": "A phlebotomy certificate may take less than a year according to BLS, while practical nursing requires an approved program and licensure. Neither timeline guarantees a job: compare course admission, clinical placement, state credentials and the actual hiring date. The five-year illustration above shows how a shorter training period can start earnings earlier while a higher assumed nursing wage changes later totals. Replace every assumption with your own quotes and realistic work schedule."
+    },
+    {
+      "id": "california",
+      "question": "Can a California LVN draw blood without another credential?",
+      "answer": "California BVNPT states that an LVN needs Board certification for blood withdrawal. CDPH has separate LPT, CPT I and CPT II categories for phlebotomy technicians with different collection scopes. These are different credential systems. Confirm the practitioner’s license, the task, and the facility’s rules before assuming that any certificate or course alone authorizes work."
+    },
+    {
+      "id": "texas",
+      "question": "How does supervision work for a Texas LVN?",
+      "answer": "Texas describes LVN nursing practice as directed and requires supervision by an appropriately licensed professional, such as an RN, physician or another supervisor named by the Board. The Board explains that supervision does not always require the supervisor to be physically on site. The correct arrangement depends on the clinical situation and the employer. This page does not determine the licensing requirements for every Texas phlebotomy setting."
+    },
+    {
+      "id": "transition",
+      "question": "Can I move from phlebotomy into nursing?",
+      "answer": "Yes, collection experience can help you explore patient communication and recordkeeping, but it does not replace a state-approved nursing program, examination or license. Check admission prerequisites, net costs and clinical schedules. Moving the other way also requires checking the collection role’s state and employer conditions; nursing experience alone does not establish every collection credential."
+    },
+    {
+      "id": "fit",
+      "question": "What if I like patients but dislike blood collection?",
+      "answer": "Look closely at the nursing assignment rather than assuming it never involves blood or body fluids. Nursing can include hands-on care and procedures, while phlebotomy centers on obtaining and documenting blood specimens. Ask the program and employer which activities and physical conditions are unavoidable, then use a safe paper exercise or an authorized observation opportunity to explore the work."
+    },
+    {
+      "id": "automation",
+      "question": "What can digital tools help with in 2026?",
+      "answer": "An electronic record can present patient and request fields, and a laboratory system can organize labels and handoff records. These tools can make information available in a structured place; they cannot establish a missing fact merely by displaying a field. Staff still verify identities, report discrepancies and respond to patients within their authorization and workplace procedures. This comparison does not claim a measured replacement rate for either job."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations, wages and methods",
+      "links": [
+        {
+          "label": "O*NET LPN and LVN",
+          "href": "https://www.onetonline.org/link/summary/29-2061.00",
+          "note": "Tasks and work context."
+        },
+        {
+          "label": "O*NET phlebotomists",
+          "href": "https://www.onetonline.org/link/summary/31-9097.00",
+          "note": "Tasks and work context."
+        },
+        {
+          "label": "BLS nursing occupational handbook",
+          "href": "https://www.bls.gov/ooh/healthcare/licensed-practical-and-licensed-vocational-nurses.htm",
+          "note": "Education, duties and settings."
+        },
+        {
+          "label": "BLS phlebotomy occupational handbook",
+          "href": "https://www.bls.gov/ooh/healthcare/phlebotomists.htm",
+          "note": "Education, duties and settings."
+        },
+        {
+          "label": "O*NET national and California LPN/LVN wages",
+          "href": "https://www.onetonline.org/link/localwages/29-2061.00?st=CA",
+          "note": "BLS 2025 employee wage percentiles."
+        },
+        {
+          "label": "O*NET national and California phlebotomist wages",
+          "href": "https://www.onetonline.org/link/localwages/31-9097.00?st=CA",
+          "note": "BLS 2025 employee wage percentiles."
+        },
+        {
+          "label": "O*NET Texas LPN/LVN wages",
+          "href": "https://www.onetonline.org/link/localwages/29-2061.00?st=TX",
+          "note": "BLS 2025 employee wage percentiles."
+        },
+        {
+          "label": "O*NET Texas phlebotomist wages",
+          "href": "https://www.onetonline.org/link/localwages/31-9097.00?st=TX",
+          "note": "BLS 2025 employee wage percentiles."
+        },
+        {
+          "label": "BLS OEWS questions and methods",
+          "href": "https://www.bls.gov/oes/oes_ques.htm",
+          "note": "Wage coverage and exclusions."
+        },
+        {
+          "label": "Federal Student Aid: compare offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net price and borrowed funds."
+        },
+        {
+          "label": "OSHA bloodborne pathogens",
+          "href": "https://www.osha.gov/bloodborne-pathogens",
+          "note": "Occupational exposure controls."
+        },
+        {
+          "label": "U.S. Department of Labor overtime fact sheet",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay",
+          "note": "Covered nonexempt overtime; revised October 2019."
+        },
+        {
+          "label": "2025 OEWS technical release",
+          "href": "https://www.bls.gov/news.release/pdf/ocwage.pdf",
+          "note": "Survey wage definition, page 6."
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "State qualifications and supervision",
+      "links": [
+        {
+          "label": "California BVNPT FAQ",
+          "href": "https://www.bvnpt.ca.gov/about_us/faq.html",
+          "note": "Blood withdrawal certification."
+        },
+        {
+          "label": "California phlebotomy certification",
+          "href": "https://www.cdph.ca.gov/Programs/OSPHLD/LFS/Pages/Phlebotomist.aspx",
+          "note": "Scope of LPT, CPT I and CPT II."
+        },
+        {
+          "label": "California phlebotomy FAQ",
+          "href": "https://www.cdph.ca.gov/programs/osphld/lfs/pages/phlebotomy-certificate-faq.aspx",
+          "note": "Settings, qualifications and exceptions."
+        },
+        {
+          "label": "Texas Board of Nursing LVN scope",
+          "href": "https://www.bon.texas.gov/practice_scope_of_practice_lvn.asp.html",
+          "note": "Directed practice and authorized supervisors."
+        },
+        {
+          "label": "California LVN post-licensure certification",
+          "href": "https://www.bvnpt.ca.gov/education/vn_postlicensure.shtml",
+          "note": "The Board describes distinct blood-withdrawal and IV certificates."
+        },
+        {
+          "label": "2026 NCLEX-PN test plan",
+          "href": "https://www.ncsbn.org/public-files/2026_pn_test-plan.pdf",
+          "note": "Practical nurse examination and scope."
+        }
+      ]
+    },
+    {
+      "id": "specimen",
+      "title": "Historical specimen form training",
+      "links": [
+        {
+          "label": "CDC specimen submission form training guide",
+          "href": "https://www.cdc.gov/infectious-diseases-labs/pdf/femb-50-34-specimen-submission-form-training-guide.pdf",
+          "note": "Historical version 2.0: PDF pages 16–18 and 27; not current submission instructions."
+        }
+      ]
+    }
+  ],
+  "topology": {
+    "title": "Two records meet at one encounter",
+    "summary": "The nursing and specimen records address different questions; the organization assigns the people who can decide the next step.",
+    "ariaLabel": "Nursing handoff and specimen handoff",
+    "leftZoneTitle": "Nursing care",
+    "leftSteps": [
+      {
+        "title": "Observe and listen",
+        "detail": "Separate a patient statement from observed information."
+      },
+      {
+        "title": "Record and report",
+        "detail": "Send the concern to the designated clinical lead."
+      },
+      {
+        "title": "Follow the plan",
+        "detail": "Document the response under the assignment."
+      }
+    ],
+    "centerZoneTitle": "Patient and specimen",
+    "upperBridge": {
+      "title": "Patient concern",
+      "line1": "Reported statement",
+      "line2": "Nursing handoff"
+    },
+    "lowerBridge": {
+      "title": "Specimen question",
+      "line1": "Request and label",
+      "line2": "Laboratory handoff"
+    },
+    "rightZoneTitle": "Specimen collection",
+    "rightSteps": [
+      {
+        "title": "Check the request",
+        "detail": "Match identifiers and test information."
+      },
+      {
+        "title": "Record collection",
+        "detail": "Record known information under site policy."
+      },
+      {
+        "title": "Escalate discrepancy",
+        "detail": "Give the laboratory lead the open question."
+      }
+    ]
+  }
+}

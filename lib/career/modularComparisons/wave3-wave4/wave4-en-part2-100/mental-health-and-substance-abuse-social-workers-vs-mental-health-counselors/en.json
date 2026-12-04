@@ -1,0 +1,622 @@
+{
+  "pairId": "mental-health-and-substance-abuse-social-workers-vs-mental-health-counselors",
+  "locale": "en",
+  "title": "Mental Health Social Worker vs. Mental Health Counselor: Which Work Do You Want to Own?",
+  "shortTitle": "Mental Health Social Worker vs. Mental Health Counselor",
+  "description": "Compare U.S. social work and counseling duties, wages, education and state licensure, then try a five-minute paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A person wants to attend a community activity, but the ride is uncertain. One professional may help follow a service connection through to confirmation; another may help the person explore a goal and what they want to try. Both listen, document and work within an organization. A clinical social worker may also provide counseling when properly qualified and authorized, so neither task list belongs exclusively to one title. Mental health and substance use social workers can assess needs, coordinate resources, conduct interventions and support people facing mental health or substance use concerns. Mental health counselors provide counseling and prevention services, including work with individuals or groups. The exact combination of care coordination, therapy and documentation depends on the position, training and state authorization. Before choosing a degree, compare the actual deliverable in an opening and who supervises it.",
+    "roleA": {
+      "badgeTitle": "Mental health and substance use social worker",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Mental health social worker; substance use social worker",
+      "keywords": "Case management, referral follow-up, LCSW, recovery"
+    },
+    "roleB": {
+      "badgeTitle": "Mental health counselor",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Mental health counselor",
+      "keywords": "Counseling, treatment plan, progress note, LMHC"
+    },
+    "interviewBoundaryTitle": "Ask who owns the work",
+    "interviewBoundaryQuestions": [
+      "Which assessment and referral follow-up would I document, and who reviews my work?",
+      "Which counseling goals and progress notes would I develop, and how does supervision work?"
+    ],
+    "riasecBoundaryNote": "Both FermatMind vectors rank Social, Investigative and Conventional highest: **Holland SIC**. Their separate occupational interest code is SI in both profiles. These labels describe interests to explore; they do not establish skill, readiness to treat anyone or a license."
+  },
+  "topology": {
+    "title": "Two records, one person’s goal",
+    "summary": "Coordination and counseling may support the same goal but have different records and authorization. Information does not automatically move between them.",
+    "ariaLabel": "Coordination and counseling for a fictional goal",
+    "leftZoneTitle": "Coordination",
+    "leftSteps": [
+      {
+        "title": "Clarify the goal",
+        "detail": "Record the person’s own request."
+      },
+      {
+        "title": "Check a connection",
+        "detail": "Track the referral and unresolved availability."
+      },
+      {
+        "title": "Review the result",
+        "detail": "Document who confirms the next step."
+      }
+    ],
+    "centerZoneTitle": "Person’s goal",
+    "upperBridge": {
+      "title": "Possible handoff",
+      "line1": "Purpose and recipient",
+      "line2": "Check lawful basis"
+    },
+    "lowerBridge": {
+      "title": "Open questions",
+      "line1": "Permission unknown",
+      "line2": "Keep records separate"
+    },
+    "rightZoneTitle": "Counseling",
+    "rightSteps": [
+      {
+        "title": "Listen",
+        "detail": "Explore the concern within the authorized role."
+      },
+      {
+        "title": "Agree on a goal",
+        "detail": "Record the person’s priorities."
+      },
+      {
+        "title": "Review progress",
+        "detail": "Discuss the person’s report and next review."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work beyond the titles",
+    "summary": "Examine deliverables, settings and authority. Expand tools, education and pressure.",
+    "roleAColumn": "Social worker",
+    "roleBColumn": "Mental health counselor",
+    "expandButtonLabel": "Show Tools and materials, Preparation and switching, Pressure and boundaries",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "mission",
+        "dimension": "Core deliverable",
+        "roleA": "An assessment, a case management record or a referral follow-up can connect a person's goal with resources. A clinical role can also include treatment within its authority.",
+        "roleB": "A counseling record can connect a person's stated concern, agreed goals, sessions and review. It does not by itself ensure access to an outside resource.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and settings",
+        "roleA": "Community agencies, hospitals and outpatient programs can include this work. A VA clinic publicly lists resource information and social work; one example does not establish a national frequency.",
+        "roleB": "Community mental health services and private practices can provide counseling. Ask whether the role includes individual sessions, group work, outreach or a mixture.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "Shared object and handoff",
+        "roleA": "With the person's participation, a worker can check the status of a referral and note unresolved access barriers. A referral request is not confirmation of acceptance.",
+        "roleB": "A counselor can review the person's priorities and experience during an authorized counseling relationship. A goal discussed in a session is not proof that an outside service is available.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Decision and review",
+        "roleA": "Licensing boards govern regulated practice; the employer assigns duties and supervision within the law. An associate or trainee does not independently approve work beyond their authority.",
+        "roleB": "The counselor works within license, competence and employer rules. A supervisor reviews work where required. Neither title alone gives authority to disclose a record to another organization.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Work environment and costs",
+        "roleA": "Coordination can involve calls, documentation and waiting for another service to respond. A role may involve distressing circumstances and competing demands. Check caseload, travel, paid record time and access to supervision.",
+        "roleB": "Scheduled client sessions require preparation, documentation and sustained attention to difficult material. A practice may offer evening hours or pay by service hour. Check cancellation rules and whether notes and supervision are paid.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "A referral tracker can record request, status, owner and follow-up; a secure record can hold an assessment and plan. Access to a system does not itself authorize disclosure.",
+        "roleB": "A treatment plan, progress note and a structured worksheet can support goal review. A blank form does not confer clinical authority or substitute for listening and judgment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Preparation and switching",
+        "roleA": "Social work education may open nonclinical routes, while clinical social work requires qualifying graduate preparation, supervision and state licensure. Confirm the role's scope before assuming that a degree or job title is sufficient.",
+        "roleB": "Clinical mental health counseling requires an approved pathway and relevant state license. A social work degree or prior helping experience is not automatic credit toward counseling licensure.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pressure",
+        "dimension": "Pressure and boundaries",
+        "roleA": "You may have to track a connection despite incomplete availability information, while respecting the person's decisions and keeping separate agencies' responsibilities clear.",
+        "roleB": "You may have to sustain a therapeutic conversation and document what was actually reported without overstating progress. Both require boundaries, support and privacy safeguards.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A shared goal with separate records",
+    "summary": "This fictional paper example is not a direction to provide services or disclose real information.",
+    "triggerLabel": "What is known: ",
+    "triggerBody": "A person wants to attend a free Thursday art workshop; a possible ride is unconfirmed. Permission to share information has not been established.",
+    "triggerCaveat": "The person decides whether to pursue the activity; the receiving organization controls its own service decisions.",
+    "rows": [
+      {
+        "stage": "Coordinate access",
+        "roleLabel": "Social worker",
+        "tone": "roleA",
+        "verifiedFacts": "The person has chosen the workshop; the ride is unconfirmed.",
+        "openGaps": "Availability and the person’s permission remain unknown.",
+        "actionAndApproval": "Imagine a fictional person wants to attend a free Thursday art workshop and asks for help thinking about transport. A social worker assigned to coordination could record the person's goal, identify an unconfirmed ride option and, if the person agrees and the worker is authorized, check whether it is available. The worker can record who will check and when. A yes or no from the actual source would resolve availability; a proposed referral is not a confirmed ride."
+      },
+      {
+        "stage": "Discuss the goal",
+        "roleLabel": "Counselor",
+        "tone": "roleB",
+        "verifiedFacts": "The person wishes to attend the workshop.",
+        "openGaps": "The counseling relationship and the person’s desired follow-up must be established.",
+        "actionAndApproval": "A counselor in an authorized care relationship could ask what the person hopes to gain and which option they want to explore, then review the person's own account at a later session. That question does not diagnose the person, select a service for them or establish that a ride exists. The person chooses whether to pursue the activity. The receiving organization controls its own service decisions."
+      },
+      {
+        "stage": "Check a handoff",
+        "roleLabel": "Records owner",
+        "tone": "roleA",
+        "verifiedFacts": "Each record has its own purpose.",
+        "openGaps": "The lawful basis, recipient and permission are unknown.",
+        "actionAndApproval": "If a handoff is needed, identify its purpose, the recipient, the minimum relevant information and a lawful basis before disclosing anything. In this hypothetical, permission has not been established. The designated records owner checks the relevant rules and the person’s wishes; no information is sent on the facts supplied. A supervisor reviews work if the position requires it."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close the paper handoff",
+    "recoveryAcceptanceCriteria": "Identify the purpose, minimum proposed information, intended recipient, records owner and required authorization. A ride is confirmed only by its source; absent the legal basis or required permission, do not send the record.",
+    "defenseLayerNote": "The situation is fictional. Real privacy rules and professional authority depend on the actual setting and law."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and state authorization",
+    "summary": "Compare the distribution, actual offer and cost of entering the profession.",
+    "salaryHeading": "What 2025 wages do and do not show",
+    "salaryBody": "The distributions overlap substantially: the 75th percentile for the broader counselor group exceeds the social worker 25th percentile. O*NET presents BLS May 2025 national annual 10th, 25th, 50th, 75th and 90th percentiles as $39,740, $47,070, $60,280, $79,730 and $104,170 for mental health and substance abuse social workers. Its counselor values are $38,940, $47,100, $59,350, $76,530 and $97,590 for the combined substance abuse, behavioral disorder and mental health counselor group. The first is a detailed occupational class; the second is a wider pooled group, not a mental-health-counselor-only estimate. They refer to the same year, national market and annual unit, but subtracting medians does not establish an individual pay difference between these two titles. OEWS covers wage-and-salary employees and excludes self-employed income, benefits and overtime premium pay.\n\nAn agency may offer salary or hourly pay; a counseling role may specify compensation for a service hour or salary with documentation time included. A private practice's receipts are not employee wages: rent, insurance, billing and other expenses must be paid from them. A bonus or differential may be available under a particular employer's written terms. Neither national distribution guarantees a starting offer. Check the expected caseload, cancellation policy, unpaid preparation and whether the employer pays for supervision, credential fees and continuing education.\n\nCompare two actual offers in the same city and at the same career stage by guaranteed annual pay, paid hours, benefits, variable amounts and costs. Include graduate tuition after grants, placement time, borrowing costs and the point at which supervised paid work begins. For a simple five-year planning example only, assume each student pays $30,000 net tuition over two years and then earns $50,000, $55,000 and $60,000 in three paid years: gross wages less tuition are $135,000 before tax, living costs, interest and benefits. A different tuition bill or paid placement changes this calculation; the fictional numbers are not wage predictions. Ask each program whether a placement is paid and whether its courses meet the destination board's rules before making a deposit.",
+    "certs": [
+      {
+        "name": "California LCSW",
+        "officialScope": "California BBS requires an accredited MSW, supervised experience and examinations. The described route requires 3,000 hours over at least 104 weeks.",
+        "workplaceBoundary": "ASW registration and supervision rules apply, with a specific 90-day exception.",
+        "verificationTips": "Confirm accepted experience categories and supervisor qualifications.",
+        "officialLinks": [
+          {
+            "label": "California LCSW requirements",
+            "href": "https://www.bbs.ca.gov/applicants/lcsw.html"
+          },
+          {
+            "label": "California social work experience breakdown",
+            "href": "https://www.bbs.ca.gov/pdf/forms/lcs/lcs_exp_chart.pdf"
+          }
+        ]
+      },
+      {
+        "name": "California LPCC",
+        "officialScope": "California BBS describes APCC registration, 3,000 supervised hours over at least 104 weeks, and law and ethics and clinical examinations.",
+        "workplaceBoundary": "A degree or exam result alone does not authorize independent practice; registration, supervision and the 90-day exception have specific rules.",
+        "verificationTips": "Check the board’s program, supervisor and credited-hours rules.",
+        "officialLinks": [
+          {
+            "label": "California LPCC requirements",
+            "href": "https://bbs.ca.gov/applicants/lpcc.html"
+          }
+        ]
+      },
+      {
+        "name": "New York LCSW and LMHC",
+        "officialScope": "New York LCSW clinical experience includes at least 2,000 client-contact hours over three years in the required clinical activities. LMHC requires 3,000 post-master supervised hours including at least 1,500 direct client-contact hours.",
+        "workplaceBoundary": "Each board route has its own education, setting, permit and supervision conditions. Case management alone does not satisfy the New York LCSW clinical experience requirement.",
+        "verificationTips": "Check current requirements for the destination license and supervisor before committing to a program.",
+        "officialLinks": [
+          {
+            "label": "New York LCSW requirements",
+            "href": "https://www.op.nysed.gov/professions/licensed-clinical-social-worker/license-requirements"
+          },
+          {
+            "label": "New York LMHC requirements",
+            "href": "https://www.op.nysed.gov/professions/mental-health-counselors/license-requirements"
+          },
+          {
+            "label": "New York social work practice FAQ",
+            "href": "https://www.op.nysed.gov/professions/licensed-master-social-worker/faq-licensure-practice"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the terms in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Guaranteed pay",
+        "question": "What is guaranteed and what depends on client hours or bonuses?"
+      },
+      {
+        "label": "Paid time",
+        "question": "Are notes, meetings, cancellations and supervision paid?"
+      },
+      {
+        "label": "Progression",
+        "question": "Which credentials, responsibilities and experience change the grade?"
+      },
+      {
+        "label": "Core work",
+        "question": "Which assessment, referral or plan will I help prepare, and who reviews it?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a safe 30-day work sample",
+    "summary": "These synthetic document-literacy exercises are not services, qualifications or supervised hours. Use only fictional information, public materials and paper.",
+    "tracks": [
+      {
+        "id": "coordination",
+        "title": "Social work coordination literacy",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read SAMHSA IMR handouts 27–29. Make a one-page map separating a goal, possible options, benefits and drawbacks, named helper, timing, resources, problems and follow-up. Completion check: at least eight fields and their handout numbers appear; identify which fields refer to the person's own choice rather than the worker's decision."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Invent a nonclinical goal involving participation in a public activity, with no real organization or person. Construct a four-row table with request, potential resource, confirmation status, responsible role and next check. Completion check: every row labels facts as fictional; two items are explicitly unconfirmed; no service or appointment is presented as approved or booked."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the same invented goal to make a one-page handoff map: the person's requested outcome, minimum proposed information, unknown permission, intended recipient and who checks authority. Completion check: it names an authorized records owner rather than assuming that the author can disclose information; it separates the person's decision from the recipient organization's decision. No record is actually sent."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use O*NET 21-1023 and the California and New York board pages to make a two-column evidence sheet listing two social work tasks and two requirements for each state's clinical route. Include source links and one question about supervision in a real job posting. Completion check: it distinguishes an occupational task from legal authorization and does not assume case management counts toward every state's clinical experience requirement."
+          }
+        ]
+      },
+      {
+        "id": "counseling",
+        "title": "Counseling documentation literacy",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read SAMHSA IMR handouts 27–29. Produce a one-page map of a person-selected goal, three potential approaches, a benefit and drawback for each, and follow-up. Completion check: all three options have both a benefit and a drawback, and no chosen option is presented as a clinician's direction."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write three open questions for a fictional nonclinical decision, such as choosing an art activity. Label each as exploring the person's goal, choosing among options, or reviewing progress. Completion check: all three categories have one question; no prompt seeks sensitive details or assigns a diagnosis; the fictional person retains the choice."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build a blank table with stated goal, source of reported progress, question for the next review and unknowns. Insert two entirely synthetic neutral examples. Completion check: each example distinguishes a person's report from an independently verified observation; neither records a real person or purports to be a treatment record."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read O*NET 21-1014 and California LPCC and New York LMHC requirements. Make a one-page comparison of qualifying education, supervised experience, authorizing board and the questions you would ask about a training placement. Completion check: it records California's 3,000 hours over at least 104 weeks and New York's 3,000 post-master hours including at least 1,500 direct hours, with source links; it does not claim portability or automatic approval of experience."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Consider what you want to learn and the working conditions you can sustain. The lists do not combine into a score.",
+    "skillsHeading": "Skills I want to develop",
+    "skillsOptions": [
+      {
+        "id": "coordination",
+        "track": "roleA",
+        "label": "Track a service connection",
+        "summary": "Record status, owner and the next check.",
+        "interviewQuestions": [
+          "Who reviews referral follow-up?"
+        ]
+      },
+      {
+        "id": "barriers",
+        "track": "roleA",
+        "label": "Identify a practical barrier",
+        "summary": "Separate a reported barrier from confirmed information.",
+        "interviewQuestions": [
+          "How are external services verified?"
+        ]
+      },
+      {
+        "id": "goals",
+        "track": "roleB",
+        "label": "Explore a person’s goal",
+        "summary": "Listen without assuming a diagnosis.",
+        "interviewQuestions": [
+          "How does a supervisor review a goal?"
+        ]
+      },
+      {
+        "id": "progress",
+        "track": "roleB",
+        "label": "Review reported progress",
+        "summary": "Distinguish a person’s account from an observation.",
+        "interviewQuestions": [
+          "How are notes reviewed?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions I can accept",
+    "conditionsOptions": [
+      {
+        "id": "calls",
+        "track": "roleA",
+        "label": "Coordination calls and follow-up",
+        "summary": "Consider time for records and waiting for replies.",
+        "interviewQuestions": [
+          "How is coordination time paid?"
+        ]
+      },
+      {
+        "id": "travel",
+        "track": "roleA",
+        "label": "Travel and caseload",
+        "summary": "Check sites and support across the week.",
+        "interviewQuestions": [
+          "What travel and caseload does the role involve?"
+        ]
+      },
+      {
+        "id": "sessions",
+        "track": "roleB",
+        "label": "Sessions and documentation",
+        "summary": "Consider cancellations, preparation and notes.",
+        "interviewQuestions": [
+          "Which hours are paid?"
+        ]
+      },
+      {
+        "id": "supervision",
+        "track": "roleB",
+        "label": "Emotional load and supervision",
+        "summary": "Consider the availability of professional support.",
+        "interviewQuestions": [
+          "Who provides supervision and how is it paid?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring a posting and identify one deliverable, its reviewer and the time provided to complete it."
+    ],
+    "crossTrackNote": "Both tracks require listening and boundaries. A license and role determine what work is authorized.",
+    "offlinePrintHint": "Save the questions and compare two actual openings."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a recovery-planning worksheet in five minutes",
+    "summary": "Choose track A or B. Use only the fictional situation and paper: do not contact a service, enter anything online or use information about an actual person. This is practice in reading and recording, not counseling, diagnosis or a professional plan.",
+    "publicLinksHeading": "Public original: ",
+    "publicLinks": [
+      {
+        "label": "SAMHSA Illness Management and Recovery practitioner guide",
+        "href": "https://store.samhsa.gov/sites/default/files/practitionerguidesandhandouts_0.pdf#page=36",
+        "note": "Handouts 28–29, PDF pages 36–37; public blank worksheet."
+      }
+    ],
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Fictional field card: ",
+    "factSummarySegments": [
+      {
+        "text": "A person chooses to attend a free Thursday public art workshop. One possible ride has not been confirmed. Their permission to share information has not been established. No other facts are supplied. The person makes their own choice; a worker cannot promise another organization’s service."
+      },
+      {
+        "text": "The blank worksheet asks for three possible solutions, one advantage and disadvantage for each, a choice, action steps, who helps, when, resources, potential problems, solutions and a follow-up. You can use this field list offline."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: coordination",
+      "instruction": "Use the action and follow-up fields to draft one step for checking the unconfirmed ride. Name a fictional staff role to check it only if the person agrees, and state when to review whether availability is confirmed. Mark permission and the ride as unknown. Do not invent a booking."
+    },
+    "taskB": {
+      "title": "Track B: counseling conversation",
+      "instruction": "Use the options and follow-up fields to draft one open question that helps the fictional person choose among possibilities and one later question to review their choice. Mark the ride and information-sharing permission as unknown. Do not diagnose, prescribe or claim to have provided treatment."
+    },
+    "rubricTitle": "Compare your note",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Meet both shared checks plus both checks for your chosen track.",
+    "rubricItems": [
+      "Both: Preserve the person’s stated workshop goal without adding a diagnosis.",
+      "Both: Identify the ride as unconfirmed and information-sharing permission as unknown.",
+      "Track A: Give one verification step and name its fictional owner, subject to the person’s agreement.",
+      "Track A: State a check date or time and what would count as confirmation.",
+      "Track B: Write an open, non-directive question about choosing a workable option.",
+      "Track B: Write a follow-up question about the person’s own choice."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "The goal is the Thursday art workshop. If the person agrees, a fictional coordination worker could check whether the possible ride is available; it is not confirmed. Review on Wednesday and record a yes or no from the ride source. Permission to share the person’s information has not been established, so the worker first checks the relevant authorization. The worksheet does not establish a booking, a service arrangement or a diagnosis.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "The person’s goal is to attend the Thursday workshop. I would ask, “Which possible way of getting there seems workable to you, and what would you want to know before choosing?” At follow-up I would ask, “What did you decide, and how did that option work for you?” The possible ride remains unconfirmed, and permission to share information is unknown. This is a fictional question, not a clinical assessment or a treatment recommendation."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Pick the one tool that answers your current question; there is no need to take both tests.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore six interest dimensions and activities that appeal to you.",
+        "purposeHint": "Use this if you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities and conditions.",
+        "purposeHint": "Use this when your working conditions need more thought.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare careers",
+        "description": "Put another pair of occupations side by side.",
+        "purposeHint": "Use this if a neighboring role is on your list.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save questions",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Record your next action",
+        "description": "Keep the questions you want to ask a program or employer.",
+        "purposeHint": "Use this when you are ready to investigate a specific opening.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Mental Health and Substance Abuse Social Workers",
+        "href": "/en/career/jobs/mental-health-and-substance-abuse-social-workers"
+      },
+      {
+        "label": "Mental Health Counselors",
+        "href": "/en/career/jobs/mental-health-counselors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "clinical",
+      "question": "Can a social worker provide therapy?",
+      "answer": "Yes, a clinical social worker with the required state authorization can provide clinical services within their scope. Social work also includes roles focused on assessment, coordination, advocacy or other services. Read the posting and board rules: an MSW alone is not equivalent to independent clinical licensure, and a counseling task does not belong exclusively to one profession."
+    },
+    {
+      "id": "pay",
+      "question": "How should I judge pay beyond the median?",
+      "answer": "Separate guaranteed pay from bonuses or pay contingent on sessions, and find out whether recordkeeping, cancellations, meetings and supervision are paid. An employer can set grades around credentials, experience or scope; ask what its actual schedule recognizes rather than assuming a credential automatically raises earnings. Avoid an opening that promises qualifying clinical experience but offers only clerical work if that experience is your goal. Convert two same-city, same-level offers to annual guaranteed compensation and compare paid time, benefits, fees and net education costs. Self-employed receipts require a separate expense calculation."
+    },
+    {
+      "id": "degree",
+      "question": "Which degree should I choose?",
+      "answer": "Choose a state-recognized route that matches the work and legal authorization you seek. Social work and mental health counseling have different curricula, field placements and supervised experience rules. Ask each program for its current state-specific licensing disclosures, placement arrangements, net tuition and whether supervision is included. Prior experience can inform your choice, but it does not automatically replace required courses or hours."
+    },
+    {
+      "id": "states",
+      "question": "Does a license transfer between states?",
+      "answer": "Do not assume it does. The receiving board assesses its own education, supervision, examination and application requirements, including any endorsement route for experienced applicants. California and New York differ in how they describe supervised experience; a credential earned in one does not automatically satisfy every condition in the other. Keep course descriptions, supervision records and employment documentation, and check the destination board before committing to a move."
+    },
+    {
+      "id": "switch",
+      "question": "Can I change careers later?",
+      "answer": "A transition is possible, but the new license may require a qualifying degree, approved coursework, supervised experience and an examination. Map existing coursework and experience against the receiving board's requirements before paying for another program. Budget time, fees and the possibility that previously completed activities will not count. Experience with listening or coordination may help you explore the new role without itself granting clinical authority."
+    },
+    {
+      "id": "ai",
+      "question": "What can digital tools assist with in 2026?",
+      "answer": "A form can organize a goal and follow-up, while a secure record system can hold a note or prompt an authorized user to review it. A tool cannot establish consent, verify an unconfirmed service, or take responsibility for a clinical judgment simply because it produces text. A qualified professional checks accuracy, privacy, scope and any organizational rules before using a record. The publicly available worksheet does not prove that an automated clinical recommendation is effective or safe."
+    },
+    {
+      "id": "fit",
+      "question": "How can I test my interest without practicing on someone?",
+      "answer": "Use a fictional paper exercise and compare what you enjoy: tracking a resource through confirmation or drafting questions that help a person explore a choice. Then examine the parts that a five-minute exercise cannot reproduce, including supervision, difficult conversations, documentation, boundaries and the cost of training. The exercise is a way to choose what to investigate next, not evidence that you are qualified or suited to a profession."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupational tasks, settings and wages",
+      "links": [
+        {
+          "label": "O*NET social workers",
+          "href": "https://www.onetonline.org/link/summary/21-1023.00"
+        },
+        {
+          "label": "O*NET mental health counselors",
+          "href": "https://www.onetonline.org/link/summary/21-1014.00"
+        },
+        {
+          "label": "O*NET 2025 OEWS social worker wages",
+          "href": "https://www.onetonline.org/link/localwages/21-1023.00?st=CA"
+        },
+        {
+          "label": "O*NET 2025 OEWS pooled counselor wages",
+          "href": "https://www.onetonline.org/link/localwages/21-1014.00?st=TX",
+          "note": "Broader counselor group; not a mental-health-counselor-only estimate."
+        },
+        {
+          "label": "VA New Braunfels social work",
+          "href": "https://www.va.gov/south-texas-health-care/locations/new-braunfels-va-clinic/"
+        },
+        {
+          "label": "BLS OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "State licensure and supervision",
+      "links": [
+        {
+          "label": "California LCSW requirements",
+          "href": "https://www.bbs.ca.gov/applicants/lcsw.html"
+        },
+        {
+          "label": "California social work experience breakdown",
+          "href": "https://www.bbs.ca.gov/pdf/forms/lcs/lcs_exp_chart.pdf"
+        },
+        {
+          "label": "California LPCC requirements",
+          "href": "https://bbs.ca.gov/applicants/lpcc.html"
+        },
+        {
+          "label": "New York LCSW requirements",
+          "href": "https://www.op.nysed.gov/professions/licensed-clinical-social-worker/license-requirements"
+        },
+        {
+          "label": "New York LMHC requirements",
+          "href": "https://www.op.nysed.gov/professions/mental-health-counselors/license-requirements"
+        },
+        {
+          "label": "New York social work practice FAQ",
+          "href": "https://www.op.nysed.gov/professions/licensed-master-social-worker/faq-licensure-practice"
+        }
+      ]
+    },
+    {
+      "id": "forms",
+      "title": "Public blank document for paper exercises",
+      "links": [
+        {
+          "label": "SAMHSA IMR practitioner guide",
+          "href": "https://store.samhsa.gov/sites/default/files/practitionerguidesandhandouts_0.pdf#page=36",
+          "note": "Handouts 28–29, PDF pages 36–37."
+        },
+        {
+          "label": "SAMHSA SBIRT",
+          "href": "https://www.samhsa.gov/resource/dbhis/screening-brief-intervention-referral-treatment-sbirt"
+        }
+      ]
+    }
+  ]
+}

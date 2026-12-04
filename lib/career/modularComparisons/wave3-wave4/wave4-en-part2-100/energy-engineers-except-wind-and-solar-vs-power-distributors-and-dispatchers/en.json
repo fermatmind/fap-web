@@ -1,0 +1,631 @@
+{
+  "pairId": "energy-engineers-except-wind-and-solar-vs-power-distributors-and-dispatchers",
+  "locale": "en",
+  "title": "Energy Engineers vs. Power Dispatchers: Improve a Facility or Operate the Grid?",
+  "shortTitle": "Energy Engineers vs. Power Dispatchers",
+  "description": "Compare facility energy engineering and power dispatch by daily tasks, pay, training, authority and a paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A school wants to know whether its retrofit actually reduced electricity use. Meanwhile a utility desk faces changing conditions on its power network. An energy engineer investigates equipment, meter data and operating conditions; a power dispatcher monitors the system and, within the assigned authority and operating procedures, controls power flow and coordinates switching. One delivers an analysis of energy use; the other makes operating decisions and communicates actions during a shift. This comparison excludes wind and solar energy engineering specializations and includes power distributors and dispatchers as defined by O*NET.",
+    "roleA": {
+      "badgeTitle": "Energy engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Energy systems engineer; energy efficiency engineer",
+      "keywords": "Meters, facility loads, baselines, retrofit verification"
+    },
+    "roleB": {
+      "badgeTitle": "Power dispatcher",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Power system dispatcher; system operator",
+      "keywords": "SCADA, power flow, switching orders, operating logs"
+    },
+    "interviewBoundaryTitle": "Which decision and deliverable would be mine?",
+    "interviewBoundaryQuestions": [
+      "Would I develop a facility energy baseline and explain what changed between periods?",
+      "Would I control assigned power flow, coordinate switching and hand unresolved operating information to the next shift within the desk’s authority?"
+    ],
+    "riasecBoundaryNote": "Holland badges summarize the three highest FermatMind interest dimensions. Interest helps identify activities to explore; it does not establish competence, employment eligibility or operating authority."
+  },
+  "topology": {
+    "title": "A facility load meets the power system",
+    "summary": "A facility and its utility both care about electricity demand, but they see different boundaries. A plant may participate in demand response through an agreed program and an intermediary. This teaching example describes roles and handoffs, not a live dispatch event or a link between the two exercise sources.",
+    "ariaLabel": "Two work paths meet at a reviewed demand response handoff.",
+    "leftZoneTitle": "Facility energy analysis",
+    "leftSteps": [
+      {
+        "title": "Define the load",
+        "detail": "Identify the facility meter, equipment, operating period and production constraints."
+      },
+      {
+        "title": "Quantify the option",
+        "detail": "Estimate demand reduction and energy implications, recording assumptions, uncertainty and required service."
+      },
+      {
+        "title": "Prepare the record",
+        "detail": "Share an approved capability and measurement plan through the facility’s program process."
+      }
+    ],
+    "centerZoneTitle": "Program handoff",
+    "upperBridge": {
+      "title": "Match the boundary",
+      "line1": "The facility meter and the grid desk observe different scopes.",
+      "line2": "Dates, units and authorization must be clear."
+    },
+    "lowerBridge": {
+      "title": "Review and act",
+      "line1": "A designated program representative verifies the record.",
+      "line2": "Authorized staff follow the actual operating procedures."
+    },
+    "rightZoneTitle": "System operations",
+    "rightSteps": [
+      {
+        "title": "Observe status",
+        "detail": "Monitor assigned system readings and incoming information through approved tools."
+      },
+      {
+        "title": "Control and coordinate",
+        "detail": "Within assigned authority and procedures, adjust power flow, issue or coordinate switching orders and respond to abnormal conditions."
+      },
+      {
+        "title": "Hand over",
+        "detail": "Record the time, known status, outstanding questions and responsible next contact."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the titles",
+    "summary": "Start with each deliverable, then compare the tools, workplace and preparation. The final three rows cover entry, accountability and career friction.",
+    "roleAColumn": "Energy engineer",
+    "roleBColumn": "Power dispatcher",
+    "expandButtonLabel": "Show 3 more rows: training, accountability, and career friction",
+    "collapseButtonLabel": "Hide training, accountability, and career friction",
+    "rows": [
+      {
+        "id": "0",
+        "dimension": "Decision focus",
+        "roleA": "How much energy does an identified system use, and can a change deliver the same service with less? An engineer examines a baseline and operating conditions before attributing a change to an improvement.",
+        "roleB": "How should the assigned system respond as conditions change? Within the desk’s authority, a dispatcher monitors power flow and limits, makes operating decisions and coordinates actions under the organization’s procedures.",
+        "defaultVisible": true
+      },
+      {
+        "id": "1",
+        "dimension": "Deliverable",
+        "roleA": "A calculation, model, audit recommendation or measurement-and-verification report makes the meter boundary, assumptions, units and evidence visible to a reviewer.",
+        "roleB": "Authorized control actions and switching orders support a safe system response; an operating log and shift handoff preserve times, communications and unresolved issues. Exact authority varies by desk and organization.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Employers and work streams",
+        "roleA": "Facility owners, manufacturers, energy-service companies and engineering firms can commission analysis of buildings, motors, pumps, steam or industrial processes. Some work is project-based and some supports ongoing facility management.",
+        "roleB": "Utilities and other power-system organizations employ people who coordinate power flow or monitor assigned systems. A distribution desk, balancing function and transmission desk can have different equipment, authorities and training.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools and materials",
+        "roleA": "Utility bills, interval meters, equipment inventories, spreadsheets, energy models and IPMVP methods help connect a proposed retrofit to a defensible comparison. A tariff changes cost without necessarily changing kWh.",
+        "roleB": "SCADA and energy-management displays, operating diagrams, alarms, communications and logs support situational awareness. A displayed value is an input to the authorized process, not permission for an outsider to operate equipment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Environment and trade-offs",
+        "roleA": "A project may combine desk analysis, site surveys and coordination with maintenance staff. Noise, travel, equipment access and the task of explaining uncertainty to a budget owner are conditions worth checking.",
+        "roleB": "BLS describes rotating shifts, including nights and weekends, in the combined operator and dispatcher profile. A desk can involve sustained attention and consequential communications; ask about the actual roster, relief and supervised training.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Preparation and entry",
+        "roleA": "Engineering fundamentals, energy systems and data analysis support entry. O*NET places this occupation in Job Zone Four; investigate degree requirements, tuition after aid, internship access and how a junior calculation is checked.",
+        "roleB": "BLS describes a high school diploma or equivalent and extensive on-the-job training for the combined occupation group. Some employers prefer further education. Ask whether paid training includes supervised desk practice and which credentials the actual position requires.",
+        "defaultVisible": false
+      },
+      {
+        "id": "6",
+        "dimension": "Accountability",
+        "roleA": "An analyst may contribute to a project without independently approving it. Whether a state license, responsible charge or seal is required depends on the work and law, not simply the energy engineer title.",
+        "roleB": "A trainee’s authority is defined by the employer and applicable reliability requirements. Certain real-time bulk-system positions require NERC-certified personnel or the specified direct supervision; this is not a blanket rule for all dispatchers.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Career friction",
+        "roleA": "Data can be incomplete and retrofit effects can be obscured by weather, occupancy or equipment changes. A persuasive report needs a reproducible estimate and a clear account of what remains uncertain.",
+        "roleB": "The work may require precise communication under time pressure and a schedule that includes handoffs when others are asleep. Training to recognize an abnormal condition is different from independently deciding or issuing an instruction.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A proposed facility response needs two boundaries",
+    "summary": "Imagine a facility considering an agreed demand-response program. The facility engineer prepares an estimate; a program representative may transmit an approved capability through established channels. The utility desk has a separate operating responsibility. This is an illustrative handoff and does not describe the school IPMVP example or the 2011 event report used below.",
+    "triggerLabel": "Review trigger: ",
+    "triggerBody": "The facility has an estimated reduction but the meter also serves other equipment, and operating hours may change during the response window. The desk has no authority from this paragraph to command the plant.",
+    "triggerCaveat": "This is a paper scenario. Actual program rules, safety procedures, participants and approvals are established by the organizations involved.",
+    "rows": [
+      {
+        "stage": "1. Define facility evidence",
+        "roleLabel": "Energy engineer",
+        "tone": "roleA",
+        "verifiedFacts": "A shared meter includes whatever equipment lies within its boundary; a changed schedule can affect a comparison.",
+        "openGaps": "Meter coverage, available load, production constraints and the approved measurement method remain to be checked.",
+        "actionAndApproval": "Prepare a capability and uncertainty note for the facility’s designated reviewer; authorized plant personnel decide what can safely be offered."
+      },
+      {
+        "stage": "2. Transmit the approved record",
+        "roleLabel": "Program representative",
+        "tone": "roleA",
+        "verifiedFacts": "A program has defined communications and participation arrangements; an engineer’s estimate is not itself an operating instruction.",
+        "openGaps": "Confirm the actual program, event window, contact, meter interval and acceptance rules.",
+        "actionAndApproval": "The authorized representative sends only the approved capability through the agreed channel and records receipt."
+      },
+      {
+        "stage": "3. Maintain system awareness",
+        "roleLabel": "Power dispatcher",
+        "tone": "roleB",
+        "verifiedFacts": "The operating desk follows its own assignment, approved procedures and communication chain. Facility measurement and system control have different boundaries.",
+        "openGaps": "The desk’s actual role, current system state and confirmation of participation are unknown.",
+        "actionAndApproval": "An authorized operator records and communicates relevant status under the organization’s procedures; the next shift receives unresolved items."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When is the handoff complete?",
+    "recoveryAcceptanceCriteria": "The receiving party can identify the source, time, measurement boundary and status of the capability, together with any uncertainty and next contact. The actual organization defines acceptance and restoration conditions; only its authorized staff may act.",
+    "defenseLayerNote": "The exercise is a reading and writing task. Do not connect to a control system, contact a real operating desk or change facility equipment."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry costs and authority",
+    "summary": "The national series overlap, but one is a broad engineering group rather than an energy-engineer-only estimate. Compare the structure of a specific offer as well as its headline pay.",
+    "salaryHeading": "Read the wage distributions before comparing offers",
+    "salaryBody": "The distributions overlap: the dispatcher 75th percentile exceeds the broad engineering group’s median. O*NET’s May 2025 BLS national annual figures at the 10th, 25th, 50th, 75th and 90th percentiles are $66,810, $90,970, $122,930, $158,090 and $189,950 for Engineers, All Other, and $72,440, $90,200, $106,730, $130,940 and $154,270 for Power Distributors and Dispatchers. Both are national, same-period annual estimates, but the first is a residual engineering group that includes more than energy engineers. Subtracting the medians does not measure a pay gap between the two jobs. OEWS covers wage and salary employees and excludes overtime premium and benefits.\n\nAn offer may combine base pay with a bonus, shift differential, overtime or travel reimbursement and benefits. A dispatch roster can make nights and weekends relevant to the package; a facility engineering job can involve project travel. None of these payments is guaranteed by a job title. California’s 2025 medians are $130,850 for the broad engineering group and $137,570 for dispatchers; Texas medians are $115,810 and $102,890 respectively. These O*NET presentations of BLS data have the same occupation-scope limitation as the national figures.\n\nFor offers at the same level and location, compare base pay, expected paid hours, overtime eligibility, guaranteed versus target bonus, shift differential, insurance, retirement contributions, travel and commute costs. A degree route can require tuition, living costs and borrowing before full-time earnings; a dispatcher trainee may receive paid training but the employer controls the selection and training terms. Make a five-year cash-and-debt estimate using actual aid, loan terms, wages and paid training dates. Neither median is an entry salary or evidence that a specific education expense will be recovered.",
+    "certs": [
+      {
+        "name": "Professional Engineer (PE)",
+        "officialScope": "State boards govern licensure and responsibility for regulated engineering. NCEES describes education, examinations and experience as a common route; each state sets its own requirements.",
+        "workplaceBoundary": "The title energy engineer does not by itself establish a need for a PE, or authority to offer or seal engineering work. California requires licensure for civil, electrical or mechanical practice subject to specified exceptions; its industrial provision has limits and nuclear-plant work receives separate treatment. Texas limits its private-entity exception to specified activities and does not extend it to an offer of engineering services to the public. Confirm the actual work, employer and state.",
+        "verificationTips": "Use the state board register and review the scope of the project with the responsible professional.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure",
+            "href": "https://ncees.org/licensure/"
+          },
+          {
+            "label": "California Professional Engineers Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf"
+          },
+          {
+            "label": "Texas engineering law and rules",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Fundamentals of Engineering (FE)",
+        "officialScope": "NCEES describes the FE as a first step toward licensure, with eligibility governed by the state.",
+        "workplaceBoundary": "Passing the FE is not a PE license or permission to seal an engineering document. A job may value it even when it is not a condition of entry.",
+        "verificationTips": "Check exam eligibility and the state board’s education and experience rules.",
+        "officialLinks": [
+          {
+            "label": "NCEES FE examination",
+            "href": "https://ncees.org/exams/fe-exam/"
+          }
+        ]
+      },
+      {
+        "name": "NERC system operator certification",
+        "officialScope": "PER-003-2 addresses designated real-time positions at reliability coordinators, balancing authorities and transmission operators responsible for control of the bulk electric system.",
+        "workplaceBoundary": "It does not require every distribution or power dispatcher to be certified. Its direct-supervision provision specifies a certified operator stationed at the position and retaining ultimate responsibility for the covered tasks.",
+        "verificationTips": "Ask the employer which desk and position are covered, what certification level is needed and how a trainee is supervised.",
+        "officialLinks": [
+          {
+            "label": "NERC PER-003-2",
+            "href": "https://www.nerc.com/globalassets/standards/reliability-standards/per/per-003-2.pdf"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Read the offer and the actual assignment",
+    "interviewChecklistQuestions": [
+      "Is training paid, how is progression assessed, and who reviews a trainee’s work?",
+      "Which shifts, overtime rules, travel expenses and benefits are written into the offer?",
+      "What specific authority, certification or licensed review does this assignment require?"
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper portfolio in 30 days",
+    "summary": "Choose one track or try both using the linked free public documents, paper and a calculator. No login, site access, equipment operation or professional seal is needed. Keep the source, page, dates and revisions with each artifact. The output is learning evidence, not professional practice or an operating plan.",
+    "tracks": [
+      {
+        "id": "energy",
+        "title": "Energy measurement and verification",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Days 1–7",
+            "deliverable": "Draw a boundary map from the January 2001 IPMVP school example, PDF pages 71–75. Identify the electricity account, base year and post-retrofit period, and distinguish electricity consumption from demand. Deliver one diagram and a five-item glossary with units and page references; mark the equipment-level allocation as unknown."
+          },
+          {
+            "weekLabel": "Days 8–14",
+            "deliverable": "Reproduce the full January–June consumption table on PDF page 75, including base, post-retrofit, routine and non-routine columns. Recalculate each savings value and check all six rows against the original. Keep negative routine adjustments signed and explain in a caption why a weather adjustment is not a meter reading."
+          },
+          {
+            "weekLabel": "Days 15–21",
+            "deliverable": "Create a one-page assumptions review from PDF pages 72–74. List the weather regression, the lack of a weather relationship for demand, and the added-computer estimate. Record the estimated 50% possible error and identify which adjustment depends on it. Separate the reported example from a proposed check for a different facility."
+          },
+          {
+            "weekLabel": "Days 22–30",
+            "deliverable": "Write a two-page M&V memo with March consumption and demand calculations, units, boundary and three uncertainties. Attach the six-row table and a data request for meter coverage, operating conditions and changes in equipment. A reader must trace each number to a page and see who would review a real project before action."
+          }
+        ]
+      },
+      {
+        "id": "dispatch",
+        "title": "Power-system event reconstruction",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Days 1–7",
+            "deliverable": "Read the FERC/NERC September 2011 report executive summary and section III. Make a glossary defining the system elements named in the report and distinguish the investigation’s retrospective findings from information an operator had at the time. Cite at least five source locations and mark unknowns rather than filling them in."
+          },
+          {
+            "weekLabel": "Days 8–14",
+            "deliverable": "Build a timeline from the section III phase summaries. Record the phase 4 interval 15:32:10 to just before 15:35:40 PDT, and phase 6 interval 15:37:55 to 15:38:21.2 PDT, along with one named event in each. Check the sequence and units against the report and include the report’s time-zone convention."
+          },
+          {
+            "weekLabel": "Days 15–21",
+            "deliverable": "Prepare a one-page historical handoff for an imagined reader after the event. Include the two verified phase intervals, one reported event, source date and page, and three information gaps about a real desk’s current conditions or authority. Label the text as retrospective and do not prescribe a switch, dispatch or restoration action."
+          },
+          {
+            "weekLabel": "Days 22–30",
+            "deliverable": "Produce a two-page event briefing and source table. Compare the chronological description with the report’s system-restoration section, identify two statements supported by the report and two questions it cannot answer for a present desk, and provide references. A reviewer should reconstruct the order from the cited pages without treating the exercise as a real operating procedure."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Use the two lists independently. Enjoying calculations does not require accepting a rotating roster, and liking shift work does not certify technical skill. Record examples from the paper exercise and verify the actual conditions of a job before deciding.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "boundary",
+        "label": "Define a measurement boundary",
+        "summary": "Identify what a meter includes, the time period and the service supplied. A credible energy comparison makes changes in operating conditions visible.",
+        "interviewQuestions": [
+          "Can a new engineer see the original meter data and receive review of a baseline?"
+        ]
+      },
+      {
+        "id": "units",
+        "label": "Check units and assumptions",
+        "summary": "Recalculate a signed adjustment in kWh separately from a demand value in kW. Explain what a result means and what it cannot establish.",
+        "interviewQuestions": [
+          "How are spreadsheet inputs and adjustments checked before a report is used?"
+        ]
+      },
+      {
+        "id": "chronology",
+        "label": "Build a clear chronology",
+        "summary": "Read the time zone and distinguish a reported event from a later explanation. Keep the information still missing visible in a shift record.",
+        "interviewQuestions": [
+          "How are new operators trained to log and hand over unresolved information?"
+        ]
+      },
+      {
+        "id": "communication",
+        "label": "Communicate an uncertainty",
+        "summary": "Give the receiver the source, timestamp and unresolved question rather than turning a tentative interpretation into a confirmed status.",
+        "interviewQuestions": [
+          "Who reviews a trainee’s communications and when is escalation required?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "travel",
+        "label": "Site access and travel",
+        "summary": "A facility survey can require travel, access training and coordination around operating equipment. Ask about travel time, reimbursement and safety orientation for the specific assignment.",
+        "interviewQuestions": [
+          "What access and supervision precede a first facility visit?"
+        ]
+      },
+      {
+        "id": "roster",
+        "label": "Shift roster and recovery",
+        "summary": "Some control-room positions cover nights, weekends and holidays. Compare the actual rotation, relief arrangements and commuting time with the rest of your life.",
+        "interviewQuestions": [
+          "What does the roster look like and how are unfilled shifts covered?"
+        ]
+      },
+      {
+        "id": "attention",
+        "label": "Attention and communication",
+        "summary": "A desk can require sustained monitoring and clear handoffs. Facility analysis can require returning to assumptions when a reviewer challenges the result.",
+        "interviewQuestions": [
+          "How are workload and escalation handled when several issues need attention?"
+        ]
+      },
+      {
+        "id": "training",
+        "label": "Training and access",
+        "summary": "A junior role should explain which real inputs and core deliverables a trainee will see, who provides feedback and when responsibility changes.",
+        "interviewQuestions": [
+          "What will I practice in the first six months, and who reviews it?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What is the first deliverable and who checks it?",
+      "What hours, travel and paid training are specified?",
+      "Which parts of the assignment carry formal authority?"
+    ],
+    "crossTrackNote": "Skills and conditions are separate decisions. A reflection or paper exercise does not establish eligibility or authority.",
+    "offlinePrintHint": "Copy the two lists and bring your unanswered questions to an interview or mentor conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper test: verify savings or reconstruct a handoff",
+    "summary": "Choose one track, use its public original or the offline facts, and write a short note. The school and the historical grid event are unrelated. These are reading exercises, not commands or live system data.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Offline facts: ",
+    "factSummarySegments": [
+      {
+        "text": "The 2001 IPMVP school example, PDF page 75, reports March electricity consumption: base 132,200 kWh; post-retrofit 83,200 kWh; routine adjustment −1,220 kWh; non-routine adjustment +652 kWh. The same account’s demand row is 502 − 352 + 0 + 4 kW. The preceding pages explain that the non-routine adjustment estimates added computers and may contain substantial error."
+      },
+      {
+        "text": "The FERC/NERC 2011 Southwest blackout report, section III, places phase 4 from 15:32:10 to just before 15:35:40 Pacific Daylight Time and states that the Ramon transformer tripped at 15:32:10. Phase 6 began at 15:37:55. These are retrospective report findings, not an active desk display or a full operating log."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "DOE-hosted IPMVP, PDF pages 73–75",
+        "href": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/29564.pdf#page=75"
+      },
+      {
+        "label": "FERC/NERC 2011 report, section III",
+        "href": "https://www.nerc.com/globalassets/our-work/reports/event-reports/azoutage_report_01may12.pdf#page=25"
+      }
+    ],
+    "taskA": {
+      "title": "Track A: energy verification",
+      "instruction": "Recalculate March consumption and demand results. Write a note naming the period, units, source and one assumption or record to check before applying this calculation to a real facility."
+    },
+    "taskB": {
+      "title": "Track B: historical shift note",
+      "instruction": "Write a retrospective note with the phase 4 start and end and phase 6 start in order. Name one event and one piece of information still needed for a real desk. Do not propose an operating command."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose one track and meet both shared checks plus the two checks for that track.",
+    "rubricItems": [
+      "Both: Identify the source and the reported period or historical event.",
+      "Both: Distinguish reported facts from an uncertainty and name a record or information to check.",
+      "Track A: Calculate 48,432 kWh and 154 kW with the signs shown.",
+      "Track A: State the added-computer estimate is an assumption, not a direct meter reading.",
+      "Track B: Put the phase 4 interval and phase 6 start in order, with the PDT time zone.",
+      "Track B: Name the Ramon transformer trip and avoid issuing a command."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "In the IPMVP 2001 school example, the March consumption row gives 132,200 − 83,200 − 1,220 + 652 = 48,432 kWh of avoided use under post-retrofit conditions. The demand row gives 502 − 352 + 0 + 4 = 154 kW. The added-computer adjustment is an estimate based on assumptions, not a direct meter reading, and the source notes possible error. Before applying a similar comparison to a real building, I would check meter coverage and operating conditions with the responsible engineer.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The FERC/NERC report describes the September 8, 2011 event retrospectively. Phase 4 ran from 15:32:10 to just before 15:35:40 PDT, and the Ramon transformer tripped at 15:32:10. Phase 6 began at 15:37:55 PDT, later in the reported sequence. This is a historical reconstruction, not evidence of current system status or a complete shift log. For a real desk I would need the current display, assigned operating boundaries and the incoming operator’s confirmed status. I would not issue a switching instruction."
+  },
+  "tools": {
+    "title": "Choose one useful next step",
+    "summary": "Pick the tool that matches your current question. You do not need to complete both assessments to use the comparison or worksheet.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "One next step",
+        "tone": "roleA",
+        "title": "Explore career interests",
+        "description": "If you have not settled on a direction, use the Holland 60 interest assessment to identify activities you want to investigate.",
+        "purposeHint": "Find activities to try",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "One next step",
+        "tone": "roleB",
+        "title": "Review work preferences",
+        "description": "If you want to examine working style and conditions, the career planning assessment offers a separate way to reflect.",
+        "purposeHint": "Check work-style preferences",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "One next step",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "If a third occupation attracts you, select another pair and compare its responsibilities and working conditions.",
+        "purposeHint": "Change the pair",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "One next step",
+        "tone": "accent",
+        "title": "Keep your questions",
+        "description": "If you are ready to act, record the evidence you want and the questions you will take to a mentor or interview.",
+        "purposeHint": "Plan your next conversation",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Energy engineers",
+        "href": "/en/career/jobs/energy-engineers-except-wind-and-solar"
+      },
+      {
+        "label": "Power distributors and dispatchers",
+        "href": "/en/career/jobs/power-distributors-and-dispatchers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "choose",
+      "question": "Which career should I explore first?",
+      "answer": "Start with energy engineering if you enjoy tracing facility loads, building a baseline and testing an improvement. Start with dispatch if you prefer monitoring a power system, making authorized operating decisions, coordinating switching and handing unresolved issues to another shift. Try both paper tracks and compare not just which calculation you like, but the schedule and responsibilities you could accept. A job title alone does not reveal a particular desk or project."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare pay and progression?",
+      "answer": "Compare the full package and the responsibility attached to the level. A facility offer can include base salary, project bonus or travel reimbursement; a dispatcher offer can include base pay, shift differential or overtime where those terms apply. Benefits and paid hours affect the comparison. Ask whether a junior employee can work on a core baseline or operating record rather than only formatting or transcription, and how technical depth, authorized responsibility and credentials enter the employer’s grading and bonus review. Normalize two offers in the same city and level for annual base, paid hours, guaranteed and target variable pay, insurance, retirement and commuting cost. The broad engineering median is not an energy-only figure, so it cannot establish a switching premium."
+    },
+    {
+      "id": "license",
+      "question": "Does an energy engineer need a PE, and does every dispatcher need NERC certification?",
+      "answer": "Neither requirement follows from the title alone. State law and the work determine engineering licensure and responsible-charge requirements. California and Texas have specific engineering provisions and exemptions, so check the board and facts of the assignment. NERC PER-003-2 applies to specified real-time bulk-system positions at reliability coordinators, balancing authorities and transmission operators, with a defined supervision provision. An employer may have additional job requirements; verify the position before paying for a credential."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "A spreadsheet can recalculate an adjustment, and software can display meter readings or organize a historical chronology. An AI assistant can draft a summary for review, but it can misread units, dates, boundaries or missing information. A person must verify source data, model assumptions and the record before using the result; a generated sentence does not grant approval or operating authority. This is a workflow boundary, not a forecast of job replacement."
+    },
+    {
+      "id": "entry",
+      "question": "Which path has the lower upfront cost?",
+      "answer": "A paid dispatcher training offer can produce income while a trainee learns, but the terms and selection depend on the employer. An engineering degree may require several years of tuition and living costs, offset in some cases by grants, work or internships. Compare net education cost, loan interest and actual paid training dates, then estimate earnings and debt at year five. The national median is not a starting wage and cannot decide which offer is affordable."
+    },
+    {
+      "id": "switch",
+      "question": "Can I move between energy engineering and dispatch?",
+      "answer": "Transferable habits include reading data, documenting uncertainty and communicating clearly, but a move requires new domain knowledge. An engineer entering a system desk needs the employer’s supervised training and any certification required for that position. A dispatcher moving into engineering must assess the technical education and state licensure pathway for the intended work. A public-data portfolio can show curiosity and reasoning; it is not a substitute for training or authority."
+    },
+    {
+      "id": "savings",
+      "question": "Does a lower bill prove a retrofit saved energy?",
+      "answer": "No. Billing period, weather, occupancy, equipment changes and tariff can all affect a bill. The IPMVP example adjusts a base year to post-retrofit conditions and separately records a non-routine estimate for added computers. A reviewer still needs to inspect the meter boundary and assumptions. A change in kWh is energy; kW is demand, so the two results should not be added together."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "0",
+      "title": "Occupations",
+      "links": [
+        {
+          "label": "Energy engineers O*NET",
+          "href": "https://www.onetonline.org/link/details/17-2199.03",
+          "note": "Identity, duties and broad wage group."
+        },
+        {
+          "label": "Power dispatchers O*NET",
+          "href": "https://www.onetonline.org/link/details/51-8012.00",
+          "note": "Identity and tasks."
+        },
+        {
+          "label": "BLS operator and dispatcher handbook",
+          "href": "https://www.bls.gov/ooh/production/power-plant-operators-distributors-and-dispatchers.htm",
+          "note": "Combined occupational group, work environment and preparation."
+        }
+      ]
+    },
+    {
+      "id": "1",
+      "title": "Wages",
+      "links": [
+        {
+          "label": "Energy wages, California",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.03?st=CA",
+          "note": "May 2025 BLS estimates for broad SOC 17-2199, not energy-only."
+        },
+        {
+          "label": "Dispatcher wages, California",
+          "href": "https://www.onetonline.org/link/localwages/51-8012.00?st=CA",
+          "note": "May 2025 BLS estimates for SOC 51-8012."
+        },
+        {
+          "label": "Energy wages, Texas",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.03?st=TX",
+          "note": "May 2025 BLS broad-group estimates."
+        },
+        {
+          "label": "Dispatcher wages, Texas",
+          "href": "https://www.onetonline.org/link/localwages/51-8012.00?st=TX",
+          "note": "May 2025 BLS occupation estimates."
+        },
+        {
+          "label": "BLS OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Wage scope and survey exclusions."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Qualifications",
+      "links": [
+        {
+          "label": "NCEES licensure",
+          "href": "https://ncees.org/licensure/",
+          "note": "Education, examinations and experience; state rules govern."
+        },
+        {
+          "label": "NCEES FE",
+          "href": "https://ncees.org/exams/fe-exam/",
+          "note": "First step toward licensure."
+        },
+        {
+          "label": "California engineering act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf",
+          "note": "2026 act, scope and exemptions."
+        },
+        {
+          "label": "Texas law and rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf",
+          "note": "Texas engineering law; activity-specific exemptions."
+        },
+        {
+          "label": "NERC PER-003-2",
+          "href": "https://www.nerc.com/globalassets/standards/reliability-standards/per/per-003-2.pdf",
+          "note": "Specified real-time BES positions and direct supervision."
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Practice",
+      "links": [
+        {
+          "label": "DOE-hosted IPMVP",
+          "href": "https://www1.eere.energy.gov/buildings/publications/pdfs/corporate/29564.pdf#page=75",
+          "note": "January 2001, school example, PDF pages 72–76; March calculations on PDF page 75."
+        },
+        {
+          "label": "FERC/NERC 2011 blackout report",
+          "href": "https://www.nerc.com/globalassets/our-work/reports/event-reports/azoutage_report_01may12.pdf#page=25",
+          "note": "Section III historical event sequence, PDT."
+        },
+        {
+          "label": "NERC lessons learned",
+          "href": "https://www.nerc.com/programs/event-analysis/lessons-learned",
+          "note": "Public lessons, not substitutes for standards."
+        }
+      ]
+    }
+  ]
+}

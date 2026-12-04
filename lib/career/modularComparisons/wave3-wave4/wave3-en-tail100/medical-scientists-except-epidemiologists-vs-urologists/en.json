@@ -1,0 +1,564 @@
+{
+  "pairId": "medical-scientists-except-epidemiologists-vs-urologists",
+  "locale": "en",
+  "title": "Medical Scientists vs. Urologists: Would You Own the Study or the Patient Follow-Up?",
+  "description": "Compare medical research and urology by responsibility, research and clinical training, U.S. compensation and a short follow-up record exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A patient misses a follow-up visit that appears in both an office schedule and a study report. The urologist owns the care decision and makes sure follow-up responsibilities are recorded. The medical scientist checks what the missed visit means for the study and whether it can enter an aggregate outcome. Choose medical science if you want to build an answer to a research question across many observations. Choose urology if you want responsibility for the evaluation and care of individual patients in a specialty. Some physician-scientists work in both roles. A useful job comparison asks how much work involves care, research, and the different approvals that come with each.",
+    "roleA": {
+      "badgeTitle": "Medical Scientists",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Medical Research Scientist, Research Scientist",
+      "keywords": "Study protocol, outcomes, data stewardship"
+    },
+    "roleB": {
+      "badgeTitle": "Urologists",
+      "riasecLabel": "Holland ISR",
+      "aliases": "Urologist, Urologic Surgeon",
+      "keywords": "Specialist assessment, EHR, care team follow-up"
+    },
+    "interviewBoundaryTitle": "Ask who owns the work",
+    "interviewBoundaryQuestions": [
+      "Which study would I be able to design or interpret, and when would a designated study lead review my decision?",
+      "How is the position divided between patient care, operating time, call and research, and how are pending follow-up items covered?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe work interests. Use them to choose activities to explore. Qualifications and job performance depend on other evidence."
+  },
+  "topology": {
+    "title": "One event, two records with different purposes",
+    "summary": "A clinic record exists to coordinate a patient’s care. An approved research record exists to support a stated study purpose. Share identifiers or status only through permitted channels.",
+    "ariaLabel": "One event, two records with different purposes",
+    "leftZoneTitle": "Medical Scientists",
+    "leftSteps": [
+      {
+        "title": "Define what counts",
+        "detail": "Read the study protocol’s definition for an attended, missed or unknown visit. The measure follows the study question."
+      },
+      {
+        "title": "Verify the data trail",
+        "detail": "Ask an authorized data steward to verify the source and timing of the study flag. Document what the original extract shows and what remains unknown."
+      },
+      {
+        "title": "Document the analysis decision",
+        "detail": "Keep the original status visible and apply only the approved outcome definition. Submit the interpretation and any revisions to the study lead."
+      }
+    ],
+    "centerZoneTitle": "Permitted visit status",
+    "upperBridge": {
+      "title": "What a study may request",
+      "line1": "Document the needed field, date and approved dataset.",
+      "line2": "A schedule label can raise a question without resolving study eligibility."
+    },
+    "lowerBridge": {
+      "title": "What stays with the care team",
+      "line1": "Clinical context informs the physician’s review.",
+      "line2": "The research status does not change patient records or care responsibility."
+    },
+    "rightZoneTitle": "Urologists",
+    "rightSteps": [
+      {
+        "title": "Review care context",
+        "detail": "A licensed urologist assesses the individual in the specialty and documents a care plan under assigned clinical privileges."
+      },
+      {
+        "title": "Make responsibility visible",
+        "detail": "Use the electronic health record (EHR) and the organization’s process to record the follow-up task and the responsible team member."
+      },
+      {
+        "title": "Close the communication loop",
+        "detail": "An assigned team member documents the completed or unresolved task. The responsible clinician reviews any issue that requires a care decision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "The same academic medical center can employ both jobs. Compare the decision you would be answerable for, the preparation it requires and what your hours would be before onboarding.",
+    "roleAColumn": "Medical Scientists",
+    "roleBColumn": "Urologists",
+    "expandButtonLabel": "Show Assignments within each path and Moving between roles",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "A protocol, defined research outcome, validated analysis dataset or a study report with limitations. The work helps colleagues evaluate a claim about human health and identify what evidence should come next.",
+        "roleB": "A patient evaluation, documented care plan and appropriate follow-up. The specialty covers urinary tract and male reproductive health. Work can span outpatient consultations, procedural work and surgical practice within training and credentialed privileges.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Tools and source documents",
+        "roleA": "A protocol, data dictionary, versioned dataset, review memo and appropriate statistical tools. A data stewardship record can show where information came from and what use is permitted. Covered NIH work can require a Data Management and Sharing plan.",
+        "roleB": "The electronic health record, clinic schedule, authorized team communication, and the institution’s credentialing and follow-up records. EHR functions can route or flag tasks. The responsible clinical team checks patient context and documents a decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Approval and accountability",
+        "roleA": "The principal investigator or assigned study lead approves research interpretation or changes under the project process. Institutional oversight can apply to human-subjects research. A research appointment alone does not confer permission to practice medicine.",
+        "roleB": "State medical licensure governs practice in a jurisdiction. A hospital can separately grant defined clinical privileges. Academic and clinical leaders may split research appointment review and clinical supervision. A specialist credential does not itself define privileges at a particular institution.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Daily conditions and trade-offs",
+        "roleA": "Funding reviews and publication deadlines may create long feedback cycles. A carefully planned project can end with few eligible records or a narrower conclusion than the team hoped to publish. Ask about independent time, shared data access and support when a study stalls.",
+        "roleB": "Clinical work can involve tightly scheduled visits, team coordination, operating sessions and after-hours call. An unresolved care item still needs ownership when someone is absent. Ask about the call calendar, coverage, backup and which work can continue outside scheduled clinic hours.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Employers and first assignment",
+        "roleA": "Universities, government research groups, hospitals and private employers can hire medical scientists. BLS identifies doctoral or professional education as typical. Potential starting work includes supervised analysis or a funded research fellowship with clear deliverables.",
+        "roleB": "Hospitals, practices and academic medical centers employ urologists. The physician path includes medical education and specialty residency. Training, licensure and institutional appointment affect what you can do and when independent practice can start.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Assignments within each path",
+        "roleA": "One position may focus on designing studies, another on evaluating existing records or coordinating research with clinical partners. Domain knowledge and a clear contribution to the study can matter more than the department name.",
+        "roleB": "A medical center can assign time among specialty consultations, procedures, surgery, teaching and research. In a private or group practice, verify expectations about referral volume, clinic coverage and shared resources. A clinical job can include little protected study time.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Moving between roles",
+        "roleA": "An experienced researcher can join a urology lab, develop outcomes and work with a clinical investigator. Becoming a practicing urologist requires separate medical education, specialty training, licensure and institutional review where relevant.",
+        "roleB": "A urologist can bring clinically relevant questions and familiarity with care records to research. Completing a credible study also requires design, data governance and analysis skills. Inspect available mentorship, methods support, and time away from clinical obligations.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A missed visit needs two independent decisions",
+    "summary": "This simulated project records whether scheduled follow-up visits happened. The clinic and research team both see an unresolved record, for separate approved purposes.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "The clinic’s appointment log identifies a missed visit and shows no follow-up owner. The study table labels that visit unverified. Its outcome rule requires documented source verification.",
+    "triggerCaveat": "These decision owners and records are part of the exercise. Real clinics and studies assign responsibilities and permissions under their own requirements.",
+    "rows": [
+      {
+        "stage": "Check care ownership",
+        "roleLabel": "Urology team",
+        "tone": "roleB",
+        "verifiedFacts": "A visit has been missed and the clinic log has no designated follow-up owner.",
+        "openGaps": "The team needs an authorized clinician to review the item and determine the appropriate handling.",
+        "actionAndApproval": "Route the ownership gap to the responsible urologist. The clinician reviews its context and documents a responsible person under the clinic’s process."
+      },
+      {
+        "stage": "Check research eligibility",
+        "roleLabel": "Medical scientist",
+        "tone": "roleA",
+        "verifiedFacts": "The study extract labels visit status unverified.",
+        "openGaps": "There is no approved source-linked outcome in the extract.",
+        "actionAndApproval": "Keep the study entry unverified and ask the authorized steward to check its status against the protocol. Do not copy a scheduling label directly into the study outcome."
+      },
+      {
+        "stage": "Verify each record",
+        "roleLabel": "Clinical and research reviewers",
+        "tone": "roleB",
+        "verifiedFacts": "A clinical follow-up owner and a study status can each be recorded with a source and review date.",
+        "openGaps": "The work is complete only when the correct authority has reviewed each decision.",
+        "actionAndApproval": "The clinic logs who owns the follow-up. The study lead approves any analytical status change after the steward documents what can be verified."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Check traceability before calling either task closed",
+    "recoveryAcceptanceCriteria": "The clinic record must show the assigned owner and reviewer for the follow-up task. The research record must preserve the original extract, show any verified evidence and record the study reviewer’s authorized status. Completion in one system cannot substitute for the other.",
+    "defenseLayerNote": "A clinic can act on care responsibilities while the research status remains unknown. A study can report how many visits are unverified without telling any one patient what to do."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "The two published wage references cover different populations. Compare the years before employment and the terms of the roles you are actually considering.",
+    "salaryHeading": "What the U.S. wage figures measure",
+    "salaryBody": "The broad physician group’s median sits above the medical scientist range shown here, but its lower estimates overlap the scientist distribution. May 2025 U.S. OEWS annual p10/p25/p50/p75/p90 for Medical Scientists, Except Epidemiologists (19-1042) were $64,800, $79,840, $103,410, $139,380 and $177,780. For Physicians, All Other (29-1229) the figures were $69,170, $102,930, $265,930, $378,770 and $452,360. O*NET links Urologists to that wider group, which includes other physician specialties. Both report same-period U.S. gross straight-time employee wages. Overtime premiums, benefits and self-employment income are outside the estimates. Subtracting the medians cannot isolate a urology-specific wage premium.\n\nA scientist’s appointment can specify salary or a training stipend, funded months and time available for independent work. A physician contract can combine a guaranteed base with defined productivity or call provisions. An academic role might allocate paid research time separately. Self-employed practice ownership introduces costs and income that this employee series cannot measure. Compare the payment formula, obligations, timing and contingencies in the contract.\n\nStart with a five-year calendar from the present decision point. List net tuition after aid, borrowing costs, exams, paid research training or residency and any forgone earnings in the years they occur. If one route remains in training at year five, extend the comparison to its estimated independent start with a delayed-start scenario. Then compare same-city, comparable-stage base pay, guaranteed hours, benefits, call, variable pay and reimbursements separately.",
+    "certs": [
+      {
+        "name": "Physician licensure",
+        "officialScope": "U.S. states establish licensure requirements. FSMB describes common licensure elements. Medical Board of California and New York’s Office of the Professions publish separate pathways for physicians.",
+        "workplaceBoundary": "A medical degree or research appointment is distinct from authority to practice. Licensing requirements and license routes vary with jurisdiction and training.",
+        "verificationTips": "Check the state in which the work is assigned. Compare whether education, postgraduate training and exams meet its requirements.",
+        "officialLinks": [
+          {
+            "label": "FSMB physician licensure",
+            "href": "https://www.fsmb.org/guide-to-medical-regulation-in-the-united-states/about-physician-licensure"
+          },
+          {
+            "label": "California physician license",
+            "href": "https://www.mbc.ca.gov/Licensing/Physicians-and-Surgeons/Apply/Physicians-and-Surgeons-License/default.aspx"
+          },
+          {
+            "label": "New York physician license",
+            "href": "https://www.op.nysed.gov/professions/physicians/license-requirements"
+          }
+        ]
+      },
+      {
+        "name": "Urology residency and board certification",
+        "officialScope": "ACGME publishes urology training requirements. The American Board of Urology (ABU) publishes its initial certification path and separate residency eligibility information.",
+        "workplaceBoundary": "Board certification in urology serves a specialty purpose. It is separate from state licensure and the procedures a hospital authorizes a physician to perform under privileges.",
+        "verificationTips": "Review ACGME and ABU materials at the training or appointment stage you are considering. Check how the employer uses specialty credentials.",
+        "officialLinks": [
+          {
+            "label": "ACGME urology requirements",
+            "href": "https://www.acgme.org/specialties/urology/program-requirements-and-faqs-and-applications/"
+          },
+          {
+            "label": "ABU initial certification",
+            "href": "https://abu.org/initial-certification/"
+          },
+          {
+            "label": "ABU residency eligibility",
+            "href": "https://abu.org/residency-requirements/"
+          }
+        ]
+      },
+      {
+        "name": "Hospital privileges and research approval",
+        "officialScope": "Federal hospital requirements describe medical staff processes. Human-subjects rules establish a different review framework for applicable studies.",
+        "workplaceBoundary": "Institutional clinical privileges apply to assigned care work. Research access and protocol decisions require project or institutional approval, including for physician-scientists.",
+        "verificationTips": "Ask which body grants privileges and which group reviews research protocol, data access and releases.",
+        "officialLinks": [
+          {
+            "label": "Hospital medical staff requirements",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/xhtml/CFR-2025-title42-vol5-sec482-22.html"
+          },
+          {
+            "label": "HHS research protections",
+            "href": "https://www.hhs.gov/ohrp/regulations-and-policy/regulations/45-cfr-46/index.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to check before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Work balance",
+        "question": "Who decides how clinical responsibilities, call and research time fit into the same appointment?"
+      },
+      {
+        "label": "Training cash flow",
+        "question": "Which stipend, salary or benefits start before independent work, and when do published terms become binding?"
+      },
+      {
+        "label": "Decision review",
+        "question": "What evidence would I provide to a study reviewer, medical staff committee or supervisor before taking on responsibility?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Choose the work that warrants the training",
+    "summary": "Use the skill questions to explore the work you can observe today. Use the conditions questions to check whether a particular path makes sense over time.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Interpret a reported outcome",
+        "summary": "Write a source-aware summary of what a study record supports. Keep the scope visible even when the result sounds familiar.",
+        "interviewQuestions": [
+          "What study decisions do early-career researchers make here?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Check a documented handoff",
+        "summary": "Use synthetic records to determine who owns a task and what evidence proves it was reviewed. The exercise practices document quality.",
+        "interviewQuestions": [
+          "How is an open follow-up item displayed and transferred when a clinician is away?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Explain evidence in ordinary language",
+        "summary": "Define whether you are describing a group finding or a clinical task. Show who needs the explanation and why.",
+        "interviewQuestions": [
+          "Who reviews communication when several teams are involved?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Training runway",
+        "summary": "Establish years in school or supervised training and compare paid versus unpaid stages.",
+        "interviewQuestions": [
+          "How does the program fund training, and when are appointment or residency terms confirmed?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Call and independent research time",
+        "summary": "Check the actual schedule for patient coverage, clinical duties and protected time.",
+        "interviewQuestions": [
+          "Which days and responsibilities are reliably available for research, if any?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Review and support",
+        "summary": "Identify the clinical team, study support and review deadlines before relying on a broad title.",
+        "interviewQuestions": [
+          "Which tasks can I expect support on from a coordinator, research methods partner or care team member?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which study would I be able to design or interpret, and when would a designated study lead review my decision?",
+      "How is the position divided between patient care, operating time, call and research, and how are pending follow-up items covered?"
+    ],
+    "crossTrackNote": "Job titles overlap in physician-scientist appointments. Check both assignments and the share of time offered for each.",
+    "offlinePrintHint": "Use the example to prepare questions about role scope or formal training. Keep real care and study records out of your discussion materials."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a missed visit",
+    "summary": "Choose either track. Read the simulated records for one minute, write a short status note in three, and check it for one. The public sources describe documentation concepts. No patient action is part of the exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Clinic item C4 is marked missed on Monday. No follow-up owner is recorded. The responsible urologist can review care context and name the authorized team member under this mock clinic process. The desk writer cannot determine what follow-up care is needed."
+      },
+      {
+        "text": "Study extract S9 uses the same mock visit identifier and labels the status unverified. Its protocol counts only source-verified completed visits. An authorized study steward can verify source status, and the study lead approves any update to the analysis. A scheduler’s unverified note cannot resolve the study status."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "ClinicalTrials.gov study record guide",
+        "href": "https://clinicaltrials.gov/study-basics/how-to-read-study-record"
+      },
+      {
+        "label": "ONC SAFER follow-up documentation overview",
+        "href": "https://healthit.gov/resources/2025-safer-guide-test-results-reporting-and-follow-up/"
+      }
+    ],
+    "taskA": {
+      "title": "A. Write a study eligibility note",
+      "instruction": "State the study status, whether S9 counts today and what evidence would allow review. Keep the original entry and name both research owners."
+    },
+    "taskB": {
+      "title": "B. Write a clinic ownership note",
+      "instruction": "Record Monday’s missing follow-up owner. Name who can review and assign a team member. Keep the clinical action undecided and distinguish the study status."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass by meeting every Common check and every check for your selected track.",
+    "rubricItems": [
+      "Common: Keep Monday’s missed clinic item and the unverified study status distinct.",
+      "Common: Make the unresolved responsibility visible without changing either source record.",
+      "Track A: Exclude S9 from the confirmed-visit count under the mock protocol.",
+      "Track A: Ask the steward to verify and route any change to the study lead.",
+      "Track B: Route C4 to the responsible urologist for owner assignment.",
+      "Track B: Record that care decisions remain with the clinician."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "C4 shows a missed clinic visit on Monday with no recorded follow-up owner. S9 remains unverified in the study. I would keep both source records intact and exclude S9 from this version’s confirmed-visit count. Ask the authorized study steward to check the source and document whether a completed visit can be verified. The study lead reviews any resulting change to the analysis, and the clinic team retains responsibility for care follow-up.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "C4 is marked missed on Monday and no follow-up owner is recorded. S9 remains unverified in the study and tells me nothing about what care is needed. I would log the unresolved ownership issue without editing either source, then send it to the responsible urologist. The urologist reviews the context and records the authorized team member under the clinic’s process. The desk writer makes no care decision."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "If the two titles still appeal, start by checking the work conditions and training you want, then save a question about the first role you can realistically observe.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Medical Scientists",
+        "href": "/en/career/jobs/medical-scientists-except-epidemiologists"
+      },
+      {
+        "label": "Urologists",
+        "href": "/en/career/jobs/urologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "clinical",
+      "question": "Can a medical scientist practice urology?",
+      "answer": "A researcher can work on urologic questions with a clinical team. To practice the specialty, the person needs the physician training, residency and licensure pathway and any applicable privileges. A research degree contributes evidence skills and does not convey that authority."
+    },
+    {
+      "id": "hybrid",
+      "question": "Can a urologist spend part of a job doing research?",
+      "answer": "Yes, in some appointments. Ask what time and resources are designated for research, who protects that time and which work is reviewed independently of clinical duties. The NIH physician-scientist program illustrates the existence of research-focused paths for physicians. An individual appointment determines the balance."
+    },
+    {
+      "id": "pay",
+      "question": "How do pay and progression differ in actual offers?",
+      "answer": "Separate base salary, stipend, productivity pay and call terms. In research, ask what counts for progress toward study independence. In specialty practice, check how the contract treats clinical duty, research time and leadership. Avoid assuming a support-only job or a high-call offer builds the responsibility you want. Compare same-city, equivalent-stage contracts on guaranteed cash, reimbursement, loan costs and variable pay."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "Electronic records can route follow-up information and help teams see open work. Approved research data tools can summarize attendance statuses. The assigned clinical team must verify what the record means for a patient, and the study team must verify which outcomes satisfy the protocol. Generated text does not prove that either review occurred."
+    },
+    {
+      "id": "training",
+      "question": "Should I look for the same kind of mentor in both routes?",
+      "answer": "A research mentor can help you ask a question, design an analysis and make limitations legible. Clinical training requires supervised specialty development through a formal program. Read what the mentor or supervisor evaluates, and ask how a person at your current stage progresses to independent responsibility."
+    },
+    {
+      "id": "authority",
+      "question": "Does an appointment in a hospital give both jobs access to the same records?",
+      "answer": "Access depends on your assigned purposes, approved roles and institutional procedures. A researcher can receive an approved extract or use a controlled research environment. A clinician has duties tied to patient care and approved access. The same building or job title does not settle who may see, change or release a record."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "career",
+      "title": "Occupational scope and pay",
+      "links": [
+        {
+          "label": "O*NET medical scientists",
+          "href": "https://www.onetonline.org/link/summary/19-1042.00#Tasks"
+        },
+        {
+          "label": "O*NET urologists",
+          "href": "https://www.onetonline.org/link/summary/29-1229.03#Tasks"
+        },
+        {
+          "label": "BLS medical scientists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/medical-scientists.htm"
+        },
+        {
+          "label": "BLS physicians and surgeons",
+          "href": "https://www.bls.gov/ooh/healthcare/physicians-and-surgeons.htm"
+        },
+        {
+          "label": "Exact scientist wage row",
+          "href": "https://www.onetonline.org/link/localwages/19-1042.00"
+        },
+        {
+          "label": "Urology link to broad physician wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1229.03"
+        },
+        {
+          "label": "BLS May 2025 release",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "label": "BLS wage methodology",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "clinical",
+      "title": "Training, licensure and clinical authority",
+      "links": [
+        {
+          "label": "FSMB physician licensure",
+          "href": "https://www.fsmb.org/guide-to-medical-regulation-in-the-united-states/about-physician-licensure"
+        },
+        {
+          "label": "Medical Board of California",
+          "href": "https://www.mbc.ca.gov/Licensing/Physicians-and-Surgeons/Apply/Physicians-and-Surgeons-License/default.aspx"
+        },
+        {
+          "label": "New York physician licensure",
+          "href": "https://www.op.nysed.gov/professions/physicians/license-requirements"
+        },
+        {
+          "label": "ACGME urology training requirements",
+          "href": "https://www.acgme.org/specialties/urology/program-requirements-and-faqs-and-applications/"
+        },
+        {
+          "label": "ABU initial certification",
+          "href": "https://abu.org/initial-certification/"
+        },
+        {
+          "label": "ABU residency requirements",
+          "href": "https://abu.org/residency-requirements/"
+        },
+        {
+          "label": "Hospital medical staff and privileges",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/xhtml/CFR-2025-title42-vol5-sec482-22.html"
+        },
+        {
+          "label": "American College of Surgeons urology career guide",
+          "href": "https://www.facs.org/for-medical-professionals/education/programs/so-you-want-to-be-a-surgeon/section-ii-surgical-specialties/urology/"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "title": "Research and records",
+      "links": [
+        {
+          "label": "HHS human research protections",
+          "href": "https://www.hhs.gov/ohrp/regulations-and-policy/regulations/45-cfr-46/index.html"
+        },
+        {
+          "label": "NIH physician-scientist appointment example",
+          "href": "https://irp.nih.gov/careers/faculty-level-scientific-careers/physician-scientist-early-investigator"
+        },
+        {
+          "label": "ClinicalTrials.gov record guide",
+          "href": "https://clinicaltrials.gov/study-basics/how-to-read-study-record"
+        },
+        {
+          "label": "NIH data management and sharing",
+          "href": "https://grants.nih.gov/grants/guide/notice-files/not-od-21-013.html"
+        },
+        {
+          "label": "ONC SAFER follow-up records",
+          "href": "https://healthit.gov/resources/2025-safer-guide-test-results-reporting-and-follow-up/"
+        }
+      ]
+    }
+  ]
+}

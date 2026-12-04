@@ -1,0 +1,620 @@
+{
+  "hero": {
+    "directAnswer": "A crop trial report arrives with inconsistent plot IDs. Within an agricultural research team, the microbiologist asks what the result can actually be linked to. The soil and plant scientist asks whether the proposed comparison represents comparable plots and growing conditions. Choose by the evidence you want to spend your day resolving, the kind of explanation you want to write and the workplace that will review that work.",
+    "roleA": {
+      "badgeTitle": "Microbiologist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Environmental Microbiologist, Research Microbiologist",
+      "keywords": "Provenance, data quality, evidence note"
+    },
+    "roleB": {
+      "badgeTitle": "Soil and Plant Scientist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Soil Scientist, Plant Scientist",
+      "keywords": "Map units, plot history, land-use context"
+    },
+    "interviewBoundaryTitle": "Ask what evidence the job owns",
+    "interviewBoundaryQuestions": [
+      "Would I own data provenance and quality interpretation, or another part of the microbiology program?",
+      "Which interpretation goes to the field researcher, land manager or licensed reviewer?"
+    ],
+    "riasecBoundaryNote": "The Holland code reflects interest, while course preparation, assignments and legal scope determine which job you can do."
+  },
+  "topology": {
+    "title": "Follow the result from record to land decision",
+    "summary": "Trace one evidence release across the data register and the trial records. The identity problem and the comparison problem each have a responsible owner.",
+    "ariaLabel": "Pathways through an agricultural research dossier",
+    "leftZoneTitle": "Microbial evidence",
+    "leftSteps": [
+      {
+        "title": "Find the released row",
+        "detail": "Record the version, identifier, data register entry and quality qualifier for the result the report wants to use."
+      },
+      {
+        "title": "Compare the source links",
+        "detail": "Check the crosswalk against the supporting record and flag inconsistencies. Leave identity unresolved when records disagree."
+      },
+      {
+        "title": "State the permitted use",
+        "detail": "Describe what the recorded evidence can support and ask the data steward for a controlled clarification. Keep the project review separate."
+      }
+    ],
+    "centerZoneTitle": "Shared trial evidence",
+    "upperBridge": {
+      "title": "Microbiologist handoff",
+      "line1": "Traceable row and data-use qualifier",
+      "line2": "Data steward and release review"
+    },
+    "lowerBridge": {
+      "title": "Soil and plant scientist handoff",
+      "line1": "Dated plot history and map coverage",
+      "line2": "Trial lead and land manager"
+    },
+    "rightZoneTitle": "Plot and management context",
+    "rightSteps": [
+      {
+        "title": "Pin the plots to the same version",
+        "detail": "Find the plot map, management history and observation dates. Keep the map unit separate from an observed plot condition."
+      },
+      {
+        "title": "Check comparability",
+        "detail": "Name timing, landscape or management differences the proposed contrast ignores. Mark missing evidence where it would change the conclusion."
+      },
+      {
+        "title": "Make the decision boundary clear",
+        "detail": "Explain which claim can go into the research memo. Ask the trial lead to reconcile records before using them to support a management decision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Which work product are you preparing?",
+    "summary": "The occupations can share a dataset. The work differs in which evidence and limitations each person is trained to establish.",
+    "roleAColumn": "Microbiologist",
+    "roleBColumn": "Soil and Plant Scientist",
+    "expandButtonLabel": "Show 3 more rows",
+    "collapseButtonLabel": "Hide 3 rows",
+    "rows": [
+      {
+        "id": "primary-output",
+        "dimension": "Primary output",
+        "roleA": "An interpreted microbiological dataset or technical report. In environmental data review, the scientist describes how a result is linked, what a qualifier restricts and where the evidence still needs review.",
+        "roleB": "A soil or plant assessment tied to a plot, site or land-use question. The scientist connects soil descriptions, observations and management history to explain what the comparison can support.",
+        "defaultVisible": true
+      },
+      {
+        "id": "frontline-tools",
+        "dimension": "Frontline tools",
+        "roleA": "A laboratory information management system or other data register, controlled release tables and chain-of-custody records can help track the source of an existing result. Spreadsheet or scripting tools may support review of joins and missing fields.",
+        "roleB": "USDA Web Soil Survey, a GIS layer, plot map and dated field or management records connect geography with observations. Cross-check map scale and plot identifiers before treating a regional entry as a site fact.",
+        "defaultVisible": true
+      },
+      {
+        "id": "workload-and-genuine-costs",
+        "dimension": "Workload and genuine costs",
+        "roleA": "Documentation-heavy roles can spend long blocks resolving record exceptions and reviewing successive releases. Repeated quality checks and controlled approvals can take priority over an inquiry the scientist wants to pursue.",
+        "roleB": "Field windows, site travel and seasonal demands can shape the calendar. Office work can include long reconciliation and mapping sessions. A missed timing window may leave a question open for much longer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "decision-responsibility",
+        "dimension": "Decision responsibility",
+        "roleA": "The microbiologist is responsible for interpretation within the assigned project. A quality reviewer or data steward may control release corrections. Safety and operating authority sit with the designated institution and staff.",
+        "roleB": "A soil or plant scientist explains whether a deduction follows from the plot evidence. A trial lead or land manager owns implementation, and legally regulated soil practice may need an appropriately licensed professional.",
+        "defaultVisible": true
+      },
+      {
+        "id": "quality-of-the-handoff",
+        "dimension": "Quality of the handoff",
+        "roleA": "A reviewer can locate the release version, trace the result to its source, see open conflicts and tell which uses are limited. A clean-looking summary alone does not resolve provenance.",
+        "roleB": "A reviewer can match the plot names, dates, scale and management context. The report preserves which conclusion remains unavailable and why the land decision needs an additional check.",
+        "defaultVisible": true
+      },
+      {
+        "id": "preparation",
+        "dimension": "Preparation",
+        "roleA": "Many entry roles call for a bachelor's degree in microbiology or a related discipline. Some research jobs require deeper graduate preparation. Ask what proportion of the work is documentation, research design or evidence analysis.",
+        "roleB": "Soil science, plant science, agronomy and related degrees prepare people for different assignments. Independent research can need graduate study, and responsible charge for regulated soil work follows the local practice law.",
+        "defaultVisible": false
+      },
+      {
+        "id": "where-the-work-happens",
+        "dimension": "Where the work happens",
+        "roleA": "Government research, industrial quality, university science and laboratory roles vary widely. The environmental evidence example represents one part of the occupation. Ask what institution is responsible for oversight.",
+        "roleB": "University, conservation, agricultural industry and consulting work may divide field and office time differently. Ask whether a role primarily interprets data, checks sites or prepares professional findings for clients.",
+        "defaultVisible": false
+      },
+      {
+        "id": "development",
+        "dimension": "Development",
+        "roleA": "Build judgment about which limitations matter to the decision. Ask how a scientist moves from checking one table to reviewing the release and explaining results across teams.",
+        "roleB": "Build the ability to defend a plot interpretation and communicate it to a land manager. Ask whether advancement involves research ownership, advising, regulated responsibility or supervision.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A crop trial has a tidy summary with a disputed row",
+    "summary": "One environmental result is tagged to a different plot in two records. The proposed comparison also uses observations made on different dates with distinct management histories.",
+    "triggerLabel": "Disputed finding: ",
+    "triggerBody": "A project manager wants to cite the apparent contrast in a planning memo. The two scientists can each name why the proposed sentence is premature.",
+    "triggerCaveat": "The desk case restricts use of the existing evidence. It involves no biological work, specimen handling or field decision.",
+    "rows": [
+      {
+        "stage": "Check which plot the row represents",
+        "roleLabel": "Microbiologist",
+        "tone": "roleA",
+        "verifiedFacts": "The released table and chain-of-custody index link the same result identifier to different plots.",
+        "openGaps": "The source of the discrepancy remains open. The presence of a result identifier does not establish the valid plot mapping.",
+        "actionAndApproval": "Keep the declared use limit in the review note. Send the conflicting keys to the data steward for a formal correction and leave the comparison on hold."
+      },
+      {
+        "stage": "Check whether the plot contrast is fair",
+        "roleLabel": "Soil and Plant Scientist",
+        "tone": "roleB",
+        "verifiedFacts": "The plot notes list management histories and different dates. The planning map places both plots in the same mapped soil unit.",
+        "openGaps": "A common map unit does not establish equal plot conditions. The available observations cannot isolate the claimed management effect.",
+        "actionAndApproval": "Give the trial lead the date and history differences, mention what the map represents and retain the limits for the land manager."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review a versioned decision note",
+    "recoveryAcceptanceCriteria": "The latest memo identifies the release and plot records, shows which owner verifies each issue and makes clear which sentence can be used. An authoritative correction to an ID cannot by itself resolve whether two plot observations support the intended comparison.",
+    "defenseLayerNote": "The data steward owns release changes. The trial lead owns the research interpretation submitted to the manager."
+  },
+  "payAndCerts": {
+    "title": "U.S. employee pay and preparation for the next assignment",
+    "summary": "These are published national rows for each occupation. The ranges span employers with very different duties, work seasons and funding.",
+    "salaryHeading": "May 2025 annual employee wage percentiles",
+    "salaryBody": "In May 2025, the national 75th percentile for soil and plant scientists was $103,740, which was $15,750 above the $87,990 microbiologist median despite a lower soil and plant scientist median. BLS OEWS annual national P10, P25, P50, P75 and P90 for Microbiologists (19-1022) were $54,670, $67,100, $87,990, $122,350 and $150,000. For Soil and Plant Scientists (19-1013) the figures were $48,680, $61,660, $78,850, $103,740 and $138,120. Same date, geography and annual units. The published median gap is $9,140. These distributions overlap, and the data do not identify a rate for a specific specialty or wage gain from changing jobs. OEWS captures straight-time gross employee wages and excludes employer benefits and overtime premiums. Self-employed consulting income is outside this comparison.\n\nSeparate salary or guaranteed contract period from funded extension, travel reimbursement and conditional pay. A public research role may be tied to a pay grade or term. Another employer may advertise a year-round base with a performance component. Ask who pays for field travel, relocation or continuing education and when a long day leads to additional pay or time off. If an employer quotes one hourly rate, check the hours guaranteed across grant gaps or quiet months.\n\nFor a five-year cash comparison, include tuition after aid, any assistantship, fees, unpaid intervals and travel costs. Ask what qualifies you for a broader research or professional role, for example documented project responsibility or licensed work where relevant. A job that gives little exposure to decisions may take longer to lead to that work. Match metro, sector and level. Compare paid time, actual work commitments, benefits and credible next steps before using the median to benchmark an offer.",
+    "certs": [
+      {
+        "name": "Professional soil science authority",
+        "officialScope": "North Carolina § 89F-6 requires a licensed soil scientist to be in responsible charge of soil science practice by the named businesses. Section 89F-7 exempts certain roles, including those engaged solely in soil science teaching or research. Virginia requires licensure for covered soil evaluation under § 54.1-2205 and specifies exceptions in § 54.1-2201.",
+        "workplaceBoundary": "These state examples depend on the service and jurisdiction. A role in general crop research does not establish that it is professional soil science practice under either law.",
+        "verificationTips": "Ask the employer what opinion or report you would sign and who has responsible charge. Read the state rule and exemption for the work.",
+        "officialLinks": [
+          {
+            "label": "North Carolina Board for Licensing of Soil Scientists",
+            "href": "https://ncblss.wordpress.ncsu.edu/"
+          },
+          {
+            "label": "North Carolina General Statutes Chapter 89F, Soil Scientist Licensing Act",
+            "href": "https://www.ncleg.gov/enactedlegislation/statutes/html/bychapter/chapter_89f.html"
+          },
+          {
+            "label": "Virginia DPOR Board for Professional Soil Scientists",
+            "href": "https://www.dpor.virginia.gov/Boards/SSWPG"
+          },
+          {
+            "label": "Code of Virginia § 54.1-2205, soil evaluation license",
+            "href": "https://law.lis.virginia.gov/vacode/title54.1/chapter22/section54.1-2205/"
+          },
+          {
+            "label": "Code of Virginia § 54.1-2201, defined exceptions",
+            "href": "https://law.lis.virginia.gov/vacode/title54.1/chapter22/section54.1-2201/"
+          }
+        ]
+      },
+      {
+        "name": "Research qualification and professional certification",
+        "officialScope": "Federal positions may use OPM qualifications, which vary by occupational series. The Soil Science Society of America offers Certified Professional Soil Scientist and Associate Professional Soil Scientist credentials. Check the provider's pathway and state licensing separately.",
+        "workplaceBoundary": "An employer's qualification requirement and a society credential apply for their own purposes. Responsible charge under state law has separate conditions.",
+        "verificationTips": "Compare the advertised degree or coursework and ask whether a certification is used for advancement, contract eligibility or neither.",
+        "officialLinks": [
+          {
+            "label": "OPM Microbiology Series 0403 qualifications",
+            "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/0400/microbiology-series-0403/"
+          },
+          {
+            "label": "OPM Soil Science Series 0470 qualifications",
+            "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/0400/soil-science-series-0470/"
+          },
+          {
+            "label": "O*NET Microbiologists",
+            "href": "https://www.onetonline.org/link/summary/19-1022.00"
+          },
+          {
+            "label": "O*NET Soil and Plant Scientists",
+            "href": "https://www.onetonline.org/link/summary/19-1013.00"
+          },
+          {
+            "label": "Soil Science Society of America soil science certifications",
+            "href": "https://www.soils.org/certifications"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Confirm the terms of the work",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Release ownership",
+        "question": "Who resolves conflicts between the data register and project report?"
+      },
+      {
+        "label": "Seasonal schedule",
+        "question": "What is paid between field periods or funded assignments?"
+      },
+      {
+        "label": "Professional scope",
+        "question": "Which documents go to the client or manager and who signs them?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare one release cycle with one field season",
+    "summary": "Use each example to identify skills you can test on paper and conditions you need to ask a real team about.",
+    "skillsHeading": "Evidence to bring",
+    "skillsOptions": [
+      {
+        "id": "trace-a-record",
+        "track": "roleA",
+        "label": "Trace a record",
+        "summary": "Use a synthetic register with a deliberate ID conflict. Keep source, record version and allowed use visible.",
+        "interviewQuestions": [
+          "Which data checks would I own in the first assignment?"
+        ]
+      },
+      {
+        "id": "read-a-map-at-its-scale",
+        "track": "roleB",
+        "label": "Read a map at its scale",
+        "summary": "Use Web Soil Survey to identify a map unit. State its scope and avoid turning an area-scale description into a plot measurement.",
+        "interviewQuestions": [
+          "What independent records do you require for a site-level conclusion?"
+        ]
+      },
+      {
+        "id": "explain-a-nonmatching-comparison",
+        "track": "roleB",
+        "label": "Explain a nonmatching comparison",
+        "summary": "Compare two dated plot histories and show which difference limits the intended claim.",
+        "interviewQuestions": [
+          "How do you report a result a manager cannot use yet?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "time-in-review",
+        "track": "roleA",
+        "label": "Time in review",
+        "summary": "Find out how often the team reviews a routine release or an incomplete handoff.",
+        "interviewQuestions": [
+          "Which part of the month is typically reserved for a quality check?"
+        ]
+      },
+      {
+        "id": "field-calendar",
+        "track": "roleB",
+        "label": "Field calendar",
+        "summary": "Ask how seasonal travel, outdoor time and delays affect the schedule.",
+        "interviewQuestions": [
+          "How many days per month are away from the main site during a field season?"
+        ]
+      },
+      {
+        "id": "funding-continuity",
+        "track": "roleA",
+        "label": "Funding continuity",
+        "summary": "Read the project end date and support terms.",
+        "interviewQuestions": [
+          "How do responsibilities change if the grant or project is extended?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does the person who receives your report need before acting?"
+    ],
+    "crossTrackNote": "Two jobs in the same research center may assign different shares of field, analytical and report work.",
+    "offlinePrintHint": "Bring one data question and one calendar question."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a disputed crop-trial dossier",
+    "summary": "Read for one minute, write for three and check for one. Choose one track. All rows and assignments are synthetic. EPA and USDA sources explain evidence review and soil map use.",
+    "publicLinks": [
+      {
+        "label": "EPA Environmental Data Verification and Data Validation",
+        "href": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=200144I4.TXT"
+      },
+      {
+        "label": "USDA Web Soil Survey",
+        "href": "https://websoilsurvey.nrcs.usda.gov/app/"
+      }
+    ],
+    "factSummary": "Case F33 concerns an internal planning memo. Controlled release R2 lists earlier record M17 under plot North 4. Custody index K1 lists the same M17 under South 2. R2 marks M17 informational only while its plot association is unverified. The data steward owns the correction. The trial lead must approve project use after reviewing the corrected release.\n\nPlot log P1 records a North 4 observation on June 3 after a maintenance pass. Log P2 records a South 2 observation on June 17 and marks no such pass. Map extract W1 puts both inside the same mapped soil unit. The proposal says the observations prove that the pass caused a difference. The trial lead owns interpretation and submission. The land manager decides whether to act after receiving approved evidence. No new observations or field work are part of the case.",
+    "taskA": {
+      "title": "Write the provenance disposition",
+      "instruction": "Identify the two records that disagree and the declared use of M17. State what must happen before the trial team can use the row for a contrast."
+    },
+    "taskB": {
+      "title": "Write the plot-context disposition",
+      "instruction": "Compare P1, P2 and W1 against the causal proposal. Identify two limitations and the role that approves any revised claim."
+    },
+    "rubricTitle": "Check the record before using a result",
+    "rubricPassRule": "Apply both Common items and the two selected track items.",
+    "rubricItems": [
+      "Common: Cite F33 and preserve record versions or identifiers.",
+      "Common: Mark the pending issue and name the required reviewer.",
+      "Track A: Trace M17 through R2 and K1 and retain its use qualifier.",
+      "Track A: Separate the steward's correction from the trial lead's approval.",
+      "Track B: Compare the two dates and management histories.",
+      "Track B: State the limits of W1 and the trial lead's responsibility."
+    ],
+    "sampleAnswerA": "For F33, M17 in R2 points to North 4, while K1 points to South 2. Keep the stated informational-only qualifier. Do not use M17 to compare the plots. Ask the data steward to reconcile the two source records and issue a versioned correction. Keep M17 out of the comparison until the trial lead reviews the corrected release and approves its use. An identifier shared across two tables cannot resolve which plot it belongs to.",
+    "sampleAnswerB": "For F33, P1 refers to North 4 on June 3 with a maintenance pass. P2 refers to South 2 on June 17 without a recorded pass. W1 gives the same map unit, which neither aligns the dates nor establishes identical plot conditions. The proposal does not have evidence to isolate a cause. Ask the trial lead to review the comparison and approve any narrower claim. The land manager gets only what the approved interpretation supports.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "thirtyDayPlugin": {
+    "badge": "Portfolio practice",
+    "title": "Build one reviewable evidence note",
+    "summary": "Use public guidance and synthetic records. Each portfolio ends with an auditable conclusion and one unresolved decision for review.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Environmental records review",
+        "badge": "Microbiology",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read EPA QA/G-8 Chapter 2 through section 2.4. Create a one-page evidence purpose memo separating source verification, fitness for a stated use and the person who approves that use. A peer marks the three decisions independently."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a version register from these synthetic records: D2 v1 released Monday, D2 v2 draft Wednesday, crosswalk K1 released Tuesday. Use EPA QA/G-8's record-control context to distinguish version, date, approval state and supersession. Draft v2 stays visibly unapproved."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make an evidence-use matrix for two released mock records, one valid for 30 days of aggregated reporting and one carrying a location crosswalk without approval. Use EPA QA/G-8 to label which records support publication, which support internal reference and why."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a provenance note for a reader outside the team. Include one approved record identifier, two limitations and the owner who decides whether the record is reused. A peer must reproduce the choice from your memo without a private system."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Map and trial context",
+        "badge": "Soil and plant science",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use USDA NRCS Getting Started With Web Soil Survey. Draw an index card for a made-up area of interest at map scale 1:24,000 and list what the map shows, what it cannot confirm and where the source date would be found."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use USDA Soil Survey Manual Chapter 4, Table 4-4 (PDF page 37), for survey-scale and map use context. Compare two supplied mock summaries, a county map at 1:24,000 and a general regional map at 1:250,000. Make a two-row suitability table that names one supported use and a site-level question each map cannot answer."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use map-unit context to annotate an invented brief with three statements, map category M, current plot condition unknown and a proposed same-treatment claim. A peer should be able to classify these as mapped context, missing observation and unsupported interpretation."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a short planning evidence memo with a map scale, one cross-boundary uncertainty, one observed fact from this synthetic note: the east plot boundary was not visible and a named reviewer. Ask a peer to mark map observations and plot observations in different colors."
+          }
+        ]
+      }
+    ]
+  },
+  "pairId": "microbiologists-vs-soil-and-plant-scientists",
+  "locale": "en",
+  "title": "Microbiologist vs. Soil and Plant Scientist: Which Evidence Can the Crop Trial Use?",
+  "description": "Compare microbial evidence and plot interpretation, with U.S. pay, state soil practice examples and a five-minute records exercise.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "tools": {
+    "title": "Choose the tool for your next decision",
+    "summary": "Pick the action that fits where you are in the search.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore investigative and hands-on work interests.",
+        "purposeHint": "Use before deciding where to learn more."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Compare seasonal field schedules, desk review and feedback.",
+        "purposeHint": "Use alongside real team calendars."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Read a related environmental or agricultural pair.",
+        "purposeHint": "Use if you want more context for the work setting."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Save questions about evidence, reviewers and preparation.",
+        "purposeHint": "Use before an informational interview."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Microbiologist",
+        "href": "/en/career/jobs/microbiologists"
+      },
+      {
+        "label": "Soil and Plant Scientist",
+        "href": "/en/career/jobs/soil-and-plant-scientists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "can-these-scientists-work-in-the-same-agricultural-research-team",
+      "question": "Can these scientists work in the same agricultural research team?",
+      "answer": "Yes. They may read the same report and still be responsible for a different stage of the evidence. A microbiologist can assess what a released result represents. A soil or plant scientist can explain whether plot conditions and histories make an interpretation defensible. A trial lead puts the evidence together within agreed limits."
+    },
+    {
+      "id": "how-do-i-compare-pay-for-the-two-paths",
+      "question": "How do I compare pay for the two paths?",
+      "answer": "Write down guaranteed employee cash and separate bonuses, funded extensions and expense reimbursement. Ask how pay changes with broader research responsibility, leadership or licensed practice where relevant. If a role rarely gives access to research decisions or field interpretation, check how you would gain that experience. Compare matched region, employer sector and level, using benefits, field travel and annual workload as well as the wage table."
+    },
+    {
+      "id": "does-every-soil-scientist-need-a-state-license",
+      "question": "Does every soil scientist need a state license?",
+      "answer": "North Carolina defines regulated soil science and exempts some work, including solely teaching or solely conducting soil research. Virginia generally requires a license for covered soil evaluation and lists exceptions in a separate section. For the businesses named in North Carolina § 89F-6, a licensee must be in responsible charge of the firm's soil science practice. Duties and workplace facts determine the scope. Ask what work the person signs and how the state or responsible professional classifies it."
+    },
+    {
+      "id": "can-soil-map-data-settle-an-individual-plot-question",
+      "question": "Can soil map data settle an individual plot question?",
+      "answer": "A published map can describe a mapped area or unit and help organize records. It does not independently record a specific plot's current conditions or management history. Look for scale, version, observation dates and the approved records needed for the actual decision."
+    },
+    {
+      "id": "what-can-software-and-ai-do-in-2026",
+      "question": "What can software and AI do in 2026?",
+      "answer": "Data software can flag inconsistent keys and show missing fields. A drafting tool can turn a review table into a first-pass summary. The scientist verifies provenance, relevance and limits before using an output. The authorized steward controls corrections, and the person responsible for interpretation confirms the claim that enters the project record."
+    },
+    {
+      "id": "will-i-spend-all-day-in-a-lab-or-a-field",
+      "question": "Will I spend all day in a lab or a field?",
+      "answer": "The title covers multiple assignments. Ask how much time goes to instrument facilities or field sites, how much to desk review and what happens when a turn of weather, delayed record or funding change shifts the plan. Those conditions matter more to the day than the job title alone."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-wage-coverage",
+      "title": "Occupations and wage coverage",
+      "links": [
+        {
+          "label": "O*NET Microbiologists",
+          "href": "https://www.onetonline.org/link/summary/19-1022.00"
+        },
+        {
+          "label": "O*NET Soil and Plant Scientists",
+          "href": "https://www.onetonline.org/link/summary/19-1013.00"
+        },
+        {
+          "label": "May 2025 OEWS Microbiologists",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=190000&measure=01&occupation=191022&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Soil and Plant Scientists",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=190000&measure=01&occupation=191013&year=2025"
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        },
+        {
+          "label": "OPM Microbiology Series 0403 qualifications",
+          "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/0400/microbiology-series-0403/"
+        }
+      ]
+    },
+    {
+      "id": "environmental-verification-and-soil-maps",
+      "title": "Environmental verification and soil maps",
+      "links": [
+        {
+          "label": "EPA Environmental Data Verification and Data Validation",
+          "href": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=200144I4.TXT"
+        },
+        {
+          "label": "EPA QA/G-8 data verification guidance PDF",
+          "href": "https://www.epa.gov/sites/default/files/2015-06/documents/g8-final.pdf"
+        },
+        {
+          "label": "EPA quality management tools for projects",
+          "href": "https://www.epa.gov/quality/epa-quality-management-tools-projects"
+        },
+        {
+          "label": "EPA environmental information quality procedure",
+          "href": "https://www.epa.gov/system/files/documents/2024-03/enviornmental_information_quality_procedure.pdf"
+        },
+        {
+          "label": "USDA Web Soil Survey",
+          "href": "https://websoilsurvey.nrcs.usda.gov/app/"
+        },
+        {
+          "label": "USDA NRCS Getting Started With Web Soil Survey",
+          "href": "https://www.nrcs.usda.gov/conservation-basics/soil/getting-started-with-web-soil-survey"
+        },
+        {
+          "label": "USDA NRCS Soil Survey Manual, Chapter 4 map units",
+          "href": "https://www.nrcs.usda.gov/resources/guides-and-instructions/soil-survey-manual"
+        },
+        {
+          "label": "USDA NRCS Soil Survey Manual, Chapter 4 table 4-4",
+          "href": "https://www.nrcs.usda.gov/sites/default/files/2022-09/SSM-ch4.pdf#page=37"
+        }
+      ]
+    },
+    {
+      "id": "state-and-professional-sources",
+      "title": "State and professional sources",
+      "links": [
+        {
+          "label": "North Carolina Board for Licensing of Soil Scientists",
+          "href": "https://ncblss.wordpress.ncsu.edu/"
+        },
+        {
+          "label": "American Society for Microbiology professional education",
+          "href": "https://asm.org/education"
+        },
+        {
+          "label": "OPM Soil Science Series 0470 qualifications",
+          "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/0400/soil-science-series-0470/"
+        },
+        {
+          "label": "North Carolina General Statutes Chapter 89F, Soil Scientist Licensing Act",
+          "href": "https://www.ncleg.gov/enactedlegislation/statutes/html/bychapter/chapter_89f.html"
+        },
+        {
+          "label": "Virginia DPOR Board for Professional Soil Scientists",
+          "href": "https://www.dpor.virginia.gov/Boards/SSWPG"
+        },
+        {
+          "label": "Code of Virginia § 54.1-2205, soil evaluation license",
+          "href": "https://law.lis.virginia.gov/vacode/title54.1/chapter22/section54.1-2205/"
+        },
+        {
+          "label": "Code of Virginia § 54.1-2201, defined exceptions",
+          "href": "https://law.lis.virginia.gov/vacode/title54.1/chapter22/section54.1-2201/"
+        },
+        {
+          "label": "Soil Science Society of America soil science certifications",
+          "href": "https://www.soils.org/certifications"
+        }
+      ]
+    }
+  ]
+}

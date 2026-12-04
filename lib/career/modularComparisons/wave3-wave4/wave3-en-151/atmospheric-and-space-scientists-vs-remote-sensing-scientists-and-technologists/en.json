@@ -1,0 +1,634 @@
+{
+  "pairId": "atmospheric-and-space-scientists-vs-remote-sensing-scientists-and-technologists",
+  "locale": "en",
+  "title": "Atmospheric and Space Scientists vs. Remote Sensing Scientists and Technologists: Call the Weather or Qualify the Map?",
+  "shortTitle": "Atmospheric and Space Scientists vs. Remote Sensing Scientists and Technologists",
+  "description": "Compare U.S. weather forecasting and remote sensing through satellite tools, hiring requirements, pay data and a five-minute cloud-versus-coverage exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A county asks if Saturday's rain will reach the ball fields before first pitch. The next morning, a park manager asks whether a satellite image can show which trail crossings are flooded. Both questions can start with satellite imagery. A weather forecaster earns trust by explaining where and when conditions may change and what would change the outlook. A remote sensing scientist earns trust by showing which parts of an image support a claim and how another analyst could recreate the map. Explore operational forecasting, atmospheric research or applied weather support if the first problem grabs you. Explore environmental mapping, sensor product development or image analysis if you want to build evidence that holds up after the image leaves your desk.",
+    "roleA": {
+      "badgeTitle": "Atmospheric scientist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Meteorologist, weather forecaster, atmospheric research scientist",
+      "keywords": "Forecast discussion, GOES ABI, atmospheric models, decision support"
+    },
+    "roleB": {
+      "badgeTitle": "Remote sensing scientist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Remote sensing analyst, remote sensing scientist, image scientist",
+      "keywords": "Landsat Collection 2, QA_PIXEL, surface reflectance, imagery validation"
+    },
+    "interviewBoundaryTitle": "Find the deliverable you would own",
+    "interviewBoundaryQuestions": [
+      "Show me a handoff where a radar trend changed the weather briefing. Who decided when to reissue the guidance and what did the incoming shift get?",
+      "Show me a map where reviewers masked part of the scene. Could the analyst choose an alternate acquisition or only prepare the specified product?"
+    ],
+    "riasecBoundaryNote": "Holland describes the kinds of activities these occupations emphasize. A curiosity for physical patterns can fit both. The three letters leave forecast skill, image-analysis proficiency and schedule fit to separate checks."
+  },
+  "topology": {
+    "title": "One watershed, two definitions of ready",
+    "summary": "Build your choice around the artifact someone can act on. Weather guidance can be timely even when one instrument goes dark. A map that will be compared with last year's survey needs traceable coverage where the comparison is made. The next person needs different information in each case.",
+    "ariaLabel": "Forecast and imagery workflows around one watershed",
+    "leftZoneTitle": "Weather desk",
+    "centerZoneTitle": "Shared time and place",
+    "rightZoneTitle": "Imagery team",
+    "leftSteps": [
+      {
+        "title": "Align observations",
+        "detail": "Put GOES ABI scans, radar and surface observations on the same clock. Compare the times and sampled layers before interpreting differences across instruments."
+      },
+      {
+        "title": "Explain the change",
+        "detail": "Use the relevant forecast guidance and physical mechanisms to explain how timing or location could change. Carry uncertainty into the forecast discussion."
+      },
+      {
+        "title": "Brief and update",
+        "detail": "Record the time window, audience and evidence that would trigger the next update. The authorized desk owns the released product."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Choose the sensor and scene",
+        "detail": "Define the map area and the product use. Read acquisition time, scene footprint and processing level before ordering the input."
+      },
+      {
+        "title": "Document usable coverage",
+        "detail": "For a Landsat Collection 2 surface reflectance workflow, decode the QA_PIXEL flags and keep the rejected area traceable. Define what happens if the target boundary is obscured."
+      },
+      {
+        "title": "Deliver a reproducible product",
+        "detail": "Attach the mask rule, projection, acquisition and missing area to the map or raster. Put the coverage limitation in the handoff where the user will see it."
+      }
+    ],
+    "upperBridge": {
+      "title": "Weather to imagery",
+      "line1": "Share the sequence of weather observations and the relevant day.",
+      "line2": "Keep the time of rainfall separate from the scene acquisition time."
+    },
+    "lowerBridge": {
+      "title": "Imagery to weather",
+      "line1": "Return a time-stamped usable footprint and the masked boundary.",
+      "line2": "A blank part of the raster carries no affirmative evidence about the ground."
+    }
+  },
+  "matrix": {
+    "title": "Picture the work before applying",
+    "summary": "The title matters less than where your part of the work begins and ends. One employer may need a continuously staffed forecast desk. Another may hire someone to validate a sensor product or review images for a habitat study. Read the vacancy as a contract for a particular deliverable.",
+    "roleAColumn": "Atmospheric scientist",
+    "roleBColumn": "Remote sensing scientist",
+    "expandButtonLabel": "Show 3 more rows: training route, transfer and mobility, early assignment to look for",
+    "collapseButtonLabel": "Hide 3 comparison rows",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "Core delivery",
+        "roleA": "Write a forecast discussion, environmental interpretation or analysis of atmospheric processes. Operational work has a deadline even when the observations disagree. A research role may instead turn a hypothesis into a defensible analysis.",
+        "roleB": "Produce a calibrated or screened layer, sensor performance result, or image interpretation tied to a defined use. Save the product lineage so a reviewer can identify the sensor, processing version and coverage.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Employer and funding cycle",
+        "roleA": "Public forecast operations, utilities and weather service firms can value the ability to meet decision windows. Academic and laboratory work may follow a grant period and the expected publication or field campaign.",
+        "roleB": "Mapping contractors, conservation programs, university labs and imagery vendors can buy a complete product or retained monitoring capacity. A recurring comparison requires a more stable process than a one-off aerial survey.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Tools and materials",
+        "roleA": "Read GOES ABI, radar, surface stations and model guidance together. A model sounding is a vertical prediction, while a station value is an observation at an instrument. Align place and valid time before arguing about a disagreement.",
+        "roleB": "Use Landsat Collection 2 surface reflectance, project metadata, a GIS raster stack and QA_PIXEL. An optical image's color does not by itself label every cloud shadow. Keep QA separate from the science band and inspect the masked footprint.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Working conditions and costs",
+        "roleA": "Operational forecasts can put weekends, nights and consequential updates in the same job. Scientific posts can trade some duty weather coverage for research deadlines and greater dependence on grant or instrument schedules. Verify the exact rotation before pricing the offer.",
+        "roleB": "The map may require repetitive inspection at a screen, field validation, and revisions when a client changes the target area. If you want visible results every afternoon, reprocessing scenes and waiting for a cleaner acquisition can be a frustrating part of the work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Approval and handoff",
+        "roleA": "Present the evidence and an uncertainty window. An authorized forecast desk releases the weather product under its own procedures. An external event manager owns the event decision.",
+        "roleB": "Publish a usable-data footprint and a defined map claim. A lead analyst can approve technical QA when delegated, while the project owner or customer determines whether that package meets the contract.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "Training route",
+        "roleA": "Audit physics, calculus and atmospheric science credits early if federal meteorology is your target. A general science diploma can leave a coursework gap that takes another term to close.",
+        "roleB": "Look for published imagery projects that require radiometry, spatial reference systems and error assessment. Start a portfolio with reproducible coverage and provenance even if you are applying through a GIS route.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Transfer and mobility",
+        "roleA": "Applied weather work can move toward aviation or fire-weather support when training and employer assignments support it. Atmospheric research adds data reduction and documentation that may move across project topics.",
+        "roleB": "Image processing can move across land cover, agriculture and hazard mapping, but validate each new use. A shoreline extraction rule carries different risks than classification of crops or trees.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "Early assignment to look for",
+        "roleA": "Find work where you reconcile more than one instrument and write a bounded interpretation. A vacancy that only prepares visuals may offer a different route to forecast responsibility.",
+        "roleB": "Seek a deliverable with a documented quality decision and feedback. If every task is a batch export, you may finish the year knowing the file tool but never learning who accepts a map.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Friday rain and a Saturday map request",
+    "summary": "A county parks team needs staff guidance during a rain event and later asks a mapping partner for a comparison of trail crossings. This simulated handoff shows how a useful weather briefing can coexist with an incomplete image product. Both teams work on the watershed shown below, but their deliverables expire for different reasons.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "After the heavier band moves east, an optical scene arrives with the northern crossings under cloud shadow. The parks coordinator wants a single public sentence on whether standing water remains at every crossing.",
+    "triggerCaveat": "The briefing office, mapping reviewer and parks officer below are assigned authorities in the simulation. A real jurisdiction may use different approval roles.",
+    "recoveryAcceptanceTitle": "Accept the map for a smaller purpose first",
+    "recoveryAcceptanceCriteria": "A map can be released for the visible southern crossings after the quality record ties them to the scene and verifies access to the usable pixels. Keep the northern crossings visibly unassessed. To expand the statement, the parks officer needs evidence that covers the excluded area, such as a later qualifying scene or authorized ground reports.",
+    "defenseLayerNote": "Separate the rain timeline, the observation footprint and the public parks decision. The time at which rainfall ended is not a direct observation of water at an obscured crossing.",
+    "rows": [
+      {
+        "stage": "Forecast handoff",
+        "roleLabel": "Duty meteorologist",
+        "tone": "roleA",
+        "verifiedFacts": "Radar and time-stamped surface observations show when the main band moved through, while GOES ABI gives overhead cloud context.",
+        "openGaps": "Ground water at a particular crossing is outside the forecast evidence. The next shift still needs the location and reporting window for new observations.",
+        "actionAndApproval": "The duty forecaster issues the time-bounded briefing and gives the parks coordinator the observation window. The coordinator controls operational park decisions."
+      },
+      {
+        "stage": "Imagery handoff",
+        "roleLabel": "Remote sensing scientist",
+        "tone": "roleB",
+        "verifiedFacts": "The image record gives acquisition time and quality flags. Southern coverage can be presented with its boundary. Save the unmasked image and mask definition as separate evidence.",
+        "openGaps": "Cloud shadow hides part of the area of interest. The image does not support a statement for every crossing.",
+        "actionAndApproval": "Prepare the partial coverage package for the imagery lead. The lead accepts technical QA, then authorized parks staff decide what public wording fits the usable evidence."
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "What the wage tables and job screens can tell you",
+    "summary": "The education gap in a specific posting matters even before starting salary. Compare how long each route keeps you in class, the type of first paid work it leads to and which tools or responsibility a second employer can see in your portfolio.",
+    "salaryHeading": "National wages, compensation and five-year cash flow",
+    "salaryBody": "The atmospheric 75th percentile exceeds the residual physical-sciences median, so these wage distributions overlap. The remote sensing title is an O*NET specialty under Physical Scientists, All Other. The salary rows differ in occupation scope, which rules out a title-to-title wage subtraction. California and New York also show why a national gap should never stand in for a city offer. May 2025 U.S. Bureau of Labor Statistics OEWS figures, in annual U.S. dollars at the 10th, 25th, 50th, 75th and 90th percentiles, are $53,060, $73,350, $99,070, $129,960, $161,890 for atmospheric and space scientists (SOC 19-2021) and $67,000, $86,620, $122,570, $161,890, $195,190 for Physical Scientists, All Other, the broader pay group used for remote sensing (SOC 19-2099). California medians are $124,920 and $130,610 in that order. New York medians are $117,540 and $117,820. These statewide figures are same-period samples across covered employers. OEWS measures straight-time gross wages of covered wage and salary employees. It excludes overtime premiums, employer benefit costs and self-employment.\n\nA government forecast role may publish a grade and locality table. A private weather service may offer a base with scheduled or on-call coverage terms. An imagery role may sit in a salaried research team, a contract tied to a mapping grant, or an hourly production queue. For any of these, establish the paid amount for coverage after office hours, field travel and training. Confirm which compensation is guaranteed and what is tied to project funding, billable work or a performance award in the written offer.\n\nBuild a year-by-year cost ledger. Begin with school costs after grants and scholarships, required software or field costs, and net wages you can realistically earn while enrolled. Put borrowing and interest in a separate column. Model the federal meteorology credit screen up front, and compare it with an earlier paid GIS technician or research assistant route if you have one. By year five, a route can look stronger in annual pay yet leave less accumulated cash after debt and time out of paid work. Compare offers with the same city, hours and responsibility level before adding benefits or scheduled premiums.",
+    "certs": [
+      {
+        "name": "Federal meteorology series 1340",
+        "officialScope": "OPM specifies minimum subject-area preparation for this federal series, with routes that depend on documented courses or a qualifying combination.",
+        "workplaceBoundary": "Meeting the coursework screen allows eligibility to be evaluated. An agency still hires and delegates operational forecast work. A private employer writes its own job requirements.",
+        "verificationTips": "Compare transcript credit hours against the full requirement, including supporting physics and mathematics. Get course descriptions before making up a missing class.",
+        "officialLinks": [
+          {
+            "label": "OPM Meteorology 1340",
+            "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1300/meteorology-series-1340/",
+            "note": "Subject requirements for the federal series."
+          }
+        ]
+      },
+      {
+        "name": "State imagery employment",
+        "officialScope": "Washington and California class or posting material shows public-sector photogrammetry work linked to mapping and engineering support. It describes specific jobs and classifications.",
+        "workplaceBoundary": "Those classification examples are adjacent to remote sensing science. A project can distinguish imagery QA from survey or engineering work. Check the advertised position and sign-off once the project is known.",
+        "verificationTips": "Read the civil service minimum qualifications and actual duty statement together. Distinguish the classification's figure from compensation for a particular vacancy.",
+        "officialLinks": [
+          {
+            "label": "Washington OFM Photogrammetrist 2",
+            "href": "https://ofm.wa.gov/hr-policies/compensation-job-classes/job-classes-salaries/listing/specifications/793/",
+            "note": "State classification specification for adjacent mapping work."
+          },
+          {
+            "label": "Caltrans Stereoscopic Instrument Operator",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=196073",
+            "note": "Position Details. Photogrammetrist II is the primary classification. The posting considers qualified Photogrammetrist I candidates. This is an adjacent mapping example."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for a concrete offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Forecast staffing",
+        "question": "How many of the published shifts cover severe weather, overnight handoffs or a holiday, and how do they show up in the written pay terms?"
+      },
+      {
+        "label": "Imagery scope",
+        "question": "Would I own a final validation note, or would I deliver a raster for someone else to interpret and accept?"
+      },
+      {
+        "label": "First promotion",
+        "question": "What artifact or reviewed decision demonstrates that a candidate can move from production to a higher grade?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Find your evidence and your limits",
+    "summary": "Write down one artifact you could show, then record one condition that could change your choice. A map or forecast can be teachable even when the job arrangement falls outside your limits.",
+    "skillsHeading": "Skills to demonstrate",
+    "conditionsHeading": "Work conditions to verify",
+    "crossTrackNote": "Use the two lists separately. Enjoying satellite imagery tells you little about whether you can accept a night schedule or a field trip.",
+    "offlinePrintHint": "Keep a printed copy beside a vacancy and add the hiring manager's answers in the margin.",
+    "skillsOptions": [
+      {
+        "id": "skills-1",
+        "track": "roleA",
+        "label": "Align clocks before interpretation",
+        "summary": "Plot three observations on a common timeline, preserving the original zone and time stamp. Flag the one that cannot be compared directly.",
+        "interviewQuestions": [
+          "Can a new hire review the observation notes when a model and an instrument disagree?"
+        ]
+      },
+      {
+        "id": "skills-2",
+        "track": "roleA",
+        "label": "Write a weather handoff",
+        "summary": "Produce a bounded sentence on place, time and what might change the decision, alongside the technical reasoning.",
+        "interviewQuestions": [
+          "Who reviews novice handoff notes before they reach a customer?"
+        ]
+      },
+      {
+        "id": "skills-3",
+        "track": "roleB",
+        "label": "Mask and explain coverage",
+        "summary": "Package a view of the original and the usable footprint with the flags and processing version a reviewer would need.",
+        "interviewQuestions": [
+          "Is QA a distinct deliverable, and does it travel with exported layers?"
+        ]
+      },
+      {
+        "id": "skills-4",
+        "track": "roleB",
+        "label": "Make a scene traceable",
+        "summary": "Maintain a small inventory with date, projection and sensor and keep one record for every rejected scene.",
+        "interviewQuestions": [
+          "Does the employer archive scene IDs and notes when an image is discarded?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "conditions-1",
+        "track": "roleA",
+        "label": "Decisions before the evidence settles",
+        "summary": "A deadline can arrive while radar and guidance diverge. The work rewards careful updates under a clock rather than endless investigation.",
+        "interviewQuestions": [
+          "How does the shift hand over unresolved uncertainty at a deadline?"
+        ]
+      },
+      {
+        "id": "conditions-2",
+        "track": "roleB",
+        "label": "Work that stays at the screen",
+        "summary": "Assess whether a multi-hour quality review feels sustainable, especially when a clean map must await a new scene.",
+        "interviewQuestions": [
+          "Which person sets the turnaround when none of the acquired scenes fits?"
+        ]
+      },
+      {
+        "id": "conditions-3",
+        "track": "roleB",
+        "label": "Field validation and travel",
+        "summary": "Some assignments include validation outside the office. Travel timing, access and reimbursement change which jobs fit you.",
+        "interviewQuestions": [
+          "What travel was part of the last completed project and who handled field logistics?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What exactly will the reviewer accept as complete?"
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a cloudy watershed",
+    "summary": "Choose one track and use only the printed card. The source links explain the real sensor and flag definitions. The times, observations and approval chain below are a simulation. No download, raster software or weather service account is needed.",
+    "publicLinksHeading": "Public originals: ",
+    "publicLinks": [
+      {
+        "label": "NOAA NESDIS Advanced Baseline Imager",
+        "href": "https://www.nesdis.noaa.gov/our-satellites/currently-flying/goes-east-west/advanced-baseline-imager-abi",
+        "note": "Channel and imagery overview."
+      },
+      {
+        "label": "USGS Landsat Collection 2 QA bands",
+        "href": "https://www.usgs.gov/landsat-missions/landsat-collection-2-quality-assessment-bands",
+        "note": "Landsat 8–9 QA_PIXEL table, bits 3 and 4."
+      }
+    ],
+    "showPublicLinkNotes": false,
+    "collapseAnswersInitially": true,
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "The exercise uses Landsat 8–9 Collection 2 QA_PIXEL bit 3 for high-confidence cloud and bit 4 for high-confidence cloud shadow. In this scenario the mapping lead's rule excludes a cell when either flag is set. The three named cells are the whole study area for this exercise. At 16:00 UTC, the scene card reads North: bit 3 = 0, bit 4 = 1. South: both bits = 0. East: bit 3 = 1, bit 4 = 0. This is a two-flag screening result only.\n\nRadar notes place the main rain band over North at 14:00 UTC and east of the study area at 15:00 UTC. There are no ground reports of water at crossings. The duty forecaster releases the weather note, the mapping lead accepts the imagery QA, and the parks officer owns any public trail status decision.",
+    "taskA": {
+      "title": "Write the shift note",
+      "instruction": "Write three sentences. Include the radar timeline, explain what it can support for the parks officer, and say which evidence or review is still needed for a public trail status."
+    },
+    "taskB": {
+      "title": "Write the image QA card",
+      "instruction": "Write three sentences. Classify all three cells against the given rule, state what portion passes, and say who accepts this limited screen before a separate trail status decision."
+    },
+    "rubricTitle": "Four checks for each track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Choose one track and meet both common checks plus the checks for your selected track.",
+    "rubricItems": [
+      "Common: Keep the radar timeline and 16:00 UTC scene distinct.",
+      "Common: Leave trail status to the parks officer and identify the missing confirmation.",
+      "Track A: Report 14:00 over North and 15:00 east of the study area with UTC.",
+      "Track A: Give the duty forecaster the weather-note release.",
+      "Track B: Apply both flags and report the passing count and total cell count.",
+      "Track B: Give acceptance of imagery QA to the mapping lead, limited to this screen."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "The duty forecaster can release a note that radar placed the main band over North at 14:00 UTC and east of the study area by 15:00 UTC. The optical scene is a separate observation at 16:00 UTC. The radar sequence describes the rain band's movement, but there is no crossing-level ground confirmation. Send that limit to the parks officer and leave public trail status pending until reports cover the crossings the officer needs to assess.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "At the 16:00 UTC acquisition, South is the only cell passing the two-flag screen, one out of three. North is flagged for cloud shadow and East for cloud, so both are excluded under the exercise rule. The 14:00 and 15:00 UTC radar reports describe an earlier weather sequence and supply no crossing-level confirmation. Submit the screen to the mapping lead and leave public trail status with the parks officer until there is adequate confirmation at the crossings."
+  },
+  "tools": {
+    "title": "Choose the next step that answers your open question",
+    "summary": "You may already know that you like Earth science. Use one tool to clarify an unresolved decision, or go straight to the two profiles if you want to compare responsibilities.",
+    "cards": [
+      {
+        "id": "holland-60",
+        "badge": "Interest",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland 60",
+        "description": "Explore which activities hold your attention across scientific and practical work.",
+        "purposeHint": "Start here if the two jobs feel equally appealing and you want a wider list of directions.",
+        "ctaLabel": "Take the interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-94",
+        "badge": "Work style",
+        "meta": "Career exploration",
+        "tone": "accent",
+        "title": "Career Test 94",
+        "description": "Compare the schedules, collaboration and kinds of evidence you want to handle.",
+        "purposeHint": "Use your results to write one question about operational shifts or field assignments.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "roleA",
+        "title": "Compare two careers",
+        "description": "Select a new pair if the call is between geospatial work and a different science role.",
+        "purposeHint": "Try a comparison with a job already represented in your local listings.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan next steps",
+        "meta": "Career exploration",
+        "tone": "roleB",
+        "title": "Career interest worksheet",
+        "description": "Keep your evidence on coursework, data review and the working conditions you would need.",
+        "purposeHint": "Record the deliverable and the question you will bring to a recruiter.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the two occupational profiles",
+    "profileLinks": [
+      {
+        "label": "Atmospheric and Space Scientists career profile",
+        "href": "/en/career/jobs/atmospheric-and-space-scientists"
+      },
+      {
+        "label": "Remote Sensing Scientists and Technologists career profile",
+        "href": "/en/career/jobs/remote-sensing-scientists-and-technologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "Can a weather forecaster and a remote sensing scientist work from the same satellite program?",
+      "answer": "Yes, if the program needs both interpretation and product development. A weather desk can use space-based observations in a forecast, and a sensor team can build and validate a product the desk consumes. The handoff needs a data timestamp and a statement of known limitations. Check which part you own in the actual team, particularly whether you're preparing a sensor-derived input or issuing forecast guidance."
+    },
+    {
+      "id": "faq-2",
+      "question": "What makes one of these offers a better deal?",
+      "answer": "Prioritize the offer that pays for the responsibilities you actually take on. Budget base pay plus forecast standby or day-rate field time, and split guaranteed pay from incentives or project fees. For grade and raise discussions, check whether cross-shift forecast ownership or reproducible scene validation counts toward advancement. Skip offers where junior staff spend all their time copying chart labels or re-exporting rasters with no review of their own decisions. Put both offers on the same city, level and annual hours, then add paid leave, equipment costs and relocation in separate lines."
+    },
+    {
+      "id": "faq-3",
+      "question": "How specific is the coursework screen for meteorology?",
+      "answer": "Federal meteorology has subject-specific requirements, so check the transcript before relying on the name of a degree. The employer reviews the documented credit. A remote sensing opening could instead prioritize image analysis, mapping software, experimental design or a specific sensor specialty. A strong geography or physics record becomes more useful when you can link it to the artifact needed in that vacancy."
+    },
+    {
+      "id": "faq-4",
+      "question": "When is a satellite image enough to call a change?",
+      "answer": "Use it when quality, coverage, acquisition conditions and the target claim line up. A vegetation comparison may require evaluating illumination, cloud and shadow, processing level and differences in timing. A single image can support a cautious statement about the visible portion at the acquisition time. To infer persistence over a whole day, assemble observations that actually span the day."
+    },
+    {
+      "id": "faq-5",
+      "question": "What can automation handle in 2026?",
+      "answer": "Use tools to assist with decoding published bit flags, creating masks, displaying timestamped imagery and applying a rule repeatedly. Human review still determines whether the rule fits the use, whether too much of the target area was excluded and whether outside observations justify the forecast interpretation. A checked box in software gives the analyst a result to inspect. It supplies no authority to release a warning or a map for a new use."
+    },
+    {
+      "id": "faq-6",
+      "question": "Which role fits a career changer better?",
+      "answer": "The better entry route depends on evidence you can produce. If you can demonstrate GIS analysis and explain quality gaps, image production or validation may give you an early practical entry. If you enjoy explaining weather under time pressure, audit the meteorology coursework and look for supervised forecast experience. For either route, interview a hiring team about the first six months of work and who reviews the first deliverable."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work-sources",
+      "title": "Work, qualifications and practice materials",
+      "links": [
+        {
+          "label": "NOAA careers in meteorology",
+          "href": "https://www.noaa.gov/careers/meteorology",
+          "note": "Forecast and science career context."
+        },
+        {
+          "label": "NOAA NESDIS Advanced Baseline Imager",
+          "href": "https://www.nesdis.noaa.gov/our-satellites/currently-flying/goes-east-west/advanced-baseline-imager-abi",
+          "note": "Channel and imagery overview."
+        },
+        {
+          "label": "OPM Meteorology 1340",
+          "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1300/meteorology-series-1340/",
+          "note": "Subject requirements for the federal series."
+        },
+        {
+          "label": "USGS Landsat Collection 2 QA bands",
+          "href": "https://www.usgs.gov/landsat-missions/landsat-collection-2-quality-assessment-bands",
+          "note": "Landsat 8–9 QA_PIXEL table, bits 3 and 4."
+        },
+        {
+          "label": "USGS decoding and using the Landsat Pixel QA band",
+          "href": "https://www.usgs.gov/software/decoding-and-using-landsat-pixel-quality-assessment-band-masking",
+          "note": "Source masking example and bit-flag workflow."
+        },
+        {
+          "label": "USGS Landsat Quality Assessment Toolbox",
+          "href": "https://www.usgs.gov/landsat-missions/landsat-quality-assessment-arcgis-toolbox",
+          "note": "QA extraction coverage and tool capabilities."
+        },
+        {
+          "label": "Washington OFM Photogrammetrist 2",
+          "href": "https://ofm.wa.gov/hr-policies/compensation-job-classes/job-classes-salaries/listing/specifications/793/",
+          "note": "State classification specification for adjacent mapping work."
+        },
+        {
+          "label": "Caltrans Stereoscopic Instrument Operator",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=196073",
+          "note": "Position Details. Photogrammetrist II is the primary classification. The posting considers qualified Photogrammetrist I candidates. This is an adjacent mapping example."
+        },
+        {
+          "label": "NOAA Weather Prediction Center surface analysis archive",
+          "href": "https://www.wpc.ncep.noaa.gov/archives/web_pages/sfc/sfc_archive.php",
+          "note": "Archived weather map reference."
+        },
+        {
+          "label": "USGS Landsat Collection 2 known issues",
+          "href": "https://www.usgs.gov/landsat-missions/landsat-collection-2-known-issues",
+          "note": "Examples of processing and quality issues that can affect interpretation."
+        },
+        {
+          "label": "Washington OFM listed job classification",
+          "href": "https://www.ofm.wa.gov/sites/default/files/public/shr/CompensationAndJobClasses/Comp%20Plan%20Components/ClassificationByOccupationCategory.pdf#page=34",
+          "note": "Photogrammetrist 2 code 535B and range 57, public class listing."
+        }
+      ]
+    },
+    {
+      "id": "wage-sources",
+      "title": "Occupation and compensation data",
+      "links": [
+        {
+          "label": "U.S. Department of Labor O*NET: Atmospheric and Space Scientists",
+          "href": "https://www.onetonline.org/link/summary/19-2021.00",
+          "note": "Reported job duties, titles and work context."
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Atmospheric and Space Scientists, national",
+          "href": "https://www.onetonline.org/link/localwages/19-2021.00",
+          "note": "United States row, annual wage percentiles. See salary section for scope."
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Atmospheric and Space Scientists, CA",
+          "href": "https://www.onetonline.org/link/localwages/19-2021.00?st=CA",
+          "note": "Annual wages or Hourly wages table > California; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Atmospheric and Space Scientists, NY",
+          "href": "https://www.onetonline.org/link/localwages/19-2021.00?st=NY",
+          "note": "Annual wages or Hourly wages table > New York; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "U.S. Department of Labor O*NET: Remote Sensing Scientists and Technologists",
+          "href": "https://www.onetonline.org/link/summary/19-2099.01",
+          "note": "Reported job duties, titles and work context."
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Remote Sensing Scientists and Technologists, national",
+          "href": "https://www.onetonline.org/link/localwages/19-2099.01",
+          "note": "United States row, annual wage percentiles. See salary section for scope."
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Remote Sensing Scientists and Technologists, CA",
+          "href": "https://www.onetonline.org/link/localwages/19-2099.01?st=CA",
+          "note": "Annual wages or Hourly wages table > California; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Remote Sensing Scientists and Technologists, NY",
+          "href": "https://www.onetonline.org/link/localwages/19-2099.01?st=NY",
+          "note": "Annual wages or Hourly wages table > New York; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Wage components, worker coverage and annual calculation."
+        },
+        {
+          "label": "BLS guide to wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Published percentile definitions."
+        },
+        {
+          "label": "Federal Student Aid: evaluating financial aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net cost and grant versus loan comparisons."
+        },
+        {
+          "label": "Federal overtime statute, 29 U.S.C. 207",
+          "href": "https://uscode.house.gov/us/usc/119-120/t29/s207/",
+          "note": "Federal regular-rate and overtime framework for covered workers."
+        },
+        {
+          "label": "BLS May 2025 wage release archive",
+          "href": "https://www.bls.gov/news.release/archives/ocwage_05152026.pdf",
+          "note": "National survey release and selected detailed occupation rows."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build evidence you can show a reviewer",
+    "summary": "Use publicly readable imagery documentation, NOAA weather products and archive references. Record data versions and make the work small enough for a reviewer to check in a few minutes.",
+    "tracks": [
+      {
+        "id": "weeks_a",
+        "title": "Weather and atmosphere portfolio",
+        "badge": "Atmospheric scientist",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Compare products on the NOAA ABI page. Make a one-page guide to channel choice for daytime cloud and nighttime interpretation. Annotate why a proposed image alone misses a requested variable."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use two NOAA archived weather maps with stated valid times. Create a marked timeline for a changing boundary. Give the original identifiers so someone else can retrieve the same maps."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read a public NWS forecast discussion and extract the decision window and uncertainty into a two-paragraph client brief. Mark statements supported by the discussion and your own interpretation."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Design a shift handoff checklist from two observed briefing styles. Test it by asking someone to find the validity interval, source and unresolved question in under a minute."
+          }
+        ]
+      },
+      {
+        "id": "weeks_b",
+        "title": "Remote sensing portfolio",
+        "badge": "Remote sensing scientist",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the USGS Collection 2 product documentation and draw a lineage chart linking scene, processing level, science bands and QA. Ensure a reviewer can trace the product version."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the USGS masking example to design a small two-sensor acceptance memo for a conservation map. State which comparison needs consistent dates, resolution and missingness treatment."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "From a public Landsat quicklook, outline a hand-drawn area of interest and create an issue sheet for footprint gaps and projection checks. Label qualitative inspection separately from quantitative validation."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Specify how another analyst should deliver a reproducible map package. Draft the metadata sheet, then have a reviewer reconstruct the intended inputs and prohibited map inferences without asking you."
+          }
+        ]
+      }
+    ]
+  }
+}

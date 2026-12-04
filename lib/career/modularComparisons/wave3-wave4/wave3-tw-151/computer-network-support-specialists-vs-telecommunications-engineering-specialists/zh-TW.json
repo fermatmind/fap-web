@@ -1,0 +1,584 @@
+{
+  "pairId": "computer-network-support-specialists-vs-telecommunications-engineering-specialists",
+  "locale": "zh-TW",
+  "title": "網路技術支援專員 vs 電信網路規劃工程師：五件報修已有回覆，能把它當成新增服務座席的需求嗎",
+  "shortTitle": "網路技術支援專員 vs 電信網路規劃工程師",
+  "description": "比較臺灣網路技術支援與電信網路規劃的回覆、需求、電信資格和不同用人市場。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "網路支援先把報修對象、已回覆和未回證據交清楚。電信網路規劃先把需求方、預估量、現地限制與驗收條件分列，讓後續承辦能排優先。報修已回覆幾筆，和場館確認新服務幾個座席，兩份表各有分母。",
+    "roleA": {
+      "badgeTitle": "網路技術支援專員",
+      "riasecLabel": "何倫 CIR",
+      "aliases": "網路服務台、網路維運支援",
+      "keywords": "報修、分母、回覆、下一班"
+    },
+    "roleB": {
+      "badgeTitle": "電信網路規劃工程師",
+      "riasecLabel": "何倫 CRI",
+      "aliases": "電信網路規劃設計、電信工程規劃",
+      "keywords": "服務需求、勘查、規格、驗收"
+    },
+    "interviewBoundaryTitle": "先問你照顧的是當前來電，還是下一期服務規格",
+    "interviewBoundaryQuestions": [
+      "有權核回覆與查下一班，還是只收票和派單？",
+      "由誰確認需求、工程與驗收，規劃職要不要依法遴用？"
+    ],
+    "riasecBoundaryNote": "網路支援前三為事務、研究、實作；電信網路規劃為事務、實作、研究。看自己願意做哪種量一遍又一遍。"
+  },
+  "topology": {
+    "title": "報修回覆和規格需求可以相互參考，分開簽",
+    "summary": "服務台報修範圍提供原本服務的線索；工程端仍要依需求方追新服務、確認假設與擬訂驗收。各表要寫清誰提供資料、沿用哪一天及哪種責任。",
+    "ariaLabel": "左側案件回覆，右側服務規劃，中間有變更協調及未決。",
+    "leftZoneTitle": "支援把報修對象與原證交清楚",
+    "leftSteps": [
+      {
+        "title": "算有證的票數",
+        "detail": "讀報修人身分範圍、受理筆數、確認口徑和最近回覆。同樣的地點還可能有多人來，避免將票數當人數。"
+      },
+      {
+        "title": "追未回覆票",
+        "detail": "用待回、已回及接班欄。能查哪幾筆先寫，尚無證明處保留，防止交班後被當全部結案。"
+      },
+      {
+        "title": "送當班核可",
+        "detail": "寫上尚未核准的公告、結案界線及回覆責任，留機會向需求人確認。"
+      }
+    ],
+    "centerZoneTitle": "交接讓票數和服務量各有分母",
+    "upperBridge": {
+      "title": "支援輸入",
+      "line1": "報修分母、持有人和未回證據",
+      "line2": "留下供規劃了解使用情境的範圍"
+    },
+    "lowerBridge": {
+      "title": "工程回需求",
+      "line1": "服務數、時間窗及待補要求",
+      "line2": "分業主確認、規劃審閱與正式開工"
+    },
+    "rightZoneTitle": "規劃把服務需求做成能簽的基線",
+    "rightSteps": [
+      {
+        "title": "先核需求方的數字",
+        "detail": "把總需求、已確認與下一批保留分列，寫預估基礎。管理與臨時活動可有不同確認期限。"
+      },
+      {
+        "title": "留勘查、成本與驗收問題",
+        "detail": "先釐清要用在何時、哪些區域、責任怎麼分。場刊或報修單不能憑空證明座席數和驗收。"
+      },
+      {
+        "title": "交計畫與負責人",
+        "detail": "工程方案需要跨場館、業主與合格人員。服務劃分或上線以負責人及正式書面核可。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列查現場報修和電信工程規劃",
+    "summary": "五列先看交付、工具、協作、權限與負荷；再展開 2 列查雇主門檻及職涯。",
+    "roleAColumn": "網路技術支援專員",
+    "roleBColumn": "電信網路規劃工程師",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合任用與成長",
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "主要交件",
+        "roleA": "值班或派駐交票單、可用性證據及後續承辦。層級較高可能做回顧、修正公告與整理多個故障紀錄。",
+        "roleB": "整理服務需求，記需求採用、成本、驗收規格與計畫。工程端要讓下一組知道哪些只處於規劃，哪些已可作下階段依據。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tool",
+        "dimension": "工作工具",
+        "roleA": "服務台票單、交班簿、時段回報、服務確認清單及客服狀態頁。可用固定欄位寫一個可知的分母、回覆與追單時點。",
+        "roleB": "用需求台帳、服務量試算、線路與位置概要、勘查紀錄和驗收對照。不同場景、業者與規格版本分開。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cross",
+        "dimension": "日常對口",
+        "roleA": "找使用者、站點窗口、前線客服、其他班次和服務領班。當班未知通常需等下一人回覆，寫明要哪份資料。",
+        "roleB": "找業主、場館、地區工程、承攬、設備管理及維運對口。規劃時查可用時間、施工驗收責任，遇未委託事項保留待確。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "誰能決定",
+        "roleA": "普通支援職可在組織授權下交受理或對口確認，實際回覆或結案依單位規定。職稱不能承擔電信工程法定監督。",
+        "roleB": "設置公眾電信網路的電信事業須遴用合格人員，負責及監督設備施工、維護及運用。一般規劃人員和依法遴用的電信工程人員需分開核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "load",
+        "dimension": "工時和勸退代價",
+        "roleA": "業務受高峰和臨時狀況牽動，需在輪班與接手間保持資訊同步。面談問實際何時交、值班津貼與需否外勤。",
+        "roleB": "跨區需求、預算、場勘、版本重提及驗收會拖長日程。中華電信歷史職缺曾列部分依機構需要配合輪值，不能從規劃兩字推固定日班。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "雇主初篩及作品",
+        "roleA": "中嘉基隆職缺曾以專科和無經驗可招聘網路技術工程師。作品可放可證的報修範圍、證明和未決，不放服務使用者和地點。",
+        "roleB": "中華電信 115 年網路規劃設計及維運簡章列資通、工程及相關學系學士以上。該次雇主甄選與甲乙級電信工程資格各自核。",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "成長方向",
+        "roleA": "可從受理走到跨班統籌、月報與服務品質。有機會接正式服務回饋，才知道是排表還是能改善交接。",
+        "roleB": "從需求和技術規格走到方案管理、成本及驗收。問是否會做現勘、哪些是法定責任、能否進業主審查。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "報修已回五筆，新增座席只確認八個",
+    "summary": "匿名場館協調，當班票單與下一期服務需求各留分母。未核工程或服務變更。",
+    "triggerLabel": "第七版規劃協調紙：",
+    "triggerBody": "A 共七票，五單收到恢復回覆，兩單未回，找接班窗口。B 初列十二個座席需求，場館確認八席，另四席未認，由業主需求窗口回覆。",
+    "triggerCaveat": "服務領班、規劃主管分別核 A、B 內部件；服務台承辦、規劃助理依准登錄。不得結案或核正式規格、施工與上線。",
+    "rows": [
+      {
+        "stage": "服務台受理",
+        "roleLabel": "網路技術支援",
+        "tone": "roleA",
+        "verifiedFacts": "七筆中五筆有回覆。",
+        "openGaps": "另兩筆未知，不能寫全數恢復或結案。",
+        "actionAndApproval": "服務領班核紙，服務台承辦依核記待接班窗口。"
+      },
+      {
+        "stage": "規劃需求盤點",
+        "roleLabel": "電信網路規劃",
+        "tone": "roleB",
+        "verifiedFacts": "十二席先分八席已確認、四席待認。",
+        "openGaps": "未知的四席不可算正式需求；也沒有施工或上線核可。",
+        "actionAndApproval": "規劃主管核紙，規劃助理依准登錄，向業主追四席。"
+      },
+      {
+        "stage": "交回原資料簿",
+        "roleLabel": "網路技術支援專員",
+        "tone": "roleA",
+        "verifiedFacts": "兩份記錄均用第七版。",
+        "openGaps": "票單和規格維持尚未批准。",
+        "actionAndApproval": "留下所缺資料與下一個確認角色。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "同一張紙能看出不能用哪個數字",
+    "recoveryAcceptanceCriteria": "服務台五筆有回覆只說已確認範圍。規劃八席為目前場館確認，兩軌均可追缺件人，下一班看得出有何正式權限。",
+    "defenseLayerNote": "受理原件和業主需求是不同資料來源。"
+  },
+  "payAndCerts": {
+    "title": "臺灣支援與電信網路規劃的近似薪資",
+    "summary": "同業可能有技術支援、工程及法定監督。薪資比較要從學歷、班別、工地與實際責任看。",
+    "salaryHeading": "表 3 與表 12 同看技術與工程職類",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本表 3，114 年 7 月底在職全時受僱員工的 7 月平均經常性薪資，資訊管理及維護技術員 47,234 元，電信工程師 97,195 元。表 12 電信業相同職類 66,044 與 80,309 元，皆為新臺幣。兩列各是寬職類，沒有獨立列任一職稱的實價。調查排除金門、連江、公共行政業、軍事機關工廠及免工商登記之部分福利社、學校實習場所等，也排除部分工時、自營、無酬家屬與未支薪雇主。\n\n支援以固定本薪、輪班及外勤津貼、待命與進廠條件去問。規劃看設計、監督和驗收責任、專案津貼與外地工時。電信公司、派駐和一般企業資訊部門不能直接用同一種班務及法定責任推計。\n\n同城市、同聘別及職等比較固定保底、加班給付與有效工時，先算輪班、勘查、旅程和重作。官方 113 年全年薪資所得只計 113 年全年均在職的全時受僱員工，和 114 年 7 月底在職口徑各自分開。",
+    "certs": [
+      {
+        "name": "設置公眾電信網路的電信事業",
+        "officialScope": "《電信管理法》規範設置公眾電信網路的電信事業須遴用合格電信工程人員。",
+        "workplaceBoundary": "負責及監督業者設備施工、維護和運用屬甲級業務；連接公眾電信網路設備的施工與維護另看電信工程業者、資格及例外。",
+        "verificationTips": "請僱主釐清規劃、工程監督和法定遴用責任。",
+        "officialLinks": [
+          {
+            "label": "NCC 電信管理法",
+            "href": "https://ncclaw.ncc.gov.tw/FLAW/FLAWDOC01.aspx?flno=41&id=FL091365",
+            "note": "第 41 條適用事業與人員。"
+          },
+          {
+            "label": "電信工程人員管理規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0060134",
+            "note": "第 3–6 條分級、資格及遴用。"
+          }
+        ]
+      },
+      {
+        "name": "甲乙級人員與雇主工作分開",
+        "officialScope": "《電信工程人員資格取得與遴用及電信工程業管理規則》規定甲級與乙級業務及多種資格途徑。",
+        "workplaceBoundary": "例如甲級可用認可之相關大學學歷且有規定的電信工作二年以上及證明；不是單靠校系或普通支援年資。",
+        "verificationTips": "照該職及適用級別核證明。雇主 115 年技術類簡章是甄選實例。",
+        "officialLinks": [
+          {
+            "label": "NCC 電信工程人員分級",
+            "href": "https://ncclaw.ncc.gov.tw/FLAW/FLAWDOC01.aspx?flno=3&id=FL094203",
+            "note": "甲、乙業務。"
+          },
+          {
+            "label": "中華電信 115 年技術職簡章",
+            "href": "https://www.cht.com.tw/home/cht/-/media/web/pdf/recruit-and-training/recruit/2025/115_1141231.pdf?sc_lang=zh-tw#page=10",
+            "note": "實體第 10 頁的遴選與輪班說明。"
+          }
+        ]
+      },
+      {
+        "name": "一般企業網路支援按雇主及委託",
+        "officialScope": "網路支援職稱本身不等同電信工程人員；台灣就業通的中嘉基隆職缺是民間雇主樣本。",
+        "workplaceBoundary": "支援多按票單或服務協議做初步確認與交接。實際職缺若同時負工程義務，需另回法規。",
+        "verificationTips": "問是不是派駐、跨站點或輪值，以及有沒有施工監督。",
+        "officialLinks": [
+          {
+            "label": "中嘉網路技術職缺",
+            "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=1081888&HIRE_ID=14745037&R2=11",
+            "note": "基隆歷史樣本。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談先拿職務範圍及班表",
+    "interviewChecklistQuestions": [
+      {
+        "label": "費用",
+        "question": "排班、到場、夜間待命另給多少？"
+      },
+      {
+        "label": "決定",
+        "question": "誰確認服務數目，誰辦技術與驗收？"
+      },
+      {
+        "label": "界線",
+        "question": "需要法定遴用或代表雇主簽證嗎？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週試做報修範圍或一頁工程需求基線",
+    "summary": "借公開職缺、區公所報修與 NCC 原條，另用七筆票和十二席匿名卡。不需要實際線路、登入、服務操作或下載雇主附件。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "網路技術支援專員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀善化區公所報修公開說明，分使用人與管理人。用七票建已回與待回兩欄，無紀錄的留待確認。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "看同頁的報修紀錄單概念，用五筆收到回覆和兩筆未回做一張當班摘要，記由誰補回。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀中嘉基隆職缺的支援及文件內容；若職缺已下架，用本頁的受理、回覆、交班三欄，各寫一行自己的案例。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "借區公所報修分工，交一紙分母、五筆已回與下一班負責。如果另有主管給文字決定，也要記發生時間。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "電信網路規劃工程師",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀 NCC 電信管理法條中事業與合格人員的分工。紙面需求寫十二席、八席已確認、四席待業主，另寫規劃人無施工許可。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "參考中華電信歷年簡章的規劃設計與維運。附件若無法直讀，依本頁對照用「規劃：確認服務數、時段；維運：回覆受理、未決」畫兩欄。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀 NCC 級別規則的甲、乙工作範圍，將合格工程人員、規劃主管及業主分成三責。借原件辨角色，題內只做紙面需求。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "照電信管理法與離線卡重讀需求、責任與可驗依據，交一頁待確認需求和要由誰收件，不做開工或上線結論。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "用你能交清楚的範圍找職位",
+    "summary": "先分補證、數字、工程責任與上線。用三個支持你選擇的證據，問面試官日常如何做。",
+    "skillsHeading": "可帶給雇主的材料",
+    "skillsOptions": [
+      {
+        "id": "ticket",
+        "track": "roleA",
+        "label": "看得到哪些工單有回覆",
+        "summary": "列分母和未知，不遺漏接手角色。",
+        "interviewQuestions": [
+          "我會被允許看原回覆嗎？"
+        ]
+      },
+      {
+        "id": "team",
+        "track": "roleA",
+        "label": "下一班能繼續辦",
+        "summary": "同一版區分已回與待回。",
+        "interviewQuestions": [
+          "我只是排隊轉單還是有盡責的範圍？"
+        ]
+      },
+      {
+        "id": "spec",
+        "track": "roleB",
+        "label": "會分確認和暫列需求",
+        "summary": "明列出處、場館、保留額。",
+        "interviewQuestions": [
+          "我能和業主對讀需求表嗎？"
+        ]
+      },
+      {
+        "id": "standard",
+        "track": "roleB",
+        "label": "能說明規劃與工程法定權限",
+        "summary": "先問適用和法定工程人員資格。",
+        "interviewQuestions": [
+          "接受訓練後能進哪段規劃或驗收？"
+        ]
+      }
+    ],
+    "conditionsHeading": "可能不想承擔的安排",
+    "conditionsOptions": [
+      {
+        "id": "night",
+        "track": "roleA",
+        "label": "能處理輪班和使用者催件",
+        "summary": "夜間照樣留下範圍和未明。",
+        "interviewQuestions": [
+          "常有現場或跨縣市支援嗎？"
+        ]
+      },
+      {
+        "id": "reviews",
+        "track": "roleB",
+        "label": "能接受場勘等資料和評審",
+        "summary": "跨業主、場館及代辦角色。",
+        "interviewQuestions": [
+          "誰決定異動和增減費用？"
+        ]
+      },
+      {
+        "id": "site",
+        "track": "roleB",
+        "label": "願意解釋工程與營運取捨",
+        "summary": "規格受時程和後續維護影響。",
+        "interviewQuestions": [
+          "職缺是否依地區班表調整？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請舉最近案例，哪一筆是值班可確認，哪一筆由業主確定？"
+    ],
+    "crossTrackNote": "帶兩張不同分母的紙，不讓售後票單充當工程驗收。",
+    "offlinePrintHint": "把時間、責任、原證寫成面試的三個問題。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：七筆報修和十二席需求",
+    "summary": "只選一軌，依第七版備忘寫已確認的分母、待補與責任，不去開網站。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開法規及職務材料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "善化區公所報修",
+        "href": "https://www.shanhua.gov.tw/News_Content.aspx?n=22534&s=7647524",
+        "note": "僅參考管理人和記錄責任。"
+      },
+      {
+        "label": "NCC 電信管理法",
+        "href": "https://ncclaw.ncc.gov.tw/FLAW/FLAWDOC01.aspx?flno=41&id=FL091365",
+        "note": "適用公眾電信網路的事業。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "第七版同張協調卡。A 七筆報修，五筆已收到恢復回覆、兩筆未回，由接班窗口補。B 十二個服務座席需求，場館書面確認八席，另四席由業主需求窗口確認。A 服務領班核內部件，服務台承辦依准登錄；B 規劃主管核內部件，規劃助理依准登錄。兩邊都不核結案、正式規格、施工與上線。",
+    "taskA": {
+      "title": "A 軌｜更新服務交班紀錄",
+      "instruction": "先寫七筆及待查，再留誰核、誰登、怎麼追。"
+    },
+    "taskB": {
+      "title": "B 軌｜更新座席需求",
+      "instruction": "分八席與四席，寫對口及未核界線。"
+    },
+    "rubricTitle": "每軌各四點",
+    "rubricHeading": "共用與本軌分開重讀",
+    "rubricPassRule": "兩項共用加兩項本軌。確定分母與狀態各自記。",
+    "rubricItems": [
+      "共用：第七版，僅內部件；結案、正式規格、施工、上線未核。",
+      "共用：各由指定主管核，指定承辦依准登錄。",
+      "A軌：七筆中五筆已收到恢復回覆。",
+      "A軌：另兩筆無回，請接班窗口補，不推全數。",
+      "B軌：十二席中八席有場館書面確認。",
+      "B軌：四席未定，交業主需求窗口補證，不算正式規格。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "第七版的七筆受理中已有五筆收到恢復回覆，另兩筆沒有回覆，留待接班窗口補證，並保留原報修紀錄，不能先當七筆都處理完。我先送服務領班核這份內部件，服務台承辦依核可登錄。維持原票單狀態，不結案，也沒有核正式規格、施工與上線。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "第七版共列十二席需求，場館已書面確認八席。剩四席請業主需求窗口補證，先列待確認，不寫成正式規格。我交規劃主管核本次內部件，規劃助理依准登錄草稿及欠項，分欄保留各數來源。原案保留未核，沒有批准結案、正式規格、施工與上線。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "看哪種數量問題吸引你",
+        "description": "比較想留服務回覆或規劃需求。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核工時及現場工作",
+        "description": "用班別、跨組、勘查與責任對照。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "看更多通訊相關職",
+        "description": "從工作分工找其他職業。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "做一頁主管可覆核的材料",
+        "description": "留你首先希望取得的原證和責任。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "網路技術支援專員職業檔案",
+        "href": "/zh-TW/career/jobs/computer-network-support-specialists"
+      },
+      {
+        "label": "電信網路規劃工程師職業檔案",
+        "href": "/zh-TW/career/jobs/telecommunications-engineering-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "work",
+      "question": "網路技術支援會碰到規劃工作嗎？",
+      "answer": "可能會帶入既有服務與使用者狀態。若要核新增需求、時程或範圍，還得看業主及正式規格。面談先辨是否主責設計或只提供受理資訊。"
+    },
+    {
+      "id": "pay",
+      "question": "薪資與加給、定級和工時要怎麼問？",
+      "answer": "問範圍、本薪、固定津貼、輪班與出勤、獎金。定級問支援年資以及是否主責規格、驗收、班務和依法承擔的工作。請對方舉最近的異動，問可查原件、提替代及追決定，辨認只轉通知或做表的職位。拿同地同聘等先比保底再算有效工時。"
+    },
+    {
+      "id": "license",
+      "question": "需要考電信工程證照才可做網路規劃嗎？",
+      "answer": "先查是否依法遴用。設置公眾電信網路之電信事業和連接公眾電信網路設備的特定工作適用合格人員規定，職缺甄選可以有不同學歷或年資條件。"
+    },
+    {
+      "id": "hours",
+      "question": "中華電信規劃工作全是固定日班嗎？",
+      "answer": "115 年歷史簡章有機構按需要安排輪班或假日出勤，條件以招募和分發機構為準。其他雇主和職務需另查實際班表。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 可代替工程或支援簽核嗎？",
+      "answer": "可以整理合成表、協助找數量沒有來源的欄位。需求確認、法定監督、回覆原證及是否批准仍由有權人核。"
+    },
+    {
+      "id": "proof",
+      "question": "報修已有回覆可當施工或驗收證明嗎？",
+      "answer": "回覆只支援當班狀態，採用規格、施工與驗收需要適用業主、組織或法定程序。兩類文件的對口都要落在紙上。"
+    },
+    {
+      "id": "entry",
+      "question": "第一份作品用什麼材料最好？",
+      "answer": "拿匿名紙面場館來做，分受理與規劃，各寫一種分母、一項不足和一個確認角色，對照工作實際要求。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "臺灣雇主案例",
+      "links": [
+        {
+          "label": "中嘉數位網路技術工程師",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=1081888&HIRE_ID=14745037&R2=11",
+          "note": "基隆，職缺 14745037。"
+        },
+        {
+          "label": "中華電信 115 年簡章",
+          "href": "https://www.cht.com.tw/home/cht/-/media/web/pdf/recruit-and-training/recruit/2025/115_1141231.pdf?sc_lang=zh-tw#page=10",
+          "note": "實體第10頁，歷史適用。"
+        },
+        {
+          "label": "中華電信招募入口",
+          "href": "https://www.cht.com.tw/zh-tw/home/cht/recruit-and-training/recruit/portal-careerjob",
+          "note": "看當期條件。"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "電信人員與服務台文件",
+      "links": [
+        {
+          "label": "電信管理法",
+          "href": "https://ncclaw.ncc.gov.tw/FLAW/FLAWDOC01.aspx?flno=41&id=FL091365",
+          "note": "第 41 條與適用範圍。"
+        },
+        {
+          "label": "電信工程人員管理規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0060134",
+          "note": "第 3–6 條。"
+        },
+        {
+          "label": "NCC 電信工程人員分級",
+          "href": "https://ncclaw.ncc.gov.tw/FLAW/FLAWDOC01.aspx?flno=3&id=FL094203",
+          "note": "甲、乙分級。"
+        },
+        {
+          "label": "善化區公所報修公開說明",
+          "href": "https://www.shanhua.gov.tw/News_Content.aspx?n=22534&s=7647524",
+          "note": "使用人、管理者及報修紀錄。"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "臺灣薪資調查",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "表 3、12 電信業。"
+        }
+      ]
+    }
+  ]
+}

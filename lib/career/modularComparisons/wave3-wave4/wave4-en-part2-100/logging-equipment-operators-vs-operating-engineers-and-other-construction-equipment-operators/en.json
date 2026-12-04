@@ -1,0 +1,633 @@
+{
+  "pairId": "logging-equipment-operators-vs-operating-engineers-and-other-construction-equipment-operators",
+  "locale": "en",
+  "title": "Logging Equipment Operators vs. Construction Equipment Operators: Which Work Fits?",
+  "shortTitle": "Logging vs. Construction Equipment Operators",
+  "description": "Compare logging and construction equipment work, U.S. pay, entry, and paper-only work samples.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A forest crew needs logs moved to a landing; a road crew needs a work area graded before the next trade arrives. Both use heavy equipment, but the deliverables and the people who depend on them differ. Logging equipment operators work around timber harvest and movement. Operating engineers and other construction equipment operators move earth or materials and prepare work for construction. Choose by the work product and environment you want to learn, not the size of the machine.",
+    "roleA": {
+      "badgeTitle": "Logging equipment operator",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Feller-buncher operator, skidder operator, log loader operator",
+      "keywords": "Forest harvesting, timber movement, landing"
+    },
+    "roleB": {
+      "badgeTitle": "Construction equipment operator",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Heavy equipment operator, equipment operator",
+      "keywords": "Excavation, grading, construction work area"
+    },
+    "interviewBoundaryTitle": "Ask about the actual assignment",
+    "interviewBoundaryQuestions": [
+      "Which machine and timber task would a new operator learn, and who reviews their work?",
+      "Which equipment and grade or material task would I own, and who coordinates the work area?"
+    ],
+    "riasecBoundaryNote": "The labels use the top three dimensions in FermatMind's interest vectors. The separate recorded short codes are RC for logging and RCI for construction. Interests describe activities to explore; they do not certify skill, fitness or authorization."
+  },
+  "topology": {
+    "title": "Two outputs, one access route",
+    "summary": "A forest access project illustrates how two different work products can meet. A timber crew needs a route to its landing; a construction crew may be assigned an access-road task. These are illustrative roles, not a claim that every harvest has a separate road crew.",
+    "ariaLabel": "Logging and construction records meet at an access handoff",
+    "leftZoneTitle": "Logging",
+    "leftSteps": [
+      {
+        "title": "Read assignment",
+        "detail": "Identify the timber and landing handoff."
+      },
+      {
+        "title": "Record machine status",
+        "detail": "Report observations and open defects to the designated supervisor."
+      },
+      {
+        "title": "Pass the handoff",
+        "detail": "Record the landing and access status for the receiving crew."
+      }
+    ],
+    "centerZoneTitle": "Shared access",
+    "upperBridge": {
+      "title": "Logging to site lead",
+      "line1": "Landing and route status",
+      "line2": "Machine report"
+    },
+    "lowerBridge": {
+      "title": "Construction to site lead",
+      "line1": "Road work status",
+      "line2": "Open restrictions"
+    },
+    "rightZoneTitle": "Construction",
+    "rightSteps": [
+      {
+        "title": "Read work scope",
+        "detail": "Identify the assigned road segment and handoff."
+      },
+      {
+        "title": "Record equipment status",
+        "detail": "Report inspection status and unresolved items."
+      },
+      {
+        "title": "Return the work record",
+        "detail": "Give the supervisor the task status and open items."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the job, not just the cab",
+    "summary": "Use these dimensions to compare the actual offer and the work you would learn. Work arrangements vary by employer and project.",
+    "roleAColumn": "Logging equipment operator",
+    "roleBColumn": "Construction equipment operator",
+    "expandButtonLabel": "Show 3 more rows",
+    "collapseButtonLabel": "Hide additional rows",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Work product",
+        "roleA": "A feller-buncher, skidder or loader assignment can contribute to felling, moving or loading timber. The receiving crew needs a clear account of where the timber and access handoff stand. A production number alone does not describe whether the next crew has the information it needs.",
+        "roleB": "An excavator, bulldozer, grader or loader assignment can excavate, move material or prepare a surface for the next construction step. The handoff may include the segment, status and any discrepancy needing the site lead’s decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tracks",
+        "dimension": "Employers and work cycles",
+        "roleA": "Logging contractors and forestry operations tie assignments to harvesting and moving wood. Weather, ground conditions, harvest plans and access can change the work available. Ask how crews are paid when a scheduled site cannot be used and how far they travel between tracts.",
+        "roleB": "Construction contractors and public works employers can assign equipment to road, utility or building work. A project ending may mean a move to another site or a gap. Ask how equipment is assigned between projects and whether travel time or weather interruptions are paid.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Work environment and tradeoffs",
+        "roleA": "Forest work can mean remote sites, outdoor exposure, rough access and coordination around other machines and timber. A cab does not remove the need to manage fatigue, communication or changing conditions. Ask about commute, breaks and the employer’s emergency arrangements.",
+        "roleB": "Construction may place equipment near workers, traffic or other trades. Sites, shifts and commutes vary by project; seated machine time can still involve vibration and sustained attention. Ask how ground crews communicate and how the employer handles changing work zones.",
+        "defaultVisible": true
+      },
+      {
+        "id": "responsibility",
+        "dimension": "Reporting and authority",
+        "roleA": "Record the condition and report unresolved observations through the employer’s process. A person with the assigned authority determines the next step. A checklist entry is evidence of a report, not a license to repair or put a machine back into service.",
+        "roleB": "An operator records machine or work-area issues and alerts the designated supervisor. A lead coordinates the work and assigns any further review. A mechanic or other person acts only within their employer’s authorization; the paperwork alone does not release the equipment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records",
+        "roleA": "A skidder, log loader, feller-buncher and landing record belong to different tasks. The steep-slope sample guide identifies a machine, operator and inspection status. It is a reference for its own setting, not a universal equipment checklist.",
+        "roleB": "A grader inspection form records items using pass, attention and fail, plus meter and preventive-maintenance information. Excavators and loaders have different equipment and manufacturer instructions. A form is a starting point for communication rather than a substitute for training.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and transfer",
+        "roleA": "BLS lists a high school diploma or equivalent and moderate-term on-the-job training for the exact occupation. An employer must train workers for the tasks and equipment assigned under the relevant logging standard. Prior equipment experience can help identify questions but does not replace site-specific training.",
+        "roleB": "BLS lists high school or equivalent and moderate-term on-the-job training for this exact occupation. Routes may include employer training or apprenticeship. Ask whether supervised practice is paid, which equipment is included, who records progress, and whether time on one machine transfers to another.",
+        "defaultVisible": false
+      },
+      {
+        "id": "friction",
+        "dimension": "Physical and schedule fit",
+        "roleA": "Consider remote travel, weather, equipment vibration, working around timber and the need to report uncertainty. An attractive hourly rate may not compensate for unpaid travel or a schedule that makes the location impractical. Compare the offer using realistic paid hours.",
+        "roleB": "Consider changing project locations, traffic and other trades, early starts or shift arrangements where relevant. Find out whether the advertised machine is the equipment you will learn or whether your first assignment is support work. Both the task mix and schedule can change your decision.",
+        "defaultVisible": false
+      },
+      {
+        "id": "next",
+        "dimension": "Progress and alternatives",
+        "roleA": "A new worker can seek documented training and a route to a more complex assigned machine or crew responsibility. A California timber business license is a separate question from an employee’s qualification. Look for meaningful supervised tasks and a person who provides feedback.",
+        "roleB": "A new worker can seek documented supervised hours, machine-specific feedback and an opportunity to move beyond repetitive support tasks. Ask whether the employer recognizes experience from another machine and how advancement or wage steps are actually decided.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When the road and machine status are both unresolved",
+    "summary": "In this paper-only scenario, a logging crew needs access to a landing while a construction crew has an assigned road segment. A machine report contains a defect and the segment has no confirmed handoff. The scenario assigns authority explicitly; real sites use their own arrangements.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "The logging operator’s record says the landing is occupied. The construction operator’s record says the segment handoff is unconfirmed and lists a machine defect. Neither record establishes that the road or equipment is ready.",
+    "triggerCaveat": "For this scenario the site coordinator controls access, the equipment supervisor decides equipment status, and only the employer-designated mechanic performs any authorized repair.",
+    "rows": [
+      {
+        "stage": "Report",
+        "roleLabel": "Logging equipment operator",
+        "tone": "roleA",
+        "verifiedFacts": "Landing occupied; access not confirmed.",
+        "openGaps": "When the landing and route will be handed over.",
+        "actionAndApproval": "Send the recorded status to the coordinator; do not infer an access window."
+      },
+      {
+        "stage": "Escalate",
+        "roleLabel": "Construction equipment operator",
+        "tone": "roleB",
+        "verifiedFacts": "A defect is recorded and segment handoff is unconfirmed.",
+        "openGaps": "The equipment supervisor’s disposition and access decision.",
+        "actionAndApproval": "Report both facts. The equipment supervisor decides the equipment disposition and may assign a qualified mechanic."
+      },
+      {
+        "stage": "Close records",
+        "roleLabel": "Site coordinator",
+        "tone": "roleB",
+        "verifiedFacts": "Both unresolved items were reported.",
+        "openGaps": "Documented dispositions, segment boundaries and acknowledgement by both crews.",
+        "actionAndApproval": "The coordinator records the access decision after the appropriate owners respond. The equipment supervisor separately records any equipment decision."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A complete paper handoff",
+    "recoveryAcceptanceCriteria": "Record the segment and landing identifiers, current status, named decision owners, their documented dispositions and acknowledgement by the receiving crews. Unresolved entries stay open. The coordinator’s access decision and the equipment supervisor’s equipment decision are separate records.",
+    "defenseLayerNote": "OSHA's logging standard covers defined logging operations. It does not turn every road project or tree-related task into logging. Employer procedures and applicable site rules determine the real reporting and work-authorization process."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "Use national data for context, then compare actual work, hours and costs in the same labor market.",
+    "salaryHeading": "What the wage distributions can and cannot tell you",
+    "salaryBody": "The national distributions overlap: the logging 90th percentile of $74,300 exceeds the construction 50th percentile of $59,850, although the construction median is higher. May 2025 OEWS annual 10th / 25th / 50th / 75th / 90th percentiles are $35,170 / $43,970 / $49,740 / $61,050 / $74,300 for logging equipment operators, SOC 45-4022, and $42,190 / $48,680 / $59,850 / $77,170 / $101,090 for operating engineers and other construction equipment operators, SOC 47-2073. These exact occupations are two separate categories, measured in the same period and units. OEWS reports straight-time gross wages of covered employees; overtime premiums and employer-paid benefits are excluded. A percentile is a point in a distribution, not a personal forecast.\n\nIn California the corresponding logging figures are $50,370 / $60,890 / $61,940 / $73,470 / $126,510 and construction figures are $52,760 / $65,230 / $87,160 / $125,560 / $132,210. Their median difference is $25,220, a descriptive difference between groups, not the gain an individual would receive by switching. In Texas, construction figures are $38,900 / $46,120 / $50,460 / $59,990 / $70,010; the Texas logging source could not be retrieved, so its figures and any Texas difference are unknown. State distributions do not isolate the same employer, experience, hours or local cost of living.\n\nAn offer can combine a base hourly rate with overtime, shift or travel payments and benefits; a project covered by prevailing-wage requirements may have classification-specific terms. Confirm which terms are guaranteed and whether paid travel, weather interruptions, training time and deductions change the calculation. Compare same-market offers by multiplying the written rate by realistic paid hours, then list premium pay, benefits, costs and any unpaid weeks separately. Neither a contractor's invoice nor the value of a log load is an employee wage. A machine-specific assignment, documented experience or supervision responsibility may affect a particular employer's pay grade, but the statistics do not establish which factor causes a higher wage.",
+    "certs": [
+      {
+        "name": "California Licensed Timber Operator",
+        "officialScope": "California requires an LTO for specified commercial timber operations, including cutting and removing forest trees for sale or development of a building site on forest-covered lands. CAL FIRE lists different license categories and requirements.",
+        "workplaceBoundary": "This is an authorization tied to conducting covered timber operations, not a statement that every employee in the crew must hold an individual LTO. Separate employee training and employer obligations remain relevant.",
+        "verificationTips": "Check the exact operation, the license category and the operator conducting the work with CAL FIRE.",
+        "officialLinks": [
+          {
+            "label": "CAL FIRE licensed timber operators",
+            "href": "https://www.fire.ca.gov/what-we-do/natural-resource-management/forest-practice/licensed-timber-operators",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Texas Pro Logger",
+        "officialScope": "The Texas Forestry Association describes an industry training and accreditation program for logging contractors and foremen, with core classes and continuing education.",
+        "workplaceBoundary": "An industry credential can be relevant to a buyer, employer or contract; it is not a universal Texas state license for every equipment operator.",
+        "verificationTips": "Ask which program status the contract requires, how to verify it, and who pays the training cost.",
+        "officialLinks": [
+          {
+            "label": "Texas Pro Logger",
+            "href": "https://www.texasforestry.org/programs/logger-training",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Employer training and apprenticeship",
+        "officialScope": "The BLS identifies on-the-job training for these occupations. A registered apprenticeship is a paid training route where an available program and employer accept a worker; it is not a universal legal prerequisite for every job.",
+        "workplaceBoundary": "A program record does not by itself authorize work on every machine or site. The employer identifies the assigned tasks and site training.",
+        "verificationTips": "Compare paid hours, progression, instruction, travel and out-of-pocket costs before enrollment.",
+        "officialLinks": [
+          {
+            "label": "Construction equipment occupations",
+            "href": "https://www.bls.gov/ooh/construction-and-extraction/construction-equipment-operators.htm",
+            "note": ""
+          },
+          {
+            "label": "Registered apprenticeship",
+            "href": "https://www.apprenticeship.gov/",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four offer details to document",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay",
+        "question": "Which hours, premiums and travel are paid, and what happens during weather delays?"
+      },
+      {
+        "label": "Level",
+        "question": "What recorded task or experience changes the grade or wage step?"
+      },
+      {
+        "label": "Learning",
+        "question": "Which machine task will a new operator perform with supervision?"
+      },
+      {
+        "label": "Costs",
+        "question": "Who pays for training, transportation, equipment and lodging?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day work sample",
+    "summary": "Choose either track. Use public records and simulated facts only; do not inspect, repair or operate machinery. Each week has a distinct artifact and a checkable completion standard. On day 30, check each week against its completion standard: mark met, revise, or incomplete; then record which work and conditions you prefer and one employer question. This evaluates the portfolio, not operating competence.",
+    "tracks": [
+      {
+        "id": "logging",
+        "title": "Logging records",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create a one-page index of the steep-slope guide: record its title, date, intended scope and five inspection items with page references. Complete when another reader can locate each item and see that the guide is not a universal rule."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draw a paper-only timber handoff map with a landing, access route and two crew roles. Add three unknowns and an owner for each. Complete when the reader can distinguish the map’s invented facts from the source."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a status register for three imagined observations. Give each a description, reporting recipient and open or resolved status; leave every unverified disposition open. Complete when no row claims a repair or approval occurred."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble the index, map and register with a short reflection: identify two questions for an employer and one condition you would need in an offer. Complete when another reader can trace every claim to a source or a labeled assumption."
+          }
+        ]
+      },
+      {
+        "id": "construction",
+        "title": "Construction records",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Index the grader form: identify its version, meter, last PM and inspection-status fields. Complete when the field names and page can be found without a machine."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a one-page work-area handoff for an invented road segment. Include the segment, two receiving roles, the work status and three unknowns. Complete when the document shows who must decide each unknown."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a paper-only pay comparison worksheet with two hypothetical hourly offers, paid hours, travel costs and unpaid weeks. Calculate both annual gross bases and show the assumptions so a reader can reproduce the arithmetic."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Package the index, handoff and worksheet. Add two questions about machine-specific training and one about work schedule. Complete when another reader can find each answer, distinguish assumptions, and identify any unresolved decision without guessing."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skill interests from working conditions",
+    "summary": "These are independent checklists. Use each to choose questions, not to calculate a combined career score.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "timber",
+        "track": "roleA",
+        "label": "Trace a timber handoff",
+        "summary": "Explain the relation between a harvest task, landing and receiving crew.",
+        "interviewQuestions": [
+          "Which supervised timber task can a new worker learn first?"
+        ]
+      },
+      {
+        "id": "logging-record",
+        "track": "roleA",
+        "label": "Write an equipment record",
+        "summary": "Separate an observed condition from an unknown disposition.",
+        "interviewQuestions": [
+          "Who reviews machine reports and gives feedback?"
+        ]
+      },
+      {
+        "id": "grade",
+        "track": "roleB",
+        "label": "Describe a work segment",
+        "summary": "Identify the area, assigned task and next recipient.",
+        "interviewQuestions": [
+          "Which road or earthwork assignment would I learn?"
+        ]
+      },
+      {
+        "id": "machine",
+        "track": "roleB",
+        "label": "Read equipment records",
+        "summary": "Relate meter and PM fields without treating an interval as a release decision.",
+        "interviewQuestions": [
+          "How are new operators trained on each machine?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "forest",
+        "track": "roleA",
+        "label": "Remote access",
+        "summary": "Consider commute, communications and changing weather.",
+        "interviewQuestions": [
+          "What were the travel and paid hours on the last assignment?"
+        ]
+      },
+      {
+        "id": "outdoor",
+        "track": "roleA",
+        "label": "Forest environment",
+        "summary": "Consider uneven access, moving equipment and outdoor exposure.",
+        "interviewQuestions": [
+          "How does the crew communicate changes to a work plan?"
+        ]
+      },
+      {
+        "id": "sites",
+        "track": "roleB",
+        "label": "Project travel",
+        "summary": "Consider changes in location and work schedule.",
+        "interviewQuestions": [
+          "How are workers reassigned after a project ends?"
+        ]
+      },
+      {
+        "id": "traffic",
+        "track": "roleB",
+        "label": "Shared work area",
+        "summary": "Consider coordination with people and traffic.",
+        "interviewQuestions": [
+          "Who controls handoffs between equipment and ground crews?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What training is paid?"
+    ],
+    "crossTrackNote": "A familiar control or inspection field does not establish authorization on a different machine. Ask how experience transfers and who assesses the new assignment.",
+    "offlinePrintHint": "Print your selected questions and bring the same list to comparable interviews."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper handoff",
+    "summary": "Choose a track and write a paper report. Do not inspect or operate equipment; all conditions are simulated.",
+    "publicLinksHeading": "Public source documents: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Washington steep-slope daily inspection guide",
+        "href": "https://cdnverify.bof.fire.ca.gov/media/9806/wksp-43-wa-steep-slope-machine-logging-bmp-ada.pdf#page=44",
+        "note": "Appendix F, PDF page 44; machine, date, operator, OK / Not OK and comments. This is a guide for steep-slope machines."
+      },
+      {
+        "label": "Texas A&M motor grader inspection",
+        "href": "https://helpdesk.tfs.tamu.edu/faster/inspectionforms/Motor%20Grader%20Inspection%20V3.1.pdf",
+        "note": "Version 3.1, page 1; P / A / F, meter and last PM fields."
+      }
+    ],
+    "factSummaryHeading": "Paper scenario: ",
+    "factSummarySegments": [
+      {
+        "text": "On a simulated record, five fields are supplied: oil/fluid level OK; windows OK; guarding OK; leak Not OK; communication status unknown. The reader did not perform an inspection. A note says current meter 1,260 hours, last PM 1,200 hours, and a separate prior record 1,235 hours. Thus 60 and 25 hours are elapsed differences, not service thresholds."
+      },
+      {
+        "text": "The equipment supervisor decides status; an authorized mechanic handles assigned repairs. No repair or approval occurred. Date, machine ID and inspector are unknown."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: logging record",
+      "instruction": "Prepare a short steep-slope guide handoff: retain the supplied statuses and unknown identity fields, then identify the recipient and two elapsed-hour calculations. Explain the guide's scope and keep the defect open."
+    },
+    "taskB": {
+      "title": "Track B: grader record",
+      "instruction": "Prepare a grader-form handoff: preserve the supplied statuses and unknown identity fields, record the meter and two elapsed-hour calculations, then route the unresolved defect. Do not convert unknown to pass or infer release."
+    },
+    "rubricTitle": "Check your selected track",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet both shared checks and both checks for your selected track; all four must pass.",
+    "rubricItems": [
+      "Both: Preserve three OK items, the leak as Not OK and communication as unknown; do not claim an inspection.",
+      "Both: Show 1,260 − 1,200 = 60 hours and 1,260 − 1,235 = 25 hours; neither is a threshold or release.",
+      "Track A: Identify the steep-slope guide and leave machine, date and inspector unknown.",
+      "Track A: Send the open leak to the equipment supervisor; only an authorized mechanic may do assigned repair.",
+      "Track B: Identify the grader form and preserve missing machine, date and inspector as unknown.",
+      "Track B: Send the open leak to the equipment supervisor; only an authorized mechanic may do assigned repair."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "For the steep-slope guide record, oil/fluid, windows and guarding are OK; the leak is Not OK and communication is unknown. Machine, date and inspector are unknown, and I did not inspect them. Current 1,260 minus last PM 1,200 is 60 hours; 1,260 minus the prior 1,235 record is 25 hours. Neither result is a maintenance limit or permission to use equipment. Send the open leak to the equipment supervisor for disposition. Only the employer-authorized mechanic handles any repair assigned; no repair or approval is recorded.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "For the grader-form handoff, oil/fluid, windows and guarding are OK; the leak is Not OK and communication remains unknown. Machine, date and inspector are unknown. This is a supplied paper scenario, not my inspection. The current meter 1,260 minus last PM 1,200 equals 60 hours, and minus the prior 1,235 record equals 25 hours. These are elapsed differences, not thresholds or release. Send the unresolved leak to the equipment supervisor. Only an employer-authorized mechanic handles an assigned repair; no repair or approval has been recorded."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Select the tool that answers your current question; there is no need to take two tests in sequence.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Explore interests",
+        "description": "Start with the activities you want to explore.",
+        "purposeHint": "For an undecided direction",
+        "ctaLabel": "Explore interests",
+        "href": "/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Consider work style",
+        "description": "Explore work preferences and conditions.",
+        "purposeHint": "For work-style questions",
+        "ctaLabel": "Explore work style",
+        "href": "/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career pairs",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose a different pair of occupations.",
+        "purposeHint": "For another career decision",
+        "ctaLabel": "Compare careers",
+        "href": "/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Worksheet",
+        "tone": "accent",
+        "title": "Record next actions",
+        "description": "Keep questions and next steps together.",
+        "purposeHint": "For interview preparation",
+        "ctaLabel": "Open worksheet",
+        "href": "/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Logging equipment operator",
+        "href": "/career/jobs/logging-equipment-operators"
+      },
+      {
+        "label": "Construction equipment operator",
+        "href": "/career/jobs/operating-engineers-and-other-construction-equipment-operators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "transfer",
+      "question": "Can equipment experience transfer between the jobs?",
+      "answer": "Some recordkeeping and communication habits can transfer, but machine controls, site rules and work outputs differ. Ask the receiving employer how it assesses prior experience and what supervised training is paid. Do not assume experience on a grader establishes authorization on a skidder or the reverse."
+    },
+    {
+      "id": "credential",
+      "question": "Do I need a license before applying?",
+      "answer": "Not every worker needs the same credential. California’s LTO relates to conducting covered timber operations; Texas Pro Logger is an industry training program. Employers can set machine-specific training or contract requirements. Check the actual work, business and jurisdiction rather than treating either example as a nationwide operator license."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare two offers and future pay?",
+      "answer": "Start with guaranteed hourly pay, realistic paid weeks and hours, then add separately stated overtime, shift or travel payments and benefits. Ask whether documented machine assignments, training milestones or supervisory duties affect the employer’s wage steps. Avoid a role consisting only of repetitive support work if it gives no route to the machine tasks you want to learn. Match city, level and hours, subtract commute, lodging and training costs, and keep uncertain bonuses separate. A higher advertised hourly rate can produce less cash when weeks or travel are unpaid."
+    },
+    {
+      "id": "training",
+      "question": "What does a five-year entry comparison look like?",
+      "answer": "Consider an illustrative comparison, not a forecast: logging earns $40,000, $43,000, $46,000, $49,000 and $52,000 gross over five years, totaling $230,000; subtract $2,000 net training cost for $228,000. Construction earns $38,000, $42,000, $46,000, $50,000 and $54,000, totaling $230,000; subtract $5,000 net training cost for $225,000. Difference: $3,000 before tax and living costs. Both assume paid work from year one, no borrowing or debt interest, no benefits or overtime and no unpaid gap. Training costs are after any hypothetical grants; neither path assumes a degree. A different training schedule or paid weeks changes the result; neither sequence represents a wage prediction."
+    },
+    {
+      "id": "automation",
+      "question": "What can software and AI change in 2026?",
+      "answer": "Digital forms can organize meter readings and inspection records, and software can help find missing entries for human review. A recorded value cannot establish the condition of a machine or approve its return to service. A designated person must interpret the evidence and follow the employer’s actual procedures. No replacement percentage or trend is implied."
+    },
+    {
+      "id": "trial",
+      "question": "Can a paper exercise tell me if I will enjoy the work?",
+      "answer": "It can test whether you enjoy interpreting an equipment record and explaining a handoff, but it cannot reproduce a cab, commute, weather or site pressure. Compare the paper result with conversations about real training and working conditions. The exercise does not qualify you to inspect or use a machine."
+    },
+    {
+      "id": "choose",
+      "question": "Which job should I investigate first?",
+      "answer": "Start with logging if the movement of timber and a forest landing are the work products you want to understand. Start with construction if excavation, grading or material handoffs on a project are more compelling. Then compare a specific employer’s paid training, location and working conditions before deciding."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Official occupational, wage and qualification sources",
+      "links": [
+        {
+          "label": "O*NET logging equipment operators",
+          "href": "https://www.onetonline.org/link/summary/45-4022.00",
+          "note": ""
+        },
+        {
+          "label": "O*NET construction equipment operators",
+          "href": "https://www.onetonline.org/link/summary/47-2073.00",
+          "note": ""
+        },
+        {
+          "label": "Logging wages in California",
+          "href": "https://www.onetonline.org/link/localwages/45-4022.00?st=CA",
+          "note": ""
+        },
+        {
+          "label": "Construction wages in California",
+          "href": "https://www.onetonline.org/link/localwages/47-2073.00?st=CA",
+          "note": ""
+        },
+        {
+          "label": "Construction wages in Texas",
+          "href": "https://www.onetonline.org/link/localwages/47-2073.00?st=TX",
+          "note": ""
+        },
+        {
+          "label": "BLS 2025 survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": ""
+        },
+        {
+          "label": "CAL FIRE licensed timber operators",
+          "href": "https://www.fire.ca.gov/what-we-do/natural-resource-management/forest-practice/licensed-timber-operators",
+          "note": ""
+        },
+        {
+          "label": "Texas Pro Logger",
+          "href": "https://www.texasforestry.org/programs/logger-training",
+          "note": ""
+        },
+        {
+          "label": "OSHA logging operations",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.266",
+          "note": ""
+        },
+        {
+          "label": "Construction equipment occupations",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/construction-equipment-operators.htm",
+          "note": ""
+        },
+        {
+          "label": "Daily inspection guide for steep-slope logging",
+          "href": "https://cdnverify.bof.fire.ca.gov/media/9806/wksp-43-wa-steep-slope-machine-logging-bmp-ada.pdf#page=44",
+          "note": ""
+        },
+        {
+          "label": "Motor grader inspection form",
+          "href": "https://helpdesk.tfs.tamu.edu/faster/inspectionforms/Motor%20Grader%20Inspection%20V3.1.pdf",
+          "note": ""
+        },
+        {
+          "label": "BLS logging workers",
+          "href": "https://www.bls.gov/ooh/farming-fishing-and-forestry/logging-workers.htm",
+          "note": ""
+        },
+        {
+          "label": "OSHA construction material handling equipment",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.602",
+          "note": ""
+        },
+        {
+          "label": "Construction registered apprenticeship",
+          "href": "https://www.apprenticeship.gov/apprenticeship-industries/construction",
+          "note": ""
+        },
+        {
+          "label": "BLS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

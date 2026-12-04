@@ -1,0 +1,585 @@
+{
+  "pairId": "brokerage-clerks-vs-customer-service-representatives",
+  "locale": "en",
+  "title": "Brokerage Clerks vs. Customer Service Representatives: Resolve a Record or Respond to a Customer?",
+  "shortTitle": "Brokerage Clerks vs. Customer Service Representatives",
+  "description": "Compare brokerage records and customer service work, pay, training and authority.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A brokerage client asks why a transaction record does not match a statement. A customer service representative listens, records the issue and explains the next authorized step. A brokerage clerk checks the transaction identifiers and processing records, then sends any discrepancy to the responsible operations reviewer. Some firms combine these duties. The practical question is whether you want to own the back-office record, the customer conversation or a role that includes both.\n\nBrokerage clerks process and maintain records related to securities transactions. Customer service representatives work across many industries, answering questions and helping resolve issues under an employer's procedures. A representative at a brokerage can handle account-service questions, but a generic customer service title does not make that person a registered securities representative. A clerk may interact with customers, and a service representative may work with records; a firm's assigned duties and authorization determine the boundary.\n\nFermatMind's six-axis interest rankings are Holland CES for both occupations. The shorter O*NET brokerage code CE is a separate shorthand. A shared interest pattern can suggest activities to explore, but it does not establish securities registration, customer-data access or authority to change an account.\n",
+    "roleA": {
+      "badgeTitle": "Brokerage clerk",
+      "riasecLabel": "Holland CES",
+      "aliases": "Brokerage operations clerk, securities clerk",
+      "keywords": "Securities records, reconciliation, exceptions"
+    },
+    "roleB": {
+      "badgeTitle": "Customer service representative",
+      "riasecLabel": "Holland CES",
+      "aliases": "Customer service agent, service representative",
+      "keywords": "Customer inquiry, case notes, escalation"
+    },
+    "interviewBoundaryTitle": "Who handles each part?",
+    "interviewBoundaryQuestions": [
+      "Who checks the record and authorizes corrections?",
+      "Who responds to the customer and approves follow-up?"
+    ],
+    "riasecBoundaryNote": "Interest rankings do not grant access to accounts or securities authority."
+  },
+  "topology": {
+    "title": "From a customer question to a record check",
+    "summary": "Two roles can support the same issue with different responsibilities.",
+    "ariaLabel": "Brokerage operations and customer service workflows",
+    "leftZoneTitle": "Brokerage record",
+    "leftSteps": [
+      {
+        "title": "Identify",
+        "detail": "Find the authorized transaction record."
+      },
+      {
+        "title": "Compare",
+        "detail": "Check identifiers, dates and processing details."
+      },
+      {
+        "title": "Escalate",
+        "detail": "Send a discrepancy to the operations reviewer."
+      }
+    ],
+    "centerZoneTitle": "Shared controls",
+    "upperBridge": {
+      "title": "Evidence",
+      "line1": "Document the reported issue and source.",
+      "line2": "Use only authorized records."
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "A supervisor approves follow-up.",
+      "line2": "Assigned staff perform authorized work."
+    },
+    "rightZoneTitle": "Customer contact",
+    "rightSteps": [
+      {
+        "title": "Listen",
+        "detail": "Identify the customer’s question."
+      },
+      {
+        "title": "Document",
+        "detail": "Record the issue and approved contact channel."
+      },
+      {
+        "title": "Follow up",
+        "detail": "Escalate under the employer’s procedures."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "A brokerage team might handle account transfers, trade documentation or settlement exceptions. A service team might handle billing, account access or complaint intake in many industries. At a securities firm the two teams can share a case: the service representative documents what the customer reported, while operations checks the authorized records. Ask which systems a trainee uses, who can correct an entry and who can discuss products or execute transactions.",
+    "roleAColumn": "Brokerage clerk",
+    "roleBColumn": "Customer service representative",
+    "expandButtonLabel": "Show entry and training, working cost and registration",
+    "collapseButtonLabel": "Hide entry and training, working cost and registration",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main object",
+        "roleA": "Securities transaction records, account information and operational exceptions.",
+        "roleB": "A customer's question, request or complaint across an employer's products and services.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Deliverable",
+        "roleA": "A reconciled record or documented exception for operations review.",
+        "roleB": "A documented customer contact, authorized response or escalation to the next team.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Brokerage processing systems, account records, settlement data and spreadsheets.",
+        "roleB": "Customer-service software, communication channels, case records and employer knowledge resources.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Employer and setting",
+        "roleA": "Broker-dealers and securities operations teams with processing and settlement deadlines.",
+        "roleB": "Contact centers, retail, financial firms and other organizations; telephone, chat or in-person work varies.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Shared boundary",
+        "roleA": "May communicate with a customer but does not gain investment recommendation authority from a clerical title.",
+        "roleB": "May collect account information but does not gain authority to execute a trade or promise a remedy from a service title.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Entry and training",
+        "roleA": "Ask about securities operations, record controls and supervised processing training.",
+        "roleB": "BLS identifies a high school diploma or equivalent as typical entry education for customer service representatives, with training varying by employer.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Working cost",
+        "roleA": "Detailed records, mismatches and processing deadlines demand sustained attention.",
+        "roleB": "Repeated contacts, emotional conversations, performance targets and variable shifts can shape the work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Registration",
+        "roleA": "FINRA rules and state requirements turn on actual activities, not the job title alone.",
+        "roleB": "Customer service and securities representative registration are distinct; check the specific customer-facing duties.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A customer report and an operations record",
+    "summary": "Imagine an invented customer reports a mismatch between a transaction confirmation and a statement. The service representative records the customer's stated concern, the date and the approved contact channel without promising a correction or outcome. The brokerage clerk checks the transaction identifier and relevant authorized records, then reports any mismatch to the operations supervisor. A complaint summary alone cannot establish that the transaction settled or that an error occurred.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "For this simulation, the supervisor approves a paper review and assigns qualified staff to compare the invented confirmation and statement. The service representative documents the customer's question and an approved follow-up channel; the clerk records the identifiers, dates and comparison result. The supervisor may mark the simulated review complete only when the same invented transaction identifier and dates are documented on both records and any discrepancy is resolved or expressly escalated. If a record is missing or the values conflict, the case remains open for review. No actual customer information or transaction is involved.",
+    "triggerCaveat": "This is an invented training case with no real customer data.",
+    "rows": [
+      {
+        "stage": "Record check",
+        "roleLabel": "Brokerage clerk",
+        "tone": "roleA",
+        "verifiedFacts": "The customer reports a mismatch in this invented case.",
+        "openGaps": "A reported mismatch does not establish an error or settlement.",
+        "actionAndApproval": "The supervisor approves a paper review and an assigned clerk compares the records."
+      },
+      {
+        "stage": "Customer contact",
+        "roleLabel": "Customer service representative",
+        "tone": "roleB",
+        "verifiedFacts": "The simulated issue and contact channel can be documented.",
+        "openGaps": "No real account record or customer outcome is provided.",
+        "actionAndApproval": "The supervisor approves follow-up and an assigned representative documents the question."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Complete or escalate the simulation",
+    "recoveryAcceptanceCriteria": "For this simulation, the supervisor approves a paper review and assigns qualified staff to compare the invented confirmation and statement. The service representative documents the customer's question and an approved follow-up channel; the clerk records the identifiers, dates and comparison result. The supervisor may mark the simulated review complete only when the same invented transaction identifier and dates are documented on both records and any discrepancy is resolved or expressly escalated. If a record is missing or the values conflict, the case remains open for review. No actual customer information or transaction is involved.",
+    "defenseLayerNote": "A real firm uses its own authentication, privacy, correction and escalation procedures. The CFPB's public complaint-response table below summarizes categories across financial products; it is not this invented securities case, proof that a firm acted wrongly or a measure of any individual's experience. Ask an employer how a customer-facing team and operations exchange information without disclosing more account data than needed, and who approves a response or correction."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and customer authority",
+    "summary": "Compare national employee wages and the duties assigned by an employer.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 annual 10th, 25th, median, 75th and 90th percentiles for brokerage clerks are $50,260, $58,620, $65,750, $79,800 and $102,010. For customer service representatives the corresponding national values are $31,750, $36,870, $44,770, $51,780 and $63,590. The customer service 90th percentile exceeds the brokerage 10th, so the distributions overlap even though their medians differ. The customer service category spans industries and employers; it is not a brokerage-customer-service-only wage table.\n\nOEWS reports straight-time gross employee wages and excludes self-employed workers, overtime, shift differentials and employer benefit costs. Ask the brokerage employer about base pay, scheduled hours, overtime around processing deadlines and benefits. Ask the service employer about paid contact time, shifts, performance incentives, remote-work costs and benefits. Some incentive pay can be included in wage data while nonproduction bonuses are excluded; do not infer a specific offer's bonus from a national percentile.\n\nFor a five-year estimate, sum paid months times assumed gross monthly pay for each period and subtract net tuition, required fees and borrowing costs. This limited pretax earnings-minus-training-cost estimate is not take-home pay; compare taxes, equipment costs and benefits separately. An employer-paid service trainee and a securities-operations course can begin paid work at different times. Use actual offers, course costs and paid training dates rather than assuming that the higher national median is an immediate entry wage.",
+    "certs": [
+      {
+        "name": "FINRA registration and the clerical exception",
+        "officialScope": "FINRA Rule 1230 describes exemptions from registration for certain associated persons, including those whose functions are solely and exclusively clerical or ministerial. That is an activity-specific condition, not a blanket exemption for every person called a brokerage clerk or customer service representative. Ask a firm's compliance team which customer communications, transactions or securities activities the position performs and what registration, supervision and training apply.",
+        "workplaceBoundary": "Assigned functions determine the question; a title does not grant trading authority.",
+        "verificationTips": "Ask the firm’s compliance team about the actual activities.",
+        "officialLinks": [
+          {
+            "label": "FINRA Rule 1230",
+            "href": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1230"
+          }
+        ]
+      },
+      {
+        "name": "Securities Industry Essentials exam",
+        "officialScope": "FINRA's Securities Industry Essentials exam is a way to demonstrate foundational securities knowledge, but passing that exam alone does not qualify a person for FINRA registration. An employer can have its own training and access rules regardless of the exam. A person handling general customer inquiries may need product and privacy training without becoming a securities salesperson; a role involving a regulated recommendation can require a different analysis. Confirm the actual position with the firm and regulator.",
+        "workplaceBoundary": "Passing the exam alone does not authorize a securities recommendation or trade.",
+        "verificationTips": "Check current requirements with FINRA and the firm.",
+        "officialLinks": [
+          {
+            "label": "FINRA SIE exam",
+            "href": "https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam"
+          }
+        ]
+      },
+      {
+        "name": "Texas and New York securities activities",
+        "officialScope": "The Texas State Securities Board explains registration for dealers and agents and notes that exemptions can apply to defined securities activities. New York's Attorney General provides registration information for broker-dealers and securities salespersons. These are state-specific examples; whether an individual must register depends on actual duties, location and applicable law. A customer service title, a firm's registration and an individual's authority to recommend or execute a securities transaction are separate questions.",
+        "workplaceBoundary": "A general customer service role is not automatically securities sales.",
+        "verificationTips": "Describe the actual duties to the firm and the relevant regulator.",
+        "officialLinks": [
+          {
+            "label": "Texas State Securities Board registration",
+            "href": "https://www.ssb.texas.gov/securities-professionals/dealer-adviser-registration"
+          },
+          {
+            "label": "New York Attorney General registration",
+            "href": "https://ag.ny.gov/resources/government-organizations/investments-registration-regulation/broker-dealer-and-securities"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the real roles",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Which records or customer issues does the role handle?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who approves a correction or customer response?"
+      },
+      {
+        "label": "Training",
+        "question": "What supervised training and paid hours are provided?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two paper portfolios",
+    "summary": "Use public sources and invented records. Do not include a real customer name, account number, transaction or confidential complaint in a portfolio.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Brokerage operations",
+        "badge": "Records",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's brokerage clerk task list. Draw a one-page map of record processing, reconciliation and escalation; cite two tasks and identify the reviewer for an invented exception."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read FINRA Rule 1230. Write two questions for a firm's compliance team about assigned duties and the solely clerical or ministerial exception; do not determine registration from a title."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "The SEC explains that a balance sheet shows assets, liabilities and equity at a point in time; an income statement shows revenue and expenses over a period; and a cash-flow statement shows cash inflows and outflows over a period. Use these source notes to make a glossary distinguishing the three statements; cite the SEC guide and note that a company statement is not an account transaction ledger."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the O*NET task list to create a blank invented record-exception handoff with identifier, date, discrepancy, source and reviewer. Check that it contains no real account data and no instruction to execute a trade."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Customer service",
+        "badge": "Service",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's customer service representative tasks. Map intake, documentation and escalation, cite two tasks and identify which steps depend on an employer's policies."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "CFPB's 2025 Consumer Response Annual Report Table 1 groups complaints sent to companies by product and company response category; the table reports percentages within each product group. Use those headings and notes to make a glossary distinguishing response category, product group and individual case. Cite the report and do not infer customer satisfaction from the aggregate."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Texas State Securities Board's registration overview says that those offering or selling securities or providing investment advice for compensation in Texas must register or notice-file unless an exemption applies. Compare that source note with New York's broker-dealer registration page. Make two questions about actual securities activities and registration, cite both agencies and keep their state contexts separate; do not claim every customer service employee is a salesperson."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read O*NET's customer service tasks. Design a blank invented case handoff with reported issue, date, authorized contact channel, next owner and unresolved question. Verify that it includes no real customer data or promised remedy."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions",
+    "summary": "Ask a brokerage operations employer which records a trainee can review, how discrepancies are routed and who can authorize corrections. Clarify the pace near market close or settlement deadlines, the expected accuracy checks and whether overtime is paid. A strong learning opportunity includes supervised exception resolution and feedback, not only transferring fields between systems. Routine accurate processing is still an important part of the job.\n\nAsk a customer service employer about the mix of calls, chat and written cases, training for difficult conversations, case targets and escalation rules. In a financial firm, ask which account questions can be answered without a registered representative and how customer identity is verified under the firm's procedure. Different industries have different products and risk controls; national customer service wage figures include more than finance.\n\nBoth roles rely on accurate documentation and a clear next owner. One may spend more time comparing processing records; the other may spend more time listening, explaining and following up. A hybrid role may include both. Compare the actual shift, supervision, privacy rules and advancement opportunities in the written offer. Do not place real account details in a public portfolio or use a public aggregate complaint report to decide an individual case.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Reconciliation",
+        "summary": "Compare identifiers and supporting records.",
+        "interviewQuestions": [
+          "Who reviews an exception?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Customer listening",
+        "summary": "Document the reported issue accurately.",
+        "interviewQuestions": [
+          "How are difficult contacts supported?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Operations handoff",
+        "summary": "Preserve dates and unresolved discrepancies.",
+        "interviewQuestions": [
+          "Who can correct a record?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Case documentation",
+        "summary": "Record the next owner and authorized channel.",
+        "interviewQuestions": [
+          "How is a response reviewed?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Processing deadlines",
+        "summary": "Ask about settlement cycles and overtime.",
+        "interviewQuestions": [
+          "What deadlines shape the shift?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Customer contacts",
+        "summary": "Ask about channels and service targets.",
+        "interviewQuestions": [
+          "What channels and shifts are assigned?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Registration scope",
+        "summary": "Check assigned securities activities.",
+        "interviewQuestions": [
+          "Which duties require registration?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Response authority",
+        "summary": "Check permissions and escalation.",
+        "interviewQuestions": [
+          "Who approves a remedy?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews and authorizes this work?"
+    ],
+    "crossTrackNote": "Interest does not grant access to customer data or securities authority.",
+    "offlinePrintHint": "Bring these questions to an employer conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read a consumer complaint response table",
+    "summary": "Choose one track and spend five minutes on this invented exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "CFPB 2025 Consumer Response Annual Report, page 15, Table 1",
+        "href": "https://files.consumerfinance.gov/f/documents/cfpb_2025-cr-annual-report_2026-03.pdf#page=15",
+        "note": "Read the Credit card and Checking or savings rows and response columns."
+      }
+    ],
+    "factSummary": "A clerk and a representative prepare separate training notes for invented supervisor Morgan Lee. This aggregate table is not an individual case or a securities ledger. A supervisor approves follow-up and assigned staff perform authorized work.",
+    "taskA": {
+      "title": "Track A · Classify a record",
+      "instruction": "In the Credit card row, copy the percentages for “closed with monetary relief” and “closed with non-monetary relief,” then calculate non-monetary minus monetary as a difference in percentage points. Name invented operations supervisor Morgan Lee as the recipient of your note and two pieces of record information needed to investigate an actual brokerage transaction exception. Explain why these aggregate credit-card complaint categories cannot establish that an individual securities trade settled."
+    },
+    "taskB": {
+      "title": "Track B · Explain a response",
+      "instruction": "In the “closed with explanation” column, copy the percentages for Credit card and Checking or savings, and calculate checking-or-savings minus credit-card as a difference in percentage points. Give two facts needed before responding to a particular customer's issue. Distinguish the supervisor who approves a follow-up from the assigned representative who performs authorized work. Explain why the aggregate percentages cannot tell you the outcome of that person's case."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite the CFPB report, Table 1, 2025 period, relevant rows and columns, and percentage units.",
+      "Common: Identify two relevant information gaps and avoid inferring an individual case outcome.",
+      "Track A: Calculate the within-row difference in percentage points and name operations supervisor Morgan Lee.",
+      "Track A: Explain why the aggregate table cannot establish securities settlement.",
+      "Track B: Calculate the between-row difference in percentage points and distinguish the approver from the person performing follow-up."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "CFPB's 2025 Consumer Response Annual Report Table 1 lists 12% of credit-card complaints as closed with monetary relief and 19% as closed with non-monetary relief. The difference is seven percentage points. I would send the note to invented operations supervisor Morgan Lee and request the transaction identifier and settlement record for an actual exception. This aggregate credit-card response table is not a securities ledger and cannot establish that an individual trade settled.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "CFPB's 2025 Consumer Response Annual Report Table 1 lists “closed with explanation” at 63% for credit card and 83% for checking or savings complaints, a difference of 20 percentage points. Before responding to an individual I would need the customer's specific issue and the relevant authorized case record. The supervisor approves a follow-up and an assigned representative performs authorized work. Aggregate categories do not reveal the outcome or quality of one person's case."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Brokerage Clerks",
+        "href": "/en/career/jobs/brokerage-clerks"
+      },
+      {
+        "label": "Customer Service Representatives",
+        "href": "/en/career/jobs/customer-service-representatives"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher national median?",
+      "answer": "May 2025 medians are $65,750 for brokerage clerks and $44,770 for customer service representatives. The latter covers many industries and does not predict a particular financial firm's offer."
+    },
+    {
+      "id": "2",
+      "question": "Do the wage distributions overlap?",
+      "answer": "Yes. The customer service 90th percentile is $63,590, above the brokerage clerk 10th percentile of $50,260. These are points in employee distributions, not guaranteed rates at particular career stages."
+    },
+    {
+      "id": "3",
+      "question": "Are overtime and bonuses included?",
+      "answer": "OEWS reports straight-time gross wages and excludes overtime, shift differentials, self-employed workers and employer benefit costs. BLS includes certain incentive pay, including commissions and production bonuses, but excludes nonproduction bonuses. Ask how a written offer defines any incentive and paid hours."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare offers and advancement?",
+      "answer": "Compare same-area roles at similar experience and responsibility levels when possible. Multiply hourly base by scheduled paid hours or compare written salaries; list overtime, incentive conditions and benefits separately. Ask whether reconciliation depth, customer-case ownership, qualifications and supervisory responsibility affect job grades, raises or bonuses. If learning matters, ask whether a clerk can resolve supervised exceptions rather than only copy fields, and whether a service representative can follow cases through review rather than only transfer calls. Routine processing matters; these questions do not establish a wage ceiling."
+    },
+    {
+      "id": "5",
+      "question": "How do paid training and courses affect five-year cash flow?",
+      "answer": "Sum paid months times assumed gross monthly pay for each period and subtract net tuition, required fees and borrowing costs. Compare taxes and benefits separately. Confirm paid training, course price and the actual offer start date rather than assuming a senior salary at entry."
+    },
+    {
+      "id": "6",
+      "question": "Does every brokerage clerk or customer service representative need securities registration?",
+      "answer": "No universal answer follows from the title. FINRA's clerical or ministerial exception is tied to actual functions, and Texas and New York regulate specified broker-dealer and securities activities. Ask the firm and relevant regulator which duties are assigned."
+    },
+    {
+      "id": "7",
+      "question": "Can AI do this work in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public document; this example does not establish that any employer uses the product. A summary may invent a settlement result or confuse an aggregate response category with one customer's case. Verify records, protect customer data and follow the firm's approval process; generated text cannot authorize a trade or promise a remedy."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET brokerage clerks",
+          "href": "https://www.onetonline.org/link/details/43-4011.00"
+        },
+        {
+          "label": "Brokerage clerk wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4011.00"
+        },
+        {
+          "label": "O*NET customer service representatives",
+          "href": "https://www.onetonline.org/link/details/43-4051.00"
+        },
+        {
+          "label": "Customer service wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4051.00"
+        },
+        {
+          "label": "BLS wage technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "service",
+      "title": "Public reports and securities activities",
+      "links": [
+        {
+          "label": "CFPB 2025 Consumer Response Annual Report",
+          "href": "https://files.consumerfinance.gov/f/documents/cfpb_2025-cr-annual-report_2026-03.pdf"
+        },
+        {
+          "label": "SEC guide to financial statements",
+          "href": "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements"
+        },
+        {
+          "label": "FINRA Rule 1230",
+          "href": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1230"
+        },
+        {
+          "label": "FINRA SIE",
+          "href": "https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam"
+        },
+        {
+          "label": "Texas State Securities Board registration",
+          "href": "https://www.ssb.texas.gov/securities-professionals/dealer-adviser-registration"
+        },
+        {
+          "label": "New York Attorney General registration",
+          "href": "https://ag.ny.gov/resources/government-organizations/investments-registration-regulation/broker-dealer-and-securities"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

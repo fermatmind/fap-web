@@ -1,0 +1,616 @@
+{
+  "pairId": "astronomers-vs-mathematicians",
+  "locale": "zh-TW",
+  "title": "天文研究人員 vs 數學研究員：看懂星光為何少一筆，還是證明補法何時成立？",
+  "description": "同一組有缺測的星光資料，天文研究查樣本與光變曲線，數學研究查假設、反例和誤差界。比較臺灣學研聘任、薪資口徑和雙軌桌面作品。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "一張星光圖少了中間一點。你會先回頭查那一晚是不是起霧、曝光是否有效，還是想弄清楚用兩端補中間的做法，在哪些條件下會算錯？在臺灣，天文研究可從鹿林觀測、國際巡天檔案及理論建模入手；數學研究可做證明、反例或有明確適用條件的數值方法。兩邊都能寫程式，但一邊的結論要交代天體和觀測限制，另一邊的方法要說清楚能對哪一類問題成立。",
+    "roleA": {
+      "badgeTitle": "天文研究人員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "天文研究員、天文研究助理、時域天文研究",
+      "keywords": "鹿林天文台、ZTF、光變曲線、觀測提案"
+    },
+    "roleB": {
+      "badgeTitle": "數學研究員",
+      "riasecLabel": "何倫 ICA",
+      "aliases": "數學研究人員、應用數學研究助理",
+      "keywords": "證明、反例、線性內插、誤差界"
+    },
+    "interviewBoundaryTitle": "找第一季能自己交的研究成果",
+    "interviewBoundaryQuestions": [
+      "我會接觀測、檔案清整還是理論模擬？誰決定哪批曝光算可用？",
+      "我交的是證明稿、數值方法或模型報告？能否從反例或測試結果修正研究假設？"
+    ],
+    "riasecBoundaryNote": "何倫代碼可以看出對探究、實作或資料整理的興趣。研究能力由實際推導、觀測及重做能力證明；培訓與用人要求也因案而異。"
+  },
+  "topology": {
+    "title": "同一張表，兩種可以交出去的答案",
+    "summary": "標好缺測會讓天文同事知道證據在哪裡斷掉；列出明確條件和反例，會讓數學同事知道方法在哪裡失效。",
+    "ariaLabel": "天文軌由觀測到資料品質，數學軌由命題到有效範圍",
+    "leftZoneTitle": "天文研究人員",
+    "leftSteps": [
+      {
+        "title": "選觀測或檔案",
+        "detail": "先確認目標、波段、觀測窗和來源版本，再判斷直接觀測或檔案有無足夠覆蓋。"
+      },
+      {
+        "title": "做差分測光與品質標示",
+        "detail": "查 FITS 的時間、濾鏡與處理欄位，同場找可比的參考星。可疑曝光保留原因，圖上的缺口另標。"
+      },
+      {
+        "title": "交出光變曲線與限制",
+        "detail": "把圖、資料表、可重跑步驟放在一起。標明目前僅見到哪一段，別把樣本空白變成觀測結論。"
+      }
+    ],
+    "centerZoneTitle": "共同材料：有缺測的時間序列",
+    "upperBridge": {
+      "title": "交換輸入",
+      "line1": "提供時間單位、有效點和缺測原因。",
+      "line2": "方法端回覆必要假設與例外。"
+    },
+    "lowerBridge": {
+      "title": "交換成果",
+      "line1": "天文可看哪種推論超出觀測，數學可看假設是否貼近資料。",
+      "line2": "各自留可重做輸入與版次。"
+    },
+    "rightZoneTitle": "數學研究員",
+    "rightSteps": [
+      {
+        "title": "明列命題和假設",
+        "detail": "定義時間、可用的端點、函數何時容許內插。準備找反例之前先讓問題有可判斷的邊界。"
+      },
+      {
+        "title": "推導或驗算",
+        "detail": "用分段線性公式、反例或數值比較去拆方法。只根據端點時，另列看不見的條件，如函數彎曲程度。"
+      },
+      {
+        "title": "交證明或方法說明",
+        "detail": "純數寫命題、證明與反例；應數列方法、測試資料、誤差界或尚未得證的範圍。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "想留下星光的證據，還是交出可移用的方法？",
+    "summary": "先用可驗收的研究交付挑組別，再看研究人員與研究助理等職級差距。天文的理論組和跨域應數組有交集。",
+    "roleAColumn": "天文研究人員",
+    "roleBColumn": "數學研究員",
+    "expandButtonLabel": "展開 3 項",
+    "collapseButtonLabel": "收合進階對照",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "主要交付",
+        "roleA": "交觀測提案、檔案篩選紀錄、光變曲線與支持或限制假設的證據。理論組也可能從模擬推回待觀測量，檢查結果是否能用天文資料驗證。",
+        "roleB": "交可被同行逐步檢查的命題、證明和反例。應用組也可交演算法或模型，說明何時可用、誤差怎麼看，再讓需求單位重跑。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具和材料",
+        "roleA": "光學路線會接 CCD 影像或巡天檔案。以 Astropy 讀 FITS 標頭、對照曝光與濾鏡，再用測光表列目標和參考星；結果不佳仍要保留原欄。",
+        "roleB": "證明稿可用 LaTeX 對齊定義、引理和引用。需要數值檢查時以 NumPy 計算或畫出反例，另留測試條件，與命題的普遍敘述區別。",
+        "defaultVisible": true
+      },
+      {
+        "id": "sites",
+        "dimension": "典型雇主與場域",
+        "roleA": "中央大學時域實驗室使用鹿林及合作巡天，中央研究院天文所另可看到望遠鏡與理論計算計畫。每種研究組持有的資料權與觀測時段不同。",
+        "roleB": "可看中研院數學所及國家理論科學研究中心；應數也可在大學跨域團隊做影像、方程或模型。挑組要看會議是審推導還是比實驗及計算結果。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "臺灣高山觀測有移動與天候成本，夜間排程也需看實務分工。用現成檔案可以少上山，仍得花時間處理曝光品質、版本與資料缺口。",
+        "roleB": "理論工作可能數週只有被推翻的思路；數值研究也會在樣本外失穩或效能不佳時重做基準。若只想要一週看到成果，先測自己能否長時間修訂一個推導。",
+        "defaultVisible": true
+      },
+      {
+        "id": "training",
+        "dimension": "學歷及轉行分水嶺",
+        "roleA": "專任研究或教學職可要求天文相關博士與研究成果；想先試用研究助理或學程進場，需把資料來源、程式及判讀限制交得清楚。",
+        "roleB": "中研院研究人員分級的聘用有博士或相當學歷條件；國家理論科學研究中心亦有供學士及碩士受訓的研究助理。應數可從建模作品入手，純數更需紮實的證明訓練。",
+        "defaultVisible": true
+      },
+      {
+        "id": "review",
+        "dimension": "審查與責任",
+        "roleA": "研究者負責留下處理方法及可用性證據；觀測時間由對應設施按程序分配，對外結論由合作團隊依制度審核。新手先核可用資料及可承接的輸出。",
+        "roleB": "作者對假設、推導與各種反例負責；提交之前讓同行可核每一步。若模型嵌進別組的系統，發布或用在業務上的決定仍依團隊分工。",
+        "defaultVisible": false
+      },
+      {
+        "id": "terms",
+        "dimension": "案期與轉向",
+        "roleA": "觀測案期可受季節、天候與設備時窗影響；計算或資料專案另有版本與預算周期。跨域可看科學資料處理、觀測設施或儀器支援。",
+        "roleB": "純數可累積定理、證明與合作議題，應數可累積可解釋基準、模型和可移用程式。換雇主時看研究型職位與只維護既有流程的工作差異。",
+        "defaultVisible": false
+      },
+      {
+        "id": "overlap",
+        "dimension": "有交集時怎麼選",
+        "roleA": "天文組也做數學和統計。若成果仍要回答某種變星行為能否和資料吻合，觀測選樣、時間窗和光度尺度不可少。",
+        "roleB": "在應數研究中，星光圖可以是檢查方法的一組材料。換資料仍說得出方法何時有效、何時要重做，你交的是方法及其限制。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "發表前發現中間曝光空白",
+    "summary": "以下是時域研究組與數學組合作的情境模擬。作者要決定這張圖能否支持會議報告裡的結論。",
+    "triggerLabel": "情境：",
+    "triggerBody": "簡報的曲線從頭到尾連成線，合作者卻找不到中段的測光資料。有同事建議把缺的數值用端點補起來。",
+    "triggerCaveat": "原始觀測列先保存。資料處理腳本可以做衍生欄，實測與推估分開。情境的審核人及分工由本案設定。",
+    "rows": [
+      {
+        "stage": "查觀測紀錄",
+        "roleLabel": "天文研究人員",
+        "tone": "roleA",
+        "verifiedFacts": "圖上有線，觀測表中該時點缺測。",
+        "openGaps": "有無被品質篩選剔除、是否另一個望遠鏡有覆蓋。",
+        "actionAndApproval": "受權資料成員核查觀測日誌與品質標記，可確認的原因回填，才交給方法組。"
+      },
+      {
+        "stage": "界定用途",
+        "roleLabel": "數學研究員",
+        "tone": "roleB",
+        "verifiedFacts": "有兩個有效端點，可以寫出線性內插估計。",
+        "openGaps": "中間真值、線性或其他正則條件無法從端點確定。",
+        "actionAndApproval": "數學研究員列近似的條件與反例，提供具版本的附表與不可作實測的說明。"
+      },
+      {
+        "stage": "核對公開圖",
+        "roleLabel": "天文研究人員",
+        "tone": "roleA",
+        "verifiedFacts": "評閱者能同時看到原值、缺口與另列估計。",
+        "openGaps": "中間是否發生亮度事件仍待外部觀測。",
+        "actionAndApproval": "主持人核准保留哪一句結論；受權成員重做標示，把中段待證留到下一篇。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "公開前的驗收條件",
+    "recoveryAcceptanceCriteria": "兩人交回具時間、單位與來源的欄位，讓其他人可辨識實測、缺測和估計值。主持人確認圖例與結論沒有跨過證據界線，受權同事才可更新簡報。",
+    "defenseLayerNote": "資料表保留原值、品質註記和重跑版本。若結論需要中段實測，列成後續補證事項，先移除該句推論。"
+  },
+  "payAndCerts": {
+    "title": "臺灣的研究薪資與聘任",
+    "summary": "同一所機構有學位津貼、專任助理、博士後及正式研究職等不同合約，先分你的實際職級。",
+    "salaryHeading": "兩個職名只有合併群參照",
+    "salaryBody": "勞動部 114 年職類別薪資調查完整表 3，全體工業及服務業「數理工程及地球科學研究人員」為新臺幣 76,607 元經常性月薪，113 年全年平均薪資所得 111.6 萬元。行業表 15 研究發展服務業同群是 76,900 元、111.9 萬元。月薪均為 114 年 7 月，年薪均為 113 年，欄位和單位相同；兩筆資料是合併職類的全體與行業切片，不能相減得出天文和數學的薪差。月薪取 114 年 7 月底在職者，年薪取 113 年全年均在職者，均限全時受僱員工。調查排除政府機關、小學以上的公私立學校及兼職、自營人員，教育業表也不能拿來估大學數學系或天文所的研究聘薪。\n\n兩邊的助理與自有計畫研究職都可能是按月受僱。專案薪資看學位、年資與聘期；博士後看聘任制度與預算，學校專任教研職則另核聘任、研究或教學給付。研究津貼、觀測差旅、出席費與獎學金分欄，按書面條件認列。\n\n用同城、同學位和同職級，先算實際有保證的聘期月數，扣掉預計的空窗並列出自付差旅。對照可用設備與算力、夜間觀測和教學工時，再把獎金、自付成本與生活費分列；若在讀學位，另外計算學費和可工作的期間，不把獎學金當職缺月薪。",
+    "certs": [
+      {
+        "name": "研究人員聘任與博士條件",
+        "officialScope": "中研院研究人員編制職有博士或相當學歷的用人條件。中央大學天文所專任教師樣本亦列天文相關博士及研究或教學經驗。",
+        "workplaceBoundary": "研究職資格由實際聘任單位評審。助理、博士後、助研究員及教師的契約與成果責任不同。",
+        "verificationTips": "看職缺職級及有效聘任期間，準備研究成果、推薦與能重做的技術材料。",
+        "officialLinks": [
+          {
+            "label": "中研院研究與行政聘用分類",
+            "href": "https://www.sinica.edu.tw/cp/582"
+          },
+          {
+            "label": "中央大學天文所專任教師徵才",
+            "href": "https://www.astro.ncu.edu.tw/news/job.php?id=289"
+          },
+          {
+            "label": "國科會轉登中研院數學所研究人員徵才",
+            "href": "https://www.nstc.gov.tw/folksonomy/detail/a3d54af6-1504-4375-88ae-aa51e873df03?l=ch"
+          }
+        ]
+      },
+      {
+        "name": "研究助理與博士後的用人規格",
+        "officialScope": "國科會補助計畫依約用規則管理專任及其他類型，中研院亦區分各所自行延攬與院聘的博士後。",
+        "workplaceBoundary": "計畫助理、博士後的資格來自計畫和用人制度。參與設施或檔案協作仍須另取得計畫所需權限。",
+        "verificationTips": "查聘書的薪級、任期與中斷條件。初入行確認可否參與分析與研究交流，並核實署名規則。",
+        "officialLinks": [
+          {
+            "label": "國科會補助專題研究計畫研究人力約用注意事項",
+            "href": "https://law.nstc.gov.tw/LawContent.aspx?id=FL028686"
+          },
+          {
+            "label": "國家理論科學研究中心數學領域研究助理",
+            "href": "https://www.amath.nchu.edu.tw/news2_detail.php?Key=1453"
+          },
+          {
+            "label": "中研院研究與行政聘用分類",
+            "href": "https://www.sinica.edu.tw/cp/582"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "比較聘期、值勤與研究職級",
+    "interviewChecklistQuestions": [
+      {
+        "label": "時間成本",
+        "question": "夜間排程或外地觀測由誰負擔交通、補休與補助？同一段聘期如何算？"
+      },
+      {
+        "label": "研究和學位",
+        "question": "研究助理可否拿到足夠時間做分析或學術報告？檔案能否用於研究訓練？"
+      },
+      {
+        "label": "定級",
+        "question": "負責方法證明、儀器資料或程式維護的角色，在聘任職級及調薪怎麼區分？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週桌面作品",
+    "title": "四週比較觀測與數學研究的作品",
+    "summary": "用臺北市天文館、中央大學及臺大公開材料和自己做的序列。兩軌可一起校對輸入，但每週各有用途。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "天文研究人員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀臺北市天文館差分測光說明，畫一張觀測欄位圖。標出時間、波段、目標、參考和品質標記，讓試讀者能找出任一缺欄。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀中央大學公開時序講義，自編一組可共享的亮度資料，寫可重畫的目標與參考比值圖，並標兩種無法比較的資料點。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀鹿林與掩星計畫的方法，寫一張觀測需求卡。理由要說明為何需同步、每筆時刻以什麼為準，以及如果中止如何保留狀態。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "把前三週的資料、圖及重跑說明交同學複做。留一頁審查紀錄，逐點指出有證據和待查之處。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "數學研究員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀臺大公開微積分講義，寫一頁端點、區間與斜率定義。附兩個可手算的函數，讓別人用同端點驗算出不同中點。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用 NumPy 文件或紙筆重作分段線性內插，自設測試樣本，含排序錯誤與越界。各列預期處理，不能把估計放進實測欄。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "以臺大應數所所列「數學建模」為方向，用紙面座標（0,0）、（1,2）、（2,4）、（3,13）比較端點斜率和相鄰增量中位數。各寫一個適用假設與一個反例，並標出第三到第四點的變化怎麼影響兩種結果。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交短研究筆記，含命題、證明或反例及測試表。找同學只用筆記重算一個數字並指出一個可變動假設。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把真能承受的研究方式寫下來",
+    "summary": "證明需要持續重讀，觀測需要耐心等條件，兩種耐心可以分開驗。先各選一個技能和工時條件。",
+    "skillsHeading": "想練成的技能",
+    "skillsOptions": [
+      {
+        "id": "metadata",
+        "track": "roleA",
+        "label": "清理測光與檔案標頭",
+        "summary": "試把時間、濾鏡、曝光與品質欄整理到同一段觀測序列，附上處理選擇。",
+        "interviewQuestions": [
+          "組內如何核原始值、校正值與時間基準？"
+        ]
+      },
+      {
+        "id": "counter",
+        "track": "roleB",
+        "label": "寫可檢查的假設與反例",
+        "summary": "把資料之外的每個假設寫出來，思考改掉一條會在哪個點得不同結果。",
+        "interviewQuestions": [
+          "初任研究者可以帶一份反例來挑戰現有方法嗎？"
+        ]
+      },
+      {
+        "id": "repro",
+        "label": "重跑同一張圖",
+        "summary": "只給同學原資料、說明與版本，看他能否重畫原圖並標出兩個限制。",
+        "interviewQuestions": [
+          "一般由誰重做分析與核對版本？"
+        ]
+      }
+    ],
+    "conditionsHeading": "可接受的工作節奏",
+    "conditionsOptions": [
+      {
+        "id": "observing",
+        "track": "roleA",
+        "label": "等天候與研究設備的使用時窗",
+        "summary": "實際需到現場或遠端值勤，以團隊排程為準，投遞前可用聘期和通勤做一張時間表。",
+        "interviewQuestions": [
+          "中止的觀測由誰重排，各成員能自行動用多少資料？"
+        ]
+      },
+      {
+        "id": "deep",
+        "track": "roleB",
+        "label": "接受幾週內只找到限制",
+        "summary": "反覆推導、計算失敗或等專題討論都占時間，要看能否享受精修而持續下去。",
+        "interviewQuestions": [
+          "學期研究方向如何調整，有沒有共同推導或讀書會？"
+        ]
+      },
+      {
+        "id": "contract",
+        "label": "能承擔聘期與續約風險",
+        "summary": "固定案期和學位節點常會重疊，先查研究學習時間與薪資終點是否一致。",
+        "interviewQuestions": [
+          "審核續約的日期和研究進度判準是什麼？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "我會接觀測、檔案清整還是理論模擬？誰決定哪批曝光算可用？",
+      "我交的是證明稿、數值方法或模型報告？能否從反例或測試結果修正研究假設？"
+    ],
+    "crossTrackNote": "有的組兩種任務都做。面試時直接看初任者的結果審查是找物理線索、驗算方法，還是維護資料流程。",
+    "offlinePrintHint": "面試筆記可以記資料公開條件、覆核人和下一個交付期限。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘處理一筆缺測",
+    "summary": "在紙上任選一軌，寫兩個算式和一段能交給同事的說明。全題資料都在下面，不用申請望遠鏡。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "臺北市立天文館變星觀測文章",
+        "href": "https://www-ws.gov.taipei/001/Upload/439/relfile/21708/3425215/ec5970c8-c9b4-4951-bfcd-cf89918958de.pdf#page=53",
+        "note": "差分測光和參考星，PDF 第 53 頁。"
+      },
+      {
+        "label": "NumPy 線性內插文件",
+        "href": "https://numpy.org/doc/stable/reference/generated/numpy.interp.html",
+        "note": "分段線性估計的公式用途。"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummary": "公開方法。以同張影像中的參考星比較目標亮度，可以檢查兩者變化是否相近。線性內插則假設區間能以兩端直線表示。\n\n模擬紀錄。觀測零、十、二十分鐘，參考星依序為五百、五百八十、六百計數；目標星依序為一千、缺測、一千二百計數。首尾品質有效，十分鐘的參考星有效但目標值缺測，沒有其他曝光與誤差估計。\n\n主持人批准可對外使用的結論；受權資料人員維護衍生表。保留原值和時間單位。",
+    "taskA": {
+      "title": "A 軌交光變說明",
+      "instruction": "用目標計數除以參考星計數，列首尾數值和中段狀態，寫一句目前能下的判斷與下一個補查動作。"
+    },
+    "taskB": {
+      "title": "B 軌交方法檢查",
+      "instruction": "用參考星兩端預估中點並與實測值相減；說明這個差值為何不能補目標，提出一個保護輸入的方法。"
+    },
+    "rubricTitle": "核對交付",
+    "rubricHeading": "共用與各軌檢核",
+    "rubricPassRule": "選一軌作答，通過共用及所選軌的所有評分條件。",
+    "rubricItems": [
+      "共用：列出單位、實測與缺測，說明主持人與執行人。",
+      "共用：不能蓋掉原始資料，也不能宣稱掌握中段目標行為。",
+      "A軌：交兩個有效比值、中段的缺口與補查。",
+      "B軌：交參考星中點估值、與實測差值及適用邊界。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "零分鐘一千除五百，二十分鐘一千二百除六百，兩端比值都是二，無單位。十分鐘目標缺測，不能說全程穩定。保留原始計數，查曝光品質及同波段資料。受權資料人員重畫保留缺測標記的衍生圖表，對外結論須由主持人批准。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "十分鐘位於零與二十分鐘正中，參考星兩端五百與六百計數取平均，估五百五十；實測五百八十計數，高三十。線性估計即使通過兩端，仍可錯估中段，目標缺測不能據此補值。受權資料人員另存估計欄並保留原欄，對外結論由主持人批准。"
+  },
+  "tools": {
+    "title": "選一個能改變投遞的下一步",
+    "summary": "想清楚你願意做的工作後，再按需要整理興趣、工作方式、另一組職缺或面談條件。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "整理興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "accent",
+        "title": "先看實驗、探究與抽象工作的吸引力",
+        "description": "用六個興趣方向整理對觀測、數值推理和反例檢查的興趣差異。",
+        "purposeHint": "還在選系或選研究方向。",
+        "ctaLabel": "開始職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核對工作方式",
+        "meta": "費馬職業測驗 94 題",
+        "tone": "roleB",
+        "title": "檢查節奏與工作條件",
+        "description": "可到 94 題測驗入口了解工作方式和條件題型。目前作答頁與完整興趣報告範例使用簡體中文。",
+        "purposeHint": "想檢查長時間計算、獨作或協作的接受程度。",
+        "ctaLabel": "查看職業測驗入口",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "縮小比較名單",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "再放一組相鄰研究職進來",
+        "description": "如對照天文與物理，看看望遠鏡資料和實驗室量測的交付差異。",
+        "purposeHint": "有一組職缺仍難選。",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下求職行動",
+        "meta": "職涯探索工作表",
+        "tone": "neutral",
+        "title": "記下面試要查的成果",
+        "description": "把觀測排程、同儕複核和你想主做的分析工作記下。",
+        "purposeHint": "開始讀徵才或準備面試。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "天文研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/astronomers"
+      },
+      {
+        "label": "數學研究員職業檔案",
+        "href": "/zh-TW/career/jobs/mathematicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "theory",
+      "question": "理論天文和應用數學都建模，該選哪一個？",
+      "answer": "看下一個驗收問題。如果要用資料辨認恆星、星系或行星的行為，天文組要交代樣本與可觀測的訊號。若要證明演算法對一類輸入的效能，或找誤差怎麼變，應數組重視方法的適用範圍。兩邊可以合作，交付的終點仍可各自寫清楚。"
+    },
+    {
+      "id": "pay",
+      "question": "天文或數學的助理、博士後與正式研究職，薪資怎麼比較？",
+      "answer": "把基本月薪、保證聘期和理論上可領的給付分開，差旅與研究經費另列。談職等先問機構是否按博士後年資、獨立帶題或維護研究成果定級。若工作只剩批次轉檔或排版，檢查是否能逐步負責測光品質或模型檢驗。用同城同級邀約對齊保證收入、授課和差旅、實際工時、休假及案期空檔，再比生活成本；金額與固浮比以書面為準。"
+    },
+    {
+      "id": "degree",
+      "question": "大學不是天文系，還能轉嗎？",
+      "answer": "可以先用具數學、物理或資訊基礎的課程銜接，但要補觀測資料、誤差與背景物理。可挑一份公開天文講義重跑一小段分析。想應徵專任研究或教研職時，再按發布單位的博士及研究資歷要求確認。"
+    },
+    {
+      "id": "practice",
+      "question": "數學做的漂亮圖可以當研究成果嗎？",
+      "answer": "圖能提示猜想，也能展示誤差，但仍須讓讀者知道條件、樣本和可重算方法。證明題要交代為何對整類對象成立；應數題可列清楚在哪組條件驗得結論、離開範圍還要驗什麼。"
+    },
+    {
+      "id": "astronomy-no-night",
+      "question": "想學天文卻不能上山熬夜，有其他方向嗎？",
+      "answer": "可先查用公共檔案、時序資料或理論模擬的組別；若職缺列高山儀器支援，再問是否需夜間到場。若工作有遠端安排，仍要核實資料授權、值勤時段與可投入的分析比例。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年軟體或 AI 能直接判斷觀測或證明結果嗎？",
+      "answer": "Astropy 可讀 FITS 標頭和資料，NumPy 可在給定條件下計算線性內插。AI 可草擬程式與文字整理，天文研究者仍須核時間、波段與品質，數學研究者需自行驗證假設、推導與反例。補出的數值可以標成估計；它無法變成缺少的觀測。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "astronomy",
+      "title": "臺灣天文觀測、研究與聘用",
+      "links": [
+        {
+          "label": "中央大學鹿林天文台",
+          "href": "https://www.astro.ncu.edu.tw/observatory/index.php"
+        },
+        {
+          "label": "中央大學時域與資訊天文學實驗室",
+          "href": "https://www.astro.ncu.edu.tw/research/time.php"
+        },
+        {
+          "label": "中央大學中美掩星計畫",
+          "href": "https://www.astro.ncu.edu.tw/project/taos.php"
+        },
+        {
+          "label": "臺北市立天文館變星觀測文章",
+          "href": "https://www-ws.gov.taipei/001/Upload/439/relfile/21708/3425215/ec5970c8-c9b4-4951-bfcd-cf89918958de.pdf#page=53"
+        },
+        {
+          "label": "中央大學天文時間序列分析公開講義",
+          "href": "https://www.astro.ncu.edu.tw/~edlin/2015bigdata/bigdata_ast.pdf#page=9"
+        },
+        {
+          "label": "中央大學天文所畢業論文",
+          "href": "https://www.astro.ncu.edu.tw/people/alumni.php"
+        },
+        {
+          "label": "中央大學天文所入學與課程",
+          "href": "https://www.astro.ncu.edu.tw/study_here/"
+        },
+        {
+          "label": "中央大學天文所專任教師徵才",
+          "href": "https://www.astro.ncu.edu.tw/news/job.php?id=289"
+        },
+        {
+          "label": "中央研究院天文所工作機會與計畫",
+          "href": "https://lib.asiaa.sinica.edu.tw/jobopening/index_c.php"
+        },
+        {
+          "label": "中研院 ALMA 臺灣區域中心",
+          "href": "https://alma.asiaa.sinica.edu.tw/twarc_intro.php"
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "title": "數學研究與學習材料",
+      "links": [
+        {
+          "label": "國科會轉登中研院數學所研究人員徵才",
+          "href": "https://www.nstc.gov.tw/folksonomy/detail/a3d54af6-1504-4375-88ae-aa51e873df03?l=ch"
+        },
+        {
+          "label": "國家理論科學研究中心數學領域研究助理",
+          "href": "https://www.amath.nchu.edu.tw/news2_detail.php?Key=1453"
+        },
+        {
+          "label": "臺大應用數學科學研究所課程",
+          "href": "https://www.math.ntu.edu.tw/~iams/course.html"
+        },
+        {
+          "label": "臺大數學系公開學習資源",
+          "href": "https://www.math.ntu.edu.tw/resources/learning"
+        },
+        {
+          "label": "臺大數學微積分講義",
+          "href": "https://www.math.ntu.edu.tw/~hchu/Calculus/"
+        },
+        {
+          "label": "中研院研究與行政聘用分類",
+          "href": "https://www.sinica.edu.tw/cp/582"
+        },
+        {
+          "label": "國科會補助專題研究計畫研究人力約用注意事項",
+          "href": "https://law.nstc.gov.tw/LawContent.aspx?id=FL028686"
+        }
+      ]
+    },
+    {
+      "id": "statistics",
+      "title": "臺灣薪資與工具文件",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資統計方法",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部 PSDN 114 完整表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部 PSDN 114 表 15",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=142"
+        },
+        {
+          "label": "勞動部 PSDN 114 表 17",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=160"
+        },
+        {
+          "label": "Astropy FITS 檔案文件",
+          "href": "https://docs.astropy.org/en/stable/io/fits/index.html"
+        },
+        {
+          "label": "NumPy 線性內插文件",
+          "href": "https://numpy.org/doc/stable/reference/generated/numpy.interp.html"
+        }
+      ]
+    }
+  ]
+}

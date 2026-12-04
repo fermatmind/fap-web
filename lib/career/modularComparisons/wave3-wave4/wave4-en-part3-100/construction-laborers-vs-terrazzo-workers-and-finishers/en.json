@@ -1,0 +1,555 @@
+{
+  "pairId": "construction-laborers-vs-terrazzo-workers-and-finishers",
+  "locale": "en",
+  "title": "Construction Laborers vs. Terrazzo Workers and Finishers: Which Work Would You Rather Deliver?",
+  "shortTitle": "Construction Laborers vs. Terrazzo Workers and Finishers",
+  "description": "Compare general construction labor and terrazzo finishing by daily tasks, tools, entry routes, working conditions and U.S. wages.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A building entrance is being renovated while people still need a way through. A construction laborer may help prepare the work area, move supplies and communicate changes to the crew. A terrazzo worker or finisher concentrates on the decorative surface: its divider pattern, material placement and finished appearance. Choose the first direction if you want a broader range of physical construction assignments. Explore terrazzo if you want to develop a specialized flooring craft and see a finished surface emerge through several stages. Both require more than liking the idea of working with your hands: the actual job can involve demanding conditions, supervision and changes to the project schedule.",
+    "roleA": {
+      "badgeTitle": "Construction Laborers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Construction laborer, construction worker, site laborer",
+      "keywords": "Site preparation, materials, equipment support, communication"
+    },
+    "roleB": {
+      "badgeTitle": "Terrazzo Workers and Finishers",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Terrazzo worker, terrazzo finisher",
+      "keywords": "Divider strips, aggregates, surface finishing, pattern"
+    },
+    "interviewBoundaryTitle": "Which result would you own?",
+    "interviewBoundaryQuestions": [
+      "Would the new hire support several trades and prepare work areas, or train on terrazzo layout, placement and finishing?",
+      "Who checks the work, records a mismatch and has authority to approve a change before it is sent on?"
+    ],
+    "riasecBoundaryNote": "The Holland labels show the three highest dimensions in FermatMind's occupational interest vectors. The separate O*NET interest code is RC for each occupation. These are prompts for exploring activities, not proof of ability, physical readiness or a hiring outcome."
+  },
+  "topology": {
+    "title": "How the two jobs meet on a project",
+    "summary": "A floor is one part of a larger construction sequence. The exact division of work depends on the contract, employer and crew. A laborer can contribute to site preparation and material handling; a terrazzo crew takes responsibility for the specialized floor work assigned to it. Neither job title alone grants authority to change a design or approve a project record.",
+    "ariaLabel": "Site preparation and terrazzo work meet through a project handoff and return questions for review.",
+    "leftZoneTitle": "General construction support",
+    "leftSteps": [
+      {
+        "title": "Read the assignment",
+        "detail": "Identify the work area, instructions and person directing the task."
+      },
+      {
+        "title": "Support the sequence",
+        "detail": "Help prepare the area or handle materials within the assigned scope."
+      },
+      {
+        "title": "Report a conflict",
+        "detail": "Record the location and send the concern through the crew's reporting line."
+      }
+    ],
+    "centerZoneTitle": "Shared work area",
+    "upperBridge": {
+      "title": "Information to the flooring crew",
+      "line1": "Work area and access status",
+      "line2": "Assigned materials and current documents"
+    },
+    "lowerBridge": {
+      "title": "Question back to the project",
+      "line1": "Location and document mismatch",
+      "line2": "Request for a decision"
+    },
+    "rightZoneTitle": "Terrazzo craft",
+    "rightSteps": [
+      {
+        "title": "Check the design",
+        "detail": "Identify the pattern, samples and relevant drawing version."
+      },
+      {
+        "title": "Complete assigned craft work",
+        "detail": "Work through the specified material and finishing stages under the crew's direction."
+      },
+      {
+        "title": "Hand over the result",
+        "detail": "Report the work and outstanding questions for the project's review."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before choosing a route",
+    "summary": "Both occupations are part of construction, but they do not produce the same result. Four dimensions are visible first; expand the remaining three for tools, entry and responsibility.",
+    "roleAColumn": "Construction Laborers",
+    "roleBColumn": "Terrazzo Workers and Finishers",
+    "expandButtonLabel": "Show 3 more: tools, entry and approval",
+    "collapseButtonLabel": "Hide tools, entry and approval",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Main result",
+        "roleA": "A work area, material movement or support task is completed to the instructions of the construction crew. O*NET also identifies reading plans, signaling equipment operators and tending equipment among the occupation's tasks. The specific deliverable depends on the assignment rather than a single finished product.",
+        "roleB": "A terrazzo surface is produced or finished to the project's design and specifications. The occupation includes work with division strips, aggregate mixtures and grinding or polishing equipment. The visible surface is one result of several coordinated stages.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers-cycle",
+        "dimension": "Employers and project cycle",
+        "roleA": "Look for construction contractors working on buildings, infrastructure, demolition or other projects. A worker may support different tasks as a project moves from preparation through cleanup. Ask which types of projects the employer actually has and how assignments are handled between jobs.",
+        "roleB": "Look for a contractor or specialty crew with terrazzo work. Assignments can involve new decorative floors or work on existing surfaces. A specialty contractor's project pipeline and travel area matter when comparing an offer; a single project cannot establish the frequency of either type.",
+        "defaultVisible": true
+      },
+      {
+        "id": "day-to-day",
+        "dimension": "Decisions during a shift",
+        "roleA": "A laborer follows the assigned plan, communicates with the people directing equipment or material movement, and raises discrepancies. The role can involve changing tasks when another crew needs an area or a delivery is rescheduled.",
+        "roleB": "A terrazzo worker checks the relevant pattern and material information, performs the craft work assigned by the crew, and reports a discrepancy between the design, sample or work area. Quality involves more than making the floor look attractive from a distance.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment-cost",
+        "dimension": "Environment and reasons to reconsider",
+        "roleA": "This is physical construction work. Walking, lifting, weather, dust and changing worksites may be part of an assignment. Travel between projects, early starts and gaps between jobs can affect daily life. Ask what a full shift and the last project schedule looked like for the actual crew.",
+        "roleB": "Floor work can mean extended time near the ground, repetitive movement, noise and dust from the work environment. A finish may require several stages and access can depend on other trades. Ask about travel, protective measures, training and the tasks a new hire performs through a full shift.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "The job may involve hand tools, power tools, pumps, compressors or generators, depending on the assignment and authorization. Plans and instructions are also working tools: a clear location and a correct message help another worker understand what is needed.",
+        "roleB": "Terrazzo work uses materials such as marble chips and binders, divider strips, mixing equipment, rollers and grinding or polishing machines. These names describe the occupation, not instructions to use the equipment. Training and the employer's procedures determine what a worker may do.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and learning",
+        "roleA": "BLS lists no formal educational credential and short-term on-the-job training as the typical entry profile for construction laborers. That is a national classification, not a promise that a particular employer has no requirements. Ask about hiring, paid hours, training and any task-specific authorization.",
+        "roleB": "BLS lists a high school diploma or equivalent and apprenticeship as the typical entry profile for terrazzo workers and finishers. A registered apprenticeship combines paid work with instruction and progressive wages. An individual program's selection process, costs, hours and completion requirements must be checked with its sponsor.",
+        "defaultVisible": false
+      },
+      {
+        "id": "responsibility",
+        "dimension": "Review and approval",
+        "roleA": "A laborer can identify and report an issue without having authority to change the access plan or approve another trade's work. The supervisor and project documents determine who resolves and communicates the decision.",
+        "roleB": "A terrazzo worker can identify a mismatch in a pattern or sample without independently authorizing a design change. The project assigns the people who review the submission, approve a disposition and release it to the record keeper.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A lobby handoff with two unresolved questions",
+    "summary": "In this simulated renovation, an entrance remains in use while a terrazzo area is being prepared. The access record and the flooring sample record both need clarification. The scenario assigns named responsibilities for the exercise; actual project authority comes from the contract and employer.",
+    "triggerLabel": "The packet says: ",
+    "triggerBody": "A draft work-area note places a delivery staging area beside the open entrance. The flooring drawing identifies a light sample, while the sample register identifies a dark one. Neither the proposed access arrangement nor the sample choice has a recorded approval.",
+    "triggerCaveat": "These are simulated document facts. Do not treat a draft note, a sample submission or a reviewer comment as permission to proceed.",
+    "rows": [
+      {
+        "stage": "Prepare the first record",
+        "roleLabel": "Construction laborer",
+        "tone": "roleA",
+        "verifiedFacts": "The draft staging location and the open entrance appear together in the packet.",
+        "openGaps": "The packet does not establish an approved staging location or access arrangement.",
+        "actionAndApproval": "The laborer records the conflict and passes it to the terrazzo worker as an internal handoff. This record does not authorize a route or a work change."
+      },
+      {
+        "stage": "Add the craft question",
+        "roleLabel": "Terrazzo worker",
+        "tone": "roleB",
+        "verifiedFacts": "The drawing and sample register identify different colors.",
+        "openGaps": "The approved sample and governing drawing status are not recorded.",
+        "actionAndApproval": "The terrazzo worker adds the color and document discrepancy, retains the laborer's access note and passes the combined internal packet to the assigned reviewer."
+      },
+      {
+        "stage": "Review, revise and release",
+        "roleLabel": "Reviewer and project coordinator",
+        "tone": "neutral",
+        "verifiedFacts": "Both questions and their source records have been identified.",
+        "openGaps": "Reviewer approval and a separate coordinator release have not yet been recorded.",
+        "actionAndApproval": "The reviewer returns an incomplete packet for correction and reviews it again. After reviewer approval, the coordinator independently decides whether to approve sending it to the designated record keeper. The coordinator's release is a separate decision."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When is the document handoff complete?",
+    "recoveryAcceptanceCriteria": "The record keeper receives the corrected packet only after the reviewer has approved it and the coordinator has separately approved its transmission. The packet preserves the original discrepancies, identifies the decisions still needed and records the approvals and recipient. This is document acceptance, not a statement that site work or a design change has been authorized.",
+    "defenseLayerNote": "A clear internal record, technical review and release approval serve different purposes. One person's completed note cannot substitute for the next person's authority."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and permission to work",
+    "summary": "Use national employee wage estimates to understand the distribution, then compare the actual pay arrangement and training route in the place where you plan to work.",
+    "salaryHeading": "What the wage figures show",
+    "salaryBody": "The high end of one distribution overlaps the middle of the other: the construction laborer 90th percentile, $78,090, is above the terrazzo median of $76,170. In May 2025, BLS OEWS annual estimates for construction laborers were $35,090, $38,620, $47,120, $59,740 and $78,090 at the 10th, 25th, 50th, 75th and 90th percentiles. For terrazzo workers and finishers the corresponding figures were $46,090, $54,830, $76,170, $114,780 and $126,130. These are separate national occupation estimates for the same period, market and annual unit, so the published medians can be subtracted to describe a $29,050 statistical difference. That difference is not a prediction for an individual or a same-city offer. OEWS measures wage and salary employees using straight-time gross pay; overtime premiums and benefits are excluded. Annual figures are based on the survey's annualization method, not a guarantee of year-round paid work.\n\nA construction offer may quote an hourly wage and paid hours; a terrazzo apprenticeship or employee offer may also use hourly pay and steps tied to program or employer rules. Overtime, travel pay, health and retirement contributions, allowances and bonuses need their own lines. A contractor's invoice or business revenue is not the employee's wage: the business must cover materials, insurance, overhead and other costs. On covered projects, a wage determination may set classifications and minimum wage and fringe requirements. Whether a particular job is covered must be established from that project's documents.\n\nFor an entry decision, compare cash flow as well as the eventual hourly rate. The BLS entry profiles do not require assuming a four-year degree for either occupation. A laborer may begin paid work after hiring and receive short-term training; a registered terrazzo apprentice can earn wages while learning, if admitted and hired. Compare any tuition or classroom fees, tools, travel, unpaid time and borrowing against expected paid hours. By year five, one person may have accumulated broader construction experience while another may have completed or still be completing a specialty program; neither result is automatic. For two offers in the same area and at comparable levels, calculate guaranteed hourly cash times realistic paid hours and weeks, then list overtime, benefits, training costs and unpaid gaps separately.",
+    "certs": [
+      {
+        "name": "Registered apprenticeship",
+        "officialScope": "The U.S. Department of Labor describes registered apprenticeship as a paid job with structured on-the-job learning, related instruction, mentorship and progressive wages. Sponsors and registration authorities set the requirements for a particular program.",
+        "workplaceBoundary": "A registered apprenticeship is a training route. Admission, hiring, completion and any credential are separate from permission to run a contracting business.",
+        "verificationTips": "Ask the sponsor for entry requirements, paid hours, wage progression, classroom schedule, fees and the record of completed hours.",
+        "officialLinks": [
+          {
+            "label": "U.S. Department of Labor: Apprenticeship",
+            "href": "https://www.apprenticeship.gov/apprenticeship"
+          }
+        ]
+      },
+      {
+        "name": "OSHA outreach training",
+        "officialScope": "OSHA's outreach training program provides introductory safety and health training for workers. The OSHA 10-hour or 30-hour card is not itself an OSHA license, certification or proof that a worker is qualified for every assigned task.",
+        "workplaceBoundary": "An employer, project owner or jurisdiction may have its own training requirements. Task-specific training and authorization remain separate from the outreach card.",
+        "verificationTips": "Check which card the opening requests, the training provider and the employer's additional task-specific requirements.",
+        "officialLinks": [
+          {
+            "label": "OSHA Outreach Training Program",
+            "href": "https://www.osha.gov/training/outreach"
+          }
+        ]
+      },
+      {
+        "name": "Construction contractor business authorization",
+        "officialScope": "State and local rules govern contracting. California CSLB describes licensing requirements for work that requires a permit, uses employee labor or meets its stated project-cost threshold, subject to exceptions. Oregon CCB sets licensing and endorsement requirements for construction contractors.",
+        "workplaceBoundary": "An employee's hiring and training are different from a business's authorization to contract. A contractor license does not by itself establish who may approve a particular design, sample or project change.",
+        "verificationTips": "Check the state board's current rules, the company license and endorsement, and the scope of the actual project. Do not assume a tile classification automatically covers every terrazzo system.",
+        "officialLinks": [
+          {
+            "label": "California CSLB: Before applying",
+            "href": "https://web.cslb.ca.gov/contractors/applicants/contractors_license/no_exam_application/Before_Applying_For_License.aspx"
+          },
+          {
+            "label": "Oregon CCB: License information",
+            "href": "https://www.oregon.gov/ccb/Pages/ccb%20license.aspx"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Put the offer on comparable terms",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Cash and benefits",
+        "question": "What is the base hourly rate, expected paid schedule, overtime arrangement and value of employer benefit contributions?"
+      },
+      {
+        "label": "Training and progression",
+        "question": "What work is paid training, who records progress, and what documented criteria change the rate or responsibilities?"
+      },
+      {
+        "label": "Substantive work",
+        "question": "Will a new hire learn site coordination or terrazzo layout and finish checks, or remain limited to repetitive support work?"
+      },
+      {
+        "label": "Annual cash flow",
+        "question": "How many paid weeks are expected, and which travel, classroom, equipment and unpaid costs should be deducted from the comparison?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the skills you want from the conditions you can accept",
+    "summary": "These are two independent lists. A strong interest in an activity does not erase a schedule or physical condition that would make the job difficult to sustain.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "labor-instructions",
+        "track": "roleA",
+        "label": "Read and relay a site instruction",
+        "summary": "Identify the work area, the assigned task and the information another crew needs. Practice reporting an unresolved conflict without inventing an approval.",
+        "interviewQuestions": [
+          "What instructions and communication tasks does a new laborer handle after training?"
+        ]
+      },
+      {
+        "id": "labor-coordination",
+        "track": "roleA",
+        "label": "Coordinate changing tasks",
+        "summary": "Explore how material delivery, access and other trades affect a work sequence. The aim is a clear handoff, not independent control of a site.",
+        "interviewQuestions": [
+          "Who sets priorities when two crews need the same area?"
+        ]
+      },
+      {
+        "id": "terrazzo-pattern",
+        "track": "roleB",
+        "label": "Read a pattern and sample record",
+        "summary": "Connect a specified pattern, divider layout and sample to the correct document. Distinguish a submitted sample from an approved one.",
+        "interviewQuestions": [
+          "When does an apprentice first help check drawings and sample records?"
+        ]
+      },
+      {
+        "id": "terrazzo-finish",
+        "track": "roleB",
+        "label": "Develop finish awareness",
+        "summary": "Learn the vocabulary of aggregates, divider strips and surface finish, and understand how the crew reports a quality question for review.",
+        "interviewQuestions": [
+          "Which finishing stages can a trainee observe and later practice under supervision?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "physical-demand",
+        "label": "Physical demands",
+        "summary": "Ask for the actual lifting, walking, kneeling and repetitive tasks in the position. Consider your own needs and discuss adjustments with the employer where relevant.",
+        "interviewQuestions": [
+          "What does a full shift look like for a new hire on the current project?"
+        ]
+      },
+      {
+        "id": "travel",
+        "label": "Travel and schedule",
+        "summary": "Compare the geographic area, starting time, paid travel and possible time between projects. A higher hourly figure can mean less annual cash if paid hours are inconsistent.",
+        "interviewQuestions": [
+          "Where were the last two projects and how was travel time handled?"
+        ]
+      },
+      {
+        "id": "exposure",
+        "label": "Work environment",
+        "summary": "Construction can involve noise, dust, weather and other site hazards. Ask how the employer identifies exposures and provides training and protective measures for the assigned work.",
+        "interviewQuestions": [
+          "What training and protective measures apply to the tasks assigned to a new worker?"
+        ]
+      },
+      {
+        "id": "learning-time",
+        "label": "Training time and costs",
+        "summary": "Compare the hours you are paid to learn with classroom schedules, fees, tools and other out-of-pocket costs. A training opportunity should have a clear supervisor and progression.",
+        "interviewQuestions": [
+          "What are the first training milestones and who documents them?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which specific deliverable will I learn to produce, who reviews it and what conditions apply during the first year?"
+    ],
+    "crossTrackNote": "General site experience may help you understand a specialty crew's constraints, and specialty experience may help you communicate with other trades. Transferable experience does not replace a sponsor's training or an employer's authorization.",
+    "offlinePrintHint": "Save these questions and compare two actual openings using the same headings."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute document handoff",
+    "summary": "Choose one track. Read the public source summary and the simulated packet below. Write a short note on paper or in a text file; no site visit, equipment, tools or materials are needed. Each track has two common checks and two track-specific checks.",
+    "publicLinksHeading": "Public reference documents: ",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "NPS constructability checklist",
+        "href": "https://www.nps.gov/dscw/qa-constructability.htm"
+      },
+      {
+        "label": "NTMA epoxy terrazzo guide, page 4",
+        "href": "https://ntma.com/wp-content/uploads/2025/02/Epoxy-Terrazzo-with-LEED-New.pdf#page=4"
+      }
+    ],
+    "factSummaryHeading": "Public source facts and simulated packet: ",
+    "factSummary": "NPS asks reviewers to identify staging, access and restricted areas on the site plan. The NTMA guide lists divider strips and terrazzo patterns for shop drawings, and provides alternative sample sizes; a project must select its own requirements.\n\nSimulated packet: the east entrance is open. Draft plan P1 places staging beside it but has no approved access arrangement. Drawing T1 says light gray; sample register S1 says dark gray, and neither identifies an approved sample. Laborer A passes an access note to terrazzo worker B. B adds the sample discrepancy and sends the combined packet to reviewer R. R returns an incomplete packet for correction; B corrects it and R reviews again. Only after R approves may coordinator C independently approve sending it to record keeper K. No approval to alter the site or floor is shown.",
+    "taskA": {
+      "title": "Track A: access record",
+      "instruction": "Use the NPS checklist concept to identify the access conflict and the missing decision. Draft A's note to B. Include the later review and release sequence without treating the note as site authorization."
+    },
+    "taskB": {
+      "title": "Track B: terrazzo record",
+      "instruction": "Use the NTMA guide's drawing and sample distinction to identify the mismatch and missing decision. Draft B's combined note to R, preserving A's access concern and the later review and release sequence."
+    },
+    "rubricTitle": "Compare your note with the sample",
+    "rubricHeading": "Paper checklist",
+    "rubricPassRule": "Check both Common items and both items for the track you chose.",
+    "rubricItems": [
+      "Common: Preserve the open east entrance and the T1/S1 color discrepancy as separate facts.",
+      "Common: State that R can return the packet for correction and re-review; after R approves, C independently approves sending it to K.",
+      "Track A: Identify P1's staging location as an unresolved access conflict, not an approved arrangement.",
+      "Track A: Send A's access note internally to B and identify the missing access decision.",
+      "Track B: Preserve A's access note and send the combined packet from B to R.",
+      "Track B: Identify the missing approved sample and distinguish the sample record from the drawing."
+    ],
+    "sampleAnswerALabel": "Sample access note: ",
+    "sampleAnswerA": "To B: P1 places staging beside the open east entrance, but the packet does not establish an approved access arrangement. Record the need for an access decision; this note authorizes no site change. T1 says light gray while S1 says dark gray, a separate flooring discrepancy. Send the combined packet to R. If R returns it, correct it for R's re-review. After R approves, C must separately approve before sending it to K.",
+    "sampleAnswerBLabel": "Sample terrazzo note: ",
+    "sampleAnswerB": "To R: Keep A's note that P1 places staging beside the open east entrance without an approved access arrangement. Separately, T1 identifies light gray and sample register S1 identifies dark gray. The packet does not identify an approved sample; a drawing and sample register are different records. Please review the combined packet. If returned, I will correct it for your re-review. After your approval, C must independently approve sending it to K. This note authorizes no floor change.",
+    "collapseAnswersInitially": true
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use the entry that answers your present question. The two tests support exploration; they do not determine whether an employer should hire you.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore the RIASEC interest dimensions and the activities you want to investigate.",
+        "purposeHint": "Start here if you have not settled on a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work style and the conditions that matter to your decision.",
+        "purposeHint": "Use this when the work environment or way of working is the open question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare careers",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put two other occupations side by side and examine their different tasks.",
+        "purposeHint": "Use this if another construction or flooring occupation is on your shortlist.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan an action",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Record your questions",
+        "description": "Keep your interview questions, offer comparisons and next actions together.",
+        "purposeHint": "Use this when you are ready to investigate an employer or training sponsor.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each career profile",
+    "profileLinks": [
+      {
+        "label": "Construction Laborers",
+        "href": "/en/career/jobs/construction-laborers"
+      },
+      {
+        "label": "Terrazzo Workers and Finishers",
+        "href": "/en/career/jobs/terrazzo-workers-and-finishers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay-structure",
+      "question": "Which job pays more, and what should I check in an offer?",
+      "answer": "The May 2025 national employee median was higher for terrazzo workers and finishers, but the distributions overlap and neither median is a starting offer. Compare an hourly base, expected paid weeks, overtime rules and any benefit contributions separately; do not treat a contractor's billing as a worker's wages. Check whether the employer's written progression criteria include documented training, new responsibilities or a program step. To avoid a low-learning role, ask whether a new hire will progress beyond repetitive handling into site coordination or specialty layout and finish checks. For offers in the same area and at similar levels, multiply the guaranteed rate by realistic paid hours, then list overtime, benefits, travel, tools and unpaid training separately. Run the comparison again without speculative overtime or bonuses."
+    },
+    {
+      "id": "entry",
+      "question": "Can I enter without a college degree?",
+      "answer": "Yes. BLS lists no formal educational credential and short-term on-the-job training as the typical entry profile for construction laborers; for terrazzo workers and finishers it lists high school or equivalent and apprenticeship. These are national occupational profiles, not a waiver of an individual employer's requirements. A registered apprenticeship is paid work plus structured learning, but applicants still need a place with a sponsor and employer. Compare start date, paid hours, classroom commitments and out-of-pocket costs before choosing."
+    },
+    {
+      "id": "switch",
+      "question": "Can a construction laborer move into terrazzo?",
+      "answer": "Yes. Site experience can help you understand construction instructions, material movement and coordination with other trades. To move into terrazzo, look for a specialty employer or apprenticeship sponsor and ask how a new worker learns drawing and sample checks, placement and finishing under supervision. Previous construction experience may be useful without automatically satisfying the sponsor's entry or completion requirements."
+    },
+    {
+      "id": "license",
+      "question": "Does every worker need a contractor license?",
+      "answer": "An employee's job and a business's authority to contract are different questions. California and Oregon regulate construction contracting, but their requirements and exceptions are not identical. Check the relevant board for the company, project and scope; also check any task-specific training or local requirements. Do not infer that an OSHA outreach card is a contractor license, or that a contractor license gives every employee independent authority over every task."
+    },
+    {
+      "id": "physical",
+      "question": "Which job is less physically demanding?",
+      "answer": "There is no reliable universal ranking for two individual openings. Construction labor can involve physical work across changing tasks and locations; terrazzo finishing can involve work near the floor, repetitive movements and equipment-related exposures. Ask each employer for the tasks in a full shift, the equipment and protective measures, and the schedule. Your ability to sustain the actual conditions matters alongside your interest in the craft."
+    },
+    {
+      "id": "samples",
+      "question": "Who decides whether a terrazzo sample or pattern is accepted?",
+      "answer": "The project documents assign that decision. A terrazzo contractor may prepare and submit shop drawings or samples, while the designated project reviewer evaluates them under the contract. Submission alone does not prove approval, and a worker noticing a mismatch does not automatically have authority to change the design. Record the document versions and route the question to the person assigned to resolve it."
+    },
+    {
+      "id": "automation-2026",
+      "question": "What can digital tools or AI help with in 2026?",
+      "answer": "Microsoft documents that Word can compare two document versions and display differences with revision marks in a new copy. That workflow can help a person find changes in a written drawing or sample note, but the person must verify the source, current approval status and assigned project authority. An AI-generated summary can miss a qualifier or confuse a submitted sample with an approved one. Neither software output nor a paper exercise establishes site conditions or authorizes a design change; no replacement percentage follows."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation-and-pay",
+      "title": "Occupational tasks, entry and U.S. wages",
+      "links": [
+        {
+          "label": "O*NET: Construction Laborers",
+          "href": "https://www.onetonline.org/link/details/47-2061.00#Tasks",
+          "note": "Occupation tasks and interests; the occupational code is a reference, not a merger of career identities."
+        },
+        {
+          "label": "O*NET: Terrazzo Workers and Finishers",
+          "href": "https://www.onetonline.org/link/details/47-2053.00#Tasks",
+          "note": "Occupation tasks and interests."
+        },
+        {
+          "label": "BLS occupational projections and worker characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Rows 47-2061 and 47-2053: typical entry education, training and 2025 median annual wage."
+        },
+        {
+          "label": "BLS OEWS profile: Construction Laborers",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=470000&measure=13&occupation=472061&year=2025",
+          "note": "United States, May 2025 annual wage percentiles."
+        },
+        {
+          "label": "BLS OEWS profile: Terrazzo Workers and Finishers",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=470000&measure=13&occupation=472053&year=2025",
+          "note": "United States, May 2025 annual wage percentiles."
+        },
+        {
+          "label": "BLS OEWS survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Employee wage coverage, straight-time pay and annual estimates."
+        }
+      ]
+    },
+    {
+      "id": "training-licensing",
+      "title": "Training, contractor licensing and work conditions",
+      "links": [
+        {
+          "label": "U.S. Department of Labor: Apprenticeship",
+          "href": "https://www.apprenticeship.gov/apprenticeship"
+        },
+        {
+          "label": "OSHA Outreach Training Program",
+          "href": "https://www.osha.gov/training/outreach"
+        },
+        {
+          "label": "California CSLB: Before applying for a license",
+          "href": "https://web.cslb.ca.gov/contractors/applicants/contractors_license/no_exam_application/Before_Applying_For_License.aspx",
+          "note": "California contractor licensing conditions and exceptions."
+        },
+        {
+          "label": "Oregon CCB: License information",
+          "href": "https://www.oregon.gov/ccb/Pages/ccb%20license.aspx",
+          "note": "Oregon contractor license and business requirements."
+        },
+        {
+          "label": "U.S. Department of Labor: Overtime",
+          "href": "https://www.dol.gov/agencies/whd/overtime",
+          "note": "Federal overtime principles; coverage and other rules depend on the worker and circumstances."
+        }
+      ]
+    },
+    {
+      "id": "public-documents",
+      "title": "Public documents used in the paper exercise",
+      "links": [
+        {
+          "label": "National Park Service constructability review checklist",
+          "href": "https://www.nps.gov/dscw/qa-constructability.htm",
+          "note": "Site-plan checks for staging, access, restricted areas and pedestrian control."
+        },
+        {
+          "label": "National Terrazzo and Mosaic Association epoxy terrazzo guide",
+          "href": "https://ntma.com/wp-content/uploads/2025/02/Epoxy-Terrazzo-with-LEED-New.pdf#page=4",
+          "note": "Page 4: shop drawings, divider strips, patterns and alternative sample sizes. The guide is a template, not an approved specification for the simulated project."
+        },
+        {
+          "label": "Microsoft Support: compare two versions of a Word document",
+          "href": "https://support.microsoft.com/en-us/word/compare-and-merge-two-versions-of-a-document",
+          "note": "Documented Word 2019 for Mac comparison workflow; not an AI or project-approval capability."
+        }
+      ]
+    }
+  ]
+}

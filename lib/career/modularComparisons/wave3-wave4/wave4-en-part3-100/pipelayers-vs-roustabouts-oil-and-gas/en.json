@@ -1,0 +1,543 @@
+{
+  "pairId": "pipelayers-vs-roustabouts-oil-and-gas",
+  "locale": "en",
+  "title": "Pipelayer vs. Oil and Gas Roustabout: Water Mains or Wellsite Crew Work?",
+  "description": "Compare pipelayer and oilfield roustabout duties, national earnings, training, schedules and licensing boundaries.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "At a water-main project, a crew’s day revolves around pipe sections and joints; on an oilfield assignment, a roustabout may be helping with equipment, tubing or supplies requested by another crew. Pipelayers usually work on storm or sanitary sewers, drains and water mains. Oil and gas roustabouts support a wider range of oilfield work, including equipment repair and sometimes pipeline work. The titles overlap in pipe-related tasks, but the setting, employer and mix of assignments can be different.\n\nThe choice is not simply which worker touches pipe. Consider whether you prefer a construction project organized around a drainage or water line, or a wellsite support position where assignments can change. Both occupations involve demanding physical environments and crew communication; actual schedules, training and risks depend on the job. Ask how a new hire is supervised, what paid hours are predictable and who receives an unresolved concern. The exercises here use simulated office records and public reference material only. They do not ask you to enter a trench or wellsite, handle equipment or make an engineering, safety or permit decision.",
+    "roleA": {
+      "badgeTitle": "Pipelayers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Pipelayer, pipe layer",
+      "keywords": "Water mains, drainage, sewer construction, project records"
+    },
+    "roleB": {
+      "badgeTitle": "Oil and Gas Roustabouts",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Oilfield roustabout, field service roustabout",
+      "keywords": "Wellsite support, equipment, supplies, oil and gas"
+    },
+    "interviewBoundaryTitle": "Find the actual assignment",
+    "interviewBoundaryQuestions": [
+      "Does this pipe crew work on municipal water mains, storm drains or another kind of project, and where does a beginner start?",
+      "Does this oilfield job involve a fixed site or travel between assignments, and who supervises a new employee?"
+    ],
+    "riasecBoundaryNote": "Holland RCI reflects FermatMind’s three highest interest dimensions for each occupation. The shorter O*NET interest code is RC for each; neither code measures competence or grants authorization."
+  },
+  "topology": {
+    "title": "Two kinds of crew work",
+    "summary": "These are descriptions of occupations, not directions for field work.",
+    "ariaLabel": "Three stages for pipe construction and three for wellsite support, connected by communication.",
+    "leftZoneTitle": "Pipelayer",
+    "leftSteps": [
+      {
+        "title": "Project",
+        "detail": "A utility or construction contractor works on a drainage, sewer or water-main project."
+      },
+      {
+        "title": "Work objects",
+        "detail": "The crew’s work concerns pipe sections, connections and project directions; levels and grade rods appear in the O*NET profile."
+      },
+      {
+        "title": "Handoff",
+        "detail": "An unresolved materials-record question goes through the project’s designated channel to its responsible representative."
+      }
+    ],
+    "centerZoneTitle": "Crew communication",
+    "upperBridge": {
+      "title": "Shared material",
+      "line1": "Water or drainage pipe",
+      "line2": "Oilfield tubing and supplies"
+    },
+    "lowerBridge": {
+      "title": "Different decisions",
+      "line1": "Project materials review",
+      "line2": "Operator organization records"
+    },
+    "rightZoneTitle": "Roustabout",
+    "rightSteps": [
+      {
+        "title": "Employer",
+        "detail": "An oilfield service company or operator assigns work in an oil and gas setting."
+      },
+      {
+        "title": "Work objects",
+        "detail": "O*NET lists oilfield machinery, casing, tubing, pump components and hand or power tools among the occupation’s work objects."
+      },
+      {
+        "title": "Handoff",
+        "detail": "A missing organization-record detail is passed to the designated company representative, not converted into a claim that work is authorized."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the shift, employer and path in",
+    "summary": "The occupations can both involve pipe, but a day’s priorities are not interchangeable.",
+    "roleAColumn": "Pipelayer",
+    "roleBColumn": "Oil and gas roustabout",
+    "expandButtonLabel": "Show 3 more rows: entry, authority and transition",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "Primary work",
+        "roleA": "A pipelayer’s occupation centers on pipe for storm sewers, sanitary sewers, drains and water mains. The completed work is part of a larger construction project; acceptance and design decisions belong to the people and processes responsible for them. A particular posting may focus on municipal water infrastructure rather than every kind of line.",
+        "roleB": "A roustabout supports oil and gas work through a changing set of assignments, including oilfield machinery, tubing and supplies. O*NET also lists oil and gas pipelines among possible tasks. Ask whether the advertised role supports production, servicing or another part of the operation; a title does not describe every assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Objects and tools",
+        "roleA": "Pipe sections, sewer structures, written plans, lasers and grade rods are recognizable in O*NET’s profile. Their presence illustrates the occupation’s connection to a construction route and its records. This comparison does not explain how to install a line, take measurements or judge a trench.",
+        "roleB": "The profile mentions casing, pump rods, oilfield machinery, wrenches and power tools. A crew may also be asked for equipment and supplies. The particular task and work environment are employer-specific; a list of equipment is not instruction to touch, repair or operate it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "crew",
+        "dimension": "People and handoffs",
+        "roleA": "A pipelayer works within a construction crew and follows a project’s communication structure. A contractor and resident engineer can have different responsibilities for materials paperwork on a public project. A trainee should know how to report a question without inventing a completed approval.",
+        "roleB": "A roustabout can receive assignments from an oilfield crew lead and work alongside other specialists. An employer may be a service contractor rather than the well operator. Ask whose staff supervise a shift, how tasks are assigned and where an uncertain work order goes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Real cost of the work",
+        "roleA": "Outdoor projects, heavy materials and changing work locations can affect the workday. Weather, project gaps, travel and an emergency callout may influence earnings even when the quoted hourly rate remains unchanged. Ask for paid hours and travel terms in writing, not just the project’s advertised duration.",
+        "roleB": "Oilfield work can involve remote travel, shift rotations and physically demanding assignments, depending on the employer and region. Actual time away from home and paid standby are questions for the offer. OSHA documents serious wellsite hazards; a paper exercise cannot substitute for employer training or controls.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Getting started",
+        "roleA": "BLS describes short-term on-the-job training as typical for pipelayers. A specific employer can still set its own hiring criteria. Ask whether the first training hours are paid, who provides supervision, which tasks appear in the first months and whether a separate credential is required for an assigned activity.",
+        "roleB": "BLS describes moderate-term on-the-job training as typical for oil and gas roustabouts. This is a national occupational classification, not a promise about a named vacancy. Check any travel, driving or employer training requirements directly and compare their cost and paid start date.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Authority and licensing",
+        "roleA": "California’s C-34 classification describes a pipeline contractor’s scope; it does not turn the classification itself into a personal license requirement for every pipelayer employee. The status of a contractor, employee and specific project are different questions. Confirm project rules with the employer and regulator.",
+        "roleB": "Texas requires organizations performing operations within the RRC’s jurisdiction to maintain a P-5 organization report. That filing concerns an entity and its regulated operations; it is not evidence that an individual employee holds a roustabout license. Do not infer approval or current filing status from a copy alone.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Moving between crews",
+        "roleA": "Experience communicating project status and tracing materials information can be useful in another crew. The physical work, site rules and equipment are different, so a hiring manager must define what new training and supervision are needed. A reading exercise cannot demonstrate trade proficiency.",
+        "roleB": "Experience coordinating supplies or reporting open tasks may help a conversation with a pipe contractor. It does not establish skill in drainage or water-main work. Compare the real entry level, pay step, supervision and location before assuming an employer will recognize prior experience.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two records reach the office with gaps",
+    "summary": "The following companies, projects and documents are invented for comparison.",
+    "triggerLabel": "Desk packet: ",
+    "triggerBody": "A simulated materials notice identifies a drainage item but leaves the provider name blank. A separate simulated company packet names an oilfield organization but leaves the RRC operator-number field blank; whether a number was assigned is unknown. Neither record proves the status of actual construction, a permit or a worker.",
+    "triggerCaveat": "This is an administrative handoff, not a completed government form or a field assessment.",
+    "rows": [
+      {
+        "stage": "Drainage materials",
+        "roleLabel": "Pipelayer pathway",
+        "tone": "roleA",
+        "verifiedFacts": "The mock materials notice identifies a drainage pipe item and a project date; its provider field is blank.",
+        "openGaps": "The packet does not identify the provider or establish that materials have been reviewed or accepted.",
+        "actionAndApproval": "The simulated coordinator routes the missing-provider question to the designated project representative. The responsible project parties decide any actual materials review; the reader makes no acceptance decision."
+      },
+      {
+        "stage": "Oilfield organization",
+        "roleLabel": "Roustabout pathway",
+        "tone": "roleB",
+        "verifiedFacts": "The mock organization card names a company but leaves the operator number unspecified.",
+        "openGaps": "The P-5 heading includes an operator number if assigned, but the mock card does not establish whether a number was assigned or whether the report is current.",
+        "actionAndApproval": "The coordinator asks the designated company records representative for the missing context. The reader does not file a report, establish compliance or authorize an operation."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A usable paper handoff",
+    "recoveryAcceptanceCriteria": "Preserve the two gaps as pending, identify a recipient for each and distinguish the original reference from the simulated training card. A returned answer is not a permit, material release, license or authority to proceed.",
+    "defenseLayerNote": "A field name, a complete record and a decision by the responsible party are separate things."
+  },
+  "payAndCerts": {
+    "title": "Compare pay and the scope of a credential",
+    "summary": "Start with national employee estimates, then examine the actual offer and jurisdiction.",
+    "salaryHeading": "The distributions overlap",
+    "salaryBody": "The oilfield roustabout 90th percentile exceeds the pipelayer 75th percentile, although the pipelayer median is higher. In May 2025 the national OEWS annual estimates for pipelayers at the 10th, 25th, median, 75th and 90th percentiles were $37,730, $43,980, $49,000, $61,400 and $80,170. For oil and gas roustabouts they were $36,420, $38,850, $46,960, $58,120 and $64,530. The median gap was $2,040. These estimates cover wage and salary employees, not the self-employed; the OEWS wage concept excludes overtime premiums and employer benefit costs. Cross-sectional percentiles are neither an individual career ladder nor a first-year offer.\n\nPay structures are specific to the job. A City of Alexandria, Louisiana water-distribution pipelayer posting listed an hourly range of $14.57–$21.87; it is an example of a municipal posting, not a current offer or a national rate. In oil and gas extraction, BLS estimated a $48,450 annual median for roustabouts in 2025; that industry subset is not the same as a wage offer and excludes roustabouts employed in other industries. Ask a pipe employer about hourly steps, emergency callouts and paid project travel; ask an oilfield employer about rotation, paid travel, standby and shift premiums. Compare the base and guaranteed hours separately from conditional overtime and benefits.\n\nFor offers in the same location and at similar experience, multiply the guaranteed hourly base by paid hours and weeks, or divide annual base by guaranteed paid hours to find an hourly equivalent. State unpaid periods and place allowances separately rather than counting uncertain overtime as guaranteed income. For a five-year cash-flow comparison from a common start date, add annual pay and loan proceeds; subtract tuition net of grants, living and travel costs and actual loan payments. Show the remaining debt balance separately, because borrowing is not earnings. A degree is not assumed for either route; compare any optional school with paid employer training using the actual fees, first paid date and working weeks, and state tax and interest assumptions.",
+    "certs": [
+      {
+        "name": "Federal work boundaries",
+        "officialScope": "OSHA has separate construction and oil-and-gas workplace requirements. Its trenching guidance identifies a competent person with defined capabilities and authority for relevant inspections.",
+        "workplaceBoundary": "The title pipelayer or roustabout alone does not establish that designation. A career comparison cannot decide whether a site is safe or what controls are required.",
+        "verificationTips": "Ask the employer who supervises the assignment, provides required training and receives a concern.",
+        "officialLinks": [
+          {
+            "label": "OSHA trenching competent person",
+            "href": "https://www.osha.gov/etools/construction/trenching/competent-person",
+            "note": "Scope and role of the designated person."
+          },
+          {
+            "label": "OSHA oil and gas safety",
+            "href": "https://www.osha.gov/oil-and-gas-extraction",
+            "note": "Industry hazards and employer context."
+          }
+        ]
+      },
+      {
+        "name": "California pipeline contractor example",
+        "officialScope": "The Contractors State License Board defines C-34 as a pipeline contractor classification, including pipelines conveying water, gas or petroleum.",
+        "workplaceBoundary": "This is a contractor classification. Whether a contractor or individual needs a license depends on the role, work and statutory conditions; it is not a finding that every pipelayer employee holds C-34.",
+        "verificationTips": "Check the contract, employer and current CSLB rules for the actual project.",
+        "officialLinks": [
+          {
+            "label": "California C-34 classification",
+            "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C34",
+            "note": "Contractor classification and scope."
+          },
+          {
+            "label": "CSLB license application guidance",
+            "href": "https://cslb.ca.gov/Contractors/Applicants/Contractors_License/No_Exam_Application/Before_Applying_For_License.aspx",
+            "note": "Business and contractor context."
+          }
+        ]
+      },
+      {
+        "name": "Texas organization example",
+        "officialScope": "The Railroad Commission requires organizations with operations under its jurisdiction to maintain a current P-5 organization report.",
+        "workplaceBoundary": "The P-5 concerns the organization and regulated operations; it is not a personal roustabout credential, and an old form by itself does not prove current status. Other activities or employers may fall under different authorities.",
+        "verificationTips": "Identify the legal employer and regulated activity, then consult the RRC and employer for current obligations.",
+        "officialLinks": [
+          {
+            "label": "Texas RRC requirements",
+            "href": "https://www.rrc.texas.gov/oil-and-gas/requirements-and-responsibilities/summary-of-requirements/",
+            "note": "Organization scope."
+          },
+          {
+            "label": "Texas P-5 form and instructions",
+            "href": "https://www.rrc.texas.gov/media/emia4m3g/p-5-fillable.pdf",
+            "note": "Form fields and filing context."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask before accepting an offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "First months",
+        "question": "What will a new hire learn under supervision, and when does paid work begin?"
+      },
+      {
+        "label": "Schedule",
+        "question": "Which hours and travel are guaranteed or paid, and how do weather or rotation change the schedule?"
+      },
+      {
+        "label": "Scope",
+        "question": "Who is the legal employer, and which project or company credentials apply to the actual assignment?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "What would make the work sustainable?",
+    "summary": "Explore preferences and practical constraints before buying a course or accepting a rotation.",
+    "skillsHeading": "Work interests to investigate",
+    "skillsOptions": [
+      {
+        "id": "project",
+        "label": "A defined construction project",
+        "summary": "A water-main or sewer crew can appeal to someone who likes seeing a project move through identifiable sections. The actual job also includes physical demands, coordination and decisions by others. A written record is not evidence that a pipe is properly installed.",
+        "interviewQuestions": [
+          "Which types of water or drainage project would a beginner join?"
+        ]
+      },
+      {
+        "id": "variety",
+        "label": "Varied oilfield assignments",
+        "summary": "Roustabout work can include equipment and supply support as well as pipe-related assignments. The variety depends on the employer and the operation; a job posting and a conversation with the crew are more informative than assuming every wellsite uses the same schedule.",
+        "interviewQuestions": [
+          "What kinds of work occupy a typical new-hire shift?"
+        ]
+      },
+      {
+        "id": "communication",
+        "label": "Unresolved information",
+        "summary": "Both settings depend on people communicating what is known and what remains unanswered. An office exercise can practice a factual handoff, but it cannot assess work conditions or qualify a person for a field role. Keep real personnel or project records out of the exercise.",
+        "interviewQuestions": [
+          "Who receives a missing-record question during a shift?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions worth checking",
+    "conditionsOptions": [
+      {
+        "id": "location",
+        "label": "Travel and home time",
+        "summary": "A water project may move as contracts change; an oilfield assignment may involve a remote site or a rotation. Ask about the actual commuting radius, company transport, overnight stays and paid travel before using a posted hourly rate to plan household expenses.",
+        "interviewQuestions": [
+          "Where does the paid day begin and end, and how often is overnight travel expected?"
+        ]
+      },
+      {
+        "id": "learning",
+        "label": "Training and supervision",
+        "summary": "National descriptions of typical training do not describe a specific employer’s onboarding. Ask when paid learning starts, who supervises a beginner, what instruction costs and how progress is reviewed. A certificate advertisement cannot establish that an employer will hire or authorize you.",
+        "interviewQuestions": [
+          "What training is paid, and how will I receive feedback in the first three months?"
+        ]
+      },
+      {
+        "id": "hours",
+        "label": "Predictable paid time",
+        "summary": "Ask how much work is scheduled when a project pauses or a rotation changes. Overtime and callouts may raise earnings but depend on actual hours and the offer. Separating guaranteed hours from possible premiums makes it easier to compare two proposals.",
+        "interviewQuestions": [
+          "What hours are guaranteed, and which premiums depend on a callout or overtime?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What are the first supervised assignments, and who is my direct employer?"
+    ],
+    "crossTrackNote": "Communication about an open item can transfer between crews; site-specific skills, training and authority do not transfer automatically.",
+    "offlinePrintHint": "Write down one question about paid hours and one about the person who supervises new hires."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Trace two gaps in simulated office packets",
+    "summary": "Choose one track. Read public sources and use the invented cards below. No field visit, tool use, excavation, oilfield activity, engineering review or safety decision is involved.",
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Caltrans SIGLA manual, CEM-3101 example",
+        "href": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/mets/sigla-manual-a11y.pdf#page=121",
+        "note": "PDF page 121: item description and manufacturer/provider headings."
+      },
+      {
+        "label": "Texas RRC P-5 organization report",
+        "href": "https://www.rrc.texas.gov/media/emia4m3g/p-5-fillable.pdf",
+        "note": "Page 1: organization name and operator number if assigned; page 2: instructions."
+      }
+    ],
+    "factSummaryHeading": "Simulated desk cards: ",
+    "factSummary": "Card A: A simulated drainage project has an item description “storm drain pipe” on an invented materials notice, dated October 6. The manufacturer/provider name is blank; a separate undated supplier flyer names North Creek Materials but does not identify the project. Card B: A mock company packet names River Mesa Services and shows “annual refiling,” but the operator-number field is blank and no evidence says whether a number has been assigned. The coordinator sends project questions to a designated project representative and company-record questions to a designated company records representative. All names and records are invented.",
+    "taskA": {
+      "title": "Track A: Materials record",
+      "instruction": "Find the item-description and manufacturer/provider headings in the Caltrans form example. State the gap and draft a short note via the coordinator to the project representative. Do not copy the flyer name into the notice or decide materials are accepted."
+    },
+    "taskB": {
+      "title": "Track B: Organization record",
+      "instruction": "Find the P-5 organization and operator-number headings. Describe what the card does and does not establish, and route the question via the coordinator to the company records representative. Do not complete a government filing or declare a permit active."
+    },
+    "rubricTitle": "Check the shared items and your selected track",
+    "rubricPassRule": "Choose one track and meet the two common checks plus both checks for that track.",
+    "rubricItems": [
+      "Common: Distinguish the government source from the invented card and avoid making a field, safety or legal approval.",
+      "Common: Route the open question via the coordinator to the named recipient without adding information not supported by the card.",
+      "Track A: Identify the storm drain item and the missing manufacturer/provider name on the invented notice.",
+      "Track A: Explain that the separate undated flyer does not establish that its named supplier belongs to this project.",
+      "Track B: Identify the named organization and blank operator-number field, including the form’s “if assigned” condition.",
+      "Track B: State that annual-refiling text alone does not establish an assigned number, current filing status or permission to operate."
+    ],
+    "sampleAnswerALabel": "Materials note: ",
+    "sampleAnswerA": "The Caltrans example has separate item-description and manufacturer/provider fields. The invented notice identifies storm drain pipe, but its provider name is blank. North Creek Materials appears only on a separate undated flyer that does not identify this project, so I cannot copy it into the notice. Please send the missing-provider question through the coordinator to the project representative. This note does not inspect the material, determine its suitability, approve a pipe installation or authorize any field work.",
+    "sampleAnswerBLabel": "Organization note: ",
+    "sampleAnswerB": "The P-5 shows an organization name and an operator number if one has been assigned. The invented card names River Mesa Services and says annual refiling, but the number field is empty; the card does not say whether a number has been assigned. I cannot infer a current filing or permission to operate from that text. Please route the question through the coordinator to the company records representative. I have not filled or filed a government form."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use these resources to compare preferences and prepare source-based questions.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Pipelayers",
+        "href": "/en/career/jobs/pipelayers"
+      },
+      {
+        "label": "Oil and Gas Roustabouts",
+        "href": "/en/career/jobs/roustabouts-oil-and-gas"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work conditions and preferences.",
+        "purposeHint": "Use when schedule and work structure matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore a different career comparison.",
+        "purposeHint": "Use when another occupation interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Save questions for an employer.",
+        "purposeHint": "Use before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the difference between a pipelayer and an oilfield roustabout?",
+      "answer": "Pipelayers are classified around storm or sanitary sewers, drains and water mains. Roustabouts work in oil and gas settings and may support machinery, supplies and pipe work. The roles can overlap, so compare the specific assignment and employer."
+    },
+    {
+      "id": "median",
+      "question": "Which has the higher national median pay?",
+      "answer": "The 2025 OEWS national median was $49,000 for pipelayers and $46,960 for oil and gas roustabouts, a $2,040 difference. These estimates describe covered employees across locations and experience levels; neither number is a guaranteed starting wage."
+    },
+    {
+      "id": "overlap",
+      "question": "Can a roustabout earn more than a pipelayer?",
+      "answer": "The national distributions overlap. The 2025 roustabout 90th percentile was $64,530, higher than the pipelayer 75th percentile of $61,400. These are group estimates at a point in time, not predictions for two individual offers."
+    },
+    {
+      "id": "offer",
+      "question": "How should I compare two offers?",
+      "answer": "Convert an hourly offer to annual guaranteed base by multiplying the base rate by guaranteed paid hours per week and paid weeks; divide a guaranteed annual base by annual paid hours for an hourly equivalent. Compare the same location and experience, and list conditional overtime, rotation, callouts, travel and benefits separately. Ask a pipe employer whether a trainee can progress beyond repeated cleanup to supervised drainage or water-main work; ask an oilfield employer whether repeated supply runs lead to supervised equipment or wellsite assignments. Seek a written training and pay-step plan, not a promise that progression is automatic."
+    },
+    {
+      "id": "cost",
+      "question": "How can I compare training costs and income?",
+      "answer": "Use a shared five-year start date. Add paid earnings and loan proceeds, subtract tuition net of grants, living and travel costs and actual loan payments, and show remaining debt separately. Compare a school’s costs with a paid employer training route, and state the assumed working weeks and taxes. Loan proceeds are not earnings."
+    },
+    {
+      "id": "pipe",
+      "question": "Do oil and gas roustabouts ever work with pipe?",
+      "answer": "Yes. O*NET includes oil and gas pipelines among possible roustabout tasks, as well as machinery, casing and tubing. A specific vacancy may emphasize different work. Neither a title nor a paper comparison gives permission or skill to perform those tasks."
+    },
+    {
+      "id": "license",
+      "question": "Does a Texas P-5 mean an individual is licensed as a roustabout?",
+      "answer": "No. The Texas Railroad Commission describes the P-5 as an organization report for regulated operations. It does not by itself establish an individual roustabout license or current operating authorization. Confirm the actual employer and activity with the responsible authority."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI assist with in 2026?",
+      "answer": "A permitted tool may help organize public occupation information or draft questions from simulated records. It cannot determine trench protection, diagnose wellsite hazards, select equipment, approve materials, issue permits or replace employer training and professional judgment. Do not enter private employer records."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and compensation",
+      "links": [
+        {
+          "label": "O*NET Pipelayers",
+          "href": "https://www.onetonline.org/link/summary/47-2151.00",
+          "note": "Occupation description."
+        },
+        {
+          "label": "O*NET Roustabouts",
+          "href": "https://www.onetonline.org/link/summary/47-5071.00",
+          "note": "Occupation description."
+        },
+        {
+          "label": "Pipelayer national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2151.00",
+          "note": "2025 employee percentiles."
+        },
+        {
+          "label": "Roustabout national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-5071.00",
+          "note": "2025 employee percentiles."
+        },
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Coverage and wage concepts."
+        },
+        {
+          "label": "BLS worker characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Typical preparation and training, not a specific hiring requirement."
+        },
+        {
+          "label": "BLS oil and gas extraction",
+          "href": "https://www.bls.gov/IAG/TGS/iag211.htm",
+          "note": "2025 industry-specific roustabout median."
+        },
+        {
+          "label": "Alexandria pipe layer bulletin",
+          "href": "https://www.governmentjobs.com/careers/alexandriala/jobs/newprint/5306967",
+          "note": "Historical municipal hourly example."
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Work and licensing boundaries",
+      "links": [
+        {
+          "label": "OSHA competent person",
+          "href": "https://www.osha.gov/etools/construction/trenching/competent-person",
+          "note": "Trenching role and authority."
+        },
+        {
+          "label": "OSHA oil and gas",
+          "href": "https://www.osha.gov/oil-and-gas-extraction",
+          "note": "Industry hazards."
+        },
+        {
+          "label": "California C-34",
+          "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C34",
+          "note": "Pipeline contractor classification."
+        },
+        {
+          "label": "Texas RRC requirements",
+          "href": "https://www.rrc.texas.gov/oil-and-gas/requirements-and-responsibilities/summary-of-requirements/",
+          "note": "Organization report scope."
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "title": "Public reference materials",
+      "links": [
+        {
+          "label": "Caltrans SIGLA manual CEM-3101",
+          "href": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/mets/sigla-manual-a11y.pdf#page=121",
+          "note": "PDF page 121; reference form only."
+        },
+        {
+          "label": "Texas P-5",
+          "href": "https://www.rrc.texas.gov/media/emia4m3g/p-5-fillable.pdf",
+          "note": "Pages 1–2, reference form and instructions."
+        }
+      ]
+    }
+  ]
+}

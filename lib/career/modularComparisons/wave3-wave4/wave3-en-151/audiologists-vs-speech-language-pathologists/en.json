@@ -1,0 +1,648 @@
+{
+  "pairId": "audiologists-vs-speech-language-pathologists",
+  "locale": "en",
+  "title": "Audiologists vs. Speech-Language Pathologists: Hearing the Words or Making Meaning?",
+  "shortTitle": "Audiologists vs. Speech-Language Pathologists",
+  "description": "Compare U.S. audiology and speech-language pathology by school and hospital duties, pay, clinical preparation, and who owns each part of an evaluation.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A student hears the teacher call their name but cannot explain the next direction. Another follows the same direction in a quiet room and misses it across a noisy classroom. An audiologist can measure hearing, assess how reliably sound reaches the listener and verify hearing technology. A speech-language pathologist evaluates what the student understands and communicates, then sets goals and measures progress. SLPs also work on voice, fluency and swallowing in relevant settings. Choose by the evidence you want to collect. The hearing clinic may ask you to explain why audibility varies by condition. A communication caseload may ask you to show how a person's language or speech changes across tasks and practice.",
+    "roleA": {
+      "badgeTitle": "Audiologists",
+      "riasecLabel": "Holland ISR",
+      "aliases": "Audiologist, Clinical Audiologist, Educational Audiologist",
+      "keywords": "Audiogram, tympanometry, listening access, remote microphone, hearing technology"
+    },
+    "roleB": {
+      "badgeTitle": "Speech-Language Pathologists",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Speech Therapist, SLP, Speech-Language Pathologist",
+      "keywords": "Language sample, speech intelligibility, AAC, swallowing, clinical fellowship"
+    },
+    "interviewBoundaryTitle": "Find the difference hiding in the caseload",
+    "interviewBoundaryQuestions": [
+      "What portion of the audiology assignment involves evaluating hearing, verifying devices, or supporting remote microphone access in classrooms?",
+      "For this SLP job, which communication or swallowing evaluations will I own, and which cases can I see with a mentor during supervised practice?"
+    ],
+    "riasecBoundaryNote": "Holland interests are prompts to explore tasks. The codes cannot determine clinical competence, graduate admission or whether a setting suits your life. Compare the report you would write, the interaction you would have, and the training required for the specific job."
+  },
+  "topology": {
+    "title": "Connect an access report with a language evaluation",
+    "summary": "Results travel both ways. A hearing report gives the language clinician context for interpreting observed responses. A language clinician can describe the conditions under which communication succeeds or breaks down, giving the audiologist a more precise follow-up question.",
+    "ariaLabel": "Results travel both ways. A hearing report gives the language clinician context for interpreting observed responses. A language clinician can describe the conditions under which communication succeeds or breaks down, giving the audiologist a more precise follow-up question.",
+    "leftZoneTitle": "Audiologists",
+    "rightZoneTitle": "Speech-Language Pathologists",
+    "centerZoneTitle": "Listening and communication conditions",
+    "leftSteps": [
+      {
+        "title": "Establish access",
+        "detail": "Record ear-specific findings and whether the test conditions support interpretation."
+      },
+      {
+        "title": "Verify assistance",
+        "detail": "Identify what was checked about hearing technology or a remote microphone."
+      },
+      {
+        "title": "Report the remaining doubt",
+        "detail": "Explain where a classroom or caregiver observation calls for follow-up."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Gather examples",
+        "detail": "Collect a speech or language sample with the task and communication conditions attached."
+      },
+      {
+        "title": "Interpret multiple measures",
+        "detail": "Consider assessment results, language history and what performance looks like outside the test."
+      },
+      {
+        "title": "Review progress",
+        "detail": "Report how communication changes with practice, cues or supportive technology."
+      }
+    ],
+    "upperBridge": {
+      "title": "Access evidence for SLP",
+      "line1": "Which listening conditions were verified",
+      "line2": "What to record during language assessment"
+    },
+    "lowerBridge": {
+      "title": "Observation for audiology",
+      "line1": "Distance, noise and task differences",
+      "line2": "Situations worth checking again"
+    }
+  },
+  "matrix": {
+    "title": "Two tracks across schools, clinics and hospitals",
+    "summary": "A shared job board category can conceal very different days. Read the worksite, caseload and report type before comparing titles. Cases that include hearing and communication needs can require both specialties even within a single team.",
+    "roleAColumn": "Audiologists",
+    "roleBColumn": "Speech-Language Pathologists",
+    "expandButtonLabel": "Show 2 rows: graduate and supervised training, what changes with the setting",
+    "collapseButtonLabel": "Hide 2 rows: graduate and supervised training, what changes with the setting",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "What you deliver",
+        "roleA": "An audiogram and associated test interpretation describe hearing sensitivity and other findings. A device report may include the fitting and verification conditions, counseling and planned reassessment. Balance services can involve a different test battery and referral question.",
+        "roleB": "A communication evaluation integrates history, observation and measures into an interpretation, with goals and progress notes when intervention follows. In a medical swallowing assignment, the clinical question and records change. The evaluation can lead to communication supports or a swallowing-related plan under the site's clinical procedures.",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "Employer and service lines",
+        "roleA": "In hearing offices and ENT clinics, an audiologist may evaluate hearing and support device use. Hospital settings can include diagnostic or medical collaboration. Educational audiology adds school access and consultation. A posting that highlights hearing-device sales can differ considerably from a position centered on diagnostics.",
+        "roleB": "Schools can emphasize language, speech and educational participation. Outpatient centers can have pediatric communication or adult rehabilitation caseloads. Hospitals can include swallowing, voice or communication after neurological injury. Look at which patient population and documentation obligations are in the actual opening.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "First-line tools and materials",
+        "roleA": "An audiometer records response thresholds under controlled conditions. Tympanometry provides a separate middle-ear measure. Hearing technology verification and a remote microphone check may address different parts of access. A pure-tone screen and a diagnostic audiogram are different records with different uses.",
+        "roleB": "A language sample, a structured observation and carefully selected formal measures give different kinds of evidence. Augmentative and alternative communication, or AAC, adds communication options. A medical swallowing position can use instrumental assessment within the clinician's training and site privileges. A tool name alone does not describe the clinician's judgment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Work conditions and reasons to opt out",
+        "roleA": "If you dislike technical calibration records, quiet testing spaces and repeat measurements, explore a full appointment block before applying. Counseling people who are adjusting to amplification brings emotional work alongside the instrumentation. An appointment schedule can also hide time spent troubleshooting a fitting or writing a report.",
+        "roleB": "If repeated treatment sessions, ongoing documentation and hard caregiver conversations drain you, shadow a full schedule. School assignments can come with multiple campuses and meetings. Medical practice can bring complex decisions around swallowing and discharge. Ask which tasks are staffed, which visits are back to back and where note time fits.",
+        "defaultVisible": true
+      },
+      {
+        "id": "scope",
+        "dimension": "Who interprets and approves",
+        "roleA": "The audiologist interprets diagnostic hearing findings and makes recommendations within their license and appointment. A staff member may help with parts of screening or setup if permitted. The clinician checks whether a result supports the conclusion before it goes in the shared record.",
+        "roleB": "The SLP owns their clinical interpretation and recommendations within authorization. Staff support can add observations and objective data. In an IDEA evaluation, qualification and eligibility decisions belong to the group of qualified professionals together with the parent using multiple sources.",
+        "defaultVisible": true
+      },
+      {
+        "id": "prep",
+        "dimension": "Graduate and supervised training",
+        "roleA": "A clinical doctorate is the national entry benchmark. The course and placement path gives exposure to different patient ages, testing methods and ways of verifying technology. Find out how far students travel for placements and how the externship affects the timing of independent work.",
+        "roleB": "A master's degree is the national entry benchmark. Supervised experience and the intended employment setting can change the credential timeline. Compare any clinical fellowship, state supervised practice arrangement and school credential separately. Ask who has time and authorization to supervise your actual caseload.",
+        "defaultVisible": false
+      },
+      {
+        "id": "season",
+        "dimension": "What changes with the setting",
+        "roleA": "For school work, write down the expected split between testing, school-based consultation and troubleshooting. In a hearing practice, evaluate whether follow-up and equipment-related work have an explicit place on the schedule or are added between appointments.",
+        "roleB": "Match the work calendar to the cash calendar. School evaluation deadlines and treatment schedules are different from a hospital coverage rotation. In private practice, ask whether cancelled visits leave paid documentation or planning time. A posted annual figure tells little about those parts of the day.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When a hearing note and a language sample reach the same team",
+    "summary": "In this simulated school case, the teacher has two listening observations and a screening sheet. The student follows four of five directions in a quiet activity with pictures and one of five during group work with spoken directions and no pictures. The team needs to record each setting before drawing a conclusion.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "A preliminary note says the student passed. The version 2 screening sheet records five responses out of six, with no response at 2000 Hz in the right ear at 20 dB HL after the repeat. The exercise rule calls for fail/refer. The language observation changes both the setting and the way the student receives directions.",
+    "triggerCaveat": "The record documents a question for evaluation. A hearing screen neither establishes listening performance under every classroom condition nor decides special education eligibility.",
+    "rows": [
+      {
+        "stage": "Recover the hearing context",
+        "roleLabel": "Audiologists",
+        "tone": "roleA",
+        "verifiedFacts": "Version 2 records one missed ear-frequency check after the repeat. There is also a classroom report about differences in following directions across two settings.",
+        "openGaps": "The record has no diagnostic result or device-access record for the classroom activity. The classroom observation does not identify the cause of the difficulty.",
+        "actionAndApproval": "The assigned audiologist checks the version 2 screening sheet, reconciles the preliminary note with the documented fail/refer result, and determines the audiology follow-up within the site’s process."
+      },
+      {
+        "stage": "Recover the communication context",
+        "roleLabel": "Speech-Language Pathologists",
+        "tone": "roleB",
+        "verifiedFacts": "The available observation records four of five directions with pictures in quiet and one of five with spoken directions and no pictures in a group.",
+        "openGaps": "It is unclear whether group-task demands, noise, cue type, language exposure or some combination explains the difference. The home language and the teacher's prompt can change the interpretation.",
+        "actionAndApproval": "The assigned SLP gathers suitable language and classroom evidence under documented conditions and sends an evaluation with its limitations. The qualified professionals and parent determine IDEA eligibility and educational needs using the full evidence."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A handoff the next clinician can use",
+    "recoveryAcceptanceCriteria": "Include the setting, method, observable response and unresolved questions in each report. Attach the original record or identify where it can be obtained. Give the team a next decision with a named owner and enough information to compare group performance with a quiet opportunity to respond.",
+    "defenseLayerNote": "The repeat screen documents an ear-frequency result under the exercise rule. The classroom contrast changes both sound and task conditions. Keep diagnostic results and the reason for the classroom difference open until qualified professionals can evaluate each question."
+  },
+  "payAndCerts": {
+    "title": "Pay and clinical entry in the U.S.",
+    "summary": "A comparison between two hospital jobs can be closer than a comparison between a school SLP job and a retail hearing practice, even where national wage bands are close. Separate occupational wages from differences in contract calendar, supervised entry and the work an employer includes in the offer.",
+    "salaryHeading": "Wage distributions near each other, contracts far apart",
+    "salaryBody": "The two national medians are close and their wage bands overlap broadly. SLPs have the higher median, while audiologists have the higher 25th percentile. May 2025 BLS OEWS U.S. annual wages in USD, at the 10th, 25th, 50th, 75th and 90th percentiles: Audiologists (29-1181) $64,610, $79,340, $95,780, $111,300, $133,120. Speech-Language Pathologists (29-1127) $62,900, $77,730, $97,870, $114,570, $134,160. These are separate detailed occupations on the same national series. Their median difference is $2,090 in favor of speech-language pathology, a descriptive gap across employees and settings. OEWS measures covered payroll employees’ gross straight-time wages. It excludes self-employment, overtime premiums and employer benefits. California medians were $114,910 and $118,970 for audiologists and SLPs, in that order. New York medians were $100,860 and $100,610. The ordering changes within these examples. Neither state figure isolates school appointments, device sales or hospital coverage.\n\nAn outpatient audiology offer can put fixed salary alongside a device incentive. Compare guaranteed earnings with the terms for earning and keeping any bonus. An SLP can see a district salary schedule, a hospital hourly package or contract visit pay. Add the cost of getting to those offers. In an Au.D. program, account for tuition net of aid, fees and the financial terms of the final placement. For a master's and clinical fellowship path, record the first month with supervised employee earnings and any intervening tuition, licensing fees or housing costs. At the five-year mark, total paid months, grant support, debt and interest on both pathways. Being eligible for a position and receiving a full salary may occur in different months.\n\nStart with two like-level roles in the same metro area. Put the paid work calendar, scheduled documentation, protected supervision, paid leave and insurance or retirement contributions in the same units. Estimate what a clinic pays when a visit cancels or when a patient requires more time than planned. Keep upside outside base cash for the first comparison. Ask how a school-year salary is scheduled for payment and how many paid weeks it represents. For an hourly medical role, calculate earnings using the actual contracted hours before adding a written shift differential.",
+    "certs": [
+      {
+        "name": "Audiology license and CCC-A",
+        "officialScope": "State licensure governs clinical audiology. California lists doctoral education or equivalent, supervised practicum, final-year externship and an exam for full licensure. New York publishes its own education, examination and supervision rules and lists specific employment exceptions.",
+        "workplaceBoundary": "The ASHA CCC-A is a separate professional certification with its own standards. An employer may ask for either an occupational credential or evidence of what you are prepared and assigned to do in a particular service.",
+        "verificationTips": "Check the full-license rule, the role's supervised practice route and the advertised credential separately. Ask about hearing aid dispensing responsibilities if the job includes them.",
+        "officialLinks": [
+          {
+            "label": "California audiology licensing board",
+            "href": "https://speechandhearing.ca.gov/applicants/audiologist/index.html",
+            "note": "Full license qualifications and doctoral externship."
+          },
+          {
+            "label": "New York Audiology license requirements",
+            "href": "https://www.op.nysed.gov/professions/audiology/license-requirements",
+            "note": "Audiology education, examinations and supervised practice."
+          },
+          {
+            "label": "New York Education Law Article 159",
+            "href": "https://www.op.nysed.gov/title8/education-law/article-159",
+            "note": "State licensure and practice exceptions, including specified employment settings."
+          },
+          {
+            "label": "ASHA 2020 CCC-A standards",
+            "href": "https://www.asha.org/certification/2020-audiology-certification-standards/",
+            "note": "Professional certification standards distinct from state licensing."
+          }
+        ]
+      },
+      {
+        "name": "Speech-language pathology license and CCC-SLP",
+        "officialScope": "State authorization and ASHA professional certification follow distinct rules. California presents a graduate degree, practicum, exam and supervised Required Professional Experience path for its full license. ASHA certification sets its own standards including the clinical fellowship.",
+        "workplaceBoundary": "Clinical privileges and case assignments matter after the credential. A graduate or fellow may work under supervision with specific responsibilities before independent assignments become available.",
+        "verificationTips": "Ask whether the employer is accepting a supervised candidate and who will verify the hours, work setting and case mix needed for the route you are pursuing.",
+        "officialLinks": [
+          {
+            "label": "California SLP licensing board",
+            "href": "https://speechandhearing.ca.gov/applicants/slp/index.html",
+            "note": "Full license routes and Required Professional Experience pathway."
+          },
+          {
+            "label": "ASHA 2020 CCC-SLP standards",
+            "href": "https://www.asha.org/certification/2020-slp-certification-standards/",
+            "note": "Certification criteria including supervised clinical fellowship."
+          }
+        ]
+      },
+      {
+        "name": "Public-school credential",
+        "officialScope": "Educational jobs can have a separate credential route. New York's guidance identifies teacher certification for speech services in a public school and describes settings where the professional license, certification or both are pertinent.",
+        "workplaceBoundary": "A school credential and a clinic's license expectations should be matched to the exact services, employer and appointment. The distinction also matters when a position mixes school and other delivery sites.",
+        "verificationTips": "Use the state matrix and the employer's appointment notice to confirm which authorization covers each site before treating a job as available on graduation.",
+        "officialLinks": [
+          {
+            "label": "New York speech-service credentials by setting",
+            "href": "https://www.op.nysed.gov/professions/speech-language-pathology/practice-settings-credentials/what-credential-required-provide-speech-services-new-york-state",
+            "note": "Public school teacher certification and other delivery settings."
+          },
+          {
+            "label": "New York speech-language pathology license requirements",
+            "href": "https://www.op.nysed.gov/professions/speech-language-pathology/license-requirements",
+            "note": "Graduate degree, supervision, limited licensure and setting distinction."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Make the work and training calendar explicit",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Placement cost",
+        "question": "Which clinical blocks offer wages or a stipend, which require tuition, and who covers travel between sites?"
+      },
+      {
+        "label": "Time away from visits",
+        "question": "How do team meetings, hearing-device follow-up, report writing and clinical supervision show up on the paid schedule?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Try a skill, then check a condition",
+    "summary": "Compare the conditions a job imposes even if both sets of clinical tasks appeal to you. An entry posting should make it possible to ask who sees your first report and protects time to revise it.",
+    "skillsHeading": "Skills to build or demonstrate",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Read an audiologic record in context",
+        "summary": "Practice explaining which ear and frequency a result describes, how it was obtained and whether it supports follow-up. Attach the distinction between screening and diagnosis to the record itself.",
+        "interviewQuestions": [
+          "Can I see an instructional example of a hearing report and its verification fields?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Explain a communication pattern",
+        "summary": "Use a public or training example and separate a response, the form of the question and the kind of cue used. Summarize what is ready to describe and what needs a more appropriate measure.",
+        "interviewQuestions": [
+          "Which language samples and other measures can new clinicians discuss with a supervisor?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Turn a goal into evidence",
+        "summary": "Write a measurable communication goal for a public teaching example. Show how you would track progress and identify whether the measure reflects independent use or performance with support.",
+        "interviewQuestions": [
+          "Who reviews goals and checks evidence of carryover in this setting?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to assess independently",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Balance equipment and conversation",
+        "summary": "Decide how much troubleshooting and measurement you want alongside the clinic's education and counseling work. An actual visit schedule is more informative than an equipment list.",
+        "interviewQuestions": [
+          "Can I see a typical mix of diagnostic, fitting and follow-up appointments from a de-identified calendar?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Treatment pace and school meetings",
+        "summary": "Measure how a caseload occupies the day, including coordination, travel and IEP work. Compare school assignments with one campus against assignments that distribute the same duties across several sites.",
+        "interviewQuestions": [
+          "How many buildings are in this assignment and how is time between them counted?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleB",
+        "label": "Medical settings and feedback",
+        "summary": "An adult hospital SLP role can require fast decisions, clear consultation and comfort around swallowing complexity. See whether the job has orientation and realistic escalation support.",
+        "interviewQuestions": [
+          "Which swallowing cases are assigned to newly hired clinicians and who is available for review?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What portion of the audiology assignment involves evaluating hearing, verifying devices, or supporting remote microphone access in classrooms?",
+      "For this SLP job, which communication or swallowing evaluations will I own, and which cases can I see with a mentor during supervised practice?"
+    ],
+    "crossTrackNote": "Both routes rely on describing observations in a way a family can use. The choice is whether you want the underlying technical question to concern hearing access or communication and swallowing.",
+    "offlinePrintHint": "Record one caseload question, one desired work product and one training constraint before contacting a program or employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes: attach the right follow-up to a school record",
+    "summary": "Read the simulated version 2 record below. Pick a track and send a short note to the school evaluation team. The reference rule applies to this exercise and local programs can use different screening protocols.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Case inputs: ",
+    "factSummary": "Version 2 screening sheet. For each ear the program checks 1000, 2000 and 4000 Hz at 20 dB HL. Following immediate reinstruction and repositioning, the right ear has no response at 2000 Hz. Responses are recorded at the other five ear-frequency checks. The exercise rule gives a pass only if responses were recorded at every checked frequency in both ears. Otherwise record fail/refer.\n\nIn a quiet language activity with picture support, the student follows four of five one-step directions. In a group activity with spoken directions and no pictures, the student follows one of five. The record does not include a diagnostic hearing result or any matched comparison that changes a single condition.",
+    "publicLinks": [
+      {
+        "label": "ASHA childhood hearing screening",
+        "href": "https://www.asha.org/practice-portal/professional-issues/childhood-hearing-screening/",
+        "note": "Pure-tone screening procedure and pass/fail-refer result headings; local protocols can differ."
+      },
+      {
+        "label": "IDEA Part B evaluation procedures",
+        "href": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-III/part-300/subpart-D/section-300.304",
+        "note": "Multiple measures, no single criterion and other comprehensive evaluation procedures."
+      },
+      {
+        "label": "IDEA Part B determination of eligibility",
+        "href": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-III/part-300/subpart-D/section-300.306",
+        "note": "Qualified professionals and parent determine eligibility and educational needs."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: route the hearing question",
+      "instruction": "Give the screen result and ear, frequency and level. Specify the diagnostic follow-up owner. Keep the two classroom observations separate."
+    },
+    "taskB": {
+      "title": "Track B: interpret a language observation",
+      "instruction": "Report the two outcomes with supports. Propose a comparison that changes one condition and clarify the school's eligibility process."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass the two Common checks and the two checks for your chosen track.",
+    "rubricItems": [
+      "Common: Use version 2 and keep the cause of the classroom pattern open.",
+      "Common: Identify the qualified group and parent as the eligibility decision-makers.",
+      "Track A: State the exact missing response and correctly classify the screening result.",
+      "Track A: Route the record to the audiologist for diagnostic follow-up.",
+      "Track B: Report each numerator and denominator with its condition.",
+      "Track B: Hold the activity and support stable while testing one difference."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Version 2 shows a missing right-ear response at 2000 Hz at 20 dB HL after the immediate rescreen, so record fail/refer under the stated protocol. Pass the ear-specific sheet to the assigned audiologist for diagnostic follow-up. Keep the group and quiet language observations as separate context. The cause of the classroom pattern is still open. For IDEA, the group of qualified professionals and the parent determine eligibility using evaluation evidence.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Version 2 shows four of five one-step directions with pictures in the quiet activity and one of five with spoken directions and no pictures in group work. Those tasks changed multiple conditions, so their difference cannot establish a cause. I would compare the same one-step activity in the same room, with the same group size, spoken wording and picture supports. Vary only the background sound and record correct responses and total attempts in each condition. The SLP reports the observations, and the qualified professionals and parent decide IDEA eligibility."
+  },
+  "tools": {
+    "title": "Choose a next step for your setting",
+    "summary": "Use the tool that answers your remaining question. There is a difference between deciding what kinds of activities to try and preparing for one specific school or medical interview.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Review six RIASEC interest dimensions and a three-letter interest code.",
+        "purposeHint": "Use this to explore interests before deciding whether to examine hearing, communication or other kinds of work.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare work preferences",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style, and working conditions.",
+        "purposeHint": "Use this when workload, clinical communication style or the care environment is your biggest question.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two job profiles side by side",
+        "description": "Check duties and fit signals for two careers you are considering.",
+        "purposeHint": "Use this to compare either profession with an adjacent job in your school or hospital shortlist.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next steps",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Keep a record of your questions",
+        "description": "Collect questions and follow-up actions for a conversation or a job shadow.",
+        "purposeHint": "Record which work settings interest you, which credential is needed, and the case mix you want to verify.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Open the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Audiologists",
+        "href": "/en/career/jobs/audiologists"
+      },
+      {
+        "label": "Speech-Language Pathologists",
+        "href": "/en/career/jobs/speech-language-pathologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Which profession should I choose if communication interests me?",
+      "answer": "Choose audiology if you want your first investigation to measure hearing or verify access through a device. Choose speech-language pathology if you want to evaluate how a person understands or expresses language, produces speech, or swallows as part of a medical caseload. A child following directions in a quiet room and missing them in a noisy group can give both clinicians a useful starting point. Compare which report you want to write."
+    },
+    {
+      "id": "school",
+      "question": "Can a speech-language pathologist conduct hearing screening?",
+      "answer": "An SLP can include hearing screening as part of a communication evaluation under the local procedures and their training. Diagnostic hearing assessment is an audiology follow-up when a result calls for it. Clarify whether an opening expects the SLP to screen, receive a separate result or coordinate referral, especially if the district serves multiple schools."
+    },
+    {
+      "id": "pay",
+      "question": "Which offer is better financially, audiology or speech-language pathology?",
+      "answer": "An audiology offer can include device-linked variable pay, while a district or hospital SLP offer can tie compensation to a salary step or scheduled hours. To see how pay grows, ask whether fitting or complex diagnostic responsibility, medical specialization or approved supervision affects the next grade. Avoid posts that give only sales support or documentation cleanup when your goal is independent evaluation. Compare same-city offers at the same level using guaranteed pay, credible variable pay, work calendar, paid note time, insurance and written step or raise rules."
+    },
+    {
+      "id": "automation",
+      "question": "Which tasks can tools automate in 2026?",
+      "answer": "Audiology software can collect and plot test responses. An SLP can use a documentation template to organize objective session data and a spreadsheet to calculate the response proportion from recorded counts. Those steps can conserve time, with professional review of calibration and test validity on one side and interpretation of speech, language or swallowing performance on the other. An automated summary cannot establish whether a change in listening conditions altered the task."
+    },
+    {
+      "id": "entry",
+      "question": "Does one degree let me qualify for both occupations?",
+      "answer": "The usual U.S. programs provide different entry credentials and different supervised experiences. Communication sciences courses can be useful preparation for both. A degree, national certification or supervised experience from one profession does not transfer automatically to the other profession's legal practice route. If you are choosing a graduate program, compare its training placements with your likely state and preferred setting."
+    },
+    {
+      "id": "aac",
+      "question": "Who owns augmentative and alternative communication in a shared case?",
+      "answer": "An SLP can evaluate communication and recommend AAC supports. Audiology can contribute findings about access to audible feedback, conversations and remote microphone conditions. School and care teams can coordinate training for staff or family. Ask a prospective employer who is responsible for measuring communication outcomes and who verifies the equipment and listening conditions."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "wages",
+      "title": "U.S. occupational definitions and wages",
+      "links": [
+        {
+          "label": "May 2025 U.S. OEWS: Audiologists",
+          "href": "https://www.onetonline.org/link/localwages/29-1181.00",
+          "note": "Annual wages or Hourly wages table > United States; BLS 2025 wage data attribution; occupation 29-1181."
+        },
+        {
+          "label": "May 2025 California OEWS: Audiologists",
+          "href": "https://www.onetonline.org/link/localwages/29-1181.00?st=CA",
+          "note": "Annual wages or Hourly wages table > California; BLS 2025 wage data attribution; occupation 29-1181."
+        },
+        {
+          "label": "May 2025 New York OEWS: Audiologists",
+          "href": "https://www.onetonline.org/link/localwages/29-1181.00?st=NY",
+          "note": "Annual wages or Hourly wages table > New York; BLS 2025 wage data attribution; occupation 29-1181."
+        },
+        {
+          "label": "May 2025 U.S. OEWS: Speech-Language Pathologists",
+          "href": "https://www.onetonline.org/link/localwages/29-1127.00",
+          "note": "Annual wages or Hourly wages table > United States; BLS 2025 wage data attribution; occupation 29-1127."
+        },
+        {
+          "label": "May 2025 California OEWS: Speech-Language Pathologists",
+          "href": "https://www.onetonline.org/link/localwages/29-1127.00?st=CA",
+          "note": "Annual wages or Hourly wages table > California; BLS 2025 wage data attribution; occupation 29-1127."
+        },
+        {
+          "label": "May 2025 New York OEWS: Speech-Language Pathologists",
+          "href": "https://www.onetonline.org/link/localwages/29-1127.00?st=NY",
+          "note": "Annual wages or Hourly wages table > New York; BLS 2025 wage data attribution; occupation 29-1127."
+        },
+        {
+          "label": "O*NET Audiologists",
+          "href": "https://www.onetonline.org/link/summary/29-1181.00",
+          "note": "Tasks and title examples."
+        },
+        {
+          "label": "O*NET Speech-Language Pathologists",
+          "href": "https://www.onetonline.org/link/summary/29-1127.00",
+          "note": "Tasks and title examples."
+        },
+        {
+          "label": "BLS Audiologists handbook",
+          "href": "https://www.bls.gov/ooh/healthcare/audiologists.htm",
+          "note": "Duties, work settings, graduate education, and licensure."
+        },
+        {
+          "label": "BLS Speech-Language Pathologists handbook",
+          "href": "https://www.bls.gov/ooh/healthcare/speech-language-pathologists.htm",
+          "note": "Settings, masters-level entry and supervised experience."
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey scope, wage definition, straight-time wages, and exclusions."
+        },
+        {
+          "label": "BLS 2018 Standard Occupational Classification",
+          "href": "https://www.bls.gov/soc/2018/major_groups.htm",
+          "note": "Detail codes 19-1029, 15-2041 and 15-2021 and the healthcare occupation codes."
+        },
+        {
+          "label": "BLS occupational wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentile definitions for reading distributions."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Professional standards and state examples",
+      "links": [
+        {
+          "label": "California audiology licensing board",
+          "href": "https://speechandhearing.ca.gov/applicants/audiologist/index.html",
+          "note": "Full license qualifications and doctoral externship."
+        },
+        {
+          "label": "California SLP licensing board",
+          "href": "https://speechandhearing.ca.gov/applicants/slp/index.html",
+          "note": "Full license routes and Required Professional Experience pathway."
+        },
+        {
+          "label": "New York Audiology license requirements",
+          "href": "https://www.op.nysed.gov/professions/audiology/license-requirements",
+          "note": "Audiology education, examinations and supervised practice."
+        },
+        {
+          "label": "New York speech-language pathology license requirements",
+          "href": "https://www.op.nysed.gov/professions/speech-language-pathology/license-requirements",
+          "note": "Graduate degree, supervision, limited licensure and setting distinction."
+        },
+        {
+          "label": "New York speech-service credentials by setting",
+          "href": "https://www.op.nysed.gov/professions/speech-language-pathology/practice-settings-credentials/what-credential-required-provide-speech-services-new-york-state",
+          "note": "Public school teacher certification and other delivery settings."
+        },
+        {
+          "label": "New York Education Law Article 159",
+          "href": "https://www.op.nysed.gov/title8/education-law/article-159",
+          "note": "State licensure and practice exceptions, including specified employment settings."
+        },
+        {
+          "label": "ASHA 2020 CCC-A standards",
+          "href": "https://www.asha.org/certification/2020-audiology-certification-standards/",
+          "note": "Professional certification standards distinct from state licensing."
+        },
+        {
+          "label": "ASHA 2020 CCC-SLP standards",
+          "href": "https://www.asha.org/certification/2020-slp-certification-standards/",
+          "note": "Certification criteria including supervised clinical fellowship."
+        },
+        {
+          "label": "IDEA Part B related services",
+          "href": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-III/part-300/subpart-A/section-300.34",
+          "note": "Audiology, OT and SLP duties under the federal related-services rule."
+        },
+        {
+          "label": "IDEA Part B evaluation procedures",
+          "href": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-III/part-300/subpart-D/section-300.304",
+          "note": "Multiple measures, no single criterion and other comprehensive evaluation procedures."
+        },
+        {
+          "label": "IDEA Part B determination of eligibility",
+          "href": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-III/part-300/subpart-D/section-300.306",
+          "note": "Qualified professionals and parent determine eligibility and educational needs."
+        },
+        {
+          "label": "U.S. Department of Labor FLSA FAQ",
+          "href": "https://www.dol.gov/agencies/whd/flsa/faq",
+          "note": "Covered nonexempt overtime and federal rules."
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "Public exercise materials and tool documentation",
+      "links": [
+        {
+          "label": "ASHA childhood hearing screening",
+          "href": "https://www.asha.org/practice-portal/professional-issues/childhood-hearing-screening/",
+          "note": "Pure-tone screening procedure and pass/fail-refer result headings; local protocols can differ."
+        },
+        {
+          "label": "ASHA Audiology Scope of Practice",
+          "href": "https://www.asha.org/policy/sp2018-00353/",
+          "note": "Assessment, counseling, hearing technology and balance scope."
+        },
+        {
+          "label": "ASHA Speech-Language Pathology Scope of Practice",
+          "href": "https://www.asha.org/policy/SP2016-00343/",
+          "note": "Communication, language, swallowing and AAC scope."
+        },
+        {
+          "label": "ASHA documentation in schools",
+          "href": "https://www.asha.org/practice-portal/professional-issues/documentation-in-schools/",
+          "note": "Evaluation reports and school documentation workflow."
+        },
+        {
+          "label": "ASHA hearing aids for adults",
+          "href": "https://www.asha.org/practice-portal/professional-issues/hearing-aids-for-adults/",
+          "note": "Fitting, real-ear verification and separate validation of outcomes."
+        },
+        {
+          "label": "ASHA documentation of audiology services",
+          "href": "https://www.asha.org/practice-portal/professional-issues/documentation-of-audiology-services/",
+          "note": "Clinical record requirements and audiogram interpretation in a broader report."
+        },
+        {
+          "label": "ASHA documentation in health care",
+          "href": "https://www.asha.org/practice-portal/professional-issues/documentation-in-health-care/",
+          "note": "Clinical performance documentation, measures, treatment notes and interpretation."
+        },
+        {
+          "label": "Interacoustics AS608 US documentation",
+          "href": "https://www.interacoustics.com/images/files/manuals/us/D-0127810-C_2024_07_Instructions_for_Use_AS608_US.pdf#page=25",
+          "note": "Specifications for result storage and transfer to the Diagnostic Suite Audiogram module."
+        }
+      ]
+    }
+  ]
+}

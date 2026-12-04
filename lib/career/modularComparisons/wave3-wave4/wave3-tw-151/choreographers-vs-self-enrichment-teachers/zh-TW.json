@@ -1,0 +1,558 @@
+{
+  "pairId": "choreographers-vs-self-enrichment-teachers",
+  "locale": "zh-TW",
+  "title": "舞蹈編創與排練指導 vs 成人才藝與興趣課程講師：同一組動作，交舞者齊整還是讓新手自己做到",
+  "shortTitle": "舞蹈編創與排練指導 vs 成人才藝與興趣課程講師",
+  "description": "比較臺灣編舞與成人興趣講師的排練與教案、成果檢查、教職資格和實際報酬。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "你想把兩次停頓設計成舞段轉折，還是把停頓變成初學者能辨認和重做的練習？編舞者設動作關係、隊形和走位，排練時看團體呈現；成人興趣講師設示範、練習與回饋，學員能帶著所學離開。舞團與社大各有自己的甄選、場地和課程要求。",
+    "roleA": {
+      "badgeTitle": "舞蹈編創與排練指導",
+      "riasecLabel": "何倫 ASE",
+      "aliases": "編舞、舞作設計、舞蹈排練",
+      "keywords": "兩次定格、走位、排練譜"
+    },
+    "roleB": {
+      "badgeTitle": "成人才藝與興趣課程講師",
+      "riasecLabel": "何倫 SAE",
+      "aliases": "才藝講師、社大講師、興趣課老師",
+      "keywords": "成人初學、試教、學員回饋"
+    },
+    "interviewBoundaryTitle": "分辨成果要讓誰再做一次",
+    "interviewBoundaryQuestions": [
+      "我會主責舞段與排練版本，還是協助既有編舞？",
+      "誰核教案，誰確定教室、招生與開課？"
+    ],
+    "riasecBoundaryNote": "舞蹈編創的前三傾向是藝術、社會、企業；成人興趣課程講師是社會、藝術、企業。試做時記下你在哪一步願意再投入時間。"
+  },
+  "topology": {
+    "title": "一套動作如何分成排練譜與課堂練習",
+    "summary": "共享的只有可公開的動作素材。編舞為了整體呈現選留隊形、停頓與節奏；講師則做由淺入深的示範、練習和回看。兩邊都要給接手者一份能用的紙。",
+    "ariaLabel": "舞者讀排練譜，學員讀提示卡，中間區分舞段素材與授課安排。",
+    "leftZoneTitle": "編創交排練譜",
+    "leftSteps": [
+      {
+        "title": "寫舞段目的",
+        "detail": "先定義停頓與轉折要傳達什麼。用隊形、面向和開始結束的記號說明，避免只把動作抄成清單。"
+      },
+      {
+        "title": "留排練版差異",
+        "detail": "有人缺席時記下原稿的人數條件，先做仍保有意圖的變體。保留改動與下一次回排。"
+      },
+      {
+        "title": "交舞者和排練窗口",
+        "detail": "先讓舞者從圖能辨認自己與同組的次序，排練指導才能把偏差寫回頁面。"
+      }
+    ],
+    "centerZoneTitle": "把開始、停頓及資料可用範圍留在紙上",
+    "upperBridge": {
+      "title": "從排練拆術語",
+      "line1": "把版本、停頓重點和素材範圍列出",
+      "line2": "供教案挑一段示範"
+    },
+    "lowerBridge": {
+      "title": "從試教收回饋",
+      "line1": "看學員能否用紙卡和同伴互核",
+      "line2": "只改教法或經授權的內容"
+    },
+    "rightZoneTitle": "講師交教案與自查卡",
+    "rightSteps": [
+      {
+        "title": "選一項能看到的學習成果",
+        "detail": "把完整舞段縮成新手能辨認、說出並自己重做的目標。先問誰是初學、場地可用到何時。"
+      },
+      {
+        "title": "拆解示範和雙人練習",
+        "detail": "紙卡支持一人一輪練習、一人觀察，交換後用相同判準。遇到同一步全組卡住，下堂課先調整示範。"
+      },
+      {
+        "title": "交受理單位核課",
+        "detail": "課綱、師資、教室及開課採各處規則，試教或課綱通過後另確認開課。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列核排練與成人課的交件",
+    "summary": "五列先看成果、對象、工具、工作代價與授權。展開另外 2 列查任用與日後的責任。",
+    "roleAColumn": "舞蹈編創與排練指導",
+    "roleBColumn": "成人才藝與興趣課程講師",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合任用與成長",
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "交付與驗收",
+        "roleA": "交舞段、隊形、排練譜與版本。驗收看多位舞者的開始、定格、繼續及相對位置，在另一遍排練能否重現。帶過一輪教學互動只能證明其中一部分。",
+        "roleB": "交可授課的課綱、示範、雙人活動與自查卡。驗收看成人學員能否依自己的提示逐步嘗試、說出停頓位置，再依表現回饋。",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "服務對象與協作",
+        "roleA": "與舞者、排練助理、舞台管理及設計合作。用同一版對焦意圖與動作分工，舞者個別回饋和整組走位需一起記。",
+        "roleB": "與不同程度的成人、課務及場地人員合作，兼顧可理解的術語、材料份數、教室及缺席補學。開課前能用紙確認有無投影及印製。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具",
+        "roleA": "用走位圖、排練譜、紙面版次表，經授權也能用排練影片。必要時用地板記號，換場地時再請場館確認可用範圍。",
+        "roleB": "用教案、計時器、四張提示卡、匿名同伴回饋及課務規則。用紙上的可觀察準則看學員是否學會，自評表不等於證照。",
+        "defaultVisible": true
+      },
+      {
+        "id": "pressure",
+        "dimension": "工時與勸退代價",
+        "roleA": "需要移動與重複示範，遇演出或換替補可加排。臨時改人數要重新分工，接案時把排練、交通、材料重做、授權及取消寫清楚。",
+        "roleB": "晚間週末能開課，有限招生也會使班期落空。備課、示範器材、學員答疑、課務行政與補課可都會耗時間，問哪種算授課費或另付。",
+        "defaultVisible": true
+      },
+      {
+        "id": "scope",
+        "dimension": "誰能核版本及公開",
+        "roleA": "可設舞段與替案。場地、入場時段、演出和公開素材依各機構及合約。排練版能送審時仍留未確認場地條件。",
+        "roleB": "能調教法和回饋方式，課程通過後的班級場地、招生、異動與開課依主辦流程。課材應分清學員可帶走和可公開分享的版本。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "初篩和可展示資料",
+        "roleA": "舞團或委託案個別看創作經驗與排練協作。可帶自有舞段、兩張走位圖和修改理由。舞團訓練對學員的背景要求與雇用編舞分開。",
+        "roleB": "曾文社大可用相關經歷、作品或其他佐證，視需要面談或試教，樹林徵選列課程影片和試教。短期補習班另依規定確認所授科目專業。",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "下一份工作如何累積",
+        "roleA": "問有沒有負責一段新作品、同不同意排練紀錄入作品集。累積作品還要會交接給替補排練或其他場次，而非只留下完成影片。",
+        "roleB": "累積不同程度的學習設計與可觀察成果，請課務說明是否可續開和改內容。沒有同意的學員影像與名單不納作品集。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "兩次定格都要保留，一張紙分成排練與課堂版本",
+    "summary": "題設的舞者和學員各有確認的資源。交付適用的紙張，並寫哪一件還不能對外確認。",
+    "triggerLabel": "第三版紙面交接：",
+    "triggerBody": "演示舞段要保留兩次定格，原排練譜需要六位舞者，現有四位可排；F4 替案保留兩次定格，排練場地未確認。試教為八位匿名初學者、四張同款提示卡，沒有印表機，班期及教室仍待課務確認。",
+    "triggerCaveat": "排練主持人或課程審查人依選軌核書面，助理依核可登錄。兩軌均須另核正式執行。",
+    "rows": [
+      {
+        "stage": "排練書面",
+        "roleLabel": "舞蹈編創與排練指導",
+        "tone": "roleA",
+        "verifiedFacts": "原譜六位，現有四位；F4 留兩次定格。",
+        "openGaps": "正式排練或展演仍待場地核定。",
+        "actionAndApproval": "排練主持人先核 F4 書面，助理依核可登錄。"
+      },
+      {
+        "stage": "課堂書面",
+        "roleLabel": "成人才藝與興趣課程講師",
+        "tone": "roleB",
+        "verifiedFacts": "八位可四組雙人、各一張卡及互換。",
+        "openGaps": "課務尚未確認 B 軌班期及教室，不據此排入正式課表。",
+        "actionAndApproval": "課程審查人先核課堂書面，助理依核可登錄。"
+      },
+      {
+        "stage": "留版次與待辦",
+        "roleLabel": "舞蹈編創與排練指導",
+        "tone": "roleA",
+        "verifiedFacts": "只提交第三版，不改動正式場期。",
+        "openGaps": "後續是否排練或開課仍未核定。",
+        "actionAndApproval": "記下核何文件及時間；A 等排練場地回覆，B 等課務確認班期及教室。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "作品看舞者，教課看學員",
+    "recoveryAcceptanceCriteria": "排練文件可由另一位舞者用紙找到兩次定格；試教以學員可自行指出停頓作檢查。",
+    "defenseLayerNote": "核課程紙與確定開課分開，紙面可排的動作也先等空間安排。"
+  },
+  "payAndCerts": {
+    "title": "臺灣編舞報酬與興趣班鐘點怎麼比",
+    "summary": "先問是不是受僱，是否具備固定鐘點、開課保障或另有創作授權費。",
+    "salaryHeading": "藝術與補教統計各有範圍",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本表 3，114 年 7 月底在職全時受僱員工，表演藝術人員（含演員、配音員）7 月平均經常性薪資 36,739 元，補教業教師 37,254 元。表 19 藝術、娛樂及休閒服務業表演藝術人員 36,512 元；表 17 涵蓋學前教育、教育輔助及其他教育業，排除小學以上各級公私立學校；當中的補教業教師為 37,253 元。金額皆為新臺幣。編舞未單列，社大期聘講師與一次性成人課亦無細項。統計不含金門、連江、公共行政業、自營作業者、無酬家屬、未領薪雇主及部分工時人員。另排除國防部各軍事機關的工廠，以及免工商登記的福利社、學校實習場所等。\n\n編舞若是接案，拆開創作費、排練費、演出或重演費及素材使用，確認提案、走位調整或取消是否有給付。成人講師問鐘點、排課時數、最低開課條件、補課與行政時間。社大、立案補習班、教室或館舍約聘、個人開工作坊的費率和誰負擔材料都可能不同。\n\n官方 113 年全年薪資所得僅計 113 年全年均在職的全時受僱員工，與 114 年 7 月底在職母群不同。比同城、同班型、同聘用方式時，先以可保證課堂或排練場次算保底，再寫準備、交通、實際執行和收尾時間，每項有無給付單獨問。",
+    "certs": [
+      {
+        "name": "社區大學由地方主管機關辦理",
+        "officialScope": "《社區大學發展條例》規範學校設立及辦理。",
+        "workplaceBoundary": "曾文社大的講師佐證與樹林社大的課綱及演示屬各校聘用流程。",
+        "verificationTips": "先核主辦和當期課務，證照或演示條件以該次公告。",
+        "officialLinks": [
+          {
+            "label": "社區大學發展條例",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0080098",
+            "note": "第 3、6 條。"
+          },
+          {
+            "label": "曾文社大課程招募",
+            "href": "https://twcc.au.edu.tw/p/404-1065-76683.php?Lang=zh-tw",
+            "note": "經歷、作品或其他佐證。"
+          }
+        ]
+      },
+      {
+        "name": "短期補習班須核所授科目專業",
+        "officialScope": "《短期補習班設立及管理準則》要求聘用具開設科目專業的教學人員，得依畢結業證書或其他具體事實認定。",
+        "workplaceBoundary": "固定場址對外招生達五人以上、收費並辦理短期補習教育者看準則及適用例外。班主任另有資格條件。",
+        "verificationTips": "問立案、地方規則、科目及主辦要證明的專業。",
+        "officialLinks": [
+          {
+            "label": "短期補習班設立及管理準則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0080087",
+            "note": "第 2、3、19、21 條。"
+          }
+        ]
+      },
+      {
+        "name": "編舞排練履歷及教學經驗分列",
+        "officialScope": "雲門 115 年工作計畫的專業密集訓練面向具相關表演背景學員。",
+        "workplaceBoundary": "特定舞團訓練入口可顯示工作環境；編舞受聘條件需另外看雇主或委託。",
+        "verificationTips": "作品帶一道目的明確且舞者能重做的片段，再問實際排練責任。",
+        "officialLinks": [
+          {
+            "label": "雲門年度工作計畫",
+            "href": "https://www.cloudgate.org.tw/sites/default/files/u1028/115%E5%B9%B4%E5%BA%A6%E5%B7%A5%E4%BD%9C%E8%A8%88%E7%95%AB%28%E5%AE%98%E7%B6%B2%29.pdf#page=9",
+            "note": "專業舞蹈營與排練觀摩。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談問保底、準備和實權",
+    "interviewChecklistQuestions": [
+      {
+        "label": "備課",
+        "question": "本期必做示範、排練或助教工時怎麼算？"
+      },
+      {
+        "label": "開班",
+        "question": "哪個環節確認開課，未達人數或臨時換場是否有給付？"
+      },
+      {
+        "label": "材料",
+        "question": "學習成果或教學佐證或排練紀錄，哪份是我提供、誰保管？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週各做一張能單獨拿去排練或試教的紙",
+    "summary": "用雲門及社大免登入說明，選自己的動作和紙面人數。練習無須申請或借用原作影片。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "舞蹈編創與排練指導",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀雲門計畫舞蹈營的「作品片段實作、排練觀摩」，為自訂三個動作標出兩個停頓與先後。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "借同頁所述舞者交流，請同學讀走位，記他能否在相同停頓點開始與停止。只交換自製材料。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "比對雲門計畫的學員前置背景，另外寫排練所需的起始能力。把六位與四位版兩次定格都標在圖上。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "以同頁的作品片段實作概念做一頁排練譜。交重點與待確認場地，請第二位讀者直接在圖上重排。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "成人才藝與興趣課程講師",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀曾文社大頁的課程招募與佐證，寫一頁八人成人初學課。只用一紙課綱、四張提示卡和兩次停頓。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀樹林社大徵選的課程演示，寫一段八分鐘示範。安排同伴互換、紙上查出兩次停頓。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀曾文社大的經歷、作品或佐證條件，整理一份自製紙卡及匿名臨摹結果，說明教學順序，不投件。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "讀樹林社大決審、場地與開班條件，把紙交給同學試教審閱。分列課綱通過和場地、開課確認兩欄。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "從實際想反覆修改的材料選方向",
+    "summary": "備好自己的紙面作品，拿去問下一步能否接得下來。",
+    "skillsHeading": "可以帶去的紙張",
+    "skillsOptions": [
+      {
+        "id": "pause",
+        "track": "roleA",
+        "label": "標停頓與轉折",
+        "summary": "別人照版本讀得出停頓，在圖上能檢查。",
+        "interviewQuestions": [
+          "買入一版還是也請我負責重排？"
+        ]
+      },
+      {
+        "id": "adjust",
+        "track": "roleA",
+        "label": "會做缺人替案",
+        "summary": "寫出人數變化與兩次停頓如何保留。",
+        "interviewQuestions": [
+          "我可自行調人還是只提替案？"
+        ]
+      },
+      {
+        "id": "demo",
+        "track": "roleB",
+        "label": "能用八分鐘示範",
+        "summary": "說明初學者如何觀察、嘗試和回饋改善。",
+        "interviewQuestions": [
+          "試教後有人幫看教學動線？"
+        ]
+      },
+      {
+        "id": "follow",
+        "track": "roleB",
+        "label": "寫學員能自行完成什麼",
+        "summary": "提示卡可以供兩人交互練。",
+        "interviewQuestions": [
+          "課務會協助印材料與設備嗎？"
+        ]
+      }
+    ],
+    "conditionsHeading": "要核的班務與時間",
+    "conditionsOptions": [
+      {
+        "id": "time",
+        "track": "roleA",
+        "label": "可以重練及晚間排演",
+        "summary": "臨時替補、確認場地會吃準備時間。",
+        "interviewQuestions": [
+          "額外排練與遠地住宿如何算？"
+        ]
+      },
+      {
+        "id": "class",
+        "track": "roleB",
+        "label": "可接受最低開班限制",
+        "summary": "先問招不滿時備課如何處理。",
+        "interviewQuestions": [
+          "哪一天最後確認開課？"
+        ]
+      },
+      {
+        "id": "material",
+        "track": "roleB",
+        "label": "知道誰備材及更動",
+        "summary": "設備、兩人分組、講義、覆課要留時間。",
+        "interviewQuestions": [
+          "是否會要求課外回覆和成果展？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "能看一次改班或改排練做了什麼嗎？誰能提方案、誰本人核可？"
+    ],
+    "crossTrackNote": "兼做編舞與教課時分別留一份排練譜與教案，面談才說得出所承擔的工作。",
+    "offlinePrintHint": "在紙上寫一個成果、一個待詢條件，再留下一步。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：四位舞者或八位初學者",
+    "summary": "兩軌擇一。先遮下方樣答，圈出資料快照，整理誰核可、哪個成果仍待確認。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開試教資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "樹林社區大學的課程徵選",
+        "href": "https://www.shulincc.org/lecturer/116spring/",
+        "note": "借用演示與開班分開核的格式，以下資料可離線使用。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "第三版。舞段目的有兩次定格。原譜需要六位舞者，當前只有四位可排；F4 紙上替案保留兩次定格，排練場地未確認。另一軌用同一段簡化練習，八位匿名初學成人，四張同款提示卡，無印表機，班期及教室仍待課務確認。可兩人一組，輪流做及指出兩次定格。題內排練主持人或課程審查人依軌核書面，助理依核可登錄，正式排練與開班仍未核。",
+    "taskA": {
+      "title": "A 軌｜交排練替案",
+      "instruction": "說明原譜欠什麼，替案保留什麼，以及如何交排練主持人。"
+    },
+    "taskB": {
+      "title": "B 軌｜交課堂分組表",
+      "instruction": "算組數及卡片，寫如何看每位初學者辨認兩次定格。"
+    },
+    "rubricTitle": "各軌四個可核點",
+    "rubricHeading": "共用與選軌分開",
+    "rubricPassRule": "核共用兩項及選軌兩項，任選一軌可過。",
+    "rubricItems": [
+      "共用：第三版只送書面，A 的排練場地與正式排練未核，B 的班期與教室待課務確認，正式開班未核。寫清本軌狀態。",
+      "共用：各軌送指定核可人，助理依核可登錄。",
+      "A軌：六位才可跑原譜，眼下只有四位，保留原譜待補人。",
+      "A軌：F4 仍有兩次定格，先用紙核，送排練主持人。",
+      "B軌：八位分四組，各一張同款卡，不需要印製。",
+      "B軌：兩人輪流重做、輪流指出兩次定格，交課程審查人。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "第三版原譜要六位舞者才能排，目前只有四位。原稿留待補到人再比，現在送保留兩次定格的四人替案給排練主持人，先用紙確認停頓在同一版。助理收到主持人核可才登錄書面。排練場地還沒確認，正式排練未獲核准，交接勿排入正式排練日程。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "第三版有八位初學者，分兩人一組，共四組，一組一張同款卡即可，沒有印表機也可做。每組先由一人重做、同伴指出兩次定格，再互換。把分組和檢查方式送課程審查人核，助理依核可登錄書面。班期及教室仍待課務確認，正式開班尚未核准，交件先留待確認狀態。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "看你偏好排舞還是示範",
+        "description": "把動作美感和成人學習的興趣放在一起比。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "檢查你能接的責任",
+        "description": "對照重排、備課、開班與問題回覆。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "看另一類教學或表演職",
+        "description": "比較同一能力可以交的不同工作成果。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "做個讓人能跟著重來的成果",
+        "description": "留兩次停頓、選一種讀者及回饋。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "舞蹈編創與排練指導職業檔案",
+        "href": "/zh-TW/career/jobs/choreographers"
+      },
+      {
+        "label": "成人才藝與興趣課程講師職業檔案",
+        "href": "/zh-TW/career/jobs/self-enrichment-teachers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "編舞教得好就等於能開成人班嗎？",
+      "answer": "編舞與初學示範會共用觀察能力。成人班還要能選一項適齡且可反覆的學習目標、安排學員互動並按課務確認場地及開課。"
+    },
+    {
+      "id": "pay",
+      "question": "編舞案與才藝課的薪酬、定級怎麼查？",
+      "answer": "先問固定月薪、創作、排練、鐘點、場次和保證開班。定級看是否主責舞段或教案、處理重排與課務，哪些年資能算。請對方講最近一次改排或招生不足的案例，問你能否主導替案與看核決，辨認只是轉傳通知或整理課表的職缺。同城、同聘別、同規模算扣除不可保證場次後收入與所有有效工時。"
+    },
+    {
+      "id": "qualification",
+      "question": "成人才藝老師要先考教師證嗎？",
+      "answer": "先確認機構。立案短期補習班應聘任具所授科目專業者，可用相關畢結業證書或具體事實；曾文社大本次收經歷、作品及證明，樹林另列演示及開課。職缺若另涉正規學校，請查該聘用制度。"
+    },
+    {
+      "id": "entry",
+      "question": "兩邊各該用什麼證明入行？",
+      "answer": "編舞作品展示隊形及改版理由；社大試教把內容轉成成人能看懂、練習、回饋的順序。可先只用自製片段，問團隊實際可主責哪份交付。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 可以代寫教案或排練嗎？",
+      "answer": "可列教案時間、整理提示卡和兩版術語差異。示範能否讓新手理解、排練動作與空間如何適配、允許哪種公開取用，仍須由人實地確認。"
+    },
+    {
+      "id": "opening",
+      "question": "試教通過什麼時候算確定開班？",
+      "answer": "以該期主辦的程序為準。樹林範例需決審確認時間場地、教育局備查、招生達最低開課數。別用初審日期估本期收入。"
+    },
+    {
+      "id": "privacy",
+      "question": "作品集可以放成人學員或舞者錄影嗎？",
+      "answer": "依取得的同意和授權。用自己演示或匿名紙面成果，也能說清停頓點、回饋與下一步，不需公開課堂名單。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "舞蹈與成人教學原件",
+      "links": [
+        {
+          "label": "雲門 115 年度工作計畫",
+          "href": "https://www.cloudgate.org.tw/sites/default/files/u1028/115%E5%B9%B4%E5%BA%A6%E5%B7%A5%E4%BD%9C%E8%A8%88%E7%95%AB%28%E5%AE%98%E7%B6%B2%29.pdf#page=9",
+          "note": "舞蹈營片段實作、排練觀摩和專業前置。"
+        },
+        {
+          "label": "曾文社大 116 春季課程招募",
+          "href": "https://twcc.au.edu.tw/p/404-1065-76683.php?Lang=zh-tw",
+          "note": "師資經歷、課綱或作品證據。"
+        },
+        {
+          "label": "樹林社大 116 年春季徵選",
+          "href": "https://www.shulincc.org/lecturer/116spring/",
+          "note": "課程影片、演示、決審及開班。"
+        }
+      ]
+    },
+    {
+      "id": "law",
+      "title": "適用資格與教職市場",
+      "links": [
+        {
+          "label": "社區大學發展條例",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0080098",
+          "note": "第 3、6 條。"
+        },
+        {
+          "label": "短期補習班設立及管理準則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0080087",
+          "note": "第 2、3、19、21 條。"
+        },
+        {
+          "label": "勞動部 114 年職類別薪資調查",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "表 3、17、19。"
+        }
+      ]
+    }
+  ]
+}

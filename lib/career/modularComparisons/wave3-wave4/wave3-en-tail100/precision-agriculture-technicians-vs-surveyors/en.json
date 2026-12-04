@@ -1,0 +1,600 @@
+{
+  "hero": {
+    "directAnswer": "A farm crew needs an access map, and a nearby line appears in the parcel index without its recorded source. The precision agriculture technician checks whether GPS and field-layer records support an internal route map. A surveyor assembles measurements, elevations and records for the particular surveying assignment, including a licensed review of boundary evidence where required. Choose the technician role if you want to support farm operations through georeferenced data, equipment records and maps. Choose surveying if you want to translate precise measurements and records into accountable survey work for a property, engineering or construction team.",
+    "roleA": {
+      "badgeTitle": "Precision Agriculture Technician",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Precision Farming Technician, Precision Agriculture Technician",
+      "keywords": "GIS layers, mapped routes, agricultural equipment records"
+    },
+    "roleB": {
+      "badgeTitle": "Surveyor",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Land Surveyor, Professional Land Surveyor",
+      "keywords": "Recorded plats, boundary evidence, survey deliverables"
+    },
+    "interviewBoundaryTitle": "Ask to see the actual handoff",
+    "interviewBoundaryQuestions": [
+      "What label or source field would I be responsible for on my first map?",
+      "Which final drawing or report needs an authorized reviewer, and how would my work reach that person?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe work interests. Compare these with job responsibilities, supervision, and the formal requirements for the work you want to do."
+  },
+  "topology": {
+    "title": "Follow a line from source to signature",
+    "summary": "Read across the middle when the same drawing is about to acquire a different audience. Each role preserves the line’s source while answering a different question.",
+    "ariaLabel": "Operations mapping and boundary evidence review",
+    "leftZoneTitle": "Operations layer",
+    "leftSteps": [
+      {
+        "title": "Inventory the file",
+        "detail": "Keep the route export, date, source and coordinate reference system together. If the route came from a different file than the parcel index, give each line its own source in the legend."
+      },
+      {
+        "title": "Define the audience",
+        "detail": "Check whether planners need an internal way to discuss access or permission to cross. Ask the requestor to identify the actual decision before sending the export downstream."
+      },
+      {
+        "title": "Send a bounded export",
+        "detail": "Pass the prepared map and its revision note to the mapping lead. Mark index geometry as approximate and hold any claim that would exceed the approved operational purpose."
+      }
+    ],
+    "centerZoneTitle": "Two questions about a line",
+    "upperBridge": {
+      "title": "Is the map readable?",
+      "line1": "Two layers may overlay cleanly after display settings are applied.",
+      "line2": "Name their individual sources and the coordinate systems they describe."
+    },
+    "lowerBridge": {
+      "title": "Can the line support a boundary claim?",
+      "line1": "The answer depends on the record and the applicable surveying scope.",
+      "line2": "A licensed surveyor evaluates the evidence, including material the map omits."
+    },
+    "rightZoneTitle": "Boundary evidence",
+    "rightSteps": [
+      {
+        "title": "Build a source register",
+        "detail": "Separate a recorded plat citation from an actual copy. Record a deed reference with its source and date so a reviewer can find the same evidence independently."
+      },
+      {
+        "title": "Record conflicts and gaps",
+        "detail": "Describe apparent differences as observations. Ask whether the records cover the same parcel and purpose and leave unresolved alternatives visible for the responsible surveyor."
+      },
+      {
+        "title": "Hand off for disposition",
+        "detail": "The responsible surveyor determines what the evidence supports and what else is needed. Archive the record references and decision so later readers can see how the conclusion was reached."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences in the work",
+    "summary": "The visible rows compare work products and supervision. Expand for travel and schedule, data failures and progression.",
+    "roleAColumn": "Precision Agriculture Technician",
+    "roleBColumn": "Surveyor",
+    "expandButtonLabel": "Show 3 rows: Travel and schedule, Data failures, Progression",
+    "collapseButtonLabel": "Hide 3 rows: Travel and schedule, Data failures, Progression",
+    "rows": [
+      {
+        "id": "core-deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "A field map, equipment or yield-data handoff, or GIS layer that can support a farm operation. The owner needs verified input dates, observed coverage and limits of the intended use.",
+        "roleB": "An accountable survey deliverable such as measured site or elevation data, a survey drawing, or documented points for an engineering or construction assignment. Boundary work additionally depends on appropriate record evidence and professional responsibility.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools-at-work",
+        "dimension": "Tools at work",
+        "roleA": "GPS or GNSS guidance, yield-monitor records, sensor data, imagery and GIS. Work combines equipment context with careful inventory of georeferenced field layers and their intended uses.",
+        "roleB": "Survey-grade GNSS, total stations, levels, CAD and survey records. The role combines measurement evidence with deeds, plats or project reference files according to the assignment and its authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "decision-owner",
+        "dimension": "Decision owner",
+        "roleA": "The mapping lead approves a planning release under the employer’s workflow. The technician documents scope, checks attributes and flags cases that need professional review.",
+        "roleB": "A surveyor authorized for that jurisdiction takes responsibility for professional decisions. Assistants assemble evidence and make corrections within assigned supervision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "what-makes-a-mistake-expensive",
+        "dimension": "What makes a mistake expensive",
+        "roleA": "An old exported map can reach several work teams, and each may keep a local copy. The repair includes finding recipients and replacing the file as well as fixing the layer.",
+        "roleB": "A line that clients treat as an established boundary can affect a project well after handoff. Expect to explain source conflicts carefully and preserve the review trail.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry-evidence",
+        "dimension": "Entry evidence",
+        "roleA": "An employer can review a sample map with source names, units, version and one well-bounded caveat. Show what changed after review and how downstream staff were informed.",
+        "roleB": "Bring a source inventory or annotated draft clearly identified as supervised work. Ask the employer whether it offers hours and the experience that the applicable state board accepts.",
+        "defaultVisible": true
+      },
+      {
+        "id": "travel-and-schedule",
+        "dimension": "Travel and schedule",
+        "roleA": "At a grower, dealer or agricultural service firm, busy seasons can compress review windows. Confirm which weeks involve travel and who handles late tickets.",
+        "roleB": "A firm can divide time among field crews, records research and drafting. A schedule may change with access, records retrieval or a client’s deliverable date.",
+        "defaultVisible": false
+      },
+      {
+        "id": "data-failures",
+        "dimension": "Data failures",
+        "roleA": "A valid-looking route can lose a layer, use the wrong version or carry a misleading label. Track the missing evidence without hiding the layer’s planning value.",
+        "roleB": "A searchable index may omit a source page or link an older revision. Record the gap and ask the responsible reviewer which decision depends on resolving it.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Progression",
+        "roleA": "A stronger next assignment may include ownership of release checks across several jobs and responsibility for explaining maps to operators.",
+        "roleB": "A stronger next assignment can mean more involved boundary evidence review under supervision. Independent practice depends on applicable qualifications and authority.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The route is visible. The plat is missing.",
+    "summary": "An internal planning map is forwarded with its original legend cropped off. A colleague asks whether the line marks somebody’s property.",
+    "triggerLabel": "Missing source note: ",
+    "triggerBody": "The map still displays the operating route and the approximate index. The archived copy identifies them separately, but the image that reached the crew puts both under a single boundary label.",
+    "triggerCaveat": "This desk example describes document control. A graphic offset cannot establish a property line, a right of access or permission.",
+    "rows": [
+      {
+        "stage": "Recover the record",
+        "roleLabel": "Precision Agriculture Technician",
+        "tone": "roleA",
+        "verifiedFacts": "The ticket has the full export and shows which map label was removed from the screenshot.",
+        "openGaps": "It is unclear which downstream users kept the cropped image or used it in a decision.",
+        "actionAndApproval": "Ask the distribution owner for the recipients and attach the archived export to the correction ticket."
+      },
+      {
+        "stage": "Scope the evidence",
+        "roleLabel": "Surveyor",
+        "tone": "roleB",
+        "verifiedFacts": "The map’s index cites a recorded plat number and names the records office.",
+        "openGaps": "The actual plat page is absent. The cadastral layer’s alignment does not establish what a survey would conclude.",
+        "actionAndApproval": "Put the unverified interpretation on hold. Assign the retrieval to records staff and preserve the original label and version for review."
+      },
+      {
+        "stage": "Communicate the replacement",
+        "roleLabel": "Precision Agriculture Technician",
+        "tone": "roleA",
+        "verifiedFacts": "The revised export includes a full legend and lists the superseded image.",
+        "openGaps": "Recipients still need to confirm they are using the corrected item.",
+        "actionAndApproval": "Ask the mapping lead to confirm an internal planning release and retain a distribution note."
+      },
+      {
+        "stage": "Review the professional question",
+        "roleLabel": "Surveyor",
+        "tone": "roleB",
+        "verifiedFacts": "The survey team has a record of what was available and when the request came in.",
+        "openGaps": "The responsible surveyor must determine whether more documents or work are needed for this client’s request.",
+        "actionAndApproval": "Record the disposition and keep professional sign-off with the authorized role."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Evidence that the correction reached its audience",
+    "recoveryAcceptanceCriteria": [
+      "A recipient can identify the current export and independently locate the relevant legend.",
+      "The open plat request and its owner are visible to the survey team.",
+      "The handoff identifies both the person who can approve internal use and the person who can approve any professional boundary conclusion."
+    ],
+    "defenseLayerNote": "Map release does not resolve the separate boundary question. Keep the file history so a new teammate can tell what the planning group actually received."
+  },
+  "payAndCerts": {
+    "title": "Compare the wage categories and the authority behind each offer",
+    "summary": "Read the published BLS occupations, then inspect the day-to-day scope and schedule of an offer.",
+    "salaryHeading": "May 2025 U.S. national annual wages",
+    "salaryBody": "The 90th percentile for Agricultural Technicians, $76,480, is $1,040 above the Surveyors median, $75,440. The former is the published 19-4012 group, a broader wage reference for precision agriculture technicians. At P10, P25, median, P75 and P90 it reports $35,980, $40,950, $49,630, $63,630 and $76,480. Surveyors, the published 17-1022 group, reports $46,880, $58,170, $75,440, $98,130 and $125,590 in the same order. The two group medians differ by $25,810. Both are May 2025 U.S. annual OEWS straight-time gross wages for covered employees, excluding self-employment, overtime premiums and employer benefits.\n\nA national employee wage distribution mixes settings, labor markets and career stages. An agricultural dealer with regular visits, a cooperative mapping desk and an independent survey firm can demand different weekly schedules. Ask which counties or client sites you would cover, how seasonal travel is scheduled, how time is recorded and whether the job supports development toward a credential. The highest percentile in a broader category does not set a rate for any individual specialty or local employer.\n\nBuild an offer sheet using guaranteed cash and the pay dates. Separate seasonal hours, extra shifts, per diem and reimbursements from base pay. Include costs for travel, required clothing and any exams or preparation the employer leaves to you. Find out whether training hours are paid and who documents qualifying experience before assuming it will support a license application. If one employer promises travel pay, ask for the policy and a worked ordinary week. Build a five-year cash calendar for both paths. Enter tuition and fees paid after aid, actual loan payments, start dates and guaranteed paid hours. Put paid field training and unpaid study in different rows. Ask the employer who documents qualifying surveying experience and verify what the state board will count.",
+    "certs": [
+      {
+        "name": "Agricultural GIS and planning responsibilities",
+        "officialScope": "O*NET identifies uses of GIS, maps and farm data among precision agriculture technician tasks. These duties belong to the agricultural work record here.",
+        "workplaceBoundary": "Internal GIS map responsibility is distinct from a regulated determination of property lines. Read the advertised deliverable and audience before assessing whether a requirement applies.",
+        "verificationTips": "Request a typical layer package and ask who checks an export before release. Ask whether any task has a separate licensed sign-off.",
+        "officialLinks": [
+          {
+            "label": "O*NET Precision Agriculture Technicians",
+            "href": "https://www.onetonline.org/link/summary/19-4012.01"
+          },
+          {
+            "label": "USDA Farm Service Agency GIS fact sheet",
+            "href": "https://www.fsa.usda.gov/Internet/FSA_File/11_gis.pdf"
+          },
+          {
+            "label": "QGIS 3.44 documentation on coordinate reference systems",
+            "href": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_projections/working_with_projections.html"
+          }
+        ]
+      },
+      {
+        "name": "Professional land surveying",
+        "officialScope": "NCEES describes a common U.S. route with education, documented work experience and the FS and PS exams. States issue the license or registration and can require their own exam. California Business and Professions Code §§8725 and 8726(a)(3) cover licensure or statutory authorization and expressly include locating or retracing property boundaries. In Texas, Occupations Code §1071.002 defines professional surveying, including specified real-property boundary work, and §1071.251 addresses registration, licensure or certification and restrictions on offering or practicing.",
+        "workplaceBoundary": "Check the applicable state, the assignment and any statutory authorization or exception. In California a land surveyor-in-training certificate alone does not authorize practice or an offer of practice. In Texas the board explains how to apply for Registered Professional Land Surveyor status.",
+        "verificationTips": "Ask who is the designated professional reviewer, which tasks you can do under supervision, and who retains the signed deliverable. Verify the current credential with the issuing board.",
+        "officialLinks": [
+          {
+            "label": "California 2026 Professional Land Surveyors’ Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pls_act.pdf"
+          },
+          {
+            "label": "Texas Engineering and Land Surveying Practice Acts and Rules",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+          },
+          {
+            "label": "Texas board Registered Professional Land Surveyor application",
+            "href": "https://pels.texas.gov/rpls.htm"
+          },
+          {
+            "label": "California board land surveyor applicant information",
+            "href": "https://www.bpelsg.ca.gov/applicants/lsappintro.shtml"
+          },
+          {
+            "label": "NCEES Surveying licensure: education, experience and FS/PS",
+            "href": "https://ncees.org/licensure/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for the hiring team",
+    "interviewChecklistQuestions": [
+      {
+        "label": "What is the real workload?",
+        "question": "Could we review an anonymized export ticket or plat-research handoff from an ordinary week?"
+      },
+      {
+        "label": "What does growth mean here?",
+        "question": "Who decides my release scope and when would I take on more responsibility?"
+      },
+      {
+        "label": "How is this job paid?",
+        "question": "Which periods have overtime or travel and which hours would be recorded for training?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Pick a work sample you’d willingly revise",
+    "summary": "Compare two small handoffs. Keep the kind of revision you would like to handle after the easy part of the work is done.",
+    "skillsHeading": "Work to try",
+    "skillsOptions": [
+      {
+        "id": "describe-a-reliable-map-export",
+        "track": "roleA",
+        "label": "Describe a reliable map export",
+        "summary": "Write a three-line note that tells someone what file to use, where its layers came from and which interpretations are outside the intended use.",
+        "interviewQuestions": [
+          "What does a successful export let your team decide without following up?"
+        ]
+      },
+      {
+        "id": "organize-the-boundary-record",
+        "track": "roleB",
+        "label": "Organize the boundary record",
+        "summary": "Write a small source register that distinguishes a document cited by an index from a document actually reviewed. Identify who can close the open item.",
+        "interviewQuestions": [
+          "Which records would a new team member be expected to locate and compare under supervision?"
+        ]
+      },
+      {
+        "id": "trace-source-map-identity",
+        "track": "roleB",
+        "label": "Trace survey evidence to the source",
+        "summary": "Match an evidence record to its stated date, datum, assignment and reviewer. Keep parcel indexes separate from signed survey deliverables.",
+        "interviewQuestions": [
+          "Which document controls if a parcel graphic and a recorded plat disagree?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "confirm-the-seasonal-rhythm",
+        "track": "roleA",
+        "label": "Confirm the seasonal rhythm",
+        "summary": "Decide whether you would accept rapid revision periods, occasional travel and calls from users who have older exports.",
+        "interviewQuestions": [
+          "When does the team switch from scheduled file checks to handling incoming issues first?"
+        ]
+      },
+      {
+        "id": "check-the-training-arrangement",
+        "track": "roleB",
+        "label": "Check the training arrangement",
+        "summary": "Find out what portion of the work is records review, drafting or field assignment. Ask the manager how supervision and qualifying experience are documented.",
+        "interviewQuestions": [
+          "Who supervises the records work and checks which hours meet the state board’s rules?"
+        ]
+      },
+      {
+        "id": "check-field-calendar-and-file-review",
+        "track": "roleA",
+        "label": "Check field season and file review",
+        "summary": "Find out whether field coverage, travel or software review dominates in different seasons. Ask how hours vary when equipment work is delayed.",
+        "interviewQuestions": [
+          "How much of a busy week involves travel, equipment records and desk review?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      {
+        "label": "Ask for one ordinary day",
+        "question": "Who requests work, who reviews it and what record shows it is complete?"
+      },
+      {
+        "label": "Ask about a real correction",
+        "question": "What sends a job back for revision after the first reviewer receives it?"
+      }
+    ],
+    "crossTrackNote": "When you sample both roles, keep the hours and access to evidence equal. Compare how you handle an incomplete source, a visible discrepancy and a reviewer’s request for more detail.",
+    "offlinePrintHint": "Save your notes with the job title, firm, office and the date you verified each answer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with two lines and one missing record",
+    "summary": "Choose one track. Use a five-minute timer and the records as printed. Keep unavailable evidence open. Return a paper handoff for the named reviewer.",
+    "publicLinks": [
+      {
+        "label": "QGIS 3.44 documentation on coordinate reference systems",
+        "href": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_projections/working_with_projections.html"
+      },
+      {
+        "label": "USDA Farm Service Agency GIS fact sheet",
+        "href": "https://www.fsa.usda.gov/Internet/FSA_File/11_gis.pdf"
+      },
+      {
+        "label": "California 2026 Professional Land Surveyors’ Act",
+        "href": "https://www.bpelsg.ca.gov/laws/pls_act.pdf"
+      },
+      {
+        "label": "Texas Engineering and Land Surveying Practice Acts and Rules",
+        "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+      }
+    ],
+    "factSummary": "Common: S62 cutoff is 11:35. Operations export R2 shows a route at east coordinate 84 synthetic meters in grid G1. Cadastral index I2 shows an approximate line at 87 in G1 and cites recorded plat P7. The actual P7 page and any current boundary approval are missing. Note U1 gives 85 in grid G2 and includes no transformation. Mapping lead Dana approves a limited internal export. Licensed surveyor Jordan decides boundary disposition. Records custodian Alex retrieves P7. No one has approved crossing or given property permission.",
+    "taskA": {
+      "title": "Write an export note",
+      "instruction": "Write an export note for Dana to review by 11:35. Identify what R2, I2 and U1 represent. Compute the G1 display difference and state why the G2 note and missing P7 stay open. Add a clear legend for internal planning and identify Alex’s and Jordan’s next moves before anything goes out with a boundary label."
+    },
+    "taskB": {
+      "title": "Write an evidence register",
+      "instruction": "Write a brief evidence register for Jordan to review by 11:35. Account for R2, I2, P7 and U1. Include the G1 display difference and a reason to keep it separate from a boundary conclusion. Identify which document Alex must return. State who handles an internal map release and who decides whether the professional question can close."
+    },
+    "rubricTitle": "Score both handoffs against the same record",
+    "rubricPassRule": "Pass at 4/4 on your selected track: all three Common items plus its track item. Include the unresolved boundary and authority limit.",
+    "rubricItems": [
+      "Common: Include the 11:35 cutoff, both grids and the three-meter G1 display difference. Exclude U1 from that comparison.",
+      "Common: Keep the actual P7 page and boundary approval unresolved.",
+      "Common: Assign Dana, Alex and Jordan their actual responsibility without implying crossing approval.",
+      "Track A: Write a usable R2 and I2 legend for Dana.",
+      "Track B: Provide a traceable R2, I2, P7 and U1 evidence register for Jordan."
+    ],
+    "sampleAnswerA": "S62, Dana review by 11:35. Label R2 internal operations route and I2 approximate cadastral index. R2 is at 84 and I2 at 87 in G1, a three-meter display difference only. U1 is at 85 in G2 with no transformation. The actual P7 page and any current boundary approval are missing. Dana can approve a limited internal export. Alex retrieves P7 and Jordan decides the boundary disposition. Keep permission to cross unresolved and omit any boundary claim.",
+    "sampleAnswerB": "S62, Jordan review by 11:35. R2 shows operations routing at 84 in G1 and I2 is an approximate index at 87 in G1 citing P7. Three meters describes the display only. The actual P7 page and current boundary approval are missing. U1 lists 85 in G2 without a transformation. Alex retrieves P7. Dana may approve the limited internal export. Jordan decides the boundary disposition. The file carries no crossing approval or property permission.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day paper portfolio",
+    "title": "Four weeks to test the handoff",
+    "summary": "Use only the named public sections and the printed synthetic inputs. Keep each draft with its acceptance check.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Agricultural mapping portfolio",
+        "badge": "Track A",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create a glossary from the USDA FSA GIS fact sheet overview. Define one map display layer, one underlying source and one intended program use. Accept it when each example is tied to an exact page."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use QGIS chapter 6, Layer Coordinate Reference Systems and Project Coordinate Reference Systems. Build a two-column checklist identifying the two settings and one question that would catch someone confusing them. Accept it when a reader can select the field to verify for either case."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a one-page audience decision for these inputs: crop summary file C0 has a marked October refresh, internal planning audience, and a source citation. PDF C1 is an older public image with no version. Accept when the choice of file, recipient and reason can be repeated by another reader."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a revision advisory. File J9 version 2 replaces version 1 after a source label is restored. Send to Lee and Ari on paper, with editor Sam as owner. Accept only if recipients know the replaced file and how to confirm they switched."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Boundary documentation portfolio",
+        "badge": "Track B",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read California §§8725 and 8726(a)(3). Deliver a state scope card citing the exact subsections and one example of a task that falls inside. Accept when a reviewer can locate both references without searching other sources."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read Texas §§1071.002 and 1071.251. Write a review routing chart for these printed roles: Noor is a registered professional land surveyor, Kim is a records assistant, and Jules is the client. Accept when the chart distinguishes the supporting records work from the question of authorized practice."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Reconcile the following paper index: deed D81 cites Map A44, map register A44 is complete, index A45 is for an adjacent tract. Draft a retrieval log. Accept when A45 is labeled separately, no unsupported conflict is asserted, and an independent reader can reproduce the comparison."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California Act § 8764 on PDF page 18. Use this mock index: survey date listed as May 7, scale listed as 1:1,000, basis of bearings absent. Submit a three-row release checklist showing which fields are present, which needs checking and the statutory citation. The training file gives no actual property record."
+          }
+        ]
+      }
+    ]
+  },
+  "pairId": "precision-agriculture-technicians-vs-surveyors",
+  "locale": "en",
+  "title": "Precision Agriculture Technician vs. Surveyor: Who Can Stand Behind the Line?",
+  "description": "Compare who releases a farm operations map and who evaluates property-boundary evidence, with May 2025 U.S. wages and a five-minute desk exercise.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "tools": {
+    "title": "Choose the tool for your next decision",
+    "summary": "Pick the action that fits where you are in the search.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Compare your interest in preparing a usable map with checking what supports its lines.",
+        "purposeHint": "Mark which document you would like to revise after peer review."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Check your tolerance for seasonal interruptions, field exposure or detailed records work.",
+        "purposeHint": "Use the work-style result to bring concrete questions to a hiring team."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Compare a mapping role with a different agricultural or survey pathway.",
+        "purposeHint": "Hold one condition fixed, such as schedule or professionally responsible work."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Save the map purpose, review owner and open record in writing.",
+        "purposeHint": "Bring it to a short conversation about an ordinary workweek."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Precision Agriculture Technician",
+        "href": "/en/career/jobs/precision-agriculture-technicians"
+      },
+      {
+        "label": "Surveyor",
+        "href": "/en/career/jobs/surveyors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "how-do-i-compare-offers-for-precision-agriculture-technicians-and-surveyors",
+      "question": "How do I compare offers for precision agriculture technicians and surveyors?",
+      "answer": "Start with a recent employer offer and a local wage comparison. Confirm guaranteed hours, annual cash and when travel or overtime is paid. Ask whether the ordinary week includes writing the map release note or reviewing the plat source register. Ask who owns the decision and whether that scope changes pay. If the job mostly involves routine file handling, request a brief shadow or a redacted handoff to see how much responsibility you can earn. Compare the region, employer type and experience level before comparing annual totals."
+    },
+    {
+      "id": "how-far-can-a-gis-portfolio-go-in-a-survey-job",
+      "question": "How far can a GIS portfolio go in a survey job?",
+      "answer": "A portfolio can show how carefully you retain provenance and handle a difference between sources. Ask which assignment will build experience that the relevant state board considers. Identify who would check or supervise the work."
+    },
+    {
+      "id": "what-should-i-ask-about-the-survey-office-calendar",
+      "question": "What should I ask about the survey office calendar?",
+      "answer": "Ask how records work, drafting and visits are scheduled during a typical month, how assignments move among staff and which deadlines you would own when a source is delayed."
+    },
+    {
+      "id": "can-a-precision-agriculture-map-show-approximate-parcels",
+      "question": "Can a precision agriculture map show approximate parcels?",
+      "answer": "An approximate index can help a team locate source records or orient itself. Identify the purpose and limitations in the legend. For a specific request to locate or retrace property boundaries, check the jurisdiction and refer professional decisions to someone with the applicable authority."
+    },
+    {
+      "id": "what-can-ai-help-with-in-2026",
+      "question": "What can AI help with in 2026?",
+      "answer": "Software can extract reference numbers, compare layer labels or draft the first pass of a revision note. Ask the mapping reviewer to confirm the actual source and use. The responsible surveyor still determines whether the records support a conclusion and how to handle gaps."
+    },
+    {
+      "id": "how-can-i-trial-both-occupations-without-field-access",
+      "question": "How can I trial both occupations without field access?",
+      "answer": "Spend equal desk time preparing an export legend and an evidence register. Ask a practitioner who would review each artifact and what would send it back. Use that feedback to compare the work you would manage in an ordinary week."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "u-s-occupations-and-wage-coverage",
+      "title": "U.S. occupations and wage coverage",
+      "links": [
+        {
+          "label": "O*NET Precision Agriculture Technicians",
+          "href": "https://www.onetonline.org/link/summary/19-4012.01"
+        },
+        {
+          "label": "O*NET Surveyors",
+          "href": "https://www.onetonline.org/link/summary/17-1022.00"
+        },
+        {
+          "label": "O*NET wage classification for precision agriculture technicians",
+          "href": "https://www.onetonline.org/link/localwages/19-4012.01"
+        },
+        {
+          "label": "May 2025 OEWS Agricultural Technicians",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=190000&measure=01&occupation=194012&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Surveyors",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=170000&measure=01&occupation=171022&year=2025"
+        }
+      ]
+    },
+    {
+      "id": "gis-and-professional-scope",
+      "title": "GIS and professional scope",
+      "links": [
+        {
+          "label": "QGIS 3.44 documentation on coordinate reference systems",
+          "href": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_projections/working_with_projections.html"
+        },
+        {
+          "label": "USDA Farm Service Agency GIS fact sheet",
+          "href": "https://www.fsa.usda.gov/Internet/FSA_File/11_gis.pdf"
+        },
+        {
+          "label": "California 2026 Professional Land Surveyors’ Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pls_act.pdf"
+        },
+        {
+          "label": "Texas Engineering and Land Surveying Practice Acts and Rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+        },
+        {
+          "label": "California board land surveyor applicant information",
+          "href": "https://www.bpelsg.ca.gov/applicants/lsappintro.shtml"
+        },
+        {
+          "label": "Texas board Registered Professional Land Surveyor application",
+          "href": "https://pels.texas.gov/rpls.htm"
+        },
+        {
+          "label": "NCEES Surveying licensure: education, experience and FS/PS",
+          "href": "https://ncees.org/licensure/"
+        }
+      ]
+    }
+  ]
+}

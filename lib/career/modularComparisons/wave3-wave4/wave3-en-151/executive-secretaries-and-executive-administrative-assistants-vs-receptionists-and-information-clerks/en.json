@@ -1,0 +1,594 @@
+{
+  "pairId": "executive-secretaries-and-executive-administrative-assistants-vs-receptionists-and-information-clerks",
+  "locale": "en",
+  "title": "Executive Administrative Assistant vs. Receptionist: Route the Visitor or Brief the Director?",
+  "description": "Compare front-desk intake with senior scheduling and decision support, including U.S. pay, civil service examples, and a public-data exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A visitor asks to see the director, who’s already in a closed meeting. One person needs to give the visitor a useful next step. Another needs to decide what reaches the director’s calendar and briefing. Receptionists and information clerks handle front-desk intake, calls and referrals. Executive administrative assistants organize leadership commitments, materials and follow-through. Both jobs need good judgment about information. If a posting combines them, find out who covers the desk while you prepare for a senior meeting.",
+    "roleA": {
+      "badgeTitle": "Executive Administrative Assistant",
+      "riasecLabel": "Holland CES",
+      "aliases": "Executive assistant",
+      "keywords": "Calendar delegation, executive meeting support, decision memo"
+    },
+    "roleB": {
+      "badgeTitle": "Receptionist",
+      "riasecLabel": "Holland CES",
+      "aliases": "Receptionist and information clerk",
+      "keywords": "Visitor reception, switchboard, referrals, service requests"
+    },
+    "interviewBoundaryTitle": "Ask who owns the next action",
+    "interviewBoundaryQuestions": [
+      "Who handles the visitor when the host is unavailable, and who can interrupt or reschedule the director?",
+      "When both functions are assigned to one person, who covers the public queue while that person prepares confidential material?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests in work activities. Use the examples below to test what you enjoy. Skills, hiring and any formal eligibility have separate evidence."
+  },
+  "topology": {
+    "title": "How a request gets a useful next step",
+    "summary": "The front desk acknowledges and routes the request. The executive office decides whether leadership time or action is needed.",
+    "ariaLabel": "How a request gets a useful next step",
+    "leftZoneTitle": "Executive Administrative Assistant",
+    "leftSteps": [
+      {
+        "title": "Confirm the purpose",
+        "detail": "Identify why a leadership decision is needed and what can be handled by the owner of the service."
+      },
+      {
+        "title": "Protect the calendar",
+        "detail": "Check the director’s availability in the delegated calendar, prepare a decision memo and keep restricted details off the public desk."
+      },
+      {
+        "title": "Record the response",
+        "detail": "After the director or delegate clears the action, record its owner and when staff will follow up."
+      }
+    ],
+    "centerZoneTitle": "Incoming request",
+    "upperBridge": {
+      "title": "Office to desk",
+      "line1": "Share an approved availability or callback window.",
+      "line2": "Give the desk a role to refer to."
+    },
+    "lowerBridge": {
+      "title": "Desk to office",
+      "line1": "Send the category, status and receiving role.",
+      "line2": "Separate public information from the internal appointment."
+    },
+    "rightZoneTitle": "Receptionist",
+    "rightSteps": [
+      {
+        "title": "Capture the reason",
+        "detail": "Use the permitted fields in the visitor log or referral queue and confirm the service sought."
+      },
+      {
+        "title": "Route or hold",
+        "detail": "Use the office directory or approved playbook. Mark the request pending if the receiving staff or host cannot confirm."
+      },
+      {
+        "title": "Close the handoff",
+        "detail": "Give the caller or visitor a permitted next step and record receipt or referral status."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What you own when the phone rings",
+    "summary": "A person can greet visitors and manage the director’s calendar on the same day. The difference appears when the two queues compete.",
+    "roleAColumn": "Executive Administrative Assistant",
+    "roleBColumn": "Receptionist",
+    "expandButtonLabel": "Show Entry and advancement, What a good fix looks like",
+    "collapseButtonLabel": "Show the five essentials",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Core deliverable",
+        "roleA": "A usable plan for a senior leader’s time, current briefing material and a decision log. An open item needs a responsible role and follow-up point. Readiness goes beyond showing that a meeting was added to the calendar.",
+        "roleB": "A usable intake and referral record that identifies the service requested, the destination and the next step. A reception team may handle entry, appointment confirmation or published information while the receiving team owns substantive action.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Tools and working materials",
+        "roleA": "Delegated Outlook calendar, agendas, briefing folders, a controlled directory and follow-up notes. A busy calendar view helps explain that the director is unavailable while keeping the reasons inside the office.",
+        "roleB": "Switchboard, visitor log, appointment roster, published directory, callback tracker and service request status field. Record what the next handler needs, and keep confidential notes or appointment contents in the approved place.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Work environment and trade-offs",
+        "roleA": "Leadership changes, travel or overlapping meetings can disrupt planned work. Many tasks involve screens and confidential context. Ask what can wait when multiple leaders want a response, and how the executive office handles urgent work outside scheduled hours.",
+        "roleB": "A public counter or switchboard can require continuous coverage. Depending on the workplace, the role can involve sitting at a telephone, standing at a counter, or moving between areas. Ask who covers breaks and how escalated conversations are handled.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Permissions and handoff",
+        "roleA": "The executive or designated delegate approves changes to certain appointments, commitments and releases. The assistant applies the standing delegation and records the decision. Visibility of the rest of the calendar is controlled separately.",
+        "roleB": "The desk can provide published information, verify a permitted field or contact a host. Site staff or the named host control admission when authorization is required. The receptionist may record that a referral is pending without exposing where someone is.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Employers and service rhythm",
+        "roleA": "Executive-support work exists in business, government, education and nonprofit offices. A leadership change or board meeting can suddenly put several people’s work on the same deadline. Ask how handoffs persist across executive travel and leave.",
+        "roleB": "Healthcare practices, public offices and businesses need reception for different workflows. A clinic’s intake can involve restricted information, while a government information desk may focus on service referral. Learn whether the posting assigns live public coverage or trains you on administrative follow-up.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Entry and advancement",
+        "roleA": "BLS describes previous administrative experience as typical for executive support. A first office job can build evidence if you own an agenda, follow-up record or controlled change rather than simply copying meeting titles into a calendar.",
+        "roleB": "BLS describes high school education and short-term on-the-job training as typical for receptionists. Civil service classes and employer systems may add requirements. To move toward executive support, seek controlled scheduling and decision-document experience.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "What a good fix looks like",
+        "roleA": "A brief reached the wrong internal list or two copies named different owners. Trace the release, correct the briefing pointer and verify the correct owner accepted the action before treating it as closed.",
+        "roleB": "A request reached a team that cannot help, or a visitor was told to wait without a next update. Correct the destination, record who accepted it and tell the caller what to expect without promising an unapproved result.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A lobby request cannot reach its usual host",
+    "summary": "In this simulated office, a visitor asks for a director’s signature, and a second inquiry needs a public service referral. The desk and executive office need to decide which pieces of the requests they can handle. The short exercise later on the page is a separate office workflow using public NYC311 categories.",
+    "triggerLabel": "Trigger: ",
+    "triggerBody": "The visitor’s host is delayed and has provided no alternate. The director has a restricted meeting in progress. An approved directory and callback script are available to the desk.",
+    "triggerCaveat": "This example assigns office permissions for practice. An actual employer’s access, privacy and service policies control what its staff can collect or share.",
+    "rows": [
+      {
+        "stage": "Capture and route the request",
+        "tone": "roleB",
+        "roleLabel": "Receptionist",
+        "verifiedFacts": "The desk can confirm the appointment category and contact the host role through its directory. A service inquiry has a published referral category.",
+        "openGaps": "No one has confirmed the visitor’s authority to proceed, the signature request or whether a substitute host is available.",
+        "actionAndApproval": "Record a minimal pending entry in the visitor log and offer the approved waiting or callback option. Send the service inquiry to the designated destination through the normal queue."
+      },
+      {
+        "stage": "Assess whether the director must act",
+        "tone": "roleA",
+        "roleLabel": "Executive Administrative Assistant",
+        "verifiedFacts": "The desk has reported the need for a signature without sharing unrelated visitor or meeting information.",
+        "openGaps": "The executive office must verify the signature owner and whether the meeting really needs to be interrupted.",
+        "actionAndApproval": "Use the decision memo or standing delegation to get clearance from the appropriate owner. Give the desk an approved next update, a responsible role and the time to check back."
+      },
+      {
+        "stage": "Verify what was actually handed off",
+        "tone": "roleB",
+        "roleLabel": "Receptionist",
+        "verifiedFacts": "The correct role can acknowledge receipt of a referral, and the desk can relay an authorized update.",
+        "openGaps": "A referral receipt does not establish resolution, and clearance for one visitor is separate from any substantive service response.",
+        "actionAndApproval": "Record acknowledgment and keep the unresolved request visible for the next shift. The assistant updates the internal action record when the signature owner confirms next steps."
+      }
+    ],
+    "recoveryAcceptanceTitle": "How the two queues close",
+    "recoveryAcceptanceCriteria": "The desk records the recipient, permitted message and time for any open case. The executive calendar shows only authorized changes. If there is no signature or host clearance, the appointment still shows as pending at the desk and the visitor receives the agreed callback option.",
+    "defenseLayerNote": "A front-desk status directs service and protects access. A calendar entry records leadership time and cannot by itself prove a visitor has permission to enter."
+  },
+  "payAndCerts": {
+    "title": "Wage ranges and public-office hiring requirements",
+    "summary": "Front-desk work and executive support can be combined in one local posting. Use the responsibilities and actual pay terms of the role you would accept.",
+    "salaryHeading": "May 2025 employee wage distributions",
+    "salaryBody": "The executive-assistant national median exceeds the receptionist median by $38,580. In this release, the receptionist 90th percentile is $610 below the executive-assistant 10th. These are observed wage distributions for separate occupation groups, with no automatic pay jump for changing a title. The May 2025 Bureau of Labor Statistics Occupational Employment and Wage Statistics estimates cover two distinct detailed national occupations, each measured in annual U.S. dollars. In 10th, 25th, 50th, 75th, and 90th percentile order, executive assistant wages were $50,560 / $61,390 / $76,590 / $94,390 / $109,850. Receptionist wages were $28,760 / $33,960 / $38,010 / $45,130 / $49,950. California medians were $89,000 and $44,100. New York medians were $80,640 and $43,080. These are straight-time gross wages for covered employees. OEWS excludes self-employed workers, owners and partners in unincorporated firms. Its wages exclude overtime pay and employer-paid benefits. You can subtract matching national percentiles to describe the published gap. That calculation cannot isolate like-for-like seniority, employer, or city.\n\nReception work can be hourly or salaried. Guaranteed shifts, paid breaks and overtime eligibility especially matter when posted hours are short or coverage varies. Executive support can also pay hourly or by salary, with terms shaped by grade and the scope of expected coverage. Some public jobs use a classification and step schedule rather than a private discretionary raise. An independent virtual assistant’s client fee is business revenue before expenses. Neither occupation’s employee row measures that take-home amount.\n\nCompare the same metro area and responsibility level. Annualize hourly offers using guaranteed paid hours, then list overtime, schedule differentials, reimbursements, employer benefit contributions and commuting separately. If education is part of your route, compare its net cost and work hours lost against a paid administrative role with progression. A five-year sketch can show the trade-off while keeping a speculative promotion separate from guaranteed pay.",
+    "certs": [
+      {
+        "name": "Employer screening",
+        "officialScope": "BLS describes on-the-job instruction for receptionists and related experience for executive support. An individual employer can require measured skills, systems experience or formal education.",
+        "workplaceBoundary": "The specific vacancy and any authorized data access determine what the hired employee may do. A general office certificate or experience behind a counter does not grant access to every record.",
+        "verificationTips": "Ask for a duty statement. Compare direct public coverage, document work and executive authority.",
+        "officialLinks": [
+          {
+            "label": "BLS receptionist entry",
+            "href": "https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm"
+          }
+        ]
+      },
+      {
+        "name": "California typing class",
+        "officialScope": "The California Office Assistant (Typing) exam bulletin states a minimum typing speed of 40 words per minute. California’s typing certification guidance specifies a proctored five-minute test and a certificate issued within the last four years.",
+        "workplaceBoundary": "These conditions are tied to California state typing classifications and hiring instructions, with possible posting-specific requirements. A private reception job may use a different screening process.",
+        "verificationTips": "Confirm the exact class and the accepted proof on the vacancy. A class specification or bulletin is not a guarantee of hiring.",
+        "officialLinks": [
+          {
+            "label": "CalCareers Office Assistant Typing exam bulletin",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=2009"
+          },
+          {
+            "label": "CalCareers typing certification",
+            "href": "https://beta.calcareers.ca.gov/CalHRPublic/GeneralInfo/TypingCertification.aspx"
+          }
+        ]
+      },
+      {
+        "name": "New York Office Assistant classification",
+        "officialScope": "New York’s civil-service standard lists answering questions, referring inquiries, keeping communications records, scheduling and checking forms among the Office Assistant 1 duties. It identifies the class as nonsupervisory and distinguishes it from higher levels.",
+        "workplaceBoundary": "This is a state clerical hiring classification with possible desk work. It does not convert every front-desk job into that classification or grant executive decision authority.",
+        "verificationTips": "Read the hiring notice for eligibility, location, assignment and class grade. Use the class standard to interpret the scope of the job.",
+        "officialLinks": [
+          {
+            "label": "New York Office Assistant class standard",
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=2581100FMinimum"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Get these terms in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Schedule",
+        "question": "Who handles the counter, calls and breaks during the hours listed in the offer?"
+      },
+      {
+        "label": "Delegation",
+        "question": "Which records and executive appointments may I update, and whose approval is required?"
+      },
+      {
+        "label": "Grade",
+        "question": "Is pay tied to an hourly rate, salary range or public class step, and what moves it?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Practice four weeks of office or intake work",
+    "summary": "Use a personal notebook or local worksheet, public agenda material and official 311 reporting fields. Build with sample role labels. Use no names, addresses, calendar accounts or live service requests.",
+    "tracks": [
+      {
+        "id": "role-a",
+        "title": "Executive Administrative Assistant",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Turn a public meeting agenda into a decision brief for a simulated director. Pick two decisions, each with an owner, an input document and a deadline stated as a sample assumption."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a paper calendar showing protected leadership blocks, a short consultation window and a backup approver. Mark what the public desk is allowed to say about each block."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use a public agenda and supporting packet to make a print-ready distribution list. Label three audience roles and mark what document or short status each role receives."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Transform a public set of meeting minutes into a small action register with decisions, responsible roles and closure evidence. Hand it to another reader and see whether they can identify the next action without the original meeting."
+          }
+        ]
+      },
+      {
+        "id": "role-b",
+        "title": "Receptionist",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create a one-page routing map from the public NYC311 request type and agency fields. Use three types and one unknown, and label the difference between an agency referral and a completed request."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a desk script using public agency information and practice two simulated inquiries. Separate an approved public response, a callback option and when to stop and refer."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Design a paper shift handoff using the NYC311 status-field idea. Include two waiting cases and one referred case, and specify the role that receives each and when it should be checked."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a workload note using a public city reporting table with one fixed period and a documented count. Separate the rows included from requests beyond your queue, and state which staffing question the count alone cannot answer."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Keep skill evidence separate from conditions",
+    "summary": "A desk role can be a good skills match if you enjoy live intake. Confirm coverage and escalation before deciding whether those conditions also fit.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "1",
+        "label": "Clear triage",
+        "summary": "Distinguish a visitor’s service need from a complaint that requires referral.",
+        "interviewQuestions": [
+          "Which requests can you resolve at the desk?"
+        ]
+      },
+      {
+        "id": "2",
+        "label": "Executive follow-through",
+        "summary": "Turn a director’s message into an action with an owner and date.",
+        "interviewQuestions": [
+          "Who accepts an action before I mark the handoff as complete?"
+        ]
+      },
+      {
+        "id": "3",
+        "label": "Information handling",
+        "summary": "Write a message that tells a visitor what to do while protecting the calendar.",
+        "interviewQuestions": [
+          "Which status details are allowed on a public desk note?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "1",
+        "label": "Continuous coverage",
+        "summary": "Check how breaks and interruptions are covered when the desk cannot close.",
+        "interviewQuestions": [
+          "Who handles the queue if I am called into a meeting?"
+        ]
+      },
+      {
+        "id": "2",
+        "label": "Schedule protection",
+        "summary": "Ask about executive calls before or after normal hours.",
+        "interviewQuestions": [
+          "Who is the backup when a director changes plans late?"
+        ]
+      },
+      {
+        "id": "3",
+        "label": "Escalation support",
+        "summary": "Confirm who backs up staff when someone disputes a referral or entry decision.",
+        "interviewQuestions": [
+          "Is a supervisor available during every public-facing shift?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who handles the visitor when the host is unavailable, and who can interrupt or reschedule the director?"
+    ],
+    "crossTrackNote": "Keep a short example beside your skills and one concrete question beside each work condition.",
+    "offlinePrintHint": "Save your two lists separately and bring one example from each to the interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a public intake report",
+    "summary": "Use a separate paper case based on two published NYC311 rows. Choose the briefing or intake track. Use only the supplied counts, labels and approval roles.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public records: ",
+    "factSummaryHeading": "Desk copy: ",
+    "factSummary": "Published input. The NYC311 service request dataset lists complaint type and agency. The public aggregate read on December 2, 2026 counted requests created January 1, 2024 local date. Two selected rows are Department of Sanitation, Dirty Condition, 99 requests, and Department of Transportation, Street Condition, 67 requests. This card uses only those two groups. It measures requests recorded, without showing staffing, call duration or response times.\n\nSimulated office. The director wants a briefing on these two rows by 3 p.m. local. The director clears the wording and the assistant updates the internal memo. At the intake desk, the supervisor clears a routing note and desk staff use the approved labels. No individual records or access details are involved.",
+    "publicLinks": [
+      {
+        "label": "NYC311 data dictionary and table",
+        "href": "https://data.nyc.gov/Social-Services/311-Service-Requests-from-2020-to-Present/erm2-nwe9"
+      },
+      {
+        "label": "Two agency intake groups, public aggregate query",
+        "href": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=agency%2C+complaint_type%2C+count%28%2A%29+as+tally&%24where=created_date+%3E%3D+%272024-01-01T00%3A00%3A00%27+AND+created_date+%3C+%272024-01-02T00%3A00%3A00%27+AND+%28agency+%3D+%27DOT%27+OR+agency+%3D+%27DSNY%27%29&%24group=agency%2C+complaint_type&%24order=tally+DESC&%24limit=8"
+      }
+    ],
+    "taskA": {
+      "title": "A. Prepare a director’s update",
+      "instruction": "Calculate the combined count and state the higher row and the gap in requests. Describe the limitation before making any staffing claim. Name who clears the briefing and who records what the director wants checked next."
+    },
+    "taskB": {
+      "title": "B. Create two intake routing entries",
+      "instruction": "Calculate the combined count and list both exact request type and agency pairs. Write the status you would use before an agency acknowledges a referral, and name who authorizes your routing note and who uses it."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Use the local source date and compute the combined count across exactly the two given rows.",
+      "Common: Keep the reasons for volume, staffing and current resolution unknown.",
+      "Track A: Identify the higher row, compute the gap in requests and preserve the limit on interpretation.",
+      "Track A: Name director approval and assistant implementation in the internal decision memo.",
+      "Track B: Map Dirty Condition to Sanitation and Street Condition to Transportation.",
+      "Track B: Use a pending referral status, with supervisor approval and desk implementation."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "For January 1, 2024 local, the two NYC311 rows total 166 requests. Sanitation’s Dirty Condition row has 99, or 32 more than Transportation’s Street Condition row at 67. This is a two-row intake count. It does not tell us staffing needs, reasons for the volume or current resolution. The director clears the briefing language. I update the decision memo and record which team the director asks to verify workload or response status.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "For January 1, 2024 local, these two groups total 166 recorded requests. Route the Dirty Condition category to Sanitation and the Street Condition category to Transportation in our paper note. Use ‘pending referral acknowledgment’ until the receiving team confirms receipt. We have no staffing, volume explanation or resolution information. The desk supervisor clears the routing note and desk staff use it. I would leave date and source on the note so it cannot be mistaken for a live request."
+  },
+  "tools": {
+    "title": "Choose your next career step",
+    "summary": "Use the individual careers to identify the parts of front-desk work you want to carry into your next role.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Identify the kinds of activities you want to explore next.",
+        "purposeHint": "Use when you are still choosing a direction.",
+        "ctaLabel": "Explore work interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work fit",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career planning and work style test",
+        "description": "Review your preferred work activities, work styles, and conditions.",
+        "purposeHint": "Use when the daily work is the deciding factor.",
+        "ctaLabel": "Review your work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two occupations",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Set aside this pair and compare two roles you are considering.",
+        "purposeHint": "Use when your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Exploration worksheet",
+        "tone": "roleB",
+        "title": "Make an interview plan",
+        "description": "Record a question, evidence to collect, and the person to ask.",
+        "purposeHint": "Use when an interview or informational call is next.",
+        "ctaLabel": "Open career worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Executive Administrative Assistant",
+        "href": "/en/career/jobs/executive-secretaries-and-executive-administrative-assistants"
+      },
+      {
+        "label": "Receptionist",
+        "href": "/en/career/jobs/receptionists-and-information-clerks"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "How do reception and executive support offers compare?",
+      "answer": "Compare guaranteed base and hours first, then add any written overtime or schedule differential and employer-paid benefits. On a public pay schedule, check how steps work and what grade applies. In an executive office, find out whether additional leaders, deeper delegation or a larger decision cycle count for progression. A counter role that only transfers calls offers different learning than one where you own referrals. Put two same-city, comparable-level offers on one annual sheet with commute and coverage costs."
+    },
+    {
+      "id": "2",
+      "question": "Can I become an executive assistant after working in reception?",
+      "answer": "Yes, if you can show growth from intake and scheduling into decision preparation and follow-up. Keep a redacted example of how you organized a decision or documented a change. Ask for controlled calendar exposure and learn how the office handles restricted information before seeking a job that relies on those skills."
+    },
+    {
+      "id": "3",
+      "question": "Do U.S. receptionist jobs require a typing credential?",
+      "answer": "Check the employer and classification. A California state typing-class recruitment can require specific proof of speed, while a New York Office Assistant appointment follows the stated civil-service route. Private front-desk requirements vary by vacancy. The state examples are hiring conditions for those jobs."
+    },
+    {
+      "id": "4",
+      "question": "Which role is better for a predictable workday?",
+      "answer": "A desk with published hours and reliable coverage can offer a clearer schedule. Its live queue can still bring pressure and interruptions. Executive support can involve more variable availability near leadership travel or reviews, so ask what the team expects after hours and who covers when someone is away."
+    },
+    {
+      "id": "5",
+      "question": "Can tools or AI handle reception and executive support in 2026?",
+      "answer": "A switchboard or intake system can route known categories, and a calendar assistant can suggest openings from authorized availability. An approved writing tool can help produce a routine status note. A person still verifies intent, destination and permission before confirming an appointment or revealing restricted information. Keep an escalation route when an inquiry does not fit the published options."
+    },
+    {
+      "id": "6",
+      "question": "Do both jobs have to deal with visitors?",
+      "answer": "A receptionist role normally centers on people arriving or calling, while executive support centers on the leader’s schedule and office work. A public-facing office may assign both. Ask how often each desk must be covered and which record the employee is expected to complete when a request moves from one queue to the other."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "wages",
+      "title": "Occupation scope, wage estimates and methods",
+      "links": [
+        {
+          "label": "Executive Administrative Assistant — United States wage table",
+          "href": "https://www.onetonline.org/link/localwages/43-6011.00",
+          "note": "Annual wages, United States row, BLS May 2025. Read December 2, 2026."
+        },
+        {
+          "label": "Executive Administrative Assistant — CA wage table",
+          "href": "https://www.onetonline.org/link/localwages/43-6011.00?st=CA",
+          "note": "Annual wages, CA row, BLS May 2025. Read December 2, 2026."
+        },
+        {
+          "label": "Executive Administrative Assistant — NY wage table",
+          "href": "https://www.onetonline.org/link/localwages/43-6011.00?st=NY",
+          "note": "Annual wages, NY row, BLS May 2025. Read December 2, 2026."
+        },
+        {
+          "label": "Receptionist — United States wage table",
+          "href": "https://www.onetonline.org/link/localwages/43-4171.00",
+          "note": "Annual wages, United States row, BLS May 2025. Read December 2, 2026."
+        },
+        {
+          "label": "Receptionist — CA wage table",
+          "href": "https://www.onetonline.org/link/localwages/43-4171.00?st=CA",
+          "note": "Annual wages, CA row, BLS May 2025. Read December 2, 2026."
+        },
+        {
+          "label": "Receptionist — NY wage table",
+          "href": "https://www.onetonline.org/link/localwages/43-4171.00?st=NY",
+          "note": "Annual wages, NY row, BLS May 2025. Read December 2, 2026."
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/oes_doc.htm",
+          "note": "May 2025 Technical Notes, population and wage definition."
+        },
+        {
+          "label": "Executive Administrative Assistant occupational tasks",
+          "href": "https://www.onetonline.org/link/summary/43-6011.00",
+          "note": "Reported titles, tasks and work activities. U.S. occupational scope."
+        },
+        {
+          "label": "Receptionist occupational tasks",
+          "href": "https://www.onetonline.org/link/summary/43-4171.00",
+          "note": "Reported titles, tasks and work activities. U.S. occupational scope."
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Public intake, civil-service examples and office work",
+      "links": [
+        {
+          "label": "NYC311 service request dataset",
+          "href": "https://data.nyc.gov/Social-Services/311-Service-Requests-from-2020-to-Present/erm2-nwe9",
+          "note": "Dataset ID erm2-nwe9, columns Agency, Problem (complaint_type), Created Date and Status."
+        },
+        {
+          "label": "NYC311 two-agency aggregate",
+          "href": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=agency%2C+complaint_type%2C+count%28%2A%29+as+tally&%24where=created_date+%3E%3D+%272024-01-01T00%3A00%3A00%27+AND+created_date+%3C+%272024-01-02T00%3A00%3A00%27+AND+%28agency+%3D+%27DOT%27+OR+agency+%3D+%27DSNY%27%29&%24group=agency%2C+complaint_type&%24order=tally+DESC&%24limit=8",
+          "note": "2024-01-01 local day, agency/type grouped count, read 2026-12-02. Only two named rows used."
+        },
+        {
+          "label": "NYC311 reporting definitions",
+          "href": "https://www.nyc.gov/site/311reporting/311-reports/service-requests.page",
+          "note": "Service requests grouped by agency and category."
+        },
+        {
+          "label": "New York Office Assistant class standard",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=2581100FMinimum",
+          "note": "Printed pp.1–2, Office Assistant 1 scope and illustrative duties."
+        },
+        {
+          "label": "California Office Assistant Typing",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=2009",
+          "note": "EX-2009 special requirement and class scope."
+        },
+        {
+          "label": "California typing certification",
+          "href": "https://beta.calcareers.ca.gov/CalHRPublic/GeneralInfo/TypingCertification.aspx",
+          "note": "Five minutes, 40 words/minute, certificate timing."
+        },
+        {
+          "label": "California public-facing duty statement",
+          "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=29443037&name=00FinalDutyStatement-OT%28Typing%29%28013313%29.pdf#page=3",
+          "note": "DIR HR 006A Rev. 06/24, public contact and office environment."
+        },
+        {
+          "label": "BLS receptionists",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm",
+          "note": "Duties and entry."
+        },
+        {
+          "label": "BLS executive administrative work",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/secretaries-and-administrative-assistants.htm",
+          "note": "Duties and experience."
+        }
+      ]
+    }
+  ]
+}

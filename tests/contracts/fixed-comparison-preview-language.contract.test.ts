@@ -3,6 +3,7 @@ import { NextRequest } from "next/server";
 import { proxy } from "@/proxy";
 import { generateMetadata } from "@/app/(localized)/[locale]/career-compare/[pair]/page";
 import { getModularComparisonSpec, listModularComparisonSpecs } from "@/lib/career/modularComparisons";
+import { legacyModularComparisonSpecs } from "@/lib/career/modularComparisons/legacy";
 import { wave3ComparisonSpecs } from "@/lib/career/modularComparisons/wave3";
 import manifest from "@/content/career-comparisons/manifest.json";
 import { afterEach, describe, expect, it, vi } from "vitest";
@@ -57,7 +58,14 @@ describe("Released fixed comparison boundary", () => {
   const locales = ["zh", "en", "zh-TW"] as const;
   const wave3Pairs = new Set(wave3ComparisonSpecs.map(({ pairId }) => pairId));
 
-  it("preserves 252 trilingual readers and opens only the 251 Wave 3 Simplified readers", () => {
+  const wave4Pairs = new Set(manifest.map(({ id }) => id).filter(id =>
+    !wave3Pairs.has(id) && !legacyModularComparisonSpecs.some(({ pairId }) => pairId === id)
+  ));
+  const bilingualPairs = new Set(listModularComparisonSpecs().filter(({ locale, pairId }) =>
+    locale === "en" && wave4Pairs.has(pairId)
+  ).map(({ pairId }) => pairId));
+
+  it("preserves 252 original readers and releases each expected language cohort", () => {
     const specs = listModularComparisonSpecs();
     expect(wave3ComparisonSpecs).toHaveLength(251);
     expect(wave3Pairs.size).toBe(251);
@@ -67,7 +75,10 @@ describe("Released fixed comparison boundary", () => {
     expect(wave3ComparisonSpecs.every(({ locale, desktopExercise }) =>
       locale === "zh" && desktopExercise.collapseAnswersInitially === true
     )).toBe(true);
-    const existing = specs.filter(({ pairId }) => !wave3Pairs.has(pairId));
+    const existing = specs.filter(({ pairId }) => !wave3Pairs.has(pairId) && !wave4Pairs.has(pairId));
+    expect(specs).toHaveLength(1705);
+    expect(wave4Pairs.size).toBe(400);
+    expect(bilingualPairs.size).toBe(300);
     expect(existing).toHaveLength(252);
     expect(new Set(existing.map(({ pairId }) => pairId)).size).toBe(84);
     expect(existing.every(({ pairId }) =>
@@ -85,8 +96,13 @@ describe("Released fixed comparison boundary", () => {
     const url = (language: typeof locales[number]) => `https://fermatmind.com/${language}/career-compare/${pairId}`;
     expect(metadata.alternates).toEqual({
       canonical: url(locale),
-      ...(wave3Pairs.has(pairId) ? {} : {
-        languages: { "zh-CN": url("zh"), en: url("en"), "zh-TW": url("zh-TW"), "x-default": url("en") },
+      ...(wave4Pairs.has(pairId) && !bilingualPairs.has(pairId) ? {} : {
+        languages: {
+          "zh-CN": url("zh"),
+          en: url("en"),
+          ...(!wave4Pairs.has(pairId) ? { "zh-TW": url("zh-TW") } : {}),
+          "x-default": url("en"),
+        },
       }),
     });
 
@@ -108,15 +124,15 @@ describe("Released fixed comparison boundary", () => {
     expect(disabled.status).toBe(404);
   });
 
-  it("keeps every Wave 3 translation and all 400 unreleased manifest pairs on the noindex reader", async () => {
+  it("keeps exactly the 500 unreleased Wave 4 translations on the noindex reader", async () => {
     vi.stubEnv("FERMATMIND_FIXED_COMPARE_ENABLED", "1");
-    let unreleasedPairs = 0;
+
     let translations = 0;
     for (const { id: pair } of manifest) {
       const missing = locales.filter(locale => !getModularComparisonSpec(locale, pair));
-      if (missing.length === 3) unreleasedPairs++;
-      else if (wave3Pairs.has(pair)) translations += missing.length;
-      else expect(missing).toEqual([]);
+      const expected = !wave4Pairs.has(pair) ? [] : bilingualPairs.has(pair) ? ["zh-TW"] : ["en", "zh-TW"];
+      expect(missing).toEqual(expected);
+      translations += missing.length;
       for (const locale of missing) {
         const canonical = `https://fermatmind.com/${locale}/career-compare/${pair}`;
         const metadata = await generateMetadata({ params: Promise.resolve({ locale, pair }) });
@@ -130,12 +146,11 @@ describe("Released fixed comparison boundary", () => {
         expect(response.headers.get("x-robots-tag")).toBe("noindex, follow");
       }
     }
-    expect(unreleasedPairs).toBe(400);
-    expect(translations).toBe(502);
+    expect(translations).toBe(500);
   });
 
-  it.each(["zh", "en", "zh-TW"])("serves %s with noindex and preserves canonical reverse redirects", async locale => {
-    const { id, slugs } = manifest.find(({ id }) => locales.every(locale => !getModularComparisonSpec(locale, id)))!;
+  it.each(["en", "zh-TW"] as const)("serves %s with noindex and preserves canonical reverse redirects", async locale => {
+    const { id, slugs } = manifest.find(({ id }) => wave4Pairs.has(id) && !bilingualPairs.has(id))!;
     vi.stubEnv("FERMATMIND_FIXED_COMPARE_ENABLED", undefined);
     const metadata = await generateMetadata({ params: Promise.resolve({ locale, pair: id }) });
     expect(metadata.robots).toEqual({ index: false, follow: true });

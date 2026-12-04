@@ -1,0 +1,597 @@
+{
+  "pairId": "social-science-research-assistants-vs-survey-researchers",
+  "locale": "en",
+  "title": "Social Science Research Assistants vs. Survey Researchers: Would you check the records or redesign the question?",
+  "description": "Compare research assistants and survey researchers through questionnaire versions, skip rules, U.S. wages, training and a short paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At 9 a.m., a questionnaire export shows blanks in a follow-up item and a newsletter draft treats every blank as an unanswered question. A social science research assistant identifies the approved questionnaire version behind each record and delivers a checked file with an exception log. A survey researcher specifies when the item should appear and decides whether the two versions measure the same thing. Pick assistant work if you want to make a difficult data handoff reliable. Pick survey research if you want to spend more time on wording, eligibility and whether a result can be reused across instruments.",
+    "roleA": {
+      "badgeTitle": "Social Science Research Assistants",
+      "riasecLabel": "Holland ICS",
+      "aliases": [
+        "Social Research Assistant"
+      ],
+      "keywords": [
+        "version mapping",
+        "record checks",
+        "exception log"
+      ]
+    },
+    "roleB": {
+      "badgeTitle": "Survey Researchers",
+      "riasecLabel": "Holland ICE",
+      "aliases": [
+        "Survey Methodologist"
+      ],
+      "keywords": [
+        "instrument design",
+        "skip logic",
+        "measurement comparability"
+      ]
+    },
+    "interviewBoundaryTitle": "Ask who owns the work",
+    "interviewBoundaryQuestions": [
+      "Who signs off when a proposed change alters which people see an item?",
+      "Which questions are already specified and which would I get to redesign?",
+      "What would count as a useful first-quarter deliverable, and who would review it?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests in work activities. Use them to choose activities to explore. Qualifications and work performance depend on other evidence."
+  },
+  "topology": {
+    "title": "From an approved questionnaire to a defensible comparison",
+    "summary": "Work on the same instrument can produce two different deliverables. The assistant establishes where records came from. The survey researcher evaluates whether the instrument versions support the intended comparison.",
+    "ariaLabel": "From an approved questionnaire to a defensible comparison",
+    "leftZoneTitle": "Social Science Research Assistants",
+    "leftSteps": [
+      {
+        "title": "Identify the form",
+        "detail": "Link the dataset version to the approved instrument and codebook. Save the source fields that determine when a response should exist."
+      },
+      {
+        "title": "Apply the item rules",
+        "detail": "Separate valid answers, expected skips and unexpected blanks. Keep an event with unknown status open and point the owner to the evidence required to close it."
+      },
+      {
+        "title": "Share reviewable counts",
+        "detail": "Provide the count for each status and version, with reconciliation to the input totals and the exceptions that remain unresolved."
+      }
+    ],
+    "centerZoneTitle": "Eligibility and wording on one version record",
+    "upperBridge": {
+      "title": "From data to methods",
+      "line1": "Give the instrument ID, eligible counts and unexpected blanks by version.",
+      "line2": "Keep a separate record of rule changes and potential implementation errors."
+    },
+    "lowerBridge": {
+      "title": "From methods back to data",
+      "line1": "Record the approved interpretation and any data checks made necessary by a revision.",
+      "line2": "Keep the original instruction in the project history for later comparisons."
+    },
+    "rightZoneTitle": "Survey Researchers",
+    "rightSteps": [
+      {
+        "title": "Specify the instrument",
+        "detail": "Define who the item is meant for, its reference period and its response options. Draw the route that determines who encounters it."
+      },
+      {
+        "title": "Review comparable meaning",
+        "detail": "Check whether wording, placement or eligibility changed what an answer can mean. Use a test plan to look for failures before interpreting results."
+      },
+      {
+        "title": "Decide which statements travel",
+        "detail": "Publish a methods note describing what can be compared, what must be displayed separately and what approval is still needed."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "Actual jobs can combine parts of both. Compare what you would submit and what decisions can change the study.",
+    "roleAColumn": "Social Science Research Assistants",
+    "roleBColumn": "Survey Researchers",
+    "expandButtonLabel": "Show Schedule and coordination and Evidence to bring",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Primary artifact",
+        "roleA": "A validated survey record file and dated exception log showing the source version, values and status of each issue. It should reconcile to the supplied totals.",
+        "roleB": "An approved questionnaire and field specification with an eligibility map, test cases and a comparability note. A reader should know which questions share a definition.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Decision authority",
+        "roleA": "Apply released checks. Send a disagreement between field notes and the export to a named steward. Keep enough evidence to rerun the check.",
+        "roleB": "Recommend question wording, routing and eligible populations. A designated reviewer signs changes, and a release owner decides which claims appear.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Working tools",
+        "roleA": "A spreadsheet, query tool or approved data editor helps you inspect versions and counts. The questionnaire and codebook give those counts their meaning.",
+        "roleB": "An instrument editor, test environment and comparison worksheet help establish whether similar-looking fields were asked under equivalent conditions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "What can wear you down",
+        "roleA": "A research assistant at a university or professional research firm may sit with version logs and exports for most of a shift. Small inconsistencies can require many checks under deadline. Your work may remain blocked while someone else looks up the deployed form or authorizes a correction.",
+        "roleB": "At a research or polling firm, questionnaire design and analysis can be office work. Interview assignments can take survey researchers outside the office. A wording change that looks simple can restart reviews, translation or testing. You may have to reject a tidy trend because a reference period changed.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Training and entry",
+        "roleA": "BLS lists a bachelor’s degree as typical. A support worker changing careers can bring a versioned exception log that reconciles expected skips and unexpected blanks to one stated denominator.",
+        "roleB": "BLS lists a master’s degree as typical for survey researchers, with some entry roles open to bachelor’s degree holders. Bring an annotated desk questionnaire and a comparability decision that explains how a version change affects a claim.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Schedule and coordination",
+        "roleA": "In a university survey center, work may cluster around file delivery and reporting cutoffs. Ask how verification time and mentoring are protected when several files arrive together.",
+        "roleB": "In an academic or commercial survey team, instrument approval, implementation checks and a methods review can cluster. Ask who can delay reporting and what happens to appointments when a contract ends.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Evidence to bring",
+        "roleA": "Bring a small approved or synthetic audit that another person can rerun. Show your original count, the check that caught the issue and the correction still awaiting approval.",
+        "roleB": "Bring a change log that links the question and intended construct to its eligibility. Include a version you chose to keep out of an aggregate and why.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A skipped question becomes evidence of low response",
+    "summary": "Two form versions use the same column label for a follow-up item. The draft treats missing values as a single category. The form versions determine which rows should have had a response.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "Nora Patel, the data steward, finds the approved routing sheet Wednesday at 9 a.m. The V1 question was limited to prior attendees. V2 shows the item to all returns and uses a wider wording. Nora reviews the table Thursday at 10 a.m. Liam Brooks, the survey lead, decides on the report Thursday at 1 p.m.",
+    "triggerCaveat": "This is a desk comparison. The audit has no logs explaining why a person left an eligible item blank, and the aggregate totals cannot establish a stable measure across versions.",
+    "rows": [
+      {
+        "stage": "Rebuild the item-status table",
+        "roleLabel": "Research assistant",
+        "tone": "roleA",
+        "verifiedFacts": "V1 includes six expected skips according to the approved filter. Other blanks belong to eligible rows and stay as missing.",
+        "openGaps": "The logs do not establish whether an eligible person saw, skipped or could not answer the item.",
+        "actionAndApproval": "Split expected skips and eligible blanks, reconcile to 12 returns per version and give Nora the check by Thursday 10 a.m."
+      },
+      {
+        "stage": "Test comparability",
+        "roleLabel": "Survey researcher",
+        "tone": "roleB",
+        "verifiedFacts": "V1 asks about a previous session among prior attendees. V2 uses a wider time reference and includes all returned forms.",
+        "openGaps": "Without bridging evidence the records cannot isolate how each design change affected answers or demonstrate a comparable outcome.",
+        "actionAndApproval": "Write two item-completion rates with their denominators. Send Liam a reason to keep substantive answers separate by Thursday at 1 p.m."
+      },
+      {
+        "stage": "Decide on publication",
+        "roleLabel": "Survey lead",
+        "tone": "roleB",
+        "verifiedFacts": "A version note can describe the intended routing and the two checks. The aggregate sheet has enough evidence to verify the arithmetic.",
+        "openGaps": "A combined substantive finding would require evidence outside this packet. The shared variable name contributes no such evidence.",
+        "actionAndApproval": "Liam clears a version-specific description or holds the claim. Record the approved wording and required verification with the release decision."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the report auditable",
+    "recoveryAcceptanceCriteria": "Each version has its own eligible population, status count and wording recorded. A reader can reproduce both rates and identify the remaining obstacle to a common measure.",
+    "defenseLayerNote": "Keep the released instrument, routing rules, extract and review record available as a single traceable set. A change in any one can affect the interpretation."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "The survey researcher median falls inside the assistant wage distribution. A specific offer can depend more on paid hours and the duties assigned than on its title.",
+    "salaryHeading": "What the U.S. wage figures measure",
+    "salaryBody": "The survey researcher median of $69,460 falls between the research assistant median of $61,990 and the assistant 75th percentile of $77,760. May 2025 U.S. BLS OEWS annual p10, p25, p50, p75 and p90 were $38,090, $48,620, $61,990, $77,760, and $102,070 for Social Science Research Assistants (19-4061), and $39,260, $51,270, $69,460, $99,760, and $130,860 for Survey Researchers (19-3022). Both are exact published occupations with same-period U.S. annual straight-time gross wages for covered employees. Overtime premiums and employer benefits are excluded. The national medians differ by $7,470.\n\nFind out whether the offer is hourly, salary-based or attached to a fixed appointment. Record pay periods, guaranteed hours, renewal date and whether weekend review time or project transitions are paid. In an agency or research shop, ask whether extra instrument revisions are included in your regular work. Check employer-paid benefits and shift terms separately from basic cash wages. If one offer covers nine months and the other is year-round, compare guaranteed dollars in the same twelve months before you compare posted rates.\n\nMake a five-year cash schedule that reflects the actual transition you are considering. Price tuition, fees and reduced paid hours separately from expected wages, then record any confirmed stipend and when the payments arrive. The training path may be different if a current employer can fund training in measurement or assign supervised questionnaire work while you continue earning. Test an extra hiring cycle before a survey role starts and compare pay offers from the same metro area at comparable responsibility.",
+    "certs": [
+      {
+        "name": "Degree and work sample",
+        "officialScope": "BLS lists typical bachelor’s entry for the assistant occupation and master’s entry for the survey researcher occupation. Some entry-level survey researcher roles accept bachelor’s training.",
+        "workplaceBoundary": "Employers can specify a field of study, tools or experience in addition to the degree. The team still assigns approval rights for questionnaire and release decisions.",
+        "verificationTips": "Check a recent posting and ask whether your first work sample will be a data audit or an instrument design. Then ask which parts will have structured feedback.",
+        "officialLinks": [
+          {
+            "label": "BLS Employment Projections entry table",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+          },
+          {
+            "label": "BLS Survey Researchers",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/survey-researchers.htm"
+          }
+        ]
+      },
+      {
+        "name": "California and New York questionnaire examples",
+        "officialScope": "California’s CHIS groups questionnaire links by year, language, respondent group and mode where available. New York City’s CHS public-use page lists questionnaires alongside annual data and codebooks.",
+        "workplaceBoundary": "These are official project examples of instrument versions and documentation. The published organization helps a reader locate the right instrument before comparing fields.",
+        "verificationTips": "On the California site, locate the 2025 adult telephone and web entries. On the New York City site, find the questionnaire and codebook attached to the 2020 listing.",
+        "officialLinks": [
+          {
+            "label": "California CHIS instrument index",
+            "href": "https://healthpolicy.ucla.edu/our-work/california-health-interview-survey-chis/chis-design-and-methods/survey-topics-and-questionnaires"
+          },
+          {
+            "label": "New York City CHS instruments and codebooks",
+            "href": "https://www.nyc.gov/site/doh/data/data-sets/community-health-survey-public-use-data.page"
+          },
+          {
+            "label": "New York City CHS methodology",
+            "href": "https://www.nyc.gov/site/doh/data/data-sets/community-health-survey-methodology.page"
+          }
+        ]
+      },
+      {
+        "name": "Disclosing the published measure",
+        "officialScope": "AAPOR’s disclosure standards address instrument wording, context and other methods information in public research reporting.",
+        "workplaceBoundary": "Release responsibility follows the employer’s applicable project rules. Use the standards to ask what accompanies a published claim.",
+        "verificationTips": "Check whether wording and analysis documentation get their own signoff and who handles future revisions.",
+        "officialLinks": [
+          {
+            "label": "AAPOR disclosure standards",
+            "href": "https://aapor.org/standards-and-ethics/disclosure-standards/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to check before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Instrument authority",
+        "question": "Can I approve a questionnaire change or only flag one for review?"
+      },
+      {
+        "label": "Closeout",
+        "question": "Who checks a rule against the version that actually generated the file?"
+      },
+      {
+        "label": "Career progress",
+        "question": "Which new responsibilities could change my job level or earnings over the first couple of years?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolio",
+    "title": "A four-week desk portfolio on questionnaire versions",
+    "summary": "Use generated values and the public documentation indexes. You can complete every week without collecting responses.",
+    "tracks": [
+      {
+        "id": "plan-1",
+        "title": "Trace a questionnaire file",
+        "badge": "Assistant track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create a source inventory. Exports A, B and C claim versions 1, 2 and 2. The written release log shows release 1 for A and release 2 for B, with no entry for C. Record three rows and mark only C awaiting confirmation."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a recode crosswalk. Version 1 uses Y, N and blank. Version 2 uses 1, 0 and blank. Run A with Y, N, blank and B with 1, 1, 0. Produce a three-code dictionary and a six-row check with three yes, two no and one missing."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the California questionnaire index and New York public-use index to make a four-link inventory. List two California 2025 English adult instrument modes and identify the New York City 2020 questionnaire and codebook links. Reopen the index and verify all four labels."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a discrepancy escalation. Run X has ten answers, two blanks and one line with a disputed version, three categories totaling 13 distinct records. Run Y says 11 answers, two blanks and no disputed line. Ask what supports moving one record and hold the changed category until approval."
+          }
+        ]
+      },
+      {
+        "id": "plan-2",
+        "title": "Specify a measure",
+        "badge": "Survey research track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Write a definition sheet for two items: visits in the last seven days and visits in the last 30 days. Given visits 3, 8 and 20 days ago, show 1 and 3 under the two definitions and name the change required to compare."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draw a routing diagram for two questions. Everyone gets the first item. Q2 is for those who answer yes. Apply it to a yes, a no and a blank. Label who can reach Q2 and specify the approved decision a missing Q1 would need."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a methods disclosure note from the California questionnaire and New York City public-use indexes. Record modes visible in the California 2025 English adult listing and an example of what New York City publishes beside a 2020 questionnaire. Give a peer enough information to locate both sections."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Redline a proposed trend. In May eight of ten respondents answered an item about a week. In June eight of ten answered a broader monthly item. Report both completion rates and identify the evidence required to compare substantive answers. A reader should be able to tell which quantity does repeat."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Ask about the work behind the same column name",
+    "summary": "Choose one work sample to prepare and one employment condition to check. Ask your interviewers for an example from the role’s latest project.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Trace a form version",
+        "summary": "Identify the rule and version behind a column before counting blanks.",
+        "interviewQuestions": [
+          "Where would I find the version that was actually used?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Specify routing",
+        "summary": "Explain which responses lead to an item and which require policy review.",
+        "interviewQuestions": [
+          "Who tests skipped states before an instrument is accepted?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Give a defensible comparison",
+        "summary": "Show when equal labels mask different wording or time periods.",
+        "interviewQuestions": [
+          "When was the last time you removed a trend from a draft?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Handoff timing",
+        "summary": "Check how early you see draft forms or raw file documentation.",
+        "interviewQuestions": [
+          "How many days does data review have after an export arrives?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Feedback",
+        "summary": "Ask how supervisors develop someone who spots a problem but cannot make the change.",
+        "interviewQuestions": [
+          "Who would walk me through an ambiguity on my first survey?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Revision time",
+        "summary": "Find out whether wording, routing or language changes alter the deadlines.",
+        "interviewQuestions": [
+          "Who negotiates the release date when a change is necessary?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who signs off when a proposed change alters which people see an item?",
+      "Which questions are already specified and which would I get to redesign?",
+      "What would count as a useful first-quarter deliverable, and who would review it?"
+    ],
+    "crossTrackNote": "An assistant can gain deeper instrument knowledge by tracking where approved decisions enter records. Survey researchers need the same literacy to explain limits to clients.",
+    "offlinePrintHint": "Make a one-page note with the artifact you want to own, the person who approves it and the likely cost in time or training."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute trial: Separate the blanks or review the instrument",
+    "summary": "Choose one desk task and write four to six lines. The cases are generated and you need only the counts and rules shown here.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "V1 has 12 returns. Six were eligible because they answered yes to having previously attended. Four of those six answered the item about their last session and two were blank. The other six were correctly skipped. V2 has 12 returns and all 12 were eligible for the item about any session in the past month. Nine answered and three were blank. An answer earns one completed item regardless of its content. In the draft status table, expected skips and eligible blanks are merged into one missing category."
+      },
+      {
+        "text": "Nora Patel checks data Thursday at 10 a.m. and Liam Brooks clears or holds report wording Thursday at 1 p.m. The packet cannot establish why eligible answers are blank or how the instrument changes affect the substantive answers."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "California CHIS questionnaire index",
+        "href": "https://healthpolicy.ucla.edu/our-work/california-health-interview-survey-chis/chis-design-and-methods/survey-topics-and-questionnaires"
+      },
+      {
+        "label": "New York City CHS annual questionnaires and codebooks",
+        "href": "https://www.nyc.gov/site/doh/data/data-sets/community-health-survey-public-use-data.page"
+      }
+    ],
+    "taskA": {
+      "title": "Check the exported status",
+      "instruction": "Give both completion rates, expected skips and eligible blanks. Tell Nora what needs correcting before the draft uses the count. Give the check time, release time, and a remaining unknown."
+    },
+    "taskB": {
+      "title": "Write the comparability note",
+      "instruction": "Give both completion rates and say what changed between versions. State which claims can be presented separately and what stronger claim you would hold pending additional evidence. Name a remaining unknown and give both reviewers and their deadlines."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass by meeting the two Common checks and the two checks for your selected track. The other track’s checks do not count toward your score.",
+    "rubricItems": [
+      "Common: State 4/6 (66.7%) and 9/12 (75%) among eligible items.",
+      "Common: Name Nora at Thursday 10 a.m., Liam at Thursday 1 p.m., and one real unknown.",
+      "Track A: Reconcile each version to 12 and identify six expected V1 skips, none for V2.",
+      "Track A: Distinguish two V1 eligible blanks from three V2 eligible blanks and log the correction.",
+      "Track B: Name both the eligibility change and the reference-period change.",
+      "Track B: Hold a pooled substantive claim and identify evidence that could help assess equivalence."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "V1 has four completed and two blank eligible items plus six expected skips, totaling 12 returns. Completion is 4/6 or 66.7%. V2 has nine completed, three blank, zero expected skips, and 9/12 or 75%. Log how the draft lumped skips and eligible blanks. The reason for the blanks is unknown. Nora Patel checks this Thursday 10 a.m. Liam Brooks clears or holds wording Thursday 1 p.m.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Report V1 4/6 or 66.7% and V2 9/12 or 75% as version-specific item completion. V1 applied only to prior attendees and asked about their last session. V2 covered all returns and asked about any session in the past month. Hold a pooled substantive result pending evidence, such as an approved equivalence evaluation with common definitions. The packet does not show how the version change affected the substantive answers. Nora Patel checks Thursday 10 a.m. Liam Brooks decides Thursday 1 p.m."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Take one version log or design note into your job search. Use it to ask which department owns the work and whether the employer gives feedback on that kind of decision.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Social Science Research Assistants",
+        "href": "/en/career/jobs/social-science-research-assistants"
+      },
+      {
+        "label": "Survey Researchers",
+        "href": "/en/career/jobs/survey-researchers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How does pay compare for these two survey-related jobs?",
+      "answer": "The survey researcher national median is higher. Ask about pay bands, appointment months, guaranteed hours and how each employer compensates review periods. OEWS shows gross straight-time employee pay and excludes shift and overtime premiums and employer-paid benefits. Assistants can advance by owning harder reconciliations. Survey researchers can advance by owning design and comparability review. Repeated extraction or making cosmetic question changes without feedback can slow growth. Compare local cash, benefits and schooling at the same level of responsibility."
+    },
+    {
+      "id": "entry",
+      "question": "Does a research assistant need survey design experience?",
+      "answer": "Some jobs focus on data support and teach the questionnaire system on the job. Read the vacancy for the point where you would take ownership. If a role expects independent question design, ask what prior instrument work will qualify."
+    },
+    {
+      "id": "work",
+      "question": "What makes a survey researcher’s design artifact credible?",
+      "answer": "Connect the study question to eligibility, wording and the expected interpretation. A colleague should see how you would test whether the item works as intended and see which version the results refer to."
+    },
+    {
+      "id": "difference",
+      "question": "Can I compare two rates if the item label is the same?",
+      "answer": "Start with the question wording, eligible population and time reference. Identical labels can refer to different conditions. A comparable headline should make the necessary common definitions auditable."
+    },
+    {
+      "id": "ai",
+      "question": "How could a survey team use AI in 2026?",
+      "answer": "An employer-approved tool can propose wording alternatives or help organize a synthetic test checklist. An authorized human checks reference periods, routing, whether an instrument is understandable, and what a published statement can claim. Work from material permitted under the organization’s data policy and independently verify model output."
+    },
+    {
+      "id": "holland",
+      "question": "Which Holland code fits the work?",
+      "answer": "Both profiles emphasize Investigative and Conventional interests. The assistant’s ICS is worth exploring through a structured evidence handoff. The survey researcher’s ICE is worth exploring through a design decision you would need to explain and defend. Try the activities and check what a real job assigns."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Tasks and qualifications",
+      "links": [
+        {
+          "label": "Social Science Research Assistants tasks",
+          "href": "https://www.onetonline.org/link/summary/19-4061.00#Tasks"
+        },
+        {
+          "label": "Survey Researchers tasks",
+          "href": "https://www.onetonline.org/link/summary/19-3022.00#Tasks"
+        },
+        {
+          "label": "BLS typical education",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "BLS Survey Researchers",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/survey-researchers.htm"
+        },
+        {
+          "label": "O*NET research assistants work context and industries",
+          "href": "https://www.onetonline.org/link/summary/19-4061.00#WorkContext"
+        },
+        {
+          "label": "BLS Survey Researchers work environment",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/survey-researchers.htm#tab-3"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "May 2025 U.S. employee pay",
+      "links": [
+        {
+          "label": "BLS OEWS tables",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "label": "Survey methods and wage definition",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "Social Science Research Assistants percentiles",
+          "href": "https://www.onetonline.org/link/localwages/19-4061.00"
+        },
+        {
+          "label": "Survey Researchers percentiles",
+          "href": "https://www.onetonline.org/link/localwages/19-3022.00"
+        }
+      ]
+    },
+    {
+      "id": "places",
+      "title": "Public questionnaire documentation",
+      "links": [
+        {
+          "label": "California CHIS instruments",
+          "href": "https://healthpolicy.ucla.edu/our-work/california-health-interview-survey-chis/chis-design-and-methods/survey-topics-and-questionnaires"
+        },
+        {
+          "label": "New York City CHS yearly instruments",
+          "href": "https://www.nyc.gov/site/doh/data/data-sets/community-health-survey-public-use-data.page"
+        },
+        {
+          "label": "New York City CHS methodology",
+          "href": "https://www.nyc.gov/site/doh/data/data-sets/community-health-survey-methodology.page"
+        },
+        {
+          "label": "AAPOR disclosure standards",
+          "href": "https://aapor.org/standards-and-ethics/disclosure-standards/"
+        }
+      ]
+    }
+  ]
+}

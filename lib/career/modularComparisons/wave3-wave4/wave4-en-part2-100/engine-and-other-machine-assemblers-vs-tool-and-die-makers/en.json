@@ -1,0 +1,655 @@
+{
+  "pairId": "engine-and-other-machine-assemblers-vs-tool-and-die-makers",
+  "locale": "en",
+  "title": "Machine Assembler vs. Tool and Die Maker: Build the Machine or Its Tooling?",
+  "shortTitle": "Machine Assembler vs. Tool and Die Maker",
+  "description": "Compare U.S. machine assembly and tool and die work, pay, training, and shop conditions. Try a real drawing on paper.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A machine base will not line up on its fixture. One worker traces the fit through the build and records what happened; another checks whether the fixture's locating surfaces match the drawing. An engine and other machine assembler delivers an assembled or rebuilt machine or subassembly and its assigned checks. A tool and die maker makes, fits, repairs or verifies tooling used to produce parts. Choose between the work objects, not an imagined division between people who touch tools and people who do not. Assembly work can include machining or repairing parts, while tooling work can include assembling a fixture.",
+    "roleA": {
+      "badgeTitle": "Engine and other machine assembler",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Engine assembler; machine assembler",
+      "keywords": "Build sequence, parts, alignment, clearance and function"
+    },
+    "roleB": {
+      "badgeTitle": "Tool and die maker",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Toolmaker; die maker",
+      "keywords": "Dies, jigs, fixtures, drawing tolerances and fit"
+    },
+    "interviewBoundaryTitle": "Find the object you would own",
+    "interviewBoundaryQuestions": [
+      "Would I receive a machine build, a repair, or an inspection assignment, and what record marks the handoff?",
+      "Would I make and fit tooling, inspect it, or also support a production line when a fixture fails?"
+    ],
+    "riasecBoundaryNote": "Both displayed RCI labels rank the top three dimensions in the site interest vectors; the separate O*NET short code is RC for each. Interest in tasks is a reason to explore, not evidence of ability, qualification or authorization."
+  },
+  "topology": {
+    "title": "From tooling to a machine that can be checked",
+    "summary": "A machine manufacturer may build an engine or other assembly using fixtures and tools. The tooling record and the finished build record serve different purposes. The path below is a teaching example; the employer assigns actual responsibilities and approval.",
+    "ariaLabel": "Assembly and tooling exchange observations and verified records",
+    "leftZoneTitle": "Machine assembly",
+    "leftSteps": [
+      {
+        "title": "Prepare the build",
+        "detail": "Match parts, work instructions and drawing revision; identify missing inputs before assembly."
+      },
+      {
+        "title": "Position and assemble",
+        "detail": "Align components and record the build steps and observations required by the work instruction."
+      },
+      {
+        "title": "Check the build",
+        "detail": "Record assigned fit and function checks and route discrepancies to the designated person."
+      }
+    ],
+    "centerZoneTitle": "Shared fixture and machine",
+    "upperBridge": {
+      "title": "Assembly to tooling",
+      "line1": "Fixture ID and build observation",
+      "line2": "Drawing revision and affected component"
+    },
+    "lowerBridge": {
+      "title": "Tooling to assembly",
+      "line1": "Tool inspection record",
+      "line2": "Disposition and trial-build conditions"
+    },
+    "rightZoneTitle": "Tooling work",
+    "rightSteps": [
+      {
+        "title": "Read the tool drawing",
+        "detail": "Identify the relevant locating surfaces, dimensions and missing information."
+      },
+      {
+        "title": "Inspect or make tooling",
+        "detail": "Use the approved process and record dimensional results; distinguish measured facts from hypotheses."
+      },
+      {
+        "title": "Return evidence",
+        "detail": "Send results for the assigned disposition and preserve remaining inspection requirements."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work that reaches the next person",
+    "summary": "Read the first four dimensions, then expand for tools and materials, authority and handoff, entry and development, and trade-offs and growth. Both occupations can use precision measurement; their principal deliverables differ.",
+    "roleAColumn": "Engine and other machine assembler",
+    "roleBColumn": "Tool and die maker",
+    "expandButtonLabel": "Show 4 more rows: tools and materials, authority and handoff, entry and development, trade-offs and growth",
+    "collapseButtonLabel": "Hide 4 rows: tools and materials, authority and handoff, entry and development, trade-offs and growth",
+    "rows": [
+      {
+        "id": "0",
+        "dimension": "Deliverable",
+        "roleA": "A completed engine, machine or subassembly, with the fit or functional checks assigned to the build. The next user needs a clear record of its condition.",
+        "roleB": "A die, jig, fixture or other tooling, built or repaired to a controlled specification and accompanied by the assigned inspection record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "1",
+        "dimension": "Decisions and evidence",
+        "roleA": "Trace a mismatch to the part, sequence, fixture or instruction without assuming the cause. Record component identity and observations so another person can reproduce the issue.",
+        "roleB": "Compare relevant dimensions and locating features with the drawing. Separate an out-of-limit measurement from a proposed cause and route unresolved discrepancies.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Employers and demand",
+        "roleA": "Engine, turbine, power-transmission, machinery and other manufacturing employers offer distinct build settings. Product mix and order volume can change the work available.",
+        "roleB": "Machinery, transportation equipment, fabricated metal and plastics manufacturers use precision tooling. A plant may build, maintain or outsource tools depending on its operations.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Work environment",
+        "roleA": "A manufacturing floor can mean standing, handling parts, lifting aids, noise and a production schedule. Ask about actual lifting limits, workstations and shifts before accepting.",
+        "roleB": "A shop can involve machine-tool hazards, noise, safety equipment and repeated precision checks. A repair request can interrupt a planned job; ask how priorities and shifts are set.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools and materials",
+        "roleA": "Read assembly drawings and use hand tools, torque tools, calipers, micrometers, gauges and lifting equipment as trained and authorized. Some assignments include machining and rework.",
+        "roleB": "Read tooling drawings and use measuring instruments, machine tools and fitting equipment. A die, jig or fixture can require both fabrication and assembly rather than one isolated operation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "5",
+        "dimension": "Authority and handoff",
+        "roleA": "The assembler records the observation and carries out checks within the assigned process. A supervisor or other designated owner makes any disposition outside that authority.",
+        "roleB": "The toolmaker records findings and performs authorized work. A favorable tool measurement does not independently release the machine, change the drawing or settle every inspection.",
+        "defaultVisible": false
+      },
+      {
+        "id": "6",
+        "dimension": "Entry and development",
+        "roleA": "A high school education and employer training can be a starting point. Learn blueprint reading, safe handling and measurement through the actual job and its supervision.",
+        "roleB": "Training can combine on-the-job learning, technical school or apprenticeship. Reading tolerances and making accurate parts takes practice; obtain program costs and paid hours in writing.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Trade-offs and growth",
+        "roleA": "You may prefer the visible progress of a build, but schedules and repetitive operations may reduce time spent investigating a fault. Check whether a new hire gets supervised diagnostic work.",
+        "roleB": "You may prefer tracing dimensions to tooling performance, but a small error can demand remeasurement and a long wait for disposition. Check whether new hires can progress beyond repetitive support tasks.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A repeated offset on one fixture",
+    "summary": "In this simulated plant, three machine bases show an offset at the same inspection point after assembly on fixture F-12. The observation gives the team a lead, not a proven root cause.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "The assembler records the affected build identifiers, component revision, observed offset, inspection method and fixture ID. A comparison fixture has not been tested. The drawing and its release status need to be confirmed.",
+    "triggerCaveat": "The names and authority below are assigned only for this exercise. The actual site procedure decides who isolates equipment, performs work and approves a disposition.",
+    "rows": [
+      {
+        "stage": "Record the build",
+        "roleLabel": "Assembler",
+        "tone": "roleA",
+        "verifiedFacts": "Three recorded offsets are associated with F-12 in the simulated records.",
+        "openGaps": "A second fixture, part condition and repeat measurements are not yet known.",
+        "actionAndApproval": "The assembler reports the observations and holds the affected work for the supervisor to decide disposition."
+      },
+      {
+        "stage": "Inspect the tooling",
+        "roleLabel": "Tool and die maker",
+        "tone": "roleB",
+        "verifiedFacts": "The report identifies the fixture and measurement location.",
+        "openGaps": "The controlled tool drawing, measurement method, relevant locator and its condition require review.",
+        "actionAndApproval": "The toolmaker checks the fixture within assigned authority, records actual readings and submits the evidence; the designated supervisor decides any corrective disposition."
+      },
+      {
+        "stage": "Return and verify",
+        "roleLabel": "Supervisor and assembly team",
+        "tone": "roleA",
+        "verifiedFacts": "The reviewed tooling record and the decision are available before a trial build.",
+        "openGaps": "A fixture check alone does not establish that the assembled machine meets its own requirements.",
+        "actionAndApproval": "An authorized worker completes any approved correction; the designated supervisor authorizes the next step, and the assembly team records a separate trial-build check."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the handoff",
+    "recoveryAcceptanceCriteria": "Match the fixture ID and drawing revision to the inspection record; document the disposition and authorized work; then retain the trial assembly and functional-check results under the site procedure. A measured dimension is evidence about that dimension, not permission to release a complete machine.",
+    "defenseLayerNote": "Where servicing exposes workers to hazardous energy, use the employer’s relevant energy-control procedure and assigned authorization. This paper example provides no permission to adjust a real fixture or machine."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and credentials",
+    "summary": "National wage distributions describe workers in defined occupational categories. Your offer also depends on the work, the location, the employment terms and the amount of paid time.",
+    "salaryHeading": "Read the distribution before pricing an offer",
+    "salaryBody": "The national distributions overlap: an assembler at the 75th-percentile threshold ($74,920) is above the toolmaker median ($64,050). O*NET reproduces the May 2025 BLS OEWS annual 10th, 25th, 50th, 75th and 90th percentiles as $38,500 / $45,230 / $53,710 / $74,920 / $77,750 for SOC 51-2031 and $44,680 / $51,490 / $64,050 / $78,770 / $92,680 for SOC 51-4111. These exact national occupational categories share a period, market and annual unit; the $10,340 difference between medians is not a predicted individual raise. OEWS covers employees and reports straight-time gross wages, excluding overtime premiums and benefits.\n\nPay can include an hourly base, shift differential, overtime and employer benefits; the written offer determines what actually applies. A toolroom assignment may be graded by the scope of fabrication, inspection or repair responsibility, while an assembly assignment may distinguish routine build work from setup, troubleshooting or lead duties. These are questions about the employer’s pay system, not proven causes of a higher wage ceiling. California and Texas 2025 toolmaker medians were $77,030 and $55,470 respectively in O*NET’s BLS-based tables. They describe two state workforces, not a controlled cost-of-living or skill comparison.\n\nFor two offers in the same local market and at a similar level, compare guaranteed hourly pay multiplied by realistic paid hours and weeks, then show overtime, shift premiums, bonuses and benefits separately. Include commuting, tools, classroom costs and unpaid time. A paid apprenticeship earns wages while training, but its start date, raises and expenses vary by program. A school route may require tuition and borrowing before the first full-time job; compare net tuition after grants and loan repayment. At year five, model cumulative take-home resources using actual offers and training terms rather than assuming one path always wins.",
+    "certs": [
+      {
+        "name": "Registered apprenticeship",
+        "officialScope": "A paid structured training route can combine supervised work and classroom learning; individual programs set their terms. California lists one 48-month tool-and-die program.",
+        "workplaceBoundary": "One program length does not establish a national requirement or guarantee admission, hours, pay or a position.",
+        "verificationTips": "Read the current sponsor record, entrance requirements, wage progression and who credits the hours.",
+        "officialLinks": [
+          {
+            "label": "California DAS apprenticeship program",
+            "href": "https://www.dir.ca.gov/Databases/Das/results_aigdetail.asp?varOccId=4844",
+            "note": "One 48-month program, not a universal requirement."
+          }
+        ]
+      },
+      {
+        "name": "Employer training and school",
+        "officialScope": "BLS describes on-the-job training, apprenticeship, vocational school and community or technical college routes for machinists and tool and die makers.",
+        "workplaceBoundary": "A course completion, an employer’s skills assessment and a permission to operate equipment are separate decisions.",
+        "verificationTips": "Check tuition, grants, tool costs, supervised practice, completion requirements and whether the employer accepts the course.",
+        "officialLinks": [
+          {
+            "label": "BLS Occupational Outlook Handbook",
+            "href": "https://www.bls.gov/ooh/production/machinists-and-tool-and-die-makers.htm",
+            "note": "Training and work setting."
+          }
+        ]
+      },
+      {
+        "name": "Skills credentials",
+        "officialScope": "The Texas workforce career profile lists mechanical assembly credentials as examples associated with the occupation.",
+        "workplaceBoundary": "A listed skills credential is not shown by that list to be a nationwide license or a mandatory condition for every job.",
+        "verificationTips": "Check the issuing body’s current assessment and ask whether the specific employer requests or pays for the credential.",
+        "officialLinks": [
+          {
+            "label": "Texas Workforce Commission Career Check",
+            "href": "https://texascareercheck.com/OccupationInfo/OccupationSummary/51-2031.00/",
+            "note": "Assembler tasks and 2025 Texas hourly median."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four terms to put on paper",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Compensation",
+        "question": "Which base rate, differential, overtime, benefit and training amounts are guaranteed?"
+      },
+      {
+        "label": "Level",
+        "question": "Which build, inspection, repair or lead responsibilities determine the next pay grade?"
+      },
+      {
+        "label": "Core work",
+        "question": "When will a new hire first complete a supervised build or tooling assignment beyond repetitive support?"
+      },
+      {
+        "label": "Comparable offers",
+        "question": "How many paid hours and weeks, commuting costs and unpaid training hours belong in each calculation?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day paper portfolio",
+    "summary": "Choose one track and use public task descriptions and drawing examples. These are learning artifacts: no account, software purchase, equipment operation, machining or production release is needed. Label each assumption and simulated example.",
+    "tracks": [
+      {
+        "id": "assembly",
+        "title": "Machine assembly",
+        "badge": "Build records",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "From the O*NET assembler task list, draw a one-page component-to-subassembly map for an imagined gearbox. Include six labeled components, three assembly relationships and an assumed drawing revision. Mark the example as invented."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Turn your map into an ordered build and parts checklist. Include six steps, a parts-count column and two missing-input conditions that would stop your paper process. Do not prescribe real operating settings."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Using your Week 1 gearbox map and Week 2 checklist, write record A3 for one invented mismatch. Include object, assumed revision, observation, unknowns, recipient and unapproved status; distinguish observation from a possible explanation."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create an evidence index linking your Week 3 record A3 to two hypothetical post-correction fit or function records. Name the assumed disposition owner and explain why the fixture record and final build check answer different questions."
+          }
+        ]
+      },
+      {
+        "id": "tooling",
+        "title": "Tool and die making",
+        "badge": "Tooling records",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the DOE Figure 11 cylinder drawing (PDF page 93) and its answer page 94: annotate five elements, including the length dimension, its tolerance, the cylindricity control, the side view and end view. Calculate the 4.05–4.15 in length limits. This paper example does not certify a physical part."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use your Week 1 Figure 11 cylinder as the simulated workpiece. Draw a conceptual fixture around it and identify three locating contacts and the constraints they would provide. State assumptions, label the drawing as invented, and ask an experienced reviewer one question. This is a paper concept, not a cutting plan."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use your Week 1 cylinder and Week 2 fixture sketch to create inspection record T3: include the 4.1 ± 0.05 in length and simulated 4.17 in reading, calculate the 4.15 in upper limit and 0.02 in excess, and identify missing cylindricity and instrument evidence. Mark T3 unapproved; invent no other drawing limits."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use your Week 3 record T3 and Week 2 fixture sketch to write a one-page tooling handoff. Connect T3’s 4.17 in mismatch to the Figure 11 length review and evidence needed for a decision. Separate observation, uncertainty, proposed investigation and the designated disposition owner; do not approve production use."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Mark what you want to learn in the first list and what conditions you can accept in the second. The lists are independent: an attractive task cannot erase a schedule or physical constraint.",
+    "skillsHeading": "Skills to build",
+    "skillsOptions": [
+      {
+        "id": "build",
+        "track": "roleA",
+        "label": "Plan a build",
+        "summary": "Match a work instruction to parts, build sequence and a record of what was completed.",
+        "interviewQuestions": [
+          "What supervised subassembly can a new hire complete and document?"
+        ]
+      },
+      {
+        "id": "diagnose",
+        "track": "roleA",
+        "label": "Describe a mismatch",
+        "summary": "Separate the observed fit from possible explanations and provide enough detail for a handoff.",
+        "interviewQuestions": [
+          "Who checks a new assembler’s discrepancy record?"
+        ]
+      },
+      {
+        "id": "drawing",
+        "track": "roleB",
+        "label": "Interpret tooling drawings",
+        "summary": "Trace dimensions, tolerances and locating features to the controlled drawing and ask about missing information.",
+        "interviewQuestions": [
+          "Which drawings and checks will I practice first?"
+        ]
+      },
+      {
+        "id": "inspect",
+        "track": "roleB",
+        "label": "Record a measurement",
+        "summary": "Identify the feature, unit, limits and tool record before drawing a conclusion.",
+        "interviewQuestions": [
+          "How are measuring methods and inspection records taught?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to consider",
+    "conditionsOptions": [
+      {
+        "id": "shift",
+        "track": "roleA",
+        "label": "Build schedule",
+        "summary": "Examine start times, overtime notice, paid breaks and the effects of parts shortages on a shift.",
+        "interviewQuestions": [
+          "What did the last published shift rotation look like?"
+        ]
+      },
+      {
+        "id": "handling",
+        "track": "roleA",
+        "label": "Physical handling",
+        "summary": "Compare standing, reach, part weight, lifting aids and access to workstations with your needs.",
+        "interviewQuestions": [
+          "Which tasks and lifting aids are used on an ordinary shift?"
+        ]
+      },
+      {
+        "id": "shop",
+        "track": "roleB",
+        "label": "Shop environment",
+        "summary": "Look at machine guarding, hearing protection, housekeeping, training and the opportunity to stop for an unclear instruction.",
+        "interviewQuestions": [
+          "What training and supervision precede independent work?"
+        ]
+      },
+      {
+        "id": "interrupt",
+        "track": "roleB",
+        "label": "Repair interruptions",
+        "summary": "Understand whether the role switches between planned tooling work and urgent production support.",
+        "interviewQuestions": [
+          "How are competing requests prioritized and handed over?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring a job posting and ask for a real deliverable, its reviewer and one working condition."
+    ],
+    "crossTrackNote": "Both occupations can involve assembly, measurement and problem solving. Use the object you would deliver and the conditions of the actual opening to distinguish them.",
+    "offlinePrintHint": "Print or save your selected questions and compare two written offers side by side."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a cylinder handoff in five minutes",
+    "summary": "Choose either track and work on paper. The U.S. Department of Energy handbook shows a cylinder drawing and its tolerances; the two readings below are invented, not real production measurements. No equipment or site access is needed.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "DOE drawing handbook, Figure 11 and answers, PDF pages 93–94",
+        "href": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1016-93_VOL2.pdf#page=93",
+        "note": "Cylinder length and geometric control; the following page supplies the handbook’s units and answers."
+      }
+    ],
+    "factSummaryHeading": "Offline exercise material: ",
+    "factSummary": "Figure 11 shows a cylinder with length 4.1 ± 0.05; the handbook answer page identifies these lengths in inches. Two separate imaginary cylinders have simulated lengths of 4.12 in and 4.17 in. Treat them as two separate parts, not repeated measurements of one part. The drawing also shows a cylindricity control of 0.25 in, but no cylindricity readings, instrument details or calibration records are supplied. Assume the designated supervisor decides disposition and an authorized worker performs any correction.",
+    "taskA": {
+      "title": "Track A: assembly handoff",
+      "instruction": "Write an assembly handoff for both imaginary cylinders. Record each length and its status against the length limits, distinguish unknown checks, and request disposition before assuming either part is acceptable. State a separate check after any correction."
+    },
+    "taskB": {
+      "title": "Track B: tooling review",
+      "instruction": "Review the same drawing and simulated readings. Calculate the length interval and how far the longer reading exceeds its upper limit. Identify missing drawing or inspection evidence and the disposition owner. Do not prescribe an unverified repair."
+    },
+    "rubricTitle": "Check your work",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Meet the two shared checks and the two checks for your chosen track.",
+    "rubricItems": [
+      "Both: Record 4.12 in and 4.17 in as simulated readings on separate cylinders; do not assert whole-part conformity.",
+      "Both: Route the discrepancy to the designated supervisor for disposition and leave missing checks unknown.",
+      "Track A: Connect both records to the assembly handoff and request a separate post-correction build check.",
+      "Track A: Identify 4.12 in as within the length interval and 4.17 in as above it, without certifying either part.",
+      "Track B: Calculate 4.05–4.15 in and state that 4.17 in is 0.02 in above the upper length limit.",
+      "Track B: Request cylindricity and measurement-method evidence; do not authorize a repair or release."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Cylinder A has a simulated length of 4.12 in, within the 4.05–4.15 in length interval. Cylinder B reads 4.17 in, above the 4.15 in upper limit. I would attach both records to the assembly handoff and ask the designated supervisor for disposition before assuming either part can proceed. The cylindricity check and measurement conditions are unknown, so neither reading establishes a whole-part pass. After any authorized correction, record a separate trial-build fit and functional check under the site’s procedure.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The drawing gives a length of 4.1 ± 0.05 in, so the interval is 4.05–4.15 in. Simulated cylinder A is 4.12 in and falls within that length interval; cylinder B is 4.17 in, or 0.02 in above the upper limit. I would route both records to the designated supervisor for disposition, not release either part or authorize repair. Obtain the controlled drawing and missing cylindricity, instrument and calibration evidence before proposing work. A length check alone does not establish whole-part conformity."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Each tool serves a different decision. Pick the one that answers your current question; you do not need to take both tests.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore interests across six RIASEC dimensions.",
+        "purposeHint": "Use this when you have not chosen an activity to investigate.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on preferred work activities and conditions.",
+        "purposeHint": "Use this when the work environment is the open question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare careers",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put two career profiles side by side.",
+        "purposeHint": "Use this when machining or machinery maintenance also interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Prepare for a conversation",
+        "description": "Keep interview questions and observations together.",
+        "purposeHint": "Use this when you have an opening or employer to investigate.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each occupational profile",
+    "profileLinks": [
+      {
+        "label": "Engine and Other Machine Assemblers",
+        "href": "/en/career/jobs/engine-and-other-machine-assemblers"
+      },
+      {
+        "label": "Tool and Die Makers",
+        "href": "/en/career/jobs/tool-and-die-makers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare pay and career progression?",
+      "answer": "Compare the actual offer rather than assuming the national median is your first wage. Separate guaranteed hourly pay, paid weeks, overtime, shift differential and employer contributions; treat variable amounts as scenarios rather than guaranteed earnings. Ask which documented responsibilities determine a grade or wage step: building a complete subassembly, setting up a job, interpreting a tool drawing, inspecting a repaired fixture or leading others can be meaningful distinctions in an employer’s system. Avoid a role whose training plan leaves you indefinitely doing only repetitive handling or copying with no route to the core build or tooling work. Compare offers in the same city and at similar experience, show paid hours and benefits separately, and subtract commuting, tools and unpaid education costs. The data do not establish that one specific skill causes a higher lifetime income."
+    },
+    {
+      "id": "entry",
+      "question": "Can I enter without a four-year degree?",
+      "answer": "Yes. These occupations can be entered through employer training, technical education or, for toolmaking, an apprenticeship; the requirements depend on the opening and program. A paid training offer can start income while skills develop, whereas a school program can create tuition and living costs before full-time employment. Compare the net cost after grants, any loan repayment, the dates you actually start earning and who records your supervised work. Project five years only with actual program and wage-step terms; admission and continued employment are not guaranteed."
+    },
+    {
+      "id": "license",
+      "question": "Is a tool and die apprenticeship a nationwide license requirement?",
+      "answer": "No such nationwide mandate is established by these sources. A registered apprenticeship is a training pathway, not automatically an occupational license. California’s published 48-month example describes one program, and Texas career information lists skills credentials as examples. A sponsor can require prerequisites or an employer can prefer a credential without either becoming a nationwide legal requirement. Check the current sponsor, issuing body and job description for the specific condition."
+    },
+    {
+      "id": "switch",
+      "question": "Can an assembler move into tool and die making?",
+      "answer": "Yes, with additional preparation matched to the role. Bring examples of drawing interpretation, fit checks and clear discrepancy records. Add supervised experience interpreting tolerances, measuring features and making or repairing tooling where the employer or program offers it. An assembly title alone does not establish machine-tool competency. In the reverse direction, a toolmaker can use inspection knowledge while learning the build sequence and final checks for the particular machine."
+    },
+    {
+      "id": "fixture",
+      "question": "Does a passing fixture measurement release the machine?",
+      "answer": "No. One fixture measurement answers whether that feature met its stated limit under the measurement conditions. Other fixture features, the assembly fit and functional checks can remain open. Record the measurement and its drawing revision, route any discrepancy for authorized disposition, and retain separate evidence for the machine build. The person empowered to release a part or machine is determined by the site’s procedure, not by the job title in this article."
+    },
+    {
+      "id": "automation",
+      "question": "What can software and AI assist with in 2026?",
+      "answer": "A spreadsheet can organize measurement records and compare entered values against specified limits; CAD or CAM tools can support drawing and manufacturing workflows where the employer uses them. An AI assistant may help draft a handoff, but its output is not a measurement or an approval. A trained person must verify the drawing revision, actual readings, units, missing features and the suitability of the proposed next step. The designated authority decides disposition and any authorized worker follows the site process. These examples do not quantify job replacement or forecast adoption."
+    },
+    {
+      "id": "conditions",
+      "question": "What might make either job a poor fit?",
+      "answer": "A production shift with sustained standing or repetitive work may not fit your needs even if you enjoy assembly. A toolroom may require careful repeated measurement, noisy equipment and interruptions for repairs even if you like solving dimensional problems. Ask to see the actual workstation and training plan, how tasks are rotated, what assistance is available for handling parts, and how a worker can report an unclear or unsafe instruction. Compare the answers with your own schedule and physical requirements."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupation tasks and wages",
+      "links": [
+        {
+          "label": "O*NET: Engine and Other Machine Assemblers",
+          "href": "https://www.onetonline.org/link/summary/51-2031.00",
+          "note": "Tasks and occupational identity."
+        },
+        {
+          "label": "O*NET: Tool and Die Makers",
+          "href": "https://www.onetonline.org/link/summary/51-4111.00",
+          "note": "Tasks and occupational identity."
+        },
+        {
+          "label": "O*NET national assembler wages",
+          "href": "https://www.onetonline.org/link/localwages/51-2031.00",
+          "note": "BLS 2025 wage estimates reproduced by O*NET."
+        },
+        {
+          "label": "O*NET national toolmaker wages",
+          "href": "https://www.onetonline.org/link/localwages/51-4111.00",
+          "note": "BLS 2025 wage estimates reproduced by O*NET."
+        },
+        {
+          "label": "O*NET California toolmaker wages",
+          "href": "https://www.onetonline.org/link/localwages/51-4111.00?st=CA",
+          "note": "May 2025 state estimates."
+        },
+        {
+          "label": "O*NET Texas toolmaker wages",
+          "href": "https://www.onetonline.org/link/localwages/51-4111.00?st=TX",
+          "note": "May 2025 state estimates."
+        },
+        {
+          "label": "Texas Workforce Commission Career Check",
+          "href": "https://texascareercheck.com/OccupationInfo/OccupationSummary/51-2031.00/",
+          "note": "Assembler tasks and 2025 Texas hourly median."
+        },
+        {
+          "label": "BLS Occupational Outlook Handbook",
+          "href": "https://www.bls.gov/ooh/production/machinists-and-tool-and-die-makers.htm",
+          "note": "Training and work setting."
+        },
+        {
+          "label": "BLS machinery manufacturing",
+          "href": "https://www.bls.gov/iag/tgs/iag333.htm",
+          "note": "Industry employment context."
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "title": "Training and state examples",
+      "links": [
+        {
+          "label": "California DAS apprenticeship program",
+          "href": "https://www.dir.ca.gov/Databases/Das/results_aigdetail.asp?varOccId=4844",
+          "note": "One 48-month program, not a universal requirement."
+        },
+        {
+          "label": "Texas Workforce Commission Career Check",
+          "href": "https://texascareercheck.com/OccupationInfo/OccupationSummary/51-2031.00/",
+          "note": "Assembler tasks and 2025 Texas hourly median."
+        },
+        {
+          "label": "BLS Occupational Outlook Handbook",
+          "href": "https://www.bls.gov/ooh/production/machinists-and-tool-and-die-makers.htm",
+          "note": "Training and work setting."
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Public drawing and paper learning sources",
+      "links": [
+        {
+          "label": "DOE Engineering Symbology, Prints, and Drawings, Figure 11 and answers",
+          "href": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1016-93_VOL2.pdf#page=93",
+          "note": "PDF pages 93–94: cylinder example and answer key in inches; paper-learning input."
+        }
+      ]
+    },
+    {
+      "id": "methods-safety-training",
+      "title": "Wage methods, safety and education",
+      "links": [
+        {
+          "label": "BLS 2025 OEWS survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Coverage, wage definition and exclusions."
+        },
+        {
+          "label": "BLS percentile wage definitions",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Interpretation of wage distribution thresholds."
+        },
+        {
+          "label": "OSHA hazardous energy control",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147",
+          "note": "Scope and control of unexpected energization during servicing."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Comparing net education costs and funding."
+        },
+        {
+          "label": "BLS Assemblers and Fabricators Handbook",
+          "href": "https://www.bls.gov/ooh/production/assemblers-and-fabricators.htm",
+          "note": "Work and training context for the broader group."
+        },
+        {
+          "label": "Registered Apprenticeship overview",
+          "href": "https://www.apprenticeship.gov/sites/default/files/Apprenticeship101-20260501.pdf",
+          "note": "Paid work, mentorship and instruction."
+        },
+        {
+          "label": "BLS state occupational employment charts",
+          "href": "https://www.bls.gov/oes/2024/may/occ_state_emp_chart/occ_state_emp_chart_data.htm",
+          "note": "May 2024 state employment, not wage estimates."
+        }
+      ]
+    }
+  ]
+}

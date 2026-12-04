@@ -1,0 +1,680 @@
+{
+  "pairId": "electrical-and-electronics-installers-and-repairers-transportation-equipment-vs-electricians",
+  "locale": "en",
+  "title": "Transportation Equipment Electronics Workers vs. Electricians: Onboard Electronics or Building Wiring?",
+  "shortTitle": "Transportation Equipment Electronics Workers vs. Electricians",
+  "description": "Compare fleet electronics and premises electrical work through rail depot records, supervised trade routes, work conditions and U.S. pay.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "The radio on a locomotive and the lights in its depot are both on the maintenance list. The stalled radio ticket belongs with the fleet team. The lighting ticket belongs with the building team. Transportation equipment electronics workers install and service electrical or electronic equipment on platforms such as rail and marine equipment. Electricians work on premises wiring and electrical systems in settings such as construction and facilities maintenance. Both need accurate records, and they take them to different reviewers. Choose the kind of work order you want to own: a platform-specific equipment history or a site assignment that moves through drawings, inspections and trade supervision.",
+    "roleA": {
+      "badgeTitle": "Transportation Equipment Electronics Workers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Electronic Bench Technician, Locomotive Electrician",
+      "keywords": "Locomotive inspection report, fleet asset register, equipment record"
+    },
+    "roleB": {
+      "badgeTitle": "Electricians",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Industrial Electrician, Electrical Journey Person",
+      "keywords": "Panel schedule, National Electrical Code, C-10 contractor, apprenticeship"
+    },
+    "interviewBoundaryTitle": "Ask which system you would be assigned to",
+    "interviewBoundaryQuestions": [
+      "Can a new fleet technician see a complete equipment record across shifts, and which lead accepts the documentation?",
+      "Which electrical apprentice or trainee classification applies to this premises assignment, and who documents work experience?"
+    ],
+    "riasecBoundaryNote": "Both profiles put hands-on activity and orderly records first. A rural service site, busy shop or rotating shift can change how the same interests feel in practice. The Holland letters identify the three highest dimensions in FermatMind’s occupational interest vector. Use them to compare what sounds engaging. Judge skill, training, eligibility and employer selection separately."
+  },
+  "topology": {
+    "title": "Two ticket tracks at one facility",
+    "summary": "A depot may coordinate the train asset and the building in the same planning meeting. The records diverge because an asset condition and a premises work scope have different owners and review histories.",
+    "ariaLabel": "Two ticket tracks at one facility",
+    "leftZoneTitle": "Fleet equipment record",
+    "leftSteps": [
+      {
+        "title": "Identify the platform",
+        "detail": "Match the report to the locomotive or other individual asset and its component record. Confirm which record is current."
+      },
+      {
+        "title": "Document the open item",
+        "detail": "Keep the asset ID and evidence reference together, and make an outstanding review visible at the shift change."
+      },
+      {
+        "title": "Route to fleet review",
+        "detail": "Submit the record to the lead assigned to that equipment. The review has a distinct entry in the fleet system."
+      }
+    ],
+    "centerZoneTitle": "Depot schedule",
+    "upperBridge": {
+      "title": "Fleet sends",
+      "line1": "Asset ID, evidence reference and open status",
+      "line2": "The lead can see which record needs review"
+    },
+    "lowerBridge": {
+      "title": "Facilities sends",
+      "line1": "Premises location and work scope",
+      "line2": "Separately attach inspection or project review evidence"
+    },
+    "rightZoneTitle": "Premises electrical record",
+    "rightSteps": [
+      {
+        "title": "Identify the site scope",
+        "detail": "Match the room and equipment reference to the premises work order and current panel schedule. Check who supervises the assignment."
+      },
+      {
+        "title": "Capture the premises record",
+        "detail": "Record completion evidence and open documentation points against the right location. Note which items need the inspector or supervisor."
+      },
+      {
+        "title": "Route to facilities review",
+        "detail": "Send the records to the named facilities lead and identify any separate inspection documentation the premises job requires."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the object, site and supervision",
+    "summary": "A fleet job follows equipment as it moves. A construction or maintenance electrician follows a building’s scope, drawings and trade responsibilities. Both can be demanding shifts for very different reasons.",
+    "roleAColumn": "Transportation Equipment Electronics Workers",
+    "roleBColumn": "Electricians",
+    "expandButtonLabel": "Show 3 more rows: Employers and cycles, What gets reworked, Transferable experience",
+    "collapseButtonLabel": "Hide the 3 extra rows",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "An electronic work order and asset record tied to a specific locomotive, vessel or shop asset. The record gives the next technician a reliable equipment identity and shows what is documented, what was reviewed and what still needs attention. Railroad reporting examples have their own federal scope.",
+        "roleB": "A premises wiring work record, scope and review evidence, tied to assigned construction or maintenance. A drawing or panel schedule identifies the affected location. The team can distinguish what the installer recorded from what the designated inspection or approval actually covers.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "First-line tools",
+        "roleA": "Fleet asset register, electronic work order, versioned equipment documents and event history. A locomotive inspection report has a use defined by the railroad’s governing framework. An internal fleet ticket can cross-reference it without turning the internal ticket into a regulatory report.",
+        "roleB": "Site plan, panel schedule, work order and National Electrical Code where adopted and relevant. A licensed or certified worker’s job may involve equipment tools. For desk comparison, follow the work record, drawing issue and designated supervisor or inspection reference.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Approval and signatures",
+        "roleA": "The employer assigns work within the platform and procedure. Who records or signs a formal item depends on that ruleset and record. For the locomotive rule there are stated reporting roles. A document ticket closure and broader fleet authority have separate records.",
+        "roleB": "Individual electrician credentials, employer or contractor license and approval of a job are separate checks. An apprentice can have an individual license with supervised scope. Whether a local inspection or other approval is needed is a project question.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Work setting and trade-offs",
+        "roleA": "Look for shop, yard or field coverage and the shift that inherits unresolved equipment records. Rail and marine jobs may have access windows or varying weather exposure. An intermittent open item can outlast your shift and show up again in the next planning cycle.",
+        "roleB": "Construction may involve standing, physical work, ladders and coordination around other trades. Facilities maintenance can include backlogs or time windows when space is available. Ask about lifting, travel, indoor and outdoor time, schedule gaps and which hours are reimbursed.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Entry and career changes",
+        "roleA": "BLS identifies a postsecondary nondegree award and moderate-term on-the-job training as typical for this occupational row. Compare a public technical certificate’s curriculum with the target fleet assignment, and identify the minimum supervised work the employer expects.",
+        "roleB": "The BLS typical path is a high school diploma or equivalent plus apprenticeship. Local rules and classification depend on location and work. A career changer should check which previous hours count, who verifies them and whether a program offers paid work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Employers and cycles",
+        "roleA": "Compare rail or water transportation operators and specialist maintenance shops. A fleet operator can have recurring maintenance records and planned windows. A shop may see jobs from different customers. Ask how new hires split evidence review versus repetitive parts or ticket handling.",
+        "roleB": "Electrical contractors and employer facilities groups can run on different schedules. A construction assignment may follow a phased project and shift to a new site. A facilities assignment may keep the same sites and involve a recurring maintenance backlog.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "What gets reworked",
+        "roleA": "A repeated equipment issue can be hard to track when the asset, module or prior evidence is keyed wrong. Good records let you tell a fresh report from another reference to the same open item, even if the assignment moves across shifts.",
+        "roleB": "Rework can come from an outdated drawing, a missing trade coordination detail or a work order that identifies the wrong space. A clear change note shows exactly which location or review needs attention and who saw the old version.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "Transferable experience",
+        "roleA": "Traceability, equipment records and shift handoff can carry into industrial maintenance or fleet planning. Moving into premises electrical work still requires training and authorization for the assigned scope and location.",
+        "roleB": "Experience with drawing revisions, inspection records and supervised work is transferable to equipment service. A fleet employer may want evidence you can manage asset data or work with different reporting rules before assigning platform work.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A rail depot has a fleet backlog and a building backlog",
+    "summary": "In this simulated records handoff, a train radio report and a depot lighting report were combined under one status. Unbundling them lets each team see what it can close on paper.",
+    "triggerLabel": "The dispatch note: ",
+    "triggerBody": "A fleet work order includes a locomotive asset and an outstanding evidence reference. The building lighting request shows a reviewed plan revision but the required facilities review entry is blank.",
+    "triggerCaveat": "The two named leads review their own records under this example. It only concerns documentation and says nothing about operating equipment or the building.",
+    "rows": [
+      {
+        "stage": "Attach the fleet material",
+        "roleLabel": "Fleet electronics worker",
+        "tone": "roleA",
+        "verifiedFacts": "There is a valid locomotive asset ID and a fleet work order.",
+        "openGaps": "A missing evidence reference blocks the assigned fleet review.",
+        "actionAndApproval": "Record the missing item and send it to the fleet lead. The lead accepts the evidence for the example ticket."
+      },
+      {
+        "stage": "Keep the site record separate",
+        "roleLabel": "Electrician",
+        "tone": "roleB",
+        "verifiedFacts": "The lighting request identifies a room and a reviewed plan revision.",
+        "openGaps": "The facilities entry and any required inspection evidence are still absent.",
+        "actionAndApproval": "Prepare the premises documentation under the supervisor. Send it to the facilities lead for the example review."
+      },
+      {
+        "stage": "Update status after review",
+        "roleLabel": "Records coordinator",
+        "tone": "roleA",
+        "verifiedFacts": "Each lead’s response can be linked to its own record.",
+        "openGaps": "Any missing decision keeps that ticket open.",
+        "actionAndApproval": "The coordinator records the outcome on the separate tickets after each owner has decided."
+      }
+    ],
+    "recoveryAcceptanceTitle": "The records can close independently",
+    "recoveryAcceptanceCriteria": "Fleet requires its equipment documentation and designated review. Facilities requires a correct site record and its assigned review. Maintain a ticket ID and release history for each stream so the next shift sees what remains outstanding.",
+    "defenseLayerNote": "An umbrella project name can coordinate deadlines. Closure evidence must stay on the record that actually earned it."
+  },
+  "payAndCerts": {
+    "title": "Compare a paid trade route with fleet training",
+    "summary": "The path to the first paid month and the route to the next wage step can matter as much as the national median. Use a written apprenticeship or school schedule beside the annual wage comparison.",
+    "salaryHeading": "May 2025 annual wage percentiles and offer math",
+    "salaryBody": "Transportation equipment electronics has a higher national median, but the electrician 75th percentile, $83,940, is close to the fleet electronics median of $84,890. May 2025 BLS OEWS shows the annual 10th, 25th, 50th, 75th and 90th percentiles, in that order. Transportation Equipment Electronics Installers and Repairers (49-2093): $50,750 / $63,560 / $84,890 / $98,850 / $116,810. Electricians (47-2111): $42,640 / $49,430 / $63,190 / $83,940 / $108,510. These are separate detailed occupation rows from the same U.S. release, in annual dollars. California medians were $84,820 and $76,160 respectively, versus $87,360 and $78,750 in New York. The same-period, same-market rows can be subtracted as descriptive wage comparisons. A city, starter job or individual requires its own evidence. The survey covers wage and salary employees. Straight-time wages exclude overtime premiums and employer benefits, and the survey excludes self-employment.\n\nFleet offers can price hourly coverage, a scheduled shift and overtime separately. Construction offers can price work by apprentice classification or another trade grade, with contract wages, benefits and travel conditions itemized. A facilities electrician posting may use a different base and schedule from a project contractor. When progression depends on documented hours or the employer’s classification system, confirm which records control the wage step. An individual certificate and the employer’s authority to contract address different business needs.\n\nCompare a fleet technical program’s tuition, fees, grants and first paid work date with the actual apprentice wage calendar. Add separate lines for paid instruction if offered, tools, dues and commuting. If a two-year degree option is on the table, calculate its incremental net cost and debt service before adding its projected paid months. Registered Apprenticeship combines paid work with instruction, while a classroom route can delay earnings. At year five add only defensible wages and subtract education and work costs. Keep benefit values and differentials separate when normalizing offers in one city.",
+    "certs": [
+      {
+        "name": "Electrician certification and contractor authority",
+        "officialScope": "The U.S. pathway depends on state and local law. California DIR addresses workers doing covered work for a C-10 contractor and explains certification, apprentice and trainee routes. The C-10 is a contractor classification.",
+        "workplaceBoundary": "An employer or qualifying individual can hold a contractor credential. A worker’s eligibility for a particular assignment and the person recording supervision are separate checks.",
+        "verificationTips": "Check the relevant DIR classification, C-10 business status and approved supervision or training route. Match the records to the type of work you will be assigned.",
+        "officialLinks": [
+          {
+            "label": "California DIR electrician certification program",
+            "href": "https://www.dir.ca.gov/dlse/ECU/ElectricalTrade.html",
+            "note": "C-10 contractor employee scope and exam program."
+          },
+          {
+            "label": "California DIR electrician certification FAQs",
+            "href": "https://dir.ca.gov/dlse/ECU/ecu_faq.htm",
+            "note": "Certification under a C-10 contractor; individual, qualifying person and apprentice distinctions."
+          },
+          {
+            "label": "California DIR electrician trainee",
+            "href": "https://dir.ca.gov/DLSE/ECU/Electricaltrainee.htm",
+            "note": "Trainee registration, school and supervised experience."
+          },
+          {
+            "label": "California electrician certification eligibility",
+            "href": "https://www.dir.ca.gov/t8/291_1.html",
+            "note": "Title 8 §291.1: exam and experience routes by class."
+          }
+        ]
+      },
+      {
+        "name": "Electrical apprentice and written training plan",
+        "officialScope": "Texas TDLR describes an individual apprentice license for covered electrical work under general supervision of a Master Electrician, Journeyman Electrician or Residential Wireman, subject to exemptions.",
+        "workplaceBoundary": "A Registered Apprenticeship is a paid training pathway with job instruction. State licensing, employer requirements and payment for related instruction depend on the program and work.",
+        "verificationTips": "Get the program’s wage schedule, paid hours and experience recording in writing. Confirm with the state or local authority which route fits the employer’s work.",
+        "officialLinks": [
+          {
+            "label": "Texas TDLR electrical apprentice license",
+            "href": "https://www.tdlr.texas.gov/electricians/apply/individuals/apprentice-electrician.htm",
+            "note": "Who must be licensed; exceptions, covered premises work and supervisor categories."
+          },
+          {
+            "label": "U.S. Department of Labor Registered Apprenticeship",
+            "href": "https://www.apprenticeship.gov/about-us",
+            "note": "Registered Apprenticeship and paid pathways with work-based learning."
+          }
+        ]
+      },
+      {
+        "name": "Transport scope and sector records",
+        "officialScope": "The FRA locomotive rule describes the inspection report and roles in a covered rail setting. Aviation maintenance has a separate FAA ruleset with credential and privilege boundaries.",
+        "workplaceBoundary": "A shop authorizes equipment assignments and may require sector qualifications. A fleet title does not transfer approval to premises systems or into an aviation or marine occupation.",
+        "verificationTips": "Ask the employer to identify the platform, the regulatory record you will use and which individual conducts or accepts the review.",
+        "officialLinks": [
+          {
+            "label": "FRA locomotive inspection report requirements",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol4/xhtml/CFR-2025-title49-vol4-part229.html",
+            "note": "49 CFR 229.21(a), report scope, identification, recording and signature. Limited to covered locomotives."
+          },
+          {
+            "label": "FAA aviation maintenance career guidance",
+            "href": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_65-30B.pdf",
+            "note": "AC 65-30B §17.2.1, May 23, 2023. Aircraft example only."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "What to verify before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Training",
+        "question": "Which wage steps require elapsed time, completed instruction or verified work hours?"
+      },
+      {
+        "label": "Reach",
+        "question": "How often do you change sites or finish a scheduled shift at a different yard, and who pays that travel?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who can sign my training record, who assigns premises work and who can accept the finished paperwork?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build a fleet or premises paperwork portfolio",
+    "summary": "Read the public government and occupational pages in the source list. Keep every exercise on paper and use invented IDs. An interviewer should be able to see how you separate role, evidence and scope.",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "Fleet records track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the FRA daily inspection report rule to inventory source fields, including asset ID, time and responsible role. Build one labeled training record for an imagined depot, and attach a map showing which fields come from the cited rule and which you added."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use O*NET’s transportation electronics tasks to compare three asset records. Write a cross-reference table linking each fleet asset, equipment record and date. Add a duplicated identifier and show the one anomaly a second reader can find using your table."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use NASA’s configuration identification section for a paper-only version timeline. Give three records different issue dates and record which evidence still applies. A reviewer should be able to say what was known at the start of each simulated shift."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the FRA report scope and O*NET tasks to design a relay between two imagined crews. Identify open versus reviewed entries, record one clear escalation owner, and have a reader reconstruct the open count without an oral explanation."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "Premises trade planning track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read California’s electrician certification and trainee pages. Write a one-page decision tree for a C-10 job seeker showing where worker status, employer credential and supervisor choice are separate. Cite an official reference for each decision."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use TDLR’s apprentice page and federal Registered Apprenticeship guidance to compare two mock entry calendars. Mark paid hours, education dates and when wages change. Make every cash-flow assumption visible."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read OSHA’s construction electrical responsibility page for the employer role and O*NET’s electrician task overview for records. Make a two-column paper assignment map for a mock construction placement and identify three questions to take to a supervisor."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a paper work order with revision V2, one assigned supervisor and two blank permission fields. Use it with your certification map to produce a one-page onboarding packet. Include site name, training status, documentation reviewer and two unresolved permissions. Pass when a reader can distinguish hiring, supervision and acceptance."
+          }
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with two depot records",
+    "summary": "Choose one role and write a paper handoff. The federal rail reference offers a real example of a record tied to an identified locomotive. The two desk records and example release rules below are invented. No field checks are part of the task.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Desk materials: ",
+    "factSummary": "At the 3 p.m. handoff, fleet work order F-19 is for locomotive L-22. It refers to equipment note E-17, which is attached, and rail record Q-03, which is missing. A form with attachment Q-04 is for locomotive L-29.\n\nPremises work order P-42 is for room D-4. It has plan H-7 revision C attached and a blank facilities review field. The shared note says “both complete,” and neither ticket has been approved.\n\nIn the example the fleet lead accepts the fleet paperwork. The facilities lead accepts the premises paperwork. Only the records coordinator changes each ticket’s status, after that ticket’s lead has approved it.",
+    "publicLinks": [
+      {
+        "label": "FRA locomotive inspection report requirements",
+        "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol4/xhtml/CFR-2025-title49-vol4-part229.html",
+        "note": "49 CFR 229.21(a), report scope, identification, recording and signature. Limited to covered locomotives."
+      }
+    ],
+    "taskA": {
+      "title": "Track A — reconcile the fleet ticket",
+      "instruction": "Write the matching asset and evidence references and state which fleet evidence is missing. Identify who reviews the paper packet and what the coordinator can record today."
+    },
+    "taskB": {
+      "title": "Track B — reconcile the premises ticket",
+      "instruction": "Write the location, work order and drawing reference for premises review. Exclude the fleet attachment, name the open facilities review and state who records final status."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your selected track.",
+    "rubricItems": [
+      "Common: Keep F-19 and P-42 separate and open, with Q-03 missing and facilities review blank.",
+      "Common: Treat the shared note as inadequate and keep Q-04 with L-29.",
+      "Track A: Match L-22 and E-17 to F-19 and identify the fleet lead as reviewer.",
+      "Track A: Keep F-19 open in the coordinator’s record until fleet approval is documented.",
+      "Track B: Match room D-4 and plan H-7 revision C to P-42, with no fleet attachment.",
+      "Track B: Route to the facilities lead. The coordinator changes P-42 status after approval."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "I would keep both tickets open despite the shared note. F-19 belongs to L-22 and has E-17 attached. It still lacks Q-03. Q-04 belongs to L-29 and stays outside F-19. P-42 still has no facilities review in its own record. I would give the F-19 paperwork to the fleet lead with the missing reference visible. The coordinator can show F-19 as open today and only updates the final status after the fleet lead’s approval is recorded.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The shared note cannot support a closeout. F-19 still lacks Q-03 and the Q-04 attachment belongs to L-29. Both tickets remain open. My premises packet for P-42 names room D-4 and plan H-7 revision C. Keep all fleet material out. The facilities lead has yet to accept it, so I would route the reviewed plan reference and blank review field to that lead. Only the records coordinator changes P-42’s final status once its approval is recorded."
+  },
+  "checklist": {
+    "title": "Check the skills and schedule separately",
+    "summary": "Pick evidence you can already demonstrate and conditions that determine whether a job is sustainable for you.",
+    "skillsHeading": "Skills to demonstrate",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Identify the exact asset",
+        "summary": "Follow one equipment ID across records and shifts.",
+        "interviewQuestions": [
+          "How does the team keep repeated reports from being merged incorrectly?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Read the scope line",
+        "summary": "Find the site and approved project reference on paper.",
+        "interviewQuestions": [
+          "Who checks a trainee’s work records and assigns the next item?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Keep evidence traceable",
+        "summary": "Log the source and reviewer so the next shift can reconstruct the open item.",
+        "interviewQuestions": [
+          "Can I see a redacted example of a handoff the team accepted?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Yard shifts",
+        "summary": "Decide what rotating schedule or occasional outside exposure you can handle.",
+        "interviewQuestions": [
+          "What did last month’s overnight schedule look like?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Site movement",
+        "summary": "Set a limit for travel, carrying equipment and last-minute site changes.",
+        "interviewQuestions": [
+          "How much site movement and heavy work was in the apprentice’s last full week?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Paid training",
+        "summary": "Decide whether the paid timetable works with your living costs.",
+        "interviewQuestions": [
+          "Which classes and supervised hours are paid?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can a new fleet technician see a complete equipment record across shifts, and which lead accepts the documentation?"
+    ],
+    "crossTrackNote": "A clean work order does not tell you whether you can live with the shift, travel or physical demand. Take each decision separately.",
+    "offlinePrintHint": "Print or copy the selected questions before your conversation."
+  },
+  "tools": {
+    "title": "Use a next step that tests your plans",
+    "summary": "A fleet record and a premises record show who would be your next supervisor. If compensation, training or site conditions are still unclear, use the worksheet to bring those questions to the right person.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Map which kinds of work activities hold your attention.",
+        "purposeHint": "Use it while your career direction is still open.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and job conditions.",
+        "purposeHint": "Use it when the work environment or weekly schedule is the sticking point.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the shortlist",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two occupations",
+        "description": "Put another occupation next to one of these roles and compare their public profiles.",
+        "purposeHint": "Use it once you have two plausible alternatives.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next actions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Organize your interview questions",
+        "description": "Capture one example of a role’s work and the questions you still need answered.",
+        "purposeHint": "Use it before your next interview or informational conversation.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read both full job profiles",
+    "profileLinks": [
+      {
+        "label": "Transportation Equipment Electronics Installers and Repairers",
+        "href": "/en/career/jobs/electrical-and-electronics-installers-and-repairers-transportation-equipment"
+      },
+      {
+        "label": "Electricians",
+        "href": "/en/career/jobs/electricians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "scope",
+      "question": "Which path fits someone who wants to work around trains?",
+      "answer": "Start with transportation equipment electronics if the job duties concern onboard equipment and platform records. A railroad may also employ electricians on facility systems. Check which asset or building appears on a sample work order, and whether the role reports to the yard, a supplier, a facilities group or a contractor."
+    },
+    {
+      "id": "pay",
+      "question": "What makes one fleet or electrician offer financially stronger?",
+      "answer": "Start with the employer’s paid calendar. 1. In fleet work separate base hours, shift differential, overtime and travel pay. In apprenticeship check wage steps and instruction hours. 2. Identify whether the employer rewards documented hours, a specialty classification or responsibility for reviewed closeout records. 3. Avoid becoming a ticket runner or helper whose work never reaches a qualified mentor or a countable task. 4. Compare guaranteed annual hours in the same city, plus training fees, benefits start date, union dues if any and commuting. Put unpaid gaps between projects in a separate case."
+    },
+    {
+      "id": "automation",
+      "question": "What can spreadsheet tools do for electrical job records in 2026?",
+      "answer": "Excel for Microsoft 365 and Excel 2024 document SUMIFS, which can total figures filtered by categories such as asset group and ticket status. A person still verifies the source asset, date and evidence attachment and checks what the status means. The assigned fleet or facilities lead accepts the record, and the employer’s authorized recorder posts that decision."
+    },
+    {
+      "id": "license",
+      "question": "Can a fleet electronics job count toward electrician qualification?",
+      "answer": "Sometimes a board or program may credit specific documented experience within the relevant classification. An employer’s promise or a title alone is insufficient proof. Compare the target state’s classification, the exact work done and the qualifications of the person who documented it. Get written confirmation from the authority or program before relying on the hours."
+    },
+    {
+      "id": "schedule",
+      "question": "How do I evaluate the physical and schedule demands?",
+      "answer": "Ask for a recent week by site and shift. An equipment shop may require a limited access window or another crew taking over your unresolved record. A construction project can add time outside, work at varied sites and physical strain. Use firsthand interviews to find the demands of the particular opening and see how quickly new hires move between sites or shifts."
+    },
+    {
+      "id": "entry",
+      "question": "Should I start with a program or an employer?",
+      "answer": "Start with an employer or sponsor if you can confirm a real paid training slot, qualification path and supervising role. A certificate may be useful for fleet roles with an electronics education screen. Before paying, compare the technical program against the job’s training duties, and check job placement data for its exact program and year."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupation and entry evidence",
+      "links": [
+        {
+          "label": "BLS Occupational Outlook Handbook, Electrical and Electronics Installers and Repairers",
+          "href": "https://www.bls.gov/ooh/installation-maintenance-and-repair/electrical-and-electronics-installers-and-repairers.htm",
+          "note": "Profiles include transportation equipment and motor vehicle specialists; training varies by assignment."
+        },
+        {
+          "label": "BLS Occupational Outlook Handbook, Electricians",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm",
+          "note": "Duties, work environment and apprenticeship sections."
+        },
+        {
+          "label": "BLS Employment Projections, Table 1.2",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Detailed SOC typical entry education and on-the-job training; no site-specific hiring inference."
+        },
+        {
+          "label": "2018 Standard Occupational Classification Manual",
+          "href": "https://www.bls.gov/soc/2018/soc_2018_manual.pdf",
+          "note": "Detailed occupation definitions and excluded occupations; use the individual SOC code printed above."
+        },
+        {
+          "label": "Transportation Equipment Electronics Installers and Repairers — O*NET 49-2093.00",
+          "href": "https://www.onetonline.org/link/summary/49-2093.00#Tasks",
+          "note": "Tasks, alternate job titles, software and work context for this occupation."
+        },
+        {
+          "label": "Electricians — O*NET 47-2111.00",
+          "href": "https://www.onetonline.org/link/summary/47-2111.00#Tasks",
+          "note": "Tasks, alternate job titles, software and work context for this occupation."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 OEWS pay sources",
+      "links": [
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Scope of survey; wage and salary employees, straight-time wage definition and exclusions."
+        },
+        {
+          "label": "Transportation Equipment Electronics Installers and Repairers — National wage row",
+          "href": "https://www.onetonline.org/link/localwages/49-2093.00",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 49-2093.00 for National."
+        },
+        {
+          "label": "Transportation Equipment Electronics Installers and Repairers — California wage row",
+          "href": "https://www.onetonline.org/link/localwages/49-2093.00?st=CA",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 49-2093.00 for California."
+        },
+        {
+          "label": "Transportation Equipment Electronics Installers and Repairers — New York wage row",
+          "href": "https://www.onetonline.org/link/localwages/49-2093.00?st=NY",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 49-2093.00 for New York."
+        },
+        {
+          "label": "Electricians — National wage row",
+          "href": "https://www.onetonline.org/link/localwages/47-2111.00",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 47-2111.00 for National."
+        },
+        {
+          "label": "Electricians — California wage row",
+          "href": "https://www.onetonline.org/link/localwages/47-2111.00?st=CA",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 47-2111.00 for California."
+        },
+        {
+          "label": "Electricians — New York wage row",
+          "href": "https://www.onetonline.org/link/localwages/47-2111.00?st=NY",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 47-2111.00 for New York."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice, hiring and education references",
+      "links": [
+        {
+          "label": "FRA locomotive inspection report requirements",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol4/xhtml/CFR-2025-title49-vol4-part229.html",
+          "note": "49 CFR 229.21(a), report scope, identification, recording and signature. Limited to covered locomotives."
+        },
+        {
+          "label": "NASA Systems Engineering Handbook, Configuration Management",
+          "href": "https://www.nasa.gov/reference/6-5-configuration-management/",
+          "note": "Sections 6.5.1.1 and 6.5.1.2.2–3: inputs, baseline IDs, approvals and change-control roles. Cross-industry concept reference; exercise data and permissions are simulated."
+        },
+        {
+          "label": "California DIR electrician certification program",
+          "href": "https://www.dir.ca.gov/dlse/ECU/ElectricalTrade.html",
+          "note": "C-10 contractor employee scope and exam program."
+        },
+        {
+          "label": "California DIR electrician certification FAQs",
+          "href": "https://dir.ca.gov/dlse/ECU/ecu_faq.htm",
+          "note": "Certification under a C-10 contractor; individual, qualifying person and apprentice distinctions."
+        },
+        {
+          "label": "California DIR electrician trainee",
+          "href": "https://dir.ca.gov/DLSE/ECU/Electricaltrainee.htm",
+          "note": "Trainee registration, school and supervised experience."
+        },
+        {
+          "label": "California electrician certification eligibility",
+          "href": "https://www.dir.ca.gov/t8/291_1.html",
+          "note": "Title 8 §291.1: exam and experience routes by class."
+        },
+        {
+          "label": "Texas TDLR electrical apprentice license",
+          "href": "https://www.tdlr.texas.gov/electricians/apply/individuals/apprentice-electrician.htm",
+          "note": "Who must be licensed; exceptions, covered premises work and supervisor categories."
+        },
+        {
+          "label": "U.S. Department of Labor Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/about-us",
+          "note": "Registered Apprenticeship and paid pathways with work-based learning."
+        },
+        {
+          "label": "OSHA Construction electrical requirements",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/xhtml/CFR-2025-title29-vol8-sec1926-416.html",
+          "note": "Employer responsibilities for covered construction work; source for responsibility mapping only."
+        },
+        {
+          "label": "FAA aviation maintenance career guidance",
+          "href": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_65-30B.pdf",
+          "note": "AC 65-30B §17.2.1, May 23, 2023. Aircraft example only."
+        },
+        {
+          "label": "Microsoft Excel SUMIFS",
+          "href": "https://support.microsoft.com/en-us/excel/sum-values-based-on-multiple-conditions",
+          "note": "Excel for Microsoft 365 and Excel 2024 syntax and criteria-based sums. Documentation checked in 2026."
+        }
+      ]
+    },
+    {
+      "id": "reference-versions",
+      "title": "Companion regulation sources",
+      "links": [
+        {
+          "label": "Current FRA daily inspection and report rule",
+          "href": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-II/part-229/subpart-B/section-229.21",
+          "note": "Current rule. The separately linked GovInfo edition supports the scoped paper exercise."
+        },
+        {
+          "label": "Current OSHA construction electrical protection rule",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.416",
+          "note": "Current rule. The separately linked GovInfo edition supports the scoped paper exercise."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,640 @@
+{
+  "pairId": "bioinformatics-scientists-vs-mathematicians",
+  "locale": "en",
+  "title": "Bioinformatics Scientists vs. Mathematicians: Trace the Evidence or Test the Model?",
+  "shortTitle": "Bioinformatics Scientists vs. Mathematicians",
+  "description": "Compare U.S. bioinformatics scientists and mathematicians by data lineage, mathematical reasoning, graduate training, and which work sample fits you.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Two trees have the same measured diameter and height but different recorded timber volumes. One teammate traces the source fields and checks that both observations survived import. Another asks how accurately any rule using only those two inputs could predict the results. That is a useful way to choose between jobs. A bioinformatics scientist makes biological data and analyses reproducible across records, references and versions. A mathematician defines a problem precisely, develops a model or proof and tests where it can fail. Both may write code and analyze data for research, but their most important outputs can be very different. Look for which question a team needs you to own before comparing salary or degrees.",
+    "roleA": {
+      "badgeTitle": "Bioinformatics Scientists",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Bioinformatics Scientist, Bioinformaticist, Bioinformatics Research Associate",
+      "keywords": "Accession, reference annotation, metadata schema, validation and provenance"
+    },
+    "roleB": {
+      "badgeTitle": "Mathematicians",
+      "riasecLabel": "Holland ICA",
+      "aliases": "Mathematician, Computational Mathematician",
+      "keywords": "Dimensional analysis, constrained models, counterexample, proof, validation set"
+    },
+    "interviewBoundaryTitle": "Read the role by its reviewable output",
+    "interviewBoundaryQuestions": [
+      "Will I own the data dictionary and release checks, or will I primarily analyze a curated dataset that another group maintains?",
+      "Will the mathematician define assumptions and test model limits, or implement an existing method whose requirements were set upstream?"
+    ],
+    "riasecBoundaryNote": "Use the Holland codes as a conversation about what you enjoy. Similar codes can coexist with very different tolerance for theoretical work, screen-based maintenance or collaboration over incomplete records. Before choosing a curriculum, review the deliverables and assess mathematical and data skills separately."
+  },
+  "topology": {
+    "title": "Connect a documented trait table with a mathematical guarantee",
+    "summary": "One team can maintain the provenance of a biological record. Another can derive a bound that applies to a model receiving only particular inputs. The two outputs meet when the assumptions identify the data the model will actually receive.",
+    "ariaLabel": "One team can maintain the provenance of a biological record. Another can derive a bound that applies to a model receiving only particular inputs. The two outputs meet when the assumptions identify the data the model will actually receive.",
+    "leftZoneTitle": "Bioinformatics Scientists",
+    "rightZoneTitle": "Mathematicians",
+    "centerZoneTitle": "Empirical inputs and model assumptions",
+    "leftSteps": [
+      {
+        "title": "Trace source fields",
+        "detail": "Record the accession or file version, observed fields, definitions and units."
+      },
+      {
+        "title": "Audit the mapping",
+        "detail": "Preserve source names and verify any reader-facing translations with the source documentation."
+      },
+      {
+        "title": "Ship a validation report",
+        "detail": "Flag distinct records with tied traits and make those cases reproducible."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Define the question",
+        "detail": "State the allowed inputs, predicted output and acceptable error."
+      },
+      {
+        "title": "Check the guarantee",
+        "detail": "Find counterexamples, establish the required bound and note its assumptions."
+      },
+      {
+        "title": "Test transfer",
+        "detail": "Use a validation set or another legitimate check before recommending broader use."
+      }
+    ],
+    "upperBridge": {
+      "title": "Data scope to model team",
+      "line1": "Observable fields and their precision",
+      "line2": "Identity and meaning of excluded variables"
+    },
+    "lowerBridge": {
+      "title": "Model constraints back to data team",
+      "line1": "Conditions required for valid use",
+      "line2": "What to record when a case falls outside them"
+    }
+  },
+  "matrix": {
+    "title": "Compare the figures, code, reviews and workdays",
+    "summary": "A research organization can employ both kinds of thinking. A specific hire may lean toward an empirical data product or an abstract guarantee. Compare what the employer would accept as a finished work product and who judges it.",
+    "roleAColumn": "Bioinformatics Scientists",
+    "roleBColumn": "Mathematicians",
+    "expandButtonLabel": "Show 2 rows: entry and switching paths, what advancing can look like",
+    "collapseButtonLabel": "Hide 2 rows: entry and switching paths, what advancing can look like",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core work product",
+        "roleA": "A report, dataset or lineage map that lets another scientist see how a biological observation reached a computational summary. Note the meaning of a record, reference annotation and model inputs. Include limitations that cannot be recovered from the output alone.",
+        "roleB": "A derivation, method specification, computational model or theoretical result. An applied mathematician can define a feasible problem, quantify error and describe where a numerical result is trustworthy. Pure mathematics can focus on definitions, proofs and counterexamples without an external data handoff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "Employer and project context",
+        "roleA": "Research cores and university labs can assign database stewardship and statistical analysis across projects. Agricultural research and other R&D teams may emphasize domain knowledge and reproducible outputs. Read a public duty statement for the difference between a research scientist, analyst and data service assignment.",
+        "roleB": "Universities can combine research, teaching and review. Government or commercial research can use mathematical tools to formulate and test methods, with the job shaped by the problem and data access. An applied modeling position can live under a research label other than mathematician.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "First-line tools and materials",
+        "roleA": "A data dictionary, sample manifest, accession and annotation version identify what a pipeline consumed. R or Python can compare values, flag unmatched entries and regenerate a summary. The checks need a record of expected cardinality and what to do when two source records share the same values.",
+        "roleB": "Use mathematical notation and a model specification to define the assumptions. R, Python or MATLAB can explore numerical examples, test sensitivity or evaluate a validation set. A proof or a counterexample can settle a question a test run leaves open. Dimensional analysis can expose a bad unit conversion before fitting begins.",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "Work conditions and reasons to opt out",
+        "roleA": "A day can involve reading source notes, resolving version-related discrepancies and writing documentation that a research deadline makes easy to postpone. The work can slow when source owners have not confirmed a definition. Interview for the amount of sustained analysis time and whether fixes need several teams.",
+        "roleB": "Long stretches of abstract work can end with a counterexample and a return to the starting assumptions. Applied work can require explaining an error bound to a team looking for a simple decision. If immediate feedback and obvious measures of progress matter to you, ask what counts as a usable interim result.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Review responsibility",
+        "roleA": "A data owner or reviewer determines whether an assigned input or transformation meets acceptance criteria. A bioinformatics scientist can provide the evidence for that finding. The project lead decides if the scientific scope and release process allow the result to be shared.",
+        "roleB": "A mathematician defends a guarantee or prediction under stated assumptions. A method reviewer can check the derivation or test evidence. Deployment or policy use can belong to a program owner who weighs consequences and other evidence beyond the proof.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and switching paths",
+        "roleA": "A biology route benefits from computing, statistics and documentation experience. A computing route needs evidence that you understand the biological units and labels. A paid research data role can provide supervised practice before a specialized graduate degree. Check whether the first assignment includes analysis.",
+        "roleB": "A master's degree is BLS's typical education benchmark for mathematicians. It also describes some bachelor's-level roles in the combined mathematics and statistics handbook. Theoretical research assignments can ask for deeper graduate work than an applied analyst role. Compare the opening's stated education and evidence of prior independent work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "What advancing can look like",
+        "roleA": "Accountability can grow from implementing a repeated check to designing validation, owning a release or reviewing methods for several projects. If the role mainly processes tickets, verify how someone can take over a dataset or research deliverable and how that scope is recognized.",
+        "roleB": "Accountability can grow from running or implementing an existing method to defining a model, writing proofs, owning validation or advising a program. Compare roles by the authority and time to do that work, and what a reviewer would need from you before recommending a promotion.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A model promises more precision than its inputs can support",
+    "summary": "In this simulated collaboration, a program wants a deterministic volume prediction from measured tree diameter and height. A data review uncovers two observations with matching inputs and different volumes. A program owner is preparing to decide whether to circulate the rule. The reviewers must establish both the field meanings and what the guarantee can support.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "The source column name says Girth, while source help defines it as diameter. The proposed model uses the numbers as if they described circumference and asserts an error guarantee across tied records.",
+    "triggerCaveat": "A good-looking model report cannot settle a field semantics issue. Correcting the unit mapping does not remove the recorded difference in outcomes.",
+    "rows": [
+      {
+        "stage": "Deliver correct field semantics",
+        "roleLabel": "Bioinformatics Scientists",
+        "tone": "roleA",
+        "verifiedFacts": "Source help identifies the recorded quantity as diameter in inches and preserves the original Girth label for traceability. The matched input rows are distinct source positions.",
+        "openGaps": "The file does not identify why the volumes differ. Inspect the proposed data dictionary and any conversion applied between the source and the model input.",
+        "actionAndApproval": "The assigned data reviewer verifies the documented field mapping, removes the unsupported circumference interpretation from the derived table, and preserves a mapping to the original source. The reviewer passes a corrected version for method review."
+      },
+      {
+        "stage": "Test the error guarantee",
+        "roleLabel": "Mathematicians",
+        "tone": "roleB",
+        "verifiedFacts": "The two rows produce identical input pairs for a deterministic rule using only those fields, while their reference volumes differ.",
+        "openGaps": "A better predictor may require extra inputs or a weaker guarantee. These observations do not identify which extra data would solve the problem.",
+        "actionAndApproval": "The model reviewer derives a lower bound on maximum pairwise error, records its scope and recommends revising the claim. The program owner decides whether a changed tolerance or validation policy is acceptable before release."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What must be true before the rule is circulated",
+    "recoveryAcceptanceCriteria": "The data dictionary and provenance must show diameter and height in their documented units. Include the tied observations in validation. Review any proposed guarantee against the derived bound, put its conditions in the report and account for how repeated inputs and distinct outputs will be handled.",
+    "defenseLayerNote": "One review protects the meaning of input columns. The other checks what can be promised when those inputs do not distinguish the outcomes."
+  },
+  "payAndCerts": {
+    "title": "Wage evidence and the economics of a quantitative path",
+    "summary": "Separate a salary survey from the type of appointment you want. Academic research, public grades and industry roles can draw different boundaries around what you own and how you're compensated. A higher median gives no guarantee that a particular path covers extra years of training.",
+    "salaryHeading": "An exact mathematics row beside a broad life-science row",
+    "salaryBody": "The national Mathematicians median is higher than the broad biology median, and it is close to that biological group's 75th percentile. The two ranges overlap, so the higher median can coexist with individual offers in the opposite order. May 2025 BLS OEWS U.S. annual wages in USD, at the 10th, 25th, 50th, 75th and 90th percentiles: Residual biological scientists group (19-1029) $60,430, $76,800, $98,920, $127,670, $168,010. Mathematicians (15-2021) $69,240, $88,570, $126,710, $157,020, $195,190. The mathematician row is a detailed occupation. Bioinformatics uses the 19-1029 residual group because the exact specialty has no separate OEWS row here. A national subtraction would compare distributions for those two published groups and cannot isolate a bioinformatics wage gap. OEWS measures covered payroll employees’ gross straight-time wages. It excludes self-employment, overtime premiums and employer benefits. California medians were $113,530 and $126,710 and New York medians were $104,120 and $126,950, shown with the biological group first. These are matched state-year benchmarks and do not price a specific role, grant or research team.\n\nA university or grant-funded role can pay a fixed salary or stipend for a specified period. A government offer can set a class and step. Private R&D can combine base salary with a conditional cash or equity award. Compare an earlier paid research data role with a longer graduate path on a five-year calendar. Put tuition after support, mandatory fees, loan interest, stipend, teaching pay, insurance and employment gaps in their actual years. Funding can narrow the cash difference if it covers fees and has a stated duration. A further degree may open a route into formal research, with its financial value dependent on which funded or paid work you can secure.\n\nCompare contracts in the same city at similar responsibility. Record paid weeks, expected hours, base pay, bonus eligibility, retirement or equity vesting, review dates and benefits separately. For a fixed-term role, estimate expected cash over the committed period and add a case with no renewal. For an academic role, distinguish paid summer work from teaching or research time that is included in its annual obligation. Ask whether the next level requires proof of independent method development or an operational data product, and whether your first project supplies that opportunity.",
+    "certs": [
+      {
+        "name": "National education benchmarks and research scope",
+        "officialScope": "U.S. mathematician preparation can include graduate math study. Bioinformatics prepares people through computing and biology or related research experience. The settings here hire by role and program requirements. A degree documents preparation without granting universal authority to approve a public report or a model.",
+        "workplaceBoundary": "An applied research hire may accept several degree fields but still have specific expectations about autonomy. Formal academic advancement can depend on research output rather than artifact maintenance alone.",
+        "verificationTips": "Compare the position's required mathematical depth, evidence of independent methods and expected empirical validation before treating education requirements as interchangeable.",
+        "officialLinks": [
+          {
+            "label": "BLS Mathematicians and Statisticians handbook",
+            "href": "https://www.bls.gov/ooh/math/mathematicians-and-statisticians.htm",
+            "note": "Education and employment setting examples, with some bachelor's-level positions and some specialized graduate roles."
+          },
+          {
+            "label": "O*NET Mathematicians",
+            "href": "https://www.onetonline.org/link/summary/15-2021.00",
+            "note": "Research in theory and applied mathematics; tasks and tools."
+          },
+          {
+            "label": "O*NET Bioinformatics Scientists",
+            "href": "https://www.onetonline.org/link/summary/19-1029.01",
+            "note": "Public O*NET task profile, software skills and title examples; narrower than the parent wage series."
+          }
+        ]
+      },
+      {
+        "name": "State research and analyst grades",
+        "officialScope": "A California duty statement shows a senior bioinformatics appointment reporting to a unit chief under the then-current research series. The state also publishes research data classification criteria and a research series consolidation. New York's public Research Scientist 2 example links a grade with applied analysis and a degree-and-experience route.",
+        "workplaceBoundary": "These are actual appointments or class examples. The New York assignment illustrates a quantitative research path without establishing that all mathematical work fits this title or requires a state occupational license.",
+        "verificationTips": "When evaluating a public job, match the stated qualifications and exam or appointment process to the actual role. Ask what technical review and external approval authority attach to that position.",
+        "officialLinks": [
+          {
+            "label": "California CDPH senior bioinformatics duty statement",
+            "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=29135080&name=DA-BIU.530.RSIV%28Chem.Sci%29.909.SrBioinformatician-ResearchDataAnalyst.SEP25.pdf",
+            "note": "Senior Bioinformatician / Research Data Analyst, Research Scientist IV, supervisory reporting and role allocation; 2025 duty sample before California’s classification change."
+          },
+          {
+            "label": "California Research Data Specialist classification examination bulletin",
+            "href": "https://jobs.ca.gov/jobsgen/8PB43A.pdf",
+            "note": "California civil-service data research role; qualification example distinct from a mathematician license."
+          },
+          {
+            "label": "California Research Scientist classification consolidation",
+            "href": "https://hrnet.calhr.ca.gov/CalHRNet/Documents/PayLetters/pdf/pl2606.pdf?AspxAutoDetectCookieSupport=1",
+            "note": "Pay Letter 26-06, February 2, 2026; abolition and retitling actions effective January 30, 2026."
+          },
+          {
+            "label": "New York Research Scientist 2 posting",
+            "href": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=229777",
+            "note": "Biostatistics/Health Services Research duties, appointment grade and degree/experience alternatives; dated November 30, 2026."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask what the next level needs",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Research ownership",
+        "question": "Does the next grade require a defensible model, an independently managed data release, or both?"
+      },
+      {
+        "label": "Funding conditions",
+        "question": "Which months, duties and resources are committed, and how would a delay in the next grant or assignment change paid work?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test the activity you want to do again",
+    "summary": "Record a skill you want to practice and a condition you want to verify. Both paths can include desk work, while the feedback cycle and type of review differ.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Make source meaning portable",
+        "summary": "Read public dataset documentation and write a mapping with field name, intended meaning and unit. Ask someone to recover the source column from the note.",
+        "interviewQuestions": [
+          "Which team maintains the dictionary when measurement or reference definitions change?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Explain a demonstrable limit",
+        "summary": "Build a small counterexample to a proposed rule using familiar public data or a toy model. State the condition you tested, why the rule fails, and what evidence could support a narrower version.",
+        "interviewQuestions": [
+          "How are methods and assumptions peer-reviewed before anyone relies on the output?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Turn math into a decision",
+        "summary": "Pick an explicit loss or error requirement and separate the inputs a method is allowed to use from the outcomes used to evaluate it. Write one recommendation backed by your test.",
+        "interviewQuestions": [
+          "Who reads the team's model documentation and decides whether its assumptions fit the use case?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify in the opening",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Analysis time and maintenance time",
+        "summary": "Decide how much version tracking, source reconciliation and client support you are willing to do for the steady responsibility of keeping a trustworthy data product.",
+        "interviewQuestions": [
+          "Who takes operational requests while the scientist is working on an analysis or paper?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Tolerance for uncertain progress",
+        "summary": "A proof attempt can reveal that assumptions need revision, while applied work can shift to explaining a limit. Ask what an interim result looks like when the original question cannot be answered.",
+        "interviewQuestions": [
+          "How do you credit decisions that narrow an overbroad model promise or rule out a method?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleA",
+        "label": "Cross-discipline review",
+        "summary": "A project can have a technical colleague for programming feedback and a scientist who understands the material. If you are new to one side, identify who teaches you how the other review works.",
+        "interviewQuestions": [
+          "Who decides how work is divided between data collection, validation and interpretation?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Will I own the data dictionary and release checks, or will I primarily analyze a curated dataset that another group maintains?",
+      "Will the mathematician define assumptions and test model limits, or implement an existing method whose requirements were set upstream?"
+    ],
+    "crossTrackNote": "Try doing both artifacts once, then return to the one you would want to revise after useful feedback. That gives a better signal than choosing by which job name sounds more quantitative.",
+    "offlinePrintHint": "Write down which artifact you want to own, which assumption a reviewer might test and what funded time an employer provides for that work."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes: audit a pair of tree measurements",
+    "summary": "Choose one track and write a short review. The figures come from the public R dataset and the proposed modeling rule is a simulated requirement. The offline extract is sufficient.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Case inputs: ",
+    "factSummary": "R trees source rows 12 and 13 both report Girth 11.4 and Height 76, with Volume 21.0 and 21.4 respectively. The R help says Girth in this dataset is diameter in inches, Height is in feet and Volume is in cubic feet.\n\nThe simulated owner wants one deterministic prediction per diameter-height pair within 0.1 cubic feet of each recorded volume. The data reviewer checks field mapping and distinct rows. The math reviewer checks the guarantee and the program owner authorizes publication.",
+    "publicLinks": [
+      {
+        "label": "R datasets trees documentation",
+        "href": "https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/trees.html",
+        "note": "Units and source column Girth actually representing diameter."
+      },
+      {
+        "label": "R project trees source",
+        "href": "https://svn.r-project.org/R/trunk/src/library/datasets/data/trees.R",
+        "note": "Three parallel numeric vectors; exercise selects rows 12 and 13."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: write a field-mapping review",
+      "instruction": "Identify the two rows, preserve their values and propose a mapping from source Girth to the correctly defined field. Say who checks it."
+    },
+    "taskB": {
+      "title": "Track B: bound the prediction error",
+      "instruction": "Show the smallest achievable maximum error for these two observations. Compare it to the proposed tolerance and route the finding to the appropriate owner."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass the two Common checks and the two checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite the R source pair and preserve the outcome units.",
+      "Common: Distinguish technical or mathematical review from release approval.",
+      "Track A: Correctly name diameter, height and their units.",
+      "Track A: Preserve both rows and their original source field mapping.",
+      "Track B: Derive the lower bound in cubic feet and give a prediction that attains it.",
+      "Track B: Judge the stated tolerance for this pair using the computed bound."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "R trees rows 12 and 13 both have diameter 11.4 inches and height 76 feet. Preserve them as distinct source positions with volumes 21.0 and 21.4 cubic feet. Map the source column Girth to diameter with the help-page definition attached and keep the original field name in the mapping. The designated data reviewer checks this deliverable. The program owner decides whether the reviewed material may be published.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "R trees rows 12 and 13 have identical model inputs and volumes of 21.0 and 21.4 cubic feet. Any one prediction has an error of at least half their 0.4 spread on one row. The midpoint 21.2 achieves that worst error, 0.2 cubic feet, so the 0.1 guarantee fails for the pair. The math reviewer checks the bound and the program owner decides whether a revised claim may be published."
+  },
+  "tools": {
+    "title": "Turn the comparison into one next move",
+    "summary": "Pick the tool that answers the open decision. A recorded model or data review can give you a concrete starting point for a mentoring conversation.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Review six RIASEC interest dimensions and a three-letter interest code.",
+        "purposeHint": "Use this if you are still choosing which kinds of technical questions to explore.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare work preferences",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style, and working conditions.",
+        "purposeHint": "Use this if you want to check how sustained theory work, analysis service or regular consultation feels.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two job profiles side by side",
+        "description": "Check duties and fit signals for two careers you are considering.",
+        "purposeHint": "Put another related quantitative role beside either one to see where the work actually changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next steps",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Keep a record of your questions",
+        "description": "Collect questions and follow-up actions for a conversation or a job shadow.",
+        "purposeHint": "Capture the artifact that held your interest and the supervision, funding or review questions that remain open.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Open the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Bioinformatics Scientists",
+        "href": "/en/career/jobs/bioinformatics-scientists"
+      },
+      {
+        "label": "Mathematicians",
+        "href": "/en/career/jobs/mathematicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Should I study bioinformatics or applied mathematics if I like modeling?",
+      "answer": "Choose bioinformatics if you want the biological source, evidence and repeatability of the data product to be central. Choose applied mathematics if you want to define model assumptions, derive results or test mathematical limits across domains. Study one project posting and highlight which version of the problem the employer would trust you to own."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare pay for a bioinformatics scientist and a mathematician?",
+      "answer": "A staff or public role can pay a defined salary and step, while a commercial role can include variable compensation or equity. Look at what changes at the next grade, such as cross-project data ownership, independent derivations or validation authority. Avoid routine table transfers or model deployments with no access to source definitions or assumption review if those are the skills you want to build. Compare same-city, same-level offers using guaranteed cash, hours, appointment duration, benefits and credible variable pay under the actual terms."
+    },
+    {
+      "id": "automation",
+      "question": "What can automated tools handle in 2026?",
+      "answer": "Software can validate units against a schema, flag repeated inputs and fit a specified model. Symbolic or numerical tools can help test formulas or search for failures. A scientist still confirms which meaning and reference version apply to the biological records. A mathematician still decides what assumptions a proof uses and whether a counterexample invalidates the proposed guarantee."
+    },
+    {
+      "id": "degree",
+      "question": "Do I need a doctorate for either career?",
+      "answer": "Check how much independent research the job requires. Research-oriented mathematics and bioinformatics roles may require advanced study or prior work of comparable depth. Applied or data support work can use a different education and experience route. Ask whether the opening expects you to learn with a reviewer or publish and defend methods soon after joining."
+    },
+    {
+      "id": "scope",
+      "question": "Can mathematicians work on biological data?",
+      "answer": "Yes. A mathematician can formulate methods used in biological research. Someone still needs to establish how biological observations, labels and versions map to the model. A role may give you responsibility for both. Ask which contribution will be assessed and which other specialist will be available when the data are ambiguous."
+    },
+    {
+      "id": "portfolio",
+      "question": "What work sample helps a hiring manager tell which role I want?",
+      "answer": "For bioinformatics, submit a versioned source map, a validated output and a reproducibility note. For mathematics, include assumptions, a derivation or counterexample and a short explanation of where the result applies. If you include code, describe how a reviewer can check the most important part without reading every line."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "wages",
+      "title": "U.S. occupational definitions and wages",
+      "links": [
+        {
+          "label": "May 2025 U.S. OEWS: Biological Scientists, All Other",
+          "href": "https://www.onetonline.org/link/localwages/19-1029.01",
+          "note": "Annual wages or Hourly wages table > United States; BLS 2025 wage data attribution; occupation 19-1029."
+        },
+        {
+          "label": "May 2025 California OEWS: Biological Scientists, All Other",
+          "href": "https://www.onetonline.org/link/localwages/19-1029.01?st=CA",
+          "note": "Annual wages or Hourly wages table > California; BLS 2025 wage data attribution; occupation 19-1029."
+        },
+        {
+          "label": "May 2025 New York OEWS: Biological Scientists, All Other",
+          "href": "https://www.onetonline.org/link/localwages/19-1029.01?st=NY",
+          "note": "Annual wages or Hourly wages table > New York; BLS 2025 wage data attribution; occupation 19-1029."
+        },
+        {
+          "label": "May 2025 U.S. OEWS: Mathematicians",
+          "href": "https://www.onetonline.org/link/localwages/15-2021.00",
+          "note": "Annual wages or Hourly wages table > United States; BLS 2025 wage data attribution; occupation 15-2021."
+        },
+        {
+          "label": "May 2025 California OEWS: Mathematicians",
+          "href": "https://www.onetonline.org/link/localwages/15-2021.00?st=CA",
+          "note": "Annual wages or Hourly wages table > California; BLS 2025 wage data attribution; occupation 15-2021."
+        },
+        {
+          "label": "May 2025 New York OEWS: Mathematicians",
+          "href": "https://www.onetonline.org/link/localwages/15-2021.00?st=NY",
+          "note": "Annual wages or Hourly wages table > New York; BLS 2025 wage data attribution; occupation 15-2021."
+        },
+        {
+          "label": "O*NET Bioinformatics Scientists",
+          "href": "https://www.onetonline.org/link/summary/19-1029.01",
+          "note": "Public O*NET task profile, software skills and title examples; narrower than the parent wage series."
+        },
+        {
+          "label": "O*NET Mathematicians",
+          "href": "https://www.onetonline.org/link/summary/15-2021.00",
+          "note": "Research in theory and applied mathematics; tasks and tools."
+        },
+        {
+          "label": "BLS Mathematicians and Statisticians handbook",
+          "href": "https://www.bls.gov/ooh/math/mathematicians-and-statisticians.htm",
+          "note": "Education and employment setting examples, with some bachelor's-level positions and some specialized graduate roles."
+        },
+        {
+          "label": "BLS 2018 Standard Occupational Classification",
+          "href": "https://www.bls.gov/soc/2018/major_groups.htm",
+          "note": "Detail codes 19-1029, 15-2041 and 15-2021 and the healthcare occupation codes."
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey scope, wage definition, straight-time wages, and exclusions."
+        },
+        {
+          "label": "BLS occupational wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentile definitions for reading distributions."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Professional standards and state examples",
+      "links": [
+        {
+          "label": "California CDPH senior bioinformatics duty statement",
+          "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=29135080&name=DA-BIU.530.RSIV%28Chem.Sci%29.909.SrBioinformatician-ResearchDataAnalyst.SEP25.pdf",
+          "note": "Senior Bioinformatician / Research Data Analyst, Research Scientist IV, supervisory reporting and role allocation; 2025 duty sample before California’s classification change."
+        },
+        {
+          "label": "California Research Data Specialist classification examination bulletin",
+          "href": "https://jobs.ca.gov/jobsgen/8PB43A.pdf",
+          "note": "California civil-service data research role; qualification example distinct from a mathematician license."
+        },
+        {
+          "label": "California Research Scientist classification consolidation",
+          "href": "https://hrnet.calhr.ca.gov/CalHRNet/Documents/PayLetters/pdf/pl2606.pdf?AspxAutoDetectCookieSupport=1",
+          "note": "Pay Letter 26-06, February 2, 2026; abolition and retitling actions effective January 30, 2026."
+        },
+        {
+          "label": "New York Research Scientist 2 posting",
+          "href": "https://statejobs.ny.gov/public/vacancyDetailsView.cfm?id=229777",
+          "note": "Biostatistics/Health Services Research duties, appointment grade and degree/experience alternatives; dated November 30, 2026."
+        },
+        {
+          "label": "U.S. Department of Labor FLSA FAQ",
+          "href": "https://www.dol.gov/agencies/whd/flsa/faq",
+          "note": "Covered nonexempt overtime and federal rules."
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "Public exercise materials and tool documentation",
+      "links": [
+        {
+          "label": "NCBI Gene Expression Omnibus repository update",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10767856/",
+          "note": "Repository accession types and terminology; used for careers/portfolio scope, not clinical or wet-lab instructions."
+        },
+        {
+          "label": "R datasets trees documentation",
+          "href": "https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/trees.html",
+          "note": "Units and source column Girth actually representing diameter."
+        },
+        {
+          "label": "R project trees source",
+          "href": "https://svn.r-project.org/R/trunk/src/library/datasets/data/trees.R",
+          "note": "Three parallel numeric vectors; exercise selects rows 12 and 13."
+        },
+        {
+          "label": "R base merge documentation",
+          "href": "https://stat.ethz.ch/R-manual/R-devel/library/base/html/merge.html",
+          "note": "Join keys, duplicate matches and unmatched row behavior."
+        },
+        {
+          "label": "R lm documentation",
+          "href": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/lm.html",
+          "note": "Formula, input assumptions and fitted model outputs."
+        },
+        {
+          "label": "R aggregate documentation",
+          "href": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/aggregate.html",
+          "note": "Grouped calculations contingent on specified grouping columns."
+        },
+        {
+          "label": "SymPy 1.14.0 solving documentation",
+          "href": "https://docs.sympy.org/latest/guides/solving/index.html",
+          "note": "Symbolic and numerical equation-solving capabilities; assumptions remain the modeler's responsibility."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Four-week work sample",
+    "title": "Four weeks of data provenance or model validation",
+    "summary": "Use the complete public trees table and R documentation. A reader should be able to inspect each artifact without an account. The goal is to see whether you enjoy the review work as well as the initial calculation.",
+    "tracks": [
+      {
+        "id": "A",
+        "title": "Maintain an empirical reference table",
+        "badge": "Bioinformatics track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the source and help page for the whole trees dataset. Make a versioned dictionary of the three variables including labels, intended meanings, units and row count. Cite one primary location for each field."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the GEO overview paper. Make a separate diagram showing how repository and observation identifiers differ. Design source-location and accession fields for a generic public plant dataset and give an audited example with the published trees source locator."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build a QA report on the complete public table that distinguishes repeated diameters from repeated pairs. Give counts with criteria and several traceable source row positions. Keep a log of decisions about data retention."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Package a readable versioned summary with its dictionary, exception log and source references. Have another person trace one figure back to three original fields and record what needed clarification."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "title": "Defend assumptions and model limits",
+        "badge": "Mathematics track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the trees documentation and a units table to examine a candidate relation between diameter, height and volume. Rewrite it with consistent units and show how you can detect a dimensional mismatch."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Study the full public table and compare a diameter-only rule with a diameter-and-height rule. Specify how you would separate model development from validation. Show which rows can challenge the assumptions before fitting."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Construct a monotonicity claim for a simple diameter-only prediction. Use rows from the full table outside the five-minute extract to find an observation pair that challenges an intended interpretation. Write precisely what can still be claimed about the function itself."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a method memo with assumptions, one validation result, one counterexample and an explicit decision about intended use. Ask a reader to identify the distinction between a mathematical guarantee and a pattern observed in this finite dataset."
+          }
+        ]
+      }
+    ]
+  }
+}

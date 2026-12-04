@@ -1,0 +1,575 @@
+{
+  "pairId": "wind-energy-development-managers-vs-wind-turbine-service-technicians",
+  "locale": "en",
+  "title": "Wind Development Manager vs. Wind Turbine Technician: Develop the Project or Service the Equipment?",
+  "shortTitle": "Wind Development Manager vs. Wind Turbine Technician",
+  "description": "Compare wind project development, turbine service, U.S. wage context, state authority and working conditions.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A wind project needs land agreements, permits and a construction schedule before it can move forward. Once turbines are in service, another team needs reliable records of equipment condition and maintenance. Wind energy development managers coordinate the first set of dependencies; wind turbine service technicians carry out and document assigned service work. The teams can exchange information, but a job title alone does not confer project approval or authority over equipment.",
+    "roleA": {
+      "badgeTitle": "Wind energy development manager",
+      "riasecLabel": "Holland ECI",
+      "aliases": "Wind development manager; renewable project development manager",
+      "keywords": "Site control, permits, interconnection, budgets, project handoff"
+    },
+    "roleB": {
+      "badgeTitle": "Wind turbine service technician",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Wind turbine technician; wind technician",
+      "keywords": "Work orders, maintenance records, SCADA, equipment condition, handoffs"
+    },
+    "interviewBoundaryTitle": "Find the responsibilities behind the title",
+    "interviewBoundaryQuestions": [
+      "Which land, permitting, interconnection, schedule or service-record deliverables belong to this position?",
+      "Who reviews the work, and what training, supervision or project authorization applies?"
+    ],
+    "riasecBoundaryNote": "Holland labels describe occupational interests. They do not establish an individual's competence, eligibility, hiring prospects or future performance."
+  },
+  "topology": {
+    "title": "From project development to operating records",
+    "summary": "The columns show different contributions around a wind project. Actual handoffs, reporting lines and approval authority depend on the project and employer.",
+    "ariaLabel": "Three development steps and three service-record steps connected by project and operating information",
+    "leftZoneTitle": "Development",
+    "leftSteps": [
+      {
+        "title": "Frame the project",
+        "detail": "Identify the proposed site, land-control needs, development budget and project milestones."
+      },
+      {
+        "title": "Coordinate dependencies",
+        "detail": "Track permitting, environmental studies, interconnection and commercial agreements with the responsible specialists and agencies."
+      },
+      {
+        "title": "Prepare a handoff",
+        "detail": "Document the approved scope, outstanding conditions, schedule and questions for the next project team. A milestone list is not itself a permit."
+      }
+    ],
+    "centerZoneTitle": "Shared project information",
+    "upperBridge": {
+      "title": "Development handoff",
+      "line1": "Project scope, milestones and outstanding conditions",
+      "line2": "Required approvals belong to the relevant decision makers"
+    },
+    "lowerBridge": {
+      "title": "Operating feedback",
+      "line1": "Reported status, maintenance records and unresolved questions",
+      "line2": "A summary does not establish the cause of a downtime category"
+    },
+    "rightZoneTitle": "Service and records",
+    "rightSteps": [
+      {
+        "title": "Receive an assignment",
+        "detail": "A technician's employer defines the work order, training, supervision and authorized scope for the assignment."
+      },
+      {
+        "title": "Document assigned work",
+        "detail": "Service records can identify the asset, reported condition, work performed, parts and time. The actual record depends on the employer's system and assignment."
+      },
+      {
+        "title": "Pass on open items",
+        "detail": "Identify missing information and provide the record to the responsible supervisor or reviewer. A project schedule cannot replace the required service evidence."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the titles",
+    "summary": "These roles meet around the same project but have different deliverables, entry paths and work conditions. Individual employers can assign overlapping responsibilities.",
+    "roleAColumn": "Wind energy development manager",
+    "roleBColumn": "Wind turbine service technician",
+    "expandButtonLabel": "Show 4 more rows: entry, conditions, pay and handoff",
+    "collapseButtonLabel": "Hide 4 rows: entry, conditions, pay and handoff",
+    "rows": [
+      {
+        "id": "deliverables",
+        "dimension": "Core deliverable",
+        "roleA": "A coordinated development plan with milestones, dependencies, budget and outstanding approval questions.",
+        "roleB": "Assigned maintenance work and a traceable service record identifying completed work and open items.",
+        "defaultVisible": true
+      },
+      {
+        "id": "workstreams",
+        "dimension": "Workstreams and employers",
+        "roleA": "A developer or utility can assign site control, interconnection, permits and construction handoff across wind, solar or storage projects.",
+        "roleB": "A wind-farm owner or service employer can assign equipment maintenance, reporting and coordination with site leadership.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records",
+        "roleA": "Project schedules, site-permit filings, budget forecasts and interconnection documents make dependencies visible.",
+        "roleB": "A Clearway technician posting describes hand tools, electrical test equipment and technical drawings in mechanical, hydraulic and electrical maintenance. Work orders and service records document assigned work; tools and scope vary by employer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Approval and responsibility",
+        "roleA": "A manager can coordinate a filing; a project certificate or permit is issued and reviewed through the relevant authority, not automatically by the manager.",
+        "roleB": "A technician works within the employer's assigned scope. A job title alone does not establish authority to approve a project or decide that equipment is ready for service.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and progression",
+        "roleA": "A development role may require previous project experience. One Xcel Energy posting accepts a relevant bachelor's degree or an equivalent combination of education and experience.",
+        "roleB": "A trainee opening can provide a paid starting route. Compare supervision, training, advancement requirements and the actual duties of each level.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work conditions and tradeoffs",
+        "roleA": "Permitting, agreements and interconnection introduce dependencies that can change a project schedule. Coordinating revisions across teams can be demanding.",
+        "roleB": "The cited site-based opening describes work at height, adverse weather and possible on-call periods. These conditions matter even if the reporting and recordkeeping tasks appeal to you.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "Pay and progression",
+        "roleA": "The national wage series used for this specialty covers a broader residual group of managers. Compare a specific role's base pay, experience requirements and incentive terms.",
+        "roleB": "The national technician series identifies this occupation. A cited employer lists separate trainee and technician levels, each with its own pay range and requirements.",
+        "defaultVisible": false
+      },
+      {
+        "id": "handoff",
+        "dimension": "When records are incomplete",
+        "roleA": "Identify an unresolved permit, land or project decision and the responsible owner before treating a milestone as complete.",
+        "roleB": "Separate an aggregate operating status from an actual work order, then identify the missing asset and reviewer information.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "Pay, entry costs and project authority",
+    "summary": "Employee wage distributions, individual job offers, training costs and project permits answer different questions.",
+    "salaryHeading": "What the figures and offers show",
+    "salaryBody": "In May 2025, the U.S. wage series used for wind energy development managers reported annual 10th, 25th, 50th, 75th and 90th percentiles of $74,300, $102,880, $141,900, $186,300 and $238,270. These figures cover a broader residual group of managers, not wind development managers alone. For wind turbine service technicians, the corresponding figures were $49,230, $58,840, $64,120, $78,010 and $92,460. The technician 75th percentile exceeds the broader manager group's 10th percentile, but neither series predicts an individual offer or represents an entry-level wage. OEWS covers employees rather than self-employed income and excludes benefits and overtime premiums.\n\nAn offer can state guaranteed salary or hourly pay, with overtime, benefits and conditional bonuses presented separately. An Xcel Energy renewable project development manager listing gives $84,900–$120,567 for level I and $97,600–$138,600 for level II; its scope includes wind, solar and storage, and its level I requirements include prior work and project-management experience. A Clearway Energy wind technician listing gives trainee pay of $41,600–$49,920 and level I pay of $45,000–$66,000, with separate higher-level ranges and potential annual bonus eligibility. These are different jobs, employers, locations and experience levels; they are examples of stated pay structures, not a controlled wage comparison. Hiring status can change.\n\nFor offers in the same market and at comparable experience levels, put guaranteed base pay on the same annual hours, then compare expected paid overtime, bonus conditions, benefits, travel and training costs separately. For entry cash flow, calculate net tuition and fees after grants, borrowing and interest, paid training time and forgone earnings over the same five-year period. A degree or prior-experience route may delay full-time earnings or add costs; a paid trainee route can provide earlier income while still requiring training and advancement. Neither route guarantees a particular fifth-year balance.",
+    "certs": [
+      {
+        "name": "Wind technician training and employer qualifications",
+        "officialScope": "OSHA states that wind-farm employers are covered by electric power generation, transmission and distribution standards that include worker training requirements. Global Wind Organisation publishes a Basic Safety Training standard with modules including first aid and working at height.",
+        "workplaceBoundary": "OSHA obligations depend on the work and covered standard; a GWO course is an industry training framework, not a universal U.S. personal license. Training must be provided by qualified providers and employers as required, not inferred from a paper exercise.",
+        "verificationTips": "Ask the employer which training is required for the actual role, who pays for it, when it is provided and which qualifications are accepted. Check the current OSHA standard and GWO version.",
+        "officialLinks": [
+          {
+            "label": "OSHA: wind energy electrical hazards and training",
+            "href": "https://www.osha.gov/green-jobs/wind-energy/electrical"
+          },
+          {
+            "label": "Global Wind Organisation: Basic Safety Training",
+            "href": "https://www.globalwindsafety.org/standards/basic-safety-training-standard"
+          }
+        ]
+      },
+      {
+        "name": "Project permit and personal authority",
+        "officialScope": "A project permit or certificate establishes conditions for a particular facility. It is different from an individual's professional license, an employer's qualification requirement or an assigned work authorization.",
+        "workplaceBoundary": "Development managers coordinate project materials; the issuing authority decides the relevant permit or compliance filing. A technician's title does not itself grant project approval or equipment decision authority.",
+        "verificationTips": "Check the project, jurisdiction, permit conditions, named responsible organization and the actual duties in the offer.",
+        "officialLinks": [
+          {
+            "label": "Minnesota Public Utilities Commission: wind energy permitting",
+            "href": "https://mn.gov/puc/activities/eip/wind/",
+            "note": "Overview of Minnesota's project-permitting process."
+          },
+          {
+            "label": "New York Public Service Commission: Catt Wind order",
+            "href": "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B10D9F993-0000-C818-B736-309E7609CA90%7D#page=22",
+            "note": "Project-specific compliance filings and commission review."
+          }
+        ]
+      },
+      {
+        "name": "Minnesota project-specific conditions",
+        "officialScope": "The Big Bend Wind permit identifies project-specific site-layout conditions and a conditional exception for two named locations.",
+        "workplaceBoundary": "This permit is evidence of conditions for that project; it does not establish a nationwide setback, a personal license or an employer's training requirements.",
+        "verificationTips": "Use the relevant project's current permit and amendments when identifying its actual conditions.",
+        "officialLinks": [
+          {
+            "label": "Minnesota Big Bend Wind site permit",
+            "href": "https://puc.eip.mn.gov/sites/default/files/2024-01/pdfs/187e3223-0e6c-4719-8dc6-e6c52bf2099a.pdf#page=7",
+            "note": "Site permit sections 4.1 and 4.2."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for comparing offers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay basis",
+        "question": "What are the guaranteed base pay, expected paid hours, overtime terms, incentive conditions and benefits?"
+      },
+      {
+        "label": "Core work",
+        "question": "Will this position contribute to project milestones and agreements, or to assigned maintenance and service records?"
+      },
+      {
+        "label": "Entry costs",
+        "question": "Which training hours are paid, what fees are reimbursed and what experience is needed for the next level?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who reviews the work, and which project conditions, employer qualifications or professional rules apply to the assigned duties?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: one report, two handoffs",
+    "summary": "Choose one track. Read a historical wind-project report and prepare a short paper note. The assignment is simulated; no site visit, equipment action or change to operations is involved.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public report: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Historical record: ",
+    "factSummarySegments": [
+      {
+        "text": "Figure 10 of the Cardinal Point 2023 report, PDF page 35, summarizes nighttime operational states from July 15 through October 15, 2023. For the 5.0 m/s blanket-curtailment group, it shows 65.9% operating, 25.9% curtailed and 8.2% down or in maintenance."
+      },
+      {
+        "text": "For the optimized smart-curtailment group, the same figure shows 76.6% operating, 19.8% curtailed and 3.7% down or in maintenance. The down-or-maintenance shares differ by 4.5 percentage points. These figures describe the report's treatment groups and study period, not an individual turbine's current condition."
+      },
+      {
+        "text": "A simulated team asks for a planning note and a service-record handoff. The figure does not identify a particular work order, responsible person, repair or cause of the difference. Keep those details unknown."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "Cardinal Point 2023 report, Figure 10, PDF page 35",
+        "href": "https://www.fws.gov/sites/default/files/documents/2025-01/cardinal-point-2023.pdf#page=35",
+        "note": "Historical study report hosted by the U.S. Fish and Wildlife Service."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: development planning note",
+      "instruction": "Compare the two down-or-maintenance percentages and state their difference in percentage points. Write one question a planning team should resolve before using this historical finding in a project discussion."
+    },
+    "taskB": {
+      "title": "Track B: service-record handoff",
+      "instruction": "Identify two record details missing from the figure that a supervisor would need to connect an aggregate category to an actual service record. Explain what the figure cannot establish about a repair or its cause."
+    },
+    "rubricTitle": "Check your selected track",
+    "rubricHeading": "Two common checks and two track checks",
+    "rubricPassRule": "Choose one track and meet both common checks plus both checks for that track.",
+    "rubricItems": [
+      "Common: identify Cardinal Point, the nighttime study period and the two treatment groups.",
+      "Common: keep current condition and cause unknown; direct no physical or equipment action.",
+      "Track A: report 8.2% and 3.7%, with a difference of 4.5 percentage points.",
+      "Track A: pose a planning question that preserves the limits of the historical group data.",
+      "Track B: identify at least two missing record details, such as asset ID, work-order ID or responsible reviewer.",
+      "Track B: state that the figure does not identify a specific repair or establish the cause of the difference."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "Planning note: At Cardinal Point during the nighttime study period from July 15 to October 15, 2023, the 5.0 m/s blanket group was down or in maintenance for 8.2% of the reported time, compared with 3.7% for the optimized smart-curtailment group: a difference of 4.5 percentage points. Before using this historical group result in a project discussion, what additional project-specific operating and reporting information is available? The figure does not establish current conditions or explain the difference. This note directs no physical or equipment action.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "Supervisor handoff: Cardinal Point's nighttime report for July 15 to October 15, 2023 gives group-level figures for the 5.0 m/s blanket and optimized smart-curtailment groups. To connect either aggregate category to a service record, the figure alone does not supply an asset ID, a work-order ID or the responsible reviewer. It does not identify a particular repair or establish the cause of the difference. Current equipment condition remains unknown. This paper note directs no physical or equipment action."
+  },
+  "incident": {
+    "title": "A historical wind-project report reaches two teams",
+    "summary": "The Cardinal Point report is real. The manager-to-technician handoff below is a simulated paper assignment.",
+    "triggerLabel": "Public record: ",
+    "triggerBody": "Figure 10 reports nighttime operating states at Cardinal Point from July 15 through October 15, 2023. The 5.0 m/s blanket-curtailment group was down or in maintenance for 8.2% of the reported time; the optimized smart-curtailment group was down or in maintenance for 3.7%.",
+    "triggerCaveat": "These are historical group percentages. They do not identify a particular work order, explain the difference or establish a turbine's current condition.",
+    "rows": [
+      {
+        "stage": "Frame the planning question",
+        "roleLabel": "Wind energy development manager",
+        "tone": "roleA",
+        "verifiedFacts": "The reported down-or-maintenance shares differ by 4.5 percentage points for the two study groups.",
+        "openGaps": "The report figure does not identify the cause, a current project condition or an approved response.",
+        "actionAndApproval": "Prepare a planning note that preserves the study period and group definitions, and identify the information a responsible project reviewer would need."
+      },
+      {
+        "stage": "Identify missing service records",
+        "roleLabel": "Wind turbine service technician",
+        "tone": "roleB",
+        "verifiedFacts": "The figure groups time reported as down or in maintenance; it does not describe a specific repair.",
+        "openGaps": "An asset identifier, work-order identifier, work history and responsible reviewer are not supplied by the figure.",
+        "actionAndApproval": "Prepare a paper list of missing record fields for the designated supervisor. Do not infer that a repair occurred or was completed."
+      },
+      {
+        "stage": "Return the paper handoff",
+        "roleLabel": "Shared handoff",
+        "tone": "roleA",
+        "verifiedFacts": "Both notes use the same two historical group percentages and the same nighttime study period.",
+        "openGaps": "Current conditions, an actual reviewer and any project decision remain unknown.",
+        "actionAndApproval": "Keep the data, simulated assignment and unresolved questions distinct. The notes do not constitute approval."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Paper handoff complete",
+    "recoveryAcceptanceCriteria": "The handoff identifies the 8.2% and 3.7% shares, the 4.5-percentage-point difference, the historical study period and the missing service-record identifiers. It leaves cause, current condition and approval unknown.",
+    "defenseLayerNote": "The report supports a historical comparison of treatment groups; it does not authorize or establish any operational response."
+  },
+  "checklist": {
+    "title": "Compare the work and conditions separately",
+    "summary": "Use these prompts to prepare questions. They are not a score, qualification test or hiring recommendation.",
+    "skillsHeading": "Work to explore",
+    "skillsOptions": [
+      {
+        "id": "project-dependencies",
+        "track": "roleA",
+        "label": "Map development dependencies",
+        "summary": "You want to connect site control, permits, interconnection and project milestones.",
+        "interviewQuestions": [
+          "Which project dependencies would this role track, and who reviews changes to the schedule?"
+        ]
+      },
+      {
+        "id": "project-handoff",
+        "track": "roleA",
+        "label": "Prepare a project handoff",
+        "summary": "You want to explain scope, outstanding conditions and decisions to another project team.",
+        "interviewQuestions": [
+          "What information must the development team provide before a construction handoff?"
+        ]
+      },
+      {
+        "id": "service-records",
+        "track": "roleB",
+        "label": "Organize service information",
+        "summary": "You want to preserve the asset, work-order and reporting context behind an assigned record.",
+        "interviewQuestions": [
+          "What information does a new technician record, and who reviews the record?"
+        ]
+      },
+      {
+        "id": "open-items",
+        "track": "roleB",
+        "label": "Identify gaps in a handoff",
+        "summary": "You want to distinguish a documented result from an unresolved question.",
+        "interviewQuestions": [
+          "How does the team identify and communicate incomplete service information?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to consider separately",
+    "conditionsOptions": [
+      {
+        "id": "work-location",
+        "label": "Work location",
+        "summary": "A development role can involve coordination across teams; a technician opening may be tied to a wind-farm location.",
+        "interviewQuestions": [
+          "Where is this position based, and what travel is expected?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Schedule and availability",
+        "summary": "Project deadlines and site schedules create different demands. One cited technician opening includes possible on-call work.",
+        "interviewQuestions": [
+          "What are the expected hours, on-call arrangements and compensation for additional time?"
+        ]
+      },
+      {
+        "id": "entry-cost",
+        "label": "Education and training costs",
+        "summary": "Compare prior-experience requirements, net education costs and paid training over the same period.",
+        "interviewQuestions": [
+          "Which training is paid, which fees are reimbursed and what experience is needed for advancement?"
+        ]
+      },
+      {
+        "id": "review-boundary",
+        "label": "Review and authority",
+        "summary": "Preparing a record, reviewing it and issuing a project approval are different responsibilities.",
+        "interviewQuestions": [
+          "Who supervises the role, reviews its deliverables and makes the relevant project decisions?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does a successful first assignment produce, and who reviews it?",
+      "Which dependencies or records does this role own, and which decisions remain with others?"
+    ],
+    "crossTrackNote": "Interest in project coordination does not rule out learning about service records, and interest in equipment-related work does not rule out a later development path. Compare skills and working conditions separately.",
+    "offlinePrintHint": "Save or print your questions and record each employer's answers beside the job description."
+  },
+  "tools": {
+    "title": "Choose the next tool for your question",
+    "summary": "Choose the entry that fits your decision. You do not need to complete two assessments in sequence.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Holland 60",
+        "tone": "neutral",
+        "title": "Start with work interests",
+        "description": "Explore the kinds of activities you may want to learn more about.",
+        "purposeHint": "Useful when you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "Career 94",
+        "tone": "accent",
+        "title": "Consider work-style conditions",
+        "description": "Explore work preferences and conditions alongside the actual requirements of a role.",
+        "purposeHint": "Useful when the working environment is your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Put two occupations side by side to clarify their different outputs and responsibilities.",
+        "purposeHint": "Useful when you already have two alternatives.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Interest worksheet",
+        "tone": "roleB",
+        "title": "Record your next questions",
+        "description": "Turn what you learned into a short list of questions and actions.",
+        "purposeHint": "Useful before an interview or further research.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Wind Energy Development Managers",
+        "href": "/en/career/jobs/wind-energy-development-managers"
+      },
+      {
+        "label": "Wind Turbine Service Technicians",
+        "href": "/en/career/jobs/wind-turbine-service-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between these occupations?",
+      "answer": "Wind energy development managers coordinate project dependencies such as site control, permits, interconnection, budgets and milestones. Wind turbine service technicians undertake assigned service work and document equipment-related information under their employer's scope. A development milestone does not replace a service record, and a job title alone does not confer project approval."
+    },
+    {
+      "id": "pay-structure",
+      "question": "Which role pays more, and how should I compare offers?",
+      "answer": "The May 2025 national median was $141,900 for the broad residual manager group used for the wind development manager specialty and $64,120 for wind turbine service technicians. The first figure is not specific to wind development managers, and neither median predicts an offer. Employer examples show salary ranges for renewable project managers and level-based pay for wind technicians, with potential incentives or bonuses; the actual fixed and conditional amounts depend on the offer. Ask how project scope, prior experience, service level, training and review responsibility affect the employer's grade and pay review. If a development role only updates schedules, or a technician role only transfers records, ask whether supervised work includes understanding dependencies or the underlying service handoff. Compare offers in the same labor market at similar experience levels by converting guaranteed pay to the same annual paid-hour basis, then list overtime premiums, conditional bonuses, benefits, travel and training costs separately."
+    },
+    {
+      "id": "entry-cash-flow",
+      "question": "Which entry route provides income sooner?",
+      "answer": "A paid technician trainee opening can provide income during training, while a development manager opening may require substantial previous experience. Compare actual paid hours, net tuition and fees after grants, borrowing and interest, and forgone earnings over the same five-year period. The result depends on the individual's route and offers; neither path guarantees a particular balance."
+    },
+    {
+      "id": "manager-license",
+      "question": "Does a wind development manager personally issue the project permit?",
+      "answer": "No. A manager can coordinate the project application and its supporting information, but the responsible authority reviews and issues the relevant project permit or approval. New York's Catt Wind order and Minnesota's Big Bend permit illustrate project-specific processes; neither makes a manager's job title a personal license."
+    },
+    {
+      "id": "technician-training",
+      "question": "Can I enter wind service through a trainee role?",
+      "answer": "A trainee role is one possible route. The cited Clearway opening lists a trainee level with its own qualifications, supervision and advancement requirements. Compare the written training plan, paid hours, work conditions and progression criteria for each opening; one employer's requirements are not a universal rule."
+    },
+    {
+      "id": "working-conditions",
+      "question": "What work conditions should I compare before choosing?",
+      "answer": "Compare the development role's deadlines, coordination and travel with the technician role's site location, weather exposure, work at height and possible on-call schedule. These conditions differ by position. Ask for the actual schedule, travel expectations, training and compensation terms in the offer."
+    },
+    {
+      "id": "ai",
+      "question": "How could an AI assistant help with these records in 2026?",
+      "answer": "Microsoft describes Copilot in Excel as a tool that can summarize workbook data or generate formulas. If an employer permits its use with suitable non-sensitive information, a worker could draft a table of project assumptions or operating-report fields; a person must check every source, unit, date and output. A generated summary cannot approve a permit, establish a turbine condition or replace the authorized reviewer. This possible workflow does not establish an adoption rate."
+    },
+    {
+      "id": "transition",
+      "question": "Can someone move between wind service and project development?",
+      "answer": "A transition is possible, but the target employer's requirements still apply. Service experience may provide useful context for project handoffs; a move into development can also require experience with schedules, site control, agreements or permits. A move toward service requires the training and qualifications specified for the new role. Compare the actual entry requirements and the cost and paid time involved."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-wages",
+      "title": "Occupation profiles and national wage data",
+      "links": [
+        {
+          "label": "O*NET: Wind Energy Development Managers",
+          "href": "https://www.onetonline.org/link/summary/11-9199.10",
+          "note": "Occupational tasks and context; the specialty remains distinct from its wage-reporting group."
+        },
+        {
+          "label": "O*NET: Wind Turbine Service Technicians",
+          "href": "https://www.onetonline.org/link/summary/49-9081.00",
+          "note": "Occupational tasks and context."
+        },
+        {
+          "label": "O*NET: Wind Energy Development Managers national wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.10",
+          "note": "May 2025 BLS wage percentiles for the broader Managers, All Other group, not this specialty alone."
+        },
+        {
+          "label": "O*NET: Wind Turbine Service Technicians national wages",
+          "href": "https://www.onetonline.org/link/localwages/49-9081.00",
+          "note": "May 2025 BLS national employee wage percentiles for this occupation."
+        }
+      ]
+    },
+    {
+      "id": "project-records",
+      "title": "Public project and operating records",
+      "links": [
+        {
+          "label": "Cardinal Point Wind Project: 2023 report",
+          "href": "https://www.fws.gov/sites/default/files/documents/2025-01/cardinal-point-2023.pdf#page=35",
+          "note": "Figure 10, PDF page 35: historical nighttime operating-state percentages for the study groups."
+        },
+        {
+          "label": "Eight Point Wind Energy Center: Operations and Maintenance Plan",
+          "href": "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B99FC4C39-3973-4272-BAD3-6E2170BBE10B%7D#page=8",
+          "note": "January 2022 plan, section 4.1: reporting and work-order fields. It is a plan, not a completed service record."
+        },
+        {
+          "label": "Minnesota Public Utilities Commission: Big Bend Wind site permit",
+          "href": "https://puc.eip.mn.gov/sites/default/files/2024-01/pdfs/187e3223-0e6c-4719-8dc6-e6c52bf2099a.pdf#page=7",
+          "note": "Project-specific site conditions and exceptions; not a personal license."
+        },
+        {
+          "label": "New York Public Service Commission: Catt Wind order",
+          "href": "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B10D9F993-0000-C818-B736-309E7609CA90%7D#page=22",
+          "note": "Project-specific compliance filings and commission review; not a personal license."
+        }
+      ]
+    },
+    {
+      "id": "employers",
+      "title": "Public employer examples",
+      "links": [
+        {
+          "label": "Xcel Energy: Renewable Project Development Manager I, II or III",
+          "href": "https://jobs.xcelenergy.com/renewable-project-development-manager-i-ii-or-iii/job/1AFF23A1F598923B65AF1B84B3EA6C59",
+          "note": "Employer posting covers wind, solar and storage; stated ranges and qualifications vary by level. Current hiring status can change."
+        },
+        {
+          "label": "Clearway Energy: Wind Technician",
+          "href": "https://job-boards.greenhouse.io/clearwayjobs/jobs/5216459007",
+          "note": "Texas employer example with trainee and technician pay levels and potential bonus eligibility. Current hiring status can change."
+        }
+      ]
+    },
+    {
+      "id": "software-workflow",
+      "title": "Software workflow reference",
+      "links": [
+        {
+          "label": "Microsoft: Get started with Copilot in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/get-started-with-copilot-in-excel",
+          "note": "Vendor description of workbook summaries and formulas; employer approval and availability vary."
+        }
+      ]
+    }
+  ]
+}

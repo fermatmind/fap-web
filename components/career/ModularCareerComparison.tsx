@@ -15,7 +15,7 @@ type ModularCareerComparisonProps = {
   spec: ModularComparisonSpec;
   locale: FixedComparisonLocale;
   pair: FixedComparisonPair;
-  hasAllModularLocales?: boolean;
+  alternateLocales?: readonly FixedComparisonLocale[];
   pluginFlags: ModularPluginFlags;
 };
 
@@ -411,7 +411,7 @@ export function ModularCareerComparison({
   spec,
   locale,
   pair,
-  hasAllModularLocales = true,
+  alternateLocales = ["zh", "en", "zh-TW"],
   pluginFlags,
 }: ModularCareerComparisonProps) {
   const view = useMemo(() => buildModularComparisonView(spec, pluginFlags), [spec, pluginFlags]);
@@ -506,7 +506,7 @@ export function ModularCareerComparison({
                   key={language}
                   href={fixedComparisonPath(language, pair)}
                   prefetch={false}
-                  hrefLang={hasAllModularLocales ? (language === "zh" ? "zh-CN" : language) : undefined}
+                  hrefLang={alternateLocales.includes(language) ? (language === "zh" ? "zh-CN" : language) : undefined}
                   lang={language === "zh" ? "zh-CN" : language}
                   aria-current={language === locale ? "page" : undefined}
                   className="underline underline-offset-4 hover:text-[var(--mc-role-a)]"
@@ -921,16 +921,20 @@ export function ModularCareerComparison({
               </div>
               {matrix.hybridRoleNote && (
                 <div className="border-t border-[var(--mc-border)] bg-[var(--mc-surface)] px-4 py-3 text-xs text-[var(--mc-muted)]">
-                  {matrix.hybridRoleNote.prefix}
-                  <a
-                    href={matrix.hybridRoleNote.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-medium text-[var(--mc-role-a)] underline underline-offset-2"
-                  >
-                    {matrix.hybridRoleNote.linkLabel}
-                  </a>
-                  {matrix.hybridRoleNote.suffix}
+                  {typeof matrix.hybridRoleNote === "string" ? matrix.hybridRoleNote : (
+                    <>
+                        {matrix.hybridRoleNote.prefix}
+                        <a
+                          href={matrix.hybridRoleNote.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="font-medium text-[var(--mc-role-a)] underline underline-offset-2"
+                        >
+                          {matrix.hybridRoleNote.linkLabel}
+                        </a>
+                        {matrix.hybridRoleNote.suffix}
+                    </>
+                  )}
                 </div>
               )}
             </div>
@@ -1241,17 +1245,19 @@ export function ModularCareerComparison({
               </div>
             </div>
 
-            <div className={`${styles.tintOk} ${styles.printKeep} space-y-2 rounded-2xl p-4 sm:p-5`}>
-              <div className="text-sm font-bold text-[var(--mc-role-b)]">{spec.payAndCerts.interviewChecklistTitle}</div>
-              <ol className="list-decimal space-y-2 pl-5 text-xs leading-6 text-[var(--mc-text)] sm:text-sm">
-                {spec.payAndCerts.interviewChecklistQuestions.map((item) => (
-                  <li key={item.label}>
-                    <strong>{item.label}{ui.colon}</strong>
-                    {item.question}
-                  </li>
-                ))}
-              </ol>
-            </div>
+            {spec.payAndCerts.interviewChecklistQuestions ? (
+              <div className={`${styles.tintOk} ${styles.printKeep} space-y-2 rounded-2xl p-4 sm:p-5`}>
+                <div className="text-sm font-bold text-[var(--mc-role-b)]">{spec.payAndCerts.interviewChecklistTitle}</div>
+                <ol className="list-decimal space-y-2 pl-5 text-xs leading-6 text-[var(--mc-text)] sm:text-sm">
+                  {spec.payAndCerts.interviewChecklistQuestions.map((item) => (
+                    <li key={item.label}>
+                      <strong>{item.label}{ui.colon}</strong>
+                      {item.question}
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            ) : null}
           </section>
         )}
 

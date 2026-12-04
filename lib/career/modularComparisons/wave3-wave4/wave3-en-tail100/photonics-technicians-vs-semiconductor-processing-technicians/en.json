@@ -1,0 +1,598 @@
+{
+  "pairId": "photonics-technicians-vs-semiconductor-processing-technicians",
+  "locale": "en",
+  "title": "Photonics Technicians vs. Semiconductor Processing Technicians: Would You Trace the Assembly or the Wafer Lot?",
+  "description": "Compare optics assembly and semiconductor processing work through document ownership, qualifications, employee wages and a five-minute discrepancy review.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "An optics technician finds a test sheet filed under the wrong drawing revision. A semiconductor processing technician finds a wafer lot listed under a shipping record that omits a second lot. Both need a usable discrepancy note. The optics record follows an assembly and its released configuration. The semiconductor record follows the material through its lot history and disposition.\n\nChoose the work object that makes you want to investigate. Optics jobs can connect an individual device to a build and a set of test records. Semiconductor production jobs can connect groups of material to tracked production events. These roles can share a controlled work environment and metrology vocabulary. Ask who reviews results, what belongs to engineering or quality, and which part of the work you would actually perform.\n\nA photonics opening can emphasize precision assembly, component testing or laboratory support. Read a semiconductor opening for its mix of production, quality checks and shift handoffs. Equipment maintenance and process engineering can belong to separate positions. Check the posting rather than treating every technician title as the same job.",
+    "roleA": {
+      "badgeTitle": "Photonics Technicians",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Optics technician, fiber optics technician, photonics laboratory technician",
+      "keywords": "Assembly traveler, optical spectrum analyzer, drawing revision, serial number"
+    },
+    "roleB": {
+      "badgeTitle": "Semiconductor Processing Technicians",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Semiconductor processing technician, wafer fabrication technician where assigned",
+      "keywords": "Wafer lot, manufacturing execution system, lot genealogy, hold disposition"
+    },
+    "interviewBoundaryTitle": "Verify your first real assignment",
+    "interviewBoundaryQuestions": [
+      "Which first-month records would I own and which person accepts a discrepancy for review?",
+      "How do you train new hires to differentiate an approved revision, a completed record and an actual release?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe work interests. Training, permissions and performance require separate evidence."
+  },
+  "topology": {
+    "title": "Two records meet at quality review",
+    "summary": "Follow an assembly identifier on the left and the material history on the right. A completed document and release evidence are separate.",
+    "ariaLabel": "Three stages each for optics configuration review and semiconductor lot review.",
+    "leftZoneTitle": "Photonics Technicians",
+    "leftSteps": [
+      {
+        "title": "Match the build",
+        "detail": "Identify the assembly traveler, serial and revision."
+      },
+      {
+        "title": "Reconcile the test record",
+        "detail": "Check date, identifier and issued revision against the controlling record."
+      },
+      {
+        "title": "Record the disposition",
+        "detail": "Keep engineering or quality approvals attached to their source."
+      }
+    ],
+    "centerZoneTitle": "Shared production evidence",
+    "upperBridge": {
+      "title": "Configuration record",
+      "line1": "Released revision and serial",
+      "line2": "Reviewers can trace the assembly."
+    },
+    "lowerBridge": {
+      "title": "Lot record",
+      "line1": "Lot IDs, quantities and status",
+      "line2": "Reviewers can see what still requires disposition."
+    },
+    "rightZoneTitle": "Semiconductor Processing Technicians",
+    "rightSteps": [
+      {
+        "title": "Read the lot record",
+        "detail": "Trace the lot ID, material and review status in the manufacturing record."
+      },
+      {
+        "title": "Log the exception",
+        "detail": "Preserve known quantities and the relevant hold or review status."
+      },
+      {
+        "title": "Transfer to the next owner",
+        "detail": "Send the open discrepancy and retain the quality disposition when authorized."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Work objects, tools and the cost of a shift",
+    "summary": "Compare the tools you would read, the approvals you would handle and the parts of the workday you would repeat.",
+    "roleAColumn": "Photonics Technicians",
+    "roleBColumn": "Semiconductor Processing Technicians",
+    "expandButtonLabel": "Show Training routes, Where the work can lead",
+    "collapseButtonLabel": "Hide Training routes, Where the work can lead",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "What you deliver",
+        "roleA": "Trace a serial or assembly from drawing and build revision through the recorded test. Where the job requires a test record, describe what was recorded and keep conflicting evidence visible for the reviewer.",
+        "roleB": "Trace a wafer lot and its recorded production history. Write a handoff with lot IDs, counts, record status and any missing approval. A supervisor or other authorized role owns disposition where the site assigns it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Photonics jobs can use optical spectrum analyzers, interferometers and power meters. Documentation can include the drawing, assembly traveler, serial number and recorded test output. Read the job description to see which tool and which work product it specifies.",
+        "roleB": "Production work can use wafer records, metrology outputs and a manufacturing execution system (MES). Lot genealogy connects recorded material to its history. Read lot, quantity, date and status together before treating an entry as traceability evidence.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Work settings",
+        "roleA": "Precision optics manufacturing, test labs or fiber equipment support can place different emphasis on assembly, measurement and record review. Ask whether the opening tracks many repeat builds or a smaller set of evolving designs.",
+        "roleB": "Fab and related semiconductor production jobs may emphasize lot flow and a particular stage. Ask whether the new hire owns records within a defined station, handles multiple areas or works on a separate metrology or floor support assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Escalation and approval",
+        "roleA": "A technician can identify and report conflicting revisions and preserve the original record. The authorized engineer or quality reviewer controls formal release. Ask how the site records which person accepted a new configuration.",
+        "roleB": "A technician can record lot data and follow the site’s hold procedure within their authority. A documented hold or unsigned request does not itself authorize release. Determine whether the quality function, production lead or engineering owns each transition.",
+        "defaultVisible": true
+      },
+      {
+        "id": "hard",
+        "dimension": "What can make the work hard",
+        "roleA": "A long series of measurements can demand close attention to identifiers and changes between versions. Some positions require time at a bench or in clean environments. Check how often priorities split between completing builds and stopping to resolve an issue.",
+        "roleB": "Cleanroom clothing, extended time on the production floor and rotating or night schedules can be part of manufacturing work. Compare the actual rotation and rest periods. A shift handoff can leave questions you must track across people and records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Training routes",
+        "roleA": "A New York precision optics apprenticeship is one education and paid-work example. Local schools also offer technical study. Compare which program covers documentation and test data, which employer sponsors it and when supervised work becomes paid.",
+        "roleB": "BLS describes job training and gives examples of certificate or associate preparation. Arizona’s workforce program describes paid registered apprenticeship initiatives for semiconductor roles. The program announcement provides a route to investigate with the participating employer.",
+        "defaultVisible": false
+      },
+      {
+        "id": "mobility",
+        "dimension": "Where the work can lead",
+        "roleA": "You can explore work focused on calibration, quality documentation or laboratory support if the employer gives you relevant records to own. Moving to an engineering role can require separate education or qualifications.",
+        "roleB": "Lot traceability and disciplined handoff can transfer to production coordination or quality roles. Find out whether a new hire can learn review work or spends most of the shift attending a single repetitive operation.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A quality packet carries two unresolved questions",
+    "summary": "In a mock supplier review, an optics assembly and its input lot appear in separate folders. The records have to reach quality by 15:00, even if the disposition is still open.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "The traveler for O-17 identifies revision C but the attached test sheet identifies revision B. The inbound material record for the same packet lists lot L-14. Packing evidence also cites L-18. The signed release record and written mixed-lot approval are absent.",
+    "triggerCaveat": "This is a paper comparison. The roles shown apply to this hypothetical site and do not authorize release or equipment operation.",
+    "rows": [
+      {
+        "stage": "Log the configuration discrepancy",
+        "roleLabel": "Photonics technician",
+        "tone": "roleA",
+        "verifiedFacts": "The traveler names O-17 revision C and the attached test sheet names B.",
+        "openGaps": "The issued assembly package and any approved acceptance record tying the result to C.",
+        "actionAndApproval": "Keep both record versions with their author and date. Route the conflict to the assigned engineering reviewer, who checks configuration evidence and issues any correction."
+      },
+      {
+        "stage": "Log the traceability discrepancy",
+        "roleLabel": "Semiconductor processing technician",
+        "tone": "roleB",
+        "verifiedFacts": "The packet identifies L-14 and references L-18 in separate documents.",
+        "openGaps": "The authorized lot disposition and any approved explanation of which quantities belong to each lot.",
+        "actionAndApproval": "Preserve both IDs and any recorded quantities. Send the exception to the quality reviewer. Leave the packet open pending written review."
+      },
+      {
+        "stage": "Acknowledge and close separately",
+        "roleLabel": "Engineering and quality reviewers",
+        "tone": "roleA",
+        "verifiedFacts": "Both technicians have transferred their reports with evidence identified.",
+        "openGaps": "A first acknowledgment does not establish which revision was accepted or whether a mixed lot was approved.",
+        "actionAndApproval": "Engineering records the configuration disposition. Quality confirms lot evidence and approval through its process. The receiver logs the two outcomes separately."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What a resolved packet would contain",
+    "recoveryAcceptanceCriteria": "Record the released revision, serial-linked evidence, confirmed lot IDs and quantities, and a separate disposition for each exception. Identify who signed and what remains on hold. A complete handoff before the deadline permits review to continue even if neither decision is ready.",
+    "defenseLayerNote": "Public NASA and JPL examples show how particular projects record revision, serial and lot traceability. The simulated employer owns its own requirements and review assignments."
+  },
+  "payAndCerts": {
+    "title": "U.S. wages, paid training and sign-off",
+    "summary": "One national row is precise to the published occupation. Photonics has a broader engineering technician group as context.",
+    "salaryHeading": "May 2025 national employee wage distributions",
+    "salaryBody": "The semiconductor technician 90th percentile exceeds the median of the broader engineering technician group used for photonics. In May 2025, BLS OEWS national annual employee wages at the 10th, 25th, 50th, 75th and 90th percentiles were $47,030, $60,390, $78,350, $99,310 and $118,330 for Engineering Technologists and Technicians, Except Drafters, All Other (17-3029). O*NET maps the narrower Photonics Technicians profile to that group. The same five annual U.S. dollar figures were $37,690, $45,640, $51,430, $65,010 and $82,540 for Semiconductor Processing Technicians (51-9141), an exact occupational row. Subtracting the two medians would not establish a photonics-specific salary gap. OEWS reports employee gross straight-time wages and excludes self-employed earnings, benefits and overtime premiums.\n\nPay can be hourly or salaried, with premiums for eligible shifts or coverage written separately. Tool authorization, independent documentation or responsibility for training others may be included in an employer’s leveling ladder. A quoted premium has little meaning without the hours and shift pattern that earn it. Compare guaranteed cash and paid training with the costs of commuting and maintaining an irregular schedule.\n\nStart two five-year columns at the same month. Compare net tuition and books, time in unpaid study, loan payments, wage steps during supervised work and first confirmed full pay. For two local offers match hours, inclusion of paid training, shift rotation, travel, benefits and written premiums. Use a low-hours scenario if an apprenticeship or contract leaves hours variable.",
+    "certs": [
+      {
+        "name": "New York precision optics apprenticeship",
+        "officialScope": "SUNY lists employer-linked Precision Optics Manufacturing Technician apprenticeships and describes paid work with formal learning.",
+        "workplaceBoundary": "An open training route does not assign test approval or confer a national occupational license. Employer qualification still controls assigned work.",
+        "verificationTips": "Verify the particular sponsor, wages, courses and how you complete the next authorization step.",
+        "officialLinks": [
+          {
+            "label": "SUNY apprenticeship directory",
+            "href": "https://www.suny.edu/trades/find-an-apprenticeship/"
+          }
+        ]
+      },
+      {
+        "name": "Arizona semiconductor workforce route",
+        "officialScope": "The Arizona Commerce Authority reports registered apprenticeship and related technical instruction in its semiconductor initiative.",
+        "workplaceBoundary": "The FY25 report establishes the program’s existence and structure. Identify a current opening and the employer’s assignments separately.",
+        "verificationTips": "Request the role description and written compensation during training.",
+        "officialLinks": [
+          {
+            "label": "Arizona Commerce Authority FY25 workforce report",
+            "href": "https://www.azcommerce.com/media/esphcazj/aca-fy25-annual-report.pdf#page=27"
+          }
+        ]
+      },
+      {
+        "name": "Employer qualification and approvals",
+        "officialScope": "The occupational sources identify technician responsibilities. A workplace separately defines who can change controlled records and approve disposition.",
+        "workplaceBoundary": "A course or signed training record can support an assignment. It does not establish authorization to release a different product or correct another team’s evidence.",
+        "verificationTips": "Ask for the record that identifies approved work and the person who can extend that scope.",
+        "officialLinks": [
+          {
+            "label": "O*NET photonics task profile",
+            "href": "https://www.onetonline.org/link/details/17-3029.08"
+          },
+          {
+            "label": "O*NET semiconductor task profile",
+            "href": "https://www.onetonline.org/link/details/51-9141.00"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check the offer terms",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Compensation",
+        "question": "Which training and shift hours are guaranteed and paid?"
+      },
+      {
+        "label": "Responsibility",
+        "question": "Which documentation and review duties lead to a higher written grade?"
+      },
+      {
+        "label": "Scheduling",
+        "question": "Could I see the actual rotation across days or nights?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Try a record and check the workweek",
+    "summary": "Choose a skill you want to practice and a working condition you would need to verify separately.",
+    "skillsHeading": "Skills I want to practice",
+    "skillsOptions": [
+      {
+        "id": "revision",
+        "track": "roleA",
+        "label": "Identify a configuration mismatch",
+        "summary": "Read the serial and drawing revision in two paper records and state which evidence a reviewer needs.",
+        "interviewQuestions": [
+          "Which traveler and test records would I own during training?"
+        ]
+      },
+      {
+        "id": "trace",
+        "track": "roleA",
+        "label": "Make evidence usable",
+        "summary": "Write a short summary that names the equipment or serial and the limits of a test result.",
+        "interviewQuestions": [
+          "Who reviews a technician’s test record and records exceptions?"
+        ]
+      },
+      {
+        "id": "lot",
+        "track": "roleB",
+        "label": "Reconcile a lot record",
+        "summary": "Read two lot IDs with quantities and transfer the evidence as an open discrepancy.",
+        "interviewQuestions": [
+          "Who verifies the first lot exception I report?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleB",
+        "label": "Write a shift handoff",
+        "summary": "Separate confirmed entries from open holds and name who needs to act.",
+        "interviewQuestions": [
+          "When do I see the quality disposition after raising a discrepancy?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions I can work with",
+    "conditionsOptions": [
+      {
+        "id": "bench",
+        "track": "roleA",
+        "label": "Sustain detailed bench and record work",
+        "summary": "Compare available aids, protected review time and whether assignments alternate between close visual checking and documentation.",
+        "interviewQuestions": [
+          "How long are typical assembly or measurement blocks?"
+        ]
+      },
+      {
+        "id": "adjust",
+        "track": "roleA",
+        "label": "Work through rerouted priorities",
+        "summary": "Ask how an employer redistributes work after an engineering change or test discrepancy.",
+        "interviewQuestions": [
+          "Who updates the schedule when a job waits for review?"
+        ]
+      },
+      {
+        "id": "rotation",
+        "track": "roleB",
+        "label": "Accept the actual rotation",
+        "summary": "Compare consecutive shifts, weekends and handoff coverage before deciding if the schedule is sustainable.",
+        "interviewQuestions": [
+          "What was last month’s posted rotation and which hours earned premiums?"
+        ]
+      },
+      {
+        "id": "workarea",
+        "track": "roleB",
+        "label": "Check the floor environment",
+        "summary": "Ask about cleanroom clothing, time on your feet and how breaks work.",
+        "interviewQuestions": [
+          "What fraction of a shift happens inside the controlled area?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Verify one actual deliverable and one condition for each employer."
+    ],
+    "crossTrackNote": "A good paper record can show interest in the task. Use a real schedule and scope to decide whether to apply.",
+    "offlinePrintHint": "Keep a copy of your questions for two real training or job conversations."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes before the 15:00 review",
+    "summary": "Choose one track and write a paper handoff. Use the published examples for record shape and the inputs for all decisions. No tools, equipment or systems are used.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "NASA sample parts plan, page 5",
+        "href": "https://lws-set.gsfc.nasa.gov/documents/Sample_Parts_Plan_Re77CE3C.pdf#page=5",
+        "note": "The traceability section links assembly number, revision and serial to records."
+      },
+      {
+        "label": "JPL single-lot documentation clause",
+        "href": "https://supplierportal.jpl.nasa.gov/qcprint.php?clause=QC31a",
+        "note": "This purchasing clause separates lot quantities from written permission. The mock site has its own rules."
+      }
+    ],
+    "factSummaryHeading": "Paper inputs: ",
+    "factSummary": "Packet Q-6 is due to the quality coordinator by 15:00. The O-17 traveler names serial S-42 at revision C. The May 8 test attachment names S-42 at revision B. A signed acceptance record tying the result to revision C is missing. The shipping summary lists lot L-14. The packing list shows 18 units from L-14 and 6 from L-18. The signed mixed-lot approval is missing. The optics engineer rules on the revision. The quality reviewer rules on the lot exception. The coordinator receives the notes and may log them as open.",
+    "taskA": {
+      "title": "Track A — Write the optics discrepancy",
+      "instruction": "Use one minute to read, three to write and one to check. Record the serial and revision mismatch, the missing acceptance, both decision owners and the 15:00 handoff."
+    },
+    "taskB": {
+      "title": "Track B — Write the lot discrepancy",
+      "instruction": "Use one minute to read, three to write and one to check. Reconcile the quantities, record the missing approval and keep the separate optical evidence open. Name both decision owners and the deadline."
+    },
+    "rubricTitle": "Review your note",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track and meet both common checks and both checks for your track.",
+    "rubricItems": [
+      "Common: Send an open handoff to the quality coordinator by 15:00 and name both missing approval records.",
+      "Common: Leave configuration disposition with the optics engineer and lot disposition with the quality reviewer.",
+      "Track A: Identify S-42, revision C in its traveler and revision B on the May 8 attachment.",
+      "Track A: Preserve the test attachment and leave revision C acceptance unresolved.",
+      "Track B: Record 18 units from L-14 and 6 from L-18, 24 total.",
+      "Track B: Preserve both lot IDs and leave the mixed-lot disposition open."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Send Q-6 open to the quality coordinator by 15:00. O-17 serial S-42 is revision C in the traveler and revision B on the May 8 test attachment. Keep the original attachment. The signed record linking that result to revision C is missing, so leave acceptance open for the optics engineer. The separate lot record is missing signed mixed-lot approval. Leave the lot exception with the quality reviewer. The coordinator can log the handoff without closing either item.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Send Q-6 open to the quality coordinator by 15:00. The summary cites L-14. Keep the packing list showing 18 from L-14 and 6 from L-18, 24 units total. Signed mixed-lot approval is missing, and the quality reviewer owns that disposition. The separate configuration record is missing signed acceptance for revision C. Leave it with the optics engineer. The handoff provides records for review and keeps both decisions open."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Four weeks of production documentation practice",
+    "summary": "Use only public references and write your own case records. Give each artifact a dated source key.",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "Photonics technician track",
+        "badge": "Build and change evidence",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read NASA Sample Parts Plan §3.2. Design a completed paper index for two unrelated sample assemblies, each with one serial, revision, date and evidence reference."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read O*NET Photonics Tasks and draft a two-page handoff for a mock fiber optics lab. Include separate fields for observed test status, source instrument name and a reviewer’s decision."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the NASA Engineering Documentation Standard Appendix G on serialization. Trace three paper part identifiers to one assembly revision and show where one inventory entry cannot be matched."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read SUNY Precision Optics apprenticeship entries. Compare two listed programs on one page with provider, employer and trade, and add three dated training questions."
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "Semiconductor processing technician track",
+        "badge": "Lot evidence and training",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read JPL QC31a as a purchasing reference. Draft two mock shipping records with a single-lot and a multi-lot example, reconcile each total and include one approval field."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read O*NET semiconductor tasks. Build a mock shift packet with three lot records and note which record supplies each count, status and assigned reviewer."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read BLS Work Environment and Arizona's FY25 apprenticeship report, page 27. Compare two mock weekly schedules. A has four 06:00–14:00 shifts, each with a 30-minute unpaid meal, and two hours of paid classroom training on a separate day. B has three 18:00–06:00 shifts, each with a 45-minute unpaid meal, and a separate unpaid two-hour class. Submit shift hours and training hours separately and check both paid totals."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read NASA Sample Parts Plan §3.2 and use it to label a mock receipt-to-shipment record with three lot events. Flag one incomplete event with its owner and a check that resolves it."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use an interest tool, compare conditions, explore another role or record an employer question. Each tool answers a different question.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Review six RIASEC work interests and the three-letter code.",
+        "purposeHint": "Use this to decide which work activities to sample.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and conditions.",
+        "purposeHint": "Use this when deciding what work setting or arrangement fits.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two job profiles side by side",
+        "description": "Compare career duties and work preferences.",
+        "purposeHint": "Use this when another job is on your shortlist.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Prepare for a job or training conversation",
+        "description": "Record the responsibilities and working conditions you want to check.",
+        "purposeHint": "Use this when you have a placement, school or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the career profiles",
+    "profileLinks": [
+      {
+        "label": "Photonics Technicians",
+        "href": "/en/career/jobs/photonics-technicians"
+      },
+      {
+        "label": "Semiconductor Processing Technicians",
+        "href": "/en/career/jobs/semiconductor-processing-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "role",
+      "question": "What is the main difference between photonics and semiconductor processing work?",
+      "answer": "Look at what is tracked. Photonics technicians can track optical equipment or assemblies and their test evidence. Semiconductor processing technicians help track manufacturing lots and related quality records. Find out whether the actual opening focuses on equipment, measurement or lot flow before relying on the title."
+    },
+    {
+      "id": "authority",
+      "question": "Does a completed record authorize production to continue?",
+      "answer": "Only if the governing process assigns it that effect. A technician can record what the source shows and identify a missing decision. The authority to release a product or disposition a held lot belongs to the named role in that workplace."
+    },
+    {
+      "id": "overlap",
+      "question": "Can both jobs involve cleanrooms and metrology?",
+      "answer": "Yes, the setting and tools can overlap. Read the hiring manager’s distinction between build configuration, measured result and material history. Ask which one your role is expected to own and what the first reviewer would check."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare two technician offers?",
+      "answer": "Compare base, paid training, shift premiums and reimbursements first. Ask where metrology and lot-disposition responsibilities enter the written pay grade. Request a first-month schedule and sample assignments to spot an opening mostly moving material or retyping entries with little ownership. Compare same-city paid hours, benefits, training time, travel and nights or weekends."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "Approved spreadsheets can reconcile quantities and flag duplicate identifiers. Microsoft describes using Copilot to surface data insights in Excel. The responsible engineer still checks the released revision, and quality verifies the lot and written disposition. A suggested match is no substitute for source evidence."
+    },
+    {
+      "id": "entry",
+      "question": "Do apprenticeships qualify you for every technician job?",
+      "answer": "An apprenticeship prepares you for the work described by its sponsor. Technologies, shift duties and authorized decisions vary among employers. Compare the documented curriculum, paid work and how the employer verifies qualification for the actual assignment."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "jobs",
+      "title": "Occupations and May 2025 wages",
+      "links": [
+        {
+          "label": "O*NET photonics profile",
+          "href": "https://www.onetonline.org/link/details/17-3029.08"
+        },
+        {
+          "label": "O*NET semiconductor profile",
+          "href": "https://www.onetonline.org/link/details/51-9141.00"
+        },
+        {
+          "label": "O*NET national photonics proxy",
+          "href": "https://www.onetonline.org/link/localwages/17-3029.08"
+        },
+        {
+          "label": "BLS semiconductor occupation",
+          "href": "https://www.bls.gov/ooh/production/semiconductor-processing-technicians.htm"
+        },
+        {
+          "label": "BLS national profiles",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm"
+        },
+        {
+          "label": "OEWS wage definitions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "title": "Training and education costs",
+      "links": [
+        {
+          "label": "SUNY apprenticeship directory",
+          "href": "https://www.suny.edu/trades/find-an-apprenticeship/"
+        },
+        {
+          "label": "Arizona Commerce Authority FY25 workforce report",
+          "href": "https://www.azcommerce.com/media/esphcazj/aca-fy25-annual-report.pdf#page=27"
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        },
+        {
+          "label": "U.S. registered apprenticeship",
+          "href": "https://www.apprenticeship.gov/"
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Configuration, lot and spreadsheet evidence",
+      "links": [
+        {
+          "label": "NASA sample parts plan",
+          "href": "https://lws-set.gsfc.nasa.gov/documents/Sample_Parts_Plan_Re77CE3C.pdf#page=5"
+        },
+        {
+          "label": "NASA engineering documentation standard Appendix G",
+          "href": "https://standards.nasa.gov/sites/default/files/standards/MSFC/J/0/MSFC-STD-555J.pdf#page=39"
+        },
+        {
+          "label": "JPL single lot clause",
+          "href": "https://supplierportal.jpl.nasa.gov/qcprint.php?clause=QC31a"
+        },
+        {
+          "label": "NASA contract supply chain traceability example",
+          "href": "https://www.nasa.gov/wp-content/uploads/2016/04/j-24_-_quality_reqts.pdf#page=2"
+        },
+        {
+          "label": "Microsoft Excel data insights",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel"
+        }
+      ]
+    }
+  ]
+}

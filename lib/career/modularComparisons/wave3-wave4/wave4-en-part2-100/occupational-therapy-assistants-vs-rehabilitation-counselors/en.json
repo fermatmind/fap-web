@@ -1,0 +1,630 @@
+{
+  "pairId": "occupational-therapy-assistants-vs-rehabilitation-counselors",
+  "locale": "en",
+  "title": "Occupational Therapy Assistants vs. Rehabilitation Counselors: Work, Pay, and Training",
+  "shortTitle": "Occupational Therapy Assistants vs. Rehabilitation Counselors",
+  "description": "Compare occupational therapy assistant and rehabilitation counselor duties, U.S. pay, education, supervision and licensing before choosing a career.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Someone wants to dress independently again and return to work. An occupational therapy assistant helps carry out an occupational therapist’s assigned activity and reports what happened; a rehabilitation counselor helps the person identify work or independent-living goals and coordinate relevant resources. Both can serve people with disabilities, but one role works within an occupational therapy plan and the other focuses on counseling, vocational planning or coordination within its actual position and state rules.",
+    "roleA": {
+      "badgeTitle": "Occupational therapy assistant",
+      "riasecLabel": "Holland SCR",
+      "aliases": "OTA; COTA when certified",
+      "keywords": "Daily living, supervised intervention, observations, occupational therapy plan"
+    },
+    "roleB": {
+      "badgeTitle": "Rehabilitation counselor",
+      "riasecLabel": "Holland SEI",
+      "aliases": "Rehabilitation counselor; vocational rehabilitation counselor in a matching role",
+      "keywords": "Employment goals, counseling, referrals, accommodation, follow-up"
+    },
+    "interviewBoundaryTitle": "Check who owns each decision",
+    "interviewBoundaryQuestions": [
+      "Which interventions does the OTA deliver, and how does the supervising OT review observations?",
+      "Does this counseling job develop employment plans, coordinate services, provide clinical counseling, or combine these duties?"
+    ],
+    "riasecBoundaryNote": "Vector-ranked Holland dimensions are SCR and SEI; the separate interest codes are SCR and S. Interests suggest tasks to explore, not competence, a diagnosis or permission to practice."
+  },
+  "topology": {
+    "title": "One person, two paths toward participation",
+    "summary": "Consider a person who wants to manage daily activities and return to a job. The work may involve different organizations, so contact and information sharing require the person’s permission and each organization’s process. This is an illustrative pathway, not a claim that every client receives both services.",
+    "ariaLabel": "Occupational therapy delivery and vocational planning meet through an authorized handoff.",
+    "leftZoneTitle": "Occupational therapy assistant",
+    "leftSteps": [
+      {
+        "title": "Review",
+        "detail": "The supervising OT assesses the person and directs the occupational therapy plan. The OTA checks the assigned activity and asks about any unclear instructions."
+      },
+      {
+        "title": "Practice",
+        "detail": "The OTA carries out an assigned activity within their training and supervision, observing assistance needed and the person’s response. The activity could concern dressing, eating or another daily task."
+      },
+      {
+        "title": "Report",
+        "detail": "The OTA records observations and communicates changes or uncertainties to the OT. The OT reviews the information and decides plan changes within the rules governing that practice."
+      }
+    ],
+    "centerZoneTitle": "With permission",
+    "upperBridge": {
+      "title": "Identify the goal",
+      "line1": "The client states what participation matters.",
+      "line2": "Each professional identifies their own work."
+    },
+    "lowerBridge": {
+      "title": "Coordinate",
+      "line1": "Share only information the client authorizes.",
+      "line2": "Each organization follows its own approval process."
+    },
+    "rightZoneTitle": "Rehabilitation counselor",
+    "rightSteps": [
+      {
+        "title": "Listen",
+        "detail": "The counselor discusses the person’s goals, strengths and barriers, and identifies relevant vocational or independent-living questions."
+      },
+      {
+        "title": "Plan",
+        "detail": "Within the role and program rules, the counselor and client identify goals, services, training or employment supports; program eligibility and resources are verified."
+      },
+      {
+        "title": "Follow up",
+        "detail": "The counselor checks progress and coordinates approved referrals or supports. An employer makes its own accommodation decision; the counselor does not guarantee a placement."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the titles",
+    "summary": "The first four rows cover output, setting, contact and entry. Expand for tools, authority, working conditions and changing direction.",
+    "roleAColumn": "Occupational therapy assistant",
+    "roleBColumn": "Rehabilitation counselor",
+    "expandButtonLabel": "Show 4 more rows: tools, authority, work conditions and changing direction",
+    "collapseButtonLabel": "Show less",
+    "rows": [
+      {
+        "id": "r0",
+        "dimension": "Main output",
+        "roleA": "Deliver an assigned OT activity and document the person’s performance, assistance and response for the supervising OT. The assistant contributes observations but does not independently own the OT plan.",
+        "roleB": "Develop or support a rehabilitation and employment plan with the client, coordinate resources and record follow-up. Specific decision rights depend on the program, job and state.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r1",
+        "dimension": "Employers and setting",
+        "roleA": "Hospitals, nursing facilities, therapy offices, schools and home health can pair client activities with documentation and supervision. Verify the population, travel and appointment pattern for a particular job.",
+        "roleB": "State vocational rehabilitation agencies, community organizations and other rehabilitation settings connect clients with counseling, training or employment resources. The caseload and program scope change the work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r2",
+        "dimension": "Client contact",
+        "roleA": "Practice a daily-living activity within the OT’s direction. Observe how a person performs and communicate concerns; never treat a paper example as a clinical instruction.",
+        "roleB": "Discuss the person’s priorities, barriers and goals. A counselor might coordinate a training provider, explore workplace supports or check progress, with the client’s agreement and program authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r3",
+        "dimension": "Education and entry",
+        "roleA": "BLS identifies an accredited associate degree as the typical entry education. Fieldwork, the certification examination and the state application add costs and time before employment.",
+        "roleB": "BLS identifies a master’s degree in rehabilitation counseling or a related field as typical, while some jobs accept a bachelor’s degree. Some positions require licensure or certification; the service and state matter.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r4",
+        "dimension": "Tools and materials",
+        "roleA": "Occupational therapy plan, activity materials, adaptive equipment and a progress note support the assigned intervention. Equipment choices and changes belong to the responsible professionals under local rules.",
+        "roleB": "Interview notes, an individualized employment plan, referral records, job descriptions and accommodation resources organize goals and follow-up. A counselor does not issue an employer’s accommodation approval.",
+        "defaultVisible": false
+      },
+      {
+        "id": "r5",
+        "dimension": "Authority and review",
+        "roleA": "A licensed occupational therapist supervises OTA services. California reserves plan development and modification to the OT; North Carolina specifies general supervision and documentation.",
+        "roleB": "Vocational planning and clinical mental health counseling are not interchangeable permissions. North Carolina regulates counseling unless an exemption applies; New York requires licensure for mental health counseling unless exempt.",
+        "defaultVisible": false
+      },
+      {
+        "id": "r6",
+        "dimension": "Work environment and friction",
+        "roleA": "Direct activity can involve standing, movement and helping clients. Check safe-handling equipment, staffing, documentation time and whether the supervising OT is available when the client’s needs change.",
+        "roleB": "Interviews, case notes, coordinating providers and navigating resources can involve emotional demands and administrative deadlines. Ask about caseload, supervision, travel, paid documentation and support after difficult conversations.",
+        "defaultVisible": false
+      },
+      {
+        "id": "r7",
+        "dimension": "Changing direction",
+        "roleA": "Experience observing daily function can inform vocational work, but it does not replace a counseling degree, credential or required license. Check prerequisites and supervised experience before committing funds.",
+        "roleB": "Experience with interviews and resources does not qualify a counselor to practice as an OTA. Check accredited OTA education, fieldwork, exam eligibility and state license requirements as a new entry route.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A shared goal and a consent-limited handoff",
+    "summary": "In this paper example, a person wants to return to an office job. The supervising OT has assigned the OTA an activity and the person has agreed to share a request for a written cue with the counselor. No other clinical details are authorized for disclosure. This is an illustration of handoff choices, not an instruction for treatment.",
+    "triggerLabel": "Trigger: ",
+    "triggerBody": "The client asks that a written cue request be discussed with the training provider; the provider has not confirmed whether it can supply one.",
+    "triggerCaveat": "A client request is not an employer approval. No clinical information beyond the stated permission can be assumed available to the counselor.",
+    "rows": [
+      {
+        "stage": "Observe and report",
+        "roleLabel": "Occupational therapy assistant",
+        "tone": "roleA",
+        "verifiedFacts": "The person agreed to share the written cue request, and the provider’s response is unknown.",
+        "openGaps": "The actual treatment plan, clinical condition and details authorized for disclosure are not supplied.",
+        "actionAndApproval": "The OTA reports observations to the supervising OT and follows the organization’s consent process. The OT controls the OT plan under its rules; the OTA does not independently change it."
+      },
+      {
+        "stage": "Coordinate the request",
+        "roleLabel": "Rehabilitation counselor",
+        "tone": "roleB",
+        "verifiedFacts": "The person wants a written cue considered and has permitted that request to be shared.",
+        "openGaps": "Provider capacity, approval and implementation are unconfirmed.",
+        "actionAndApproval": "The counselor discusses the request with the client and, if authorized, asks the provider about options. The provider decides its response under its own process; the counselor records the outcome without inventing consent."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When is the handoff complete?",
+    "recoveryAcceptanceCriteria": "The counselor records the provider’s actual response, confirms the next contact with the client, and leaves any unresolved request open. The supervising OT separately reviews any observations it receives. A request alone is neither a placement nor a treatment decision.",
+    "defenseLayerNote": "The assigned responsibilities are illustrative. Actual access, consent, escalation and approvals follow each organization’s rules."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and permission to practice",
+    "summary": "Compare distributions on the same basis, then account for education, paid time and state permission.",
+    "salaryHeading": "How do U.S. wages compare?",
+    "salaryBody": "The national May 2025 OEWS distributions overlap: the counselor 90th percentile ($77,170) exceeds the OTA median ($72,300), despite the lower counselor median. At the 10th, 25th, 50th, 75th and 90th percentiles, OTA SOC 31-2011 wages are $51,490, $61,710, $72,300, $79,160 and $89,780; rehabilitation counselor SOC 21-1015 wages are $35,060, $38,770, $46,850, $59,260 and $77,170. These are distinct detailed occupations in the same U.S. period and annual units: the median difference is $25,450, not a forecast for two people. OEWS covers nonfarm wage-and-salary jobs and straight-time gross wages, excluding overtime premiums and benefits.\n\nAn employer may quote hourly or salaried base pay, plus separate shift differentials, travel compensation or benefits; their inclusion and amounts depend on the offer. OTA entry generally involves an accredited associate program, while rehabilitation counseling typically calls for a master’s degree, though some jobs accept a bachelor’s. Compare net tuition after grants, books, fees, required fieldwork, loan interest and likely unpaid study time. A shorter route does not guarantee an earlier job, and neither a paid placement nor reimbursement can be assumed.\n\nFor each route build a five-year timeline of study months, placement, job-search time and paid months. Calculate education costs and borrowing separately, then compare same-city offers on guaranteed paid hours, documentation, benefits, travel and any shift premium. Run a second scenario with a delayed placement or graduation. This comparison reveals cash-flow exposure without treating an OEWS percentile as an entry salary or promising a particular return.",
+    "certs": [
+      {
+        "name": "OTA education, certification and state license",
+        "officialScope": "ACOTE accredits programs and NBCOT evaluates certification eligibility. State boards issue licenses; education, certification and a license are separate steps.",
+        "workplaceBoundary": "An employer offer does not authorize practice. California and North Carolina each regulate the OTA role and require supervision by an OT.",
+        "verificationTips": "Check the program’s current accreditation, fieldwork and the destination board’s exam and license application.",
+        "officialLinks": [
+          {
+            "label": "ACOTE programs",
+            "href": "https://acoteonline.org/all-schools/"
+          },
+          {
+            "label": "NBCOT eligibility",
+            "href": "https://www.nbcot.org/get-certified/eligibility"
+          },
+          {
+            "label": "North Carolina OTA rules",
+            "href": "https://www.ncbot.org/ncbotrules.html"
+          }
+        ]
+      },
+      {
+        "name": "Rehabilitation counselor certification",
+        "officialScope": "The Commission on Rehabilitation Counselor Certification describes CRC education, experience and examination eligibility. Certification is separate from state licensure.",
+        "workplaceBoundary": "An employer may specify CRC or another credential. A CRC does not itself grant every state counseling license or authorize all clinical services.",
+        "verificationTips": "Compare the current CRC eligibility category, employer requirements and state board rules before paying for training.",
+        "officialLinks": [
+          {
+            "label": "CRC eligibility",
+            "href": "https://crccertification.com/get-certified/"
+          }
+        ]
+      },
+      {
+        "name": "Counseling licensure depends on state and service",
+        "officialScope": "North Carolina requires counseling licensure unless a statutory exemption applies; government employees counseling within their employment are among listed exemptions. In New York, a person licensed or exempt may practice mental health counseling and use the title mental health counselor; only a licensee may use the title licensed mental health counselor.",
+        "workplaceBoundary": "These are examples of counseling law, not a claim that every vocational rehabilitation position requires the same license. Verify the actual service, setting and statutory exception.",
+        "verificationTips": "Check the board’s present law and employer position; ask who supervises counseling while a license is being obtained.",
+        "officialLinks": [
+          {
+            "label": "North Carolina counseling board",
+            "href": "https://www.ncblcmhc.org/"
+          },
+          {
+            "label": "New York mental health counselor requirements",
+            "href": "https://www.nysenate.gov/legislation/laws/EDN/8402"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check a real offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Hours",
+        "question": "Are charting and preparation paid, and how many hours are guaranteed?"
+      },
+      {
+        "label": "Preparation",
+        "question": "Which fieldwork, credential and renewal costs does the employer cover?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who reviews each plan and is available when the activity cannot proceed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day exploration",
+    "title": "Build a four-week paper portfolio",
+    "summary": "Choose one track or compare both. Each week has a distinct deliverable using public role, education or licensing sources. These exercises use no patient data and do not confer clinical competence, certification or employment.",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "OTA exploration",
+        "badge": "OTA",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a one-page OTA task map from the public O*NET profile. Sort four sourced activities into delivery, observation and reporting, then add an OT supervision box. Verify each task against the profile and mark an employer-specific assignment as a question."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Using the California OT board regulations, draw a supervision diagram showing OT, OTA, plan and a concern escalation. Identify weekly review and one plan responsibility reserved to the OT. Cite the state and source; do not generalize the schedule to other states."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the NBCOT eligibility page to make a program-screening sheet. Record its ACOTE-accredited U.S. program requirement and create fields for accreditation status, location, fieldwork, fees and exam timing. List two questions for a school, date the source and leave program-specific facts blank until verified."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Using the O*NET OTA profile and Federal Student Aid guidance, prepare a five-year cash-flow worksheet. Separate grants, loans, tuition, expected study months and assumed paid months. Label assumptions and check the arithmetic; do not count a loan as a grant."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "Rehabilitation counseling exploration",
+        "badge": "Counselor",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET rehabilitation counselor profile and make a four-stage map: client goals, needs, resource coordination and follow-up. Attach one sourced task to each stage. Identify an employment planning question and distinguish it from diagnosing a condition."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use JAN’s sample accommodation letters to build a one-page work-support options grid for this separate simulated case: a retail cashier wants to stay in the job but has difficulty standing through a four-hour shift. The worker suggests a modified break schedule and permits the counselor to discuss that request with the employer. List the work goal, standing barrier, requested schedule change, one alternative idea from JAN and a dated follow-up question. The employer’s response is unknown: mark both options unapproved. Check that the grid separates the worker’s request from the employer’s decision and contains no real medical information."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the North Carolina counseling board and California Board of Behavioral Sciences statutes, pages 133–134. Make a two-state checklist listing each board, regulated service and an exemption question. California separates clinical mental health counseling from nonclinical counseling. Mark personal applicability unknown rather than declaring yourself exempt."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the O*NET counselor profile and CRC eligibility page to build an education decision sheet. Separate reported education, certification eligibility, state license and employer requirements; add a five-year timeline for tuition, grants and borrowing. Date each source and leave unverified costs blank."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Skills and working conditions are separate",
+    "summary": "Select useful questions in each column. Developing a skill and accepting a schedule are different decisions; the two columns do not combine into a suitability score.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "s1",
+        "label": "Observe task performance",
+        "summary": "Describe what happened and what assistance was used without inventing a diagnosis.",
+        "interviewQuestions": [
+          "How does an OT review assistant observations?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "s2",
+        "label": "Plan a vocational conversation",
+        "summary": "Connect a person’s stated goal with a question about resources and follow-up.",
+        "interviewQuestions": [
+          "How are client goals and provider referrals documented?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "s3",
+        "label": "Communicate uncertainty",
+        "summary": "Give a precise handoff when information is incomplete.",
+        "interviewQuestions": [
+          "Who receives an urgent concern?"
+        ]
+      },
+      {
+        "id": "s4",
+        "label": "Organize materials",
+        "summary": "Prepare and account for materials used in a session.",
+        "interviewQuestions": [
+          "Who handles setup and documentation?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "c1",
+        "label": "Physical demands",
+        "summary": "Direct care may involve standing or assistance; counseling may involve prolonged conversations and desk work.",
+        "interviewQuestions": [
+          "What safe-handling equipment and staffing are available?"
+        ]
+      },
+      {
+        "id": "c2",
+        "label": "Schedule",
+        "summary": "Hours can depend on the setting and client needs.",
+        "interviewQuestions": [
+          "Are evenings, weekends or travel part of the position?"
+        ]
+      },
+      {
+        "id": "c3",
+        "label": "Education commitment",
+        "summary": "Both paths require a meaningful investment before independent job entry.",
+        "interviewQuestions": [
+          "What are full program costs and placement schedules?"
+        ]
+      },
+      {
+        "id": "c4",
+        "label": "Supervision and review",
+        "summary": "Each workplace has its own handoffs and access to responsible staff.",
+        "interviewQuestions": [
+          "Who reviews the plan and how quickly can they be reached?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does training and review look like in the first month?"
+    ],
+    "crossTrackNote": "A preferred activity does not cancel an unacceptable condition. Revisit both lists after speaking with a program or employer.",
+    "offlinePrintHint": "Save questions for an informational conversation; do not include real patient information."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute activity and work-goal comparison",
+    "summary": "Choose one paper track. The sources inform an invented scenario; no real client, treatment or request is involved.",
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "O*NET OnLine OTA task table, 31-2011.00",
+        "href": "https://www.onetonline.org/link/details/31-2011.00",
+        "note": "Free without login; see monitoring and reporting tasks."
+      },
+      {
+        "label": "O*NET OnLine rehabilitation counselor task table, 21-1015.00",
+        "href": "https://www.onetonline.org/link/details/21-1015.00",
+        "note": "Free without login; see employment planning tasks."
+      },
+      {
+        "label": "Creative Commons Attribution 4.0 license",
+        "href": "https://creativecommons.org/licenses/by/4.0/",
+        "note": "Task information is adapted from O*NET OnLine, U.S. Department of Labor, Employment and Training Administration. FermatMind Editorial added this simulated case; USDOL/ETA has not endorsed the modifications. O*NET® is a trademark of USDOL/ETA."
+      }
+    ],
+    "factSummaryHeading": "Paper-only facts: ",
+    "factSummarySegments": [
+      {
+        "text": "Shared simulation: the person wants to return to records work. They have difficulty following a sorting sequence and want a printed checklist. They allow only the work task and checklist request to be shared with the employer. The employer has not responded."
+      },
+      {
+        "text": "In the simulated OT assignment, the therapist directed shirt-dressing practice. The assistant handed over a shirt and gave one verbal cue; the person put it on."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: OTA observation",
+      "instruction": "Write the supervising OT a note on assistance and performance. Include the work goal and employer-sharing restriction. Do not diagnose or change the plan."
+    },
+    "taskB": {
+      "title": "Track B: Rehabilitation counseling",
+      "instruction": "Outline employment follow-up: identify the task and requested support; with permission, seek employer ideas or a response. Mark the response unknown."
+    },
+    "rubricTitle": "Check the selected track",
+    "rubricHeading": "Each track checks four items",
+    "rubricPassRule": "Meet both shared checks and both checks for your selected track. This checks paper reasoning, not permission to practice.",
+    "rubricItems": [
+      "Both: State the simulated goal of returning to records work.",
+      "Both: Share only the sorting task and checklist request with the employer.",
+      "Track A: Record that the assistant handed over the shirt and gave one verbal cue, then the person put on the shirt.",
+      "Track A: Report the observation to the supervising OT without diagnosing or changing the plan.",
+      "Track B: Identify the sorting-sequence difficulty and printed checklist as the work task and requested support.",
+      "Track B: Request employer ideas or a response with permission and record the outcome as pending, not approved."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "The simulated goal is a return to records work. During the assigned shirt-dressing practice, the assistant handed the person a shirt and gave one verbal cue; the person then put the shirt on. I would report these observations to the supervising OT rather than diagnose or change the occupational therapy plan. The person has allowed only the sorting task and printed checklist request to be shared with the employer. I would not send the dressing details or other information to the employer.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The person wants to return to records work but has difficulty following the sorting sequence. Their proposed support is a printed checklist. With permission to share only the work task and checklist request, I would ask the employer for its ideas and a response, then arrange a follow-up with the person. The employer has not responded, so I would record the request as pending rather than approved. I would not share the dressing observations, diagnose a condition, or promise a placement."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Start a test and view basic results free. Deep report access depends on current entitlements; choose one tool that fits your decision.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Explore interests",
+        "description": "Take the 60-question interest test without an account; six scores, your code and basic interpretation are free in the same browser.",
+        "purposeHint": "Take the 60-question interest test without an account; six scores, your code and basic interpretation are free in the same browser.",
+        "ctaLabel": "Start interest test",
+        "href": "/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Check work conditions",
+        "description": "Consider the work preferences and conditions you value.",
+        "purposeHint": "Consider the work preferences and conditions you value.",
+        "ctaLabel": "Explore work style",
+        "href": "/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put two other occupations side by side.",
+        "purposeHint": "Put two other occupations side by side.",
+        "ctaLabel": "Open comparison",
+        "href": "/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Save your next questions",
+        "description": "Organize questions for a program or employer.",
+        "purposeHint": "Organize questions for a program or employer.",
+        "ctaLabel": "Open worksheet",
+        "href": "/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Explore each occupation",
+    "profileLinks": [
+      {
+        "label": "Occupational therapy assistants",
+        "href": "/career/jobs/occupational-therapy-assistants"
+      },
+      {
+        "label": "Rehabilitation counselors",
+        "href": "/career/jobs/rehabilitation-counselors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq0",
+      "question": "Can both professionals work with the same person?",
+      "answer": "Yes, when the person receives services from both programs. The OTA reports assigned activity observations to the OT; the counselor discusses employment or independent-living goals and coordinates resources. Client permission and organizational processes govern information sharing. A shared goal does not merge plans or authorize disclosure of every clinical detail."
+    },
+    {
+      "id": "faq1",
+      "question": "Can an OTA independently change a treatment plan?",
+      "answer": "No. An OTA contributes observations and helps implement assigned interventions under OT supervision. California explicitly reserves treatment plan development and modification to the supervising OT. The precise allocation of tasks and supervision must be checked against the destination state and setting."
+    },
+    {
+      "id": "faq2",
+      "question": "Does every rehabilitation counselor need a clinical counseling license?",
+      "answer": "No single national answer fits every position. BLS distinguishes clinical counseling services from some vocational-only work. North Carolina requires counseling licensure unless an exemption applies; New York regulates mental health counseling and its protected titles. Check the actual service, employer and exemption rather than relying on the word counselor alone."
+    },
+    {
+      "id": "faq3",
+      "question": "Is CRC certification the same as a state license?",
+      "answer": "No. CRC is a professional certification with its own eligibility and examination requirements; a state license is legal permission for regulated practice. Some employers require or prefer certification, but a credential alone does not settle the state-law question. Verify the relevant board and actual job duties."
+    },
+    {
+      "id": "faq4",
+      "question": "How should I compare pay beyond the median?",
+      "answer": "Start with base rate and guaranteed paid hours, then separate shift premiums, benefits and travel. An employer may consider grade, experience and credentials in pay decisions; examine its actual pay scale instead of assuming a credential causes a raise. For an OTA role, check access to supervised intervention and feedback rather than only repetitive support. For counseling, look for client planning and follow-up rather than only clerical tracking. Convert same-city, similar-level offers to the same paid hours and account for education costs and debt."
+    },
+    {
+      "id": "faq5",
+      "question": "Can software or AI do these jobs in 2026?",
+      "answer": "Scheduling software can organize appointments and a system can help structure a draft note. A person must verify any draft against actual observations and privacy rules. An OTA works under OT direction; a counselor remains responsible for authorized counseling and coordination. A software feature does not transfer legal responsibility or establish a replacement percentage."
+    },
+    {
+      "id": "faq6",
+      "question": "Which education route should I investigate first?",
+      "answer": "Start with the work you want to do and the credential required for the destination job. OTA entry is typically associate-level; rehabilitation counseling typically requires a master’s, though some roles accept a bachelor’s. Compare net cost, fieldwork or supervised experience, exam eligibility and likely time before paid work. Existing credits or experience may help but do not automatically satisfy the new role’s requirements."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET occupational therapy assistants",
+          "href": "https://www.onetonline.org/link/summary/31-2011.00"
+        },
+        {
+          "label": "O*NET rehabilitation counselors",
+          "href": "https://www.onetonline.org/link/summary/21-1015.00"
+        },
+        {
+          "label": "OTA national wage distribution",
+          "href": "https://www.onetonline.org/link/localwages/31-2011.00?st=KY"
+        },
+        {
+          "label": "Counselor national wage distribution",
+          "href": "https://www.onetonline.org/link/localwages/21-1015.00?st=NC"
+        },
+        {
+          "label": "OEWS 2025 methods, page 4",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "BLS OTA outlook",
+          "href": "https://www.bls.gov/ooh/healthcare/occupational-therapy-assistants-and-aides.htm"
+        },
+        {
+          "label": "BLS rehabilitation counselor outlook",
+          "href": "https://www.bls.gov/ooh/community-and-social-service/rehabilitation-counselors.htm"
+        },
+        {
+          "label": "JAN accommodation request letter",
+          "href": "https://askjan.org/media/accommrequestltr.cfm"
+        }
+      ]
+    },
+    {
+      "id": "qualifications",
+      "title": "Qualifications and desk materials",
+      "links": [
+        {
+          "label": "California OT regulations",
+          "href": "https://bot.ca.gov/board_activity/laws_regs/cc_regulations.shtml"
+        },
+        {
+          "label": "North Carolina OT rules",
+          "href": "https://www.ncbot.org/ncbotrules.html"
+        },
+        {
+          "label": "North Carolina counseling board",
+          "href": "https://www.ncblcmhc.org/"
+        },
+        {
+          "label": "New York counseling requirements",
+          "href": "https://www.nysenate.gov/legislation/laws/EDN/8402"
+        },
+        {
+          "label": "CRC eligibility",
+          "href": "https://crccertification.com/get-certified/"
+        },
+        {
+          "label": "ACOTE schools",
+          "href": "https://acoteonline.org/all-schools/"
+        },
+        {
+          "label": "NBCOT eligibility",
+          "href": "https://www.nbcot.org/get-certified/eligibility"
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        },
+        {
+          "label": "California counseling statutes, pages 133–134",
+          "href": "https://bbs.ca.gov/pdf/publications/lawsregs.pdf#page=134"
+        },
+        {
+          "label": "O*NET OnLine content license",
+          "href": "https://www.onetonline.org/help/license"
+        },
+        {
+          "label": "Creative Commons Attribution 4.0",
+          "href": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "label": "JAN sample accommodation request letters",
+          "href": "https://askjan.org/articles/Sample-Language-for-Accommodation-Request-Letters.cfm"
+        }
+      ]
+    }
+  ]
+}

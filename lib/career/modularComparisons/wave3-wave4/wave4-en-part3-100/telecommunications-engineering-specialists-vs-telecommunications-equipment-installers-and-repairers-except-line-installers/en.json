@@ -1,0 +1,555 @@
+{
+  "pairId": "telecommunications-engineering-specialists-vs-telecommunications-equipment-installers-and-repairers-except-line-installers",
+  "locale": "en",
+  "title": "Telecommunications Engineering Specialists vs. Equipment Installers: Design Networks or Service Equipment?",
+  "shortTitle": "Telecommunications Engineering Specialist vs. Equipment Installer",
+  "description": "Compare network design and equipment service work, U.S. pay references, training paths, licensing boundaries, and a paper-only exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "At 8 a.m. in a simulated U.S. broadband office, a service record and a network drawing disagree about their revision. A telecommunications engineering specialist examines requirements and specifications; an equipment installer or repairer documents and carries out assigned equipment service. Both can contribute to the same project, but a title alone does not give either person approval to change the network.",
+    "roleA": {
+      "badgeTitle": "Telecommunications engineering",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Communications engineer, network engineer, telecommunications design engineer",
+      "keywords": "Requirements, network diagrams, specifications, switching, technical review"
+    },
+    "roleB": {
+      "badgeTitle": "Equipment installation and repair",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Broadband technician, telecommunications technician, service technician",
+      "keywords": "Equipment, service records, testing, maintenance, customer locations"
+    },
+    "interviewBoundaryTitle": "Find the actual boundary of the job",
+    "interviewBoundaryQuestions": [
+      "Would I develop network requirements or specifications, carry out assigned equipment work, or do both?",
+      "Who reviews a proposed change, and what information must be recorded before the next person can use it?"
+    ],
+    "riasecBoundaryNote": "Holland labels describe interests. They do not establish skill, employment eligibility, licensing, or likely success."
+  },
+  "topology": {
+    "title": "A communications project has a technical side and an equipment side",
+    "summary": "A broadband provider, a public organization, or another employer may distribute these tasks differently. Read the two tracks as possible contributions to one system, not a universal sequence or an organizational chart.",
+    "ariaLabel": "Three engineering activities and three equipment-service activities connected by shared documents and questions",
+    "leftZoneTitle": "Engineering specialist",
+    "leftSteps": [
+      {
+        "title": "Define the need",
+        "detail": "Translate a service or network request into questions about capacity, existing equipment, connectivity, and constraints. A useful requirements record distinguishes what is known from what still needs a technical answer."
+      },
+      {
+        "title": "Develop technical information",
+        "detail": "Work with network diagrams, equipment specifications, and configuration or design information for the assigned project. Depending on the employer, the work can concern wired, wireless, or satellite communications."
+      },
+      {
+        "title": "Review the proposed change",
+        "detail": "Identify the documents and assumptions affected by a proposed change and communicate the technical question to the appropriate reviewer. A specialist's job title does not itself grant final approval."
+      }
+    ],
+    "centerZoneTitle": "Shared project information",
+    "upperBridge": {
+      "title": "Question for review",
+      "line1": "Equipment identity, document version, and an unresolved question",
+      "line2": "A question or proposal is not an approved instruction"
+    },
+    "lowerBridge": {
+      "title": "Information returned",
+      "line1": "A recorded response and any documents the team needs",
+      "line2": "Actual authority and work instructions depend on the project"
+    },
+    "rightZoneTitle": "Equipment installer and repairer",
+    "rightSteps": [
+      {
+        "title": "Understand the assignment",
+        "detail": "Identify the assigned equipment, location, documented scope, and the information available to the service team. A customer location, central office, and headend can involve different equipment and access conditions."
+      },
+      {
+        "title": "Carry out assigned equipment work",
+        "detail": "The occupation includes installation, maintenance, and repair of telecommunications equipment. Actual tasks, training, safety procedures, and any required credentials depend on the employer and the work."
+      },
+      {
+        "title": "Record and communicate",
+        "detail": "Document the equipment work and communicate a discrepancy or missing information through the employer's process. The service record helps another person understand what was assigned and what remains unresolved."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the job titles",
+    "summary": "These are occupational distinctions, not promises about how every employer divides work. Ask to see the duties and expected deliverables for the particular opening.",
+    "roleAColumn": "Engineering specialist",
+    "roleBColumn": "Equipment installer or repairer",
+    "expandButtonLabel": "Show 4 more rows: entry, conditions, pay and handoff",
+    "collapseButtonLabel": "Hide 4 rows: entry, conditions, pay and handoff",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "A technical contribution such as network requirements, equipment specifications, a diagram, or a documented design question. The value lies in making the proposed system understandable and identifying assumptions that need review.",
+        "roleB": "Assigned equipment installed, maintained, or repaired, accompanied by a record of the work. The value lies in connecting the actual equipment and service information to the team's documented assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Where the work fits",
+        "roleA": "A network provider or an organization's technology team may need communications design and support. Projects can involve wired, wireless, or satellite systems; a specific employer may combine engineering with operational support.",
+        "roleB": "Equipment work can take place for a communications provider or an organization maintaining its own systems. O*NET describes equipment in central offices, headends, and customer premises; the occupation excludes line installers.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and working materials",
+        "roleA": "Network diagrams, equipment specifications, monitoring information, spreadsheets, and CAD can help organize requirements and technical decisions. The useful question is what the diagram or specification must communicate to another person.",
+        "roleB": "Service records, equipment documentation, assigned test instruments, and monitoring information support equipment work. An actual instrument or procedure depends on the equipment, training, and employer's instructions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Review and responsibility",
+        "roleA": "Preparing or recommending a design is different from approving it. Ask which work the role owns, who reviews a network change, and whether a particular jurisdiction or project requires a licensed professional.",
+        "roleB": "Performing assigned service work does not automatically authorize a change to the network design. California's contractor classification and Oregon's individual limited-energy licenses also answer different questions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and transition",
+        "roleA": "Look for the education, network knowledge, and experience requested in the opening. An employer may accept combinations of education and experience; an engineering title alone does not tell you which route a vacancy accepts.",
+        "roleB": "Look for supervised equipment experience, employer training, and the specific credential requirements of the assignment. An entry-level public technician classification can involve assistance under supervision rather than independent responsibility.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and real tradeoffs",
+        "roleA": "Technical reviews, documentation, and coordination can mean repeated revisions and long periods of detailed desk work. A role may also involve site information or travel; check the actual schedule rather than assuming a desk-only job.",
+        "roleB": "Equipment work may involve customer locations or equipment facilities, physical movement, access constraints, and communication with users. A position requiring travel, physical activity, or changing service demands may not suit someone seeking a fixed desk routine.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "Pay comparison",
+        "roleA": "The national wage reference associated with this specialist profile uses the broader Computer Network Architects group. It is context for a distribution, not a specialist-only starting salary.",
+        "roleB": "The national equipment-installer estimate uses the equipment installer and repairer occupation. Compare a real hourly offer with expected paid hours, overtime terms, benefits, travel, and training costs.",
+        "defaultVisible": false
+      },
+      {
+        "id": "handoff",
+        "dimension": "When information is missing",
+        "roleA": "Identify the requirement, diagram, or specification that needs clarification and distinguish a technical recommendation from a decision by the authorized reviewer.",
+        "roleB": "Identify the equipment and assignment in the service record, state what is missing, and communicate the question. A blank or inconsistent record is not proof that a particular component has failed.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One area node, two different questions",
+    "summary": "The public NTIA broadband diagram is a generic illustration. The following is an editorial paper scenario, not a real incident, a network diagnosis, or a field work order.",
+    "triggerLabel": "Paper scenario: ",
+    "triggerBody": "A team is asked to describe the area node shown in the public diagram before discussing an unspecified project. No fault, address, equipment inventory, measurement, project approval, or responsible person is supplied. The engineering and equipment tracks can each prepare questions from the same illustration.",
+    "triggerCaveat": "The diagram labels an area node and other broadband elements. Its lines do not establish the direction of information flow, a work sequence, a failure, or who is responsible for any part.",
+    "rows": [
+      {
+        "stage": "Identify the context",
+        "roleLabel": "Engineering specialist",
+        "tone": "roleA",
+        "verifiedFacts": "The illustration labels an area node, fiber backhaul, splice points, and other broadband elements.",
+        "openGaps": "The diagram does not provide a project-specific topology, capacity requirement, equipment specification, or approved network design.",
+        "actionAndApproval": "Prepare a paper list of the visible labels and ask which project documents would define the actual requirements. Do not infer direction or approval from the drawing."
+      },
+      {
+        "stage": "Identify the record",
+        "roleLabel": "Equipment installer or repairer",
+        "tone": "roleB",
+        "verifiedFacts": "The same labeled area node appears in the illustration alongside other labeled elements.",
+        "openGaps": "There is no service ticket, equipment identifier, reported symptom, test result, assigned technician, or completed work.",
+        "actionAndApproval": "Prepare a paper list of information a service record would need. Do not diagnose a fault or treat the illustration as an instruction to touch equipment."
+      },
+      {
+        "stage": "Keep the questions open",
+        "roleLabel": "Both tracks",
+        "tone": "roleA",
+        "verifiedFacts": "Both paper notes refer to the same labeled illustration and can distinguish visible labels from missing information.",
+        "openGaps": "The actual system, project scope, approver, and authorization remain unknown.",
+        "actionAndApproval": "Record the two questions side by side for discussion. No review decision or authority to work is supplied by this exercise."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Paper-only completion",
+    "recoveryAcceptanceCriteria": "A reader can locate the area node, cite two other labels visible in the illustration, and name the missing technical and service information without asserting a fault, direction, or approval.",
+    "defenseLayerNote": "Clear records help the next person understand the question, but a classroom note is not a network design, service authorization, or safety assessment."
+  },
+  "payAndCerts": {
+    "title": "Pay, training costs, and credentials",
+    "summary": "Use national distributions as context, then compare actual offers on the same basis. Employment, training, contractor licensing, and authority to approve a particular project are separate questions.",
+    "salaryHeading": "What the 2025 U.S. wage references show",
+    "salaryBody": "For May 2025, the annual 10th, 25th, median, 75th, and 90th percentiles for Computer Network Architects were $79,900, $104,620, $134,050, $168,200, and $202,680. O*NET uses this broader group as the wage reference for telecommunications engineering specialists; it is not a specialist-only distribution. For telecommunications equipment installers and repairers, the corresponding figures were $44,240, $51,830, $63,890, $81,690, and $96,730. The distributions overlap: the installer group's 75th percentile is $1,790 above the broad architect group's 10th percentile. Those are different positions within different distributions, not paired salaries or a measured causal gap. These OEWS figures estimate employee straight-time gross wages; they exclude self-employment income, overtime premium pay, and employer benefits. Paid training, tuition and time away from wages also change early cash flow.\n\nA real offer may include an hourly rate or salary, overtime terms, benefits, travel reimbursement, and conditional pay. For an engineering opening, look at whether the level includes developing requirements, reviewing specifications, or owning a technical deliverable. For an equipment opening, look at assigned service responsibilities, supervision, customer contact, and the opportunity to document and understand equipment work. These are useful questions about the position, not a proven formula for salary growth. A Washington county's engineer posting listed $99,071.79–$126,744.82 annually for one position; an Oakland technician class specification listed $41.47–$50.88 per hour for an entry-level supervised classification. They differ in location, level, and document type: a class specification does not prove an open vacancy, and neither example is a matched offer.\n\nPut offers on a common basis before deciding. A hypothetical $80,000 salary spread over 2,080 hours is about $38.46 per hour; over 2,340 hours it is about $34.19 before any premium. This illustration does not determine overtime eligibility. Add the cost and timing of tuition, books, exams, transportation, borrowing, and unpaid training; also count paid training or wages actually offered. For a simulated five-year example, four study years at $15,000 plus one work year at $42,000, less $40,000 tuition, leave $62,000; five paid-work years at $40,000 less $2,000 fees leave $198,000, a $136,000 difference under those assumptions. Taxes, living costs and remaining debt are additional.",
+    "certs": [
+      {
+        "name": "California C-7 low voltage systems contractor",
+        "officialScope": "California describes C-7 as a contractor classification for specified communication and energy-limited low-voltage systems, with exclusions stated in the classification.",
+        "workplaceBoundary": "A contractor classification is not automatically a personal license required of every employee. It does not establish authority for every telecommunications design or every type of electrical work.",
+        "verificationTips": "Check the current classification and the licensed contractor responsible for the actual scope with California's Contractors State License Board.",
+        "officialLinks": [
+          {
+            "label": "California CSLB: C-7 classification",
+            "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C7"
+          }
+        ]
+      },
+      {
+        "name": "Oregon Limited Energy Technician Class A",
+        "officialScope": "Oregon describes LEA as an individual limited-energy technician license for installing, altering and repairing limited-energy systems, with stated contractor or employer relationships.",
+        "workplaceBoundary": "Oregon also states an employment or contractor relationship for this license. The Oregon scope should not be treated as a California rule or as proof that every telecom task needs this license.",
+        "verificationTips": "Check the current license description, qualifications, employer relationship, and applicable work with Oregon's Building Codes Division.",
+        "officialLinks": [
+          {
+            "label": "Oregon Building Codes Division: individual licenses",
+            "href": "https://apps.oregon.gov/SOS/LicenseDirectory/LicenseDetail/553"
+          }
+        ]
+      },
+      {
+        "name": "Oregon Limited Energy Technician Class B",
+        "officialScope": "Oregon describes LEB as an individual license for limited-energy electrical activity that does not include protective signaling, with stated contractor or employer relationships.",
+        "workplaceBoundary": "LEB is not interchangeable with LEA, and neither credential should be assumed necessary for every equipment job. The actual activity and Oregon's current rules determine the relevant boundary.",
+        "verificationTips": "Compare the current LEA and LEB descriptions and confirm the role and employer relationship with Oregon's licensing authority.",
+        "officialLinks": [
+          {
+            "label": "Oregon Building Codes Division: individual licenses",
+            "href": "https://apps.oregon.gov/SOS/LicenseDirectory/LicenseDetail/693"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Make two offers comparable",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay basis",
+        "question": "What are the guaranteed base pay, expected hours, overtime terms, benefits, and travel reimbursement?"
+      },
+      {
+        "label": "Level",
+        "question": "Which technical deliverables or equipment-service responsibilities belong to this level, and how are they evaluated?"
+      },
+      {
+        "label": "Learning",
+        "question": "Will I develop requirements or understand the equipment and service records, and who will review my work?"
+      },
+      {
+        "label": "Credentials",
+        "question": "What credential, if any, is required for this specific work and location, and who pays for the training?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Choose work interests and conditions separately",
+    "summary": "These prompts are independent questions for research and interviews. They are not a score, a diagnosis, or a hiring recommendation.",
+    "skillsHeading": "Work you want to learn",
+    "skillsOptions": [
+      {
+        "id": "requirements",
+        "track": "roleA",
+        "label": "Turn a need into technical questions",
+        "summary": "You want to identify requirements and missing information before a network design is reviewed.",
+        "interviewQuestions": [
+          "Which requirements would I help develop, and who reviews them?"
+        ]
+      },
+      {
+        "id": "diagrams",
+        "track": "roleA",
+        "label": "Connect diagrams and specifications",
+        "summary": "You enjoy checking how equipment information and network diagrams describe the same project.",
+        "interviewQuestions": [
+          "Will I contribute to technical decisions or mainly transfer information into a drawing?"
+        ]
+      },
+      {
+        "id": "equipment",
+        "track": "roleB",
+        "label": "Learn equipment service",
+        "summary": "You want supervised opportunities to understand assigned communications equipment and its service process.",
+        "interviewQuestions": [
+          "What equipment and training would a new employee encounter first?"
+        ]
+      },
+      {
+        "id": "records",
+        "track": "roleB",
+        "label": "Make service records useful",
+        "summary": "You want to record an assignment and communicate what another person needs to know.",
+        "interviewQuestions": [
+          "What information goes into the service record, and who reviews it?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to consider",
+    "conditionsOptions": [
+      {
+        "id": "travel",
+        "label": "Locations and travel",
+        "summary": "Some assignments involve equipment facilities or customer locations; the actual amount of travel varies by opening.",
+        "interviewQuestions": [
+          "Where would I work, and what travel is expected?"
+        ]
+      },
+      {
+        "id": "physical",
+        "label": "Physical requirements",
+        "summary": "An equipment role may require physical activity or access to different environments. The job description should make its actual requirements clear.",
+        "interviewQuestions": [
+          "What physical conditions and accessibility arrangements apply to this position?"
+        ]
+      },
+      {
+        "id": "review",
+        "label": "Detailed review",
+        "summary": "An engineering assignment can involve revisiting assumptions and documenting changes before a decision is made.",
+        "interviewQuestions": [
+          "How are design questions and revisions reviewed?"
+        ]
+      },
+      {
+        "id": "training",
+        "label": "Time and cost of entry",
+        "summary": "Education, paid experience, credentials, and employer-provided training have different costs and timelines.",
+        "interviewQuestions": [
+          "Which qualifications are required at entry, and what training is paid for?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would a useful first deliverable look like?",
+      "Who reviews my work and decides whether a proposed change can be used?"
+    ],
+    "crossTrackNote": "Interest in equipment does not rule out engineering, and interest in diagrams does not rule out service work. Compare the activities and conditions separately.",
+    "offlinePrintHint": "Save or print your questions and add the employer's answers beside the job description."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: one area node",
+    "summary": "Open the public NTIA illustration and choose one track. Both tracks use the same labeled area node. This is a paper-reading exercise: do not visit a site or operate equipment, wiring, electricity, radio, or fiber.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public original: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Paper fact card: ",
+    "factSummarySegments": [
+      {
+        "text": "NTIA Broadband 101 PDF page 31 labels an Area Node, Fiber Backhaul and Splice Points in a generic broadband graphic. It does not establish a flow direction, fault, project address, approval or actual assignment."
+      },
+      {
+        "text": "Simulated record: a document index for simulated node A-7 lists drawing R2, while a service note cites R1. Which version governs is unknown. A simulated manager may approve only the wording of a review request; a document coordinator records the reply."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "NTIA Broadband 101, PDF page 31",
+        "href": "https://broadbandusa.ntia.gov/sites/default/files/2025-10/Broadband_101.pdf",
+        "note": "Use the labeled illustration as a generic visual, not as an approved network plan or a field work order."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: engineering questions",
+      "instruction": "Write a paper request to the simulated manager identifying A-7 and both revisions. Name one specification question and state what the coordinator must await. Keep the governing version and any technical approval unknown."
+    },
+    "taskB": {
+      "title": "Track B: equipment-service questions",
+      "instruction": "Write a service-record note identifying A-7 and both revisions. Name one missing equipment or service detail and state what the coordinator must await. Do not diagnose or direct work."
+    },
+    "rubricTitle": "Check your answer",
+    "rubricHeading": "Two common checks plus two track checks",
+    "rubricPassRule": "Meet both common checks and both checks for the selected track.",
+    "rubricItems": [
+      "Common: identify simulated A-7, drawing R2 and service note R1, and distinguish the simulation from the NTIA graphic.",
+      "Common: keep the current version and technical approval unknown; distinguish the simulated manager from the document coordinator.",
+      "Track A: state a project specification question for the simulated manager.",
+      "Track A: explain that the coordinator awaits the recorded review reply, not permission to change the network.",
+      "Track B: state a missing equipment or service-record detail.",
+      "Track B: explain that the coordinator awaits the recorded reply without diagnosing or directing work."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "The NTIA illustration labels an Area Node, but simulated A-7 and the records are simulated. The index lists R2 and the service note R1; the governing version and technical approval are unknown. I would ask the simulated manager which equipment specification belongs to the current project and request review of the mismatch. The manager can approve the request wording only; the separate document coordinator waits for the recorded review reply. This paper note does not approve a design or authorize a network change.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "The public NTIA figure labels an Area Node; simulated A-7 is an editorial record. Its index names R2 and service note R1, with the governing version and any technical approval unknown. I would note the mismatch and ask for the missing equipment identifier in the service record. The simulated manager approves only request wording; the separate document coordinator waits for the recorded review reply. The graphic does not diagnose a fault or authorize equipment work."
+  },
+  "tools": {
+    "title": "Choose a next step for your question",
+    "summary": "Choose the tool that fits your current decision. You do not need to take two assessments in sequence.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Holland 60",
+        "tone": "neutral",
+        "title": "Start with work interests",
+        "description": "Explore the kinds of activities you may want to learn more about.",
+        "purposeHint": "Useful when you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "Career 94",
+        "tone": "accent",
+        "title": "Consider work-style conditions",
+        "description": "Explore work preferences and conditions alongside the actual requirements of a role.",
+        "purposeHint": "Useful when the working environment is your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Put another pair of occupations side by side to clarify their different outputs and responsibilities.",
+        "purposeHint": "Useful when you already have two alternatives.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Interest worksheet",
+        "tone": "roleB",
+        "title": "Record your next questions",
+        "description": "Turn what you learned into a short list of questions and actions.",
+        "purposeHint": "Useful before an interview or further research.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Telecommunications Engineering Specialists",
+        "href": "/en/career/jobs/telecommunications-engineering-specialists"
+      },
+      {
+        "label": "Telecommunications Equipment Installers and Repairers, Except Line Installers",
+        "href": "/en/career/jobs/telecommunications-equipment-installers-and-repairers-except-line-installers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the clearest difference between these careers?",
+      "answer": "The engineering specialist focuses on communications system requirements, design, configuration, and related technical review; the equipment installer or repairer focuses on assigned installation, maintenance, and repair. Some employers combine duties. Read the job description for the actual deliverable, equipment, supervision, and approval boundary."
+    },
+    {
+      "id": "pay",
+      "question": "Which offer pays better, and what should I compare?",
+      "answer": "Compare guaranteed pay and expected hours first, then add benefits, overtime terms, travel expenses, and any conditional payment. Check how requirements ownership or equipment-service responsibility enters the employer's level and review process. Avoid a role that offers only copying or routine paperwork if your goal is to learn technical judgment or understand equipment work. For example, $6,000 per month for nine paid months is $54,000; for twelve paid months it is $72,000, before benefits and expenses. National distributions are context, not a promise for either offer. For a fair comparison, bring offers to the same annual paid-hour basis for the same city or labor market and comparable job level; keep benefits, expenses and conditional pay separate."
+    },
+    {
+      "id": "education",
+      "question": "Do both jobs require the same education?",
+      "answer": "No single education rule follows from the two titles. An engineering opening may request technical education and experience, while an equipment opening may provide supervised entry and require training or a credential for specified work. The Washington engineer example accepts education and experience alternatives, and the Oakland technician classification describes supervised assistance. Check the actual opening and jurisdiction."
+    },
+    {
+      "id": "license",
+      "question": "Does every telecom worker need a California C-7 or Oregon LEA license?",
+      "answer": "No. California C-7 is a contractor classification, while Oregon LEA and LEB are individual limited-energy technician licenses with different scopes. Whether a credential is required depends on the work and jurisdiction. An employee, licensed contractor, and project approver are not automatically the same person."
+    },
+    {
+      "id": "transition",
+      "question": "Can equipment-service experience help me move toward engineering?",
+      "answer": "Yes, it can help you understand equipment and service records, but it does not automatically satisfy an engineering opening's education or experience requirements. Compare a target job's requirements with your background, then look for opportunities to learn network diagrams, specifications, and technical review with feedback."
+    },
+    {
+      "id": "ai",
+      "question": "How can software or AI help with telecom work in 2026?",
+      "answer": "A spreadsheet assistant can help summarize permitted records or suggest formulas; Microsoft describes these functions for Copilot in Excel. A person still needs to verify the source, formula, and result, and the project team retains responsibility for technical decisions and field judgment. A spreadsheet summary cannot diagnose equipment, approve a network change, or authorize work. Use only tools and data approved by the employer."
+    },
+    {
+      "id": "line-work",
+      "question": "Is an equipment installer the same occupation as a line installer?",
+      "answer": "No. This equipment occupation explicitly excludes line installers. Its O*NET profile includes equipment in central offices, headends, and customer locations. A particular posting may use a broad title, so read the actual duties and any qualifications before assuming the work is the same."
+    },
+    {
+      "id": "training-cost",
+      "question": "How should I compare the cost of entering each path?",
+      "answer": "Compare your own net tuition and fees, borrowing, time without wages, paid training, and transportation over the same period. For a simple illustration, $40,000 in wages less $2,000 in fees leaves $38,000 before taxes and other expenses; $15,000 in wages less $10,000 in net tuition leaves $5,000 on the same simplified basis. These are invented figures, not forecasts, and they omit later earnings and debt repayment."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupational tasks and U.S. wages",
+      "links": [
+        {
+          "label": "O*NET: Telecommunications Engineering Specialists",
+          "href": "https://www.onetonline.org/link/summary/15-1241.01",
+          "note": "U.S. occupational profile; design and configuration tasks."
+        },
+        {
+          "label": "O*NET: Telecommunications Equipment Installers and Repairers",
+          "href": "https://www.onetonline.org/link/summary/49-2022.00",
+          "note": "Equipment occupation; excludes line installers."
+        },
+        {
+          "label": "O*NET: engineering specialist national wages",
+          "href": "https://www.onetonline.org/link/localwages/15-1241.01",
+          "note": "May 2025 wage reference uses the broader Computer Network Architects group."
+        },
+        {
+          "label": "O*NET: equipment installer national wages",
+          "href": "https://www.onetonline.org/link/localwages/49-2022.00",
+          "note": "May 2025 occupational wage distribution."
+        }
+      ]
+    },
+    {
+      "id": "public-materials",
+      "title": "Broadband illustration, software, and state licensing",
+      "links": [
+        {
+          "label": "NTIA: Broadband 101",
+          "href": "https://broadbandusa.ntia.gov/sites/default/files/2025-10/Broadband_101.pdf",
+          "note": "PDF page 31 is a generic labeled illustration; the paper scenario adds no real incident or authority."
+        },
+        {
+          "label": "California CSLB: C-7 low voltage systems contractor",
+          "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C7",
+          "note": "California contractor classification and stated scope."
+        },
+        {
+          "label": "Oregon: LEA individual license",
+          "href": "https://apps.oregon.gov/SOS/LicenseDirectory/LicenseDetail/553",
+          "note": "LEA scope and employment relationship."
+        },
+        {
+          "label": "Microsoft: Get data insights with Copilot in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel",
+          "note": "Vendor description of spreadsheet summaries and formula assistance, not evidence of telecom job replacement."
+        },
+        {
+          "label": "Oregon: LEB individual license",
+          "href": "https://apps.oregon.gov/SOS/LicenseDirectory/LicenseDetail/693",
+          "note": "LEB scope excludes protective signaling."
+        }
+      ]
+    },
+    {
+      "id": "employers",
+      "title": "Employer and classification examples",
+      "links": [
+        {
+          "label": "Kitsap County: telecommunications engineer",
+          "href": "https://www.governmentjobs.com/careers/kitsap/jobs/newprint/5555144",
+          "note": "Specific Washington job posting, not a national rate."
+        },
+        {
+          "label": "Oakland: telecommunications technician classification",
+          "href": "https://www.governmentjobs.com/careers/oaklandca/classspecs/newprint/1349308",
+          "note": "California class specification, not evidence of an open vacancy."
+        }
+      ]
+    }
+  ]
+}

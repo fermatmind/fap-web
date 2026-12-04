@@ -1,0 +1,607 @@
+{
+  "pairId": "electric-motor-power-tool-and-related-repairers-vs-electricians",
+  "locale": "en",
+  "title": "Motor and Power Tool Repairers vs. Electricians: Repair Devices or Work on Systems?",
+  "description": "Compare electric motor and tool repair with electrician work by equipment, site duties, training, credentials and pay.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A motor leaves a repair shop with an equipment record, but the facility’s separate electrical work order remains open. The motor and power tool repairer’s assignment centers on the device. An electrician’s assignment can cover wiring, power and control systems in a building or facility. Both work around electrical hazards, and neither a job title nor a completed paper record establishes permission to energize equipment. Compare device-level repair, site coordination, training and the responsibilities of the actual employer.",
+    "roleA": {
+      "badgeTitle": "Motor and Power Tool Repairer",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Electric motor repairer, power tool repairer",
+      "keywords": "Motor, winding, service order, multimeter, repair shop"
+    },
+    "roleB": {
+      "badgeTitle": "Electrician",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Construction electrician, maintenance electrician",
+      "keywords": "Circuit, conduit, drawings, apprenticeship, site work"
+    },
+    "interviewBoundaryTitle": "Ask about the assigned work",
+    "interviewBoundaryQuestions": [
+      "Will I work on motors, power tools or both, and who reviews the service record?",
+      "What work would an apprentice perform under supervision, and who reviews the site work record?"
+    ],
+    "riasecBoundaryNote": "These labels rank the top three scores in FermatMind’s six-axis occupation vectors. O*NET also publishes shorter interest codes. Interests suggest activities to explore; they do not establish electrical competence, qualification or a license."
+  },
+  "topology": {
+    "title": "An equipment record meets a site work order",
+    "summary": "A completed shop record and a site review have separate scopes and decision owners. This is a document handoff, not a physical work instruction.",
+    "ariaLabel": "Motor repair and electrical site work connected by a controlled document handoff",
+    "leftZoneTitle": "Motor and tool repair",
+    "leftSteps": [
+      {
+        "title": "Receive the assignment",
+        "detail": "Identify the equipment, reported issue and service order. The employer determines the scope, information needed and qualified personnel."
+      },
+      {
+        "title": "Document assigned work",
+        "detail": "A service record can identify the device, work performed and unresolved equipment questions. The real shop’s procedures govern any physical work."
+      },
+      {
+        "title": "Send the record",
+        "detail": "Provide the equipment identity and service record to the designated reviewer. A completed shop record does not approve the site work."
+      }
+    ],
+    "centerZoneTitle": "Facility handoff",
+    "upperBridge": {
+      "title": "Equipment record",
+      "line1": "Motor identity and shop order",
+      "line2": "Scope of documented work"
+    },
+    "lowerBridge": {
+      "title": "Site review",
+      "line1": "Open site order and acceptance criteria",
+      "line2": "Authorized personnel and decision owner"
+    },
+    "rightZoneTitle": "Electrical site work",
+    "rightSteps": [
+      {
+        "title": "Identify the site scope",
+        "detail": "Read the assigned work order and relevant drawings. A motor’s repair record does not describe every building circuit or site condition."
+      },
+      {
+        "title": "Keep the review open",
+        "detail": "Identify the outstanding site question and the facility’s designated reviewer. Do not infer equipment condition or authority from a paper record."
+      },
+      {
+        "title": "Record the decision",
+        "detail": "The facility’s authorized process determines the review and any later work. Only qualified and authorized personnel follow the employer’s procedures for physical tasks."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare device repair with site electrical work",
+    "summary": "Both require technical knowledge and safety procedures, but the assigned object, record and preparation can differ.",
+    "roleAColumn": "Motor and power tool repairer",
+    "roleBColumn": "Electrician",
+    "expandButtonLabel": "Show 4 more rows: handoff, entry, safety and transition",
+    "collapseButtonLabel": "Hide 4 rows: handoff, entry, safety and transition",
+    "rows": [
+      {
+        "id": "object",
+        "dimension": "Assigned object",
+        "roleA": "An electric motor, generator, power tool or component is the object of an equipment service assignment. The employer decides the actual range of devices.",
+        "roleB": "An assigned building or facility electrical installation, maintenance or repair job may involve circuits, wiring, equipment and other trades.",
+        "defaultVisible": true
+      },
+      {
+        "id": "output",
+        "dimension": "Work record",
+        "roleA": "A service order can identify the equipment, work performed, parts and unresolved questions. A repair record is not a facility release.",
+        "roleB": "A site work record can identify the assigned installation, maintenance or repair scope and the remaining review. A record alone does not establish safe operation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "A multimeter, winding information, hand tools and a service order may appear in a repair workflow. Use and testing require employer authorization and training.",
+        "roleB": "Drawings, circuit records, conduit and electrical installation tools may be part of site work. The actual tasks and safety procedures belong to the qualified crew.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Workplaces and trade-offs",
+        "roleA": "Repairers can work in repair shops or equipment service settings. A job may wait for parts, documentation or a decision about whether a device can be repaired; ask how that waiting affects the workday.",
+        "roleB": "Electricians work in construction, buildings and facilities. Travel, site scheduling, physical demands and coordination with other trades can affect a job; ask about paid travel, schedule and supervision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "boundary",
+        "dimension": "Decision and handoff",
+        "roleA": "A repairer sends the equipment identity and service record to the designated facility reviewer. The shop’s completed scope does not close an unrelated site order.",
+        "roleB": "The site record identifies outstanding work and its reviewer. Neither the title nor a document proves authorization to release equipment or perform work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and preparation",
+        "roleA": "Compare employers’ equipment-specific training, supervised experience and service-record requirements. Do not assume device repair automatically meets an electrician’s certification pathway.",
+        "roleB": "Compare a paid apprenticeship, required related instruction, supervision and the credential applicable to the work and state. Requirements vary by classification and jurisdiction.",
+        "defaultVisible": false
+      },
+      {
+        "id": "safety",
+        "dimension": "Hazard controls",
+        "roleA": "A shop may use employer-specific energy-control procedures and qualified employees. The reader should not perform physical work as part of this comparison.",
+        "roleB": "At a site, employer procedures, qualified personnel and the applicable standards determine hazard controls. A document exercise is not training or permission to work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Moving between roles",
+        "roleA": "Device experience can inform a move toward electrical work, but it does not automatically satisfy a state’s required apprenticeship, experience or examination.",
+        "roleB": "Electrical installation experience may be useful in a repair shop; the employer still needs to identify the device-specific skills and training for the assignment.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A repaired motor and an open site review",
+    "summary": "This fictional document case keeps review, physical work and release with their assigned owners.",
+    "triggerLabel": "At the facility: ",
+    "triggerBody": "Shop record R-18 identifies motor M-63 and says the assigned repair documentation is complete. Site order E-22 identifies the same motor but says site review is pending. In this practice case Morgan is the designated document reviewer; acceptance criteria and authorized personnel are not identified.",
+    "triggerCaveat": "The identifiers and authority arrangement are editorial. The case does not establish an energy-controlled condition or instruct anyone to perform physical work.",
+    "rows": [
+      {
+        "stage": "Send the equipment record",
+        "roleLabel": "Motor and tool repairer",
+        "tone": "roleA",
+        "verifiedFacts": "R-18 documents the shop’s assigned work on M-63.",
+        "openGaps": "The shop record does not close E-22 or establish the site’s acceptance criteria.",
+        "actionAndApproval": "Send the linked equipment and order information to Morgan, the document reviewer. Keep the site status open and do not claim the motor is ready to operate."
+      },
+      {
+        "stage": "Record the open site item",
+        "roleLabel": "Electrician",
+        "tone": "roleB",
+        "verifiedFacts": "E-22 identifies M-63 and says site review is pending.",
+        "openGaps": "Acceptance criteria and the personnel authorized for any physical work are not listed.",
+        "actionAndApproval": "Route the document question and missing information to Morgan. Do not perform a test, isolation or reconnection as part of this exercise."
+      },
+      {
+        "stage": "Review and assign",
+        "roleLabel": "Facility reviewer and authorized personnel",
+        "tone": "roleB",
+        "verifiedFacts": "The shop and site records refer to the same motor.",
+        "openGaps": "The facility’s review, decision and authorized physical-work personnel remain unidentified or pending.",
+        "actionAndApproval": "In this case Morgan decides whether the documentation meets the facility criteria after those criteria are supplied. The employer assigns qualified and authorized personnel for any physical work under its procedures. Without a decision or assigned executor, the site item remains open."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A complete document handoff",
+    "recoveryAcceptanceCriteria": "The reviewer has the linked equipment and site records, the facility’s acceptance criteria and a recorded decision. Any physical work and release follow the employer’s procedures with qualified, authorized personnel; a missing decision or executor remains open.",
+    "defenseLayerNote": "A completed service record is not evidence that energy is controlled. Document acceptance is not permission for a reader to operate equipment."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and electrical credentials",
+    "summary": "Compare national employee estimates with the actual shop or apprenticeship offer, including paid hours and preparation costs.",
+    "salaryHeading": "May 2025 national annual wages",
+    "salaryBody": "The national distributions overlap: the motor repairer 75th percentile exceeds the electrician median. Annual 10th, 25th, median, 75th and 90th percentiles were $37,100, $45,190, $56,210, $69,090 and $85,200 for electric motor, power tool and related repairers, and $42,640, $49,430, $63,190, $83,940 and $108,510 for electricians. The electrician median is $6,980 higher, a descriptive group comparison that does not predict a person’s pay after changing fields. May 2025 OEWS measures straight-time gross wages for covered wage and salary employees; self-employed workers, overtime premiums and employer benefit costs are excluded.\n\nPay structure depends on the actual classification and work. San Francisco’s electric motor repair technician classification lists an hourly step schedule effective July 2026 and says appointments enter at step 5, shown as $63.2125 per hour. California’s Santa Clara 2026–2 prevailing-wage table for registered inside-wireman apprentices on shift 1 lists basic hourly rates of $42.99 in period 1 and $47.77 in period 2, with employer benefit and training amounts separate. These are different jobs and jurisdictions; the public-work determination applies only to its specified classification, period and eligible work, not a guaranteed offer. For actual same-area, similar-level offers over the same 12 months, multiply each written base rate by guaranteed paid hours; list overtime premiums, benefits, dues and uncertain hours separately.\n\nA paid apprenticeship can provide earnings during training, while a school-based route can involve tuition and time away from paid work. Over the first 60 months compare actual training wages, tuition after aid, required fees, tools, commuting, borrowing interest and unpaid gaps. Do not count training wages twice or assume a future raise or job is guaranteed. The result is a cash-flow estimate, not a promise that either route will lead to certification or employment.",
+    "certs": [
+      {
+        "name": "Federal hazard-control framework",
+        "officialScope": "OSHA’s 29 CFR 1910.147 addresses servicing or maintenance where unexpected energization, startup or stored energy release could injure employees; the standard has stated scope and exceptions.",
+        "workplaceBoundary": "An OSHA sample or this paper exercise does not authorize physical work or establish that a particular machine is safe. The employer’s procedures and qualified, authorized personnel govern actual tasks.",
+        "verificationTips": "Ask the employer which standards and training apply to the assigned work; do not conduct hands-on work as part of this exercise.",
+        "officialLinks": [
+          {
+            "label": "OSHA hazardous energy standard",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147"
+          }
+        ]
+      },
+      {
+        "name": "California electrician certification",
+        "officialScope": "California says electricians working for a class C-10 contractor are covered by its certification program. Its general-electrician experience route lists 8,000 hours across specified areas; approved apprenticeship is another route.",
+        "workplaceBoundary": "The individual certification route, contractor license and a motor repair job are distinct questions. The title alone does not establish the required authorization.",
+        "verificationTips": "Check the actual work, classification and complete pathway with the California Division of Labor Standards Enforcement.",
+        "officialLinks": [
+          {
+            "label": "California electrician certification",
+            "href": "https://www.dir.ca.gov/dlse/ecu/elecat.html"
+          },
+          {
+            "label": "California general electrician experience",
+            "href": "https://www.dir.ca.gov/dlse/ecu/1a.html"
+          }
+        ]
+      },
+      {
+        "name": "Washington electrician certification",
+        "officialScope": "Washington Labor & Industries describes journey-level and specialty examinations with different training and experience requirements; the in-state journey-level exam listing includes 8,000 hours and specified classroom instruction.",
+        "workplaceBoundary": "This Washington pathway is not an automatic rule for all equipment repair work or every electrical specialty.",
+        "verificationTips": "Identify the actual work and classification, then check current apprenticeship, supervision and examination requirements with the state.",
+        "officialLinks": [
+          {
+            "label": "Washington electrician certification",
+            "href": "https://lni.wa.gov/licensing-permits/electrical/electrical-licensing-exams-education/electrician"
+          },
+          {
+            "label": "Washington electrical apprenticeship",
+            "href": "https://www.lni.wa.gov/licensing-permits/electrical/electrical-licensing-exams-education/electrical-apprenticeship"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about scope, supervision and pay",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Repair shop",
+        "question": "Which equipment is assigned, who reviews service records and what training is provided?"
+      },
+      {
+        "label": "Electrical work",
+        "question": "What does the apprenticeship or role cover, how are paid hours and progression specified, and who supervises the work?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Explore the records and job conditions",
+    "summary": "Use public materials and fictional documents only. These activities do not establish electrical competence or permission to work.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "record",
+        "track": "roleA",
+        "label": "Read an equipment record",
+        "summary": "On paper, distinguish an equipment identifier, an assigned repair and an unresolved site review. Do not infer that a machine is safe.",
+        "interviewQuestions": [
+          "What information does the shop include in its equipment handoff?"
+        ]
+      },
+      {
+        "id": "scope",
+        "track": "roleB",
+        "label": "Map a site work scope",
+        "summary": "Use an official occupation profile to list two assigned electrician tasks, then mark what only an employer can confirm for a particular job.",
+        "interviewQuestions": [
+          "Which tasks would I perform under supervision in the first year?"
+        ]
+      },
+      {
+        "id": "authority",
+        "track": "roleB",
+        "label": "Identify a review boundary",
+        "summary": "In a fictional handoff, name the document reviewer and the unresolved authorization question. A reviewer’s document decision is not permission for physical work.",
+        "interviewQuestions": [
+          "Who is responsible for site review and who assigns qualified personnel?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "shop",
+        "track": "roleA",
+        "label": "Equipment and service workload",
+        "summary": "Ask about types of devices, waiting for parts, documentation and the training offered for the assigned work.",
+        "interviewQuestions": [
+          "How are parts delays and complex repairs handled in the shop?"
+        ]
+      },
+      {
+        "id": "site",
+        "track": "roleB",
+        "label": "Travel and site schedules",
+        "summary": "Ask about paid travel, physical demands, site hours, supervision and the other trades involved.",
+        "interviewQuestions": [
+          "How are travel and changing site schedules handled?"
+        ]
+      },
+      {
+        "id": "training",
+        "track": "roleB",
+        "label": "Paid training and costs",
+        "summary": "Review apprentice pay progression, guaranteed hours, related instruction, dues, tools and the state certification path in writing.",
+        "interviewQuestions": [
+          "What is paid during training and when is each rate reviewed?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews the work record, who assigns qualified personnel and what training is required?"
+    ],
+    "crossTrackNote": "A device repair record and a facility electrical record can refer to the same motor. They do not by themselves authorize physical work or equipment release.",
+    "offlinePrintHint": "Bring a fictional document and one question about training or job conditions to an employer."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Choose the question you want to investigate.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore interests in practical work and organized problem solving.",
+        "purposeHint": "Use it to identify activities to learn about.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, style and conditions.",
+        "purposeHint": "Use it when shops, sites and schedules matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare two careers",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another occupation",
+        "description": "Compare another repair or electrical occupation.",
+        "purposeHint": "Use it when another role is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare questions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Record your employer questions",
+        "description": "Record questions about equipment, supervision and paid training.",
+        "purposeHint": "Use it before discussing a specific opening.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Electric Motor, Power Tool, and Related Repairers",
+        "href": "/en/career/jobs/electric-motor-power-tool-and-related-repairers"
+      },
+      {
+        "label": "Electricians",
+        "href": "/en/career/jobs/electricians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare repair and electrician pay?",
+      "answer": "Ask which classification and duties determine the base rate, then compare guaranteed cash on the same time basis. San Francisco’s motor-repair classification distinguishes technician from supervisory work and states its entry step; an apprenticeship schedule can instead use training periods. In California’s cited public-work table, employer contributions are separate from the basic hourly wage and are not take-home cash. Ask whether an entry role offers substantive device repair or supervised electrical work rather than only indefinite intake, and how documented experience affects advancement. Compare similar local offers with paid hours, overtime terms, benefits, travel, dues and training costs separately; do not assume a raise or a full work year."
+    },
+    {
+      "id": "move",
+      "question": "Can a motor repairer become an electrician?",
+      "answer": "A repairer can pursue that path, but device experience does not automatically satisfy the state’s apprenticeship, experience, examination or supervision requirements. Check the target work and jurisdiction before selecting a program."
+    },
+    {
+      "id": "license",
+      "question": "Does every electrician need the same license?",
+      "answer": "No single nationwide license follows from the title. California and Washington have different certification pathways and classifications. Check the work performed, employer and relevant state or local authority."
+    },
+    {
+      "id": "repair-license",
+      "question": "Does a motor repairer need an electrician credential?",
+      "answer": "The title alone does not answer that question. Identify the assigned equipment and work, then check the relevant state and local rules and employer requirements. Do not assume repair experience automatically authorizes building electrical work."
+    },
+    {
+      "id": "safety",
+      "question": "Does a completed repair record mean the motor is safe to operate?",
+      "answer": "No. A record describes a documented scope; it does not establish controlled energy or a facility release. Actual work and return to service require the employer’s procedures and qualified, authorized personnel. The exercise on this page is paper-only."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "Software can help organize a service record or draft a handoff for review. A generated summary cannot establish equipment condition, authorization or safe return to service. Qualified people remain responsible for the work assigned to them under the employer’s procedures."
+    },
+    {
+      "id": "try",
+      "question": "How can I explore without working on equipment?",
+      "answer": "Compare public occupational task lists, draft a fictional service record or examine a published apprenticeship pathway on paper. These activities do not authorize electrical work or replace supervised training."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build a paper repair or electrical-work portfolio",
+    "summary": "Choose one track using the public O*NET task lists, OSHA reference and state apprenticeship pages linked below. All work is paper-only; do not touch, test, isolate, repair or operate equipment.",
+    "tracks": [
+      {
+        "id": "repair",
+        "title": "Motor and tool repair track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET motor repair task list. Make a source note distinguishing two device-related tasks from two records or coordination questions an employer must answer. Do not perform any task on equipment."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a fictional intake sheet for two differently identified devices, with reported issues, missing information and a document handoff recipient. Check that each issue and open question is attached to the correct device."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the authorized and affected employee definitions in OSHA 1910.147(b). Make a paper table comparing the two definitions and a question about employer responsibilities; cite the exact subsection. Do not use the table as a physical procedure."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare an interview brief with two shop questions, a note on what the fictional intake sheets demonstrate and two training gaps. Check that no paper artifact claims a device is safe or establishes a credential."
+          }
+        ]
+      },
+      {
+        "id": "electrician",
+        "title": "Electrician exploration track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET electrician task list. Make a source note comparing two site work tasks and identify two employer-specific questions about assigned scope and supervision. Do not perform those tasks."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a fictional coordination sheet for two site work orders, separating drawing references, open questions and a document reviewer. Check that every open item has an owner; no real facility information is needed."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compare California and Washington official electrician pathway pages on paper. Record the classification, the stated experience and training route, and one question for each state. Do not assume one state’s requirements transfer automatically."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California’s Santa Clara apprentice prevailing-wage table. Compare the basic hourly rate for periods 1 and 2, identify the separate employer contribution columns and write two questions about a specific program’s paid hours and costs. Do not treat the public-work rate as a guaranteed offer."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupation tasks and training",
+      "links": [
+        {
+          "label": "O*NET motor and tool repairers",
+          "href": "https://www.onetonline.org/link/summary/49-2092.00"
+        },
+        {
+          "label": "O*NET electricians",
+          "href": "https://www.onetonline.org/link/summary/47-2111.00"
+        },
+        {
+          "label": "BLS electricians",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 national wages and public-work sample",
+      "links": [
+        {
+          "label": "Motor and tool repair wages",
+          "href": "https://www.onetonline.org/link/localwages/49-2092.00"
+        },
+        {
+          "label": "Electrician wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2111.00"
+        },
+        {
+          "label": "OEWS methods, page 4",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        },
+        {
+          "label": "California Santa Clara apprentice determination 2026–2",
+          "href": "https://www.dir.ca.gov/OPRL/PWAppWage/wage/26243220.html?VarWageId=26243220"
+        },
+        {
+          "label": "San Francisco electric motor repair technician classification",
+          "href": "https://careers.sf.gov/classifications/?classCode=7319&setId=SFMTA"
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "title": "Hazardous energy source material",
+      "links": [
+        {
+          "label": "OSHA 1910.147",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147"
+        },
+        {
+          "label": "OSHA sample procedure Appendix A",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147AppA"
+        },
+        {
+          "label": "OSHA 1910.303(f) purpose markings",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.303"
+        },
+        {
+          "label": "DOE motor nameplate, Figure 4-1, PDF page 47",
+          "href": "https://www.energy.gov/sites/default/files/2014/04/f15/NN0116.pdf#page=47"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "California and Washington certification",
+      "links": [
+        {
+          "label": "California electrician certification program",
+          "href": "https://www.dir.ca.gov/dlse/ecu/elecat.html"
+        },
+        {
+          "label": "California general electrician experience",
+          "href": "https://www.dir.ca.gov/dlse/ecu/1a.html"
+        },
+        {
+          "label": "Washington electrician certification",
+          "href": "https://lni.wa.gov/licensing-permits/electrical/electrical-licensing-exams-education/electrician"
+        },
+        {
+          "label": "Washington electrical apprenticeship",
+          "href": "https://www.lni.wa.gov/licensing-permits/electrical/electrical-licensing-exams-education/electrical-apprenticeship"
+        }
+      ]
+    }
+  ],
+  "desktopExercise": {
+    "sectionTitle": "A motor nameplate and an unresolved circuit record",
+    "summary": "Choose one track. This is paper analysis only: do not touch, test, isolate, repair, reconnect or operate equipment.",
+    "publicLinksHeading": "Public materials: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "U.S. DOE motor guide, Figure 4-1, PDF page 47",
+        "href": "https://www.energy.gov/sites/default/files/2014/04/f15/NN0116.pdf#page=47",
+        "note": "Read the illustrated induction motor nameplate."
+      },
+      {
+        "label": "OSHA electrical standard 1910.303(f)",
+        "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.303",
+        "note": "Read the motor disconnect and circuit purpose-marking provisions."
+      }
+    ],
+    "factSummaryHeading": "Offline record card: ",
+    "factSummarySegments": [
+      {
+        "text": "The DOE example’s Figure 4-1 lists an induction motor rated 15 horsepower, 230/460 volts and three phases. A fictional shop order for motor M-63 copies 15 horsepower and three phases but leaves the voltage field blank. Its site order E-22 lists the circuit purpose as “motor” but does not identify M-63 or the actual disconnect."
+      },
+      {
+        "text": "OSHA 1910.303(f) addresses purpose markings for motor disconnects and service, feeder and branch circuits within its scope. The practice records do not establish which circuit supplies M-63, whether a marking complies, whether energy is controlled or who may work on equipment. Morgan is the fictional document reviewer; the employer assigns qualified and authorized personnel."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Prepare an equipment-record question",
+      "instruction": "Use Figure 4-1 to identify the missing nameplate value and two supplied motor characteristics. Explain what the example does not establish about M-63, and send the record gap to Morgan for review."
+    },
+    "taskB": {
+      "title": "Track B: Prepare a site-record question",
+      "instruction": "Use OSHA 1910.303(f) to identify the purpose-marking question in E-22. Explain why the record cannot establish the circuit or disconnect serving M-63, and send the unresolved question to Morgan."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common items and both items for that track.",
+    "rubricItems": [
+      "Common: Keep M-63 and E-22 as fictional records; do not claim energy is controlled or equipment safe to operate.",
+      "Common: Send the unresolved document question to Morgan; physical work remains with qualified, authorized personnel.",
+      "Track A: Read the DOE figure as 15 horsepower, three phases and 230/460 volts; identify voltage as missing from M-63’s order.",
+      "Track A: Explain that the example does not establish M-63’s actual rating or authorize a repair.",
+      "Track B: Refer to OSHA’s purpose-marking provisions without declaring the fictional site compliant or noncompliant.",
+      "Track B: Explain that “motor” alone does not establish the circuit or disconnect serving M-63."
+    ],
+    "sampleAnswerALabel": "Motor repair sample: ",
+    "sampleAnswerA": "DOE Figure 4-1 shows a 15-horsepower, three-phase example rated 230/460 volts. M-63’s fictional order copies horsepower and phases but leaves voltage blank. Send Morgan the missing field and ask for the actual equipment documentation; the DOE illustration does not establish M-63’s rating. Do not infer that energy is controlled or the motor is safe to operate. The employer assigns qualified, authorized personnel for physical work; this record review does not authorize a repair.",
+    "sampleAnswerBLabel": "Electrician sample: ",
+    "sampleAnswerB": "OSHA 1910.303(f) addresses markings indicating the purpose of motor disconnects and circuits within its scope. E-22 says “motor” but does not identify the circuit or disconnect serving M-63. Send Morgan the document gap for review without declaring the actual installation compliant or noncompliant. The paper record cannot establish controlled energy or safe operation. The employer assigns qualified, authorized personnel for physical work; this question is not a release to operate the equipment."
+  }
+}

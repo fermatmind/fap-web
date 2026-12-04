@@ -1,0 +1,506 @@
+{
+  "pairId": "emergency-medicine-physicians-vs-family-medicine-physicians",
+  "locale": "en",
+  "title": "Emergency Medicine Physicians vs. Family Medicine Physicians: Own the Visit or Follow the Patient?",
+  "description": "Compare emergency department shifts, family medicine continuity, physician licensing and board paths, and how to read real U.S. pay offers.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "An emergency department sends a discharge notice. The clinic can see delivery in its inbox, but the next contact has no accepted owner yet. If you want a defined emergency department shift, rapid changes in priorities and responsibility for the immediate encounter, explore emergency medicine. If you want to build a patient panel and carry decisions forward over months or years, explore family medicine. Both are physician careers with a medical degree, state authority and supervised specialty training. Match the work you want to own with the residency, practice site and eventual group contract that puts you there.",
+    "roleA": {
+      "badgeTitle": "Emergency Medicine Physicians",
+      "riasecLabel": "Holland ISC",
+      "aliases": "Search for emergency physician, emergency medicine attending and ED physician. Read hospital and physician-group postings separately.",
+      "keywords": "ED, shift coverage, encounter record, discharge summary"
+    },
+    "roleB": {
+      "badgeTitle": "Family Medicine Physicians",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Search for family physician, family medicine attending and family medicine primary care physician. Read the posting for clinic, hospital or mixed duty.",
+      "keywords": "Primary care, patient panel, continuity, electronic health record inbox"
+    },
+    "interviewBoundaryTitle": "Compare how responsibility moves",
+    "interviewBoundaryQuestions": [
+      "At the end of an ED shift, who owns unresolved documentation and which kinds of work follow the physician past signout?",
+      "What happens to the panel inbox when the family physician is in clinic, on leave or covering a colleague?"
+    ],
+    "riasecBoundaryNote": "Both roles reward investigation and contact with people. Holland describes interest patterns. It cannot establish a person's ability to practice, manage the schedule or meet licensure and training requirements."
+  },
+  "topology": {
+    "title": "One encounter, two different spans of responsibility",
+    "summary": "The emergency physician's encounter and the family physician's continuing-care record can refer to the same person and still answer different questions. The ED record identifies what happened during its encounter and how the next owner is to be reached. The family medicine record says what has been received, assigned and carried forward into ongoing care. One team can see a message as sent while the other has yet to accept it.",
+    "ariaLabel": "Three stages of the emergency encounter and family medicine continuity review",
+    "leftZoneTitle": "Emergency encounter",
+    "leftSteps": [
+      {
+        "title": "Own the assigned encounter",
+        "detail": "The ED attending's role starts with the hospital's assignment."
+      },
+      {
+        "title": "Complete the handoff record",
+        "detail": "Record the encounter and the intended receiving team."
+      },
+      {
+        "title": "Resolve the route",
+        "detail": "Name the next owner and record the handoff status."
+      }
+    ],
+    "centerZoneTitle": "Shared transfer record",
+    "upperBridge": {
+      "title": "The emergency team sends",
+      "line1": "Discharge summary and destination",
+      "line2": "Version and open handoff items"
+    },
+    "lowerBridge": {
+      "title": "The continuity team responds",
+      "line1": "Acknowledgment and named owner",
+      "line2": "Exceptions requiring clarification"
+    },
+    "rightZoneTitle": "Family medicine continuity",
+    "rightSteps": [
+      {
+        "title": "Review what arrived",
+        "detail": "Match the document to the assigned panel or coverage queue."
+      },
+      {
+        "title": "Assign the continuing work",
+        "detail": "Make responsibility visible in the clinic's record."
+      },
+      {
+        "title": "Keep continuity when people rotate",
+        "detail": "Record the acceptance and the backup owner."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare practice setting, schedule and training",
+    "summary": "Choose between the time pressure of a shift and the obligation of a patient panel with work that can extend beyond booked appointments. Open the final rows for employment models, training and career changes.",
+    "roleAColumn": "Emergency medicine physician",
+    "roleBColumn": "Family medicine physician",
+    "expandButtonLabel": "Show employment models, training and career changes",
+    "collapseButtonLabel": "Hide employment models, training and career changes",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "Core deliverable",
+        "defaultVisible": true,
+        "roleA": "The emergency department encounter record and an explicit handoff at transfer, discharge or shift change. Scope depends on where the physician is assigned and who takes the next responsibility. A physician can be employed by a group while assigned to a particular hospital.",
+        "roleB": "A continuing record across visits, a plan for future follow-up and coordination of referrals or inbox work. A patient panel gives the physician a reason to revisit a decision months after the first visit. Some family physicians work in settings with a different mix of continuity and episodic visits."
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and records",
+        "defaultVisible": true,
+        "roleA": "An electronic health record (EHR) encounter view, a department tracking board, a discharge summary and a shift handoff record. A busy setting may share one chart with other teams. Review the amount of protected time and staff help available to finish the documentation it generates.",
+        "roleB": "A panel roster, an EHR inbox, referral records, longitudinal notes and scheduling tools. A high-quality practice has a way to make pending ownership visible across the physician, nursing team and booking staff. A visit template tells you little about how that back-end work is divided."
+      },
+      {
+        "id": "ownership",
+        "dimension": "Responsibility and signoff",
+        "defaultVisible": true,
+        "roleA": "A state license and eligibility for a physician job do not automatically create hospital privileges. Under the federal hospital medical staff framework the medical staff examines credentials and makes appointment recommendations to the governing body. The actual duty schedule and authorized responsibilities are separate checks.",
+        "roleB": "State licensure supports practice. A clinic or health system still decides roles, coverage and privileges where relevant. In a clinic, accepting an inbox assignment is a concrete responsibility even without a hospital admitting role. Confirm who covers care coordination and who can resolve a misrouted item."
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and reasons to walk away",
+        "defaultVisible": true,
+        "roleA": "Shift work can include nights, weekends or holidays. An ED brings interruptions and a schedule that may change your sleep pattern and time with family. Ask about difficult shift sequences, backup when the department is busy, and how much chart work happens after scheduled hours.",
+        "roleB": "A clinic day may have a visible appointment grid, while messages, referral coordination and coverage follow their own schedule. Longitudinal relationships can be rewarding and emotionally demanding. Ask whether panel-size targets, staffing and scheduled inbox time fit your desired pace outside appointments."
+      },
+      {
+        "id": "employer",
+        "dimension": "Employment models",
+        "defaultVisible": false,
+        "roleA": "Investigate hospital employment and physician-group employment separately. A new clinical site can affect credentialing, travel, night coverage and assignment stability even when the contract identifies the same group. Academic work may include teaching or administrative time.",
+        "roleB": "Compare a health system clinic, a community health center, and a privately owned practice. A salaried clinic offer, a productivity arrangement and ownership of a practice carry different timing, staffing and financial obligations. Teaching and public-service roles may set aside work that the visit calendar does not show."
+      },
+      {
+        "id": "training",
+        "dimension": "Training",
+        "defaultVisible": false,
+        "roleA": "A prospective physician needs medical education and a residency path that fits emergency medicine. Look beyond required rotations to supervision, the care settings you will see, and the schedules and stipends disclosed by each actual program.",
+        "roleB": "A family medicine residency trains for broad first-contact and continuing care. Verify what a program provides in continuity clinic, community settings and the areas of practice you might want in your eventual job. Review documented assignments separately from what students happen to observe."
+      },
+      {
+        "id": "mobility",
+        "dimension": "Career changes",
+        "defaultVisible": false,
+        "roleA": "Moving to a different hospital can require a new credentialing file and site assignment with its own timeline. Moving toward primary care raises a different question about continuity training, certification, panel and what the employer will grant you responsibility for.",
+        "roleB": "Moving toward emergency department work requires checking the hospital's privilege criteria and the role's specialty expectations. Prior broad clinical experience may be relevant. A new board pathway, required experience or a specific rural coverage job has to be assessed individually."
+      }
+    ]
+  },
+  "incident": {
+    "title": "What a handoff can prove by the next morning",
+    "summary": "Consider an invented administration-only case. An emergency department's record shows that it issued a notification. The receiving clinic is looking at its own inbox. That is enough to compare the roles without making any medical decision.",
+    "triggerLabel": "Handoff trigger: ",
+    "triggerBody": "The shared record has a transmission time but no acknowledged receiving owner. The two teams need a common reference for their review so they can distinguish a missing document from an unassigned follow-up item.",
+    "triggerCaveat": "This is a paper ownership example. The named roles reflect the case's assignments.",
+    "rows": [
+      {
+        "stage": "Document the sending side",
+        "roleLabel": "ED physician",
+        "tone": "roleA",
+        "verifiedFacts": "The discharge record references a destination and the transmission event is visible.",
+        "openGaps": "Sending the notice leaves the receiver's acknowledgment unknown.",
+        "actionAndApproval": "The assigned ED attending reviews the routing note. An authorized records coordinator logs the approved routing status."
+      },
+      {
+        "stage": "Document the receiving side",
+        "roleLabel": "Family medicine physician",
+        "tone": "roleB",
+        "verifiedFacts": "The clinic inbox gives a received time and a copy of the available record.",
+        "openGaps": "Inbox receipt leaves individual ownership open until the clinic records an acceptance.",
+        "actionAndApproval": "The assigned family physician approves the ownership entry and an authorized clinic coordinator records the assignment."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the administrative handoff is documented",
+    "recoveryAcceptanceCriteria": "A reader can match sending and receiving record versions, find the intended receiving owner and see whether acceptance is still pending. If pending, the records identify the assigned person to resolve it. A transmission event alone establishes only that a message was sent.",
+    "defenseLayerNote": "A hospital's notification practice and a clinic's inbox queue can be technically connected while still depending on people to accept and document responsibility."
+  },
+  "payAndCerts": {
+    "title": "Price training, attending work and the right to practice",
+    "summary": "Separate the first paid residency year from the first attending year. Two people can hold the same state physician license and work under different board timelines, hospital privileges and employment contracts.",
+    "salaryHeading": "May 2025 U.S. annual employee wages",
+    "salaryBody": "The national median for emergency medicine is higher, yet the two state examples point in opposite directions. May 2025 BLS OEWS, shown by O*NET in annual USD at the 10th, 25th, 50th, 75th and 90th percentiles, gives Emergency Medicine Physicians (29-1214) $103,610 / $184,830 / $335,550 / $418,890 / $495,910 and Family Medicine Physicians (29-1215) $76,830 / $162,420 / $244,180 / $334,270 / $428,550. These are exact occupation rows from the same period and unit. New York medians are $301,690 and $210,920, respectively. Florida medians are $204,990 and $227,700. BLS began publishing many specific values above its former top interval threshold of $239,200 per year with this release. That threshold was a disclosure convention, and where a source still reports a floor, the floor can't yield an exact difference. You can subtract these published national medians to describe two employee distributions. That difference cannot price two offers or imply that a resident or an owner earns the median. Straight-time gross employee wages exclude overtime premium, benefits and self-employed earnings.\n\nMedical school comes before paid graduate medical training. Actual first earnings in the physician training path can begin with residency stipends, which are typically listed by postgraduate year at the sponsoring institution. Compare grants, out-of-pocket school costs, repayment and relocation before comparing a program's stipend. A first emergency medicine attending contract can contain a salary, shift rate or contracted coverage, and it may define separate night and holiday compensation. Family medicine employment can combine a base or guarantee with productivity or quality components. Independent practice may involve ownership expenses and collections. Salary, stipend, and practice receipts answer different questions.\n\nCompare offers at the same career stage, in the same metro area, with a written expectation for work hours. Value clinical hours, scheduled admin time and backup obligations. Separate collections or productivity targets from guaranteed income and employer-paid benefits. Include medical liability coverage and any tail obligation when comparing employment arrangements. For the first five years from medical school entry, the timeline may put school costs and only early residency earnings in view. For the first five years after graduation, the number of postgraduate years can change when an attending contract first enters the calculation. Put each program's actual projected end date in the model and look at year by year cash flow.",
+    "certs": [
+      {
+        "name": "State license to practice medicine",
+        "officialScope": "California's Physician's and Surgeon's License requires graduation from a Board-approved medical school, passage of required exams and credit for 12 months of Board-approved postgraduate training for U.S. or Canadian graduates or 24 for international graduates. At first renewal the board requires evidence of 36 months of approved credit or enrollment in a California Board-approved program, with completion confirmed by the second renewal if needed.",
+        "workplaceBoundary": "New York's standard pathway requires a registered or acceptable medical education, acceptable exams and at least one year of approved accredited postgraduate hospital training for graduates of a New York-registered or LCME- or AOA-accredited program. Graduates outside those categories ordinarily need at least three years of the specified training. New York also requires child abuse identification and reporting training or coursework.",
+        "verificationTips": "Confirm the licensing path for your school, jurisdiction and postgraduate program. In California a Postgraduate Training License is a distinct route for covered residents. State licensing and authority to work a specific facility are separate milestones."
+      },
+      {
+        "name": "ABEM or ABFM specialty certification",
+        "officialScope": "ABEM eligibility requires completion of a recognized emergency medicine residency or approved combined program and compliance with ABEM licensure policy. ABFM's standard U.S. route is completion of qualifying ACGME family medicine residency training, with separate requirements for initial board certification.",
+        "workplaceBoundary": "ABEM and ABFM each administer their own certification path and assessments. Board eligibility, earning certification and maintaining it are separate milestones. A hospital or employer can evaluate them when it sets a deadline for certification.",
+        "verificationTips": "Use the board's current program and exam instructions for your cohort, then check whether your contract permits a board-eligible start and how long it allows to complete certification."
+      },
+      {
+        "name": "Hospital appointment, privileges and assignment",
+        "officialScope": "For hospitals covered by the federal medical staff rules, the staff checks eligible applicants' credentials and recommends appointments to the governing body. Medical staff bylaws define duties and privileges by staff category.",
+        "workplaceBoundary": "A state license grants practice authority within its own scope. A hospital still has a credentialing decision and a separate schedule or service assignment. An outpatient employer can set its own practice duties and coverage process, even when its physician also holds hospital privileges.",
+        "verificationTips": "Check the actual facility's approved privileges, expected start date and department or panel assignment. Find who bears the cost of delays between contract, credentialing and the first paid attending work."
+      }
+    ],
+    "interviewChecklistTitle": "Ask where the contract's responsibility begins",
+    "interviewChecklistQuestions": [
+      {
+        "label": "During residency",
+        "question": "What are the first-year stipend, relocation costs and benefits for this specific program, and what are the dates covered?"
+      },
+      {
+        "label": "First ED contract",
+        "question": "How are scheduled clinical hours, protected documentation time and extra shifts represented in the written terms?"
+      },
+      {
+        "label": "First family practice contract",
+        "question": "How is a panel built, who covers the inbox during leave, and how does the pay guarantee change during ramp-up?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Walk two sides of the document handoff",
+    "summary": "Select one five-minute track. Use the invented administrative records below. Produce the kind of short ownership note that lets someone else tell a delivered document from an accepted assignment. There is no clinical information in the records.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "publicLinks": [
+      {
+        "label": "CMS patient event notification FAQ",
+        "href": "https://www.cms.gov/initiatives/burden-reduction/overview/interoperability/frequently-asked-questions/admission-discharge-transfer-patient-event-notification-conditions-participation-cop-42-cfr-482-24d"
+      },
+      {
+        "label": "CMS State Operations Manual, discharge record context",
+        "href": "https://www.cms.gov/files/document/r238soma.pdf#page=108"
+      }
+    ],
+    "factSummaryHeading": "Paper inputs: ",
+    "factSummary": "At 09:20, discharge handoff sheet DH-7 version 2 requires three document links. H1 and H2 have recorded links. H3 is the required recipient acknowledgment and is blank. The assigned ED attending owns routing review, and the authorized records coordinator logs the approved routing status.\n\nAt the same 09:20 cutoff, clinic inbox report IN-7 version 3 has two items needing accepted ownership. F1 has recorded acceptance. F2 displays delivered only. The assigned family physician owns the clinic's acceptance decision, and an authorized clinic coordinator records the assignment. Counts refer to entries, and delivery alone does not enter the numerator for accepted ownership.",
+    "taskA": {
+      "title": "Write the hospital routing note",
+      "instruction": "Report the count of document links against all required links and name the missing item. Mark the status and name the attending and reporting roles."
+    },
+    "taskB": {
+      "title": "Write the clinic ownership entry",
+      "instruction": "Report accepted entries against all ownership items. Identify which item is still open and who is responsible for accepting and logging its assignment."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Give the record ID, version, and 09:20 cutoff with a count in entries.",
+      "Common: Keep delivery separate from based-on-record acceptance and name the approver and recorder.",
+      "Track A: Report correct linked coverage and identify the missing acknowledgment.",
+      "Track A: Produce a hospital routing note with the present status.",
+      "Track B: Report correct ownership coverage and identify the unaccepted entry.",
+      "Track B: Produce a clinic ownership entry with the present status."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Hospital routing note for DH-7 version 2 at 09:20. Two of three required document links are present, about 66.7 percent. Required recipient acknowledgment H3 is missing. The status stays unacknowledged even if transmission appears elsewhere in the record. The assigned ED attending owns review of this routing exception and the authorized records coordinator records the approved routing status. This count describes entries in the sending team's record.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Clinic ownership entry for IN-7 version 3 at 09:20. One of two entries has accepted ownership, or 50 percent. F2 is delivered and remains open because no acceptance is recorded. Delivery does not count as acceptance. The assigned family physician owns the clinic acceptance decision. The authorized clinic coordinator logs the assigned status after that decision. Keep the exception visible as an unaccepted item in the clinic's count."
+  },
+  "checklist": {
+    "title": "Separate the evidence you can build from the work you can sustain",
+    "summary": "Use administrative or supervised education examples to explore the work. Keep schedule and staffing considerations separate from skill or residency readiness.",
+    "skillsHeading": "Skills to look for in supervised training",
+    "skillsOptions": [
+      {
+        "id": "handoff",
+        "track": "roleA",
+        "label": "Encounter documentation and ownership",
+        "summary": "Read a de-identified education example for what is known and who owns an open field.",
+        "interviewQuestions": [
+          "How do supervisors give feedback on the ED handoff record?"
+        ]
+      },
+      {
+        "id": "continuity",
+        "track": "roleB",
+        "label": "Continuity and coordination",
+        "summary": "Compare how a teaching clinic documents correspondence, received records and backup coverage during rotations.",
+        "interviewQuestions": [
+          "What part of the panel and inbox does a resident follow over time?"
+        ]
+      },
+      {
+        "id": "teams",
+        "label": "Clear responsibility boundaries",
+        "summary": "Name the assignment, the responsible physician and which workflow steps belong to other staff.",
+        "interviewQuestions": [
+          "How does the program teach accountability when service and clinic share one record?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to examine",
+    "conditionsOptions": [
+      {
+        "id": "nights",
+        "track": "roleA",
+        "label": "Night and weekend work",
+        "summary": "Your tolerable number of nights and pattern of recovery are individual. Ask for an example of an actual month.",
+        "interviewQuestions": [
+          "How are night runs sequenced and what coverage exists during shortages?"
+        ]
+      },
+      {
+        "id": "panels",
+        "track": "roleB",
+        "label": "Inbox and panel coverage",
+        "summary": "Map patient appointments, documentation hours, leave and coverage to the same calendar.",
+        "interviewQuestions": [
+          "Who covers the inbox when I am away and when is that work scheduled?"
+        ]
+      },
+      {
+        "id": "move",
+        "label": "Training and relocation",
+        "summary": "Consider debt service, geography, household support and program completion before pricing the eventual attending role.",
+        "interviewQuestions": [
+          "What costs become mine if I need to move and wait for licensing or credentialing?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which duties are part of this exact setting, and who owns outstanding work after handoff?"
+    ],
+    "crossTrackNote": "The specialty you want and the schedule you can sustain are independent choices.",
+    "offlinePrintHint": "Write one question for a training program and a different one for an eventual attending employer."
+  },
+  "tools": {
+    "title": "Make the next comparison specific",
+    "summary": "Pick the step that answers an open question about training, practice setting or the hours you'd be willing to work.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Identify which work activities you would like to explore before deciding on a professional path.",
+        "purposeHint": "Use when the kind of work you want is still unclear.",
+        "ctaLabel": "Explore work interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on the demands and environments you want to understand, including interruptions and continuing responsibility.",
+        "purposeHint": "Use when work conditions could decide the choice.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "roleB",
+        "title": "Career Comparison",
+        "description": "Compare two other occupations if a different training or practice model would change your decision.",
+        "purposeHint": "Use when your shortlist has changed.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare",
+        "meta": "Interview notes",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "description": "Record the training milestone or coverage question you want to take to a program director or employer.",
+        "purposeHint": "Use when you have a specific next conversation.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual physician profiles",
+    "profileLinks": [
+      {
+        "label": "Emergency Medicine Physicians",
+        "href": "/en/career/jobs/emergency-medicine-physicians"
+      },
+      {
+        "label": "Family Medicine Physicians",
+        "href": "/en/career/jobs/family-medicine-physicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "distinction",
+      "question": "What is the biggest day-to-day difference between emergency medicine and family medicine?",
+      "answer": "Choose based on the length of responsibility that feels meaningful to you. In the ED, the central rhythm is successive urgent encounters, handoffs and a department assignment. In family medicine, the central rhythm can be the recurring needs of a patient panel, including work that arrives between visits. For a student, compare supervised experiences that reveal what happens during chart closure and coverage, as well as the face-to-face work."
+    },
+    {
+      "id": "pay",
+      "question": "How can I compare compensation for emergency and family medicine physicians?",
+      "answer": "For an emergency job, break a coverage or shift offer into guaranteed work, added premiums and any unpaid gaps between scheduled duty and documentation. For family medicine, split the guarantee, panel or productivity formula, quality pay and any ownership exposure. Ask which leadership or teaching duties change the salary grade, and who sets any annual productivity threshold. A job with little clinical support may turn a seemingly attractive appointment schedule into mostly inbox cleanup or coverage churn. Compare two offers in the same city and at the same level after standardizing clinical and administrative hours, malpractice and tail, paid leave, benefits and incentives that are actually achievable under the written terms."
+    },
+    {
+      "id": "license",
+      "question": "Does residency graduation make a physician fully licensed and board certified?",
+      "answer": "Check each credential separately. A state can award a physician license before specialty training is complete if its own requirements are met. Certification requires the relevant specialty board pathway after its training conditions are satisfied, and an independently verified hospital appointment or practice assignment follows a different process. The sequence matters when setting a start date or agreeing to conditions on an offer."
+    },
+    {
+      "id": "firstjob",
+      "question": "How do I budget for the first paid years?",
+      "answer": "Use actual program stipend schedules for postgraduate years and actual medical school net costs for the preceding education. Debt can accumulate before the first paid training year and continue to be serviced after it. Budget by milestone: medical school completion, residency start, graduation, specialty certification timeline and the anticipated hospital or clinic start. This exposes timing gaps that comparison of two national attending wage rows cannot show."
+    },
+    {
+      "id": "setting",
+      "question": "Can family medicine training lead to work outside a primary care clinic?",
+      "answer": "Some positions combine continuing care with other duties. Read the exact service, required training, scope and credentialing process. A health system may call a position family medicine even when the balance between visits, inpatient assignments and covering colleagues differs from a continuity clinic in a residency program. A physician moving into a new facility or care setting should identify the site's duties and granting authority before assuming a previous assignment carries over."
+    },
+    {
+      "id": "automation",
+      "question": "Where can software and AI assist these physicians in 2026?",
+      "answer": "An EHR can route configured event notifications and show destination or status. An institution-approved assistant can help format approved source text or draft a document for review. The responsible physician or assigned person still has to verify the underlying record, the authorized recipient and actual ownership. A generated summary or inbox banner cannot establish that a person accepted responsibility. Confidentiality and use of approved systems are employment and institutional requirements."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Physician roles and handoff evidence",
+      "links": [
+        {
+          "label": "O*NET emergency medicine tasks",
+          "href": "https://www.onetonline.org/link/summary/29-1214.00#Tasks"
+        },
+        {
+          "label": "O*NET family medicine tasks",
+          "href": "https://www.onetonline.org/link/summary/29-1215.00#Tasks"
+        },
+        {
+          "label": "BLS Physicians and Surgeons",
+          "href": "https://www.bls.gov/ooh/healthcare/physicians-and-surgeons.htm"
+        },
+        {
+          "label": "CMS patient event notification FAQ",
+          "href": "https://www.cms.gov/initiatives/burden-reduction/overview/interoperability/frequently-asked-questions/admission-discharge-transfer-patient-event-notification-conditions-participation-cop-42-cfr-482-24d"
+        },
+        {
+          "label": "CMS Appendix A, discharge handoff",
+          "href": "https://www.cms.gov/files/document/r238soma.pdf#page=108",
+          "note": "CMS State Operations Manual Appendix A, Revision 238, A-0810, PDF pp. 108–109. Hospital discharge-planning document context."
+        },
+        {
+          "label": "Federal hospital medical staff rules",
+          "href": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-482/subpart-C/section-482.22"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 wage rows and training earnings",
+      "links": [
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS OEWS FAQ and change to precise upper percentiles",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        },
+        {
+          "label": "Emergency medicine national wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1214.00"
+        },
+        {
+          "label": "Family medicine national wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1215.00"
+        },
+        {
+          "label": "New York emergency medicine annual wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1214.00?st=NY"
+        },
+        {
+          "label": "New York family medicine annual wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1215.00?st=NY"
+        },
+        {
+          "label": "Florida emergency medicine annual wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1214.00?st=FL"
+        },
+        {
+          "label": "Florida family medicine annual wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1215.00?st=FL"
+        },
+        {
+          "label": "AAMC stipend and benefits survey",
+          "href": "https://www.aamc.org/data-reports/students-residents/report/aamc-survey-resident/fellow-stipends-and-benefits"
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "title": "Licensure, certification and program requirements",
+      "links": [
+        {
+          "label": "California Physician's and Surgeon's License",
+          "href": "https://www.mbc.ca.gov/Licensing/Physicians-and-Surgeons/Apply/Physicians-and-Surgeons-License/default.aspx"
+        },
+        {
+          "label": "New York physician licensure requirements",
+          "href": "https://www.op.nysed.gov/professions/physicians/license-requirements"
+        },
+        {
+          "label": "ABEM eligibility",
+          "href": "https://www.abem.org/for-residents/board-eligibility/"
+        },
+        {
+          "label": "ABFM initial training requirements",
+          "href": "https://www.theabfm.org/become-certified/initial-training-requirements/"
+        }
+      ]
+    }
+  ]
+}

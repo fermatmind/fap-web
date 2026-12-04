@@ -1,0 +1,588 @@
+{
+  "pairId": "property-real-estate-and-community-association-managers-vs-residential-advisors",
+  "locale": "en",
+  "title": "Property Manager vs. Residential Advisor: Run the Property or Support Residents?",
+  "description": "Compare property management and residential advising by responsibilities, pay, licensing, schedules and resident communication.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A shared laundry-room notice board is damaged at a simulated residence. A vendor has sent a replacement quote, but the association board has not approved the spending. A residential advisor can prepare a neutral update for residents; a property manager can organize the quote for the people authorized to decide. The two handoffs concern the same building without giving both workers the same authority.\n\nProperty, real estate and community association managers coordinate property operations, budgets, vendors and relationships with owners or boards. Residential advisors support daily life, communication and referrals in settings such as dormitories and group residences. A university residence may use a student resident assistant, while other residential-advisor jobs have different employers and conditions. Ask about the actual population, site and job description rather than assuming every residential role includes housing, clinical duties or authority over spending.",
+    "roleA": {
+      "badgeTitle": "Property and Community Association Managers",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Property manager, association manager, leasing manager",
+      "keywords": "Budgets, vendors, property operations, board communications"
+    },
+    "roleB": {
+      "badgeTitle": "Residential Advisors",
+      "riasecLabel": "Holland SCE",
+      "aliases": "Residential advisor, residence-life staff",
+      "keywords": "Resident communication, referrals, shift records, community support"
+    },
+    "interviewBoundaryTitle": "Identify who decides and who supports",
+    "interviewBoundaryQuestions": [
+      "Who approves contracts and spending, and what can the manager decide independently?",
+      "Who supervises this residential position and handles referrals, after-hours coverage and confidential records?"
+    ],
+    "riasecBoundaryNote": "Holland ECS and SCE are the three highest dimensions in FermatMind’s occupational interest vectors; O*NET displays shorter EC and SCE codes. Interest labels do not establish competence, a license or decision authority."
+  },
+  "topology": {
+    "title": "One residence, different responsibilities",
+    "summary": "A shared building can involve property operations and resident support in separate reporting lines.",
+    "ariaLabel": "Three property-management steps and three residential-advising steps connected by separate handoffs.",
+    "leftZoneTitle": "Property manager",
+    "leftSteps": [
+      {
+        "title": "Plan",
+        "detail": "Organize property budgets, service records and owner or board requests for the assigned site."
+      },
+      {
+        "title": "Coordinate",
+        "detail": "Communicate with vendors and record quotes or scheduled services within the employer’s scope."
+      },
+      {
+        "title": "Report",
+        "detail": "Send spending decisions to the authorized owner or board and track the documented status."
+      }
+    ],
+    "centerZoneTitle": "Shared residence",
+    "upperBridge": {
+      "title": "Information",
+      "line1": "Property record and vendor quote",
+      "line2": "Resident notice and shift handoff"
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "Board or owner decides the defined spending item",
+      "line2": "Housing supervisor directs resident support"
+    },
+    "rightZoneTitle": "Residential advisor",
+    "rightSteps": [
+      {
+        "title": "Listen",
+        "detail": "Receive ordinary resident questions and identify the appropriate reporting channel."
+      },
+      {
+        "title": "Connect",
+        "detail": "Share a verified status or route a request to the assigned housing staff."
+      },
+      {
+        "title": "Follow up",
+        "detail": "Leave a minimal shift note without exposing private details or promising an unapproved result."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare property decisions and resident support",
+    "summary": "The same building can have different decision owners, schedules and records.",
+    "roleAColumn": "Property manager",
+    "roleBColumn": "Residential advisor",
+    "expandButtonLabel": "Show 3 more rows: entry, authority and transition",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "purpose",
+        "dimension": "Primary responsibility",
+        "roleA": "Property, real estate and community association managers oversee aspects of a property or association, including budgets, service arrangements and owner communications. The occupation can cover rental housing, commercial buildings or community associations. A property manager’s actual decision limits depend on the contract and employer.",
+        "roleB": "Residential advisors coordinate activities and support residents in group living arrangements such as school or university residences and group homes. Depending on the position, duties can include answering questions, recording concerns, programming and connecting residents with appropriate resources. It is not automatically a clinical profession or a property-management role.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Work objects and systems",
+        "roleA": "A manager may work with budgets, lease records, vendor estimates, contracts, maintenance tracking and board materials. A spreadsheet can identify an estimate and its status, but a quote is not an approved expenditure. Ask which systems the employer uses and how financial decisions are documented.",
+        "roleB": "An advisor may use a shift log, event calendar, communication channel or work-order system. UCCS describes resident assistants who report maintenance needs, submit work orders and complete duty reports under university procedures. That example does not imply every advisor uses the same system or holds a student position.",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "People and handoffs",
+        "roleA": "Managers interact with owners, boards, tenants, staff and outside service providers. They may coordinate a vendor and prepare a recommendation, but the authorization in a particular contract determines who commits funds. Ask who handles vendor selection, approval and follow-up when a job is incomplete.",
+        "roleB": "An advisor may work directly with residents and a housing supervisor or residential-life team. Some roles involve student community activities; other settings serve different populations. Ask who supervises difficult situations, what can be shared in a shift handoff and which concerns require referral under site policy.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Schedule and real costs",
+        "roleA": "BLS notes that managers can have evening meetings and off-duty calls; some live on site. Budget deadlines, vendor access and multiple properties may make the week irregular. Ask how frequently the job requires evening work, how after-hours calls are compensated and who provides backup.",
+        "roleB": "A residence can require nights, weekends or a rotating duty schedule. Some campus positions are part-time student jobs with housing or meals; employee residential-advisor jobs can have different arrangements. Ask for actual hours, duty coverage, privacy expectations and whether required training and meetings are paid.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Routes into the work",
+        "roleA": "BLS describes a high school diploma and related experience as typical entry preparation for property managers, while some employers prefer a college degree. Some duties require a state license. A paid assistant or leasing role can provide relevant exposure, but ask what responsibilities and supervision it actually includes.",
+        "roleB": "Preparation depends on the residence and employer. A student resident-assistant job can have enrollment and campus-specific eligibility, while a group-home or other employee role may require different training. Ask whether training is paid, who supervises new staff and what duties remain with licensed specialists or emergency personnel.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Licensing and decision limits",
+        "roleA": "California DRE describes licensing for covered property-management activities and California law includes specific exceptions, including some resident managers. Florida regulates defined compensated community association management under its own scope. Neither rule can be inferred solely from a national occupation title; verify the work and jurisdiction.",
+        "roleB": "A university residential advisor is not automatically a property manager or a licensed counselor. A job involving a regulated activity may have its own requirements, and site rules govern confidential information, referrals and escalation. Ask the employer and relevant regulator about the actual duties rather than assuming one property license covers this position.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "What experience travels",
+        "roleA": "Vendor coordination, documentation and organizing a budget can help explain relevant experience when moving into residence operations. Resident support requires its own supervision, privacy practices and referral boundaries. A property credential does not by itself establish clinical or student-support qualifications.",
+        "roleB": "An advisor’s experience with accurate handoffs and resident communication can help in a property-operations application. Add examples of budgets, vendor follow-up and decision limits; ask whether the new role requires supervised work, an examination or a license. Never use an identifiable resident’s record as an unsolicited work sample.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A shared residence, a quote and a resident update",
+    "summary": "The setting, records and people are invented; the task is an administrative handoff, not a repair or safety assessment.",
+    "triggerLabel": "Shared record: ",
+    "triggerBody": "At simulated Cedar House, the laundry-room notice board is damaged. A vendor has quoted $240 to replace it; the simulated association board has not approved the expense. The resident advisor has been asked when the notice board will be replaced, but no date has been set. A coordinator routes the quote to the board and resident-message questions to the housing supervisor.",
+    "triggerCaveat": "No real resident data, emergency, repair instructions, contract authorization or decision is supplied.",
+    "rows": [
+      {
+        "stage": "Expense record",
+        "roleLabel": "Property manager",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated quote is $240 and the association board’s decision is pending.",
+        "openGaps": "The packet does not establish that funds are approved, a vendor has been engaged or a replacement date exists.",
+        "actionAndApproval": "Prepare a quote summary for the coordinator to send to the simulated board. The board is the stated decision owner; no one has approved or executed the purchase."
+      },
+      {
+        "stage": "Resident handoff",
+        "roleLabel": "Residential advisor",
+        "tone": "roleB",
+        "verifiedFacts": "Residents have asked about the notice board and no date is provided.",
+        "openGaps": "The quote does not prove approval or a replacement date, and the packet supplies no private resident information.",
+        "actionAndApproval": "Draft a neutral update saying the decision and date are pending; route it through the coordinator to the housing supervisor for review. Do not promise a schedule."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close the handoff, not the work order",
+    "recoveryAcceptanceCriteria": "The simulated coordinator has the $240 quote and board question plus a resident-message draft stating the date is unknown. The board and supervisor receive their respective questions; the scenario does not claim a decision, purchase, repair or resident notification occurred.",
+    "defenseLayerNote": "A vendor quote, board authorization and resident update are separate records."
+  },
+  "payAndCerts": {
+    "title": "Pay, housing and credentials",
+    "summary": "Start with national employee data and then compare an actual local offer and assigned duties.",
+    "salaryHeading": "A national range is not a live-in offer",
+    "salaryBody": "The residential-advisor 90th percentile exceeds the property-manager 25th percentile, although the manager median is higher. May 2025 national OEWS annual estimates at the 10th, 25th, median, 75th and 90th percentiles were $41,010, $50,720, $69,990, $97,910 and $139,680 for property, real estate and community association managers, compared with $29,870, $35,510, $42,240, $49,920 and $61,060 for residential advisors. The median gap is $27,750. These are wage-and-salary employee estimates, not self-employed receipts or a promise of starting pay. OEWS wage figures exclude overtime premiums and employer benefit costs; the percentiles are not a personal progression.\n\nWork arrangements change the comparison. BLS reports a May 2025 property-manager median of $64,290 in real estate and $73,620 in religious, grantmaking, civic, professional and similar organizations; these are different employee groups, not proof of a raise from changing industries. A campus student residential-assistant position may bundle part-time duties with housing or meals, while another residential-advisor vacancy pays wages under a different arrangement. Ask whether a room or meal plan is required, what happens during breaks or after leaving the job, how duty hours are counted, and whether a stipend is cash or a noncash benefit. Do not silently add an estimated housing value to an OEWS wage.\n\nFor employee offers, convert guaranteed base pay to the same paid hours and weeks, keeping conditional overtime, on-call pay, benefits and room or meal conditions separate. For an independent management contract, account for unpaid administration, insurance, expenses and contract terms; revenue is not an employee salary. Ask how a manager progresses from support to budget or vendor responsibility and how an advisor advances to supervised resident programs or a lead role. Avoid an indefinite low-value support assignment without feedback, paid training or a stated path to core work. Over five years from a common start date, add earned pay and loan proceeds, subtract tuition net of grants, living and travel costs and actual loan payments, and show remaining debt separately. Compare optional study with paid entry work using stated work weeks, taxes and interest; a loan is not earnings.",
+    "certs": [
+      {
+        "name": "California property-management scope",
+        "officialScope": "California DRE describes a real-estate license for covered property-management activities. California Business and Professions Code section 10131.01 sets out specific exceptions including certain resident managers.",
+        "workplaceBoundary": "The actual activities, employer relationship and statutory exception matter. A university residential-advisor title does not establish that the person needs or holds a real-estate license.",
+        "verificationTips": "Describe the specific property, duties and relationship to California DRE or qualified counsel and check the current law.",
+        "officialLinks": [
+          {
+            "label": "California DRE landlord guide",
+            "href": "https://www.dre.ca.gov/files/pdf/landlord_brochure_14-264.pdf",
+            "note": "Property-manager hiring and license verification."
+          },
+          {
+            "label": "California real estate law",
+            "href": "https://dre.ca.gov/files/pdf/relaw/relaw.pdf#page=13",
+            "note": "Section 10131.01 exceptions."
+          }
+        ]
+      },
+      {
+        "name": "Florida community association managers",
+        "officialScope": "Florida DBPR describes licensing for defined compensated community association management when the association or associations served contain more than 10 units or have annual budgets exceeding $100,000. The agency identifies exceptions for specified directly supervised clerical work and says ordinary rental apartments, commercial properties and single-family homes are not community associations under its program.",
+        "workplaceBoundary": "This is a Florida community-association example, with defined activities and exceptions. It does not mean that every property manager or residential advisor needs a Florida CAM credential.",
+        "verificationTips": "Check the association, compensation, duties and current threshold with Florida DBPR before relying on a credential.",
+        "officialLinks": [
+          {
+            "label": "Florida CAM program",
+            "href": "https://www2.myfloridalicense.com/community-association-managers-and-firms/",
+            "note": "Program scope and licensure."
+          }
+        ]
+      },
+      {
+        "name": "Residential role preparation",
+        "officialScope": "UCCS publishes a resident-assistant position description identifying training, reporting and supervisor procedures for that campus role.",
+        "workplaceBoundary": "Campus hiring requirements and a student RA position are not a nationwide license or a guarantee of qualifications for another residence.",
+        "verificationTips": "Ask the particular employer which training is paid, who supervises referrals and which credentials apply to assigned duties.",
+        "officialLinks": [
+          {
+            "label": "UCCS resident-assistant description",
+            "href": "https://residence.uccs.edu/sites/default/files/2026-02/UCCS_RA_Job_Description_Updated%20FEB%2026%20v1.pdf",
+            "note": "Campus example, page 6 for records."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Authority",
+        "question": "Who approves spending, vendor selection and changes to a resident communication?"
+      },
+      {
+        "label": "Schedule",
+        "question": "Which duty hours, on-call time, meetings and training hours are paid?"
+      },
+      {
+        "label": "Support",
+        "question": "Who supervises referrals, privacy decisions and after-hours issues?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test your preferred responsibility",
+    "summary": "Interest in a building and interest in resident support overlap, but the accountability and schedules differ.",
+    "skillsHeading": "Work activities to explore",
+    "skillsOptions": [
+      {
+        "id": "vendor",
+        "label": "Vendor and budget coordination",
+        "summary": "A manager can organize quotes, maintenance records and owner or board communications across a property. Ask whether the position includes budget preparation, independent spending authority or support for an authorized decision-maker; these are different levels of responsibility.",
+        "interviewQuestions": [
+          "What financial decisions can this role make without owner or board approval?"
+        ]
+      },
+      {
+        "id": "resident",
+        "label": "Resident communication",
+        "summary": "A residential advisor can help residents find the right contact and make ordinary information easier to understand. The role may also involve programs and shift handoffs. Ask how the employer supports staff and when a concern must be referred to a supervisor.",
+        "interviewQuestions": [
+          "How does a new advisor get supervision and refer a concern outside their role?"
+        ]
+      },
+      {
+        "id": "records",
+        "label": "Accurate handoffs",
+        "summary": "Both paths need clear records, but not every record should include a resident’s private details. A practice example can identify a pending decision and its recipient. It cannot replace the organization’s privacy, recordkeeping or emergency procedures.",
+        "interviewQuestions": [
+          "What information belongs in a routine handoff, and where are sensitive records kept?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "coverage",
+        "label": "Night and weekend coverage",
+        "summary": "Managers may attend evening meetings or handle off-duty calls; residential advisors may rotate duty or work when residents are at home. A live-in assignment can blur the boundary between work and personal time. Ask for the actual roster, backup and pay arrangements.",
+        "interviewQuestions": [
+          "How often is after-hours coverage required, and who is the backup?"
+        ]
+      },
+      {
+        "id": "housing",
+        "label": "Housing and meals",
+        "summary": "Some student residential-assistant roles provide a room or meal plan, while other positions do not. A supplied room can reduce a housing expense but may come with occupancy rules and end when the job ends. Compare its actual terms separately from guaranteed cash compensation.",
+        "interviewQuestions": [
+          "Is housing optional, what costs are covered, and when does the benefit end?"
+        ]
+      },
+      {
+        "id": "learning",
+        "label": "Learning and progression",
+        "summary": "Property management can involve related experience and state-specific credentials for some duties; residential work has employer-specific training and supervision. Compare the paid start date, fees, assessment and opportunities to perform core work with support, not merely the title of a course.",
+        "interviewQuestions": [
+          "Which training and fees are paid, and what responsibilities can a new hire progress toward?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does a normal week and an after-hours handoff look like in this specific residence or property?"
+    ],
+    "crossTrackNote": "Communication and organized records can transfer; licenses, confidential-data permissions and authority to approve spending do not automatically transfer.",
+    "offlinePrintHint": "Write one question about approval authority and one about paid on-call coverage."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a two-record residence handoff",
+    "summary": "Choose one five-minute, paper-only track. The case is invented; no real resident, expenditure or repair is involved.",
+    "publicLinksHeading": "Public role references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "ESU project request form",
+        "href": "https://www.esu.edu/about/offices-and-departments/facilities-management/documents/ProjectRequestForm.pdf",
+        "note": "PDF page 1: Location of Work and Detailed Description of Work Requested; page 2: Cost Estimate and Approvals. Not a Cedar House form."
+      },
+      {
+        "label": "UCCS resident-assistant description",
+        "href": "https://residence.uccs.edu/sites/default/files/2026-02/UCCS_RA_Job_Description_Updated%20FEB%2026%20v1.pdf#page=6",
+        "note": "PDF page 6: Campus maintenance and duty records."
+      },
+      {
+        "label": "California DRE property-manager guide",
+        "href": "https://www.dre.ca.gov/files/pdf/landlord_brochure_14-264.pdf",
+        "note": "Public landlord brochure."
+      }
+    ],
+    "factSummaryHeading": "Simulated shared packet: ",
+    "factSummary": "At simulated Cedar House, the laundry-room notice board is damaged. A vendor has quoted $240 to replace it; the association board has not approved spending, no vendor is engaged and no date is known. Residents ask about the board. Use the ESU form only as a field model: its actual institutional approvals do not govern Cedar House. A coordinator routes the simulated quote question to the association board and the proposed resident update to the housing supervisor.",
+    "taskA": {
+      "title": "Track A: Prepare the quote handoff",
+      "instruction": "Use ESU page 1’s Location of Work and Detailed Description fields to identify the simulated location and proposed replacement; compare page 2’s Cost Estimate and Approvals headings with the $240 quote and pending board decision. Route the note via the coordinator to the board without ordering work."
+    },
+    "taskB": {
+      "title": "Track B: Draft the resident update",
+      "instruction": "Use ESU page 1’s Location of Work and Detailed Description fields to identify the simulated notice-board issue. Draft a neutral resident update with the decision and date pending; route it via the coordinator to the housing supervisor. Do not submit the form or promise a date."
+    },
+    "rubricTitle": "Check common and track-specific items",
+    "rubricPassRule": "Choose one track and meet both common checks and both checks for that track.",
+    "rubricItems": [
+      "Common: Use the public ESU Location of Work and Detailed Description fields to identify the simulated laundry room and damaged notice board.",
+      "Common: Keep decision and replacement date pending; route via the coordinator and invent no approval, repair or private resident information.",
+      "Track A: Identify the $240 as a vendor quote and distinguish ESU page 2 Cost Estimate from approval.",
+      "Track A: Send the pending spending question through the coordinator to the simulated association board.",
+      "Track B: Draft a resident update saying the decision and date are pending, without promising a schedule.",
+      "Track B: Send the draft for housing-supervisor review and do not claim it was delivered to residents."
+    ],
+    "sampleAnswerALabel": "Property handoff: ",
+    "sampleAnswerA": "ESU’s public request form has Location of Work and Detailed Description fields on page 1 and separate Cost Estimate and Approvals on page 2. For simulated Cedar House, the laundry-room notice board needs replacement; the vendor quote is $240, but board approval and a replacement date remain pending. Please send that spending question through the coordinator to the association board. ESU’s institutional approvals do not govern Cedar House, and I have not ordered work or committed funds.",
+    "sampleAnswerBLabel": "Resident update draft: ",
+    "sampleAnswerB": "The ESU form’s Location of Work and Detailed Description fields can identify the simulated Cedar House laundry room and damaged notice board; the university form is only a reference. Draft for supervisor review: The notice-board replacement decision is pending and no date has been set. Please route this draft through the coordinator to the housing supervisor. I have not submitted a university request, promised a date, named a resident or claimed that the message was delivered."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use these resources to compare preferences and prepare source-based questions.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Property, Real Estate, and Community Association Managers",
+        "href": "/en/career/jobs/property-real-estate-and-community-association-managers"
+      },
+      {
+        "label": "Residential Advisors",
+        "href": "/en/career/jobs/residential-advisors"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work conditions and preferences.",
+        "purposeHint": "Use when schedule and work structure matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore a different career comparison.",
+        "purposeHint": "Use when another occupation interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Save questions for an employer.",
+        "purposeHint": "Use before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the difference between a property manager and a residential advisor?",
+      "answer": "A property or association manager coordinates aspects of property operations, vendors, budgets and owner or board communications. A residential advisor supports people and activities in a residence and routes concerns through the assigned team. Their duties can intersect, but approval authority is set by the employer and the assignment."
+    },
+    {
+      "id": "median",
+      "question": "Which role has the higher national median pay?",
+      "answer": "The May 2025 OEWS national employee median was $69,990 for property, real estate and community association managers and $42,240 for residential advisors, a $27,750 difference. These are broad employee estimates, not individual starting offers or self-employed income."
+    },
+    {
+      "id": "overlap",
+      "question": "Can a residential advisor earn more than a property manager?",
+      "answer": "The national distributions overlap: the residential-advisor 90th percentile was $61,060, above the manager 25th percentile of $50,720. These are different groups at one point in time, not a forecast for two individuals or a promise of progression."
+    },
+    {
+      "id": "offer",
+      "question": "How should I compare an offer that includes housing?",
+      "answer": "Compare guaranteed cash pay over the same hours and weeks, and list overtime, on-call pay, benefits and any room or meals separately. Ask whether housing is required, its conditions and when it ends. Ask how each employer sets grades and raises, and whether paid training leads to supervised vendor or resident-support responsibilities instead of indefinite routine support. Do not treat a noncash room value as part of the OEWS wage."
+    },
+    {
+      "id": "cost",
+      "question": "How do I compare training and college costs?",
+      "answer": "Use a common five-year start date: add paid earnings and loan proceeds, subtract tuition net of grants, living and travel costs and actual loan payments, and show remaining debt. Compare an optional program with paid entry work using actual work weeks, taxes and interest. Loan proceeds are not earnings."
+    },
+    {
+      "id": "license",
+      "question": "Does every property manager need a license?",
+      "answer": "Requirements depend on jurisdiction and duties. California describes covered real-estate activities and statutory exceptions; Florida regulates defined paid community association management when the associations served have more than 10 units or annual budgets exceeding $100,000, with stated exceptions. Neither example establishes a universal license for every manager or residential advisor."
+    },
+    {
+      "id": "approval",
+      "question": "Can a residential advisor approve a vendor expense?",
+      "answer": "Only an actual employer’s delegation and any governing rules establish that authority. In the simulated exercise the board’s decision remains pending; the advisor prepares a message for supervisor review and does not commit the funds."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI help with in 2026?",
+      "answer": "An approved tool may help organize a simulated vendor comparison or draft a general resident notice. It cannot approve spending, diagnose a resident, make a legal or emergency decision, or replace site procedures. Do not enter identifiable resident or confidential property records into an unapproved service."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and employee wages",
+      "links": [
+        {
+          "label": "O*NET property managers",
+          "href": "https://www.onetonline.org/link/summary/11-9141.00",
+          "note": "Work and occupation scope."
+        },
+        {
+          "label": "O*NET residential advisors",
+          "href": "https://www.onetonline.org/link/summary/39-9041.00",
+          "note": "Residential support tasks."
+        },
+        {
+          "label": "Property-manager wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9141.00",
+          "note": "May 2025 U.S. employee percentiles."
+        },
+        {
+          "label": "Residential-advisor wages",
+          "href": "https://www.onetonline.org/link/localwages/39-9041.00",
+          "note": "May 2025 U.S. employee percentiles."
+        },
+        {
+          "label": "BLS property manager outlook",
+          "href": "https://www.bls.gov/ooh/management/property-real-estate-and-community-association-managers.htm",
+          "note": "Industry pay, preparation and schedule."
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Wage coverage and definitions."
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "State and employer examples",
+      "links": [
+        {
+          "label": "California property-manager guide",
+          "href": "https://www.dre.ca.gov/files/pdf/landlord_brochure_14-264.pdf",
+          "note": "Real-estate licensing and hiring example."
+        },
+        {
+          "label": "California real estate law",
+          "href": "https://dre.ca.gov/files/pdf/relaw/relaw.pdf#page=13",
+          "note": "Section 10131.01 exceptions."
+        },
+        {
+          "label": "Florida community association manager program",
+          "href": "https://www2.myfloridalicense.com/community-association-managers-and-firms/",
+          "note": "Florida regulated activities."
+        },
+        {
+          "label": "UCCS resident-assistant position",
+          "href": "https://residence.uccs.edu/sites/default/files/2026-02/UCCS_RA_Job_Description_Updated%20FEB%2026%20v1.pdf#page=6",
+          "note": "Campus-specific role, page 6."
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "title": "Public practice references",
+      "links": [
+        {
+          "label": "UCCS resident-assistant description",
+          "href": "https://residence.uccs.edu/sites/default/files/2026-02/UCCS_RA_Job_Description_Updated%20FEB%2026%20v1.pdf#page=6",
+          "note": "Page 6, campus work orders and duty reporting."
+        },
+        {
+          "label": "O*NET property manager tasks",
+          "href": "https://www.onetonline.org/link/summary/11-9141.00",
+          "note": "National property-management task examples."
+        },
+        {
+          "label": "ESU project request form",
+          "href": "https://www.esu.edu/about/offices-and-departments/facilities-management/documents/ProjectRequestForm.pdf",
+          "note": "Public field model: page 1 work location and description; page 2 cost estimate and approvals."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Practice portfolio",
+    "title": "Build a property or residence-support portfolio",
+    "summary": "Choose one track and use the open role references and invented inputs below. No real resident, property, vendor, spending decision or emergency is involved. These four-week samples are separate from the notice-board trial.",
+    "tracks": [
+      {
+        "id": "property",
+        "title": "Property operations track",
+        "badge": "Property manager",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET property manager tasks at https://www.onetonline.org/link/summary/11-9141.00 . Build a simulated monthly budget with cleaning $500, landscaping $300 and supplies $200 against a $1,100 cap. Completion: total $1,000, show $100 unallocated and state that the board has not approved the budget."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Compare two invented landscaping quotes: vendor A $450 for two visits and vendor B $520 for three visits. Make a one-page comparison. Completion: show the price and visit count for each, identify at least one unknown such as scope or insurance, and request an owner decision without awarding a contract."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a simulated maintenance tracking sheet for ticket A, marked open Monday, and ticket B, marked completed Tuesday but not independently confirmed. Completion: list each ticket’s status and next record needed; do not assert the work is safe or closed without evidence."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a board briefing index for the simulated budget, quote comparison and tracking sheet. Completion: identify the $100 budget remainder, the undecided vendor choice and the unconfirmed ticket; label all figures invented and make no purchase or maintenance decision."
+          }
+        ]
+      },
+      {
+        "id": "residential",
+        "title": "Residential support track",
+        "badge": "Residential advisor",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the UCCS resident-assistant example at https://residence.uccs.edu/sites/default/files/2026-02/UCCS_RA_Job_Description_Updated%20FEB%2026%20v1.pdf#page=6. Draft a simulated community bulletin for a board-game evening on Thursday at 6 p.m. Completion: include the activity, time and a simulated housing desk as contact, without using real residents or implying the event was approved."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a simulated shift handoff from two non-sensitive items: the activity room reservation is pending and a requested printed calendar is ready at the desk. Completion: keep the reservation pending, identify the desk as the next contact and exclude personal or health information."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a simulated referral map with three categories: event questions to the housing desk, building access questions to the housing supervisor, and maintenance requests to a designated facilities channel. Completion: list all three contacts as invented and do not include crisis advice or private records."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a one-page portfolio index for the bulletin, shift handoff and referral map. Completion: identify the pending room reservation, note that the activity has no stated approval, and explain that site-specific supervisory and privacy rules control actual work. Label every record simulated practice."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,575 @@
+{
+  "pairId": "operating-engineers-and-other-construction-equipment-operators-vs-rock-splitters-quarry",
+  "locale": "en",
+  "title": "Construction Equipment Operators vs. Quarry Rock Splitters: Move Material or Shape Stone?",
+  "description": "Compare U.S. equipment operation and quarry stone splitting, pay, training, work conditions, and a safe paper exercise.",
+  "hero": {
+    "directAnswer": "A loader moves material across a site; at a quarry face, a splitter studies a stone’s grain and marks a block for separation. One job centers on controlling a machine and coordinating its movement. The other centers on turning the rock mass into dimension stone and reporting what the stone actually yields. Both call for attention to other workers and changing ground conditions, but neither title alone makes its holder the person who clears a work area or authorizes blasting.",
+    "roleA": {
+      "badgeTitle": "Construction equipment operator",
+      "riasecLabel": "Holland RCI",
+      "keywords": "Bulldozer, loader, earthwork, grading, crew signals",
+      "aliases": "Heavy Equipment Operator, Back Hoe Operator"
+    },
+    "roleB": {
+      "badgeTitle": "Quarry rock splitter",
+      "riasecLabel": "Holland RCI",
+      "keywords": "Dimension stone, grain line, wedges, jackhammer, block dimensions",
+      "aliases": "Rock Splitter, Quarry Worker"
+    },
+    "riasecBoundaryNote": "The three letters rank FermatMind interest vectors, not demonstrated skill. The independent short interest codes are RCI and RC respectively. Neither score establishes competence, certification, or site permission.",
+    "interviewBoundaryTitle": "Ask about the actual work:",
+    "interviewBoundaryQuestions": [
+      "Which machine, stone product, and supervised task would a new hire first practice?",
+      "Who reviews a changing ground condition or a block-size discrepancy, and who can release the next activity?"
+    ]
+  },
+  "payAndCerts": {
+    "title": "Pay, training and authority",
+    "summary": "National wage estimates establish a comparison point; the actual compensation and work assignment come from the offer and site.",
+    "salaryHeading": "Read the distributions before comparing offers",
+    "salaryBody": "The distributions overlap: a rock splitter at the 75th percentile is slightly above the equipment operator median. May 2025 U.S. OEWS annual wage estimates for operating engineers and other construction equipment operators, SOC 47-2073, are $42,190 / $48,680 / $59,850 / $77,170 / $101,090 at the 10th, 25th, 50th, 75th and 90th percentiles. For quarry rock splitters, SOC 47-5051, the corresponding figures are $37,340 / $42,670 / $48,740 / $60,030 / $67,710. These are two detailed occupations, same national market, period and annual dollars. The median difference is $11,110, a difference of estimates, not the expected difference between two people. OEWS covers wage and salary employees and excludes overtime premiums and employer-paid benefits; annualization does not guarantee year-round hours.\n\nA written offer can combine an hourly base, overtime, shift terms, travel, and benefits. A registered apprenticeship combines paid work, mentoring and instruction with progressive wages, but the actual sponsor controls the schedule and selection. Quarry training can include paid site instruction and task-specific training. Compare any course charges, equipment expenses, unpaid travel and periods between projects. Neither national occupational label itself proves that a four-year degree is required. A degree-funded route could incur tuition or debt before earnings start; a paid apprenticeship has wages while training but its start date, work hours and costs must be checked rather than assumed.\n\nConvert offers in the same local market and experience band using base rate times realistic paid hours and weeks, then add separately documented overtime, benefits and expenses. Ask whether machine qualifications, block-quality work, additional task training or crew responsibilities enter a wage step. Distinguish time spent learning core tasks from a role limited to repetitive support. A five-year cash-flow comparison should include start date, paid weeks, training fees, borrowing costs and changes in pay actually promised; do not substitute the national median for an entry wage.",
+    "certs": [
+      {
+        "name": "Mine training and new tasks",
+        "officialScope": "Federal Part 46 covers specified surface stone and other mines. A covered new miner receives training under the mine’s plan; training for a new task is a separate requirement.",
+        "workplaceBoundary": "A training record is evidence of instruction, not automatic permission to run any machine or conduct blasting. The mine operator assigns work and training for the specific task.",
+        "verificationTips": "Ask for the relevant mine training plan, paid training time, task instruction and record of completion.",
+        "officialLinks": [
+          {
+            "label": "Federal Part 46 training",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title30-vol1/xhtml/CFR-2025-title30-vol1-chapI.html"
+          }
+        ]
+      },
+      {
+        "name": "California construction vehicle checks",
+        "officialScope": "California’s construction safety orders require specified vehicles in use to be checked at the beginning of each shift; defects affecting safe operation must be corrected before service.",
+        "workplaceBoundary": "This is a construction safety rule, not a blanket statement that every mine falls under construction-site jurisdiction. Mine and construction rules must be checked for the specific operation.",
+        "verificationTips": "Identify the worksite, vehicle and supervising agency, then ask who documents the checks and removes a defective vehicle from service.",
+        "officialLinks": [
+          {
+            "label": "California haulage vehicle operation",
+            "href": "https://www.dir.ca.gov/title8/1593.html"
+          }
+        ]
+      },
+      {
+        "name": "Massachusetts explosives credentials",
+        "officialScope": "Massachusetts requires an individual explosives certificate of competency for covered blasting work. The state also identifies a company credential and local permits; confirm the current specific requirements with the Department of Fire Services.",
+        "workplaceBoundary": "These are explosives requirements, not a universal license for all stone splitting. The state’s current public materials use different terms for the company credential; this page does not assert that those terms are interchangeable. Mine training and explosives credentials are separate.",
+        "verificationTips": "Verify credentials and project permissions with the state and the responsible local authority before any explosives work.",
+        "officialLinks": [
+          {
+            "label": "Massachusetts blasting licenses and explosives",
+            "href": "https://www.mass.gov/info-details/blasting-explosives-and-fireworks"
+          },
+          {
+            "label": "Massachusetts fire safety code",
+            "href": "https://www.mass.gov/info-details/massachusetts-fire-code"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Before accepting an offer:",
+    "interviewChecklistQuestions": [
+      "Which paid hours, wage steps and benefits are written down?",
+      "Which machine or stone task will be supervised, and who documents competency?",
+      "Is the site a mine or a construction project, and which training plan applies?"
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work that gets handed on",
+    "summary": "Compare output, conditions and training before choosing a title. Specific job assignments and site controls vary.",
+    "roleAColumn": "Equipment operator",
+    "roleBColumn": "Quarry rock splitter",
+    "expandButtonLabel": "Show 4 more dimensions: tools, entry, authority and industry cycles",
+    "collapseButtonLabel": "Hide tools, entry, authority and industry cycles",
+    "rows": [
+      {
+        "id": "projects",
+        "dimension": "Projects and employers",
+        "roleA": "Construction contractors, road builders and public works employers may use graders, loaders and bulldozers to excavate, move and grade. An operator’s assignment depends on the project, equipment and crew. Ask which task the opening actually covers and how the crew changes when a contract ends.",
+        "roleB": "A dimension-stone quarry extracts blocks for downstream cutting and processing. The splitter reads the material and separates pieces from a larger mass. Ask what stone is produced, how block dimensions are specified and whether the employer also assigns equipment or other quarry work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "output",
+        "dimension": "Deliverable and handoff",
+        "roleA": "The deliverable is the assigned machine work plus a clear report of what was completed, equipment issues and open area questions. A grading assignment, a loading assignment and a movement record are different products. The next crew needs the status, not an assumption that a machine finished every preparatory step.",
+        "roleB": "The deliverable is a separated block and information about its dimensions, grain and any visible exception for the receiving process. A marked block is not necessarily a verified block. A supervisor or other assigned reviewer decides how to handle a discrepancy under the quarry’s actual process.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work",
+        "dimension": "Work sequence",
+        "roleA": "Read the work assignment and grade references, check the assigned machine and surroundings, and coordinate movement with the crew under the site plan. An unexpected obstruction or signal requires communication rather than guessing. These are task categories, not a substitute for equipment-specific training.",
+        "roleB": "Read the stone and target dimensions, mark an outline and separate stone with the tools assigned for that operation. Grain line, cracks and the intended block affect what the worker reports. O*NET lists wedges, feathers and jackhammers among task tools; the page is not an instruction to use them.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and tradeoffs",
+        "roleA": "Outdoor work, noise, vibration, access to equipment, travel and shift schedules can affect the day. Some work is seated at controls, while inspections and access to the machine still demand movement. Ask about the actual shift, weather arrangements and paid travel, rather than treating all equipment jobs as identical.",
+        "roleB": "Working on or around stone can involve physical handling, noise, dust, uneven surfaces and exposure to moving equipment. Compare the employer’s actual controls and task design, including lifting, hand-tool vibration and rest arrangements. If a quarry is far from home, commuting and shift timing matter alongside the hourly rate.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "A front-end loader, bulldozer, excavator and motor grader each have different controls and work envelopes. Grade stakes, plans and crew signals help establish the assignment. Familiarity with one model does not demonstrate skill on another, and a paper equipment checklist cannot diagnose the real machine.",
+        "roleB": "Stone, a rule, chalk line, jackhammer, wedge set and feathers are distinguishable elements of the work. The right hand tool depends on the actual task and material. Tool fit, vibration, grip and safe access deserve attention; a checklist can support a review but cannot certify field conditions.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and changing tracks",
+        "roleA": "BLS identifies high school or equivalent and moderate-term on-the-job training as typical entry preparation for this occupation. A registered apprenticeship is one paid learning route; compare entry requirements, instruction, wages and supervised machine time before paying for an outside course.",
+        "roleB": "BLS identifies no formal educational credential and short-term on-the-job training as typical for this occupation; an individual employer may require more. Moving from equipment work transfers site coordination but does not establish skill at reading grain or producing dimension stone. Expect a separate assessment and training.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Safety and authority",
+        "roleA": "A worker can report a defect or changed condition without declaring the area safe. Construction and mining activities have distinct jurisdictional frameworks; identify the site and task before choosing the rule. In the paper example the designated lead routes open questions, and actual release follows the real employer’s plan.",
+        "roleB": "A splitter’s measurement and report support a decision; they do not grant authority over an excavator, a blast, or the quarry face. MSHA requirements apply where the mining operation falls within its jurisdiction. The site’s designated competent person performs required examinations and the mine operator handles required corrective action.",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycles",
+        "dimension": "Industry cycles and planning",
+        "roleA": "Roadwork and building schedules can shift by project and season. A machine operator can evaluate openings by machine type, travel area, paid hours and the range of projects in the employer’s pipeline. One posting demonstrates that a job exists; it does not establish a national frequency.",
+        "roleB": "Stone demand and the quarry’s product mix influence its operating plan. Ask what happens between orders, whether work continues in different weather, and which tasks a new hire will learn. These questions help compare cash flow and work variety without claiming that one sector has a universal schedule.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute paper handoff",
+    "summary": "Choose one track. The NIOSH hand-tool checklist is free to read without registration. Work only from the invented paper packet; do not visit a site, handle tools, break stone or operate equipment. This is a reading and handoff exercise, not a qualification or safety inspection.",
+    "publicLinksHeading": "Public source: ",
+    "publicLinks": [
+      {
+        "label": "NIOSH ErgoMine Forms, PDF page 5",
+        "href": "https://www.cdc.gov/niosh/media/pdfs/2024/10/Forms_ErgoMine2.0.pdf",
+        "note": "Hand Tool Checklist printed page 1: two tool columns and Yes/No/NA rows."
+      }
+    ],
+    "factSummaryHeading": "Paper packet: ",
+    "factSummary": "NIOSH’s original form asks for evaluator, date, task, two tool descriptions, manufacturer and model, and Yes/No/NA responses. Taylor’s simulated record is dated December 3, 2026, for stone markings and handoff. Tool 1 is a chalk-line reel; tool 2 is a hand marker. Both makers and models are unknown. For the three rows “avoid pinch grips,” “handle prevents slipping,” and “used safely with gloves,” tool 1 has Yes, No, NA; tool 2 has No, Yes, NA. Other rows are unspecified. Q1 and Q2 are different blocks. Q1 is marked but its receiving area is unconfirmed. Q2 is marked 95 cm against a 100 cm order. There is no authorization in the packet.",
+    "taskA": {
+      "title": "Track A: machine handoff",
+      "instruction": "Count the three answers for each tool and identify missing maker and model. Describe Q1’s marked and receiving-area status and route the machine assignment to the designated lead without approving movement."
+    },
+    "taskB": {
+      "title": "Track B: stone note",
+      "instruction": "Count the three answers for each tool and identify missing maker and model. Compare Q2’s marked width with its order, record the difference and send the unresolved stone note to the designated lead."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Use both shared checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Shared: Each tool has one Yes, one No and one NA among these three rows; both makers and models remain unknown.",
+      "Shared: Route the unresolved issue to the lead without declaring safety or granting permission.",
+      "Track A: Preserve that Q1 is marked and its receiving area is unconfirmed.",
+      "Track A: Route a machine assignment rather than approving the block or movement.",
+      "Track B: Preserve both Q2 dimensions and calculate the 5 cm shortfall.",
+      "Track B: Send the discrepancy for review without inventing a correction."
+    ],
+    "sampleAnswerALabel": "Sample machine handoff: ",
+    "sampleAnswerA": "Q1 is marked, but its receiving area is unconfirmed. My paper handoff identifies the assigned machine movement as pending and sends the area question to the designated lead; the note itself does not approve movement. The three selected NIOSH checklist rows total one Yes, one No and one NA for each of the two tools. Maker and model are unknown for both; I would not assume either tool passed a complete evaluation.",
+    "sampleAnswerBLabel": "Sample stone note: ",
+    "sampleAnswerB": "Q2 is marked at 95 cm against a simulated 100 cm work order, a 5 cm shortfall. I record both figures and refer the discrepancy to the designated lead; I do not invent a corrected measurement or authorize splitting. For the three selected NIOSH hand-tool rows, each tool has one Yes, one No and one NA. The maker and model are unknown for both; the remaining checklist rows have not been assessed."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolios",
+    "title": "Build a 30-day work sample",
+    "summary": "Choose a track and make four different paper artifacts using the linked public materials. These exercises do not involve equipment, rock, site access or explosives and do not substitute for employer training.",
+    "tracks": [
+      {
+        "id": "operator",
+        "title": "Equipment assignment portfolio",
+        "badge": "Machine track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET equipment-operator task list and produce a one-page map of four tasks: machine movement, grade references, crew signals and equipment problems. Quote or point to the source for each, and add one question about which machine a new hire would learn. The finished map should distinguish a task from permission to perform it."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the California haulage vehicle rule and create a simulated pre-shift report listing brakes, steering and seat belts as separate check fields. Mark each status unknown and add a field for a designated recipient. Cite the construction jurisdiction and explain that the report is a paper exercise, not an inspection or proof that a vehicle is safe."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Using O*NET and the NIOSH haul-truck audit, make a paper route handoff showing a machine assignment, receiving point, one open obstruction and the person who receives the report. Include a key distinguishing confirmed facts from unknowns. Do not calculate a route, visit a mine or assume that a drawing grants release."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Compare two hypothetical written offers in a one-page cash-flow worksheet using the same 40-hour week and a stated number of paid weeks. Separate base earnings, training costs, travel and benefits, and add two questions about wage progression. State all invented figures clearly and show each calculation so another reader can reproduce it."
+          }
+        ]
+      },
+      {
+        "id": "splitter",
+        "title": "Dimension-stone work portfolio",
+        "badge": "Stone track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET rock-splitter task list and make a one-page diagram naming grain line, outline, wedge and separated block. Link four labels to source tasks and add an explicit note that the diagram is a learning aid. No real stone, tool or cutting is required; the drawing does not prescribe a splitting technique."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the NIOSH Hand Tool Checklist to produce a blank two-tool comparison sheet for a hypothetical hand-marking task. Copy the evaluator, date, task, descriptions and three selected criteria into a readable table; mark responses unknown. Cite the original page and explain why missing observations cannot be scored as a favorable result."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a paper block register with three invented block IDs and columns for order width, reported width, discrepancy, reviewer and status. Calculate one difference using stated invented numbers, preserve one unknown and send the record to a named hypothetical lead. Do not measure stone or imply that a discrepancy has been approved."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the federal surface-mine training framework and create a one-page training and work-boundary map: new-miner instruction, new-task training, who supplies training and what a training record does not authorize. Compare it with the Massachusetts explosives credential as a separate category. Cite both originals and label this a learning summary rather than a legal compliance determination."
+          }
+        ]
+      }
+    ]
+  },
+  "topology": {
+    "title": "How two quarry records reach the lead",
+    "summary": "In this simulated handoff, Q1 and Q2 are two different blocks: Q1 has an unconfirmed receiving area, while Q2 has a width discrepancy. The lead routes the records separately; the real mine sets roles and authorization.",
+    "ariaLabel": "Two distinct quarry records reach a designated lead",
+    "leftZoneTitle": "Machine assignment",
+    "leftSteps": [
+      {
+        "title": "Read assignment",
+        "detail": "Identify the machine and receiving point."
+      },
+      {
+        "title": "Record equipment status",
+        "detail": "Report defects and open area questions."
+      },
+      {
+        "title": "Send handoff",
+        "detail": "Send the Q1 status to the designated lead."
+      }
+    ],
+    "centerZoneTitle": "Q1 and Q2: separate blocks",
+    "upperBridge": {
+      "title": "Q1 machine handoff",
+      "line1": "Q1 is marked",
+      "line2": "Receiving area unconfirmed"
+    },
+    "lowerBridge": {
+      "title": "Q2 stone record",
+      "line1": "95 cm marked / 100 cm order",
+      "line2": "Discrepancy for review"
+    },
+    "rightZoneTitle": "Stone assignment",
+    "rightSteps": [
+      {
+        "title": "Read order",
+        "detail": "Read Q2’s ordered width."
+      },
+      {
+        "title": "Record condition",
+        "detail": "Preserve Q2’s reported width."
+      },
+      {
+        "title": "Send block note",
+        "detail": "Refer the Q2 mismatch for review."
+      }
+    ]
+  },
+  "incident": {
+    "title": "A block discrepancy meets an open receiving area",
+    "summary": "In a paper quarry scenario, Q1 and Q2 are different blocks: Q1 has an unconfirmed receiving area; Q2 has a width discrepancy. These are separate unresolved questions.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "Q1 is marked, but no one has confirmed its receiving area. Q2 is marked 95 cm on an order stating 100 cm. The two records do not contain site release.",
+    "triggerCaveat": "The records and named responsibilities are invented for a desk exercise. No live site, machinery or rock work is involved.",
+    "rows": [
+      {
+        "stage": "Preserve movement status",
+        "roleLabel": "Equipment operator",
+        "tone": "roleA",
+        "verifiedFacts": "Q1 is marked in the packet.",
+        "openGaps": "The receiving area is unconfirmed.",
+        "actionAndApproval": "The operator sends the open status to the designated lead; a paper note does not authorize movement."
+      },
+      {
+        "stage": "Preserve stone discrepancy",
+        "roleLabel": "Rock splitter",
+        "tone": "roleB",
+        "verifiedFacts": "The record lists Q2 at 95 cm against 100 cm.",
+        "openGaps": "The reason and disposition are unknown.",
+        "actionAndApproval": "The splitter refers both dimensions to the designated reviewer without altering the record."
+      },
+      {
+        "stage": "Resolve separately",
+        "roleLabel": "Designated lead",
+        "tone": "roleA",
+        "verifiedFacts": "Both questions have owners in the simulated workflow.",
+        "openGaps": "Area confirmation, stone disposition and any required site checks.",
+        "actionAndApproval": "The lead routes the issues under the actual plan. Authorized personnel make the site decisions; the exercise gives no release."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What a complete paper handoff contains",
+    "recoveryAcceptanceCriteria": "The record retains Q1 area status, Q2’s two dimensions, the assigned reviewer and the reviewed disposition of each issue. It identifies unresolved items and their recipients rather than substituting a blank signature for inspection. In the real operation, checks and authorization are made by the site’s responsible persons.",
+    "defenseLayerNote": "Mine and construction rules differ; the operation’s jurisdiction and the employer’s documented plan determine the duties. A simulated record is not an examination."
+  },
+  "checklist": {
+    "title": "Separate skills from work conditions",
+    "summary": "Pick skills to develop and conditions to investigate independently; these lists do not score competence.",
+    "skillsHeading": "Skills to develop",
+    "skillsOptions": [
+      {
+        "id": "signals",
+        "track": "roleA",
+        "label": "Read a machine assignment",
+        "summary": "Distinguish a receiving location, machine and crew signal from authorization.",
+        "interviewQuestions": [
+          "Which machine and signals will a new hire learn?"
+        ]
+      },
+      {
+        "id": "report",
+        "track": "roleA",
+        "label": "Report equipment problems",
+        "summary": "Record an observed issue without deciding that a machine is safe.",
+        "interviewQuestions": [
+          "Who receives and resolves a machine defect report?"
+        ]
+      },
+      {
+        "id": "grain",
+        "track": "roleB",
+        "label": "Recognize stone information",
+        "summary": "Read a plan for dimensions and distinguish it from the observed stone condition.",
+        "interviewQuestions": [
+          "Who checks a new splitter’s dimension record?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleB",
+        "label": "Communicate a discrepancy",
+        "summary": "Keep the actual measurement, target and unresolved question together.",
+        "interviewQuestions": [
+          "How does the quarry route a block that differs from an order?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "environment",
+        "label": "Outdoor conditions",
+        "summary": "Review dust, noise, vibration and weather controls.",
+        "interviewQuestions": [
+          "What protective measures and break arrangements cover this task?"
+        ]
+      },
+      {
+        "id": "physical",
+        "label": "Physical demands",
+        "summary": "Ask about climbing, handling, posture and access to equipment or the quarry face.",
+        "interviewQuestions": [
+          "What physical tasks are included in the shift?"
+        ]
+      },
+      {
+        "id": "travel",
+        "label": "Travel and scheduling",
+        "summary": "Compare commute, shift start, paid travel and gaps between assignments.",
+        "interviewQuestions": [
+          "What are the expected sites and paid weeks?"
+        ]
+      },
+      {
+        "id": "training",
+        "label": "Supervised learning",
+        "summary": "Check who teaches the assigned machine or stone task and when practice occurs.",
+        "interviewQuestions": [
+          "How is supervised task training documented?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Ask for an example of a new hire’s first supervised assignment and reviewer."
+    ],
+    "crossTrackNote": "An interest in a task and acceptance of its working conditions are separate decisions.",
+    "offlinePrintHint": "Save these questions with the specific offer."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Choose the tool that answers your current question.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Free 60-question test; view your six interest dimensions and three-letter code without registration. Interests do not measure ability.",
+        "purposeHint": "Use when you are still exploring activities.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Start free and view the basic result for free. Deeper report access depends on the current assessment entitlement.",
+        "purposeHint": "Use when conditions are the main decision.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put a different pair of careers side by side.",
+        "purposeHint": "Use when another role is on your shortlist.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your next action",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Save interview questions",
+        "description": "Record the questions and actions you want to follow up.",
+        "purposeHint": "Use when you have an employer or role to investigate.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Construction equipment operator",
+        "href": "/en/career/jobs/operating-engineers-and-other-construction-equipment-operators"
+      },
+      {
+        "label": "Quarry rock splitter",
+        "href": "/en/career/jobs/rock-splitters-quarry"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "Which occupation pays more, and how should I compare offers?",
+      "answer": "The equipment operator national median is higher in the 2025 OEWS estimates, but the distributions overlap and neither median predicts your offer. An hourly base may be supplemented by overtime, shift provisions or benefits; an employer may use task qualifications and responsibility in wage steps. Compare same-market offers using equal paid hours and weeks, with overtime, commuting, training costs and benefits separately shown. Ask when a beginner learns machine operation or block-quality work instead of remaining exclusively on repetitive support. Do not assume any single credential causes higher pay."
+    },
+    {
+      "id": "entry",
+      "question": "Which route can I enter sooner?",
+      "answer": "The BLS typical entry classifications differ, but an individual hiring decision depends on the employer. The equipment occupation lists high school or equivalent and moderate-term on-the-job training; the splitter occupation lists no formal educational credential and short-term on-the-job training. A paid registered apprenticeship offers another equipment training route. Compare start dates, supervision, paid hours, equipment expenses and the specific instruction provided before selecting a program."
+    },
+    {
+      "id": "jurisdiction",
+      "question": "Does an OSHA construction card cover quarry work?",
+      "answer": "A card alone does not establish that a worker has completed the mine’s required training or is qualified for a task. A surface stone mine can be covered by MSHA Part 46, while OSHA construction rules cover construction activities within their jurisdiction. Some operations involve more than one type of activity; the specific workplace and agency boundaries matter. Ask the mine operator for the training plan and task assignment rather than assuming the site from the job title."
+    },
+    {
+      "id": "blasting",
+      "question": "Does a rock splitter need a blasting credential?",
+      "answer": "Not merely because the title says rock splitter. O*NET lists both non-explosive stone work and explosives-related tasks, so check the actual assignment and requirements. Massachusetts identifies an individual explosives certificate of competency, a separate company credential and local permits for blasting. State sources use more than one term for the company credential; verify its current designation with the Department of Fire Services. These requirements do not create a national license for every splitter."
+    },
+    {
+      "id": "switch",
+      "question": "Can I move from a quarry into equipment operation?",
+      "answer": "Yes, if the employer provides the relevant supervised training and assigns the machine work. Quarry familiarity may help with communication, material handling and site hazards, but it does not demonstrate control of a loader, grader or excavator. Ask which equipment is used, how supervised hours are documented and who evaluates the new task before relying on a previous job title."
+    },
+    {
+      "id": "automation",
+      "question": "What can digital tools help with in 2026?",
+      "answer": "Digital records can organize a machine handoff, tool checklist or stone-dimension report and flag a missing field. The person responsible must still verify the information and make the decision under the site plan. A software entry is not an actual inspection, proof of stable ground or permission to operate a machine. The NIOSH ErgoMine tool also offers printable forms, so a paper record remains a useful learning option."
+    },
+    {
+      "id": "conditions",
+      "question": "Which work is more physical?",
+      "answer": "The physical demands differ by task, not just title. Machine work can involve sitting at controls, vibration and climbing into equipment, while stone work can involve hand-tool use, handling and uneven ground. Neither description covers every employer. Compare the actual shift, task rotation, protective equipment, access arrangements and the work you would perform during supervised training."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupations and national wages",
+      "links": [
+        {
+          "label": "O*NET equipment operator tasks",
+          "href": "https://www.onetonline.org/link/summary/47-2073.00"
+        },
+        {
+          "label": "O*NET quarry splitter tasks",
+          "href": "https://www.onetonline.org/link/summary/47-5051.00"
+        },
+        {
+          "label": "Operator national wage row, 2025",
+          "href": "https://www.onetonline.org/link/localwages/47-2073.00?st=CA"
+        },
+        {
+          "label": "Splitter national wage row, 2025",
+          "href": "https://www.onetonline.org/link/localwages/47-5051.00?st=KY"
+        },
+        {
+          "label": "BLS employment and entry table",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "title": "Training, jurisdiction and safety",
+      "links": [
+        {
+          "label": "Federal mine training rules",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title30-vol1/xhtml/CFR-2025-title30-vol1-chapI.html"
+        },
+        {
+          "label": "California construction haulage rules",
+          "href": "https://www.dir.ca.gov/title8/1593.html"
+        },
+        {
+          "label": "Massachusetts explosives code",
+          "href": "https://www.mass.gov/doc/massachusetts-527-cmr-100-2021-edition-effective-may-12-2023/download"
+        },
+        {
+          "label": "Registered apprenticeship",
+          "href": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program"
+        }
+      ]
+    },
+    {
+      "id": "forms",
+      "title": "Public paper materials",
+      "links": [
+        {
+          "label": "NIOSH ErgoMine printable forms",
+          "href": "https://www.cdc.gov/niosh/media/pdfs/2024/10/Forms_ErgoMine2.0.pdf"
+        },
+        {
+          "label": "NIOSH haul truck audit",
+          "href": "https://www.cdc.gov/niosh/media/pdfs/2024/10/Haul-Truck-Audit-ErgoMine2.0.pdf"
+        }
+      ]
+    }
+  ],
+  "shortTitle": "Equipment Operator vs. Rock Splitter",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  }
+}

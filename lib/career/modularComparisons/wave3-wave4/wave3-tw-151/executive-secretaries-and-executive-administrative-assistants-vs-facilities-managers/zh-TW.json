@@ -1,0 +1,600 @@
+{
+  "pairId": "executive-secretaries-and-executive-administrative-assistants-vs-facilities-managers",
+  "locale": "zh-TW",
+  "title": "主管祕書與行政助理 vs 設施管理主管：候補會議室還沒確認，原場地誰能復開",
+  "description": "以場地變更協調單比較主管祕書與行政助理、設施管理主管的日程、工單驗收、任用與臺灣薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "場地變更協調單 F40 裡，會議邀請還寫原場地，候補會議室暫留；維護廠商雖簽收工單，還未見驗收和復開核可。主管祕書與行政助理要讓議程、通知及候補會議室按權責確認。設施管理主管要查工單、廠商回條、驗收及空間可用的證據。若喜歡安排多位主管和出席者，先看行政；若想長期管場地使用與維護交付，先看設施。",
+    "roleA": {
+      "badgeTitle": "主管祕書與行政助理",
+      "riasecLabel": "何倫 CES",
+      "aliases": "主管祕書、主管秘書、行政助理、高階主管助理",
+      "keywords": "議程、邀請、暫留、會議室、通知"
+    },
+    "roleB": {
+      "badgeTitle": "設施管理主管",
+      "riasecLabel": "何倫 ECR",
+      "aliases": "設施管理主管、設施經理、廠務管理、物業管理主管",
+      "keywords": "工單、廠商簽收、驗收、復開、維護"
+    },
+    "interviewBoundaryTitle": "問權責和工時能否落實",
+    "interviewBoundaryQuestions": [
+      "誰核改期、候補場地和對外邀請，哪些事已授權本人？",
+      "廠商報到、完成、驗收與復開分誰記誰核，有無假日備援？"
+    ],
+    "riasecBoundaryNote": "何倫能讓你比較協作、領導和維護秩序的興趣。實際能力、管理責任及公寓大廈從業資格另看職缺。"
+  },
+  "topology": {
+    "title": "通知會議和開放場地，各先查一份文件",
+    "summary": "會議能先準備候補方案，維護不能把簽收當作驗收。兩人各有自己的權責，最後把摘要帶到同一封面。",
+    "ariaLabel": "祕書看日程，設施看工單與復開",
+    "leftZoneTitle": "讓主管看得到會議候補狀態",
+    "leftSteps": [
+      {
+        "title": "照核准議程列邀請",
+        "detail": "從已核議程查出席與地點，保留草稿版次。候補會議室只有暫留時寫成待准。"
+      },
+      {
+        "title": "做通知對照",
+        "detail": "將舊地點、候補及是否已核分開，才可讓核通知的人知道目前可提哪個版本。"
+      },
+      {
+        "title": "交主管辦公室",
+        "detail": "整理改地點及邀請待批。確認授權後再對外通知，勿把行事曆改動視同場地已復開。"
+      }
+    ],
+    "centerZoneTitle": "場地變更協調單 F40",
+    "upperBridge": {
+      "title": "將候補與通知回報",
+      "line1": "保留議程及暫留來源。",
+      "line2": "正式通知請主管辦公室核。"
+    },
+    "lowerBridge": {
+      "title": "將工單狀態回報",
+      "line1": "把簽收、驗收、復開拆欄。",
+      "line2": "避免行政端先把場地當可用。"
+    },
+    "rightZoneTitle": "讓場地權責者看得到改善進度",
+    "rightSteps": [
+      {
+        "title": "據工單查受理",
+        "detail": "記廠商簽收與工作範圍；工單到件能追誰收到，離完成與復開還有不同證據。"
+      },
+      {
+        "title": "區分改善、驗收及許可",
+        "detail": "查看原件和批准者。未見驗收頁就留待查，不能自行把房間標可用。"
+      },
+      {
+        "title": "交場地管理權責者",
+        "detail": "將待核材料及下一步窗口寫在工單旁，讓他們核驗收，決定能否開放。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "比較高階行政和設施管理的責任",
+    "summary": "兩職都要協調團隊及外部人員。實際要盯到哪張表，多半比職名更能說明工作內容。",
+    "roleAColumn": "主管祕書與行政助理",
+    "roleBColumn": "設施管理主管",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "日常成品",
+        "roleA": "核准議程、行事曆、出席通知、會務簡報與候補安排，留給主管辦公室。",
+        "roleB": "維護工單、廠商履約、驗收來源、開放及預防維護紀錄。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "常見缺口",
+        "roleA": "電話說候補好像可用，但沒有確認；邀請草稿還留不同版本的會議地點。",
+        "roleB": "承包廠商簽過收件，卻未附改善驗收；場地開放和法律申報各有權責。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "工具",
+        "roleA": "共享行事曆、議程範本、受控邀請及文件管理工具；看版本和通知存取。",
+        "roleB": "維護工單系統、資產清冊、巡檢記錄及廠商合約。公開申報依主管機關。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "誰在合作",
+        "roleA": "主管、會務、行政窗口及出席者。部分會議涉及隱私或機密，工作權限要清楚。",
+        "roleB": "使用單位、建物管理、維護廠商、法定檢查專業者。與主管核必要場地狀態。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "日常代價",
+        "roleA": "日程遇調整時，通知時間可能短且有傳閱限制；不願意在短時間內追多人回覆時要先問。",
+        "roleB": "等廠商回件、到場查看或假日備勤可能打亂安排。若不喜歡跨地點和承擔場地覆核要先核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "入行看什麼",
+        "roleA": "看主管行程、會議紀錄、保密及公司溝通能力。可用從原議程到兩版通知展示。",
+        "roleB": "看物業、維護、採購及管理分工。若適用公寓大廈或法定公安另看資格。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "近鄰職稱",
+        "roleA": "秘書、行政助理或專案助理可能同時用行事曆，分辨服務主管或一般行政狀況。",
+        "roleB": "總務、廠務及物業管理可交叉，管理範圍要看到場、預算與法定義務。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "長期支持",
+        "roleA": "問對外通知出錯可否修正、臨時變更是否另有行政夥伴。",
+        "roleB": "問有無備勤安排、維護預算、合格驗收支援及外部申報權責。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "會議暫留與工單簽收，兩處都待確認",
+    "summary": "F40 兩軌只讀自己附件。會務先看議程與候補，場地先看廠商和驗收。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "九時十五分收件。共同封面僅供兩邊核收件，各自查本軌狀態。",
+    "triggerCaveat": "紙面資料為合成，只有各自獲准的資料；不能發正式通知或代行現場驗收。",
+    "rows": [
+      {
+        "stage": "會務先讀",
+        "roleLabel": "主管祕書與行政助理",
+        "tone": "roleA",
+        "verifiedFacts": "議程 A3 已核，H1 暫留，邀請草稿原場地。",
+        "openGaps": "未見 H1 確認。",
+        "actionAndApproval": "交主管辦公室核場地與通知。"
+      },
+      {
+        "stage": "設施先讀",
+        "roleLabel": "設施管理主管",
+        "tone": "roleB",
+        "verifiedFacts": "工單 S3 有廠商簽收。",
+        "openGaps": "未附改善驗收頁，復開許可未核。",
+        "actionAndApproval": "交場地管理權責者核證及復開。"
+      },
+      {
+        "stage": "接續",
+        "roleLabel": "兩位負責人",
+        "tone": "roleB",
+        "verifiedFacts": "已分別留下待查欄與原件。",
+        "openGaps": "沒有核定與通知時間。",
+        "actionAndApproval": "保持原狀態，各為本人權責確認。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "可以重查的場地備案",
+    "recoveryAcceptanceCriteria": "有議程、草稿與候補原件。有簽收、驗收待核及復開權限記錄。責任人核定後才作正式更新。",
+    "defenseLayerNote": "會議安排可以提前準備，場地若未核可用，保留原狀等待主管回覆。"
+  },
+  "payAndCerts": {
+    "title": "薪資用專業秘書與中階主管近鄰寬組",
+    "summary": "行政職多看支援範圍與職等，設施可跨自管或委外。公開職類數不能直接比兩個職名。",
+    "salaryHeading": "全體、專業服務及建築物服務",
+    "salaryBody": "勞動部 114 年職類別薪資調查。表 3 工業及服務業全體專業秘書 21,797 人、114 年 7 月平均經常性薪資新臺幣 55,679 元、113 年全年平均薪資所得 85.9 萬元；中階主管（經理）268,963 人、98,774 元、162.5 萬元。表 15 專業、科學及技術服務業總計專業秘書 2,297 人、57,459 元、86.5 萬元；表 16 建築物及綠化服務業中階主管 1,864 人、59,144 元、78.6 萬元。期間與幣別一致。人數與月均是 114 年 7 月底在職的全時受僱員工，年均是 113 年全年均在職的全時受僱員工。全年薪資所得含本薪、符合口徑的績效、年終獎金及津貼，排除加班費與免稅額度內的伙食津貼。政府機關、小學以上各級公私校、兼職及自營不在調查內。職名、工時與雇用不相同，無法推算同城的精確差額。\n\n主管祕書問管理跨時區行程、假日會務及保密責任如何列待遇。設施主管問外包與自主管理、預算、費用報銷、待命及夜間到場。把固定薪及固定津貼與事件才給的津貼、未保證的公司績效列成不同欄。\n\n同城、同職等、同雇用、同工時，先算固定月薪 × 保證月數＋全年固定津貼的保底年額，再除以全年約定工時。會務延時、跨場地備勤及假日代班另列。問試用後何時核主責、年資與管理負擔。",
+    "certs": [
+      {
+        "name": "主管祕書與企業行政任用",
+        "officialScope": "僱用依公司行程、行政文書、會務和保密責任。全智科技一則公開的秘書職缺列部門主管行程管理及資料彙整。",
+        "workplaceBoundary": "行政通知及預約沒有因此取得法定場地驗收或復開權限，實際核批按雇主或場地方分工。",
+        "verificationTips": "問支援幾位主管、內外部通知權限、輪班、資料和文件審核。",
+        "officialLinks": [
+          {
+            "label": "全智科技秘書職缺 14491785",
+            "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=373293&HIRE_ID=14491785&R2=11"
+          }
+        ]
+      },
+      {
+        "name": "設施管理與法定建築、消防權責",
+        "officialScope": "企業設施主管是工作職稱。若從事法定公寓大廈管理服務，依《公寓大廈管理條例》及《公寓大廈管理服務人管理辦法》查委任、公司及事務或技術服務人員認可。",
+        "workplaceBoundary": "標準檢查由建築物所有權人或使用人申報，公寓大廈得由管委會主任委員或管理負責人代報。受託簽證要由內政部認可的專業機構，或具該認可的開業建築師、執業技師辦理。《消防法》的管理權人另有責任。企業工單、法定檢查與復開按各自權責。",
+        "verificationTips": "問場地種類、管理委任、合格檢查與機構的用印，行政職不代簽。",
+        "officialLinks": [
+          {
+            "label": "公寓大廈管理條例",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070118"
+          },
+          {
+            "label": "公寓大廈管理服務人管理辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070132"
+          },
+          {
+            "label": "建築法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+          },
+          {
+            "label": "建築物公共安全檢查簽證及申報辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070149"
+          },
+          {
+            "label": "消防法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0120001"
+          },
+          {
+            "label": "國土署 F1-1 公安檢查申報書",
+            "href": "https://www.nlma.gov.tw/uploads/files/cb7d868ab27b5e28de588a41d7de70e9.pdf#page=1"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把工時及兩類權責問清",
+    "interviewChecklistQuestions": [
+      {
+        "label": "會務",
+        "question": "主管辦公室誰核邀請、哪些時段需臨時回應？"
+      },
+      {
+        "label": "場地",
+        "question": "簽收、改善驗收、復開及申報各自由誰核？"
+      },
+      {
+        "label": "職等",
+        "question": "工作由行政協調擴到管理場地，何時及如何重核職級？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "桌面作品",
+    "title": "四週做場地候補與工單交接作品",
+    "summary": "只用合成代碼和國土署公開表，不填私人資料，不實際申報。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "做會務候補摘要",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "用 F40 記 A3、H1 暫留及原邀請草稿，分兩個批准欄。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀國土署 F1-1 第 1 頁申報、代申報、檢附名冊與專業檢查人欄。離線配建物使用方 A 為申報人、管委會主委 B 為可能代申報人、經內政部認可的標準檢查專業人員 C 為可能受託者。各角色授權仍待原證，與會議通知分冊。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "F40b 會務卡「H1 確認，但邀請草稿未核」，列舊狀態與新記錄。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交候補與通知、獨立行政角色卡，讓同伴查目前文件及下一位。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "做維護追溯和復開索引",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "由 F40 分 S3 簽收、改善驗收及開放待核。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀國土署 F1-1 實體1頁檢附文件欄的報告總表、改善計畫及認可證。離線用合成「清單 R、改善計畫 P 已附、證書影本缺」，編一張分類表，標示與內部驗收的用途不同。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "F40b 設施卡「S3 補未簽驗收草稿，沒有復開批准」，照樣保留待核。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交兩輪工單、原表分類和復開責任說明，請同伴依收件追溯。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "想負責會議順利還是場地可用",
+    "summary": "先寫一項入職能做的事及一個希望雇主說清的條件。",
+    "skillsHeading": "工作技能",
+    "skillsOptions": [
+      {
+        "id": "agenda",
+        "track": "roleA",
+        "label": "能保留議程及候補的版次",
+        "summary": "在通知前看人、時間、原場地與替代房，標明確認者。",
+        "interviewQuestions": [
+          "有沒有共同日曆及通知審核流程？"
+        ]
+      },
+      {
+        "id": "communication",
+        "track": "roleA",
+        "label": "能短時間找對窗口",
+        "summary": "分清草稿、核准、通知及接收，讓多人知道最新可用資訊。",
+        "interviewQuestions": [
+          "臨時改期由本人提案還是直接處理？"
+        ]
+      },
+      {
+        "id": "ticket",
+        "track": "roleB",
+        "label": "能讓工單可追到廠商與核定",
+        "summary": "確認簽收、改善結果及復開許可，保留附件索引。",
+        "interviewQuestions": [
+          "誰驗收、誰管理現場，如何調閱記錄？"
+        ]
+      },
+      {
+        "id": "compliance",
+        "track": "roleB",
+        "label": "知道日常維護與法定申報差異",
+        "summary": "在工單上留哪一份證據是內部審閱、哪份需合格人員。",
+        "interviewQuestions": [
+          "若遇建築公安，現有專業機構與申報窗口在哪？"
+        ]
+      }
+    ],
+    "conditionsHeading": "可承受的工時",
+    "conditionsOptions": [
+      {
+        "id": "urgent",
+        "track": "roleA",
+        "label": "能接受臨時會議變更",
+        "summary": "正式通知前可能幾次調整，問其他行政人員能否分攤。",
+        "interviewQuestions": [
+          "晚間改期及假日通知如何認列？"
+        ]
+      },
+      {
+        "id": "confidential",
+        "track": "roleA",
+        "label": "能按職權處理文件",
+        "summary": "會議資料及主管日程有讀權，不能自行擴張。",
+        "interviewQuestions": [
+          "能否看流程圖，怎樣區分內外部通知？"
+        ]
+      },
+      {
+        "id": "field",
+        "track": "roleB",
+        "label": "能接受外勤與工單等待",
+        "summary": "場地意見、廠商工作及管理者覆核碰在一起時需追證。",
+        "interviewQuestions": [
+          "外勤、夜間備勤或假日未結案怎麼辦？"
+        ]
+      },
+      {
+        "id": "reject",
+        "track": "roleB",
+        "label": "能說待驗而不提前開放",
+        "summary": "活動期限接近也能承擔維持待核的理由與溝通。",
+        "interviewQuestions": [
+          "誰核復開，沒批准時管理者如何支持？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "同一張會議與維護協調單，誰可以改地點和現場狀態？",
+      "是否有職務代理，能否看本職可用的匿名表單？"
+    ],
+    "crossTrackNote": "同職兼會議與設施時，需先核合約範圍、兩類批准及夜間支援，待遇要反映實際工時。",
+    "offlinePrintHint": "帶 F40 的兩張合成紙卡，讓面談對方看你如何分文書及復開。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜先做會議備案，或追設施復開",
+    "summary": "任選一軌。讀場地變更協調單 F40 共同封面及本軌附件。九時十五分收件，只寫一份紙面摘要。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "國土署 F1-1 公安檢查申報書",
+        "href": "https://www.nlma.gov.tw/uploads/files/cb7d868ab27b5e28de588a41d7de70e9.pdf#page=1"
+      },
+      {
+        "label": "建築物公共安全檢查簽證及申報辦法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070149"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "國土署公開 F1-1 分申報與專業檢查欄。本題與實際申報無關，離線畫議程、工單、已見、待核及負責人。\n\nA 附件：議程 A3 已核，H1 候補暫留，邀請草稿仍寫原場地，未見 H1 確認。B 附件：S3 工單有廠商簽收；改善驗收頁未附，復開許可未核。\n\n會務交主管辦公室核候補與通知，設施交場地管理權責者核驗收及復開。只讀本軌，不發正式通知，也不開放場地。",
+    "taskA": {
+      "title": "寫候補與邀請待核",
+      "instruction": "保留議程、H1 與草稿三層，註未確認的地點，交主管辦公室。"
+    },
+    "taskB": {
+      "title": "寫工單與復開待核",
+      "instruction": "將簽收、未附改善驗收、未核復開分欄，交場地管理權責者。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：寫 F40、九時十五分，限本軌與共同封面。",
+      "共用：維持原件，不通知或復開。",
+      "A軌：A3 已核、H1 暫留、邀請草稿原場地。",
+      "A軌：H1 確認未見，交主管辦公室。",
+      "B軌：S3 已有廠商簽收、改善驗收頁未附。",
+      "B軌：復開許可未核，交場地管理權責者。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "F40 九時十五分只看會務附件。議程 A3 有核，候補 H1 暫留；邀請草稿仍寫原場地，未見 H1 確認。我把議程、候補紀錄和舊邀請各列一欄，交主管辦公室核場地及要不要改通知。目前保留原件及候補待核，沒有發正式通知或先決定場地開放。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "F40 九時十五分只讀設施附件。S3 有廠商簽收，改善驗收頁未附，也沒有已核的復開許可。把工單、簽收回條與兩個缺口分開寫，交場地管理權責者查驗收及復開，保留待核與原檔。這是交接草稿，沒發通知，也不開放會議室或自行簽證。"
+  },
+  "tools": {
+    "title": "沿你想負責的結果找職缺",
+    "summary": "看行程管理、物業或公共行政，先問最吸引你的日常工作。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "看工作興趣",
+        "description": "用何倫梳理規則、協調和管理責任。",
+        "purposeHint": "適合先分會務與設施活動。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "查看自己的工作方式",
+        "description": "比較短時段通知、跨組協作和假日備勤。",
+        "purposeHint": "目前作答頁與完整興趣報告範例使用簡體中文。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "再對照相鄰職缺",
+        "description": "可看總務、行政或文控及營運。",
+        "purposeHint": "帶一條工時和授權問題。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "留下一份會務或工單書面",
+        "description": "寫清候補、批准與接手，再核職缺需要。",
+        "purposeHint": "只用合成或准用的材料。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "主管祕書與行政助理職業檔案",
+        "href": "/zh-TW/career/jobs/executive-secretaries-and-executive-administrative-assistants"
+      },
+      {
+        "label": "設施管理主管職業檔案",
+        "href": "/zh-TW/career/jobs/facilities-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "候補會議室暫留就能更新邀請嗎？",
+      "answer": "場地確認及通知批准要各自有證據。祕書可以先做備案及草稿，正式邀請等具權責者確認。"
+    },
+    {
+      "id": "faq-2",
+      "question": "廠商簽收就能復開嗎？",
+      "answer": "簽收只能追到受理。要核改善或契約驗收及復開授權，適用法定檢查時另由認可人員及主管機關依規範辦理。"
+    },
+    {
+      "id": "faq-3",
+      "question": "2026 年 AI 能管理會議與工單嗎？",
+      "answer": "能整理已准用的時間、對照欄位和提示缺件。行政與設施人員仍須核通知、驗收完整及場地開放，法定簽章要符合原規範。"
+    },
+    {
+      "id": "faq-4",
+      "question": "兩種工作怎麼比薪資？",
+      "answer": "查保底月薪、保證發放月數、固定津貼及夜間或績效條件給付。問定級和調薪是否看管理責任。問是不是主要只轉寄通知、登打工單而不能參與覆核。依同城、同雇用、同職等及同工時的書面待遇比較。"
+    },
+    {
+      "id": "faq-5",
+      "question": "所有設施主管都需公寓大廈認可證嗎？",
+      "answer": "先看場域及依法從事的角色。公司設施主管職名與法定事務或技術服務人員分開，辦公安簽證也須另外查專業資格。"
+    },
+    {
+      "id": "faq-6",
+      "question": "怎樣先練跨組協調？",
+      "answer": "用同一張合成協調單試列會議及場地兩條線，寫每一份材料的來源、核定人與待補。攜帶匿名例討論工作責任。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "全體及兩行業薪資原表",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部表3 工業及服務業全體",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部表3 專業秘書",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=32"
+        },
+        {
+          "label": "勞動部表15 專業、科學及技術服務業專業秘書",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=138"
+        },
+        {
+          "label": "勞動部表16 建築物及綠化服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=155"
+        }
+      ]
+    },
+    {
+      "id": "admin",
+      "title": "臺灣行政任用樣本",
+      "links": [
+        {
+          "label": "全智科技秘書職缺 14491785",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=373293&HIRE_ID=14491785&R2=11"
+        }
+      ]
+    },
+    {
+      "id": "facilities",
+      "title": "設施法規及公開表單",
+      "links": [
+        {
+          "label": "公寓大廈管理條例",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070118"
+        },
+        {
+          "label": "公寓大廈管理服務人管理辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070132"
+        },
+        {
+          "label": "建築法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+        },
+        {
+          "label": "建築物公共安全檢查簽證及申報辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070149"
+        },
+        {
+          "label": "消防法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0120001"
+        },
+        {
+          "label": "國土署 F1-1 公安檢查申報書",
+          "href": "https://www.nlma.gov.tw/uploads/files/cb7d868ab27b5e28de588a41d7de70e9.pdf#page=1"
+        },
+        {
+          "label": "國土署建築物公共安全公開書表",
+          "href": "https://www.nlma.gov.tw/ch/legislation/regsearch/6059"
+        }
+      ]
+    }
+  ]
+}

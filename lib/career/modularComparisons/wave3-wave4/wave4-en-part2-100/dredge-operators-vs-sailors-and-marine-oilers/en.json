@@ -1,0 +1,588 @@
+{
+  "pairId": "dredge-operators-vs-sailors-and-marine-oilers",
+  "locale": "en",
+  "title": "Dredge Operator vs. Sailor or Marine Oiler: Excavation or Vessel Crew?",
+  "description": "Compare dredge control with deck and engine-room work, U.S. wages, credentials, vessel conditions, and a paper shift-report exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A dredging vessel has stopped removing material for the night. One worker hands over the excavation position and depth information. Another reports a deck or engine-room observation to the officer responsible for that department. A dredge operator focuses on the excavation plant. A sailor or marine oiler works in a vessel crew, but deck and engine billets are distinct. A job title alone does not tell you whether the opening is aboard a vessel, which watch you will join or what credential it requires.",
+    "roleA": {
+      "badgeTitle": "Dredge Operator",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Dredger, dredge plant operator",
+      "keywords": "Cutterhead, suction boom, pump, depth gauge, excavation position"
+    },
+    "roleB": {
+      "badgeTitle": "Sailor or Marine Oiler",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Deckhand, ordinary seafarer, oiler",
+      "keywords": "Deck watch, mooring line, engine room, lubrication, crew handoff"
+    },
+    "interviewBoundaryTitle": "Ask which work belongs to the billet",
+    "interviewBoundaryQuestions": [
+      "Who records excavation depth and who reviews the work against the survey?",
+      "Is the opening in the deck or engine department, and which credential or endorsement applies to this vessel and route?"
+    ],
+    "riasecBoundaryNote": "RCI shows the three highest dimensions in FermatMind's six-axis occupational vectors. O*NET separately uses the shorter RC code for each occupation. Interest suggests work to explore; it does not establish competence or eligibility."
+  },
+  "topology": {
+    "title": "Three work streams on a dredging vessel",
+    "summary": "Excavation, deck and engine-room records describe different work. The assigned officer or project contact reviews each record under the vessel's own procedure.",
+    "ariaLabel": "Dredge excavation and vessel crew steps connected by a shift handoff",
+    "leftZoneTitle": "Dredge work",
+    "leftSteps": [
+      {
+        "title": "Read the assignment",
+        "detail": "Identify the excavation area, reference information and the condition of the assigned plant."
+      },
+      {
+        "title": "Monitor removal",
+        "detail": "Use trained controls for the dredge plant and record the position, depth or operational status that the project requires."
+      },
+      {
+        "title": "Hand over observations",
+        "detail": "Pass the work record and unresolved discrepancy to the designated project contact. A reading is not automatic survey acceptance."
+      }
+    ],
+    "centerZoneTitle": "Shared vessel record",
+    "upperBridge": {
+      "title": "Excavation status",
+      "line1": "Work location, depth and plant status",
+      "line2": "Unresolved observation for project review"
+    },
+    "lowerBridge": {
+      "title": "Vessel status",
+      "line1": "Deck or engine-room observation",
+      "line2": "Department contact and next watch"
+    },
+    "rightZoneTitle": "Deck or engine department",
+    "rightSteps": [
+      {
+        "title": "Identify the billet",
+        "detail": "A deck assignment and an engine assignment have different tasks, supervision and qualifications. Check the actual watch and vessel."
+      },
+      {
+        "title": "Perform assigned work",
+        "detail": "A deck worker may assist with lines or watch duties; an engine worker may support lubrication and machinery upkeep under the appropriate officer."
+      },
+      {
+        "title": "Report the observation",
+        "detail": "Record the relevant location and status, and pass the question to the officer responsible for that department."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare excavation work with vessel crew duties",
+    "summary": "The combined federal occupation covers both sailors and marine oilers. Read the actual billet before assuming that any one worker performs every task in the category.",
+    "roleAColumn": "Dredge operator",
+    "roleBColumn": "Sailor or marine oiler",
+    "expandButtonLabel": "Show 4 more rows",
+    "collapseButtonLabel": "Hide 4 rows",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Work product",
+        "roleA": "An excavation record can describe the assigned position, work status and a depth reading that needs project review.",
+        "roleB": "A deck handoff can describe a line or watch assignment. An engine handoff can record a machinery observation for the responsible engineer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Equipment",
+        "roleA": "A suction dredge may use a cutterhead, suction boom, hydraulic pump, depth gauge and pipeline. Dredge plant types differ.",
+        "roleB": "Deck work can involve mooring lines, winches and vessel gear. Engine work can involve lubrication equipment, bearings and machinery records. Confirm the billet.",
+        "defaultVisible": true
+      },
+      {
+        "id": "context",
+        "dimension": "Workplace",
+        "roleA": "Dredge jobs include construction and mining employers. A waterway or port project can involve machinery, noise, weather, water access and a changing project window. Ask the employer about travel, boarding and paid time between projects.",
+        "roleB": "Vessel operators can work in freight, passenger, ferry or tugboat services. A deck assignment can involve outdoor work and watches, while an engine billet can involve machinery upkeep, heat and noise. BLS notes schedules may involve long periods away; ask about this vessel’s rotation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "Shift handoff",
+        "roleA": "Give the next crew the work location, datum, plant status and the review contact for an unresolved depth reading.",
+        "roleB": "Give the receiving watch the status of its assigned deck or engine work and the officer who needs to review a question. Do not turn a note into permission to restart equipment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Authority",
+        "roleA": "The operator's work record contributes to project review. A project permit and survey acceptance are controlled by the responsible project personnel.",
+        "roleB": "A crew member works under the vessel's assigned supervision. A deck rating does not automatically establish engine-department qualification or vessel command.",
+        "defaultVisible": false
+      },
+      {
+        "id": "credential",
+        "dimension": "Credentials",
+        "roleA": "The actual dredge, vessel, duty and route determine which training and credentials need review. Do not assume every dredge assignment has the same mariner requirement.",
+        "roleB": "Coast Guard NMC publishes separate deck and engine rating checklists. Entry-level ordinary seafarer and wiper are distinct from a QMED oiler rating.",
+        "defaultVisible": false
+      },
+      {
+        "id": "schedule",
+        "dimension": "Schedule and time away",
+        "roleA": "Ask about boarding, shift duration, project gaps, lodging and weather delays. A position on a dredge may have different access and rotations from a land-based excavation job.",
+        "roleB": "Ask the vessel operator about watch rotation, voyage length, time away and the division of paid work and leave. Those terms cannot be inferred from a national occupation median.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Changing roles",
+        "roleA": "O*NET places dredge operators in Job Zone 1–2, covering very little to some preparation. Ask which plant a new worker will learn, who supervises and what the employer assesses before independent control. Vessel familiarity alone does not establish a deck or engine credential.",
+        "roleB": "BLS states that entry-level sailors and marine oilers have no educational requirement. A specific vessel and billet can still require credentials and training. The Coast Guard lists ordinary seafarer and wiper as distinct entry-level ratings; QMED oiler follows a separate qualified-rating route. Ask the employer for its actual training path.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One vessel, two unresolved records",
+    "summary": "This simulated handoff separates a dredge production question from a machinery observation. Both remain open until the authorized person reviews them.",
+    "triggerLabel": "Shift handoff: ",
+    "triggerBody": "In this practice scenario, the dredge lead has a time entry without an explanation. An engine-room crew member has two oil quantities that have not been checked against their source. The designated engineer reviews the time record, and the chief engineer reviews the oil readings.",
+    "triggerCaveat": "The numbers and roles are editorial practice. The actual vessel's log, chain of command and operating instructions govern real work.",
+    "rows": [
+      {
+        "stage": "Excavation record",
+        "roleLabel": "Dredge lead",
+        "tone": "roleA",
+        "verifiedFacts": "The shift has entries for effective, noneffective and lost time plus an unclassified block.",
+        "openGaps": "The cause and correct classification of the remaining time are unknown.",
+        "actionAndApproval": "Send the breakdown to the designated engineer and ask for source verification. Do not invent a cause merely to fill the blank."
+      },
+      {
+        "stage": "Engine observation",
+        "roleLabel": "Engine-room crew member",
+        "tone": "roleB",
+        "verifiedFacts": "The practice card has separate figures for fuel oil and lube oil.",
+        "openGaps": "Neither quantity has been verified against its source.",
+        "actionAndApproval": "Report the quantities separately to the chief engineer and identify the missing verification. Do not combine them or treat a calculation as approval."
+      },
+      {
+        "stage": "Review and close",
+        "roleLabel": "Designated officers",
+        "tone": "roleB",
+        "verifiedFacts": "Two separate questions have named reviewers.",
+        "openGaps": "Actual logs, readings and authorized operating decisions are outside the exercise.",
+        "actionAndApproval": "The designated engineer and chief engineer review the source records. Under this practice plan, the authorized record owner closes each entry only after its reviewer confirms it; unresolved items stay open for the next watch."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What the next watch needs",
+    "recoveryAcceptanceCriteria": "Both records identify their source, unit and reviewer. The unexplained time remains unclassified until the designated engineer resolves it, and each oil amount remains unverified until the chief engineer confirms its source. If either review is missing, the authorized record owner keeps that entry open. A completed paper record does not authorize machinery operation.",
+    "defenseLayerNote": "An excavation time record and an engine-room consumption record have different owners and purposes. Closing one does not establish that the other is correct."
+  },
+  "payAndCerts": {
+    "title": "Pay and credentials for the actual billet",
+    "summary": "The sailor and marine-oiler wage data are combined. The qualification route still depends on department, vessel and duties.",
+    "salaryHeading": "May 2025 national employee wages",
+    "salaryBody": "National annual wages overlap substantially across these two occupation groups. In U.S. dollars per year, the 10th, 25th, median, 75th and 90th percentile estimates were $41,080, $46,430, $49,640, $62,070 and $74,140 for dredge operators, and $34,560, $41,430, $51,520, $67,590 and $83,620 for the combined sailors and marine oilers occupation. The medians differ by $1,880 per year; this compares groups and does not predict a worker's change in pay. The second distribution does not give separate sailor and oiler medians. May 2025 OEWS covers wage and salary workers, excludes self-employment, and measures straight-time gross pay. Overtime premiums, shift differentials, nonproduction bonuses and employer benefit costs are excluded; commissions and production bonuses may be included.\n\nAn actual vessel offer may specify a base rate, scheduled paid hours, watch arrangement and allowances. Ask whether travel, lodging, time between voyages and weather delays are paid. A dredge project window can affect its crew's schedule differently from a vessel voyage or watch rotation. Compare guaranteed amounts and uncertain amounts on separate lines. A national annual estimate cannot tell you which of those terms a particular employer offers.\n\nCompare a paid training opportunity with a self-funded course over the same first 60 months using actual written terms. Add expected take-home wages, including paid training, and subtract personal tuition, medical, credential, travel and financing costs. Show assumptions about paid hours, taxes, project gaps and time away. Keep benefits separate and do not count training wages twice. A Coast Guard checklist identifies entry-level ratings and associated requirements, but it does not guarantee a place in a program or a job on a particular vessel.",
+    "certs": [
+      {
+        "name": "Deck and engine ratings",
+        "officialScope": "The Coast Guard National Maritime Center distinguishes deck ratings from engine ratings. Its list identifies ordinary seafarer as entry-level deck work, wiper as entry-level engine work and QMED oiler as a qualified engine-department rating.",
+        "workplaceBoundary": "A deck billet and an engine billet have different duties and requirements. The vessel, voyage and endorsement sought determine the appropriate checklist.",
+        "verificationTips": "Read the relevant current NMC checklist and ask the employer which billet and endorsement the opening requires.",
+        "officialLinks": [
+          {
+            "label": "Coast Guard NMC checklists",
+            "href": "https://www.dco.uscg.mil/nmc/checklist/"
+          }
+        ]
+      },
+      {
+        "name": "National entry-level rating",
+        "officialScope": "The NMC entry-level ratings checklist identifies seafarer, wiper and steward's department ratings and lists the associated application conditions.",
+        "workplaceBoundary": "The entry-level checklist says no sea service is required for those entry-level endorsements. That statement does not automatically apply to QMED oiler or every dredge job.",
+        "verificationTips": "Check age, medical, drug testing and other requirements on the current checklist for the exact application.",
+        "officialLinks": [
+          {
+            "label": "NMC entry-level ratings checklist",
+            "href": "https://www.dco.uscg.mil/Portals/9/NMC/pdfs/checklists/mcp_fm_nmc5_56_web.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Dredging project permissions",
+        "officialScope": "State agencies address project activities in waters under their jurisdiction. New York DEC and California Water Boards describe their respective waterwork review processes.",
+        "workplaceBoundary": "A project permit is held and administered for an activity. It does not establish an individual's mariner rating or the credentials needed on a particular vessel.",
+        "verificationTips": "Ask who holds the project permit and how approved limits are communicated to the crew.",
+        "officialLinks": [
+          {
+            "label": "New York DEC Protection of Waters",
+            "href": "https://dec.ny.gov/regulatory/permits-licenses/waterways-coastlines-wetlands/protection-of-waters-program"
+          },
+          {
+            "label": "California Waters and Wetlands Permitting",
+            "href": "https://www.waterboards.ca.gov/water_issues/programs/cwa401/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check the vessel, the department and the route",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Billet",
+        "question": "Is this job primarily excavation, deck work or engine-room support, and who supervises the watch?"
+      },
+      {
+        "label": "Credential",
+        "question": "Which NMC checklist and endorsement apply to this vessel and assignment, and what training does the employer provide?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Try the records and examine the conditions",
+    "summary": "Record one skill you want to practice and one work condition you need to investigate. The two decisions are independent.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "datum",
+        "track": "roleA",
+        "label": "Read an excavation observation",
+        "summary": "On paper, find the time, work location, unit and depth reference in a practice record. Identify the person who reviews a discrepancy.",
+        "interviewQuestions": [
+          "Who checks a depth observation against the project survey?"
+        ]
+      },
+      {
+        "id": "department",
+        "track": "roleB",
+        "label": "Recognize the department",
+        "summary": "Separate deck observations from engine-room observations. For each, name the officer or designated contact who receives the handoff.",
+        "interviewQuestions": [
+          "Which officer receives an unresolved observation on this vessel?"
+        ]
+      },
+      {
+        "id": "units",
+        "track": "roleB",
+        "label": "Keep record fields distinct",
+        "summary": "Compare the vessel form's separate time and consumption fields. Record units and unknown entries without inventing their cause.",
+        "interviewQuestions": [
+          "How are corrections to a shift record communicated to the next watch?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "access",
+        "track": "roleA",
+        "label": "Water-side access and weather",
+        "summary": "Ask how crews reach the work area, how shifts change and what happens when weather stops access.",
+        "interviewQuestions": [
+          "How does the employer handle paid hours when the dredge cannot operate?"
+        ]
+      },
+      {
+        "id": "environment",
+        "track": "roleB",
+        "label": "Deck or engine environment",
+        "summary": "Ask about outdoor deck work, machinery spaces, heat, noise and the protective equipment for the actual billet.",
+        "interviewQuestions": [
+          "Which department and physical spaces are assigned to this opening?"
+        ]
+      },
+      {
+        "id": "rotation",
+        "track": "roleB",
+        "label": "Watches and time away",
+        "summary": "Ask for the expected rotation, travel and leave arrangement. Compare the real schedule with your responsibilities at home.",
+        "interviewQuestions": [
+          "How long is a typical assignment and when does the next watch take over?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which vessel and billet does this offer cover?"
+    ],
+    "crossTrackNote": "A vessel can contain all three work streams. An interest in one does not imply the same credentials or responsibilities in the others.",
+    "offlinePrintHint": "Keep one question about the task and one about the schedule for your next employer conversation."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use the tool that fits your current decision.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore interest in hands-on and structured work.",
+        "purposeHint": "Use it to describe the activities you want to try.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, style and conditions.",
+        "purposeHint": "Use it when rotation and setting matter to you.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare careers",
+        "meta": "Two careers",
+        "tone": "neutral",
+        "title": "Compare another job",
+        "description": "Place another maritime or equipment occupation beside one of these roles.",
+        "purposeHint": "Use it when a related job is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare questions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Keep your vessel questions",
+        "description": "Record questions about the billet, credential and watch.",
+        "purposeHint": "Use it before contacting an employer or training program.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Dredge Operators",
+        "href": "/en/career/jobs/dredge-operators"
+      },
+      {
+        "label": "Sailors and Marine Oilers",
+        "href": "/en/career/jobs/sailors-and-marine-oilers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare a dredge offer with a deck or engine offer?",
+      "answer": "Separate base rate and guaranteed paid hours from overtime, watch premiums, allowances and bonuses. Ask which equipment, department responsibilities, training or endorsements enter the employer's grade or progression decisions. Check that an entry job teaches the core work you want, whether dredge controls, assigned deck work or engine support, and ask how repetitive support moves toward those tasks. Compare offers at a similar level over the same period, annualizing guaranteed hours and listing variable pay, unpaid gaps, travel and benefits separately."
+    },
+    {
+      "id": "combined",
+      "question": "Are sailors and marine oilers the same job?",
+      "answer": "No. The wage classification combines deck and engine work, but a deck billet and an engine billet have distinct duties and requirements. Ask the employer which department the opening belongs to and which officer supervises it."
+    },
+    {
+      "id": "license",
+      "question": "Does an entry-level mariner rating make me an oiler?",
+      "answer": "Not by itself. The NMC checklist lists seafarer and wiper as entry-level ratings, while QMED oiler is an engine-department rating with its own requirements. Use the current checklist for the actual endorsement, vessel and voyage."
+    },
+    {
+      "id": "dredge",
+      "question": "Does every dredge operator need the same mariner credential?",
+      "answer": "The cited sources do not establish one universal credential for every dredge assignment. Identify the plant, vessel, duties and route, then ask the employer and the Coast Guard which requirements apply. A state project permit does not settle an individual mariner credential."
+    },
+    {
+      "id": "conditions",
+      "question": "Which conditions matter before accepting an offer?",
+      "answer": "Ask for the actual watch, shift, travel and time-away arrangements. A deck assignment can mean outdoor work; an engine billet can mean machinery-space heat and noise. A dredge role may have project-specific water access and equipment exposure. Confirm the protective equipment and paid time for delays."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A spreadsheet can organize a shift's time entries or oil readings, and a digital checklist can flag a missing field. A person must still verify the source, units and vessel instructions. A generated summary does not approve a record or authorize machinery operation. The cited sources do not establish an AI replacement rate or adoption trend."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build a paper vessel-work portfolio",
+    "summary": "Choose a track. The public materials support paper analysis only. The exercises do not confer a credential or authorize work aboard a vessel.",
+    "tracks": [
+      {
+        "id": "dredge",
+        "title": "Dredge track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the O*NET task list to make a table of cutterhead, suction boom, hydraulic pump and depth gauge. Record the control action actually described beside each and identify any unstated connection as unknown."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read USACE ENG Form 3735A, page 1. Make a blank index of its work-location, time and fuel fields. Offline fields: dredge name, exact work location, effective time, noneffective time, lost time, fuel oil and lube oil. Check that no field is presented as a filled shift record."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compare New York DEC and California Water Board project-permitting pages. Summarize each agency's activity and jurisdiction. Offline note: NY DEC describes excavation or fill in navigable waters; California addresses a proposed discharge of dredged or fill material into state waters. Mark actual project approval as unknown."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the USACE Dredging Quality Management specification page to identify a project record, contractor reporting and review contact. Offline note: the page describes position and operational status, with reporting varying by plant and contract. Name a question that the public page cannot resolve for an individual vessel."
+          }
+        ]
+      },
+      {
+        "id": "crew",
+        "title": "Deck or engine track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use O*NET's sailors and marine oilers tasks to make two columns for deck and engine work. Cite each source task and mark a task that needs a specific billet or employer to clarify."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the NMC checklist descriptions and make a rating map for entry-level seafarer, wiper and QMED oiler. Identify the department of each and write one application requirement to verify on its specific checklist."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use ENG Form 3735A to create a blank record index separating time categories from fuel and lube oil. The offline field names are available in the dredge exercise source note. Ask another reader to identify the unit required for each blank."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Compare the entry-level and QMED checklists. Write a one-page question list for an employer: intended vessel, billet, endorsement, training and the documents needed to verify eligibility. Do not present the checklist as a credential already earned."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupation tasks and preparation",
+      "links": [
+        {
+          "label": "O*NET Dredge Operators",
+          "href": "https://www.onetonline.org/link/summary/53-7031.00"
+        },
+        {
+          "label": "O*NET Sailors and Marine Oilers",
+          "href": "https://www.onetonline.org/link/summary/53-5011.00"
+        },
+        {
+          "label": "Coast Guard National Maritime Center checklists",
+          "href": "https://www.dco.uscg.mil/nmc/checklist/"
+        },
+        {
+          "label": "BLS Water Transportation Workers",
+          "href": "https://www.bls.gov/ooh/transportation-and-material-moving/water-transportation-occupations.htm"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 national employee wages",
+      "links": [
+        {
+          "label": "Dredge wages",
+          "href": "https://www.onetonline.org/link/localwages/53-7031.00"
+        },
+        {
+          "label": "Sailor and marine-oiler wages",
+          "href": "https://www.onetonline.org/link/localwages/53-5011.00"
+        },
+        {
+          "label": "OEWS methods, page 4",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Vessel and project authority",
+      "links": [
+        {
+          "label": "Coast Guard entry-level checklist",
+          "href": "https://www.dco.uscg.mil/Portals/9/NMC/pdfs/checklists/mcp_fm_nmc5_56_web.pdf"
+        },
+        {
+          "label": "New York DEC Protection of Waters",
+          "href": "https://dec.ny.gov/regulatory/permits-licenses/waterways-coastlines-wetlands/protection-of-waters-program"
+        },
+        {
+          "label": "California Water Boards",
+          "href": "https://www.waterboards.ca.gov/water_issues/programs/cwa401/"
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Dredge shift record",
+      "links": [
+        {
+          "label": "USACE ENG Form 3735A, March 2025, page 1",
+          "href": "https://www.publications.usace.army.mil/Portals/76/Eng_Form_3735A_2025MAR%20-%20Final.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Vessel portfolio references",
+      "requiresPlugin": "thirtyDay",
+      "links": [
+        {
+          "label": "USACE Dredging Quality Management specifications",
+          "href": "https://dqm.usace.army.mil/requirements/specifications"
+        },
+        {
+          "label": "Coast Guard QMED checklist",
+          "href": "https://www.dco.uscg.mil/Portals/9/NMC/pdfs/checklists/mcp_fm_nmc5_55_web.pdf"
+        }
+      ]
+    }
+  ],
+  "desktopExercise": {
+    "sectionTitle": "Read a dredge vessel shift report",
+    "summary": "Choose a track and work on paper for five minutes. Figures and roles are practice inputs.",
+    "publicLinksHeading": "Public form: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "USACE ENG Form 3735A, March 2025, page 1",
+        "href": "https://www.publications.usace.army.mil/Portals/76/Eng_Form_3735A_2025MAR%20-%20Final.pdf#page=1",
+        "note": "The form has separate time and oil fields; it is blank."
+      }
+    ],
+    "factSummaryHeading": "Offline practice card: ",
+    "factSummarySegments": [
+      {
+        "text": "USACE ENG Form 3735A records the dredge, date and exact work location. Its time table distinguishes effective time, noneffective time and lost time. Its miscellaneous data separately asks for fuel oil and lube oil consumed. The form does not give this exercise’s filled values."
+      },
+      {
+        "text": "Practice 24-hour report: effective time 11 hours, noneffective time 3 hours, lost time 2 hours and unclassified time 8 hours. Practice fuel oil consumed is 720 gallons and lube oil consumed is 60 gallons. The reason for the unclassified time and the accuracy of both oil quantities are unknown. In this exercise the dredge lead sends the time breakdown for engineer review. An engine-room crew member sends oil readings to the chief engineer. Only the designated engineer approves the final record; the practice card does not authorize any machinery operation."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Check the dredge time",
+      "instruction": "Add all four time categories. State whether they cover the day and identify which entry needs explanation. Send a concise note to the engineer without classifying the unknown hours."
+    },
+    "taskB": {
+      "title": "Track B: Check the engine handoff",
+      "instruction": "Keep fuel oil and lube oil as separate quantities. Report their difference, name the reviewer, and identify what must be verified before the final record is approved."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common items and both items for that track.",
+    "rubricItems": [
+      "Common: Identify the 24-hour period and state that the form distinguishes fuel oil from lube oil.",
+      "Common: Identify unclassified time and the unverified oil quantities as unknown, without inventing a cause.",
+      "Track A: Add 11, 3, 2 and 8 to obtain 24 hours and keep the eight hours unclassified.",
+      "Track A: Send the time breakdown from the dredge lead to the designated engineer for review.",
+      "Track B: Report 720 gallons of fuel oil and 60 gallons of lube oil, a difference of 660 gallons.",
+      "Track B: Send the readings to the chief engineer and request verification before final record approval."
+    ],
+    "sampleAnswerALabel": "Dredge sample: ",
+    "sampleAnswerA": "For the 24-hour practice period, effective 11 hours, noneffective 3, lost 2 and unclassified 8 add to 24 hours. Dredge lead to the designated engineer: please review the breakdown and determine how the eight hours should be classified from the actual record. Do not guess the reason. The form keeps fuel oil and lube oil in separate fields, and both practice quantities remain unverified. The time total covers the day but does not prove that every entry is accurate or approved.",
+    "sampleAnswerBLabel": "Engine sample: ",
+    "sampleAnswerB": "For the 24-hour practice period, fuel oil is 720 gallons and lube oil is 60 gallons, a difference of 660 gallons. Engine-room crew to the chief engineer: please verify both readings and their source. The designated engineer approves the final record after review. The form has separate fields for the two oils, so do not combine them as one consumption entry. Eight hours remain unclassified and no cause has been established. A complete total on a practice card does not establish that the reported oil quantities are accurate."
+  }
+}

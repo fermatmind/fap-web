@@ -1,0 +1,622 @@
+{
+  "pairId": "sales-managers-vs-sales-representatives-wholesale-and-manufacturing-except-technical-and-scientific-products",
+  "locale": "en",
+  "title": "Sales Managers vs. Wholesale and Manufacturing Sales Representatives: Who Owns the Quote and Who Owns the Forecast?",
+  "description": "Compare owning individual wholesale accounts with managing a sales team’s forecast. Explore pay, deal approvals and a five-minute quote decision.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A repeat customer wants a lower price just before the sales forecast closes. The buyer has asked for the change, but the price exception is still awaiting approval and there is no accepted order. The sales representative owns the buyer conversation and the quote record. The sales manager owns how that opportunity is represented alongside other deals in the team’s forecast. These roles can share CRM data while answering to different audiences. One has to make the next trustworthy promise to the buyer. The other has to explain whether the team can meet its targets without relying on that promise. This page compares sales managers with the wholesale and manufacturing representative occupation for nontechnical and nonscientific products. Think packaging, office goods or other tangible products sold to organizations, where a specification may matter but specialist technical selling is a separate occupational category.",
+    "roleA": {
+      "badgeTitle": "Sales Managers",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Sales manager, sales director, regional sales manager",
+      "keywords": "Territory coverage, team forecast, coaching, commercial review"
+    },
+    "roleB": {
+      "badgeTitle": "Wholesale and Manufacturing Sales Representatives",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Outside sales representative, account representative, sales representative",
+      "keywords": "Buyer discovery, SKU pricing, quote revisions, purchase orders"
+    },
+    "interviewBoundaryTitle": "Find out what you would own",
+    "interviewBoundaryQuestions": [
+      "Who owns the forecast call, account assignments and coaching when a deal that looked likely moves out of the month?",
+      "Who would own the buyer call, quote revisions and follow-up if a customer asked for a price outside the normal range?"
+    ],
+    "riasecBoundaryNote": "The Holland codes describe possible interests. They tell you which activities you may want to explore. Work samples, training and employer requirements establish readiness and eligibility."
+  },
+  "topology": {
+    "title": "How a buyer request becomes a forecast input",
+    "summary": "The representative earns buyer evidence and builds a reliable quote. The manager turns many opportunity records into a usable team forecast, with exceptions and next steps visible.",
+    "ariaLabel": "Sales Managers and Wholesale and Manufacturing Sales Representatives handoff diagram",
+    "leftZoneTitle": "Sales Managers",
+    "leftSteps": [
+      {
+        "title": "Read the territory",
+        "detail": "Look at portfolio coverage, period goals and the evidence behind large opportunities. Identify which accounts need direct coaching or help."
+      },
+      {
+        "title": "Review risk and resources",
+        "detail": "Check the buyer’s evidence, pricing authority and the reliability of the close date. Decide how to present upside and gaps for the team’s forecast."
+      },
+      {
+        "title": "Publish an internal forecast",
+        "detail": "Document category decisions, what could change the outcome and who owns follow-up. Use the forecast to assign team attention and revisit it when evidence changes."
+      }
+    ],
+    "centerZoneTitle": "Shared opportunity record",
+    "upperBridge": {
+      "title": "Direction to rep",
+      "line1": "Identify which evidence or approval the opportunity still needs.",
+      "line2": "Name the owner, next review point and condition for changing forecast treatment."
+    },
+    "lowerBridge": {
+      "title": "Evidence to manager",
+      "line1": "Supply the buyer’s dated request, approved terms, quote version and any order record.",
+      "line2": "Distinguish what the buyer asked for, what the company approved and what has closed."
+    },
+    "rightZoneTitle": "Wholesale and Manufacturing Sales Representatives",
+    "rightSteps": [
+      {
+        "title": "Understand what the buyer needs",
+        "detail": "Confirm SKU, quantity, delivery needs and the person authorized to order. Keep evidence attached to the right opportunity."
+      },
+      {
+        "title": "Build and review the quote",
+        "detail": "Separate the terms already approved from any requested change. Route exceptions to the role authorized to review them before offering changed terms."
+      },
+      {
+        "title": "Update the account record",
+        "detail": "Document the current quote, buyer’s next step, likely timing and order evidence. Hand an open deal back to the manager without marking it closed early."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What each job owns past the team meeting",
+    "summary": "Both jobs deal with buyers, pressure and targets. Compare who owns the next clean document, who has decision rights and which outcome can change their grade.",
+    "roleAColumn": "Sales Managers",
+    "roleBColumn": "Wholesale and Manufacturing Sales Representatives",
+    "expandButtonLabel": "Show Correction burden, Employers and business cycle, What carries into another role",
+    "collapseButtonLabel": "Hide additional work dimensions",
+    "rows": [
+      {
+        "id": "dimension-0",
+        "dimension": "Primary deliverable",
+        "roleA": "A team or territory forecast, account and coaching priorities, and a record of the decisions behind the number. A useful version explains what changed since the last review, including deals that threatened the target.",
+        "roleB": "An accurate, current quote and buyer record, including product, quantity, delivery and payment terms within delegated limits. A useful account entry shows the customer’s response and a realistic next step.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-1",
+        "dimension": "Decision ownership",
+        "roleA": "Own the forecast presentation and team follow-up. Recommend or approve specific concessions if your delegated policy allows them. A finance, pricing or order owner can separately control booking or exceptions.",
+        "roleB": "Own the buyer approach, product and quote follow-up. Escalate any request outside your authorized terms. Provide the buyer or order evidence requested by the assigned reviewer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "First-line tools",
+        "roleA": "CRM pipeline by stage, forecast categories such as Commit or Closed, a territory plan, quota attainment and review notes. Salesforce Trailhead illustrates why forecast amounts can differ from individual opportunity records.",
+        "roleB": "CRM opportunity, catalog and SKU, price book, quote or CPQ record, approval history and purchase order. Several quote versions can belong to one opportunity, so a buyer reply needs to point to the right one.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Work setting and personal cost",
+        "roleA": "Manufacturers, wholesalers and other sectors hire sales managers. The job can bring team performance discussions, deadline pressure and accountability for a rollup that depends on other people. Ask whether quarter-end work extends into evenings or weekends.",
+        "roleB": "The rep may work inside or travel to accounts depending on the territory. Prospecting, rejection and detailed follow-up are part of keeping an account active. A relationship can be steady while variable pay fluctuates with when orders qualify.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Entry and evidence",
+        "roleA": "BLS describes related sales experience as central to entering management and reports a bachelor’s degree as typical. Bring a coaching example and a forecast explanation showing how decisions changed after new evidence.",
+        "roleB": "For nontechnical products, BLS reports that a high school diploma is typically sufficient for entry. Employer knowledge and training vary. Bring a clear quote comparison or a buyer follow-up with complete dates and next steps.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Correction burden",
+        "roleA": "A flawed rule for Commit can inflate an entire regional forecast. The fix involves tracing a rollup, agreeing on evidence thresholds and explaining changed expectations across the team.",
+        "roleB": "A quote may contain a wrong SKU or old price. The rep has to locate the active version, preserve the rejected or replaced terms and make sure supporting order records point to the approved version.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Employers and business cycle",
+        "roleA": "Compare distributor, manufacturer and multi-sector management postings. The team may serve a seasonal market or work toward monthly and quarterly financial reviews. Ask about staffing and quota changes between periods.",
+        "roleB": "Compare distribution, factory-direct sales and inside account support. A territory with renewals and repeat orders asks for different prospecting and travel than one that starts with an empty account list.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "What carries into another role",
+        "roleA": "Account experience can make coaching specific. Management also requires balancing competing territories, reading a forecast prepared by others and showing how you handle decisions you cannot delegate.",
+        "roleB": "A former manager can return to owned accounts. The work shifts back to responding directly to buyers, identifying missing buying evidence and keeping multiple quotes precise through negotiation and order handoff.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The discount that reached the forecast before approval",
+    "summary": "A distributor account has a current approved quote. Its buyer sends a request for a revised unit price. The team’s forecast review starts before the requested terms are accepted internally.",
+    "triggerLabel": "Order and quote status: ",
+    "triggerBody": "The current quote supports a real opportunity. The buyer wants a lower price and has sent no accepted order. The team has a stated rule about the evidence it needs for committing the opportunity.",
+    "triggerCaveat": "The review roles below belong to the demonstration sales team. Employers set the actual authority to approve terms, communicate with buyers and accept orders.",
+    "rows": [
+      {
+        "stage": "Prepare the buyer record",
+        "roleLabel": "Wholesale and Manufacturing Sales Representatives",
+        "tone": "roleB",
+        "verifiedFacts": "The representative can tie the request to the customer, SKU, quantity and existing approved quote. The ask remains visible as a separate proposed revision.",
+        "openGaps": "The rep is missing price exception approval and a confirmed order on terms accepted by the business.",
+        "actionAndApproval": "The representative records a draft revision and links the buyer request. The pricing approver must approve terms before the representative can use the new price in a buyer-facing quote."
+      },
+      {
+        "stage": "Review the forecast",
+        "roleLabel": "Sales Managers",
+        "tone": "roleA",
+        "verifiedFacts": "There is a current opportunity with a named blocker. The draft quote has a value, while the existing quote remains the authorized document.",
+        "openGaps": "An accepted order is missing and the new terms are unresolved. The opportunity does not meet this team’s stated rule for Commit.",
+        "actionAndApproval": "The sales manager controls the category for the internal forecast and assigns follow-up. The order owner verifies accepted order evidence separately before a booked outcome enters the company record."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What allows the next status",
+    "recoveryAcceptanceCriteria": "Keep the approved quote, requested change and authorization history separately identifiable. A new quote goes into use only with pricing permission. The opportunity can move when the forecast owner sees the evidence required by the team. Booking still depends on order acceptance.",
+    "defenseLayerNote": "Quote, forecast and booked order describe distinct evidence. A category can change before a deal closes and an accepted quote does not by itself establish when revenue is recognized."
+  },
+  "payAndCerts": {
+    "title": "What published pay and written plans cover",
+    "summary": "BLS provides two matching occupations. A commission-bearing wage estimate is different from the guaranteed paycheck you should use to evaluate a job change.",
+    "salaryHeading": "National pay and your five-year cash flow",
+    "salaryBody": "The May 2025 U.S. nontechnical wholesale representative P90 of $137,550 exceeds the Sales Managers P25 of $100,360 but remains below the Sales Managers median of $148,270. National BLS OEWS annual P10, P25, P50, P75 and P90 are $73,170, $100,360, $148,270, $207,340 and $290,540 for Sales Managers (11-2022). For Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products (41-4012), they are $39,090, $50,470, $72,080, $99,640 and $137,550. Both are exact national occupation categories for this comparison, measured in annual U.S. dollars and covering employee gross straight-time wages. OEWS includes sales commissions and production bonuses and excludes draws, overtime premiums, shift differentials, nonproduction bonuses and benefits. The $76,190 median difference describes these national groups. It gives no observed pay increase for one person moving into management.\n\nBLS describes sales compensation plans that mix salaries with commissions or bonuses. A manager’s written plan can tie variable pay to a team, district or company target. A representative’s can tie it to sales credited to the rep or shared with a team. A draw can be an advance on commissions or have an agreed floor depending on the plan. Check when sales are counted, how returns or split accounts affect credit, what happens during ramp and which amounts can be reconciled. An advertised target commission and a guaranteed base belong on different lines. Clarify whether the manager owns a full team or sells as an individual with a manager title before using the higher national reference.\n\nWrite five-year cash-flow scenarios for the same city and start date. Include living-cost differences, any net tuition and debt, paid ramp, time off the payroll and commuting or vehicle costs. Count recurring base pay and documented guarantees first. Then model a year below quota, a year on target, job or territory changes and the time it takes a deal to qualify for payment. Include commission timing, paid training and benefit start dates. A rep opening with paid training and earlier earnings can reduce borrowing, while a later management move usually depends on assignments and documented performance over time. Keep possible promotion earnings outside the guaranteed scenario.",
+    "certs": [
+      {
+        "name": "New York commission salesperson agreements",
+        "officialScope": "New York DOL describes the written, signed agreement for covered commission sales employees, whose principal duties include sales. The FAQ excludes primarily supervisory, managerial, executive or administrative work from this definition.",
+        "workplaceBoundary": "A New York employee in a covered commissioned rep role should see how salary, drawing accounts and commissions are calculated and when they are paid. A manager’s title alone does not establish which definition fits.",
+        "verificationTips": "Review the written pay agreement and the job’s principal duties. Use the official FAQ to see the elements the agreement should cover.",
+        "officialLinks": [
+          {
+            "label": "New York Department of Labor commission sales FAQ",
+            "href": "https://dol.ny.gov/system/files/documents/2021/03/microsoft-word-commissions-faq.doc.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "name": "California commission terms",
+        "officialScope": "California’s chaptered text for Labor Code §2751 requires a written calculation and payment method for covered commission employment performed in California. It also addresses providing a signed copy and identifies exclusions from the section’s commission definition.",
+        "workplaceBoundary": "For a California-facing employment offer where the work is performed in California and covered commissions are promised, request the agreement and calculation rule. Certain bonuses or temporary positive incentives may be treated differently under the statute.",
+        "verificationTips": "Read the state text and DLSE manual before treating a variable payment by its label. Ask the employer to identify the actual rule and payment conditions.",
+        "officialLinks": [
+          {
+            "label": "California statute text in chaptered AB 2675",
+            "href": "https://www.leginfo.ca.gov/pub/11-12/bill/asm/ab_2651-2700/ab_2675_bill_20120930_chaptered.html"
+          },
+          {
+            "label": "California DLSE Enforcement Policies and Interpretations Manual",
+            "href": "https://www.dir.ca.gov/dlse/dlsemanual/dlse_enfcmanual.pdf#page=149"
+          }
+        ]
+      },
+      {
+        "name": "Vendor training and deal authority",
+        "officialScope": "Salesforce Trailhead teaches quote and forecast workflows. Completing a training unit documents software practice.",
+        "workplaceBoundary": "A badge may help an employer assess familiarity but commercial authority comes from company approval rules. The person who can create a revision may differ from the person who can authorize a discount or accept an order.",
+        "verificationTips": "Request access expectations and the written pricing or approval matrix before assuming that a software task carries authority over the buyer’s terms.",
+        "officialLinks": [
+          {
+            "label": "Salesforce Trailhead, Understanding Quotes",
+            "href": "https://trailhead.salesforce.com/content/learn/modules/sf_cpq/sf_cpq_learn_quotes"
+          },
+          {
+            "label": "Salesforce Trailhead, Review Forecasts Setup",
+            "href": "https://trailhead.salesforce.com/content/learn/modules/revenue-intelligence-setup/review-your-collaborative-forecasts-setup"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Bring concrete questions to the offer call",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay model",
+        "question": "If two customers reorder at the same dollar amount, what could make the rep’s commission or the manager’s bonus different, and where is it explained?"
+      },
+      {
+        "label": "Forecast versus order",
+        "question": "Can you describe a real exception where a rep, team manager and finance or order approver acted separately?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Choose the work and the trade-offs separately",
+    "summary": "Notice whether you enjoy building one trustworthy deal record or making decisions across a team, then check which work conditions you can sustain.",
+    "skillsHeading": "Skills you want to practice",
+    "skillsOptions": [
+      {
+        "id": "option-0",
+        "label": "Read buyer evidence",
+        "summary": "Distinguish a request from approval or an order. Follow the product quantity and buyer’s expected date through the quote trail.",
+        "interviewQuestions": [
+          "What evidence must I capture before an opportunity can move out of an early stage?"
+        ]
+      },
+      {
+        "id": "option-1",
+        "label": "Coach a stalled deal",
+        "summary": "Write questions about who can decide, what is missing and when to recheck. Avoid asking a rep for a stronger category without better evidence.",
+        "interviewQuestions": [
+          "Which portion of the manager role is team coaching and how is that contribution evaluated?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "label": "Audit a forecast",
+        "summary": "Find whether the rollup uses individual or cumulative categories, which dates count and whether an adjustment changed the total.",
+        "interviewQuestions": [
+          "Can managers revise forecasts independently of opportunity fields, and how is the reason recorded?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you’re willing to accept",
+    "conditionsOptions": [
+      {
+        "id": "option-0",
+        "label": "Quotas and income swings",
+        "summary": "Ask how variable pay is treated when a territory changes or timing shifts. Decide whether your budget can handle the expected cash flow under the slow case.",
+        "interviewQuestions": [
+          "What was paid during a recent month below target for an example plan, without personal details?"
+        ]
+      },
+      {
+        "id": "option-1",
+        "label": "Travel and customer time",
+        "summary": "An inside role, a territory rep and a regional manager can all have different travel expectations. Decide which commitments you can accept on a regular basis.",
+        "interviewQuestions": [
+          "Which appointments need an in-person visit and who determines the region covered?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "label": "Team management and long review days",
+        "summary": "Team coaching, approving exceptions within limits and explaining results can carry into busy periods. Consider how much of your time you want spent reviewing work done by other people.",
+        "interviewQuestions": [
+          "How does the manager’s calendar change in the last week of the quarter?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who owns the forecast call, account assignments and coaching when a deal that looked likely moves out of the month?",
+      "Who would own the buyer call, quote revisions and follow-up if a customer asked for a price outside the normal range?"
+    ],
+    "crossTrackNote": "Strong account skills can be compatible with disliking team management. Record whether you want to coach, own an account, or do both under defined limits.",
+    "offlinePrintHint": "Keep a paper copy of the questions you selected and add the answer or artifact you receive."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with one quote exception",
+    "summary": "Choose either five-minute paper track. Salesforce examples establish document and forecast vocabulary. All deal facts and rules are synthetic.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Salesforce Trailhead, Understanding Quotes",
+        "href": "https://trailhead.salesforce.com/content/learn/modules/sf_cpq/sf_cpq_learn_quotes"
+      },
+      {
+        "label": "Salesforce Trailhead, Configure Sales Forecasting",
+        "href": "https://trailhead.salesforce.com/content/learn/modules/sales-forecasting/configure-sales-forecasting-in-salesforce"
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Packet S8. Forecast review: 4 p.m. Opportunity D21, SKU BX12, 100 cases. Approved quote Q1: $50 per case, $5,000 total. Buyer asks for $46 per case, $4,600 total before tax and fees. Draft Q2 has no pricing approval. No accepted purchase order is on file. "
+      },
+      {
+        "text": "Team rule: Use Best Case while approval or accepted order evidence is missing. Move to Commit only if both exist. Order desk controls booking. Rep writes the buyer/quote note and pricing lead approves changed terms. Manager writes and owns the forecast category."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Prepare the forecast note",
+      "instruction": "Assign D21’s status, state the evidence gates and distinguish it from the order desk’s booked record."
+    },
+    "taskB": {
+      "title": "Track B · Prepare the quote record",
+      "instruction": "Give the approved and requested prices and dollar difference. Record what the rep can prepare and what needs approval before an external revised quote."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Name S8, D21 and the 4 p.m. deadline. Give the missing price approval and accepted purchase order.",
+      "Common: Name the rep as quote preparer, pricing lead as pricing approver, manager as forecast owner and order desk as booking owner.",
+      "Track A: Assign Best Case and request price approval and accepted order evidence before Commit.",
+      "Track A: Keep forecast and booked status distinct and leave booking open.",
+      "Track B: Give Q1 at $50/$5,000 and draft Q2 at $46/$4,600 for 100 cases of BX12, a $400 difference.",
+      "Track B: Preserve approved Q1 and keep Q2 internal until pricing approval."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "S8, D21, 4 p.m. forecast. Best Case under the team rule. Price approval and an accepted purchase order are both missing. Require both before Commit. No booked order is established. The rep writes the quote note and the pricing lead approves changed terms. The manager writes and owns the forecasting decision. The order desk owns booking, and the booked record remains open. I would keep the pending request visible with the next evidence check.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "S8, D21, 4 p.m. forecast review. For 100 cases of BX12, approved Q1 is $50 per case, $5,000 total. Draft Q2 asks for $46 per case, $4,600 total, a $400 reduction. Keep Q1 approved and Q2 internal until the pricing lead approves. The accepted purchase order is missing alongside that approval. The rep writes this quote note, the manager owns the forecast category and the order desk owns booking."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Use the next step that answers your outstanding question about individual selling, team accountability, working conditions or the offer in front of you.",
+    "profileLinksLabel": "Read the individual job profiles",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Use this if the two jobs both sound plausible and you want language for the activities you prefer. Focus on the kinds of work you would seek out without an assignment.",
+        "purposeHint": "Start with interests",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-test",
+        "badge": "Check work preferences",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Test",
+        "description": "Use this if the tasks appeal to you but the review cadence, schedule or work setting may change your decision. Identify the conditions you would need to do the work consistently.",
+        "purposeHint": "Check work conditions",
+        "ctaLabel": "Explore work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Career Comparison",
+        "description": "Use this if a different role came up in your search. Put that role next to your current favorite and compare the outputs you would be accountable for.",
+        "purposeHint": "Compare a different pair",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record an action",
+        "meta": "Exploration worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Use this if you already know which employer or job to investigate. Record the posting, one concrete question and the evidence that would help you decide.",
+        "purposeHint": "Record the next conversation",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinks": [
+      {
+        "label": "Sales Managers",
+        "href": "/en/career/jobs/sales-managers"
+      },
+      {
+        "label": "Wholesale and Manufacturing Sales Representatives",
+        "href": "/en/career/jobs/sales-representatives-wholesale-and-manufacturing-except-technical-and-scientific-products"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "ownership",
+      "question": "Is every sales manager responsible for a team’s forecast?",
+      "answer": "Check what the opening actually owns. A role coaching representatives and presenting a forecast for several territories fits a management boundary. An individual quota, active accounts and a client-facing book of business can still be an individual contributor assignment even if the company calls it account manager. A team leader can carry an account too. Ask which responsibilities have separate performance targets."
+    },
+    {
+      "id": "pay",
+      "question": "How do I spot a low-responsibility opening behind an attractive pay target?",
+      "answer": "Start with written base, recoverable or nonrecoverable draw terms if there is a draw, and performance compensation. Ask which decisions are recognized in the next grade, such as ownership of negotiated accounts or documented team forecast responsibility. Request an anonymized workflow and identify who owns buyer contact, quote approvals and escalation. If the reps only rekey inbound orders or the manager only prepares reports for someone else, the title may overstate the responsibility. Compare equal-market offers using guaranteed pay, payout timing, account splits, ramp and travel costs."
+    },
+    {
+      "id": "state",
+      "question": "Do commission agreements cover reps and managers the same way?",
+      "answer": "Read the agreement against the principal duties and place of work. New York’s DOL commission salesperson FAQ covers employees whose main activity includes sales, with an exclusion for primarily managerial or supervisory work. California’s requirements concern covered commission employment for services within the state and specify a writing with the calculation and payment method. A team bonus plan, sales commission and draw can have different rules, so ask for the documents that apply to your job."
+    },
+    {
+      "id": "forecast",
+      "question": "Does Commit mean the sale has been booked?",
+      "answer": "A forecast category describes the team’s expectation using its own evidence rules. An accepted purchase order or other verified transaction record provides different evidence. Salesforce allows forecast categories and how they roll up to be configured. Ask who controls the opportunity status and what the order desk or finance team needs for booking. If you cannot point to that record, describe the forecast status on its own."
+    },
+    {
+      "id": "scope",
+      "question": "How do I tell whether a rep job is in this nontechnical category?",
+      "answer": "Read the product and the required knowledge. The nontechnical wholesale and manufacturing group covers selling goods to organizations without the specialized knowledge expected in the technical and scientific occupational category. A catalog, product dimensions or a detailed availability check can still matter. A job centered on industrial engineering specifications, lab products or a sales design consultation can fall under a different description depending on actual duties."
+    },
+    {
+      "id": "path",
+      "question": "What sample helps a representative interview for management?",
+      "answer": "Bring a coaching and forecasting example with a decision you can explain. Describe how you helped another seller identify stronger evidence, which forecast assumption moved and how you reflected the change in the team review. Keep actual customers and prices out of the sample. A clean simulation of a few opportunities is enough to show whether you can guide a team through uncertainty without quietly changing all the underlying figures."
+    },
+    {
+      "id": "automation",
+      "question": "Which sales tasks can AI or automation assist in 2026?",
+      "answer": "Use CRM rules to total forecast categories and quoting tools to recalculate approved line amounts. Salesforce’s public training describes both. A generative assistant can draft a summary from verified notes or prepare questions for review. The representative still checks the latest buyer evidence and approved pricing, the manager still owns the forecast judgment, and the order desk or other authorized team decides what evidence is sufficient to book an order."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "National occupational definitions and pay",
+      "links": [
+        {
+          "label": "O*NET Sales Managers",
+          "href": "https://www.onetonline.org/link/summary/11-2022.00"
+        },
+        {
+          "label": "O*NET Nontechnical Wholesale and Manufacturing Sales Representatives",
+          "href": "https://www.onetonline.org/link/summary/41-4012.00"
+        },
+        {
+          "label": "O*NET Sales Managers national wages",
+          "href": "https://www.onetonline.org/link/localwages/11-2022.00"
+        },
+        {
+          "label": "O*NET nontechnical representative national wages",
+          "href": "https://www.onetonline.org/link/localwages/41-4012.00"
+        },
+        {
+          "label": "BLS Sales Managers handbook",
+          "href": "https://www.bls.gov/ooh/management/sales-managers.htm"
+        },
+        {
+          "label": "BLS Wholesale and Manufacturing Sales Representatives handbook",
+          "href": "https://www.bls.gov/ooh/sales/wholesale-and-manufacturing-sales-representatives.htm"
+        },
+        {
+          "label": "BLS May 2025 OEWS Survey Methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "BLS Percentile Wages",
+          "href": "https://www.bls.gov/oes/oes_perc.htm"
+        },
+        {
+          "label": "BLS OEWS FAQ, wage definition and inclusions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        }
+      ]
+    },
+    {
+      "id": "state",
+      "title": "Commission scope and employer documents",
+      "links": [
+        {
+          "label": "New York Department of Labor commission sales FAQ",
+          "href": "https://dol.ny.gov/system/files/documents/2021/03/microsoft-word-commissions-faq.doc.pdf#page=1"
+        },
+        {
+          "label": "California statute text in chaptered AB 2675",
+          "href": "https://www.leginfo.ca.gov/pub/11-12/bill/asm/ab_2651-2700/ab_2675_bill_20120930_chaptered.html"
+        },
+        {
+          "label": "California DLSE Enforcement Policies and Interpretations Manual",
+          "href": "https://www.dir.ca.gov/dlse/dlsemanual/dlse_enfcmanual.pdf#page=149"
+        }
+      ]
+    },
+    {
+      "id": "workflow",
+      "title": "Quote and forecast source materials",
+      "links": [
+        {
+          "label": "Salesforce Trailhead, Understanding Quotes",
+          "href": "https://trailhead.salesforce.com/content/learn/modules/sf_cpq/sf_cpq_learn_quotes"
+        },
+        {
+          "label": "Salesforce Trailhead, Generate and Sync Quotes",
+          "href": "https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-multiple-quotes"
+        },
+        {
+          "label": "Salesforce Trailhead, Review Forecasts Setup",
+          "href": "https://trailhead.salesforce.com/content/learn/modules/revenue-intelligence-setup/review-your-collaborative-forecasts-setup"
+        },
+        {
+          "label": "Salesforce Trailhead, Configure Sales Forecasting",
+          "href": "https://trailhead.salesforce.com/content/learn/modules/sales-forecasting/configure-sales-forecasting-in-salesforce"
+        },
+        {
+          "label": "FTC Policy Statement Regarding Advertising Substantiation",
+          "href": "https://www.ftc.gov/legal-library/browse/ftc-policy-statement-regarding-advertising-substantiation"
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Public portfolio readings",
+      "links": [
+        {
+          "label": "Salesforce Trailhead, Configure Sales Forecasting",
+          "href": "https://trailhead.salesforce.com/content/learn/modules/sales-forecasting/configure-sales-forecasting-in-salesforce"
+        },
+        {
+          "label": "Salesforce Trailhead, Review Forecasts Setup",
+          "href": "https://trailhead.salesforce.com/content/learn/modules/revenue-intelligence-setup/review-your-collaborative-forecasts-setup"
+        },
+        {
+          "label": "BLS Sales Managers handbook",
+          "href": "https://www.bls.gov/ooh/management/sales-managers.htm"
+        },
+        {
+          "label": "Salesforce Trailhead, Understanding Quotes",
+          "href": "https://trailhead.salesforce.com/content/learn/modules/sf_cpq/sf_cpq_learn_quotes"
+        },
+        {
+          "label": "Salesforce Trailhead, Generate and Sync Quotes",
+          "href": "https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-multiple-quotes"
+        },
+        {
+          "label": "FTC Policy Statement Regarding Advertising Substantiation",
+          "href": "https://www.ftc.gov/legal-library/browse/ftc-policy-statement-regarding-advertising-substantiation"
+        }
+      ],
+      "requiresPlugin": "thirtyDay"
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "A month of practical sales documents",
+    "summary": "Build the records in a spreadsheet or on paper. Work from the named public reading and supplied facts. Use synthetic product and buyer information for every example.",
+    "tracks": [
+      {
+        "id": "portfolio-0",
+        "title": "Sales Managers",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 · Compare rollup methods",
+            "deliverable": "Use Trailhead Configure Sales Forecasting, the Rollup Method/Category table. Given one Best Case at $1,000, one Commit at $2,000 and one Closed at $3,000, make a table for single and cumulative Commit. Pass with $2,000 versus $5,000 and a note showing included categories."
+          },
+          {
+            "weekLabel": "Week 2 · Audit a forecast type",
+            "deliverable": "Use Trailhead Review Forecasts Setup, Understand the Forecast Type. Given Pipeline X at $1,200 with a June close date and Pipeline Y at $900 in July, build a type card forecasting June opportunities by Amount and Close Date, grouped by seller. Pass with all four type decisions named and $1,200 included, $900 excluded by date."
+          },
+          {
+            "weekLabel": "Week 3 · Coach a changed deal",
+            "deliverable": "Use BLS Sales Managers, What They Do, and Trailhead’s review of adjustments. One rep's $3,000 opportunity moves from August to September and no buyer confirmation is recorded. Write an August adjustment explanation and two coaching questions. Pass if it preserves the base opportunity record and identifies date, evidence and impact."
+          },
+          {
+            "weekLabel": "Week 4 · Compare quota progress",
+            "deliverable": "Use Trailhead Review Forecasts Setup, the quotas section with the attainment bar. Team A shows $8,000 booked against a $10,000 quota; Team B $4,000 against $5,000. Write an attainment brief. Pass with two 80% results, remaining gaps of $2,000 and $1,000 and a separate treatment of any unsupplied pipeline."
+          }
+        ]
+      },
+      {
+        "id": "portfolio-1",
+        "title": "Wholesale and Manufacturing Sales Representatives",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 · Build two quote versions",
+            "deliverable": "Use Trailhead Understanding Quotes, The Opportunity Connection. For SKU P14, list $20 with one quote for 20 units and another for 35. Build independent records including two different synthetic expiration dates. Pass with $400 and $700 before adjustments plus a unique ID and date for each."
+          },
+          {
+            "weekLabel": "Week 2 · Inspect quote synchronization",
+            "deliverable": "Use Trailhead Understanding Quotes, One Quote to Rule Them All. Given synthetic primary Q7 at $300 and secondary Q8 at $450 on O16, draw the relation between them and two snapshots with each designated primary in turn. Pass when the opportunity amount is attributable to exactly one primary at a time."
+          },
+          {
+            "weekLabel": "Week 3 · Keep product adjustments clear",
+            "deliverable": "Use Trailhead Generate and Sync Quotes, Create a Quote and Create PDF. Create an offline line for 12 cases at $30 with a 10% approved discount. Pass with $360 list, $36 reduction, $324 net before taxes or fees, and fields identifying the approved discount and quote version."
+          },
+          {
+            "weekLabel": "Week 4 · Make a claim evidence card",
+            "deliverable": "Use the FTC statement’s The Reasonable Basis Requirement section. For a synthetic product described as available in blue with a supplier specification, and as lasting twice as long with no test record, draft a seller reference card. Pass with one supported description and one withheld performance claim, each with its evidence status."
+          }
+        ]
+      }
+    ]
+  }
+}

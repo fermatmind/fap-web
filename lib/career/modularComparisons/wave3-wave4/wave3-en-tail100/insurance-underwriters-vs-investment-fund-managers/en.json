@@ -1,0 +1,618 @@
+{
+  "pairId": "insurance-underwriters-vs-investment-fund-managers",
+  "locale": "en",
+  "title": "Insurance Underwriters vs. Investment Fund Managers: Would You Price the Policy or Rebalance the Fund?",
+  "description": "Compare U.S. underwriting and fund management by approval authority, early career paths, five wage benchmarks and a five-minute risk decision.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A warehouse is back in business after a flood. Its owner wants to know whether the insurer will renew the policy, while a fund that holds the property wants to know how much of its money is exposed to the next disruption. The insurance underwriter assesses one application or account and sets out which terms the carrier can offer. The investment fund manager assesses the holdings together and decides, within the fund’s mandate, how to carry the exposure. Choose the underwriting route if you want to weigh evidence against a coverage decision. Choose the fund route if you want to defend a position as part of a portfolio, including what you would hold in its place.",
+    "roleA": {
+      "badgeTitle": "Insurance Underwriters",
+      "riasecLabel": "Holland CEI",
+      "aliases": "Commercial Lines Underwriter, Life Underwriter",
+      "keywords": "Loss runs, insurance application, referral, policy terms"
+    },
+    "roleB": {
+      "badgeTitle": "Investment Fund Managers",
+      "riasecLabel": "Holland ECI",
+      "aliases": "Fund Manager, Portfolio Manager",
+      "keywords": "Asset allocation, investment mandate, benchmark, risk attribution"
+    },
+    "interviewBoundaryTitle": "Two questions to ask before choosing",
+    "interviewBoundaryQuestions": [
+      "Underwriting: On the first account I own, which policy terms can I recommend and which flags have to go to someone with higher authority?",
+      "Fund management: Does this team expect me to prepare the exposure report, write an allocation recommendation, or direct implementation after risk review?"
+    ],
+    "riasecBoundaryNote": "The Holland codes describe interests in work activities. They cannot establish qualifications, job performance or employer approval."
+  },
+  "topology": {
+    "title": "One loss notice, two decisions",
+    "summary": "The same asset identifier can connect the reviews. Keep the insurer’s insured values and coverage terms separate from the fund’s holding values and weights. A building can account for a large part of a policy schedule and a small part of a diversified fund. Neither number substitutes for the other.",
+    "ariaLabel": "An insurer checks account evidence, applies rules and routes a decision. A fund reconciles holdings, tests the mandate and records an allocation decision.",
+    "leftZoneTitle": "Insurance Underwriters",
+    "leftSteps": [
+      {
+        "title": "Identify the risk",
+        "detail": "Match the application to the named insured and locations. Check which dates the loss runs cover and whether a repair record refers to the same site."
+      },
+      {
+        "title": "Apply coverage rules",
+        "detail": "Use the carrier’s underwriting guidelines to identify terms and exceptions. Assess how a deductible, limit or endorsement would change what the insurer promises."
+      },
+      {
+        "title": "Record the disposition",
+        "detail": "Record the recommendation with its evidence and the open items. Route an exception to the reviewer empowered to decide."
+      }
+    ],
+    "centerZoneTitle": "Verified asset event",
+    "upperBridge": {
+      "title": "Evidence that can travel",
+      "line1": "Share site ID, event date and verified disruption duration through the approved channel.",
+      "line2": "Attach a source and date so a recipient can reproduce the match."
+    },
+    "lowerBridge": {
+      "title": "Decisions stay with the owners",
+      "line1": "A reopened site does not establish coverage or appropriate fund exposure.",
+      "line2": "Keep policy records and investment orders with their authorized owners."
+    },
+    "rightZoneTitle": "Investment Fund Managers",
+    "rightSteps": [
+      {
+        "title": "Reconcile the holdings",
+        "detail": "Match weights to the position file, valuation date and full portfolio. Check whether different positions depend on the same underlying geography."
+      },
+      {
+        "title": "Test the mandate",
+        "detail": "Compare concentration with the investment mandate. For a benchmarked strategy, identify the comparison index before explaining active positioning."
+      },
+      {
+        "title": "Document an action",
+        "detail": "Explain the proposed hold, review or change, what it would do to risk and which checks apply before an authorized desk acts."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "Start with the output you want to be accountable for. If you enjoy both, inspect the work that reaches you before the decision and the work that returns to you after a reviewer disagrees.",
+    "roleAColumn": "Insurance Underwriters",
+    "roleBColumn": "Investment Fund Managers",
+    "expandButtonLabel": "Show insurance lines and fund strategies, plus transfer from another role",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "What you deliver",
+        "roleA": "A policy or account recommendation with exposure, relevant terms and the basis for accepting, modifying, referring or declining. The core unit is an insurance contract and the risk it would transfer.",
+        "roleB": "A proposal or instruction for holdings, with its effect on fund objective, exposure and constraints. A sound single investment can still be a poor fit in a portfolio already exposed to the same factor.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Tools and source material",
+        "roleA": "A submission, statement of values, loss runs, loss control report and policy forms support account review. Guidewire PolicyCenter illustrates an issue that can flag a quote or policy job for review. A carrier’s specific rules and permissions determine how staff use it.",
+        "roleB": "Holdings, prospectus language, pricing data and benchmark files support the portfolio review. Bloomberg PORT illustrates scenario and attribution tools. SEC Form N-PORT is a public example of a reporting structure for covered funds, with its own definitions and timing.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Who can act",
+        "roleA": "Within authority, an underwriter can decide the risk disposition for a carrier. A pricing or coverage exception can go to another authorized reviewer. The agent or broker may be the channel for gathering evidence or communicating approved terms.",
+        "roleB": "Delegation, the fund’s governing documents and compliance controls set the scope. A portfolio manager can select positions or direct execution where authorized. The person preparing the exposure file may have no authority to place orders.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Work setting and trade-offs",
+        "roleA": "Much of the decision is made through files, software and conversation. An unresolved loss history can return an account to your desk repeatedly. Renewal deadlines can force you to explain a delay to a broker while gathering another piece of evidence. Check whether your desk includes agency meetings or site visits.",
+        "roleB": "Market sessions and client or board reporting can shape the schedule. A thesis can remain plausible through an uncomfortable period of underperformance. You may have to explain benchmark-relative results and document the decision while the next report is already due.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Hiring and entry",
+        "roleA": "Insurer, managing general agent or other delegated underwriting operation. BLS describes a bachelor’s degree as typical and supervised training as part of entry. Look for review of actual case files and coaching on how the employer sets authority.",
+        "roleB": "Investment adviser or fund management team. Research, portfolio analysis and investment operations are routes into the work. A track that starts with reconciliations can teach reliable position data. Ask how the role moves toward thesis writing, risk discussion or portfolio proposals.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Insurance lines and fund strategies",
+        "roleA": "Commercial property puts buildings, prior losses and protection measures in the submission. Life underwriting can handle authorized health evidence and program rules. Both involve coverage decisions, but the records and review criteria change with the line.",
+        "roleB": "Active managers explain why a position differs from a benchmark or objective. An index strategy reviews whether holdings implement the rules and how rebalances affect tracking. A mandate can constrain a sensible investment from either strategy.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Transfer from another role",
+        "roleA": "Claims work can bring useful loss-file knowledge. Learn to make a forward-looking policy decision, distinguish coverage terms from claim outcomes and write a referral that names the exact authority issue.",
+        "roleB": "Credit or underwriting analysis transfers when you can explain downside and evidence quality. Add portfolio weights, correlated exposures, benchmark selection and implementation. A file about one borrower or building cannot show whether a change helps the whole fund.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A warehouse renewal and a fund review after a flood",
+    "summary": "Imagine two reviewers receiving the same report from an authorized property operator. The job is to decide what each can do with that report and which decision must wait. This example uses a single event to show handoff boundaries across two organizations.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "The operator confirms which buildings closed and the dates they reopened. The insurer receives a renewal submission. The fund holds interests in properties from the same corridor and has a concentration review due.",
+    "triggerCaveat": "This is a simulated handoff. In a real case the approved data-sharing arrangement and internal delegation list determine who sees the records, who can decide an exception and who can implement an approved action.",
+    "rows": [
+      {
+        "stage": "Prepare the renewal file",
+        "roleLabel": "Insurance underwriter",
+        "tone": "roleA",
+        "verifiedFacts": "The site IDs and closure period match documents supplied for the renewal.",
+        "openGaps": "The repair and protection records are pending. The dates of reopening do not answer whether changes reduced future loss.",
+        "actionAndApproval": "Attach the evidence to the location schedule, pause the recommendation where the missing records could affect terms and send the issue to the delegated reviewer if it exceeds desk authority."
+      },
+      {
+        "stage": "Reconcile and review exposure",
+        "roleLabel": "Investment fund manager",
+        "tone": "roleB",
+        "verifiedFacts": "Portfolio operations can tie the property interests to positions and a dated fund denominator.",
+        "openGaps": "The duration of future disruptions and price effects are unknown. Multiple holdings may still share the same exposure.",
+        "actionAndApproval": "Recalculate the corridor weight with operations, record the consequence under the mandate and bring any proposed portfolio change to the designated review when required."
+      },
+      {
+        "stage": "Issue changes after review",
+        "roleLabel": "Authorized insurance and fund staff",
+        "tone": "roleA",
+        "verifiedFacts": "Each reviewer can point to a dated and matched record received through the approved channel.",
+        "openGaps": "A recommendation remains separate from the written decision or order it may eventually support.",
+        "actionAndApproval": "The carrier’s authorized staff communicate the approved disposition. Fund trading or operations acts on an approved instruction under its own mandate and controls."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close each review on its own evidence",
+    "recoveryAcceptanceCriteria": "Close the renewal follow-up once the evidence or an explicitly documented exception supports a disposition and the carrier’s approval is recorded. Close the fund’s review item once the exposure reconciles to the dated holdings file, the mandate check is documented and risk or compliance resolves any required review. If execution follows, reconcile the resulting positions to the approved instruction.",
+    "defenseLayerNote": "The easiest error is to copy ‘reopened’ from the property report into both decision records as if the word resolved everything. In the insurance file, it proves something about the interruption’s end date. In the fund file, it says little by itself about how much money is exposed across holdings."
+  },
+  "payAndCerts": {
+    "title": "Pay, qualifications and signing authority",
+    "summary": "Compare an insurance wage distribution with a wider financial-management reference, then build a personal offer comparison. A credential, a regulatory filing and an employer’s grant of decision authority answer different questions.",
+    "salaryHeading": "U.S. May 2025 wages and your own starting costs",
+    "salaryBody": "The upper insurance underwriting percentiles reach into the lower range of the broad Financial Managers group. U.S. May 2025 OEWS annual wages for Insurance Underwriters, the exact published 13-2053 category, were $55,530, $64,620, $81,370, $110,390 and $145,160 at the 10th, 25th, 50th, 75th and 90th percentiles. For Financial Managers (11-3031), the corresponding amounts were $94,310, $125,490, $166,570, $219,980 and $323,270. O*NET maps Investment Fund Managers to that broader category. Both sets are same-period U.S. straight-time gross wages for covered employees, excluding overtime premiums and employer benefits. Subtracting the medians would compare a specific category with a parent group, so it cannot estimate a fund-manager pay premium. Percentiles do not assign pay to career levels.\n\nAn underwriting offer can combine a fixed salary and an incentive tied to a carrier or team plan. Evaluate what the company actually credits, such as underwriting quality or a book’s results, and when results are available. A fund offer can include base pay, an annual award and deferred compensation. A fund’s return and the manager’s paycheck are different data. An investment team may have to keep a portfolio within constraints even when return is the most visible measure. Read the written offer and plan documents to see how pay elements are weighted, reviewed or deferred.\n\nFor a move from college or another career, write the first five years out by calendar year. Put net tuition after grants or reimbursement, loan payments and foregone earnings on the path that incurs them. Record paid trainee months, the date a full salary begins and any credential costs on each route. Compare same-city offers at the same level using guaranteed gross cash, then add separate amounts for paid, deferred and at-risk compensation. Include relocation costs and use a zero-variable-pay case to see whether the first-year cash covers fixed obligations.",
+    "certs": [
+      {
+        "name": "CPCU designation",
+        "officialScope": "The Institutes awards Chartered Property Casualty Underwriter under its education, ethics and completion rules.",
+        "workplaceBoundary": "It can show a property and casualty knowledge base. Your carrier still decides which accounts, limits and exceptions you can handle.",
+        "verificationTips": "Read the current completion path and employer reimbursement policy. Ask whether courses can be taken after entry with paid work already underway.",
+        "officialLinks": [
+          {
+            "label": "The Institutes CPCU program",
+            "href": "https://web.theinstitutes.org/designations/cpcu"
+          }
+        ]
+      },
+      {
+        "name": "CFA charter",
+        "officialScope": "CFA Institute requires the exam sequence, qualifying work experience and membership for award of the charter.",
+        "workplaceBoundary": "It can demonstrate investment knowledge. It does not convey a fund’s delegated authority or resolve whether the employer or person must register.",
+        "verificationTips": "Check what qualifying experience the provider accepts and whether the specific position credits the charter in hiring or promotion.",
+        "officialLinks": [
+          {
+            "label": "CFA Institute charter requirements",
+            "href": "https://www.cfainstitute.org/programs/cfa-program/charter"
+          }
+        ]
+      },
+      {
+        "name": "Regulatory registration and company delegation",
+        "officialScope": "State insurance rules govern relevant rates and forms. California and New York direct relevant insurer filings through the System for Electronic Rates and Forms Filing (SERFF), with scope and exceptions set by their own rules. Adviser and representative registration depends on the entity, duties and regulator.",
+        "workplaceBoundary": "A carrier rate or form filing is a company action. On the fund side, compliance identifies registration requirements and separate trading authority. A job title by itself answers neither.",
+        "verificationTips": "Use the state insurance department for the relevant line. For investment work, give compliance the contemplated tasks and place of business and check the correct regulator with them.",
+        "officialLinks": [
+          {
+            "label": "California insurance rate review",
+            "href": "https://www.insurance.ca.gov/0250-insurers/0800-rate-filings/rate-filing-review-process.cfm"
+          },
+          {
+            "label": "New York insurance filing instructions",
+            "href": "https://www.dfs.ny.gov/apps_and_licensing/property_insurers/rate_form_filings"
+          },
+          {
+            "label": "California adviser guidance",
+            "href": "https://dfpi.ca.gov/regulated-industries/broker-dealers-and-investment-advisers/sec-investment-adviser/"
+          },
+          {
+            "label": "New York adviser FAQ",
+            "href": "https://ag.ny.gov/investment-advisers-faq"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions to bring to an offer conversation",
+    "interviewChecklistQuestions": [
+      {
+        "label": "From trainee to reviewer",
+        "question": "What case or work product is reviewed before I move from preparing files to making recommendations, and is there a scheduled pay review at that point?"
+      },
+      {
+        "label": "How incentive timing works",
+        "question": "Which part is payable on the next review date, which part is deferred, and does leaving before payment change eligibility?"
+      },
+      {
+        "label": "Who can approve an exception",
+        "question": "For a decision I cannot make myself, who owns the approval and what documents should be in the handoff?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolio",
+    "title": "Four weeks to build a risk-work portfolio",
+    "summary": "Use the regulator and vendor materials in the sources to learn the shape of real records. Build practice files from synthetic data or authorized public disclosures. Keep any real applicant file out of your portfolio and mark all investment decisions as exercises.",
+    "tracks": [
+      {
+        "id": "portfolio-a",
+        "title": "Insurance account track",
+        "badge": "Coverage and referral",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a commercial property submission checklist from the California commercial insurance guide. Add records for three mock locations. Verify each record has a distinct location ID, date and source, and flag at least one missing item with an owner."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a comparison sheet for a synthetic property proposal with two options. Cite the policy wording you used for each assumed deductible and limit, explain one change in coverage and leave unsupported terms blank with a request."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the PolicyCenter issue documentation to design a one-page referral record. Include the affected transaction, change since the previous review and the exact missing evidence. Have a reader identify what would allow review to resume."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use NAIC’s accelerated underwriting overview to compare two life submission workflows at a high level. Map which information would require authorization, and distinguish a request for records from a policy decision. Flag anything the example cannot resolve."
+          }
+        ]
+      },
+      {
+        "id": "portfolio-b",
+        "title": "Fund portfolio track",
+        "badge": "Holdings and mandate",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read a published fund prospectus using SEC Form N-1A items on objective, strategy and principal risk. Produce a one-page mandate extract. Give a document location for each statement and distinguish disclosures from the constraints you invented for practice."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the Form N-PORT holdings layout to design a spreadsheet for five synthetic holdings. Reconcile total positions to the portfolio value, state your valuation date and let a reader reproduce the percentage calculation by hand."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a two-scenario comparison using changes to the synthetic positions. Hold the scenario inputs constant across the base and proposed portfolio. Show one exposure that improves and one risk the change leaves in place."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a portfolio review note that recommends a choice and gives a reason to change your mind. Attach a pre-implementation checklist and a hypothetical post-trade reconciliation showing how a reviewer would catch an unapproved difference."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate what you can learn from what you want to live with",
+    "summary": "Use the skill choices to choose your next work sample. Use the working-conditions choices to rule in or out an actual job. For example, you can be good at documenting a coverage exception and still dislike owning a renewal queue.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Check a loss record",
+        "summary": "Compare document dates, site IDs and record scope before you summarize an account. Look for a source mismatch you can explain clearly.",
+        "interviewQuestions": [
+          "May junior staff review loss records with the person who decides whether the submission is complete?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Defend a conditional decision",
+        "summary": "Write a coverage or allocation recommendation. Include a dated fact and the missing evidence that would reverse it.",
+        "interviewQuestions": [
+          "What survives in the case record after a recommendation is declined?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Reconcile a portfolio figure",
+        "summary": "Compare a calculated weight against a control total. Make the as-of date and denominator visible to a second reviewer.",
+        "interviewQuestions": [
+          "If two portfolio reports disagree, who can confirm which holdings and valuations to use?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Renewal ownership",
+        "summary": "A technically straightforward account can take several follow-ups if evidence is incomplete. Decide whether repeated broker and internal conversations are work you want to own.",
+        "interviewQuestions": [
+          "How are unresolved renewals handed off when their deadline falls during an absence?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Performance review pressure",
+        "summary": "A portfolio role can call for regular discussion of an unfavorable outcome even when the original decision followed the mandate.",
+        "interviewQuestions": [
+          "Who presents the explanation when a position underperforms and who can challenge it?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "How much work is decision preparation",
+        "summary": "Reports and notes are part of both careers. Find out whether you mainly move records through a queue or make and revise recommendations.",
+        "interviewQuestions": [
+          "Can you describe a first-year recommendation from initial draft to final approval?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which source file would I be expected to reconcile independently?",
+      "Who reviews disagreements before the next deadline?"
+    ],
+    "crossTrackNote": "Your choices can point toward either role or both. Compare the actual conditions alongside the skills you want to develop.",
+    "offlinePrintHint": "Save the questions that changed your view of the roles. Bring them to an interview or an informational conversation with someone who works on the relevant insurance line or fund strategy."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a risk notice",
+    "summary": "Choose either track and spend five minutes on a short review note. Use only the simulated facts below. The two references show how review issues and fund holdings are represented in real documents. No account or live position is needed.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "A dated operator report confirms that warehouse Cedar reopened after a six-day closure. It has no signed mitigation record. Warehouse Maple has no reported interruption in the packet. Both properties share a flood corridor."
+      },
+      {
+        "text": "In the mock contract workflow, a signed mitigation record is required before staff can recommend renewal without a referral. The reviewing underwriter can approve a referral. The staff member who prepared the file cannot approve or issue terms."
+      },
+      {
+        "text": "In the mock fund, Cedar is worth $12 million and Maple $8 million of a $50 million portfolio measured on the same date. The investment mandate requires review when corridor exposure is above 35%. The risk lead reviews the escalation. The trading desk has no instruction."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "Guidewire PolicyCenter underwriting issues",
+        "href": "https://docs.guidewire.com/cloud/pc/202511/cloudapibf/cloudAPI/topics/124-PCsupport/00-underwriting-issues/c_underwriting_issues_in_policycenter.html"
+      },
+      {
+        "label": "SEC Form N-PORT portfolio holdings",
+        "href": "https://www.sec.gov/about/forms/formn-port.pdf"
+      }
+    ],
+    "taskA": {
+      "title": "A. Draft an underwriting referral",
+      "instruction": "In four short sentences, identify the uncertainty, state the file status and route the referral to the right reviewer. Specify the record that would let this issue be reviewed again."
+    },
+    "taskB": {
+      "title": "B. Draft a mandate escalation",
+      "instruction": "In four short sentences, calculate corridor exposure, compare it with the trigger and name who receives the note. Specify what must happen before an instruction can reach the trading desk."
+    },
+    "rubricTitle": "Check your decision note",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass when your note meets every Common check and every check for your selected track.",
+    "rubricItems": [
+      "Common: Cite the verified Cedar closure and label the mitigation record as missing.",
+      "Common: Give the reviewer a named next step and leave execution with the authorized owner.",
+      "Track A: Apply the mock renewal rule and hold issuance.",
+      "Track A: Identify what would allow a fresh decision.",
+      "Track B: Use both holdings and the full portfolio denominator.",
+      "Track B: Apply the mandate trigger and keep the trade unplaced."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Cedar reopened after a verified six-day closure. The signed mitigation record is missing, so the condition for recommending renewal without a referral is unmet. I would send the file to the reviewing underwriter with the operator report and note the missing document. Keep any terms unissued. Once a signed mitigation record arrives, match it to Cedar and return the file for a fresh decision. Hold issuance until the authorized decision has been recorded.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Cedar reopened after the verified six-day closure, with no signed mitigation record supplied. Cedar and Maple total $20 million in the corridor. Dividing by the dated $50 million portfolio gives 40%, above the 35% review trigger. I would escalate the exposure to the risk lead for documented review under the investment mandate. The trading desk has no instruction and should receive one only if the responsible fund authority approves a change after that review."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the option that answers your next question, whether that means trying a new kind of decision or checking which account or portfolio work an opening actually includes.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Insurance Underwriters",
+        "href": "/en/career/jobs/insurance-underwriters"
+      },
+      {
+        "label": "Investment Fund Managers",
+        "href": "/en/career/jobs/investment-fund-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "risk",
+      "question": "Do underwriters and fund managers make the same kind of risk decision?",
+      "answer": "They decide risk at different scales. An underwriting recommendation explains what the carrier will cover, under which terms and within which authority. A fund recommendation explains what the fund will hold in light of existing positions, the mandate and a relevant benchmark when one is used. Review the unit of decision in a job posting. Policy files, renewals and referrals indicate underwriting work. Model portfolios, holding weights and mandate monitoring indicate investment work."
+    },
+    {
+      "id": "entry",
+      "question": "Which role can I try first if I have financial analysis experience?",
+      "answer": "Try underwriting case analysis if you can read messy asset or borrower records and defend a decision based on the evidence. Try investment or portfolio analyst work if you can explain how several positions interact. Learn to show an assumption moving from a spreadsheet to a written decision. For a fund opening, find out whether the actual work gives you access to a portfolio discussion or ends after you circulate the attribution report."
+    },
+    {
+      "id": "pay",
+      "question": "How is pay structured once two offers are on the table?",
+      "answer": "Use separate columns for base cash, contingent awards and terms that affect when money arrives. Underwriting incentives can depend on the business line’s results or individual review. Investment roles can attach compensation to firm, team or strategy outcomes and may defer a portion. Compare how employer levels define account authority or portfolio responsibility, and which outputs enter the next pay review. Watch for jobs that only copy loss data or deliver reports with no route to case or portfolio review. Align city, grade and annual hours before comparing fixed cash, target awards, vesting and commute or credential costs."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can underwriting and fund-management tools automate in 2026?",
+      "answer": "Rule engines and analytics can surface issues for human review. PolicyCenter documents underwriting flags that may block progress and call for review. Bloomberg PORT supports portfolio analytics, and Bloomberg demonstrates assistance with drafting explanations of changes in risk. Match outputs to source files and check context before using them. Someone with assigned authority must resolve a coverage exception or approve a portfolio decision. A generated explanation does not establish that a holding, valuation date or benchmark is correct."
+    },
+    {
+      "id": "cert",
+      "question": "Does earning a designation let me sign off on risk?",
+      "answer": "Approval comes from the organization’s delegation and any relevant legal requirements. CPCU and CFA are credentials with their own award conditions. They can help you demonstrate a body of knowledge. They do not give you permission to issue insurance terms, execute trades or represent an adviser. Keep the credential provider, the employer’s delegation record and the regulator’s registration channel distinct when checking an offer."
+    },
+    {
+      "id": "markets",
+      "question": "How does the work change by insurance line or fund type?",
+      "answer": "The work changes when the rules or evidence change. A commercial property file may call for a loss control report and a location schedule. An accelerated life workflow may use a different evidence program and more sensitive source records. In investment work, a benchmarked active strategy can record reasons to depart from index weight, while an index strategy documents how it implements the stated rules. Read examples from the actual team before treating either title as a single workday."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "U.S. occupation and wage data",
+      "links": [
+        {
+          "label": "O*NET Insurance Underwriters tasks",
+          "href": "https://www.onetonline.org/link/summary/13-2053.00#Tasks"
+        },
+        {
+          "label": "O*NET Investment Fund Managers tasks",
+          "href": "https://www.onetonline.org/link/summary/11-3031.03#Tasks"
+        },
+        {
+          "label": "BLS Insurance Underwriters entry and workplace",
+          "href": "https://www.bls.gov/ooh/business-and-financial/insurance-underwriters.htm"
+        },
+        {
+          "label": "BLS May 2025 OEWS tables",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "label": "O*NET insurance wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/13-2053.00"
+        },
+        {
+          "label": "O*NET fund manager wage mapping to Financial Managers",
+          "href": "https://www.onetonline.org/link/localwages/11-3031.03"
+        },
+        {
+          "label": "BLS May 2025 OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "insurance",
+      "title": "Insurance filing and underwriting sources",
+      "links": [
+        {
+          "label": "California commercial insurance guide",
+          "href": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/CommercialGuide.cfm"
+        },
+        {
+          "label": "California rate review",
+          "href": "https://www.insurance.ca.gov/0250-insurers/0800-rate-filings/rate-filing-review-process.cfm"
+        },
+        {
+          "label": "New York property insurance filing instructions",
+          "href": "https://www.dfs.ny.gov/apps_and_licensing/property_insurers/rate_form_filings"
+        },
+        {
+          "label": "Guidewire PolicyCenter review issues",
+          "href": "https://docs.guidewire.com/cloud/pc/202511/cloudapibf/cloudAPI/topics/124-PCsupport/00-underwriting-issues/c_underwriting_issues_in_policycenter.html"
+        },
+        {
+          "label": "NAIC accelerated underwriting overview",
+          "href": "https://content.naic.org/insurance-topics/accelerated-underwriting"
+        },
+        {
+          "label": "NAIC AI topic and insurer governance",
+          "href": "https://content.naic.org/insurance-topics/artificial-intelligence"
+        },
+        {
+          "label": "The Institutes CPCU program",
+          "href": "https://web.theinstitutes.org/designations/cpcu"
+        },
+        {
+          "label": "California rate filing portal and SERFF scope",
+          "href": "https://www.insurance.ca.gov/0250-insurers/0800-rate-filings/index.cfm"
+        }
+      ]
+    },
+    {
+      "id": "funds",
+      "title": "Investment documents, software and credentials",
+      "links": [
+        {
+          "label": "SEC Form N-1A strategy disclosures",
+          "href": "https://www.sec.gov/about/forms/form-n-1a.pdf"
+        },
+        {
+          "label": "SEC Form N-PORT holdings",
+          "href": "https://www.sec.gov/about/forms/formn-port.pdf"
+        },
+        {
+          "label": "Bloomberg asset-management tools",
+          "href": "https://professional.bloomberg.com/institutions/asset-management/"
+        },
+        {
+          "label": "Bloomberg workflow demonstration",
+          "href": "https://events.bloombergevents.com/event/website/d6a37e34-fc21-4cfc-801c-cfd979f09a47/landingPage"
+        },
+        {
+          "label": "California adviser guidance",
+          "href": "https://dfpi.ca.gov/regulated-industries/broker-dealers-and-investment-advisers/sec-investment-adviser/"
+        },
+        {
+          "label": "New York adviser FAQ",
+          "href": "https://ag.ny.gov/investment-advisers-faq"
+        },
+        {
+          "label": "CFA Institute charter requirements",
+          "href": "https://www.cfainstitute.org/programs/cfa-program/charter"
+        }
+      ]
+    }
+  ]
+}

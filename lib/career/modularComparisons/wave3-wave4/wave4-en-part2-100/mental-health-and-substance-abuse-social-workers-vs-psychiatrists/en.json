@@ -1,0 +1,628 @@
+{
+  "pairId": "mental-health-and-substance-abuse-social-workers-vs-psychiatrists",
+  "locale": "en",
+  "title": "Mental Health Social Worker vs. Psychiatrist: Choose Your Role in Care",
+  "shortTitle": "Mental Health Social Worker vs. Psychiatrist",
+  "description": "Compare mental health social work and psychiatry by daily work, education, licensing, pay and a safe practice exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A person misses a visit because a ride fell through. A social worker may help explore the access barrier and connect the person with services; a psychiatrist addresses medical questions as a physician. Mental health and substance abuse social work can include case management, advocacy and, when licensed and authorized, assessment and psychotherapy. Psychiatry includes medical assessment and treatment, which may include medication or psychotherapy. Choose by the work and preparation you want to own: both roles can work with the same person, and clinical social workers may also diagnose within their legal scope. A job title alone does not establish an individual’s authority.",
+    "roleA": {
+      "badgeTitle": "Mental health social worker",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Case manager, clinical social worker, mental health therapist",
+      "keywords": "Case management, referrals, psychotherapy, advocacy"
+    },
+    "roleB": {
+      "badgeTitle": "Psychiatrist",
+      "riasecLabel": "Holland ISC",
+      "aliases": "Psychiatrist, physician",
+      "keywords": "Medical assessment, treatment plan, medication, collaboration"
+    },
+    "interviewBoundaryTitle": "Ask what this role owns",
+    "interviewBoundaryQuestions": [
+      "Will this social work position include care coordination, clinical sessions, or both, and what supervision is provided?",
+      "Which responsibilities, call coverage and collaborative-care arrangements belong to this physician position?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe occupational interest patterns, not competence, suitability or a hiring decision. Your own interests and circumstances may differ."
+  },
+  "topology": {
+    "title": "Two contributions to one care team",
+    "summary": "This example separates access coordination and medical care. An actual organization defines assignments, consent and information sharing.",
+    "ariaLabel": "Two three-step paths connect through a care-team handoff.",
+    "leftZoneTitle": "Social work",
+    "leftSteps": [
+      {
+        "title": "Identify a need",
+        "detail": "Listen to the person and document the relevant access question within the assigned role."
+      },
+      {
+        "title": "Coordinate services",
+        "detail": "Identify possible resources, check consent and communicate the next action."
+      },
+      {
+        "title": "Follow through",
+        "detail": "Record whether the referral was reached or remains unresolved and share the agreed update."
+      }
+    ],
+    "centerZoneTitle": "Team handoff",
+    "upperBridge": {
+      "title": "Access update",
+      "line1": "Barrier and status",
+      "line2": "Only information shared under team policy"
+    },
+    "lowerBridge": {
+      "title": "Care plan update",
+      "line1": "Agreed follow-up",
+      "line2": "Owner and next contact"
+    },
+    "rightZoneTitle": "Psychiatry",
+    "rightSteps": [
+      {
+        "title": "Gather information",
+        "detail": "Review available history and communicate with the person and team within the physician role."
+      },
+      {
+        "title": "Assess and plan",
+        "detail": "Use medical training to assess the clinical question and discuss treatment options."
+      },
+      {
+        "title": "Review and communicate",
+        "detail": "Document the plan and arrange follow-up with the team under organizational policy."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work and its costs",
+    "summary": "Use the first five dimensions to compare the work; expand for entry, handoffs and movement between paths.",
+    "roleAColumn": "Mental health social worker",
+    "roleBColumn": "Psychiatrist",
+    "expandButtonLabel": "Show 3 more rows: entry, handoffs and career movement",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "0",
+        "dimension": "Deliverable",
+        "roleA": "A service plan or referral record can identify a barrier, resource and follow-up owner. A licensed clinical social worker can also produce an assessment and provide psychotherapy within state scope. The job description determines whether the position is clinical, community-focused or a combination.",
+        "roleB": "A medical evaluation and treatment plan connect the person’s clinical history, assessment and options. A psychiatrist may prescribe, provide psychotherapy or consult with another clinician. The exact mix depends on the assignment, privileges and setting.",
+        "defaultVisible": true
+      },
+      {
+        "id": "1",
+        "dimension": "Employers and tracks",
+        "roleA": "Mental health and substance use programs, community organizations, hospitals and clinics offer different contexts. A community role may emphasize access and advocacy; a clinical role may include individual or group therapy. Compare the actual caseload and supervision rather than treating every listing as the same job.",
+        "roleB": "Hospitals, clinics and other medical settings employ psychiatrists; consultation and collaborative care are further arrangements. An inpatient assignment, outpatient practice and consultation role have different handoffs and hours. Ask what the job actually includes before comparing schedules.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Authority and sign-off",
+        "roleA": "A license and supervision status matter. A social worker may coordinate referrals, while clinical activities depend on state rules and authorization. A case-management title does not itself grant independent clinical authority; an LCSW is not automatically the prescribing physician.",
+        "roleB": "A psychiatrist practices medicine under a physician license and the organization’s privileges. An assignment can involve direct care or consultation to another clinician. The treating clinician retains the decisions assigned to that person; a recommendation is not itself a completed prescription.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools and materials",
+        "roleA": "A referral directory, service plan, progress note and electronic record help a worker track whether contact happened. Record the person’s stated needs and an agreed follow-up, while following privacy and consent rules; a copied list of resources does not establish that access was secured.",
+        "roleB": "A medical history, clinical note and treatment plan support medical assessment. Electronic records and medication information can organize information, but the physician checks the facts and is accountable for medical decisions. Protect access and share only through the organization’s approved process.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Work environment and costs",
+        "roleA": "Direct conversations about distress, poverty or substance use can be emotionally demanding. Community and clinical settings may combine office work with coordination across agencies. Ask about caseloads, crisis support, travel between locations, supervision and protected documentation time.",
+        "roleB": "The physician route can include clinic or hospital work, documentation, team consultation and responsibility for medical decisions. Ask about patient volume, appointment length, after-hours call and administrative support. Medical education, exams and residency add years and financial costs before independent practice.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Education and entry",
+        "roleA": "A bachelor’s degree can support some social service roles, but clinical social work generally requires graduate education and supervised experience under state rules. California lists an accredited MSW, supervised experience and examinations for its LCSW route. Confirm a program and training plan with the relevant board.",
+        "roleB": "A psychiatrist completes medical education and specialty residency training. Physician licensure is administered by the state; residency and specialty certification are distinct from the state license itself. Compare tuition, loan terms, training pay and time before applying, not just eventual wage rates.",
+        "defaultVisible": false
+      },
+      {
+        "id": "6",
+        "dimension": "Handoff and follow-up",
+        "roleA": "A person’s stated transportation problem may lead to a resource discussion or referral if that is within the worker’s assignment. Record the next step and whether it was actually completed. A screening response alone cannot prove which resource is suitable or that a person received it.",
+        "roleB": "In a team, a psychiatrist may review clinical information and communicate a medical recommendation. A clinician assigned to the treatment relationship makes and documents the relevant decision. Do not infer that a psychiatrist approves every social service referral or owns every subsequent contact.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Changing paths",
+        "roleA": "A social worker brings communication, systems knowledge and team collaboration to an exploration of medicine. Those skills do not substitute for medical school, residency or licensure. Compare prerequisites and the opportunity cost of leaving or reducing paid work during study.",
+        "roleB": "A physician exploring social work can bring clinical and team experience, but a medical degree is not automatically an MSW or LCSW. Look separately at community coordination positions and licensed social-work practice; verify training and credential requirements before paying for a program.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An access barrier and a care-team handoff",
+    "summary": "This invented administrative scenario contains no real patient information or clinical decision. Organization rules and the person’s choices govern actual care.",
+    "triggerLabel": "Situation: ",
+    "triggerBody": "A planned visit was missed. A paper note says the person wants information about transport; the reason for the missed visit and any next appointment remain unconfirmed.",
+    "triggerCaveat": "In this exercise the team coordinator assigns an access follow-up to the social worker. The clinician responsible for medical care decides any clinical action under the real organization’s procedures.",
+    "rows": [
+      {
+        "stage": "Clarify the request",
+        "roleLabel": "Mental health social worker",
+        "tone": "roleA",
+        "verifiedFacts": "The paper note requests transport information.",
+        "openGaps": "Availability, preference and reason for the missed visit are unknown.",
+        "actionAndApproval": "Check the request and consent before sharing details; identify possible information, not a completed service."
+      },
+      {
+        "stage": "Separate medical work",
+        "roleLabel": "Psychiatrist",
+        "tone": "roleB",
+        "verifiedFacts": "The visit is not confirmed as rescheduled.",
+        "openGaps": "The note does not provide a clinical history or treatment decision.",
+        "actionAndApproval": "The assigned clinician reviews clinical questions under the team process; no medical decision follows from the transport note alone."
+      },
+      {
+        "stage": "Close the loop",
+        "roleLabel": "Team coordinator",
+        "tone": "roleA",
+        "verifiedFacts": "The access task has an assigned owner in this simulation.",
+        "openGaps": "The person’s response and available appointment are not yet known.",
+        "actionAndApproval": "Record the agreed next contact and its owner; follow the organization’s approved procedure for any information handoff."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Check the handoff",
+    "recoveryAcceptanceCriteria": "The access update identifies an owner, next contact and current status; an appointment is called confirmed only when the relevant team and person confirm it. Unresolved items remain open."
+  },
+  "payAndCerts": {
+    "title": "Pay, training costs and credentials",
+    "summary": "Compare employee wage distributions and the time and cost of each route.",
+    "salaryHeading": "Read the pay figures in context",
+    "salaryBody": "The national 2025 OEWS employee figures are the same market, year, annual unit and two distinct detailed occupational categories. At the 10th, 25th, 50th, 75th and 90th percentiles, mental health and substance abuse social workers earn $39,740, $47,070, $60,280, $79,730 and $104,170; psychiatrists earn $84,060, $154,150, $281,870, $362,740 and $446,520. The psychiatrist median is substantially higher, yet social work's 90th percentile exceeds psychiatry's 10th percentile by $20,110. The medians differ by $221,590 as an arithmetic comparison, not a causal estimate of the effect of choosing a profession. These are distribution points across different employees, not the expected income of an individual at successive career stages. OEWS estimates wages for covered employees, excluding overtime premiums and benefits; they do not establish private-practice net income.\n\nAn offer may specify an annual salary or hourly rate, paid hours, on-call or shift arrangements, and benefits. A clinical employer may also use productivity-based or other incentives: the written agreement determines whether any apply and how they are calculated. A medical residency is a paid training period, whereas education and qualification expenses can precede full independent practice in either route. Compare tuition after grants, living costs, borrowing and interest alongside earnings while training. A fifth-year cash-flow comparison depends on the actual program length, start date, financing and employment, so no universal winner follows from the wage median alone.\n\nTo compare offers in the same city and at a similar career stage, calculate guaranteed paid hours times the base rate or confirmed salary, then separately list call, additional shifts, bonuses, benefits, paid leave, licensing and supervision costs, commuting and debt payments. Keep any unguaranteed productivity payment separate. A role limited to scheduling or data entry may offer less exposure to the care coordination, therapy or medical decision-making you wish to learn; check what the written role and supervision actually permit.",
+    "certs": [
+      {
+        "name": "Licensed Clinical Social Worker (LCSW)",
+        "officialScope": "Clinical social work is regulated by states. California lists an accredited MSW, registration, supervised experience and examinations on its LCSW pathway.",
+        "workplaceBoundary": "A license is distinct from an employer’s job assignment and supervision policy; not every social service job is an LCSW position.",
+        "verificationTips": "Check the state board’s current application pathway and approved experience requirements.",
+        "officialLinks": [
+          {
+            "label": "California LCSW requirements",
+            "href": "https://www.bbs.ca.gov/applicants/lcsw"
+          }
+        ]
+      },
+      {
+        "name": "Physician and surgeon license",
+        "officialScope": "California’s medical board lists approved medical education, postgraduate training and examinations for the physician and surgeon license. Georgia’s board separately specifies physician application and training requirements.",
+        "workplaceBoundary": "Physician licensure permits medical practice within the law; psychiatry specialty training and employer privileges are separate questions.",
+        "verificationTips": "Check the licensing board in the state of practice and the institution’s privileges.",
+        "officialLinks": [
+          {
+            "label": "California physician license",
+            "href": "https://www.mbc.ca.gov/Licensing/Physicians-and-Surgeons/Apply/Physicians-and-Surgeons-License/"
+          },
+          {
+            "label": "Georgia physician requirements",
+            "href": "https://medicalboard.georgia.gov/physician-license-requirements"
+          }
+        ]
+      },
+      {
+        "name": "Psychiatry specialty training",
+        "officialScope": "Psychiatry is a medical specialty with accredited residency programs. Specialty certification is distinct from a state physician license.",
+        "workplaceBoundary": "An employer may require or prefer a specific credential; a resident’s role and supervision are set by the training program.",
+        "verificationTips": "Review program accreditation and the employer’s stated credential requirements.",
+        "officialLinks": [
+          {
+            "label": "ACGME psychiatry resources",
+            "href": "https://www.acgme.org/Specialties/Psychiatry/Documents-and-Resources"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the terms",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Hours",
+        "question": "What hours, call and documentation time are paid?"
+      },
+      {
+        "label": "Scope",
+        "question": "Which decisions and notes belong to this role and who supervises?"
+      },
+      {
+        "label": "Training",
+        "question": "Which education, license and supervised experience are required?"
+      },
+      {
+        "label": "Pay",
+        "question": "How does the employer grade clinical, call or supervisory responsibilities?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day practice",
+    "title": "Build a safe paper portfolio",
+    "summary": "Choose either track. The four weekly artifacts use public information or invented administrative data. They do not provide supervised clinical experience, licensure or a job guarantee.",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "Social work exploration",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Map five O*NET tasks into coordination, clinical and shared-team columns. Mark which clinical activities require state-specific verification; completion means another reader can identify each source and each unknown."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build an invented service directory with three clearly labeled hypothetical resources and access conditions marked unknown. Add a question for checking each resource; do not contact or refer a real person."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draw a closed-loop referral flow showing request, consent checkpoint, status and follow-up owner. Use no real records and mark all contacts as simulated. A reader should be able to distinguish a referral request from confirmed access."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Compare California and Texas LCSW boards’ published routes in a two-column worksheet. Record source, date, supervision and unknown requirements. Do not decide anyone’s eligibility."
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "Psychiatry exploration",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Sort five O*NET psychiatrist tasks into gathering information, medical treatment and collaboration. Cite the public task list and label the result an educational map, not clinical work."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a blank timeline from medical education through psychiatry residency using public program information. Mark program-specific duration, admission and costs as questions to verify rather than promises."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a simulated team agenda about appointment access without symptoms, diagnosis, prescriptions or personal information. List what is known, what remains unknown and who is assigned an administrative follow-up in your invented team."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a hypothetical offer-comparison spreadsheet with annual salary, call, paid time and education costs as invented inputs. Check each formula and separate guaranteed pay from variable amounts; do not predict a real physician’s earnings."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills and work conditions",
+    "summary": "Use the lists independently. Neither is a score or a judgment of clinical ability.",
+    "skillsHeading": "Skills to develop",
+    "skillsOptions": [
+      {
+        "id": "listen",
+        "track": "roleA",
+        "label": "Listen and document",
+        "summary": "Capture a person’s stated service need accurately.",
+        "interviewQuestions": [
+          "How does a new worker learn documentation and referral follow-up?"
+        ]
+      },
+      {
+        "id": "coordinate",
+        "track": "roleA",
+        "label": "Track a referral",
+        "summary": "Separate a request from a confirmed service.",
+        "interviewQuestions": [
+          "Who follows a referral that remains open?"
+        ]
+      },
+      {
+        "id": "medical",
+        "track": "roleB",
+        "label": "Organize information",
+        "summary": "Identify missing information before a medical discussion.",
+        "interviewQuestions": [
+          "How does the physician receive information from the team?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleB",
+        "label": "Communicate a plan",
+        "summary": "Explain the next action and the responsible team member.",
+        "interviewQuestions": [
+          "How are recommendations and decisions documented?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "time",
+        "label": "Training time",
+        "summary": "Consider years of education and supervised work.",
+        "interviewQuestions": [
+          "What training and supervision does this role require?"
+        ]
+      },
+      {
+        "id": "emotion",
+        "label": "Emotional demands",
+        "summary": "Direct work can involve distress and uncertainty.",
+        "interviewQuestions": [
+          "What support is available after a difficult case?"
+        ]
+      },
+      {
+        "id": "hours",
+        "label": "Schedule and call",
+        "summary": "Examine the actual shift, call and paid documentation time.",
+        "interviewQuestions": [
+          "What are the hours and how is call compensated?"
+        ]
+      },
+      {
+        "id": "funding",
+        "label": "Income and debt",
+        "summary": "Net education cost and paid work during training affect cash flow.",
+        "interviewQuestions": [
+          "What costs and paid training are included?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would I own in this position?",
+      "Who supports or supervises the next decision?"
+    ],
+    "crossTrackNote": "An interest in a skill and acceptance of a working condition are separate decisions.",
+    "offlinePrintHint": "Save the questions you want to take to an informational interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try one track in five minutes",
+    "summary": "Choose one track and work on paper using the public SAMHSA interagency referral form. This invented case contains no real person or clinical record. Do not enter private data, diagnose, prescribe or decide licensure. The old form illustrates information flow, not current diagnostic standards.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "SAMHSA interagency referral form: printed page 196, PDF page 1",
+        "href": "https://www.ncbi.nlm.nih.gov/sites/books/NBK138718/bin/part2_ch2-fm5.pdf",
+        "note": "Behavioral Health Services for People Who Are Homeless, TIP 55, HHS SMA 13-4734 (2013). This exercise adapts selected form fields; SAMHSA does not endorse it."
+      }
+    ],
+    "factSummaryHeading": "Paper case: ",
+    "factSummarySegments": [
+      {
+        "text": "Invented record: the form’s referral date is October 1; the referring person and team/agency fields are blank. The case-management-needs field says transport information is requested, while the current-symptoms and treatment-involvement fields are blank. Resource availability and contact status are unknown. Review date is October 3. Blank means undocumented, not proof no action occurred. A coordinator in this simulation finds the appropriate owner."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Service coordination",
+      "instruction": "Calculate elapsed days between the form’s referral date and the review date. Draft a coordination note using the referring-person, team/agency and case-management-needs fields. Identify a next administrative step without claiming a completed referral."
+    },
+    "taskB": {
+      "title": "Track B: Psychiatric information review",
+      "instruction": "Calculate elapsed days between the form’s referral date and the review date. Draft an information-gap note using the current-symptoms and treatment-involvement fields, and request confirmation from the authorized clinical team without inferring a clinical finding."
+    },
+    "rubricTitle": "Check your work",
+    "rubricHeading": "Four checks for each selected track",
+    "rubricPassRule": "Choose one track. Meet both shared checks and both checks for your selected track; each track has four checks.",
+    "rubricItems": [
+      "Both: Identify October 1 as the form referral date, October 3 as the invented review date, and calculate two elapsed days.",
+      "Both: Treat blank fields as undocumented and do not invent a diagnosis, prescription or completed action.",
+      "Track A: Identify blank referring-person and team/agency fields and the stated transport information request.",
+      "Track A: Ask the coordinator to identify an owner and check resource status without declaring the referral complete.",
+      "Track B: Identify the blank current-symptoms and treatment-involvement fields as missing information.",
+      "Track B: Request verification from the authorized clinical team without interpreting symptoms or making a treatment decision."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Coordination note: the form referral date is October 1 and the invented review date is October 3, two elapsed days later. Referring person and team/agency are blank, so those details are undocumented; the blanks do not prove no action occurred. The case-management-needs field requests transport information, but resource and contact status are unknown. I would ask the coordinator to identify the team owner and check resource and follow-up status. I would leave the referral open rather than describe it as complete, and would not add a diagnosis or prescription.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Information review: the form referral date is October 1 and the invented review date is October 3, a two-day interval. The current-symptoms and treatment-involvement fields are blank. These items are undocumented; blank fields do not prove there were no symptoms or previous treatment. I would request verification from the authorized clinical team using its approved process. I cannot infer a clinical finding, make a diagnosis or recommend treatment from this record. The transport resource and contact status are also unknown; no completed action should be assumed."
+  },
+  "tools": {
+    "title": "Choose your next useful step",
+    "summary": "Select the tool that answers your current question; you do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "interest",
+        "badge": "Explore",
+        "meta": "Interest",
+        "tone": "roleA",
+        "title": "Holland career interest test",
+        "description": "Explore the activities you want to investigate.",
+        "purposeHint": "Use this when you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "workstyle",
+        "badge": "Compare",
+        "meta": "Work style",
+        "tone": "roleB",
+        "title": "Career planning and work style test",
+        "description": "Consider work preferences and conditions.",
+        "purposeHint": "Use this when working style is your open question.",
+        "ctaLabel": "Explore work style",
+        "href": "/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two careers",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose two occupations and examine their differences.",
+        "purposeHint": "Use this when another pair is on your shortlist.",
+        "ctaLabel": "Compare careers",
+        "href": "/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "Next action",
+        "tone": "accent",
+        "title": "Career interest worksheet",
+        "description": "Record questions, evidence and your next step.",
+        "purposeHint": "Use this to prepare for an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Mental health and substance abuse social workers",
+        "href": "/career/jobs/mental-health-and-substance-abuse-social-workers"
+      },
+      {
+        "label": "Psychiatrists",
+        "href": "/career/jobs/psychiatrists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-0",
+      "question": "Can a clinical social worker provide therapy?",
+      "answer": "Yes, within the license, training and state scope. The social-work occupation includes counseling, coordination and prevention, but not every job or social worker has the same clinical authorization. California describes a graduate education and supervised experience route to LCSW licensure. Read the posting for the actual position and use the state board to verify a credential and supervision requirements."
+    },
+    {
+      "id": "faq-1",
+      "question": "Is a psychiatrist the only person who can diagnose?",
+      "answer": "No. Scope depends on profession and jurisdiction. Psychiatrists are physicians who can conduct medical assessment; clinical social workers can also assess and diagnose within applicable state law. Neither a shared word such as diagnosis nor a job title makes their education, authority or medical responsibilities identical. A treatment team’s assignments determine the handoff."
+    },
+    {
+      "id": "faq-2",
+      "question": "Which role pays more?",
+      "answer": "The national 2025 employee median is higher for psychiatrists, but the longer medical training route changes when physician earnings can begin. An offer can set fixed annual salary or an hourly rate, separately define payment for call or shifts, and potentially include performance-based pay; verify each item in writing rather than assuming either job includes a bonus. Compare tuition after grants, borrowing, interest, paid training and guaranteed hours. Check whether the employer recognizes supervision, clinical scope or call when setting a pay grade. Avoid a position limited to clerical repetition if your goal is substantive coordination or clinical work. Convert offers from the same city and career stage into guaranteed annual pay, then separately account for benefits and personal expenses."
+    },
+    {
+      "id": "faq-3",
+      "question": "Can a social worker become a psychiatrist?",
+      "answer": "Yes, by completing the medical education, specialty residency and state physician requirements. Experience in counseling or coordinating care can inform the transition, but it does not replace medical prerequisites or confer physician licensure. Before committing to a program, make a timeline of admission requirements, education costs, available aid and paid training. Check the state board and the specific program for current requirements."
+    },
+    {
+      "id": "faq-4",
+      "question": "Can a psychiatrist become a clinical social worker?",
+      "answer": "A physician can explore the field, but a medical degree is not automatically an MSW or an LCSW. Check the state’s education, experience and examination rules for that credential. If the work you want is community coordination rather than licensed clinical social work, examine job descriptions separately; the duties and requirements of a particular role may differ."
+    },
+    {
+      "id": "faq-5",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A spreadsheet or electronic record can organize referral status or a draft administrative note. A person must verify the information, protect confidential records and work within the organization’s procedures and professional scope. A generated note is not a completed referral, a diagnosis or an approved treatment plan. These examples do not establish a percentage of either profession that will be replaced."
+    },
+    {
+      "id": "faq-6",
+      "question": "Which path fits someone who likes helping people?",
+      "answer": "Begin with the work you want to practice rather than a general desire to help. Compare ongoing access coordination and authorized psychotherapy with medical assessment, treatment and the physician’s training route. Use the paper exercise to compare styles of handoff, then ask about caseload, supervision, call and costs in actual positions. Both fields contain diverse roles, so one task cannot decide your fit."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work-pay",
+      "title": "Work and wage evidence",
+      "links": [
+        {
+          "label": "Social work tasks",
+          "href": "https://www.onetonline.org/link/summary/21-1023.00"
+        },
+        {
+          "label": "Psychiatrist tasks",
+          "href": "https://www.onetonline.org/search/task/choose/29-1223.00"
+        },
+        {
+          "label": "Social work wage distribution",
+          "href": "https://www.onetonline.org/link/localwages/21-1023.00?st=CA"
+        },
+        {
+          "label": "Psychiatrist wage distribution",
+          "href": "https://www.onetonline.org/link/localwages/29-1223.00?st=CA"
+        },
+        {
+          "label": "2025 OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "Social worker handbook",
+          "href": "https://www.bls.gov/ooh/community-and-social-service/social-workers.htm"
+        },
+        {
+          "label": "Physician handbook",
+          "href": "https://www.bls.gov/ooh/healthcare/physicians-and-surgeons.htm"
+        },
+        {
+          "label": "O*NET® OnLine by U.S. Department of Labor, Employment and Training Administration: content license (CC BY 4.0); FermatMind adapted occupational descriptions; no endorsement implied",
+          "href": "https://www.onetonline.org/help/license"
+        },
+        {
+          "label": "Creative Commons Attribution 4.0 license",
+          "href": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "title": "Training and public materials",
+      "links": [
+        {
+          "label": "California LCSW",
+          "href": "https://www.bbs.ca.gov/applicants/lcsw"
+        },
+        {
+          "label": "California physician licensing",
+          "href": "https://www.mbc.ca.gov/Licensing/Physicians-and-Surgeons/Apply/Physicians-and-Surgeons-License/"
+        },
+        {
+          "label": "Georgia physician licensing",
+          "href": "https://medicalboard.georgia.gov/physician-license-requirements"
+        },
+        {
+          "label": "Social work licensing overview",
+          "href": "https://www.aswb.org/licenses/how-to-get-a-license/"
+        },
+        {
+          "label": "Psychiatry training resources",
+          "href": "https://www.acgme.org/Specialties/Psychiatry/Documents-and-Resources"
+        },
+        {
+          "label": "Texas LCSW requirements",
+          "href": "https://bhec.texas.gov/texas-state-board-of-social-worker-examiners/applying-for-a-social-work-license/how-to-become-an-lcsw/"
+        },
+        {
+          "label": "Texas social work rulebook",
+          "href": "https://bhec.texas.gov/wp-content/uploads/2026/04/SW-Rulebook-2026-March.pdf"
+        },
+        {
+          "label": "BLS percentile explanation",
+          "href": "https://www.bls.gov/oes/oes_perc.htm"
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        },
+        {
+          "label": "HHS privacy rule",
+          "href": "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html"
+        },
+        {
+          "label": "ACGME psychiatry program requirements",
+          "href": "https://www.acgme.org/specialties/psychiatry/program-requirements-and-faqs-and-applications/"
+        },
+        {
+          "label": "SAMHSA TIP 55 interagency referral form, 2013, printed page 196",
+          "href": "https://www.ncbi.nlm.nih.gov/sites/books/NBK138718/bin/part2_ch2-fm5.pdf"
+        }
+      ]
+    }
+  ]
+}

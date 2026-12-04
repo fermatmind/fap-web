@@ -1,0 +1,572 @@
+{
+  "pairId": "cutters-and-trimmers-hand-vs-machine-feeders-and-offbearers",
+  "locale": "en",
+  "title": "Hand Cutter vs. Machine Feeder: Shape the Product or Keep Materials Moving?",
+  "shortTitle": "Hand Cutter vs. Machine Feeder",
+  "description": "Compare hand cutting and trimming with machine feeding and offbearing through tasks, pay, working conditions, and a paper-only exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "Imagine a fabric piece that needs its excess edge trimmed, and a separate production line that needs material supplied and finished pieces taken away. The hand cutter focuses on shaping or finishing individual material; the machine feeder or offbearer helps material move into or out of equipment. Both may inspect and handle products, but their immediate work and the equipment around them differ.",
+    "roleA": {
+      "badgeTitle": "Hand cutter and trimmer",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Also described as a hand cutter, trimmer, or material cutter.",
+      "keywords": "Work order · template · shears · finished edge"
+    },
+    "roleB": {
+      "badgeTitle": "Machine feeder and offbearer",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Also described as a machine feeder, offbearer, or production feeder.",
+      "keywords": "Material flow · conveyor · product identification · production record"
+    },
+    "interviewBoundaryTitle": "Two questions that separate the work",
+    "interviewBoundaryQuestions": [
+      "For the hand-cutting position, which material and product would I work on, and how are dimensions and quality requirements communicated?",
+      "For the feeder or offbearer position, which materials and equipment are involved, and who receives a discrepancy in a production record?"
+    ],
+    "riasecBoundaryNote": "The Holland labels describe occupational interest patterns in FermatMind's career data. They do not establish dexterity, physical readiness, training, or suitability for a specific job."
+  },
+  "topology": {
+    "title": "Two ways to contribute to production",
+    "summary": "These paths describe the information and outputs associated with each occupation. Actual assignments and authority differ by employer.",
+    "ariaLabel": "Three stages for hand cutting and three stages for material feeding and offbearing, connected by product information and handoff.",
+    "leftZoneTitle": "Hand cutter and trimmer",
+    "leftSteps": [
+      {
+        "title": "Read the product requirements",
+        "detail": "A work order can identify dimensions, cutting locations, and quantities. A template, rule, or pattern gives context for the particular material. For example, a cut-and-sew apparel employer and a furniture manufacturer may use different materials and quality specifications."
+      },
+      {
+        "title": "Shape or finish material",
+        "detail": "The occupation includes cutting, shaping, or trimming materials and identifying defects. Products and tools vary with the employer and material."
+      },
+      {
+        "title": "Identify the result",
+        "detail": "The finished item or batch needs to remain identifiable for the next process. A question about dimensions or a defect needs a clear handoff."
+      }
+    ],
+    "centerZoneTitle": "Product and information",
+    "upperBridge": {
+      "title": "A shared production context",
+      "line1": "Both roles may encounter product specifications and quality information.",
+      "line2": "A hand-cutting task does not imply that the same worker feeds a machine."
+    },
+    "lowerBridge": {
+      "title": "A useful handoff",
+      "line1": "Identify the material or record and state what remains uncertain.",
+      "line2": "Passing information does not grant authority to operate equipment."
+    },
+    "rightZoneTitle": "Machine feeder and offbearer",
+    "rightSteps": [
+      {
+        "title": "Identify material and assignment",
+        "detail": "The worker needs to know the material, equipment, product, and instructions associated with the assigned production process. A converted-paper plant and a sawmill can organize material flow differently; the job posting determines the actual setting."
+      },
+      {
+        "title": "Support material flow",
+        "detail": "Tasks can include supplying material to equipment or receiving processed items. A conveyor, cart, or other moving device may be part of the work."
+      },
+      {
+        "title": "Account for the output",
+        "detail": "The occupation includes inspecting material and recording operational or production information. An unresolved difference belongs in the handoff."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences to compare before applying",
+    "summary": "The first four rows explain the immediate work and its costs. Expand the remaining four for entry, supervision, employers, and progression.",
+    "roleAColumn": "Hand cutter and trimmer",
+    "roleBColumn": "Machine feeder and offbearer",
+    "expandButtonLabel": "Show 4 more dimensions",
+    "collapseButtonLabel": "Hide entry, supervision, employers, and progression",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Immediate output",
+        "roleA": "A cut, shaped, or trimmed piece is the immediate product. The worker relates the material to a work order, dimensions, or a pattern and may mark or separate pieces with defects.",
+        "roleB": "The immediate contribution is the movement and accounting of material entering or leaving equipment. The worker may identify and inspect products and record production information.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "Depending on the product, the task may involve a template, rule, straightedge, shears, knife, or hand-held power tool. O*NET lists materials including textiles, glass, stone, and metal; an individual job need not cover all of them.",
+        "roleB": "A conveyor, hand truck, cart, scale, or production record may be relevant to material flow and identification. O*NET also lists machine controls among the occupation's tasks, but the actual assignment and training determine who is authorized to use them.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working conditions and the real cost",
+        "roleA": "Manual handling, attention to dimensions, repetitive movements, and exposure to sharp tools can be significant parts of a position. If repeated close work with the same material or a production pace is unacceptable, investigate that before accepting an offer.",
+        "roleB": "The work may involve moving material around production equipment and coordinating with its pace. Physical demands, noise, and shift schedules vary by site. A higher hourly offer may not compensate you for a schedule or handling requirement you cannot sustain.",
+        "defaultVisible": true
+      },
+      {
+        "id": "quality",
+        "dimension": "Quality and information",
+        "roleA": "A dimensional mismatch or visible defect concerns the specific material and product requirement. A useful report identifies the item and the uncertain requirement rather than declaring the entire batch acceptable.",
+        "roleB": "A missing quantity, product identifier, or inspection result can interrupt a reliable production handoff. A useful record distinguishes what was actually recorded from a number that still needs confirmation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and training",
+        "roleA": "A college degree is not established as a universal requirement by the task material. The specific employer's education requirement, paid training, product instruction, and assessment remain questions to verify.",
+        "roleB": "The same caution applies: the occupation title alone does not establish a particular diploma requirement or a worker's authority on a machine. Ask what the employer teaches, whether training is paid, and how the assigned tasks are documented.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Responsibility and authorization",
+        "roleA": "Reading or preparing a product note is different from approving a change to dimensions or releasing a batch. The employer's actual responsibilities determine who can make those decisions.",
+        "roleB": "Recording a discrepancy is different from authorizing machine use, maintenance, or a return to service. Do not infer equipment authority from an occupation title or from a completed paper exercise.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and local opportunities",
+        "roleA": "The May 2024 BLS national industry snapshot lists furniture manufacturing, cut-and-sew apparel, plastics and textile mills among industries employing hand cutters and trimmers. A furniture shop’s upholstery material and an apparel maker’s cut pieces pose different product and quality questions; ask which material and pattern the employer actually uses.",
+        "roleB": "The same May 2024 BLS snapshot lists warehousing, animal processing, converted paper, sawmills and printing among industries employing machine feeders and offbearers. Material flow in paper conversion differs from moving timber at a sawmill. Ask about product, paid instruction, handling demands and shift schedule; a historical national table does not predict local openings.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Transfer and progression",
+        "roleA": "Experience reading product requirements and noticing defects can help you discuss a move into another production role. It does not automatically qualify you to operate another employer's machine or approve its work.",
+        "roleB": "Experience with material identification and production records can be useful when applying for a different production assignment. A move into machine operation, quality inspection, or supervision depends on the employer's training and selection process.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One product, two questions that should not be combined",
+    "summary": "A product team can receive a question about an item's dimensions and a separate question about the material record. The distinction is useful even when the two duties are performed at different workplaces.",
+    "triggerLabel": "Decision point: ",
+    "triggerBody": "A hand-cutting note needs the relevant product requirement before a dimensional question can be resolved. A material-flow record needs its product identification and quantity checked before a discrepancy can be explained.",
+    "triggerCaveat": "This is a paper discussion of responsibilities, not a report about a real facility or an instruction to handle materials or equipment.",
+    "rows": [
+      {
+        "stage": "1. Product question",
+        "roleLabel": "Hand cutter and trimmer",
+        "tone": "roleA",
+        "verifiedFacts": "The occupation includes reading work orders for dimensions and quantities and identifying defects in products.",
+        "openGaps": "The occupational description does not provide the dimensions, acceptance criteria, or decision-maker for a particular product.",
+        "actionAndApproval": "The worker can identify the product and communicate the unresolved question. The person responsible under the employer's process decides the product disposition."
+      },
+      {
+        "stage": "2. Material record",
+        "roleLabel": "Machine feeder and offbearer",
+        "tone": "roleB",
+        "verifiedFacts": "The occupation includes product identification, inspection, and recording production information.",
+        "openGaps": "An occupational task list does not establish the correct quantity for a particular batch or the condition of a particular machine.",
+        "actionAndApproval": "The worker can identify the record and the missing information for the designated recipient. A record does not authorize machine use or maintenance."
+      },
+      {
+        "stage": "3. Document handoff",
+        "roleLabel": "Reviewer and coordinator",
+        "tone": "neutral",
+        "verifiedFacts": "The two questions concern different evidence: a product requirement and a material record.",
+        "openGaps": "Neither a draft note nor a reviewer comment establishes that a production or safety decision has been made.",
+        "actionAndApproval": "For the paper exercise below, the writer sends a draft to a reviewer. A returned draft is corrected and resubmitted. After review, a separate coordinator decides whether the document may be sent to the recordkeeper."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the paper handoff?",
+    "recoveryAcceptanceCriteria": "The note identifies its source and unresolved question. A returned note is revised and reviewed again. Reviewer approval comes before the coordinator's separate decision to approve sending the note to the designated recordkeeper. This closes the exercise's document route only; it does not approve equipment or production work.",
+    "defenseLayerNote": "A product decision, a production record, a document review, and permission to work on equipment are separate matters. Do not use a conclusion from one as a substitute for another."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation, and workplace requirements",
+    "summary": "National employee wages help frame a search. The hours, training, and conditions in a specific offer determine what you can actually compare.",
+    "salaryHeading": "Read the full distributions",
+    "salaryBody": "Machine feeders and offbearers have the higher national median, but the hand cutter's 75th percentile is above the feeder's median: the distributions overlap. In May 2025 U.S. OEWS annual estimates, the 10th, 25th, 50th, 75th, and 90th percentiles were $26,630, $34,050, $38,020, $47,850, and $57,870 for hand cutters and trimmers, and $32,220, $36,420, $41,220, $48,480, and $58,160 for machine feeders and offbearers. These are national estimates for covered wage and salary employees, in U.S. dollars per year. OEWS straight-time gross wages exclude overtime premiums and employer benefit costs; the distributions do not predict an individual offer.\n\nCompare the written hourly base rate and guaranteed hours first. Then list shift differentials, overtime, production incentives, and benefits separately. A bonus dependent on output is not the same as guaranteed base pay. Ask whether initial training is paid and whether the offer guarantees the hours used in a quoted annual figure. The available task sources do not establish a universal entry credential, training cost, or hiring standard for either role.\n\nFor comparable local offers, annualize guaranteed base pay using the actual guaranteed hours, then add conditional amounts only under their stated conditions. Include commuting, childcare, tools or course costs if the employee must pay them, and the effect of an overnight or rotating schedule. By year five, accumulated earnings can differ because of paid learning time, hours, raises, debt, and job changes. Neither national percentile table establishes which individual will be ahead.",
+    "certs": [
+      {
+        "name": "Employer task training",
+        "officialScope": "The occupational task descriptions identify activities associated with each occupation; they do not prescribe one universal certificate for every job.",
+        "workplaceBoundary": "A course completion card does not by itself establish hiring, assignment, or authority on a particular machine. The available sources do not establish an occupation-wide license for either title.",
+        "verificationTips": "Ask which product, equipment, instruction, and paid training belong to the actual position, and who documents qualification for assigned duties.",
+        "officialLinks": [
+          {
+            "label": "O*NET: Hand cutters and trimmers",
+            "href": "https://www.onetonline.org/link/summary/51-9031.00"
+          },
+          {
+            "label": "O*NET: Machine feeders and offbearers",
+            "href": "https://www.onetonline.org/link/summary/53-7063.00"
+          }
+        ]
+      },
+      {
+        "name": "California machinery guarding example",
+        "officialScope": "California's general industry rule addresses specified hazardous machine motions and components that are not guarded by the machine frame or location.",
+        "workplaceBoundary": "Section 4002 expressly excludes points of operation and directs readers to other provisions for those requirements. It is a machinery rule, not a personal occupational license.",
+        "verificationTips": "Use the official text to identify the rule's scope and ask the employer how the actual workplace's requirements and training are handled.",
+        "officialLinks": [
+          {
+            "label": "California Code of Regulations, Title 8, section 4002",
+            "href": "https://www.dir.ca.gov/title8/4002.html"
+          }
+        ]
+      },
+      {
+        "name": "Texas machinery safety guidance",
+        "officialScope": "The Texas Department of Insurance publishes educational guidance describing machine hazards, safeguards, training, and the distinction between a stop button and hazardous-energy isolation.",
+        "workplaceBoundary": "This guidance is educational material, not a state occupational license or a replacement for the rules and procedures governing a particular workplace.",
+        "verificationTips": "Ask what equipment the role involves, what training is provided, and who is authorized to address equipment concerns. Do not infer a universal state credential from the guidance.",
+        "officialLinks": [
+          {
+            "label": "Texas Department of Insurance: Machine guarding",
+            "href": "https://www.tdi.texas.gov/tips/safety/machine-guarding.html"
+          }
+        ]
+      },
+      {
+        "name": "California garment business example",
+        "officialScope": "California requires persons engaged in garment manufacturing as defined by its Labor Code to register as a manufacturer or contractor.",
+        "workplaceBoundary": "This is a business rule for covered garment activity, not a universal individual cutter or feeder license.",
+        "verificationTips": "Identify whether the business and activity fall within the statutory definition, then verify current requirements.",
+        "officialLinks": [
+          {
+            "label": "California garment registration rule",
+            "href": "https://www.dir.ca.gov/t8/13630.html"
+          }
+        ]
+      },
+      {
+        "name": "Texas workforce area example",
+        "officialScope": "The Texas Workforce Commission growth-occupations report includes a machine feeders and offbearers entry in a regional employment-projection table.",
+        "workplaceBoundary": "A regional projection and its period are not a job offer, an individual license or a guarantee of statewide growth.",
+        "verificationTips": "Check the specific workforce area and projection period before comparing the entry with your local job market.",
+        "officialLinks": [
+          {
+            "label": "Texas workforce growth report, regional tables",
+            "href": "https://www.twc.texas.gov/sites/default/files/ogc/mtg25/commission-meeting-materials-121625-item11-texas-growth-ccupations-2025-twc.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the work you want from the conditions you can accept",
+    "summary": "Use the two columns independently. These prompts are not a test score or a determination of fitness for a job.",
+    "skillsHeading": "Which work would you investigate?",
+    "skillsOptions": [
+      {
+        "id": "dimensions",
+        "track": "roleA",
+        "label": "Work with dimensions and finished edges",
+        "summary": "You want to understand how a work order, material, and template relate to the finished piece.",
+        "interviewQuestions": [
+          "Which materials and product requirements would a new cutter learn first?"
+        ]
+      },
+      {
+        "id": "flow",
+        "track": "roleB",
+        "label": "Follow material through a process",
+        "summary": "You want to understand how products are identified and accounted for as they enter or leave equipment.",
+        "interviewQuestions": [
+          "What material and production records are part of the feeder or offbearer assignment?"
+        ]
+      },
+      {
+        "id": "quality",
+        "label": "Notice and communicate discrepancies",
+        "summary": "You are interested in distinguishing a confirmed product detail from a missing requirement or quantity.",
+        "interviewQuestions": [
+          "Who receives a question about a product defect or an incomplete production record?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Which conditions are workable for you?",
+    "conditionsOptions": [
+      {
+        "id": "physical",
+        "label": "Physical and repetitive demands",
+        "summary": "Compare material weight, standing, hand movements, and the pace of the specific assignment.",
+        "interviewQuestions": [
+          "What physical tasks and breaks are associated with this position?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Schedule and commute",
+        "summary": "A rotating shift, overtime requirement, or long commute changes the practical value of an hourly wage.",
+        "interviewQuestions": [
+          "What hours are guaranteed, and how are shift changes and overtime handled?"
+        ]
+      },
+      {
+        "id": "training",
+        "label": "Learning and supervision",
+        "summary": "Consider the time and support available to learn the product, equipment, and reporting process.",
+        "interviewQuestions": [
+          "Is initial training paid, and who supervises a new worker's assigned tasks?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What material, product, and equipment will this specific job involve?",
+      "What base hours and pay are guaranteed, and what depends on overtime or incentives?",
+      "How are training, supervision, and unresolved product or equipment concerns handled?"
+    ],
+    "crossTrackNote": "A strong interest in products does not cancel an unacceptable schedule. Familiarity with a production environment does not establish authorization for a different machine or task.",
+    "offlinePrintHint": "Save the questions most relevant to your decision and bring them to an employer or training provider."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: compare two product specifications",
+    "summary": "Choose a track and read the sources and simulated cards. Do not handle tools, material or machinery.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public original: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Source and paper route: ",
+    "publicLinks": [
+      {
+        "label": "OLFA 45-C rolled materials cutter product page",
+        "href": "https://olfa.com/products/45mm_45-c_roller_materials_cutter",
+        "note": "Manufacturer lists a 45 mm blade for rolled materials; the actual workplace is unknown."
+      },
+      {
+        "label": "Dorner 2200 iDrive specifications: distributed-load table",
+        "href": "https://www.dornerconveyors.com/wp-content/uploads/2025/06/Dorner_2200_2700series_US_Man_625e.pdf",
+        "note": "Read the non-accumulated distributed-load rows; do not select or operate equipment."
+      }
+    ],
+    "factSummarySegments": [
+      {
+        "text": "Simulated hand-cutting product card: the OLFA 45-C is entered with a 60 mm blade. The manufacturer lists a 45 mm blade and describes rolled materials including carpet and paper. The actual tool and material are not provided."
+      },
+      {
+        "text": "Simulated conveyor specification card: the 2200 flat-belt iDrive entry claims up to 25 lb at the 7–70 ft/min speed option. The manufacturer's table gives that option up to 12 lb distributed, non-accumulated load; lower speed options list up to 25 lb. Additional configuration conditions apply and actual site suitability is unknown."
+      },
+      {
+        "text": "Simulated paper route: A sends to B, B to reviewer; correct and resubmit returns. After reviewer approval, a separate coordinator decides whether to approve sending to the recordkeeper. No tool, material or machine is handled."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: hand-cutting source note",
+      "instruction": "Compare the blade size and a material example; flag the mismatch and unknown tool, then state the paper route."
+    },
+    "taskB": {
+      "title": "Track B: material-flow source note",
+      "instruction": "Compare the load at the specified speed, flag the mismatch and unknown suitability, then state the paper route."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Paper checklist",
+    "rubricPassRule": "Choose one track. A complete answer meets both common items and both items for that track; the full list has six items.",
+    "rubricItems": [
+      "Common: Identify both product cards and the approval route as simulated; do not infer actual tool, machine suitability or permission to work.",
+      "Common: Send A to B to reviewer; correct and resubmit returns. After reviewer approval, a separate coordinator decides whether to approve sending to the recordkeeper.",
+      "Track A: Identify the 45-C manufacturer's 45 mm blade and one listed rolled material.",
+      "Track A: Flag the simulated 60 mm entry as inconsistent and retain the actual tool as unknown.",
+      "Track B: Report 7–70 ft/min with up to 12 lb distributed non-accumulated load, and flag the claimed 25 lb.",
+      "Track B: Note that 25 lb is associated with lower speed options and that actual site suitability remains unknown."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "Both product cards and the approval route are simulated. OLFA describes the 45-C with a 45 mm blade for rolled materials such as carpet or paper; the card's 60 mm entry differs, and the actual tool is unknown. A sends to B then reviewer; correct and resubmit returns. After reviewer approval, a separate coordinator decides whether to approve sending to the recordkeeper. The comparison does not authorize tool use.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "Both product cards and the approval route are simulated. Dorner lists up to 12 lb of distributed non-accumulated load at the 7–70 ft/min option, not 25 lb; lower-speed options list up to 25 lb. Actual configuration and suitability are unknown. A sends to B then reviewer; correct and resubmit returns. After reviewer approval, a separate coordinator decides whether to approve sending to the recordkeeper. No machine use is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step for your decision",
+    "summary": "Use the tool that answers your present question. You do not need to complete every assessment.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore activities that interest you before narrowing a career list.",
+        "purposeHint": "Use this when you are still exploring types of work.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Consider work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities and conditions that matter in your planning.",
+        "purposeHint": "Use this when comparing the kinds of work environments you want.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of occupations side by side.",
+        "purposeHint": "Use this when your shortlist includes a different occupation.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Organize your questions",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Prepare for a conversation",
+        "description": "Record the pay, training, schedule, and work conditions you want to verify.",
+        "purposeHint": "Use this when you are ready to speak with an employer.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Hand cutters and trimmers",
+        "href": "/en/career/jobs/cutters-and-trimmers-hand"
+      },
+      {
+        "label": "Machine feeders and offbearers",
+        "href": "/en/career/jobs/machine-feeders-and-offbearers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the practical difference between these jobs?",
+      "answer": "Hand cutters and trimmers shape or finish material, while machine feeders and offbearers contribute to moving material into or out of equipment. Both occupations can involve inspection and product identification, so the dividing line is the assigned work and output rather than whether someone ever touches a machine or a product."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare two offers?",
+      "answer": "Start with guaranteed base rate and hours, then compare shift pay, overtime, incentives, and benefits separately. Check how the employer assigns grades and raises, including whether additional product knowledge or assigned responsibilities matter; the national distributions do not prove a causal pay premium for a particular skill. Avoid an offer that promises future progression without explaining the duties and training needed to pursue it. Compare same-area offers using guaranteed annualized base pay, then account for conditional earnings, commute, training cost, and schedule. For hand cutting, ask whether the worker learns product requirements and defect identification rather than only moving scraps. For feeding or offbearing, ask whether training includes identifying materials and reporting production information rather than only repeating a single peripheral task."
+    },
+    {
+      "id": "entry",
+      "question": "Do I need a college degree or a special license?",
+      "answer": "The supplied occupational task sources do not establish a universal college degree or personal license for either title. A particular employer may require a diploma, prior experience, training, or assessment for its own position. The California section 4002 and Texas machinery-guarding guidance address workplace machinery safety, not a license automatically required for every worker in either occupation."
+    },
+    {
+      "id": "transfer",
+      "question": "Can experience in one job transfer to the other?",
+      "answer": "Some experience with product identification, inspection, and communicating discrepancies can be relevant to both. It does not automatically establish competence or authorization for a new tool, machine, or assignment. Ask a prospective employer what previous work it recognizes and what additional paid instruction and assessment it provides."
+    },
+    {
+      "id": "states",
+      "question": "Do workplace requirements work the same way in every state?",
+      "answer": "No. The national occupation descriptions identify work; they do not replace the rules governing a particular workplace. California's section 4002 addresses specified hazardous machine motions but explicitly excludes points of operation. Texas's cited insurance department page is safety guidance, not a personal license or a substitute for the rules governing an actual site."
+    },
+    {
+      "id": "software",
+      "question": "What can software help with in 2026?",
+      "answer": "Excel can filter a permitted table so a reviewer sees rows matching selected criteria while other rows are temporarily hidden. This can help organize a production record, but the function does not verify the source data, prove that a product meets specifications, or establish that equipment is safe. Check the underlying record and restore hidden rows when a complete review is needed. Microsoft's documentation establishes the function, not how widely either occupation uses it."
+    },
+    {
+      "id": "choose",
+      "question": "Which role should I investigate first?",
+      "answer": "Start with hand cutting if interpreting dimensions and shaping or finishing a piece appeal to you; start with feeding or offbearing if following material through a production process is more interesting. Compare actual materials, physical demands, hours, paid training, and local vacancies before deciding. The paper exercise tests careful reading and handoff, not practical readiness."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation-pay",
+      "title": "U.S. occupation descriptions and wages",
+      "links": [
+        {
+          "label": "O*NET: Hand cutters and trimmers",
+          "href": "https://www.onetonline.org/link/summary/51-9031.00",
+          "note": "Occupational tasks and materials; the task list does not describe every individual position."
+        },
+        {
+          "label": "O*NET: Machine feeders and offbearers",
+          "href": "https://www.onetonline.org/link/summary/53-7063.00",
+          "note": "Occupational tasks, including material handling, inspection, and production information."
+        },
+        {
+          "label": "O*NET: Hand cutter national wages",
+          "href": "https://www.onetonline.org/link/localwages/51-9031.00",
+          "note": "2025 national annual and hourly wage percentiles."
+        },
+        {
+          "label": "O*NET: Machine feeder national wages",
+          "href": "https://www.onetonline.org/link/localwages/53-7063.00",
+          "note": "2025 national annual and hourly wage percentiles."
+        },
+        {
+          "label": "BLS: OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Survey coverage and wage concepts."
+        }
+      ]
+    },
+    {
+      "id": "state-safety",
+      "title": "State rule and educational guidance",
+      "links": [
+        {
+          "label": "California Title 8, section 4002",
+          "href": "https://www.dir.ca.gov/title8/4002.html",
+          "note": "Machine motion and component scope; the section excludes points of operation."
+        },
+        {
+          "label": "Texas Department of Insurance: Machine guarding",
+          "href": "https://www.tdi.texas.gov/tips/safety/machine-guarding.html",
+          "note": "Educational guidance, updated November 20, 2026; not an occupational license."
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "title": "Software function",
+      "links": [
+        {
+          "label": "Microsoft Support: Filter data in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+          "note": "Filtering temporarily hides rows that do not meet selected criteria; the source does not establish occupational adoption."
+        }
+      ]
+    },
+    {
+      "id": "paper-product-sources",
+      "title": "Public product references",
+      "links": [
+        {
+          "label": "OLFA 45-C rolled materials cutter product page",
+          "href": "https://olfa.com/products/45mm_45-c_roller_materials_cutter",
+          "note": "Manufacturer lists a 45 mm blade for rolled materials; the product page does not identify a specific workplace."
+        },
+        {
+          "label": "Dorner 2200 iDrive specifications: distributed-load table",
+          "href": "https://www.dornerconveyors.com/wp-content/uploads/2025/06/Dorner_2200_2700series_US_Man_625e.pdf",
+          "note": "Read only the distributed non-accumulated load rows and their conditions; do not operate or select equipment."
+        }
+      ]
+    },
+    {
+      "id": "industry-employers",
+      "title": "Industry and state examples",
+      "links": [
+        {
+          "label": "BLS: May 2024 occupation industry employment chart",
+          "href": "https://www.bls.gov/oes/2024/may/occ_ind_emp_chart/occ_ind_emp_chart.htm",
+          "note": "Hand cutter and machine feeder industry tables; historical national employment snapshot."
+        },
+        {
+          "label": "California garment business registration",
+          "href": "https://www.dir.ca.gov/t8/13630.html",
+          "note": "Defined business activities, not an individual occupation license."
+        },
+        {
+          "label": "Texas Workforce Commission growth report",
+          "href": "https://www.twc.texas.gov/sites/default/files/ogc/mtg25/commission-meeting-materials-121625-item11-texas-growth-ccupations-2025-twc.pdf",
+          "note": "Regional occupational projection example, not statewide hiring guarantee."
+        }
+      ]
+    }
+  ]
+}

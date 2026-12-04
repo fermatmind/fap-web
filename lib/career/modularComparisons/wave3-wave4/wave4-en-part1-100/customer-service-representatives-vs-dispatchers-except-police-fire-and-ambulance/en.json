@@ -1,0 +1,586 @@
+{
+  "pairId": "customer-service-representatives-vs-dispatchers-except-police-fire-and-ambulance",
+  "locale": "en",
+  "title": "Customer Service Representatives vs. Dispatchers: Resolve the Request or Coordinate the Run?",
+  "shortTitle": "Customer Service Representatives vs. Dispatchers",
+  "description": "Compare US customer service and non-emergency dispatch work, pay, training and handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A customer asks about a freight request while a team reviews an example shipping paper. The public guide shows four drums, an HM mark and a total quantity of four gallons; it is an instructional example, not the customer’s order. A service representative can clarify the request, while a dispatcher prepares a paper handoff for an authorized team. Neither can promise delivery or establish compliance from the historical example.\n\nCustomer service representatives answer inquiries, record interactions and resolve or refer issues across many industries. Dispatchers in this comparison schedule or dispatch workers, crews, equipment or vehicles and relay work orders. This occupation excludes police, fire and ambulance dispatchers, although a non-public-safety dispatcher may coordinate other urgent repairs. Freight is one example; other jobs involve installation, passenger transport or field service. Ask what the individual position coordinates and who can approve an assignment.\n\nThe FermatMind six-score occupation vectors rank Conventional, Enterprising and Social first for customer service (Holland CES), and Conventional, Realistic and Enterprising first for dispatchers (Holland CRE). O*NET separately publishes CR as the dispatcher’s shorter code. These are interest prompts, not evidence of competence, hiring eligibility or authority. A person may enjoy speaking with customers in either job but prefer the service case or the moving schedule of people and equipment.",
+    "roleA": {
+      "badgeTitle": "Customer service representative",
+      "riasecLabel": "Holland CES",
+      "aliases": "Customer care representative, customer service agent",
+      "keywords": "Inquiry, case note, policy, referral"
+    },
+    "roleB": {
+      "badgeTitle": "Dispatcher, excluding police, fire and ambulance",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Dispatcher, service dispatcher",
+      "keywords": "Work order, schedule, radio, vehicle"
+    },
+    "interviewBoundaryTitle": "Who makes the commitment?",
+    "interviewBoundaryQuestions": [
+      "Who answers and documents the customer request?",
+      "Who checks resources and authorizes an assignment?"
+    ],
+    "riasecBoundaryNote": "The dispatcher three-letter label orders the six interest scores; its separately published short code is CR. Interests do not establish qualifications."
+  },
+  "topology": {
+    "title": "From a request to a potential run",
+    "summary": "Customer inquiry and operational coordination need a clear handoff.",
+    "ariaLabel": "Service and dispatch paths",
+    "leftZoneTitle": "Customer service",
+    "leftSteps": [
+      {
+        "title": "Clarify",
+        "detail": "Ask about missing service details."
+      },
+      {
+        "title": "Record",
+        "detail": "Separate sample fields from a real request."
+      },
+      {
+        "title": "Refer",
+        "detail": "Ask an operations question on paper."
+      }
+    ],
+    "centerZoneTitle": "Shared request",
+    "upperBridge": {
+      "title": "Sample row",
+      "line1": "4 drums, HM X, total 4 gal.",
+      "line2": "Equal division is a paper assumption."
+    },
+    "lowerBridge": {
+      "title": "Unknown",
+      "line1": "Service location, driver and carrier confirmation.",
+      "line2": "The example does not establish compliance."
+    },
+    "rightZoneTitle": "Dispatch",
+    "rightSteps": [
+      {
+        "title": "Identify",
+        "detail": "Check unknown service and locations."
+      },
+      {
+        "title": "Verify",
+        "detail": "Ask the authorized team about availability and records."
+      },
+      {
+        "title": "Review",
+        "detail": "Keep any assignment and schedule unapproved."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Both communicate; each may own a different decision.",
+    "roleAColumn": "Customer service",
+    "roleBColumn": "Dispatcher",
+    "expandButtonLabel": "Show 3 more rows: real work cost, preparation and boundary",
+    "collapseButtonLabel": "Hide 3 rows: real work cost, preparation and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Core output",
+        "roleA": "An inquiry record, response and referral.",
+        "roleB": "A work-order handoff, status board or authorized schedule.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Main attention",
+        "roleA": "Customer question, policy and follow-up.",
+        "roleB": "Personnel, equipment or vehicle availability and timing.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Customer request, current approved policy and case history.",
+        "roleB": "Service details, resources, work orders and authorized records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "CRM, phone, message tools and knowledge base.",
+        "roleB": "Dispatch board, radio, work orders, phone and map.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Customers, service leads and operations teams.",
+        "roleB": "Crews, drivers, supervisors and customers.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Real work cost",
+        "roleA": "Queue pressure, difficult calls and repeated case updates.",
+        "roleB": "Changing schedules, shift coverage and simultaneous requests.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "Paid training in employer policy and customer communication.",
+        "roleB": "Supervised training on dispatch procedures and record access.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "An instructional sample does not confirm a delivery.",
+        "roleB": "A historical HM mark cannot establish present compliance.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An official sample shipping paper",
+    "summary": "Section 4 of the U.S. Department of Transportation Shipping Papers Guide, hosted by the Department of Energy, shows a sample straight bill of lading. Its first example lists 4 drums, HM marked X and total quantity 4 gallons. The historical guide is general guidance, not a real order or a compliance decision.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "If the 4 gallons were divided equally among the 4 drums, the arithmetic average would be 1 gallon per drum. Equal quantities are an explicit exercise assumption: the example does not show each drum’s contents. An invented customer request has unknown service locations, carrier confirmation and driver availability.",
+    "triggerCaveat": "No real customer contact, records, handling, assignment, route or delivery is authorized.",
+    "rows": [
+      {
+        "stage": "Service",
+        "roleLabel": "Customer service representative",
+        "tone": "roleA",
+        "verifiedFacts": "The published example shows 4 drums, HM X and 4 gal total.",
+        "openGaps": "Customer request and service location are unknown.",
+        "actionAndApproval": "Draft a clarification and paper referral; do not promise delivery."
+      },
+      {
+        "stage": "Operations",
+        "roleLabel": "Dispatcher",
+        "tone": "roleB",
+        "verifiedFacts": "An equal split would average 1 gal per drum; actual per-drum values are not supplied.",
+        "openGaps": "Carrier confirmation, driver and relevant records are unknown.",
+        "actionAndApproval": "Ask an authorized team for verification; do not assign or route."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Keep example and assignment separate",
+    "recoveryAcceptanceCriteria": "Both paper notes cite the sample, mark the equal-split assumption and identify unknowns.",
+    "defenseLayerNote": "The historical sample cannot establish a real shipment, safe handling or compliance."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and carrier rules",
+    "summary": "Compare national employee pay and business-specific authorizations.",
+    "salaryHeading": "May 2025 employee wages",
+    "salaryBody": "May 2025 OEWS national annualized employee wage estimates at the 10th, 25th, median, 75th and 90th percentiles were $31,750, $36,870, $44,770, $51,780 and $63,590 for customer service representatives. For dispatchers excluding police, fire and ambulance, corresponding values were $36,030, $42,750, $50,340, $62,450 and $78,140. The medians differ by $5,570, but the distributions overlap. Annualized estimates use a standard 2,080-hour year for hourly wages; actual yearly cash depends on paid hours. Percentiles do not identify entry-level wages or guarantee an offer.\n\nOEWS describes employees and excludes self-employed workers, employer benefits and premium pay such as overtime and shift differentials. Compare guaranteed base rate, paid hours, shift terms, training and benefits in the same labor market. A simulated service offer of $20 per hour for 30 guaranteed hours over 48 weeks yields $28,800 before tax. A simulated dispatch offer of $23 per hour for 40 hours over 48 weeks yields $44,160 before tax, excluding unguaranteed premiums. These are arithmetic illustrations, not market rates or predictions.\n\nTraining and the paid start date can change longer-term cash flow. In a simulated five-year window, Route A starts immediately at $30,000 each year with no tuition or loan, yielding $150,000 before tax. Route B has an unpaid first year and $10,000 net training cost funded by $4,000 own cash and a $6,000 zero-interest loan; it then earns $36,000 in each of years 2–5 and repays $1,500 of principal each year. Its cash is $144,000 − $4,000 − $6,000 = $134,000, $16,000 less under these assumptions. Borrowed tuition is counted through repayment rather than deducted twice. Actual wages, paid hours, costs and interest differ; neither occupational median predicts an individual result.",
+    "certs": [
+      {
+        "name": "Customer service preparation",
+        "officialScope": "Employer training, policy and authorized access vary by job.",
+        "workplaceBoundary": "A paper note cannot access a real account or promise delivery.",
+        "verificationTips": "Ask about paid training and escalation.",
+        "officialLinks": [
+          {
+            "label": "O*NET customer service tasks",
+            "href": "https://www.onetonline.org/link/details/43-4051.00"
+          }
+        ]
+      },
+      {
+        "name": "Dispatch training and federal activity",
+        "officialScope": "FMCSA distinguishes carrier duty rules and explains that certain dispatch-service operations may need broker authority depending on their activities.",
+        "workplaceBoundary": "The job title alone does not establish a universal personal dispatcher license.",
+        "verificationTips": "Check carrier, service and actual assigned duties.",
+        "officialLinks": [
+          {
+            "label": "FMCSA hours of service",
+            "href": "https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations"
+          },
+          {
+            "label": "FMCSA broker guidance",
+            "href": "https://www.fmcsa.dot.gov/newsroom/fmcsa-issues-final-guidance-clarifying-broker-and-bona-fide-agents-definitions"
+          }
+        ]
+      },
+      {
+        "name": "California and Texas carrier examples",
+        "officialScope": "California describes licensing for covered paid household movers; Texas describes registration criteria for intrastate carriers, including household goods for compensation.",
+        "workplaceBoundary": "These concern covered business activity and are not automatic personal dispatcher licenses.",
+        "verificationTips": "Verify actual carrier, vehicle, service and jurisdiction.",
+        "officialLinks": [
+          {
+            "label": "California household movers",
+            "href": "https://bhgs.dca.ca.gov/applicants/hhm.html"
+          },
+          {
+            "label": "Texas carrier registration",
+            "href": "https://www.txdmv.gov/motor-carriers/txdmv-number"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Service",
+        "question": "Which responses or adjustments can I approve?"
+      },
+      {
+        "label": "Dispatch",
+        "question": "Who assigns resources and checks relevant records?"
+      },
+      {
+        "label": "Pay",
+        "question": "Which hours, shifts and training are guaranteed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore case and work-order handoffs",
+    "summary": "Use public sources and invented records; no actual customer or vehicle.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Customer service representative",
+        "badge": "Service",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET customer service tasks (https://www.onetonline.org/link/details/43-4051.00). Map three tasks to an input, output and authority limit in nine cells with invented cases."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the same task page to write a simulated billing case note with five fields: concern, source, action, owner and follow-up. Mark one policy detail unknown and do not promise a refund."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read O*NET customer service tasks (https://www.onetonline.org/link/details/43-4051.00). Prepare a simulated delayed-service handoff with five labeled fields and a two-sentence customer update; no actual contact or delivery commitment."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California's household-mover applicant page (https://bhgs.dca.ca.gov/applicants/hhm.html). Write three employer questions about the entity, service and escalation; distinguish a paid mover's business authorization from a generic service job."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Dispatcher",
+        "badge": "Operations",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET dispatcher tasks (https://www.onetonline.org/link/details/43-5032.00). Map three tasks to an input, output and authority question in nine cells using an invented operation."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read O*NET dispatcher tasks. Create a simulated three-line work-order status board with request label, current status and next review owner; mark one status unknown. Do not assign a driver or issue a schedule. Public source: https://www.onetonline.org/link/details/43-5032.00 ."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read FMCSA's hours-of-service summary (https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations). Make a source card separating property and passenger categories, one stated exception and two questions for an authorized carrier team. Do not assess a real driver or claim compliance."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read Texas DMV's motor-carrier page (https://www.txdmv.gov/motor-carriers/txdmv-number). Draw a responsibility map distinguishing a carrier, dispatcher and vehicle/service criteria, with two questions about a simulated operation. No registration or dispatch is authorized."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the working shift",
+    "summary": "A representative may receive a question about an order, service appointment, bill or policy. They identify the customer's concern, consult current information they are authorized to use and explain the next step. Where an adjustment is permitted, the worker can process it; otherwise they record and refer the issue. A useful case note distinguishes the customer request, the source checked, what remains unknown and the team responsible for follow-up.\n\nA service representative at a delivery or field-service company may communicate with dispatch without assigning a driver. If the customer asks for a time, the representative should check the company's current process and avoid turning a requested date into a confirmed commitment. A CRM, telephone system and knowledge base can help maintain the handoff. O*NET lists Salesforce as an example of customer-service CRM software; employers use different systems and grant different permissions.\n\nThis work can involve a queue, repeated contacts and difficult conversations. Asking a clear question and recording an uncertainty may take longer than a quick promise, but it gives the next team a better chance to resolve the case. Ask how the employer measures quality and speed, which adjustments staff can make, who handles exceptions and whether training is paid.\n\nO*NET describes dispatchers preparing work or run schedules, relaying messages, maintaining records and monitoring personnel or equipment. Depending on the job, a dispatcher may coordinate delivery vehicles, installation crews or other services. A work order can connect a request with the location, required resources, timing and the person responsible for a decision. Dispatchers communicate with customers and supervisors too; the roles are not separated by whether a person ever answers a phone.\n\nA freight example illustrates the additional checks. Before an authorized carrier assigns a driver, the team may need origin and destination, equipment, timing and the driver's available duty records. The FMCSA hours-of-service summary distinguishes property and passenger rules and includes exceptions. A dispatcher should not infer compliance from an empty field or from the summary without the facts and the carrier's procedures. A paper request for verification is not an assignment, routing instruction or authorization to view a real driver's records.\n\nTools can include a dispatch board, telephone, two-way radio, map, work-order system and schedule. The useful output is a coordinated and documented status: which request is pending, what information is missing, who can make the decision and who has been notified. A change in traffic, crew availability or customer needs can require a new handoff. Employers differ in the authority they give dispatchers and in whether the position also includes customer service.\n\nCustomer service can take place by phone, message or in person in an office, contact center, store or other setting. Some employers offer remote work, but it is not guaranteed by the occupation. Representatives may handle multiple policy or account questions and receive coaching on accuracy, communication and response time. Check paid hours, breaks, training and the escalation path for a customer who needs a decision beyond the worker's authority.\n\nDispatch can involve continuous communication, monitoring several work orders and responding when an expected schedule changes. A dispatcher may work evenings, weekends or shifts depending on the service. The cost is not simply a fast pace: the worker must keep information consistent across the customer, field team and supervisor, while recognizing when a safety or regulatory decision belongs to another authorized person. Ask how shifts are staffed, how updates are recorded and who handles a conflict between a customer's request and operational limits.\n\nBoth jobs use listening and records, but the objects of attention differ. A service worker may follow a case until a question is resolved; a dispatcher may track several crews or vehicles against a work plan. Some employers combine these tasks in one role. Compare two actual vacancies by their paid duties, decision authority, training and support rather than assuming that one label always means more responsibility.\n\nThere is no single credential shown by these sources that automatically licenses all customer service representatives or every non-public-safety dispatcher. Requirements depend on the actual business, service and jurisdiction. FMCSA's guidance explains that some dispatch-service operations may require broker authority depending on their activities; it does not mean every employee with a dispatcher title needs broker authority.\n\nCalifornia's Bureau of Household Goods and Services describes licensing for paid household movers, including those moving goods entirely within California. This concerns a covered mover's activity and entity, not a universal personal dispatcher license. Confirm who transports the goods and which state and federal rules apply to the actual operation.\n\nTexas DMV lists intrastate motor-carrier registration criteria, including transporting household goods for compensation and specified commercial-vehicle activities. The exact carrier, vehicle and service facts matter; a generic dispatch job is not enough to decide whether a carrier registration is required. These examples do not replace a carrier's compliance process and do not authorize a real assignment in the exercise below.\n\nFor service, ask which inquiries staff can resolve directly, which need operations review and what information is appropriate to collect. How are cases documented, who approves an exception and how are response quality and queue times measured? Is training paid?\n\nFor dispatch, ask what is coordinated, who may assign a crew or vehicle and which records the worker is authorized to use. How are schedule changes communicated? Who verifies applicable safety rules, and what should staff do when a customer request conflicts with an operational limit? Ask about shift coverage, breaks and support when multiple requests change at once.\n\nFor either role, compare guaranteed base hours, training, shift premiums, benefits and the path to supervised core work. A service trainee might prepare a reviewed case handoff; a dispatch trainee might learn a supervised work-order board. Ask who gives feedback and when authority is reassessed; no promotion follows automatically from a title or interest code.\n\nWhen a customer says a delivery is late, a service representative can record the reported problem, verify the most recent status they are permitted to see and tell the customer when the appropriate team will follow up. The note should distinguish a reported delay from a verified reason. If the worker lacks authority to change a commitment, a paper or system handoff should say so rather than leaving the next person to infer that a new time was promised.\n\nA dispatcher may face the same delay while tracking several work orders. The relevant questions can include where the crew is, which job is next, what information has been confirmed and whether a supervisor must approve a change. A map or status board helps organize those facts, but it cannot create driver availability or determine compliance without the carrier's current records and rules. A good handoff names the next owner and retains uncertainty.\n\nIf both sets of duties appear in one vacancy, ask how the employer divides the shift, measures performance and trains staff for each decision. A hybrid title can combine valuable skills, but the authority to respond to customers, revise a schedule and access operational records may be assigned separately. Ask for a realistic example rather than assuming a job title settles the boundary.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who can make the commitment or assign the work?"
+    ],
+    "crossTrackNote": "A paper exercise does not grant access or dispatch authority.",
+    "offlinePrintHint": "Bring these questions to an employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Clarify",
+        "summary": "Record the customer’s request.",
+        "interviewQuestions": [
+          "Which information may I collect?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Coordinate",
+        "summary": "Track pending work and resources.",
+        "interviewQuestions": [
+          "Who approves assignments?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Refer",
+        "summary": "Distinguish policy from an unanswered question.",
+        "interviewQuestions": [
+          "Who owns escalation?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Verify",
+        "summary": "Request checks by an authorized team.",
+        "interviewQuestions": [
+          "Who reviews duty records?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Queue",
+        "summary": "Ask how cases and quality are measured.",
+        "interviewQuestions": [
+          "Are breaks paid?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Shifts",
+        "summary": "Ask how coverage and changes are handled.",
+        "interviewQuestions": [
+          "How are nights paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask about policy and system access.",
+        "interviewQuestions": [
+          "Who provides coaching?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Authority",
+        "summary": "Ask about supervised work orders.",
+        "interviewQuestions": [
+          "When may a trainee assign work?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a shipping-paper handoff",
+    "summary": "Choose one track.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "DOT Shipping Papers Guide",
+        "href": "https://rampac.energy.gov/docs/default-source/dotinfo/DOT-Shipping-Papers-Guide.pdf#page=5",
+        "note": "DOE-hosted guide, PDF page 5, Section 4, first sample row."
+      },
+      {
+        "label": "Customer service tasks",
+        "href": "https://www.onetonline.org/link/details/43-4051.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Dispatcher tasks",
+        "href": "https://www.onetonline.org/link/details/43-5032.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "The guide’s sample straight bill of lading first row lists 4 Drums, HM marked X and total quantity 4 gal. Assume solely for arithmetic that all 4 gal are divided equally among the 4 drums; the source does not supply individual amounts. For an invented request, service location, carrier and driver are unknown. The historical guide is not a compliance decision. Lee approves paper drafts; each writer corrects their own. No real contact, records, routing, assignment, handling, shipment or delivery is authorized.",
+    "taskA": {
+      "title": "Track A · Customer service",
+      "instruction": "Cite the sample and an O*NET customer-service task; report all three fields and calculate the equal-split mean. Write two respectful sentences to an imaginary customer including one clarification, plus a separate paper referral question to operations. Name two unknowns, state the assumption, distinguish approval from correction, and avoid delivery or compliance conclusions."
+    },
+    "taskB": {
+      "title": "Track B · Dispatch",
+      "instruction": "Cite the sample and an O*NET dispatch task; report all three fields and calculate the equal-split mean. Propose a paper handoff to check missing service and locations and ask an authorized carrier team to verify availability and applicable records. Name two unknowns; explain why the mark and mean cannot establish compliance or authorize an assignment. Distinguish approval from correction."
+    },
+    "rubricTitle": "Review the paper note",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet the common checks and your selected track checks.",
+    "rubricItems": [
+      "Common: Address Lee; cite the sample and role task; report 4 drums, HM X and total 4 gal; calculate 1 gal per drum under an explicit equal-split assumption.",
+      "Common: Name two unknowns, distinguish Lee’s approval from the writer’s correction, and state there is no real contact, records, routing, assignment, handling, shipment or delivery. Do not infer compliance.",
+      "Track A: Give two respectful customer-facing sentences with a clarification and a separate operations referral question; promise no delivery.",
+      "Track B: Check service and locations, request authorized verification of availability and applicable records, and explain why the historical sample and arithmetic cannot authorize an assignment."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Lee, the DOT guide’s sample row shows 4 drums, HM X and 4 gal total; O*NET lists responding to inquiries. If divided equally, 4 ÷ 4 = 1 gal per drum, but actual individual amounts are not given. “Thank you for your request. What service location should we note?” On paper, what shipment details does operations need? Carrier confirmation and driver availability are unknown. The sample cannot establish real delivery or compliance. You approve this draft; I correct it. No real contact, records, routing, assignment, handling, shipment or delivery is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Lee, the DOT guide’s sample row shows 4 drums, HM X and 4 gal total; O*NET lists relaying work orders. An equal split gives 4 ÷ 4 = 1 gal per drum, but individual quantities are not supplied. On paper, request missing service and locations and ask the authorized carrier team to verify driver availability and applicable records. Carrier confirmation and the applicable rules are unknown. The HM mark and arithmetic cannot establish compliance or authorize assignment. You approve this draft; I correct it. No real contact, records, routing, assignment, handling, shipment or delivery is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Customer Service Representatives",
+        "href": "/en/career/jobs/customer-service-representatives"
+      },
+      {
+        "label": "Dispatchers",
+        "href": "/en/career/jobs/dispatchers-except-police-fire-and-ambulance"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which role pays more nationally?",
+      "answer": "May 2025 OEWS employee medians were $44,770 for customer service and $50,340 for non-public-safety dispatchers, a $5,570 difference. The five-point distributions overlap, and annualized rates do not guarantee year-round work or an individual offer."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting wages?",
+      "answer": "No. Percentiles describe the distribution of employee rates, not a guaranteed entry wage. Ask for the actual trainee rate, paid hours, training and supervisory support."
+    },
+    {
+      "id": "3",
+      "question": "Do the estimates include overtime or shift premiums?",
+      "answer": "OEWS excludes overtime premiums, shift differentials, employer benefits and self-employed income. Compare written base, guaranteed hours, benefits, callouts and premiums separately."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare pay and advancement?",
+      "answer": "Compare similar-level offers in the same market by guaranteed base hourly rate times paid hours and weeks, or written salary; list overtime, shift premiums, bonuses, benefits, tuition and travel separately. Ask about pay grades, incentives, the criteria for raises and when supervised core work becomes available. To avoid staying in data entry or pure transfers, ask service employers when a trainee may resolve a supervised case and document its outcome, and dispatch employers when a trainee may prepare a supervised work order, track resources and communicate a verified schedule. Ask for the review criteria and paid training time."
+    },
+    {
+      "id": "5",
+      "question": "Do dispatchers all need a personal license?",
+      "answer": "No single universal personal license is established by these sources. Carrier registration, household mover licensing and broker authority depend on the activity, entity and jurisdiction; ask the relevant authority about actual facts."
+    },
+    {
+      "id": "6",
+      "question": "Can AI replace these jobs in 2026?",
+      "answer": "Salesforce describes a workflow that can suggest service replies for a person to review and edit. An AI draft does not confirm a delivery, review a driver’s actual duty record, establish legal compliance or authorize a dispatch; employers decide what tools and human checks they use."
+    },
+    {
+      "id": "7",
+      "question": "Can one position combine both roles?",
+      "answer": "Yes. Some employers combine customer inquiries and operational coordination. Ask who can access records, change a commitment, assign a resource and review exceptions."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "sources",
+      "title": "Occupational, carrier and technical sources",
+      "links": [
+        {
+          "label": "Customer service tasks",
+          "href": "https://www.onetonline.org/link/details/43-4051.00"
+        },
+        {
+          "label": "Dispatcher tasks",
+          "href": "https://www.onetonline.org/link/details/43-5032.00"
+        },
+        {
+          "label": "FMCSA hours of service",
+          "href": "https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations"
+        },
+        {
+          "label": "FMCSA broker guidance",
+          "href": "https://www.fmcsa.dot.gov/newsroom/fmcsa-issues-final-guidance-clarifying-broker-and-bona-fide-agents-definitions"
+        },
+        {
+          "label": "California household mover",
+          "href": "https://bhgs.dca.ca.gov/applicants/hhm.html"
+        },
+        {
+          "label": "Texas motor carriers",
+          "href": "https://www.txdmv.gov/motor-carriers/txdmv-number"
+        },
+        {
+          "label": "Customer service wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4051.00"
+        },
+        {
+          "label": "Dispatcher wages",
+          "href": "https://www.onetonline.org/link/localwages/43-5032.00"
+        },
+        {
+          "label": "BLS OEWS notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "Salesforce Service Replies",
+          "href": "https://help.salesforce.com/s/articleView?id=reply_recs_service_replies_email_intro.htm&language=en_US&type=5"
+        },
+        {
+          "label": "Employer example of combined service and dispatch",
+          "href": "https://doneservicesgroup.ourcareerpages.com/job/211375?returnURL=&source=doneservicesgroup"
+        },
+        {
+          "label": "DOE-hosted DOT Shipping Papers Guide, sample row",
+          "href": "https://rampac.energy.gov/docs/default-source/dotinfo/DOT-Shipping-Papers-Guide.pdf#page=5"
+        }
+      ]
+    }
+  ]
+}

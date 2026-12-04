@@ -1,0 +1,510 @@
+{
+  "hero": {
+    "directAnswer": "A procurement clerk logs a supplier’s missed date against an open purchase order. A purchasing manager decides which response to recommend after comparing cost, continuity and signatures. The clerk’s update gives a teammate a usable exception record and protects the original order history. The manager has to explain what the business gains by paying more, waiting or changing the source, and who can authorize the decision. Start with a clerk opening if you want to track records and follow-ups across many orders. Examine manager-track openings if you want responsibility for trade-offs and are prepared to build purchasing and supervisory experience first.",
+    "roleA": {
+      "badgeTitle": "Procurement Clerk",
+      "riasecLabel": "Holland CER",
+      "aliases": "Purchasing Clerk, Purchasing Assistant",
+      "keywords": "Purchase orders, ERP queue, supplier follow-up"
+    },
+    "roleB": {
+      "badgeTitle": "Purchasing Manager",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Procurement Manager, Commodity Manager",
+      "keywords": "Expediting, spend approvals, supplier performance"
+    },
+    "interviewBoundaryTitle": "Identify the first decision you would own",
+    "interviewBoundaryQuestions": [
+      "Who updates the order queue when a supplier sends a new date?",
+      "Who recommends a response and who can sign the actual change?"
+    ],
+    "riasecBoundaryNote": "Holland interests give you questions to test in real assignments. Access to a signature or a promotion depends on the job and employer."
+  },
+  "topology": {
+    "title": "The order file serves two jobs",
+    "summary": "A supplier message starts a discrepancy review. An authorized change, if any, has its own paper trail.",
+    "ariaLabel": "Purchase order exception routing",
+    "leftZoneTitle": "Order record",
+    "leftSteps": [
+      {
+        "title": "Open the approved line",
+        "detail": "Find the purchase order number, line, price, delivery date and supplier confirmation. Keep the original expected date available in the enterprise resource planning system."
+      },
+      {
+        "title": "Log what changed",
+        "detail": "Place the new supplier message beside the original commitment. Mark whether it gives a new estimate, offers an option or confirms a change."
+      },
+      {
+        "title": "Assign the next response",
+        "detail": "Write a short exception ticket with timestamps and the next owner. Give receiving the current status under the team’s rules and keep any unapproved change pending."
+      }
+    ],
+    "centerZoneTitle": "Where record work meets authority",
+    "upperBridge": {
+      "title": "A new estimate",
+      "line1": "Record the supplier message and who received it.",
+      "line2": "The approved order and the new estimate remain separate fields."
+    },
+    "lowerBridge": {
+      "title": "A proposed change",
+      "line1": "A price or deadline may affect operations and budget.",
+      "line2": "Route the recommendation through applicable spending and signature authority."
+    },
+    "rightZoneTitle": "Purchasing decision",
+    "rightSteps": [
+      {
+        "title": "Check the cost of delay",
+        "detail": "Ask the consuming team when the item becomes critical and whether the receiving window is real. Identify how much disruption each option can avoid."
+      },
+      {
+        "title": "Compare the remedies",
+        "detail": "Use the confirmed facts to compare waiting, expediting or another approved route. Record incremental cost, timing, supplier assumptions and what would change the recommendation."
+      },
+      {
+        "title": "Close the decision trail",
+        "detail": "Send the recommendation to the designated approval owner. Once a change is properly approved and issued, retain the approval and any necessary supplier acknowledgment."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences in an order exception",
+    "summary": "The first five describe the job you would do. The three more cover escalation load, supplier exposure and career progression.",
+    "roleAColumn": "Procurement Clerk",
+    "roleBColumn": "Purchasing Manager",
+    "expandButtonLabel": "Show 3 rows: Escalation load, Supplier exposure, Career progression",
+    "collapseButtonLabel": "Hide 3 rows: Escalation load, Supplier exposure, Career progression",
+    "rows": [
+      {
+        "id": "core-work-product",
+        "dimension": "Core work product",
+        "roleA": "An order exception record, corrected PO draft or receiving reconciliation. A later shift should know the original commitment, current evidence and next callback.",
+        "roleB": "A sourcing or exception decision with a rationale and approval owner. It may show how delivery, cost and supplier performance interact.",
+        "defaultVisible": true
+      },
+      {
+        "id": "frontline-tools",
+        "dimension": "Frontline tools",
+        "roleA": "An ERP purchase-order screen, supplier confirmation inbox and shared exception queue. Order lines, revision dates and receipts need to agree where appropriate.",
+        "roleB": "Spend analysis, sourcing software, supplier scorecards and an approval log. A manager traces totals back to assumptions and uses those facts to explain a recommendation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Authority",
+        "roleA": "A clerk can usually update assigned status fields under policy and route a discrepancy. The authority to issue or change terms depends on delegated permissions.",
+        "roleB": "A manager may recommend or approve spending within assigned limits. Finance, another manager or a named contracting officer can own the actual signature for a given purchase.",
+        "defaultVisible": true
+      },
+      {
+        "id": "why-someone-might-leave",
+        "dimension": "Why someone might leave",
+        "roleA": "Rush messages and follow-up calls can replace a tidy morning queue. The same mismatch can require rechecking a message thread after the supplier, warehouse and planner all update their records.",
+        "roleB": "A decision can preserve delivery at a real cost. You may have to defend a premium or a delay to people with incompatible deadlines, then explain the same issue in a supplier review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "what-entry-looks-like",
+        "dimension": "What entry looks like",
+        "roleA": "Show a careful reconciliation and one precisely written follow-up request. Make the dependency on another person’s approval visible rather than presenting the exception as complete.",
+        "roleB": "Show decision memos, supplier outcomes and team experience. A manager opening may ask what changed under your supervision and how you dealt with a choice that affected service levels.",
+        "defaultVisible": true
+      },
+      {
+        "id": "escalation-load",
+        "dimension": "Escalation load",
+        "roleA": "A busy period can move work from routine checks to parallel exceptions. Confirm queue size, response targets and what gets handed off at the end of your shift.",
+        "roleB": "Forecast or supplier changes can trigger fast cross-team calls and evenings during a service problem. Ask who covers decisions when the manager is away.",
+        "defaultVisible": false
+      },
+      {
+        "id": "supplier-exposure",
+        "dimension": "Supplier exposure",
+        "roleA": "Verify answers, follow up on open dates and keep a readable request history. Check what communications the role sends independently.",
+        "roleB": "Negotiate with suppliers or manage the people who do. You may be asked to explain which concessions fit the supplier relationship and which require leadership support.",
+        "defaultVisible": false
+      },
+      {
+        "id": "career-progression",
+        "dimension": "Career progression",
+        "roleA": "Ask whether the next step adds ownership of recurring discrepancies, supplier follow-up or buying assignments. It may depend on the team's internal ladder.",
+        "roleB": "Ask whether advancement adds categories, supplier strategy or people management. Spend under management and decision rights tell you more than a senior title alone.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The supplier offers a faster date with a surcharge",
+    "summary": "The team has to decide whether a premium solves the problem and confirm who can approve it.",
+    "triggerLabel": "New shipment estimate: ",
+    "triggerBody": "A supplier’s message says the ordinary shipment will miss the date on the order. The same message offers to accelerate delivery for an extra fee.",
+    "triggerCaveat": "A proposed date depends on supplier and receiving confirmation. An order change follows the applicable approvals.",
+    "rows": [
+      {
+        "stage": "Open the exception",
+        "roleLabel": "Procurement Clerk",
+        "tone": "roleA",
+        "verifiedFacts": "An approved PO and the new supplier message are available.",
+        "openGaps": "The message leaves final acceptance and the receiving window open.",
+        "actionAndApproval": "Log the two dates separately. Ask the internal owner who confirms receiving availability and avoid marking the original line as amended."
+      },
+      {
+        "stage": "Value the alternative",
+        "roleLabel": "Purchasing Manager",
+        "tone": "roleB",
+        "verifiedFacts": "The supplier proposes a specific surcharge for a faster option.",
+        "openGaps": "There is no estimate yet for missed work or an unusable early slot.",
+        "actionAndApproval": "Ask operations when the goods actually become necessary. Compare the surcharge with avoidable disruption and state which facts could change the decision."
+      },
+      {
+        "stage": "Prepare the handoff",
+        "roleLabel": "Procurement Clerk",
+        "tone": "roleA",
+        "verifiedFacts": "A current queue entry can tell the next shift which source provided each date.",
+        "openGaps": "Until there is an authorized change, the existing purchase order is the document in the file.",
+        "actionAndApproval": "Keep the original line, locate the proposed revision and assign the next supplier inquiry by name."
+      },
+      {
+        "stage": "Confirm the decision",
+        "roleLabel": "Purchasing Manager",
+        "tone": "roleB",
+        "verifiedFacts": "The decision memo can show which costs and approvals were available at the cutoff.",
+        "openGaps": "Approval and supplier acceptance remain open until the appropriate records arrive.",
+        "actionAndApproval": "Forward the recommendation for signature under policy. Record the resulting disposition and how the receiving team will be notified."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Evidence that the next shift can act",
+    "recoveryAcceptanceCriteria": [
+      "The exception contains the current approved order and a separate supplier estimate.",
+      "The status is readable without interpreting the author’s private email chain.",
+      "The approver can see total price change, timing, open assumptions and who is tracking any supplier response."
+    ],
+    "defenseLayerNote": "Keep the decision memo and order revision connected. Accounts payable and receiving may both need to see when a proposed remedy became the approved record."
+  },
+  "payAndCerts": {
+    "title": "The wage bands reflect different jobs",
+    "summary": "Use the published annual wage distributions as one input. A job title can hide very different spend, hours or signatures.",
+    "salaryHeading": "May 2025 U.S. national annual wages",
+    "salaryBody": "The $68,620 national 90th percentile for Procurement Clerks falls $23,870 below the $92,490 10th percentile for Purchasing Managers. In the May 2025 BLS OEWS annual tables, Procurement Clerks (43-3061) reports $38,040, $43,420, $50,580, $60,080 and $68,620 at P10, P25, median, P75 and P90. Purchasing Managers (11-3061) reports $92,490, $115,550, $148,080, $182,270 and $223,280 in the same order. The two medians differ by $97,500. The published categories are U.S. annual straight-time gross employee wages. OEWS excludes self-employed earnings, overtime premiums and employer benefits.\n\nA good job-price comparison specifies a region, employer size and ordinary scope. At a small firm a clerk might follow up on a wide range of orders. In a large operation managers may own selected categories, suppliers or a team with an explicit budget. A title alone will not tell you the size of the queue, the number of people supervised or which approvals you own. Identify what the employer treats as progression and the amount of relevant purchasing experience it expects.\n\nFor a real offer, make a first-year ledger with start date, guaranteed base and pay dates. A clerk should ask about hours and treatment of extra shifts. A manager should find out whether a bonus is discretionary, when it vests and what measures affect payment. Compare the first three months of spendable cash. List the commute and benefits deductions separately and check whether either role expects availability around receiving deadlines outside the usual shift.",
+    "certs": [
+      {
+        "name": "Employer purchasing permissions",
+        "officialScope": "O*NET separates purchase-order record work from coordinating and directing purchasing staff. An employer may use similar titles for people with different assignments.",
+        "workplaceBoundary": "For a company job, read the current approval matrix, ERP permissions and assignment before representing the company. A purchasing course can build skills. The organization assigns spending and signing powers.",
+        "verificationTips": "Ask which user can edit an estimate, initiate a PO revision, send it to the supplier and sign it. Request the policy on covering another buyer’s desk.",
+        "officialLinks": [
+          {
+            "label": "O*NET Procurement Clerks",
+            "href": "https://www.onetonline.org/link/summary/43-3061.00"
+          },
+          {
+            "label": "O*NET Purchasing Managers",
+            "href": "https://www.onetonline.org/link/summary/11-3061.00"
+          },
+          {
+            "label": "GovInfo Federal Acquisition Regulation",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title48-vol1/xhtml/CFR-2025-title48-vol1-chap1.html"
+          }
+        ]
+      },
+      {
+        "name": "State public procurement examples",
+        "officialScope": "Washington RCW 39.26.090(5) provides for agency delegation with dollar or purchase-type restrictions based on risk assessment. In Texas, the Comptroller’s Procurement Oversight and Delegation team reviews solicitations and delegates authority for service contracts valued over $100,000 within its described scope.",
+        "workplaceBoundary": "These examples describe specific state public purchasing systems. Under federal FAR 1.602-1 a contracting officer binds the government only within delegated authority. Check the rule and department for the actual position.",
+        "verificationTips": "Ask which purchasing category and dollar threshold apply, where approval or delegations are written and who may sign an order modification. Ask which agency training, if any, the opening requires.",
+        "officialLinks": [
+          {
+            "label": "Washington Legislature RCW 39.26.090",
+            "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=39.26.090"
+          },
+          {
+            "label": "Texas Comptroller Procurement Oversight and Delegation",
+            "href": "https://comptroller.texas.gov/purchasing/contracts/pod/"
+          },
+          {
+            "label": "GovInfo Federal Acquisition Regulation",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title48-vol1/xhtml/CFR-2025-title48-vol1-chap1.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions to bring to a hiring conversation",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Clerk daily responsibility",
+        "question": "When a delivery estimate changes, do I own the exception queue or report facts to a separate buyer?"
+      },
+      {
+        "label": "Manager daily responsibility",
+        "question": "Which changes can I approve in this position and which are escalated?"
+      },
+      {
+        "label": "Compensation",
+        "question": "What does ordinary cash look like in a month with rush orders but no bonus payout?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Find the pressure you can work with",
+    "summary": "Read a queue entry and a decision memo before assessing the job title. The person who takes the next action should be obvious in each.",
+    "skillsHeading": "Work to try",
+    "skillsOptions": [
+      {
+        "id": "reconcile-an-exception",
+        "track": "roleA",
+        "label": "Reconcile an exception",
+        "summary": "Use an anonymized PO, supplier note and receipt. Record where the quantities or dates diverge, who should answer the next question and what stays for review.",
+        "interviewQuestions": [
+          "Which fields does a clerk correct directly and which require a buyer or receiving coordinator?"
+        ]
+      },
+      {
+        "id": "explain-a-small-trade-off",
+        "track": "roleB",
+        "label": "Explain a small trade-off",
+        "summary": "Write one paragraph comparing an acceptable delay with a paid acceleration. Specify who approves an exception and what evidence would justify changing your choice.",
+        "interviewQuestions": [
+          "How does the team estimate the operational cost of a late order?"
+        ]
+      },
+      {
+        "id": "compare-need-by-date-and-total",
+        "track": "roleB",
+        "label": "Compare need-by date and total cost",
+        "summary": "Put delivery estimates, extra charges, open evidence and approval in distinct fields before recommending a purchase action.",
+        "interviewQuestions": [
+          "Which example of a rush order can I review during my first month?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "check-queue-and-coverage-expectations",
+        "track": "roleA",
+        "label": "Check queue and coverage expectations",
+        "summary": "Ask how many orders sit with one person and whether calls from suppliers or receiving interrupt scheduled record work. Identify the expected end-of-shift handoff.",
+        "interviewQuestions": [
+          "What does training cover before a clerk gets an independent queue?"
+        ]
+      },
+      {
+        "id": "check-supervisory-scope",
+        "track": "roleB",
+        "label": "Check supervisory scope",
+        "summary": "Choose how much time you would spend managing staff and how much you want to spend directly negotiating or solving exceptions.",
+        "interviewQuestions": [
+          "Who reviews my decision when a supplier commitment and a budget limit conflict?"
+        ]
+      },
+      {
+        "id": "check-on-call-supplier-coverage",
+        "track": "roleA",
+        "label": "Check after-hours supplier coverage",
+        "summary": "Ask when supplier or receiving exceptions become urgent after a shift and whether a different team takes over.",
+        "interviewQuestions": [
+          "Who covers open orders after hours, and when would I be expected to stay available?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      {
+        "label": "See what gets reviewed",
+        "question": "What recent order exception required two different people to act?"
+      },
+      {
+        "label": "See how roles change",
+        "question": "What extra responsibility would a strong new hire earn in six months?"
+      }
+    ],
+    "crossTrackNote": "Perform each desk exercise under the same time limit. If you prefer the decision memo, ask what experience the employer expects before you own it. If you prefer the record, ask how much of the day goes to interruptions.",
+    "offlinePrintHint": "Write the actual queue, approval owner and hours beside the title in your interview notes."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a late order and a rush option",
+    "summary": "Use one minute to read, three to write and one to check for each track. The synthetic employer rules are complete for this example. The public chapters illustrate how procurement responsibilities and purchase-order modifications are documented.",
+    "publicLinks": [
+      {
+        "label": "O*NET Procurement Clerks",
+        "href": "https://www.onetonline.org/link/summary/43-3061.00"
+      },
+      {
+        "label": "GovInfo Federal Acquisition Regulation",
+        "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title48-vol1/xhtml/CFR-2025-title48-vol1-chap1.html"
+      }
+    ],
+    "factSummary": "Packet P63 is due to the team at 14:20. PO 37 line 2 orders 40 boxes at $30 each with Thursday delivery. Supplier message M2 offers standard Monday delivery or an estimated Thursday rush for an extra $180. The production desk needs the boxes Friday. The warehouse has no confirmed Thursday slot. Clerical lead Mina records the supplier updates and owns follow-up on the slot. Manager Niko recommends a remedy. Budget owner Rowan is the only signer for the $180 premium. No signature or supplier confirmation of rush dispatch is available. The approved PO remains unchanged. Board and state rules are background only.",
+    "taskA": {
+      "title": "Prepare the queue handoff",
+      "instruction": "List the original quantity and total, both supplier options, the rush total and the date risk. Preserve the PO and identify the unknowns and all three owners by 14:20."
+    },
+    "taskB": {
+      "title": "Prepare the recommendation",
+      "instruction": "Compare both dated options and their totals with Friday’s need. Give a conditional recommendation with no spend commitment. Name the missing warehouse slot, rush dispatch confirmation and Rowan's signature. Identify the three owners by 14:20."
+    },
+    "rubricTitle": "Check one record and one decision",
+    "rubricPassRule": "Pass at 5/5 on your selected track: all four Common items and the matching track item.",
+    "rubricItems": [
+      "Common: Identify P63, PO 37 line 2, M2 and the 14:20 cutoff.",
+      "Common: State the $1,200 and $1,380 totals and Thursday, Friday and Monday in the correct context.",
+      "Common: Preserve the original PO and identify the missing slot, signature and rush dispatch confirmation.",
+      "Common: Identify Mina for updates and slot follow-up, Niko for recommendation and Rowan for signature.",
+      "Track A: Provide a queue entry that another clerk can take over.",
+      "Track B: Include a conditional choice tied to the Friday need and rush evidence."
+    ],
+    "sampleAnswerA": "P63 queue due 14:20. PO 37 line 2 stays 40 boxes at $30, $1,200, due Thursday. M2 offers standard Monday for $1,200 or estimated Thursday rush for $1,380, including $180 extra. The desk needs boxes Friday. Thursday’s warehouse slot, rush dispatch confirmation and premium signature are open. Mina logs updates and follows up on the slot. Niko recommends a remedy and Rowan signs any premium. No order revision is approved. Preserve both source dates for the next clerk.",
+    "sampleAnswerB": "P63 recommendation due 14:20. PO 37 line 2 remains 40 boxes at $30 for $1,200, due Thursday. M2 has Monday at $1,200 or estimated Thursday at $1,380, including $180 extra. Monday misses Friday’s need. Recommend rush only if the Thursday slot and supplier dispatch are confirmed and Rowan signs the premium. Mina records updates and follows up on the slot. Niko owns the recommendation. Slot, dispatch and signature are unknown. Keep the approved PO unchanged.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "pairId": "procurement-clerks-vs-purchasing-managers",
+  "locale": "en",
+  "title": "Procurement Clerk vs. Purchasing Manager: Who Decides When the Order Is Late?",
+  "description": "Compare order exception records with purchasing decisions, then try both roles using a late purchase order and two delivery options.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "tools": {
+    "title": "Choose the tool for your next decision",
+    "summary": "Pick the action that fits where you are in the search.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore whether you like order records or choosing between delivery and spend.",
+        "purposeHint": "Use the result to select a queue sample or a decision memo."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Review whether interruptions, follow-up and financial accountability fit the week you want.",
+        "purposeHint": "Pick one concrete question about interruptions or approvals."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Try a related buyer, logistics or supplier-facing comparison.",
+        "purposeHint": "Keep the same criterion, such as authority to amend a commitment."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Save the scope, queue pressure and signature owner for each opening.",
+        "purposeHint": "Bring the notes to an informational interview."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Procurement Clerk",
+        "href": "/en/career/jobs/procurement-clerks"
+      },
+      {
+        "label": "Purchasing Manager",
+        "href": "/en/career/jobs/purchasing-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "how-should-i-compare-procurement-clerk-pay-with-a-purchasing-manager-offer",
+      "question": "How should I compare procurement clerk pay with a purchasing manager offer?",
+      "answer": "Start with annual guaranteed cash, pay dates and ordinary hours. Separate overtime, incentive payments and reimbursement. Ask who writes the PO exception record each day and who owns the decision memo for a paid delivery change, then ask whether either responsibility is tied to a pay band. If an opening mostly enters records, ask for a redacted exception ticket or a short supervised shadow before relying on the title. Compare industry, region and experience level before using the national figures."
+    },
+    {
+      "id": "who-can-sign-a-purchase-order-change",
+      "question": "Who can sign a purchase order change?",
+      "answer": "Find the person authorized under the organization’s policy and the purchasing category. In government jobs, consult the applicable rules and the agency’s actual delegation. A clerk’s complete order record supports the decision and the manager may be the person who recommends the change."
+    },
+    {
+      "id": "what-should-a-clerk-put-in-an-exception-ticket",
+      "question": "What should a clerk put in an exception ticket?",
+      "answer": "Keep the approved date and cost, the source of the proposed change, the effect on the queue and the person who owns the next check. Use the team’s record for approvals so a later reader sees what was decided."
+    },
+    {
+      "id": "is-purchasing-manager-an-immediate-step-after-procurement-clerk",
+      "question": "Is purchasing manager an immediate step after procurement clerk?",
+      "answer": "An employer may use intermediate buying or sourcing assignments. Check whether you will gain supplier, cost and team responsibilities. Ask for a description of the experience the hiring team accepted on its last internal promotion."
+    },
+    {
+      "id": "what-can-ai-help-with-in-2026",
+      "question": "What can AI help with in 2026?",
+      "answer": "Software can draft a supplier update or flag a discrepancy between an order line and a message. A person checks which date the supplier actually confirmed, whether receiving can handle the shipment and where the change goes for approval. A draft cannot grant spending or signature authority."
+    },
+    {
+      "id": "what-should-i-ask-if-an-employer-calls-both-jobs-purchasing-specialist",
+      "question": "What should I ask if an employer calls both jobs purchasing specialist?",
+      "answer": "Ask which system queue the employee runs, whether the job supervises anyone and which limit or signature applies. Request a short account of an ordinary exception and who remains accountable until it closes."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "united-states-occupational-and-pay-sources",
+      "title": "United States occupational and pay sources",
+      "links": [
+        {
+          "label": "O*NET Procurement Clerks",
+          "href": "https://www.onetonline.org/link/summary/43-3061.00"
+        },
+        {
+          "label": "O*NET Purchasing Managers",
+          "href": "https://www.onetonline.org/link/summary/11-3061.00"
+        },
+        {
+          "label": "May 2025 OEWS Procurement Clerks",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=430000&measure=01&occupation=433061&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Purchasing Managers",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=110000&measure=01&occupation=113061&year=2025"
+        }
+      ]
+    },
+    {
+      "id": "public-procurement-and-order-documents",
+      "title": "Public procurement and order documents",
+      "links": [
+        {
+          "label": "Washington Legislature RCW 39.26.090",
+          "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=39.26.090"
+        },
+        {
+          "label": "Texas Comptroller Procurement Oversight and Delegation",
+          "href": "https://comptroller.texas.gov/purchasing/contracts/pod/"
+        },
+        {
+          "label": "GovInfo Federal Acquisition Regulation",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title48-vol1/xhtml/CFR-2025-title48-vol1-chap1.html"
+        }
+      ]
+    }
+  ]
+}

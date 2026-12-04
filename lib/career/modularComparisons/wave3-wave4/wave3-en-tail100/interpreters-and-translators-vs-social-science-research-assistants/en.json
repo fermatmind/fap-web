@@ -1,0 +1,595 @@
+{
+  "pairId": "interpreters-and-translators-vs-social-science-research-assistants",
+  "locale": "en",
+  "title": "Interpreters and Translators vs. Social Science Research Assistants: Would You Fix the Question or Check the Answers?",
+  "description": "Compare language work and research support through survey translation, pilot data, credential paths, pay and two short work samples.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A school survey asks about days missed in the past 30 days. In the translated version, it asks about the previous calendar month. The translator can identify the wording error and prepare a revision. A research assistant can find which responses came from each version and document what the research team can count. If the team interviews respondents live, an interpreter instead has to convey the questions and responses as they are spoken or signed. Choose language work if you want to preserve meaning under real delivery constraints. Choose research support if you want to make the record of how evidence was collected and checked reliable enough to analyze.",
+    "roleA": {
+      "badgeTitle": "Interpreters and Translators",
+      "riasecLabel": "Holland CAS",
+      "aliases": "Interpreter, Translator",
+      "keywords": "Consecutive interpreting, translation memory, review"
+    },
+    "roleB": {
+      "badgeTitle": "Social Science Research Assistants",
+      "riasecLabel": "Holland ICS",
+      "aliases": "Research Assistant, Social Research Assistant",
+      "keywords": "Instrument versions, data dictionary, validation"
+    },
+    "interviewBoundaryTitle": "Ask about the work you would own",
+    "interviewBoundaryQuestions": [
+      "Will I interpret live, revise written translations, or do both? Who reviews the hardest work in my language pair?",
+      "Will I maintain instruments and run data checks, or mainly schedule sessions and enter records? Who reviews decisions about cases that cannot be compared?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests in work activities. Use them to choose tasks to explore. Qualifications, performance and hiring depend on other evidence."
+  },
+  "topology": {
+    "title": "Where language work and research quality meet",
+    "summary": "Translation changes the expression of an item. The study records which wording was actually administered. A revised translation can prevent another mismatch, while the original response and the version that produced it stay linked.",
+    "ariaLabel": "Where language work and research quality meet",
+    "leftZoneTitle": "Interpreters and Translators",
+    "leftSteps": [
+      {
+        "title": "Read the brief",
+        "detail": "For written work, identify the audience and reference period. For live sessions, confirm the interpretation mode, materials and how to ask for clarification."
+      },
+      {
+        "title": "Convey the meaning",
+        "detail": "Build the translation with queries and revision history, or interpret the exchange in the assigned mode. Preserve ambiguous meaning until an authorized reviewer clarifies it."
+      },
+      {
+        "title": "Return a reviewed deliverable",
+        "detail": "Record disputed choices and provide the approved text or complete the session. Communicate any wording issue through the approved channel."
+      }
+    ],
+    "centerZoneTitle": "Survey instrument and version",
+    "upperBridge": {
+      "title": "Handoff to research",
+      "line1": "Provide item identifier, reviewed wording and the reason for the change.",
+      "line2": "The study owner decides when that wording can enter the instrument."
+    },
+    "lowerBridge": {
+      "title": "Evidence back to language",
+      "line1": "Send a de-identified description of how respondents understood the phrase.",
+      "line2": "The study team controls access and retains responsibility for research records."
+    },
+    "rightZoneTitle": "Social Science Research Assistants",
+    "rightSteps": [
+      {
+        "title": "Set up the instrument",
+        "detail": "Create field names and permitted values in a data dictionary. Tie each session or batch to the instrument version used."
+      },
+      {
+        "title": "Audit the pilot",
+        "detail": "Copy the approved extracts into a reproducible check. Keep original values and record which entries raise questions about wording, skips or missingness."
+      },
+      {
+        "title": "Prepare for analysis",
+        "detail": "Show the research lead what would enter each tabulation and what needs a ruling. Apply the approved decision, then verify that the log and extract agree."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "In a bilingual project, both jobs can touch the same survey and use a glossary. Compare the point at which the task feels finished. On the language side, the person can understand and respond to the intended message. On the research side, another team member can reproduce how data entered the final comparison.",
+    "roleAColumn": "Interpreters and Translators",
+    "roleBColumn": "Social Science Research Assistants",
+    "expandButtonLabel": "Show Different assignments and Moving between roles",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "An interpreted exchange or a written translation that meets the brief. Consecutive interpreting uses speaker turns and may require a clarification before continuing. For survey translation, a reviewer needs to see why a particular wording expresses the intended question.",
+        "roleB": "A traceable instrument, pilot log, data dictionary, validation table or analysis input. The assistant should be able to show which instrument version produced each response, which checks were run and which decisions are waiting for the research lead.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Tools and source material",
+        "roleA": "Use source text, glossaries, a query log, and translation memory where available. A memory match offers previous wording to review. It can carry an old reference period or instruction into a new question if the reviewer misses what changed.",
+        "roleB": "Use the approved protocol, versioned questionnaire, study data dictionary and validation tables. A REDCap data dictionary illustrates how a field’s name, label, response codes and validation can be stated explicitly before collection.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Who decides",
+        "roleA": "The interpreter conveys the exchange faithfully and can ask for clarification within the service protocol. The translator proposes wording. In a survey committee review, the language experts and study team can resolve competing versions without forcing the translator to guess the intended construct.",
+        "roleB": "The assistant prepares evidence about the pilot and implements written study decisions. A principal investigator or delegated research lead decides on wording deployment and case-handling rules within the approved study process. Research oversight may require a review before changes go out.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Setting and trade-offs",
+        "roleA": "Live interpretation can demand concentration with limited revision time and unpredictable session length. Written translation allows revision but can involve tight turnarounds and successive edits. Check unpaid preparation, cancellations or conflicts between speed and a careful review.",
+        "roleB": "A study can alternate between participant-facing collection and long stretches of cleaning or documentation. Repeating checks after an instrument update can feel unrewarding when no result changes. A grant-supported role may end with the project. Verify both field obligations and funding horizon.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Employers and entry",
+        "roleA": "Language-service companies, public agencies, healthcare or courts are possible settings. BLS lists a bachelor's degree as typical and notes proficiency in at least two languages. Demonstrate the right mode and subject matter. Being bilingual alone does not show you can interpret a dense exchange accurately.",
+        "roleB": "Universities and survey or research organizations are possible settings. BLS lists a bachelor's degree as typical for 19-4061. A methods or statistics course can help you document coding decisions, version differences and handoffs. The team may prioritize recruitment or lab experience depending on the study.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Different assignments",
+        "roleA": "Court work can include sight translation and consecutive or simultaneous interpreting under court rules. Written scientific or survey work can involve a review round and a glossary. A person who enjoys revising text may prefer a different assignment from someone comfortable interpreting aloud.",
+        "roleB": "A field assignment can involve enrollment and interview logistics. A desk-based assignment can involve data extracts and logic checks. Check whether the role moves into study methods or stays with one stage. A useful posting states which work products the assistant will prepare.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Moving between roles",
+        "roleA": "A translator’s query log can become evidence for a study version history. Add response coding, a clear rule for missing values, and the ability to explain why data collected with different instruments might need separate treatment.",
+        "roleB": "A research assistant can bring a strong understanding of questionnaire intent. Build independently reviewed language samples and practice the right interpreting mode to show what an employer cannot infer from the research title.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A school survey pilot with two time windows",
+    "summary": "In this simulated handoff, the intended interval is a rolling 30 days. The first Spanish version instead uses the equivalent of last month. Wording matters before anyone argues about whether the answers tell the same story.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "The pilot owner finds the wording difference before tabulation. Both versions and the original pilot records are still available. A combined count is on hold pending a written decision.",
+    "triggerCaveat": "The research lead’s authority and the simulation’s retention rules are stated here for the exercise. In a real study, the approved protocol, consent, oversight determination and authorized records access control the work.",
+    "rows": [
+      {
+        "stage": "Flag the wording",
+        "roleLabel": "Translator",
+        "tone": "roleA",
+        "verifiedFacts": "The English item says past 30 days. The Spanish draft says last month.",
+        "openGaps": "The records do not say whether respondents understood the older wording as a rolling interval.",
+        "actionAndApproval": "Prepare Spanish wording reflecting the approved interval. Document the change for reviewer approval and tell the study team which question and version are affected."
+      },
+      {
+        "stage": "Trace the cases",
+        "roleLabel": "Research assistant",
+        "tone": "roleB",
+        "verifiedFacts": "Instrument identifiers can link each response to the wording actually used.",
+        "openGaps": "The impact on existing answers is unknown. The original answer does not show which days the respondent counted.",
+        "actionAndApproval": "Preserve the original row and attach the version. Prepare an inclusion review for the research lead. Apply the signed-off rule separately from the original value."
+      },
+      {
+        "stage": "Release with evidence",
+        "roleLabel": "Research lead and delegated staff",
+        "tone": "roleB",
+        "verifiedFacts": "The approved item and original records can be documented separately.",
+        "openGaps": "The next export still needs to show the right inclusion rules.",
+        "actionAndApproval": "The research lead approves the language deployment and case rule under the study protocol. An authorized staff member deploys the version. Another reviewer traces a sample of cases from the collection log through the export."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Verify the new item and the old records separately",
+    "recoveryAcceptanceCriteria": "The released wording preserves the intended interval and is tagged with a new version. Each old response keeps its original value and version identifier. After the research lead’s decision, a reviewer can reconstruct the eligible denominator from the version and inclusion log. The workflow resumes when both the text and the analysis inputs pass these checks.",
+    "defenseLayerNote": "A corrected translation revises the instrument going forward. An analysis rule determines how observations already collected will be treated. Keep both dates in the log so the project can explain which decision changed which artifact."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "Employee wage ranges put the two occupations in close territory. The operating differences are paid preparation, eligible hours, scheduling, job duration and whether your work comes through an employer or separate assignments.",
+    "salaryHeading": "U.S. employee wages and offer cash flow",
+    "salaryBody": "The U.S. May 2025 OEWS medians are close and the upper wage distributions cross. The annual 10th, 25th, 50th, 75th and 90th percentiles for Interpreters and Translators (27-3091) were $37,070, $46,530, $60,170, $80,830 and $103,660. Social Science Research Assistants (19-4061) were at $38,090, $48,620, $61,990, $77,760 and $102,070. Both are exact occupational rows and U.S. straight-time gross wages in the same period for employees covered by OEWS. You can subtract the published medians to compare these distributions. The $1,820 difference does not estimate a starting offer, a freelancer’s take-home pay or the effect of switching. OEWS excludes overtime premiums, employer benefits and self-employed workers.\n\nAgency or staff language offers may quote a salary, hourly rate or session terms. For freelancers or contractors, the agreement may price written work by word, project or hour, with separate terms for revision and cancellation. Research assistant pay can be hourly or salaried within a project appointment. The funding period, regular hours, and eligibility for additional work affect the annual amount. Use the employer agreement or assignment terms to establish which kind of pay you are comparing.\n\nOn a same-city, similar-level comparison, estimate actually paid hours and months before you compare prices or rates. Place paid preparation and travel in the income line only where the offer covers them. Deduct your cost of training, credential exams or travel separately. If one route requires more schooling or an unpaid break, put net tuition after grants, loan costs, and foregone earnings in the years they occur. Compare take-away cash in year one and cumulative cash through year five with a second scenario for a gap between projects or assignments.",
+    "certs": [
+      {
+        "name": "ATA translation certification",
+        "officialScope": "The American Translators Association certifies written translation in particular language combinations and directions through its own examination.",
+        "workplaceBoundary": "This credential evidences a written translation skill. Ask whether the role calls for one direction, subject specialism or a separate interpreting credential.",
+        "verificationTips": "Confirm the examination direction, review process and which assignments the employer uses it for.",
+        "officialLinks": [
+          {
+            "label": "ATA certification",
+            "href": "https://www.atanet.org/certification/"
+          }
+        ]
+      },
+      {
+        "name": "Healthcare and court interpreting",
+        "officialScope": "CCHI sets healthcare certification pathways. California and New York courts describe their own qualification and exam processes. The court, language and assignment determine which process applies.",
+        "workplaceBoundary": "Written translation certification and court or healthcare interpreting competency serve different assignments. State court examination or roster requirements do not establish the requirement at a hospital or private vendor.",
+        "verificationTips": "Read the exact language and mode route and keep exam, roster or hiring status separate.",
+        "officialLinks": [
+          {
+            "label": "California Courts qualification FAQs",
+            "href": "https://languageaccess.courts.ca.gov/court-interpreters-resources/become-court-interpreter/frequently-asked-questions"
+          },
+          {
+            "label": "New York Courts exam information",
+            "href": "https://www.nycourts.gov/language-access-court-interpreters/exam-information"
+          },
+          {
+            "label": "CCHI interpreting credentials",
+            "href": "https://cchicertification.org/healthcare-administrators/certification-info/"
+          }
+        ]
+      },
+      {
+        "name": "Human-subjects oversight",
+        "officialScope": "HHS publishes the federal human-subjects protection rules. Institutional review or an exemption determination can depend on the project and the institution’s procedures.",
+        "workplaceBoundary": "The research assistant works within the approved role. Training completion or access to the instrument does not authorize protocol changes or independent release of records.",
+        "verificationTips": "Ask for the study’s oversight determination and what a junior staff member may collect, revise or export.",
+        "officialLinks": [
+          {
+            "label": "HHS 45 CFR 46",
+            "href": "https://www.hhs.gov/ohrp/regulations-and-policy/regulations/45-cfr-46/index.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check these terms before you accept",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid language work",
+        "question": "Which parts of preparation, session overruns, revisions and cancellations are paid when the initial estimate changes?"
+      },
+      {
+        "label": "Funded research time",
+        "question": "How many months and hours are funded, and when does the next staffing decision occur?"
+      },
+      {
+        "label": "Review and access",
+        "question": "Which work product would I own after training, and whose approval is required before using or releasing a revision?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolio",
+    "title": "Four weeks of work you can show",
+    "summary": "Work with published questionnaire examples and invented records. Each deliverable should let a reader see which version you reviewed, what decision you made, and why.",
+    "tracks": [
+      {
+        "id": "portfolio-1",
+        "title": "Language work",
+        "badge": "Build a language review portfolio",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Select an item from a public survey and write a brief identifying audience, intended reference period and response choices. Compare two possible translations. Ask a bilingual reader which one they understand in the intended way and document the response."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draft a five-term glossary for a simulated interview. Give each term a context and a source. Annotate one case in which a familiar translation would be misleading in a new question."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a two-person consecutive interpreting exercise using a public information passage and a colleague’s scripted follow-up. Record where meaning was lost and practice one improvement with consent and no personal data."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a review log using the Census committee process. Show two candidate wordings, a query, an approved choice for the mock project and the version date. A reader must be able to locate the change in the final draft."
+          }
+        ]
+      },
+      {
+        "id": "portfolio-2",
+        "title": "Research support",
+        "badge": "Build a traceable pilot portfolio",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a five-field mock data dictionary with type, allowed values and missingness. Use the REDCap documentation as a model. Match every field used in a synthetic survey to the codebook."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Design a version log for three changes to an invented instrument. Add a change to response options and show what valid data look like before and after it. Include a clear effective date."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Generate ten mock records with a deliberate duplicate and a missed skip. Write a check that detects both, then document original values, flagged rows and the proposed treatment for review."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Produce a one-page tabulation memo with two explicitly defined denominators. Have a second reader reproduce the totals using the same mock extract and record any disagreement before calling the tabulation ready."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Which part of the work would you enjoy repeating?",
+    "summary": "Use the two lists separately. A job can fit your skill development and still demand hours, contracts or exposure to subject matter you would rather avoid.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Review the meaning",
+        "summary": "Compare two wordings and explain where they change what someone would count or answer.",
+        "interviewQuestions": [
+          "Who checks the most difficult domain question for this team?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Track the source to the final result",
+        "summary": "Trace one response to the instrument version, original value and current inclusion decision.",
+        "interviewQuestions": [
+          "Can the reviewer reconstruct which responses were omitted and why?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Ask for clarification under pressure",
+        "summary": "Write a concise query that names a single ambiguity and states what would resolve it.",
+        "interviewQuestions": [
+          "Which questions may I raise directly with the speaker or study supervisor?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Live scheduling",
+        "summary": "Ask about day-to-day changes in session length, travel and downtime.",
+        "interviewQuestions": [
+          "What happens to the schedule and pay if a session runs over or is canceled?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Limited project term",
+        "summary": "Work can end after collection, coding or a grant milestone.",
+        "interviewQuestions": [
+          "When is project work expected to end, and is that date in the offer?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Review feedback",
+        "summary": "A translator can receive disputed wording. An assistant may rerun an unchanged check several times.",
+        "interviewQuestions": [
+          "How are rejected language choices or disputed coding decisions returned to the person who produced them?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Will I interpret live, revise written translations, or do both? Who reviews the hardest work in my language pair?",
+      "Will I maintain instruments and run data checks, or mainly schedule sessions and enter records? Who reviews decisions about cases that cannot be compared?"
+    ],
+    "crossTrackNote": "Distinguish language skills from the kinds of settings, hours and supervision you want. Keep one question for each before talking to an employer.",
+    "offlinePrintHint": "Use paper for the simulated exercise if working offline. Save one example of how your first draft changed after review."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a bilingual pilot",
+    "summary": "Choose either track and use the three simulated records below. Spend a minute reading, three writing a decision note and one checking it. The Census process and data dictionary are public examples. All details needed to finish are on this page.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Item Q8 in English asks how many school days the student missed in the past 30 days. Spanish version V1 uses el mes pasado, which names last month. The lead confirms a rolling 30 days. The translation reviewer can approve wording, and the research lead authorizes the final instrument for the pilot."
+      },
+      {
+        "text": "Pilot response P01 used V1 and answered 2. P02 used reviewed V2 and answered 1. P03 has no version recorded and answered 3. The research lead has decided to retain every original value, count only the confirmed V2 row in a V2 tabulation and flag missing version to the study record owner."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "U.S. Census Bureau translation review process",
+        "href": "https://www.census.gov/library/working-papers/2009/adrm/ssm2009-09.html"
+      },
+      {
+        "label": "UConn Health REDCap Data Dictionary Guide",
+        "href": "https://health.uconn.edu/clinical-research-center/wp-content/uploads/sites/50/2026/09/REDCap-DataDictionaryGuide.pdf"
+      }
+    ],
+    "taskA": {
+      "title": "A. Submit a translation review note",
+      "instruction": "Propose Spanish wording that preserves the rolling window. Explain the difference from V1 in plain English. Name who reviews the wording and who authorizes its use, and flag what you cannot infer from P03."
+    },
+    "taskB": {
+      "title": "B. Write a pilot quality note",
+      "instruction": "List the version, original value and inclusion status for each row. Calculate the eligible record count and sum of answers for the V2 table. Label the ownership of P03’s follow-up."
+    },
+    "rubricTitle": "Check your work",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass when your response satisfies every Common check and every check for your selected track.",
+    "rubricItems": [
+      "Common: State that the lead confirmed a rolling 30 days.",
+      "Common: Preserve the uncertainty of the P03 version rather than guessing from its answer.",
+      "Track A: Offer a Spanish wording and record why V1 differs.",
+      "Track A: Separate language review from instrument authorization.",
+      "Track B: Record versions, values, eligibility and the calculation.",
+      "Track B: Keep the originals and send the missing-version follow-up to its owner."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "The lead confirmed a rolling 30 days. I suggest ¿Cuántos días de clase faltó el estudiante en los últimos 30 días? V1 says last month, so the start and end dates could differ. I would record the item and both versions, then submit this wording to the translation reviewer. The research lead authorizes its use in the pilot. P03’s answer of 3 cannot identify the version the student saw.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The approved item uses a rolling 30 days. Keep P01 as V1 with two missed days and exclude it. Include P02 as V2 with one missed day. Mark P03’s version unknown, retain its value of three and exclude it pending verification. That leaves one eligible V2 record and a sum of one missed day. Send the missing-version flag to the study record owner and preserve all three original responses."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "If you enjoyed the exercise, save the kind of output you want to own and one question about who gets to review it.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Interpreters and Translators",
+        "href": "/en/career/jobs/interpreters-and-translators"
+      },
+      {
+        "label": "Social Science Research Assistants",
+        "href": "/en/career/jobs/social-science-research-assistants"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "work",
+      "question": "Can a bilingual research assistant do both jobs?",
+      "answer": "Yes, if the study assigns both functions and defines separate review. An assistant may suggest a wording revision while also maintaining the pilot log. The reviewer should be able to trace who approved the text, who designated the version for collection, who decided case treatment and who ran the verification. Bilingual skills add value when the research method makes room for review."
+    },
+    {
+      "id": "modes",
+      "question": "Which language route has live work and which has more time to rewrite?",
+      "answer": "Interpretation takes place during an exchange and can use consecutive, simultaneous or sight translation depending on assignment. Written translation gives the translator a document to revise and annotate. Work schedules and output differ even when you use the same two languages. Practice both on a public passage before treating them as one hiring pathway."
+    },
+    {
+      "id": "training",
+      "question": "Do research assistants need the same type of certification?",
+      "answer": "The research role depends on the assignment and methods. Look for a requirement to complete employer or study training, plus a course, portfolio or prior experience with surveys, data or recruitment. A language position may add a court, healthcare or translation credential tied to its actual duties. Neither one credential nor a general claim of fluency determines who can change a study instrument."
+    },
+    {
+      "id": "pay",
+      "question": "What should I compare when people quote different kinds of rates?",
+      "answer": "Separate paid hours and project length from the headline rate. For language work, consider base salary or project rates, minimum bookings and revision or cancellation terms. For research, consider authorized hours, funded months and step or title changes tied to work like instrument design or data quality. Look for language jobs that allow meaningful review and assistant positions with documented analysis duties. For same-city offers at similar levels, line up guaranteed paid time, variable sessions, unreimbursed costs, funding gaps and benefits eligibility."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can tools and AI assist with in 2026?",
+      "answer": "A translation memory can retrieve earlier wording, and approved translation tools can suggest a draft. A data collection system can check allowed values or show missing fields. Someone must still decide whether both languages measure the same reference period, whether unexpected responses reflect an instrument problem, and whether a proposed change requires further review. Use tools within your study’s handling rules, especially when a transcript or record could identify a participant."
+    },
+    {
+      "id": "progression",
+      "question": "How do I show readiness to move from one role to the other?",
+      "answer": "Bring a sample showing what you want to do next. For a translator exploring research, attach a small versioned dataset and an inclusion decision to a wording log. For a research assistant exploring language work, ask a qualified reviewer to evaluate a written sample and prepare a separate live-mode sample if the role requires one. Use public items and synthetic responses so the work can be shared safely."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupation and wage evidence",
+      "links": [
+        {
+          "label": "O*NET language tasks",
+          "href": "https://www.onetonline.org/link/summary/27-3091.00#Tasks"
+        },
+        {
+          "label": "O*NET research assistants tasks",
+          "href": "https://www.onetonline.org/link/summary/19-4061.00#Tasks"
+        },
+        {
+          "label": "May 2025 language wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/27-3091.00"
+        },
+        {
+          "label": "May 2025 research wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/19-4061.00"
+        },
+        {
+          "label": "BLS language occupation handbook",
+          "href": "https://www.bls.gov/ooh/media-and-communication/interpreters-and-translators.htm"
+        },
+        {
+          "label": "BLS occupational characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "May 2025 OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "May 2025 BLS release tables",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "title": "Language and research workflow",
+      "links": [
+        {
+          "label": "Census translation review",
+          "href": "https://www.census.gov/library/working-papers/2009/adrm/ssm2009-09.html"
+        },
+        {
+          "label": "Census instrument translation guideline development",
+          "href": "https://www.census.gov/content/dam/Census/library/working-papers/2005/adrm/rsm2005-06.pdf"
+        },
+        {
+          "label": "UConn Health REDCap Data Dictionary Guide",
+          "href": "https://health.uconn.edu/clinical-research-center/wp-content/uploads/sites/50/2026/09/REDCap-DataDictionaryGuide.pdf"
+        },
+        {
+          "label": "Trados translation memory documentation",
+          "href": "https://www.trados.com/resources/an-introduction-to-translation-memory/"
+        },
+        {
+          "label": "HHS human-subjects regulations",
+          "href": "https://www.hhs.gov/ohrp/regulations-and-policy/regulations/45-cfr-46/index.html"
+        },
+        {
+          "label": "Pew translation method",
+          "href": "https://www.pewresearch.org/decoded/2022/04/22/how-we-translate-survey-questions-to-be-fielded-around-the-world/"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "Credential sources",
+      "links": [
+        {
+          "label": "ATA certification",
+          "href": "https://www.atanet.org/certification/"
+        },
+        {
+          "label": "California Courts interpreter FAQs",
+          "href": "https://languageaccess.courts.ca.gov/court-interpreters-resources/become-court-interpreter/frequently-asked-questions"
+        },
+        {
+          "label": "New York Courts examinations",
+          "href": "https://www.nycourts.gov/language-access-court-interpreters/exam-information"
+        },
+        {
+          "label": "CCHI credentials",
+          "href": "https://cchicertification.org/healthcare-administrators/certification-info/"
+        }
+      ]
+    }
+  ]
+}

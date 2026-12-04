@@ -1,0 +1,582 @@
+{
+  "pairId": "data-entry-keyers-vs-payroll-and-timekeeping-clerks",
+  "locale": "en",
+  "title": "Data Entry Keyers vs. Payroll and Timekeeping Clerks: Capture the Record or Close the Pay Run?",
+  "description": "Compare source-field accuracy with payroll reconciliation, national wages, credentials and a paper audit using a California sample pay stub.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "On Friday before close at a U.S. employer, a timecard scan says 40 regular hours and 2 overtime hours, but the intake worksheet has 41 and 2. The data entry keyer traces the mismatch to the source. The payroll clerk has to keep the discrepancy from flowing into pay. A keyer produces faithful and findable records at the volume and accuracy the operation needs. A payroll clerk makes an authorized timekeeping and pay process add up across inputs, dates and exceptions. Choose intake if working from evidence to an exact field sounds satisfying. Choose payroll if you want to follow that field through cutoffs, approvals and the question of whether the pay register agrees. Both require accuracy. They ask different things when the input turns out to be wrong.",
+    "roleA": {
+      "badgeTitle": "Data Entry Keyers",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Data Entry Clerk, Data Entry Operator",
+      "keywords": "Source image, batch control total, exception log"
+    },
+    "roleB": {
+      "badgeTitle": "Payroll and Timekeeping Clerks",
+      "riasecLabel": "Holland CES",
+      "aliases": "Payroll Clerk, Timekeeper",
+      "keywords": "Timecard, pay register, workweek"
+    },
+    "interviewBoundaryTitle": "Ask who owns the next handoff",
+    "interviewBoundaryQuestions": [
+      "Does the data entry role just capture records, or can it review mismatches with the source owner?",
+      "What is the clerk expected to reconcile before pay release, and who approves unresolved changes?"
+    ],
+    "riasecBoundaryNote": "Holland badges show the three highest interests in FermatMind’s current six-dimension vector. Interests describe activities you may prefer. Readiness depends separately on skill, work samples and any employer qualifications."
+  },
+  "topology": {
+    "title": "Follow one time record into payroll",
+    "summary": "A correct field can still belong to the wrong employee or workweek. The intake pass protects source identity, and the payroll pass protects downstream cutoffs and authority.",
+    "ariaLabel": "Data Entry Keyers and Payroll and Timekeeping Clerks three-step workflows and handoffs",
+    "leftZoneTitle": "Data Entry Keyers",
+    "leftSteps": [
+      {
+        "title": "Identify the source",
+        "detail": "Match a source image to an intake row using the approved label, record ID and received date."
+      },
+      {
+        "title": "Verify the capture",
+        "detail": "Check field format, totals and legibility. Put a questionable entry into the exception log with a source location."
+      },
+      {
+        "title": "Hand off traceable rows",
+        "detail": "Send the accepted batch with its control totals, row count and a list of items awaiting review."
+      }
+    ],
+    "upperBridge": {
+      "title": "Captured hours",
+      "line1": "Send source references and fields.",
+      "line2": "Carry unresolved questions beside the batch."
+    },
+    "centerZoneTitle": "Timesheet batch",
+    "lowerBridge": {
+      "title": "Reconciliation request",
+      "line1": "Payroll identifies records needing proof.",
+      "line2": "Only an authorized reviewer approves a correction."
+    },
+    "rightZoneTitle": "Payroll and Timekeeping Clerks",
+    "rightSteps": [
+      {
+        "title": "Match the pay period",
+        "detail": "Check the workweek, timecard type and approval status before treating it as input to a pay register."
+      },
+      {
+        "title": "Reconcile the register",
+        "detail": "Check scheduled and paid hours, rates or earning codes against approved inputs, and record the basis for differences."
+      },
+      {
+        "title": "Prepare for approval",
+        "detail": "Send unresolved exceptions and reconciled totals to the designated reviewer. Document the approved outcome when it returns."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the jobs at intake and at pay close",
+    "summary": "The same keyboard can serve two different functions. A posting that lists accuracy alone leaves the escalation path and the scope of exception judgment unresolved.",
+    "roleAColumn": "Data Entry Keyers",
+    "roleBColumn": "Payroll and Timekeeping Clerks",
+    "expandButtonLabel": "Show 3 more: Authority, Error consequences, Transfer path",
+    "collapseButtonLabel": "Hide additional details",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "A production-ready capture batch with clear identifiers and an exception log. A clean-looking record without a pointer back to the source can fail review, even if its formatting passes validation.",
+        "roleB": "A reconciled input or pay register with a record of exceptions and the reviewer’s disposition. The clerk can calculate or record entries within policy, while the employer remains responsible for wage and recordkeeping obligations.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "First-line tools and materials",
+        "roleA": "Source images, keying screens, spreadsheets, OCR output and a batch control total. Check row counts, expected data types and duplicate IDs. Retain uncertainty when the source itself is ambiguous.",
+        "roleB": "Timecards, timekeeping or payroll software, an exception queue, pay register and wage statement. Compare approved hours by workweek with the draft record, and distinguish report entries about hours from entries about money.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Work setting and its cost",
+        "roleA": "Screen-heavy shifts can involve repetitive visual checks, sustained keyboard work and accuracy targets. Throughput pressure is real when a queue grows faster than the team can verify source quality. Check which rule wins if accuracy and volume targets conflict.",
+        "roleB": "A close can concentrate questions into a short window. An employee may be waiting for money while a manager has not approved an adjustment. Ask how busy pay weeks are staffed and who backs up the person gathering missing approvals.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Employers and calendars",
+        "roleA": "Office support and business service teams may use capture in finance operations, forms migration or records intake. Volume can depend on mail receipt, backlog or a conversion deadline. Distinguish a finite processing project from ongoing source ownership.",
+        "roleB": "An employer’s HR or finance operation or an outsourced payroll provider can assign this work. Calendar demands change with pay cycles, year-end tasks and corrections. Check whether the job covers a single employer or several client populations.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Entry and progression",
+        "roleA": "A practical screen can ask for typing accuracy or source comparison. A paid office assignment with reviewed exceptions builds different evidence from a role where every uncertainty is handed away with no feedback.",
+        "roleB": "Payroll skills add workweek recognition, document reconciliation and rule awareness. PayrollOrg offers a baseline FPC exam without payroll experience and a CPP pathway with eligibility criteria. Paid training or a payroll assistant role can build observed practice.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Authority",
+        "roleA": "A keyer corrects capture errors under the employer’s process and can request missing evidence. A keyer cannot assume a faint value or choose what the source should have said.",
+        "roleB": "A clerk can prepare a discrepancy and show its downstream effect. The designated approver decides whether the payroll correction is supported, and an authorized operator performs any release under employer policy.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Error consequences",
+        "roleA": "A shifted row, duplicate ID or lost decimal can contaminate a batch even if a control total still happens to match. Use a totals check and a record-level check as distinct tests.",
+        "roleB": "A payroll error can reach an employee’s wage statement and records. U.S. federal rules describe required time and pay records for covered workers. California and New York give separate examples of state wage-statement obligations.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "Transfer path",
+        "roleA": "Source matching and careful notes carry into payroll, billing or records quality. Seek work where someone reports which flagged issues were real, so you can sharpen your judgment.",
+        "roleB": "A payroll clerk can deepen knowledge of reconciliations, support or systems work. Seek assignment of specific responsibilities and a review process that measures accuracy, timeliness and communication separately.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A copied row agrees with the format but disagrees with the source",
+    "summary": "A scanned batch has reached a payroll preparation queue. The format check has passed. The review team still has to determine where an incorrect hour total came from.",
+    "triggerLabel": "What changes: ",
+    "triggerBody": "An intake sheet shows 43 total hours for a source record that shows 42. A payroll draft copied the larger value. The original owner and supervisor have not approved any source change.",
+    "triggerCaveat": "This is a paper work scenario. Review and release roles follow the employer’s procedures. This example makes no decision about any worker’s actual pay.",
+    "rows": [
+      {
+        "stage": "Trace the input",
+        "roleLabel": "Data Entry Keyers",
+        "tone": "roleA",
+        "verifiedFacts": "The captured total is one hour above the source total. The two records have the same exercise ID.",
+        "openGaps": "Verify whether the error is in the capture alone or the source also requires review.",
+        "actionAndApproval": "Send the source location and mismatch to the supervisor. Correct capture only in accordance with the approved workflow."
+      },
+      {
+        "stage": "Document the pay consequence",
+        "roleLabel": "Payroll and Timekeeping Clerks",
+        "tone": "roleB",
+        "verifiedFacts": "The draft carries the higher total. Other rows are outside the discrepancy.",
+        "openGaps": "The authorized payroll reviewer still needs the source evidence and approved disposition.",
+        "actionAndApproval": "Reconcile against the approved record and route the exception. The designated reviewer decides the next action and the authorized operator handles any release."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Evidence required for closure",
+    "recoveryAcceptanceCriteria": "Agreement at three levels: source hours, accepted intake record and authorized draft register. The exception log identifies the cause, reviewer, time and approved disposition. A comparison of whole-batch totals supports closure only alongside record-level checks.",
+    "defenseLayerNote": "Intake accuracy tells you whether the record was copied. Payroll reconciliation tells you whether authorized inputs and the output agree at close."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry and responsibility",
+    "summary": "Both roles can be hourly employees. A national occupation row is most useful for judging the spread of employee wages, while an offer explains pay grade, guaranteed hours and premiums.",
+    "salaryHeading": "What the wage data and offer actually measure",
+    "salaryBody": "Payroll’s median is higher, while upper-percentile data entry wages can overlap much of the payroll distribution. The data entry 90th percentile is $58,790 per year, slightly above the payroll median of $58,260. In the May 2025 national BLS OEWS tables, exact SOC 43-9021 Data Entry Keyers annual 10th, 25th, 50th, 75th and 90th percentile wages were $31,200, $35,760, $41,340, $48,410 and $58,790. Exact SOC 43-3051 Payroll and Timekeeping Clerks had $39,500, $47,990, $58,260, $69,600 and $81,350. The medians differ by $16,920 across the same market, date and annual unit. OEWS covers employee wages and excludes self-employed earnings, overtime premiums and benefit costs. The comparison describes national occupation distributions and cannot isolate the effect of switching roles.\n\nAn intake team may specify an hourly wage and a scheduled shift, or put a short contract against a backlog. Payroll teams can pay hourly or salary within an employer’s grade structure. An employer can also have a separate rule for extra hours, a close calendar or a different rate for a temporary assignment. Check whether a staffed close is included in base work and what hours are guaranteed before valuing any premium. A job with a strong near-term rate can still offer little experience with corrections or quality checks.\n\nCompare same-city, same-level offers using guaranteed annual cash, compensated hours, paid time off and coverage during busy periods. Keep possible bonuses or premium hours separate. If an associate degree or short course appeals to you, use school attendance cost after grants, then list exam fees and any borrowing separately. A paid entry assignment may put income on the calendar sooner, while study can qualify you for specific postings. By year five, compare cumulative guaranteed cash under each scenario, remaining debt and the number of closes or reviewed batches you would have completed.",
+    "certs": [
+      {
+        "name": "FPC baseline exam",
+        "officialScope": "PayrollOrg says no payroll experience is required for its Fundamental Payroll Certification exam.",
+        "workplaceBoundary": "An employer may prefer it as a knowledge signal. It does not authorize access, release or changes to pay.",
+        "verificationTips": "Check the official exam handbook and whether the posting values the credential separately from experience.",
+        "officialLinks": [
+          {
+            "label": "PayrollOrg certification FAQ",
+            "href": "https://payroll.org/certification/certification/certification-faq"
+          }
+        ]
+      },
+      {
+        "name": "CPP eligibility",
+        "officialScope": "PayrollOrg sets separate criteria for the Certified Payroll Professional examination.",
+        "workplaceBoundary": "This is an industry certification, with employer-specific expectations about experience and authority.",
+        "verificationTips": "Check the current eligibility pathway and whether the job will give you relevant supervised duties.",
+        "officialLinks": [
+          {
+            "label": "PayrollOrg certification overview",
+            "href": "https://payroll.org/certification"
+          }
+        ]
+      },
+      {
+        "name": "Wage records and wage statements",
+        "officialScope": "Federal rules specify fields for covered employees. California offers an official itemized statement example, and New York provides its own wage notice and payroll record rules.",
+        "workplaceBoundary": "These are employer obligations, separate from the individual clerk’s assigned permissions or industry credentials.",
+        "verificationTips": "Check which workforce and jurisdiction the employer covers and who is designated to review a statement or correction.",
+        "officialLinks": [
+          {
+            "label": "Federal recordkeeping rule",
+            "href": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-516/subpart-A/section-516.2"
+          },
+          {
+            "label": "California hourly pay-stub example",
+            "href": "https://www.dir.ca.gov/dlse/Paystub.pdf"
+          },
+          {
+            "label": "New York Labor Law",
+            "href": "https://www.nysenate.gov/legislation/laws/LAB/195"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "What to confirm before committing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Hours and bonus",
+        "question": "How many hours are guaranteed, and which extra amounts depend on meeting a separate condition?"
+      },
+      {
+        "label": "Paid development",
+        "question": "How many payroll closes or intake-quality reviews can a new employee observe during paid training?"
+      },
+      {
+        "label": "Job grade",
+        "question": "What work-product or review responsibilities distinguish this grade from the next one?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Make four work samples without anyone’s payroll data",
+    "summary": "Use the California Department of Industrial Relations sample, public federal field definitions and PayrollOrg’s overview. Make original records with exercise IDs. Paper or an offline blank worksheet is enough.",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "Data Entry Keyers",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Build a field map from the named California pay-stub labels to a blank capture sheet. Preserve rate, unit and pay period as separate fields. A reader should be able to trace all six selected fields back to the public example."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use Microsoft’s public Data from Picture guide to list source-quality checks on a one-page reference. Create three original intake lines with one deliberately unclear value and show how it would be flagged."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build a batch control sheet with row counts and numeric totals. Include two equal totals formed from different row values. Verify that your field checks detect a mismatch the total cannot."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a correction and escalation log for three exception kinds. Each entry needs one source pointer, a known or unknown status, and a proposed reviewer."
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "Payroll and Timekeeping Clerks",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the federal recordkeeping rule to draft a workweek field checklist, without personal identifiers. Mark which practice fields are source data and which are derived in a register."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the California sample to sketch a pay component map. Show how the earnings and deduction sections relate to the reported totals, and write an acceptance test for the same layout."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the New York wage statement fields and write a side-by-side checklist for the two state examples. Mark example-specific or statutory fields clearly so the labels retain their sources."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a paper close packet with an exception record, a reconciliation sheet and a blank reviewer decision line. An independent reader should be able to reproduce your total and identify the still-pending approval."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check your skills and work conditions",
+    "summary": "Check source accuracy skills separately from how you feel about a queue or a close calendar.",
+    "skillsHeading": "Skills to demonstrate",
+    "skillsOptions": [
+      {
+        "id": "option-1",
+        "label": "Source traceability",
+        "summary": "Attach a row, a field and a source label to each discrepancy.",
+        "interviewQuestions": [
+          "How does someone reviewing the next shift find the original image?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "label": "Workweek matching",
+        "summary": "Show why the total belongs to one defined period.",
+        "interviewQuestions": [
+          "Where do records go if the date and period disagree?"
+        ]
+      },
+      {
+        "id": "option-3",
+        "label": "Explain a numerical difference",
+        "summary": "Write down the amount, basis and same-unit comparison.",
+        "interviewQuestions": [
+          "Do reviewers expect the calculation or only the result?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to test separately",
+    "conditionsOptions": [
+      {
+        "id": "option-1",
+        "label": "Queue pressure",
+        "summary": "Look at a normal workload and what happens during backlogs.",
+        "interviewQuestions": [
+          "What gets deferred when accuracy and throughput targets collide?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "label": "Close deadline",
+        "summary": "See who covers cutoffs during absence or a review backlog.",
+        "interviewQuestions": [
+          "Which days require schedule flexibility and what backup is assigned?"
+        ]
+      },
+      {
+        "id": "option-3",
+        "label": "Sensitive communication",
+        "summary": "Think through receiving a correction request without being able to promise a date.",
+        "interviewQuestions": [
+          "Who replies to affected employees and who supplies approved evidence?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Does the data entry role just capture records, or can it review mismatches with the source owner?",
+      "What is the clerk expected to reconcile before pay release, and who approves unresolved changes?"
+    ],
+    "crossTrackNote": "Comfort with repeated source checks can support either role. Pay-close deadlines and payroll responsibility are separate conditions to test.",
+    "offlinePrintHint": "Copy one condition and one work sample to your notes. Record separately which task you enjoyed and what evidence you produced."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Find two errors in one public pay-stub table",
+    "summary": "Choose one five-minute track. Use the official example for field meaning and numerical comparison. All tasks are paper-based, and the review version below uses an exercise ID.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "California hourly pay stub, page 1",
+        "href": "https://www.dir.ca.gov/dlse/Paystub.pdf",
+        "note": "Read the earnings hours and amount rows and the three totals in the lower section. This 2018 example is a source for arithmetic only."
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Source CA-1: 40.00 regular hours at $18.00, 2.00 overtime hours at $27.00, gross $774.00, total deducted $213.29, net $560.71. Review sheet R1 for exercise ID C-01 copies 41.00 regular hours and 2.00 overtime hours. Its earnings amounts remain $720.00 and $54.00, but its net is $560.17. The intake lead approves any capture edit. The payroll reviewer owns approval of the reconciliation and a separate authorized payroll operator handles any release."
+      }
+    ],
+    "taskA": {
+      "title": "A · Field-by-field intake note",
+      "instruction": "Compute both hour totals, then log the regular-hours and net mismatches with source and review values. Identify the reviewer for your intake note. No edits are called for."
+    },
+    "taskB": {
+      "title": "B · Pay register review note",
+      "instruction": "Compute both hour totals, then use the source gross and deductions to calculate the expected net. Compare to R1, name the approval role and explain what evidence the reviewer should receive."
+    },
+    "rubricTitle": "Four checks for each track",
+    "rubricHeading": "Check your entry against the shared case",
+    "rubricPassRule": "Choose either track. Meet both shared checks plus the two checks for your chosen track.",
+    "rubricItems": [
+      "Common: Identify CA-1 and R1 and give their hour totals as 42.00 and 43.00 hours respectively.",
+      "Common: Treat C-01 as an unresolved exception and keep release pending.",
+      "Track A: Log both mismatches with regular hours 40.00 versus 41.00 and net $560.71 versus $560.17.",
+      "Track A: Route the intake note to the intake lead as the capture correction approver.",
+      "Track B: Recompute $774.00 minus $213.29 as $560.71 and identify R1’s $0.54 understatement.",
+      "Track B: Send the reconciliation and both source and draft evidence to the payroll reviewer for approval."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Source CA-1 adds up to 42.00 hours, while R1 adds up to 43.00 hours. For C-01, regular hours appear as 40.00 on the source and 41.00 in R1. Net appears as $560.71 on the source and $560.17 on the review sheet. I will log both pairs of values and their locations. The intake lead approves capture corrections. The exception remains unresolved and release stays pending.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "CA-1 totals 42.00 hours and R1 totals 43.00 hours. For C-01, source gross of $774.00 less total deductions of $213.29 gives net of $560.71. R1 shows $560.17, which is $0.54 lower. I will submit the reconciliation, source labels and the R1 record to the payroll reviewer, who has approval responsibility for this review. The exception remains unresolved and release is pending with no instruction to the operator."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "If both work products felt satisfying, separate which checks you enjoyed from which deadlines you want to work under.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Career interests",
+        "meta": "Explore",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Use the interest test when several types of activity sound appealing and you want language for sorting them.",
+        "purposeHint": "Start here if your shortlist is still open.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "Reflect",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Explore the work activities and conditions you prefer. Bring one concrete question about your results to a conversation with someone in the role.",
+        "purposeHint": "Use this when one job already interests you.",
+        "ctaLabel": "Explore work conditions",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare careers",
+        "meta": "Compare",
+        "tone": "roleA",
+        "title": "Career comparison tool",
+        "description": "Put a different pair side by side if a neighboring role better matches the work you want to try.",
+        "purposeHint": "Use this when the job title on your shortlist changes.",
+        "ctaLabel": "Compare another pair",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your next step",
+        "meta": "Plan",
+        "tone": "roleB",
+        "title": "Career interest worksheet",
+        "description": "Keep your evidence from the exercise together with one question to check against a posting or in an interview.",
+        "purposeHint": "Use this after you have tried a task or read a posting.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Data Entry Keyers",
+        "href": "/en/career/jobs/data-entry-keyers"
+      },
+      {
+        "label": "Payroll and Timekeeping Clerks",
+        "href": "/en/career/jobs/payroll-and-timekeeping-clerks"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay-structure",
+      "question": "What components could explain different pay structures?",
+      "answer": "A keying offer can quote a base hourly rate against a fixed shift, while a payroll offer may quote a salary grade or base hourly wage against a pay-cycle schedule. Ask how training and employer-directed additional hours are handled. A bonus dependent on an assigned target belongs outside guaranteed compensation, particularly when a worker depends on upstream records to finish."
+    },
+    {
+      "id": "pay-level",
+      "question": "Which skills can show readiness for a different pay grade?",
+      "answer": "An intake lead may manage exception recognition and coordinate quality reviews. A more experienced payroll clerk may reconcile several calendars or summarize an exception for approval. Compare the employer’s written grade criteria and ownership of decisions. The credential, volume or complexity by itself does not establish compensation."
+    },
+    {
+      "id": "pay-low-value",
+      "question": "How do I tell whether a role will build experience beyond data entry?",
+      "answer": "Look for reviewed exceptions and the ability to understand why an issue was resolved. A capture position that only measures rows typed may provide little feedback. A payroll position that only forwards timecards may provide little reconciliation practice. Read the duties and ask for one concrete work sample an entry hire is expected to prepare."
+    },
+    {
+      "id": "pay-compare",
+      "question": "How do I convert two local offers to the same basis?",
+      "answer": "Use the same period, level and guaranteed work schedule. For an hourly offer, multiply the base rate by the offered paid hours. For salary, document expected hours during a normal period and at close. Separately compare paid leave, shift coverage, commute and whether a staffing contract ends before a full year. Leave contingent premiums out of the baseline."
+    },
+    {
+      "id": "automation",
+      "question": "What can OCR and AI help with in 2026?",
+      "answer": "Microsoft documents Excel’s Data from Picture for turning a table image into editable cells and Copilot for generating formula or summary suggestions. These features can assist approved first-pass capture and paper test design. The intake worker still checks hard-to-read values and IDs. A payroll reviewer must still verify source approval, dates and the register. Personal records stay within the employer’s approved process."
+    },
+    {
+      "id": "transfer",
+      "question": "Can a data entry position help me move into payroll?",
+      "answer": "Yes, if it lets you practice checkable source work. Keep examples of how you identify duplicates, resolve uncertainty and preserve versions without using personal information. Add evidence that you can reconcile an approved time record to a register, and learn who owns the final decision at the employer you are targeting."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Work and compensation",
+      "links": [
+        {
+          "label": "O*NET Data Entry Keyers",
+          "href": "https://www.onetonline.org/link/summary/43-9021.00#Tasks",
+          "note": "Check and verify data."
+        },
+        {
+          "label": "O*NET Payroll and Timekeeping Clerks",
+          "href": "https://www.onetonline.org/link/summary/43-3051.00#Tasks",
+          "note": "Compile time, compute earnings and review payroll."
+        },
+        {
+          "label": "Data Entry Keyers wages",
+          "href": "https://www.onetonline.org/link/localwages/43-9021.00",
+          "note": "May 2025 national annual row."
+        },
+        {
+          "label": "Payroll and Timekeeping Clerks wages",
+          "href": "https://www.onetonline.org/link/localwages/43-3051.00",
+          "note": "May 2025 national annual row."
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Wage exclusions and survey coverage."
+        },
+        {
+          "label": "Federal Student Aid",
+          "href": "https://studentaid.gov/articles/financial-aid-dictionary/",
+          "note": "Net price."
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Federal and two state examples",
+      "links": [
+        {
+          "label": "Federal recordkeeping rule",
+          "href": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-516/subpart-A/section-516.2",
+          "note": "Time and wage records for workers covered by the rule."
+        },
+        {
+          "label": "California Labor Commissioner sample pay stub",
+          "href": "https://www.dir.ca.gov/dlse/Paystub.pdf",
+          "note": "May 2018 page 1, earnings and totals used in the exercise."
+        },
+        {
+          "label": "New York Labor Law §195",
+          "href": "https://www.nysenate.gov/legislation/laws/LAB/195",
+          "note": "Subdivisions 3 and 4, statements and records."
+        },
+        {
+          "label": "New York Department of Labor notice of pay rate",
+          "href": "https://dol.ny.gov/notice-pay-rate",
+          "note": "Employer wage notice resources."
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "title": "Credentials and tools",
+      "links": [
+        {
+          "label": "PayrollOrg Certification FAQ",
+          "href": "https://payroll.org/certification/certification/certification-faq",
+          "note": "FPC and CPP eligibility."
+        },
+        {
+          "label": "Microsoft Excel Data from Picture",
+          "href": "https://support.microsoft.com/en-us/excel/insert-data-from-picture",
+          "note": "Import and review."
+        },
+        {
+          "label": "Microsoft Copilot in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel",
+          "note": "Formula and summary assistance, verify output."
+        }
+      ]
+    }
+  ]
+}

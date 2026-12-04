@@ -1,0 +1,598 @@
+{
+  "pairId": "construction-laborers-vs-pile-driver-operators",
+  "locale": "en",
+  "title": "Construction Laborers vs. Pile Driver Operators: Support the Crew or Drive the Foundation?",
+  "shortTitle": "Construction Laborers vs. Pile Driver Operators",
+  "description": "Compare construction site support and pile driving, wages, supervised training and foundation work.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A simulated bridge crew using a non-dedicated pile-driving rig has a paper handoff for a pile marked P4. Its location is not confirmed and the designated signalperson field is blank. A construction laborer can prepare a note identifying missing staging and access information for the supervisor. A pile driver operator can prepare a separate equipment handoff asking who will verify the location and designated signalperson. Neither paper note moves a load or authorizes driving.\n\nConstruction laborers support many parts of a job: preparing the site, handling materials and using assigned tools under the employer's plan. Pile driver operators operate equipment that positions and drives piles used in foundations and other structures. Ground work and machine work meet in the same crew, but recurring outputs and training differ. Ask what the actual job assigns and who approves the next step; a title alone does not settle site authority.\n\nFermatMind ranks the six-axis interest vectors for both roles as Holland RCI. O*NET separately reports the shorter RC for both occupations. These are interest patterns, not evidence of mechanical competence, certification or permission to enter a work zone.\n",
+    "roleA": {
+      "badgeTitle": "Construction laborer",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Construction worker, construction craft laborer",
+      "keywords": "Site, materials, hand tools, crew"
+    },
+    "roleB": {
+      "badgeTitle": "Pile driver operator",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Pile driver, pile-driving operator",
+      "keywords": "Pile, rig, leads, hammer"
+    },
+    "interviewBoundaryTitle": "Who approves the handoff?",
+    "interviewBoundaryQuestions": [
+      "Who verifies the pile location and work-zone plan?",
+      "Who designates signalpersons and assigns equipment?"
+    ],
+    "riasecBoundaryNote": "Interest patterns describe preferences, not safety competence or authorization."
+  },
+  "topology": {
+    "title": "One pile record, two handoffs",
+    "summary": "Two roles identify missing details in a simulated foundation handoff.",
+    "ariaLabel": "Pile work and crew handoff",
+    "leftZoneTitle": "Laborer",
+    "leftSteps": [
+      {
+        "title": "Read",
+        "detail": "Identify the unconfirmed P4 location."
+      },
+      {
+        "title": "Flag",
+        "detail": "Record the missing designated signalperson."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Ask the supervisor to review staging and clearance."
+      }
+    ],
+    "centerZoneTitle": "Shared record",
+    "upperBridge": {
+      "title": "Pile",
+      "line1": "The location of P4 is unconfirmed.",
+      "line2": "A paper marker is not an approved position."
+    },
+    "lowerBridge": {
+      "title": "Signal",
+      "line1": "The designated signalperson field is blank.",
+      "line2": "Actual assignments and work-zone conditions are unknown."
+    },
+    "rightZoneTitle": "Pile driver operator",
+    "rightSteps": [
+      {
+        "title": "Read",
+        "detail": "Review the pile and equipment record."
+      },
+      {
+        "title": "Flag",
+        "detail": "Identify missing location and signalperson information."
+      },
+      {
+        "title": "Request",
+        "detail": "Ask for confirmation before separately authorized work."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "Crews and assignments vary. An employer may offer a paid apprenticeship or another supervised route; ask about machine-specific training, evaluation and who has authority over the work.",
+    "roleAColumn": "Construction laborer",
+    "roleBColumn": "Pile driver operator",
+    "expandButtonLabel": "Show 3 more rows: work cost, preparation and boundary",
+    "collapseButtonLabel": "Hide 3 rows: work cost, preparation and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main purpose",
+        "roleA": "Support site preparation, materials and assigned construction work.",
+        "roleB": "Operate pile-driving equipment for assigned foundation work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Work product",
+        "roleA": "A prepared area, material handoff or site-support record.",
+        "roleB": "Assigned pile-driving work and equipment or shift handoff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Work-area instructions, material locations and reported hazards.",
+        "roleB": "Pile identifiers, equipment status, designated signalperson and work instructions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Shovels, hand tools and job-specific material-handling equipment.",
+        "roleB": "Pile-driving rig, leads, hammer and controls for the assigned equipment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Employers and project cycle",
+        "roleA": "BLS lists specialty trade contractors, building construction and heavy/civil construction among employers of the broader laborers-and-helpers group. Site preparation and support can occur across project stages; ask about work between assignments.",
+        "roleB": "BLS lists heavy/civil construction and specialty trade contractors among employers of the broader construction-equipment-operator group, which includes pile drivers. Foundation pile work can occur early in a project; ask where the crew goes next.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Lifting, changing assignments, weather and physically demanding work.",
+        "roleB": "Noise, vibration, concentration, specialized equipment and site coordination.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "BLS assigns no formal credential and short-term on-the-job training as typical.",
+        "roleB": "BLS assigns high school or equivalent and moderate-term on-the-job training as typical.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A ground handoff does not authorize hoisting or entering an exclusion area.",
+        "roleB": "A pile identifier alone does not authorize equipment use or a hoist.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An incomplete P4 handoff",
+    "summary": "For this simulated non-dedicated pile-driving rig, OSHA’s construction rule for pile-driving equipment states that engineers and winchmen accept signals only from designated signalmen, and that employees are kept clear when piling is being hoisted into the leads. Those requirements address particular roles and circumstances; they do not make an unverified paper plan safe or imply that a worker should ignore an emergency stop instruction under other applicable rules.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "The paper record says pile P4 needs a location check and leaves the designated signalperson field blank. The actual location, equipment, communication method, inspection, work-zone control and authorization are unknown. The missing field is a record gap, not proof that a real employer failed to designate anyone or that an accident occurred. The people responsible for the actual project must determine the site procedures and assignments.",
+    "triggerCaveat": "No real site, lift, signal or machine operation is authorized.",
+    "rows": [
+      {
+        "stage": "Ground handoff",
+        "roleLabel": "Construction laborer",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated P4 location is unconfirmed and signalperson field blank.",
+        "openGaps": "Staging, equipment inspection and boundaries are unknown.",
+        "actionAndApproval": "Ask the supervisor to review staging and employee clearance."
+      },
+      {
+        "stage": "Equipment handoff",
+        "roleLabel": "Pile driver operator",
+        "tone": "roleB",
+        "verifiedFacts": "The record does not name the designated signalperson.",
+        "openGaps": "Actual assignments, location and inspection are unknown.",
+        "actionAndApproval": "Request supervisor confirmation without designating anyone or moving a load."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review the paper records",
+    "recoveryAcceptanceCriteria": "The employer and designated staff approve any actual work separately; a paper record neither establishes a violation nor clears a lift.",
+    "defenseLayerNote": "A laborer can prepare a paper note asking the supervisor to identify the responsible reviewer and the material-staging boundaries. A pile driver operator can prepare a paper shift handoff asking who confirms the pile location and designated signalperson before any separately authorized work. Lead Morgan Lee approves the paper drafts and each writer corrects their own. No site visit, signaling, hoisting, machine movement, contact or pile driving is authorized."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and state scope",
+    "summary": "Compare employee wages, guaranteed time and the actual equipment.",
+    "salaryHeading": "National wages",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $35,090, $38,620, $47,120, $59,740 and $78,090 for construction laborers. For pile driver operators the corresponding points were $48,790, $58,510, $73,300, $106,430 and $124,600. The medians differ by $26,180; the distributions overlap because the laborer 90th percentile exceeds the pile-driver 25th percentile. Neither national distribution is a starting offer or a promise of advancement.\n\nOEWS reports employee wages and excludes self-employed earnings, overtime premiums, shift differentials, employer benefits and nonproduction bonuses; certain production bonuses and commissions are included. Project schedules, weather, union agreements, travel and project gaps can affect earnings. Ask for the base rate and expected paid weeks, then list variable overtime, travel and employer benefits separately rather than assuming a national annual figure is guaranteed.\n\nBLS assigns no formal educational credential and short-term on-the-job training as typical for laborers and a high school diploma with moderate-term on-the-job training to pile driver operators; employers and paid apprenticeships differ. For illustration only, a laborer earns $40,000 in each of five paid years and pays $1,000 in fees, leaving $199,000 gross wages less fees. A trainee earns $35,000 in the first year and $52,000 in each of four later years, paying $4,000 in fees, leaving $239,000 on that limited basis. These invented amounts are not offers, forecasts or after-tax income and omit taxes, benefits, living costs, borrowing and time between projects. For actual offers in the same area and at a comparable grade, multiply the guaranteed hourly base by guaranteed paid hours per week and paid weeks to estimate guaranteed gross pay; compare any guaranteed training pay on the same basis. List overtime, per diem, benefits, fees and travel costs separately, and ask about unpaid gaps before deciding.",
+    "certs": [
+      {
+        "name": "Typical education and training",
+        "officialScope": "BLS assigns no formal credential and short-term on-the-job training to construction laborers; pile driver operators are assigned a high school diploma and moderate-term on-the-job training. Actual positions and paid apprenticeships vary.",
+        "workplaceBoundary": "Training assignments do not authorize equipment operation.",
+        "verificationTips": "Ask about supervised equipment time, evaluation and paid training.",
+        "officialLinks": [
+          {
+            "label": "BLS education and training assignments",
+            "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+          }
+        ]
+      },
+      {
+        "name": "California construction cranes and pile driving",
+        "officialScope": "California Title 8 section 5006.2 addresses training, certification and evaluation for covered construction cranes and derricks. Separate California construction safety orders address pile driving.",
+        "workplaceBoundary": "Dedicated pile-driving equipment and crane use can fall under different scopes; do not assume a universal crane certificate for every task.",
+        "verificationTips": "Identify the actual equipment and operation to the state and employer.",
+        "officialLinks": [
+          {
+            "label": "California construction crane rule",
+            "href": "https://www.dir.ca.gov/Title8/5006_2.html"
+          },
+          {
+            "label": "California pile driving safety orders",
+            "href": "https://www.dir.ca.gov/Title8/sb4a12.html"
+          }
+        ]
+      },
+      {
+        "name": "Washington construction crane rules",
+        "officialScope": "Washington L&I describes employer duties for construction crane operator training, certification or licensing and evaluation under its state rules.",
+        "workplaceBoundary": "Check the actual machine and operation; this does not establish a blanket license for all pile drivers or laborers.",
+        "verificationTips": "Ask L&I and the employer about the equipment and use.",
+        "officialLinks": [
+          {
+            "label": "Washington crane rulemaking",
+            "href": "https://www.lni.wa.gov/safety-health/safety-rules/rulemaking-stakeholder-information/cranesrigging"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the job",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Crew",
+        "question": "Who verifies pile position and designated signals?"
+      },
+      {
+        "label": "Equipment",
+        "question": "Which rig and supervised practice are assigned?"
+      },
+      {
+        "label": "Pay",
+        "question": "How are training, travel and paid weeks calculated?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a foundation handoff portfolio",
+    "summary": "Use public references and paper scenarios without entry, signal or equipment use.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Construction labor",
+        "badge": "Ground",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET construction laborer Tasks. Create a task-to-output chart for three site-support activities with a reviewer and unknown for each; label all site details simulated."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read OSHA 1926.603(c) pile-driving equipment. Draw a paper staging-and-clearance handoff with a pile, a supervisor and two unknown boundaries; cite the clearance provision and do not direct a lift."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read BLS construction laborer Work Environment. Build a four-question employer card about physical work, weather, protective equipment and paid travel. Cite the source and mark answers employer-specific."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California pile-driving safety orders and Washington L&I construction crane rules. Make an activity and authority comparison with a question for each state; check that neither is called a universal laborer license."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Pile driving",
+        "badge": "Equipment",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET pile driver operator Tasks. Create a simulated rig-and-work-order card naming equipment, assigned pile, supervisor and two unknowns. Cite a task and authorize no machine use."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read OSHA 1926.603(a) equipment requirements. Build a paper source card identifying one stability component and one hose-protection provision, their cited subsections and a question for a qualified supervisor; do not inspect or use equipment."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read BLS construction equipment operators How to Become One. Draft a supervised-training comparison with paid hours, rig type, evaluator and fees as separate questions. Check that a generic program does not authorize every machine."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California Title 8 section 5006.2 and section 1600(u), Washington L&I construction crane-rule summary, and OSHA 1926.1439(a). Create a source-linked scope-question card identifying a hypothetical rig, its use and one applicability question for each state. Note that federal Subpart CC applies to dedicated pile drivers with specified exceptions; do not assume dedicated pile drivers and covered crane equipment are mutually exclusive or decide a real machine’s legal classification. Sources: https://www.dir.ca.gov/Title8/5006_2.html ; https://dir.ca.gov/title8/1600.html ; https://www.lni.wa.gov/safety-health/safety-rules/rulemaking-stakeholder-information/cranesrigging ; https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1439."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare foundation work",
+    "summary": "Ask the employer or apprenticeship program which tasks are taught, how much supervised equipment time is available and whether classroom and field hours are paid. A laborer moving toward pile-driving work needs the specific equipment training, evaluation and employer assignment required for that operation. Familiarity with the ground crew is useful context, not automatic operator qualification.\n\nCalifornia's Title 8 section 5006.2 addresses training, certification and employer evaluation for covered construction cranes and derricks. A dedicated pile driver and a crane used for another operation can be subject to different rule scopes, so identify the equipment and activity instead of treating all pile drivers as covered cranes. California's pile-driving safety orders separately address pile-driving work. Ask the state and employer which provisions and exceptions apply to the actual machine and assignment.\n\nWashington L&I describes construction crane rules that address employer duties concerning operator training, certification or licensing and evaluation. That crane scope is conditional and should not be described as a universal personal license for every construction laborer or every dedicated pile-driving setup. Check the current rules for the equipment, jurisdiction and actual work. A credential is separate from a designated assignment, site access and the employer's safety procedures.\n\nOn a bridge foundation, a laborer may support staging and preparation while an operator works with a pile-driving rig and the designated signalperson. Pile leads guide the pile or hammer during an assigned operation, and OSHA's pile-driving rule requires employees to be kept clear when piles are hoisted into the leads. A site may also involve rigging or crane operations governed by additional requirements. Do not infer a completed lift from a paper schedule.\n\nDuring a shift change, an equipment operator may report a machine issue, assigned work and unresolved questions to the next responsible person. A laborer may report a material location or obstruction. A useful written handoff identifies the source and date, separates observed facts from assumptions, and names the reviewer who will decide what happens next. It does not turn an unidentified pile location into an approved location.\n\nOn a broader construction project, laborers may clear areas, handle materials or use hand tools while specialized machine crews operate loaders, excavators or pile-driving equipment under their assignments. The mix changes across employers and projects. Ask which tasks are core to the vacancy, what protective equipment is supplied and whether workers have a supervised route to more specialized work. A paper exercise cannot certify an operator, designate a signalperson or decide an exclusion zone.\n\nA laborer may move between physically demanding tasks, lift materials and work outdoors in difficult weather. A pile driver operator may face machine noise, vibration, work near moving equipment and extended concentration. Both need clear communication and site-specific training. Ask about weather shutdowns, project duration, protective gear, access to facilities, travel, and how to report unsafe conditions to the designated person.\n\nFor the operator role, ask which rig types and pile systems the employer uses, who supervises, how supervised equipment time and practical evaluations are documented, and which qualifications are paid for. For the laborer role, ask which site-support tasks a new employee actually performs and whether there is a clear, paid route into rigging, equipment training or other specialist responsibilities. The job title does not prove any of those opportunities exists.\n\nCompare written base pay using guaranteed hours and paid weeks; list overtime, per diem, travel, health coverage and downtime separately. Ask how completed assignments and machine qualifications enter the employer's grade or progression criteria. If a role is limited to repetitive material movement, ask whether new hires can contribute to core site handoffs under supervision and what evidence the employer uses to evaluate growth. Do not assume a single pay ceiling from the title.\n\nEmployer type affects both work and continuity. BLS describes specialty trade contractors, building construction and heavy/civil construction among employers of its broader construction-laborers-and-helpers group. Its broader construction-equipment-operator group, which includes pile driver operators, includes heavy/civil construction and specialty trade contractors among employers. These broad-group descriptions do not establish the employer distribution for either detailed occupation. A foundation crew may work early on a project and then move to another assignment; weather and contracting schedules can change the number of paid weeks. Ask whether the employer keeps workers on another crew, offers travel or ends an assignment when pile work is complete.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who verifies location and designates the signalperson?"
+    ],
+    "crossTrackNote": "A paper handoff does not authorize a lift or site entry.",
+    "offlinePrintHint": "Bring these questions to an employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Staging",
+        "summary": "Record assigned material and unknowns.",
+        "interviewQuestions": [
+          "Who reviews staging?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Pile record",
+        "summary": "Identify the assigned pile and unknown location.",
+        "interviewQuestions": [
+          "Who verifies position?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Handoff",
+        "summary": "Ask who will review the work zone.",
+        "interviewQuestions": [
+          "Who owns the review?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Signals",
+        "summary": "Identify the designated signalperson field.",
+        "interviewQuestions": [
+          "Who makes the designation?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Physical work",
+        "summary": "Ask about lifting and site conditions.",
+        "interviewQuestions": [
+          "What gear is supplied?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Equipment",
+        "summary": "Ask about vibration and noise.",
+        "interviewQuestions": [
+          "What rig is assigned?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Weather",
+        "summary": "Ask about interruptions.",
+        "interviewQuestions": [
+          "Are hours guaranteed?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Training",
+        "summary": "Ask about supervised rig time.",
+        "interviewQuestions": [
+          "Is training paid?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a pile handoff",
+    "summary": "Read OSHA 29 CFR 1926.603(c)(1)–(2) and the O*NET tasks for your chosen role. Choose one track and spend about five minutes on a paper note. The regulation describes specific pile-driving duties; it does not make this simulated site safe.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "OSHA pile-driving rule 1926.603",
+        "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.603",
+        "note": "Subsections (c)(1)–(2)."
+      },
+      {
+        "label": "Construction laborer tasks",
+        "href": "https://www.onetonline.org/link/details/47-2061.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Pile driver operator tasks",
+        "href": "https://www.onetonline.org/link/details/47-2072.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "For a simulated non-dedicated pile-driving rig, a paper record lists pile P4 but its location is unconfirmed; the designated signalperson field is blank. Actual personnel assignments, equipment inspection, work-zone boundaries and authorization are unknown. Lee approves paper drafts; each writer corrects their own. No site visit, signaling, hoisting, machine movement, contact or pile driving is authorized.",
+    "taskA": {
+      "title": "Track A · Ground handoff",
+      "instruction": "Write Lee a laborer note citing OSHA and a role task. Identify the missing designated-signalperson record and an unconfirmed location, name two other unknowns, and request a supervisor review of staging and keeping employees clear during a future hoist. Do not designate a person, direct a lift or imply an actual violation."
+    },
+    "taskB": {
+      "title": "Track B · Operator handoff",
+      "instruction": "Write Lee an operator note citing OSHA and a role task. State the rule for signals accepted by engineers and winchmen, identify two unknowns, and request confirmation of the designated signalperson and pile location through the supervisor. Do not move equipment, choose a signalperson or claim the work is cleared."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common and your chosen track checks.",
+    "rubricItems": [
+      "Common: Address Lee, cite OSHA and the chosen O*NET task, give two unknowns and remain paper-only.",
+      "Common: Lee approves drafts and each writer corrects their own. No site visit, signaling, hoisting, machine movement, contact or pile driving is authorized.",
+      "Track A: Flag unconfirmed P4 and the blank signalperson field, request staging and clearance review and do not infer a real violation.",
+      "Track B: State the rule for engineers and winchmen accepting signals, request review of P4 and signalperson, and do not designate anyone."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Lee, O*NET lists construction-site preparation among laborer tasks. OSHA 1926.603 requires employees be kept clear while piling is hoisted into the leads. The P4 location is unconfirmed and the designated signalperson field is blank; equipment inspection and work-zone boundaries are also unknown. Please ask the supervisor to review staging and how employees will be kept clear during any future hoist, and identify who will verify the record. A blank field is not proof of a real violation. You approve this draft and I correct it; no site visit, signaling, hoisting, machine movement, contact or pile driving is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Lee, O*NET lists operating pile-driving equipment. OSHA 1926.603 says engineers and winchmen accept signals only from designated signalmen. The paper record does not confirm P4's location or name the designated signalperson; equipment inspection and work-zone boundaries are also unknown. Please request supervisor confirmation before any separately authorized work. This note does not designate anyone or clear a lift. You approve the draft and I correct it; no site visit, signaling, hoisting, machine movement, contact or pile driving is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Construction Laborers",
+        "href": "/en/career/jobs/construction-laborers"
+      },
+      {
+        "label": "Pile Driver Operators",
+        "href": "/en/career/jobs/pile-driver-operators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which job pays more nationally?",
+      "answer": "May 2025 OEWS medians were $47,120 for construction laborers and $73,300 for pile driver operators, a $26,180 difference. The distributions overlap and do not predict an individual offer."
+    },
+    {
+      "id": "2",
+      "question": "Are those starting wages?",
+      "answer": "No. OEWS percentiles cover employees with varied experience and employers. Ask about starting grade, guaranteed hours, paid training and expected project length."
+    },
+    {
+      "id": "3",
+      "question": "Does OEWS include overtime and benefits?",
+      "answer": "It excludes overtime premiums, shift differentials, employer benefits, nonproduction bonuses and self-employed earnings; certain production bonuses and commissions are included. Compare travel, insurance and time between jobs separately."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare compensation and progression?",
+      "answer": "Separate guaranteed hourly or salary base and paid weeks from variable overtime, per diem and bonuses. Ask how each is calculated and compare same-area offers and benefits. Ask whether new hires can contribute to core site handoffs or supervised pile-driving tasks, how completed work and qualifications enter grade reviews, and what paid training supports progression. Do not assume a pay ceiling from repetitive initial duties."
+    },
+    {
+      "id": "5",
+      "question": "Can a laborer become a pile driver operator?",
+      "answer": "Ground-crew experience can provide site context, but an operator still needs machine-specific training, evaluation and the assignment required by the employer and relevant rules. Ask about paid supervised equipment time."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these jobs in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize a document in its chat pane, according to Microsoft; an eligible license or organization setting may be needed. A crew could use such a summary as a draft index to a written handoff, then check every point against the original and current site records. NIST warns generative systems can produce false content or citations. A human retains responsibility for signals, equipment checks and safety decisions: a summary is not a lift authorization, an inspection or a prediction that either occupation will disappear."
+    },
+    {
+      "id": "7",
+      "question": "Which role fits me?",
+      "answer": "Compare varied physical site-support tasks with specialized rig operation and foundation coordination. Ask employers about the actual equipment, supervision, travel, paid training and opportunities to advance."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Occupational, safety and state sources",
+      "links": [
+        {
+          "label": "Construction laborer tasks",
+          "href": "https://www.onetonline.org/link/details/47-2061.00"
+        },
+        {
+          "label": "Pile driver operator tasks",
+          "href": "https://www.onetonline.org/link/details/47-2072.00"
+        },
+        {
+          "label": "Laborer wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2061.00"
+        },
+        {
+          "label": "Pile driver wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2072.00"
+        },
+        {
+          "label": "OSHA pile-driving equipment",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.603"
+        },
+        {
+          "label": "OSHA dedicated pile drivers",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1439"
+        },
+        {
+          "label": "BLS education assignments",
+          "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+        },
+        {
+          "label": "BLS construction laborers",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/construction-laborers-and-helpers.htm"
+        },
+        {
+          "label": "BLS equipment operators",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/construction-equipment-operators.htm"
+        },
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "California construction crane rule",
+          "href": "https://www.dir.ca.gov/Title8/5006_2.html"
+        },
+        {
+          "label": "California pile-driving safety orders",
+          "href": "https://www.dir.ca.gov/Title8/sb4a12.html"
+        },
+        {
+          "label": "Washington construction crane rules",
+          "href": "https://www.lni.wa.gov/safety-health/safety-rules/rulemaking-stakeholder-information/cranesrigging"
+        },
+        {
+          "label": "NIST generative AI profile",
+          "href": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+        },
+        {
+          "label": "California pile driving section 1600",
+          "href": "https://dir.ca.gov/title8/1600.html"
+        },
+        {
+          "label": "Microsoft: summarize a document with Copilot in Word",
+          "href": "https://support.microsoft.com/en-us/word/copilot/create-a-summary-of-your-document-with-copilot-in-word"
+        }
+      ]
+    }
+  ]
+}

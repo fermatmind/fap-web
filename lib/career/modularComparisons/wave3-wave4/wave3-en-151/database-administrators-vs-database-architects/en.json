@@ -1,0 +1,564 @@
+{
+  "pairId": "database-administrators-vs-database-architects",
+  "locale": "en",
+  "title": "Database Administrators vs. Database Architects: Keep the Service Ready or Define the Schema?",
+  "description": "Compare database operations with schema design, exact May 2025 occupation wages, and a paper exercise using PostgreSQL’s relationship example.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At a U.S. county service desk, a new design would let one request carry several categories. The architect defines what counts as one valid category assignment. The DBA asks what proof the service owner needs before accepting the change. The administrator’s central deliverable is a database that supports authorized users reliably, and a clear record of whether it meets its operating expectations. The architect’s central deliverable is a durable design with explicit identities, relationships and acceptance criteria. In one team the same person can help with both. Read job descriptions for the expected recurring output, because a diagram and a signed service-readiness record answer different questions.",
+    "roleA": {
+      "badgeTitle": "Database Administrators",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Database Administrator, DBA",
+      "keywords": "Service readiness, operating evidence, change review"
+    },
+    "roleB": {
+      "badgeTitle": "Database Architects",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Database Architect, Data Architect",
+      "keywords": "Schema contract, keys, entity-relationship diagram"
+    },
+    "interviewBoundaryTitle": "Ask who owns the next handoff",
+    "interviewBoundaryQuestions": [
+      "What service evidence is the administrator expected to provide before a change can be accepted?",
+      "Which design decisions would I document, and who resolves disagreements about the meaning of a record?"
+    ],
+    "riasecBoundaryNote": "Holland badges show the three highest interests in FermatMind’s current six-dimension vector. Interests describe activities you may prefer. Readiness depends separately on skill, work samples and any employer qualifications."
+  },
+  "topology": {
+    "title": "One schema change needs two kinds of evidence",
+    "summary": "The architect describes which records should exist. The DBA reviews what service readiness means for the people who will use the system. The written design and an approved operating decision can move on separate timelines.",
+    "ariaLabel": "Database Administrators and Database Architects three-step workflows and handoffs",
+    "leftZoneTitle": "Database Administrators",
+    "leftSteps": [
+      {
+        "title": "Identify the service promise",
+        "detail": "Read the affected service scope, permitted change window and acceptance criteria."
+      },
+      {
+        "title": "Review operating evidence",
+        "detail": "Record the evidence status for user-facing checks, agreed continuity evidence and assigned follow-up."
+      },
+      {
+        "title": "Hand off an operational decision",
+        "detail": "Send the observations and open items to the service owner with the proposed readiness status."
+      }
+    ],
+    "upperBridge": {
+      "title": "Operating limits",
+      "line1": "Timelines and live dependencies shape review.",
+      "line2": "Unresolved evidence goes to the service owner."
+    },
+    "centerZoneTitle": "One proposed schema revision",
+    "lowerBridge": {
+      "title": "Schema contract",
+      "line1": "The design identifies valid rows and relationships.",
+      "line2": "The approved revision anchors the readiness review."
+    },
+    "rightZoneTitle": "Database Architects",
+    "rightSteps": [
+      {
+        "title": "Learn the business rule",
+        "detail": "Clarify what a request ID represents and whether two category assignments can mean the same thing."
+      },
+      {
+        "title": "Represent that rule",
+        "detail": "Draft an entity-relationship diagram and specify how primary keys, foreign keys and uniqueness constraints support the business rule."
+      },
+      {
+        "title": "Submit a checkable design",
+        "detail": "Give valid and invalid examples and document who accepts the design and its consequences."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Database responsibility across the work cycle",
+    "summary": "An administrator’s maintenance scope and an architect’s design scope can overlap. Distinguish the daily operating commitment from the decision about new structure.",
+    "roleAColumn": "Database Administrators",
+    "roleBColumn": "Database Architects",
+    "expandButtonLabel": "Show 3 more: Review and approval, What failure looks like, Growth evidence",
+    "collapseButtonLabel": "Hide additional details",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Deliverable",
+        "roleA": "An operating record for a database service, including what should be available to users, which conditions were verified, and which owner must decide on a gap. The role can support existing applications long after the original design is accepted.",
+        "roleB": "A logical and physical design that can support business applications. Expect a schema contract, named entities and relationships, and a documented explanation of why the design handles records users expect to create and reuse.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "First-line tools and materials",
+        "roleA": "Database engine documentation such as PostgreSQL, monitoring reports, a change calendar and a service checklist. The on-duty reviewer needs the approved revision and enough evidence to understand the status without asking who wrote the note.",
+        "roleB": "An entity-relationship diagram, data dictionary, source mapping and example rows. Use primary key, foreign key and uniqueness constraint concepts to say exactly which records are allowed and how they relate.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Work setting and its cost",
+        "roleA": "Maintenance windows and on-call schedules can interrupt other work. A bad handoff leaves an owner unable to distinguish a delayed observation from a failed acceptance check. Confirm who covers nights, weekends and vacations at the employer.",
+        "roleB": "Design work can involve extended desk time, reviews with application teams and debate about records with ambiguous real-world meaning. The friction is repeated revisions and delayed agreement between teams whose requirements conflict.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Employers and cycles",
+        "roleA": "Systems providers, finance, education and government are examples in the BLS occupational profile. Operations have a recurring calendar. California’s state IT guide places database-related work within its broader systems-engineering domain.",
+        "roleB": "Systems design, finance and publishing are examples of industry settings in the BLS profile. Work can cluster around a new application or integration. New York’s database specialist series shows how design and operating duties can sit inside one public employer’s role.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Entry and career transition",
+        "roleA": "BLS lists bachelor’s-level preparation as typical and notes that employers may ask for product-specific certificates. A paid support or application operations assignment can build reviewed experience if it lets you prepare evidence on a service obligation.",
+        "roleB": "Database design needs modeling and interpretation skills as well as technical foundations. Prior application or DBA work can help. A paper design that covers identity, relationships and edge cases says more about this branch than a list of engines.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Review and approval",
+        "roleA": "The administrator prepares service checks and identifies incomplete evidence. The service owner approves readiness within the defined organization procedure. The role’s title alone does not authorize any change.",
+        "roleB": "The architect develops and submits a design. A business owner validates meaning, and an assigned design authority accepts the proposed structure. Implementation and operations have their own assignments.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "What failure looks like",
+        "roleA": "Someone assumes a checklist passed because a report was filed. The right question is which required evidence was present and which requirement remained open.",
+        "roleB": "A design accepts repeated pairs or permits a reference to an unrecognized parent despite the agreed rules. A well-drawn diagram helps only if examples show exactly where the design rejects an invalid record.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "Growth evidence",
+        "roleA": "Build work samples showing tracked observations, decisions and assigned follow-up, with sensitive details removed. Compare whether a higher-level opportunity expands service scope or coordination responsibilities.",
+        "roleB": "Build design decision records that trace a condition from a business question through modeling and a fit check. Verify whether the role owns only a single feature or integration across several teams.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A service desk adds multiple categories per request",
+    "summary": "The program wants to assign one or more approved categories to a support request. A stable service and a valid relationship design are both needed for adoption.",
+    "triggerLabel": "What changes: ",
+    "triggerBody": "A proposed design uses another table to connect requests and categories. Two proposed records refer to the same pair, and one points to a category missing from the approved list.",
+    "triggerCaveat": "This is a paper review. The business owner defines meaning, the design reviewer accepts the model, and the service owner authorizes readiness. No live system activity is requested.",
+    "rows": [
+      {
+        "stage": "Readiness review",
+        "roleLabel": "Database Administrators",
+        "tone": "roleA",
+        "verifiedFacts": "A design revision exists, but a readiness ticket still needs the validation evidence specified by the service owner.",
+        "openGaps": "A requirement may be unverified because evidence is missing, even if some checks appear positive.",
+        "actionAndApproval": "Document the missing evidence and the scope of the review, then submit it to the service owner for disposition."
+      },
+      {
+        "stage": "Design review",
+        "roleLabel": "Database Architects",
+        "tone": "roleB",
+        "verifiedFacts": "The business requires a unique request-category pair and approved category references.",
+        "openGaps": "The design needs separate checks for repeated pairs and missing parent records. The program team still owns the business rule.",
+        "actionAndApproval": "Prepare the key and relationship explanation and send it to the designated reviewer. Keep design acceptance separate from operating readiness."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Two criteria before the program accepts the change",
+    "recoveryAcceptanceCriteria": "The design reviewer can classify candidate records using the documented keys and approve the version. The service owner has evidence for the required readiness checks and can record a decision tied to that same version.",
+    "defenseLayerNote": "The design review establishes what a valid record is. The readiness review establishes whether the documented service and change conditions are satisfied."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry and responsibility",
+    "summary": "Both are exact occupation rows in this comparison. National estimates help compare the distributions, and employer grades tell you what an offer actually buys.",
+    "salaryHeading": "What the wage data and offer actually measure",
+    "salaryBody": "The upper DBA distribution overlaps the middle of the architect distribution. In May 2025, the national DBA 90th percentile of $163,320 was above the Database Architects median of $139,500. Exact annual U.S. BLS OEWS 10th, 25th, 50th, 75th and 90th percentiles for Database Administrators SOC 15-1242 were $60,230, $79,610, $104,620, $135,460 and $163,320. For Database Architects SOC 15-1243 they were $86,240, $109,370, $139,500, $169,290 and $204,000. The same-period, same-market median difference is $34,880. OEWS covers wage and salary workers and excludes self-employed earnings, premiums such as overtime and employer benefits. The difference measures occupational distributions and does not control for seniority, industry or a local offer.\n\nAn administration offer can use salary or an hourly schedule and may spell out on-call, overnight or scheduled-window terms. An architect’s offer can use an employee salary and variable compensation, or a contract can tie fees to a design phase and agreed acceptance milestones. The agreement controls what is guaranteed. A stipend, bonus or milestone should be recorded separately from pay for the baseline week or year.\n\nUse the same metro, grade and paid work period. Compare guaranteed compensation, insurance, time off and required service hours, then record bonus or equity conditions separately. For study, compare net cost after grants and scholarships, and record training time, debt and any tuition reimbursement separately. A paid support job or California CDT’s student work example under eligibility can bring in income earlier than a full-time study path; a degree can satisfy screens that an employer actually specifies. At year five, compare accumulated confirmed wages, remaining debt and evidence you could use to qualify for the work rather than extrapolating from the wage medians.",
+    "certs": [
+      {
+        "name": "Vendor certificates and degree screens",
+        "officialScope": "BLS describes typical degree-level preparation and employer demand for product certification for some openings.",
+        "workplaceBoundary": "Education or a vendor assessment can matter for hiring. Organizational duties govern operational and design authority.",
+        "verificationTips": "Verify whether the employer requires a degree or product certificate, how experience counts and which actual work product it wants.",
+        "officialLinks": [
+          {
+            "label": "BLS qualifications section",
+            "href": "https://www.bls.gov/ooh/computer-and-information-technology/database-administrators.htm"
+          }
+        ]
+      },
+      {
+        "name": "California information technology classifications",
+        "officialScope": "California CDT’s published hiring guide describes system engineering and grades ranging from support through specialized work.",
+        "workplaceBoundary": "This is a state classification system and a recruiting example. It does not make a general title equivalent to an assigned database function.",
+        "verificationTips": "Check the posting, grade and duty statement. A state qualification can be separate from the scope of any change review.",
+        "officialLinks": [
+          {
+            "label": "California CDT career guide",
+            "href": "https://www.cdt.ca.gov/wp-content/uploads/2023/02/CDT-Career-Opportunities-Guide.pdf"
+          }
+        ]
+      },
+      {
+        "name": "New York database specialist grades",
+        "officialScope": "New York Civil Service describes different levels of database design, development, installation, operation and supervision.",
+        "workplaceBoundary": "The group can combine design and service duties. Specific decision rights vary by assignment and process.",
+        "verificationTips": "Read both the classification criteria and the actual duty statement, and identify the review owner for the relevant output.",
+        "officialLinks": [
+          {
+            "label": "New York Civil Service database standard",
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=0815420F"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "What to confirm before committing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Range and level",
+        "question": "Which written duties distinguish this grade and range from the next one?"
+      },
+      {
+        "label": "Coverage and project terms",
+        "question": "What is guaranteed for additional service coverage or extension of a design milestone?"
+      },
+      {
+        "label": "Training support",
+        "question": "Which paid development time, tuition or exam costs are included in the offer?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Document readiness or design a relationship in four weeks",
+    "summary": "Use the PostgreSQL 19 concepts for keys and relationships, the BLS scope descriptions and the two state employer examples. All work stays on paper.",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "Database Administrators",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the BLS duties to draft a service charter with an owner, scope and three observable readiness conditions. A reader should be able to distinguish an evidence condition from a business request."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a review checklist with an expected evidence reference and owner for three checks. Create one example with absent evidence and show how it remains separate from a recorded failure."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the California and New York public role documents. Write an assignment map with the person preparing evidence, the service approver and the business contact. Label the map as an exercise rather than an official authority table."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a one-page service acceptance packet with a model version, logged decision and unresolved item. A reader should be able to tell whether to send it back without relying on a verbal handoff."
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "Database Architects",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Adapt the PostgreSQL order-item relationship to a separate paper example such as library events and presenters. Draw three entities with cardinalities and one named business rule for each relationship."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a data dictionary for event identity, presenter identity and their assignment. Identify which pair must be unique and why an event or presenter record alone cannot serve as the assignment identity."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build an acceptance table with a repeated pair, an unknown parent, a valid second child and a valid row in a different parent. Predict the result of each, citing the relevant rule."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a short design decision record comparing two ways to represent assignment history. Give one rule that distinguishes the designs, a test row that reveals the difference and an agreed owner to resolve it."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check your skills and work conditions",
+    "summary": "Compare what you can demonstrate with the part of the job calendar you can accept.",
+    "skillsHeading": "Skills to demonstrate",
+    "skillsOptions": [
+      {
+        "id": "option-1",
+        "label": "Read an evidence packet",
+        "summary": "Locate a missing mandatory item and write a status without claiming the underlying system failed.",
+        "interviewQuestions": [
+          "Which operational evidence is mandatory for acceptance?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "label": "Specify a relationship",
+        "summary": "Explain why a pair must be unique and which real-world event it represents.",
+        "interviewQuestions": [
+          "Who validates the meaning of the relationship?"
+        ]
+      },
+      {
+        "id": "option-3",
+        "label": "Write reviewable examples",
+        "summary": "Provide a valid and invalid row someone else can classify.",
+        "interviewQuestions": [
+          "How are ambiguous examples resolved and documented?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to test separately",
+    "conditionsOptions": [
+      {
+        "id": "option-1",
+        "label": "Recurring service coverage",
+        "summary": "Check schedule, handoff expectations and escalation support.",
+        "interviewQuestions": [
+          "What time outside ordinary hours is reserved for service work?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "label": "Design coordination",
+        "summary": "Account for repeated meetings and feedback when multiple products share records.",
+        "interviewQuestions": [
+          "Who has authority to settle requirements across teams?"
+        ]
+      },
+      {
+        "id": "option-3",
+        "label": "Ownership after launch",
+        "summary": "Separate delivery deadlines from maintenance obligations.",
+        "interviewQuestions": [
+          "When does the team hand off the design and who still has work after launch?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What service evidence is the administrator expected to provide before a change can be accepted?",
+      "Which design decisions would I document, and who resolves disagreements about the meaning of a record?"
+    ],
+    "crossTrackNote": "Technical depth carries across titles. Documentary judgment about service readiness and judgment about business meaning each deserve their own example.",
+    "offlinePrintHint": "Copy one condition and one work sample to your notes. Record separately which task you enjoyed and what evidence you produced."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Check four relationship rows on paper",
+    "summary": "Choose either track for five minutes. Use the PostgreSQL table definition for the meaning of the keys. The four records and readiness card below are exercise material.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "PostgreSQL 19 constraints, foreign keys",
+        "href": "https://www.postgresql.org/docs/19/ddl-constraints.html#DDL-CONSTRAINTS-FK",
+        "note": "Find the products, orders and order_items example where the primary key uses both references. Read the first example that introduces the three tables."
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Adapt orders to requests, products to categories, and order_items to assignments. Request R1 exists. Categories C1 and C2 exist. Assignment table S2 in row order: 1: R1/C1. 2: R1/C2. 3: R1/C1. 4: R1/C9. Each pair must be unique and each reference must exist. For this paper exercise keep the first occurrence of a valid pair. Readiness card S2 shows the same four rows and one missing document: the required signed design acceptance. The design reviewer signs that document. The service owner approves readiness."
+      }
+    ],
+    "taskA": {
+      "title": "A · Readiness note",
+      "instruction": "Classify the rows using S2. Then name the missing document, say what its absence means to readiness and identify who signs the document versus who accepts readiness."
+    },
+    "taskB": {
+      "title": "B · Design note",
+      "instruction": "Classify the rows using S2. Explain how the unique pair and valid references enforce different conditions. Send the proposed rule and results to the correct design reviewer."
+    },
+    "rubricTitle": "Four checks for each track",
+    "rubricHeading": "Check your entry against the shared case",
+    "rubricPassRule": "Choose either track. Meet both shared checks plus the two checks for your chosen track.",
+    "rubricItems": [
+      "Common: Tie the review to S2 and count four proposed and two valid rows.",
+      "Common: Identify row 3 as the repeated pair and row 4 as an unknown category reference.",
+      "Track A: Keep readiness pending because the required signed design acceptance is missing.",
+      "Track A: Name the design reviewer as the signer and service owner as the readiness approver.",
+      "Track B: Explain composite pair uniqueness and the separate relationship to existing parent records.",
+      "Track B: Send the design proposal to the design reviewer with rows 1 and 2 as accepted examples."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "S2 proposes four rows. Rows 1 and 2 are valid, row 3 repeats the first pair and row 4 refers to C9, which is absent. The readiness card still lacks signed design acceptance. That requirement has no recorded approval, so I would report readiness as pending. The design reviewer signs the design evidence. I would leave the overall readiness decision to the service owner after that evidence is supplied.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "On S2, two of four proposed rows are valid: rows 1 and 2. The composite pair identifies an assignment, so row 3 repeats row 1. The separate foreign key requires the category to exist, so row 4 fails because C9 is absent. The R1 reference is valid for all four rows. I would send the rules and results to the design reviewer, with rows 1 and 2 as examples the rules should accept."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Think about whether you preferred explaining a design rule or taking a defensible position on whether a service was ready to accept a change.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Career interests",
+        "meta": "Explore",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Use the interest test when several types of activity sound appealing and you want language for sorting them.",
+        "purposeHint": "Start here if your shortlist is still open.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "Reflect",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Explore the work activities and conditions you prefer. Bring one concrete question about your results to a conversation with someone in the role.",
+        "purposeHint": "Use this when one job already interests you.",
+        "ctaLabel": "Explore work conditions",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare careers",
+        "meta": "Compare",
+        "tone": "roleA",
+        "title": "Career comparison tool",
+        "description": "Put a different pair side by side if a neighboring role better matches the work you want to try.",
+        "purposeHint": "Use this when the job title on your shortlist changes.",
+        "ctaLabel": "Compare another pair",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your next step",
+        "meta": "Plan",
+        "tone": "roleB",
+        "title": "Career interest worksheet",
+        "description": "Keep your evidence from the exercise together with one question to check against a posting or in an interview.",
+        "purposeHint": "Use this after you have tried a task or read a posting.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Database Administrators",
+        "href": "/en/career/jobs/database-administrators"
+      },
+      {
+        "label": "Database Architects",
+        "href": "/en/career/jobs/database-architects"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay-structure",
+      "question": "Which parts of a database offer may sit outside base salary?",
+      "answer": "The DBA offer can distinguish service coverage from ordinary hours. A design contract can separate each approved milestone or an added scope from the base fee. Employees can have bonus or equity terms independent of the title. Identify the written conditions for each amount and keep contingent amounts separate from guaranteed pay."
+    },
+    {
+      "id": "pay-level",
+      "question": "What responsibilities belong in a seniority comparison?",
+      "answer": "An administration role can expand to ownership of service evidence across several applications. Architecture roles can expand to integrated models and coordinating standards among teams. A responsibility is comparable when its boundaries and performance measures are specified. Check the actual level guide and whether the pay decision values review authority, sustained ownership or specialist expertise."
+    },
+    {
+      "id": "pay-low-value",
+      "question": "How do I identify experience that will be hard to demonstrate later?",
+      "answer": "Look for an identifiable output you can explain without sharing proprietary material. An administrator who only distributes an alert may never prepare a service review. An architect who only updates a diagram to match someone else’s instructions may never resolve a business rule. Examine the assignments and feedback available in that job."
+    },
+    {
+      "id": "pay-compare",
+      "question": "How do I compare an architect contract with a staff DBA offer?",
+      "answer": "Compare matching months and guaranteed cash before adding assumptions. A contract with a large fee can have unpaid time between projects. A staff role can reserve evening time for coverage while giving benefits or paid leave. Use comparable local job levels, account for all required time and list the trigger for each variable item."
+    },
+    {
+      "id": "automation",
+      "question": "What can AI assist with in database work in 2026?",
+      "answer": "Microsoft describes Azure Copilot support for natural-language database questions and explanations in Azure SQL Database. In an approved environment, a drafted explanation may help a person summarize observed evidence or clarify a design question. The responsible team still verifies the facts, validates the intended record relationships and decides whether the service meets all acceptance conditions."
+    },
+    {
+      "id": "transition",
+      "question": "Can a DBA become an architect without changing employers?",
+      "answer": "Yes, where the employer assigns modeling or design review work. Start by explaining one relationship and documenting a valid and invalid record. Get review from someone who can confirm the business meaning. If your current role covers design and operations, identify which output you own before presenting it as architecture experience."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations and hiring examples",
+      "links": [
+        {
+          "label": "O*NET Database Administrators",
+          "href": "https://www.onetonline.org/link/summary/15-1242.00#Tasks",
+          "note": "Monitoring, operations and support."
+        },
+        {
+          "label": "O*NET Database Architects",
+          "href": "https://www.onetonline.org/link/summary/15-1243.00#Tasks",
+          "note": "Models, design requirements and standards."
+        },
+        {
+          "label": "BLS database occupations",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/database-administrators.htm",
+          "note": "Duties by role, overlap, industry mix and certification."
+        },
+        {
+          "label": "California CDT role guide",
+          "href": "https://www.cdt.ca.gov/wp-content/uploads/2023/02/CDT-Career-Opportunities-Guide.pdf",
+          "note": "Printed pages 4–7, systems-engineering domain, IT class descriptions, student positions."
+        },
+        {
+          "label": "New York State Civil Service database specialists",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=0815420F",
+          "note": "Grade 23 and 25, classification criteria and illustrative duties."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "National employee pay and education cost",
+      "links": [
+        {
+          "label": "Database Administrator wage table",
+          "href": "https://www.onetonline.org/link/localwages/15-1242.00",
+          "note": "May 2025 national annual row."
+        },
+        {
+          "label": "Database Architect wage table",
+          "href": "https://www.onetonline.org/link/localwages/15-1243.00",
+          "note": "May 2025 national annual row."
+        },
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Definitions and exclusions."
+        },
+        {
+          "label": "Federal Student Aid net price",
+          "href": "https://studentaid.gov/articles/financial-aid-dictionary/",
+          "note": "Grant and scholarship distinction."
+        }
+      ]
+    },
+    {
+      "id": "workflow",
+      "title": "Technical original material",
+      "links": [
+        {
+          "label": "PostgreSQL 19 constraints",
+          "href": "https://www.postgresql.org/docs/19/ddl-constraints.html",
+          "note": "Primary and foreign keys, first products, orders and order_items relationship example."
+        },
+        {
+          "label": "Microsoft Azure SQL Database Copilot overview",
+          "href": "https://learn.microsoft.com/en-us/azure/azure-sql/copilot/copilot-azure-sql-overview",
+          "note": "Documented contextual natural-language assistance."
+        }
+      ]
+    }
+  ]
+}

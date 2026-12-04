@@ -1,0 +1,560 @@
+{
+  "pairId": "costume-attendants-vs-tailors-dressmakers-and-custom-sewers",
+  "locale": "en",
+  "title": "Costume Attendant vs. Tailor: Backstage Wardrobe or Garment Making?",
+  "shortTitle": "Costume Attendant vs. Tailor",
+  "description": "Compare backstage wardrobe work with garment fitting and construction, including tools, working conditions, pay, and a practical exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A performer has minutes to change before the next scene; a customer needs a jacket to fit comfortably for an important event. A costume attendant helps make the right clothing available and usable for a performance, while a tailor, dressmaker, or custom sewer makes or alters garments to meet a customer's specifications. The occupations can overlap in sewing and fitting, but their immediate delivery and the people depending on them are different. Choose by considering whether you prefer a production's wardrobe schedule or sustained garment construction and fitting.",
+    "roleA": {
+      "badgeTitle": "Costume attendant",
+      "riasecLabel": "Holland ACR",
+      "aliases": "Reported titles include wardrobe assistant, wardrobe attendant, dresser, and costumer. A title alone does not establish the duties of a particular opening.",
+      "keywords": "Wardrobe · costume checks · fittings · quick changes"
+    },
+    "roleB": {
+      "badgeTitle": "Tailor, dressmaker, or custom sewer",
+      "riasecLabel": "Holland RAC",
+      "aliases": "The occupational group includes people who make, fit, alter, and repair garments; the balance of these tasks varies by job.",
+      "keywords": "Measurements · alterations · patterns · sewing"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the actual job",
+    "interviewBoundaryQuestions": [
+      "For the wardrobe position, would I prepare dressing lists and assist changes, construct garments, or support a combination of these tasks?",
+      "For the tailoring position, would I take measurements and fit customers, sew from another person's instructions, or manage an order from fitting through finishing?"
+    ],
+    "riasecBoundaryNote": "The Holland labels summarize interest patterns associated with the occupations in FermatMind's career data. They do not measure sewing skill, qualify a person for backstage work, or predict who will be hired."
+  },
+  "topology": {
+    "title": "One garment, two different kinds of delivery",
+    "summary": "A production may need both wardrobe support and garment alterations. The actual division of tasks depends on the employer, the production, and the people assigned to it.",
+    "ariaLabel": "Three stages of costume attendance and three stages of tailoring, connected by fitting information and review.",
+    "leftZoneTitle": "Costume attendant",
+    "leftSteps": [
+      {
+        "title": "Organize the wardrobe",
+        "detail": "Identify garments and related pieces by performer or use, and prepare dressing lists or costume checks so the team can find what it needs."
+      },
+      {
+        "title": "Support fitting and performance",
+        "detail": "Observe fit, record or sketch alteration notes, arrange pieces in order of use, and assist performers with changes when that is part of the assignment."
+      },
+      {
+        "title": "Account for the pieces",
+        "detail": "Record item status and communicate missing or damaged pieces. The wardrobe worker may also sew or refer larger alterations to a tailor, depending on the assignment."
+      }
+    ],
+    "centerZoneTitle": "Shared garment information",
+    "upperBridge": {
+      "title": "Fit and use",
+      "line1": "A useful handoff identifies the garment, the requested change, and what the wearer needs to do in it.",
+      "line2": "A note about fit is information for the person performing the work; it is not itself a finished alteration."
+    },
+    "lowerBridge": {
+      "title": "Review and return",
+      "line1": "The person making the alteration communicates what was done and any unresolved issue.",
+      "line2": "The wearer and the designated production or customer contact review the result under the actual agreement."
+    },
+    "rightZoneTitle": "Tailor, dressmaker, or custom sewer",
+    "rightSteps": [
+      {
+        "title": "Measure and assess",
+        "detail": "Take and record measurements, examine the garment on the wearer, and identify the alteration or construction work requested."
+      },
+      {
+        "title": "Make or alter",
+        "detail": "Depending on the order, mark and pin an alteration, remove stitches, adjust seams, cut material, and sew by hand or machine."
+      },
+      {
+        "title": "Fit and finish",
+        "detail": "Check the garment against the agreed fit and appearance, make further adjustments if needed, and finish the work for the customer or receiving team."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "The differences that affect your choice",
+    "summary": "Start with the four visible dimensions, then expand four more for training, responsibility, employers, and progression.",
+    "roleAColumn": "Costume attendant",
+    "roleBColumn": "Tailor, dressmaker, or custom sewer",
+    "expandButtonLabel": "Show 4 more dimensions",
+    "collapseButtonLabel": "Hide training, responsibility, employers, and progression",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Immediate output",
+        "roleA": "A wardrobe organized for its users: pieces identified, dressing information available, changes assisted, and costume condition communicated. Some attendants also construct or repair garments.",
+        "roleB": "A garment made, repaired, or altered to the agreed specifications. Accurate measurements and an initial fitting matter, but the work is not finished merely because a measurement was written down.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "Dressing lists, show notes, costume labels, and garment racks support organization. Needles, thread, and a sewing machine may also be used where repair or construction is assigned.",
+        "roleB": "A tape measure, pins, seam ripper, scissors, needles, thread, and sewing machine support measuring and alteration. Patterns, pressing equipment, and fabric are relevant to construction or finishing.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working environment and real cost",
+        "roleA": "Performance work can include evening or weekend schedules, quick changes, close coordination, and pressure around a fixed show time. Standing, moving garments, and helping people change can be part of the day; ask about the schedule and the specific physical demands.",
+        "roleB": "Fitting and sewing require sustained close attention and repeated hand work. A customer-facing role also involves discussing fit, deadlines, and revisions. If prolonged detailed work or uncomfortable conversations about a poor fit are a poor match, the creative appeal of clothing may not compensate.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "Fit and communication",
+        "roleA": "An attendant can examine fit and write or sketch alteration notes. The helpful question is whether the piece supports the performer's intended use and what information the garment worker needs.",
+        "roleB": "A tailor translates a fitting into an alteration or construction decision. A marked line is a proposal for work, not proof that the finished garment will fit without another check.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Learning and entry",
+        "roleA": "Look for opportunities to learn wardrobe organization, costume handling, dressing assistance, and basic repairs. A theater, production, or training program may ask for a different mix of experience; inspect the actual duties before enrolling in a course.",
+        "roleB": "A practical sample of measuring, seam work, fitting, and finishing can be useful when discussing a role. Formal study and supervised practice are possible routes, but the evidence here does not establish a universal degree requirement or a guaranteed route into paid work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Who decides what changes?",
+        "roleA": "The attendant records what is observed and works within the assigned wardrobe responsibilities. Whether a piece can be altered, replaced, or used is determined through the production's actual decision process.",
+        "roleB": "The person doing the garment work should understand the agreed change and the material before cutting or sewing. The customer or designated production contact and garment worker need to resolve an unclear specification rather than assume permission.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and work cycles",
+        "roleA": "Performing arts and other entertainment employers can use costume attendants. A production-based engagement may follow a rehearsal and performance calendar; compare the dates and guaranteed hours in the offer.",
+        "roleB": "Tailoring work can be connected to retail, alteration services, or garment making. Some practitioners work for themselves, which changes the financial comparison because employee wage estimates do not describe business revenue.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Moving between the roles",
+        "roleA": "Wardrobe experience can develop knowledge of fitting, costumes, and production coordination. It does not automatically establish the cutting, machine sewing, and finishing experience required for a tailoring job.",
+        "roleB": "Alteration and construction skills can be useful in costume work, but a backstage role may also require dressing assistance, tracking pieces, and working around performances. Ask what the first assignment actually includes.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A garment that needs an alteration",
+    "summary": "Consider a production garment whose fit has been questioned. The sequence illustrates how the two occupations can exchange information; it is not an actual production record.",
+    "triggerLabel": "Situation: ",
+    "triggerBody": "A costume attendant notices that a garment restricts a performer's movement during a fitting. The performer needs that movement for the production, but the reason for the restriction and the amount of any alteration are not yet established.",
+    "triggerCaveat": "The production's actual approval, alteration, and fitting procedures determine who may make a change.",
+    "rows": [
+      {
+        "stage": "1. Record the fitting concern",
+        "roleLabel": "Costume attendant",
+        "tone": "roleA",
+        "verifiedFacts": "The observable concern is a reported restriction during a fitting; it is associated with a particular garment and movement.",
+        "openGaps": "The exact cause, available seam allowance, appropriate remedy, and approval for an alteration are not established by the observation.",
+        "actionAndApproval": "Record the garment and the movement affected, then pass the observation to the designated wardrobe contact. Do not promise that a particular alteration can be made."
+      },
+      {
+        "stage": "2. Assess the garment work",
+        "roleLabel": "Tailor or garment worker",
+        "tone": "roleB",
+        "verifiedFacts": "A fitting note identifies a question for a garment worker to examine; it does not supply the measurements or material information needed to choose a change.",
+        "openGaps": "The person assessing the garment still needs the agreed specifications, relevant measurements, and a decision about the proposed work.",
+        "actionAndApproval": "Examine the garment and communicate a proposed approach through the actual production process. Carry out an alteration only when it is assigned and agreed."
+      },
+      {
+        "stage": "3. Review the result",
+        "roleLabel": "Wearer and designated contact",
+        "tone": "neutral",
+        "verifiedFacts": "A completed seam is an alteration, while a fitting establishes whether the result meets the wearer's movement and appearance needs.",
+        "openGaps": "A record of work alone cannot establish that the performer can use the garment as intended.",
+        "actionAndApproval": "Arrange the appropriate review or fitting with the wearer and designated contact. If the result is unsatisfactory, communicate the remaining concern before treating the issue as resolved."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When is the handoff complete?",
+    "recoveryAcceptanceCriteria": "The receiving team can identify the garment, the issue observed, the work agreed and performed, and any remaining concern. A fitting or other review establishes the result under the production's actual process; the written handoff does not replace that review.",
+    "defenseLayerNote": "Observation, alteration, and acceptance are separate. Sewing skill does not automatically grant authority to change a production garment, and wardrobe organization does not by itself establish a finished fit."
+  },
+  "payAndCerts": {
+    "title": "Pay, training, and credentials",
+    "summary": "Use national employee wage distributions as context, then compare the actual hours, employment arrangement, and work offered.",
+    "salaryHeading": "Five points in each wage distribution",
+    "salaryBody": "In May 2025 U.S. OEWS annual estimates, the 10th, 25th, 50th, 75th, and 90th percentiles were $32,150, $38,610, $50,400, $77,680, and $109,520 for costume attendants. For tailors, dressmakers, and custom sewers, the corresponding figures were $29,920, $35,230, $41,640, $50,200, and $63,670. These are national estimates for wage and salary employees in separate occupations, the same period and currency. OEWS straight-time estimates exclude overtime premiums and employer benefit costs and do not represent self-employed business revenue. The distributions overlap: the costume attendant median of $50,400 is just above the tailor-group 75th percentile of $50,200, but a national percentile does not predict an individual offer or compare two people with the same experience.\n\nA wardrobe engagement may quote hourly or weekly employee pay for rehearsal and performance dates, so compare paid preparation, guaranteed weeks, overtime and any premiums under the written contract. An alteration shop may quote employee hourly pay; a self-employed tailor instead receives customer revenue and pays business costs. Both are possible arrangements rather than universal structures. Compare paid training and fitting time, tool and material costs, and any course fees after grants or borrowing.\n\nFor two offers in the same area, compare guaranteed base pay and hours first. Then list overtime, premiums, conditional bonuses, benefits, commuting, equipment, training, and any unpaid time separately. For self-employment, estimate revenue after materials, rent, insurance, taxes, and other business costs rather than treating the employee median as take-home profit. Over several years, actual earnings depend on the work obtained, hours, expenses, and pay changes; these national figures cannot establish which individual will earn more.",
+    "certs": [
+      {
+        "name": "Garment construction education or training",
+        "officialScope": "Training providers may teach garment construction, alteration, or costume-related skills. Course content and any credential belong to the provider.",
+        "workplaceBoundary": "A course certificate documents that provider's requirements; it does not by itself establish a nationwide occupational license or guarantee a job.",
+        "verificationTips": "Compare the hours of supervised sewing and fitting, the equipment provided, costs, and the opportunity to receive feedback on finished work.",
+        "officialLinks": [
+          {
+            "label": "O*NET: Tailors, Dressmakers, and Custom Sewers",
+            "href": "https://www.onetonline.org/link/summary/51-6052.00"
+          }
+        ]
+      },
+      {
+        "name": "California garment business registration",
+        "officialScope": "California requires persons engaged in garment manufacturing, as defined by its labor code, to register as a contractor or manufacturer with the Labor Commissioner.",
+        "workplaceBoundary": "This is a business registration rule tied to the defined activity, not a blanket individual license for every costume attendant or tailor.",
+        "verificationTips": "Identify the business relationship and precise garment activity, then check the current registration rule and any exceptions.",
+        "officialLinks": [
+          {
+            "label": "California Title 8 section 13630",
+            "href": "https://www.dir.ca.gov/t8/13630.html"
+          }
+        ]
+      },
+      {
+        "name": "New York apparel business registration",
+        "officialScope": "New York's Department of Labor states that apparel industry manufacturers and contractors covered by Article 12A register annually by January 15.",
+        "workplaceBoundary": "The requirement concerns covered apparel businesses; it does not by itself establish a personal license for all costume attendants or tailors.",
+        "verificationTips": "Check whether the business and actual garment-production activity fall within the statute and current registration process.",
+        "officialLinks": [
+          {
+            "label": "New York Department of Labor apparel industry",
+            "href": "https://dol.ny.gov/apparel-industry"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the work you want from the conditions you accept",
+    "summary": "Use the two columns independently. These prompts help you prepare questions; they are not a score or a test of professional competence.",
+    "skillsHeading": "Activities to explore",
+    "skillsOptions": [
+      {
+        "id": "wardrobe",
+        "track": "roleA",
+        "label": "Organize clothing for a performance",
+        "summary": "You want to learn how a dressing list, garment labels, and costume checks help people find the correct pieces at the right time.",
+        "interviewQuestions": [
+          "What wardrobe records and dressing responsibilities would a new attendant learn first?"
+        ]
+      },
+      {
+        "id": "construction",
+        "track": "roleB",
+        "label": "Fit and change a garment",
+        "summary": "You want to practice measuring, marking, sewing, and checking the result rather than stopping at a sketch of the desired garment.",
+        "interviewQuestions": [
+          "How much of the job involves customer fittings, machine sewing, hand finishing, and checking completed alterations?"
+        ]
+      },
+      {
+        "id": "communication",
+        "label": "Communicate a fit concern",
+        "summary": "You can describe what is known, ask what is missing, and avoid treating a proposed change as a completed one.",
+        "interviewQuestions": [
+          "Who reviews a fitting concern and who decides whether the requested change can go ahead?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "schedule",
+        "label": "Hours and engagement",
+        "summary": "Compare evening and weekend expectations, the duration of an engagement, and the hours actually guaranteed.",
+        "interviewQuestions": [
+          "What are the rehearsal, performance, or shop hours, and how far ahead are schedules published?"
+        ]
+      },
+      {
+        "id": "physical",
+        "label": "Physical work",
+        "summary": "Consider standing, handling garments, close visual work, repeated hand movements, and the accommodations or breaks available in the specific workplace.",
+        "interviewQuestions": [
+          "What does a typical assigned shift require physically, and what equipment and breaks are available?"
+        ]
+      },
+      {
+        "id": "customers",
+        "label": "People and revisions",
+        "summary": "Fittings can involve personal space, comfort, and disagreement about the result. Consider how you would handle a requested revision.",
+        "interviewQuestions": [
+          "How does the team handle an unsatisfactory fitting or a request that cannot be completed by the original deadline?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which tasks would I perform during the first month, and who would provide feedback?",
+      "What hours and pay are guaranteed, and which amounts depend on additional work?",
+      "Who supplies tools and materials, and who pays for any required training?"
+    ],
+    "crossTrackNote": "Enjoying sewing does not automatically make a performance schedule acceptable. Liking the theater does not by itself answer whether you want to assist changes, repair garments, or make them.",
+    "offlinePrintHint": "Save or print your questions and compare the answers for actual openings."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: identify a real garment",
+    "summary": "Choose a track. Read the public object record and simulated cards; do not handle or alter the museum object.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public object record: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Record available offline: ",
+    "publicLinks": [
+      {
+        "label": "The Met: Morning dress",
+        "href": "https://www.metmuseum.org/art/collection/search/106403",
+        "note": "The public record identifies the object, date, culture, materials, and collection number."
+      }
+    ],
+    "factSummarySegments": [
+      {
+        "text": "The Met identifies Morning dress as object 1978.44.2, approximately 1903, American or European, in silk and cotton. It is a museum object, not the garment in the following simulated work records; the listing grants no right to handle or alter it."
+      },
+      {
+        "text": "Simulated wardrobe card: performer Lee needs coat C for scene 1 and shirt S for scene 2. The change interval and location are unknown. Simulated fitting card: jacket J has a recorded 40-inch waist and a requested 38-inch waist; seam allowance, fabric condition and approval are unknown. These values are invented for a separate garment."
+      },
+      {
+        "text": "Simulated document route: A sends to B, B to reviewer; correct and resubmit returns. After reviewer approval, a separate coordinator decides whether to approve sending to the recordkeeper. This route does not authorize use of the museum object or alteration of a garment."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: wardrobe identification",
+      "instruction": "Make a dressing list assigning pieces to scenes. Mark unknown change time and location, distinguish the museum object, and state the paper route."
+    },
+    "taskB": {
+      "title": "Track B: garment assessment",
+      "instruction": "Compare recorded and requested waist sizes and their difference. Mark unknown seam allowance, fabric condition and approval; distinguish the museum object and state the paper route."
+    },
+    "rubricTitle": "Check the note",
+    "rubricHeading": "Choose one track",
+    "rubricPassRule": "Meet both common items and both items for your chosen track. There are six items in the full list.",
+    "rubricItems": [
+      "Common: Identify Met Morning dress 1978.44.2, ca.1903, silk and cotton, as distinct from simulated cards; neither record gives permission to handle the object.",
+      "Common: Send A to B to reviewer; correct and resubmit returns. After reviewer approval, a separate coordinator decides whether to approve sending to the recordkeeper.",
+      "Track A: Assign coat C to scene 1 and shirt S to scene 2 in a dressing list.",
+      "Track A: Mark the change interval and location as unknown without inventing a schedule.",
+      "Track B: Compare 40-inch recorded and 38-inch requested waists, a 2-inch difference.",
+      "Track B: Mark seam allowance, fabric condition and approval as unknown; do not claim the alteration is feasible."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "The Met record identifies Morning dress 1978.44.2, ca.1903, silk and cotton; the work card and approval route are simulated and concern different garments. Dressing list: scene 1, Lee wears coat C; scene 2, Lee wears shirt S. Change time and location are unknown. The museum listing does not grant handling permission. A sends to B, then reviewer; correct and resubmit returns. After reviewer approval, a separate coordinator decides whether to approve sending to the recordkeeper.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "The Met record identifies Morning dress 1978.44.2, ca.1903, silk and cotton; the fitting card and approval route are simulated and concern a different garment. Jacket J has a recorded 40-inch waist and requested 38 inches, a 2-inch difference. Seam allowance, fabric condition and approval are unknown; feasibility is not established. Neither record permits handling the museum object. A sends to B, then reviewer; correct and resubmit returns. After reviewer approval, a separate coordinator decides whether to approve sending to the recordkeeper."
+  },
+  "tools": {
+    "title": "Choose the next step that answers your question",
+    "summary": "Pick the tool that fits your stage. You do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore the kinds of activities that interest you before narrowing your career list.",
+        "purposeHint": "Use this when you are still exploring directions.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Consider work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities and conditions that matter to your planning.",
+        "purposeHint": "Use this when schedule and working conditions are central to your choice.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Place another two occupations side by side.",
+        "purposeHint": "Use this when you have a different pair on your shortlist.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your next action",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Organize interview questions",
+        "description": "Record the schedule, training, pay, and garment tasks you want to verify.",
+        "purposeHint": "Use this when preparing for an employer or training conversation.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Costume attendants",
+        "href": "/en/career/jobs/costume-attendants"
+      },
+      {
+        "label": "Tailors, dressmakers, and custom sewers",
+        "href": "/en/career/jobs/tailors-dressmakers-and-custom-sewers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between these careers?",
+      "answer": "Choose costume attendance to investigate the organization and use of clothing for performers; choose tailoring to investigate making, fitting, and altering garments. The distinction is not absolute: an attendant may sew or construct costumes, and a tailor may work on a production garment. Ask what the particular role delivers and who handles fitting, construction, and dressing."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare pay?",
+      "answer": "For wardrobe engagements, compare an hourly or weekly employee base, guaranteed rehearsal and performance hours, and any separately stated overtime or premiums. For a tailoring employee, compare base pay and paid fitting time; a self-employed tailor must subtract materials and business costs from revenue. Ask how fitting, construction and wardrobe responsibility affect the employer’s grade, and whether a new hire can learn core work instead of only peripheral tasks. Annualize same-area offers using the same guaranteed hours and show conditional pay, travel, tools and benefits separately. The 2025 national costume median of $50,400 slightly exceeds the tailor-group 75th percentile of $50,200; those are group thresholds, not a personal guarantee."
+    },
+    {
+      "id": "sewing",
+      "question": "Do costume attendants need the same sewing skills as tailors?",
+      "answer": "Not necessarily: the required sewing depends on the wardrobe assignment. O*NET includes both wardrobe assistance and costume construction or referral for alterations among costume attendant tasks. A tailoring position can center on measuring, fitting, taking seams in or out, and sewing. Check whether an opening expects basic repairs, complete garment construction, or mainly dressing and wardrobe organization."
+    },
+    {
+      "id": "entry",
+      "question": "Do I need a college degree?",
+      "answer": "A college degree is not established here as a universal requirement for either occupation. Employers and training programs can ask for particular experience or education. Look closely at the practical work you will learn: an alteration sample and supervised fitting practice answer a different question from a general course title, while a wardrobe role can also require organizing costumes and assisting performers."
+    },
+    {
+      "id": "states",
+      "question": "Does garment work require the same registration in every state?",
+      "answer": "California requires registration for persons engaged in garment manufacturing under its defined business categories; New York requires covered apparel manufacturers and contractors to register annually. These are business rules for specified activities, not blanket individual licenses for every wardrobe worker or tailor. Check the work, employer and current state rules before drawing a conclusion."
+    },
+    {
+      "id": "automation",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "Adobe Illustrator's Generative Recolor can use a text prompt to produce color variations of artwork, which can help someone explore a visual idea. That does not establish how fabric behaves under stage lighting, whether a garment fits a particular person, or whether a production has approved a change. A person still needs to check the actual material, fitting, and agreed specifications. The software capability alone does not establish how many jobs or tasks it will replace."
+    },
+    {
+      "id": "choice",
+      "question": "Which occupation should I explore first?",
+      "answer": "Start with costume attendance if the attraction is coordinating clothing around performers and a production; start with tailoring if you want to measure, fit, construct, and alter garments. Then compare your willingness to work the available schedule, your interest in detailed hand work, and the amount of customer or performer interaction. Use the paper exercise to practice distinguishing known facts from missing information, not as evidence that you are ready to handle a historic garment."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupational tasks and national wages",
+      "links": [
+        {
+          "label": "O*NET: Costume Attendants",
+          "href": "https://www.onetonline.org/link/summary/39-3092.00",
+          "note": "Occupational definition, reported titles, tasks, and interest information."
+        },
+        {
+          "label": "O*NET: Tailors, Dressmakers, and Custom Sewers",
+          "href": "https://www.onetonline.org/link/summary/51-6052.00",
+          "note": "Occupational definition and tasks for the separate tailoring group."
+        },
+        {
+          "label": "O*NET: Costume attendant national wages",
+          "href": "https://www.onetonline.org/link/localwages/39-3092.00",
+          "note": "2025 U.S. annual and hourly percentile tables sourced to BLS."
+        },
+        {
+          "label": "O*NET: Tailor-group national wages",
+          "href": "https://www.onetonline.org/link/localwages/51-6052.00",
+          "note": "2025 U.S. annual and hourly percentile tables sourced to BLS."
+        },
+        {
+          "label": "BLS OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Survey coverage and wage concepts."
+        }
+      ]
+    },
+    {
+      "id": "states",
+      "title": "State labor-market resources",
+      "links": [
+        {
+          "label": "California garment registration rule",
+          "href": "https://www.dir.ca.gov/t8/13630.html"
+        },
+        {
+          "label": "New York apparel registration",
+          "href": "https://dol.ny.gov/apparel-industry"
+        }
+      ]
+    },
+    {
+      "id": "exercise-and-software",
+      "title": "Object record and software documentation",
+      "links": [
+        {
+          "label": "The Metropolitan Museum of Art: Morning dress",
+          "href": "https://www.metmuseum.org/art/collection/search/106403",
+          "note": "Object 1978.44.2, approximate date and materials used in the paper exercise."
+        },
+        {
+          "label": "Adobe: Recolor artwork in Illustrator",
+          "href": "https://helpx.adobe.com/illustrator/desktop/manage-colors/modify-colors/recolor-artwork.html",
+          "note": "Generative Recolor uses text prompts to recolor artwork; this does not establish garment fit or production approval."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a wardrobe or tailoring paper portfolio",
+    "summary": "Choose one track and use free public records plus clearly marked simulated details. Use only public materials and simulated details; the portfolio does not grant a credential or work authorization.",
+    "tracks": [
+      {
+        "id": "wardrobe",
+        "title": "Track A: wardrobe support",
+        "badge": "Performance wardrobe",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET costume attendant task list at https://www.onetonline.org/link/details/39-3092.00. Create a one-page task map linking dressing lists, costume checks and fittings to their purpose. Verify each task against the listed source; do not imply every employer assigns all tasks."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read https://www.winthrop.edu/cvpa/theatre/stage-managers-manuals.aspx. Create a wardrobe communication card listing two costume-note or rehearsal-record form types from the public stage-manager resource and who would receive a simulated question; check that no real production or approval is assumed."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the dressing-list task in https://www.onetonline.org/link/details/39-3092.00 to create an original two-scene simulated dressing list for two imaginary costume pieces. Add an unknown change interval and a handoff question; check the list has scene, wearer and piece identifiers without claiming a real production."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read https://www.dir.ca.gov/t8/13630.html and https://dol.ny.gov/apparel-industry. Create a wardrobe-employer question sheet distinguishing a worker’s duties from a garment business’s registration. Check the jurisdiction, business scope and one question about paid preparation time; do not claim all attendants need a license."
+          }
+        ]
+      },
+      {
+        "id": "tailoring",
+        "title": "Track B: tailoring and garment work",
+        "badge": "Garment fitting",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the tailor task list at https://www.onetonline.org/link/details/51-6052.00. Make a one-page map linking measuring, fitting and sewing to the information each needs. Verify the tasks are source-supported, while the sequence and assignment depend on the employer."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read https://www.winthrop.edu/cvpa/theatre/stage-managers-manuals.aspx. Create a paper classification card separating simulated garment defects, missing facts and the receiving wardrobe contact; check each entry is explicitly labeled as an example and makes no alteration decision."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the measurement and fitting tasks in https://www.onetonline.org/link/details/51-6052.00 to design a blank fitting intake sheet and fill it with clearly simulated dimensions for a separate garment. Check that requested fit, measurement units, seam allowance and approval are distinct; do not assert an alteration is feasible."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Using https://www.onetonline.org/link/details/51-6052.00, https://www.dir.ca.gov/t8/13630.html and https://dol.ny.gov/apparel-industry, make an alteration-order handoff and a two-state business-registration question. Check that the order preserves material, requested change and unknowns, and that business registration is not labeled an individual license."
+          }
+        ]
+      }
+    ]
+  }
+}

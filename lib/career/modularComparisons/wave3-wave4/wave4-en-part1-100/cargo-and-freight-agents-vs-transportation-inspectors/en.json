@@ -1,0 +1,585 @@
+{
+  "pairId": "cargo-and-freight-agents-vs-transportation-inspectors",
+  "locale": "en",
+  "title": "Cargo and Freight Agents vs. Transportation Inspectors: Coordinate the Load or Examine the Evidence?",
+  "shortTitle": "Cargo and Freight Agents vs. Transportation Inspectors",
+  "description": "Compare shipment coordination and transportation inspection, wages, training, duties and authority.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A shipper requests a 10 a.m. pickup for 12 cartons. Before the plan is confirmed, a driver reports a possible truck-lighting problem. The freight agent needs a reliable update for the customer and carrier. An inspector's work centers on documenting and evaluating evidence within an assigned scope. A proposed pickup is not a confirmed shipment, and a reported problem is not a completed inspection.\n\nCargo and freight agents coordinate incoming and outgoing shipments and related information. Transportation inspectors examine equipment or goods connected with safe transportation; the occupational group includes different modes and employers. A particular inspector may work with cargo, rail equipment or other transportation systems. Do not assume that every inspector has the same enforcement powers or that a freight agent can clear a vehicle for service.\n\nFermatMind ranks its occupational interest vectors as Holland CER for freight agents and Holland CRI for transportation inspectors. O*NET separately publishes the shorter interest codes CE and CR, respectively. These interest patterns describe occupational activities, not a person’s qualifications or inspection authority.\n",
+    "roleA": {
+      "badgeTitle": "Cargo and freight agent",
+      "riasecLabel": "Holland CER",
+      "aliases": "Freight agent, cargo agent, shipping coordinator",
+      "keywords": "Shipment, carrier, customer, records"
+    },
+    "roleB": {
+      "badgeTitle": "Transportation inspector",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Transportation inspector, cargo inspector, equipment inspector",
+      "keywords": "Evidence, equipment, records, inspection"
+    },
+    "interviewBoundaryTitle": "What decisions does the job own?",
+    "interviewBoundaryQuestions": [
+      "Who confirms a shipment or investigates a reported defect?",
+      "Which mode, employer and inspection authority apply to this position?"
+    ],
+    "riasecBoundaryNote": "FermatMind vector rankings and O*NET interest codes describe interests, not occupational qualifications."
+  },
+  "topology": {
+    "title": "One report, two handoffs",
+    "summary": "A shipment update and an inspection note use the same unverified message for different decisions.",
+    "ariaLabel": "Freight coordination and inspection evidence",
+    "leftZoneTitle": "Freight coordination",
+    "leftSteps": [
+      {
+        "title": "Record",
+        "detail": "Identify the cartons and requested pickup."
+      },
+      {
+        "title": "Confirm",
+        "detail": "Ask the carrier about a replacement and time."
+      },
+      {
+        "title": "Update",
+        "detail": "Give the customer a qualified status."
+      }
+    ],
+    "centerZoneTitle": "Shared facts",
+    "upperBridge": {
+      "title": "Request",
+      "line1": "The pickup remains unconfirmed.",
+      "line2": "The load is 300 lb of cartons."
+    },
+    "lowerBridge": {
+      "title": "Concern",
+      "line1": "The lighting report remains unverified.",
+      "line2": "No paper note clears a truck."
+    },
+    "rightZoneTitle": "Inspection",
+    "rightSteps": [
+      {
+        "title": "Identify",
+        "detail": "Record which vehicle and concern were reported."
+      },
+      {
+        "title": "Check",
+        "detail": "Request the relevant report and evidence."
+      },
+      {
+        "title": "Escalate",
+        "detail": "Refer missing information under the assigned process."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the jobs",
+    "summary": "Both jobs need clear records and the confidence to say what is unknown. A freight agent may seek a new carrier time when an arrangement changes; the agent should not turn a suggested pickup into a promise before it is accepted. An inspector may document a concern and refer it under an employer's process; the inspector should distinguish an observed condition from a message or assumption. Ask a hiring team what a new employee can decide independently and when a supervisor takes over.",
+    "roleAColumn": "Cargo and freight agent",
+    "roleBColumn": "Transportation inspector",
+    "expandButtonLabel": "Show 3 more rows: work setting and cost, entry and authority",
+    "collapseButtonLabel": "Hide 3 rows: work setting and cost, entry and authority",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main output",
+        "roleA": "A shipment arrangement, document or status update with open items identified.",
+        "roleB": "An inspection record, finding or escalation within the assigned scope.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "What is moving, where, when, and which carrier and customer details are confirmed?",
+        "roleB": "What equipment or goods are in scope, what evidence is available and what standard governs the task?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Bills of lading, weight records, tracking and customer messages; accuracy matters when shipment details change.",
+        "roleB": "Inspection reports and cargo records, plus mode-specific equipment and checklists; record what was observed rather than assumed.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "People",
+        "roleA": "Shippers, customers, carriers and internal operations staff.",
+        "roleB": "Carriers, operators, supervisors, technical staff and sometimes public agencies.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Industry and workload",
+        "roleA": "Freight transportation arrangement is one employer industry; ask how shipment volume and deadlines vary over its business cycle.",
+        "roleB": "Roles span cargo, rail and other transport inspection; ask how the mode, employer and inspection program affect workload.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work setting and cost",
+        "roleA": "A desk or terminal may mean repeated customer updates when pickup plans fail and competing deadlines arrive.",
+        "roleB": "An office, terminal or vehicle facility may involve standing, outdoor weather or hazardous equipment; conditions vary by mode and employer.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Entry",
+        "roleA": "Ask about paid training in shipping documents, customer service and mode-specific processes.",
+        "roleB": "Ask about mode-specific experience, training, physical duties and the employer's authority.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Authority",
+        "roleA": "A job title does not automatically authorize brokering as a separate business or clearing equipment.",
+        "roleB": "A title does not establish authority outside the employer's assignment or applicable rules.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A possible lighting problem",
+    "summary": "Imagine shipment Q-26 contains 12 cartons, each weighing 25 lb. The cartons total 300 lb, excluding any other packaging or vehicle weight. A customer requests a 10 a.m. road pickup, but no carrier has confirmed it. A separate driver message mentions a possible lighting issue on truck T-8. The message does not identify the lamp, say whether the condition affects safety, or establish whether a report, repair or certification exists.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "A freight handoff should identify the load, requested time and unconfirmed status. It can ask a carrier about a replacement vehicle and available time and ask the customer whether a revised delivery plan is acceptable. An inspection-focused note should identify the reported concern as unverified and request the relevant vehicle and report information. Neither note proves that the truck is safe or that the shipment has moved.",
+    "triggerCaveat": "The report does not establish the vehicle condition or shipment status.",
+    "rows": [
+      {
+        "stage": "Shipment handoff",
+        "roleLabel": "Freight agent",
+        "tone": "roleA",
+        "verifiedFacts": "The customer requested a 10 a.m. pickup for 12 cartons at 25 lb each.",
+        "openGaps": "The replacement vehicle and pickup have not been confirmed.",
+        "actionAndApproval": "Ask carrier and customer for the information needed to revise the plan."
+      },
+      {
+        "stage": "Evidence handoff",
+        "roleLabel": "Transportation inspector",
+        "tone": "roleB",
+        "verifiedFacts": "A driver message reports a possible lighting issue, not an observed inspection result.",
+        "openGaps": "The affected lamp, safety significance and any report or certification are unknown.",
+        "actionAndApproval": "Record the message as unverified and escalate under the assigned process."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Check the notes",
+    "recoveryAcceptanceCriteria": "A freight handoff should identify the load, requested time and unconfirmed status. It can ask a carrier about a replacement vehicle and available time and ask the customer whether a revised delivery plan is acceptable. An inspection-focused note should identify the reported concern as unverified and request the relevant vehicle and report information. Neither note proves that the truck is safe or that the shipment has moved.",
+    "defenseLayerNote": "For specified motor-carrier equipment, 49 CFR 396.11(a) includes lighting among items covered by driver vehicle inspection reports. Its report content, carrier corrective-action and certification provisions have specific conditions and exceptions. A listed defect likely to affect safe operation has a repair requirement before a driver is permitted to operate; the rule separately addresses certification that a listed defect was repaired or repair was unnecessary before operation. The scenario does not supply enough information to determine the rule's application or compliance."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry and authority",
+    "summary": "Compare national employee wages and the scope of actual state examples.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual wages at the 10th, 25th, median, 75th and 90th percentiles are $38,340, $45,710, $52,260, $63,390 and $79,810 for cargo and freight agents. For transportation inspectors the corresponding points are $40,330, $58,780, $92,100, $108,890 and $138,670. The inspector median is $39,840 higher, but the freight-agent 90th percentile exceeds the inspector 25th percentile. The inspector group covers different transportation specialties and experience levels.\n\nOEWS reports employee wages. It excludes self-employment earnings, overtime, shift differentials and nonproduction bonuses while including certain production bonuses and commissions. Work schedules and compensation vary by employer and mode. Ask whether a freight desk covers evenings or weekends, whether an inspection job requires travel or outdoor work, and how overtime, benefits, training and travel time are paid. A national percentile is not a starting offer.\n\nFor a five-year comparison, estimate gross pay for expected paid months and subtract net tuition, required fees and borrowing costs. Add separate assumptions for commuting, equipment, taxes and health coverage. A paid employer training program has different cash flow from a course completed before hiring. Run a second scenario with a delayed start or fewer paid hours. Do not assume a particular inspector wage is available to a new hire without the experience or qualifications in the posting. For example, a simulated paid route earning $45,000 in each of five years with $2,000 in tuition yields $223,000 gross wages less tuition; a route with one unpaid study year, four years at $55,000 and $12,000 tuition yields $208,000 on the same limited basis. This is an illustration, not after-tax income; it excludes living costs, benefits, financing and wage changes.",
+    "certs": [
+      {
+        "name": "California inspector position and terminal program",
+        "officialScope": "Transportation-inspector requirements vary widely with the equipment, goods, employer and inspection program. The California Highway Patrol describes a commercial vehicle inspection specialist who works at highway inspection facilities and checks specified vehicle and driver requirements. That is one California employer's position, not a universal job description or credential for all transportation inspectors. Review the actual vacancy for education, experience, physical demands, training and authorized duties. California's CHP Basic Inspection of Terminals materials describe motor-carrier maintenance and terminal inspections for covered operations. This is a program example, not a personal license for every inspector or proof that a particular truck falls under the program. For a specific job or shipment, check the governing agency, mode and employer procedures. Completing an online exercise does not authorize inspecting a truck, certifying a repair, dispatching a vehicle or representing a regulated business.",
+        "workplaceBoundary": "The CHP position and program are examples with defined duties and coverage, not a national inspection credential.",
+        "verificationTips": "Ask the hiring agency about training, duties and authority for its actual position.",
+        "officialLinks": [
+          {
+            "label": "CHP commercial vehicle inspection specialist",
+            "href": "https://www.chp.ca.gov/chp-careers/commercial-vehicle-inspection-specialist"
+          },
+          {
+            "label": "CHP terminal inspection program",
+            "href": "https://www.chp.ca.gov/siteassets/forms/o-chp800h.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Washington freight-broker business permit",
+        "officialScope": "Washington's Utilities and Transportation Commission describes a freight-broker permit for a business that arranges transportation using two or more common carriers. This business-level example does not mean every freight-agent employee needs that permit. A person considering a separate business should ask the commission about its actual activities, territory and requirements rather than assuming an employee title provides authority.",
+        "workplaceBoundary": "A business permit is distinct from an employee freight-agent role.",
+        "verificationTips": "Describe the planned business and ask the commission which rules govern it.",
+        "officialLinks": [
+          {
+            "label": "Washington motor carrier definitions",
+            "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=81.80.010"
+          },
+          {
+            "label": "Washington UTC freight brokers",
+            "href": "https://www.utc.wa.gov/lo/node/258"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the assignment",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Mode",
+        "question": "Which transportation modes and equipment does this job cover?"
+      },
+      {
+        "label": "Training",
+        "question": "Which training, travel and protective equipment are paid?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who may confirm shipments, inspect or release equipment?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper portfolio",
+    "summary": "Choose a track and save source links with your notes. Use simulated shipments and public documents. The portfolio does not authorize access to a terminal, operation of equipment, an inspection, a repair or a real booking.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Freight coordination",
+        "badge": "Shipment",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET cargo-agent Tasks list. Draw a simulated shipment handoff from customer request to carrier confirmation. Mark each proposed, confirmed and unknown field; include a contact question for a delayed pickup."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read Washington RCW 81.80.010(1)–(3), including the definitions of common and contract carriers and treatment of brokers and forwarders. Draft a paper comparison of a compensated highway transportation business and a freight employee’s assigned duties; include two questions for the commission and cite the statute. Do not decide a real person’s eligibility."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read 49 CFR 396.11(a), including its exceptions. Draft a customer-facing update for simulated Q-26 that reports only an unverified vehicle concern and does not claim compliance, vehicle safety or a confirmed replacement."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the O*NET national wage table. Compare two invented offers with different paid hours, benefits and training periods. Add a five-year cash-flow scenario with stated assumptions and questions about night or weekend coverage."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Transportation inspection",
+        "badge": "Evidence",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's transportation-inspector Tasks and the CHP commercial vehicle inspection specialist job description. Compare one broad occupational task with one employer's defined assignment; list questions about training, supervision and authority."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read 49 CFR 396.11(a). Make a paper checklist distinguishing a reported defect, a condition likely to affect safe operation, repair and certification. Include the rule's exceptions and write what the simulated message does not establish."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read CHP's Basic Inspection of Terminals public introduction. Summarize its program purpose and identify two questions about whether a particular motor carrier is covered. Do not conduct a terminal or vehicle inspection."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the O*NET inspector wage table to compare two simulated offers in different modes. Ask about paid training, travel, physical work, overtime and benefits; explain why a broad national median does not guarantee a starting rate."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare daily work",
+    "summary": "At a freight desk, several shipments may need attention at once. An agent can be checking weights, entering a booking, contacting a carrier and explaining a delay to a customer. When an instruction changes, the record must make clear which information came from the customer and which was confirmed by the carrier. Ask how work is divided, whether one employee owns a shipment from start to finish and how the team handles a missed appointment.\n\nAn inspector's day depends on the specialty. A transportation inspector might examine goods or equipment, compare records with a standard, document a discrepancy and report findings to the appropriate person. Conditions can include noise, weather, travel, physical movement or time at a computer. A regulated inspection also depends on training and actual authority. Ask the employer which equipment is involved, what protective equipment and supervision are provided, and how an uncertain finding is reviewed.\n\nWhen you interview, ask what evidence an employee records and who can correct it. A shipment update should preserve the time of a carrier response and identify which pickup remains proposed. An inspection record should preserve the source of a reported concern and distinguish an observation from a message. If details conflict, a lead can assign the follow-up under the workplace process. This communication habit transfers between the jobs, even when the systems and legal responsibilities do not.\n\nMoving from freight coordination to inspection can build on familiarity with shipping documents and transport operations, but it may require additional technical experience and employer-specific training. Moving the other way can make use of careful observation and recordkeeping while adding customer communication, carrier coordination and commercial systems. Neither move automatically changes a worker's legal authority, pay or schedule. Compare actual openings and speak with the hiring organization about the transition.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Shipment records",
+        "summary": "Separate requests from confirmations.",
+        "interviewQuestions": [
+          "How are changes recorded?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Inspection evidence",
+        "summary": "Distinguish a report from an observed condition.",
+        "interviewQuestions": [
+          "How are findings reviewed?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Customer updates",
+        "summary": "Explain a delay without promising an unconfirmed time.",
+        "interviewQuestions": [
+          "Who contacts carriers?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Standards",
+        "summary": "Find the relevant rule and exceptions.",
+        "interviewQuestions": [
+          "Who interprets the governing procedure?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Shifts",
+        "summary": "Ask when the freight desk operates.",
+        "interviewQuestions": [
+          "Are evenings or weekends required?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Fieldwork",
+        "summary": "Ask about travel, weather and physical work.",
+        "interviewQuestions": [
+          "Which protective equipment is provided?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask about learning booking systems.",
+        "interviewQuestions": [
+          "Is training paid?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Responsibility",
+        "summary": "Ask how inspection authority is assigned.",
+        "interviewQuestions": [
+          "Who reviews an uncertain result?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who can confirm a shipment or make an inspection decision?"
+    ],
+    "crossTrackNote": "A practice note is not an inspection or dispatch authorization.",
+    "offlinePrintHint": "Bring these questions to a hiring team."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a shipment handoff",
+    "summary": "Read the federal rule and your occupation’s O*NET tasks; then choose a paper-only track.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "49 CFR 396.11",
+        "href": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-396/section-396.11",
+        "note": "Read subsection (a), including exceptions."
+      },
+      {
+        "label": "Cargo agent tasks",
+        "href": "https://www.onetonline.org/link/details/43-5011.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Transportation inspector tasks",
+        "href": "https://www.onetonline.org/link/details/53-6051.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "An imagined team has proposed road shipment Q-26 for 12 cartons, 25 lb each, with pickup requested at 10 a.m. A driver message reports a possible lighting problem on truck T-8; the lamp, safety significance, driver report, repair and certification are unknown. No replacement vehicle or pickup time is confirmed. Lead Morgan Lee approves paper notes; each assigned writer corrects their own. No real inspection, repair, dispatch, certification or release is authorized.",
+    "taskA": {
+      "title": "Track A · Shipment note",
+      "instruction": "Write Lee a freight-agent note identifying Q-26, its cartons, calculated gross carton weight and requested pickup time. Cite an O*NET cargo-agent task. Distinguish the request from a confirmed arrangement, give two carrier or customer inputs for a revised plan, and explain why the reported lighting issue and note do not establish a safe vehicle or confirmed shipment."
+    },
+    "taskB": {
+      "title": "Track B · Inspection note",
+      "instruction": "Write Lee an inspector note identifying T-8 and the lighting concern as unverified. Cite the federal provision's inclusion of lighting and describe its carrier or agent corrective-action and certification provisions only under their stated conditions, noting exceptions. Cite an O*NET inspector task, give two missing inputs and explain why the message cannot establish compliance or clear the vehicle. Separate Lee's paper approval from writer correction."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks and the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Address Lee, cite an O*NET task, give two missing inputs and escalate missing or conflicting evidence.",
+      "Common: Distinguish Lee’s paper approval from each writer’s correction; authorize no real vehicle action.",
+      "Track A: Calculate 300 lb, state the requested 10 a.m. pickup, and leave shipment and vehicle safety unconfirmed.",
+      "Track B: Accurately limit the federal provisions and exceptions, and do not claim an inspection or clearance."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: Q-26 requests pickup at 10 a.m. for 12 cartons at 25 lb each, or 300 lb of cartons. O*NET includes recording shipment weight among freight-agent tasks. Ask the carrier whether a replacement vehicle and pickup time are available, and ask the customer whether a revised time works. Neither the request nor the unverified lighting report confirms a shipment or a safe truck. Escalate missing or conflicting facts to Lee. Lee approves this paper note and its writer corrects it; no vehicle action is approved.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "To Morgan Lee: A driver reports unverified lighting trouble on T-8. Section 396.11(a) covers lighting. A report-listed defect likely to affect safe operation must be repaired before operation. Separately, the carrier or agent certifies that each report-listed defect was repaired or that repair was unnecessary. Exceptions include nonbusiness private passenger, driveaway-towaway and single-commercial-vehicle carrier operations; no report is required if no defect is found or reported. Applicability here is unknown. O*NET includes recording cargo condition and problems. We need the specific lamp and driver report or repair record. A message cannot establish compliance or clear the vehicle. Lee approves this paper note; the writer corrects it. Escalate gaps."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Cargo and Freight Agents",
+        "href": "/en/career/jobs/cargo-and-freight-agents"
+      },
+      {
+        "label": "Transportation Inspectors",
+        "href": "/en/career/jobs/transportation-inspectors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which job has the higher national median?",
+      "answer": "May 2025 OEWS reports $92,100 for transportation inspectors and $52,260 for cargo and freight agents, a difference of $39,840. These national employee estimates combine different employers, experience levels and, for inspectors, transportation specialties."
+    },
+    {
+      "id": "2",
+      "question": "Do the wage ranges overlap?",
+      "answer": "Yes. The freight-agent 90th percentile of $79,810 exceeds the inspector 25th percentile of $58,780. The figures describe separate distributions and do not predict an individual's pay or a guaranteed promotion."
+    },
+    {
+      "id": "3",
+      "question": "Are overtime and independent business earnings included?",
+      "answer": "OEWS excludes overtime, shift differentials and self-employed earnings, as well as nonproduction bonuses; it includes certain production bonuses and commissions. Ask about actual paid hours, premiums, benefits and any business expenses."
+    },
+    {
+      "id": "4",
+      "question": "How do I compare offers and advancement?",
+      "answer": "For offers in the same city and at the same experience level, compare guaranteed hourly or annual base pay, paid hours, overtime rules, differentials, commissions, benefits and paid training. Convert a stated hourly rate to annual base using its actual guaranteed weekly hours and paid weeks; keep variable premiums and benefits separate. Ask which mode-specific skills or credentials determine the offered grade and how advancement is assessed. Check whether a freight role includes resolving shipment exceptions or only repetitive data entry, and whether an inspector trainee can learn evidence gathering and supervised findings rather than only filing paperwork. Request sample assignments and a written training path; an employer’s actual duties, not a title or national percentile, determine the opportunity."
+    },
+    {
+      "id": "5",
+      "question": "Does an inspector always work for government?",
+      "answer": "No single employer type follows from the broad occupation. The California CHP specialist is one public-sector example. Read each posting for the employer, equipment, authority and training rather than assuming every inspector is a law-enforcement officer."
+    },
+    {
+      "id": "6",
+      "question": "Does every freight agent need a broker permit?",
+      "answer": "The Washington example describes a particular freight-broker business, not a universal individual employee credential. A separate business must check the activities it plans and the current rules with the appropriate regulator."
+    },
+    {
+      "id": "7",
+      "question": "Can a freight agent clear a truck after a reported defect?",
+      "answer": "Do not infer that authority from the title or a customer update. The responsible carrier, driver, repair personnel and any authorized inspector follow the relevant rules and employer procedures. A paper note cannot establish that a truck is safe or compliant."
+    },
+    {
+      "id": "8",
+      "question": "What can AI change in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public document; this example does not establish that an employer uses the product. AI may draft shipment updates or help organize inspection notes, but it can invent a pickup confirmation, omit a defect or misread the scope of a rule. Check original records and applicable procedures, protect customer information and leave real inspection and release decisions to authorized people. A generated summary does not prove shipment status or vehicle safety."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Official occupational and regulatory sources",
+      "links": [
+        {
+          "label": "O*NET cargo and freight agents",
+          "href": "https://www.onetonline.org/link/details/43-5011.00"
+        },
+        {
+          "label": "O*NET transportation inspectors",
+          "href": "https://www.onetonline.org/link/details/53-6051.00"
+        },
+        {
+          "label": "O*NET freight wages",
+          "href": "https://www.onetonline.org/link/localwages/43-5011.00"
+        },
+        {
+          "label": "O*NET inspector wages",
+          "href": "https://www.onetonline.org/link/localwages/53-6051.00"
+        },
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "Federal driver report rule",
+          "href": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-396/section-396.11"
+        },
+        {
+          "label": "California CHP inspector job",
+          "href": "https://www.chp.ca.gov/chp-careers/commercial-vehicle-inspection-specialist"
+        },
+        {
+          "label": "California terminal inspection program",
+          "href": "https://www.chp.ca.gov/siteassets/forms/o-chp800h.pdf"
+        },
+        {
+          "label": "Washington motor carrier definitions",
+          "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=81.80.010"
+        },
+        {
+          "label": "Washington freight broker information",
+          "href": "https://www.utc.wa.gov/lo/node/258"
+        },
+        {
+          "label": "BLS freight arrangement industry",
+          "href": "https://www.bls.gov/oes/2024/may/ind_emp_chart/ind_emp_chart_data.htm"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

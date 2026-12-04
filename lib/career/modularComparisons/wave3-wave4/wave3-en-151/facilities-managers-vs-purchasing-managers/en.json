@@ -1,0 +1,603 @@
+{
+  "pairId": "facilities-managers-vs-purchasing-managers",
+  "locale": "en",
+  "title": "Facilities Managers vs. Purchasing Managers: Who Defines the Work and Who Can Commit the Money?",
+  "description": "Compare maintenance scope, supplier decisions, purchasing authority and acceptance, with May 2025 pay and a simulated procurement record.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A maintenance visit has a proposed time on the building calendar. The draft service note leaves out the post-service report. A facilities manager can define the service the site needs and how it will verify it. A purchasing manager can make offers comparable and bring a recommendation to the person who can commit funds. Neither the preferred time nor a promising price starts the job by itself. In the practice case, site and purchase approval are both pending. Choose facilities if you want to own how a building service performs over time. Choose purchasing if you want to own how requirements become defensible commercial terms. Ask about the balance between commodity buying, capital projects and recurring services before treating titles from different industries as equivalent.",
+    "roleA": {
+      "badgeTitle": "Facilities Managers",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Facilities manager, building facilities manager",
+      "keywords": "Preventive maintenance, CMMS, service readiness, work orders"
+    },
+    "roleB": {
+      "badgeTitle": "Purchasing Managers",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Purchasing manager, procurement manager",
+      "keywords": "Sourcing, comparable proposals, purchase orders, contracts"
+    },
+    "interviewBoundaryTitle": "Two questions to test the job description",
+    "interviewBoundaryQuestions": [
+      "What requirements can I set for outside maintenance, and who verifies that the service was accepted?",
+      "Would I own the comparison and recommendation, sign the purchase order, or submit it to a separate authority?"
+    ],
+    "riasecBoundaryNote": "The Holland labels show the top three dimensions of the active FermatMind interest vectors. Facilities and purchasing both rank Enterprising and Conventional prominently. Their third active dimensions are Realistic and Social, respectively. Use the badges to decide which tasks to explore. Assess skills, qualifications, and delegated responsibility separately."
+  },
+  "topology": {
+    "title": "From a maintenance need to an accepted service",
+    "summary": "A complete purchase has at least two independent evidence trails. The work record tells the building team what has to happen. The procurement record tells the organization what was reviewed and agreed.",
+    "ariaLabel": "Facilities Managers and Purchasing Managers work sequence and transfer points",
+    "leftZoneTitle": "Facilities Managers",
+    "leftSteps": [
+      {
+        "title": "Describe the service",
+        "detail": "Identify assets, permitted windows, affected operations and observable outcomes."
+      },
+      {
+        "title": "Review exceptions",
+        "detail": "Translate a proposed term or changed service window into an operational effect."
+      },
+      {
+        "title": "Document performance",
+        "detail": "Confirm the agreed acceptance evidence after the work using the current contract scope."
+      }
+    ],
+    "centerZoneTitle": "One requirement baseline",
+    "upperBridge": {
+      "title": "Transfer the statement of work",
+      "line1": "Send the current version and the acceptance conditions.",
+      "line2": "Make constraints high enough in the packet to affect bid comparison."
+    },
+    "lowerBridge": {
+      "title": "Return comparable terms",
+      "line1": "Show deviations and the decision still needed.",
+      "line2": "Send any approved change back to the work order."
+    },
+    "rightZoneTitle": "Purchasing Managers",
+    "rightSteps": [
+      {
+        "title": "Set comparable criteria",
+        "detail": "Use the same scope when documenting price, timing and exceptions."
+      },
+      {
+        "title": "Build the recommendation",
+        "detail": "Record the decision basis and unresolved terms for the delegated signatory."
+      },
+      {
+        "title": "Carry approval into administration",
+        "detail": "Track the authorized terms and link any change order to the original decision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Keeping a usable building and an auditable purchase",
+    "summary": "A supplier can participate in both conversations. Ask which decisions stay with building operations and which go through the people who own solicitation, commercial terms and commitment.",
+    "roleAColumn": "Facilities Managers",
+    "roleBColumn": "Purchasing Managers",
+    "expandButtonLabel": "Show Entry and preparation, Making the move, Later responsibility",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "axis-1",
+        "dimension": "Core deliverable",
+        "roleA": "A statement of work, feasible maintenance window and documented acceptance record. A work order describes the affected conditions and which evidence a qualified checker can produce. The facilities side can show why the service is needed and how carrying it out affects the site.",
+        "roleB": "A defensible bid tabulation or other comparison record, a contract recommendation and an authorized purchase order or agreement. The purchasing side preserves the basis for comparison and can trace which terms were approved, who approved them and how changes are handled.",
+        "defaultVisible": true
+      },
+      {
+        "id": "axis-2",
+        "dimension": "Employers and planning cycles",
+        "roleA": "Hospitals, campuses and maintenance contractors can schedule recurring inspections and renewals around the services they support. The workload can include planned shutdowns, expense requests and incidents that alter the schedule. An employer may reserve some technical work for qualified staff.",
+        "roleB": "A retailer, manufacturer or government procurement team can buy different categories under different review cycles. The occupation’s U.S. classification includes purchasing managers in wholesale or retail merchandising. A services buyer may handle renewals and performance clauses, while a materials buyer may handle availability and continuity.",
+        "defaultVisible": true
+      },
+      {
+        "id": "axis-3",
+        "dimension": "Tools and contracts",
+        "roleA": "Use an asset register, preventive maintenance calendar, CMMS work order and service acceptance record. A written baseline says which asset or location the instruction covers, which tasks depend on site readiness and what the provider must turn over.",
+        "roleB": "Use the requirements baseline, bid tabulation, purchase order, supplier record and change log. Confirm how the system separates a recommendation, approved order and received service. Identify where a dated commercial exception has to be resolved before routing it for signature.",
+        "defaultVisible": true
+      },
+      {
+        "id": "axis-4",
+        "dimension": "Delegated approval",
+        "roleA": "Facilities can set proposed timing and test whether the site can support the service. An authorized site lead may approve the work window. Relevant personnel complete and verify the service. A technically acceptable quote may still need commercial approval.",
+        "roleB": "Purchasing can compare and recommend under the organization’s procedure. The delegated signatory approves a commitment within scope. On federal procurement, a contracting officer’s authority is formally limited. A purchaser's participation in a meeting does not establish authority in a particular organization.",
+        "defaultVisible": true
+      },
+      {
+        "id": "axis-5",
+        "dimension": "Work environment and tradeoffs",
+        "roleA": "You can spend a day between office planning, work orders and a late service window. The hardest part may be carrying new operating constraints back to a team that already expected the work to happen. Ask how the employer handles an after-hours reschedule.",
+        "roleB": "You can spend long stretches in review, with supplier questions, price discrepancies and pressure from internal customers. An auditable decision can take more than one meeting. Ask how much time is spent defending evaluation records compared with routine order entry.",
+        "defaultVisible": true
+      },
+      {
+        "id": "axis-6",
+        "dimension": "Entry and preparation",
+        "roleA": "Building operations, maintenance planning or contract inspection can help you enter. Bring a dated example that proves you can ask for adequate evidence rather than mark a task complete when a vendor says it is finished.",
+        "roleB": "Buying or purchasing-support experience can teach you what makes quotes comparable and a contract usable. The BLS management pathway describes related experience. A portfolio that tracks an exception from requirement through recommendation is stronger than a list of systems used.",
+        "defaultVisible": false
+      },
+      {
+        "id": "axis-7",
+        "dimension": "Making the move",
+        "roleA": "If you enter facilities from purchasing, learn what a service interruption costs the people in the building and how a readiness change is verified. Show that you understand what the site will refuse to accept.",
+        "roleB": "If you enter purchasing from facilities, convert technical preferences into equal criteria for comparison. Learn who can commit money and how a revised scope changes pricing or contractual obligations.",
+        "defaultVisible": false
+      },
+      {
+        "id": "axis-8",
+        "dimension": "Later responsibility",
+        "roleA": "A larger facilities role may add multi-site asset planning and renewal decisions. Show that you can tie repeated work and useful life to an investment request, then obtain the approvals in the right order.",
+        "roleB": "A larger purchasing role may add category strategy, supplier performance and staff oversight. Show how you manage a documented change in supplier scope without losing the original comparison.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A missing service record in a maintenance proposal",
+    "summary": "Work that looks scheduled can still lack a site decision and a purchasing decision. The practice packet uses one proposed visit, with a specific documentation requirement that remains open.",
+    "triggerLabel": "Simulated handoff: ",
+    "triggerBody": "At 14:00 local, simulated packet PM-42 v4 shows two of three required handoff items addressed in a proposed service note: a 90-minute window and an equipment list. The post-service report is still missing. The proposed visit is Wednesday from 17:00 to 18:30. Both site approval and purchase approval are pending.",
+    "triggerCaveat": "There is no contracted provider, service performance or selection in this packet. The time and asset list are proposals to review.",
+    "rows": [
+      {
+        "stage": "Check the proposed scope",
+        "roleLabel": "Facilities Managers",
+        "tone": "roleA",
+        "verifiedFacts": "PM-42 v4 identifies a 90-minute window and an equipment list at 14:00 local.",
+        "openGaps": "No post-service report is specified and site approval is pending.",
+        "actionAndApproval": "Facilities drafts the missing report requirement. The site lead approves any service window. The assigned site coordinator would carry out an authorized schedule."
+      },
+      {
+        "stage": "Check the commercial record",
+        "roleLabel": "Purchasing Managers",
+        "tone": "roleB",
+        "verifiedFacts": "The same version contains a proposed window for later comparison and equipment list but no post-service report term.",
+        "openGaps": "Commercial approval, final terms and any purchase order are unknown.",
+        "actionAndApproval": "Purchasing drafts a note for the delegated signatory. The assigned purchasing coordinator would record any approved commitment."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the service can move forward",
+    "recoveryAcceptanceCriteria": "Put the post-service report back in the same scope baseline before comparing or authorizing a commitment. Obtain both independent approvals. After a permitted visit, track the report received against the agreed service record before accepting performance.",
+    "defenseLayerNote": "A site window, a commercial commitment and a signed acceptance record belong in separate fields."
+  },
+  "payAndCerts": {
+    "title": "Wages, offer scope and who can sign",
+    "summary": "Purchasing compensation can reflect category responsibility. Facilities compensation can reflect sites, asset complexity and continuity expectations. Compare the job’s formal scope with its advertised title.",
+    "salaryHeading": "May 2025 employee wages and what your offer includes",
+    "salaryBody": "Purchasing managers have the higher national median, while the facilities 75th percentile falls between purchasing’s 25th percentile and median. In order from the 10th, 25th, 50th, 75th to 90th percentile, Facilities Managers show $64,480, $82,020, $106,660, $138,870, $176,120. Purchasing Managers show $92,490, $115,550, $148,080, $182,270, $223,280. These are May 2025 BLS OEWS annual USD straight-time wage estimates for covered employees. The two detailed SOC rows share the same release, geography and annual units. You can subtract matched estimates to describe those national distributions. A national difference cannot predict a local offer or establish a promotion premium. Same-release state median examples in the same role order are $118,620 and $159,830 in California and $131,350 and $166,300 in New York. OEWS excludes the self-employed, overtime premiums, and employer benefit costs.\n\nA purchasing offer may pair base salary with a bonus tied to a documented combination of supply continuity, savings or terms. A facilities offer may pair base pay with an allowance for after-hours or multi-site responsibility. Ask how an employer credits an expense avoided versus one deferred. For an independent services business, contract fees have to pay for expenses and time that do not appear in payroll figures.\n\nProject one-year and five-year cash flows using base pay, guaranteed terms, net education costs and forgone pay during study. List incentive terms and insurance or retirement contributions separately. Compare an internal move across functions with an outside offer by writing down the experience you already have and the additional job grade or training you would still need.",
+    "certs": [
+      {
+        "name": "IFMA Certified Facility Manager",
+        "officialScope": "IFMA sets experience and examination requirements for its CFM credential.",
+        "workplaceBoundary": "The certification can support a hiring case. Site delegation and any trade qualification remain separate.",
+        "verificationTips": "Check the current handbook and the employer’s responsibility for service verification.",
+        "officialLinks": [
+          {
+            "label": "IFMA CFM",
+            "href": "https://www.ifma.org/credentials/certified-facility-manager-cfm/"
+          }
+        ]
+      },
+      {
+        "name": "Authority to commit funds",
+        "officialScope": "Public agencies set their own written purchasing authorities. New York OGS explains procurement methods, records and approval context. California DGS describes delegated state purchasing authority and the relevant manual’s scope.",
+        "workplaceBoundary": "An employer can expect a purchasing manager to run the review while routing commitment elsewhere. Even a senior title can have scope or dollar limits.",
+        "verificationTips": "Check the public rules relevant to that agency or the employer’s own signature schedule.",
+        "officialLinks": [
+          {
+            "label": "California DGS Purchasing Authority",
+            "href": "https://www.dgs.ca.gov/PD/About/Page-Content/PD-Branch-Intro-Accordion-List/Statewide-Procurement-Oversight-and-Consulting-Support/Purchasing-Authority"
+          },
+          {
+            "label": "New York OGS guidelines, November 2026",
+            "href": "https://ogs.ny.gov/system/files/documents/2026/11/november-2026-nys-procurement-guidelines.pdf",
+            "note": "Application and Scope and Procurement Record."
+          }
+        ]
+      },
+      {
+        "name": "Federal contracting officer delegation",
+        "officialScope": "A federal contracting officer may bind the government only within awarded authority. Other workers can develop requirements or administer what they are delegated to manage.",
+        "workplaceBoundary": "Commercial managers working for a private firm follow their firm’s delegations. Federal rules matter in the federal context, where signing and technical acceptance can be separate assignments.",
+        "verificationTips": "If a posting says you will sign or accept federal work, verify the actual delegation and limitations.",
+        "officialLinks": [
+          {
+            "label": "Federal Acquisition Regulation, authority",
+            "href": "https://www.acquisition.gov/far/1.602-1"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Pin down the responsibilities behind the offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Budget versus commitment",
+        "question": "Who can approve a new scope, a purchase and a later change order?"
+      },
+      {
+        "label": "Proof of performance",
+        "question": "What records would I need before the service can be marked accepted for payment?"
+      },
+      {
+        "label": "Incentives and controls",
+        "question": "Which pay components depend on documented service or supplier outcomes and who measures them?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Assess how you work through other people’s deadlines",
+    "summary": "Check a skill with a real work-product example, then assess the interruptions and decision friction separately.",
+    "skillsHeading": "Work samples you can show",
+    "conditionsHeading": "Conditions you would actually accept",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Translate site limits",
+        "summary": "Explain what an allowable service window must protect and how the site would know it can proceed.",
+        "interviewQuestions": [
+          "Which hours require a site lead’s decision?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Normalize competing terms",
+        "summary": "Show how you would align requirements and compare price and evidence.",
+        "interviewQuestions": [
+          "How are scope deviations recorded before approval?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Keep decision provenance",
+        "summary": "Trace an exception from proposal through a named owner to the acceptance record.",
+        "interviewQuestions": [
+          "Who can stop payment if the contracted evidence is absent?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Site scheduling interruptions",
+        "summary": "Decide whether late windows and changed availability are workable.",
+        "interviewQuestions": [
+          "How are late work windows staffed?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Commercial negotiation workload",
+        "summary": "Decide whether you want several rounds of revisions to a purchase you may not be able to sign.",
+        "interviewQuestions": [
+          "Which conversations may I handle directly?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Cross-functional disagreement",
+        "summary": "Decide what level of pressure to accelerate a decision you would be willing to manage.",
+        "interviewQuestions": [
+          "How does the manager document disagreement among the requester, buyer and approver?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What requirements can I set for outside maintenance, and who verifies that the service was accepted?",
+      "Would I own the comparison and recommendation, sign the purchase order, or submit it to a separate authority?"
+    ],
+    "crossTrackNote": "Record what you can demonstrate and what schedule or working conditions you would accept in two columns. A strong example in one column never fills a gap in the other.",
+    "offlinePrintHint": "Print either list or copy it into your own notes. Keep your evidence and the question you will ask alongside each item."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a paper maintenance or procurement handoff",
+    "summary": "Choose one track for five minutes. Read the packet, write the requested note, then compare it with the four checks for your track. Work entirely on paper or in a local text file.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public document: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Offline case inputs: ",
+    "factSummary": "The New York guidelines describe maintaining a procurement record. Use that idea to keep the conditions and decision states visible in a paper packet. The numbers and roles below are simulated.\n\nPM-42 v4 at 14:00 local has two of three required handoff items addressed: a 90-minute window and an equipment list. The proposed window is Wednesday 17:00 to 18:30 local. The required post-service report is missing. Site approval and commercial approval are pending.\n\nThe facilities manager drafts the site note. The site lead approves any window and the site coordinator implements it if approved. Purchasing drafts a separate review note. The delegated signatory approves any commitment and the purchasing coordinator formally records it. No vendor work, purchase or acceptance has occurred.",
+    "publicLinks": [
+      {
+        "label": "New York State Procurement Guidelines, November 2026",
+        "href": "https://ogs.ny.gov/system/files/documents/2026/11/november-2026-nys-procurement-guidelines.pdf",
+        "note": "The November 2026 guidelines, section 6.11, describe creating the procurement record."
+      }
+    ],
+    "taskA": {
+      "title": "Write the statement-of-work note",
+      "instruction": "Identify the two recorded items and the omission. State what to add to the work scope, how to preserve the proposed window, and who governs the site decision."
+    },
+    "taskB": {
+      "title": "Write the procurement record note",
+      "instruction": "Name the baseline and gap, and describe the fate of the recommendation until terms and approval can be documented."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Name PM-42 v4, 14:00 local and two recorded items out of three.",
+      "Common: State the proposed Wednesday 17:00–18:30 window and that the post-service report is missing.",
+      "Track A: Hold site approval and require a defined post-service report.",
+      "Track A: Identify the site lead and site coordinator as approver and implementer.",
+      "Track B: Hold commercial approval and attach the agreed report term before commitment.",
+      "Track B: Identify the delegated signatory and the purchasing coordinator as approver and recorder."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "At 14:00 local, PM-42 v4 has two of three items, a 90-minute window and an equipment list. Wednesday 17:00 to 18:30 local is proposed. The required post-service report is missing and site approval is pending. Add a report listing completed work by equipment item, acceptance evidence and open exceptions. Ask the site lead to review that proposed scope before approving the window. The site lead can authorize the window. The site coordinator implements any authorized schedule.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "PM-42 v4 at 14:00 local supplies two of three required items, the equipment list and the proposed Wednesday 17:00 to 18:30 local window. It leaves the post-service report missing. Put the agreed report term into the scope record before a commitment is made. Commercial approval is pending. The delegated signatory may authorize the commitment and the purchasing coordinator records it once authorized. Until then the file contains a draft review."
+  },
+  "tools": {
+    "title": "Choose the next step that fits your decision",
+    "summary": "If you enjoyed defining evidence for acceptance, compare facilities with another technical operations role. If you enjoyed making terms comparable, use the worksheet to identify the purchasing responsibilities you want to own.",
+    "profileLinksLabel": "Read the full occupational profiles",
+    "profileLinks": [
+      {
+        "label": "Facilities Managers",
+        "href": "/en/career/jobs/facilities-managers"
+      },
+      {
+        "label": "Purchasing Managers",
+        "href": "/en/career/jobs/purchasing-managers"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "accent",
+        "title": "Holland Career Interest Test",
+        "description": "Explore which activities hold your interest across six dimensions.",
+        "purposeHint": "Use it when both job titles still sound equally appealing.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-test",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Career Test",
+        "description": "Compare work activities, work styles and working conditions.",
+        "purposeHint": "Use it when you have a direction and need to check the working conditions.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two occupations",
+        "tone": "roleA",
+        "title": "Compare other careers",
+        "description": "Put another pair of occupations side by side.",
+        "purposeHint": "Use it when a third role looks like a better bridge from your current work.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Personal worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Organize the evidence you gathered as interview questions and next actions.",
+        "purposeHint": "Use it when you know what to investigate and want a record to take with you.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "question-1",
+      "question": "How do facilities and purchasing offers differ in pay and career progression?",
+      "answer": "Start with cash guaranteed in writing. A facilities employer may bundle evening coverage into salary or quote an extra differential. A purchasing bonus may use category or savings targets, so ask how credit is calculated and when it pays. Compare grade by site and acceptance responsibility or by category, staff and delegated purchasing scope. A job spent forwarding tickets or entering orders can leave both paths short of approval experience. Use one year of guaranteed cash and actual work hours in the same market. Model bonuses, commuting or certification costs in separate lines before choosing."
+    },
+    {
+      "id": "question-2",
+      "question": "When does a service scope become useful to purchasing?",
+      "answer": "Describe the intended service, window and evidence the site will review. State what is pending rather than filling blanks with assumptions. Purchasing can then compare like requirements while the site's acceptance and any price commitment stay pending with their owners."
+    },
+    {
+      "id": "question-3",
+      "question": "Is a buyer role the same as purchasing management?",
+      "answer": "Read which categories, staff or decisions the job manages. A buyer may prepare an evaluation or issue an approved document. Management may define the evaluation approach and ownership across categories. A named approver still needs documented authority to commit funds."
+    },
+    {
+      "id": "question-4",
+      "question": "Who keeps the vendor record after the order?",
+      "answer": "Look for the role assigned to agreement changes and the role assigned to evidence of work delivered. Purchasing may own documented commercial terms, while the facilities lead records whether the site accepted the service. An incomplete service report can hold closeout even when the order was valid."
+    },
+    {
+      "id": "question-5",
+      "question": "What can software and AI do for a buyer or facilities manager in 2026?",
+      "answer": "A spreadsheet can normalize totals and a CMMS can flag recurring service records. With an approved tool, drafting a summary of provided terms is also possible. Staff have to check quantities, exclusions and missing clauses against the originals, and the authorized roles still decide site suitability, spending and performance acceptance."
+    },
+    {
+      "id": "question-6",
+      "question": "Does the purchasing manager accept the service on the building team’s behalf?",
+      "answer": "Follow the agreement and delegation. A buying team can administer commercial terms, while an assigned site or receiving person checks performance and records acceptance. Agreement signature, performance verification and invoice approval can be distinct decisions. Trace who signs each for the opening you are considering."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "tasks",
+      "title": "Occupational tasks and pathways",
+      "links": [
+        {
+          "label": "Facilities Managers",
+          "href": "https://www.onetonline.org/link/summary/11-3013.00#Tasks",
+          "note": "Tasks, Job Titles, and Job Zone."
+        },
+        {
+          "label": "Purchasing Managers",
+          "href": "https://www.onetonline.org/link/summary/11-3061.00#Tasks",
+          "note": "Tasks, Job Titles, and Job Zone."
+        },
+        {
+          "label": "BLS Employment Projections, Table 1.2",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Detailed occupation rows for typical entry preparation."
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 employee wage tables",
+      "links": [
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey concepts, earnings and population."
+        },
+        {
+          "label": "Facilities Managers, United States",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.00",
+          "note": "Annual wages table, area shown."
+        },
+        {
+          "label": "Facilities Managers, California",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.00?st=CA",
+          "note": "Annual wages table, area shown."
+        },
+        {
+          "label": "Facilities Managers, New York",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.00?st=NY",
+          "note": "Annual wages table, area shown."
+        },
+        {
+          "label": "Purchasing Managers, United States",
+          "href": "https://www.onetonline.org/link/localwages/11-3061.00",
+          "note": "Annual wages table, area shown."
+        },
+        {
+          "label": "Purchasing Managers, California",
+          "href": "https://www.onetonline.org/link/localwages/11-3061.00?st=CA",
+          "note": "Annual wages table, area shown."
+        },
+        {
+          "label": "Purchasing Managers, New York",
+          "href": "https://www.onetonline.org/link/localwages/11-3061.00?st=NY",
+          "note": "Annual wages table, area shown."
+        }
+      ]
+    },
+    {
+      "id": "official",
+      "title": "Official practice and credential references",
+      "links": [
+        {
+          "label": "NY OGS Procurement Guidelines November 2026",
+          "href": "https://ogs.ny.gov/system/files/documents/2026/11/november-2026-nys-procurement-guidelines.pdf",
+          "note": "Section 1.3 and procurement record discussion."
+        },
+        {
+          "label": "California DGS Purchasing Authority",
+          "href": "https://www.dgs.ca.gov/PD/About/Page-Content/PD-Branch-Intro-Accordion-List/Statewide-Procurement-Oversight-and-Consulting-Support/Purchasing-Authority",
+          "note": "State purchasing procedures and delegated purchasing authority."
+        },
+        {
+          "label": "Federal Acquisition Regulation contracting authority",
+          "href": "https://www.acquisition.gov/far/1.602-1",
+          "note": "Limits of the contracting officer’s authority."
+        },
+        {
+          "label": "IFMA CFM",
+          "href": "https://www.ifma.org/credentials/certified-facility-manager-cfm/",
+          "note": "Credential scope."
+        },
+        {
+          "label": "BLS purchasing occupation handbook",
+          "href": "https://www.bls.gov/ooh/business-and-financial/purchasing-managers-buyers-and-purchasing-agents.htm",
+          "note": "Purchasing assignments and career pathways."
+        },
+        {
+          "label": "BLS facilities preparation",
+          "href": "https://www.bls.gov/ooh/management/administrative-services-managers.htm",
+          "note": "Education, related experience and work environment."
+        },
+        {
+          "label": "U.S. DOL overtime pay",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay",
+          "note": "Overtime for covered nonexempt employees."
+        },
+        {
+          "label": "DOE operations and maintenance guide",
+          "href": "https://www.energy.gov/cmei/femp/articles/operations-and-maintenance-best-practices-guide-achieving-operational-efficiency",
+          "note": "Federal facility maintenance guide."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Optional portfolio plan",
+    "title": "Build a service operations or purchasing portfolio",
+    "summary": "Use public documentation for structure and simulated data for each artifact. Do not run a solicitation, send a quote request or evaluate an actual provider.",
+    "tracks": [
+      {
+        "id": "practice-a",
+        "title": "Facilities scope portfolio",
+        "badge": "Facilities Managers",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the DOE maintenance guidance linked below to sketch a preventive schedule with three asset IDs, frequencies and accountable roles."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a scope statement for a simulated maintenance service. Attach four conditions that a second reader can mark satisfied, missing or ambiguous."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build a service-window alternative table using three duration estimates and two staffing constraints. Mark the feasible windows without asserting any site approval."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Draft an acceptance packet with three testable deliverables and assign each to a reviewing role. Include one rejected item and the documented next step."
+          }
+        ]
+      },
+      {
+        "id": "practice-b",
+        "title": "Purchasing documentation portfolio",
+        "badge": "Purchasing Managers",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the OGS planning discussion to create a requirements sheet from a simulated requester memo. Trace all five evaluation criteria to the memo."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a terms comparison using three paper examples you invent. Normalize the units and flag non-comparable exclusions in an adjacent column."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a two-page record showing recommendation, authority and one proposed change. A reader should be able to identify where no approval has been given."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a purchase-to-acceptance checklist for the simulated work. Have a reader distinguish the recorded quote, approved commitment and acceptance evidence."
+          }
+        ]
+      }
+    ]
+  }
+}

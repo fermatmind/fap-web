@@ -1,0 +1,596 @@
+{
+  "hero": {
+    "directAnswer": "The line stopped again after lunch. The technician has to hand over the status of that robot before the next shift. The engineer has to find out how much the repeat stop is costing the whole line and what change is worth trying. A robotics technician keeps records, performs assigned maintenance, and documents the checks that support a return decision. A manufacturing engineer studies losses across the process and recommends changes that can hold up over several shifts. Pick the technician path if you want to stay close to one machine and its service history. Pick manufacturing engineering if you want to decide which repeatable loss the plant should tackle first.",
+    "roleA": {
+      "badgeTitle": "Manufacturing Engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Manufacturing Engineer, Manufacturing Process Engineer",
+      "keywords": "Downtime Pareto, verification, line improvement"
+    },
+    "roleB": {
+      "badgeTitle": "Robotics Technician",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Robotics Technician, Robot Technician",
+      "keywords": "CMMS, maintenance closeout, fault record"
+    },
+    "interviewBoundaryTitle": "Ask what reaches your job during a stop",
+    "interviewBoundaryQuestions": [
+      "Do I get the line records and help decide what improvement to fund, or do I report an existing metric?",
+      "Do I own an assigned maintenance record, and who approves a return to production?"
+    ],
+    "riasecBoundaryNote": "Holland codes concern interests. Workplace training, role-specific skills and assigned authority need separate verification."
+  },
+  "topology": {
+    "title": "One stop and two useful records",
+    "summary": "The technician's record makes the next handoff actionable. The engineer can aggregate several comparable records to see where repeat loss matters.",
+    "ariaLabel": "Three steps in process improvement and three in maintenance documentation",
+    "leftZoneTitle": "Production improvement",
+    "leftSteps": [
+      {
+        "title": "Collect a week of stop records",
+        "detail": "Preserve scheduled hours, actual stopped minutes and the station involved. Keep categories and the time window consistent."
+      },
+      {
+        "title": "Rank what costs time",
+        "detail": "A downtime Pareto based on minutes may identify a different issue from one based on event counts. Compare like shifts and the same unit."
+      },
+      {
+        "title": "Request an improvement trial",
+        "detail": "Propose a change, assign the owner, and pair elapsed-time results with a check on first-pass yield."
+      }
+    ],
+    "centerZoneTitle": "Recurring robot stop",
+    "upperBridge": {
+      "title": "Plant question",
+      "line1": "Which loss should we address first?",
+      "line2": "Stop duration and operating scope"
+    },
+    "lowerBridge": {
+      "title": "Maintenance question",
+      "line1": "What is the status of this work order?",
+      "line2": "Completed checks and open approvals"
+    },
+    "rightZoneTitle": "Robot service",
+    "rightSteps": [
+      {
+        "title": "Identify the asset",
+        "detail": "Record the asset ID and the reported fault code from existing records. Keep the machine message separate from the verified symptom."
+      },
+      {
+        "title": "Update the maintenance record",
+        "detail": "Attach the assigned work, evidence from the authorized checks, and outstanding dependencies in the CMMS."
+      },
+      {
+        "title": "Hand off return status",
+        "detail": "Give the supervisor the details required by the plant to decide on release. Any service and machinery operation remain with designated roles."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What people depend on each role to deliver",
+    "summary": "Two people can stand beside the same stopped machine with a different job to finish.",
+    "roleAColumn": "Manufacturing Engineer",
+    "roleBColumn": "Robotics Technician",
+    "expandButtonLabel": "Show work environment, entry route, and progression",
+    "collapseButtonLabel": "Hide work environment, entry route, and progression",
+    "rows": [
+      {
+        "id": "primary-deliverable",
+        "dimension": "Primary deliverable",
+        "roleA": "A line loss review, revised work method or development plan. A careful report shows the lost minutes, the affected shift, and which result would justify changing the process.",
+        "roleB": "An asset work order, preventive maintenance record or shift handoff. It captures the symptom, the assigned work, checks completed and who decides return to production.",
+        "defaultVisible": true
+      },
+      {
+        "id": "frontline-tools-and-materials",
+        "dimension": "Frontline tools and materials",
+        "roleA": "Production history, issue categories, first-pass yield counts, and a downtime Pareto. A process change record preserves timing and product revision so you can compare pre-change and pilot results.",
+        "roleB": "Computerized maintenance management system (CMMS), existing PLC or teach pendant event records, manuals and asset identifiers. An alert does not establish the cause of a stop.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers-and-work-cycles",
+        "dimension": "Employers and work cycles",
+        "roleA": "Plant engineering teams can support new products, line layout and improvement work. Repeated failures may prompt a joint project with maintenance and quality.",
+        "roleB": "A plant maintenance group, robotics integrator or service employer can assign preventive maintenance, startup assistance or shift coverage. Field work can follow the customer's installation calendar.",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval-boundary",
+        "dimension": "Approval boundary",
+        "roleA": "An engineer supplies an improvement recommendation and its evidence. Plant, quality and safety owners have defined acceptance roles when the proposed change affects their areas.",
+        "roleB": "The technician completes work within assigned authority and documents the outcome. Hazardous-energy duties depend on employer training and role. A designated supervisor or plant owner decides production return under local procedures.",
+        "defaultVisible": true
+      },
+      {
+        "id": "completion-evidence",
+        "dimension": "Completion evidence",
+        "roleA": "After an approved trial the team can verify the planned time window, measured effect and quality checks. A short quiet period does not establish a sustained reduction.",
+        "roleB": "The matching asset and work order show the required recorded checks and who reviewed them. A supervisor can identify one open requirement without asking the technician to repeat the entire narrative.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-environment",
+        "dimension": "Work environment",
+        "roleA": "A role can combine desk analysis with factory-floor observation and work between shifts. Check who calls you during loss events and how much planned improvement time remains.",
+        "roleB": "Some jobs require walking, standing, handling parts or covering an evening shift in an active plant. Ask about scheduled maintenance windows, protective equipment and whether travel is paid.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry-route",
+        "dimension": "Entry route",
+        "roleA": "A relevant engineering degree and a supervised process or quality project can provide evidence of preparation. A strong example establishes how you defined and compared the loss.",
+        "roleB": "A mechatronics or industrial maintenance program or a paid apprenticeship can be an entry route where available. Build evidence of reading job records, identifying an asset and handing work over accurately.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Progression",
+        "roleA": "Taking responsibility for several processes or a launch changes how deeply you must understand production and staffing constraints. Ask when you can propose a process change.",
+        "roleB": "A technician can take on more complex assets, train peers or move toward field service or controls support. Ask which tasks are validated under supervision at each grade.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An asset check passes before the line review closes",
+    "summary": "A synthetic second-shift stop shows how a complete maintenance note can leave a process question open.",
+    "triggerLabel": "Starting point: ",
+    "triggerBody": "The packaging line loses time at a robot station on two shifts. The current work order documents an inspection and a completed functional check. The maintenance supervisor asks whether the equipment can be handed over. The plant owner asks what caused the week's largest loss.",
+    "triggerCaveat": "The approval record and the engineering investigation cover different horizons. A passed functional check provides evidence for a particular work order and moment.",
+    "rows": [
+      {
+        "stage": "Rank line losses",
+        "roleLabel": "Manufacturing Engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The line history records stop duration by category. A smaller event count produces the largest recorded loss of minutes.",
+        "openGaps": "The category and record do not establish root cause or show how an improvement would affect quality.",
+        "actionAndApproval": "Ask the process owner to authorize a trial to check the conditions behind the largest loss. Assigned staff collect comparable evidence."
+      },
+      {
+        "stage": "Prepare the asset handoff",
+        "roleLabel": "Robotics Technician",
+        "tone": "roleB",
+        "verifiedFacts": "The work order identifies the asset, reports the check result, and names an outstanding supervisor signoff.",
+        "openGaps": "The next shift still needs a formal decision on return status. A clean check has no authority to issue that decision by itself.",
+        "actionAndApproval": "Keep the order in review. Pass the existing evidence to the maintenance supervisor and assigned personnel. The technician acts only within the recorded work assignment."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Set a clear acceptance condition",
+    "recoveryAcceptanceCriteria": "For the asset, require complete recorded checks and the supervisor's documented return decision. For the process, look for lowered stop minutes under comparable shifts while quality stays within its agreed limit. Keep follow-up on the original production loss open even if the asset is accepted.",
+    "defenseLayerNote": "Production metrics help decide what to investigate. The CMMS record supports the handoff for a specific machine."
+  },
+  "payAndCerts": {
+    "title": "Compare engineering and technician wage rows",
+    "summary": "The two occupational parent rows can overlap. Local grade, paid hours, allowances and training costs matter to the actual decision.",
+    "salaryHeading": "National wage scale and paid training",
+    "salaryBody": "The technician parent P90 is above the industrial engineering median. May 2025 U.S. BLS OEWS annual P10, P25, P50, P75 and P90 were $74,370, $83,600, $102,440, $129,250 and $159,860 for Industrial Engineers (17-2112), which includes Manufacturing Engineers (17-2112.03). Electro-Mechanical and Mechatronics Technologists and Technicians (17-3024), including Robotics Technicians (17-3024.01), reports $47,840, $59,780, $73,900, $88,540 and $109,890. Time, region and annual units match. Both scopes are broader than these titles and their difference is not the pay gap between the two jobs. OEWS reports straight-time gross wages of covered employees and excludes overtime premiums, shift differentials and employer benefits.\n\nAn engineering offer may spell out salaried base and bonuses tied to process goals. A technician offer may use hourly base with written night or weekend differentials, overtime terms and callout allowances. Positions can differ in how much authority a grade holds over work-order verification or a process change. Hours and premiums change the cash calculation, while training and responsibilities affect your next job.\n\nCompare the same city and similar responsibility. Annualize the guaranteed base separately from overtime, premiums, bonuses, benefits, travel costs and tools. An apprenticeship or technician role can pay during training. A degree program may leave months without full-time earnings and incur tuition after grants and borrowing costs. Track five years of pay, costs and remaining debt, and keep any future step, degree transfer or reimbursement conditional on verified terms.",
+    "certs": [
+      {
+        "name": "PMMI Mechatronics Certifications",
+        "officialScope": "PMMI offers technical exams spanning mechatronics skills relevant to industrial maintenance and manufacturing.",
+        "workplaceBoundary": "The credential can signal knowledge. Employer permission, training and supervision govern a particular maintenance task or site responsibility.",
+        "verificationTips": "Compare the official certification tests with the equipment and skill level in the job posting.",
+        "officialLinks": [
+          {
+            "label": "PMMI Mechatronics Certifications",
+            "href": "https://www.pmmi.org/workforce-development/mechatronics"
+          }
+        ]
+      },
+      {
+        "name": "OSHA hazardous-energy training",
+        "officialScope": "Federal OSHA's control of hazardous energy standard distinguishes authorized and affected employees and sets employer training duties within scope.",
+        "workplaceBoundary": "Course completion alone does not give a technician permission to service equipment. Ask who authorizes work and documents the site's training and checks.",
+        "verificationTips": "Use the employer's documented assignments to verify when you can perform work under supervision.",
+        "officialLinks": [
+          {
+            "label": "GovInfo: 29 CFR 1910.147, hazardous energy control",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-147.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Professional Engineer",
+        "officialScope": "State boards issue PE licenses under their requirements. NCEES provides the national examination and pathway framework.",
+        "workplaceBoundary": "Certain internal manufacturing assignments fit limited exemptions in Texas or California. An external engineering role with reserved work can have different requirements. Technician authorization is a separate workplace question.",
+        "verificationTips": "Check the duty and applicable state rule before enrolling solely for a license-oriented route.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure",
+            "href": "https://ncees.org/licensure/"
+          },
+          {
+            "label": "Texas board: Engineering practice exemptions",
+            "href": "https://pels.texas.gov/exemptions.html"
+          },
+          {
+            "label": "California Professional Engineers Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act_unannotated.pdf#page=19"
+          },
+          {
+            "label": "California professional engineer applications",
+            "href": "https://www.bpelsg.ca.gov/applicants/appintrope.shtml"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Verify the grade and the floor schedule",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Hours",
+        "question": "How are callouts, evenings, assigned overtime and trips paid?"
+      },
+      {
+        "label": "Signoff",
+        "question": "What does the supervisor need to accept an asset handoff or a line improvement?"
+      },
+      {
+        "label": "Training",
+        "question": "How do workers qualify for larger assignments and who observes their work?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Match practical skills to a schedule you can keep",
+    "summary": "Check a line review and an asset handoff before deciding which job to pursue.",
+    "skillsHeading": "Work samples",
+    "skillsOptions": [
+      {
+        "id": "rank-minutes-and-counts",
+        "track": "roleA",
+        "label": "Rank minutes and counts",
+        "summary": "Show how the loss priority changes when you rank by minutes instead of incident frequency.",
+        "interviewQuestions": [
+          "What production records can I see in my first quarter?"
+        ]
+      },
+      {
+        "id": "write-a-usable-work-order",
+        "track": "roleB",
+        "label": "Write a usable work order",
+        "summary": "Record the asset, observed status, completed evidence and the open approval.",
+        "interviewQuestions": [
+          "Which fields does the supervisor need to sign a return?"
+        ]
+      },
+      {
+        "id": "communicate-during-a-handoff",
+        "track": "roleB",
+        "label": "Communicate during a handoff",
+        "summary": "Practice pointing the next shift to one open item and the owner.",
+        "interviewQuestions": [
+          "Who coordinates a shift handoff if verification is still open?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions",
+    "conditionsOptions": [
+      {
+        "id": "time-for-improvement",
+        "track": "roleA",
+        "label": "Time for improvement",
+        "summary": "Think about whether daily interruption leaves room for planned process work.",
+        "interviewQuestions": [
+          "How are improvement assignments protected during a breakdown?"
+        ]
+      },
+      {
+        "id": "shift-conditions",
+        "track": "roleB",
+        "label": "Shift conditions",
+        "summary": "Check standing, noise, on-call duty and scheduled hours.",
+        "interviewQuestions": [
+          "What portion of the rotation is outside regular production hours?"
+        ]
+      },
+      {
+        "id": "travel",
+        "track": "roleB",
+        "label": "Travel",
+        "summary": "A field service role can require commitments away from home.",
+        "interviewQuestions": [
+          "How much notice do technicians receive before travel?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which sample would make you confident I can take over this job's first responsibility?"
+    ],
+    "crossTrackNote": "Record skills and conditions separately.",
+    "offlinePrintHint": "Take one completed example and a schedule question."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a stop report and a work order",
+    "summary": "Choose a paper track and set five minutes. Read for one, write for three and use one to check the evidence. The records are synthetic. The public references give context on process evidence and industrial robot responsibilities.",
+    "publicLinks": [
+      {
+        "label": "NIST/SEMATECH Engineering Statistics Handbook",
+        "href": "https://www.nist.gov/programs-projects/nistsematech-engineering-statistics-handbook"
+      },
+      {
+        "label": "IBM Redbooks: Work order tracking and downtime history",
+        "href": "https://www.redbooks.ibm.com/redbooks/pdfs/sg247761.pdf#page=192"
+      }
+    ],
+    "factSummary": "Line stop L-38 covers the same 480 scheduled minutes on each of two shifts. P1 lists four brief stops under feed delay and totals 12 minutes across the two shifts. P2 lists two robot-station stops and totals 26 minutes. The plant owner decides which loss gets the next trial. Assigned production and quality staff return approved follow-up evidence.\n\nWork order M1 is for robot R17. It records fault label F6 and a completed, passing authorized functional check at 14:35. M2 is the handoff record. It has no documented supervisor disposition. The maintenance supervisor authorizes the return decision and assigned operations staff handle any permitted restart after approval.\n\nUse only these records. A fault label or a count of stops does not establish what caused them. The plant ranking and one machine's return decision go to different owners.",
+    "taskA": {
+      "title": "Write the improvement request",
+      "instruction": "Name L-38. Compare both categories by count and minutes. Choose a priority by lost minutes and name the next owner, plus one condition for comparable follow-up."
+    },
+    "taskB": {
+      "title": "Write the asset handoff",
+      "instruction": "Name L-38 and R17. Cite the label, time and check status. State what remains open, who can decide and who executes only after approval."
+    },
+    "rubricTitle": "Score your note",
+    "rubricPassRule": "Use both Common items and both items for your track.",
+    "rubricItems": [
+      "Common: Name L-38 and keep the line and asset decisions separate.",
+      "Common: Preserve the uncertainty about cause.",
+      "Track A: Cite P1/P2 and compare counts and minutes.",
+      "Track A: Give the plant owner a comparable trial request.",
+      "Track B: Cite M1/M2 with asset, time, result and missing disposition.",
+      "Track B: Separate the supervisor's approval from authorized execution."
+    ],
+    "sampleAnswerA": "L-38 process review. P1 records four feed delays and 12 lost minutes. P2 records two robot-station stops and 26 lost minutes. Start with the robot station if the target is lost time, even though feed delays occurred more often. Ask the plant owner to prioritize a trial. Assigned production and quality staff should collect results from comparable shift lengths and product conditions. These category totals do not establish the cause or authorize any restart.",
+    "sampleAnswerB": "L-38, robot R17. M1 reports F6 and a passing functional check at 14:35. M2 has no recorded supervisor disposition, so pass the check and missing decision to the maintenance supervisor and keep the return status open. Assigned operations staff can act only after the supervisor's approval. Record F6 as the reported label without declaring a cause. The check supports this asset handoff and does not resolve which line improvement should be tried.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "thirtyDayPlugin": {
+    "badge": "Portfolio practice",
+    "title": "Make a paper maintenance or improvement portfolio",
+    "summary": "Choose one path and use only synthetic events, work orders and signoffs.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Production loss improvement",
+        "badge": "Process",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Draft a stop report sheet listing line, shift length, event category, count and minutes so a teammate can reproduce a ranking."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make two Pareto charts for synthetic data, one by frequency and one by minutes. Describe the decision each supports."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Prepare a paper improvement proposal with an assigned owner, baseline, comparison window and an unchanged quality check."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build a follow-up memo explaining why two shift results can or cannot be compared and what to collect next."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Robot maintenance documentation",
+        "badge": "Service",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use IBM's work-order fields as a reference to create an asset history that distinguishes reported label from confirmed observation."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Prepare a synthetic preventive-maintenance schedule. Label items planned, completed, or awaiting evidence so the supervisor can decide what needs review."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a shift handoff from two records that disagree on a time. Name the source owner and label the conflict without resolving it yourself."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make an acceptance ledger with an asset, recorded check, signoff and closeout state. Test that a peer can identify one asset that remains unavailable."
+          }
+        ]
+      }
+    ]
+  },
+  "pairId": "manufacturing-engineers-vs-robotics-technicians",
+  "locale": "en",
+  "title": "Manufacturing Engineers vs. Robotics Technicians: Will You Fix the Repeat Stop or Hand Back the Robot?",
+  "description": "Compare production improvement with robot maintenance, including U.S. wages, training routes, shop-floor conditions and a five-minute paper exercise.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "tools": {
+    "title": "Choose the tool for your next decision",
+    "summary": "Pick the action that fits where you are in the search.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore interests in line improvement and machine service.",
+        "purposeHint": "Use while narrowing your direction."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Compare shift and travel needs against your work style.",
+        "purposeHint": "Use when schedule shapes your choice."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Compare another technician or engineering path.",
+        "purposeHint": "Use when you have two adjacent jobs in view."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Write one question about maintenance signoff and one about process ownership.",
+        "purposeHint": "Use before an interview."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Manufacturing Engineer",
+        "href": "/en/career/jobs/manufacturing-engineers"
+      },
+      {
+        "label": "Robotics Technician",
+        "href": "/en/career/jobs/robotics-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "do-robotics-technicians-and-manufacturing-engineers-work-on-the-same-faults",
+      "question": "Do robotics technicians and manufacturing engineers work on the same faults?",
+      "answer": "Yes. The technician records the asset and status of an assigned job. The engineer examines the accumulated effects on production and decides what improvement to propose. In a hybrid role, check which authority lets you repair an asset and which authority lets you change the line."
+    },
+    {
+      "id": "how-should-i-compare-hourly-and-salaried-offers",
+      "question": "How should I compare hourly and salaried offers?",
+      "answer": "Start with annual guaranteed plant engineering pay and a technician's hourly base times guaranteed hours. Set shift differential, overtime, production incentive and reimbursement on their own lines. Check whether the next grade owns equipment verification, process validation or a multi-shift improvement. An offer to only enter stop codes or copy work orders gives little practice with those decisions. Compare same-city duties and level, actual hours, schedule, benefits, travel and training terms before accepting."
+    },
+    {
+      "id": "can-a-robotics-technician-move-into-manufacturing-engineering",
+      "question": "Can a robotics technician move into manufacturing engineering?",
+      "answer": "Hands-on maintenance can supply evidence about equipment condition and recurring stops. Add skills in process design, statistics and planned verification, and check the employer's engineering degree requirement. A work sample comparing lost minutes before and after a controlled change illustrates the added responsibility better than a longer list of machines you have serviced."
+    },
+    {
+      "id": "does-a-pmmi-certificate-authorize-industrial-robot-maintenance",
+      "question": "Does a PMMI certificate authorize industrial robot maintenance?",
+      "answer": "It can document technical skills for a hiring decision. Authorization for maintenance at the plant comes from assignment, training and local procedure. OSHA requirements for controlling hazardous energy are separate from a private credential. Ask how the employer documents qualification for the equipment and who decides when work is ready for handoff."
+    },
+    {
+      "id": "what-can-automation-or-ai-handle-in-2026",
+      "question": "What can automation or AI handle in 2026?",
+      "answer": "A system such as FANUC condition monitoring can collect robot data and raise alerts. Work-order software can keep the date, asset and failure code together. People still verify that records apply to the right configuration and that a check met the site requirement. The maintenance supervisor decides the status. Engineering decides whether the same category across shifts represents a useful comparison."
+    },
+    {
+      "id": "which-path-is-more-predictable-day-to-day",
+      "question": "Which path is more predictable day to day?",
+      "answer": "A scheduled technician job can have stable preventive-maintenance rounds, while a break-fix rotation can be interruption-heavy. A manufacturing engineer can spend a week on a planned study or be pulled into production issues. Ask for a typical calendar, the actual rotation and examples of what changes when a pilot slips or someone calls out."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-wages",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET Manufacturing Engineers",
+          "href": "https://www.onetonline.org/link/summary/17-2112.03"
+        },
+        {
+          "label": "O*NET Robotics Technicians",
+          "href": "https://www.onetonline.org/link/summary/17-3024.01"
+        },
+        {
+          "label": "May 2025 OEWS: Industrial Engineers",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=170000&measure=01&occupation=172112&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS: Electro-Mechanical and Mechatronics Technologists and Technicians",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=170000&measure=01&occupation=173024&year=2025"
+        },
+        {
+          "label": "Federal Student Aid: Comparing financial aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    },
+    {
+      "id": "work-orders-and-safety",
+      "title": "Work orders and safety",
+      "links": [
+        {
+          "label": "FANUC condition monitoring",
+          "href": "https://www.fanucamerica.com/products/software/robot/zero-down-time-zdt"
+        },
+        {
+          "label": "GovInfo: 29 CFR 1910.147, hazardous energy control",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-147.pdf"
+        },
+        {
+          "label": "IBM Redbooks: Work order tracking and downtime history",
+          "href": "https://www.redbooks.ibm.com/redbooks/pdfs/sg247761.pdf#page=192"
+        },
+        {
+          "label": "ARM Institute robotics workforce pathways",
+          "href": "https://arminstitute.org/our-work/workforce-development-services/"
+        },
+        {
+          "label": "NIST/SEMATECH process capability",
+          "href": "https://itl.nist.gov/div898/handbook/ppc/section4/ppc46.htm"
+        },
+        {
+          "label": "NIST/SEMATECH Engineering Statistics Handbook",
+          "href": "https://www.nist.gov/programs-projects/nistsematech-engineering-statistics-handbook"
+        }
+      ]
+    },
+    {
+      "id": "training-and-licensing-scope",
+      "title": "Training and licensing scope",
+      "links": [
+        {
+          "label": "PMMI Mechatronics Certifications",
+          "href": "https://www.pmmi.org/workforce-development/mechatronics"
+        },
+        {
+          "label": "U.S. Department of Labor advanced manufacturing apprenticeships",
+          "href": "https://www.apprenticeship.gov/apprenticeship-industries/advanced-manufacturing"
+        },
+        {
+          "label": "NCEES licensure",
+          "href": "https://ncees.org/licensure/"
+        },
+        {
+          "label": "Texas board: Engineering practice exemptions",
+          "href": "https://pels.texas.gov/exemptions.html"
+        },
+        {
+          "label": "California Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act_unannotated.pdf#page=19"
+        },
+        {
+          "label": "California professional engineer applications",
+          "href": "https://www.bpelsg.ca.gov/applicants/appintrope.shtml"
+        },
+        {
+          "label": "Texas engineering statute",
+          "href": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1001.htm"
+        }
+      ]
+    }
+  ]
+}

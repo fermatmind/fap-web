@@ -1,0 +1,651 @@
+{
+  "pairId": "craft-artists-vs-fashion-designers",
+  "locale": "en",
+  "title": "Craft Artist vs. Fashion Designer: Perfect the Accent or Own the Collection?",
+  "shortTitle": "Craft Artist vs. Fashion Designer",
+  "description": "Compare handmade craft and apparel design through a jacket launch, employee wages, portfolio costs, and choices about sourcing and fit.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A Chicago boutique likes the handwoven accent on a sample jacket and wants the same jacket in two colorways for fall. The person who made the accent knows what gives it its character. The person designing the range has to place that detail within price, fit, sourcing and delivery constraints. The craft artist makes an expressive piece or material reference that can be accepted on its own terms. The fashion designer shapes a style or line and follows it from concept into reviewed samples. The choice is whether you want to lead material expression or carry a style through connected product decisions.",
+    "roleA": {
+      "badgeTitle": "Craft Artist",
+      "riasecLabel": "Holland ARE",
+      "aliases": "Studio maker, textile artist or artisan may point to medium-specific craft work. Check which objects you would complete and who buys them.",
+      "keywords": "Finish, material treatment, edition and commission."
+    },
+    "roleB": {
+      "badgeTitle": "Fashion Designer",
+      "riasecLabel": "Holland ARE",
+      "aliases": "Apparel designer or costume designer can point to different work settings. Check whether you would own design direction, technical handoff or both.",
+      "keywords": "Colorway, fit sample, sourcing and product range."
+    },
+    "interviewBoundaryTitle": "Ask where your work goes",
+    "interviewBoundaryQuestions": [
+      "Which finish or handmade detail can I change in response to a client, and how are revision time and costs handled?",
+      "Which styles can I carry from first sketch to fit sample, and who can clear substitutions and inventory commitments?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests suggested by the role profile. Demonstrated skills, working conditions and credentials need separate evidence."
+  },
+  "topology": {
+    "title": "What moves from a studio sample to a fashion range",
+    "summary": "The artist can keep a strong sample even when its material is scarce. The designer may revise a style so its color, target price and delivery date still make sense together. That can mean preserving the original in the archive and building an alternate draft from a different approved reference.",
+    "ariaLabel": "Three work steps each for Craft Artist and Fashion Designer with their shared handoff",
+    "leftZoneTitle": "Craft Artist",
+    "leftSteps": [
+      {
+        "title": "Explore material and visual intent",
+        "detail": "Compare swatches and define how the client will review the surface."
+      },
+      {
+        "title": "Develop the accepted sample",
+        "detail": "Document the accepted shape, finish and permissible variation."
+      },
+      {
+        "title": "Send a usable record",
+        "detail": "Send the exact sample and the studio’s capacity and usage limits."
+      }
+    ],
+    "centerZoneTitle": "Reference and release",
+    "upperBridge": {
+      "title": "Artist to fashion",
+      "line1": "Approved appearance reference",
+      "line2": "Material and feasible handwork capacity"
+    },
+    "lowerBridge": {
+      "title": "Fashion to artist",
+      "line1": "Placement and scope decision",
+      "line2": "New request if the visual brief changes"
+    },
+    "rightZoneTitle": "Fashion Designer",
+    "rightSteps": [
+      {
+        "title": "Set collection direction",
+        "detail": "Set silhouette and material. Mark style and colorway status in the line sheet."
+      },
+      {
+        "title": "Translate the design into work",
+        "detail": "Send flats, the bill of materials and the fit question in a tech pack."
+      },
+      {
+        "title": "Prepare the product decision",
+        "detail": "Bring the fit sample, materials and costing to the product review."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Where your design time goes",
+    "summary": "Apparel design can leave you negotiating a narrower set of options than you started with. Craft can leave you solving repeat orders, buyer communication and business timing by yourself. Look for which compromises the role asks you to make and whether you would like solving them every week.",
+    "roleAColumn": "Craft Artist",
+    "roleBColumn": "Fashion Designer",
+    "expandButtonLabel": "Show 2 more: Approval and execution and Learning curve and progression",
+    "collapseButtonLabel": "Show fewer dimensions",
+    "rows": [
+      {
+        "id": "comparison-1",
+        "dimension": "Core deliverable",
+        "roleA": "A finished piece, commissioned edition or physical reference with the materials and finish recorded. The maker can use it to show how a material, shape or process supports the intended look. Customer acceptance can be at one-piece or edition level.",
+        "roleB": "An approved design direction and a set of usable specifications that can move through sourcing, pattern work, fitting and production review. A handoff includes how the style should look and an explicit record of important questions the product team still needs to resolve.",
+        "defaultVisible": true
+      },
+      {
+        "id": "comparison-2",
+        "dimension": "Employers and project cycles",
+        "roleA": "The independent market includes commissions, retail or gallery sales and editions. Paid studio roles can center on an employer’s products. The plan may hinge on fair season, a commission window or inventory turnover. The next order may arrive before the current one pays.",
+        "roleB": "Apparel brands, wholesalers, manufacturers and costume businesses use designers under different timing and budgets. A seasonal range can depend on sample milestones and vendor capacity. A costume team can face a performance date with different priorities. Ask what triggers the next decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "comparison-3",
+        "dimension": "Tools and working materials",
+        "roleA": "Work with reference swatches, surface studies, object photos and a material log. Illustrator can help compare vector color alternatives for a motif. In person a client can also check reflection and texture, which a flat palette board does not preserve.",
+        "roleB": "Use flats, a line sheet, tech pack and model or paper sketches. Digital tools can show comparable colorways and communicate component placement. A fit sample checks what the drawing only predicts, and sourcing records determine whether the specified textile can be ordered.",
+        "defaultVisible": true
+      },
+      {
+        "id": "comparison-4",
+        "dimension": "Working conditions and trade-offs",
+        "roleA": "Time goes to making and then to quoting, photographing, promoting, packing and following up. For independent work, customer-facing work and unpaid revision can interrupt the most absorbing studio hours. Some mediums impose sustained posture or repetitive fine-motor work.",
+        "roleB": "Expect rounds of feedback from buyers, sample teams or merchandisers in the product calendar. Changes can be driven by cost or vendor timing after you have fallen in love with a look. Ask how many styles are in flight and how the team handles late fittings or vendor updates.",
+        "defaultVisible": true
+      },
+      {
+        "id": "comparison-5",
+        "dimension": "Preparation and switch point",
+        "roleA": "The craft occupation has no formal educational credential as typical in the BLS entry table. Hands-on practice and a well-documented portfolio matter. Strong samples show which material decisions were yours and how the result changed after feedback.",
+        "roleB": "BLS lists a bachelor’s degree as typical for fashion design. A degree can also provide feedback and internships. To switch, show several styles sharing a concept, one technical handoff, and an actual or defensible simulated revision caused by fit, cost or sourcing.",
+        "defaultVisible": true
+      },
+      {
+        "id": "comparison-6",
+        "dimension": "Approval and execution",
+        "roleA": "A commission agreement sets deliverables and review. The artist can propose alternates. The named client or studio lead approves a changed reference. A stock design decision by the artist does not clear an apparel company’s vendor release or textile label.",
+        "roleB": "The designer owns or prepares creative direction as assigned. Product, fit, sourcing, label and release decisions may sit with different people. Use a signed-off style status and a release owner to keep a concept review from being mistaken for an order.",
+        "defaultVisible": false
+      },
+      {
+        "id": "comparison-7",
+        "dimension": "Learning curve and progression",
+        "roleA": "Early work may repeat a single finish. Progress toward controlling sample standards, managing an edition and handling customer changes within a costed scope. Check whether a production role offers review of your own work or mainly asks you to reproduce someone else’s reference.",
+        "roleB": "A junior may update flats and track sample returns. Growth involves proposing material substitutions, leading a style through fit review, coordinating across costs and release decisions or owning a range. Look for access to the reasons for a revision beyond doing the file edit.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A favorite colorway cannot go to order",
+    "summary": "In a simulated small U.S. apparel studio, a retail review accepts the visual direction of two jacket colorways. A built-in accent becomes a separate sourcing decision when one supplier cannot confirm what the textile is.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "One colorway has documentary support for the accent material and a reviewed fit sample. The other is still missing the material record even though its sample photographs well.",
+    "triggerCaveat": "This studio’s authority assignments are simulated. Federal textile and care guidance informs which questions belong in a paper product record.",
+    "rows": [
+      {
+        "stage": "Capture the craft reference",
+        "roleLabel": "Craft Artist",
+        "tone": "roleA",
+        "verifiedFacts": "The selected study preserves the look and identifies the source swatch.",
+        "openGaps": "The artist has no verified claim about the missing fiber record in the second colorway.",
+        "actionAndApproval": "The client approves any new visual reference. The artist documents what can be preserved and only sends the known reference facts to the design team."
+      },
+      {
+        "stage": "Revise the style status",
+        "roleLabel": "Fashion Designer",
+        "tone": "roleB",
+        "verifiedFacts": "Both J4 colorways have reviewed fit samples. Rust also has a matching fiber record for the accent.",
+        "openGaps": "Ink’s accent fiber record remains missing. Rust’s declaration covers Rust only.",
+        "actionAndApproval": "The designer separates the colorways in the line sheet. The product lead reviews which subset is ready after the label owner checks relevant claims."
+      },
+      {
+        "stage": "Release only the approved subset",
+        "roleLabel": "Fashion Designer",
+        "tone": "roleB",
+        "verifiedFacts": "Each proposed release can be traced to a tech pack and named reviewers.",
+        "openGaps": "If the second accent changes, appearance, fit response and labels may need renewed review.",
+        "actionAndApproval": "The product lead clears the documented subset. The designated production coordinator distributes only the approved versions and requests the held item’s sourcing record."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What clears the hold",
+    "recoveryAcceptanceCriteria": "Match each colorway’s approved appearance, reviewed fit and material documentation to the same revision. Keep an explicit hold on the unresolved one. Approve a substitute only after the team can match it to the design and the documentation required for the release.",
+    "defenseLayerNote": "Even if one person creates the accent and designs the jacket, the accepted object, sourced material and release status answer three separate questions."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry routes and who can approve",
+    "summary": "Read the employee wage tables separately from the cost of getting into either role. Use the U.S. and state sources below to verify the work you would actually be hired to do.",
+    "salaryHeading": "May 2025 wages and how to compare offers",
+    "salaryBody": "The fashion wage median leads nationally, with overlap lower in the distribution. The May 2025 Craft Artists 75th percentile of $58,240 exceeds the Fashion Designers 25th of $51,940. Both are precise national SOCs measured in annual U.S. dollars. The national 10th, 25th, 50th, 75th and 90th percentiles are $25,960 / $35,020 / $46,080 / $58,240 / $71,990 for Craft Artists and $39,490 / $51,940 / $80,960 / $106,470 / $146,870 for Fashion Designers. In New York the medians are $49,020 and $98,640. In Texas they are $54,690 and $40,040. A same-state subtraction describes covered employee distributions, and the rankings reverse across these states. California’s Fashion Designers figure is unavailable in the state view checked. OEWS reports gross straight-time wages excluding overtime premiums and benefits. An independent artist’s earnings are outside this population.\n\nA fashion employee can have a salary at a stated design level and perhaps a written bonus. A freelance designer can charge by style, season or milestone, with approval terms for changes. A craft business sells an object or time and carries materials, rejected pieces, unsold inventory, market fees and collection risks. Even strong gross sales can yield modest owner pay. Compare how the organization grades taking a style through vendor handoff, or whether a studio prices edition development separately from piece production. Those are work differences to look for in the terms and grading policy.\n\nProject five years of cash under both entry paths. A degree route may provide critiques, internships and portfolio resources. Use net tuition, supplies, financing costs, housing changes and any paid internship months. A paid studio route can provide income earlier and still require your own portfolio time, materials and support. Add only realistic paid time to each year. For same-market offers separate guaranteed wage, bonus eligibility, benefits and the cost of a peak-season commute. For independent work use conservative unit sales less business costs and count unbilled time before comparing with employee pay.",
+    "certs": [
+      {
+        "name": "Portfolio and employer-level qualifications",
+        "officialScope": "BLS lists different typical preparation levels for the two exact occupations. A designer posting may value fit review and a tech pack. A craft studio may hire from a medium-specific portfolio.",
+        "workplaceBoundary": "A school outcome or software certificate shows training, while the employer decides who can approve a style, purchase materials or release a vendor packet. Creative ownership does not settle the right to reproduce a separately identifiable artwork.",
+        "verificationTips": "Match project artifacts and role responsibilities to the written job. Check the authority for artwork reuse under the actual assignment.",
+        "officialLinks": [
+          {
+            "label": "BLS craft and fine artists",
+            "href": "https://www.bls.gov/OOH/arts-and-design/craft-and-fine-artists.htm",
+            "note": "distinguish exact craft data from broad article title, employee versus independent."
+          },
+          {
+            "label": "BLS fashion designers",
+            "href": "https://www.bls.gov/OOH/arts-and-design/fashion-designers.htm",
+            "note": "industry settings, bachelor’s typical, production-related deadlines."
+          },
+          {
+            "label": "U.S. Copyright Office Useful Articles",
+            "href": "https://www.copyright.gov/register/va-useful.html",
+            "note": "The distinction between separately identifiable artistic expression and the function of an object."
+          }
+        ]
+      },
+      {
+        "name": "Product labeling and independent selling",
+        "officialScope": "The FTC identifies information required for covered textile goods and a separate care-labeling rule for covered products. Craft sales can trigger California seller permit obligations. New York describes its Certificate of Authority requirement for taxable show sales.",
+        "workplaceBoundary": "For a brand, the designated manufacturer, importer or seller function handles its own duties. State seller registration concerns the sales activity and is separate from a credential to do design or handwork.",
+        "verificationTips": "In a product role, check who confirms material declarations and care support. In a self-employed track, use the relevant authority’s guide for the sales channel and location.",
+        "officialLinks": [
+          {
+            "label": "FTC Textile and Wool Acts guide",
+            "href": "https://www.ftc.gov/business-guidance/resources/threading-your-way-through-labeling-requirements-under-textile-wool-acts",
+            "note": "product coverage, fiber content, origin and dealer/manufacturer identity."
+          },
+          {
+            "label": "FTC Care Labeling Rule",
+            "href": "https://www.ftc.gov/legal-library/browse/rules/care-labeling-textile-wearing-apparel-certain-piece-goods",
+            "note": "rule summary, manufacturers/importers and care instructions for covered goods."
+          },
+          {
+            "label": "California CDTFA seller registration",
+            "href": "https://cdtfa.ca.gov/formspubs/pub51/getting-started-and-filing-your-return.htm",
+            "note": "temporary sales including craft fairs can trigger seller's permit."
+          },
+          {
+            "label": "New York Department of Taxation and Finance sales tax registration",
+            "href": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/how_to_register_for_nys_sales_tax.htm",
+            "note": "taxable sales at shows, regular Certificate of Authority, separate from credential for worker."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Two questions before accepting an offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Entry assignment",
+        "question": "Which customer-ready sample or style packet will I be able to own by the next review?"
+      },
+      {
+        "label": "Review and progression",
+        "question": "Who clears revisions, and what changes in role scope would move me up a level?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks",
+    "title": "Four weeks of studio and collection proof",
+    "summary": "Make a small paper portfolio using the public U.S. Copyright Office, FTC, CLO and Adobe references below. A sketch or printed reference is sufficient, with no sample manufacture or publication.",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "Craft Artist",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Draw two accent or finish options around one object. Follow the Copyright Office distinction by identifying the expressive detail separately from the object’s function. Record why one option stays."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the textile guide to create a paper swatch inventory. Give each item a source, appearance note and evidence status, with one unknown claim visibly held."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a one-page commission scope with two review dates, an edition limit and the approval rule for a changed color. Ask a reader to identify the scope boundary without your help."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a cost and time sheet for a short edition. Include materials, one rejected unit and unpaid communication time. Show exactly where the cost per accepted item comes from."
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "Fashion Designer",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the Adobe recolor guide as a reference for a paper color study. Assemble three possible colorways for two styles and record the chosen visual relationship across the pair."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a two-style line sheet with one draft tech pack. Match style ID, color, fit question and bill of materials, then mark any unverifiable material field."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the CLO Size Group guidance and create a fit review worksheet showing one base-size correction and one other size to check. Annotate where on the draft the correction belongs."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a paper release sheet using the FTC guidance to separate material documentation and care evidence. Write one approved handoff and one held line with its owner and next condition."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Choose the problems you want to own",
+    "summary": "Mark skills and conditions independently. A favorite design tool can make you enjoy a task while the release calendar or income pattern makes the job a poor fit.",
+    "skillsHeading": "Skills to demonstrate",
+    "skillsOptions": [
+      {
+        "id": "texture",
+        "label": "Show material judgment",
+        "summary": "Document two versions of a detail and name the visual difference you intentionally kept.",
+        "interviewQuestions": [
+          "Which version of a reference does the client approve?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "range",
+        "label": "Connect two styles",
+        "summary": "Show how a common idea changes across two styles, then record one consequence of a material substitution.",
+        "interviewQuestions": [
+          "Which style decisions can a junior bring to the line review?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "trace",
+        "label": "Track the source",
+        "summary": "Tie an approved reference to the drawing that used it and leave unresolved claims visible.",
+        "interviewQuestions": [
+          "Where does the team see fit, material and label status together?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can accept",
+    "conditionsOptions": [
+      {
+        "id": "cash",
+        "label": "Variable order timing",
+        "summary": "Decide how long you can fund supplies before a commission, retail order or event pays.",
+        "interviewQuestions": [
+          "How are deposits and sample revisions handled?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "calendar",
+        "label": "Fittings and calendar pressure",
+        "summary": "Decide how much concurrent fitting and supplier follow-up you can sustain.",
+        "interviewQuestions": [
+          "How does a late fabric confirmation affect the style handoff?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "feedback",
+        "label": "Competing review criteria",
+        "summary": "Test whether you enjoy feedback that reshapes your favorite idea under time, cost or repeatability pressure.",
+        "interviewQuestions": [
+          "Which reviewer has final control when appearance and sourcing conflict?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which customer-ready sample or style packet will I be able to own by the next review?",
+      "Who clears revisions, and what changes in role scope would move me up a level?"
+    ],
+    "crossTrackNote": "The artist and designer can share a visual language. Decide which follow-through you want to be accountable for.",
+    "offlinePrintHint": "Make a paper list with one work sample, one deal breaker and one interview question tied to the job you are considering."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes: one retail review, two colorways",
+    "summary": "Choose one track and write a short paper record. The public textile guide explains why a fiber claim belongs with its documentary basis. All dates, product details and decision assignments below are simulated.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Paper brief: ",
+    "publicLinks": [
+      {
+        "label": "FTC Textile and Wool Acts guide",
+        "href": "https://www.ftc.gov/business-guidance/resources/threading-your-way-through-labeling-requirements-under-textile-wool-acts",
+        "note": "product coverage, fiber content, origin and dealer/manufacturer identity."
+      },
+      {
+        "label": "FTC Care Labeling Rule",
+        "href": "https://www.ftc.gov/legal-library/browse/rules/care-labeling-textile-wearing-apparel-certain-piece-goods",
+        "note": "rule summary, manufacturers/importers and care instructions for covered goods."
+      }
+    ],
+    "taskA": {
+      "title": "Track A • Write the handoff from the maker",
+      "instruction": "Identify both accepted visual references and explain why they do not prove the fiber claim. Mark the colorway count that qualifies for review and who would need to approve a changed accent. State who approves the release and who distributes it."
+    },
+    "taskB": {
+      "title": "Track B • Update the style decision",
+      "instruction": "Write a two-line J4 release status. Mark one colorway to advance and the other on hold with its missing evidence. Identify the label verifier, release approver and executor. Record what changes if the replacement also changes appearance."
+    },
+    "rubricTitle": "Check your selected track",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose either track. Meet both common checks and both checks for your track.",
+    "rubricItems": [
+      "Common: Name J4, Rust as the only eligible colorway and one of two as the fraction.",
+      "Common: Separate the product lead’s approval from the production coordinator’s distribution.",
+      "Track A: Name R7 and I2 as the Rust and Ink visual references and distinguish appearance from the fiber record.",
+      "Track A: Assign appearance change approval to the client and keep Ink held for the missing fiber record.",
+      "Track B: Keep Ink held until the label owner verifies the material evidence for it.",
+      "Track B: Route changes in appearance to the client before combining them with the other clearance requirements."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "In J4, R7 is Rust’s accepted accent appearance and I2 is Ink’s accepted appearance. Neither acceptance establishes the fiber claim. Rust is the one colorway of two meeting the paper criteria, with fit and documentary support. Hold Ink for its missing fiber record, and send any changed visual reference to the client for approval. Once the verified subset is ready, the product lead approves it and the production coordinator distributes that subset only.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "J4 has one eligible colorway out of two: Rust has accepted appearance, reviewed fit and the verified fiber evidence. Hold Ink until the label owner verifies the missing material record. If the substitute changes the reference look, get the client’s appearance approval before rechecking the combined clearance. The product lead approves release of Rust only under the current facts, then the production coordinator distributes only that subset.",
+    "factSummary": "Style packet J4 proposes two colorways, Rust and Ink, for one jacket. The client accepts accent swatch R7 for Rust and sample I2 for Ink as visual references. Both have reviewed fit samples. Only Rust has an evidence-backed fiber record for the accent in J4. Ink’s record is missing. The studio’s paper clearance test is accepted appearance, reviewed fit and a documented accent fiber record. Keep both proposed colorways in the denominator.\n\nThe client approves a replacement appearance reference. The label owner verifies materials evidence. The product lead approves which colorways can proceed after verification and the production coordinator distributes only that subset. This desk packet does not ask for a real care instruction or label."
+  },
+  "tools": {
+    "title": "Pick the next step that fits your decision",
+    "summary": "Choose one tool for the question you still have. Read the job profiles for a closer look at each role’s tasks and entry routes.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Use the interest profile when several kinds of work appeal to you and you need a starting vocabulary.",
+        "purposeHint": "Pick an activity to investigate from your interest pattern.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Use this when the role sounds appealing but the working conditions may decide whether you can sustain it.",
+        "purposeHint": "Identify a work condition worth testing in a real job description.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Choose another pair if you found a related title that owns a different part of the handoff.",
+        "purposeHint": "Put two job profiles side by side.",
+        "ctaLabel": "Choose a pair",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Interview worksheet",
+        "tone": "accent",
+        "title": "Career interest worksheet",
+        "description": "Capture your target role, the evidence that changed your mind, and one concrete follow-up for a recruiter or mentor.",
+        "purposeHint": "Record a question you can use.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each career profile",
+    "profileLinks": [
+      {
+        "label": "Craft Artist",
+        "href": "/en/career/jobs/craft-artists"
+      },
+      {
+        "label": "Fashion Designer",
+        "href": "/en/career/jobs/fashion-designers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How do I compare a studio commission path with an apparel design job?",
+      "answer": "Apparel offers may combine base salary with an incentive tied to written criteria. Commission revenue can vary by quantity, client changes and collection, and owner expenses come out first. Check whether larger design scope, vendor approval responsibility or edition planning enters compensation decisions. Ask for evidence of an actual review path if the job mainly copies flats or packages finished objects. Compare same-city employment using paid hours, benefits and costs. Model independent paid units and unbilled revisions separately before treating studio sales as a replacement for the offer."
+    },
+    {
+      "id": "ai",
+      "question": "Where does AI help with apparel or craft work in 2026?",
+      "answer": "Illustrator Generative Recolor can make palette variants from colored vector artwork. CLO can apply specified size rules to selected patterns. Both can speed a part of preparing a review without certifying material, fit or sourcing. The craft artist evaluates actual texture, reflection and finish. The designer verifies material availability and wearer or sample feedback. The release owner still needs accepted documents for that specific style. A visual result cannot confirm where a fabric came from or how to support a care instruction."
+    },
+    {
+      "id": "entry",
+      "question": "Can I move from a maker portfolio into apparel design?",
+      "answer": "Add evidence that your visual idea survives other people’s work. Keep your strongest material examples, then show a pair of related styles, the flats and materials notes someone could use, and a revision from a fit or sourcing constraint. Employers can distinguish strong craft execution from owning a tech pack. A part-time course or supervised project can fill a concrete gap if it provides substantive feedback on the handoff."
+    },
+    {
+      "id": "scope",
+      "question": "Who owns the decision to swap a fabric?",
+      "answer": "The designer can recommend a swap and explain its effect on the range. Sourcing establishes availability and record quality, the technical team checks fit implications, and the assigned product authority clears release. If the original appearance was accepted by a client, the project also needs its process for approving that change. Track each review under the same style and version so the approved reference stays attached to the material that actually ships."
+    },
+    {
+      "id": "career",
+      "question": "Which role is better if I prefer running my own small business?",
+      "answer": "Craft offers a clear way to start exploring individual objects or commissions. Independent fashion design can start with a service or a range, but building a range adds sizing, supplier, inventory and return decisions. Compare the commitments you can test cheaply. A paper cost and handoff example can tell you whether you prefer pricing a limited edition or coordinating two styles through multiple reviews."
+    },
+    {
+      "id": "fit",
+      "question": "Will a fashion job leave time to make things by hand?",
+      "answer": "Read the employer’s workflow. A costume shop, early sample program or small label can put a designer close to materials and samples. A larger line may separate design from patternmaking and production. Compare calendar time for material tests with fitting, sourcing communications and revision tracking. If uninterrupted handwork is an essential condition, ask to see what tasks a designer actually owned in a recently completed style."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "U.S. occupation tasks and entry routes",
+      "links": [
+        {
+          "label": "Craft Artist O*NET task profile",
+          "href": "https://www.onetonline.org/link/summary/27-1012.00"
+        },
+        {
+          "label": "Fashion Designer O*NET task profile",
+          "href": "https://www.onetonline.org/link/summary/27-1022.00"
+        },
+        {
+          "label": "BLS craft and fine artists",
+          "href": "https://www.bls.gov/OOH/arts-and-design/craft-and-fine-artists.htm",
+          "note": "distinguish exact craft data from broad article title, employee versus independent."
+        },
+        {
+          "label": "BLS fashion designers",
+          "href": "https://www.bls.gov/OOH/arts-and-design/fashion-designers.htm",
+          "note": "industry settings, bachelor’s typical, production-related deadlines."
+        },
+        {
+          "label": "BLS occupational projections and characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Detailed SOCs and typical education and training for entry."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 U.S. and state employee wages",
+      "links": [
+        {
+          "label": "Craft Artist national annual percentiles",
+          "href": "https://www.onetonline.org/link/localwages/27-1012.00",
+          "note": "United States annual wages table, p10 through p90, BLS May 2025."
+        },
+        {
+          "label": "Fashion Designer national annual percentiles",
+          "href": "https://www.onetonline.org/link/localwages/27-1022.00",
+          "note": "United States annual wages table, p10 through p90, BLS May 2025."
+        },
+        {
+          "label": "Craft Artist New York wages",
+          "href": "https://www.onetonline.org/link/localwages/27-1012.00?st=NY",
+          "note": "Annual wages table, state row, May 2025 OEWS."
+        },
+        {
+          "label": "Craft Artist Texas wages",
+          "href": "https://www.onetonline.org/link/localwages/27-1012.00?st=TX",
+          "note": "Annual wages table, state row, May 2025 OEWS."
+        },
+        {
+          "label": "Fashion Designer New York wages",
+          "href": "https://www.onetonline.org/link/localwages/27-1022.00?st=NY",
+          "note": "Annual wages table, state row, May 2025 OEWS."
+        },
+        {
+          "label": "Fashion Designer Texas wages",
+          "href": "https://www.onetonline.org/link/localwages/27-1022.00?st=TX",
+          "note": "Annual wages table, state row, May 2025 OEWS."
+        },
+        {
+          "label": "BLS May 2025 technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "OEWS wage definition, survey coverage and reporting method."
+        },
+        {
+          "label": "BLS statewide May 2025 tables",
+          "href": "https://www.bls.gov/oes/2025/may/oessrcst.htm",
+          "note": "geographic tables and downloads."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "How to compare net price, grants and loans."
+        }
+      ]
+    },
+    {
+      "id": "practice-authority",
+      "title": "U.S. guidance and named state examples",
+      "links": [
+        {
+          "label": "FTC Textile and Wool Acts guide",
+          "href": "https://www.ftc.gov/business-guidance/resources/threading-your-way-through-labeling-requirements-under-textile-wool-acts",
+          "note": "product coverage, fiber content, origin and dealer/manufacturer identity."
+        },
+        {
+          "label": "FTC Care Labeling Rule",
+          "href": "https://www.ftc.gov/legal-library/browse/rules/care-labeling-textile-wearing-apparel-certain-piece-goods",
+          "note": "rule summary, manufacturers/importers and care instructions for covered goods."
+        },
+        {
+          "label": "California CDTFA seller registration",
+          "href": "https://cdtfa.ca.gov/formspubs/pub51/getting-started-and-filing-your-return.htm",
+          "note": "temporary sales including craft fairs can trigger seller's permit."
+        },
+        {
+          "label": "New York Department of Taxation and Finance sales tax registration",
+          "href": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/how_to_register_for_nys_sales_tax.htm",
+          "note": "taxable sales at shows, regular Certificate of Authority, separate from credential for worker."
+        },
+        {
+          "label": "U.S. Copyright Office Useful Articles",
+          "href": "https://www.copyright.gov/register/va-useful.html",
+          "note": "The distinction between separately identifiable artistic expression and the function of an object."
+        },
+        {
+          "label": "California Arts Council fellowship",
+          "href": "https://arts.ca.gov/grant_program/individual-artists-fellowship/",
+          "note": "Regional application routes and applicant residency. Check the regional program for timing."
+        },
+        {
+          "label": "NYSCA individual artist resources",
+          "href": "https://arts.ny.gov/resources/individual-artist-resources",
+          "note": "Artist entrepreneurship resources, including planning, finance and marketing."
+        }
+      ]
+    },
+    {
+      "id": "practice-material",
+      "title": "Practice materials and documented tools",
+      "links": [
+        {
+          "label": "Adobe Illustrator Generative Recolor",
+          "href": "https://helpx.adobe.com/illustrator/desktop/use-generative-ai/recolor-artwork-with-generative-recolor.html",
+          "note": "October 27 2025, colored vector variation and designer selection."
+        },
+        {
+          "label": "CLO Apply Grading",
+          "href": "https://support.clo3d.com/hc/en-us/articles/360000742948-Apply-Grading",
+          "note": "existing or new Size Group assigned to a pattern."
+        },
+        {
+          "label": "CLO Set Grading",
+          "href": "https://support.clo3d.com/hc/en-us/articles/115015798567-Set-Grading",
+          "note": "per-point or segment offsets relative to selected size."
+        }
+      ]
+    }
+  ]
+}

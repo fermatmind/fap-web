@@ -1,0 +1,634 @@
+{
+  "pairId": "electrical-engineers-vs-wind-energy-engineers",
+  "locale": "en",
+  "title": "Electrical Engineers vs. Wind Energy Engineers: Check the Electrical Interface or Estimate Wind Output?",
+  "shortTitle": "Electrical Engineers vs. Wind Energy Engineers",
+  "description": "Compare electrical and wind energy engineering by deliverables, project phases, U.S. wage data, licensure and a five-minute turbine-substitution exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A wind developer is offered a different turbine and wants an answer before Monday. One engineer checks whether the proposed equipment still fits the electrical requirements. The other checks what the swap does to expected annual energy production. They can work for the same company and send different recommendations to the same meeting.\n\nChoose electrical engineering if you want to turn system requirements into design documentation and a verification report that other people can build on. Choose wind energy engineering if comparing turbine options, loss assumptions and the consequences for project output holds your attention. A job that includes wind controls, OEM integration or project engineering can draw on both. The useful distinction in a job posting is the deliverable you own and who reviews it.",
+    "roleA": {
+      "badgeTitle": "Electrical Engineers",
+      "riasecLabel": "Holland RIC",
+      "aliases": "O*NET examples include Electrical Design Engineer and Electrical Project Engineer.",
+      "keywords": "Electrical interface, requirements matrix, design revision, verification report"
+    },
+    "roleB": {
+      "badgeTitle": "Wind Energy Engineers",
+      "riasecLabel": "Holland RIC",
+      "aliases": "DOE lists Wind Resource Engineer and Wind Resource Analyst in its resource science track. Those titles describe one route into wind work.",
+      "keywords": "AEP, wake loss, turbine alternatives, System Advisor Model (SAM)"
+    },
+    "interviewBoundaryTitle": "Find out what you will be expected to defend",
+    "interviewBoundaryQuestions": [
+      "Which electrical requirements would I own, and can you show how a change made its way from a vendor drawing to a verification report?",
+      "Does this wind hire produce a site energy case, integrate turbine equipment or review fleet performance? Which of those deliverables would I revise first?"
+    ],
+    "riasecBoundaryNote": "Holland letters summarize the highest three work-interest dimensions in each FermatMind profile. Consider them a clue to which activities you may enjoy. Education, practice, measured performance and workplace authorization are separate."
+  },
+  "topology": {
+    "title": "Two workstreams meet at the proposed turbine",
+    "summary": "Each stream owns a different comparison. Equipment documentation tells the electrical engineer which interface evidence they can use. The wind engineer has to tie the energy estimate to the turbine option and scenario that produced it.",
+    "ariaLabel": "Electrical Engineers and Wind Energy Engineers work and handoff responsibilities",
+    "leftZoneTitle": "Electrical Engineers",
+    "leftSteps": [
+      {
+        "title": "Set the interface baseline",
+        "detail": "Read the project requirements matrix and list which drawings, vendor references and revisions support an assigned interface."
+      },
+      {
+        "title": "Check the change",
+        "detail": "Make a short impact list. Separate requirements with confirmed evidence from ones that still need the manufacturer's response or a second review."
+      },
+      {
+        "title": "Submit verification",
+        "detail": "Issue the design review recommendation with open items, owner and evidence version. The designated reviewer owns the next decision."
+      }
+    ],
+    "centerZoneTitle": "Turbine option and revision",
+    "upperBridge": {
+      "title": "Wind to electrical",
+      "line1": "Vendor option ID and proposed revision",
+      "line2": "Equipment interface clarification requested"
+    },
+    "lowerBridge": {
+      "title": "Electrical to wind",
+      "line1": "Confirmed interface evidence or open constraint",
+      "line2": "Status to carry into the energy case"
+    },
+    "rightZoneTitle": "Wind Energy Engineers",
+    "rightSteps": [
+      {
+        "title": "Set the energy baseline",
+        "detail": "Identify the wind resource basis, turbine option and whether the reported annual energy estimate is gross or net."
+      },
+      {
+        "title": "Compare options",
+        "detail": "Use documented loss assumptions to compare projected annual output. Mark any input or condition that changed between the two reports."
+      },
+      {
+        "title": "Submit the energy case",
+        "detail": "Explain the part of the difference the model supports and identify the part dependent on a loss or resource assumption. Route it to the appointed reviewer."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work across a developer, OEM and utility",
+    "summary": "A developer's resource staff can revise an energy case months before a project enters design. An OEM can hire electrical engineers into its wind business to own a subsystem. Utility and consulting work add project-side roles with their own requirements and approval paths. Follow the artifact through the employer's workflow before treating any wind-related title as interchangeable.",
+    "roleAColumn": "Electrical Engineers",
+    "roleBColumn": "Wind Energy Engineers",
+    "expandButtonLabel": "Show 2 more rows: Education and first proof, Transfer paths",
+    "collapseButtonLabel": "Hide 2 rows",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "Produce a requirements matrix, a design revision and a verification report. The package identifies which requirements changed, which evidence applies and which claims remain open. At an OEM it might cover a component family. At a consultant it may support one client project.",
+        "roleB": "Produce a documented comparison of which wind option is expected to deliver more usable annual energy under stated assumptions. AEP is annual energy production. A project analysis can identify whether the apparent improvement comes from a better turbine case, a different resource basis or a change in assumed losses.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "First-line tools and documents",
+        "roleA": "AutoCAD Electrical includes drawing reports. The requirements matrix and verification report connect the criteria to the correct supplier and design revision.",
+        "roleB": "SAM lets an analyst use wind resource, turbine and loss assumptions to estimate energy production. A comparison memo should say which scenario it is describing and why scenarios can be compared. Wake loss refers to the reduced energy available to downstream turbines after the wind passes upstream ones.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work conditions and cost of the role",
+        "roleA": "Long reviews and supplier follow-up can dominate an office week. Some jobs include project visits. Waiting for missing documentation can be more frustrating than the math.",
+        "roleB": "Project analysis can involve long stretches at a desk and deadlines tied to financing or design milestones. OEM, field validation and research positions shift the mix of travel and time with hardware. The difficult part can be redoing an apparently finished estimate when a project input changes and a decision window stays fixed.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and project cycles",
+        "roleA": "Utilities, consultants and equipment manufacturers enter the development cycle at different points. An electrical design and validation portfolio can also transfer to sectors outside wind.",
+        "roleB": "Developer and advisory work concentrates on decisions about projects and turbine alternatives. OEM work can follow product development, integration and fleet support, while labs can focus on methods or validation. A role funded by new projects can have a different planning calendar from an existing-fleet engineering role.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Approval and responsibility",
+        "roleA": "The person who prepares an analysis can recommend a disposition and identify unresolved requirements. Internal approval goes through the named engineering or project reviewer. When state law requires licensed practice or sealing, a qualified professional handles the reserved work under that state's rules.",
+        "roleB": "The wind engineer identifies whether the estimate is ready for technical review, then submits the case under the applicable review chain. A resource finding alone does not settle whether electrical requirements are met, and a cleared interface alone does not verify the estimate that will support the business decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "education",
+        "dimension": "Education and first proof",
+        "roleA": "A related engineering bachelor's degree is the BLS entry benchmark. A co-op, intern project or capstone that traces a requirement to actual evidence gives a team something to review. If the job leads toward licensed practice, check whether the degree and supervised work will count before choosing it.",
+        "roleB": "The DOE wind map separates degreed careers and vocational careers. For development or resource roles, seek quantitative coursework, practice questioning assumptions and an example of comparing two alternatives. Some research roles ask for graduate preparation. An OEM design posting may instead value electrical or mechanical engineering depth.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "Transfer paths",
+        "roleA": "Move into a wind employer by taking responsibility for a familiar deliverable, such as a requirements or component validation package, and learning how it feeds the project energy case.",
+        "roleB": "Resource modeling can transfer to developer due diligence, method development or fleet performance. Moving into electrical design takes evidence of circuit or power design work under review.",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "Some roles cross the boundary. ",
+      "linkLabel": "GE Vernova wind farm controls engineering sample",
+      "href": "https://careers.gevernova.com/lead-wind-farm-control-engineer/job/R5059812",
+      "suffix": " includes requirements and validation for a wind product. It illustrates where electrical and wind responsibilities can meet in an engineering role."
+    }
+  },
+  "incident": {
+    "title": "A proposed turbine substitution puts two files back in review",
+    "summary": "In this simulated developer review, the supplier proposes one new model. The team needs electrical compatibility evidence and the forecast for the same option before it can update the investment recommendation.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "W-12 lists A revision 2 as issued. The procurement note proposes B revision 3. The available electrical verification covers A and the draft energy comparison lists both options. B lacks a matching electrical verification reference and a documented loss assumption.",
+    "triggerCaveat": "Project roles below are assigned for this case. The scenario is a document review. The issue is whether a recommendation can be issued for the new option.",
+    "rows": [
+      {
+        "stage": "Electrical screening",
+        "roleLabel": "Electrical Engineers",
+        "tone": "roleA",
+        "verifiedFacts": "The issued requirements matrix points to verification for option A. The supplier's current option B document carries a different revision.",
+        "openGaps": "A matching B verification reference is missing. The electrical effect of the substitution is unresolved.",
+        "actionAndApproval": "The electrical engineer submits an interface gap with the requirement ID and desired evidence. The electrical lead decides whether any prior evidence can be carried forward."
+      },
+      {
+        "stage": "Energy screening",
+        "roleLabel": "Wind Energy Engineers",
+        "tone": "roleB",
+        "verifiedFacts": "The draft energy file names both options and reports annual energy totals under its listed resource basis.",
+        "openGaps": "The draft does not document whether the loss entries were handled on the same basis.",
+        "actionAndApproval": "The wind engineer submits a draft comparison that labels the missing assumption. The energy lead approves only the scope supported by the record."
+      },
+      {
+        "stage": "Single issue record",
+        "roleLabel": "Electrical Engineers",
+        "tone": "roleA",
+        "verifiedFacts": "The two technical notes point to the same proposed turbine identifier.",
+        "openGaps": "One technical verdict can still be pending even when the other note is ready.",
+        "actionAndApproval": "The electrical engineer links the separate review notes. The project coordinator issues a controlled update only after the named technical leads accept the portions it presents."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the coordinator can issue a revised recommendation",
+    "recoveryAcceptanceCriteria": "The electrical and energy leads each review their own finding for the proposed option. The electrical note identifies the E-4 gap, and the energy note preserves the modeled basis and missing B assumption. The project coordinator issues approved changes and leaves the previous issue and open findings traceable.",
+    "defenseLayerNote": "Keep the original baseline in the comparison. A ranked list revises what the team prefers. The record of approval is what establishes which revised case it may issue."
+  },
+  "payAndCerts": {
+    "title": "Pay, education and credential decisions",
+    "summary": "Use the published employee distributions as context, then separate the price of taking the job from the cost of becoming qualified for it.",
+    "salaryHeading": "May 2025 U.S. wage distributions and your cash timeline",
+    "salaryBody": "The national midpoint for the residual group used for wind energy engineering is close to the Electrical Engineers midpoint. It starts lower at the 10th percentile and reaches higher at the 90th, which is consistent with a mixed group covering many specialties. May 2025 OEWS U.S. annual wage estimates in USD at the 10th, 25th, 50th, 75th and 90th percentiles, respectively: Electrical Engineers (SOC 17-2071, exact occupation category) $76,550 / $92,830 / $120,630 / $152,950 / $184,300. Engineers, All Other (SOC 17-2199, residual group used for Wind Energy Engineers) $66,810 / $90,970 / $122,930 / $158,090 / $189,950. State medians in the same period and units were $144,040 and $130,850 in California, and $119,010 and $117,600 in New York, in the same role or category order. OEWS measures gross straight-time wages for covered employees. It excludes overtime pay, shift differentials and employer-paid supplementary benefits. The two series use the same year and unit, but the specialty inherits a residual group that covers other engineering work as well. Subtracting the medians would compare categories, and cannot establish a specialty pay gap.\n\nAn electrical design offer can use an annual base and a bonus plan, with separate terms when duties include travel or receiving incentive compensation. Wind project consulting can use time charged to clients or project delivery as part of performance evaluation, while an employer may offer a project or company bonus. That billing or incentive mechanism is separate from wages guaranteed to the employee. An OEM integration role may value responsibility for a product requirement set. A developer role may grade responsibility for a resource conclusion used in financing or procurement. The pay plan and promotion criteria in writing establish whether those differences translate to compensation.\n\nCompare same-metro, same-level offers over a common twelve months. Separate assured base or hours, variable payout scenarios, reimbursed costs, unreimbursed travel and benefits. Then run a five-year cash comparison for both routes. Add tuition, fees and extra housing after grants, include interest only on actual borrowing, and add confirmed paid co-op or internship wages when they arrive. A four-year program with paid terms can preserve income before graduation. A funded graduate research offer may offset some costs but can change when you move to full-time wages. Compare the cash balance and debt remaining at year five alongside the role you are qualified to pursue.",
+    "certs": [
+      {
+        "name": "Professional Engineer (PE)",
+        "officialScope": "The state board issues a practice license. NCEES describes the general education, qualifying experience and exam route. State scope, exemptions and rules for plans or seals determine how a license is used.",
+        "workplaceBoundary": "For covered electrical documents under a licensed electrical engineer's responsible charge, California requires the licensee's name and number. Permit or construction plans and specifications and final calculations and reports also carry the licensee's signature, seal or stamp, and date.",
+        "verificationTips": "Texas can exempt a regular full-time employee working exclusively for a qualifying utility or affiliate without final approval or ultimate responsibility for designs, plans or specifications used on another's property or made public. Check the actual deliverable and your authority on it.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure",
+            "href": "https://ncees.org/licensure/"
+          },
+          {
+            "label": "California Professional Engineers Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf"
+          },
+          {
+            "label": "Texas Engineering Practice Act and rules",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Fundamentals of Engineering (FE) and Engineer in Training (EIT)",
+        "officialScope": "The FE is an exam. An EIT or equivalent certificate is a board credential where issued. Check the board's requirements separately from registration for an NCEES exam.",
+        "workplaceBoundary": "FE progress can matter in a job that supports a future PE track. The FE by itself provides a record of an exam result. A state EIT credential does not confer independent practice or sealing authority.",
+        "verificationTips": "Look up the specific degree and accreditation commission in ABET's directory, then confirm the board's acceptance of the coursework and experience you expect to acquire.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure",
+            "href": "https://ncees.org/licensure/"
+          },
+          {
+            "label": "ABET accredited program lookup",
+            "href": "https://www.abet.org/accreditation/find-programs/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Verify the terms before you accept",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Design ownership",
+        "question": "Which verification package would a new engineer defend at the first formal review, and what is the next level expected to own?"
+      },
+      {
+        "label": "Wind case ownership",
+        "question": "Does the job include access to the resource assumptions and a reviewer for the production estimate, or is the role limited to compiling outputs?"
+      },
+      {
+        "label": "Travel and milestone cash",
+        "question": "Which travel costs are reimbursed, how is time on the road treated and what milestones control bonus eligibility?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper-only portfolio",
+    "title": "Build two kinds of engineering evidence on paper",
+    "summary": "Use the public DOE guide, career map, SAM help and Autodesk documentation in the sources. Read the public material in a browser and make the deliverables in a text editor or spreadsheet. No site records, equipment or software license is required.",
+    "tracks": [
+      {
+        "id": "role-a",
+        "title": "Electrical Engineers",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 · Requirements index",
+            "deliverable": "Use the DOE electrical career profile to choose a generic component integration example. Write four requirements and mark each as an editorial example. Give each a distinct source, owner and proposed verification type."
+          },
+          {
+            "weekLabel": "Week 2 · Version comparison",
+            "deliverable": "Read the Autodesk drawing-list documentation. Create two invented revisions of a component index and a one-page comparison. A reader should be able to identify the one changed record and two explicitly untouched entries."
+          },
+          {
+            "weekLabel": "Week 3 · Verification coverage",
+            "deliverable": "Use the DOE career map to define who might receive your component document. Make a four-row coverage table with accepted, missing and superseded evidence states. Include a succinct reason per state."
+          },
+          {
+            "weekLabel": "Week 4 · Technical recommendation",
+            "deliverable": "Write a memo referring to your coverage table. Include the reviewer, unresolved condition and decision you recommend. Ask a classmate to trace one conclusion to the evidence and mark what they could reproduce."
+          }
+        ]
+      },
+      {
+        "id": "role-b",
+        "title": "Wind Energy Engineers",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 · Terms and evidence",
+            "deliverable": "Use the DOE Small Wind Guidebook glossary. Prepare a glossary sheet with gross energy, net energy and three loss or resource labels. Each entry should distinguish a definition from a value you still need."
+          },
+          {
+            "weekLabel": "Week 2 · Scenario budget",
+            "deliverable": "Read the SAM Wind help. Lay out three simulated annual-energy summaries in the same units, with separate resource and loss assumptions. Include a note saying which two are comparable and why."
+          },
+          {
+            "weekLabel": "Week 3 · Sensitivity explanation",
+            "deliverable": "Create a short sensitivity chart from simulated estimates supplied by your own scenario table. Show which assumption changed and give the chart a unit and annual period. Keep scenario interpretation separate from site prediction."
+          },
+          {
+            "weekLabel": "Week 4 · Project briefing",
+            "deliverable": "Write a one-page recommendation for an assumed developer. Put two choices, one major unknown and one follow-up owner on it. Have another reader find the original scenario assumptions and identify what the forecast can support."
+          }
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute review of a turbine substitution",
+    "summary": "Choose one track and spend five minutes writing one short note. Read the two public references for the document conventions, then use the offline facts. All records and numbers below are simulated. This is a desk review with paper or a text editor only.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Offline case record: ",
+    "factSummary": "The mock register W-12 lists option A, revision 2, as issued. Option B, revision 3, is proposed. Neither the register nor the supplier summary gives B an approval reference. Only the project coordinator can issue a changed record after acceptance from the named technical reviewer.\n\nElectrical requirement E-4 is supported by verification V-2 for A. The supplier's new document lists B with a different revision and no equivalent verification. The energy note estimates net AEP of 24 GWh/year for A and 25 GWh/year for B on the same stated resource basis. Its loss assumption note for B is absent. The electrical lead owns disposition of E-4 and the energy lead owns disposition of the forecast.",
+    "publicLinks": [
+      {
+        "label": "DOE Small Wind Guidebook glossary",
+        "href": "https://www.energy.gov/cmei/systems/windexchange/small-wind-guidebook",
+        "note": "Read the gross and net annual energy definitions. The exercise uses invented records."
+      },
+      {
+        "label": "AutoCAD Electrical 2026 drawing list notes",
+        "href": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Electrical-WhatsNew/files/GUID-9FE2D1C0-E1F2-414F-8672-43E001814EBE.htm",
+        "note": "Find the Drawing List report entry to see how an index draws on document fields."
+      }
+    ],
+    "taskA": {
+      "title": "Draft the electrical review note",
+      "instruction": "In about four sentences, name the current and proposed records, identify which evidence links to E-4 and say which reviewer and issuing role get involved next."
+    },
+    "taskB": {
+      "title": "Draft the wind review note",
+      "instruction": "In about four sentences, compare the two net estimates with units. State the missing evidence, the review owner and the document status."
+    },
+    "rubricTitle": "Four checks for either track",
+    "rubricPassRule": "Pass by satisfying both common checks and both checks for the one track you chose.",
+    "rubricItems": [
+      "Common: Retain A revision 2 as issued and B revision 3 as proposed.",
+      "Common: Keep the approval reference open and reserve issuance for the coordinator.",
+      "Track A: Identify V-2 as evidence for E-4 on A only.",
+      "Track A: Send the missing B verification to the electrical lead for disposition.",
+      "Track B: Report the modeled difference of +1 GWh/year net AEP for B versus A.",
+      "Track B: Name the missing B loss assumption and refer the comparison to the energy lead."
+    ],
+    "sampleAnswerALabel": "Electrical Engineers sample: ",
+    "sampleAnswerA": "W-12 still lists A revision 2 as issued. B revision 3 stays proposed, since the supplier summary supplies no approval reference. V-2 supports E-4 on A, and I have no matching verification for B. I would enter the missing B evidence against E-4 and submit the gap to the electrical lead. After the designated technical review is accepted, the project coordinator can issue the changed record. Until then I would leave the issued line alone.",
+    "sampleAnswerBLabel": "Wind Energy Engineers sample: ",
+    "sampleAnswerB": "W-12 lists A revision 2 as issued and B revision 3 as proposed. B has no approval reference, so the coordinator has no accepted change to issue. The two net estimates are 24 and 25 GWh/year, a modeled increase of 1 GWh/year for B using the stated resource basis. The absent loss assumption for B limits that comparison. I would send the forecast with the missing assumption to the energy lead for disposition before the issuing role acts."
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Is a wind energy engineer just an electrical engineer in renewables?",
+      "answer": "A role assigned to a turbine's electrical requirements can be electrical engineering inside the wind industry. A role assigned to resource assessment and annual output has a different deliverable. Turbine OEMs also need engineering for the behavior and integration of their products. Developer and advisory jobs may care more about which assumptions can support an investment decision. The DOE career map illustrates several sectors, so the title is a starting point. When you read an ad, look for a noun you could put on a table in a review, such as a verification report, a site energy case or a product validation record."
+    },
+    {
+      "id": "degree",
+      "question": "Which degree keeps both jobs open?",
+      "answer": "A related engineering bachelor's is a sound starting point for electrical design and some OEM wind positions. Resource analysis can draw on atmospheric science, engineering or quantitative modeling, with the actual background shaped by the job. A strong electrical program with a supervised project and a wind resource elective can support exploration of both. If you want to work on analysis methods in research, look for thesis or funded graduate options and verify what the target team requires. If you want regulated engineering work, check the state board's path before relying on a certificate or a program title."
+    },
+    {
+      "id": "pay",
+      "question": "What can two wind engineering offers pay for differently?",
+      "answer": "Electrical roles may quote a salary band tied to the size of the assigned design package. Wind resource roles may quote salary plus a project or company incentive. Read the actual payout conditions, annual hours and travel terms. Compare a role that gives you responsibility for a design revision or sensitivity finding with one where you format drawings or copy model outputs. The former gives you work to bring to a promotion discussion. The band and review criteria establish whether the employer pays for it. In one metro, place base, vesting, payout and nonreimbursed travel on the same annual ledger, and record ownership of the next-level work alongside it."
+    },
+    {
+      "id": "pe",
+      "question": "Does a PE license matter if I work at an equipment maker?",
+      "answer": "A PE matters when your assigned work requires licensed practice or sealing. In California, covered electrical permit or construction documents and final calculations or reports call for the responsible licensee's signature, seal or stamp, and date. A qualifying Texas utility employee can be exempt when working exclusively for the utility or affiliate without final authority or ultimate responsibility for work covered by the statute. An OEM product review has its own delegation. Confirm what you personally are expected to issue or approve."
+    },
+    {
+      "id": "automation",
+      "question": "What can engineering software take over in 2026?",
+      "answer": "AutoCAD Electrical 2026 compiles a Drawing List report from project drawing fields. The SAM wind model calculates energy output from the resource, turbine and loss assumptions supplied to it. Engineers check whether the vendor record is the right revision, whether the scenarios measure the same quantity and whether the forecast can support a decision. A report can reflect its model or drawing set and still be unusable if the inputs belong to a different option."
+    },
+    {
+      "id": "calendar",
+      "question": "What should I ask about working hours and travel?",
+      "answer": "Verify the phase of the project first. Office-based resource analysis can have successive data and review deadlines. Electrical and OEM engineering may include trips to project or validation sites. A research team may spend time refining model evidence between formal reviews. Ask for the sequence of a recent week, the number of trips expected for your specific role and who handles late information before a submission. A travel allowance can cover expenses, but it will not tell you how often you will be away or how the team divides responsibility after the visit."
+    }
+  ],
+  "checklist": {
+    "title": "Choose which kind of unresolved question you want to own",
+    "summary": "Mark the skills you can demonstrate now. Separately mark the conditions you want to investigate. The engineering math and the work calendar are separate decisions.",
+    "skillsHeading": "Skills you can show",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Trace a changed interface",
+        "summary": "Link a requirement to the source revision and its verification record.",
+        "interviewQuestions": [
+          "What evidence may I cite when an equipment model changes?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Explain net annual output",
+        "summary": "Describe the difference between AEP estimates that share a scenario and estimates that use different inputs.",
+        "interviewQuestions": [
+          "May I review and explain the loss assumptions on an assigned case?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Write a review disposition",
+        "summary": "Present one conclusion, the evidence behind it and the unresolved limit in two short paragraphs.",
+        "interviewQuestions": [
+          "Who can return my draft and what would they expect me to change?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions you can test",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Time with design evidence",
+        "summary": "Decide how much of the week you want to spend checking details, incorporating review comments and reconciling document versions.",
+        "interviewQuestions": [
+          "How much work is a submission for review versus a handoff at a project visit?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Project dependency and travel",
+        "summary": "Decide how much replanning you can accept when vendor data or development timelines change.",
+        "interviewQuestions": [
+          "Which months include travel or a deadline for an energy estimate? What happens if the project pauses?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Access to a mentor",
+        "summary": "Check that the job gives you access to original records and someone who reviews your technical reasoning.",
+        "interviewQuestions": [
+          "What artifact would I own by the end of a co-op or first assignment?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which electrical requirements would I own, and can you show how a change made its way from a vendor drawing to a verification report?",
+      "Does this wind hire produce a site energy case, integrate turbine equipment or review fleet performance? Which of those deliverables would I revise first?"
+    ],
+    "crossTrackNote": "If both roles appeal, find a project role where you can follow the energy case through an interface review. Ask how junior engineers rotate between deliverables and who mentors each side.",
+    "offlinePrintHint": "Print a shortlist with one example of work, one missing skill and one condition you need to check against a real week."
+  },
+  "tools": {
+    "title": "Take one next step on your wind shortlist",
+    "summary": "An engineering role within wind can have a stronger electrical or resource emphasis. Use the tool that resolves the decision you still have to make.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Map the activities you want to spend more time doing.",
+        "purposeHint": "Start here when you are still exploring which work to sample.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work style and what you need from your working environment.",
+        "purposeHint": "Use this if the nature of the week, team or work setting is the main decision.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the shortlist",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two occupations",
+        "description": "Choose two occupations and review their public profiles side by side.",
+        "purposeHint": "Open this when you have a new alternative you want to put beside one of these roles.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next actions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career interest worksheet",
+        "description": "Record an interview question and export the evidence you want to see from a target role.",
+        "purposeHint": "Use this just before a conversation with an employer, alumnus or program adviser.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Electrical Engineers",
+        "href": "/en/career/jobs/electrical-engineers"
+      },
+      {
+        "label": "Wind Energy Engineers",
+        "href": "/en/career/jobs/wind-energy-engineers"
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "U.S. definitions and career paths",
+      "links": [
+        {
+          "label": "BLS Electrical and Electronics Engineers",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm",
+          "note": "What They Do, Work Environment, How to Become One and Pay. May 2025 medians are occupation-specific."
+        },
+        {
+          "label": "Electrical Engineers occupational tasks",
+          "href": "https://www.onetonline.org/link/summary/17-2071.00",
+          "note": "O*NET-SOC 17-2071.00, Tasks and Sample of reported job titles."
+        },
+        {
+          "label": "Wind Energy Engineers occupational tasks",
+          "href": "https://www.onetonline.org/link/summary/17-2199.10",
+          "note": "O*NET-SOC 17-2199.10, Tasks and Sample of reported job titles."
+        }
+      ]
+    },
+    {
+      "id": "employee-wages",
+      "title": "U.S. and state employee wage estimates",
+      "links": [
+        {
+          "label": "Electrical Engineers national wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00",
+          "note": "May 2025 OEWS, United States, annual wages, P10/P25/P50/P75/P90. Exact SOC 17-2071."
+        },
+        {
+          "label": "Electrical Engineers wage table, California",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00?st=CA",
+          "note": "May 2025 annual P50, California, $144,040. Exact SOC 17-2071."
+        },
+        {
+          "label": "Electrical Engineers wage table, New York",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00?st=NY",
+          "note": "May 2025 annual P50, New York, $119,010. Exact SOC 17-2071."
+        },
+        {
+          "label": "Engineers, All Other, U.S. (proxy for Wind Energy Engineers)",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.10",
+          "note": "May 2025 OEWS, United States, annual wages, P10/P25/P50/P75/P90. Uses SOC 17-2199 Engineers, All Other."
+        },
+        {
+          "label": "Engineers, All Other, California (proxy for Wind Energy Engineers)",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.10?st=CA",
+          "note": "May 2025 annual P50, California, $130,850. Residual SOC 17-2199."
+        },
+        {
+          "label": "Engineers, All Other, New York (proxy for Wind Energy Engineers)",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.10?st=NY",
+          "note": "May 2025 annual P50, New York, $117,600. Residual SOC 17-2199."
+        }
+      ]
+    },
+    {
+      "id": "original-documents",
+      "title": "Industry documents, training and methods",
+      "links": [
+        {
+          "label": "DOE Wind Career Map",
+          "href": "https://www.energy.gov/cmei/systems/wind-career-map-text-version",
+          "note": "Degreed and vocational tracks; five sectors from development to research."
+        },
+        {
+          "label": "DOE Electrical Engineer career profile",
+          "href": "https://www.energy.gov/cmei/systems/career-map-electrical-engineer",
+          "note": "Job Profile and education requirements. Electrical engineers can work across wind sectors."
+        },
+        {
+          "label": "DOE Resource Scientist career profile",
+          "href": "https://www.energy.gov/cmei/systems/career-map-resource-scientist",
+          "note": "Alternate titles, resource evaluation and project energy prediction."
+        },
+        {
+          "label": "DOE Small Wind Guidebook",
+          "href": "https://www.energy.gov/cmei/systems/windexchange/small-wind-guidebook",
+          "note": "Glossary: gross and net annual energy. Definitions, not an industrial project specification."
+        },
+        {
+          "label": "System Advisor Model: Wind Power",
+          "href": "https://samrepo.nlr.gov/help/wind_power.html",
+          "note": "Wind Power Model Algorithm and Wake Effect Model. Calculation depends on model inputs."
+        },
+        {
+          "label": "GE Vernova: Lead Wind Farm Control Engineer",
+          "href": "https://careers.gevernova.com/lead-wind-farm-control-engineer/job/R5059812",
+          "note": "Greenville, South Carolina; R5059812; Nov. 25, 2026. Role requirements and validation only."
+        },
+        {
+          "label": "Autodesk 2026 release notes",
+          "href": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Electrical-WhatsNew/files/GUID-9FE2D1C0-E1F2-414F-8672-43E001814EBE.htm",
+          "note": "Drawing List report field labels and related report changes."
+        },
+        {
+          "label": "NCEES licensure",
+          "href": "https://ncees.org/licensure/"
+        },
+        {
+          "label": "California Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf",
+          "note": "Professional Engineers Act (2026), printed p. 13 / PDF page 13, § 6735.3(a): responsible-charge identification and signing, sealing and dating rules for covered electrical documents."
+        },
+        {
+          "label": "Texas Engineering Practice Act and rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf",
+          "note": "TBPELS Acts and Rules, effective June 18, 2026, printed/PDF page 13, §§ 1001.057–.059: scope of private-entity, utility-employee and scientist exemptions."
+        },
+        {
+          "label": "ABET accredited program lookup",
+          "href": "https://www.abet.org/accreditation/find-programs/"
+        },
+        {
+          "label": "Federal Student Aid: evaluate aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Cost of attendance, grants, work-study and loan comparisons."
+        },
+        {
+          "label": "May 2025 OEWS tables",
+          "href": "https://www.bls.gov/oes/tables.htm",
+          "note": "May 2025 National and State tables; SOC 17-2071 and 17-2199."
+        },
+        {
+          "label": "May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey coverage and definition of wages, including exclusions."
+        }
+      ]
+    }
+  ]
+}

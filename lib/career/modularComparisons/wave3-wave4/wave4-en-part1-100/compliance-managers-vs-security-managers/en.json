@@ -1,0 +1,604 @@
+{
+  "pairId": "compliance-managers-vs-security-managers",
+  "locale": "en",
+  "title": "Compliance Managers vs. Security Managers: Review a Control or Direct a Security Response?",
+  "shortTitle": "Compliance Managers vs. Security Managers",
+  "description": "Compare compliance management and security management, grouped wages, training and access-control boundaries.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At a simulated federal facility, a visitor record says a PIV-I card was presented, but the validity check and local access decision are blank. A compliance manager may review what the record and policy require and assign an internal follow-up. A security manager may coordinate the people and procedures responsible for an access decision. The blank fields do not tell either manager whether the card was valid, whether the visitor entered or whether a breach occurred.\n\nCompliance managers organize policies, controls and investigations to help an organization meet its ethical and regulatory obligations. Security managers coordinate protective operations, personnel, budgets and incident response. The roles can overlap at a site, but a policy review, an operational decision and an official access authorization may have different owners. The actual organization and its rules determine who can make each decision.\n\nFermatMind ranks the occupational interest vectors as Holland CES for compliance managers and Holland ECI for security managers. O*NET separately publishes CE and EC, respectively. These patterns describe interests, not security credentials or access authority.\n",
+    "roleA": {
+      "badgeTitle": "Compliance manager",
+      "riasecLabel": "Holland CES",
+      "aliases": "Compliance manager, compliance director, regulatory manager",
+      "keywords": "Controls, audit, records, follow-up"
+    },
+    "roleB": {
+      "badgeTitle": "Security manager",
+      "riasecLabel": "Holland ECI",
+      "aliases": "Security manager, security director, security operations manager",
+      "keywords": "Access, security, operations, response"
+    },
+    "interviewBoundaryTitle": "Who decides access?",
+    "interviewBoundaryQuestions": [
+      "Who owns the compliance control and evidence?",
+      "Who is authorized to make security and access decisions?"
+    ],
+    "riasecBoundaryNote": "FermatMind vector rankings and O*NET codes describe interests, not access authority."
+  },
+  "topology": {
+    "title": "One access record, two reviews",
+    "summary": "A simulated record with missing fields moves from an internal control review to the facility security team.",
+    "ariaLabel": "Compliance and security record handoff",
+    "leftZoneTitle": "Compliance manager",
+    "leftSteps": [
+      {
+        "title": "Count",
+        "detail": "Identify records with both fields completed."
+      },
+      {
+        "title": "Question",
+        "detail": "List missing validity and local-policy evidence."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Ask the designated facility team for clarification."
+      }
+    ],
+    "centerZoneTitle": "Shared record",
+    "upperBridge": {
+      "title": "Three records",
+      "line1": "Two show both fields completed.",
+      "line2": "The third leaves two fields blank."
+    },
+    "lowerBridge": {
+      "title": "Limits",
+      "line1": "A blank field does not establish a breach.",
+      "line2": "A presented card does not guarantee access."
+    },
+    "rightZoneTitle": "Security manager",
+    "rightSteps": [
+      {
+        "title": "Receive",
+        "detail": "Review the same paper record."
+      },
+      {
+        "title": "Clarify",
+        "detail": "Identify the relevant local policy and validity record."
+      },
+      {
+        "title": "Escalate",
+        "detail": "Leave access to the authorized relying party."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "Neither occupation is confined to a single industry. A compliance role can concern healthcare, finance, environmental obligations or internal policy; a security role can involve facilities, people, contractors and emergency coordination. Ask which responsibilities are assigned, who can approve changes and what evidence is available to the person doing the job.",
+    "roleAColumn": "Compliance manager",
+    "roleBColumn": "Security manager",
+    "expandButtonLabel": "Show 3 more rows: work cost, preparation and authority",
+    "collapseButtonLabel": "Hide 3 rows: work cost, preparation and authority",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main purpose",
+        "roleA": "Coordinate organizational controls, review and follow-up.",
+        "roleB": "Plan and manage security operations, people and protective resources.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Typical output",
+        "roleA": "A control review, corrective-action tracker or management report.",
+        "roleB": "A security plan, staffing decision, incident record or operational handoff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Policies, audit results, approvals and corrective-action records.",
+        "roleB": "Site procedures, risk assessments, staffing and incident information.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Control registers, audit evidence and NIST SP 800-53A assessment plans can support a documented review when adopted by the organization.",
+        "roleB": "Facility access rosters, PIV-I validation and incident logs support assigned site security decisions; federal CISA guidance is scope-specific.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Leadership, legal, operations, auditors and process owners.",
+        "roleB": "Security staff, facilities, site leadership and authorized partners.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Conflicting requirements, incomplete records and long follow-up cycles.",
+        "roleB": "Shift coverage, urgent incidents, staff coordination and site constraints.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "Industry-specific regulation, audit, investigation and management experience.",
+        "roleB": "Security operations, risk assessment, leadership and role-specific credentials.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A compliance note does not itself grant operational access.",
+        "roleB": "A manager title does not override the designated relying party's authority.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A credential and a missing decision",
+    "summary": "A simulated federal-facility record says a visitor presented a PIV-I card but leaves validity and local access-policy decision fields blank. Two other records show both fields completed.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "The compliance manager prepares a paper control question and sends it to the designated security team. The visitor’s identity, actual card validity, access outcome and local policy are unknown.",
+    "triggerCaveat": "No actual access, contact, investigation, credential check, policy change or disclosure is authorized.",
+    "rows": [
+      {
+        "stage": "Control review",
+        "roleLabel": "Compliance manager",
+        "tone": "roleA",
+        "verifiedFacts": "Two of three paper records show both fields completed.",
+        "openGaps": "The third record lacks validity and policy-decision entries.",
+        "actionAndApproval": "Ask an internal owner for missing evidence without claiming a breach."
+      },
+      {
+        "stage": "Security review",
+        "roleLabel": "Security manager",
+        "tone": "roleB",
+        "verifiedFacts": "The same simulated record shows a card presented but has two blank fields.",
+        "openGaps": "Actual validity, local policy and access outcome are unknown.",
+        "actionAndApproval": "Frame a neutral question; the authorized relying party makes any real access decision."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Check the paper handoff",
+    "recoveryAcceptanceCriteria": "The designated team identifies the applicable local policy and evidence before an authorized decision; the exercise itself neither grants nor denies access.",
+    "defenseLayerNote": "CISA ISC guidance concerns federally occupied facilities and does not make card presentation a guarantee of access."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and state rules",
+    "summary": "Compare broader employee wages and the actual security activity covered by each rule.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $74,300, $102,880, $141,900, $186,300 and $238,270 for Managers, All Other, the broader group O*NET uses for compliance managers. For Facilities Managers, the broader group used for security managers, the points were $64,480, $82,020, $106,660, $138,870 and $176,120. Neither set is a salary distribution limited to the named specialty. The facilities manager group's 75th percentile exceeds the broader manager group's 25th percentile, despite the latter's higher median.\n\nOEWS covers wage and salary employees and excludes self-employed earnings and overtime pay. A security role may involve shift coverage, an on-call schedule or multiple sites; a compliance role can differ in bonus structure, reporting scope and travel. Ask for guaranteed base pay, scheduled hours, benefits, on-call terms, travel reimbursement and paid training. A national median does not establish an entry rate or guarantee a particular offer. OEWS excludes employer benefit costs, shift differentials and nonproduction bonuses; some production bonuses and commissions are included.\n\nFor two same-city offers at comparable levels, calculate guaranteed annual base pay from the stated rate and scheduled hours. List insurance, retirement, paid leave, commuting, travel and required training costs separately; treat overtime and discretionary bonuses as scenarios. Model education, certification fees, borrowing and time to promotion, including a delay. Ask how the employer credits experience, scope and credentials when setting a grade and assessing raises. For example, five paid years at $65,000 less $4,000 net tuition gives $321,000 gross wages less tuition. One unpaid year followed by four paid years at $75,000 less $10,000 tuition gives $290,000 on that limited basis. These invented amounts omit taxes, benefits, living costs, borrowing and wage changes; they are not predicted offers or after-tax income.",
+    "certs": [
+      {
+        "name": "Compliance and ethics certification",
+        "officialScope": "SCCE’s certification selection guide identifies the Certified Compliance & Ethics Professional credential for professionals working primarily with U.S. compliance and ethics laws. Eligibility and examination requirements are set by the certifying body.",
+        "workplaceBoundary": "A private credential is not a universal legal requirement or authority to approve every control.",
+        "verificationTips": "Ask the employer whether the credential is required or preferred and verify current eligibility and costs.",
+        "officialLinks": [
+          {
+            "label": "SCCE CCEP credential",
+            "href": "https://help.corporatecompliance.org/support/solutions/articles/47001285067-which-certification-should-i-get-choosing-the-right-certification"
+          }
+        ]
+      },
+      {
+        "name": "Physical security certification",
+        "officialScope": "ASIS describes its Physical Security Professional credential as covering physical security assessment, design and integration of systems, and implementation of measures.",
+        "workplaceBoundary": "Professional certification is distinct from state licensing and does not grant access authority.",
+        "verificationTips": "Check current examination eligibility with ASIS and the employer’s actual requirements.",
+        "officialLinks": [
+          {
+            "label": "ASIS PSP credential",
+            "href": "https://www.asisonline.org/certification/physical-security-professional/"
+          }
+        ]
+      },
+      {
+        "name": "California and Texas regulated security",
+        "officialScope": "California BSIS describes private patrol operators and qualified managers and a separate proprietary employer arrangement. Texas DPS describes notice and registry conditions for specified internal security departments, and separate rules for regulated security companies.",
+        "workplaceBoundary": "Texas internal registry notice does not authorize a business to provide separately regulated services to third parties; these rules do not cover every person titled security manager.",
+        "verificationTips": "Describe the actual employer, services and role to the relevant state agency.",
+        "officialLinks": [
+          {
+            "label": "California private patrol application",
+            "href": "https://www.bsis.ca.gov/forms_pubs/ppo_app.pdf"
+          },
+          {
+            "label": "California proprietary employer FAQ",
+            "href": "https://www.bsis.ca.gov/consumers/faqs/ppse.shtml"
+          },
+          {
+            "label": "Texas internal security registry",
+            "href": "https://www.dps.texas.gov/section/private-security/private-business-internal-security-registration-requirement"
+          },
+          {
+            "label": "Texas security company questions",
+            "href": "https://www.dps.texas.gov/section/private-security/faq/company-questions"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the role",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Authority",
+        "question": "Who decides access and approves corrective actions?"
+      },
+      {
+        "label": "Training",
+        "question": "Which licenses or paid training apply to the actual service?"
+      },
+      {
+        "label": "Schedule",
+        "question": "How are on-call work, shifts and incident response handled?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper portfolio",
+    "summary": "Use public sources and simulated records; do not contact a facility or change an access system.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Compliance management",
+        "badge": "Controls",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET compliance manager Tasks. Create a paper control register with a simulated issue, owner, evidence field and review question. Cite one task and leave the issue unresolved."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read CISA ISC Facility Access Control Best Practice section 4.3.2. Write a source card distinguishing card presentation, validity and relying-party local policy. Cite the section and state that it addresses federal facilities."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read O*NET compliance manager Tasks. Draft a paper training outline with one simulated recordkeeping issue, an owner, two check questions and an approval role. Do not alter a real policy or credential."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California BSIS private patrol and proprietary-employer materials. Make a paper comparison of regulated business and employer arrangements with two agency questions. Do not decide whether a real employer needs a license."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Security management",
+        "badge": "Security",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET security-manager Tasks. Create a paper role card with three duties, a supervisor and two questions about site-specific authority. Do not make an access decision."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read CISA ISC section 4.3.2. Make a source card listing card presentation, validity and local-policy decision as distinct information; cite the section and do not check a real credential."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read Texas DPS internal-security registry guidance and company questions. Draft a paper responsibility chart distinguishing the specified internal department from a company providing separately regulated services; cite both sources and list two agency questions. Do not determine eligibility."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read O*NET security-manager Tasks. Create a paper incident handoff for a simulated site with a reported issue, two unknowns, a designated reviewer and a policy question. Do not investigate, contact a facility or grant access."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare working contexts",
+    "summary": "In an access-control stream, security staff may coordinate reception, credential checks and escalation according to a facility's rules. A compliance manager may review whether records support the process and whether a documented exception needs follow-up. The federal PIV-I example shows why a credential, its validity and a local authorization decision are separate facts. A record with missing fields calls for verification or follow-up under the organization’s process; it does not by itself establish improper entry or authorize an investigation.\n\nIn an incident-management stream, a security manager may coordinate staff, document what is known and route a concern to authorized people. A compliance manager can check whether records were retained, a policy requirement was followed and a corrective action has an owner. One person may do both in a small organization, but the organization should still identify who approves the response and who verifies the follow-up. Ask how the employer handles sensitive information and preserves original records.\n\nIn a program-governance stream, compliance may maintain a control register, review training completion and report unresolved risks to leadership. Security management may plan staffing, equipment, exercises and budgets. Ask whether the role has authority over people and resources, who accepts risk and how a proposed change is tested before it is considered complete. A manager's title can conceal a wide range of actual decision rights.\n\nA compliance manager may spend a week reviewing evidence, meeting process owners, coordinating training and following up on overdue actions. The cost is often sustained attention to documentation and negotiating priorities with teams that have their own deadlines. Ask whether the role has access to records, a clear escalation route and time to verify that changes work.\n\nA security manager may schedule staff, review site risks, coordinate with facilities, handle incident records and help plan response procedures. Some sites operate around the clock, so the schedule may include shifts, travel or on-call work. Ask how coverage is arranged, what authority the manager has during an event and who approves a policy or system change. The actual duties depend on the site, service and employer.\n\nBoth roles require clear communication under uncertainty. A security incident can have compliance implications, and a compliance finding can reveal an operational gap. An effective handoff states what is known, what remains unverified, who owns the next decision and what information can be shared. It does not turn an incomplete record into a conclusion.\n\nFor compliance, ask for an example of a corrective action that required several teams. How was an owner assigned, what evidence was retained and who decided the action was complete? Ask whether you will investigate root causes and test controls or mainly maintain a status register. Repetitive documentation can build a foundation, but a candidate seeking a management path should ask for a concrete plan for judgment, feedback and progression.\n\nFor security management, ask whether the position covers an in-house team, a licensed contracted service or multiple sites. Which tasks involve staffing, risk assessment, policy, customer communication or emergency coordination? Ask who handles after-hours calls, whether travel and training are paid and which organization or person holds any required license. An employee's title is not a substitute for checking the business's authorization.\n\nA prospective student can compare the costs of a degree, employer-sponsored training and a relevant professional certification. Check the actual hiring requirements and the credential issuer's current conditions before paying. Include income while studying, exam fees, renewal costs and time to qualify; an expensive certificate does not guarantee a managerial role or state license. In a federal information-system setting, NIST’s Risk Management Framework assess step describes evaluating controls, documenting results and addressing deficiencies; organizations choose requirements for their actual systems. In physical security, ASIS’s PSP credential covers assessment, system design/integration and implementation. Neither a framework nor a private credential automatically grants authority or proves a particular site is compliant.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Control evidence",
+        "summary": "Record ownership and missing information.",
+        "interviewQuestions": [
+          "Who approves remediation?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Access review",
+        "summary": "Identify local policy and validity information.",
+        "interviewQuestions": [
+          "Who is the relying party?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Audit follow-up",
+        "summary": "Trace an exception without assuming a breach.",
+        "interviewQuestions": [
+          "How is correction reviewed?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Incident handoff",
+        "summary": "Escalate an unresolved report.",
+        "interviewQuestions": [
+          "Who directs security response?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Deadlines",
+        "summary": "Ask about audit and reporting cycles.",
+        "interviewQuestions": [
+          "Who prioritizes issues?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Shifts",
+        "summary": "Ask about operational coverage.",
+        "interviewQuestions": [
+          "Is on-call time paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Preparation",
+        "summary": "Ask about industry experience.",
+        "interviewQuestions": [
+          "Which credentials are required?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Licensing",
+        "summary": "Ask about regulated services.",
+        "interviewQuestions": [
+          "Who verifies state requirements?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who owns the control and decides access?"
+    ],
+    "crossTrackNote": "A paper record is not a credential check or access decision.",
+    "offlinePrintHint": "Bring these questions to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try an access-record review",
+    "summary": "Spend about five minutes on one track. Read CISA ISC section 4.3.2 and your O*NET tasks.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "CISA Facility Access Control Best Practice",
+        "href": "https://www.cisa.gov/sites/default/files/2025-02/Facility%20Access%20Control%20-%20An%20Interagency%20Security%20Committee%20Best%20Practice-02-20.pdf",
+        "note": "Printed p.8, section 4.3.2."
+      },
+      {
+        "label": "Compliance manager tasks",
+        "href": "https://www.onetonline.org/link/details/11-9199.02",
+        "note": "Track A."
+      },
+      {
+        "label": "Security manager tasks",
+        "href": "https://www.onetonline.org/link/details/11-3013.01",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "In a simulated federal facility's paper exercise, three visitor records are reviewed. One says a visitor presented a PIV-I card but leaves its validity check and the applicable local access-policy decision blank. The other two records show both fields completed. The visitor's identity, card validity, authority, entry outcome, local policy and reason for the blanks are unknown. Morgan Lee approves paper drafts; each writer corrects their own. No actual access, contact, investigation, credential check, policy change or disclosure is authorized.",
+    "taskA": {
+      "title": "Track A · Compliance note",
+      "instruction": "Write Lee a compliance manager paper note citing the CISA passage and one O*NET task. Count records with both fields completed, identify two missing facts and propose an internal paper follow-up. Explain why a blank field does not establish a breach and why card presentation alone does not guarantee access under the cited federal guidance."
+    },
+    "taskB": {
+      "title": "Track B · Security handoff",
+      "instruction": "Write Lee a security manager paper handoff citing the same passage and an O*NET task. Identify two unknowns needed for an authorized future assessment, describe a neutral request for the designated facility team and distinguish the federal relying party's decision from Lee's approval of this draft and your own correction. Do not grant or deny access."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common checks and your chosen track checks.",
+    "rubricItems": [
+      "Common: Address Lee, cite CISA and your O*NET task, identify two unknowns and keep the action on paper.",
+      "Common: Lee approves the draft and its writer corrects it. No actual access, contact, investigation, credential check, policy change or disclosure is authorized.",
+      "Track A: Count two complete records, state that blanks do not establish a breach and that card presentation does not guarantee access.",
+      "Track B: Ask a neutral question and preserve the designated relying party’s access decision."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: Two of three simulated records show both fields complete; blanks do not establish a breach. CISA says card presentation does not guarantee access and the relying party considers validity and local policy. O*NET includes identifying compliance issues. We need the applicable policy and validity record; ask the internal owner on paper. Lee approves this draft; its writer corrects it. No actual access, contact, investigation, credential check, policy change or disclosure is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "To Morgan Lee: The record leaves card validity and local authorization unknown. CISA describes a federal relying party’s decision using validity and local policy; O*NET includes managing organizational security activities. Could the designated team identify the applicable policy and validity record? A paper note does not grant access. Lee approves this draft; its writer corrects it. No actual access, contact, investigation, credential check, policy change or disclosure is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Compliance Managers",
+        "href": "/en/career/jobs/compliance-managers"
+      },
+      {
+        "label": "Security Managers",
+        "href": "/en/career/jobs/security-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which role pays more nationally?",
+      "answer": "The 2025 median for Managers, All Other was $141,900 and for Facilities Managers was $106,660. These broader employee groups are not specialty-only salary surveys."
+    },
+    {
+      "id": "2",
+      "question": "Are those starting salaries?",
+      "answer": "No. National medians include different levels and employers. Ask about the actual grade, guaranteed hours, benefits, on-call terms and training."
+    },
+    {
+      "id": "3",
+      "question": "Does the table include independent consulting income?",
+      "answer": "No. OEWS excludes self-employed earnings. Compare contract revenue after insurance, equipment and other costs separately from an employee offer."
+    },
+    {
+      "id": "4",
+      "question": "How can I compare preparation costs?",
+      "answer": "Compare same-city, same-level offers by guaranteed salary or hourly base, paid hours, benefits, training and variable premiums separately. Convert hourly base using guaranteed weekly hours and paid weeks; do not assume overtime. Ask how an employer grades control ownership, incident responsibility and supervised security experience, and what qualifies for a raise. If a role mainly repeats data entry, ask whether supervised control testing or security planning is available and request a written progression path. A broad percentile is not a promised raise."
+    },
+    {
+      "id": "5",
+      "question": "Can a compliance manager become a security manager?",
+      "answer": "Related policy and investigation experience can help, but the employer and state regulator determine requirements for the actual role and regulated service. A compliance title does not confer a security-company license."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace either role in 2026?",
+      "answer": "AI assistance does not establish that either role will be replaced in 2026. Copilot in Word can summarize an electronic document and answer questions about it when subscription and organization settings allow. A worker could use it on an approved public procedure; this does not establish employer adoption. Verify the source and current conditions, protect sensitive information and keep decisions with authorized people. A generated summary does not authorize access, repairs or configuration changes."
+    },
+    {
+      "id": "7",
+      "question": "Which path fits me?",
+      "answer": "Compare whether you prefer coordinating controls and follow-up or leading protective operations and people. Ask about schedule, decision rights and the type of incidents or programs you would actually manage.\n\nSources: O*NET occupation and wage pages, CISA ISC Facility Access Control Best Practice, California BSIS and Texas DPS private-security guidance."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Occupational, security and state sources",
+      "links": [
+        {
+          "label": "Compliance manager tasks",
+          "href": "https://www.onetonline.org/link/details/11-9199.02"
+        },
+        {
+          "label": "Security manager tasks",
+          "href": "https://www.onetonline.org/link/details/11-3013.01"
+        },
+        {
+          "label": "Broad manager wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.02"
+        },
+        {
+          "label": "Broad facilities manager wages",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.01"
+        },
+        {
+          "label": "BLS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "CISA facility access guidance",
+          "href": "https://www.cisa.gov/sites/default/files/2025-02/Facility%20Access%20Control%20-%20An%20Interagency%20Security%20Committee%20Best%20Practice-02-20.pdf"
+        },
+        {
+          "label": "California private patrol application",
+          "href": "https://www.bsis.ca.gov/forms_pubs/ppo_app.pdf"
+        },
+        {
+          "label": "California proprietary employer FAQ",
+          "href": "https://www.bsis.ca.gov/consumers/faqs/ppse.shtml"
+        },
+        {
+          "label": "Texas internal security registry",
+          "href": "https://www.dps.texas.gov/section/private-security/private-business-internal-security-registration-requirement"
+        },
+        {
+          "label": "Texas security company questions",
+          "href": "https://www.dps.texas.gov/section/private-security/faq/company-questions"
+        },
+        {
+          "label": "NIST RMF Assess step",
+          "href": "https://csrc.nist.gov/Projects/risk-management/about-rmf/assess-step"
+        },
+        {
+          "label": "SCCE CCEP credential",
+          "href": "https://help.corporatecompliance.org/support/solutions/articles/47001285067-which-certification-should-i-get-choosing-the-right-certification"
+        },
+        {
+          "label": "ASIS PSP credential",
+          "href": "https://www.asisonline.org/certification/physical-security-professional/"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

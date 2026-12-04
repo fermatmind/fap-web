@@ -1,0 +1,581 @@
+{
+  "pairId": "education-teachers-postsecondary-vs-instructional-coordinators",
+  "locale": "zh-TW",
+  "title": "大專校院教育領域教師 vs 課程與教學統籌人員：本班可沿用評量表，跨班改版能進審議嗎",
+  "shortTitle": "大專校院教育領域教師 vs 課程與教學統籌人員",
+  "description": "以一張大專課程盤點表比較教師的本班評閱與教學統籌的跨班規格，附公開課程規劃與聘用證據。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "第八版課程盤點已有本班可用的 R2 評量表，新提案 R3 卻只收兩班回覆，第三班還未回。大專教師核本班作品及回饋。教學統籌做課程地圖、跨班落差和審議所需證據。",
+    "roleA": {
+      "badgeTitle": "大專校院教育領域教師",
+      "riasecLabel": "何倫 SIC",
+      "aliases": "大專教育學教師、教育領域講師",
+      "keywords": "教案、評閱、課程與研究"
+    },
+    "roleB": {
+      "badgeTitle": "課程與教學統籌人員",
+      "riasecLabel": "何倫 SEI",
+      "aliases": "教學發展、課程規劃人員",
+      "keywords": "跨班對照、課程地圖、課程審議"
+    },
+    "interviewBoundaryTitle": "看你要照一門課評證，或為多班把標準對齊",
+    "interviewBoundaryQuestions": [
+      "自己是否希望長期教課、評閱及研究？",
+      "跨班準則由誰設計、依什麼資料送課程審議？"
+    ],
+    "riasecBoundaryNote": "何倫前三，大專教育教師為社會、研究、事務，獨立 SI；課程與教學統籌為社會、企業、研究，簡碼 SEI。興趣接近，跨領域協調和授課的工時各要問。"
+  },
+  "topology": {
+    "title": "把本班評量和跨班新規格放在同次審閱",
+    "summary": "教師可以核本班哪些作業有對應現行規則。教學統籌把新一輪目標與他班情境比對。文件共用但課綱、評分和正式採用仍各有權責。",
+    "ariaLabel": "左為一門課的作品與評量，右為跨班的準則及協作。",
+    "leftZoneTitle": "教師核這門課的證據",
+    "leftSteps": [
+      {
+        "title": "看課綱和當期評量",
+        "detail": "確認作業、評量表、學習成果和校內責任。向同班說明如何看作業。"
+      },
+      {
+        "title": "記對得上的作品",
+        "detail": "將評閱及回饋列在同版。新準則有草案時留草稿與適用範圍，不倒回更改既有課程。"
+      },
+      {
+        "title": "交課程審閱證明",
+        "detail": "寫使用版本和需再確認的欄，正式成績及課程異動依校內規定。"
+      }
+    ],
+    "centerZoneTitle": "版本和適用班別是兩軌都要留的書面",
+    "upperBridge": {
+      "title": "教學側",
+      "line1": "本班、評量、作業",
+      "line2": "交回目前可用版"
+    },
+    "lowerBridge": {
+      "title": "跨班側",
+      "line1": "對照表、回饋、審議",
+      "line2": "保留新規格的待證"
+    },
+    "rightZoneTitle": "課程統籌看不同班的適用",
+    "rightSteps": [
+      {
+        "title": "列橫向課程地圖",
+        "detail": "描述進路、核心能力和各班課程，找哪課已有每一種成果或有何空缺。"
+      },
+      {
+        "title": "彙整回饋與缺件",
+        "detail": "把各班回覆或未回先入表，新案無回覆先交待補及適用範圍。不要把沉默寫成同意。"
+      },
+      {
+        "title": "交共識、疑義與主管",
+        "detail": "擬定會議材料、註記仍須核定的情況，按單位內規移交有權的課程主管或委員會。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列比較本班評閱與課程統籌",
+    "summary": "預設五列可看交付、證據、工具、權限及協作。展開 2 列看入行與真實工時。",
+    "roleAColumn": "大專校院教育領域教師",
+    "roleBColumn": "課程與教學統籌人員",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合入行與工作代價",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "日常交付物",
+        "roleA": "交課綱、教案、評量、作業回饋及教學成果，也按聘任承擔研究與學術服務。",
+        "roleB": "交課程地圖、職能對照、版本、師資或分班回饋與課程審議備忘。",
+        "defaultVisible": true
+      },
+      {
+        "id": "proof",
+        "dimension": "什麼算有證據",
+        "roleA": "用本班現行課綱與評量、當次作業及收件情形。共用草稿可作比較，不能推本班已採行。",
+        "roleB": "核各班或系所實際回覆、會議結論及實作材料。誰沒有提供回覆以待件標，後續拿批准才寫有效期。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "工作工具",
+        "roleA": "課程平台、評量規準、備課文檔及作業清冊。要可以回查一次評閱採哪版。",
+        "roleB": "課程地圖、試算表、校級課程管理資料及教師培力紀錄。使用平台內頁需實際授權，作品用公版說明。",
+        "defaultVisible": true
+      },
+      {
+        "id": "limits",
+        "dimension": "誰准用及簽署",
+        "roleA": "負責課堂活動及評量。課綱、正式成績及跨班共用規則的改動按校內決議與權責。",
+        "roleB": "提議共同準則、協助教師培力和統合資料。正式課程、評量及公告按學校程序決定。",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "通常交給誰",
+        "roleA": "與同課教師、教務、系所及助教溝通。課程期中或期末先管本班作業與回饋。",
+        "roleB": "與各班教師、教發中心、系所及校內課程權責人協作。處理學校資料有教學決策的回覆。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行與作品",
+        "roleA": "專科以上教師的資格、教師等級與聘任先查法規及學校甄聘。作品可展示課程設計、學術研究與服務。",
+        "roleB": "臺大教發中心公開規劃師樣本有教師專業發展、課程開發及專案協調。類似聘用可用跨班對照與課程方案說明能力。",
+        "defaultVisible": false
+      },
+      {
+        "id": "pressure",
+        "dimension": "工時與工作代價",
+        "roleA": "授課之外有備課、評閱、晤談、研究與學校會議。考核、超鐘點與減授時數問書面。",
+        "roleB": "學期前有徵詢、工作坊與課程審閱，期末有成果彙整和報告。短聘專案常需考核或重新招募。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "第八版跨班盤點留住現有版本與待回",
+    "summary": "同次只有內部盤點，兩軌各自整理可證材料和有權人。",
+    "triggerLabel": "第八版課程盤點：",
+    "triggerBody": "本班現行 R2，可對現有作業；T6 附加作品未收。R3 為跨班草案，甲、乙班已送意見，丙班未回。",
+    "triggerCaveat": "A 課程召集人核、課務承辦依核可登；B 教發主管核、課程文管依核可登。正式成績異動、採用 R3 與公告均未准。",
+    "rows": [
+      {
+        "stage": "本班保留 R2",
+        "roleLabel": "大專校院教育領域教師",
+        "tone": "roleA",
+        "verifiedFacts": "R2 仍現行，依本班材料整理內部評閱。",
+        "openGaps": "T6 未收，請本班作業對口補。",
+        "actionAndApproval": "課程召集人核內件，課務承辦依核可登錄。"
+      },
+      {
+        "stage": "跨班註記 R3 回覆",
+        "roleLabel": "課程與教學統籌人員",
+        "tone": "roleB",
+        "verifiedFacts": "甲、乙班已送意見，R3 仍草案。",
+        "openGaps": "丙班尚未回，由丙班課務對口補。",
+        "actionAndApproval": "教發主管核內件，課程文管依核可登錄。"
+      },
+      {
+        "stage": "存本輪與日後的範圍",
+        "roleLabel": "課程管理",
+        "tone": "roleA",
+        "verifiedFacts": "第八版僅內部盤點。",
+        "openGaps": "未准改成績、採用 R3 或公告。",
+        "actionAndApproval": "留可追溯呈報，補件後另核。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "部門能回查版本和缺哪一班",
+    "recoveryAcceptanceCriteria": "接手者應辨認本班評量表、跨班回覆、目前准用版本及課程核定。依原件可回查每一筆意見。",
+    "defenseLayerNote": "匿名紙卡沒有真實成績、班級或學生資料。"
+  },
+  "payAndCerts": {
+    "title": "大專教師及課程統籌先辨聘用身分",
+    "summary": "編制專任教師、約聘或兼任教學、教發中心規劃師及專案助理依各自聘約或法規。用原雇主資料核年薪可比條件。",
+    "salaryHeading": "勞動部教育業不含大專等各級學校",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本的教育業明確排除小學以上各級公私立學校。表 17 的範圍是學前教育、教育輔助及其他教育業。表 3 與表 17 都沒有這兩個校內職名的可比平均，不能以補教平均推大專聘用，或將相鄰寬組相減當作同城薪差。雲科大教學卓越中心 115 年 7 月 24 日截止的專案助理歷史公告，列學士月薪新臺幣 35,192 元，只適用該案。符合《教師待遇條例》的專任教師依職等、聘約及核敘薪級計本薪、加給和獎金。\n\n教職可問是否編制專任、起敘薪級、學術研究加給及超授鐘點。教學統籌看固定本薪、專案年終、課程跨班支援、培力活動及續聘；專案職也要核補助期與聘書。\n\n依同縣市、職級和聘任型態以書面保底年額除以全年約定工時，另外列計畫款及條件獎金。備課、評閱、參與課程會議、學期統整與晚間教師培訓納入有效工時。",
+    "certs": [
+      {
+        "name": "教師的任用與待遇",
+        "officialScope": "《教育人員任用條例》列各教師職級。講師可循研究院所碩士或同等學歷且成績優良的途徑；另有大學或獨立學院畢業後任助教協助教學或研究四年以上，或從事相關研究、職業或職務六年以上的途徑，均須成績優良並有專門著作。助理教授可循博士或同等學歷、成績優良且有專門著作的途徑，也有碩士加相關年資、任講師或特定臨床年資等途徑，均另核成績及專門著作。大學教師聘任由教師評審委員會審議。",
+        "workplaceBoundary": "在編制內且依法具資格的專任教師按《教師待遇條例》適用。一般授課、課程支援及方案承辦各看職務。",
+        "verificationTips": "面談核聘任、擬授課及考核要求，簽前讀書面薪級與職等。",
+        "officialLinks": [
+          {
+            "label": "教育人員任用條例",
+            "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=FL009439",
+            "note": "第 14、16、16-1、26 條，依教師職級核學歷、年資、著作及聘任程序。"
+          },
+          {
+            "label": "大學法",
+            "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=FL008606",
+            "note": "第 19、20 條，教師聘任程序與教師評審委員會審議。"
+          },
+          {
+            "label": "教師待遇條例",
+            "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL001446",
+            "note": "第 3 至第 6 條，待遇、適用範圍及按月支給。"
+          }
+        ]
+      },
+      {
+        "name": "課程地圖與教發規劃師",
+        "officialScope": "教育部 UCAN 公開說明有職涯進路、核心能力及課程地圖；臺大原雇主公告示範教發的教師支持及課程發展。",
+        "workplaceBoundary": "課程規劃可含提案、資料對照及教師培力。正式審議與聘任由校內有權單位，工作坊或系統權限看聘用。",
+        "verificationTips": "帶一張匿名跨班對照圖，問雇主哪個角色核版本、哪個校內單位審議。",
+        "officialLinks": [
+          {
+            "label": "教育部 UCAN 教學規劃公開說明",
+            "href": "https://ucan.moe.edu.tw/application/application_2_2_1.aspx",
+            "note": "讀職涯進路、核心能力、課程地圖說明；教師應用工具另需登入。"
+          },
+          {
+            "label": "臺灣大學教發中心規劃師公告",
+            "href": "https://www.dlc.ntu.edu.tw/2026/09/11/%E2%97%8F%E3%80%90%E4%BA%BA%E6%89%8D%E6%8B%9B%E5%8B%9F%E3%80%91%E6%95%99%E5%8B%99%E8%99%95%E6%95%99%E7%99%BC%E4%B8%AD%E5%BF%83%E8%AA%A0%E5%BE%B5-%E6%95%99%E5%AD%B8%E7%99%BC%E5%B1%95%E8%A6%8F%E5%8A%83/",
+            "note": "115 年 9 月 11 日歷史原雇主樣本，教師培力及課程開發。"
+          },
+          {
+            "label": "雲科大教學卓越中心專案助理公告",
+            "href": "https://webapp.yuntech.edu.tw/YunTechSSO/IdssBulletin/Detail?formId=0000000002317783",
+            "note": "115 年 7 月 24 日截止的歷史專案助理公告，學士月薪新臺幣 35,192 元。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談核三道實際責任",
+    "interviewChecklistQuestions": [
+      {
+        "label": "評量",
+        "question": "本班的準則或成績是誰核？"
+      },
+      {
+        "label": "課程",
+        "question": "跨班共識和正式採用由何單位決定？"
+      },
+      {
+        "label": "待遇",
+        "question": "備課、學期末及教師培力怎樣計時？"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜第八版課程盤點表",
+    "summary": "選教師或課程統籌一軌，留一段內部文字，不用查個人資料。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開職責與課程文件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "教育部 UCAN 教學規劃公開說明",
+        "href": "https://ucan.moe.edu.tw/application/application_2_2_1.aspx",
+        "note": "讀職涯進路、核心能力、課程地圖說明；教師應用工具另需登入。"
+      },
+      {
+        "label": "臺灣大學教發中心規劃師公告",
+        "href": "https://www.dlc.ntu.edu.tw/2026/09/11/%E2%97%8F%E3%80%90%E4%BA%BA%E6%89%8D%E6%8B%9B%E5%8B%9F%E3%80%91%E6%95%99%E5%8B%99%E8%99%95%E6%95%99%E7%99%BC%E4%B8%AD%E5%BF%83%E8%AA%A0%E5%BE%B5-%E6%95%99%E5%AD%B8%E7%99%BC%E5%B1%95%E8%A6%8F%E5%8A%83/",
+        "note": "115 年 9 月 11 日歷史原雇主樣本，教師培力及課程開發。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "共用｜第八版只供內部課程盤點，正式成績異動、採用 R3 及公告均未准。\n\nA 軌｜本班 R2 評量表現行，可依已有作品作內部評閱。T6 附加作品未收，問本班作業對口。課程召集人先核，課務承辦依核可登錄。\n\nB 軌｜R3 是跨班草案，甲、乙班已送意見，丙班未回，問丙班課務對口。教發主管先核，課程文管依核可登錄。",
+    "taskA": {
+      "title": "A 軌｜留本班評量關鍵",
+      "instruction": "寫現行表、待件原件及本輪分工。"
+    },
+    "taskB": {
+      "title": "B 軌｜留跨班審閱備註",
+      "instruction": "寫草案回覆範圍、找誰補及本輪分工。"
+    },
+    "rubricTitle": "每軌四格",
+    "rubricHeading": "共用的批准兩格",
+    "rubricPassRule": "選一路，兩個共用加本軌二條都寫。",
+    "rubricItems": [
+      "共用：第八版僅內部盤點，正式成績異動、採用 R3 與公告均未准。",
+      "共用：本軌具名主管先核，指定責任人依核可登錄。",
+      "A軌：依 R2 作為本班現行評量表，僅內部評閱。",
+      "A軌：T6 附加作品未收，請本班作業對口補。",
+      "B軌：R3 仍草案，甲、乙班已送意見。",
+      "B軌：丙班尚未回，請丙班課務對口補。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "第八版的本班欄先以 R2 作為現行評量表，現有作品放進內部評閱。T6 附加作品還沒收到，請本班作業對口補，不代填。課程召集人核內件，課務承辦照核可登錄，並保留本班已有的評量準則。這輪只有盤點，正式成績異動、採用 R3 和公告均未獲准。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "第八版把 R3 留在跨班草案欄，已收到甲、乙班的意見，仍未收到丙班回覆。請丙班課務對口補，先保留各班原件狀態。教發主管核內件，課程文管按核可登錄，留下跨班對照供下一輪查。本輪只作內部盤點，正式成績異動、採用 R3 和公告都未准。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週另做一門課與簡版跨班圖",
+    "summary": "公開 UCAN 不需登入即可看架構，教發公告可看實際工作。用題外兩門新課及新版證據做練習。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "大專校院教育領域教師",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "依 UCAN 公開說明，紙本填進路、核心能力與課程。離線設「教案設計」和「學習回饋」各一項能力，列預期成品。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用《教育人員任用條例》和《教師待遇條例》的聘任與工作背景，另建學期授課、評閱、研究及服務四格，不讀真實薪資。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "將自訂學習成果和老師回饋比對，分現行版與新增一個待討論的評量欄，留一筆缺件給同學。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交一頁有課程目標、成果、準則與待補的案例，回看能否由公開課程地圖說清楚目標。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "課程與教學統籌人員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀臺大教發規劃師公告的課程開發與教師培力。離線設「助教增能」和「共評會議」兩種工作，列對象及交件方。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用 UCAN 公開的進路、能力及課程圖，畫兩門課和一項共通能力，口頭回覆、正式審閱及決定分欄。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀臺大課程委員會設置要點的校、院、系審議分工。離線設三個部門，給一個已回覆及一個目標不同的例子，請同學排紙面審閱。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交課程圖、兩版回饋及待審欄，請同學根據身份和原件圈出不確定的使用範圍。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "先挑你願意對哪類工作反覆給回饋",
+    "summary": "拿評閱或跨班資料練習，面談查工作主責與可見原件。",
+    "skillsHeading": "可說明的能力",
+    "skillsOptions": [
+      {
+        "id": "rubric",
+        "track": "roleA",
+        "label": "用準則評閱",
+        "summary": "分當期、作品及未收作業。",
+        "interviewQuestions": [
+          "課程教師是否能提評量改動？"
+        ]
+      },
+      {
+        "id": "scope",
+        "track": "roleA",
+        "label": "安排教學與研究",
+        "summary": "整理授課、研究及系務工時。",
+        "interviewQuestions": [
+          "授課以外的服務怎麼算？"
+        ]
+      },
+      {
+        "id": "cross",
+        "track": "roleB",
+        "label": "能做跨班課程圖",
+        "summary": "附各班責任與回覆。",
+        "interviewQuestions": [
+          "每學期哪些課程需一起更新？"
+        ]
+      },
+      {
+        "id": "route",
+        "track": "roleB",
+        "label": "追課程核可與回議",
+        "summary": "留版本與會議範圍。",
+        "interviewQuestions": [
+          "要我主持、提出做法還是只整理材料？"
+        ]
+      }
+    ],
+    "conditionsHeading": "想談的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "semester",
+        "track": "roleA",
+        "label": "能配合學期集中改作業",
+        "summary": "了解期末和教學研究責任。",
+        "interviewQuestions": [
+          "課程評閱常與研究會議撞期嗎？"
+        ]
+      },
+      {
+        "id": "plan",
+        "track": "roleB",
+        "label": "可應付跨班時間",
+        "summary": "配合各教師與會議的時程。",
+        "interviewQuestions": [
+          "多班都未回，誰安排審議優先序？"
+        ]
+      },
+      {
+        "id": "hire",
+        "track": "roleB",
+        "label": "確認聘期與教發支援",
+        "summary": "問學期、專案或長期用人。",
+        "interviewQuestions": [
+          "評核及續聘有哪些書面標準？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請教職或教發單位回放一件修課程的例子，查可以看原件、提義與追核可嗎？"
+    ],
+    "crossTrackNote": "授課和課程統籌各需要能力證據，先問職缺要你在哪個決定上負責。",
+    "offlinePrintHint": "圈一個課程準則、一種待件和一個年度工時問題。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "探索教學及課程統籌興趣",
+        "description": "先分授課、評閱與跨班協調。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核日常工作偏好",
+        "description": "看看學期、規劃與團隊協作。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "繼續比較學校職務",
+        "description": "找更多教學、行政與教育研究。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "記下一個教學流程問題",
+        "description": "把評量和核可交件的問題留到面談。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "大專校院教育領域教師職業檔案",
+        "href": "/zh-TW/career/jobs/education-teachers-postsecondary"
+      },
+      {
+        "label": "課程與教學統籌人員職業檔案",
+        "href": "/zh-TW/career/jobs/instructional-coordinators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "same",
+      "question": "教發規劃師都要評學生作業嗎？",
+      "answer": "一般教發與課程統籌重跨課程、教師支持及課程對照。按聘任才可能兼授課。正式課程及評量各依校內權責。"
+    },
+    {
+      "id": "pay",
+      "question": "教職和教發中心的薪資如何比？",
+      "answer": "問本薪、固定加給、保證期、超鐘點及方案獎金。定級及調薪問年資、授課研究、課程編排及大型方案責任。拿最近一次改課程核能否查原件、提議及看到批准，辨只整表或轉寄。同縣市、職級及聘別比保底與有效工時。"
+    },
+    {
+      "id": "legal",
+      "question": "教發職要有大專教師證嗎？",
+      "answer": "教發規劃屬行政工作，應徵條件依實際聘缺。職缺若另有正式教師聘任，先查講師或助理教授等職級資格，經教師評審委員會審議後，再依校方程序聘任。跨班協調或參與評量工作仍按職務權限。"
+    },
+    {
+      "id": "psdn",
+      "question": "表 17 能看教發中心或教師行情嗎？",
+      "answer": "教育業調查排除小學以上各級公私校。大專教職與校內教發統籌的待遇從聘任和原雇主公告查。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能代核跨班課程嗎？",
+      "answer": "可整理公開課程欄位、教師同意使用的書面回饋及版本差異。正式採用、成績異動與公開資料由校方權責人決定。"
+    },
+    {
+      "id": "proof",
+      "question": "兩班都已回覆，R3 可以直接用嗎？",
+      "answer": "回覆是已收到意見，還要查適用版本、其他班級與有權單位的同意。未回覆保留，不代填。"
+    },
+    {
+      "id": "work",
+      "question": "要自己登入 UCAN 後台做作品嗎？",
+      "answer": "公開說明即可看核心能力及課程地圖的一般概念。作品用自訂案例、對照表與回覆欄，實際校內工具另依權限。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "a",
+      "title": "A 軌職務與試做原證",
+      "links": [
+        {
+          "label": "教育人員任用條例",
+          "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=FL009439",
+          "note": "第 14、16、16-1、26 條，依教師職級核學歷、年資、著作及聘任程序。"
+        },
+        {
+          "label": "大學法",
+          "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=FL008606",
+          "note": "第 19、20 條，教師聘任程序與教師評審委員會審議。"
+        },
+        {
+          "label": "教師待遇條例",
+          "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL001446",
+          "note": "第 3 至第 6 條，待遇、適用範圍及按月支給。"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "title": "B 軌職務與試做原證",
+      "links": [
+        {
+          "label": "教育部 UCAN 教學規劃公開說明",
+          "href": "https://ucan.moe.edu.tw/application/application_2_2_1.aspx",
+          "note": "讀職涯進路、核心能力、課程地圖說明；教師應用工具另需登入。"
+        },
+        {
+          "label": "臺灣大學教發中心規劃師公告",
+          "href": "https://www.dlc.ntu.edu.tw/2026/09/11/%E2%97%8F%E3%80%90%E4%BA%BA%E6%89%8D%E6%8B%9B%E5%8B%9F%E3%80%91%E6%95%99%E5%8B%99%E8%99%95%E6%95%99%E7%99%BC%E4%B8%AD%E5%BF%83%E8%AA%A0%E5%BE%B5-%E6%95%99%E5%AD%B8%E7%99%BC%E5%B1%95%E8%A6%8F%E5%8A%83/",
+          "note": "115 年 9 月 11 日歷史原雇主樣本，教師培力及課程開發。"
+        },
+        {
+          "label": "雲科大教學卓越中心專案助理公告",
+          "href": "https://webapp.yuntech.edu.tw/YunTechSSO/IdssBulletin/Detail?formId=0000000002317783",
+          "note": "115 年 7 月 24 日截止的歷史專案助理公告，學士月薪新臺幣 35,192 元。"
+        },
+        {
+          "label": "國立臺灣大學課程委員會設置要點",
+          "href": "https://www.aca.ntu.edu.tw/WebUPD/aca/CDRules/%E8%AA%B2%E7%A8%8B%E5%A7%94%E5%93%A1%E6%9C%83%E8%A8%AD%E7%BD%AE%E8%A6%81%E9%BB%9E.pdf#page=1",
+          "note": "實體第 1 頁，校、院、系課程審議分工的單校例。"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "職類與行業薪資",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查合訂本",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "合訂本 PDF 12 調查範圍與 PDF 160–163 教育業表 17。"
+        }
+      ]
+    }
+  ]
+}

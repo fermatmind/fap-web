@@ -1,0 +1,582 @@
+{
+  "pairId": "customer-service-representatives-vs-postal-service-clerks",
+  "locale": "en",
+  "title": "Customer Service Representatives vs. Postal Service Clerks: Resolve Service Issues or Work the Postal Counter?",
+  "shortTitle": "Customer Service Representatives vs. Postal Service Clerks",
+  "description": "Compare US customer service and postal clerk duties, pay, preparation and counter decisions.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A customer asks how to mail a battery across the United States. A customer service representative might listen, locate the appropriate public information and refer the question to a trained postal worker. A postal service clerk may need to identify the kind of battery, whether it is with its intended equipment and which current postal conditions apply. The question alone does not establish that a particular package is acceptable.\n\nBoth jobs involve the public, accurate records and difficult conversations. The practical difference is the work being completed. Customer service representatives work across industries and may explain an account, resolve a billing issue or route a complaint. Postal service clerks work in postal operations: they may weigh parcels, calculate postage, sell products, check mail and help customers understand mailing procedures. A clerk's day can also include sorting and moving mail away from the public counter.\n\nThe FermatMind occupational interest vectors put Conventional, Enterprising and Social first for customer service (Holland CES), and Conventional, Realistic and Enterprising first for postal clerks (Holland CRE). O*NET separately publishes CR as the postal clerk’s short code; the three-letter ordering is derived from the six scores. Interest patterns are prompts for exploration, not evidence of skill, a hiring threshold or a promise that a person will enjoy a particular employer's job.",
+    "roleA": {
+      "badgeTitle": "Customer service representative",
+      "riasecLabel": "Holland CES",
+      "aliases": "Customer service agent, customer care representative",
+      "keywords": "Inquiry, case record, policy, referral"
+    },
+    "roleB": {
+      "badgeTitle": "Postal service clerk",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Postal clerk, window clerk",
+      "keywords": "Postage, counter, parcel, mailing conditions"
+    },
+    "interviewBoundaryTitle": "What is being decided?",
+    "interviewBoundaryQuestions": [
+      "Who can resolve or refer the account issue?",
+      "Who checks the current mailing requirements?"
+    ],
+    "riasecBoundaryNote": "The three-letter ordering uses six occupational scores; O*NET separately publishes the postal short code CR. Interests are not credentials."
+  },
+  "topology": {
+    "title": "A question reaches the counter",
+    "summary": "A customer response and a postal condition check have different handoffs.",
+    "ariaLabel": "Customer service and postal counter paths",
+    "leftZoneTitle": "Customer service",
+    "leftSteps": [
+      {
+        "title": "Listen",
+        "detail": "Identify the customer question."
+      },
+      {
+        "title": "Clarify",
+        "detail": "Ask about the battery arrangement."
+      },
+      {
+        "title": "Refer",
+        "detail": "Prepare a question for a trained clerk."
+      }
+    ],
+    "centerZoneTitle": "USPS source",
+    "upperBridge": {
+      "title": "Exhibit 9D",
+      "line1": "Two specified rows list 8 cells or 2 batteries.",
+      "line2": "The footnote says either, not both."
+    },
+    "lowerBridge": {
+      "title": "simulated counts",
+      "line1": "Two batteries meet the assumed numerical limit.",
+      "line2": "Three exceed it; other conditions remain unknown."
+    },
+    "rightZoneTitle": "Postal clerk",
+    "rightSteps": [
+      {
+        "title": "Identify",
+        "detail": "Separate installed from packed with equipment."
+      },
+      {
+        "title": "Compare",
+        "detail": "Check the table’s one numerical limit."
+      },
+      {
+        "title": "Review",
+        "detail": "Ask about all other mailing conditions."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the working day",
+    "summary": "A general service case and a postal counter transaction overlap in communication.",
+    "roleAColumn": "Customer service",
+    "roleBColumn": "Postal clerk",
+    "expandButtonLabel": "Show 3 more rows: real work cost, entry and boundary",
+    "collapseButtonLabel": "Hide 3 rows: real work cost, entry and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main output",
+        "roleA": "An answer, case record, authorized adjustment or referral.",
+        "roleB": "A postal counter transaction, postage calculation or mail-handling record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Working question",
+        "roleA": "What is the customer’s issue and which policy applies?",
+        "roleB": "What service, weight, destination and current mailing conditions apply?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Case history, product policy and permissions.",
+        "roleB": "Package facts, postal instructions, destination and transaction information.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Phone, case system, knowledge base and messaging.",
+        "roleB": "Scale, postal forms, labels, transaction system and instructions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Customers, service leads and specialists.",
+        "roleB": "Postal customers, clerks, supervisors and mail-handling staff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Real work cost",
+        "roleA": "Queue pressure, difficult conversations and case documentation.",
+        "roleB": "Standing, parcel handling, transaction accuracy and changing mailing rules.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Entry",
+        "roleA": "Employer-specific service training and supervision.",
+        "roleB": "Postal employer hiring, assessment and paid job training vary.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A referral is not approval to mail an item.",
+        "roleB": "One numerical condition alone does not establish mailability.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two rows of a postal exhibit",
+    "summary": "USPS Packaging Instruction 9D’s domestic lithium-battery exhibit lists 8 cells or 2 batteries for lithium-ion batteries installed in or packed with their intended equipment, under its specified conditions. The footnote says either 8 cells or 2 batteries, not both, when that limit applies.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "In a simulated comparison, package A has two installed lithium-ion batteries and package B has three lithium-ion batteries packed with equipment. Assuming this table limit applies, A meets the two-battery numerical limit and B exceeds it. Other conditions, packaging, markings and current authorization are unknown.",
+    "triggerCaveat": "This is a paper comparison, not a mailing or safety decision.",
+    "rows": [
+      {
+        "stage": "Service",
+        "roleLabel": "Customer service representative",
+        "tone": "roleA",
+        "verifiedFacts": "The cited exhibit has installed and packed-with-equipment rows.",
+        "openGaps": "Actual package condition and applicable conditions are unknown.",
+        "actionAndApproval": "Ask for clarification and refer on paper without promising acceptance."
+      },
+      {
+        "stage": "Postal counter",
+        "roleLabel": "Postal service clerk",
+        "tone": "roleB",
+        "verifiedFacts": "Under the stated assumption, two meets and three exceeds the two-battery limit.",
+        "openGaps": "Packaging, markings and other requirements are not established.",
+        "actionAndApproval": "Identify questions for a trained reviewer; do not accept or reject a real item."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Check more than a count",
+    "recoveryAcceptanceCriteria": "Both notes separate the table comparison from actual mailability.",
+    "defenseLayerNote": "No real contact, handling, labeling, purchase or shipment is authorized."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry and role-specific rules",
+    "summary": "Compare national employee wage rates with actual hours and activity-specific obligations.",
+    "salaryHeading": "May 2025 employee wages",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $31,750, $36,870, $44,770, $51,780 and $63,590 for customer service representatives. The corresponding postal service clerk figures were $42,600, $56,740, $62,130, $70,890 and $75,030. The national medians differ by $17,360, but both distributions cover many employers, workers and circumstances. These are annualized wage rates, generally converting hourly rates using a 2,080-hour year; they do not guarantee year-round work or actual annual income. A percentile is not a promised starting wage or a rung on a guaranteed pay ladder. The customer-service 90th percentile of $63,590 exceeds the postal-clerk median of $62,130, so the distributions overlap; this does not predict an individual offer.\n\nOEWS measures employee wages, not self-employed earnings; employer benefits and overtime premiums are excluded. BLS reports customer-service pay as an hourly wage and describes full-time and part-time schedules. USPS wage policy defines a basic annual, daily or hourly rate under the applicable salary schedule for covered employees; eligible employees may receive night differential or overtime under the applicable rules. Neither structure describes every employer or contractor. Compare written base, paid hours, benefit eligibility and variable premiums in the specific offer.\n\nFor similar-level offers in the same city, multiply the guaranteed hourly base by guaranteed paid hours and weeks, or compare written annual salaries; list overtime, shift premiums, benefits and costs separately. As an invented one-year example, $20 per hour for 30 hours across 48 paid weeks gives $28,800 before tax; $23 for 40 hours across 48 weeks gives $44,160. For five years, suppose Route A earns $30,000 per year immediately and pays no training cost, yielding $150,000 gross. Route B has an unpaid first year with $10,000 net training cost funded by $4,000 cash and a $6,000 zero-interest loan, then earns $36,000 in each of four years and repays $1,500 principal each year. Cash through year five is $144,000 minus $4,000 out of pocket minus $6,000 repaid, or $134,000. The loan-funded tuition is not subtracted again. These simulated illustrations omit taxes, living costs, interest and benefits; verify real offers and paid start dates.",
+    "certs": [
+      {
+        "name": "Postal hiring",
+        "officialScope": "BLS describes a written examination and on-the-job training for postal service workers; hiring details vary by employer and position.",
+        "workplaceBoundary": "A paper exercise is not a hiring assessment or mailing authorization.",
+        "verificationTips": "Check the actual vacancy, schedule and conditions.",
+        "officialLinks": [
+          {
+            "label": "BLS postal workers",
+            "href": "https://www.bls.gov/ooh/office-and-administrative-support/postal-service-workers.htm"
+          }
+        ]
+      },
+      {
+        "name": "California and New York insurance activities",
+        "officialScope": "California discusses licensing for agents and brokers selling residential homeowners insurance. New York describes licensing for acting as an insurance producer in an agency opinion.",
+        "workplaceBoundary": "These are activity-specific examples, not universal licenses for customer service or postal clerks.",
+        "verificationTips": "Check current state rules and the exact duties.",
+        "officialLinks": [
+          {
+            "label": "California insurance agents",
+            "href": "https://www.insurance.ca.gov/01-consumers/105-type/findagtbrk.cfm"
+          },
+          {
+            "label": "New York producer opinion",
+            "href": "https://www.dfs.ny.gov/insurance/ogco2005/rg050819.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask the employer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Service",
+        "question": "Which issues can a new hire resolve?"
+      },
+      {
+        "label": "Postal",
+        "question": "How are unfamiliar mailing questions checked?"
+      },
+      {
+        "label": "Pay",
+        "question": "Which hours, benefits and training are guaranteed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore service and postal counter work",
+    "summary": "Use public sources and invented records; no real mailing or customer contact.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Customer service representative",
+        "badge": "Service",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's customer service tasks. Build a nine-cell table connecting three tasks to an input, output and authority limit. Use invented customer information. Public source: https://www.onetonline.org/link/details/43-4051.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draft a late-order case note with five fields: question, source, action, owner and follow-up. Add one unresolved point and write a two-sentence customer update without promising a refund. Public source: https://www.onetonline.org/link/details/43-4051.00"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read USPS Instruction 9D. Create a simulated two-branch referral diagram distinguishing known and unknown battery arrangement, with two questions for a trained postal clerk. Label the diagram as a learning aid, not a mailing decision. Public source: https://pe.usps.com/text/pub52/pub52apxc_032.htm"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read CFPB’s company complaint process. Prepare a simulated case-response checklist with the reported issue, action taken, response owner and planned follow-up; distinguish the consumer-finance context from general customer service. Do not submit or access a complaint. Public source: https://www.consumerfinance.gov/compliance/consumer-complaint-program/company-process/"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Postal service clerk",
+        "badge": "Postal",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET postal clerk tasks. Make a nine-cell table connecting three counter or sorting tasks to an input, an output and an accuracy check. Use invented transactions. Public source: https://www.onetonline.org/link/details/43-5051.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read USPS Instruction 9D. Create a four-column practice comparison: equipment arrangement, device condition, information missing and source section to consult. Explicitly state that no row determines mailability. Public source: https://pe.usps.com/text/pub52/pub52apxc_032.htm"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a simulated counter handoff for a domestic battery inquiry. Record three known or unknown fields, two further questions and the person who would review the paper note; do not handle or mail a parcel. Public source: https://pe.usps.com/text/pub52/pub52apxc_032.htm"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read USPS PS Form 3849 Redelivery Notice FAQ. Make a three-row paper reference card distinguishing attempted item information, why it was not left, and possible delivery options; mark actual eligibility unknown. Do not access a tracking number, contact a customer or schedule redelivery. Public source: https://faq.usps.com/articles/FAQ/PS-Form-3849-Redelivery-Notice"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the working shift",
+    "summary": "In a general service position, an agent may start with a question about a late order, incorrect charge or account change. They identify the issue, consult a current policy and check information available under their employer's permissions. The result may be an answer, an authorized adjustment, a documented case or a referral to someone with greater authority. A useful note explains the customer's concern, evidence consulted, action taken and next owner. It should distinguish what was resolved from what still needs a decision.\n\nA postal clerk may meet a customer at a service window, weigh an item, consider destination and service selection, calculate the relevant amount and record the transaction. O*NET also lists checking postage and condition, sorting mail, selling products and balancing transactions. Tasks differ by workplace and assignment; the occupational description includes clerks working for USPS contractors. A customer-facing title does not imply that every shift is spent talking at a window.\n\nIn both roles, the pace can change quickly. A long line or queue makes it tempting to answer before checking the relevant source. Accuracy has a visible cost when a representative must pause to clarify an account, or a clerk must verify a package's characteristics before selecting a rule. Neither worker should treat a previous answer as proof that today's facts or current policy are identical.\n\nCustomer service employers may use telephone or contact-center systems, messaging, knowledge bases and customer relationship management software. O*NET lists Salesforce among CRM examples. A representative may move between a case record, a product policy and a supervisor's guidance during one interaction. Tools vary by employer and industry; access to a system does not grant unlimited authority to alter an account, issue a refund or promise an outcome.\n\nPostal clerks work with scales, postage and transaction systems, labels, forms and mail-handling equipment. Weight, destination and service selection have to be recorded accurately; the amount paid may depend on conditions not known until a trained worker checks the shipment. Counter interaction can be combined with sorting, loading or moving items. Ask the specific employer about standing, lifting, shift times, weekend coverage and the training provided for unusual or restricted items.\n\nThe emotional cost differs as well. General service work may involve a monitored contact queue, dissatisfied customers and targets for speed or quality. Postal counter work combines customer service with physical handling, cash or payment accuracy, and detailed mailing rules. In either setting, ask how workers escalate a question they cannot safely answer, whether coaching includes time to learn, and what happens when a customer's request falls outside the worker's authority.\n\nPostal jobs follow the employer's hiring process. BLS says applicants for postal service worker jobs must pass a written examination and that new workers generally receive on-the-job training. A job that requires driving also has a driver's-license condition. Verify the current vacancy, assessment, physical demands and employment status with the relevant employer; do not pay an unrelated site for a supposed guaranteed postal job.\n\nCustomer service is a broad occupation. A representative answering general product questions does not become an insurance producer merely by working at a phone or a counter. Duties that involve selling or negotiating insurance can bring a different regulatory framework. In California, the Department of Insurance says agents and brokers selling residential homeowners insurance need the specified property and casualty or personal lines license. In New York, the Department of Financial Services explains licensing for acting as an insurance producer. These are activity-specific examples, not a claim that all customer service representatives or postal clerks need an insurance license.\n\nAsk the employer which tasks the position actually includes and consult the relevant authority about the exact facts. Rules and exceptions can change; a job title is not enough to determine the license. Postal employment requirements, a state driving license for a driving assignment and insurance-producer authorization address different activities and should not be treated as interchangeable credentials.\n\nFor customer service, ask which issues staff can resolve directly, what information they can access and how exceptions are escalated. How are calls, messages or cases assigned? Is onboarding paid, and how are speed, accuracy and customer outcomes balanced? If the role involves insurance, ask which duties require licensing and who provides training for them.\n\nFor postal clerks, ask whether the position is a USPS job or contractor role, what the actual schedule and guaranteed hours are, and how much work involves the service window, sorting and lifting. How are unfamiliar mailing questions checked? What training and supervision are provided before handling restricted-item inquiries or balancing transactions?\n\nFor either role, compare the written offer rather than relying on a national median. Ask about regular versus variable hours, benefits eligibility, shift differentials, commuting cost, paid training and opportunities to move into specialized work. A higher hourly rate is only one part of the annual and longer-term comparison.\n\nImagine the first hour of a service shift. The representative receives a question, identifies the customer's requested outcome and checks the appropriate policy. If a billing record appears inconsistent, they may document the discrepancy and contact an authorized team instead of guessing at a correction. Later contacts may concern an entirely different product or account. The skill is not simply sounding friendly: it includes reading accurately, asking an efficient question, keeping a usable record and setting expectations without promising what the worker cannot deliver.\n\nA postal counter shift also demands careful communication, but the next physical item can change which details matter. A clerk may weigh a parcel, explain available services, process a transaction and then move to a different customer or mail-handling task. A restricted-item question calls for current instructions and facts about the item, not a memorized answer for every battery or container. If details are incomplete, a useful next step is to explain which facts or source must be checked. A customer may experience that pause as delay, so clear communication is part of the technical work.\n\nConsider the feedback you want from a manager. In a service center, coaching might focus on case quality, clarity, first-contact resolution or escalation. In a postal workplace, a supervisor may also review transaction accuracy, correct handling and the use of current mailing instructions. Ask the employer how performance is measured, which tools are taught during paid training and how a new employee gets help when the answer is uncertain. These questions reveal whether a particular team supports careful work under pressure.\n\nThe two routes can also involve different scheduling and physical tradeoffs. A service vacancy may offer a fixed or variable shift and may be in person, hybrid or remote depending on the employer; remote status should be verified in the written offer. A postal clerk may stand for long periods or handle mail, but actual assignments and accommodations depend on the position and employer. Compare the tasks, hours and support in two real vacancy descriptions before choosing on the basis of a title or wage statistic alone.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who reviews the facts and approves a decision?"
+    ],
+    "crossTrackNote": "A practice note does not authorize a postal transaction.",
+    "offlinePrintHint": "Bring these questions to an employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Clarify",
+        "summary": "Identify a concern and record unknowns.",
+        "interviewQuestions": [
+          "Who reviews a case?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Postal conditions",
+        "summary": "Identify the current relevant postal instruction.",
+        "interviewQuestions": [
+          "Who decides acceptance?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Refer",
+        "summary": "Explain next steps without a promise.",
+        "interviewQuestions": [
+          "Which cases need escalation?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Transactions",
+        "summary": "Track weight, service and payment accurately.",
+        "interviewQuestions": [
+          "How is training supervised?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Queue",
+        "summary": "Ask how speed and accuracy are balanced.",
+        "interviewQuestions": [
+          "How is coaching provided?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Counter work",
+        "summary": "Ask about standing and parcel handling.",
+        "interviewQuestions": [
+          "What are the physical duties?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask about systems and escalation.",
+        "interviewQuestions": [
+          "Is onboarding paid?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Schedule",
+        "summary": "Ask about shifts and employer status.",
+        "interviewQuestions": [
+          "Which hours are guaranteed?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a postal table comparison",
+    "summary": "Choose a track and write Lee a paper note.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "USPS Packaging Instruction 9D",
+        "href": "https://pe.usps.com/text/pub52/pub52apxc_032.htm",
+        "note": "Domestic exhibit: lithium-ion batteries installed or packed with equipment; read its footnotes."
+      },
+      {
+        "label": "Customer service tasks",
+        "href": "https://www.onetonline.org/link/details/43-4051.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Postal clerk tasks",
+        "href": "https://www.onetonline.org/link/details/43-5051.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "USPS exhibit 9D lists 8 cells or 2 batteries for the relevant installed and packed-with-equipment lithium-ion rows; when that limit applies the footnote says either 8 cells or 2 batteries, not both. simulated package A has 2 batteries installed; simulated B has 3 batteries packed with equipment. Assume that limitation applies. Other conditions, packaging, markings and current authorization are unknown. Lee approves a paper draft; the writer corrects it. No real customer contact, handling, purchase, labeling or mailing is authorized.",
+    "taskA": {
+      "title": "Track A · Customer service",
+      "instruction": "Cite the USPS exhibit and an O*NET customer-service task. Identify both source rows and their numerical limit; compare both simulated counts. State two unknowns and why the count alone cannot establish mailability. Write two respectful sentences to an imaginary customer with a clarification and a separate paper referral question for a trained postal clerk. Do not promise acceptance; distinguish approval from correction."
+    },
+    "taskB": {
+      "title": "Track B · Postal clerk",
+      "instruction": "Cite the exhibit and an O*NET postal-clerk task. Identify both source rows and their limit, compare the two simulated counts, explain installed versus packed with equipment, and ask two questions about actual conditions. State two unknowns and why the count does not establish overall mailability. Distinguish paper approval from correction and make no mailing decision."
+    },
+    "rubricTitle": "Review your note",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common checks and all checks for the chosen track.",
+    "rubricItems": [
+      "Common: Address Lee, cite USPS and the role task, identify both rows and the 8-cells-or-2-batteries limit, report that 2 meets and 3 exceeds the assumed battery limit, name two unknowns and avoid a mailability decision.",
+      "Common: Lee approves paper drafts and the writer corrects them; no real customer contact, handling, purchase, labeling or mailing is authorized.",
+      "Track A: Give two respectful customer-facing sentences with a clarification and a separate paper referral question; promise no acceptance.",
+      "Track B: Distinguish installed from packed with equipment and ask two questions about conditions."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Lee, USPS exhibit 9D lists 8 cells or 2 batteries for both installed and packed-with-equipment lithium-ion rows; O*NET lists responding to inquiries. Under the stated assumption, A’s 2 batteries meet the numerical limit and B’s 3 exceed it. Packaging and markings are unknown, so the count cannot establish mailability. “Thank you for your question. Are the batteries installed in or packed with their equipment?” On paper, which other conditions should a trained postal clerk check? You approve this paper draft; I correct it. No real contact, handling, purchase, labeling or mailing is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Lee, USPS exhibit 9D lists 8 cells or 2 batteries for installed and packed-with-equipment lithium-ion rows; O*NET lists answering mailing questions. Under the assumption, A’s 2 meet and B’s 3 exceed the battery limit. Installed means in the intended equipment; packed with means accompanying it without being installed. What packaging is used, and what markings are present? Those facts are unknown, so the count cannot establish mailability. You approve this paper draft; I correct it. No real contact, handling, purchase, labeling or mailing is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Customer Service Representatives",
+        "href": "/en/career/jobs/customer-service-representatives"
+      },
+      {
+        "label": "Postal Service Clerks",
+        "href": "/en/career/jobs/postal-service-clerks"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which role pays more nationally?",
+      "answer": "May 2025 OEWS employee medians were $44,770 for customer service and $62,130 for postal clerks, a $17,360 difference. The annualized wage rates usually use a 2,080-hour conversion for hourly pay; actual paid hours and offers differ."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting wages?",
+      "answer": "No. Percentiles describe the distribution of employee wage rates, not a guaranteed entry wage. Ask about the actual starting rate, paid training, hours and status."
+    },
+    {
+      "id": "3",
+      "question": "Do the figures include overtime or benefits?",
+      "answer": "OEWS excludes overtime premiums, employer benefits and self-employed income. Compare the actual position, paid hours, shift premiums and benefits rather than treating an annualized rate as guaranteed income."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare pay and progression?",
+      "answer": "Customer service pay may be hourly or salaried with schedules and incentives set by the employer. USPS covered positions use an applicable basic salary schedule; eligible employees may receive overtime or a night differential. Compare similar-level local offers by guaranteed hourly base times paid hours and weeks or written salary; list premiums, benefits, training and commuting costs separately. Ask when service trainees can resolve and document cases and when postal trainees can perform supervised counter transactions and instruction checks; ask how grade and experience affect pay. If an entry role remains limited to repetitive scripts or sorting, ask for a documented path to complete cases or supervised counter transactions and instruction checks; a title alone does not guarantee access to those core tasks."
+    },
+    {
+      "id": "5",
+      "question": "Do both roles require an insurance license?",
+      "answer": "No universal insurance license follows from either job title. California and New York describe requirements for specified insurance-selling or producer activity; verify actual duties and current state rules."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace either job in 2026?",
+      "answer": "In 2026, Salesforce documents Service Replies for Email: an agent selects a recommended knowledge article, reviews a generated reply and can edit it. A service worker could use a draft as a starting point, but must verify current USPS instructions, the relevant facts and account permissions. A generated reply does not decide whether a parcel may be mailed, authorize postal handling or predict either occupation’s disappearance."
+    },
+    {
+      "id": "7",
+      "question": "Does the battery count decide mailability?",
+      "answer": "No. The exhibit is conditional, and chemistry, packaging, equipment arrangement, markings and current requirements matter. A trained postal worker must review the actual item and current rules."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "sources",
+      "title": "Occupational, postal and state sources",
+      "links": [
+        {
+          "label": "Customer service tasks",
+          "href": "https://www.onetonline.org/link/details/43-4051.00"
+        },
+        {
+          "label": "Postal clerk tasks",
+          "href": "https://www.onetonline.org/link/details/43-5051.00"
+        },
+        {
+          "label": "USPS Packaging Instruction 9D",
+          "href": "https://pe.usps.com/text/pub52/pub52apxc_032.htm"
+        },
+        {
+          "label": "BLS postal workers",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/postal-service-workers.htm"
+        },
+        {
+          "label": "California insurance agents",
+          "href": "https://www.insurance.ca.gov/01-consumers/105-type/findagtbrk.cfm"
+        },
+        {
+          "label": "New York insurance producer opinion",
+          "href": "https://www.dfs.ny.gov/insurance/ogco2005/rg050819.htm"
+        },
+        {
+          "label": "Customer service wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4051.00"
+        },
+        {
+          "label": "Postal clerk wages",
+          "href": "https://www.onetonline.org/link/localwages/43-5051.00"
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS customer service pay",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm"
+        },
+        {
+          "label": "USPS wage policy",
+          "href": "https://about.usps.com/manuals/elm/html/elmc4_010.htm"
+        },
+        {
+          "label": "USPS premiums",
+          "href": "https://about.usps.com/manuals/elm/html/elmc4_015.htm"
+        },
+        {
+          "label": "CFPB company complaint process",
+          "href": "https://www.consumerfinance.gov/compliance/consumer-complaint-program/company-process/"
+        },
+        {
+          "label": "USPS redelivery notice",
+          "href": "https://faq.usps.com/articles/FAQ/PS-Form-3849-Redelivery-Notice"
+        },
+        {
+          "label": "Salesforce Service Replies for Email",
+          "href": "https://help.salesforce.com/s/articleView?id=reply_recs_service_replies_email_intro.htm&language=en_US&type=5"
+        }
+      ]
+    }
+  ]
+}

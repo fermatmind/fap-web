@@ -1,0 +1,654 @@
+{
+  "pairId": "cargo-and-freight-agents-vs-transportation-storage-and-distribution-managers",
+  "locale": "zh-TW",
+  "title": "貨運承攬與運輸文件人員 vs 運輸倉儲與配送主管：截單前差兩箱，你要核文件還是重排車次？",
+  "description": "從提單與裝箱單的差異，到棧板、車次和班表，對比臺灣貨運承攬與運輸倉儲配送主管、待遇及入行。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "貨運承攬與運輸文件人員守的是每票貨從訂艙、單證、截單到異常回覆能按來源查回；運輸倉儲與配送主管守的是車、人、庫位、月台與服務承諾能按容量執行。若你喜歡用兩份單據找出一筆差異、追原始資料，就先看文件端。若你更想重排到車時段、盤人力、平衡準時與成本，再看營運端。臺灣海空運、倉庫、車隊與電商配送的任用可不同，應問真正的場域與權責。",
+    "roleA": {
+      "badgeTitle": "貨運承攬與運輸文件人員",
+      "riasecLabel": "何倫 CER",
+      "aliases": "國際運送承攬人員、貨運文件人員",
+      "keywords": "訂艙、提單、截單"
+    },
+    "roleB": {
+      "badgeTitle": "運輸倉儲與配送主管",
+      "riasecLabel": "何倫 ECR",
+      "aliases": "物流營運主管、配送管理主管",
+      "keywords": "月台、人車配置、交付績效"
+    },
+    "interviewBoundaryTitle": "沿著貨物走一遍，問誰做核決",
+    "interviewBoundaryQuestions": [
+      "遇裝箱單和提單草稿不一致時，何時要停送，誰向貨主問正本及核修改？",
+      "知道車容不足時，誰有權加車、調整到貨承諾及通知客戶？"
+    ],
+    "riasecBoundaryNote": "費馬現行何倫向量前三碼為 CER、ECR，獨立簡碼為 CE、EC。兩軌都見事務型、企業型及實作型，但應以自己喜歡核細節或跨人力、成本與時限做決定來區分。"
+  },
+  "topology": {
+    "title": "從一票單證到一班能開的車",
+    "summary": "文件端提供狀態、版本、截單與仍待確認的欄位。營運端把多票貨放進人力、車輛和倉儲條件，再交可追蹤的出車與通知。",
+    "ariaLabel": "運輸單證、出車及倉儲交接",
+    "leftZoneTitle": "貨運承攬與運輸文件人員",
+    "leftSteps": [
+      {
+        "title": "確認訂艙及原始單據",
+        "detail": "先核貨主指示、裝箱單、提單草稿及承運時點，注意外部截單時間與內部作業截止不同。對品項、箱數、重量或收貨條件的差異用原件查證。"
+      },
+      {
+        "title": "把差異留在可回查的版本",
+        "detail": "將訂艙、單據、承運回覆和申報資料按版次留存。若單據數與實收不合，標明未知並聯絡有權提供來源的人，禁止自行猜測改值。"
+      },
+      {
+        "title": "將核可資訊交報關及營運端",
+        "detail": "按雇主權責交已核內容。承攬可以協調運送與單證，報關依授權，海關按其流程放行；提醒倉儲與車隊截止時間和待核條件。"
+      }
+    ],
+    "centerZoneTitle": "當班資料與決策",
+    "upperBridge": {
+      "title": "同一票貨的原始狀態",
+      "line1": "承攬交單證版次與誰已核，營運用它安排出車及現場收貨。",
+      "line2": "文書追的箱數和倉庫用的棧板容量分開。"
+    },
+    "lowerBridge": {
+      "title": "改派通知清楚留痕",
+      "line1": "營運提出替代班次與服務變更，文件端補承運回覆與截止。",
+      "line2": "有權核准的人分別確認，授權人員才執行及告知。"
+    },
+    "rightZoneTitle": "運輸倉儲與配送主管",
+    "rightSteps": [
+      {
+        "title": "先盤可用車、人與空間",
+        "detail": "把訂單承諾按班別、到貨窗口、月台、車輛及人力整理。運輸管理系統與倉儲管理系統可提供排程與庫位，仍要對照現場可用資源。"
+      },
+      {
+        "title": "把超容量寫成可判的例外",
+        "detail": "車位、棧板和箱數不可相加。需要延期、加班或外包時，提出剩餘容量、成本和通知窗口，列只在得到核准後能採的安排。"
+      },
+      {
+        "title": "追出車及實際到貨",
+        "detail": "以準時到貨率、缺件、滯留與例外原因驗收。保留原承諾、實績、承辦與通知時點，交接時先說明尚未改派的貨。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "工作現場怎麼分",
+    "summary": "文件工作以每票貨、每個截點和單據版本分組。營運工作以班次、場域及整體績效整合，兩側都得對照雇主角色及權限。",
+    "roleAColumn": "貨運承攬與運輸文件人員",
+    "roleBColumn": "運輸倉儲與配送主管",
+    "expandButtonLabel": "展開 3 項",
+    "collapseButtonLabel": "收合進階對照",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "核心交付",
+        "roleA": "訂艙紀錄、已核單據、截單資訊、例外差異及承運回覆。交給貨主、報關窗口、船公司或其他同事的內容各有授權。",
+        "roleB": "班表、出車與裝載配置、月台或庫位安排、延遲及改派處置，另外追交付、成本及安全。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "依什麼做決定",
+        "roleA": "比貨主指示、提單草稿、裝箱單、進倉或交運紀錄。遇箱數差異詢問有權提供資料的人，先留例外。",
+        "roleB": "看車容、人力、月台、路線、倉庫和承諾時段。資源滿了用下一班或其他路線建議，不超越核准權限。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "一線工具",
+        "roleA": "承攬作業系統、訂艙平台、文件版次表、電子郵件和截止看板。緊盯資料來源、日期及客戶同意。",
+        "roleB": "運輸管理系統、倉儲管理系統、班表和即時配送看板。掌握位置、車人搭配與各處的作業上限。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "工作代價",
+        "roleA": "遇海外時差、連假前結關及承運人改班，回覆可能急且需輪值。資料差一欄就要重確認，費用或到貨預期也會受牽動。",
+        "roleB": "旺季貨量變動和車人缺口會拉動班表、倉儲與客訴，主管可能須到場或待命。除了排班，要對人力、成本、安全和服務結果負責。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "績效如何核驗",
+        "roleA": "核文件錯件率、異常回覆、改單原因與能否追到原始版本。單日處理量高不能代替品質。",
+        "roleB": "核準時交付、損件、積壓、人力及運輸成本；先明確分母、計算期間和可採案例。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "招募條件",
+        "roleA": "可看海運、空運、進出口或貨運調度，核英文、文件理解和單位用語。業者資格與個人任用分看。",
+        "roleB": "看有無管理配送、庫位、班別、營運流程及協商外包的經驗。若另兼駕駛、堆高機等作業，核各該資格。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "跨職轉換",
+        "roleA": "承攬經驗可帶進運輸規劃，需具人力估算、成本、月台排程與實際帶班證據。",
+        "roleB": "物流主管若改做單證，補運輸型態的文件、承運時點、海關責任與依約回覆。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "面談去看真實樣貌",
+        "roleA": "問誰和客戶確認原始資料、誰核修改。若每天主要只轉信，也要知道有沒有逐票改善與訓練。",
+        "roleB": "問可否看一份去識別的運輸績效與一次改派，知道是否需對跨班組調度及客戶承諾負責。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "一批貨兩個缺口",
+    "summary": "某批表顯示箱數不同，同一個班次又發現車輛可載棧板小於需求。先把單證疑點與現場運能分成兩張紙面交接，讓承辦知道先補哪一格。",
+    "triggerLabel": "發現差異：",
+    "triggerBody": "出車前同時收到裝箱單與提單草稿，營運端的車容表只有兩車。同一工作日需要留兩邊的截止與未知。",
+    "triggerCaveat": "文件數和棧板數用途不同，數量不能互換。運能不足不能用未確認的加車假裝已處置，單證差異應留待查。",
+    "rows": [
+      {
+        "stage": "文件先核版",
+        "roleLabel": "貨運承攬與運輸文件人員",
+        "tone": "roleA",
+        "verifiedFacts": "裝箱單和提單草稿有不同箱數，版次以及截單未改。",
+        "openGaps": "實際貨量、草稿寫錯或裝箱內容更新尚未確定。",
+        "actionAndApproval": "文件主管核查詢範圍，授權文件承辦向貨主取得核可資料，等核實再改。"
+      },
+      {
+        "stage": "車次先核運能",
+        "roleLabel": "運輸倉儲與配送主管",
+        "tone": "roleB",
+        "verifiedFacts": "兩部車可用容量不足，需求按棧板計。",
+        "openGaps": "下一班時間、是否有其他車及客戶可接受條件未知。",
+        "actionAndApproval": "營運主管核例外卡與通知範圍，由授權的調度與客服按新安排通知。"
+      },
+      {
+        "stage": "保留兩種待查狀態",
+        "roleLabel": "貨運承攬與運輸文件人員",
+        "tone": "roleA",
+        "verifiedFacts": "兩側可先送已知狀態，不需要連動改兩份原資料。",
+        "openGaps": "補正何時回覆，以及第二班能否確認出車須持續追。",
+        "actionAndApproval": "把待查看到哪個證據和負責人寫明，第二班拿同版的原值核對。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "下一班怎麼驗收",
+    "recoveryAcceptanceCriteria": "差異卡可查到雙原值、箱數與截點；車次卡有需求、容量與剩貨，再確認有權人同意的改派及通知。",
+    "defenseLayerNote": "文件主管核卡與對外詢問範圍，營運主管核車次和變更通知。授權承辦才執行；海關放行依海關權責。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資與任用條件",
+    "summary": "先確認是海空運、國內車隊、倉儲或電商配送，才比較底薪、輪班、績效和是否需現場值班。",
+    "salaryHeading": "薪資數字與實際聘書",
+    "salaryBody": "勞動部 114 年職類別薪資調查月薪取 114 年 7 月底在職、年薪取 113 年全年均在職，均限全時受僱；不含政府機關、小學以上公私立學校、兼職與自營。表 3 運輸事務人員 20,887 人、月均 48,324 元、年均 77.0 萬元；中階主管（經理）268,963 人、98,774 元、162.5 萬元。表 10 運輸及倉儲業同兩職群依序是 20,702 人、48,257 元、77.0 萬元及 8,171 人、95,355 元、157.6 萬元；汽車貨運業則是 3,454 人、36,427 元、47.4 萬元及 1,050 人、78,728 元、110.4 萬元。人數均指七月底，前者含調度與航務，後者涵蓋不同管理責任；表 10 的倉儲、海運、航空或運輸輔助各有子欄，沒有兩個固定職名的同口徑可比薪資。\n\n問承攬屬哪個運種，正式職級依文件難度、可核修改範圍、語言、客戶及年資如何調整。把本薪、輪班、加班、津貼、獎金及件數或業績績效分開；主管待遇另看管幾個班次和月台、有無人事與成本決策權、哪些績效與損耗會影響獎金。海關提供部分二十四小時服務，不能推論每家雇主都排夜班。\n\n用同一城市和期間把保證底薪及月數、確定的班別津貼、待命與實際出勤逐件列出，再估每月工時和必要跨點通勤。若只轉單、排班或綁定單量獎，向主管核實可決定的事和實際驗收方式。有條件的績效、臨時改班或未保證出勤另算，不以表 3 與表 10 相減當薪差。",
+    "certs": [
+      {
+        "name": "承攬業者許可及文件職務",
+        "officialScope": "海運承攬運送業管理規則、航空貨運承攬管理及海關管理承攬業辦法各有適用對象及義務。",
+        "workplaceBoundary": "承攬公司資格及申報責任依受委任及業務內容決定；文書人員按雇主流程核對、協調，不能以職名代替報關或海關核可。如實際職務為專責報關人員，另核專門考試、海關登記與報關證。",
+        "verificationTips": "核任職運種、實際授權與雇主資格；問誰可修正及傳送核可文件。",
+        "officialLinks": [
+          {
+            "label": "《海運承攬運送業管理規則》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0070034",
+            "note": "業者許可及提單／收貨憑證；現行條號見法規。"
+          },
+          {
+            "label": "航空貨運承攬業管理規則資料",
+            "href": "https://www.caa.gov.tw/article.aspx?a=4174&lang=1",
+            "note": "民航局公告與附件，業者領域限定。"
+          },
+          {
+            "label": "《海關管理承攬業辦法》",
+            "href": "https://law-out.mof.gov.tw/LawContent.aspx?id=GL009915&kw=",
+            "note": "海關業者管理、文件正確與運輸交接，如實處理。"
+          },
+          {
+            "label": "關務署進口報關應備文件",
+            "href": "https://web.customs.gov.tw/singlehtml/1207?cntId=cus1_93300_1207",
+            "note": "發票、提單及正確欄位，依法由具權限者報關。"
+          },
+          {
+            "label": "《報關業設置管理辦法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0350007",
+            "note": "115-02-23 修正，第 12 條委任，第 16、17 條專責報關人員考試及登記，對象限辦理報關。"
+          }
+        ]
+      },
+      {
+        "name": "物流營運管理職務",
+        "officialScope": "iCAP 物流營運主管職能列營運目標、配置資源及人員和績效，供比較工作。",
+        "workplaceBoundary": "主管職名本身不證明能營運任何受規範業務，車隊、倉儲和承攬雇主要分查。另兼特定現場作業按其規定。",
+        "verificationTips": "查有否要求現場能力或特定證照，是否有真正的人力、成本和交期決策權。",
+        "officialLinks": [
+          {
+            "label": "勞動部 iCAP 物流營運主管",
+            "href": "https://icap.wda.gov.tw/File/datum/105044001v4.pdf#page=2",
+            "note": "RLM1324-001v4，PDF 2 T1.4–1.6，績效、資源與期程。"
+          },
+          {
+            "label": "勞動部 iCAP 國際運送承攬主管",
+            "href": "https://icap.wda.gov.tw/File/datum/105030001v4.pdf#page=1",
+            "note": "監督國際貨運規劃之職能指標，用於分工。"
+          },
+          {
+            "label": "勞動部 iCAP 國際運送承攬人員",
+            "href": "https://icap.wda.gov.tw/File/datum/105049001v4.pdf#page=2",
+            "note": "RTM4323-002v4，2025-12-15；文件核對、國際貨運客戶服務與作業。"
+          },
+          {
+            "label": "勞動部 iCAP 倉管主管職能",
+            "href": "https://icap.wda.gov.tw/File/datum/105041001v3.pdf#page=1",
+            "note": "MMP1324-003v3，第 1 頁倉管目的與第 3 頁 T2.2 容量、人力及異常配送。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "待遇與工作面談清單",
+    "interviewChecklistQuestions": [
+      {
+        "label": "職級與調薪",
+        "question": "依年資、文件品質、輪值、跨點或帶班責任怎麼定級？調薪與績效各看什麼？"
+      },
+      {
+        "label": "班別與出勤",
+        "question": "休息日、截單前延時、夜間待命和跨月台支援各怎麼記時與計酬？"
+      },
+      {
+        "label": "實際任務",
+        "question": "需要查來源和解決例外，還是轉單或排班為主？請示範一個核准或改派的例子。"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週桌面作品",
+    "title": "四週做兩種物流作品",
+    "summary": "取公開原件欄位，所有單據與車次使用自編資料。官網不可讀時，A 用箱數、單據版次、承運截點、回覆人四欄，B 用需求、容量、剩餘、核准人四欄。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "貨運承攬與運輸文件人員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀關務署進口應備文件第二點，取發票、提單及裝箱單欄，做三張合成文件來源卡。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀基隆關出口投單第一節及裝箱單段，列訂艙、截收及進倉三個時點，做前後版本對照。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "看臺北關進口通關流程圖，標同一票資料交報關、倉庫及承運的時點及權限。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "依基隆關發票與進倉文件段增加供核原件及補件欄，交紙面差異與文件提供紀錄。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "運輸倉儲與配送主管",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀 iCAP 物流營運主管 PDF 第二頁 T1.4、T1.6，做假想站點的目標、服務窗口和人車容量。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "照同原件 T1.5 的風險與資源條件，給三筆假想出車需求作替代方案，分列未核費用。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "看 iCAP 物流營運主管 PDF 第三頁 T2.1 作業程序，核合成班表的月台、人員、權限與異常。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "讀同原件第五頁 T4.1 營運績效及責任，交紙面準時率、延遲原因與承辦決策，附資料日期。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你想把哪一筆例外交完整？",
+    "summary": "做一張可核單據差異或車容不足的交接，面談確認你能否處理、何時可核可及實際工時。",
+    "skillsHeading": "我願意投入的工作",
+    "skillsOptions": [
+      {
+        "id": "docs",
+        "track": "roleA",
+        "label": "想把資料一欄欄核清",
+        "summary": "願意對版次和時間，找證據後才說什麼時候能通過。",
+        "interviewQuestions": [
+          "哪類貨物與文件最容易兩邊不一致？"
+        ]
+      },
+      {
+        "id": "slots",
+        "track": "roleB",
+        "label": "想讓資源排得下",
+        "summary": "願意盤車、人、時窗及現場條件，再衡量例外成本。",
+        "interviewQuestions": [
+          "資源不夠時由誰挪車、加人或延期？"
+        ]
+      },
+      {
+        "id": "signals",
+        "label": "遇未知就交接",
+        "summary": "你會留下原始出處、承辦與再次確認日期。",
+        "interviewQuestions": [
+          "最忙的班，哪個窗口會優先處理逆向訊息？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我會先核對的條件",
+    "conditionsOptions": [
+      {
+        "id": "terms",
+        "track": "roleA",
+        "label": "文件授權及輪班",
+        "summary": "先核海運空運或其他貨運，查工作時區與發送權限。",
+        "interviewQuestions": [
+          "這個缺是查異常、接單還是只代轉？"
+        ]
+      },
+      {
+        "id": "budget",
+        "track": "roleB",
+        "label": "成本與調度",
+        "summary": "主管職責涉及人員及成本，問清自己能決定幾項。",
+        "interviewQuestions": [
+          "有預算、績效分配和改派決策嗎？"
+        ]
+      },
+      {
+        "id": "overtime",
+        "label": "實際給付與支援",
+        "summary": "把環境、底薪、績效和待命分開核對。",
+        "interviewQuestions": [
+          "旺季多出的時數可否核工時或補休？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "遇裝箱單和提單草稿不一致時，何時要停送，誰向貨主問正本及核修改？",
+      "知道車容不足時，誰有權加車、調整到貨承諾及通知客戶？"
+    ],
+    "crossTrackNote": "運輸文件與營運可在同公司合作。即使同時看到貨量，都要先分單據、班次及放行責任。",
+    "offlinePrintHint": "列出雇主或主管的回覆、人員安排、工時假設及只能由別人核准的事。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘：兩箱有差，三個棧板沒車",
+    "summary": "任選一軌。基隆關公開說明可看出口裝箱單及截止，iCAP 物流營運主管原件第二頁可看資源配置，容量數值由題面提供。下列已給完整紙面資料，不用登入。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "基隆關海運出口說明",
+        "href": "https://web.customs.gov.tw/keelung/singlehtml/197?cntId=b0770bff5bc5403d999c82a90bb5221f",
+        "note": "進倉、截止、資料傳回；海關、報關、倉儲分工。"
+      },
+      {
+        "label": "勞動部 iCAP 物流營運主管",
+        "href": "https://icap.wda.gov.tw/File/datum/105044001v4.pdf#page=2",
+        "note": "RLM1324-001v4，PDF 2 T1.4–1.6，績效、資源與期程。"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummary": "十月十日臺灣時間十六時為紙面核對及截單。某票裝箱單十二箱，提單草稿十四箱，兩份原件留存。實際箱數及差異原因未有權責窗口回覆。\n\n同一班紙面需求十八棧板，兩車各可裝八個、七個棧板。替代班次、接收端可用時段尚未核。文件主管核 A 卡與提供範圍，營運主管核 B 卡與通知範圍，由獲授權承辦交。",
+    "taskA": {
+      "title": "A 軌交文件差異",
+      "instruction": "列兩個原值、差額、截單、要等哪個證據及是否發送。"
+    },
+    "taskB": {
+      "title": "B 軌交出車例外",
+      "instruction": "算容量和待排數，說明棧板跟箱數不同，列找誰核時段及誰通知。"
+    },
+    "rubricTitle": "核對交付",
+    "rubricHeading": "共用與各軌檢核",
+    "rubricPassRule": "選一軌作答，通過共用及所選軌的所有評分條件。",
+    "rubricItems": [
+      "共用：留十月十日臺灣十六時及原值，標各自待確認；授權承辦交。",
+      "A軌：十二、十四相差二箱，不先發；等權責窗口核實實際箱數及原因，文件主管核卡和範圍。",
+      "B軌：容量十五、待排三棧板，分開單位與未知；不超載，營運主管核卡和通知範圍。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "十月十日臺灣十六時核對和截單，留裝箱單十二箱、提單草稿十四箱，差兩箱。未知實際箱數和差異原因，先等貨主權責窗口回覆與原始憑據，不先發。文件主管核差異卡和可提供範圍，授權承辦再交，讓後班知道尚未核定。保留單據版次方便複查。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "十月十日臺灣十六時留原表，需求十八棧板，兩車八與七合計十五，三棧板待排。棧板不同於箱數，不能超載。請調度先查下一班與接收時段，尚未確認。營運主管核卡和通知範圍，授權承辦才通知；保留原班計畫。可另提待核的後送安排。"
+  },
+  "tools": {
+    "title": "做完試做後的下一步",
+    "summary": "做完文件差異或容量表後，選更值得多練的交件。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "整理興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "accent",
+        "title": "找你喜歡處理哪種交付",
+        "description": "回想是喜歡校對各種單據、跨人追蹤，還是願意反覆調整資源。",
+        "purposeHint": "取一份可公開的空白情境，再練一次。",
+        "ctaLabel": "開始職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核對工作方式",
+        "meta": "費馬職業測驗 94 題",
+        "tone": "roleB",
+        "title": "核對你習慣的班次和責任",
+        "description": "把截單、待命與跨班協調變成工作偏好，再看實際職缺。目前作答頁與完整興趣報告範例使用簡體中文。",
+        "purposeHint": "帶一張自己的班表偏好去面談。",
+        "ctaLabel": "查看職業測驗入口",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "繼續比較",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "比較附近的運輸工作",
+        "description": "把調度、倉管或報關相關工作一起看，問誰有權調車及誰守單證。",
+        "purposeHint": "從實際職責挑一個要訪談的窗口。",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下求職行動",
+        "meta": "職涯探索工作表",
+        "tone": "neutral",
+        "title": "記下你要談的班別與保障",
+        "description": "把夜間支援、定級、輪班費、管理責任及不固定的績效寫進表。",
+        "purposeHint": "比同一計薪期間和工時。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "貨運承攬與運輸文件人員職業檔案",
+        "href": "/zh-TW/career/jobs/cargo-and-freight-agents"
+      },
+      {
+        "label": "運輸倉儲與配送主管職業檔案",
+        "href": "/zh-TW/career/jobs/transportation-storage-and-distribution-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay-level",
+      "question": "兩個職名在臺灣的薪資是多少？",
+      "answer": "表 3 與表 10 只給運輸事務和中階主管的廣職群，並非這兩職的同口徑薪資。依雇主看保證底薪、輪班、加班、績效和各類津貼。"
+    },
+    {
+      "id": "pay-different",
+      "question": "運輸文件人員和營運主管各依什麼定級？",
+      "answer": "文件端問海空運別、年資認可、可處理的單據與例外批准權；主管端核管理班數、人力、費用、風險與實際管理績效。不同加給與續階條件需要書面核對。"
+    },
+    {
+      "id": "pay-talk",
+      "question": "怎麼分辨真正管營運和只排班或轉單？",
+      "answer": "請用去識別的改派案例解釋誰核容量和成本、誰決定何時通知，並問文件端是否要向權責人確認來源、提出差異或只是系統轉送。"
+    },
+    {
+      "id": "pay-compare",
+      "question": "同城市同聘期如何比兩份薪資？",
+      "answer": "先比一年保障底薪、確定的輪班津貼、加班與月數；再把實際工時、夜間待命及跨點交通列出。績效未保證另算。"
+    },
+    {
+      "id": "job",
+      "question": "文件人員可以決定報關與貨物放行嗎？",
+      "answer": "工作可協助單證校對與傳送，但是否代報依委任及業者規定，正式海關放行由海關。公司內另有文件與車次核准權。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 可否直接改提單或派車？",
+      "answer": "核可工具可用自編資料草擬差異或容量表。文件人員核原始單證，主管核車容、班次、核准與客戶條件，真實客戶資料及未核單據留在允許的環境。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "臺灣運輸法規及工作原件",
+      "links": [
+        {
+          "label": "《海運承攬運送業管理規則》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0070034",
+          "note": "業者許可及提單／收貨憑證；現行條號見法規。"
+        },
+        {
+          "label": "航空貨運承攬業管理規則資料",
+          "href": "https://www.caa.gov.tw/article.aspx?a=4174&lang=1",
+          "note": "民航局公告與附件，業者領域限定。"
+        },
+        {
+          "label": "《海關管理承攬業辦法》",
+          "href": "https://law-out.mof.gov.tw/LawContent.aspx?id=GL009915&kw=",
+          "note": "海關業者管理、文件正確與運輸交接，如實處理。"
+        },
+        {
+          "label": "關務署進口報關應備文件",
+          "href": "https://web.customs.gov.tw/singlehtml/1207?cntId=cus1_93300_1207",
+          "note": "發票、提單及正確欄位，依法由具權限者報關。"
+        },
+        {
+          "label": "基隆關海運出口說明",
+          "href": "https://web.customs.gov.tw/keelung/singlehtml/197?cntId=b0770bff5bc5403d999c82a90bb5221f",
+          "note": "進倉、截止、資料傳回；海關、報關、倉儲分工。"
+        },
+        {
+          "label": "勞動部 iCAP 國際運送承攬人員",
+          "href": "https://icap.wda.gov.tw/File/datum/105049001v4.pdf#page=2",
+          "note": "RTM4323-002v4，2025-12-15；文件核對、國際貨運客戶服務與作業。"
+        },
+        {
+          "label": "勞動部 iCAP 國際運送承攬主管",
+          "href": "https://icap.wda.gov.tw/File/datum/105030001v4.pdf#page=1",
+          "note": "監督國際貨運規劃之職能指標，用於分工。"
+        },
+        {
+          "label": "勞動部 iCAP 物流營運主管",
+          "href": "https://icap.wda.gov.tw/File/datum/105044001v4.pdf#page=2",
+          "note": "RLM1324-001v4，PDF 2 T1.4–1.6，績效、資源與期程。"
+        },
+        {
+          "label": "關務署二十四小時通關作業",
+          "href": "https://web.customs.gov.tw/singlehtml/1207?cntId=cus1_93449_1207",
+          "note": "公開說明海關服務時段，不能推斷所有雇主輪班。"
+        },
+        {
+          "label": "《報關業設置管理辦法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0350007",
+          "note": "115-02-23 修正，第 12 條委任，第 16、17 條專責報關人員考試及登記，對象限辦理報關。"
+        },
+        {
+          "label": "《關稅法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0350001",
+          "note": "第 22 條，報關業許可及人員管理的法源。"
+        },
+        {
+          "label": "勞動部 iCAP 倉管主管職能",
+          "href": "https://icap.wda.gov.tw/File/datum/105041001v3.pdf#page=1",
+          "note": "MMP1324-003v3，第 1 頁倉管目的與第 3 頁 T2.2 容量、人力及異常配送。"
+        },
+        {
+          "label": "台灣就業通冷鏈倉儲運輸經理案例",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/company_desc2.aspx?BRANCH_ID=&EMPLOYER_ID=2408769",
+          "note": "雇主職務原文中工作內容第 4、8–10、12 點載人車、績效、系統及管理；非職務市場薪情。"
+        }
+      ]
+    },
+    {
+      "id": "salary",
+      "title": "工作場域與薪資調查",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查方法",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/",
+          "note": "全時受僱、觀察期間及產業排除。"
+        },
+        {
+          "label": "勞動部調查摘要",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/114summary.pdf#page=6",
+          "note": "PDF 6 調查排除小學以上公私立學校、政府機關、兼職、自營。"
+        },
+        {
+          "label": "勞動部 114 年職類別薪資表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30",
+          "note": "PDF 30 中階主管 268,963／98,774／162.5；PDF 33 運輸事務 20,887／48,324／77.0；ODS 實體 8、175 列。"
+        },
+        {
+          "label": "勞動部 114 年職類別薪資表 10",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=104",
+          "note": "PDF 104–105 中階主管總計及汽車貨運業 8,171／95,355／157.6 和 1,050／78,728／110.4；PDF 106–107 運輸事務 20,702／48,257／77.0 與 3,454／36,427／47.4；ODS 實體第 9、86 列。"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "桌面核對及可讀原件",
+      "links": [
+        {
+          "label": "基隆關海運出口說明",
+          "href": "https://web.customs.gov.tw/keelung/singlehtml/197?cntId=b0770bff5bc5403d999c82a90bb5221f",
+          "note": "進倉、截止、資料傳回；海關、報關、倉儲分工。"
+        },
+        {
+          "label": "勞動部 iCAP 物流營運主管",
+          "href": "https://icap.wda.gov.tw/File/datum/105044001v4.pdf#page=2",
+          "note": "RLM1324-001v4，PDF 2 T1.4–1.6，績效、資源與期程。"
+        },
+        {
+          "label": "關務署進口報關應備文件",
+          "href": "https://web.customs.gov.tw/singlehtml/1207?cntId=cus1_93300_1207",
+          "note": "發票、提單及正確欄位，依法由具權限者報關。"
+        },
+        {
+          "label": "關務署通關報關手冊下冊",
+          "href": "https://web.customs.gov.tw/singlehtml/c52d36ff0f234b0c9a2c9d2c4ae8e3a3?cntId=c2ff685317b3481680e4e1731d3d73e9",
+          "note": "表格、訊息與流程附錄，公開讀表，不操作通關。"
+        },
+        {
+          "label": "臺北關進口貨物通關流程圖",
+          "href": "https://web.customs.gov.tw/taipei/singlehtml/140?cntId=cus2_51154_140",
+          "note": "關務署原站，分為收單、查對、放行等職責，紙面閱讀。"
+        }
+      ]
+    }
+  ]
+}

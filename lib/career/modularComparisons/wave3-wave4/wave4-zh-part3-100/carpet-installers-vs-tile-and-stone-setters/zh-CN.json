@@ -1,0 +1,542 @@
+{
+  "pairId": "carpet-installers-vs-tile-and-stone-setters",
+  "locale": "zh-CN",
+  "title": "地毯安装工 vs 瓷砖和石材铺设工：门一关，地毯与瓷砖交界落在哪条线",
+  "shortTitle": "地毯安装工 vs 瓷砖和石材铺设工",
+  "description": "对比地毯安装工和瓷砖石材铺设工的铺面、纹向、收口、完成面标高与现场工作摩擦。",
+  "regionLabel": "中国大陆",
+  "authorName": "费马测试编辑部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "会议室地毯和走廊瓷砖按同一条闭门线试排。毯面恰好到线，瓷砖越线伸进会议室18毫米。\n\n地毯安装工交纹向、批次拼缝、衬垫和边缘处理；瓷砖和石材铺设工按基层、设计排布和完成面标高交硬质面层。到了门口，两班共同核闭门线与标高，改哪一份图由项目技术和审批角色确认。",
+    "roleA": {
+      "badgeTitle": "地毯安装工",
+      "riasecLabel": "霍兰德 RCA",
+      "aliases": "地毯铺装、地材供应安装或软地面饰面是相关招聘方向",
+      "keywords": "纹向、拼缝、衬垫、收口条、批次"
+    },
+    "roleB": {
+      "badgeTitle": "瓷砖和石材铺设工",
+      "riasecLabel": "霍兰德 RCA",
+      "aliases": "墙地砖铺贴、石材地面和饰面班为相关招聘方向",
+      "keywords": "边砖、试排、标高、板块面层、接缝"
+    },
+    "interviewBoundaryTitle": "问清是否要做门口接口，还是只交某一侧完成面",
+    "interviewBoundaryQuestions": [
+      "岗位要把卷材或块毯从收货跟到收边吗？门口的纹向、拼缝和保护由谁审核？",
+      "是墙面还是地面，是瓷砖还是石板？谁给标高，边砖、压条与门扇交界谁校？"
+    ],
+    "riasecBoundaryNote": "霍兰德前三项可用来探索喜欢的工作活动。岗位适任、技能、资格和授权各由相应材料确认。"
+  },
+  "topology": {
+    "title": "一条门线连接两种地面",
+    "summary": "各自的做法以设计和相应材料为准。共同确认闭门线与完成面标高，再分别交出铺装计划、材料与接缝记录。现场用设计和收口样板去核实际配合。",
+    "ariaLabel": "一条门线连接两种地面",
+    "leftZoneTitle": "软质面层",
+    "leftSteps": [
+      {
+        "title": "核房间与材料",
+        "detail": "识别办公室或会议室动线、地毯类型、方向、批次和供货计划。"
+      },
+      {
+        "title": "试拼和留边",
+        "detail": "在图上定位毯缝、衬垫、门边和压条；同一方向和供货批次用表记齐。"
+      },
+      {
+        "title": "交收口记录",
+        "detail": "在门线、墙边和软硬相接处留版本与状态，未复测标高就不画定压条。"
+      }
+    ],
+    "centerZoneTitle": "闭门线和标高",
+    "upperBridge": {
+      "title": "地毯侧交",
+      "line1": "毯纹、拼缝和收口",
+      "line2": "原材料与铺装位置"
+    },
+    "lowerBridge": {
+      "title": "硬面侧交",
+      "line1": "试排边砖和实际线",
+      "line2": "完成面标高及差异"
+    },
+    "rightZoneTitle": "硬质面层",
+    "rightSteps": [
+      {
+        "title": "核接收条件",
+        "detail": "查基层和设计地面标高，图区分板材规格与墙边或门口的接口。"
+      },
+      {
+        "title": "试排至门边",
+        "detail": "核边砖、缝宽和金属压条位置。门边要有图版可查，便于核成品是否互相干涉。"
+      },
+      {
+        "title": "按受控版收尾",
+        "detail": "保留旧试排与审批后版本，和地毯侧共同核标高、线位，按工序分开记录验收。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "两边都是地面，做的是两类手感和质量检查",
+    "summary": "酒店、办公或家装项目可能同时用软质与硬质面层，两边都有地面与门口交件。先查材料供应、谁做基层、谁维护图纸，再核首件与成品保护责任。",
+    "roleAColumn": "地毯安装工",
+    "roleBColumn": "瓷砖和石材铺设工",
+    "expandButtonLabel": "展开其余3项对照",
+    "collapseButtonLabel": "收起其余3项对照",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "独立交付",
+        "roleA": "交地毯尺寸与方向、批次、拼缝、衬垫以及门边的连接和收口。遇到颜色或纹向不一致，要保留板块分区和材料来源。",
+        "roleB": "交硬质面层的排布、边砖、接缝与完成面，落实相应标高与材料查验。石材所在的节点还要核规格、颜色和纹理等设计要求。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "一线工具",
+        "roleA": "卷材或方块毯、施工图、垫层料、裁切工位、量尺和材料批次表。读纹向标记、确认拼缝，再核与其他地面相接的材料。",
+        "roleB": "排版图、标准样板、靠尺、用于核查缝位的直尺与塞尺可记收边或高低差。项目要按所用板块和安装体系核实际设备与材料。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "真实环境与劝退代价",
+        "roleA": "反复弯腰、搬卷材和移动家具可能耗体力。商业场所分段施工时，一楼交付之前还需处理边缘防损、胶材气味和进入时间。",
+        "roleB": "跪蹲量切、搬硬质面材、等基层与完成面保护，可能跨班处理。对湿作业或粉尘敏感，面试时核切割工位、搬运和防护分配。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "雇主与任务阶段",
+        "roleA": "地毯供应安装商、装修施工队或设施翻新方可以组织这类工序。新铺、替换及售后返修要分别看谁运料、清场、负责接缝。",
+        "roleB": "装饰承包、铺贴班、专业石材安装依墙地面和项目定工作包。若负责局部翻新，则要先核完工界面是否接回可用区域。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "批准与签审",
+        "roleA": "班组可写现状试铺和材料问题，改门口界线、收口类别或跨区域方向须按项目确认。已完成区域的交接保护也要留负责岗位。",
+        "roleB": "铺贴班可提交边砖差异和新排版建议，图版修改与工序正式验收由相应人员核。视觉齐线还需要完成面、连接和成品记录。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-6",
+        "dimension": "学历及入行分水岭",
+        "roleA": "先学图区、地毯方向和接缝的记录，然后跟班接真正的收边工作。学徒是否管材料、底面处理、接货和客户沟通需问具体项目。",
+        "roleB": "能判基层状态与完成面，知道何时需要改排和哪张样板有效，才便于从材料协助走到独立接活。查看单位带教与真实作业要求。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "转岗和成长",
+        "roleA": "软面测量与收边可转板块岗位，需补成品面标高、料件和接缝检查。只负责运毯和清场时，核未来能否学试拼与验收。",
+        "roleB": "转毯面可带过放线与拼缝习惯，补纹向、软垫与批次配色。若只裁砖或磨边，找能参与基层核验、试排与保护交回的机会。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同一扇门，两边记录都要回到设计线",
+    "summary": "演练设一处会议室地毯接走廊瓷砖。公开标准只支持面层类型和检查字段，门线与差值为一张自编卡。",
+    "triggerLabel": "纸面交接：",
+    "triggerBody": "门 D9，设计图 V4 的界线为闭门线。毯面试排记在闭门线，瓷砖预排越向会议室18毫米；两侧完成面标高尚未一起核，压条未批准。",
+    "triggerCaveat": "装饰项目技术负责人审批新界面；获授权两班按受控版更新，项目质量岗位按项目记录复核。",
+    "rows": [
+      {
+        "stage": "地毯侧留原线",
+        "roleLabel": "地毯安装工",
+        "tone": "roleA",
+        "verifiedFacts": "毯面暂定位在设计门线，原接缝和纹向有记录。",
+        "openGaps": "邻侧试排冲线，标高与压条尚未确认。",
+        "actionAndApproval": "向技术负责人交原图门线与收口疑点，保留已标的毯面边线。"
+      },
+      {
+        "stage": "板块侧交试排差异",
+        "roleLabel": "瓷砖和石材铺设工",
+        "tone": "roleB",
+        "verifiedFacts": "预排越过闭门线18毫米，尚属试排。",
+        "openGaps": "缺共同完成面标高，不能据试排决定压条。",
+        "actionAndApproval": "交板块原预排及设计位置，待获批后由授权铺贴班更新。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "在门口对齐图、线、标高",
+    "recoveryAcceptanceCriteria": "由项目技术与质量角色分别确认受控门线、两侧完成面及接缝类别；相应班组更新各自记录。没确认之前保留原图和差异。",
+    "defenseLayerNote": "试排可以与设计不一致，保留差异比现场补一条自作主张的完成线更有效。"
+  },
+  "payAndCerts": {
+    "title": "软面和硬面铺装如何比固定、计量与返工",
+    "summary": "工期与材料决定真正做了多少有报酬的活。先核工资外的工日、工程量、等待、二次上门怎么记。",
+    "salaryHeading": "把两份书面待遇换成同一口径",
+    "salaryBody": "国家统计局2025年表2全国城镇非私营单位建筑业税前年平均工资92,036元，单位为人民币元/年，是同市场同年的行业代理。同一行业的两个岗位没有两套职业工资，不能相减。门店供应和施工承包由不同主业雇佣时先核各自口径。\n\n地毯可能有固定、出勤与铺装计量，接缝、特殊门口、搬运或换料是否单算看报价。硬质铺贴可分固定、工作量、复杂排版、切料及验收奖罚。成品保护和返工可能影响到账时点，按合同分清材料与人工。\n\n税前保证月薪乘书面保证发薪月数，另加分列的合同保证项。计件或日薪按同城同级、可保证工日和验量条件换算，再列夜间现场、餐住、运输、等面及返工成本。",
+    "certs": [
+      {
+        "name": "建筑装饰装修质量控制",
+        "officialScope": "GB 55032—2022全文强制；北京居住装饰验收标准把板块面层及地毯面层分开。",
+        "workplaceBoundary": "地方标准用于对应地域与工程类型。可用各类表项理解材料和验收，不能仅凭门店培训证代替单位和项目的正式责任。",
+        "verificationTips": "问项目是居住、办公或其他工程，实际依据、图版和验收检查清单各是什么。",
+        "officialLinks": [
+          {
+            "label": "住建部 · GB 55032—2022 发布公告",
+            "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2024/art_17339_767714.html",
+            "note": "2023-03-01实施，全文强制；公告列明废止旧标准的有关强制性条文。"
+          },
+          {
+            "label": "北京装饰质量验收标准 · 地毯面层",
+            "href": "https://bzh.scjgj.beijing.gov.cn/bzh/apifile/file/2023/20230410/a6130370-3269-490c-ace2-1821c5acbc9f.pdf#page=52",
+            "note": "物理第52页§10.5.4–7，拼接、与其他面层的连接和收口。"
+          },
+          {
+            "label": "北京装饰质量验收标准 · 板块面层",
+            "href": "https://bzh.scjgj.beijing.gov.cn/bzh/apifile/file/2023/20230410/a6130370-3269-490c-ace2-1821c5acbc9f.pdf#page=50",
+            "note": "物理第50–51页§10.4.4–9，设计标高、排布、接缝和金属压条。"
+          }
+        ]
+      },
+      {
+        "name": "施工技能准备与当地现场要求",
+        "officialScope": "建筑技能工人配备导则以北京适用工程为例，查相应工种分类和培训要求。",
+        "workplaceBoundary": "软面、硬面在同一施工队也要按实际工序核工作范围。技能培训、雇用和特殊操作权限分别核。",
+        "verificationTips": "询问单位岗位含哪些施工材料、是否配助搬和正式带教；需要作业证时查实际项目。",
+        "officialLinks": [
+          {
+            "label": "北京住建委 · 建筑施工技能工人配备导则",
+            "href": "https://zjw.beijing.gov.cn/bjjs/xxgk/zcwj2024/qtzcwj/xxyx13/436470979/index.shtml",
+            "note": "第1节适用范围及第4.0.1条，北京施工的一般技术工人、培训考核示例。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把工作职责写成两句面试反问",
+    "interviewChecklistQuestions": [
+      {
+        "label": "地毯安装工",
+        "question": "岗位要把卷材或块毯从收货跟到收边吗？门口的纹向、拼缝和保护由谁审核？"
+      },
+      {
+        "label": "瓷砖和石材铺设工",
+        "question": "是墙面还是地面，是瓷砖还是石板？谁给标高，边砖、压条与门扇交界谁校？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你想反复看软面拼缝，还是硬面边砖",
+    "summary": "一边可练材料方向、批次及收边，另一边可练排版、边线与完成面。把只喜欢材料和能接受施工条件分开。",
+    "skillsHeading": "技能准备",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "读完工界线",
+        "summary": "能从图和样板找同一扇门的闭合线和收口。",
+        "interviewQuestions": [
+          "两班实物线对不上，请谁发一版受控界面？"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "记材料方向",
+        "summary": "有一张合规格与不合批的记录。",
+        "interviewQuestions": [
+          "毯面可否混料批，硬面有没有纹样或色差复核？"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "看懂标高和验收",
+        "summary": "能找标高出处，把质量检查和料件数量独立。",
+        "interviewQuestions": [
+          "缝线通过时谁仍需查完成面和压条？"
+        ]
+      }
+    ],
+    "conditionsHeading": "工作条件",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "能接受反复蹲跪",
+        "summary": "实地核房间大小、工位与重复物料准备。",
+        "interviewQuestions": [
+          "搬卷、搬石或柜体移位各谁负责？"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "能适应工地进出",
+        "summary": "夜间与分段交付会限制入场时间。",
+        "interviewQuestions": [
+          "客户有通行要求时如何按出勤登记？"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "愿意留维修链",
+        "summary": "门边、走道容易多方交接，损坏易发生争议。",
+        "interviewQuestions": [
+          "保养、返修和成品保护分别归谁？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "问两种面层的交界是否含踢脚线、压条与同期成品保护。"
+    ],
+    "crossTrackNote": "知识会跨用，工地工具和材料差异需要各自的实际带教。",
+    "offlinePrintHint": "另写一栏共用线，边上保留软面与硬面的独立版本。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分钟写一张闭门线交接卡",
+    "summary": "五分钟任选一轨。只做一张软面或硬面卡，判断现在能否确认收口。图和数量均为纸面。",
+    "publicLinksHeading": "可对照的公开原件：",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "可离线重做的题面：",
+    "factSummary": "北京居住装饰原件把地毯与板块面层分节，地毯看拼接及同其他地面收口；板块看设计标高、排布、接缝和金属压条。这里借两类检查字段。\n\n模拟 D9门图 V4，设计界线为门扇闭合线。毯面试排到线，原纹向记录已存；瓷砖预排越线入会议室18毫米。两侧完成面标高未做共同复核，压条无批准。项目技术负责人批新界面，获授权两班按受控图更新。",
+    "publicLinks": [
+      {
+        "label": "北京装饰质量验收标准 · 地毯面层",
+        "href": "https://bzh.scjgj.beijing.gov.cn/bzh/apifile/file/2023/20230410/a6130370-3269-490c-ace2-1821c5acbc9f.pdf#page=52",
+        "note": "物理第52页§10.5.4–7，拼接、与其他面层的连接和收口。"
+      },
+      {
+        "label": "北京装饰质量验收标准 · 板块面层",
+        "href": "https://bzh.scjgj.beijing.gov.cn/bzh/apifile/file/2023/20230410/a6130370-3269-490c-ace2-1821c5acbc9f.pdf#page=50",
+        "note": "物理第50–51页§10.4.4–9，设计标高、排布、接缝和金属压条。"
+      }
+    ],
+    "taskA": {
+      "title": "A轨交毯面状态",
+      "instruction": "给一张原线卡，保留纹向与边界，说明收口须核哪两事。"
+    },
+    "taskB": {
+      "title": "B轨交硬面预排差异",
+      "instruction": "给一张候审卡，记超线差异、标高与审批，说明何时才更新。"
+    },
+    "rubricTitle": "按所选轨道自检",
+    "rubricPassRule": "每轨检查四项，两条共用项加上所选轨的两条专属项。",
+    "rubricItems": [
+      "共用：D9图V4，设计闭门线；毯到线、瓷砖入会议室18毫米。",
+      "共用：两侧标高未共核，压条未批准。",
+      "A轨：保留纹向与原边界，不自行挪毯面。",
+      "A轨：将共同标高、压条冲突交技术负责人。",
+      "B轨：保留瓷砖预排偏差和原图，不报已验收。",
+      "B轨：由技术负责人审批后，授权铺贴班按受控图更新。"
+    ],
+    "sampleAnswerALabel": "A轨样答：",
+    "sampleAnswerA": "D9按V4以门扇闭合线交界，毯面正好到线，瓷砖试排进会议室18毫米。两边完成面标高未共核，压条未批准。保留毯纹方向及原边界，不挪线，将标高复核与压条疑点交项目技术负责人；等获批准的受控图再更新本班记录。原试排的记录时点也一并保留。",
+    "sampleAnswerBLabel": "B轨样答：",
+    "sampleAnswerB": "D9 V4 采用闭门线，毯面到线，瓷砖入会议室18毫米。先留瓷砖原试排和图，保持待核，双方标高未经共同复验、压条没批。项目技术负责人书面确认后由授权铺贴班按受控图更新，把原结果和审批路径留下，不提前填写完成面验收。原预排来源和版本放在记录旁。",
+    "collapseAnswersInitially": true
+  },
+  "tools": {
+    "title": "选一个眼下需要的入口",
+    "summary": "对照地材、工作范围与完工条件后，再选一个操作入口。",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "探索兴趣",
+        "meta": "60题",
+        "tone": "roleB",
+        "title": "霍兰德职业兴趣测试",
+        "description": "了解自己偏手工工艺、图形对齐还是材料和客户协作。",
+        "purposeHint": "还在找愿意接触的工作活动时使用。",
+        "ctaLabel": "测职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-assessment",
+        "badge": "核工作条件",
+        "meta": "94题",
+        "tone": "accent",
+        "title": "职业测试",
+        "description": "梳理搬运、跪蹲精细作业及成品交付压力是否可接受。",
+        "purposeHint": "对实际工作方式仍有疑问时使用。",
+        "ctaLabel": "打开职业测试",
+        "href": "/zh/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare-careers",
+        "badge": "比较职业",
+        "meta": "简中",
+        "tone": "neutral",
+        "title": "把候选岗位并排比较",
+        "description": "并排比较软地材、瓷砖石材及相邻装修方向。",
+        "purposeHint": "已有相邻职业候选时使用。",
+        "ctaLabel": "打开双岗对比",
+        "href": "/zh/career/compare"
+      },
+      {
+        "id": "exploration-worksheet",
+        "badge": "记录行动",
+        "meta": "简中",
+        "tone": "roleA",
+        "title": "留下一次访谈准备",
+        "description": "将门线与标高的核对问题记入访谈工作表。",
+        "purposeHint": "已有岗位说明或纸面练习时使用。",
+        "ctaLabel": "打开探索工作表",
+        "href": "/zh/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "继续读单岗职业档案",
+    "profileLinks": [
+      {
+        "label": "地毯安装工职业档案",
+        "href": "/zh/career/jobs/carpet-installers"
+      },
+      {
+        "label": "瓷砖和石材铺设工职业档案",
+        "href": "/zh/career/jobs/tile-and-stone-setters"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "地毯与瓷砖装在一起，接口归谁做？",
+      "answer": "按项目界面和材料安排。两班各证明自家完成面，共用门线、标高和压条由相应技术或验收角色核准。"
+    },
+    {
+      "id": "faq-2",
+      "question": "地毯卷材和方块毯都按同一种工序吗？",
+      "answer": "先看产品与施工设计。两类都关心拼缝、纹向和边缘，料件批次、衬垫与固定方式依适用工程和材料资料核。"
+    },
+    {
+      "id": "faq-3",
+      "question": "改造工程只换硬面一侧，还需看地毯吗？",
+      "answer": "应保留现有地毯边界和完成面，记录新硬面要接到哪里及谁验收。只换一侧也需要共用坐标和标高来保护另一侧。"
+    },
+    {
+      "id": "faq-4",
+      "question": "只在地材门店接单，怎么判断可转安装？",
+      "answer": "问能否跟真实施工班次接材料、试排与交回。设计表、顾客沟通可迁移，现场基层与材料施工仍需正规带教。"
+    },
+    {
+      "id": "faq-5",
+      "question": "同城同级怎样比两个安装 Offer？",
+      "answer": "同份书面对固定、日工、工程量、验收奖和等待写口径。地毯问拼缝、纹向、界面是否计技能级，铺贴问复杂排版与完成面复核怎样进档。只运料或只裁料要查能否跟核心安装验收。用同城同级保底、现场补贴、二次返场和自付耗材按同周期折算。"
+    },
+    {
+      "id": "faq-6",
+      "question": "2026年AI能直接安排地毯与瓷砖的接缝吗？",
+      "answer": "排版软件能在确认的尺寸下画缝位、提示重复区域和版本冲突。门扇、基层、纹理和实测标高依现场查证，受控图和批准人决定哪版能用。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "exercise",
+      "title": "试做原件",
+      "links": [
+        {
+          "label": "北京装饰质量验收标准 · 地毯面层",
+          "href": "https://bzh.scjgj.beijing.gov.cn/bzh/apifile/file/2023/20230410/a6130370-3269-490c-ace2-1821c5acbc9f.pdf#page=52",
+          "note": "物理第52页§10.5.4–7，拼接、与其他面层的连接和收口。"
+        },
+        {
+          "label": "北京装饰质量验收标准 · 板块面层",
+          "href": "https://bzh.scjgj.beijing.gov.cn/bzh/apifile/file/2023/20230410/a6130370-3269-490c-ace2-1821c5acbc9f.pdf#page=50",
+          "note": "物理第50–51页§10.4.4–9，设计标高、排布、接缝和金属压条。"
+        }
+      ]
+    },
+    {
+      "id": "work-and-rules",
+      "title": "工作任务、资格及工资口径",
+      "links": [
+        {
+          "label": "住建部 · GB 55032—2022 发布公告",
+          "href": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2024/art_17339_767714.html",
+          "note": "2023-03-01实施，全文强制；公告列明废止旧标准的有关强制性条文。"
+        },
+        {
+          "label": "北京住建委 · 建筑施工技能工人配备导则",
+          "href": "https://zjw.beijing.gov.cn/bjjs/xxgk/zcwj2024/qtzcwj/xxyx13/436470979/index.shtml",
+          "note": "第1节适用范围及第4.0.1条，北京施工的一般技术工人、培训考核示例。"
+        },
+        {
+          "label": "北京装饰质量验收标准 · 地毯面层",
+          "href": "https://bzh.scjgj.beijing.gov.cn/bzh/apifile/file/2023/20230410/a6130370-3269-490c-ace2-1821c5acbc9f.pdf#page=52",
+          "note": "物理第52页§10.5.4–7，拼接、与其他面层的连接和收口。"
+        },
+        {
+          "label": "北京装饰质量验收标准 · 板块面层",
+          "href": "https://bzh.scjgj.beijing.gov.cn/bzh/apifile/file/2023/20230410/a6130370-3269-490c-ace2-1821c5acbc9f.pdf#page=50",
+          "note": "物理第50–51页§10.4.4–9，设计标高、排布、接缝和金属压条。"
+        },
+        {
+          "label": "北京装饰质量验收标准 · 饰面板",
+          "href": "https://bzh.scjgj.beijing.gov.cn/bzh/apifile/file/2023/20230410/a6130370-3269-490c-ace2-1821c5acbc9f.pdf#page=41",
+          "note": "物理第40–43页，§8.1.2、§8.2.3及§8.3.8，排版、验收资料和接缝按相应类别。"
+        },
+        {
+          "label": "O*NET · 地毯安装工",
+          "href": "https://www.onetonline.org/link/summary/47-2041.00#Tasks",
+          "note": "固定职业工作任务参照；大陆聘用与岗位权限另核。"
+        },
+        {
+          "label": "O*NET · 瓷砖和石材铺设工",
+          "href": "https://www.onetonline.org/link/summary/47-2044.00#Tasks",
+          "note": "固定职业工作任务参照；大陆聘用与岗位权限另核。"
+        },
+        {
+          "label": "国家统计局 · 2025年城镇单位工资",
+          "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "note": "表2，全国城镇非私营单位分行业税前年平均工资。"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "纸面作品",
+    "title": "四周作品：做一份多房间地面交接档案",
+    "summary": "按北京公开验收标准各读一类面层资料，自己画纯纸面平面和材料表。独立模拟两种完整交件。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "地毯线",
+        "badge": "A轨",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "读北京标准第52页地毯面层，画三个自编房间的毯面区和纹向，列拼缝、与其他面层的连接及收口指标。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "用首周三个房间制作材料台账，编两批毯和一种衬垫，标留用或待核，记录能否从每间追回用料。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "用第二周台账拟一张替代材料审查和一张接缝保护记录，既有版留存，并记录一处因证据不齐待核。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "合并图、批次和回执。让同伴用一个房间的标记找出材料来源、门边复核及尚未批准的项。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "板块线",
+        "badge": "B轨",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第1周",
+            "deliverable": "读板块面层原件第50–51页，画两个模拟相邻区域，建排布、标高和接缝检查表，每项留出处。"
+          },
+          {
+            "weekLabel": "第2周",
+            "deliverable": "从第一周布局中模拟改一个材料规格、一处碰撞，画两版排布。每版写出两个需要核验的边界。"
+          },
+          {
+            "weekLabel": "第3周",
+            "deliverable": "从第二周选择一处已核和一处待核，编两张书面回执及相关保护安排。保留旧图、标注可能影响的邻面。"
+          },
+          {
+            "weekLabel": "第4周",
+            "deliverable": "交竣工台账小样。同伴任选两个部位，从版本找到相应样板、标高和接缝，再核哪项未确认。"
+          }
+        ]
+      }
+    ]
+  }
+}

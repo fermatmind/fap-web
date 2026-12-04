@@ -1,0 +1,579 @@
+{
+  "pairId": "biomass-plant-technicians-vs-chemical-engineers",
+  "locale": "en",
+  "title": "Biomass Plant Technicians vs. Chemical Engineers: Operating Records or Process Design?",
+  "shortTitle": "Biomass Plant Technicians vs. Chemical Engineers",
+  "description": "Compare biomass plant technician and chemical engineer work, pay, credentials, and training with a practical source-based exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A delivery of biomass arrives while a plant team is reviewing a fuel specification. A biomass plant technician checks the assigned equipment and records the feedstock information available for the shift. A chemical engineer may study how measured feedstock properties relate to a proposed process or investigate what additional data would be needed before changing a design. Both work with evidence, but a shift record and an engineering recommendation are different deliverables.\n\nA biomass plant technician's O*NET task profile includes monitoring raw feedstock such as wood, waste or refuse and working with plant equipment. A chemical engineer uses engineering principles and process data to develop, design or improve processes. A biomass facility may also employ operators, laboratory staff, maintenance personnel and supervisors. Which role samples material, approves a setpoint or signs a procedure depends on that facility's authorization and the job's actual scope.\n\nThe FermatMind interest profiles are Holland RCI for biomass plant technicians and Holland RIC for chemical engineers. These codes describe interests to explore, not equipment competency, an engineering license or permission to start a plant.\n\n\nOn a biomass site, the technician may monitor control systems, inspect and maintain equipment, and work with fuel handling as assigned. The EIA's illustrative wood-chip plant includes feed handling, a steam generator and a turbine. The engineer's possible work reaches beyond a data review: drawing a process flow, developing a material balance, evaluating equipment and testing a proposed improvement. Some chemical engineers work in fuel, chemicals, food or manufacturing processes; the exact mix varies with the employer. In project work, a commissioning delay can postpone design decisions or field work; a plant schedule can require nights, weekends and unscheduled equipment response. Ask the employer about the actual workload rather than assuming either title guarantees a schedule.",
+    "roleA": {
+      "badgeTitle": "Biomass plant technician",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Biomass technician, plant technician",
+      "keywords": "Feedstock, equipment, shift handoff"
+    },
+    "roleB": {
+      "badgeTitle": "Chemical engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Process engineer, chemical engineer",
+      "keywords": "Process design, analysis, verification"
+    },
+    "interviewBoundaryTitle": "Who owns the work?",
+    "interviewBoundaryQuestions": [
+      "Who receives and reviews a shift exception?",
+      "Who approves a process proposal and who carries it out?"
+    ],
+    "riasecBoundaryNote": "Interest codes describe activities to explore; they do not confer equipment or engineering authorization."
+  },
+  "topology": {
+    "title": "From feedstock to decision",
+    "summary": "Two workflows meet at an evidence handoff.",
+    "ariaLabel": "Plant technician and chemical engineer workflows",
+    "leftZoneTitle": "Plant record",
+    "leftSteps": [
+      {
+        "title": "Inspect",
+        "detail": "Observe assigned equipment and material."
+      },
+      {
+        "title": "Record",
+        "detail": "Preserve readings and source details."
+      },
+      {
+        "title": "Escalate",
+        "detail": "Send an exception to the responsible lead."
+      }
+    ],
+    "centerZoneTitle": "Shared evidence",
+    "upperBridge": {
+      "title": "Sample identity",
+      "line1": "Keep the source.",
+      "line2": "Check collection details."
+    },
+    "lowerBridge": {
+      "title": "Authorization",
+      "line1": "The lead reviews.",
+      "line2": "Assigned staff perform approved work."
+    },
+    "rightZoneTitle": "Process review",
+    "rightSteps": [
+      {
+        "title": "Frame",
+        "detail": "Define the process question."
+      },
+      {
+        "title": "Analyze",
+        "detail": "Check data and assumptions."
+      },
+      {
+        "title": "Propose",
+        "detail": "Submit verification for review."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Compare deliverables, tools, working costs and authority.",
+    "roleAColumn": "Biomass plant technician",
+    "roleBColumn": "Chemical engineer",
+    "expandButtonLabel": "Show entry route, working cost and approval and permits",
+    "collapseButtonLabel": "Hide entry route, working cost and approval and permits",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "First question",
+        "roleA": "What does the assigned equipment or feedstock check show, and what needs reporting?",
+        "roleB": "What process question is being investigated, and what data and assumptions are needed?",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Output",
+        "roleA": "A shift record, inspection observation or exception handoff under the facility's procedure.",
+        "roleB": "A calculation, process assessment or proposed verification or design change for review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools and materials",
+        "roleA": "Feedstock records, gauges, inspection checklists and approved sampling tools appropriate to the plant.",
+        "roleB": "Process diagrams, material balances, test results and analysis tools appropriate to the project.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Working setting",
+        "roleA": "A biomass facility can include feed handling, local equipment and shift handoffs.",
+        "roleB": "Chemical engineers can work on design, development, production or troubleshooting, depending on employer and assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Decision boundary",
+        "roleA": "Record and escalate abnormal conditions; operate only as trained and authorized.",
+        "roleB": "Assess the evidence and submit a recommendation; a proposal alone does not authorize an operator to alter equipment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Entry route",
+        "roleA": "Equipment-specific training and any applicable operating qualification depend on the facility and assigned duties.",
+        "roleB": "BLS identifies a bachelor's degree as typical entry preparation for chemical engineers.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Working cost",
+        "roleA": "Shift work, equipment checks and handling conditions need to be considered with the actual site and offer.",
+        "roleB": "Analysis can involve uncertain data, design revisions and coordination across disciplines; the job may include site work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Approval and permits",
+        "roleA": "Boiler or steam operation may be regulated according to equipment and state; facility procedures also matter.",
+        "roleB": "A PE credential or protected professional title may matter for particular services and jurisdiction; check actual requirements.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One feedstock table, two questions",
+    "summary": "The US Department of Energy published a 2021 peer-review presentation for a pilot-scale biochemical and hydrothermal biorefinery. Its Table 1 reports corn stover feedstock characterization for low-ash and high-ash samples. The ash entries are 6.75 and 13.03 weight percent, a difference of 6.28 percentage points. This is a table of samples in that biorefinery presentation. It is not a measurement from a particular biomass power plant or evidence that one plant's boiler is out of specification.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "A technician reading the table can record the sample labels, unit, reported values and source, then flag information needed before comparing them to an actual delivery: sample identity, collection method, test basis, time and the receiving plant's specification. An engineer can compare the two reported values and ask which assumptions and tests would be needed to understand process implications. Neither can infer a plant's efficiency, authorize a fuel change or set a boiler control from the table alone.",
+    "triggerCaveat": "DOE research samples are not a biomass power plant operating record.",
+    "rows": [
+      {
+        "stage": "Handoff",
+        "roleLabel": "Biomass plant technician",
+        "tone": "roleA",
+        "verifiedFacts": "The DOE table reports two labeled samples and ash values.",
+        "openGaps": "A plant delivery, collection method and local specification are not supplied.",
+        "actionAndApproval": "Record the source and send questions to the shift lead."
+      },
+      {
+        "stage": "Verification",
+        "roleLabel": "Chemical engineer",
+        "tone": "roleB",
+        "verifiedFacts": "The table supports a numerical comparison of its two reported samples.",
+        "openGaps": "The presentation does not establish a plant setting or causal effect.",
+        "actionAndApproval": "Propose checks; the plant lead approves and trained staff carry out any authorized follow-up."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review before action",
+    "recoveryAcceptanceCriteria": "The lead reviews a documented proposal and an authorized person performs any approved task under site procedure.",
+    "defenseLayerNote": "In an invented handoff, the technician gives the recorded source values and unanswered questions to an engineer. The engineer prepares a verification proposal. The plant's designated responsible person reviews and approves any real operational change, and only an authorized operator carries it out under the site's procedure. No decision or equipment change is assumed to have occurred.\n\nA separate EIA case describes an illustrative 50 MW biomass-fired facility with a steam generator, turbine and wood-chip handling. It provides a useful map of equipment and material flow. It is not the facility in the DOE corn-stover table, and the two documents should not be combined as if they were one measured operation."
+  },
+  "payAndCerts": {
+    "title": "Pay, credentials and training",
+    "summary": "Compare national wage scope with local duties and training costs.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "The national wage distributions overlap, and the chemical engineer 10th percentile is close to the power plant operator 25th percentile. The May 2025 annual 10th, 25th, median, 75th and 90th percentiles for chemical engineers are $79,420, $97,820, $125,040, $157,190 and $182,880. O*NET maps biomass plant technicians to the broader Power Plant Operators category, whose five points are $61,790, $79,690, $102,040, $119,080 and $131,940. The latter is not a separate biomass-technician wage distribution, so subtracting the medians does not establish a biomass-only pay gap.\n\nOEWS covers employees' straight-time gross pay. It excludes self-employed workers, overtime, shift differentials and employer benefit costs. A written offer may specify salary or hourly pay, scheduled hours, overtime treatment and benefits. Do not assume that a shift premium appears in the national straight-time figure or that an engineering title settles eligibility for overtime.\n\nCompare actual offers over the same five-year window. For each route, sum paid months times gross monthly pay for each period at its own rate, then subtract net tuition, required fees and borrowing costs in dollars. This is a limited pretax income-minus-education-cost estimate; compare taxes and benefits separately rather than mixing them into the same cash figure. A degree route can incur tuition and delay full-time earnings; an employer-trained plant role may provide pay during training, but neither timing nor pay is guaranteed by the occupation label. Document hours, grants, borrowing, paid training, taxes and benefits consistently before drawing a personal conclusion.",
+    "certs": [
+      {
+        "name": "Massachusetts steam credentials",
+        "officialScope": "Massachusetts describes licenses for specific fireman and steam-engineer roles, with different classes and experience requirements. New Jersey's boiler rules distinguish operating licenses by equipment and classification. These are examples of regulated duties, not evidence that every biomass technician needs the same credential. A state “steam engineer” license for operating equipment is a different question from a professional engineering license.",
+        "workplaceBoundary": "The license class depends on duties and equipment, not the biomass title alone.",
+        "verificationTips": "Ask the employer for equipment and duties before consulting the state agency.",
+        "officialLinks": [
+          {
+            "label": "Massachusetts fireman and engineer licenses",
+            "href": "https://www.mass.gov/how-to/apply-for-fireman-and-engineer-licenses"
+          }
+        ]
+      },
+      {
+        "name": "New Jersey boiler credentials",
+        "officialScope": "New Jersey distinguishes boiler operating license types and classifications in its rules. The required credential depends on the plant equipment and the role assigned.",
+        "workplaceBoundary": "A professional engineering license and a boiler operating license have different purposes.",
+        "verificationTips": "Confirm the specific equipment and assigned duties with the state.",
+        "officialLinks": [
+          {
+            "label": "New Jersey boiler regulations",
+            "href": "https://www.nj.gov/labor/safetyandhealth/resources-support/laws-regulations/boileract.shtml"
+          }
+        ]
+      },
+      {
+        "name": "California chemical engineering title",
+        "officialScope": "California's engineering board lists chemical engineering among title-act disciplines. Check the protected title and any professional services relevant to the actual work with the state board. A degree, an employer's engineering job title, an equipment operating license and authorization to change a plant process answer different questions. The facility's procedures govern who can review a proposed change and who can operate equipment.",
+        "workplaceBoundary": "A job title or a degree does not itself authorize equipment operation.",
+        "verificationTips": "Check the protected title and services with the California board.",
+        "officialLinks": [
+          {
+            "label": "California engineering board",
+            "href": "https://www.bpelsg.ca.gov/applicants/appintrope"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare offers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay",
+        "question": "What base rate, hours, shift premium and benefits are written in the offer?"
+      },
+      {
+        "label": "Training",
+        "question": "How much training is paid, and when does it begin?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who approves a proposed process change and who operates the equipment?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two paper portfolios",
+    "summary": "Both tracks use public inputs. Never collect material at an operating facility, conduct a safety-sensitive test or present a mock result as employer experience. Each weekly output can be reviewed with a teacher or employer representative.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Plant technician",
+        "badge": "Plant technician",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the public O*NET biomass technician task list. Produce a one-page task map separating feedstock checks, equipment checks and reporting. Check that each item is supported by a cited task and mark site-specific details as questions."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the public EIA biomass plant Case 13 diagram and description. Draw a material-flow sketch from wood chips to steam and power, labeling at least three equipment stages and the case as illustrative. Check each label against the source; do not assign a setpoint."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read New Jersey boiler regulations, N.J.A.C. 12:90-8.3 and 8.4, linked in the sources. Make a two-column question sheet identifying equipment and duties an employer would need to describe before you research a boiler license. Cite both sections and leave the credential conclusion open until those facts are known."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Using the O*NET task list and your earlier sketches, assemble a mock shift handoff template with fields for date, equipment identity, observation and recipient. Check that it asks for an escalation rather than directing an unauthorized adjustment."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Chemical engineer",
+        "badge": "Chemical engineer",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the public O*NET chemical engineer task list. Produce a role map separating process design, data analysis and coordination; cite two tasks and flag assumptions about the employer's process."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the EIA Case 13 description. Draw a process boundary and list three material or energy flows whose rates you would request for a balance. Check that the diagram marks the case as illustrative and contains no invented flow rates."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California's board guidance about title-act disciplines. Write a half-page comparison of an engineering job, a protected professional title and a plant operating credential. Include one question for the board and one for a prospective employer; do not assert that the title act authorizes boiler operation."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Review slide 7 of the DOE peer-review presentation. Draw the project boundary around its laboratory, pilot-scale and assessment tasks, then prepare an inventory of the data a mass-and-energy balance would need. Check that each stream or task is labeled from the presentation and that no unsupported numerical flow rate is invented."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions",
+    "summary": "Ask for an example of the record or calculation the person in this job owns. For a plant role, learn how raw material is identified, who can take and interpret a sample and how shift exceptions reach the next operator. For an engineering role, ask whether the work concerns process design, test analysis, production troubleshooting or a combination. Confirm travel, schedule, supervision and progression criteria in the written offer.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Shift records",
+        "summary": "Keep equipment identity and observations together.",
+        "interviewQuestions": [
+          "Who reviews a handoff?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Process analysis",
+        "summary": "State assumptions and evidence gaps.",
+        "interviewQuestions": [
+          "Who reviews calculations?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Equipment checks",
+        "summary": "Learn procedures for assigned equipment.",
+        "interviewQuestions": [
+          "Which checks are taught during paid training?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Verification",
+        "summary": "Define evidence needed before a proposal.",
+        "interviewQuestions": [
+          "How are proposals tested and approved?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Schedule",
+        "summary": "Ask about shifts and training time.",
+        "interviewQuestions": [
+          "Which shifts are expected?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Setting",
+        "summary": "Ask about site and office work.",
+        "interviewQuestions": [
+          "How much travel is required?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Credentials",
+        "summary": "Check duties and equipment with the state.",
+        "interviewQuestions": [
+          "Does the employer pay for required training?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Education cost",
+        "summary": "Compare degree costs and paid months.",
+        "interviewQuestions": [
+          "Is continuing education supported?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews the work and who has authority to act?"
+    ],
+    "crossTrackNote": "Interest does not replace training or authorization.",
+    "offlinePrintHint": "Bring these questions to a career conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read a real feedstock table",
+    "summary": "Choose one track and spend five minutes. The source is public; the handoff scenario is invented.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "DOE 2021 peer review, slide 14, Table 1",
+        "href": "https://www.energy.gov/sites/default/files/2021-04/beto-46-peer-review-2021-sdi-shende.pdf#page=14",
+        "note": "Read the sample names, Ash column and unit in this public research presentation. Its biorefinery is not a biomass power plant."
+      }
+    ],
+    "factSummary": "In this invented training discussion no delivery has been accepted or rejected, and no change approved. A plant lead would authorize a real follow-up; assigned, trained staff would carry it out under site procedures. Use the published table, paper and pen, without inventing measurements or plant limits.",
+    "taskA": {
+      "title": "Track A · Prepare a shift handoff",
+      "instruction": "Prepare a concise source record for a shift handoff. Identify the two corn-stover sample labels, copy both Ash values with their unit, and calculate the difference in percentage points. Write two missing pieces of information you would need before comparing either research sample with a real incoming delivery. Identify the person who would receive an unresolved question in the invented handoff, and explain why this table alone cannot establish an operating instruction. Your handoff is a record and a request for review, not a fuel release."
+    },
+    "taskB": {
+      "title": "Track B · Prepare a verification note",
+      "instruction": "Prepare an engineering verification note using the same two rows and Ash column. Identify the sample labels and values with units, calculate the percentage-point difference, and propose two checks that could establish whether a future plant sample can be compared with the research values. Name an approval role and an execution role for any proposed follow-up in the invented scenario. State one decision that cannot be made from this table. Distinguish a proposal to collect evidence from permission to change an operating setpoint."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite Table 1 and name both corn-stover samples.",
+      "Common: Record both ash values with weight-percent units.",
+      "Common: Calculate the difference in percentage points.",
+      "Common: Identify two information gaps before comparison to a plant sample.",
+      "Track A: Identify a handoff recipient and do not issue an operating instruction.",
+      "Track B: Propose two comparability checks and distinguish approval from execution.",
+      "Track B: Name a decision the table cannot establish."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "DOE Table 1 lists Low Ash Corn Stover at 6.75 wt.% ash and High Ash Corn Stover at 13.03 wt.% ash. The difference is 6.28 percentage points. I would send that citation and transcription to the shift lead, with a request to confirm the delivery's sample identity and the method or basis used for its ash result. The published table is a different research setting and does not supply this plant's specification. It cannot authorize a change to plant controls.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Table 1 gives 6.75 wt.% ash for Low Ash Corn Stover and 13.03 wt.% for High Ash Corn Stover, a difference of 6.28 percentage points. Before comparing a plant sample, I would check its identity and collection record and confirm that the analytical method and reporting basis are comparable. The plant lead would approve any follow-up; assigned, trained staff would perform it under the approved procedure. This table alone cannot establish a boiler setting or a fuel acceptance decision."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Biomass Plant Technicians",
+        "href": "/en/career/jobs/biomass-plant-technicians"
+      },
+      {
+        "label": "Chemical Engineers",
+        "href": "/en/career/jobs/chemical-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which career pays more?",
+      "answer": "The May 2025 national median for chemical engineers was $125,040, compared with $102,040 for the broader power plant operator group that includes the O*NET biomass specialty. That comparison does not establish a biomass-only median, and individual offers can differ by duties, location and experience."
+    },
+    {
+      "id": "2",
+      "question": "What do the wage percentiles mean?",
+      "answer": "They describe points in the distribution for employees in the occupation group, not a predicted salary at a given experience level. The engineer 10th percentile of $79,420 is close to the operator 25th percentile of $79,690, showing why the two distributions should not be reduced to a single median gap."
+    },
+    {
+      "id": "3",
+      "question": "Does the data include overtime or shift premiums?",
+      "answer": "OEWS reports straight-time gross wages and excludes overtime and shift differentials, as well as self-employed workers and employer benefit costs. Ask each employer for the base rate, actual schedule, overtime rules, premiums and benefits before comparing offers."
+    },
+    {
+      "id": "4",
+      "question": "How do training costs affect the comparison?",
+      "answer": "Over a common five-year horizon, estimate paid months times gross monthly pay and subtract tuition, fees and borrowing costs. Use an actual program and offer where possible. Degree time, grants, earnings during training and financing differ by person; national wage percentiles do not supply these inputs."
+    },
+    {
+      "id": "pay-structure",
+      "question": "How should I compare offers and advancement?",
+      "answer": "Ask each employer to separate base hourly rate or salary from overtime, shift premiums, bonus and benefits. For comparable jobs in the same area and at the same experience level, calculate expected annual base pay from the actual rate and scheduled paid hours, then list separately the documented premium hours, bonus conditions and employer benefits. Ask which skills, qualifications, responsibilities and review process determine job levels or raises; a job title alone does not establish a ceiling. In a technician interview ask whether you will inspect or troubleshoot assigned equipment and hand off exceptions, or only copy readings without seeing the equipment. In an engineering interview ask whether you will develop a balance or design proposal and receive review, or only transfer numbers between forms. Routine records are necessary, but access to the core work and feedback matters if advancement is your goal."
+    },
+    {
+      "id": "5",
+      "question": "Do both jobs require an engineering degree or license?",
+      "answer": "BLS identifies a bachelor's degree as typical entry education for chemical engineers. Biomass plant duties and equipment qualifications vary; state steam or boiler credentials apply to specified duties and equipment rather than every technician. California's chemical engineering title rules are a separate issue from an equipment operating license."
+    },
+    {
+      "id": "6",
+      "question": "Can AI do this work in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it, where the subscription and organization settings permit. An employee could use that capability to review an approved, non-sensitive handoff document; it is not evidence that a particular plant uses the product. The output may misread a table, omit uncertainty or invent a permissible setpoint, so verify each value against the original source and keep protected facility information out of an unapproved tool. A generated summary or recommendation does not replace qualified review, the plant lead's approval or action by an authorized operator."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET biomass plant technicians",
+          "href": "https://www.onetonline.org/link/details/51-8013.03"
+        },
+        {
+          "label": "O*NET biomass national wages",
+          "href": "https://www.onetonline.org/link/localwages/51-8013.03"
+        },
+        {
+          "label": "O*NET chemical engineers",
+          "href": "https://www.onetonline.org/link/details/17-2041.00"
+        },
+        {
+          "label": "O*NET chemical engineer wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2041.00"
+        },
+        {
+          "label": "BLS OEWS 2025 technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "plants",
+      "title": "Plant examples and state credentials",
+      "links": [
+        {
+          "label": "DOE peer-review presentation",
+          "href": "https://www.energy.gov/sites/default/files/2021-04/beto-46-peer-review-2021-sdi-shende.pdf#page=14"
+        },
+        {
+          "label": "EIA biomass case 13",
+          "href": "https://www.eia.gov/analysis/studies/powerplants/capitalcost/pdf/capital_cost_aeo2020.pdf#page=113"
+        },
+        {
+          "label": "Massachusetts fireman and engineer licenses",
+          "href": "https://www.mass.gov/how-to/apply-for-fireman-and-engineer-licenses"
+        },
+        {
+          "label": "New Jersey boiler regulations",
+          "href": "https://www.nj.gov/labor/safetyandhealth/resources-support/laws-regulations/boileract.shtml"
+        },
+        {
+          "label": "California engineering board",
+          "href": "https://www.bpelsg.ca.gov/applicants/appintrope"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,579 @@
+{
+  "pairId": "regulatory-affairs-managers-vs-regulatory-affairs-specialists",
+  "locale": "en",
+  "title": "Regulatory Affairs Managers vs. Regulatory Affairs Specialists: Would You Allocate the Review or Verify the Package?",
+  "description": "Compare regulatory affairs management and specialist work by review priorities, submission records, U.S. wage scope and a five-minute paperwork exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Two compliance packages need attention and only one review slot is left today. One package has a complete index. The other is still missing an owner’s written confirmation. The manager decides which package gets the slot and who owns the remaining dependency. The specialist verifies the records and explains precisely what is missing. Choose regulatory affairs management if you want to set priorities and coordinate responsibilities across projects. Choose the specialist route if you want to make a particular package traceable and ready for review. A manager can write or review documents, and a specialist can help shape strategy. Neither job title alone establishes authority to sign or submit.",
+    "roleA": {
+      "badgeTitle": "Regulatory Affairs Managers",
+      "riasecLabel": "Holland ECI",
+      "aliases": "Regulatory Affairs Manager, Regulatory Affairs Director",
+      "keywords": "Review capacity, responsibility matrix, signatory"
+    },
+    "roleB": {
+      "badgeTitle": "Regulatory Affairs Specialists",
+      "riasecLabel": "Holland CEI",
+      "aliases": "Regulatory Affairs Specialist, Regulatory Affairs Associate",
+      "keywords": "Submission index, version evidence, approval log"
+    },
+    "interviewBoundaryTitle": "Ask who owns the work",
+    "interviewBoundaryQuestions": [
+      "Which project and staffing decisions would I own, and who holds final submission authority?",
+      "Would I own the index, confirmations and review materials for a package, or handle a narrow part of the document flow?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests in work activities. Choose tasks to explore from them. Qualifications and work performance depend on other evidence."
+  },
+  "topology": {
+    "title": "One approval file supports two responsibilities",
+    "summary": "A package with traceable evidence can enter internal review. The manager controls assigned priority and review capacity. The authorized signatory retains the separate final decision.",
+    "ariaLabel": "One approval file supports two responsibilities",
+    "leftZoneTitle": "Regulatory Affairs Managers",
+    "leftSteps": [
+      {
+        "title": "Read the commitments",
+        "detail": "Check internal checkpoints, reviewer availability and open dependencies for each package."
+      },
+      {
+        "title": "Allocate the available slot",
+        "detail": "Set the review order using the documented readiness and dates. Name an owner for unresolved evidence and record the decision."
+      },
+      {
+        "title": "Escalate decisions that need authority",
+        "detail": "Keep reviewer allocation distinct from the signatory’s decision and any external acceptance."
+      }
+    ],
+    "centerZoneTitle": "Review readiness and ownership",
+    "upperBridge": {
+      "title": "From management to specialist",
+      "line1": "Share the approved priority, assigned reviewer and internal checkpoint.",
+      "line2": "State who owns unresolved confirmation and keep signature status visible."
+    },
+    "lowerBridge": {
+      "title": "From specialist to management",
+      "line1": "Share the versioned index, evidence state and exact gap.",
+      "line2": "A complete index supports review, not permission to submit."
+    },
+    "rightZoneTitle": "Regulatory Affairs Specialists",
+    "rightSteps": [
+      {
+        "title": "Check package metadata",
+        "detail": "Read the index, document versions, owner and approval state. Verify the controlling record against the agreed requirements."
+      },
+      {
+        "title": "Flag the blocking evidence",
+        "detail": "Record missing confirmation, outdated content reference or an unresolved reviewer. Preserve source versions."
+      },
+      {
+        "title": "Hand over the checked index",
+        "detail": "Send the package status and supporting record to the designated reviewer. Only an authorized signatory decides release or submission."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "Ask which responsibility you want to own when information is incomplete. Managers and specialists can both be hands-on, but the organization can divide portfolio decisions, individual document review and formal sign-off among different people.",
+    "roleAColumn": "Regulatory Affairs Managers",
+    "roleBColumn": "Regulatory Affairs Specialists",
+    "expandButtonLabel": "Show Assignments by setting and Moving between levels",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "A regulatory strategy or priority plan, review schedule, responsibility matrix and escalated decision record. A usable plan makes competing deadlines and capacity visible.",
+        "roleB": "A versioned submission index, evidence status log, review note or packet ready for a designated internal reviewer. It lets a second person locate the authoritative version and outstanding checks.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Tools and records",
+        "roleA": "A portfolio tracker, approval log, review calendar, controlled document repository and designated-authority records. The manager needs to see workload as well as which people can decide.",
+        "roleB": "A document management system, item index, metadata history and version-control records. Where files use FDA’s electronic common technical document (eCTD) framework, the format and scope depend on the applicable requirements.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Authority and handoff",
+        "roleA": "The manager obtains or assigns review and escalates resource or timing conflicts within delegation. A role-specific signatory can control submission. A regulator may later accept or decide something under its own processes.",
+        "roleB": "The specialist verifies document metadata, proposes changes and records why an item remains open. A reviewer may approve an internal stage. The specialist does not sign or send unless the organization separately authorizes it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Setting and trade-offs",
+        "roleA": "Portfolio reviews can involve competing stakeholders, late requests and hard decisions about limited review capacity. An unclear delegation can create repeated delays. Ask about cross-team availability and who resolves disputed priorities.",
+        "roleB": "Package preparation can involve repeated reconciliation, revision and coordination around review deadlines. Tiny version errors have consequences even when the material is administratively simple. Ask whether the job offers context and review feedback.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Training and first responsibility",
+        "roleA": "O*NET reports multiple occupational preparation paths. Management often builds on prior responsibility for whole projects or regulated operations. Ask how the employer assesses judgment and experience.",
+        "roleB": "Specialist openings can value relevant education, writing and project or documentation experience. Identifying what a record actually proves is a stronger sample than listing a tool. Check the specific industry and role.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Assignments by setting",
+        "roleA": "Managers can oversee several submissions, licenses or other compliance projects. A smaller team may assign direct document review as well. Check which decisions a vacancy expects the manager to own.",
+        "roleB": "A specialist can focus on submission records, formal communications and document maintenance, or help shape a specific project’s strategy. Ask whether you would recommend changes and whose approval is required.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Moving between levels",
+        "roleA": "To return to a specialist role, show you can verify exact references, close a documented gap and keep your assessment separate from approval.",
+        "roleB": "To move toward management, add capacity planning, assigned risk and reviewer coordination. Show how you preserve signature and regulator responsibilities while resolving a scheduling conflict.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One review slot and two unsigned packages",
+    "summary": "This simulated example concerns only document metadata, ownership and internal approvals. No contents, systems or regulated processes are operated.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "Package A4 is complete for internal review. B7 lacks written confirmation. Both are unsigned. Their internal deadlines are different, and there is one review slot today.",
+    "triggerCaveat": "The roles and deadlines are synthetic. Public FDA information illustrates a regulatory document context, not a release or filing instruction.",
+    "rows": [
+      {
+        "stage": "Reconcile package readiness",
+        "roleLabel": "Regulatory affairs specialist",
+        "tone": "roleB",
+        "verifiedFacts": "The index and version record show A4 complete for review.",
+        "openGaps": "B7 lacks the designated owner’s confirmation, and neither package has sign-off.",
+        "actionAndApproval": "Record both states and the exact missing document. Put the B7 owner and planned internal checkpoint in the tracker."
+      },
+      {
+        "stage": "Allocate review",
+        "roleLabel": "Regulatory affairs manager",
+        "tone": "roleA",
+        "verifiedFacts": "A4 can use the available internal review slot. B7 remains held.",
+        "openGaps": "B7 depends on a follow-up confirmation and another review decision.",
+        "actionAndApproval": "Assign today’s slot to A4. Schedule a B7 check with the designated owner before the internal deadline and preserve both unsigned states."
+      },
+      {
+        "stage": "Record review and sign-off separately",
+        "roleLabel": "Reviewer and signatory",
+        "tone": "roleB",
+        "verifiedFacts": "The reviewer can confirm the checked version and status.",
+        "openGaps": "Approval to enter review is not permission to send a file.",
+        "actionAndApproval": "The internal reviewer checks the package. The designated signatory separately approves or declines any eventual submission."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Verify the scheduling decision and both approval states",
+    "recoveryAcceptanceCriteria": "The review tracker shows which package received the slot, the role assigned to the missing evidence and when it will be checked. Both original records remain traceable. A dated signatory decision would require its own record.",
+    "defenseLayerNote": "Internal presentation, internal release and regulator acceptance are different states. Don’t use one to imply the others."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "Neither occupational title has a separately published wage distribution in this comparison. The broader figures can be read as labor-market context.",
+    "salaryHeading": "What the U.S. wage figures measure",
+    "salaryBody": "The Managers, All Other 25th percentile of $102,880 lies between the Compliance Officers median of $80,730 and 75th percentile of $109,010. May 2025 U.S. BLS OEWS annual p10, p25, p50, p75 and p90 were $74,300, $102,880, $141,900, $186,300 and $238,270 for Managers, All Other (11-9199), the residual group O*NET uses for Regulatory Affairs Managers. Compliance Officers (13-1041), the broader wage reference for Regulatory Affairs Specialists, were at $48,220, $61,280, $80,730, $109,010 and $133,720. Both are U.S. same-period annual straight-time gross wages for covered employees, excluding overtime premiums and benefits. The difference does not establish a promotion or occupation-specific pay premium.\n\nA specialist role can have base salary or contract pay and separate terms tied to level or time. A managerial offer may add variable pay based on company or performance terms. Ask which wage, incentive, expenses and time are guaranteed, and what changes when a responsibility is added.\n\nCompare actual same-city offers at similar stages on guaranteed pay, hours, travel and funded training. Use a five-year calendar for net training expenses, fees, loan costs, paid learning time and regular earnings. Include a scenario in which promotion or bonus timing differs from the initial expectation.",
+    "certs": [
+      {
+        "name": "Federal submission format and professional credentials",
+        "officialScope": "FDA’s electronic common technical document materials identify applicable contexts and standardized electronic submission information. Regulatory Affairs Certification (RAC) is a professional credential offered by RAPS.",
+        "workplaceBoundary": "A format, credential and assigned signature authority serve different purposes. No general right to submit follows from the professional title.",
+        "verificationTips": "Check the employer’s training and document responsibilities, and read the actual delegated authority record.",
+        "officialLinks": [
+          {
+            "label": "FDA eCTD overview",
+            "href": "https://www.fda.gov/drugs/electronic-regulatory-submission-and-review/electronic-common-technical-document-ectd"
+          },
+          {
+            "label": "FDA guidance scope",
+            "href": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-regulatory-submissions-electronic-format-certain-human-pharmaceutical-product-applications"
+          },
+          {
+            "label": "RAPS Regulatory Affairs Certification",
+            "href": "https://www.raps.org/certify-advance/credentials/rac.html"
+          }
+        ]
+      },
+      {
+        "name": "California organizational licensing example",
+        "officialScope": "California CDPH publishes licensing information for certain drug and medical device businesses in the state. The agency describes which kinds of entities and applications enter its process.",
+        "workplaceBoundary": "The state program applies to facilities or firms within its scope. It does not license a person as a regulatory affairs manager or specialist.",
+        "verificationTips": "Confirm whether this state program and entity are relevant to the role. Keep state licensing distinct from a federal dossier and internal sign-off.",
+        "officialLinks": [
+          {
+            "label": "California CDPH manufacturer licensing information",
+            "href": "https://www.cdph.ca.gov/Programs/CEH/DFDCS/Pages/FDBPrograms/DrugandMedicalDeviceManufacturerLicensingInformation.aspx"
+          }
+        ]
+      },
+      {
+        "name": "New York organizational registration example",
+        "officialScope": "New York’s Office of the Professions publishes an out-of-state manufacturer, wholesaler or repacker registration pathway for relevant firms.",
+        "workplaceBoundary": "Registration applies to qualifying entities in its context. It does not establish who signs a specific internal package or whether the regulator has accepted a filing.",
+        "verificationTips": "Confirm the entity, registration status and who signs in the organization. Record each of those decisions separately.",
+        "officialLinks": [
+          {
+            "label": "New York out-of-state firm registration",
+            "href": "https://www.op.nysed.gov/professions/pharmacy-establishments/information/application-requirements-forms-manufacturer"
+          },
+          {
+            "label": "NYSED registration form scope",
+            "href": "https://www.op.nysed.gov/sites/op/files/prof/pharm/oos500mwr.pdf"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to check before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Priority authority",
+        "question": "Which reviews and resourcing can I assign, and which changes require separate acceptance?"
+      },
+      {
+        "label": "File ownership",
+        "question": "Who decides the controlling version when several records disagree?"
+      },
+      {
+        "label": "Growth and pay",
+        "question": "What is the regular compensation and what review responsibilities would change with the next level?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolio",
+    "title": "Four weeks of approval and compliance metadata",
+    "summary": "Use invented records and public agency scope notes. Each exercise is independent. No technical product material, regulated process or real submission is involved.",
+    "tracks": [
+      {
+        "id": "plan-1",
+        "title": "Manager track",
+        "badge": "Review priority and authority",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create an invented portfolio table for four tasks, two reviewers and three checkpoints. Produce a priority memo that lets a reader confirm every assignment against availability."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the California and New York agency pages to create a two-column scope reference. List only administrative entity categories and information owners, and mark one criterion you cannot determine from each public page."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write an approval responsibility matrix for a mock office with six roles. Give clear distinctions among author, reviewer, priority owner and signatory, and ask a reader to verify each handoff."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Design a synthetic capacity-change record for three work items. Produce an updated decision note that preserves the original review schedule and flags what remained unsigned."
+          }
+        ]
+      },
+      {
+        "id": "plan-2",
+        "title": "Specialist track",
+        "badge": "Index and status evidence",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the FDA public overview to prepare a vocabulary card with five concepts about scope, version and metadata. Attach source locations so another reader can check each technical term at a high level."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create an invented six-entry document index with internal IDs, versions and review states. Include one deliberately inconsistent date and give the reader a traceable correction query."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build a confirmation tracker for three synthetic sources and four administrative checks. State which source provides each approval and mark what is unavailable."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a comparison of two synthetic index versions with a separate correction and evidence log. Ask a reviewer to reproduce two differences and confirm the final signature status."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Choose the kind of review you would like to own",
+    "summary": "Use the skill samples to test your interest. Compare time, scope and responsibilities independently in actual job descriptions.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Assign an owner",
+        "summary": "Name who supplies an approval, who checks it and who decides whether it is sufficient.",
+        "interviewQuestions": [
+          "Who does the team ask when an approval path is unclear?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Trace a version",
+        "summary": "Record exact identifiers and what evidence is missing before accepting a file.",
+        "interviewQuestions": [
+          "Where do reviewers verify that they saw the controlling version?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Prioritize under a constraint",
+        "summary": "Use a mock calendar to allocate a scarce review slot and document the remaining gap.",
+        "interviewQuestions": [
+          "Who resolves conflicts when several internal dates overlap?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Calendar pressure",
+        "summary": "Check duration, expected availability and deadline coverage.",
+        "interviewQuestions": [
+          "Who covers work when several dates move together?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Review depth",
+        "summary": "Find out whether the role reviews evidence or mainly maintains status.",
+        "interviewQuestions": [
+          "Which review activities do staff take on as they progress?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Accountability",
+        "summary": "Compare opportunities to coordinate a portfolio and handle a specific packet.",
+        "interviewQuestions": [
+          "Which sign-offs or assignments would be made under my responsibility?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which project and staffing decisions would I own, and who holds final submission authority?",
+      "Would I own the index, confirmations and review materials for a package, or handle a narrow part of the document flow?"
+    ],
+    "crossTrackNote": "Passing a desk practice check does not determine authorization. Check the actual employer and role separately.",
+    "offlinePrintHint": "Use synthetic task lists and approval records for work samples."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with one remaining review slot",
+    "summary": "Choose either track. Read for one minute, draft for three, and check for one. All records are synthetic. The references explain public administrative scope only.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "The office has one internal review slot on Tuesday at 1 p.m. A4 has a matching index and completion record and is due for internal review by 2 p.m. Tuesday. B7 has an index but lacks the assigned owner’s written confirmation. Its check with that owner is 10 a.m. Wednesday and its internal deadline is noon Wednesday. Both packages remain unsigned."
+      },
+      {
+        "text": "The specialist checks the index and confirmation. The manager assigns reviewer capacity. The internal reviewer verifies the package selected for review. The designated signatory separately decides whether a later submission is authorized. No external deadline or filing is shown."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "FDA eCTD scope overview",
+        "href": "https://www.fda.gov/drugs/electronic-regulatory-submission-and-review/electronic-common-technical-document-ectd"
+      },
+      {
+        "label": "New York public entity registration context",
+        "href": "https://www.op.nysed.gov/professions/pharmacy-establishments/information/application-requirements-forms-manufacturer"
+      }
+    ],
+    "taskA": {
+      "title": "A. Draft the capacity and approval note",
+      "instruction": "Allocate the one slot using readiness and deadline. Give the B7 follow-up and deadlines, the status of both signatures, and all responsible owners."
+    },
+    "taskB": {
+      "title": "B. Draft the index status handoff",
+      "instruction": "Document the one review-ready package and the missing evidence. Preserve all times, owners and both signature states."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass by meeting every Common check and every check for your selected track.",
+    "rubricItems": [
+      "Common: Identify A4 as the only one of the two packages ready for internal review and confirm both are unsigned.",
+      "Common: Name functional reviewer and distinct signatory, with all four internal times.",
+      "Track A: Assign the Tuesday 1 p.m. slot to A4 and preserve B7’s deadline.",
+      "Track A: Leave B7 held for assigned-owner confirmation at its scheduled check.",
+      "Track B: Confirm A4 index and completion match and B7 lacks owner confirmation.",
+      "Track B: State that manager allocates capacity and no external action is authorized."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "One of two packages is ready. The specialist checks A4’s matching index and completion record. I would assign A4 the Tuesday 1 p.m. slot ahead of its 2 p.m. deadline. Hold B7 for its owner’s written confirmation at 10 a.m. Wednesday before noon Wednesday. The internal reviewer verifies the selected file. Both are unsigned, and only the designated signatory decides any eventual submission. No external deadline is given.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "A4 matches its index and completion record. B7 lacks written confirmation, so only A4 is ready for internal review. I would send both statuses to the manager for slot allocation. A4 fits Tuesday at 1 p.m., before 2 p.m. I would check with B7’s assigned owner for written confirmation Wednesday at 10 a.m., before noon. The internal reviewer checks A4. Both packages remain unsigned. Neither package is authorized for external submission. Only the designated signatory decides any later authorization."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Pick one next step to clarify whether you want to assign work across a portfolio or verify evidence inside a particular package.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Regulatory Affairs Managers",
+        "href": "/en/career/jobs/regulatory-affairs-managers"
+      },
+      {
+        "label": "Regulatory Affairs Specialists",
+        "href": "/en/career/jobs/regulatory-affairs-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "titles",
+      "question": "Is a regulatory affairs manager always the final signatory?",
+      "answer": "No title alone determines signature authority. Managers can coordinate review and priorities, while the organization assigns authorization to a particular person or role. Check the approval record for the actual package."
+    },
+    {
+      "id": "specialist",
+      "question": "Can a specialist develop strategy for an individual project?",
+      "answer": "Yes, if the role assigns it. Some specialists recommend a strategy or own an individual evidence package. Managers may still coordinate trade-offs across projects. Ask which decisions each role owns."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare pay when the wage series are broader?",
+      "answer": "Separate base pay, guaranteed time, bonus conditions and reimbursed expenses. Check whether progression includes review or authority rather than only higher document volume. Compare equivalent-stage jobs in the same city on paid time, training and benefits. Do not treat a parent-group pay difference as a promotion amount."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "An authorized document system can reveal version histories and track assigned review states. Drafting support can organize a status note. A qualified reviewer still verifies authoritative sources and the designated person decides approval. An automatically generated completion label does not replace that record."
+    },
+    {
+      "id": "registration",
+      "question": "Does a state facility registration make a person eligible to sign a submission?",
+      "answer": "An entity or establishment registration addresses a specific requirement. Personal qualifications, employer delegation and filing authority answer different questions. Read the scope and decision authority for the actual role."
+    },
+    {
+      "id": "sample",
+      "question": "What should a work sample demonstrate?",
+      "answer": "Show which records are versioned and who owns each gap or approval. A manager sample can explain priority and capacity. A specialist sample can show a clear index or discrepancy log. Keep source material synthetic or public."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations and May 2025 wage mapping",
+      "links": [
+        {
+          "label": "O*NET regulatory affairs managers",
+          "href": "https://www.onetonline.org/link/summary/11-9199.01#Tasks"
+        },
+        {
+          "label": "O*NET regulatory affairs specialists",
+          "href": "https://www.onetonline.org/link/summary/13-1041.07#Tasks"
+        },
+        {
+          "label": "Manager wage mapping",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.01"
+        },
+        {
+          "label": "Specialist wage mapping",
+          "href": "https://www.onetonline.org/link/localwages/13-1041.07"
+        },
+        {
+          "label": "May 2025 wage tables",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "label": "May 2025 survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Federal scope and two state examples",
+      "links": [
+        {
+          "label": "FDA eCTD overview",
+          "href": "https://www.fda.gov/drugs/electronic-regulatory-submission-and-review/electronic-common-technical-document-ectd"
+        },
+        {
+          "label": "FDA scoped guidance",
+          "href": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-regulatory-submissions-electronic-format-certain-human-pharmaceutical-product-applications"
+        },
+        {
+          "label": "RAPS RAC professional certification",
+          "href": "https://www.raps.org/certify-advance/credentials/rac.html"
+        },
+        {
+          "label": "California CDPH entity licensing",
+          "href": "https://www.cdph.ca.gov/Programs/CEH/DFDCS/Pages/FDBPrograms/DrugandMedicalDeviceManufacturerLicensingInformation.aspx"
+        },
+        {
+          "label": "New York firm registration",
+          "href": "https://www.op.nysed.gov/professions/pharmacy-establishments/information/application-requirements-forms-manufacturer"
+        },
+        {
+          "label": "New York registration form",
+          "href": "https://www.op.nysed.gov/sites/op/files/prof/pharm/oos500mwr.pdf"
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Document record capability",
+      "links": [
+        {
+          "label": "Microsoft version history",
+          "href": "https://support.microsoft.com/en-us/office/view-the-version-history-of-an-item-or-file-in-a-list-or-library-53262060-5092-424d-a50b-c798b0ec32b1"
+        }
+      ]
+    }
+  ]
+}

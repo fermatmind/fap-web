@@ -1,0 +1,604 @@
+{
+  "pairId": "information-security-analysts-vs-security-management-specialists",
+  "locale": "en",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "title": "Information Security Analysts vs. Security Management Specialists: Which Access Problem Will You Own?",
+  "description": "Compare digital incident triage with physical security program work, from Microsoft Sentinel and badge records to U.S. pay, hiring, and a five-minute exercise.",
+  "hero": {
+    "directAnswer": "Your laptop lights up with a sign-in alert while the front desk calls about a missing visitor badge. Both issues involve access. One sends you into identity records to find out what happened to an account. The other sends you to the site's access control register to check what happened to a credential and who owns the follow-up. Information security analysts turn digital evidence into a case a responder can act on. Security management specialists in this comparison assess how a facility protects people and property, help design its procedures, and track whether approved changes work. For your first job, the practical question is whether you would enjoy defending the chronology of an ambiguous digital event or working with people from several departments to make a physical safeguard hold up on a busy day. A hospital, university, or large employer may have both jobs on the same campus.",
+    "roleA": {
+      "badgeTitle": "Information Security Analyst",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Cyber Security Analyst, Information Security Analyst",
+      "keywords": "SIEM, identity audit log, incident triage"
+    },
+    "roleB": {
+      "badgeTitle": "Security Management Specialist",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Physical Security Specialist, Security Consultant",
+      "keywords": "Visitor badges, facility assessment, access procedures"
+    },
+    "interviewBoundaryTitle": "Find out which kind of access the job owns",
+    "interviewBoundaryQuestions": [
+      "What does a new analyst write before the incident lead decides how to classify an alert?",
+      "Who takes a physical access finding from site observation to funded correction?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe patterns of interest. Both are CIR here. The work samples, job duties, and hiring requirements below provide separate evidence about preparation and fit."
+  },
+  "topology": {
+    "title": "Two ways to turn an access concern into a decision",
+    "summary": "The analyst has to make a case another person could review from the same records. The specialist has to make a site decision that reception, facilities, and security staff can carry out consistently. A weak handoff creates work for both teams, especially when a vendor has changed its roster or a department has moved.",
+    "ariaLabel": "Three steps for reviewing digital evidence and three for reviewing physical access",
+    "leftZoneTitle": "Digital evidence",
+    "leftSteps": [
+      {
+        "title": "Separate the records",
+        "detail": "Keep the SIEM alert, identity audit log, and application permission record distinct. They answer different questions, even when they share a timestamp."
+      },
+      {
+        "title": "Build the timeline",
+        "detail": "Use a consistent time zone and mark the coverage window. Attach the source for each finding and identify what would change the classification."
+      },
+      {
+        "title": "Return the case",
+        "detail": "Send the timeline to the incident lead. Record the decision and the platform owner's evidence when the case comes back for review."
+      }
+    ],
+    "centerZoneTitle": "Access review",
+    "upperBridge": {
+      "title": "What the analyst sends",
+      "line1": "A source-linked chronology",
+      "line2": "A specific open question for the record owner"
+    },
+    "lowerBridge": {
+      "title": "What the specialist sends",
+      "line1": "A documented control gap",
+      "line2": "A named owner and evidence needed for acceptance"
+    },
+    "rightZoneTitle": "Facility protection",
+    "rightSteps": [
+      {
+        "title": "Compare the procedure with site practice",
+        "detail": "Compare the visitor rule with the issued badge register and ask how the front desk handles a shift handoff."
+      },
+      {
+        "title": "Propose a correction",
+        "detail": "Document the missed step, choose a workable correction and identify time, staffing, or vendor dependencies."
+      },
+      {
+        "title": "Confirm the result",
+        "detail": "Send the proposal to the site manager and ask the authorized operator to return a dated record showing the correction worked."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What you spend the week producing",
+    "summary": "Compare the hands-on records first. Then expand the table to see what might make a specific offer hard to live with.",
+    "roleAColumn": "Information Security Analyst",
+    "roleBColumn": "Security Management Specialist",
+    "expandButtonLabel": "Show work environment, entry route, and progression",
+    "collapseButtonLabel": "Hide work environment, entry route, and progression",
+    "rows": [
+      {
+        "id": "main-deliverable",
+        "dimension": "Main deliverable",
+        "roleA": "A case record someone on the next shift can recheck. It includes a finding, a source trail, a confidence boundary, and a named follow-up. A risk-oriented role may instead focus on evidence for a control assessment.",
+        "roleB": "A site risk assessment or corrective action register. A useful entry explains which activity the existing procedure fails to cover, names who controls the correction, and describes what would count as proof.",
+        "defaultVisible": true
+      },
+      {
+        "id": "frontline-tools-and-materials",
+        "dimension": "Frontline tools and materials",
+        "roleA": "Microsoft Sentinel is one example of a SIEM with incident timelines. An identity audit log supplies records of directory changes, while a case system preserves the assignment and status. Spend time learning which record exists and who can verify it.",
+        "roleB": "The access control register, visitor badge desk record, site walk notes, and vendor work order are materials for this kind of program. A badge-system export and a signed visitor record document separate parts of the same process.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers-and-work-cycles",
+        "dimension": "Employers and work cycles",
+        "roleA": "BLS identifies computer firms, consulting firms, and business and financial employers. Internal teams may organize work around service coverage. Consulting assignments may emphasize a defined assessment or client handoff. Ask which arrangement determines your backlog.",
+        "roleB": "Federal facilities are one documented setting. The work also makes sense wherever an employer maintains a physical access program across sites. A campus opening, vendor change, or scheduled facility review offers distinct assignments. Ask whether the vacancy supports one site or a regional portfolio.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority-and-sign-off",
+        "dimension": "Authority and sign-off",
+        "roleA": "The analyst can distinguish observed activity from an unverified explanation and recommend escalation. The playbook identifies who can close an incident and who can approve any production account change.",
+        "roleB": "The specialist can write a finding and propose a visitor or badge procedure. An assigned manager can approve a change. The department responsible for facilities or access administration documents its completion.",
+        "defaultVisible": true
+      },
+      {
+        "id": "what-counts-as-done",
+        "dimension": "What counts as done",
+        "roleA": "Another reviewer can identify the source rows, understand the decision, and pick up any unresolved verification task. A benign explanation can be a strong outcome when the records support it.",
+        "roleB": "The owner returns evidence that a program change works: a dated register reconciliation, a procedure signed off by the proper owner, or an observed trial against an agreed acceptance rule. The report should retain any remaining exposure.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-environment",
+        "dimension": "Work environment",
+        "roleA": "Sustained screen time and incomplete data can be tiring. Ask about after-hours coverage, how often a case arrives with missing context, and how much time is protected for investigation before a handoff.",
+        "roleB": "A site visit can mean walking buildings and reviewing spaces while they are open. Closing findings can require repeated follow-up with front desk leads or vendors. Ask which sites require travel and who helps when departments disagree over the correction.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry-route",
+        "dimension": "Entry route",
+        "roleA": "BLS lists a bachelor's degree and related work experience as typical entry preparation. A help desk or identity operations background supplies evidence about access requests and handovers. Build an example that shows you can separate a fact from an assumption.",
+        "roleB": "A facilities or protective-services background can supply evidence about site procedures. Document an inspection observation, how you checked the policy, and how the correction was verified. If you have managed badge records, show the audit trail and what you did with unresolved entries.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Progression",
+        "roleA": "Look for paths to owning a category of cases, assessing controls across teams, or reviewing a new analyst's evidence. The change in scope is visible when a supervisor starts relying on your disposition or review.",
+        "roleB": "Ask how the employer distinguishes one-site assessments from portfolio standards, procurement review, vendor oversight, and responsibility for accepting site risk. Those are different responsibilities even when a job title stays the same.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When a missing badge and a sign-in alert arrive together",
+    "summary": "A short campus scenario shows what two specialists can establish before anyone approves a change. The people and records are simulated. The two approval paths are assigned for this scenario.",
+    "triggerLabel": "Starting point: ",
+    "triggerBody": "A contractor's visitor badge lacks a return entry. The same morning, the identity team notices a sign-in associated with a contractor account. The campus wants a status update before the next visitor shift.",
+    "triggerCaveat": "The two records involve the contractor program. Their shared date does not identify a badge user or establish a link to the digital account.",
+    "rows": [
+      {
+        "stage": "Review the account record",
+        "roleLabel": "Information Security Analyst",
+        "tone": "roleA",
+        "verifiedFacts": "The SIEM case points to an identified account and a source event. The directory audit export shows the account was in the contractor group at the time of day recorded.",
+        "openGaps": "Current sponsor authorization and the person's identity are still unverified. The sign-in event says nothing about badge custody.",
+        "actionAndApproval": "Send the scoped timeline to the incident lead, who records disposition. If an account change is approved by the identity owner, an authorized identity administrator executes it and attaches the resulting record."
+      },
+      {
+        "stage": "Reconcile badge custody",
+        "roleLabel": "Security Management Specialist",
+        "tone": "roleB",
+        "verifiedFacts": "Reception's worksheet shows a badge was issued and has no recorded return. The site rule names a sponsor for each temporary issuance.",
+        "openGaps": "The absent entry does not establish whether the badge was returned late, left at a different desk, or remains outstanding.",
+        "actionAndApproval": "Ask the reception lead and sponsor to reconcile custody. Submit any procedure change to the site manager. Only the authorized access administrator changes the badge system after any needed approval."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Accept each outcome on its own evidence",
+    "recoveryAcceptanceCriteria": "The incident lead can close the digital case against the identity record and documented sponsor answer or keep it open with an assigned verification task. The site manager can accept the physical correction when the returned badge has a matching custody record or the corrective action is documented for an outstanding badge, and reception demonstrates a clean end-of-shift reconciliation. A status report can show one lane resolved and the other still open.",
+    "defenseLayerNote": "An access program gets value from both records. A clean visitor register helps the facility establish custody, while a complete audit trail helps the analyst determine what happened to digital access. Neither record transfers approval authority."
+  },
+  "payAndCerts": {
+    "title": "Wages, offer terms, and the credentials that matter",
+    "summary": "The analyst has a national occupation line. The specialist belongs to a larger business-operations line. You can still evaluate two actual offers by holding location, responsibilities, and guaranteed compensation constant.",
+    "salaryHeading": "Read the wage rows before comparing offers",
+    "salaryBody": "The 90th percentile of the broad business-operations group is above the analyst median, yet the broad group's percentiles cannot tell you the ranking of a physical security specialist. In May 2025 U.S. BLS OEWS annual dollars, the 10th, 25th, 50th, 75th, and 90th percentiles were $75,090, $97,810, $129,180, $163,500, and $199,850 for the exact Information Security Analysts line (15-1212). Business Operations Specialists, All Other (13-1199) recorded $47,880, $62,640, $83,050, $114,010, and $150,010. The latter is the residual parent of the specialist profile, 13-1199.07. The period, national market, and units match. The job coverage differs, so subtracting the medians would misstate the title-to-title gap. OEWS measures straight-time gross pay for covered employees, excluding overtime premiums and employer benefits.\n\nAt a monitoring team, base pay covers a defined role. A written offer may separately address overnight shifts, an on-call stipend, overtime for eligible work, or variable pay. At a facilities employer, the offer may combine base pay with travel reimbursement or variable compensation. Reimbursement covers an expense and belongs on a different line from earnings. Match responsibility to grade: handling case intake and making a final classification are different assignments, as are conducting site reviews and accepting compliance risk for a multi-site portfolio. A certificate may qualify you for an interview without changing the grade.\n\nCompare same-city offers at the same scope using annual base, guaranteed differentials, and expected hours as the first pass. Keep callout pay, bonus, benefit cost, and travel on separate lines. For a degree route, estimate tuition and fees after grants, borrowing costs, and any income forgone. For a paid support or facilities entry role, estimate months until the first paycheck and whether the job offers supervised work on the deliverables you want to own. Project five years of net cash and outstanding debt under each route. Early earnings may be higher when training is paid, while access to a later grade depends on the employer's experience and education rules.",
+    "certs": [
+      {
+        "name": "CompTIA Security+",
+        "officialScope": "CompTIA describes an assessment of foundational cybersecurity knowledge, including security operations and governance.",
+        "workplaceBoundary": "Employers can use an industry certification as a hiring signal or a contract requirement. Work inside identity systems still requires employer permission.",
+        "verificationTips": "Compare the listed credential with the employer's actual hiring language before buying an exam. Check whether the relevant version and training are reimbursed.",
+        "officialLinks": [
+          {
+            "label": "CompTIA Security+ credential guide",
+            "href": "https://comptiacdn.azureedge.net/webcontent/docs/default-source/public-documents/security-701-certification-guide_oct-final-%281%29.pdf"
+          }
+        ]
+      },
+      {
+        "name": "ASIS Physical Security Professional",
+        "officialScope": "ASIS PSP covers physical security assessment, design and implementation. ASIS lists experience and employment eligibility requirements.",
+        "workplaceBoundary": "This is a professional credential. State registrations for regulated guard or contractor duties have their own rules.",
+        "verificationTips": "Check your work history against the ASIS domains and confirm which eligibility route your experience satisfies before paying the fee.",
+        "officialLinks": [
+          {
+            "label": "ASIS Physical Security Professional",
+            "href": "https://www.asisonline.org/certification/physical-security-professional/"
+          }
+        ]
+      },
+      {
+        "name": "State guard and employer rules",
+        "officialScope": "California describes separate proprietary officer and employer registration. Texas DPS describes notice and registry requirements for the internal departments it covers and separate licensing for regulated third-party services.",
+        "workplaceBoundary": "The statutes and agencies distinguish the duties an individual performs from a business registration. Writing an internal assessment does not on its own make its author a registered guard or authorize a company to sell contract services.",
+        "verificationTips": "Look for the actual duty list, employer structure and state. Ask whether the job includes registered guard work or regulated services in addition to program review.",
+        "officialLinks": [
+          {
+            "label": "Texas DPS internal security registration",
+            "href": "https://www.dps.texas.gov/section/private-security/private-business-internal-security-registration-requirement"
+          },
+          {
+            "label": "California proprietary employer registration",
+            "href": "https://bsis.ca.gov/forms_pubs/ppse_fact.shtml"
+          },
+          {
+            "label": "California proprietary officer registration",
+            "href": "https://www.bsis.ca.gov/forms_pubs/ppso_fact"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check what comes with the grade",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Coverage",
+        "question": "May I see a sample coverage calendar and the pay treatment for overnight callbacks?"
+      },
+      {
+        "label": "Decision rights",
+        "question": "Which incident dispositions or site findings can someone at my grade sign, and what evidence do I need for the next grade?"
+      },
+      {
+        "label": "Training",
+        "question": "Which courses, exam fees, and paid hours are confirmed in writing? What happens if the employee leaves soon after reimbursement?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and job conditions separately",
+    "summary": "You can be good at building an evidence trail and still dislike the schedule the analyst role requires. The physical security role can fit your interest in site procedures and still involve more travel than you can take on. Use one list to identify what you can show and the other to identify what you can sustain.",
+    "skillsHeading": "What you can show",
+    "skillsOptions": [
+      {
+        "id": "an-auditable-chronology",
+        "track": "roleA",
+        "label": "An auditable chronology",
+        "summary": "Turn separate records into one timeline that preserves original dates and record IDs. Make gaps and alternate explanations visible to the next reviewer.",
+        "interviewQuestions": [
+          "Can I see a redacted example of a case that was handed off with an unresolved observation?"
+        ]
+      },
+      {
+        "id": "a-usable-site-finding",
+        "track": "roleB",
+        "label": "A usable site finding",
+        "summary": "Describe an observed gap, attach the relevant procedure, and name a correction the facility can verify without guessing who signed it.",
+        "interviewQuestions": [
+          "Can you show a sanitized example of an inspection finding and the evidence accepted to close it?"
+        ]
+      },
+      {
+        "id": "vendor-follow-through",
+        "track": "roleB",
+        "label": "Vendor follow-through",
+        "summary": "Compare what a vendor said it delivered with the work order's acceptance terms and record exceptions for the site owner.",
+        "interviewQuestions": [
+          "Do junior specialists join acceptance reviews or mainly arrange the site visit?"
+        ]
+      }
+    ],
+    "conditionsHeading": "What you can sustain",
+    "conditionsOptions": [
+      {
+        "id": "after-hours-coverage",
+        "track": "roleA",
+        "label": "After-hours coverage",
+        "summary": "Consider the interruption to sleep or study and the time you need to get back to focused work the next day.",
+        "interviewQuestions": [
+          "How are consecutive weekends and overnight alerts assigned during someone's first quarter?"
+        ]
+      },
+      {
+        "id": "walking-and-travel",
+        "track": "roleB",
+        "label": "Walking and travel",
+        "summary": "Separate routine building walks from assignments that require travel between sites or work around public hours.",
+        "interviewQuestions": [
+          "Where would I travel in a normal week and when do walk-throughs start?"
+        ]
+      },
+      {
+        "id": "disagreement-over-corrections",
+        "track": "roleB",
+        "label": "Disagreement over corrections",
+        "summary": "Expect to explain why a proposed procedure is workable for the people who have to follow it. Make room for feedback from reception or custodial staff.",
+        "interviewQuestions": [
+          "Who helps resolve disagreements about the cost or staffing for an approved correction?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which real output would my supervisor use to decide that I am ready for more responsibility?"
+    ],
+    "crossTrackNote": "Use evidence from each column on its own. A strong match on one side can coexist with a deal-breaking schedule or travel constraint on the other.",
+    "offlinePrintHint": "Keep separate notes for the example you can show and the condition you need to verify."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Two five-minute access reviews",
+    "summary": "Choose either track and set a five-minute timer. Spend one minute reading, three writing, and one checking your note. Everything you need is below. The rows are simulated and the original documents explain the real records behind them.",
+    "publicLinks": [
+      {
+        "label": "Microsoft Sentinel incident investigation",
+        "href": "https://learn.microsoft.com/en-us/azure/sentinel/incident-investigation"
+      },
+      {
+        "label": "ISC Risk Management Process for federal facilities",
+        "href": "https://www.cisa.gov/sites/default/files/2025-07/The_Risk_Management_Process_2024_Edition.pdf"
+      }
+    ],
+    "factSummary": "C-14 campus access review, simulated. All times are local on June 4. The digital case and front-desk sheet use the same contractor program label. A common label does not match a person or prove the two records concern the same action.\n\nDigital records: D1 records a successful sign-in for contractor account A17 at 09:05. D2 shows the account was assigned to the contractor group at 09:00. The identity owner's sponsor confirmation has not been received. The incident lead decides disposition and the identity owner authorizes changes performed by the identity administrator.\n\nSite records: F1 shows badge B24 was issued at 08:40 with a return scheduled by 10:00. F2 is the 10:15 desk reconciliation and has no return entry for B24. The site manager approves procedure changes and the access administrator performs approved system changes. Reception can check the original custody sheet.",
+    "taskA": {
+      "title": "Write a case note",
+      "instruction": "Write four short lines: case and scope, observations by record ID, the missing evidence, and your next step with the decision owner. Include the executing role only if a change is approved."
+    },
+    "taskB": {
+      "title": "Write a corrective-action note",
+      "instruction": "Using the same four lines, record the expected return, what was missing at reconciliation, the confirmation needed, and who approves and performs any change. Leave identities separate."
+    },
+    "rubricTitle": "Check your evidence and handoff",
+    "rubricPassRule": "Check both Common items and both items for the track you chose.",
+    "rubricItems": [
+      "Common: Name C-14 and keep the two access records separate.",
+      "Common: Identify one unresolved fact and the person or team that can verify it.",
+      "Track A: Cite D1 and D2 and give their recorded times.",
+      "Track A: Name the incident lead's decision and the identity owner and administrator's separate roles.",
+      "Track B: Cite F1 and F2 and distinguish the return deadline from the time checked.",
+      "Track B: Name the site manager and the authorized access administrator."
+    ],
+    "sampleAnswerA": "C-14 digital lane. D1 shows a successful sign-in for A17 at 09:05 and D2 records the contractor-group assignment at 09:00. These records give no basis for linking A17 to badge B24. Sponsor confirmation is still outstanding. Ask the identity owner to verify sponsorship, then send the source rows and the unresolved item to the incident lead to decide disposition. If the identity owner authorizes a change, the identity administrator performs it and attaches the result.",
+    "sampleAnswerB": "C-14 site lane. F1 records B24 issued at 08:40 and due back at 10:00. F2 shows there was no return entry at the 10:15 reconciliation. Have reception check the original custody sheet before describing the badge as still outstanding. The digital sign-in is a separate record. If a procedure correction is needed, send the finding to the site manager for approval. The authorized access administrator makes any separately approved system change and records the result.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "thirtyDayPlugin": {
+    "badge": "Portfolio practice",
+    "title": "Build one record you would be willing to hand over",
+    "summary": "Choose a lane and keep the work on paper. Use public guidance and synthetic evidence. Each week adds a different artifact you can take to a mentor or discuss during an interview.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Digital investigation records",
+        "badge": "Analysis",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Build a one-page evidence inventory from the NIST incident-response guidance and the Microsoft identity log overview. Include fields for provenance, collection window, retention limits and a named record owner. The page is done when a reviewer can tell which four pieces of information each source can supply."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a chronology from six synthetic records, including one late-arriving line and one record in a different time zone. Include both the original and normalized times. Have a peer read it and identify the sequence without asking how you converted it."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write an incident briefing for a manager using the chronology. Put the verified finding, competing explanation, and decision request on separate lines. Add a revision box that preserves the original conclusion when new information arrives."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a one-page quality review for someone else's synthetic chronology. Identify a missing time window, a source attribution problem, and a premature conclusion. For each one, write exactly what the case owner would need to find to resolve it."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Physical security program records",
+        "badge": "Facility program",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the public ISC Risk Management Process to draft a plain-language intake sheet for a hypothetical shared office. Identify the service provided, two groups using the space and the parties who can approve corrections. A reviewer should be able to tell which authority is simulated."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make an access policy comparison for reception and a tenant department. Use an invented policy and a synthetic desk record. Show who hands off the visitor list, what proof demonstrates reconciliation, and how an unanswered item is assigned."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Prepare a vendor acceptance sheet for a proposed change to a visitor sign-out form. Use document revision and staff acknowledgment as evidence. Include a place for disputed items and the meeting or record where the manager would decide them."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a closeout report with one simulated finding accepted and one open. Give each finding a dated disposition, evidence requirement and accountable owner. A reader should know immediately what needs to happen on the next shift."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use the tool that answers your current question, or read the individual role profile.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest exploration",
+        "meta": "60 questions",
+        "tone": "accent",
+        "title": "Holland Career Interest Test",
+        "description": "Explore interests across evidence analysis and people-facing site work.",
+        "purposeHint": "Use when choosing a first direction.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work-style exploration",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Check whether coverage and site conditions match a workable week.",
+        "purposeHint": "Use to examine working conditions.",
+        "ctaLabel": "Explore work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare careers",
+        "meta": "Two careers",
+        "tone": "roleA",
+        "title": "Career Comparison",
+        "description": "Compare the next pair of roles from your shortlist.",
+        "purposeHint": "Use when choosing between two other roles.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview preparation",
+        "meta": "Worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Save separate interview questions for a digital team and a site team.",
+        "purposeHint": "Use before a hiring conversation.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the two occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Information Security Analyst",
+        "href": "/en/career/jobs/information-security-analysts"
+      },
+      {
+        "label": "Security Management Specialist",
+        "href": "/en/career/jobs/security-management-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "is-a-security-analyst-title-enough-to-choose-a-career-track",
+      "question": "Is a Security Analyst title enough to choose a career track?",
+      "answer": "For a digital role, look for incident records, identity evidence and work with platform owners. For a physical role, look for site assessments, access policy, and follow-through on corrections. The two can appear under overlapping job labels. Read what you would produce each week. A role that adds guard deployment, theft investigations, or contract security services may have a different hiring profile. Federal position titles also distinguish physical, personnel, and information security work, so a federal grade or credential should be interpreted with its series and duty statement."
+    },
+    {
+      "id": "what-should-i-compare-in-two-security-offers-at-the-same-level",
+      "question": "What should I compare in two security offers at the same level?",
+      "answer": "For a monitoring job, put guaranteed salary and written overnight or callout terms in one column. For a site program job, separate guaranteed compensation from mileage reimbursement and discretionary awards. Then check what the next level actually owns: incident dispositions and control scope on one side, or acceptance decisions and vendor standards on the other. Look for evidence that the junior role produces a disposition or a tracked finding. A job limited to passing alerts along or logging completed visits gives you fewer examples of owning the next decision. Hold city and grade constant, then compare base pay, guaranteed premiums, duty hours, employee benefit contributions and unreimbursed commuting or travel. Use the signed offer for any fixed-to-variable split."
+    },
+    {
+      "id": "where-can-a-career-changer-start",
+      "question": "Where can a career changer start?",
+      "answer": "An IT support worker can build toward digital analysis by documenting how access tickets were verified and routed. A facilities or operations worker can build toward site security by showing how a procedure was turned into an auditable routine. Use one sanitized record from prior work if you can share it lawfully, or recreate the structure with invented data. Be specific about who reviewed your work and when you escalated a decision. If a job screen requires a degree or a specified amount of experience, look for feeder jobs and posted equivalency rules before paying for a training program."
+    },
+    {
+      "id": "do-the-credentials-replace-state-licensing-or-work-authorization",
+      "question": "Do the credentials replace state licensing or work authorization?",
+      "answer": "For internal digital analysis, start with the employer's degree, experience and access requirements. For physical security program work that includes guard duties or services to outside clients, check the specific state and the actual activity. California's proprietary officer and employer categories have particular coverage. Texas distinguishes an internal department's notice or registration duties from licensing for third-party services. Security+ and PSP demonstrate different competencies. Approval to operate an access system or sign a correction comes from a defined work role."
+    },
+    {
+      "id": "what-can-automation-or-ai-handle-in-these-jobs-in-2026",
+      "question": "What can automation or AI handle in these jobs in 2026?",
+      "answer": "A provisioned Microsoft Sentinel Security Copilot can summarize alerts already grouped in an incident. A facility access system can sort or export recorded badge events for a register reconciliation. Analysts still check original identity records and whether an incident conclusion follows. Site specialists still need the desk or sponsor to resolve custody and the manager to approve a correction. Treat a generated timeline as a draft and preserve a direct source for each consequential statement. An export can show a recorded swipe without telling you whether the visitor completed the required handoff."
+    },
+    {
+      "id": "does-a-physical-security-program-job-mean-a-less-disruptive-schedule",
+      "question": "Does a physical security program job mean a less disruptive schedule?",
+      "answer": "A project-based facilities role can suit someone who prefers planned walk-throughs. A multi-site role with coverage responsibilities can involve travel or urgent calls. Digital analysts can work either scheduled coverage or a mix of daytime review and emergency availability. Ask to see an anonymized month of coverage and which assignments reach your grade. The answer matters more to your week than whether the vacancy is labeled hybrid. Some duties bring you to a site or require access to a secured environment even when another part of the work can be performed remotely."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-wages",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET Information Security Analysts",
+          "href": "https://www.onetonline.org/link/summary/15-1212.00"
+        },
+        {
+          "label": "O*NET Security Management Specialists",
+          "href": "https://www.onetonline.org/link/summary/13-1199.07"
+        },
+        {
+          "label": "BLS Information Security Analysts handbook",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm"
+        },
+        {
+          "label": "May 2025 OEWS Information Security Analysts",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=150000&measure=01&occupation=151212&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Business Operations Specialists, All Other",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=130000&measure=01&occupation=131199&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "Federal Student Aid net cost",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        },
+        {
+          "label": "U.S. Department of Labor overtime",
+          "href": "https://www.dol.gov/agencies/whd/overtime"
+        }
+      ]
+    },
+    {
+      "id": "work-records-and-federal-examples",
+      "title": "Work records and federal examples",
+      "links": [
+        {
+          "label": "Microsoft Sentinel incident investigation",
+          "href": "https://learn.microsoft.com/en-us/azure/sentinel/incident-investigation"
+        },
+        {
+          "label": "ISC Risk Management Process for federal facilities",
+          "href": "https://www.cisa.gov/sites/default/files/2025-07/The_Risk_Management_Process_2024_Edition.pdf"
+        },
+        {
+          "label": "OPM Security Administration series",
+          "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/classifying-general-schedule-positions/standards/0000/gs0080.pdf"
+        },
+        {
+          "label": "NIST Incident Response, revision 3",
+          "href": "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+        },
+        {
+          "label": "Microsoft Entra audit logs",
+          "href": "https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-audit-logs"
+        },
+        {
+          "label": "Sentinel Security Copilot incident summaries",
+          "href": "https://learn.microsoft.com/en-us/azure/sentinel/sentinel-security-copilot-incident-summary"
+        },
+        {
+          "label": "Axis Entry Manager reporting",
+          "href": "https://help.axis.com/en-us/axis-a1001"
+        }
+      ]
+    },
+    {
+      "id": "state-requirements-and-credentials",
+      "title": "State requirements and credentials",
+      "links": [
+        {
+          "label": "Texas DPS internal security registration",
+          "href": "https://www.dps.texas.gov/section/private-security/private-business-internal-security-registration-requirement"
+        },
+        {
+          "label": "California proprietary employer registration",
+          "href": "https://bsis.ca.gov/forms_pubs/ppse_fact.shtml"
+        },
+        {
+          "label": "California proprietary officer registration",
+          "href": "https://www.bsis.ca.gov/forms_pubs/ppso_fact"
+        },
+        {
+          "label": "CompTIA Security+ credential guide",
+          "href": "https://comptiacdn.azureedge.net/webcontent/docs/default-source/public-documents/security-701-certification-guide_oct-final-%281%29.pdf"
+        },
+        {
+          "label": "ASIS Physical Security Professional",
+          "href": "https://www.asisonline.org/certification/physical-security-professional/"
+        },
+        {
+          "label": "Texas Occupations Code, private security",
+          "href": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1702.htm"
+        }
+      ]
+    }
+  ]
+}

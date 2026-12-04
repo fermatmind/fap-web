@@ -1,0 +1,639 @@
+{
+  "pairId": "occupational-therapists-vs-orthotists-and-prosthetists",
+  "locale": "en",
+  "title": "Occupational Therapists vs. Orthotists and Prosthetists: When Does a Task Problem Call for a Fitting Review?",
+  "description": "Compare U.S. occupational therapy with orthotics and prosthetics, from recording a daily task to checking device fit, entry routes and employee pay.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "The brace selected at a fitting visit looks fine on the paperwork. At work, the client says the strap moves while they put on a jacket. The occupational therapist records what happens in the activity. The orthotist checks the particular device and owns the fitting decision within their assignment.\n\nOccupational therapy starts with what a person needs to do and how the task and setting affect performance. Orthotics and prosthetics starts with the need for a device and follows it through assessment, design, fitting and follow-up. An orthosis supports or modifies the function of a body part. A prosthesis replaces a missing part. The same person can work with both professionals and end up with two different records about the same task.\n\nChoose between the records you would want to own. One may lead from dressing, school or work priorities to changes in the therapy plan. The other may lead from a reported fit issue to review of the device specification, component and follow-up record.",
+    "roleA": {
+      "badgeTitle": "Occupational Therapists",
+      "riasecLabel": "Holland SIR",
+      "aliases": "Occupational therapist (OT), occupational therapist in rehabilitation or hand therapy where assigned",
+      "keywords": "Occupational profile, task observation, ADL, plan of care"
+    },
+    "roleB": {
+      "badgeTitle": "Orthotists and Prosthetists",
+      "riasecLabel": "Holland RIS",
+      "aliases": "Orthotist, prosthetist, prosthetist-orthotist where qualified",
+      "keywords": "Orthosis, prosthetic socket, fitting record, delivery follow-up"
+    },
+    "interviewBoundaryTitle": "Ask what you would own",
+    "interviewBoundaryQuestions": [
+      "On a first appointment, who documents task performance and who records the fitting decision?",
+      "When someone returns with a fit complaint, who can verify the device version and send a revised release to the team?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe work interests. Training, authorization and performance require separate evidence."
+  },
+  "topology": {
+    "title": "From functional observation to a fitting decision",
+    "summary": "The two records can agree on a problem and still need separate reviews. Identify the device version before treating the observations as comparable.",
+    "ariaLabel": "Occupational therapy function review and orthotics and prosthetics device review connected by two evidence handoffs.",
+    "leftZoneTitle": "Occupational Therapists",
+    "leftSteps": [
+      {
+        "title": "Identify the task",
+        "detail": "Document a client priority and the activity or setting where it matters."
+      },
+      {
+        "title": "Observe participation",
+        "detail": "Record the device used, the condition and the functional observation."
+      },
+      {
+        "title": "Review the therapy plan",
+        "detail": "Use the fitting disposition as one input when interpreting further performance."
+      }
+    ],
+    "centerZoneTitle": "Shared device and activity",
+    "upperBridge": {
+      "title": "Send task evidence",
+      "line1": "Observed performance, setup and device ID",
+      "line2": "The practitioner checks it against the fitting record."
+    },
+    "lowerBridge": {
+      "title": "Return fitting disposition",
+      "line1": "Confirmed revision and status",
+      "line2": "The OT knows which device the record concerns."
+    },
+    "rightZoneTitle": "Orthotists and Prosthetists",
+    "rightSteps": [
+      {
+        "title": "Review the order",
+        "detail": "Verify the device scope, client need and referral documentation."
+      },
+      {
+        "title": "Assess the fitting",
+        "detail": "Record the identified device, findings and next review."
+      },
+      {
+        "title": "Document the outcome",
+        "detail": "Keep delivery, changes and follow-up linked to the correct device."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Work with people, tasks and devices",
+    "summary": "Settings overlap. Find out which decisions take up the day at the specific employer.",
+    "roleAColumn": "Occupational Therapists",
+    "roleBColumn": "Orthotists and Prosthetists",
+    "expandButtonLabel": "Show Education and cost, Where skills transfer",
+    "collapseButtonLabel": "Hide Education and cost, Where skills transfer",
+    "rows": [
+      {
+        "id": "artifact",
+        "dimension": "Deliverables",
+        "roleA": "Produce an occupational profile and evaluation that explain functional performance, then document the plan or progress review. A colleague should be able to tell which observation depends on the task setup, who reported it and what question remains.",
+        "roleB": "Document device evaluation, valid order, component or specification, fitting findings and follow-up. A colleague should be able to trace which version was reviewed, which was delivered and whether an issue is still open.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tool",
+        "dimension": "Tools and materials",
+        "roleA": "Use the EHR, activity analysis, observation forms and relevant daily task materials. Activities of daily living (ADLs) include self-care. A workplace assessment can require information about a task that a clinic room is unable to reproduce.",
+        "roleB": "Work with measurements, fitting and fabrication records, orthoses or prosthetic sockets and fabrication tools within assigned duties. Some job descriptions separate technician fabrication from practitioner responsibility for clinical assessment, fit and follow-up.",
+        "defaultVisible": true
+      },
+      {
+        "id": "lanes",
+        "dimension": "Work settings and specialties",
+        "roleA": "Inpatient rehabilitation may link therapy to discharge activities. An outpatient or hand-therapy job can involve upper-limb task performance and orthosis use. School occupational therapy connects the work to educational participation and team decisions.",
+        "roleB": "Specialty clinics or hospital services can assign orthotics, prosthetics or both. A pediatric clinic may see changes in fit as children grow, while amputation rehabilitation may coordinate rechecks with a broader help team. Ask which disciplines the job covers.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Decisions and approvals",
+        "roleA": "Interpret the activity evidence and review the therapy plan. OTs can work with orthoses within relevant training, appointment and state scope. The person interpreting an activity also needs to know what device and version were actually used.",
+        "roleB": "Assess and document device fit and decisions within the practitioner’s assigned scope. The treating practitioner’s order, the supplier record, fitting findings and proof of delivery serve different purposes. A corrected device note does not automatically change the therapy record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "hard",
+        "dimension": "Physical demands and frustration",
+        "roleA": "You may demonstrate tasks, move between settings, help with everyday activities and spend time writing after a session. It can be frustrating when a clinic result looks simple but the environment the person faces at home or work is harder to observe.",
+        "roleB": "Expect direct client interaction alongside precise device documentation. Ask how much time goes to appointments, bench or lab work, rechecks and payer documentation. Multiple fitting visits can mean revisiting a decision you thought was already settled.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and cost",
+        "roleA": "Compare accredited graduate programs and fieldwork. Check prerequisite time and whether the intended program gives access to the practice settings you want. Specialty experience or an employer preference can matter separately from initial licensure.",
+        "roleB": "The ABC practitioner route generally combines a qualifying master’s degree with NCOPE residency for the relevant later exams. Check the current exam transition and the state’s licensure rules. Look beyond tuition to residency location, compensation and how the employer assigns supervision.",
+        "defaultVisible": false
+      },
+      {
+        "id": "paths",
+        "dimension": "Where skills transfer",
+        "roleA": "An OT background in functional observation can help when coordinating around a device patient. It does not by itself satisfy a separate practitioner education and residency route. If you want more device-related work, identify which tasks you can own within your training and state scope.",
+        "roleB": "Expertise in devices can strengthen work with rehabilitation teams. To move into occupational therapy, separately verify graduate education, fieldwork and certification requirements. Hiring at a larger clinic may offer specialization, but which follow-up decisions belong to your job is a local question.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two rehab records name different device revisions",
+    "summary": "In a mock rehabilitation case, an employee tries a jacket task during OT. A fitting worksheet carries one orthosis identifier while the session note carries another. Both record an observation, and neither explains the mismatch.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "The April 4 OT note identifies W-2. The client reported that the strap shifted on the other jacket attempt. The April 3 fitting file for W-3 marks the review complete, with proof of delivery missing. The return-to-work team wants a usable summary by Friday.",
+    "triggerCaveat": "The sample assumes the device practitioner verifies device identity and fit, the OT owns the therapy interpretation and the referring team handles the actual work decision.",
+    "rows": [
+      {
+        "stage": "Log the observations",
+        "roleLabel": "Occupational therapist",
+        "tone": "roleA",
+        "verifiedFacts": "The OT note records the date, one completed sleeve in two attempts and W-2. It attributes the strap report to the client.",
+        "openGaps": "Which device revision the person actually wore and whether the two records describe comparable task conditions.",
+        "actionAndApproval": "Keep the original task note. Route the version discrepancy, observed event and task setup to the orthotist. Leave any new conclusion about performance pending."
+      },
+      {
+        "stage": "Resolve device identity",
+        "roleLabel": "Orthotist",
+        "tone": "roleB",
+        "verifiedFacts": "The April 3 fitting file names W-3 and marks fitting review complete. There is no proof of delivery in the packet.",
+        "openGaps": "Whether W-3 was delivered or W-2 was still in use. The two records alone cannot settle the question.",
+        "actionAndApproval": "Compare the fitting entry with the device and delivery records. Document which revision is verified and any follow-up needed. Send the disposition back to OT."
+      },
+      {
+        "stage": "Reconcile the downstream note",
+        "roleLabel": "Occupational therapist and referring team",
+        "tone": "roleA",
+        "verifiedFacts": "Resolved version status and any new dated fitting record, if supplied.",
+        "openGaps": "Whether comparable activity observations are available and whether separate workplace approval remains pending.",
+        "actionAndApproval": "OT updates the functional interpretation only from supported evidence. The referring team reviews the applicable work documentation through its own process."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Before you treat the reports as comparable",
+    "recoveryAcceptanceCriteria": "The folder identifies the task, the device revision actually used, what the person reported, what the OT observed and the practitioner’s fitting disposition. If the device identity remains unknown, keep the task record as an observation and leave cross-version interpretation pending.",
+    "defenseLayerNote": "The CMS example for lower-limb orthoses distinguishes an order, treating practitioner documentation and proof of delivery for Medicare payment. Those records illustrate why dates and authors matter. They do not supply the approval rules for this upper-limb case."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay, practitioner routes and state scope",
+    "summary": "Compare the exact national groups first. Then compare graduate school, residency or fieldwork and the assignment you would actually take.",
+    "salaryHeading": "May 2025 annual employee wages",
+    "salaryBody": "The orthotics and prosthetics 75th percentile sits just below the OT median. BLS May 2025 national OEWS wages at the 10th, 25th, 50th, 75th and 90th percentiles are $71,690, $82,510, $100,330, $116,670 and $131,950 for Occupational Therapists (29-1122). Orthotists and Prosthetists (29-2091) are at $46,350, $61,290, $81,110, $99,990 and $119,810. Both are exact rows for their federal occupational categories in annual U.S. dollars. The $19,220 difference between medians compares the groups. The combined device row gives no separate orthotist and prosthetist medians. OEWS excludes self-employed earnings, benefits and overtime premiums.\n\nBoth roles can have salary or hourly arrangements. Clinic compensation may specify productivity measures or call and travel terms. Equipment charges, a supplier’s reimbursement and a worker’s wages belong on separate lines. A billed item or high case volume does not establish personal earnings. Find out how the offer pays for rechecks, documentation, meetings and work at satellite sites.\n\nBuild a five-year worksheet from the same start date. Use net tuition, fees, borrowing, moving expenses and fieldwork or residency dates. Enter residency compensation only when supported by the offer. Compare when each qualification would actually let you start the job you want. Normalize offers for most likely paid hours, guaranteed income, travel, insurance and retirement benefits. Keep a lower-cash scenario for months when you have placements, exams or a move.",
+    "certs": [
+      {
+        "name": "Occupational therapy program and credential",
+        "officialScope": "NBCOT describes graduate entry-level OT program requirements and its OTR exam eligibility. State licensure applies separately.",
+        "workplaceBoundary": "An employer may ask for experience such as rehabilitation or hand therapy. Compare that requirement with state scope for the particular duties.",
+        "verificationTips": "Verify the ACOTE program and the state board route before committing to paid or unpaid training.",
+        "officialLinks": [
+          {
+            "label": "NBCOT eligibility",
+            "href": "https://www.nbcot.org/get-certified/eligibility"
+          },
+          {
+            "label": "California OT regulations",
+            "href": "https://bot.ca.gov/board_activity/laws_regs/cc_regulations.shtml"
+          }
+        ]
+      },
+      {
+        "name": "O&P education, residency and ABC exams",
+        "officialScope": "ABC’s practitioner eligibility page covers qualifying education and NCOPE-accredited residency. The timing for the written exam differs from later exams.",
+        "workplaceBoundary": "Certification can matter to employers and can interact with a state board route. Check the specific discipline and exam dates for your cohort.",
+        "verificationTips": "Ask how the residency assigns supervision, pays residents and documents competencies.",
+        "officialLinks": [
+          {
+            "label": "ABC practitioner eligibility",
+            "href": "https://www.abcop.org/individual-certification/get-certified/orthotist-prosthetist/eligibility/osseointegration"
+          },
+          {
+            "label": "ABC practitioner exam transition FAQ",
+            "href": "https://www.abcop.org/faqs/orthotist-prosthetist-faqs"
+          }
+        ]
+      },
+      {
+        "name": "Texas and Ohio device practice",
+        "officialScope": "Both states regulate orthotics and prosthetics and describe specified exceptions. Texas and Ohio each address activities inside another authorized profession’s scope.",
+        "workplaceBoundary": "An exemption for in-scope practice has limits. Hiring a person to manage O&P patients and providing a device within an OT assignment can involve different qualifications.",
+        "verificationTips": "Verify the exact device work, credential, supervisor and state before assuming that an advertised opening includes independent fitting.",
+        "officialLinks": [
+          {
+            "label": "Texas Orthotists and Prosthetists Act",
+            "href": "https://tcss.legis.texas.gov/resources/OC/htm/OC.605.htm"
+          },
+          {
+            "label": "Ohio Revised Code licensing exceptions",
+            "href": "https://codes.ohio.gov/ohio-revised-code/section-4779.02"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check the offer terms",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Would I own the fit review or provide reports to the responsible practitioner?"
+      },
+      {
+        "label": "Pay time",
+        "question": "Which rechecks, travel and care-team meetings are compensated?"
+      },
+      {
+        "label": "Training",
+        "question": "What is the first paid start I can count on after school and residency or fieldwork?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the skills you want from the week you can work",
+    "summary": "Use one skill as a sample assignment for an employer conversation. Make the schedule and physical demands a separate decision.",
+    "skillsHeading": "Skills I want to practice",
+    "skillsOptions": [
+      {
+        "id": "task",
+        "track": "roleA",
+        "label": "Write a useful task observation",
+        "summary": "Record the condition, task step and what happened without guessing the reason. Name the context you would need for a fair comparison.",
+        "interviewQuestions": [
+          "How does an OT here document a work task that cannot be watched in the clinic?"
+        ]
+      },
+      {
+        "id": "compare",
+        "track": "roleA",
+        "label": "Interpret two settings",
+        "summary": "Explain which detail stops a home observation and a clinic trial from being interchangeable. Write the question to ask the client or team.",
+        "interviewQuestions": [
+          "What kind of evaluation does a new OT own and who reviews it?"
+        ]
+      },
+      {
+        "id": "trace",
+        "track": "roleB",
+        "label": "Trace the device record",
+        "summary": "Compare an order, a fitting sheet and a delivery entry. Mark the device ID and which document verifies which event.",
+        "interviewQuestions": [
+          "What record does a practitioner personally own when a device comes back for review?"
+        ]
+      },
+      {
+        "id": "return",
+        "track": "roleB",
+        "label": "Communicate a fitting disposition",
+        "summary": "Summarize the reviewed version, outcome and next step in language a rehab colleague can use.",
+        "interviewQuestions": [
+          "How does a new hire get feedback on fitting and follow-up documentation?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions I can work with",
+    "conditionsOptions": [
+      {
+        "id": "travel",
+        "track": "roleA",
+        "label": "Travel and coordination",
+        "summary": "Compare one site with a job that splits its days between community visits. Ask how documentation and travel affect the booked day.",
+        "interviewQuestions": [
+          "How many sites did a clinician cover on last week’s roster?"
+        ]
+      },
+      {
+        "id": "loads",
+        "track": "roleA",
+        "label": "Direct care and review time",
+        "summary": "Decide how much hands-on activity, family discussion and written review you can manage in the same shift.",
+        "interviewQuestions": [
+          "What gets moved when an assessment runs longer than planned?"
+        ]
+      },
+      {
+        "id": "fittings",
+        "track": "roleB",
+        "label": "Follow-up and repeated fitting records",
+        "summary": "Consider whether you want the responsibility of revisiting fit, version and documentation when a device has already gone through several visits.",
+        "interviewQuestions": [
+          "Who compensates for time spent on rechecks and where are they scheduled?"
+        ]
+      },
+      {
+        "id": "lab",
+        "track": "roleB",
+        "label": "Clinic and laboratory mix",
+        "summary": "Look at how the practice distributes patient care and lab responsibilities. Think through standing time and precision work.",
+        "interviewQuestions": [
+          "How much time does the target job spend in the lab, clinic or at partner sites?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Ask both employers who owns a closed record and when staff are paid to finish it."
+    ],
+    "crossTrackNote": "A positive fit for one work sample does not decide your preferred setting.",
+    "offlinePrintHint": "Print your questions and compare two actual openings side by side."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes to reconcile a fitting record",
+    "summary": "Choose one track. Use the references for record structure and the complete mock case for the decision. Keep the task to paperwork and use no live service.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "AOTA Occupational Profile",
+        "href": "https://www.aota.org/-/media/corporate/files/practice/manage/documentation/aota-occupational-profile-template.pdf",
+        "note": "The form records the person’s priorities and relevant activities."
+      },
+      {
+        "label": "ABC patient records",
+        "href": "https://www.abcop.org/publication/section/patient-care-facility-accreditation-guide/patient-records-%28pr%29",
+        "note": "PR.3.1 covers findings and follow-up. PR.4 covers device details and delivery records."
+      },
+      {
+        "label": "AOTA template fields and examples",
+        "href": "https://blog.aota.org/optimizing-client-care-with-the-aota-occupational-profile-template",
+        "note": "AOTA lists the template's priorities, activity and context fields."
+      }
+    ],
+    "factSummaryHeading": "Paper inputs: ",
+    "factSummary": "Case J-11 has a jacket-dressing priority.\n\nOn April 4 the OT noted W-2 and one completed sleeve in two attempts. The client reported that the strap shifted on the other attempt. The orthotist’s April 3 fitting sheet names W-3 and marks fitting review complete. W-3 proof of delivery is missing. The OT’s note does not say that W-3 was worn. \n\nThe orthotist verifies device identity and signs the fitting disposition. The OT owns the functional review after receiving that disposition. No workplace release is part of this task.",
+    "taskA": {
+      "title": "Track A — Write the OT handoff",
+      "instruction": "Read for one minute, write for three and check for one. State the task result, what identification needs review and what record would let you compare performance."
+    },
+    "taskB": {
+      "title": "Track B — Write a device review entry",
+      "instruction": "Read for one minute, write for three and check for one. Record the distinction between the fitting and delivery evidence, then identify who can write each decision."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track and meet both common checks and both checks for your track.",
+    "rubricItems": [
+      "Common: Keep W-2 and W-3 tied to their source and date.",
+      "Common: Distinguish completed fitting review from missing delivery proof and name the responsible orthotist and OT.",
+      "Track A: Record one of two sleeves with W-2 and the client’s report on the other attempt.",
+      "Track A: State what comparable activity evidence could support the OT review.",
+      "Track B: Preserve the W-3 fitting entry while keeping actual device use open.",
+      "Track B: Send the signed device disposition to the OT after verification."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "April 4 OT record J-11 names W-2. One of two sleeves was completed, and the client reported strap movement on the other attempt. The April 3 W-3 fitting review is marked complete and delivery proof is missing. Ask the orthotist to verify the revision and sign a fitting disposition. I own the functional review. I would need a comparable jacket task with the verified device recorded before interpreting a change in performance.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Keep the April 3 W-3 fitting review marked complete. Leave W-3 delivery open because its proof is missing. The April 4 OT record identifies W-2, so it does not document use of W-3. As the orthotist I verify the device identity and sign the fitting disposition, then send it to the OT. The OT reviews the task evidence and any change in function. The completed fitting record alone leaves the delivery and functional conclusions unresolved."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build two ways to show your documentation skills",
+    "summary": "Use completed mock records and the public sources below. Include record author, date, evidence and open items on each deliverable.",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "Occupational therapist track",
+        "badge": "Activity evidence",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the AOTA profile to write a completed one-page activity profile for a person returning to a volunteer job. Identify a task, setting, stated priority and a measurable observation question."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use O*NET’s OT tasks to create a two-condition activity comparison. Identify what you could observe and label each difference in setup directly in the record."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use ABC Patient Records to write an OT-to-practitioner handoff. Identify two device fields the other professional could verify and keep your own observation intact."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the AOTA profile and CMS therapy documentation categories to make an index from goal to review record. Include a row for one comparison that is still open."
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "Orthotist and prosthetist track",
+        "badge": "Device record evidence",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use ABC Patient Records PR.3.1 and PR.4 to build an index for a synthetic device folder. From the given pattern of a dated order, completed fitting review and missing receipt, separately label findings, device details and delivery evidence."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the CMS lower-limb orthosis example to classify order, practitioner note and delivery records in a paper file. Mark which claim each supports and which remains unverified."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the Texas law and Ohio code to create a role-and-scope comparison for two advertisements. Label the state, work assignment and authority question for each."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use ABC Patient Care and Management to produce a mock disposition and follow-up record for a mismatch in device ID. Assign ownership to the correct role and leave verification status explicit."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Compare a specialist who works with tasks to one who works with devices, then pick the tool that moves your shortlist forward.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Review six RIASEC work interests and the three-letter code.",
+        "purposeHint": "Use this when deciding which work activities to sample.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use this when deciding what work arrangement you would accept.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two job profiles side by side",
+        "description": "Compare two U.S. career profiles by duties and work preferences.",
+        "purposeHint": "Use this when a different role enters your shortlist.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your next action",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Prepare for a structured interview",
+        "description": "Record the job conditions and questions you want to verify.",
+        "purposeHint": "Use this when you have a placement, school or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read both career profiles",
+    "profileLinks": [
+      {
+        "label": "Occupational Therapists",
+        "href": "/en/career/jobs/occupational-therapists"
+      },
+      {
+        "label": "Orthotists and Prosthetists",
+        "href": "/en/career/jobs/orthotists-and-prosthetists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the difference between an occupational therapist and an orthotist?",
+      "answer": "An occupational therapist evaluates how a person participates in daily activities. An orthotist evaluates and fits orthoses within the device role. They can both see the same difficulty, such as trouble wearing a brace during dressing. One record follows what the client did and under what conditions. The other follows the device identity, fit, fitting outcome and follow-up."
+    },
+    {
+      "id": "device",
+      "question": "Is an orthotist the same job as a prosthetist?",
+      "answer": "The disciplines have different devices. Orthotists work with orthoses, while prosthetists work with prostheses. Some practitioners hold qualifications in both. Before applying, check whether the residency and actual patient assignments cover one discipline or both, and whether the state applies separate licensing classifications."
+    },
+    {
+      "id": "overlap",
+      "question": "Can an OT work with orthoses?",
+      "answer": "Yes, within the OT’s training, employer authority and state scope. For example, Texas identifies an exemption limited to services within a licensed professional’s lawful scope. Ohio also distinguishes in-scope services under another valid credential. Check what the employer is asking you to do and whether it treats the position as OT practice or a separate O&P practitioner role."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare an OT offer and an O&P offer?",
+      "answer": "Start with the paid week. Separate salary, hourly terms, reimbursements and incentives. Check whether ownership of complex evaluations or of fitting and follow-up records affects leveling. Ask for a written first-month assignment mix to identify roles concentrated in logging receipts or copying forms, and clarify where practitioner responsibility begins. Compare same-city hours, paid rechecks, travel, benefits, cancellations and any guaranteed residency income."
+    },
+    {
+      "id": "ai",
+      "question": "What can software and AI assist with in 2026?",
+      "answer": "Approved software can help organize an existing note. Word’s Copilot can summarize an authorized document. An OT still checks whether the summary preserves the setup and what the client actually completed. The O&P practitioner verifies device version, fit and sign-off, with supplier documentation checked separately. Keep the original evidence and follow local data rules."
+    },
+    {
+      "id": "training",
+      "question": "Do graduate programs prepare you for the same work?",
+      "answer": "They prepare for distinct roles. OT education includes occupation-focused evaluation, intervention and fieldwork. The O&P practitioner path includes device-specific education and supervised residency. Compare when you can earn during training, where placements are available and who will review your first independently assigned responsibilities."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "jobs",
+      "title": "U.S. roles and annual wage data",
+      "links": [
+        {
+          "label": "BLS Occupational Therapists",
+          "href": "https://www.bls.gov/ooh/healthcare/occupational-therapists.htm"
+        },
+        {
+          "label": "BLS Orthotists and Prosthetists",
+          "href": "https://www.bls.gov/ooh/healthcare/orthotists-and-prosthetists.htm"
+        },
+        {
+          "label": "O*NET OT",
+          "href": "https://www.onetonline.org/link/details/29-1122.00"
+        },
+        {
+          "label": "O*NET O&P",
+          "href": "https://www.onetonline.org/link/details/29-2091.00"
+        },
+        {
+          "label": "May 2025 OEWS profiles",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm"
+        },
+        {
+          "label": "OEWS wage definitions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "Credentials and state-specific practice",
+      "links": [
+        {
+          "label": "ABC practitioner eligibility",
+          "href": "https://www.abcop.org/individual-certification/get-certified/orthotist-prosthetist/eligibility/osseointegration"
+        },
+        {
+          "label": "ABC practitioner scope",
+          "href": "https://www.abcop.org/publication/section/scope-of-practice/delineation-of-scopes-of-practice"
+        },
+        {
+          "label": "Texas Orthotists and Prosthetists Act",
+          "href": "https://tcss.legis.texas.gov/resources/OC/htm/OC.605.htm"
+        },
+        {
+          "label": "Texas delegated authority",
+          "href": "https://www.tdlr.texas.gov/op/delegated-authority.htm"
+        },
+        {
+          "label": "Texas practitioner license",
+          "href": "https://www.tdlr.texas.gov/op/opapply.htm"
+        },
+        {
+          "label": "Ohio Orthotics, Prosthetics and Pedorthics Practice Act",
+          "href": "https://dam.assets.ohio.gov/image/upload/otptat.ohio.gov/PracticeActs/OPP_Practice_Act_May_2026.pdf#page=17"
+        },
+        {
+          "label": "Ohio licensing exceptions",
+          "href": "https://codes.ohio.gov/ohio-revised-code/section-4779.02"
+        },
+        {
+          "label": "NBCOT eligibility",
+          "href": "https://www.nbcot.org/get-certified/eligibility"
+        },
+        {
+          "label": "California OT regulation",
+          "href": "https://bot.ca.gov/board_activity/laws_regs/cc_regulations.shtml"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Public documentation and software",
+      "links": [
+        {
+          "label": "AOTA occupational profile",
+          "href": "https://www.aota.org/-/media/corporate/files/practice/manage/documentation/aota-occupational-profile-template.pdf"
+        },
+        {
+          "label": "ABC Patient Records",
+          "href": "https://www.abcop.org/publication/section/patient-care-facility-accreditation-guide/patient-records-%28pr%29"
+        },
+        {
+          "label": "ABC Patient Care and Management",
+          "href": "https://www.abcop.org/publication/section/patient-care-facility-accreditation-guide/patient-care-and-management-%28pc%29"
+        },
+        {
+          "label": "CMS lower limb orthoses documentation",
+          "href": "https://www.cms.gov/training-education/medicare-learning-networkr-mln/compliance/medicare-provider-compliance-tips/lower-limb-orthoses"
+        },
+        {
+          "label": "CMS therapy documentation",
+          "href": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/bp102c15.PDF#page=187"
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        },
+        {
+          "label": "Microsoft Word summary feature",
+          "href": "https://support.microsoft.com/en-us/word/copilot/create-a-summary-of-your-document-with-copilot-in-word"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,668 @@
+{
+  "pairId": "computer-systems-analysts-vs-web-administrators",
+  "locale": "en",
+  "title": "Computer Systems Analysts vs. Web Administrators: Is the Site Back or Is Booking Back?",
+  "shortTitle": "Computer Systems Analysts vs. Web Administrators",
+  "description": "Compare U.S. systems analysts and web administrators through booking acceptance, content maintenance, HTTP cache readback, and employee pay.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Your appointment page loads, but the receptionist cannot see the slot you just booked. A computer systems analyst checks the booking and staff workflow that must agree. A web administrator checks which site revision is being served and leaves a maintenance and recovery record. If you want to decide what counts as a successful booking, look toward systems analysis. If you want to own the records that connect publishing, hosting and the site a visitor receives, look at web administration.",
+    "roleA": {
+      "badgeTitle": "Computer Systems Analysts",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Business Systems Analyst, Applications Analyst",
+      "keywords": "Booking workflow, reconciliation, user acceptance testing, exception ownership"
+    },
+    "roleB": {
+      "badgeTitle": "Web Administrators",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Web Administrator, Webmaster",
+      "keywords": "HTTP caching, CMS, release register, response headers"
+    },
+    "interviewBoundaryTitle": "Two questions to ask before applying",
+    "interviewBoundaryQuestions": [
+      "Would I own the decision about which booking fields and service records must match?",
+      "Would I own publishing, origin and edge evidence, or a narrower CMS content assignment?"
+    ],
+    "riasecBoundaryNote": "The Holland badges rank FermatMind's three highest interest dimensions for each role. Use them to choose activities to explore. Qualifications, work conditions and a hiring decision require separate evidence."
+  },
+  "topology": {
+    "title": "How the work crosses team boundaries",
+    "summary": "The analyst models the path from booking through staff confirmation. The administrator verifies delivery of a versioned site representation and records what the site's owner approved for publishing. A successful site observation can contribute to the workflow decision. The workflow still needs its own transaction evidence.",
+    "ariaLabel": "Computer Systems Analysts and Web Administrators exchange records for A public appointment service.",
+    "leftZoneTitle": "Systems analysis",
+    "leftSteps": [
+      {
+        "title": "Model the booking",
+        "detail": "List the steps and separate visitor confirmation from staff receipt."
+      },
+      {
+        "title": "Write cross-system checks",
+        "detail": "Assign a record to each expected business outcome."
+      },
+      {
+        "title": "Get service acceptance",
+        "detail": "Give unresolved booking or cancellation cases to the service owner."
+      }
+    ],
+    "centerZoneTitle": "A public appointment service",
+    "upperBridge": {
+      "title": "Analyst to web operations",
+      "line1": "Affected workflow",
+      "line2": "Cross-system acceptance criteria"
+    },
+    "lowerBridge": {
+      "title": "Web operations to analyst",
+      "line1": "Published version readback",
+      "line2": "Unresolved delivery gaps"
+    },
+    "rightZoneTitle": "Web Administrators",
+    "rightSteps": [
+      {
+        "title": "Read the release register",
+        "detail": "Identify the correct site revision and approved change window."
+      },
+      {
+        "title": "Compare saved representations",
+        "detail": "Check version, source, and the HTTP cache evidence that applies."
+      },
+      {
+        "title": "Close the maintenance record",
+        "detail": "Collect reports and escalate where the delivery path remains unknown."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare a day of work and the decisions it leaves behind",
+    "summary": "Start with deliverables, working settings and the practical cost of doing the work. Expand to check tools, entry and approval boundaries.",
+    "roleAColumn": "Computer Systems Analysts",
+    "roleBColumn": "Web Administrators",
+    "expandButtonLabel": "Show Tools and evidence, Entry and switching, and Approval boundaries (3 more)",
+    "collapseButtonLabel": "Hide Tools and evidence, Entry and switching, and Approval boundaries",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Main deliverable",
+        "roleA": "A reconciliation record follows a transaction from web confirmation into staff and follow-up systems. The analyst writes what each party should see, when a delayed result becomes a discrepancy, and which owner has jurisdiction over the booking record.",
+        "roleB": "A site release and recovery record identifies the approved content or platform change, the served revision and the evidence for the change decision. It distinguishes a version seen by one browser from the delivery state across all of the paths included in the review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Content and public information",
+        "roleA": "For a public booking, admission or support site, record the business effect of an outdated form or expired notice. Policy teams may have to settle conflicts between the wording on the page and the requirements behind it.",
+        "roleB": "In a CMS assignment, keep content status, revision, requester and publishing approval linked. Caltrans supplies an example of a role combining CMS publishing with accessibility support. The duty statement is a better description of the assignment than the word webmaster alone.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Operations and restoration",
+        "roleA": "If staff cannot find a submitted booking, separate visitor-facing confirmation, store-and-forward processing and staff reconciliation. Identify the points where data can be delayed and write the acceptance condition for each point the business owns.",
+        "roleB": "If a visitor sees the earlier page after a change, compare approved revision, origin readback, shared-cache evidence and browser evidence. RFC 9111 distinguishes cache freshness from validation. A fresh response under the cache's rules can still contain the prior approved copy.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Employers and project cycles",
+        "roleA": "Consultancies can assign analysts to uncover workflow gaps when a client migrates software. Service organizations can retain analysts across updates and track operational consequences after launch. In either case, ask who owns stopgap procedures while a defect remains.",
+        "roleB": "A public agency may hire someone to work across site updates, public content and accessibility requests. An e-commerce business or hosting provider may assign a maintenance schedule and platform work. Career fit depends on whether site publishing or platform diagnosis dominates the duty list.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Work conditions",
+        "roleA": "You can spend part of a release week reviewing failures with business owners rather than designing future features. Compare your ability to influence change scope with the backlog of manual work staff inherit when a service falls out of agreement.",
+        "roleB": "Publishing deadlines and maintenance windows can set working hours, while issue coverage can interrupt planned work. Determine whether operations assigns evenings, who covers publishing when you are away and whether you will receive both the time and access to verify changes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Tools and evidence",
+        "roleA": "A process diagram, UAT record and controlled reconciliation worksheet expose differences between service states. Azure DevOps can associate requirements and observations. Using a link as a reference still leaves the analyst responsible for reporting which step was observed.",
+        "roleB": "Chrome DevTools can expose saved request and response headers in a Network record. A CMS version history and release register describe an editorial revision. Use Cache-Control and an ETag as evidence where they appear. Confirm which resource and response the header describes.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Entry and switching",
+        "roleA": "Someone from support can turn prior work into a first portfolio by documenting an end-to-end service and a failed handoff. Show how a business reviewer could reconstruct the timeline and which owner resolves the failure. Use mock records to respect customer privacy.",
+        "roleB": "A content specialist moving toward technical administration needs to show version control, maintenance evidence and how to tell page delivery from transactions elsewhere. A cloud fundamentals credential can introduce useful vocabulary. Demonstrate how each observed representation fits the release decision.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "Approval boundaries",
+        "roleA": "The analyst records accepted booking behavior and where data from another service is missing. The service owner decides whether to restore the workflow or authorize a manual workaround. Which systems touch booking data is a major part of that decision.",
+        "roleB": "The administrator supplies evidence for a site change. A change owner authorizes publishing or restoration, and the assigned operator carries out approved actions. The operations record can close after delivery evidence is accepted while an unresolved booking problem stays with its owner.",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "A California state duty statement illustrates a hybrid assignment. ",
+      "linkLabel": "Caltrans web content and accessibility duty statement",
+      "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=29342420&name=PARF20-6-093ProposedDutyStatement_REVISED_FLAT.pdf",
+      "suffix": " The responsibilities span CMS publishing and accessibility tasks. The duty statement helps establish the mix for that opening."
+    }
+  },
+  "incident": {
+    "title": "The homepage is available but the appointment never shows up",
+    "summary": "In this simulated appointment service, the website has just updated its cancellation instructions. A support ticket arrives from a visitor who cannot see the same copy shown in the publishing preview.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "The approved CMS change and an origin readback show the new copy. One archived shared response contains the prior revision. The staff booking view lacks a confirmation record for the reported appointment.",
+    "triggerCaveat": "The content owner approves the page wording, the web change owner approves restoration of the website, and the appointment owner decides when staff will resume normal booking work.",
+    "rows": [
+      {
+        "stage": "Check the transaction",
+        "roleLabel": "Computer systems analyst",
+        "tone": "roleA",
+        "verifiedFacts": "Ticket and booking records distinguish the visitor message from the downstream staff record.",
+        "openGaps": "The staff view has no matching confirmation for the ticket, and the cause is open.",
+        "actionAndApproval": "The analyst updates the reconciliation record and sends the mismatch to the appointment owner for a business decision."
+      },
+      {
+        "stage": "Check site delivery evidence",
+        "roleLabel": "Web administrator",
+        "tone": "roleB",
+        "verifiedFacts": "CMS approval and origin observation match the new page, while the captured shared response names an older version.",
+        "openGaps": "The source of that response remains unresolved for the affected delivery path.",
+        "actionAndApproval": "The administrator supplies an evidence record to the web change owner and requests readback for the path in question."
+      },
+      {
+        "stage": "Record release decisions",
+        "roleLabel": "Site change owner and assigned web operator",
+        "tone": "roleA",
+        "verifiedFacts": "The two records say which business and site outcomes are confirmed.",
+        "openGaps": "The combined service can remain partly degraded until both owners agree on scope.",
+        "actionAndApproval": "Owners sign their parts. The assigned web operator performs only the web work that the change owner approves. The appointment owner arranges any booking workaround."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Evidence required to close the handoff",
+    "recoveryAcceptanceCriteria": "Accept the site record when the approved revision and saved observations cover the intended representations, with exceptions assigned. Separately close booking when the service owner can trace a confirmation through the staff view or has approved a documented alternative.",
+    "defenseLayerNote": "A CMS publication, a cached response and a staff booking row have different sources of truth. Preserve these names in the incident record so the group can reason about what actually recovered."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay, entry conditions, and credentials",
+    "summary": "Compare the official categories first. Read the written offer and appointment rules against what the role actually lets you decide.",
+    "salaryHeading": "May 2025 employee wages and the cost of entry",
+    "salaryBody": "The broad computer group’s 25th percentile is below the analyst figure even though its median is above it. The spread describes the residual group and does not isolate web administration. The national May 2025 BLS OEWS figures at the 10th, 25th, 50th, 75th and 90th percentiles, in annual U.S. dollars, are $67,340 / $82,860 / $105,850 / $134,110 / $167,710 for the detailed Computer Systems Analysts series (15-1211), and $55,940 / $79,370 / $116,580 / $157,500 / $188,470 for the residual Computer Occupations, All Other series (15-1299). California medians in the same order are $127,720 and $134,440. For New York they are $109,610 and $116,990. The estimates use the same period, currency and annual unit within each geography. You can compare the published groups descriptively. Individual pay for the specialty cannot be isolated by subtracting their medians. Use a matched local offer to look for a specialty pay difference. OEWS reports straight-time gross pay for covered wage-and-salary employees. Overtime pay, shift differentials and employer-paid benefits are excluded. Self-employed earnings are outside the survey.\n\nSite administration can be paid as a fixed role with separately negotiated coverage, a shift differential or guaranteed hours. Work containing both content publishing and platform responsibility may sit at a different grade from routine updates. A systems analyst offer may be tied to project ownership and coordination across teams. Compare how much of an offered bonus depends on the employee's work and how much depends on a group target. In the U.S. the federal computer-employee overtime exemption depends on both compensation and primary duties. The job title alone cannot determine it. Keep guaranteed pay and uncertain incentive or coverage pay separate.\n\nA paid web content or support route can generate cash while you learn maintenance evidence. Degree study for systems analysis can postpone a full-time salary, even if a related internship pays. At year five compare after-cost earnings and expected role scope for both routes. Bring fees, any certification costs, loan repayment and unpaid transitions onto the same timeline. When comparing same-city and same-level employee offers, put base pay, guaranteed paid weeks, realistic weekly hours, any eligible premiums and the bonus rule in separate lines. Then compare guaranteed cash and an expected case separately. Calculate net education price after grants and scholarships, track meals or commuting as costs and treat borrowing as financing. Record retirement, insurance and the cost of time on call separately from cash.",
+    "certs": [
+      {
+        "name": "Employer eligibility and delegated approval",
+        "officialScope": "Caltrans gives one example of shared CMS publishing and accessibility work under IT Specialist I. California’s IT Associate bulletin is a separate classification and shows how credits can qualify for that route. New York’s Information Technology Specialist 2 standard covers broad duties, and offers qualifying degree routes or four years of relevant experience for open competition.",
+        "workplaceBoundary": "These public appointments illustrate state employer screening. An agency or company still defines assignment and approval privileges in the specific vacancy and project.",
+        "verificationTips": "Read both the classification and the vacancy. Identify qualifications, selection or appointment conditions, the assigned duties and who can sign the project's final decision.",
+        "officialLinks": [
+          {
+            "label": "California Department of Technology hiring guide",
+            "href": "https://www.cdt.ca.gov/wp-content/uploads/2023/02/CDT-Career-Opportunities-Guide.pdf#page=5",
+            "note": "State IT classification descriptions and hiring stages. Information Security Engineering, Business Technology Management and System Engineering are assignment domains."
+          },
+          {
+            "label": "California IT Associate exam bulletin",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=1749",
+            "note": "Education route for the associate classification, including 60 semester units with 15 relevant units, among other routes."
+          },
+          {
+            "label": "New York IT Specialist 1 and 2 class standard",
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=0815200FMinimum",
+            "note": "Minimum Qualifications and illustrative duties. IT Specialist 2 open competitive paths include qualifying degrees or four years of qualifying experience."
+          }
+        ]
+      },
+      {
+        "name": "IIBA ECBA",
+        "officialScope": "Issuer scope and enrollment details for the foundational business analysis credential.",
+        "workplaceBoundary": "Business analysis vocabulary and foundational concepts are useful during a first move from operations to requirements work. The credential does not run a requirements review or approve a release.",
+        "verificationTips": "Ask for a redacted requirements-to-acceptance example and who actually assigns analysts to lead it. Confirm exam scope directly with IIBA.",
+        "officialLinks": [
+          {
+            "label": "IIBA Entry Certificate in Business Analysis",
+            "href": "https://www.iiba.org/business-analysis-certifications/ecba/",
+            "note": "Issuer scope and enrollment details for the foundational business analysis credential."
+          }
+        ]
+      },
+      {
+        "name": "Microsoft Azure Fundamentals",
+        "officialScope": "Issuer scope includes foundational cloud concepts and Azure services.",
+        "workplaceBoundary": "This credential covers cloud terminology and services at a foundational level. It leaves platform permissions and deployment ownership to the employer.",
+        "verificationTips": "Compare the syllabus with the hosting, monitoring or procurement tools actually named in the posting.",
+        "officialLinks": [
+          {
+            "label": "Microsoft Azure Fundamentals",
+            "href": "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/",
+            "note": "Issuer scope includes foundational cloud concepts and Azure services."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Offer terms to capture on the same page",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Hours",
+        "question": "What weekly hours are guaranteed, and how are work outside the schedule and coverage compensated?"
+      },
+      {
+        "label": "Scope",
+        "question": "Would I own the decision about which booking fields and service records must match?"
+      },
+      {
+        "label": "Review",
+        "question": "Would I own publishing, origin and edge evidence, or a narrower CMS content assignment?"
+      },
+      {
+        "label": "Training",
+        "question": "What coursework or certifications are reimbursed, and are repayment terms written in the offer?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "What you want to learn and what you can live with",
+    "summary": "Pick skill practice and work conditions independently. Bring one concrete question from each list to an interview.",
+    "skillsHeading": "Skills worth trying",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Reconcile a booking handoff",
+        "summary": "Trace a confirmation to a staff record and retain mismatches.",
+        "interviewQuestions": [
+          "Which owner accepts a booking workaround?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Read a saved response",
+        "summary": "Record revision, environment and what remains unknown.",
+        "interviewQuestions": [
+          "Who teaches new administrators to write delivery evidence?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Review a versioned release",
+        "summary": "Match a CMS issue to the controlled publishing record.",
+        "interviewQuestions": [
+          "Who authorizes site restoration?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to pin down",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Support users through partial recovery",
+        "summary": "Work through when manual assistance is still necessary.",
+        "interviewQuestions": [
+          "How much release-week time goes to live business support?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Scheduled maintenance",
+        "summary": "Separate editorial hours and platform duties.",
+        "interviewQuestions": [
+          "Which evening windows does the role cover?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleB",
+        "label": "Incident escalation",
+        "summary": "Compare escalation paths for web site and staff applications.",
+        "interviewQuestions": [
+          "Who joins a high-priority incident and owns final readback?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Would I own the decision about which booking fields and service records must match?"
+    ],
+    "crossTrackNote": "Find a responsibility you would like to earn, then check whether the schedule and approval culture give you room to do it.",
+    "offlinePrintHint": "Save the posting and record your questions alongside the duties you checked."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read a booking incident without touching the site",
+    "summary": "Pick one track and take five minutes. Read the public source excerpt or its summary, then work only from the saved paper packet. Write a short note that another reviewer can check against the listed records.",
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "RFC 9111, HTTP Caching",
+        "href": "https://www.rfc-editor.org/rfc/rfc9111.html#section-4.2",
+        "note": "June 2022, freshness in section 4.2 and validation in section 4.3."
+      }
+    ],
+    "factSummaryHeading": "Offline records: ",
+    "factSummary": "RFC 9111 defines freshness by comparing current age with freshness lifetime and discusses validation separately. In the simulated appointment packet, all response observations were already saved.\n\nRelease BOOK R6 requires four records ordered by ID. A1: origin shows R6; verified. A2: shared cached response shows R5 with a 120-second freshness lifetime and current age of 45 seconds; observed. A3: visitor confirmation names R6; verified. A4: staff has no corresponding readback; unknown. The booking owner approves business acceptance. The web change owner approves a site disposition. The release coordinator records both decisions. A designated web operator performs any approved site change.",
+    "taskA": {
+      "title": "Track A. Write the systems analyst's note",
+      "instruction": "Write a booking reconciliation entry stating which business outcome has evidence and what would verify the unresolved staff step."
+    },
+    "taskB": {
+      "title": "Track B. Write the specialist's note",
+      "instruction": "Write a readback entry. Classify the shared response's freshness and version and state what would establish delivery of R6 at that layer."
+    },
+    "rubricTitle": "Review your note",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Pick one track. A complete response meets both common checks and both checks for your track.",
+    "rubricItems": [
+      "Common: Name the intended release and count records explicitly verifying it against all required records.",
+      "Common: Leave the staff result unknown and name both approvers plus the authorized operator.",
+      "Track A: Distinguish visitor confirmation from staff reconciliation.",
+      "Track A: Request a matching staff confirmation for the booking owner.",
+      "Track B: Show the age comparison in seconds and identify the cached revision.",
+      "Track B: Request a new shared-layer readback for the web change owner without assuming what validation will return."
+    ],
+    "collapseAnswersInitially": true,
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "BOOK R6 is explicitly verified in two of four records. A3 supports the visitor confirmation. The staff result in A4 remains unknown. I would ask for a matching staff confirmation before the booking owner accepts the workflow. The web change owner approves a site disposition separately. The release coordinator records both decisions, and the designated web operator performs approved site changes. An observed earlier page is also evidence of a separate delivery condition.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "BOOK R6 is explicitly verified in two of four required records. The shared response is R5. Its recorded age of 45 seconds is less than the 120-second freshness lifetime, so it was fresh when observed. Request a new saved shared-layer readback for the web change owner. A4 remains unknown for the booking owner. The coordinator records both owner decisions and the designated web operator performs only approved changes. Neither the freshness decision nor the origin observation establishes delivery of R6 at the shared layer."
+  },
+  "tools": {
+    "title": "Pick your next career decision",
+    "summary": "Choose the resource that answers the question you have now.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Compare six RIASEC interest areas and a three-letter code.",
+        "purposeHint": "Start here if you are unsure which activities you would enjoy repeating.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when schedule or collaboration conditions will decide between offers.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two careers side by side",
+        "description": "Explore an adjacent role if the duties in an opening point somewhere else.",
+        "purposeHint": "Use when you have a second job title on your shortlist.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare an interview",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Record one interview action",
+        "description": "Save a question on deliverables, approval authority or an offer term to bring to a conversation.",
+        "purposeHint": "Use once you have a posting or job shadow lined up.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Computer Systems Analysts",
+        "href": "/en/career/jobs/computer-systems-analysts"
+      },
+      {
+        "label": "Web Administrators",
+        "href": "/en/career/jobs/web-administrators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "question-1",
+      "question": "Do web administrators build websites or run them?",
+      "answer": "Look at the primary artifact. A designer or developer may deliver a prototype or implementation. A web administrator may own publishing, ongoing changes and maintenance evidence. A government or nonprofit assignment can also ask for accessibility or content work. Find out which record closes a request."
+    },
+    {
+      "id": "question-2",
+      "question": "How should I compare two written offers?",
+      "answer": "Value a predictable publishing role and a production coverage obligation as different schedules. Split base, premium hours, eligible call pay, bonus and benefits. Then read the written grade for evidence ownership and authority to propose or accept a release. Copy-only uploads or forwarding support tickets can provide less practice at ownership than writing versioned deployment and readback records. A systems analyst similarly benefits from responsibility for UAT, beyond transferring defects. To compare offers, hold metro, level and employee status fixed, model a quiet week and a busy week, and price nights, commuting, insurance and retirement independently."
+    },
+    {
+      "id": "question-3",
+      "question": "Does an HTTP success response mean the service is fixed?",
+      "answer": "Use it as evidence about the response you observed. Business acceptance requires the corresponding transaction record or other evidence in the acceptance criteria. For a booking, follow confirmation through the staff-facing record before treating the whole workflow as recovered."
+    },
+    {
+      "id": "question-4",
+      "question": "What can browser and release software automate in 2026?",
+      "answer": "Browser tooling captures HTTP request and response headers and a CMS can track content revisions. A reviewer still determines which response corresponds to the released resource and whether a user workflow has separate evidence. A saved signal by itself does not approve publishing or restore a business process."
+    },
+    {
+      "id": "question-5",
+      "question": "Can a website support job lead into systems analysis?",
+      "answer": "It can when your experience includes mapping a customer or staff process, writing acceptance criteria and working with a person who can decide policy. Keep evidence of those assignments. A job limited to uploading copy may strengthen publishing skills while leaving systems analysis experience to build."
+    },
+    {
+      "id": "question-6",
+      "question": "How should I think about on-call in a web role?",
+      "answer": "Separate scheduled content publication from ownership of site incidents. If both are in the offer, ask who takes the first call, who has authority to approve a change, and how the next operator receives the incident record. Record the cost of a constrained evening even if no incident occurs."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupation and documentation references",
+      "links": [
+        {
+          "label": "BLS Computer Systems Analysts handbook",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/computer-systems-analysts.htm",
+          "note": "Work settings, education and analyst project duties."
+        },
+        {
+          "label": "O*NET Computer Systems Analysts",
+          "href": "https://www.onetonline.org/link/summary/15-1211.00",
+          "note": "2026 tasks and example titles, including Business Systems Analyst and Applications Analyst."
+        },
+        {
+          "label": "Microsoft Azure DevOps requirements traceability",
+          "href": "https://learn.microsoft.com/en-us/azure/Devops/pipelines/test/requirements-traceability?view=azure-devops",
+          "note": "Requirements links to tests, defects and results. A linked item and the actual result are separate records."
+        },
+        {
+          "label": "Atlassian Jira workflows and statuses",
+          "href": "https://support.atlassian.com/jira-software-cloud/docs/workflows-and-statuses-for-boards-in-business-projects/",
+          "note": "Statuses and transitions, including organizational review states."
+        },
+        {
+          "label": "O*NET Web Administrators",
+          "href": "https://www.onetonline.org/link/summary/15-1299.01",
+          "note": "2026 occupational scope, title examples and tasks. The wage profile may map to a broader SOC group."
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "Industry standards and tools",
+      "links": [
+        {
+          "label": "RFC 9111, HTTP Caching",
+          "href": "https://www.rfc-editor.org/rfc/rfc9111.html#section-4.2",
+          "note": "June 2022, freshness in section 4.2 and validation in section 4.3."
+        },
+        {
+          "label": "MDN HTTP caching guide",
+          "href": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
+          "note": "Freshness, validation and privately or jointly stored representations."
+        },
+        {
+          "label": "Chrome DevTools Network reference",
+          "href": "https://developer.chrome.com/docs/devtools/network/reference",
+          "note": "Network panel request and response evidence, including HTTP headers."
+        },
+        {
+          "label": "Caltrans web content and accessibility duty statement",
+          "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=29342420&name=PARF20-6-093ProposedDutyStatement_REVISED_FLAT.pdf",
+          "note": "September 30, 2025 revision. Page 1 documents shared CMS publishing and accessibility responsibilities for one California state assignment."
+        },
+        {
+          "label": "California Caltrans appointment sample",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=494588",
+          "note": "Job-control sample for a web content and accessibility specialist, state IT Specialist I classification."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 statistics and offer comparisons",
+      "links": [
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey coverage, time frame, definitions and annualization. Employee wages exclude overtime pay, shift differentials and employer benefit costs."
+        },
+        {
+          "label": "Federal computer employee overtime regulation",
+          "href": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-541/subpart-E/section-541.400",
+          "note": "29 CFR 541.400, actual duties and compensation conditions."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Compute net price after grants and scholarships and track loans separately."
+        },
+        {
+          "label": "Computer Systems Analysts national wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00",
+          "note": "May 2025 OEWS, annual wage table, United States. Inspect the occupation label above the table."
+        },
+        {
+          "label": "Computer Systems Analysts California wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00?st=CA",
+          "note": "May 2025 OEWS estimate. Annual wages table, California statewide row. Broader occupation label applies where displayed."
+        },
+        {
+          "label": "Computer Systems Analysts New York wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00?st=NY",
+          "note": "May 2025 OEWS estimate. Annual wages table, New York statewide row. Broader occupation label applies where displayed."
+        },
+        {
+          "label": "Web Administrators national wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.01",
+          "note": "May 2025 OEWS, annual wage table, United States. Inspect the occupation label above the table."
+        },
+        {
+          "label": "Web Administrators California wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.01?st=CA",
+          "note": "May 2025 OEWS estimate. Annual wages table, California statewide row. Broader occupation label applies where displayed."
+        },
+        {
+          "label": "Web Administrators New York wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.01?st=NY",
+          "note": "May 2025 OEWS estimate. Annual wages table, New York statewide row. Broader occupation label applies where displayed."
+        }
+      ]
+    },
+    {
+      "id": "eligibility",
+      "title": "State appointment and credential sources",
+      "links": [
+        {
+          "label": "California Department of Technology hiring guide",
+          "href": "https://www.cdt.ca.gov/wp-content/uploads/2023/02/CDT-Career-Opportunities-Guide.pdf#page=5",
+          "note": "State IT classification descriptions and hiring stages. Information Security Engineering, Business Technology Management and System Engineering are assignment domains."
+        },
+        {
+          "label": "California IT Associate exam bulletin",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=1749",
+          "note": "Education route for the associate classification, including 60 semester units with 15 relevant units, among other routes."
+        },
+        {
+          "label": "New York IT Specialist 1 and 2 class standard",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=0815200FMinimum",
+          "note": "Minimum Qualifications and illustrative duties. IT Specialist 2 open competitive paths include qualifying degrees or four years of qualifying experience."
+        },
+        {
+          "label": "IIBA Entry Certificate in Business Analysis",
+          "href": "https://www.iiba.org/business-analysis-certifications/ecba/",
+          "note": "Issuer scope and enrollment details for the foundational business analysis credential."
+        },
+        {
+          "label": "Microsoft Azure Fundamentals",
+          "href": "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/",
+          "note": "Issuer scope includes foundational cloud concepts and Azure services."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a four-week work sample",
+    "summary": "Choose the work you want to try. Each week produces a separate artifact a reviewer can check using public documentation and simulated records for a public appointment service.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Computer Systems Analysts",
+        "badge": "Workflow evidence",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Using public Microsoft traceability guidance, draft a requirement-to-result table for four steps in a simulated appointment workflow. Give each step its own evidence reference."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draw a service journey showing visitor, booking queue and staff intake. Include where consent or a cancellation instruction enters the record without using any personal data."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build a reconciliation sheet with three simulated transactions and one unconfirmed staff record. Preserve mismatched evidence with a responsible reviewer."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a handover memo for a limited business opening. Name the accepted flows, who decides on readiness and what remains open in the next shift."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Web Administrators",
+        "badge": "Specialist evidence",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "From RFC 9111, make a short glossary distinguishing freshness, validation, stored representation and current age. Include one saved example in each category that uses a simulated revision."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use Chrome's Network documentation to draft a clean evidence form for saved HTTP records. Add fields for response, observation time and representation revision."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use MDN's cache guide to annotate three synthetic response records from separate delivery layers. Flag the layer that remains unknown."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a release register with a content approval and a site disposition, then deliver a readback memo that another reviewer can reproduce solely from the attached paper records."
+          }
+        ]
+      }
+    ]
+  }
+}

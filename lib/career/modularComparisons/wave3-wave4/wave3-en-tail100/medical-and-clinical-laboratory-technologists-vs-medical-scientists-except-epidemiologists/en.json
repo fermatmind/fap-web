@@ -1,0 +1,603 @@
+{
+  "pairId": "medical-and-clinical-laboratory-technologists-vs-medical-scientists-except-epidemiologists",
+  "locale": "en",
+  "title": "Medical and Clinical Laboratory Technologists vs. Medical Scientists: Would You Verify the Patient Report or Defend the Study Finding?",
+  "description": "Compare clinical laboratory work and medical research by report responsibility, study evidence, U.S. credentials, pay and two short desk exercises.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A hospital has updated its analyzer. A patient report waits for a quality review, and a research chart includes results from both sides of the change. The clinical laboratory technologist checks the documented conditions for reporting a specific result. The medical scientist asks whether records collected across the change still answer the research question. One route centers on accurate, timely patient testing within the laboratory’s quality system. The other centers on a research claim that colleagues can examine, revise or reproduce. Decide which unfinished task you would want to own when the records are incomplete and someone needs a clear answer.",
+    "roleA": {
+      "badgeTitle": "Medical and Clinical Laboratory Technologists",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Medical Laboratory Scientist, Clinical Laboratory Scientist, Medical Technologist",
+      "keywords": "Laboratory information system, quality control log, release status"
+    },
+    "roleB": {
+      "badgeTitle": "Medical Scientists",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Research Scientist, Medical Research Scientist",
+      "keywords": "Study protocol, data provenance, analysis set"
+    },
+    "interviewBoundaryTitle": "Ask who owns the work",
+    "interviewBoundaryQuestions": [
+      "At this lab, which results can I verify myself, and who reviews a reporting issue before release?",
+      "In this research job, which protocol, data or manuscript decisions would I own, and who evaluates them?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe work interests. Use them to choose activities to explore. Qualifications and job performance depend on other evidence."
+  },
+  "topology": {
+    "title": "From the record to two different decisions",
+    "summary": "An equipment change can reach both teams through a version record. Each team documents its own scope and decision before calling work complete.",
+    "ariaLabel": "From the record to two different decisions",
+    "leftZoneTitle": "Medical and Clinical Laboratory Technologists",
+    "leftSteps": [
+      {
+        "title": "Match the clinical record",
+        "detail": "Confirm the accession, time, status and applicable review period in the laboratory information system (LIS). Use the laboratory’s established process."
+      },
+      {
+        "title": "Review the reporting evidence",
+        "detail": "Open the authorized quality control (QC) log and identify what remains unresolved. Record the needed review without creating a substitute result."
+      },
+      {
+        "title": "Route to a decision",
+        "detail": "Follow assigned release authority. Correct the status only after documented review, then confirm that the resulting record is traceable."
+      }
+    ],
+    "centerZoneTitle": "Authorized dates and statuses",
+    "upperBridge": {
+      "title": "Clinical evidence to the study",
+      "line1": "Share only the dataset or metadata approved for research.",
+      "line2": "Record the date, definition and provenance."
+    },
+    "lowerBridge": {
+      "title": "Research needs back to the source",
+      "line1": "Request clarified data fields through the steward.",
+      "line2": "Keep the clinical report and analysis eligibility separate."
+    },
+    "rightZoneTitle": "Medical Scientists",
+    "rightSteps": [
+      {
+        "title": "Pin down the study question",
+        "detail": "Identify the intended population and outcome in the study protocol. Check whether recording conditions changed at the time of interest."
+      },
+      {
+        "title": "Verify the comparison set",
+        "detail": "Trace the version and source of candidate records. Document missing metadata, then check the planned eligibility rules with the study lead."
+      },
+      {
+        "title": "Defend the interpretation",
+        "detail": "Specify what the approved analysis set supports. Document uncertainty and preserve a record of the dataset at the agreed data freeze."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "Patient testing and research both reward careful records. Look for the kind of decision you would make most days and what begins after someone challenges that decision.",
+    "roleAColumn": "Medical and Clinical Laboratory Technologists",
+    "roleBColumn": "Medical Scientists",
+    "expandButtonLabel": "Show Assignments to look for and Switching paths",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Output",
+        "roleA": "A verified patient test report or a documented exception sent to the right reviewer. A report delay creates an immediate coordination task for the laboratory, even when the next step is to hold and review.",
+        "roleB": "A study protocol, defined outcome, analysis dataset or research communication. The final output can be a technical report or publication with enough context for reviewers to test its claims.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Tools and records",
+        "roleA": "The LIS, QC log, approved procedures and report audit trail. Record status and review history show who can see or release an item. CLIA is the federal framework for regulated testing in the United States.",
+        "roleB": "A study protocol, data dictionary, provenance log, analysis software and versioned extract. A data freeze is a documented decision to use a particular extract for an analysis. An NIH DMS plan documents relevant data management and sharing arrangements for covered awards.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Responsibility and review",
+        "roleA": "Perform work and resolve or escalate discrepancies within job assignments. Laboratory management designates reporting authority. A technologist’s review of the record is one part of the patient care workflow.",
+        "roleB": "Design or conduct studies and interpret results within the team’s assignment. The principal investigator or designated study authority controls study changes. IRB oversight, when applicable, follows its own institutional process.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Work setting and trade-offs",
+        "roleA": "Hospitals can have overnight, weekend and holiday coverage. Time-sensitive questions can arrive while routine work is still underway. A small documentation gap can mean that you need to stop, coordinate and wait for the authorized review.",
+        "roleB": "Research schedules can follow funding, study milestones and paper deadlines. A dataset may need several reviews before a finding can be defended. The risk is losing months to assumptions you discover only after an analysis plan becomes hard to change.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Employers and education",
+        "roleA": "Hospitals and diagnostic laboratories can hire technologists. BLS describes bachelor’s-level preparation as typical for technologists. Clinical placement, state eligibility and the employer’s competencies matter when comparing programs.",
+        "roleB": "University, hospital, government and industry groups can hire medical scientists. BLS describes doctoral or professional preparation as typical. Some positions accept a master’s with experience. Check whether a posting expects original research or support of an established protocol.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Assignments to look for",
+        "roleA": "Clinical disciplines such as hematology or chemistry can differ in reporting tasks, result review, escalation and staffing. Ask what the team expects you to verify in your first year and who supports you on a difficult shift.",
+        "roleB": "Medical research can involve coordinating participant outcomes, working with existing datasets, collaborating on laboratory research, or explaining evidence to another discipline. Ask which deliverable is central before pursuing another degree.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Switching paths",
+        "roleA": "Clinical work can build habits of documentation, exception review and source tracing. Research adds definition of an outcome, uncertainty and study design. Show that you can carry the clinical record’s limitations into an aggregate report.",
+        "roleB": "Research experience with data quality can help, but patient testing has its own education, clinical training and credential requirements. Check the state and employer before assuming time in a research laboratory counts toward eligibility.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An analyzer change and an incomplete audit trail",
+    "summary": "The example uses record states only. A clinic and research team can both receive accurate metadata and make different decisions from it.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "An approved project has an aggregate extract with an analyzer change somewhere in the study period. The clinical report queue has an unresolved QC status for one batch. The sources differ in what they document.",
+    "triggerCaveat": "The named reviewers and rules belong to this simulation. In routine work, use the facility’s authorized procedures and the study’s approved data access.",
+    "rows": [
+      {
+        "stage": "Preserve the report state",
+        "roleLabel": "Clinical technologist",
+        "tone": "roleA",
+        "verifiedFacts": "The report queue still marks a batch pending review.",
+        "openGaps": "The clinical quality review is missing from the record.",
+        "actionAndApproval": "Record scope and status. Send the exception to the designated laboratory reviewer. Keep the affected reports in the pending state until the reviewer acts."
+      },
+      {
+        "stage": "Protect the study comparison",
+        "roleLabel": "Medical scientist",
+        "tone": "roleB",
+        "verifiedFacts": "The research extract contains summaries over two periods.",
+        "openGaps": "There is no approved change date or version field.",
+        "actionAndApproval": "Ask the authorized steward for the missing metadata and tell the study lead what comparison is affected. Keep a separate record of the held analysis decision."
+      },
+      {
+        "stage": "Verify before completion",
+        "roleLabel": "Designated laboratory and study reviewers",
+        "tone": "roleB",
+        "verifiedFacts": "The two teams can trace their decisions to the same versioned change record after the steward confirms it.",
+        "openGaps": "The recovery still needs the correct issue signed off in each system.",
+        "actionAndApproval": "The clinical reviewer documents the reporting disposition. The research lead approves any version-aware analysis after verifying the revised extract. Each team records approval where it works."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Two records show recovery",
+    "recoveryAcceptanceCriteria": "Close the reporting exception when the authorized decision is attached to the affected reports. Resume the planned research comparison only when the new extract resolves the version gap and the study lead accepts its use.",
+    "defenseLayerNote": "A clear clinical review can make a patient result reportable while the result is still unsuitable for a research comparison. The two statuses use different evidence and belong to different records."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications",
+    "summary": "The salary sources describe different occupation boundaries. The project contract and shift schedule matter more to an offer than treating the two ranges as a clean occupation gap.",
+    "salaryHeading": "What the U.S. wage figures measure",
+    "salaryBody": "The ranges overlap, with the clinical group’s upper values reaching into the medical science distribution. May 2025 U.S. OEWS annual p10, p25, p50, p75 and p90 for Clinical Laboratory Technologists and Technicians (29-2010) were $38,910, $47,650, $62,930, $81,450 and $100,990. That series combines technologists and technicians and supplies no separate published technologist wage here. Medical Scientists, Except Epidemiologists (19-1042) is an exact published row, at $64,800, $79,840, $103,410, $139,380 and $177,780. Both report same-period U.S. gross straight-time wages for covered employees, excluding overtime premiums and benefits. Subtraction would compare two published populations, so it cannot isolate a technologist-to-scientist wage difference.\n\nClinical jobs can quote an hourly wage or salary with a written shift plan. Research compensation can take the form of a salaried appointment, paid fellowship or other contract. A posted grant or fellowship amount does not establish its employment classification or benefits. Ask which hours, supplements and appointment extensions are guaranteed.\n\nMake a same-city, similar-level cash comparison. Put guaranteed regular pay and reimbursed fees in one column and variable shifts or future funding in another. Build five-year cash rows with net tuition after aid, clinical placement time, stipend or trainee pay, interest and missed earnings assigned to the correct years. Compare year one and year five under both a normal schedule and a delayed start.",
+    "certs": [
+      {
+        "name": "State clinical technologist pathways",
+        "officialScope": "Some states regulate clinical laboratory personnel separately from the employer. California CDPH describes a generalist Clinical Laboratory Scientist pathway. New York describes Clinical Laboratory Technologist education and examination routes.",
+        "workplaceBoundary": "The federal CLIA program governs covered laboratories. Where a personal state license is needed, a facility certificate cannot supply it.",
+        "verificationTips": "Check whether coursework, accredited training and examination satisfy the state for the exact assignment.",
+        "officialLinks": [
+          {
+            "label": "California CDPH CLS",
+            "href": "https://www.cdph.ca.gov/Programs/OSPHLD/LFS/Pages/CLS.aspx"
+          },
+          {
+            "label": "New York technologist license",
+            "href": "https://www.op.nysed.gov/professions/clinical-laboratory-technologists/full-license-requirements"
+          },
+          {
+            "label": "CMS CLIA overview",
+            "href": "https://www.cms.gov/medicare/quality/clinical-laboratory-improvement-amendments"
+          }
+        ]
+      },
+      {
+        "name": "MLS certification and clinical assignment",
+        "officialScope": "ASCP Board of Certification lists credential routes for laboratory professionals. Exam and education pathways differ from state requirements.",
+        "workplaceBoundary": "A credential can support eligibility. The employer still assigns and documents competencies and release responsibilities.",
+        "verificationTips": "Confirm the exact credential named in the vacancy and its relation to the state’s pathway.",
+        "officialLinks": [
+          {
+            "label": "ASCP Board of Certification",
+            "href": "https://www.ascp.org/boc/earn-a-credential"
+          }
+        ]
+      },
+      {
+        "name": "Research preparation and oversight",
+        "officialScope": "BLS describes doctoral or professional preparation as typical for medical scientists. The human-subjects framework defines institutional roles for covered research.",
+        "workplaceBoundary": "A research degree supports study work. A clinical assignment, if present, has its own requirements. Research oversight does not itself grant clinical authority.",
+        "verificationTips": "Ask for the expected research outputs and which reviewer handles approvals for study changes.",
+        "officialLinks": [
+          {
+            "label": "BLS medical scientist preparation",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/medical-scientists.htm"
+          },
+          {
+            "label": "HHS 45 CFR 46",
+            "href": "https://www.hhs.gov/ohrp/regulations-and-policy/regulations/45-cfr-46/index.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to check before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Training",
+        "question": "Which steps have paid time, and when do I qualify for the regular schedule or appointment?"
+      },
+      {
+        "label": "Scheduling",
+        "question": "Which shifts or analysis deadlines come with this job, and who handles a handoff when I am away?"
+      },
+      {
+        "label": "Progression",
+        "question": "Which reviewed decision shows that I am ready for the next level?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolio",
+    "title": "Build four weeks of safe work samples",
+    "summary": "Work on public documentation and synthetic records. Make each artifact traceable to a date, status and scope.",
+    "tracks": [
+      {
+        "id": "plan-1",
+        "title": "Clinical laboratory track",
+        "badge": "Documentation and reporting",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create an imaginary accession log that makes received, pending and reviewed items distinguishable. Ask a reader to find every unresolved record."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the CLIA reporting reference and make a high-level report-field inventory. Show how a staff member can check which document is current."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a synthetic discrepancy note with source, scope, owner and pending status. Add one example that should be escalated instead of silently corrected."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build a handoff on an approved change to an invented administrative form. The receiving reader must be able to trace the reviewer and effective date."
+          }
+        ]
+      },
+      {
+        "id": "plan-2",
+        "title": "Medical research track",
+        "badge": "Study question and provenance",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use a public study record to identify the objective and recorded outcome. List exactly what the record says about timing and what is absent."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a dictionary for six synthetic fields with definitions and missing states. Verify that a second reader can distinguish absent values from administrative status."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft an NIH-style data management outline for a mock project. Attach a version schedule and a useful reason for withholding private input."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a one-page analysis-readiness memo using a synthetic extract. Cite the planned time window and name the open metadata request that would change your decision."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test the work before committing to the title",
+    "summary": "Use one skill to plan practice. Verify the work setting separately.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Trace a record",
+        "summary": "Follow a report or study record to the matching date and version.",
+        "interviewQuestions": [
+          "What is the normal way to verify a record after a change?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Explain a hold",
+        "summary": "State what remains unresolved without inventing a cause or promising a release.",
+        "interviewQuestions": [
+          "Who receives a disagreement about the current state?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Justify evidence use",
+        "summary": "Explain whether a record answers a particular question and identify the evidence that could change your view.",
+        "interviewQuestions": [
+          "What does a useful methods or quality review look like here?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Shift and coverage",
+        "summary": "Hospital work can require overnight or weekend coverage.",
+        "interviewQuestions": [
+          "How are ordinary schedules and exceptions assigned?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Study duration",
+        "summary": "Review whether the position lasts for a study, an appointment term or continued funding.",
+        "interviewQuestions": [
+          "Which funding or appointment terms are confirmed in writing?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Depth of ownership",
+        "summary": "Find a role that reaches the clinical report or the research decision you want to learn.",
+        "interviewQuestions": [
+          "What decision would I draft, review or make after training?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "At this lab, which results can I verify myself, and who reviews a reporting issue before release?",
+      "In this research job, which protocol, data or manuscript decisions would I own, and who evaluates them?"
+    ],
+    "crossTrackNote": "Compare the work settings independently from how well you do a desk task.",
+    "offlinePrintHint": "Bring one simulated record question to the conversation, with every identifier made up."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with two status records",
+    "summary": "Choose either track. Read for one minute, write a short note in three minutes, and check it in the last minute. All records below are simulated. The public sources explain the types of documents involved.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Record L7 is a clinical reporting queue item. Its quality review status is pending. The report remains on hold under this exercise’s rules. The laboratory supervisor can record a release decision, and the technologist can submit the exception for review. The source log labels an analyzer change as June 10."
+      },
+      {
+        "text": "Research extract R2 summarizes study records from June 1 through June 30. It does not identify which rows use the earlier or later analyzer version. The data steward may supply an approved versioned extract. The study lead can accept a revised comparison after review. The source log does not contain row-by-row links."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "GovInfo clinical laboratory test report standard",
+        "href": "https://www.govinfo.gov/app/details/CFR-2025-title42-vol5/CFR-2025-title42-vol5-sec493-1291"
+      },
+      {
+        "label": "NIH data management plan guidance",
+        "href": "https://grants.nih.gov/policy-and-compliance/policy-topics/sharing-policies/dms/writing-dms-plan"
+      }
+    ],
+    "taskA": {
+      "title": "A. Write the report exception",
+      "instruction": "Include the date of the analyzer change, what you know about L7, why you cannot release it within the simulated role and who can update the disposition."
+    },
+    "taskB": {
+      "title": "B. Draft the research data request",
+      "instruction": "State why the June extract cannot yet support the planned version comparison. Preserve the original extract. Name what the data steward would need to send and who decides whether to proceed."
+    },
+    "rubricTitle": "Check your decision",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass by meeting every Common check and every check for your selected track.",
+    "rubricItems": [
+      "Common: Record June 10 as the change date without guessing which records it affected.",
+      "Common: Name the unresolved issue and keep the decision with its authorized reviewer.",
+      "Track A: Hold L7 and record its pending quality review.",
+      "Track A: Route to the laboratory supervisor for documentation.",
+      "Track B: Keep R2 unchanged and request linked version metadata.",
+      "Track B: Keep the version comparison pending study lead review."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "The source log marks June 10 as the analyzer change. L7 is still pending quality review, and the date alone does not tell me whether or how the change affected the report. Keep L7 on hold. I would submit its identifier, pending state and source log reference to the laboratory supervisor to review. The supervisor records the disposition under the exercise rule, and I would check that the updated status traces to that decision.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The change is dated June 10. R2 covers June 1 through 30 but does not tie its rows to analyzer versions, and I cannot infer the links from the change date alone. Keep R2 unchanged and mark a version comparison pending. Ask the data steward for an approved extract with row-level version metadata tied to its source. The study lead reviews provenance and eligibility before accepting a revised comparison."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "If your choice is still open, pick the tool that answers the question you have now, then save a specific work sample or interview question.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Medical and Clinical Laboratory Technologists",
+        "href": "/en/career/jobs/medical-and-clinical-laboratory-technologists"
+      },
+      {
+        "label": "Medical Scientists",
+        "href": "/en/career/jobs/medical-scientists-except-epidemiologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "title",
+      "question": "Does a medical laboratory scientist do the same work as a medical scientist?",
+      "answer": "The first title can refer to a clinical laboratory technologist, with responsibilities for patient testing and reporting. A medical scientist primarily does research. Read the job’s deliverables and setting before interpreting the shared word scientist."
+    },
+    {
+      "id": "shift",
+      "question": "Is the hospital or research schedule more predictable?",
+      "answer": "The answer depends on coverage and funding. A hospital can require assigned shifts or weekend coverage. A study can have regular tasks interrupted by enrollment, a data freeze or a submission deadline. Inspect the actual calendar for the role."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare the pay behind two offers?",
+      "answer": "Separate the posted base from shift differentials, stipends, bonus terms or contingencies. Compare the level at which you can review complex reports or take responsibility for a study deliverable. Watch for work that stays at transferring records without review exposure. Compare equivalent city and level on guaranteed hours, actual start, benefits, fees and cash during training."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "Laboratory systems can route information and apply configured verification rules within an authorized program. Data tools can compare fields or summarize a version log. A reviewer still needs to verify the source, resolve exceptions and approve the decision the record supports. A fluent summary cannot supply missing provenance."
+    },
+    {
+      "id": "switch",
+      "question": "Can clinical training help me move into medical research?",
+      "answer": "Yes, particularly when the work requires source verification and careful records. Add the ability to state an outcome, explain how data became eligible and defend the inference. Read the degree and experience requirements of the specific opportunity before planning the transition."
+    },
+    {
+      "id": "approval",
+      "question": "Who changes a report or the dataset?",
+      "answer": "The clinical laboratory’s designated authority handles report changes. The research team uses its approved process for analysis datasets. An amended patient report may be relevant to a study, but changes enter each record only after its own evidence and approval checks."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "U.S. occupations and wage data",
+      "links": [
+        {
+          "label": "O*NET technologists",
+          "href": "https://www.onetonline.org/link/summary/29-2011.00#Tasks"
+        },
+        {
+          "label": "O*NET medical scientists",
+          "href": "https://www.onetonline.org/link/summary/19-1042.00#Tasks"
+        },
+        {
+          "label": "BLS clinical laboratories",
+          "href": "https://www.bls.gov/ooh/healthcare/clinical-laboratory-technologists-and-technicians.htm"
+        },
+        {
+          "label": "BLS medical scientists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/medical-scientists.htm"
+        },
+        {
+          "label": "BLS May 2025 wages",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "label": "Technologist-to-combined-series mapping",
+          "href": "https://www.onetonline.org/link/localwages/29-2011.00"
+        },
+        {
+          "label": "Medical scientist wage series",
+          "href": "https://www.onetonline.org/link/localwages/19-1042.00"
+        },
+        {
+          "label": "BLS wage methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "clinical",
+      "title": "Clinical quality and credentials",
+      "links": [
+        {
+          "label": "CMS CLIA",
+          "href": "https://www.cms.gov/medicare/quality/clinical-laboratory-improvement-amendments"
+        },
+        {
+          "label": "GovInfo test report standard",
+          "href": "https://www.govinfo.gov/app/details/CFR-2025-title42-vol5/CFR-2025-title42-vol5-sec493-1291"
+        },
+        {
+          "label": "California CLS license",
+          "href": "https://www.cdph.ca.gov/Programs/OSPHLD/LFS/Pages/CLS.aspx"
+        },
+        {
+          "label": "New York Clinical Laboratory Technologist",
+          "href": "https://www.op.nysed.gov/professions/clinical-laboratory-technologists/full-license-requirements"
+        },
+        {
+          "label": "ASCP credentials",
+          "href": "https://www.ascp.org/boc/earn-a-credential"
+        },
+        {
+          "label": "CLSI autoverification overview",
+          "href": "https://clsi.org/shop/standards/auto10/"
+        },
+        {
+          "label": "Mayo Clinic clinical laboratory career guide",
+          "href": "https://college.mayo.edu/academics/explore-health-care-careers/careers-a-z/medical-laboratory-scientist/"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "title": "Research design and documentation",
+      "links": [
+        {
+          "label": "NIH data management plan",
+          "href": "https://grants.nih.gov/policy-and-compliance/policy-topics/sharing-policies/dms/writing-dms-plan"
+        },
+        {
+          "label": "NIH data management and sharing policy",
+          "href": "https://grants.nih.gov/grants/guide/notice-files/not-od-21-013.html"
+        },
+        {
+          "label": "HHS human research framework",
+          "href": "https://www.hhs.gov/ohrp/regulations-and-policy/regulations/45-cfr-46/index.html"
+        },
+        {
+          "label": "ClinicalTrials.gov study record guide",
+          "href": "https://clinicaltrials.gov/study-basics/how-to-read-study-record"
+        }
+      ]
+    }
+  ]
+}

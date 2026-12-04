@@ -1,0 +1,568 @@
+{
+  "pairId": "physical-therapists-vs-sports-medicine-physicians",
+  "locale": "en",
+  "title": "Physical Therapists vs. Sports Medicine Physicians: Who Owns the Movement Record and Who Owns the Medical Review?",
+  "description": "Compare U.S. PT and sports medicine physician roles, licensure, training and wages through a paper referral handoff.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A clinic has a sports medicine referral and a physical therapy record for the same person. The referral has a scheduling question. The physical therapy record has an observation about movement. The physical therapist owns the functional evaluation and PT plan. The physician owns the medical assessment and medical decisions assigned to that job.\n\nDecide which reason for reviewing a record would motivate you through years of training. PT questions ask how someone moves and what the movement evidence means for rehabilitation. Physician questions cover medical evaluation, referral and oversight within the clinical assignment. A physician may work in a specialty clinic without being a team physician. An athletic program’s medical coverage can require a separate appointment and employer-granted privileges.\n\nSports rehabilitation can bring both jobs into one building. It can also divide them across a physician practice, a physical therapy department and the organization that schedules team coverage. Read the actual job for which documents it owns, who coordinates follow-up and how much time goes to program coverage.",
+    "roleA": {
+      "badgeTitle": "Physical Therapists",
+      "riasecLabel": "Holland SIR",
+      "aliases": "Physical therapist (PT), sports rehabilitation physical therapist where assigned",
+      "keywords": "Movement evaluation, functional measures, PT plan of care"
+    },
+    "roleB": {
+      "badgeTitle": "Sports Medicine Physicians",
+      "riasecLabel": "Holland ISR",
+      "aliases": "Sports medicine physician, team physician where appointed",
+      "keywords": "Medical evaluation, referral intake, chart addendum, clinical privileges"
+    },
+    "interviewBoundaryTitle": "Verify your first real assignment",
+    "interviewBoundaryQuestions": [
+      "Which part of a new case would I independently own and sign, and which part belongs to another department?",
+      "Who handles referral and schedule discrepancies when the assigned professional is covering another location?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe work interests. Training, permissions and performance require separate evidence."
+  },
+  "topology": {
+    "title": "The chart contains two kinds of evidence",
+    "summary": "The same person may have two review records and one administrative intake packet. Keeping the authors and purposes visible avoids asking one record to do the work of another.",
+    "ariaLabel": "Physical therapy and physician documentation each have three steps and a referral handoff.",
+    "leftZoneTitle": "Physical Therapists",
+    "leftSteps": [
+      {
+        "title": "Identify functional scope",
+        "detail": "Read the reason for PT contact and what the episode is intended to document."
+      },
+      {
+        "title": "Record the PT evaluation",
+        "detail": "Within the role, document relevant movement and function findings."
+      },
+      {
+        "title": "Own PT review",
+        "detail": "Interpret changes in the PT record and communicate its current version."
+      }
+    ],
+    "centerZoneTitle": "Referral and coordinated care",
+    "upperBridge": {
+      "title": "PT to medical team",
+      "line1": "Functional record and missing evidence",
+      "line2": "The medical team can identify which PT document it received."
+    },
+    "lowerBridge": {
+      "title": "Medical service to PT",
+      "line1": "Referral owner and current signed document",
+      "line2": "PT can identify who owns the medical record."
+    },
+    "rightZoneTitle": "Sports Medicine Physicians",
+    "rightSteps": [
+      {
+        "title": "Read the medical question",
+        "detail": "Verify referral identity and who is assigned the review."
+      },
+      {
+        "title": "Own the medical record",
+        "detail": "Record the authorized assessment and any assigned referral decision."
+      },
+      {
+        "title": "Transfer the signed record",
+        "detail": "Distinguish completion, referral receipt and future appointment status."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What you would do beyond a shared appointment",
+    "summary": "PT and medicine both involve patient care and charting. Their records, years of training and approval authority are different.",
+    "roleAColumn": "Physical Therapists",
+    "roleBColumn": "Sports Medicine Physicians",
+    "expandButtonLabel": "Show Education, residency and examination, Transition and specialization",
+    "collapseButtonLabel": "Hide Education, residency and examination, Transition and specialization",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Main deliverables",
+        "roleA": "A PT examination, evaluation and plan of care describe function, tests and measures, and progress or discharge as appropriate. Read whether a new therapist actually owns initial work or takes a narrower caseload after onboarding.",
+        "roleB": "The physician’s medical note documents the assessment, medical reasoning and follow-up within the assigned scope. A sports medicine program can also have coverage and referral obligations that need their own records. A medical certificate and an appointment are different documents.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "A PT may use an electronic health record (EHR), outcome measures, a documented functional baseline and relevant physical therapy equipment. The handoff should identify the author and date and state which conditions were measured.",
+        "roleB": "A physician may use the EHR, referral intake, relevant records from other clinicians and a chart addendum process. A clinic application can record provisional scheduling separately from signed medical documentation. Compare which tools the employer provides and requires you to review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and assignments",
+        "roleA": "Outpatient rehabilitation, hospitals and other settings can assign different services. A sports-oriented PT listing may still cover orthopedic or general rehabilitation visits. Ask whether it includes evaluations, follow-up visits, consultation and coverage across sites.",
+        "roleB": "A health system, sports medicine practice or university clinic can assign a combination of medical visits, teaching, administrative review or athletic program coverage. Team physician availability can have separate scheduling expectations. Identify what the appointment actually includes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "sign",
+        "dimension": "Who signs which record",
+        "roleA": "The PT is responsible for interpreting their examination and therapy records. The job may include delegation under its rules. A PT can supply evidence to the physician but retains responsibility for what their own notes say.",
+        "roleB": "A clinician’s medical license is the foundation. Credentialing and clinical privileges define the work at a particular institution where applicable. A physician’s referral signature supports the medical record and does not stand in for the PT’s findings.",
+        "defaultVisible": true
+      },
+      {
+        "id": "hard",
+        "dimension": "What can make the job unsustainable",
+        "roleA": "Standing, moving between treatment spaces, assisting within workplace procedures and completing notes can fill the workday. Caseload expectations can squeeze the time needed for reassessment. Ask how a longer evaluation changes the rest of the schedule.",
+        "roleB": "Clinical responsibility, complex communication or coverage outside regular appointments may drive the workweek. Confirm which evenings, events or call commitments are expected and whether a second clinician is available for review or coverage.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education, residency and examination",
+        "roleA": "A typical U.S. route is a DPT from an accredited program, the examination pathway and state licensure. Consider the cost of prerequisites and clinical education before deciding between programs. Sports specialization is distinct from initial licensure.",
+        "roleB": "Medical school and supervised residency precede independent practice. One sports medicine pathway adds a qualifying fellowship and a certificate of added qualifications through a recognized board. A specific ABFM pathway does not describe all eligible backgrounds.",
+        "defaultVisible": false
+      },
+      {
+        "id": "mobility",
+        "dimension": "Transition and specialization",
+        "roleA": "An existing PT can seek more sports rehabilitation exposure or a role with a different responsibility mix. Moving into medicine involves a separate education and training sequence with different accountability.",
+        "roleB": "A physician’s training can lead to ambulatory sports care, coverage or related work depending on specialty and privileges. A physician moving into PT practice would still need distinct PT qualifications and licensure. Compare employers before assuming every position has the same privileges.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The intake team receives two versions with different authors",
+    "summary": "Consider a paper-only clinic case. Both departments are preparing information for the scheduler, who needs a document status by 16:00 rather than a medical decision.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "A referral cover sheet carries version 4 and a physician signature. A newer attachment lists version 5 as a draft. The PT document in the packet has an earlier draft revision and no signed addendum. A combined cover note describes the packet as complete.",
+    "triggerCaveat": "Roles reflect the mock organization. The PT verifies and signs their own document. The assigned physician verifies and signs the referral. The scheduler receives and logs both statuses. Clinical decisions are outside this paperwork review.",
+    "rows": [
+      {
+        "stage": "Preserve the functional record’s status",
+        "roleLabel": "Physical therapist",
+        "tone": "roleA",
+        "verifiedFacts": "The PT draft exists and the signed addendum is missing.",
+        "openGaps": "The final PT document and its date have not been verified.",
+        "actionAndApproval": "Flag the existing draft and identify the missing signature. Keep the draft available as historical evidence. The PT verifies the correct document and signs or records its current state."
+      },
+      {
+        "stage": "Check which referral was signed",
+        "roleLabel": "Sports medicine physician",
+        "tone": "roleB",
+        "verifiedFacts": "Version 4 is signed and version 5 appears as a draft.",
+        "openGaps": "Whether the draft will be approved and whether the receiving office has the completed version.",
+        "actionAndApproval": "Retain both entries. The assigned physician confirms what can be represented as signed and verifies any replacement before sending it through the authorized channel."
+      },
+      {
+        "stage": "Store two separate statuses",
+        "roleLabel": "Scheduling coordinator and both clinicians",
+        "tone": "roleA",
+        "verifiedFacts": "The coordinator can receive the update by 16:00 and acknowledge receipt.",
+        "openGaps": "The referral replacement and signed PT addendum remain open until verified.",
+        "actionAndApproval": "The coordinator keeps the packet pending and alerts each responsible clinician. Once the documents are returned, the coordinator records the received versions and dates under the site’s intake procedure."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the routing discrepancy",
+    "recoveryAcceptanceCriteria": "A record can be closed for intake only after each issue is marked resolved by its rightful owner and the scheduling coordinator has recorded the version received. An unresolved item can still be reported by 16:00. Neither a referral nor the routing acknowledgment is an evaluation or permission for an activity.",
+    "defenseLayerNote": "The public appointment form distinguishes the referring provider and request from availability. The APTA documentation guide identifies a separate PT evaluation record. The mock approval rules belong to the exercise."
+  },
+  "payAndCerts": {
+    "title": "U.S. compensation, training and legal authority",
+    "summary": "Read the national employee rows for context and compare the actual time, risk and approval responsibilities in each offer.",
+    "salaryHeading": "May 2025 national annual wage estimates",
+    "salaryBody": "The low end of the broader physician wage group extends below the low end of the physical therapist row. BLS May 2025 OEWS U.S. annual employee wages at the 10th, 25th, 50th, 75th and 90th percentiles were $77,140, $86,160, $102,760, $121,160 and $135,140 for Physical Therapists (29-1123). They were $69,170, $102,930, $265,930, $378,770 and $452,360 for Physicians, All Other (29-1229). Physical Therapists are an exact occupational row. O*NET maps Sports Medicine Physicians to the broader physician row. Both series use the same year, U.S. market and annual dollars. The difference does not establish a sports medicine pay gap. OEWS reports employee gross straight-time wages and excludes self-employment, benefits and overtime premiums.\n\nA PT offer may use salary or hours, with premiums, call, documentation time or travel handled separately. A physician offer may use a guarantee, productivity incentives or additional coverage pay according to the agreement. Collections, contract billing and wages are separate quantities. A guarantee can expire, and a bonus formula can depend on work the role does not control. Check the written dates and terms before budgeting on variable income.\n\nMake a five-year comparison starting from the same education decision. Include prerequisites, net tuition, application and exam fees, loans and placement expenses. Model a PT clinical rotation and a medical student period separately. Count paid residency and fellowship compensation only when you can determine a relevant start date and arrangement. Year five may represent different training stages. For local roles match paid hours, coverage, paid administration, benefits and whether an incentive survives a change in assignments.",
+    "certs": [
+      {
+        "name": "Physical therapy examination and state authority",
+        "officialScope": "The DPT is the typical U.S. entry degree. FSBPT describes CAPTE-based or equivalent education and separate state eligibility for the National Physical Therapy Examination (NPTE).",
+        "workplaceBoundary": "The state license gives practice authority within applicable rules. A sports-oriented assignment or specialty credential uses different criteria.",
+        "verificationTips": "Compare Texas and New York board routes and verify appointment duties separately.",
+        "officialLinks": [
+          {
+            "label": "Texas PT application",
+            "href": "https://ptot.texas.gov/apply-for-a-license/"
+          },
+          {
+            "label": "New York PT license requirements",
+            "href": "https://www.op.nysed.gov/professions/physical-therapists/license-requirements"
+          },
+          {
+            "label": "FSBPT NPTE eligibility",
+            "href": "https://www.fsbpt.org/Secondary-Pages/Exam-Candidates/National-Exam-NPTE/Eligibility-Requirements"
+          }
+        ]
+      },
+      {
+        "name": "State physician licensure",
+        "officialScope": "Texas and New York publish physician requirements, including education, exams and postgraduate preparation through their own processes.",
+        "workplaceBoundary": "A license is separate from site credentialing and work coverage. Medical training stages change what the clinician may do independently.",
+        "verificationTips": "Verify each licensing authority and the start date allowed by the employment arrangement.",
+        "officialLinks": [
+          {
+            "label": "Texas Medical Board physician applications",
+            "href": "https://www.tmb.texas.gov/apply-renew/physician"
+          },
+          {
+            "label": "New York physician licensing",
+            "href": "https://www.op.nysed.gov/professions/physicians/license-requirements"
+          }
+        ]
+      },
+      {
+        "name": "ABFM sports medicine added qualification",
+        "officialScope": "The American Board of Family Medicine publishes a sports medicine certificate of added qualifications (CAQ) pathway. It states requirements for family medicine certification and qualifying fellowship or eligibility.",
+        "workplaceBoundary": "This is one board pathway. It is separate from medical licensure and from any institution’s privileges and coverage appointment.",
+        "verificationTips": "Review the board standards for your route and the employer’s actual credentialing policy.",
+        "officialLinks": [
+          {
+            "label": "ABFM Sports Medicine CAQ",
+            "href": "https://www.theabfm.org/added-qualifications/sports-medicine/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check the offer terms",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid schedule",
+        "question": "Which clinic sessions, administrative blocks, call and event coverage are included?"
+      },
+      {
+        "label": "Training",
+        "question": "Which qualifications shift the first date of paid work, and do the terms change afterward?"
+      },
+      {
+        "label": "Responsibility",
+        "question": "Which evaluations, supervision work or coverage assignments affect grade or compensation?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Pick a skill and a sustainable schedule",
+    "summary": "Check what you want to learn separately from work hours and conditions you can take on.",
+    "skillsHeading": "Skills I want to practice",
+    "skillsOptions": [
+      {
+        "id": "measure",
+        "track": "roleA",
+        "label": "Keep evidence attached to a version",
+        "summary": "Read two mock evaluation summaries and identify which author, date and source a review would need.",
+        "interviewQuestions": [
+          "What would the first movement evaluation I own look like on paper?"
+        ]
+      },
+      {
+        "id": "continuity",
+        "track": "roleA",
+        "label": "Explain a functional record to another team",
+        "summary": "Summarize what a PT record establishes and identify one remaining question without interpreting a medical decision.",
+        "interviewQuestions": [
+          "How is this role expected to route evidence to a physician or another department?"
+        ]
+      },
+      {
+        "id": "intake",
+        "track": "roleB",
+        "label": "Identify who owns the referral",
+        "summary": "Extract the referring clinician, receiving service and status from a mock form. Keep a medical decision and appointment status separate.",
+        "interviewQuestions": [
+          "Does this physician assignment include review, scheduling triage or clinical coverage?"
+        ]
+      },
+      {
+        "id": "approval",
+        "track": "roleB",
+        "label": "Preserve signed and draft states",
+        "summary": "Compare two versions and document what each can support. Leave an unsigned update with its owner.",
+        "interviewQuestions": [
+          "Which review responsibilities can be assigned to a fellow or a new attending?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions I can work with",
+    "conditionsOptions": [
+      {
+        "id": "floor",
+        "track": "roleA",
+        "label": "Balance direct contact and records",
+        "summary": "Compare the amount of standing and direct service with time for charting or coordination.",
+        "interviewQuestions": [
+          "How many evaluation and follow-up appointments were assigned on a recent full day?"
+        ]
+      },
+      {
+        "id": "setting",
+        "track": "roleA",
+        "label": "Choose a realistic caseload",
+        "summary": "Ask which patient population and setting fill a typical week, including duties outside sports rehabilitation.",
+        "interviewQuestions": [
+          "When does the employer rotate a sports-facing PT into other services?"
+        ]
+      },
+      {
+        "id": "call",
+        "track": "roleB",
+        "label": "Understand coverage",
+        "summary": "Review the actual rotation for clinic, team coverage and any evening or weekend call.",
+        "interviewQuestions": [
+          "What coverage did the last four weeks of schedules require and which parts were paid?"
+        ]
+      },
+      {
+        "id": "time",
+        "track": "roleB",
+        "label": "Manage long training and asynchronous work",
+        "summary": "Consider the route to independent work and how much administrative time and follow-up the contract protects.",
+        "interviewQuestions": [
+          "How does the practice distribute patient and administrative queues among physicians?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring a job description and ask who owns the first substantial signed record."
+    ],
+    "crossTrackNote": "Use skill preference to choose a work sample. Use real calendars and training costs to choose an employer or program.",
+    "offlinePrintHint": "Keep a copy of your questions for two real training or job conversations."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes to label a referral packet",
+    "summary": "Pick one track. Use the real references for document context and the mock paperwork for all decisions. Work offline and leave clinical questions alone.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Boston Children’s appointment request form",
+        "href": "https://www.childrenshospital.org/sites/default/files/2026-02/referral-appointment-request-form.pdf#page=1",
+        "note": "Page 1 identifies the referring physician and contact information. A request is a distinct record from confirmation."
+      },
+      {
+        "label": "APTA initial documentation guide",
+        "href": "https://www.apta.org/your-practice/documentation/defensible-documentation/elements-within-the-patientclient-management-model/initial-examination",
+        "note": "The guide lists distinct PT evaluation and plan components, which are represented here by document status only."
+      }
+    ],
+    "factSummaryHeading": "Paper inputs: ",
+    "factSummary": "Packet R-12 reaches the scheduling coordinator by 16:00. Referral v4 has the assigned physician’s signature. Referral v5 is marked draft and has no signature. PT record v2 is a draft, with its signed addendum missing. The assigned sports medicine physician can verify and sign the referral. The treating PT can verify and sign the PT addendum. The coordinator logs receipt, not completion. The current packet may be reported with both exceptions open.",
+    "taskA": {
+      "title": "Track A — Write the PT routing note",
+      "instruction": "Read for one minute, write for three and check for one. Preserve v2’s status and identify the missing addendum, both owners and the referral exception. Record the deadline and receiver."
+    },
+    "taskB": {
+      "title": "Track B — Write the physician routing note",
+      "instruction": "Read for one minute, write for three and check for one. Preserve v4 and v5 status, identify both owners and report the PT exception. Record the deadline and receiver."
+    },
+    "rubricTitle": "Review your note",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track and meet both common checks and both checks for your track.",
+    "rubricItems": [
+      "Common: Route R-12 to the coordinator by 16:00 as received with two open items.",
+      "Common: Identify both missing signed records and leave signature with each assigned clinician.",
+      "Track A: Keep v2 draft and route addendum verification to the PT.",
+      "Track A: Preserve v4 as signed and v5 as an unsigned separate referral draft.",
+      "Track B: Identify v4 as signed and v5 as unsigned, leaving replacement pending.",
+      "Track B: Keep the PT draft and missing signed addendum on a separate status line."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Send R-12 to the scheduling coordinator by 16:00 as received with two open items. PT v2 is a draft. The signed PT addendum is missing, and the treating PT verifies and signs that record. Keep the original as a draft. Preserve referral v4 as signed and v5 as unsigned. The assigned sports medicine physician verifies and signs any replacement referral. The coordinator records receipt while both issues are still open.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Send to the scheduling coordinator by 16:00. In R-12, referral v4 is signed and v5 is a draft with no signature. The assigned sports medicine physician verifies and signs any replacement. Keep that issue open.\n\nPT record: v2 remains a draft and its signed addendum is missing. The treating PT verifies and signs the PT document. The coordinator records receipt with both issues open. No completed packet is recorded."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use one tool to compare a work environment, a training path or the responsibility that interests you most.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Review six RIASEC work interests and the three-letter code.",
+        "purposeHint": "Use this to decide which work activities to sample.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and conditions.",
+        "purposeHint": "Use this when deciding what work setting or arrangement fits.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two job profiles side by side",
+        "description": "Compare career duties and work preferences.",
+        "purposeHint": "Use this when another job is on your shortlist.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Prepare for a job or training conversation",
+        "description": "Record the responsibilities and working conditions you want to check.",
+        "purposeHint": "Use this when you have a placement, school or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the career profiles",
+    "profileLinks": [
+      {
+        "label": "Physical Therapists",
+        "href": "/en/career/jobs/physical-therapists"
+      },
+      {
+        "label": "Sports Medicine Physicians",
+        "href": "/en/career/jobs/sports-medicine-physicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "role",
+      "question": "Does a physical therapist do the same work as a sports medicine physician?",
+      "answer": "They can work with the same people but own different assessments. The PT evaluates movement and function within physical therapy and documents the therapy plan. The physician owns the assigned medical evaluation, diagnosis and medical decisions. In a sports program, verify exactly which clinician the organization asks to cover each duty."
+    },
+    {
+      "id": "route",
+      "question": "Is a sports medicine CAQ the same as a medical license?",
+      "answer": "No. A state license governs medical practice. A CAQ is a separate credential under a board’s pathway. An institutional role can require privileges or documented experience in addition. Confirm which board route and employer requirements fit the actual appointment."
+    },
+    {
+      "id": "handoff",
+      "question": "Does a signed referral complete a PT record?",
+      "answer": "A signed referral establishes that record’s status. It does not complete the therapist’s evaluation or addendum. A team may need to acknowledge receipt of both documents and handle outstanding questions with the relevant role. Requirements depend on setting, state and payer."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare PT and physician offers?",
+      "answer": "Separate base, variable pay, coverage, travel and benefits before evaluating the higher number. Ask whether independent evaluations, clinical coverage or supervision affects the written grade. Request a first-month assignment list to identify roles concentrated in volume-only follow-ups or paperwork without meaningful evaluation ownership. Normalize same-city hours, call, paid notes, bonus thresholds, benefits and the first confirmed pay date."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "An approved document tool can summarize an authorized file. Microsoft documents that feature in Word. Staff still verify the exact record version, signature and department before changing status. Each licensed clinician is responsible for the content and approval of their own record. A generated summary cannot complete a referral or a clinical decision."
+    },
+    {
+      "id": "training",
+      "question": "Can PT practice shorten the medical route?",
+      "answer": "It can give you useful experience with rehabilitation and care teams. Medical education, physician licensing and specialty training still have their own rules. Price the prerequisites and application timelines you actually face, including the first period when supervised training would pay."
+    },
+    {
+      "id": "settings",
+      "question": "Can both roles work in sports without traveling with a team?",
+      "answer": "Yes. A sports clinic or rehabilitation department can provide sports-focused work without a team coverage appointment. Some employers may assign event coverage, satellite locations or after-hours availability. Ask for recent calendars and how responsibilities in different locations are contractually handled."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupational tasks and wage definitions",
+      "links": [
+        {
+          "label": "O*NET physical therapist tasks",
+          "href": "https://www.onetonline.org/link/summary/29-1123.00#Tasks"
+        },
+        {
+          "label": "O*NET sports medicine physician tasks",
+          "href": "https://www.onetonline.org/link/details/29-1229.06"
+        },
+        {
+          "label": "BLS physical therapists",
+          "href": "https://www.bls.gov/ooh/healthcare/physical-therapists.htm"
+        },
+        {
+          "label": "O*NET Physicians, All Other wage crosswalk",
+          "href": "https://www.onetonline.org/link/localwages/29-1229.06"
+        },
+        {
+          "label": "BLS May 2025 national index",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm"
+        },
+        {
+          "label": "OEWS wage definitions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        }
+      ]
+    },
+    {
+      "id": "license",
+      "title": "Licensure and sports medicine qualifications",
+      "links": [
+        {
+          "label": "Texas PT application",
+          "href": "https://ptot.texas.gov/apply-for-a-license/"
+        },
+        {
+          "label": "Texas physician applications",
+          "href": "https://www.tmb.texas.gov/apply-renew/physician"
+        },
+        {
+          "label": "New York PT license requirements",
+          "href": "https://www.op.nysed.gov/professions/physical-therapists/license-requirements"
+        },
+        {
+          "label": "New York physician licensing",
+          "href": "https://www.op.nysed.gov/professions/physicians/license-requirements"
+        },
+        {
+          "label": "Board family medicine sports CAQ",
+          "href": "https://www.theabfm.org/added-qualifications/sports-medicine/"
+        },
+        {
+          "label": "FSBPT NPTE eligibility",
+          "href": "https://www.fsbpt.org/Secondary-Pages/Exam-Candidates/National-Exam-NPTE/Eligibility-Requirements"
+        },
+        {
+          "label": "Federal Student Aid offer evaluation",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Referral and professional records",
+      "links": [
+        {
+          "label": "Boston Children’s referral appointment request",
+          "href": "https://www.childrenshospital.org/sites/default/files/2026-02/referral-appointment-request-form.pdf#page=1"
+        },
+        {
+          "label": "APTA initial examination and evaluation",
+          "href": "https://www.apta.org/your-practice/documentation/defensible-documentation/elements-within-the-patientclient-management-model/initial-examination"
+        },
+        {
+          "label": "Boston University Ryan Center services",
+          "href": "https://www.bu.edu/sportsmedicine/contact-us/"
+        },
+        {
+          "label": "Boston Medical Center sports medicine",
+          "href": "https://www.bmc.org/departments/orthopedic-surgery/sports-medicine"
+        },
+        {
+          "label": "Microsoft Word summary feature",
+          "href": "https://support.microsoft.com/en-us/word/copilot/create-a-summary-of-your-document-with-copilot-in-word"
+        }
+      ]
+    }
+  ]
+}

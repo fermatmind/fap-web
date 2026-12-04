@@ -1,0 +1,560 @@
+{
+  "pairId": "surveying-and-mapping-technicians-vs-traffic-technicians",
+  "locale": "en",
+  "title": "Surveying and Mapping Technicians vs. Traffic Technicians: Map the Place or Count the Movement?",
+  "shortTitle": "Surveying and Mapping vs. Traffic Technician",
+  "description": "Compare spatial records with traffic observations, national pay, entry routes, licensing boundaries, and a paper-only intersection exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "At a simulated 8 a.m. road-project meeting, one technician brings a map of where features are; another brings a dated count of how vehicles move. Surveying and mapping technicians help prepare spatial records under the project’s supervision. Traffic technicians organize observations by location, direction and time for a study reviewer. A map or count alone cannot establish a legal boundary or authorize a signal change.",
+    "roleA": {
+      "badgeTitle": "Surveying and mapping",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Surveying technician or mapping technician",
+      "keywords": "Field measurement records, control points, CAD, GIS, mapped layers"
+    },
+    "roleB": {
+      "badgeTitle": "Traffic studies",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Traffic technician",
+      "keywords": "Turning-movement counts, 15-minute periods, traffic counters, study records"
+    },
+    "interviewBoundaryTitle": "Find the actual assignment",
+    "interviewBoundaryQuestions": [
+      "Will I help prepare field measurement records and mapped layers, or organize traffic observations and study tables?",
+      "Who reviews my first deliverable, and what work requires a licensed professional or another designated decision-maker?",
+      "How much of the assignment is outdoors, at a desk, or tied to a specific observation window?"
+    ],
+    "riasecBoundaryNote": "Holland RCI describes an interest pattern, not a measurement of surveying or traffic skills, legal qualification, or an individual’s likelihood of being hired."
+  },
+  "topology": {
+    "title": "One road network, two different records",
+    "summary": "A roadway can be the subject of both a map and a traffic study, but the records answer different questions. The spatial record helps a team understand the relationship of features and measurements. The traffic record describes observations made at stated locations and times. Each is useful only when its origin, date, and limitations travel with it.",
+    "ariaLabel": "Three surveying and mapping steps and three traffic-study steps connected by location information and reviewed observations",
+    "leftZoneTitle": "Surveying and mapping",
+    "leftSteps": [
+      {
+        "title": "Identify the spatial task",
+        "detail": "Read the assignment, existing field measurement records, control information, and project instructions. A technician needs to know which features and reference information belong to the requested work before entering a drawing or data set."
+      },
+      {
+        "title": "Prepare the record",
+        "detail": "Help collect or organize observations and use CAD or GIS tools to prepare mapped layers or other project records. Keep source dates and identifiers clear enough for the reviewer to follow how the displayed information was assembled."
+      },
+      {
+        "title": "Send a traceable deliverable",
+        "detail": "Flag missing control information, uncertain relationships, and discrepancies for the responsible reviewer. A drawing prepared by a technician is not automatically a professional determination of a property boundary."
+      }
+    ],
+    "centerZoneTitle": "Shared project information",
+    "upperBridge": {
+      "title": "Location context",
+      "line1": "Identify the intersection, approaches, record date, and source.",
+      "line2": "A diagram without scale or coordinates is not a survey plan."
+    },
+    "lowerBridge": {
+      "title": "Observation context",
+      "line1": "Attach count periods, directions, units, and documented gaps.",
+      "line2": "A count is an input to review, not authorization to change a signal."
+    },
+    "rightZoneTitle": "Traffic study",
+    "rightSteps": [
+      {
+        "title": "Define the observation",
+        "detail": "Identify the study location, vehicle movements, count periods, and recording method. A turning-movement table is useful when a reviewer can tell which approach and interval each number describes."
+      },
+      {
+        "title": "Organize and check counts",
+        "detail": "Arrange observations by approach, turn, and time. Check additions and preserve the source record. A traffic counter, spreadsheet, or other recording tool can support the work, but the resulting table still needs a human check."
+      },
+      {
+        "title": "Hand over for review",
+        "detail": "Present totals and any limitations to the traffic engineer or other designated reviewer. The reviewer can decide what further analysis is needed; a technician’s count does not by itself establish a design or operating decision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the job titles",
+    "summary": "The table separates two kinds of technical contribution. A particular employer can combine tasks, so compare the advertised deliverable and supervision with the title before deciding.",
+    "roleAColumn": "Surveying and mapping technician",
+    "roleBColumn": "Traffic technician",
+    "expandButtonLabel": "Show 4 more rows: employers and project cycles, entry, responsibility and review, and pay",
+    "collapseButtonLabel": "Hide 4 rows: employers and project cycles, entry, responsibility and review, and pay",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "A usable record of spatial observations or mapped features: the point identifiers, source measurements, layers, and dates need to be understandable to the person checking the work. Depending on the assignment, that record can support a survey team, mapping project, or construction-related activity.",
+        "roleB": "An organized traffic observation record: movements and totals are tied to an intersection or other location and to stated count periods. The result gives a reviewer an evidence trail for a study, rather than a stand-alone decision about how the road should operate.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Front-line tools and materials",
+        "roleA": "Field measurement records, control-point information, surveying instruments used by the team, CAD drawings, and GIS layers connect physical observations to a spatial representation. The specific tools and the technician’s permitted duties depend on the job.",
+        "roleB": "A traffic counter or other count record, a turning-movement form, timed intervals, and a spreadsheet or study table organize what was observed. The important skill is keeping the location, direction, movement, and time attached to each value.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Work environment and reasons to reconsider",
+        "roleA": "A role can combine field and office work. The Indianapolis public-employer sample describes lifting and carrying heavy objects and extended work in inclement weather. If physical access, outdoor conditions, or travel would be difficult, establish the actual expectations before accepting an offer.",
+        "roleB": "A traffic assignment can depend on defined observation windows and careful desk review. The Billings public-employer sample is a full-time position with a stated weekday schedule, but one posting does not establish schedules across the occupation. Ask about observation timing, travel, and desk duties for the specific role.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "What makes a handoff useful",
+        "roleA": "Identify the source, date, coordinate or control basis when available, and the person who should review discrepancies. Do not fill a missing measurement by guessing from a picture or a traffic table.",
+        "roleB": "Identify the count location, date, intervals, approach directions, totals, and missing observations. Do not present a historical count as current conditions or infer a road dimension from a count table.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and project cycles",
+        "roleA": "Survey offices and project teams need spatial records for land and infrastructure work. Work can move between field collection and office preparation as a project’s needs change; a job posting shows that a particular employer has a role, not how all employers staff their projects.",
+        "roleB": "Public works and transportation-related teams can use traffic records for study and operational questions. Work may be organized around a requested count or review period. A single municipal posting does not prove how much of the national occupation is public-sector work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and learning curve",
+        "roleA": "The posted Indianapolis technician role places work under direct supervision. For a candidate, the practical question is whether the employer will teach record keeping, instruments, and mapping software while giving feedback on real deliverables.",
+        "roleB": "Look for a role that explains how a new technician learns count methods, checks tables, and hands observations to a reviewer. A relevant course or spreadsheet experience can be useful preparation, but a posting’s requirements control that hiring decision.",
+        "defaultVisible": false
+      },
+      {
+        "id": "responsibility",
+        "dimension": "Responsibility and review",
+        "roleA": "A technician may assist with work under the relevant supervision; professional surveying practice and responsible charge are separate legal questions. State law and the actual work matter more than a title alone.",
+        "roleB": "A traffic technician can contribute observations and calculations to a study. A traffic engineer or another designated authority reviews and decides within the organization’s actual process. Recording a number is different from approving a design or signal change.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "Pay and comparison",
+        "roleA": "The May 2025 national median is $54,240 for the surveying and mapping technician wage category. Its 75th percentile, $66,700, is above the traffic technician median. These are positions in distributions of covered employees, not a guaranteed starting salary or a measure of individual rank.",
+        "roleB": "The May 2025 national median is $59,090 for traffic technicians. This is $4,850 above the surveying and mapping median on the same national annual wage basis, but the ranges overlap and neither median predicts a particular offer.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A historical intersection table meets a mapping question",
+    "summary": "Consider an editorial paper scenario using a published 2016 traffic table. A team is asked to prepare a review packet for an intersection. The table contains movements and times, but the excerpt does not provide the coordinates, scale, or road widths needed for a surveyed plan. No fieldwork, signal work, or road operation is part of this scenario.",
+    "triggerLabel": "Paper scenario: ",
+    "triggerBody": "The packet includes a turning-movement count for South Main Street and East Del Amo Boulevard in Carson, California. At 4:45 p.m. on November 16, 2016, four directional approaches have left, through, and right counts. The reviewer wants a clear direction diagram and an auditable total for the recorded peak hour.",
+    "triggerCaveat": "The source is a historical study, not evidence of present-day traffic or the present geometry. The scenario adds a request for a paper review packet; it does not add actual coordinates, distances, or an approved project decision.",
+    "rows": [
+      {
+        "stage": "Describe the location",
+        "roleLabel": "Surveying and mapping technician",
+        "tone": "roleA",
+        "verifiedFacts": "The source names the intersection and four approach directions. It does not give the measurements needed to construct a scaled survey drawing from this table.",
+        "openGaps": "Coordinates, control information, dimensions, and current layout remain unknown.",
+        "actionAndApproval": "Prepare a clearly labeled non-scale direction sketch for the paper packet and identify the absent spatial inputs. The responsible survey professional or designated reviewer determines what additional source information is needed."
+      },
+      {
+        "stage": "Check the observation",
+        "roleLabel": "Traffic technician",
+        "tone": "roleB",
+        "verifiedFacts": "The four 15-minute totals in the peak hour are 974, 1,041, 1,111, and 1,094 vehicles, totaling 4,220.",
+        "openGaps": "The table alone does not establish current congestion, a traffic signal setting, or a proposed design.",
+        "actionAndApproval": "Show the addition, interval labels, and source date in a count note. Send the note to the designated traffic reviewer; do not turn the calculation into a recommendation to alter a signal."
+      },
+      {
+        "stage": "Review the packet",
+        "roleLabel": "Designated reviewers",
+        "tone": "roleA",
+        "verifiedFacts": "The sketch and count note describe different properties of the same historical location.",
+        "openGaps": "The real project’s reviewer, approval process, and any further study requirements are not supplied in the source excerpt.",
+        "actionAndApproval": "In this paper scenario, the assigned reviewer checks that the sketch is labeled non-scale and that the count arithmetic matches the source. The packet can be marked ready for further review only after those two checks; it does not authorize field or operational work."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Paper handoff acceptance",
+    "recoveryAcceptanceCriteria": "The packet retains the 2016 date, identifies all four directions, labels the sketch non-scale, shows the 4,220-vehicle sum, and lists missing spatial information and the absence of current operating evidence. The receiving reviewer can trace each number back to the source.",
+    "defenseLayerNote": "Separating a spatial question from a movement-count question prevents a neat-looking diagram or a correct sum from acquiring authority the underlying evidence does not have."
+  },
+  "payAndCerts": {
+    "title": "Pay, training costs, and professional boundaries",
+    "summary": "National wage distributions are a starting point for comparison, not a promise of entry pay. Professional licensure and an employer’s technician requirements answer different questions.",
+    "salaryHeading": "What the national distributions show",
+    "salaryBody": "The five wage points overlap: the surveying and mapping 75th percentile of $66,700 exceeds the traffic technician median of $59,090 by $7,610. For May 2025, the national annual 10th, 25th, 50th, 75th, and 90th percentiles are $37,520, $45,430, $54,240, $66,700, and $81,630 for surveying and mapping technicians; the corresponding traffic technician figures are $39,090, $46,440, $59,090, $75,850, and $85,130. These are BLS OEWS estimates for covered employees in the respective occupational categories, using straight-time gross wages rather than overtime premiums or benefits. They are same-period, national, annual references, so their medians can be subtracted, but the $4,850 difference does not predict two individual offers. Training cash flow also matters: a paid supervised position can produce earnings while skills develop, while a separately chosen degree or course can involve tuition, borrowing, and time away from paid work.\n\nAn offer may combine a stated hourly or annual base with overtime eligibility, shift provisions, travel reimbursement, or other benefits under the employer’s terms. The Indianapolis survey technician sample lists $19.87 per hour and supervised work; the Billings traffic technician sample lists $25.9517–$34.7469 per hour on a stated seven-step scale. They are different employers, places, dates, and assignments, so their difference is not a national pay comparison. A broader title may include duties beyond the particular count or mapping task that first caught your attention.\n\nCompare same-city, similar-level offers on the same time basis. Include scheduled paid hours, the written overtime arrangement, employee benefit costs, commuting or travel costs, and any reimbursement conditions. For training, compare tuition after aid, borrowing cost, paid work available during study, and the point at which each path starts earning. In a simulated five-year comparison, four study years at $15,000 plus one work year at $42,000 total $102,000; less $40,000 in net tuition leaves $62,000. Five paid-work years at $40,000 less $2,000 in fees leave $198,000, or $136,000 more under these assumptions. Taxes, living expenses and remaining debt are additional; national percentiles cannot supply your personal timeline.",
+    "certs": [
+      {
+        "name": "Professional surveyor licensure pathway",
+        "officialScope": "NCEES describes education, examinations, and experience as elements of a common professional licensure path. Individual state boards set their own requirements and determine eligibility.",
+        "workplaceBoundary": "A professional surveyor license is not the same thing as a blanket national personal-license requirement for every technician or every mapping activity. Distinguish assisting with a supervised assignment from taking responsibility for regulated professional surveying.",
+        "verificationTips": "Use the relevant state board’s current rules to check education, examinations, experience, and the legal scope of the intended work.",
+        "officialLinks": [
+          {
+            "label": "NCEES: licensure",
+            "href": "https://ncees.org/licensure/"
+          }
+        ]
+      },
+      {
+        "name": "California supervised surveying work",
+        "officialScope": "California’s Professional Land Surveyors’ Act addresses work by subordinates under direct supervision and without responsible charge in the context stated by the Act.",
+        "workplaceBoundary": "The provision does not make every GIS task licensed surveying, and it does not give a technician independent authority to make a professional boundary determination.",
+        "verificationTips": "Check the current Act, the work being performed, and the supervising professional’s actual responsibility.",
+        "officialLinks": [
+          {
+            "label": "California Board: laws and regulations",
+            "href": "https://www.bpelsg.ca.gov/laws/pls_act.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Texas registration and supervised work",
+        "officialScope": "Texas law distinguishes registered professional practice from certain work by a subordinate under direct supervision and from specified exceptions.",
+        "workplaceBoundary": "A general statement that all technicians need a license would erase those distinctions. The job title alone also does not establish that a particular task qualifies for an exception.",
+        "verificationTips": "Check the current Texas engineering and land surveying statutes and the state board’s registration information for the specific work.",
+        "officialLinks": [
+          {
+            "label": "Texas Board: laws and rules",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Make an offer and training plan comparable",
+    "interviewChecklistQuestions": [
+      {
+        "label": "First deliverable",
+        "question": "What record would I prepare in my first months, and who checks it before it is used?"
+      },
+      {
+        "label": "Learning",
+        "question": "Which instruments, software, or count methods will I learn during paid time, and what prior training is required?"
+      },
+      {
+        "label": "Pay basis",
+        "question": "What are the base rate, expected hours, overtime treatment, benefits, and travel reimbursement in the written offer?"
+      },
+      {
+        "label": "Progression",
+        "question": "Which documented responsibilities, technical skills, or credentials are considered for the next grade and pay review?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and working conditions separately",
+    "summary": "Use these prompts to prepare for a job description or interview. The two lists are independent: interest in a task does not cancel an unacceptable condition, and an uncomfortable condition does not measure ability.",
+    "skillsHeading": "Work you want to learn",
+    "skillsOptions": [
+      {
+        "id": "spatial",
+        "track": "roleA",
+        "label": "Trace a spatial record",
+        "summary": "You want to connect field measurement records, point identifiers, and mapped layers without losing the source or control information.",
+        "interviewQuestions": [
+          "How does a new technician learn the team’s record and CAD or GIS conventions?"
+        ]
+      },
+      {
+        "id": "count",
+        "track": "roleB",
+        "label": "Check timed movement counts",
+        "summary": "You want to keep approach, turn, and interval labels attached to traffic observations and find arithmetic or transcription errors.",
+        "interviewQuestions": [
+          "How are turning-movement counts recorded and checked before a traffic engineer uses them?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Write a useful handoff",
+        "summary": "You are willing to state the source, date, missing information, and next reviewer instead of treating a neat table as a finished decision.",
+        "interviewQuestions": [
+          "May I see a redacted example of a deliverable and the feedback a new hire receives?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "outdoor",
+        "label": "Outdoor and physical demands",
+        "summary": "The survey employer sample includes heavy lifting and extended time in inclement weather. The demands of another position must be checked separately.",
+        "interviewQuestions": [
+          "What are the physical requirements, outdoor conditions, and available accommodations for this job?"
+        ]
+      },
+      {
+        "id": "time",
+        "label": "Observation windows and schedule",
+        "summary": "A traffic study can require observations tied to particular periods, while a posted schedule describes only that position.",
+        "interviewQuestions": [
+          "What hours are scheduled, and how are early, late, or changing observation windows handled?"
+        ]
+      },
+      {
+        "id": "supervision",
+        "label": "Feedback and responsibility",
+        "summary": "A good learning environment identifies who checks early work and how questions are escalated.",
+        "interviewQuestions": [
+          "Who reviews my work, and what decisions stay with a licensed professional or designated reviewer?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would a useful first deliverable look like?",
+      "What proportion of this specific role is field, office, and travel time?"
+    ],
+    "crossTrackNote": "You can be interested in both kinds of records. Compare the work and the conditions separately rather than turning the two checklists into a combined score.",
+    "offlinePrintHint": "Print or save the questions you select and write the employer’s answers next to the relevant job description."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: one intersection, two records",
+    "summary": "Choose Track A or Track B. Use the historical source or the offline fact card below, a pencil, and paper. Complete both common checks plus the two checks for your chosen track. This is desk analysis only: do not visit the location, measure a road, operate a traffic counter, or change a signal.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public original: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Offline fact card: ",
+    "factSummarySegments": [
+      {
+        "text": "The published Carson intersection study records South Main Street and East Del Amo Boulevard on Wednesday, November 16, 2016. PDF page 33 gives four approaches and left, through, and right movements; page 34 summarizes the peak hour beginning at 4:45 p.m. The table provides no coordinates, scale, or road widths."
+      },
+      {
+        "text": "At 4:45 p.m., northbound is 7 / 100 / 74, southbound 26 / 187 / 27, eastbound 40 / 271 / 16, and westbound 47 / 165 / 14, in left / through / right order. The four successive 15-minute totals are 974, 1,041, 1,111, and 1,094."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "Carson traffic study, PDF pages 33–34",
+        "href": "https://files.ceqanet.lci.ca.gov/17479-12/attachment/8-zxBuIh2NquehLHk77CJfdGBvYEL7inQsdySMnrhR1jfzfE1bb-ph1cFoxEmOc7tTE3LLsfzsQzSsQb0",
+        "note": "Use these historical counts as paper data, not as a current site description or measured map."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: direction sketch",
+      "instruction": "Draw a non-scale four-direction relationship sketch and label the source and date. Show the 4:45 total, then identify two missing spatial inputs and the reviewer who should receive the gap."
+    },
+    "taskB": {
+      "title": "Track B: count note",
+      "instruction": "Calculate the 4:45 total and the four-interval peak-hour total. Calculate the peak-hour factor as hour total divided by four times the highest 15-minute total. Write a short note for the traffic reviewer."
+    },
+    "rubricTitle": "Check your response",
+    "rubricHeading": "Two common items plus two track items",
+    "rubricPassRule": "Meet both common items and both items for the chosen track. The full list has six items; each track uses four.",
+    "rubricItems": [
+      "Common: identify the intersection, historical date, and four approach directions.",
+      "Common: calculate 974 for the 4:45 interval and state that the source does not establish current conditions.",
+      "Track A: label a four-direction sketch non-scale and retain its source.",
+      "Track A: name two missing spatial inputs and route the gap to a reviewer without declaring a boundary.",
+      "Track B: show 4,220 for the hour and approximately 0.950 for the peak-hour factor.",
+      "Track B: send a traceable count note for review without proposing a signal change."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "My non-scale sketch labels northbound, southbound, eastbound, and westbound approaches at South Main Street and East Del Amo Boulevard. I cite the November 16, 2016 study and mark it historical, not a picture of current conditions. The 4:45 counts sum to 181 + 240 + 327 + 226 = 974. The table supplies neither coordinates nor road widths, so I would flag both gaps for the responsible surveying reviewer. I would not treat the sketch as a measured plan or a property-boundary determination.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "For South Main Street and East Del Amo Boulevard, the November 16, 2016 record includes northbound, southbound, eastbound, and westbound approaches. At 4:45, their totals are 181, 240, 327, and 226, adding to 974. The four intervals total 974 + 1,041 + 1,111 + 1,094 = 4,220. The peak-hour factor is 4,220 / (4 × 1,111), or about 0.950. I would send the dated calculation and source to the traffic reviewer. It is historical evidence, not a current-condition finding or a signal-change instruction."
+  },
+  "tools": {
+    "title": "Choose the next tool for your question",
+    "summary": "Choose the entry that fits your current decision; you do not need to complete both assessments in sequence.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Holland 60",
+        "tone": "neutral",
+        "title": "Start with work interests",
+        "description": "Explore the kinds of activities you may want to learn more about.",
+        "purposeHint": "Useful when you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "Career 94",
+        "tone": "accent",
+        "title": "Consider work-style conditions",
+        "description": "Explore work preferences and conditions alongside the actual requirements of a role.",
+        "purposeHint": "Useful when the working environment is your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Put another pair of occupations side by side to clarify their different outputs and responsibilities.",
+        "purposeHint": "Useful when you already have two alternatives.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Interest worksheet",
+        "tone": "roleB",
+        "title": "Record your next questions",
+        "description": "Turn what you learned into a short list of questions and actions.",
+        "purposeHint": "Useful before an interview or further research.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Surveying and Mapping Technicians",
+        "href": "/en/career/jobs/surveying-and-mapping-technicians"
+      },
+      {
+        "label": "Traffic Technicians",
+        "href": "/en/career/jobs/traffic-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the practical difference between these technicians?",
+      "answer": "A surveying and mapping technician contributes to a record of locations or mapped features; a traffic technician contributes observations about traffic at particular places and times. Both need careful records, but a spatial layer and a turning-movement count answer different questions. Check the advertised duties because an employer may combine technical tasks."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare pay and advancement?",
+      "answer": "Compare the written base rate and expected paid hours first, then account for overtime treatment, benefits, travel reimbursement, and any stated bonus or shift terms. For progression, check whether the employer’s grades recognize instrument or CAD/GIS competence, count quality, review responsibility, or a professional credential; those are questions about its pay system, not proven universal causes of higher pay. Avoid a role consisting solely of copying data without feedback or access to a meaningful deliverable if your goal is technical growth. Put same-city, similar-level offers on the same annual or hourly basis and subtract training and commuting costs before choosing."
+    },
+    {
+      "id": "entry",
+      "question": "Can I enter through a supervised technician role?",
+      "answer": "A supervised entry route exists in the Indianapolis surveying technician sample, which describes direct supervision. Requirements vary by position: examine the employer’s education and experience criteria, whether training time is paid, and what you will actually produce. If you are considering a degree or certificate, calculate net tuition and borrowing alongside the income you may earn during training rather than assuming either route automatically pays off."
+    },
+    {
+      "id": "license",
+      "question": "Does either job title automatically require a professional license?",
+      "answer": "No single national rule can be inferred from the title alone. Professional surveying licensure follows state requirements, and NCEES describes education, examinations, and experience as elements of a common pathway. California and Texas each distinguish professional practice from certain supervised subordinate work; the exact work, supervision, exceptions, and current state law determine the boundary. Traffic-related professional decisions likewise must be separated from a technician’s observations."
+    },
+    {
+      "id": "conditions",
+      "question": "Which role has the better schedule or less physical work?",
+      "answer": "The answer depends on the specific position. One surveying technician posting explicitly includes lifting and extended inclement-weather work, while one traffic technician posting states a weekday schedule. Those examples establish that such conditions exist, not their prevalence or a guaranteed contrast. Ask for the actual physical demands, observation windows, travel expectations, and arrangements for your role."
+    },
+    {
+      "id": "automation",
+      "question": "What can automation or AI help with in 2026?",
+      "answer": "Microsoft describes Copilot in Excel features for summarizing workbook data and suggesting trends or formulas. An employer-approved assistant may help with non-sensitive records, but a technician must check dates, movement labels, arithmetic and permissions. A generated summary cannot supply missing coordinates or turn an old count into a current observation. The vendor source does not quantify occupational replacement; professional approvals remain with the authorized people."
+    },
+    {
+      "id": "switch",
+      "question": "Can experience in one role help me explore the other?",
+      "answer": "Yes, careful record keeping, location awareness, and a traceable handoff are relevant to both, but the missing technical work differs. A survey technician exploring traffic work can practice interpreting timed turning-movement tables; a traffic technician exploring mapping can learn how spatial records, control information, and CAD or GIS layers relate. A paper exercise is a way to test interest, not a qualification or authorization to perform field work."
+    },
+    {
+      "id": "cash-flow",
+      "question": "How can study and paid training affect early cash flow?",
+      "answer": "In the hypothetical five-year comparison above, four study years at $15,000 plus one work year at $42,000 give $102,000; less $40,000 tuition leaves $62,000. Five paid-work years at $40,000 less $2,000 in fees leave $198,000, a $136,000 difference under those assumptions. Compare actual offers, paid hours, aid, taxes, living costs and debt separately."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupation tasks and national wage references",
+      "links": [
+        {
+          "label": "O*NET: Surveying and Mapping Technicians",
+          "href": "https://www.onetonline.org/link/summary/17-3031.00",
+          "note": "U.S. occupation profile and wage reference."
+        },
+        {
+          "label": "O*NET: Traffic Technicians",
+          "href": "https://www.onetonline.org/link/summary/53-6041.00",
+          "note": "U.S. occupation profile and wage reference."
+        },
+        {
+          "label": "BLS: Occupational Employment and Wage Statistics percentile estimates",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Interpretation of wage percentiles."
+        },
+        {
+          "label": "BLS: OEWS survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "May 2025 wage concepts and survey method."
+        },
+        {
+          "label": "O*NET: surveying and mapping technician wages",
+          "href": "https://www.onetonline.org/link/localwages/17-3031.00",
+          "note": "U.S. national annual 2025 BLS OEWS wage percentiles as presented by O*NET."
+        },
+        {
+          "label": "O*NET: traffic technician wages",
+          "href": "https://www.onetonline.org/link/localwages/53-6041.00",
+          "note": "U.S. national annual 2025 BLS OEWS wage percentiles as presented by O*NET."
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Historical traffic source",
+      "links": [
+        {
+          "label": "Carson intersection traffic study",
+          "href": "https://files.ceqanet.lci.ca.gov/17479-12/attachment/8-zxBuIh2NquehLHk77CJfdGBvYEL7inQsdySMnrhR1jfzfE1bb-ph1cFoxEmOc7tTE3LLsfzsQzSsQb0",
+          "note": "PDF pages 33–34: November 16, 2016 turning movements and peak-hour summary. The table does not provide a surveyed plan."
+        }
+      ]
+    },
+    {
+      "id": "licensure",
+      "title": "Professional licensure and state examples",
+      "links": [
+        {
+          "label": "NCEES: licensure",
+          "href": "https://ncees.org/licensure/",
+          "note": "General education, examination, and experience framework; state requirements vary."
+        },
+        {
+          "label": "California Board: laws and regulations",
+          "href": "https://www.bpelsg.ca.gov/laws/pls_act.pdf",
+          "note": "Professional Land Surveyors’ Act and state professional-practice rules."
+        },
+        {
+          "label": "Texas Board: laws and rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf",
+          "note": "Texas engineering and land surveying law, including registration and specified supervised work."
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "title": "Spreadsheet assistance",
+      "links": [
+        {
+          "label": "Microsoft: data insights with Copilot in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel",
+          "note": "Vendor documentation for spreadsheet assistance; it does not quantify occupational replacement."
+        }
+      ]
+    },
+    {
+      "id": "employer-examples",
+      "title": "Employer examples",
+      "links": [
+        {
+          "label": "Indianapolis and Marion County: surveying technician",
+          "href": "https://www.governmentjobs.com/careers/indianapolis/jobs/newprint/5550439",
+          "note": "Specific 2026 public-employer role, not a national norm."
+        },
+        {
+          "label": "Billings: traffic technician",
+          "href": "https://www.governmentjobs.com/careers/billingsmt/jobs/newprint/5010153",
+          "note": "Specific 2025 public-employer role, not a matched offer."
+        }
+      ]
+    }
+  ]
+}

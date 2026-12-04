@@ -1,0 +1,603 @@
+{
+  "pairId": "intelligence-analysts-vs-security-management-specialists",
+  "locale": "en",
+  "title": "Intelligence Analysts vs. Security Management Specialists: Would You Write the Assessment or Fix the Program?",
+  "description": "Compare intelligence analysis and security management through evidence briefs, corrective-action records, entry requirements and a five-minute desk exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "One monthly report says 18 staff completed a training course. Another says 22. An intelligence analyst asks whether those records support any change in participation. A security management specialist asks what to change about the program’s reporting process so the next review can use reliable figures. You may sit in the same meeting and hear the same discrepancy. The first deliverable is a judgment a reader can trace to its sources, with uncertainty made visible. The second is a program change proposal with ownership, approval and a way to verify the result. Start with the role whose unfinished work you would most want to resolve.",
+    "roleA": {
+      "badgeTitle": "Intelligence Analysts",
+      "riasecLabel": "Holland ICE",
+      "aliases": "Intelligence Research Specialist, Intelligence Analyst",
+      "keywords": "Source register, confidence statement, assessment"
+    },
+    "roleB": {
+      "badgeTitle": "Security Management Specialists",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Physical Security Specialist, Security Specialist",
+      "keywords": "Program review, corrective action register, verification"
+    },
+    "interviewBoundaryTitle": "Two questions to ask before choosing",
+    "interviewBoundaryQuestions": [
+      "For analyst work, which judgments would I draft myself, and who can approve the final wording and dissemination?",
+      "For specialist work, which program reviews could I own, and who approves changes or closure when several offices share the records?"
+    ],
+    "riasecBoundaryNote": "The Holland codes describe interests in work activities. They cannot establish qualifications, job performance or employer approval."
+  },
+  "topology": {
+    "title": "From records to a judgment, or from a finding to a change",
+    "summary": "The analysis side turns an ambiguous question into a sourced assessment. The management side turns a finding into a proposal an authorized owner can approve, carry out and verify. An analyst’s writing can inform the proposal without assigning work or changing a procedure.",
+    "ariaLabel": "The analyst scopes, tests and briefs a question. The specialist documents the issue, assigns owners after approval and verifies closure.",
+    "leftZoneTitle": "Intelligence Analysts",
+    "leftSteps": [
+      {
+        "title": "Define the question",
+        "detail": "Write what a specific reader needs to decide and which period counts. Build a source register with origin, date range and scope."
+      },
+      {
+        "title": "Test the explanation",
+        "detail": "Separate the original observations from what you infer. Look for reporting differences before interpreting a change in counts or describing a trend."
+      },
+      {
+        "title": "Deliver the assessment",
+        "detail": "Record a judgment, the reasons behind the confidence statement and the evidence that could change it. Route the brief for review through the employer’s process."
+      }
+    ],
+    "centerZoneTitle": "Approved finding and evidence",
+    "upperBridge": {
+      "title": "What the specialist receives",
+      "line1": "Pass verified facts with definitions and limitations.",
+      "line2": "Identify which inference remains open before it becomes a recommendation."
+    },
+    "lowerBridge": {
+      "title": "What the analyst receives back",
+      "line1": "A revised reporting definition and reproducible records can test the initial judgment.",
+      "line2": "Keep the decision and execution log with the program owner."
+    },
+    "rightZoneTitle": "Security Management Specialists",
+    "rightSteps": [
+      {
+        "title": "Open a corrective item",
+        "detail": "Put the finding in the corrective action register. Describe the gap in an existing process and the records that demonstrate it."
+      },
+      {
+        "title": "Obtain a decision",
+        "detail": "Propose a revised procedure with an owner, deliverable and due date. The designated program official approves changes within their authority."
+      },
+      {
+        "title": "Confirm the correction",
+        "detail": "Check that the new records use the approved definition and reconcile before the designated owner accepts closure. Record unresolved exceptions separately."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "Inspect the practical boundaries behind each title. Security work can include technical, staffing and facility assignments. This comparison follows intelligence analysis and the physical security program work defined by the two occupation profiles.",
+    "roleAColumn": "Intelligence Analysts",
+    "roleBColumn": "Security Management Specialists",
+    "expandButtonLabel": "Show career pivots and interview evidence",
+    "collapseButtonLabel": "Hide additional dimensions",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "An assessment or brief identifies what the evidence supports. The original records should be retrievable through references available to authorized readers. If the confidence is low, explain which evidence is thin, stale or inconsistent and how that limits the judgment.",
+        "roleB": "A program assessment or corrective-action proposal connects an observed gap to a specific policy, training obligation or program record. The work continues through acceptance of closure, even if another team controls implementation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Tools and source material",
+        "roleA": "An analyst can compare source dates and definitions with a register or an approved spreadsheet. Excel Power Query can merge or group tabular data. Judgment requires reading the definitions behind the numbers, tracing provenance and identifying information that would affect the assessment.",
+        "roleB": "A specialist uses policies, training attestations, inspection summaries where relevant, corrective action registers and review sign-offs. A register can show open items and dependencies. The current, approved policy tells you which team owns the procedure and how it changes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Responsibility and review",
+        "roleA": "The analyst drafts and defends the judgment. A publication reviewer may challenge the evidence, confidence or scope before dissemination. ICD 203 describes standards for covered Intelligence Community products, including source quality, uncertainty and alternative explanations.",
+        "roleB": "The specialist recommends or helps implement program improvements within assigned duties. The CISA Interagency Security Committee provides a federal facility context for management responsibilities. Local approval arrangements and the specific vacancy determine who can adopt a change or close an item.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Setting and real trade-offs",
+        "roleA": "There may be deadlines for a brief when important records are hard to obtain. Repeated revision can feel slow if you prefer to act immediately. Ask how much time the team spends reading sources, defending a draft or updating an existing assessment after review.",
+        "roleB": "A program portfolio can span sites, functions or vendors. Getting sign-off and tracing completion can require repeated conversations with teams you do not supervise. Ask how site time, travel, schedule changes and in-office documentation are divided in the target role.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Employers and starting work",
+        "roleA": "Federal intelligence or analytical offices and other organizations with comparable analytical assignments are possible settings. The federal Intelligence Community describes its own application and eligibility process. Look for a junior role with review of your writing and clear access rules for source material.",
+        "roleB": "Public agencies or companies with physical security programs can hire for this work. A starting assignment can be maintaining training evidence or drafting a procedure review with supervision. Find out which role adds authority to lead assessments and check follow-through.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Career pivots",
+        "roleA": "Staff experienced in audits or policy research can show a short brief with the sources, alternate explanation and confidence clearly separated. Add tradecraft and subject knowledge to your evidence-management experience.",
+        "roleB": "Analysts can bring a clear explanation of uncertainty into program work. Build the skill of specifying an owner, review date, acceptance condition and unresolved exception. Documentation experience does not itself transfer approval authority.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Interview evidence",
+        "roleA": "Ask for a non-sensitive example of how a source disagreement gets recorded. A reviewer who can explain why the evidence changed the wording gives you a more useful picture than a job title or tool list.",
+        "roleB": "Ask for a non-sensitive example of how a corrective item reached closure. Check whether you would maintain the register, recommend changes or be responsible for verifying the record after a decision.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two training totals, one routine program review",
+    "summary": "This administrative simulation is about evidence quality and ownership. Imagine that a physical security program’s training office prepares a monthly report for leadership. Two approved copies contain different totals for the same labeled month.",
+    "triggerLabel": "What happened: ",
+    "triggerBody": "One report uses the date participants attended. A second counts when the completion was posted. Both date fields are legitimate in their own reporting workflows. A memo claiming that participation increased would need a comparable basis.",
+    "triggerCaveat": "The roles and approvals below belong to this simulation. Use synthetic rows if you want to rehearse it. A real work product would follow the employer’s authorization and records handling rules.",
+    "rows": [
+      {
+        "stage": "Write the assessment",
+        "roleLabel": "Analyst",
+        "tone": "roleA",
+        "verifiedFacts": "The reports describe different date bases. Neither report gives row-level data that would make the totals directly comparable.",
+        "openGaps": "The relationship between the totals and actual attendance is unresolved. A posting delay is plausible but cannot be inferred from the totals alone.",
+        "actionAndApproval": "Draft a scoped conclusion that the reports cannot establish a change. Ask the reporting owner for a common-basis extract and send the draft to the assessment reviewer."
+      },
+      {
+        "stage": "Open a corrective item",
+        "roleLabel": "Security specialist",
+        "tone": "roleB",
+        "verifiedFacts": "The work instructions allow both summaries to circulate without a visible date-basis label.",
+        "openGaps": "The program manager has not approved a single definition for the leadership report.",
+        "actionAndApproval": "Record a proposed definition and the reason for it. Propose an owner to republish the summary and a second person to reproduce the count. Send it to the program manager for decision."
+      },
+      {
+        "stage": "Approve and verify",
+        "roleLabel": "Program manager and reporting owner",
+        "tone": "roleB",
+        "verifiedFacts": "The proposed procedure and its verification steps are documented.",
+        "openGaps": "Implementation and independent reconciliation have not happened yet.",
+        "actionAndApproval": "The manager approves the reporting basis. The authorized reporting owner prepares the corrected extract. A reviewer tests it against the approved definition and sends the evidence back to the manager."
+      }
+    ],
+    "recoveryAcceptanceTitle": "How to know the correction worked",
+    "recoveryAcceptanceCriteria": "The corrected report names the reporting period, included records and date field. A second reviewer applies the same definition to the same approved snapshot and reproduces the count. Only then does the program manager accept closure or record an unresolved difference. The analyst can update the earlier assessment using that verified evidence and label the new version.",
+    "defenseLayerNote": "If a record changes the interpretation after release, trace which conclusion depended on it. The assessment update and the program’s correction log are separate records. A reconciled count still does not answer questions about training quality that the two summaries never measured."
+  },
+  "payAndCerts": {
+    "title": "Pay, qualifications and signing authority",
+    "summary": "Compare the U.S. wage references by their coverage first. Then compare the written pay terms and access requirements of openings at the level you can actually enter.",
+    "salaryHeading": "What the U.S. May 2025 wage numbers measure",
+    "salaryBody": "The two broad wage series overlap substantially, while neither identifies pay for the specialist title on its own. In May 2025 U.S. OEWS data, Detectives and Criminal Investigators, 33-3021, had annual wages of $55,390, $69,330, $93,790, $120,520 and $160,540 at the 10th, 25th, 50th, 75th and 90th percentiles. O*NET maps Intelligence Analysts to that category. Business Operations Specialists, All Other, 13-1199, had $47,880, $62,640, $83,050, $114,010 and $150,010 at those percentiles. O*NET maps Security Management Specialists to that residual group. Both series are U.S. annual straight-time gross wages for covered employees in the same period, excluding overtime premiums and employer benefits. Subtracting these medians gives a difference between two wider categories. It does not measure a specialty pay gap.\n\nFederal job announcements can show a pay scale and grade. A private-sector opening may describe a salaried role with a bonus plan or an hourly assignment with additional terms. The offer should explain base pay, eligibility, and how duties or work schedules affect compensation. Screening, clearance and training can change when paid duties start, so check for contingencies in the appointment date and whether partial duties are possible under the employer’s actual rules.\n\nIn a same-city comparison, align employment type, grade, start date and paid hours. Put regular base or rate times expected paid hours in one column, documented shift or travel amounts in another, and discretionary pay on a separate line. Map five years by subtracting tuition, financing or credential costs in the years you actually incur them and entering pay only after each realistic start date. With no written guarantee of timing, use a delayed-start scenario instead of treating the offer as cash already earned.",
+    "certs": [
+      {
+        "name": "Clearance for designated positions",
+        "officialScope": "Federal eligibility to access classified information is a government determination linked to the position and sponsor. Intelligence Community career guidance states entry requirements for its roles.",
+        "workplaceBoundary": "A clearance is distinct from supervisor authorization to access information or issue an assessment. A general security or analysis title does not establish the designation or requirements of that position.",
+        "verificationTips": "Read the announcement’s eligibility and access language and ask the hiring office about sponsorship and timing.",
+        "officialLinks": [
+          {
+            "label": "Intelligence Community career fields",
+            "href": "https://www.intelligencecareers.gov/career-fields"
+          },
+          {
+            "label": "DCSA adjudication FAQs",
+            "href": "https://www.dcsa.mil/Trust-Decision-Adjudications/FAQS-Trust-Decision-Adjudications/"
+          }
+        ]
+      },
+      {
+        "name": "ASIS CPP and PSP",
+        "officialScope": "ASIS International sets eligibility for both credentials. CPP addresses security management and PSP concerns physical security expertise.",
+        "workplaceBoundary": "The credentials show different bodies of experience and knowledge. Employer delegation determines who can make a program change or approve an implementation.",
+        "verificationTips": "Confirm whether the credential is required or preferred and how experience in your target duties counts toward eligibility.",
+        "officialLinks": [
+          {
+            "label": "ASIS official certification requirements",
+            "href": "https://www.asisonline.org/certification/apply-for-certification/"
+          }
+        ]
+      },
+      {
+        "name": "State guard registration",
+        "officialScope": "Guard assignments can carry state-specific registration and training requirements. California and New York describe their own guard pathways.",
+        "workplaceBoundary": "Check the actual duties before equating a program review role with licensed or registered guard work. A job that combines the duties can have a different requirement from an office program role.",
+        "verificationTips": "Review requirements for the state and ask which activities in the vacancy trigger them. Keep the vacancy text so you can verify the employer’s answer.",
+        "officialLinks": [
+          {
+            "label": "California BSIS guard registration",
+            "href": "https://www.bsis.ca.gov/forms_pubs/guard_fact"
+          },
+          {
+            "label": "New York security guard training",
+            "href": "https://dos.ny.gov/security-guard-training-requirements"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions to bring to an offer conversation",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Start date",
+        "question": "Which screening or appointment contingencies need to clear before pay begins, and is there a grade or review timetable in the written offer?"
+      },
+      {
+        "label": "Scope of the job",
+        "question": "What separates this level from the next level in the size of an assessment, the products I can release or the program actions I can own?"
+      },
+      {
+        "label": "Reimbursements",
+        "question": "For program travel, training or external certifications, which costs are reimbursed, when, and under what written terms?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolio",
+    "title": "Four weeks of evidence and follow-through",
+    "summary": "Build a small set of administrative work samples with published standards and synthetic records. Choose a topic like employee training reporting. Use no real personnel records, facility assessments, or internal procedures.",
+    "tracks": [
+      {
+        "id": "portfolio-a",
+        "title": "Analysis portfolio",
+        "badge": "Quality of judgment",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use ICD 203’s standards on sources and uncertainty to build a source register from two public government reports on unrelated timing measures. Record publisher, period, population and at least one reason the two totals should not be combined."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a short piece comparing two plausible interpretations of a synthetic monthly report. Put source facts and assumptions in separate rows. Have a reader identify which one missing record could most change the conclusion."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Produce a public-source brief fit for a non-specialist reader. Include a lead judgment, a confidence explanation and direct references. The reviewer should be able to find each factual claim in the references without a second explanation from you."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a revision note after a deliberately changed public or synthetic source record. Label both versions, show which sentence changed and why and identify a fact that persists across the revision."
+          }
+        ]
+      },
+      {
+        "id": "portfolio-b",
+        "title": "Security management portfolio",
+        "badge": "Corrective action quality",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "From a public federal program standard, outline who proposes, approves and verifies document-control changes in a simulated training program. Substantiate each responsibility with a clearly marked mock delegation or public source reference."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draft a corrective action register with three synthetic findings. Include a proposed responsible owner, status and acceptance measurement on each line. Leave at least one item pending because evidence is missing."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Turn one approved synthetic item into a revised reporting instruction. Mark the revision date, the fields to complete and where to log a concern. Ask a reader to apply it to a pair of sample rows and reproduce your count."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble a closure package with the approved change, test result and an exception that remains open. Have a reader identify the approval, evidence of implementation and verification as three separate records."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Which parts of the work would you choose twice?",
+    "summary": "Score nothing across the two lists. A first project can help you see where to practice. The employer’s review responsibilities and site or schedule demands determine whether you want to keep doing the work.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Write a confidence statement",
+        "summary": "Explain why a claim is well or poorly supported in everyday English. Include what evidence you would need to raise your confidence.",
+        "interviewQuestions": [
+          "When a conclusion remains uncertain, what does your team expect to see in the finished assessment?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "label": "Trace one conflicting number",
+        "summary": "Check what each source counts before you build a chart or spreadsheet. Save the two definitions and identify the common denominator you would need.",
+        "interviewQuestions": [
+          "Which definitions for recurring reports are owned by your team and how are they updated?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Draft a corrective action",
+        "summary": "Write the gap, proposed owner and one thing a second person can inspect to verify the fix. Use an administrative example.",
+        "interviewQuestions": [
+          "Who can mark an item closed and what gets handed back if the evidence is incomplete?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "label": "Review before release",
+        "summary": "Analysis can require several rounds of critique. Decide whether you enjoy defending a short statement against evidence you may not yet have.",
+        "interviewQuestions": [
+          "How are review disagreements handled when the brief is due?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "label": "Authority across offices",
+        "summary": "A specialist can own the record while another team owns the implementation. Decide whether that kind of follow-through appeals to you.",
+        "interviewQuestions": [
+          "When the responsible office reports a delay, who resets the deadline?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Work location and cadence",
+        "summary": "The analysis role and program role can both involve restricted spaces or schedule constraints according to assignment. Verify desk work, site visits and shift coverage separately.",
+        "interviewQuestions": [
+          "What travel, coverage or on-site requirements appear in this position’s current schedule?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who owns this work product?",
+      "What would I be able to verify about it in my first month?"
+    ],
+    "crossTrackNote": "Choose evidence skills and work conditions independently. Liking source analysis tells you little about how you feel about chasing approvals across sites.",
+    "offlinePrintHint": "Print the checklist if you want to mark examples during a public informational interview. Ask for a sanitized description of records the person is allowed to discuss."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with two training summaries",
+    "summary": "Choose either track and use the simulated training records below. Read for one minute, spend three minutes on a short note and check it in the final minute. Use the offline facts. The public references explain why evidence and review need separate entries.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "The June Attendance report gives 18 completions based on dates staff attended from June 1 through June 30. The June Posting report gives 22 completions based on dates staff records were posted during June. The reports carry the same June label. There are no row-level data."
+      },
+      {
+        "text": "The proposed program change uses attendance date for the leadership report and retains posting date as a separate administrative field. Neither the change nor a revised extract has been approved. The program manager can approve the proposal. After approval, the reporting owner can prepare the extract and a reviewer checks it."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "ODNI Analytic Standards",
+        "href": "https://archive.dni.gov/files/documents/ICD/ICD-203.pdf"
+      },
+      {
+        "label": "CISA Interagency Security Committee compliance directive",
+        "href": "https://www.cisa.gov/sites/default/files/2025-07/Compliance-with-Interagency-Security-Committee-Standards-Directive-boxed-Redacted-508.pdf"
+      }
+    ],
+    "taskA": {
+      "title": "A. Write the assessment note",
+      "instruction": "State what the two totals measure, whether they establish a change in attendance and the one additional extract needed before an analyst can compare them. Mark what remains unresolved."
+    },
+    "taskB": {
+      "title": "B. Open a corrective action",
+      "instruction": "Record the issue and proposed change, keep its status accurate and name who can approve and implement it. Write one check that a second reviewer can perform before closure."
+    },
+    "rubricTitle": "Check your decision note",
+    "rubricHeading": "Checks for the track you chose",
+    "rubricPassRule": "Pass when your note meets every Common check and every check for your selected track.",
+    "rubricItems": [
+      "Common: Name both June totals and their different date bases.",
+      "Common: Mark the comparison as unresolved until a common-basis extract is available.",
+      "Track A: Avoid reading a change in attendance into the difference between totals.",
+      "Track A: Request an extract with the same reporting period and attendance definition.",
+      "Track B: Keep the proposal pending and distinguish approval from execution.",
+      "Track B: Specify a reproducible test before asking for closure."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "The June Attendance report counts 18 completions by attendance date and the June Posting report counts 22 by posting date. They share a month label but measure different events, so these totals cannot establish a change in attendance. Keep the comparison unresolved. Request a common-basis June 1 through June 30 extract from the reporting owner that uses the same attendance definition for all included records. Revisit the judgment once the extract is available.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Record 18 June completions by attendance date and 22 by posting date, with comparison unresolved pending a common-basis extract. Propose using attendance date in the leadership report and retaining posting date separately. The proposal is pending with the program manager. After approval the reporting owner prepares the revised extract. Before closure, a second reviewer should apply the approved definition to the same June snapshot, reproduce the total and document any difference."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use a tool to take the next step that fits your current question. If you already have a target vacancy, start by saving the evidence and authority questions you want to ask.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six RIASEC interest dimensions and three-letter code.",
+        "purposeHint": "Use it when you are still choosing activities to try.",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when the way a job is organized is the deciding factor.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Put another pair of job profiles side by side.",
+        "purposeHint": "Use it when one of the roles on your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Collect your work samples, questions and follow-up actions in one place.",
+        "purposeHint": "Use it once you have a specific job or employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Intelligence Analysts",
+        "href": "/en/career/jobs/intelligence-analysts"
+      },
+      {
+        "label": "Security Management Specialists",
+        "href": "/en/career/jobs/security-management-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "outputs",
+      "question": "Which role writes an assessment and which role follows through on it?",
+      "answer": "The analyst describes what the sources support and what could change that judgment. The program specialist checks whether a finding points to a gap in policy, records or practices and what can be done about it. Their output can include a corrective-action proposal or validation of a completed action. Their work intersects when a program change depends on how confidently the problem has been described."
+    },
+    {
+      "id": "eligibility",
+      "question": "Will I need a U.S. clearance to start either career?",
+      "answer": "The position and employer determine the eligibility and access rules. A U.S. Intelligence Community vacancy can carry U.S. citizenship and federal clearance requirements. The sponsoring organization tells the candidate what process applies to the job. A public-facing program role can have its own hiring and access rules. Guard registration, agency suitability or background screening, and eligibility for classified information are separate questions."
+    },
+    {
+      "id": "pay",
+      "question": "What actually goes into pay and raises in these two roles?",
+      "answer": "A posted grade or private salary range can establish the base component. Shift pay, on-call terms, bonus plans or employer-paid training may change what lands in your account. Compare roles at the same city, grade and work schedule. Look for whether you will produce assessments or only compile source packets, and whether program work includes corrective-action ownership or only copying status fields. Check which of those responsibilities the employer uses for level review, then compare guaranteed cash, documented extras, expected hours and unreimbursed travel or training."
+    },
+    {
+      "id": "ai-2026",
+      "question": "What can tools and AI assist with in 2026?",
+      "answer": "Approved tools can organize documents or transform tabular records where the workflow permits it. Excel Power Query can merge, group and count rows once the fields are defined. A generated summary might help draft routine wording if the employer authorizes it, but the user needs to trace claims to the sources and check classification, confidence and document handling. The assigned reviewer remains responsible for the assessment, and the program authority remains responsible for changing procedures or accepting closure."
+    },
+    {
+      "id": "certs",
+      "question": "Should I take a security credential before applying?",
+      "answer": "Apply to jobs whose essential duties and entry requirements you already meet. CPP and PSP can support different security career paths when you meet their experience criteria. Check the employer’s preferred certification and the daily work it actually serves. An analyst who wants an early work sample can show how they handle contradictory sources and revise a judgment using public information."
+    },
+    {
+      "id": "transfer",
+      "question": "What would make a transfer between the roles credible?",
+      "answer": "Show a sample of the specific work you want to take on. An analyst can write a program review with a decision owner and a measurable closure test. A specialist can write an assessment that gives a defined question, source provenance and a carefully scoped conclusion. Keep the sample hypothetical or public so someone can evaluate your skill without seeing protected information."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "labor",
+      "title": "Occupations and U.S. wages",
+      "links": [
+        {
+          "label": "O*NET intelligence tasks",
+          "href": "https://www.onetonline.org/link/summary/33-3021.06#Tasks"
+        },
+        {
+          "label": "O*NET security specialist tasks",
+          "href": "https://www.onetonline.org/link/summary/13-1199.07#Tasks"
+        },
+        {
+          "label": "Intelligence wage mapping and percentiles",
+          "href": "https://www.onetonline.org/link/localwages/33-3021.06"
+        },
+        {
+          "label": "Security specialist wage mapping and percentiles",
+          "href": "https://www.onetonline.org/link/localwages/13-1199.07?st=TX"
+        },
+        {
+          "label": "BLS OEWS table catalog",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "label": "BLS OEWS May 2025 survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "USAJOBS Career Explorer intelligence family",
+          "href": "https://www.usajobs.gov/careerexplorer/results/66915"
+        }
+      ]
+    },
+    {
+      "id": "standards",
+      "title": "Assessment and program standards",
+      "links": [
+        {
+          "label": "ODNI ICD 203 analytic standards",
+          "href": "https://archive.dni.gov/files/documents/ICD/ICD-203.pdf"
+        },
+        {
+          "label": "ODNI objectivity and the analytic standards",
+          "href": "https://www.dni.gov/index.php/how-we-work/objectivity"
+        },
+        {
+          "label": "Intelligence Community career fields",
+          "href": "https://www.intelligencecareers.gov/career-fields"
+        },
+        {
+          "label": "IC application process",
+          "href": "https://www.intelligencecareers.gov/application-process"
+        },
+        {
+          "label": "DCSA adjudication FAQs",
+          "href": "https://www.dcsa.mil/Trust-Decision-Adjudications/FAQS-Trust-Decision-Adjudications/"
+        },
+        {
+          "label": "CISA program compliance directive",
+          "href": "https://www.cisa.gov/sites/default/files/2025-07/Compliance-with-Interagency-Security-Committee-Standards-Directive-boxed-Redacted-508.pdf"
+        },
+        {
+          "label": "Microsoft Power Query help",
+          "href": "https://support.microsoft.com/en-us/excel/power-query-for-excel-help"
+        },
+        {
+          "label": "Microsoft merging queries",
+          "href": "https://support.microsoft.com/en-us/excel/get-started/merge-queries-and-join-tables"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "Professional and state requirements",
+      "links": [
+        {
+          "label": "ASIS certification program",
+          "href": "https://www.asisonline.org/certification/apply-for-certification/"
+        },
+        {
+          "label": "ASIS board certification handbook",
+          "href": "https://www.asisonline.org/globalassets/certification/documents/certification-handbook_final.pdf"
+        },
+        {
+          "label": "California BSIS guard registration",
+          "href": "https://www.bsis.ca.gov/forms_pubs/guard_fact"
+        },
+        {
+          "label": "New York Department of State guard training",
+          "href": "https://dos.ny.gov/security-guard-training-requirements"
+        },
+        {
+          "label": "IC security career overview",
+          "href": "https://www.intelligence.gov/careers/explore-careers/security-and-law-enforcement"
+        }
+      ]
+    }
+  ]
+}

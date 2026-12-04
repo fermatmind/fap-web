@@ -1,0 +1,620 @@
+{
+  "pairId": "medical-scientists-except-epidemiologists-vs-statisticians",
+  "locale": "zh-TW",
+  "title": "生醫研究人員 vs 統計師：你比較想定義研究問題，還是核結果的分母和不確定性？",
+  "shortTitle": "生醫研究人員 vs 統計師",
+  "description": "生醫研究人員與統計師在臺灣如何分工？比較研究終點、統計分析計畫、學歷、薪酬及重算有效分母的小練習。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "表上寫兩組都是八成，打開附註卻發現一組有很多人未回答。生醫研究人員要說這個結果是否還回答原本的健康問題；統計師要查分母、缺失和比較方法。喜歡把疾病或健康問題變成可求證的研究，先看生醫。喜歡釐清抽樣、分母、估計與不確定性，先看生物統計、調查統計或分析方法職。兩邊都做分析，但要為不同階段的判斷留下可重算的證據。",
+    "roleA": {
+      "badgeTitle": "生醫研究人員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "生醫研究員、轉譯研究、生醫研究助理、研究專案",
+      "keywords": "研究終點、研究計畫、人體研究倫理、IRB"
+    },
+    "roleB": {
+      "badgeTitle": "統計師",
+      "riasecLabel": "何倫 ICR",
+      "aliases": "統計師、統計研究助理、生物統計、調查統計",
+      "keywords": "統計分析計畫、有效分母、缺失值、R、信賴區間"
+    },
+    "interviewBoundaryTitle": "用一個真實成果問兩種分工",
+    "interviewBoundaryQuestions": [
+      "生醫職缺是否能共同界定研究終點？誰審解釋，有無獨立主責？",
+      "統計職缺會從抽樣、分析計畫開始，還是資料到手才做報表？誰覆核？"
+    ],
+    "riasecBoundaryNote": "何倫碼依本站興趣向量前三項排列，適合拿來探索工作活動。資格、受聘與可獨立承擔的工作另按規定及實際分工確認。"
+  },
+  "topology": {
+    "title": "建立研究問題和估計方式，再共同核結果",
+    "summary": "先把要問的健康問題與研究終點說清。統計端核對象、期間及分母，用預先約定方法估計。遇到缺失值要寫限制與敏感度，而不能用看起來一樣的百分比草率宣告無差異。",
+    "ariaLabel": "生醫研究人員與統計師的分工",
+    "leftZoneTitle": "生醫研究人員",
+    "leftSteps": [
+      {
+        "title": "定問題及對象",
+        "detail": "把健康結果說成可核定義"
+      },
+      {
+        "title": "核可用資料",
+        "detail": "查研究方案和倫理範圍"
+      },
+      {
+        "title": "解釋研究意義",
+        "detail": "列替代解釋與不能外推處"
+      }
+    ],
+    "centerZoneTitle": "交接",
+    "upperBridge": {
+      "title": "先對分析問題",
+      "line1": "健康結果及時間窗",
+      "line2": "同一研究對象定義"
+    },
+    "lowerBridge": {
+      "title": "回傳分析結果",
+      "line1": "估計、分母及缺失",
+      "line2": "解釋限制一起交"
+    },
+    "rightZoneTitle": "統計師",
+    "rightSteps": [
+      {
+        "title": "建立分析計畫",
+        "detail": "寫抽樣、分母、估計或比較"
+      },
+      {
+        "title": "核有效及缺失值",
+        "detail": "標資料版本、基準及規則"
+      },
+      {
+        "title": "交可重算結果",
+        "detail": "留程式、區間及限制"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "數據都要看，哪個階段才是工作中心？",
+    "summary": "統計師可能在研究團隊內做方法，也可做官方統計、調查或其他產業。生醫研究則以健康、疾病、轉譯或生技問題為中心，先核兩者的聘任與決策深度。",
+    "roleAColumn": "生醫研究人員",
+    "roleBColumn": "統計師",
+    "expandButtonLabel": "展開三列",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "id": "row-0",
+        "dimension": "核心交付",
+        "roleA": "定研究目的、對象、研究終點與限制。尋找能支持問題的資料，在論文或內部報告說結果對科學問題能回答多少。",
+        "roleB": "交抽樣或分析計畫、欄位規則、有效分母、估計值和可重算紀錄。信賴區間應跟估計方法相符，輸出能供他人查運算與限制。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-1",
+        "dimension": "轉譯與生物統計",
+        "roleA": "醫院或研究機構中的轉譯工作可對照健康結果和可用資料，協助研究人員與醫療端理解差異。正式資料權限依計畫規範。",
+        "roleB": "生物統計可在收資料前建立分析方法，也可在後期檢視缺失、規則及不確定性。若雇主要做臨床研究，問清成果由誰覆核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "生技與調查統計",
+        "roleA": "生技研發可能關注量測證據、技術評估和驗證報告。喜歡資料但不想負流程管理，找實際有研究判斷的職缺。",
+        "roleB": "公共調查、政策、金融或其他場域要核母體、權重與發布期間。即使程式相似，資料取得、品質及如何向非數學讀者說明都不同。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "典型雇主與週期",
+        "roleA": "中研院、國衛院、學校、醫院及生技公司。資料能否使用、審查及報告時程會形成不同週期。學研有計畫期限，業界可另依里程碑。",
+        "roleB": "大學、研究所、政府調查、企業分析與臨床統計。問工作集中於設計、定期發布或專案產出，報表的期限與雙方回饋不同。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "誰批准與簽審",
+        "roleA": "研究主持人依責任審核方案與對外主張，涉及人體研究再核審查會及資料授權。研究人員可以寫發現與限制，不能逕改資料用途。",
+        "roleB": "統計師可提出並複核方法，以及哪些結論有證據。正式公開或方案變更視組織和研究流程，統計師的輸出不是審查通過。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "一線工具與材料",
+        "roleA": "研究計畫、核准文件、文獻管理、資料字典及版本。研究結果解釋要回對象及時間，避免結局欄的同名不同義。",
+        "roleB": "統計分析計畫、抽樣框、程式與 R 等軟體，另留缺失值規則、有效樣本與信賴區間。重跑仍需正確版本與分母。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-6",
+        "dimension": "學歷與轉向",
+        "roleA": "生醫學士或碩士可找助理等入口，博士後與獨立研究另核學位與研究紀錄。案例作品可用公開資料寫健康問題和不可推出的結論。",
+        "roleB": "先看統計、數學、資料等學歷和方法需求；研究助理與正式主責統計師不同。投遞可交有分母、缺失與程式版本的作品。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "研究方向變了可能要重新核證據或資料可及性。大量等待、寫作與審查不可省，受聘也可能跟著計畫。",
+        "roleB": "重做的理由可能只是來源口徑不一致。需要反覆向非統計背景解釋，且承受截稿壓力；只喜歡建模的人要先核清理比重。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "報表說兩組都是八成，怎麼問才有下一步？",
+    "summary": "情境模擬：同一份成果列兩個百分比，缺失筆數不對稱。生醫端要核研究終點的定義，統計端要核報表到底算的是誰。",
+    "triggerLabel": "只公布點估計，沒有公開分母：",
+    "triggerBody": "團隊的匿名彙整有兩組原始計入數及有效回答。缺失原因都未查，研究報告未審定。",
+    "triggerCaveat": "紙面只用虛擬彙整，不問病情、不用病歷。真正的研究方法和結果發布依授權計畫辦理。",
+    "rows": [
+      {
+        "stage": "說明科學問題",
+        "roleLabel": "生醫研究人員",
+        "tone": "roleA",
+        "verifiedFacts": "研究團隊能對到設定的結果和時間。",
+        "openGaps": "無法知道沒回答者的結果，不能直接外推全體。",
+        "actionAndApproval": "研究端把適用對象、結果與補證要求交主持人。"
+      },
+      {
+        "stage": "核分母和缺失",
+        "roleLabel": "統計師",
+        "tone": "roleB",
+        "verifiedFacts": "兩組可分出原始計入及有效回覆。",
+        "openGaps": "缺失處理試算或原始原因尚未審定。",
+        "actionAndApproval": "統計師列分母與比例，標比較限制並交負責人。"
+      },
+      {
+        "stage": "留審查軌跡",
+        "roleLabel": "研究主持人與授權發布者",
+        "tone": "roleA",
+        "verifiedFacts": "草稿保有估計與來源，並標未決。",
+        "openGaps": "未核准方案前不能自訂排除或發布。",
+        "actionAndApproval": "主持人核定研究解釋，符合適用程序才由授權承辦更新。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交付要能重做而且看得懂",
+    "recoveryAcceptanceCriteria": "保留研究結果定義、兩種分母、每組有效及缺失、目前估計與限制。再寫誰負責改分析與公開。該次結果若不能判斷全體，頁面要保留狀態。",
+    "defenseLayerNote": "先分兩組各自的有效回覆，再討論科學意義；相同點估計不能取代研究問題。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資、研究任用及統計技能",
+    "summary": "統計及精算專業人員與生命科學生物科技專業人員皆為較廣職類。",
+    "salaryHeading": "同一薪資調查只看得到相關發布組",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3「統計及精算專業人員」114 年 7 月平均經常性薪資新臺幣 80,937 元，113 年全年在職者平均薪資所得 128.9 萬元；表 15 研究發展服務業同組 62,044 元、73.8 萬元。「生命科學及生物科技專業人員（含生態環境）」表 3 為 62,095 元、85.5 萬元，表 15 研究發展服務業為 67,705 元、93.6 萬元。各表均使用同一調查的經常性薪資與年所得口徑，兩欄各有統計期間和在職條件。兩邊都不是精確職名，不能相減當成相同年資或地點的差額。大專等工作不在調查的教育範圍。\n\n生醫學研看本薪、聘用學位級別、計畫月數和成果給付，企業研發再看職務津貼。統計受僱依機構可有本薪、專案績效和方法責任相關給付，記是否須支援調查或臨床研究的期程。受聘是否涉及專案收尾，依聘書核。\n\n同城市、資歷和能獨立完成的工作接近時，將保障本薪、固定津貼各乘保證期數，再列年度獎金及契約空窗。比實際工時時加上重跑、資料協調和報告修訂，用書面區分可得與條件式給付。",
+    "certs": [
+      {
+        "name": "人體研究及生醫聘任",
+        "officialScope": "適用人體研究法的研究按規定查審查與同意；生醫研究用人按實際職務、學歷與專長。",
+        "workplaceBoundary": "能做研究與擁有特定資料權限是不同判斷。研究倫理訓練按計畫或機構，沒有自動的醫事執業權。",
+        "verificationTips": "查資料科學中心的條件、研究機構公告以及學位要求。",
+        "officialLinks": [
+          {
+            "label": "人體研究法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020176"
+          },
+          {
+            "label": "衛福部資料科學中心申請資格與文件",
+            "href": "https://dep.mohw.gov.tw/DOS/cp-5146-59303-113.html"
+          },
+          {
+            "label": "中研院生物醫學科學研究所用人樣本",
+            "href": "https://www.sinica.edu.tw/tw/recruitment_content/53/12010"
+          }
+        ]
+      },
+      {
+        "name": "統計研究職與方法能力",
+        "officialScope": "中研院統計科學研究所職缺依研究職等列學歷、研究成果或工作要求。",
+        "workplaceBoundary": "統計能力證明和獲聘不同；研究資料須另外有用途許可。此頁的統計師以統計職涯為範圍，並不代精算或臨床執業。",
+        "verificationTips": "找適用的成果要求與研究方法文件，帶一份可重跑的公開示例。",
+        "officialLinks": [
+          {
+            "label": "中研院統計科學研究所公開徵才",
+            "href": "https://www.stat.sinica.edu.tw/cht/index.php?act=announcement_recruit"
+          },
+          {
+            "label": "R 原廠手冊",
+            "href": "https://cran.r-project.org/doc/manuals/r-release/R-intro.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面試時核能從哪裡走到可獨立交付",
+    "interviewChecklistQuestions": [
+      {
+        "label": "研究責任",
+        "question": "能參與研究終點定義，還是整理文獻和資料？"
+      },
+      {
+        "label": "統計責任",
+        "question": "會讀分析計畫、定有效分母或查抽樣，而非只拉表？"
+      },
+      {
+        "label": "時程",
+        "question": "怎麼分資料申請、結案和書面結果審查，何時知道續聘？"
+      },
+      {
+        "label": "薪資",
+        "question": "工作內容中的獨立研究、方法覆核是否對到職級與給付？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你更喜歡解釋問題，還是解釋估計？",
+    "summary": "技能和條件各選最想試的項，保留需要補證據的部分。",
+    "skillsHeading": "技能｜你想做好哪種交付？",
+    "skillsOptions": [
+      {
+        "id": "skills-0",
+        "track": "roleA",
+        "label": "把研究問題寫成可檢查句子",
+        "summary": "寫對象、結果及時間，不用願景代替檢驗。",
+        "interviewQuestions": [
+          "誰審研究終點？"
+        ]
+      },
+      {
+        "id": "skills-1",
+        "track": "roleA",
+        "label": "說明資料用途與限制",
+        "summary": "哪一條結論只適用哪種分母。",
+        "interviewQuestions": [
+          "有研究助理從摘要走到共寫嗎？"
+        ]
+      },
+      {
+        "id": "skills-2",
+        "track": "roleB",
+        "label": "追缺失和有效分母",
+        "summary": "讓人從同一表重算。",
+        "interviewQuestions": [
+          "遇缺失時依何種版本？"
+        ]
+      },
+      {
+        "id": "skills-3",
+        "track": "roleB",
+        "label": "解釋估計的不確定性",
+        "summary": "讓非統計者能知道估計適用範圍。",
+        "interviewQuestions": [
+          "結果需要有何種類的複核？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜哪些安排做得久？",
+    "conditionsOptions": [
+      {
+        "id": "terms-0",
+        "track": "roleA",
+        "label": "可接受研究反覆修改",
+        "summary": "一次結果可能改寫問題。",
+        "interviewQuestions": [
+          "下一個讀者由誰找？"
+        ]
+      },
+      {
+        "id": "terms-1",
+        "track": "roleA",
+        "label": "能等資料許可與窗口",
+        "summary": "研究期會受申請及協作限制。",
+        "interviewQuestions": [
+          "計畫哪一步最容易等？"
+        ]
+      },
+      {
+        "id": "terms-2",
+        "track": "roleB",
+        "label": "長時間核資料規則",
+        "summary": "運算前須查同名欄不同義。",
+        "interviewQuestions": [
+          "清理大約占哪些階段？"
+        ]
+      },
+      {
+        "id": "terms-3",
+        "track": "roleB",
+        "label": "願意對跨領域讀者說明",
+        "summary": "要解釋分母與不確定性。",
+        "interviewQuestions": [
+          "統計師是否參與結論會議？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "生醫職缺是否能共同界定研究終點？誰審解釋，有無獨立主責？",
+      "統計職缺會從抽樣、分析計畫開始，還是資料到手才做報表？誰覆核？"
+    ],
+    "crossTrackNote": "跨到生物統計可先做兩頁作品：一頁定義健康問題，一頁重算有效分母。面試時分開問哪頁是真正職務的成果。",
+    "offlinePrintHint": "列印後在技能與條件各圈一項。去面試前，寫下希望誰用哪份紀錄回答。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜兩個八成分別算的是誰？",
+    "summary": "任選生醫或統計一軌。參考公開研究法和 R 手冊的文件範圍。題內人群、週次、筆數及核准角色皆為紙面假設，無真實病人或臨床決策。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開原件：",
+    "publicLinks": [
+      {
+        "label": "人體研究法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020176"
+      },
+      {
+        "label": "R 原廠手冊",
+        "href": "https://cran.r-project.org/doc/manuals/r-release/R-intro.html"
+      }
+    ],
+    "factSummaryHeading": "可離線重做的題面：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：第六週問卷甲組原有二十五人，二十人回答；乙組原有五十人，二十五人回答。甲回答「是」有十六人，乙有二十人。兩組缺失原因未知。"
+      },
+      {
+        "text": "研究卡：計畫問全體受邀者在第六週的結果，你先說回覆摘要能回答誰，列無法知道哪種結論，交主持人確認。"
+      },
+      {
+        "text": "統計卡：以有效回覆為分母，各列是的比例；另算各組缺了幾人。不得把未答算否，缺失處理交指定統計覆核人。"
+      }
+    ],
+    "rubricTitle": "展開核對條件及雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌。兩個共用點加上所選軌兩點，四點都能在便條找到才完成。",
+    "rubricItems": [
+      "共用：寫第六週，甲有效二十、乙有效二十五。",
+      "共用：兩組缺失原因未知，未答不算否。",
+      "A軌：有效回覆的摘要無法回答全體受邀者，結論只描述答者。",
+      "A軌：不能宣告兩組全體相同，送主持人判讀。",
+      "B軌：甲十六比二十、乙二十比二十五，兩個八成。",
+      "B軌：甲五人、乙二十五人未答，交統計覆核。"
+    ],
+    "taskA": {
+      "title": "A軌｜寫研究解釋",
+      "instruction": "寫回覆、時間及未知，判斷摘要能回答誰、不能說什麼，並交接結論。"
+    },
+    "sampleAnswerALabel": "A軌樣答：",
+    "sampleAnswerA": "第六週甲二十人、乙二十五人有效回覆，未答原因不明，未答不計為否。摘要只能描述實際回答者，不能回答計畫中的全體受邀者，也不能宣告兩組全體相同。先留回覆版及未知狀態，交主持人核計畫解釋範圍，保留原報表供回查。",
+    "taskB": {
+      "title": "B軌｜寫有效分母便條",
+      "instruction": "寫兩組有效分母、是的比例、缺失數與狀態，註明下一手。"
+    },
+    "sampleAnswerBLabel": "B軌樣答：",
+    "sampleAnswerB": "第六週甲有效二十人，十六比二十是八成；乙有效二十五人，二十比二十五也是八成。甲缺五人，乙缺二十五人，原因皆未知，不將未答當否。兩個比例按有效回覆者分開交，連同缺失數給指定統計覆核人確認，保留原始計入與有效兩種人數。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週試作｜從研究問題或統計方法開始",
+    "summary": "只用公共資料和模擬資料。每週交可複核的文件或算式，不接觸機敏資訊。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "生醫研究人員",
+        "badge": "生醫研究人員",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交公開研究職的責任卡，列問題、成果和指導窗口三欄。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交一頁健康研究問題表。從公開資料選一個母體及期別，寫有效的結果和缺欄。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "按人體研究法和衛福部資料頁做適用性備忘，分審查、授權及公開證據。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交一份模擬結果解釋。跟同學用同一份公開資料各寫可說及不可說，逐項核原件。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "統計師",
+        "badge": "統計師",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交一頁官方抽樣調查讀表卡，依勞動部 114 年職類別薪資調查報告 PDF 第 8 至 9 頁。離線可用這三欄事實：對象是臺灣工業及服務業事業場所的全時在職員工，排除金門、連江、公共行政業、自營作業者等；一般資料期為 114 年 7 月，年所得另取 113 年全年均在職的全時受僱者；按行業採截略分層隨機抽樣，截略點以下按員工人數分層。把三欄改寫成給同事的讀表說明，並用一個自營接案例標出涵蓋缺口。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交 R 或紙面缺失值字典，用五筆假回覆分未答、有效和無法判定，附明確分母。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交一份分析計畫草稿，事先列樣本範圍、比率及最少兩個驗收條件，保留一種不能比較的情境。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交重做稽核頁。用一個公開表或假資料，讓讀者回版本查分母和不同缺失處理的影響。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "把比較變成一個下一步",
+    "summary": "有研究與統計雙興趣時，先核預計要主責的成果，再用對比或工作表紀錄。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫職業興趣測試 60 題",
+        "tone": "accent",
+        "title": "先整理想多做的活動",
+        "description": "整理對研究、數字與溝通活動的興趣。",
+        "purposeHint": "還在探索時使用",
+        "ctaLabel": "開始興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對工作方式與條件",
+        "description": "核喜歡較長研究週期、資料覆核或與讀者溝通。",
+        "purposeHint": "有方向但還想理解日常時使用",
+        "ctaLabel": "開始職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "兩個候選",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換一組職業來比",
+        "description": "另比醫院計畫助理和統計助理，或生物統計和資料工程。",
+        "purposeHint": "已有另一組選擇時使用",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試提醒",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "記下想核的證據",
+        "description": "記下研究終點與分母，帶去問有權解釋的人。",
+        "purposeHint": "準備面試或轉職時使用",
+        "ctaLabel": "打開探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "生醫研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/medical-scientists-except-epidemiologists"
+      },
+      {
+        "label": "統計師職業檔案",
+        "href": "/zh-TW/career/jobs/statisticians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "生醫研究員與統計師都寫程式，怎麼分？",
+      "answer": "看決定的核心。生醫定義科學問題、解釋證據；統計重分析設計、樣本與估計。兩邊同用 R 也會交不同文件。"
+    },
+    {
+      "id": "qualification",
+      "question": "統計師需要醫師資格嗎？",
+      "answer": "做統計的聘任按方法、學位與專案需求，醫事執業須另具相應資格及執照。接觸研究資料要有用途許可。"
+    },
+    {
+      "id": "authority",
+      "question": "兩組有效回覆者比例一樣，能當作沒差嗎？",
+      "answer": "不能只看點估計。先核缺失的不對稱、對象與是否同時期；正式比較依計畫及方法。需要表達不確定性時，交統計覆核。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "生醫研究與統計職怎麼比薪酬？",
+      "answer": "看本薪、年期、津貼和成果獎金，固浮依聘書。定級要問獨立設計研究、方法或資料治理責任是否列入。只做報表維護、欄位抄錄的工作先按支援職評估。用同城市、同層級比保障年額、空窗、實際工時及條件式獎金。"
+    },
+    {
+      "id": "workday",
+      "question": "做統計只能留在學術界嗎？",
+      "answer": "可以按工作需求看產業、調查或政府，以及研究團隊。各場域的分母、工具及交付讀者不同，查實際職務與薪酬。"
+    },
+    {
+      "id": "transition",
+      "question": "想轉生物統計要先做哪份作品？",
+      "answer": "用公開統計及模擬欄位做一頁方案和一份能重算的比較。標疾病或研究問題、分母、缺失、版本和結論範圍。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年統計軟體和 AI 會自己決定研究結論嗎？",
+      "answer": "R 能按規則處理缺失、重跑估計與製表；AI 能協助整理草稿。統計方法、可否外推、健康意義及資料使用權由權責人查定義和原件後判斷。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "勞動部職類與相關行業",
+      "links": [
+        {
+          "label": "勞動部詳細表 3｜正式報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部詳細表 15｜正式報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=142"
+        },
+        {
+          "label": "勞動部詳細表 18｜正式報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=165"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "人體研究及資料範圍",
+      "links": [
+        {
+          "label": "人體研究法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020176"
+        },
+        {
+          "label": "衛福部資料科學中心申請資格與文件",
+          "href": "https://dep.mohw.gov.tw/DOS/cp-5146-59303-113.html"
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "title": "臺灣生醫與統計研究聘任",
+      "links": [
+        {
+          "label": "中研院生物醫學科學研究所用人樣本",
+          "href": "https://www.sinica.edu.tw/tw/recruitment_content/53/12010"
+        },
+        {
+          "label": "中研院生物醫學科學研究所工作機會",
+          "href": "https://www.ibms.sinica.edu.tw/ch/job/jobs.html"
+        },
+        {
+          "label": "中研院統計科學研究所公開徵才",
+          "href": "https://www.stat.sinica.edu.tw/cht/index.php?act=announcement_recruit"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "官方抽樣及工具文件",
+      "links": [
+        {
+          "label": "勞動部調查概況｜對象及薪資期間",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=8",
+          "note": "第 8 頁，兩期在職條件及排除範圍。"
+        },
+        {
+          "label": "勞動部調查概況｜資料期及抽樣方法",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=9",
+          "note": "第 9 頁，截略分層隨機抽樣。"
+        },
+        {
+          "label": "勞動部 114 年職類別薪資調查統計結果",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/",
+          "note": "PDF 無法開啟時可核全時對象和兩期數據。"
+        },
+        {
+          "label": "R 原廠手冊",
+          "href": "https://cran.r-project.org/doc/manuals/r-release/R-intro.html"
+        },
+        {
+          "label": "Microsoft Power Query 原廠文件",
+          "href": "https://learn.microsoft.com/zh-tw/power-query/power-query-what-is-power-query"
+        }
+      ]
+    }
+  ]
+}

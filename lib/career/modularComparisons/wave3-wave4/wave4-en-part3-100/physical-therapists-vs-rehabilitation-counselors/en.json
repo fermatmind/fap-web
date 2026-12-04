@@ -1,0 +1,633 @@
+{
+  "pairId": "physical-therapists-vs-rehabilitation-counselors",
+  "locale": "en",
+  "title": "Physical Therapist vs. Rehabilitation Counselor: Restoring Movement or Supporting a Work Goal?",
+  "description": "Compare physical therapy and rehabilitation counseling responsibilities, earnings, education and state-specific licensing.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A person recovering from an injury wants to return to a job but is unsure what support the transition will require. In a coordinated rehabilitation setting, a physical therapist may focus on movement and function, while a rehabilitation counselor may work with the person on employment goals, resources and barriers. The two professionals can contribute to the same broad objective without doing the same job. A PT evaluates function and documents a rehabilitation plan and reassessment; a counselor gathers relevant information, discusses goals and coordinates services within the person’s program and the counselor’s scope.\n\nThe education and authority questions differ as well. A physical therapist entering the profession typically needs a Doctor of Physical Therapy degree and must meet state licensing requirements. Rehabilitation counselors typically need a master’s degree in rehabilitation counseling or a related field, although some jobs accept a bachelor’s degree. Counseling licensure can depend on the state and the services provided; a vocational placement role and a licensed mental-health counseling role should not be treated as identical. Compare the actual position description, supervision and state board guidance before paying for a program. Neither a career test nor the paper exercise below qualifies someone to assess or advise a real client.",
+    "roleA": {
+      "badgeTitle": "Physical Therapists",
+      "riasecLabel": "Holland SIR",
+      "aliases": "Physical therapist, PT, DPT",
+      "keywords": "Movement, functional goals, rehabilitation, reassessment"
+    },
+    "roleB": {
+      "badgeTitle": "Rehabilitation Counselors",
+      "riasecLabel": "Holland SEI",
+      "aliases": "Rehabilitation counselor, vocational rehabilitation counselor, CRC",
+      "keywords": "Employment goals, client choice, case coordination, resources"
+    },
+    "interviewBoundaryTitle": "Ask what the position actually includes",
+    "interviewBoundaryQuestions": [
+      "How does the PT team divide patient assessment, follow-up and documentation during a typical day?",
+      "Does the counselor position involve vocational placement, regulated mental-health counseling, case management or a combination?"
+    ],
+    "riasecBoundaryNote": "Holland labels show the top three FermatMind interest dimensions, not competence or licensure. The source O*NET rehabilitation counselor summary displays S; SEI here is the top-three vector ranking, not a claim that O*NET publishes a three-letter code."
+  },
+  "topology": {
+    "title": "A return-to-work goal, two different professional paths",
+    "summary": "The person’s priorities can connect the team, while functional rehabilitation and vocational planning retain their own responsibilities.",
+    "ariaLabel": "Three PT responsibilities and three rehabilitation counselor responsibilities connect around an individual employment goal.",
+    "leftZoneTitle": "Physical therapist",
+    "leftSteps": [
+      {
+        "title": "Assess function",
+        "detail": "A PT evaluates relevant movement and functional needs within the setting and professional scope."
+      },
+      {
+        "title": "Document the plan",
+        "detail": "The PT works with the individual on rehabilitation goals and records the plan and relevant coordination."
+      },
+      {
+        "title": "Review response",
+        "detail": "The PT reassesses and records progress while communicating with the care team as appropriate."
+      }
+    ],
+    "centerZoneTitle": "Shared work goal",
+    "upperBridge": {
+      "title": "The person’s priority",
+      "line1": "A meaningful work goal",
+      "line2": "Informed participation"
+    },
+    "lowerBridge": {
+      "title": "Separate professional work",
+      "line1": "Functional rehabilitation",
+      "line2": "Vocational and resource planning"
+    },
+    "rightZoneTitle": "Rehabilitation counselor",
+    "rightSteps": [
+      {
+        "title": "Understand the goal",
+        "detail": "The counselor learns about the individual’s preferences, background and relevant program context."
+      },
+      {
+        "title": "Coordinate a plan",
+        "detail": "The counselor and individual consider eligible services and resources within the applicable program and professional role."
+      },
+      {
+        "title": "Follow the plan",
+        "detail": "The counselor records follow-up, coordinates with relevant parties and revisits the plan with the individual."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the responsibilities behind a shared goal",
+    "summary": "Follow the output, real working materials and decision authority before comparing the educational path.",
+    "roleAColumn": "Physical therapist",
+    "roleBColumn": "Rehabilitation counselor",
+    "expandButtonLabel": "Show 3 more rows: authority, entry and changing direction",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "Primary output",
+        "roleA": "A documented physical therapy assessment and rehabilitation plan connected to functional goals, with follow-up on response. The PT must communicate the plan and record the reasoning that supports the next step. Functional goals are individualized, and the work depends on the setting, the person and the clinician’s scope.",
+        "roleB": "A client-centered counseling or vocational rehabilitation record that can include a stated work goal, relevant background, a service plan and coordination notes. In a public vocational program, the person’s informed choice and the program’s requirements matter. A job-placement record alone is not a mental-health diagnosis or proof that a particular service has been authorized.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Work materials",
+        "roleA": "The PT may work with an electronic clinical record, functional outcome measures and a goniometer for joint-angle measurement. The source data and individual plan must be interpreted by a qualified professional. A career explorer can study a public self-report example, but should not measure a person or perform an examination.",
+        "roleB": "A counselor may use a case-management record, an employment history, a service plan and labor-market information. The U.S. Department of Labor describes collecting education, work experience and skills within its federal workers’ compensation rehabilitation process. That handbook is a named program example, not a universal assessment script or permission to counsel a person.",
+        "defaultVisible": true
+      },
+      {
+        "id": "contact",
+        "dimension": "How people interact",
+        "roleA": "The PT may meet the same person over a series of visits, explain goals, record reassessment and coordinate with other clinicians. Some work requires close physical proximity, standing and documentation under time constraints. Ask how a team manages appointment volume, interpreters and time for notes.",
+        "roleB": "The counselor’s work can include interviews, documentation, referrals, coordination with service providers and employment-related follow-up. Some roles emphasize job placement; others include clinical counseling within a licensed scope. Ask how caseload, employer contacts, travel, paperwork and client meeting time are divided in the actual position.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Working conditions and costs",
+        "roleA": "Hospitals, outpatient clinics and home-health employers use different scheduling and staffing models. A position may include travel, physical demands and time spent finishing records. Ask for a real schedule, coverage when another clinician is absent and how much protected time a new PT receives for documentation.",
+        "roleB": "A public agency, insurer, nonprofit or rehabilitation provider may use different eligibility rules, caseloads and funding processes. A counselor can spend time coordinating information as well as meeting clients. Ask who handles benefits questions, what supervision is provided, and how much authority the counselor has to arrange services.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Professional authority",
+        "roleA": "PT practice is regulated by the state, with licensing and scope rules that depend on the jurisdiction and applicant. A PT can contribute a functional perspective but does not automatically become a vocational counselor or approve another agency’s benefits. The professional scope and the individual’s consent govern information sharing.",
+        "roleB": "A CRC credential, a rehabilitation counselor job title and a state mental-health counseling license are different things. The need for a license depends on the services, state and any legal exemption. A vocational placement-only role may have different requirements from a position offering regulated mental-health counseling; verify the actual assignment with the board and employer.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and training",
+        "roleA": "A typical entry path includes a DPT program, clinical education and state licensing steps. Admission prerequisites, placements, exam timing and tuition differ. Ask whether placements require relocation, what expenses are paid by the student and when professional employment can realistically begin.",
+        "roleB": "BLS identifies a master’s degree in rehabilitation counseling or a related field as typical, although some positions accept a bachelor’s degree. Programs may include supervised experience. Verify whether a program meets the desired employer’s qualifications, CRC eligibility and any separate state clinical counseling education requirements.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Changing direction",
+        "roleA": "A PT may bring clinical communication and team experience into counseling education, but a PT license does not confer a counseling license or national CRC certification. Before switching, ask the receiving graduate program which prerequisites apply and ask the state board about the intended services.",
+        "roleB": "A rehabilitation counselor may bring experience documenting goals and coordinating services, but cannot practice as a PT solely on the basis of counseling education or a CRC. Investigate the DPT prerequisites, clinical education, exam and state license pathway; do not assume that prior coursework will transfer.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An incomplete return-to-work handoff",
+    "summary": "This is a simulated documentation exercise. A stated goal is available, but the professionals’ assessments and any program decision are not.",
+    "triggerLabel": "The open record: ",
+    "triggerBody": "A simulated note says a person wants to work at a library. The PT assessment section and counselor’s education and employment-history fields are empty. No case information about an actual person is used.",
+    "triggerCaveat": "The simulated coordinator checks administrative completeness only; the PT and counselor retain their own professional responsibilities.",
+    "rows": [
+      {
+        "stage": "Function",
+        "roleLabel": "Physical therapist",
+        "tone": "roleA",
+        "verifiedFacts": "The stated work goal is present. The PT assessment section contains no findings or plan.",
+        "openGaps": "The record does not establish functional capacity, a clinical outcome or a treatment recommendation.",
+        "actionAndApproval": "The coordinator routes the blank section to the designated licensed PT. That PT is responsible for any PT assessment and signature under the team’s process; the coordinator cannot approve clinical work."
+      },
+      {
+        "stage": "Vocational planning",
+        "roleLabel": "Rehabilitation counselor",
+        "tone": "roleB",
+        "verifiedFacts": "The note records interest in library work, but education and employment history are missing.",
+        "openGaps": "The simulated note does not establish eligibility, a specific job match or authorization for services.",
+        "actionAndApproval": "The coordinator routes the missing fields to the designated counselor. The counselor and individual address the vocational record within the program’s authority; the coordinator does not decide eligibility or prescribe services."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What completes the administrative handoff",
+    "recoveryAcceptanceCriteria": "The coordinator can locate the stated goal, see each missing section marked pending and identify the designated PT and counselor as recipients. Each professional handles and signs or returns their own work under the actual workplace process. The administrative check neither grants benefits nor approves a treatment plan.",
+    "defenseLayerNote": "A stated goal, a professional assessment and an agency decision are separate records; one does not establish that the others occurred."
+  },
+  "payAndCerts": {
+    "title": "Pay distributions, education costs and credentials",
+    "summary": "Use comparable national wage statistics as context, then investigate the local offer and the services the role actually provides.",
+    "salaryHeading": "Read the whole wage distribution",
+    "salaryBody": "The rehabilitation counselor 90th percentile is $77,170, just $30 above the physical therapist 10th percentile of $77,140; the medians are much farther apart. In May 2025, national OEWS annual estimates for physical therapists at the 10th, 25th, median, 75th and 90th percentiles were $77,140, $86,160, $102,760, $121,160 and $135,140. For rehabilitation counselors the corresponding points were $35,060, $38,770, $46,850, $59,260 and $77,170. The median difference was $55,910. These cross-sectional estimates cover wage and salary employees, not guaranteed offers or a progression for one person. OEWS excludes self-employed workers and overtime premiums; employer benefit costs are not wages in this measure.\n\nPay structures vary by employer and setting. A 2026 Napa County physical therapist posting listed an hourly range, while a 2026 Louisiana state rehabilitation counselor posting listed an hourly and monthly range within an entry-to-counselor career progression group. They are examples from different locations and dates, not comparable current offers. BLS also reports distinct May 2025 industry medians: for PTs, $114,740 in home healthcare and $97,160 in offices of therapy professionals; for rehabilitation counselors, $66,510 in state government excluding education and hospitals and $44,920 in vocational rehabilitation services. These population medians do not establish what a specific employer pays. For a PT, ask whether paid hours include documentation and travel between visits; for a counselor, ask which grade covers client contact, coordination and case records. Check any on-call, shift or other conditional payment in the written offer; do not assume a premium or guaranteed increase.\n\nCompare written offers for the same city, experience level and year: multiply a guaranteed hourly base by guaranteed paid hours per week and 52, adjusting for unpaid weeks; divide an annual guaranteed base by guaranteed annual paid hours for an hourly equivalent. Separate benefit contributions, travel, conditional bonuses and overtime. Ask how each employer grades duties and credentials, when pay is reviewed, and whether new hires gain supported experience in the profession’s core work rather than indefinite clerical tasks. Then construct a five-year cash-flow comparison from the same start date. For each year add paid income and loan disbursements; subtract tuition and fees net of grants, placement and living costs, travel and actual loan payments. Sum the annual net cash flows and show remaining loan debt separately. Borrowed money is not earnings. State assumptions about taxes, interest, benefits and hours; uncertain raises belong in a separate scenario, not a guaranteed return.",
+    "certs": [
+      {
+        "name": "National training and credentials",
+        "officialScope": "BLS identifies a DPT and state PT licensure as the typical PT route. For rehabilitation counselors, a master’s degree is typical but some roles accept a bachelor’s degree; requirements vary by duties and state.",
+        "workplaceBoundary": "CRC is a professional certification administered by CRCC. It is not the same as a state clinical counseling license, and neither an occupational title nor a degree alone proves authorization for a particular service.",
+        "verificationTips": "Review the certifying body’s current eligibility category, program recognition and exam rules, then check the relevant state and job description.",
+        "officialLinks": [
+          {
+            "label": "CRCC certification eligibility",
+            "href": "https://crccertification.com/get-certified/",
+            "note": "National certification pathways."
+          },
+          {
+            "label": "BLS rehabilitation counselors",
+            "href": "https://www.bls.gov/ooh/community-and-social-service/rehabilitation-counselors.htm",
+            "note": "Education and licensing context."
+          }
+        ]
+      },
+      {
+        "name": "California examples",
+        "officialScope": "California’s PT board lists the NPTE and the state law knowledge examination for US-educated new graduate applicants. The California Board of Behavioral Sciences publishes a distinct licensed professional clinical counselor pathway.",
+        "workplaceBoundary": "LPCC requirements apply to the professional clinical counseling pathway; do not assume every vocational rehabilitation position has that same legal requirement. California lists other applicant routes and potential exceptions.",
+        "verificationTips": "Ask the appropriate board about the specific education, supervised experience, examination and work duties before relying on a credential.",
+        "officialLinks": [
+          {
+            "label": "California PT examination",
+            "href": "https://ptbc.ca.gov/applicants/new_grad/exam.shtml",
+            "note": "New graduate applicant information."
+          },
+          {
+            "label": "California LPCC applicants",
+            "href": "https://www.bbs.ca.gov/applicants/lpcc",
+            "note": "Clinical counseling pathway."
+          }
+        ]
+      },
+      {
+        "name": "New York examples",
+        "officialScope": "New York lists education and examination requirements for physical therapists. It separately lists education, experience and examination requirements for mental-health counselor licensure.",
+        "workplaceBoundary": "The mental-health counseling pathway addresses a defined regulated profession and is not an automatic requirement for every job titled rehabilitation counselor. Licensing and exemptions depend on what services are provided and the actual legal context.",
+        "verificationTips": "Read the Office of the Professions’ current requirements and consult the board about a specific role, degree and applicable exemptions.",
+        "officialLinks": [
+          {
+            "label": "New York physical therapist requirements",
+            "href": "https://www.op.nysed.gov/professions/physical-therapists/license-requirements",
+            "note": "PT education and examination."
+          },
+          {
+            "label": "New York mental health counselor requirements",
+            "href": "https://www.op.nysed.gov/professions/mental-health-counselors/license-requirements",
+            "note": "Education and clinical licensing pathway."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for a program or employer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Duties",
+        "question": "Does this position provide clinical counseling, vocational placement, case coordination or a combination?"
+      },
+      {
+        "label": "Credentials",
+        "question": "Which state license or exemption applies to those duties, and is a CRC credential required or preferred?"
+      },
+      {
+        "label": "Workload",
+        "question": "How are caseload, supervision, travel, record time and benefits decisions distributed?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Explore the tasks and working conditions",
+    "summary": "Both roles involve service and records. Compare the professional decisions, training and work environment rather than relying on the word rehabilitation.",
+    "skillsHeading": "Interests to examine",
+    "skillsOptions": [
+      {
+        "id": "function",
+        "label": "Following functional change",
+        "summary": "A PT can spend substantial time connecting assessment information to a functional goal and tracking response. Read public descriptions of the work and ask how the team communicates changes. A simulated paper record is useful for studying documentation boundaries, not for evaluating clinical competence.",
+        "interviewQuestions": [
+          "How does a PT document reassessment and coordinate with the rest of the team?"
+        ]
+      },
+      {
+        "id": "choice",
+        "label": "Supporting a person’s work goal",
+        "summary": "A rehabilitation counselor may help a person consider work goals, services and relevant resources within a program. The work can involve listening, documentation and coordination as well as direct meetings. Ask how client choice and program requirements interact.",
+        "interviewQuestions": [
+          "How are the individual’s preferences incorporated into vocational planning at this agency?"
+        ]
+      },
+      {
+        "id": "records",
+        "label": "Maintaining a clear handoff",
+        "summary": "Both professionals need accurate records, but the information and authorized recipients differ. A useful paper exercise separates a stated goal, an absent document and a professional decision. Do not use a real case, invent a finding or collect private information.",
+        "interviewQuestions": [
+          "Who receives an incomplete record and how is a pending decision made visible?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "education",
+        "label": "Upfront investment",
+        "summary": "Compare required degrees, prerequisites, exams, placements and time before paid professional work. A graduate program may meet some but not all requirements for a state license or national credential. Get written program information and confirm the pathway with the appropriate board.",
+        "interviewQuestions": [
+          "Which expenses and eligibility steps are outside the published tuition figure?"
+        ]
+      },
+      {
+        "id": "caseload",
+        "label": "Workload and support",
+        "summary": "Appointment volume, client caseload, travel and record keeping vary by employer. A job title cannot show how often someone is interrupted or how much documentation is completed outside paid hours. Ask for a representative schedule and supervision plan.",
+        "interviewQuestions": [
+          "How many cases or appointments does a new employee handle, and when are notes completed?"
+        ]
+      },
+      {
+        "id": "setting",
+        "label": "Workplace and mission",
+        "summary": "A hospital, public vocational agency, insurer or nonprofit can have a different mission and funding rules. A counselor’s work may emphasize employment services, while a licensed role may include clinical counseling. Compare the specific service model and the population the organization serves.",
+        "interviewQuestions": [
+          "Which services are provided here, and what decisions belong to another agency?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What is a typical week for a new professional at this site, including documentation and supervision?"
+    ],
+    "crossTrackNote": "Goal setting and team communication can support either career; separate education and professional authority still matter.",
+    "offlinePrintHint": "Write one question about the daily work and one about the actual credential required before an interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read a simulated team handoff on paper",
+    "summary": "Choose one track. Study a public source and an invented record. Do not assess, counsel or treat anyone, operate equipment, or use private information.",
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "UCLA PROMIS workshop, page 3",
+        "href": "https://labs.dgsom.ucla.edu/file/618224/csp_workshop_hays_december_11_2024.pdf#page=3",
+        "note": "Physical-function self-report item and response categories."
+      },
+      {
+        "label": "U.S. DOL vocational rehabilitation handbook",
+        "href": "https://www.dol.gov/agencies/owcp/FECA/regs/compliance/DFECfolio/RCHB/part3",
+        "note": "Part 3 describes background information in one federal program."
+      }
+    ],
+    "factSummaryHeading": "Training desk card: ",
+    "factSummary": "An invented team note states a goal of working at a library. A simulated PT excerpt records a self-reported stair response of “with much difficulty” initially and “with some difficulty” later. The complete questionnaire, actual observed performance and target are absent. A simulated vocational note records interest in library work but leaves prior employment history and education blank. There is no eligibility decision or job placement. A simulated coordinator routes missing information to the relevant professional; there is no real person or case.",
+    "taskA": {
+      "title": "Track A: PT source handoff",
+      "instruction": "Find the physical-function question and response categories in the public workshop example. Compare the two simulated answers, identify what cannot be concluded, and draft a brief handoff through the coordinator to the designated PT. Do not test movement or make a treatment decision."
+    },
+    "taskB": {
+      "title": "Track B: Vocational record handoff",
+      "instruction": "Find the handbook’s description of work history, education and skills. Separate the simulated job interest from missing information and draft a brief handoff through the coordinator to the counselor. Do not determine eligibility, select a job or offer counseling."
+    },
+    "rubricTitle": "Check the shared and selected-track items",
+    "rubricPassRule": "Choose one track. Meet both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Name the matching original source and distinguish its description from the invented note.",
+      "Common: Route the open issue through the coordinator to the designated professional without making a clinical or vocational decision.",
+      "Track A: Identify the change in self-reported response category without calling it an observed change in physical performance.",
+      "Track A: Identify a missing element: the complete questionnaire, observed performance or stated target.",
+      "Track B: Identify library-work interest and the two unrecorded education and employment-history fields.",
+      "Track B: Explain that neither eligibility nor placement is established; request counselor review without collecting personal details."
+    ],
+    "sampleAnswerALabel": "PT handoff: ",
+    "sampleAnswerA": "The UCLA source presents self-reported physical-function questions and response categories. In the invented note, the stair answer moves from “much difficulty” to “some difficulty”; these are reports, not an observed performance test. The full questionnaire and target are missing, so I cannot decide a clinical outcome. Please ask the coordinator to route the missing context to the PT. This paper handoff does not assess a person, authorize treatment or show that an employment plan has been approved.",
+    "sampleAnswerBLabel": "Counselor handoff: ",
+    "sampleAnswerB": "The Department of Labor handbook describes considering a worker’s employment and education background in a particular federal rehabilitation program. The invented note records interest in library work but leaves both prior work history and education blank. It does not establish eligibility or placement. Please ask the coordinator to route the missing fields to the counselor for review without adding personal information. This paper comparison does not select a job or provide counseling to anyone."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build a source-linked pathway file",
+    "summary": "Choose one track and work with public materials and simulated information. Do not examine, counsel or treat a real person, operate equipment, access private records or submit an application.",
+    "tracks": [
+      {
+        "id": "pt",
+        "title": "Map the physical therapy route",
+        "badge": "Physical therapy",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET’s physical therapist task list and distinguish initial assessment, documentation and reassessment. Write a source-linked work map and identify what the occupation description cannot tell you about a particular employer."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the UCLA public PROMIS workshop example. On paper, distinguish a self-reported answer from observed performance and note the information absent from a simulated excerpt. Do not administer a questionnaire or evaluate a person."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read University of Washington DPT program costs at https://rehab.washington.edu/education/degrees/doctor-of-physical-therapy/. Record the academic year, tuition basis and example placement expenses. Build a planning estimate with assumptions and missing costs clearly marked."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare questions about clinical placements, a new clinician’s schedule, supervision, documentation time and state licensure. Ask another reader to locate two claims in your public sources without signing in."
+          }
+        ]
+      },
+      {
+        "id": "counselor",
+        "title": "Map a vocational counseling route",
+        "badge": "Rehabilitation counseling",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET’s rehabilitation counselor tasks. Map a person’s goal, background, coordination and documentation as separate information categories. Note that actual services and authority depend on the employer and jurisdiction."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read Part 3 of the public U.S. DOL vocational rehabilitation handbook. Create a simulated document checklist that distinguishes stated work interests from missing employment and education history. Do not interview anyone, make an eligibility decision or provide counseling."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read George Washington University’s rehabilitation counseling program page at https://gsehd.gwu.edu/masters-rehabilitation-counseling. Record the tuition rate, delivery mode and academic period; separate per-credit tuition from living, placement and credential costs that require additional information."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Draft questions for an employer and a state board about the difference between vocational services and clinical counseling, supervision, caseload and credential requirements. Ask a reader to trace the program cost and a federal-program statement to their public sources."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use these resources to explore interests and prepare informed questions.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Physical Therapists",
+        "href": "/en/career/jobs/physical-therapists"
+      },
+      {
+        "label": "Rehabilitation Counselors",
+        "href": "/en/career/jobs/rehabilitation-counselors"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work conditions and preferences.",
+        "purposeHint": "Use when schedule and work structure matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore a different career comparison.",
+        "purposeHint": "Use when another occupation interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Save questions for an employer.",
+        "purposeHint": "Use before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the difference between a physical therapist and a rehabilitation counselor?",
+      "answer": "A PT assesses movement and function and provides rehabilitation within physical therapy scope. A rehabilitation counselor works with people on goals, resources and barriers related to work or independent living; duties may include vocational services, case coordination or regulated counseling depending on the position."
+    },
+    {
+      "id": "median",
+      "question": "Which career has the higher national median wage?",
+      "answer": "The May 2025 OEWS national median was $102,760 for physical therapists and $46,850 for rehabilitation counselors, a $55,910 difference. These estimates describe covered wage and salary employees; they are not individual offers, self-employment income or a promise about future wages."
+    },
+    {
+      "id": "overlap",
+      "question": "Do the two wage distributions overlap?",
+      "answer": "Their reported national percentile points are very close at the edge: the 2025 rehabilitation counselor 90th percentile was $77,170 and the physical therapist 10th percentile was $77,140. These are separate cross-sectional groups. They do not identify a starting salary or establish what any individual will earn."
+    },
+    {
+      "id": "offer",
+      "question": "How should I compare actual compensation offers?",
+      "answer": "A PT offer may state an hourly rate or salary and specify how clinical visits, documentation and travel time are paid. A rehabilitation counselor offer may use an hourly or annual base tied to an agency grade, with compensation for client meetings, case coordination and records under the position’s terms. Ask about guaranteed hours, grade review and any conditional shift or travel payment. To compare same-city, same-level offers, convert guaranteed annual base and paid hours to the same basis, and separate benefits, overtime and bonuses. Confirm whether new hires progress into supported core work rather than indefinite clerical support."
+    },
+    {
+      "id": "cost",
+      "question": "How can I compare education and loan costs?",
+      "answer": "From the same start date, add five years of expected paid income and loan disbursements, then subtract tuition and fees net of grants, living and placement expenses, and actual loan payments. Report the remaining loan balance separately; borrowed funds are not earnings. State tax, interest and work-hour assumptions, and treat the result as a scenario rather than a guaranteed return."
+    },
+    {
+      "id": "license",
+      "question": "Does a CRC credential replace a state counseling license?",
+      "answer": "No. CRC certification and state licensure are distinct. Whether a rehabilitation counseling position requires a particular state license depends on the services, jurisdiction and applicable exceptions. Ask the employer and relevant board about the actual role; do not assume that a vocational placement job and a clinical counseling job have identical requirements."
+    },
+    {
+      "id": "switch",
+      "question": "Can a rehabilitation counselor become a physical therapist?",
+      "answer": "A counselor can investigate a DPT program, but counseling education or a CRC does not automatically grant a PT license. Confirm prerequisites, recognized credits, clinical education, examination and state licensing requirements before enrolling."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI assist with in 2026?",
+      "answer": "An approved tool may help organize a nonclinical administrative question or draft a summary for human review under workplace privacy rules. It does not assess a client, determine eligibility, choose a job, make a treatment plan or replace professional judgment. Do not enter private records into an unapproved system."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupation duties and national wages",
+      "links": [
+        {
+          "label": "O*NET physical therapist duties",
+          "href": "https://www.onetonline.org/link/details/29-1123.00",
+          "note": "Assessment, documentation and reassessment."
+        },
+        {
+          "label": "O*NET rehabilitation counselor duties",
+          "href": "https://www.onetonline.org/link/details/21-1015.00",
+          "note": "Employment, coordination and records."
+        },
+        {
+          "label": "Physical therapist wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1123.00",
+          "note": "BLS 2025 national percentiles."
+        },
+        {
+          "label": "Rehabilitation counselor wages",
+          "href": "https://www.onetonline.org/link/localwages/21-1015.00",
+          "note": "BLS 2025 national percentiles."
+        },
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Wage concepts and employee coverage."
+        },
+        {
+          "label": "UCLA PROMIS workshop, page 3",
+          "href": "https://labs.dgsom.ucla.edu/file/618224/csp_workshop_hays_december_11_2024.pdf#page=3",
+          "note": "Self-report example and answer categories."
+        },
+        {
+          "label": "DOL vocational rehabilitation handbook, part 3",
+          "href": "https://www.dol.gov/agencies/owcp/FECA/regs/compliance/DFECfolio/RCHB/part3",
+          "note": "Federal program context and background information."
+        },
+        {
+          "label": "VA physical therapy directive, printed page 7",
+          "href": "https://www.rehab.va.gov/PROSTHETICS/PT/docs/VHA_DIRECTIVE_1170_05_Physical_Therapy.pdf#page=10",
+          "note": "PT assessment responsibilities."
+        },
+        {
+          "label": "VA evidence synthesis table 4",
+          "href": "https://www.ncbi.nlm.nih.gov/books/NBK545736/table/ch4.tab2/",
+          "note": "Goniometer as joint-angle measure."
+        },
+        {
+          "label": "BLS physical therapists by industry",
+          "href": "https://www.bls.gov/ooh/healthcare/physical-therapists.htm",
+          "note": "May 2025 occupational industry medians."
+        },
+        {
+          "label": "BLS rehabilitation counselors by industry",
+          "href": "https://www.bls.gov/ooh/community-and-social-service/rehabilitation-counselors.htm",
+          "note": "May 2025 occupational industry medians."
+        },
+        {
+          "label": "Napa County PT posting, 2026",
+          "href": "https://www.governmentjobs.com/careers/napacounty/jobs/newprint/5343576",
+          "note": "Historical employer hourly range example; not a current offer."
+        },
+        {
+          "label": "Louisiana counselor posting, 2026",
+          "href": "https://www.governmentjobs.com/careers/louisiana/jobs/newprint/5519101",
+          "note": "Historical hourly/monthly career progression example; not a current offer."
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "Credential and state licensing examples",
+      "links": [
+        {
+          "label": "CRCC eligibility",
+          "href": "https://crccertification.com/get-certified/",
+          "note": "National certification requirements."
+        },
+        {
+          "label": "California PT board",
+          "href": "https://ptbc.ca.gov/applicants/new_grad/exam.shtml",
+          "note": "New graduate exam information."
+        },
+        {
+          "label": "California clinical counselor board",
+          "href": "https://www.bbs.ca.gov/applicants/lpcc",
+          "note": "LPCC application information."
+        },
+        {
+          "label": "New York PT requirements",
+          "href": "https://www.op.nysed.gov/professions/physical-therapists/license-requirements",
+          "note": "PT licensure."
+        },
+        {
+          "label": "New York mental health counselor requirements",
+          "href": "https://www.op.nysed.gov/professions/mental-health-counselors/license-requirements",
+          "note": "Clinical counseling licensure."
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Public cost and career inputs",
+      "links": [
+        {
+          "label": "University of Washington DPT program",
+          "href": "https://rehab.washington.edu/education/degrees/doctor-of-physical-therapy/",
+          "note": "Tuition and living-cost examples."
+        },
+        {
+          "label": "George Washington rehabilitation counseling",
+          "href": "https://gsehd.gwu.edu/masters-rehabilitation-counseling",
+          "note": "Degree and per-credit tuition example."
+        },
+        {
+          "label": "VA Form 28-1902w",
+          "href": "https://www.va.gov/forms/28-1902w/",
+          "note": "Specific federal vocational rehabilitation context. Do not submit for this exercise."
+        }
+      ]
+    }
+  ]
+}

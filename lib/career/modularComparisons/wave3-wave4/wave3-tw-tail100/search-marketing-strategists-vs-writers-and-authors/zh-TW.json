@@ -1,0 +1,556 @@
+{
+  "pairId": "search-marketing-strategists-vs-writers-and-authors",
+  "locale": "zh-TW",
+  "title": "搜尋行銷與 SEO 策略人員 vs 作家與內容創作者：有人查導覽，有人問票價，誰拆入口、誰把事實寫清楚",
+  "description": "從博物館親子導覽與入場票的問答，對照搜尋行銷策略與作家內容工作的入行、工時和薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "館方公告某場親子導覽不另收導覽費，網站草稿卻寫「全館免費」。搜尋行銷與 SEO 策略人員先拆出「預約導覽」與「查入館票價」兩種需要，分配頁面、標題及站內連結。作家與內容創作者回讀館方文件，改寫正確的免費條件、保留票價查詢入口並交查證紀錄。站方可以請一人兼任。你要分清哪個人核頁面安排，哪個人為稿件句子、來源及修訂負責。",
+    "roleA": {
+      "badgeTitle": "搜尋行銷與 SEO 策略人員",
+      "aliases": "內容搜尋策略、SEO 策略、自然搜尋企劃",
+      "keywords": "讀者需要、頁面安排、公開入口",
+      "riasecLabel": "何倫 ECI"
+    },
+    "roleB": {
+      "badgeTitle": "作家與內容創作者",
+      "aliases": "作家、撰稿、內容編務",
+      "keywords": "句子、查證、來源、改稿、授權",
+      "riasecLabel": "何倫 AEC"
+    },
+    "interviewBoundaryTitle": "面談看稿件和內容架構的所有人",
+    "interviewBoundaryQuestions": [
+      "誰決定兩種需要用一頁還是分頁，能否調相鄰內容？",
+      "講到費用與限制時，誰找原件、誰核稿、誰可更正文案？"
+    ],
+    "riasecBoundaryNote": "何倫碼可探索工作興趣。技能、聘任與發文或簽核權仍依工作內容與聘書查證。"
+  },
+  "topology": {
+    "title": "先拆讀者問題，再把真實條件寫清楚",
+    "summary": "親子導覽的服務及票價資訊各有閱讀目的。不論同頁還是分頁，都需要令人能回查的館方來源。",
+    "ariaLabel": "搜尋行銷與 SEO 策略人員與作家與內容創作者的離線交接圖",
+    "leftZoneTitle": "搜尋行銷與 SEO 策略人員",
+    "leftSteps": [
+      {
+        "title": "整理需求",
+        "detail": "分免費條件、參加方式和票價，釐清有人只想查館一般規則。"
+      },
+      {
+        "title": "看入口",
+        "detail": "盤點館方公開導覽頁、入館資訊及問答，避免讀者在錯頁找費用。"
+      },
+      {
+        "title": "交可驗決策",
+        "detail": "做頁面標題及配對，記館方核稿前能說什麼，另外留下發後觀察。"
+      }
+    ],
+    "centerZoneTitle": "館務費用說明與受眾",
+    "upperBridge": {
+      "title": "搜尋端交需求",
+      "line1": "導覽預約與入館票兩種問題",
+      "line2": "館務承辦核去哪看"
+    },
+    "lowerBridge": {
+      "title": "作者交可核的字句",
+      "line1": "有效條件、未決資訊及來源頁",
+      "line2": "責任編輯核文，館方核發布"
+    },
+    "rightZoneTitle": "作家與內容創作者",
+    "rightSteps": [
+      {
+        "title": "讀正式原件",
+        "detail": "確認不另收導覽費所指場次與一般入館票適用情況。"
+      },
+      {
+        "title": "寫清楚",
+        "detail": "保留前提、出口與有待確認的讀者問題，對照可靠用語。"
+      },
+      {
+        "title": "做改稿紀錄",
+        "detail": "寫改動理由、引用方式和版本，交責任編輯與館務內容所有人。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "做搜尋策略或內容創作，會交出什麼",
+    "summary": "都可能查資料、想標題和跟館方開會，分水嶺在網站能否接住不同意圖，以及每項公開說法能否查證。",
+    "roleAColumn": "搜尋行銷與 SEO 策略人員",
+    "roleBColumn": "作家與內容創作者",
+    "expandButtonLabel": "展開3列對照",
+    "collapseButtonLabel": "收合進階對照",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "主要文件",
+        "roleA": "交查詢需求、內容架構、票價與導覽落點和優先順序。讓另一人知道哪些問題已有入口、哪句說法要問原業務、哪一頁尚未確認。",
+        "roleB": "交正確的內容、改稿版本、來源定位及給編輯的疑問。讀者可以看懂導覽費與入館票各指什麼，責編能找到佐證不同的句子。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "一線工具",
+        "roleA": "使用試算表、內容盤點、離線頁面樣張和站內導航架構，拿公開問答分不同需要。外部搜尋成效要按可取證的觀察隔開。",
+        "roleB": "使用文字編輯器、追蹤修訂、採訪紀錄、資料清單和版權備註。對到主辦單位的原始頁、公告版本、適用場次及何時需要再查。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "工作權責",
+        "roleA": "能提案標題、頁面分組與資源優先，發現公開資訊不一致要和館方及編輯對齊。是否外發或改正式票價要由機構權責人核。",
+        "roleB": "在委託範圍內選敘事、說明、來源與修訂。正式服務內容回館務，引用和改作查實際權利。經手稿各版都要被追蹤。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "平常節奏",
+        "roleA": "同時做不同入口，接活動與館務需求，事後觀察訪客是否找到想看的資訊。資料不夠時需修計畫並解釋本次尚無結論。",
+        "roleB": "安排採訪、讀規則、完成稿件及重查伏筆。接案得處理報價、授權、改稿輪及交期。受僱也需配合編輯與正式發布。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "代價與勸退",
+        "roleA": "只想擬關鍵字，會卡在服務資料永遠要更新及跨人核定。若每月承諾收錄或排名但沒有內容權限，面談先看實際成效責任。",
+        "roleB": "只想寫喜歡的文章，可能不願處理查證、潤稿或稿費空檔。事實不清時得撤掉原本好看的標題，願意讓作品留下修訂。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "學歷和轉職",
+        "roleA": "行銷、新聞、資料或社群經驗可相通，雇主要求不同。作者轉任需練完整內容入口、優先與需觀測的證據。",
+        "roleB": "傳播、文學和公共服務背景都有入口，題材熟悉與寫作樣本可能更直接。從 SEO 轉寫作需拿查證與修訂，而非只提供流量截圖。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "下一層責任",
+        "roleA": "從分析幾個詞到定內容維護、人員時間及更新責任，追哪些頁相互競爭及讀者真正缺哪種可核資訊。",
+        "roleB": "從一份稿到長篇、系列欄目、合約清單或作者管理。更深專題需花時間找到直接來源及達成可出版的素材授權。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "怎麼看工作有沒有完成",
+        "roleA": "有不同問題的正確入口，館方能查來源、頁間能互引、核准與效果各有紀錄，並能區別 Google 的收錄未知。",
+        "roleB": "提交稿、各句適用範圍、引用資料、編輯確認及待查。讀者就算只讀這篇也不會錯認一種費用可以抵另一種。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "導覽免費，入館仍照一般票價",
+    "summary": "館務辦公室確認十月週日親子導覽不另收導覽費，入館仍按一般票價，票價金額沒有進草稿附件。",
+    "triggerLabel": "情境起點：",
+    "triggerBody": "十時二版的標題寫「全館免費」，兩種問題未區分。館務核規則，責編核稿，網站主管尚未核發布。",
+    "triggerCaveat": "合成館務稿。參考公開場館問答的資訊分類。現場服務及收費不採任何真實館舍個案。",
+    "rows": [
+      {
+        "stage": "拆入口",
+        "roleLabel": "搜尋策略",
+        "tone": "roleA",
+        "verifiedFacts": "已核服務條件限指定的十月週日親子導覽，一般票價仍適用。",
+        "openGaps": "實際票價及搜尋結果未查。",
+        "actionAndApproval": "分導覽預約和入館票價，交館務核對入口。"
+      },
+      {
+        "stage": "改可核文",
+        "roleLabel": "作家與內容創作者",
+        "tone": "roleB",
+        "verifiedFacts": "二版誤寫全館免費。",
+        "openGaps": "金額仍未附，需回館方確認。",
+        "actionAndApproval": "改成導覽不另收費、入館依一般票價的文字，責編核。"
+      },
+      {
+        "stage": "維護公布",
+        "roleLabel": "網站主管",
+        "tone": "neutral",
+        "verifiedFacts": "只有試稿與館務事實。",
+        "openGaps": "還未核稿或核發布。",
+        "actionAndApproval": "逐一核來源與頁面入口，以版次和時點登記。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "確認交接完成的條件",
+    "recoveryAcceptanceCriteria": "把導覽費和入館票兩個條件各自回查，找得到相應頁面及原件，並識別誰核文、誰核發布、何時再查價格。",
+    "defenseLayerNote": "公開館舍問答可用來看入口分類。就算頁面解答清楚，Google 收錄和 AI 引用仍無法保證。"
+  },
+  "payAndCerts": {
+    "title": "薪資、稿費和入行要求看什麼",
+    "summary": "兩個勞動部類別是全時受僱產業樣本。比較受僱與獨立接案要把交件、授權和工作量算清楚。",
+    "salaryHeading": "臺灣受僱薪資原表怎麼讀",
+    "salaryBody": "勞動部正式原表中，「廣告及行銷專業人員（含企劃）」表 3 為 53,609 元與 81.5 萬元，表 15 的廣告業及市場研究業子欄為 48,580 元與 62.6 萬元。包含廣告與行銷專才，未拆搜尋行銷或 SEO。「編輯、作家及有關撰稿人員」表 3 為 44,430 元與 58.2 萬元，表 12 的出版業子欄為 44,496 元與 57.8 萬元。表涵蓋受僱人員，未計自行接案稿件報價。前一數值是 114 年 7 月全時受僱經常性薪資平均（新臺幣元），後一數值是 113 年全年都在職者的平均薪資所得（新臺幣萬元，不含加班費）。各類受僱者和行業組成不同，無法換算這兩個職稱的實際薪差。\n\n搜尋策略的聘書可拆固定薪與專案績效，再看是否包網站更新與活動支援。作者受僱可拿固定薪。接案分採訪、撰稿、修改輪次、急件、素材費和使用期間。若工作要簽全通路授權，另問能否作作品集、改作誰核。\n\n以相同縣市和職級找正職樣本，寫保證年額、獎金計法、可證工時及能力要求。接案則用可落版作品、平均修訂與實際空檔估年收入。不要用單篇單價乘整年當確定金額。",
+    "certs": [
+      {
+        "name": "搜尋行銷入行與權限",
+        "officialScope": "一般搜尋策略無通用法定個人執照。職能基準和雇主要求分開。傳播、行銷、資料查核和內容架構各能加分。",
+        "workplaceBoundary": "工作可在網站、代理商或內容團隊，正式發稿和營運權限須依雇主分派。",
+        "verificationTips": "問是定入口、持續查搜尋結果或要兼寫稿，拿真實流程核職責。"
+      },
+      {
+        "name": "作家內容資格及權利",
+        "officialScope": "一般寫作無通用執照。受僱在職務上創作，原則由受僱人為著作人、雇主享有著作財產權，契約得另定。出資委託以受聘人為著作人，除非契約另約定以出資人為著作人。若受聘人為著作人，財產權依約，未約定時歸受聘人且出資人得利用。署名、作品集要看利用範圍。",
+        "workplaceBoundary": "作品署名、公開權限、受訪錄音及可否用作作品集需要看同意和約定。",
+        "verificationTips": "面談拿公開或自寫稿，問稿件誰能改、委託範圍、幾次查證與誰核文。"
+      }
+    ],
+    "interviewChecklistTitle": "從職缺和聘書核對",
+    "interviewChecklistQuestions": [
+      {
+        "label": "1",
+        "question": "誰核其他頁面仍指向正確資料？"
+      },
+      {
+        "label": "2",
+        "question": "試稿能否計酬且保留作品權利？"
+      },
+      {
+        "label": "3",
+        "question": "須誰同意場次或費用用語？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "從票務問答辨認自己更喜歡的工作",
+    "summary": "試著為兩種讀者畫入口，也寫兩句不讓人誤解的費用說明。",
+    "skillsHeading": "可以練習的技能",
+    "skillsOptions": [
+      {
+        "label": "把兩種需求辨開",
+        "summary": "票價和導覽須各自找得到入口。",
+        "track": "roleA",
+        "id": "check-1",
+        "interviewQuestions": [
+          "現在兩種問題都靠首頁回答嗎？"
+        ]
+      },
+      {
+        "label": "畫出版前後成效",
+        "summary": "記可用入口和待觀察搜尋分開。",
+        "track": "roleA",
+        "id": "check-2",
+        "interviewQuestions": [
+          "哪些資料可在授權內看到？"
+        ]
+      },
+      {
+        "label": "寫有範圍的句子",
+        "summary": "先核對場次、一般入館及來源。",
+        "track": "roleB",
+        "id": "check-3",
+        "interviewQuestions": [
+          "誰會承認精確條件已查？"
+        ]
+      },
+      {
+        "label": "交查證和改稿",
+        "summary": "改原稿後留版本及待補。",
+        "track": "roleB",
+        "id": "check-4",
+        "interviewQuestions": [
+          "還有幾輪修改及引用檢查？"
+        ]
+      }
+    ],
+    "conditionsHeading": "需要接受的工作條件",
+    "conditionsOptions": [
+      {
+        "label": "接受維護責任",
+        "summary": "票價或活動改了要連帶更新。",
+        "track": "roleA",
+        "id": "check-5",
+        "interviewQuestions": [
+          "誰核其他頁面仍指向正確資料？"
+        ]
+      },
+      {
+        "label": "接受編輯與案量",
+        "summary": "稿費、品質、改稿和時點要談。",
+        "track": "roleB",
+        "id": "check-6",
+        "interviewQuestions": [
+          "試稿能否計酬且保留作品權利？"
+        ]
+      },
+      {
+        "label": "把用語交給館方",
+        "summary": "不同職能的稿件也會重疊。",
+        "track": "common",
+        "id": "check-7",
+        "interviewQuestions": [
+          "須誰同意場次或費用用語？"
+        ]
+      },
+      {
+        "label": "區分制度和實作",
+        "summary": "公開範例可讀，實際稿必須查當案。",
+        "track": "common",
+        "id": "check-8",
+        "interviewQuestions": [
+          "可否交公開範例的自寫練習？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "誰決定兩種需要用一頁還是分頁，能否調相鄰內容？",
+      "講到費用與限制時，誰找原件、誰核稿、誰可更正文案？"
+    ],
+    "crossTrackNote": "如職缺同時有兩軌工作，逐項問出主要責任、交接對象及有權核定的人。",
+    "offlinePrintHint": "可把勾選結果、實際案例與未回答的面談題存成一張紙。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：誰能把全館免費改對",
+    "summary": "任選一軌，在紙上依離線資料寫短件。參考公開館舍問答的結構，不讀取或填入真實票價。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公開文件：",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "國立臺灣史前文化博物館南科考古館｜常見問題",
+        "href": "https://stsp.nmp.gov.tw/qa",
+        "note": "公開問答可區辨一般入館和導覽相關服務。與演練的合成館務資料不同。"
+      },
+      {
+        "label": "Google 搜尋中心｜以使用者為優先的內容",
+        "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=zh-tw",
+        "note": "內容應可協助讀者完成目的並提供清楚的來源與事實。"
+      }
+    ],
+    "factSummaryHeading": "題面與離線資料：",
+    "factSummary": "南科考古館公開問答可看入館、導覽和其他服務各如何回覆。Google 建議先解答讀者的問題並使用能回查的事實。題面場館與票務均為合成。\n\n十時內部二版，標題「全館免費」。館務事實表確認十月週日親子導覽不另收導覽費，入館仍按一般票價，但金額未附。館務承辦核服務和頁面入口，責任編輯核稿，網站主管未核發布。十一時再查規則及版次。索引與生成式引用無證。",
+    "taskA": {
+      "title": "A 軌｜兩種入口卡",
+      "instruction": "寫時間版本、兩則已核事實、金額未核。各寫一個導覽與入館入口，記網站及索引狀態，以及十一時查誰。"
+    },
+    "taskB": {
+      "title": "B 軌｜可供核稿的更正",
+      "instruction": "寫時間版本、同兩事實和金額未核。改寫一句更正，附事實表及誰核稿，列發布及搜尋狀態和十一時查誰。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，共用兩項加上所選軌兩項都完成才算通過。",
+    "rubricItems": [
+      "共用：十時二版，全館免費需改。十月週日導覽免加收，入館按票價、金額待查。",
+      "共用：尚未核發布、索引與引用無證，十一時再查。",
+      "A軌：分導覽預約及一般入館票價入口。",
+      "A軌：交館務承辦核入口和價錢資料，不承諾搜尋效果。",
+      "B軌：交一句分清導覽及入館的文字，不寫數字。",
+      "B軌：記館務事實表及責編核文，十一時找館務問金額。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "十時二版，原稱全館免費。十月週日親子導覽不加收，入館按一般票價，金額無證。把「親子導覽預約」和「入館票價」分成兩個入口，十一時給館務承辦核入口與價格。網站主管未核發布，搜尋索引或生成式引用均無證。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "十時二版，改「全館免費」為「十月週日親子導覽不另收導覽費，入館依一般票價。」依館務事實表，金額待查，十一時找館務承辦。先交責任編輯核稿，網站主管未核發布。搜尋索引和引用尚無證據。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 天作品",
+    "title": "四週做尋找服務的架構或可出版作品",
+    "summary": "可參考公開館舍問答，再用合成素材寫自己的文件。比對事實及入口後請同學照著找答案。",
+    "tracks": [
+      {
+        "id": "portfolio-1",
+        "title": "搜尋行銷與 SEO 策略人員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "交四種館務問題的意圖地圖，從官方問答選兩個頁面指給同學看各自回答什麼。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "做票價、團體、親子導覽三個內容入口的索引卡，請兩個人不看原始對話各找一種服務。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "寫一頁更新與查核規格，列費用有改、日程有改及舊頁仍有讀者等三種情況。每種找得到權責人。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交館舍內容存量及改版決策備忘，讀者能區分已核入口、待館務及後續觀察。"
+          }
+        ]
+      },
+      {
+        "id": "portfolio-2",
+        "title": "作家與內容創作者",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "整理公開問答和自造票務事實的來源表，一句費用話能回到場次、適用條件與可用文字。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "寫一篇自造親子活動介紹與短問答，請同學圈出兩種費用及要去哪看公告。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "交同一稿件的修訂差異及編輯往來紀錄，附使用範圍、署名與可否放作品集的約定摘要。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "完成五題館務問答的小作品集，附每題的必核資訊、兩個稿版和公開來源，責編能回查事實。"
+          }
+        ]
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "有寫作作品就能轉搜尋行銷嗎？",
+      "answer": "可以當起點，還應展示如何把一組問題配到不同頁面、訂優先及做觀察。搜尋企劃改走作者職要拿出可讀的原創文章、查證和修改紀錄。雇主會看科系、編輯或市場經驗，實際門檻應回當案。"
+    },
+    {
+      "id": "faq-2",
+      "question": "把搜尋企畫聘書和寫作委約攤開，怎麼比全年報酬？",
+      "answer": "用聘書的保證月數與固定月薪算搜尋職年額，績效分開；寫作先拆稿酬、採訪、加改與授權。若能決定內容優先或負責外稿成果，問是否會影響聘級或每稿基數。只摘要、反覆免費改稿又沒有署名或來源核對，先按支援工作估。同城同級把可保證收入扣素材及交通，再除實際查證、改稿與等待時數。"
+    },
+    {
+      "id": "faq-3",
+      "question": "往上走會變成哪種管理責任？",
+      "answer": "搜尋職可管理跨內容預算和自然搜尋策略，作者可做專欄、編輯統籌或管理外稿。待遇應查所負責人員、題材、決策及交接權限，不可只拿升等頭銜判斷。"
+    },
+    {
+      "id": "faq-4",
+      "question": "什麼案容易陷在低額高改稿？",
+      "answer": "只用單價卻要求採訪、跨平台授權或無限改稿。只用點擊壓策略卻無網站改動和核驗權。請對方把實際交稿、審核輪次、成效責任寫清楚。"
+    },
+    {
+      "id": "faq-5",
+      "question": "拿兩個同城機會要怎麼比？",
+      "answer": "以同縣市、職等、內容數和週期做欄位，取保障年額及實際時數另加通勤或採訪。接案再扣案間空檔、交通素材費和未付修稿，請對方用一筆近期同類委託說明延誤如何結算。"
+    },
+    {
+      "id": "faq-6",
+      "question": "2026 年 AI 寫的問答可以直接交稿嗎？",
+      "answer": "AI 可整理詢問分類、擬標題或修訂方向。作者要驗費用和來源、核文字及授權，搜尋端驗入口，到機構核完才可外發。Google 對一般搜尋及 AI 功能都無收錄或引用保證。"
+    }
+  ],
+  "tools": {
+    "title": "選下一個職涯探索工具",
+    "summary": "試著為兩種讀者畫入口，也寫兩句不讓人誤解的費用說明。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "興趣｜60 題",
+        "meta": "興趣｜60 題",
+        "tone": "neutral",
+        "title": "何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "purposeHint": "想找到有興趣的活動",
+        "description": "先找想投時間的工作活動，縮窄方向。",
+        "ctaLabel": "查看工作興趣"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式｜94 題",
+        "meta": "工作方式｜94 題",
+        "tone": "accent",
+        "title": "職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "purposeHint": "在意環境與工時",
+        "description": "將工作方式和實際職缺條件並排。",
+        "ctaLabel": "對照工作方式"
+      },
+      {
+        "id": "compare",
+        "badge": "任選兩職業",
+        "meta": "任選兩職業",
+        "tone": "roleA",
+        "title": "職業對照工具",
+        "href": "/zh-TW/career/compare",
+        "purposeHint": "搜尋時看見另一種職務",
+        "description": "另選兩個職業查各自的工作產出。",
+        "ctaLabel": "另選兩職業"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談及作品",
+        "meta": "面談及作品",
+        "tone": "roleB",
+        "title": "職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet",
+        "purposeHint": "要帶問題去找雇主",
+        "description": "留下面談要問的技能、職缺和查證動作。",
+        "ctaLabel": "填職業探索工作表"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業的完整介紹",
+    "profileLinks": [
+      {
+        "label": "搜尋行銷與 SEO 策略人員",
+        "href": "/zh-TW/career/jobs/search-marketing-strategists"
+      },
+      {
+        "label": "作家與內容創作者",
+        "href": "/zh-TW/career/jobs/writers-and-authors"
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "臺灣薪資調查正式原件",
+      "links": [
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式全文",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30",
+          "note": "詳細表 3 位於印刷頁 6–11，薪資口徑及行業分欄可回讀同一正式報告。"
+        },
+        {
+          "label": "勞動部｜表 15 廣告業及市場研究業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435015.ods",
+          "note": "廣告及行銷專業人員（含企劃），表 3 原表列 71（74,743 人），表 15 原表列 46／試算表資料列 44（5,389 人）。工時與職業範圍以正式調查說明為準。"
+        },
+        {
+          "label": "勞動部｜表 12 出版業子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435012.ods",
+          "note": "編輯、作家及有關撰稿人員，表 3 原表列 78（6,478 人），表 12 原表列 33／試算表資料列 31（5,246 人）。工時與職業範圍以正式調查說明為準。"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "工作內容與制度原件",
+      "links": [
+        {
+          "label": "國立臺灣史前文化博物館南科考古館｜常見問題",
+          "href": "https://stsp.nmp.gov.tw/qa",
+          "note": "公開問答可區辨一般入館和導覽相關服務。與演練的合成館務資料不同。"
+        },
+        {
+          "label": "Google 搜尋中心｜以使用者為優先的內容",
+          "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=zh-tw",
+          "note": "內容應可協助讀者完成目的並提供清楚的來源與事實。"
+        },
+        {
+          "label": "勞發署 iCAP｜SEO 網站優化工程人員",
+          "href": "https://icap.wda.gov.tw/ap/resources_datum_list_detail.php?I=IDC3512-001v2",
+          "note": "臺灣職能參照，策略職與執行職的實際範圍依雇主。"
+        },
+        {
+          "label": "Google 搜尋中心｜AI 功能",
+          "href": "https://developers.google.com/search/docs/appearance/ai-features?hl=zh-tw",
+          "note": "依一般搜尋基礎，符合條件仍不保證檢索、收錄、呈現或引用。"
+        },
+        {
+          "label": "公視｜節目製播準則",
+          "href": "https://info-material.pts.org.tw/rule/PO001_5.0_a.pdf#page=27",
+          "note": "公開機構之編製及查證責任範例，適用範圍依各工作或契約。"
+        },
+        {
+          "label": "全國法規資料庫｜著作權法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017",
+          "note": "第 10-1、11、12、16、17、37 條。表達、受僱、出資聘請、署名及授權分開驗。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,574 @@
+{
+  "pairId": "wind-energy-development-managers-vs-wind-energy-engineers",
+  "locale": "en",
+  "title": "Wind Development Manager vs. Wind Energy Engineer: Coordinate the Project or Analyze the Design?",
+  "shortTitle": "Wind Development Manager vs. Wind Energy Engineer",
+  "description": "Compare wind project development, engineering, U.S. wage context, state authority and working conditions.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A wind project can have a proposed layout while land access and other development questions remain unresolved. A development manager coordinates the schedule, agreements and approvals; a wind energy engineer examines technical assumptions, layouts and design interfaces. Duties can overlap, but a project manager's title does not confer engineering signoff authority.",
+    "roleA": {
+      "badgeTitle": "Wind energy development manager",
+      "riasecLabel": "Holland ECI",
+      "aliases": "Wind development manager; renewable project development manager",
+      "keywords": "Land agreements, permits, interconnection, budget, project milestones"
+    },
+    "roleB": {
+      "badgeTitle": "Wind energy engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Wind energy engineer; wind project engineer",
+      "keywords": "Turbine layout, design assumptions, technical review, infrastructure interfaces"
+    },
+    "interviewBoundaryTitle": "Find the responsibility behind the title",
+    "interviewBoundaryQuestions": [
+      "Which land, permitting, schedule or technical design deliverables belong to this position?",
+      "Who makes project decisions and who has responsibility for engineering review or required signoff?"
+    ],
+    "riasecBoundaryNote": "These labels describe occupational interests, not an individual's competence, eligibility for licensure or likelihood of success."
+  },
+  "topology": {
+    "title": "One wind project, two connected contributions",
+    "summary": "Development coordination and engineering review exchange information throughout a project. The actual employer and project determine who owns each decision.",
+    "ariaLabel": "Three development steps and three engineering steps connected by shared project information",
+    "leftZoneTitle": "Development coordination",
+    "leftSteps": [
+      {
+        "title": "Frame the opportunity",
+        "detail": "Organize site information, the proposed project scope and the decisions needed to advance it."
+      },
+      {
+        "title": "Track dependencies",
+        "detail": "Maintain the project schedule and identify land agreements, permits, interconnection and budget questions that need responsible owners."
+      },
+      {
+        "title": "Prepare a decision record",
+        "detail": "Bring the status of technical inputs and unresolved commercial or regulatory dependencies to the people authorized to decide."
+      }
+    ],
+    "centerZoneTitle": "Shared project record",
+    "upperBridge": {
+      "title": "Information passed",
+      "line1": "Site constraints, schedule and design assumptions",
+      "line2": "An estimated impact is not a completed agreement"
+    },
+    "lowerBridge": {
+      "title": "Questions returned",
+      "line1": "Technical review needs, dependencies and responsible parties",
+      "line2": "Approval remains with the relevant authority"
+    },
+    "rightZoneTitle": "Engineering review",
+    "rightSteps": [
+      {
+        "title": "Define the technical question",
+        "detail": "Identify the design scope, available site information and assumptions behind a proposed layout."
+      },
+      {
+        "title": "Evaluate interfaces",
+        "detail": "Document how the layout, access and other infrastructure depend on design inputs and reviews by the relevant disciplines."
+      },
+      {
+        "title": "Record the review",
+        "detail": "Prepare an analysis or design record within the assignment, marking missing inputs and the responsible reviewer instead of declaring an unsupported approval."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the titles",
+    "summary": "Both roles can influence the same project. Their center of responsibility and authority depend on the actual assignment.",
+    "roleAColumn": "Development manager",
+    "roleBColumn": "Wind energy engineer",
+    "expandButtonLabel": "Show 4 more rows: entry, tradeoffs, pay and handoff",
+    "collapseButtonLabel": "Hide 4 rows: entry, tradeoffs, pay and handoff",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "A decision-ready development plan connecting milestones, land agreements, permits, budget and project risks.",
+        "roleB": "A technical analysis, layout or design record that identifies assumptions, interfaces and review needs.",
+        "defaultVisible": true
+      },
+      {
+        "id": "projects",
+        "dimension": "Where the work meets",
+        "roleA": "Coordinates site control, permitting and interconnection with land, engineering, legal and other teams.",
+        "roleB": "Examines the proposed turbine layout and infrastructure options and communicates technical constraints to other disciplines.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and working materials",
+        "roleA": "Project schedules, milestone trackers, budgets and agreement records help organize dependencies and decisions. O*NET includes Microsoft Project and GIS among reported software examples; the employer determines which are used.",
+        "roleB": "Site plans, design assumptions, impact tables and technical review records help make an analysis traceable; software depends on the employer and assignment. O*NET lists AutoCAD, GIS and MATLAB among examples; use varies with the assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Decision and signoff",
+        "roleA": "Coordinates decisions and approvals within the employer's assigned authority; a management title alone does not authorize engineering signoff.",
+        "roleB": "Prepares or reviews technical work within assigned authority. State law, discipline and document type determine whether licensed responsible charge or sealing applies.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and transition",
+        "roleA": "A route can include project coordination, finance, engineering or related experience. The Xcel manager I example asks for five years of relevant work experience.",
+        "roleB": "Engineering preparation and documented technical experience matter; compare each employer's education and experience requirements and the relevant state's licensing rules.",
+        "defaultVisible": false
+      },
+      {
+        "id": "tradeoffs",
+        "dimension": "Work and tradeoffs",
+        "roleA": "An unresolved land agreement, permit or interconnection dependency can complicate a schedule even when another workstream has progressed. Coordination and repeated revisions can be demanding. Xcel describes a hybrid company work model, with location expectations varying by role and team; ask about the specific job’s office and site travel requirements.",
+        "roleB": "Design assumptions and interfaces can change as project information develops, requiring careful review and revision. Engineering study can also mean tuition costs and time before full-time earnings. The cited TKDA position is hybrid in Downers Grove and includes limited overnight travel for site consultations and meetings; another engineering job may have different arrangements.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "Pay context",
+        "roleA": "The 2025 national annual median of $141,900 refers to a broad management employee group, not wind development managers alone.",
+        "roleB": "The $122,930 national annual median refers to a broad engineering employee group, not wind energy engineers alone.",
+        "defaultVisible": false
+      },
+      {
+        "id": "handoff",
+        "dimension": "When a dependency is unresolved",
+        "roleA": "Record the dependency, its potential effect on the milestone and the person responsible for checking its status; do not invent an agreement outcome.",
+        "roleB": "Identify the design assumption or missing input and route the technical question to the responsible reviewer; a table of estimates does not establish design approval.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and engineering authority",
+    "summary": "National employee estimates, individual job postings and state rules answer different questions.",
+    "salaryHeading": "Read the wage ranges in context",
+    "salaryBody": "In May 2025, the national employee wage distribution used for wind development managers had annual 10th, 25th, 50th, 75th and 90th percentiles in U.S. dollars of $74,300, $102,880, $141,900, $186,300 and $238,270. The corresponding distribution used for wind energy engineers was $66,810, $90,970, $122,930, $158,090 and $189,950. The ranges overlap: the engineering group's 75th percentile exceeds the management group's 25th percentile. Both are broader occupational groups, not wind-specific distributions, and percentiles are not experience grades. OEWS covers employees, excludes self-employment income, overtime pay and employer benefit costs, but includes certain commissions and production bonuses.\n\nAn offer may combine base salary, incentive pay and benefits. Xcel lists $84,900–$120,567 per year for Renewable Project Development Manager I and $97,600–$138,600 per year for level II; its portfolio includes wind, solar and storage. TKDA lists $105,818–$135,585 per year in base pay for a senior civil site-design role in Downers Grove, Illinois, with 10–15 years of related experience; renewable site experience is preferred and the role also covers other projects. These are distinct employer examples, not a controlled comparison or evidence of a current vacancy.\n\nFor offers in the same market at comparable responsibility levels, put guaranteed base pay on a common expected-hours basis, then compare paid leave, benefits and the written conditions for any bonus. Include net tuition after grants, borrowing and interest, paid study or training time, and earnings forgone while preparing for each role. A five-year cash-flow comparison should use the person's actual costs and credible offers; neither the national percentiles nor these different-level postings establish which route will leave an individual ahead.",
+    "certs": [
+      {
+        "name": "U.S. engineering licensure pathway",
+        "officialScope": "NCEES describes a commonly accepted pathway involving engineering education, progressive qualifying experience and FE and PE examinations. Jurisdictional boards set their own rules and may provide other routes.",
+        "workplaceBoundary": "An entry engineering role and authority to seal professional engineering work are different stages; the activity and jurisdiction matter.",
+        "verificationTips": "Check the state or territory board for its accepted education, experience, examinations and exemptions.",
+        "officialLinks": [
+          {
+            "label": "NCEES engineering licensure",
+            "href": "https://ncees.org/licensure/"
+          }
+        ]
+      },
+      {
+        "name": "California civil engineering documents",
+        "officialScope": "California's Professional Engineers Act section 6735 addresses civil engineering plans, calculations, specifications and reports prepared by or under a licensed civil engineer's responsible charge, with signing and sealing requirements for specified documents.",
+        "workplaceBoundary": "The rule concerns the covered civil engineering work and documents; it does not establish that every wind energy job requires a professional engineer license. Section 6735.1 states that signing the specified documents does not by itself impose construction supervision.",
+        "verificationTips": "Identify the discipline, document, project and responsible licensee before drawing a conclusion about signoff.",
+        "officialLinks": [
+          {
+            "label": "California Professional Engineers Act, sections 6735 and 6735.1",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act_unannotated.pdf#page=12"
+          }
+        ]
+      },
+      {
+        "name": "Texas engineering responsibility",
+        "officialScope": "Texas engineering rules address sealing and attribution when more than one license holder is responsible for portions of engineering work.",
+        "workplaceBoundary": "A project coordination title does not by itself confer authority to seal another person's engineering work. The actual work, project and any statutory exceptions matter.",
+        "verificationTips": "Check the current Texas rules and the specific portions assigned to each responsible engineer.",
+        "officialLinks": [
+          {
+            "label": "Texas engineering rules, section 137.33",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf#page=85"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for comparing roles",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay basis",
+        "question": "What are the guaranteed base pay, expected hours, incentive terms and benefits?"
+      },
+      {
+        "label": "Deliverables",
+        "question": "Which project milestones, agreements, technical analyses or design records will this role own?"
+      },
+      {
+        "label": "Preparation",
+        "question": "What education and experience are required, and does the employer pay for relevant training?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who is responsible for technical review and any required professional signoff for this project?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: one impact table, two handoffs",
+    "summary": "Choose one track and use the public environmental assessment at your desk. The handoff and reviewers are simulated.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public project document: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "What the table reports: ",
+    "factSummarySegments": [
+      {
+        "text": "WAPA's May 2025 Philip Wind Energy Center Final Environmental Assessment, Table 2-1, printed page 2-2 and PDF page 18, summarizes maximum potential project impacts. It is an estimate for a proposed project, not a report of what was built."
+      },
+      {
+        "text": "The table assumes no more than 90 turbines at 91 potential sites. Access roads are listed at no more than 44 miles, with 124 acres of temporary construction and decommissioning footprint and 84 acres of permanent operations and maintenance footprint."
+      },
+      {
+        "text": "The project total is 1,247 temporary acres and 117 permanent acres. The table notes rounding and overlapping infrastructure; do not add its rows as independent areas. It does not establish completed agreements, permit status or technical approval."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "Philip Wind Final Environmental Assessment, Table 2-1",
+        "href": "https://www.energy.gov/sites/default/files/2025-05/final-ea-2094-philip-wind-farm-2025-05.pdf#page=18",
+        "note": "May 2025 assessment; the figures are maximum potential impacts and assumptions."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: development coordination",
+      "instruction": "Prepare a short milestone handoff using the access-road assumptions. Name two land or approval dependencies to verify, and distinguish those questions from facts in the table."
+    },
+    "taskB": {
+      "title": "Track B: engineering record",
+      "instruction": "Prepare a short technical note distinguishing the two access-road footprint periods. Identify two design inputs or interfaces for the responsible reviewer to check; do not claim the table approves a layout."
+    },
+    "rubricTitle": "Check your selected track",
+    "rubricHeading": "Two common checks and two track checks",
+    "rubricPassRule": "Choose one track and meet both common checks plus both checks for that track.",
+    "rubricItems": [
+      "Common: identify Table 2-1 as a May 2025 maximum-potential estimate, not a record of construction.",
+      "Common: preserve the overlap and rounding limitation; leave agreement, permit and technical approval status unknown.",
+      "Track A: report the access-road assumption of no more than 44 miles and distinguish temporary from permanent footprint.",
+      "Track A: identify land agreement and permit status as questions for their responsible owners, without asserting either outcome.",
+      "Track B: report 124 temporary acres and 84 permanent acres with their respective periods.",
+      "Track B: identify two inputs or interfaces for the responsible technical reviewer and avoid claiming design approval."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "For the milestone owner: WAPA's May 2025 Table 2-1 estimates maximum potential impacts for access roads of no more than 44 miles: 124 temporary acres during construction and decommissioning and 84 permanent acres during operations and maintenance. Please confirm land agreement status with the responsible land team and permit status with the responsible permitting team before treating either dependency as closed. The table is not a construction record and does not establish either status or technical approval. Its overlap and rounding note means the rows must not be added as independent areas.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "For the responsible technical reviewer: WAPA's May 2025 Table 2-1 estimates a maximum potential access-road footprint of 124 acres for construction and decommissioning and 84 acres for operations and maintenance, based on no more than 44 miles. Please check the final road layout and its interface with other infrastructure against the project design inputs. The table is not a record of construction or design approval; it also does not establish agreement or permit status. Preserve its overlap and rounding caveat rather than adding rows as independent areas."
+  },
+  "incident": {
+    "title": "An impact estimate reaches a project handoff",
+    "summary": "The published Philip Wind assessment provides the estimates below. The assignment, roles and handoff are simulated for this paper exercise.",
+    "triggerLabel": "Public project record: ",
+    "triggerBody": "WAPA's May 2025 Final Environmental Assessment, Table 2-1, lists no more than 44 miles of access roads, with 124 acres of temporary construction and decommissioning footprint and 84 acres of permanent operations and maintenance footprint.",
+    "triggerCaveat": "These are maximum potential impact estimates for a proposed project, not completed construction. The table does not establish agreement status, permit status or technical approval.",
+    "rows": [
+      {
+        "stage": "Identify development dependencies",
+        "roleLabel": "Development manager",
+        "tone": "roleA",
+        "verifiedFacts": "The assessment lists the access-road assumptions and distinguishes temporary and permanent footprint.",
+        "openGaps": "The table does not say whether the relevant land agreements or permits are complete.",
+        "actionAndApproval": "In the simulated handoff, record those two status questions for the responsible land and permitting parties; do not mark either one approved."
+      },
+      {
+        "stage": "Document the technical inputs",
+        "roleLabel": "Wind energy engineer",
+        "tone": "roleB",
+        "verifiedFacts": "The table associates 124 temporary acres and 84 permanent acres with the access-road assumptions.",
+        "openGaps": "The table does not establish the final layout, responsible technical reviewer or design approval.",
+        "actionAndApproval": "In the simulated note, identify the road layout and its infrastructure interfaces as inputs for the responsible technical reviewer to check."
+      },
+      {
+        "stage": "Return the shared record",
+        "roleLabel": "Shared handoff",
+        "tone": "roleA",
+        "verifiedFacts": "The project total is an estimated 1,247 temporary acres and 117 permanent acres; the table notes rounding and overlapping infrastructure.",
+        "openGaps": "Actual project decisions, authorized reviewers and completed agreements remain unknown.",
+        "actionAndApproval": "Keep the estimates and open questions together. Do not add the rows as independent areas or treat the record as an approval."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Paper handoff complete",
+    "recoveryAcceptanceCriteria": "The handoff identifies Table 2-1 as a maximum-potential estimate, preserves the temporary and permanent access-road figures and the overlap caveat, and leaves agreement, permit and technical approval status open.",
+    "defenseLayerNote": "The assessment supports the stated estimates and assumptions. It does not establish the outcome of the simulated handoff."
+  },
+  "checklist": {
+    "title": "Compare the work and conditions separately",
+    "summary": "Use these prompts to prepare questions; they are not a score, qualification test or hiring recommendation.",
+    "skillsHeading": "Work to explore",
+    "skillsOptions": [
+      {
+        "id": "development-dependencies",
+        "track": "roleA",
+        "label": "Connect project dependencies",
+        "summary": "You want to organize land, permit, interconnection and schedule questions into a decision record.",
+        "interviewQuestions": [
+          "Which development milestones and dependencies would this position coordinate?"
+        ]
+      },
+      {
+        "id": "development-handoff",
+        "track": "roleA",
+        "label": "Prepare a milestone handoff",
+        "summary": "You want to explain what is known, what remains open and who owns each next decision.",
+        "interviewQuestions": [
+          "Who supplies and approves land, permitting and technical status for a project review?"
+        ]
+      },
+      {
+        "id": "engineering-assumptions",
+        "track": "roleB",
+        "label": "Examine design assumptions",
+        "summary": "You want to trace the site information and assumptions behind an engineering analysis.",
+        "interviewQuestions": [
+          "Which design inputs and technical questions would this position analyze?"
+        ]
+      },
+      {
+        "id": "engineering-review",
+        "track": "roleB",
+        "label": "Document technical review",
+        "summary": "You want to record an analysis, its limits and the interfaces that need another discipline's review.",
+        "interviewQuestions": [
+          "Who reviews the work and who has authority to sign the relevant documents?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to consider separately",
+    "conditionsOptions": [
+      {
+        "id": "deadlines",
+        "label": "Deadlines and revisions",
+        "summary": "Changing project information can affect schedules, assumptions and review cycles.",
+        "interviewQuestions": [
+          "How does the team handle an unresolved dependency or a change in design assumptions?"
+        ]
+      },
+      {
+        "id": "work-scope",
+        "label": "Assignment and location",
+        "summary": "Hybrid office arrangements and site travel vary by employer and assignment; the cited engineering posting includes limited overnight travel.",
+        "interviewQuestions": [
+          "What proportion of the work is coordination or analysis, and how often are office attendance, site visits and overnight travel expected?"
+        ]
+      },
+      {
+        "id": "education-cost",
+        "label": "Education and training costs",
+        "summary": "Compare net tuition, borrowing, paid training and earnings over the same period.",
+        "interviewQuestions": [
+          "Which training or credential costs are paid by the employer?"
+        ]
+      },
+      {
+        "id": "review-authority",
+        "label": "Review and authority",
+        "summary": "Preparing, reviewing and approving a document can belong to different people.",
+        "interviewQuestions": [
+          "Who supervises the work and which duties require a license or specific approval?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would a successful first assignment produce, and who reviews it?",
+      "Which decisions belong to this role and which belong to another project authority?"
+    ],
+    "crossTrackNote": "Interest in development coordination does not rule out engineering study, and an engineering background can contribute to development. Compare actual duties and authority.",
+    "offlinePrintHint": "Save or print these questions and record the employer's answers beside the job description."
+  },
+  "tools": {
+    "title": "Choose the next tool for your question",
+    "summary": "Choose the entry that fits your decision. You do not need to complete two assessments in sequence.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Holland 60",
+        "tone": "neutral",
+        "title": "Start with work interests",
+        "description": "Explore the kinds of activities you may want to learn more about.",
+        "purposeHint": "Useful when you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "Career 94",
+        "tone": "accent",
+        "title": "Consider work-style conditions",
+        "description": "Explore work preferences and conditions alongside the actual requirements of a role.",
+        "purposeHint": "Useful when the working environment is your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Put another pair of occupations side by side to clarify their different outputs and responsibilities.",
+        "purposeHint": "Useful when you already have two alternatives.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Interest worksheet",
+        "tone": "roleB",
+        "title": "Record your next questions",
+        "description": "Turn what you learned into a short list of questions and actions.",
+        "purposeHint": "Useful before an interview or further research.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Wind Energy Development Managers",
+        "href": "/en/career/jobs/wind-energy-development-managers"
+      },
+      {
+        "label": "Wind Energy Engineers",
+        "href": "/en/career/jobs/wind-energy-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between these roles?",
+      "answer": "A wind development manager coordinates project dependencies such as land agreements, permits, interconnection, budget and schedule. A wind energy engineer contributes technical analysis, layouts or design documentation. Employers can combine duties; the actual assignment determines who prepares, reviews and approves each output."
+    },
+    {
+      "id": "pay-structure",
+      "question": "Which role pays more, and how should I compare offers?",
+      "answer": "The May 2025 national annual median used for wind development managers was $141,900 for the broader management residual group; the $122,930 annual figure used for wind energy engineers was for the broader engineering residual group. Neither is a wind-specific distribution or a job grade. Compare guaranteed base pay, bonus conditions and benefits separately. Ask how the employer sets level and pay for project scope, experience and review responsibility. If a role only transfers information without context, feedback or a path to greater responsibility, ask what learning and advancement it actually offers. For a fair offer comparison, use the same labor market and comparable responsibility level, convert guaranteed pay to the same expected annual paid hours, then list benefits, expenses and conditional pay separately."
+    },
+    {
+      "id": "offer-comparison",
+      "question": "How do education costs change an offer comparison?",
+      "answer": "Compare both routes over the same period, including net tuition and fees after grants, borrowing and interest, paid training and earnings forgone during study. For arithmetic only, $50 per hour for 2,000 paid hours is $100,000 before bonuses and benefits; at 1,800 paid hours it is $90,000. These are examples, not typical schedules or offers."
+    },
+    {
+      "id": "advancement",
+      "question": "What can affect the level of a development or engineering position?",
+      "answer": "Employers can distinguish levels by experience, project scope, technical complexity and assigned review or coordination responsibility. The Xcel development manager example lists different experience requirements for levels I and II. Ask for the written classification, promotion criteria and decision authority; a title alone does not guarantee a particular grade or raise."
+    },
+    {
+      "id": "learning",
+      "question": "How can I assess whether a role offers useful learning?",
+      "answer": "Ask whether you will understand how project assumptions are formed, receive feedback on your documentation and see how unresolved dependencies reach a decision maker. A job limited to repeatedly copying information without context or review may provide less exposure to those skills. The value of a particular position depends on its duties, supervision and your goals."
+    },
+    {
+      "id": "licensing",
+      "question": "Does every wind energy engineer need a professional engineer license?",
+      "answer": "No single rule for every wind position follows from the title. California section 6735 addresses specified civil engineering documents and licensed responsible charge, including signing and sealing requirements for particular documents. Texas rules address responsibility and sealing for engineering work, including work shared by license holders. Check the actual discipline, activity, project and applicable state rules."
+    },
+    {
+      "id": "ai",
+      "question": "How can AI assist this work in 2026, and where is the boundary?",
+      "answer": "Microsoft describes Copilot in Excel as a tool that can summarize workbook data or generate formulas. If an employer permits its use with suitable non-sensitive information, a worker could draft a table of project assumptions or operating-report fields; a person must check every source, unit, date and output. A generated summary cannot approve a permit, establish a turbine condition or replace the authorized reviewer. This possible workflow does not establish an adoption rate."
+    },
+    {
+      "id": "transition",
+      "question": "Can someone move between development and engineering?",
+      "answer": "Experience coordinating site information and project decisions can be relevant to engineering teams, while technical experience can help someone understand development dependencies. Moving into a particular engineering role still requires its stated education and experience, and any applicable professional authority. Compare the target position, training costs and supervision rather than assuming the titles are interchangeable."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation-and-wages",
+      "title": "Occupation profiles and national wage data",
+      "links": [
+        {
+          "label": "O*NET: Wind Energy Development Managers",
+          "href": "https://www.onetonline.org/link/summary/11-9199.10",
+          "note": "Occupational tasks and context; the fixed career identity remains distinct from the broader wage group."
+        },
+        {
+          "label": "O*NET: Wind Energy Engineers",
+          "href": "https://www.onetonline.org/link/summary/17-2199.10",
+          "note": "Occupational tasks and context; actual duties depend on the job."
+        },
+        {
+          "label": "O*NET: Development managers national wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.10",
+          "note": "May 2025 BLS employee wage percentiles for the broader Managers, All Other group, not a wind-specific distribution."
+        },
+        {
+          "label": "O*NET: Wind energy engineers national wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.10",
+          "note": "May 2025 BLS employee wage percentiles for the broader Engineers, All Other group, not a wind-specific distribution."
+        },
+        {
+          "label": "BLS: May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Defines the employee and wage coverage, including exclusions and included incentive pay."
+        }
+      ]
+    },
+    {
+      "id": "project-and-state-rules",
+      "title": "Public project record and engineering boundaries",
+      "links": [
+        {
+          "label": "WAPA: Philip Wind Final Environmental Assessment",
+          "href": "https://www.energy.gov/sites/default/files/2025-05/final-ea-2094-philip-wind-farm-2025-05.pdf#page=18",
+          "note": "May 2025, Table 2-1, printed page 2-2: maximum potential impacts and assumptions, not completed construction."
+        },
+        {
+          "label": "California Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act_unannotated.pdf#page=12",
+          "note": "2026 edition, sections 6735 and 6735.1: specified civil engineering documents, responsible charge, signing and sealing, and construction supervision."
+        },
+        {
+          "label": "Texas engineering and land surveying acts and rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf#page=85",
+          "note": "2026 edition, section 137.33: sealing and attribution of engineering work, including portions handled by multiple license holders."
+        },
+        {
+          "label": "Texas engineering board: enforcement FAQs",
+          "href": "https://pels.texas.gov/enforce_faqs.htm",
+          "note": "Explains responsibility associated with signing engineering work and direct supervision."
+        },
+        {
+          "label": "NCEES: Engineering licensure",
+          "href": "https://ncees.org/licensure/",
+          "note": "National education, experience and examination overview; jurisdiction rules vary."
+        }
+      ]
+    },
+    {
+      "id": "employers",
+      "title": "Public employer examples",
+      "links": [
+        {
+          "label": "Xcel Energy: Renewable Project Development Manager I, II or III",
+          "href": "https://jobs.xcelenergy.com/renewable-project-development-manager-i-ii-or-iii/job/1AFF23A1F598923B65AF1B84B3EA6C59",
+          "note": "Public salary ranges and requirements for a role covering wind, solar and storage; hiring status can change."
+        },
+        {
+          "label": "TKDA: Senior Professional Engineer, Civil — Site Design",
+          "href": "https://jobs.lever.co/tkda/fc72094d-487c-4569-a15b-36ca4ebf6bed",
+          "note": "Downers Grove base-pay range for a mixed civil site-design role; renewable projects are among its possible assignments, not its exclusive scope."
+        }
+      ]
+    },
+    {
+      "id": "software-workflow",
+      "title": "Software workflow reference",
+      "links": [
+        {
+          "label": "Microsoft: Get started with Copilot in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/get-started-with-copilot-in-excel",
+          "note": "Vendor description of workbook summaries and formulas; employer approval and availability vary."
+        }
+      ]
+    }
+  ]
+}

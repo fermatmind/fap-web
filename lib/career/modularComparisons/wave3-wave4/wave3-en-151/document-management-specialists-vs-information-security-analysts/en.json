@@ -1,0 +1,622 @@
+{
+  "pairId": "document-management-specialists-vs-information-security-analysts",
+  "locale": "en",
+  "title": "Document Management Specialists vs. Information Security Analysts: Who Owns the Grant Record and Who Reviews the Access?",
+  "shortTitle": "Document Management Specialists vs. Information Security Analysts",
+  "description": "Compare document management specialists and information security analysts in the United States, including daily decisions, wages, entry routes and a short paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A county grant closes on Friday. The grant office has two versions of its final acceptance letter, and the security queue shows a late access event against the closeout folder. A document management specialist determines which copy belongs in the official grant file and which metadata will make it traceable later. An information security analyst evaluates what the access event supports and whether it reaches the escalation threshold. Both read versions and timestamps. The records lane protects continuing evidence of the grant decision. The analyst lane explains who had authority for the activity and which facts still need confirmation. Choose based on the questions you want to carry after the project team leaves.",
+    "roleA": {
+      "badgeTitle": "Document Management Specialists",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Document Control Manager, Records and Information Management Specialist",
+      "keywords": "Document control, version history, metadata, retention schedules, migration"
+    },
+    "roleB": {
+      "badgeTitle": "Information Security Analysts",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Information Security Officer, IT Security Analyst",
+      "keywords": "Event triage, evidence timeline, incident analysis, risk assessment"
+    },
+    "interviewBoundaryTitle": "Two questions that expose the real assignment",
+    "interviewBoundaryQuestions": [
+      "Which records series and signoff govern the official grant file, and who resolves an omitted approval?",
+      "Which evidence determines whether a case stays with the queue or goes to the incident lead for a decision?"
+    ],
+    "riasecBoundaryNote": "The badges rank the first three activity interests in FermatMind’s occupational RIASEC vector. The separate occupational short codes are CI and CI, respectively. Holland describes interests in activities. Aptitude, credentials and hiring decisions each need their own evidence."
+  },
+  "topology": {
+    "title": "How the work moves between teams",
+    "summary": "Start with a grant closeout package. Follow the evidence each team receives, what it checks and what it can hand over. Someone who likes the inputs to both jobs can use the final sign-off question to identify which responsibility they want.",
+    "ariaLabel": "Three work stages for each occupation and two directions of handoff",
+    "leftZoneTitle": "Document specialist",
+    "leftSteps": [
+      {
+        "title": "Map the record series",
+        "detail": "Identify the official acceptance, supporting decisions and convenience copies. Look up the retention schedule governing the organization and the business trigger that anchors its records."
+      },
+      {
+        "title": "Reconcile version and provenance",
+        "detail": "Use SharePoint version history, the closeout register and Microsoft Purview metadata as evidence inputs. A field is useful only if it refers to the correct record and approval."
+      },
+      {
+        "title": "Prepare the official evidence list",
+        "detail": "Give the records owner the candidate file list and unresolved items. The authorized records coordinator documents the owner’s classification decision."
+      }
+    ],
+    "centerZoneTitle": "Shared case",
+    "upperBridge": {
+      "title": "Record provenance",
+      "line1": "Approved version and record copy",
+      "line2": "Analyst receives the evidence identifier and owner"
+    },
+    "lowerBridge": {
+      "title": "Case assessment",
+      "line1": "Event scope, authorization and open questions",
+      "line2": "Records owner receives the evidence classification needs"
+    },
+    "rightZoneTitle": "Security analyst",
+    "rightSteps": [
+      {
+        "title": "Build the access chronology",
+        "detail": "Read the case record or Microsoft Sentinel summary for the event’s timestamp and scope. Connect the event to the supporting business approval without assuming the event status."
+      },
+      {
+        "title": "Compare evidence with criteria",
+        "detail": "Use the organization’s local case policy, informed by the NIST Cybersecurity Framework. Separate the recorded action, the result and the missing contextual facts."
+      },
+      {
+        "title": "Route the decision",
+        "detail": "Deliver a concise statement of established scope and uncertainty to the incident lead. Give the records owner the identifiers needed to preserve the case context."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would take home",
+    "summary": "Compare the two roles by output, assessment and the work environment you would have to accept. An employer can put related tasks in one job description, so the specific duty matters more than the title alone.",
+    "roleAColumn": "Document Management Specialists",
+    "roleBColumn": "Information Security Analysts",
+    "expandButtonLabel": "Show 3 more rows: Entry route, Quality checks, and Review authority",
+    "collapseButtonLabel": "Hide entry route, quality checks, and review authority",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core deliverable",
+        "roleA": "A controlled register that shows which document is current, which copy is the record of an action and what metadata connects it to the decision. Approval to issue the document belongs to the named process owner.",
+        "roleB": "An evidence-backed assessment that tells the incident lead what happened, what remains open and what criterion would justify escalation. Risk-oriented assignments may instead produce a risk entry and a documented control gap.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "SharePoint version history, metadata columns, a release register and a retention schedule. Microsoft Purview can represent records and retention labels. A label or filename is only one piece of evidence when copies have moved between repositories.",
+        "roleB": "A SIEM such as Microsoft Sentinel, a case timeline, an authorization record and the incident register. The NIST Cybersecurity Framework separates adverse event analysis from incident declaration. A summary is useful when you can link its claims back to source observations.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Work environment and costs",
+        "roleA": "The strain may come from chasing a missing approval across departments while a job site, grant office or quality team waits. Classification cleanup can also involve long, interrupted stretches of comparing nearly identical files. Ask who arbitrates disagreements and who fields requests from the affected users.",
+        "roleB": "An active case can interrupt a planned risk review. BLS notes that some analysts are on call outside normal hours. Ask who takes weekend handoffs, which cases can wait and whether the work includes protected time for reviewing uncertain evidence.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and project cycles",
+        "roleA": "Look at agency records programs, capital-project document control and enterprise quality or information governance. A construction deliverable register and a public-records series map are different work products. A migration can temporarily emphasize reconciliation, while a standing records program must keep the evidence findable after the project leaves.",
+        "roleB": "Internal security teams, managed security providers and government IT can each hire for analysis. A monitoring role may be organized around case queues. A risk and assurance role can be organized around controls and review cycles. California’s public security duty samples show assignments inside a broader IT classification.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry route",
+        "roleA": "A paid project coordinator, records assistant or document control assistant position can expose you to metadata and controlled release. Read the specific employer’s degree or experience language and check whether the job owns any classification decisions or mainly processes submissions.",
+        "roleB": "BLS describes a bachelor’s degree and related work experience as the typical route. A paid IT support, security operations trainee or compliance analyst assignment can build evidence-interview and case-writing skills where supervision exists. A training credential and authority to make workplace decisions are separate.",
+        "defaultVisible": false
+      },
+      {
+        "id": "quality",
+        "dimension": "Quality checks",
+        "roleA": "A batch upload proves throughput. A well-supported exception memo shows why two identical files have different operational status and gives the owner enough evidence to decide which record or version to use.",
+        "roleB": "Queue closure counts reveal how many tickets moved. A better work sample distinguishes observed facts, competing explanations and the evidence that would change the classification.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Review authority",
+        "roleA": "The records owner decides official record status, and an authorized coordinator records the classification and its rationale.",
+        "roleB": "The duty incident lead reviews the recommendation. An authorized incident coordinator records the decision under that lead’s authority.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A grant acceptance and an access question",
+    "summary": "A county grant office has to preserve the evidence behind a reimbursement decision. A late access observation sits in the same case bundle. The grant records owner and incident lead need their own decision records tied to a common set of identifiers.",
+    "triggerLabel": "What the team sees: ",
+    "triggerBody": "A candidate final letter appears beside a later portal copy. The later copy’s release evidence is missing. An event note also points to an approved business purpose, but its observed time is outside the documented period.",
+    "triggerCaveat": "This is a paper scenario for classification and evidence review. Local policies determine how official records and incident statuses are approved.",
+    "rows": [
+      {
+        "stage": "First evidence",
+        "roleLabel": "Document specialist",
+        "tone": "roleA",
+        "verifiedFacts": "An approved register and signed acceptance establish the support for the candidate official grant record. The specialist records the relationship between the signed copy and any draft.",
+        "openGaps": "An externally shared copy may need its own context. It does not establish a new controlling record merely by having a later timestamp.",
+        "actionAndApproval": "The records owner decides official record status, and an authorized coordinator records the classification and its rationale."
+      },
+      {
+        "stage": "Second evidence",
+        "roleLabel": "Security analyst",
+        "tone": "roleB",
+        "verifiedFacts": "An event summary and a business approval can be compared by period, organization and scope. The case assessment should reference the exact approval record.",
+        "openGaps": "The summary leaves the outcome of the apparent event open. That uncertainty remains part of the decision evidence.",
+        "actionAndApproval": "The duty incident lead reviews the recommendation. An authorized incident coordinator records the decision under that lead’s authority."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the handoff complete",
+    "recoveryAcceptanceCriteria": "The grant file has an identified signed record and a traceable classification decision. The event note has a time comparison, an evidence limitations entry and the duty lead’s decision. A later reviewer can retrieve either conclusion alongside its original authority, even if the other question is still open.",
+    "defenseLayerNote": "NARA’s lifecycle requirements support capture and stable metadata for federal records. California’s state procedure and adopted New York local schedules illustrate different administrative contexts. The NIST Cybersecurity Framework describes criteria-based incident decisions and preservation of case provenance."
+  },
+  "tools": {
+    "title": "Choose your next career step",
+    "summary": "Choose the next action that answers your remaining question. Use the occupation profiles to check the full roles and revisit the matrix with a specific job in mind.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Compare your interests across six activity dimensions and see your three-letter code.",
+        "purposeHint": "Start here if you want a shortlist of activities to try in different jobs.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on activities, work style and conditions such as the schedules and coordination demands discussed above.",
+        "purposeHint": "Use this when you have job options and need to clarify how you want to work.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two more occupations side by side",
+        "description": "Check how the adjacent role changes which work output, training and employer context you would look for.",
+        "purposeHint": "Open this when an additional career belongs on your shortlist.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Record an interview plan",
+        "description": "Put your case notes, open questions and evidence together. Copy, export or print your notes when finished.",
+        "purposeHint": "Use this if you already have a job description or interview to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Document Management Specialists",
+        "href": "/en/career/jobs/document-management-specialists"
+      },
+      {
+        "label": "Information Security Analysts",
+        "href": "/en/career/jobs/information-security-analysts"
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "Pay, hiring and credentials",
+    "summary": "Use OEWS to frame the labor market and use the actual job description and offer to price the responsibility, hours and route into the work.",
+    "salaryHeading": "May 2025 employee wages and what an offer includes",
+    "salaryBody": "The residual group used for document management has a higher 75th percentile than the detailed security analyst median, and the analyst median exceeds the residual group median. The distributions overlap, without isolating the pay of the document management title. At the 10th, 25th, 50th, 75th and 90th percentiles, annual U.S. wages are $55,940 / $79,370 / $116,580 / $157,500 / $188,470 for the residual Computer Occupations, All Other row used for this title and $75,090 / $97,810 / $129,180 / $163,500 / $199,850 for the detailed Information Security Analysts row. The May 2025 OEWS survey covers wage and salary employees and reports straight-time gross wages. Overtime premiums, shift differentials and employer-paid benefits are outside these figures. California statewide medians in that order are $134,440 and $138,570. New York statewide medians are $116,990 and $134,660. Figures on the residual side describe the broader statewide groups as well. A title-level gap cannot be obtained by subtraction.\n\nDocument control work may be paid hourly on a fixed-duration project or through a permanent salary grade. Security analysis may use a base salary with a shift differential or standby terms where the schedule calls for them. An employer’s cash and noncash terms determine how much a deadline week or a late case adds to earnings.\n\nA full-time information systems degree can require tuition and delay earnings, while a paid records coordinator or IT support role can build an income history sooner. Model net tuition, borrowing, supervised hours and the likely date of entering the desired salary band. Compare five-year totals with and without an employer paying for further schooling. For written offers, line up the same city, duty level and paid time. Put guaranteed pay, scheduled premiums, bonuses and benefits on separate lines. Base your budget on the terms you can confirm and keep contingent terms visible.",
+    "certs": [
+      {
+        "name": "Certified Records Analyst and Certified Records Manager",
+        "officialScope": "The Institute of Certified Records Managers checks education and professional records experience when it evaluates applicants. Its issuer materials describe the proof required before examination.",
+        "workplaceBoundary": "The records credential can signal discipline knowledge. Records classification and approved publication still follow the employer’s records program and delegated authority.",
+        "verificationTips": "Check the current application requirements and whether your job experience addresses records work. Compare the posting’s preferred credentials with actual approved duties.",
+        "officialLinks": [
+          {
+            "label": "ICRM: Applying for the examination",
+            "href": "https://www.icrm.org/applying-for-the-exam",
+            "note": "Professional records credential admission and acceptable experience."
+          }
+        ]
+      },
+      {
+        "name": "ISC2 Certified in Cybersecurity",
+        "officialScope": "The issuer describes CC as an entry-level credential without a work-experience prerequisite.",
+        "workplaceBoundary": "The credential can show knowledge of shared security terms. Getting an assigned duty or a case approval role depends on the employer.",
+        "verificationTips": "Ask which work sample or supervised case experience would count alongside an entry credential.",
+        "officialLinks": [
+          {
+            "label": "ISC2: Certified in Cybersecurity",
+            "href": "https://www.isc2.org/insights/2022/09/entry-level-cc-versus-security-plus",
+            "note": "Issuer’s comparison explains entry-level CC and no experience requirement."
+          }
+        ]
+      },
+      {
+        "name": "ISC2 CISSP",
+        "officialScope": "ISC2 sets qualifying experience in at least two CISSP domains, with the issuer’s rules for documented experience and limited credit. It is a professional security credential with its own prerequisites.",
+        "workplaceBoundary": "Eligibility for certification and a job’s decision authority are separate. A credential can be a hiring signal where the job values the relevant security domains.",
+        "verificationTips": "Read the employer’s required-versus-preferred language and compare your actual qualifying duties with the issuer’s experience rules.",
+        "officialLinks": [
+          {
+            "label": "ISC2: CISSP experience requirements",
+            "href": "https://www.isc2.org/certifications/cissp/cissp-experience-requirements",
+            "note": "Certification experience profile and credit rules."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check the written terms against the work",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Core responsibility",
+        "question": "Which records series and signoff govern the official grant file, and who resolves an omitted approval?"
+      },
+      {
+        "label": "First paid milestone",
+        "question": "When does supervised work begin, and which specific duty or appointment requirement controls advancement to this job?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks of paper work",
+    "title": "Build two kinds of work samples in 30 days",
+    "summary": "Pick a track and use the official references in the source list and your own short, made-up paper inputs. Each week should produce something a colleague can validate. The four artifacts should make a different part of the job observable.",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "Document Management Specialists",
+        "badge": "Document specialist",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Records series crosswalk. Use the California Archives retention-schedule definitions and New York local schedule overview, then draft a paper crosswalk for four grant-office artifacts. Show the owner and classification evidence for each, and flag which jurisdiction determines the rule."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Metadata dictionary. Read NARA’s electronic records lifecycle material. Create six fields for identifying a decision record, with data types, controlled values and a one-sentence explanation of how each helps retrieval."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Issue register. Use Microsoft’s SharePoint version history overview and three mock cover sheets. Trace each copy’s reported edition and approval status. Include one exception and state who can resolve it."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Closeout retrieval test. Use NARA’s capture and maintenance headings. Create a paper index and three realistic reader questions. Have someone find the evidence of approval and date without asking you which file to open."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "Information Security Analysts",
+        "badge": "Security analyst",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Evidence log. Use the NIST CSF incident analysis outcomes and six paper observations from a sample office. Record source, time basis, approval reference and one unresolved observation for each event."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Case intake criteria. Read CSF adverse event analysis and evaluate three paper events against a short supplied case criterion. Write one sentence about what changes the classification for each."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Analyst brief. Use the CSF incident reporting categories. Draft an evidence-linked summary for a grant manager and a separate technical handoff to the incident lead. Each reader should find the decision needed at the top."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Case accountability map. Read the CSF governance outcomes, then label the designated evidence custodian, decision owner and coordinator in two paper organization charts. Test the map by introducing one unavailable owner and showing where decision ownership remains open."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Decide what to practice and what to ask",
+    "summary": "Pick skills you want to practice and working conditions you need to verify. Consider each separately before you narrow the shortlist.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "s0",
+        "label": "Classify the evidence",
+        "summary": "Match a signed grant decision to the record series. Record its exact version and business trigger.",
+        "interviewQuestions": [
+          "Which records series and signoff govern the official grant file, and who resolves an omitted approval?"
+        ]
+      },
+      {
+        "id": "s1",
+        "label": "Read an event with limited scope",
+        "summary": "Explain what a timestamp can tell you alongside a documented purpose and what would establish the result.",
+        "interviewQuestions": [
+          "Which evidence determines whether a case stays with the queue or goes to the incident lead for a decision?"
+        ]
+      },
+      {
+        "id": "s2",
+        "label": "Write two handoffs",
+        "summary": "Make a short decision request for the grant records owner and a distinct evidence note for the incident lead.",
+        "interviewQuestions": [
+          "What artifact from this assignment can a new hire produce under supervision?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "c0",
+        "label": "Closeout rush",
+        "summary": "Check what happens to a document specialist’s workload when several funded projects close at once.",
+        "interviewQuestions": [
+          "Who owns the next handoff if the issue arrives at shift change?"
+        ]
+      },
+      {
+        "id": "c1",
+        "label": "Case and risk review calendar",
+        "summary": "Ask when an analyst can move between event triage and longer evidence or policy reviews.",
+        "interviewQuestions": [
+          "Who decides which team acts when the evidence is disputed?"
+        ]
+      },
+      {
+        "id": "c2",
+        "label": "Escalation capacity",
+        "summary": "Find out who resolves an approval gap when the original decision owner is away or the provider has handed a case over.",
+        "interviewQuestions": [
+          "Which parts of this work continue at the same pace after the next project closes?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which records series and signoff govern the official grant file, and who resolves an omitted approval?",
+      "Which evidence determines whether a case stays with the queue or goes to the incident lead for a decision?"
+    ],
+    "crossTrackNote": "Bring a skill example and one work condition you need to verify to the interview. A person can enjoy the evidence work and prefer an employer with a different schedule or review process.",
+    "offlinePrintHint": "Print or copy the case, your evidence notes and the interview questions you want to carry into a hiring conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Classify a grant record and an access observation",
+    "summary": "Choose one track. Spend five minutes on a short evidence note. The industry material explains classification and the need to identify an authority. The exercise data supply all timestamps, documents and assigned decision roles on paper.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public material: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "California State Archives: Records Retention Schedule",
+        "href": "https://www.sos.ca.gov/archives/records-management-and-appraisal/records-management-handbook/chapter-6",
+        "note": "Read the first two paragraphs in Chapter 6 on identifying records and the difference between California state and local schedules. The local paper rule here provides the evidence requirements."
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "taskA": {
+      "title": "Write a grant classification note",
+      "instruction": "Identify the official candidate and the evidence gap around the later copy. Give the event timing and result status. Name who decides and records the classification."
+    },
+    "taskB": {
+      "title": "Write the access case note",
+      "instruction": "Cite the approval and case rule, report the time and remaining result gap, and state what to do with the case status. Include the separate grant record conclusion and case roles."
+    },
+    "rubricTitle": "Check four items per track",
+    "rubricPassRule": "Choose one track. Pass both shared checks and the two checks on your selected track.",
+    "rubricItems": [
+      "Common: Identify which copy and approval evidence satisfy the local rule, with the unresolved evidence for the other copy.",
+      "Common: Measure the event’s distance from the approved window and distinguish an attempt from a completed review.",
+      "Track A: Apply G3 and name Erin and Jules for the decision and its record.",
+      "Track A: Keep the event documentation distinct from the official grant decision.",
+      "Track B: Apply E4 and Q2 and give the case recommendation with the evidence gap.",
+      "Track B: Name Noa and Dev and state the scope of each assignment."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Under G3 I would propose B2 as the official grant record because it is signed by the grant owner and listed. B3 is a later review copy with neither approval evidence present. Records owner Erin decides the classification and Jules records it. The 14:38 attempt is eight minutes after the approved period and its result is unknown. Keep that observation in the separate case documentation. The event timestamp does not choose the controlling version of the grant acceptance.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "B2 meets G3’s signature and register tests for the grant file. B3 lacks both pieces of evidence. Under E4, the 14:38 attempt is eight minutes past the approved window. An observed result is absent. Q2 requires a completed review, so I would recommend keeping escalation unconfirmed. Duty lead Noa decides case status and Dev records the disposition. The case evidence can reference the classified grant record while leaving the records owner’s role separate.",
+    "factSummary": "A local closeout rule G3 requires a final acceptance signed by the grant owner and listed in the closeout register. Copy B2 is signed, listed and dated Dec. 1. Copy B3 is dated Dec. 2 and appears in a shared review folder, with signature and register entry absent. Records owner Erin approves the classification and coordinator Jules records it.\n\nCase permission E4 covers one folder review from 14:00 to 14:30. A record shows one attempt at 14:38. It does not show the result. Criterion Q2 requires a completed review outside the window for escalation. Duty lead Noa decides case status and case coordinator Dev records it."
+  },
+  "faqs": [
+    {
+      "id": "q1",
+      "question": "How should I compare project-based records compensation with a security shift offer?",
+      "answer": "Start with guaranteed project weeks or employee base pay. Price the shift differential and standby terms separately. Check whether a higher grade covers deciding record classification or assessing cases for escalation. Ask whether a new hire reviews an exception or spends the day acknowledging alerts and moving documents. Compare offers for the same city, level and months, listing premiums, gaps between assignments, benefits and paid training on their own lines."
+    },
+    {
+      "id": "q2",
+      "question": "What responsibility tends to appear in a higher grade description?",
+      "answer": "Read the actual grade descriptors for ownership of records classification, review of release exceptions or coordination across several projects on the document side. On the analysis side, look for escalation assessment, quality review of a case and ability to establish the limits of the evidence. Ask what separates the grades in a public classification or private level rubric and which product your supervisor uses as proof."
+    },
+    {
+      "id": "q3",
+      "question": "Can basic uploads or alert acknowledgement help me move up?",
+      "answer": "They can be a paid entry point when someone shows you the evidence decisions behind the queue. Seek one reviewed exception involving an incomplete document approval or a case with two plausible explanations. If a job offers only throughput counts, find out whether those responsibilities rotate and whether a new hire can observe the sign-off meeting before committing to that path."
+    },
+    {
+      "id": "q4",
+      "question": "How should I compare a document coordinator and a security analyst offer in my city?",
+      "answer": "Use the same total months, assumed work hours and commuting constraints. Compare guaranteed cash and then add documented premiums under the shift or standby schedule. Check health and retirement contributions, seasonal gaps, training time and any costs of later professional certification. If flexibility is important, distinguish the shift times you can select from those assigned by seniority or coverage."
+    },
+    {
+      "id": "q5",
+      "question": "Does an audit copy count as the official grant record?",
+      "answer": "The controlling register, applicable records series and exact approval evidence determine classification. A copy can supply useful evidence of a separate review, even where a signed document is already the record of the grant decision. A later access timestamp belongs to the case chronology and carries a different evidentiary meaning from the provenance of the grant record."
+    },
+    {
+      "id": "q6",
+      "question": "What can AI assist with in records and security work in 2026?",
+      "answer": "Microsoft documents SharePoint autofill columns that can suggest or extract metadata and Security Copilot in Defender that can summarize incidents for provisioned customers. The document specialist checks an extracted date or label against the signed decision and governing series. The analyst ties the summary back to the case record and the authorized criterion so the duty lead can own the decision."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation-and-wages",
+      "title": "Occupations and May 2025 employee wage tables",
+      "links": [
+        {
+          "label": "O*NET: Document Management Specialists",
+          "href": "https://www.onetonline.org/link/summary/15-1299.03",
+          "note": "Summary, reported titles, tasks, tools and Job Zone for 15-1299.03."
+        },
+        {
+          "label": "United States wage table: Document Management Specialists",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.03",
+          "note": "May 2025 BLS OEWS annual USD, the residual Computer Occupations, All Other row used for this title. See the United States row."
+        },
+        {
+          "label": "California wage table: Document Management Specialists",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.03?st=CA",
+          "note": "May 2025 BLS OEWS annual USD, the residual Computer Occupations, All Other row used for this title. See the California row."
+        },
+        {
+          "label": "New York wage table: Document Management Specialists",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.03?st=NY",
+          "note": "May 2025 BLS OEWS annual USD, the residual Computer Occupations, All Other row used for this title. See the New York row."
+        },
+        {
+          "label": "O*NET: Information Security Analysts",
+          "href": "https://www.onetonline.org/link/summary/15-1212.00",
+          "note": "Summary, reported titles, tasks, tools and Job Zone for 15-1212.00."
+        },
+        {
+          "label": "United States wage table: Information Security Analysts",
+          "href": "https://www.onetonline.org/link/localwages/15-1212.00",
+          "note": "May 2025 BLS OEWS annual USD, the detailed Information Security Analysts row. See the United States row."
+        },
+        {
+          "label": "California wage table: Information Security Analysts",
+          "href": "https://www.onetonline.org/link/localwages/15-1212.00?st=CA",
+          "note": "May 2025 BLS OEWS annual USD, the detailed Information Security Analysts row. See the California row."
+        },
+        {
+          "label": "New York wage table: Information Security Analysts",
+          "href": "https://www.onetonline.org/link/localwages/15-1212.00?st=NY",
+          "note": "May 2025 BLS OEWS annual USD, the detailed Information Security Analysts row. See the New York row."
+        },
+        {
+          "label": "BLS May 2025 OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4",
+          "note": "Page 4, wage definition, straight-time gross pay, coverage and exclusions."
+        },
+        {
+          "label": "BLS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Wage percentile interpretation. A percentile is a point in a wage distribution."
+        }
+      ]
+    },
+    {
+      "id": "work-and-evidence",
+      "title": "Work settings, standards and tool documentation",
+      "links": [
+        {
+          "label": "NIST CSF 2.0 core",
+          "href": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+          "note": "February 2024, Appendix A, printed pp. 16–23. Governance, safeguards, adverse event analysis and recovery outcomes. Organizational assignments still govern."
+        },
+        {
+          "label": "NARA Universal ERM Requirements v3",
+          "href": "https://www.archives.gov/records-mgmt/policy/universalermrequirements",
+          "note": "June 2023 federal baseline. Lifecycle sections include capture, maintenance and use, metadata, and reporting."
+        },
+        {
+          "label": "California State Archives: Records Retention Schedule",
+          "href": "https://www.sos.ca.gov/archives/records-management-and-appraisal/records-management-handbook/chapter-6",
+          "note": "Chapter 6. Separate state and local templates and processes. See the state STD.73 overview."
+        },
+        {
+          "label": "New York State Archives: Local Government Schedule LGS-1",
+          "href": "https://www.archives.nysed.gov/records/local-government-record-schedule/lgs-1-title-page",
+          "note": "Effective April 1, 2022. Local governing-body adoption is material to use of this schedule."
+        },
+        {
+          "label": "California public IT security duty statement",
+          "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=24568375&name=DSCURRENT-PROPOSED24-280-009.010ITSI1402-063.064.pdf#page=2",
+          "note": "Page 2, Information Technology Specialist I supporting security office work. Assignment example only."
+        },
+        {
+          "label": "BLS handbook: Information Security Analysts",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm",
+          "note": "Work environment and how to enter the occupation."
+        },
+        {
+          "label": "Microsoft SharePoint version history",
+          "href": "https://learn.microsoft.com/en-us/sharepoint/version-overview",
+          "note": "Version History overview. Viewing a previous version and verifying its approval are separate."
+        },
+        {
+          "label": "Microsoft Purview records management",
+          "href": "https://learn.microsoft.com/en-us/purview/records-management",
+          "note": "Records and labels in Microsoft 365. Technology behavior and adoption of authority differ."
+        },
+        {
+          "label": "Microsoft Learn: SharePoint autofill columns",
+          "href": "https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/autofill-overview?view=o365-worldwide",
+          "note": "Feature overview and responsible AI FAQ. Extracted values can become column metadata."
+        },
+        {
+          "label": "Microsoft Learn: Security Copilot incident summaries",
+          "href": "https://learn.microsoft.com/en-us/microsoft-365/security/defender/security-copilot-m365d-incident-summary?view=o365-worldwide",
+          "note": "Defender portal incident summaries with provisioned access. Review the summary against the incident evidence."
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "Education and credential authorities",
+      "links": [
+        {
+          "label": "ICRM: Applying for the examination",
+          "href": "https://www.icrm.org/applying-for-the-exam",
+          "note": "Professional records credential admission and acceptable experience."
+        },
+        {
+          "label": "ISC2: Certified in Cybersecurity",
+          "href": "https://www.isc2.org/insights/2022/09/entry-level-cc-versus-security-plus",
+          "note": "Issuer’s comparison explains entry-level CC and no experience requirement."
+        },
+        {
+          "label": "ISC2: CISSP experience requirements",
+          "href": "https://www.isc2.org/certifications/cissp/cissp-experience-requirements",
+          "note": "Certification experience profile and credit rules."
+        },
+        {
+          "label": "Federal Student Aid: 2026–27 Handbook on comparing costs",
+          "href": "https://fsapartners.ed.gov/knowledge-center/fsa-handbook/2026-2027/vol2/ch6-consumer-information-and-school-reporting",
+          "note": "Consumer information and financial aid offers. Net costs and loan terms are separate inputs."
+        },
+        {
+          "label": "U.S. DOL Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/",
+          "note": "Paid employment model. Availability and entry terms vary by actual employer and program."
+        }
+      ]
+    }
+  ]
+}

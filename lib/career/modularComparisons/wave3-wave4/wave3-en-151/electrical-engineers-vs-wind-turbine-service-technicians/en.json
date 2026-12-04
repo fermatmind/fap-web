@@ -1,0 +1,604 @@
+{
+  "pairId": "electrical-engineers-vs-wind-turbine-service-technicians",
+  "locale": "en",
+  "title": "Electrical Engineers vs. Wind Turbine Service Technicians: Review the Design Change or Own the Service Record?",
+  "shortTitle": "Electrical Engineers vs. Wind Turbine Service Technicians",
+  "description": "Compare electrical engineering and wind turbine service by work ownership, field conditions, U.S. pay, training routes and a five-minute work-order exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A wind site's work order lists one replacement part. The supplier sheet shows a different revision. The technician records the mismatch before another shift inherits it. The electrical engineer checks whether the proposed part satisfies the released design requirements.\n\nChoose electrical engineering if you want to explain and defend an equipment design or a change to it. Choose wind turbine service if you want to work with installed equipment and leave a record the next crew can use. Both need electrical knowledge. The design team can act on the observation only if it has enough information about the real configuration. The service team can act on a change only within the role and scope assigned by the employer.",
+    "roleA": {
+      "badgeTitle": "Electrical Engineers",
+      "riasecLabel": "Holland RIC",
+      "aliases": "O*NET reports Electrical Design Engineer and Electrical Project Engineer as sample titles.",
+      "keywords": "Equipment requirements, design revision, equivalency, acceptance evidence"
+    },
+    "roleB": {
+      "badgeTitle": "Wind Turbine Service Technicians",
+      "riasecLabel": "Holland RCI",
+      "aliases": "DOE lists Wind Tech and Windsmith. Clearway has advertised Wind Technician and Wind Technician Trainee.",
+      "keywords": "Wind service, work order, service report, CMMS, GWO"
+    },
+    "interviewBoundaryTitle": "Find out what you own when the paperwork disagrees",
+    "interviewBoundaryQuestions": [
+      "Who evaluates replacement equivalency, and would I prepare the technical disposition or only enter the approved change?",
+      "If an installed-part record conflicts with a work order, what would a trainee document, and who reviews the open item?"
+    ],
+    "riasecBoundaryNote": "Holland letters summarize the highest three work-interest dimensions in each FermatMind profile. Consider them a clue to which activities you may enjoy. Education, practice, measured performance and workplace authorization are separate."
+  },
+  "topology": {
+    "title": "Trace a conflict from site to design and back",
+    "summary": "The service record carries field facts. The engineering record carries a disposition on the proposed change. The two records need a shared identification and version before either can close the gap.",
+    "ariaLabel": "Electrical Engineers and Wind Turbine Service Technicians work and handoff responsibilities",
+    "leftZoneTitle": "Electrical Engineers",
+    "leftSteps": [
+      {
+        "title": "Locate the issued requirement",
+        "detail": "Find the design revision, approved part description and verification evidence supporting the release."
+      },
+      {
+        "title": "Review the proposed variant",
+        "detail": "Check whether the returned supplier evidence applies to the exact changed part. Separate the supported finding from the gap."
+      },
+      {
+        "title": "Route the disposition",
+        "detail": "Give the reviewer a traceable recommendation and send the approved result back through the designated document owner."
+      }
+    ],
+    "centerZoneTitle": "The part and its work order",
+    "upperBridge": {
+      "title": "Field to design",
+      "line1": "Observed part reference and issued record",
+      "line2": "Open equivalency question"
+    },
+    "lowerBridge": {
+      "title": "Design to site",
+      "line1": "Reviewed disposition and linked evidence",
+      "line2": "Current authorized work documentation"
+    },
+    "rightZoneTitle": "Wind Turbine Service Technicians",
+    "rightSteps": [
+      {
+        "title": "Read the assigned scope",
+        "detail": "Identify what the issued work order calls for and which component reference the assignment names."
+      },
+      {
+        "title": "Document the mismatch",
+        "detail": "Record the two different references and what remains unresolved. Leave a usable service entry for the site lead and the next shift."
+      },
+      {
+        "title": "Receive the reviewed record",
+        "detail": "Check which work order version is issued. Carry the revised reference or unresolved exception into the crew handoff."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the design week and the site week",
+    "summary": "The field and engineering teams can both work for a turbine manufacturer. A wind owner might also use an outside service contractor and bring engineering in for exceptions. Compare the actual assignment, the version of the artifact you own and the team you answer to.",
+    "roleAColumn": "Electrical Engineers",
+    "roleBColumn": "Wind Turbine Service Technicians",
+    "expandButtonLabel": "Show 2 more rows: Entry and paid learning, How you might move",
+    "collapseButtonLabel": "Hide 2 rows",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "Deliver equipment requirements, a change assessment or a verification package. An engineer can identify why a specific revision of a part meets its criteria and which missing evidence blocks a determination. At an OEM the document may apply across an equipment family. At a consultant it may belong to a particular client project.",
+        "roleB": "Perform assigned maintenance or repair work and deliver a service record showing what was done, what was observed and what remains open. Another technician should be able to read the service report at shift change without reconstructing the sequence from a verbal account.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "First-line tools and records",
+        "roleA": "Use equipment drawings, supplier documents and design revision histories. A requirements-to-evidence table shows which part revision has support. AutoCAD Electrical can compile a drawing list. Reviewers check that list against the documents that are actually issued.",
+        "roleB": "A computerized maintenance management system, or CMMS, can organize the work order and record status, labor and parts. Hand tools and assigned diagnostic instruments support authorized field work. The field report carries the observations, evidence and exceptions to the next team.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work conditions and travel burden",
+        "roleA": "BLS describes office work with some travel to project sites. Fleet engineering can add irregular requests when a site is waiting for a decision. An uncomfortable week may involve an urgent review during a deadline, when the most defensible answer is that the part evidence is still incomplete.",
+        "roleB": "BLS documents outdoor work, heights, confined spaces and possible on-call work. Clearway has advertised an evening shift in Mojave, California. Check how the particular opening combines travel, outdoor exposure, height and shift coverage. Interest in mechanical work and tolerance for those conditions are two distinct decisions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and project cycles",
+        "roleA": "Utilities, equipment makers and consulting firms each hire different kinds of electrical engineers. Product design and validation can follow planned releases. Existing equipment can generate revisions when a supplier changes or the original record is incomplete. That difference changes the rhythm of the work.",
+        "roleB": "OEM service divisions, owner-operators and contractors can hire wind technicians. Installed sites create routine service and unplanned assignments. A technician who supports more than one site may have a different schedule from someone assigned to one local crew. Verify the exact travel burden.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Approval boundary",
+        "roleA": "An engineer can recommend a change. Delegation controls internal approval, while state law can separately reserve some engineering and sealing work to licensees. A verification attachment that is ready for review is distinct from an issued approval that the field team can reference.",
+        "roleB": "The technician records observations and assigned work. A site lead or other designated authority controls the next assignment and document status. A training record is useful evidence of instruction. It does not authorize a design substitution or transfer the site's approval duties to the technician.",
+        "defaultVisible": true
+      },
+      {
+        "id": "education",
+        "dimension": "Entry and paid learning",
+        "roleA": "BLS identifies a related engineering bachelor's as the entry benchmark. A paid co-op can supply evidence of review work and income during school. If you want to pursue licensed practice, check the program and early work experience with the state board.",
+        "roleB": "BLS identifies postsecondary nondegree education and employer training as the typical entry path. An employer trainee opening or verified registered apprenticeship can provide a paid route for some applicants. A fee-based certificate requires a different cash plan because enrollment by itself brings no wages.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "How you might move",
+        "roleA": "A design engineer can move toward reliability, OEM field support or equipment integration if the work uses relevant design and verification experience. A degree or license does not replace the employer's requirements for participating in site work.",
+        "roleB": "Site knowledge can support a move into work planning, training or lead service roles. Moving into design engineering calls for evidence of design analysis, documentation and academic preparation the employer accepts. Service experience can explain what goes wrong in the field, which is one input to that design work.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two part revisions leave a work order open",
+    "summary": "In this simulated owner-operator review, the supplier record has a different suffix from the issued work-order attachment. The design and site teams need a shared record of the discrepancy.",
+    "triggerLabel": "What the records show: ",
+    "triggerBody": "Work order WO-24 lists part P-9 revision C as issued. The supplier sheet proposes revision D and lacks an approval reference. The service note preserves both for the next shift.",
+    "triggerCaveat": "The assignments below are for the example. The exercise concerns documents and decisions within the invented review chain.",
+    "rows": [
+      {
+        "stage": "Log the discrepancy",
+        "roleLabel": "Wind Turbine Service Technicians",
+        "tone": "roleB",
+        "verifiedFacts": "WO-24 identifies revision C. The supplier document proposes revision D for the same part. The service record links the discrepancy to the work order.",
+        "openGaps": "Revision D has no approval reference. Mira keeps the work order open with the issued C attachment.",
+        "actionAndApproval": "The technician records both references and sends the item to the site lead, who owns the document status."
+      },
+      {
+        "stage": "Review equivalency",
+        "roleLabel": "Electrical Engineers",
+        "tone": "roleA",
+        "verifiedFacts": "Q-6 and V-11 support the issued C revision. The supplier's D revision is proposed.",
+        "openGaps": "The design requirement lacks matching evidence for D. Owen owns the design disposition.",
+        "actionAndApproval": "The electrical engineer records the open requirement. The assigned design reviewer decides whether the proposed part can be accepted."
+      },
+      {
+        "stage": "Close the record gap",
+        "roleLabel": "Wind Turbine Service Technicians",
+        "tone": "roleB",
+        "verifiedFacts": "The site and engineering teams can match the item to the issued work order.",
+        "openGaps": "The outgoing decision must still be linked to the version the next crew receives.",
+        "actionAndApproval": "The technician updates the handoff within the assignment. The site lead checks documentation and the coordinator issues the revised record once the required approvals are in."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the document issue",
+    "recoveryAcceptanceCriteria": "The design reviewer approves or rejects a disposition with the exact revision and linked requirement. The site lead checks that the work order references the issued decision and that the open item is correctly recorded. The document coordinator issues the update. Until that sequence is complete, the handoff continues to show an unresolved gap.",
+    "defenseLayerNote": "A well-written handoff lets the next crew distinguish what the outgoing crew observed from what engineering accepted. Keep the service report and disposition linked."
+  },
+  "payAndCerts": {
+    "title": "Pay, education and credential decisions",
+    "summary": "The education timeline and the field compensation terms can matter as much to your decision as the national wage midpoint.",
+    "salaryHeading": "May 2025 U.S. wage distributions and your cash timeline",
+    "salaryBody": "The electrical engineering median is higher, yet the wind technician 90th percentile of $92,460 is within $370 of the electrical engineer 25th percentile of $92,830. High technician wages can exceed the lower end of the engineering distribution. May 2025 OEWS U.S. annual wage estimates in USD at the 10th, 25th, 50th, 75th and 90th percentiles, respectively: Electrical Engineers (SOC 17-2071, exact occupation category) $76,550 / $92,830 / $120,630 / $152,950 / $184,300. Wind Turbine Service Technicians (SOC 49-9081, exact occupation category) $49,230 / $58,840 / $64,120 / $78,010 / $92,460. State medians in the same period and units were $144,040 and $77,910 in California, and $119,010 and $81,330 in New York, in the same role or category order. OEWS measures gross straight-time wages for covered employees. It excludes overtime pay, shift differentials and employer-paid supplementary benefits. Differences between matching estimates describe aggregate wage distributions. Job level, local market, schedule and offer terms still determine what a particular worker receives.\n\nElectrical engineering offers can combine annual salary, a performance incentive and travel terms. For a service position, a written offer can spell out straight-time pay, scheduled hours and separate shift differential, overtime, standby or per diem. Under the federal overtime rule, covered nonexempt employees generally earn at least one and a half times the regular rate after 40 hours in a workweek. State rules and agreements can add protections. Having an allowance for lodging may reduce out-of-pocket costs. It does not make an uncertain number of trips part of guaranteed cash.\n\nFor same-metro, same-level offers, model guaranteed pay over a year first, then add separate scenarios for premiums and reimbursed expenses. For the first five years, also compare net tuition and fees after grants, incremental housing, confirmed co-op wages, and interest on actual borrowing. A bachelor's route can include paid work while in school. A trainee position or verified paid apprenticeship can bring employee wages forward. A school-only certificate may postpone that income until after hire. At year five compare cash after training costs and outstanding debt, alongside which path gives you the work you want.",
+    "certs": [
+      {
+        "name": "Professional Engineer (PE)",
+        "officialScope": "The state board issues a practice license. NCEES describes the general education, qualifying experience and exam route. State scope, exemptions and rules for plans or seals determine how a license is used.",
+        "workplaceBoundary": "For covered electrical documents under a licensed electrical engineer's responsible charge, California requires the licensee's name and number. Permit or construction plans and specifications and final calculations and reports also carry the licensee's signature, seal or stamp, and date.",
+        "verificationTips": "Texas can exempt a regular full-time employee working exclusively for a qualifying utility or affiliate without final approval or ultimate responsibility for designs, plans or specifications used on another's property or made public. Check the actual deliverable and your authority on it.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure",
+            "href": "https://ncees.org/licensure/"
+          },
+          {
+            "label": "California Professional Engineers Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf"
+          },
+          {
+            "label": "Texas Engineering Practice Act and rules",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Fundamentals of Engineering (FE) and Engineer in Training (EIT)",
+        "officialScope": "The FE is an exam. An EIT or equivalent certificate is a board credential where issued. Check the board's requirements separately from registration for an NCEES exam.",
+        "workplaceBoundary": "FE progress can matter in a job that supports a future PE track. The FE by itself provides a record of an exam result. A state EIT credential does not confer independent practice or sealing authority.",
+        "verificationTips": "Look up the specific degree and accreditation commission in ABET's directory, then confirm the board's acceptance of the coursework and experience you expect to acquire.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure",
+            "href": "https://ncees.org/licensure/"
+          },
+          {
+            "label": "ABET accredited program lookup",
+            "href": "https://www.abet.org/accreditation/find-programs/"
+          }
+        ]
+      },
+      {
+        "name": "GWO Basic Safety Training",
+        "officialScope": "The Global Wind Organisation defines industry training modules for personnel in the wind sector. An employer may specify modules and proof of currency for its work.",
+        "workplaceBoundary": "Employer onboarding and authorization remain separate. A record of training is evidence of completed instruction. The employer or site organization still assigns work, confirms supervision and verifies task qualifications.",
+        "verificationTips": "Use the standard and ask the employer to identify the accepted training record, who books and pays for it, and whether the listed role includes supervised time after the course.",
+        "officialLinks": [
+          {
+            "label": "GWO Basic Safety Training standard",
+            "href": "https://www.globalwindsafety.org/standards/basic-safety-training-standard"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Verify the terms before you accept",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Travel treatment",
+        "question": "Which hours away from home count as paid time and which costs are covered?"
+      },
+      {
+        "label": "Training pay",
+        "question": "What is paid during classroom and field onboarding? Which written milestone changes the hourly rate?"
+      },
+      {
+        "label": "Review ownership",
+        "question": "At the next job level, who may submit a design disposition or own a service handoff?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute work-order review",
+    "summary": "Choose one track and spend five minutes writing one short note. Read the two public references for the document conventions, then use the offline facts. All records and numbers below are simulated. This is a desk review with paper or a text editor only.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Offline case record: ",
+    "factSummary": "Mock work order WO-24 lists part P-9 revision C as issued. The supplier sheet shows revision D as proposed and gives no approval reference. The assigned technician logged the mismatch. The site lead controls work-order status. The document coordinator issues changes after approval.\n\nThe design matrix links requirement Q-6 to verification report V-11 for C. No report links Q-6 to D. Engineering reviewer Owen decides equivalency. Site lead Mira reviews the service record and controls the status. At the change of shift, WO-24 is open and the next crew has the original issued attachment.",
+    "publicLinks": [
+      {
+        "label": "MaintainX work order status reference",
+        "href": "https://help.getmaintainx.com/complete-a-work-order",
+        "note": "Read the status definitions. The work-order authority in the exercise is simulated."
+      },
+      {
+        "label": "Clearway's wind technician opening",
+        "href": "https://job-boards.greenhouse.io/clearwayjobs/jobs/5220182007",
+        "note": "Look for the computerized service report in the role duties."
+      }
+    ],
+    "taskA": {
+      "title": "Write the engineering note",
+      "instruction": "Name the issued and proposed revisions, identify the report that supports Q-6, and state who reviews equivalency and who issues any revision."
+    },
+    "taskB": {
+      "title": "Write the incoming-shift note",
+      "instruction": "Name the issued and proposed revisions. State the current work-order status, the open item, who gets it and who issues any revision."
+    },
+    "rubricTitle": "Four checks for either track",
+    "rubricPassRule": "Pass by satisfying both common checks and both checks for the one track you chose.",
+    "rubricItems": [
+      "Common: Keep C issued and D proposed.",
+      "Common: State that D has no approval reference and leave issuance with the coordinator.",
+      "Track A: Link V-11 to Q-6 for C only. Treat D evidence as missing.",
+      "Track A: Identify Owen as engineering equivalency reviewer.",
+      "Track B: Keep WO-24 open and preserve the discrepancy in the service report.",
+      "Track B: Route the item to Mira as work-order status owner."
+    ],
+    "sampleAnswerALabel": "Electrical Engineers sample: ",
+    "sampleAnswerA": "WO-24 still uses P-9 revision C. The supplier's revision D is proposed and has no approval reference. V-11 covers Q-6 for revision C only. I would request matching Q-6 evidence for D and send the comparison to engineering reviewer Owen for the equivalency decision. The document coordinator issues any revised attachment after approval. I would preserve the current issued reference while the case remains open.",
+    "sampleAnswerBLabel": "Wind Turbine Service Technicians sample: ",
+    "sampleAnswerB": "WO-24 stays open. The issued attachment names P-9 revision C and the supplier sheet names proposed revision D. D has no approval reference. I would record both sources in the service report and route the unresolved item to site lead Mira, who controls status. The incoming shift still has the original attachment. Only the document coordinator issues a revised attachment after approval."
+  },
+  "faqs": [
+    {
+      "id": "degree",
+      "question": "Can I start in wind service without a four-year degree?",
+      "answer": "Yes, through a suitable technician route. BLS identifies postsecondary nondegree education and employer training as the typical route. Clearway has advertised a trainee grade in Vega, Texas, and level-specific requirements for an evening shift in Mojave, California. Those are two employer samples. If you are looking at a registered apprenticeship, verify the sponsor and the wages that begin when you are hired. If you are looking at a certificate, include tuition and ask employers whether they accept it before comparing start dates."
+    },
+    {
+      "id": "design",
+      "question": "Do wind technicians do electrical engineering?",
+      "answer": "Wind technicians can use electrical knowledge and work with technical records. Their assigned deliverable includes service and an accurate record of what they observed or completed. An electrical engineer can own design requirements or the engineering recommendation underlying a change. The roles work together when the crew's evidence raises a design question. Ask which outcome the job is expected to produce when the released document and the part at the site disagree."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare a field wage against an engineering salary?",
+      "answer": "Convert the technician's guaranteed schedule and rate to annual cash, then separate standby, shift premium and travel terms. Put base, vesting and the payout rules for any engineering bonus on the same sheet and use a single metro and level. Check what the company uses for advancement, such as the ability to own a service handoff or defend a verification package. A job made up of checklist closure or copying drawing changes may offer fewer chances to show next-level work. Compare the written review criteria alongside cash, benefits and expected hours."
+    },
+    {
+      "id": "credential",
+      "question": "Is GWO training the field equivalent of a PE license?",
+      "answer": "GWO training is an industry credential a wind employer may recognize. A PE is a state engineering practice license. A service report follows the site's assignment and review chain. In California, covered electrical permit or construction plans and final engineering reports call for licensed signing and sealing. Texas has a limited exemption for certain full-time utility or affiliate employees without final authority or ultimate responsibility for the specified designs, plans or specifications. Check which documents you would own and which training the employer accepts."
+    },
+    {
+      "id": "automation",
+      "question": "What can work-order and design software automate in 2026?",
+      "answer": "MaintainX Assist can draft an AI summary of completed work from the work order and the technician's notes. AutoCAD Electrical 2026 can compile a drawing list from project records. The technician checks whether a summary captures the observed discrepancy. The engineering reviewer decides if a part is equivalent, and the site lead retains control of the work-order status under the site's delegation. A polished summary cannot supply missing part approval."
+    },
+    {
+      "id": "work-setting",
+      "question": "What is the biggest real-world difference in the week?",
+      "answer": "Focus on the time and conditions in which you do the core work. A technician role can involve a substantial physical and schedule commitment at an assigned site. A design role can involve hours of revision review plus project visits or urgent requests. Read the exact site's essential functions. Ask for a real week's mix of desk time, service records, field travel and reviews. If one of those conditions would be unsustainable, check a neighboring role now, before making a major training purchase."
+    }
+  ],
+  "checklist": {
+    "title": "Check skills and physical conditions separately",
+    "summary": "Pick examples you can discuss from the skills list. Mark a separate set of questions about hours, physical access and supervision.",
+    "skillsHeading": "Skills you can show",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Read an engineering disposition",
+        "summary": "Connect one changed part identifier to the requirement and its evidence.",
+        "interviewQuestions": [
+          "Can I see a redacted equivalency review?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Write a shift handoff",
+        "summary": "Flag what the next shift cannot infer from a closed or open work order alone.",
+        "interviewQuestions": [
+          "What information must a new technician enter and who checks it?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Separate observation from judgment",
+        "summary": "Explain who confirms a disputed part reference.",
+        "interviewQuestions": [
+          "How do engineering and service hand findings back to each other?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions you can test",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Delivery deadlines",
+        "summary": "Consider whether you can tolerate reviews that depend on evidence you cannot obtain by yourself.",
+        "interviewQuestions": [
+          "Which assignments have vendor or site dependencies?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Site conditions",
+        "summary": "Check vertical access, travel and the work schedule before paying for training.",
+        "interviewQuestions": [
+          "What essential functions and schedule does this specific opening list?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Learning hours",
+        "summary": "Verify what will be paid, taught and supervised.",
+        "interviewQuestions": [
+          "Which classroom and field hours are paid and what fees remain mine?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who evaluates replacement equivalency, and would I prepare the technical disposition or only enter the approved change?",
+      "If an installed-part record conflicts with a work order, what would a trainee document, and who reviews the open item?"
+    ],
+    "crossTrackNote": "If fleet support appeals but the site conditions are a poor fit, compare work planning or engineering support roles. Check their actual travel and task requirements too.",
+    "offlinePrintHint": "Print a question for a site lead and a separate question for design engineering."
+  },
+  "tools": {
+    "title": "Decide which opening to investigate next",
+    "summary": "Find an actual site or engineering opening and use its requirements to decide what kind of career check helps next.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Map the activities you want to spend more time doing.",
+        "purposeHint": "Start here when you are still exploring which work to sample.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work style and what you need from your working environment.",
+        "purposeHint": "Use this if the nature of the week, team or work setting is the main decision.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the shortlist",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two occupations",
+        "description": "Choose two occupations and review their public profiles side by side.",
+        "purposeHint": "Open this when you have a new alternative you want to put beside one of these roles.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next actions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career interest worksheet",
+        "description": "Record an interview question and export the evidence you want to see from a target role.",
+        "purposeHint": "Use this just before a conversation with an employer, alumnus or program adviser.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Electrical Engineers",
+        "href": "/en/career/jobs/electrical-engineers"
+      },
+      {
+        "label": "Wind Turbine Service Technicians",
+        "href": "/en/career/jobs/wind-turbine-service-technicians"
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "U.S. definitions and career paths",
+      "links": [
+        {
+          "label": "BLS Electrical and Electronics Engineers",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm",
+          "note": "What They Do, Work Environment, How to Become One and Pay. May 2025 medians are occupation-specific."
+        },
+        {
+          "label": "Electrical Engineers occupational tasks",
+          "href": "https://www.onetonline.org/link/summary/17-2071.00",
+          "note": "O*NET-SOC 17-2071.00, Tasks and Sample of reported job titles."
+        },
+        {
+          "label": "Wind Turbine Service Technicians occupational tasks",
+          "href": "https://www.onetonline.org/link/summary/49-9081.00",
+          "note": "O*NET-SOC 49-9081.00, Tasks and Sample of reported job titles."
+        }
+      ]
+    },
+    {
+      "id": "employee-wages",
+      "title": "U.S. and state employee wage estimates",
+      "links": [
+        {
+          "label": "Electrical Engineers national wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00",
+          "note": "May 2025 OEWS, United States, annual wages, P10/P25/P50/P75/P90. Exact SOC 17-2071."
+        },
+        {
+          "label": "Electrical Engineers wage table, California",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00?st=CA",
+          "note": "May 2025 annual P50, California, $144,040. Exact SOC 17-2071."
+        },
+        {
+          "label": "Electrical Engineers wage table, New York",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00?st=NY",
+          "note": "May 2025 annual P50, New York, $119,010. Exact SOC 17-2071."
+        },
+        {
+          "label": "Wind Turbine Service Technicians national wages",
+          "href": "https://www.onetonline.org/link/localwages/49-9081.00",
+          "note": "May 2025 OEWS, United States, annual wages, P10/P25/P50/P75/P90. Exact SOC 49-9081."
+        },
+        {
+          "label": "Wind Turbine Service Technicians wage table, California",
+          "href": "https://www.onetonline.org/link/localwages/49-9081.00?st=CA",
+          "note": "May 2025 annual P50, California, $77,910. Exact SOC 49-9081."
+        },
+        {
+          "label": "Wind Turbine Service Technicians wage table, New York",
+          "href": "https://www.onetonline.org/link/localwages/49-9081.00?st=NY",
+          "note": "May 2025 annual P50, New York, $81,330. Exact SOC 49-9081."
+        }
+      ]
+    },
+    {
+      "id": "original-documents",
+      "title": "Industry documents, training and methods",
+      "links": [
+        {
+          "label": "BLS Wind Turbine Technicians",
+          "href": "https://www.bls.gov/ooh/installation-maintenance-and-repair/wind-turbine-technicians.htm",
+          "note": "Work Environment and How to Become One; field training and entry education."
+        },
+        {
+          "label": "DOE Wind Technician career profile",
+          "href": "https://www.energy.gov/cmei/systems/career-map-wind-technician",
+          "note": "Alternate titles, employer training and vocational work."
+        },
+        {
+          "label": "DOE Electrical Engineer career profile",
+          "href": "https://www.energy.gov/cmei/systems/career-map-electrical-engineer",
+          "note": "Wind applications of electrical engineering."
+        },
+        {
+          "label": "Clearway evening shift, Mojave, California",
+          "href": "https://job-boards.greenhouse.io/clearwayjobs/jobs/5116706007",
+          "note": "5116706007; role, status reporting and level-specific physical requirements."
+        },
+        {
+          "label": "Clearway technician / trainee, Vega, Texas",
+          "href": "https://job-boards.greenhouse.io/clearwayjobs/jobs/5220182007",
+          "note": "5220182007; trainee level and computerized service report sample."
+        },
+        {
+          "label": "Registered Apprenticeship for career seekers",
+          "href": "https://www.apprenticeship.gov/career-seekers",
+          "note": "Paid employment and instruction framework; verify individual sponsor availability."
+        },
+        {
+          "label": "Federal regular-rate overtime rule",
+          "href": "https://uscode.house.gov/us/usc/119-134/t29/s207/",
+          "note": "29 U.S.C. 207(a)(1)."
+        },
+        {
+          "label": "MaintainX work order statuses",
+          "href": "https://help.getmaintainx.com/complete-a-work-order",
+          "note": "Status definitions table, Open / On Hold / In Progress / Done. Vendor reference for the document state only."
+        },
+        {
+          "label": "Autodesk 2026 release notes",
+          "href": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Electrical-WhatsNew/files/GUID-9FE2D1C0-E1F2-414F-8672-43E001814EBE.htm",
+          "note": "Drawing List report behavior."
+        },
+        {
+          "label": "NCEES licensure",
+          "href": "https://ncees.org/licensure/"
+        },
+        {
+          "label": "California Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf",
+          "note": "Professional Engineers Act (2026), printed p. 13 / PDF page 13, § 6735.3(a): responsible-charge identification and signing, sealing and dating rules for covered electrical documents."
+        },
+        {
+          "label": "Texas Engineering Practice Act and rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf",
+          "note": "TBPELS Acts and Rules, effective June 18, 2026, printed/PDF page 13, §§ 1001.057–.059: scope of private-entity, utility-employee and scientist exemptions."
+        },
+        {
+          "label": "ABET accredited program lookup",
+          "href": "https://www.abet.org/accreditation/find-programs/"
+        },
+        {
+          "label": "GWO Basic Safety Training standard",
+          "href": "https://www.globalwindsafety.org/standards/basic-safety-training-standard"
+        },
+        {
+          "label": "Federal Student Aid: evaluate aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Cost of attendance, grants, work-study and loan comparisons."
+        },
+        {
+          "label": "May 2025 OEWS tables",
+          "href": "https://www.bls.gov/oes/tables.htm",
+          "note": "May 2025 National and State tables; SOC 17-2071 and 49-9081."
+        },
+        {
+          "label": "May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey coverage and definition of wages, including exclusions."
+        },
+        {
+          "label": "MaintainX Assist in the work order lifecycle",
+          "href": "https://help.getmaintainx.com/about-work-orders",
+          "note": "Work Order Summary heading. Vendor scope for drafting from completion notes, with accuracy warning. No site-specific adoption or authorization evidence."
+        }
+      ]
+    }
+  ]
+}

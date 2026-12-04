@@ -1,0 +1,565 @@
+{
+  "pairId": "driver-sales-workers-vs-light-truck-drivers",
+  "locale": "en",
+  "title": "Driver/Sales Worker vs. Light Truck Driver: Customer Orders or Delivery Handoffs?",
+  "description": "Compare route sales and light truck delivery by customer duties, driving conditions, U.S. wages, licensing and a five-minute order exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A store orders twelve cases and accepts all ten cases that arrive and asks for three more next week. One worker records a new customer request; another documents the shortage and tells dispatch what happened. Driver/sales work can combine a route with selling, order-taking or customer follow-up. Light truck driving centers on moving goods and completing a reliable delivery handoff. Some jobs overlap, so the important question is which customer decisions and delivery records belong to the advertised role.",
+    "roleA": {
+      "badgeTitle": "Driver/Sales Worker",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Route sales driver, route sales representative",
+      "keywords": "Customer order, route, product, sales record, delivery"
+    },
+    "roleB": {
+      "badgeTitle": "Light Truck Driver",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Delivery driver, light truck driver, package driver",
+      "keywords": "Shipping papers, load verification, proof of delivery, dispatch"
+    },
+    "interviewBoundaryTitle": "Ask what happens at the customer stop",
+    "interviewBoundaryQuestions": [
+      "Can the driver accept a new order or change a price, and who confirms stock before promising delivery?",
+      "Who resolves a shortage or rejected load, and what evidence does the delivery driver leave for dispatch?"
+    ],
+    "riasecBoundaryNote": "RCE represents the top three dimensions in FermatMind's occupation vectors. O*NET separately identifies a shorter RC code for light truck drivers. Interest is a starting point for exploration, not evidence of driving skill, credential eligibility or hiring suitability."
+  },
+  "topology": {
+    "title": "One customer stop, two different follow-ups",
+    "summary": "A delivery exception and a new sales request can arrive at the same stop. Keep them separate so the next team can see what happened today and what needs a future decision.",
+    "ariaLabel": "Three route-sales steps, a shared handoff and three delivery steps",
+    "leftZoneTitle": "Route sales",
+    "leftSteps": [
+      {
+        "title": "Understand the account",
+        "detail": "Check the order and the products assigned to the route. A customer may ask for a different quantity or information about an item."
+      },
+      {
+        "title": "Record the request",
+        "detail": "Capture the new request separately from the quantity delivered today. Price, stock and delivery authority may need confirmation from another person."
+      },
+      {
+        "title": "Follow up",
+        "detail": "Send the request to the sales desk or the designated account contact and track the response under the employer's procedure."
+      }
+    ],
+    "centerZoneTitle": "Shared customer record",
+    "upperBridge": {
+      "title": "Account request",
+      "line1": "Product, requested amount and desired date",
+      "line2": "Stock, price and acceptance status"
+    },
+    "lowerBridge": {
+      "title": "Delivery exception",
+      "line1": "Ordered and received quantities",
+      "line2": "Recipient confirmation and dispatch contact"
+    },
+    "rightZoneTitle": "Light truck delivery",
+    "rightSteps": [
+      {
+        "title": "Check the load",
+        "detail": "Compare the actual goods with the shipping papers and identify a mismatch before making assumptions about what the customer received."
+      },
+      {
+        "title": "Complete the handoff",
+        "detail": "Deliver the assigned goods and record the recipient's confirmation or exception as required by the employer."
+      },
+      {
+        "title": "Report unresolved work",
+        "detail": "Send a shortage, rejected item or delay to dispatch and keep the delivery record clear for the next shift."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences at the wheel and at the stop",
+    "summary": "Both roles can involve driving, unloading and contact with customers. Compare the scope of the assignment rather than assuming the title settles every duty.",
+    "roleAColumn": "Driver/sales worker",
+    "roleBColumn": "Light truck driver",
+    "expandButtonLabel": "Show 4 more rows",
+    "collapseButtonLabel": "Hide 4 rows",
+    "rows": [
+      {
+        "id": "outcome",
+        "dimension": "Work product",
+        "roleA": "A delivery record can be accompanied by a customer order, sales record or product follow-up, when those duties are assigned to the route.",
+        "roleB": "A verified load, receipt or delivery exception lets the distribution team see what arrived and what remains unresolved.",
+        "defaultVisible": true
+      },
+      {
+        "id": "customer",
+        "dimension": "Customer interaction",
+        "roleA": "A route-sales worker may inform regular customers about products or price changes, take orders or respond to concerns. Ask who can approve prices and commit stock.",
+        "roleB": "A delivery driver can confirm receipt and report a rejection or request. The driver's authority to change an order depends on the employer's process.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records",
+        "roleA": "A route list, product or price information, daily sales record, delivery van and hand truck can support the assigned work. Check what is actually provided.",
+        "roleB": "Shipping papers, delivery records, a van or light truck and a hand truck help the driver compare goods with the assigned load and document the handoff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tradeoff",
+        "dimension": "Cost of the work",
+        "roleA": "Driving and lifting can be interrupted by account questions or customer complaints. Ask how delivery time and sales duties fit into the route and which work is paid.",
+        "roleB": "Traffic, unloading and a missed receiving window can affect the rest of the route. Ask how loading time, delays and returned goods are recorded.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Decision boundary",
+        "roleA": "Taking a customer's request is different from confirming stock, price and delivery. Some employers give drivers authority to accept orders; others route them to a sales desk.",
+        "roleB": "Signing or obtaining a receipt is different from authorizing a new price or route. Ask which exceptions go to dispatch or the warehouse.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Training and entry",
+        "roleA": "Both occupations need a state driver’s license. BLS says a high school diploma or equivalent is typically needed, while some openings do not require one. O*NET places driver/sales workers in Job Zone 1–2. Ask how the employer teaches the route, products, records and customer communication.",
+        "roleB": "Both occupations need a state driver’s license. BLS says a high school diploma or equivalent is typically needed, with some opportunities that do not require one. A new driver may learn load checks, route communication and receipt procedures on the job. Check the assigned vehicle and use for any CDL requirement.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employer",
+        "dimension": "Employers and schedules",
+        "roleA": "Food service, wholesale and delivery employers can use route-sales work. Ask about territory, customer stops, paid loading time and whether performance includes sales or service measures.",
+        "roleB": "A parcel carrier, distributor or delivery business can use light trucks and vans. Ask about route start times, number of stops, lifting, dispatch coverage and how a delayed receiver changes the day.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Moving between the roles",
+        "roleA": "Delivery and route experience can transfer to a transport-focused role. Learn the target employer's shipping documents, load checks and exception process.",
+        "roleB": "Delivery and customer handoff skills can transfer to a sales route. Learn product information, order acceptance rules and the boundaries on customer promises.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A short delivery and a separate future request",
+    "summary": "This editorial scenario follows two records from a single customer stop. It gives different owners to the delivery exception and any new account order.",
+    "triggerLabel": "At the stop: ",
+    "triggerBody": "A store receives fewer cases than shown on the order and requests additional cases for the following week. The driver records the quantity actually delivered. In this practice organization, dispatch and the warehouse resolve the shortfall, while the sales desk checks stock and price for a new request.",
+    "triggerCaveat": "The order, employer rules and authority assignments are simulated. Actual payment, order acceptance and delivery procedures belong to the employer.",
+    "rows": [
+      {
+        "stage": "Document today's load",
+        "roleLabel": "Delivery driver",
+        "tone": "roleB",
+        "verifiedFacts": "The delivery record shows the ordered quantity and the quantity the recipient accepted.",
+        "openGaps": "The reason for the shortage has not been confirmed, and no replacement has been promised.",
+        "actionAndApproval": "Request recipient confirmation of the quantity received and send the exception to dispatch. The warehouse checks the missing goods under the employer's procedure."
+      },
+      {
+        "stage": "Record the future request",
+        "roleLabel": "Driver/sales worker",
+        "tone": "roleA",
+        "verifiedFacts": "The customer has requested a separate quantity for a later date.",
+        "openGaps": "Stock, price and authority to promise delivery are unknown.",
+        "actionAndApproval": "Send the request to the sales desk. Do not combine it with today's shortfall or describe it as an accepted order."
+      },
+      {
+        "stage": "Close or hand over",
+        "roleLabel": "Designated desk",
+        "tone": "roleB",
+        "verifiedFacts": "The delivery exception and new request have separate records and contacts.",
+        "openGaps": "Warehouse resolution and sales-desk confirmation have not yet been returned.",
+        "actionAndApproval": "In this practice process, dispatch records the warehouse outcome for the shortfall. The sales desk checks stock and price. A person authorized by the employer makes any delivery promise; unresolved items remain open for the next shift."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the handoff usable",
+    "recoveryAcceptanceCriteria": "The recipient-confirmed quantity, shortage, separate new request, named contacts and unresolved decisions can all be found in the record. In the practice organization, close the shortage only after dispatch records the warehouse outcome; accept the new request only after stock and price are checked and an authorized person confirms any delivery promise. If either decision is missing, leave that item open.",
+    "defenseLayerNote": "A delivery receipt, a customer request and an accepted future order are separate records. None alone authorizes a change in stock, price or route."
+  },
+  "payAndCerts": {
+    "title": "Compare pay and the actual vehicle requirements",
+    "summary": "National employee wages help frame an offer. The equipment, use and state determine the driving credentials to verify.",
+    "salaryHeading": "May 2025 U.S. annual employee wages",
+    "salaryBody": "The two wage distributions overlap. In U.S. dollars per year, the 10th, 25th, median, 75th and 90th percentiles were $22,590, $30,200, $38,770, $49,000 and $59,980 for driver/sales workers and $30,800, $37,270, $44,860, $52,310 and $80,310 for light truck drivers. The median difference is $6,090 per year between two national occupation groups; it does not predict an individual's pay after a job change. May 2025 OEWS covers wage and salary employees, excludes self-employed workers and measures straight-time gross pay. Overtime premiums, shift differentials, nonproduction bonuses and employer benefit costs are excluded. Commissions and production bonuses may be included.\n\nA route-sales offer can assign product follow-up or order-taking alongside driving. A delivery offer can specify stops, loading and documentation duties. Ask which hours are guaranteed, whether loading and delays are paid, and whether commission or another variable payment is part of the written offer. Do not assume every sales route pays commission or that a delivery job has no variable pay. A route that takes longer because of customer service can change the number of paid hours even when the posted hourly rate stays the same. The occupation statistics do not isolate an individual route's pay arrangement.\n\nCompare paid employer training and any self-funded course over the same first 60 months using their actual written terms. Add expected take-home wages, including paid training, and subtract your tuition, equipment, travel and financing costs. Show assumptions for hours, gaps, tax and start dates, and keep benefits separate. Do not count training pay twice or assume a future promotion. Ask which vehicle, supervised route and customer process the employer will teach. A course or training offer alone does not establish a license, job or later earnings.",
+    "certs": [
+      {
+        "name": "Federal CDL vehicle groups",
+        "officialScope": "Federal CDL groups depend on the vehicle or combination, weight ratings or weight, trailer thresholds and certain passenger or hazardous-material uses.",
+        "workplaceBoundary": "A route-sales or light-truck job title does not by itself decide whether a CDL or an endorsement is required. A vehicle below the large-vehicle threshold can still fall under Group C for specified uses.",
+        "verificationTips": "Obtain the assigned vehicle's ratings, trailer information and load or passenger use; verify the correct license with the issuing state.",
+        "officialLinks": [
+          {
+            "label": "FMCSA commercial driver license groups",
+            "href": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/drivers"
+          }
+        ]
+      },
+      {
+        "name": "California example",
+        "officialScope": "California DMV publishes commercial driver classes and endorsements and describes its state application process.",
+        "workplaceBoundary": "The California example applies to the vehicle and driving situation described by its rules. Do not infer a commercial class from the occupation name.",
+        "verificationTips": "Check the exact vehicle, trailer and required endorsements against DMV's classes and certification page.",
+        "officialLinks": [
+          {
+            "label": "California DMV commercial classes",
+            "href": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/commercial-driver-licenses-cdl/commercial-driver-license-classes-certifications/"
+          }
+        ]
+      },
+      {
+        "name": "New York example",
+        "officialScope": "New York DMV describes its CDL application process, including an existing NY driver license before applying for a commercial learner permit.",
+        "workplaceBoundary": "The application prerequisite does not establish that every delivery driver needs a CDL.",
+        "verificationTips": "Check the class, vehicle and application requirements with NY DMV before paying for training.",
+        "officialLinks": [
+          {
+            "label": "New York DMV CDL application",
+            "href": "https://dmv.ny.gov/driver-license/commercial-drivers/get-a-commercial-driver-license-cdl"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Put the specific route and vehicle in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Customer decisions",
+        "question": "Which customer requests can I accept, who verifies stock and price, and who is authorized to promise a delivery date?"
+      },
+      {
+        "label": "Vehicle and pay",
+        "question": "Which vehicle and load will I use, what license does that assignment require, and are loading and route delays paid?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Try the task and check the conditions",
+    "summary": "Choose a skill to practice and independently choose a condition to investigate. An interest in customers or driving does not settle the route's physical demands or hours.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "account",
+        "track": "roleA",
+        "label": "Separate a request from an order",
+        "summary": "On paper, record the product, amount and requested date. Mark stock, price and acceptance status without promising a delivery.",
+        "interviewQuestions": [
+          "Which requests can the driver accept and which must go to the sales desk?"
+        ]
+      },
+      {
+        "id": "load",
+        "track": "roleB",
+        "label": "Compare the load and paperwork",
+        "summary": "Read an order and a practice delivery ticket. Record the ordered and received quantities and calculate a shortfall without inventing its cause.",
+        "interviewQuestions": [
+          "How does a new driver report a mismatch before leaving the stop?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleB",
+        "label": "Write a usable exception note",
+        "summary": "Include the order identifier, recipient confirmation, unresolved item and the team that should respond. Ask another reader whether the next action is clear.",
+        "interviewQuestions": [
+          "Who follows an exception after the driver returns?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "physical",
+        "track": "roleB",
+        "label": "Loading, lifting and vehicle access",
+        "summary": "Ask about case weights, hand trucks, stairs and the amount of loading and unloading. Confirm which equipment and training the employer provides.",
+        "interviewQuestions": [
+          "What is a typical load and who helps when a delivery exceeds safe handling limits?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "track": "roleA",
+        "label": "Route starts and paid time",
+        "summary": "Ask when loading begins, whether time at the warehouse and delayed receiving are paid, and how the route changes when a stop takes longer.",
+        "interviewQuestions": [
+          "How are loading and customer delays recorded on the timesheet?"
+        ]
+      },
+      {
+        "id": "customer",
+        "track": "roleA",
+        "label": "Customer and sales expectations",
+        "summary": "Compare the time allocated for customer requests with the number of deliveries and any sales measures. Ask who handles a complaint or a price exception.",
+        "interviewQuestions": [
+          "What customer commitments can a driver make without approval?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which vehicle and duties belong to the opening?"
+    ],
+    "crossTrackNote": "Customer contact and delivery documentation can overlap. Check which duties, authority and working conditions are part of the actual offer.",
+    "offlinePrintHint": "Take one task question and one condition question to an employer conversation."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Start with the decision you need to make.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore interest in practical routes, records and customer work.",
+        "purposeHint": "Use it to describe activities you want to try.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on activities, work style and conditions.",
+        "purposeHint": "Use it when route schedules and customer contact matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare two jobs",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another occupation",
+        "description": "Put a related sales or transportation role beside one of these careers.",
+        "purposeHint": "Use it when another job is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare questions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Record your route questions",
+        "description": "Keep notes on the vehicle, loading, pay and customer authority.",
+        "purposeHint": "Use it before discussing an actual opening.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Driver/Sales Workers",
+        "href": "/en/career/jobs/driver-sales-workers"
+      },
+      {
+        "label": "Light Truck Drivers",
+        "href": "/en/career/jobs/light-truck-drivers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare pay for route sales and delivery?",
+      "answer": "Start with the written base rate, guaranteed paid hours and terms for overtime, bonus or commission. Do not assume every sales route pays commission. Ask which route duties, product knowledge and assessments affect the employer's grade or advancement. Check whether an entry role teaches customer orders or delivery exceptions instead of indefinite support work. Compare same-area, similar-level offers using guaranteed hours and paid weeks; list variable pay, unpaid gaps, travel costs and benefits separately."
+    },
+    {
+      "id": "difference",
+      "question": "Does a driver/sales worker always sell at every stop?",
+      "answer": "No. The occupational description includes selling or delivering goods and says some workers may take orders, collect payment or stock merchandise. Ask the employer which of those duties belong to the actual route."
+    },
+    {
+      "id": "license",
+      "question": "Does a light truck driver automatically need a CDL?",
+      "answer": "The job title alone does not answer that question. Federal CDL groups depend on the vehicle or combination, ratings or weight, and specified passenger or cargo uses. Get the assigned vehicle and load information and check the issuing state's rules."
+    },
+    {
+      "id": "transition",
+      "question": "Can a delivery driver move into route sales?",
+      "answer": "Delivery records and customer communication can transfer. Learn the employer's products, order acceptance and pricing rules, and ask who can promise stock or delivery. Experience on a route does not automatically authorize a new customer commitment."
+    },
+    {
+      "id": "conditions",
+      "question": "What work conditions should I compare?",
+      "answer": "Ask about loading and lifting, route start time, paid time at the warehouse, receiving windows and how delays affect the shift. A route-sales job can add customer follow-up; a delivery job can involve repeated handoffs and exceptions. The actual mix comes from the employer's assignment."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A digital delivery record can organize a receipt, and a spreadsheet can flag a mismatch between entered quantities. The driver still checks the load and handoff, reports exceptions and follows the employer's instructions. A customer request or software suggestion does not authorize a stock, price or route change. The cited sources do not establish replacement rates or adoption trends."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Make a paper route-work portfolio",
+    "summary": "Choose one track. The sources are public; these are paper analyses, not driving practice or work for a customer.",
+    "tracks": [
+      {
+        "id": "sales",
+        "title": "Route-sales track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET driver/sales task list and make a table of three distinct activities: delivery, customer information and recording a transaction. Cite the task for each and mark optional duties as optional."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use USDA's documentation examples page 3 to make a blank account request form with customer, product, quantity and desired date. Label stock, price and approval as unknown until the responsible desk confirms them."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compare FMCSA CDL groups with California DMV classes. Draw separate questions for vehicle weight, trailer and use. Cite the source for each question and write that a job title alone cannot answer them."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the BLS delivery-driver occupational overview to make a one-page interview brief covering route, employer sector and training. Include three questions whose answers need an actual offer: paid hours, customer authority and variable compensation."
+          }
+        ]
+      },
+      {
+        "id": "delivery",
+        "title": "Light truck delivery track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's light truck driver task list and make a table for load verification, delivery and exception reporting. Cite the source task for each; do not assume a particular employer uses all tasks."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use USDA's documentation examples page 3 to make a blank receipt checklist for goods, recipient comments, date and signature. Have a reader check each field against the source; do not enter real customer data."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compare FMCSA CDL groups with New York DMV's application prerequisites. Create a vehicle-and-use question list and a separate state application checklist. Do not assume the occupation title proves a CDL is required."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the BLS occupational overview to prepare a delivery-work brief identifying route, loading and working conditions. Add three questions for the actual offer: paid loading time, assigned vehicle and delay escalation."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "duties",
+      "title": "Occupation tasks and working conditions",
+      "links": [
+        {
+          "label": "O*NET Driver/Sales Workers",
+          "href": "https://www.onetonline.org/link/summary/53-3031.00"
+        },
+        {
+          "label": "O*NET Light Truck Drivers",
+          "href": "https://www.onetonline.org/link/summary/53-3033.00"
+        },
+        {
+          "label": "BLS Delivery Truck Drivers and Driver/Sales Workers",
+          "href": "https://www.bls.gov/ooh/transportation-and-material-moving/delivery-truck-drivers-and-driver-sales-workers.htm"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 national employee wages",
+      "links": [
+        {
+          "label": "Driver/sales wages",
+          "href": "https://www.onetonline.org/link/localwages/53-3031.00"
+        },
+        {
+          "label": "Light truck driver wages",
+          "href": "https://www.onetonline.org/link/localwages/53-3033.00"
+        },
+        {
+          "label": "OEWS methods, page 4",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "license",
+      "title": "Vehicle license requirements",
+      "links": [
+        {
+          "label": "FMCSA CDL groups",
+          "href": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/drivers"
+        },
+        {
+          "label": "California DMV commercial classes",
+          "href": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/commercial-driver-licenses-cdl/commercial-driver-license-classes-certifications/"
+        },
+        {
+          "label": "New York DMV CDL application",
+          "href": "https://dmv.ny.gov/driver-license/commercial-drivers/get-a-commercial-driver-license-cdl"
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Delivery documentation source",
+      "links": [
+        {
+          "label": "USDA delivery documentation examples, page 3",
+          "href": "https://www.ams.usda.gov/sites/default/files/media/DDPFormOverviewReimbursementClaimForm.pdf#page=3"
+        }
+      ]
+    }
+  ],
+  "desktopExercise": {
+    "sectionTitle": "A delivery with a customer request",
+    "summary": "Choose one track and work on paper for five minutes. The public source illustrates delivery documentation; the order and quantities below are editorial practice inputs.",
+    "publicLinksHeading": "Public form examples: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "USDA Agricultural Marketing Service, Documentation Examples, page 3",
+        "href": "https://www.ams.usda.gov/sites/default/files/media/DDPFormOverviewReimbursementClaimForm.pdf#page=3",
+        "note": "The page illustrates a delivery ticket and proof-of-delivery fields. It does not contain this exercise’s order."
+      }
+    ],
+    "factSummaryHeading": "Offline order and delivery card: ",
+    "factSummarySegments": [
+      {
+        "text": "The source page illustrates a delivery ticket with driver, delivery destination and received-by fields. Its proof-of-delivery example includes goods description, recipient comments, date, signature and time. These are examples of documentation, not a universal form requirement."
+      },
+      {
+        "text": "Practice order 418 is for 12 cases of shelf-stable juice for Cedar Market. The driver arrives with 10 cases. The store accepts all 10 but asks for 3 additional cases next week. Practice employer rules: the driver records the quantity received and asks the recipient to confirm it. The sales desk may accept a new order only after checking stock and price. Dispatch resolves the two-case shortfall with the warehouse. The next-week price, available stock and who can promise delivery are unknown."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Record the account request",
+      "instruction": "Calculate the current shortage. Write one account handoff that distinguishes the two missing cases from the separate request for next week, and identifies who must check the new order."
+    },
+    "taskB": {
+      "title": "Track B: Complete the delivery handoff",
+      "instruction": "Calculate the current shortage. Write a delivery exception note that identifies the received quantity, recipient confirmation and the team responsible for resolving the shortfall."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common items and both items for that track.",
+    "rubricItems": [
+      "Common: State the 12 cases ordered, 10 received and two-case shortfall.",
+      "Common: Keep the three-case future request separate and leave price and stock unknown.",
+      "Track A: Send the new request to the sales desk for stock and price checks before acceptance.",
+      "Track A: Do not promise next-week delivery; identify the unresolved promise authority.",
+      "Track B: Record the 10 cases received and request recipient confirmation.",
+      "Track B: Route the two-case shortage to dispatch and the warehouse; do not mark it resolved."
+    ],
+    "sampleAnswerALabel": "Route-sales sample: ",
+    "sampleAnswerA": "Order 418 requested 12 cases and Cedar Market received 10, leaving two cases short. Account handoff to the sales desk: the store separately requests three cases next week. Check stock and price before accepting that new order, and confirm who can promise a delivery date. Do not fold the request into the two-case shortfall or treat either as already resolved. Ask dispatch and the warehouse to follow the missing cases. Both the future price and the stock position remain unknown in this practice record.",
+    "sampleAnswerBLabel": "Delivery sample: ",
+    "sampleAnswerB": "Delivery exception for order 418: 12 cases were ordered, 10 were delivered and the recipient should confirm receipt of those 10. Two cases remain short. Send the exception to dispatch and the warehouse for resolution, and keep it open until they report the outcome. The store separately requested three cases next week; refer that request to the sales desk rather than changing today’s received quantity. Future stock and price are unknown, and no one has been identified as authorized to promise delivery."
+  }
+}

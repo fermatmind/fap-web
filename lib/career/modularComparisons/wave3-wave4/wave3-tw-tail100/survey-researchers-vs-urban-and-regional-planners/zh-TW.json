@@ -1,0 +1,644 @@
+{
+  "pairId": "survey-researchers-vs-urban-and-regional-planners",
+  "locale": "zh-TW",
+  "title": "調查研究員 vs 都市與區域規劃人員：問卷顯示支持，都市計畫就能改嗎？",
+  "shortTitle": "調查研究員 vs 都市與區域規劃人員",
+  "description": "比較臺灣調查問卷的分母、版次與加權，和都市計畫公開展覽的書面意見、提會與核定。附五分鐘紙面練習。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "一張問卷寫有不少人支持新自行車道，公開說明會卻有人提出另一個做法。調查研究員追的是哪些題本可比、有效份數、比例和解讀限制；都市與區域規劃人員把方案和個別意見放進程序，核圖說、受理與審議。若喜歡核每個答案如何取得，做一張調查結果備忘；若想追方案經過哪些討論才正式決定，做一份意見及提會清冊。",
+    "roleA": {
+      "badgeTitle": "調查研究員",
+      "riasecLabel": "何倫 ICE",
+      "aliases": "查調查研究、訪問督導或研究助理",
+      "keywords": "問卷版本、市話手機、有效樣本、權數"
+    },
+    "roleB": {
+      "badgeTitle": "都市與區域規劃人員",
+      "riasecLabel": "何倫 IEC",
+      "aliases": "查都市計畫、城鄉計畫、區域規劃",
+      "keywords": "書面意見、圖說、提會、核定"
+    },
+    "interviewBoundaryTitle": "看一張調查發布稿，再看一張意見處理表",
+    "interviewBoundaryQuestions": [
+      "兩版問卷有一題不同，你會負責重算還是回訪？",
+      "說明會意見和展期書面如何分欄？未確認提會時由誰接手？"
+    ],
+    "riasecBoundaryNote": "何倫碼只提示可能偏好的活動。自評興趣可用來選試做；學經歷、工作要求及授權仍要另核。"
+  },
+  "topology": {
+    "title": "先辨統計比例和書面意見",
+    "summary": "調查端交問卷口徑及適用範圍，規劃端依程序整理展期書面意見及草案。即使議題相同，也不能拿問卷的支持率填在計畫核定欄。",
+    "ariaLabel": "調查研究員與都市與區域規劃人員交件對照",
+    "leftZoneTitle": "調查研究員",
+    "leftSteps": [
+      {
+        "title": "核有效版",
+        "detail": "新版可比，舊版及漏答留原因"
+      },
+      {
+        "title": "附兩個口徑",
+        "detail": "寫等權與指定權數分母"
+      },
+      {
+        "title": "交研究主持人",
+        "detail": "核用途及發布限制才可改稿"
+      }
+    ],
+    "centerZoneTitle": "交接證據",
+    "upperBridge": {
+      "title": "調查結果備忘",
+      "line1": "問卷版、有效數與權數",
+      "line2": "用來理解意見，不代程序"
+    },
+    "lowerBridge": {
+      "title": "書面意見清冊",
+      "line1": "展期與到件、意見及回應",
+      "line2": "依案型送請權責者處理"
+    },
+    "rightZoneTitle": "都市與區域規劃人員",
+    "rightSteps": [
+      {
+        "title": "對展示期與書面證據",
+        "detail": "辨正式收件與說明會口述資料"
+      },
+      {
+        "title": "保留計畫版與案次",
+        "detail": "意見、回應及附圖可回查"
+      },
+      {
+        "title": "交承辦再排審議",
+        "detail": "分提會、審議、核定日期"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "用一份道路提案對照兩條工作",
+    "summary": "私人調查、學術調查及都計公部門案各有資料用途。問能否掌握設計，還是由你負責會議與圖件。",
+    "roleAColumn": "調查研究員",
+    "roleBColumn": "都市與區域規劃人員",
+    "expandButtonLabel": "展開其餘 3 項",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "dimension": "日常交件",
+        "roleA": "問卷框架、測試、有效樣本口徑、交檔和說明。在公開報告上留來源、日期及不能下結論的情形。",
+        "roleB": "計畫書與圖、現況整理、意見清冊、方案比較及審議紀錄，讓承辦能找到每一筆怎麼回應。",
+        "id": "row-1",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "自己的數字怎麼來",
+        "roleA": "把每份答卷的版本、是否答題、重複與未知分開。若設權數，讓讀者能看到分母、中間值和使用限制。",
+        "roleB": "按公開展覽、通盤檢討前蒐集或說明會另記來源。單件意見可能有多項訴求，件數是程序跟催資料。",
+        "id": "row-2",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "一線工具",
+        "roleA": "問卷系統、資料字典、加權表及 R。政大趨勢圖方法文件分市話與手機，趨勢加權另有母體基準。",
+        "roleB": "用地理圖層、公開展覽文書、收文編號及都委會表格，按案次對照圖版或待會議狀態。",
+        "id": "row-3",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "學歷與用人",
+        "roleA": "中研院專任調查研究人員樣本列博士或同等，訪問員另依面試、訓練及初訪驗收。規劃研究和執行的學經歷差很多。",
+        "roleB": "臺中都發局一份城鄉計畫科約用列指定相關科系大學畢業、經驗不拘，文件、圖件與委員會的實務可從助理學。",
+        "id": "row-4",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "誰能接受或否決",
+        "roleA": "調查主持人依實際委託、問卷、樣本及資料用途決定能否引用。原始個別答卷與彙整說明有各自權限。",
+        "roleB": "規劃可研擬及送件。主要計畫公開展覽三十天並開說明會，符合展期書面條件的意見由委員會參考，正式審議、核定依都市計畫法與適用層級。",
+        "id": "row-5",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "面對缺件",
+        "roleA": "有一版題目不相容、漏答或來源不明時單列，若不能追回，清楚寫新版指標不涵蓋那些答案。",
+        "roleB": "規劃若少收件證明、權責人或附圖，應確認補件及卷宗標示；口頭紀錄可留參考，依流程追書面。",
+        "id": "row-6",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "轉職補強",
+        "roleA": "規劃人的政策背景可幫忙訂問法；再補題序、抽樣和可重算的估計，避免把自選意見當隨機樣本。",
+        "roleB": "調查人可帶清冊、議題分類和匿名處理，再練圖說、法定展期、審議和公告的差異。",
+        "id": "row-7",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "工作代價",
+        "roleA": "追訪、查題序、標注與更版可能來回多次。若喜歡問卷但不想追疑義，問實際分工有多少田野及品管。",
+        "roleB": "案子可能反覆被要求補方案或交代意見。對法規、文件順序及公開會議沒耐心的人，先看案期與交件責任。",
+        "id": "row-8",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "十八份有效問卷與五件程序意見",
+    "summary": "情境模擬。規劃想引用對自行車道的意見，先分問卷結果和公開展覽意見。",
+    "triggerLabel": "十二月三日上午十時，草案尚未排入會議：",
+    "triggerBody": "問卷 S2 共收二十四份，其中十八份新版有效、四份舊版不相容、兩份新版漏答。有效北區十人中八人支持，南區八人中四人支持。意見冊 C2 五件中四件是展期有收件證明的書面意見，一件是說明會口頭紀錄。保留原件，草案 v3 未排會也未核定。",
+    "triggerCaveat": "數字、題本及權責自編。指定北區每份權數 1、南區每份 2，只作試算。",
+    "rows": [
+      {
+        "stage": "證明問卷可比",
+        "roleLabel": "調查研究員",
+        "verifiedFacts": "十八份符合版本和答題條件。",
+        "openGaps": "四舊版不合兩漏答；未知是否代表全區。",
+        "actionAndApproval": "附等權與題設權數估計請主持人覆核。",
+        "tone": "roleA"
+      },
+      {
+        "stage": "核意見來源",
+        "roleLabel": "都市與區域規劃人員",
+        "verifiedFacts": "五件有四件展期書面、一件口頭。",
+        "openGaps": "口頭資料尚無正式書面。",
+        "actionAndApproval": "書面進程序清冊，口頭留參考，交規劃承辦。",
+        "tone": "roleB"
+      },
+      {
+        "stage": "核對會議狀態",
+        "roleLabel": "文件承辦",
+        "verifiedFacts": "保留 v3 及兩份原始清冊。",
+        "openGaps": "無排會或核定證據。",
+        "actionAndApproval": "待相應文書確定再改排會、審議或核定。",
+        "tone": "roleA"
+      }
+    ],
+    "recoveryAcceptanceTitle": "可以用哪個比例？",
+    "recoveryAcceptanceCriteria": "研究回清冊條件及權數，呈交組內限制後再看是否引用；程序描述可用件數標狀態，勿把它變成全體意見分布。核對收到及排會文件後再更新卷宗。",
+    "defenseLayerNote": "問卷百分比有指定樣本和權數，收件進度只有行政分母。兩份條件在讀者拿到報告時都要看得見。"
+  },
+  "payAndCerts": {
+    "title": "調查及都市規劃的收入看聘期與交付",
+    "summary": "薪資表把調查訪談與其他研究工作分組，也把景觀、都市和交通規劃放在同一列。",
+    "salaryHeading": "廣告及市場研究和工程服務的廣組",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3 統計調查訪談人員，114 年 7 月平均經常性薪資為新臺幣 40,206 元，113 年全年均在職者平均薪資所得 57.6 萬元，表 15 廣告業及市場研究業同列 39,687 元、55.7 萬元；研究發展服務業子欄未揭露。訪談列僅提供田野執行參考。表 3 景觀設計師、都市及交通規劃師 51,464 元、69.8 萬元，表 15 建築、工程服務及技術檢測、分析服務業同列 48,623 元、63.4 萬元。兩職皆無精確對位，公部門約用與學術專任可先看公開聘法。\n\n調查按期、按月或計畫執行，薪資依職級、案期、夜間和跨點而異。外訪交通、受訪者酬謝、通訊及調查經費列另一欄。規劃按職等、月薪或期限聘任；顧問收入另核加班或專案獎金，機關樣本查公告職等與聘期。\n\n用同城同級的固定年額、可保證月份及每週實際工時估。能負責調查設計或規劃整套成果時，再對應書面薪級。若只做訪問、繪圖或資料登錄，按助理情境比；先算一案不續約與獎金變動對收入的影響。",
+    "certs": [
+      {
+        "name": "調查研究員及面訪員聘法",
+        "officialScope": "調查研究專題中心專任研究職公開樣本要博士或同等；面訪員樣本須面試、參與計畫訓練及初訪驗收才能正式作業。",
+        "workplaceBoundary": "工作、訓練及個別資料的使用授權分開。訪問案的資格不能推為研究職條件。",
+        "verificationTips": "查你會接到問卷、受訪資料或設計是否有專案責任。",
+        "officialLinks": [
+          {
+            "label": "中研院調查研究專題中心｜專任研究員招募",
+            "href": "https://www.rchss.sinica.edu.tw/main/posts/13529"
+          },
+          {
+            "label": "中研院調查研究專題中心｜面訪員招募",
+            "href": "https://survey.sinica.edu.tw/?lang=zh&p=21380"
+          },
+          {
+            "label": "中研院調查研究專題中心｜調查執行簡介",
+            "href": "https://srod.survey.sinica.edu.tw/?page_id=2"
+          }
+        ]
+      },
+      {
+        "name": "都市計畫技師、約用及計畫核定",
+        "officialScope": "都市計畫技師依考試規則附表，持證後另依技師法執業。基層約用人員按機關公告條件。",
+        "workplaceBoundary": "圖說簽證、委員會審議與核定主管機關是不同責任。程序要依適用計畫種類與權責。",
+        "verificationTips": "請雇主說哪種案須簽證、誰送都委會、誰能核定。",
+        "officialLinks": [
+          {
+            "label": "考試院｜技師考試規則與附表一",
+            "href": "https://law.exam.gov.tw/LawContent.aspx?id=FL016893"
+          },
+          {
+            "label": "技師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?kw=%E6%8A%80%E5%B8%AB%E6%B3%95&pcode=J0030022"
+          },
+          {
+            "label": "都市計畫法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070001"
+          },
+          {
+            "label": "臺中市都市發展局｜城鄉計畫科約用",
+            "href": "https://www.ud.taichung.gov.tw/28928/28931/28943/3386837"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿到聘用條件後逐項比",
+    "interviewChecklistQuestions": [
+      {
+        "label": "薪資與津貼",
+        "question": "出版前或外勤旺季有沒有額外工時？"
+      },
+      {
+        "label": "聘期",
+        "question": "問卷案期或規劃顧問契約多久，保證幾個月？"
+      },
+      {
+        "label": "升級",
+        "question": "研究設計、方案或會議承辦各對什麼職等？"
+      },
+      {
+        "label": "權責",
+        "question": "個別問卷與書面意見分別由誰核、誰能對外？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你想負責百分比，還是誰何時提會？",
+    "summary": "先選兩個有興趣的交件，再用真實聘約的作息、工作地點及主管責任確認。",
+    "skillsHeading": "技能｜想負責的成果",
+    "conditionsHeading": "條件｜想維持的安排",
+    "skillsOptions": [
+      {
+        "id": "item-1",
+        "track": "roleA",
+        "label": "核一筆問卷是否可用",
+        "summary": "確認版本、漏答及分母，留下剔除依據。",
+        "interviewQuestions": [
+          "雙版本怎麼審？"
+        ]
+      },
+      {
+        "id": "item-2",
+        "track": "roleA",
+        "label": "帶著樣本限制做簡報",
+        "summary": "數字之外還有能說和不能說的對象。",
+        "interviewQuestions": [
+          "研究口徑如何覆核？"
+        ]
+      },
+      {
+        "id": "item-3",
+        "track": "roleB",
+        "label": "能在卷宗內找回書面件",
+        "summary": "看日期、收件狀態、議題與案次。",
+        "interviewQuestions": [
+          "展期外資料如何另存？"
+        ]
+      },
+      {
+        "id": "item-4",
+        "track": "roleB",
+        "label": "會區隔會議與核定",
+        "summary": "跟案件版本、審議結果和通知不同。",
+        "interviewQuestions": [
+          "何人發文及維護狀態？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "item-1",
+        "track": "roleA",
+        "label": "接受反覆修題及追回答",
+        "summary": "要跟訪問、方法與主持人確認，修完可能重開分析。",
+        "interviewQuestions": [
+          "新手是成為訪問員還是具設計時段？"
+        ]
+      },
+      {
+        "id": "item-2",
+        "track": "roleB",
+        "label": "能長期跟一個計畫",
+        "summary": "說明會、審議、附件補正會拉長時間。",
+        "interviewQuestions": [
+          "案期多久、會議何時開？"
+        ]
+      },
+      {
+        "id": "item-3",
+        "track": "roleB",
+        "label": "願釐清不同機關責任",
+        "summary": "各單位管使用、圖面、施工與審議。",
+        "interviewQuestions": [
+          "規劃者需到場幾次？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "兩版問卷有一題不同，你會負責重算還是回訪？",
+      "說明會意見和展期書面如何分欄？未確認提會時由誰接手？"
+    ],
+    "crossTrackNote": "想關注政策又想做實證，可找市政調查、規劃顧問研究組或交通調查，先問你主責第一份問卷或最後一份規劃案。",
+    "offlinePrintHint": "紙上各選一項技能和條件，拿實際職缺確認。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜自行車道提案，有兩份統計不能混",
+    "summary": "五分鐘任選一軌。可看 SRDA 調查研究設計的問卷定稿與訪問欄、都委會公開意見表；本題數據全為自編。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開工作材料：",
+    "publicLinks": [
+      {
+        "label": "中研院 SRDA｜第 55 次研究設計",
+        "href": "https://srda.sinica.edu.tw/file/9725dbed-2e6f-4810-afe1-4e15a1c90ce9#page=1",
+        "note": "可讀調查時間及市話、手機電話訪問。"
+      },
+      {
+        "label": "內政部都委會｜公開陳情意見明細表",
+        "href": "https://www.nlma.gov.tw/filesys/file/chinese/committee/cpc/record/609record.pdf#page=20",
+        "note": "可定位意見、理由、建議和專案小組審查意見。"
+      },
+      {
+        "label": "政大選研中心｜2026 年 6 月趨勢資料研究方法",
+        "href": "https://esc.nccu.edu.tw/upload/44/doc/6960/%E9%87%8D%E8%A6%81%E6%94%BF%E6%B2%BB%E6%85%8B%E5%BA%A6%E5%88%86%E4%BD%88%E8%B6%A8%E5%8B%A2%E5%9C%96%E8%B3%87%E6%96%99%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%AA%AA%E6%98%8E(methodology)202606.pdf#page=1"
+      }
+    ],
+    "factSummaryHeading": "離線資料：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：十二月三日十時，S2 共收二十四份，十八新版有效、四舊版不合、兩新版漏答；有效北十份八支持、南八份四支持。C2 五件，四件展期有收件證明的書面件、一件說明會口頭。保留原件，草案 v3 未排會或核定。"
+      },
+      {
+        "text": "A 軌卡：北每份權重 1、南每份 2。有效範圍內算等權、加權比例，標示限制，交研究主持人。"
+      },
+      {
+        "text": "B 軌卡：以五件作行政分母，正式書面列四件，口頭另存參考；交規劃承辦，收到排會或核定文書才更新相應欄。"
+      }
+    ],
+    "taskA": {
+      "title": "A軌｜問卷結果備忘",
+      "instruction": "列時點、有效與排除來源、北南支持數、C2 與草案、原件。算等權和加權，寫推估界線及覆核人。"
+    },
+    "taskB": {
+      "title": "B軌｜意見處理清冊",
+      "instruction": "列時點、有效與排除來源、北南支持數、C2 與草案、原件。算書面件占比、分類與下一手，以及何時更新。"
+    },
+    "rubricTitle": "展開評分與雙軌樣答",
+    "rubricHeading": "各軌四個核對點",
+    "rubricPassRule": "所選軌道同時符合共用兩點及該軌兩點即可。",
+    "rubricItems": [
+      "共用：十二月三日十時，S2 二十四份、有效十八，四舊版兩漏答；北八／十、南四／八。",
+      "共用：C2 四書面一口頭；原件留，v3 未排會、未核定。",
+      "A軌：等權 12÷18 約 66.7%，北權 1 南權 2，加權 16÷26 約 61.5%。",
+      "A軌：只限本批有效，不能推全市；研究主持人覆核。",
+      "B軌：4÷5＝80% 是展期書面件占比，口頭另存參考。",
+      "B軌：交規劃承辦，依相應文書再更新排會或核定。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "十二月三日十時，S2 收二十四，十八有效、四舊版不合、兩新版漏答。北八／十、南四／八。C2 共五件，四展期書面有收件證明、一口頭，留原件，v3 未排會、未核定。等權 12÷18 約 66.7%；北權 1 南權 2，加權 (8＋4×2)÷(10＋8×2) 約 61.5%。只限本批有效，不能推全市，交研究主持人。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "十二月三日十時，S2 二十四份中十八有效、四舊版不合、兩新版漏答，北八／十與南四／八。C2 五件，四展期書面有收件證明、一口頭，留原件，v3 未排會及核定。書面 4÷5＝80% 是行政占比，口頭另列參考。交規劃承辦，等正式文書到，再分別更新排會及核定。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週做一份研究發表稿或規劃卷宗",
+    "summary": "公開研究設計、方法及會議紀錄可看；離線用以下欄與自編資料。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "調查研究員",
+        "badge": "調查研究員",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交兩版問卷對照表。讀 SRDA 研究設計第 1 頁問卷定稿、訪問期間與模式。離線列定稿、訪問起訖、市話及手機，再加自己兩個版號。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交一份過錄字典。讀中研院社會變遷調查第八期第三次執行報告第 33 頁，另造六筆來電紀錄。表中須能區分有效、拒答、漏答、不記得及應跳，請同伴逐筆重判。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交可重算的加權工作表。讀政大選研中心 2026 年 6 月方法第 1 頁加權段，另造市話 6 筆、手機 5 筆示例並自行指定不同權數。列原筆數、權數合計、加權結果及與原研究方法的差異。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交一頁發布備忘和版次索引。用新字典及工作表放入未加權與示例加權兩欄，對照調查時段、缺答範圍與限制。請同伴從摘要回查任一筆排除理由並重算，主持人欄保留待核。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "都市與區域規劃人員",
+        "badge": "都市與區域規劃人員",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交陳情欄位表。看都委會公開明細，離線列編號、位置、理由、建議及審查，造兩筆書面和一筆口頭。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交圖說版本與議題卡。用同一街道自編兩個方案，對應意見及可能影響的使用者。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交三階段狀態表。按都市計畫法及公開會議資料寫排會、審議、核定與可對照文書。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交可手交的待審卷。請同伴能從一筆意見找到來源、圖版和回應，再指出不能填核定的一欄。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "把選擇落到下一步",
+    "summary": "看兩份職責與資料出口，再選清楚的下一步。",
+    "cards": [
+      {
+        "id": "compare",
+        "href": "/zh-TW/career/compare",
+        "meta": "換職業",
+        "badge": "比較兩職",
+        "tone": "roleA",
+        "title": "比較別的調查與規劃",
+        "description": "可換成市場研究、規劃顧問、政策分析。",
+        "purposeHint": "可換成市場研究、規劃顧問、政策分析。",
+        "ctaLabel": "前往職業對比"
+      },
+      {
+        "id": "worksheet",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet",
+        "meta": "留證據",
+        "badge": "探索工作表",
+        "tone": "neutral",
+        "title": "記錄抽樣及會議門檻",
+        "description": "列試做比較、聘期與明確覆核人。",
+        "purposeHint": "列試做比較、聘期與明確覆核人。",
+        "ctaLabel": "填寫探索工作表"
+      },
+      {
+        "id": "holland",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "meta": "看興趣",
+        "badge": "何倫 60 題",
+        "tone": "accent",
+        "title": "挑更在意的工作活動",
+        "description": "何倫 60 題用來整理訪談、推論及協作偏好。",
+        "purposeHint": "何倫 60 題用來整理訪談、推論及協作偏好。",
+        "ctaLabel": "開始何倫 60 題"
+      },
+      {
+        "id": "career94",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "meta": "看條件",
+        "badge": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核研究自由和工作環境",
+        "description": "比較對外說明、出訪與工作週期。",
+        "purposeHint": "比較對外說明、出訪與工作週期。",
+        "ctaLabel": "前往職業測試"
+      }
+    ],
+    "profileLinksLabel": "分別查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "調查研究員",
+        "href": "/zh-TW/career/jobs/survey-researchers"
+      },
+      {
+        "label": "都市與區域規劃人員",
+        "href": "/zh-TW/career/jobs/urban-and-regional-planners"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "我想聽民眾意見，選調查或規劃？",
+      "answer": "想知道題目怎麼問、樣本怎麼來，就選調查。想把圖說、意見及處理放進法定程序，就先看規劃。"
+    },
+    {
+      "id": "entry",
+      "question": "做過問卷能做城鄉計畫嗎？",
+      "answer": "經驗可用在居民意見與現況調查。機關約用會列科系、聘法；顧問要看圖說及地方程序，技師另查應考及執業。"
+    },
+    {
+      "id": "authority",
+      "question": "問卷支持就表示政策會通過嗎？",
+      "answer": "有權數仍只支持調查能回答的問題。計畫要依程序審議及核定，書面意見與口頭紀錄各留來源。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "調查研究和規劃怎麼比收入？",
+      "answer": "列保證月給、保證聘期、津貼及不保證獎金。看誰負責設計、成果與程序和相關職級，只有助理分工則採支援待遇。同城同級再比年額與會議、訪問、外勤工時。"
+    },
+    {
+      "id": "workday",
+      "question": "兩種工作都需要開很多會嗎？",
+      "answer": "調查看研討、試訪和研究成果報告，規劃看說明會及跨機關審議。面談可問哪部分屬固定時段，哪部分需臨時配合。"
+    },
+    {
+      "id": "transition",
+      "question": "把調查結果交給規劃時最少附什麼？",
+      "answer": "附問卷版本、有效分母、加權、涵蓋對象與限制。規劃可另寫書面件資訊和審議階段，引用不改其性質。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年圖層與加權工具能替你決定採用方案嗎？",
+      "answer": "R 可重算指定權數，QGIS 可對照圖層。權數適用、書面件證據、審議及核定仍須人依各自權責查。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "職類別薪資調查",
+      "links": [
+        {
+          "label": "勞動部發布及定義",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "表 3｜規劃廣組",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "表 3｜調查訪談廣組",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=33"
+        },
+        {
+          "label": "表 15｜規劃工程服務子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=142"
+        },
+        {
+          "label": "表 15｜調查訪談市場研究子欄",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=147"
+        }
+      ]
+    },
+    {
+      "id": "survey",
+      "title": "調查設計、用人與加權",
+      "links": [
+        {
+          "label": "中研院 SRDA｜第 55 次研究設計",
+          "href": "https://srda.sinica.edu.tw/file/9725dbed-2e6f-4810-afe1-4e15a1c90ce9#page=1",
+          "note": "可讀調查時間及市話、手機電話訪問。"
+        },
+        {
+          "label": "政大選研中心｜2026 年 6 月趨勢資料研究方法",
+          "href": "https://esc.nccu.edu.tw/upload/44/doc/6960/%E9%87%8D%E8%A6%81%E6%94%BF%E6%B2%BB%E6%85%8B%E5%BA%A6%E5%88%86%E4%BD%88%E8%B6%A8%E5%8B%A2%E5%9C%96%E8%B3%87%E6%96%99%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E8%AA%AA%E6%98%8E(methodology)202606.pdf#page=1"
+        },
+        {
+          "label": "政大選研中心｜政黨偏好趨勢及研究方法",
+          "href": "https://esc.nccu.edu.tw/PageDoc/Detail?fid=7802&id=6964"
+        },
+        {
+          "label": "中研院調查研究專題中心｜調查執行簡介",
+          "href": "https://srod.survey.sinica.edu.tw/?page_id=2"
+        },
+        {
+          "label": "中研院調查研究專題中心｜面訪員招募",
+          "href": "https://survey.sinica.edu.tw/?lang=zh&p=21380"
+        },
+        {
+          "label": "中研院調查研究專題中心｜專任研究員招募",
+          "href": "https://www.rchss.sinica.edu.tw/main/posts/13529"
+        },
+        {
+          "label": "R 官方文件｜weighted.mean",
+          "href": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/weighted.mean.html"
+        },
+        {
+          "label": "中研院｜社會變遷基本調查過錄基本原則",
+          "href": "https://www2.ios.sinica.edu.tw/sc/cht/download-tscs22.pdf#page=33",
+          "note": "第八期第三次執行報告，區分漏答、不知道／不記得、拒答、跳答，供四週作品，不用原始受訪資料。"
+        }
+      ]
+    },
+    {
+      "id": "planning",
+      "title": "都市規劃程序與交付",
+      "links": [
+        {
+          "label": "內政部都委會｜公開陳情意見明細表",
+          "href": "https://www.nlma.gov.tw/filesys/file/chinese/committee/cpc/record/609record.pdf#page=20",
+          "note": "可定位意見、理由、建議和專案小組審查意見。"
+        },
+        {
+          "label": "都市計畫法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070001",
+          "note": "第 19、20 條，主要計畫展期書面意見、審議與核定。"
+        },
+        {
+          "label": "臺中市都市發展局｜城鄉計畫科約用",
+          "href": "https://www.ud.taichung.gov.tw/28928/28931/28943/3386837"
+        },
+        {
+          "label": "考試院｜技師考試規則與附表一",
+          "href": "https://law.exam.gov.tw/LawContent.aspx?id=FL016893"
+        },
+        {
+          "label": "技師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?kw=%E6%8A%80%E5%B8%AB%E6%B3%95&pcode=J0030022"
+        },
+        {
+          "label": "QGIS 手冊｜坐標參考系統",
+          "href": "https://docs.qgis.org/latest/en/docs/user_manual/working_with_projections/working_with_projections.html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,602 @@
+{
+  "pairId": "audiologists-vs-medical-scientists-except-epidemiologists",
+  "locale": "en",
+  "title": "Audiologists vs. Medical Scientists: Answer One Patient or Test a Claim for Many?",
+  "shortTitle": "Audiologists vs. Medical Scientists",
+  "description": "Compare U.S. audiology and medical research by clinical licensing, research authority, job settings, education costs and wages.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "Someone calls a clinic because they keep losing the thread of dinner conversations. The same problem turns up in a researcher’s report on how adults describe hearing difficulty. The audiologist works toward a finding and plan for a person. The medical scientist works toward a result that survives questions about measurement, eligibility and alternative explanations. A university hearing center might combine both, but its clinic visit and research study answer different questions and have separate records. Choose clinical audiology if you want to interpret evidence face to face and document the next step. Explore medical science if you want to spend more of your work explaining whether a result holds up across cases.",
+    "roleA": {
+      "badgeTitle": "Audiologist",
+      "riasecLabel": "Holland ISR",
+      "aliases": "Clinical audiologist, dispensing audiologist where authorized, hearing and balance clinician",
+      "keywords": "Audiogram, pure-tone audiometry, hearing rehabilitation, AuD"
+    },
+    "roleB": {
+      "badgeTitle": "Medical scientist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Medical scientist, research scientist, biomedical scientist",
+      "keywords": "Research protocol, eligibility criteria, data dictionary, institutional review board"
+    },
+    "interviewBoundaryTitle": "Find the deliverable you would own",
+    "interviewBoundaryQuestions": [
+      "Who reviews audiogram documentation, and does the advertised job include dispensing, vestibular work, hearing rehabilitation or a narrower clinical assignment?",
+      "If outcome definitions or eligibility criteria disagree with a study record, who checks the protocol interpretation and who accepts a corrected dataset?"
+    ],
+    "riasecBoundaryNote": "Holland interest codes describe kinds of work. Interest in evidence or helping people doesn't establish a license, competence in a testing procedure or enjoyment of a long research cycle."
+  },
+  "topology": {
+    "title": "Two kinds of evidence about hearing",
+    "summary": "An individual hears poorly in one setting and needs someone to understand why the setting matters. A researcher asks how a defined group reports difficulty under a published question. The choice between these roles is as much about what you can conclude as about the science you enjoy.",
+    "ariaLabel": "Individual hearing care and group-level research",
+    "leftZoneTitle": "Clinical audiology",
+    "centerZoneTitle": "Defined hearing question",
+    "rightZoneTitle": "Medical research",
+    "leftSteps": [
+      {
+        "title": "Understand the visit",
+        "detail": "The audiologist gathers the person's concerns and relevant history. The clinical context helps determine which examination and documentation are in scope for the licensed clinician."
+      },
+      {
+        "title": "Assemble the clinical finding",
+        "detail": "Use documented professional procedures and the relevant equipment, such as pure-tone audiometry, within the clinic's care plan and licensing boundaries. Record circumstances that affect interpretation."
+      },
+      {
+        "title": "Discuss the next step",
+        "detail": "The responsible audiologist documents findings and the authorized follow-up. Use referrals or separate services as the individual case and employer protocol require."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Define the population and outcome",
+        "detail": "Write eligibility criteria, design and measurement into a protocol or analysis plan. Set down which cases belong in the denominator before deriving an estimate."
+      },
+      {
+        "title": "Trace and check the records",
+        "detail": "Verify how an outcome was asked, coded and recorded. For public NHIS data, a survey response such as HEARINGDF_A needs its own interpretation and survey scope."
+      },
+      {
+        "title": "Review a reproducible conclusion",
+        "detail": "Show the measurement and limits to the research lead. An institutional review board has an oversight role for covered human-subject research, as distinct from the analysis or clinical record."
+      }
+    ],
+    "upperBridge": {
+      "title": "Clinical observation into research",
+      "line1": "Definitions and consent determine which approved observations may travel.",
+      "line2": "A clinic record remains a distinct document with its own privacy and review requirements."
+    },
+    "lowerBridge": {
+      "title": "Research result into care conversations",
+      "line1": "Share the population and what the measured result actually means.",
+      "line2": "The licensed clinician decides whether it informs the individual encounter."
+    }
+  },
+  "matrix": {
+    "title": "Clinical day or research cycle?",
+    "summary": "Both can involve healthcare teams and careful documentation, but they have different ways of finding the next task. In clinic another person is waiting for an explanation. In a study the next step can be a second review of records or a request to revise the analysis.",
+    "roleAColumn": "Audiologist",
+    "roleBColumn": "Medical scientist",
+    "expandButtonLabel": "Show 3 more rows: training and first role, moving between settings, first job with feedback",
+    "collapseButtonLabel": "Hide 3 comparison rows",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "What someone receives",
+        "roleA": "A documented hearing or balance assessment, an explanation appropriate to the patient and a decision on authorized care or referral. The audiologist needs to make the finding useful to the person and relevant clinicians.",
+        "roleB": "A protocol, method record, dataset or study report that another investigator can scrutinize. The result may support a sponsor decision or another study. It answers a research question within the design's scope.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Employer and work cycle",
+        "roleA": "Hospitals, clinics, educational employers and hearing practices can offer distinct mixes of consultations, testing and follow-up. Plans may follow visit templates and local responsibilities.",
+        "roleB": "Academic labs, public agencies, hospitals and companies can hire around grants, programs, trials and development milestones. A staff research job or continuing industry program can have a different rhythm from a fixed-term fellowship.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Tools and materials",
+        "roleA": "An audiogram, calibrated clinical equipment and an electronic clinical record support the visit. Different procedures and services have their own requirements. The record carries information people may use for continued care.",
+        "roleB": "A study protocol, codebook, case report form and documented analysis support the research claim. In hearing research, recorded survey difficulty and instrument-based measurements need separately defined fields and interpretation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Working conditions and costs",
+        "roleA": "Clinic work requires sustained concentration with patients who may struggle to communicate or feel frustrated. Documentation and follow-up can compete for the same time. Ask about protected time and which service activities are measured.",
+        "roleB": "Expect to defend how records were selected or checked, especially when late corrections alter a report. Some assignments have long validation and publication cycles and short periods of intense deadline work. Check funding duration and data access.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Approval",
+        "roleA": "The treating audiologist signs or attests to the clinical evaluation within the employer's and jurisdiction's framework. Supervisory, referral and dispensing responsibilities depend on the assignment.",
+        "roleB": "The principal investigator or other designated lead takes research responsibility in a governed project. Research approval and communication follow the protocol and law. A research job title does not establish authority to provide clinical care.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "Training and first role",
+        "roleA": "A U.S. AuD program and supervised training prepare for the licensure route. Review the state requirements for the first employer before committing to a location, and verify how clinical placements are funded or paid.",
+        "roleB": "A doctorate or other specified advanced training can be central to a scientist posting. A paid research assistant or coordinator role can help you distinguish designing a study from preparing records for another scientist to review.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Moving between settings",
+        "roleA": "Clinical expertise can support a hearing study or a device evaluation, and a focused practice may broaden the clinical scope through supervised training. Confirm what services and credentials the new appointment expects.",
+        "roleB": "Research skills can move among evidence synthesis, clinical investigation and medical product development. Clinical responsibilities in a dual appointment still require separate credentials and authorization.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "First job with feedback",
+        "roleA": "Find out which visits and findings you can own and who gives feedback on your reasoning. A caseload measured only by volume may leave little time for working through complex evidence.",
+        "roleB": "Find out whether you'll participate in setting the outcome and analysis plan. Cleaning data can be excellent training if you see how corrections affect the study. Pure form filing may give less exposure to the final decision.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One hearing question reaches two desks",
+    "summary": "A university team is preparing a plain-language summary of a hearing survey while its clinic handles requests from people with hearing concerns. A draft email makes the group-level survey result sound like an individual diagnosis. This practice scenario shows two kinds of correction that call for different people.",
+    "triggerLabel": "The draft overreaches: ",
+    "triggerBody": "A campus communicator wants to cite a survey result as though it confirms the condition of a person who called the clinic. The research file summarizes self-reported difficulty for a defined population and contains no measurements for that individual.",
+    "triggerCaveat": "The clinical lead, study lead and communications editor are assigned roles in this simulation. They are not a universal governance structure.",
+    "recoveryAcceptanceTitle": "Clear each statement against its own evidence",
+    "recoveryAcceptanceCriteria": "A research summary can proceed after the study lead checks the wording, outcome definition and analysis population, and the designated communications editor accepts the change. Any clinical interpretation about the caller must come through an authorized clinical encounter and clinical documentation. Put the evidence boundary next to the published claim.",
+    "defenseLayerNote": "A score or coded answer in research may support work on access and study design without establishing anyone's clinical diagnosis. Preserve that difference when communicating results.",
+    "rows": [
+      {
+        "stage": "Clinical response",
+        "roleLabel": "Clinic audiologist",
+        "tone": "roleA",
+        "verifiedFacts": "The caller described a difficulty. The clinic can record the concern and explain the route to an authorized visit. The report has no patient-specific exam finding.",
+        "openGaps": "There is no audiogram or clinician assessment for this person in the evidence. Which clinical follow-up fits the person cannot be inferred.",
+        "actionAndApproval": "Record the concern in the appropriate workflow and leave clinical assessment to the authorized clinician. Give the communications editor a wording correction that avoids identifying the caller."
+      },
+      {
+        "stage": "Research correction",
+        "roleLabel": "Medical scientist",
+        "tone": "roleB",
+        "verifiedFacts": "A public survey codebook describes a self-report field and its sample. The research team can show what its result represents and how participants were counted.",
+        "openGaps": "Self-report is distinct from clinical measurement. A local clinic or a patient-specific result requires different evidence and permissions.",
+        "actionAndApproval": "Submit a qualified group-level statement for study lead review. Keep the public summary within the approved report scope and use the designated publication process."
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "Price the time between enrollment and independent work",
+    "summary": "An audiology offer can be shaped by state authorization and clinic responsibilities. A scientist appointment can depend on training stage and the type of institution, from a time-limited research role to a permanent industry team.",
+    "salaryHeading": "Employee pay and the five-year training ledger",
+    "salaryBody": "The national medians are within $8,000 of each other, but the 90th percentiles are more than $44,000 apart. California and New York reverse the ordering of the statewide medians. These are comparable detailed employment distributions, with epidemiologists outside the medical scientist row. They are not matched offers for particular specialties or credentials. May 2025 U.S. Bureau of Labor Statistics OEWS figures, in annual U.S. dollars at the 10th, 25th, 50th, 75th and 90th percentiles, are $64,610, $79,340, $95,780, $111,300, $133,120 for audiologists (SOC 29-1181) and $64,800, $79,840, $103,410, $139,380, $177,780 for medical scientists, except epidemiologists (SOC 19-1042). California medians are $114,910 and $136,990 in that order. New York medians are $100,860 and $87,760. These statewide figures are same-period samples across covered employers. OEWS measures straight-time gross wages of covered wage and salary employees. It excludes overtime premiums, employer benefit costs and self-employment.\n\nAn audiology job can combine salary or hourly clinical pay with a productivity plan or a compensation arrangement tied to services the employer assigns. A medical science appointment can use a salary band, stipend under a training appointment or a package whose variable part depends on business or sponsor terms. Separate guaranteed pay, productivity criteria, the window of funding and any employer-covered credential or education expenses. A stipend or an industry award needs its own line rather than being treated as the same thing as base pay.\n\nCompare five-year accumulated cash based on net tuition, living costs, loan interest and paid hours. For audiology, count the placement and licensing timeline and any supported placements. For medical science, distinguish a funded graduate route, where a stipend and tuition support can change the arithmetic, from a self-funded program and a later paid research appointment. At year five you may still be in different stages of training. Compare same-market offers at equivalent responsibility and work hours before adding incentives, credential expenses, guaranteed funding duration, leave and retirement support.",
+    "certs": [
+      {
+        "name": "State audiology licensure",
+        "officialScope": "U.S. state licensure governs clinical practice. California's board lists an AuD student temporary experience route and routes for equivalent and out-of-state qualifications. New York law lays out education, experience, examination and other requirements.",
+        "workplaceBoundary": "The degree, national exam and voluntary professional credential do different things. State authorization governs practice, with facility credentialing and assigned clinical scope still to confirm.",
+        "verificationTips": "Open the target board's route and compare your program, supervised experience and exam record. For dispensing work, confirm the state's separate credential or other authorization before signing.",
+        "officialLinks": [
+          {
+            "label": "California board audiologist applicant pathways",
+            "href": "https://speechandhearing.ca.gov/applicants/audiologist/index.html",
+            "note": "State permanent and temporary pathways plus dispensing-related material."
+          },
+          {
+            "label": "New York Education Law Article 159 audiology scope",
+            "href": "https://www.nysenate.gov/legislation/laws/EDN/8203",
+            "note": "Definition and boundaries of audiology practice."
+          },
+          {
+            "label": "New York Education Law Article 159 professional license",
+            "href": "https://www.nysenate.gov/legislation/laws/EDN/8206",
+            "note": "Education, experience, exam and licensure provisions."
+          }
+        ]
+      },
+      {
+        "name": "Dispensing authority and employer credentialing",
+        "officialScope": "The California board lists separate dispensing-related application material. New York also publishes a hearing aid dispenser registration route.",
+        "workplaceBoundary": "A clinical listing may include devices, evaluation only, or separate commercial duties. Employment and professional certification do not independently answer which activities the state authorizes.",
+        "verificationTips": "Review the exact dispensing activities and the target state's rules. Ask the employer which credentials are needed during onboarding and when.",
+        "officialLinks": [
+          {
+            "label": "California board audiologist applicant pathways",
+            "href": "https://speechandhearing.ca.gov/applicants/audiologist/index.html",
+            "note": "State permanent and temporary pathways plus dispensing-related material."
+          },
+          {
+            "label": "New York Department of State hearing aid dispenser applications",
+            "href": "https://dos.ny.gov/hearing-aid-dispenser-applications",
+            "note": "Separate dispensing registration."
+          }
+        ]
+      },
+      {
+        "name": "Research oversight",
+        "officialScope": "The federal Common Rule sets out requirements for human subjects protection in covered research, including rules for institutional review and exemptions. Medical research jobs may have separate institutional training or approval procedures.",
+        "workplaceBoundary": "Research review concerns the project and its conduct. An institutional review board determination does not make a researcher legally qualified to deliver clinical services.",
+        "verificationTips": "Ask the institution which activities need review and whose approval starts the study. Use the job outline to identify whether any activity also belongs to a licensed clinician.",
+        "officialLinks": [
+          {
+            "label": "U.S. Department of Health and Human Services 45 CFR 46",
+            "href": "https://www.hhs.gov/ohrp/regulations-and-policy/regulations/45-cfr-46/index.html",
+            "note": "Human subject protection and Common Rule scope."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Evidence to request before committing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Clinical compensation",
+        "question": "How is time for documentation, professional development or an examination review paid and which productivity measure affects compensation?"
+      },
+      {
+        "label": "Training cash flow",
+        "question": "Is the placement paid or supported through a stipend or tuition award, and who covers the required fees?"
+      },
+      {
+        "label": "Research continuity",
+        "question": "Is base pay tied to a contract end or another source of funding, and who owns the plan for a gap between studies?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Decide between clinical contact and study design",
+    "summary": "Try one paper task and then verify the conditions a real employer can offer, including the balance of patient time, analysis and paperwork.",
+    "skillsHeading": "Skills you can develop",
+    "conditionsHeading": "Conditions you would accept",
+    "crossTrackNote": "Keep ability and preference separate. Liking the research question doesn't settle whether you like recruiting, writing or handling an extended review cycle.",
+    "offlinePrintHint": "Record the answer alongside the original job description and keep patient information out of your notes.",
+    "skillsOptions": [
+      {
+        "id": "skills-1",
+        "track": "roleA",
+        "label": "Explain the meaning of a clinical record",
+        "summary": "In an authorized learning context, practice explaining how a documented finding connects to the purpose of the appointment and what questions it leaves open.",
+        "interviewQuestions": [
+          "Who reviews a trainee's counseling and documentation?"
+        ]
+      },
+      {
+        "id": "skills-2",
+        "track": "roleA",
+        "label": "Describe a referral boundary",
+        "summary": "Use the role scope to distinguish a referral question from a result the clinician is expected to document.",
+        "interviewQuestions": [
+          "Who can authorize or sign each service in this clinic?"
+        ]
+      },
+      {
+        "id": "skills-3",
+        "track": "roleB",
+        "label": "Read an outcome codebook",
+        "summary": "Identify the population, response codes and meaning of missing values. Explain the difference between self-report and a clinical test outcome.",
+        "interviewQuestions": [
+          "Can this hire point out a mismatch between the data dictionary and an analysis?"
+        ]
+      },
+      {
+        "id": "skills-4",
+        "track": "roleB",
+        "label": "Build a reviewable memo",
+        "summary": "State the study question, outcome measure and limitation in a form someone can reproduce or challenge.",
+        "interviewQuestions": [
+          "Who accepts the proposed wording and who checks that the evidence supports it?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "conditions-1",
+        "track": "roleA",
+        "label": "Time with people and documentation",
+        "summary": "Back-to-back appointments and emotionally difficult conversations can shape the working day. Assess whether the schedule and support give enough room for patient communication.",
+        "interviewQuestions": [
+          "What time is reserved for notes, coordination and counseling?"
+        ]
+      },
+      {
+        "id": "conditions-2",
+        "track": "roleB",
+        "label": "Funding and career stage",
+        "summary": "A grant or appointment can have a published end date. The opportunity cost of moving, continuing training or waiting for a new project may be significant.",
+        "interviewQuestions": [
+          "What is guaranteed beyond the next study milestone?"
+        ]
+      },
+      {
+        "id": "conditions-3",
+        "track": "roleB",
+        "label": "Time spent on analysis versus execution",
+        "summary": "A job may advertise research yet be weighted toward administration, experimental operations or documentation. Ask which part you would actually own.",
+        "interviewQuestions": [
+          "Which study decision does someone in this role make independently after onboarding?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What is the first reviewable deliverable and who accepts it?"
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a hearing question from a public codebook",
+    "summary": "Choose one track and use the offline card. The survey numbers below are real public unweighted frequencies. The workplace roles and the request are a simulation. Do not use any private clinical or respondent-level information.",
+    "publicLinksHeading": "Public originals: ",
+    "publicLinks": [
+      {
+        "label": "CDC NCHS 2024 NHIS Sample Adult frequency codebook",
+        "href": "https://ftp.cdc.gov/pub/health_statistics/nchs/dataset_documentation/NHIS/2024/Adult-codebook.pdf#page=155",
+        "note": "June 18, 2025 version, page 155, HEARINGDF_A frequency table."
+      }
+    ],
+    "showPublicLinkNotes": false,
+    "collapseAnswersInitially": true,
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "The 2024 NHIS Sample Adult codebook, June 18, 2025 edition, describes self-reported hearing difficulty at HEARINGDF_A, with hearing aid wording when the survey uses that question fill. Its unweighted frequency counts for sample adults age 18 and up are 26,578 no difficulty, 5,437 some difficulty, 567 a lot of difficulty, 31 chose cannot do this at all, six refused, zero not ascertained and ten don't know. For the desk check, define an answer showing difficulty as any of the three difficulty categories and a known answer as any of the four substantive categories.\n\nThe clinic gets a caller asking whether this table confirms why they cannot hear at dinner. There is no assessment or patient record in the exercise. The licensed audiologist owns the clinical response under the clinic's procedure. The study lead accepts the arithmetic and wording of a proposed group summary. There is no weighted analysis on the card.",
+    "taskA": {
+      "title": "Write a patient-service handoff",
+      "instruction": "Use plain language and state who can handle the question about the person. Include what the 2024 table measures and why it cannot answer the caller's exact question."
+    },
+    "taskB": {
+      "title": "Write the unweighted check",
+      "instruction": "Identify the responses that count toward the numerator and denominator. Give the resulting fraction and rounded percent, then state the release boundary for the summary."
+    },
+    "rubricTitle": "Four checks for each track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Choose one track and meet both common checks plus the checks for your selected track.",
+    "rubricItems": [
+      "Common: Identify the 2024 NHIS table as self-report and carry its sample-adult scope.",
+      "Common: Give no individual clinical finding and make no weighted population claim.",
+      "Track A: State that the card supplies no clinical assessment for the caller.",
+      "Track A: Leave the patient-specific response with the licensed audiologist.",
+      "Track B: Compute the count and share of known responses indicating difficulty, excluding the nonsubstantive answers.",
+      "Track B: Name the study lead for review of the arithmetic and wording."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "The 2024 NHIS table records how sample adults describe hearing difficulty. It supplies neither the caller's clinical assessment nor an explanation of their difficulty at dinner. Send the question to the licensed audiologist using the clinic's procedure and let the clinician explain what information would be needed in an appropriate encounter. Describe the table as unweighted survey data and keep it out of any statement about this person's condition or the population's prevalence.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "In the 2024 NHIS sample adult codebook, add 5,437, 567 and 31 for 6,035 self-reported difficulty answers. With 26,578 no-difficulty answers, that is 32,613 known answers. Leave out the six refusals, zero not ascertained and ten don't-know responses. The unweighted fraction is 6,035/32,613, or about 18.5 percent of known answers. Submit that interpretation to the study lead. It gives no population estimate or individual clinical finding."
+  },
+  "tools": {
+    "title": "Plan the next decision while the differences are fresh",
+    "summary": "The profiles outline a wider range of assignments. Use another tool only for the unresolved part of your decision.",
+    "cards": [
+      {
+        "id": "holland-60",
+        "badge": "Interest",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland 60",
+        "description": "Explore how investigative and people-facing work fit into your career interests.",
+        "purposeHint": "Start here if you are still deciding whether health work should involve patients or evidence behind the scenes.",
+        "ctaLabel": "Take the interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-94",
+        "badge": "Work style",
+        "meta": "Career exploration",
+        "tone": "accent",
+        "title": "Career Test 94",
+        "description": "Compare desired work conditions, group interactions and responsibility for outcomes.",
+        "purposeHint": "Use this to prepare a question about protected analysis time or patient contact.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "roleA",
+        "title": "Compare two careers",
+        "description": "Explore another pair if a role in hearing care or data analysis is the real alternative.",
+        "purposeHint": "Select two titles that match the work you can find locally.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan next steps",
+        "meta": "Career exploration",
+        "tone": "roleB",
+        "title": "Career interest worksheet",
+        "description": "Keep notes on program funding, supervised work and the review roles in target jobs.",
+        "purposeHint": "Use the worksheet as a record of the evidence you collect before deciding.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the clinical and medical research profiles",
+    "profileLinks": [
+      {
+        "label": "Audiologists career profile",
+        "href": "/en/career/jobs/audiologists"
+      },
+      {
+        "label": "Medical Scientists career profile",
+        "href": "/en/career/jobs/medical-scientists-except-epidemiologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "Does a medical scientist need a healthcare license?",
+      "answer": "A research-only job can use advanced scientific training and institutional oversight without giving the researcher permission to treat patients. A post that also assigns clinical care can require professional state licensure and employer credentialing. Read the duties and where they take place before treating the research and clinic requirements as one credential."
+    },
+    {
+      "id": "faq-2",
+      "question": "Does the higher wage percentile make medical science a better deal?",
+      "answer": "Compare the actual training and job level you can reach. A clinical offer can combine patient-care pay, covered fees or productivity terms. A research offer can specify fixed salary, a funding window and incentive terms. Ask whether independent clinical responsibility or ownership of a study endpoint affects the employer's grades and reviews. Avoid a clinical role limited to a narrow production metric if your goal is broader supervised care, or a research post limited to forms with no exposure to analysis. Model both offers in the same area and at comparable responsibility with paid time, debt, benefits and relocation visible."
+    },
+    {
+      "id": "faq-3",
+      "question": "Can a hearing study use clinical observations?",
+      "answer": "Yes, if the study has authority and procedures for obtaining and using the observations. The study needs a defined variable, population and source. The clinical record serves ongoing individual care and has different access and documentation expectations. The study's review and approval processes govern what research staff can do with the data."
+    },
+    {
+      "id": "faq-4",
+      "question": "What can software help with in 2026?",
+      "answer": "Clinical record tools can structure entries and store measured values. Research software can check codes, summarize known responses and flag missing fields. A licensed clinician still evaluates whether a result fits an individual visit. The investigator reviews whether the measure answers the study question and obtains the needed review. A checked field establishes neither authority nor interpretation."
+    },
+    {
+      "id": "faq-5",
+      "question": "How should I choose between an AuD and medical research training?",
+      "answer": "Start with who you want to answer and how much time you can finance. An AuD route prepares for clinical responsibilities under state rules. A research route offers time in design and interpretation, and funding and mentorship matter as much as the program name. Talk to people in the first paid placement or appointment you might realistically obtain."
+    },
+    {
+      "id": "faq-6",
+      "question": "What can I do before enrolling without touching patient data?",
+      "answer": "Use public codebooks or published study reports to practice describing an outcome. Compare that activity with observing or discussing an authorized clinical workflow through a school or employer. You should be able to tell whether you were drawn to understanding the individual's circumstances or validating how a study reached its finding."
+    },
+    {
+      "id": "faq-7",
+      "question": "What would distinguish a dual appointment from a single job?",
+      "answer": "A dual appointment has evidence of protected effort, review and authority for both deliverables. Ask for a description of clinical time, research time and who reviews each. A hearing-related scientific title by itself cannot establish patient-care privileges, and clinical training does not automatically assign authority over a study."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work-sources",
+      "title": "Work, qualifications and practice materials",
+      "links": [
+        {
+          "label": "California board audiologist applicant pathways",
+          "href": "https://speechandhearing.ca.gov/applicants/audiologist/index.html",
+          "note": "State permanent and temporary pathways plus dispensing-related material."
+        },
+        {
+          "label": "New York Education Law Article 159 audiology scope",
+          "href": "https://www.nysenate.gov/legislation/laws/EDN/8203",
+          "note": "Definition and boundaries of audiology practice."
+        },
+        {
+          "label": "New York Education Law Article 159 professional license",
+          "href": "https://www.nysenate.gov/legislation/laws/EDN/8206",
+          "note": "Education, experience, exam and licensure provisions."
+        },
+        {
+          "label": "New York Department of State hearing aid dispenser applications",
+          "href": "https://dos.ny.gov/hearing-aid-dispenser-applications",
+          "note": "Separate dispensing registration."
+        },
+        {
+          "label": "U.S. Department of Health and Human Services 45 CFR 46",
+          "href": "https://www.hhs.gov/ohrp/regulations-and-policy/regulations/45-cfr-46/index.html",
+          "note": "Human subject protection and Common Rule scope."
+        },
+        {
+          "label": "CDC NCHS 2024 NHIS Sample Adult frequency codebook",
+          "href": "https://ftp.cdc.gov/pub/health_statistics/nchs/dataset_documentation/NHIS/2024/Adult-codebook.pdf#page=155",
+          "note": "June 18, 2025 version, page 155, HEARINGDF_A frequency table."
+        },
+        {
+          "label": "CDC NCHS 2024 NHIS Sample Adult codebook summary",
+          "href": "https://ftp.cdc.gov/pub/health_statistics/nchs/dataset_documentation/NHIS/2024/Adult-summary.pdf#page=27",
+          "note": "Page 27, HEA section and field layout."
+        },
+        {
+          "label": "BLS Audiologists Occupational Outlook Handbook",
+          "href": "https://www.bls.gov/ooh/healthcare/audiologists.htm",
+          "note": "Work duties, education and nationwide state licensure framing."
+        },
+        {
+          "label": "BLS Medical Scientists Occupational Outlook Handbook",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/medical-scientists.htm",
+          "note": "Duties, entry and typical work settings."
+        },
+        {
+          "label": "CDC NCHS NHIS documentation",
+          "href": "https://www.cdc.gov/nchs/nhis/documentation/index.html",
+          "note": "Documentation access by year and survey design material."
+        },
+        {
+          "label": "NIDCD research and career development program",
+          "href": "https://www.nidcd.nih.gov/training/about",
+          "note": "NIH examples of clinical and research collaboration and career training."
+        }
+      ]
+    },
+    {
+      "id": "wage-sources",
+      "title": "Occupation and compensation data",
+      "links": [
+        {
+          "label": "U.S. Department of Labor O*NET: Audiologists",
+          "href": "https://www.onetonline.org/link/summary/29-1181.00",
+          "note": "Reported job duties, titles and work context."
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Audiologists, national",
+          "href": "https://www.onetonline.org/link/localwages/29-1181.00",
+          "note": "United States row, annual wage percentiles. See salary section for scope."
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Audiologists, CA",
+          "href": "https://www.onetonline.org/link/localwages/29-1181.00?st=CA",
+          "note": "Annual wages or Hourly wages table > California; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Audiologists, NY",
+          "href": "https://www.onetonline.org/link/localwages/29-1181.00?st=NY",
+          "note": "Annual wages or Hourly wages table > New York; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "U.S. Department of Labor O*NET: Medical Scientists",
+          "href": "https://www.onetonline.org/link/summary/19-1042.00",
+          "note": "Reported job duties, titles and work context."
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Medical Scientists, national",
+          "href": "https://www.onetonline.org/link/localwages/19-1042.00",
+          "note": "United States row, annual wage percentiles. See salary section for scope."
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Medical Scientists, CA",
+          "href": "https://www.onetonline.org/link/localwages/19-1042.00?st=CA",
+          "note": "Annual wages or Hourly wages table > California; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "BLS 2025 OEWS via O*NET: Medical Scientists, NY",
+          "href": "https://www.onetonline.org/link/localwages/19-1042.00?st=NY",
+          "note": "Annual wages or Hourly wages table > New York; BLS 2025 wage data attribution"
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Wage components, worker coverage and annual calculation."
+        },
+        {
+          "label": "BLS guide to wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Published percentile definitions."
+        },
+        {
+          "label": "Federal Student Aid: evaluating financial aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net cost and grant versus loan comparisons."
+        },
+        {
+          "label": "Federal overtime statute, 29 U.S.C. 207",
+          "href": "https://uscode.house.gov/us/usc/119-120/t29/s207/",
+          "note": "Federal regular-rate and overtime framework for covered workers."
+        },
+        {
+          "label": "BLS May 2025 wage release archive",
+          "href": "https://www.bls.gov/news.release/archives/ocwage_05152026.pdf",
+          "note": "National survey release and selected detailed occupation rows."
+        }
+      ]
+    }
+  ]
+}

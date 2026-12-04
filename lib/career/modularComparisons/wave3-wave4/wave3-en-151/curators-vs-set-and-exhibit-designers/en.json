@@ -1,0 +1,655 @@
+{
+  "pairId": "curators-vs-set-and-exhibit-designers",
+  "locale": "en",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "title": "Curator vs. Set and Exhibit Designer: Choose the Story or Make It Work in the Room?",
+  "shortTitle": "Curator vs. Set and Exhibit Designer",
+  "description": "Compare the research, object care and interpretation of curatorial work with the drawings and installation decisions of set and exhibit design.",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A rare manuscript would look good near the entrance, but that spot fails the lender's display conditions. The curator can explain why the manuscript belongs in the story and propose an alternative. The set and exhibit designer can show how a different location, case or facsimile would work in the room. Choose curatorial work if you want to research objects, defend an attribution and decide what visitors should understand. Choose exhibit design if you want to translate that intent into a layout, usable labels, cases and instructions for a build team. Some exhibit teams share research and planning. A role becomes clearer when you name the record it delivers and the person who can release it. That applies to collection displays and traveling exhibits as well as one gallery renovation.",
+    "roleA": {
+      "badgeTitle": "Curator",
+      "riasecLabel": "Holland CES",
+      "aliases": "Museum curator and collections curator may be associated with the field. A research or interpretation seat can have different ownership from a collections management role.",
+      "keywords": "Accession record, provenance, object list, interpretive label"
+    },
+    "roleB": {
+      "badgeTitle": "Set and exhibit designer",
+      "riasecLabel": "Holland AER",
+      "aliases": "Exhibit designer and scenic designer are reported occupational titles. The gallery and live production tracks use different briefs and collaborators.",
+      "keywords": "Case elevation, mount, design package, installation review"
+    },
+    "interviewBoundaryTitle": "Ask who reviews your evidence",
+    "interviewBoundaryQuestions": [
+      "Which object and label decisions belong to the curator, and who approves changes to a loan agreement or display conditions?",
+      "Which drawing do I issue, and who checks access, mount details and the release to fabrication?"
+    ],
+    "riasecBoundaryNote": "The Holland codes describe activity interests. They cannot establish research qualifications, technical ability, hiring eligibility or decision authority."
+  },
+  "topology": {
+    "title": "Follow the object from its record into the room",
+    "summary": "An exhibit can use different names for the same phases. Keep the planning record, curatorial interpretation, preservation conditions and physical drawing identifiable. A change in one can send the other work back for review.",
+    "ariaLabel": "Three curatorial steps and three exhibit design steps linked by the object list and revised layout",
+    "leftZoneTitle": "Research and interpretation",
+    "leftSteps": [
+      {
+        "title": "Pick evidence for the story",
+        "detail": "Use the accession record, provenance research and public context to identify what an object can demonstrate. Record which parts of its history or attribution are uncertain."
+      },
+      {
+        "title": "Confirm display options",
+        "detail": "Work with the registrar or conservation specialist to establish loan and protection constraints. Compare the original with a reproduction or another object if display would change the risk."
+      },
+      {
+        "title": "Review the object text",
+        "detail": "Connect the interpretation and the draft label to the actual object proposed for the case. Make a replacement legible to visitors and keep the provenance and rights record traceable."
+      }
+    ],
+    "centerZoneTitle": "Object on display",
+    "upperBridge": {
+      "title": "Curator to designer",
+      "line1": "Object list with conditions",
+      "line2": "Interpretive intent and label status"
+    },
+    "lowerBridge": {
+      "title": "Designer to curator",
+      "line1": "Case elevation and proposed location",
+      "line2": "Revision before material release"
+    },
+    "rightZoneTitle": "Space and fabrication",
+    "rightSteps": [
+      {
+        "title": "Locate the experience",
+        "detail": "Read the visitor brief, condition report and footprint constraints. Draw where the object and labels could go, and show which people the route, view and seating should serve."
+      },
+      {
+        "title": "Draw what can be built",
+        "detail": "Translate an option into the required drawings, graphics and mount provisions. Keep the object height, case access and last known position visible to people who did not attend the design review."
+      },
+      {
+        "title": "Test and send for review",
+        "detail": "Walk through the revision on paper with content, conservation and venue leads. The project owner releases the accepted revision. Authorized fabricators or installers execute the approved plan."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Where the two jobs overlap and split",
+    "summary": "Permanent collection work, borrowed exhibits and scenic production share some coordination skills. This matrix separates the curatorial record that explains what visitors see from the design record that shows how they will see it. Small teams may share tasks. Ask which decisions still need independent review.",
+    "roleAColumn": "Curator",
+    "roleBColumn": "Set and exhibit designer",
+    "expandButtonLabel": "Show 3 more rows: Entry, approval and project cycles",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "artifact",
+        "dimension": "Core deliverable",
+        "roleA": "A reasoned object list, draft labels or an interpretation plan supported by source citations and known gaps. A curator may also develop research outputs or exhibition proposals for review. The reader should see why this object is in the group and where a claim comes from.",
+        "roleB": "A scaled layout, elevations and fixture or graphics information that carry a concept into fabrication and installation. An exhibition project might include a presentation plan, construction drawing coordination and site responses. A scenic role starts from a different brief with scripts and sightlines.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "Employer and work setting",
+        "roleA": "A museum, historic site or other organization with a collection can hire curators for specialty research, collecting, interpretation and public programs. A traveling show may add loan coordination. Check which output belongs to this seat before weighing a broad curatorial title.",
+        "roleB": "Design work can take place in a museum, a visitor center, a fabrication firm or a production team. The project might center on objects and labels, a touring display or movement in a theatre set. The day-to-day collaboration changes with the work object.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Collections databases, catalog records and archival evidence make provenance claims and source decisions traceable. A condition report and loan agreement carry limits from preservation and loan teams. Draft labels have a fact check, a text version and an assigned reviewer.",
+        "roleB": "A scale rule, site measurements, CAD dimensioning, elevations and graphic proofs connect the exhibit idea to measured space. A case or mount drawing should identify the object and its clearance and access needs. A revision log helps the shop avoid using yesterday's dimensions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "quality",
+        "dimension": "Main quality check",
+        "roleA": "Can the visitor's takeaway be supported by the object and available research? A missing maker, date or owner may change label wording. A label can explain what is known and keep attribution qualified until the claim is documented.",
+        "roleB": "Can a visitor reach, see and read the intended exhibit, and can the team build it within reviewed constraints? The answer can depend on route, case height, label placement and approved visibility or protection. A beautiful image of the room is only one deliverable.",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "Work environment and costs",
+        "roleA": "The work can alternate between study, discussions with collections colleagues and sharing results with the public. Holding a claim until it is supported can cost revision time when media or deadlines already exist. Establish how often travel, object handling and weekend events are part of the actual seat.",
+        "roleB": "Screen time gives way to site measurement, review meetings and installation checks. A fixed opening date can make the last changes particularly expensive. California's state exhibit class includes travel and irregular hours. Ask which build phases and installations you would attend.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and entry",
+        "roleA": "BLS lists a master's degree as typical entry education in curatorial work. Subject knowledge, writing and collections experience can each matter. Show a label and an evidence trail in a portfolio, then check the actual job's degree and experience requirements.",
+        "roleB": "BLS lists a bachelor's degree as typical entry education in set and exhibit design. A measured plan and a documented design revision demonstrate skills beyond render quality. California's public exhibit classification illustrates a defined hiring route with experience criteria and possible education substitution.",
+        "defaultVisible": false
+      },
+      {
+        "id": "approval",
+        "dimension": "Release and accountability",
+        "roleA": "The curator can propose the interpretation, identify uncertainties and recommend a substitute. Some appointments grant a named curatorial role authority over a collection action. Read the institution's policy and loan terms before attributing signing power.",
+        "roleB": "The designer can propose and coordinate changes, then present a revision for review. Scope, contract and venue determine who can release drawings, accept fabrication or authorize installation. Assign the relevant reviewer before a change affects access or preservation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "Project cycles and progression",
+        "roleA": "A collection seat can support research, loans and public interpretation over multiple exhibit cycles. A contract exhibition role can concentrate on one opening and close. Progress toward oversight can include authority for a named collection or supervisory program.",
+        "roleB": "One contract can end with drawings, while another includes fabrication oversight, installation and teardown. A design coordinator can supervise vendors or manage assigned budget items while working under a designated director or curator. Read the work sample or posting for the endpoint.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A manuscript cannot go in the first case",
+    "summary": "A show has one loaned original and a permitted reproduction. The position first proposed for the original has too much light for this exercise's loan conditions. Moving it affects the viewing order and a label that says visitors are looking at the original.",
+    "triggerLabel": "New condition: ",
+    "triggerBody": "The conservation contact gives the project a written location restriction. Under the exhibit's hypothetical rules only a compliant case may hold the original. The reproduction may be displayed separately and must be clearly identified. The team keeps researching an uncertain maker attribution.",
+    "triggerCaveat": "Scenario limits are teaching inputs. A real lender and venue use their own approved loan, environmental and handling requirements. The numbers in the exercise apply to one training file.",
+    "rows": [
+      {
+        "stage": "Protect the interpretation",
+        "roleLabel": "Curator",
+        "tone": "roleA",
+        "verifiedFacts": "The original still matters to the central story, but the lender's conditions affect where it can be displayed. A reproduction is permitted and maker attribution is uncertain.",
+        "openGaps": "The venue needs an approved display location, and the label needs to match which object visitors see.",
+        "actionAndApproval": "Recommend an admissible alternative or the facsimile while keeping the cautious attribution. The registrar or conservation authority checks the loan and protection terms before the original is released."
+      },
+      {
+        "stage": "Revise the layout",
+        "roleLabel": "Exhibit designer",
+        "tone": "roleB",
+        "verifiedFacts": "A second position is available to study. The first rendering included the original and a corresponding label.",
+        "openGaps": "Check the new case position, accessible approach and accurate graphics. Confirm the mount and display conditions with the specialists.",
+        "actionAndApproval": "Issue a marked revision for venue and preservation review. The venue design lead releases the approved site drawing, then the assigned installer uses that version."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What clears the revised display",
+    "recoveryAcceptanceCriteria": "The approved object list matches the newest plan and the text identifies the original or facsimile correctly. The registrar or conservation owner confirms the stated restrictions and mount requirements. The venue lead accepts the location and visitor approach. The assigned staff execute the released revision and compare placement with it before opening.",
+    "defenseLayerNote": "Check content and physical decisions together at release. A drawing can improve the viewing route without resolving exposure limits, and an accepted attribution does not tell the shop what to build."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay, museum appointments and entry costs",
+    "summary": "Compare employee wages and then examine the way each actual employer pays for collection work, design delivery and project time. Museum titles can resemble national occupation names while carrying a narrower set of civil service duties.",
+    "salaryHeading": "May 2025 employee wages across two detailed occupations",
+    "salaryBody": "The national exhibit-design median is higher than the curator median, and the curator 90th percentile is higher than the design 75th percentile. In May 2025 U.S. OEWS, the 10th, 25th, 50th, 75th and 90th annual percentiles were $40,470, $48,870, $63,420, $83,080 and $107,140 for Curators, SOC 25-4012, and $41,750, $52,830, $75,240, $104,030 and $135,410 for Set and Exhibit Designers, SOC 27-1027. Both are exact detailed occupation rows for the same market, period and unit. Their national medians differ by $11,820. In the same order, the California state medians are $78,740 and $105,030, and Oregon reports $62,790 and $62,770. New York reports $79,120 for curators and the exhibit design state row is absent from its table. OEWS uses straight-time gross pay for employees, including certain incentives and excluding overtime premiums, benefits and self-employment income. Compare five-year cash flow after net undergraduate or graduate tuition, time out of paid work and any loan payments. Against each degree, price a paid assistant route or training placement only if it exists and meets the hiring requirements you need.\n\nCuratorial work can be paid through an institutional salary or a project contract for defined research and interpretation. Examine classification, scheduled hours, research funding and what public programming is covered. Design pay can be salary or a project fee. A fee may include rounds of drawings, site visits or shop support, so the number of revision and site days matters. Appointment ladders and project fees answer different questions. Ask whether ownership of an accession area or exhibit package changes the employer's grade or contract scope.\n\nUse same-city offers at a comparable level and keep guaranteed annual cash, paid time, benefits, expenses and project extras on separate lines. Compare a design offer's travel, installation and additional revision terms with a curator offer's public programs or research commitments. List which hours are guaranteed before estimating freelance utilization. For a state appointment, find the actual class range and entry step separately from an OEWS median. Compare expected earnings against education and paid-training options on the same calendar.",
+    "certs": [
+      {
+        "name": "Museum education and portfolio",
+        "officialScope": "BLS describes a master's degree as typical for curators and a bachelor's degree as typical for set and exhibit designers. These are occupation descriptions and hiring signals.",
+        "workplaceBoundary": "Loan authority, conservation decisions and release to fabrication follow policy and project assignment. A degree can support employment eligibility independently of those duties.",
+        "verificationTips": "Compare the exact posting and ask which evidence of research, collection work, spatial drawings or build collaboration will count."
+      },
+      {
+        "name": "California museum and exhibit appointments",
+        "officialScope": "California publishes eligibility for its Museum Curator I and Exhibit Designer/Coordinator classifications. The design class includes preparation of preliminary and final designs and assigned coordination of costs and contractors.",
+        "workplaceBoundary": "The state's examination and appointment rules apply to those classifications. An example at the California Science Center reports to a curator within its team. That documents a real employer arrangement and says little about other organizations' approval paths.",
+        "verificationTips": "Read CalCareers minimum qualifications and position descriptions. Confirm the actual supervisor and delegated release steps in the appointing department."
+      },
+      {
+        "name": "New York museum science and exhibits classifications",
+        "officialScope": "New York's Museum Scientist series spells out collection and research duties by grade. Its Supervising Museum Exhibit Specialist and Chief of Historic Sites Exhibits descriptions separately define certain technical, installation and coordinating responsibilities.",
+        "workplaceBoundary": "These appointed public jobs illustrate separate collections and exhibit responsibilities. Museum Scientist is a named public class, distinct from the federal detailed Curators occupation row used in the wage table.",
+        "verificationTips": "Use the state classification's duties and qualifications for the assigned grade. Ask how the institution signs off on access, loan compliance and the final layout."
+      }
+    ],
+    "interviewChecklistTitle": "Find the owner before accepting the role",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Object decisions",
+        "question": "Which loans or collection records can I recommend changes to, and who has final approval?"
+      },
+      {
+        "label": "Build responsibility",
+        "question": "Will my contract include site measurement, shop responses and install or only the accepted design files?"
+      },
+      {
+        "label": "Pay grade",
+        "question": "Which responsibilities take this position to the next published grade?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Research an object or design its display in four weeks",
+    "summary": "Use a Smithsonian Open Access asset specifically marked CC0 and the public exhibit guide. Do the assignments on paper or equip your portfolio with drawings and notes you own. All loan and venue conditions in your portfolio are labeled simulations.",
+    "tracks": [
+      {
+        "id": "curatorial",
+        "title": "Curatorial interpretation",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Select three freely usable object records and make a shortlist with their object numbers, evidence and one unknown each. A second reader should be able to find each record."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a short collection context memo tracing one claim to an object record and another to a public research source. Include a sentence you removed for lack of evidence."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write two versions of an interpretive label: one for a documented object and one for a substitute reproduction. Give a reader both with the underlying record so they can check differing claims."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a paper loan constraint and interpretation handoff. Label the authority responsible for each simulated permission. Ask a reader to point out which object can be displayed and which question still needs specialist review."
+          }
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Exhibit design",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "From the exhibit guide, select a visitor goal and show which objects, graphics and route choices communicate it. Record a reason for placing the items in that order."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draw a measured room and case elevation at a stated scale. Include the label location and a readable visitor approach. Let a reader check each dimension without having to infer the scale."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a second plan that incorporates an invented venue constraint. Mark affected sheets, the superseded version and one decision required before release."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble a review packet with a confirmed object list, the newest fixture drawing and a paper mock installation check. A reader should be able to identify which drawing goes to the shop and which question goes to a conservation contact."
+          }
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "One original, two cases, five minutes",
+    "summary": "Choose one paper track. Use the public references or the case inputs. Deliver a short object recommendation or a fixture handoff. Check the case limit, the label and the people who must clear the change before acting.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "publicLinks": [
+      {
+        "label": "NARA exhibition supplement, condition and exhibition history",
+        "href": "https://www.archives.gov/files/about/policies/nara1573-s1.pdf#page=10"
+      },
+      {
+        "label": "Smithsonian guide, exhibit team and phases",
+        "href": "https://exhibits.si.edu/wp-content/uploads/2020/03/Guide-to-Exhibit-Development-Updated-with-Accessibility-Page-2-25-20.pdf#page=5"
+      }
+    ],
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Case inputs: ",
+    "factSummary": "A lender's practice brief sets an upper limit of 50 lux for original manuscript M4. The case at the entrance measures 65 lux. The second case measures 42 lux and its proposed approach has passed the venue's paper review. The brief permits a facsimile in the entrance case with an explicit reproduction label. The maker is uncertain in the collection record.\n\nThe registrar clears object placement after checking loan and protection conditions. The venue design lead releases drawings. Authorized installers act on a released drawing. These readings, limits and assignments are invented for the exercise. NARA's document shows condition documentation in its own institutional context.",
+    "factSummarySegments": [
+      {
+        "text": "A lender's practice brief sets an upper limit of 50 lux for original manuscript M4. The case at the entrance measures 65 lux. The second case measures 42 lux and its proposed approach has passed the venue's paper review. The brief permits a facsimile in the entrance case with an explicit reproduction label. The maker is uncertain in the collection record.\n\nThe registrar clears object placement after checking loan and protection conditions. The venue design lead releases drawings. Authorized installers act on a released drawing. These readings, limits and assignments are invented for the exercise. NARA's document shows condition documentation in its own institutional context."
+      }
+    ],
+    "taskA": {
+      "title": "Propose the object choice",
+      "instruction": "Compare both measurements with the limit. Name the preferred candidate case for the original and describe how the entrance facsimile and uncertain maker would be labeled. Identify the two reviewers."
+    },
+    "taskB": {
+      "title": "Route a revised drawing",
+      "instruction": "Show both cases, the difference between their readings and the maximum, and which proposed case gets each item. Mark the relevant label and who can release the design and install it."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass by meeting both common checks and the two checks for your selected track.",
+    "rubricItems": [
+      "Common: Identify the 50-lux limit, block the 65-lux entrance case for M4 and name 42 lux as a candidate.",
+      "Common: Distinguish registrar object clearance from venue design release.",
+      "Track A: Identify the entrance facsimile as a reproduction and keep maker attribution uncertain.",
+      "Track A: Recommend the candidate original location subject to clearance and route the object and label decision appropriately.",
+      "Track B: Compute 15 lux above the limit at the entrance and 8 lux below in the second case.",
+      "Track B: Route the marked revision and use authorized installation only after release."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Hold the original out of the entrance case. Its 65 lux exceeds the 50-lux limit. The second case reads 42 lux and is a candidate for M4 if the registrar clears the object and loan conditions. Put the permitted facsimile at the entrance and mark it as a reproduction; leave the maker uncertain. Send the revised object and text choices to the curator's review packet. The registrar clears the object placement and the venue design lead releases the corresponding drawing.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "On the revision, mark the entrance case as 65 lux, 15 above the limit of 50 lux. Put the facsimile there and mark its label as a reproduction. Mark the second case at 42 lux, or 8 below the limit, as the candidate for M4. The registrar clears object placement and the venue design lead releases the matching drawing. Keep any instruction to the authorized installer tied to that released version. If clearance is pending, keep the original off the installation list."
+  },
+  "checklist": {
+    "title": "Check the work you would actually do",
+    "summary": "Separate an artifact you can practice from a condition you need to accept. Consider the cost of returning work to review the week before a public opening.",
+    "skillsHeading": "Evidence to include in your own portfolio",
+    "skillsOptions": [
+      {
+        "id": "research",
+        "track": "roleA",
+        "label": "Trace an attribution",
+        "summary": "Tie each statement to an object record or other evidence and mark an unknown rather than completing a guess.",
+        "interviewQuestions": [
+          "How is a label claim corrected when the source changes?"
+        ]
+      },
+      {
+        "id": "loan",
+        "track": "roleA",
+        "label": "Track an object condition",
+        "summary": "Use a paper checklist to keep object ID, status and who clears the next step visible.",
+        "interviewQuestions": [
+          "Which collection documents can I prepare and which need a named signer?"
+        ]
+      },
+      {
+        "id": "interpretation",
+        "track": "roleA",
+        "label": "Interpret for visitors",
+        "summary": "Write two clear labels for two genuinely different sources and show what details you can defend.",
+        "interviewQuestions": [
+          "Who evaluates accuracy and audience understanding before the label goes to design?"
+        ]
+      },
+      {
+        "id": "scale",
+        "track": "roleB",
+        "label": "Draw a measured plan",
+        "summary": "Use a scale, critical measurements and a legible location identifier so someone else can check the layout.",
+        "interviewQuestions": [
+          "What readbacks or measurements would I handle myself?"
+        ]
+      },
+      {
+        "id": "fixture",
+        "track": "roleB",
+        "label": "Resolve a fixture question",
+        "summary": "Identify a dimension or case condition that the mount or fabricator depends on and show it in the drawing.",
+        "interviewQuestions": [
+          "Which fixture details go to a specialist and which stay in this role?"
+        ]
+      },
+      {
+        "id": "revision",
+        "track": "roleB",
+        "label": "Show a revision trail",
+        "summary": "Record what changed, whose input caused it and whether the updated version has been accepted.",
+        "interviewQuestions": [
+          "Who releases drawings and who tells the shop that a prior version is obsolete?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "edu",
+        "track": "roleA",
+        "label": "Cost of entering a specialty",
+        "summary": "Compare time and funding for graduate preparation with paid collections or research experience.",
+        "interviewQuestions": [
+          "Which degree and subject matter work does this posting actually require?"
+        ]
+      },
+      {
+        "id": "public",
+        "track": "roleA",
+        "label": "Public and staff contact",
+        "summary": "Research, donor or loan communication and public programs invite different uses of attention.",
+        "interviewQuestions": [
+          "What mix of public programs and focused collection work would this role carry?"
+        ]
+      },
+      {
+        "id": "records",
+        "track": "roleA",
+        "label": "Responsibility for uncertainty",
+        "summary": "Completing research can take longer than the design schedule allows. Be ready to articulate uncertainty publicly.",
+        "interviewQuestions": [
+          "Who resolves a label dispute near the print deadline?"
+        ]
+      },
+      {
+        "id": "install",
+        "track": "roleB",
+        "label": "Site time and travel",
+        "summary": "Investigate travel expectations, physical coordination and how the employer handles installation hours.",
+        "interviewQuestions": [
+          "Which installs require my attendance and how is that time paid?"
+        ]
+      },
+      {
+        "id": "fees",
+        "track": "roleB",
+        "label": "Project duration",
+        "summary": "A design fee and an employee schedule imply different downtime and administration.",
+        "interviewQuestions": [
+          "Where does responsibility end if revisions carry beyond installation?"
+        ]
+      },
+      {
+        "id": "review",
+        "track": "roleB",
+        "label": "Multiple reviewers",
+        "summary": "A decision about one case may require different approvals for design, conservation and access.",
+        "interviewQuestions": [
+          "Who gets the deciding review when preservation and visitor needs conflict?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What accepted artifact would show I met the expectations of this role?"
+    ],
+    "crossTrackNote": "Select an artifact for skills practice and use a separate conversation to confirm terms or working conditions.",
+    "offlinePrintHint": "Save your notes before leaving or print this checklist."
+  },
+  "tools": {
+    "title": "Make the next choice smaller",
+    "summary": "Select only the action that fits the question you have left.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Compare your favorite kinds of activity across the six Holland interest areas.",
+        "purposeHint": "Use it when choosing what to explore first.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career and Work Style Test",
+        "description": "Reflect on tasks, work habits and conditions you would accept in a real role.",
+        "purposeHint": "Use it when work conditions are the sticking point.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two occupations",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Put two occupation profiles side by side when a third role enters your shortlist.",
+        "purposeHint": "Use it for one more comparison.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Worksheet",
+        "meta": "Interview prep",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Record what evidence you still need and turn it into one question for an employer.",
+        "purposeHint": "Use it to investigate a specific role.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Explore the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Curators",
+        "href": "/en/career/jobs/curators"
+      },
+      {
+        "label": "Set and Exhibit Designers",
+        "href": "/en/career/jobs/set-and-exhibit-designers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "ownership",
+      "question": "Who writes the exhibition labels and chooses the objects?",
+      "answer": "Start with the named curator, subject specialist and exhibit developer for that project. A curator or other specialist can select assets and substantiate the text, and an exhibit developer may shape the interpretation. The designer positions the finished material and designs its physical presentation. A project plan or museum policy establishes the release steps."
+    },
+    {
+      "id": "pay-structure",
+      "question": "How does a museum salary compare with an exhibit project fee?",
+      "answer": "Compare the assignment each payment actually covers. A curatorial salary can include research, collections work and public programs. A design fee can cover drawings, meetings and some build coordination. Locate when the money is payable and whether changes, travel and opening-week duties are included or priced separately."
+    },
+    {
+      "id": "pay-level",
+      "question": "Which responsibilities matter for a higher job level?",
+      "answer": "Look to the actual pay band, appointment grade or contract. Taking responsibility for a collection or supervising an exhibit build can change a position's scope. Find out whether the institution treats research leadership, staff supervision, contract management or independent delivery as a higher classification. A broader task list alone does not provide a salary guarantee."
+    },
+    {
+      "id": "pay-scope",
+      "question": "Which junior postings build transferable experience?",
+      "answer": "Look for feedback on a complete contribution. A curator track benefits from checking evidence, drafting part of an interpretation and seeing a revision accepted. A design track benefits from measured drawing and build review. A posting that only updates records or carries forward someone else's drawing can still be valuable, but its value depends on what you can learn next."
+    },
+    {
+      "id": "pay-offer",
+      "question": "How should I turn two offers into one fair comparison?",
+      "answer": "Start with the same city, level and number of months. Put paid hours, guaranteed cash, leave, benefits and unreimbursed work costs in separate columns. For a project, count scope changes and between-project time. For a degree route, count net tuition and lost earnings before adding any projected payoff. Compare multiple scenarios instead of accepting a stated annual figure alone."
+    },
+    {
+      "id": "ai-2026",
+      "question": "Can digital tools handle museum interpretation or exhibit drawings in 2026?",
+      "answer": "Design software can dimension a drawing and generate palette alternatives. The drawing still needs real site and object dimensions. Public transcription workflows show the value of separate text review, and any machine draft or text summary needs comparison with the object record and source evidence. Check attribution, rights and constraints before an authorized person approves either draft for public use."
+    },
+    {
+      "id": "conflict",
+      "question": "Can the designer commit to a location once a curator selects the object?",
+      "answer": "An early location can be drawn for review. Physical approval depends on the project's venue, accessibility, handling and loan steps. If the proposed position conflicts with written conditions, teams can compare a different location, reconsider objects or design a clearly identified facsimile when permitted. Release the version whose drawings and interpretation actually agree."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Research, exhibit teams and drawing tools",
+      "links": [
+        {
+          "label": "O*NET Curators, Tasks and registration work",
+          "href": "https://www.onetonline.org/link/summary/25-4012.00"
+        },
+        {
+          "label": "O*NET Set and Exhibit Designers, Tasks and plan review",
+          "href": "https://www.onetonline.org/link/summary/27-1027.00"
+        },
+        {
+          "label": "Smithsonian exhibit development guide, printed pp. 5–9",
+          "href": "https://exhibits.si.edu/wp-content/uploads/2020/03/Guide-to-Exhibit-Development-Updated-with-Accessibility-Page-2-25-20.pdf"
+        },
+        {
+          "label": "NARA Supplement A, Part 2, PDF pp. 10–11",
+          "href": "https://www.archives.gov/files/about/policies/nara1573-s1.pdf"
+        },
+        {
+          "label": "Smithsonian Open Access FAQ, asset and rights labels",
+          "href": "https://www.si.edu/openaccess/faq"
+        },
+        {
+          "label": "Smithsonian Transcription Center, How to Begin and review",
+          "href": "https://transcription.si.edu/instructions/begin"
+        },
+        {
+          "label": "Autodesk AutoCAD DIM command, supported axes",
+          "href": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Core/files/GUID-45C1A271-9650-4927-858F-B3BDB19B3E6C.htm"
+        },
+        {
+          "label": "Adobe Illustrator, Generative Recolor",
+          "href": "https://helpx.adobe.com/illustrator/desktop/manage-colors/modify-colors/recolor-artwork.html"
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "title": "Education and state appointments",
+      "links": [
+        {
+          "label": "BLS museum occupations, education and experience",
+          "href": "https://www.bls.gov/OOH/education-training-and-library/curators-museum-technicians-and-conservators.htm"
+        },
+        {
+          "label": "BLS Set and Exhibit Designers, education",
+          "href": "https://www.bls.gov/OOH/arts-and-design/set-and-exhibit-designers.htm"
+        },
+        {
+          "label": "California Museum Curator I examination bulletin",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=2265"
+        },
+        {
+          "label": "California Exhibit Designer/Coordinator exam, qualifications and position duties",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=3853"
+        },
+        {
+          "label": "California Science Center Exhibit Designer/Coordinator posting, reporting line",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=536322"
+        },
+        {
+          "label": "New York Museum Scientist class series, duties and levels",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=6132100F"
+        },
+        {
+          "label": "New York exhibit specialist class series, duties and levels",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=3832500F"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 annual employee wages",
+      "links": [
+        {
+          "label": "BLS OEWS technical notes, Concepts",
+          "href": "https://www.bls.gov/oes/current/oes_tec.htm"
+        },
+        {
+          "label": "Curators, national percentiles",
+          "href": "https://www.onetonline.org/link/localwages/25-4012.00"
+        },
+        {
+          "label": "Set and Exhibit Designers, national percentiles",
+          "href": "https://www.onetonline.org/link/localwages/27-1027.00"
+        },
+        {
+          "label": "Curators, California median",
+          "href": "https://www.onetonline.org/link/localwages/25-4012.00?st=CA"
+        },
+        {
+          "label": "Set and Exhibit Designers, California median",
+          "href": "https://www.onetonline.org/link/localwages/27-1027.00?st=CA"
+        },
+        {
+          "label": "Curators, Oregon median",
+          "href": "https://www.onetonline.org/link/localwages/25-4012.00?st=OR"
+        },
+        {
+          "label": "Set and Exhibit Designers, Oregon median",
+          "href": "https://www.onetonline.org/link/localwages/27-1027.00?st=OR"
+        },
+        {
+          "label": "Curators, New York median",
+          "href": "https://www.onetonline.org/link/localwages/25-4012.00?st=NY"
+        },
+        {
+          "label": "Set and Exhibit Designers, New York table coverage",
+          "href": "https://www.onetonline.org/link/localwages/27-1027.00?st=NY"
+        }
+      ]
+    }
+  ]
+}

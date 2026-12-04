@@ -1,0 +1,549 @@
+{
+  "pairId": "construction-laborers-vs-plumbers-pipefitters-and-steamfitters",
+  "locale": "en",
+  "title": "Construction Laborers vs. Plumbers, Pipefitters, and Steamfitters: Which Work Would You Rather Do?",
+  "shortTitle": "Construction Laborers vs. Plumbers, Pipefitters, and Steamfitters",
+  "description": "Compare construction labor and piping trades through daily work, pay, training, licensing, and a paper-only exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A delivery arrives while a renovation crew needs access to a mechanical room. One worker helps move materials and prepare the work area; another reads the piping plan and works on the water or drainage connections. Construction laborers support a range of construction activities, while plumbers, pipefitters, and steamfitters specialize in installing and maintaining pipe systems. The first choice offers breadth across site tasks; the second asks for deeper trade training and precision within a system.",
+    "roleA": {
+      "badgeTitle": "Construction Laborers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Construction laborer",
+      "keywords": "Site preparation · materials · crew support"
+    },
+    "roleB": {
+      "badgeTitle": "Plumbers, Pipefitters, and Steamfitters",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Plumber · pipefitter · steamfitter",
+      "keywords": "Piping systems · fittings · drawings"
+    },
+    "interviewBoundaryTitle": "Ask what you will actually do",
+    "interviewBoundaryQuestions": [
+      "For the laborer opening, which materials, equipment, and site-preparation tasks would I handle, and who directs the crew?",
+      "For the piping opening, is the work mainly plumbing service, building construction, or industrial pipe systems, and how is supervised training arranged?"
+    ],
+    "riasecBoundaryNote": "The Holland labels describe occupational interests, not your ability, certification, or likelihood of being hired. Both occupations have an independent two-letter interest code of RC; RCI shows the three highest interest dimensions in the published occupational vectors."
+  },
+  "topology": {
+    "title": "From delivery to a working system",
+    "summary": "Both roles can appear on the same construction project, but they do not own the same finished work. A laborer can help the site team prepare and move materials; a piping worker installs or repairs the assigned system under the applicable supervision and inspection arrangements.",
+    "ariaLabel": "Construction labor and piping trade workflows connected by a material and access handoff",
+    "leftZoneTitle": "Construction laborer",
+    "leftSteps": [
+      {
+        "title": "Read the assignment",
+        "detail": "Review instructions and identify the work area, materials, and equipment for the crew. A laborer may read plans or specifications to understand the assigned activity, but a drawing does not by itself authorize a change."
+      },
+      {
+        "title": "Support the site",
+        "detail": "Prepare an area, move or handle materials, and assist equipment movements as assigned. Shovels, wheelbarrows, hand tools, and site equipment can be part of the work, depending on the project and employer."
+      },
+      {
+        "title": "Report what is ready",
+        "detail": "Tell the designated lead what arrived, where it was staged, and what remains in the way. The lead determines the next assignment and coordinates with other crews; a worker's note is not a site-wide clearance."
+      }
+    ],
+    "centerZoneTitle": "Shared object: the work area and materials",
+    "upperBridge": {
+      "title": "The labor crew passes on",
+      "line1": "The location and condition of staged material, plus any blocked access.",
+      "line2": "A foreperson coordinates the work area and communicates unresolved constraints."
+    },
+    "lowerBridge": {
+      "title": "The piping crew receives",
+      "line1": "The assigned material and relevant drawing or work-order information.",
+      "line2": "The trade lead resolves discrepancies and identifies who may perform and inspect the work."
+    },
+    "rightZoneTitle": "Plumber, pipefitter, or steamfitter",
+    "rightSteps": [
+      {
+        "title": "Read the system information",
+        "detail": "Identify the assigned pipe run, fittings, and connection locations from plans and instructions. Plumbing, steam, and industrial piping are related but distinct work settings; an opening may focus on only one."
+      },
+      {
+        "title": "Install or repair assigned piping",
+        "detail": "Depending on the work and authorization, the trade worker measures, fits, assembles, or repairs pipe and fixtures. Pipe wrenches, measuring tools, levels, couplings, and fittings are examples of the actual trade toolkit."
+      },
+      {
+        "title": "Document and hand off",
+        "detail": "Report the work completed and any mismatch in the documents to the trade lead. Required testing, inspection, and acceptance belong to the people and authorities assigned to those functions."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the job titles",
+    "summary": "The first four rows cover deliverables, work, tools and employers. Expand four more for responsibility, entry, conditions and transition.",
+    "roleAColumn": "Construction Laborers",
+    "roleBColumn": "Plumbers, Pipefitters, and Steamfitters",
+    "expandButtonLabel": "Show 4 more: responsibility, entry, conditions and transition",
+    "collapseButtonLabel": "Hide responsibility, entry, conditions and transition",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "What you help deliver",
+        "roleA": "An accessible work area, moved or staged materials, and assigned support for construction operations. The exact output changes with the crew and project.",
+        "roleB": "An installed, altered, maintained, or repaired part of a piping system, with connections and fixtures matched to the assigned work and reviewed under the project's process.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work",
+        "dimension": "A typical assignment",
+        "roleA": "Read instructions, prepare the work area, handle materials, or signal an equipment operator. Work can span more than one kind of construction activity.",
+        "roleB": "Read a plan, locate a pipe or fixture, measure, fit components, and report a discrepancy. Residential service, commercial building work, and industrial piping can feel very different.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Front-line tools and materials",
+        "roleA": "Shovels, wheelbarrows, hand tools, construction materials, and equipment used by the assigned crew. The employer determines training and authorization for specific equipment.",
+        "roleB": "Pipe wrenches, rulers or levels, pipe, couplings, clamps, and fittings. Some authorized work involves joining equipment; the paper exercise on this page involves no tools or physical work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "Employers and project cycle",
+        "roleA": "Construction contractors may assign laborers to building, road, or other construction projects. A project ending can mean a change of site or assignment; continuity depends on the employer and local market.",
+        "roleB": "Piping contractors and employers maintaining or constructing systems may offer service, building, or industrial work. Ask whether the opening is tied to a single project or includes continuing maintenance.",
+        "defaultVisible": true
+      },
+      {
+        "id": "responsibility",
+        "dimension": "Responsibility and approval",
+        "roleA": "Report the condition of the assigned work area and materials to the foreperson. A laborer's observation does not replace a site lead's decision or another trade's inspection.",
+        "roleB": "Perform work within the assigned role and applicable supervision. A trade lead, inspector, or other authorized person may have a separate role in accepting work; a worker does not automatically approve a permit.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and training",
+        "roleA": "BLS lists no formal educational credential and short-term on-the-job training as typical entry. Individual employers can still require particular training, a license to operate equipment, or other qualifications.",
+        "roleB": "BLS lists a high school diploma or equivalent and apprenticeship as typical entry. Training, registration, certification, and examination rules depend on the trade and jurisdiction.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Environment and reasons to reconsider",
+        "roleA": "Site work can involve outdoor weather, lifting, uneven ground, noise, and changing locations. If repeated physical work or moving between sites is unacceptable, check the actual assignment before accepting.",
+        "roleB": "Piping work can involve physical handling, confined or awkward work locations, and service calls or project schedules. If careful measurement, difficult access, or the training commitment is unattractive, the higher national median alone is a poor reason to choose it.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Changing direction",
+        "roleA": "Site familiarity, material handling, and crew communication can be useful when applying to a trade apprenticeship, but laborer hours do not automatically satisfy a plumbing authority's experience rules.",
+        "roleB": "A piping worker moving toward general construction brings drawing and material knowledge, but should still check the equipment, physical tasks, schedule, and responsibilities of the particular laborer opening.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A blocked pickup route and a fixture record",
+    "summary": "In this paper-only simulation, two toilet boxes and one wash-basin box are staged for a renovation, but a cart blocks the pickup corridor. The piping worker is preparing an illustrative fixture count from a public plumbing permit form. The two records travel together through an internal review before a coordinator decides whether to send them onward.",
+    "triggerLabel": "Trigger: ",
+    "triggerBody": "The laborer records the staged boxes and blocked corridor, then passes the note internally to the piping worker. The piping worker adds the fixture count and illustrative fee calculation from the historical King County form, then passes the combined record to the reviewer. The cart, delivery, and internal roles are simulated; the form is real.",
+    "triggerCaveat": "The 2025 form's fees are used only for arithmetic practice, not as a current quote. This scenario does not authorize moving the cart, installing fixtures, working on a pipe or applying for a permit.",
+    "rows": [
+      {
+        "stage": "1. A to B: site information",
+        "roleLabel": "Construction laborer",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated staging area contains two toilet boxes and one wash-basin box; a cart blocks the pickup corridor.",
+        "openGaps": "The notes do not say who may move the cart or when the route will be available.",
+        "actionAndApproval": "Record the boxes and the unresolved obstruction, report the obstruction to the simulated foreperson, and pass the note internally to the piping worker. Do not declare the corridor open."
+      },
+      {
+        "stage": "2. B to reviewer: fixture record",
+        "roleLabel": "Piping worker",
+        "tone": "roleB",
+        "verifiedFacts": "The public form lists toilets and wash basins as fixtures and says control valves do not need to be listed. The simulated list has two toilets, one wash basin and one control valve.",
+        "openGaps": "The historical form does not establish today's fee or grant permission to perform the proposed work.",
+        "actionAndApproval": "Add a three-fixture count and the illustrative calculation of $132 plus three times $26, or $210. Pass the combined labor and piping record internally to the reviewer; do not submit an application."
+      },
+      {
+        "stage": "3. Review and final transfer",
+        "roleLabel": "Reviewer and coordinator",
+        "tone": "neutral",
+        "verifiedFacts": "The reviewer receives both the access note and the fixture calculation.",
+        "openGaps": "An error in either part requires correction; an approved paper record still does not establish physical access or a permit.",
+        "actionAndApproval": "If the reviewer returns the record, the responsible track revises it and sends it back for review. After reviewer approval, the coordinator separately approves the transfer and sends the record to the designated record owner."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What the paper handoff does—and does not—resolve",
+    "recoveryAcceptanceCriteria": "The simulated record is ready for final transfer only after both parts have been reviewed, any returned item has been corrected and re-reviewed, and the coordinator has separately approved sending it to the designated record owner. The blocked corridor remains unresolved in the record. Actual access, work authorization, permit issuance, and inspection remain matters for the responsible people and authorities under the real project's procedures.",
+    "defenseLayerNote": "The coordinator's approval in this simulation authorizes only the final transfer of the record. It is not an applicant signature, a permit, an inspection approval, or a decision to start physical work."
+  },
+  "payAndCerts": {
+    "title": "Pay and the path into the work",
+    "summary": "Compare the employee wage distribution first, then translate an actual offer into expected hours, training costs, and cash flow. A national percentile is a point in a distribution, not a promised wage for a particular experience level.",
+    "salaryHeading": "2025 national employee wages",
+    "salaryBody": "The 2025 U.S. OEWS employee wage distributions overlap: the laborer 90th percentile of $78,090 exceeds the piping group’s 25th percentile of $50,190, although the piping median is higher. Laborer annual 10th, 25th, 50th, 75th and 90th percentiles are $35,090, $38,620, $47,120, $59,740 and $78,090; the corresponding plumber, pipefitter and steamfitter figures are $44,150, $50,190, $63,800, $85,110 and $108,420. These national estimates are positions in two distributions, not individual offers or career stages. OEWS covers wage-and-salary employees and reports straight-time gross pay, excluding overtime premium and benefits; annualized estimates do not promise year-round work.\n\nAn offer may include an hourly base, paid hours, overtime terms, benefits and travel reimbursement; ask for each in writing. A paid apprenticeship combines work and instruction, but admission, wage progression, classroom costs and paid hours depend on the actual program. A four-year degree is not the typical entry route listed for either group. The employer or training sponsor, not a national percentile, sets the actual starting wage and supervised work schedule.\n\nCompare offers in the same city and at a comparable level using realistic paid hours, then subtract unreimbursed tuition, tools and travel; list benefits and taxes separately. For an illustrative five-year cash-flow model, assume a labor offer pays $20 for 1,600 hours each year: $160,000 gross before $1,000 in costs, or $159,000. Assume a piping apprenticeship pays $18 for 1,600 paid hours in year one and $23 for 1,600 paid hours in each next year: $176,000 gross. If $4,000 tuition is offset by a $1,000 grant, net tuition is $3,000; borrowing $2,000 with $200 total assumed interest makes the training cost $3,200, leaving $172,800 before taxes and living costs. These invented assumptions are not forecasts; real borrowing terms, paid training, gaps and wage changes can change the year-five comparison.",
+    "certs": [
+      {
+        "name": "Registered apprenticeship",
+        "officialScope": "A registered apprenticeship combines paid work with instruction under an approved program. Plumbing and related trades have different sponsors and entry requirements; registration of a program is not a personal plumbing license.",
+        "workplaceBoundary": "Ask the sponsor what the starting wage is, how increases are earned, who supervises the work, and how classroom time and costs are handled.",
+        "verificationTips": "Verify the particular program and occupation with the sponsor or the official apprenticeship finder.",
+        "officialLinks": [
+          {
+            "label": "U.S. Department of Labor: Registered Apprenticeship",
+            "href": "https://www.apprenticeship.gov/"
+          }
+        ]
+      },
+      {
+        "name": "Washington journey-level plumber certification",
+        "officialScope": "Washington describes the PL01 journey-level path as at least 8,000 hours as a plumber trainee under a certified journey-level plumber, including at least 4,000 hours in commercial or industrial installations. Other specialty categories have their own requirements.",
+        "workplaceBoundary": "A trainee's supervised work, a journey-level certificate, and a contractor's business registration are different things. The state lists the plumbing work covered and exceptions; do not apply the rule automatically to every pipefitting job.",
+        "verificationTips": "Read the current Washington L&I trainee and certification pages before counting experience or applying.",
+        "officialLinks": [
+          {
+            "label": "Washington L&I: Plumber certification",
+            "href": "https://lni.wa.gov/licensing-permits/plumbing/plumber-certification/"
+          }
+        ]
+      },
+      {
+        "name": "California C-36 plumbing contractor classification",
+        "officialScope": "California's C-36 classification describes the scope of a plumbing contractor, including water, waste, and specified piping systems.",
+        "workplaceBoundary": "A contractor classification concerns contracting authority; it is not evidence that every employee on a plumbing crew must personally hold a C-36 contractor license. Apprenticeship and individual work requirements must be checked separately.",
+        "verificationTips": "Use the Contractors State License Board to check the current classification and contractor requirements, and check the relevant apprenticeship authority for a trainee path.",
+        "officialLinks": [
+          {
+            "label": "California CSLB: C-36 plumbing contractor",
+            "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C36"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Put two offers on the same basis",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Cash",
+        "question": "What is the starting hourly rate, expected paid schedule, and treatment of travel or time between assignments?"
+      },
+      {
+        "label": "Training",
+        "question": "Is training paid, who supervises it, and what documented conditions trigger the next wage step?"
+      },
+      {
+        "label": "Costs and benefits",
+        "question": "Which tools, classes, insurance, and other costs are mine, and what benefits does the employer provide?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions separately",
+    "summary": "Choose the descriptions you want to investigate. These are prompts for a conversation and self-reflection, not a scored aptitude test. A skill you want to learn and a work condition you cannot accept are separate decisions.",
+    "skillsHeading": "Skills and tasks to explore",
+    "skillsOptions": [
+      {
+        "id": "instructions",
+        "track": "roleA",
+        "label": "Following a changing site assignment",
+        "summary": "You want to understand a crew's instructions, identify materials, and report what is ready or missing as work moves across an area.",
+        "interviewQuestions": [
+          "How does the foreperson give a new laborer an assignment and check that the instructions were understood?"
+        ]
+      },
+      {
+        "id": "materials",
+        "track": "roleA",
+        "label": "Material and equipment coordination",
+        "summary": "You are interested in the practical sequence of receiving, staging, and moving materials while coordinating with other workers.",
+        "interviewQuestions": [
+          "What material-handling training is provided, and which equipment requires separate authorization?"
+        ]
+      },
+      {
+        "id": "drawings",
+        "track": "roleB",
+        "label": "Reading a piping assignment",
+        "summary": "You want to learn how drawings, measurements, pipe, and fittings relate to a specific installation rather than only moving between unrelated tasks.",
+        "interviewQuestions": [
+          "How does an apprentice learn to read the drawings and raise a discrepancy before work proceeds?"
+        ]
+      },
+      {
+        "id": "precision",
+        "track": "roleB",
+        "label": "Learning a trade over time",
+        "summary": "You are willing to build measured, supervised trade skills and receive corrections while progressing through a defined training path.",
+        "interviewQuestions": [
+          "What are the first skills an apprentice practices under supervision, and how is progress assessed?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "physical",
+        "label": "Physical demands",
+        "summary": "Ask about lifting, standing, kneeling, and awkward access for the actual role. A job title alone does not describe every day's physical load.",
+        "interviewQuestions": [
+          "What physical tasks occur on this crew, and what assistance or equipment is provided?"
+        ]
+      },
+      {
+        "id": "location",
+        "label": "Location and travel",
+        "summary": "A building project, a road crew, an industrial site, and a service route can involve different travel and work environments.",
+        "interviewQuestions": [
+          "Where does the day start, how far can assignments be from that location, and is travel time paid?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Hours and continuity",
+        "summary": "A high hourly rate does not tell you how many hours will be paid or what happens when a project ends.",
+        "interviewQuestions": [
+          "What schedule is expected, and what happens between projects or when weather interrupts work?"
+        ]
+      },
+      {
+        "id": "training-cost",
+        "label": "Time and cost of training",
+        "summary": "Compare supervised hours, class commitments, wages during training, and any fees or required tools against your available time and budget.",
+        "interviewQuestions": [
+          "Which training hours are paid and which costs are covered by the employer or program?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would I be expected to do in my first month, and who would supervise or check it?",
+      "What work conditions or schedule changes should I understand before accepting?"
+    ],
+    "crossTrackNote": "You can be interested in both paths or neither. Compare the actual duties and conditions of each offer; no selection guarantees a credential or a job.",
+    "offlinePrintHint": "Save or print your selected questions and take them to an employer, training provider, or apprenticeship sponsor."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: a delivery and a plumbing form",
+    "summary": "Choose one track and write a paper record. Do not move equipment, install fixtures or work with gas, pressure or welding.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Desk facts: ",
+    "factSummarySegments": [
+      {
+        "text": "King County's plumbing permit application, updated February 5, 2025, lists fixture description, fixture count, and fee. Its historical form shows a $132 base fee plus $26 per fixture; the instructions say control valves do not need to be listed. Use these figures only for this exercise, not as a current quote."
+      },
+      {
+        "text": "Simulated inputs: two toilet boxes and one wash-basin box are at a staging area; a cart blocks the pickup corridor. The proposed list contains two toilets, one wash basin, and one control valve. A sends the access note internally to B; B adds the fixture record and sends both to a reviewer."
+      },
+      {
+        "text": "If the reviewer returns either part, the responsible track corrects it and resubmits it for review. Only after reviewer approval does the coordinator separately approve and send the record to the designated record owner. That transfer is not a permit or authorization for physical work."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "King County plumbing permit application, pages 1–2",
+        "href": "https://cdn.kingcounty.gov/-/media/king-county/depts/dph/documents/health-safety/environmental-health/plumbing-gas-piping/application-plumbing-permit.pdf?hash=0A41EC0DB747DC0619AACC9266D84B4B&rev=6076963fe1624ce3ad2f72575648d7e9",
+        "note": "Historical public form; delivery and workflow are simulated."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: laborer handoff",
+      "instruction": "Record the boxes and their location, identify the unresolved corridor obstruction, and say how your note enters the internal review sequence."
+    },
+    "taskB": {
+      "title": "Track B: piping paperwork",
+      "instruction": "Use the form to count the listed fixtures and calculate the illustrative historical fee. Say how you combine and route the two reports."
+    },
+    "rubricTitle": "Check your answer",
+    "rubricHeading": "Paper checklist",
+    "rubricPassRule": "Choose one track. Each track has four checks: the two Common items plus its two track-specific items. The full list has six items.",
+    "rubricItems": [
+      "Common: Identify the inputs as simulated and the fee as a historical-form illustration, not a current quote or authorization.",
+      "Common: Describe A-to-B-to-reviewer internal transfer, correction and re-review if returned, then separate coordinator approval and final sending to the designated record owner.",
+      "Track A: Record two toilet boxes and one wash-basin box at the staging area.",
+      "Track A: Mark the cart-blocked corridor unresolved and report it to the foreperson without declaring it open.",
+      "Track B: Count two toilets and one wash basin as three fixtures; do not list the control valve.",
+      "Track B: Calculate $132 + 3 × $26 = $210 using the historical form."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "Simulated note: two toilet boxes and one wash-basin box are staged. A cart blocks the pickup corridor; I report it to the foreperson and leave access unresolved. I pass my note internally to B, who adds the fixture record and sends both to the reviewer. If returned, the responsible track revises and resubmits for review. After reviewer approval, the coordinator separately approves and sends the record to its designated owner. The historical fee is not a current quote or work authorization.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "In this simulation, A passes me the access note. I add two toilets and one wash basin: three fixtures. The historical form says not to list the control valve; $132 plus three times $26 equals $210, an illustration rather than a current quote or authorization. I send both reports internally to the reviewer. If returned, the responsible track revises and resubmits for review. After approval, the coordinator separately approves and sends the record to its designated owner."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use the tool that answers your present question. You do not need to take both assessments to continue exploring.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "Interest",
+        "tone": "roleA",
+        "title": "Explore your interests",
+        "description": "Start with the Holland career interest test if you are still deciding which kinds of work you want to investigate.",
+        "purposeHint": "Use interests to generate questions, not as proof of job competence.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Reflect",
+        "meta": "Work style",
+        "tone": "roleB",
+        "title": "Consider your work style",
+        "description": "Use the career planning test if you want another way to reflect on work preferences and conditions.",
+        "purposeHint": "Compare your reflections with real duties, training, and working conditions.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two careers",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put another pair of occupations side by side when your question is about a different decision.",
+        "purposeHint": "Use the differences to decide what to investigate next.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Next action",
+        "tone": "accent",
+        "title": "Record your questions",
+        "description": "Use the career interest worksheet to collect the conditions, interview questions, and next steps that matter to you.",
+        "purposeHint": "Bring the questions to an employer or training provider.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Construction Laborers",
+        "href": "/en/career/jobs/construction-laborers"
+      },
+      {
+        "label": "Plumbers, Pipefitters, and Steamfitters",
+        "href": "/en/career/jobs/plumbers-pipefitters-and-steamfitters"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between these jobs?",
+      "answer": "Construction laborers support a range of site activities, while plumbers, pipefitters, and steamfitters specialize in pipe systems. A laborer may prepare an area, handle materials, or help coordinate equipment movements. A piping worker may read plans, locate connections, and install or repair assigned pipe and fittings. Both can work on the same project, but the exact split depends on the employer, training, and assignment."
+    },
+    {
+      "id": "pay",
+      "question": "Which path can pay more, and how should I compare offers?",
+      "answer": "The 2025 national employee median is higher for the piping group, but the distributions overlap and neither number is an individual offer. Compare base hourly pay, likely paid hours, overtime treatment, benefits, and costs such as tools or classes. For progression, ask which documented training or certification milestones change the rate and whether the increase is written into the program or offer. Avoid treating an unpaid promise of future advancement as cash you can budget today. Compare offers over the same period, including travel and likely gaps between projects, before estimating take-home cash. Ask whether the laborer can learn site preparation beyond repetitive carrying, and whether the piping trainee will receive supervised experience in core piping work rather than only material deliveries."
+    },
+    {
+      "id": "education",
+      "question": "Do I need a college degree?",
+      "answer": "A college degree is not the typical entry credential listed by BLS for either group. BLS lists no formal educational credential and short-term on-the-job training for construction laborers, and a high school diploma or equivalent plus apprenticeship for plumbers, pipefitters, and steamfitters. These are national typical-entry descriptions, not a guarantee that a specific employer or training program has no additional requirements."
+    },
+    {
+      "id": "switch",
+      "question": "Can construction labor experience lead into plumbing?",
+      "answer": "Yes, site experience can help you understand construction work and support an apprenticeship application, but it does not automatically become qualifying plumbing experience. Training authorities may specify registration, supervision, and the type of work that counts. Washington's journey-level path, for example, specifies supervised trainee experience and a commercial or industrial component. Ask the relevant authority and program how to document your own experience before assuming it will count."
+    },
+    {
+      "id": "license",
+      "question": "Does every piping worker need the same license?",
+      "answer": "No. Rules depend on the state and on whether the work is regulated plumbing, another piping specialty, or contracting. Washington describes individual plumbing trainee and certification categories. California's C-36 is a plumbing contractor classification; it should not be confused with an individual employee credential. Check the authority for the actual location and work, including any applicable exceptions and supervision requirements."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI or software change about these jobs in 2026?",
+      "answer": "Software can help organize information such as a material list, drawing reference, or draft handoff, but the output still needs a person to check it against the correct source and actual assignment. A generated count can omit a fitting or misread a drawing revision; it cannot establish that an area is clear or a system is safe. Trade workers, supervisors, and inspectors retain the responsibilities assigned to them. This comparison does not claim a replacement percentage or predict a specific employment effect."
+    },
+    {
+      "id": "choose",
+      "question": "How can I choose if I like hands-on work?",
+      "answer": "Start with the work you want to repeat, then check whether you can accept its conditions. Laborer roles may appeal if you want to support different site activities; a piping path may appeal if you want to learn a trade in depth and work with system drawings and connections. Compare actual schedules, physical demands, supervision, and paid training. The paper exercise can reveal which kind of information you prefer handling, but it cannot reproduce the physical conditions or certify you for either job."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupational tasks and entry",
+      "links": [
+        {
+          "label": "O*NET: Construction Laborers",
+          "href": "https://www.onetonline.org/link/summary/47-2061.00",
+          "note": "U.S. occupational tasks and work context."
+        },
+        {
+          "label": "O*NET: Plumbers, Pipefitters, and Steamfitters",
+          "href": "https://www.onetonline.org/link/summary/47-2152.00",
+          "note": "U.S. occupational tasks and work context."
+        },
+        {
+          "label": "BLS occupational projections and worker characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Typical entry education and training for the two occupational groups."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "2025 U.S. employee wage estimates",
+      "links": [
+        {
+          "label": "O*NET: Construction Laborers national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2061.00",
+          "note": "2025 BLS wage estimates; national annual and hourly percentiles."
+        },
+        {
+          "label": "O*NET: Plumbers, Pipefitters, and Steamfitters national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2152.00",
+          "note": "2025 BLS wage estimates; national annual and hourly percentiles."
+        },
+        {
+          "label": "BLS: Understanding occupational wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "How to interpret percentile estimates."
+        }
+      ]
+    },
+    {
+      "id": "training-and-rules",
+      "title": "Training, certification, and contractor scope",
+      "links": [
+        {
+          "label": "U.S. Department of Labor: Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/"
+        },
+        {
+          "label": "Washington L&I: Plumber certification",
+          "href": "https://lni.wa.gov/licensing-permits/plumbing/plumber-certification/",
+          "note": "Washington categories, experience requirements, and stated scope."
+        },
+        {
+          "label": "California CSLB: C-36 plumbing contractor",
+          "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C36",
+          "note": "Contractor classification scope; not an individual employee certification."
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Public form used in the paper exercise",
+      "links": [
+        {
+          "label": "King County plumbing permit application, updated February 5, 2025",
+          "href": "https://cdn.kingcounty.gov/-/media/king-county/depts/dph/documents/health-safety/environmental-health/plumbing-gas-piping/application-plumbing-permit.pdf?hash=0A41EC0DB747DC0619AACC9266D84B4B&rev=6076963fe1624ce3ad2f72575648d7e9",
+          "note": "Page 1 instructions, page 2 fixture and fee fields, and page 3 applicant signature and inspection language. Historical fee figures are used only for the simulated calculation."
+        }
+      ]
+    }
+  ]
+}

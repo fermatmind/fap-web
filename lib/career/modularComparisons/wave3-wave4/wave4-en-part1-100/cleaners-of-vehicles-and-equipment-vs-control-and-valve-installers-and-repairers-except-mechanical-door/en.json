@@ -1,0 +1,591 @@
+{
+  "pairId": "cleaners-of-vehicles-and-equipment-vs-control-and-valve-installers-and-repairers-except-mechanical-door",
+  "locale": "en",
+  "title": "Vehicle Cleaners vs. Valve Repairers: Prepare Equipment or Diagnose a Control Problem?",
+  "shortTitle": "Vehicle Cleaners vs. Valve Repairers",
+  "description": "Compare vehicle cleaning and control-valve maintenance, wages, training and workplace handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A municipal truck arrives with muddy wheels and a request for an exterior wash. At another facility, a water-line valve is reported to close slowly. The first handoff needs a clear cleaning request and site procedure; the second needs technical information about the equipment and its energy status. Both workers may handle equipment, but their training, deliverables and authority differ.\n\nCleaners of vehicles and equipment wash and clean vehicles, machinery or related items. Control and valve installers and repairers install, maintain or repair devices that regulate flow or other processes. The second occupational group excludes mechanical-door repairers in its federal classification. A cleaner may identify an issue while working, but cleaning a machine does not automatically qualify someone to diagnose or repair its controls.\n\nFermatMind ranks both occupational interest vectors as Holland RCI. O*NET separately publishes RC for each occupation. These patterns describe work interests, not permission to operate equipment or a qualification to repair it.\n",
+    "roleA": {
+      "badgeTitle": "Vehicle and equipment cleaner",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Vehicle cleaner, equipment washer, fleet detailer",
+      "keywords": "Wash, surface, fleet, handoff"
+    },
+    "roleB": {
+      "badgeTitle": "Control and valve repairer",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Valve technician, control repairer, valve installer",
+      "keywords": "Valve, diagnosis, work order, maintenance"
+    },
+    "interviewBoundaryTitle": "What work is assigned?",
+    "interviewBoundaryQuestions": [
+      "Who approves cleaning and confirms the relevant site procedures?",
+      "Which systems, training and maintenance authority does the repair job involve?"
+    ],
+    "riasecBoundaryNote": "FermatMind vector rankings and O*NET codes describe interests, not safety authorization."
+  },
+  "topology": {
+    "title": "One fleet wash request, two work notes",
+    "summary": "A simulated municipal wash facility has a vehicle request and a separate reported supply-valve concern.",
+    "ariaLabel": "Fleet wash and valve-service coordination",
+    "leftZoneTitle": "Vehicle cleaner",
+    "leftSteps": [
+      {
+        "title": "Record",
+        "detail": "Identify the truck and requested exterior wash."
+      },
+      {
+        "title": "Ask",
+        "detail": "Request the approved wash procedure and drain information."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Send wash status and gaps to the coordinator."
+      }
+    ],
+    "centerZoneTitle": "Facility coordinator",
+    "upperBridge": {
+      "title": "Shared service",
+      "line1": "The facility is preparing a fleet vehicle.",
+      "line2": "The coordinator receives both separate status notes."
+    },
+    "lowerBridge": {
+      "title": "Acceptance",
+      "line1": "Unresolved drain and valve questions go to their respective leads.",
+      "line2": "A paper note does not authorize work or establish a cause."
+    },
+    "rightZoneTitle": "Valve worker",
+    "rightSteps": [
+      {
+        "title": "Record",
+        "detail": "Identify the reported slow-closing supply valve."
+      },
+      {
+        "title": "Qualify",
+        "detail": "Keep old pressure separate from present conditions."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Send the maintenance lead the equipment information gap."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the jobs",
+    "summary": "A cleaning team may focus on how a vehicle looks and whether its assigned surfaces are ready for a customer or fleet user. A valve team may focus on how a component functions within a larger system and what records support a maintenance decision. There can be overlap in cleaning parts or recording a condition, but the technical scope and who approves a task depend on the employer and the work. Ask who gives instructions and what a new employee can do independently.",
+    "roleAColumn": "Vehicle and equipment cleaner",
+    "roleBColumn": "Control and valve repairer",
+    "expandButtonLabel": "Show 3 more rows: work cost, entry and safety",
+    "collapseButtonLabel": "Hide 3 rows: work cost, entry and safety",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Primary output",
+        "roleA": "A vehicle or item cleaned to the employer's stated process.",
+        "roleB": "A documented installation, maintenance or repair task for a control or valve.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "What item and surfaces are assigned, and what is the approved cleaning method?",
+        "roleB": "What device and system are involved, what is reported, and what technical information is available?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Cloths, brushes, hoses, vacuums or wash equipment suited to the workplace.",
+        "roleB": "Hand tools, measuring instruments, drawings or diagnostic equipment suited to the assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Check",
+        "roleA": "Compare the finished cleaning with the work request and report an unresolved issue.",
+        "roleB": "Document findings and checks under the employer's procedures and the actual system requirements.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Customers, fleet staff, other cleaners and a wash supervisor.",
+        "roleB": "Maintenance teams, operators, supervisors and sometimes clients or contractors.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Environment and work cost",
+        "roleA": "Fleet and customer sites can involve wet floors, repeated bending and time pressure.",
+        "roleB": "Industrial, utility or shop work can involve inaccessible devices, missing records, travel or on-call demands depending on the job.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Entry",
+        "roleA": "Ask about paid training in products, site procedures and equipment use.",
+        "roleB": "Ask about technical instruction, experience, supervised work and the systems serviced.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Safety boundary",
+        "roleA": "A wash request alone does not authorize touching, operating or servicing equipment.",
+        "roleB": "A job title or old gauge reading does not establish isolation or authorize a repair.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A fleet wash and a valve concern",
+    "summary": "A simulated municipal wash facility receives an exterior wash request for truck T-6. Separately, staff report a slow-closing valve in the facility’s water system. A coordinator collecting readiness information needs the cleaning team’s status and the maintenance team’s separate equipment note; the reports do not establish that the valve caused a wash problem.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "The wash ticket reports muddy wheels but does not identify drain destination or the approved procedure. The valve note records 60 psi before shutdown but no current reading, system diagram, isolation record or authorized worker. Each team sends a paper note to the coordinator, who routes unresolved issues to the respective lead.",
+    "triggerCaveat": "This simulated handoff does not authorize washing, isolation, testing, operation or repair.",
+    "rows": [
+      {
+        "stage": "Vehicle status",
+        "roleLabel": "Vehicle cleaner",
+        "tone": "roleA",
+        "verifiedFacts": "An exterior wash is requested for T-6 and muddy wheels are reported.",
+        "openGaps": "The drain destination and approved wash procedure are unknown.",
+        "actionAndApproval": "Give the coordinator the request status and ask the wash lead for site instructions."
+      },
+      {
+        "stage": "Valve status",
+        "roleLabel": "Valve worker",
+        "tone": "roleB",
+        "verifiedFacts": "A slow-closing water valve and a pre-shutdown 60 psi reading are reported.",
+        "openGaps": "Current pressure, diagram, isolation record and authorized worker are unknown.",
+        "actionAndApproval": "Send the maintenance lead a note preserving the historical reading and missing information."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Accept the paper coordination",
+    "recoveryAcceptanceCriteria": "The coordinator receives both notes, identifies each responsible lead and keeps missing information open. The wash lead and maintenance lead decide actual next steps under site procedures; the paper handoff proves neither completed cleaning nor isolation.",
+    "defenseLayerNote": "EPA’s municipal washing guidance explains washwater concerns, while 29 CFR 1910.147 addresses specified hazardous-energy servicing and has exclusions. Neither source alone determines this simulated facility’s conditions or permissions."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and regulated work",
+    "summary": "Compare national employee pay and the actual work covered by state rules.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual wages at the 10th, 25th, median, 75th and 90th percentiles are $27,380, $30,420, $35,830, $41,040 and $47,610 for vehicle and equipment cleaners. For control and valve installers and repairers the corresponding points are $45,910, $54,950, $74,340, $97,120 and $112,500. The valve median is $38,510 higher, while the cleaner 90th percentile exceeds the valve 10th percentile. The groups cover different jobs, training and experience.\n\nOEWS reports employee wages and excludes self-employment income, overtime, shift differentials and nonproduction bonuses; it includes tips and certain commissions and production bonuses. The table does not promise a particular starting rate, paid schedule or progression. Ask whether a cleaner's offer includes paid training and whether a valve job includes on-call time, travel, overtime and benefits. Compare the guaranteed terms and actual hours in writing. A cleaning offer may quote an hourly rate and tips; a valve position may quote hourly or salaried base and employer-specific travel or on-call compensation. These are terms to verify in the written offer, not universal entitlements.\n\nTo estimate early cash flow, add expected gross earnings over five years and subtract tuition after grants, required fees and borrowing costs. List transport, tools, taxes and insurance separately. A paid maintenance trainee position can have a different timeline from a course taken before employment. Model a delayed start or fewer paid hours and ask who pays for required instruction. A national median does not guarantee that a trainee will be hired or paid at that amount. For illustration, five paid years at $34,000 less $1,000 tuition equals $169,000 gross wages less tuition; one unpaid study year followed by four at $50,000 less $8,000 tuition equals $192,000 on the same limited basis. These invented figures exclude taxes, benefits, living costs, borrowing and wage changes, and do not predict an offer.",
+    "certs": [
+      {
+        "name": "California plumbing contractor classification",
+        "officialScope": "California's Contractors State License Board describes the C-36 plumbing contractor classification, including maintenance and replacement of specified plumbing items and devices such as regulating valves. That is a contractor classification for its stated scope, not a universal personal license for every worker with “valve” in a title. A person proposing to contract for a particular installation or repair should check the work and current requirements with the board.",
+        "workplaceBoundary": "A contractor classification is not a universal credential for every valve employee.",
+        "verificationTips": "Describe the planned plumbing work and business to the state board.",
+        "officialLinks": [
+          {
+            "label": "California C-36 classification",
+            "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C36"
+          }
+        ]
+      },
+      {
+        "name": "Washington plumbing certification",
+        "officialScope": "Washington's Department of Labor and Industries describes certification for covered plumbing work on another person's property. The actual system, work and role determine whether plumbing requirements apply. Ask the agency and employer about the specific assignment, supervision and any required contractor or individual credential. Neither the California example nor the Washington example establishes that every control or valve job is plumbing, or that a vehicle cleaner has authority to perform that work.",
+        "workplaceBoundary": "The specific system, work and role determine whether plumbing rules apply.",
+        "verificationTips": "Ask Washington L&I about the particular assignment and supervision.",
+        "officialLinks": [
+          {
+            "label": "Washington plumbing program",
+            "href": "https://www.lni.wa.gov/licensing-permits/plumbing/about-the-plumber-program"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the job",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Training",
+        "question": "Which training, equipment and protective gear are paid?"
+      },
+      {
+        "label": "Site",
+        "question": "Who supplies the wash procedure or equipment records?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who assigns and authorizes the particular work?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper portfolio",
+    "summary": "Choose a track and save sources with your work. Use only simulated materials. This portfolio does not authorize washing, entering a facility, touching equipment, testing pressure or performing repairs.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Vehicle cleaning",
+        "badge": "Wash",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET vehicle-cleaner Tasks. Build a one-page task map grouping three listed tasks by preparation, cleaning and quality review; cite the source, identify one employer-specific training question and note that sequence and responsibility vary by site. Acceptance: three sourced tasks and one unresolved training question, with no actual work."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read EPA's municipal vehicle-washing fact sheet. Diagram a simulated wash area and label the drain destination as unknown. List two questions about the site's procedure and explain why the fact sheet cannot determine that site's compliance."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the OSHA/NIOSH cleaning chemicals infosheet pages 1–2. Create a paper training comparison listing three information sources a worker should consult, such as product labels, the safety data sheet and employer instructions. Acceptance: explain what each can help identify, include two questions for a supervisor and do not select or mix chemicals."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the OSHA/NIOSH Protecting Workers Who Use Cleaning Chemicals infosheet pages 1–2. Make a paper product-information card distinguishing cleaning, sanitizing and disinfecting, including an SDS question and a warning that a green label alone does not establish safety. Check the card cites the source and names the supervisor for missing information."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Valve maintenance",
+        "badge": "Valve",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET control and valve worker Tasks. Create a paper task map grouping three listed duties by information gathering, maintenance work and verification, and identify where employer authorization matters. Acceptance: three sourced duties and one training question; no testing, isolation or repair is authorized."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the DOE Steam Boiler Systems best-management practice on steam trap and steam line leak inspection. Draft a paper maintenance handoff for a simulated steam system with device ID, reported leak, two missing observations and the person who should review the record. Explain that a report is not a diagnosis or an instruction to approach, inspect or repair equipment; cite the source."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California CSLB’s C-36 scope. Create a paper job-routing card for a simulated plumbing valve request that identifies the proposed contractor work, a system unknown and two questions for the licensing board. Cite the classification; do not determine eligibility or perform the work."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read O*NET valve-worker tasks and federal 29 CFR 1910.147 Appendix A. Create a paper equipment-record checklist for a simulated flow-control device: device identifier, reported symptom, energy source, magnitude and missing control information. Mark unknown items and the lead responsible for follow-up; the checklist does not establish isolation or authorize repair."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare a working shift",
+    "summary": "A cleaner may receive a list of vehicles, prepare the assigned materials, wash selected surfaces and check the result. A muddy vehicle, unexpected damage or a missing product label can interrupt the plan. Depending on the employer, the job can involve standing, reaching, repetitive movements and wet or outdoor conditions. Ask about shift pace, breaks, protective equipment, product information and who resolves a customer's question.\n\nA valve repairer may move between a work order, an equipment record and a physical system. An unclear device identifier or missing procedure can require a pause and discussion with operations or a supervisor. Some jobs involve travel, climbing, confined locations or on-call work; others are shop based. Ask about the actual equipment, training, staffing and schedule. The occupation's broad description cannot tell you that a particular workplace has any one hazard or control in place.\n\nThe transferable skill is disciplined observation. A cleaner can record what was requested and what remains unfinished. A repairer can distinguish an operator's report from a verified technical finding. Both should know whom to notify when information is missing. If you want to move toward maintenance, ask about an employer's trainee route and the mathematics, drawings and supervised experience it expects. Moving from maintenance into cleaning still requires learning the site's products, environmental procedures and customer requirements.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Surface check",
+        "summary": "Record requested and completed surfaces.",
+        "interviewQuestions": [
+          "Who handles unexpected damage?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Work order",
+        "summary": "Separate an operator report from an observed finding.",
+        "interviewQuestions": [
+          "Who reviews technical records?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Washwater",
+        "summary": "Ask how the site handles drainage.",
+        "interviewQuestions": [
+          "Who provides site instructions?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Equipment record",
+        "summary": "Identify missing drawings and energy information.",
+        "interviewQuestions": [
+          "Who authorizes work?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Wet work",
+        "summary": "Ask about standing, repetition and wet floors.",
+        "interviewQuestions": [
+          "What protective gear is supplied?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Access",
+        "summary": "Ask about travel and equipment locations.",
+        "interviewQuestions": [
+          "Is on-call work paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask how products and equipment are introduced.",
+        "interviewQuestions": [
+          "Is training paid?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Supervision",
+        "summary": "Ask about supervised technical experience.",
+        "interviewQuestions": [
+          "Who confirms work readiness?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who resolves missing instructions or equipment records?"
+    ],
+    "crossTrackNote": "A paper ticket does not authorize equipment work.",
+    "offlinePrintHint": "Bring these questions to the hiring team."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try two work-order notes",
+    "summary": "Read the EPA washwater fact sheet, federal energy-control scope and your O*NET tasks; choose one paper track.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "EPA municipal vehicle washing",
+        "href": "https://www.epa.gov/system/files/documents/2021-11/bmp-municipal-vehicle-and-equipment-washing.pdf",
+        "note": "Washwater context."
+      },
+      {
+        "label": "29 CFR 1910.147",
+        "href": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-J/section-1910.147",
+        "note": "Scope and definitions."
+      },
+      {
+        "label": "Appendix A",
+        "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147AppA",
+        "note": "Nonmandatory example fields."
+      },
+      {
+        "label": "Vehicle cleaner tasks",
+        "href": "https://www.onetonline.org/link/details/53-7061.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Valve worker tasks",
+        "href": "https://www.onetonline.org/link/details/49-9012.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "Two independent simulated tickets arrive. W-12 requests an exterior wash and visual cleanliness check of municipal truck T-6; muddy wheels are reported, but drain destination and authorized wash procedure are unknown. V-2 reports a slow-closing water-line valve and a 60 psi gauge reading before shutdown; no later pressure reading, system diagram, isolation record or authorized worker is supplied. Lead Morgan Lee approves paper notes; each writer corrects their own. No actual washing, touching, testing, isolation, lockout, operation or repair is authorized.",
+    "taskA": {
+      "title": "Track A · Wash note",
+      "instruction": "Write Lee a cleaner's W-12 handoff naming the truck, exterior wash, cleanliness check and muddy wheels. Cite EPA and an O*NET cleaning task. Give two missing site inputs before the lead can assign actual washing, and explain why the ticket does not establish drain destination, discharge permission or a clean finished truck."
+    },
+    "taskB": {
+      "title": "Track B · Valve note",
+      "instruction": "Write Lee a valve-worker V-2 handoff recording slow closing and the 60 psi reading as pre-shutdown history. Use Appendix A's energy and hazard-control fields, cite an O*NET valve task, name two missing technical or authorization inputs, distinguish affected from authorized employees and cite one scope exclusion or application limit. Separate Lee's paper approval from writer correction and explain why the old reading proves neither isolation nor permission to repair."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common checks and your chosen track checks.",
+    "rubricItems": [
+      "Common: Address Lee, cite a relevant primary source and O*NET task, give two missing inputs and escalate conflicts.",
+      "Common: Lee approves the paper note; each writer corrects it. No actual washing, touching, testing, isolation, lockout, operation or repair is authorized.",
+      "Track A: Identify W-12, T-6, exterior wash, muddy wheels and visual check; state drain, permission and completion limits.",
+      "Track B: Identify V-2 and historical 60 psi, use Appendix A energy and control fields, distinguish employee roles and a scope limit; state isolation and repair limits."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: W-12 requests an exterior wash and visual check of T-6; its wheels are muddy. EPA says washwater can carry pollutants; O*NET includes checking cleaned vehicles. We need drain destination and an approved wash procedure. This ticket proves neither discharge permission nor completion. Escalate gaps. Lee approves this paper note; its writer corrects it. No washing, touching, testing, isolation, lockout, operation or repair is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "To Morgan Lee: V-2 reports slow closing and 60 psi before shutdown. Appendix A lists energy type, magnitude, hazards and controls. The water-line gauge read 60 psi before shutdown; present pressure, other energy, hazards and controls are unknown. O*NET includes inspecting valves. An affected employee works around serviced equipment; an authorized employee applies lockout or tagout for covered servicing. Construction is excluded. We need the system diagram and authorized person’s identity. The old reading proves neither isolation nor permission to repair. Escalate gaps. Lee approves this paper note; its writer corrects it. No washing, touching, testing, isolation, lockout, operation or repair is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Vehicle Cleaners",
+        "href": "/en/career/jobs/cleaners-of-vehicles-and-equipment"
+      },
+      {
+        "label": "Valve Repairers",
+        "href": "/en/career/jobs/control-and-valve-installers-and-repairers-except-mechanical-door"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher national median?",
+      "answer": "May 2025 OEWS reports $74,340 for control and valve installers and repairers and $35,830 for vehicle and equipment cleaners, a difference of $38,510. These national employee figures do not predict the rate offered to a particular trainee."
+    },
+    {
+      "id": "2",
+      "question": "Can their wages overlap?",
+      "answer": "Yes. The cleaner 90th percentile of $47,610 is above the valve 10th percentile of $45,910. These are different employee distributions; the points are not guaranteed starting or promotion rates."
+    },
+    {
+      "id": "3",
+      "question": "Does OEWS include overtime or self-employment?",
+      "answer": "It excludes overtime, shift differentials, self-employed earnings and nonproduction bonuses; tips and certain commissions and production bonuses are included. Ask the employer about actual paid hours, travel, on-call arrangements and benefits."
+    },
+    {
+      "id": "4",
+      "question": "How do I compare real offers and advancement?",
+      "answer": "Compare two offers in the same city and at the same experience level using guaranteed base pay, paid hours, tips or premiums, benefits, training and travel separately. Convert an hourly rate to annual base using guaranteed weekly hours and paid weeks; do not assume tips or on-call premiums. Ask how an employer grades cleaning quality, supervised valve diagnosis and added responsibilities, and how raises are decided. If a role mainly repeats basic washing or paperwork, request a sample assignment and ask whether it provides feedback, quality checks, supervised technical work or a path to lead responsibilities. A national percentile does not guarantee a raise."
+    },
+    {
+      "id": "5",
+      "question": "Do valve workers all need a plumbing license?",
+      "answer": "No universal answer follows from the title. California's C-36 and Washington's plumbing program address defined work and roles; control and valve jobs can involve other systems. Check the exact assignment and current state requirements with the relevant agency."
+    },
+    {
+      "id": "6",
+      "question": "Can a cleaner move into valve maintenance?",
+      "answer": "A cleaner can explore a trainee route, but observation and cleaning experience do not automatically provide technical or safety qualifications. Ask employers about paid training, supervised work, required knowledge and the systems on which the role works."
+    },
+    {
+      "id": "7",
+      "question": "Does a stopped machine have no hazardous energy?",
+      "answer": "A stop or old gauge reading alone does not prove isolation. The relevant employer procedures and authorized personnel must address the actual equipment and energy sources. This article's paper exercise is not a procedure for operating or servicing equipment."
+    },
+    {
+      "id": "8",
+      "question": "What can AI change in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public procedure; this does not establish that an employer uses the product. Verify the original instructions, site conditions and any missing information with the responsible person. A generated summary does not authorize physical work or establish that equipment, chemicals or a site are safe."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Official occupational, environmental and safety sources",
+      "links": [
+        {
+          "label": "Vehicle cleaner tasks",
+          "href": "https://www.onetonline.org/link/details/53-7061.00"
+        },
+        {
+          "label": "Valve worker tasks",
+          "href": "https://www.onetonline.org/link/details/49-9012.00"
+        },
+        {
+          "label": "Cleaner wages",
+          "href": "https://www.onetonline.org/link/localwages/53-7061.00"
+        },
+        {
+          "label": "Valve worker wages",
+          "href": "https://www.onetonline.org/link/localwages/49-9012.00"
+        },
+        {
+          "label": "BLS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "EPA municipal vehicle washing",
+          "href": "https://www.epa.gov/system/files/documents/2021-11/bmp-municipal-vehicle-and-equipment-washing.pdf"
+        },
+        {
+          "label": "Federal energy-control rule",
+          "href": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-J/section-1910.147"
+        },
+        {
+          "label": "California C-36",
+          "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C36"
+        },
+        {
+          "label": "California car wash registration",
+          "href": "https://dir.ca.gov/dlse/Car_Wash_Polishing.htm"
+        },
+        {
+          "label": "Washington plumbing program",
+          "href": "https://www.lni.wa.gov/licensing-permits/plumbing/about-the-plumber-program"
+        },
+        {
+          "label": "OSHA/NIOSH cleaning chemicals infosheet",
+          "href": "https://www.cdc.gov/niosh/docs/2012-126/pdfs/2012-126.pdf"
+        },
+        {
+          "label": "DOE steam boiler systems",
+          "href": "https://www.energy.gov/cmei/femp/best-management-practice-8-steam-boiler-systems"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

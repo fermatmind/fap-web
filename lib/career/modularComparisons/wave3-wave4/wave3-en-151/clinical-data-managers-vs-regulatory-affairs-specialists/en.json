@@ -1,0 +1,674 @@
+{
+  "pairId": "clinical-data-managers-vs-regulatory-affairs-specialists",
+  "locale": "en",
+  "title": "Clinical Data Managers vs. Regulatory Affairs Specialists: Who Owns the Dataset and Who Owns the Filing?",
+  "shortTitle": "Clinical Data Managers vs. Regulatory Affairs Specialists",
+  "description": "Compare U.S. clinical data management with regulatory affairs, from query resolution and dataset lineage to submission version control, wages and entry paths.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A U.S. sponsor is due to send a package on Friday. Its draft index points to last month's table, while the data team has a newer export with one open question. The clinical data manager reconciles the export and can explain what changed. The regulatory affairs specialist makes sure the package points to the approved evidence and follows the relevant submission rules. Choose data management if you want to track how study observations become a usable dataset. Choose regulatory affairs if you want to decide how a collection of approved documents answers a requirement. The same organization may give both people a deadline, but the two deliverables need different reviewers.",
+    "roleA": {
+      "badgeTitle": "Clinical Data Managers",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Clinical data manager",
+      "keywords": "Study database, study data standards, query disposition and release documentation"
+    },
+    "roleB": {
+      "badgeTitle": "Regulatory Affairs Specialists",
+      "riasecLabel": "Holland CEI",
+      "aliases": "Regulatory affairs specialist",
+      "keywords": "Submission planning, evidence mapping, regulatory publishing and document control"
+    },
+    "interviewBoundaryTitle": "Ask what you will hand over",
+    "interviewBoundaryQuestions": [
+      "When a study table changes after draft review, would I prepare its lineage and version note or reconcile the requirement against the controlled package index?",
+      "Who owns the permission to use the new table, who approves the package and who is assigned to transmit it?"
+    ],
+    "riasecBoundaryNote": "Holland CIE for clinical data management and CEI for regulatory affairs give both roles a strong conventional component. Try doing the work. Review actual work samples to assess either skill set. Release authority also requires separate evidence."
+  },
+  "topology": {
+    "title": "Two routes to a package someone can review",
+    "summary": "Every cross-team handoff should identify the artifact, the authority and what is still pending. A new export can be available for internal review while the old submission draft remains unchanged. Treat release and package inclusion as two decisions.",
+    "ariaLabel": "Three steps for each role and a shared handoff",
+    "leftZoneTitle": "Clinical Data Managers",
+    "rightZoneTitle": "Regulatory Affairs Specialists",
+    "centerZoneTitle": "One controlled evidence set",
+    "upperBridge": {
+      "title": "From the study team",
+      "line1": "Dated data export",
+      "line2": "Lineage and open issues"
+    },
+    "lowerBridge": {
+      "title": "From the regulatory team",
+      "line1": "Package reference",
+      "line2": "What the reviewer will see"
+    },
+    "leftSteps": [
+      {
+        "title": "Confirm the source",
+        "detail": "Follow eCRF data to a tracked issue."
+      },
+      {
+        "title": "Reconcile the export",
+        "detail": "Record versions and anything unresolved."
+      },
+      {
+        "title": "Name the restriction",
+        "detail": "Document release status and owner."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Read the requirement",
+        "detail": "Confirm submission type and scope."
+      },
+      {
+        "title": "Map the package",
+        "detail": "Match each document to its required destination."
+      },
+      {
+        "title": "Route for approval",
+        "detail": "Record check results and readiness."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "How the work differs inside and outside a sponsor",
+    "summary": "The framing here covers study operations and regulated product submissions. University research offices can combine supporting tasks, and companies can split strategy from publishing. Check what the job delivers and which decision it owns.",
+    "roleAColumn": "Clinical Data Managers",
+    "roleBColumn": "Regulatory Affairs Specialists",
+    "expandButtonLabel": "Show 3 more: entry routes, what an error costs, career progression",
+    "collapseButtonLabel": "Hide 3 rows",
+    "rows": [
+      {
+        "id": "work-1",
+        "dimension": "Primary artifact",
+        "roleA": "The controlled data package and its issue ledger. Study data management can support the team's records in EDC, the reconciled output given to the analyst and the documentation that explains why a value was corrected, left open or excluded.",
+        "roleB": "A document or requirement map, submission plan and reviewed package index. Product regulatory work can also maintain correspondence and change history. Publishing assembles a traceable package whose destination, version and responsible owner should be clear.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-2",
+        "dimension": "Tools and materials",
+        "roleA": "EDC, eCRF versions, edit checks and audit trail. In a selected CDER or CBER submission, SDTM tabulations, Define-XML metadata and a Study Data Reviewer's Guide may travel together, with preparation and review split among team members.",
+        "roleB": "An electronic common technical document (eCTD) publishing tool, document management system, requirement map and validation report. A validation report describes what technical rules were checked. A content reviewer still has to decide whether each item belongs and supports the intended claim.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-3",
+        "dimension": "Working conditions and costs",
+        "roleA": "Seated exception review, site follow-up and uninterrupted blocks of comparison work matter. A scheduled freeze can turn late site responses into decisions about what stays open. Check whether there is time to review rule changes or if the role is measured mainly by ticket volume.",
+        "roleB": "Deadline-driven coordination often requires gathering decisions from several owners before freezing documents. Check release coverage across regions, who resolves competing requirements and whether independent verification is staffed. Corrections can reopen completed document reviews.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-4",
+        "dimension": "Employers and cycles",
+        "roleA": "Contract research organizations can span sponsors and methods. Academics can run data coordination under a specific trial program or grant. Sponsors can offer work across multiple studies or concentrate a role on cleaning one set of records before analysis.",
+        "roleB": "A medical-product sponsor may organize work around product development, submission and later changes. A university regulatory office can focus on study start-up and maintenance. See which lifecycle stage the team owns and what happens to the assignment between active projects.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-5",
+        "dimension": "Review and authority",
+        "roleA": "The clinical data manager can raise a discrepancy, assemble a traceability note and recommend a disposition. Who can confirm a source record or accept a dataset release comes from the study's delegations and written process. A formatted export can remain under review.",
+        "roleB": "The specialist can investigate requirements, run package checks and prepare a recommendation. Designated sponsor staff establish the release decision and authorize transmission. Technical acceptance, substantive agency review and sponsor authorization are three separate milestones.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-6",
+        "dimension": "Entry routes",
+        "roleA": "Look for supervised coordination, form design support, source-to-export quality checks or study database support. Practice writing a precise query that asks for the missing evidence and explaining how the answer should travel back to the next extract.",
+        "roleB": "Document coordination or regulatory operations can teach version control, evidence review and correspondence. Candidate experience in trial offices or product documentation can transfer, with a gap to fill in product-specific rules, lifecycle and quality processes.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-7",
+        "dimension": "What an error costs",
+        "roleA": "A resolved-looking data issue can make its way into tables and have to be reopened after the reviewer discovers a missing confirmation. Keep evidence status visible before sharing an export. A different visit definition can change which records even need review.",
+        "roleB": "A stale cross-reference can send a reader to the wrong version or make the package internally inconsistent. Keep the intended document ID and the submitted sequence clear. Changing one reference may also require rechecking any other document that relies on it.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-8",
+        "dimension": "Career progression",
+        "roleA": "A more complex assignment gives ownership of a data standard or study-level handoff, with enough access and time to investigate where unexpected values arise. Ask if you would contribute to the design of rules and review plans as well as answer queries.",
+        "roleB": "Progress can mean coordinating a whole section, resolving product-specific requirements or owning a publish-and-receipt workflow. A role that uploads approved files can teach mechanics. It provides less evidence of ability to trace, defend or maintain a requirement.",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "A single academic opening can include study queries and regulatory file maintenance. ",
+      "linkLabel": "Columbia University research coordinator example",
+      "href": "https://opportunities.columbia.edu/jobs/clinical-research-coordinator-cardiology-columbia-university-medical-center-new-york-united-states-ce3fe37f-11b4-4166-82fc-2c767472d5a7",
+      "suffix": " describes that combination in New York. A sponsor hiring a regulatory publisher can define the position differently."
+    }
+  },
+  "incident": {
+    "title": "A new table appears after draft review",
+    "summary": "In this teaching scenario a draft package references T12 version 2. The clinical data team has prepared version 3 after a corrected mapping and one question is still open. Staff preparing the draft need to know which version is approved for its intended use and who can make the change before handoff.",
+    "triggerLabel": "The draft names a superseded working version: ",
+    "triggerBody": "The version number shows what the draft currently cites. It does not tell the editor whether the new file is approved. The designated study data lead and the sponsor's submission release owner hold separate decisions in this example.",
+    "triggerCaveat": "This is a simulated document workflow. FDA resources describe formats and review documents for selected submissions. Sponsor procedures identify the individuals authorized to sign or transmit.",
+    "rows": [
+      {
+        "stage": "Reconcile the table",
+        "roleLabel": "Clinical Data Managers",
+        "tone": "roleA",
+        "verifiedFacts": "The handoff lists T12 v2 and v3 under the same table identifier and records which transformation changed. The new line remains traceable to the eCRF version and the mapping review.",
+        "openGaps": "The open question is still unresolved and the release status of v3 is pending. A validity check on the file layout cannot produce the missing answer.",
+        "actionAndApproval": "The data manager documents the versions and the open issue. The release lead accepts v3 for its intended use or holds it. Assigned study staff log that decision."
+      },
+      {
+        "stage": "Locate affected documents",
+        "roleLabel": "Regulatory Affairs Specialists",
+        "tone": "roleB",
+        "verifiedFacts": "The package inventory links T12 v2. The specialist can find the index entry and any narrative references to the prior file by their stable IDs.",
+        "openGaps": "The sponsor may need to keep a controlled draft or revise additional entries if the table changes. A technical validation check cannot determine that content choice.",
+        "actionAndApproval": "The regulatory specialist holds the draft link while gathering disposition. When the sponsor release owner approves an updated set, the assigned publisher performs and documents the package update."
+      },
+      {
+        "stage": "Verify across the boundary",
+        "roleLabel": "Clinical Data Managers",
+        "tone": "roleA",
+        "verifiedFacts": "The study evidence note and package record can be reconciled using the same artifact ID, version and intended use.",
+        "openGaps": "If a discrepancy remains, the package review needs an explicit hold, approval with documented scope or a corrected input.",
+        "actionAndApproval": "The data lead confirms the data lineage. The submission team verifies that the released package uses the authorized version. In this example the designated publisher records transmission only after approval."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Accept a version the next team can find",
+    "recoveryAcceptanceCriteria": "The selected table version has a dated release status, the open issue is visible, the package index points to the authorized version and the sponsor has recorded who approved the change. The assigned publisher can show a completed technical check and a receipt if the package was actually transmitted.",
+    "defenseLayerNote": "A package can pass a technical checker and still link a stale table. The more useful interview example explains how the team checks evidence currency across departments."
+  },
+  "payAndCerts": {
+    "title": "Read the salary numbers and the entry rules together",
+    "summary": "Two comparable wage series can use the same measurement and still miss both target titles. Read the group names first and check the role's own work samples, supervision and credential rules before pricing a degree or certification.",
+    "salaryHeading": "May 2025 pay and the cost of entering",
+    "salaryBody": "The national Compliance Officers 90th percentile exceeds the Data Scientists median, even though the group medians are separated by nearly forty thousand dollars. May 2025 BLS OEWS national annual wage estimates in dollars at the 10th, 25th, 50th, 75th and 90th percentiles were Data Scientists (15-2051) $67,240, $85,660, $120,230, $158,880, $199,130 and Compliance Officers (13-1041) $48,220, $61,280, $80,730, $109,010, $133,720. In California the medians were $141,590 and $96,980 respectively. In New York they were $130,460 and $90,080. These estimates cover straight-time gross pay of wage and salary employees and exclude self-employment, overtime premiums, shift differentials, nonproduction bonuses and employer benefits. Both wage rows are parent-group proxies. They are comparable as May 2025 annual employee wage distributions in the same geography. A difference between the group medians cannot be taken as the pay difference between clinical data managers and regulatory affairs specialists. The state examples inherit the same scope limits.\n\nSponsors, research institutions and vendors can structure an offer by base pay, funded term, project allocation and bonuses if disclosed. A project role may end with a submission or study. A university coordinator role can pay while you learn; additional credentials or graduate courses cost tuition and paid hours. A paid registered apprenticeship changes the financing only if a sponsor lists a relevant position and progression. Compare aid after grants, borrowing and repayment dates, actual paid months and the timing of supervised assignments. In a five-year comparison, subtract net training costs and track the debt still outstanding separately. An extra year of study can delay earnings even when a later role starts at a higher offer.\n\nStart with two roles in the same area and at a comparable level. Write down base, expected FTE, renewal date, guaranteed or recoverable amounts, bonus target, and benefit cost. A staffing rate multiplied by fifty-two weeks has little meaning where the contract guarantees only the remaining study term. Separate unpaid time between assignments. At a sponsor, compare which duties take you from following a checker to defending a definitions change or owning an evidence-to-requirement handoff.",
+    "certs": [
+      {
+        "name": "CCDM and study delegation",
+        "officialScope": "SCDM's Certified Clinical Data Manager program uses the issuer's qualification and exam criteria. UC San Diego lists bachelor's-level knowledge or equivalent preparation plus clinical research experience in a California Data Coordinator sample. A New York Columbia University Cardiology recruitment example uses bachelor's-level preparation or equivalent for a coordinator assignment.",
+        "workplaceBoundary": "Training and documented permissions apply to study-specific work. A title or credential alone cannot release an export or confirm a source observation.",
+        "verificationTips": "Read current SCDM eligibility and the employer's minimum requirements separately. Check if junior staff document issue resolutions and see the data handoff decision.",
+        "officialLinks": [
+          {
+            "href": "https://scdm.org/ccdm-certification/",
+            "label": "SCDM CCDM certification",
+            "note": "Program and eligibility."
+          },
+          {
+            "href": "https://jobs.ucsd.edu/myjobs/ReqOverview.aspx?sid=105765",
+            "label": "UC San Diego Data Coordinator sample",
+            "note": "Role duties and minimum qualifications."
+          },
+          {
+            "href": "https://opportunities.columbia.edu/jobs/clinical-research-coordinator-cardiology-columbia-university-medical-center-new-york-united-states-ce3fe37f-11b4-4166-82fc-2c767472d5a7",
+            "label": "Columbia clinical research coordinator sample",
+            "note": "New York academic research operations and data duties."
+          }
+        ]
+      },
+      {
+        "name": "RAC and submission authorization",
+        "officialScope": "Regulatory Affairs Certification is a professional credential administered through RAPS, with tracks, application criteria and assessments defined by the issuer.",
+        "workplaceBoundary": "It can show knowledge of product regulation. The sponsor assigns authority to approve a package internally and to handle transmission or correspondence. FDA format specifications describe the artifact and exchange.",
+        "verificationTips": "Choose the type of product first. Check whether the target organization treats RAC as preferred evidence and whether the job includes strategy, publishing or maintenance. A university regulatory support role can use a different mix.",
+        "officialLinks": [
+          {
+            "href": "https://www.raps.org/certify-advance/credentials/rac.html",
+            "label": "RAPS Regulatory Affairs Certification",
+            "note": "Issuer and credential overview."
+          },
+          {
+            "href": "https://customsitesmedia.usc.edu/wp-content/uploads/sites/370/2020/04/17222951/135201-Clinical-Research-Regulatory-Specialist.pdf#page=1",
+            "label": "USC Clinical Research Regulatory Specialist classification",
+            "note": "Class specification p. 1, regulatory files and institutional coordination."
+          },
+          {
+            "href": "https://www.fda.gov/drugs/electronic-regulatory-submission-and-review/electronic-common-technical-document-ectd",
+            "label": "FDA eCTD Resources",
+            "note": "Use the relevant FDA standard and version."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare two actual offers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Contract term",
+        "question": "How many months of paid work are guaranteed, and what happens if the study or package slips?"
+      },
+      {
+        "label": "Role band",
+        "question": "Would I own work on the data definitions, package content or neither in the first year?"
+      },
+      {
+        "label": "Authority",
+        "question": "Which reviewer signs the artifact off, and would I observe that decision during onboarding?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test evidence skills and deadline constraints separately",
+    "summary": "Write down one skill you can show in a sample and one condition that would make an offer work or fail. A skill can be developed without agreeing to a recurring release schedule.",
+    "skillsHeading": "Skills to test",
+    "conditionsHeading": "Working conditions to test",
+    "skillsOptions": [
+      {
+        "id": "trace",
+        "label": "Trace a table to its origin",
+        "summary": "Point to the source version and explain why a field definition changed. Show which review record would substantiate the handoff.",
+        "interviewQuestions": [
+          "What do data staff attach to the handoff when a defined field changes?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "requirements",
+        "label": "Read a requirement and map it",
+        "summary": "Use a public format instruction to explain which item or index entry it affects. Keep verification of the correct evidence separate from successful technical validation.",
+        "interviewQuestions": [
+          "Who reconciles the package content after publishing checks pass?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "status",
+        "label": "Make uncertainty visible",
+        "summary": "Track what can be checked, what is waiting on an answer and who can remove each hold. A peer should be able to resume the work without asking you to reconstruct the history.",
+        "interviewQuestions": [
+          "What handoff happens when a reviewer is out near a deadline?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "site",
+        "label": "Prefer issue resolution or input chasing",
+        "summary": "Data work may involve repeated contact with people who can verify underlying records. Ask how many study sites feed the open issue list and how the work is spaced.",
+        "interviewQuestions": [
+          "When do new hires start handling site queries independently?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "coord",
+        "label": "Prefer cross-functional dependency management",
+        "summary": "Good packages depend on authors, reviewers and release staff meeting coordinated deadlines. Decide how many late review cycles you can absorb without compromising the next day's work.",
+        "interviewQuestions": [
+          "When was the last late change and how was work distributed?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "cycle",
+        "label": "Price the gap between projects",
+        "summary": "Some teams are staffed from a study budget. Some retain capacity across products. Confirm continuation or redeployment terms for your actual job and award cycle.",
+        "interviewQuestions": [
+          "Where does this position move when the funded work ends?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "When a study table changes after draft review, would I prepare its lineage and version note or reconcile the requirement against the controlled package index?",
+      "Who owns the permission to use the new table, who approves the package and who is assigned to transmit it?"
+    ],
+    "crossTrackNote": "Check transferable document skills independently of your willingness to tolerate revision loops and late changes.",
+    "offlinePrintHint": "Bring a sample trace and a schedule constraint to the same interview so the answer addresses both."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute version decision at a submission desk",
+    "summary": "Choose either track. Use the paper card to write a short handoff someone can verify. The table names, counts and decisions below are simulated. The FDA references illustrate what a data reviewer or a submission publisher would look for.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "href": "https://www.fda.gov/media/153632/download",
+        "label": "FDA Study Data Technical Conformance Guide",
+        "note": "October 2026 v6.3. Study Data Reviewer’s Guides, clinical §2.1.1, printed p. 5 (PDF p. 18). Define-XML, printed pp. 37–38 (PDF pp. 50–51)."
+      },
+      {
+        "href": "https://www.fda.gov/drugs/electronic-regulatory-submission-and-review/electronic-common-technical-document-ectd",
+        "label": "FDA eCTD Resources",
+        "note": "See the basic electronic submission resource sections."
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "Package index P4 names tabulation T7 v1. The handoff lists T7 v2 dated May 15, with 8 rows expected, 7 mapped and 1 unmapped. The unmapped row U8 has no approved disposition. T7 v2 is marked draft; v1 is the current approved reference. The paper package check says P4 is readable.\n\nThe study data lead decides whether to release an export and delegated data staff record the status. The sponsor release owner approves package changes and its designated publisher makes the update.",
+    "taskA": {
+      "title": "Write the clinical data version note",
+      "instruction": "State the existing pointer and v2 status, reconcile counts and identify what is missing. Name the approver and recorder. Specify what the regulatory team should see in the handoff before it treats v2 as released evidence."
+    },
+    "taskB": {
+      "title": "Write a publishing hold note",
+      "instruction": "Reconcile the pointer and counts. State which artifact stays referenced today and why a readability check cannot settle the question. Name the approval and publishing roles and the evidence needed before changing the pointer."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose either track. Meet both common checks and both checks for your selected track.",
+    "rubricItems": [
+      "Common: State that P4 references v1 and v2 has 7 mapped rows out of 8 expected.",
+      "Common: Keep U8 open and state that v2 remains draft.",
+      "Track A: Name the study data lead and delegated data recorder.",
+      "Track A: Specify a dated release status and recorded U8 disposition for handoff.",
+      "Track B: Keep v1 as current reference and distinguish readability from content approval.",
+      "Track B: Name the sponsor release owner and designated publisher with a release condition."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "P4 references T7 v1. Draft T7 v2 maps 7 of 8 expected rows and leaves U8 without an approved disposition. I would report the missing mapping separately from the version status. The study data lead decides whether to release the export, and delegated data staff record the decision. I would send the version and issue status to regulatory staff now. Before T7 v2 can be treated as released evidence, its dated release decision and the recorded U8 disposition must both be visible.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "P4 references T7 v1, the current approved file. Draft T7 v2 maps 7 of 8 expected rows and leaves U8 open. P4 is readable, which verifies a package property and leaves content approval pending. I would preserve v1 and document the hold on changing the pointer. Before updating it I would obtain the dated data release and U8 disposition for v2. The sponsor release owner approves the package change, and its designated publisher executes and records the update.",
+    "rubricHeading": "Common checks and role-specific checks"
+  },
+  "tools": {
+    "title": "Pick the next decision",
+    "summary": "If version chasing feels satisfying, compare what each team owns. If working conditions matter more, write down the cadence of the deadline and who can unblock the next review.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Use the interest dimensions to name which activities you would like to explore before choosing a role.",
+        "purposeHint": "When your job shortlist is still open",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Working preferences",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Use your answers to distinguish preference for detailed source reconciliation from preference for getting the right contributors to finish a shared package.",
+        "purposeHint": "When the work setting may decide for you",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two careers",
+        "meta": "Side by side",
+        "tone": "roleA",
+        "title": "Compare any two careers",
+        "description": "Keep one role from this page and put a different career in the other slot to check what actually changes.",
+        "purposeHint": "When another role enters the shortlist",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Action plan",
+        "meta": "Worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Capture your preferred scope, a concrete example of your work and the question you plan to ask an employer.",
+        "purposeHint": "When you have a specific conversation to prepare",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Clinical Data Managers",
+        "href": "/en/career/jobs/clinical-data-managers"
+      },
+      {
+        "label": "Regulatory Affairs Specialists",
+        "href": "/en/career/jobs/regulatory-affairs-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "entry",
+      "question": "Can I move from study data management into regulatory affairs?",
+      "answer": "Yes, especially into work that values study documentation or submission support. A useful example shows two tables with different review states and explains what would count as approved evidence. For a move into product strategy, add evidence of understanding the product's pathway and change history. For a move into publishing, show that your index and validation records agree."
+    },
+    {
+      "id": "money",
+      "question": "What should I compare beyond the base rate?",
+      "answer": "Clinical data offers can tie pay to employment term and workload across studies. Regulatory offers can combine base pay with a target incentive or paid time around submission deadlines. Ask how owning a controlled analysis handoff or independently reconciling requirements maps to higher grades and check the actual review rubric. Avoid a title upgrade that leaves you doing export cleanup or document uploads only. Convert both offers to paid months at the same location and level, with benefit deductions, unpaid gaps and conditional incentives listed separately."
+    },
+    {
+      "id": "publishing",
+      "question": "Does an eCTD pass mean the submission is ready?",
+      "answer": "It tells you the checks that were run passed. The package can still cite the wrong otherwise valid dataset or omit a documented disposition. Confirm that the reference matches the approved version and intended use before the sponsor's designated release owner makes a decision. A received package can still be reviewed by the agency for substance."
+    },
+    {
+      "id": "rules",
+      "question": "Where do FDA study data standards matter?",
+      "answer": "They matter for the submission types and centers identified in FDA's resources and the associated catalog or technical guide. Start with the center, submission type and recognized versions. Avoid treating a training example as a rule for every protocol, site or product. FDA documentation distinguishes study tabulations, analysis data and the notes that help an agency reviewer trace them."
+    },
+    {
+      "id": "automation",
+      "question": "What can automation and AI help with in 2026?",
+      "answer": "Version reconciliation and technical validation can flag mismatched IDs or packages that break a known rule. A generative system could draft a summary from approved material that a person then compares against the release record. FDA's January 2025 draft about AI-supported regulatory decisions describes a credibility framework for a defined use and is draft guidance. It supplies no evidence that the tool can decide which study evidence to release or that an AI output grants submission authority."
+    },
+    {
+      "id": "scope",
+      "question": "What does a clinical research regulatory role teach me?",
+      "answer": "It can teach document maintenance, site and sponsor coordination and study startup rules. A site role can handle research records alongside data queries while a sponsor publishing job deals with package assembly. Read the job's own deliverables carefully. A first role reviewing institutional study records does not automatically give experience preparing product filings."
+    },
+    {
+      "id": "interview",
+      "question": "What work sample should I take to an interview?",
+      "answer": "Bring a one-page artifact where another person can locate the source, see a pending question and reconstruct the decision. For clinical data, show a mapping and query closure record. For regulatory affairs, show a requirement map with two versions and a documented reason for the chosen inclusion. Use public specifications and invented inputs in either case."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles-pay",
+      "title": "Occupation definitions and May 2025 wages",
+      "links": [
+        {
+          "label": "Clinical Data Managers tasks and preparation",
+          "href": "https://www.onetonline.org/link/summary/15-2051.02",
+          "note": "O*NET Tasks and Job Zone; occupational reference 15-2051.02."
+        },
+        {
+          "label": "Data Scientists — United States wages",
+          "href": "https://www.onetonline.org/link/localwages/15-2051.02",
+          "note": "May 2025 OEWS, SOC 15-2051, annual wages table, Data Scientists broader group used as a proxy."
+        },
+        {
+          "label": "Data Scientists — California wages",
+          "href": "https://www.onetonline.org/link/localwages/15-2051.02?st=CA",
+          "note": "May 2025 OEWS, SOC 15-2051, annual wages table, Data Scientists broader group used as a proxy."
+        },
+        {
+          "label": "Data Scientists — New York wages",
+          "href": "https://www.onetonline.org/link/localwages/15-2051.02?st=NY",
+          "note": "May 2025 OEWS, SOC 15-2051, annual wages table, Data Scientists broader group used as a proxy."
+        },
+        {
+          "label": "Regulatory Affairs Specialists tasks and preparation",
+          "href": "https://www.onetonline.org/link/summary/13-1041.07",
+          "note": "O*NET Tasks and Job Zone; occupational reference 13-1041.07."
+        },
+        {
+          "label": "Compliance Officers — United States wages",
+          "href": "https://www.onetonline.org/link/localwages/13-1041.07",
+          "note": "May 2025 OEWS, SOC 13-1041, annual wages table, Compliance Officers broader group used as a proxy."
+        },
+        {
+          "label": "Compliance Officers — California wages",
+          "href": "https://www.onetonline.org/link/localwages/13-1041.07?st=CA",
+          "note": "May 2025 OEWS, SOC 13-1041, annual wages table, Compliance Officers broader group used as a proxy."
+        },
+        {
+          "label": "Compliance Officers — New York wages",
+          "href": "https://www.onetonline.org/link/localwages/13-1041.07?st=NY",
+          "note": "May 2025 OEWS, SOC 13-1041, annual wages table, Compliance Officers broader group used as a proxy."
+        },
+        {
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "label": "BLS May 2025 OEWS Technical Notes",
+          "note": "Concepts section: survey employees, pay inclusions and exclusions and annualization."
+        },
+        {
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "label": "BLS wage percentile definitions",
+          "note": "Description of position within a wage distribution."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Official work materials, training and entry requirements",
+      "links": [
+        {
+          "href": "https://www.fda.gov/media/166215/download",
+          "label": "FDA final electronic records guidance",
+          "note": "October 2024 final guidance. Q11 covers access and Q12–13 cover audit trails and data edits."
+        },
+        {
+          "href": "https://www.fda.gov/media/153632/download",
+          "label": "FDA Study Data Technical Conformance Guide",
+          "note": "October 2026 v6.3. Study Data Reviewer’s Guides, clinical §2.1.1, printed p. 5 (PDF p. 18). Define-XML, printed pp. 37–38 (PDF pp. 50–51)."
+        },
+        {
+          "href": "https://www.fda.gov/industry/fda-data-standards-advisory-board/study-data-standards-resources",
+          "label": "FDA Study Data Standards Resources",
+          "note": "Guidance and data standards catalog links, scoped by center and submission."
+        },
+        {
+          "href": "https://www.fda.gov/drugs/electronic-regulatory-submission-and-review/electronic-common-technical-document-ectd",
+          "label": "FDA eCTD publishing resources",
+          "note": "Submission standards, technical conformance and validation links."
+        },
+        {
+          "href": "https://www.cdisc.org/standards/foundational/sdtm",
+          "label": "CDISC SDTM standard",
+          "note": "Public standard overview."
+        },
+        {
+          "href": "https://scdm.org/ccdm-certification/",
+          "label": "SCDM CCDM program",
+          "note": "Issuer requirements."
+        },
+        {
+          "href": "https://www.raps.org/certify-advance/credentials/rac.html",
+          "label": "RAPS Regulatory Affairs Certification",
+          "note": "Issuer requirements."
+        },
+        {
+          "href": "https://opportunities.columbia.edu/jobs/clinical-research-coordinator-cardiology-columbia-university-medical-center-new-york-united-states-ce3fe37f-11b4-4166-82fc-2c767472d5a7",
+          "label": "Columbia University research coordination",
+          "note": "New York employer sample for EDC and regulatory files."
+        },
+        {
+          "href": "https://jobs.ucsd.edu/myjobs/ReqOverview.aspx?sid=105765",
+          "label": "UC San Diego Data Coordinator",
+          "note": "California employer sample."
+        },
+        {
+          "href": "https://customsitesmedia.usc.edu/wp-content/uploads/sites/370/2020/04/17222951/135201-Clinical-Research-Regulatory-Specialist.pdf#page=1",
+          "label": "USC Clinical Research Regulatory Specialist classification",
+          "note": "Class specification p. 1, regulatory files and institutional coordination."
+        },
+        {
+          "href": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/considerations-use-artificial-intelligence-support-regulatory-decision-making-drug-and-biological",
+          "label": "FDA draft AI to support regulatory decision-making",
+          "note": "January 2025 draft status and context-of-use scope."
+        },
+        {
+          "label": "FDA eCTD v4.0 Technical Conformance Guide",
+          "href": "https://www.fda.gov/media/179700/download?attachment=",
+          "note": "June 2026 revision 1.5, References and Appendices, PDF p. 39 points to the separate validation criteria."
+        },
+        {
+          "label": "Duke clinical research job classifications",
+          "href": "https://medschool.duke.edu/research/research-support/research-support-offices/duke-office-clinical-research-docr/workforce-5",
+          "note": "North Carolina employer classification table distinguishes Regulatory Coordinator and Clinical Data Management, Manager."
+        },
+        {
+          "label": "NIST AI 600-1 generative AI risk profile",
+          "href": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=958388",
+          "note": "July 2024, §2.2 on confabulation and §2.4 on data privacy. Cross-sector voluntary framework."
+        }
+      ]
+    },
+    {
+      "id": "education-cash-flow",
+      "title": "Education and paid training resources",
+      "links": [
+        {
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "label": "Federal Student Aid",
+          "note": "Evaluate grants and net costs."
+        },
+        {
+          "href": "https://www.apprenticeship.gov/educators/apprenticeship-for-young-people",
+          "label": "U.S. Department of Labor: registered apprenticeship",
+          "note": "Paid training baseline; specific jobs require independent lookup."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Four weeks to build a controlled evidence portfolio",
+    "summary": "Build two different portfolios from public FDA resources. Compare your ability to explain an issue's data lineage with your ability to reconstruct the package decision from its written record.",
+    "tracks": [
+      {
+        "id": "week-track-0",
+        "title": "Clinical Data Managers",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read FDA electronic records guidance and draw a provenance diagram for a study field. Cite the public document and show who records, confirms and reviews a change."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the FDA study data resources and a public standard to write a terminology comparison sheet. Include five fields and identify which distinctions affect the reviewer."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the reviewer guide section of FDA's conformance guide. Draft a reviewer note with a dated study export, a reasoned issue summary and a link that a peer can follow."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble a traceability portfolio with a controlled document inventory, unresolved items and review states. A peer using only your cover page should find each item in order."
+          }
+        ]
+      },
+      {
+        "id": "week-track-1",
+        "title": "Regulatory Affairs Specialists",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use FDA eCTD resources to build a submission-type selection memo. Attach the version landing page and make explicit which paths you did and did not evaluate."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read FDA's published validation materials and build a requirements matrix. Flag which tests are format checks and which issues need a human content reviewer."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a change-impact memo for an invented study report revision. Map the dependencies through an index and a narrative and identify which owners need to review."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build a paper release packet recording approval and transmission roles, a dated package map and a list of remaining checks. Have a peer trace one item from requirement through its release record."
+          }
+        ]
+      }
+    ]
+  }
+}

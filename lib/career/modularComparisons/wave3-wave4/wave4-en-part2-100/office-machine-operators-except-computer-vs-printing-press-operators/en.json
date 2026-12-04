@@ -1,0 +1,611 @@
+{
+  "pairId": "office-machine-operators-except-computer-vs-printing-press-operators",
+  "locale": "en",
+  "title": "Office Machine Operators vs. Printing Press Operators: Packets, Presses, and Pay",
+  "shortTitle": "Office Machine Operators vs. Printing Press Operators",
+  "description": "Compare document production and press work, U.S. pay, training, safety, and two paper-only career exercises.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A meeting needs twenty packets in the right page order and a separate run of color covers. One worker checks that each packet is complete; another checks whether the cover stock and print match the approved specification. Office machine operators work with document orders and finished sets. Printing press operators work with a press job, its materials, proof and production samples. A digital press title alone does not tell you who approves a proof, who finishes the order, or which equipment you are authorized to use.",
+    "roleA": {
+      "badgeTitle": "Office machine operator",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Office machine operator; duplicating machine operator",
+      "keywords": "Job orders, copying, collating, page order, delivery"
+    },
+    "roleB": {
+      "badgeTitle": "Printing press operator",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Printing press operator; digital press operator; flexographic press operator",
+      "keywords": "Job ticket, substrate, ink, proof, registration"
+    },
+    "interviewBoundaryTitle": "Find the real job boundary",
+    "interviewBoundaryQuestions": [
+      "For an office order, who resolves a missing page or approves a changed quantity before delivery?",
+      "For a press job, who approves the proof, responds to an unsafe condition, and releases the completed run?"
+    ],
+    "riasecBoundaryNote": "Holland labels rank the three largest interestRelease dimensions; both published two-letter interest codes are CR. Interest indicates activities to explore, not qualification or competence."
+  },
+  "topology": {
+    "title": "One order, two work paths",
+    "summary": "An organization can order assembled meeting packets and printed covers as separate deliverables. The illustration describes a handoff; it does not assert that these occupations always work for the same employer.",
+    "ariaLabel": "Document assembly and press production connect through an order and acceptance decision",
+    "leftZoneTitle": "Office document path",
+    "leftSteps": [
+      {
+        "title": "Read",
+        "detail": "Record quantity, page sequence, paper and due time from the job ticket."
+      },
+      {
+        "title": "Assemble",
+        "detail": "Compare the document set with the approved original and check its sequence."
+      },
+      {
+        "title": "Deliver",
+        "detail": "Record a shortage or completed count and hand off under the organization’s instructions."
+      }
+    ],
+    "centerZoneTitle": "Order and acceptance",
+    "upperBridge": {
+      "title": "Before work",
+      "line1": "The requester supplies specifications and an approved original.",
+      "line2": "The assigned lead resolves missing or conflicting instructions."
+    },
+    "lowerBridge": {
+      "title": "Before delivery",
+      "line1": "Record quantity and any mismatch against the order.",
+      "line2": "The designated approver decides disposition; the next worker receives the record."
+    },
+    "rightZoneTitle": "Press production path",
+    "rightSteps": [
+      {
+        "title": "Review",
+        "detail": "Read quantity, stock, color and special instructions on the press ticket."
+      },
+      {
+        "title": "Check",
+        "detail": "Compare an authorized proof and samples for coverage and registration."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Record observed variation and refer a decision or repair to the authorized person."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind each title",
+    "summary": "Start with deliverables, tasks, employers and entry. Expand for tools, conditions, approval and transfer. A real posting can combine duties, so check its written scope.",
+    "roleAColumn": "Office machine operator",
+    "roleBColumn": "Printing press operator",
+    "expandButtonLabel": "Show 4 more rows",
+    "collapseButtonLabel": "Hide tools, conditions, approval and transfer",
+    "rows": [
+      {
+        "id": "r0",
+        "dimension": "Deliverable",
+        "roleA": "Accurate, assembled and identified document sets for a requester; a missing page affects whether the packet can be accepted.",
+        "roleB": "A run of printed sheets or other substrates that can be inspected against the job specification and approved proof.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r1",
+        "dimension": "Core work",
+        "roleA": "Read the ticket, check originals, sort and assemble output, then report quantities and deliver completed work. The sequence matters because a complete count does not guarantee that every set has the correct pages.",
+        "roleB": "Read the printing order, verify stock and ink specifications, examine proof and samples for coverage and registration, and document deviations. A good-looking single proof alone does not establish that every subsequent sheet conforms.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r2",
+        "dimension": "Employers and products",
+        "roleA": "Administrative support and finance are represented among the occupation’s industries. The output could be a meeting packet, internal form, or document order.",
+        "roleB": "Commercial printing and manufacturing settings can produce labels, packaging, publications or other work. Ask whether the actual position involves digital, offset or flexographic production; their materials and workflows differ.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r3",
+        "dimension": "Entry and learning",
+        "roleA": "BLS lists high school or equivalent and short-term on-the-job training as typical entry. A new worker can learn job-ticket interpretation, confidentiality and output inspection on the employer’s equipment.",
+        "roleB": "BLS lists high school or equivalent and moderate-term on-the-job training as typical entry. Request a description of paid training, supervision, work assignments and how equipment-specific authorization is recorded.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r4",
+        "dimension": "Tools and materials",
+        "roleA": "Copier or duplicator, collator, paper, original document, job ticket and a count or delivery record. A scanner or document management program may support an order but does not turn every post into a data-entry job.",
+        "roleB": "Digital or other press, substrate, ink, proof and job ticket; samples show coverage and registration. Whether a specific operator makes adjustments depends on equipment, training and employer procedure.",
+        "defaultVisible": false
+      },
+      {
+        "id": "r5",
+        "dimension": "Environment and friction",
+        "roleA": "Paper handling, repeated checks, competing requests and confidentiality can matter. A deadline may be short; a clerical setting is not automatically quiet or seated. Ask how lifting, rush orders and corrections are handled.",
+        "roleB": "A production floor can involve standing, noise, handling materials and shift schedules. Check hearing protection, physical handling, planned hours and who takes a machine out of service when a guard or other safety issue is found.",
+        "defaultVisible": false
+      },
+      {
+        "id": "r6",
+        "dimension": "Approval and safety",
+        "roleA": "The requester or designated supervisor resolves a conflict or accepts an exception. A worker should not invent an approval or use an unclear order as permission to bypass a safety control.",
+        "roleB": "A designated person approves the proof or changed specification. Guarding and hazardous-energy controls depend on the task. A job title is not permission to service or repair a press.",
+        "defaultVisible": false
+      },
+      {
+        "id": "r7",
+        "dimension": "Transfer and growth",
+        "roleA": "Document control, careful counting and handoffs can transfer to a print shop. A move into press operation still requires machine-specific training and authorization; experience with a copier does not establish it.",
+        "roleB": "Proof comparison and production records can transfer to document work. A move toward prepress, finishing or supervision requires checking the additional work, training and decision authority for that actual position.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A packet is incomplete and a cover proof is misregistered",
+    "summary": "In this paper-only scenario the requester has specified a packet and a cover. Neither observation establishes what caused the issue or authorizes machine work.",
+    "triggerLabel": "Trigger: ",
+    "triggerBody": "A packet review finds a page missing. A separate cover sample uses the requested stock but has misaligned registration. The job ticket does not state who may approve a change.",
+    "triggerCaveat": "No actual machinery, locks, switches or guards are used in this exercise. An observed output defect is not proof of a machine fault.",
+    "rows": [
+      {
+        "stage": "Record the packet",
+        "roleLabel": "Office operator",
+        "tone": "roleA",
+        "verifiedFacts": "A set lacks the required page. Other sets need their own checks.",
+        "openGaps": "The missing material and an approved replacement are not established.",
+        "actionAndApproval": "Hold the incomplete set and report the page and count to the designated supervisor; do not mark it complete."
+      },
+      {
+        "stage": "Record the proof",
+        "roleLabel": "Press operator",
+        "tone": "roleB",
+        "verifiedFacts": "Stock matches the ticket, but the sample registration is visibly misaligned.",
+        "openGaps": "Cause, run quantity and whether a revised specification is accepted are unknown.",
+        "actionAndApproval": "Document the mismatch and notify the lead. Only personnel authorized under the employer procedure handle any equipment intervention."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When can the order proceed?",
+    "recoveryAcceptanceCriteria": "For the simulation, the designated supervisor records a disposition, the packet is checked against the approved sequence, and the cover proof is accepted by the designated approver. In an actual workplace, only the employer’s authorized personnel may decide and perform any controlled intervention under its procedures.",
+    "defenseLayerNote": "OSHA requires context-specific safeguards. California has an energy-control rule; New York PESH enforces workplace safety standards for specified public employers. Neither is a universal operator license."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and safe work authority",
+    "summary": "Compare the same market and period, then turn annual estimates into the hours and terms of the offers you actually have.",
+    "salaryHeading": "What do the national distributions show?",
+    "salaryBody": "The distributions overlap: the office operator’s 90th percentile exceeds the press operator’s median. O*NET republishes BLS May 2025 OEWS estimates for two exact U.S. occupations, not a residual parent group. In annual dollars at the 10th, 25th, 50th, 75th and 90th percentiles respectively, office operators are $31,750, $36,090, $40,960, $47,910 and $57,960; press operators are $33,330, $37,390, $45,780, $55,740 and $63,520. The same period, market and units permit descriptive subtraction: median difference $4,820, not a guaranteed individual premium. OEWS covers surveyed wage and salary employees; it excludes overtime premiums and benefits.\n\nBoth jobs can be hourly or salaried depending on the offer; a shift differential, production incentive or paid training depends on its written terms. A document position can include rapid requests, confidentiality or finishing; a press position can include different press technologies, inspection and production shifts. Do not assume that an attractive title guarantees broader duties, a premium or a higher wage ceiling. Look at what the employer assigns, who trains new workers, and whether added quality or equipment responsibility is recognized in its pay bands.\n\nCompare guaranteed paid hours, base rate, overtime rules, shift additions, health insurance, paid leave, commute and training costs in the same city and time period. A paid employer training route may preserve earnings while learning; an optional college or certificate program can add tuition and borrowing. For a five-year view, compare cumulative after-tax take-home and benefits, subtract tuition and loan costs, and account for unpaid periods using your actual offers. Neither route guarantees employment or a particular fifth-year wage.",
+    "certs": [
+      {
+        "name": "Employer training and authorization",
+        "officialScope": "BLS lists different typical on-the-job training durations for the two exact occupations; those descriptions are not licenses.",
+        "workplaceBoundary": "A training certificate is evidence of a course, not automatic permission to operate or service any particular machine.",
+        "verificationTips": "Request the written assignment, equipment-specific training and supervisor’s authorization.",
+        "officialLinks": [
+          {
+            "label": "BLS occupation entry table",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+          }
+        ]
+      },
+      {
+        "name": "Machine guarding and energy control",
+        "officialScope": "Federal OSHA requires machine guarding and regulates covered hazardous-energy servicing. California has its own general-industry energy-control rule.",
+        "workplaceBoundary": "These are safety requirements for covered work, not a blanket state operator certificate. Minor-service exceptions are conditional; the employer determines and implements the actual program.",
+        "verificationTips": "Ask who is authorized to intervene and how a worker reports an unsafe machine.",
+        "officialLinks": [
+          {
+            "label": "OSHA print press interpretation",
+            "href": "https://www.osha.gov/node/31009"
+          },
+          {
+            "label": "California energy control",
+            "href": "https://www.dir.ca.gov/title8/3314.html"
+          }
+        ]
+      },
+      {
+        "name": "New York public-sector safety",
+        "officialScope": "New York PESH enforces OSHA safety standards and certain state rules for covered public employers, including state and local government and school districts.",
+        "workplaceBoundary": "This public-sector enforcement scope does not establish one procedure for every private employer or a press-operator license.",
+        "verificationTips": "Identify your employer and ask for the written safety program, training and authorization for the specific equipment.",
+        "officialLinks": [
+          {
+            "label": "New York PESH FAQ",
+            "href": "https://dol.ny.gov/public-employee-safety-health-frequently-asked-questions-faq"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare offers on the same basis",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Time",
+        "question": "How many hours are guaranteed, and is training paid?"
+      },
+      {
+        "label": "Compensation",
+        "question": "What are the base rate, shift differential, overtime and benefits?"
+      },
+      {
+        "label": "Scope",
+        "question": "Who checks quality and who is allowed to intervene when equipment needs service?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day exploration",
+    "title": "Build a four-week paper portfolio",
+    "summary": "Choose one path or compare both. Use public materials and your own invented data; these are work samples for reflection, not supervised training, equipment authorization or a promise of employment.",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "Office document track",
+        "badge": "Office",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET office operator task list in Sources. Create a one-page task-to-output map showing four original task statements in your own words, the document or record each uses, and who might receive the output. Label the proposed recipient as an interview question where the profile does not name one. The map is complete when a reader can distinguish source facts from your questions."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the UIC student office machine operator description in Sources. Make a two-column role-scope card with three listed duty groups and the stated starting qualification. Add two questions about training and supervision, then mark the description as one university position, not an industry-wide rule. A reader should be able to find each mapped item on the original one-page description."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read Iowa State Printing Services’ public Standard Printing Order form in Sources. Design a blank document-intake checklist using six of its actual fields: order name, number of copies, pages in the file, printed sides, ink colors and material type. Add proofing as a seventh check. Compare each item to its form heading, and label any proposed value as an example. Complete the exercise on paper without submitting a request."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the O*NET office wage table and BLS wage-distribution explanation in Sources. Make a chart of the five U.S. 2025 percentiles in annual dollars, identify the median, and write two limitations of using it to estimate a particular offer. Add a separate worksheet for a hypothetical hourly offer, clearly label its hours and weeks, and calculate its base annual pay."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "Press production track",
+        "badge": "Press",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read OSHA’s print industry segments in Sources. Make a one-page glossary comparing lithography and flexography with two possible substrates or products, stating which source supports each. Add one question about the actual press used in a job posting. This is terminology and career research; do not reproduce operational instructions or use a machine."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read O*NET’s press operator tasks in Sources. Create a task-to-handoff map with four occupation-specific duties and a separate column for the information each passes to a lead, customer or finishing team. Mark any proposed recipient as a question, not as an official authorization. The map must distinguish source tasks from your own examples."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the OSHA lithography eTool’s physical work sections in Sources. Prepare a one-page comparison of two described work situations, such as handling sheets and bundling printed output. For each identify a physical demand and one stated ergonomic concern, with its source heading. This is an evidence summary, not a hazard assessment for a real machine or a plan to perform the task."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the two-page NYC printing press operator title specification in Sources and the O*NET press profile. Make a one-page table separating three city-title duties, the title’s stated entry requirements, and two broader occupation tasks. Mark the NYC document’s 2014 revision and its single-employer scope. Finish by writing two questions about a current local job; do not treat the city title as a state license."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from work conditions",
+    "summary": "Select skills you want to practice and conditions you need to verify separately. Neither list is a score or a verdict on which job you should take.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "s1",
+        "label": "Sequence and count",
+        "summary": "Compare a packet against a master and record discrepancies.",
+        "interviewQuestions": [
+          "How is a missing original resolved?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "s2",
+        "label": "Proof inspection",
+        "summary": "Describe visible differences in coverage or registration without inventing a cause.",
+        "interviewQuestions": [
+          "Who approves the proof and any changes?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "s3",
+        "label": "Handoff writing",
+        "summary": "Distinguish what was observed from what remains unknown.",
+        "interviewQuestions": [
+          "How does the next shift receive an unresolved order?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "s4",
+        "label": "Job-ticket reading",
+        "summary": "Find quantity, stock and special instructions before discussing an order.",
+        "interviewQuestions": [
+          "Where are approved specifications recorded?"
+        ],
+        "track": "roleB"
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "c1",
+        "label": "Physical demands",
+        "summary": "Check standing, handling and help available for lifting.",
+        "interviewQuestions": [
+          "What does an ordinary shift require physically?"
+        ]
+      },
+      {
+        "id": "c2",
+        "label": "Hours and transport",
+        "summary": "Compare stated shifts, overtime and the trip home.",
+        "interviewQuestions": [
+          "How are shifts and overtime scheduled?"
+        ]
+      },
+      {
+        "id": "c3",
+        "label": "Noise and safeguards",
+        "summary": "Ask about exposure and equipment protection for the actual work area.",
+        "interviewQuestions": [
+          "What training and protective equipment are provided?"
+        ]
+      },
+      {
+        "id": "c4",
+        "label": "Interruptions and deadlines",
+        "summary": "Decide whether changing priorities and rush work fit your needs.",
+        "interviewQuestions": [
+          "Who decides between competing orders?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What is paid training, and who signs off task authorization?"
+    ],
+    "crossTrackNote": "An appealing activity and an unacceptable schedule are separate findings. Use your notes to compare actual openings, not to infer competence from interests.",
+    "offlinePrintHint": "Save your questions without customer or employee information."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute print-order comparison",
+    "summary": "Choose one paper-only track using Texas Comptroller’s public print request form. It is free to read without signing in. The fields are real; values and approval roles are simulated. Do not fill in or submit the live form, touch equipment, or attempt any lockout.",
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Texas Comptroller Print Shop Job Request Form",
+        "href": "https://comptroller.texas.gov/web-forms/ccg/printshop/",
+        "note": "Read the Proof Requested, Booklet Text and Single Sheet fields. No account is needed to view the form; the exercise authorizes no machine work."
+      }
+    ],
+    "factSummaryHeading": "Paper fixture: ",
+    "factSummarySegments": [
+      {
+        "text": "Track A: Booklet Quantity 24; Booklet Text Stock 20 lb, Stock Color white, Inks black. Total Number of Pages is four per booklet, including page 4 intentionally blank. Soft proof requested. Track B: Single Sheet Quantity 100; Stock 80 lb cover, Stock Color white, Inks full color. Hard proof: color requested."
+      },
+      {
+        "text": "In Track B, a paper sample has 10 sheets: nine aligned, one misregistered. The requester has not approved either proof. The designated supervisor records the hold; the designated requester decides proof acceptance. Only employer-authorized personnel may address actual equipment under workplace procedures. Nothing in this simulation establishes a machine fault."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: booklet request",
+      "instruction": "Record the actual form fields for the booklet and proof. Count page positions across all booklets, including the blank pages. Is a physical sheet count established? Write the approval handoff without claiming production."
+    },
+    "taskB": {
+      "title": "Track B: sheet proof",
+      "instruction": "Record the actual form fields for the single sheet and proof. Count aligned and misregistered samples; calculate the fraction misregistered. Say what is unknown about the order and identify the approval handoff."
+    },
+    "rubricTitle": "Check your handoff",
+    "rubricHeading": "Each track checks four items",
+    "rubricPassRule": "Choose one track and satisfy both shared checks plus both checks for that track. There are six checks listed across both tracks.",
+    "rubricItems": [
+      "Both: Reproduce the selected form’s Quantity, Stock, Stock Color and Inks values.",
+      "Both: Record requested proof type, unapproved status and supervisor/requester handoff without claiming completion.",
+      "Track A: Identify four pages per booklet, with page 4 intentionally blank.",
+      "Track A: Calculate 96 page positions including 24 blanks; a physical sheet count is unknown.",
+      "Track B: Identify nine aligned and one misregistered out of 10, or 10% of the sample.",
+      "Track B: State total printed and total defective in the order are unknown; do not infer cause."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Booklet Quantity is 24; Booklet Text Stock is 20 lb, Stock Color white, and Inks black. Each booklet has four pages including page 4 intentionally blank. That is 96 page positions across the order, including 24 blanks; the physical sheet count is unknown because imposition is not given. A soft proof is requested but not approved, and completion is not established. The supervisor records a hold and the requester decides whether to accept the proof. No equipment work follows from this note.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Single Sheet Quantity is 100; Stock is 80 lb cover, Stock Color white, and Inks full color. In the 10-sheet sample, nine are aligned and one is misregistered: 1/10, or 10% of the sample. The total printed and total defective in the order are unknown, as is the cause; do not apply the sample percentage to the entire order. A hard color proof is requested but unapproved. The supervisor records the hold and the requester decides proof acceptance. This note does not authorize machine work."
+  },
+  "tools": {
+    "title": "Choose one useful next step",
+    "summary": "Pick the tool that matches your current decision; there is no need to take both tests. The tests are free to start and their basic results are free; the public career tools are free. Compare and worksheet work without signing in. Deeper test reports may require payment.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Explore interests",
+        "description": "Not sure which direction interests you? Explore activities with the 60-question Holland test.",
+        "purposeHint": "Not sure which direction interests you? Explore activities with the 60-question Holland test.",
+        "ctaLabel": "Explore interests",
+        "href": "/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare working conditions",
+        "description": "Use the 94-question career test to reflect on work style and practical conditions.",
+        "purposeHint": "Use the 94-question career test to reflect on work style and practical conditions.",
+        "ctaLabel": "Compare working conditions",
+        "href": "/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Choose another pair",
+        "description": "Compare a different pair when the roles in your local job search differ.",
+        "purposeHint": "Compare a different pair when the roles in your local job search differ.",
+        "ctaLabel": "Choose another pair",
+        "href": "/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Action",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Record next steps",
+        "description": "Write down the questions and follow-up actions you want to use in an interview.",
+        "purposeHint": "Write down the questions and follow-up actions you want to use in an interview.",
+        "ctaLabel": "Record next steps",
+        "href": "/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Explore each occupation",
+    "profileLinks": [
+      {
+        "label": "Office machine operators",
+        "href": "/career/jobs/office-machine-operators-except-computer"
+      },
+      {
+        "label": "Printing press operators",
+        "href": "/career/jobs/printing-press-operators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq0",
+      "question": "Are these the same job?",
+      "answer": "No. The office occupation centers on completing and delivering document orders, while the press occupation includes checking print specifications, stock, ink and proof or production samples. A single job can contain both sets of duties, but the posting and training plan must establish that overlap. Look for the actual product and who accepts it rather than deciding from the word operator."
+    },
+    {
+      "id": "faq1",
+      "question": "Which job pays more?",
+      "answer": "The U.S. 2025 national median is higher for the press occupation, but the distributions overlap and cannot predict an individual offer. Pay may include a base rate, paid hours, shift additions and benefits according to the offer. Check whether inspection or equipment responsibility affects the employer’s grade and bonus, and whether an entry role provides learning beyond repetitive copying or monitoring. Convert each same-city offer to the same hours and weeks, then compare benefits, overtime, training cost and commute. The OEWS figures describe covered employees’ straight-time wages; they do not include overtime premiums or benefits."
+    },
+    {
+      "id": "faq2",
+      "question": "Do I need a degree or license?",
+      "answer": "BLS lists high school or equivalent as typical entry for both, followed by different lengths of on-the-job training. A particular employer may ask for additional education or experience. A safety-training certificate is not a blanket state license or permission to work on a machine. The employer’s equipment-specific assignments and training matter, and state safety rules apply according to their scope."
+    },
+    {
+      "id": "faq3",
+      "question": "Can I move from an office copier role to a press?",
+      "answer": "Yes, but plan for a separate learning path. Reading a ticket, counting output and documenting exceptions transfer to press work. Proof inspection, materials and employer-authorized use of the particular press require additional instruction and supervision. Ask what the paid training covers and who decides when a trainee can perform each assigned task."
+    },
+    {
+      "id": "faq4",
+      "question": "What can automation or AI do in 2026?",
+      "answer": "Software can assist with repeatable document management and job tracking where the workplace provides it. It does not establish that a packet contains the correct pages or that a proof matches a customer’s actual specification without a check. People remain responsible for review, escalation and decisions under their assigned authority. The sources here do not establish a replacement percentage or predict whether an individual position will disappear."
+    },
+    {
+      "id": "faq5",
+      "question": "What safety questions should I ask?",
+      "answer": "Ask how guards, reporting, training and authorization work for the actual equipment. OSHA distinguishes production guarding from covered servicing and energy control. California has a state energy-control rule. New York PESH enforces safety standards over specified public employers, including state and local government and school districts; that does not describe all private employers. A paper exercise cannot qualify you to clear a jam, remove a guard or service a press."
+    },
+    {
+      "id": "faq6",
+      "question": "How do I compare work schedules?",
+      "answer": "Compare the actual shift, guaranteed hours, overtime arrangements and travel rather than assuming an office title means daytime or a press title means nights. Ask for physical demands, expected lifting, noise controls and who hands unresolved work to the next shift. Those conditions can matter as much as an hourly rate."
+    },
+    {
+      "id": "faq7",
+      "question": "What should I do before paying for training?",
+      "answer": "Read the written curriculum and a real target job description first. Compare tuition and borrowing with employer-paid instruction, the time before you earn, and the responsibilities the training actually supports. A course may help you discuss a subject but cannot promise hiring or authorize a specific machine. Keep your paper portfolio and questions for an informational conversation."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and U.S. wages",
+      "links": [
+        {
+          "label": "O*NET office machine operator tasks",
+          "href": "https://www.onetonline.org/link/details/43-9071.00"
+        },
+        {
+          "label": "O*NET printing press operator tasks",
+          "href": "https://www.onetonline.org/link/details/51-5112.00"
+        },
+        {
+          "label": "O*NET office wage distribution",
+          "href": "https://www.onetonline.org/link/localwages/43-9071.00?st=TN"
+        },
+        {
+          "label": "O*NET press wage distribution",
+          "href": "https://www.onetonline.org/link/localwages/51-5112.00?st=CA"
+        },
+        {
+          "label": "BLS survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "BLS typical entry and training",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "BLS reading wage distributions",
+          "href": "https://www.bls.gov/oes/earnings.htm"
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "title": "Safety and paper form",
+      "links": [
+        {
+          "label": "OSHA printing press guarding and servicing",
+          "href": "https://www.osha.gov/node/31009"
+        },
+        {
+          "label": "OSHA machine guarding standard",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.212"
+        },
+        {
+          "label": "California energy control",
+          "href": "https://www.dir.ca.gov/title8/3314.html"
+        },
+        {
+          "label": "OSHA sample job hazard analysis",
+          "href": "https://www.osha.gov/sites/default/files/training-library_DfCSParticipantGuide.pdf"
+        },
+        {
+          "label": "New York PESH FAQ: public employer scope",
+          "href": "https://dol.ny.gov/public-employee-safety-health-frequently-asked-questions-faq"
+        },
+        {
+          "label": "Texas Comptroller public print job request form",
+          "href": "https://comptroller.texas.gov/web-forms/ccg/printshop/"
+        },
+        {
+          "label": "OSHA print industry segments",
+          "href": "https://www.osha.gov/printing-industry/industry-segments"
+        },
+        {
+          "label": "OSHA lithography and physical work",
+          "href": "https://www.osha.gov/etools/printing-industry/lithography"
+        },
+        {
+          "label": "UIC office machine operator description",
+          "href": "https://studentemployment.uic.edu/wp-content/uploads/sites/27/2024/05/Office-Machine-Operator-5.24.pdf"
+        },
+        {
+          "label": "NYC printing press operator title specification",
+          "href": "https://www.nyc.gov/assets/dcas/downloads/pdf/reports/dcas-title-specs/92123.pdf"
+        },
+        {
+          "label": "Iowa State Printing Services standard order form",
+          "href": "https://www.print.iastate.edu/submitorder/?PrintingType=Standard"
+        }
+      ]
+    }
+  ]
+}

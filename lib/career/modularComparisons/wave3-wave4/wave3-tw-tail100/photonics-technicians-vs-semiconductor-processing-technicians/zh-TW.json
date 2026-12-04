@@ -1,0 +1,559 @@
+{
+  "pairId": "photonics-technicians-vs-semiconductor-processing-technicians",
+  "locale": "zh-TW",
+  "title": "光電測試技術人員 vs 半導體製程技術員：同一批晶圓，量測可信與批次放行由誰確認",
+  "description": "比較臺灣光電測試與半導體製程技術員的工作、科系門檻、班別、薪資及交接。用矽光子試產看光學報告和批次履歷。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "早班看見一份光學報告被重新匯出，晚班留下的批次履歷還指向前一版。光電測試技術人員先核儀器狀態、量測方法和原始資料，交出可追溯的測試結果。半導體製程技術員沿著批號、工單和站點履歷追材料去向，按廠內權限維持或解除暫停。兩邊都讀表單，但這張圖為什麼可以比、這一批材料有沒有權限移站，是兩個需要各自證據的問題。應徵時問是實驗室量測、製造端檢測，還是產線站點支援，接觸的儀器和班表會不同。",
+    "roleA": {
+      "badgeTitle": "光電測試技術人員",
+      "aliases": "光電量測、光學檢測技術",
+      "keywords": "光譜、矽光子、光學特性量測",
+      "riasecLabel": "何倫 RCI"
+    },
+    "roleB": {
+      "badgeTitle": "半導體製程技術員",
+      "aliases": "製程技術員、晶圓產線技術員",
+      "keywords": "晶圓、批次履歷、製造執行系統",
+      "riasecLabel": "何倫 RCI"
+    },
+    "interviewBoundaryTitle": "面談先拿工作成品問",
+    "interviewBoundaryQuestions": [
+      "我會負責把哪一份光學原檔核到可以覆測，誰有核可權？",
+      "我會管幾個站點，批次有異常由誰決定先停或恢復？"
+    ],
+    "riasecBoundaryNote": "何倫碼用來探索興趣。適任、能力、資格或薪資須回工作與法規核對。"
+  },
+  "topology": {
+    "title": "先問量測用哪版，再核批次能否移站",
+    "summary": "光學端確定觀測條件、版本及資料可比性；製造端核批次與站點的管制證據。報告和製造執行系統各有批准人。",
+    "ariaLabel": "兩職業工作順序與交接",
+    "leftZoneTitle": "光電測試技術人員",
+    "leftSteps": [
+      {
+        "title": "核量測方法",
+        "detail": "先把樣本代號、站上工具、量測版本、儀器識別和校正紀錄對上，再確定光學資料的比較範圍。"
+      },
+      {
+        "title": "交可重查的資料",
+        "detail": "交光譜或其他量測原始檔及用途，說明哪些區段不可比較。做好紀錄能讓第二班看懂改版是否影響用途。"
+      },
+      {
+        "title": "由有權人核報告",
+        "detail": "量測主管確認能否供製造端採用，先保留前一版的理由與新檔入口。台帳只記查到哪裡。"
+      }
+    ],
+    "centerZoneTitle": "交接與核可",
+    "upperBridge": {
+      "title": "量測證據",
+      "line1": "儀器、方法、原始檔",
+      "line2": "報告可比須核可"
+    },
+    "lowerBridge": {
+      "title": "批次流轉",
+      "line1": "站點、工單、暫停狀態",
+      "line2": "放行要另得權責核定"
+    },
+    "rightZoneTitle": "半導體製程技術員",
+    "rightSteps": [
+      {
+        "title": "讀工單與批次",
+        "detail": "依製造執行系統核站點、批次、來料、排程與既有的待查註記，先搞清現場的材料和表上是否相同。"
+      },
+      {
+        "title": "分開暫停與更版",
+        "detail": "按內規通知工程或品質窗口，待查中的批次保留狀態。新版報告可以收件，不代表批次已恢復。"
+      },
+      {
+        "title": "依權責交給下一班",
+        "detail": "取得站點及品質簽核後，執行者按指示更新批次。交班包含處理時間、對象、文件版本及例外。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "每天的交付、權限與成本",
+    "summary": "先比光學報告與批次履歷，再看做多久、到哪裡排班和資料權限。有些職務會碰到兩邊的工作，面談仍應以主要交件判斷。",
+    "roleAColumn": "光電測試技術人員",
+    "roleBColumn": "半導體製程技術員",
+    "expandButtonLabel": "展開2項對照",
+    "collapseButtonLabel": "收合補充對照",
+    "rows": [
+      {
+        "dimension": "主要交件",
+        "roleA": "光學特性資料、量測條件、校正追溯及覆查紀錄，供工程或產品驗證使用。以可否還原同一次測量來看交件品質。",
+        "roleB": "對應工單的晶圓批次履歷、站點點檢、批次移轉和異常交班。要能查上一站、暫停原因和後續執行人。",
+        "id": "row-1",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "一線工具與材料",
+        "roleA": "光譜儀、光網路分析儀、探針座、校正紀錄和光學資料檔。實際工具會依待測元件和實驗室服務不同，面談要問可操作權限。",
+        "roleB": "製造執行系統、批號或載具識別、站點作業單、交班與品質紀錄。遇異常用哪個系統留存由現場規範定。",
+        "id": "row-2",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "典型雇主及節奏",
+        "roleA": "光電元件廠、模組廠、量測實驗室與研發驗證單位。試產驗證跟專案交期走，產線檢測則可能跟輪班或批量需求走。",
+        "roleB": "晶圓製造、封測或其他有半導體批次的工廠。新線爬坡與穩定量產的工作比例可能不同，查是否固定站點或支援跨區。",
+        "id": "row-3",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "誰核誰做",
+        "roleA": "依授權處理儀器檢查、量測原件及草稿。可供產品判定的結果由指定量測或工程人員核，遇來源不明先留待查。",
+        "roleB": "按經批准的工單、資格與站點權限執行。工程條件變更、放行與製程偏差有獨立責任，技術員負責回報與留履歷。",
+        "id": "row-4",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "讓人想離職的地方",
+        "roleA": "若負責量測覆核，要在螢幕或儀器前核讀值、識別碼及單位，也要接受回找原始紀錄的時間。想學分析的人可問是否能追異常和誤差來源。",
+        "roleB": "廠區可能有無塵衣、久站、輪班及交班。須接受按規範重複工作，以及同時有幾批待查時如何記住優先順序。",
+        "id": "row-5",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "學歷與轉入門檻",
+        "roleA": "量測支援先核職缺是否收高中職、專科或要求光電電機相關學位；若做測試開發，另看數理、光學及報告能力。",
+        "roleB": "製造第一線樣本接受高中學歷，雇主依站點訓練與操作授權。跨到能改製程條件或驗證設備的職務，要另查職缺學歷與經歷。",
+        "id": "row-6",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "薪資看哪段責任",
+        "roleA": "拆固定薪、排夜班或專案獎金及是否另付校正或認證工作，核責任增長有沒有對應職級。",
+        "roleB": "拆底薪、晚班、輪班、加班和條件獎金。比較班別時問調班頻率、訓練算工時及跨廠交通。",
+        "id": "row-7",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "一件試產批次，兩種版本停在交接處",
+    "summary": "合成矽光子試產案例。一份新版測試結果和一張仍指向舊版的站點工單同時進入早班，兩種工作在同一批晶圓會合。",
+    "triggerLabel": "情境起點：",
+    "triggerBody": "量測端拿到了第二版報告；製造端的電子旅程卡還指向第一版，批次暫停。報告已收到，採用及放行仍要另核。",
+    "triggerCaveat": "只示範版控、暫停及核准權，沒有設備或電路操作，也不提供製程參數。",
+    "rows": [
+      {
+        "stage": "核量測版次",
+        "roleLabel": "量測窗口",
+        "tone": "roleA",
+        "verifiedFacts": "第二版草稿在手，第一版仍留檔，報告可查樣本及原始檔。",
+        "openGaps": "校正紀錄是否對到同組儀器與作業時點。",
+        "actionAndApproval": "技術人員補查方法版與校正索引，量測主管核是否採用。"
+      },
+      {
+        "stage": "核批次狀態",
+        "roleLabel": "製程操作窗口",
+        "tone": "roleB",
+        "verifiedFacts": "同一個批次仍暫停，工單仍指向前版。",
+        "openGaps": "品質尚未同意恢復，站點是否可接新報告待核。",
+        "actionAndApproval": "製程技術員查製造執行系統，依權責核定才更新工單。"
+      },
+      {
+        "stage": "合併交班摘要",
+        "roleLabel": "下一班",
+        "tone": "neutral",
+        "verifiedFacts": "兩端都能查檔案版本和批號。",
+        "openGaps": "復工條件是否已有書面記錄。",
+        "actionAndApproval": "各自主管核可後由指定執行人分開更新。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "何時可以交下一站",
+    "recoveryAcceptanceCriteria": "量測主管核採用版並留下方法及原檔。製造端先留原站點及暫停，等品質授權放行後才更新履歷。交班人能讀出兩種確認各是哪一日、由誰批准。",
+    "defenseLayerNote": "收到新檔只寫到件。品質核放行與量測核報告是兩筆獨立紀錄，把工單、校正和離線存檔分欄。"
+  },
+  "payAndCerts": {
+    "title": "薪資與資格：先查立約方式",
+    "summary": "產線作業與電機電子技術員各有較窄的製造子欄。看清樣本工作邊界，再拿自己能進的廠別和班別相比。",
+    "salaryHeading": "能對照的數字與待遇",
+    "salaryBody": "勞動部正式表 3 的「電機、電子技術員」為 46,379 元與 81.6 萬元，可作光電測試的寬類參考。正式表 5 電腦、電子產品及光學製品製造業子欄同列是 47,699 元、90.4 萬元。「半導體製品產線作業人員」表 3 為 42,532 元、83.6 萬元，表 5 電子零組件製造業為 42,624 元、83.9 萬元，僅對受僱產線性質職務具參考性。表 5 兩組採不同製造子欄。前值為 114 年 7 月全時受僱平均經常性薪資新臺幣元，後值為 113 年全年均在職平均所得新臺幣萬元。沒有單列光電測試，也混有其他工具或站點，不能當兩份同城聘書做差額。\n\n量測工作分固定薪、晚班、檢驗工作與可能的專案獎金，問額外要不要跑客戶或跨線。製造職分固定班或輪班、夜班及加班、績效與配合調動，確認訓練和進出無塵室時間如何記。選兩家廠要問有沒有輪到假日，以及招募時說的班別是否會因調線而變。\n\n先列同城市和相近資歷的保證年額，加班與獎金照聘書各列。估實際班表、通勤、值班與交接時間，換算每月及每班的可承受安排。兼負工程或品保責任再核職級與付費，避免把白班本薪和含輪班獎金的數字混比。",
+    "certs": [
+      {
+        "name": "光電量測及校正訓練",
+        "officialScope": "工研院量測服務說明可核能力範圍。證書若由某課程發給，效力看機構及職缺。",
+        "workplaceBoundary": "研究驗證、量產檢測、校正間有不同工具與操作授權，實驗室內部分工要另外核。",
+        "verificationTips": "拿一張工具及任務清單問到操作者、覆核者、何時能獨立值班。"
+      },
+      {
+        "name": "半導體站點資格與雇主學歷條件",
+        "officialScope": "廠方按設備、工安、無塵室與站點要求訓練，公開徵才可見高中學歷的技術員名額。個別訓練非通用執照。",
+        "workplaceBoundary": "站點權限不等於能改工單、改製程條件或放行。需要相關學歷的工程職另查招募。",
+        "verificationTips": "問證照是法定特定設備要求、廠內訓練或招募偏好，並查轉站須重新授權。"
+      }
+    ],
+    "interviewChecklistTitle": "把聘任條件問到可比較",
+    "interviewChecklistQuestions": [
+      {
+        "label": "1",
+        "question": "值日、輪班與固定夜班各有多少工時，怎麼算津貼？"
+      },
+      {
+        "label": "2",
+        "question": "新人會看到原始趨勢或只代填製造執行系統？"
+      },
+      {
+        "label": "3",
+        "question": "從技術員轉製程工程、量測工程或設備維護，要交什麼作品及經驗？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把能力與工作條件分別記下",
+    "summary": "先估資料判讀和輪班各能投入多少，再用目前會的設備、欄位和交班留下證據。",
+    "skillsHeading": "哪些技能想練",
+    "skillsOptions": [
+      {
+        "track": "roleA",
+        "label": "從原檔回看量測",
+        "summary": "寫待測物、位置、單位、儀器及版次，查有無缺欄。",
+        "id": "check-1",
+        "interviewQuestions": [
+          "誰會拿這份檔做第二次驗證？"
+        ]
+      },
+      {
+        "track": "roleA",
+        "label": "找到可比較條件",
+        "summary": "說清楚變動的是樣本、量測工具及方法，還是文件版本。",
+        "id": "check-2",
+        "interviewQuestions": [
+          "我能不能參與追量測落差？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "讀批次履歷",
+        "summary": "找到上一站、現站狀態、工單和異常記錄。",
+        "id": "check-3",
+        "interviewQuestions": [
+          "這條線的追查要看哪些欄？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "交班要留負責人",
+        "summary": "把已做和待工程確認的事交給下一班。",
+        "id": "check-4",
+        "interviewQuestions": [
+          "誰能在狀態欄簽核？"
+        ]
+      }
+    ],
+    "conditionsHeading": "哪些條件願意接受",
+    "conditionsOptions": [
+      {
+        "track": "common",
+        "label": "固定班或輪班",
+        "summary": "把上下班與通勤連在一起，確認要不要換日夜。",
+        "id": "check-5",
+        "interviewQuestions": [
+          "早晚班與調班的規則是否明文？"
+        ]
+      },
+      {
+        "track": "roleA",
+        "label": "長時間核對同欄",
+        "summary": "讀原始檔、重看圖和記錄比對傷眼或耗心力，先核工作安排。",
+        "id": "check-6",
+        "interviewQuestions": [
+          "一天有多長時間直接看測試與報告？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "無塵室與站點移動",
+        "summary": "問著裝規則、站點距離及同班交接。",
+        "id": "check-7",
+        "interviewQuestions": [
+          "換站後有無專人帶訓？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "工單與異常同時出現",
+        "summary": "問是否一人守多站，遇待查材料有無主管接力。",
+        "id": "check-8",
+        "interviewQuestions": [
+          "量產和試產的排班差多少？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "我會負責把哪一份光學原檔核到可以覆測，誰有核可權？",
+      "我會管幾個站點，批次有異常由誰決定先停或恢復？"
+    ],
+    "crossTrackNote": "如果兩件事都想做，可找技術員培訓與品保、量測支援，請雇主說清第一件成品和轉站條件。",
+    "offlinePrintHint": "抄下最想查的工作成品及條件，留著面談核對。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：報告換版，批次還停著",
+    "summary": "任選一軌，交一張可以給下一班的對照單。全程只讀合成欄位，不用登入產線、操作設備或調整任何設定。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公開文件：",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "工研院｜矽光子量測實驗室",
+        "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=1034737430724246504&MmmID=1036461235100031417&SiteID=1",
+        "note": "服務說明和光學特性量測。"
+      },
+      {
+        "label": "國家度量衡標準實驗室｜校正認證文件",
+        "href": "https://www.nml.org.tw/images/N0688-20250924C.pdf#page=45",
+        "note": "PDF 第 45 頁有證書編號、校正範圍及報告簽署人。認證範圍及資格不等於每份報告批准。"
+      },
+      {
+        "label": "台灣半導體｜包裝追溯標籤範例",
+        "href": "https://services.taiwansemi.com/storage/resources/pack-and-label-drawing-8/HQ2QC98-C_Label_information_Website.pdf#page=1",
+        "note": "PDF 第 1 頁示範批號、料號與日期碼，貴廠內部工單、停留或放行另核。"
+      }
+    ],
+    "factSummaryHeading": "題面與離線可用資料：",
+    "factSummary": "公開原件可對讀：度量衡認證第 45 頁有證書編號、校正範圍和報告簽署人；台灣半導體標籤第 1 頁分批號、料號及日期碼。前者供核量測適用性，後者供核批次識別，均不能證明下方模擬批已放行。\n\n五月十四日九時，試產批青收到報告第二版草稿，工單只列第一版。批青暫停，第二版採用與批次放行都未知。量測主管核報告，技術員查校正索引及原檔；品質主管核放行，製程技術員查履歷與回填。",
+    "taskA": {
+      "title": "A 軌｜交一張量測覆核",
+      "instruction": "寫時間、批次、兩版與暫停；留校正和原檔檢查、批准人、下次查核，以及未核前資料用途。 可對讀原件的校正範圍與簽署欄。"
+    },
+    "taskB": {
+      "title": "B 軌｜留一張批次交班",
+      "instruction": "寫時間、批次、兩版與暫停，列誰核放行、誰查並回填、下次查核及恢復條件。 可對讀原件的批號和日期碼，保留未核放行。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，共用兩項加上所選軌兩項都完成才算通過。",
+    "rubricItems": [
+      "共用：五月十四日九時，批青有二版草稿，工單是一版。",
+      "共用：批青暫停，二版採用和放行都未知。",
+      "A軌：技術員查校正索引與原檔，量測主管核報告。",
+      "A軌：留下一個查核時間，二版未核只供覆核。",
+      "B軌：品質主管核放行，製程技術員查履歷及回填。",
+      "B軌：留下一個查核時間，授權後才恢復流轉。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "五月十四日九時，批青的二版報告草稿已到，工單仍是一版，批青暫停。採用二版與批次放行尚未確認。量測技術員十時查校正索引和原始檔，交量測主管核報告。二版未核前只供覆核，不更新站點狀態，下一班沿舊工單查。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "五月十四日九時，批青暫停，工單是一版，二版草稿已收，是否採用與放行均未知。製程技術員十時半查批次履歷，留工單版本和查核時間。品質主管核放行後，製程技術員才回填並交下一班；在此之前保留暫停與兩版關聯。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 天作品",
+    "title": "四週交光學驗證或晶圓批次證據冊",
+    "summary": "共同限制是紙上資料和公開來源。用不同的原始紀錄分兩軌，不操作工程設備，不碰工廠機密。",
+    "tracks": [
+      {
+        "id": "portfolio-1",
+        "title": "光電測試技術人員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀工研院公開服務，畫光學資料入口與校正證據的關係圖，讓同學指出兩種來源的用途。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用自造的兩份報告和一張附日期的索引對出原始檔，請別人核是否能以同一量測條件重查。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "由國家度量衡認證第 45 頁做量測來源欄位表，保留證書號、校正範圍與簽署欄。用一份合成報告測試同伴能否找出缺失欄。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交成一套小檔案，包含量測目的、版本告知、待追與覆核人，讓第二個人按檔案路徑定位每一筆。"
+          }
+        ]
+      },
+      {
+        "id": "portfolio-2",
+        "title": "半導體製程技術員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "用教育部就業職能平台把製程與驗證工作分欄，註記選用職能及公開職缺中的授權差異。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "以合成資料做兩站一批的電子旅程卡，讓另一人從履歷找到指定站點及尚未確認的狀態。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "依台灣半導體公開標籤第 1 頁，交一張批號、料號和日期碼的資料字典。三欄各加一個自造範例，請同伴說明三欄各能追溯什麼，以及為何都不能證明放行。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交四件紙上成品：工單、履歷、停留原因及交班摘要，請同學只用成品還原誰做了什麼。"
+          }
+        ]
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "光電測試與製程技術員都要讀量測結果嗎？",
+      "answer": "要看結果用途。光電端交資料來源、校正及條件；製造端沿批次處理站點、待查及交班。兩端都可看報告，但會在不同欄位承擔責任。",
+      "id": "faq-1"
+    },
+    {
+      "question": "薪資談到哪個細節才算能比？",
+      "answer": "先拆底薪、固定夜班或輪班津貼、加班與專案獎金。定級問是否能覆測、帶站、負責異常回報及取得操作資格。遇只代登讀數或無法接觸批次履歷的職缺，查可以學到哪步。用同城同級的保證年額、實際夜班時數、穿戴交接與通勤折算，固浮按書面。",
+      "id": "faq-2"
+    },
+    {
+      "question": "高中職能當光電測試人員嗎？",
+      "answer": "有高中職可進的分檢或技術職務樣本。光學測試開發、實驗室報告或工程職的門檻由該職缺科系、學歷和經驗定。先問是否真的用光學量測結果而非單純上下料。",
+      "id": "faq-3"
+    },
+    {
+      "question": "半導體的新進技術員能自行改條件嗎？",
+      "answer": "先看廠內授權。技術員依既定工單、品質管制與資格做操作和紀錄；變更條件與放行要經授權流程。面談時請主管舉一件待查批次讓你理解分工。",
+      "id": "faq-4"
+    },
+    {
+      "question": "光學量測經驗能轉半導體製程嗎？",
+      "answer": "可帶走校正追溯、資料品質和交接能力。初到新站仍要學工單、批號和品質核准；要轉工程再拿測試分析或製程驗證作品核資格。",
+      "id": "faq-5"
+    },
+    {
+      "question": "2026 年自動化量測、製造執行系統及 AI 能替誰做？",
+      "answer": "自動化可記讀數或版次、強制填欄、彙整異常，核准工具可整理合成紀錄。人仍核原始測量條件與責任，尤其是比較不同版本及放行；不得工具自行撤掉待查。",
+      "id": "faq-6"
+    }
+  ],
+  "tools": {
+    "title": "挑一個接得上的工具",
+    "summary": "若想去新廠，先用工作表帶一個夜班和一個試產交接問題，再看其他職務的工作方式。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "興趣｜60 題",
+        "meta": "興趣｜60 題",
+        "tone": "neutral",
+        "title": "何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "purposeHint": "對工作活動還沒方向",
+        "description": "先看願意投入或想再試的活動。",
+        "ctaLabel": "查看工作興趣"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式｜94 題",
+        "meta": "工作方式｜94 題",
+        "tone": "accent",
+        "title": "職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "purposeHint": "想核班表或工作方式",
+        "description": "拿工作方式與已知的職缺條件對照。",
+        "ctaLabel": "對照工作方式"
+      },
+      {
+        "id": "compare",
+        "badge": "任選兩職業",
+        "meta": "任選兩職業",
+        "tone": "roleA",
+        "title": "職業對照工具",
+        "href": "/zh-TW/career/compare",
+        "purposeHint": "選擇出現第三個職業",
+        "description": "換一組做並排，再核兩份工作成果。",
+        "ctaLabel": "另選兩職業"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談與作品筆記",
+        "meta": "面談與作品筆記",
+        "tone": "roleB",
+        "title": "職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet",
+        "purposeHint": "要準備面談、見習或作品",
+        "description": "著手記下技能、工時條件及想問的事。",
+        "ctaLabel": "填職業探索工作表"
+      }
+    ],
+    "profileLinksLabel": "臺灣繁中職業檔案",
+    "profileLinks": [
+      {
+        "label": "光電測試技術人員職業檔案",
+        "href": "/zh-TW/career/jobs/photonics-technicians"
+      },
+      {
+        "label": "半導體製程技術員職業檔案",
+        "href": "/zh-TW/career/jobs/semiconductor-processing-technicians"
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "statistics",
+      "title": "本頁採用的受僱原始統計",
+      "links": [
+        {
+          "label": "勞動部｜114 年職類別薪資調查報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "調查附錄與正式詳細表目錄。"
+        },
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "工業及服務業全時受僱，查正式詳細職類與單位。"
+        },
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式表 5",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods",
+          "note": "電子零組件製造業、電腦電子產品及光學製品製造業相關子欄。"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "臺灣法規與實務原件",
+      "links": [
+        {
+          "label": "工研院｜矽光子量測實驗室",
+          "href": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=1034737430724246504&MmmID=1036461235100031417&SiteID=1",
+          "note": "服務說明和光學特性量測。"
+        },
+        {
+          "label": "國家度量衡標準實驗室｜校正認證文件",
+          "href": "https://www.nml.org.tw/images/N0688-20250924C.pdf#page=45",
+          "note": "PDF 第 45 頁有證書編號、校正範圍及報告簽署人。認證範圍及資格不等於每份報告批准。"
+        },
+        {
+          "label": "經濟部｜先進半導體研發基地",
+          "href": "https://www.moea.gov.tw/MNS/populace/information/wHandStrategicPlanFile.ashx?plan_id=20#page=26",
+          "note": "第 26 頁查前瞻製程研發與驗證環境。"
+        },
+        {
+          "label": "台灣就業通｜半導體助理技術師",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=2398333&HIRE_ID=14642393&R2=11",
+          "note": "矽晶圓廠單一公開徵才的生產任務與高中學歷。"
+        },
+        {
+          "label": "臺中市政府勞工局｜光學製造徵才",
+          "href": "https://www.labor.taichung.gov.tw/3404861/post",
+          "note": "單一光學廠不同職務的學歷、固定早晚班與綜合核敘。"
+        },
+        {
+          "label": "教育部｜大專校院就業職能平台",
+          "href": "https://ucan.moe.edu.tw/search/search_1_4.aspx?f1=MNC&f2=62",
+          "note": "查半導體製程工程、整合、異常與量測任務，供轉職比較。"
+        },
+        {
+          "label": "台灣半導體｜包裝追溯標籤範例",
+          "href": "https://services.taiwansemi.com/storage/resources/pack-and-label-drawing-8/HQ2QC98-C_Label_information_Website.pdf#page=1",
+          "note": "PDF 第 1 頁示範批號、料號與日期碼，貴廠內部工單、停留或放行另核。"
+        }
+      ]
+    }
+  ]
+}
